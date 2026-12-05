@@ -1,0 +1,36 @@
+{
+  "attempt": "1",
+  "case": "read-a30-K81-M9-and-a45-K65-M11-original-fold-sources-and-cursors",
+  "job": {
+    "args": [
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--registration",
+      "parameters/read_a30_K81_M9_and_a45_M11_measured_fold_sources_4f20805d.json",
+      "--sha256",
+      "d5fa148d7fcd173b14511f91ee079dec74fbeb79eea81d557500f33fd45b673e"
+    ],
+    "name": "read-a30-K81-M9-and-a45-K65-M11-original-fold-sources-and-cursors",
+    "script": "read_a30_K81_M9_and_a45_M11_measured_fold_sources_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1771, "sha256": "514ac97db462fe02abde40aba242e44243c2bc5e7bddf54b67b52d71ca0a9864"},
+    "a30_K81_M9_original_coupled_fold_source.json": {"bytes": 22227, "sha256": "c58de648cb88bc168534764be4bbcf9fb667e8c2ad4ab791e0735936f90c951a"},
+    "a45_K65_M11_original_coupled_fold_source.json": {"bytes": 30257, "sha256": "944c3f54d225744a3b4466ea22eb0f437781f795c40c9ccffb245c15afb549fb"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "325ad555040dfd703f1c47d6bc6f7b6f795eb13bf171c96aa7aad41e239368fd",
+  "run_id": "47571135896",
+  "script_sha256": "c12439bd160d314a9a1d947d93c88f87af169bce432ea8908c06b5b6722fa5fc",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "bf3ae46435997eaf1b64cb89988b46279e819738"
+}

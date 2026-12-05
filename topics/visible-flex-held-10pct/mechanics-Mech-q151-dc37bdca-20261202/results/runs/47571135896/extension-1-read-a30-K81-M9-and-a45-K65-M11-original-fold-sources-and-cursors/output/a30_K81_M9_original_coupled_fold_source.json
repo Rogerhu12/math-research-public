@@ -1,0 +1,562 @@
+{
+  "archive": {
+    "run_id": 47536379766,
+    "job_id": 145724694875,
+    "archive_bytes": 1326737003,
+    "archive_id": 15951132333,
+    "archive_sha256": "3b124326f41ac9594bcc0fc5d6de12e0c0340c9e1f744c517291971bb855f3bf",
+    "source_commit": "9cd494095475836ccf72bd3ae19d259ac6ac0c6f"
+  },
+  "identity": {
+    "path": "identity.json",
+    "bytes": 173,
+    "sha256": "9fec12354f5b82b67e4d63d8434e5e9f5d9e2dd8c9e16a3852fef9ef54500b4c"
+  },
+  "contract": "6219203d381580acb7b11b5d4105856ac9e7b3ce3ed51dbb18e18f9c659b2a51",
+  "degree": 30,
+  "K": 81,
+  "M": 9,
+  "physical_dimension": 4656,
+  "fixed_section_dimension": 4648,
+  "trials": [
+    {
+      "state": "points/center-G3-01/G3/states/0490e45b3d85bf026dd0361e4fb6aa3eb38047fcfb09b826e9479011943b83ef.npz",
+      "npz_sha256": "0490e45b3d85bf026dd0361e4fb6aa3eb38047fcfb09b826e9479011943b83ef",
+      "x_sha256": "79aa1a04b6ca27982945dfd789592f9e57d3f625ecdbe7d6e6c12d1e01f53873",
+      "order": 3,
+      "h_mm": 0.0037595,
+      "C_mm": 6.724102792243132,
+      "energy_J": 1.1941535774161399e-08,
+      "r_N": -1.2180911497797478e-07,
+      "relaxed_r_N": -1.2180911494819565e-07,
+      "k_N_per_mm": -2.0700134758260152e-08,
+      "dr_dh_N_per_mm": 0.0003744942933224379,
+      "dk_dC_N_per_mm2": 3.37591471093499e-07,
+      "dk_dh_N_per_mm2": 0.00018853988766989084,
+      "fixed_lambda_min": 0.0004617752765535686,
+      "section_g_inf": 4.405814801006284e-16,
+      "source_force_error_N": 1.0627230653695898e-14,
+      "physical_observables": {
+        "energy_J": 1.1941535774161399e-08,
+        "membrane_J": 2.03947164470781e-09,
+        "bending_J": 9.902064129453588e-09,
+        "mid_abs": 1.2887594988958625e-05,
+        "exterior_abs": 3.408645089870466e-05,
+        "interior_abs": 3.194290237253877e-05,
+        "actual_C_S_mm": [
+          6.72410279224313,
+          1.7763568394002505e-15
+        ],
+        "min_area_ratio": 0.9999871971009494,
+        "gauge_inf": 4.0389913635863195e-13,
+        "registration_min_eigen_mm2": 1875.3395037202915
+      },
+      "physical_rank": {
+        "analytic_dr_dh": 0.0003744942933224379,
+        "dr_dh_secants": [
+          0.0003744943321187447,
+          0.0003744943808864303
+        ],
+        "dr_dh_observed_error": 8.756399240677365e-11,
+        "transverse_dr_dh": true,
+        "transverse_dk_dC": true,
+        "scaled_J_N": [
+          [
+            1.4079112957457053e-06,
+            -1.8583384944493932e-07
+          ],
+          [
+            6.363337874186068e-06,
+            2.720788397537646e-05
+          ]
+        ],
+        "scaled_singular_values_N": [
+          2.7942451199252075e-05,
+          1.4132192796245039e-06
+        ],
+        "scaled_condition": 19.772197847935146,
+        "scaled_observed_derivative_error_bound_N": 1.0829966299996117e-12,
+        "fold_rank_resolved": true
+      },
+      "actual_derivative_tests": {
+        "steps_C_h_mm": [
+          0.008977422205948897,
+          3.7594999999999997e-06
+        ],
+        "coarse": [
+          3.375914718400964e-07,
+          0.0001885398469805396
+        ],
+        "half": [
+          3.3759147128014835e-07,
+          0.00018853987749755302
+        ],
+        "richardson": [
+          3.37591471093499e-07,
+          0.00018853988766989084
+        ],
+        "half_minus_full_abs": [
+          5.599480704414003e-16,
+          3.0517013422564146e-11
+        ],
+        "relaxed_dr_dh_secants": [
+          0.0003744943321187447,
+          0.0003744943808864303
+        ]
+      },
+      "linear_h_C_resolution_mm": [
+        2.8244259896393545e-11,
+        2.8336293706130347e-08
+      ],
+      "proposed_h_C_step_mm": [
+        0.0003188104872354272,
+        -0.1167338693878791
+      ],
+      "parent": [
+        "e8c6791a6ab3b7a83bbf4fa9d6d5c5d5d26dbae4323c448aa72bcf0723744282",
+        "170cb4b0357b72c050cdd5ae1a3441bbb129a961a27b5b563544e448fc46f1a4",
+        0.00365,
+        6.76198212952455
+      ],
+      "source": "8191e57f28dc316d44b48b04afe84ea20386805544ba562a7bbf8a266c9adeb9",
+      "source_blocks": 328,
+      "fixed_section_D_sha256": "55fb8fb01c2fe791cbb83823a6c91d7bda606913c9e9e213665d82c83c372e42",
+      "radial_lift_sha256": "679974b9630409d1b1896557a7ebdf380a57ac9fe53baba2a37ba16da9c63f00",
+      "minimum_fixed_section_resolved": true,
+      "force_N_per_h_cubed": -2.2923953570775883,
+      "curvature_per_h_cubed": -0.3895676676650781
+    },
+    {
+      "state": "points/center-G3-02/G3/states/3935368aa885952ffac3d9ff410d9b21989756df7394d4a9fd554e012ee6acca.npz",
+      "npz_sha256": "3935368aa885952ffac3d9ff410d9b21989756df7394d4a9fd554e012ee6acca",
+      "x_sha256": "3e1f16d5c91506500c2b17479100762d8ae5df149ca0df965c07481bc553c76a",
+      "order": 3,
+      "h_mm": 0.0038722849999999996,
+      "C_mm": 6.682806065861639,
+      "energy_J": 1.2924104611617953e-08,
+      "r_N": -7.725366855963292e-08,
+      "relaxed_r_N": -7.725366861898621e-08,
+      "k_N_per_mm": -1.2769540721350291e-08,
+      "dr_dh_N_per_mm": 0.0004032406433536988,
+      "dk_dC_N_per_mm2": 3.436114079149336e-07,
+      "dk_dh_N_per_mm2": 0.00020161247283436977,
+      "fixed_lambda_min": 0.00047914746177253744,
+      "section_g_inf": 4.237356204479902e-16,
+      "source_force_error_N": 9.837721422110691e-15,
+      "physical_observables": {
+        "energy_J": 1.2924104611617953e-08,
+        "membrane_J": 2.1380682211785493e-09,
+        "bending_J": 1.0786036390439403e-08,
+        "mid_abs": 1.2978562452349706e-05,
+        "exterior_abs": 3.494596635463497e-05,
+        "interior_abs": 3.271446082517169e-05,
+        "actual_C_S_mm": [
+          6.682806065861639,
+          0.0
+        ],
+        "min_area_ratio": 0.9999871643917387,
+        "gauge_inf": 4.11448652926083e-13,
+        "registration_min_eigen_mm2": 1875.7444613495327
+      },
+      "physical_rank": {
+        "analytic_dr_dh": 0.0004032406433536988,
+        "dr_dh_secants": [
+          0.0004032407015072994,
+          0.00040324071402514936
+        ],
+        "dr_dh_observed_error": 7.067145057094298e-11,
+        "transverse_dr_dh": true,
+        "transverse_dk_dC": true,
+        "scaled_J_N": [
+          [
+            1.5614626946488774e-06,
+            -1.1463755843161882e-07
+          ],
+          [
+            7.0086820839616855e-06,
+            2.7693055422528712e-05
+          ]
+        ],
+        "scaled_singular_values_N": [
+          2.8567483730674545e-05,
+          1.5417924644779747e-06
+        ],
+        "scaled_condition": 18.528747797679124,
+        "scaled_observed_derivative_error_bound_N": 1.0786657582151098e-12,
+        "fold_rank_resolved": true
+      },
+      "actual_derivative_tests": {
+        "steps_C_h_mm": [
+          0.008977422205948897,
+          3.872285e-06
+        ],
+        "coarse": [
+          3.4361141258856453e-07,
+          0.00020161243436884105
+        ],
+        "half": [
+          3.4361140908334134e-07,
+          0.0002016124632179876
+        ],
+        "richardson": [
+          3.436114079149336e-07,
+          0.00020161247283436977
+        ],
+        "half_minus_full_abs": [
+          3.5052231884259125e-15,
+          2.884914654171719e-11
+        ],
+        "relaxed_dr_dh_secants": [
+          0.0004032407015072994,
+          0.00040324071402514936
+        ]
+      },
+      "linear_h_C_resolution_mm": [
+        2.4507428153541507e-11,
+        3.1605150684143726e-08
+      ],
+      "proposed_h_C_step_mm": [
+        0.0001892426417631291,
+        -0.07387454451601673
+      ],
+      "parent": [
+        "0490e45b3d85bf026dd0361e4fb6aa3eb38047fcfb09b826e9479011943b83ef",
+        "79aa1a04b6ca27982945dfd789592f9e57d3f625ecdbe7d6e6c12d1e01f53873",
+        0.0037595,
+        6.724102792243132
+      ],
+      "source": "62e738835fcb72c961552b3f925339c35289ad2aa528317761bcc2ac31cda01a",
+      "source_blocks": 328,
+      "fixed_section_D_sha256": "55fb8fb01c2fe791cbb83823a6c91d7bda606913c9e9e213665d82c83c372e42",
+      "radial_lift_sha256": "679974b9630409d1b1896557a7ebdf380a57ac9fe53baba2a37ba16da9c63f00",
+      "minimum_fixed_section_resolved": true,
+      "force_N_per_h_cubed": -1.3305070213272334,
+      "curvature_per_h_cubed": -0.2199243594847877
+    },
+    {
+      "state": "points/center-G3-03/G3/states/4fd4cdeca6a4f29d839edbd6a740133a055d8c297f538b5ad424480d77939ec2.npz",
+      "npz_sha256": "4fd4cdeca6a4f29d839edbd6a740133a055d8c297f538b5ad424480d77939ec2",
+      "x_sha256": "d4ff1857a09da2c42bd5dead73367d9e410782b8485841de5a99aba7b42cba19",
+      "order": 3,
+      "h_mm": 0.00398845355,
+      "C_mm": 6.637457413790517,
+      "energy_J": 1.398968637579894e-08,
+      "r_N": -2.8343461232205833e-08,
+      "relaxed_r_N": -2.8343461314080885e-08,
+      "k_N_per_mm": -4.267378101788567e-09,
+      "dr_dh_N_per_mm": 0.0004320217604389426,
+      "dk_dC_N_per_mm2": 3.489368889060042e-07,
+      "dk_dh_N_per_mm2": 0.0002152213674359778,
+      "fixed_lambda_min": 0.0004973772980891874,
+      "section_g_inf": 7.2070471807586885e-16,
+      "source_force_error_N": 1.1227639745792513e-14,
+      "physical_observables": {
+        "energy_J": 1.398968637579894e-08,
+        "membrane_J": 2.243697259554216e-09,
+        "bending_J": 1.1745989116244723e-08,
+        "mid_abs": 1.307302125212575e-05,
+        "exterior_abs": 3.583302981685288e-05,
+        "interior_abs": 3.35052531122247e-05,
+        "actual_C_S_mm": [
+          6.637457413790519,
+          8.881784197001252e-16
+        ],
+        "min_area_ratio": 0.9999871331362012,
+        "gauge_inf": 4.2654768606098514e-13,
+        "registration_min_eigen_mm2": 1876.1885964103074
+      },
+      "physical_rank": {
+        "analytic_dr_dh": 0.0004320217604389426,
+        "dr_dh_secants": [
+          0.00043202187209940744,
+          0.00043202185923301735
+        ],
+        "dr_dh_observed_error": 1.1166046483702258e-10,
+        "transverse_dr_dh": true,
+        "transverse_dk_dC": true,
+        "scaled_J_N": [
+          [
+            1.7230987240999502e-06,
+            -3.831005493217674e-08
+          ],
+          [
+            7.706223054819055e-06,
+            2.8122257820470786e-05
+          ]
+        ],
+        "scaled_singular_values_N": [
+          2.9162011694053647e-05,
+          1.6717863263100545e-06
+        ],
+        "scaled_condition": 17.443623766453257,
+        "scaled_observed_derivative_error_bound_N": 5.51552482127129e-13,
+        "fold_rank_resolved": true
+      },
+      "actual_derivative_tests": {
+        "steps_C_h_mm": [
+          0.008977422205948897,
+          3.98845355e-06
+        ],
+        "coarse": [
+          3.489368839556132e-07,
+          0.0002152213627466427
+        ],
+        "half": [
+          3.489368876684065e-07,
+          0.000215221366263644
+        ],
+        "richardson": [
+          3.489368889060042e-07,
+          0.0002152213674359778
+        ],
+        "half_minus_full_abs": [
+          3.712793270831789e-15,
+          3.5170013060713268e-12
+        ],
+        "relaxed_dr_dh_secants": [
+          0.00043202187209940744,
+          0.00043202185923301735
+        ]
+      },
+      "linear_h_C_resolution_mm": [
+        2.589950163822072e-11,
+        2.2845034315415152e-08
+      ],
+      "proposed_h_C_step_mm": [
+        6.532934262645288e-05,
+        -0.028064938570046466
+      ],
+      "parent": [
+        "3935368aa885952ffac3d9ff410d9b21989756df7394d4a9fd554e012ee6acca",
+        "3e1f16d5c91506500c2b17479100762d8ae5df149ca0df965c07481bc553c76a",
+        0.0038722849999999996,
+        6.682806065861639
+      ],
+      "source": "4e5c7f951a40c1f4571437d380976ad6c20b5d3bde266ad2e6d78f10d1fb5fad",
+      "source_blocks": 328,
+      "fixed_section_D_sha256": "55fb8fb01c2fe791cbb83823a6c91d7bda606913c9e9e213665d82c83c372e42",
+      "radial_lift_sha256": "679974b9630409d1b1896557a7ebdf380a57ac9fe53baba2a37ba16da9c63f00",
+      "minimum_fixed_section_resolved": true,
+      "force_N_per_h_cubed": -0.4467239838597465,
+      "curvature_per_h_cubed": -0.06725855128074183
+    }
+  ],
+  "centers": {},
+  "local_fold_h_mm": null,
+  "converged_critical_h_mm": null,
+  "original_input": {
+    "path": "recovered_interior.json",
+    "bytes": 1822,
+    "sha256": "0d6a6a7fff27b182cba42a40a1517b5c4126b0741dfc959452b87607178c5d1a",
+    "starting_h_mm": 0.00365,
+    "starting_C_mm": 6.76198212952455,
+    "full_section": {
+      "completed_blocks": 556,
+      "contract_sha256": "7e9fe4d1a4efc859540e51b08741dfda0f06b92dcd775b7ebc179cde4c90d5b0",
+      "index_sha256": "3e8ff3e40cc6884dc905253c9f7540667dc5977f6b46fc70af957eff3624117c",
+      "resumed_blocks": 0
+    },
+    "saddle_state": "b10f869ddaa3535920a232cb878621fb2a9126b3459f9a9cb75170ae4e8e971e"
+  },
+  "status": "partial_source",
+  "report": {
+    "path": "connected_fold.json",
+    "bytes": 20103,
+    "sha256": "b884114f5ef4d600d4f4982c5168e2facaf497bd375b5f03b794ba4f78669af1"
+  },
+  "stage": null,
+  "side_validation_complete": false,
+  "displacement_space_convergence_verified": false,
+  "source_cursors": [
+    {
+      "path": "points/center-G3-01/G3/progress.json",
+      "sha256": "c26d725e0aa86b8eee3401270f95798e8bd3a889fdd0b71efd163c8f38dff92b",
+      "status": "solved",
+      "order": 3,
+      "h_mm": 0.0037595,
+      "C_mm": 6.724102792243132,
+      "x_sha256": "79aa1a04b6ca27982945dfd789592f9e57d3f625ecdbe7d6e6c12d1e01f53873",
+      "parent": {
+        "C_mm": 6.76198212952455,
+        "incoming_h_mm": 0.00365,
+        "predicted_C_mm": 6.724102792243132,
+        "state": "47464102611/1/fold-a30-K81-M9-plus24-h00365-two-real-sections-and-conditional-third/15913523988/eb465c55ed31a3980aa1f166153eea06bf7f7dee5731fb188a916d64ff7a45b2/points/middle/G5/states/e8c6791a6ab3b7a83bbf4fa9d6d5c5d5d26dbae4323c448aa72bcf0723744282.npz",
+        "state_sha256": "e8c6791a6ab3b7a83bbf4fa9d6d5c5d5d26dbae4323c448aa72bcf0723744282",
+        "x_sha256": "170cb4b0357b72c050cdd5ae1a3441bbb129a961a27b5b563544e448fc46f1a4"
+      },
+      "checkpoint": "points/center-G3-01/G3/states/0490e45b3d85bf026dd0361e4fb6aa3eb38047fcfb09b826e9479011943b83ef.npz",
+      "checkpoint_sha256": "0490e45b3d85bf026dd0361e4fb6aa3eb38047fcfb09b826e9479011943b83ef"
+    },
+    {
+      "path": "points/center-G3-01/G3/states/blocks/directional_derivatives/index.json",
+      "sha256": "d82df5ca1ba7fc7c9b9cb91870199f0882f77f1103d5bcd4444bb8967794e913",
+      "contract": "800537cd497d53ece4242e53203a63030d3722d94295cc5fa76716829bd302cd",
+      "completed": 328,
+      "total": 328
+    },
+    {
+      "path": "points/center-G3-01/G3/states/blocks/fast_inner_eg_8fb3ebff14ed01f80fd51896943c0d29ea70b0ad03122fb25428e9f1a572e076/index.json",
+      "sha256": "b718a40d653bcceadb1e9b0869dc625ba44cc064b715d5be15a6bbde41072574",
+      "contract": "3c47c9d3672a77678e5c8ecec1d5fd90cc29dacc522cc619004b5b36920fd0e8",
+      "completed": 328,
+      "total": 328
+    },
+    {
+      "path": "points/center-G3-01/G3/states/blocks/full_section/index.json",
+      "sha256": "8191e57f28dc316d44b48b04afe84ea20386805544ba562a7bbf8a266c9adeb9",
+      "contract": "b29e1392140e0ba49d35041cbd748a8291e2bcbd13e0ce77a5eec420c23d0336",
+      "completed": 328,
+      "total": 328
+    },
+    {
+      "path": "points/center-G3-01/G3/states/blocks/line/index.json",
+      "sha256": "d97f19e9af6b2e33319434335fd1cc21e15dd72eae800c84b9d09286e0ae7b0e",
+      "contract": "c814c022c125ca9e4918b1e6031e5e17c63a1003cc00323373886c7f8ddb6779",
+      "completed": 328,
+      "total": 328
+    },
+    {
+      "path": "points/center-G3-02/G3/progress.json",
+      "sha256": "4678a337aa54cc3f51eabfefe4abe724978e504d094e9300b8714baa1d591d98",
+      "status": "solved",
+      "order": 3,
+      "h_mm": 0.0038722849999999996,
+      "C_mm": 6.682806065861639,
+      "x_sha256": "3e1f16d5c91506500c2b17479100762d8ae5df149ca0df965c07481bc553c76a",
+      "parent": {
+        "C_mm": 6.724102792243132,
+        "incoming_h_mm": 0.0037595,
+        "predicted_C_mm": 6.682806065861639,
+        "state": "points/center-G3-01/G3/states/0490e45b3d85bf026dd0361e4fb6aa3eb38047fcfb09b826e9479011943b83ef.npz",
+        "state_sha256": "0490e45b3d85bf026dd0361e4fb6aa3eb38047fcfb09b826e9479011943b83ef",
+        "x_sha256": "79aa1a04b6ca27982945dfd789592f9e57d3f625ecdbe7d6e6c12d1e01f53873"
+      },
+      "checkpoint": "points/center-G3-02/G3/states/3935368aa885952ffac3d9ff410d9b21989756df7394d4a9fd554e012ee6acca.npz",
+      "checkpoint_sha256": "3935368aa885952ffac3d9ff410d9b21989756df7394d4a9fd554e012ee6acca"
+    },
+    {
+      "path": "points/center-G3-02/G3/states/blocks/directional_derivatives/index.json",
+      "sha256": "4546a5a00d44d4e929db99f4d22ecab09d9d50f10de7cdf33c1f5cf80d59ad5e",
+      "contract": "16f481ce716a82c75e73183ca922d748b2b2f75250080e1446229327ce88c210",
+      "completed": 328,
+      "total": 328
+    },
+    {
+      "path": "points/center-G3-02/G3/states/blocks/fast_inner_eg_8fb3ebff14ed01f80fd51896943c0d29ea70b0ad03122fb25428e9f1a572e076/index.json",
+      "sha256": "08ecefec3649b6f6331b5524fa64225df804888582008826b4e95d4fe01829d9",
+      "contract": "c9c9bb83f36cd466712f01045e93317190c34f513fe8bd35b216a4052e38c2ec",
+      "completed": 328,
+      "total": 328
+    },
+    {
+      "path": "points/center-G3-02/G3/states/blocks/full_section/index.json",
+      "sha256": "62e738835fcb72c961552b3f925339c35289ad2aa528317761bcc2ac31cda01a",
+      "contract": "7bdd552b17eff0e4981d7dfcaa32415deb080f4dd262fe04786c8373174812eb",
+      "completed": 328,
+      "total": 328
+    },
+    {
+      "path": "points/center-G3-02/G3/states/blocks/line/index.json",
+      "sha256": "743a87b6fbc57aa36c794d042b1aa197ab77a83633174deb512f5925389390a0",
+      "contract": "73ac15002fac890f0afb69e435838730e7c09de10a53067e7e1c675db21d3561",
+      "completed": 328,
+      "total": 328
+    },
+    {
+      "path": "points/center-G3-03/G3/progress.json",
+      "sha256": "4830213f285f5a670abfbd53e4739447df2145f252245cfb1e499b7a0b4d6503",
+      "status": "solved",
+      "order": 3,
+      "h_mm": 0.00398845355,
+      "C_mm": 6.637457413790517,
+      "x_sha256": "d4ff1857a09da2c42bd5dead73367d9e410782b8485841de5a99aba7b42cba19",
+      "parent": {
+        "C_mm": 6.682806065861639,
+        "incoming_h_mm": 0.0038722849999999996,
+        "predicted_C_mm": 6.637457413790517,
+        "state": "points/center-G3-02/G3/states/3935368aa885952ffac3d9ff410d9b21989756df7394d4a9fd554e012ee6acca.npz",
+        "state_sha256": "3935368aa885952ffac3d9ff410d9b21989756df7394d4a9fd554e012ee6acca",
+        "x_sha256": "3e1f16d5c91506500c2b17479100762d8ae5df149ca0df965c07481bc553c76a"
+      },
+      "checkpoint": "points/center-G3-03/G3/states/4fd4cdeca6a4f29d839edbd6a740133a055d8c297f538b5ad424480d77939ec2.npz",
+      "checkpoint_sha256": "4fd4cdeca6a4f29d839edbd6a740133a055d8c297f538b5ad424480d77939ec2"
+    },
+    {
+      "path": "points/center-G3-03/G3/states/blocks/directional_derivatives/index.json",
+      "sha256": "2beb68ab7fe6e45372cd366b2173930176545a951ca5976462887db8e6c8cb3e",
+      "contract": "36d08d2c503bb39656582e89aee9c22a9941c80add6ba69c27e83e2f1c5abff7",
+      "completed": 328,
+      "total": 328
+    },
+    {
+      "path": "points/center-G3-03/G3/states/blocks/fast_inner_eg_8fb3ebff14ed01f80fd51896943c0d29ea70b0ad03122fb25428e9f1a572e076/index.json",
+      "sha256": "5b9e2733b2efebc80e1ab5b1ce177ebca2d1c548a7a44f81d195b8f8916d510c",
+      "contract": "4d96099288217176e6dc7df902c174c326e4158163fabe525baaa80900c4c4de",
+      "completed": 328,
+      "total": 328
+    },
+    {
+      "path": "points/center-G3-03/G3/states/blocks/full_section/index.json",
+      "sha256": "4e5c7f951a40c1f4571437d380976ad6c20b5d3bde266ad2e6d78f10d1fb5fad",
+      "contract": "0cd402811d8b22cfcfd1f0c2fcc449c6f4b99aa3f026765ab647758e48192edb",
+      "completed": 328,
+      "total": 328
+    },
+    {
+      "path": "points/center-G3-03/G3/states/blocks/line/index.json",
+      "sha256": "5770099e98351febb2a3bd2799382753a545e1c5a5f8558004ec6b20d0887f4f",
+      "contract": "e49dad8fe095754afa17df5c6c69c0fe3f95eb974ecb3c905ebfcd9ed0553d8a",
+      "completed": 328,
+      "total": 328
+    },
+    {
+      "path": "points/center-G3-04/G3/progress.json",
+      "sha256": "2362e8d3fbc1e4df86cb36928ffea9d34427e72a0e92107604eb67aa1bd75223",
+      "status": "assembling_source_section",
+      "order": 3,
+      "h_mm": 0.0040537828926264525,
+      "C_mm": 6.609392475220471,
+      "x_sha256": "58b89fdb99c3799c91186cc38f8ec873ff08231cf1988950c26da27c03c5ce68",
+      "parent": {
+        "C_mm": 6.637457413790517,
+        "incoming_h_mm": 0.00398845355,
+        "predicted_C_mm": 6.609392475220471,
+        "state": "points/center-G3-03/G3/states/4fd4cdeca6a4f29d839edbd6a740133a055d8c297f538b5ad424480d77939ec2.npz",
+        "state_sha256": "4fd4cdeca6a4f29d839edbd6a740133a055d8c297f538b5ad424480d77939ec2",
+        "x_sha256": "d4ff1857a09da2c42bd5dead73367d9e410782b8485841de5a99aba7b42cba19"
+      },
+      "checkpoint": "points/center-G3-04/G3/states/43baf919257d98dd9c3576e84a9723b647130b401e21c3f5b75eb5e1fdedf5fb.npz",
+      "checkpoint_sha256": "43baf919257d98dd9c3576e84a9723b647130b401e21c3f5b75eb5e1fdedf5fb"
+    },
+    {
+      "path": "points/center-G3-04/G3/states/blocks/fast_inner_eg_8fb3ebff14ed01f80fd51896943c0d29ea70b0ad03122fb25428e9f1a572e076/index.json",
+      "sha256": "9f419f1006cceb23284a3a5c0b0faa90e86c563c6de86f79dd508559a786c711",
+      "contract": "165d891e58151c4a909de21b77fe68b270aae62ed1f362e9302716df7ec1f06b",
+      "completed": 328,
+      "total": 328
+    },
+    {
+      "path": "points/center-G3-04/G3/states/blocks/full_section/index.json",
+      "sha256": "517f2ff757ddde4c5e73e98d73ce1b206e44b4af27d6a4cf5475a6a96c8abd31",
+      "contract": "ea2e7d0797187601188e4b5f5550b97cda9a40b6051c36fc264d0b319fbf0186",
+      "completed": 50,
+      "total": 328
+    },
+    {
+      "path": "points/original_interior/G5/states/blocks/directional_derivatives/index.json",
+      "sha256": "2085728b5cb3047fb2d39270d9d3c3926a0e89dfc1f9d1643b4229a8a688d519",
+      "contract": "0f3f2760810c2d6495e9ca29886bd95ae7f88a43e359265e5fc5bdbb2481ff52",
+      "completed": 556,
+      "total": 556
+    }
+  ],
+  "incomplete.json": {
+    "path": "incomplete.json",
+    "bytes": 100,
+    "sha256": "c2bbd164b5101c69409d3550d05a3e05daeb0e4b3f6d17246f4684374b0aa982",
+    "contents": {
+      "status": "time_budget",
+      "reason": "Time budget ended; continue from the last stored field"
+    }
+  }
+}
