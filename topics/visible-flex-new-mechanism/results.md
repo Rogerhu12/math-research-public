@@ -12,6 +12,8 @@
 
 ## 新增结论
 
+- [Seventeen physical outer bridges at the raised and lowered poles](results/R939-seventeen-direct-physical-outer-bridges-at-the-raised-initial-and-lowered-final-poles-preserve-convex-sections-and-exhibit-a-terminal-two-point-obstruction.md) All measured horizontal radii stay positive. The terminal free-to-free inward ball penetration is .110854, with independent material stretch eigenvalues .2688 through 3.5355.
+
 - [Hard size and normal-tube budgets for the 1.39 to 1.27 pole motion](results/R939-the-translated-initial-spindle-and-the-lower-terminal-pole-meet-the-hard-size-width-material-motion-and-signed-tube-budgets.md) The two genuine moving caps and the protected extended shoulders fit their strict hard budgets. Width and initial size of the remaining annuli would give simultaneous material and unmarked displacement.
 
 - [Two signed physical turns exclude the lowered wide pose](results/R939-both-physical-curvature-signs-bound-every-upward-weak-mirror-and-exclude-the-lowered-wide-pole-even-with-a-free-two-dimensional-metric.md) Directed width and turn bounds give $H_1<1.186966$ for $H_0=1.30$ and quantify four newly translated initial disks.
