@@ -1,0 +1,20 @@
+{
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/D150_actual_half_fields_at_zero_and_ninety_native_phase_midpoints_4f20805d.json",
+    "--plan-sha",
+    "af2e3ec6e3d6e91cebbdeb68b9b3344d4454b413fe8657aec64b8470a72bf4d6",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "265"
+  ],
+  "name": "D150-own-zero-and-ninety-fixed-half-material-midpoints",
+  "script": "amplitude_D150_actual_half_fields_at_zero_and_ninety_native_phase_midpoints_4f20805d.py"
+}

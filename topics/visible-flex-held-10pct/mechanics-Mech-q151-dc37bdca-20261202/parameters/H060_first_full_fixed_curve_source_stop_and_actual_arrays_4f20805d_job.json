@@ -1,0 +1,14 @@
+{
+  "name": "H060-read-original-fixed30-source-cursors-and-stopping-control",
+  "script": "read_H060_first_full_fixed_curve_source_stop_and_actual_arrays_4f20805d.py",
+  "args": [
+    "--registration",
+    "parameters/H060_first_full_fixed_curve_source_stop_and_actual_arrays_4f20805d.json",
+    "--sha256",
+    "9df5b11f50c4d7fe35f40959064b00da77359a1f0e6fe12f5cfe8d3e4f3f5d38",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

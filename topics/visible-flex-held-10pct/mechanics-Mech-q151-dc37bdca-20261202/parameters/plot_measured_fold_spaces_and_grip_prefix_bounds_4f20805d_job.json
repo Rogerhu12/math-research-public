@@ -1,0 +1,12 @@
+{
+  "name": "plot-measured-45-and-90-degree-fold-spaces-and-151-accepted-grip-load-bounds",
+  "script": "plot_measured_fold_spaces_and_grip_prefix_bounds_4f20805d.py",
+  "args": [
+    "--out",
+    "{out}",
+    "--registration",
+    "parameters/plot_measured_fold_spaces_and_grip_prefix_bounds_4f20805d.json",
+    "--sha256",
+    "77477366d88e6212d8d9b180ed184b819246904bcb66cfc3c2d0ccd9f221a996"
+  ]
+}

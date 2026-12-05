@@ -1,0 +1,643 @@
+{
+  "schema": "q151-superseded-original-coarse-readback-candidates-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "873ff642c37d335a775f64b035b49e1f4b04e054",
+  "scope": "Older first-generation held and K17/K25 free-orientation postprocessing arrays. The original cycle/amplitude data, states, input controls, producer receipts, readable summaries and curves are retained. Exact original compressed bytes, including any columns absent from a CSV, remain retrievable from Git.",
+  "files_columns": [
+    "original_gzip",
+    "bytes",
+    "git_blob",
+    "retained_original_outputs"
+  ],
+  "retained_columns": [
+    "filename",
+    "bytes",
+    "git_blob"
+  ],
+  "cases": {
+    "46926975423/extension-1-contact-h040-compliant-free-L2": {
+      "identity": [
+        "contact_run.json",
+        1932,
+        "e86e441d5a92b8459eb31c52ac812fef154e659c"
+      ],
+      "files": [
+        [
+          "readback.json.gz",
+          294865,
+          "f4660ba56643b14441a79fcc9ffce8ab87fb36c8",
+          [
+            [
+              "cycle.json",
+              581730,
+              "c6105ff1a0bc08ab2197c4d017e2cb6b375fd73c"
+            ]
+          ]
+        ]
+      ]
+    },
+    "46926975423/extension-1-contact-h040-compliant-sync-L2": {
+      "identity": [
+        "contact_run.json",
+        1932,
+        "7e0f1c59f6081592e2be93ea338a8f419df10a2f"
+      ],
+      "files": [
+        [
+          "readback.json.gz",
+          281815,
+          "178a9317ab690cac60c798e7605d9a87c2721927",
+          [
+            [
+              "cycle.json",
+              584622,
+              "a82e1b4df39fb4acee98a558a96626c1c052e1ac"
+            ]
+          ]
+        ]
+      ]
+    },
+    "46926975423/extension-1-contact-h060-compliant-free-L2": {
+      "identity": [
+        "contact_run.json",
+        1931,
+        "d7aaccb8ec53a5f578b8dba63ade82b47417fa32"
+      ],
+      "files": [
+        [
+          "readback.json.gz",
+          288827,
+          "e63e959a7b7515d62720578a29fc4321a9566b65",
+          [
+            [
+              "cycle.json",
+              575461,
+              "d388083f5a13d3958e9fe0352ba86c6e58df7d87"
+            ]
+          ]
+        ]
+      ]
+    },
+    "46926975423/extension-1-contact-h060-compliant-sync-L2": {
+      "identity": [
+        "contact_run.json",
+        1932,
+        "ecafd740735bb5eeb72ac9974b5ae28622389e11"
+      ],
+      "files": [
+        [
+          "readback.json.gz",
+          286401,
+          "d4cb5220ba2f7f0a747aa5ba7e90e86c385854b7",
+          [
+            [
+              "cycle.json",
+              582618,
+              "3256dfd0a59cead8287df6f8f9e602f9f461ba8d"
+            ]
+          ]
+        ]
+      ]
+    },
+    "46926975423/extension-1-contact-h080-compliant-free-L2": {
+      "identity": [
+        "contact_run.json",
+        1931,
+        "3e805d6f6666e96bc46761ff72923e40adb20540"
+      ],
+      "files": [
+        [
+          "readback.json.gz",
+          270028,
+          "93635557db12f1c422e0cad88effa6a2aaa42569",
+          [
+            [
+              "cycle.json",
+              573920,
+              "fa5d903faede9970ed33215736aa35bab95ff95a"
+            ]
+          ]
+        ]
+      ]
+    },
+    "46926975423/extension-1-contact-h080-compliant-sync-L2": {
+      "identity": [
+        "contact_run.json",
+        1931,
+        "52e1f5f1c0595ce662a395e647a97b41848c4284"
+      ],
+      "files": [
+        [
+          "readback.json.gz",
+          277449,
+          "0392956bfe2b239d24d1730aebfd9f56d1636849",
+          [
+            [
+              "cycle.json",
+              576117,
+              "6443c2efe2d715c871cceeaf27faff816e5cb37e"
+            ]
+          ]
+        ]
+      ]
+    },
+    "46926975423/extension-1-contact-h080-fixed-free-L2": {
+      "identity": [
+        "contact_run.json",
+        1927,
+        "6f91a3fef1b89472b4c2205a4d358b3e0ce12f98"
+      ],
+      "files": [
+        [
+          "readback.json.gz",
+          288211,
+          "67e8db2238a1ffb197a20fe39021fdc8ea945e20",
+          [
+            [
+              "cycle.json",
+              564251,
+              "870d95d61c4fd2dadfb8692590eb665b72d44fca"
+            ]
+          ]
+        ]
+      ]
+    },
+    "46931697963/extension-1-free-all-D150-h060-K17": {
+      "identity": [
+        "free_paths_run.json",
+        1303,
+        "4f82265f124ffb97b0915e37c717c6b363bccbba"
+      ],
+      "files": [
+        [
+          "4f20805d-amplitude-D150-h0.6-s48u128k17m5-a0_30_45_60_90-n24-readback.json.gz",
+          164267,
+          "1f109546b20c602d89212150d7d5471fc170b3a1",
+          [
+            [
+              "4f20805d-amplitude-D150-h0.6-s48u128k17m5-a0_30_45_60_90-n24.csv",
+              154755,
+              "2f9484f903aa79b4e77412049dcac837b5c52c90"
+            ],
+            [
+              "4f20805d-amplitude-D150-h0.6-s48u128k17m5-a0_30_45_60_90-n24.json",
+              321979,
+              "1d89eb485080cfa9392b4072423fcfd759c2f336"
+            ]
+          ]
+        ],
+        [
+          "4f20805d-cycle-D150-h0.6-s48u128k17m5-step5-readback.json.gz",
+          43640,
+          "70a42d574c519ca8c48f2fa0e9afd7ecc3b7fc33",
+          [
+            [
+              "4f20805d-cycle-D150-h0.6-s48u128k17m5-step5.csv",
+              45088,
+              "8780dbf74dfe842612deb7d3fa1336dd42570afb"
+            ],
+            [
+              "4f20805d-cycle-D150-h0.6-s48u128k17m5-step5.json",
+              95440,
+              "b5ae5039cc55cf6f5f178aa217cc630670792dfa"
+            ]
+          ]
+        ]
+      ]
+    },
+    "46931697963/extension-1-free-all-D150-h060-K25": {
+      "identity": [
+        "free_paths_run.json",
+        1308,
+        "3a0e1187f55b3f8d8cfed9798c623f163d2ad8d3"
+      ],
+      "files": [
+        [
+          "4f20805d-amplitude-D150-h0.6-s64u128k25m5-a0_30_45_60_90-n24-readback.json.gz",
+          157380,
+          "d05e172774c4b1429fed3ba2536bc10b30e3d4ae",
+          [
+            [
+              "4f20805d-amplitude-D150-h0.6-s64u128k25m5-a0_30_45_60_90-n24.csv",
+              155176,
+              "7aee46456dd2a610a5d5f1daa17b53f1b5f8103e"
+            ]
+          ]
+        ],
+        [
+          "4f20805d-cycle-D150-h0.6-s64u128k25m5-step2.5-readback.json.gz",
+          80000,
+          "152a346d7ee18895be2fb044268ca272183c9dba",
+          [
+            [
+              "4f20805d-cycle-D150-h0.6-s64u128k25m5-step2.5.csv",
+              87337,
+              "0d5b825b15cd7fdaa572f8f612e265ebac427fb1"
+            ]
+          ]
+        ]
+      ]
+    },
+    "46931697963/extension-1-free-all-H150-h010-K17": {
+      "identity": [
+        "free_paths_run.json",
+        1303,
+        "32e7bc628cc8dde343617eaefdb184e6c6286db2"
+      ],
+      "files": [
+        [
+          "4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24-readback.json.gz",
+          169107,
+          "6348b3e1f9e4ba1762a303d5d5f4ab1066976d7e",
+          [
+            [
+              "4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24.csv",
+              157921,
+              "37cc67129cc06632b9002194b2f17cf255597357"
+            ],
+            [
+              "4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24.json",
+              325130,
+              "30744c70a62cb95b4fbab6a298ae4d384ce3bcfd"
+            ]
+          ]
+        ],
+        [
+          "4f20805d-cycle-H150-h0.1-s48u128k17m5-step5-readback.json.gz",
+          41510,
+          "e7417c0bce60502012a613f72f7e2144fe3c0986",
+          [
+            [
+              "4f20805d-cycle-H150-h0.1-s48u128k17m5-step5.csv",
+              46595,
+              "a488184448a7b079516957aec19d158c7fdf17cf"
+            ],
+            [
+              "4f20805d-cycle-H150-h0.1-s48u128k17m5-step5.json",
+              96876,
+              "f4a818e0f7cf18f891fc057edc03bd0d54122d96"
+            ]
+          ]
+        ]
+      ]
+    },
+    "46931697963/extension-1-free-all-H150-h010-K25": {
+      "identity": [
+        "free_paths_run.json",
+        1308,
+        "08dc987b5a2ebf083f6d3718c70fd1393847b4bd"
+      ],
+      "files": [
+        [
+          "4f20805d-amplitude-H150-h0.1-s64u128k25m5-a0_30_45_60_90-n24-readback.json.gz",
+          163624,
+          "6c1b4e21c343accfe0bc04b94f0b117317e25c6b",
+          [
+            [
+              "4f20805d-amplitude-H150-h0.1-s64u128k25m5-a0_30_45_60_90-n24.csv",
+              158172,
+              "f0a7fd5e689d07a9d9395beb3014088b21fcb0b7"
+            ]
+          ]
+        ],
+        [
+          "4f20805d-cycle-H150-h0.1-s64u128k25m5-step2.5-readback.json.gz",
+          77969,
+          "df628ba2eb8264ce0a19aac4546fa80cc193f1f3",
+          [
+            [
+              "4f20805d-cycle-H150-h0.1-s64u128k25m5-step2.5.csv",
+              88825,
+              "3a4a817503ac3bd22dccb9086d7c4714870d8998"
+            ]
+          ]
+        ]
+      ]
+    },
+    "46931697963/extension-1-free-all-H150-h020-K17": {
+      "identity": [
+        "free_paths_run.json",
+        1303,
+        "90340f347720fd4085a68b1a2df77699c919f5b1"
+      ],
+      "files": [
+        [
+          "4f20805d-amplitude-H150-h0.2-s48u128k17m5-a0_30_45_60_90-n24-readback.json.gz",
+          168256,
+          "f1508adb0eaffd50e97671ce9cac2ee569cb1c56",
+          [
+            [
+              "4f20805d-amplitude-H150-h0.2-s48u128k17m5-a0_30_45_60_90-n24.csv",
+              156929,
+              "b3b97caddfaa84f0a51f2e7be5504feaefc4afe8"
+            ],
+            [
+              "4f20805d-amplitude-H150-h0.2-s48u128k17m5-a0_30_45_60_90-n24.json",
+              324146,
+              "a0adc2765b099daa410a9a2d61f6728281147115"
+            ]
+          ]
+        ],
+        [
+          "4f20805d-cycle-H150-h0.2-s48u128k17m5-step5-readback.json.gz",
+          40964,
+          "b761c5ca787c8a4f7ad42aa2a281a0a1fe69a1ad",
+          [
+            [
+              "4f20805d-cycle-H150-h0.2-s48u128k17m5-step5.csv",
+              45910,
+              "3a08f9711b76deeec6441e8aaa08c0d4f009fd14"
+            ],
+            [
+              "4f20805d-cycle-H150-h0.2-s48u128k17m5-step5.json",
+              96239,
+              "d335816f93bb6509eac313a9dc27cd5ec3cd9535"
+            ]
+          ]
+        ]
+      ]
+    },
+    "46931697963/extension-1-free-all-H150-h020-K25": {
+      "identity": [
+        "free_paths_run.json",
+        1308,
+        "3454fcd6b47821bfaa5bbc053a134fdf2df3d5c5"
+      ],
+      "files": [
+        [
+          "4f20805d-amplitude-H150-h0.2-s64u128k25m5-a0_30_45_60_90-n24-readback.json.gz",
+          161415,
+          "340415e80cf5f477578f533255316b4238cccde8",
+          [
+            [
+              "4f20805d-amplitude-H150-h0.2-s64u128k25m5-a0_30_45_60_90-n24.csv",
+              157815,
+              "7254fbcad0de8f961551b0dde28837a1b6520793"
+            ]
+          ]
+        ],
+        [
+          "4f20805d-cycle-H150-h0.2-s64u128k25m5-step2.5-readback.json.gz",
+          81298,
+          "52fc6f0c85b3eb2de14cdfc1aeffad2a91475e78",
+          [
+            [
+              "4f20805d-cycle-H150-h0.2-s64u128k25m5-step2.5.csv",
+              87842,
+              "ef1f5aa20c9ffa2f7bafc2bc88bc07475ead9919"
+            ]
+          ]
+        ]
+      ]
+    },
+    "46931697963/extension-1-free-all-H150-h040-K17": {
+      "identity": [
+        "free_paths_run.json",
+        1303,
+        "169921af1a084134b21f6616b58278f58668caae"
+      ],
+      "files": [
+        [
+          "4f20805d-amplitude-H150-h0.4-s48u128k17m5-a0_30_45_60_90-n24-readback.json.gz",
+          166526,
+          "35d4d773558a6c80de517922cf7bc151ab227c7f",
+          [
+            [
+              "4f20805d-amplitude-H150-h0.4-s48u128k17m5-a0_30_45_60_90-n24.csv",
+              155992,
+              "1edc93fc2e41a137c1f864913735f6208fd457ed"
+            ],
+            [
+              "4f20805d-amplitude-H150-h0.4-s48u128k17m5-a0_30_45_60_90-n24.json",
+              323213,
+              "88d5995c5303fb58ae42db69c796fb31dfed8ed1"
+            ]
+          ]
+        ],
+        [
+          "4f20805d-cycle-H150-h0.4-s48u128k17m5-step5-readback.json.gz",
+          42915,
+          "ebb10ca93ed0c2390016213bfa01647bbcd0c0b3",
+          [
+            [
+              "4f20805d-cycle-H150-h0.4-s48u128k17m5-step5.csv",
+              45622,
+              "da3df1ba27c804aadbed9e9a866fdabb75b1dae4"
+            ],
+            [
+              "4f20805d-cycle-H150-h0.4-s48u128k17m5-step5.json",
+              96019,
+              "83d0099f4fd0efbbc05a80724cb57119836f49a6"
+            ]
+          ]
+        ]
+      ]
+    },
+    "46931697963/extension-1-free-all-H150-h040-K25": {
+      "identity": [
+        "free_paths_run.json",
+        1308,
+        "2beff7af7edfa88c2358cc2c2a4eb4a6c7848595"
+      ],
+      "files": [
+        [
+          "4f20805d-amplitude-H150-h0.4-s64u128k25m5-a0_30_45_60_90-n24-readback.json.gz",
+          158632,
+          "12397cb805b9c84f474f652b55e867fb2b2f93b9",
+          [
+            [
+              "4f20805d-amplitude-H150-h0.4-s64u128k25m5-a0_30_45_60_90-n24.csv",
+              156200,
+              "8302cd9abdaa31b338d9c4bca100776d7c628d57"
+            ]
+          ]
+        ],
+        [
+          "4f20805d-cycle-H150-h0.4-s64u128k25m5-step2.5-readback.json.gz",
+          82205,
+          "78728f1815a338b6aed576a55f3a4a6d5808bc08",
+          [
+            [
+              "4f20805d-cycle-H150-h0.4-s64u128k25m5-step2.5.csv",
+              87684,
+              "f0260cfbd5ef0894a474981412f904f36db8ac3f"
+            ]
+          ]
+        ]
+      ]
+    },
+    "46931697963/extension-1-free-all-H150-h060-K17": {
+      "identity": [
+        "free_paths_run.json",
+        1303,
+        "1788cb756bbe5a652d83b97179fb737d410984f5"
+      ],
+      "files": [
+        [
+          "4f20805d-amplitude-H150-h0.6-s48u128k17m5-a0_30_45_60_90-n24-readback.json.gz",
+          165434,
+          "cd5ca33570e9c17b0bc8e317aada33fa3e9cf43f",
+          [
+            [
+              "4f20805d-amplitude-H150-h0.6-s48u128k17m5-a0_30_45_60_90-n24.csv",
+              155222,
+              "71f340fa819062bfdd0bfe7957ced44c75a660b3"
+            ],
+            [
+              "4f20805d-amplitude-H150-h0.6-s48u128k17m5-a0_30_45_60_90-n24.json",
+              322439,
+              "b6ae96fab1cc12918fd5736405c3d29d6ef41b4a"
+            ]
+          ]
+        ],
+        [
+          "4f20805d-cycle-H150-h0.6-s48u128k17m5-step5-readback.json.gz",
+          44718,
+          "f4571e9ad15a43c358ef3054f37e6e5cb7feb39b",
+          [
+            [
+              "4f20805d-cycle-H150-h0.6-s48u128k17m5-step5.csv",
+              45111,
+              "4e768ac512c96c67eb7bdd250f744ee922b00114"
+            ],
+            [
+              "4f20805d-cycle-H150-h0.6-s48u128k17m5-step5.json",
+              95464,
+              "302ab5c65a2944307a4dd01202b0e6bf5a6780cc"
+            ]
+          ]
+        ]
+      ]
+    },
+    "46931697963/extension-1-free-all-H150-h060-K25": {
+      "identity": [
+        "free_paths_run.json",
+        1308,
+        "6fa93d4ec39d92551edcf02f9398d16d46be3181"
+      ],
+      "files": [
+        [
+          "4f20805d-amplitude-H150-h0.6-s64u128k25m5-a0_30_45_60_90-n24-readback.json.gz",
+          158011,
+          "fe5d7d9ef8fafabafbd810410c24a0871656b4b2",
+          [
+            [
+              "4f20805d-amplitude-H150-h0.6-s64u128k25m5-a0_30_45_60_90-n24.csv",
+              154628,
+              "a2113feb7ea9bba00e5f017ef847bbdfff902787"
+            ]
+          ]
+        ],
+        [
+          "4f20805d-cycle-H150-h0.6-s64u128k25m5-step2.5-readback.json.gz",
+          79376,
+          "7f88e7b012385919a9525e2ada1c07609e98f84a",
+          [
+            [
+              "4f20805d-cycle-H150-h0.6-s64u128k25m5-step2.5.csv",
+              86487,
+              "b2f76521dd121d5050b73f7d679136c44daa3155"
+            ]
+          ]
+        ]
+      ]
+    },
+    "46931697963/extension-1-free-all-H150-h080-K17": {
+      "identity": [
+        "free_paths_run.json",
+        1303,
+        "2abcfff565568456142b74afdadb9d6bf4a5d454"
+      ],
+      "files": [
+        [
+          "4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24-readback.json.gz",
+          164523,
+          "0c9a891455101a5e72688922a32a1d7284b96b5b",
+          [
+            [
+              "4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24.csv",
+              154487,
+              "e98ef6c626f8415b5e8eac925247fab7c9857d1f"
+            ],
+            [
+              "4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24.json",
+              321696,
+              "d8694323998cac40ee58cd4c5bc22b776c470e48"
+            ]
+          ]
+        ],
+        [
+          "4f20805d-cycle-H150-h0.8-s48u128k17m5-step5-readback.json.gz",
+          45261,
+          "5d4b7e2f880eed5cacc914ea2083e489ef8b25bd",
+          [
+            [
+              "4f20805d-cycle-H150-h0.8-s48u128k17m5-step5.csv",
+              44945,
+              "1ee22b25ecba3719c333afc35ac944805388553e"
+            ],
+            [
+              "4f20805d-cycle-H150-h0.8-s48u128k17m5-step5.json",
+              95290,
+              "59a110232e8d5d558f0f9ced64911a07ebd45532"
+            ]
+          ]
+        ]
+      ]
+    },
+    "46931697963/extension-1-free-all-H150-h080-K25": {
+      "identity": [
+        "free_paths_run.json",
+        1308,
+        "661f38b0a2b873d5556ab76de409c41a8c76156e"
+      ],
+      "files": [
+        [
+          "4f20805d-amplitude-H150-h0.8-s64u128k25m5-a0_30_45_60_90-n24-readback.json.gz",
+          158201,
+          "a2397e812fd6e9466d09be522bd89fba8e920c5c",
+          [
+            [
+              "4f20805d-amplitude-H150-h0.8-s64u128k25m5-a0_30_45_60_90-n24.csv",
+              154043,
+              "e627a713267c9efe303ead13f1a8e850267ab0bf"
+            ]
+          ]
+        ],
+        [
+          "4f20805d-cycle-H150-h0.8-s64u128k25m5-step2.5-readback.json.gz",
+          82651,
+          "be417e6797fd3e499e47586689cde2af952b9235",
+          [
+            [
+              "4f20805d-cycle-H150-h0.8-s64u128k25m5-step2.5.csv",
+              86252,
+              "83d55faccaae306f1fe165b14b7e2d196d192e1b"
+            ]
+          ]
+        ]
+      ]
+    },
+    "46931697963/extension-1-free-angular-h010-a45-a90-K25M7": {
+      "identity": [
+        "free_paths_run.json",
+        1145,
+        "84aaa863232afa594b65a47643568c888352be5f"
+      ],
+      "files": [
+        [
+          "4f20805d-amplitude-H150-h0.1-s64u128k25m7-a45_90-n24-readback.json.gz",
+          66080,
+          "c6abd16f76caba540e505de3e97d37d0700e96a6",
+          [
+            [
+              "4f20805d-amplitude-H150-h0.1-s64u128k25m7-a45_90-n24.csv",
+              63840,
+              "6a25784878f6d583fbceb95ef48ae7535b9c53bd"
+            ]
+          ]
+        ]
+      ]
+    }
+  }
+}

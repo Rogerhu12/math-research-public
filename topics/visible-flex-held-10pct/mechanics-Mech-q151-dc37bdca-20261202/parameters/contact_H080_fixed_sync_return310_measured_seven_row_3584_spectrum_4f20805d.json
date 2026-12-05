@@ -1,0 +1,62 @@
+{
+  "case": "H080_fixed_sync_return310",
+  "archive": {
+    "run_id": 47550075227,
+    "job_id": 145767533787,
+    "source_commit": "f7927a16266e27a72a383c3d15c2a167c4c09de7",
+    "case": "contact-H080-actual-seven-rows-size-property-and-2048-terminal-spectrum",
+    "archive_id": 15953569350,
+    "archive_bytes": 361914,
+    "archive_sha256": "7a0158becfb39c56d82b5b53c31f5aae574acfa6ba9c84923fa4b116ca47a26f"
+  },
+  "originals": {
+    "manifest": {
+      "path": "results/runs/47550075227/extension-1-contact-H080-actual-seven-rows-size-property-and-2048-terminal-spectrum/run.json",
+      "publication": "64f400df5933be11775bd106e919d6251b7fa2dd",
+      "bytes": 7179,
+      "sha256": "6e369100c9b3f27535a879507c91bdc154cbebb1fd817bea305797a348529487"
+    },
+    "summary": {
+      "path": "results/runs/47550075227/extension-1-contact-H080-actual-seven-rows-size-property-and-2048-terminal-spectrum/output/angular_summary.json",
+      "publication": "64f400df5933be11775bd106e919d6251b7fa2dd",
+      "bytes": 6909,
+      "sha256": "bad7067ff1f32248eeb6429f86cb2418da55e4b2e6ae0ddd521e4e751f0682af",
+      "output": "angular_summary.json"
+    },
+    "tangent": {
+      "path": "results/runs/47550075227/extension-1-contact-H080-actual-seven-rows-size-property-and-2048-terminal-spectrum/output/field/complete_terminal_material_tangent.json",
+      "publication": "64f400df5933be11775bd106e919d6251b7fa2dd",
+      "bytes": 2735,
+      "sha256": "0ff30f28386f419e32a7986620f14c0df1afdfeb670e070f983d3150dbc33535",
+      "output": "field/complete_terminal_material_tangent.json"
+    },
+    "rows": {
+      "path": "results/runs/47550075227/extension-1-contact-H080-actual-seven-rows-size-property-and-2048-terminal-spectrum/output/field/control_rows/rows.json",
+      "publication": "64f400df5933be11775bd106e919d6251b7fa2dd",
+      "bytes": 2512,
+      "sha256": "6ae26cc3894fb5b207b4f209a4eda7b41aaa309a43b4f9e80f75c37c6df1f4cc",
+      "output": "field/control_rows/rows.json"
+    },
+    "replay": {
+      "path": "results/runs/47550075227/extension-1-contact-H080-actual-seven-rows-size-property-and-2048-terminal-spectrum/output/field/control_rows/control_replay.json",
+      "publication": "64f400df5933be11775bd106e919d6251b7fa2dd",
+      "bytes": 25117,
+      "sha256": "0dd1189da3ccdb4c29eab12c66af05c2dd5de3ca9df4e0c0ea7d600a4183d039",
+      "output": "field/control_rows/control_replay.json"
+    },
+    "terminal": {
+      "path": "results/runs/47550075227/extension-1-contact-H080-actual-seven-rows-size-property-and-2048-terminal-spectrum/output/field/terminal.json",
+      "publication": "64f400df5933be11775bd106e919d6251b7fa2dd",
+      "bytes": 38234,
+      "sha256": "494493c9ad20783804e04722b1cda25ca3f22b1ca9354257e7dc92ab1eb561b7",
+      "output": "field/terminal.json"
+    },
+    "patches": {
+      "path": "results/runs/47550075227/extension-1-contact-H080-actual-seven-rows-size-property-and-2048-terminal-spectrum/output/pressure_patch_replay.json",
+      "publication": "64f400df5933be11775bd106e919d6251b7fa2dd",
+      "bytes": 5814,
+      "sha256": "29dfe161876f3513f4f456ff11d2b473f63ca76aa341744d8bf4451c2b83acb1",
+      "output": "pressure_patch_replay.json"
+    }
+  }
+}

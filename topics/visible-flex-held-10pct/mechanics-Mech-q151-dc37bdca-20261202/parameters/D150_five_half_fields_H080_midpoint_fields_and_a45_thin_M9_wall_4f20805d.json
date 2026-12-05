@@ -1,0 +1,72 @@
+{
+  "sources": {
+    "diameter": {
+      "path": "results/runs/47553641714/extension-1-D150-read-five-original-half-fields-after-45-degree-source-block531/output/D150_measured_five_half_field_sources_and_cursors.json",
+      "ref": "8a2e561e3b39960f1549213ae35dc336ff671bc9",
+      "bytes": 61118,
+      "sha256": "69f803e94616ab584b1f0a1ef7f89f9544d1ad1a6f59a5bc7588e49fa2323a29"
+    },
+    "diameter_manifest": {
+      "path": "results/runs/47553641714/extension-1-D150-read-five-original-half-fields-after-45-degree-source-block531/run.json",
+      "ref": "8a2e561e3b39960f1549213ae35dc336ff671bc9",
+      "bytes": 1808,
+      "sha256": "62be3a9494db8af42e7564bac2264c15701f240585017eebfe309dcd981a6f73"
+    },
+    "height": {
+      "path": "results/runs/47553641714/extension-1-H080-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/output/selected_half_material_responses.json",
+      "ref": "1f2db2eaf241c4d52942da7ed860666f75689fb1",
+      "bytes": 54874,
+      "sha256": "e4335d5f06b201e46257468cb639d71bf79a7d50d93de626be5d17db37ed4e95"
+    },
+    "height_manifest": {
+      "path": "results/runs/47553641714/extension-1-H080-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/run.json",
+      "ref": "1f2db2eaf241c4d52942da7ed860666f75689fb1",
+      "bytes": 11120,
+      "sha256": "9a86bf4fd24e8368311d2f6440a07cd9a2712fd790196f4ea683b306c3cacb3f"
+    },
+    "wall": {
+      "path": "results/runs/47553641714/extension-1-a45-read-original-thinner-wall-minimum-and-connected-flanks/output/actual_45_degree_thinner_wall_and_connected_flanks.json",
+      "ref": "760b3011f2513f48bc8671a0e6121d004c594d5c",
+      "bytes": 24745,
+      "sha256": "c0e1b7408929086d9c2bde2d887b507a35e52c6492311f63eaa341922fd7df55"
+    },
+    "wall_manifest": {
+      "path": "results/runs/47553641714/extension-1-a45-read-original-thinner-wall-minimum-and-connected-flanks/run.json",
+      "ref": "760b3011f2513f48bc8671a0e6121d004c594d5c",
+      "bytes": 1799,
+      "sha256": "dede9d98afde2f5607d2ae0eddf8b809d9c7748f87183d635148ae0c67f060be"
+    },
+    "height_embedded": {
+      "path": "results/runs/47553641714/extension-1-H080-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/output/all_actual_unchanged_field_projections.json",
+      "ref": "1f2db2eaf241c4d52942da7ed860666f75689fb1",
+      "bytes": 14275,
+      "sha256": "3400243bb8a9a0518bee859a580132351c9bae83a0169b700a0be5ef230a2353"
+    }
+  },
+  "archives": {
+    "diameter": {
+      "run_id": 47553641714,
+      "head": "e6f52f97893d07fe4aebe1b16edda18532cdedea",
+      "artifact_id": 15955852773,
+      "archive_name": "q151-extension-47553641714-1-D150-read-five-original-half-fields-after-45-degree-source-block531",
+      "bytes": 11602,
+      "sha256": "095cd90f58471e5803e990b46b955b223ce2ee14be621803b0e42674de8ad7bf"
+    },
+    "height": {
+      "run_id": 47553641714,
+      "head": "e6f52f97893d07fe4aebe1b16edda18532cdedea",
+      "artifact_id": 15955083839,
+      "archive_name": "q151-extension-47553641714-1-H080-remaining-half-fields-own-material-rules-and-shared-natural-midpoints",
+      "bytes": 216727065,
+      "sha256": "42e89a5ab90fc742454f3afc504c60c0fdd4756bf26242b9cd80926ce18ded97"
+    },
+    "wall": {
+      "run_id": 47553641714,
+      "head": "e6f52f97893d07fe4aebe1b16edda18532cdedea",
+      "artifact_id": 15955882687,
+      "archive_name": "q151-extension-47553641714-1-a45-read-original-thinner-wall-minimum-and-connected-flanks",
+      "bytes": 7095,
+      "sha256": "3383d54e1de40aa4c01e9daa816527c8be1063383299a154c603fd4e04b76755"
+    }
+  }
+}

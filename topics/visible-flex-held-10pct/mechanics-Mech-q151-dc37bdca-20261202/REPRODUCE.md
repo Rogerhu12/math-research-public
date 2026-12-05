@@ -941,3 +941,7 @@ node scripts/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805
 ### 226：实际独立源与折点原场
 
 [本批复现](notes/reproduction_batch226_4f20805d.md)列接收器与准确CLI。H020只补4096源和面/谱，30°从第四G3游标续，45°核自己M11两厚侧；H060原档先读真实停点。625控制只保原数组与同x梯度，无新积分。全部来源及实际容量见[收据](results/source_receipts/public_batch_226_sources_4f20805d.json)。
+
+### 227：原释放与半幅
+
+[本批命令](notes/reproduction_batch227_4f20805d.md)含两接收器和后继CLI。原受理场不重算；松极仅补缺列，D用自身自然矩阵新增36方向。图只渲染已测数；实际回收与来源见[收据](results/source_receipts/public_batch_227_sources_4f20805d.json)。
