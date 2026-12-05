@@ -49,6 +49,8 @@
 
 ## 历史索引
 
+- [One dual-quaternion Gram for all fixed-to-moving anchors of a rigid positive disk](results/R939-one-eight-by-eight-dual-quaternion-gram-tests-all-fixed-to-moving-distances-and-rolling-ball-anchors-of-a-complete-rigid-positive-disk.md) The rigorous pose relaxation and two complete six-degree candidate checks distinguish the moving cap pair and the fixed-to-moving distance failures.
+
 - [Unmarked displacement with independent horizontal centers](results/R939-the-changed-equal-perimeter-waist-and-two-original-rigid-disks-force-an-unmarked-displacement-even-with-independent-horizontal-centers.md) An all-direction interval certificate gives a terminal Hausdorff displacement above .08761090 at the original cap pose and .00744623 over the entire stated yaw and lift range.
 
 - [Twelve full surfaces with a single rigid positive disk at four times](notes/2026-12-05-rigidly-moving-the-entire-positive-disk-leaves-a-narrower-mixed-annulus-and-exposes-late-hard-distance-shortfalls.md) The actual disk metric is exact and the refined lower collar is within one ppm. The later four-parameter poses fail hard distance requirements.
