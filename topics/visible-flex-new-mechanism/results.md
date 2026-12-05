@@ -2,6 +2,8 @@
 
 ## 最新完整实物与精度范围
 
+- [两臂的空间弯向可全时改变，保严格管与逐材曲率，但曲率梯度能量区分初末](./results/R938-spreading-the-curvature-direction-of-both-elbows-preserves-the-whole-tube-and-the-pointwise-curvatures-but-exposes-a-global-intrinsic-shear.md)；[首次实际开发的21个末态](./notes/2026-12-05-47468849233-twenty-one-spatial-bishop-endpoints-preserve-the-curvature-fields-and-select-a-one-third-error-complete-motion.md)选定全张量误差 $.320151$ 的真实九帧，仍需修改实体。
+
 - [真极半径接领与跨整面保球位移的八个实体](notes/R938-the-true-upper-collar-speed-reduces-the-displaced-polar-bending-peak-but-the-complete-wide-bridge-still-fails.md) 同偏极.66真上领峰44.72降至10.44，独网中段仍16.22；.82激活位移过渡产生另一大峰，正反两口六迹齐全。
 
 - [新弯速控制下的严格全时管与同末两位移](results/R938-redistributing-the-elbow-spine-turn-repairs-the-measured-negative-curvature-basin-and-preserves-the-complete-thick-large-sphere-motion.md)；[实际首末与九帧全张量](notes/2026-12-05-47467308664-changing-the-spine-curvature-and-central-length-reduces-the-whole-sphere-metric-error-but-misses-both-intrinsic-targets.md)两独立误差 $.98616/.98729$ 及 $.80775/.80873$。
