@@ -1,0 +1,20 @@
+{
+  "name": "H060-30-fixed-amplitudes-actual-K57-plus-local-correction",
+  "script": "amplitude_H060_fixed30_from_original_K17_to_K57_transfer_and_measured_reference_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H060_fixed30_from_original_K17_to_K57_transfer_and_measured_reference_4f20805d.json",
+    "--plan-sha",
+    "78b10104a22fa5b817a898c77db7b02a3be35734e2434db18113f6c95cd58eac",
+    "--minutes",
+    "268",
+    "--max-steps",
+    "80"
+  ]
+}

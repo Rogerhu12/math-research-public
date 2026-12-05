@@ -1,0 +1,35 @@
+{
+  "physical_plan": [
+    "parameters/H060_fixed30_full_curve_material_corrections_4f20805d.json",
+    "90f3baed308fabe620c22967d8edcd1a05579936165c97a59ae48cbd9beff1dc"
+  ],
+  "readback": {
+    "path": "results/runs/47579033572/extension-1-H060-read-original-fixed30-source-cursors-and-stopping-control/output/actual_H060_fixed30_original_stop_and_source_cursors.json",
+    "ref": "deaae561c45b6b4379603c4abcbee945bdf9da24",
+    "bytes": 3602,
+    "sha256": "aca499b80b5039ece5baa49efc6d6462af43b7ad59453b501d0527f8cb376240"
+  },
+  "source_archive": {
+    "run_id": 47574088671,
+    "job_id": 145843383560,
+    "source_commit": "c55b20ba8781fb9e2a035fe89b0d00f2c8eed030",
+    "archive_id": 15955443541,
+    "archive_name": "q151-extension-47574088671-1-H060-fixed30-actual-25-controls-shared-material-sources-and-corrections",
+    "archive_bytes": 214905877,
+    "archive_sha256": "d84a1f5a25ec1eb8f69795a6495643f2f543971a5448b27613f103dcab26be45",
+    "case": "H060-fixed30-actual-25-controls-shared-material-sources-and-corrections"
+  },
+  "segment_publications": {
+    "15720939329": "21262687d05e237d2e5dd9c4168bc4b9cd239289",
+    "15726146314": "6d5f71e34dfd0e7b49346c8e218cbc2b608a19bc",
+    "15734473401": "d9a2d227dcd46430cbda5c54edbc449592e15298",
+    "15739233000": "468c2765e187c5596c9b88e2c6af24abcdb95bc3"
+  },
+  "operators": {
+    "scripts/amplitude_H060_fixed30_full_curve_material_corrections_4f20805d.py": "51ca5bcb4ced2f18a02f3c2c19a2cb08bd42da88cfadb7b445af147eae365c14",
+    "scripts/amplitude_H060_fixed_curve_archived_source_fields_4f20805d.py": "2920f2ffed7ed2fd03ede561fea2ed504bcf80ce23b5bf72dcd5255a1234ac69",
+    "scripts/read_H060_first_full_fixed_curve_source_stop_and_actual_arrays_4f20805d.py": "daca016b6d417005d2c553287eba5d721debd89496616ab0294e3f0080ea6c87",
+    "scripts/amplitude_H060_original_to_L2_path_inputs_4f20805d.py": "cf7bc413abf06083b4d22b8cc63e1c173261f25a452017b1ba00ea2b8c1a1dce",
+    "scripts/amplitude_nested_equilibria_4f20805d.py": "4e1adfb51c1e688f02683badf9ce9b838127f27a893b271f059a2e51127cbbb3"
+  }
+}
