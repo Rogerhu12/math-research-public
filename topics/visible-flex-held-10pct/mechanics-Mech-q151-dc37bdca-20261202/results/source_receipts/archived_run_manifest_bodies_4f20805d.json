@@ -6877,6 +6877,14 @@
       "producer_script": "read_H010_five_fixed_half_fields_from_original_completed_G5_source_checkpoints_4f20805d.py"
     },
     {
+      "path": "results/runs/47561527976/extension-1-a30-K81-M11-972-added-works-at-connected-well-and-saddle/run.json",
+      "bytes": 67750,
+      "sha256": "cf443cc1502ed0dfae7920b1ffd68260bdc699b67f36467695f646ed3995047f",
+      "git_blob": "720128898c50c35dd2c0d6767b32c383b1fd8e14",
+      "source_commit": "5fee51fbe8cf91fbbd2e0fb4f113431e5a0ea4fe",
+      "producer_script": "fold_a30_K81_M11_virtual_work_at_connected_roots_4f20805d.py"
+    },
+    {
       "path": "results/runs/47561527976/extension-1-a60-original-affine-fold-source-centers-and-cursors-read/run.json",
       "bytes": 1764,
       "sha256": "8d02b5787627963ae59579ad623152d4aa7482da97872e81febddf92b07d169c",

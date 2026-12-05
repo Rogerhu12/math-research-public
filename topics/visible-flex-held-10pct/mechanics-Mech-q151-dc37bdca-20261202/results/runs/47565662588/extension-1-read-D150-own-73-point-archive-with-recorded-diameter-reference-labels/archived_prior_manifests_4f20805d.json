@@ -1,0 +1,8 @@
+{
+  "source_commit": "5fee51fbe8cf91fbbd2e0fb4f113431e5a0ea4fe",
+  "retained_current_manifest": "results/runs/47565662588/extension-1-read-D150-own-73-point-archive-with-recorded-diameter-reference-labels/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 67750,
+  "tracked_directory_before_bytes": 200014934,
+  "registry_sha256": "1b037a910e446ec0c5a9c5b0daff9f04a4f71f3d97eb395dae7341bf1edc4d05"
+}
