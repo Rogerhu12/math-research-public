@@ -18,6 +18,17 @@ def grid(body,layers,layout,space,ht,c,phase):
     return full.make_work(F,space,ht,c,phase),x,u,F
 
 
+def material_hessian(F,raw,J):
+    # The registration keeps the original height and position angle before the true ambient height map.
+    # Their second derivatives follow from the original Cartesian six-jet without differentiating a normal.
+    X,T,A=raw['X'],raw['T'],raw['acc']
+    R=np.linalg.norm(X[:,:2],axis=1);er=X[:,:2]/R[:,None];et=np.c_[-er[:,1],er[:,0]]
+    Ri=np.einsum('ni,nji->nj',er,T[:,:,:2]);bi=J[:,:,1]
+    bij=(np.einsum('ni,njki->njk',et,A[:,:,:,:2])-Ri[:,:,None]*bi[:,None,:]-bi[:,:,None]*Ri[:,None,:])/R[:,None,None]
+    H=np.stack((A[:,:,:,2],bij),axis=3)
+    return np.einsum('nia,njb,nabk->nijk',J,J,F['acc'])+np.einsum('nija,nak->nijk',H,F['T'])
+
+
 def near(world,space,ht,c,phase,op,discretization):
     nr,nu,offset=discretization
     lo,hi=world.p.lo,world.p.hi
@@ -96,7 +107,7 @@ def main():
             cl=phys.cloud(F['X'],F['N'],hard,o['radius_tube']);m=full.compare(F,g_refs[l])
             emit('held_whole',dict(time=i/4,index=l,metric=m,cloud=cl))
             np.savez_compressed(out/f'polar-registered-{i}-{l}.npz',x=x,u=u,X=F['X'],T=F['Tmat'],N=F['N'],K=F['K'],
-                 polar_traces=space.read(data.P,data.table,c),physical_chart=F['T'],G0=g_refs[l],I=F['Imat'])
+                 polar_traces=space.read(data.P,data.table,c),physical_chart=F['T'],acc=material_hessian(F,raw,data.J),G0=g_refs[l],I=F['Imat'])
         with np.load(src/f'physical-dirichlet-quadrature-2-{i}.npz') as f:fine=full.Energy(f,space,height,post,phase)
         refined=fine.solve(c)
         if not i:e_refs[2]=refined['U'],refined['L']
