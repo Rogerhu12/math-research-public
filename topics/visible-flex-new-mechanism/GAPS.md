@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[十五网实际三截面恢复与独立十六网](notes/2026-12-05-47524013925-changing-the-three-saved-spindle-sections-reduces-the-metric-error-and-the-sixteenth-layout-detects-a-bending-excess.md)在原整矩阵上做69次小主问题、33个不同实幅。固定原g的两组实际峰为 .108938733/.108916010；获选可动中帧在 .02 幅得到新的诱导g，十五网峰 .108867576、独16网 .109197017。独网终态 (s,u)=(.6429454,6.2458736) 的 κ=1.406956934，大于 .716 设计半径的焦点界。现已冻结这张新中帧，三轴嵌套47525618712逐时间/径/角层修复全谱、该焦点与采样双球；物理端点和极帽注册仍保。
+
 [三张真实首中末截面的有限模型](notes/2026-12-05-47522788194-the-first-three-moving-spindle-sections-give-a-complete-saved-schur-model-and-no-accepted-step.md)已保存25066×2836整阵和十五完整网。195秒求解限时内无可试方向，中帧和误差 .109017721 均未改变。现以保存全阵在嵌套物理系数子空间分别解冻结/可动中帧。另[核完原双窄盘的任意厚续角界](results/R939-the-original-two-exact-narrow-donors-have-small-motion-at-every-thick-continuation-and-the-current-spindle-needs-a-fixed-metric-refinement.md)，原尺寸在任何符合 .1D 管条件的续角上仍仅有材料幅 <.00821D。真正有限宽 donor 的全频逆和有限角仍欠。现有完备精确支、局部喷射与R9036另一固定g者均不能自动精化当前这个g。
 
 [475219 真纬切闭合与中心积分](notes/2026-12-05-47521999431-periodic-latitude-tangents-and-radial-center-velocities-change-the-fifteen-layout-spindle.md)在2160个非中帧纬圈/模式组合里得到1975组闭切修正。七个模型提出的全幅将曲率推至1.838845，实际取 .4 后十四参与网误差 .109017690→.108968614，独立十五网 .109061061→.109017721；所有已测曲率≤1.391454120，.716两球有限采样过。两终帽点与两极的严格初末下界继续成立。当前要同时改真实中帧及首末时间场，并重算每候选自己的共同诱导度量和连续管。
