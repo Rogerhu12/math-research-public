@@ -1,0 +1,22 @@
+name: Verify the moving enlarged caps at every time by directed integer intervals
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/visible-r939-directed-enlarged-cap-normal-radii-and-collar-bounds.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  certificate:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: '/topics/visible-flex-new-mechanism/scripts/r939_enclose_the_entire_moving_enlarged_spindle_caps_including_both_true_hard_collars_at_every_real_time.mjs'
+      - name: Enclose every real time and the complete hard collars
+        run: |
+          test "$(git hash-object 'topics/visible-flex-new-mechanism/scripts/r939_enclose_the_entire_moving_enlarged_spindle_caps_including_both_true_hard_collars_at_every_real_time.mjs')" = '978a6b7fe95d7cb4eeff8187ee6d7bc5a1342f07'
+          node 'topics/visible-flex-new-mechanism/scripts/r939_enclose_the_entire_moving_enlarged_spindle_caps_including_both_true_hard_collars_at_every_real_time.mjs'
