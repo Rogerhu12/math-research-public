@@ -1,0 +1,111 @@
+{
+  "contract": "3682bf4b823b47db4ffef2bbe84a0978033c76aa38fc9074a3fcaf8f2fab6ac7",
+  "original": {
+    "index": 39,
+    "physical_degree": 165.0,
+    "parent": {
+      "index": 38,
+      "degree": 170.0,
+      "field": {
+        "member": "points/cycle_038/states/d788632ca50a9f89bc775130c20bf49bf5596ebf9234e9fd4aa721a0604700ba.npz",
+        "x_sha256": "d788632ca50a9f89bc775130c20bf49bf5596ebf9234e9fd4aa721a0604700ba",
+        "npz_sha256": "e69d53873c8a92342b4a6134903a2d8efa0031d44f9b52f86defb10eac0097db",
+        "iteration": 13
+      },
+      "node_contract": "dda015204d46a341a1bc5d9c7f7898b8bbcbeae6ab699c400392bb5c369c25cd",
+      "document_sha256": "b6791709ef82e50114eb9511b3a62ee42208930538ab67104ef7b825d17c7c90"
+    },
+    "original_ring_q": [
+      0.0027717919587358225,
+      0.0027717919587358225
+    ]
+  },
+  "actual_previous_parent": {
+    "index": 38,
+    "degree": 170.0,
+    "field": {
+      "member": "points/cycle_038/states/d788632ca50a9f89bc775130c20bf49bf5596ebf9234e9fd4aa721a0604700ba.npz",
+      "x_sha256": "d788632ca50a9f89bc775130c20bf49bf5596ebf9234e9fd4aa721a0604700ba",
+      "npz_sha256": "e69d53873c8a92342b4a6134903a2d8efa0031d44f9b52f86defb10eac0097db",
+      "iteration": 13
+    },
+    "node_contract": "dda015204d46a341a1bc5d9c7f7898b8bbcbeae6ab699c400392bb5c369c25cd",
+    "document_sha256": "b6791709ef82e50114eb9511b3a62ee42208930538ab67104ef7b825d17c7c90"
+  },
+  "initial_projected_start_sha256": "1cf32137af3cb43419043f3b88741d8458d4ba84847da91f1caf5a39e9839c4e",
+  "history": [
+    {
+      "iteration": 0,
+      "U_J": 0.03170564187761661,
+      "full_inf": 4.283126494760992,
+      "retained_L1_inf": 4.032918623615771,
+      "accepted_step": 0.5
+    },
+    {
+      "iteration": 1,
+      "U_J": 0.029703179265458145,
+      "full_inf": 2.485368532461419,
+      "retained_L1_inf": 2.3580012210405763,
+      "accepted_step": 1.0
+    },
+    {
+      "iteration": 2,
+      "U_J": 0.029482122476848442,
+      "full_inf": 1.8496708592517364,
+      "retained_L1_inf": 1.7674065700690214
+    }
+  ],
+  "projected_predictor_G3": {
+    "membrane_J": 0.0017024480228614283,
+    "bending_J": 0.030003193854755184,
+    "total_J": 0.03170564187761661,
+    "quadrature_mid_abs": 0.0010316785325507785,
+    "quadrature_exterior_abs": 0.004425595287875817,
+    "quadrature_interior_abs": 0.0036456411413975857,
+    "maximum_surface_abs": 0.004425595287875817,
+    "min_area_ratio": 0.9989485222865296,
+    "B_registered_rms_mm": 3.399934585436784,
+    "B_rms_roundoff_scale_mm": 1.0380841994140852e-05,
+    "B_unregistered_rms_mm": 3.399934585436781,
+    "B_alignment_rotation_det": 0.9999999999999999,
+    "B_registration_area_A_mm2": 85842.5235607425,
+    "projected_inf": 4.283126494760992,
+    "projected_l2": 4.739726772328132,
+    "stationarity_gate": 2e-05,
+    "stationarity_pass": false,
+    "C_mm": 8.345585552327076,
+    "S_mm": 5.329070518200751e-15,
+    "C_over_C0": 0.9296193674390033,
+    "active_C_nonnegative": false,
+    "boundary_reaction_N": null,
+    "constraint_error_mm": 5.329070518200751e-15,
+    "pose_error": 3.790585219478863e-13,
+    "constraint_pose_pass": true,
+    "C_reaction_N": null,
+    "torque_Nm": -0.08935790303998487,
+    "S_constraint_reaction_N": -5.353602960493755,
+    "canonical_two_reactions_N": null,
+    "registration_min_eigen_mm2": 1859.07241304074,
+    "old_L1_reference_projected_inf": 4.032918623615771,
+    "old_L1_affine_lift_reactions_N": [
+      -6.3876909033891875
+    ]
+  },
+  "projected_predictor_G3_valid": false,
+  "sample_witness": {
+    "file": "points/cycle_039/states/20d1816e5b752c71cf24f945a72813847e8d59c3d6159b3fd7cce65c2a85fb8a-witness.npz",
+    "sha256": "c16fe9d3141c28a8c3fbf5b939cfcfb204940c2041ff3b216fdbf10fb0a1e8db",
+    "x_sha256": "20d1816e5b752c71cf24f945a72813847e8d59c3d6159b3fd7cce65c2a85fb8a"
+  },
+  "field": {
+    "member": "points/cycle_039/states/20d1816e5b752c71cf24f945a72813847e8d59c3d6159b3fd7cce65c2a85fb8a.npz",
+    "x_sha256": "20d1816e5b752c71cf24f945a72813847e8d59c3d6159b3fd7cce65c2a85fb8a",
+    "npz_sha256": "bcb1101b9ef88a710be920bed6100fc32798935898fbff65611c86ca66b6ce03",
+    "iteration": 2
+  },
+  "status": "correcting",
+  "preconditioner_only_native_eigenvalue_range": [
+    -0.29573523909153826,
+    15.780523669048675
+  ]
+}
