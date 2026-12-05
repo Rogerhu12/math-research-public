@@ -36,9 +36,11 @@ R1164–R1172 的原标记、实际 Selmer 条件、整点支撑、联合相位�
 
 - [R1178](results/R1178-four-mixed-central-values-and-the-fixed-axis-correction.md)：D=48X₁−36X₂+16X₃−3X₄≡12λ⁵log(1+p)N′ modπ⁵；D≡24L₁+π⁴C₁₃₇，v₁₀₁C=−4。全深2(Lⱼ−π⁵Lⱼ₋₁)+π⁴ʲC/12读取同一导数；零迫vLⱼ=4j。
 
+- [R1179](results/R1179-analytic-interpolation-of-the-original-binary-ratio.md)：固定2^a窗有原r_m=A(m)，A(0)=0且收敛，v₂r_m≥v₂m−C；同R的临界∇向后逆、真实Q8 fiber及D−s扰动已付，非仅逐m余核。原H3在17仍不同块。
+
 ## 当前接续
 
-global：R1178全深固定轴律已登记，继续固定三次扭E153的严格中心与同2/17实际参考向量。arithmetic：R1177之后纯q唯一素位、真实低高点及σ−1指数。projective：2处同半径逆和固定窗解析比值已独审待独立登记；17处原projection primitive及同一S第6导数校准继续审。终端22:48 UTC磁盘满后离线；实际pull持续重试，审定结论通过连接器提交。恢复后先保留本地未推R1177，再核对已发布版本并对齐。
+global：R1178轴律后继续固定E153同2/17真正torsion frame和严格中心；公开区间脚本已根静态核。arithmetic：纯q唯一素位与同p多q正号中心，原Sha的横向估值仍待付。projective：R1179已付原H3比的固定2窗；17原投影primitive待单独登记，同S第6导数的双坏位校准继续审。终端22:48 UTC后离线，实际pull退避重试；连接器持续提交。恢复先保留本地未推R1177，再核已发版本对齐。
 
 ## 公共计算回执
 
@@ -58,4 +60,4 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 - 公开最后成功实际 pull：2026-12-05 22:43:28 UTC，读到 17a1fc8e6c225b11a77bde894bb15ef30a7104dc；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
 - 私库最后确证实际pull：2026-12-05 21:59:43 UTC，77f45177ee1efb61040a6e3b3f7101d6a43441f8；根README相对已读9a3bfba1b4f78adcb1da7499d96d1265c9f1e5a7的diff空，blob仍 f91824ac60d4bc6180e9920d249caacfde83f714。QUEUE确证仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）；多浅边界经局部deepen64和实际ff-only pull接通，稀疏索引正常。
-- 本次API根/题规则核验：2026-12-05 22:53:11 UTC，读到879e67a7232bbc6892b7a72d88faa2bae45114e9，hash仍同上。
+- 本次API根/题规则核验：2026-12-05 22:56:44 UTC，读到aca4e651e4c7adfd0ee34a823c701299ee1acb9a，hash仍同上。
