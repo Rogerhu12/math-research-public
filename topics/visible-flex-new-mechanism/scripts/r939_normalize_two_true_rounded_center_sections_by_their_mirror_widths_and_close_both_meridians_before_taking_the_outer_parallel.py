@@ -1,5 +1,4 @@
 """Close the genuine ring-23 mirror widths in center height before restoring the entire positive outer normal chart."""
-from math import comb
 from types import SimpleNamespace
 import numpy as np
 from scipy.interpolate import BPoly
@@ -71,7 +70,7 @@ def solve(p,u,n,B,C,limit,temp,nz,ng):
     return (h,d1,d2,co,theta),meta
 
 
-# The exact normalization, two-jet pullback and finite positive section are from
+# The exact normalization, two-jet pullback are from
 # 592a15ed5fe5c5b7135b2a3857739e7ff372594e. This family supplies different
 # native and upper donors and a different physical height and radial clock.
 def lift(values,z,theta):
@@ -95,26 +94,6 @@ def pack(j,rho):
     return np.stack((h,p,k,b,m,rho))
 
 
-class Fixed:
-    def __init__(self,donor,height,n):
-        for count in (n,2*n,4*n):
-            u=PER*np.arange(count)/count;V=donor.section(np.full_like(u,height),u)
-            vals=np.stack((V[0],V[3],V[5]-V[0]),axis=1)
-            self.poly=BPoly.from_derivatives(np.r_[u,PER],np.r_[vals,vals[:1]],extrapolate='periodic')
-            D=20*np.diff(self.poly.c,n=2,axis=0)/(PER/count)**2;up=np.zeros_like(self.poly.c)
-            for i in range(6):
-                for j in range(max(0,i-2),min(3,i)+1):
-                    up[i]+=comb(3,j)*comb(2,i-j)/comb(5,i)*D[j]
-            self.rhomin=(up+self.poly.c).min()
-            self.ok_size=count
-            if self.rhomin>1e-7:break
-        if self.rhomin<=1e-7:raise ArithmeticError('Frozen donor spline fails its whole-angle positive-radius control test')
-        self.axes=self.poly(np.array([0.,np.pi/2]));self.height=height
-    def section(self,z,u):
-        h=self.poly(u);d=self.poly(u,1);k=self.poly(u,2)
-        return np.stack((h,0*h,0*h,d,0*h,h+k))
-
-
 class Disk:
     def section(self,z,t):
         a=np.ones_like(t);b=np.zeros_like(t)
@@ -124,7 +103,7 @@ def indexed(j,i):
     return Jet.array(j.a[:,i])
 
 class Body(old.Body):
-    def __init__(self,body,opts,time,setting,left,lo,r):
+    def __init__(self,body,opts,time,setting,left,lo,r,cached=None):
         super().__init__(body,opts,time,opts['design'],left,lo,r)
         self.settings=setting
         self.zr=self.receiver.O+(body.S*body.h-r)*np.cos(body.q/body.h+.006)-.003
@@ -136,24 +115,25 @@ class Body(old.Body):
         self.stage=[]
         # The order is fixed for this physical family. The last step only records
         # whether these two particular closed meridians exist.
-        raw,info=solve(p,u,setting['degree'],B,setting['negative'],setting['limit'],
-                       .00007,48,12)
-        self.info=info
-        if raw is None:raise ValueError('Two real mirror displacements are outside this finite turn law: '+str(info))
-        h,pz,k,controls,mix=raw
-        z=np.linspace(self.zl,self.zr,len(h))
-        for idx,(s,j) in enumerate(((self.left,0),(self.right,-1))):
-            E=s.section(np.full_like(u,z[j]),u)
-            h[j],pz[j],k[j]=E[0],E[1],E[2]
-        self.curve=BPoly.from_derivatives(z,np.stack((h,pz,k),axis=1))
+        if cached is None:
+            raw,info=solve(p,u,setting['degree'],B,setting['negative'],setting['limit'],
+                           .00007,48,12)
+            self.info=info
+            if raw is None:raise ValueError('Two real mirror displacements are outside this finite turn law: '+str(info))
+            h,pz,k,controls,mix=raw
+            z=np.linspace(self.zl,self.zr,len(h))
+            for idx,(s,j) in enumerate(((self.left,0),(self.right,-1))):
+                E=s.section(np.full_like(u,z[j]),u)
+                h[j],pz[j],k[j]=E[0],E[1],E[2]
+            self.curve=BPoly.from_derivatives(z,np.stack((h,pz,k),axis=1))
+        else:
+            self.curve=BPoly(cached[0]['c'],cached[0]['z']);self.info=cached[1]
+            if abs(self.curve.x[0]-self.zl)+abs(self.curve.x[-1]-self.zr)>1e-13:raise ValueError('Archived quarter-time meridian endpoints changed')
         self.bounds=dict(width_control_lower=float(self.curve.c.min()),
             endpoint_slope_rates=[(s.section(np.full_like(u,v),u)[2]/(1+s.section(np.full_like(u,v),u)[1]**2)**1.5).tolist()
                                   for s,v in ((self.left,self.zl),(self.right,self.zr))])
         if self.bounds['width_control_lower']<=0:raise ValueError('A physical meridian width is not known positive from its coefficients')
         self.d=min(setting['stop'],.50*(self.zr-self.right.O),.15*L)
-        self.fade=min(.021,L/16)
-        self.fixed=[Fixed(self.left,self.zl+self.d/2,512),Fixed(self.right,self.zr-self.d/2,512)]
-        self.bounds['positive_frozen_horizontal_radii']=[s.rhomin for s in self.fixed]
         self.disk=Disk()
     def axes(self,z):
         u,idx=np.unique(z,return_inverse=True)
@@ -161,19 +141,12 @@ class Body(old.Body):
         return [Jet(v[idx,j],d[idx,j],0.,k[idx,j]) for j in range(2)]
     def donor(self,j,Z,T,axes):
         sign=1 if j==0 else -1;edge=self.zl if j==0 else self.zr
-        donor=self.left if j==0 else self.right;fixed=self.fixed[j]
-        flat=Jet(np.zeros_like(T.a[0]))
-        F,rho=pull(fixed,flat,T,axes[0]/fixed.axes[0],axes[1]/fixed.axes[1])
-        distance=sign*(Z-edge);mask=distance.a[0]<self.d+self.fade
-        if mask.any():
-            dist=indexed(distance,mask);local=edge+sign*old.join.stopped(dist,self.d)
-            z,idx=np.unique(local.a[0],return_inverse=True)
-            denom=[lift(donor.section(z,np.full_like(z,phi))[:,idx],local,Jet(0.*idx)) for phi in (0.,np.pi/2)]
-            native,rb=pull(donor,local,indexed(T,mask),
-                indexed(axes[0],mask)/denom[0],indexed(axes[1],mask)/denom[1])
-            w=old.join.cutoff((dist-self.d)/self.fade)
-            F.a[:,mask]=(native*(1-w)+indexed(F,mask)*w).a
-            rho[mask]=rb*(1-w.a[0])+rho[mask]*w.a[0]
+        donor=self.left if j==0 else self.right
+        dist=sign*(Z-edge)
+        local=edge+sign*old.join.stopped(dist,self.d)
+        z,idx=np.unique(local.a[0],return_inverse=True)
+        denom=[lift(donor.section(z,np.full_like(z,phi))[:,idx],local,Jet(0.*idx)) for phi in (0.,np.pi/2)]
+        F,rho=pull(donor,local,T,axes[0]/denom[0],axes[1]/denom[1])
         return F,rho
     def center(self,z,u):
         z,u=np.broadcast_arrays(z,u);z=z.ravel();u=u.ravel()
