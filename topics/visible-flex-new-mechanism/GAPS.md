@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[双硬帽全部循环的精确势判据](results/R939-the-circulation-of-a-prescribed-isometric-position-form-measures-its-uniform-distance-from-one-physical-primitive-on-both-hard-caps.md)与[47538533565 全图实物](notes/2026-12-05-47538533565-sixty-anchored-circulations-detect-position-incompatibility-and-a-single-physical-step-reduces-the-edge-error-on-five-spindle-layouts.md)。20图60个势，末三分量最优量合长 .17340–.19804。五网真边误全降，独网固定度量误差 .185302/.184422，最大主曲率1.56928，半径 .716 相反球仍穿。相同旋转场的闭路费用在真实硬端固定的空间修补下不变，下一要据实对偶流改变旋转场并回接同一真空间图。
+
 [同一全域旋转场的真实位置积分](notes/2026-12-05-47537500370-one-periodic-rotation-field-sharply-reduces-the-two-cap-position-gaps-while-the-physical-metric-and-tube-still-fail.md)消去旋转路径分歧。五个有限旋向更新使两工作网的跨帽位置差 .70085/.69200→.02494/.03409，三独网 .11312/.03749/.10226；中间横向差仍大，两个独网实际度量误差 .184964/.185273，半径 .716 仍穿。下一在同一冻结度量上改整图三分量可积势与真空间，而不把端点靠近当作全径合格。
 
 [跨帽条带每个截面的实际转动和平移](notes/2026-12-05-47536563077-three-interior-strip-corrections-improve-the-transverse-returns-and-a-finite-physical-step-lowers-the-two-held-spindle-errors.md)在固定初始度量上降了三步，实际空间取一个1/8步。两盲网度量误差降至 .184948/.185441，最坏主曲率仍为1.573769/1.538290，半径 .716 的相反法球仍穿 .007200/.007531。末圈逐角恢复的上帽极点散度为5.12–5.93，整帽换一个刚姿不能消去这些角差；下一求解需让全域材料梯度可积，或直接求真正近等距的空间梯度。
