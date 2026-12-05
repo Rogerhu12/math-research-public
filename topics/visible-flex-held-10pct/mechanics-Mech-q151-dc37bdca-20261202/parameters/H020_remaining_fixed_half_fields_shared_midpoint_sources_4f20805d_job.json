@@ -1,0 +1,20 @@
+{
+  "name": "H020-remaining-half-fields-own-material-rules-and-shared-natural-midpoints",
+  "script": "amplitude_half_fields_shared_material_midpoint_sources_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H020_remaining_fixed_half_fields_shared_midpoint_sources_4f20805d.json",
+    "--plan-sha",
+    "8b0801e4902bbc8bf16fb70608d346f67c1d75a660f37194f9872f16d438943f",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "265"
+  ]
+}
