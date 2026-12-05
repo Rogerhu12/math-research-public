@@ -17,6 +17,7 @@ import r938_reconstruct_a_radial_conformal_metric_from_the_full_polar_capacity_a
 import r938_recover_the_multimode_dirichlet_form_and_its_spatial_derivative_on_both_complete_registered_polar_rims as forms
 from r938_change_the_first_and_second_cartesian_jets_at_actual_principal_stretch_bend_and_ball_witnesses_of_the_complete_polar_surface import maps,ring
 import r938_measure_the_signed_gauss_area_in_intrinsic_capacity_coordinates_and_differentiate_its_complete_shape_and_trial_fields as gauss
+import r938_select_one_complete_positive_reference_for_the_physical_capacity_curvature_fields_while_preserving_both_hard_openings_and_the_full_material_strain_bounds as radialfit
 import r938_measure_the_entire_intrinsic_metric_defect_from_one_capacity_potential_and_project_the_signed_gauss_density_onto_radial_functions as one
 
 
@@ -413,20 +414,29 @@ def main():
             obj=write_obj('actual-polar-principal-world-'+str(ib)+'-'+str(i)+'.npz',**z,definition=group['definition']['sha256'])
             group.setdefault('fields',[]).append(obj)
         record()
-    total_T=op['cone_modulus'];doc['boundary']=[]
+    total_T=op['cone_modulus'];doc['boundary']=[];capacities=[];original_material=[]
     for i,st in enumerate(sites):
         bf=retained_forms[i]
         working=np.stack([maps.compose(st[0][:,:,j],st[1],st[2]) for j in range(3)],axis=2)
         sol=bf.solve(working[:,bf.ids])
+        geo=gauss.geometry(working[:,bf.ids],bf.mass)
+        fixed_info,fixed_data=one.measure(sol,geo,reference=reference)
+        capacities.append((sol['measure'],fixed_data));original_material.append((st[1][0],maps.metric_read(st[0],clock,st[1][0])[1][1]))
         optimum=bf.fit_phase_modulus(sol,total_T)
         obj=write_obj('principal-polar-two-boundary-energies-'+str(i)+'.npz',lower=sol['low'],upper=sol['high'],
                       fixed_reference=bf.reference(total_T,0.),capacity=sol['capacity_trial'],angle=sol['angle'],weights=sol['measure'],
                       signed_gauss_weights=gauss.geometry(working[:,bf.ids],bf.mass)['gauss_weights'])
-        doc['boundary'].append(dict(area=float(sol['measure'].sum()),one_capacity=one.measure(
-                              sol,gauss.geometry(working[:,bf.ids],bf.mass),reference=reference)[0],gaussian_moments=gauss.moments(
+        doc['boundary'].append(dict(area=float(sol['measure'].sum()),one_capacity=fixed_info,gaussian_moments=gauss.moments(
                               gauss.geometry(working[:,bf.ids],bf.mass),sol['capacity_trial'],sol['angle']),all_reference_lower=optimum['all_clocks_epsilon_lower'],
                               single_boundary_lower=optimum['single_rim_phase_lower_epsilon'],object=obj))
-    record();emit('complete',dict(stages=[dict(held=g['held'],fields=g['fields'],definition=g['definition'],
+    # This new reference is evaluated separately; the two complete physical stages above kept their original metric.
+    new_metric,new_report=radialfit.select(clock,ref_values,reference,capacities,original_material,
+                                          (max(world.xh+.006,.115),.989),1/.36**2)
+    new_report['definition']=write_obj('one-alternative-common-positive-radial-polar-metric.npz',
+        spline_knots=new_metric.basis.t,spline_degree=new_metric.basis.k,interior_coefficients=new_metric.c,
+        previous_reference=op['cone_definition']['sha256'],hard_open_interval_sides=[max(world.xh+.006,.115),.989])
+    doc['alternative_reference']=new_report
+    record();emit('complete',dict(alternative_reference=new_report,stages=[dict(held=g['held'],fields=g['fields'],definition=g['definition'],
                                       accepted=sum(v['accepted'] is not None for v in g['iterations'])) for g in doc['stages']],
                                  boundary=doc['boundary'],inner_ns=doc['inner_ns']))
 
