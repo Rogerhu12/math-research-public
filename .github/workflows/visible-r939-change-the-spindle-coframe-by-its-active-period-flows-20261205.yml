@@ -1,0 +1,115 @@
+name: Change the actual spindle coframe with its binding position periods
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-change-the-spindle-coframe-by-its-active-period-flows-20261205.yml'
+      - 'topics/visible-flex-new-mechanism/computations/anchored-dual-circulation-rotation-and-physical-spindle-on-the-frozen-metric-20261205.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  whole:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 110
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/anchored-dual-circulation-rotation-and-physical-spindle-on-the-frozen-metric-20261205.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_move_a_true_cartesian_spindle_field_and_two_forward_labels_against_the_frozen_induced_metric_of_the_six_layout_middle_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r939_rigidly_transport_both_complete_material_spindle_caps_and_deform_the_adjoining_surface_against_one_frozen_middle_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r939_correct_newly_detected_spindle_focal_peaks_by_compact_normal_quadratic_fields_on_the_actual_source_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r939_evaluate_a_rigid_copy_of_the_true_reference_patch_and_both_spatial_derivatives_in_its_transition.py
+            /topics/visible-flex-new-mechanism/scripts/r939_select_and_insert_rigid_reference_patches_on_the_corrected_eight_layout_spindle_family.py
+            /topics/visible-flex-new-mechanism/scripts/r939_spread_the_physical_radial_curvature_correction_over_a_whole_spindle_sector_at_the_old_and_new_focal_witnesses.py
+            /topics/visible-flex-new-mechanism/scripts/r939_fit_integrable_spatial_differentials_to_both_singular_value_bounds_of_the_true_middle_spindle_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r939_recover_ten_complete_spindle_worlds_and_test_integrable_polar_projections_with_the_actual_curvature_and_normal_balls.py
+            /topics/visible-flex-new-mechanism/scripts/r939_close_the_radial_speeds_and_transverse_projections_of_the_full_spindle_using_a_periodic_three_vector_endpoint_equation.py
+            /topics/visible-flex-new-mechanism/scripts/r939_transfer_the_eleven_layout_spindle_to_complete_meridian_speed_fields_and_test_the_real_transverse_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r939_insert_complete_registered_latitude_bands_of_the_actual_reference_sphere_with_a_certified_initial_spatial_envelope.py
+            /topics/visible-flex-new-mechanism/scripts/r939_solve_for_whole_reference_band_replacements_with_the_measured_twelve_spindle_worlds_and_one_frozen_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r939_reconstruct_the_scalar_radius_at_every_material_point_about_three_distinct_spatial_centers_on_the_full_meridian_spindle.py
+            /topics/visible-flex-new-mechanism/scripts/r939_close_the_true_material_latitude_tangents_and_fit_their_radial_center_velocities_on_the_spindle.py
+            /topics/visible-flex-new-mechanism/scripts/r939_exchange_the_closed_ring_and_center_displacements_on_fourteen_spindle_layouts_and_a_new_independent_world.py
+            /topics/visible-flex-new-mechanism/scripts/r939_assemble_the_joint_finite_metric_bands_for_a_true_middle_deformation_and_two_actual_endpoint_spindle_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r939_move_three_true_time_sections_and_refit_the_induced_middle_metric_on_the_complete_closed_latitude_spindle.py
+            /topics/visible-flex-new-mechanism/scripts/r939_change_the_actual_spindle_rotation_field_by_active_period_flows_and_fit_a_single_integrable_physical_movie.py
+            /topics/visible-flex-new-mechanism/scripts/r939_solve_the_three_anchored_period_potentials_on_every_spindle_graph_and_fit_one_smooth_cartesian_world_on_the_fixed_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r939_close_the_position_form_of_one_global_rotation_field_and_fit_its_two_material_derivatives_on_the_actual_spindle.py
+            /topics/visible-flex-new-mechanism/scripts/r939_drive_the_full_interior_spindle_strip_by_its_signed_relative_pose_and_position_moments_and_develop_the_physical_two_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r939_fit_eight_complete_cap_pose_returns_on_the_fixed_spindle_metric_and_reuse_the_actual_cartesian_connection_matrix.py
+            /topics/visible-flex-new-mechanism/scripts/r939_reduce_the_two_actual_spindle_frame_connections_on_one_fixed_metric_with_gauss_exact_second_form_targets.py
+            /topics/visible-flex-new-mechanism/scripts/r939_repair_the_focal_curvatures_and_opposed_ball_centers_of_the_actual_pole_separated_spindle_at_fixed_initial_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r939_enforce_joint_finite_metric_bands_on_the_actual_initial_spindle_and_two_whole_time_interior_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r939_design_the_actual_initial_spindle_and_its_separating_velocity_together_before_developing_the_entire_two_cap_motion.py
+            /topics/visible-flex-new-mechanism/scripts/r939_prescribe_only_the_pole_separation_and_eliminate_interior_velocities_for_two_freely_moving_spindle_caps.py
+            /topics/visible-flex-new-mechanism/scripts/r938_construct_one_complete_positive_radius_height_graph_between_the_true_nonround_polar_disk_and_larger_shoulder.py
+            /topics/visible-flex-new-mechanism/scripts/r939_continue_the_actual_initial_spindle_metric_through_both_moving_polar_caps_with_registered_interior_chords.py
+            /topics/visible-flex-new-mechanism/computations/anchored-dual-circulation-rotation-and-physical-spindle-on-the-frozen-metric-20261205.json
+      - name: Recover all actual spindle positions and saved coframe derivatives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/15928985320/zip > package.zip
+          echo '4d8275f8fa8a273601f71a9a4af2abf715f19816d356c8c66e7eca6284c14189  package.zip' | sha256sum -c -
+          unzip -q package.zip 'spindle/*'
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/15939484051/zip > rotfilm.zip
+          echo 'dc90da081ea6af6e299bf483e05a882a9e250861167343a4bc0c8c66f687d8f6  rotfilm.zip' | sha256sum -c -
+          unzip -q rotfilm.zip 'global-rotor-physical-spindle-*.npz' 'actual-rotation-coframe-*.npz' summary.json -d rotfilm
+          echo '4bcbb877095b4c632267940855f0d0b04bdf05fdf84c687df4bef5b292bd6020  rotfilm/summary.json' | sha256sum -c -
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/15940810598/zip > periods.zip
+          echo '4098ffeb4f2151c92a6364730f7a7f119ac52dd4982af0a65260587bb0ef7bbb  periods.zip' | sha256sum -c -
+          unzip -q periods.zip 'anchored-period-physical-spindle-*.npz' 'period-potentials-*.npz' summary.json -d periods
+          echo '4d52c6edccfcd2d3808b715b640473ad47550461edd5101be717628860b7f92a  periods/summary.json' | sha256sum -c -
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install pinned numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - name: Change the global rotation with the signed cycle loads then recompute the physical spindle
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,runpy,sys,time,traceback
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);cfg=root/os.environ['CFG'];raw=cfg.read_bytes();c=json.loads(raw)
+          for k,sha in {c['source_script']:c['source_git_blob'],**c['dependency_blobs']}.items():
+              src=(root/k).read_bytes()
+              assert hashlib.sha1(b'blob '+str(len(src)).encode()+b'\0'+src).hexdigest()==sha,k
+              compile(src,k,'exec')
+          script=root/c['source_script'];out=Path('result');out.mkdir()
+          sys.argv=[str(script),str(cfg),str(out)]
+          sys.path.insert(0,'spindle/scripts');sys.path.insert(0,str(script.parent));t=time.perf_counter_ns()
+          rec=dict(run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],trigger=os.environ['GITHUB_SHA'],
+              source_blob=c['source_git_blob'],config_sha256=hashlib.sha256(raw).hexdigest())
+          try:
+              runpy.run_path(str(script),run_name='__main__');rec['status']='complete'
+          except BaseException as err:
+              rec.update(status='partial',error=repr(err));traceback.print_exc();raise
+          finally:
+              rec['outer_wall_ns_including_import']=time.perf_counter_ns()-t
+              f=out/'summary.json'
+              if f.exists():
+                  data=f.read_bytes();rec.update(summary_bytes=len(data),summary_sha256=hashlib.sha256(data).hexdigest())
+              (out/'receipt.json').write_text(json.dumps(rec)+'\n')
+              print('DUAL_CIRCULATION_PHYSICAL_RECEIPT',json.dumps(rec),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: actual-spindle-dual-circulations-and-physical-surface-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 7
