@@ -1,0 +1,240 @@
+{
+  "schema": "q151-accepted-prefix-grip-load-lower-bounds-v1",
+  "source_commit": "6af1286d9ec7d5170179af8dd314ecf409ca0075",
+  "scope": "The material/fixture and accepted source predecessor of each first-cycle case are held fixed. The largest sampled absolute load through the published outgoing control is a lower bound on the peak of any continuation of that same first cycle. The recorded angle identifies the observed sample only. Different thickness/fixture cells can have different allowed dimensions, contact-pad penalties, material directions, and angular coverage. Isolated held equilibria, releases, unfinished candidates, and native F15 cycles are excluded.",
+  "units": {
+    "opening": "N per finger, along its opening direction",
+    "torque": "N m in the drive convention"
+  },
+  "inputs": {
+    "results/contact_H020_soft_free_192_actual_chronological_prefix_4f20805d.json": {
+      "bytes": 25990,
+      "sha256": "84ccc1c7ab1be98a13c00c5d5b2b0491b3ff96774c26e55486fefbb0e1140174",
+      "git_blob": "d20003da6ac69a4bb4d5916f76285a213bd19c67"
+    },
+    "results/contact_H020_fixed_free_192_actual_chronological_prefix_4f20805d.json": {
+      "bytes": 25794,
+      "sha256": "f23b599726b1e17aa45a0231e202d96fb95ce0862d7a9bfbaec02660bdef5a01",
+      "git_blob": "c424564c0487e940b63f9c0240b680d1a5064cc5"
+    },
+    "results/contact_H020_fixed_sync_actual_first_return_measured_prefix_4f20805d.json": {
+      "bytes": 18755,
+      "sha256": "cee795e5dfbbaeef4bb083d60d1e98f9053d208170f02f1b2a6907d641bf253b",
+      "git_blob": "278805cc195bb3458741ba74fecca02ad29cfaa3"
+    },
+    "results/contact_H040_fixed_free_actual_first_return_measured_prefix_4f20805d.json": {
+      "bytes": 25456,
+      "sha256": "eab59fbb92b52055b7320d48d67486d95b06b9dc53092b62e6fa6dfab1675325",
+      "git_blob": "c18c8f6197e2907c063e3404054fbe7805315f51"
+    },
+    "results/contact_H040_fixed_sync_actual_first_return_measured_prefix_4f20805d.json": {
+      "bytes": 19148,
+      "sha256": "32c3fe06f08eeaa35ded11b4c2e9eeb755b1d7b31f6567e7f9ad056ba674a9fb",
+      "git_blob": "1ee9a31ead5bcf4fab2780ee611002512844c200"
+    },
+    "results/contact_H020_soft_sync_actual_first_return_measured_prefix_4f20805d.json": {
+      "bytes": 18366,
+      "sha256": "cd02514e88fb6d1383fe463d298b462b23ab6d9b91c0b341963d0b0891c61292",
+      "git_blob": "6b57527b24e3dfa3db11cc3e7014f2338891ac9c"
+    },
+    "results/H060_measured_40_pending45_and_separate_80_trial_prefix_4f20805d.json": {
+      "bytes": 16222,
+      "sha256": "f81c2471eec5b97d0f9ababfe753953e5510caaf1993cd2da88780e0d7f6bcac",
+      "git_blob": "8ccc12fce4cf21e11bcaa5ec4e8bb36fc7d2e88c"
+    },
+    "results/contact_H040_soft_free_actual_first_return_measured_prefix_4f20805d.json": {
+      "bytes": 23463,
+      "sha256": "73a10cb4672304067813d1e7f19b9a9cc61efcc4db0b6e26f4679b3ce06c2de5",
+      "git_blob": "310caa6db937893ab160eb059d13154fe9d4e40f"
+    },
+    "results/contact_H040_soft_sync_actual_first_return_measured_prefix_4f20805d.json": {
+      "bytes": 18816,
+      "sha256": "452e7ff2f91dbee5a2fefb0b4895b2a5e5cb5272465045c68e43f44dba8c0ab9",
+      "git_blob": "0683651557f30e99a993e5f7038f5fba792efd84"
+    },
+    "results/contact_H060_fixed_sync_and_soft_free_measured_prefix_25_35_4f20805d.json": {
+      "bytes": 67552,
+      "sha256": "7cbc81fb04de575253167ece0ebac9b9a56fd87da2b0be027bdd63f7cb19399b",
+      "git_blob": "0762295c1fc44cc59b9fc918799ec9cb7c71aa5f"
+    },
+    "results/contact_H080_fixed_free_188_accepted_first_return_prefix_4f20805d.json": {
+      "bytes": 26200,
+      "sha256": "6bc40ac25e0782a7d2cf54fc3a812c8eb8088cb113b40b1bb04b07b0d0dda244",
+      "git_blob": "b5332fbf96893c1b089693ba5e8afa6d562bc499"
+    },
+    "results/contact_H060_soft_sync_188_accepted_first_return_prefix_4f20805d.json": {
+      "bytes": 27164,
+      "sha256": "750735f470cab287b34fe566345c9781d03827fbb8827501a81bb69350b63328",
+      "git_blob": "ac90d67d055db1539c79a41331a2c8434bb56e2e"
+    },
+    "results/contact_H080_soft_free_actual_first_return_measured_prefix_4f20805d.json": {
+      "bytes": 21029,
+      "sha256": "66d463bdbd6a6fbdc02f7e9faab7bb0cf497eee8308b339e8164dcdf3fe935dd",
+      "git_blob": "6eca1b1a47c788e5daf640d02a196c5f8561c9f3"
+    },
+    "results/contact_H080_fixed_sync_192_actual_chronological_prefix_4f20805d.json": {
+      "bytes": 36250,
+      "sha256": "bceac0e1d471aaf276847a5e3016f1b93c90351a8c94859f7e22d71f4b7cf7be",
+      "git_blob": "18806857a35efe351e864c60f4ad77937d0f85ce"
+    },
+    "results/contact_H080_soft_sync_191_actual_chronological_prefix_4f20805d.json": {
+      "bytes": 44584,
+      "sha256": "06b517125c51590c12ad1155790656e06b20c4d1569e11b2b37f12b472d3bd8c",
+      "git_blob": "e4ba884e56f03563d242b60d0b5b00b44a918540"
+    },
+    "results/runs/47491015309/extension-1-contact-H060-fixed-free-actual30-through-first-return-with-current-G5-products/output/source_step_001.json": {
+      "bytes": 4557,
+      "sha256": "9b3ddc26037d6526569a2cfbe7747fac87d47bb33dcd50254e27af1a4c1d42dd",
+      "git_blob": "4673c183f860e04879d50c2dddb6af4fc30f5b36"
+    },
+    "results/runs/47491015309/extension-1-contact-H060-fixed-free-actual30-through-first-return-with-current-G5-products/output/source_step_002.json": {
+      "bytes": 4790,
+      "sha256": "f0455420d9fe1262fe1d70914dddce35cc14c8952537034bdad799a139cccd4d",
+      "git_blob": "70c6ecbbfcf2822615d49548df7f9919b5d9e236"
+    },
+    "results/runs/47491015309/extension-1-contact-H060-fixed-free-actual30-through-first-return-with-current-G5-products/output/source_step_000.json": {
+      "bytes": 3644,
+      "sha256": "e2a58652e70660f456dcbf433471644d69031ae0d94917e9c1412840b484cb40",
+      "git_blob": "47a05a63525b185d554b544bb898ce6529e3d661"
+    },
+    "results/runs/47491015309/extension-1-contact-H060-fixed-free-actual30-through-first-return-with-current-G5-products/output/source_step_003.json": {
+      "bytes": 4609,
+      "sha256": "1455d3ca405d54ad31e63f9e5d232dc4ebb9b88a276f6bb9c69ecc4689171688",
+      "git_blob": "8586a6c2d2c8e36cecfd2ee00a911e04dd9058df"
+    },
+    "results/runs/47491015309/extension-1-contact-H060-fixed-free-actual30-through-first-return-with-current-G5-products/output/source_step_005.json": {
+      "bytes": 4790,
+      "sha256": "2afffd9c29f0f117c41063848607b8c0df481878c329553381f9c751cf9d95f0",
+      "git_blob": "a7aed1c1078dc5f8d5b0b9885dc4e6fe2ae15b22"
+    },
+    "results/runs/47491015309/extension-1-contact-H060-fixed-free-actual30-through-first-return-with-current-G5-products/output/source_step_004.json": {
+      "bytes": 4579,
+      "sha256": "0d24aa350b05923e8e8b261b4ca9eb255021789cb365e510e4d2d29d7a9737d0",
+      "git_blob": "cda9c54ce5206df6c398682032cdf1bd16011855"
+    },
+    "results/runs/47491015309/extension-1-contact-H060-fixed-free-actual30-through-first-return-with-current-G5-products/output/source_step_006.json": {
+      "bytes": 4573,
+      "sha256": "a0ec37e9206a1de8d8b3eb89a2dd10341e5ae33f8a14e655fca4abe667441667",
+      "git_blob": "3cd35ec492f694b29ca4cf736a6b5bca44a10a56"
+    },
+    "results/runs/47491015309/extension-1-contact-H060-fixed-free-actual30-through-first-return-with-current-G5-products/output/source_step_007.json": {
+      "bytes": 4569,
+      "sha256": "eed85067ddb8eacc798150fe3b12eee3eae983a23bd11baf944bb29430f59be0",
+      "git_blob": "65bca097b77a32e7fee8b7106d75d490ba880a3f"
+    },
+    "results/runs/47491015309/extension-1-contact-H060-fixed-free-actual30-through-first-return-with-current-G5-products/output/source_step_008.json": {
+      "bytes": 4566,
+      "sha256": "0866078f9d0b2e0d9fc79f181f03cf4b761c63f06bd07eb4849dfdc0c3ef5c07",
+      "git_blob": "68039d77234b681dceb52caef97f7d269d721f0c"
+    }
+  },
+  "cases": [
+    {
+      "thickness_mm": 0.2,
+      "waist": "fixed",
+      "lower_pole": "free_yaw",
+      "source": "results/contact_H020_fixed_free_192_actual_chronological_prefix_4f20805d.json"
+    },
+    {
+      "thickness_mm": 0.2,
+      "waist": "fixed",
+      "lower_pole": "synchronous",
+      "source": "results/contact_H020_fixed_sync_actual_first_return_measured_prefix_4f20805d.json"
+    },
+    {
+      "thickness_mm": 0.2,
+      "waist": "compliant",
+      "lower_pole": "free_yaw",
+      "source": "results/contact_H020_soft_free_192_actual_chronological_prefix_4f20805d.json"
+    },
+    {
+      "thickness_mm": 0.2,
+      "waist": "compliant",
+      "lower_pole": "synchronous",
+      "source": "results/contact_H020_soft_sync_actual_first_return_measured_prefix_4f20805d.json"
+    },
+    {
+      "thickness_mm": 0.4,
+      "waist": "fixed",
+      "lower_pole": "free_yaw",
+      "source": "results/contact_H040_fixed_free_actual_first_return_measured_prefix_4f20805d.json"
+    },
+    {
+      "thickness_mm": 0.4,
+      "waist": "fixed",
+      "lower_pole": "synchronous",
+      "source": "results/contact_H040_fixed_sync_actual_first_return_measured_prefix_4f20805d.json"
+    },
+    {
+      "thickness_mm": 0.4,
+      "waist": "compliant",
+      "lower_pole": "free_yaw",
+      "source": "results/contact_H040_soft_free_actual_first_return_measured_prefix_4f20805d.json"
+    },
+    {
+      "thickness_mm": 0.4,
+      "waist": "compliant",
+      "lower_pole": "synchronous",
+      "source": "results/contact_H040_soft_sync_actual_first_return_measured_prefix_4f20805d.json"
+    },
+    {
+      "thickness_mm": 0.6,
+      "waist": "fixed",
+      "lower_pole": "free_yaw",
+      "source": "results/H060_measured_40_pending45_and_separate_80_trial_prefix_4f20805d.json",
+      "source_steps": [
+        "results/runs/47491015309/extension-1-contact-H060-fixed-free-actual30-through-first-return-with-current-G5-products/output/source_step_000.json",
+        "results/runs/47491015309/extension-1-contact-H060-fixed-free-actual30-through-first-return-with-current-G5-products/output/source_step_001.json",
+        "results/runs/47491015309/extension-1-contact-H060-fixed-free-actual30-through-first-return-with-current-G5-products/output/source_step_002.json",
+        "results/runs/47491015309/extension-1-contact-H060-fixed-free-actual30-through-first-return-with-current-G5-products/output/source_step_003.json",
+        "results/runs/47491015309/extension-1-contact-H060-fixed-free-actual30-through-first-return-with-current-G5-products/output/source_step_004.json",
+        "results/runs/47491015309/extension-1-contact-H060-fixed-free-actual30-through-first-return-with-current-G5-products/output/source_step_005.json",
+        "results/runs/47491015309/extension-1-contact-H060-fixed-free-actual30-through-first-return-with-current-G5-products/output/source_step_006.json",
+        "results/runs/47491015309/extension-1-contact-H060-fixed-free-actual30-through-first-return-with-current-G5-products/output/source_step_007.json",
+        "results/runs/47491015309/extension-1-contact-H060-fixed-free-actual30-through-first-return-with-current-G5-products/output/source_step_008.json"
+      ]
+    },
+    {
+      "thickness_mm": 0.6,
+      "waist": "fixed",
+      "lower_pole": "synchronous",
+      "source": "results/contact_H060_fixed_sync_and_soft_free_measured_prefix_25_35_4f20805d.json"
+    },
+    {
+      "thickness_mm": 0.6,
+      "waist": "compliant",
+      "lower_pole": "free_yaw",
+      "source": "results/contact_H060_fixed_sync_and_soft_free_measured_prefix_25_35_4f20805d.json"
+    },
+    {
+      "thickness_mm": 0.6,
+      "waist": "compliant",
+      "lower_pole": "synchronous",
+      "source": "results/contact_H060_soft_sync_188_accepted_first_return_prefix_4f20805d.json"
+    },
+    {
+      "thickness_mm": 0.8,
+      "waist": "fixed",
+      "lower_pole": "free_yaw",
+      "source": "results/contact_H080_fixed_free_188_accepted_first_return_prefix_4f20805d.json"
+    },
+    {
+      "thickness_mm": 0.8,
+      "waist": "fixed",
+      "lower_pole": "synchronous",
+      "source": "results/contact_H080_fixed_sync_192_actual_chronological_prefix_4f20805d.json"
+    },
+    {
+      "thickness_mm": 0.8,
+      "waist": "compliant",
+      "lower_pole": "free_yaw",
+      "source": "results/contact_H080_soft_free_actual_first_return_measured_prefix_4f20805d.json"
+    },
+    {
+      "thickness_mm": 0.8,
+      "waist": "compliant",
+      "lower_pole": "synchronous",
+      "source": "results/contact_H080_soft_sync_191_actual_chronological_prefix_4f20805d.json"
+    }
+  ]
+}
