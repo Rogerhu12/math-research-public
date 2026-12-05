@@ -49,10 +49,13 @@ class RetainedReference(original.FixedCompatibleReference):
         self.restored_query_hits = 0
         self.maximum_inverse_error = self.old_manifest["maximum_target_inverse_error"]
         self.restored_files = []
-        for file in sorted(self.directory.glob("frozen-reference-query-*.npz")):
+        retained_dir = experiment.out / "retained_reference_queries"
+        retained_dir.mkdir(exist_ok=True)
+        for file in sorted(self.directory.rglob("frozen-reference-query-*.npz")):
             with np.load(file) as old:
                 key = str(old["query_sha256"])
             self.disk[key] = file
+            shutil.copy2(file, retained_dir / ("frozen-reference-query-" + key + ".npz"))
         if not self.disk:
             raise ArithmeticError("The paid fixed-reference queries were not restored")
         shutil.copy2(source, experiment.out / source.name)
