@@ -232,3 +232,19 @@ Bertrand 的已刊 CM 高度定理（LNM 1068，1984，Cor. 1）以及 Agboola�
 Schneider–Perrin-Riou 的精确阶定理把普通特征级数在零点恰为原秩的条件等同于**同时**原圆分高度非退化、通常原 $\Sha[p^\infty]$ 有限。Perrin-Riou 原著 Th. 22 还明确区别完整 Selmer 配对和事先假定原 Sha 有限后才出现的点群判别式。Wuthrich 的族定理固定 $p$ 并变椭圆曲面截面的专化。Banwait 预印本 §15 Problem 15.1 将两独立有理点的原圆分高度非退化列为开放问题。Calonge Fabregat 预印本 §5.1 (H5) 明确假定原 $c_2(p)\ne0$，Lemma 5.2(2) 正从 H5 推出普通 Sha 有限和 $\det H\ne0$，其辅助导出 Heegner 类的平方关系没有提供这项前提。未查到这些定理中有对两条指定扭的跨 $p$ 行列式或 usual Selmer 余秩绝对上界。[Perrin-Riou 原文](https://www.numdam.org/issue/MSMF_1984_2_17__1_0.pdf) · [Stein–Wuthrich 定理 6.1](https://wstein.org/papers/mcom2649-iwasawa-alg.pdf) · [Wuthrich 的族定理](https://doi.org/10.1112/S0024610704005277) · [Banwait §15](https://arxiv.org/html/2609.08431v1#S15) · [Calonge Fabregat §5.1](https://arxiv.org/html/2611.09192v1#S5.SS1)
 
 私库 q-BSD R4973（7b7a3432bb6）对 CM 两型给整 $\operatorname{Sel}_p$ 的更小**相对**维数界。对每个固定 $M\mid p^f-1$，其尺度仍为 $(\tfrac12\prod_{\ell\mid M}(1-1/\ell)+o_{E,M}(1))(p^f-1)$，$f=1,2$，未给联合绝对上界。R4976 的有界逐层扩域恰杀 $\ell\le b$ 的原主部，无统一 $b(E)$；BSD 母题 R159 的稳定无限扩域已固定一条不同的曲线和一个惰性 $p$，R477 的两个原符号非零例在 $E_{34}$、$p=4211$，未给本题跨 $p$ 结论。
+
+## R41、惰性原判据与行列式输入的范围
+
+[R41](results/R41-a-hasse-translation-square-for-the-complete-original-ordinary-test.md)（78f8cb54322b）在普通素数将完整 Bell 端项计算成 Miller 函数的一项平方和导数，再以具有规范首符号的 Hasse 算子平方读出原第一数位。两个有理三元幂级数的完整标准对角系数 $a_{d,p}$ 在分裂 $p$ 处按明示单位给出两曲原数位，在惰性素数处由四阶自同构恒等消失。严格同号及复主项即便全部成立，仍没有推出无限多个 $p$ 的至少一个原数位非零。a091 的 R4 已经构造了含全部三位数据的固定一元级数。R41 补出原完整角项的几何平方与固定三元有理系数表示。[前会一元公式](../Astra-2Sha-a091f83b-20261203/results/R4-all-prime-third-digit-from-the-same-series.md)
+
+惰性素数的原通常 Selmer 上界已分别登记于母 R1082（137）和 4ec5 R3（219，42f36bc9e398）。已有较强界 $s_p\le v(c_p(d))$，秩二强迫 $v(c_p(d))\ge2$，不能从 $c_p/p\bmod p$ 得到惰性的成功素数。$v(c_p(d))\le3$ 对单位外的良惰性素数足以达到该曲线的原结论。私库 q-BSD 会 328104c8 的惰性一般 CM 稿（8201b1c0d7ae）给 $s_p\le1+v(c_p)$，未加强两个固定扭的旧上界。[母 R1082](../../rank2-sha-infinitely-many-p/results/R1082-one-highest-critical-value-bounds-the-whole-residual-selmer-group-at-a-supersingular-gaussian-prime.md) · [219 的原上界](../Astra-ShaPair-4ec5e805-20261203/results/R3-e219-weight-p-highest-critical-value-bounds-usual-selmer.md)
+
+11 月 28 日 Bachmann 作者稿中可以独立取用的 Lean 引理为 NonWolstenholme/RankVal.lean 的 padicNorm_det_le_of_red。若 $A\in M_n(\mathbf Z_{(p)})$ 的模 $p$ 约化分解成 $n\times r$ 与 $r\times n$ 两矩阵之积，则 $v_p(\det A)\ge n-r$。作者反设固定有理关系 $B_{p-5}=\alpha B_{p-3}+\beta$ 在全部充分大素数成立，由三次、五次谐和和的逐项部分分式恒等式，把特定偶、奇配对矩阵改写成 $p/4<n\le p/3$ 的短和。另以 $q=24m+1$ 专门的极点结构取到非零 $(2m-5)$ 阶子式；小素数处分母损失 $(10+o(1))m^2$，其余各段的估计贡献 $(121/12+o(1))m^2$。这是该矩阵在各素数的降秩和分母配额。原两个标量同时为零尚未给出这样的整矩阵秩界。若一个拟议矩阵只在分裂素数能证明降秩，便不能照用原稿对全部素数的质量。[作者 TeX](https://github.com/henrik3141/FiniteMZVLinearIndependenceLean/blob/3eba70f1b09f81d3632e0c9012b64405703f240c/paper/LinearIndependenceInWeightsThreeAndFive.tex) · [通用秩界的 Lean 原文](https://github.com/henrik3141/FiniteMZVLinearIndependenceLean/blob/3eba70f1b09f81d3632e0c9012b64405703f240c/NonWolstenholme/RankVal.lean)
+
+可以直接检验严格正定 Gram 矩阵、固定有理三元对角、正复渐近和无分母这四个条件的边界。取
+$$
+R(X,Y,Z)=\frac{XY(1-Y)^3}{((1-Y)^4-X^4)(1-Z)} .
+$$
+其标准对角子列 $a_{4h+1}=\binom{8h}{4h}$，其余系数零。这来自按 $X^{4h+1}$ 展开的 $Y/(1-Y)^{4h+1}$。又 $\binom{8h}{4h}=\int_0^4 x^{4h}\,dx/(\pi\sqrt{x(4-x)})$，故该子列的全部平移 Hankel Gram 均严格正定；Stirling 公式给正指数主项。但是对每一分裂素数 $p$，$a_p=\binom{2p-2}{p-1}$ 正好被 $p$ 整除一次。惰性素数的系数恒为零。取固定 $k$ 次逐项幂时仍为无限支撑正测度的矩，分裂素数的赋值恰为 $k$。本例说明 R41 仍需原 Hecke 数位所特有的一个算术输入。
+
+#84 R28（7fc40e2c32c3）把两曲普通原判据完整写成两个固定简单极核的平坦迹，已给出的复界 $O(p^4)$ 与坏时的 $p^2$ 整除相容。#85 R22 补篇（007c66d019ed）在实际四元原函数的两槽得到负矩与真极点，推出三零截面及四元函数非 D-finite；完整一元对角和水平素数未定。#85 R23（c3149a37543e）在同一变化 packet 上用两个固定旧 CM 点之比读出原角项。母题 j=0 曲线的纯四次子列有任意大阶的非零真 Hankel 子式，固定平移的复上界为 $-12s^2\log s+O(s^2)$ 的对数尺度；即使由整个原群无穷可同时迫使四个原样本满足 $v_p(b_{lh})\ge5-l$，这些逐点条件到同一子式算术整除仍是该稿明确保留的缺口。[母题非零子式](../../rank2-sha-infinitely-many-p/notes/2026-12-05-nonzero-principal-hankel-minors-of-the-pure-fourth-subsequence.md) · [四个原样本](../../rank2-sha-infinitely-many-p/notes/2026-12-05-four-original-elliptic-samples-for-the-complete-test.md)
