@@ -1,0 +1,38 @@
+{
+  "source_script": "scripts/r939_move_a_true_cartesian_spindle_field_and_two_forward_labels_against_the_frozen_induced_metric_of_the_six_layout_middle_surface.py",
+  "source_git_blob": "6c8b663b715ca8692e5ccba09fb1809e77eb9739",
+  "dependency_blobs": {},
+  "scope": "A Cartesian change fixing the initial and true middle bodies and two globally controlled forward chart components. Seven complete layouts. The reference is the literal metric of frame 0.5 of 47509175263 in its archived material chart.",
+  "source_run": 47509175263,
+  "input_world_sha256": "5bc32f3e4e27952c8f4ef52509bf779491413b01682a4c590f0c09c2a4c4f107",
+  "input_bundle_sha256": "4d8275f8fa8a273601f71a9a4af2abf715f19816d356c8c66e7eca6284c14189",
+  "plan": {
+    "radial": 16,
+    "angular": 14
+  },
+  "grid": [
+    551,
+    176
+  ],
+  "held": [
+    86,
+    63,
+    15
+  ],
+  "radius": 0.716,
+  "k_design": 1.379,
+  "k_accept": 1.387,
+  "rays": 9,
+  "steps": 4,
+  "amplitudes": [
+    1,
+    0.55,
+    0.29,
+    0.14,
+    0.07
+  ],
+  "limit": 0.011,
+  "trust": 0.0028,
+  "smooth": 0.0074,
+  "seconds": 260
+}
