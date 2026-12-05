@@ -10,7 +10,7 @@ from scipy.optimize import linprog
 
 PER=2*np.pi
 
-def model(F,G,layer,x,u,trust=1.,stabilization=0.):
+def model(F,G,layer,x,u,trust=1.,stabilization=0.,capture=None):
     """Return a new innermost layer in an existing actual material composition.
 
     F['T'][n,i,k] and F['acc'][n,i,j,k] are the derivatives in the
@@ -18,6 +18,7 @@ def model(F,G,layer,x,u,trust=1.,stabilization=0.):
     labels. layer.c is zero; the variables are its normalized coefficients,
     with first all x coefficients and then all u/(2*pi) coefficients.
     """
+    if not 0<trust<=1:raise ValueError('Trust must lie in the certified unit coefficient box')
     if np.max(abs(layer.c))!=0:raise ValueError('Support model requires a fresh zero layer')
     B,Bx,Bu,*_=layer.tensor_basis(x,u)
     T=F['T'];A=F['acc'];I=T@T.transpose(0,2,1)
@@ -58,6 +59,7 @@ def model(F,G,layer,x,u,trust=1.,stabilization=0.):
         Lc=sparse.hstack((-sparse.eye(2*m),sparse.csr_matrix((2*m,1)),-np.ones((2*m,1))),format='csr')
         A_ub=sparse.vstack((A_ub,Uc,Lc),format='csr');b_ub=np.r_[b_ub,np.zeros(4*m)]
         objective=np.r_[objective,float(stabilization)];bounds.append((0.,float(trust)))
+    if capture is not None:capture(A_ub,b_ub,objective,bounds)
     result=linprog(objective,A_ub=A_ub,b_ub=b_ub,bounds=bounds,method='highs-ipm')
     report=dict(success=bool(result.success),status=int(result.status),message=str(result.message),
         variables=len(bounds),rows=A_ub.shape[0],nonzeros=A_ub.nnz,trust=float(trust),
