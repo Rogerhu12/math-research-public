@@ -78,6 +78,9 @@ class BoundaryForms:
         self.B=np.zeros((n+1,self.count))
         for sg,(ids,weight) in ((-1,layer[0]),(1,layer[-1])):
             self.B+=sg*self.G[1][ids].T@(weight[:,None]*traces[ids])
+        # For the constant-difference trace the boundary pairing is exactly the winding period.
+        self.B[:,0]=0.
+        self.B[-1,0]=TAU
         self.interior_count=len(self.ii)
 
     def solve(self,W):
