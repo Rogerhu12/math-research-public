@@ -1,0 +1,132 @@
+{
+  "reader": {
+    "path": "scripts/contact_190_compliant_chronological_archives_to_measured_return_4f20805d.py",
+    "sha256": "5fd926c193213feedd1af94034c71685c7f219a7eb76511787cad37816514178"
+  },
+  "cases": [
+    {
+      "fixture": "H040-fixed-sync",
+      "control": "fixed-sync",
+      "h_mm": 0.4,
+      "springs": 0,
+      "physical_owner": "d335f27e8ced822bab807d9b2e74c10c0584052c1dd3e65828f9e7c729039e0e",
+      "replay_run": "47536379766",
+      "replay_job": 145724694843,
+      "replay_commit": "9cd494095475836ccf72bd3ae19d259ac6ac0c6f",
+      "entry": {
+        "path": "scripts/contact_H040_fixed_sync_from_measured_source_and_own_two_pad_rules_4f20805d.py",
+        "sha256": "f4b063d216c935b285adbecd148f3205328a0568b7207ff9df5cb6b44ecbacb3"
+      },
+      "request": {
+        "path": "parameters/contact_H040_fixed_sync_192_real_chronological_archive_4f20805d.json",
+        "commit": "9cd494095475836ccf72bd3ae19d259ac6ac0c6f",
+        "sha256": "7e194dd0eea27acbd658f7a3df6540edb47245c7d5ab0e51fe66939636e29e5b"
+      },
+      "source": {
+        "path": "results/source_receipts/contact_H040_fixed_sync_192_chronological_prefix_replayed_by_210_4f20805d.json",
+        "bytes": 16009,
+        "sha256": "8ebd6df2eab8f34ad3adcfa42316f7d02b738d33b64de2f114314e1e8cb75c01",
+        "stdout_label": "ACTUAL_ORIGINAL_CHRONOLOGICAL_PREFIX"
+      }
+    },
+    {
+      "fixture": "H060-fixed-sync",
+      "control": "H060-fixed-sync",
+      "springs": 0,
+      "physical_owner": "fe34485ef2c5c0764283d0630cf79cc079442d2eedf2d8dd43b1333bf9904f1d",
+      "replay_run": "47537653041",
+      "replay_job": 145728619052,
+      "replay_commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "entry": {
+        "path": "scripts/contact_H060_measured_first_return_from_complete_archive_4f20805d.py",
+        "sha256": "b2b293928ad1f1f1de4909b07408cbb2e95c47a58bb4ef9222b54a0938323159"
+      },
+      "request": {
+        "path": "parameters/contact_H060_fixed_sync_194_archived_field_to_first_return_4f20805d.json",
+        "commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+        "sha256": "fbbb7b7daa9e25ff92976f23e5ea89a1c82aa5f790e3ab69c685e9c92998cf41"
+      },
+      "source": {
+        "path": "results/source_receipts/contact_H060_fixed_sync_194_chronological_prefix_replayed_by_211_4f20805d.json",
+        "bytes": 17484,
+        "sha256": "1493ef40aacde499284b611c28900e618d2d751fef8269ea963e8ff69a7f85c5",
+        "stdout_label": "ACTUAL_ORIGINAL_CHRONOLOGICAL_PREFIX"
+      },
+      "h_mm": 0.6,
+      "material": [
+        {
+          "path": "parameters/contact_H060_fixed_sync_own_geometry_from_natural_A_4f20805d.json",
+          "sha256": "41eeea0bffa7e80f7a44383b9863385143e492a0d3f3cc00902077a427ac96cd",
+          "commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04"
+        },
+        {
+          "path": "parameters/contact_H060_fixedsync300_fine_fingertips_current_4f20805d.json",
+          "sha256": "e2cef4e8db303744bfd61bb6f55859410f211a77e800376be6ba77561ce02628",
+          "commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04"
+        }
+      ]
+    },
+    {
+      "fixture": "H060-soft-free",
+      "control": "H060-compliant-free",
+      "springs": 2,
+      "physical_owner": "b3628aba94cc28baa97ebd52c3e4814f3628c83bdcfb44683bbf587519b4483c",
+      "replay_run": "47537653041",
+      "replay_job": 145728619079,
+      "replay_commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "entry": {
+        "path": "scripts/contact_H060_measured_first_return_from_complete_archive_4f20805d.py",
+        "sha256": "b2b293928ad1f1f1de4909b07408cbb2e95c47a58bb4ef9222b54a0938323159"
+      },
+      "request": {
+        "path": "parameters/contact_H060_soft_free_194_archived_field_to_first_return_4f20805d.json",
+        "commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+        "sha256": "d52d653026f5a0fee35e9fd4fb49a9b9e23dd65f1e83c70be5f071b35b8ac22a"
+      },
+      "source": {
+        "path": "results/source_receipts/contact_H060_soft_free_194_chronological_prefix_replayed_by_211_4f20805d.json",
+        "bytes": 22717,
+        "sha256": "f895b4aaf548646010183e0828940720ecbb3703314381fd25f12357333014b8",
+        "stdout_label": "ACTUAL_ORIGINAL_CHRONOLOGICAL_PREFIX"
+      },
+      "h_mm": 0.6,
+      "material": [
+        {
+          "path": "parameters/contact_H060_soft_free_fine_pad_635_natural_path_4f20805d.json",
+          "sha256": "b26191a8b14e352624f483fa0b1dded7dddf11ebca46942c241aefa9776e412c",
+          "commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04"
+        },
+        {
+          "path": "parameters/contact_H060_soft_free_270_actual_phase_same_635_finer_fingertips_4f20805d.json",
+          "sha256": "0ee695beb579f5ac0becc0a9bc2ffdd2543c790ad374c1409250606b72bc9161",
+          "commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04"
+        }
+      ]
+    },
+    {
+      "fixture": "H040-soft-sync",
+      "control": "compliant-sync",
+      "h_mm": 0.4,
+      "springs": 2,
+      "physical_owner": "b468b48b4913c057d54c3d35b96614af4771270fca486aa8517d7e5b163e743d",
+      "replay_run": "47537653041",
+      "replay_job": 145728619109,
+      "replay_commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "entry": {
+        "path": "scripts/contact_H040_soft_sync_actual_first_return_after_measured_pad_replay_4f20805d.py",
+        "sha256": "7d573a7e357d9b2616e56f86b9aab68ef3e54ebfc9277e4fe40676ead3069b08"
+      },
+      "request": {
+        "path": "parameters/contact_H040_soft_sync_194_archived_field_to_first_return_4f20805d.json",
+        "commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+        "sha256": "b0ac73204c5d863eed4d6682e19d9ff65977a17e571c0276b25d1fd1068b99b4"
+      },
+      "source": {
+        "path": "results/source_receipts/contact_H040_soft_sync_194_chronological_prefix_replayed_by_211_4f20805d.json",
+        "bytes": 14803,
+        "sha256": "b5e44ec94cb6d28110d5a78a227848fe7d9f37b75043a2268c2fd4285754bc0b",
+        "stdout_label": "ACTUAL_ORIGINAL_CHRONOLOGICAL_PREFIX"
+      }
+    }
+  ]
+}

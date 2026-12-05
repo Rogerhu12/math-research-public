@@ -1,0 +1,146 @@
+{
+  "cases": [
+    {
+      "fixture": "H040-fixed-sync",
+      "h_mm": 0.4,
+      "source_path": "results/source_receipts/contact_H040_fixed_sync_192_chronological_prefix_replayed_by_210_4f20805d.json",
+      "measured_run": 47506555501,
+      "measured_archive": 15937667535,
+      "measured_archive_sha256": "0806d02e18297dfec07473743532a2498045640f16677f3acf6c3cb526a50c06",
+      "replay_run": "47536379766",
+      "replay_job": 145724694843,
+      "accepted_fields": 8,
+      "last_index": 7,
+      "last_theta_deg": 35,
+      "last_x": "40d6b60b03dd78a989f56d2c19f1b5e5b28df250630d94cf133e24a4820823d4",
+      "last_open_N": [
+        1.5005471923800193,
+        1.5005471923799885
+      ],
+      "last_drive_Nm": 0.03208675112957217,
+      "last_upper_Nm": 0.01801713150863163,
+      "last_lower_Nm": 0.014069619620940539,
+      "last_amplitude_ratio": 1.2325281532810253,
+      "last_projected_inf": 0.0000010400749270850953,
+      "last_stability": "not_assessed_on_this_ordinary_stationary_field",
+      "independent_read_at_last": {
+        "member": "physical_007.json",
+        "sha256": "b3d7ffcfec12185337d336174e6a9f0d75026a0b202aaafbbba0c69aa6ad0d2f",
+        "source_axes": {
+          "g3t512": {
+            "stationary": true,
+            "projected_inf": 0.000001039253161839287
+          },
+          "g5t256": {
+            "stationary": true,
+            "projected_inf": 0.0000010400749795702331
+          }
+        }
+      }
+    },
+    {
+      "fixture": "H060-fixed-sync",
+      "h_mm": 0.6,
+      "source_path": "results/source_receipts/contact_H060_fixed_sync_194_chronological_prefix_replayed_by_211_4f20805d.json",
+      "measured_run": 47509241740,
+      "measured_archive": 15938512699,
+      "measured_archive_sha256": "d6cd7744f37ebfa23b112737af3f090bda18647635f2b8cde56b8bcbb6bcde25",
+      "replay_run": "47537653041",
+      "replay_job": 145728619052,
+      "accepted_fields": 10,
+      "last_index": 9,
+      "last_theta_deg": 45,
+      "last_x": "6306e20a0ffa4c27dc6b1966e4e07baa58b7e430e7d349e3111ee9a965e21a9d",
+      "last_open_N": [
+        6.581640152976819,
+        6.581640152976664
+      ],
+      "last_drive_Nm": 0.16720875185464887,
+      "last_upper_Nm": 0.09008518251639021,
+      "last_lower_Nm": 0.07712356933825866,
+      "last_amplitude_ratio": 1.3112060597341682,
+      "last_projected_inf": 0.000017156645834768853,
+      "last_stability": "not_assessed_on_this_ordinary_stationary_field",
+      "independent_read_at_last": null
+    },
+    {
+      "fixture": "H060-soft-free",
+      "h_mm": 0.6,
+      "source_path": "results/source_receipts/contact_H060_soft_free_194_chronological_prefix_replayed_by_211_4f20805d.json",
+      "measured_run": 47509241740,
+      "measured_archive": 15938194941,
+      "measured_archive_sha256": "5390ff2824da2df54a3673b4d469b850119ebc5d34f9e816924df69fbdd33640",
+      "replay_run": "47537653041",
+      "replay_job": 145728619079,
+      "accepted_fields": 13,
+      "last_index": 12,
+      "last_theta_deg": 59.99999999999999,
+      "last_x": "f80ca89ef8a257566360df573a3b6da59026268327641d0a05fe8e4e791264ea",
+      "last_open_N": [
+        4.576054934697252,
+        4.57605493469425
+      ],
+      "last_drive_Nm": 0.15048838160905656,
+      "last_upper_Nm": 0.15048838160905656,
+      "last_lower_Nm": 0,
+      "last_amplitude_ratio": 1.1225408373815735,
+      "last_projected_inf": 0.00001503295804978729,
+      "last_stability": "not_assessed_on_this_ordinary_stationary_field",
+      "independent_read_at_last": {
+        "member": "physical_012.json",
+        "sha256": "ff0156f9fdb985bc05c9798ef52445d0db6b38caed2b206ccdd7df3c9a8d5a49",
+        "source_axes": {
+          "g3t512": {
+            "stationary": true,
+            "projected_inf": 0.000015031004325431275
+          },
+          "g5t256": {
+            "stationary": true,
+            "projected_inf": 0.000015032958135540527
+          }
+        }
+      }
+    },
+    {
+      "fixture": "H040-soft-sync",
+      "h_mm": 0.4,
+      "source_path": "results/source_receipts/contact_H040_soft_sync_194_chronological_prefix_replayed_by_211_4f20805d.json",
+      "measured_run": 47509241740,
+      "measured_archive": 15938576242,
+      "measured_archive_sha256": "7d0826ee446ba4037c4e654ce10d62c5f8bcb232d3183e1400f3b9c3219fa94d",
+      "replay_run": "47537653041",
+      "replay_job": 145728619109,
+      "accepted_fields": 7,
+      "last_index": 6,
+      "last_theta_deg": 29.999999999999996,
+      "last_x": "44e8c41ce3600e1481bdb030d0fcd11c69b843b36f9641417f9132134d25f429",
+      "last_open_N": [
+        0.7508211605671842,
+        0.7508211605671843
+      ],
+      "last_drive_Nm": 0.015551832174661627,
+      "last_upper_Nm": 0.008416242547477795,
+      "last_lower_Nm": 0.007135589627183832,
+      "last_amplitude_ratio": 1.151396836389508,
+      "last_projected_inf": 0.000007446603677293895,
+      "last_stability": "not_assessed_on_this_ordinary_stationary_field",
+      "independent_read_at_last": {
+        "member": "physical_006.json",
+        "sha256": "30c1f61a65db5cbc69c854260782c9849030d6ec675e886251f73d88e27fbed0",
+        "source_axes": {
+          "g3t512": {
+            "stationary": true,
+            "projected_inf": 0.000007446241227924506
+          },
+          "g5t256": {
+            "stationary": true,
+            "projected_inf": 0.000007446603744238957
+          }
+        }
+      }
+    }
+  ],
+  "new_source_integrals": 0,
+  "new_accepted_fields": 0,
+  "scope": "Each source file contains the complete original accepted prefix and the load of each node. Each replay checked the stored G5 material gradient and linked chronological predecessor in its own original archive."
+}
