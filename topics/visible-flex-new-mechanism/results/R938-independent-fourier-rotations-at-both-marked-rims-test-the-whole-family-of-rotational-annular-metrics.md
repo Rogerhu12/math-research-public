@@ -27,3 +27,24 @@ $$
 For a primal stationary energy its spatial derivative is the energy-tensor variation on its minimizing trial. For a stationary stream lower form the sign reverses on its maximizing trial. Thus one selected phase witness supplies a gradient in the actual Cartesian positions. At a multiple eigenvalue the same formula differentiates the fixed Rayleigh witness. Numerical upper and lower Galerkin matrices require a separate integration bound for rigorous inequalities on a continuous surface.
 
 The implementation uses a shared interior stiffness factorization for all primal traces, a full stream space including the degree-one angle for the lower matrix, and the actual two registered physical boundary angles. It also records the physical area and the untransformed fixed-metric comparison. [Numerical response operator](../scripts/r938_recover_the_multimode_dirichlet_form_and_its_spatial_derivative_on_both_complete_registered_polar_rims.py)
+
+## Rim harmonic measure and orthogonal frequency blocks
+
+Let $H$ denote the Dirichlet boundary form of the physical annulus on any finite set of marked traces, taken modulo global constants. Let $L\le H\le U$ be certified lower and upper matrices on the same space. For every rotational reference the trace $a$ representing the constant difference between rims is orthogonal in boundary energy to all nonconstant angular traces. Two groups that contain disjoint absolute Fourier orders are likewise orthogonal. This includes an arbitrary relative terminal phase. If the physical metric is within tolerance $\varepsilon$ of such a reference, every pair of vectors from these two respective groups satisfies
+$$
+ \frac{|a^THb|}{\sqrt{(a^THa)(b^THb)}}\le \varepsilon . \tag{1}
+$$
+Indeed orthonormalize $a,b$ in the reference energy. The resulting physical matrix on their span has its eigenvalues between $1/k$ and $k$, where $k=\sqrt{(1+\varepsilon)/(1-\varepsilon)}$. For any positive two-by-two matrix with eigenvalues $x\le y$, the normalized off-diagonal entry has absolute value at most $(y-x)/(y+x)$. To see this, keep its determinant $xy$ fixed and use the upper bound $(x+y)^2/4$ on the product of its diagonal entries. This yields (1) with exactly $(k^2-1)/(k^2+1)=\varepsilon$.
+
+Put $D=U-L$ and $M=U+L$. Since $-D\le 2H-M\le D$, restriction to the range of $D$ and operator Cauchy–Schwarz give
+$$|a^T(2H-M)b|\le\sqrt{(a^TDa)(b^TDb)}.$$
+The same bound follows by adding a small multiple of the identity if $D$ is singular. It is sharp for the full interval of admissible symmetric forms, by choosing a self-adjoint contraction taking $D^{1/2}a/\|D^{1/2}a\|$ to the signed direction of $D^{1/2}b$. Consequently a directly testable necessary lower bound on tolerance is
+$$
+\frac{|a^TMb|-\sqrt{(a^TDa)(b^TDb)}}
+     {2\sqrt{(a^TUa)(b^TUb)}}\le\varepsilon . \tag{2}
+$$
+For a constant-difference $a$ and a test supported on one rim, $a^THb$ is the corresponding Fourier coefficient of the physical capacitary conormal flux, in the actual material register. This identifies which rim and which angular orders contribute.
+
+For fixed $a$ and prescribed partner space $F$ there is a one-dimensional solve for the strongest nonnegative bound (2). After whitening $U|_F$, the normalized maximization is of $m\cdot x-\|Gx\|$ over $\|x\|\le1$, with $m$ the whitened moment $Ma$ and $G$ the positive square root of the whitened restriction of $(a^TDa)D$. The value is the Euclidean distance from $m$ to $G$ of the closed unit ball. Projection on that ellipsoid gives the maximizing direction. In principal axes $s_i$ and coordinates $m_i$, the exterior projection has coordinates $s_i^2m_i/(s_i^2+\lambda)$, where $\lambda>0$ fixes its ellipsoid norm to one. Zero axes retain their ordinary orthogonal residual; an interior ball projection needs no positive multiplier. The remaining scale factor is $1/(2\sqrt{a^TUa})$. Alternating this operation when both spaces have larger dimension proposes legitimate pairs without claiming a global optimum for the two-space search.
+
+The proposed pair can be rounded to dyadic vectors while preserving its exact support pattern, followed by exact dot products and upward rational square roots in (2). When only ordinary quadratures for $L,U$ are available, this verifies a statement about the two archived matrices. Applying it to an underlying smooth annulus requires the continuous Loewner inequalities for those forms.
