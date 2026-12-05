@@ -1,0 +1,26 @@
+{
+  "name": "contact-H080-fixed-free-out50-actual1449-to1653-K28-K32-fine-kp256",
+  "script": "contact_H080_fixed_free50_measured_phase_K28_K32_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H080_fixed_free50_measured_phase_K28_K32_4f20805d.json",
+    "--registration-sha256",
+    "09749724fad5caf39059635558a9f8f60eb9c6d2acefdd604e4020e31bd5dabd",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--weight-source",
+    "{task}/parameters/contact_H080_K28_fixed_free_source_38_pad_bands_4f20805d.json",
+    "--weight-source-sha256",
+    "08cdc22bcfd16b766543b4670bf1699c04ab7f6c27b655aac771c1b83729d23b"
+  ]
+}

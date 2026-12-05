@@ -1,0 +1,674 @@
+{
+  "schema": "q151-engineering-extension-publication-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 209,
+  "project": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/",
+  "parent_publication": "0b3a14279ad4c5d0ed0e13662d0198281264ed41",
+  "changed_regular_files": [
+    {
+      "path": "parameters/contact_H080_K28_fixed_free_source_38_pad_bands_4f20805d.json",
+      "bytes": 651,
+      "sha256": "08cdc22bcfd16b766543b4670bf1699c04ab7f6c27b655aac771c1b83729d23b",
+      "git_blob": "ae8d779afa60f6be0272f591acd7c01980e9bab9",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "parameters/contact_H080_fixed_free50_measured_phase_K28_K32_4f20805d.json",
+      "bytes": 8843,
+      "sha256": "09749724fad5caf39059635558a9f8f60eb9c6d2acefdd604e4020e31bd5dabd",
+      "git_blob": "067afe4bf2f58d42aac727de6760bf9ecc015f0d",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "parameters/contact_H080_fixed_free50_measured_phase_K28_K32_4f20805d_job.json",
+      "bytes": 782,
+      "sha256": "1398244bff023f2eb1f1255086bcde910e26434bb98579f9280aa8aa6969f5b3",
+      "git_blob": "b9af841bfde7667382131740652e5459ca47e085",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_H080_fixed_free50_measured_phase_K28_K32_4f20805d.py",
+      "bytes": 25585,
+      "sha256": "ecd2e720b558f6df44077633b46eb3170388a917b05ea794d87984c44f368e0c",
+      "git_blob": "09cf87bdc9672a55fae448d91244733e1da7d8e7",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_H080_fixed_free50_phase_K32_chart_4f20805d.py",
+      "bytes": 2328,
+      "sha256": "93d8f5c3d3a900e4a6e124b17129f59095df2fd40a0ca3ce071ab45e1345ef64",
+      "git_blob": "4bcf37b8c51e86cd32fb81cc84a2ec64b94969ec",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_H080_fixed_free50_phase_K32_equilibrium_4f20805d.py",
+      "bytes": 10839,
+      "sha256": "75e598908235572059fea9f7db9b78d916199b986266f549943eba09b0cd121d",
+      "git_blob": "7a2fb85ba6877e1b39ccd31e2a99d9ea5983cfb4",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "parameters/contact_H020_fixed_sync_193_real_chronological_archive_4f20805d.json",
+      "bytes": 7776,
+      "sha256": "491ba6b76835e719e77f8e0aaba9ee51c69c69d0a0c482da8ac36d964c0cf8b8",
+      "git_blob": "7e324e54c777d9ad82408d3a4d021aae77e2d94a",
+      "read_from_commit": "42a9d77bd60353eaab93dd6494adf4db9de46fc1"
+    },
+    {
+      "path": "parameters/contact_H020_fixed_sync_193_real_chronological_archive_4f20805d_job.json",
+      "bytes": 843,
+      "sha256": "7073a754f1e28a0755a9ab87423297af7dd2f77c0635d7160dad2c5f8ff70861",
+      "git_blob": "b8c401a54b63bf677e0e8b27cdd10a55eb2408ac",
+      "read_from_commit": "42a9d77bd60353eaab93dd6494adf4db9de46fc1"
+    },
+    {
+      "path": "parameters/contact_H040_soft_free_193_real_chronological_archive_4f20805d.json",
+      "bytes": 8120,
+      "sha256": "7acdc39182553698b19960e88ce563eafefea827632eeb7300a3e9347478bb62",
+      "git_blob": "ae685501b2abc6e93dbf8de70c18a861f35338b3",
+      "read_from_commit": "c91f4a384b8457665f0eb6e9a0e8d7bdadb2c653"
+    },
+    {
+      "path": "parameters/contact_H040_soft_free_193_real_chronological_archive_4f20805d_job.json",
+      "bytes": 831,
+      "sha256": "802a584dcca603e6c77426469304f19efdd0ae3b828ab3c650830df4bdc766c5",
+      "git_blob": "5277e47d32f1bba6a2a95d1ad8f8dc38926c9846",
+      "read_from_commit": "c91f4a384b8457665f0eb6e9a0e8d7bdadb2c653"
+    },
+    {
+      "path": "scripts/contact_H020_fixed_sync_H040_soft_free_measured_first_return_after_own_weights_4f20805d.py",
+      "bytes": 7762,
+      "sha256": "9796a7270923337fd93032133cbbdc01b5ea2e5e70ca4a82e514f783c49d628d",
+      "git_blob": "8110fb8a021627042ccee227d43a2283432594ae",
+      "read_from_commit": "50310d4ad54325316513b0e7c21b990653f61735"
+    },
+    {
+      "path": "parameters/contact_H080_softfree_270_actual3011_G5_4096_stationary_upper_read_4f20805d.json",
+      "bytes": 5007,
+      "sha256": "5663055c5ceeffd6fdea34ccd50724d44da79d4d26848484da5922d9b3fbc747",
+      "git_blob": "d03891d786a49286574e6ebb4e939af6b085757c",
+      "read_from_commit": "37485e96db730fa913411c8f8767bbc49b97b1cb"
+    },
+    {
+      "path": "parameters/contact_H080_softfree_270_actual3011_G5_4096_stationary_upper_read_4f20805d_job.json",
+      "bytes": 784,
+      "sha256": "92bd5d38cbd89b6183aba683839d4db2e5c3b18114bc925dfd068babcfe0b6af",
+      "git_blob": "401b070301deed4684c4e172ec103c7e219c260a",
+      "read_from_commit": "37485e96db730fa913411c8f8767bbc49b97b1cb"
+    },
+    {
+      "path": "parameters/contact_H080_soft_free_out270_3011_measured_source_4096_4f20805d.json",
+      "bytes": 1366,
+      "sha256": "b2179fb0d7953ac3f3ae514ebb1894894e1b0831b75887421eea42b3e0ab6122",
+      "git_blob": "4d79cad570a1ddb946bbeadf1427e34904cdf400",
+      "read_from_commit": "4ec343a49e228d5c861b93808f7968e1e44abe9f"
+    },
+    {
+      "path": "results/contact_H080_soft_free_out270_3011_measured_source_4096_4f20805d.json",
+      "bytes": 26449,
+      "sha256": "e729e0ff599a26cd7040f2eeb6af9500af8525ae3bb29dbcfe7e0f49f57252cf",
+      "git_blob": "52fb9070391a0babe6f520a74786456e7670f358",
+      "read_from_commit": "4ec343a49e228d5c861b93808f7968e1e44abe9f"
+    },
+    {
+      "path": "scripts/receive_contact_H080_soft_free_out270_3011_measured_source_4096_4f20805d.mjs",
+      "bytes": 4109,
+      "sha256": "53d4b0a52e947d3172fc7fbeb24c97d934d7ac809995b870278efef551dbc6de",
+      "git_blob": "67350606623a51844c6ef0469ed988e16ceeb0a3",
+      "read_from_commit": "4ec343a49e228d5c861b93808f7968e1e44abe9f"
+    },
+    {
+      "path": "scripts/receive_a90_actual_positive_reaction_minimum_above_local_fold_4f20805d.mjs",
+      "bytes": 5288,
+      "sha256": "65e4b690074428d9ccbab027c702f8e22c78df12c08f55c4dc6f7b81bd190a12",
+      "git_blob": "3cb91698219f62a382adaeb1a0ea1c05364fde52",
+      "read_from_commit": "1bc423f7a757130d8bfb40bbeccc02ae83933c1b"
+    },
+    {
+      "path": "parameters/a90_actual_positive_reaction_minimum_above_local_fold_4f20805d.json",
+      "bytes": 1186,
+      "sha256": "d21fe91c0a31ebd6cc38bcf06a93e74e0240a03e5348729d0c26eca983ca7577",
+      "git_blob": "5a85e1a0a3b2f4aa3fa78fdeaecc4b5d8b760389",
+      "read_from_commit": "1bc423f7a757130d8bfb40bbeccc02ae83933c1b"
+    },
+    {
+      "path": "results/source_receipts/a90_actual_positive_reaction_minimum_above_local_fold_4f20805d.json",
+      "bytes": 6374,
+      "sha256": "3460daff5b768318b481558e0a75893b5d2c2192d9e1bce5e657f5d023e04d00",
+      "git_blob": "48aac18048b89ea734cff8f1b56f57789dd0c5ed",
+      "read_from_commit": "1bc423f7a757130d8bfb40bbeccc02ae83933c1b"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 99209,
+      "sha256": "874dfa66ae755a479e35ee65b6421add22b93aefba2cdb52a50129c82390c78c",
+      "git_blob": "0370dbb3aed539785b2c61457961172ec8793d8a",
+      "read_from_commit": "fb69daa579f404687c0555f1afcf1ddaefe9dcd4"
+    },
+    {
+      "path": "notes/section11_sources_4f20805d.md",
+      "bytes": 48757,
+      "sha256": "0c8052c5638111d6ebc2fd8a567486bd76dece37c6c7d24f387d75cf00547827",
+      "git_blob": "bd14e62bff27dd48e53b869bf8f947f5243bbca0",
+      "read_from_commit": "fb69daa579f404687c0555f1afcf1ddaefe9dcd4"
+    },
+    {
+      "path": "notes/global_4f20805d/GAPS.md",
+      "bytes": 36962,
+      "sha256": "422988c5e94800e229f0ccc7d16ffe4b0da75c084580c1b6794599b887fe2004",
+      "git_blob": "e7e43518db7e9ae30fa3267fa072d0a307c865da",
+      "read_from_commit": "fb69daa579f404687c0555f1afcf1ddaefe9dcd4"
+    },
+    {
+      "path": "RUN_LOG.md",
+      "bytes": 98412,
+      "sha256": "648bf568448ab513c5cdc434abe2b034423d632842ba4785d43e4a7ba34dd9ae",
+      "git_blob": "cc112cae02e1b7dd7656f00d907fe776b2e14c27"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 96454,
+      "sha256": "2f58769514068698949a53c1242d41003de1ab45d0af4c91f6c2b6d859260bf3",
+      "git_blob": "aef94170fdf5eb8e630a56c050a8f14d93012c26"
+    },
+    {
+      "path": "notes/reproduction_batch209_4f20805d.md",
+      "bytes": 2648,
+      "sha256": "eb7e2710b6e5c187fd4a08e42c329e653f111a530889a49e1353c0b7f89e0abd",
+      "git_blob": "ba363c684f212d0427f2068d45778732326fcead"
+    },
+    {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "bytes": 4349,
+      "sha256": "5014f34c443226b98d2768c9d159a30623e324afb0d9d6dc95aaead9d32edb34",
+      "git_blob": "72a3ff8b07afb0de64e5083390203b2633a115d1"
+    }
+  ],
+  "whole_original_sources": [
+    {
+      "path": "scripts/contact_H060_softfree_270_exact_original_pad_runtime_4f20805d.py",
+      "bytes": 10135,
+      "sha256": "28dc9922c074390cc8058a9cabb3735f0bacf7383d1d08bb6ddb478da4ba14b6",
+      "git_blob": "95cbf9a8653c9f26cb1524fc2444d56dbac9947c",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_held_private_tile_transport_4f20805d.py",
+      "bytes": 8689,
+      "sha256": "79586ccbe6a657de07e3f136fa43eac46849de46e0a744b96ecf3c4e466299ac",
+      "git_blob": "1f8cd3d2c9c24f69e0a21f6dc1a7b210fec1fb7e",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_H080_fixed_free50_phase_K16_chart_4f20805d.py",
+      "bytes": 8307,
+      "sha256": "600d0d6ae81eba6929baf479f35bc0e1b92875815e7a45fe3aef973001728d2d",
+      "git_blob": "420527b8f58805f718770eca9bfc28d14bd415a0",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_H080_fixed_free50_phase_K16_equilibrium_4f20805d.py",
+      "bytes": 10836,
+      "sha256": "30496493dbfbb624fc0f7c08e954c62ddefd7894abe9945b95a9e95f3c413ea2",
+      "git_blob": "b76cd2a9039d15dfe31636fec5fcdf5d9649af77",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_H080_fixed_free50_measured_phase_K12_K16_4f20805d.py",
+      "bytes": 21582,
+      "sha256": "51754712084e407cd1837b613f4be13770d72a6dd512237302f9bc41973953e6",
+      "git_blob": "50f32377c8de71183101529ed3bd3b4e8aac3f72",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_F15_ritz_order_map_4f20805d.py",
+      "bytes": 4781,
+      "sha256": "9e7701b637a22cf6bc60ce18adf72a866ec8e12903154957f0fa07592c910c78",
+      "git_blob": "7aec79cdbf81985710eccd6ffcf4ec2f134449ca",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_F15_nested_ritz_4f20805d.py",
+      "bytes": 12136,
+      "sha256": "e8477bcf410cdbbe635e498734b6edd1b757bb08d1c20ab30d16d9c2e957115f",
+      "git_blob": "15a8caeb844b4cf8aeba3415ce5a29834c9aa3ee",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_F15_native_frame_replay_4f20805d.py",
+      "bytes": 5833,
+      "sha256": "2ad95f338e762dfc8ebd8e3cdf01616ebad7981c66a0cea9ef7c0b7289d87210",
+      "git_blob": "157c8ca73a3e878d0057addd43cd77050c786c8e",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_phase_fine_trust_4f20805d.py",
+      "bytes": 5239,
+      "sha256": "2bc104bf1ad538264fac8eb68cf0803c2d363c541fc61e753a72257dca464a6a",
+      "git_blob": "4a1f9ba8216436bebe4e3180f3a1d7dbe30d3863",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_phase_shoulder_moments_4f20805d.py",
+      "bytes": 9738,
+      "sha256": "50930d9da3b1f35b86a305aad4bd0ff66a04c77b51df7b0a3d2eb0aaa6b8e6c5",
+      "git_blob": "2fd78e3a6aff7dcccd810b6d438a75888578dd3d",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_held_finger_vector_4f20805d.py",
+      "bytes": 2364,
+      "sha256": "a4e91b32945435141b21f69dc957304c4c817afbaa631c8b7e1a0101ad514fba",
+      "git_blob": "cd641c7b11958bd98102a181bdc56a21aacd87ee",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_H080_fixed_free50_phase_finer_fingers_4f20805d.py",
+      "bytes": 16471,
+      "sha256": "c1c007d0b2f52aacb2cc2aa0e4b1c4e7b9fc62f8736137dcdc135bd7fac3dc3d",
+      "git_blob": "9025778f57a9c2eeccb51de70676bf7950848da5",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_measured_force_phase_continue_4f20805d.py",
+      "bytes": 19327,
+      "sha256": "cafa342dc05d64fe677984abc0b57e8ae1cab14470b9900eacd410b03ab4e4a7",
+      "git_blob": "8b4f3e23587d3f0f06f5f86687e9ed6a65c9bbda",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_H080_fixed_free50_phase_K20_equilibrium_4f20805d.py",
+      "bytes": 10839,
+      "sha256": "19837fa21fb7fae2b09b3f87941fff1a0b97113bf3973224fdfdaa221318c81f",
+      "git_blob": "56b5901647677a4058c027b1b9ed039bcf665f70",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_H080_fixed_free50_measured_phase_K16_K20_4f20805d.py",
+      "bytes": 24589,
+      "sha256": "043499f0a1e7e018e27eaccab559a01b75c76c329809ffa79f3006abe1d07c90",
+      "git_blob": "90055bafa5823dca5fffe0ec059ec41d8be1db9c",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_original_synchronous_pad_quadrature_4f20805d.py",
+      "bytes": 6902,
+      "sha256": "010bc1f18499f2a1a3d5c0ef8f97fcc111d55abe1a99f1b9650879bcce374dee",
+      "git_blob": "bbc3fb91323b695a2be520db3692fbc465dc9993",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_H080_fixed_free50_phase_K24_chart_4f20805d.py",
+      "bytes": 8333,
+      "sha256": "d8823ddfa8f81112be900a8b3d1455251205cf06c46ac062326bbb169f811c0d",
+      "git_blob": "47c9ba4025f0398ea1e6a4b0f092ea0c3faf8e76",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_H080_fixed_free50_phase_K24_equilibrium_4f20805d.py",
+      "bytes": 10839,
+      "sha256": "41f4f6abc951fd543391334807301e08fd51568f2a58419ef16af3e6d60c87c4",
+      "git_blob": "d82a8e79b63d266fd732a160612b0d756e2b950d",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_H080_fixed_free50_measured_phase_K20_K24_4f20805d.py",
+      "bytes": 24838,
+      "sha256": "f3d7edf270567466972466f08de7e92e743c6f0ff82b458a5cd863724b02ad4f",
+      "git_blob": "57a7287d9dfd80f987d555367e8dc22844e4c2aa",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_H020_phase_K28_radial_chart_4f20805d.py",
+      "bytes": 9150,
+      "sha256": "41efc0dd480806db883413a45182ca9277331885c3776d8457edba9f98d9cb4e",
+      "git_blob": "bed6cf9d6e2afc663004e291017f179762677e5a",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_H080_fixed_free50_measured_phase_K24_K28_4f20805d.py",
+      "bytes": 25429,
+      "sha256": "3b77a15381fccc22574c8ce15499fdd62403575d5f9c47ecb1154c905e137ba5",
+      "git_blob": "fb3c36a75dffbd8c965e4793d7c826abbc0197a4",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_H080_fixed_free50_phase_K28_chart_4f20805d.py",
+      "bytes": 2328,
+      "sha256": "989c0eeb0409ae68a8f636404c240c19857e061c6ef7435ccc0db8d8f5a8fa7a",
+      "git_blob": "e38c18f2d742e285b6bc7c55acdf2031d68bb3e3",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_H080_fixed_free50_phase_K28_equilibrium_4f20805d.py",
+      "bytes": 10839,
+      "sha256": "30740fa37f02ce71edacb4d3d00d1c04a6073fb022ce9d27271393512e6ce1c0",
+      "git_blob": "3dfccc74c98894bfb473bb44fa76ccf994d40ea9",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_H020_phase_K32_radial_chart_4f20805d.py",
+      "bytes": 9150,
+      "sha256": "6fa14ec76f102d603c3f70c49a34c493eccdbe541c05a7bcf356cd7cf80d8ea6",
+      "git_blob": "86188a76fdd5be516cbbf6201b44c956cda9d812",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "parameters/contact_H080_fixed_free_out50_same_phase_633_finer_fingertips_4f20805d.json",
+      "bytes": 6863,
+      "sha256": "dbeac809afa2e39c13344ff6657077c9dcb9020802a8ecbb33ce11e299945b8f",
+      "git_blob": "77fe74cce6850dcd020ad7b8a8d76a1df3085cbe",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "parameters/contact_H080_free50_phase633_penalty256_4f20805d.json",
+      "bytes": 7086,
+      "sha256": "d8e147aa37ba08f28542337840961e1725a499e2bc59b545886a7ae94130103f",
+      "git_blob": "16a409d8cae5c82eedefdcf772f46f83e9ceba46",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_H080_fixed_free50_phase_K20_chart_4f20805d.py",
+      "bytes": 8325,
+      "sha256": "f3d70d1e96a1f5dddaa4c03897e2002b5435ebb576adf7d976188ccc658a16e0",
+      "git_blob": "386b2f35bb4ea46c789ac7dc65232f1b8259efd8",
+      "read_from_commit": "ba6e64cf9fc78efc4cf74b4b2b0bd5e144dfb28b"
+    },
+    {
+      "path": "scripts/contact_H020_fixed_sync_actual15_restore_measured_36_interior_bands_4f20805d.py",
+      "bytes": 3689,
+      "sha256": "8eef337e8205534a9ad2b1e9d68f0a6c76615b405a66f95ae4ee6bdc943229b5",
+      "git_blob": "31eb709d524544b59e01cfa6175d1caa83960c8d",
+      "read_from_commit": "32090bdf981a2b12dab32fe9e3555da49c88950e"
+    },
+    {
+      "path": "parameters/contact_H020_fixed_sync_actual15_restore_measured_36_interior_bands_4f20805d.json",
+      "bytes": 3281,
+      "sha256": "cb160ff60004738c411cb76840b487d08d0d3a58d2f899121f6a8664372ee7c8",
+      "git_blob": "8db2038cbe8e15f57c12ac7b2c212591e6d16930",
+      "read_from_commit": "32090bdf981a2b12dab32fe9e3555da49c88950e"
+    },
+    {
+      "path": "parameters/contact_H020_fixed_sync_actual15_restore_measured_36_interior_bands_4f20805d_job.json",
+      "bytes": 1070,
+      "sha256": "895236d908c61327a44953274177d5981bd37d38a86d6a0b718d08434d064992",
+      "git_blob": "57446d8f16d95e7b2781ed8ad88bef13129ec6f4",
+      "read_from_commit": "32090bdf981a2b12dab32fe9e3555da49c88950e"
+    },
+    {
+      "path": "parameters/contact_H020_fixed_sync_actual_first_return_measured_resume_4f20805d.json",
+      "bytes": 3019,
+      "sha256": "b876b842395aaf203cc84c469666e37437e184804ffe5076c7a086e10a980d10",
+      "git_blob": "42212525e7dc3c06bb7b6ea75c672c1c8802d0c3",
+      "read_from_commit": "32090bdf981a2b12dab32fe9e3555da49c88950e"
+    },
+    {
+      "path": "parameters/contact_H040_soft_free_actual_first_return_measured_resume_4f20805d.json",
+      "bytes": 3735,
+      "sha256": "59af92848ea329ac0dd638582793740a6bdb21cd0397d39dffcc45247dbfc786",
+      "git_blob": "0b5b9b5ad23240e3bd8c2009e1f527d0a08509de",
+      "read_from_commit": "32090bdf981a2b12dab32fe9e3555da49c88950e"
+    },
+    {
+      "path": "parameters/contact_H040_lower_free_measured_prefix_registered_inner_pads_4f20805d_job.json",
+      "bytes": 1050,
+      "sha256": "9184df71230de9a47487d2f5f44fb71ee7208719fb5742da327f664ff5175e45",
+      "git_blob": "3d3647765638c46c4e3671ddcb6562864970a941",
+      "read_from_commit": "32090bdf981a2b12dab32fe9e3555da49c88950e"
+    },
+    {
+      "path": "scripts/contact_H040_lower_free_measured_prefix_registered_inner_pads_4f20805d.py",
+      "bytes": 8129,
+      "sha256": "6d6790dfc9b18427685a8240842fa8b1a6b445921885d02320587ad89096828b",
+      "git_blob": "347a14ac7127b011c4d4a023a2d60d168fc10e97",
+      "read_from_commit": "32090bdf981a2b12dab32fe9e3555da49c88950e"
+    },
+    {
+      "path": "parameters/contact_H040_lower_free_measured_prefix_registered_inner_pads_4f20805d.json",
+      "bytes": 1832,
+      "sha256": "3b92f2556bb29c4851231816faee323b19eda3de4f3495e0b8f8d1b7bb7fb385",
+      "git_blob": "90736b604aa9cb30869ff8f3d48338e4556f3a1e",
+      "read_from_commit": "32090bdf981a2b12dab32fe9e3555da49c88950e"
+    },
+    {
+      "path": "scripts/contact_H080_soft_3011_shared_true_trial_resume_4f20805d.py",
+      "bytes": 22379,
+      "sha256": "d250eb4b7e07063b28d3971f44c5f24d9ec544970787e924ac24cd29e8186a84",
+      "git_blob": "4065912b9ad59a61e97f99dccc7c206b22042e42",
+      "read_from_commit": "0b3a14279ad4c5d0ed0e13662d0198281264ed41"
+    },
+    {
+      "path": "parameters/contact_H020_fixed_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
+      "bytes": 3950,
+      "sha256": "aaee482ef195f088456030b246ff502fb77de4164729d3bbb916ed9d8569d69e",
+      "git_blob": "e2cb679c3882a830c2c1acf44b8b7323af9c5c74",
+      "read_from_commit": "0b3a14279ad4c5d0ed0e13662d0198281264ed41"
+    },
+    {
+      "path": "parameters/contact_H040_soft_free_A_original_penalty_repr_4f20805d.json",
+      "bytes": 7517,
+      "sha256": "9225340cc2504990c825b47c2039ea78238e9cd7686edff73f079abb8851a19b",
+      "git_blob": "c1d83c5b6cae5087755c9d0f1c213101b9a7ce1f",
+      "read_from_commit": "0b3a14279ad4c5d0ed0e13662d0198281264ed41"
+    },
+    {
+      "path": "parameters/contact_H080_soft_270_pressure36_and_twelve_phase_4f20805d.json",
+      "bytes": 6828,
+      "sha256": "b65dd125fb7627e75aa0b9133e0341da746dc86ccf82894df4ee4c9e48c81ecb",
+      "git_blob": "ff2aba8b6b597f7e138ad70554f5db0877269e81",
+      "read_from_commit": "0b3a14279ad4c5d0ed0e13662d0198281264ed41"
+    },
+    {
+      "path": "scripts/contact_H080_soft_pressure_material_phase_4f20805d.py",
+      "bytes": 19652,
+      "sha256": "e0f20b43485f067b3ee89a3e375c0f9c2d9b6a0938d30adcfbd2638876e263a1",
+      "git_blob": "694e10c6c128784915335fc32f0b42c8fee60744",
+      "read_from_commit": "0b3a14279ad4c5d0ed0e13662d0198281264ed41"
+    },
+    {
+      "path": "scripts/contact_held_timed_four_array_cache_4f20805d.py",
+      "bytes": 4557,
+      "sha256": "38c060fe29e8baf8da8c9b122458c0a50f8aed6e1039b8eeedfd7dbc821371f9",
+      "git_blob": "ac6a8e85ae362ec4d03262a21f67c20e108eb1a0",
+      "read_from_commit": "0b3a14279ad4c5d0ed0e13662d0198281264ed41"
+    },
+    {
+      "path": "scripts/contact_H080_pressure_512_search_4096_state_4f20805d.py",
+      "bytes": 5935,
+      "sha256": "44b43adbea19f52a2ee43414881c3406edcc28cc75fe3446900994b6a8e9bc84",
+      "git_blob": "8f4cfb9c3a77a0b6d1d6a22088855bed6119fac0",
+      "read_from_commit": "0b3a14279ad4c5d0ed0e13662d0198281264ed41"
+    },
+    {
+      "path": "scripts/contact_pressure_phase_stationary_4f20805d.py",
+      "bytes": 11869,
+      "sha256": "bba808515d8b54a0c2eb4c6045017ab58975125c514c66f498a0584981be4c69",
+      "git_blob": "f58817576ef5939ec7a50218a808a4ebe569d7f4",
+      "read_from_commit": "0b3a14279ad4c5d0ed0e13662d0198281264ed41"
+    },
+    {
+      "path": "scripts/contact_H080_3011_true_trials_on_shared_material_tiles_4f20805d.py",
+      "bytes": 10201,
+      "sha256": "b4579b5744e82cf60c4d1790c5ff9199602f740c562b67a5335665fd951a8f8e",
+      "git_blob": "a3aa78a15a280ddc5944745770766e6735cb3d09",
+      "read_from_commit": "0b3a14279ad4c5d0ed0e13662d0198281264ed41"
+    },
+    {
+      "path": "scripts/contact_H080_soft_pressure_3011_4096_current_continuation_4f20805d.py",
+      "bytes": 22301,
+      "sha256": "0561f6e1130bf09c38285dac27cd1821c3cf67776b0dbe7e71f737c5a5baff8f",
+      "git_blob": "1af643c2ec6f71b1ca64a5c7bab0cf2b8203a34e",
+      "read_from_commit": "0b3a14279ad4c5d0ed0e13662d0198281264ed41"
+    },
+    {
+      "path": "scripts/contact_H040_fixed_free_H080_soft_sync_archived_first_return_4f20805d.py",
+      "bytes": 8440,
+      "sha256": "9d1cb198e32b18155365a97cec3ab3fe4944cc3621091da487a27a149e4a1b68",
+      "git_blob": "4f2998a12764979d826ccea4a02edaa9d973ba04",
+      "read_from_commit": "0b3a14279ad4c5d0ed0e13662d0198281264ed41"
+    },
+    {
+      "path": "scripts/contact_multiple_source_tiles_4f20805d.py",
+      "bytes": 6169,
+      "sha256": "59ebee12c57568607da8feff70e896134d7105198479229c3c705a28ffeadfdd",
+      "git_blob": "e4725a10aac6940a2238a26745b92485928ac277",
+      "read_from_commit": "0b3a14279ad4c5d0ed0e13662d0198281264ed41"
+    },
+    {
+      "path": "scripts/contact_synchronous_budget_frames_to_actual_natural_A_cycles_4f20805d.py",
+      "bytes": 24775,
+      "sha256": "68208bff3ba58044f5004e650f32a1f1e4b2e452ee27b4fbf372c696236ad05f",
+      "git_blob": "c49ffb557e927e1360d8ecf4b9f255f7af490fed",
+      "read_from_commit": "0b3a14279ad4c5d0ed0e13662d0198281264ed41"
+    },
+    {
+      "path": "scripts/contact_H040_soft_free_A_original_penalty_repr_4f20805d.py",
+      "bytes": 14216,
+      "sha256": "7cd5a5ea424dc8e33726203d4540c95322528983faa431643f9b766e19e40fb0",
+      "git_blob": "ec5d302efd3d082cbe1b492831559632e2ea43f4",
+      "read_from_commit": "0b3a14279ad4c5d0ed0e13662d0198281264ed41"
+    },
+    {
+      "path": "scripts/contact_639_remaining_first_return_readback_cache_4f20805d.py",
+      "bytes": 8811,
+      "sha256": "ab4caec17e7e9b4d4f3c7af8fe7ccc63e4f92626b836ccb2cdbbcfacf88c13ed",
+      "git_blob": "fb23371496384f6fd8e6da6fc10ff37f0b23ce6f",
+      "read_from_commit": "0b3a14279ad4c5d0ed0e13662d0198281264ed41"
+    },
+    {
+      "path": "scripts/contact_639_remaining_first_return_actual_resume_4f20805d.py",
+      "bytes": 8180,
+      "sha256": "7881650bed53802c0aca58c098e68f2f4117f62f3729ba59bb124ec33d401f99",
+      "git_blob": "6a1ea35f206634dcf4eb7f2b1ee3b1a847e59413",
+      "read_from_commit": "0b3a14279ad4c5d0ed0e13662d0198281264ed41"
+    },
+    {
+      "path": "scripts/contact_639_first_return_4f20805d.py",
+      "bytes": 14634,
+      "sha256": "2f7d547c81869c075e8f2a83369c54e82e965ebfa58cfd2d116a551783d1cb9f",
+      "git_blob": "c192c673612e97afbf574e9bfa1e4da9a0e742ef",
+      "read_from_commit": "0b3a14279ad4c5d0ed0e13662d0198281264ed41"
+    },
+    {
+      "path": "results/runs/47507609700/extension-1-contact-H080-soft-free270-3011-finish-registered-4096-trial-tiles/output/field/terminal.json",
+      "bytes": 21008,
+      "sha256": "2158341f4a329f5874c8378b29c707742859bd8668c76f7fc3b1387e16defc10",
+      "git_blob": "9a5bc6001c742e828d2f0aec1949ec9272fcd9a0",
+      "read_from_commit": "09fb3d6f45d155dfec84ed1a52388dad97da58a2"
+    },
+    {
+      "path": "results/runs/47507609700/extension-1-contact-H080-soft-free270-3011-finish-registered-4096-trial-tiles/output/field/progress.json",
+      "bytes": 3272,
+      "sha256": "f923ad4cb9c4a34d5e43f564c522f17352881604b81129b5608c967aa962897b",
+      "git_blob": "cf45ba202855870b62ca49b11d4effb1228afe2c",
+      "read_from_commit": "09fb3d6f45d155dfec84ed1a52388dad97da58a2"
+    },
+    {
+      "path": "results/runs/47507609700/extension-1-contact-H080-soft-free270-3011-finish-registered-4096-trial-tiles/run.json",
+      "bytes": 7953,
+      "sha256": "348a22f9130a418c7d7184a86de0cba14d01539235beaf092c758babb6b88222",
+      "git_blob": "ed1e20d11b0543c8079e5a22192ac27cba953191",
+      "read_from_commit": "09fb3d6f45d155dfec84ed1a52388dad97da58a2"
+    },
+    {
+      "path": "results/runs/47507609700/extension-1-contact-H080-soft-free270-3011-finish-registered-4096-trial-tiles/output/phase_comparison.json",
+      "bytes": 10864,
+      "sha256": "043a3969d2d93d25830cc5b1ebd1aea52e08bb3038a192ab8c7cea08dfd8700c",
+      "git_blob": "d13d83c8fa0283e12e4074fbf7d5f66a7b4e6b02",
+      "read_from_commit": "09fb3d6f45d155dfec84ed1a52388dad97da58a2"
+    },
+    {
+      "path": "results/runs/47507609700/extension-1-contact-H080-soft-free270-3011-finish-registered-4096-trial-tiles/output/failure_small.json",
+      "bytes": 2361,
+      "sha256": "eba3bbfbcea72bcc47b74b318b9a1f8851aecfe46d276864ac5065d2174051cc",
+      "git_blob": "776982928c066130aa1f09f1e0d06ba5ca79ffdc",
+      "read_from_commit": "09fb3d6f45d155dfec84ed1a52388dad97da58a2"
+    },
+    {
+      "path": "results/runs/47507609700/extension-1-contact-H080-soft-free270-3011-finish-registered-4096-trial-tiles/output/received_search_start.json",
+      "bytes": 740,
+      "sha256": "ed94b96b13e8bf0e6fea88e463f7931290a907db4bd656846e8c73926b15831d",
+      "git_blob": "1b2ff48caf381b8ef24675e8bc264e633abf19c9",
+      "read_from_commit": "09fb3d6f45d155dfec84ed1a52388dad97da58a2"
+    },
+    {
+      "path": "results/runs/47530530083/extension-1-a90-read-actual-plus-one-percent-wall-local-reaction-minimum/run.json",
+      "bytes": 1761,
+      "sha256": "6d3eedc10538398bc922cddba894534df0b504419ed40dbca5903683349a6bac",
+      "git_blob": "dca4a9464f26f53ba4dd667c90adc4fae7d814ff",
+      "read_from_commit": "65f1fa84dc7bb68964912bb1a65ef1795d41d470"
+    },
+    {
+      "path": "results/runs/47530530083/extension-1-a90-read-actual-plus-one-percent-wall-local-reaction-minimum/output/actual_90_degree_positive_neighbor_wall_readback.json",
+      "bytes": 7981,
+      "sha256": "dfb1e9a97b111cfcd2ba1330d73b08f1e2788e92a8c4f59e8e07e5f94fe9d0e6",
+      "git_blob": "0ee64b239f3827091a7824b1773dd323caf11edb",
+      "read_from_commit": "65f1fa84dc7bb68964912bb1a65ef1795d41d470"
+    },
+    {
+      "path": "results/runs/47510675329/extension-1-a90-read-original-G3-G5-coupled-fold-centers-and-resolution/output/measured_90deg_coupled_fold.json",
+      "bytes": 20498,
+      "sha256": "3cb938de0ec2ae0d09e9e53f02e1ce809735bb3d1f51f29307e57466e9c5147b",
+      "git_blob": "7fc693b2f66259035c15a7f27a487a5aeff62ade",
+      "read_from_commit": "65f1fa84dc7bb68964912bb1a65ef1795d41d470"
+    }
+  ],
+  "validated": {
+    "K32": {
+      "bound_sources": 27,
+      "parent_manifest": "c0b2401b2b60c8c5ecff70276e655d0e9c1591861b45b2b697b5833b651b32fa",
+      "all_members_match": true,
+      "parent_job_exact": true,
+      "parent_spectrum_classification": "inconclusive_active_set_switch_at_probe",
+      "added_directions": 204,
+      "retained_allowed": 1449,
+      "target_allowed": 1653,
+      "new_native_old_block_recomputations": 0
+    },
+    "official_archives": {
+      "H020_sync_and_H040_soft_free_original_archives": true,
+      "original_solver_steps": "budget failure; complete official archives; small-result publication rejected",
+      "new_force_values_claimed": false,
+      "H080_soft270_original_archive": true,
+      "a90_reader_archive": true,
+      "H080_soft270_all_resume_members_match": true
+    },
+    "documents": {
+      "accepted_sections_1_to_10_unchanged": true,
+      "section_11_7_unchanged": true,
+      "figures_unchanged": 20,
+      "report_bytes": 99209
+    },
+    "soft270_formal_exact_sha256": "e729e0ff599a26cd7040f2eeb6af9500af8525ae3bb29dbcfe7e0f49f57252cf",
+    "a90_formal_exact_sha256": "3460daff5b768318b481558e0a75893b5d2c2192d9e1bce5e657f5d023e04d00"
+  },
+  "requested_jobs": [
+    "contact-H080-fixed-free-out50-actual1449-to1653-K28-K32-fine-kp256",
+    "contact-H020-fixed-sync-real-i5-from-original-193-to-first-return",
+    "contact-H040-soft-free-real-i8-from-original-193-to-first-return",
+    "contact-H080-soft-free270-3011-actual4096-terminal-remaining8192-faces-spectrum"
+  ],
+  "publication_check": {
+    "baseline": "0b3a14279ad4c5d0ed0e13662d0198281264ed41",
+    "reviewed_head": "88354ab956dbad6d87b786e109998ec1e3107733",
+    "reviewed_engineering_tree": "a8a904854cd4e261b266157cb47a5448dca441c7",
+    "engineering_tracked_bytes_before": 199251614,
+    "write_delta_excluding_this_receipt": 131117,
+    "write_delta_including_this_receipt": 163822,
+    "engineering_tracked_bytes_after": 199415436,
+    "capacity_limit": 200000000,
+    "all_targets_match_reviewed_baseline": true,
+    "all_new_regular_files_below_100000_bytes": true,
+    "all_writes_within_engineering_directory": true,
+    "new_regular_files": 22,
+    "generated_files": 5,
+    "new_jobs": 4,
+    "no_complete_fine_cycle_or_spatially_converged_hc_claimed": true
+  },
+  "qualifications": [
+    "The two 193 history archives were uploaded after their numerical time budgets; the old small-result publication did not reach main. The new receiver verifies each actual saved state and derivative before continuing.",
+    "The 3011-coordinate compliant/free 270-degree field has actual G5-4096 and G3-4096 stationarity, but G5-8192, independent global face peaks and deformed stability are pending.",
+    "The a90 positive reaction minimum is local to the traced finite M9 plus 24-direction branch; adjacent wall and displacement-space checks remain independent.",
+    "The K32 request preserves all existing K28 displacements and matrices. No convergence claim is made before the resulting response and peak comparisons are received."
+  ]
+}

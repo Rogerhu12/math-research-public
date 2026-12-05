@@ -1,0 +1,28 @@
+{
+  "name": "contact-H020-fixed-sync-real-i5-from-original-193-to-first-return",
+  "script": "contact_H020_fixed_sync_H040_soft_free_measured_first_return_after_own_weights_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H020_fixed_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
+    "--registration-sha256",
+    "aaee482ef195f088456030b246ff502fb77de4164729d3bbb916ed9d8569d69e",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H020_fixed_sync_193_real_chronological_archive_4f20805d.json",
+    "--resume-sha256",
+    "491ba6b76835e719e77f8e0aaba9ee51c69c69d0a0c482da8ac36d964c0cf8b8"
+  ]
+}

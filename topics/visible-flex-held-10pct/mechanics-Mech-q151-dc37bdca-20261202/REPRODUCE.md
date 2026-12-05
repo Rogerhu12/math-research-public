@@ -884,3 +884,8 @@ The [batch reproduction note](notes/reproduction_batch_202_4f20805d.md) lists th
 ### 批次208a：原工作诊断恢复
 
 99份已退役工作诊断的完整原件由`results/source_receipts/archived_retired_work_diagnostics_4f20805d.json`登记。原恢复器新增此目录，仍在计算前按原提交、路径、Git对象和SHA256恢复；93项核对原producer成员，6个零改动发布回执单独核验。此批没有新数值或作业。
+
+
+### 批次209：真历程和剩余验收
+
+四项精确请求见`notes/reproduction_batch209_4f20805d.md`及本批源收据。两条真历程先核原ZIP、控制、材料场和G5梯度，恢复已存候选；K32复用K28全部旧列与参考块；已驻3011/4096软指场只续剩余积分、面峰与谱。两个纯JSON接收器可重放新增正式数值；不得把它们当作完整圈或空间已收敛。

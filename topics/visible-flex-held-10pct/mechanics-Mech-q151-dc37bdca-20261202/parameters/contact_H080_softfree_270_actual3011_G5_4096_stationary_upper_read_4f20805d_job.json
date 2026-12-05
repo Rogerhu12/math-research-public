@@ -1,0 +1,26 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_270_pressure36_and_twelve_phase_4f20805d.json",
+    "--plan-sha256",
+    "b65dd125fb7627e75aa0b9133e0341da746dc86ccf82894df4ee4c9e48c81ecb",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "2",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H080_softfree_270_actual3011_G5_4096_stationary_upper_read_4f20805d.json",
+    "--resume-sha256",
+    "5663055c5ceeffd6fdea34ccd50724d44da79d4d26848484da5922d9b3fbc747"
+  ],
+  "name": "contact-H080-soft-free270-3011-actual4096-terminal-remaining8192-faces-spectrum",
+  "script": "contact_H080_soft_3011_shared_true_trial_resume_4f20805d.py"
+}

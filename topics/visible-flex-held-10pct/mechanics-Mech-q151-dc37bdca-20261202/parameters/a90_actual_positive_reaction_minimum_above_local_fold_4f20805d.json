@@ -1,0 +1,28 @@
+{
+  "run_id": "47530530083",
+  "job_id": 145706486707,
+  "publication": "65f1fa84dc7bb68964912bb1a65ef1795d41d470",
+  "source_commit": "8eafa69fd47aa81819febda8054ea91b8a5879c5",
+  "reader_artifact": {
+    "id": 15937083384,
+    "bytes": 3671,
+    "sha256": "f98f22af1148b96fa0d9d9a6dde76c491e751a8523001eb655f5a78339e9c725"
+  },
+  "sources": {
+    "producer": {
+      "path": "results/runs/47530530083/extension-1-a90-read-actual-plus-one-percent-wall-local-reaction-minimum/run.json",
+      "bytes": 1761,
+      "sha256": "6d3eedc10538398bc922cddba894534df0b504419ed40dbca5903683349a6bac"
+    },
+    "side": {
+      "path": "results/runs/47530530083/extension-1-a90-read-actual-plus-one-percent-wall-local-reaction-minimum/output/actual_90_degree_positive_neighbor_wall_readback.json",
+      "bytes": 7981,
+      "sha256": "dfb1e9a97b111cfcd2ba1330d73b08f1e2788e92a8c4f59e8e07e5f94fe9d0e6"
+    },
+    "center": {
+      "path": "results/runs/47510675329/extension-1-a90-read-original-G3-G5-coupled-fold-centers-and-resolution/output/measured_90deg_coupled_fold.json",
+      "bytes": 20498,
+      "sha256": "3cb938de0ec2ae0d09e9e53f02e1ce809735bb3d1f51f29307e57466e9c5147b"
+    }
+  }
+}
