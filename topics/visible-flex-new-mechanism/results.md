@@ -5,7 +5,7 @@
 - [32 中央实步后的四个新完整材料模型](notes/2026-12-05-47574181990-four-new-complete-material-models-on-the-thirty-two-step-middle-physical-inputs.md)：三原门过、i2 接实际系数的严格证；全 9727 点，不重旧模型。
 
 - [两真硬帽沿共同渐近方向进入四片有正宽的同度量直纹翼](results/R939-a-common-asymptotic-direction-continues-two-moving-helicoidal-caps-by-genuinely-ruled-wings-with-the-complete-fixed-material-metric.md)。475727三完整接体仍有曲率与法球违反。
-- [六条母线的全刚姿闭环逆和两张正帽的完整法导拼合]( results/R939-six-generator-lines-control-the-rigid-pose-of-an-entire-ruled-annulus-and-two-cap-normal-traces-close-a-common-metric.md)。给定量局部收缩，跨变号的正帽接合尚缺。
+- [六条母线的全刚姿闭环逆和两张正帽的完整法导拼合](results/R939-six-generator-lines-control-the-rigid-pose-of-an-entire-ruled-annulus-and-two-cap-normal-traces-close-a-common-metric.md)。475775五帧真六bump逆、两次真实SE3闭环；十五个完整有限皮首厚度全败。正帽接合仍缺。
 
 - [新初g的三个完整材料谱模型](notes/2026-12-05-47571408270-two-of-three-complete-material-spectrum-models-pass-on-the-genuinely-changed-initial-metric.md)：两个原门通过；仅读原6W/新2G。
 - [两次真实材料拉回和新暴露负焦点](notes/2026-12-05-47572160479-two-real-material-pullbacks-improve-the-changed-reference-metric-and-expose-a-new-negative-focal-point.md)：半/末两布局真实下降；半κ−3.12329已交真空间修正。
