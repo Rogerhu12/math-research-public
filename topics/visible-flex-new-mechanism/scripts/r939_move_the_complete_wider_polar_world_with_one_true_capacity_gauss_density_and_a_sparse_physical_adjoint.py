@@ -38,12 +38,12 @@ def add_gauss_centres(forms,nodes,pressure,c,seed,out):
         data=prepare(form,c);geo=data['geo'];d=data['data'];W=form.W
         free=base.mask_six(W,dummy)[0]>c['load_free_threshold']
         N=geo['normal']
-        densities=abs(d['delta'])*np.sqrt(d['b'])
+        kvalues,principal,unused2=base.actual_principal_directions(W,N)
+        densities=abs(d['delta'])*np.sqrt(d['b'])*np.max(abs(kvalues),axis=1)
         ec,en,er=base.choose_centers(W,N,densities[None,:],form.mass,free,
             c['gauss_centres_per_layout'],c['gauss_patch_radii'],np.eye(3)[None],blocked=centres)
         ids=np.array([int(np.argmin(np.sum((W[0]-point)**2,axis=1))) for point in ec],dtype=int)
-        unused,principal,unused2=base.actual_principal_directions(W,N)
-        selected=principal[ids]
+        selected=np.cross(N[ids],principal[ids])
         for point,normal,radius,tangent in zip(ec,en,er,selected):
             for order in (0,2):
                 newC.append(point);newN.append(normal);newR.append(radius)
@@ -52,7 +52,7 @@ def add_gauss_centres(forms,nodes,pressure,c,seed,out):
         freepart=float(np.dot((form.mass*d['b'])[free],d['delta'][free]**2))
         p=out/('one-capacity-selected-sites-'+str(layout)+'.npz')
         np.savez_compressed(p,source_indices=ids,centres=ec,normals=en,radii=er,
-            principal_tangents=selected,free=free,weighted_density=densities,quadrature_q=form.qg,quadrature_u=form.ug)
+            gauss_sensitive_principal_tangents=selected,free=free,weighted_density=densities,quadrature_q=form.qg,quadrature_u=form.ug)
         details.append(dict(layout=layout,centres=len(ec),read=dict(data['read']),
             free_squared_residual_fraction=freepart/max(total,1e-300),definition=base.info(p)))
     if newC:
