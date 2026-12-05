@@ -1,0 +1,128 @@
+name: Original bf5e interior meridian and Darboux returns
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-199e704e-bf5e-meridian.yml]
+  workflow_dispatch:
+    inputs:
+      model64:
+        description: Gzip and base64 of a model based at the archived 8725 curve
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+env:
+  S: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+  D: topics/visible-flex-larger-amplitude/computations
+jobs:
+  controls:
+    runs-on: ubuntu-24.04
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47561696069'
+        artifact-ids: '15949284755'
+        merge-multiple: true
+        path: prev
+    - env:
+        PACK: ${{ inputs.model64 }}
+      run: |
+        if [ -z "$PACK" ]; then
+          cp -R prev/repair-plan/strict/selected next
+        else
+          python - <<'PY'
+        import base64,gzip,io,json,os
+        from pathlib import Path
+        c=gzip.GzipFile(fileobj=io.BytesIO(base64.b64decode(os.environ["PACK"],validate=True))).read(100001)
+        assert len(c)<100001
+        m=json.loads(c)
+        assert m['raw']=='87253e6e3dbbc46c58475c9ea35a8de14315d9f92c8e6c95202799b825eb2a55'
+        assert len(m['candidates'])==1 and len(m['candidates'][0]['coordinates'])==134
+        Path("model.json").write_bytes(c)
+        PY
+          i=prev/repair-plan/gain/selected
+          python "$S/materialize_common_shape_step.py" --raw "$S/parameters/keep-shared-cap/raw-100.json" --shared "$i/keep-shared-shoulder/joint-full72-axis-return.json" --cap "$i/keep-shared-cap/joint-full72-axis-return-cap.json" --model model.json --candidate 0 --fraction 1 --out next
+          cp model.json next/
+        fi
+    - uses: actions/upload-artifact@v4
+      with:
+        name: meridian-controls-${{ github.run_id }}
+        path: next
+  shoulder:
+    if: github.event_name == 'workflow_dispatch'
+    needs: controls
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        sparse-checkout: |
+          topics/visible-flex-held-10pct/scripts/resume_980f70e5
+          topics/visible-flex-larger-amplitude/computations
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47561696069'
+        artifact-ids: '15950770514'
+        merge-multiple: true
+        path: warm
+    - uses: actions/download-artifact@v4
+      with:
+        name: meridian-controls-${{ github.run_id }}
+        path: next
+    - run: node --max-old-space-size=5000 "$D/199e704e_construction_bf5e_metric.cjs" "$S" next/keep-shared-cap/joint-full72-axis-return-cap.json warm/field.json actual 48 290
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: meridian-shoulder-${{ github.run_id }}
+        path: actual
+  cap:
+    needs: controls
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        sparse-checkout: |
+          topics/visible-flex-held-10pct/scripts/resume_980f70e5
+          topics/visible-flex-larger-amplitude/computations
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/download-artifact@v4
+      if: github.event_name == 'push'
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47554927281'
+        artifact-ids: '15947242080'
+        merge-multiple: true
+        path: old
+    - uses: actions/download-artifact@v4
+      if: github.event_name == 'workflow_dispatch'
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47561696069'
+        artifact-ids: '15950261446'
+        merge-multiple: true
+        path: warm
+    - uses: actions/download-artifact@v4
+      with:
+        name: meridian-controls-${{ github.run_id }}
+        path: next
+    - run: |
+        field=warm/quintic.json
+        if [ ! -f "$field" ]; then field=old/cap-1/quintic.json; fi
+        node --max-old-space-size=5000 "$D/199e704e_construction_bf5e_dirichlet.cjs" "$S" next/keep-shared-cap/joint-full72-axis-return-cap.json "$field" actual
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: meridian-annulus-${{ github.run_id }}
+        path: actual
