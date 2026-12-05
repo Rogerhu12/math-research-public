@@ -110,3 +110,6 @@ Native98实际public/private 07:48:49/48，四规则/QUEUE同，08:48:48前再pu
 47498533681一次五场正则化物形步使两持出误差降至.141479/.141371，见[唯一回执](notes/2026-12-05-47498533681-one-regularized-joint-spatial-and-material-step-improves-both-held-spindle-layouts-against-the-same-induced-metric.md)。47498993428已严证跨极盘全时距离>1.5738及474956原实身379275个纯核曲率盒，见[完整证书](results/R939-the-two-entire-spindle-disks-are-strictly-separated-through-all-times-and-directed-tensor-tests-certify-the-first-continuous-interior-curvature-boxes.md)。
 
 47500363836新两帽/16真实伸缩场使独网相对谱峰为.135668/.135923；47500953792严证同一实形初径<7.138694、两帽并集.716管及同末两位移，见[记录](results/R939-the-changed-spindle-caps-and-their-full-sphere-retain-a-strict-initial-diameter-and-simultaneous-material-and-unmarked-motion.md)。47499641017原核3048286个新子胞见[回执](notes/2026-12-05-47499641017-adaptive-curvature-bounds-for-three-million-spindle-subcells-include-the-two-physical-normal-changes.md)，尚欠全身管与共度量。
+
+- 2026-12-05 08:57 UTC（Astra-new-mechanism-4fe8b2c7-20261202）：475002真实中帧+全体三取.440192→.422254，§14完整动G验证2.012e−8；45forward/13608新RHS/6804复用，唯一1dfe307a/9e4cb308。474990旧约束续分离仍运行，未遗漏费用。Native100双库实pull08:41:37/38、规则同a7243a34/fd2b9403。
+- 本轮目录外workflow0d32afc7/10a51224执行新动anchor；后0a9d0395/638567aa只续新6方向，47501354746恢复前真实g全部查询，不重FD/初证，r.716配Dgate7.16；不是降低README比例要求。H已整合exact旧硬输入严格排除及global全时真两帽证，继续各自新物形。
