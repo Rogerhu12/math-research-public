@@ -136,7 +136,7 @@ class Fit:
         # A small absolute-control cost removes undetermined saturated coefficients in weakly measured cells.
         F=sparse.vstack(rows,format='csr');Id=sparse.eye(self.nc,format='csr')
         padding=sparse.csr_matrix((self.nc,total-self.nc))
-        absrows=sparse.vstack((sparse.hstack((Id,padding,-Id)),sparse.hstack((-Id,padding,-Id)))
+        absrows=sparse.vstack((sparse.hstack((Id,padding,-Id)),sparse.hstack((-Id,padding,-Id))))
         F=sparse.vstack((sparse.hstack((F,sparse.csr_matrix((F.shape[0],self.nc)))),absrows),format='csr')
         cost=np.r_[cost,np.full(self.nc,self.op['l1']/self.nc)]
         res=linprog(cost,A_ub=F,b_ub=np.r_[rhs,np.zeros(2*self.nc)],bounds=bounds+[(0,None)]*self.nc,method='highs')
