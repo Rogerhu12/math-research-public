@@ -1,0 +1,9 @@
+{
+  "attempts": [
+    {
+      "profile": "source_avx2",
+      "screen_passed": true
+    }
+  ],
+  "criterion": "The interior-band profile screening precedes the comparison of all 25 fine-pad weights and both centers used by the operator."
+}
