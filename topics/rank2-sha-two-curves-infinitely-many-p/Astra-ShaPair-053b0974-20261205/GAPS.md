@@ -656,3 +656,7 @@ $rational\ \pm1$ 不另生有限位分母，允许细进程非零证明仍有效
 ### R83：真实整标量已相容，非零仍缺
 
 深 Frobenius 复制保全 $S_a$，其 cocycle field 的平移子群被一个非1 CM 标量的交换子全部生成，故与 cyclotomic 深塔只交到 $K(\mu_{p^a})$。实际cofactor在上下星两侧同时出现，未除非单位。normalized Weil/Tate配对跨精度相容；有限Sha的额外free行给 $v_p\Gamma_p\ge s$。这是下界，没有把指数或长度变成等式，也没有证明 $v_p\Gamma_p$ 有限。
+
+### R84 dyadic 非零的准确对象
+
+非零量是固定实际B_d的quadratic导数，值为原unit乘非零log_p2；它在principal一侧仍为2M'_d。31/48余轨的非挠性由同一原多项式在split primes的不可约与不同因子度完整证明，并有独立BigInt证书。任何依仅挠点Robert支撑的后续公式必须先处理这些实际极点。

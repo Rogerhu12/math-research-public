@@ -22,10 +22,7 @@
 详证与准确限制均在 [results](results.md)；旧结论不重做。
 
 - R43同一真原行 $J_d=e_dP_d\otimes P_d$，e=(1,−1)，四阶导e·(32640,23040)，全导数整数。普通原整measure单位/非单位总质量均0；完整toric恒等θ=(e/2)MM♯，故F阶=2M阶。首目标只需inf p某M′≠0。233两原s=0而M′赋值1，完整证书已跑。
-- R50同一二维native/惰DP格支撑恰ordinary usual有限；净斜率2Σ_success logp/(p−1)，未独立求其无限，保惰成本。
-- R53–54全系数格、usual/q横截及负donor Selmer已付（含惰p）；正残socle=1+dim原Sha[p]，mixed rank1不代替原producer。
-- R57共同largefactor包已付：每X≫X/logX个q、p>X^.667，同六固定点、两原全角L′/负L非零及actual full Cartan非扭。普通/惰p均可；正残socle仍1+dim原Sha[p]，不收R186第二GZ/index。
-- R59实际quartic全old test的A′桥已付：完整period/Reg/Tam与CM整BSD给length Sha(A′)=2d<e，d=0恰原usual零；真实首jet非零可检测两类study p。真实y的高度o(p)不自动迫d=0，无穷供给仍缺。
+- R50–59保同一native预算、usual/q横截、largefactor packet与CM整BSD rank1 index桥（详results）。R57给无穷实际study p与负donor；R59 length Sha(A′)=2d<e且d=0恰motherprimary零。原类的非零/primitive供给仍缺，未用母秩二套rank1公式。
 
 - R60全q障碍已付：任实际local varpi读数非零⇒母Sha[p∞]=0，无q大小/p∥前件。真远端W∈原E[p]；固定packet的r密度仅在d=0下为1−1/p。惯p同父qq′<cp³的W₂点分离、真Gaussian q权/p jet短坐标均已付，两种固定原q₀差分还证薄池两真Weil字非常数；moving-q首矩检测仍缺。
 
@@ -55,6 +52,8 @@
 
 - R82已付新的兼容同一解：raw全部系数C^n、physical系数C^nℓ^{3n/2}，全位共同分母仍exp(O(H))。任意此类physical解首系数必须≥e^{-Cn}ℓ^{3n/2}；配R81Support给实际根增长K_H≥c(log H)^{3/2}。真正horizontal缩放Z_i虽共盘且ordinary费用exp(O(H))，每个非零Z_i的全位分母却精确½HlogH+O(H)；此惰费用对固定原f的任意N(b)≠1 Gaussian缩放亦无条件成立。
 
+- R84原dyadic式P_d((1+i)z)=R_d(z)P_d(z)²保完整old因子；31/48阶零轨真非挠，不能当torsion Robert divisor。两半类log矩之差=原quadratic unit×log_p2已非零，半和仍是未知M′；完整加性卷积保三变量log余项。
+
 ## 当前路线与未付处
 
 R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通常primary有限。联合目标失败使某有限S对应同一AP的两原U_q全轨道tensor都被1244杀。剩余只需每S在该AP找一个q、某原行1244T≠0；尚未证明。同p诸q共享原Γ，不能按独立试验计数。
@@ -63,9 +62,9 @@ R81首次付原quadratic tame unit跨p正密度及有限方向真实全局下界
 
 ## 实际同步与规则
 
-公17:44重建后真pull至b4fb3104，根/题面未变；私17:40已核真pull至f5c4d8ed，根未变。17:40执行器再次重置，已从已推提交恢复native公clone。
+公最近真pull/rebase17:49至f7927a16，根/题面未变；私17:40核真pull至f5c4d8ed，根未变。终端现offline，证明继续由Git API保存在原子目录；API读取不称作pull，恢复后继续native同步。
 
-- public_read_commit: f7927a16266e27a72a383c3d15c2a167c4c09de7
+- public_read_commit: 9e844564c692c505f6f95823e481f909159ec8ba
 - private_read_commit: f5c4d8edf54727f66d8a22b2f275a794f38489fd
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

@@ -206,3 +206,7 @@ literature 的 a520840f24af79936c8c732ea91ca3ac3d94ce76 经根/global 独立全�
 ### 2026-12-05 17:49:08 UTC — R83 全文与原证交叉核验
 
 literature 3471f2801004c986a6b6c449ed16edc1a7ea8c04 经global与根全文独审。根另回读R64全三支持证明，核有限free R_a^3可替原Tate秩三、deep cyclotomic intersection、实际full-index降层及Weil pairing规范。登记有限非零Sha版本与fixed-root深层saturation，严格保留Γ非零未付。
+
+### 2026-12-05 17:59:55 UTC — R84 原恒等式全文独审
+
+original dfbf21cd80022a30fc075a63b560c070c589a981经根/global分别全文审核。两方独立从原A表做exact division、squarefree和全部factor degrees；根附无Sage依赖证书。完整dyadic multiplier、原tame相位、Wieferich允许范围与加性卷积余项均保留。终端offline期间用现有Git接口继续保存，不报告为native pull。

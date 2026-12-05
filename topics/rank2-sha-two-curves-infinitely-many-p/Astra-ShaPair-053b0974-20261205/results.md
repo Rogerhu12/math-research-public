@@ -464,3 +464,7 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ## R83 — 原全深整双向量与固定母点的局部饱和
 
 [完整证明](results/R83-the-integral-original-mordell-weil-bivector-at-every-tame-depth.md)。允许通常 $\Sha[p^\infty]$ 有限非零时，把给定浅层的全部 Selmer 局部行复制到任意深 exact-depth 素数；深到浅映射杀有限 Sha，故所有原 $b_{q,a}$ 属真正 $E(\mathbf Q)/p^a$。PT 给相容 $\Gamma_p\in\mathbf Z_p$，若 Sha 指数为 $p^s$ 则 $p^s\mid\Gamma_p$。固定原母点读数是同一 $\Gamma_p$ 乘两真局部对数的行列式；若它非零，其最小赋值 $e_p+v_p\Gamma_p$ 在任意更深层可由真 Chebotarev 条件取得。全深消掉局部两点同时 Wieferich 附条件，但有限非零 Sha 本身尚未提供 $\Gamma_p\ne0$。通常局部条件与完整 old 相位保留。
+
+## R84 — 真 dyadic 拉回、非挠余因子与两半类对数矩
+
+[完整证明](results/R84-the-true-dyadic-jacobi-pullback-and-its-two-half-class-logarithmic-moments.md)。同一原 $P_d$ 满足显式 $P_d((1+i)z)=R_d(z)P_d(z)^2$，所有old多项式与4阶极均保留。独立整数/有限域证书证明两个实际31、48阶余轨非挠，因此 $R_d$ 不能当作仅挠点Robert因子。R81素数上，固定和 $B_d=P_d+P_d((1+i)\cdot)$ 的真quadratic导数为 $-\ell_p(2)N_d(0)/2\ne0$，允许Wieferich素数；原平方/非平方两半矩分别 $M'_d\mp\ell_p(2)N_d(0)/4$。半和仍原principal $M'_d$，已证差的非零不替代它。清极后的完整加性三重卷积准确给出所余项。
