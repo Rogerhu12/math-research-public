@@ -1,0 +1,63 @@
+name: Read the retained actual physical fallback decisions without repeating any trial
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-read-retained-physical-fallback-decisions-20261205.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  retained_decisions:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 12
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Read only the saved scientific summary from the verified complete fallback artifact
+        run: |
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15928953099/zip > saved.zip
+          echo '946a9b9ec941c0f3c113b03842530d9d8aa0cb210004361be3272eb3bb1edd91  saved.zip' | sha256sum -c -
+          python - <<'PY'
+          import hashlib,json,os,time,zipfile
+          from pathlib import Path
+          started=time.perf_counter_ns();out=Path('decision-records');out.mkdir()
+          with zipfile.ZipFile('saved.zip') as z:raw=z.read('summary.json')
+          assert hashlib.sha256(raw).hexdigest()=='b886094942b7e8f59716039f661fcfcca29e2a416eb1c94adb2d8664626c8881'
+          data=json.loads(raw);records=[]
+          def limits(v,acc):
+              if isinstance(v,dict):
+                  for k,x in v.items():
+                      if isinstance(x,(float,int)) and not isinstance(x,bool) and any(w in k for w in ['curvature','ball','diameter','violations','metric_floor']):
+                          acc.setdefault(k,[]).append(x)
+                      elif isinstance(x,(dict,list)):limits(x,acc)
+              elif isinstance(v,list):
+                  for x in v:limits(x,acc)
+          def visit(v,path):
+              if isinstance(v,dict):
+                  if 'amplitude' in v and ('accepted' in v or 'rejection' in v):
+                      row=dict(path=path,**{k:x for k,x in v.items() if not isinstance(x,(dict,list))})
+                      extrema={};limits(v,extrema)
+                      row['retained_numeric_extrema']={k:dict(minimum=min(x),maximum=max(x)) for k,x in extrema.items()}
+                      records.append(row);print('RETAINED_PHYSICAL_TRIAL_DECISION',json.dumps(row),flush=True)
+                  for k,x in v.items():
+                      if isinstance(x,(dict,list)):visit(x,path+'/'+k)
+              elif isinstance(v,list):
+                  for i,x in enumerate(v):visit(x,path+'/'+str(i))
+          visit(data,'')
+          receipt=dict(run=os.environ['GITHUB_RUN_ID'],source_run=47511223656,
+              source_artifact=15928953099,source_summary_sha256=hashlib.sha256(raw).hexdigest(),
+              original_summary_keys=list(data),actual_trial_records=len(records),
+              new_physical_trials=0,new_equations=0,new_quadratic_models=0,
+              read_wall_ns=time.perf_counter_ns()-started,decisions=records)
+          (out/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          print('RETAINED_PHYSICAL_DECISION_RECEIPT',json.dumps({k:v for k,v in receipt.items() if k!='decisions'}),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: retained-physical-fallback-decisions-${{ github.run_id }}-${{ github.run_attempt }}
+          path: decision-records/
+          retention-days: 30
+          if-no-files-found: warn
