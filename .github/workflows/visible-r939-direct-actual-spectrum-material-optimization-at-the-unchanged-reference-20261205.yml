@@ -1,0 +1,117 @@
+name: Direct actual fixed-reference spectrum through complete material derivatives
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-direct-actual-spectrum-material-optimization-at-the-unchanged-reference-20261205.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  direct_actual_spectrum:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 35
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/registered-direct-actual-spectrum-material-optimization-at-the-unchanged-six-layout-reference-20261205.json
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            README.md
+            topics/visible-flex-new-mechanism/README.md
+            topics/visible-flex-new-mechanism/computations/registered-direct-actual-spectrum-material-optimization-at-the-unchanged-six-layout-reference-20261205.json
+          sparse-checkout-cone-mode: false
+      - name: Restore the already paid complete fields and unchanged actual reference queries
+        run: |
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15928587530/zip > retained.zip
+          echo '30089691a7b3a904bd764f20b4e961ced80c4578cac2c21f83a813dd7e4d0455  retained.zip' | sha256sum -c -
+          python - <<'PY'
+          import hashlib,json,zipfile
+          from pathlib import Path
+          with zipfile.ZipFile('retained.zip') as z:
+              for name in z.namelist():
+                  p=Path(name)
+                  if p.is_absolute() or '..' in p.parts:raise ValueError(name)
+              z.extractall('retained')
+          raw=Path('retained/summary.json').read_bytes()
+          assert hashlib.sha256(raw).hexdigest()=='a9a62c6cfbdbf050bc58c6b4641410b215f46497f47071eb850d59ffac458112'
+          old=json.loads(raw)
+          root=Path('retained/spindle');manifest=json.loads((root/'manifest.json').read_text())
+          for name,expected in manifest['manifest'].items():
+              data=(root/name).read_bytes()
+              assert len(data)==expected['bytes'],name
+              assert hashlib.sha256(data).hexdigest()==expected['sha256'],name
+          print('DIRECT_SPECTRUM_RESTORED_INPUT',json.dumps(dict(
+              reference_definition_sha256=old['reference_definition_sha256'],
+              former_selected_amplitude=old['selected_amplitude'],
+              previous_forward_equations=old['new_two_rhs_coordinate_solves'],
+              restored_reference_files=old['all_reference_query_files'],
+              previous_scientific_wall_ns=old['scientific_wall_ns'],
+              old_scientific_evaluations_repeated=0)),flush=True)
+          PY
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install pinned numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - name: Differentiate and optimize the complete actual spectrum without repeating prior equations
+        timeout-minutes: 28
+        run: |
+          python - <<'PY'
+          import base64,hashlib,json,os,runpy,shutil,signal,subprocess,sys,time,traceback
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);cfg=root/os.environ['CFG'];raw=cfg.read_bytes();c=json.loads(raw)
+          assert subprocess.check_output(['git','rev-parse','HEAD:README.md'],text=True).strip()=='b9484a599d60e395cafa7258690df32bca330fc2'
+          assert subprocess.check_output(['git','rev-parse','HEAD:'+str(root/'README.md')],text=True).strip()=='54ea7190110fd3437ef032ea4d51363d401ac264'
+          for name,sha in {c['source_script']:c['source_git_blob'],**c['dependency_blobs']}.items():
+              file=root/name
+              src=file.read_bytes() if file.exists() else b''
+              blob=lambda v:hashlib.sha1(b'blob '+str(len(v)).encode()+b'\0'+v).hexdigest()
+              if blob(src)!=sha:
+                  data=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+sha]))
+                  src=base64.b64decode(data['content'])
+                  assert blob(src)==sha,name
+                  file.parent.mkdir(parents=True,exist_ok=True);file.write_bytes(src)
+              assert blob(src)==sha,name
+              compile(src,name,'exec')
+          out=Path('result');out.mkdir()
+          shutil.copy2(cfg,out/'registered-config.json')
+          shutil.copytree('retained/spindle',out/'spindle')
+          script=root/c['source_script'];sys.argv=[str(script),str(cfg),str(out)]
+          sys.path.insert(0,str(script.parent))
+          started=time.perf_counter_ns()
+          receipt=dict(run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],
+              trigger=os.environ['GITHUB_SHA'],source_blob=c['source_git_blob'],
+              config_sha256=hashlib.sha256(raw).hexdigest(),physical_version=c['physical_version'],
+              portable_artifact=c['portable_artifact'])
+          def deadline(signum,frame):
+              raise TimeoutError('Retain all paid source fields, equations and target queries before upload')
+          signal.signal(signal.SIGALRM,deadline);signal.alarm(1500)
+          try:
+              runpy.run_path(str(script),run_name='__main__');receipt['status']='complete'
+          except BaseException as error:
+              receipt.update(status='partial',error=repr(error));traceback.print_exc();raise
+          finally:
+              signal.alarm(0)
+              receipt['outer_wall_ns_including_import']=time.perf_counter_ns()-started
+              if (out/'summary.json').exists():
+                  data=(out/'summary.json').read_bytes()
+                  receipt.update(summary_bytes=len(data),summary_sha256=hashlib.sha256(data).hexdigest())
+              (out/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+              print('DIRECT_SPECTRUM_RECEIPT',json.dumps(receipt),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: direct-actual-fixed-spectrum-material-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 30
