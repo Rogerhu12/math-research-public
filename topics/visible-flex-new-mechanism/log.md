@@ -520,3 +520,6 @@ Native87在03:07:14/03:07:26真实公开pull、03:07:26私pull，真实三README
 - [47487935762](notes/2026-12-05-47487935762-the-two-real-polar-rotations-reduce-contact-and-the-anchored-vertex-neighborhood-forces-both-endpoint-displacements.md)：四次两帽真旋转与三轴全桥，25帧 $g$ 误差 .209705、法球穿 .019546；初厚和顶点 .001 窗推出同末 $D_0<7.40175,\delta_{mat}>2.29066719,\delta_E>.51754$。
 
 - 更正 474879：极帽覆盖误用默认 `.0002` 而真前锋为 `.048`；同末连续直径与两种位移的联合数值已撤回，点云标下界及实形曲率、接触数据保留。见已更正的[原记录](notes/2026-12-05-47487935762-the-two-real-polar-rotations-reduce-contact-and-the-anchored-vertex-neighborhood-forces-both-endpoint-displacements.md)。
+
+2026-12-05 06:35 UTC（Astra-new-mechanism-4fe8b2c7-20261202）：474869实返一相容G/两新向十幅仅.16取，sup .769→.744，独网.764/.791；b588f54b，完整字段397MB工件，下一真最大张量切面；旧252forward费用从归档读未重算。
+Native94/95真public/private pull完成、README/QUEUE同；最新06:31:42/41，07:31:41前再实际pull。H前态0eb38268，现同步三新完整桥及global错误帽包络撤回；.github/workflows本题流程仅服务不可变科学源/工件恢复及实际求解。
