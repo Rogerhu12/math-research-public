@@ -26,7 +26,7 @@ class Corrected(slope.SlopeWorld):
         return V
     def repair(self,opt):
         base=self.p
-        x=np.unique(np.r_[np.linspace(0,1,opt['repair_z']),self.raw_breaks*0+0,
+        x=np.unique(np.r_[np.linspace(0,1,opt['repair_z']),(self.raw_breaks-base.lo)/(base.hi-base.lo),
                          self.rk,np.array([.10,.25,.58,.85,1.,1.05])*self.width/(base.hi-base.lo),
                          1-np.array([.10,.25,.58,.85,1.,1.05])*self.width/(base.hi-base.lo)])
         u=np.linspace(0,np.pi/2,opt['repair_angles']);x,u=np.meshgrid(x,u,indexing='ij')
