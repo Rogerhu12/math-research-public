@@ -1,0 +1,9 @@
+{
+  "attempted_iterates": 1,
+  "physical_HVPs": 2,
+  "physical_HVP_seconds": 13.810326067000005,
+  "selected_owner_kinds": {
+    "('amplitude_actual_F5_first_phase_points_4f20805d', 'RememberedMaterialRule')": true
+  },
+  "active": true
+}

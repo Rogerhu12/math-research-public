@@ -1,0 +1,10 @@
+{
+  "energy_only_sweeps": 0,
+  "ordinary_trial_gradients": 111,
+  "omitted_rejected_gradients": 0,
+  "exact_energy_comparisons": 0,
+  "energy_only_seconds": 0.0,
+  "ordinary_trial_seconds": 871.8013669600009,
+  "queries": {},
+  "energy_trial_ast_sha256": "a5ceba0489c8e72db653c81de63267cb0538fe6349cac80a6a1f5372070d5116"
+}
