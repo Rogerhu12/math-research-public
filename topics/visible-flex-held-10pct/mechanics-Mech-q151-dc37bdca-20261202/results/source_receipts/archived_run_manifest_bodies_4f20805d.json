@@ -5869,6 +5869,14 @@
       "producer_script": "contact_H080_fixed_free50_measured_phase_K16_K20_4f20805d.py"
     },
     {
+      "path": "results/runs/47494052375/extension-1-contact-H020-fixed-sync-out270-632-penalty256-registered-38-weights/run.json",
+      "bytes": 23572,
+      "sha256": "7c83f69bd2160c9bb205dd3d0671087d18a1486cc99a6512c0d58ba353387ee6",
+      "git_blob": "051b0b97a1984943524c3473323c5977ecc8e803",
+      "source_commit": "60c53fc1970d0ebd7b3e5284700a49410044fcd0",
+      "producer_script": "contact_H020_fixed_270_H040_soft_115_same_fine_penalty_4f20805d.py"
+    },
+    {
       "path": "results/runs/47494052375/extension-1-contact-H040-fixed-sync-return105-632-penalty256-registered-38-weights/run.json",
       "bytes": 23589,
       "sha256": "99965fd6a17eeb2ac4b7ac2e45b7515cd95391019c9c5222295f1cb22a6df02d",

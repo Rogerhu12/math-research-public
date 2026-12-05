@@ -1,0 +1,8 @@
+{
+  "source_commit": "60c53fc1970d0ebd7b3e5284700a49410044fcd0",
+  "retained_current_manifest": "results/runs/47494052375/extension-1-contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 23572,
+  "tracked_directory_before_bytes": 199809482,
+  "registry_sha256": "72bfe276226e0ec19dca2e3d036f213a1a0bc2177c3f7ecad973e9058bfc2b12"
+}
