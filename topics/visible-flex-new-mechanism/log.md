@@ -154,3 +154,9 @@ Native98实际public/private 07:48:49/48，四规则/QUEUE同，08:48:48前再pu
 - Native106真pull两库11:27:07、四文件同、push ddcbee4e，正式132b95d7；完整H前态29ad83a0/6ea4a4ad保后更新241cbb7e，open/results同步；三支新空间/九时/真实受体持续，未完成。
 - 475156 真整扇模型 1545 行/270 控，七幅实拒；新的独立终峰 1.400675，十云同固定度量 .110451，完整工件与正式记录 [7de29667](notes/2026-12-05-47515682205-a-sector-field-exposes-a-persistent-terminal-focal-peak-on-the-reference-patched-spindle.md)。
 - 475167 整球可积极分解方向实取，十云峰 .110121279、第十一 .110428094，北峰 1.398924；配置入口后缀已修，首预检0场。正式 [a066bcca](notes/2026-12-05-47516713727-integrable-matrix-projections-improve-the-fixed-metric-on-eleven-spindle-layouts-and-move-the-largest-bend-to-the-north.md)。
+
+## 2026-12-05 12:10 UTC：完整材料层与边界能量实读后转真实非镜空间
+- root475154完12层/288迭代/313函数，FD4.326e−8、两独立峰.283921/.285474、整τ坐标Fraction正；a928c11e/c18fb3ea与71,997B family，exact已恢复，原351六迹不重。
+- root475164真初体3原/3对偶系统，π/2比1.0769985尚欠有向积分；221beb70/1b073a8f。新475175仅原witness重积分、0旧DN/物步，根外workflow只为科学Actions执行（根§2）。
+- 新物材料κ8.81/旧高度网2.76同点矛盾已接逐层FD；异时真镜及近镜门迫真正空间修改，cap新A流六迹证明root核，已有Hodge/自动λ不重复结论。
+- Native107真实私11:53:42/公11:53:43、四文件同、push6a07236a，正式c5e1564a；H前态29362483/771d6a5f全保，2174f21c续当前，未完成。
