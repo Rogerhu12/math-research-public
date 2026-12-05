@@ -1,12 +1,12 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-05 07:40 UTC。** 全标准前持续，每结论即推。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202;2026-12-05 07:51 UTC。** 全标准前持续，每结论即推。
 
 ## 同步与授权
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-05 07:48:49 UTC / cf86dfcae7871d62ea4006932ca1fb5a474ffa57**。
 私库最近实际终端 pull 为 **2026-12-05 07:48:48 UTC / 465084030b4e819d0dc54e5a6f7c2144d80cc78c**；QUEUE本会话/2026-12-02进行中。
-[Native97](notes/2026-12-05-native97-real-terminal-pulls-and-the-unchanged-public-and-private-rules.md)c73c3f99/d5aa122e，attempt47/J145591998267，push6f28d716；四规则实head已读同、0科学重复。下次实际pull绝限08:22:55 UTC，提前排队。保上两句自动接口。
+[Native98](notes/2026-12-05-native98-real-terminal-pulls-and-the-unchanged-public-and-private-rules.md)5028de7e/7f1141e4，attempt48/J145598785350，push69f8891b；四规则实head同，0科学重复。下次双库实际pull绝限08:48:48 UTC，提前排队；保上两句自动接口。
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714。每pull/NFF即查双README，变只读差异；NFF立刻真pull--rebase重推，禁force。
 07:40无电脑/attach，根§8小UTF8 API；科学仅公开Actions/数组仅工件。H<10KB/open<30KB/其他<100KB。三Astra ultra守global/exact/cap，断则followup，不重启。
 
@@ -26,7 +26,7 @@ art **15920954066/760220277/1b1cefb09fd43a27e19f0e48062af716f3bddc930c9edd791071
 **47493724435/J145591999048成功**，[新诊断](notes/2026-12-05-47493724435-opposed-normal-balls-a-common-material-rigid-quotient-witness-and-the-unchanged-reference-curvature.md)65e8f2df/f0fdf3d3，0PDE/伴随/fit、47.84735s。对474904世界34全点云，强异号球心r.736均采负；最小选pair的精确dyadic有向r=.762612011146212449。
 同材841新端点、2^26整数权及精确6×6 LDL，扣全O3/平移位移 **>2.2743254430112654**（仅已存二进制坐标）。若每端解析位置误≤.001则>2.27232544，若D0≤7.36则超过.3D；两前件仍开。**不移植到474920新世界**。art15920769270/376807/17b70e8d837976d824ae4a2a360d24704eb70f64ad17b7a5b282d0c357af5bd1。
 同一个root原坐标p1400G的新连接FD三步Kmin−5.16253/−5.16180/−5.16162，远低于reach.736所需−1.846；**仅差分诊断，未严格排该G**，不同global已排两G。连接全场已存，不重做三FD。
-下一用474920真midframe诱导G与已付χ、0新reference PDE；新target另标，禁复用旧mean查询/旧sup。65角/CF4仍需同定义精化。
+**47495880507/J145598754081在跑**，triggercf86dfca：474920选13的真midG，9旧χ及6804已付响应复用，参考0PDE；最多6新向。helper971030f3/entrye75bf458/图证3d1c3766/config9b5abb70；新G查询独立，精化原χ区间证，不改旧图。
 全列a0896c30/旧G恢复1c50110b；其余源pin均前态。
 全tensor§1–14证明ecc1a619/afd8398b；真anchor耦合核a8c54fb1/7b4c2a89未实跑。旧G dG差分2.18e−6平台非精化证。
 
@@ -36,7 +36,7 @@ art **15920954066/760220277/1b1cefb09fd43a27e19f0e48062af716f3bddc930c9edd791071
 474918直接真I_half，4新LP24幅4取后g .261794/.259959/.260901；正式0095a7e5/33ec06a4。冻结该g后474926三真实XYZ/Hodge投影3取，独网降.165198；正式04424b6e/64226196，不重3方向。
 **47493608898/J145591639100成功**，formal19c19cc1/997a5577：[完整实返](notes/2026-12-05-47493608898-the-coupled-cartesian-strain-and-two-finite-metric-bounds-reduce-the-independent-spindle-movie-error.md)。新XYZ全对称应变+固定G有限上下带，3060/5670/6912控、36幅3取；三网g **.136198/.136842/.142070**、κ1.29823/1.27486/1.29753；r.743两号点球及异号中心负。25时选pair有向r=.75360408510089218265。
 旧条件几何界D0<7.147942/δE>.648249仍须reach/.001位置前件。art15921424690/86118180/c07963efc29871aec31e7d1bf3ddc60ee9eeb62afef3125f22f3dbb429faef54。
-**47494659686/J145594933058已返**：真正全M×τ单式C²定义（分段五次Cartesian+有限角Fourier+真spindle硬帽），独立重载。33帧新格间g.1419051、κ1.390612，r.743单号球实穿1.1854e−5/异号心1.2835e−5；**不能移用旧网负结论**。新物体保存原三网六迹及全时间/双pose/Cartesian自由系数，art15922350606/SHA86e2f2a1b2fecd9753ddb1069eca715d50587bd906099821aa185522f4fca24e。**47494947413/J145595828536已付无条件连续端界**：D0≤7.126511246657、D1≥8.446609430039、同末δE≥.660049091691、全O3材料δmat≥2.288903164500>.3D+.150949790503，不借reach。3169方向/176736初Bernstein与帽点/57600末点；movie-0.npz SHA3dcc4cace97f5dbedb3de1b8c0ef5ca1b8f7537a1e13e759a54f86937c62bb0c。因此所需全管只需r=.713（不是旧.743），下一全连续管证和同一真中帧g下降。
+**47494659686/J145594933058已返**：真正全M×τ单式C²定义（分段五次Cartesian+有限角Fourier+真spindle硬帽），独立重载。33帧新格间g.1419051、κ1.390612，r.743单号球实穿1.1854e−5/异号心1.2835e−5；**不能移用旧网负结论**。新物体保存原三网六迹及全时间/双pose/Cartesian自由系数，art15922350606/SHA86e2f2a1b2fecd9753ddb1069eca715d50587bd906099821aa185522f4fca24e。**47494947413/J145595828536已付无条件连续端界**：D0≤7.126511246657、D1≥8.446609430039、同末δE≥.660049091691、全O3材料δmat≥2.288903164500>.3D+.150949790503，不借reach。正式51556c67/7b3b2081；movie-0.npz SHA3dcc4cace97f5dbedb3de1b8c0ef5ca1b8f7537a1e13e759a54f86937c62bb0c。因此所需全管只需r=.713（不是旧.743），下一全连续管证和同一真中帧g下降。
 旧474879错E的D/位移已撤；474924付3RHS后丢未用方向，损失已记。
 
 ## C. exact：恒高凸截实体与真I0，改强轴真实低模
