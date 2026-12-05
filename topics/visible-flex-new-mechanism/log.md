@@ -240,3 +240,5 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 - 475349一原全LP通过200976行；475367/371/376原生partial独核只推进新约束，最后9649/8813行仍失败；475381证小系数丢弃不能解释，0新solve、不放宽2e−8门。[完整续记](notes/2026-12-05-47537108577-and-47537676438-independent-partial-checks-add-new-rows-but-do-not-complete-the-two-full-spectral-models.md)。
 - 根完整复核单向finiteκ/球/SOC和固定标记Hopf至多二类；旧rank≤1二形定理已定位R940B11，不重发。实际物形/全局三坐标势与两材接口继续。
 - cap原片全cover与真实肩/腰已过，发现48width片精确C²差后清理共享有理jet，最终同图整初管定理待读；全族、共同g、精化及完整mesh未完成。
+
+2026-12-05 15:53 UTC｜[双帽全图势](notes/2026-12-05-47538533565-sixty-anchored-circulations-detect-position-incompatibility-and-a-single-physical-step-reduces-the-edge-error-on-five-spindle-layouts.md)，47538272138首边停；47538533565实得60势、3个有限模型与1/64物步，五网真实边误均降，空间峰及两号管仍失败。
