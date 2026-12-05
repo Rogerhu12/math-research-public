@@ -270,7 +270,7 @@ class Motion:
             hard[ids[k]]=True
             if np.any(k):result[:,ids[k]]=self.frame(tau).push([a.take(k) for a in u],d.take(k))
         # Continuous support of the field lies above .022; its reflection acts on the lower half.
-        take=(~hard)&(W[0,:,2]>.022)
+        take=(~hard)&(W[0,:,2]>(.018 if self.initial.wide else .022))
         if np.any(take):
             val=np.ascontiguousarray(W[:,take]);ss=val.shape
             def rhs(t,y):return self.frame(t).rate(y.reshape(ss)).ravel()
