@@ -252,3 +252,5 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 - [新物形材料审计](notes/2026-12-05-47540468872-retains-the-new-physical-movie-complete-jets-and-stops-before-solving-at-an-oriented-second-form-audit.md)保16678完整源点，法号门停0LP；47541106865恢复原点续算，原料重包47.96MB，保同初g及两端全谱载荷。
 - 独核精确初C²全管85342916及向量势/固定g完整reach凸门afd01a5e；没有把初体或有限网误当全族。
 - cap原¼下硬姿被同对路径/弦ε>.012严排，改真腰/肩；exact异向实块与global真实硬帽刚姿并行。完整恢复15f01b35，H a82e7756；全题未完继续。
+
+- 47541443205/J145740374868 实返。两候选×20完整向量锥，零准入。[实物与工件](notes/2026-12-05-47541443205-two-rigid-motions-of-the-whole-upper-spindle-cap-lower-the-anchored-vector-period-and-miss-the-physical-metric-gate.md)。
