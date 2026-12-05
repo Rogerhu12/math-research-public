@@ -1,0 +1,22 @@
+{
+  "name": "H080-own-45-degree-zero-face-actual-outgoing-and-return-history",
+  "script": "amplitude_H080_actual_zero_face_history_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H080_actual_zero_face_history_step5_4f20805d.json",
+    "--plan-sha",
+    "9cc81c87a326a5099dea09bca5ef94eedbab73c2fa8dda9c102913f07b5b3cfe",
+    "--minutes",
+    "270",
+    "--max-steps",
+    "65",
+    "--resume",
+    "47339909482/1/H080-actual-phase-history-saved-prefix-material-increment/15868580857/64590452a8a493ab2c1af5a789f56625b0234c372d5144dbecee0ba0c3b93d1c"
+  ]
+}
