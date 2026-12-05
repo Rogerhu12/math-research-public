@@ -1,0 +1,14 @@
+{
+  "name": "D150-read-five-original-half-fields-after-45-degree-source-block531",
+  "script": "read_D150_five_fixed_half_fields_from_actual_531_block_continuation_4f20805d.py",
+  "args": [
+    "--registration",
+    "parameters/D150_five_fixed_half_fields_from_actual_531_block_continuation_4f20805d.json",
+    "--sha256",
+    "082412c49b247d7ccb078754ea5c9be177c71357ab664271864109e56b45ff56",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
