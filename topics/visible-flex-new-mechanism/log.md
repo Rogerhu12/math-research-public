@@ -501,3 +501,5 @@ Native87在03:07:14/03:07:26真实公开pull、03:07:26私pull，真实三README
 
 - 2026-12-05 05:15 UTC，Astra-new-mechanism-4fe8b2c7-20261202：登记密集全空间四阶弯矩阵7a6da939/核6580a143，及含真极尾/完整相对Gram/共同目标移动评价的两整球伴随3e80a3b1/核29622c8f；将接474825保存M/I/J作首次真实伴随和更多XYZ列。完整前态78e6bbb6，宽盘滚动快照限制已诚实补392fd8ad/未来独立快照85550e72；全球9坐标损失、变腰C²差与cap互补球排除分别保留。Native91已提前请求，持续下一完整物形。
 - [47482528878 两极全球实物](notes/2026-12-05-47482528878-the-two-pole-charts-are-globally-invertible-through-time-but-the-scalar-sphere-metric-misses-the-moving-worlds.md)已付两个17相全谱 $.93267/.94143$，正标全时严格下界 $.04539352$；已归档完整两阶实物、物理量及九个末算子。先前尝试的九次未落盘解和恢复记录均在同注。
+
+- [47484035094 全球两极的真实张量](./notes/2026-12-05-47484035094-one-general-tensor-improves-the-two-pole-reference-while-the-first-coupled-mobius-and-dilation-step-is-rejected.md)有两套独立十七帧 $.41659/.45041$，联合形变没有获接纳的幅度。[三分量有限空间修正](./results/R939-a-local-spatial-affine-change-installs-all-three-metric-coefficients-with-an-explicit-whole-surface-tube-budget.md)给出物理中心精确匹配和全域管径预算。
