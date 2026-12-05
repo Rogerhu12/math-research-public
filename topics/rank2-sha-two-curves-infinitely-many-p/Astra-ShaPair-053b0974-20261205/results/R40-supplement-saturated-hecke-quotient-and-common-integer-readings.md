@@ -1,5 +1,7 @@
 # R40 supplement. The saturated Hecke quotient and common original integer readings
 
+The symbols $\pi,\bar\pi,a_p$ retain R36's actual CM Fourier-root normalization. Signed representatives in the quaternion sphere have the same even-degree operator but do not replace these Fourier roots; see the explicit convention in [R40](R40-native-quadratic-digit-in-the-ordinary-cm-weight-two-p-lattice.md).
+
 **Proved intermediate result.** The two original ordinary digits are read from two explicit integers with one common unit denominator. A horizontal upper valuation bound on their numerators remains unproved.
 
 Use the joint fixed sources $G_{d,m},H^\pm_{d,m}$, $p=\pi\bar\pi$, $m=p-1$, $n=2m$, $S=\mathbb Z_p[X,Y]_n$, and the unmarked $Z=Z_n\in S^*$ normalized as in [(J1) of the common-vector supplement](R40-supplement-one-unmarked-cm-vector-for-both-fixed-rows.md). Here $\mathcal H_2=\mathcal H\otimes\mathbb Z_2$ is the maximal Hurwitz order at 2 and $\mathcal H_2^\times$ is its unit group. Distinguish the unmarked Brandt operator $A_p$ on $S^*$ from its transpose $T$ on $S$. Thus

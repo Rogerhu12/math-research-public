@@ -4,13 +4,15 @@
 
 Fix one of the two old rows, let $p$ be sufficiently large and Gaussian split, $p=\pi\bar\pi$, and select the embedding $i\in\mathbb Z_p$ with $v_p(\pi)=1$. Put $m=p-1,\ n=2m$. Write $U_\alpha=\sigma(\alpha)\rho_d(\alpha\bmod d)$ on $V=(\bigotimes_{q\mid d}\mathbb Z_p[\mathbb P^1(\mathbb F_q)]^0)$, taking $W=W_d^{\rm eff}$ in this lattice and $v=v_d$ as in [R38](R38-unit-first-neighbor-energies-of-both-original-old-projections.md). The finitely many denominators of the orthogonal projection are excluded. Let $S=\mathbb Z_p[X,Y]_n$, the homogeneous polynomial lattice of degree $n$, and use its **full integral dual** $S^*$. For $x=(a,c)$, evaluation at $x$ is denoted $e(x)$. Substitution by a matrix $g$ acts on $S^*$ by $(g\lambda)(P)=\lambda(P\circ g)$, so $ge(x)=e(gx)$. Set $v_i=W\otimes e(\mathbf e_i)$, $i=1,2$, $t=v\otimes h$ with $h=(X^m-Y^m)^2$. This pairing is integral with no division by $\binom{2m}{m}$.
 
+**CM root versus quaternion representative.** Throughout, $\pi=\psi_1(\mathfrak p)$ and $\bar\pi$ are the actual Fourier roots used in R36, so $a_p(E_1)=\pi+\bar\pi$. Their Gaussian primary convention need not have real part $1\bmod4$: for example at $p=5$ one may have $\pi=-1+2i$. A Gaussian axis in the Hamilton primary sphere is therefore represented by the appropriate $\pm\pi$ or $\pm\bar\pi$ with real part $1\bmod4$. These signs do not change $R$: the polynomial degree is even, the old action is projective, and $\sigma$ is trivial on central signs. They must not change the Fourier roots in $\lambda$, $a_p$, or the coefficients involving $\bar\pi$.
+
 To a primary integral Hamilton quaternion $\alpha=z+w j$ of norm $1\bmod4$ attach
 $$
  g(\alpha)=\begin{pmatrix}z&w\\-\bar w&\bar z\end{pmatrix},
  \quad R(\alpha)=U_\alpha\otimes g(\alpha)_{S^*},
  \quad A_k=\sum_{\alpha\ {\rm primary},\,N\alpha=k}R(\alpha).
 $$
-Use the corresponding old matrix $A_k^0=\sum U_\alpha$. The norm residue $1\bmod4$ and the chosen primary condition $x\equiv1(4)$, other three coordinates even, are multiplicatively closed. Prime-power sums $A_k$ include the central imprimitive terms. Let $L=R(\pi)+R(\bar\pi)$ with the primary Gaussian choices (take conjugate primary representatives). Put
+Use the corresponding old matrix $A_k^0=\sum U_\alpha$. The norm residue $1\bmod4$ and the chosen primary condition $x\equiv1(4)$, other three coordinates even, are multiplicatively closed. Prime-power sums $A_k$ include the central imprimitive terms. Let $L=R(\pi)+R(\bar\pi)$ with the actual CM roots; in the primary quaternion sum use the corresponding signed representatives just specified. Put
 $$
  \mathscr L=p^{-2}t(A_p-L),\qquad
  Y=A_p v_1+R(\pi)v_2.                                             \tag{1}

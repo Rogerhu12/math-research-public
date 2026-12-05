@@ -62,7 +62,7 @@
 
 两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18、06:41、07:12重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: 0c18352950dfb9f46f6a20dc2c05097a8cd6901d
+- public_read_commit: 5c718a6cc6a4bdedd364e2737746dcf1cf3584db
 - private_read_commit: 2d9516cfeed922cee6b01486bf4a583da87fca58
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2

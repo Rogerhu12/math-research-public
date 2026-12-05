@@ -1,5 +1,7 @@
 # R40 supplement. One unmarked ordinary CM vector for the two fixed rows
 
+The symbols $\pi,\bar\pi,a_p$ retain R36's actual CM Fourier-root normalization. Signed representatives in the quaternion sphere have the same even-degree operator but do not replace these Fourier roots; see the explicit convention in [R40](R40-native-quadratic-digit-in-the-ordinary-cm-weight-two-p-lattice.md).
+
 **Proved intermediate result.** This puts both original quadratic digits in the same integral test with a common unit factor. Their simultaneous nonvanishing for unbounded primes is not proved.
 
 Use the two primitive fixed $W_d,v_d$, and (1)–(4) of [R40](R40-native-quadratic-digit-in-the-ordinary-cm-weight-two-p-lattice.md), with its normalization $m=p-1,\ n=2m$. All assertions concern the selected split $p$-adic place. Take $J_2,\sigma$ as there; $\mathcal H_2$ denotes the dyadic Hurwitz maximal order and $\mathcal H_2^\times$ its unit group. At maximal level at all odd places and in the identity spin component, take the same CM representation $\operatorname{AI}(\rho^{n+1})$, with degree-$n$ vector $Z_n\in S^*(\mathbb Q(i))$. Its type at 2 contains $(J_2,\sigma)$ and right translation by the fixed integral norm-3 element interchanges the spin components and preserves the type as in that result. Normalize $Z_n$ in the local polynomial-dual lattice to have residue

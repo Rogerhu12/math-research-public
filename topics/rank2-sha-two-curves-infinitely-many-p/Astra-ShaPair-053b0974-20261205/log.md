@@ -417,3 +417,8 @@ R39/R40已分别推6d589fcbfb112150799d665b3094daaa6c82e60d、6718eaec2ca20a398b
 root全读ac7eba97a3febdf11af4052f46ac63980e09223e及reality修订187e78802b794ae5918aa383193869b6dd376b4d，global独审Smith/degree12 projector通过。核整个S*/p的0、±1、a四谱及实际0-Jordan长度，Bézout整分裂、j(Z)真实adjugate intertwiner、axis值与common B。root推得B_p modp=a^6(a−1)^4(a+1)^2；所有分母为unit。middle Hankel权sum 1/w及Gaussian norm排a²+1=0全核。
 
 另root独立跑R38完整有限表的j permutation：137原136支持v/W比均+1；219原288支持均−1，xiError两行皆0。正文另以c219^-1 j c219 j^-1=(1+2i−2k)/3给短手证，γ同parity唯一至±使G/T全Z，故两个numerators与共同B均为普通整数。未给A的无限浅度或有利global height。共同Z补篇be63d529828a80ffb0e6dbb4506cc055e9316026已报#85 7434072418、#86 7434072598。
+
+
+## 2026-12-05 07:33:23 UTC：CM Fourier根与Hamilton primary的符号约定
+
+original指出Gaussian primary与四元数x≡1(4)代表在p≡5(8)的符号差。root核p5例、偶degree/projective旧作用及σ central sign均消，故所有R算子和已证等式不变；但λ、a_p和J3的barπ须始终用R36实际CM根。已在R40主稿及两补篇明写，删去可能暗示重选Fourier符号的短语。非新数学结论；防止后续读数符号混用。整投影c20ce127e413fe518319c7722f01bd8bebbcef8a已报#85 7434198486、#86 7434198654。
