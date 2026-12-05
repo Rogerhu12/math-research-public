@@ -156,13 +156,14 @@ def main():
             z,phi=old.compare.angular_grid(w,*op['held_geometry'][l]);H=w.support(z,phi);Y=old.direct.actual(H,z,phi,0.)
             with np.load(src/f'outer-held-{l}-{i}.npz') as m:
                 delta=np.linalg.norm(F['X']-m['X'],axis=1)
-            q,a,_=f.read(x,u);tr=s.map.read(q,a);qold,aold,_=s.previous.read(tr[0],a)
+            q,a,J,Hf=mix.previous_jet(f,x,u);tr=s.map.read(q,a);qold,aold,_=s.previous.read(tr[0],a)
+            final_second=np.einsum('nri,nsj,nijk->nrsk',J,J,F['acc'])+np.einsum('nrsj,njk->nrsk',Hf,F['frame'])
             row=dict(time=i/4,layout=l,selected_transport=s.map.a,new_material_points=np.max(delta),min_transport_derivative=tr[1].min(),
               geometry=geometry_rows(w,dict(op,bend_grid=op['held_geometry'][l]),False),cloud=old.compare.old.geometry_cloud(cloud[i],Y),
               area=old.compare.footprint(w,79+l*26,5+l),arcs=old.compare.mirrors(w,13+l*4),metric=measure(G,g),
               hard_six=old.entry.previous.cap_boundary(s,f),perturbation=w.curvature_radius_perturbation())
             np.savez_compressed(out/f'cumulative-held-{l}-{i}.npz',x=x,u=u,X=F['X'],I=g,T=F['T'],N=F['N'],K=F['K'],Z=F['Z'],phi=F['phi'],
-                      old_q=qold,old_u=aold,mass_q=tr[0],mass_derivatives=tr,new_labels=np.stack((q,a)),material_second=F['acc'])
+                      old_q=qold,old_u=aold,mass_q=tr[0],mass_derivatives=tr,new_labels=np.stack((q,a)),material_second=final_second)
             emit('held',row)
     emit('complete',dict(seconds=time.perf_counter()-started,files=[dict(name=p.name,bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for p in sorted(out.glob('*.npz'))]))
 if __name__=='__main__':main()
