@@ -1,0 +1,17 @@
+{
+  "geometry": "H150/D150, 0.6 mm, independently equilibrated canonical F5 material histories",
+  "step_deg": 5,
+  "H": {
+    "csv": "results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/output/phase_history.csv",
+    "sha256": "7fc4421eabc5d681a086e448215f42a483751e19080b5a9d967362e342c4f157",
+    "rows": 68,
+    "producer": "47416840103/1/H060-step5-return145-from-actual-iteration1/15905285590/badb4cba8b7217ee47bc05ea4781e89f28fad42074462dce310cfc8411a83cfd"
+  },
+  "D": {
+    "csv": "results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/phase_history.csv",
+    "sha256": "f07a12e63646692c13a3797c59a8ad4ea68abd6a580c462e4f69be961aa5ab94",
+    "rows": 42,
+    "producer": "47419595031/1/D150-own-actual-zero-face45-and-original-outgoing-return-history/15906266130/fdab2b2251fc680215622a77c3025d9fa4e329c53be4d5c1c7442fe45dc5efa6"
+  },
+  "common_slots": 42
+}

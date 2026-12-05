@@ -1,0 +1,141 @@
+{
+  "geometry": "H150/D150, 0.6 mm, independently equilibrated canonical F5 material histories",
+  "step_deg": 5,
+  "source_H": {
+    "csv": "results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/output/phase_history.csv",
+    "sha256": "7fc4421eabc5d681a086e448215f42a483751e19080b5a9d967362e342c4f157",
+    "rows": 68,
+    "producer": "47416840103/1/H060-step5-return145-from-actual-iteration1/15905285590/badb4cba8b7217ee47bc05ea4781e89f28fad42074462dce310cfc8411a83cfd"
+  },
+  "source_D": {
+    "csv": "results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/phase_history.csv",
+    "sha256": "f07a12e63646692c13a3797c59a8ad4ea68abd6a580c462e4f69be961aa5ab94",
+    "rows": 42,
+    "producer": "47419595031/1/D150-own-actual-zero-face45-and-original-outgoing-return-history/15906266130/fdab2b2251fc680215622a77c3025d9fa4e329c53be4d5c1c7442fe45dc5efa6"
+  },
+  "common_control_count": 42,
+  "intervals": {
+    "out_5_to_40": {
+      "normalized_amplitude_percentage_points": {
+        "min": -0.045718843602704506,
+        "max": -0.0005715870232347875
+      },
+      "total_J_D_minus_H_pct": {
+        "min": -1.5244769062221206,
+        "max": -1.312831127689107
+      },
+      "membrane_J_D_minus_H_pct": {
+        "min": 10.349783465530692,
+        "max": 12.626933464016133
+      },
+      "bending_J_D_minus_H_pct": {
+        "min": -2.07845270081812,
+        "max": -1.7159432922199023
+      },
+      "maximum_surface_abs_D_minus_H_pct": {
+        "min": 18.813239722219425,
+        "max": 20.479032184226018
+      }
+    },
+    "out_45_to_135": {
+      "normalized_amplitude_percentage_points": {
+        "min": -1.4105011713702212e-13,
+        "max": 1.950418445970715e-16
+      },
+      "total_J_D_minus_H_pct": {
+        "min": -1.3102249364266918,
+        "max": -1.3102249364266918
+      },
+      "membrane_J_D_minus_H_pct": {
+        "min": 10.674801319233616,
+        "max": 10.674801319233616
+      },
+      "bending_J_D_minus_H_pct": {
+        "min": -1.7146042303161924,
+        "max": -1.7146042303161924
+      },
+      "maximum_surface_abs_D_minus_H_pct": {
+        "min": 20.498192461228008,
+        "max": 20.498192461228008
+      }
+    },
+    "out_140_to_175": {
+      "normalized_amplitude_percentage_points": {
+        "min": -0.04571840790920656,
+        "max": -0.0005754290062998102
+      },
+      "total_J_D_minus_H_pct": {
+        "min": -1.5244769059561194,
+        "max": -1.3128311277724165
+      },
+      "membrane_J_D_minus_H_pct": {
+        "min": 10.349751408868173,
+        "max": 12.627119635508524
+      },
+      "bending_J_D_minus_H_pct": {
+        "min": -2.078459453421738,
+        "max": -1.7159429448689985
+      },
+      "maximum_surface_abs_D_minus_H_pct": {
+        "min": 18.813211087276592,
+        "max": 20.479045546047953
+      }
+    },
+    "return_175_to_155": {
+      "normalized_amplitude_percentage_points": {
+        "min": -0.040697098761577344,
+        "max": -0.0005715879535017621
+      },
+      "total_J_D_minus_H_pct": {
+        "min": -1.5244769062209202,
+        "max": -1.3538039694086967
+      },
+      "membrane_J_D_minus_H_pct": {
+        "min": 10.34962850081226,
+        "max": 12.626933458237971
+      },
+      "bending_J_D_minus_H_pct": {
+        "min": -2.0784527005904003,
+        "max": -1.7630094803478775
+      },
+      "maximum_surface_abs_D_minus_H_pct": {
+        "min": 18.813304423482045,
+        "max": 20.24717298870066
+      }
+    }
+  },
+  "turnaround_180": {
+    "H": {
+      "C_mm": 8.977422197163252,
+      "C_over_C0": 0.999999999021362,
+      "total_J": 6.8870090083209656e-18,
+      "membrane_J": 5.2875753015939126e-18,
+      "bending_J": 1.5994337067270528e-18,
+      "torque_Nm": 8.743647832678552e-17,
+      "maximum_surface_abs": 3.789974413338488e-10
+    },
+    "D": {
+      "C_mm": 7.422532688613874,
+      "C_over_C0": 0.9999998321877795,
+      "total_J": 4.4906327804550115e-15,
+      "membrane_J": 2.4154376150984204e-15,
+      "bending_J": 2.0751951653565907e-15,
+      "torque_Nm": -1.109867765934141e-14,
+      "maximum_surface_abs": 8.906318415457391e-9
+    }
+  },
+  "D_same_angle_retracing": {
+    "paired_controls": 5,
+    "quantity_pairs": 45,
+    "pass_count": 45,
+    "largest_finite_relative": {
+      "degree": 175,
+      "quantity": "membrane_peak_abs",
+      "absolute_difference": 3.390941049545397e-10,
+      "relative_to_abs_return": 0.0000016684287583400775,
+      "passes": true
+    }
+  },
+  "units": "Amplitude difference in percentage points of own natural amplitudes; D minus H percentages use H as denominator.",
+  "scope": "Body size is a physical variable. The two-percent comparison here applies only to D retracing its own loaded controls. At natural and near-natural turns raw quantities are given."
+}
