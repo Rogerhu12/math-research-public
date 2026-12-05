@@ -25,7 +25,7 @@ R393证明这个条件自动补两低行、真实周期及全部二形，R373恢
 
 [R399](results/R399-finite-amplitude-full-physical-mixed-curvature-chart-on-the-R395-disks.md)已在固定R395真实正metric上给出所有角频同时成立的物理B图。首盒是平滑偶π周期Q满足‖Q′‖≤.25、‖Q″‖≤1、osc Q≤.24；每个充分近根实际正盘唯一解B=−Q′/a²，全II<7.33，具有C¹,¹根极限及正内唯一。4800径向格/4096角格整数核验已付；48项精确三角多项式是一个真的输入例，但不能当真实负端的完整B。
 
-这一路直接规定整个B，因而必须继续解真实返回C与同一负根C*的整个差；不能套用“高directional行已经相同”的R393而省掉该条件。实际物理q诊断的两轴C与负端两轴差号，未匹配。第二盒−2≤Q″≤1.15、‖Q′‖≤.25、osc Q≤.230及唯一弱*根C图（含mean）也已证明；真负体全部B与Bθ仍需要独立三jet误差证书，零阶phase证书不提供这个证书。正帽全环带上下势比较正在验证，只先针对48项精确Q，不能冒充真负端输入。
+这一路直接规定整个B，因而必须继续解真实返回C与同一负根C*的整个差；不能套用“高directional行已经相同”的R393而省掉该条件。实际物理q诊断的两轴C与负端两轴差号，未匹配。第二盒−2≤Q″≤1.15、‖Q′‖≤.25、osc Q≤.230及唯一弱*根C图（含mean）也已证明。[R407](results/R407-complete-frozen-negative-mixed-curvature-attained-by-a-genuine-positive-cap.md)已用8184模/12288全连续时间片、配对FFT舍入及全部跨片跳证实冻结p=0真负根原函数严格落在此盒：‖Q′‖<.235228、−1.201689<Q″<1.110940、oscQ<.216149。于是同R395真正正帽的整条弱根B等于同负体B；它返回的整个C仍须相等。
 
 [R398](results/R398-true-fractional-incoming-front-and-simple-root-height-operator.md)给实际负体分数阶前沿及精确Levi算子，不给整个非线性右逆。新的对称三轨道构造只在终根的真实两侧主部匹配后可能消首奇性，strict crop与频率极限次序不可交换。R402现在已付同一守端实际族的全场/三脚异号和真实IVT；这解决周期条件，不自动解决完整接口。
 
@@ -35,7 +35,17 @@ R393证明这个条件自动补两低行、真实周期及全部二形，R373恢
 
 [R400](results/R400-full-negative-residual-control-and-true-root-traces.md)给整个负PDE的全频残差/三jet/真实物理脚误差。它的零阶完整数字验证由[R402](results/R402-genuine-symmetric-three-cycle-on-the-guarded-negative-family.md)使用：S(0)∈(−.002513,−.001952)、S(−.2)∈(.0041454,.0045117)，且参数连续。因此某同一真实成员有三轨道(b,π/2,π−b)，原硬圆弧严格在[-b,b]内，(F³)′=1。旧缓存取时差的全部补费<6e−18，未混入未付误差。
 
-仍必须证明该成员或另一个同几何受控成员的整个C_+(B_−)=C_−，或给2节/3节规定directional数据的真实整B收敛列。单条周期不令整个F³恒等；联折主symbol的兼容不令径向控制满射。非整数m=19/4联折是尚未构造验证的新腰，不能使用冻结腰的证书而不另付变更。完整多换支时序、抛物cohomology及端点dilation的实算子反馈仍须证明。
+仍必须证明该成员或另一个同几何受控成员的整个C_+(B_−)=C_−，或给2节/3节规定directional数据的真实整B收敛列。单条周期不令整个F³恒等；联折主symbol的兼容不令径向控制满射。[R404](results/R404-three-fractional-fronts-on-their-own-genuine-orbit.md)已用零积分两侧校正和二维中值定理，把三个m=19/4前沿放到同一新腰自身的真实三周期，保全部严格几何窗。[R409](results/R409-narrow-three-cycle-and-strict-normal-angle-derivative-gap.md)以两个端点和四个闭参数盒的连续证书把周期定位到−.08<p<−.06，并给正常角d∈(.939,.956)；充分小同轨折点也保此界。冻结p=0的R407数值盒不能无费转给这些新输入。完整多换支时序、两翼抛物cohomology、整个边界算子及非线性覆盖仍须证明。
+
+## 2c. 已付的真实正帽误差传递与剩余整函数条件
+
+[R403](results/R403-a-certified-full-circular-curvature-row-on-a-finite-amplitude-strict-positive-cut.md)对精确48谐波原函数在y≈.01649258真实严格切口给整圈C的sup误差<.0036，含真正非脐球尾的上下比较。[R405](results/R405-a-full-boundary-primitive-neighborhood-with-a-weak-curvature-band-at-the-true-root.md)另给真根邻域：相对该Q48的osc、首导、二导差分别≤.00004、.0022、.32，即根a*C a.e.落在明确P0±.085。R407第一强比较已付前两门，二导差目前只得[−.384642,.336980]，尚未满足.32；新物理加权比较只重用已有八片数据，不能把待算量算成已付。
+
+[R408](results/R408-lipschitz-transfer-of-the-complete-weak-circular-row.md)在同一R395正metric上给真正全输入线性弱估计：$|\langle\delta C\rangle|\le3216\,\operatorname{osc}\delta Q$、$\|J\delta C\|_\infty\le6379\,\operatorname{osc}\delta Q$，其中$J=(-\partial_\theta^2)^{-1}$作用于去均值行；归一二模矩成本≤6097 oscδQ。球尾gnomonic势精确消去极积分，短整数验证已通过。这使高模严格试Q能把全部遗漏输入传递到整个弱C，但不直接控制点态C或构造零接缝。
+
+[R406](results/R406-analytic-common-root-collar-with-full-cap-geometry.md)允许把正根附近改成负振子的同一解析metric，且保持原球极、cofactor和R399两盒。匹配后D<4.446、held>.22350、reach>.1345、H≥.900及四固定非零K的孤立germ均已付；改metric后C响应是新对象，旧数值输出不能借用。
+
+[周期化控制引理](notes/2026-12-05-a95a6ced-periodized-control-fredholm.md)证明：若实际完整控制算子可归成一个全覆盖最慢扫描支与严格更快的其余支，且满足其权、正则和紧余项假设，则高频收缩把函数余核缩到有限Schur。它仅是抽象充分引理。实际完整FIO、合适正则空间、两翼回返无其他固定点、全部有限border及覆盖当前误差的非线性半径仍须独立支付。
 
 ## 3. 可变输入和逐N真实有限问题
 
