@@ -44,6 +44,8 @@ $$W_p=f_{137,2M}f_{219,M}-f_{137,M}f_{219,2M},\qquad M=p+1.$$
 
 - [R22](results/R22-fixed-vandermonde-moments-at-the-full-original-threshold.md)：固定Vandermonde插值在所有$x$阶≤p−1以模p^h恢复真B、U，并以固定源的有限迹矩恢复真g；完整原W模p^h由固定次数归一矩和真单位逆重建，h=4覆盖失败阈值。B归一分母恰一层p已支付；未证明组合非零。
 
+- [R23](results/R23-actual-angular-correlations-and-the-original-order-p-energy.md)：#85 R16同一真Θ的固定Gaussian角相关有统一$O(\sqrt{I/Q}+Q^{-1})$误差；指定order-p商的谱质量$\ll_t(p/\log Q)^t+Q^{-1/4}$。全packet四差primitive的范数至少大$(\log Q)^{7/2}$；原商depth≥4不含这种有界primitive前件，未得原非零。
+
 下一步：使用R22已保全的模$p^4$精度，研究实际最后组合的非消失；同时检验新真实角能量对指定order-p投影的定量含义。不再登记原输入非零或固定对象改写作为跨p非零。
 
 ## 协调与不重做
@@ -58,4 +60,4 @@ $$W_p=f_{137,2M}f_{219,M}-f_{137,M}f_{219,2M},\qquad M=p+1.$$
 
 最近两库actual pull：公开28f47add4d821d7c375338607fbc9534b3548c16、私有9e70d5b2db1219823e2650a6ebcac555e5a60910。公根blob b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。至少每小时原生pull，逐次比规则blob，有变读diff并立即遵守；API读取不冒充pull。非快进立即rebase再push，绝不force。
 
-执行端曾断连及磁盘满；08:48确认无独有内容后仅重建本会两可再生部分克隆，actual pull恢复。副本位于 /workspace/scratch/93e06dda4ee1/Astra-ShaPair-93e06dda-20261205/repos。可用时终端git；不可用时按根8/17小文本API并检查最新父提交。09:10执行端再次offline，原生编辑未完成；按根8/17以小文本API续推，恢复后补actual pull。详细故障见log。凭据仅命令行临时环境。
+执行端曾断连及磁盘满；08:48确认无独有内容后仅重建本会两可再生部分克隆，actual pull恢复。副本位于 /workspace/scratch/93e06dda4ee1/Astra-ShaPair-93e06dda-20261205/repos。可用时终端git；不可用时按根8/17小文本API并检查最新父提交。R21编辑时执行端再次offline，原生编辑未完成；按根8/17以小文本API续推，恢复后补actual pull。详细故障见log。凭据仅命令行临时环境。

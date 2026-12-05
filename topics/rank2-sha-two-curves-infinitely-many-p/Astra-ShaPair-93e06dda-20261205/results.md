@@ -43,3 +43,5 @@
 - **R21（已证明，中间结果）**：[原指定Gaussian留数的同一固定平面源](results/R21-one-fixed-plane-source-for-the-original-gaussian-residue.md)。实际torsion-basis曲线商上构造无有限极的primitive，给固定L和两个K(t)独立A_d；其第p个真实迹矩在模$(p,t^{3p})$恢复原germ，并保留Q₂的完整角向剪切。明确付清定向轨道、无穷纤维、H稳定子、迹分子整性及零常数。抽取的多项式微分全局Cartier-exact，带原权后的指定留数仍未知。
 
 - **R22（已证明，中间结果）**：[全原阈值精度的固定Vandermonde矩](results/R22-fixed-vandermonde-moments-at-the-full-original-threshold.md)。两个真Picard–Fuchs级数在$x$阶≤p−1由固定h+1个归一多项式矩模p^h重建；偶周期归一分母恰一层p，保留而不假设整性。R21同一固定源的有限多jp迹矩以模p^h恢复原g；在真单位逆和原参数中Lagrange取系数，第一列误差p^h、第二列p^(h−1)，完整W误差仍p^h。h=4精确覆盖原失败阈值，无无限非零结论。
+
+- **R23（已证明，中间结果）**：[真实角Hecke相关与原order-p商能量](results/R23-actual-angular-correlations-and-the-original-order-p-energy.md)。在#85 R16同一整数Θ上，任意固定多个真实Gaussian角的相关主项为球面矩乘积，误差统一为$O(\sqrt{I/Q}+Q^{-1})$；全细层新旧谱和norm字符均支付。显式正谱密度及Fejér窗给指定order-p商谱质量$\ll_t(p/\log Q)^t+Q^{-1/4}$；全packet的固定角四差primitive至少大$(\log Q)^{7/2}$。不把完整角正能量、商复非零或此上界当原二次增广非零。
