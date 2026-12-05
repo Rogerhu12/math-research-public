@@ -48,3 +48,10 @@ Bachmann 的 *There are infinitely many non-Wolstenholme and non-Wieferich prime
 Bourgain, Ford, Konyagin, Shparlinski, *On the divisibility of Fermat quotients*, Michigan Math. J.59 (2010),313–328，DOI 10.1307/mmj/1281531459；[作者原文](https://ford126.web.illinois.edu/wwwpapers/FermatQuot.pdf)，Theorem1、第2–3页。最小正整数b使b^(p−1)≠1 mod p²，有b≤(log p)^(463/252+o(1))，对每个大p成立，不限密度子列，也不需要RH。根与文献代理均已读原文。
 
 本会R14给该已刊输入的实际接口：同一个k_b与原Y、τ满足精确全轨道递推，公共κ保证跨不同cycle可以锚定；b的非Wieferich性质把求解分母赋值固定为1。由此用一个polylog次数除法核读取原CLS两数字。需要保留原J_r和实际节点，单独此定理仍不支付原迹的非零。选择较简BFKS指数，未重复登记后来小幅改进的同类指数。
+
+
+## 固定definite周期的已刊输入核对
+
+R16使用Cai–Shu–Tian, *Explicit Gross–Zagier and Waldspurger formulae*, Algebra & Number Theory 8 (2014), §2 (2-1) 的一般Waldspurger product公式与局部测度，不套用有额外Heegner条件的简介特例。根已独立读[原刊PDF](https://msp.org/ant/2014/8-10/ant-v8-n10-p05-p.pdf) pp.2542–2543。移动Q与旧73的球面树积分在R16完整推导。BHKО 2408.13932v3 (3.9)之后的raw式仅作一致性核对；其水平非消失定理未使用。
+
+另核Lapid–Rallis, Annals of Mathematics157(2003),891–917, Theorem1与p.892的GL2特例，[原刊PDF](https://annals.math.princeton.edu/wp-content/uploads/annals-v157-n3-p05.pdf)。单位化平凡中心角色的cuspidal GL2中心值非负，直接适用原两个CM Hecke因子，故给R15 faithful谱非负；它不提供整数平方根或目标估值上界。

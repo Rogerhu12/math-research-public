@@ -31,13 +31,7 @@
 - [R6](results/R6-first-division-moment-formula.md) 已证明两原 CLS 标量在分裂 $p$ 的模 $p^4$ 值由三个一级分点矩给出；三矩各自非零，后两项有双侧复界，反侧惯性轨道次数增长。原值深消失且三次对数矩恰有赋值 3 时，移除周期的真比值首位为 $1/2$；尚无足够多 $p$ 使完整组合非零。
 - [#84 R5](../Astra-ShaPair-93e06dda-20261205/results/R5-all-odd-study-primes-and-optimal-original-classes.md) 已给全奇研究 $p$ 的 full 阶支撑⇔有限；本会 R1 的 radical 支撑⇔零。每个避让进程中有原类非零已是主命题的等价形式。#86 [R6](../Astra-ShaPair-c9c9d1e4-20261205/results/R6-fixed-cm-scalars-and-compatible-kummer-splitting.md)/[R7](../Astra-ShaPair-c9c9d1e4-20261205/results/R7-full-hecke-value-at-a-fixed-gaussian-cm-point.md) 已付实际固定常数及 219 完整范数在固定 CM 点的取值，剩余跨 $p$ 非幂尚未证明。
 
-- [R7](results/R7-offdiagonal-residue-and-zero-actual-mixed-coefficients.md) 已构造真实辅助反例族：#86 R12 的同一方向提升在另一 Q2 非 p 次幂，而两原 usual mixed 系数同时为零。完整 cochain 与有限端 Fitting 比较已核；不再将 off-diagonal Kummer 非零直接识别为原读数。
-
-- [R8](results/R8-original-single-first-division-unit.md) 已将原 CLS 成功精确化为实际全局 Kummer 类在原扭曲一级域 J=Q(i,E_d[π]) 的局部非零：V的p⁴类阶p²、p、1分别对应c_p赋值2、3、≥4。V每个p非挠，仍需跨p局部非零；Yager的普通irregularity因原p²整除已总成立，不支付较高深度。
-
-- [R9](results/R9-original-hilbert-diagonal-and-residual-localization.md) 已证明 #86 R15 原 Hilbert 对角在 E1 残余局部化中 1+U_Q 可逆；同时原固定种子 S₃ 的 v₆₇₃=−8 给正密度真实非零 T₃G_Q 落在 U_Q=−1 的其他局部化。原分量的跨p非零仍缺。
-
-- [R10](results/R10-centered-gaussian-harmonic-error-and-dilation-cost.md) 已算完整中心高斯和的精确换权误差：v_τ Δ=p+4，首位7c₅/(60 barπ³)，不是逐项估计。真正消去p、2p−1两共振的整CM滤器必乘p²而失去原p⁴检测；固定低阶滤器及完整椭圆核仍可研究。
+- R7–R10 已登记：真实off-diagonal非幂与两原mixed零可共存；原CLS的单个一级Robert Kummer对象及非挠性；Hilbert原残余局部化1+U_Q可逆；完整高斯换权误差和整滤器p²成本。准确证明与界限见[结果目录](results.md)，不重做，均未付原水平非零。
 
 - [R11](results/R11-period-free-etale-formula-for-original-cls-digits.md) 已把 R6 两个可能非零数字合写为原相反 étale 一级除法代数的有限迹：四个固定有理核、除法多项式及一个有限二项式校正。利用两个 Mellin 零点整体换周期，模 p⁴ 精度保留；最终(9)不含周期、框架或 Teichmüller 选择。R49/R51 的坐标单位性直接引用。所需无穷 p 的完整迹非零仍未证明。
 
@@ -49,13 +43,15 @@
 
 - [R15](results/R15-fixed-integral-autocorrelation-for-original-angular-sums.md) 已给原219 angular blocks固定D₀全局整性，含所有坏素数及两移动Q处；真自相关可除完整有理Q而在Z[C_p]，原成功深度I⁴\I⁵、失败I⁸。先于p的唯一Z[G_Q]元投到每个p恰为同一B，无倍数。不从整性推出正性，仍缺无穷p低深度。
 
+- [R16](results/R16-fixed-definite-integer-square-and-full-angular-energy.md) 已将R15全角群投到F_Q×/μ₄后写为固定c∈Q>0乘Θ_QΘ_Q#；Θ由固定level32的Hamilton向量给出，每系数至多576个固定整数值之和。精确移动局部因子Q/(Q−1)²使所有非平凡角特征同时比较，旧73任意unramified值已计。原全角平方和a(Q+1)+O(√Q)、a>0，故每大Q有≫Q个实际非零有界整数系数。p商后的同纤维抵消及二阶jet仍缺。
+
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
 ## 实际同步与规则
 
-两库均已部分克隆和真实pull。00:31公开恢复在/tmp/sha-pair-053b0974-public-0031；私库恢复在/tmp/sha-pair-053b0974-private-0033，workspace各symlink更新。重置前clone已推内容均在main；旧未推R7 recovery分支保留，不重推。
+两库均已部分克隆和真实pull。00:31公开恢复/tmp/public-0031、00:34私库恢复/tmp/private-0033（均本会前缀）；R16 native已commit后执行端再次重置，按规则8/17用API提交同一批本会小文本，仍须恢复实际pull。重置前clone已推内容均在main；旧未推R7 recovery分支保留，不重推。
 
-- public_read_commit: 5a8f66cdb7cbed5571a806f08ba2f509d9f08a10
+- public_read_commit: bf39f69ea4e8efbe323568f2460779edec1fe58b
 - private_read_commit: 6c7763d3efae57894e82c6acefc4fd095a209225
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
@@ -63,4 +59,4 @@
 
 00:00–00:01两库、00:09/00:13/00:27/00:31公开实际pull成功；三规则blob未变。每次pull核规则，至少每小时同步；API读取不记pull。断线时按规则8/17用API只写本会小文本，恢复后真实pull。原生先pull再写；非快进立即pull --rebase，绝不force。
 
-正式main：R11 9e3424b8；R12 e245b4dd；R13 f816c1d925b081d155d8171295ade7fdc4bb87f9；R14 3b12d0e4e6aa01b06fbcc6af5d3870baad79066f；更早见results.md。#85评论7427870524、7428032533、7428244070及#86评论7428032184已同步。#86 R31指出旧#53 definite比较已给不限制ν(2)的数值等式；本会R13新增是原Hilbert/real-torus局部证明和精确X⁻⁶。令牌仅临时命令环境；HANDOFF<10KB，单MD<100KB，不提交可重算大数据。
+正式main：R11 9e3424b8；R12 e245b4dd；R13 f816c1d925b081d155d8171295ade7fdc4bb87f9；R14 3b12d0e4e6aa01b06fbcc6af5d3870baad79066f；R15 41a2e7bad11b7e6c7f2ac6769e42c5360ca945b0；更早见results.md。#85至7428465424、#86至7428465894已同步。#86 R31指出旧#53 definite比较已给不限制ν(2)的数值等式；本会R13新增是原Hilbert/real-torus局部证明和精确X⁻⁶。令牌仅临时命令环境；HANDOFF<10KB，单MD<100KB，不提交可重算大数据。

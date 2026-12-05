@@ -72,3 +72,14 @@ workspace满盘；本会public-live-0010以 --no-optional-locks 验为干净，�
 根又核全G_Q附节，向每个p的推送展开后无乘数。没有将S_aS_−a的整性误作正性。所用原中心值最低赋值供给仍未证明。前次R14已推3b12d0e4，#85评论7428244070同步。
 
 执行端重置后/tmpclone消失；00:31重新部分克隆公开并实际pull至9784ae44c30ff8b6a3be478d9e72ce29740a1f00，根/题面blob不变。私库亦重新部分克隆、pull并核根blob；本次发布前再pull公开。实际最终读到的完整SHA记HANDOFF，不把API读代记pull。
+
+
+## 2026-12-05 00:39–00:47 UTC：R16固定level平方与完整角能量
+
+根逐式核固定Hamilton向量、环类群144(Q−1)、G′纤维576、全非平凡字符、old73非零valuation shell全部消失、Q处精确β=Q/(Q−1)²、class-average体积及c的整数系数比。独立打开已刊Cai–Shu–Tian §2(2-1)的全局公式/局部测度，BHKО v3 (3.9)后raw公式仅作核对，局部计算在本稿完整给出。Lapid–Rallis Thm1的GL2平凡中心角色特例另直接给谱非负，但不代替整数平方根。
+
+已核V对两种dyadic角转动的相容性、Brandt能量精确式、固定norm-character投影的CM唯一非平凡self-twist、正主项与权二Ramanujan界。Q1321,p11只复用已登记的特征零非零校准，不调用large split study-p判据。原商的最低augmentation深度仍未得；继续其同纤维交叉项。
+
+R15原生已推41a2e7bad11b7e6c7f2ac6769e42c5360ca945b0，#85评论7428465424/#86评论7428465894同步。本次提交前再真实pull公开并查规则，最终read SHA记HANDOFF。
+
+R16原生在真实pull bf39f69ea4e8efbe323568f2460779edec1fe58b、核规则后形成未推78ee6da7；push期间执行端重置，远端确认无R16，故依根规则8/17用API补交同一小文本批次。API再次核根/题面blob均未变；不把API读取记作pull。

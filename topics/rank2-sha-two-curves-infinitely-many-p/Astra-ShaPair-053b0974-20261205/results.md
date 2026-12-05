@@ -29,3 +29,5 @@
 - [R14](results/R14-common-dyadic-coordinate-for-the-original-gaussian-trace.md)（已证明，中间结果）：原CLS完整迹可在共同dyadic变量保留两块及其所有混合项。全轨道递推跨不同cycles共享唯一常数；BFKS最小非Wieferich底使每个大split p只需一个polylog次数的真除法核并恰补一位精度。整个素数窗口的源行有polylog共同有理分母及高度预算；原移动节点、原J_r与完整迹仍须控制，未证明水平非零。
 
 - [R15](results/R15-fixed-integral-autocorrelation-for-original-angular-sums.md)（已证明，中间结果）：原219全部angular blocks由固定整数D₀统一整化；在两移动Q处全分歧与零迹使完整自相关可除有理Q而得Z[C_p]元。成功落I⁴\I⁵，失败落I⁸；无p-place Frobenius附加条件。更有先于研究p定义的统一Z[G_Q]元，向每个p商的推送无倍数。尚无无穷研究p的最低深度，也未从整性单独声称正性。
+
+- [R16](results/R16-fixed-definite-integer-square-and-full-angular-energy.md)（已证明，中间结果）：R15全角自相关在F_Q×/μ₄上等于固定正有理数乘一个真整数向量的Gram。该向量来自固定level32 Hamilton形式，每系数有576项的统一界；所有角字符的移动局部因子精确为Q/(Q−1)²。固定Brandt算子给全角能量a(Q+1)+O(√Q)、a>0，因此每大Q有正比例非零有界整数系数。原order-p商上的最低深度尚未证明。
