@@ -4,8 +4,8 @@
 
 ## 同步与规则
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 20:58:32 UTC / 991f5c8741dd60b23734df27a2e77664936a2118**。
-私库最近实际终端 pull 为 **2026-12-05 20:58:31 UTC / 4a3f5c8ec0cdef445e561265294cd4b2eaab4b3e**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-05 21:18:30 UTC / 4f380f98eedb560a29a7ad25b8197ed3512d6905**。
+私库最近实际终端 pull 为 **2026-12-05 21:18:30 UTC / c8fe3a66ec1662c1c4f8a01fa8c1fd4fa37337b4**；QUEUE本会话/2026-12-02进行中。
 根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私 **f91824ac60d4bc6180e9920d249caacfde83f714**／QUEUE **6dc78266908fc5c2509dd3e8dc5dc921b9735278**。每pull含NFF核README，变只读差异；禁force。
 native125实际20:25两库、5次NFF即pull/rebase后推4187cec9；f22c4b18明确最后本地HEAD被amend不可达，改用其持久push头读规矩。第三App403 20:08:34–20:25:00已恢复，a59aa3ad；0旧科学重算。
 **有限320分钟实际同步**：47566553512/J145819509814，trigger47b0f87b，worker8ae463c0、supervisor2470ecfe；每20min真partial clone/pull，H只改这两句，实际日志用FETCH_HEAD持久远端sha，local_after_rebase单列。已取消本会话旧47565412272并留旧工件；下一约20:58，失败退避60–300s；README或QUEUE归属变化则暂停该同步交主审差异。不是外部长期计划。
