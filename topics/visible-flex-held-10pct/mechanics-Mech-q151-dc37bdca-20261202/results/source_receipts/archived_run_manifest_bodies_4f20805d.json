@@ -5845,6 +5845,22 @@
       "producer_script": "amplitude_H060_first5_F2p5_fixed_phase_correction_4f20805d.py"
     },
     {
+      "path": "results/runs/47480109520/extension-1-contact-H040-soft-free-natural-A-phase635-fine-pads-original-penalty-replay/run.json",
+      "bytes": 12901,
+      "sha256": "10dc2bba151fee35f2ae40ff0e632193b55662bc7eaf0db67e6c229b67ef3bd9",
+      "git_blob": "fc45327b2c5b1bfc1a2a9d25f82f03cabb004249",
+      "source_commit": "454affd822f8455fddc39fea65d4364eea94edc1",
+      "producer_script": "contact_H040_soft_free_A_original_penalty_repr_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47480342992/extension-1-contact-H080-soft-free270-3011-4096-real-shared-trials-from-155/run.json",
+      "bytes": 6829,
+      "sha256": "5dc65f76c78707c2331484eee96683c9c73969a4314d119ec29d01b9bccbbf59",
+      "git_blob": "6ae918fca17347098a2138c60aee237babc221a7",
+      "source_commit": "454affd822f8455fddc39fea65d4364eea94edc1",
+      "producer_script": "contact_H080_soft_3011_shared_true_trial_resume_4f20805d.py"
+    },
+    {
       "path": "results/runs/47481123765/extension-1-H020-return155-actual-iteration3-mapped-current-source/run.json",
       "bytes": 295189,
       "sha256": "6751e687753574878998b97dfc8fa5a035009b76ad0dd059a60e7020468b6592",
@@ -6003,6 +6019,14 @@
       "git_blob": "933f50fae2247c23479531bf229a1d57692cfcca",
       "source_commit": "fe9c30bda71237c01f6a53c24d640a6cb4cfd409",
       "producer_script": "contact_639_first_return_primary_source_disk_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-contact-H020-fixed-sync-first-return-from-actual-2-chronological/run.json",
+      "bytes": 8315,
+      "sha256": "203094a4836b8f8445c312318ea1205a61ea0e58ff3d3dd057fd710f9aa842b1",
+      "git_blob": "37581409316a53bd60893294dcddc198736629a5",
+      "source_commit": "454affd822f8455fddc39fea65d4364eea94edc1",
+      "producer_script": "contact_639_remaining_first_return_actual_resume_4f20805d.py"
     }
   ]
 }

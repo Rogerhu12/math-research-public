@@ -1,0 +1,8 @@
+{
+  "source_commit": "454affd822f8455fddc39fea65d4364eea94edc1",
+  "retained_current_manifest": "results/runs/47498768423/extension-1-contact-H020-soft-free-out295-actual-K32-to-K36-phase-fine-1859/run.json",
+  "selected_count": 3,
+  "removed_original_bytes": 28045,
+  "tracked_directory_before_bytes": 199297559,
+  "registry_sha256": "d2a16e1d3b4248cb97f8b613e3bceba25a3401811c5456cca85bfda717aee162"
+}
