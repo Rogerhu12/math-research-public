@@ -47,18 +47,20 @@
 
 - [R14](results/R14-common-dyadic-coordinate-for-the-original-gaussian-trace.md) 已给原两数字的共同dyadic变量及完整混合迹；全轨道递推只含一个全局常数，故可跨轨道锚定。已刊BFKS定理为每个大split p提供最小非Wieferich素底b≤log(p)^(463/252+o(1))，用一个真除法核R_b即可重建原读数，恰损一位精度。窗口内源行共享degree/logheight O(log(X)^(463/84+o(1)))的有理分母。仍保留原标记J_r、移动节点与轨道，不据此声称完整迹非零。
 
+- [R15](results/R15-fixed-integral-autocorrelation-for-original-angular-sums.md) 已给原219 angular blocks固定D₀全局整性，含所有坏素数及两移动Q处；真自相关可除完整有理Q而在Z[C_p]，原成功深度I⁴\I⁵、失败I⁸。先于p的唯一Z[G_Q]元投到每个p恰为同一B，无倍数。不从整性推出正性，仍缺无穷p低深度。
+
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
 ## 实际同步与规则
 
-两库均已部分克隆和真实pull。公开当前 /tmp/sha-pair-053b0974-public-0024；workspace满盘后仅将本会15MB干净已推clone逐文件校验迁移，原public-live-0010及public链接仍指向它；私库00:01 pull后/tmp随重置丢失，实际提交记录保留。旧未推R7 recovery分支仍保留，不重推。
+两库均已部分克隆和真实pull。00:31公开恢复在/tmp/sha-pair-053b0974-public-0031；私库恢复在/tmp/sha-pair-053b0974-private-0033，workspace各symlink更新。重置前clone已推内容均在main；旧未推R7 recovery分支保留，不重推。
 
-- public_read_commit: 474f2c9c2c7c8c55a0cfcdd8e015448b749e5631
-- private_read_commit: cea3edcc26d50535507e6679cd10cd3b4800d004
+- public_read_commit: 5a8f66cdb7cbed5571a806f08ba2f509d9f08a10
+- private_read_commit: 6c7763d3efae57894e82c6acefc4fd095a209225
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-2026-12-05 00:00–00:01 UTC 两库实际pull成功，00:09公开在workspace再次部分克隆/pull成功，三规则blob未变。每次pull核规则，至少每小时同步；API读取不记pull。R12原生bb311cff在rebase时断线，main路径空后按规则8/17经API完成。现恢复原生，先在干净工作树pull再写本会小文本，非快进立即pull --rebase，绝不force。
+00:00–00:01两库、00:09/00:13/00:27/00:31公开实际pull成功；三规则blob未变。每次pull核规则，至少每小时同步；API读取不记pull。断线时按规则8/17用API只写本会小文本，恢复后真实pull。原生先pull再写；非快进立即pull --rebase，绝不force。
 
-正式main：R11 9e3424b83bdb55919b3f37557defa43dba629469；R12 e245b4dd4dc690c83809e0ca0075cf8d383148b3；R13 f816c1d925b081d155d8171295ade7fdc4bb87f9；更早见results.md。#85评论7427870524、7428032533及#86评论7428032184已同步。#86 R31指出旧#53 definite比较已给不限制ν(2)的数值等式；本会R13新增是原Hilbert/real-torus局部证明和精确X⁻⁶。令牌仅临时命令环境；HANDOFF<10KB，单MD<100KB，不提交可重算大数据。
+正式main：R11 9e3424b8；R12 e245b4dd；R13 f816c1d925b081d155d8171295ade7fdc4bb87f9；R14 3b12d0e4e6aa01b06fbcc6af5d3870baad79066f；更早见results.md。#85评论7427870524、7428032533、7428244070及#86评论7428032184已同步。#86 R31指出旧#53 definite比较已给不限制ν(2)的数值等式；本会R13新增是原Hilbert/real-torus局部证明和精确X⁻⁶。令牌仅临时命令环境；HANDOFF<10KB，单MD<100KB，不提交可重算大数据。

@@ -63,3 +63,12 @@ R12正式main e245b4dd，#85评论7427870524已补R11/R12；#86评论7427905358�
 workspace满盘；本会public-live-0010以 --no-optional-locks 验为干净，再逐文件SHA256核对复制到/tmp/sha-pair-053b0974-public-0024，释放且只移走本会已推clone，原路径改为链接。旧未推recovery不动。原生提交前重新真实pull及核README；读取提交号由发布脚本记入HANDOFF。
 
 协调新#86 R31 5d9c2b0b已引用本会R13且保留原dyadic unrestricted比较；其旧#53 definite公式已有同类估值结论，本会准确新增为原Hilbert/real-torus局部和D_X=X⁻⁶D₁。#86 R30/R32与#84 R16仍为准确原对象的化归，未给跨p非零，不重复。
+
+
+## 2026-12-05 00:30–00:35 UTC：R15全局整自相关
+
+根已完整核本会新证明及#86 R26(abdd3bf7)、R27(c80f0678)原文。固定D₀证明覆盖全部坏位与原全部旧极点；两Q处满惯性由全ring-class local unit商给出，零迹使每项在最大理想，完整迹同时被两Gaussian Q因子整除。复共轭和对称性使商为真整数。I^n在cyclotomic环的像与I上的单射给真正整群环深度，而非仅局部写法。
+
+根又核全G_Q附节，向每个p的推送展开后无乘数。没有将S_aS_−a的整性误作正性。所用原中心值最低赋值供给仍未证明。前次R14已推3b12d0e4，#85评论7428244070同步。
+
+执行端重置后/tmpclone消失；00:31重新部分克隆公开并实际pull至9784ae44c30ff8b6a3be478d9e72ce29740a1f00，根/题面blob不变。私库亦重新部分克隆、pull并核根blob；本次发布前再pull公开。实际最终读到的完整SHA记HANDOFF，不把API读代记pull。

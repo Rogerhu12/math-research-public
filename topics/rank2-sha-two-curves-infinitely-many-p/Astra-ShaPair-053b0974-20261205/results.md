@@ -27,3 +27,5 @@
 - [R13](results/R13-full-generic-ray-dyadic-periods.md)（已证明，中间结果）：以固定紧模型和精确Jacquet单壳积分得原dyadic归一D_X=X⁻⁶D₁、开轨比为固定Laurent多项式且在1非零，故取消#86 R20/R23的ν(2)=1仍保留完整generic射线上的原估值等式与index⇔vϖ=2判据。无穷研究p的最小估值未证。
 
 - [R14](results/R14-common-dyadic-coordinate-for-the-original-gaussian-trace.md)（已证明，中间结果）：原CLS完整迹可在共同dyadic变量保留两块及其所有混合项。全轨道递推跨不同cycles共享唯一常数；BFKS最小非Wieferich底使每个大split p只需一个polylog次数的真除法核并恰补一位精度。整个素数窗口的源行有polylog共同有理分母及高度预算；原移动节点、原J_r与完整迹仍须控制，未证明水平非零。
+
+- [R15](results/R15-fixed-integral-autocorrelation-for-original-angular-sums.md)（已证明，中间结果）：原219全部angular blocks由固定整数D₀统一整化；在两移动Q处全分歧与零迹使完整自相关可除有理Q而得Z[C_p]元。成功落I⁴\I⁵，失败落I⁸；无p-place Frobenius附加条件。更有先于研究p定义的统一Z[G_Q]元，向每个p商的推送无倍数。尚无无穷研究p的最低深度，也未从整性单独声称正性。
