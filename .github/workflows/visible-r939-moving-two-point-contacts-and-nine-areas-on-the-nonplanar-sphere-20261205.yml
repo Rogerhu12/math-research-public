@@ -1,0 +1,87 @@
+name: Move both ends of the nonlocal normal-ball contacts and all nine complete areas
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-moving-two-point-contacts-and-nine-areas-on-the-nonplanar-sphere-20261205.yml'
+      - 'topics/visible-flex-new-mechanism/computations/registered-moving-two-point-contacts-and-nine-areas-of-the-nonplanar-sphere-20261205.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  whole:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 90
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/registered-moving-two-point-contacts-and-nine-areas-of-the-nonplanar-sphere-20261205.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_move_both_material_contacts_and_match_all_nine_areas_on_the_complete_nonplanar_sphere_motion.py
+            /topics/visible-flex-new-mechanism/scripts/r939_solve_the_mean_free_center_velocities_of_the_nonplanar_material_latitudes_and_integrate_the_actual_enclosed_volumes.py
+            /topics/visible-flex-new-mechanism/scripts/r939_reduce_all_center_velocities_of_a_family_of_true_material_latitudes_to_three_scalar_unknowns.py
+            /topics/visible-flex-new-mechanism/scripts/r939_integrate_two_finite_rotations_of_every_latitude_tangent_and_change_the_six_spatial_frame_velocities_of_the_entire_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_move_both_true_spines_and_noncircular_sections_while_preserving_the_entire_material_latitude_length_at_every_time.py
+            /topics/visible-flex-new-mechanism/scripts/r938_distribute_the_true_bishop_bend_through_both_arms_and_move_nonround_sections_on_the_entire_sphere_movie.py
+            /topics/visible-flex-new-mechanism/scripts/r938_deform_bent_spheres_with_a_fixed_polar_metric_area_and_distance_and_a_balanced_positive_gauss_measure.py
+            /topics/visible-flex-new-mechanism/scripts/r938_roll_two_rigid_capped_elbows_about_their_common_axis_and_measure_the_entire_connecting_annulus.py
+            /topics/visible-flex-new-mechanism/computations/registered-moving-two-point-contacts-and-nine-areas-of-the-nonplanar-sphere-20261205.json
+      - name: Restore the complete nonplanar seven-harmonic control field by both published hashes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/15913304398/zip > previous.zip
+          echo 'aca1de615bef2bb2dfb1421c773cec1953d6904aa4601864f7a0f544524f3611  previous.zip' | sha256sum -c -
+          unzip -q previous.zip -d previous
+          echo 'c52500b571c7245ba30306d6792549f6b52e372c5206eb4392a5f02f73763a9c  previous/summary.json' | sha256sum -c -
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install pinned numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - name: Change the true spatial sections and moving frames with active two-point normals and areas
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,runpy,sys,time,traceback
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);cfg=root/os.environ['CFG'];raw=cfg.read_bytes();c=json.loads(raw)
+          for k,sha in {c['source_script']:c['source_git_blob'],**c['dependency_blobs']}.items():
+              src=(root/k).read_bytes()
+              assert hashlib.sha1(b'blob '+str(len(src)).encode()+b'\0'+src).hexdigest()==sha,k
+              compile(src,k,'exec')
+          script=root/c['source_script'];out=Path('result');out.mkdir()
+          sys.argv=[str(script),str(cfg),str(out)]
+          sys.path.insert(0,str(script.parent));t=time.perf_counter_ns()
+          rec=dict(run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],trigger=os.environ['GITHUB_SHA'],
+              source_blob=c['source_git_blob'],config_sha256=hashlib.sha256(raw).hexdigest())
+          try:
+              runpy.run_path(str(script),run_name='__main__');rec['status']='complete'
+          except BaseException as err:
+              rec.update(status='partial',error=repr(err));traceback.print_exc();raise
+          finally:
+              rec['outer_wall_ns_including_import']=time.perf_counter_ns()-t
+              f=out/'summary.json'
+              if f.exists():
+                  data=f.read_bytes();rec.update(summary_bytes=len(data),summary_sha256=hashlib.sha256(data).hexdigest())
+              (out/'receipt.json').write_text(json.dumps(rec)+'\n')
+              print('CONTACT_AREA_RECEIPT',json.dumps(rec),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: actual-contact-and-area-constrained-nonplanar-spheres-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 7
