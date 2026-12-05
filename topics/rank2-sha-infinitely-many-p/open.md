@@ -232,3 +232,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1180 后的原门
 
 [原十七处临界覆盖上的主投影对数原函数](results/R1180-the-original-charge-prime-logarithmic-primitive.md) 已登记。这是原系数的统一下界，尚非与H3的相对估值界；H3属于另一实际17角色。继续同半径D−s、有限jet商的块间比较及同S第6导数参考，不能把个体下界替代分母控制。
+
+
+## R1181 后的原门
+
+[原联合相位在每个平方根长度窗口的局部分布](results/R1181-the-original-joint-phase-law-in-every-square-root-window.md) 已登记。已付局部digit窗口所需的arch分布，但没有给全非中央分母上界，也不把新分母素送入自己的中央权。继续原全高度预算和混合log的实际算术非零。

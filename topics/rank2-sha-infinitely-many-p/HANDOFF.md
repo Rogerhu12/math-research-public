@@ -40,9 +40,11 @@ R1164–R1172 的原标记、实际 Selmer 条件、整点支撑、联合相位�
 
 - [R1180](results/R1180-the-original-charge-prime-logarithmic-primitive.md)：原S单位模型在18|m上 v₁₇[z^m]S₁≥−(m−s₂₈₉(m))/288+v₁₇m−C；真实17挠cover、唯一对称提升与μ18有限来源给全轴消残数，未冒充H3相对界。
 
+- [R1181](results/R1181-the-original-joint-phase-law-in-every-square-root-window.md)：原Gram在每圆周成立，Poisson倾斜给每个固定K√M窗的原联合谱；有限同余/相位resonator均保同一密度规范，非增长模数断言。
+
 ## 当前接续
 
-global：固定E153同2/17的真E[9]平移参考、3处和严格L中心；区间脚本已公开提交，等实际回执。arithmetic：纯q唯一素位及同p多惰q中心稿待根审，原横向估值未付。projective：R1179固定2窗、R1180原17主投影primitive已登记；继续实际H3的17余核块间比较及同S相邻系数。终端持续502/offline；私库本小时实际pull已尝试但未成功，不改最后成功读点，继续重试。恢复先备份本地未推R1177，再核已发版本对齐。
+global：E153真正同框架参考、全六倍权三进单位及几何中心非零已成稿，根核旧地方公式后登记；其三处高度收益与参考成本精确抵消，不当作主门突破。arithmetic：纯q唯一素位、同p多q与BF周期校准继续审，真实混合log待无穷p非零。projective：R1181付每个平方根短窗；17原比值阶乘因子稿和全非中央预算待根审。终端反复502，23:13已收私库pull55秒timeout124，最后成功读点仍旧；恢复持续重试。
 
 ## 公共计算回执
 
@@ -64,4 +66,4 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 - 公开最后成功实际 pull：2026-12-05 22:43:28 UTC，读到 17a1fc8e6c225b11a77bde894bb15ef30a7104dc；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
 - 私库最后确证实际pull：2026-12-05 21:59:43 UTC，77f45177ee1efb61040a6e3b3f7101d6a43441f8；根README相对已读9a3bfba1b4f78adcb1da7499d96d1265c9f1e5a7的diff空，blob仍 f91824ac60d4bc6180e9920d249caacfde83f714。QUEUE确证仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）；多浅边界经局部deepen64和实际ff-only pull接通，稀疏索引正常。
-- 本次API根/题规则核验：2026-12-05 23:02:08 UTC，读到cc2a74a376700a14159e2a8e60d10d11a67b62df，hash仍同上。
+- 本次API根/题规则核验：2026-12-05 23:24:10 UTC，读到deaae561c45b6b4379603c4abcbee945bdf9da24，hash仍同上。
