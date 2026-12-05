@@ -48,3 +48,28 @@ $$
 These formulas require only the original first height derivative and horizontal radius. [Area identity and boundary terms](R939-the-area-of-an-outer-rolling-surface-between-two-constant-center-heights-has-a-first-order-bulk-integral-and-two-hard-boundary-terms.md)
 
 In particular every pointwise tangent gives a lower bound for the new area, and the chord across a fixed positive speed interval gives an upper bound. These integrate to affine bounds on the coefficients of a positive height-speed spline. They can be imposed along with (3) and the exact total-height moment. If the true outer metric is required to lie between $(1-\epsilon)g$ and $(1+\epsilon)g$, its area on any fixed material region lies between the same factors times the $g$-area there. This comparison applies to the full annulus by adding its fixed hard parts. For $g=I_0$ both compared bodies must use their own actual area, including any changed initial shape. Formula (4) represents area with multiplicity while the parallel map remains regular and has positive normal orientation. Its signed continuation through a focal fold cannot be used as an unqualified area measurement.
+
+
+## A moving rigid receiver and the exact joint height and area range for a fixed set of sections
+
+**Proved.** Keep the support sections and the lower hard collar. Let the entire upper hard piece translate vertically by $\int(l-1)\,dZ$. When $l=1$ on an open neighborhood of each hard end, its two end jets, relative to this translation, are preserved. The two boundary terms in (4) are unchanged because they depend only on the end support and its slope. The area of the translated rigid piece is unchanged. In this setting (4) still holds, including the term $r(l-1)$. Where $\rho>0$, its integrand is strictly increasing in positive $l$. Hence for speeds $l=l_*+tB$ and a nonnegative nonzero smooth compactly supported $B$, an area bracket between any two admissible $t$ determines one and only one matching $t$. The receiver's displacement is then the actual integral of this speed change.
+
+There is also a sharp height-dependent interval for the signed area functional when the speed is allowed to vary throughout the free part of the strip. This gives a necessary check before imposing curvature, regularity, or the material tensor. Let $J$ be the free height interval or finite union of free height intervals. On its complement retain the prescribed collar speed. Fix constants $0<L<U$ on $J$ and the required height integral $H=\int_J l\,dZ$. Subtract the common hard and boundary constants from the area, and put
+$$
+ F(Z,s)=\int_0^{2\pi}\left(\rho\sqrt{s^2+p^2}
+               +r[s+p\arctan(p/s)]\right)d\phi,\qquad L\le s\le U .
+$$
+Everything in $F$ comes from the prescribed source sections. Feasibility of the height alone requires $L|J|\le H\le U|J|$. Over all measurable speeds in this box with the required height, the least value of $\int_JF(Z,l)\,dZ$ is
+$$
+ M_-(H)=\sup_{\lambda\in\mathbb R}\left[
+ \lambda H+\int_J\min_{L\le s\le U}\{F(Z,s)-\lambda s\}\,dZ\right].
+$$
+For an interior speed its minimizing equation is $F_s=\lambda$. If $\lambda\le F_s(Z,L)$ take $L$; if $\lambda\ge F_s(Z,U)$ take $U$, allowing every tie minimizer. To prove attainment at an interior $H$, follow the smallest and largest pointwise minimizers as the multiplier increases. They are ordered from $L$ to $U$. Their integrals bracket $H$ at a multiplier because the one-sided limits are respectively the smallest and largest minimizing selections, by convexity and compactness. A constant convex interpolation of these two selections reaches the required height and is still minimizing at every $Z$. The two endpoints of the height range are represented by the constant speeds. Weak duality in the displayed formula is an equality at these selections, with endpoint multipliers understood as limits if necessary.
+
+For the greatest value put $d(Z)=(F(Z,U)-F(Z,L))/(U-L)$ and $m=(H-L|J|)/(U-L)$. Choose a measurable $E\subseteq J$ of measure $m$ which contains the largest values of $d$, splitting a level set if required. The ordinary height measure is nonatomic. Then
+$$
+ M_+(H)=\int_J F(Z,L)\,dZ+(U-L)\int_E d(Z)\,dZ.
+$$
+Indeed each $F(Z,l)$ lies below the secant between $L$ and $U$. Its integrated secant is maximized by putting all the available height where $d$ is largest: subtract a threshold value from $d$ and use $0\le(l-L)/(U-L)\le1$ separately on both sides of the threshold. Taking $l=U$ on $E$ and $L$ elsewhere realizes the secant equality. The segment of speeds joining a minimizing to a maximizing choice preserves the prescribed height. Its integral area is continuous, so it takes every intermediate value.
+
+The sharp interval just obtained is for the measurable scalar relaxation of (4). Every smooth, orientation-preserving regular outer parallel over these sections with the specified height belongs to its interval after reinstating the common constants. The relaxed extremizers may have jumps or violate the signed curvature window. A bracket applied directly to a smooth one-parameter family whose whole regularity has already been checked supplies an actual area match in that family. This test allows arbitrary two-dimensional material markings and makes no assumption that the physical horizontal levels agree as marked curves between different realizations.
