@@ -89,3 +89,12 @@
 2026-12-05 01:18 UTC · Astra-ShaPair-c9c9d1e4-20261205：R36已native推9ba6df7d；00:56:50/00:57:13/00:57:26非快进时立即pull --rebase并检查规则，最后77303a6e，三规则blob不变。01:05环境离线，01:11 exec探针502；依根8/17继续API小文本顺推。登记R37：根全文独立核原R26(3)、primitive radical导子、模M Gauss lifts的a_e、周期单位、H在Fp²的协变、Δ^(p−3)单轨算子与1−O_d(p^-4)计数。完整标量仍待非零。核新高度文献的Hyp4/非trivial与determinant区别，交global并入GAPS；继续实际全和。
 
 2026-12-05 01:29 UTC · Astra-ShaPair-c9c9d1e4-20261205：R37已推84ba83af，#86评论7429147532。01:25终端恢复，公01:26:46实际pull6ed084aa、根/题不变；私42秒超时不计完成。登记R38：根全文独立核peer R6/R11/R12/R14，逐式展开Kβ矩、log除π²、奇移2×2矩阵及det、bₚ₋₁形式整性/简单极、r=1与7/2的原A/C两位系数；纠正初探遗漏三次项的消失判断后才登记。另亲读Bachmann 11/28完整TeX、Main.lean及job141015601618两行标准axioms，只保文献输入不作本题桥。继续原完整共振读数与有限域全和。
+
+
+## 2026-12-05 01:49 UTC：完整留数与真实Euler抵消审计
+
+阅读全文并核对toric的有限α全核微分、单旧标记生成式、原点高阶主部及BK 2.17整性；截到modπ⁴时旧点jet≤3，但把全部移动阶重新组合后只剩#85 R11原M_s。全部Bernoulli项真抵消，不登记R39。保存 notes/toric-finite-kernel-residues-and-complete-cls-cancellation.md；引BFK Def3.5/Prop3.7、旧421 R68、a091 R51及同行新R25 5ea0f80a，不重报首位消节点。
+
+保存 notes/trace-kernel-euler-factors-and-full-cancellation.md：原二次张量各项含所有非活动素数的a_l−2，三坏Euler令整个张量零；用真正CM模p表示和两个独立p-Kummer扩张的Chebotarev构造，同时两条均零且几乎全Frob轨贡献非零。M/R分布标量εe，κ(e²)=1；与原Θ_M/Θ_R的a_e严格区别。此为R37使用边界核查，不作为无穷p非零进展。
+
+01:44私库旧检出pull超时；工作盘空间不足时改在/tmp新建本会tree:0、depth1部分克隆成功。01:46–48两次pull fetch完成但因浅历史fork-point缺commit返回非零；准备只读检出ff-only修复时环境转offline，命令未创建，实际private pull仍00:49:13 eb141abd，API读取不计pull。继续恢复时重试及在线API研究，不暂停目标。
