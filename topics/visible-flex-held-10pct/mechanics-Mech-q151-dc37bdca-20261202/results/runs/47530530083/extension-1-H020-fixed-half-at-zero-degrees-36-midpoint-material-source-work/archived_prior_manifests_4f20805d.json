@@ -1,0 +1,8 @@
+{
+  "source_commit": "5d8ed0091f3a5ca81e98ca00292624ba0b046383",
+  "retained_current_manifest": "results/runs/47530530083/extension-1-H020-fixed-half-at-zero-degrees-36-midpoint-material-source-work/run.json",
+  "selected_count": 2,
+  "removed_original_bytes": 6974,
+  "tracked_directory_before_bytes": 199635963,
+  "registry_sha256": "e1c711cb751def53c06f0528d716e8b69aa8cad6c1164aebfae5419a3c1cbf46"
+}

@@ -5117,6 +5117,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47435091859/extension-30-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "93d4f58dc277fb7c3ced699c2e5013d6c11a863ab6657c46a0378be4c81efb73",
+      "git_blob": "cac946a6d02647a58a6aa57cfadf90696c23a254",
+      "source_commit": "5d8ed0091f3a5ca81e98ca00292624ba0b046383",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47435091859/extension-4-rules-refresh/run.json",
       "bytes": 1428,
       "sha256": "3ce8497cdfb5389d6b7636e1b573ed7db660d71161931bf02052f947e652ba35",
@@ -6379,6 +6387,14 @@
       "git_blob": "b3a45d0e1e5be1301947959cd2ec6e75ae3f6291",
       "source_commit": "c08c42c1c1ef8cb5955294db2aba008778b94dd2",
       "producer_script": "receive_H020_D060_actual_low30_source_spectra_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47519050884/extension-1-contact-H020-soft-free-out295-1931-membrane-windows-512-to-1024/run.json",
+      "bytes": 5545,
+      "sha256": "84dd261a5801e7ece8e518bc41ba5c031262d3e0de47b38b08187eda29980972",
+      "git_blob": "d4144c6352bd77d299dcee944f1b984ad6e3eff0",
+      "source_commit": "5d8ed0091f3a5ca81e98ca00292624ba0b046383",
+      "producer_script": "contact_H020_K36_membrane_actual_angular1024_4f20805d.py"
     },
     {
       "path": "results/runs/47522775808/extension-1-a30-read-same-middle-measured-well-and-saddle-from-both-original-archives/run.json",
