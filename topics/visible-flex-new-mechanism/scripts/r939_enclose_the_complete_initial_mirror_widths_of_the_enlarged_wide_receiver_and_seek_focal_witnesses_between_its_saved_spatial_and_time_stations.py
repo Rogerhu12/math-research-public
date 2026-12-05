@@ -1,8 +1,6 @@
 """Certify the initial full-width rectangle enclosure and refine every physical focal witness without refitting a mirror already stored."""
 import argparse
-import base64
 import hashlib
-import io
 import json
 import time
 from fractions import Fraction as Q
@@ -73,11 +71,8 @@ def main():
         lo=float(np.max(P[0,:,2]-r*N[:,2])+.0045);left=old.old.ports.Donor(wide,False,r)
         weights=np.stack([archive.member(v['file'])['weights'] for v in fam['anchors']])
         curves={float(v['time']):archive.member(v['mirror_curve']) for v in fam['frames']}
-        cache=dict(weights=weights,times=np.array(list(curves)))
-        for i,arr in enumerate(curves.values()):
-            cache['c'+str(i)]=arr['c'];cache['z'+str(i)]=arr['z']
-        raw=io.BytesIO();np.savez_compressed(raw,**cache);data=raw.getvalue()
-        doc['archived_parent_coefficients']=dict(bytes=len(data),sha256=hashlib.sha256(data).hexdigest(),base64=base64.b64encode(data).decode())
+        doc['original_anchor_members']=[v['file'] for v in fam['anchors']]
+        doc['original_meridian_members']=[v['mirror_curve'] for v in fam['frames']]
         saved={v['time']:v for v in fam['frames']}
         for it,tau in enumerate(sorted(set(np.arange(25)/24.)|set(curves))):
             v=dict(t=float(tau),paid=tau in curves);doc['frames'].append(v);write()
