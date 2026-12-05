@@ -31,7 +31,7 @@ def refine(law,heights):
 
 class View:
     def __init__(self,law,z,ang):
-        self.z=np.unique(z);self.phi=np.unique(ang%yaw.PER)
+        self.z=np.unique(z);self.phi=np.unique(np.asarray(ang)%yaw.PER)
         Z,U=np.meshgrid(self.z,self.phi,indexing='ij');s=law.source
         h=[]
         for a in range(0,Z.size,1024):
@@ -79,10 +79,10 @@ def main(args,cfg):
     error=refine(law,heights)
     knots=np.unique(np.r_[s.src.curve.x,s.zl+s.L*s.knots,s.zl+s.L*s.src.spline.t,
                            s.zl+s.L*law.spline_t,s.zl+s.src.d,s.zr-s.src.d])
-    x=np.unique(np.r_[knots,(knots[:-1,None]+np.diff(knots)[:,None]*np.array([.15,.50,.85])).ravel()])
-    second=np.unique(np.r_[heights,np.linspace(.193,.228,103),knots[(knots>.190)&(knots<.238)]])
-    near=np.unique(np.r_[angles,np.linspace(1.42,1.75,151)])
-    work=View(law,x,yaw.PER*(np.arange(107)+.312)/107)
+    x=np.unique(np.r_[knots,(knots[:-1,None]+np.diff(knots)[:,None]*np.array([.124,.473,.887])).ravel()])
+    second=np.unique(np.r_[heights,np.linspace(.193,.228,109),knots[(knots>.190)&(knots<.238)]])
+    near=np.unique(np.r_[angles,np.linspace(1.417,1.752,157)])
+    work=View(law,x,yaw.PER*(np.arange(113)+.463)/113)
     zoom=View(law,second,np.r_[near,near+np.pi])
     q=p.Quadrature(law,4,97,.481);target=p.Quadrature(initial,4,97,.481).area(initial.c,'parts')
     views=[work,zoom]
@@ -93,7 +93,9 @@ def main(args,cfg):
     def flush():
         doc['seconds']=time.perf_counter()-tic
         (args.out/'summary.json').write_text(json.dumps(doc,allow_nan=False)+'\n')
-    best=evaluate(law.c);doc['baseline']=best;flush()
+    best=evaluate(law.c);doc['baseline']=best
+    doc['source_layouts']=[run.save(args.out,f'retained-late-lattice-{j}.npz',z=v.z,angle=v.phi,H=v.H,B=v.bs,D=v.dd) for j,v in enumerate(views)]
+    flush()
     bestf=last['actual_focus']['refined']
     for j in range(op['stages']):
         trust=.13 if j<2 else .085;cc=law.c.copy()
@@ -109,13 +111,14 @@ def main(args,cfg):
         rec=dict(working_rows=len(A),new_angular_peaks=[],trials=[],lp=sol.message);doc['steps'].append(rec)
         if not sol.success:break
         rec['slacks']=sol.x[-2:].tolist();taken=False
+        rec['proposal']=run.save(args.out,f'height-proposal-{j}.npz',delta=sol.x[:M],base=cc,free=law.free);flush()
         for scale in (1.,.67,.37,.17):
             c=cc.copy();c[law.free]+=scale*sol.x[:M];root=p.close_area(law,q,c,target)
             if root is None:rec['trials'].append(dict(scale=scale,area_root=False));continue
             c,delta=root;test=evaluate(c);record=dict(scale=scale,area_root=delta,fields=test)
             rec['trials'].append(record)
             if merit(test)<=merit(best)+.00015:continue
-            law.c=c;focus=times.focus(law);record['supplied_independent_peak']=focus
+            law.c=c;focus=times.focus(law);record['supplied_independent_peak']=focus;flush()
             new=View(law,[focus['original_height']],[focus['angle']])
             views.append(new);rec['new_angular_peaks'].append(focus['angle'])
             best=evaluate(cc)
