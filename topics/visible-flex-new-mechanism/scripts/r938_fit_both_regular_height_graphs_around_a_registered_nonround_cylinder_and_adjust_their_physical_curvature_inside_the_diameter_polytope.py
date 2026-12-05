@@ -135,13 +135,15 @@ def main():
                 cap_cells=balls.cap_cells(cp,*plan['cap_atlas'])
                 rad=opt['barrier']['diameter']/10;op=proximal.Barrier(poly,plan['barrier_strength'])
                 possibilities=[];s0,u0=sp[0]
-                mark_count=plan['rim_nodes'];native_count=len(n['u'])
-                if native_count%mark_count:raise ValueError('Native collar angular partition')
-                inds=np.arange(0,native_count,native_count//mark_count)
-                ug=n['u'][inds]
-                wlower=n['jets'][ring][:,inds].copy()
+                mark_count=plan['rim_nodes']
+                native_src,trace_error=spatial.donor.ends.gate.base.build.trace_table(n,1.,ring,1/512)
+                # Evaluate the same complete trigonometric Hermite trace at this chart's own marks.
+                ug=2*np.pi*np.arange(mark_count)/mark_count
+                parts=np.array_split(ug,max(1,(len(ug)+95)//96))
+                wlower=np.concatenate([native_src(np.full_like(v,1/512),v) for v in parts],axis=1)
                 wupper=cp.collar(np.full_like(ug,L),ug,L,beta,arc['sample'])
-                native_src,_=spatial.donor.ends.gate.base.build.trace_table(n,1.,ring,1/512)
+                rec['registered_native_trace']=dict(original_marks=len(n['u']),new_chart_marks=mark_count,
+                        six_max_errors_at_original_marks=np.asarray(trace_error).tolist())
                 delta_native=float(n['t'][ring+1]-n['t'][ring])
                 def donors(s,u,c,seam):
                     out=np.zeros((6,)+s.shape+(3,))
@@ -230,6 +232,11 @@ def main():
                 sx,ux=coords[-1];edgefield=fields[-1]
                 rec['additional_seams']=dict(peak=spatial.rescue.peak_info(edgefield,sx,ux),archive=save(f'four-actual-seams-{i}.npz',s=sx,v=ux,W=edgefield))
                 rec['full']=[];rec['thin']=[]
+                def post_chart(w):
+                    V=legs.rigid(w,c,False);h=V[...,0]+1j*V[...,1]
+                    js=V[1,...,2]*(h[2]/h[0]).imag-V[2,...,2]*(h[1]/h[0]).imag
+                    return dict(minimum_horizontal_radius=float(abs(h[0]).min()),minimum_bearing_height_jacobian=float(js.min()))
+                rec['final_cylinder_chart']=[post_chart(w) for w in fields]
                 for j in (0,1):
                     s,u=sp[j];w=fields[j];actual=spatial.parent.actual(w,hard,kh)
                     source=cp.collar(s[-1],u[-1],L,beta,arc['sample'])
