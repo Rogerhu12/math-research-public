@@ -1,0 +1,88 @@
+name: Bound all upward physical mirrors of five real polar poses
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-both-signed-outer-mirror-turns-and-five-initial-pole-heights-20261205.yml'
+      - 'topics/visible-flex-new-mechanism/computations/enclose-all-upward-outer-mirror-lengths-and-sweep-five-compatible-initial-pole-heights-with-both-physical-curvature-signs-20261205.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  wide-macroscopic-polar-disk-with-a-single-curved-join:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 100
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/enclose-all-upward-outer-mirror-lengths-and-sweep-five-compatible-initial-pole-heights-with-both-physical-curvature-signs-20261205.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_enclose_every_upward_physical_mirror_between_the_two_registered_wide_rims_by_both_signed_turn_rates_and_its_actual_transverse_width.py
+            /topics/visible-flex-new-mechanism/computations/enclose-all-upward-outer-mirror-lengths-and-sweep-five-compatible-initial-pole-heights-with-both-physical-curvature-signs-20261205.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Verify the archived true hard-cut intervals
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json,hashlib,os,subprocess,zipfile
+          from pathlib import Path
+          base=Path(os.environ['PROJECT']);cfg=json.loads((base/os.environ['CFG']).read_bytes())
+          raw=(base/cfg['source']).read_bytes()
+          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==cfg['blob']
+          compile(raw,cfg['source'],'exec');Path('resolved-config.json').write_text(json.dumps(cfg))
+          p=cfg['weak_return'];f=Path('returned/weak_return');f.mkdir(parents=True)
+          z=f/'paid.zip'
+          with z.open('wb') as out:
+              subprocess.run(['curl','--fail','--silent','--show-error','--location','--retry','4','--retry-all-errors','-H','Authorization: Bearer '+os.environ['GH_TOKEN'],os.environ['GITHUB_API_URL']+'/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(p['artifact'])+'/zip'],stdout=out,check=True)
+          raw=z.read_bytes();assert len(raw)==p['zip_bytes'] and hashlib.sha256(raw).hexdigest()==p['zip_sha256']
+          with zipfile.ZipFile(z) as a:
+              matches=[v for v in a.namelist() if Path(v).name==p['field']['name']]
+              assert len(matches)==1;raw=a.read(matches[0])
+              assert len(raw)==p['field']['bytes'] and hashlib.sha256(raw).hexdigest()==p['field']['sha256']
+              (f/p['field']['name']).write_bytes(raw)
+          PY
+      - name: Install fixed numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all:
+          numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - name: Enclose all physical paths in the two-signed mirror turn and width corridor
+        run: |
+          python - <<'PY'
+          import os,sys,json,hashlib,subprocess,time
+          from pathlib import Path
+          base=Path(os.environ['PROJECT']);c=base/os.environ['CFG'];cfg=json.loads(Path('resolved-config.json').read_bytes())
+          out=Path('wide-macroscopic-polar-disk-with-a-single-curved-join');out.mkdir();start=time.perf_counter_ns()
+          try:code=subprocess.call([sys.executable,str(base/cfg['source']),'--config','resolved-config.json','--input','returned','--out',str(out)],timeout=87*60)
+          except subprocess.TimeoutExpired:code=124
+          r=dict(rc=code,outer_ns=time.perf_counter_ns()-start,run=os.environ['GITHUB_RUN_ID'],commit=os.environ['GITHUB_SHA'],
+                 configuration_sha256=hashlib.sha256(c.read_bytes()).hexdigest())
+          p=out/'summary.json'
+          if p.exists():
+              raw=p.read_bytes();d=json.loads(raw)
+              r.update(summary_bytes=len(raw),summary_sha256=hashlib.sha256(raw).hexdigest())
+              r.update(d)
+          (out/'receipt.json').write_text(json.dumps(r,allow_nan=False)+'\n')
+          print('WIDE_PHYSICAL_MIRROR_TWO_SIGNED_CURVATURES_FIVE_POLE_POSES_RECEIPT '+json.dumps(r,allow_nan=False),flush=True)
+          sys.exit(code)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: wide-macroscopic-polar-disk-with-a-single-curved-join-${{ github.run_id }}-${{ github.run_attempt }}
+          path: wide-macroscopic-polar-disk-with-a-single-curved-join/
+          if-no-files-found: warn
+          retention-days: 7
