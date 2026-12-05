@@ -1,0 +1,18 @@
+{
+  "name": "a45-M11-coupled-fold-from-both-actual-48-ring-M9-center-fields",
+  "script": "fold_a45_M11_coupled_center_from_two_actual_M9_fields_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a45_M11_coupled_center_from_two_actual_M9_fields_4f20805d.json",
+    "--request-sha",
+    "61a2cf28f5307d62df41ebf375f6bfcec33df875e2d5ef1780632bf1f026816b",
+    "--minutes",
+    "265"
+  ]
+}
