@@ -370,3 +370,7 @@ native76实际稀疏pull：公23:08:28/39 c7ea2656，私23:08:39 72ec2108；push
 Native80 actual public pull 00:28:46/00:28:59，后head8c8660cba74f4d12df444db0c3af1b56e02925d4；私00:28:59 b0681205dd65ae4c2cb7ce191eaca327e6bf81d8；push2d81bb21ad79645007195a0b09e146f12e667e8d。主读三README均原blob，QUEUE616b85db本课题仍本会话进行中。下一00:50/绝限01:28:59；完整回执见HANDOFF。
 
 47451348764已实返，18新向14取/86真幅、两重基六迹0；新Ag73.887→76.670，工作g6.448→4.801，五held最高5.192，球正，不能完成。唯一note4fdf8cdf/84cc1c6e；工件15904353061完整场/定义/OBJ，不重跑。连续Q1 47454139118也正式72a903e7/be973683；两真连续quad96448/175680，DN上口k1必要ε数值.2246/.2286，ordinary求积不作严格证；真normal伴随FD4.25e−8，压力48中心正接完整物形步。前态已归6141247f/3ee4ad4d。H/open同步三agent新真体/严证与真实缺口，未停止。
+
+### 2026-12-05 · 两弯肘真实横截面展宽与脊线弧长交换
+
+旧两极全标差>.40证迫实改。新核按法角 h=a+w(s)(sqrt(sin²φ+ζ²)−ζ) 给真闭凸截面，沿β=π/2对称插入实际脊长；完整刚极帽随末脊真平移。24个宽度储备，完整真实面积复位；13与23三次样条径路控独立实查，两路线均为实际极路上界。九时相真实六导、主曲率、法球、端距和同一全Gram。0旧LP/球候选重算。[首次输入](./computations/registered-transverse-convex-section-and-real-spine-length-exchange-on-all-rolling-sphere-frames-20261205.json)。
