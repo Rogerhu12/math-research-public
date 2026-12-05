@@ -116,9 +116,16 @@ def main():
     accepted=np.zeros_like(proposed)
     if cfg.get("carry_accepted_family"):
         with np.load(args.input/cfg["carry_accepted_family"],allow_pickle=False) as z:
-            assert np.array_equal(z["times"],times) and np.array_equal(z["knots"],knots)
+            old_times=z["times"].copy()
+            assert np.array_equal(z["knots"],knots)
             assert int(z["angular"])==angular and float(z["entry_bound"])==entry
             accepted=z["coeff"].copy()
+        active_times=np.flatnonzero(np.any(accepted!=0,axis=tuple(range(1,accepted.ndim))))
+        if not np.array_equal(old_times[active_times],times[active_times]):
+            raise ArithmeticError("A previously accepted nonzero material anchor moved")
+        if not np.array_equal(old_times,times):
+            print("MATERIAL_KNOTS_MATCHED_TO_ACTUAL_PHYSICAL_TIMES",json.dumps(dict(
+                old=old_times,new=times,preserved_nonzero_indices=active_times),default=mat.scalar),flush=True)
         if np.any(accepted[0]):raise ArithmeticError("The carried actual family changes the initial metric")
     history=[];movie=None;restore_ns=0
     definition=cfg["frozen_physical_definition"]
@@ -127,7 +134,7 @@ def main():
         primal=model.get("strict_primal_certificate",{})
         verified=all(primal.get(k,False) for k in ("all_original_linear_rows",
             "all_original_lorentz_cones","direct_original_affine_field","actual_stored_material_coefficients"))
-        if not (model["accepted_for_actual_trial"] and model["numeric_gate"]<=cfg["numeric_gate"] and (model["status"]=="Solved" or verified)):
+        if not (model["accepted_for_actual_trial"] and ((model["status"]=="Solved" and model["numeric_gate"]<=cfg["numeric_gate"]) or verified)):
             raise ArithmeticError("Neither the complete solved gate nor a directed finite feasibility proof is available")
         if np.any(accepted[index]):raise ArithmeticError("An already accepted actual time must not be repeated")
         stem="new-initial-material-model-"+str(index)
