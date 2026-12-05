@@ -1,0 +1,254 @@
+"""Improve a full polar immersion on its selected metric by changing its physical jets and two positive labels."""
+import hashlib
+import json
+import sys
+import time
+from pathlib import Path
+
+import numpy as np
+from scipy.optimize import linprog
+from scipy.sparse import csr_matrix,eye,hstack,vstack
+
+import r938_change_the_first_and_second_cartesian_jets_at_actual_principal_stretch_bend_and_ball_witnesses_of_the_complete_polar_surface as patches
+import r938_compose_two_positive_polar_material_coordinates_and_differentiate_both_complete_stretches_under_a_world_jet_change as labels
+import r938_correct_a_whole_polar_material_foliation_and_certify_the_gauss_curvature_of_its_reciprocal_radius as fol
+import r938_reconstruct_a_radial_conformal_metric_from_the_full_polar_capacity_area_profile_and_both_principal_stretches as stored
+import r938_recover_the_multimode_dirichlet_form_and_its_spatial_derivative_on_both_complete_registered_polar_rims as forms
+from r938_change_the_first_and_second_cartesian_jets_at_actual_principal_stretch_bend_and_ball_witnesses_of_the_complete_polar_surface import maps,ring
+
+
+def load_npz(src,record):
+    f=src/record['name']
+    with f.open('rb') as stream:
+        if f.stat().st_size!=record['bytes'] or hashlib.file_digest(stream,'sha256').hexdigest()!=record['sha256']:
+            raise ValueError('Input mismatch '+str(f))
+    return np.load(f,allow_pickle=False)
+
+
+class Layout:
+    def __init__(self,st,definition,basis,clock,hard,r,hard_end):
+        self.Z,self.Q,self.A,self.x,self.u=st
+        self.q,self.a=self.Q[0],self.A[0]
+        self.hard=hard;self.r=r;self.clock=clock;self.basis=basis
+        self.bank=patches.CartesianBank(self.Z,self.q,hard_end,definition)
+        self.nb=self.bank.size;self.n=self.nb+basis.size
+
+    def read(self,coef):
+        W=self.bank.apply(coef[:self.nb])
+        chart=labels.Coordinates(self.basis,coef[self.nb:])
+        Q,A=chart.jets(self.q,self.a)
+        Z,j=ring.shared.material_jets(W,Q,A)
+        g,(fr,e,V)=maps.metric_read(Z,self.clock,Q[0])
+        k,N=ring.physical.curvature(W)
+        radius=np.linalg.norm(W[0],axis=1)
+        hardmax=float(np.linalg.norm(self.hard[0],axis=1).max())
+        rid=int(radius.argmax());rr=max(self.r,hardmax/5,radius[rid]/5)
+        hits=ring.contacts(W,N,self.hard,rr,92)
+        horiz=np.einsum('ij,ij->i',W[0,:,:2],N[:,:2])-rr*np.sum(N[:,:2]**2,axis=1)
+        values=[np.max(abs(np.log(e)),axis=1),np.max(abs(k),axis=1)*rr-1,-horiz/rr,radius/1.85-1]
+        peaks=np.array([values[0].max(),values[1].max(),hits[0]['depth'].max()/rr,hits[1]['depth'].max()/rr,
+                        values[2].max(),values[3].max()])
+        rec=dict(gram=g['gram'],eigen=[g['min_eigen'],g['max_eigen']],curvature=float(abs(k).max()),
+                curvature_site=[float(Q[0,values[1].argmax()]),float(A[0,values[1].argmax()])],
+                balls=[float(h['depth'].max()) for h in hits],minimum_horizontal=float(horiz.min()),
+                radius=float(radius[rid]),sampled_diameter=10*max(hardmax/5,radius[rid]/5),tested_radius=rr,
+                minimum_new_jacobian=float(j.min()),sampled_points=len(self.q),
+                move=float(np.linalg.norm(W[0]-self.Z[0],axis=1).max()),
+                radial_move=float(abs(Q[0]-self.q).max()),angle_move=float(abs(A[0]-self.a).max()))
+        return dict(W=W,Q=Q,A=A,Z=Z,N=N,k=k,e=e,horizontal=horiz,hits=hits,values=values,rid=rid,
+                    rec=rec,peak=peaks)
+
+    def rows(self,c,out):
+        W=out['W'];rr=out['rec']['tested_radius'];dr=np.zeros(self.n)
+        if rr>self.r and rr*5<=out['rec']['radius']+1e-12:
+            ii=np.array([out['rid']]);t=W[0,ii[0]]
+            dr[:self.nb]=t@self.bank.directions_at(ii)[0,0]/(5*np.linalg.norm(t))
+        groups=[];ids=[]
+        for vals in out['values']:
+            ids.extend(ring.diverse(vals,W,80));ids.extend(np.argsort(vals)[-30:])
+        ids=np.unique(ids);chart=labels.Coordinates(self.basis,c[self.nb:])
+        pad=lambda a:np.pad(a,((0,0),(0,self.n-self.nb)))
+        for sample in np.array_split(ids,max(1,int(np.ceil(len(ids)/96)))):
+            w=W[:,sample];D=self.bank.directions_at(sample)
+            Q,A,dQ,dA=chart.jets(self.q[sample],self.a[sample],True)
+            for value,grad in labels.gram_rows(out['Z'][:,sample],self.clock,Q,A,dQ,dA,D):
+                for sg in (-1.,1.):groups.append((0,sg*value,sg*grad))
+            k,N,dk,dN=ring.physical.curvature(w,D)
+            for j in range(2):
+                for sg in (-1.,1.):
+                    groups.append((1,sg*rr*k[:,j]-1,sg*rr*pad(dk[:,j])+sg*k[:,j,None]*dr))
+            X=w[0];h0=np.einsum('ni,ni->n',X[:,:2],N[:,:2])
+            dh=np.einsum('ni,nij->nj',N[:,:2],D[0,:,:2])+np.einsum('ni,nij->nj',X[:,:2]-2*rr*N[:,:2],dN[:,:2])
+            groups.append((4,-out['horizontal'][sample]/rr,-pad(dh)/rr+h0[:,None]*dr/rr**2))
+            radius=np.linalg.norm(X,axis=1)
+            groups.append((5,radius/1.85-1,pad(np.einsum('ni,nij->nj',X,D[0]))/radius[:,None]/1.85))
+        for k,hs in enumerate(out['hits']):
+            n=len(self.q);base=hs['base']
+            allids=np.unique(np.r_[hs['i']%base,hs['j']%base]);active=allids[allids<n]
+            if len(active)==0:continue
+            D=self.bank.directions_at(active);_,_,_,dn=ring.physical.curvature(W[:,active],D)
+            h=dict(hs)
+            for key in ('i','j'):
+                x=hs[key]%base
+                h[key]=np.where(x<n,np.searchsorted(active,x),len(active))+(hs[key]>=base)*(len(active)+1)
+            h['base']=len(active)+1
+            N=np.vstack((out['N'],self.hard[1]))[hs['i']%base]*np.where((hs['i']>=base)[:,None],[1.,1.,-1.],1.)
+            radial=1-hs['sign']*np.einsum('ni,ni->n',N,hs['ray'])-hs['depth']/rr
+            derivative=pad(ring.hit_columns(h,D,dn,rr))/rr+radial[:,None]*dr/rr
+            groups.append((2+k,hs['depth']/rr,derivative))
+        return groups
+
+    def saved(self,out):
+        W,Q,A=out['W'],out['Q'],out['A']
+        work=np.stack([maps.compose(W[:,:,j],self.Q,self.A) for j in range(3)],axis=2)
+        q=maps.compose(Q,self.Q,self.A);a=maps.compose(A,self.Q,self.A)
+        return dict(material_six=out['Z'],working_six=work,material_x_jet=q,material_u_jet=a,working_x=self.x,
+                    working_u=self.u,actual_normal=out['N'],principal_curvatures=out['k'],
+                    metric_eigenvalues=out['e'],horizontal=out['horizontal'])
+
+
+def direction(groups,peak,den,trust,variant):
+    n=len(trust);ng=len(peak);rows=[];rhs=[]
+    for g,v,J in groups:
+        ids=np.argsort(v)[-42:]
+        sl=np.zeros((len(ids),ng));sl[:,g]=-1
+        rows.append(hstack((csr_matrix(J[ids]*trust/den[g]),csr_matrix(sl),csr_matrix((len(ids),n))),format='csr'))
+        rhs.extend(-v[ids]/den[g])
+    I=eye(n);Z=csr_matrix((n,ng))
+    rows.extend((hstack((I,Z,-I)),hstack((-I,Z,-I))))
+    maxima=np.maximum(peak,0.)/den
+    importance=np.exp(2*(maxima-maxima.max()));importance/=importance.sum()
+    strength=np.array([1.35,1.,1.,1.,.25,.25]) if variant==0 else np.array([1.,1.5,1.3,1.2,.35,.35])
+    weight=(.14+importance)*strength
+    upper=(np.maximum(0.,peak)+np.array([.0015,.002,.001,.0007,.0003,.0003]))/den
+    res=linprog(np.r_[np.zeros(n),weight,np.full(n,.015/n)],A_ub=vstack(rows,format='csr'),
+                b_ub=np.r_[rhs,np.zeros(2*n)],bounds=[(-1,1)]*n+[(0,float(v)) for v in upper]+[(0,1)]*n,method='highs')
+    if not res.success:raise ArithmeticError(res.message)
+    return res.x[:n]*trust,res.x[n:n+ng]*den
+
+
+def main():
+    cfg,src,out=map(Path,sys.argv[1:4]);op=json.loads(cfg.read_text())['operator'];start=time.perf_counter_ns()
+    def write_obj(name,**arr):
+        f=out/name;np.savez_compressed(f,**arr)
+        with f.open('rb') as raw:return dict(name=name,bytes=f.stat().st_size,sha256=hashlib.file_digest(raw,'sha256').hexdigest())
+    doc=dict(stages=[])
+    def record():
+        doc['inner_ns']=time.perf_counter_ns()-start
+        f=out/'pending.json';f.write_text(json.dumps(doc,allow_nan=False)+'\n');f.replace(out/'summary.json')
+    def emit(name,z):print('POLAR_PRINCIPAL_JET_WORLD',name,json.dumps(z,allow_nan=False),flush=True)
+    world,_,hard,*_=ring.previous.reconstruct(src,op)
+    with load_npz(src,op['continued_conformal_clock']) as z:
+        parent=stored.ConformalClock(world.selected,z['knots'],z['coefficients'])
+    with load_npz(src,op['cone_definition']) as z:
+        clock=fol.Radius(parent,z['radius_knots']);clock.c[:]=z['reciprocal_coefficients']
+        if str(z['previous_metric'])!=op['continued_conformal_clock']['sha256']:raise ValueError('Reference identity')
+    sites=[];parents=[]
+    for file in op['last_surfaces']:
+        with load_npz(src,file) as f:
+            if str(f['definition'])!=op['cone_definition']['sha256']:raise ValueError('Source chart identity')
+            sites.append([f[key] for key in ('material_six','material_x_jet','material_u_jet','working_x','working_u')])
+            parents.append([float(abs(f['metric_eigenvalues']-1).max()),float(abs(f['principal_curvatures']).max())])
+    r=op['tube_radius']
+    basis=maps.CoordinateBasis(op['new_label_knots'],op['principal_label_modes'])
+    widths=op['principal_widths'];counts=op['principal_counts']
+    eps=1e-5;den=None
+    for ib,iterations in enumerate(op['principal_iterations']):
+        definition=patches.pick([(st[0],st[1][0]) for st in sites],clock,hard,r,world.xh,counts,widths)
+        model=[Layout(st,definition,basis,clock,hard,r,world.xh) for st in sites]
+        nb=model[0].nb;n=model[0].n;c=np.zeros(n)
+        read=[m.read(c) for m in model];p=maxima(read)
+        if ib==0:
+            if max(max(abs(z['rec']['gram']-a[0]),abs(z['rec']['curvature']-a[1])) for z,a in zip(read,parents))>2e-7:
+                raise ArithmeticError('The selected registered parent was not reproduced')
+            den=np.maximum(p,[.05,.06,.014,.005,.006,.008]);doc['initial']=[z['rec'] for z in read]
+        ws=write_obj('principal-centers-'+str(ib)+'.npz',**definition)
+        group=dict(centers=ws,rows=np.bincount(definition['groups'],minlength=5).tolist(),iterations=[])
+        doc['stages'].append(group);emit('start',dict(stage=ib,groups=group['rows'],initial=[z['rec'] for z in read]));record()
+        orders=definition['orders']
+        scale=np.r_[np.choose(orders,[.035,.22,.7]),np.full(basis.count[0],.00065),np.full(basis.count[1],.00175)]
+        # One complete physical and material variation, independently centered on real traces.
+        idx=np.unique(np.linspace(170,len(model[0].q)-200,175,dtype=int));m=model[0];q=m.q[idx];a=m.a[idx]
+        vec=scale*np.sin(np.arange(n)*.618+.27);u=m.bank.directions_at(idx)
+        w=m.Z[:,idx];dw=np.einsum('kncj,j->knc',u,vec[:nb])
+        ch=labels.Coordinates(basis,c[nb:]);Q,A,dQ,dA=ch.jets(q,a,True)
+        z,_=ring.shared.material_jets(w,Q,A)
+        deriv=np.array([v[1]@vec for v in labels.gram_rows(z,clock,Q,A,dQ,dA,u)])
+        kk,_,kgrad,_=ring.physical.curvature(w,u)
+        vals=[];ks=[]
+        for sign in (-1,1):
+            chart=labels.Coordinates(basis,sign*eps*vec[nb:]);Q,A=chart.jets(q,a)
+            W=w+sign*eps*dw;z,_=ring.shared.material_jets(W,Q,A)
+            vals.append(np.log(maps.metric_read(z,clock,Q[0])[1][1]).T)
+            ks.append(ring.physical.curvature(W)[0])
+        de=float(abs((vals[1]-vals[0])/(2*eps)-deriv).max())
+        dist=abs(kk[:,0]-kk[:,1]);good=dist>1e-5
+        dk=float(abs(((ks[1]-ks[0])/(2*eps)-kgrad@vec[:nb])[good]).max())
+        group['difference']=dict(log_eigen=de,curvature=dk,nonumbilic=int(good.sum()))
+        if max(de,dk)>1e-5:raise ArithmeticError('Principal shape or triangular-label derivative failed')
+        trust=.8;stale=0;used=set()
+        for it in range(iterations):
+            groups=[]
+            for m,state in zip(model,read):groups.extend(m.rows(c,state))
+            step,ep=direction(groups,p,den,trust*scale,stale%2)
+            key=hashlib.sha256(c.tobytes()+step.tobytes()).hexdigest()
+            if key in used or np.max(abs(step)/scale)<1e-9:break
+            used.add(key);old=merit(p,den);trials=[];accepted=None
+            for amp in (1.,.55,.25,.1,.04,.016):
+                y=c+amp*step;der=labels.Coordinates(basis,y[nb:]).lower_derivatives()
+                ticket=dict(amplitude=amp,monotone=[float(x) for x in der])
+                trials.append(ticket)
+                if min(der)<=.08:
+                    ticket['rejected']=['material_orientation'];continue
+                new=[m.read(y) for m in model];actual=maxima(new);score=merit(actual,den)
+                growth=actual-np.maximum(0,p)
+                guard=np.flatnonzero(growth>np.array([.0008,.0014,.00065,.00045,.00025,.0002]))
+                reasons=[('gram','curvature','first_ball','second_ball','horizontal','radius')[j] for j in guard]
+                if score>=old-2e-6:reasons.append('joint_merit')
+                ticket.update(read=[z['rec'] for z in new],score=score,rejected=reasons)
+                if not reasons:
+                    read=new;c=y;p=actual;accepted=amp;break
+            f=write_obj('principal-direction-'+str(ib)+'-'+str(it)+'.npz',physical_and_material_direction=step,
+                        accepted_coefficients=c,linear_upper=ep)
+            group['iterations'].append(dict(index=it,accepted=accepted,trust=trust,definition=f,trials=trials))
+            emit('step',dict(stage=ib,index=it,accepted=accepted,read=[z['rec'] for z in read],
+                             rejected=[t['rejected'] for t in trials]));record()
+            if accepted is None:stale+=1;trust*=.47
+            else:stale=0;trust=min(1.9,trust*(1.2 if accepted>=.5 else .85))
+            if stale>=3:break
+        group['definition']=write_obj('principal-stage-'+str(ib)+'.npz',**definition,coeff=c,label_modes=op['principal_label_modes'],
+                                     label_knots=basis.knots,parent_files=[st['name'] for st in op['last_surfaces']],
+                                     stage=ib,metric_definition=op['cone_definition']['sha256'])
+        current=[m.saved(z) for m,z in zip(model,read)]
+        group['held']=[z['rec'] for z in read]
+        sites=[[z[k] for k in ('material_six','material_x_jet','material_u_jet','working_x','working_u')] for z in current]
+        for i,z in enumerate(current):
+            obj=write_obj('actual-polar-principal-world-'+str(ib)+'-'+str(i)+'.npz',**z,definition=group['definition']['sha256'])
+            group.setdefault('fields',[]).append(obj)
+        record()
+    total_T=op['cone_modulus'];doc['boundary']=[]
+    for i,st in enumerate(sites):
+        bf=forms.BoundaryForms(st,57+8*i,101+8*i,13,12,4)
+        working=np.stack([maps.compose(st[0][:,:,j],st[1],st[2]) for j in range(3)],axis=2)
+        sol=bf.solve(working[:,bf.ids])
+        optimum=bf.fit_phase_modulus(sol,total_T)
+        obj=write_obj('principal-polar-two-boundary-energies-'+str(i)+'.npz',lower=sol['low'],upper=sol['high'],
+                      fixed_reference=bf.reference(total_T,0.),capacity=sol['capacity_trial'],angle=sol['angle'],weights=sol['measure'])
+        doc['boundary'].append(dict(area=float(sol['measure'].sum()),all_reference_lower=optimum['all_clocks_epsilon_lower'],
+                              single_boundary_lower=optimum['single_rim_phase_lower_epsilon'],object=obj))
+    record();emit('complete',dict(stages=[dict(held=g['held'],fields=g['fields'],definition=g['definition'],
+                                      accepted=sum(v['accepted'] is not None for v in g['iterations'])) for g in doc['stages']],
+                                 boundary=doc['boundary'],inner_ns=doc['inner_ns']))
+
+
+def maxima(states):
+    return np.max([v['peak'] for v in states],axis=0)
+
+
+def merit(p,den):
+    a=np.maximum(0,p)/den
+    m=a.max()
+    return float(m+np.log(np.exp(3.5*(a-m)).sum())/3.5+.12*a.sum())
+
+
+if __name__=='__main__':main()
