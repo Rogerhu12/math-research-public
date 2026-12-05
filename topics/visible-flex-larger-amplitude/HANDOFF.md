@@ -63,6 +63,9 @@ af114c8a27244e12ffd2833dcb5ad027a7e0dfb2
 721e9a14b2ef1e22c65aaa52e3e3fc46e16d9492
 c55904595a9b9d7859c536874d182cb100b2ae76
 4c9207b444f89acc3f2e6601faa9dabe47a6e4f9
+bf587717eb5bf45a41a885be43883b35e1aacffc
+4b8aaf5f3924151e49abf0141ba2c0fb43290db4
+0fb19df939d0c634353386d3695cc56b46b4348b
 
 
 根/本题/定义README、原HANDOFF/log/open和活跃notes已整读。根/topic规则blob b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e；私根 f91824ac60d4bc6180e9920d249caacfde83f714。私库2026-12-05 04:50真partial clone/pull到 dd8c51b52303140083b35fc9aabf1ec94a94a351，QUEUE仍本会话进行中。
@@ -100,7 +103,7 @@ b9a0939d2f311f3147f9b5125a851acb6f289572,
 
 ## 正在解决
 
-主线沿2396加入三分量Cartesian自由，native图中固定完整T=DPᵀdiag(A²,R²)DP及原P，保真Γ柱/腰/帽邻域不动；首144列由全局M6/M8诊断选角模，正取真实新步。独立8轴+低秩材料试步未通过密网，峰从训练点移出，未记为接受。最终survey已有λ/(1+λ)转换，报告的是目标g谱，不能再二次转换或混用训练epigraph。
+主线沿2396加入三分量Cartesian自由，native图固定完整T=DPᵀdiag(A²,R²)DP和原P。144→270试体1f8170在519×247留网反升至.00405313，已拒绝并回灌真实峰；完整记录继续保存。另一个真实8轴子体c92f在四独立网均下降，尚补其自身全管/P。不能沿用2396证书。备用[R1317](results/R1317-exact-positive-widened-shoulder-radius.md)已付完整1001节点规范半径的精确二jet与全肩严格正性，未付空间实现。最终survey已有λ/(1+λ)转换，报告的是目标g谱，不能再二次转换或混用训练epigraph。
 
 原Γ8f79全参考Cartesian后继继续保留；625→1441的正式旧主值回执见[whole-volterra](notes/2026-12-05-c9e73f4a-whole-volterra.md)。新Cartesian核已修正低角网截谱，保持原417源世界，真实6jet跨格与父16字段均已核同；[Cartesian完整源及核验](notes/2026-12-05-c9e73f4a-cartesian-shoulder.md)随本批正式发布，实际新输出待收。GLOBAL持续检查全局capacity/有符号Gauss矩、固定g与几何的联合缺口，不把有限数值排除写成定理。
 
@@ -120,10 +123,10 @@ R1311付原2228宏材料商/像差/厚度，R1312付正宽真Γ柱，R1313付真
 
 题<200000000B、H<10000B，生成数据仅Actions工件。容量整理详log；run48十中间报告普通移出main，完整源/参数/末态/历史SHA与重算命令见[保存清单](notes/2026-12-05-c9e73f4a-retired-run48-intermediate-outputs.md)。不改写旧提交。
 
-API只读同步（非pull），两README未变：2d22bfa654e4f16f8198e7baa9d295d1a6691580。
+API读（非pull、规则无变）2d22bfa654e4f16f8198e7baa9d295d1a6691580。
 
-API只读同步（非pull），两README未变：89ec9aeb161e5d971a0830d0badd80fbf1c5ce6a。
+API读（非pull、规则无变）89ec9aeb161e5d971a0830d0badd80fbf1c5ce6a。
 
-API只读同步（非pull），两README未变：6ce0ff66c2ef5c7af1f5575436ac4c558ab352c1。
+API读（非pull、规则无变）6ce0ff66c2ef5c7af1f5575436ac4c558ab352c1。
 
-API只读同步（非pull），两README未变：3c0cb3d3c41b89249a0d208eaa6c757aae2b2471。
+API读（非pull、规则无变）3c0cb3d3c41b89249a0d208eaa6c757aae2b2471。

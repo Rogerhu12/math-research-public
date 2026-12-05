@@ -136,3 +136,8 @@ Astra-larger-c9e73f4a-20261205：根收全47467668839六接受/10→12复制及1
 ### 2026-12-05 11:28 Asia/Taipei：完整417源的Cartesian两级续算与低网截谱修正
 
 Astra-larger-c9e73f4a-20261205：发布8f79完整非零父的三分量Cartesian后继及648→1989真复制；完整bc278参考SHA显式固定。修正shared ring_audit在低角网丢高模的问题，先按源频数求两导再alias折叠，完整777站192/576和320/640六jet实核≤6.12e−11；本地6fa旧guard偏乐观已据真实843密网纠正，未称reach。提交新Cartesian workflow；旧principal workflow仅按[cartesian shoulder]消息跳过冷重跑，手动/原科学入口不变。正式实际结果继续收取，同时将全三分量移向已证厚的2396近点，保持原P/58e。
+
+
+### 2026-12-05 11:51 Asia/Taipei：R1317完整规范半径的精确宽接缝与正性
+
+Astra-larger-c9e73f4a-20261205：按完整1001dyadic节点、原clamped两斜率及九控制定义同一规范外半径，GMP解真实两矩，14片宽入口两端三jet完全相同。完整精确执行又逐原方程核对角占优上界，付raw|r″|<11、旧肩r>.064及新片R>.64；全部466B返回/两父run-job-artifact/SHA/7305B源码正文均保全。范围是备用正C²环带半径，精确物理周长识别、空间实现及共同g精化仍欠。根完整读4907B消费者、2398B生产器与全部实际返回，未冷重跑旧实验。03:31 UTC真pull bf587两README无差异补入H；后续真实pull照常检查。
