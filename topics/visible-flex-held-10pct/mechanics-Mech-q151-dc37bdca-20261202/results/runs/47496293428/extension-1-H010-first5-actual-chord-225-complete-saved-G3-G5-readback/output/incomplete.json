@@ -1,0 +1,5 @@
+{
+  "plan_sha256": "779f6ebc20f89ab5eb696668b5dd6e10951fc585b38633d50f66e5b3d83f99ae",
+  "kind": "ValueError",
+  "reason": "Different source, controls, correction, or physical parent"
+}
