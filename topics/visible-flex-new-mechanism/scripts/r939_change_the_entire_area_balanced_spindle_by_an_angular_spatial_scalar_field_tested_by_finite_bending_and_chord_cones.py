@@ -93,6 +93,7 @@ def main():
                 err=components(recs,B0).max(axis=0)-components(vals,B0).max(axis=0)
                 for h,name in enumerate(('energy','curvature','material')):
                     if err[h]>op['leeway'][h]:why.append(name)
+                if any(y['gram']>x['gram']+.0008 for x,y in zip(vals,recs)):why.append('fixed_initial_gram')
                 if merit>=best-op['gain']:why.append('objective')
                 checks=[]
                 for ii,(f,base,t) in enumerate(zip(stages,PP,cur)):
@@ -144,12 +145,20 @@ def main():
         for j in range(1,17):
             F=source(m,j,lev,parent,folder);st=fit.Frame(F,m,j,e,op);st.calibration(v)
             rec,_,Y,fields,q=st.read(C,fixed=float(spl(j/16)))
+            G0=previous.horizontal.fitting.shifted_reference(m,j)
+            ratios,ev=np.linalg.eigh(st.white@Y['G']@st.white.transpose(0,2,1))
+            ri,rk=np.unravel_index(abs(ratios-1).argmax(),ratios.shape)
+            ray=st.white[ri].T@ev[ri,:,rk];_,fg,_=st.b.site(ri)
+            cov=2*(ray@Y['T'][ri]@e)*(fg[:-1]@(ray@F['T'][ri]))
+            rec['material_extreme']=dict(x=float(m.d['x'][ri]),u=float((m.d['u'][ri]-j*2*np.pi/64)%(2*np.pi)),
+                         z=float(Y['X'][ri,2]),N=Y['N'][ri].tolist(),values=ratios[ri].tolist(),reference_ray=ray.tolist(),
+                         min_eigen=float(ratios[:,0].min()),max_eigen=float(ratios[:,1].max()),raw_shape_gradient_norm=float(np.linalg.norm(cov)))
             sub=previous.horizontal.fitting.invariants(m,F,fields[0],fields[1],j)
             co=previous.horizontal.sampled_contacts(st,Y,hard[j],op['held_contacts'],9338+j)
             if j in op['keep']:
                 U,L,pot,stream,flux=fields
                 np.savez_compressed(out/f'angular-scalar-world-{lev}-{j}.npz',X=Y['X'],T=Y['T'],G=Y['G'],N=Y['N'],K=Y['K'],II=Y['II'],
-                    upper=U,lower=L,primal=pot,stream=stream,flux=flux,hard_trace=F['hard_trace'],
+                    upper=U,lower=L,primal=pot,stream=stream,flux=flux,hard_trace=F['hard_trace'],reference_G=G0,
                     **{key:m.d[key] for key in ('x','u','weights','area','triangle','gradient','radial_grid','barycentric')})
             if lev=='fine' and j in (8,16):
                 ix=np.unique(np.r_[np.max(abs(Y['K']),axis=1).argmax(),np.linspace(3,len(m.w)-5,13,dtype=int)])
