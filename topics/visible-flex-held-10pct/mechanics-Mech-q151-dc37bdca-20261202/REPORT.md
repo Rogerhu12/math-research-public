@@ -640,7 +640,7 @@ M7→M9的30°、45°折点幅值差<.08%，折点厚度却差约35%。增广24�
 
 K65/M9增广空间内，90°、.005 mm的局部幅反力极小仍为+7.53033 µN。更薄时，30°、45°、90°在各自厚度的三个定幅截面上均依次测得正、负、正的幅反力。30°、.00365 mm的两处反力换号区间尚待接到实际井、鞍。[三个方位的原幅值、两源反力及60°对照](notes/section11_sources_4f20805d.md#定幅截面与位移空间的对照)
 
-90°的K65/M9增广空间中，两源局部折点位于 $h=.00226361$ mm、$C=7.55584$ mm，厚度的线性分辨区间为.00226259–.00226464 mm。所问.1–.8 mm壁厚相当于这个有限空间局部中心的44.2–353倍。[中心和误差估计](results/runs/47510675329/extension-1-a90-read-original-G3-G5-coupled-fold-centers-and-resolution/output/measured_90deg_coupled_fold.json)
+90°的K65/M9增广空间中，两源局部折点位于 $h=.00226361$ mm、$C=7.55584$ mm，厚度的线性分辨区间为.00226259–.00226464 mm。所问.1–.8 mm壁厚相当于该局部中心的44.2–353倍。45°增广空间的同场两源折点中心为 $h=.00304749$ mm、$C=7.36955$ mm，厚度线性分辨区间.00304536–.00304962 mm。两例均待厚侧／薄侧和相邻位移空间核验。[45°同场折点](results/source_receipts/a45_measured_coupled_finite_space_fold_center_4f20805d.json) [中心和误差估计](results/runs/47510675329/extension-1-a90-read-original-G3-G5-coupled-fold-centers-and-resolution/output/measured_90deg_coupled_fold.json)
 
 同为90°、.00218 mm，周向从M9加至M11后，旧鞍、中间场、井在780个新增方向上的余力均超过原驻点门槛。在旧井的同一幅值8.052866 mm重新松弛，M9→M11总能差.877%，膜能差15.01%，中／外／内绝峰差15.49%／4.96%／2.51%。M11两实截面在幅7.571155–8.052866 mm夹住由负转正的幅反力，本级井鞍能差仍待两根。[相邻周向空间的实场](results/runs/47517057903/extension-1-a90-read-original-M11-material-force-sections-and-matrix-checkpoints/output/M11_original_pair_and_checkpoint_readback.json)
 
