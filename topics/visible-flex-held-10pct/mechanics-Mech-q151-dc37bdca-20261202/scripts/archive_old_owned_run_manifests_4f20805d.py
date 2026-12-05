@@ -268,7 +268,7 @@ def compact_publication(task, root, source, receipts):
     staged = git(root, "write-tree").decode().strip()
     after = sum(item["bytes"] for item in tree(root, staged, relative).values())
     print(json.dumps(dict(archived_manifests=len(remove), tracked_before=before, tracked_after=after)))
-    if after > 200000000:
+    if after >= 200000000:
         raise RuntimeError("Receipt retained in the uploaded numerical artifact. More reversible room is required.")
 
 def main():
