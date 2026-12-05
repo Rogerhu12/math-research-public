@@ -2,6 +2,9 @@
 
 ## 最新完整实物与精度范围
 
+- [两真弯肘运动的连续全管与双位移](./results/R938-two-rolling-rigid-elbows-preserve-the-complete-local-intrinsic-geometry-of-a-thick-sphere-during-a-large-motion.md)给 reach $\ge1$、$D_0<9.92$、同末 $\delta_{\rm mat}>3.00$、$\delta_E>.45$。每点邻域等距、全部局部曲率分布与面积元相同；只标两极仍由完整极距差 $>.40$ 强迫误差 $>.042$。[三组原始完整运动](./notes/2026-12-05-47455674532-two-rigid-elbows-preserve-every-local-metric-through-a-large-rolling-sphere-motion.md) 与 [首个真正修改两臂、中央和两材料标的运动](./notes/2026-12-05-47456538236-the-first-joint-elbow-deformation-moves-the-middle-and-both-arms-but-retains-a-large-common-metric-error.md)。后者两独立网同一全张量误差 $.932685/.932417$，实形移动最高 $.00366$。
+- [474546 固定整个两极帽的三组新运动](./notes/2026-12-05-47454653437-carrying-both-entire-caps-preserves-their-shape-but-the-negative-annuli-exchange-curvature-with-the-middle.md)各有正宽收缩走廊，两独立负曲率环带的总负曲率随时相改变，排其全局精确等距；本门未定量排一次百万分之一。
+
 - 12月5日 [全球面内在球面积阻断](results/R938-intrinsic-ball-areas-exclude-every-registration-of-the-balanced-bent-sphere-movie-at-one-part-per-million.md)：原两端固定物像在任何重标/参考下误差 $>.00039$。[474524 的逐点等面积球面与联合真步](notes/2026-12-05-47452429078-a-grounded-area-map-matches-the-full-sphere-density-and-the-first-joint-world-step-is-rejected.md)：九时相两个独立物料网 $.45005/.45009$，首次实步六幅全拒。
 
 - [474506 整个转角区间的厚闭球、两真极度量及三个整体不变量](results/R938-a-closed-bent-sphere-preserves-two-polar-metrics-area-and-the-complete-minimizing-pole-distance-through-a-thick-large-motion.md)。1536/1536 有向格给全部时刻 reach $\geq .68$、初径小于 $6.64843$；同一末态 $\delta_{\rm mat}>2.17958,\ \delta_E>.56946$。原材料外经线长仍变，故需要新的全形/标修正。
