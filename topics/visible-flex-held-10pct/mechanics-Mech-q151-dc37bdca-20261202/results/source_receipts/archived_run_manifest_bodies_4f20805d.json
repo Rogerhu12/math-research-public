@@ -6629,6 +6629,14 @@
       "producer_script": "read_H010_actual_out165_through_last_original_control_4f20805d.py"
     },
     {
+      "path": "results/runs/47543295868/extension-1-H020-fixed-half0-complete-natural-midpoint-complement-and-source-response/run.json",
+      "bytes": 9269,
+      "sha256": "1d30eef0213dc6dc7f825a10b08a3e1867fb26428ad09635c91de1804692b376",
+      "git_blob": "0165c124445f6c3acc83ebdaf0c76ba0af0db11d",
+      "source_commit": "4732c7b189cfbbf64ee3cb607d54bc623a5667ad",
+      "producer_script": "H020_fixed_half_zero_complete_phase_midpoint_section_4f20805d.py"
+    },
+    {
       "path": "results/runs/47543295868/extension-1-H080-original-73-control-amplitude-energy-torque-strain-plots/run.json",
       "bytes": 2328,
       "sha256": "3999e9c8ba094c3dfde13b029c4520247c3c034d5d7891db3cec1a580b24e75d",

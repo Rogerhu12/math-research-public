@@ -1,0 +1,8 @@
+{
+  "source_commit": "4732c7b189cfbbf64ee3cb607d54bc623a5667ad",
+  "retained_current_manifest": "results/runs/47504220341/extension-1-H080-five-half-fields-short-G3-search-on-actual-material-axes/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 9269,
+  "tracked_directory_before_bytes": 199505599,
+  "registry_sha256": "32b3ef12c2e2ec7dad07c87a74c109eb8aacca08c826f48caa776136c05c74eb"
+}
