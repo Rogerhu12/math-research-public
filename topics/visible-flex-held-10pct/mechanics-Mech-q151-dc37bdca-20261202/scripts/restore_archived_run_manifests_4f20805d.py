@@ -21,6 +21,8 @@ def main():
         ("archived_prior_boundary_replay_receipts_4f20805d.json", "q151-exact-git-boundary-replay-v1", "receipt.json"),
         ("archived_prior_cache_and_closed_point_diagnostics_4f20805d.json", "q151-exact-git-superseded-cache-and-accepted-progress-v1", "prior_case_diagnostic"),
         ("archived_completed_contact_details_with_retained_summaries_4f20805d.json", "q151-exact-git-completed-contact-details-v1", "completed_contact_detail"),
+        ("archived_superseded_positive_contact_spectra_4f20805d.json", "q151-exact-git-superseded-positive-contact-spectra-v1", "earlier_positive_spectrum"),
+        ("archived_completed_L2_amplitude_path_summaries_4f20805d.json", "q151-exact-git-finished-L2-path-summaries-v1", "finished_L2_path_summary"),
         ("archived_retired_work_diagnostics_4f20805d.json", "q151-exact-git-retired-work-diagnostics-v1", "retired_working_check"),
         ("archived_retired_held_point_spectra_4f20805d.json", "q151-exact-git-retired-contact-spectra-v1", "retired_held_spectrum"),
         ("archived_prior_phase_summaries_4f20805d.json", "q151-exact-git-prior-measured-phase-summaries-v1", "path_summary.json"),
@@ -86,6 +88,21 @@ def main():
                     and parts[3].startswith("extension-1-contact-") and name.name == "same_field.json")
                 or (case_output and parts[5:] == ("points", "D150_h060-a90-i00",
                                                   "corrector_resume_cache_use.json")))
+        if member == "earlier_positive_spectrum":
+            parts = name.parts
+            case_output = (len(parts) >= 6 and parts[:2] == ("results", "runs")
+                           and parts[2].isdigit() and int(parts[2]) <= 47501539093
+                           and parts[3].startswith("extension-1-contact-") and parts[4] == "output")
+            direct_names = ("compliant_spectrum.json", "thin_fixed_peak_spectrum.json",
+                            "current_soft_spectrum.json", "spectrum.json")
+            matches = case_output and ((len(parts) == 6 and name.name in direct_names)
+                                       or parts[5:] == ("field", "spectrum.json"))
+        if member == "finished_L2_path_summary":
+            parts = name.parts
+            matches = (len(parts) == 6 and parts[:2] == ("results", "runs")
+                       and parts[2].isdigit() and 47156224346 <= int(parts[2]) <= 47249054908
+                       and parts[3].startswith(("extension-1-D150-", "extension-1-H150-"))
+                       and parts[4:] == ("output", "path_summary.json"))
         if member == "retired_held_spectrum":
             parts = name.parts
             in_case = (len(parts) >= 6 and parts[:2] == ("results", "runs") and parts[2].isdigit()
@@ -200,8 +217,8 @@ def main():
         restored_summaries += sum(member == "ritz_summary.json" for _, member in items)
         restored_history_records += sum(member in ("restoration.json", "receipt.json") for _, member in items)
         restored_prior_diagnostics += sum(member in ("prior_case_diagnostic", "accepted_phase_search", "retired_working_check") for _, member in items)
-        restored_phase_summaries += sum(member == "path_summary.json" for _, member in items)
-        restored_held_spectra += sum(member == "retired_held_spectrum" for _, member in items)
+        restored_phase_summaries += sum(member in ("path_summary.json", "finished_L2_path_summary") for _, member in items)
+        restored_held_spectra += sum(member in ("retired_held_spectrum", "earlier_positive_spectrum") for _, member in items)
         restored_contact_details += sum(member == "completed_contact_detail" for _, member in items)
     print(json.dumps(dict(restored_original_manifest_bodies=restored - restored_progress - restored_indexes - restored_summaries - restored_history_records - restored_prior_diagnostics - restored_phase_summaries - restored_contact_details - restored_held_spectra,
                           restored_retired_held_point_spectra=restored_held_spectra,

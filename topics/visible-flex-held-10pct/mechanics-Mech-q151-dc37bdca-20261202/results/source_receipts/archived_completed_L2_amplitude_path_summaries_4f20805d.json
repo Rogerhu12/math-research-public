@@ -1,0 +1,707 @@
+{
+  "schema": "q151-exact-git-finished-L2-path-summaries-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "8eafa69fd47aa81819febda8054ea91b8a5879c5",
+  "producer_manifest_commit": "2f33f2a00a4253b5d1105185a248523ea8d9815e",
+  "scope": "Completed L2 prescribed-amplitude segments only. Every recorded coefficient x_sha256 equals the retained engineering CSV for the same body, angle and station. Every listed point_result.json remains available at its original path; the first and last point documents of each segment were also checked against the member SHA256 recorded by the producer. Each original summary records the individual point hashes, numerical field archive pointers and acceptance separately. No point document, curve, ZIP coefficient, spectrum or active branch is removed. Producer run.json may exceed the transfer limit and is identified by Git blob and bytes only.",
+  "retained_csvs": {
+    "D150_h060": {
+      "path": "results/D150_h060_L2_125_own_zero_endpoints_4f20805d.csv",
+      "sha256": "58a66787320dcb6ed0133f9201e41b06de1e78dd660453d6fff8be6b103e238d",
+      "bytes": 63732,
+      "git_blob": "56830eeac13683525b382e09870fba297085b5bf"
+    },
+    "H150_h010": {
+      "path": "results/H150_h010_L2_125_actual_zero_connections_4f20805d.csv",
+      "sha256": "43b2fea587012011591f285f89917d6da712e6885f58d94836887e1ce1b3ff28",
+      "bytes": 66302,
+      "git_blob": "8aece953451e29ef71395516944fb8770fdeb914"
+    },
+    "H150_h020": {
+      "path": "results/H150_h020_L2_125_actual_zero_connections_4f20805d.csv",
+      "sha256": "eb21773f1239f0d897b13cad9931f04fc465e17fb9049219f344358dd522712e",
+      "bytes": 65881,
+      "git_blob": "ba3f560cb1141648dfe82cf69d59fa9dd639ee9a"
+    },
+    "H150_h040": {
+      "path": "results/H150_h040_L2_125_actual_zero_connections_4f20805d.csv",
+      "sha256": "2d2faf1ac49a2ccadb37a23c7a5e0484a5d52a06952b1c3c7bd540470b562ec9",
+      "bytes": 65177,
+      "git_blob": "20313dfabe23cbd2b69b67b60ce89bae5404804c"
+    },
+    "H150_h080": {
+      "path": "results/H150_h080_L2_125_actual_zero_connections_4f20805d.csv",
+      "sha256": "f5f43d4e7bae7ad4d6b2c4e3e75746ae0260191c3f26e26a88fb5f03a7940e0a",
+      "bytes": 64706,
+      "git_blob": "808d6bd9676cb3302a3b44c0adda1c76c659d32a"
+    }
+  },
+  "files": [
+    {
+      "path": "results/runs/47156224346/extension-1-D150-L2-actual-amplitude-five-angles-i1-to3/output/path_summary.json",
+      "bytes": 12036,
+      "git_blob": "782b036b35b1a420c1e7a15f91cb5dd20f8a0bdf",
+      "sha256": "c016c609cac46f80808ab73497dcf39ad965d5ab6d895225d383e45406de6d01",
+      "accepted_states": 15,
+      "retained_fields": {
+        "D150_h060/a0": [
+          1,
+          3
+        ],
+        "D150_h060/a30": [
+          1,
+          3
+        ],
+        "D150_h060/a45": [
+          1,
+          3
+        ],
+        "D150_h060/a60": [
+          1,
+          3
+        ],
+        "D150_h060/a90": [
+          1,
+          3
+        ]
+      },
+      "producer_run_manifest": {
+        "bytes": 50873,
+        "git_blob": "3d871d5345d97ffde67e139dfe06b1d28b988bf3"
+      },
+      "checked_boundary_point_results": [
+        {
+          "point": "points/D150_h060-a0-i01/point_result.json",
+          "bytes": 7786,
+          "git_blob": "358b4e72f6ff6087a4579ac4901b7022778fd03d",
+          "sha256": "f6ba57a5f3b32a985187e671d5939590383622e2a346b8a2e7b1d4054ebdc0fb",
+          "x_sha256": "f0ee7d2889324f58991926ed60776e6ffe169d01fd519530abd739e46d79a94a"
+        },
+        {
+          "point": "points/D150_h060-a90-i03/point_result.json",
+          "bytes": 7860,
+          "git_blob": "ba864a6681549f9f6d3ff99227e6a790b3411b6b",
+          "sha256": "5e4f1cc08b406d616fed98f62d168776aab24a2b79aea23e98b1da06145f8ce3",
+          "x_sha256": "91a8e8c9ac33b8fa66af392db259efe2eea9e18608420da4efb91d67b104c333"
+        }
+      ]
+    },
+    {
+      "path": "results/runs/47170403207/extension-1-D150-L2-actual-positive-i4-to23-a0-a30-a45/output/path_summary.json",
+      "bytes": 47306,
+      "git_blob": "87ac65c7430a75b96ff76613c5043dc77fa7d623",
+      "sha256": "5f816ee2f43799d77c639b94cd3f51f8fe7a54565fa2f37d21a7a2a2d10eaf57",
+      "accepted_states": 60,
+      "retained_fields": {
+        "D150_h060/a0": [
+          4,
+          23
+        ],
+        "D150_h060/a30": [
+          4,
+          23
+        ],
+        "D150_h060/a45": [
+          4,
+          23
+        ]
+      },
+      "producer_run_manifest": {
+        "bytes": 261592,
+        "git_blob": "c29c64f22918c223181109b1c9c6052c26911d89"
+      },
+      "checked_boundary_point_results": [
+        {
+          "point": "points/D150_h060-a0-i04/point_result.json",
+          "bytes": 7838,
+          "git_blob": "1ab2a3115602b548e803fe40ddd680b09471f4a5",
+          "sha256": "5999b07a355ffbe59c2b311ffd2d24027d6b3475da1a17ca82e1787aaa054bea",
+          "x_sha256": "57034daa10d995766e67591201c83f8faaa8a42cd344c313fda7f2ec8c530bd3"
+        },
+        {
+          "point": "points/D150_h060-a45-i23/point_result.json",
+          "bytes": 7870,
+          "git_blob": "5e9f659ddd735dd1ee245738732cfc1360af7b77",
+          "sha256": "3d0e80ea57bdabd21bee515bda911a93d8c9d21aa2048f9b95323e5136c0a1a9",
+          "x_sha256": "6cb092ae37b7a26f7168a9d0d40fea72560838f3bdc6ed7609eabc904774be76"
+        }
+      ]
+    },
+    {
+      "path": "results/runs/47170403207/extension-1-D150-L2-actual-positive-i4-to23-a60-a90/output/path_summary.json",
+      "bytes": 31673,
+      "git_blob": "d888ba4486f24bdee222b6d40df9f1279cc223c2",
+      "sha256": "79fc0623ecbb04cd433f9eef3b846ae1101f7fa5d87c72073f415b8125b43ba5",
+      "accepted_states": 40,
+      "retained_fields": {
+        "D150_h060/a60": [
+          4,
+          23
+        ],
+        "D150_h060/a90": [
+          4,
+          23
+        ]
+      },
+      "producer_run_manifest": {
+        "bytes": 175271,
+        "git_blob": "8cbee5e682a78f7f5ce2e17430550ec50d4c466a"
+      },
+      "checked_boundary_point_results": [
+        {
+          "point": "points/D150_h060-a60-i04/point_result.json",
+          "bytes": 7823,
+          "git_blob": "0d2c7399964ecdc4bb18a8d5b3002423401bc622",
+          "sha256": "0c7f72c9db56f97b15865f688c6fc10a7612b3944fe6c13874ae2d5ee109f69d",
+          "x_sha256": "8e5d698abfd0d687d9c2ed36f1aaddbb1e587d6184c7f53dd5ec04aa343f6e06"
+        },
+        {
+          "point": "points/D150_h060-a90-i23/point_result.json",
+          "bytes": 7898,
+          "git_blob": "97d7b05decfc922dee7add7c0b8710ea56ae61bd",
+          "sha256": "7ade45cbc96cd62bb8e8338b968887f13f1cd37b1f3a2b2e1133f3012a2d58f9",
+          "x_sha256": "316df8520d8cd2e89690d2d050443c4c042187049d9a0ba9fdc3fc906ad9b908"
+        }
+      ]
+    },
+    {
+      "path": "results/runs/47191054342/extension-1-H150-four-L2-actual-i1-budget-fields-to-i2/output/path_summary.json",
+      "bytes": 31644,
+      "git_blob": "7533e52f814701d596e7f2989ecfa6f1a8bb7079",
+      "sha256": "89a8d0eb47e452c32ceb41f05bc164322cfe82e1d4acfb5b7679720aaa6662ee",
+      "accepted_states": 40,
+      "retained_fields": {
+        "H150_h010/a0": [
+          1,
+          2
+        ],
+        "H150_h010/a30": [
+          1,
+          2
+        ],
+        "H150_h020/a0": [
+          1,
+          2
+        ],
+        "H150_h020/a30": [
+          1,
+          2
+        ],
+        "H150_h020/a45": [
+          1,
+          2
+        ],
+        "H150_h020/a90": [
+          1,
+          2
+        ],
+        "H150_h040/a0": [
+          1,
+          2
+        ],
+        "H150_h040/a30": [
+          1,
+          2
+        ],
+        "H150_h040/a45": [
+          1,
+          2
+        ],
+        "H150_h040/a60": [
+          1,
+          2
+        ],
+        "H150_h040/a90": [
+          1,
+          2
+        ],
+        "H150_h080/a0": [
+          1,
+          2
+        ],
+        "H150_h080/a30": [
+          1,
+          2
+        ],
+        "H150_h080/a45": [
+          1,
+          2
+        ],
+        "H150_h080/a60": [
+          1,
+          2
+        ],
+        "H150_h080/a90": [
+          1,
+          2
+        ],
+        "H150_h010/a45": [
+          1,
+          2
+        ],
+        "H150_h010/a60": [
+          1,
+          2
+        ],
+        "H150_h010/a90": [
+          1,
+          2
+        ],
+        "H150_h020/a60": [
+          1,
+          2
+        ]
+      },
+      "producer_run_manifest": {
+        "bytes": 136142,
+        "git_blob": "a9f287a56bcc5bf2d2e83941e7489348777f4968"
+      },
+      "checked_boundary_point_results": [
+        {
+          "point": "points/H150_h010-a0-i01/point_result.json",
+          "bytes": 7707,
+          "git_blob": "22ea74bb7585b45dbe0b4f70e4dbdc9af6c13174",
+          "sha256": "a0bbf29b823ab324416e3520f1716f3d19833a6722a6b96236964bfe41286568",
+          "x_sha256": "aaf28212d8518d144fcf0b1e69c723f713201cecfb6b326a42dbf4c51e24516c"
+        },
+        {
+          "point": "points/H150_h020-a60-i02/point_result.json",
+          "bytes": 7834,
+          "git_blob": "83171fd044bf571bd0abf313c4b87a6ceb878a95",
+          "sha256": "fbd9e6b78590685db5d50bd62c5628d3effc1f918d00dcf163704740755135ec",
+          "x_sha256": "d2545373fe0f1ae3ce9976fe9843bbd2071d006010c06df9c6affb4b56e7e81f"
+        }
+      ]
+    },
+    {
+      "path": "results/runs/47191054342/extension-1-H150-h010-actual-L2-positive-i3-to12/output/path_summary.json",
+      "bytes": 15940,
+      "git_blob": "c2a83a9ee39a0bbcd0321dbc62f195db7632bbf4",
+      "sha256": "74e94e0d8e60fa992722e7a04ae977a1dbbc03fc7e1b26ba6f945b76d0caa6dd",
+      "accepted_states": 20,
+      "retained_fields": {
+        "H150_h010/a0": [
+          3,
+          12
+        ],
+        "H150_h010/a30": [
+          3,
+          12
+        ]
+      },
+      "producer_run_manifest": {
+        "bytes": 88764,
+        "git_blob": "bc2c9cb6e06d473b9a47a72eb3b8774c0cbfa710"
+      },
+      "checked_boundary_point_results": [
+        {
+          "point": "points/H150_h010-a0-i03/point_result.json",
+          "bytes": 7819,
+          "git_blob": "9b92e6027fbdd763d84444fbedb9131c5927b487",
+          "sha256": "7a0a2a6eaa42767531d62431fec088218f8d63a08ef7232d297a3df143d029b3",
+          "x_sha256": "8a7dcd1fc05f93fc7e779b47f1f97c9296348d47da80674a000583f9afafa8ce"
+        },
+        {
+          "point": "points/H150_h010-a30-i12/point_result.json",
+          "bytes": 7867,
+          "git_blob": "b61d4d085257f0809b11180f6c9c27326264ea8f",
+          "sha256": "3a1cb722260590bf8f4f59cbb19a747f5d729cddb2ae5ee3f2e23369e2f4dbd8",
+          "x_sha256": "ecc8078440fe1ef99a0b42e9a3708678884b46fb87a48915ef442606be15d517"
+        }
+      ]
+    },
+    {
+      "path": "results/runs/47191054342/extension-1-H150-h020-actual-L2-positive-i3-to12/output/path_summary.json",
+      "bytes": 31637,
+      "git_blob": "45a6c2efd23975da18b8a3d1a60ee702545e4cfd",
+      "sha256": "7221f1ff966b52a37bcf2afcb802787155d60c2379d9bda7c5efcc5543b15009",
+      "accepted_states": 40,
+      "retained_fields": {
+        "H150_h020/a0": [
+          3,
+          12
+        ],
+        "H150_h020/a30": [
+          3,
+          12
+        ],
+        "H150_h020/a45": [
+          3,
+          12
+        ],
+        "H150_h020/a90": [
+          3,
+          12
+        ]
+      },
+      "producer_run_manifest": {
+        "bytes": 175199,
+        "git_blob": "01831796f6aee119c7ee7692b98566246ee6132e"
+      },
+      "checked_boundary_point_results": [
+        {
+          "point": "points/H150_h020-a0-i03/point_result.json",
+          "bytes": 7889,
+          "git_blob": "21a28599b337244cbd5a53dd752a198514969732",
+          "sha256": "bc39c654043a645ce031a10ac0ccfaf8b69788f5b56f23e7e327c8117a06a22f",
+          "x_sha256": "5e5c4d08bc1ec4141d0d32f5da591a3ec6c229fbaff26c057ea27caf6d934e97"
+        },
+        {
+          "point": "points/H150_h020-a90-i12/point_result.json",
+          "bytes": 7882,
+          "git_blob": "541c16870ab4b609ea1f3884ee9cdef0155d1d0c",
+          "sha256": "eb5a4fcf180a704d322ff4ba7b0b755c2a5c8eb41aff972938b8df2080747f05",
+          "x_sha256": "95c16de5f0aa214b280543948f740b65df717ce090cd4ed178eff82b3b927afc"
+        }
+      ]
+    },
+    {
+      "path": "results/runs/47191054342/extension-1-H150-h040_h080-actual-L2-positive-i3-to8/output/path_summary.json",
+      "bytes": 47325,
+      "git_blob": "d9a3e50b629df255d3a03df1dc9347e650e509c5",
+      "sha256": "7d738ac623b502d6526a605125721e014f89cb975d652f3f50a000040bf78d73",
+      "accepted_states": 60,
+      "retained_fields": {
+        "H150_h040/a0": [
+          3,
+          8
+        ],
+        "H150_h040/a30": [
+          3,
+          8
+        ],
+        "H150_h040/a45": [
+          3,
+          8
+        ],
+        "H150_h040/a60": [
+          3,
+          8
+        ],
+        "H150_h040/a90": [
+          3,
+          8
+        ],
+        "H150_h080/a0": [
+          3,
+          8
+        ],
+        "H150_h080/a30": [
+          3,
+          8
+        ],
+        "H150_h080/a45": [
+          3,
+          8
+        ],
+        "H150_h080/a60": [
+          3,
+          8
+        ],
+        "H150_h080/a90": [
+          3,
+          8
+        ]
+      },
+      "producer_run_manifest": {
+        "bytes": 261627,
+        "git_blob": "625ea2a96dbe461a4cad1d3cf8a32001e0df9033"
+      },
+      "checked_boundary_point_results": [
+        {
+          "point": "points/H150_h040-a0-i03/point_result.json",
+          "bytes": 7856,
+          "git_blob": "72c53926868ec8104814203e51d6ac3b8f8630d8",
+          "sha256": "391486bcfaeef7c25c22d59840520e94de35929d372f82a6be0c5a368519d856",
+          "x_sha256": "1e5054c0386b84f3aea96cef8f7a3c9b8c641471b96577ab4599c8e2d3178322"
+        },
+        {
+          "point": "points/H150_h080-a90-i08/point_result.json",
+          "bytes": 7830,
+          "git_blob": "92cf2f3e1f7a88d6811a51c407121df3b95012c8",
+          "sha256": "eabda070f13e6c4adbfcd78a4feb3fc97e29db08417bc321b05047a5bc2075f2",
+          "x_sha256": "0b216b8c7aed4edca5b52326b28bf8aecaebf86c6cfe2cbfdf04ad145bf6fbdc"
+        }
+      ]
+    },
+    {
+      "path": "results/runs/47213375578/extension-1-H150-h010-actual-restored-angles-i3-to12/output/path_summary.json",
+      "bytes": 23823,
+      "git_blob": "e3c5656913672048629851dad576a2927a6d9c94",
+      "sha256": "80d90da1f882b3b2df1d56556acc9546d6f9f2528793fb76ccdec0f53259b8ea",
+      "accepted_states": 30,
+      "retained_fields": {
+        "H150_h010/a45": [
+          3,
+          12
+        ],
+        "H150_h010/a60": [
+          3,
+          12
+        ],
+        "H150_h010/a90": [
+          3,
+          12
+        ]
+      },
+      "producer_run_manifest": {
+        "bytes": 132069,
+        "git_blob": "d5dde7274220d7283249ec70a2eb05e6addc534b"
+      },
+      "checked_boundary_point_results": [
+        {
+          "point": "points/H150_h010-a45-i03/point_result.json",
+          "bytes": 7851,
+          "git_blob": "ab4ccb3eaf5a1aeee68a6369463ce20884acab42",
+          "sha256": "c0c2ce5fd069f0a02bb52e1bb1db3e92826520d97dcd447595034e658c7d4110",
+          "x_sha256": "1ff101f9c788a79a4272cae9007bc5374058f9b3ad7747162820810f4cabae1f"
+        },
+        {
+          "point": "points/H150_h010-a90-i12/point_result.json",
+          "bytes": 7900,
+          "git_blob": "304421cd912546c2e15812fec6d7d9d33b9c2eb4",
+          "sha256": "f41b0dc12e387b8d6e1dfb032f022e9ef18ec5f47c23a08bc902689da42e06eb",
+          "x_sha256": "6502937aeb0769f10da8f0d27cc5a03fb6a80d31b75c2cfa3699209a59aa5e73"
+        }
+      ]
+    },
+    {
+      "path": "results/runs/47213375578/extension-1-H150-h020-actual-restored-angles-i3-to12/output/path_summary.json",
+      "bytes": 8123,
+      "git_blob": "773786ffb3406107c820e5897042a58a19283e91",
+      "sha256": "8192564518d172f53cfd91d6c339f66974bdd5e2d9b9faeaaf3f99a54623e428",
+      "accepted_states": 10,
+      "retained_fields": {
+        "H150_h020/a60": [
+          3,
+          12
+        ]
+      },
+      "producer_run_manifest": {
+        "bytes": 45628,
+        "git_blob": "9cf10029baa5f4bfbb6894189c62399c17a7c779"
+      },
+      "checked_boundary_point_results": [
+        {
+          "point": "points/H150_h020-a60-i03/point_result.json",
+          "bytes": 7824,
+          "git_blob": "65a479c48374b40da6795a80aaf5f8d8b397d119",
+          "sha256": "d62614bcb6475be870d6d66feb3dc83aabdd857bd6298732cbf4fbe54c8979f2",
+          "x_sha256": "6a248161de60467b3d795f4c576521fa05b5b3e6768a4b9cc5bbd403fe3af7ee"
+        },
+        {
+          "point": "points/H150_h020-a60-i12/point_result.json",
+          "bytes": 7860,
+          "git_blob": "7a7721eb72dcdf05712a4953665f51c68780c295",
+          "sha256": "fc4b6b264092f6ccb68b323b128777220ffd92540af014b466101f8ec636605c",
+          "x_sha256": "6c169e0fec92ef4831bd13190cb41a522f00627c982d6a79cd87e21639d899bc"
+        }
+      ]
+    },
+    {
+      "path": "results/runs/47232027285/extension-1-H150-h020-five-actual-positive-paths-i13-to23/output/path_summary.json",
+      "bytes": 43415,
+      "git_blob": "6b413f46d87ba86c79f9b01bf34352e37608929e",
+      "sha256": "625bb0a7e945b3cdb78e513e5c7f5bafd686c4f27123b9cd96f0089297a062ec",
+      "accepted_states": 55,
+      "retained_fields": {
+        "H150_h020/a0": [
+          13,
+          23
+        ],
+        "H150_h020/a30": [
+          13,
+          23
+        ],
+        "H150_h020/a45": [
+          13,
+          23
+        ],
+        "H150_h020/a60": [
+          13,
+          23
+        ],
+        "H150_h020/a90": [
+          13,
+          23
+        ]
+      },
+      "producer_run_manifest": {
+        "bytes": 240051,
+        "git_blob": "3b462d31186ae600273f90cb02baa24c72c0058a"
+      },
+      "checked_boundary_point_results": [
+        {
+          "point": "points/H150_h020-a0-i13/point_result.json",
+          "bytes": 7916,
+          "git_blob": "e981cddfd233bc0776acc12bd8e2fca8b6587442",
+          "sha256": "c574bb698c06e1f269891415e852ac0d0508f2c9131d161dd1c2c8d7b9dd7d30",
+          "x_sha256": "574f7998ef0f1f2db34a112ab0a24bb8faca716d6a014a4a1aae43efc6f2b407"
+        },
+        {
+          "point": "points/H150_h020-a90-i23/point_result.json",
+          "bytes": 7906,
+          "git_blob": "0ef1512d011d9d33bdc22f0834d81cb493aa3f22",
+          "sha256": "03eda2e4924dba34cb17f11d8781caff94c983b392b4ab0b7f08a412b2f43f0d",
+          "x_sha256": "44702a985e2ddf16e823b5e4e3dfef94379d633962c50da20b044d748dcbb1d8"
+        }
+      ]
+    },
+    {
+      "path": "results/runs/47249054908/extension-1-H150-h040-a0-a30-a45-actual-i09-to23/output/path_summary.json",
+      "bytes": 35550,
+      "git_blob": "f4e1f23ff4c4747f9381dd3914180da657192698",
+      "sha256": "423b3f73d90e5be76de68bfb33eba6733c5d57649009182294730667951bf1b1",
+      "accepted_states": 45,
+      "retained_fields": {
+        "H150_h040/a0": [
+          9,
+          23
+        ],
+        "H150_h040/a30": [
+          9,
+          23
+        ],
+        "H150_h040/a45": [
+          9,
+          23
+        ]
+      },
+      "producer_run_manifest": {
+        "bytes": 196922,
+        "git_blob": "b1cdca62f913428c48c774d0e7eea94fad19d275"
+      },
+      "checked_boundary_point_results": [
+        {
+          "point": "points/H150_h040-a0-i09/point_result.json",
+          "bytes": 7896,
+          "git_blob": "388e09caba73d5b9d35ede189cdb47c8641cf287",
+          "sha256": "7eccaab049fe2adb618240e452d867f6a11f27f73941038c727fae3fcf38f7c2",
+          "x_sha256": "ebd4d4eb615a861fe72477fff00184f243642c56c63466e538852291131a66fc"
+        },
+        {
+          "point": "points/H150_h040-a45-i23/point_result.json",
+          "bytes": 7872,
+          "git_blob": "0dd477ba14094232d56b32cc25d3e45384193811",
+          "sha256": "4d17d160fa2feb848f37654466fa38ff3b07bf9fbd393c8e17b99f759c402c28",
+          "x_sha256": "b6020d3a5a041378ac756391984f5d069b5ad8f995886a9f86e85552c9dae2c0"
+        }
+      ]
+    },
+    {
+      "path": "results/runs/47249054908/extension-1-H150-h040-a60-a90-actual-i09-to23/output/path_summary.json",
+      "bytes": 23823,
+      "git_blob": "62d4e4042db91aaf03219b7bbc0e8c97248e7fc2",
+      "sha256": "cb633826e7901f9896aedc2c69056b2995a49142f261b3efff96dd454cb18a42",
+      "accepted_states": 30,
+      "retained_fields": {
+        "H150_h040/a60": [
+          9,
+          23
+        ],
+        "H150_h040/a90": [
+          9,
+          23
+        ]
+      },
+      "producer_run_manifest": {
+        "bytes": 132194,
+        "git_blob": "bf94546bcee101875164ca350c89e6788788c99e"
+      },
+      "checked_boundary_point_results": [
+        {
+          "point": "points/H150_h040-a60-i09/point_result.json",
+          "bytes": 7810,
+          "git_blob": "c36c9d63bfc12ba93c3450a70ebaafe018c69236",
+          "sha256": "5f68ca5729187684504fb2c481a643d14364558285c06861a907df093c7d1b1d",
+          "x_sha256": "49b3ddf36924412b68dda7a49e37f384ddea3741816023e793e0fa1d817b1946"
+        },
+        {
+          "point": "points/H150_h040-a90-i23/point_result.json",
+          "bytes": 7883,
+          "git_blob": "6a501b4bc71702409bd4b037c95785815cdb9f0d",
+          "sha256": "616257681cd8b2935823fdc36146c3e99f7c83037bf82dafd119af98b8b5361c",
+          "x_sha256": "88ffca4cc5ee698a4c6246fd97ec3948a667bb6c2a9e501c9a7e122874cb9b10"
+        }
+      ]
+    },
+    {
+      "path": "results/runs/47249054908/extension-1-H150-h080-a0-a30-a45-actual-i09-to23/output/path_summary.json",
+      "bytes": 35551,
+      "git_blob": "f3d5e6b33d6d270f3305158bc2086f1559da0cca",
+      "sha256": "d91c8e425f526611548d8ede180f4da862744b97d23edd499087c1626d4f43cb",
+      "accepted_states": 45,
+      "retained_fields": {
+        "H150_h080/a0": [
+          9,
+          23
+        ],
+        "H150_h080/a30": [
+          9,
+          23
+        ],
+        "H150_h080/a45": [
+          9,
+          23
+        ]
+      },
+      "producer_run_manifest": {
+        "bytes": 196944,
+        "git_blob": "8b909207daeb0136c63c209abbe6991d15bdb30c"
+      },
+      "checked_boundary_point_results": [
+        {
+          "point": "points/H150_h080-a0-i09/point_result.json",
+          "bytes": 7864,
+          "git_blob": "9bce9dcb735995b798bc9cea29aba8867ad870b3",
+          "sha256": "f54d78f9d0231c16d9f28f571dd70e20566419dbfe2e58b58e2bfc4a434e3884",
+          "x_sha256": "346de0522b9115b4cb1f6f25e9841139c055bee64764ae50a0b912c997da4b37"
+        },
+        {
+          "point": "points/H150_h080-a45-i23/point_result.json",
+          "bytes": 7855,
+          "git_blob": "ca710b200e5014b115a2c0fd589cab8cab08b6ac",
+          "sha256": "591becae2222509562382f798a62697d9d538249acf4d5a3dc9c239b64982fe4",
+          "x_sha256": "9e3fbec7c196a561f146169ca0f1774b27c7fde1115db95b2032f6e13ddae9de"
+        }
+      ]
+    },
+    {
+      "path": "results/runs/47249054908/extension-1-H150-h080-a60-a90-actual-i09-to23/output/path_summary.json",
+      "bytes": 23823,
+      "git_blob": "ff90a8583c9dedeaf7cd1031d412cdfe9eb22fee",
+      "sha256": "fd368ef5273896cb7ab9d7aa0f7de438a35d3d851cec0fa341e6cd2c460c1fc7",
+      "accepted_states": 30,
+      "retained_fields": {
+        "H150_h080/a60": [
+          9,
+          23
+        ],
+        "H150_h080/a90": [
+          9,
+          23
+        ]
+      },
+      "producer_run_manifest": {
+        "bytes": 132194,
+        "git_blob": "857da1854d8db88c3b61f947411035408e2f554c"
+      },
+      "checked_boundary_point_results": [
+        {
+          "point": "points/H150_h080-a60-i09/point_result.json",
+          "bytes": 7803,
+          "git_blob": "c467ea24de76067ba44a0d085874ad100ea86546",
+          "sha256": "e1418aafdbb0c394c77644529abe43b2e5a443d8e5855d0b214fc902189019b7",
+          "x_sha256": "ae58db6473e58287a94d910d5d3bbf8b1839d91c4bfaa02799eb61d99ed82d2e"
+        },
+        {
+          "point": "points/H150_h080-a90-i23/point_result.json",
+          "bytes": 7873,
+          "git_blob": "bccdd6a4b12d125817ddea224806db7884115d67",
+          "sha256": "5bd6a1ec27b2c2cf114aaa4c81bdabe1a5d47b1ec76f4efc7e8e79c7bbcc64d8",
+          "x_sha256": "9438fdd0651d0fd7d7cec27a03e334f58fd9f97896f24754b61f9fcdb1f16d0c"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1558 @@
+{
+  "schema": "q151-exact-git-superseded-positive-contact-spectra-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "8eafa69fd47aa81819febda8054ea91b8a5879c5",
+  "scope": "Earlier held-point discretizations superseded at the same load by subsequent physical fields. Every original ZIP member matches the complete retained Git blob. Its sorted spectrum and contact/gradient tests remain recoverable at the original path. The original finite-space inertia, weakest-mode checks, and contact calibration stay explicitly readable per field; no conclusion is extended to another field. Current first-cycle fields, unresolved fields and active reference parents are excluded.",
+  "producer_manifests": {
+    "results/runs/47136847566/extension-1-contact-H080-compliant-free-270-source-and-actual-K24-pair": {
+      "bytes": 7610,
+      "git_blob": "989807fb8bccf7f1a6410250561b720b524af64a",
+      "sha256": "a1d5400633132ee6c32f34186e30b364ca35030a9656bc997f09309480aa6256",
+      "producer": "contact_H080_compliant_zero_preload_source_4f20805d.py",
+      "source_commit": "2f33f2a00a4253b5d1105185a248523ea8d9815e"
+    },
+    "results/runs/47156224346/extension-1-contact-H020-fixed-free-90-force-and-surface-source": {
+      "bytes": 8891,
+      "git_blob": "731818a4f2455789d8f1cba82e808221b41bf823",
+      "sha256": "ed24bb7f9cf9e7bc736a6c7003cfaa8e59f9d8286c3d21f7135acd656a11592e",
+      "producer": "contact_thin_fixed_peak_source_4f20805d.py",
+      "source_commit": "2f33f2a00a4253b5d1105185a248523ea8d9815e"
+    },
+    "results/runs/47156224346/extension-1-contact-H040-fixed-free-75-force-and-surface-source": {
+      "bytes": 7952,
+      "git_blob": "8f091506676ffeb5ddcac6264bc3cd61f1a41a1c",
+      "sha256": "4fc08925c2af0e2de4ab62503638f1febf1f0f78d9b9ac9f327e0faf06c57366",
+      "producer": "contact_thin_fixed_peak_source_4f20805d.py",
+      "source_commit": "2f33f2a00a4253b5d1105185a248523ea8d9815e"
+    },
+    "results/runs/47253833916/extension-1-contact-H020-soft-out295-F7p5-signed-G3-to-direct-G5-Newton": {
+      "bytes": 19360,
+      "git_blob": "25a55985a6c650fe08e9cfcdbc510baadd8a3ec6",
+      "sha256": "ca6bf34c6f98be2fda7c18471a69c57de7fd2ef6af284179a95b89156d08a12a",
+      "producer": "contact_H020_direct_fine_phase_resume_4f20805d.py",
+      "source_commit": "2f33f2a00a4253b5d1105185a248523ea8d9815e"
+    },
+    "results/runs/47332887695/extension-1-contact-H040-soft-free-out270-K24-M12-twelve-real-material-directions": {
+      "bytes": 5876,
+      "git_blob": "d409ec894b3b1d9035df6d49bb70af164b6447c6",
+      "sha256": "8727b3ced4d7d16347e17d8ec8112d08ecdca66a9a27a163cc98f145cedd9291",
+      "producer": "contact_H040_soft_free_270_M12_direct_material_4f20805d.py",
+      "source_commit": "2f33f2a00a4253b5d1105185a248523ea8d9815e"
+    },
+    "results/runs/47335814193/extension-1-contact-H040-soft-free-out270-M16-actual-G3-to-enriched-G5": {
+      "bytes": 5942,
+      "git_blob": "acd392e0f63d6521aab7be7a3d07d0ea510e9ae0",
+      "sha256": "81017d265c366bc2af7b2dbf0f014093890e4eb725faffa41d7af53bf598a0e0",
+      "producer": "contact_H040_from_actual_G3_to_enriched_G5_4f20805d.py",
+      "source_commit": "2f33f2a00a4253b5d1105185a248523ea8d9815e"
+    },
+    "results/runs/47444733136/extension-1-contact-H040-fixed-free-out75-actual1245-current-G5-Newton": {
+      "bytes": 7227,
+      "git_blob": "6de642a076a88d35171991587837ca1c1e9a2563",
+      "sha256": "c44904ee0bb376d3a35ee054875c0234c355d0a4dcf1122b2d04fc51254d5256",
+      "producer": "contact_H040_fixed75_actual1245_current_tangent_4f20805d.py",
+      "source_commit": "0afa6f3eea2dafa7d3bd350c1f91ce79406a541c"
+    },
+    "results/runs/47450905019/extension-1-contact-H040-soft-sync-out115-current-634-G5-from-measured-budget": {
+      "bytes": 4891,
+      "git_blob": "c52c00a5e81ce4f14673252fd4dd1018dfd4f70d",
+      "sha256": "f23876d14cff7234a049cbdfb4e06738c559e6da9ea0a72b7cb99926df2baf9f",
+      "producer": "contact_H040_softsync115_G5_current_tangent_recovery_4f20805d.py",
+      "source_commit": "124f373e21387a23e50ca08bf9f321220e209cdb"
+    },
+    "results/runs/47452515898/extension-1-contact-H040-fixed-sync-return105-current-632-after-measured-Newton-budget": {
+      "bytes": 5108,
+      "git_blob": "ed4b75d0db4fb4b25cc45b0a036e9452672cc80b",
+      "sha256": "c67afa6d45b2cc2d8db7850b0b032444dc1f36f7ded98fdadc6842e5dfcaa628",
+      "producer": "contact_two_sync_budget_measured_Newton_4f20805d.py",
+      "source_commit": "c743a8edbe26bfa804cedbe8be24911f1c68590b"
+    },
+    "results/runs/47452515898/extension-1-contact-H060-fixed-sync-out300-phase632-same-state-finer-fingertips": {
+      "bytes": 4753,
+      "git_blob": "6366ec42bde78cee56138aaf85cf893db0a1edb3",
+      "sha256": "fd7a2cd95d866ae56170f9af33e43ad6e1c11bd206b92f0ba685021fd9ff9bf4",
+      "producer": "contact_H060_fixedsync300_fine_fingertips_current_4f20805d.py",
+      "source_commit": "8059ff116a363f2d1bd6821a96450c3a7a78b1cc"
+    },
+    "results/runs/47453163981/extension-1-contact-H020-soft-free-out295-K20-1043-current-G5-from-last-field": {
+      "bytes": 8240,
+      "git_blob": "3350e06b28ece3f3be5565a3a22c8d32176d7c26",
+      "sha256": "1ee9278a657c4716d9d02386abc5c339e1a60d3dd67d5e964f8630e31ef9b676",
+      "producer": "contact_H020_soft_out295_K20_1043_measured_current_4f20805d.py",
+      "source_commit": "2f33f2a00a4253b5d1105185a248523ea8d9815e"
+    },
+    "results/runs/47457971285/extension-1-contact-H020-soft65-sync-mapped-current-Newton-from-139-budget": {
+      "bytes": 5227,
+      "git_blob": "45e076c9956144a87cebd6ca40791cfb17259e2e",
+      "sha256": "944847faa8d8d252fe96af092d1862dbd0cb884b5dc2e25c7406ac4b5c435f5d",
+      "producer": "contact_H020_sync_139_mapped_actual_gradients_4f20805d.py",
+      "source_commit": "f44e77ef12271ab2fe2ef16803ec967cfcf0223e"
+    },
+    "results/runs/47459571142/extension-1-contact-H080-fixed-free-out50-633-fine-pads-penalty128-to256": {
+      "bytes": 5261,
+      "git_blob": "adf6e16e4e2e852a10a4c054f5236034088c6ad9",
+      "sha256": "61efa9d4fc4761e947b3a7b133e170d46d2edef547a74740f1f1a170c90acde3",
+      "producer": "contact_H080_free50_phase633_penalty256_4f20805d.py",
+      "source_commit": "1525115b3eb8bd59819b5b77bb45cfe64bd0eb71"
+    },
+    "results/runs/47464909476/extension-1-contact-H020-soft-free-out295-actual-K20-to-K24-phase-fine-1247": {
+      "bytes": 7552,
+      "git_blob": "42efe5a8b51733a69259e3feff37f7ad8963e656",
+      "sha256": "028cc46ab27f3dca514005aea8085b6c336e075b4cb98525a78db8d53ad74c23",
+      "producer": "contact_H020_out295_K20_K24_phase_fine_pads_4f20805d.py",
+      "source_commit": "88eff0ee72779f45f0ce45b374fc5ac87ae63b93"
+    },
+    "results/runs/47466863228/extension-1-contact-H040-fixed-sync-return105-actual632-finer-fingertips": {
+      "bytes": 4879,
+      "git_blob": "9e532c8ef63885e853c0df923c4f3711e7d68c00",
+      "sha256": "99b272d99947de817ee87ec035a70c5d47ba0934031823e01429d162662bdbdf",
+      "producer": "contact_H040_fixed_sync_return105_actual632_finer_pads_4f20805d.py",
+      "source_commit": "6f560432c93dbf0a65b4ef4f9cedbb82c16f8b0c"
+    },
+    "results/runs/47477744253/extension-1-contact-H040-soft-sync-out115-actual634-finer-fingers": {
+      "bytes": 4857,
+      "git_blob": "feea2403ea140e7185640df005a2e0dbfff68603",
+      "sha256": "bb1b8d10540d5fd961795b0af60f76da6a42c1fbab5d5c3227eb7f6eee6e1aaa",
+      "producer": "contact_H040_soft_sync_out115_actual634_finer_pads_4f20805d.py",
+      "source_commit": "9087a7895c6a802e7f6214eeb4b2280f1fe4e146"
+    },
+    "results/runs/47491015309/extension-1-contact-H080-fixed-free-out50-actual837-to1041-K16-K20-fine-kp256": {
+      "bytes": 26751,
+      "git_blob": "6095e8b2bc5892ea5235f13fd3a7ed1e44580dd5",
+      "sha256": "14344d7ff29a9b20f459b7741d67c7989614b428b6b5daf626c3809b9d439947",
+      "producer": "contact_H080_fixed_free50_measured_phase_K16_K20_4f20805d.py",
+      "source_commit": "4eecff546db2532684e46f6fb6851ea9ad7ac441"
+    },
+    "results/runs/47501539093/extension-1-contact-H080-fixed-free-out50-actual1041-to1245-K20-K24-fine-kp256": {
+      "bytes": 26757,
+      "git_blob": "83f0e6e0da52679caf13f2bfcf19665b4bf57ea3",
+      "sha256": "78b00e9d70e187afc75761fa87527e89f1f58a5f17c6241fab8e966857b1b227",
+      "producer": "contact_H080_fixed_free50_measured_phase_K20_K24_4f20805d.py",
+      "source_commit": "155535bf3c7b38e277a2f51335d7c7d71448a50f"
+    }
+  },
+  "files": [
+    {
+      "path": "results/runs/47136847566/extension-1-contact-H080-compliant-free-270-source-and-actual-K24-pair/output/compliant_spectrum.json",
+      "bytes": 34220,
+      "git_blob": "00a7a3de7aae18f45fb15b48bc71e75e2229abf8",
+      "sha256": "fd10fa662da8646c69624ff6a2d1d79201c7e35be24c354b19c66df32e3f6c70",
+      "summary": {
+        "dimension": 623,
+        "threshold": 0.0002,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.008631588169500186,
+        "g_inf": 3.4306393104088784e-7,
+        "eigenvalue_interval": [
+          0.008631588169500186,
+          968.7043375801521
+        ],
+        "negative_neutral_positive_counts": [
+          0,
+          0,
+          623
+        ],
+        "weakest_probe_steps": [
+          [
+            0.00002,
+            0.008631588178448512,
+            8.80177334813071e-8
+          ],
+          [
+            0.00001,
+            0.008631588299478273,
+            6.563273887908247e-8
+          ]
+        ],
+        "weakest_unsymmetrized_residual": 5.939661517460148e-14,
+        "active_material_nodes": 154,
+        "active_set_sha256": "f624257fcca7b2418e07ce22ba84ca3950f89f5ca7c5f68e6371cc57ff8e7e06",
+        "boundary_nodes": 0,
+        "boundary_band_mm": 1e-8,
+        "boundary_switch_operator_scale": 0,
+        "material_calibration": 2.9758212932199195e-14,
+        "single_band_calibration": [
+          [
+            -1,
+            0,
+            true,
+            4.440892098500626e-16,
+            8.494497341536302e-11
+          ],
+          [
+            1,
+            1,
+            true,
+            1.2412670766236366e-16,
+            5.92976065097486e-11
+          ],
+          [
+            null,
+            null,
+            true,
+            null,
+            null
+          ]
+        ],
+        "original_contact_gradient_checks": {
+          "original_gradient_l2_difference": 4.730421426783424e-15,
+          "original_potential_abs_difference_Nmm": 0,
+          "base_and_perturbed_active_counts_match": true,
+          "base_energy_matches": true,
+          "base_gradient_matches": true,
+          "all_probed_HVPs_consistent": true,
+          "all_probed_active_sets_unchanged": true
+        },
+        "unchanged_probe_directions": [
+          "random_0",
+          "random_1",
+          "finger_0",
+          "finger_1",
+          "lowest_total_mode"
+        ]
+      }
+    },
+    {
+      "path": "results/runs/47156224346/extension-1-contact-H020-fixed-free-90-force-and-surface-source/output/thin_fixed_peak_spectrum.json",
+      "bytes": 28541,
+      "git_blob": "07811cfa62b6397b1ebc733c45bae93784383132",
+      "sha256": "d82f28f172020e79324f455c7d7a65956f4fab57434b6454448f8cff463dc72c",
+      "summary": {
+        "dimension": 621,
+        "threshold": 0.0002,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.004049053831689843,
+        "g_inf": 1.408043512896029e-7,
+        "eigenvalue_interval": [
+          0.004049053831689843,
+          5588.1012097276935
+        ],
+        "negative_neutral_positive_counts": [
+          0,
+          0,
+          621
+        ],
+        "weakest_probe_steps": [
+          [
+            0.00002,
+            0.004049053824544006,
+            2.345399176397722e-8
+          ],
+          [
+            0.00001,
+            0.004049053836274721,
+            3.9299609099663464e-8
+          ]
+        ],
+        "weakest_unsymmetrized_residual": 2.153007585206873e-13,
+        "active_material_nodes": 66,
+        "active_set_sha256": "4486396af62ce077348ea8c354e5015bb2279730120b258c5847cc8be2133ee6",
+        "boundary_nodes": 0,
+        "boundary_band_mm": 1e-8,
+        "boundary_switch_operator_scale": 0,
+        "material_calibration": 3.716768816853964e-15,
+        "single_band_calibration": [
+          [
+            -1,
+            0,
+            true,
+            4.440892098500626e-16,
+            8.494497341536302e-11
+          ],
+          [
+            1,
+            1,
+            true,
+            1.2412670766236366e-16,
+            5.92976065097486e-11
+          ],
+          [
+            null,
+            null,
+            true,
+            null,
+            null
+          ]
+        ],
+        "original_contact_gradient_checks": {
+          "original_gradient_l2_difference": 2.2815852266394827e-15,
+          "original_potential_abs_difference_Nmm": 3.469446951953614e-18,
+          "base_and_perturbed_active_counts_match": true,
+          "base_energy_matches": true,
+          "base_gradient_matches": true,
+          "all_probed_HVPs_consistent": true,
+          "all_probed_active_sets_unchanged": true
+        },
+        "unchanged_probe_directions": [
+          "random_0",
+          "random_1",
+          "lowest_total_mode"
+        ]
+      }
+    },
+    {
+      "path": "results/runs/47156224346/extension-1-contact-H040-fixed-free-75-force-and-surface-source/output/thin_fixed_peak_spectrum.json",
+      "bytes": 28522,
+      "git_blob": "76eb36775303ac011c0388c0f526b78cad5374e5",
+      "sha256": "c2696a1e2f785f1839a7b7a3617f881444a2a3daeac9ce6126c9d886889ff11e",
+      "summary": {
+        "dimension": 621,
+        "threshold": 0.0002,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.005468968548203902,
+        "g_inf": 1.1139597688725189e-8,
+        "eigenvalue_interval": [
+          0.005468968548203902,
+          1905.395854651575
+        ],
+        "negative_neutral_positive_counts": [
+          0,
+          0,
+          621
+        ],
+        "weakest_probe_steps": [
+          [
+            0.00002,
+            0.005468968547212736,
+            2.312590792606359e-8
+          ],
+          [
+            0.00001,
+            0.005468968467570213,
+            9.719322836829151e-8
+          ]
+        ],
+        "weakest_unsymmetrized_residual": 7.225811891011117e-14,
+        "active_material_nodes": 122,
+        "active_set_sha256": "b898401cb7fca44abfc7e2f65fa3bcdc8caae5ecb21b652bc2c93567eda3233e",
+        "boundary_nodes": 0,
+        "boundary_band_mm": 1e-8,
+        "boundary_switch_operator_scale": 0,
+        "material_calibration": 2.799856876418525e-15,
+        "single_band_calibration": [
+          [
+            -1,
+            0,
+            true,
+            2.220446049250313e-16,
+            8.453217323339652e-11
+          ],
+          [
+            1,
+            1,
+            true,
+            1.3597399555105182e-16,
+            4.661002754184251e-11
+          ],
+          [
+            null,
+            null,
+            true,
+            null,
+            null
+          ]
+        ],
+        "original_contact_gradient_checks": {
+          "original_gradient_l2_difference": 7.048809531868832e-15,
+          "original_potential_abs_difference_Nmm": 1.3877787807814457e-17,
+          "base_and_perturbed_active_counts_match": true,
+          "base_energy_matches": true,
+          "base_gradient_matches": true,
+          "all_probed_HVPs_consistent": true,
+          "all_probed_active_sets_unchanged": true
+        },
+        "unchanged_probe_directions": [
+          "random_0",
+          "random_1",
+          "lowest_total_mode"
+        ]
+      }
+    },
+    {
+      "path": "results/runs/47253833916/extension-1-contact-H020-soft-out295-F7p5-signed-G3-to-direct-G5-Newton/output/spectrum.json",
+      "bytes": 39800,
+      "git_blob": "895b45ca8d2785be2b71ea2ed31a94b9dd534968",
+      "sha256": "5dd1be1d7c2abb11ddc1ed48ad96ae51ff429371edf193a9be788355962339cf",
+      "summary": {
+        "dimension": 839,
+        "threshold": 0.0002,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.00047560500509386867,
+        "g_inf": 3.141429174569055e-7,
+        "eigenvalue_interval": [
+          0.00047560500509386867,
+          8671.152458890669
+        ],
+        "negative_neutral_positive_counts": [
+          0,
+          0,
+          839
+        ],
+        "weakest_probe_steps": [
+          [
+            0.00002,
+            0.00047560500785703516,
+            8.508972676954078e-8
+          ],
+          [
+            0.00001,
+            0.00047560500674971216,
+            1.1829600884994157e-7
+          ]
+        ],
+        "weakest_unsymmetrized_residual": 2.9845603201925985e-13,
+        "active_material_nodes": 34,
+        "active_set_sha256": "ba1ce96211b153a8a93930521113da81acb904313c6cb3b28f2c469101d960cc",
+        "boundary_nodes": 0,
+        "boundary_band_mm": 1e-8,
+        "boundary_switch_operator_scale": 0,
+        "material_calibration": 8.661487187596361e-15,
+        "single_band_calibration": [
+          [
+            -1,
+            0,
+            true,
+            2.220446049250313e-16,
+            8.453217323339652e-11
+          ],
+          [
+            1,
+            1,
+            true,
+            1.3597399555105182e-16,
+            4.661002754184251e-11
+          ],
+          [
+            null,
+            null,
+            true,
+            null,
+            null
+          ]
+        ],
+        "original_contact_gradient_checks": {
+          "original_gradient_l2_difference": 8.60775754966409e-16,
+          "original_potential_abs_difference_Nmm": 0,
+          "base_and_perturbed_active_counts_match": true,
+          "base_energy_matches": true,
+          "base_gradient_matches": true,
+          "all_probed_HVPs_consistent": true,
+          "all_probed_active_sets_unchanged": true
+        },
+        "unchanged_probe_directions": [
+          "random_0",
+          "random_1",
+          "finger_0",
+          "finger_1",
+          "lowest_total_mode"
+        ]
+      }
+    },
+    {
+      "path": "results/runs/47332887695/extension-1-contact-H040-soft-free-out270-K24-M12-twelve-real-material-directions/output/field/spectrum.json",
+      "bytes": 65705,
+      "git_blob": "10cdf2d56ae8000eac2072e260e019c45801acb1",
+      "sha256": "0957843fc3858a7d58c14ef7c3ec8bb946fc6a3d4fa6d3fef48c7e141aca2788",
+      "summary": {
+        "dimension": 1823,
+        "threshold": 0.0002,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.0005935014577342087,
+        "g_inf": 0.0000075666169321308985,
+        "eigenvalue_interval": [
+          0.0005935014577342087,
+          2804.134629459143
+        ],
+        "negative_neutral_positive_counts": [
+          0,
+          0,
+          1823
+        ],
+        "weakest_probe_steps": [
+          [
+            0.00002,
+            0.0005935014582201905,
+            1.1040996608601625e-8
+          ],
+          [
+            0.00001,
+            0.0005935014628128715,
+            1.5163273860060095e-8
+          ]
+        ],
+        "weakest_unsymmetrized_residual": 2.2181308409224971e-13,
+        "active_material_nodes": 318,
+        "active_set_sha256": "7ead35cc08586c93f06aa5732fd4472a7208c955293e69b277ba2d4b3afde94a",
+        "boundary_nodes": 0,
+        "boundary_band_mm": 1e-8,
+        "boundary_switch_operator_scale": 0,
+        "material_calibration": 1.5249280296409186e-14,
+        "single_band_calibration": [
+          [
+            -1,
+            0,
+            true,
+            2.220446049250313e-16,
+            8.453217323339652e-11
+          ],
+          [
+            1,
+            1,
+            true,
+            1.3597399555105182e-16,
+            4.661002754184251e-11
+          ],
+          [
+            null,
+            null,
+            true,
+            null,
+            null
+          ]
+        ],
+        "original_contact_gradient_checks": {
+          "original_gradient_l2_difference": 8.2948690137054e-13,
+          "original_potential_abs_difference_Nmm": 1.7763568394002505e-15,
+          "base_and_perturbed_active_counts_match": true,
+          "base_energy_matches": true,
+          "base_gradient_matches": true,
+          "all_probed_HVPs_consistent": true,
+          "all_probed_active_sets_unchanged": true
+        },
+        "unchanged_probe_directions": [
+          "random_0",
+          "random_1",
+          "finger_0",
+          "finger_1",
+          "lowest_total_mode"
+        ]
+      }
+    },
+    {
+      "path": "results/runs/47335814193/extension-1-contact-H040-soft-free-out270-M16-actual-G3-to-enriched-G5/output/field/spectrum.json",
+      "bytes": 80548,
+      "git_blob": "452e0ad15fe1c598c97d8de912c3fad55ca1574c",
+      "sha256": "31e9a0de2576086b89bf22383571e6374645f792eb8cb346e6374ae49710fb1b",
+      "summary": {
+        "dimension": 2399,
+        "threshold": 0.0002,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.0006059865024457369,
+        "g_inf": 7.187961434951262e-7,
+        "eigenvalue_interval": [
+          0.0006059865024457369,
+          2844.9559366588232
+        ],
+        "negative_neutral_positive_counts": [
+          0,
+          0,
+          2399
+        ],
+        "weakest_probe_steps": [
+          [
+            0.00002,
+            0.0006059864999993956,
+            1.3157648837932492e-7
+          ],
+          [
+            0.00001,
+            0.0006059864938073242,
+            1.345011752950374e-7
+          ]
+        ],
+        "weakest_unsymmetrized_residual": 7.75441933191879e-14,
+        "active_material_nodes": 330,
+        "active_set_sha256": "21b8dd4e181a638c82f414520b5cded83162b9882912991b3880b2ba45bdeda0",
+        "boundary_nodes": 0,
+        "boundary_band_mm": 1e-8,
+        "boundary_switch_operator_scale": 0,
+        "material_calibration": 1.8607614028911543e-14,
+        "single_band_calibration": [
+          [
+            -1,
+            0,
+            true,
+            4.440892098500626e-16,
+            8.494497341536302e-11
+          ],
+          [
+            1,
+            1,
+            true,
+            1.2412670766236366e-16,
+            5.92976065097486e-11
+          ],
+          [
+            null,
+            null,
+            true,
+            null,
+            null
+          ]
+        ],
+        "original_contact_gradient_checks": {
+          "original_gradient_l2_difference": 1.273921949596758e-14,
+          "original_potential_abs_difference_Nmm": 0,
+          "base_and_perturbed_active_counts_match": true,
+          "base_energy_matches": true,
+          "base_gradient_matches": true,
+          "all_probed_HVPs_consistent": true,
+          "all_probed_active_sets_unchanged": true
+        },
+        "unchanged_probe_directions": [
+          "random_0",
+          "random_1",
+          "finger_0",
+          "finger_1",
+          "lowest_total_mode"
+        ]
+      }
+    },
+    {
+      "path": "results/runs/47444733136/extension-1-contact-H040-fixed-free-out75-actual1245-current-G5-Newton/output/field/spectrum.json",
+      "bytes": 44971,
+      "git_blob": "b4295fa67ed9fe26ce30532781340d74bb84f035",
+      "sha256": "e080fec1221ba7a9aa2bc78dbe606b7565e241ac3b47e035cd39c63d02b6f66f",
+      "summary": {
+        "dimension": 1245,
+        "threshold": 0.0002,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.0008819141739745938,
+        "g_inf": 3.633718925755147e-8,
+        "eigenvalue_interval": [
+          0.0008819141739745938,
+          4195.728232698813
+        ],
+        "negative_neutral_positive_counts": [
+          0,
+          0,
+          1245
+        ],
+        "weakest_probe_steps": [
+          [
+            0.00002,
+            0.0008819141727032852,
+            9.55982311891159e-9
+          ],
+          [
+            0.00001,
+            0.000881914180355487,
+            4.732447912525274e-8
+          ]
+        ],
+        "weakest_unsymmetrized_residual": 1.8416761010821336e-13,
+        "active_material_nodes": 244,
+        "active_set_sha256": "7333856800a79abf462a5a13a20cb05bbca93c099fb68ca563f86def5c65a778",
+        "boundary_nodes": 0,
+        "boundary_band_mm": 1e-8,
+        "boundary_switch_operator_scale": 0,
+        "material_calibration": 1.3481543714857937e-14,
+        "single_band_calibration": [
+          [
+            -1,
+            0,
+            true,
+            4.440892098500626e-16,
+            8.494497341536302e-11
+          ],
+          [
+            1,
+            1,
+            true,
+            1.2412670766236366e-16,
+            5.92976065097486e-11
+          ],
+          [
+            null,
+            null,
+            true,
+            null,
+            null
+          ]
+        ],
+        "original_contact_gradient_checks": {
+          "original_gradient_l2_difference": 5.946993919351437e-15,
+          "original_potential_abs_difference_Nmm": 3.469446951953614e-18,
+          "base_and_perturbed_active_counts_match": true,
+          "base_energy_matches": true,
+          "base_gradient_matches": true,
+          "all_probed_HVPs_consistent": true,
+          "all_probed_active_sets_unchanged": true
+        },
+        "unchanged_probe_directions": [
+          "random_0",
+          "random_1",
+          "lowest_total_mode"
+        ]
+      }
+    },
+    {
+      "path": "results/runs/47450905019/extension-1-contact-H040-soft-sync-out115-current-634-G5-from-measured-budget/output/field/spectrum.json",
+      "bytes": 34737,
+      "git_blob": "3ae48aa2fe6a918e3ed4c97f05efb0e0d093e3a2",
+      "sha256": "702213f01e9205030db53d2d090f52a1330dc0954384b6e97de567ad1f799a85",
+      "summary": {
+        "dimension": 634,
+        "threshold": 0.0002,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.0021706307945322722,
+        "g_inf": 7.831749880837791e-7,
+        "eigenvalue_interval": [
+          0.0021706307945322722,
+          2072.6301945845553
+        ],
+        "negative_neutral_positive_counts": [
+          0,
+          0,
+          634
+        ],
+        "weakest_probe_steps": [
+          [
+            0.00002,
+            0.0021706308032679675,
+            1.002661678106352e-7
+          ],
+          [
+            0.00001,
+            0.0021706307895686195,
+            3.383821023466135e-8
+          ]
+        ],
+        "weakest_unsymmetrized_residual": 1.820691265568588e-13,
+        "active_material_nodes": 74,
+        "active_set_sha256": "fa93c87168cf87f9cf498b22e33a9c84ec4d1685f1afe4e621b1dab290a36523",
+        "boundary_nodes": 0,
+        "boundary_band_mm": 1e-8,
+        "boundary_switch_operator_scale": 0,
+        "material_calibration": 6.875533644817926e-15,
+        "single_band_calibration": [
+          [
+            -1,
+            0,
+            true,
+            2.220446049250313e-16,
+            8.453217323339652e-11
+          ],
+          [
+            1,
+            1,
+            true,
+            1.3597399555105182e-16,
+            4.661002754184251e-11
+          ],
+          [
+            null,
+            null,
+            true,
+            null,
+            null
+          ]
+        ],
+        "original_contact_gradient_checks": {
+          "original_gradient_l2_difference": 2.445248587284456e-15,
+          "original_potential_abs_difference_Nmm": 0,
+          "base_and_perturbed_active_counts_match": true,
+          "base_energy_matches": true,
+          "base_gradient_matches": true,
+          "all_probed_HVPs_consistent": true,
+          "all_probed_active_sets_unchanged": true
+        },
+        "unchanged_probe_directions": [
+          "random_0",
+          "random_1",
+          "finger_0",
+          "finger_1",
+          "lowest_total_mode"
+        ]
+      }
+    },
+    {
+      "path": "results/runs/47452515898/extension-1-contact-H040-fixed-sync-return105-current-632-after-measured-Newton-budget/output/field/spectrum.json",
+      "bytes": 29044,
+      "git_blob": "57f6cab56bc660ac2000d63cbc56d5d4bc81189e",
+      "sha256": "dc7175d36c408292cbb59919463cd8c64248f67311f847ba9e85ece634f85188",
+      "summary": {
+        "dimension": 632,
+        "threshold": 0.0002,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.0010824774245696274,
+        "g_inf": 2.2480742245534202e-7,
+        "eigenvalue_interval": [
+          0.0010824774245696274,
+          2684.7896059348195
+        ],
+        "negative_neutral_positive_counts": [
+          0,
+          0,
+          632
+        ],
+        "weakest_probe_steps": [
+          [
+            0.00002,
+            0.0010824774264794339,
+            3.7844977026817336e-8
+          ],
+          [
+            0.00001,
+            0.0010824774571669621,
+            3.542417867667225e-8
+          ]
+        ],
+        "weakest_unsymmetrized_residual": 7.444238004028507e-14,
+        "active_material_nodes": 90,
+        "active_set_sha256": "5152220ab92d46f6839dcb8e783efa26f784c1af62ad2d21ea82ab7698fcd0ab",
+        "boundary_nodes": 0,
+        "boundary_band_mm": 1e-8,
+        "boundary_switch_operator_scale": 0,
+        "material_calibration": 8.963586148975511e-15,
+        "single_band_calibration": [
+          [
+            -1,
+            0,
+            true,
+            4.440892098500626e-16,
+            8.494497341536302e-11
+          ],
+          [
+            1,
+            1,
+            true,
+            1.2412670766236366e-16,
+            5.92976065097486e-11
+          ],
+          [
+            null,
+            null,
+            true,
+            null,
+            null
+          ]
+        ],
+        "original_contact_gradient_checks": {
+          "original_gradient_l2_difference": 2.869030129098816e-15,
+          "original_potential_abs_difference_Nmm": 6.938893903907228e-18,
+          "base_and_perturbed_active_counts_match": true,
+          "base_energy_matches": true,
+          "base_gradient_matches": true,
+          "all_probed_HVPs_consistent": true,
+          "all_probed_active_sets_unchanged": true
+        },
+        "unchanged_probe_directions": [
+          "random_0",
+          "random_1",
+          "lowest_total_mode"
+        ]
+      }
+    },
+    {
+      "path": "results/runs/47452515898/extension-1-contact-H060-fixed-sync-out300-phase632-same-state-finer-fingertips/output/field/spectrum.json",
+      "bytes": 29038,
+      "git_blob": "470dfe7b01a90051e5b740eeaae26ccc6806d55b",
+      "sha256": "9c3af78be76e36f10b0f1ffa7fed68839ff1ce513630d54d384f32cc7e6e6238",
+      "summary": {
+        "dimension": 632,
+        "threshold": 0.0002,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.004850312819277082,
+        "g_inf": 8.367782911022914e-9,
+        "eigenvalue_interval": [
+          0.004850312819277082,
+          1150.90512459543
+        ],
+        "negative_neutral_positive_counts": [
+          0,
+          0,
+          632
+        ],
+        "weakest_probe_steps": [
+          [
+            0.00002,
+            0.004850312824533909,
+            3.6147319786567836e-8
+          ],
+          [
+            0.00001,
+            0.004850312822863974,
+            2.916859856783755e-8
+          ]
+        ],
+        "weakest_unsymmetrized_residual": 5.341240414046469e-14,
+        "active_material_nodes": 640,
+        "active_set_sha256": "99c989e04200746ca62cbf335c68eab719a27ec6d8d85c37f9031ad65769bccc",
+        "boundary_nodes": 0,
+        "boundary_band_mm": 1e-8,
+        "boundary_switch_operator_scale": 0,
+        "material_calibration": 2.22384434914202e-14,
+        "single_band_calibration": [
+          [
+            -1,
+            0,
+            true,
+            2.220446049250313e-16,
+            8.453217323339652e-11
+          ],
+          [
+            1,
+            1,
+            true,
+            1.3597399555105182e-16,
+            4.661002754184251e-11
+          ],
+          [
+            null,
+            null,
+            true,
+            null,
+            null
+          ]
+        ],
+        "original_contact_gradient_checks": {
+          "original_gradient_l2_difference": 8.253148870654888e-15,
+          "original_potential_abs_difference_Nmm": 0,
+          "base_and_perturbed_active_counts_match": true,
+          "base_energy_matches": true,
+          "base_gradient_matches": true,
+          "all_probed_HVPs_consistent": true,
+          "all_probed_active_sets_unchanged": true
+        },
+        "unchanged_probe_directions": [
+          "random_0",
+          "random_1",
+          "lowest_total_mode"
+        ]
+      }
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-contact-H020-soft-free-out295-K20-1043-current-G5-from-last-field/output/current_soft_spectrum.json",
+      "bytes": 45109,
+      "git_blob": "612ae171df1773c3269c5d1d51f54e08fb9b69db",
+      "sha256": "b807486e7a5f403f4386269220c1bb5961bd545e1d4d185384fccfd5b63bce9b",
+      "summary": {
+        "dimension": 1043,
+        "threshold": 0.0002,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.0004644561379454765,
+        "g_inf": 0.000004037995065875322,
+        "eigenvalue_interval": [
+          0.0004644561379454765,
+          8727.493386760569
+        ],
+        "negative_neutral_positive_counts": [
+          0,
+          0,
+          1043
+        ],
+        "weakest_probe_steps": [
+          [
+            0.00002,
+            0.0004644561431005907,
+            4.622761856229932e-8
+          ],
+          [
+            0.00001,
+            0.0004644561420899299,
+            9.468453153599666e-8
+          ]
+        ],
+        "weakest_unsymmetrized_residual": 3.061934731899331e-13,
+        "active_material_nodes": 122,
+        "active_set_sha256": "0d443ad44732f587bcf53273576138e02eb1697bd42996c91ae53b6a19a9ebbb",
+        "boundary_nodes": 0,
+        "boundary_band_mm": 1e-8,
+        "boundary_switch_operator_scale": 0,
+        "material_calibration": 1.3263327580217775e-14,
+        "single_band_calibration": [
+          [
+            -1,
+            0,
+            true,
+            2.220446049250313e-16,
+            8.453217323339652e-11
+          ],
+          [
+            1,
+            1,
+            true,
+            1.3597399555105182e-16,
+            4.661002754184251e-11
+          ],
+          [
+            null,
+            null,
+            true,
+            null,
+            null
+          ]
+        ],
+        "original_contact_gradient_checks": {
+          "original_gradient_l2_difference": 2.259292339398408e-15,
+          "original_potential_abs_difference_Nmm": 0,
+          "base_and_perturbed_active_counts_match": true,
+          "base_energy_matches": true,
+          "base_gradient_matches": true,
+          "all_probed_HVPs_consistent": true,
+          "all_probed_active_sets_unchanged": true
+        },
+        "unchanged_probe_directions": [
+          "random_0",
+          "random_1",
+          "finger_0",
+          "finger_1",
+          "lowest_total_mode"
+        ]
+      }
+    },
+    {
+      "path": "results/runs/47457971285/extension-1-contact-H020-soft65-sync-mapped-current-Newton-from-139-budget/output/field/spectrum.json",
+      "bytes": 34768,
+      "git_blob": "17319527f08794a80c1aedea311d958f8b1fffd7",
+      "sha256": "5b2dbeda58a5b0c5f78f4c35680c5b61450153394e1b4bf3c630f32169e4cd99",
+      "summary": {
+        "dimension": 634,
+        "threshold": 0.0002,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.0006828478173756341,
+        "g_inf": 0.000012076757720524967,
+        "eigenvalue_interval": [
+          0.0006828478173756341,
+          7719.698796117696
+        ],
+        "negative_neutral_positive_counts": [
+          0,
+          0,
+          634
+        ],
+        "weakest_probe_steps": [
+          [
+            0.00002,
+            0.0006828478182239724,
+            5.10899476230079e-8
+          ],
+          [
+            0.00001,
+            0.0006828478150560365,
+            8.350966492008759e-8
+          ]
+        ],
+        "weakest_unsymmetrized_residual": 6.09568186421115e-13,
+        "active_material_nodes": 32,
+        "active_set_sha256": "e37387ee5274df6f8a8b5aae503f6f31bea2c58c0ca9a90d78e7ad77f2fa9ea4",
+        "boundary_nodes": 0,
+        "boundary_band_mm": 1e-8,
+        "boundary_switch_operator_scale": 0,
+        "material_calibration": 1.1851027829256802e-14,
+        "single_band_calibration": [
+          [
+            -1,
+            0,
+            true,
+            2.220446049250313e-16,
+            8.453217323339652e-11
+          ],
+          [
+            1,
+            1,
+            true,
+            1.3597399555105182e-16,
+            4.661002754184251e-11
+          ],
+          [
+            null,
+            null,
+            true,
+            null,
+            null
+          ]
+        ],
+        "original_contact_gradient_checks": {
+          "original_gradient_l2_difference": 4.3509656758416582e-16,
+          "original_potential_abs_difference_Nmm": 0,
+          "base_and_perturbed_active_counts_match": true,
+          "base_energy_matches": true,
+          "base_gradient_matches": true,
+          "all_probed_HVPs_consistent": true,
+          "all_probed_active_sets_unchanged": true
+        },
+        "unchanged_probe_directions": [
+          "random_0",
+          "random_1",
+          "finger_0",
+          "finger_1",
+          "lowest_total_mode"
+        ]
+      }
+    },
+    {
+      "path": "results/runs/47459571142/extension-1-contact-H080-fixed-free-out50-633-fine-pads-penalty128-to256/output/field/spectrum.json",
+      "bytes": 29101,
+      "git_blob": "abfbad82f1da3a1c86fbfd251e776e2d6513b535",
+      "sha256": "29483f3b66d87aeafa58f42e05d7274d3d0b262bcbb75d00efca12402f01efbf",
+      "summary": {
+        "dimension": 633,
+        "threshold": 0.0002,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.016085993865409588,
+        "g_inf": 9.24569869553693e-7,
+        "eigenvalue_interval": [
+          0.016085993865409588,
+          1415.2177869192153
+        ],
+        "negative_neutral_positive_counts": [
+          0,
+          0,
+          633
+        ],
+        "weakest_probe_steps": [
+          [
+            0.00002,
+            0.01608599384216351,
+            1.2447509078359085e-8
+          ],
+          [
+            0.00001,
+            0.016085993880420753,
+            1.1470418035718895e-8
+          ]
+        ],
+        "weakest_unsymmetrized_residual": 9.856994954420369e-14,
+        "active_material_nodes": 614,
+        "active_set_sha256": "635d556a121e382a938f33aa42a77e4a9ad3ad31676e0e089cb7eb9f3d8275ac",
+        "boundary_nodes": 0,
+        "boundary_band_mm": 1e-8,
+        "boundary_switch_operator_scale": 0,
+        "material_calibration": 1.7297225558982023e-14,
+        "single_band_calibration": [
+          [
+            -1,
+            0,
+            true,
+            2.220446049250313e-16,
+            8.453217323339652e-11
+          ],
+          [
+            1,
+            1,
+            true,
+            1.3597399555105182e-16,
+            4.661002754184251e-11
+          ],
+          [
+            null,
+            null,
+            true,
+            null,
+            null
+          ]
+        ],
+        "original_contact_gradient_checks": {
+          "original_gradient_l2_difference": 2.1512108097211813e-14,
+          "original_potential_abs_difference_Nmm": 0,
+          "base_and_perturbed_active_counts_match": true,
+          "base_energy_matches": true,
+          "base_gradient_matches": true,
+          "all_probed_HVPs_consistent": true,
+          "all_probed_active_sets_unchanged": true
+        },
+        "unchanged_probe_directions": [
+          "random_0",
+          "random_1",
+          "lowest_total_mode"
+        ]
+      }
+    },
+    {
+      "path": "results/runs/47464909476/extension-1-contact-H020-soft-free-out295-actual-K20-to-K24-phase-fine-1247/output/current_soft_spectrum.json",
+      "bytes": 50414,
+      "git_blob": "2e6ff2b8784351b06b375ea24edcd7dcfab032a5",
+      "sha256": "df102dfbabbb985156624c1b97613616cfa560d15e28f90207872edaa9b76c2d",
+      "summary": {
+        "dimension": 1247,
+        "threshold": 0.0002,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.0006442872032194959,
+        "g_inf": 0.000014826836013615008,
+        "eigenvalue_interval": [
+          0.0006442872032194959,
+          8718.550319494982
+        ],
+        "negative_neutral_positive_counts": [
+          0,
+          0,
+          1247
+        ],
+        "weakest_probe_steps": [
+          [
+            0.00002,
+            0.0006442872025355992,
+            1.9016054013303275e-8
+          ],
+          [
+            0.00001,
+            0.0006442871897549868,
+            5.3054171584228804e-8
+          ]
+        ],
+        "weakest_unsymmetrized_residual": 3.7443732045435843e-13,
+        "active_material_nodes": 116,
+        "active_set_sha256": "b766610df39971414f9dae12763af12a2d5b76b02081d7dd064ed62db7f91e6e",
+        "boundary_nodes": 0,
+        "boundary_band_mm": 1e-8,
+        "boundary_switch_operator_scale": 0,
+        "material_calibration": 1.2973944607346675e-14,
+        "single_band_calibration": [
+          [
+            -1,
+            0,
+            true,
+            2.220446049250313e-16,
+            8.453217323339652e-11
+          ],
+          [
+            1,
+            1,
+            true,
+            1.3597399555105182e-16,
+            4.661002754184251e-11
+          ],
+          [
+            null,
+            null,
+            true,
+            null,
+            null
+          ]
+        ],
+        "original_contact_gradient_checks": {
+          "original_gradient_l2_difference": 1.79810417775122e-15,
+          "original_potential_abs_difference_Nmm": 0,
+          "base_and_perturbed_active_counts_match": true,
+          "base_energy_matches": true,
+          "base_gradient_matches": true,
+          "all_probed_HVPs_consistent": true,
+          "all_probed_active_sets_unchanged": true
+        },
+        "unchanged_probe_directions": [
+          "random_0",
+          "random_1",
+          "finger_0",
+          "finger_1",
+          "lowest_total_mode"
+        ]
+      }
+    },
+    {
+      "path": "results/runs/47466863228/extension-1-contact-H040-fixed-sync-return105-actual632-finer-fingertips/output/field/spectrum.json",
+      "bytes": 29093,
+      "git_blob": "db25a21c5dce8d2e1d716a42817d4cf3b79481ec",
+      "sha256": "1b03d7b4f3ae40362141f78c85df11addef1ce69a478ddafcbeeda4846f88f26",
+      "summary": {
+        "dimension": 632,
+        "threshold": 0.0002,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.0010652206700438056,
+        "g_inf": 9.03539480567872e-7,
+        "eigenvalue_interval": [
+          0.0010652206700438056,
+          2650.849906896023
+        ],
+        "negative_neutral_positive_counts": [
+          0,
+          0,
+          632
+        ],
+        "weakest_probe_steps": [
+          [
+            0.00002,
+            0.0010652206649394613,
+            4.424219989681638e-8
+          ],
+          [
+            0.00001,
+            0.001065220642237571,
+            1.1421005462826877e-7
+          ]
+        ],
+        "weakest_unsymmetrized_residual": 8.412087546325262e-14,
+        "active_material_nodes": 352,
+        "active_set_sha256": "e2c4571e2856baf80c8e136c345d3678a21ad76a70e8a54399c8479df05b09ff",
+        "boundary_nodes": 0,
+        "boundary_band_mm": 1e-8,
+        "boundary_switch_operator_scale": 0,
+        "material_calibration": 5.597361955148701e-15,
+        "single_band_calibration": [
+          [
+            -1,
+            0,
+            true,
+            2.220446049250313e-16,
+            8.453217323339652e-11
+          ],
+          [
+            1,
+            1,
+            true,
+            1.3597399555105182e-16,
+            4.661002754184251e-11
+          ],
+          [
+            null,
+            null,
+            true,
+            null,
+            null
+          ]
+        ],
+        "original_contact_gradient_checks": {
+          "original_gradient_l2_difference": 3.923208197563746e-15,
+          "original_potential_abs_difference_Nmm": 6.938893903907228e-18,
+          "base_and_perturbed_active_counts_match": true,
+          "base_energy_matches": true,
+          "base_gradient_matches": true,
+          "all_probed_HVPs_consistent": true,
+          "all_probed_active_sets_unchanged": true
+        },
+        "unchanged_probe_directions": [
+          "random_0",
+          "random_1",
+          "lowest_total_mode"
+        ]
+      }
+    },
+    {
+      "path": "results/runs/47477744253/extension-1-contact-H040-soft-sync-out115-actual634-finer-fingers/output/field/spectrum.json",
+      "bytes": 34806,
+      "git_blob": "aa7b9444d5f0d7801327bf252c9e5864c4eac6b1",
+      "sha256": "aad11595ecb2dd0d90dc99cb49c14d22edbd66d5abff53287c5d2f2a09e75493",
+      "summary": {
+        "dimension": 634,
+        "threshold": 0.0002,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.0021657212841089905,
+        "g_inf": 9.066776351929207e-7,
+        "eigenvalue_interval": [
+          0.0021657212841089905,
+          2093.7695258285185
+        ],
+        "negative_neutral_positive_counts": [
+          0,
+          0,
+          634
+        ],
+        "weakest_probe_steps": [
+          [
+            0.00002,
+            0.00216572127625437,
+            1.0315464482899977e-7
+          ],
+          [
+            0.00001,
+            0.0021657212800538835,
+            1.0635984513093382e-7
+          ]
+        ],
+        "weakest_unsymmetrized_residual": 7.886256769496338e-14,
+        "active_material_nodes": 306,
+        "active_set_sha256": "d303e1b1681877afa4bddc678fcba7f61bc390eac2b196fb45bb0fbee9a7d562",
+        "boundary_nodes": 0,
+        "boundary_band_mm": 1e-8,
+        "boundary_switch_operator_scale": 0,
+        "material_calibration": 8.37670370131898e-15,
+        "single_band_calibration": [
+          [
+            -1,
+            0,
+            true,
+            4.440892098500626e-16,
+            8.494497341536302e-11
+          ],
+          [
+            1,
+            1,
+            true,
+            1.2412670766236366e-16,
+            5.92976065097486e-11
+          ],
+          [
+            null,
+            null,
+            true,
+            null,
+            null
+          ]
+        ],
+        "original_contact_gradient_checks": {
+          "original_gradient_l2_difference": 3.0268001850542205e-15,
+          "original_potential_abs_difference_Nmm": 0,
+          "base_and_perturbed_active_counts_match": true,
+          "base_energy_matches": true,
+          "base_gradient_matches": true,
+          "all_probed_HVPs_consistent": true,
+          "all_probed_active_sets_unchanged": true
+        },
+        "unchanged_probe_directions": [
+          "random_0",
+          "random_1",
+          "finger_0",
+          "finger_1",
+          "lowest_total_mode"
+        ]
+      }
+    },
+    {
+      "path": "results/runs/47491015309/extension-1-contact-H080-fixed-free-out50-actual837-to1041-K16-K20-fine-kp256/output/field/spectrum.json",
+      "bytes": 39653,
+      "git_blob": "f42e18d732a20dc3dbc8747f422f773f46ce3a20",
+      "sha256": "a425268c70b69429a9ed03f791a84a6e78fe817bb336c794b0729146b5c65cdb",
+      "summary": {
+        "dimension": 1041,
+        "threshold": 0.0002,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.007869493434796985,
+        "g_inf": 0.000005884395930522146,
+        "eigenvalue_interval": [
+          0.007869493434796985,
+          3087.8336061873756
+        ],
+        "negative_neutral_positive_counts": [
+          0,
+          0,
+          1041
+        ],
+        "weakest_probe_steps": [
+          [
+            0.00002,
+            0.007869493448029114,
+            1.774052709548931e-8
+          ],
+          [
+            0.00001,
+            0.00786949344314685,
+            1.884688124993653e-8
+          ]
+        ],
+        "weakest_unsymmetrized_residual": 2.4791621951384784e-13,
+        "active_material_nodes": 600,
+        "active_set_sha256": "4f4e6355908eb14fd9366efcd51cfc916e3429495c1992004f44dc7ac2519ac7",
+        "boundary_nodes": 0,
+        "boundary_band_mm": 1e-8,
+        "boundary_switch_operator_scale": 0,
+        "material_calibration": 8.301561013449554e-15,
+        "single_band_calibration": [
+          [
+            -1,
+            0,
+            true,
+            2.220446049250313e-16,
+            8.453217323339652e-11
+          ],
+          [
+            1,
+            1,
+            true,
+            1.3597399555105182e-16,
+            4.661002754184251e-11
+          ],
+          [
+            null,
+            null,
+            true,
+            null,
+            null
+          ]
+        ],
+        "original_contact_gradient_checks": {
+          "original_gradient_l2_difference": 2.4781040054047847e-14,
+          "original_potential_abs_difference_Nmm": 0,
+          "base_and_perturbed_active_counts_match": true,
+          "base_energy_matches": true,
+          "base_gradient_matches": true,
+          "all_probed_HVPs_consistent": true,
+          "all_probed_active_sets_unchanged": true
+        },
+        "unchanged_probe_directions": [
+          "random_0",
+          "random_1",
+          "lowest_total_mode"
+        ]
+      }
+    },
+    {
+      "path": "results/runs/47501539093/extension-1-contact-H080-fixed-free-out50-actual1041-to1245-K20-K24-fine-kp256/output/field/spectrum.json",
+      "bytes": 44947,
+      "git_blob": "f8535100d71e53b43bf166d94d24e419ba03d85d",
+      "sha256": "f773add9966557123e7e04c2209ca1c772750d17f1821bf47fbce101dd8971eb",
+      "summary": {
+        "dimension": 1245,
+        "threshold": 0.0002,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.008402410585453025,
+        "g_inf": 0.00001403197549620927,
+        "eigenvalue_interval": [
+          0.008402410585453025,
+          3191.3742347681623
+        ],
+        "negative_neutral_positive_counts": [
+          0,
+          0,
+          1245
+        ],
+        "weakest_probe_steps": [
+          [
+            0.00002,
+            0.008402410616971025,
+            7.52978918526223e-9
+          ],
+          [
+            0.00001,
+            0.008402410605922627,
+            3.657469187897505e-9
+          ]
+        ],
+        "weakest_unsymmetrized_residual": 2.0093465006687346e-13,
+        "active_material_nodes": 602,
+        "active_set_sha256": "27961c0523220b9fa7ceca987c3e7cddcaf2954b32b668ec9f3039135843b614",
+        "boundary_nodes": 0,
+        "boundary_band_mm": 1e-8,
+        "boundary_switch_operator_scale": 0,
+        "material_calibration": 5.550691408581602e-14,
+        "single_band_calibration": [
+          [
+            -1,
+            0,
+            true,
+            2.220446049250313e-16,
+            8.453217323339652e-11
+          ],
+          [
+            1,
+            1,
+            true,
+            1.3597399555105182e-16,
+            4.661002754184251e-11
+          ],
+          [
+            null,
+            null,
+            true,
+            null,
+            null
+          ]
+        ],
+        "original_contact_gradient_checks": {
+          "original_gradient_l2_difference": 4.3065961531647747e-13,
+          "original_potential_abs_difference_Nmm": 1.3322676295501878e-15,
+          "base_and_perturbed_active_counts_match": true,
+          "base_energy_matches": true,
+          "base_gradient_matches": true,
+          "all_probed_HVPs_consistent": true,
+          "all_probed_active_sets_unchanged": true
+        },
+        "unchanged_probe_directions": [
+          "random_0",
+          "random_1",
+          "lowest_total_mode"
+        ]
+      }
+    }
+  ]
+}
