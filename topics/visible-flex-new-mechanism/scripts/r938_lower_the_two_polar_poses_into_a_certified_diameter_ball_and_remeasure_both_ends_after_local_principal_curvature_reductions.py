@@ -178,7 +178,14 @@ def main():
                 for j,(s,u) in enumerate(thinspace):thinW[j]=rescue.change(thinW[j],s,u,regions,f*coef)
                 for w,v in zip(regions,f*coef):region_history.append([*w[:4],*w[4],*w[5],w[6],float(v)])
                 save()
-            rep.update(global_radius_upper=shell.limit+used,native_shoulder_origin_bound=1.42724,
+            exact_spent=Q(0)
+            for row in region_history:
+                _,_,ws,wu,cs,cu,nx,ny,nz,_,amp=map(lambda x:Q(float(x)),row)
+                normal_upper=(1+nx*nx+ny*ny+nz*nz)/2
+                exact_spent+=abs(amp)*normal_upper*Q(4**4,2*5**5)*((ws*cs)**2+(wu*cu)**2)
+            total=Q(float(shell.limit))+exact_spent
+            if total>=Q(31,20):raise ArithmeticError('The exact all-angle position radius exceeds the true waist budget')
+            rep.update(global_radius_upper=np.nextafter(float(total),np.inf),exact_radius_fraction=str(total),native_shoulder_origin_bound=1.42724,
                        exact_open_lock=so['hard_lock'],local_patches=len(region_history))
             if rep['global_radius_upper']>=1.55:raise ArithmeticError('Position reserve exceeded the true waist diameter')
             for j,(Wj,v) in enumerate(zip(fullW,full)):
