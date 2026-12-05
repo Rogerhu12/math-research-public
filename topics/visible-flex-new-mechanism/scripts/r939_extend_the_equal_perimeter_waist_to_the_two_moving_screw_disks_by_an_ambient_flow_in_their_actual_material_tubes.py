@@ -136,6 +136,9 @@ def compose_fun(poly,x):
 class ScrewFrame:
     def __init__(self,t,fit,samples):
         q=fit['q'];self.t=t
+        self.wide=bool(fit.get('spread_rigid_motion',False))
+        self.outer=1.04 if self.wide else OUTER
+        self.shell=.26 if self.wide else SHELL
         self.dp=fit['pitch'];self.dh=fit['h']-.69
         self.p=t*self.dp;self.h=.69+t*self.dh
         l=self.p/S;dl=self.dp/S;h=self.h;dh=self.dh
@@ -146,7 +149,8 @@ class ScrewFrame:
             b=-l*g/(h*(d-l*l))
             db=-(dl*g+l*dg)/(h*(d-l*l))-b*(dh/h-2*l*dl/(d-l*l))
             return np.stack((S*g,b,S*dg,db),axis=-1)
-        self.grid=np.linspace(-1.,1.,2*samples+1)
+        extent=1.06 if self.wide else 1.
+        self.grid=np.linspace(-extent,extent,2*samples+1)
         self.z,self.b,self.zt,self.bt=primitive(self.grid,integrands)
         self.K=self.z(self.grid)-self.p*self.h*self.b(self.grid)
         if np.min(np.diff(self.K))<=0:raise ArithmeticError('Nonpositive meridian inverse')
@@ -182,7 +186,7 @@ class ScrewFrame:
         f[2]=f[2]+self.r0
         rr=np.hypot(f[1].x[0],f[2].x[0]);th=np.arctan2(f[1].x[0],f[2].x[0])
         k0=f[0].x[0]-self.p*self.h*th
-        ok=(rr>.16)&(abs(th)<2.5)&(k0>self.K[0])&(k0<self.K[-1])
+        ok=(rr>(.08 if self.wide else .16))&(abs(th)<(2.8 if self.wide else 2.5))&(k0>self.K[0])&(k0<self.K[-1])
         if not np.any(ok):return order[:0],None
         f=[v.take(ok) for v in f];order=order[ok];k0=k0[ok]
         az=argument(f[1],f[2]);k=f[0]-self.p*self.h*az
@@ -197,7 +201,7 @@ class ScrewFrame:
         unit=rotate(self.Q.T,[cs*sv,-sn,cs*cv])
         rad=S*self.h*(cs*cs-(self.p/S)**2).sqrt()
         delta=(f[1]*f[1]+f[2]*f[2]).sqrt()-rad
-        ok=(unit[2].x[0]>np.cos(OUTER))&(abs(delta.x[0])<SHELL)
+        ok=(unit[2].x[0]>np.cos(self.outer))&(abs(delta.x[0])<self.shell)
         if not np.any(ok):return order[:0],None
         return order[ok],([a.take(ok) for a in unit],eta.take(ok),v.take(ok),delta.take(ok))
 
@@ -222,15 +226,24 @@ class ScrewFrame:
         return np.stack([f.x for f in [a+b for a,b in zip(y,self.P)]],axis=2)
 
     def rate(self,W):
-        ans=np.zeros_like(W);idx,data=self.inverse(W)
+        ans=np.zeros_like(W)
+        if self.wide:
+            xyz=[Jet(W[:,:,j]) for j in range(3)]
+            scale=step((xyz[2]-.018)/(.59-.018))*step((16.-sum(z*z for z in xyz))/7.)
+            rot=rotate(self.dO@self.O.T,[z-c for z,c in zip(xyz,self.P)])
+            rigid=[v+c for v,c in zip(rot,self.dP)]
+            ans=np.stack([(scale*v).x for v in rigid],axis=2)
+        idx,data=self.inverse(W)
         if not len(idx):return ans
         unit,e,v,d=data
-        c0,c1=np.cos(CUT),np.cos(OUTER)
-        chi=step((unit[2]-c1)/(c0-c1))*step((SHELL-d)/(SHELL-INNER))*step((d+SHELL)/(SHELL-INNER))
+        c0,c1=np.cos(CUT),np.cos(self.outer)
+        chi=step((unit[2]-c1)/(c0-c1))*step((self.shell-d)/(self.shell-INNER))*step((d+self.shell)/(self.shell-INNER))
         pos,vel=self.local(unit,e,v,d)
         ro=rotate(self.dO,[a-b for a,b in zip(pos,self.pole)])
         rv=rotate(self.O,[a-b for a,b in zip(vel,self.dpole)])
-        ans[:,idx]=np.stack([(chi*(a+b+c)).x for a,b,c in zip(ro,rv,self.dP)],axis=2)
+        velocity=[a+b+c for a,b,c in zip(ro,rv,self.dP)]
+        if self.wide:velocity=[a-b.take(idx) for a,b in zip(velocity,rigid)]
+        ans[:,idx]+=np.stack([(chi*v).x for v in velocity],axis=2)
         return ans
 
 
