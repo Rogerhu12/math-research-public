@@ -13,7 +13,7 @@ def mul(a,b):return a.multiply(b[:,None]).tocsr()
 
 
 class Basis:
-    def __init__(self,s,u,bound,nr,na):
+    def __init__(self,s,u,bound,nr,na,quadrature=True):
         knots=np.linspace(-bound,bound,nr+1);knots=np.r_[[knots[0]]*4,knots[1:-1],[knots[-1]]*4]
         spline=BSpline(knots,np.eye(len(knots)-4),3,extrapolate=False)
         h=np.clip((bound-abs(s))/.35,0,1);ds=-np.sign(s)/.35
@@ -33,10 +33,11 @@ class Basis:
             vv=(R[i,k,None]*factors[iu][i]).ravel()
             self.fields.append(sparse.csr_matrix((vv,(rr,cc)),shape=(len(s),self.n)))
         rad,inv=np.unique(s,return_inverse=True);ang=np.unique(u)
-        if len(s)!=len(rad)*len(ang):
-            raise ValueError('the archived coordinates are not a product quadrature grid')
-        dr=np.gradient(rad)
-        self.cell=dr[inv]*(2*np.pi/len(ang))
+        self.cell=None
+        if quadrature:
+            if len(s)!=len(rad)*len(ang):
+                raise ValueError('the archived integration coordinates are not a product quadrature grid')
+            self.cell=np.gradient(rad)[inv]*(2*np.pi/len(ang))
         self.knots=knots;self.na=na
 
 
