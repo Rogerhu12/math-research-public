@@ -97,7 +97,10 @@ def main():
         def read_geom(Y,ds,allpairs):
             ret=[]
             for W,h in zip(Y,hard):
-                meas=S.parent.actual(W,h,0.)
+                F=W.reshape(6,-1,3);B=S.parent.diam.Budget(F,None,h,0)
+                meas=dict(**B.identity(),actual_balls_at_shared_initial_radius=B.balls(rad)[0],
+                          initial_radius_used=rad,maximum_absolute_curvature=float(abs(B.k).max()),
+                          curvature_times_initial_radius=float(rad*abs(B.k).max()))
                 ret.append(meas)
             return ret
         reduced=[(h[0][::5],h[1][::5]) for h in hard];rad=.2997
