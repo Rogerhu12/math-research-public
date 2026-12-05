@@ -1,0 +1,1302 @@
+{
+  "model": "H150",
+  "wall_mm": [
+    0.2,
+    0.4,
+    0.6,
+    0.8
+  ],
+  "orientation_step_deg": 5,
+  "material_phase_spacing_deg": 5,
+  "source_files": [
+    {
+      "h_mm": 0.2,
+      "archive": "47481123765/1/H020-return155-actual-iteration3-mapped-current-source/15919998162/f9e9ea9b5def827a4450b566d8eef931bde173ac74b9aeb9bbc2ec80fb93f013",
+      "receipt": {
+        "path": "results/source_receipts/H020_actual_step5_complete_return_to_zero_4f20805d.json",
+        "source_commit": "d1561ae68ae768e01f457bf2451ac2891250cc75",
+        "sha256": "a6a3261386c054a89e3aca623c651ce5f43579d840c983467a7b6b10d8afb9c9",
+        "bytes": 25721
+      },
+      "csv": {
+        "path": "results/runs/47481123765/extension-1-H020-return155-actual-iteration3-mapped-current-source/output/phase_history.csv",
+        "source_commit": "44e636cab64e818a98d72d5f02b211445360735e",
+        "sha256": "467547ca42d2a4a5bd7a0c16cf08148fcbe7b9eba4c81116a523ad6618fdf1e6",
+        "bytes": 24248
+      }
+    },
+    {
+      "h_mm": 0.4,
+      "archive": "47457971285/1/H040-actual-return145-iteration12-zero-face-history-continue/15916436797/d41ce29f9935619f7290d93ea4767d72efcef98a5c5deeea4833ce2a0fc124f5",
+      "receipt": {
+        "path": "results/source_receipts/H040_actual_step5_complete_return_to_zero_4f20805d.json",
+        "source_commit": "d1561ae68ae768e01f457bf2451ac2891250cc75",
+        "sha256": "09fd0f1cb3667c5bfab933499831bed6e73deb0dc76a82fd4c85181d628df4e8",
+        "bytes": 27042
+      },
+      "csv": {
+        "path": "results/runs/47457971285/extension-1-H040-actual-return145-iteration12-zero-face-history-continue/output/phase_history.csv",
+        "source_commit": "670af6d3122ed53b638d9a67467278ae2d27f913",
+        "sha256": "581f34f133c6d5a6777aad6be948643a630f00cc309bf27c53f185ae6db9fcb0",
+        "bytes": 24176
+      }
+    },
+    {
+      "h_mm": 0.6,
+      "archive": "47458606490/1/H060-actual-step5-return20-source-iterate0-to-original-zero/15907199663/a1bdb03b75e2041b5dc975b63d09180f181f39920a094935cf45c7316094c06e",
+      "receipt": {
+        "path": "results/source_receipts/H060_actual_step5_complete_return_to_zero_4f20805d.json",
+        "source_commit": "d1561ae68ae768e01f457bf2451ac2891250cc75",
+        "sha256": "659a364b6fbae0b52991ef35d59c8900c9692deea8d27a93275b7277814d4ca2",
+        "bytes": 12768
+      },
+      "csv": {
+        "path": "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/phase_history.csv",
+        "source_commit": "446cdbe8acca8787cde6a201539ededa26310c94",
+        "sha256": "216083cb426cb57d618d28402ebda5636456c2db444de60eeb17a48994db92ff",
+        "bytes": 24106
+      }
+    },
+    {
+      "h_mm": 0.8,
+      "archive": "3843076e4ba94aeea984daecf04b6f3c46cdca7b0c4389c380bfb3c54945b2cb",
+      "csv": {
+        "path": "results/runs/47540123776/extension-1-H080-read-original-return135-through-last-measured-control/output/H080_original_measured_phase_history.csv",
+        "bytes": 24073,
+        "sha256": "20b5372fd308a17816283bf0eb7006c7fb2605dd75dad2b1c1aba78288e7f81d",
+        "source_commit": "becf18112900407dc903a942f43ade7f3b0e295e"
+      },
+      "receipt": {
+        "path": "results/source_receipts/H080_actual_step5_complete_return_to_zero_4f20805d.json",
+        "source_commit": "875ff59f14d554f287a0d7002864049e430cc44f",
+        "bytes": 8968,
+        "sha256": "ad25ed767586ddd38467d9280b8b4aa4a062c4507acf398bd9c03b4905a1f400"
+      }
+    }
+  ],
+  "accepted_points_per_history": 73,
+  "matched_outgoing_and_return_controls": 73,
+  "measured_global_peak_absolute_and_location": [
+    {
+      "h_mm": 0.2,
+      "peaks": {
+        "C_mm": {
+          "absolute": 8.977422205948898,
+          "signed": 8.977422205948898,
+          "degree": 0,
+          "leg": "out",
+          "index": 0
+        },
+        "total_J": {
+          "absolute": 0.0017029854175747497,
+          "signed": 0.0017029854175747497,
+          "degree": 65,
+          "leg": "out",
+          "index": 13
+        },
+        "membrane_J": {
+          "absolute": 0.000021173382311063682,
+          "signed": 0.000021173382311063682,
+          "degree": 45,
+          "leg": "out",
+          "index": 9
+        },
+        "bending_J": {
+          "absolute": 0.0016818127464461828,
+          "signed": 0.0016818127464461828,
+          "degree": 135,
+          "leg": "out",
+          "index": 27
+        },
+        "torque_Nm": {
+          "absolute": 0.0033815013316863315,
+          "signed": -0.0033815013316863315,
+          "degree": 160,
+          "leg": "out",
+          "index": 32
+        },
+        "membrane_peak_abs": {
+          "absolute": 0.0002675838549281616,
+          "signed": 0.0002675838549281616,
+          "degree": 135,
+          "leg": "return",
+          "index": 45
+        },
+        "exterior_peak_abs": {
+          "absolute": 0.001818501787745469,
+          "signed": 0.001818501787745469,
+          "degree": 135,
+          "leg": "out",
+          "index": 27
+        },
+        "interior_peak_abs": {
+          "absolute": 0.0016746099644364297,
+          "signed": 0.0016746099644364297,
+          "degree": 135,
+          "leg": "out",
+          "index": 27
+        },
+        "maximum_surface_abs": {
+          "absolute": 0.001818501787745469,
+          "signed": 0.001818501787745469,
+          "degree": 135,
+          "leg": "out",
+          "index": 27
+        }
+      }
+    },
+    {
+      "h_mm": 0.4,
+      "peaks": {
+        "C_mm": {
+          "absolute": 8.977422205948898,
+          "signed": 8.977422205948898,
+          "degree": 0,
+          "leg": "out",
+          "index": 0
+        },
+        "total_J": {
+          "absolute": 0.013301027598185832,
+          "signed": 0.013301027598185832,
+          "degree": 45,
+          "leg": "out",
+          "index": 9
+        },
+        "membrane_J": {
+          "absolute": 0.0003118842836188611,
+          "signed": 0.0003118842836188611,
+          "degree": 45,
+          "leg": "out",
+          "index": 9
+        },
+        "bending_J": {
+          "absolute": 0.012989143358170292,
+          "signed": 0.012989143358170292,
+          "degree": 125,
+          "leg": "return",
+          "index": 47
+        },
+        "torque_Nm": {
+          "absolute": 0.026407340000132836,
+          "signed": -0.026407340000132836,
+          "degree": 160,
+          "leg": "out",
+          "index": 32
+        },
+        "membrane_peak_abs": {
+          "absolute": 0.0006051695321366606,
+          "signed": 0.0006051695321366606,
+          "degree": 135,
+          "leg": "return",
+          "index": 45
+        },
+        "exterior_peak_abs": {
+          "absolute": 0.0035781366483164786,
+          "signed": 0.0035781366483164786,
+          "degree": 45,
+          "leg": "out",
+          "index": 9
+        },
+        "interior_peak_abs": {
+          "absolute": 0.003159061270266065,
+          "signed": 0.003159061270266065,
+          "degree": 125,
+          "leg": "return",
+          "index": 47
+        },
+        "maximum_surface_abs": {
+          "absolute": 0.0035781366483164786,
+          "signed": 0.0035781366483164786,
+          "degree": 45,
+          "leg": "out",
+          "index": 9
+        }
+      }
+    },
+    {
+      "h_mm": 0.6,
+      "peaks": {
+        "C_mm": {
+          "absolute": 8.977422205948898,
+          "signed": 8.977422205948898,
+          "degree": 0,
+          "leg": "out",
+          "index": 0
+        },
+        "total_J": {
+          "absolute": 0.043882767670876045,
+          "signed": 0.043882767670876045,
+          "degree": 45,
+          "leg": "out",
+          "index": 9
+        },
+        "membrane_J": {
+          "absolute": 0.001432294947173229,
+          "signed": 0.001432294947173229,
+          "degree": 135,
+          "leg": "return",
+          "index": 45
+        },
+        "bending_J": {
+          "absolute": 0.04245047275295633,
+          "signed": 0.04245047275295633,
+          "degree": 45,
+          "leg": "out",
+          "index": 9
+        },
+        "torque_Nm": {
+          "absolute": 0.08712653600887939,
+          "signed": 0.08712653600887939,
+          "degree": 20,
+          "leg": "out",
+          "index": 4
+        },
+        "membrane_peak_abs": {
+          "absolute": 0.000980949613812062,
+          "signed": 0.000980949613812062,
+          "degree": 45,
+          "leg": "out",
+          "index": 9
+        },
+        "exterior_peak_abs": {
+          "absolute": 0.005238374421585248,
+          "signed": 0.005238374421585248,
+          "degree": 135,
+          "leg": "return",
+          "index": 45
+        },
+        "interior_peak_abs": {
+          "absolute": 0.004594376479410638,
+          "signed": 0.004594376479410638,
+          "degree": 140,
+          "leg": "out",
+          "index": 28
+        },
+        "maximum_surface_abs": {
+          "absolute": 0.005238374421585248,
+          "signed": 0.005238374421585248,
+          "degree": 135,
+          "leg": "return",
+          "index": 45
+        }
+      }
+    },
+    {
+      "h_mm": 0.8,
+      "peaks": {
+        "C_mm": {
+          "absolute": 8.977422205948898,
+          "signed": 8.977422205948898,
+          "degree": 0,
+          "leg": "out",
+          "index": 0
+        },
+        "total_J": {
+          "absolute": 0.1019077919423415,
+          "signed": 0.1019077919423415,
+          "degree": 45,
+          "leg": "out",
+          "index": 9
+        },
+        "membrane_J": {
+          "absolute": 0.003907983037423309,
+          "signed": 0.003907983037423309,
+          "degree": 45,
+          "leg": "out",
+          "index": 9
+        },
+        "bending_J": {
+          "absolute": 0.09799980890491819,
+          "signed": 0.09799980890491819,
+          "degree": 45,
+          "leg": "out",
+          "index": 9
+        },
+        "torque_Nm": {
+          "absolute": 0.2023896409930296,
+          "signed": 0.2023896409930296,
+          "degree": 20,
+          "leg": "return",
+          "index": 68
+        },
+        "membrane_peak_abs": {
+          "absolute": 0.0013044883686680944,
+          "signed": 0.0013044883686680944,
+          "degree": 45,
+          "leg": "out",
+          "index": 9
+        },
+        "exterior_peak_abs": {
+          "absolute": 0.006932521098512622,
+          "signed": 0.006932521098512622,
+          "degree": 45,
+          "leg": "out",
+          "index": 9
+        },
+        "interior_peak_abs": {
+          "absolute": 0.006018437628936222,
+          "signed": 0.006018437628936222,
+          "degree": 45,
+          "leg": "out",
+          "index": 9
+        },
+        "maximum_surface_abs": {
+          "absolute": 0.006932521098512622,
+          "signed": 0.006932521098512622,
+          "degree": 45,
+          "leg": "out",
+          "index": 9
+        }
+      }
+    }
+  ],
+  "thickness_scaling": {
+    "total_J": {
+      "adjacent": [
+        {
+          "h_from_mm": 0.2,
+          "h_to_mm": 0.4,
+          "peak_ratio": 7.810417788032531,
+          "log_secant_slope": 2.9653997218117802
+        },
+        {
+          "h_from_mm": 0.4,
+          "h_to_mm": 0.6,
+          "peak_ratio": 3.2992013095936548,
+          "log_secant_slope": 2.9439781325518704
+        },
+        {
+          "h_from_mm": 0.6,
+          "h_to_mm": 0.8,
+          "peak_ratio": 2.322273579156569,
+          "log_secant_slope": 2.9287424469506984
+        }
+      ],
+      "endpoints": {
+        "h_from_mm": 0.2,
+        "h_to_mm": 0.8,
+        "peak_ratio": 59.840672087180934,
+        "log_secant_slope": 2.951527236755971
+      }
+    },
+    "torque_Nm": {
+      "adjacent": [
+        {
+          "h_from_mm": 0.2,
+          "h_to_mm": 0.4,
+          "peak_ratio": 7.8093537189185955,
+          "log_secant_slope": 2.96520315975125
+        },
+        {
+          "h_from_mm": 0.4,
+          "h_to_mm": 0.6,
+          "peak_ratio": 3.299330262284695,
+          "log_secant_slope": 2.9440745286863654
+        },
+        {
+          "h_from_mm": 0.6,
+          "h_to_mm": 0.8,
+          "peak_ratio": 2.32293914419372,
+          "log_secant_slope": 2.929738545007658
+        }
+      ],
+      "endpoints": {
+        "h_from_mm": 0.2,
+        "h_to_mm": 0.8,
+        "peak_ratio": 59.85200688715958,
+        "log_secant_slope": 2.9516638588109507
+      }
+    }
+  },
+  "maximum_normalized_amplitude_spread": {
+    "index": 3,
+    "degree": 15,
+    "leg": "out",
+    "C_over_C0": [
+      0.8519862340306327,
+      0.8497142797927971,
+      0.8489842425001791,
+      0.8486560829211112
+    ],
+    "span_percentage_points": 0.33301511095215064
+  },
+  "measured_same_control_normalized_amplitudes": [
+    {
+      "index": 0,
+      "degree": 0,
+      "leg": "out",
+      "C_over_C0": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "span_percentage_points": 0
+    },
+    {
+      "index": 1,
+      "degree": 5,
+      "leg": "out",
+      "C_over_C0": [
+        0.9830821181803916,
+        0.9820183656220287,
+        0.9818437582158652,
+        0.9818544303525547
+      ],
+      "span_percentage_points": 0.12383599645263699
+    },
+    {
+      "index": 2,
+      "degree": 10,
+      "leg": "out",
+      "C_over_C0": [
+        0.9326730554858095,
+        0.9302489182952272,
+        0.9297269593401258,
+        0.9296193671575363
+      ],
+      "span_percentage_points": 0.305368832827313
+    },
+    {
+      "index": 3,
+      "degree": 15,
+      "leg": "out",
+      "C_over_C0": [
+        0.8519862340306327,
+        0.8497142797927971,
+        0.8489842425001791,
+        0.8486560829211112
+      ],
+      "span_percentage_points": 0.33301511095215064
+    },
+    {
+      "index": 4,
+      "degree": 20,
+      "leg": "out",
+      "C_over_C0": [
+        0.7465295820410053,
+        0.7457758811424071,
+        0.74509765858455,
+        0.7446192916487064
+      ],
+      "span_percentage_points": 0.19102903922988412
+    },
+    {
+      "index": 5,
+      "degree": 25,
+      "leg": "out",
+      "C_over_C0": [
+        0.6227069516327552,
+        0.6228576131782779,
+        0.6221898254941323,
+        0.6215704574158021
+      ],
+      "span_percentage_points": 0.12871557624758445
+    },
+    {
+      "index": 6,
+      "degree": 30,
+      "leg": "out",
+      "C_over_C0": [
+        0.48401765286979326,
+        0.48380973316084613,
+        0.4830708396248644,
+        0.48236282914074413
+      ],
+      "span_percentage_points": 0.16548237290491263
+    },
+    {
+      "index": 7,
+      "degree": 35,
+      "leg": "out",
+      "C_over_C0": [
+        0.33158508953057425,
+        0.33107840860320376,
+        0.33046375979022863,
+        0.32985472417658407
+      ],
+      "span_percentage_points": 0.1730365353990182
+    },
+    {
+      "index": 8,
+      "degree": 40,
+      "leg": "out",
+      "C_over_C0": [
+        0.16849549445509418,
+        0.16821023232329602,
+        0.1679074821607835,
+        0.1675686473533693
+      ],
+      "span_percentage_points": 0.0926847101724887
+    },
+    {
+      "index": 9,
+      "degree": 45,
+      "leg": "out",
+      "C_over_C0": [
+        1.4673869724246513e-20,
+        -2.973793792937515e-17,
+        5.4172235923978625e-19,
+        -2.583905679443848e-18
+      ],
+      "span_percentage_points": 3.027966028861494e-15
+    },
+    {
+      "index": 10,
+      "degree": 50,
+      "leg": "out",
+      "C_over_C0": [
+        0,
+        4.9467341477577654e-17,
+        4.9467341477577654e-17,
+        -1.731356951715218e-16
+      ],
+      "span_percentage_points": 2.226030366490995e-14
+    },
+    {
+      "index": 11,
+      "degree": 55,
+      "leg": "out",
+      "C_over_C0": [
+        4.9467341477577654e-17,
+        1.9786936591031062e-16,
+        9.893468295515531e-17,
+        -3.9573873182062123e-16
+      ],
+      "span_percentage_points": 5.936080977309319e-14
+    },
+    {
+      "index": 12,
+      "degree": 60,
+      "leg": "out",
+      "C_over_C0": [
+        0,
+        9.893468295515531e-17,
+        1.9786936591031062e-16,
+        -6.925427806860872e-16
+      ],
+      "span_percentage_points": 8.90412146596398e-14
+    },
+    {
+      "index": 13,
+      "degree": 65,
+      "leg": "out",
+      "C_over_C0": [
+        9.893468295515531e-17,
+        2.9680404886546594e-16,
+        2.9680404886546594e-16,
+        -4.946734147757765e-16
+      ],
+      "span_percentage_points": 7.914774636412424e-14
+    },
+    {
+      "index": 14,
+      "degree": 70,
+      "leg": "out",
+      "C_over_C0": [
+        0,
+        2.9680404886546594e-16,
+        4.946734147757765e-16,
+        -7.914774636412425e-16
+      ],
+      "span_percentage_points": 1.2861508784170188e-13
+    },
+    {
+      "index": 15,
+      "degree": 75,
+      "leg": "out",
+      "C_over_C0": [
+        1.9786936591031062e-16,
+        2.9680404886546594e-16,
+        6.925427806860872e-16,
+        -7.914774636412425e-16
+      ],
+      "span_percentage_points": 1.4840202443273296e-13
+    },
+    {
+      "index": 16,
+      "degree": 80,
+      "leg": "out",
+      "C_over_C0": [
+        0,
+        3.9573873182062123e-16,
+        5.936080977309319e-16,
+        -1.1872161954618637e-15
+      ],
+      "span_percentage_points": 1.780824293192796e-13
+    },
+    {
+      "index": 17,
+      "degree": 85,
+      "leg": "out",
+      "C_over_C0": [
+        0,
+        3.9573873182062123e-16,
+        3.9573873182062123e-16,
+        -1.1872161954618637e-15
+      ],
+      "span_percentage_points": 1.582954927282485e-13
+    },
+    {
+      "index": 18,
+      "degree": 90,
+      "leg": "out",
+      "C_over_C0": [
+        3.9573873182062123e-16,
+        3.9573873182062123e-16,
+        5.936080977309319e-16,
+        -1.1872161954618637e-15
+      ],
+      "span_percentage_points": 1.780824293192796e-13
+    },
+    {
+      "index": 19,
+      "degree": 95,
+      "leg": "out",
+      "C_over_C0": [
+        0,
+        3.9573873182062123e-16,
+        1.9786936591031062e-16,
+        -1.3850855613721744e-15
+      ],
+      "span_percentage_points": 1.780824293192796e-13
+    },
+    {
+      "index": 20,
+      "degree": 100,
+      "leg": "out",
+      "C_over_C0": [
+        0,
+        1.9786936591031062e-16,
+        3.9573873182062123e-16,
+        -1.3850855613721744e-15
+      ],
+      "span_percentage_points": 1.780824293192796e-13
+    },
+    {
+      "index": 21,
+      "degree": 105,
+      "leg": "out",
+      "C_over_C0": [
+        4.946734147757765e-16,
+        4.946734147757765e-16,
+        4.946734147757765e-16,
+        -9.89346829551553e-16
+      ],
+      "span_percentage_points": 1.4840202443273296e-13
+    },
+    {
+      "index": 22,
+      "degree": 110,
+      "leg": "out",
+      "C_over_C0": [
+        1.9786936591031062e-16,
+        3.9573873182062123e-16,
+        4.946734147757765e-16,
+        -7.914774636412425e-16
+      ],
+      "span_percentage_points": 1.2861508784170188e-13
+    },
+    {
+      "index": 23,
+      "degree": 115,
+      "leg": "out",
+      "C_over_C0": [
+        5.936080977309319e-16,
+        3.9573873182062123e-16,
+        5.936080977309319e-16,
+        -6.925427806860872e-16
+      ],
+      "span_percentage_points": 1.286150878417019e-13
+    },
+    {
+      "index": 24,
+      "degree": 120,
+      "leg": "out",
+      "C_over_C0": [
+        9.893468295515531e-17,
+        2.9680404886546594e-16,
+        2.9680404886546594e-16,
+        -4.946734147757765e-16
+      ],
+      "span_percentage_points": 7.914774636412424e-14
+    },
+    {
+      "index": 25,
+      "degree": 125,
+      "leg": "out",
+      "C_over_C0": [
+        1.4840202443273297e-16,
+        9.893468295515531e-17,
+        2.4733670738788826e-16,
+        -3.9573873182062123e-16
+      ],
+      "span_percentage_points": 6.430754392085094e-14
+    },
+    {
+      "index": 26,
+      "degree": 130,
+      "leg": "out",
+      "C_over_C0": [
+        1.4840202443273297e-16,
+        1.2366835369394413e-16,
+        1.2366835369394413e-16,
+        -1.9786936591031062e-16
+      ],
+      "span_percentage_points": 3.462713903430436e-14
+    },
+    {
+      "index": 27,
+      "degree": 135,
+      "leg": "out",
+      "C_over_C0": [
+        -3.987644120084141e-19,
+        2.962839262110156e-17,
+        -1.543685112995286e-18,
+        2.3334118118169986e-18
+      ],
+      "span_percentage_points": 3.1172077734096852e-15
+    },
+    {
+      "index": 28,
+      "degree": 140,
+      "leg": "out",
+      "C_over_C0": [
+        0.16849556498887536,
+        0.16821038185774767,
+        0.16790753584906956,
+        0.16756864296879825
+      ],
+      "span_percentage_points": 0.09269220200771033
+    },
+    {
+      "index": 29,
+      "degree": 145,
+      "leg": "out",
+      "C_over_C0": [
+        0.3315854616714723,
+        0.33107811253804625,
+        0.33046375049151455,
+        0.3298547382448857
+      ],
+      "span_percentage_points": 0.1730723426586589
+    },
+    {
+      "index": 30,
+      "degree": 150,
+      "leg": "out",
+      "C_over_C0": [
+        0.4840175717314877,
+        0.48380920053721027,
+        0.48307078608310927,
+        0.4823628512145372
+      ],
+      "span_percentage_points": 0.16547205169504808
+    },
+    {
+      "index": 31,
+      "degree": 155,
+      "leg": "out",
+      "C_over_C0": [
+        0.6227070239083137,
+        0.6228575471097464,
+        0.622189833324159,
+        0.6215704144557184
+      ],
+      "span_percentage_points": 0.12871326540280226
+    },
+    {
+      "index": 32,
+      "degree": 160,
+      "leg": "out",
+      "C_over_C0": [
+        0.7465294284770769,
+        0.7457758178588624,
+        0.745097759370183,
+        0.744619280309998
+      ],
+      "span_percentage_points": 0.19101481670789067
+    },
+    {
+      "index": 33,
+      "degree": 165,
+      "leg": "out",
+      "C_over_C0": [
+        0.8519851136323715,
+        0.8497141717365139,
+        0.8489841144421657,
+        0.848656149042065
+      ],
+      "span_percentage_points": 0.33289645903065157
+    },
+    {
+      "index": 34,
+      "degree": 170,
+      "leg": "out",
+      "C_over_C0": [
+        0.9326732661541486,
+        0.9302491314073342,
+        0.9297268846866625,
+        0.9296194053569674
+      ],
+      "span_percentage_points": 0.3053860797181174
+    },
+    {
+      "index": 35,
+      "degree": 175,
+      "leg": "out",
+      "C_over_C0": [
+        0.9830815232812666,
+        0.9820183514478301,
+        0.9818436385904236,
+        0.9818543523310759
+      ],
+      "span_percentage_points": 0.12378846908430718
+    },
+    {
+      "index": 36,
+      "degree": 180,
+      "leg": "out",
+      "C_over_C0": [
+        0.999999924925707,
+        0.9999998343602563,
+        0.999999999021362,
+        0.9999999994556529
+      ],
+      "span_percentage_points": 0.000016509539657594274
+    },
+    {
+      "index": 37,
+      "degree": 175,
+      "leg": "return",
+      "C_over_C0": [
+        0.9830821180717276,
+        0.9820183656236671,
+        0.9818437582157942,
+        0.9818544303529619
+      ],
+      "span_percentage_points": 0.12383598559334574
+    },
+    {
+      "index": 38,
+      "degree": 170,
+      "leg": "return",
+      "C_over_C0": [
+        0.9326733148409233,
+        0.9302487858568127,
+        0.9297269282749876,
+        0.9296193674390028
+      ],
+      "span_percentage_points": 0.30539474019205537
+    },
+    {
+      "index": 39,
+      "degree": 165,
+      "leg": "return",
+      "C_over_C0": [
+        0.8519853106680333,
+        0.8497142283812802,
+        0.8489842776013956,
+        0.848656127812601
+      ],
+      "span_percentage_points": 0.33291828554322667
+    },
+    {
+      "index": 40,
+      "degree": 160,
+      "leg": "return",
+      "C_over_C0": [
+        0.7465294249919352,
+        0.7457758083406621,
+        0.7450977272983706,
+        0.7446192591815506
+      ],
+      "span_percentage_points": 0.1910165810384612
+    },
+    {
+      "index": 41,
+      "degree": 155,
+      "leg": "return",
+      "C_over_C0": [
+        0.6227069660646708,
+        0.6228573608717829,
+        0.6221897101163326,
+        0.6215703934230346
+      ],
+      "span_percentage_points": 0.1286967448748344
+    },
+    {
+      "index": 42,
+      "degree": 150,
+      "leg": "return",
+      "C_over_C0": [
+        0.4840175136037112,
+        0.48380948947406033,
+        0.4830708643402767,
+        0.4823628303001312
+      ],
+      "span_percentage_points": 0.16546833035799846
+    },
+    {
+      "index": 43,
+      "degree": 145,
+      "leg": "return",
+      "C_over_C0": [
+        0.3315853491503603,
+        0.3310784283087216,
+        0.3304637854794524,
+        0.3298547174971211
+      ],
+      "span_percentage_points": 0.1730631653239223
+    },
+    {
+      "index": 44,
+      "degree": 140,
+      "leg": "return",
+      "C_over_C0": [
+        0.1684954532280191,
+        0.16821052810255566,
+        0.1679075112501414,
+        0.1675686224555766
+      ],
+      "span_percentage_points": 0.09268307724424885
+    },
+    {
+      "index": 45,
+      "degree": 135,
+      "leg": "return",
+      "C_over_C0": [
+        8.15834111710077e-21,
+        -1.8459044010859286e-20,
+        -3.18246597291234e-19,
+        3.1414798312334984e-17
+      ],
+      "span_percentage_points": 3.1733044909626222e-15
+    },
+    {
+      "index": 46,
+      "degree": 130,
+      "leg": "return",
+      "C_over_C0": [
+        4.9467341477577654e-17,
+        -7.420101221636648e-17,
+        1.4840202443273297e-16,
+        -1.4840202443273297e-16
+      ],
+      "span_percentage_points": 2.9680404886546595e-14
+    },
+    {
+      "index": 47,
+      "degree": 125,
+      "leg": "return",
+      "C_over_C0": [
+        1.4840202443273297e-16,
+        0,
+        2.9680404886546594e-16,
+        -3.9573873182062123e-16
+      ],
+      "span_percentage_points": 6.925427806860872e-14
+    },
+    {
+      "index": 48,
+      "degree": 120,
+      "leg": "return",
+      "C_over_C0": [
+        0,
+        1.9786936591031062e-16,
+        5.936080977309319e-16,
+        -4.946734147757765e-16
+      ],
+      "span_percentage_points": 1.0882815125067084e-13
+    },
+    {
+      "index": 49,
+      "degree": 115,
+      "leg": "return",
+      "C_over_C0": [
+        2.9680404886546594e-16,
+        1.9786936591031062e-16,
+        5.936080977309319e-16,
+        -6.925427806860872e-16
+      ],
+      "span_percentage_points": 1.286150878417019e-13
+    },
+    {
+      "index": 50,
+      "degree": 110,
+      "leg": "return",
+      "C_over_C0": [
+        1.9786936591031062e-16,
+        2.9680404886546594e-16,
+        7.914774636412425e-16,
+        -6.925427806860872e-16
+      ],
+      "span_percentage_points": 1.4840202443273296e-13
+    },
+    {
+      "index": 51,
+      "degree": 105,
+      "leg": "return",
+      "C_over_C0": [
+        4.946734147757765e-16,
+        2.9680404886546594e-16,
+        8.90412146596398e-16,
+        -9.89346829551553e-16
+      ],
+      "span_percentage_points": 1.879758976147951e-13
+    },
+    {
+      "index": 52,
+      "degree": 100,
+      "leg": "return",
+      "C_over_C0": [
+        1.9786936591031062e-16,
+        0,
+        3.9573873182062123e-16,
+        -1.3850855613721744e-15
+      ],
+      "span_percentage_points": 1.780824293192796e-13
+    },
+    {
+      "index": 53,
+      "degree": 95,
+      "leg": "return",
+      "C_over_C0": [
+        3.9573873182062123e-16,
+        0,
+        7.914774636412425e-16,
+        -1.3850855613721744e-15
+      ],
+      "span_percentage_points": 2.1765630250134168e-13
+    },
+    {
+      "index": 54,
+      "degree": 90,
+      "leg": "return",
+      "C_over_C0": [
+        3.9573873182062123e-16,
+        1.9786936591031062e-16,
+        7.914774636412425e-16,
+        -1.1872161954618637e-15
+      ],
+      "span_percentage_points": 1.978693659103106e-13
+    },
+    {
+      "index": 55,
+      "degree": 85,
+      "leg": "return",
+      "C_over_C0": [
+        1.9786936591031062e-16,
+        1.9786936591031062e-16,
+        5.936080977309319e-16,
+        -1.1872161954618637e-15
+      ],
+      "span_percentage_points": 1.780824293192796e-13
+    },
+    {
+      "index": 56,
+      "degree": 80,
+      "leg": "return",
+      "C_over_C0": [
+        3.9573873182062123e-16,
+        1.9786936591031062e-16,
+        9.89346829551553e-16,
+        -1.1872161954618637e-15
+      ],
+      "span_percentage_points": 2.1765630250134168e-13
+    },
+    {
+      "index": 57,
+      "degree": 75,
+      "leg": "return",
+      "C_over_C0": [
+        3.9573873182062123e-16,
+        1.9786936591031062e-16,
+        6.925427806860872e-16,
+        -7.914774636412425e-16
+      ],
+      "span_percentage_points": 1.4840202443273296e-13
+    },
+    {
+      "index": 58,
+      "degree": 70,
+      "leg": "return",
+      "C_over_C0": [
+        2.9680404886546594e-16,
+        0,
+        5.936080977309319e-16,
+        -8.90412146596398e-16
+      ],
+      "span_percentage_points": 1.4840202443273299e-13
+    },
+    {
+      "index": 59,
+      "degree": 65,
+      "leg": "return",
+      "C_over_C0": [
+        3.9573873182062123e-16,
+        2.9680404886546594e-16,
+        4.946734147757765e-16,
+        -4.946734147757765e-16
+      ],
+      "span_percentage_points": 9.89346829551553e-14
+    },
+    {
+      "index": 60,
+      "degree": 60,
+      "leg": "return",
+      "C_over_C0": [
+        2.9680404886546594e-16,
+        9.893468295515531e-17,
+        1.9786936591031062e-16,
+        -6.925427806860872e-16
+      ],
+      "span_percentage_points": 9.89346829551553e-14
+    },
+    {
+      "index": 61,
+      "degree": 55,
+      "leg": "return",
+      "C_over_C0": [
+        1.9786936591031062e-16,
+        1.9786936591031062e-16,
+        1.9786936591031062e-16,
+        -3.9573873182062123e-16
+      ],
+      "span_percentage_points": 5.936080977309319e-14
+    },
+    {
+      "index": 62,
+      "degree": 50,
+      "leg": "return",
+      "C_over_C0": [
+        1.731356951715218e-16,
+        0,
+        9.893468295515531e-17,
+        -2.226030366490995e-16
+      ],
+      "span_percentage_points": 3.957387318206213e-14
+    },
+    {
+      "index": 63,
+      "degree": 45,
+      "leg": "return",
+      "C_over_C0": [
+        7.607215196710907e-17,
+        4.8601081351141756e-20,
+        1.0553693302359837e-18,
+        -3.156867627863845e-17
+      ],
+      "span_percentage_points": 1.0764082824574753e-14
+    },
+    {
+      "index": 64,
+      "degree": 40,
+      "leg": "return",
+      "C_over_C0": [
+        0.16849587200368127,
+        0.16821047346719833,
+        0.16790749736663987,
+        0.16756863201460917
+      ],
+      "span_percentage_points": 0.09272399890720984
+    },
+    {
+      "index": 65,
+      "degree": 35,
+      "leg": "return",
+      "C_over_C0": [
+        0.3315854555018093,
+        0.33107814310555933,
+        0.33046375155660557,
+        0.3298547091816686
+      ],
+      "span_percentage_points": 0.1730746320140697
+    },
+    {
+      "index": 66,
+      "degree": 30,
+      "leg": "return",
+      "C_over_C0": [
+        0.48401790635400255,
+        0.48380928861012695,
+        0.4830708323488403,
+        0.48236281451711754
+      ],
+      "span_percentage_points": 0.16550918368850032
+    },
+    {
+      "index": 67,
+      "degree": 25,
+      "leg": "return",
+      "C_over_C0": [
+        0.6227071957131256,
+        0.6228575133031861,
+        0.6221897798070638,
+        0.6215704431702261
+      ],
+      "span_percentage_points": 0.1287070132959922
+    },
+    {
+      "index": 68,
+      "degree": 20,
+      "leg": "return",
+      "C_over_C0": [
+        0.7465298172941419,
+        0.7457758759666397,
+        0.7450977189097788,
+        0.7446192777681903
+      ],
+      "span_percentage_points": 0.191053952595166
+    },
+    {
+      "index": 69,
+      "degree": 15,
+      "leg": "return",
+      "C_over_C0": [
+        0.8519857260132447,
+        0.8497142270489734,
+        0.8489842739584117,
+        0.8486560693763447
+      ],
+      "span_percentage_points": 0.33296566368999914
+    },
+    {
+      "index": 70,
+      "degree": 10,
+      "leg": "return",
+      "C_over_C0": [
+        0.9326729527705313,
+        0.9302488977337386,
+        0.929726969904033,
+        0.9296193539075712
+      ],
+      "span_percentage_points": 0.3053598862960083
+    },
+    {
+      "index": 71,
+      "degree": 5,
+      "leg": "return",
+      "C_over_C0": [
+        0.9830820177094995,
+        0.982018351505654,
+        0.9818436385904203,
+        0.981854417349756
+      ],
+      "span_percentage_points": 0.12383791190792026
+    },
+    {
+      "index": 72,
+      "degree": 0,
+      "leg": "return",
+      "C_over_C0": [
+        0.999999925068246,
+        0.9999998343602771,
+        0.9999999990213623,
+        0.9999999994556734
+      ],
+      "span_percentage_points": 0.000016509539635389814
+    }
+  ],
+  "scope": "Four H150 free-orientation histories follow their own preceding fields on the same 5-degree loading schedule. Thickness secants are calculated from observed global sampled peaks in each discrete history. A maximum can occur on either leg; equivalent angles may differ below the source resolution. The comparisons do not extend spatial or angular convergence to these four entire histories."
+}

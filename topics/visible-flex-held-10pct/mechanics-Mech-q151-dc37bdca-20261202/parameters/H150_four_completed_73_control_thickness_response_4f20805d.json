@@ -1,0 +1,71 @@
+{
+  "model": "H150",
+  "step_deg": 5,
+  "histories": [
+    {
+      "h_mm": 0.2,
+      "archive": "47481123765/1/H020-return155-actual-iteration3-mapped-current-source/15919998162/f9e9ea9b5def827a4450b566d8eef931bde173ac74b9aeb9bbc2ec80fb93f013",
+      "receipt": {
+        "path": "results/source_receipts/H020_actual_step5_complete_return_to_zero_4f20805d.json",
+        "source_commit": "d1561ae68ae768e01f457bf2451ac2891250cc75",
+        "sha256": "a6a3261386c054a89e3aca623c651ce5f43579d840c983467a7b6b10d8afb9c9",
+        "bytes": 25721
+      },
+      "csv": {
+        "path": "results/runs/47481123765/extension-1-H020-return155-actual-iteration3-mapped-current-source/output/phase_history.csv",
+        "source_commit": "44e636cab64e818a98d72d5f02b211445360735e",
+        "sha256": "467547ca42d2a4a5bd7a0c16cf08148fcbe7b9eba4c81116a523ad6618fdf1e6",
+        "bytes": 24248
+      }
+    },
+    {
+      "h_mm": 0.4,
+      "archive": "47457971285/1/H040-actual-return145-iteration12-zero-face-history-continue/15916436797/d41ce29f9935619f7290d93ea4767d72efcef98a5c5deeea4833ce2a0fc124f5",
+      "receipt": {
+        "path": "results/source_receipts/H040_actual_step5_complete_return_to_zero_4f20805d.json",
+        "source_commit": "d1561ae68ae768e01f457bf2451ac2891250cc75",
+        "sha256": "09fd0f1cb3667c5bfab933499831bed6e73deb0dc76a82fd4c85181d628df4e8",
+        "bytes": 27042
+      },
+      "csv": {
+        "path": "results/runs/47457971285/extension-1-H040-actual-return145-iteration12-zero-face-history-continue/output/phase_history.csv",
+        "source_commit": "670af6d3122ed53b638d9a67467278ae2d27f913",
+        "sha256": "581f34f133c6d5a6777aad6be948643a630f00cc309bf27c53f185ae6db9fcb0",
+        "bytes": 24176
+      }
+    },
+    {
+      "h_mm": 0.6,
+      "archive": "47458606490/1/H060-actual-step5-return20-source-iterate0-to-original-zero/15907199663/a1bdb03b75e2041b5dc975b63d09180f181f39920a094935cf45c7316094c06e",
+      "receipt": {
+        "path": "results/source_receipts/H060_actual_step5_complete_return_to_zero_4f20805d.json",
+        "source_commit": "d1561ae68ae768e01f457bf2451ac2891250cc75",
+        "sha256": "659a364b6fbae0b52991ef35d59c8900c9692deea8d27a93275b7277814d4ca2",
+        "bytes": 12768
+      },
+      "csv": {
+        "path": "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/phase_history.csv",
+        "source_commit": "446cdbe8acca8787cde6a201539ededa26310c94",
+        "sha256": "216083cb426cb57d618d28402ebda5636456c2db444de60eeb17a48994db92ff",
+        "bytes": 24106
+      }
+    },
+    {
+      "h_mm": 0.8,
+      "archive": "3843076e4ba94aeea984daecf04b6f3c46cdca7b0c4389c380bfb3c54945b2cb",
+      "csv": {
+        "path": "results/runs/47540123776/extension-1-H080-read-original-return135-through-last-measured-control/output/H080_original_measured_phase_history.csv",
+        "bytes": 24073,
+        "sha256": "20b5372fd308a17816283bf0eb7006c7fb2605dd75dad2b1c1aba78288e7f81d",
+        "source_commit": "becf18112900407dc903a942f43ade7f3b0e295e"
+      },
+      "receipt": {
+        "path": "results/source_receipts/H080_actual_step5_complete_return_to_zero_4f20805d.json",
+        "source_commit": "875ff59f14d554f287a0d7002864049e430cc44f",
+        "bytes": 8968,
+        "sha256": "ad25ed767586ddd38467d9280b8b4aa4a062c4507acf398bd9c03b4905a1f400"
+      }
+    }
+  ],
+  "material_phase_spacing_deg": 5
+}
