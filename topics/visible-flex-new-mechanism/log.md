@@ -503,3 +503,8 @@ Native87在03:07:14/03:07:26真实公开pull、03:07:26私pull，真实三README
 - [47482528878 两极全球实物](notes/2026-12-05-47482528878-the-two-pole-charts-are-globally-invertible-through-time-but-the-scalar-sphere-metric-misses-the-moving-worlds.md)已付两个17相全谱 $.93267/.94143$，正标全时严格下界 $.04539352$；已归档完整两阶实物、物理量及九个末算子。先前尝试的九次未落盘解和恢复记录均在同注。
 
 - [47484035094 全球两极的真实张量](./notes/2026-12-05-47484035094-one-general-tensor-improves-the-two-pole-reference-while-the-first-coupled-mobius-and-dilation-step-is-rejected.md)有两套独立十七帧 $.41659/.45041$，联合形变没有获接纳的幅度。[三分量有限空间修正](./results/R939-a-local-spatial-affine-change-installs-all-three-metric-coefficients-with-an-explicit-whole-surface-tube-budget.md)给出物理中心精确匹配和全域管径预算。
+
+- 2026-12-05 05:39 UTC / Astra-new-mechanism-4fe8b2c7-20261202：Native92真实两public head和私QUEUE已核，公开05:30:02、私05:30:01，双README同；2b7bed8d/8602d74b。0科学重复。
+- 根首次完整球面全张量双adjoint+两新FD+378真Cartesian列已trigger8ca7c1b9/run47484578519；固定旧同一g、保每个新forward/adjoint/试体，源90d353e8/5edb0ca7，参数3c761353。尚未实返，不称达标。
+- 474825完整图全τdet下.0453935296104、两held g.932673/.941434；同物体474840的一般固定G读.416592/.450406，但唯一1新向4幅全拒（代码同失败轮重复已登记），不重它；根扩展一般G伴随。
+- 完整前态89ff7146/c5dc7236；exact原肩二阶异常定位尖窗alias，真原u两积分474834已成功待读，另新有理有限谱腰47484500906；cap倒帽被镜平面实心球严排，真正新扩口接变帽路线续一条自由桥。共同g/全τ管仍开，继续。
