@@ -1,0 +1,14 @@
+{
+  "name": "H010-low30-and-H020-half0-45-read-original-fields-and-source-comparisons",
+  "script": "receive_original_low30_and_fixed_half_source_results_4f20805d.py",
+  "args": [
+    "--registration",
+    "parameters/read_H010_joint_low30_and_H020_half0_45_original_sources_4f20805d.json",
+    "--sha256",
+    "b304d7968dcf9716e11d66bbc154758d3e2d9f065f54384b6a878987211fe8d0",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "low_job": [
+    "parameters/read_H010_actual_joint_low30_fixed_phase_source_and_material_responses_4f20805d_job.json",
+    "ff502f3c97b6a920d385bd326844035b2a653370139276a24f4f9d5e2b91d9a2"
+  ],
+  "low_script": [
+    "scripts/receive_H010_low30_actual_joint_field_or_last_iterate_4f20805d.py",
+    "9f6ef0ed6dc2e6aed59c30a847efd2df0c1de87122c41d98730ccce0de3a8f7a"
+  ],
+  "half_field_run": {
+    "case": "H020-half-a0-fine-source244-and-a45-measured-step190",
+    "run_id": 47515027741,
+    "job_id": 145658561539,
+    "source_commit": "3584f6187296b3a0a0293916a4442bcdb23328a2",
+    "archive_id": 15932853923,
+    "archive_name": "q151-extension-47515027741-1-H020-half-a0-fine-source244-and-a45-measured-step190",
+    "archive_sha256": "32061ab9f05f6caffac5cada688ff22b5305a7d82993ab8b980877298895d3a1",
+    "archive_bytes": 215673473,
+    "original_job": [
+      "parameters/H020_half_fields_two_pending_from_three_measured_material_states_4f20805d_job.json",
+      "c36305fff91e1c372ef5b0001896a850eaa69c7042d2ede35d060672123c7e4d"
+    ],
+    "starting_registration": [
+      "parameters/H020_half_fields_two_pending_from_three_measured_material_states_4f20805d.json",
+      "d625709039a9498da37eaf3af377aa7bf5c2ab4483f3f0235db794529e7d9ae8"
+    ],
+    "producer_entry": [
+      "scripts/amplitude_H020_half_fields_source244_and_current45_4f20805d.py",
+      "12c21620bf1239352fc9004e88a9ce54861a3bb61d48a97e38175d085ce71e66"
+    ],
+    "original_plan": [
+      "parameters/H020_five_measured_half_fields_next_current_source_search_4f20805d.json",
+      "1c30c5f97ab9d5db2b81c4fa0208c3f2968c75b5083a63a7c833ccdfb96c8000"
+    ]
+  }
+}

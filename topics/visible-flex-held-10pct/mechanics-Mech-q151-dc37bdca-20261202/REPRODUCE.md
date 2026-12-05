@@ -853,3 +853,7 @@ node scripts/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805
 ## Extension 202 — source-preserving continuation and exact receivers
 
 The [batch reproduction note](notes/reproduction_batch_202_4f20805d.md) lists the two actual held-history predecessors, the accepted 4096-source contact field, low30 tangent inputs, original 30° archive reader and 60° physical-chord diagnostic. Restore the original diagnostic bodies before running the listed receivers. The [immutable input receipt](results/source_receipts/public_batch_202_inputs_4f20805d.json) records exact commands, file identities, original archives, receiver replays and the publication size check. The H8 original run manifest plus all 15 required JSON members are included at their original paths. Source continuation does not replace accepted work with a newly initialized trajectory.
+
+## Extension 203
+
+[Original archive recovery and the two energy-barrier denominators](notes/reproduction_batch_203_4f20805d.md). The three-job request SHA-256 is `9593fa371a0501add3863bbed91efad53edcf5b4c5d341dc5ef92e8f9df3357e`; [the immutable input receipt](results/source_receipts/public_batch_203_inputs_4f20805d.json) binds each original archive and exact receiver. The normalization JSON is reproduced directly with the registered Node receiver. Existing accepted physical calculations are reused.

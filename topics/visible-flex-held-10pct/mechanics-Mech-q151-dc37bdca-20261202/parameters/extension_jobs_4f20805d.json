@@ -1,105 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 202: continue the two actual held histories from H150/.6 soft-sync 25 degrees and H150/.8 fixed-free 40 degrees; complete the remaining independent source, surfaces and spectrum at the actual H150/.4 soft-free 270-degree G5/4096 field; examine the unresolved physical chord at the original 60-degree affine minimum. Read both original 30-degree connected-branch archives and both original M11 startup stops without new equilibrium solves. Receive the exact held prefixes and complete low30 fixed-phase tangents, and preserve completed diagnostics through immutable-source restoration.",
+  "purpose": "Extension 203: recover seven original archived outcomes in three independent read-only jobs while all sixteen fine held histories continue. Read both M11 startup stops, both connected 30-degree branches, the completed H010 five-degree chord readback, the original H010 low30 field and H020 half-amplitude 0/45-degree results. No shell energy integral, equilibrium correction, tangent or eigenproblem is recomputed by these readers.",
   "jobs": [
     {
-      "name": "contact-H060-soft-sync-real-i5-and-next-iterate-to-first-return",
-      "script": "contact_H060_soft_sync_H080_fixed_free_chronological_resume_4f20805d.py",
+      "name": "a90-M11-read-two-original-continuation-stops-and-recovered-source-cursors",
+      "script": "receive_M11_material_continuation_start_and_source_cursors_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H060_soft_sync_natural_A_first_return_4f20805d.json",
-        "--registration-sha256",
-        "5eb1d735eba0c7154b101fe17baa2d07f65046a0bdb992870668bf48f869eebd",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
+        "parameters/read_a90_M11_both_201_original_stops_and_saved_sources_4f20805d.json",
+        "--sha256",
+        "02fac6c228d75b52557ac351da21731d4c8974f9ef7f26628dc18f648cfdc91d",
         "--out",
         "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H060_soft_sync_chronology_from_measured_i005_and_source_iterate_4f20805d.json",
-        "--resume-sha256",
-        "8389f5608fa6e774e134c1dbdd4f8a7f97e804491a045af5260d21d15162ff6d"
-      ]
-    },
-    {
-      "name": "contact-H080-fixed-free-real-i8-and-next-iterate-to-first-return",
-      "script": "contact_H060_soft_sync_H080_fixed_free_chronological_resume_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H080_fixed_free_natural_A_phase633_4f20805d.json",
-        "--registration-sha256",
-        "8414f8dc490ee3c7989962b4d8ec180ab3e7d2dbe2efc78cc4ac45bf9529085f",
-        "--cache",
-        "{cache}",
         "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H080_fixed_free_chronology_from_measured_i008_and_source_iterate_4f20805d.json",
-        "--resume-sha256",
-        "f198de76e65c23ec765f4f2e8325d41ef9d5ed72a0bf7959b18b71aef1f81a4f"
-      ]
-    },
-    {
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_pressure_2435_source4096_4f20805d.json",
-        "--plan-sha256",
-        "573d0ae295f467b786cf436acd09eecddedcccbf899aab6fafbcc786f17da6ac",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "14000",
-        "--resume",
-        "{task}/parameters/contact_H040_soft_free_270_actual_4096_continue_8192_4f20805d.json",
-        "--resume-sha256",
-        "a805fc547a4612b8c9aa8a85ab236877406b97d5f2bda05415b5035635c8eeb4"
-      ],
-      "name": "contact-H040-soft-free270-2435-measured-4096-remaining-8192-and-spectrum",
-      "script": "contact_H040_pressure_2435_source4096_4f20805d.py"
-    },
-    {
-      "name": "a60-existing-minimum-original-chord-geometric-rank-and-source-work",
-      "script": "fold_a60_one_chord_at_measured_minimum_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_a60_check_last_chord_at_own_minimum_4f20805d.json",
-        "--request-sha",
-        "304cf01fb151c9087374633b688155dd2124aa6758d4e35f433c2c4fb6323e9e",
-        "--minutes",
-        "264"
+        "{grid}"
       ]
     },
     {
@@ -117,17 +31,17 @@
       ]
     },
     {
-      "name": "a90-M11-read-two-original-continuation-stops-and-recovered-source-cursors",
-      "script": "receive_M11_material_continuation_start_and_source_cursors_4f20805d.py",
+      "name": "H010-original-chord225-and-low30-and-H020-two-half-field-readbacks",
+      "script": "receive_H010_first5_finished_chord_from_original_publication_archive_4f20805d.py",
       "args": [
         "--registration",
-        "parameters/read_a90_M11_both_201_original_stops_and_saved_sources_4f20805d.json",
+        "parameters/read_H010_225_source_H010_low30_and_H020_two_half_fields_4f20805d.json",
         "--sha256",
-        "02fac6c228d75b52557ac351da21731d4c8974f9ef7f26628dc18f648cfdc91d",
-        "--out",
-        "{out}",
+        "3c809e36b4e477a2179bff5348a7c1ecca6fa9172804d40ced0df6476c7cbc45",
         "--grid-dir",
-        "{grid}"
+        "{grid}",
+        "--out",
+        "{out}"
       ]
     }
   ]

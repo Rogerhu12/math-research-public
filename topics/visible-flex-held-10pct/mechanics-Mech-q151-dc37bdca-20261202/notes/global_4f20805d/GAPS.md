@@ -15,7 +15,7 @@
 | 0.6 | 4125维（K24/M28），0°–去40°九点已驻。30°的G3×512和G5×256均通过。35°、40°为普通驻点，45°保存未驻位形和完整壳梯度。[实际前驱与读数](../../results/H060_measured_40_pending45_and_separate_80_trial_prefix_4f20805d.json) | 632维，去25°每指2.09276 N，合矩+.037837 N·m；30°存有未驻迭代场。[六个已驻节点](../../results/contact_H060_fixed_sync_and_soft_free_measured_prefix_25_35_4f20805d.json) | 635维，去35°每指1.90976 N、退让1.90976 mm，上矩+.047956 N·m；40°存有未驻迭代场。[八个已驻节点](../../results/contact_H060_fixed_sync_and_soft_free_measured_prefix_25_35_4f20805d.json) | 634维，首六点至去25°已驻，每指.99111 N，最近独立读数在20°；30°尚无受理点。[从A到25°](../../results/contact_H060_soft_sync_188_accepted_first_return_prefix_4f20805d.json) |
 | 0.8 | 633维，首九点至去40°已驻，40°两独立源通过；45°保存本场未驻迭代与完整壳余力。[从A到40°](../../results/contact_H080_fixed_free_188_accepted_first_return_prefix_4f20805d.json) | 632维，去25°每指4.46593 N；30°保留未驻迭代场。[前六点](../../results/contact_H080_fixed_sync_actual_first_return_measured_prefix_4f20805d.json) | 635维，去20°已驻，去25°存有本场位形、指程和壳梯度。[实测前缀](../../results/contact_H080_soft_free_actual_first_return_measured_prefix_4f20805d.json) | 634维，去30°已驻，去35°存有本场位形、指程和壳梯度。[实测前缀](../../results/contact_H080_soft_sync_actual_first_return_measured_prefix_4f20805d.json) |
 
-0.6 mm固定指距／下极自由从自身20°真前驱接至25°、30°。30°在本级谱上为正，独立低侧G5×256仍待补读。
+0.6 mm固定指距／下极自由的30°场在本级谱上为正，G3×512和G5×256的独立余力均已通过。35°、40°已驻，45°已有未驻迭代场。
 
 | 已测工况 | 该工况现能支持的判断 |
 |---|---|
@@ -81,7 +81,7 @@ H150规定等距族的参考弯垒为 $B=0.168745121242193(h/0.6\,{\rm mm})^3$ J
 
 30°、厚.00365 mm的三个4648维截面在幅5.41537、6.76198、8.10860 mm处分别得G5反力+0.10203、−0.16219、+0.19133 µN。两源反力与各场线性余力传播区间均保留三个符号。各点分别从其同幅原场降厚，左鞍和右井仍待沿同一支分别接出实际反力根。[实测三截面](../../results/runs/47464102611/extension-1-fold-a30-K81-M9-plus24-h00365-two-real-sections-and-conditional-third/output/fixed_sections.json)
 
-45°、厚.00285 mm时，三个正定截面在幅5.03293、7.45684、8.26481 mm的G5放松反力为+.68560、−.13847、+.11976 µN。两源及余力传播估计均保留符号。各点从自己的同幅场降厚。从同一中间场，左支实接鞍6.60627 mm，右支实接井8.07642 mm，G5径向刚度分别为−.31214、+.49876 µN/mm。鞍减井1.35542×10⁻¹⁰ J，占本厚规定族弯垒1.33434%。定厚两根已收，折点厚度及空间比较待测。[实鞍、井与势垒](../../results/source_receipts/a45_h00285_connected_well_saddle_and_barrier_4f20805d.json) · [左支双源反力括区](../../results/source_receipts/a45_h00285_continued_saddle_bracket_4f20805d.json) · [连接右井](../../results/source_receipts/a45_h00285_connected_near_full_minimum_4f20805d.json) [实截面与余力估计](../../results/source_receipts/a45_h00285_joint_three_measured_sections_and_reaction_brackets_4f20805d.json)
+45°、厚.00285 mm时，三个正定截面在幅5.03293、7.45684、8.26481 mm的G5放松反力为+.68560、−.13847、+.11976 µN。两源及余力传播估计均保留符号。各点从自己的同幅场降厚。从同一中间场，左支实接鞍6.60627 mm，右支实接井8.07642 mm，G5径向刚度分别为−.31214、+.49876 µN/mm。鞍减井1.35542×10⁻¹⁰ J，占同厚规定等距族峰值弯能.74948%，占45°规定弯能1.33434%。定厚两根已收，折点厚度及空间比较待测。[实鞍、井与势垒](../../results/source_receipts/a45_h00285_connected_well_saddle_and_barrier_4f20805d.json) · [左支双源反力括区](../../results/source_receipts/a45_h00285_continued_saddle_bracket_4f20805d.json) · [连接右井](../../results/source_receipts/a45_h00285_connected_near_full_minimum_4f20805d.json) [实截面与余力估计](../../results/source_receipts/a45_h00285_joint_three_measured_sections_and_reaction_brackets_4f20805d.json)
 
 60°、.001908991 mm自同一中间场向两侧续至8.01998、8.75837 mm，三个固定截面的径向刚度均正。固定原弦系数.1682177821的仿射支已从中场接至$C=8.594315$ mm的受限井，线性位置分辨.001041 mm、G5能量4.2118351×10⁻⁹ J，3736维固定$C,S$截面正定。第3745个弦方向的独立余量仍未辨清。左侧实截面仍为负反力，尚无同支实鞍与本厚势垒。[受限井的原弦与分能](../../results/source_receipts/a60_actual_connected_minimum_with_original_chord_4f20805d.json) · [三个实际截面](../../results/source_receipts/a60_actual_3745_wall_reaction_and_three_positive_thickness_sections_4f20805d.json)
 

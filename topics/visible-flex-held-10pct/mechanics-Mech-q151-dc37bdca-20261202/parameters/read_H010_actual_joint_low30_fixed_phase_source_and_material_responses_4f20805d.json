@@ -1,0 +1,31 @@
+{
+  "run_id": 47501539093,
+  "job_id": 145616514899,
+  "attempt": 1,
+  "case": "H010-30deg-actual-wide-low-well-with-resolved-material-directions",
+  "source_commit": "75206bf3acbf4c3093140af24e9fc915ac34d7f5",
+  "archive_id": 15933016758,
+  "archive_name": "q151-extension-47501539093-1-H010-30deg-actual-wide-low-well-with-resolved-material-directions",
+  "archive_bytes": 322570054,
+  "archive_sha256": "90253cc8e1df15109e10fe355a892c9ea7acbe9231bc72a2452220de8ca4ec2e",
+  "producer_request": [
+    "parameters/amplitude_H010_low30_joint_material_relaxation_4f20805d.json",
+    "ce86aeeb09d73f60178e74ebafb0c6ab4cbe5176be96a221a0a2b13618649647"
+  ],
+  "producer_entry": [
+    "scripts/amplitude_H010_low30_joint_material_relaxation_4f20805d.py",
+    "38019f8b48a8c1cd73b62311964a06193198f44caccdd17f5e792f5505963e46"
+  ],
+  "original_job": [
+    "parameters/amplitude_H010_low30_joint_material_relaxation_4f20805d_job.json",
+    "36dc4ab22ba70c815ea764ecfc903529aae66b667c3f4048b1a80ba49c3bff0e"
+  ],
+  "original_wide_point": [
+    "results/runs/47304670579/extension-1-H150-measured-h010-three-h040-full90-broad-meridian-actual-relaxation/output/points/H150_h010-well30/result.json",
+    "e28c8a97812f043b5e0c58068ad48cc96dca879df629bb40942415cb58e1b8d7"
+  ],
+  "archive_reader": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ]
+}
