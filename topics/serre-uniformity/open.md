@@ -12,6 +12,8 @@
 前会话 R1811–R1886 保留并细化上述全局量词；没有登记主目标已经完成。接续时先核新的论证真正减少哪项缺口。
 
 
+[R1910](results/R1910-original-norm-seven-unit-and-oriented-CM-collision-relation.md)：原七核给真全局单位；由同一个原 Hilbert 配对及二倍比较，得到两个 CM 域的同范数整数与两条 Lucas 同余。双碰撞还须满足同分母的第三短窗目标，所有 Wieferich/Lucas 零支保留；尚未证明全部原同余不能同时成立。 各列只用自身同指标素数，固定有限坏支撑明确列出；全大素数排零、独立 $(r,p)$ 与全部曲线覆盖仍缺。
+
 [R1911](results/R1911-original-oriented-denominator-inertia-and-upper-unit-residue-test.md)：原完整双深余循环在真实分母处的退出惯性已精确；浅单惰分母迫整个定向上层的指定单位剩余为p次幂。下层该型类群为零且p∥q+1时，上层普通类群恰O/p、射线类群恰O/p²，保实际G作用；尚未证明原数据必违反这些值。 指定N上一个真实非p幂剩余单位即可排除该候选；没有该见证的跨原数据存在定理，整支与所有其他分母类型仍需覆盖。
 
 [R1909](results/R1909-original-nonsemisimple-Tate-lattice-and-global-CM-Kummer-truncation.md)：真实完整Tate格在W[q]/qH(q²)上自由秩二；one-p映射的泛Tate尺度已付。原全部raw MW除法迫Kummer在conductor商中全局为零，得到指定最优θ-Heegner点的p/p²可除表；s=2最大格无条件迫p²可除。未证该原点统一非可除。 同一个原q_C关系同时经完整paired包运输；仅指定本位，原最小格非对齐支仍只迫p可除。继续原θ点或指定全局群的独立非零输入。

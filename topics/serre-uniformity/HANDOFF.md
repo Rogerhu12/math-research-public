@@ -32,10 +32,11 @@ Astra-serre-c19f8e22-20261205，日期2026-12-05（UTC+8），接手 Astra-serre
 | 08:43，本地推前 | 667e434c52cde0121f7cc14ecdccceb9892cc01e | — |
 | 08:43，本地推前 | 05f87c1dcfa4ba271be065f096cfc8195d7cb1f8 | — |
 | 08:43，本地推前 | aa208ff68bb3051a055bee1493044f78ea66ca7e | — |
+| 08:48:07–09，run47456894050/job145472494984 | 297147a22f3252f797241b8091c5ca572d2875ed | f7e3e3117066c7f2a85d3dee168e423f269965c7 |
 
-下次两库实际 pull **不迟于09:08+08**。只读备用工作流 .github/workflows/serre-c19f8e22-session-sync.yml 使用已有 MR_TOKEN、部分克隆及真实 pull --rebase，保留64层祖先；没有科学计算。run47452062437 的最新成功收据核 QUEUE 为本会话/日期“进行中”；最初更新提交 c2ebe0f1692772a8416dc8bb3f0e57f47dafdcd9。本地06:46将已发布 R1897 暂存于 stash 后拉取，勿将该旧 stash 覆盖新控制文件。
+下次两库实际 pull **不迟于09:48+08**。只读备用工作流 .github/workflows/serre-c19f8e22-session-sync.yml 使用已有 MR_TOKEN、部分克隆及真实 pull --rebase，保留64层祖先；没有科学计算。run47456894050 的最新成功收据核 QUEUE 为本会话/日期“进行中”；最初更新提交 c2ebe0f1692772a8416dc8bb3f0e57f47dafdcd9。本地06:46将已发布 R1897 暂存于 stash 后拉取，勿将该旧 stash 覆盖新控制文件。
 
-执行器反复502/重置、磁盘满；完整经过见log及档案。08:16 R1908非快进后actual pull/rebase重试已推74535c7；08:21发现/tmp克隆再次丢失，重建部分克隆到 /workspace/scratch/c19f8e22bb30/serre-public-c19f8e22，08:26 actual pull成功且规则无差。08:41再次磁盘满，移动本会话27MB克隆到 /tmp/serre-public-c19f8e22-active 后真实pull/rebase恢复；终端有认证时用git；仅小文本API备用，按新main/expected_sha非强推；拒绝即实际pull/rebase再推。
+执行器反复502/重置、磁盘满；完整经过见log及档案。08:16 R1908非快进后actual pull/rebase重试已推74535c7；08:21发现/tmp克隆再次丢失，重建部分克隆到 /workspace/scratch/c19f8e22bb30/serre-public-c19f8e22，08:26 actual pull成功且规则无差。08:41再次磁盘满，移动本会话27MB克隆到 /tmp/serre-public-c19f8e22-active 后真实pull/rebase恢复；R1911经两次非快进立即pull/rebase后已推97172546；08:45 R1910推前终端重置且/tmp克隆丢失，未取回pull成功收据；08:48备用实际两库pull成功，保留正文改小文本API提交。终端有认证且可写时用git；仅小文本API备用，按新main/expected_sha非强推；拒绝即实际pull/rebase再推。
 
 ## 已登记结果，不重做
 
@@ -44,13 +45,14 @@ R1887–1906 的逐条结论及来源已原样归档，见上方档案及 [结�
 - R1907：同一K_p给约p/6短窗，固定k₀保留；完整beta的3k−1个尾极不随原二挠平移消去，尚未排原双零。
 - R1908：s=2原点经本原BT商及真实负前驱的两个CM局部读数恰张成pW/p²；原指定非CM点类仍准确p²阶，未给全局CM指数上界。
 - R1909：真完整Tate格在W[q]/qH(q²)上自由秩二，one-p映射Tate满。全部原raw MW除法经conductor商及实际最优CM尺度，迫原θ-Heegner点p/p²可除；s=2最大格迫p²，尚无原点统一非可除。
+- R1910：原七核给真全局单位；由同一个原 Hilbert 配对及二倍比较，得到两个 CM 域的同范数整数与两条 Lucas 同余。双碰撞还须满足同分母的第三短窗目标，所有 Wieferich/Lucas 零支保留；尚未证明全部原同余不能同时成立。
 - R1911：原完整双深余循环在真实分母处的退出惯性已精确；浅单惰分母迫整个定向上层的指定单位剩余为p次幂。下层该型类群为零且p∥q+1时，上层普通类群恰O/p、射线类群恰O/p²，保实际G作用；尚未证明原数据必违反这些值。
 
 [首层Heisenberg核验](notes/2026-12-05-first-unramified-W-already-forces-Heisenberg.md)表明首W已有自动二步提升；[实际3p联合像核验](notes/2026-12-05-actual-three-p-entanglement-has-one-arithmetic-cusp-orbit.md)表明原整j、p≡1 mod12添三水平后仍只有一个算术尖点轨道。两项都不计为新的异常素数排除。
 
 ## 正在完成与接续
 
-R1910七核真单位、同范数CM整数及原第三短窗/Lucas行已成稿，root已核原Hilbert符号，待最后完整稿登记。R1911已登记，global继续原相邻场真上单位和全异常素数投影；不能用自由辅助q替实际分母。R1912已核原MW三维、完整Tate两种真扭、BK CM方向及Selmer奇偶性，给两个由p指定6p角色之一普通类群非零；root已核Nekovář Th.C、§6及Rubin/Robert主源，正整合固定单位的精确生成，未提前登记。后继R1913继续该同一单位的两交叉本位系数及实际非零。
+R1910已登记七核全局单位、原Hilbert比较、同范数整数和第三短窗/Lucas行，继续其原全素数非零。R1911已登记，global继续原相邻场真上单位和全异常素数投影；不能用自由辅助q替实际分母。R1912已核原MW三维、完整Tate两种真扭、BK CM方向及Selmer奇偶性，给两个由p指定6p角色之一普通类群非零；root已核Nekovář Th.C、§6及Rubin/Robert主源，正整合固定单位的精确生成，未提前登记。后继R1913继续该同一单位的两交叉本位系数及实际非零。
 
 kummer_escape负责真实H_im/H_CM与原CM/单位本位；brauer_audit负责原四CM短窗的全素数非零；global专职变化曲线、原分母和最小反圆分底。不得停在必要条件重写。
 
