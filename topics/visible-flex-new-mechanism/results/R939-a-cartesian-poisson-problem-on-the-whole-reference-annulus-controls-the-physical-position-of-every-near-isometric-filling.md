@@ -48,3 +48,17 @@ $$
  \int D Z\,A_g\,D\eta=\int DX(A_I-A_g)D\eta
 $$
 componentwise. Each integral uses the material coordinate measure $dq\,du$. For a fixed physical sampling grid $(x,\theta)$ this inserts the full determinant $\partial(q,u)/\partial(x,\theta)$. The finite implementation projects onto a smooth clamped radial spline times angular Fourier modes and the actual hard-collar cutoff. It stores both layouts' separate load and energy reads, the combined stiffness and load, and nine independent physical corrections whose unit sum equals the Galerkin displacement. Every trial consequently has one spatial six-jet and is re-evaluated for the complete metric, actual curvature and ordered contacts. Equation (1) applies to the full Dirichlet correction. The computed finite basis gives a direction for the physical search and does not provide its own uniform Galerkin error bound. [Cartesian Poisson field used in the polar annulus](../scripts/r939_correct_the_actual_cartesian_conductivity_residual_by_a_smooth_poisson_field_on_both_registered_material_layouts.py)
+
+## A correction that detects local area as well as conductivity
+
+One can instead prescribe $\Delta_0 Y_g=P^2\Pi_{2B}(\Delta_I X)$ with the same registered boundary values. Here $\Pi_{2B}$ denotes Euclidean projection onto the closed three-dimensional ball of radius $2B$. For an admissible surface $|\Delta_I X|\le2B$ and $|\sqrt{\det I}/P^2-1|\le\epsilon$. Consequently $|\Delta_0(Y_g-Y)|\le2B\epsilon P^2$ and
+$$
+ |Y_g-X|\le 2B\epsilon b(t)+\text{the right-hand side of (1)}.
+$$
+This estimate uses the same one-dimensional barrier as (3). On a trial surface, $\Pi_{2B}$ is a pointwise projection of a single mean curvature vector. Large opposite principal curvatures can cancel in that vector, so the two individual principal curvatures still enter the physical acceptance test.
+
+For an arbitrary radial coordinate, the extra Galerkin load in (2) is
+$$
+ \int \eta\big(\sqrt{\det I}\,\Delta_I X-\lambda P\,\Pi_{2B}(\Delta_I X)\big)\,dq\,du.
+$$
+The sign follows by integration by parts in the new Poisson equation. The actual mean curvature vector is $N(I^{11}N\cdot X_{qq}+2I^{12}N\cdot X_{qu}+I^{22}N\cdot X_{uu})$ and is unchanged if $N$ is reversed. This extra load can act even where $I=cg$ makes both conductivities identical. The spatial kernel reuses the same three Galerkin stiffness matrices and splits this second correction into nine further Cartesian frequency bands. The first nine alone apply the conductivity correction, and the sum of all eighteen applies the computed correction toward $Y_g$. Both physical contributions and their sum are evaluated in the original material coordinates.
