@@ -87,7 +87,9 @@ def resection(z,donors,coefs,pair,targets,cfg):
         ids=np.flatnonzero(theta<cuts[i]+widths[i]);angles=theta[ids];az=u[ids]
         initial=extension(donors,coefs,0.,i,angles,az,cuts[i],targets,z['poles'][0])
         relative=difference(initial,center)
-        norm2=sum((Jet.array(relative[:,:,j])*Jet.array(relative[:,:,j]) for j in range(3)),Jet(0.))
+        norm2=Jet(np.zeros(len(angles)))
+        for j in range(3):
+            component=Jet.array(relative[:,:,j]);norm2=norm2+component*component
         safe=smooth_cut(norm2,cfg['initial_ball_flat']**2,cfg['initial_ball_stop']**2)
         left=Jet.array(caps.polar.radial_gate(angles,side,donors.cap.S,cuts[i],cuts[i]+widths[i]))
         gate=left*safe
