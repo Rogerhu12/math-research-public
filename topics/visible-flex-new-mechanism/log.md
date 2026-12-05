@@ -160,3 +160,6 @@ Native98实际public/private 07:48:49/48，四规则/QUEUE同，08:48:48前再pu
 - root475164真初体3原/3对偶系统，π/2比1.0769985尚欠有向积分；221beb70/1b073a8f。新475175仅原witness重积分、0旧DN/物步，根外workflow只为科学Actions执行（根§2）。
 - 新物材料κ8.81/旧高度网2.76同点矛盾已接逐层FD；异时真镜及近镜门迫真正空间修改，cap新A流六迹证明root核，已有Hodge/自动λ不重复结论。
 - Native107真实私11:53:42/公11:53:43、四文件同、push6a07236a，正式c5e1564a；H前态29362483/771d6a5f全保，2174f21c续当前，未完成。
+
+- GLOBAL 47518114109/J145668117480: eleven fixed-g grids .110428094→.109909534, new twelfth .109890296, new northern peak 1.41144644→1.38700001; source 39d42ec1, result fe2a7d0b/2f075d9d.
+- GLOBAL 47518414623/J145669046095: two full-sphere rational support bounds and safe physical replacement ball; c849e480/41b59dc4, continuous tube remains open.
