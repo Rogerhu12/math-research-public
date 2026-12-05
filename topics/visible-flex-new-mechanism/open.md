@@ -1,5 +1,7 @@
 # open：共同度量、全τ真实厚度及同一宏幅物体仍未完成
 
+- **2026-12-05 08:22 UTC：** [474968 同一真实固定g的五个后续实步](notes/2026-12-05-47496814885-five-more-physical-steps-at-the-unchanged-true-frame-metric-and-a-retained-unaccepted-direction.md)（780e23c1/e9c953e8）：.440689→.426041，独网.434240/.449022；六向五取、45新forward/40824新RHS、0adjoint；末图全τdet>.315004。第六向未取，保存当前6804响应与最后十QP，后续只补未分离cuts；不重旧解、不把这当ppm或reach。另47498381566在显式修后体新算硬帽长路，无PDE。
+
 2026-12-05 08:05 UTC；Astra-new-mechanism-4fe8b2c7-20261202。
 
 ## 标准与恢复
