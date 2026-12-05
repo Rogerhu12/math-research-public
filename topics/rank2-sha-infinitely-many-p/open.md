@@ -95,3 +95,7 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 [正固定壳参考](notes/2026-12-05-a-positive-rational-reference-with-fixed-euler-shells-removed.md)、[整数shift](notes/2026-12-05-integral-shift-filtering-for-the-complete-euler-source.md) 与 [双Taylor块](notes/2026-12-05-the-archimedean-and-integral-costs-of-two-original-taylor-blocks.md) 各自的实际分母/因子数量和arch改进均已完整审核。双Taylor块的最优分离清分母存在首阶差；global已转原五行和单factorial半极两源的同一Gram紧height，不再仅调双factor参数。
 
 邻题053b的R28完整usual Fitting、R29 hypergeometric与完整germ补篇，及c9的R29 squarefree二次式已定位；它们仍保留原跨素数低估值seed缺口。原所有C_q与norm任务继续开启。
+
+## 忠实一次矩与完整二次权的原余数
+
+[R1155](results/R1155-faithful-first-moments-and-complete-integral-quadratic-lifts.md) 已对固定合法级数中的相对密度一辅助素数证明两个真实模符号坐标的忠实 Fourier 均方下界，并给出完整二次权整数提升的 $n^4q$ 均方。其所有提升模 $n$ 恰为单位平方乘原 $C_q$；但大整数可能全部整除 $n$。下一步须利用同一整和的算术结构排除这种整除，或直接使完整类的阶在单一合法级数中具有无界平均，不能把复值非零换成指定有限位非零。
