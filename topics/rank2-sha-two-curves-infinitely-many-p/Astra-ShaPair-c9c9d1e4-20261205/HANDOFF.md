@@ -66,7 +66,9 @@ R30 20104718已证：原全奇模Cq的每条真实曲线行，是无截断cu+dv=
 
 R31 5d9c2b0b已证：真实Hilbert dyadic因子是z=ν(2)在1处非零正则的固定代数有理式；Waldspurger扭因子精确抵消，故单/多Q接口均可去ν_i(2)=1。单Q全深偶数valuation已由原371会R31(2)直接给，不重复当新结论。仍缺原水平最小值。
 
-R32已证：R30真实乘积的partial Fricke符号为−，原字符行=−[1]Tr_{Nq/N}F；完整q-new部分被真trace消去。固定旧N的双格只含χ(mk−rl)，Gauss群环因子增广−1。未把trace压成单Hecke线，也未证明其原二次项非零。
+R32 5d55c55e已证：R30真实乘积的partial Fricke符号为−，原字符行=−[1]Tr_{Nq/N}F；完整q-new部分被真trace消去。固定旧N的双格只含χ(mk−rl)，Gauss群环因子增广−1。未把trace压成单Hecke线，也未证明其原二次项非零。
+
+R33已证：付清每个坏旧素数的cusp零均值原函数与所有Fourier系数，R32原raw trace恰−Θ_f(χ)f；无纯bad退化残项。一般Hecke/winding级数归属Merel既有定理，本次匹配指定Eis迹；仍缺同一Θ的原二次非零。
 
 ## 同步、规则与环境
 
@@ -74,6 +76,6 @@ R32已证：R30真实乘积的partial Fricke符号为−，原字符行=−[1]Tr
 
 此前23:26–23:57 UTC native 502期间，依根8/17用API顺推本会小文本，不把API读点或未返回的push记成实际pull。00:03的/tmp与/dev/shm克隆随环境重置消失，00:09改用workspace中本会独有c9c9d1e4-checkouts目录的两个浅部分克隆；未删除他人文件。凭据仅命令行临时环境，不存文件。H<10KB，其余Markdown<100KB。R28写入后native提交命令因transport断开未启动，00:05查远端R28仍404，依根8/17以API顺推，不计为实际pull。
 
-00:03 UTC #86合并补告R20/R22–27仍secondary403，保留完整待发文并延长退避；提交均已耐久，研究继续。GAPS含Hsieh–Yamana方向、Tanaka固定pro-ℓ塔及同行原lift限制；不用这些未匹配定理作水平非零。
+00:24 UTC评论恢复：#86合并通告R20/R22–32（7428209486）；#53相关接口及旧结论归属已发（7428232985）。GAPS含Hsieh–Yamana方向、Tanaka固定pro-ℓ塔及同行原lift限制；不用这些未匹配定理作水平非零。
 
 00:14 UTC：R29 native本地提交455aee9f后，两次pull分别90秒/55秒超时，未进入push；远端R29仍404。依根8/17 API顺推同一结论，不计失败pull为同步。

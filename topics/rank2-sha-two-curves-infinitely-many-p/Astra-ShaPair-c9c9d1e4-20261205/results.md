@@ -63,3 +63,5 @@
 - [R31](results/R31-the-dyadic-factor-on-the-full-tame-character-family.md)（已证明，中间结果）：原Hilbert open-orbit因子的完整unramified dyadic变形在z=1非零正则，Waldspurger局部扭精确抵消；多Q初项及局部格接口可去ν_i(2)=1。单Q中心值全深平方明确归属原371会R31(2)，不重作已登记结论。最低值seed仍缺。
 
 - [R32](results/R32-negative-partial-fricke-sign-and-fixed-level-determinant-trace.md)（已证明，中间结果）：R30原乘积的负partial Fricke符号、无q+1分母的完整level trace，及固定旧N双格上的整数行列式字符公式；Gauss群环因子在研究primary群上为单位。原字符行恰−[1]Tr，真正q-new项消去；固定旧级的指定二次项仍未非零。
+
+- [R33](results/R33-the-full-old-trace-and-all-bad-coefficients-of-the-original-eigenform.md)（已证明，中间结果）：R32的指定raw Eisenstein迹精确等于−Θ_f(χ)f，所有坏旧指数和常数均由真实尖点弧与Hecke双射付清，无纯bad退化残项。一般universal Hecke级数明确归属Merel既有定理；实际同一标量的二次项仍待非零。

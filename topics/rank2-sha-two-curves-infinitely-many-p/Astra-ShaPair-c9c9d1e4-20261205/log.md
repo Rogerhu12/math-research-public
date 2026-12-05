@@ -75,3 +75,5 @@
 2026-12-05（Asia/Taipei）｜登记R31：root核固定compact模型、T/Z紧性和supercuspidal支撑、Jacquet各大annulus精确零、Whittaker导子d^-1归一；读Schmidt2.1–2.2及Miyauchi4.1/4.4原文。global找出原371会R31(2)全深平方已无需ν(2)，正文明确旧结论归属，新增只付实际Hilbert局部因子与多Q放宽。仍不宣称非消失。
 
 2026-12-05（Asia/Taipei）｜登记R32：root逐式核奇旧周期Fourier格的收敛/分部求和延拓、CRT Gauss相位、W²旧/新位下右元−1、q个整trace cosets及det唯一projective线；公式保留完整旧N，未自动压成E_d线。Gauss因子用有限原群环保证整单位，不把解析格逐项作p进求和。R31已推5d9c2b0b，继续真正原trace二次非零。
+
+2026-12-05（Asia/Taipei）｜登记R33：root逐式核每个坏cusp的b_k差分/真实宽度、H=gR的漏层自动为零、Eis两常数差、全T_r上三角矩阵双射及G−V₂G的固定2N级valence闭合。global指出Merel既有universal Hecke级数，root读原Theorems1–2，正文明确本次新增是指定raw trace匹配，不重报一般Hecke结论。00:24后issue评论恢复，#86 7428209486、#53 7428232985已成功。
