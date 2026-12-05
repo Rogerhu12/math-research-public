@@ -1,0 +1,22 @@
+{
+  "name": "contact-H020-fixed-sync-out270-actual632-finer-fingertips",
+  "script": "contact_H020_fixed_sync_out270_actual632_finer_pads_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H020_fixed_sync_out270_actual632_finer_pads_4f20805d.json",
+    "--plan-sha256",
+    "a78be2a89d173400f7e5e32659180efbb6d5c0036bb4b9fc20cdfb3c31f5bb79",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4"
+  ]
+}

@@ -955,3 +955,7 @@ node scripts/receive_a30_h00365_joint_three_measured_sections_and_reaction_brack
 前两输出SHA-256分别为`c4b38dabb08e00f7a9bcb16f9f999f41a0aa2e04539c126794338fc62a6e9098`、`fe5878f51d3c69f45f10fc1840229ae213e0c55ebf174de8b724497841f877d7`。第三条写回`results/source_receipts/a30_h00365_joint_three_measured_sections_and_reaction_brackets_4f20805d.json`，SHA-256为`6830a116e2747f813b68da0ff09049c2aba737856221a9567b6b3ef0cd47c991`。三份参数各给不可变源运行、成员路径和完整摘要；受持场的谱与位移空间适用范围、30°三截面尚待连成同支根对的限制保留在输出中。
 
 新物理后续的四项精确命令与原父工件见[第177批输入](results/source_receipts/public_batch_177_inputs_4f20805d.json)；从已保存的实际场、梯度及源累计块续算，原驻定和相邻2%门不变。
+
+### 0.4 mm软指同步去115°实场
+
+从本工程目录执行 `node scripts/contact_H040_soft_sync_out115_actual634_phase_received_4f20805d.mjs . /tmp/q151-H040-soft-sync115.json`。只读重建的JSON应有SHA-256 `ec444cdb8d12ccfa15ec43305399d062a49d20f8c3cb6826e6ad33c9255b989a`。参数绑定运行47450905019、59454字节工件及原634维终场、已存材料与接触梯度、指行程、七行极片条件和两根1 N/mm弹簧。原48×1536指垫的实测结果与96×3072的下一项请求分开记录；后者只有实际回件通过对应核对后才更新数值。

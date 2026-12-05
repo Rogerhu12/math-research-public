@@ -1,0 +1,360 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 178,
+  "request_sha256": "ee4012c859f54f94849966818c1dcc7e57cf761082de0f8cb3d9c210c1d1390a",
+  "jobs": [
+    {
+      "name": "contact-H020-fixed-sync-out270-actual632-finer-fingertips",
+      "script": "contact_H020_fixed_sync_out270_actual632_finer_pads_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H020_fixed_sync_out270_actual632_finer_pads_4f20805d.json",
+        "--plan-sha256",
+        "a78be2a89d173400f7e5e32659180efbb6d5c0036bb4b9fc20cdfb3c31f5bb79",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "contact-H040-soft-sync-out115-actual634-finer-fingers",
+      "script": "contact_H040_soft_sync_out115_actual634_finer_pads_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_soft_sync_out115_actual634_finer_pads_4f20805d.json",
+        "--plan-sha256",
+        "1d4f84cc3e20a9d625334b60f12d67b74ecb07ee70b90df35c205199bf729930",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    }
+  ],
+  "immutable_sources": [
+    {
+      "commit": "070296c21e1a31aa08b542e3993014c31b5b4016",
+      "parent": "7ce80bc7570d038e1c8133ee1aced6f762bd1e40",
+      "files": [
+        {
+          "cp": "070296c21e1a31aa08b542e3993014c31b5b4016",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H020_fixed_sync_out270_actual632_finer_pads_4f20805d.json",
+          "git_blob": "cf075e0b0a215b3d8cda4a3d773e43c364681991",
+          "bytes": 6873,
+          "sha256": "a78be2a89d173400f7e5e32659180efbb6d5c0036bb4b9fc20cdfb3c31f5bb79"
+        },
+        {
+          "cp": "070296c21e1a31aa08b542e3993014c31b5b4016",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H020_fixed_sync_out270_actual632_finer_pads_4f20805d_job.json",
+          "git_blob": "d7f990d73a441090894056c915f81241d9c361e9",
+          "bytes": 551,
+          "sha256": "f0548cd82e6cab8ee1ee67c6ccf184a5e6396d015f55783cae422d6bbae1576d"
+        },
+        {
+          "cp": "070296c21e1a31aa08b542e3993014c31b5b4016",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_fixed_sync_out270_actual632_finer_pads_4f20805d.py",
+          "git_blob": "c2b2275c07eb80cea1f7514aac19deb9efe709d4",
+          "bytes": 21442,
+          "sha256": "d609dea4fb57fc503aab14b7fb2449774c5a8070754daa3cf1537a1f978887d6"
+        }
+      ]
+    },
+    {
+      "commit": "2cd47f28c62ce36a954c1f2881a16361c223d3d1",
+      "parent": "7ce80bc7570d038e1c8133ee1aced6f762bd1e40",
+      "files": [
+        {
+          "cp": "2cd47f28c62ce36a954c1f2881a16361c223d3d1",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H040_soft_sync_out115_actual634_phase_received_4f20805d.json",
+          "git_blob": "502a06c17a238b4a121fa4b198031ac96f9c952d",
+          "bytes": 1995,
+          "sha256": "33a7f2316ba2267acc73fbba473786c5bdfdd3e0d6f96d86e323020241c4ab6b"
+        },
+        {
+          "cp": "2cd47f28c62ce36a954c1f2881a16361c223d3d1",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/contact_H040_soft_sync_out115_actual634_phase_received_4f20805d.json",
+          "git_blob": "5a78e23d713a53044381b910dc38cb934c8ebc00",
+          "bytes": 22548,
+          "sha256": "ec444cdb8d12ccfa15ec43305399d062a49d20f8c3cb6826e6ad33c9255b989a"
+        },
+        {
+          "cp": "2cd47f28c62ce36a954c1f2881a16361c223d3d1",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H040_soft_sync_out115_actual634_phase_received_4f20805d.mjs",
+          "git_blob": "f481723bbdcc1f5cf002e8b6ae9bcd10a2ae9895",
+          "bytes": 3808,
+          "sha256": "6db7c09cce08a94a85b95796f1550481b00043f10c29b389114ff1e7986dbc7d"
+        }
+      ]
+    },
+    {
+      "commit": "b80feabf06b400af3a9195e8870cc9867ee468f1",
+      "parent": "7ce80bc7570d038e1c8133ee1aced6f762bd1e40",
+      "files": [
+        {
+          "cp": "b80feabf06b400af3a9195e8870cc9867ee468f1",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H040_soft_sync_out115_actual634_finer_pads_4f20805d.json",
+          "git_blob": "a253c18ecd2f8d4e3b9461cda9e372025f55b833",
+          "bytes": 6595,
+          "sha256": "1d4f84cc3e20a9d625334b60f12d67b74ecb07ee70b90df35c205199bf729930"
+        },
+        {
+          "cp": "b80feabf06b400af3a9195e8870cc9867ee468f1",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H040_soft_sync_out115_actual634_finer_pads_4f20805d_job.json",
+          "git_blob": "b047f536bcea9f2af17386fd5bb795dac3ebc220",
+          "bytes": 545,
+          "sha256": "350dfe556e96dd745fbb6f1f2b94a68169fc82cc34db48ddc3833b37d7a152ca"
+        },
+        {
+          "cp": "b80feabf06b400af3a9195e8870cc9867ee468f1",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H040_soft_sync_out115_actual634_finer_pads_4f20805d.py",
+          "git_blob": "8eae12ff851d65a65477747934a8662b6d5051fa",
+          "bytes": 22017,
+          "sha256": "1e61d923f7737cf0a6eab99108758cdc5559fd576efd179740d8bb7df0f90366"
+        }
+      ]
+    },
+    {
+      "commit": "22dc8f0df14825aa5b2d4ad36f5c4090f8931b8d",
+      "parent": "394a084eb8bf54504e05e8811f59a7ab0e07b534",
+      "files": [
+        {
+          "cp": "22dc8f0df14825aa5b2d4ad36f5c4090f8931b8d",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPORT.md",
+          "git_blob": "bd51ffbc7afd39f0a2195a83f4c0e9c412470ece",
+          "bytes": 95805,
+          "sha256": "bac1d2af86e9e4e06f4a1cc6fb68915b2f44e6d023c60ad8a0af0350ff47cb2d"
+        },
+        {
+          "cp": "22dc8f0df14825aa5b2d4ad36f5c4090f8931b8d",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/global_4f20805d/GAPS.md",
+          "git_blob": "ad73239a6ad58e9cc93242c4f1e1b1e53ee67cbe",
+          "bytes": 23519,
+          "sha256": "79f84dd2ee9cf654ba043c41120cb9ae6d68fab42847fa7a91e380e023b34d8f"
+        },
+        {
+          "cp": "22dc8f0df14825aa5b2d4ad36f5c4090f8931b8d",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/section11_measured_comparisons_4f20805d.md",
+          "git_blob": "c4e7ced969d3dc53272902eb3c5f27bb3ed927c6",
+          "bytes": 45002,
+          "sha256": "ec810ef77587c2a4a72c6035bd9d5daaf5c8fdb6bfe44154ac7a89d0ed830464"
+        }
+      ]
+    }
+  ],
+  "H040_soft_sync_out115": {
+    "receipt": "results/contact_H040_soft_sync_out115_actual634_phase_received_4f20805d.json",
+    "run": "47450905019",
+    "source_commit": "3fdefb52b08df42d087d3f0f268051d6949c307a",
+    "artifact": {
+      "id": 15913462366,
+      "bytes": 59454,
+      "zip_sha256": "3f51dc0b622ffb3837c0ab13e2848142a850131e9bd26716a27b550e00a3b2a7"
+    },
+    "actual": {
+      "membrane_J": 0.00037726514416364245,
+      "bending_J": 0.02198052043941357,
+      "shell_J": 0.022357785583577216,
+      "min_area_ratio": 0.9996041072062953,
+      "quadrature_strain_extrema": {
+        "middle_min": -0.0004236615917048012,
+        "middle_max": 0.0005450156202094004,
+        "exterior_min": -0.004111326887989903,
+        "exterior_max": 0.004226727794550186,
+        "interior_min": -0.004275448390257588,
+        "interior_max": 0.004498759488155583
+      },
+      "source_rule": "g5t512",
+      "x_sha256": "91ce7b4bb7076aae4e51f35b2dcf476e3586f1373386e05629ca6d03a08f228b",
+      "d_sha256": "e3ed4e6873af264b92306d188a0e802b214f64f22a85b6213061b0081acea532",
+      "total_potential_J": 0.027041443438120677,
+      "contact_J": 0.00003492557480319349,
+      "finger_J": 0.004648732279740269,
+      "drive_torque_Nm": -0.056316369775056815,
+      "upper_drive_torque_Nm": -0.03091303022697699,
+      "lower_drive_torque_Nm": -0.025403339548079825,
+      "finger_N": [
+        2.1560918991031817,
+        2.1560918991051574
+      ],
+      "finger_travel_mm": [
+        2.156091899650801,
+        2.156091899651019
+      ],
+      "finger_area_mm2": [
+        1.4123044973777283,
+        1.4123044973777283
+      ],
+      "C_over_C0": 0.4315514825739635,
+      "projected_C_mm": 3.874158937777093,
+      "projected_S_mm": 9.491712537747063,
+      "amplitude_ratio": 1.1419841580234438,
+      "projected_inf": 7.83174988399065e-7,
+      "projected_l2": 0.0000014462350543567717,
+      "constraint_residual": 3.731264465373004e-15,
+      "operator_identity": "4ab5a9b2c2d1ed9c9b6723f3636021eb4648b39307ed3eb0b55234550f629e88",
+      "upper_pose_min_correlation": 0.9996577699199748,
+      "lower_yaw_correlation": 0.9999897297324848,
+      "proper_pose": true
+    },
+    "spectrum": {
+      "dimension": 634,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.0021706307945322722,
+      "tolerance": 0.0002,
+      "projected_inf": 7.831749880837791e-7
+    },
+    "independent_sources": {
+      "g3t512": {
+        "stationary": true,
+        "projected_inf": 7.822982253033461e-7,
+        "shell_J": 0.022357785574144518,
+        "total_potential_J": 0.02704144342868798
+      },
+      "g5t256": {
+        "stationary": true,
+        "projected_inf": 7.831755618188489e-7,
+        "shell_J": 0.02235778558357723,
+        "total_potential_J": 0.02704144343812069
+      }
+    },
+    "family_fit": {
+      "projected_C_mm": 3.874158937777093,
+      "projected_S_mm": 9.491712537747063,
+      "projected_amplitude_ratio": 1.1419841580234438,
+      "material_harmonic_angle_deg": 33.898285169861126,
+      "radius_R2_mm": 10.245237675934325,
+      "radius_R2_ratio": 1.141823795631627,
+      "fitted_alpha_mod180_deg": 33.90254039936223,
+      "fitted_alpha_plus_theta_wrapped_deg": -31.09745960063779,
+      "fitted_family_rms_mm": 0.6190294090183446,
+      "minus_theta_family_rms_mm": 4.064225629156585
+    },
+    "common_face_grid": [
+      48,
+      512
+    ],
+    "common_face_envelope": {
+      "membrane_J": 0.00037727067777850484,
+      "bending_J": 0.02195802171972416,
+      "shell_J": 0.022335292397502666,
+      "middle_max_abs_strain": 0.000544809780585815,
+      "exterior_max_abs_strain": 0.004226727296129854,
+      "interior_max_abs_strain": 0.004483901476505985,
+      "surface_most_compressive_strain": -0.004276215255346423,
+      "surface_most_tensile_strain": 0.004483901476505985,
+      "exterior_von_mises_MPa": 8.236860483044051,
+      "interior_von_mises_MPa": 8.524501320409017,
+      "surface_von_mises_MPa": 8.524501320409017
+    },
+    "scope": "This equilibrium was corrected from the ascending 115 degree native force and control-torque peak candidate at the original fingertip quadrature. The force peak of the enriched chronological cycle still requires its own natural-A path. The indentation reported relative to the fitted family is a radial offset from that family."
+  },
+  "two_finer_pad_jobs": {
+    "old_grid": [
+      48,
+      1536
+    ],
+    "new_grid": [
+      96,
+      3072
+    ],
+    "unchanged": {
+      "penalty_N_per_mm3": 128,
+      "phase_fields": 27,
+      "physical_coordinates": 639,
+      "upper_pose_rows": 6,
+      "lower_yaw_rows": 1,
+      "material_source": "G5 x 512",
+      "spring_stiffness_N_per_mm": 1
+    },
+    "H020": {
+      "allowed_dimension": 632,
+      "zero_finger_travels": true,
+      "source_run": 47457971285,
+      "measured_eigen_classification": "unresolved",
+      "new_fine_result_claimed": false
+    },
+    "H040": {
+      "allowed_dimension": 634,
+      "two_independent_positive_finger_travels": true,
+      "source_run": 47450905019,
+      "measured_eigen_classification": "resolved_positive",
+      "new_fine_result_claimed": false
+    },
+    "initial_read": "Use each own stored complete shell gradient and rebuild only contact; perform zero shell integration for this same-field reading. Correct only if the new allowed gradient exceeds the original tolerance.",
+    "resumption": "The common stationary_field reader restores and verifies the actual progress/state/metadata before its loop, using the prebound own saved gradient. A resume never restarts the already accepted old field."
+  },
+  "documents": {
+    "report": {
+      "bytes": 95805,
+      "sha256": "bac1d2af86e9e4e06f4a1cc6fb68915b2f44e6d023c60ad8a0af0350ff47cb2d",
+      "prefix": "cfba34d94727d95739fbe7c5b591286184aaba29dfceca20d2177a0091fa98cb",
+      "suffix": "a8f66886938e83055be078e4bb19e39fe9418c96c66b4ca6b9fc3032db55c787",
+      "images_unchanged": true
+    },
+    "notes": [
+      {
+        "cp": "22dc8f0df14825aa5b2d4ad36f5c4090f8931b8d",
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/global_4f20805d/GAPS.md",
+        "git_blob": "ad73239a6ad58e9cc93242c4f1e1b1e53ee67cbe",
+        "bytes": 23519,
+        "sha256": "79f84dd2ee9cf654ba043c41120cb9ae6d68fab42847fa7a91e380e023b34d8f"
+      },
+      {
+        "cp": "22dc8f0df14825aa5b2d4ad36f5c4090f8931b8d",
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/section11_measured_comparisons_4f20805d.md",
+        "git_blob": "c4e7ced969d3dc53272902eb3c5f27bb3ed927c6",
+        "bytes": 45002,
+        "sha256": "ec810ef77587c2a4a72c6035bd9d5daaf5c8fdb6bfe44154ac7a89d0ed830464"
+      }
+    ],
+    "reproduce": {
+      "bytes": 95103,
+      "sha256": "b9a81f76294abbebabd81a1af55f5fcc87d7a3c56fccdf9f87f515ff2c9cb6bc"
+    },
+    "scope": "Repeated section11 detail is retained in the existing measured-comparisons note with its original values and scope. The eight material-family fits retain the direct-geometry validation statement for only the first five."
+  },
+  "hand_histories": {
+    "full_new_cycles_completed_claimed": 0,
+    "independent_equilibria_do_not_replace_chronological_paths": true
+  },
+  "rules": {
+    "public_root_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_root_blob": "97184886944bc839ebc52d95162523125f9608c8",
+    "private_root_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+    "actual_pulls_utc": [
+      "2026-12-05T03:46:21.698103+00:00",
+      "2026-12-05T03:46:24.293575+00:00"
+    ],
+    "evidence": "results/source_receipts/rules_run150_attempt7_original_4f20805d.json",
+    "run": 47435091859,
+    "attempt": 7,
+    "job": 145528708937,
+    "elapsed_since_previous_seconds": [
+      3254.96642,
+      3254.991561
+    ],
+    "unchanged": true
+  },
+  "original_gates": {
+    "stationarity": 0.00002,
+    "adjacent_relative_difference": 0.02,
+    "new_acceptance_threshold": false
+  }
+}

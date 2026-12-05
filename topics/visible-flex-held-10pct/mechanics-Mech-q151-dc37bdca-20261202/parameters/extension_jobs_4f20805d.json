@@ -1,73 +1,37 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 177: continue five measured H060 half-amplitude fields with short current-source directions, connect the two actual 30-degree fixed-wall reaction brackets, and relax the measured H040 return105 field at doubled contact penalty; publish measured H020 and H060 hand results.",
+  "purpose": "Extension 178: refine only fingertip quadrature at the actual H020 fixed/synchronous out270 and H040 compliant/synchronous out115 equilibria; publish the measured H040 field and consolidate repeated report detail with unchanged sources.",
   "jobs": [
     {
-      "name": "H060-five-half-fields-continue-from-current-force-and-inverse",
-      "script": "amplitude_H060_half_fields_current_HVP_from_measured_states_4f20805d.py",
+      "name": "contact-H020-fixed-sync-out270-actual632-finer-fingertips",
+      "script": "contact_H020_fixed_sync_out270_actual632_finer_pads_4f20805d.py",
       "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
         "--plan",
-        "parameters/amplitude_H060_half_fields_current_HVP_from_measured_states_4f20805d.json",
-        "--plan-sha",
-        "a7294f8412f2afe55f293a87bafba7b8e96e6f49c218ea8de5c30f8386c6c808",
-        "--minutes",
-        "269",
-        "--max-steps",
-        "120",
-        "--resume",
-        "47444733136/1/H060-five-actual-half-fields-private-mapped-G3-correction/15913805114/a0f268b3955f756a7e2909e6bcaa2ef3322eb385848dadc5882747e425cd8b67"
-      ]
-    },
-    {
-      "name": "a30-h00365-connected-minimum-from-actual-middle-negative-reaction",
-      "script": "fold_a30_h00365_connected_fixed_wall_root_4f20805d.py",
-      "args": [
+        "{task}/parameters/contact_H020_fixed_sync_out270_actual632_finer_pads_4f20805d.json",
+        "--plan-sha256",
+        "a78be2a89d173400f7e5e32659180efbb6d5c0036bb4b9fc20cdfb3c31f5bb79",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a30_h00365_connected_minimum_4f20805d.json",
-        "--request-sha",
-        "e57a653a71b11c6615c3dced3a6cd5d2d5a2d8206752ef2699620e3d70940c5c",
         "--minutes",
-        "269"
+        "270",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4"
       ]
     },
     {
-      "name": "a30-h00365-connected-saddle-from-actual-middle-negative-reaction",
-      "script": "fold_a30_h00365_connected_fixed_wall_root_4f20805d.py",
+      "name": "contact-H040-soft-sync-out115-actual634-finer-fingers",
+      "script": "contact_H040_soft_sync_out115_actual634_finer_pads_4f20805d.py",
       "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_a30_h00365_connected_saddle_4f20805d.json",
-        "--request-sha",
-        "611b39edaa96ddf4571d84d170084c1b7d1c2f502292f10e8fb43b4f4b4296b0",
-        "--minutes",
-        "269"
-      ]
-    },
-    {
-      "name": "contact-H040-fixed-sync-return105-632-fine-pads-penalty128-to256",
-      "script": "contact_H040_sync_return105_632_fine_pad_penalty256_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H040_sync_return105_632_fine_pad_penalty256_4f20805d.json",
-        "--registration-sha256",
-        "eb68df6c104b9e8dfbf515aea60fa172a4aa04afc55f8218dc83f8b32b8e1cac",
+        "--plan",
+        "{task}/parameters/contact_H040_soft_sync_out115_actual634_finer_pads_4f20805d.json",
+        "--plan-sha256",
+        "1d4f84cc3e20a9d625334b60f12d67b74ecb07ee70b90df35c205199bf729930",
         "--cache",
         "{cache}",
         "--grid-dir",
