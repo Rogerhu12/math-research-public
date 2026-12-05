@@ -286,3 +286,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R97 补篇 — 全惯处共用一条固定商线
 
 [完整证明](results/R97-supplement-one-global-quotient-line-and-its-exact-lattice-cost.md)。固定P(l)=((l1²+l2²)²+(l3²+l4²)²)+i((l5²+l6²)²+(l7²+l8²)²)在每个惯p的primitive Zp八向量上为unit。在源初值限t·v的完整330元jet中，只商掉k(v_a h0)这一条真实全局kernel线，允许各处修正C4而不要求同一代数t。中心化后的积分商格恰加一个cyclic因子；惯处指数floor(H/(p+1))，全位按[k:Q]归一精确½HlogH+O(H)。arch正阶能量不变。未构成全局兼容解析class或净预算矛盾。
+
+
+### R97 补篇 — 原signed首项乘积的精确平方
+
+[完整证明](results/R97-supplement-the-exact-signed-leading-square.md)。对每个充分大惯p，原C_s²等于一个固定非零代数因子、明确ω_p∈μ_(p−1)、原a137 a219及logϑ(g)^(2s)之积。三真实GH图的Teichmüller系数逐个保留；no-carry共同binomial相消，全序列收敛迫残余Frobenius轨道恒定，不选子列。两个独立Gaussian单方向在k=s所需中心至少一个为超越数，来自Baker–Brumer；多方向次数s的log多项式独立性未证明，s>4时第四中心仍零。

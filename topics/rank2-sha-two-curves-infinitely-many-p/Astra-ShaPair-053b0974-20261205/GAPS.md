@@ -286,3 +286,8 @@ fixed-k cover equidistribution只逐k使用，未假设同一有限cover容纳�
 ### R97 商一条formal kernel仍有高度
 
 h0在k[[z]]但非代数；每个finite jet的商是真k线，含常数的U_H才允许此商。非零中心的local修正成为同一quotient里的不同代表，不证明共同源的系数。整商格与中心化标准格相差的单个cyclic指数全位½HlogH，不能误称330倍，也不能删成O(1)。
+
+
+### R97 精确平方与多log独立性的边界
+
+ω_p可随p变，结论只说其在μ_(p−1)，不声称共同root。Baker–Brumer只用于两个非零中心的比，先取s次根推出两log之比代数再矛盾；它没有排除八log的固定高次代数关系。全序列极限已逐因子控制，未假设单个B_(p^ν)本身收敛。

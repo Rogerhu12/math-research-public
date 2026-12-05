@@ -426,3 +426,10 @@ b9e3d86e051536d84b0fb0f5174c9f0c3e75156c经root/global审核。根以原生git s
 root/global完整核e1b79cf1612d4ced463d6c23443ac9e1d7b2532e。P(l)在所有惯p单位用两次Fp二平方无零及1,i线性独立，不靠移动选kernel。源取完整jets且中心限t·v，再商v h0；v_(4e1)=1保证恰一cyclic因子。root明确全位权重[k_w:Qp]/[k:Q]，首Newton边与integral单位换标架保每j(p+1)系数恰价−j。它是quotient格费用，不替原target分母。
 
 R97八角能量/统一index已native推3977f1c904f809b5cf7e280ab9bf191b64d53ee1，末次真实pull读066f4f1364664a00305f7d454a9f78ca2212c325（21:18），规则不变。
+
+
+### 2026-12-05 21:28 UTC — 首个非零shell的原signed精确平方
+
+root/global完整审定885b6ceaa57b62e58f2877a225a4aed40c2c7842。根重新读421b R27原式，确认p^jκ=u0B+O_p(j)的正号；两个参考、compact三图δ分别保留。无分歧环的p^ν次幂使模p误差升至p^(ν+1)，共同no-carry binomial相消；原全序列极限迫Teichmüller因子在Fp。两单方向中心限制引用已刊Baker–Brumer，并核Dasgupta原作者论文Th4.3；未声称重证该已接受定理或高次log独立性。
+
+固定商线已native推8b196984ed8c79a7bc6063343545bebe2f4ddf58；末次真实pull读3977f1c904f809b5cf7e280ab9bf191b64d53ee1（21:20），两公规则blob不变。21:20 API仍primary限流，协调评论待恢复后补送。
