@@ -1,0 +1,18 @@
+{
+  "producer_registration": [
+    "parameters/read_H080_measured_return135_through_last_original_control_4f20805d.json",
+    "67e8a0b2f99faadb82836ce7b88d1c09697968c41295932db2623c81d48a66a5"
+  ],
+  "accepted_history": [
+    "results/runs/47540123776/extension-1-H080-read-original-return135-through-last-measured-control/output/H080_actual_45_to_last_return_status.json",
+    "71cf205a0c33ca2f1904723eb1a13a4eb72c67d7deabb5df39a360dc18ad11e8"
+  ],
+  "accepted_csv": [
+    "results/runs/47540123776/extension-1-H080-read-original-return135-through-last-measured-control/output/H080_original_measured_phase_history.csv",
+    "20b5372fd308a17816283bf0eb7006c7fb2605dd75dad2b1c1aba78288e7f81d"
+  ],
+  "original_plotter": [
+    "scripts/amplitude_actual_phase_history_figures_4f20805d.py",
+    "2f85b0105b087baeee3f7749a7307c7849a02d8557243effc60511a5b4a9162c"
+  ]
+}

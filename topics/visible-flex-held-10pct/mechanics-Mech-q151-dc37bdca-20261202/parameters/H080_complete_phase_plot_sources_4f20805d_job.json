@@ -1,0 +1,14 @@
+{
+  "name": "H080-original-73-control-amplitude-energy-torque-strain-plots",
+  "script": "read_H080_complete_phase_plot_sources_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--registration",
+    "parameters/H080_complete_phase_plot_sources_4f20805d.json",
+    "--sha256",
+    "9bd31a74200f12f8e4a1ce0b30c6223378ded8adad5a6c7aedd9bd4ee4bd229e"
+  ]
+}
