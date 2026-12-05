@@ -1,0 +1,403 @@
+{
+  "x_sha256": "75683d516d9cbdd4b7adc3a7c1ee2e4f29d9deb338abddc915d2d9993586f947",
+  "original_raw_g": "6da8c9b0d70653d846e664790265fc8ccf30278cb1670d41b19825027c7ae042",
+  "replayed_raw_g": "6da8c9b0d70653d846e664790265fc8ccf30278cb1670d41b19825027c7ae042",
+  "dimension": 639,
+  "max_abs_delta_material_gradient": 0.0,
+  "energy_delta_Nmm": 0.0,
+  "material_scalar_delta": {
+    "membrane_J": 0.0,
+    "bending_J": 0.0,
+    "shell_J": 0.0,
+    "min_area_ratio": 0.0
+  },
+  "quadrature_extrema_delta": {
+    "middle_min": 0.0,
+    "middle_max": 0.0,
+    "exterior_min": 0.0,
+    "exterior_max": 0.0,
+    "interior_min": 0.0,
+    "interior_max": 0.0
+  },
+  "accepted_array_tiles": 1070,
+  "compressed_tiles": 1148,
+  "transfer_examples": [
+    {
+      "chart": "shoulder",
+      "side": 1,
+      "index": 0,
+      "radial_sha256": "9de063ff1397fbcca77b31f7001be67d4898bba6bcc8b7b9678c88d263a03c14",
+      "array_identities": {
+        "y0": {
+          "dtype": "<f8",
+          "shape": [
+            6,
+            4,
+            512,
+            3
+          ],
+          "sha256": "771e6a325a088f4708b2c841c4212d39b393dab5f797ceddbfce047dd0c48bf3"
+        },
+        "B": {
+          "dtype": "<f8",
+          "shape": [
+            3,
+            4,
+            17,
+            12
+          ],
+          "sha256": "85b94bf5493b0ffa994dd3c78f07260dffaa4163b363c743078d29ee9bdc1df0"
+        },
+        "H": {
+          "dtype": "<f8",
+          "shape": [
+            3,
+            512,
+            17
+          ],
+          "sha256": "f98f71237d014534bc1e0d62cecda307f69b8666ffb40c84807a6ad781523f2d"
+        },
+        "extra": {
+          "dtype": "<f8",
+          "shape": [
+            27,
+            6,
+            4,
+            512,
+            3
+          ],
+          "sha256": "3f53f641a91591e04118e42a18e7608d0705ffec8a4635d11672c2bd2b3109d3"
+        }
+      },
+      "actual_layouts": {
+        "y0": {
+          "strides": [
+            49152,
+            12288,
+            24,
+            8
+          ],
+          "pointer_mod_64": 16,
+          "writeable": true,
+          "aligned": true
+        },
+        "B": {
+          "strides": [
+            6528,
+            1632,
+            96,
+            8
+          ],
+          "pointer_mod_64": 32,
+          "writeable": true,
+          "aligned": true
+        },
+        "H": {
+          "strides": [
+            69632,
+            136,
+            8
+          ],
+          "pointer_mod_64": 0,
+          "writeable": true,
+          "aligned": true
+        },
+        "extra": {
+          "strides": [
+            294912,
+            49152,
+            12288,
+            24,
+            8
+          ],
+          "pointer_mod_64": 16,
+          "writeable": true,
+          "aligned": true
+        }
+      }
+    },
+    {
+      "chart": "cap",
+      "side": 1,
+      "index": 1069,
+      "radial_sha256": "858251f8114d41d5587c995f1960920f3393f33e98122e4d03cf661a9ced8cac",
+      "array_identities": {
+        "y0": {
+          "dtype": "<f8",
+          "shape": [
+            6,
+            4,
+            512,
+            3
+          ],
+          "sha256": "985fec205c107438ef0f820347b728af029e1ccc8b73d68b3290b489ffa35258"
+        },
+        "B": {
+          "dtype": "<f8",
+          "shape": [
+            3,
+            4,
+            17,
+            12
+          ],
+          "sha256": "9182d0a981678a4bc1f67733034939053a1bb324fea956f6afa7360c67313927"
+        },
+        "H": {
+          "dtype": "<f8",
+          "shape": [
+            3,
+            512,
+            17
+          ],
+          "sha256": "f98f71237d014534bc1e0d62cecda307f69b8666ffb40c84807a6ad781523f2d"
+        },
+        "extra": {
+          "dtype": "<f8",
+          "shape": [
+            27,
+            6,
+            4,
+            512,
+            3
+          ],
+          "sha256": "ab655da779db92ad1114427228a3bd3ee8de8f5eac607d151246885cc04a3270"
+        }
+      },
+      "actual_layouts": {
+        "y0": {
+          "strides": [
+            49152,
+            12288,
+            24,
+            8
+          ],
+          "pointer_mod_64": 16,
+          "writeable": true,
+          "aligned": true
+        },
+        "B": {
+          "strides": [
+            6528,
+            1632,
+            96,
+            8
+          ],
+          "pointer_mod_64": 32,
+          "writeable": true,
+          "aligned": true
+        },
+        "H": {
+          "strides": [
+            69632,
+            136,
+            8
+          ],
+          "pointer_mod_64": 16,
+          "writeable": true,
+          "aligned": true
+        },
+        "extra": {
+          "strides": [
+            294912,
+            49152,
+            12288,
+            24,
+            8
+          ],
+          "pointer_mod_64": 16,
+          "writeable": true,
+          "aligned": true
+        }
+      }
+    },
+    {
+      "chart": "shoulder",
+      "side": -1,
+      "index": 1109,
+      "radial_sha256": "9de063ff1397fbcca77b31f7001be67d4898bba6bcc8b7b9678c88d263a03c14",
+      "array_identities": {
+        "y0": {
+          "dtype": "<f8",
+          "shape": [
+            6,
+            4,
+            512,
+            3
+          ],
+          "sha256": "2f9596f5f63490730df00b5f77bcf3404095a2080a1356c0cc9143f9727674ae"
+        },
+        "B": {
+          "dtype": "<f8",
+          "shape": [
+            3,
+            4,
+            17,
+            12
+          ],
+          "sha256": "cb3fa950fca8d3f4ed8fe317be848fa5801fdbc9bd90dae681dae3858e0cc3a8"
+        },
+        "H": {
+          "dtype": "<f8",
+          "shape": [
+            3,
+            512,
+            17
+          ],
+          "sha256": "f98f71237d014534bc1e0d62cecda307f69b8666ffb40c84807a6ad781523f2d"
+        },
+        "extra": {
+          "dtype": "<f8",
+          "shape": [
+            27,
+            6,
+            4,
+            512,
+            3
+          ],
+          "sha256": "55089c655fc61f52ae3895bcf027fbe867a41035a2e32469d2042c48e63c8391"
+        }
+      },
+      "actual_layouts": {
+        "y0": {
+          "strides": [
+            49152,
+            12288,
+            24,
+            8
+          ],
+          "pointer_mod_64": 16,
+          "writeable": true,
+          "aligned": true
+        },
+        "B": {
+          "strides": [
+            6528,
+            1632,
+            96,
+            8
+          ],
+          "pointer_mod_64": 0,
+          "writeable": true,
+          "aligned": true
+        },
+        "H": {
+          "strides": [
+            69632,
+            136,
+            8
+          ],
+          "pointer_mod_64": 0,
+          "writeable": true,
+          "aligned": true
+        },
+        "extra": {
+          "strides": [
+            294912,
+            49152,
+            12288,
+            24,
+            8
+          ],
+          "pointer_mod_64": 16,
+          "writeable": true,
+          "aligned": true
+        }
+      }
+    },
+    {
+      "chart": "cap",
+      "side": -1,
+      "index": 2178,
+      "radial_sha256": "858251f8114d41d5587c995f1960920f3393f33e98122e4d03cf661a9ced8cac",
+      "array_identities": {
+        "y0": {
+          "dtype": "<f8",
+          "shape": [
+            6,
+            4,
+            512,
+            3
+          ],
+          "sha256": "bbf901a0d63b4608eb21638d25c0373d2b985a1efcc2fd7e2746d380da1618c8"
+        },
+        "B": {
+          "dtype": "<f8",
+          "shape": [
+            3,
+            4,
+            17,
+            12
+          ],
+          "sha256": "01b059c7b5c411c1ddcdface76cb87a166c091d69f55d55cb5cbf141aacdc9c3"
+        },
+        "H": {
+          "dtype": "<f8",
+          "shape": [
+            3,
+            512,
+            17
+          ],
+          "sha256": "f98f71237d014534bc1e0d62cecda307f69b8666ffb40c84807a6ad781523f2d"
+        },
+        "extra": {
+          "dtype": "<f8",
+          "shape": [
+            27,
+            6,
+            4,
+            512,
+            3
+          ],
+          "sha256": "9ef546b5e4c38b7c964ea9a4be82208068a27f91fd828612551cb6f50a2ef8a7"
+        }
+      },
+      "actual_layouts": {
+        "y0": {
+          "strides": [
+            49152,
+            12288,
+            24,
+            8
+          ],
+          "pointer_mod_64": 16,
+          "writeable": true,
+          "aligned": true
+        },
+        "B": {
+          "strides": [
+            6528,
+            1632,
+            96,
+            8
+          ],
+          "pointer_mod_64": 0,
+          "writeable": true,
+          "aligned": true
+        },
+        "H": {
+          "strides": [
+            69632,
+            136,
+            8
+          ],
+          "pointer_mod_64": 0,
+          "writeable": true,
+          "aligned": true
+        },
+        "extra": {
+          "strides": [
+            294912,
+            49152,
+            12288,
+            24,
+            8
+          ],
+          "pointer_mod_64": 16,
+          "writeable": true,
+          "aligned": true
+        }
+      }
+    }
+  ],
+  "passed": true
+}
