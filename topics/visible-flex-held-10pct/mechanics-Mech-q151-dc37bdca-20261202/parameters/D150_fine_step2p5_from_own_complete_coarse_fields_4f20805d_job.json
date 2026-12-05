@@ -1,0 +1,20 @@
+{
+  "name": "D150-own-h060-fine-step2p5-actual-parents-and-scaled-native-references",
+  "script": "amplitude_D150_fine_history_from_own_complete_coarse_fields_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/D150_fine_step2p5_from_own_complete_coarse_fields_4f20805d.json",
+    "--plan-sha",
+    "9e3ba9756184db77943cea83ebc1fae4297aec9355cf77891c22f703661eb8d3",
+    "--minutes",
+    "270",
+    "--max-steps",
+    "65"
+  ]
+}

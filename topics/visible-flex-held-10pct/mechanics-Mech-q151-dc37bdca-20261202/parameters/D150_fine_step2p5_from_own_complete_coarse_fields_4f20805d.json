@@ -1,0 +1,48 @@
+{
+  "schema": "q151-D150-fine-history-from-confirmed-D150-coarse-and-homothetic-references-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "size": "D150",
+  "h_mm": 0.6,
+  "phase_step_degrees": 2.5,
+  "scheduled_controls": 145,
+  "coarse_execution": [
+    "parameters/amplitude_D150_actual_zero_face_history_step5_4f20805d.json",
+    "4a791e3ee0e2a1fb89b0792dd6c0133029ec0e3785365e59b3b0a83dc52fee5b"
+  ],
+  "coarse_physical": [
+    "parameters/amplitude_D150_actual_canonical_F5_history_step5_4f20805d.json",
+    "45de07a25d9095259b77d7464510102f5ca3f76a89407d0a22a91e6c86c8ca0e"
+  ],
+  "own_inventory": [
+    "results/runs/47565662588/extension-1-read-D150-own-73-point-archive-with-recorded-diameter-reference-labels/output/D060/coarse_history_inventory.json",
+    "65a79f7b2416c872bcde54d3bd563997ddee230466b8bd0cba0827f49f4469a5"
+  ],
+  "own_reference_inventory": [
+    "results/runs/47565662588/extension-1-read-D150-own-73-point-archive-with-recorded-diameter-reference-labels/output/D060/own_natural_reference_inventory.json",
+    "3eb5c0faf7800b0039434001abe8c467fa2435896668aadc82dbd7353f891b3b"
+  ],
+  "original_archive_sha256": "3bc03506b9a621fdb4a142052f9bcf18c26fc98534abab452f53249450553382",
+  "operators": {
+    "amplitude_H150_fine_history_from_own_coarse_fields_4f20805d.py": "f669bdd51ee6092525765b76f173c2ade9f89ebdd83c55dcb351f6a08599643f",
+    "amplitude_canonical_D150_F5_history_4f20805d.py": "cf2d0c947808de80828356860bdb45f44a27398722ac82edd1fac4c066f2df22",
+    "amplitude_canonical_D150_homothety_4f20805d.py": "780be81229d157d5f7f15d2985ca2a6d1212b50494c564ff851d86c890ff09da",
+    "amplitude_D150_complete_material_control_replay_4f20805d.py": "e0c7518fe630c9959a7e72417cff4573c400706001bbccb1fa0494c686b0699e",
+    "amplitude_actual_history_mapped_return_search_4f20805d.py": "367224881ba48a4e932d4fb0e4ece6e121c9c43a494ab179634adc56e7d10c6d",
+    "amplitude_H060_fine_return135_actual_same_control_corrector_4f20805d.py": "449fe71986496532f2fce1e403bc073962eb6a916c1d991be64d5794f356f642"
+  },
+  "acceptance": {
+    "original_stationarity_and_two_source_gates_unchanged": true,
+    "own_true_fine_parent_per_control": true,
+    "coarse_points_may_recur_only_at_same_actual_control_with_real_parent_descent": true,
+    "interpolation_is_trial_only": true,
+    "new_reference_tensors_or_factorizations": false,
+    "no_claim_of_angle_step_convergence_before_complete_measured_comparison": true
+  },
+  "scope": "Actual D150 dimension, h=.6 mm, with its measured homothety, both independent physical material controls and its own .6-mm full, retained and native references. Couple every new 2.5-degree field to its actual previous fine parent. Reuse D150 fields and two gradients only through the original objective, source and predecessor checks.",
+  "scale": 0.8268001397202,
+  "accepted_coarse_fields": [
+    "results/runs/47565662588/extension-1-read-D150-own-73-point-archive-with-recorded-diameter-reference-labels/output/D060/available_actual_coarse_fields.json",
+    "990cbc2b57b03761afbdd82357a7a101e9bcbf1b215feadc6d85045f41acbafa"
+  ],
+  "inventory_publication": "3ce7416fa131facf6d77cd252d140296d3283c45"
+}
