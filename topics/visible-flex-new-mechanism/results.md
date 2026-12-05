@@ -399,3 +399,6 @@
 - [Seven replacement hard cap schedules, with the complete all-time normal tube and diameter bounds.](results/R939-the-enlarged-round-receiver-and-its-moving-nonround-isometric-caps-preserve-both-hard-normal-orders-and-a-strict-diameter-budget.md) Every cap and extended donor lies inside its polar radius, all hard pairs pass at .36, and the initial hard union has diameter at most 3.54.
 
 - [Ten complete spatial bridges from bounded vertical-normal controls](notes/2026-12-05-47504973363-ten-outer-parallels-close-their-complete-support-displacements-and-two-families-reach-the-physical-curvature-test.md) records two new five-frame physical families, their curvature and area, and the recovered definitions from 47504973363.
+
+- [A decreasing slope mixture adjusts the true outer mirror length at fixed support displacement](results/R939-a-decreasing-mixture-of-two-admissible-vertical-normal-fields-adjusts-true-outer-mirror-arclength-at-fixed-support-displacement.md).
+- [Seven actual updates to five surfaces and both outer material labels](notes/2026-12-05-47506719000-seven-joint-physical-and-registration-updates-preserve-five-outer-charts-but-leave-two-large-opposite-meridian-deficits.md).
