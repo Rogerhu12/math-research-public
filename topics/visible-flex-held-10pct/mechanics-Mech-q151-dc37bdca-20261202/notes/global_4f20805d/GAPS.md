@@ -29,7 +29,9 @@ H150五厚及D150/0.6 mm各有五条已接合的25点定幅曲线。原48环F15�
 
 ## 2 各方位的临界厚度与尺寸
 
-0°自然A对任意正厚度都是零能全局极小，按满瓣谷消失的定义没有有限临界厚度。30°、45°、60°、90°的F15近满幅折点在M7→M9时厚度仍分别相差35.50%、34.80%、36.01%、34.65%。30°和45°的旧M9中心在新增24个可分辨材料方向上皆有真实虚功。60°原场的实弦系数完整保留后，增加共同材料方向，两源同一方向的虚功均为−9.47756×10⁻⁵，G5实步降能。[60°同场增广读数](../../results/source_receipts/fold_a60_true_chord_common_material_descent_4f20805d.json) 增广空间里，已测若干定C截面的松弛反力、刚度随厚度减小；有限临界厚度和两侧井／鞍仍待同一分支的实际反力根及相邻空间核对。[30°实截面](../../results/source_receipts/a30_actual_material_G3_sections_and_partial_tangent_4f20805d.json) · [45°固定厚度的13处截面](../../results/source_receipts/a45_joint_fixed_wall_thirteen_measured_G3_sections_4f20805d.json) · [90°五个截面](../../results/source_receipts/a90_joint_actual_five_positive_G3_sections_4f20805d.json)
+自由壳尺寸按 $c$ 同比缩放时，保持 $h/L$、$C/C_0$ 与方位不变，膜能、弯能及对应井鞍能差均乘 $c^3$。已存在的相应折点壁厚按 $c$ 缩放，归一势垒保持不变。D/H尺寸比.82680014，D件.6 mm相当于H件.725689 mm。[模型推导与实际缩放读数](../section11_measured_comparisons_4f20805d.md#几何尺寸与壁厚的相似律)
+
+0°自然A对任意正厚度都是零能全局极小，按满瓣谷消失的定义没有有限临界厚度。30°、45°、60°、90°的F15近满幅折点在M7→M9时厚度仍分别相差35.50%、34.80%、36.01%、34.65%。30°和45°的旧M9中心在新增24个可分辨材料方向上皆有真实虚功。60°原场的实弦系数完整保留后，增加共同材料方向，两源同一方向的虚功均为−9.47756×10⁻⁵，G5实步降能。随后在厚.00817852 mm、幅8.44416 mm处松弛至3736个可分辨方向的双源驻点，幅反力+35.0805 µN；膜能、中面峰及矩较原单弦场仍差10.47%、17.40%和2.29%。[增广固定幅实场](../../results/source_receipts/a60_actual_3745_section_and_single_chord_comparison_4f20805d.json) [60°同场增广读数](../../results/source_receipts/fold_a60_true_chord_common_material_descent_4f20805d.json) 增广空间里，已测若干定C截面的松弛反力、刚度随厚度减小；有限临界厚度和两侧井／鞍仍待同一分支的实际反力根及相邻空间核对。[30°实截面](../../results/source_receipts/a30_actual_material_G3_sections_and_partial_tangent_4f20805d.json) · [45°固定厚度的13处截面](../../results/source_receipts/a45_joint_fixed_wall_thirteen_measured_G3_sections_4f20805d.json) · [90°五个截面](../../results/source_receipts/a90_joint_actual_five_positive_G3_sections_4f20805d.json)
 
 同一冻结位形的膜能正比于厚度，弯能正比于厚度三次方。旧F15的45°半幅在各厚度分别松弛后，相邻膜能对数斜率3.48–3.85，弯能斜率2.91–2.97。625个控制下的2500次冻结场交叉试值仍属于原场与原积分，尚未给出增广模型的全局下界。[五厚度的系数与试值](../relaxed_fixed_path_thickness_readback_4f20805d.md)
 
