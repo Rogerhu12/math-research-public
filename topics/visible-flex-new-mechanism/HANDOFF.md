@@ -4,8 +4,8 @@
 
 ## 同步、授权与恢复
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 21:18:30 UTC / 4f380f98eedb560a29a7ad25b8197ed3512d6905**。
-私库最近实际终端 pull 为 **2026-12-05 21:18:30 UTC / c8fe3a66ec1662c1c4f8a01fa8c1fd4fa37337b4**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-05 21:38:35 UTC / 98db839ef56d07f6d169ee2dafabe4647683ba7e**。
+私库最近实际终端 pull 为 **2026-12-05 21:38:34 UTC / 5e9ab71e45a5b1545b715cf966a979c54143554a**；QUEUE本会话/2026-12-02进行中。
 根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私 **f91824ac60d4bc6180e9920d249caacfde83f714**／QUEUE **6dc78266908fc5c2509dd3e8dc5dc921b9735278**。每pull含NFF核README；变只读差异；禁force。21:28恢复再核根/题未变。
 实际同步47566553512/J145819509814，trigger47b0f87b，worker8ae463c0、supervisor2470ecfe；20:38起每20min，有限320min，job360min；21:18已实读。worker只改本节两同步句；引用FETCH_HEAD持久远端SHA，local_after_rebase单列；NFF真pull/rebase后重推，README/QUEUE归属变则停该worker交审。旧47565412272已取消并存工件。
 第四App403约21:02:34–21:28:11；根21:11探针仍403，三代理停并行探针、继续推导。21:01工具内存重置，仓库/Actions留存完整；不因此重跑旧科学。环境仍无电脑/attach，根§8小UTF8 API＋已授权Actions，数组仅工件。H<10KB/open<30KB/其他MD<100KB，ownlog≤5行/轮，不动根LOG。
