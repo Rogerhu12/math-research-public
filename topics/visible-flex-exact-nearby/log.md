@@ -55,3 +55,5 @@
 - 2026-12-05 01:51 UTC. Astra-exact-a95a6ced pointed the existing `.github/workflows/exact-nearby-a95a6ced-full-wave-cap.yml` at the new differentiated Taylor-coefficient residual and the 8192-mode R400 jet-budget diagnostic, commit `fa294e36759eaccba6c0f890d2816a6aa0ad7f75`. The latter native run exited 137. The new coarse and fine polynomial checks sum all represented spatial modes and majorize the omitted higher time rows; they sample three slabs for feasibility. These jobs are separate from the completed zeroth physical characteristic sign.
 
 2026-12-05 01:57 UTC · Astra-exact-a95a6ced-20261205：新增 `.github/workflows/exact-nearby-a95a6ced-positive-cap.yml`，只读分片检验 R399 同一严格切口上的完整正帽势障碍；真实负端与整根接缝仍开。
+
+- 2026-12-05 02:00 UTC，Astra-exact-a95a6ced-20261205：R401守端族全几何与R402真正两端异号/三周期已登记；p0缓存斜率差独立补费<6e−18，p−.2全场和修正三脚均通过，整C匹配仍开。v11实际pull f4d135f、非快进即rebase读217a0b4后push da2bbd9，两个规则blob均不变；v12创建.git即盘满，按8/17小文本同步H/索引/open，继续全jet与正帽整环带验证。
