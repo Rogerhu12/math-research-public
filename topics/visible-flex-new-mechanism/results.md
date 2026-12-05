@@ -125,3 +125,5 @@
 
 - [475154：同一真I0下12层完整双标把五固定实物两独立接环峰降至.283921/.285474；全τ图正，未修真实曲率。](notes/2026-12-05-47515427329-three-globally-positive-two-coordinate-layers-reduce-the-five-fixed-body-tensor-error-on-two-independent-annular-layouts.md)
 - [475164：原初体三嵌套两硬圆DN有四分之一转能量差，最细dual/primal1.0769985；只条件数值界，有向积分未付。](notes/2026-12-05-47516452311-three-nested-primal-and-dual-boundary-energy-tests-expose-the-fixed-initial-bridges-rotational-anisotropy.md)
+
+- [475180, the same point in four coordinate charts and two finite-difference charts](notes/2026-12-05-47518060569-four-coordinate-charts-and-two-finite-differences-locate-the-same-physical-bend-before-five-native-shoulder-replacements.md). The initial focal curvature is $-8.812080075$ at $z=.0591603$. Replacing the actual lower donor to $z=.074$ reduces the initial dense peak to 3.42635 but creates larger later curvatures.
