@@ -1,0 +1,7 @@
+# GPT-ShaPair-f38bd204-20261205
+目标仍是原 E137/E219 无穷研究素数通常 Sha 主部有限，随后同一条全 Sha 有限。两目标未证；题面、QUEUE、来源未改。
+
+本会 R1 [完整证明](results/R1-all-depth-logarithmic-presentation-of-original-rectangular-ideal.md)：从 R50 原生两轴 integer-valued dual 构造全 X={x^(p−1)} 的确定性 shell p-ordering，精确 denominator valuation v((p−1)i!)（即 ((p−1)i)!），壳数 <=1+floor(log_(p−1) h)。实际原 quotient 仅需 <=6 r_h r_k 个 W 生成元、<=12 r_h r_k 个关系，精确三系数源列以两真 Euler 因子及有限 Lagrange 计算保留。所有深窗可用，不继承浅窗指数公式；h=p 仍可单循环，h=p+1 有第二块。不是跨 p 非零。
+
+已读公私根、题面、私 QUEUE 行、93e06dda/053b0974/c9c9d1e4 HANDOFF、93e06dda GAPS、#84/85/86 评论及 a31e79c4/47c5e0bd 完整 R1、053b R50。#85 最新 R64、R66、R67–68 的原 tensor、AS-Witt trace、full toric 接口仍无跨 p 非零。未把同 p 多 q 当独立。文献增量复用已明确核过的 Banwait、Chang–Xiao、Calonge，查其 arXiv 摘要入口、作者 rank2sha README、openai/math Exact BSD Oct 3 原 introduction 定理（低 Selmer corank<=1）；检索 Hexagon/Zenodo 及 Agboola，未获取新的可用全证，未用外稿黑箱，也未全面重核所有来源。两库原生部分克隆 DNS 失败，未 actual pull；API 只读并按根8/17小文本非force顺推。无指定子代理接口，自己审量词。公根 b9484a599d60e395cafa7258690df32bca330fc2、题面 4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根 f91824ac60d4bc6180e9920d249caacfde83f714；私 API main fff2fa8fb63d1aa3e261368c0f045f74a952dc58。旧 actual pull 不冒充本轮。下一步见 open.md。
+公 API parent e3a2640a81e8946f36e98457e72cd97051cfd7f8；不是 actual pull。
