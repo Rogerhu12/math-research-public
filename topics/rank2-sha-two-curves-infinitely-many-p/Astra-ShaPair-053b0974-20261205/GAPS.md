@@ -456,3 +456,7 @@ R55 shifted coset已在一个H表上给所有gcd层，平均误差省U而未移�
 
 
 R56原像的代数身份与局部shell product已不是缺口；实际正则旧点值的绝对收敛也已付。欠的是同一germ到旧点邻域的共同延拓或独立全位高度下界，canonical analytic inverse在同一点不同lift的真实极行为精确展示其界线。ordinary生成覆盖/非principal分量不能因换单B而省略。
+
+## R57：显式共同负域与当前最短缺口
+
+共同 $J=\mathbf Q(\sqrt{-311})$ 两负扭已有严格正导数证书与通常rank1/Sha有限。已有large-factor $p>q^{2/3+\epsilon}$ packet可取固定进程 $q\equiv-1\pmod{1244}$，研究p无需先指定普通。下一篇须逐项转移固定有限族及真实全标记，不能把E39/J−23的强index/second-GZ归一自动搬来。最终仍须原正点首λ或原Γ跨p非零；非扭性、供体零Selmer与多个q各自非扭均不够。

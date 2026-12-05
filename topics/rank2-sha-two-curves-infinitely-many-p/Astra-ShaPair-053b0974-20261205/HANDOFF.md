@@ -22,60 +22,33 @@
 
 ## 当前已证接口
 
-- R1–R35保完整Robert/CLS和通常条件；R32原F阶≥2+δ、δ为偶数，Hsieh给μ(F)=0，未供首位NV。
-- [全素来源](notes/all-prime-fixed-third-digit-source-closure.md)：a091 R3/R4同一 $\Phi_3$ 检测全素两原 $c_p$ 第四整除；母R1082/R1087与4ec5 R3/R2已付惰p通常比较。未解的是跨p非消失。
-- R43 $J_d=e_dP_d\otimes P_d$，$e=(1,-1)$，$P_d^{(4)}(0)=e_db_d$，$b=(32640,23040)$；所有导数整数。原s为 $-e_d(P_{d,p-1}/p)^2/(2a_p\bar\pi)$。
-- R43两原固定整数多项式与完整UD共同零除子已重算；gcd为X(X²−2X+5)，余因子互素不替代移动读数NV。
-- R43普通原整measure $\mu_d$，单位/非单位总质量均精确0。全k除p矩为原首矩unit倍。完整原toric恒等 $\theta_d=(e_d/2)M_dM_d^\#$，故 $\operatorname{ord}_TF=2\operatorname{ord}_TM$；第一目标只需inf p某 $M'_d(0)\ne0$，unit更强。
-- R43实际233：两s均0但普通Hankel均rank232；principal θ模233阶4、特征零阶2，$v_{233}(M'_d)=1$。两套完整证书已运行。
-- R45真实annuli为单位measure的明确缩放副本。固定entire $Y_{b,r,d}$ 在native参数整当且仅当 $M_d\in T^r$（b真生成）。r1无条件，usual∞给r2；全部移动分母与复增长已付。
-- R45 exact radius：ordinary eligible b，r≤ord M时≥1，否则 $p^{-1/(p-1)}$；惰p原P与固定Y的radius恰 $p^{-p/(p^2-1)}$。没有把固定p渐近冒充统一height。
-- R45全部有限深度/尺度的两原Y代数独立；joint首jet与原缩放O(r) cutoff已证，den不移，H<p−1窗口无新principal收益。
-- R44同一degree N/8正beta模型保全窗原H四位，char0 rank q/modp rank q_p均为基线；实际谱及共振已全付。
-- R46跨nongenerating b的饱和native整组合：余维≤wild+r(τ(p−1)−1)+max(0,r−ord M)，全部译元同系数。r2 simple zero只多一个principal条件。
-- R44正矩阵整行：以原 $a_{d,n}/\sqrt d\in\mathbf Q$ 的整前缀坐标平方和作对角，固定正Bezout阵同一非零det在两原bad下有一整行 $p^8$；通常保证仅 $p^4$。当前每窗收益O(N)、成本O(N²logN)，尚无净矛盾。
+详证与准确限制均在 [results](results.md)；旧结论不重做。
 
-- R46原principal defect同一profile乘M′，exact native record minors及共同全窗理想已证，剩余全位预算见results/open。
-
-- R46共同全窗理想：全部maximal minors的正分数理想g_H统一各p行选择，给整数值测试的实际估值界；$2L=(p-1)p^e$ 可用完整leading Hankel方阵。$b\equiv3\pmod{233^2}$、$L=116\cdot233^e,e\ge1$ 两原方阵均非零，233估值完全明确。引新7c4会R1，不重复其单系数阶梯。
-
-- R44 exact zero深resultant：两原共用周期给 $F_{d,h,r}(U+pY)\in p^rW[Y]$，binary resultant估值≥$(r-2)^2+4(r-2)$；正矩阵容许resultant本身零。只留实际研究行后成本O(r²N²)、保证收益O(r²N)，未补净差。
-
-- R47有界正模板可匹配任意兼容目标；tagged整除收益恰由CRT成本支付，未供NV。
-
-- R48原有限微分环自证2进周期，p≡5 mod2^64原两列Δ非零。R49进一步证全部i有v2(Pd,4i)=i+(6或8)+v2(i)，正深resultant和Z扩至所有4|h。
-- R49同一整数G_(d,i,R)全部非零，v2精确；用原U同权消去Ω，p−1|4i时读取k(p−1)log(1+p)M′，exact bad给p^((R+1)(1+vp(k)))。全R shift版取消R<p限制，fixedp赋值在线性/对数间精确二分；高度O(Ri log(Ri))，仍缺跨p净盈余。
-
-- R50同一原二维shared格在固定有限S环，ordinary支撑准确是usual有限；各成功p指数m/(p−1)+O_p(logm)。精确lim logNorm/m=2Σ_success logp/(p−1)，有限支撑的指数极限为有限prime-power积。仍缺独立值/下界，惰DP的½nlogn成本保留。
-
-- R51 Fouvry2013 Lem7：密度一split p有q≈p^(64/33)，同q两原MW有限行非零；五种basis之一保四点于无限p。新负点池补各原一个rank1负扭非零Kummer类，20种固定选择保四正两负于无限p，真Weil pairing及负扭Sel_p strict kernel=0已证。BFH/Zhang原文已核。
-
-
-- R53逐位整比较给受控q全部order-p负Gaussian donor的λ∞ Selmer=0，已刊BT2026 Th3.1给各真L(1)非零。正侧socle仍1+dim通常Sha[p]；正角L′、投影宽度与Γ未付。
-
-
-- R54双标负支整Selmer=F/O；BT2020 GL2-type rank1逆给所有负混合角L′非零及该ABV coefficient-Sha=0。指定κ_qr未识别；若正MW两行独立，其双标socle恰原Sha[p]。
-
-
-- R55原全部order-p L′零等价各真coset同一指数小正值；shortest-line全误差O(h/√q)，短段至q^(35/256−ε)及product windows已控；真Gaussian平移全池平均误差hU q^(−1/2+o(1))，q^(1/3)等中段仍欠。
-
-
-- R56真代数同旧点列与full product像已付；crossed算子保原极相位。规范单B逆元additive首极B^sT*、native首branch1/√2，旧点值收敛不代替邻域延拓/全位净盈余。
-
-- R52固定惯素池的相容HNF与整syzygy付全球原像；无条件canonical entire R保每个原矩形理想，coeff≤√2 gcd(w_i³,w_j²)。有限S饱和指数log O_S(N)。仍须同类R无限支持，completion列不可当代数列。
+- R1–R35保完整Robert/CLS与通常条件；R32原F阶≥2+δ，δ偶数且μ(F)=0。a091 R3/R4同一Φ₃检测两原c_p第四整除；母R1082/R1087及4ec5已付惰p通常比较。未供跨p非消失。
+- R43同一真原行 $J_d=e_dP_d\otimes P_d$，e=(1,−1)，四阶导e·(32640,23040)，全导数整数。普通原整measure单位/非单位总质量均0；完整toric恒等θ=(e/2)MM♯，故F阶=2M阶。首目标只需inf p某M′≠0。233两原s=0而M′赋值1，完整证书已跑。
+- R44正beta/Gram、真整行、深resultant均保全窗；收益/成本未净盈余。R46真实record最大子式同一分数理想与非principal损耗已付；nongenerator额外principal条件只有一个，不能倍计。
+- R45真annuli、固定Y native整性⇔M∈T^r、各eligible b精确radius、全有限深/尺度代数独立已证；未将fixedp渐近冒充统一height。R47–48模板/CRT不供NV。
+- R49所有i有v₂(Pd,4i)=i+(6或8)+v₂i，真同权整数G全非零；all-R shifts exact bad给线性赋值，M′非零仅O(logR)。高度O(iRlog(iR))，未有净盈余。
+- R50同一个二维原native/惰DP格，ordinary支撑恰通常有限；成功p斜率m/(p−1)+O_p(logm)，全局lim logNorm/m=2Σ_success logp/(p−1)。有限支撑有限prime-power积，未得独立下界；惰½nlogn成本保留。
+- R52固定惯素池相容HNF及整syzygy付全球原像，有限S饱和log指数O_S(N)。无条件canonical entire R保全部原矩形理想；completion列不能当代数列。
+- R51 Fouvry密度一split p有q≈p^(64/33)，同q两原MW有限行非零；五basis与双负池的20选择可固定四正两负于无限p。真Weil pairing/负usual Sel_p strict kernel0。此forced-split thin供给是可选加强。
+- R53实际逐位比较：受控ordinary p全部order-p负Gaussian donor的Sel_λ∞=0，BT2026 Th3.1给真L(1)非零；正socle仍1+dim原Sha[p]。R54双标负侧Sel=F/O，BT2020 Th4.4普通GL2型rank1逆给混合L′非零；不自动扩至惰p或识别原κ。
+- R55原全角同零⇔各真coset同一指数小正值；短线、全Gaussian平移与平均误差已付。原thin中段未闭，但largefactor R185/SA R2228无需这个中段。
+- R56同旧点的真代数列、完整双积像、crossed旧极清除均已证。规范单B逆additive首极B^sT*、native首branch1/√2；旧点值收敛不代替邻域延拓或全位盈余。
+- R57显式共同 $J=\mathbf Q(\sqrt{-311})$ 全部旧坏素分裂。完整整数证书给两负扭E42607/E68109的L′/2严格>4.01969/>5.60398；rank1及通常Sha有限。已复算，代码与精确输出同行提交。
 
 ## 当前路线与未付处
 
-首目标优先排除“所有充分大split p两原 $M'_d(0)$ 精确为0”；这是全素首目标失败的必要后果，比固定p⁴坏条件强。正在把整个 $M/T^2$ 的跨权Kummer关系放到真正平移列与全窗外幂中。unshifted单P行的明确额外divisor累计只O(HlogH)；H<p−1矩形不能从该p取得principal新增信息。
+优先将private834 R185/SA R2228的largefactor包转到两原曲线与共同J−311。其p>q^(2/3+ε)可同时保固定六点和原全Cartan非扭，允许惰study p；不要求先付forced-split thin中段。E39/J−23专属强index、第二GZ与quartic旧向量不可未经比较搬来。完成非扭供给后，真正剩余为指定原正点首λ、或原horizontal Γ的跨p非零。
 
-同一个首pivot minor还须合付：最高残列的普通损失、惰性位、p>H的非principal tame移动分母、arch及原Plücker约消。分母上界不是真实det的分母。正矩阵路线同时寻求更多真实bad行或更小维数/高度。未把任何固定精度或精确零前件偷换成已证非消失。
+另一并行路线排除所有充分大ordinary p两原M′精确为0。original正在核多Ω固定formal group F₃与同一native全ordinary Euler恢复；任何未闭证明不计结果。共同全窗minor仍须合付最高残列、惰性、非principal、arch及Plücker约消。未用有限精度或exact-zero前件冒充非消失。
 
 ## 实际同步与规则
 
-09:34–09:38 UTC终端恢复，旧cwd已消失；在同路径重新depth1/tree:0部分克隆两库并真实pull main成功。公根/题面/私根blob均未变。此前终端502期间API CAS不记作pull。09:54 UTC环境再次reconnecting，终端收尾报告network approval取消；远端核R46精确子式已推、全窗补篇未推，按根8/17改fresh-head CAS保存。恢复后不重推旧R7或11f18dcc补篇。10:39、11:04及11:25重试仍502；两库API核规则未变，不记作pull。
+09:34–09:38 UTC终端恢复，旧cwd已消失；在同路径重新depth1/tree:0部分克隆两库并真实pull main成功。公根/题面/私根blob均未变。此前终端502期间API CAS不记作pull。09:54 UTC环境再次reconnecting，终端收尾报告network approval取消；远端核R46精确子式已推、全窗补篇未推，按根8/17改fresh-head CAS保存。恢复后不重推旧R7或11f18dcc补篇。10:39、11:04、11:25及12:09重试仍502；两库API核规则未变，不记作pull。
 
-- public_read_commit: 00651dac48155eb043c2f2b837d410f09eb16d82
-- private_read_commit: 5edb72d8a36700aa1a26cc6d6782abcc0e30f416
+- public_read_commit: 32f57c635a969ecff30415f13460d32476f9029f
+- private_read_commit: 8fdaa1b812d3fa24a333d2388336557482c10938
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
