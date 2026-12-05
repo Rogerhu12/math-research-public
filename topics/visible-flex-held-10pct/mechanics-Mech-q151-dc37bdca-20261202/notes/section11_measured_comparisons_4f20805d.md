@@ -68,7 +68,7 @@ D的5°步历史已从0°经180°返至155°，42个点均通过两源驻点检�
 
 .1 mm至40°的八个加载点、80项源积分比较均通过2%门槛。45°独立边界场的幅接近零，总能.215648 mJ，外／内峰.086703%／.082048%，两源3002维截面最低曲率+.000273562。G5直接幅反力+1.84306×10⁻⁷ N，径向刚度.00488661 N/mm；消去截面余力后的反力估计−8.42×10⁻¹⁴ N，在本次2.54×10⁻⁵ N数值分辨量内。[45°实际场与两源谱](../results/source_receipts/H010_actual_outgoing45_zero_face_and_positive_phase_section_4f20805d.json) · [0.1 mm至40°的逐点值](../results/runs/47404844908/extension-1-H010-actual-35deg-iteration65-cached-G3-inverse-continue/output/path_summary.json)。
 
-.4 mm自身45°场两源单侧余力2.27347×10⁻⁶、3002维截面正，径向刚度.303863 N/mm；至B的RMS .02325 mm，严格零幅未分。5°步实到180°并返回150°，返150°幅4.34336 mm；去45°–135°保持同一零幅场。60°／90°／120°的G5归一化径向功分别为+2.03194／+3.82741／+2.03194。[逐角实场与反力](../results/source_receipts/H040_actual_outgoing180_return150_and_boundary_lifts_4f20805d.json)。同为45°，.8 mm本厚的3002维截面最低+.01697984，释放瓣幅的径向刚度2.35496 N/mm；G5在单位正幅方向的直接反力+1.66419×10⁻⁶ N；消去固定双谐波截面余力后的线性估计为+1.27×10⁻¹³ N，本场余力的传播估计为8.13×10⁻⁵ N。[.8 mm零幅事件](../results/source_receipts/H080_actual_outgoing45_zero_face_and_positive_phase_section_4f20805d.json)。五厚度的5°–25°共同采样矩均以20°最大，25°幅比61.79%–62.29%。[五厚驱动矩](../notes/measured_subspace_and_held_refinements_4f20805d.md#不同尺寸与厚度) · [H150/.4零幅事件](../results/source_receipts/H040_actual_outgoing45_zero_face_4f20805d.json)
+.4 mm自身45°场两源单侧余力2.27347×10⁻⁶、3002维截面正，径向刚度.303863 N/mm；至B的RMS .02325 mm，严格零幅未分。5°步已从0°至180°并返回0°，返150°幅4.34336 mm；去45°–135°保持同一零幅场。60°／90°／120°的G5归一化径向功分别为+2.03194／+3.82741／+2.03194。[逐角实场与反力](../results/source_receipts/H040_actual_outgoing180_return150_and_boundary_lifts_4f20805d.json)。同为45°，.8 mm本厚的3002维截面最低+.01697984，释放瓣幅的径向刚度2.35496 N/mm；G5在单位正幅方向的直接反力+1.66419×10⁻⁶ N；消去固定双谐波截面余力后的线性估计为+1.27×10⁻¹³ N，本场余力的传播估计为8.13×10⁻⁵ N。[.8 mm零幅事件](../results/source_receipts/H080_actual_outgoing45_zero_face_and_positive_phase_section_4f20805d.json)。五厚度的5°–25°共同采样矩均以20°最大，25°幅比61.79%–62.29%。[五厚驱动矩](../notes/measured_subspace_and_held_refinements_4f20805d.md#不同尺寸与厚度) · [H150/.4零幅事件](../results/source_receipts/H040_actual_outgoing45_zero_face_4f20805d.json)
 
 **零幅的控制条件。** H150/.6原F15/M11场至B的RMS .0348431 mm；固定双谐波时7183维最低曲率+.02876915，全放开后余力2.66614。0°、30°增幅可降能，60°、90°为射线单边局部极小，45°严格零与极小正幅未分。30°非零低井定方位曲率正；满90°放开幅值后可减幅。[谱与方向导数](../notes/section11_sources_4f20805d.md#去返与初段)
 
@@ -79,6 +79,22 @@ D的5°步历史已从0°经180°返至155°，42个点均通过两源驻点检�
 **.6 mm零幅及返程。** 5°步的45°场两源单边余力1.843×10⁻⁶、3002维截面正，径向刚度1.00845 N/mm；若放开方位，$S$反力+8.75737 N可降能。45°–135°共19个近零幅单边驻点。140°重现正幅1.50738 mm。5°步返25°时幅5.58566 mm，2.5°步返145°时幅2.96671 mm。粗细同程44个共同角的396项中，41项越2%，集中在零幅平台的瓣幅／矩或180°近自然态；绝对差至多4.45×10⁻¹⁵ mm、1.42×10⁻¹⁶ N·m、2.13×10⁻¹⁷ J及1.88×10⁻¹⁰应变。粗步31个同角去返对只有零幅平台的瓣幅和矩出现相对越线，细步14对的126项均通过2%。[共同角逐量比较](../results/source_receipts/H060_actual_coarse_return25_and_fine_return145_4f20805d.csv) · [零幅反力与分辨率](../notes/measured_subspace_and_held_refinements_4f20805d.md#零幅及去返)
 
 **.6 mm零幅及返程。** 45°零幅场两源单侧余力1.843×10⁻⁶、3002维截面正，径向刚度1.00845 N/mm；放开方位后$S$反力+8.75737 N。5°末态势能6.89×10⁻¹⁸ J；与自然A的刚体配准RMS差4.62×10⁻⁹ mm，最大点差1.07×10⁻⁸ mm。[同材料位置](../results/runs/47466863228/extension-1-H060-actual-canonical-step5-closed-cycle-natural-A-material-distance/output/closed_cycle_geometric_distance_to_A.json)。2.5°步返145°幅2.96671 mm。44个共同角的396项粗细比较中，零幅平台有14项幅、19项矩相对越2%。场在角度改变时保持近零幅，能量几乎不变，故驱动矩也近零。另8项是180°近自然形的能量、矩和应变。41项的幅／矩／能／应变绝对差至多4.45×10⁻¹⁵ mm／1.42×10⁻¹⁶ N·m／2.13×10⁻¹⁷ J／1.88×10⁻¹⁰。5°全圈36对去返324项中，282项相差≤2%；42项只涉及零幅平台15项瓣幅、19项矩和0°原零的8项读数。全圈矩–角梯形积分2.87×10⁻⁸ J，仅为峰值弹能的6.53×10⁻⁷。2.5°步已返的14对共126项均通过2%。[5°全圈逐量](../results/source_receipts/H060_actual_step5_complete_return_to_zero_4f20805d.csv) · [同角比较](../results/source_receipts/H060_actual_coarse_return25_and_fine_return145_4f20805d.csv)
+
+
+### .4 mm整圈与五厚度共同去程
+
+.4 mm的同角去返比较取去程值为分母。非零幅区的瓣幅最大绝对差3.99×10⁻⁶ mm（30°），全圈最大矩差3.14×10⁻⁷ N·m（155°），最大总能差2.66×10⁻¹⁴ J（30°）。324项中43项相对超门或分母为零且差非零，全部位于零幅平台或返0°近自然场。末点能量8.11×10⁻¹⁵ J，尚无该点配准至A的材料位置RMS。全圈梯形积分的去程、返程值分别为+1.2933×10⁻⁸、+1.9899×10⁻⁸ J。[36个同角比较](../results/source_receipts/H040_actual_step5_complete_return_to_zero_4f20805d.csv) · [闭环出处](../results/source_receipts/H040_actual_step5_complete_return_to_zero_4f20805d.json)
+
+五个厚度在同一H150几何、固定5°材料字典和5°角步下，均从平台经各自前驱走到155°。表中幅比取每角五个实场的最小至最大值；能量与矩的倍数取.8 mm对.1 mm的两个端值。
+
+| 出程方位 | 五厚度瓣幅范围（mm） | 初始幅比范围 | 总能倍数 | 驱动矩绝对值倍数 |
+|---|---:|---:|---:|---:|
+| 140° | 1.50433–1.51266 | 16.757%–16.850% | 472.45 | 476.82 |
+| 145° | 2.96125–2.97678 | 32.985%–33.159% | 472.08 | 477.06 |
+| 150° | 4.31826–4.34523 | 48.101%–48.402% | 471.16 | 479.24 |
+| 155° | 5.54705–5.59166 | 61.789%–62.286% | 469.11 | 479.66 |
+
+在这四个已测控制，五厚度中最大与最小瓣幅之差至多为当角最小瓣幅的0.805%，壁厚从.1增至.8 mm时总能约乘469–472、驱动矩约乘477–480。该比较限于已测去程与当前材料字典。[0.1 mm](../results/runs/47462810417/extension-1-H010-own-45-degree-zero-face-actual-outgoing-and-return-history/output/phase_history.csv) · [0.2 mm](../results/runs/47453163981/extension-1-H020-actual-150deg-iteration49-material-history-continue/output/phase_history.csv) · [0.4 mm](../results/runs/47457971285/extension-1-H040-actual-return145-iteration12-zero-face-history-continue/output/phase_history.csv) · [0.6 mm](../results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/phase_history.csv) · [0.8 mm](../results/runs/47453163981/extension-1-H080-own-45-degree-zero-face-actual-outgoing-and-return-history/output/phase_history.csv)
 
 ## 六个近零幅场的径向刚度
 
@@ -187,7 +203,7 @@ D件共42点，5°步经180°返至155°；45°–135°的19点保持同一近�
 
 .2 mm固定／同步去270°，放开12个材料方向后，开口由1.5654降至.33609 N，合矩由.040150降至4.83×10⁻⁹ N·m。新场最低曲率+.000110在±.0002判别带内，局部稳定性未定。
 
-.2 mm软指／同步去65°，放开12个材料方向并重新平衡，每指开口从1.34591降至.38048 N，合矩从.039603降至.006873 N·m。新场的有符号投影 $C/C_0=.05527$，二维幅比仍为1.13417；两个积分规则与三面读点均通过，尚需核对位移空间和指垫。[去65°的幅分量与手力](../results/contact_H020_soft_sync_out65_actual_phase634_4f20805d.json)
+.2 mm软指／同步去65°，放开12个材料方向并重新平衡，每指开口从1.34591降至.38048 N，合矩从.039603降至.006873 N·m。新场的有符号投影 $C/C_0=.05527$，二维幅比仍为1.13417；两个积分规则与三面读点均通过。细化指垫后，开口／合力模／法向压力积分为.380374／.384284／.384407 N，上／下矩为+.00471684／+.00209347 N·m。壳／总势为.00403558／.00418282 J，幅比1.134015，双源驻定、三面读网均过。两分矩变化.707%／1.413%，接触罚能差2.361%。本点634维最低曲率+.00068884，活集改变使稳定分类未定。[细指垫实场](../results/contact_H020_soft_sync_out65_actual634_finer_fingers_reception_4f20805d.json) [去65°的幅分量与手力](../results/contact_H020_soft_sync_out65_actual_phase634_4f20805d.json)
 
 [既有手持空间的应变、力矩、分力与谱](section11_sources_4f20805d.md#指垫和位移空间的逐级结果)。
 
