@@ -2,12 +2,83 @@
 from collections import defaultdict
 import hashlib
 import json
+import os
+import re
 from pathlib import Path
 import subprocess
 from archive_restore_diagnostics_4f20805d import git_transfer, record_failure
 
 def git(root, *args):
     return subprocess.check_output(["git", *args], cwd=root)
+
+def iteration_alias_records(task, registry):
+    """Expand the original correction histories and their exact tracked relative links."""
+    if not registry.exists():
+        return []
+    doc = json.loads(registry.read_bytes())
+    owner = "Mech-q151-4f20805d-20261202"
+    plan_path = "parameters/retired_free_phase_iteration_candidates_4f20805d.json"
+    source = "873ff642c37d335a775f64b035b49e1f4b04e054"
+    info = doc["regular_registration"]
+    if (doc["schema"], doc["owner_session"], doc["source_commit"], info["path"]) != (
+        "q151-exact-git-closed-phase-iterations-and-aliases-v1", owner, source, plan_path
+    ):
+        raise ValueError("Different phase iteration link registry")
+    raw = (task / plan_path).read_bytes()
+    if len(raw) != info["bytes"] or hashlib.sha256(raw).hexdigest() != info["sha256"]:
+        raise ValueError("Different original iteration and accepted point registrations")
+    plan = json.loads(raw)
+    if plan["schema"] != "q151-closed-free-phase-iteration-candidates-v1" or plan["owner_session"] != owner:
+        raise ValueError("Different original phase iteration owner")
+
+    directories = doc["directories"]
+    payloads = doc["relative_link_payloads"]
+    for directory in directories:
+        if not re.fullmatch(r"results/runs/[0-9]+/extension-1-[A-Za-z0-9._-]+/output/points", directory):
+            raise ValueError("Out-of-scope phase iteration directory")
+    rows = {(directory, i): (size, oid, digest)
+            for directory, items in plan["histories"].items()
+            for i, size, oid, digest, _, _ in items}
+    records = []
+    seen = set()
+    num_links = 0
+    sizes = {"100644": 0, "120000": 0}
+
+    def append_record(path, size, oid, digest, mode, target=None):
+        if path in seen:
+            raise ValueError("Repeated phase iteration registration")
+        seen.add(path)
+        item = dict(path=path, bytes=size, git_blob=oid, sha256=digest, git_mode=mode)
+        if target is not None:
+            item["target"] = target
+        sizes[mode] += size
+        records.append((source, item, "retired_free_iteration_alias" if target else "retired_free_iteration"))
+
+    for original, index, copies in doc["groups"]:
+        if (type(index) is not int or index in (5, 6) or not 0 <= index <= 144
+                or type(original) is not int or not 0 <= original < len(directories)):
+            raise ValueError("Invalid archived phase control")
+        directory = directories[original]
+        suffix = f"/cycle_{index:03d}/progress.json"
+        target = directory + suffix
+        append_record(target, *rows[directory, index], "100644")
+        for link_dir, payload in copies:
+            if (type(link_dir) is not int or not 0 <= link_dir < len(directories)
+                    or type(payload) is not int or not 0 <= payload < len(payloads)):
+                raise ValueError("Invalid archived phase link indices")
+            link = directories[link_dir] + suffix
+            literal = os.fsencode(os.path.relpath(target, os.path.dirname(link)))
+            size, oid, digest = payloads[payload]
+            blob = hashlib.sha1(b"blob " + str(len(literal)).encode() + b"\0" + literal).hexdigest()
+            if (len(literal), blob, hashlib.sha256(literal).hexdigest()) != (size, oid, digest):
+                raise ValueError("Different archived relative link " + link)
+            append_record(link, size, oid, digest, "120000", target)
+            num_links += 1
+    if (len(records) - num_links, num_links, sizes["100644"], sizes["120000"]) != (
+        doc["regulars"], doc["relative_links"], doc["regular_bytes"], doc["relative_link_bytes"]
+    ):
+        raise ValueError("Incomplete archived iteration groups")
+    return records
 
 def main():
     task = Path(__file__).resolve().parents[1]
@@ -50,6 +121,7 @@ def main():
             else:
                 source = item.get("source_commit", data["source_commit"])
             records.append((source, item, member))
+    records.extend(iteration_alias_records(task, receipts / "archived_free_phase_iteration_alias_groups_4f20805d.json"))
     phase_search = receipts / "archived_accepted_phase_search_diagnostics_4f20805d.json"
     if phase_search.exists():
         data = json.loads(phase_search.read_bytes())
@@ -94,7 +166,7 @@ def main():
             matches = (len(parts) == 8 and parts[:2] == ("results", "runs")
                        and "/".join(parts[2:4]) in cases and parts[4:6] == ("output", "fields")
                        and parts[6] in ("a0", "a30", "a45", "a60", "a90") and parts[7] == "progress.json")
-        if member == "retired_free_iteration":
+        if member in ("retired_free_iteration", "retired_free_iteration_alias"):
             parts = name.parts
             matches = (len(parts) == 8 and parts[:2] == ("results", "runs") and parts[2].isdigit()
                        and parts[3].startswith("extension-1-") and parts[4:6] == ("output", "points")
@@ -262,9 +334,22 @@ def main():
         if member == "receipt.json" and name.parent.parts[-2:] != ("output", "boundary_replay"):
             raise ValueError("Out-of-scope completed boundary replay")
         path = task/name
-        if not path.exists():
-            return False
-        raw = path.read_bytes()
+        if item.get("git_mode") == "120000":
+            if not path.is_symlink():
+                if os.path.lexists(path):
+                    raise ValueError("Expected original tracked relative link: " + item["path"])
+                return False
+            raw = os.fsencode(os.readlink(path))
+            if raw != os.fsencode(os.path.relpath(task / item["target"], path.parent)):
+                raise ValueError("Changed archived phase link target: " + item["path"])
+        else:
+            if item.get("git_mode") == "100644" and path.is_symlink():
+                raise ValueError("Original phase iteration must be an ordinary file: " + item["path"])
+            if not path.exists():
+                return False
+            if item.get("git_mode") == "100644" and (not path.is_file() or path.stat().st_mode & 0o111):
+                raise ValueError("Changed original regular file mode: " + item["path"])
+            raw = path.read_bytes()
         blob = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
         if len(raw) != item["bytes"] or hashlib.sha256(raw).hexdigest() != item["sha256"] or blob != item["git_blob"]:
             raise ValueError("Existing local body differs from the archived original: " + item["path"])
@@ -274,6 +359,7 @@ def main():
             pending[source].append((item, member))
     restored = 0
     restored_progress = 0
+    restored_links = 0
     restored_indexes = 0
     restored_summaries = 0
     restored_history_records = 0
@@ -314,6 +400,7 @@ def main():
                 raise ValueError("Restoration did not produce the original body")
         restored += len(items)
         restored_progress += sum(member in ("progress.json", "retired_free_iteration", "prior_half_iteration") for _, member in items)
+        restored_links += sum(member == "retired_free_iteration_alias" for _, member in items)
         restored_indexes += sum(member == "index.json" for _, member in items)
         restored_summaries += sum(member == "ritz_summary.json" for _, member in items)
         restored_history_records += sum(member in ("restoration.json", "receipt.json") for _, member in items)
@@ -322,7 +409,7 @@ def main():
         restored_held_spectra += sum(member in ("retired_held_spectrum", "earlier_positive_spectrum") for _, member in items)
         restored_contact_details += sum(member == "completed_contact_detail" for _, member in items)
         restored_old_output_records += sum(member == "completed_output_record" for _, member in items)
-    print(json.dumps(dict(restored_original_manifest_bodies=restored - restored_progress - restored_indexes - restored_summaries - restored_history_records - restored_prior_diagnostics - restored_phase_summaries - restored_contact_details - restored_held_spectra - restored_old_output_records,
+    print(json.dumps(dict(restored_original_manifest_bodies=restored - restored_progress - restored_links - restored_indexes - restored_summaries - restored_history_records - restored_prior_diagnostics - restored_phase_summaries - restored_contact_details - restored_held_spectra - restored_old_output_records,
                           restored_old_output_records=restored_old_output_records,
                           restored_retired_held_point_spectra=restored_held_spectra,
                           restored_completed_contact_details=restored_contact_details,
@@ -331,6 +418,7 @@ def main():
                           restored_original_history_import_and_boundary_replay_records=restored_history_records,
                           restored_original_held_ritz_summaries=restored_summaries,
                           restored_original_fold_block_indexes=restored_indexes,
+                          restored_original_relative_links=restored_links,
                           restored_original_progress_bodies=restored_progress,
                           verified_registered_bodies=len(records), immutable_donors_needed=len(sources),
                           immutable_donors_fetched=len(missing), numerical_recomputations=0)))
