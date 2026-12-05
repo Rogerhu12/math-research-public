@@ -62,3 +62,20 @@ The [scalar checker](weak-fees.mjs) performs this arithmetic on the selected roo
 ## Improved transfer on the fixed interior annulus
 
 [R414](../../results/R414-interior-energy-transfer-of-the-full-weak-circular-response.md) bounds the normalized second-moment difference for the two genuine fixed-metric disks by $232\,\operatorname{osc}(Q_{384}-Q_*)$. Its interval $[.18,.43]$ lies inside the altered disk's regular Gaussian core and has $K>1.97346$. With the family's certified shape bound, this gives a transfer cost below $.00000423077288$ (allowing equality at the product of the published rounded bounds). The pressure and donor terms of the selected trial calculation are unchanged. Replacing its spherical transfer fee by this independently proved interior bound increases the conditional true endpoint lower sign margin to $.0001839234473$. The selector uses Node 24.22.3 to reproduce the two declared trial files. A first public run on the runner's Node 22.23.5 stopped at the root hash check before any signed comparison.
+
+
+## Completed whole-parameter radial and mixed-chart certificate
+
+All eight residue classes of run **47473717635** succeeded on the parameter source SHA256 **1932e35a6be20ff830dab1cd1cd84446a0f959d408cef66cb96412635194f0f3**. In order of residue $0$ through $7$ the job IDs are 145528104612, 145528104572, 145528104680, 145528104651, 145528104608, 145528104625, 145528104382, 145528104717. Each covered 64 closed parameter intervals and all 10,600 radial cells in each. Their 30-decimal fixed-point extrema, rounded outward here, give
+$$
+ \begin{aligned}
+ &E(A_-)<.9997970,\qquad E(A_+)>1.0002031,\qquad \partial_A E>.7516407,\\
+ &\sup(4K-\Delta_gK/K)<53.733778,\quad L<1.686609,\quad a(1.06)>.5696368,\\
+ &\sup W<5.385333,\quad \int_0^{1.06}a^{-2}dy<1.220676,\\
+ &\tau<.387567,\quad \tau_{\rm lower}<.038415,\quad
+ I_{\rm upper}-I_{\rm rot}>.2556281,\quad I_{\rm rot}-I_{\rm lower}>.3107344 .
+ \end{aligned}
+$$
+Here $E(A)=a_y(1.06)^2+.025a(1.06)^2$. Both adjacent bracket overlap and inclusion of the original amplitude at $u=0$ were checked. Thus every real $u\in[0,1]$ has the stated genuine positive metric, all the strict R399 mixed disks for the common box, and a true limiting disk carrying the same complete frozen $Q_*$. Its shape bound is $7.34$. The complete Caccioppoli transfer of R414 consequently applies throughout this whole homotopy. The fixed-profile regularity and compactness argument of R413 applies uniformly because the metrics vary over this smooth compact family with a simple parabolic start and common strict radial conditions. In particular these caps have an actual classical continuous circular row at the limiting root. Complete agreement of their circular rows with the frozen negative one remains to be established.
+
+Run **47476176188** on Node **24.22.3** independently reproduced both displayed Q384 trial hashes and the identical four energy endpoints in its selector job **145536071650**. Its full signed root and annulus comparisons are separate from the preceding meridian and existence conclusion.
