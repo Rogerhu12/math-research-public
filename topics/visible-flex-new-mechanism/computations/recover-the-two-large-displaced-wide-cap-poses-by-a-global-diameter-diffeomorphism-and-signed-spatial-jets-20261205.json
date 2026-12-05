@@ -7,7 +7,11 @@
   "extra": [
     {
       "path": "scripts/r938_recover_two_displaced_wide_caps_with_an_ambient_diameter_diffeomorphism_and_free_signed_spatial_jets.py",
-      "blob": "ac28edc783d24d8bcd39bf17c7018825d49bb93d"
+      "blob": "2af88ce82c60717ed70eda934006aea9d3eb836b"
+    },
+    {
+      "path": "scripts/r938_bound_the_required_preimage_motion_of_every_nonexpansive_diameter_map_which_fixes_the_two_true_polar_rims.py",
+      "blob": "cb1a7a217ed07d6c465b0bde33f108d4f16237b2"
     },
     {
       "path": "scripts/r938_move_signed_cartesian_coefficients_before_the_fixed_diameter_map_and_differentiate_the_true_transported_two_jet.py",
