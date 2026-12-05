@@ -1,0 +1,22 @@
+# Four complete nonconcentric hard-cap hulls meet the wide diameter limit and the first eight interpolations exceed the bending budget
+
+**Proved for the four spatial hulls.** The respective upper bounds on the diameter are $3.056875$, $3.056956$, $3.055251$, and $3.054270$. Each hull contains the two complete displaced nonround polar caps with physical collar depth $.054$, the two protected native shoulders, and its whole free region. The [previous physical fields](R938-the-true-upper-collar-speed-reduces-the-displaced-polar-bending-peak-but-the-complete-wide-bridge-still-fails.md) supplied the original cap data and two-jet inputs. The new construction keeps the original shoulder together with both hard cap poses.
+
+Write $F=B(c,1.495)$ and let $H$ be the union of the two exact extended polar caps. Each spatial field lies in $K=\operatorname{conv}(F\cup(H+B(0,.012)))$. The diameter of a convex hull equals that of its generators, by applying the triangle inequality to two independent convex combinations. The free-to-free diameter is $2.99$. The free-to-thick-cap bounds are respectively $3.052000$, $3.051385$, $3.051366$ and $3.052069$. For the cap pairs, every angular and radial cell of each analytically immersed spherical disk is enclosed at a single independently chosen horizontal center. Horizontal reflection fixes that center. The four whole unthickened cap radii are below $1.516438$, $1.516478$, $1.515626$ and $1.515135$. Twice each radius plus $.024$ proves the stated hard-pair limits. The protected shoulders fit inside the free ball by the original $1.42724$ origin enclosure and the displacement of $c$. All four cap-pair tests succeeded before the optional pairwise fallback.
+
+**Measured on eight complete spatial fields.** For a point $W$ of the parent and the true cap continuation $P$, the two normalized vectors are $v_0=(W-c)/1.495$ and $v_1=(W-P)/.012$. A smooth convex combination followed by a radial map into the unit ball gives a point in $K$. Indeed, for weight $w$, let $\mu^{-1}=(1-w)/1.495+w/.012$ and $\beta=w\mu/.012$. The corresponding ball has center $(1-\beta)c+\beta P$ and radius $\mu=(1-\beta)1.495+\beta\cdot .012$. Its inclusion follows by convexity. Both six-jets agree with their hard donors on the two independent full layouts.
+
+| $h$ | Pole displacement angle | Weight recipe | Held annulus $\max|\kappa|$ | Held collar $\max|\kappa|$ | Relative metric error | Finite diameter | Raw penetrations at finite $D/10$, signs $-/+$ |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 0.82 | 0.22 | 0 | 193.8322 | 9.0288 | 5.92771 | 2.958160 | 0.262741 / 0.009936 |
+| 0.82 | 0.22 | 1 | 251.1546 | 12.9429 | 18.20910 | 2.958160 | 0.265950 / 0.061508 |
+| 0.82 | 0.49 | 0 | 222.8810 | 8.8745 | 5.58193 | 2.890267 | 0.272781 / 0.039289 |
+| 0.82 | 0.49 | 1 | 316.4932 | 11.2592 | 17.29956 | 2.890267 | 0.269516 / 0.089944 |
+| 0.66 | 0.18 | 0 | 119.5473 | 10.3137 | 5.49925 | 2.887876 | 0.204948 / 0.013055 |
+| 0.66 | 0.18 | 1 | 161.9104 | 11.7123 | 16.48211 | 2.881153 | 0.209292 / 0.070794 |
+| 0.66 | -0.29 | 0 | 116.5643 | 17.9680 | 5.62283 | 2.912765 | 0.212944 / 0.100786 |
+| 0.66 | -0.29 | 1 | 959.3982 | 25.0418 | 20.95407 | 2.908918 | 0.250555 / 0.211176 |
+
+For the $.82$ cap with displacement $+.22$, recipe zero moves a sampled point by $.55910$ while enforcing the hull. The two normalized vectors have very different scales. A smooth positive weight at nearly zero unconstrained minimizer can move a point substantially even if the free ball already contains it. All eight fields fail the curvature and ordered-ball tests. The strict diameter estimates remain available for other interpolations using the same four sets $K$. The measurements use 27,208 labelled points per independent body and a distinct physical collar layout.
+
+[Official run 47469388282, job 145514010453](https://github.com/Rogerhu12/math-research-public/actions/runs/47469388282/job/145514010453). Source `7a41936d502a288b49817454299ff51f6959c216`, entry `83a142efa5b3d3a212a07a463f49a1eed651a5f3`, configuration `c1ff47e0733eee5946aa82671a1bb8e3da607f42`, workflow `52e7ff3871e1f9fcc58005e01eadf9dffe407efd`, and triggering commit `ea3044da8de88c28e7747621642878d517891645`. Summary 38537 bytes, SHA-256 `435cf556e8d36c86aafed98aaf9ec4f980c1d95faa0e433ff47cbd9038b2ede0`. Artifact 15910819992, 20881119 bytes, SHA-256 `4727baf16abe276530f282c7b56d4665d77ca6628fc70c24ff294645a4d9a127`. The scientist process used 13.846 seconds.
