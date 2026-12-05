@@ -1,5 +1,13 @@
 # 离完成还缺什么
 
+## 非平面纬线的共同度量与真实可变极帽，2026-12-05
+
+[六轮双点法球及九帧面积的整球续算](notes/2026-12-05-47477603873-two-moving-normal-balls-and-nine-area-derivatives-reduce-the-full-nonplanar-sphere-error-to-twelve-percent.md)用 12 个新方向、72 幅实际空间电影，把同一参考度量的两个独立九帧误差降到 $.11984029/.11991486$；最大已测曲率 # 离完成还缺什么
+
+.210$，$D_0$ 数读 $7.36330$，同末极弦给材料幅 $2.21893$。两号采样法球均通过，连续全时管仍待。两极原为刚性开帽。[初态心速消元](notes/2026-12-05-47476173460-eliminating-center-velocities-reduces-the-nonplanar-sphere-error-and-the-endpoint-volumes-separate-after-the-diameter-test-fails.md)所留的上一对固定几何经[完整面积、体积有向积分](notes/2026-12-05-47477143349-the-two-exact-endpoint-areas-of-the-center-reduced-spheres-exclude-a-common-metric-and-their-enclosed-volumes-differ.md)严证任意共同 $g$、任意重标仍有 $\epsilon>.001318966857$，两绝对体积差 $>.06186725$；该面积下界仅属旧两帧。
+
+[有限解析带的非线性逐片唯一性及 31 条真接圈](results/R939-two-realizations-of-one-metric-agree-across-finite-analytic-bands-unless-a-whole-first-interface-is-asymptotic.md)还排除以已存初度量和刚性开帽在同一解析分片中作任何非刚性精确延拓。每一接圈至少一真材料角的圆向法曲率绝对值 $>.99502487$。目前已将两个可变的同球面度量非圆真极盘接入全体空间参数，保其开片精确 $g$ 并将真实截形变化延展过整桥；全面积、全 $g$ 与两号管须在新世界重新检验。[面积与体积的完整矩公式](results/R939-vector-area-moments-and-an-affine-center-velocity-functional-enclose-the-intrinsic-area-and-the-world-volume-of-a-whole-spatial-latitude-sphere.md) · [中心线真最近足与整管充分条件](results/R939-a-rolling-centerline-ball-controls-the-true-normal-to-a-nonplanar-section-and-its-entire-two-sided-spatial-tube.md)。
+
 ## 两臂空间弯向与整球共同度量，2026-12-05
 
 [七波真实运动](./notes/2026-12-05-47471227516-eight-actual-seven-wave-changes-cut-the-common-tensor-error-and-certify-the-entire-moving-spheres-tube-and-two-displacements.md)已严格达到全时厚度、材料幅与无标形距。共同张量还余 $.243993/.244686$（两套全角九帧），厚度裕量至少 $.01326$；保守的已证材料幅只比要求高 $.00455$。[平面非圆截形完整续算](./notes/2026-12-05-47473113866-a-second-real-broad-section-update-preserves-every-material-circumference-and-reaches-the-transverse-curvature-budget.md)的真共同张量 $.276227/.276134$，角系数在连续时间严格一致。[独立谐标与实体续算](./notes/2026-12-05-47474716998-nine-complete-worlds-and-two-positive-material-labels-take-three-finite-steps-against-one-common-tensor.md)为 $.85552$。严格全管的空间参考及与径向曲率的合并见[比较曲面转移](./results/R939-the-signed-distance-to-any-tubular-comparison-surface-transfers-a-full-normal-tube-from-height-angle-and-actual-curvature.md)。非平面纬下一项将同解剪切与径向伸长，并保留实际姿态、全管与同末位移。
