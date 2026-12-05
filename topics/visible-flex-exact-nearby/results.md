@@ -178,3 +178,5 @@
 - [R427. 两脉冲矩形的曲率加权真实矩传递](results/R427-curvature-weighted-moment-transfer-on-the-two-pulse-rectangle.md)：实际能量权使cos2/cos4输入费用降为92/97倍oscδQ；精确192/208/240代理及真metric振幅jets给完整比较所需输入。四面输出符号仍须证明。
 
 - [R428. 完整匹配后的短柱曲率预算](results/R428-short-cylinder-curvature-budgets-for-a-fully-matched-frozen-body.md)：同冻结负体下L<1.690/shape<7.93或L<1.659/shape<8.12分别给D≤4.182/4.100及reach≥.126/.1231，保同一held>.21061、H≥.838529和标记余量；实际整C匹配是明确前提。
+
+- [R429. 可见精确整盘的固定宽度真平肩](results/R429-finite-flat-collar-on-the-visible-exact-polar-disk.md)：同R425截于r=.60，完整解析Darboux薄层接全K=0直母线至r=.83；4096全角盒付无焦、整嵌入与全点对.16法球，实际四分转支持差>.315。已选固定正层宽；第二极开放握区与完整闭合仍待。
