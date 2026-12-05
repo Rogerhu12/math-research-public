@@ -1,5 +1,9 @@
 # 研究日志
 
+## 2026-12-05 恢复双极保角图并在同一个真实球族上联合改形
+
+[新完整配置](computations/registered-joint-physical-harmonic-elbow-family-with-one-complete-metric-20261205.json)按官方47464918154归档恢复9张极图，核26089字节的摘要 SHA256，零重复Laplace解。保严格首径母体 $D_0<7.052653$，所有后续相每帧释放45个笛卡尔环境控制，所有帧（含首帧）各有42个全球正三角重标系数。每材料站点一个公共参考尺度同时作用各时相/各方向的两侧完整二次型；4个新线性极小化方向，每向最多5真幅。真实曲率、两有序法球、初末两类位移与两套独立全图均实读；新形若只有有限保护则单列全域有向管下界。此前仅外部保角变形的负结果独记[474649](notes/2026-12-05-47464918154-global-harmonic-charts-on-nine-elbow-spheres-and-their-first-true-conformal-world-deformations.md)。
+
 ## 2026-12-05 整圆截面运动的双极保角坐标与真实空间保角控制
 
 按[全局求解配置](computations/registered-harmonic-two-pole-coordinates-and-true-conformal-physical-elbow-deformations-20261205.json)直接采用已严格验证的紧凑首帧时钟 [9f20484e](results/R938-a-compact-initial-elbow-sphere-with-time-varying-radius-and-arclength-keeps-its-entire-two-sided-tube-and-both-end-displacements.md)，九时相保正面积根。两个全局Hodge势以真极盘的全部有限Fourier边界能量、指数尾及二阶接迹形成双极图，每时相再真实改变三项空间保角参数和缩放，另调两个全局材料自由度。保持完整双侧球的一组参数与自由组分别统计；两个包含薄层传播站的整图读取同一个完整参考张量，寄存源及每帧样条而不重原路径或全管验。零旧科学方向。
