@@ -1,0 +1,50 @@
+"""Enclose the dyadic rim's material mixed row and add the R400 field error."""
+import ctypes,json,math,sys
+from pathlib import Path
+import numpy as np
+from importlib.util import spec_from_file_location,module_from_spec
+def load_module(name,suffix):
+    p=Path(__file__).with_name('2026-12-05-a95a6ced-'+suffix)
+    s=spec_from_file_location(name,p);m=module_from_spec(s);s.loader.exec_module(m);return m
+aud=load_module('slabs','negative-jet-slab-check.py')
+cmp=load_module('comparison','negative-jet-compose.py')
+def run(inp,lib,rim,parts):
+    M,J,N,d,h,rt,re,fe,rho,F,_=aud.read(inp)
+    fj=aud.W(F,3)+fe;H=aud.mat(re,.65,fj)[:3];rows=[];header=None
+    for file in parts:
+        a=np.load(file);rows.append(a['rows']);header=a['header']
+    rows=np.vstack(rows);rows=rows[np.argsort(rows[:,0])]
+    errs,maxs=cmp.compose(rows,header,H);Eu0,Eu1,Eu2,Ev0,Ev1=errs
+    d=np.load(rim);state=np.ascontiguousarray(d['state'],np.complex128)
+    if not np.all(d['F']==F) or not np.all(d['FE']==fe):raise ValueError('different physical clock')
+    R=ctypes.CDLL(str(Path(lib).resolve())).astro_rim;pd=ctypes.POINTER(ctypes.c_double)
+    R.restype=ctypes.c_int;R.argtypes=[pd,pd,ctypes.c_int,ctypes.c_int,pd];out=np.zeros(9)
+    ptr=lambda a:a.ctypes.data_as(pd)
+    if R(ptr(state),ptr(np.ascontiguousarray(F)),M,N,ptr(out)):raise ArithmeticError('rim evaluation failed')
+    wu,wv=aud.W(state[0],3),aud.W(state[1],3)
+    ep=up=aud.up;mesh=ep(math.pi/(2*N));g=ep(1/(1-(math.pi*M/N)**2/2))
+    rounderr=up(2e-11*(1+sum(wu[:2])+sum(wv[:2])+sum(fj[:2])))
+    u0=ep(g*(out[0]+rounderr));v0=ep(g*(out[1]+rounderr))
+    ur=ep(g*(out[2]+rounderr));vr=ep(g*(out[3]+rounderr))
+    vmin=out[4]-rounderr-mesh*vr;vmin*=1-2e-12
+    if vmin<=Ev0 or vmin<.1:raise ArithmeticError('rim denominator')
+    f=.65;fm=f-fe[0];vlow=vmin-Ev0
+    Br=ep(ur/vmin+u0*vr/vmin**2)
+    Brr=ep(wu[2]/vmin+(2*ur*vr+u0*wv[2])/vmin**2+2*u0*vr**2/vmin**3)
+    B=ep(out[5]+rounderr+mesh*Br)
+    btTol=ep(rounderr+Br*fe[0]/(f*fm)+mesh*(Brr/fm+Br*fj[1]/fm**2))
+    beta0=ep(Eu0/vlow+u0*Ev0/(vlow*vmin))
+    beta1=ep(Eu1/vlow+(ur/f)*Ev0/(vlow*vmin)+Eu0*(vr/f+Ev1)/vlow**2
+             +u0*Ev1/vlow**2+u0*(vr/f)*(2*v0+Ev0)*Ev0/(vlow**2*vmin**2))
+    # Integral across one raw half-period in a left Riemann sum. Finite-clock
+    # sum omits a factor pi, restored here. x ranges over a whole period pi.
+    dg=ep(Br*(fj[0]+fe[0])+B*fj[1])
+    dsum=ep(math.pi*(2*mesh)*dg+2*mesh*B*fj[0]+math.pi*fe[0]*B+rounderr)
+    aa=1.323
+    result=dict(M=M,J=J,N=N,initial=H.tolist(),error=errs.tolist(),maxima=maxs.tolist(),
+         dB=beta0,dBdtheta=beta1,approxMixed=B,approxDerivative=[out[6]-btTol,out[7]+btTol],
+         trueQprime=ep(aa*(B+beta0)),trueQsecondLower=-ep(aa*(out[7]+btTol+beta1)),
+         trueQsecondUpper=ep(aa*(-out[6]+btTol+beta1)),
+         trueQosc=ep(aa*(math.pi*out[8]+2*dsum+math.pi/2*beta0)))
+    print(json.dumps(result,default=float))
+if __name__=='__main__':run(sys.argv[1],sys.argv[2],sys.argv[3],sys.argv[4:])
