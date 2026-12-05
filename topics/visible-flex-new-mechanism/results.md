@@ -412,3 +412,5 @@
 - [Six more retained original-KKT models before cancellation of the frozen-metric continuation](notes/2026-12-05-47499051756-retains-six-more-checked-quadratics-and-all-paid-responses-before-the-terminal-time-limit.md) records the six completed models, all 6,804 reused responses, the missing final runtime receipt and the pending matrix.
 
 - [475078 的五帧实外镜弧长和整面二阶读数](notes/2026-12-05-47507833988-the-true-outer-mirror-length-control-increases-both-weak-arcs-but-the-two-registered-length-windows-remain-disjoint.md) 记录三组受限转向、两套整图及弱镜长度的实际改善。最宽的两个五帧长度窗仍差 .08696/.13297，五张图均发生折叠。
+
+- [十三组新受口的连续硬片法管、初末半径与四个短肩开领](results/R939-the-enlarged-round-receiver-and-its-moving-nonround-isometric-caps-preserve-both-hard-normal-orders-and-a-strict-diameter-budget.md) 的末节给出 266,240 个有向闭盒的证明和 47509271407 回执。全时最低物理帽高大于 1.1678、最小主曲率半径大于 .8893，硬件间距大于 .7878，两序 .36 法球均成立。
