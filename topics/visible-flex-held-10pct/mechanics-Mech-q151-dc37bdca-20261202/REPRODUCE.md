@@ -963,3 +963,15 @@ node scripts/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805
 原释放脚本 `scripts/contact_H080_soft_sync45_release_actual634_4f20805d.py`、物理参数 `parameters/contact_H080_soft_sync45_from_actual634_two_releases_4f20805d.json` 和实际运行47455070554共同给出 `results/contact_H080_sync45_actual634_release_waist_and_polar_budget_4f20805d.json`。新恢复参数SHA-256为 `fb5daf5eaa2ce26407729390afa5fd3c9fb243c8a5719c231861b7a19f3a31f4`，仅从该工件38911字节ZIP所存的自身松极G3位形及八个额外自由度继续。
 
 精确命令见 `parameters/contact_H080_sync45_actual641_polar_resume_job_4f20805d.json`。恢复程序先核原生产脚本、物理参数、同一受持父态和工件摘要；原 `sample_parent` 遇已完成松腰记录直接返回，随后验证其终点、最低模和源积分记录，不重新求解。松腰完成的632维结果不代替受持634维谱校准或从A到45°的历程；松极保留腰部双弹簧接触、放开极片并允许刚体姿态随动，其641维断点仍未驻定。原7500 MiB缓存设置保留。
+
+### 0.6 mm两条实际自然A前缀续至完整往返
+
+`results/contact_H060_fixed_sync_and_soft_free_actual_natural_A_prefixes_4f20805d.json`逐件绑定原运行47464909476与47455070554的清单、物理节点、路径指针及实际G5梯度。固定／同步已接受0°、5°、10°；软指／自由只接受A，5°候选尚未驻定。两条精确命令分别见 `parameters/contact_H060_fixed_sync_632_continue_from_real_prefix_job_4f20805d.json` 与 `parameters/contact_H060_soft_free_635_continue_from_real_prefix_job_4f20805d.json`，参数SHA-256为 `1fc4a825198b942e42d771386b95243ff2059f0508fff5e32d15f8737d50a589`、`0dba75e8115ffffc2cfe87b8a2afd02d701901e052afa483e4cd99353169589e`。
+
+既有 `scripts/contact_H060_small_history_from_actual_prefix_4f20805d.py`恢复各自全部连续已接受节点、当前候选及原材料场，向第144号控制继续；原632／635维控制、指垫及源积分均保持。未驻候选仍须通过原检查；不把独立受持点接入自然A历史。
+
+### 0.2 mm软指自由去295°的实际K28与K32加密
+
+`results/contact_H020_out295_actual_K28_phase_finer_pad_reception_4f20805d.json`摘录原运行47473411933的 `ritz_summary.json` 与 `current_soft_spectrum.json`，保留独立积分、共同48×512面峰、K24→K28逐量差及活动接触切线未定的分类。根端逐字段核对原8370字节清单及两件原JSON。
+
+K32入口和全部参数见 `parameters/contact_H020_out295_K28_K32_phase_fine_job_4f20805d.json`，参数SHA-256 `110375f6dc3d8d00a77898318b091038d132534f1c4c4e6312bdb1f6a224e881`。从原出程295°的1451维实场嵌入1655维，原27个相位列、旧允许基、自然矩阵及两根独立弹簧保持，新增204个径向方向。原源实际能量、梯度和接触决定步接受，空间响应继续按相邻2%核对；已接受K28场不重算。

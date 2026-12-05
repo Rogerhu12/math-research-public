@@ -1,54 +1,72 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 182: retain the completed actual H080 synchronous45 waist release and continue only its own 641-coordinate polar-release checkpoint; continue five actual D150 h0.6 fixed-half fields from their measured source forces and saved inverses. Record completed rule refresh attempt8 with its actual queue delay.",
+  "purpose": "Extension 183: continue the actual H060 fixed/synchronous and compliant/free natural-A histories through the first 360-degree outgoing and return cycle; refine the actual H020 compliant/free outgoing295 field from K28 to K32 while retaining its original physical controls, source material and phase fields.",
   "jobs": [
     {
+      "name": "contact-H060-fixed-sync632-from-real-i2-first-return144",
+      "script": "contact_H060_small_history_from_actual_prefix_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_soft_sync45_from_actual634_two_releases_4f20805d.json",
+        "{task}/parameters/contact_H060_fixed_sync_632_from_actual_47464909476_through_return_4f20805d.json",
         "--plan-sha256",
-        "6dab8459042c8341277a6d6af19b3568ec08b50e4452c72f2b1e9617f1cd75e8",
+        "1fc4a825198b942e42d771386b95243ff2059f0508fff5e32d15f8737d50a589",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--kernel-cache-mib",
-        "7500",
         "--tile-rings",
         "4",
+        "--kernel-cache-mib",
+        "14000",
         "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H080_sync45_resume_actual_641_polar_release_4f20805d.json",
-        "--resume-sha256",
-        "fb5daf5eaa2ce26407729390afa5fd3c9fb243c8a5719c231861b7a19f3a31f4"
-      ],
-      "name": "contact-H080-soft-sync45-actual641-polar-from-progress-waist-complete",
-      "script": "contact_H080_soft_sync45_release_actual634_4f20805d.py"
+        "270"
+      ]
     },
     {
-      "name": "D150-five-half-fields-current-source-HVP-from-real-g-and-inverse",
-      "script": "amplitude_half_fields_measured_force_inverse_search_4f20805d.py",
+      "name": "contact-H060-soft-free635-from-real-i0-first-return144",
+      "script": "contact_H060_small_history_from_actual_prefix_4f20805d.py",
       "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_soft_free_635_from_actual_47455070554_through_return_4f20805d.json",
+        "--plan-sha256",
+        "0dba75e8115ffffc2cfe87b8a2afd02d701901e052afa483e4cd99353169589e",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/D150_five_actual_half_fields_current_source_search_4f20805d.json",
-        "--plan-sha",
-        "e33ee8ed48bc3adf5e9d1433703b31d7009a45994dbf24e1f1baaa8f865bd26f",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "14000",
         "--minutes",
-        "269",
-        "--max-steps",
-        "120",
-        "--resume",
-        "47459571142/1/D150-five-real-half-fields-private-mapped-source-iteration-resume/15915877443/dfb661f67d8458a22e991fc8cde1863b0d26d8d084e53d5d36169fc68266bca4"
+        "270"
       ]
+    },
+    {
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H020_out295_K28_K32_phase_fine_pads_4f20805d.json",
+        "--plan-sha256",
+        "110375f6dc3d8d00a77898318b091038d132534f1c4c4e6312bdb1f6a224e881",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4"
+      ],
+      "name": "contact-H020-soft-free-out295-actual-K28-to-K32-phase-fine-1655",
+      "script": "contact_H020_out295_K28_K32_phase_fine_pads_4f20805d.py"
     }
   ]
 }

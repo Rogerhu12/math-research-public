@@ -1,0 +1,22 @@
+{
+  "name": "contact-H060-fixed-sync632-from-real-i2-first-return144",
+  "script": "contact_H060_small_history_from_actual_prefix_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_fixed_sync_632_from_actual_47464909476_through_return_4f20805d.json",
+    "--plan-sha256",
+    "1fc4a825198b942e42d771386b95243ff2059f0508fff5e32d15f8737d50a589",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "14000",
+    "--minutes",
+    "270"
+  ]
+}
