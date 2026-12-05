@@ -185,6 +185,8 @@
 
 ## 2026-12-05 13:49 UTC：48个独立材料峰的原位诊断
 
+- [Six physical height changes at time .81125](results/R939-six-physical-height-changes-remove-most-of-the-resolved-late-focal-defect-of-the-wide-spindle-with-an-independent-positive-ball-contact-remaining.md) The independently located late focal radius increases from .22481063 to .29607149. A positive-side contact and material errors remain.
+
 - [初态闭球的完整有向管和实际直径](results/R939-the-initial-wide-spindle-with-exactly-common-radial-jets-is-a-closed-embedded-sphere-of-diameter-below-2.967861-and-reach-at-least-point-2979.md) 真有限肩、两解析帽和47个精确共jet，整球 D₀≤2.967860309513、reach≥.2979；新 I₀，后时同度量仍开。
 
 - [完整有限肩与原腰接缝的双有向曲率证及全signed bearing初径](results/R939-the-full-finite-native-shoulder-and-its-exact-waist-seam-pass-both-signed-forms-and-the-actual-initial-bridge-fits-a-smaller-ball-at-every-bearing.md) 49×960源域两真形式全过，接缝九组零改；自由外半径≤1.47335735050，真肩≤1.395656565。
