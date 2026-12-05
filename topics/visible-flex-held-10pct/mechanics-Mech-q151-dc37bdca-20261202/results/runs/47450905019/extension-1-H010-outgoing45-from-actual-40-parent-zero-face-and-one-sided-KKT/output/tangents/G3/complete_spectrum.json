@@ -1,0 +1,15 @@
+{
+  "all_modes": true,
+  "binding": {
+    "H0_sha256": "0f57da7286fe2ec9f032408e4dca3024941abc7867cc1ba5af91b22516868be2",
+    "H_sha256": "f66d46923a014ef8381dcab2a9900627292e094f10d55e7d36df32fba3702575",
+    "case": "fixed_S_free_C_linear_span",
+    "dimension": 3002,
+    "identity": "b1d448664ce423269cba473cb863898ad9a40ae55233c900636243cbbad6edff",
+    "x_sha256": "79d4cbdca9e3b053d4f62275041962f20e36fcc3098c06e7d350a6dc95f81bd8"
+  },
+  "eigenvalues_sha256": "4f1724c6ac0c458b209d60efaeed690980ac4bf7037c0cf7d2ddef1c1f37b985",
+  "npz_sha256": "1747ce7bd246c641269b51d202eb28a1de059afa6e3aa0562e9c66fa0496de5c",
+  "physical_mode_sha256": "e888dd2f263bae3c2d38b90f309012cf6caa13a9b703f03696aa198f60351f96",
+  "saved_before_optional_mode_test": true
+}
