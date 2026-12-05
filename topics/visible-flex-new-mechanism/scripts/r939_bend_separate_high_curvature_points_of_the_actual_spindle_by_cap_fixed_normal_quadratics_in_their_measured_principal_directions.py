@@ -51,8 +51,11 @@ class Local(spatial.generic.Displacement):
         y=super().eval(sub,c);out=dict(F)
         for k,w in y.items():
             if k not in F:
-                if k!='K':raise KeyError(k)
-                L=np.linalg.inv(np.linalg.cholesky(F['G']));out[k]=np.linalg.eigvalsh(L@F['II']@L.transpose(0,2,1))
+                G=F['T']@F['T'].transpose(0,2,1)
+                if k=='G':out[k]=G
+                elif k=='K':
+                    L=np.linalg.inv(np.linalg.cholesky(G));out[k]=np.linalg.eigvalsh(L@F['II']@L.transpose(0,2,1))
+                else:raise KeyError(k)
             else:out[k]=F[k].copy()
             out[k][idx]=w
         return out
