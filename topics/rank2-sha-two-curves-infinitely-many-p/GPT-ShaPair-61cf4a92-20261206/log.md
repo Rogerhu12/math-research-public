@@ -1,0 +1,1 @@
+2026-12-06 台北 GPT-ShaPair-61cf4a92-20261206：R1 带权 p-ordering 原生 Smith 几何尾，消除全部小素数的 shell-count 误差；原 joint source 全素公式仍缺独立下界。两库 clone DNS 失败，无 actual pull；API 读点公9b5ee6e9私9099e936，规则 blob 不变。下一步求同一实际原 source 的无限素支撑。
