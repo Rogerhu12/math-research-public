@@ -4,8 +4,8 @@
 
 ## 同步与规则
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 19:24:49 UTC / 8d58db4a9aa35dedddd62a65b85f69eea591c8a8**。
-私库最近实际终端 pull 为 **2026-12-05 19:24:49 UTC / 6a3731c479e04348bd606b3caa55e5db6019dccf**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-05 19:51:05 UTC / 0a50acff2ba25806a1c7e8f743978fa6b710f6d3**。
+私库最近实际终端 pull 为 **2026-12-05 19:51:04 UTC / 2490bd6bada51694f6f1492022f6ff8c661dbc9d**；QUEUE本会话/2026-12-02进行中。
 [Native123](notes/2026-12-05-native123-actual-pulls-after-the-second-shared-api-limit-with-all-readme-pins-unchanged.md)：run47503243916 attempt23/J145797005458，push91f1c50f60c3af6f2f514a38e08481cf288ce178，art15948814754/774B。三README同pin，QUEUE仅他题增一行。18:52:57–19:24:27共享403期间持续缓存；真pull间隔58分33/32秒。下次19:50，绝限20:24:49。保上述两句接口。
 规则根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私 **f91824ac60d4bc6180e9920d249caacfde83f714**／QUEUE **6dc78266908fc5c2509dd3e8dc5dc921b9735278**。每pull含NFF核双README，变只读差异；禁force。
 无电脑/attach（19:20再查同），根§8小UTF8 API＋Actions。原数组仅工件；H<10KB/open<30KB/其他MD<100KB；ownlog≤5行/轮、不动根LOG。三持续agent exact_jet_extension/cap_metric_completion/constructive_global_route。
