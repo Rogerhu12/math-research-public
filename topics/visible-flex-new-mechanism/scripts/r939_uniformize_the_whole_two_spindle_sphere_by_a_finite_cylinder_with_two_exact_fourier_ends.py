@@ -2,7 +2,7 @@
 import numpy as np
 from scipy.integrate import solve_ivp
 from scipy.interpolate import BSpline
-from scipy.linalg import null_space,cho_factor,cho_solve
+from scipy.linalg import cho_factor,cho_solve
 from scipy.optimize import brentq
 
 import r939_continue_both_exact_nonround_polar_disks_through_every_moving_latitude_of_a_closed_spatial_sphere as world
@@ -51,15 +51,19 @@ class Functions:
         count=len(knots)-4
         self.spline=BSpline(knots,np.eye(count),3,extrapolate=False)
         self.blocks=[]
-        side=self.spline(np.array([-cut,cut]))
+        if n<5:raise ValueError('Use at least five radial pieces for two independent ends')
+        step=2*cut/n
         for k in range(degree+1):
             if scalar:
                 mat=np.eye(count)
             else:
-                first=self.spline(np.array([-cut,cut]),1);second=self.spline(np.array([-cut,cut]),2)
-                cond=np.vstack([first[0]-k*side[0],first[1]+k*side[1],second-k*k*side])
-                if k==0:cond=np.vstack([cond,side[0]])
-                mat=null_space(cond)
+                # The first three open-uniform cubic controls enforce the exact end derivatives k and k^2.
+                # Reflection of the same row gives derivatives -k and k^2 at the right boundary.
+                end=np.array([1.,1+k*step/3,1+k*step+(k*step)**2/3])
+                left=np.zeros(count);left[:3]=end
+                right=np.zeros(count);right[-3:]=end[::-1]
+                interior=np.eye(count)[:,3:-3]
+                mat=np.column_stack([left,interior,right]) if k else np.column_stack([interior,right])
             self.blocks.append(mat)
         self.size=sum(B.shape[1]*(1 if k==0 else 2) for k,B in enumerate(self.blocks))
 
