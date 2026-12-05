@@ -34,3 +34,54 @@ The physical area density relative to $g$ belongs to $[1-\varepsilon,1+\varepsil
 With exact $h$-harmonic $w$ and its true energy as $L$, (1)–(4) retain first-order control as $\varepsilon$ decreases. A conforming trial $w$ and a dual lower energy with outward bounds give a conservative substitute without proving a pointwise approximation to the harmonic coordinate. For numerical design one can compare the full area distribution, or a few fixed smooth functions of that coordinate. In a Galerkin basis of zero-trace interior functions let $K$ be the stiffness matrix and $V$ the matrix of interior values. For a test $\Phi$, solve $Kz=V^T(\Phi'(w)dA)$, with physical quadrature understood in this finite formula. The derivative of its optimized moment is
 $$\delta \int\Phi(w)dA=\int \Phi(w)\,\delta dA-\int \nabla z^T\,\delta\mathcal A\,\nabla w.$$
 This formula supplies spatial directions on an existing surface. An ordinary quadrature evaluation is a finite diagnostic. A rigorous application of (1)–(4) requires bounded physical moments or sublevels, an upper energy for the chosen trial and a lower capacity on that same continuous surface.
+
+## A mixed area test for every positive radial metric and every terminal phase
+
+Now the conformal modulus $T$ and the full function $p$ are unknown. Both trial fields below live on the same actual spatial annulus. Let $w$ have pointwise Dirichlet traces $0,1$ on its two rims, and let $a$ be a circle angle of degree one. Thus a local real lift of $a$ can change by $2\pi$ in a circuit; $da$ is a globally defined closed one-form. There is no imposed boundary value for $a$. Write
+$$
+U=E_h(w),\quad 0<L\le C=\operatorname{Cap}(h),\quad E_a=E_h(a).
+$$
+The natural choices $U\ge C$ and $E_a\ge 4\pi^2/C$ always give $D_r=U-L\ge0$ and $D_a=E_a-4\pi^2/U\ge0$. Under comparison with any rotational metric at tolerance $\varepsilon$, necessarily
+$$
+T_-=2\pi/(kU)\le T\le T_+=2\pi k/L .
+$$
+Set
+$$
+b_r=\tfrac12\left[k-1+\sqrt{kT_+D_r/(2\pi)}\right],\qquad
+b_a=\sqrt{1+T_+^2}\left[(2k+1)(k-1)+\sqrt{kD_a/(2\pi T_-)}\right].
+$$
+For every nonzero integer $m$ and bounded Lipschitz $\Phi:[0,1]\to\mathbb C$,
+$$
+\frac{\left|\int\Phi(\bar w)\exp(ima)\,dA_h\right|}{A_h}
+\le
+\frac{\varepsilon\|\Phi\|_\infty+
+ {\rm Lip}(\Phi)b_r+\|\Phi\|_\infty\min(2,|m|b_a)}
+ {1-\varepsilon}. \tag{5}
+$$
+This is a necessary condition on the actual body even if the radial metric, both interior labels, either angular orientation and the relative terminal phase may all be selected afterward. Higher harmonics or several radial tests may be used on the same physical integrals. Taking $L=4\pi^2/E_a$ works with only the two trial fields. For a certified test one needs appropriately directed integrals of the physical areas, complex moments and trial energies or independently proved substitutes. A finite Ritz calculation can motivate a candidate or a deformation.
+
+To see why $p$ disappears, return temporarily to the hypothetical comparison cylinder and use normalized angular RMS at each fixed $t$. A zero-trace real $d$ satisfies
+$$
+\|d(t,\cdot)\|_{L^2(du)}^2
+\le \frac{t(T-t)}{T}\|\partial_t d\|_{L^2(dt\,du)}^2 .
+$$
+Indeed write the evaluation as the integral of the derivative against the indicator of $[0,t]$ minus $t/T$. Apply this inequality to $w-f$, using the two gradient bounds in the preceding proof and $f=t/T$. This gives $\sup_t\|\bar w-f\|_{\rm RMS(u)}\le b_r$ for almost every level, with the usual continuous-in-$t$ trace for $H^1$ functions.
+
+Let $v$ be the physical capacity minimizer and $T_h=2\pi/C$. With an angular orientation chosen once, $da_*=T_h *_h dv$ has period $2\pi$. It minimizes energy among closed one-forms of that period. Its orthogonality to all exact differentials follows from the weak harmonic equation for the conjugate and zero conormal derivative on both rims, since $v$ is constant there. Equivalently the cross term integrates to the boundary integral of a periodic test function against $dv$, which vanishes. Its energy is $T_h^2C=4\pi^2/C$. In the flat comparison coordinates the coefficient vector of $*_h dv$ is $J\mathcal A\nabla v$, where $J$ rotates a column $(1,0)$ to $(0,1)$. From the weighted estimate in the first proof,
+$$
+\|\mathcal A\nabla(v-f)\|_2\le(k-1)\|\nabla f\|_2,\qquad
+\|(\mathcal A-I)\nabla f\|_2\le(k-1)\|\nabla f\|_2 .
+$$
+The infimum characterization of $C$ gives $1/k\le T_h/T\le k$. As the comparison angle has derivative $T J\nabla f$, the flat area-normalized gradient norm of $a_*-u$ is at most $(2k+1)(k-1)$. The difference $a-a_*$ has a single-valued lift. Energy orthogonality and $\mathcal A\ge I/k$ bound its flat area-normalized gradient norm by $\sqrt{kD_a/(2\pi T)}$.
+
+Write $\beta=a-u$ using a consistent periodic lift. Subtract its angular average on every latitude to obtain $b(t,u)$. Circle Poincaré gives $\|b\|_2\le\|\beta_u\|_2$ on the whole flat cylinder, and angular projection gives $\|b_t\|_2\le\|\beta_t\|_2$. The fundamental theorem in $t$ followed by averaging the starting latitude gives
+$$
+\|b(t,\cdot)\|_{L^2(du)}
+\le T^{-1/2}\|\beta_u\|_{L^2(dt\,du)}
+ +T^{1/2}\|\beta_t\|_{L^2(dt\,du)} .
+$$
+Cauchy–Schwarz in these two terms proves $\sup_t\|b(t,\cdot)\|_{\rm RMS(u)}\le b_a$. The mean $\delta(t)$ that was removed can be arbitrary. On each reference latitude the mean of $\Phi(f)\exp(im[u+\delta(t)])$ is zero. The two uniform RMS estimates bound the difference between the true test and this zero-mean test before multiplication by the unknown radial area density $p(t)^2$. Integrate, pay at most $\varepsilon A_g\|\Phi\|_\infty$ for the density change and use $A_h\ge(1-\varepsilon)A_g$. This proves (5). Reversing orientation changes the ideal angular frequency to $-m$, whose mean also vanishes.
+
+At exact equality, assume the capacity potential has regular level circles. Its natural coordinates $(T_h v,a_*)$ are globally conformal: $|da_*|_h=T_h|dv|_h$ and the two one-forms are orthogonal. Along every level the angular coordinate has degree one and strictly positive angular derivative for the chosen orientation. Thus this is a single coordinate cylinder. For $A(s)=\operatorname{area}_h\{v\le s\}$ a rotational reference in these coordinates would be uniquely specified by
+$$p(T_hs)^2=\frac{A'(s)}{2\pi T_h}.$$
+It gives the actual metric precisely when $(T_h|dv|_h)^{-2}$ is constant along each capacity level. The prescribed material angles at the two physical rims must also equal the natural angle up to the allowed constant phases. On an already rotational hard collar, constant Dirichlet data and constant radial flux per original material angle force the harmonic function to be affine in the conformal radial coordinate throughout the collar: every nonzero angular Fourier coefficient has zero value and zero first derivative on its boundary.
