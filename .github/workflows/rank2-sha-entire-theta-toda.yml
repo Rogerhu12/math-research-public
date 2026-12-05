@@ -1,0 +1,24 @@
+name: Rank two entire theta Toda comparison
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/rank2-sha-entire-theta-toda.yml'
+      - 'topics/rank2-sha-infinitely-many-p/scripts/check-entire-theta-toda.py'
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/rank2-sha-infinitely-many-p/scripts/check-entire-theta-toda.py
+          sparse-checkout-cone-mode: false
+      - name: Compare three exact sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 topics/rank2-sha-infinitely-many-p/scripts/check-entire-theta-toda.py --max-n 24 --prime-bound 97 | tee "$RUNNER_TEMP/rank2-sha-toda.jsonl"
+          sha256sum "$RUNNER_TEMP/rank2-sha-toda.jsonl"

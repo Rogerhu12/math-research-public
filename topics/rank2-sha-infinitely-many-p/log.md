@@ -34,3 +34,5 @@
 2026-12-06（Asia/Taipei；17:35 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1147完整计算原同一非零projective整数的global高度、不等块ordinary预算与最优首阶差；根逐式核查，未把保底估值当实际值。公开登记在五次非快进后rebase/push成功2383b98339；private真实pull超时/−9后已改sparse-index，持续重试。继续真实原源和全C_q算术。
 
 2026-12-06（Asia/Taipei；18:00 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1148 从两真实 source 的密度一 tame support 和完整周期零点计数，证明实际约分后分母及任意正整数分离行列清分母的最优主项；根全文核。旧整格缺口已明确，转原 entire 的短整数矩阵与精确 Toda。私 QUEUE API 提交 d45895e97fa402276ce9c45b12c2aa352bdac6b5 成功；终端仍502，公开原生最后pull为17:46:07。18:00 API在 d99d8fb14655 回查根/题README均不变，未把API冒充pull；完整交接先逐字归档再压缩。每条论证继续独立推送，保持所有实际中央边界。
+
+2026-12-06（Asia/Taipei；18:21 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1149 完整证明原 entire 的短两侧整数矩阵、每阶35m满秩正Gram、保全部中央测试的非零整数及精确整数Toda；根直接核2018已出版Hurwitz定理、三真实source系数及每个证明。新增共享 .github/workflows/rank2-sha-entire-theta-toda.yml，仅本workflow/脚本push及手动触发，contents:read、45分钟上限、稀疏检出一个脚本，目的为以独立Abel jets核Toda并追查实际content；不提交可重算输出。两库18:08–18:11真实pull超时，18:20终端再次离线；18:21 API读5aca1f8260be两README无变化，非实际pull。R1148此前已推df0ee8d27b7b52cfddea9e428f1bcc84df838d74，继续实际中央与净高度。

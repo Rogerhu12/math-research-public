@@ -33,7 +33,7 @@ $$
 
 ## 当前接续
 
-1. **原 entire 的实际整数矩阵。** 已有完整短多项式基稿：$L(X^j)=7h_{6j}$，在全部小普通 $q$ 上以 $X(X^{(q-1)/6}-a_q)$ 的 Newton 基作三角 CRT；$K_{ij}=L(P_iP_j)/(M_iM_j)\in\mathbf Z$，$\log M_i=3i\log i+O(i)$，每项 $\exp(O(i+j))$。主阶无界非零；前 $35m$ 行、$m$ 列满秩，正 Gram 整数 $\exp(O(m^2))$。根已全文核，正在独立发表与用 public Actions 验证精确 Toda。
+1. **原 entire 的实际整数矩阵。** [R1149](results/R1149-short-integral-moments-and-exact-toda-for-the-original-entire-theta.md) 完整证明：$L(X^j)=7h_{6j}$，在全部小普通 $q$ 上以 $X(X^{(q-1)/6}-a_q)$ 的 Newton 基作三角 CRT；$K_{ij}=L(P_iP_j)/(M_iM_j)\in\mathbf Z$，$\log M_i=3i\log i+O(i)$，每项 $\exp(O(i+j))$。主阶无界非零；前 $35m$ 行、$m$ 列满秩，正 Gram 整数 $\exp(O(m^2))$。根已全文核，并直接核 Ônishi 2018 已出版 Hurwitz 定理及 R307 原三多项式。公共 Actions 的精确 Toda/Abel jets 脚本已随本结论提交；运行回执待记录。
 2. **精确 Toda。** 对 $W_N=\det(S^{(i+j)})$，$W_N=\sigma^{34N}F_N(x)$，$F_0=1,F_1=x^2P_4(x^3)$；$A_N=7^NF_N\in\mathbf Z[x]$。递推
 $$
 F_{N+1}F_{N-1}=4(x^3+17)(F_NF_N''-(F_N')^2)+6x^2F_NF_N'-34NxF_N^2.
@@ -48,6 +48,6 @@ $$
 根 README 全部读过；每小时至少实际 pull，每次比较根/题 README，有变只读差异并立刻执行。新数学计算按原交接只用公开 Actions；每条结论即推；非快进立即 pull/rebase 后重推，不 force，不改根 LOG；凭据只在命令行。子代理显式 gpt-6.2-astra / ultra，并保持专职 global。md 按根大小规则，HANDOFF 不超过10KB。
 
 - 公开最后成功实际 pull：2026-12-05 17:46:07 UTC，读到 753427545ba92ea2ab9621ace954b2afac30d293；根/题规则无新变化。本轮注册已推 2383b98339fc2238e47540272ecb5b986d36e6b1，R1147 已推 4139470370d345328fea6411dc2923eb443f7794。
-- 私库最后成功实际 pull：2026-12-05 17:17 UTC，读到 80dbacc32c0a97207aac171f2f008635dc92e30f；根 diff 空。后来浅 fetch/rebase 的 QUEUE 冲突尚待终端恢复处理，不能把该次记为成功 pull。
+- 私库最后成功实际 pull：2026-12-05 17:17 UTC，读到 80dbacc32c0a97207aac171f2f008635dc92e30f；根 diff 空。18:09 已跳过本地重复 QUEUE 登记、解除旧 rebase 冲突（登记已由下项 API 提交）；其后实际 deepen/pull 仍超时，不能记为成功 pull。
 - 私库 QUEUE 现已由可用 GitHub 接口成功更新：d45895e97fa402276ce9c45b12c2aa352bdac6b5，状态为“进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）”，保留同文件他人更新。
-- 终端当前 offline / 502；继续推导、API 提交和原生恢复重试。2026-12-05 18:00 UTC 在公开 d99d8fb146550ac614ef63455d8104f062c86daf 回读根/题 README，blob 仍分别 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d；该 API 核对**不是**实际 pull。每次发布使用最新 main 的 tree、非 force expected-head 更新；冲突刷新并保留全部他人变更，终端恢复后补真实 rebase/pull。
+- 终端18:06短暂恢复，两库实际pull各45秒超时；18:20再次offline，另有promisor读取报告磁盘满，恢复后检查未完成下载。继续推导、API提交和原生重试。2026-12-05 18:21 UTC 在公开 5aca1f8260bec990ced124c1eb04899d48c9a8d1 回读根/题 README，blob 仍分别 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d；该 API 核对**不是**实际 pull。每次发布使用最新 main 的 tree、非 force expected-head 更新；冲突刷新并保留全部他人变更，终端恢复后补真实 rebase/pull。

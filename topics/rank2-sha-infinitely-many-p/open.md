@@ -4,6 +4,12 @@
 
 [共同窗和秩零薄源前完整 open](open-before-fixed-window-and-sparse-rank-zero-20261205.md) 逐字保留全部旧问题、公式、已付输入和更早归档链。以下为接续入口；未在此重列的旧分支仍保持开启，不撤销任何未解决问题。[HANDOFF](HANDOFF.md)、[GAPS](GAPS.md)、[results](results.md) 和完整笔记记录证明，不重做已登记结论。
 
+## 本轮原整函数的当前入口
+
+R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项。R1149 转到原 $S=\sigma^{34}x^2P_4(x^3)$，得到同一个双侧短整数矩阵、每阶 $35m\times m$ 满秩窗及 $\exp(O(m^2))$ 正 Gram。精确整数 Toda 已把所有普通内容因子与原点标量分开，可与同框架 $H_3,H_5$ 作实际比较。
+
+尚需把 true whole-primary 无限强迫的 principal 二阶消失转成同一非零整数上的额外整除，并证明净高度优于该收益。完整 prime 窗口的标量 $I$ 已保实际 $h_{q-1}\bmod q^2$ 且 $0<|I|\le32760(\prod q)^2$；全坏给的 $(\prod q)^2\mid I$ 与此界仍相容。惰性具体 Smith 层和中央连续窗正在完整审核；不可把非中央原点亏秩或 polynomial content 当作 whole-specific 收益。
+
 ## 一、当前固定原源的横向门
 
 对 $E_+:y^2=x^3+17$，原 $g$、$D=d/dw$、$\kappa_p=D^{p-1}g(O)$ 不变。无穷 split $p$ 满足 $v_p\kappa_p<4$ 足够。更强的真实假设是整个通常 $\Sha[p^\infty]$ 无限：它迫同一单位 Mellin 在零点至少四阶零，同时 $v_p b_{lh}\ge5-l$，$l=1,2,3,4$、$h=(p-1)/6$。不得由弱条件 $v\kappa_p\ge4$ 推出这四个条件。
