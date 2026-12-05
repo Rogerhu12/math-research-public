@@ -39,10 +39,6 @@ class FixedCompatibleReference:
         c = cho_solve(cho_factor(M, lower=True), rhs)
         self.chart = green.Chart(self.R.reg, c)
         self.chart.constant[:] = 0.
-        self.certificate = orientation.certify([self.chart] * 9, self.R.reg,
-                                                experiment.cfg["orientation_sectors"])
-        if not self.certificate["regular_everywhere"]:
-            raise ArithmeticError("The one frozen reference chart is not globally certified")
         self.reference_residual = float(np.linalg.norm(M @ c - rhs))
         np.savez_compressed(experiment.out / "fixed_hard_cap_compatible_reference.npz",
             anchor_physical_coefficients=self.coeff, times=self.times,
@@ -52,6 +48,10 @@ class FixedCompatibleReference:
             reference_matrix=M, reference_rhs=rhs, source_points=experiment.source_points,
             reference_power=self.power, normalize=True,
             physical_basis=experiment.cfg["physical_basis"])
+        self.certificate = orientation.certify([self.chart] * 9, self.R.reg,
+                                                experiment.cfg["orientation_sectors"])
+        if not self.certificate["regular_everywhere"]:
+            raise ArithmeticError("The one frozen reference chart is not globally certified")
         self.gradient_checks = []
         self.baseline_maximum_error = None
         self.temperature = None
