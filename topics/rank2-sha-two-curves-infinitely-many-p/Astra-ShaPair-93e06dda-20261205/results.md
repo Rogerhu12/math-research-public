@@ -82,3 +82,7 @@
 ## R31：原signed cubic的真实旧角色三项式
 
 [完整证明](results/R31-old-character-triangles-for-the-original-signed-cyclotomic-cubic.md)。通过对实际Chow primitive的两次旧平移投影保留全部原角色，三项边界变成有序角色三角。精确保留两个projective Mellin核、r≡1modp的低层shell、全部Galois norm因子与smoothed /100，恢复原signed cubic modp。三个旧5平滑的全形式矩阵虽秩2，canonical中心仍只有同一Xi的一维倍数；未给目标非零。
+
+## R32：同一小膨胀参数的加权素数供给与完整原整germ
+
+[完整证明](results/R32-small-common-dilations-for-integral-original-divided-germs.md)。固定旧level N，以(logX)^C内的ray素数生成元，对C>18选出一个β_X使正比例ordinary p的Zp*由它生成；还有Σ_{X^ε≤p≤X}(logp)/p≫logX的加权共同选择。对完整原f_d，中心解([β]^*−1)^rY=f_d在所有这些p整：r2无条件，usual无限时r4。同一β给同一char0函数，复平面亚纯且只有固定旧简单极。未证明某固定β在无穷p适用，也未给跨p非零或净Padé预算。

@@ -92,3 +92,7 @@ For the actual angular h, additive logarithmic convolution is invertible when in
 ## R31完整moving项之后
 
 原signed cubic已可从两个完整moving Mellin核与低层shell算回。须证明它们的实际和在无穷p非零；三个旧平滑只给同一canonical中心倍数。继续实际dyadic shifted单位的两动行，保留原双正轴商，不能用伴随rank0/1的非零替换未证明的原test-vector传递。
+
+## R32后的实际多函数输入
+
+共同β_X已同时支付tame与principal-unit生成、跨多个量级的加权研究p，以及完整原f而非unit-restricted部分的整性。现在须利用r4相对r2增加的真实函数，控制多函数Padé的首次非零jet和共同分母。β=polylogX但随X变；仅单germ整性及order2复增长也适用于无条件r2，不能借它直接制造矛盾。

@@ -148,3 +148,7 @@ a₂是实际trivial-Teichmüller Mellin二阶系数。全H插值去掉了c_p中
 ## R31：canonical中心与全形式矩阵
 
 真三项式与积分性已付，r≡1modp壳不可删除。三个旧5平滑的两正轴primitive矩阵在分式域秩2，中心却皆5s_t(0)Xi；额外形式秩来自chosen primitive乘scalar的导数，不能给第二个canonical差。因此尚须原完整moving和非消失或真正的两轴global comparison。
+
+## R32审计：共同参数与量词
+
+生成元必须同时primitive modp及non-Teich modp²；新distinct-products论证逐p排去后者坏素数，large sieve给前者的共同β双计数，不调用Artin猜想。加权版本在同一小素数集合上跨[X^ε,X]各dyadic块平均，只选出一个随X变化的β。全f整解由原norm和π收缩恢复，单β时才有固定char0唯一解；多个β各局部解不被虚构成同一全局对象。主目标需新增真实r3/r4坐标所提供的严格净预算，尚无。
