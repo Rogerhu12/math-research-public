@@ -346,3 +346,8 @@ R90裸Euler补篇排除未投影的n^{-r}方案越过ordinary首壳；fixed Gaus
 ### R92 后的固定全局接口
 
 现在原usual finite/无限在joint old-split t_p=0处，恰对应同一固定A=dY₂在全部p-power壳的非零简单极/全盘bounded整。真正要补的是跨p的global coefficient或同一minor限制；无需再重证局部Mellin/Hecke比较。joint或t=0的素数供给没有附送，wild损保留。
+
+
+### R93 线性截断后
+
+两原source的非零minor已经能选在同一线性窗J≤(ℓ+4)n+C；无需重做定性满秩或猜首2n列normal。先固定足够大锚再选四方向，C不带跨锚统一性。继续在这个确切矩阵上付全位费用，尤其nongenerating/wild/Esplit及arch，或在十个真实差分像格中建立同一全球前像；individual首壳两log行秩二不推出principal tame和非零。

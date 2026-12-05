@@ -35,7 +35,7 @@
 
 - R92原full p-Hecke把同一Mellin阶传到每个annulus。joint old-split且t_p=0时，usual Sha∞恰fixed物理K全盘bounded/全整；finite则A=dY₂在每个primitive p^k-root有非零simple pole，留数赋值v_pM′−(k−1)。反向bounded⇒bad无需joint/t。一差A_i却无条件全整；惰joint亦有真ρ‖h_i‖≤p^t、t=0 size≥ρ³。global minor须保原单A信息和全部其余位费用。惰首壳最低位现等价于fixed b^-_p、b^-_(2p+1)均恰v=2；原ordinary H_n有同一det递阶同余，浅位NV仍缺。
 
-- R93在原four方向允许选择中预设一个pure-wild锚；原individual CM非挠经d(uK)真实residue排有理变系数依赖，旧det修正U及四同sphere谱排常数依赖。两原block Hankel所有2n shifted行满秩，未给列cutoff；两行真正共用first-shell m维空间，继续付同一minor全部成本。
+- R93在原four方向允许选择中预设一个pure-wild锚；原individual CM非挠经d(uK)真实residue排有理变系数依赖，旧det修正U及四同sphere谱排常数依赖。两原block Hankel所有2n shifted行满秩。新补篇由CM高度、五点p进插值证individual两行log秩二，再以真实residue/Vandermonde得线性列窗J≤(ℓ+4)n+C；锚与C固定。两行共用first-shell m维空间，完整wild/Esplit/arch费用未闭合。
 
 ## 当前路线与未付处
 
@@ -47,9 +47,9 @@ R88–90及finite阶数更正已在API恢复后补同步，实际评论号见[�
 
 ## 实际同步与规则
 
-19:35公库恢复partial clone，后续逐次真实rebase/pull；19:52私库经显式blob:none浅fetch、只读snapshot checkout后真pull成功c7207498。三个规则blob仍未变。API限流与offline时仍保完整待提交文本，不把API读main称pull。
+20:10公库再次以blob:none/no-checkout/sparse-index恢复partial clone并真实pull，读5f733d36；19:52私库经显式blob:none浅fetch、只读snapshot checkout后真pull成功c7207498。三个规则blob仍未变。API限流与offline时仍保完整待提交文本，不把API读main称pull。
 
-- public_read_commit: d10171295356f796763518d4f4e27f1750ba0cd2
+- public_read_commit: b89336cb8707ed0f0a60cdea4b69ebd19c939a1a
 - private_read_commit: c7207498e244e65d226812d1beb6a79f2b063196
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

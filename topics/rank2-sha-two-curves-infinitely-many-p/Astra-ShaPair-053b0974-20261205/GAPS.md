@@ -226,3 +226,8 @@ E-split处的实际symbol prefix max不能凭density或逐n heights压成exp(O(H
 ## R93 已付两原source满秩，仍需有效列与全位
 
 pure-wild锚是一种预先可选的固定four-tuple，不是假称每个已冻结方向都有该锚条件。变系数/常数依赖已分别排除；没有证明首2n列normal。实际minor仍须付最大列J、所有wild/nongenerating/Esplit及arch成本，不能从满秩自动取得small-height determinant。旧裸T5的virtual orthogonality未使用，改用旧det修正U的非比例与四同sphere本征值。
+
+
+## R93 线性列窗已付，principal与全位仍缺
+
+新补篇以同一固定锚证明J=O_ℓ(n)，故最大列本身不再是缺口。两原individual CM点的log矩阵rank2与原principal sum是不同对象；证明前者没有排除两原usual primary同时无限。实际共同minor还须承担原全部分母及arch，不能把第一壳rank项O_ℓ(n²)当成全预算。高度比较的辅助固定cover和isogeny均有固定degree，未以变化degree吸收未知成本。

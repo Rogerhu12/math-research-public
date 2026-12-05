@@ -226,3 +226,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ## R93 — 固定纯wild锚证明两原行真正满秩
 
 [完整证明](results/R93-two-original-rows-and-a-fixed-pure-wild-anchor.md)。预先选择一个大oldsplit且E-nonid锚ℓ，并把四Gaussian方向选为modℓ皆1、至少一个modℓ²非1。原individual CM child非挠使d(uK_d)在该first orbit每点有真非零residue；analytic⊕simple-pole的算子谱严格收敛，变系数有理依赖会使其为meromorphic函数的导数，矛盾。常数依赖用修正旧det-component的T5只证两Ω非比例，再对四共同sphere本征值的非零组合直接作Petersson谱。故1,A137,A219 over k(s)独立，任2n shifted行有非零同一minor；尚未界最大列。两原行共用m维pole space，ordinary双bad全消；不同于加B列。
+
+
+### R93 补篇 — 两原首壳对数秩与同一矩阵的线性列窗
+
+[完整证明](results/R93-supplement-a-linear-common-column-window-for-the-two-original-rows.md)。所有充分大old-split锚的两个原individual CM child对数行有秩二：CM高度发散使每个点对避开一切proper algebraic subgroup，有限Galois轨道和有界torsion给至少五个独立点；本文直接以五点插值、Bézout及乘积公式排除共同一维p进log线。再用R93真非零两列residue和单位confluent Vandermonde，任2n shifted行在0≤j≤(ℓ+4)n+C已满秩。C依固定锚，不宣称首2n列normal，也未给原complete tame和的跨p非零；完整wild/E-split/arch成本仍须付。

@@ -335,3 +335,12 @@ original 88e8f6e97a1317451096e743c43a4064e32a1de6经根/global全文独审。根
 ### 2026-12-05 20:02 UTC — R93 fixed anchor与两原独立
 
 literature修正定本8f55bc75de7c5f6100c8b1dd7baf11fec04e3dbd经根/global全文独审。根逐核ray-congruence选择、analytic⊕residue Banach空间的upper-triangular S及谱半径、d(uK)真正亚纯继续、固定k(s)关系下降和导数零residue。根提出裸T5不当然保old determinant component，global回读R66 da278301和R63 490d1后修正：只以old-torus补det的U证明负两行非比例，再因四norm≡1 mod4·137·219使非零组合是共同sphere本征向量。未使用草稿较强的virtual T5正交。R93只给满秩，未预收线性列窗。
+
+
+### 2026-12-05 20:10 UTC — R93线性窗口全文和primary核验
+
+literature 9ef6e7450bdf78d8ccbf2a145aa55a4d9e72a0ab经根/global独审。根再次全文核五点grid的Γ无proper subgroup交、component translate计数、Bézout、真实det高度O(T^(19/5))与log-line T^4界，以及固定physical residue的Hasse Vandermonde单位逆、factorial至多2n/(ℓ−1)和线性截断。根实际读Saia arXiv2212.12635 Th2.13、已刊CM height Th1.3/split correction及Pazuki0907.1458 Cor1.3(2)，补原文链接和truncated height说明。
+
+20:09 GitHub connector再次报primary rate limit；原public clone路径被回收而/仍可exec。改用no-checkout blob:none partial clone和sparse-index恢复原生同步，不把API失效当作停止理由。
+
+20:10公库恢复成功并实际pull，读5f733d364a0e0159ba8c613188dac0578e6d13c7；根及课题README的blob均未变，已核。
