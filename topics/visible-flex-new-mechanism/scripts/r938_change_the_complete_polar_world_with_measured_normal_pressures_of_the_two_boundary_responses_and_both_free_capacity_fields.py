@@ -30,6 +30,9 @@ class Enriched:
         return (out,np.concatenate((D,B),axis=-1)) if columns else out
 
 
+import r938_follow_the_polarized_shape_derivatives_of_the_capacitary_flux_on_the_complete_registered_shoulder_rim as flux
+
+
 def main():
     cfg,src,out=map(Path,sys.argv[1:4]);op=json.loads(cfg.read_text())['operator'];t0=time.perf_counter_ns();r=op['tube_radius']
     world,_,hard,*_=ring.previous.reconstruct(src,op);metric=world.selected
@@ -93,6 +96,7 @@ def main():
         obj['area_error']=abs(obj['finite_area']/target_area-1.)
         obj['capacity_area']=capacity_area.read(sol)
         obj['angular_area']=mixed.read(sol)
+        obj['rim_fluxes']=flux.reports(sol)
         return obj,sol
     for i,form in enumerate(fitting):
         obj,sol=response(form,c)
@@ -104,7 +108,9 @@ def main():
         W=np.stack([maps.compose(st[0][:,:,j],q,a) for j in range(3)],axis=2)
         sol=form.solve(W);_,se=form.linear(sol,*tf);_,sc=capacity_area.rows(form,sol);_,sa=mixed.linear(form,sol)
         # Include the invariant ratio (last energy row), the two actual Dirichlet sides and the regional angular/radial area.
-        stresses=np.concatenate((se,sc,sa),axis=0)
+        _,sf=flux.linear(sol)
+        # Prioritize the measured k=2 and whole-shoulder capacitary conflict on both independent forms.
+        stresses=np.concatenate((sf,se,sc,sa),axis=0)
         free=(q[0]>world.xh+.002)&(q[0]<.994)&(W[0,:,2]>.508)
         intervals=np.linspace(0,1,13);bins=[(q[0]>=lo)&(q[0]<(hi if hi<1 else hi+1e-12)) for lo,hi in zip(intervals,intervals[1:])]
         N,density,info=local.normal_load(W,stresses,sol['measure'],free,bins)
@@ -130,7 +136,8 @@ def main():
         astress=(sol['inverse']@sol['tangent'])*sol['measure'][:,None,None]/target_area
         moment,ms=capacity_area.rows(form,sol)
         angular_moments,angular_stresses=mixed.linear(form,sol)
-        covectors=np.concatenate((ss,astress[None],ms,angular_stresses),axis=0)
+        flux_values,flux_stresses=flux.linear(sol)
+        covectors=np.concatenate((ss,astress[None],ms,angular_stresses,flux_stresses),axis=0)
         nresponse=len(ss)
         J=np.zeros((len(covectors),len(c)))
         for j in range(0,len(form.ids),64):
@@ -141,7 +148,8 @@ def main():
         return [(6,v,J[:nresponse]),(7,np.array([area-1,1-area]),np.array([J[nresponse],-J[nresponse]])),
                 (8,np.r_[moment,-moment],np.concatenate((J[nresponse+1:nresponse+1+len(moment)],
                     -J[nresponse+1:nresponse+1+len(moment)]),axis=0)),
-                (9,angular_moments,J[nresponse+1+len(moment):])],obj
+                (9,angular_moments,J[nresponse+1+len(moment):nresponse+1+len(moment)+len(angular_moments)]),
+                (10,flux_values,J[nresponse+1+len(moment)+len(angular_moments):])],obj
     def complete(i,st,y,form=None):
         wk=full(st,y,True);form=fitting[i] if form is None else form
         obj,sol=response(form,y,chosen[i])
@@ -240,8 +248,9 @@ def main():
             extra=[v.get('response',b) for v,b in zip(read,baseline_response)]
         return np.r_[components(read),max(0.,max(v['excess'] for v in extra)),max(v['area_error'] for v in extra),
                  max(v['capacity_area']['moment_max'] for v in extra),
-                 max(v['angular_area']['largest_amplitude'] for v in extra)]
-    den=np.maximum(all_components(initial),[.12,.16,.045,.014,.04,.02,.015,.012,.004,.012])
+                 max(v['angular_area']['largest_amplitude'] for v in extra),
+                 max(max(abs(z[t]) for z in (v['rim_fluxes'][0], v['rim_fluxes'][-1]) for t in ('primal','dual')) for v in extra)]
+    den=np.maximum(all_components(initial),[.12,.16,.045,.014,.04,.02,.015,.012,.004,.012,.014])
     rng=np.random.default_rng(197514)
     # Distinct geometric families share one dimensionless objective. The original true quantities
     # are also absolute acceptance guards, including physical geometry, labels and the metric.
@@ -290,6 +299,12 @@ def main():
     angular_delta=(np.asarray(plus['angular_area']['mixed_amplitudes']).ravel()-np.asarray(minus['angular_area']['mixed_amplitudes']).ravel())/(2*eps)
     audit['mixed_area_derivative_error']=float(abs(angular_delta-base_rows[3][2]@y).max())
     audit['mixed_area_direction_change']=float(abs(angular_delta).max())
+    partners={v['pair']:v['partner'] for v in flux.reports(baseD)}
+    fp=flux.reports(ps,partners);fm=flux.reports(ms,partners)
+    vf=lambda x:np.array([abs(x[i][t]) for i in (0,-1) for t in ('primal','dual')])
+    fdelta=(vf(fp)-vf(fm))/(2*eps)
+    audit['fixed_partner_shoulder_flux_error']=float(abs(fdelta-base_rows[4][2]@y).max())
+    audit['fixed_partner_shoulder_flux_change']=float(abs(fdelta).max())
     emit('response_derivative',audit);report['response_derivative']=audit;save()
     extra=[np.array([],int) for _ in sites];trust=.78;stale=0;seen=set()
     for step in range(op['continued_steps']):
@@ -331,6 +346,7 @@ def main():
             if raw[7]>den[7]*1.06:rejected.append('physical_area')
             if raw[8]>den[8]*1.06:rejected.append('physical_capacity_area_moments')
             if raw[9]>den[9]*1.06:rejected.append('angular_capacity_area_moments')
+            if raw[10]>den[10]*1.04:rejected.append('lower_shoulder_capacity_flux')
             # Horizontal star support is a sufficient tube certificate and remains in the objective.
             # Every nonlinear position is charged with its own diameter-driven normal balls.
             if max(v['radius'] for v in R)>1.85:rejected.append('necessary_waist_diameter')
