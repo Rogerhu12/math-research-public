@@ -185,6 +185,8 @@
 
 ## 2026-12-05 13:49 UTC：48个独立材料峰的原位诊断
 
+- [Three native circles exclude thirty integer advances on both compact spindles](results/R939-three-native-circles-on-the-contracted-spindles-exclude-thirty-advances-and-allow-a-smaller-test-of-independent-polar-poses.md) The revised tables include both hemispheres. Eight independent poses at smaller advances did not yield simultaneous marked-amplitude and path/contact margins.
+
 - [Both contracted spindles have new paths excluding a three-sixteenths shoulder advance](results/R939-the-new-short-paths-on-both-contracted-spindles-exclude-the-same-three-sixteenths-shoulder-motion-that-pays-the-waist-amplitude.md) On the same two terminal marks, new conditional 16-edge paths force relative error above .01544955 and .01538138. A .001 neighborhood of their interior initial vertices and of the two terminal positions is still excluded.
 
 - [Two complete spindles fit the diameter required by the three-sixteenths marked waist](results/R939-two-actually-contracted-spindles-fit-the-entire-diameter-required-by-the-certified-three-sixteenths-waist-displacement.md) All 57 free slabs and the complete receivers give $D_0<2.838619$, paying the marked amplitude. The four-grid curvature and rolling-ball failures are separately quantified.
