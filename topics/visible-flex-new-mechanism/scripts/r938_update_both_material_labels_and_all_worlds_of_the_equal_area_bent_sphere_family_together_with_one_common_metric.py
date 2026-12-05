@@ -192,7 +192,7 @@ def sample(p,layout,ends,fine=False):
     # Protect all hard cap joins, central turn transitions and representative high-gradient rates.
     sides=np.r_[.02,p.c,p.c+p.width,p.c+p.width+p.L*chart.EPS*np.array([.18,.53,.92])]
     phases=np.array([.05,.51,.92]) if fine else np.array([.51])
-    sides=np.unique(np.r_[sides,p.c+p.width*((np.arange(4*chart.N)[:,None]+phases[None,:])/(4*chart.N)).ravel()])
+    sides=np.unique(np.r_[sides,p.c+p.width*((np.arange(4*chart.p0.N)[:,None]+phases[None,:])/(4*chart.p0.N)).ravel()])
     u=(np.arange(nu)+phase*.61)*2*np.pi/nu
     Y,U=np.meshgrid(y,u,indexing='ij')
     # Forward map each specified physical s,v exactly to its new material (y,u).
@@ -204,7 +204,7 @@ def sample(p,layout,ends,fine=False):
         P,ps,_,_=chart.bulk(w)
         w-=(w+m*P*np.cos(v)-target)/(1+m*ps*np.cos(v))
     P,ps,_,_=chart.bulk(w)
-    spec=chart.p0.np.clip(w/C,0,1)
+    spec=np.clip(w/C,0,1)
     return Frame(p,np.r_[Y.ravel(),2*np.arcsin(np.sqrt(spec))],np.r_[U.ravel(),v+m*ps*np.sin(v)],ends)
 
 def totals(frames,h,g,r):
