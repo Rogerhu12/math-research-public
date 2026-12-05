@@ -1,0 +1,9 @@
+{
+  "shell_source": "g5t512",
+  "accepted_source": "g5t4096",
+  "low_rule_source_build_s": 1161.5739694549916,
+  "low_rule_source_blocks": 4436,
+  "material_tangent_s": 1724.859129938,
+  "current_contact_s": 22.22170441399976,
+  "accepted_rule_trials_s": 14034.155622806
+}
