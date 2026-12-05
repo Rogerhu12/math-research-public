@@ -75,7 +75,7 @@ class NormalBank:
         self.F=basis(definition['shape_normal_knots'],5,3)
         self.freq=2*np.arange(1+int(definition['shape_normal_modes']))
         self.size=self.F.c.shape[1]*len(self.freq)
-        jet=[]
+        jet=[];gate_values=[];ungated_errors=[]
         for j in range(0,len(q),320):
             sl=slice(j,j+320)
             v=np.stack([tensor(self.B,q[sl],a[sl],f,w)@c for f,w,c in self.raw],axis=2)
@@ -89,8 +89,11 @@ class NormalBank:
                 cross=(np.einsum('ni,ni->n',v[i],v[k])+np.einsum('ni,ni->n',v[0],v[at]))/scalar
                 n[at]=(v[at]-ai[:,None]*v[k]-ak[:,None]*v[i]+(3*ai*ak-cross)[:,None]*v[0])/length[:,None]
             gate=patches.local.polar_gate(W[:,sl],q[sl],hard_end)
+            exact=np.cross(W[2,sl],W[1,sl]);exact/=np.linalg.norm(exact,axis=1)[:,None]
+            gate_values.append(gate[0].copy());ungated_errors.append(np.linalg.norm(n[0]-exact,axis=1))
             jet.append(product(n,gate[:,:,None]))
         self.normal=np.concatenate(jet,axis=1)
+        self.gate_values=np.concatenate(gate_values);self.ungated_normal_error=np.concatenate(ungated_errors)
 
     def scalar(self,ids):
         return tensor(self.F,self.q[ids],self.a[ids],self.freq,np.cos)
@@ -168,7 +171,10 @@ def decompose(sites,forms,clock,labels,normal_banks):
             H+=aj.T@aj;g+=aj.T@(r*sw).ravel()
             weight+=float(mass.sum());base+=float(np.sum(mass[:,None]*r*r));perp+=float(np.sum(mass[:,None]*pr*pr))
         shape_align.append(dict(free_count=free_count,minimum_fitted_normal_dot=min(angles,default=None),
-                                maximum_free_fitted_normal_error=max(errors,default=None)))
+                                maximum_free_fitted_normal_error=max(errors,default=None),
+                                all_held_ungated_normal_max=float(nb.ungated_normal_error.max()),
+                                all_held_ungated_normal_rms=float(np.sqrt(np.mean(nb.ungated_normal_error**2))),
+                                hard_zero_count=int(np.sum(nb.gate_values==0.))))
     def solve(A,v):
         ridge=1e-6*max(1.,float(np.max(np.diag(A))))
         x=np.linalg.solve(A+ridge*np.eye(len(v)),-v)
