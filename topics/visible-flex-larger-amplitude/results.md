@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- **[R1331](results/R1331-an-embedded-full-angle-shoulder-annulus-with-a-continuous-sub-ppm-gram-bound.md)**：同一8bb目标的真实非旋转整周主肩片v∈[.240,.274]，140个参考交片精确有理Gram≤1.136618e−8；139264有向盒给|κ|<3.892038、|X|<1.284622和全局嵌入。两个边圈自由，未付整闭面拼接或全局法管。
+
 - **[R1330](results/R1330-an-opposite-transverse-roll-with-a-certified-thick-one-ppm-collar.md)**：同一8bb内在目标，新增横卷反号后的真实da28闭族自身10×256近极六行全正；全时厚度/宏材料商/像差仍成立，两材料v≥.9971闭带≤8.633e−7、两帽及v≥.998精确。主肩全域仍未付。
 
 - **[R1329](results/R1329-a-compulsory-bend-and-a-constructive-gram-correction-at-the-rolled-axes.md)**：8bb真卷轴的C²精确续接必有二形变化E(h)≥ch²，排C⁴及保持原小片的重参；同一固定g有显式三积分真实线化修正，精确剩DΔXᵀDΔX=O(s⁶)。仅局部扇区；常用宽度首步变坏、四平点及全局收敛未付。
