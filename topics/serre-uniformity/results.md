@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1907：原四 CM 的短系数窗与完整 beta 尾项**：[R1907](results/R1907-original-four-CM-short-window-and-complete-beta-tail.md)：原四CM的同一K_p给无除p的约p/6短窗；固定k₀的绝对常数保留。完整beta有理式与原多项式之间的全部3k−1个尾极已明确，原二挠平移不保持尾零集，不能由完整beta值直接排原双碰撞。
+
 - **R1906：原全型双深反圆分角色与精确分母筛**：[R1906](results/R1906-original-full-type-anticyclotomic-character-and-denominator-support-test.md)：所有原p本位类型及全局指数1/3都给双深反圆分p主角色；p导子恰p^(2h)，实际Tate位惯性恰p^(2h−t_q)，有限虚单位系统精确判环类角色可解。给任意固定有限分母支撑造无限不合格K；但h=1时一个可自由选的辅助q总能修复抽象系统，甚至保任意固定分点层全裂。原实际分母仍是必需输入。
 
 - **R1905：原浅三次整个 Hecke 局部商的精确 CM 指数**：[R1905](results/R1905-original-shallow-cubic-Hecke-localization-and-exact-CM-index.md)：原浅三次剩余 Hecke 极大理想的全部系数共轭均被 Savitt 真惯性类型锁回 V_m；全部泛特征回到原较小 deck，得 W⊗Â_m=Bχ。该极大理想上仅一个全歧三次 p 本位，原无权 CM 商的整个 m 部恰为 R1904 表；s=2 时指定点类的阶准确 p²。其余极大理想及全局指数仍未控制。
