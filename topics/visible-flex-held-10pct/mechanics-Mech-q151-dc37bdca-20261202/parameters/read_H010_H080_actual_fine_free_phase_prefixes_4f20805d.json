@@ -1,0 +1,73 @@
+{
+  "source_programs": {
+    "scripts/read_H080_measured_return135_through_last_original_control_4f20805d.py": "2264335917fdb09a17e535d97bc9ec1424a1c63e188e1b43101bfc5a6c2beb7f",
+    "scripts/amplitude_canonical_F5_recovered_history_4f20805d.py": "529356b3ed08a2215cd08c9008a66357548611e350cc3b8cd39b3ccbdbe304e4",
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  },
+  "cases": [
+    {
+      "label": "H080",
+      "h_mm": 0.8,
+      "run_id": 47544353611,
+      "source_commit": "63343a0f242c6dd29360be8352c9ce5834635694",
+      "original_job_id": 145749536690,
+      "archive_id": 15951937194,
+      "archive_name": "q151-extension-47544353611-1-H080-own-2p5deg-history-from-natural-A-and-complete-step5-candidates",
+      "archive_bytes": 372054917,
+      "archive_sha256": "f9ce47ba96fb115fbebbc097860df49d0411b3ea9c68dd228c81a6d7a796ba88",
+      "request": [
+        "parameters/H080_fine_history_from_own_coarse_fields_4f20805d.json",
+        "7fecf8c498b8ffedfbe32d29f39c2377bd5009d86096064d9a22d9ccb129a3be"
+      ],
+      "execution": [
+        "scripts/amplitude_H080_fine_history_from_own_coarse_fields_4f20805d.py",
+        "bccbb9be1f5c53f3db0aac2b627430c153e83fc637177a426c9d182315aab0ed"
+      ],
+      "job": [
+        "parameters/H080_fine_history_from_own_coarse_fields_4f20805d_job.json",
+        "2d1e7a3e9a3ae1eda63af8ff425c6fbfec60955fca5849e56f79069a7f7b552a"
+      ],
+      "coarse_csv": {
+        "path": "results/runs/47540123776/extension-1-H080-read-original-return135-through-last-measured-control/output/H080_original_measured_phase_history.csv",
+        "ref": "becf18112900407dc903a942f43ade7f3b0e295e",
+        "bytes": 24073
+      },
+      "coarse_status": [
+        "results/runs/47540123776/extension-1-H080-read-original-return135-through-last-measured-control/output/H080_actual_45_to_last_return_status.json",
+        "71cf205a0c33ca2f1904723eb1a13a4eb72c67d7deabb5df39a360dc18ad11e8"
+      ]
+    },
+    {
+      "label": "H010",
+      "h_mm": 0.1,
+      "run_id": 47546457202,
+      "source_commit": "53e5c95ba355985caaa9d2fdabb09c7e46a70b81",
+      "original_job_id": 145756078246,
+      "archive_id": 15950838890,
+      "archive_name": "q151-extension-47546457202-1-H010-own-2p5deg-history-from-natural-A-and-complete-step5-candidates",
+      "archive_bytes": 372259796,
+      "archive_sha256": "dbcfb692b8eae59630e76a3098fc494abaf0fb498de8955b9b44dba4f2acd4b7",
+      "request": [
+        "parameters/H010_fine_history_from_own_coarse_fields_4f20805d.json",
+        "479b8143536de194180c0c75d20c98a5f2ba7184b4ce750bdf7148fe868d1d8c"
+      ],
+      "execution": [
+        "scripts/amplitude_H150_fine_history_from_own_coarse_fields_4f20805d.py",
+        "f669bdd51ee6092525765b76f173c2ade9f89ebdd83c55dcb351f6a08599643f"
+      ],
+      "job": [
+        "parameters/H010_fine_history_from_own_coarse_fields_4f20805d_job.json",
+        "a905fbab6eb6bb046c935457e7c37e062d290fc3bbf798dd7814ded4f3b682ee"
+      ],
+      "coarse_csv": {
+        "path": "results/runs/47543295868/extension-1-H010-read-original-out165-through-last-measured-control/output/H010_original_measured_phase_history.csv",
+        "ref": "dd1b6994bb69e33f3ed9ea525da80129b26f97ce",
+        "bytes": 24766
+      },
+      "coarse_status": [
+        "results/runs/47543295868/extension-1-H010-read-original-out165-through-last-measured-control/output/H010_actual_160_to_last_control.json",
+        "bb72627eee2b77065d7b72c07688b324b984ac4b77484834f57069da68784eb2"
+      ]
+    }
+  ]
+}

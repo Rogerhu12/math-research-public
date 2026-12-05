@@ -1,0 +1,20 @@
+{
+  "name": "H060-half0-saved-884-source-blocks-and-current-natural-border",
+  "script": "amplitude_H060_half0_measured_material_work_and_current_natural_border_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H060_half0_measured_material_work_and_current_natural_border_4f20805d.json",
+    "--plan-sha",
+    "91ef64d484c9decf0cf3bcc9e0ed6028c2358f1f63d8543a74691e802c8c9366",
+    "--minutes",
+    "268",
+    "--max-steps",
+    "80"
+  ]
+}

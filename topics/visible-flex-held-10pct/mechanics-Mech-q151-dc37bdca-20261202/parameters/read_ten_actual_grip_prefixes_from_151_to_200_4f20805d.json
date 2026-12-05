@@ -1,0 +1,143 @@
+{
+  "earlier_bounds": [
+    "results/source_receipts/sixteen_grip_load_bounds_after_four_replayed_chronological_prefixes_4f20805d.json",
+    "6e5736c8dbf7b5b15ddf161f4d1f3090f67533265dfb6c0a6192db92071cc6ae"
+  ],
+  "latest_primary_loop": [
+    "results/contact_H060_fixed_free_215_measured_first_return_through65_4f20805d.json",
+    "67ca571e25e76faee661211d4de9f15e9310f8d6895fcc4c15565d0befb9dde6"
+  ],
+  "download_source_sha256": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+  "cases": [
+    {
+      "label": "H080_soft_free",
+      "case": [
+        0.8,
+        "compliant",
+        "free_yaw"
+      ],
+      "registration": [
+        "parameters/contact_H080_soft_free_205_actual_first_return_4f20805d.json",
+        "e384fdd3e24d2ba1b7d722d05e642e122f74a6e16893218c003e5e83382ae403"
+      ],
+      "accepted_count": 16
+    },
+    {
+      "label": "H080_fixed_sync",
+      "case": [
+        0.8,
+        "fixed",
+        "synchronous"
+      ],
+      "registration": [
+        "parameters/contact_H080_fixed_sync_208_actual_first_return_4f20805d.json",
+        "143c3b54ea645e60bec2a46926d943128ee4954ea5c58044c885ac57e3a1f171"
+      ],
+      "accepted_count": 16
+    },
+    {
+      "label": "H020_soft_free",
+      "case": [
+        0.2,
+        "compliant",
+        "free_yaw"
+      ],
+      "registration": [
+        "parameters/contact_H020_soft_free_208_actual_first_return_4f20805d.json",
+        "4f95405059d6805ddee326b1afbb5c500ccf7bd8a5992188cb2bd0db8209527f"
+      ],
+      "accepted_count": 10
+    },
+    {
+      "label": "H020_fixed_free",
+      "case": [
+        0.2,
+        "fixed",
+        "free_yaw"
+      ],
+      "registration": [
+        "parameters/contact_H020_fixed_free_208_actual_first_return_4f20805d.json",
+        "c13af7624d829e09bac45c2389b59fa0f3298fafae7c1142bf66b9f597ffe195"
+      ],
+      "accepted_count": 9
+    },
+    {
+      "label": "H040_soft_free",
+      "case": [
+        0.4,
+        "compliant",
+        "free_yaw"
+      ],
+      "registration": [
+        "parameters/contact_H040_soft_free_209_actual_first_return_4f20805d.json",
+        "0b3428cb6c8ee234f0b46d1b93b7142cbbc93e897b5decc766ad483a568a00eb"
+      ],
+      "accepted_count": 13
+    },
+    {
+      "label": "H020_fixed_sync",
+      "case": [
+        0.2,
+        "fixed",
+        "synchronous"
+      ],
+      "registration": [
+        "parameters/contact_H020_fixed_sync_209_actual_first_return_4f20805d.json",
+        "970a851db6d8de3a9ec311f1e6796b1d724d6410d5612f3b7f67ad6493736143"
+      ],
+      "accepted_count": 8
+    },
+    {
+      "label": "H040_fixed_sync",
+      "case": [
+        0.4,
+        "fixed",
+        "synchronous"
+      ],
+      "registration": [
+        "parameters/contact_H040_fixed_sync_210_actual_first_return_4f20805d.json",
+        "a15cee50722a971def878fc5b1d5e7a99fda996006b86514303f6909837a280f"
+      ],
+      "accepted_count": 11
+    },
+    {
+      "label": "H040_soft_sync",
+      "case": [
+        0.4,
+        "compliant",
+        "synchronous"
+      ],
+      "registration": [
+        "parameters/contact_H040_soft_sync_211_actual_first_return_4f20805d.json",
+        "8de40370f3ecec6f2144895257b9dd2e9d99dfb3d6ea235cfba81297514aa9a1"
+      ],
+      "accepted_count": 13
+    },
+    {
+      "label": "H060_fixed_sync",
+      "case": [
+        0.6,
+        "fixed",
+        "synchronous"
+      ],
+      "registration": [
+        "parameters/contact_H060_fixed_sync_211_actual_first_return_4f20805d.json",
+        "fb9a7973cde85c6fc8d90c66e6fd666acbb4af68dc79bd98cc79169ec9c8fa08"
+      ],
+      "accepted_count": 14
+    },
+    {
+      "label": "H060_soft_free",
+      "case": [
+        0.6,
+        "compliant",
+        "free_yaw"
+      ],
+      "registration": [
+        "parameters/contact_H060_soft_free_211_actual_first_return_4f20805d.json",
+        "fdff703ba512d6c8810f6a334c5da84bb6f55e207b7915d21898a4a7b0851ef2"
+      ],
+      "accepted_count": 16
+    }
+  ]
+}

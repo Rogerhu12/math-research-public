@@ -1,0 +1,28 @@
+{
+  "name": "contact-H060-soft-sync-actual-75-accepted-through-next-G5-control-to-first-return",
+  "script": "contact_H060_soft_sync_H080_fixed_free_archive_early_G5_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H060_soft_sync_natural_A_first_return_4f20805d.json",
+    "--registration-sha256",
+    "5eb1d735eba0c7154b101fe17baa2d07f65046a0bdb992870668bf48f869eebd",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "parameters/contact_H060_soft_sync_219_actual_first_return_4f20805d.json",
+    "--resume-sha256",
+    "4dafdbca1ba7eb748ccc63c5e4a307133e7f9d62285fd166a411d986b8edf74d"
+  ]
+}

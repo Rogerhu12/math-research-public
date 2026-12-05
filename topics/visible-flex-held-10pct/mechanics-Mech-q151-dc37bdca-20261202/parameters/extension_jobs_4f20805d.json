@@ -1,13 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "227: receive both real H060 outgoing-45 one-hand releases, the H080 return-310 full spectrum and D150/H080 half-field checks; finish only the missing polar-release tangent columns, refine D150 zero/ninety material directions, and render measured data. Read the original60-degree Cartesian constraint rank, the actual H060/30 source stop, and the true4197-direction contact cursor before any conditional continuation.",
+  "purpose": "228: receive159 actual chronological grip load controls and published fold/load PNG metadata; resume the true H060 soft/synchronous75-degree and H080 fixed/free55-degree histories; recover49 already accepted other controls,625 original amplitude fields and ten missing original terminal gradients; recover both actual fine phase histories and the other100 H060 fields; preserve884 completed H060 half-field source blocks and the measured full-curve reference setup; verify actual R43/R44 pulls and retain whole historical logs.",
   "jobs": [
     {
+      "name": "contact-H060-soft-sync-actual-75-accepted-through-next-G5-control-to-first-return",
+      "script": "contact_H060_soft_sync_H080_fixed_free_archive_early_G5_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H060_first_phase_and_chronology_4f20805d.json",
-        "--plan-sha256",
-        "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
+        "--registration",
+        "{task}/parameters/contact_H060_soft_sync_natural_A_first_return_4f20805d.json",
+        "--registration-sha256",
+        "5eb1d735eba0c7154b101fe17baa2d07f65046a0bdb992870668bf48f869eebd",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -16,8 +18,6 @@
         "{out}",
         "--through-index",
         "144",
-        "--release-action",
-        "only",
         "--kernel-cache-mib",
         "-1",
         "--tile-rings",
@@ -25,77 +25,47 @@
         "--minutes",
         "270",
         "--resume",
-        "{task}/parameters/contact_H060_one_release_from_actual_out45_4f20805d.json",
+        "parameters/contact_H060_soft_sync_219_actual_first_return_4f20805d.json",
         "--resume-sha256",
-        "430d76f20bbd266f8bffda89379f171a30909ae8aaaa1b34a21a59a9ded31762",
-        "--release-hand",
-        "polar",
-        "--release-progress",
-        "{task}/parameters/contact_H060_out45_polar_actual_stationary_halfstep480_of4131_4f20805d.json",
-        "--release-progress-sha256",
-        "5fbcf37563c39f775afea96f8b019a1415c68d4e7abc5da2de4aa4e9c8ac5bf5"
-      ],
-      "name": "contact-H060-fixed-free-out45-polar-actual-stationary-halfstep480-of4131",
-      "script": "contact_H060_own_actual45_one_hand_release_checkpoint_4f20805d.py"
+        "4dafdbca1ba7eb748ccc63c5e4a307133e7f9d62285fd166a411d986b8edf74d"
+      ]
     },
     {
+      "name": "contact-H080-fixed-free-actual-55-accepted-through-next-G5-control-to-first-return",
+      "script": "contact_H080_fixed_free_from_measured_G5_candidate_second_search_block_4f20805d.py",
       "args": [
+        "--registration",
+        "{task}/parameters/contact_H080_fixed_free_natural_A_phase633_4f20805d.json",
+        "--registration-sha256",
+        "8414f8dc490ee3c7989962b4d8ec180ab3e7d2dbe2efc78cc4ac45bf9529085f",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/D150_actual_half_fields_at_zero_and_ninety_native_phase_midpoints_4f20805d.json",
-        "--plan-sha",
-        "af2e3ec6e3d6e91cebbdeb68b9b3344d4454b413fe8657aec64b8470a72bf4d6",
-        "--max-steps",
-        "80",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
         "--minutes",
-        "265"
-      ],
-      "name": "D150-own-zero-and-ninety-fixed-half-material-midpoints",
-      "script": "amplitude_D150_actual_half_fields_at_zero_and_ninety_native_phase_midpoints_4f20805d.py"
-    },
-    {
-      "name": "plot-measured-45-and-90-degree-fold-spaces-and-151-accepted-grip-load-bounds",
-      "script": "plot_measured_fold_spaces_and_grip_prefix_bounds_4f20805d.py",
-      "args": [
-        "--out",
-        "{out}",
-        "--registration",
-        "parameters/plot_measured_fold_spaces_and_grip_prefix_bounds_4f20805d.json",
-        "--sha256",
-        "77477366d88e6212d8d9b180ed184b819246904bcb66cfc3c2d0ccd9f221a996"
+        "270",
+        "--resume",
+        "parameters/contact_H080_fixed_free_219_actual_first_return_4f20805d.json",
+        "--resume-sha256",
+        "00a98192420af7edc569a698500e25afb936d5c279697148c8309ac860c52776"
       ]
     },
     {
-      "name": "a60-released-chord-two-true-sources-with-eight-constraint-rank",
-      "script": "a60_released_chord_existing_cartesian_rows_and_eight_control_rank_4f20805d.py",
+      "name": "ten-actual-first-return-load-extensions-151-to-200",
+      "script": "read_ten_actual_grip_prefixes_from_151_to_200_4f20805d.py",
       "args": [
-        "--registration",
-        "parameters/a60_released_chord_two_control_response_at_middle_and_saddle_4f20805d.json",
-        "--sha256",
-        "eb43745f2f53b9412c473671d808ff5676213fcfe8232bdba7892a1766be5645",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--rank-registration",
-        "parameters/a60_released_chord_existing_cartesian_rows_and_eight_control_rank_4f20805d.json",
-        "--rank-sha256",
-        "e6084a1c76601f266db710b47d037dcd4721438e51e4026dfbaf298fc1cc9c93"
-      ]
-    },
-    {
-      "name": "H060-read-original-fixed30-source-cursors-and-stopping-control",
-      "script": "read_H060_first_full_fixed_curve_source_stop_and_actual_arrays_4f20805d.py",
-      "args": [
-        "--registration",
-        "parameters/H060_first_full_fixed_curve_source_stop_and_actual_arrays_4f20805d.json",
-        "--sha256",
-        "9df5b11f50c4d7fe35f40959064b00da77359a1f0e6fe12f5cfe8d3e4f3f5d38",
+        "--plan",
+        "{task}/parameters/read_ten_actual_grip_prefixes_from_151_to_200_4f20805d.json",
+        "--plan-sha256",
+        "10e9bc7f65390889c85bcc34293c888964bbf590f544444966023bc00c854923",
         "--grid-dir",
         "{grid}",
         "--out",
@@ -103,30 +73,84 @@
       ]
     },
     {
+      "name": "H060-half0-saved-884-source-blocks-and-current-natural-border",
+      "script": "amplitude_H060_half0_measured_material_work_and_current_natural_border_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H060_fixed80_two_radii_actual_12_phase_4f20805d.json",
-        "--plan-sha256",
-        "c342725400783daa0c22925e511172ed41be627b42f533f8e92ad9abaf355d37",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--tile-rings",
-        "2",
-        "--kernel-cache-mib",
-        "14000",
+        "--plan",
+        "parameters/H060_half0_measured_material_work_and_current_natural_border_4f20805d.json",
+        "--plan-sha",
+        "91ef64d484c9decf0cf3bcc9e0ed6028c2358f1f63d8543a74691e802c8c9366",
         "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H060_4197_original_4096_trial_cursor_then_physical_continuation_4f20805d.json",
-        "--resume-sha256",
-        "292d3f260eaa89a917e0cd84292693612c35a74771806afb5cea4ba682b9f434"
-      ],
-      "name": "contact-H060-fixed-free80-4197-actual-4096-source-cursor-before-any-continuation",
-      "script": "contact_H060_4197_original_4096_trial_cursor_then_physical_continuation_4f20805d.py"
+        "268",
+        "--max-steps",
+        "80"
+      ]
+    },
+    {
+      "name": "H060-30-fixed-amplitudes-actual-K57-plus-local-correction",
+      "script": "amplitude_H060_fixed30_from_original_K17_to_K57_transfer_and_measured_reference_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H060_fixed30_from_original_K17_to_K57_transfer_and_measured_reference_4f20805d.json",
+        "--plan-sha",
+        "78b10104a22fa5b817a898c77db7b02a3be35734e2434db18113f6c95cd58eac",
+        "--minutes",
+        "268",
+        "--max-steps",
+        "80"
+      ]
+    },
+    {
+      "name": "H010-H080-actual-fine-phase-histories-with-own-coarse-comparisons",
+      "script": "read_H010_H080_actual_fine_free_phase_prefixes_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H010_H080_actual_fine_free_phase_prefixes_4f20805d.json",
+        "--plan-sha",
+        "17b20e99c1a5223748f53572bcc2d95a6bc01075df309035ba19d46125254ca1",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "H080-D060-read-ten-original-zero-endpoint-G5-vectors-at-their-own-field-hashes",
+      "script": "read_H080_D060_ten_existing_terminal_source_gradients_4f20805d.py",
+      "args": [
+        "--plan",
+        "parameters/read_H080_D060_ten_existing_terminal_source_gradients_4f20805d.json",
+        "--sha256",
+        "f20f43b8ebf57bce6cde7da6b90ecb7f668d0f277580aaad108c58f1b0e46471",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "H060-read-four-remaining-fixed-curves-100-original-fields-and-source-banks",
+      "script": "read_H060_four_remaining_fixed_curves_original_fields_and_source_banks_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/H060_four_remaining_fixed_curves_original_fields_and_source_banks_4f20805d.json",
+        "--plan-sha",
+        "491d451ceb2106061c45c19d56b2799398fd261849c82d43c1e159a949ca8e81",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
     }
   ]
 }

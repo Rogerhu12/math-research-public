@@ -1,0 +1,14 @@
+{
+  "name": "ten-actual-first-return-load-extensions-151-to-200",
+  "script": "read_ten_actual_grip_prefixes_from_151_to_200_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_ten_actual_grip_prefixes_from_151_to_200_4f20805d.json",
+    "--plan-sha256",
+    "10e9bc7f65390889c85bcc34293c888964bbf590f544444966023bc00c854923",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

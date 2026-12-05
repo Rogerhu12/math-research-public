@@ -1,0 +1,156 @@
+{
+  "cases": [
+    {
+      "case": "H060_soft_sync",
+      "thickness_mm": 0.6,
+      "waist": "compliant",
+      "lower_pole": "synchronous"
+    },
+    {
+      "case": "H080_fixed_free",
+      "thickness_mm": 0.8,
+      "waist": "fixed",
+      "lower_pole": "free_yaw"
+    }
+  ],
+  "sources": {
+    "bounds148": {
+      "path": "results/source_receipts/sixteen_grip_load_bounds_after_four_replayed_chronological_prefixes_4f20805d.json",
+      "publication": "7292920f73fff8b9999dbd0751e2939a747d70af",
+      "bytes": 35911,
+      "sha256": "6e5736c8dbf7b5b15ddf161f4d1f3090f67533265dfb6c0a6192db92071cc6ae"
+    },
+    "primary65": {
+      "path": "results/contact_H060_fixed_free_215_measured_first_return_through65_4f20805d.json",
+      "publication": "58f1807871413f0bac35ee20f4f02636cfea8d33",
+      "bytes": 29757,
+      "sha256": "67ca571e25e76faee661211d4de9f15e9310f8d6895fcc4c15565d0befb9dde6"
+    },
+    "H060_soft_sync/continuation": {
+      "path": "parameters/contact_H060_soft_sync_219_actual_first_return_4f20805d.json",
+      "publication": "96ded348c4a3a6312fc9638e27afe6928493ba30",
+      "bytes": 10294,
+      "sha256": "4dafdbca1ba7eb748ccc63c5e4a307133e7f9d62285fd166a411d986b8edf74d"
+    },
+    "H060_soft_sync/manifest": {
+      "path": "results/runs/47553641714/extension-1-contact-H060-soft-sync-actual-40-and-next-field-to-first-return/run.json",
+      "publication": "09a9d51b154171734ebaa7bb8503037b9d5c6e83",
+      "bytes": 38579,
+      "sha256": "bdd496483108338ff303efbee1490113cca9131d3539368de1a17b574cc1d718"
+    },
+    "H060_soft_sync/pointer": {
+      "path": "results/runs/47553641714/extension-1-contact-H060-soft-sync-actual-40-and-next-field-to-first-return/output/source_path_progress.json",
+      "publication": "09a9d51b154171734ebaa7bb8503037b9d5c6e83",
+      "bytes": 19761,
+      "sha256": "73f7bfc875cffe329cd0e3e75a1f13d6de769f59a79d75c967268231954d0373"
+    },
+    "H060_soft_sync/source_step_009.json": {
+      "path": "results/runs/47553641714/extension-1-contact-H060-soft-sync-actual-40-and-next-field-to-first-return/output/source_step_009.json",
+      "publication": "09a9d51b154171734ebaa7bb8503037b9d5c6e83",
+      "bytes": 4820,
+      "sha256": "6f585b7b16d49a0d79ee0f89eee69da2d63557a628b0b4acd05d643961679ba2"
+    },
+    "H060_soft_sync/physical_009.json": {
+      "path": "results/runs/47553641714/extension-1-contact-H060-soft-sync-actual-40-and-next-field-to-first-return/output/physical_009.json",
+      "publication": "09a9d51b154171734ebaa7bb8503037b9d5c6e83",
+      "bytes": 18003,
+      "sha256": "04c0060515b7db1446397b464b8201ddd5a3d8261c07a3d860e5592ca81cfc4e"
+    },
+    "H060_soft_sync/source_step_010.json": {
+      "path": "results/runs/47553641714/extension-1-contact-H060-soft-sync-actual-40-and-next-field-to-first-return/output/source_step_010.json",
+      "publication": "09a9d51b154171734ebaa7bb8503037b9d5c6e83",
+      "bytes": 4606,
+      "sha256": "d9b573f037b2308fbd3329148d1cf27f2e32008a6d2a73bfa8420ab71dc26e4d"
+    },
+    "H060_soft_sync/physical_010.json": {
+      "path": "results/runs/47553641714/extension-1-contact-H060-soft-sync-actual-40-and-next-field-to-first-return/output/physical_010.json",
+      "publication": "09a9d51b154171734ebaa7bb8503037b9d5c6e83",
+      "bytes": 18010,
+      "sha256": "186c7a6ea38bb36dc96538e7deffe7dd9d57d556300141082cc129f252107ff8"
+    },
+    "H060_soft_sync/source_step_011.json": {
+      "path": "results/runs/47553641714/extension-1-contact-H060-soft-sync-actual-40-and-next-field-to-first-return/output/source_step_011.json",
+      "publication": "09a9d51b154171734ebaa7bb8503037b9d5c6e83",
+      "bytes": 4603,
+      "sha256": "3e8169c106cca9286e9ae9af81e252122ea9ec91448dc7115a79c1645ac3a51c"
+    },
+    "H060_soft_sync/physical_011.json": {
+      "path": "results/runs/47553641714/extension-1-contact-H060-soft-sync-actual-40-and-next-field-to-first-return/output/physical_011.json",
+      "publication": "09a9d51b154171734ebaa7bb8503037b9d5c6e83",
+      "bytes": 17909,
+      "sha256": "dee35c97de8be54d74a7c1650fb3013ab967484ef386def81c8d1fa2edbcf497"
+    },
+    "H060_soft_sync/source_step_012.json": {
+      "path": "results/runs/47553641714/extension-1-contact-H060-soft-sync-actual-40-and-next-field-to-first-return/output/source_step_012.json",
+      "publication": "09a9d51b154171734ebaa7bb8503037b9d5c6e83",
+      "bytes": 4619,
+      "sha256": "fd5e639ceaf23af2fd32482eb9b98088b41562f1dba2badb6371276fcd7810ea"
+    },
+    "H060_soft_sync/physical_012.json": {
+      "path": "results/runs/47553641714/extension-1-contact-H060-soft-sync-actual-40-and-next-field-to-first-return/output/physical_012.json",
+      "publication": "09a9d51b154171734ebaa7bb8503037b9d5c6e83",
+      "bytes": 17951,
+      "sha256": "4f6cbff453db87a9f90857c37b1bff74dec2570c915fbca1d3dabbe2af954e01"
+    },
+    "H060_soft_sync/source_step_013.json": {
+      "path": "results/runs/47553641714/extension-1-contact-H060-soft-sync-actual-40-and-next-field-to-first-return/output/source_step_013.json",
+      "publication": "09a9d51b154171734ebaa7bb8503037b9d5c6e83",
+      "bytes": 4604,
+      "sha256": "34e4d08c24ff73f7b8d2bda92674535e2a6cfce60e87c403e66d2c53471ebead"
+    },
+    "H060_soft_sync/physical_013.json": {
+      "path": "results/runs/47553641714/extension-1-contact-H060-soft-sync-actual-40-and-next-field-to-first-return/output/physical_013.json",
+      "publication": "09a9d51b154171734ebaa7bb8503037b9d5c6e83",
+      "bytes": 18058,
+      "sha256": "cfec9880b5c88da5e9dc8a32b6330dbffeca16b58db5c5c338431092faaef389"
+    },
+    "H060_soft_sync/source_step_014.json": {
+      "path": "results/runs/47553641714/extension-1-contact-H060-soft-sync-actual-40-and-next-field-to-first-return/output/source_step_014.json",
+      "publication": "09a9d51b154171734ebaa7bb8503037b9d5c6e83",
+      "bytes": 4601,
+      "sha256": "7403792c1ac0dc2c55b85b7b8d08e3f144fa6d05ed84277e5e1b8e2b21a789c3"
+    },
+    "H060_soft_sync/physical_014.json": {
+      "path": "results/runs/47553641714/extension-1-contact-H060-soft-sync-actual-40-and-next-field-to-first-return/output/physical_014.json",
+      "publication": "09a9d51b154171734ebaa7bb8503037b9d5c6e83",
+      "bytes": 18023,
+      "sha256": "cac93ccf1bb1a0ff7aa4c7acf4559f8aaa860e4f8330d94d4c3b5f9262d721a0"
+    },
+    "H060_soft_sync/source_step_015.json": {
+      "path": "results/runs/47553641714/extension-1-contact-H060-soft-sync-actual-40-and-next-field-to-first-return/output/source_step_015.json",
+      "publication": "09a9d51b154171734ebaa7bb8503037b9d5c6e83",
+      "bytes": 4610,
+      "sha256": "4806da69d2e98419f879a3b54b7a63483154b03e67ec6604a058f926da80fee0"
+    },
+    "H060_soft_sync/physical_015.json": {
+      "path": "results/runs/47553641714/extension-1-contact-H060-soft-sync-actual-40-and-next-field-to-first-return/output/physical_015.json",
+      "publication": "09a9d51b154171734ebaa7bb8503037b9d5c6e83",
+      "bytes": 18153,
+      "sha256": "8e1cba7b5100112a05235cc91e5a88ec8054bb9d43b8c5f1cda56e4f53156fb9"
+    },
+    "H080_fixed_free/continuation": {
+      "path": "parameters/contact_H080_fixed_free_219_actual_first_return_4f20805d.json",
+      "publication": "96ded348c4a3a6312fc9638e27afe6928493ba30",
+      "bytes": 9898,
+      "sha256": "00a98192420af7edc569a698500e25afb936d5c279697148c8309ac860c52776"
+    },
+    "H080_fixed_free/manifest": {
+      "path": "results/runs/47553641714/extension-1-contact-H080-fixed-free-actual-50-and-next-field-to-first-return/run.json",
+      "publication": "402b60b27787c4ead23a4d04fefc52e214632473",
+      "bytes": 22826,
+      "sha256": "5d4144f179909de433701741a97c0622f4d2a236a72b310f1c78d3dca7e206cf"
+    },
+    "H080_fixed_free/pointer": {
+      "path": "results/runs/47553641714/extension-1-contact-H080-fixed-free-actual-50-and-next-field-to-first-return/output/source_path_progress.json",
+      "publication": "402b60b27787c4ead23a4d04fefc52e214632473",
+      "bytes": 15902,
+      "sha256": "6063dd70fea44bebd4aabcdd83a62de007497575314f08f34af2963f49f96349"
+    },
+    "H080_fixed_free/source_step_011.json": {
+      "path": "results/runs/47553641714/extension-1-contact-H080-fixed-free-actual-50-and-next-field-to-first-return/output/source_step_011.json",
+      "publication": "402b60b27787c4ead23a4d04fefc52e214632473",
+      "bytes": 4742,
+      "sha256": "01bbb1a33fbec37d39959a06ff246d9776b761740a0e6c8ac8a69323738f68b4"
+    }
+  }
+}
