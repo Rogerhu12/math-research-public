@@ -98,7 +98,7 @@ b9a0939d2f311f3147f9b5125a851acb6f289572,
 
 **当前主态0280**：0280b060a24e08457ed1b9dcb129e7791fa39b459c2550345577cced77e84c0a，保持正式3675完整P及原58e肩。[R1320](results/R1320-a-certified-cartesian-descendant-of-the-fixed-3675-chart.md)新190+190全核付2.56921<D<2.56925、reach≥.256926；原P的956×256 det>.6384562889，强C²全族δmat>.51840466>.20177D、δE>0。真实47479330098/job145546267236/art15915213652两接受，独立两网.00386436642/.00387015337；**整域1e−6、固定输入原容差精化与最终网格未解**。下一链明确固定[完整g⁺](notes/2026-12-05-c9e73f4a-marked-target.md)，旧bare帽证明不改名；[R1318](results/R1318-a-certified-axial-successor-with-one-fixed-metric.md)保完整3675及本地c92f各自身份。
 
-[R1316](results/R1316-certified-wide-2396-shoulder-and-global-material-motion.md)保2396本身全管/P；47467668839六接受完整实返见[transport](notes/2026-12-05-c9e73f4a-fixed-metric-transport.md)。[R1315](results/R1315-repaired-normal-tube-and-global-material-chart.md)属较早7e1态，其正式47471877628/job145522124967/art15911528944 success已全收。58e帽缘K斜率−27.8338，不触发R1306正斜率前提。[R1317](results/R1317-exact-positive-widened-shoulder-radius.md)只付备用规范半径的精确C²接缝与全肩正性，未付空间实现，不更换58e。
+[R1316](results/R1316-certified-wide-2396-shoulder-and-global-material-motion.md)保2396全管/P及[完整transport](notes/2026-12-05-c9e73f4a-fixed-metric-transport.md)；[R1315](results/R1315-repaired-normal-tube-and-global-material-chart.md)保7e1及正式全回执。[R1317](results/R1317-exact-positive-widened-shoulder-radius.md)只付备用半径正性/C²，不更换58e；58e帽缘K斜率−27.8338，不触发R1306。
 
 ## 正在解决
 
@@ -110,19 +110,17 @@ b9a0939d2f311f3147f9b5125a851acb6f289572,
 
 ## 既有证明与完整责任
 
-R1311付原2228宏材料商/像差/厚度，R1312付正宽真Γ柱，R1313付真两端矩下Gauss残量到闭Cartesian肩的转移，R1314付真rolled帽有符号端值及椭圆面积缺额>.22438；各自范围、证明、输入与未付条件见[results](results.md)。这些结论不代替当前同一世界的共同g精化。
+R1311–1314的原宏商/厚度、精确柱、Gauss空间转移和真帽端值见[results](results.md)；各自对象/条件独立，不抵当前共同g精化。
 
 此前R1292–1310、慢势/bf5e/全谱Gauss/Bonnet、exchange/Hamiltonian/mobile及所有旧失败/未知的完整责任仍由[原接手H](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[全几何前H](https://github.com/Rogerhu12/math-research-public/blob/dc54b9f818fa228955091f3148e940149e78514d/topics/visible-flex-larger-amplitude/HANDOFF.md)、[近期完整H](https://github.com/Rogerhu12/math-research-public/blob/28073537d908bf87be980322532bf77ad2a09fec/topics/visible-flex-larger-amplitude/HANDOFF.md)及所链notes保全。[open](open.md)、[GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)全部未决有效，不删除任务。
 
 ## 同步补记
 
-真pull/rebase的全部规则读号留上方；03:55 UTC CLI推R1317至b81a25468b5f166fa91960a3bfebebeeaf00773a，NFF已真实rebase，两README无差异。04:00后又offline；按根8/17 expected-head普通API保存，不计pull，恢复继续真pull/rebase。
+真pull/rebase的全部规则读号留上方；03:55 UTC CLI推R1317至b81a25468b5f166fa91960a3bfebebeeaf00773a，NFF已真实rebase，两README无差异。04:00后offline；04:52恢复探针仍502。按根8/17 expected-head普通API保存，不计pull，恢复立即补真pull/rebase。
 
-题<200000000B、H<10000B，生成数据仅Actions工件。容量整理详log；run48及run49各十中间报告普通移出main，完整源/参数/末态/历史SHA与重算命令见[run48清单](notes/2026-12-05-c9e73f4a-retired-run48-intermediate-outputs.md)及[run49清单](notes/2026-12-05-c9e73f4a-retired-run49-intermediate-outputs.md)。不改写旧提交。
+题<200000000B、H<10000B，生成数据仅Actions工件。容量整理详log；run46/48/49各十中间报告普通移出main，完整源/参数/末态/历史SHA与重算见[46](notes/2026-12-05-c9e73f4a-retired-run46-intermediate-outputs.md)、[48](notes/2026-12-05-c9e73f4a-retired-run48-intermediate-outputs.md)、[49](notes/2026-12-05-c9e73f4a-retired-run49-intermediate-outputs.md)。不改写旧提交。
 
 
-API读号（非pull，两README无变）：717ca4500a81d35c93052f0028710c3e16f31568、806a8a2cfdcc9d9d761b727efc17637a2b38b030、786958187092fa81543c4acf8b81fbd9e3d51929、de05e3114664b763efdd1bd18f78073d5e9f8309、5c0494706d3f86e13732e5a580c6aacbc3fb4a45、4fc1ad62dc33f3145477aeb8b69655ed7f62f18b、2d22bfa654e4f16f8198e7baa9d295d1a6691580、89ec9aeb161e5d971a0830d0badd80fbf1c5ce6a、6ce0ff66c2ef5c7af1f5575436ac4c558ab352c1、3c0cb3d3c41b89249a0d208eaa6c757aae2b2471、95505fc51f3e2731692fede82bd52dee85e8582e、ddf5b295beb1bc8f5c6eb930c12eea7e0513cc07、b1d9cd65b201fad01dac14056123504b5d9caec2、6ce80b96a0dece4c06fe66586f337a3486f33b0f。
+API读号（非pull，两README无变）：717ca4500a81d35c93052f0028710c3e16f31568、806a8a2cfdcc9d9d761b727efc17637a2b38b030、786958187092fa81543c4acf8b81fbd9e3d51929、de05e3114664b763efdd1bd18f78073d5e9f8309、5c0494706d3f86e13732e5a580c6aacbc3fb4a45、4fc1ad62dc33f3145477aeb8b69655ed7f62f18b、2d22bfa654e4f16f8198e7baa9d295d1a6691580、89ec9aeb161e5d971a0830d0badd80fbf1c5ce6a、6ce0ff66c2ef5c7af1f5575436ac4c558ab352c1、3c0cb3d3c41b89249a0d208eaa6c757aae2b2471、95505fc51f3e2731692fede82bd52dee85e8582e、ddf5b295beb1bc8f5c6eb930c12eea7e0513cc07、b1d9cd65b201fad01dac14056123504b5d9caec2、6ce80b96a0dece4c06fe66586f337a3486f33b0f、cf8f92889d5a368938d7f78b44f350abb10b1c8a、78a0896d171c0dc72346763576e6c032de3228f0。
 
-API只读同步（非pull），两README未变：cf8f92889d5a368938d7f78b44f350abb10b1c8a。
-
-API只读同步（非pull），两README未变：78a0896d171c0dc72346763576e6c032de3228f0。
+API只读同步（非pull），两README未变：7a6da9397c5e0ff9d2a3edcedaa7d16bf952cde7。
