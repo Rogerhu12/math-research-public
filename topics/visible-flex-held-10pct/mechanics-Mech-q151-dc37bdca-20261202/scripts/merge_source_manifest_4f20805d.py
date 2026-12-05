@@ -174,6 +174,8 @@ RECEIPTS = (
      ('batch92_measured_canonical_phase_histories', 'batch92_measured_source_stationarity_and_material_enrichments')),
     ('extension_progress99_phase_space_comparison_and_common_roots_4f20805d.json', '2f666ade4b6d4351d0b3943d032d91d7aaf14ec060030b2f9d55980664f5c702',
      ('batch93_actual_same_control_phase_comparison', 'batch93_wider_meridian_and_two_measured_parents')),
+    ("extension_measured_returns_and_batch154_155_manifest_4f20805d.json", "9333757c7f0ebd5edd72d5086318518b07ebbf0ee7a55e6223238b0eeff7b53c",
+     ("measured_return295_and_h005_with_batch154_155_requests",)),
 )
 
 
