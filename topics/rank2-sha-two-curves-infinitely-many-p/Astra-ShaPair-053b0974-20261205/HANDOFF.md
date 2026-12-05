@@ -35,7 +35,7 @@
 - R46跨nongenerating b的饱和native整组合：余维≤wild+r(τ(p−1)−1)+max(0,r−ord M)，全部译元同系数。r2 simple zero只多一个principal条件。
 - R44正矩阵整行：以原 $a_{d,n}/\sqrt d\in\mathbf Q$ 的整前缀坐标平方和作对角，固定正Bezout阵同一非零det在两原bad下有一整行 $p^8$；通常保证仅 $p^4$。当前每窗收益O(N)、成本O(N²logN)，尚无净矛盾。
 
-- R46精确原生子式：原principal defect为同一centered profile乘 $M'(0)$；若非零且估值v，在 $k=(p-1)p^e>4L,e+1>v$ 的原行 $k-2i$ 上，真实det估值为 $-(L+1)(e+1-v)-\sum_i v_p((k-2i)!)-\sum_jv_p((2j)!)$。exact zero则所有这些原生列整；各p记录行不同，尚须共同全局外幂。
+- R46原principal defect同一profile乘M′，exact native record minors及共同全窗理想已证，剩余全位预算见results/open。
 
 - R46共同全窗理想：全部maximal minors的正分数理想g_H统一各p行选择，给整数值测试的实际估值界；$2L=(p-1)p^e$ 可用完整leading Hankel方阵。$b\equiv3\pmod{233^2}$、$L=116\cdot233^e,e\ge1$ 两原方阵均非零，233估值完全明确。引新7c4会R1，不重复其单系数阶梯。
 
@@ -53,6 +53,9 @@
 
 - R53逐位整比较给受控q全部order-p负Gaussian donor的λ∞ Selmer=0，已刊BT2026 Th3.1给各真L(1)非零。正侧socle仍1+dim通常Sha[p]；正角L′、投影宽度与Γ未付。
 
+
+- R54双标负支整Selmer=F/O；BT2020 GL2-type rank1逆给所有负混合角L′非零及该ABV coefficient-Sha=0。指定κ_qr未识别；若正MW两行独立，其双标socle恰原Sha[p]。
+
 - R52固定惯素池的相容HNF与整syzygy付全球原像；无条件canonical entire R保每个原矩形理想，coeff≤√2 gcd(w_i³,w_j²)。有限S饱和指数log O_S(N)。仍须同类R无限支持，completion列不可当代数列。
 
 ## 当前路线与未付处
@@ -65,7 +68,7 @@
 
 09:34–09:38 UTC终端恢复，旧cwd已消失；在同路径重新depth1/tree:0部分克隆两库并真实pull main成功。公根/题面/私根blob均未变。此前终端502期间API CAS不记作pull。09:54 UTC环境再次reconnecting，终端收尾报告network approval取消；远端核R46精确子式已推、全窗补篇未推，按根8/17改fresh-head CAS保存。恢复后不重推旧R7或11f18dcc补篇。10:39及11:04重试仍502；两库API核规则未变，不记作pull。
 
-- public_read_commit: 8c7bbe57794aef138ed344acd509a9fde172792f
+- public_read_commit: 1b75d433d513cf16697484230336231f0dded92c
 - private_read_commit: 5edb72d8a36700aa1a26cc6d6782abcc0e30f416
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

@@ -266,3 +266,8 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 ## R53：受控同q上全部order-p负donor的真非消失
 
 完整证明：[全负Gaussian donor](results/R53-all-order-p-negative-gaussian-donors-on-the-controlled-packet.md)。将私834 R168 strict-kernel逐位转移到真实E137/E219：旧2,3,73,137、外负扭坏素、p connected与q transverse条件全部保整。每个order-p Gaussian角的负离散Selmer整个为0；已发表Burungale–Tian2026 Th3.1（根已亲读）遂给每个实际负中心L值非零，允许λ完全分歧及ray class含p。同一正侧socle恰1+dim通常Sha_d[p]，不删原余商。结合R51固定负点池，这在无限study p、同受控q同时供两原负输入。仍欠正角导数/原整宽度/横向Γ；没有以辅助twist的已证有限充当本题完成。
+
+
+## R54：两个标记的负支全部混合角恰rank1
+
+完整证明：[双标负支](results/R54-the-double-marked-negative-branch-at-all-mixed-order-p-angles.md)。在R53活动q之外添另一惰r，single-mark负socle=0使double-mark残群注入r的1维transverse。真实Gauss根号为−，BT2026 rank0逆否给非零rational Selmer，故整W-Selmer恰F/O、两标皆活动时两处残local都非零。根亲读BT2020 Invent220 Th4.4全部GL2-type范围，得到每个实际混合χ_qχ_r负L′非零、该ABV rank1全Sha有限且选定coefficient-primary为0；任意两标可同取R51受控packet。原正侧若两已知MW行独立，double-mark残Selmer准确就是原Sha[p]；没有借负支去掉它。真正κ_qr生产者/指定外J下的正even中心值仍待比较。

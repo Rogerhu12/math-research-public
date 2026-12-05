@@ -76,3 +76,6 @@ R51负点池补篇已在同一q补各原曲线一个固定rank1负扭的非零�
 
 
 R53已将O7末尾的负donor转移付清：每个所选order-p Gaussian χ，完整离散λ∞ Selmer=0，BT2026 Th3.1给其实际负中心L非零。正侧λ socle仍为1+dim Sha(E_d/Q)[p]。当前必须支付的是正角L′/正点第一相关λ宽度或原横向Γ的非消失；不再把负中心值留作未知oracle。
+
+
+R54已给同受控packet任意两标的全部负混合角L′非零，整W-Selmer=F/O且相应ABV的coefficient-Sha=0。原κ_qr仍是指定几何生产者，不能以这个新rank1群任取generator替代。若正MW两局部行独立，新正侧socle恰原Sha[p]；因此原余商仍清楚可见。下一步寻原两标生产者非零的实际比较，不重复已付负支。

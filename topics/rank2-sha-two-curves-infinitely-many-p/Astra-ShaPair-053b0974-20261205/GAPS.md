@@ -444,3 +444,6 @@ R51负点池把同q的真实rank1 donor局部输入付清：不同负扭在同�
 
 
 R53全局检查确实缩短一项：负rank1通常strict kernel已经通过每个实际旧/新局部条件转到全部order-p负Gaussian donor，再由已刊CM rank0 converse证中心值非零；无预设负L-value。原positive socle精确保1+dim Sha[p]，所以原rank2余商和Γ没有被消去。薄q的正导数、prime-to-p投影及λ宽度仍是准确缺口。
+
+
+R54又支付一项真实负支：从single-mark全零及double-mark根号−推整Selmer F/O，经已刊CM GL2-type rank1 converse得到所有负混合角简单零。唯一残class在新增prime真非零，但未识别为原κ_qr。双标正分支在两known MW row独立时严格等于原Sha[p]，显示缺口仍是原几何生产者/正even因子，而非负角未非零。
