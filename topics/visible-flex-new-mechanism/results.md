@@ -12,6 +12,8 @@
 
 ## 新增结论
 
+- [Two signed physical turns exclude the lowered wide pose](results/R939-both-physical-curvature-signs-bound-every-upward-weak-mirror-and-exclude-the-lowered-wide-pole-even-with-a-free-two-dimensional-metric.md) Directed width and turn bounds give $H_1<1.186966$ for $H_0=1.30$ and quantify four newly translated initial disks.
+
 - [Finite sharp-curvature, area and ball changes on the lowered-pole family](results/R939-the-coupled-sharp-curvature-and-area-correction-improves-four-intermediate-surfaces-while-the-terminal-contact-persists.md) Four intermediate surfaces changed. All five trial amplitudes retain the original terminal peak and external contact.
 
 - [曲率与两种法球约束下的真实一步、全端界](results/R939-a-curvature-constrained-normal-and-material-step-improves-the-single-induced-metric-and-preserves-the-certified-endpoint-clearance.md)；[原两混合口全τ正宽证](results/R939-two-directed-all-time-collar-strips-extend-the-curvature-certificate-beyond-the-true-spindle-rims.md)与[五帧仿射流负读](notes/2026-12-05-47504504519-expanding-affine-trajectories-have-negative-support-on-five-retained-spindle-frames.md)分别适用于较早的474956实体。
