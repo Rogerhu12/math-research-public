@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- **[R1335](results/R1335-a-two-boundary-gauss-codazzi-solve-with-certified-physical-annulus.md)**：真61列双边Gauss–Codazzi与单标量全SE(3)周期产生同8bb的完整C²嵌入肩环带；139精确交片Gram≤5.298473e−7、139264有向几何盒通过。两物理边界仍自由，宽区曲率曾超限；完整生成/重建源独立提供。
+
 - **[R1334](results/R1334-two-coupled-original-returns-on-the-enlarged-bf5e-mother.md)**：原K48 Lobatto肩/626帽在公开8725共用新曲线实回，G=.320334764、49原端峰下降，两帽端与全域谱1.75e−7改善；六肩几何接口反而全增，闭接缝与宏20%未付。原run/工件/精确字段身份齐备，strict负支拒绝。
 
 - **[R1333](results/R1333-the-da28-core-preserves-a-sixty-five-ppm-whole-area-excess.md)**：R1328/R1330真实da28 core独立全256角积分给全闭半面积>8.612849928819，对同8bb及任意材料图误差>65.62ppm；包括同物面的68c材料后继。与R1332共同要求实际改变主肩空间，不能用纯重参数完成。
