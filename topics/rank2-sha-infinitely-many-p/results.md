@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1164（已证明）**　[首个固定低权的实际 Katz 值与指定素位两位门](results/R1164-the-first-fixed-low-weight-katz-value-and-its-marked-prime.md)。两条固定秩二曲线在密度一分裂素数上，原principal反圆分权二位移及全部忠实权六中心值非零。完整插值给 $v_pF^-((1+p)^2-1)=2+v_\mathfrak pD$；whole失败迫指定 $v_\mathfrak pD\ge2$，并未从复非零推出低估值。
+
 - **R1163（已证明）**　[所有移动好素数在同一 Toda 多项式上的完整内容](results/R1163-the-total-content-from-all-moving-good-primes.md)。全部好惰性素数 $q\ge5$（除17）均有精确内容公式；统一求和为 $N(N-1)C_{\mathcal I}+\frac23\zeta(1/2)N^{3/2}+o(N^{3/2})$。普通7、13的内容也精确支付，未将系数公因子当指定中央值的全部整除。
 
 - **R1162（已证明）**　[17 处的有限饱和见证与无穷阶精确增长率](results/R1162-the-charge-prime-saturation-at-arbitrarily-large-orders.md)。同一单位模型有全阶下界 $c_N\ge2\sum_{i<N}L(i)$，且在 $N=N_0\,289^a$ 上精确取等；$17\le N_0\le289$ 来自原 seed 的微分阶。由保全部高位项的实际核消元得 $\liminf c_N/N^2=17/288$，不依赖预先计算的见证。

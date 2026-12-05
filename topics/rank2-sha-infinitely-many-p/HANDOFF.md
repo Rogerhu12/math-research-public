@@ -27,9 +27,11 @@ R295/R297原entire $S=\sigma^{34}x^2P_4(x^3)$、$P_4(X)=(X+17)(X-136)(X^2-68X/7+
 - R1155真实忠实模符号一次矩与完整二次权整数提升均方；R1156所有大研究p上的固定Manin前段非零供应。完整尾项相消及模n原余数非零仍待证。
 - R1157同一非零约分后分子 $B_n=[z^{6n}]S/[z^{6n}]H_3$ 同保split/inert原门；保底和真坏各贡献 $(6+o(1))N\log N$，原分子高度节省尚欠。
 
+- [R1164](results/R1164-the-first-fixed-low-weight-katz-value-and-its-marked-prime.md)：实际权六忠实首矩给密度一的复非零；原Katz插值Gauss赋值精确，$vF^-(t_2)=2+vD$。原whole失败仍只迫具名素位 $vD\ge2$；相邻共轭素位不重复计收益。
+
 ## 当前接续
 
-global：固定扭点平移的实际Jacobi参考、同一有限数域里的两标记未稳定字与全section整除。arithmetic：实际低权Katz指定素位、权二负号邻曲的通常Selmer反射、固定E137的真正Heegner指定特征primitive。projective：原S的16个coherent轨与固定代数转置、原principal中央精度。待审完整稿R1164/R1165/R1166/R1167/R1168/R1169均不得先冒称主目标或证明已发表；逐条根审后即推。
+global：固定扭点平移的实际Jacobi参考、同一有限数域里的两标记未稳定字与全section整除。arithmetic：实际低权Katz指定素位、权二负号邻曲的通常Selmer反射、固定E137的真正Heegner指定特征primitive。projective：原S的16个coherent轨与固定代数转置、原principal中央精度。待审完整稿R1165/R1166/R1167/R1168/R1169均不得先冒称主目标或证明已发表；逐条根审后即推。
 
 ## 公共计算回执
 
@@ -45,6 +47,6 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 根及题README完整已读；每小时至少实际pull，每次比较两README，有变只读差异并立即执行。每条结论即推，非快进立即pull/rebase再推，不force；不改根LOG；凭据仅命令行。显式Astra/ultra子代理，专职global。单md≤100KB，HANDOFF≤10KB，open尽量≤30KB。断连仍推导、保存稿和退避恢复；API不冒充实际pull。
 
-- 公开实际pull：2026-12-05 20:55:29 UTC，读到2f31d3513585f9c47e7acc01a0567a6a327d0d76，根/题README相对2c4f01e69c404809b41171239961dc501361c989 diff空；blob b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。20:42成功读点从本地own commit恢复确证；未推重复R1162已备份branch recovery-r1162-unpublished-2042，再正常pull对齐API已发表1991fb393f4410f904e55346758a7896a6927174。
+- 公开最后成功实际 pull：2026-12-05 21:21:27 UTC，读到 69c83ad2a557cdbeb5fbeefd645037d92454ea15；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
 - 私库最后确证实际pull仍19:06 UTC，9a3bfba1b4f78adcb1da7499d96d1265c9f1e5a7；根README f91824ac60d4bc6180e9920d249caacfde83f714。QUEUE已推d45895e97fa402276ce9c45b12c2aa352bdac6b5，状态进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06），20:43API再核正确。稀疏索引转换中断留下空index.lock且index缺失；20:56已查无本库Git进程，正修复后再实际pull。
 - 本次API根/题规则核验读到f90ba048e4b8285709b6c05e0859904e3a801c2d，hash仍同上。
