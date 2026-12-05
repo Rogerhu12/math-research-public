@@ -90,3 +90,5 @@
 - [Mixed area modes on the same physical annulus](results/R938-the-capacitary-coordinate-compares-the-entire-physical-area-distribution-with-a-fixed-rotational-reference-at-finite-tolerance.md#a-mixed-area-test-for-every-positive-radial-metric-and-every-terminal-phase) test every rotational metric at finite tolerance. Two uniform latitude estimates eliminate both the unknown reference area density and the terminal phase.
 
 - [两张早肩宽环的两个有号径向度量因子](results/R938-two-signed-radial-metric-factors-pass-the-complete-hard-shift-and-mean-tests-on-the-two-transported-wide-worlds.md)。两种新径钟通过全部256相移、全径曲率和两端均值筛查。独立实体曲率仍为5.3680及6.1687。
+
+- [每个硬圈角标的有罚最短横穿测地线](results/R938-penalizing-the-starting-angle-gives-an-almost-normal-geodesic-from-every-mark-on-one-hard-rim-to-the-other.md)。在单次有限度量容差下，一端真实法向正交，另一端切向误差可控，两端落脚相位有显式全局上界。
