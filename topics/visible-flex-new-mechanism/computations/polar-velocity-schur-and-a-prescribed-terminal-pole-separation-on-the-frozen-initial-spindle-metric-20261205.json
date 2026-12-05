@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r939_prescribe_only_the_pole_separation_and_eliminate_interior_velocities_for_two_freely_moving_spindle_caps.py",
-  "source_git_blob": "80c3e5f227041e93088c704e26b252d60679203c",
+  "source_git_blob": "94b7353df6d32d18b6a3fd21f88930241bb635d8",
   "dependency_blobs": {
     "scripts/r939_reconstruct_the_scalar_radius_at_every_material_point_about_three_distinct_spatial_centers_on_the_full_meridian_spindle.py": "b836f87426c99d325889acbb14451981ddcbc93e",
     "scripts/r939_solve_for_whole_reference_band_replacements_with_the_measured_twelve_spindle_worlds_and_one_frozen_metric.py": "9bfbf31f08beb2f4ee46d6e7d1c1b3e41b1e3054",
@@ -597,5 +597,11 @@
     0.04,
     0.04
   ],
-  "contact_weight": 6
+  "contact_weight": 6,
+  "recovery": {
+    "paid_run": 47528844342,
+    "artifact": 15935833579,
+    "sha256": "14e4a170ec9116896f39e814838644840b940313f46c0a52f10173da281873e0",
+    "preserved": "South cap six-jet validation and real pose inputs. No completed eight-column Schur solve, no finite continuation stations."
+  }
 }
