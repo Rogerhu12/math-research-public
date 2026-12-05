@@ -30,7 +30,11 @@ def pi_bounds():
 
 
 def rational(x):
-    return F(x.item() if isinstance(x,np.generic) else x)
+    if isinstance(x,np.ndarray):
+        if x.shape!=():raise ValueError("A scalar rational input is required")
+        x=x.item()
+    elif isinstance(x,np.generic):x=x.item()
+    return F(x)
 
 
 def square(v):return sum((x*x for x in v),F(0))
@@ -106,10 +110,13 @@ def exact_field(data,ball=False):
 def scalar_metadata(a):
     d=dict(shape=list(a.shape),dtype=str(a.dtype))
     if a.dtype.kind in "biuf":
-        d["finite"]=bool(np.isfinite(a).all())
+        finite=np.isfinite(a)
+        d["finite"]=bool(finite.all())
+        d["nonfinite_count"]=int(a.size-np.count_nonzero(finite))
         d["exactly_zero"]=bool(not np.any(a))
-        if a.size:
-            d["maximum_absolute"]=float(np.max(np.abs(a)))
+        if np.any(finite):
+            key="maximum_absolute" if d["finite"] else "maximum_absolute_of_finite_entries"
+            d[key]=float(np.max(np.abs(a[finite])))
     if a.size==1 and a.dtype.kind in "biufUS":
         x=a.item()
         d["scalar"]=x if not isinstance(x,str) else x[:160]
