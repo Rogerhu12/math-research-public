@@ -1,4 +1,4 @@
-name: Guarded strong Taylor meridian and full-length trial samples
+name: Strong guarded orbit endpoints and the full intervening field
 on:
   push:
     branches: [main]
@@ -10,12 +10,18 @@ permissions:
 env:
   OPENBLAS_NUM_THREADS: '1'
   OMP_NUM_THREADS: '1'
-  GUARDED_P: '-.0695'
-  GUARDED_RADIUS: '.003500000001'
+  PYTHONUNBUFFERED: '1'
 jobs:
-  inspect:
+  input:
     runs-on: ubuntu-24.04
-    timeout-minutes: 90
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {label: left, value: '-.0698', radius: '0'}
+          - {label: right, value: '-.0696', radius: '0'}
+          - {label: interval, value: '-.0697', radius: '.000100000001'}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -30,31 +36,131 @@ jobs:
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-raw-audit.cpp
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-raw-angle-taylor-residual-diagnostic.py
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-slab-check.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-paired-roundoff.py
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-strong-interval-input.mjs
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-strong-slab-check.py
-      - name: Construct the complete guarded input and inspect every 384th slab
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-strong-foot-slabs.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-strong-foot-components.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-strong-foot-observations.mjs
+      - name: Prepare the complete guarded radial data
         working-directory: topics/visible-flex-exact-nearby/notes
+        env:
+          GUARDED_P: ${{ matrix.value }}
+          GUARDED_RADIUS: ${{ matrix.radius }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/jet"
+          python3 -m py_compile 2026-12-05-a95a6ced-guarded-strong-foot-{slabs,components}.py
+          node --check 2026-12-05-a95a6ced-guarded-strong-foot-observations.mjs
+          node 2026-12-05-a95a6ced-guarded-strong-interval-input.mjs "$RUNNER_TEMP/jet/input.bin" 4096 6144 65536 12
+          sha256sum "$RUNNER_TEMP/jet/input.bin"
+          g++ -std=c++17 -O3 -fno-fast-math -ffp-contract=off -shared -fPIC 2026-12-05-a95a6ced-negative-jet-raw-audit.cpp -o "$RUNNER_TEMP/jet/audit.so"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: guarded-input-${{ matrix.label }}
+          path: ${{ runner.temp }}/jet/
+          retention-days: 5
+  slabs:
+    needs: input
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        label: [left, right, interval]
+        block: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-frozen-waist-integer-fourier.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-continuous-negative-zero-residual.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-threecycle-clock-field.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-interval-input.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-raw-audit.cpp
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-raw-angle-taylor-residual-diagnostic.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-slab-check.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-paired-roundoff.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-strong-interval-input.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-strong-slab-check.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-strong-foot-slabs.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-strong-foot-components.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-strong-foot-observations.mjs
+      - uses: actions/download-artifact@v4
+        with:
+          name: guarded-input-${{ matrix.label }}
+          path: ${{ runner.temp }}/in
+      - name: Verify the full Taylor field on this block and keep the foot projection
+        working-directory: topics/visible-flex-exact-nearby/notes
+        env:
+          BLOCK: ${{ matrix.block }}
         run: |
           python3 -m venv "$RUNNER_TEMP/jetenv"
           py="$RUNNER_TEMP/jetenv/bin/python"
           "$py" -m pip install --disable-pip-version-check 'numpy==2.3.5' 'scipy==1.17.0'
-          sha256sum 2026-12-05-a95a6ced-frozen-waist-integer-fourier.mjs 2026-12-05-a95a6ced-continuous-negative-zero-residual.mjs 2026-12-05-a95a6ced-threecycle-clock-field.mjs 2026-12-05-a95a6ced-negative-jet-interval-input.mjs 2026-12-05-a95a6ced-negative-jet-raw-audit.cpp 2026-12-05-a95a6ced-raw-angle-taylor-residual-diagnostic.py 2026-12-05-a95a6ced-negative-jet-slab-check.py 2026-12-05-a95a6ced-guarded-strong-interval-input.mjs 2026-12-05-a95a6ced-guarded-strong-slab-check.py
-          g++ -std=c++17 -O3 -fno-fast-math -ffp-contract=off -shared -fPIC 2026-12-05-a95a6ced-negative-jet-raw-audit.cpp -o "$RUNNER_TEMP/strong-guard.so"
-          node 2026-12-05-a95a6ced-guarded-strong-interval-input.mjs "$RUNNER_TEMP/strong-guard.bin" 8184 12288 131072 12
-          sha256sum "$RUNNER_TEMP/strong-guard.bin"
-          "$py" 2026-12-05-a95a6ced-guarded-strong-slab-check.py "$RUNNER_TEMP/strong-guard.bin" "$RUNNER_TEMP/strong-guard.so" "$RUNNER_TEMP/guarded-strong.npz" --start 0 --stop 12288 --stride 384
-          sha256sum "$RUNNER_TEMP"/guarded-strong.npz*
-          "$py" - <<'PY'
-          import os, json, numpy as np
-          from scipy.fft import irfft
-          path=os.path.join(os.environ['RUNNER_TEMP'],'guarded-strong.npz')
-          part=np.load(path); rim=np.load(path+'.rim.npz')
-          q=rim['state']; F=rim['F']; N=65536
-          V=irfft(q,n=N,norm='forward'); Dr=irfft(q*(2j*np.arange(q.shape[1])),n=N,norm='forward')
-          clock=irfft(F,n=N,norm='forward'); u,v=V; ur,vr=Dr
-          B=u/v; Bt=(ur*v-u*vr)/(clock*v*v)
-          a2=1.323
-          print(json.dumps(dict(sampledFullPhysicalB=float(max(abs(B))), sampledSlope=[float(min(Bt)),float(max(Bt))],
-             sampledQ1=float(max(abs(a2*B))),sampledQ2=[float(min(-a2*Bt)),float(max(-a2*Bt))],
-             sampledRows=part['rows'][:,0].astype(int).tolist(), sampledResidualPeaks=part['rows'][:,8:14].max(axis=0).astype(float).tolist(),allTaylorSteps=len(range(12288)),continuousComparison=False),default=float))
-          PY
+          mkdir -p "$RUNNER_TEMP/out"
+          first=$((1536*BLOCK))
+          stop=$((first+1536))
+          "$py" 2026-12-05-a95a6ced-guarded-strong-foot-slabs.py "$RUNNER_TEMP/in/input.bin" "$RUNNER_TEMP/in/audit.so" "$RUNNER_TEMP/out/part-$BLOCK.npz" --start "$first" --stop "$stop" --keep 768
+          sha256sum "$RUNNER_TEMP"/out/*
+      - uses: actions/upload-artifact@v4
+        with:
+          name: guarded-field-${{ matrix.label }}-${{ matrix.block }}
+          path: ${{ runner.temp }}/out/
+          retention-days: 5
+  observe:
+    needs: slabs
+    runs-on: ubuntu-24.04
+    timeout-minutes: 80
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {label: left, value: '-.0698', radius: '0'}
+          - {label: right, value: '-.0696', radius: '0'}
+          - {label: interval, value: '-.0697', radius: '.000100000001'}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-frozen-waist-integer-fourier.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-continuous-negative-zero-residual.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-threecycle-clock-field.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-interval-input.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-raw-audit.cpp
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-raw-angle-taylor-residual-diagnostic.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-slab-check.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-paired-roundoff.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-strong-interval-input.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-strong-slab-check.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-strong-foot-slabs.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-strong-foot-components.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-strong-foot-observations.mjs
+      - uses: actions/download-artifact@v4
+        with:
+          name: guarded-input-${{ matrix.label }}
+          path: ${{ runner.temp }}/in
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: guarded-field-${{ matrix.label }}-*
+          path: ${{ runner.temp }}/out
+          merge-multiple: true
+      - name: Assemble all time cells and enclose the genuine three observations
+        working-directory: topics/visible-flex-exact-nearby/notes
+        env:
+          GUARDED_P: ${{ matrix.value }}
+          GUARDED_RADIUS: ${{ matrix.radius }}
+          STRONG_FOOT: ${{ runner.temp }}/full
+        run: |
+          python3 -m venv "$RUNNER_TEMP/jetenv"
+          py="$RUNNER_TEMP/jetenv/bin/python"
+          "$py" -m pip install --disable-pip-version-check 'numpy==2.3.5' 'scipy==1.17.0'
+          "$py" 2026-12-05-a95a6ced-guarded-strong-foot-components.py --p="$GUARDED_P" --radius="$GUARDED_RADIUS" --keep 768 "$RUNNER_TEMP/in/input.bin" "$STRONG_FOOT" "$RUNNER_TEMP"/out/part-?.npz
+          sha256sum "$STRONG_FOOT.json" "$STRONG_FOOT.foot64"
+          node --max-old-space-size=6000 2026-12-05-a95a6ced-guarded-strong-foot-observations.mjs 4096 6144
