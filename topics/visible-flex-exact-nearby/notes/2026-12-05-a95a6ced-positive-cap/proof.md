@@ -99,12 +99,12 @@ Subtract the summed norm of all positive radial powers and the propagated remain
 
 Use (1) with the selected binary64 value of $k=.8807720247$, $R=\sqrt{40}$, and $x=a^2/40$. The two binomial functions of $x\sin^2\theta$ and $k^2x\sin^2\theta$ have degree-seven approximants. Their coefficient magnitudes are at most one and their input magnitudes are bounded by $.011$, so each remaining tail is less than $2\cdot10^{-15}$. Integrating $aA_0$ and the signed $aW$ between circular cuts accounts for the change in potential mean. Weight indices 526 and 946 select the complete circles, near $y=1.18069$ and $y=1.49961$. A native outward check gave an upper crossing greater than $.00004900$ and a lower crossing less than $-.00004881$. All six interval shards subsequently passed on the same trial.
 
-On the entire actual rim the verified inequality $.0036 A(A-W)-W(K+B^2)>0$ on the whole rim gives $\|C_{\rm actual}-(K+B^2)/A\|_\infty<.0036$. The two axis enclosures use $B=0$ and $A\pm W$. This gives a pointwise enclosure of the actual entire circular row on that strict cut for R399's specified exact polynomial boundary input. It does not prescribe the actual negative trace of the finite-amplitude waist or establish the limiting seam equality.
+The verified inequality $.0036 A(A-W)-W(K+B^2)>0$ on the whole rim gives $\|C_{\rm actual}-(K+B^2)/A\|_\infty<.0036$. The two axis enclosures use $B=0$ and $A\pm W$. This gives a pointwise enclosure of the actual entire circular row on that strict cut for R399's specified exact polynomial boundary input. It does not prescribe the actual negative trace of the finite-amplitude waist or establish the limiting seam equality.
 
 
 The verified strict cut is at $y\simeq.01649258$. The lower bound for $A-W$ exceeds $.11968545$. The numerator in the $.0036$ test has lower bound $.00000559363$. Outward rounding of the axis entries gives
 $$
- .59425642243685528<C(0)<.59654407583719844,qquad
+ .59425642243685528<C(0)<.59654407583719844,\qquad
  .79925051008295085<C(\pi/2)<.80339418244935035 .
 $$
 
