@@ -27,17 +27,15 @@ def anchored_primitive(y):
     return h-h[:,:1]
 
 
-def angular_at(values,angle):
-    """Periodic degree-seven local Lagrange evaluation on the original regular angular nodes."""
-    n=values.shape[1];x=(angle%TAU)*(n/TAU)
-    j=np.floor(x).astype(int);d=x-j;out=np.zeros(angle.shape+values.shape[2:])
-    row=np.arange(values.shape[0])[:,None]
-    for k in range(-3,5):
-        w=np.ones_like(d)
-        for l in range(-3,5):
-            if l!=k:w*= (d-l)/(k-l)
-        out+=w.reshape(w.shape+(1,)*(values.ndim-2))*values[row,(j+k)%n]
-    return out
+def interpolation_weights(angle,n):
+    if n%2!=1:raise ValueError('An odd angular layout is required')
+    nodes=TAU*np.arange(n)/n
+    z=(angle[...,None]-nodes+np.pi)%TAU-np.pi
+    return np.sinc(n*z/TAU)/np.sinc(z/TAU)
+
+
+def apply_weights(weights,values):
+    return np.einsum('suv,sv...->su...',weights,values,optimize=True)
 
 
 def radial_product(fac,first,second,j):
@@ -117,14 +115,18 @@ def registered(z,t,s,u,p,factors,angular_nodes,mean_fraction):
     # Integrate the one remaining constant phase in arclength. The exact model uses the continuous primitive.
     gauge=-mean_fraction*cumulative_trapezoid(bar,s,initial=0.)
     gs=-mean_fraction*bar;gss=-mean_fraction*bar_s
+    if s[0]>=-b.POLE+.65*b.A/b.el.CAP_RAD:raise ValueError('The gauge must begin inside the common left spherical-coordinate disk')
     level=u[None,:]+gauge[:,None]
     alpha=level.copy()
     phi,phi_s,phi_ss,rho,rs,ru=phase
-    for _ in range(5):alpha-=(alpha+angular_at(phi,alpha)-level)/angular_at(rho,alpha)
-    error=float(np.max(np.abs(alpha+angular_at(phi,alpha)-level)))
+    for _ in range(5):
+        weights=interpolation_weights(alpha,angular_nodes)
+        alpha-=(alpha+apply_weights(weights,phi)-level)/apply_weights(weights,rho)
+    weights=interpolation_weights(alpha,angular_nodes)
+    error=float(np.max(np.abs(alpha+apply_weights(weights,phi)-level)))
     if error>2e-6:raise ValueError(('inverse angular registration',error))
-    y=[angular_at(a,alpha) for a in X]
-    aa,bb,cc,dd,ee=[angular_at(q,alpha) for q in (phi_s,phi_ss,rho,rs,ru)]
+    y=[apply_weights(weights,a) for a in X]
+    aa,bb,cc,dd,ee=[apply_weights(weights,q) for q in (phi_s,phi_ss,rho,rs,ru)]
     a=(gs[:,None]-aa)/cc;c=1/cc
     da=(gss[:,None]-bb-2*dd*a-ee*a*a)/cc
     ac=-(dd+ee*a)*c/cc;dc=-ee*c*c/cc
