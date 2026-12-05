@@ -9,3 +9,7 @@
 root全文审R60实际远端r第一矩及其Kummer下降、完整p² translation group与精确conditional density；再全文审all-q逆向触发GZ/BSD、保原usual strict kernel维数，以及实际W₂目标相等的整return范数界。未把所有q的消失当作已排除。保存原Gaussian短坐标补篇并更新其旧global前件文字：如今R59直接桥已付，原计算依旧不供signed总和NV。当前推进同一实际椭圆Weil字的derived Hecke检测。
 
 同时全文核R60固定signed witness：两种reflection parity应对每个固定γ，选同一L₀ Frobenius=c的位，严格保旧父逐项系数和0；分母高度给O(X^.999)真实薄池例外及Weil配对完美性。原有限字非常数已付；固定q₀的forgetful norm会杀这两个difference，不用它代替moving-q检测。
+
+### 2026-12-05 13:12 UTC — R61 exact heat transforms and one genuine exterior vector
+
+root完整审45357f1b与a59b6170；亲读Nesterenko1996原刊p1321 Cor4/5（原链接失效后由期刊PDF按钮取新原文，并核图像中的beta公式）。逐核原theta multiplier、Gaussian divisor sum、全部首圈Poisson cusp、native/invariant transform的Volterra互逆，以及非线性首边界卷积分割。global独立审末节，修‘finite differential-field transcendence degree’为‘finite ordinary transcendence degree’，没有把diff.trdeg=2误作无限。再独核同一2×2 Plücker向量ordinary前两annuli与真arch峰窗，保D_m实际分母及固定b平滑反例的unit inverse moment。R60已原生pull--rebase重试3次成功推433be9e170b54ac30622fa46665addbfec54293f，最后读公0c4e310f16b629854ca3e50cbdc046256ba4007a；评论#85/#84/#86 7438494784/7438494968/7438495177。主目标仍未解决，继续真实首混矩与原逆矩。

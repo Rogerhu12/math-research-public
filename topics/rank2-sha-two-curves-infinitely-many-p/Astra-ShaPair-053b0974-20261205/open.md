@@ -116,3 +116,7 @@ BSW/BF已刊CM范围包括当前moving系数域及inert研究p。actual A′直�
 ## R60：全q的真正第一矩
 
 坏研究p会使所有q≡−1(mod1244)、p|q+1的原y′局部varpi首位消失；这包含p端modp²读数与任意惰r端椭圆有限群第一矩。q现在可无界。需要在同一真实旧测试和τ/[i]/h transport下证明某个首矩非零，或直接证明global d=0。R60固定packet的r-Chebotarev密度以d=0为前件，不能反用。正在把有限群第一矩写成原E[p] Weil pairing字并研究真实derived Hecke检测；无权用旁支scalar Brandt值替换。
+
+## R61：未平滑的原逆矩
+
+两原V的真实全位预算、同一外幂斜率及首圈natural boundary已经确定。一次固定b的真Mellin平滑同时给globally bounded、同F₃结构和两行DA独立，故不能从这些性质本身推出原分母支撑无限。需利用未平滑的首pole，等价地原平滑measure的unit x⁻¹矩，且保每个新Borel除阶乘的真实有限位成本。

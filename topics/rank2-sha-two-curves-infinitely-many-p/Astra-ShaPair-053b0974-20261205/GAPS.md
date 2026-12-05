@@ -488,3 +488,7 @@ full Reg为discB·∏||u_j||²/(pϖ_j)，p估值偏移−2；两actual Tam_q各1
 ## R60 — a universal auxiliary-prime obstruction, not an auxiliary-prime nonvanishing theorem
 
 The actual direct usual-group comparison now supports every good q with q≡−1 (mod1244) and p|q+1, without Xi-size or p∥ hypotheses, in the direction local nondivisibility ⇒ original Sha[p∞]=0. A bad mother p thus annihilates the real first moment for every such q. The exact remote checker W retains E[p], and its conditional density 1−1/p is proved only after d=0. Even a nonconstant genuine elliptic weight on the old finite fibre still needs a theorem that one of these actual derived torus words detects it. Pairwise W₂ separation in qq′<cp³ does not give that theorem.
+
+## R61 — exact original analytic and exterior costs
+
+The two actual V_d are differentially algebraically independent over convergent meromorphic germs. This is stronger than non-D-finiteness but is not a contradiction to finite denominator support. Their once-Mellin-smoothed original rows unconditionally exhibit global boundedness together with this same independence and the common formal group. The information removed by smoothing is the original unit inverse moment. The same finite Plücker vector now has exact ordinary slopes and archimedean growth, so independent local maximizers cannot be multiplied as if they were a single small minor.
