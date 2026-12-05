@@ -1,0 +1,103 @@
+{
+  "source": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+  "recorded_failure": {
+    "run": "47391155818",
+    "source_sha": "225397806b71a80137a732d717d33462dbf760c7",
+    "case": "contact-H040-fixed-free-out75-M12-actual1821-G5-budget",
+    "job_id": 145244651781,
+    "producer_sha256": "5d468570cdf4fcf3fcba6ecfe84f19cf817645fb2e8947347c54ad2883ea5f2c",
+    "receipt_path": "results/runs/47391155818/extension-1-contact-H040-fixed-free-out75-M12-actual1821-G5-budget/run.json",
+    "receipt_sha256": "16d0047e8ad299bc1967c264e11f0395cc0f240eb84401f07d136c24e370a5ed",
+    "artifact_id": 15870223343,
+    "zip_bytes": 422300,
+    "zip_sha256": "63c3d8aa6a7e228a37929adaed82b6b964338cfdc93c2a063e8801193a806420",
+    "failure_sha256": "05ce28c39acfab46eea865d262e1a5500a1c95229967ec9c650ff274261d5923",
+    "observed_error": "Different active shell implementation"
+  },
+  "actual": {
+    "files": {
+      "FreeShell": {
+        "module": "free_shell_4f20805d",
+        "loaded_file": "/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/free_shell_4f20805d.py",
+        "actual_sha256": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+        "frozen_file": "/tmp/q151-H040-actual-budget-phase-3rmrwfjc/frozen/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/free_shell_4f20805d.py",
+        "signed_sha256": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd"
+      },
+      "Contact": {
+        "module": "contact_waist_4f20805d",
+        "loaded_file": "/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_waist_4f20805d.py",
+        "actual_sha256": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+        "frozen_file": "/tmp/q151-H040-actual-budget-phase-3rmrwfjc/frozen/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_waist_4f20805d.py",
+        "signed_sha256": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5"
+      },
+      "Experiment": {
+        "module": "contact_cycle_4f20805d",
+        "loaded_file": "/tmp/q151-H040-actual-budget-phase-3rmrwfjc/frozen/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_cycle_4f20805d.py",
+        "actual_sha256": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+        "frozen_file": "/tmp/q151-H040-actual-budget-phase-3rmrwfjc/frozen/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_cycle_4f20805d.py",
+        "signed_sha256": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9"
+      },
+      "Q151Geometry": {
+        "module": "q151_geometry",
+        "loaded_file": "/tmp/q151-H040-actual-budget-phase-3rmrwfjc/frozen/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/q151_geometry.py",
+        "actual_sha256": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "frozen_file": "/tmp/q151-H040-actual-budget-phase-3rmrwfjc/frozen/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/q151_geometry.py",
+        "signed_sha256": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d"
+      },
+      "module:contact_cycle_4f20805d": {
+        "module": "contact_cycle_4f20805d",
+        "loaded_file": "/tmp/q151-H040-actual-budget-phase-3rmrwfjc/frozen/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_cycle_4f20805d.py",
+        "actual_sha256": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+        "frozen_file": "/tmp/q151-H040-actual-budget-phase-3rmrwfjc/frozen/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_cycle_4f20805d.py",
+        "signed_sha256": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9"
+      },
+      "module:contact_waist_4f20805d": {
+        "module": "contact_waist_4f20805d",
+        "loaded_file": "/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_waist_4f20805d.py",
+        "actual_sha256": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+        "frozen_file": "/tmp/q151-H040-actual-budget-phase-3rmrwfjc/frozen/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_waist_4f20805d.py",
+        "signed_sha256": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5"
+      },
+      "module:free_shell_4f20805d": {
+        "module": "free_shell_4f20805d",
+        "loaded_file": "/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/free_shell_4f20805d.py",
+        "actual_sha256": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+        "frozen_file": "/tmp/q151-H040-actual-budget-phase-3rmrwfjc/frozen/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/free_shell_4f20805d.py",
+        "signed_sha256": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd"
+      },
+      "module:q151_ritz": {
+        "module": "q151_ritz",
+        "loaded_file": "/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/q151_ritz.py",
+        "actual_sha256": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+        "frozen_file": "/tmp/q151-H040-actual-budget-phase-3rmrwfjc/frozen/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/q151_ritz.py",
+        "signed_sha256": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e"
+      },
+      "module:q151_geometry": {
+        "module": "q151_geometry",
+        "loaded_file": "/tmp/q151-H040-actual-budget-phase-3rmrwfjc/frozen/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/q151_geometry.py",
+        "actual_sha256": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "frozen_file": "/tmp/q151-H040-actual-budget-phase-3rmrwfjc/frozen/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/q151_geometry.py",
+        "signed_sha256": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d"
+      },
+      "module:ritz_tangent": {
+        "module": "ritz_tangent",
+        "loaded_file": "/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/ritz_tangent.py",
+        "actual_sha256": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f",
+        "frozen_file": "/tmp/q151-H040-actual-budget-phase-3rmrwfjc/frozen/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/ritz_tangent.py",
+        "signed_sha256": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+      }
+    },
+    "preexisting_schema_modules": [],
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "thread_settings": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OPENBLAS_CORETYPE": "Zen",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "loaded_numeric_libraries": null,
+    "actual_files_match_signed": true
+  }
+}
