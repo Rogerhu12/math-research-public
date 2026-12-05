@@ -1,0 +1,32 @@
+{
+  "schema": "Q151 recovery of H150 .1 first phase, .1 low amplitude and five .2 half fields",
+  "publication": "c34df575871b75f749b9ebbde8bedf852fefcda4",
+  "readback_run": 47524046145,
+  "files": {
+    "manifest": "results/runs/47524046145/extension-1-H010-original-chord225-and-low30-and-H020-two-half-field-readbacks/run.json",
+    "chord": "results/runs/47524046145/extension-1-H010-original-chord225-and-low30-and-H020-two-half-field-readbacks/output/H010_first_phase_225/first_phase_chord_result.json",
+    "low": "results/runs/47524046145/extension-1-H010-original-chord225-and-low30-and-H020-two-half-field-readbacks/output/H010_actual_joint_low30_readback.json",
+    "half": "results/runs/47524046145/extension-1-H010-original-chord225-and-low30-and-H020-two-half-field-readbacks/output/H020_original_half_field_responses_and_current_sources.json",
+    "earlier_parameters": "parameters/H020_half_fields_two_pending_from_three_measured_material_states_4f20805d.json",
+    "earlier_half": "results/source_receipts/H020_half_fields_two_pending_from_three_measured_material_states_4f20805d.json",
+    "original_registration": "parameters/read_H010_225_source_H010_low30_and_H020_two_half_fields_4f20805d.json"
+  },
+  "inputs": {
+    "results/runs/47524046145/extension-1-H010-original-chord225-and-low30-and-H020-two-half-field-readbacks/run.json": "d3456128200ecacc30ee6c7a47bff0a42fb4a8a9bfc86eb5380c6e167ba15d27",
+    "results/runs/47524046145/extension-1-H010-original-chord225-and-low30-and-H020-two-half-field-readbacks/output/H010_first_phase_225/first_phase_chord_result.json": "d1b1e32f8cd08da347aaa3a4751bb28c645387859da5b36acd87963500c2b796",
+    "results/runs/47524046145/extension-1-H010-original-chord225-and-low30-and-H020-two-half-field-readbacks/output/H010_actual_joint_low30_readback.json": "025747157e3d5c9cf8c9893cd9fccebb48f9eb0059d496fc1fd354ca8e601938",
+    "results/runs/47524046145/extension-1-H010-original-chord225-and-low30-and-H020-two-half-field-readbacks/output/H020_original_half_field_responses_and_current_sources.json": "9e8dae42b0aa97a358300479450da45f900506fd31e0897c3c2c74ed2b456691",
+    "parameters/H020_half_fields_two_pending_from_three_measured_material_states_4f20805d.json": "d625709039a9498da37eaf3af377aa7bf5c2ab4483f3f0235db794529e7d9ae8",
+    "results/source_receipts/H020_half_fields_two_pending_from_three_measured_material_states_4f20805d.json": "89b5aef359a3091199246267ab31ee56582ccecfb7e95729299c1a1f761030e4",
+    "parameters/read_H010_225_source_H010_low30_and_H020_two_half_fields_4f20805d.json": "3c809e36b4e477a2179bff5348a7c1ecca6fa9172804d40ced0df6476c7cbc45"
+  },
+  "input_bytes": {
+    "results/runs/47524046145/extension-1-H010-original-chord225-and-low30-and-H020-two-half-field-readbacks/run.json": 2400,
+    "results/runs/47524046145/extension-1-H010-original-chord225-and-low30-and-H020-two-half-field-readbacks/output/H010_first_phase_225/first_phase_chord_result.json": 22926,
+    "results/runs/47524046145/extension-1-H010-original-chord225-and-low30-and-H020-two-half-field-readbacks/output/H010_actual_joint_low30_readback.json": 10631,
+    "results/runs/47524046145/extension-1-H010-original-chord225-and-low30-and-H020-two-half-field-readbacks/output/H020_original_half_field_responses_and_current_sources.json": 22547,
+    "parameters/H020_half_fields_two_pending_from_three_measured_material_states_4f20805d.json": 10879,
+    "results/source_receipts/H020_half_fields_two_pending_from_three_measured_material_states_4f20805d.json": 25300,
+    "parameters/read_H010_225_source_H010_low30_and_H020_two_half_fields_4f20805d.json": 1467
+  }
+}
