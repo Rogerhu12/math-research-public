@@ -22,3 +22,6 @@
 
 
 2026-12-05（Asia/Taipei）｜共享workflow登记：新增 .github/workflows/rank2-sha-signed-2125-central-values.yml（3a75d472951672af350be74074873fe76754239a），仅push本workflow/本脚本或手动触发、contents:read、5分钟上限。对应公开计算脚本 scripts/verify-2125-signed-central-values.py（75d5a25fc7f3823e45fd800c9a6440ea226d1030）。run 47479209933、job 145545871982 成功；根直接全文审脚本并读实际job日志，未作本地数学运行。Machin π、指数9/10项交错区间、逐步整数外舍入及Deligne尾界完整严格，得到 L(+2125,1)∈(4.69,4.70)、L(−2125,1)∈(2.70,2.72)。输出SHA256 c9b67ea83fbf961f45056f0fb068b345c91181e5f9622b5dee6534c2c518516a。两导子510²/1020²与root sign由原±17的互素5扭公式，根直接核Radziwiłł–Soundararajan原§1 p2。继续固定第二Euler-unit因子的真实费用，数值证书本身不解决主目标。
+
+
+2026-12-05（Asia/Taipei）｜同轮续：4cc1f04密度一实际tame单位分支、ab09e2f第二秩零扭的精确原阈值与Euler全因子消去、d2e15cb双固定门的ordinary/inert half-height均根完整复核。直接核Montgomery–Vaughan Theorem2、Crew原§6.1.3/§6.2.1和已登记公开central-value整数证书。support占比趋一后3/4实际单位，B仅19/31 mod60的薄谱；双factorial及共同矩阵净预算仍明确开放。04:40公开、04:41私库真实pull重试均终端502；04:41 API核三README hashes未变、QUEUE仍本会话，未把API冒充pull。继续恢复和原问题研究。

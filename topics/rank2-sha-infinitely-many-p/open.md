@@ -63,3 +63,12 @@
 ## 原完整判据已降到同窗两个固定有理数
 
 [双固定有理系数](notes/2026-12-05-two-fixed-rational-coefficients-for-the-entire-original-test.md) 已完整发表并根核。$r=2$、$F=t^6$、$z=17/y^2$ 的同一三角矩阵和指定短末band functional 给固定 $A,B,C,J$，$K_0=C/A,K_1=J/A-CB/A^2$。原真实2-torsion迹使 $M_z(0)$ 在每个大ordinary split素数为单位；同一个 $\ell W$ 恰有 $-2$ 估值。因此全部窗口有 $v_p\kappa_p<4\iff v_p(K_0+pK_1)<2$，无需非异常条件、Fermat非零、CRT或按p选functional。whole坏还各给 $p^2\mid K_0,p\mid K_1$。原最近极确使 $C\ne0$，分母 $A$ 由真实局部阶保证非零。当前缺口仍是这同一个非零有理数的 $O(M\log M)$ 高度与 $O(M)$ 整除收益；前两band的完整边界不能舍去。
+
+
+## 单位分支密度与第二Euler因子的下一接合
+
+[密度一unit分支](notes/2026-12-05-unit-tame-branches-on-a-density-one-set-of-split-primes.md) 已使实际访问support占比趋一，并给至少3/4单位、双逆至少1/2，两原source共同单位至少1/2。完整模3轨道、BT平均和两处Gauss精度已核。后续必须在同一非零表达式中把这些角色转为真实有限处预算；角色数本身不给任意字典的rank drop或moving分母高度。
+
+[第二rank0 Euler因子](notes/2026-12-05-two-rank-zero-twists-remove-two-complete-euler-progressions.md) 经公开严格central-value证书成立，$B=3A_{17}A_{2125}$ 在全部原central样本保原阈值，除稀疏异常。Euler半群仅19/31 mod60，Hankel第二项提升到 $-9s^2\log\log s$；真实两源乘积的双factorial必须计。global继续有理极限1所允许的固定壳消去/整数shift单位参考源，integral继续实际projective整格与prime标签。
+
+双固定有理系数的half-height追加把同一共同分母缩到 $3n\log n+O(n)$，仍大于窗口收益 $O(n)$。horizontal继续完整双轴prefix与低band边界的同一净预算；不得只增加等价读门或删除边界。

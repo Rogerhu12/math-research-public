@@ -161,3 +161,8 @@ R1134 的 $uJ$ 与 $uJ^2$ 模型具有相同全部循环点格、共同 cyclic c
 
 
 [同窗双有理原门](notes/2026-12-05-two-fixed-rational-coefficients-for-the-entire-original-test.md) 已排除“仍需按p选择、非异常rank0分母、Fermat quotient非零、泛functional或特征零非零”这些局部缺口。实际 $K_0\ne0$、$K_0+pK_1$ 精确保全部原四位。剩余是原源及两个较低band的真实高度：现有上界 $O(M\log M)$，条件整除只给 $O(M)$；单靠calibrator自身的 $p^{-2}$ 极不能再次净计两位收益。
+
+
+[密度一实际unit角色](notes/2026-12-05-unit-tame-branches-on-a-density-one-set-of-split-primes.md) 和 [第二rank0扭](notes/2026-12-05-two-rank-zero-twists-remove-two-complete-euler-progressions.md) 是已付的新输入：前者给真实3/4单位角及两source半数共同单位，后者给原central阈值不变的有理 $B_n$、19/31 mod60薄谱和 $-9s^2\log\log s$。它们尚未支付moving字典的所有finite places、双factorial或原坏条件的同一matrix额外rank drop。B的正平方根虽每项二次，虚Artin系数为半整数，不自动降为一份椭圆导数阶；逐项改变方域的共轭也须算。
+
+双固定有理门的精确共同分母现为 $\log\mathscr D_n\le3n\log n+O(n)$，由ordinary/inert两高度及完整辅助位移相加证明。它消除了粗factorial常数，但留下对数差，不能把calibrator的普适极再次计为坏素数的收益。
