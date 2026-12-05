@@ -2,7 +2,7 @@
 
 ## 非平面纬线的共同度量与真实可变极帽，2026-12-05
 
-[两真极盘的全时单片管及实身三导表](results/R939-all-times-of-the-explicit-spindle-sphere-have-enclosed-meridional-Fourier-controls-and-two-uniformly-thick-hard-caps.md)已严格取得。跨两帽的粗投影在第一时片只得1.35174，小于所需1.432；另15片已过。四网修后共同度量误差约.1426；[五分量联合有限LP](notes/2026-12-05-47497398608-two-five-component-extremal-strain-programs-overfit-the-first-active-directions-on-the-corrected-spindle-sphere.md)的十幅全未降峰，后继用全场正则范数与实际复合检验。
+[跨两极盘全时有向证](results/R939-the-two-entire-spindle-disks-are-strictly-separated-through-all-times-and-directed-tensor-tests-certify-the-first-continuous-interior-curvature-boxes.md)已补齐最后一片，任两帽点相距大于1.5738。连同各帽内部曲率与短测地证明，两帽并集的全部有序法球可取半径.716。对474956原修后实体，379275个核心时空盒已严格通过曲率界1.3875，余195189个核心盒及两混合连接带待付。[五场正则化后的新实体](notes/2026-12-05-47498533681-one-regularized-joint-spatial-and-material-step-improves-both-held-spindle-layouts-against-the-same-induced-metric.md)在两独立网达到共同中帧相对误差.141479/.141371，33时刻网最大曲率1.340534。两版自由区物形有别，原曲率盒不转予新场。
 
 [最新单式球上的真实曲率修复](notes/2026-12-05-47495688726-two-local-changes-reduce-the-physical-bending-of-the-complete-spindle-movie-and-a-positive-material-fit-leaves-a-fourteen-percent-metric-gap.md)把原33时刻物理峰1.390612降到1.290149，另一张网1.292272；四张网的.716双向球/异号球心均通过。改后真实中帧作为统一参照，两个正标量坐标的持出相对误差.14266/.14256。跨全角、全时的曲率/管与1ppm共同度量仍待完成。[修后有向端点证明](results/R939-the-corrected-spindle-sphere-retains-certified-endpoint-motion-and-every-close-pair-on-nineteen-meshes-has-a-short-material-path.md)严格给出 $D_0<7.127096816$、同末 $\delta_E>.659034848$、$\delta_{mat}>2.288903163$ 及全时 Jacobian $>.940193838$。新19网上弦长至1.497的8840937对均有数值材路径≤1.85170；r=.716、B=1.325的近对阈为2.85659，全部时空曲率及位置/路径有向填充均未付。
 
