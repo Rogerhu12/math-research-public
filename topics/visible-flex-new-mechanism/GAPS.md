@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[475219 真纬切闭合与中心积分](notes/2026-12-05-47521999431-periodic-latitude-tangents-and-radial-center-velocities-change-the-fifteen-layout-spindle.md)在2160个非中帧纬圈/模式组合里得到1975组闭切修正。七个模型提出的全幅将曲率推至1.838845，实际取 .4 后十四参与网误差 .109017690→.108968614，独立十五网 .109061061→.109017721；所有已测曲率≤1.391454120，.716两球有限采样过。两终帽点与两极的严格初末下界继续成立。当前要同时改真实中帧及首末时间场，并重算每候选自己的共同诱导度量和连续管。
+
 [475202 三中心真径与整纬带](notes/2026-12-05-47520291158-three-spatial-radius-fields-and-whole-reference-bands-reduce-the-metric-error-on-fourteen-spindle-layouts.md)实际接受一次全幅，十三网峰 .109909534→.108985820，独立十四网 .109626589→.109017691；十四网和三焦区所测最大绝对曲率 1.389756671，两序球有限余首先仍为负。当前 $D_0<7.156447803$、$D_1>8.12128194872$、$\delta_E>.48241707336$。另有[两真硬帽点的独立端径证](results/R939-two-points-strictly-inside-the-preserved-spindle-caps-force-a-terminal-diameter-above-eight-under-every-change-of-the-free-surface.md)，只要保该终帽对和同初径预算，任意更动自由环后仍有 $\delta_E>.44198664003$；指定两极给 $\delta_{\rm mat}>2.28890316450$。新身体尚缺连续全点全时法管及同一度量的一百万分之一误差。[整闭面固定材半径唯一性](results/R939-an-isometric-motion-of-a-closed-surface-that-preserves-every-material-distance-to-one-center-is-rigid-even-across-conical-regions.md)适用于每个物料点半径不变，现做的变半径空间方向在其范围外。
 
 [475192 整纬带实恢复](notes/2026-12-05-47519235220-nine-whole-reference-bands-on-the-actual-spindle-have-an-infeasible-first-bending-model.md)在九时刻、九宽纬带各求两组proper刚姿，十三全网和三焦区已存。首LP要求1.3869，比零步的实峰1.38715050更严，未发现可行系数，0有限幅；独立十三网 $\epsilon=.109570083$、$|\kappa|_{max}=1.37448115$。当前实物仍是475181；已恢复刚姿并改用满足零步的几何窗与多个真实观测中心的正径场。
