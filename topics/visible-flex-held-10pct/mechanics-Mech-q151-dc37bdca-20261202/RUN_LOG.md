@@ -417,33 +417,9 @@
 
 [两批记录原文](notes/RUN_LOG_batches58_to59_history_4f20805d.md)。
 
-### 2026-12-04 07:27（Asia/Taipei） 第60批，四个手持空间实测、第二圈与实际极片释放
+### 第60至64批　手持峰与释放、薄壳折点及材料相位几何
 
-第59批源 `08135df36946e9306a8031418daa6b1d492777b2`、[PR66](https://github.com/Rogerhu12/math-research-public/pull/66)，普通合并 `8256d58f543dd5bdef4c200d7d70c58d652b43f9`，[Actions #65](https://github.com/Rogerhu12/math-research-public/actions/runs/47227661233)。本批手持源 `32229b6a41407d6504792996f381ae974d9ab4f2`、自由壳源 `9f6fd40f088af8c25c1ef4c0ffd021c0c49735aa`，六个新作业与接收的既有实场分开登记。[本批请求](parameters/extension_jobs_4f20805d_batch60.json) · [物量、来源与待核范围](results/extension_progress66_second_cycle_material_release_and_absolute_barriers_4f20805d.json)。
-
-H150/.4固定75°K24、软指270°细垫K20，.6固定80°M28、.8固定同步返310°K16各从真实父取得同面网相邻量。保留全部三层应变、两指力及真实位移、上下源矩和完整本级谱。自由壳登记H150/.6 M13满端双源角、D150三方位60场实角积分以及90°/K81在固定h=.010 mm的真实谷鞍；各自尚未过门的分量保留。0.2 mm第二圈、K16两释放、M13定幅谱、共同h=.005 mm势垒空间与另外48场源角读取均待各自实际返回。
-
-### 2026-12-04 07:35（Asia/Taipei） 第61批，手指接触面积及真实薄壳谷鞍源角
-
-第60批源码 `90a935cdd7d0edbda06301d81ab9f1baadfe82a9` 经PR67普通合并，合并提交 `62c74df5680e84d51814adb2c8e6bcad26ece337`，Actions #66/run47228614340。公开仓23:26 UTC实际pull；私仓23:30 UTC实际pull至 `3392e9fdf8f63944504c4bc19dd8b2dd65021d57`，两仓根README未变。23:31 UTC用两个已有公开快照核对协作者4份结果目录对象和9份笔记对象，路径及Git对象均相同。
-
-同一H150/.8软指270°实场的细指垫手力、幅及三层峰通过，接触面积差3.9272%；本级最低活动侧特征值为正，但两指扰动跨活动集，稳定性仍未决。共同h=.005 mm的K65谷鞍角积分测得85.00380%的垒比，角步对垒的相对影响2.95×10⁻¹¹；鞍中面与内面峰仍超2%。 H150/.2五角各自有i11和i12实场，按本支延拓55个后段控制。首批47个场中的五个中面峰另测512角，含材料迹均过。 [本批6个作业](parameters/extension_jobs_4f20805d_batch61.json)。
-
-### 2026-12-04 07:58（Asia/Taipei） 第62批，真实两侧、手指积分与独立角峰
-
-第61批源码 `6ee2424e1bf78d15f15675a4e36fe894f51f9c21`，PR68 普通合并为 `1eea012cad2887c94491c3ef9238157d538f0ccb`，Actions #67/run47232027285。新增H150初始8场、D150两方位40场的源角结果；原32场不再积分。30°原48环K81/M5的上下侧各三个状态源测完成，四个非零方位M5的经向临界厚度及±1%局部侧别均已通过。手指面积、不同手势的峰种类与当前网格的力/矩逐项列出。 [本批请求](parameters/extension_jobs_4f20805d_batch62.json)。
-
-### 2026-12-04 08:36（Asia/Taipei） 第63批，手持峰值、低厚度定幅后段与实际折点断点
-
-第62批源 `c2121ceae9e4854ea7b96ecb2fd377bdf532326c` 已由普通PR69合至 `e68c5d597f658b37ccad6ae7dffab6cf3c27511a`，实际触发#68 [run 47235743285](https://github.com/Rogerhu12/math-research-public/actions/runs/47235743285)。UTC 00:33:58 公库已实际拉取，根README为 `b9484a599d60e395cafa7258690df32bca330fc2`；私库00:35:51 UTC实际拉取时为 `f91824ac60d4bc6180e9920d249caacfde83f714`。
-
-新收0.2 mm固定90°细垫、H150/0.1三角30态，以及90°M7和W1各自的真实计算终点。报告列出14个选定实态的三层最大绝对主应变。第63批登记两个手持作业和三个自由壳作业，[冻结请求](parameters/extension_jobs_4f20805d_batch63.json) 共3719 B，SHA256 `b0ce37abebfb7267668538297290dd9508eeced829432ed1b073a63d4c7e471a`。手持局部空间的共同天然度量采用原生旧块、新旧交叉块与新增块。固定厚度的谷鞍能差与临界厚度中心分开验收，真实G5和后续空间实测另记。
-
-### 2026-12-04 09:25（Asia/Taipei） 第64批，固定材料相位字典几何实收及首点计算
-
-第63批源 `6e165cdd5720471b398997ffb0ade701a94f8b60` 已由PR70合至 `41dc56d341bd22ac10278a14e019f577acb7f7d0`，Actions #69 [run 47238973475](https://github.com/Rogerhu12/math-research-public/actions/runs/47238973475) 已启动。本轮执行服务返回502。UTC 01:23经API核对两仓main的README，公、私两份仍分别为 `b9484a599d60e395cafa7258690df32bca330fc2`、`f91824ac60d4bc6180e9920d249caacfde83f714`，只计远端文件身份核对。
-
-#62 [真实几何回件](notes/canonical_F5_geometry_received_4f20805d.md) 在16组实际材料节点通过，天然矩阵与驻定两个结果待算。唯一新作业直接恢复原几何工件，计算0.6 mm真实首点。后续历史入口已备，待首点实收。原手持与定幅作业继续沿各自真实来源运行。[冻结请求](parameters/extension_jobs_4f20805d_batch64.json)，845 B，SHA256 `660b2b36e48789b581e6adf6cf325850bc892eef64165e7fd620f587e773138a`。
+五批的运行号、输入参数、来源提交、实收项及未完成项见[当时的逐批记录](RUN_LOG_60_64_4f20805d.md)。原文 5078 B，SHA256 `ad7c0a57b4e2b25b9639c3d8b20afd6e3362b09152ce36b810f3b1e41ca9cc17`。
 
 ### 第65至67批运行历史（4f20805d）
 
