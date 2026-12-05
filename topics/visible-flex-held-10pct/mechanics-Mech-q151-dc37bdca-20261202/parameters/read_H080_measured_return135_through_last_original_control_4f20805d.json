@@ -1,0 +1,34 @@
+{
+  "run_id": 47506555501,
+  "job_id": 145632074368,
+  "source_commit": "8dafc9b6258746beb42c2b450e5bab35f2511a99",
+  "case": "H080-return135-verified-source-progress-from-actual-140-parent",
+  "archive_id": 15939156690,
+  "archive_bytes": 421965055,
+  "archive_sha256": "3843076e4ba94aeea984daecf04b6f3c46cdca7b0c4389c380bfb3c54945b2cb",
+  "archive_name": "q151-extension-47506555501-1-H080-return135-verified-source-progress-from-actual-140-parent",
+  "producer_request": [
+    "parameters/H080_return135_verified_immutable_progress_4f20805d.json",
+    "a2775979b3e25fa574b02f74311e21c061864bab3a7de8b5c70b58cd292e81e8"
+  ],
+  "producer_entry": [
+    "scripts/amplitude_H080_return135_verified_immutable_progress_4f20805d.py",
+    "b2acf9c579d8609ec4923464aeccaaba00faf8f0250f58947d78b9bb64fe0a01"
+  ],
+  "archive_reader": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "incoming_registration": [
+    "parameters/receive_H080_actual_six_return_fields_through140_and_135_stop_4f20805d.json",
+    "e6a95e0487d9f7157e9c52c68941ec7c7179cf467dac20643f40c8c902cd1b92"
+  ],
+  "incoming_history": [
+    "results/runs/47481123765/extension-1-H080-return165-actual-iteration2-mapped-current-source/output/phase_history.csv",
+    "a916cca9bb07a7e82946a25a4af578885e0d268c14810471e0c7370cd84e5808"
+  ],
+  "history_identity_sha256": "e8103d4da68d6930d6ce72e855a4ec74983d5b9ea392227b0c2b2390c476b807",
+  "history_contract": "e0fe20533252fada1581c16f4fd782f67ef5041acc7f58a02b5a01854b0bb9cc",
+  "last_original_sha256": "193b2177788ead6e621d7748f10b327cfd72c8f87af100418e50a9fa35e5ec6a",
+  "original_stopped_sha256": "4ef3a327cb126069d77dd3f574de6a72ad5db68d5fc8866502b74a768404320e"
+}

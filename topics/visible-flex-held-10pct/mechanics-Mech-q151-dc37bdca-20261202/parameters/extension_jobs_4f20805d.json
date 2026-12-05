@@ -1,105 +1,51 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 211: continue three true first-cycle grip histories from their own complete 194 archives, with exact material-state replay and unchanged full G5 acceptance. Record the time spent in actual source calls, and use at most two ordinary fingertip-travel updates at the same cached shell field within the original search budget. Read the completed original M11 high-amplitude and 60-degree affine saddle archives without resolving them. Receive the measured 45-degree one-percent-thicker local force minimum and the original per-node material-tangent timings. Record actual rules pull attempt 29.",
+  "purpose": "Extension 212: enlarge the 45-degree fold to M11 from each of its own measured 48-ring G3 and G5 parent fields, retaining both original complete 3744-coordinate material blocks and measuring only the 780 new virtual works and matrix borders before actual relaxation. Read the original H080 phase-only return archive with its first 45 accepted controls unchanged. Read the original one-percent-thinner 90-degree wall and conditional flanks without new equilibrium or matrix work. Receive the actual M11 high-amplitude minimum and its M9 comparison. All current hand histories continue in their existing jobs.",
   "jobs": [
     {
-      "name": "contact-H060-soft-free-own-i12-through-first-return",
-      "script": "contact_H060_measured_first_return_from_complete_archive_4f20805d.py",
+      "name": "a45-M11-coupled-fold-from-both-actual-48-ring-M9-center-fields",
+      "script": "fold_a45_M11_coupled_center_from_two_actual_M9_fields_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H060_soft_free_194_archived_field_to_first_return_4f20805d.json",
-        "--plan-sha256",
-        "d52d653026f5a0fee35e9fd4fb49a9b9e23dd65f1e83c70be5f071b35b8ac22a",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "-1",
+        "--request",
+        "parameters/fold_a45_M11_coupled_center_from_two_actual_M9_fields_4f20805d.json",
+        "--request-sha",
+        "96bd058a24e5e0965c7e55d5628a687fcaf08cd94a9dd21ab054175d4d5b948b",
         "--minutes",
-        "270"
+        "265"
       ]
     },
     {
-      "name": "contact-H060-fixed-sync-own-i9-through-first-return",
-      "script": "contact_H060_measured_first_return_from_complete_archive_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H060_fixed_sync_194_archived_field_to_first_return_4f20805d.json",
-        "--plan-sha256",
-        "fbbb7b7daa9e25ff92976f23e5ea89a1c82aa5f790e3ab69c685e9c92998cf41",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "-1",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "contact-H040-soft-sync-own-i6-through-first-return",
-      "script": "contact_H040_soft_sync_actual_first_return_after_measured_pad_replay_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H040_soft_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
-        "--registration-sha256",
-        "8d64281a2c1da5a129ab0836a302bea916b4b6e9fea2979b4d52ce6cebf4730f",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H040_soft_sync_194_archived_field_to_first_return_4f20805d.json",
-        "--resume-sha256",
-        "b0ac73204c5d863eed4d6682e19d9ff65977a17e571c0276b25d1fd1068b99b4"
-      ]
-    },
-    {
-      "name": "a90-read-actual-M11-high-amplitude-branch-and-adjacent-M9-root",
-      "script": "read_a90_M11_measured_branch_from_its_actual_archive_4f20805d.py",
+      "name": "H080-read-original-return135-through-last-measured-control",
+      "script": "read_H080_measured_return135_through_last_original_control_4f20805d.py",
       "args": [
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
         "--registration",
-        "parameters/read_a90_M11_measured_minimum_from_actual_204_fields_4f20805d.json",
+        "parameters/read_H080_measured_return135_through_last_original_control_4f20805d.json",
         "--sha256",
-        "fec5f912dd851e3aa30ee0f7a0c5fff6929315f9e059ca0b98030f839fde11ad"
+        "67e8a0b2f99faadb82836ce7b88d1c09697968c41295932db2623c81d48a66a5"
       ]
     },
     {
-      "name": "a60-original-affine-saddle-and-connected-pair-from-actual-archive",
-      "script": "read_a60_same_branch_saddle_and_measured_affine_pair_4f20805d.py",
+      "name": "a90-read-actual-minus-one-percent-local-minimum-and-measured-flanks",
+      "script": "read_a90_actual_negative_neighbor_wall_and_measured_flanks_4f20805d.py",
       "args": [
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
         "--registration",
-        "parameters/read_a60_same_branch_saddle_and_measured_affine_pair_4f20805d.json",
+        "parameters/a90_actual_minus_one_percent_wall_and_flanks_4f20805d.json",
         "--sha256",
-        "aed13dbd56064078fde2f6acb699191cacf09705539b230b3f296eba84fbb171"
+        "0b06a5fffedd4453f190a285efefc17c5ca9379108fd98abceb2af80e2e4d162"
       ]
     }
   ]

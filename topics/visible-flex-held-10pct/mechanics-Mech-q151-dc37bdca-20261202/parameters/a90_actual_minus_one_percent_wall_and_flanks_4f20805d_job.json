@@ -1,0 +1,14 @@
+{
+  "name": "a90-read-actual-minus-one-percent-local-minimum-and-measured-flanks",
+  "script": "read_a90_actual_negative_neighbor_wall_and_measured_flanks_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--registration",
+    "parameters/a90_actual_minus_one_percent_wall_and_flanks_4f20805d.json",
+    "--sha256",
+    "0b06a5fffedd4453f190a285efefc17c5ca9379108fd98abceb2af80e2e4d162"
+  ]
+}

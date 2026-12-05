@@ -1,0 +1,14 @@
+{
+  "name": "H080-read-original-return135-through-last-measured-control",
+  "script": "read_H080_measured_return135_through_last_original_control_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--registration",
+    "parameters/read_H080_measured_return135_through_last_original_control_4f20805d.json",
+    "--sha256",
+    "67e8a0b2f99faadb82836ce7b88d1c09697968c41295932db2623c81d48a66a5"
+  ]
+}
