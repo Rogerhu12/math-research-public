@@ -1,0 +1,26 @@
+{
+  "jobs": [
+    {
+      "name": "H010-own-45-degree-zero-face-actual-outgoing-and-return-history",
+      "script": "amplitude_H010_actual_zero_face_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_actual_zero_face_history_step5_4f20805d.json",
+        "--plan-sha",
+        "f5815382ded3fb967db32314b6070152ae3541c28d4df9d07da8ece68facd075",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47404844908/1/H010-actual-35deg-iteration65-cached-G3-inverse-continue/15891890279/f56d124e2e445b5f31fc0606837d04e4ef0ece869dc77311ed20a3666dffaa8c"
+      ]
+    }
+  ]
+}

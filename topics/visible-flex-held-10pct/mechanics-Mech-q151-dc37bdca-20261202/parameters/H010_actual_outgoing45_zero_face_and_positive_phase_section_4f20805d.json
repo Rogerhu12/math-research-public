@@ -1,0 +1,51 @@
+{
+  "schema": "q151-H010-outgoing45-actual-zero-face-source-registration-v1",
+  "output": "results/source_receipts/H010_actual_outgoing45_zero_face_and_positive_phase_section_4f20805d.json",
+  "input_root": "results/runs/47450905019/extension-1-H010-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT",
+  "public_results_commit": "d89173042b72a1b5ce9cf852dee0911b194c30fa",
+  "run_id": 47450905019,
+  "attempt": 1,
+  "case": "H010-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT",
+  "source_commit": "3fdefb52b08df42d087d3f0f268051d6949c307a",
+  "job_id": 145452213500,
+  "input_files": {
+    "run.json": {
+      "bytes": 92312,
+      "sha256": "329cb00fcda9df272b9d8d2099a3eece0e1eefc66d020d9e7bb966fb442662bd"
+    },
+    "output/boundary_event.json": {
+      "bytes": 22143,
+      "sha256": "bccf13960be26790e2c3a94418c1876a4e695b58480af93c918cf0010dfabd5b"
+    },
+    "output/boundary_identity.json": {
+      "bytes": 4622,
+      "sha256": "c2234db7d8611fe26b0ebd09ff67f40031c2dc996b10bb1eac50c1d0084d36bb"
+    },
+    "output/event_source.json": {
+      "bytes": 9881,
+      "sha256": "af7745c25d0de3c3ffd9590ff9d8c3c7a5dd415759d8d7156c8e5e8eeca3df19"
+    },
+    "output/tangents/G3/tangent.json": {
+      "bytes": 5124,
+      "sha256": "21c229722f56fbf65b68c902018d1ffefa6f61431d1610ac8152aec6613b2c4f"
+    },
+    "output/tangents/G5/tangent.json": {
+      "bytes": 5153,
+      "sha256": "124a960b58d39b626bf15ea45b15a513e952dd24562a8d6976264a3fcf7f5c76"
+    }
+  },
+  "artifact": {
+    "id": 15906669899,
+    "bytes": 647638938,
+    "sha256": "870523af6cc678b99166f0f6339a5bf11bb58b03a37a7412dc3ea84c8d538352"
+  },
+  "execution": {
+    "entry": "amplitude_H010_outgoing45_actual_zero_face_4f20805d.py",
+    "entry_sha256": "865ff6efd91dcf5897fa3e98f93b5878804feb3c67b830c992085dbcecaca489",
+    "parameter": "parameters/amplitude_H010_outgoing45_actual_zero_face_4f20805d.json",
+    "parameter_sha256": "6e2da677e4a4e37f0340ccd4261f412e6467c4d8a3b38247989a2782c8bf0103"
+  },
+  "history_contract": "5283f150716d7db7a47e27c5cb665f5efadaabdc36475d0ac10d00de94162b11",
+  "event_contract": "b70d79d10809c8992348523e630d8bab21d8dc8c69d3b14b6f2ae767310f409e",
+  "corrected_x_sha256": "79d4cbdca9e3b053d4f62275041962f20e36fcc3098c06e7d350a6dc95f81bd8"
+}
