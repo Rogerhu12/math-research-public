@@ -39,7 +39,8 @@ jobs:
         with:
           python-version: '3.12.14'
       - name: Install the exact array and interpolation dependencies
-        run: python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
       - name: Verify both earlier physical archives and recover the original shoulder without evolution
         env:
           GH_TOKEN: ${{ github.token }}
