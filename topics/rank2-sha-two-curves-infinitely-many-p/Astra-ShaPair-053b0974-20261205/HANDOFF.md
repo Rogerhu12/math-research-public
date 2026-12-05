@@ -32,6 +32,7 @@
 - R50同一个二维原native/惰DP格，ordinary支撑恰通常有限；成功p斜率m/(p−1)+O_p(logm)，全局lim logNorm/m=2Σ_success logp/(p−1)。有限支撑有限prime-power积，未得独立下界；惰½nlogn成本保留。
 - R52固定惯素池相容HNF及整syzygy付全球原像，有限S饱和log指数O_S(N)。无条件canonical entire R保全部原矩形理想；completion列不能当代数列。
 - R51 Fouvry密度一split p有q≈p^(64/33)，同q两原MW有限行非零；五basis与双负池的20选择可固定四正两负于无限p。真Weil pairing/负usual Sel_p strict kernel0。此forced-split thin供给是可选加强。
+- R53惰p补篇已付full coefficient order、actual lattice唯一性及p处通常/q处横截条件，容许largefactor的惰子列；尚无几何factoring或首ϖ非零。
 - R53实际逐位比较：受控ordinary p全部order-p负Gaussian donor的Sel_λ∞=0，BT2026 Th3.1给真L(1)非零；正socle仍1+dim原Sha[p]。R54双标负侧Sel=F/O，BT2020 Th4.4普通GL2型rank1逆给混合L′非零；不自动扩至惰p或识别原κ。
 - R55原全角同零⇔各真coset同一指数小正值；短线、全Gaussian平移与平均误差已付。原thin中段未闭，但largefactor R185/SA R2228无需这个中段。
 - R56同旧点的真代数列、完整双积像、crossed旧极清除均已证。规范单B逆additive首极B^sT*、native首branch1/√2；旧点值收敛不代替邻域延拓或全位盈余。
@@ -47,7 +48,7 @@
 
 09:34–09:38 UTC终端恢复，旧cwd已消失；在同路径重新depth1/tree:0部分克隆两库并真实pull main成功。公根/题面/私根blob均未变。此前终端502期间API CAS不记作pull。09:54 UTC环境再次reconnecting，终端收尾报告network approval取消；远端核R46精确子式已推、全窗补篇未推，按根8/17改fresh-head CAS保存。恢复后不重推旧R7或11f18dcc补篇。10:39、11:04、11:25及12:09重试仍502；两库API核规则未变，不记作pull。
 
-- public_read_commit: 32f57c635a969ecff30415f13460d32476f9029f
+- public_read_commit: 312f85151aaccbd8a6e6c90124a81872e6331153
 - private_read_commit: 8fdaa1b812d3fa24a333d2388336557482c10938
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

@@ -288,3 +288,5 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 完整证明：[原旧点与真代数列](results/R56-algebraic-old-mark-columns-and-the-actual-original-poles.md)。同旧作用的惯素差（亦可取两惯素乘积B≡1 modM的单D_B）给与R52完全同good局部像的全球代数三角基，未把HNF completion冒充代数。有限成功S下原修正K=J−E1−E2在所有annuli/tame块的两单轴像交恰full product，统一Gauss界合shell给真整矩阵。原完整J的crossed算子(bV−U)(bU−V)精确清旧水平/垂直极且保pooled像；真实nearest residue非零。规范单B逆元有确切additive首极B^sT*、同几何点短lift正则；B大时native半径恰1/√2且四处平方根branch。其它原像的真旧轨迹值可绝对收敛，仍不供共同邻域的解析延拓/全位净盈余。
 
 - [R57](results/R57-one-explicit-common-negative-rank-one-donor-field.md)（已证明，中间结果）：共同 $J=\mathbf Q(\sqrt{-311})$ 分裂全部旧坏素；完整有限整数证书给 $L'(E_{42607},1)/2>4.01969$、$L'(E_{68109},1)/2>5.60398$，故两负扭均秩一且通常Sha有限。已独立执行所有系数与尾界；固定供体不代替原正点首λ非零。
+
+- R53 [惰研究素数补篇](results/R53-supplement-the-inert-study-prime-cartan-coefficient-lattice.md)：完整系数环由真Galois trace给出，ϖ=i(ζ−ζ⁻¹)；局部表示与原Tate模块标量扩张一致，残余局部绝对不可约给actual lattice唯一性。p处通常有限条件、q处有限/横截两线与full matrix Galois algebra均整比较。未供原点首ϖ非零。

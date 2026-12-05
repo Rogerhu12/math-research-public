@@ -92,3 +92,5 @@ R56把代数finite-jet基、full product像、crossed真实清旧极与canonical
 ## R57：共同负供体已经固定
 
 $D=-311$ 的全部旧处分裂及两负扭rank1、通常Sha有限已由完整整数证书证明。转移private R185/SA R2228时无需再寻负供体。优先补原full Cartan点的首λ/原Γ；thin forced-split分支的R55中段只是更强可选供给问题，不是首目标的必要入口。
+
+- R53惰p补篇已付本地系数环/实际格/通常条件；不再以ordinary filtration作为largefactor包惰p子列的阻断。原几何torsor的factoring、首ϖ或Γ仍分别要证。

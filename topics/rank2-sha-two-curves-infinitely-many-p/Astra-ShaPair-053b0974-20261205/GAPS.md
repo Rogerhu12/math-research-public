@@ -460,3 +460,7 @@ R56原像的代数身份与局部shell product已不是缺口；实际正则旧�
 ## R57：显式共同负域与当前最短缺口
 
 共同 $J=\mathbf Q(\sqrt{-311})$ 两负扭已有严格正导数证书与通常rank1/Sha有限。已有large-factor $p>q^{2/3+\epsilon}$ packet可取固定进程 $q\equiv-1\pmod{1244}$，研究p无需先指定普通。下一篇须逐项转移固定有限族及真实全标记，不能把E39/J−23的强index/second-GZ归一自动搬来。最终仍须原正点首λ或原Γ跨p非零；非扭性、供体零Selmer与多个q各自非扭均不够。
+
+### R53 inert appendix
+
+p惰时F=Qp²(ζp)^{c}全分歧degree p−1，ϖ=i(ζ−ζ⁻¹)为uniformizer；η在K_p完全平凡。本地绝对不可约使actual Tate lattice与E⊗O_F同型，足以搬通常Kummer有限条件。不可把局部格唯一性当成原cycle factoring或first digit供给。
