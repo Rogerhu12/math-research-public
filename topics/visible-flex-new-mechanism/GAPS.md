@@ -2,6 +2,8 @@
 
 ## 非平面纬线的共同度量与真实可变极帽，2026-12-05
 
+[两极全时正坐标与一般共同标量的首次实算](notes/2026-12-05-47482528878-the-two-pole-charts-are-globally-invertible-through-time-but-the-scalar-sphere-metric-misses-the-moving-worlds.md)给出全部 7296 时空盒真 $\det D\chi>.04539352961$；两步主动空间改变后，独立十七帧的全谱误差 $.932673/.941434$，高于此前的非共形参考。新物理场测得 $\max|\kappa|=1.336669$，原径取样 $7.16757$，新共同标号双弦给 $2.248824$。真全体管、未标像距及共同 $g$ 仍须付；全世界六迹与末态椭圆算子已存，足以独立续算。
+
 [六轮双点法球及九帧面积的整球续算](notes/2026-12-05-47477603873-two-moving-normal-balls-and-nine-area-derivatives-reduce-the-full-nonplanar-sphere-error-to-twelve-percent.md)用 12 个新方向、72 幅实际空间电影，把同一参考度量的两个独立九帧误差降到 $.11984029/.11991486$；最大已测曲率 $1.210$，$D_0$ 数读 $7.36330$，同末极弦给材料幅 $2.21893$。两号采样法球均通过，连续全时管仍待。两极原为刚性开帽。[初态心速消元](notes/2026-12-05-47476173460-eliminating-center-velocities-reduces-the-nonplanar-sphere-error-and-the-endpoint-volumes-separate-after-the-diameter-test-fails.md)所留的上一对固定几何经[完整面积、体积有向积分](notes/2026-12-05-47477143349-the-two-exact-endpoint-areas-of-the-center-reduced-spheres-exclude-a-common-metric-and-their-enclosed-volumes-differ.md)严证任意共同 $g$、任意重标仍有 $\epsilon>.001318966857$，两绝对体积差 $>.06186725$；该面积下界仅属旧两帧。
 
 [有限解析带的非线性逐片唯一性及 31 条真接圈](results/R939-two-realizations-of-one-metric-agree-across-finite-analytic-bands-unless-a-whole-first-interface-is-asymptotic.md)还排除以已存初度量和刚性开帽在同一解析分片中作任何非刚性精确延拓。每一接圈至少一真材料角的圆向法曲率绝对值 $>.99502487$。目前已将两个可变的同球面度量非圆真极盘接入全体空间参数，保其开片精确 $g$ 并将真实截形变化延展过整桥；全面积、全 $g$ 与两号管须在新世界重新检验。[面积与体积的完整矩公式](results/R939-vector-area-moments-and-an-affine-center-velocity-functional-enclose-the-intrinsic-area-and-the-world-volume-of-a-whole-spatial-latitude-sphere.md) · [中心线真最近足与整管充分条件](results/R939-a-rolling-centerline-ball-controls-the-true-normal-to-a-nonplanar-section-and-its-entire-two-sided-spatial-tube.md)。
