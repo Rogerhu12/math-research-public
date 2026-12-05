@@ -10,7 +10,7 @@ def direction_offset(A,B):
     _,nearest=cKDTree(B).query(A);n,m=len(A),len(B)
     fit=np.mean(np.exp(2j*np.pi*(nearest/m-np.arange(n)/n)))
     rev=np.mean(np.exp(2j*np.pi*(nearest/m+np.arange(n)/n)))
-    reverse=abs(rev)>abs(fit)
+    reverse=bool(abs(rev)>abs(fit))
     if reverse:
         _,nearest=cKDTree(B[::-1]).query(A);fit=np.mean(np.exp(2j*np.pi*(nearest/m-np.arange(n)/n)))
     shift=int(np.rint(np.angle(fit)*m/(2*np.pi)))
@@ -85,6 +85,12 @@ def main():
     for j in ns['times']:
         with np.load(folder/f'shared-hard-{j}.npz') as H:
             for k in ns['layouts']:
+                if not j and k==0 and cfg.get('retained_initial_pencil'):
+                    with np.load(folder/cfg['retained_initial_pencil']) as r:
+                        lo,up=r['lower'],r['upper'];reference[k]=(lo.copy(),up.copy())
+                        emit('restored_initial_pencil',frame=j,layout=k,lower=lo.tolist(),upper=up.tolist(),vertices=len(r['X']),
+                             triangles=len(r['F']),parity=r['parity'].tolist(),complete_surface_projection_distortion_certified=False)
+                    continue
                 name=f'shared-reference-{k}.npz' if not j else f'shared-actual-{j}-{k}.npz'
                 with np.load(folder/name) as F:X,n,f,shape=build(F,H,192,29,ns['hard_angular_stride'])
                 r=band(X,f,1.,1.,1.,ns['eigen_count']);up=r['upper'];lo=r['lower']
@@ -101,5 +107,5 @@ def main():
                      largest_quotient=float(near.max()),mode=1+int(near.argmax()),ordered_ratios=near.tolist(),
                      max_eigensystem_residual=float(max(np.max(r['cr_residual']),np.max(r['p1_residual']))),
                      complete_surface_projection_distortion_certified=False,finite_physical_eigenvalue_bound=False)
-    emit('complete',new_physical_evaluations=0,new_weak_spectral_pencils=2*len(ns['times'])*len(ns['layouts']))
+    emit('complete',new_physical_evaluations=0,new_weak_spectral_pencils=2*(len(ns['times'])*len(ns['layouts'])-int(bool(cfg.get('retained_initial_pencil')))))
 if __name__=='__main__':main()
