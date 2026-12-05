@@ -75,21 +75,25 @@ def time_coefficients(times,coeff,t):
 
 
 class MaterialMovie:
-    """Optional accepted layer, applied at the input to the unchanged parent."""
+    """Accepted layers composed at the input, using the retained full second-order chain rule."""
     def __init__(self,parent,family):
         self.parent=parent;self.initial=parent.initial
         with np.load(family,allow_pickle=False) as z:
             self.times=z["times"].copy();self.coeff=z["coeff"].copy()
             self.layer=mat.Layer(z["knots"],int(z["angular"]),float(z["entry_bound"]))
         if np.any(self.coeff[0]):raise ValueError("The new fixed initial metric must not change")
+        self.layers=[mat.Layer(self.layer.k[3:-3],self.layer.na,self.layer.entry_bound)
+                     for _ in range(self.coeff.shape[1])]
         for row in self.coeff:
-            self.layer.c[:]=row[0];self.layer.certificate()
+            for layer,co in zip(self.layers,row):
+                layer.c[:]=co;layer.certificate()
     def eval(self,t,x,u,second=True):
-        self.layer.c[:]=time_coefficients(self.times,self.coeff,t)[0]
-        if not np.any(self.layer.c):return self.parent.eval(t,x,u,second)
+        values=time_coefficients(self.times,self.coeff,t)
+        if not np.any(values):return self.parent.eval(t,x,u,second)
+        for layer,co in zip(self.layers,values):layer.c[:]=co
         class Source:
             def eval(_,q,a):return self.parent.eval(t,q,a,True)
-        F=pullback(Source(),self.layer,np.asarray(x),np.asarray(u))
+        F=mat.compose(Source(),self.layers,np.asarray(x),np.asarray(u))
         I=mat.tensor(F);N=np.cross(F["T"][:,0],F["T"][:,1]);N/=np.linalg.norm(N,axis=1)[:,None]
         F.update(I=I,G=I,N=N,frame=F["T"])
         if not second:F.pop("acc",None)
@@ -127,7 +131,14 @@ def main():
             print("MATERIAL_KNOTS_MATCHED_TO_ACTUAL_PHYSICAL_TIMES",json.dumps(dict(
                 old=old_times,new=times,preserved_nonzero_indices=active_times),default=mat.scalar),flush=True)
         if np.any(accepted[0]):raise ArithmeticError("The carried actual family changes the initial metric")
-    history=[];movie=None;restore_ns=0
+    parent_family=None
+    if cfg.get("parent_material_family"):
+        with np.load(args.input/cfg["parent_material_family"],allow_pickle=False) as z:
+            assert np.array_equal(z["times"],times) and np.array_equal(z["knots"],knots)
+            assert int(z["angular"])==angular and float(z["entry_bound"])==entry
+            parent_family=z["coeff"].copy()
+        if np.any(parent_family[0]):raise ArithmeticError("The parent changes the fixed initial metric")
+    history=[];movie=None;restore_ns=0;composed_path=None
     definition=cfg["frozen_physical_definition"]
     for index in cfg["time_indices"]:
         model=models[index]
@@ -151,6 +162,8 @@ def main():
             stamp=time.perf_counter_ns()
             module=importlib.import_module(Path(movie_cfg["source_script"]).stem)
             movie=module.Movie(movie_cfg,args.input)
+            if cfg.get("parent_material_family"):
+                movie=MaterialMovie(movie,args.input/cfg["parent_material_family"])
             counts["world_instances_constructed"]+=1;restore_ns=time.perf_counter_ns()-stamp
         retained=RetainedPoints(Frozen(movie,t),index,args.out,counts,definition,x,u,W,cfg["physical_batch"])
         layer=mat.Layer(knots,angular,entry);attempts=[]
@@ -190,6 +203,13 @@ def main():
         np.savez_compressed(path,times=times,knots=knots,angular=angular,entry_bound=entry,coeff=accepted,
             frozen_physical_definition=definition,fixed_reference_definition=cfg["fixed_reference_definition"],
             actual_trial_completed=True)
+        if parent_family is not None:
+            composed_path=args.out/"accepted-composed-nine-time-material-family.npz"
+            np.savez_compressed(composed_path,times=times,knots=knots,angular=angular,entry_bound=entry,
+                coeff=np.concatenate((parent_family,accepted),axis=1),
+                frozen_physical_definition=definition,fixed_reference_definition=cfg["fixed_reference_definition"],
+                composition_order="physical movie after layer0 after layer1 ...; newest layer acts first on input",
+                actual_trial_completed=True)
         state=dict(status="in_progress",counts=counts,models=history,world_restore_ns=restore_ns)
         (args.out/"summary.json").write_text(json.dumps(state,default=mat.scalar,indent=2)+"\n")
     state=dict(status="complete",counts=counts,models=history,world_restore_ns=restore_ns,
@@ -199,7 +219,8 @@ def main():
     (args.out/"summary.json").write_text(json.dumps(state,default=mat.scalar,indent=2,allow_nan=False)+"\n")
     print("NEW_REFERENCE_ACTUAL_COMPLETE",json.dumps(dict(status="complete",counts=counts,
         world_restore_ns=restore_ns,scientific_wall_ns=state["scientific_wall_ns"],
-        accepted_family=record(path),summary=record(args.out/"summary.json")),default=mat.scalar),flush=True)
+        accepted_family=record(path),composed_family=None if composed_path is None else record(composed_path),
+        summary=record(args.out/"summary.json")),default=mat.scalar),flush=True)
 
 
 if __name__=="__main__":main()
