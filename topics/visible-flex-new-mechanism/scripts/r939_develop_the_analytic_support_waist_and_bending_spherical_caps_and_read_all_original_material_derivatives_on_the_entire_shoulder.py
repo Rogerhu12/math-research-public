@@ -69,6 +69,16 @@ def six(trace,u):
     return np.stack([X[i,j] for i,j in orders])
 
 
+def true_waist_jet(wa,u):
+    lo=np.zeros_like(u);hi=np.full_like(u,PER)
+    for _ in range(57):
+        mid=(lo+hi)/2;v=wa.evaluate(mid)[0];lo=np.where(v<u,mid,lo);hi=np.where(v<u,hi,mid)
+    th=(lo+hi)/2
+    _,X=wa.evaluate(th);r,_=wa.radius(th);c=np.cos(th);s=np.sin(th)
+    T=np.zeros_like(X);T[:,2]=1.;e=np.stack((-s,c,0*c),axis=1)
+    return np.stack((X,T,wa.R*e,0*X,0*X,-wa.R*np.stack((c,s,0*c),axis=1)/r[:,None]))
+
+
 def state_mean(u,F):
     d=F.transpose(1,0,2)
     p=CubicSpline(np.r_[u,u[0]+PER],np.concatenate((d,d[:1])),bc_type='periodic')
@@ -89,6 +99,7 @@ def main():
     rr=np.unique(np.r_[np.linspace(0,clock.end,spec['read_radius_count']),np.linspace(.003,.035,17)])
     for beta in spec['beta']:
         wa=Waist(spec['R'],spec['d'],beta);tau=beta/spec['beta'][-1];h=h0+tau*(spec['terminal_h']-h0)
+        true_inlet=true_waist_jet(wa,uh)
         row=dict(beta=beta,cap=[S*h,h,alpha/h,H],levels=[],start_support=wa.evaluate(np.array([0.,pi/2]))[1][[0,1],[0,1]].tolist())
         book['phases'].append(row);previous=None
         for k,lev in enumerate(spec['levels']):
@@ -127,7 +138,7 @@ def main():
             rrout=file(f'analytic-waist-held-{beta:.3f}-{N}.npz',s=rr,u=uh,six=samples)
             r=dict(angles=N,steps=flow.steps,stations=len(rs),curvature=kmax,gram=gmax,radius=radius,
                    closure=closure,periodic_join_residuals=seam.tolist(),native_six_vs_model=raw_max.tolist(),
-                   native_model_k=model_max,definition=obj,held=rrout,states=T)
+                   native_model_k=model_max,exact_inlet_six=np.linalg.norm(samples[0]-true_inlet,axis=-1).max(axis=1).tolist(),definition=obj,held=rrout,states=T)
             if previous is not None:
                 z=np.linalg.norm(previous-samples,axis=3);peak=np.unravel_index(z[:,-1].argmax(),z[:,-1].shape)
                 r.update(cross_all_six=z.max(axis=(0,2)).tolist(),cross_rim=z[-1].max(axis=1).tolist(),
