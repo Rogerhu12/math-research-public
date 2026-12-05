@@ -88,3 +88,7 @@ For the actual angular h, additive logarithmic convolution is invertible when in
 ## R30原a₂的横向输入
 
 所有固定H的原a₂已由有限、固定阶数导数真实提取；任何非零深度足以判定通常主部有限。剩余是证明无穷p有a₂≠0，或别的原充分判据成功。需要新跨p输入；不能由所有H可计算、核固定于H、或O_H高度推得非零。实际[β]原平移可保失败零阶，研究其可严格继承的残数壳及固定矩阵；原R41对角也须先证真正结构比较。
+
+## R31完整moving项之后
+
+原signed cubic已可从两个完整moving Mellin核与低层shell算回。须证明它们的实际和在无穷p非零；三个旧平滑只给同一canonical中心倍数。继续实际dyadic shifted单位的两动行，保留原双正轴商，不能用伴随rank0/1的非零替换未证明的原test-vector传递。

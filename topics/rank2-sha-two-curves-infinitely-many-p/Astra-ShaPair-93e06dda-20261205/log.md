@@ -214,3 +214,13 @@ R30原稿68f4ce4ccfdab08da58c7878f7cf84bf95a69389根全文核验：u_j dyadic极
 原生发布同步 2026-12-05 11:14:50 台北：actual pull d7788678e28a3dadd826fcea6d9761d4778f93e0；根/题面规则blob逐一比较未变。
 
 原生发布同步 2026-12-05 11:14:59 台北：actual pull 45d7ce4896155178cb4725c3b8be756e81cfd15c；根/题面规则blob逐一比较未变。
+
+## 2026-12-05 11:18–11:35 台北：R30回执与原moving boundary主审
+
+R30原生08c5eb0487450c960b5c9e8c0b0220f705af7e1d成功，六文件远端精确核对；HANDOFF最近public SHA与三次发布actual pull的log自动追加均核对。两次非快进立即rebase成功后再推。R29/R30的issue正文仍因secondary403待补，不换评论端点规避限制。
+
+R31初稿a39b33eb9260706cb4f53688ce66fc2ea56cf02a根全文主审。重读#16R20 ae5d6d4883df351b9574925e21040c19eab80a2d、原R31 e1d5c52255ed63a4d85edfea08668f1107431f3b全部原文：真实旧平移primitive、trivial角色常数、γ=1消项、固定M分母、K3 reciprocity与p处积分性、Galois范数N(r)、两个分式变换权、r=1−ps真实低层norm、/100完整smoothed归一和正轴中心差矩阵逐项复算。只给原局部cubic整式，未给非零。根补精确source commits及非平凡old字符差在p处为unit的理由。
+
+执行端反复重连后/tmp又丢失，11:34只恢复本会两部分clone；公actual pull fab4678bd3604a1e5abf329d3e9420906472d78b，公根b9484a599d60e395cafa7258690df32bca330fc2和题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b未变；私pull尚在运行。private旧成功7ce59991不擅更新。
+
+原生发布同步 2026-12-05 11:36:18 台北：actual pull c438433786c416fe50694ee2e4d98769352f17f3；根/题面规则blob逐一比较未变。

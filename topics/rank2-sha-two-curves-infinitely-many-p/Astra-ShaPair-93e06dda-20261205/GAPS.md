@@ -144,3 +144,7 @@ R27 (7)是两原CLS首位的完整公式；(10)中预定有理trace只同余一�
 ## R30：精度和零阶均已对齐，仍缺跨p供给
 
 a₂是实际trivial-Teichmüller Mellin二阶系数。全H插值去掉了c_p中特定高阶污染，usual无限⇒a₂=0是已登记必要条件；没有反向断言。Gaussian外系数的精度必须H，即使共同校准只需H−2；不能利用假设M_j∈π⁴把逐项外系数偷降四位，因为该整除只在完整原和之后成立。H增长时核的2^j支撑和常数变动，固定H的O_H(p^H)不能拿来优化随p增长的H。原[β]平移虽保零阶，仍需真实矩阵非零界。
+
+## R31：canonical中心与全形式矩阵
+
+真三项式与积分性已付，r≡1modp壳不可删除。三个旧5平滑的两正轴primitive矩阵在分式域秩2，中心却皆5s_t(0)Xi；额外形式秩来自chosen primitive乘scalar的导数，不能给第二个canonical差。因此尚须原完整moving和非消失或真正的两轴global comparison。

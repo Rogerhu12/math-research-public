@@ -78,3 +78,7 @@
 ## R30：原ordinary二阶系数的每个固定深度
 
 [完整证明](results/R30-every-fixed-depth-of-the-original-ordinary-quadratic-coefficient.md)。固定H≥3、p>H+2，原a₂ modπ^H由H−2个固定dyadic简单极核及原Dʲf的connected traces恢复。相同B校准后插值权为(−1)^(j−1)binom(H−2,j)/j²。原usual无限时a₂严格为零（引用R24），故任意深度非零给通常主部有限，包括c_p四位消失而a₂非零的可能情形。预定整数height O_H(p^H)不足排π^H；没有原读数在无穷研究p非零的证明。
+
+## R31：原signed cubic的真实旧角色三项式
+
+[完整证明](results/R31-old-character-triangles-for-the-original-signed-cyclotomic-cubic.md)。通过对实际Chow primitive的两次旧平移投影保留全部原角色，三项边界变成有序角色三角。精确保留两个projective Mellin核、r≡1modp的低层shell、全部Galois norm因子与smoothed /100，恢复原signed cubic modp。三个旧5平滑的全形式矩阵虽秩2，canonical中心仍只有同一Xi的一维倍数；未给目标非零。
