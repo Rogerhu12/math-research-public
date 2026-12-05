@@ -47,3 +47,31 @@ The construction also allows $h_1>1$ for a genuine local cap. Keep $h_0\le1$ and
 For the whole intrinsic disk of radius $\alpha_+$, the spherical-coordinate map $(v,w)\mapsto(v,w/h)$ has operator norm at most $\max(1,1/h)$ between the two unit-sphere metrics. Its image lies in a polar disk of radius $\alpha_+\max(1,1/h)$. Thus the entire physical cap stays above
 $$H-S\max\{h_{\min}[1-\cos(\alpha_+/h_{\min})],\ h_{\max}[1-\cos(\alpha_+)]\}.$$
 Here $h_{\min}\le 1\le h_{\max}$ when the interval crosses 1. For $h\le1$ the first endpoint bound suffices, since the derivative of $h(1-\cos(\alpha_+/h))$ has sign $1-\cos v-v\sin v<0$ for $0<v<\pi/2$. Choosing the upper plateau below this bound puts both the old and the new entire open disk in that plateau. This extension allows a free body to continue past a round terminal cap, while only requiring real longitudes in the material disk and its fixed neighboring region.
+
+## Displacing the intrinsic pole across spindle latitudes
+
+Start with the round cap $h_0=1$ of radius $S$ centered at $C=(0,0,H-S)$. Rotate its material sphere by angle $t$ about the horizontal $y$ axis through $C$. In the coordinates of this turn the material polar point has latitude $t$; the original cap and an open collar of geodesic radius $a$ lie in the enlarged region of angular radius $a+|t|$ about the original north direction. Choose the elliptic and sine-branch saturations above for this larger region and for the whole chosen range of $h$. Write $d, f-x,g-y$ for the three ungated displacements above, in these rotated coordinates. Use an even $C^3$ cutoff $m(x)$ equal to one for $|x|\le b$, zero for $|x|\ge B$, and satisfying $|m'|\le35/(16(B-b))$. The three updates, in their actual order, are
+
+$$
+Z=z+\chi(z)m(x)d,\quad
+X=x+\chi(Z)m(x)(f(x)-x),\quad
+Y=y+\chi(Z)m(X)(g(x,y)-y).
+$$
+
+Rotate the result back about $C$. At a fixed old $x,y$ the first operation is increasing in $z$ under the previously proved margin $1-\|\chi'\|S|h-1|>0$. At fixed $Z$, the second has derivative at least
+$$
+\min(1,\inf f')-\frac{35\sup|f-x|}{16(B-b)}.
+$$
+If this is positive it gives the old $x$ from the new $X$. With $Z,X,x$ determined, the third operation is an increasing convex interpolation of $y$ and $g(x,y)$. Each one-dimensional equation differs from the identity by a bounded function and is onto. These successive inverses give the entire space diffeomorphism. Both $\chi$ factors must be one on the old and changed enlarged disks, and both lateral gates must be one there. The respective actual lateral coordinates have bounds $S\sin(a+|t|)$ and $S E_{h_{\min}}(a+|t|)$, since $E_h$ decreases with $h$ on the positive branch. Both must lie below $b$.
+
+For the old round disk $f'\ge\min(1,d_*/\cos v_*)$, where $d_*=\sqrt{1-h_{\max}^2\sin^2v_*}$ and $v_*$ is the saturation latitude. This follows from monotonicity of the squared ratio $(1-h^2\sin^2v)/(1-\sin^2v)$ in $\sin^2v$ and the bound on the derivative of the odd saturation. A uniform displacement bound follows by integration in the shape parameter,
+$$
+ |f-x|\le S|h-1|\,h_{\max}\,(v_*/2-\sin(2v_*)/4)/d_* .
+$$
+If this map changes any point then its old rotated coordinates have $z>z_{\rm lo}$ and $|x|<B$. In the original world its height therefore exceeds
+$$
+ (H-S)(1-\cos t)+z_{\rm lo}\cos t-B|\sin t|.
+$$
+When $z_{\rm lo}\ge H-S$ the minimum over $|t|\le t_*$ occurs at $t_*$. A positive bound fixes a complete original lower half-space pointwise. The upper deformation and its horizontal reflection can then be applied in either order on the complete body. Each preserves its open half-space by global injectivity. In particular there is no need to assume a diameter bound on far points to obtain this separation.
+
+On the entire hard open disk the new map is exactly the rotated material sphere embedded by the original $Y_h$ and then rigidly rotated back. The hard metric remains $S^2$ times the unit spherical metric in the original material coordinates. At its marked polar point, putting $d=\sqrt{1-h^2\sin^2t}$, the two curvatures in magnitude are $h\cos t/(Sd)$ and $d/(Sh\cos t)$. For fixed $h\ne1$ and $0<|t|<\pi/2$ they distinguish this marked point from the old polar point at $t=0$ (for $h>1$ the first stays strictly above $1/S$, for $h<1$ it stays strictly below). An upper material phase or a rigid post-rotation of the previous marked cap preserves that polar pair. The [implementation](../scripts/r939_tilt_the_true_spherical_material_pole_across_the_latitudes_of_a_nonround_spindle_cap_by_a_globally_supported_three_step_map.py) uses these triangular stages, their physical two-jets and their derivative with respect to $h$. The free annulus still needs its own metric and curvature measurements.
