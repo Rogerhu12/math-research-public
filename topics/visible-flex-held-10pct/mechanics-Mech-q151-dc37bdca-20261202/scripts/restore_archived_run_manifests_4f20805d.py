@@ -89,7 +89,12 @@ def main():
                 matches = (own_output and 47270394616 <= run_id <= 47453163981
                            and parts[5:] == ("phase_history_figures", "figures.json"))
             elif item["kind"] == "superseded_prefix_png":
-                matches = (own_output and 47270394616 <= run_id <= 47453163981
+                registered_prefix = 47270394616 <= run_id <= 47453163981 or parts[2:4] in (
+                    ("47458606490", "extension-1-H060-actual-step2p5-return142p5-source-iterate32-to-original-zero"),
+                    ("47462810417", "extension-1-H010-own-45-degree-zero-face-actual-outgoing-and-return-history"),
+                    ("47470335805", "extension-1-H060-fine-return135-from-measured-137p5-and-stopped30-to-original-zero"),
+                )
+                matches = (own_output and registered_prefix
                            and len(parts) == 7 and parts[5] == "phase_history_figures"
                            and parts[6] in ("amplitude_vs_orientation.png", "energies_vs_orientation.png",
                                             "torque_and_strains_vs_orientation.png"))
