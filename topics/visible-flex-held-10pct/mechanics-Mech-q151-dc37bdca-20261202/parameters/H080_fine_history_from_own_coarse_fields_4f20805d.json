@@ -1,0 +1,32 @@
+{
+  "size": "H150",
+  "h_mm": 0.8,
+  "phase_step_degrees": 2.5,
+  "scheduled_controls": 145,
+  "source_stationarity_gate": 0.00002,
+  "coarse_execution": [
+    "parameters/H080_return135_verified_immutable_progress_4f20805d.json",
+    "a2775979b3e25fa574b02f74311e21c061864bab3a7de8b5c70b58cd292e81e8"
+  ],
+  "coarse_physical": [
+    "parameters/amplitude_H080_exact_runtime_canonical_F5_history_step5_4f20805d.json",
+    "4e7102f9f89cf52e65337e655aa9a8be637600f8dd51a7c930b71467a2e0104d"
+  ],
+  "archive_registration": [
+    "parameters/read_H080_measured_return135_through_last_original_control_4f20805d.json",
+    "67e8a0b2f99faadb82836ce7b88d1c09697968c41295932db2623c81d48a66a5"
+  ],
+  "actual_complete_history": [
+    "results/runs/47540123776/extension-1-H080-read-original-return135-through-last-measured-control/output/H080_actual_45_to_last_return_status.json",
+    "71cf205a0c33ca2f1904723eb1a13a4eb72c67d7deabb5df39a360dc18ad11e8"
+  ],
+  "operators": {
+    "amplitude_canonical_F5_recovered_history_4f20805d.py": "529356b3ed08a2215cd08c9008a66357548611e350cc3b8cd39b3ccbdbe304e4",
+    "amplitude_archived_canonical_material_frame_4f20805d.py": "2f5e033d8a168600a5bcf99df1917d416b34fbd9468cfc68b3896f5c33871820",
+    "amplitude_archived_native_harmonic_replay_4f20805d.py": "3c3a1c8727965879e0e2b201a1c1a224c0d8c6e05afb0bf66a7e30192615b73a",
+    "amplitude_actual_history_mapped_return_search_4f20805d.py": "367224881ba48a4e932d4fb0e4ece6e121c9c43a494ab179634adc56e7d10c6d",
+    "amplitude_H060_fine_return135_actual_same_control_corrector_4f20805d.py": "449fe71986496532f2fce1e403bc073962eb6a916c1d991be64d5794f356f642",
+    "read_H080_measured_return135_through_last_original_control_4f20805d.py": "2264335917fdb09a17e535d97bc9ec1424a1c63e188e1b43101bfc5a6c2beb7f"
+  },
+  "scope": "Independent loading and unloading from natural A. Same-leg measured 5-degree fields are numerical candidates; both source gradients and the true fine parent are preserved, with controls and downhill source checks for a changed field. An admissible identical physical field keeps its own newly bound parent. Actual source corrections continue whenever a candidate does not qualify. Original thickness and natural tensors are reused."
+}

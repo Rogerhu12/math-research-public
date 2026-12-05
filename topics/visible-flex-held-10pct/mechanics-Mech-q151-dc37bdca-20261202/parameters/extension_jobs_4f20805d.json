@@ -1,56 +1,104 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 214: receive the measured H080 73-control 5-degree orientation cycle and recover its own complete original figures; read the H010 original 423903948-byte archive after its accepted outgoing160 prefix without re-solving any accepted field; continue the 90-degree 0.99-wall high-amplitude flank from its actual 93-of-556 G5 block cursor; complete only the missing natural cross block for the measured H020 zero-degree half-amplitude field and test the full fixed-C/S projection before any necessary same-control correction. Preserve source, space, step, stability and full-hand-cycle qualifications. Record the actual two-repository main pulls from rules attempt31.",
+  "purpose": "Extension 215: continue the H060 fixed/free true first hand cycle from its actual 55-degree iterate and own retained same-control search matrix, with current G5 and contact checks and unchanged physical acceptance; separately release the waist and polar hand from the actual accepted outgoing45 parent. Receive the outgoing45/50 and pending55 originals and compare four complete H150 orientation histories at their own matched controls. Follow the H080 independent 2.5-degree history from natural A using its own accepted 5-degree fields only as verified same-leg candidates. Preserve all source, space, step, stability and full-cycle distinctions.",
   "jobs": [
     {
-      "name": "H080-original-73-control-amplitude-energy-torque-strain-plots",
-      "script": "read_H080_complete_phase_plot_sources_4f20805d.py",
       "args": [
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--registration",
-        "parameters/H080_complete_phase_plot_sources_4f20805d.json",
-        "--sha256",
-        "9bd31a74200f12f8e4a1ce0b30c6223378ded8adad5a6c7aedd9bd4ee4bd229e"
-      ]
-    },
-    {
-      "name": "H010-read-original-out165-through-last-measured-control",
-      "script": "read_H010_actual_out165_through_last_original_control_4f20805d.py",
-      "args": [
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--registration",
-        "parameters/read_H010_actual_out165_through_last_original_control_4f20805d.json",
-        "--sha256",
-        "66c82b7166302e4a45a92885cbc7b422f4618578973248745a7dd35105e80bd5"
-      ]
-    },
-    {
-      "name": "a90-thinner-wall-upper-flank-original-G5-93-to-556",
-      "script": "fold_a90_minus_one_percent_original_G5_93_upper_wing_4f20805d.py",
-      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_first_phase_and_chronology_4f20805d.json",
+        "--plan-sha256",
+        "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a90_measured_neighbor_wall_thinner_4f20805d.json",
-        "--request-sha",
-        "f4156e41f7986f504f833ab61bbedf9e0f8bae82fcb8b9185d4628db764a475d",
+        "--through-index",
+        "144",
+        "--release-action",
+        "register",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
         "--minutes",
-        "264"
-      ]
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H060_actual55_first_search_with_its_retained_material_4f20805d.json",
+        "--resume-sha256",
+        "c1808795a10e49f7413122977fb605e375e6f5cce0498f92e032feb8ee0bd52b"
+      ],
+      "name": "contact-H060-fixed-free-actual55-current-contact-and-prior-shell-first-return",
+      "script": "contact_H060_actual55_first_search_with_its_retained_material_4f20805d.py"
     },
     {
-      "name": "H020-fixed-half0-complete-natural-midpoint-complement-and-source-response",
-      "script": "H020_fixed_half_zero_complete_phase_midpoint_section_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_first_phase_and_chronology_4f20805d.json",
+        "--plan-sha256",
+        "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--release-action",
+        "only",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H060_one_release_from_actual_out45_4f20805d.json",
+        "--resume-sha256",
+        "430d76f20bbd266f8bffda89379f171a30909ae8aaaa1b34a21a59a9ded31762",
+        "--release-hand",
+        "waist"
+      ],
+      "name": "contact-H060-fixed-free-held-out45-from-A-release-waist",
+      "script": "contact_H060_one_release_from_actual_out45_4f20805d.py"
+    },
+    {
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_first_phase_and_chronology_4f20805d.json",
+        "--plan-sha256",
+        "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--release-action",
+        "only",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H060_one_release_from_actual_out45_4f20805d.json",
+        "--resume-sha256",
+        "430d76f20bbd266f8bffda89379f171a30909ae8aaaa1b34a21a59a9ded31762",
+        "--release-hand",
+        "polar"
+      ],
+      "name": "contact-H060-fixed-free-held-out45-from-A-release-polar",
+      "script": "contact_H060_one_release_from_actual_out45_4f20805d.py"
+    },
+    {
+      "name": "H080-own-2p5deg-history-from-natural-A-and-complete-step5-candidates",
+      "script": "amplitude_H080_fine_history_from_own_coarse_fields_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -59,11 +107,13 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/H020_fixed_half_zero_complete_phase_midpoint_section_4f20805d.json",
+        "parameters/H080_fine_history_from_own_coarse_fields_4f20805d.json",
         "--plan-sha",
-        "8ff66fb01d06e4f27d8f849e7bda32f743948ad1463a16c42098093df541881f",
+        "7fecf8c498b8ffedfbe32d29f39c2377bd5009d86096064d9a22d9ccb129a3be",
         "--minutes",
-        "265"
+        "270",
+        "--max-steps",
+        "65"
       ]
     }
   ]

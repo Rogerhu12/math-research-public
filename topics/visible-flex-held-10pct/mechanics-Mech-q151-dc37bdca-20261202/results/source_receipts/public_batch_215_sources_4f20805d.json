@@ -1,0 +1,913 @@
+{
+  "schema": "q151-engineering-extension-publication-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 215,
+  "project": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/",
+  "parent_publication": "fa57aeba72e509e129053ecd2c0a9d32c04363b8",
+  "changed_regular_files": [
+    {
+      "path": "scripts/receive_contact_H060_fixed_free_actual45_50_and_pending55_4f20805d.mjs",
+      "read_from_commit": "a76dd8f2d63cc089d9e610570fe20a461cb03d3e",
+      "bytes": 6301,
+      "sha256": "3fe04500955e9ab2ba56d949f36f7fc1e3773bf37815107ddddba96bc9332407",
+      "git_blob": "f326c8ac335fe7e515a1a5d8e1f5f936fca15ab1"
+    },
+    {
+      "path": "parameters/contact_H060_fixed_free_actual45_50_and_pending55_4f20805d.json",
+      "read_from_commit": "020eca0b2ad01ffde3ddca78db14bebae62088b5",
+      "bytes": 2720,
+      "sha256": "7b25ba2695e7b0105af6bd9203456ad713fedc0d72831dc6f268287170a52e2b",
+      "git_blob": "6e87203f1266f820d98e4a427a788c44d8a4e7be"
+    },
+    {
+      "path": "results/contact_H060_fixed_free_actual45_50_and_pending55_4f20805d.json",
+      "read_from_commit": "020eca0b2ad01ffde3ddca78db14bebae62088b5",
+      "bytes": 40421,
+      "sha256": "3376dca487fc7311eccc771df7b3cc581bb30c359a146e95cf292b57d73e2fef",
+      "git_blob": "b9755508064e2d17faf3b116a893c6e720dbe6e3"
+    },
+    {
+      "path": "parameters/H150_four_completed_73_control_thickness_response_4f20805d.json",
+      "read_from_commit": "225bccb624290d4b537993eb9e7bee99a6a84794",
+      "bytes": 3422,
+      "sha256": "b749df363c0f8fac479ac01923c5b971ea56aa4dea5fa8231a2a542dca5bdc88",
+      "git_blob": "f213c924dbbf6b6d245b58b4d448a4c4a01ca8b3"
+    },
+    {
+      "path": "scripts/receive_H150_four_completed_73_control_thickness_response_4f20805d.mjs",
+      "read_from_commit": "225bccb624290d4b537993eb9e7bee99a6a84794",
+      "bytes": 4724,
+      "sha256": "5591e0bb493bffd97eba58896910f47a4a8ee8b2d9447d268042a7319156108d",
+      "git_blob": "0f960f3b4a4e5638a45c8620fe52dfb982b2bdac"
+    },
+    {
+      "path": "results/source_receipts/H150_four_completed_73_control_thickness_response_4f20805d.json",
+      "read_from_commit": "225bccb624290d4b537993eb9e7bee99a6a84794",
+      "bytes": 32810,
+      "sha256": "ca291103a6d4b12327229ebf501cedae81fe31bf9c8824e48eeb2baf8cf417f4",
+      "git_blob": "ad8e1a5049163d1dbeb3f6a25801d5a89b5f6477"
+    },
+    {
+      "path": "REPORT.md",
+      "read_from_commit": "689b5affd227a81f0381b59356a9992e30ba6d81",
+      "bytes": 97999,
+      "sha256": "59eea9cfb886df9c44d9d94db87c4367214ef49888e9cf984f109556dfacccf8",
+      "git_blob": "10db98998d4c5132e3fd68499a2100fd48305e38"
+    },
+    {
+      "path": "notes/global_4f20805d/GAPS.md",
+      "read_from_commit": "689b5affd227a81f0381b59356a9992e30ba6d81",
+      "bytes": 39703,
+      "sha256": "93b4414983989b05c36c7d398fed08f12203a192d28dcac987915574b4066a50",
+      "git_blob": "38aca321beb1d54e64a69826ca4b94e9dc56123e"
+    },
+    {
+      "path": "notes/section11_sources_4f20805d.md",
+      "read_from_commit": "689b5affd227a81f0381b59356a9992e30ba6d81",
+      "bytes": 67378,
+      "sha256": "25680c43194117ea81b7d8cf333a4f39c3c3e7344ce8a687bddb0b3bb3bc240b",
+      "git_blob": "a6e74ff8e7547754698ceac480ff2d37cdd9f539"
+    },
+    {
+      "path": "scripts/contact_H060_one_release_from_actual_out45_4f20805d.py",
+      "read_from_commit": "26c7371e6459f8e1b3c8ff3b1453a8f7c8367831",
+      "bytes": 7221,
+      "sha256": "1fd29d32d4a6018009b3ef7e60b0889d800a60711fbb3a1d8f3afb3c8919e8af",
+      "git_blob": "4c2e701aa2e31f91dbb9bd10fddbe4e17b82f2e8"
+    },
+    {
+      "path": "parameters/contact_H060_one_release_from_actual_out45_4f20805d.json",
+      "read_from_commit": "26c7371e6459f8e1b3c8ff3b1453a8f7c8367831",
+      "bytes": 5625,
+      "sha256": "430d76f20bbd266f8bffda89379f171a30909ae8aaaa1b34a21a59a9ded31762",
+      "git_blob": "a6d9d44fa1e3cd2e73d280e1f318b3f2146538e0"
+    },
+    {
+      "path": "parameters/contact_H060_one_release_from_actual_out45_4f20805d_waist_job.json",
+      "read_from_commit": "26c7371e6459f8e1b3c8ff3b1453a8f7c8367831",
+      "bytes": 823,
+      "sha256": "bbaba838639ce94ad8289ba2ffd7b3bf4aa5aa83b3e6639634efae307fb4bff1",
+      "git_blob": "53078d8238a51aaca6ad4689dcbb985698527cde"
+    },
+    {
+      "path": "parameters/contact_H060_one_release_from_actual_out45_4f20805d_polar_job.json",
+      "read_from_commit": "26c7371e6459f8e1b3c8ff3b1453a8f7c8367831",
+      "bytes": 823,
+      "sha256": "ce8bdc7058bd7558886d3676880d769a15aac8cbb97b1fb60aba8f6554578c2d",
+      "git_blob": "51cf98b74d00d0ef4e3a9f53e061bb26126ce71c"
+    },
+    {
+      "path": "scripts/amplitude_H080_fine_history_from_own_coarse_fields_4f20805d.py",
+      "read_from_commit": "41c0bf44dcb852f579b3fb9aff6b0a1c0e35e8a1",
+      "bytes": 20277,
+      "sha256": "bccbb9be1f5c53f3db0aac2b627430c153e83fc637177a426c9d182315aab0ed",
+      "git_blob": "ff8f450701be0941027733fbe2b88fea0a5e78a9"
+    },
+    {
+      "path": "parameters/H080_fine_history_from_own_coarse_fields_4f20805d.json",
+      "read_from_commit": "41c0bf44dcb852f579b3fb9aff6b0a1c0e35e8a1",
+      "bytes": 2230,
+      "sha256": "7fecf8c498b8ffedfbe32d29f39c2377bd5009d86096064d9a22d9ccb129a3be",
+      "git_blob": "6ac793ef7fc4627c5ce097c792491800413367d6"
+    },
+    {
+      "path": "parameters/H080_fine_history_from_own_coarse_fields_4f20805d_job.json",
+      "read_from_commit": "41c0bf44dcb852f579b3fb9aff6b0a1c0e35e8a1",
+      "bytes": 501,
+      "sha256": "2d1e7a3e9a3ae1eda63af8ff425c6fbfec60955fca5849e56f79069a7f7b552a",
+      "git_blob": "7748b3e9be4346d2d257b1b6d234a69c53c3f13c"
+    },
+    {
+      "path": "scripts/contact_H060_4131_first_return_with_retained_cross_adjoint_4f20805d.py",
+      "read_from_commit": "706eeefb890d3a4e400ca4a81d94b75c27073826",
+      "bytes": 10270,
+      "sha256": "190113d581a6e5cf340b4560d7964b937ad2e9161342708ac0a50e853da01cbd",
+      "git_blob": "c616935ab5e71201df1d10bb229654558d056f66"
+    },
+    {
+      "path": "scripts/contact_H060_actual55_first_search_with_its_retained_material_4f20805d.py",
+      "read_from_commit": "56ac6a618159ded56871bf017fce1eb377e55a96",
+      "bytes": 5318,
+      "sha256": "90782036882c941a27c7aa8becdde0320b46da9710a2d0c2fa3b729e5ee3e01d",
+      "git_blob": "28b256c0ed69cd6b69ecab35ecbb17ed6402c968"
+    },
+    {
+      "path": "parameters/contact_H060_actual55_first_search_with_its_retained_material_4f20805d.json",
+      "read_from_commit": "56ac6a618159ded56871bf017fce1eb377e55a96",
+      "bytes": 6319,
+      "sha256": "c1808795a10e49f7413122977fb605e375e6f5cce0498f92e032feb8ee0bd52b",
+      "git_blob": "1f131da4c607555c2a1e4b4354be7e5c0be6071b"
+    },
+    {
+      "path": "parameters/contact_H060_actual55_first_search_with_its_retained_material_4f20805d_job.json",
+      "read_from_commit": "56ac6a618159ded56871bf017fce1eb377e55a96",
+      "bytes": 852,
+      "sha256": "ced0ff8912dc57b1f069ac9c9f27ef4460ae01a800ee1117e3344ce875b6cc31",
+      "git_blob": "49111c37edf954ecc5aac308b4b61ff71f85bc38"
+    },
+    {
+      "path": "RUN_LOG.md",
+      "read_from_commit": null,
+      "bytes": 92491,
+      "sha256": "970af503d96dc3c2774ca542e46cd7a4476953f44946a806532f00177e042cfa",
+      "git_blob": "8698c04f550d3a9547204c19922f19f94b7dbbea"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "read_from_commit": null,
+      "bytes": 94264,
+      "sha256": "e4eb5d499b9fcc014890745c246df0c6de6246133900aeaa7e2c2765b39777ef",
+      "git_blob": "6858bd84310ac3a57e09faba878c63c19183332e"
+    },
+    {
+      "path": "notes/reproduction_batch215_4f20805d.md",
+      "read_from_commit": null,
+      "bytes": 4638,
+      "sha256": "275762c1da701075c2a515e3f5073a460387e3974570019c7838e45f61877d56",
+      "git_blob": "480f6af23ae494907e1e94e99593fb6ac1ffa590"
+    },
+    {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "read_from_commit": null,
+      "bytes": 4187,
+      "sha256": "cf749efccd996ac415726503996227aa9ac7d5f175823a3c973d0a502f5df2f1",
+      "git_blob": "cb185551598296aabc8bbc01f6897418ffbccd15"
+    }
+  ],
+  "whole_original_sources": [
+    {
+      "path": "results/runs/47516201494/extension-1-contact-H060-fixed-free-actual40-pending45-through-first-return-G5-disk/run.json",
+      "read_from_commit": "cf84a2cb79766f862ee1f9647af77654d387e8ab",
+      "bytes": 38556,
+      "sha256": "c48786c05ec960360dbe6a4ab883e72587b1041d56e49b607725d152bf37815d",
+      "git_blob": "919efa7f5fc1808df5aa15a3237208066caa4a63"
+    },
+    {
+      "path": "results/runs/47516201494/extension-1-contact-H060-fixed-free-actual40-pending45-through-first-return-G5-disk/output/phase_history_status.json",
+      "read_from_commit": "cf84a2cb79766f862ee1f9647af77654d387e8ab",
+      "bytes": 2231,
+      "sha256": "c986e18942f2585a9621583cdb7e9d1cf1514686798416b98b54f8cef83c3985",
+      "git_blob": "9e3fb1ec4a0a8f1c26490cac29ff9dcff3837428"
+    },
+    {
+      "path": "results/runs/47516201494/extension-1-contact-H060-fixed-free-actual40-pending45-through-first-return-G5-disk/output/source_path_progress.json",
+      "read_from_commit": "cf84a2cb79766f862ee1f9647af77654d387e8ab",
+      "bytes": 17326,
+      "sha256": "d4e5b07a415d8b7762d8c2b007c9f0c8f7e2b7a3e8db474eac087facc95d95ed",
+      "git_blob": "8ccf56cb01ee4e437a363e6e4f1e008b27687022"
+    },
+    {
+      "path": "results/runs/47516201494/extension-1-contact-H060-fixed-free-actual40-pending45-through-first-return-G5-disk/output/failure_small.json",
+      "read_from_commit": "cf84a2cb79766f862ee1f9647af77654d387e8ab",
+      "bytes": 2664,
+      "sha256": "dda4c1c6af50c8fd9f6d305bfb6374aba303c653e73de00cf598d14d4b631510",
+      "git_blob": "c982fcc461b4507f27b6d6968eba3dd41ab80cec"
+    },
+    {
+      "path": "results/runs/47516201494/extension-1-contact-H060-fixed-free-actual40-pending45-through-first-return-G5-disk/output/source_transport_actual_pending_gradient.json",
+      "read_from_commit": "cf84a2cb79766f862ee1f9647af77654d387e8ab",
+      "bytes": 686,
+      "sha256": "9ec26c27c26c9f1e4ae6d604a69f367d4f3a198f61dee08346f0f483862c300d",
+      "git_blob": "fdc7d2188f181abbe88c1ceb5d683379b46d039f"
+    },
+    {
+      "path": "results/runs/47516201494/extension-1-contact-H060-fixed-free-actual40-pending45-through-first-return-G5-disk/output/phase_sample_cache_stats.json",
+      "read_from_commit": "cf84a2cb79766f862ee1f9647af77654d387e8ab",
+      "bytes": 23962,
+      "sha256": "3bf1440117cb74d6df9505549337e4306ba5775974042a0bb87f0bef0fbd2b14",
+      "git_blob": "48ce9e6c4114bf9a51accf9b2726789fda84fa7d"
+    },
+    {
+      "path": "results/runs/47516201494/extension-1-contact-H060-fixed-free-actual40-pending45-through-first-return-G5-disk/output/previous_material_H/selected_endpoint.json",
+      "read_from_commit": "cf84a2cb79766f862ee1f9647af77654d387e8ab",
+      "bytes": 527,
+      "sha256": "80f93ef7acf7b5a51dd172048157c895b359e5563912b848757cdde47d9c7ca8",
+      "git_blob": "5a376e58cffea9eaee1047564ac6e8059d9eb6eb"
+    },
+    {
+      "path": "results/runs/47516201494/extension-1-contact-H060-fixed-free-actual40-pending45-through-first-return-G5-disk/output/previous_material_H/last_shell_H.json",
+      "read_from_commit": "cf84a2cb79766f862ee1f9647af77654d387e8ab",
+      "bytes": 11973,
+      "sha256": "f53024ee1d2e736adaf084492b609d1e0deece39f97c96ff01ef5ae53c5c28ae",
+      "git_blob": "2d398f7fd61b72d063ddcf88feb99d418560cad3"
+    },
+    {
+      "path": "results/runs/47516201494/extension-1-contact-H060-fixed-free-actual40-pending45-through-first-return-G5-disk/output/phase_release_candidates.json",
+      "read_from_commit": "cf84a2cb79766f862ee1f9647af77654d387e8ab",
+      "bytes": 703,
+      "sha256": "745091a5d82677138c51ad8644747eb21df36b709b2c2ca2a84ffaee8517e39b",
+      "git_blob": "a69ac1e15950f6ca2d5195a18e6d0475c318c6b9"
+    },
+    {
+      "path": "results/runs/47516201494/extension-1-contact-H060-fixed-free-actual40-pending45-through-first-return-G5-disk/output/source_step_009.json",
+      "read_from_commit": "cf84a2cb79766f862ee1f9647af77654d387e8ab",
+      "bytes": 4765,
+      "sha256": "85c0868fffa07f6fca881ee9aae03abce7fb9f9655b03e39ab96e7e03c207b2a",
+      "git_blob": "53ca4b88a856392f0867d000046cc1a907cc0135"
+    },
+    {
+      "path": "results/runs/47516201494/extension-1-contact-H060-fixed-free-actual40-pending45-through-first-return-G5-disk/output/source_step_010.json",
+      "read_from_commit": "cf84a2cb79766f862ee1f9647af77654d387e8ab",
+      "bytes": 4556,
+      "sha256": "7bddb9453c6323662ce6e19de43cc28c6974314b1d05beb73f6671b467112585",
+      "git_blob": "58a04ea29cf9808cad4bbe2ba02a165c71f4b5a2"
+    },
+    {
+      "path": "results/runs/47516201494/extension-1-contact-H060-fixed-free-actual40-pending45-through-first-return-G5-disk/output/source_faces_007_source_predecessor.json",
+      "read_from_commit": "cf84a2cb79766f862ee1f9647af77654d387e8ab",
+      "bytes": 24447,
+      "sha256": "b146a8bf571ca0d18ae4d5d0baf4c68647ad5c23c143917d3caaa60ec9c7f370",
+      "git_blob": "95c172d12667793d736dc4af8ef76a55545e7966"
+    },
+    {
+      "path": "results/runs/47516201494/extension-1-contact-H060-fixed-free-actual40-pending45-through-first-return-G5-disk/output/source_faces_008_source_predecessor.json",
+      "read_from_commit": "cf84a2cb79766f862ee1f9647af77654d387e8ab",
+      "bytes": 24458,
+      "sha256": "b7458f4c92902b9a21cb0b2e4f977cd97a18320c12f1d2efb269b84e57c020a1",
+      "git_blob": "b2bf39626fa071b3389a64a25344178bd96f75e1"
+    },
+    {
+      "path": "results/runs/47516201494/extension-1-contact-H060-fixed-free-actual40-pending45-through-first-return-G5-disk/output/source_faces_009_source_predecessor.json",
+      "read_from_commit": "cf84a2cb79766f862ee1f9647af77654d387e8ab",
+      "bytes": 24588,
+      "sha256": "59eb23358acf8acbf2a7f563ff2323c8ae72c0ad2aa06be6e5759728d2f0317a",
+      "git_blob": "f92bc7e81016297b6f52e1509951badadbbaf724"
+    },
+    {
+      "path": "results/source_receipts/H020_actual_step5_complete_return_to_zero_4f20805d.json",
+      "read_from_commit": "d1561ae68ae768e01f457bf2451ac2891250cc75",
+      "bytes": 25721,
+      "sha256": "a6a3261386c054a89e3aca623c651ce5f43579d840c983467a7b6b10d8afb9c9",
+      "git_blob": "3a2575e787283463755544a0c3da8916546131fb"
+    },
+    {
+      "path": "results/runs/47481123765/extension-1-H020-return155-actual-iteration3-mapped-current-source/output/phase_history.csv",
+      "read_from_commit": "44e636cab64e818a98d72d5f02b211445360735e",
+      "bytes": 24248,
+      "sha256": "467547ca42d2a4a5bd7a0c16cf08148fcbe7b9eba4c81116a523ad6618fdf1e6",
+      "git_blob": "322b909bfc267aee18ae52874d608b966f2f1160"
+    },
+    {
+      "path": "results/source_receipts/H040_actual_step5_complete_return_to_zero_4f20805d.json",
+      "read_from_commit": "d1561ae68ae768e01f457bf2451ac2891250cc75",
+      "bytes": 27042,
+      "sha256": "09fd0f1cb3667c5bfab933499831bed6e73deb0dc76a82fd4c85181d628df4e8",
+      "git_blob": "75c9f3b56be23f61dcf59b51baddfbcb4b84055b"
+    },
+    {
+      "path": "results/runs/47457971285/extension-1-H040-actual-return145-iteration12-zero-face-history-continue/output/phase_history.csv",
+      "read_from_commit": "670af6d3122ed53b638d9a67467278ae2d27f913",
+      "bytes": 24176,
+      "sha256": "581f34f133c6d5a6777aad6be948643a630f00cc309bf27c53f185ae6db9fcb0",
+      "git_blob": "9864f6f616b127136b7d7ecf81b087916a54b2a4"
+    },
+    {
+      "path": "results/source_receipts/H060_actual_step5_complete_return_to_zero_4f20805d.json",
+      "read_from_commit": "d1561ae68ae768e01f457bf2451ac2891250cc75",
+      "bytes": 12768,
+      "sha256": "659a364b6fbae0b52991ef35d59c8900c9692deea8d27a93275b7277814d4ca2",
+      "git_blob": "5e0f0eed2457c67f3a553abf7eebe313d1822363"
+    },
+    {
+      "path": "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/phase_history.csv",
+      "read_from_commit": "446cdbe8acca8787cde6a201539ededa26310c94",
+      "bytes": 24106,
+      "sha256": "216083cb426cb57d618d28402ebda5636456c2db444de60eeb17a48994db92ff",
+      "git_blob": "7c917827d9b897956825b66d3fcb3978a136c8cf"
+    },
+    {
+      "path": "results/source_receipts/H080_actual_step5_complete_return_to_zero_4f20805d.json",
+      "read_from_commit": "875ff59f14d554f287a0d7002864049e430cc44f",
+      "bytes": 8968,
+      "sha256": "ad25ed767586ddd38467d9280b8b4aa4a062c4507acf398bd9c03b4905a1f400",
+      "git_blob": "dca5492ab9eb5bcd6b6f41ee69ac7f645ed465a5"
+    },
+    {
+      "path": "results/runs/47540123776/extension-1-H080-read-original-return135-through-last-measured-control/output/H080_original_measured_phase_history.csv",
+      "read_from_commit": "becf18112900407dc903a942f43ade7f3b0e295e",
+      "bytes": 24073,
+      "sha256": "20b5372fd308a17816283bf0eb7006c7fb2605dd75dad2b1c1aba78288e7f81d",
+      "git_blob": "e58f2efa9b5b2c88ba77302c4204d7feaf0e986d"
+    },
+    {
+      "path": "scripts/amplitude_fixed_sample_disk_cache_4f20805d.py",
+      "read_from_commit": "1180987a3a59f198a797cf707de816d22f030f8f",
+      "bytes": 16310,
+      "sha256": "f68d1d2c7a76ec5911a9a0f537b7586d754cea77183a5e247e2df61b46af20c2",
+      "git_blob": "d4a1142ec100c64c05cb85ccb82da3b43c37a76e"
+    },
+    {
+      "path": "scripts/amplitude_private_mapped_samples_4f20805d.py",
+      "read_from_commit": "1180987a3a59f198a797cf707de816d22f030f8f",
+      "bytes": 6778,
+      "sha256": "1058c357336a7624dbde3932ab1dbc07bbfa6f883f5831df8f2ade1fdab0358a",
+      "git_blob": "7c0f2a7af0efe590e9d5ae0c4f6d0423fdacb781"
+    },
+    {
+      "path": "scripts/amplitude_stride_preserving_samples_4f20805d.py",
+      "read_from_commit": "1180987a3a59f198a797cf707de816d22f030f8f",
+      "bytes": 4735,
+      "sha256": "1eb28f898e016cf2a272f23c5921defbfc8fbfe2f2b3153032bc17950c016f38",
+      "git_blob": "1896db7d4d38bfbf76334cdd2d8badb59f503df0"
+    },
+    {
+      "path": "scripts/contact_H060_first_cycle_from_measured_candidate_4f20805d.py",
+      "read_from_commit": "1180987a3a59f198a797cf707de816d22f030f8f",
+      "bytes": 24007,
+      "sha256": "5a1ef38dbd0bd772dc538297e157915545c72f5cfacf1128a4946127ec7812af",
+      "git_blob": "44e0ac546385308fc2716ee6fe49b889ca7202b5"
+    },
+    {
+      "path": "scripts/contact_H060_measured_chronological_chord_4f20805d.py",
+      "read_from_commit": "1180987a3a59f198a797cf707de816d22f030f8f",
+      "bytes": 7975,
+      "sha256": "a4e3f197f402a10e1dc5d0282658c397854f2d00f43358cd23fef0392ddc9b19",
+      "git_blob": "e6674508c61342f5f402a942a40544375ca0334a"
+    },
+    {
+      "path": "scripts/contact_H060_phase_chronology_from_true_25_current_4f20805d.py",
+      "read_from_commit": "1180987a3a59f198a797cf707de816d22f030f8f",
+      "bytes": 31699,
+      "sha256": "05e44c55503f09f7054b4b1b528509524707c5a5d081b24011d592cebc15bc70",
+      "git_blob": "94f70f3c7fcd5d43ac60767144f34e853b66d7e4"
+    },
+    {
+      "path": "scripts/contact_H060_previous_material_search_4f20805d.py",
+      "read_from_commit": "1180987a3a59f198a797cf707de816d22f030f8f",
+      "bytes": 10779,
+      "sha256": "eb6ea1f8421c433ece6fa342c06c4d8896766dae642c14947e13d5e458e99788",
+      "git_blob": "6b16c31deec36dd63a2d1f3d72dcab20279d1241"
+    },
+    {
+      "path": "scripts/contact_held_private_tile_transport_4f20805d.py",
+      "read_from_commit": "1180987a3a59f198a797cf707de816d22f030f8f",
+      "bytes": 8689,
+      "sha256": "79586ccbe6a657de07e3f136fa43eac46849de46e0a744b96ecf3c4e466299ac",
+      "git_blob": "1f8cd3d2c9c24f69e0a21f6dc1a7b210fec1fb7e"
+    },
+    {
+      "path": "scripts/contact_H060_first_return_after_30_current_products_4f20805d.py",
+      "read_from_commit": "1180987a3a59f198a797cf707de816d22f030f8f",
+      "bytes": 32078,
+      "sha256": "b962abbf6fbe0129c05badd5d9c3d9c24ea0b0462f6bd0c735f6c9f5e3ca0d03",
+      "git_blob": "8c0742b0b057dca88735d6f9d85912bfc6d7ade4"
+    },
+    {
+      "path": "scripts/contact_H060_path_readback_tile_checkpoint_4f20805d.py",
+      "read_from_commit": "1180987a3a59f198a797cf707de816d22f030f8f",
+      "bytes": 6167,
+      "sha256": "ce4dc52f52d51dc69ee0ff2717aa396822815644ab01eb00c8b3d4d1c54d27fa",
+      "git_blob": "c58d6e82993a9f9541974b6965759dd601110736"
+    },
+    {
+      "path": "scripts/contact_H060_first_cycle_truncated_current_source_4f20805d.py",
+      "read_from_commit": "1180987a3a59f198a797cf707de816d22f030f8f",
+      "bytes": 7432,
+      "sha256": "79f6f4efd5620e06cdbf3cb8c558955c8502829e121ae919a5d2c1e05a92bf00",
+      "git_blob": "1acf4db014b8bcfca461d46a7bf2dad4ddfdf7ed"
+    },
+    {
+      "path": "scripts/contact_H020_true_source_Krylov_direction_4f20805d.py",
+      "read_from_commit": "1180987a3a59f198a797cf707de816d22f030f8f",
+      "bytes": 8392,
+      "sha256": "8cc3cb24175e3aa73ae9760866d12a4362fc975e56556409b6a90572de1ec531",
+      "git_blob": "0b6091abd99ce630d731787eeabb9695b892fc0f"
+    },
+    {
+      "path": "scripts/contact_H060_phase_path_current_tangent_4f20805d.py",
+      "read_from_commit": "1180987a3a59f198a797cf707de816d22f030f8f",
+      "bytes": 3778,
+      "sha256": "b73c14c31884c30a54145a45cc3cc929eb074c8e738d6abc639f438e64c971d7",
+      "git_blob": "77a6eea81ed0aafbd559d30c4a364ea2c6f0c560"
+    },
+    {
+      "path": "scripts/contact_multiple_source_tiles_4f20805d.py",
+      "read_from_commit": "1180987a3a59f198a797cf707de816d22f030f8f",
+      "bytes": 6169,
+      "sha256": "59ebee12c57568607da8feff70e896134d7105198479229c3c705a28ffeadfdd",
+      "git_blob": "e4725a10aac6940a2238a26745b92485928ac277"
+    },
+    {
+      "path": "scripts/contact_H060_4131_chronology_disk_allocation_4f20805d.py",
+      "read_from_commit": "1180987a3a59f198a797cf707de816d22f030f8f",
+      "bytes": 3518,
+      "sha256": "4398968b4fe76e097ac9fca69dfe361d91b86f988c243d117b80f47738575c0b",
+      "git_blob": "9dafb9da71b41ade1df266a7cffa8d9d12051812"
+    },
+    {
+      "path": "scripts/contact_H060_first_return_current_products_disk_4f20805d.py",
+      "read_from_commit": "1180987a3a59f198a797cf707de816d22f030f8f",
+      "bytes": 32933,
+      "sha256": "446f806e8a9d9e3a8a4cee3bb80b05c53812393ab8112953fceb18f198a79c69",
+      "git_blob": "1eb569a5fc001247798d530a2534e4eb3ee872e2"
+    },
+    {
+      "path": "scripts/contact_held_private_tile_descriptor_quota_4f20805d.py",
+      "read_from_commit": "1180987a3a59f198a797cf707de816d22f030f8f",
+      "bytes": 9678,
+      "sha256": "b7bea5e647c0dbbf5bf6788aa72c6da99447afaf0e2eb2c8dfde122e3ccb43e3",
+      "git_blob": "6dd36590d027683d83f20c8b5e56e7e9e829ff5f"
+    },
+    {
+      "path": "scripts/contact_H060_4131_first_return_with_retained_cross_adjoint_4f20805d.py",
+      "read_from_commit": "706eeefb890d3a4e400ca4a81d94b75c27073826",
+      "bytes": 10270,
+      "sha256": "190113d581a6e5cf340b4560d7964b937ad2e9161342708ac0a50e853da01cbd",
+      "git_blob": "c616935ab5e71201df1d10bb229654558d056f66"
+    },
+    {
+      "path": "scripts/contact_639_retained_cartesian_cross_adjoint_4f20805d.py",
+      "read_from_commit": "1180987a3a59f198a797cf707de816d22f030f8f",
+      "bytes": 7384,
+      "sha256": "6337a1798c205d527392435b56f6b475ce00179ea98ae6c827cd545d0b1c731f",
+      "git_blob": "24f3502577da05c6b2cb9bfe0d636a16ca647c25"
+    },
+    {
+      "path": "parameters/contact_H060_first_phase_and_chronology_4f20805d.json",
+      "read_from_commit": "1180987a3a59f198a797cf707de816d22f030f8f",
+      "bytes": 4393,
+      "sha256": "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
+      "git_blob": "4ddca79026547494257be159507e99ffc19aaccc"
+    },
+    {
+      "path": "scripts/contact_source_releases_measured_4f20805d.py",
+      "read_from_commit": "26c7371e6459f8e1b3c8ff3b1453a8f7c8367831",
+      "bytes": 9250,
+      "sha256": "3562847915e29f1de764cf894dd5791da460af4c01eb37de585c4aff5f1bd1ae",
+      "git_blob": "93a6f4efa4dba0bbefa5200b642015504fff9a30"
+    },
+    {
+      "path": "scripts/contact_source_release_measured_control_4f20805d.py",
+      "read_from_commit": "26c7371e6459f8e1b3c8ff3b1453a8f7c8367831",
+      "bytes": 15949,
+      "sha256": "81d7ba1421d3936244e082db5cc852ba9afda9a773391c6adde5216c6186b281",
+      "git_blob": "91866791cdb3701d18a77ac387e7087933227ffb"
+    },
+    {
+      "path": "scripts/contact_source_cycle_closure_4f20805d.py",
+      "read_from_commit": "26c7371e6459f8e1b3c8ff3b1453a8f7c8367831",
+      "bytes": 22423,
+      "sha256": "889fa57b141ab6c740f59d6a6f9dba933c5abd26c698ef3d9fcd3606f41c5229",
+      "git_blob": "c788aaf7e99a4eba5927f4ceef9a90a4d5caefd4"
+    },
+    {
+      "path": "scripts/amplitude_canonical_F5_recovered_history_4f20805d.py",
+      "read_from_commit": "41c0bf44dcb852f579b3fb9aff6b0a1c0e35e8a1",
+      "bytes": 30600,
+      "sha256": "529356b3ed08a2215cd08c9008a66357548611e350cc3b8cd39b3ccbdbe304e4",
+      "git_blob": "3a204741b4a086a8f6e0b07a50fe5220e78a714d"
+    },
+    {
+      "path": "scripts/amplitude_archived_canonical_material_frame_4f20805d.py",
+      "read_from_commit": "41c0bf44dcb852f579b3fb9aff6b0a1c0e35e8a1",
+      "bytes": 12729,
+      "sha256": "2f5e033d8a168600a5bcf99df1917d416b34fbd9468cfc68b3896f5c33871820",
+      "git_blob": "96f666829ecbe1eb83f30e0a255299920cf7f40f"
+    },
+    {
+      "path": "scripts/amplitude_archived_native_harmonic_replay_4f20805d.py",
+      "read_from_commit": "41c0bf44dcb852f579b3fb9aff6b0a1c0e35e8a1",
+      "bytes": 2989,
+      "sha256": "3c3a1c8727965879e0e2b201a1c1a224c0d8c6e05afb0bf66a7e30192615b73a",
+      "git_blob": "5763ee4172f3fe40a3c08e2e8245402c8d05e794"
+    },
+    {
+      "path": "scripts/amplitude_actual_history_mapped_return_search_4f20805d.py",
+      "read_from_commit": "41c0bf44dcb852f579b3fb9aff6b0a1c0e35e8a1",
+      "bytes": 5780,
+      "sha256": "367224881ba48a4e932d4fb0e4ece6e121c9c43a494ab179634adc56e7d10c6d",
+      "git_blob": "ca6cc638734ee2b278d72cfd15ee8168467f4f5e"
+    },
+    {
+      "path": "scripts/amplitude_H060_fine_return135_actual_same_control_corrector_4f20805d.py",
+      "read_from_commit": "41c0bf44dcb852f579b3fb9aff6b0a1c0e35e8a1",
+      "bytes": 17384,
+      "sha256": "449fe71986496532f2fce1e403bc073962eb6a916c1d991be64d5794f356f642",
+      "git_blob": "03345ed945dd9bce3f30e8c0b3aaa2dfa6f8633e"
+    },
+    {
+      "path": "scripts/read_H080_measured_return135_through_last_original_control_4f20805d.py",
+      "read_from_commit": "41c0bf44dcb852f579b3fb9aff6b0a1c0e35e8a1",
+      "bytes": 12494,
+      "sha256": "2264335917fdb09a17e535d97bc9ec1424a1c63e188e1b43101bfc5a6c2beb7f",
+      "git_blob": "d3e448b4a8b8546b3583c68a21591eea816b91df"
+    },
+    {
+      "path": "parameters/H080_return135_verified_immutable_progress_4f20805d.json",
+      "read_from_commit": "41c0bf44dcb852f579b3fb9aff6b0a1c0e35e8a1",
+      "bytes": 27021,
+      "sha256": "a2775979b3e25fa574b02f74311e21c061864bab3a7de8b5c70b58cd292e81e8",
+      "git_blob": "dba6bd1e32f4b3f2ed5fece159561d1c252fa27b"
+    },
+    {
+      "path": "parameters/amplitude_H080_exact_runtime_canonical_F5_history_step5_4f20805d.json",
+      "read_from_commit": "41c0bf44dcb852f579b3fb9aff6b0a1c0e35e8a1",
+      "bytes": 5850,
+      "sha256": "4e7102f9f89cf52e65337e655aa9a8be637600f8dd51a7c930b71467a2e0104d",
+      "git_blob": "4607d4c6d4284d7cb5b6a01e84737e87d0ba0475"
+    },
+    {
+      "path": "parameters/read_H080_measured_return135_through_last_original_control_4f20805d.json",
+      "read_from_commit": "41c0bf44dcb852f579b3fb9aff6b0a1c0e35e8a1",
+      "bytes": 1785,
+      "sha256": "67e8a0b2f99faadb82836ce7b88d1c09697968c41295932db2623c81d48a66a5",
+      "git_blob": "26d79878f7c12ae6b3ac889524c966ea7227cbe5"
+    },
+    {
+      "path": "results/runs/47540123776/extension-1-H080-read-original-return135-through-last-measured-control/output/H080_actual_45_to_last_return_status.json",
+      "read_from_commit": "41c0bf44dcb852f579b3fb9aff6b0a1c0e35e8a1",
+      "bytes": 4493,
+      "sha256": "71cf205a0c33ca2f1904723eb1a13a4eb72c67d7deabb5df39a360dc18ad11e8",
+      "git_blob": "a9e00c69ea80f8115575b971bad05b17f526c5b1"
+    },
+    {
+      "path": "scripts/contact_H060_first_return_current_products_disk_4f20805d.py",
+      "read_from_commit": "d1561ae68ae768e01f457bf2451ac2891250cc75",
+      "bytes": 32933,
+      "sha256": "446f806e8a9d9e3a8a4cee3bb80b05c53812393ab8112953fceb18f198a79c69",
+      "git_blob": "1eb569a5fc001247798d530a2534e4eb3ee872e2"
+    },
+    {
+      "path": "scripts/contact_source_material_tangent_reuse_4f20805d.py",
+      "read_from_commit": "d1561ae68ae768e01f457bf2451ac2891250cc75",
+      "bytes": 3453,
+      "sha256": "1893e2330424a39e56315f69ec11a8ca5f9ea780727dfd3693aa6ea9bbaadebd",
+      "git_blob": "e3c917e7a987e83eef416081bb65b1cfa083339f"
+    },
+    {
+      "path": "scripts/contact_H060_previous_material_search_4f20805d.py",
+      "read_from_commit": "d1561ae68ae768e01f457bf2451ac2891250cc75",
+      "bytes": 10779,
+      "sha256": "eb6ea1f8421c433ece6fa342c06c4d8896766dae642c14947e13d5e458e99788",
+      "git_blob": "6b16c31deec36dd63a2d1f3d72dcab20279d1241"
+    },
+    {
+      "path": "parameters/contact_H060_fixed_free_measured50_pending55_to_first_return_4f20805d.json",
+      "read_from_commit": "1180987a3a59f198a797cf707de816d22f030f8f",
+      "bytes": 6170,
+      "sha256": "43f2574efe02af0e05d5a691d01b824213943287fa90d63184af8db585606681",
+      "git_blob": "a47742a61a0c2c81527e03d3b369f1692399568d"
+    },
+    {
+      "path": "parameters/contact_H060_fixed_free_measured50_pending55_to_first_return_4f20805d_job.json",
+      "read_from_commit": "1180987a3a59f198a797cf707de816d22f030f8f",
+      "bytes": 847,
+      "sha256": "ad565d1bae4a08a0c91e54eab6bf66302acb820d3fd3b6a9df6c42cdb9b636ae",
+      "git_blob": "75beb9ab7c247577d4f01137fc89ac242d899a79"
+    },
+    {
+      "path": "scripts/contact_held_source_event_continuation_4f20805d.py",
+      "read_from_commit": "56ac6a618159ded56871bf017fce1eb377e55a96",
+      "bytes": 14781,
+      "sha256": "f27992ce87a62ccca5d6ce10d877414f0ec427cd8ce5279f183954881a0a3b2a",
+      "git_blob": "f0db4a9737fda9d7eaff83f6dca72c9af256305c"
+    }
+  ],
+  "validated": {
+    "H060_actual_hand_prefix_receiver": {
+      "exact": true,
+      "whole_originals": 14,
+      "whole_original_bytes": 181442,
+      "bytes": 40421,
+      "sha256": "3376dca487fc7311eccc771df7b3cc581bb30c359a146e95cf292b57d73e2fef",
+      "accepted_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "pending_same_control_search_matrix_not_current_field": true,
+      "source_axes_completed_indices": [
+        7,
+        8,
+        9
+      ],
+      "unfinished_source_axes": [
+        10
+      ],
+      "release_parent_index": 9,
+      "normal_node_spectra_assessed": false
+    },
+    "four_completed_thickness_history_receiver": {
+      "exact": true,
+      "whole_originals": 8,
+      "whole_original_bytes": 171102,
+      "bytes": 32810,
+      "sha256": "ca291103a6d4b12327229ebf501cedae81fe31bf9c8824e48eeb2baf8cf417f4",
+      "physical_histories": 4,
+      "accepted_source_fields": 292,
+      "matched_controls": 73,
+      "derived_quantities": "Observed sampled peaks, thickness ratios and log secants, and same-control amplitude spreads only.",
+      "new_space_or_step_qualification": false
+    },
+    "H060_original_55_search_and_actual_45_release_jobs": {
+      "source_archive": {
+        "id": 15941389524,
+        "name": "q151-extension-47516201494-1-contact-H060-fixed-free-actual40-pending45-through-first-return-G5-disk",
+        "size_in_bytes": 133662565,
+        "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15941389524",
+        "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15941389524/zip",
+        "expired": false,
+        "created_at": "2026-12-05T16:32:52Z",
+        "expires_at": "2026-12-10T16:32:48Z",
+        "updated_at": "2026-12-05T16:32:52Z",
+        "digest": "sha256:fa4715cb0ce77f47fc39294d9dbf02878530ec68fdb230f84cd62155fad7d58a",
+        "workflow_run": {
+          "id": 47516201494,
+          "repository_id": 1457408986,
+          "head_repository_id": 1457408986,
+          "head_branch": "main",
+          "head_sha": "1c5af2f2f493b9d80c8263340dd3db9d5fcb93d2"
+        }
+      },
+      "accepted_last_index": 10,
+      "accepted_parent": "c7690a4be29ec69dcd0b9a65c8edba9f58740e34bab22641b3ed853f759ba042",
+      "actual_pending_index": 11,
+      "actual_pending_x": "4238a7073fa4330c6628006f56f51509d68c5b439f315d98a2b02701c6e883b1",
+      "original_matrix_linearization": "d970c8b19d6faad21d266c06b051234711e75eac8e29b69dcef4b3b60971c69c",
+      "only_search_matrix_at_pending_x": true,
+      "optimized_cartesian_bulk_and_all_mixed_blocks_preserved": true,
+      "seven_dynamic_source_anchors_checked": true,
+      "first_tile_bitwise_reference_required": true,
+      "first_cap_memory_headroom_guard": true,
+      "no_measured_speedup_claim": true,
+      "release_parent_index": 9,
+      "release_parent_x": "f653b1ea65c5d2164f93c828756a2807099c004cd8f6acbca9ded3a63e7b1749",
+      "release_from_actual_A_history": true,
+      "release_loaded_source_zero_new_traversals_required": true,
+      "release_waist_allowed": 4125,
+      "release_polar_allowed": 4131,
+      "two_independent_release_jobs": true,
+      "prioritized_restart": {
+        "script_sha256": "90782036882c941a27c7aa8becdde0320b46da9710a2d0c2fa3b729e5ee3e01d",
+        "new_registration_diff_only_added_self_implementation_hash": true,
+        "trigger_index": 11,
+        "trigger_theta_deg": 55,
+        "current_x": "4238a7073fa4330c6628006f56f51509d68c5b439f315d98a2b02701c6e883b1",
+        "original_linearization": "d970c8b19d6faad21d266c06b051234711e75eac8e29b69dcef4b3b60971c69c",
+        "original_pointer_and_endpoint_hash_checked": true,
+        "current_source_gradient_replayed_without_new_traversal": true,
+        "only_this_optional_gradient_warmup_skipped": true,
+        "other_controls_keep_original_8_trial_warmup": true,
+        "original_eligibility_current_contact_and_G5_descent_retained": true
+      }
+    },
+    "retained_4131_tangent_unique_source_anchors": [
+      {
+        "file": "parent",
+        "needle": "'b962abbf6fbe0129c05badd5d9c3d9c24ea0b0462f6bd0c735f6c9f5e3ca0d03',digest(__file__))",
+        "count": 1
+      },
+      {
+        "file": "parent",
+        "needle": "            high.stream=MaterialTangentCache(ShoulderMomentTangent(high.stream,emit),capacity=1)",
+        "count": 1
+      },
+      {
+        "file": "parent",
+        "needle": "                            if restored:lineage=edge",
+        "count": 1
+      },
+      {
+        "file": "small",
+        "needle": "block.basis.size==612",
+        "count": 1
+      },
+      {
+        "file": "small",
+        "needle": "if x.shape!=(639,) or W.shape not in ((639,632),(639,633)):",
+        "count": 1
+      },
+      {
+        "file": "small",
+        "needle": "if row['disabled'] or not eligible(block):\n            return kernel.cartesian_tangent(block,x)",
+        "count": 1
+      },
+      {
+        "file": "small",
+        "needle": "read_cap=read_cap,read_mixed=read_mixed)",
+        "count": 1
+      }
+    ],
+    "H080_independent_fine_history": {
+      "own_h_mm": 0.8,
+      "original_measured_controls": 73,
+      "fine_requested_controls": 145,
+      "fine_step_deg": 2.5,
+      "original_material_phase_space": "F5",
+      "two_unique_history_source_anchors": true,
+      "original_geometry_and_target_thickness_natural_maps_reused": true,
+      "original_native_tangent_reused": true,
+      "natural_A_start": true,
+      "fine_control_has_actual_new_parent": true,
+      "coarse_candidate_same_leg": true,
+      "interpolated_candidate_requires_actual_G3_downhill_check": true,
+      "different_coarse_field_requires_both_G3_G5_downhill_and_full_control_stationarity": true,
+      "existing_fine_numeric_checkpoint_takes_precedence": true,
+      "identical_field_rechecked_for_new_phase_control": true,
+      "no_stability_or_space_acceptance_inferred": true
+    },
+    "REPORT_and_notes": {
+      "protected_sections_1_through_10_and_11_7_unchanged": true,
+      "all_20_original_figure_links_unchanged": true,
+      "condensed_previous_paragraphs": 5,
+      "all_original_detailed_paragraphs_verbatim_in_source_note_after_relative_link_adjustment": true,
+      "H6_force_and_torque_from_accepted_45_and_50_fields": true,
+      "H6_independent_sources_through_45_only": true,
+      "ordinary_node_spectra_unassessed_preserved": true,
+      "four_thickness_292_fields_and_73_matched_controls_verified": true,
+      "neither_full_hand_cycle_nor_whole_space_convergence_inferred": true,
+      "REPORT_bytes": 97999
+    }
+  },
+  "requested_jobs": [
+    {
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_first_phase_and_chronology_4f20805d.json",
+        "--plan-sha256",
+        "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--release-action",
+        "register",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H060_actual55_first_search_with_its_retained_material_4f20805d.json",
+        "--resume-sha256",
+        "c1808795a10e49f7413122977fb605e375e6f5cce0498f92e032feb8ee0bd52b"
+      ],
+      "name": "contact-H060-fixed-free-actual55-current-contact-and-prior-shell-first-return",
+      "script": "contact_H060_actual55_first_search_with_its_retained_material_4f20805d.py"
+    },
+    {
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_first_phase_and_chronology_4f20805d.json",
+        "--plan-sha256",
+        "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--release-action",
+        "only",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H060_one_release_from_actual_out45_4f20805d.json",
+        "--resume-sha256",
+        "430d76f20bbd266f8bffda89379f171a30909ae8aaaa1b34a21a59a9ded31762",
+        "--release-hand",
+        "waist"
+      ],
+      "name": "contact-H060-fixed-free-held-out45-from-A-release-waist",
+      "script": "contact_H060_one_release_from_actual_out45_4f20805d.py"
+    },
+    {
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_first_phase_and_chronology_4f20805d.json",
+        "--plan-sha256",
+        "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--release-action",
+        "only",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H060_one_release_from_actual_out45_4f20805d.json",
+        "--resume-sha256",
+        "430d76f20bbd266f8bffda89379f171a30909ae8aaaa1b34a21a59a9ded31762",
+        "--release-hand",
+        "polar"
+      ],
+      "name": "contact-H060-fixed-free-held-out45-from-A-release-polar",
+      "script": "contact_H060_one_release_from_actual_out45_4f20805d.py"
+    },
+    {
+      "name": "H080-own-2p5deg-history-from-natural-A-and-complete-step5-candidates",
+      "script": "amplitude_H080_fine_history_from_own_coarse_fields_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H080_fine_history_from_own_coarse_fields_4f20805d.json",
+        "--plan-sha",
+        "7fecf8c498b8ffedfbe32d29f39c2377bd5009d86096064d9a22d9ccb129a3be",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    }
+  ],
+  "publication_check": {
+    "baseline": "fa57aeba72e509e129053ecd2c0a9d32c04363b8",
+    "reviewed_head": "dd1b6994bb69e33f3ed9ea525da80129b26f97ce",
+    "reviewed_engineering_tree": "f4e9603ae5ce8fa8f14b9f7b4dfa8824e56acf61",
+    "engineering_tracked_bytes_before": 196708599,
+    "write_delta_excluding_this_receipt": 163218,
+    "write_delta_including_this_receipt": 206088,
+    "engineering_tracked_bytes_after": 196914687,
+    "capacity_limit": 200000000,
+    "all_targets_match_reviewed_baseline": true,
+    "all_new_regular_files_below_100000_bytes": true,
+    "all_writes_within_engineering_directory": true,
+    "new_regular_files": 20,
+    "generated_files": 5,
+    "new_jobs": 4
+  },
+  "qualifications": [
+    "The H060 true first hand cycle has accepted 0-to-50-degree fields only. The outgoing45 field has complete independent source and surface checks; outgoing50 still lacks them. Both ordinary nodes have no measured complete spectrum.",
+    "The actual pending55 field and its stored material linearization are distinct. The original complete matrix remains only a same-control search approximation until any exact-x request; it is not relabelled as the current-field Hessian.",
+    "The prioritized restart suppresses only the optional eight-read gradient warmup at the exactly registered advanced55 candidate, after its own current G5 gradient and original material pointers are verified. The original matrix eligibility, live contact, direction and full G5 Armijo checks remain active; other controls retain their original search.",
+    "The 4131-coordinate implementation preserves both physical mixed blocks and the extra-column self block, with first-source bitwise reference checks and conservative cap-memory fallback. No measured acceleration is claimed before this job returns.",
+    "The two hand releases use the same actual outgoing45 state reached from natural A, not the incomplete55 state or an independent optimized held state. Each release has its own physical allowed space and source/stability/surface evaluation.",
+    "The four free-orientation histories contain 292 source-qualified fields, with 73 matched control-and-leg entries. Observed thickness secants and global sampled peaks do not establish a global material scaling law, spatial convergence or angular convergence.",
+    "The H080 2.5-degree schedule starts at natural A and retains its own actual predecessor for every control. Coarse fields are same-leg numerical candidates and must pass the actual fine-control checks. No missing fine-history endpoint is predicted.",
+    "Five condensed REPORT paragraphs are retained verbatim in the source note after relative-link adjustment. Sections 1 through 10, section 11.7 and the 20 original figure links are unchanged.",
+    "Only the engineering directory is modified. No topic README, QUEUE or research-session file is changed."
+  ]
+}

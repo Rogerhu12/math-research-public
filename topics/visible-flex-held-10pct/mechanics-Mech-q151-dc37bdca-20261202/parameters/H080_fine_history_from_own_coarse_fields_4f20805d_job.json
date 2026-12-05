@@ -1,0 +1,20 @@
+{
+  "name": "H080-own-2p5deg-history-from-natural-A-and-complete-step5-candidates",
+  "script": "amplitude_H080_fine_history_from_own_coarse_fields_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H080_fine_history_from_own_coarse_fields_4f20805d.json",
+    "--plan-sha",
+    "7fecf8c498b8ffedfbe32d29f39c2377bd5009d86096064d9a22d9ccb129a3be",
+    "--minutes",
+    "270",
+    "--max-steps",
+    "65"
+  ]
+}

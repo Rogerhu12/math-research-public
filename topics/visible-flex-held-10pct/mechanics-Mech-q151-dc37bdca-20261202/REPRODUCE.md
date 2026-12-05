@@ -889,3 +889,7 @@ node scripts/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805
 ### 批次214：原闭圈、薄侧与36方向
 
 本批四项入口、原档大小/哈希、两个0job接收器及各自验收界限见[批次214复现](notes/reproduction_batch214_4f20805d.md)。H8恢复原完整图；H1只读真实后继；90°续同x原93块；H2仅补天然交叉后判联合投影。已受理场和原能量不重新计算。准确参数保存在各_job.json与本批提交的extension_jobs_4f20805d.json。
+
+### 批次215：实际前驱、松手与厚度
+
+[批次215复现](notes/reproduction_batch215_4f20805d.md)列真50°／待55°、真45°两类独立释放、四厚原73点对照及0.8 mm细角步。每个_job.json保留准确参数SHA。原55°搜索矩阵和当前位形区别记录，已受理场与原张量直接复用。
