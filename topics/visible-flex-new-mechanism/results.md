@@ -35,6 +35,8 @@
 
 ## 历史索引
 
+- [The full weak Codazzi boundary flux for a fixed two-dimensional metric](results/R939-the-full-two-dimensional-weak-codazzi-boundary-flux-characterizes-the-gauss-and-focal-convex-relaxation-on-a-fixed-metric-annulus.md) A sharp Gauss and focal convex hull, with a signed option on positive-curvature components, gives necessary and sufficient tests for the relaxed two-boundary second-form problem.
+
 - [Four moving shoulders extend into a sampled sub-ppm free collar](notes/2026-12-05-the-aligned-material-continuation-crosses-the-original-shoulder-interface-below-one-ppm-at-four-times.md) The same fixed metric gives 0.796–0.950 ppm on a 47×1077 layout through free x=.0017. The next region still contains a mixed Gauss-curvature transition.
 
 - [The physical hard pieces force a whole-image displacement after every rigid motion](results/R939-the-complete-moving-screw-caps-and-equal-perimeter-waist-force-a-uniform-unmarked-hausdorff-displacement-in-every-rigid-frame.md) The terminal closed image is separated by more than .04196324 and the half-time image by more than .14196324. Both bounds hold for every completion of the prescribed hard pieces.
