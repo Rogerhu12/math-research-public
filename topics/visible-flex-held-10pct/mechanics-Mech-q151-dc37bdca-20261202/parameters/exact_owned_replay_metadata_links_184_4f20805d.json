@@ -1,0 +1,868 @@
+{
+  "schema": "q151-identical-owned-registered-metadata-links-v1",
+  "project": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
+  "baseline_commit": "c1f5c5077c5cb6a1dbeb627e75f7c22077c9d932",
+  "project_tree": "3a41588de61098c2205436e880d3d8703a67a649",
+  "scope": "Replace only the listed regular generated JSON copies by relative links to the listed unchanged, permanent regular file in the same project. Preserve the physical values and the contents read via every original path.",
+  "verified_owner_run_count": 46,
+  "verified_target_count": 20,
+  "owner_definition": "The source and target jobs have producer scripts ending in _4f20805d.py or _4f20805d.mjs, read from their current manifest or exact archived registry. Each source and target is an original regular 100644 Git blob with the same object ID. The SHA-256 and byte count were separately checked on every distinct target. No target is a replaced path.",
+  "classes": {
+    "canonical_natural_components.json": {
+      "count": 6,
+      "net_bytes": 279192
+    },
+    "D150_homothety.json": {
+      "count": 3,
+      "net_bytes": 276504
+    },
+    "archived_frame_replay.json": {
+      "count": 32,
+      "net_bytes": 1027317
+    },
+    "explicit_native_coordinate_frame.json": {
+      "count": 33,
+      "net_bytes": 652809
+    },
+    "archived_harmonic_control_replay.json": {
+      "count": 16,
+      "net_bytes": 235826
+    },
+    "D150_parent_source.json": {
+      "count": 2,
+      "net_bytes": 52924
+    }
+  },
+  "count": 92,
+  "net_saved_bytes": 2524572,
+  "rows": [
+    {
+      "path": "results/runs/47391155818/extension-1-H060-five-actual-half-fields-measured-joint-material-strided-resume/output/canonical_natural_components.json",
+      "old_blob": "83d6afc2e6c66a0bfec46a20ed7c70dbb252d70f",
+      "bytes": 46658,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_components.json",
+      "target_blob": "83d6afc2e6c66a0bfec46a20ed7c70dbb252d70f",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_components.json",
+      "content_sha256": "f0088c2bd3d527c9920bd5cf5089c08f2f2746177b6360deb108eca030871ae1"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/output/canonical_natural_components.json",
+      "old_blob": "83d6afc2e6c66a0bfec46a20ed7c70dbb252d70f",
+      "bytes": 46658,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_components.json",
+      "target_blob": "83d6afc2e6c66a0bfec46a20ed7c70dbb252d70f",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_components.json",
+      "content_sha256": "f0088c2bd3d527c9920bd5cf5089c08f2f2746177b6360deb108eca030871ae1"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H080-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/canonical_natural_components.json",
+      "old_blob": "83d6afc2e6c66a0bfec46a20ed7c70dbb252d70f",
+      "bytes": 46658,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_components.json",
+      "target_blob": "83d6afc2e6c66a0bfec46a20ed7c70dbb252d70f",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_components.json",
+      "content_sha256": "f0088c2bd3d527c9920bd5cf5089c08f2f2746177b6360deb108eca030871ae1"
+    },
+    {
+      "path": "results/runs/47404844908/extension-1-H010-actual-35deg-iteration65-cached-G3-inverse-continue/output/canonical_natural_components.json",
+      "old_blob": "83d6afc2e6c66a0bfec46a20ed7c70dbb252d70f",
+      "bytes": 46658,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_components.json",
+      "target_blob": "83d6afc2e6c66a0bfec46a20ed7c70dbb252d70f",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_components.json",
+      "content_sha256": "f0088c2bd3d527c9920bd5cf5089c08f2f2746177b6360deb108eca030871ae1"
+    },
+    {
+      "path": "results/runs/47408445327/extension-1-D150-own-actual-i12-fixed-amplitude-joint-material-work/output/canonical_natural_components.json",
+      "old_blob": "83d6afc2e6c66a0bfec46a20ed7c70dbb252d70f",
+      "bytes": 46658,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_components.json",
+      "target_blob": "83d6afc2e6c66a0bfec46a20ed7c70dbb252d70f",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_components.json",
+      "content_sha256": "f0088c2bd3d527c9920bd5cf5089c08f2f2746177b6360deb108eca030871ae1"
+    },
+    {
+      "path": "results/runs/47408445327/extension-1-H150-own-actual-i12-fixed-amplitude-joint-material-work/output/canonical_natural_components.json",
+      "old_blob": "83d6afc2e6c66a0bfec46a20ed7c70dbb252d70f",
+      "bytes": 46658,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_components.json",
+      "target_blob": "83d6afc2e6c66a0bfec46a20ed7c70dbb252d70f",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_components.json",
+      "content_sha256": "f0088c2bd3d527c9920bd5cf5089c08f2f2746177b6360deb108eca030871ae1"
+    },
+    {
+      "path": "results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/D150_homothety.json",
+      "old_blob": "b221bf20bb528694a6533d3212de8b344ca21d6a",
+      "bytes": 92272,
+      "target": "results/runs/47280244657/extension-1-D150-actual-canonical-F5-phase-history-step5/output/D150_homothety.json",
+      "target_blob": "b221bf20bb528694a6533d3212de8b344ca21d6a",
+      "relative_link": "../../../47280244657/extension-1-D150-actual-canonical-F5-phase-history-step5/output/D150_homothety.json",
+      "content_sha256": "647be0c7e4e9173bad93f9d37d3439e5740d0630d6b0df2e040dcc20b1183e38"
+    },
+    {
+      "path": "results/runs/47423309641/extension-1-D150-two-local-phase-increments-from-actual40-to42p5-and45/output/D150_homothety.json",
+      "old_blob": "b221bf20bb528694a6533d3212de8b344ca21d6a",
+      "bytes": 92272,
+      "target": "results/runs/47280244657/extension-1-D150-actual-canonical-F5-phase-history-step5/output/D150_homothety.json",
+      "target_blob": "b221bf20bb528694a6533d3212de8b344ca21d6a",
+      "relative_link": "../../../47280244657/extension-1-D150-actual-canonical-F5-phase-history-step5/output/D150_homothety.json",
+      "content_sha256": "647be0c7e4e9173bad93f9d37d3439e5740d0630d6b0df2e040dcc20b1183e38"
+    },
+    {
+      "path": "results/runs/47444733136/extension-1-D150-local45-zero-face-from-measured42p5-and-compare-outgoing45/output/D150_homothety.json",
+      "old_blob": "b221bf20bb528694a6533d3212de8b344ca21d6a",
+      "bytes": 92272,
+      "target": "results/runs/47280244657/extension-1-D150-actual-canonical-F5-phase-history-step5/output/D150_homothety.json",
+      "target_blob": "b221bf20bb528694a6533d3212de8b344ca21d6a",
+      "relative_link": "../../../47280244657/extension-1-D150-actual-canonical-F5-phase-history-step5/output/D150_homothety.json",
+      "content_sha256": "647be0c7e4e9173bad93f9d37d3439e5740d0630d6b0df2e040dcc20b1183e38"
+    },
+    {
+      "path": "results/runs/47391155818/extension-1-H060-five-actual-half-fields-measured-joint-material-strided-resume/output/archived_frame_replay.json",
+      "old_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "bytes": 31513,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "target_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "content_sha256": "bd6d9dae709dedac55cdcc1fb25102e9a7d7a620978fa95baacd639a2c127f58"
+    },
+    {
+      "path": "results/runs/47408445327/extension-1-D150-own-actual-i12-fixed-amplitude-joint-material-work/output/archived_frame_replay.json",
+      "old_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "bytes": 31513,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "target_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "content_sha256": "bd6d9dae709dedac55cdcc1fb25102e9a7d7a620978fa95baacd639a2c127f58"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/archived_frame_replay.json",
+      "old_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "bytes": 31513,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "target_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "content_sha256": "bd6d9dae709dedac55cdcc1fb25102e9a7d7a620978fa95baacd639a2c127f58"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/output/archived_frame_replay.json",
+      "old_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "bytes": 31513,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "target_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "content_sha256": "bd6d9dae709dedac55cdcc1fb25102e9a7d7a620978fa95baacd639a2c127f58"
+    },
+    {
+      "path": "results/runs/47418396785/extension-1-D150-five-actual-half-amplitudes-24-material-directions-corrected/output/archived_frame_replay.json",
+      "old_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "bytes": 31513,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "target_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "content_sha256": "bd6d9dae709dedac55cdcc1fb25102e9a7d7a620978fa95baacd639a2c127f58"
+    },
+    {
+      "path": "results/runs/47419213137/extension-1-H150-h010-five-actual-half-amplitudes-24-material-directions-corrected/output/archived_frame_replay.json",
+      "old_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "bytes": 31513,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "target_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "content_sha256": "bd6d9dae709dedac55cdcc1fb25102e9a7d7a620978fa95baacd639a2c127f58"
+    },
+    {
+      "path": "results/runs/47419213137/extension-1-H150-h020-five-actual-half-amplitudes-24-material-directions-corrected/output/archived_frame_replay.json",
+      "old_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "bytes": 31513,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "target_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "content_sha256": "bd6d9dae709dedac55cdcc1fb25102e9a7d7a620978fa95baacd639a2c127f58"
+    },
+    {
+      "path": "results/runs/47419213137/extension-1-H150-h040-five-actual-half-amplitudes-24-material-directions-corrected/output/archived_frame_replay.json",
+      "old_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "bytes": 31513,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "target_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "content_sha256": "bd6d9dae709dedac55cdcc1fb25102e9a7d7a620978fa95baacd639a2c127f58"
+    },
+    {
+      "path": "results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/archived_frame_replay.json",
+      "old_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "bytes": 31513,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "target_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "content_sha256": "bd6d9dae709dedac55cdcc1fb25102e9a7d7a620978fa95baacd639a2c127f58"
+    },
+    {
+      "path": "results/runs/47423309641/extension-1-D150-two-local-phase-increments-from-actual40-to42p5-and45/output/archived_frame_replay.json",
+      "old_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "bytes": 31513,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "target_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "content_sha256": "bd6d9dae709dedac55cdcc1fb25102e9a7d7a620978fa95baacd639a2c127f58"
+    },
+    {
+      "path": "results/runs/47428008708/extension-1-H150-h010-five-actual-half-fields-physical-source-metric-replay/output/archived_frame_replay.json",
+      "old_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "bytes": 31513,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "target_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "content_sha256": "bd6d9dae709dedac55cdcc1fb25102e9a7d7a620978fa95baacd639a2c127f58"
+    },
+    {
+      "path": "results/runs/47428008708/extension-1-H150-h020-five-actual-half-fields-physical-source-metric-replay/output/archived_frame_replay.json",
+      "old_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "bytes": 31513,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "target_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "content_sha256": "bd6d9dae709dedac55cdcc1fb25102e9a7d7a620978fa95baacd639a2c127f58"
+    },
+    {
+      "path": "results/runs/47428008708/extension-1-H150-h040-five-actual-half-fields-physical-source-metric-replay/output/archived_frame_replay.json",
+      "old_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "bytes": 31513,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "target_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "content_sha256": "bd6d9dae709dedac55cdcc1fb25102e9a7d7a620978fa95baacd639a2c127f58"
+    },
+    {
+      "path": "results/runs/47444733136/extension-1-D150-local45-zero-face-from-measured42p5-and-compare-outgoing45/output/archived_frame_replay.json",
+      "old_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "bytes": 31513,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "target_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "content_sha256": "bd6d9dae709dedac55cdcc1fb25102e9a7d7a620978fa95baacd639a2c127f58"
+    },
+    {
+      "path": "results/runs/47458606490/extension-1-H060-actual-step2p5-return142p5-source-iterate32-to-original-zero/output/archived_frame_replay.json",
+      "old_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "bytes": 31513,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "target_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "content_sha256": "bd6d9dae709dedac55cdcc1fb25102e9a7d7a620978fa95baacd639a2c127f58"
+    },
+    {
+      "path": "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/archived_frame_replay.json",
+      "old_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "bytes": 31513,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "target_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "content_sha256": "bd6d9dae709dedac55cdcc1fb25102e9a7d7a620978fa95baacd639a2c127f58"
+    },
+    {
+      "path": "results/runs/47459571142/extension-1-D150-five-real-half-fields-private-mapped-source-iteration-resume/output/archived_frame_replay.json",
+      "old_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "bytes": 31513,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "target_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "content_sha256": "bd6d9dae709dedac55cdcc1fb25102e9a7d7a620978fa95baacd639a2c127f58"
+    },
+    {
+      "path": "results/runs/47459571142/extension-1-H150-h080-five-real-half-fields-private-mapped-source-iteration-resume/output/archived_frame_replay.json",
+      "old_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "bytes": 31513,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "target_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "content_sha256": "bd6d9dae709dedac55cdcc1fb25102e9a7d7a620978fa95baacd639a2c127f58"
+    },
+    {
+      "path": "results/runs/47468397611/extension-1-H150-h020-five-actual-half-fields-mapped-source-trial-energy-resume/output/archived_frame_replay.json",
+      "old_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "bytes": 31513,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "target_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "content_sha256": "bd6d9dae709dedac55cdcc1fb25102e9a7d7a620978fa95baacd639a2c127f58"
+    },
+    {
+      "path": "results/runs/47391155818/extension-1-H060-five-actual-half-fields-measured-joint-material-strided-resume/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H080-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47408445327/extension-1-D150-own-actual-i12-fixed-amplitude-joint-material-work/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47418396785/extension-1-D150-five-actual-half-amplitudes-24-material-directions-corrected/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47419213137/extension-1-H150-h010-five-actual-half-amplitudes-24-material-directions-corrected/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47419213137/extension-1-H150-h020-five-actual-half-amplitudes-24-material-directions-corrected/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47419213137/extension-1-H150-h040-five-actual-half-amplitudes-24-material-directions-corrected/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47423309641/extension-1-D150-two-local-phase-increments-from-actual40-to42p5-and45/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47428008708/extension-1-H150-h010-five-actual-half-fields-physical-source-metric-replay/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47428008708/extension-1-H150-h020-five-actual-half-fields-physical-source-metric-replay/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47428008708/extension-1-H150-h040-five-actual-half-fields-physical-source-metric-replay/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47444733136/extension-1-D150-local45-zero-face-from-measured42p5-and-compare-outgoing45/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47450905019/extension-1-H010-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-H020-actual-150deg-iteration49-material-history-continue/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47457971285/extension-1-H020-actual-outgoing45-stationary-zero-static-tangent/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47457971285/extension-1-H040-actual-return145-iteration12-zero-face-history-continue/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47458606490/extension-1-H060-actual-step2p5-return142p5-source-iterate32-to-original-zero/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47459571142/extension-1-D150-five-real-half-fields-private-mapped-source-iteration-resume/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47459571142/extension-1-H150-h080-five-real-half-fields-private-mapped-source-iteration-resume/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47462810417/extension-1-H010-own-45-degree-zero-face-actual-outgoing-and-return-history/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47468397611/extension-1-H150-h020-five-actual-half-fields-mapped-source-trial-energy-resume/output/explicit_native_coordinate_frame.json",
+      "old_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "bytes": 19943,
+      "target": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "target_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "relative_link": "../../../47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f"
+    },
+    {
+      "path": "results/runs/47404844908/extension-1-H010-actual-35deg-iteration65-cached-G3-inverse-continue/output/archived_frame_replay.json",
+      "old_blob": "794dc4315faa6b9de3d131e61c80688c2dac1472",
+      "bytes": 35393,
+      "target": "results/runs/47329819390/extension-1-H010-archived-material-frame-cached-actual-step5-prefix-resume/output/archived_frame_replay.json",
+      "target_blob": "794dc4315faa6b9de3d131e61c80688c2dac1472",
+      "relative_link": "../../../47329819390/extension-1-H010-archived-material-frame-cached-actual-step5-prefix-resume/output/archived_frame_replay.json",
+      "content_sha256": "5a2b24a6101cb685fdc6deb06932513094888a2f8369c1ca099151bd85cef02b"
+    },
+    {
+      "path": "results/runs/47404844908/extension-1-H010-actual-35deg-iteration65-cached-G3-inverse-continue/output/explicit_native_coordinate_frame.json",
+      "old_blob": "6c7fffdaa2341d81b5c9530b0e99eaf211c9f7ab",
+      "bytes": 19891,
+      "target": "results/runs/47329819390/extension-1-H010-archived-material-frame-cached-actual-step5-prefix-resume/output/explicit_native_coordinate_frame.json",
+      "target_blob": "6c7fffdaa2341d81b5c9530b0e99eaf211c9f7ab",
+      "relative_link": "../../../47329819390/extension-1-H010-archived-material-frame-cached-actual-step5-prefix-resume/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "b2ba4517210659f611b168e9032e623cacaa61e6f01c00637f6276ab066b22be"
+    },
+    {
+      "path": "results/runs/47408445327/extension-1-H150-own-actual-i12-fixed-amplitude-joint-material-work/output/explicit_native_coordinate_frame.json",
+      "old_blob": "6c7fffdaa2341d81b5c9530b0e99eaf211c9f7ab",
+      "bytes": 19891,
+      "target": "results/runs/47329819390/extension-1-H010-archived-material-frame-cached-actual-step5-prefix-resume/output/explicit_native_coordinate_frame.json",
+      "target_blob": "6c7fffdaa2341d81b5c9530b0e99eaf211c9f7ab",
+      "relative_link": "../../../47329819390/extension-1-H010-archived-material-frame-cached-actual-step5-prefix-resume/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "b2ba4517210659f611b168e9032e623cacaa61e6f01c00637f6276ab066b22be"
+    },
+    {
+      "path": "results/runs/47419213137/extension-1-H150-h080-five-actual-half-amplitudes-24-material-directions-corrected/output/explicit_native_coordinate_frame.json",
+      "old_blob": "6c7fffdaa2341d81b5c9530b0e99eaf211c9f7ab",
+      "bytes": 19891,
+      "target": "results/runs/47329819390/extension-1-H010-archived-material-frame-cached-actual-step5-prefix-resume/output/explicit_native_coordinate_frame.json",
+      "target_blob": "6c7fffdaa2341d81b5c9530b0e99eaf211c9f7ab",
+      "relative_link": "../../../47329819390/extension-1-H010-archived-material-frame-cached-actual-step5-prefix-resume/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "b2ba4517210659f611b168e9032e623cacaa61e6f01c00637f6276ab066b22be"
+    },
+    {
+      "path": "results/runs/47444733136/extension-1-H060-five-actual-half-fields-private-mapped-G3-correction/output/explicit_native_coordinate_frame.json",
+      "old_blob": "6c7fffdaa2341d81b5c9530b0e99eaf211c9f7ab",
+      "bytes": 19891,
+      "target": "results/runs/47329819390/extension-1-H010-archived-material-frame-cached-actual-step5-prefix-resume/output/explicit_native_coordinate_frame.json",
+      "target_blob": "6c7fffdaa2341d81b5c9530b0e99eaf211c9f7ab",
+      "relative_link": "../../../47329819390/extension-1-H010-archived-material-frame-cached-actual-step5-prefix-resume/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "b2ba4517210659f611b168e9032e623cacaa61e6f01c00637f6276ab066b22be"
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-H080-own-45-degree-zero-face-actual-outgoing-and-return-history/output/explicit_native_coordinate_frame.json",
+      "old_blob": "6c7fffdaa2341d81b5c9530b0e99eaf211c9f7ab",
+      "bytes": 19891,
+      "target": "results/runs/47329819390/extension-1-H010-archived-material-frame-cached-actual-step5-prefix-resume/output/explicit_native_coordinate_frame.json",
+      "target_blob": "6c7fffdaa2341d81b5c9530b0e99eaf211c9f7ab",
+      "relative_link": "../../../47329819390/extension-1-H010-archived-material-frame-cached-actual-step5-prefix-resume/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "b2ba4517210659f611b168e9032e623cacaa61e6f01c00637f6276ab066b22be"
+    },
+    {
+      "path": "results/runs/47468647546/extension-1-H060-actual-first5-canonical-F5-to-F2p5-material-virtual-work/output/explicit_native_coordinate_frame.json",
+      "old_blob": "6c7fffdaa2341d81b5c9530b0e99eaf211c9f7ab",
+      "bytes": 19891,
+      "target": "results/runs/47329819390/extension-1-H010-archived-material-frame-cached-actual-step5-prefix-resume/output/explicit_native_coordinate_frame.json",
+      "target_blob": "6c7fffdaa2341d81b5c9530b0e99eaf211c9f7ab",
+      "relative_link": "../../../47329819390/extension-1-H010-archived-material-frame-cached-actual-step5-prefix-resume/output/explicit_native_coordinate_frame.json",
+      "content_sha256": "b2ba4517210659f611b168e9032e623cacaa61e6f01c00637f6276ab066b22be"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/output/archived_frame_replay.json",
+      "old_blob": "e0362c2aafb78b39ff047ed630a0fa8029869d32",
+      "bytes": 31513,
+      "target": "results/runs/47329819390/extension-1-H020-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "target_blob": "e0362c2aafb78b39ff047ed630a0fa8029869d32",
+      "relative_link": "../../../47329819390/extension-1-H020-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "content_sha256": "9fcf9ee02da7c48d3d630e6068d3589a4a83bce14865a31e058f43eba7f753f8"
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-H020-actual-150deg-iteration49-material-history-continue/output/archived_frame_replay.json",
+      "old_blob": "e0362c2aafb78b39ff047ed630a0fa8029869d32",
+      "bytes": 31513,
+      "target": "results/runs/47329819390/extension-1-H020-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "target_blob": "e0362c2aafb78b39ff047ed630a0fa8029869d32",
+      "relative_link": "../../../47329819390/extension-1-H020-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "content_sha256": "9fcf9ee02da7c48d3d630e6068d3589a4a83bce14865a31e058f43eba7f753f8"
+    },
+    {
+      "path": "results/runs/47457971285/extension-1-H020-actual-outgoing45-stationary-zero-static-tangent/output/archived_frame_replay.json",
+      "old_blob": "e0362c2aafb78b39ff047ed630a0fa8029869d32",
+      "bytes": 31513,
+      "target": "results/runs/47329819390/extension-1-H020-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "target_blob": "e0362c2aafb78b39ff047ed630a0fa8029869d32",
+      "relative_link": "../../../47329819390/extension-1-H020-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/archived_frame_replay.json",
+      "content_sha256": "9fcf9ee02da7c48d3d630e6068d3589a4a83bce14865a31e058f43eba7f753f8"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H080-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/archived_frame_replay.json",
+      "old_blob": "874c6bc54f558379ed78216c97e5fdb825071e04",
+      "bytes": 31513,
+      "target": "results/runs/47329819390/extension-1-H080-archived-material-frame-cached-actual-step5-start-from-A-manifest-path/output/archived_frame_replay.json",
+      "target_blob": "874c6bc54f558379ed78216c97e5fdb825071e04",
+      "relative_link": "../../../47329819390/extension-1-H080-archived-material-frame-cached-actual-step5-start-from-A-manifest-path/output/archived_frame_replay.json",
+      "content_sha256": "3faab7fede614c1e82f25cdd0ce13f87080c70720a9c5ea700e1143f87c1f435"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/archived_harmonic_control_replay.json",
+      "old_blob": "9e18d7e0ed2f729991be668d5756c7793f73d8e6",
+      "bytes": 14780,
+      "target": "results/runs/47335232192/extension-1-D150-archived-frame-control-replay-resume-step5/output/archived_harmonic_control_replay.json",
+      "target_blob": "9e18d7e0ed2f729991be668d5756c7793f73d8e6",
+      "relative_link": "../../../47335232192/extension-1-D150-archived-frame-control-replay-resume-step5/output/archived_harmonic_control_replay.json",
+      "content_sha256": "774e82a42ffef5b545029e4982ae5e4775d1bc1840358fd950e80b44207dd20a"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/output/archived_harmonic_control_replay.json",
+      "old_blob": "9e18d7e0ed2f729991be668d5756c7793f73d8e6",
+      "bytes": 14780,
+      "target": "results/runs/47335232192/extension-1-D150-archived-frame-control-replay-resume-step5/output/archived_harmonic_control_replay.json",
+      "target_blob": "9e18d7e0ed2f729991be668d5756c7793f73d8e6",
+      "relative_link": "../../../47335232192/extension-1-D150-archived-frame-control-replay-resume-step5/output/archived_harmonic_control_replay.json",
+      "content_sha256": "774e82a42ffef5b545029e4982ae5e4775d1bc1840358fd950e80b44207dd20a"
+    },
+    {
+      "path": "results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/archived_harmonic_control_replay.json",
+      "old_blob": "9e18d7e0ed2f729991be668d5756c7793f73d8e6",
+      "bytes": 14780,
+      "target": "results/runs/47335232192/extension-1-D150-archived-frame-control-replay-resume-step5/output/archived_harmonic_control_replay.json",
+      "target_blob": "9e18d7e0ed2f729991be668d5756c7793f73d8e6",
+      "relative_link": "../../../47335232192/extension-1-D150-archived-frame-control-replay-resume-step5/output/archived_harmonic_control_replay.json",
+      "content_sha256": "774e82a42ffef5b545029e4982ae5e4775d1bc1840358fd950e80b44207dd20a"
+    },
+    {
+      "path": "results/runs/47423309641/extension-1-D150-two-local-phase-increments-from-actual40-to42p5-and45/output/archived_harmonic_control_replay.json",
+      "old_blob": "9e18d7e0ed2f729991be668d5756c7793f73d8e6",
+      "bytes": 14780,
+      "target": "results/runs/47335232192/extension-1-D150-archived-frame-control-replay-resume-step5/output/archived_harmonic_control_replay.json",
+      "target_blob": "9e18d7e0ed2f729991be668d5756c7793f73d8e6",
+      "relative_link": "../../../47335232192/extension-1-D150-archived-frame-control-replay-resume-step5/output/archived_harmonic_control_replay.json",
+      "content_sha256": "774e82a42ffef5b545029e4982ae5e4775d1bc1840358fd950e80b44207dd20a"
+    },
+    {
+      "path": "results/runs/47444733136/extension-1-D150-local45-zero-face-from-measured42p5-and-compare-outgoing45/output/archived_harmonic_control_replay.json",
+      "old_blob": "9e18d7e0ed2f729991be668d5756c7793f73d8e6",
+      "bytes": 14780,
+      "target": "results/runs/47335232192/extension-1-D150-archived-frame-control-replay-resume-step5/output/archived_harmonic_control_replay.json",
+      "target_blob": "9e18d7e0ed2f729991be668d5756c7793f73d8e6",
+      "relative_link": "../../../47335232192/extension-1-D150-archived-frame-control-replay-resume-step5/output/archived_harmonic_control_replay.json",
+      "content_sha256": "774e82a42ffef5b545029e4982ae5e4775d1bc1840358fd950e80b44207dd20a"
+    },
+    {
+      "path": "results/runs/47458606490/extension-1-H060-actual-step2p5-return142p5-source-iterate32-to-original-zero/output/archived_harmonic_control_replay.json",
+      "old_blob": "9e18d7e0ed2f729991be668d5756c7793f73d8e6",
+      "bytes": 14780,
+      "target": "results/runs/47335232192/extension-1-D150-archived-frame-control-replay-resume-step5/output/archived_harmonic_control_replay.json",
+      "target_blob": "9e18d7e0ed2f729991be668d5756c7793f73d8e6",
+      "relative_link": "../../../47335232192/extension-1-D150-archived-frame-control-replay-resume-step5/output/archived_harmonic_control_replay.json",
+      "content_sha256": "774e82a42ffef5b545029e4982ae5e4775d1bc1840358fd950e80b44207dd20a"
+    },
+    {
+      "path": "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/archived_harmonic_control_replay.json",
+      "old_blob": "9e18d7e0ed2f729991be668d5756c7793f73d8e6",
+      "bytes": 14780,
+      "target": "results/runs/47335232192/extension-1-D150-archived-frame-control-replay-resume-step5/output/archived_harmonic_control_replay.json",
+      "target_blob": "9e18d7e0ed2f729991be668d5756c7793f73d8e6",
+      "relative_link": "../../../47335232192/extension-1-D150-archived-frame-control-replay-resume-step5/output/archived_harmonic_control_replay.json",
+      "content_sha256": "774e82a42ffef5b545029e4982ae5e4775d1bc1840358fd950e80b44207dd20a"
+    },
+    {
+      "path": "results/runs/47404844908/extension-1-H010-actual-35deg-iteration65-cached-G3-inverse-continue/output/archived_harmonic_control_replay.json",
+      "old_blob": "42dba4f200e5c3bd7395e6f0cec670e6ad1a47b0",
+      "bytes": 15478,
+      "target": "results/runs/47335232192/extension-1-H010-archived-frame-control-replay-resume-step5/output/archived_harmonic_control_replay.json",
+      "target_blob": "42dba4f200e5c3bd7395e6f0cec670e6ad1a47b0",
+      "relative_link": "../../../47335232192/extension-1-H010-archived-frame-control-replay-resume-step5/output/archived_harmonic_control_replay.json",
+      "content_sha256": "0c29aab2d4dd101664a1828224d6218087eace72651302be94662165bbae19cb"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/output/archived_harmonic_control_replay.json",
+      "old_blob": "f7d0a8e7718bf2d63a44d3c6725f240fd57c8b36",
+      "bytes": 14780,
+      "target": "results/runs/47335232192/extension-1-H020-archived-frame-control-replay-resume-step5/output/archived_harmonic_control_replay.json",
+      "target_blob": "f7d0a8e7718bf2d63a44d3c6725f240fd57c8b36",
+      "relative_link": "../../../47335232192/extension-1-H020-archived-frame-control-replay-resume-step5/output/archived_harmonic_control_replay.json",
+      "content_sha256": "97925579ae422c365d74c5414f234cc0774619b274acec4ffc275f6400cfadc8"
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-H020-actual-150deg-iteration49-material-history-continue/output/archived_harmonic_control_replay.json",
+      "old_blob": "f7d0a8e7718bf2d63a44d3c6725f240fd57c8b36",
+      "bytes": 14780,
+      "target": "results/runs/47335232192/extension-1-H020-archived-frame-control-replay-resume-step5/output/archived_harmonic_control_replay.json",
+      "target_blob": "f7d0a8e7718bf2d63a44d3c6725f240fd57c8b36",
+      "relative_link": "../../../47335232192/extension-1-H020-archived-frame-control-replay-resume-step5/output/archived_harmonic_control_replay.json",
+      "content_sha256": "97925579ae422c365d74c5414f234cc0774619b274acec4ffc275f6400cfadc8"
+    },
+    {
+      "path": "results/runs/47457971285/extension-1-H020-actual-outgoing45-stationary-zero-static-tangent/output/archived_harmonic_control_replay.json",
+      "old_blob": "f7d0a8e7718bf2d63a44d3c6725f240fd57c8b36",
+      "bytes": 14780,
+      "target": "results/runs/47335232192/extension-1-H020-archived-frame-control-replay-resume-step5/output/archived_harmonic_control_replay.json",
+      "target_blob": "f7d0a8e7718bf2d63a44d3c6725f240fd57c8b36",
+      "relative_link": "../../../47335232192/extension-1-H020-archived-frame-control-replay-resume-step5/output/archived_harmonic_control_replay.json",
+      "content_sha256": "97925579ae422c365d74c5414f234cc0774619b274acec4ffc275f6400cfadc8"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H080-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/archived_harmonic_control_replay.json",
+      "old_blob": "869f3763fadec645a36545eb7496a9574c702e16",
+      "bytes": 14780,
+      "target": "results/runs/47335232192/extension-1-H080-archived-frame-control-replay-resume-step5/output/archived_harmonic_control_replay.json",
+      "target_blob": "869f3763fadec645a36545eb7496a9574c702e16",
+      "relative_link": "../../../47335232192/extension-1-H080-archived-frame-control-replay-resume-step5/output/archived_harmonic_control_replay.json",
+      "content_sha256": "4a35f9213b893fe74e92784245b3b249de33ecfb0b0bc936f83d7beb30602418"
+    },
+    {
+      "path": "results/runs/47450905019/extension-1-H010-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/archived_frame_replay.json",
+      "old_blob": "427c536410eba20084ccd123d01c5baa1e49e88b",
+      "bytes": 31513,
+      "target": "results/runs/47339909482/extension-1-H010-actual-phase-history-saved-prefix-material-increment/output/archived_frame_replay.json",
+      "target_blob": "427c536410eba20084ccd123d01c5baa1e49e88b",
+      "relative_link": "../../../47339909482/extension-1-H010-actual-phase-history-saved-prefix-material-increment/output/archived_frame_replay.json",
+      "content_sha256": "735ceedc70be1f00a503fd6386800ff70a2b60d37e6ca5fe4f77839053db357f"
+    },
+    {
+      "path": "results/runs/47462810417/extension-1-H010-own-45-degree-zero-face-actual-outgoing-and-return-history/output/archived_frame_replay.json",
+      "old_blob": "427c536410eba20084ccd123d01c5baa1e49e88b",
+      "bytes": 31513,
+      "target": "results/runs/47339909482/extension-1-H010-actual-phase-history-saved-prefix-material-increment/output/archived_frame_replay.json",
+      "target_blob": "427c536410eba20084ccd123d01c5baa1e49e88b",
+      "relative_link": "../../../47339909482/extension-1-H010-actual-phase-history-saved-prefix-material-increment/output/archived_frame_replay.json",
+      "content_sha256": "735ceedc70be1f00a503fd6386800ff70a2b60d37e6ca5fe4f77839053db357f"
+    },
+    {
+      "path": "results/runs/47450905019/extension-1-H010-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/archived_harmonic_control_replay.json",
+      "old_blob": "e9585f2261403a2c1a3fe883f581449553d59774",
+      "bytes": 14780,
+      "target": "results/runs/47339909482/extension-1-H010-actual-phase-history-saved-prefix-material-increment/output/archived_harmonic_control_replay.json",
+      "target_blob": "e9585f2261403a2c1a3fe883f581449553d59774",
+      "relative_link": "../../../47339909482/extension-1-H010-actual-phase-history-saved-prefix-material-increment/output/archived_harmonic_control_replay.json",
+      "content_sha256": "e8bb03370834698ec4869adf830ec069c7bfb71955963929c0cd04a9aab54861"
+    },
+    {
+      "path": "results/runs/47462810417/extension-1-H010-own-45-degree-zero-face-actual-outgoing-and-return-history/output/archived_harmonic_control_replay.json",
+      "old_blob": "e9585f2261403a2c1a3fe883f581449553d59774",
+      "bytes": 14780,
+      "target": "results/runs/47339909482/extension-1-H010-actual-phase-history-saved-prefix-material-increment/output/archived_harmonic_control_replay.json",
+      "target_blob": "e9585f2261403a2c1a3fe883f581449553d59774",
+      "relative_link": "../../../47339909482/extension-1-H010-actual-phase-history-saved-prefix-material-increment/output/archived_harmonic_control_replay.json",
+      "content_sha256": "e8bb03370834698ec4869adf830ec069c7bfb71955963929c0cd04a9aab54861"
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-H080-own-45-degree-zero-face-actual-outgoing-and-return-history/output/archived_frame_replay.json",
+      "old_blob": "83036dbbc277ec8f81f55a4ac887384cfd63c6f9",
+      "bytes": 35393,
+      "target": "results/runs/47339909482/extension-1-H080-actual-phase-history-saved-prefix-material-increment/output/archived_frame_replay.json",
+      "target_blob": "83036dbbc277ec8f81f55a4ac887384cfd63c6f9",
+      "relative_link": "../../../47339909482/extension-1-H080-actual-phase-history-saved-prefix-material-increment/output/archived_frame_replay.json",
+      "content_sha256": "cdd60afab85f200c1a0babfa4e3840b2e9ca208c1e01f7aada5d6f91d3c9b58b"
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-H080-own-45-degree-zero-face-actual-outgoing-and-return-history/output/archived_harmonic_control_replay.json",
+      "old_blob": "873c0d39462013cfb6c0c6ca1d874f8ffea5d19e",
+      "bytes": 15478,
+      "target": "results/runs/47339909482/extension-1-H080-actual-phase-history-saved-prefix-material-increment/output/archived_harmonic_control_replay.json",
+      "target_blob": "873c0d39462013cfb6c0c6ca1d874f8ffea5d19e",
+      "relative_link": "../../../47339909482/extension-1-H080-actual-phase-history-saved-prefix-material-increment/output/archived_harmonic_control_replay.json",
+      "content_sha256": "c0661b6e6075d0db4ae41e18b79e4aeb4540077d8cc6a09ec8c778ec588d84c2"
+    },
+    {
+      "path": "results/runs/47423309641/extension-1-D150-two-local-phase-increments-from-actual40-to42p5-and45/output/D150_parent_source.json",
+      "old_blob": "be0257fe40fd58ad60d59d0852731ddf233564c7",
+      "bytes": 26573,
+      "target": "results/runs/47373033905/extension-1-D150-outgoing45-own-zero-face-and-one-sided-KKT/output/D150_parent_source.json",
+      "target_blob": "be0257fe40fd58ad60d59d0852731ddf233564c7",
+      "relative_link": "../../../47373033905/extension-1-D150-outgoing45-own-zero-face-and-one-sided-KKT/output/D150_parent_source.json",
+      "content_sha256": "b38be4c8a6a9a0bb8d57ce25450067f6d550dd8fdbcb347df2aebb9b6bd5ceb1"
+    },
+    {
+      "path": "results/runs/47444733136/extension-1-D150-local45-zero-face-from-measured42p5-and-compare-outgoing45/output/D150_parent_source.json",
+      "old_blob": "be0257fe40fd58ad60d59d0852731ddf233564c7",
+      "bytes": 26573,
+      "target": "results/runs/47373033905/extension-1-D150-outgoing45-own-zero-face-and-one-sided-KKT/output/D150_parent_source.json",
+      "target_blob": "be0257fe40fd58ad60d59d0852731ddf233564c7",
+      "relative_link": "../../../47373033905/extension-1-D150-outgoing45-own-zero-face-and-one-sided-KKT/output/D150_parent_source.json",
+      "content_sha256": "b38be4c8a6a9a0bb8d57ce25450067f6d550dd8fdbcb347df2aebb9b6bd5ceb1"
+    },
+    {
+      "path": "results/runs/47408445327/extension-1-H150-own-actual-i12-fixed-amplitude-joint-material-work/output/archived_frame_replay.json",
+      "old_blob": "87acbb154ff4667f03292c8af6ca829c34dd1194",
+      "bytes": 35393,
+      "target": "results/runs/47373033905/extension-1-D150-outgoing45-own-zero-face-and-one-sided-KKT/output/archived_frame_replay.json",
+      "target_blob": "87acbb154ff4667f03292c8af6ca829c34dd1194",
+      "relative_link": "../../../47373033905/extension-1-D150-outgoing45-own-zero-face-and-one-sided-KKT/output/archived_frame_replay.json",
+      "content_sha256": "1e2109659637efd6650650183fe8d9df4b292bfe48a7d30147dc314d5ad32098"
+    },
+    {
+      "path": "results/runs/47419213137/extension-1-H150-h080-five-actual-half-amplitudes-24-material-directions-corrected/output/archived_frame_replay.json",
+      "old_blob": "87acbb154ff4667f03292c8af6ca829c34dd1194",
+      "bytes": 35393,
+      "target": "results/runs/47373033905/extension-1-D150-outgoing45-own-zero-face-and-one-sided-KKT/output/archived_frame_replay.json",
+      "target_blob": "87acbb154ff4667f03292c8af6ca829c34dd1194",
+      "relative_link": "../../../47373033905/extension-1-D150-outgoing45-own-zero-face-and-one-sided-KKT/output/archived_frame_replay.json",
+      "content_sha256": "1e2109659637efd6650650183fe8d9df4b292bfe48a7d30147dc314d5ad32098"
+    },
+    {
+      "path": "results/runs/47444733136/extension-1-H060-five-actual-half-fields-private-mapped-G3-correction/output/archived_frame_replay.json",
+      "old_blob": "87acbb154ff4667f03292c8af6ca829c34dd1194",
+      "bytes": 35393,
+      "target": "results/runs/47373033905/extension-1-D150-outgoing45-own-zero-face-and-one-sided-KKT/output/archived_frame_replay.json",
+      "target_blob": "87acbb154ff4667f03292c8af6ca829c34dd1194",
+      "relative_link": "../../../47373033905/extension-1-D150-outgoing45-own-zero-face-and-one-sided-KKT/output/archived_frame_replay.json",
+      "content_sha256": "1e2109659637efd6650650183fe8d9df4b292bfe48a7d30147dc314d5ad32098"
+    },
+    {
+      "path": "results/runs/47468647546/extension-1-H060-actual-first5-canonical-F5-to-F2p5-material-virtual-work/output/archived_frame_replay.json",
+      "old_blob": "87acbb154ff4667f03292c8af6ca829c34dd1194",
+      "bytes": 35393,
+      "target": "results/runs/47373033905/extension-1-D150-outgoing45-own-zero-face-and-one-sided-KKT/output/archived_frame_replay.json",
+      "target_blob": "87acbb154ff4667f03292c8af6ca829c34dd1194",
+      "relative_link": "../../../47373033905/extension-1-D150-outgoing45-own-zero-face-and-one-sided-KKT/output/archived_frame_replay.json",
+      "content_sha256": "1e2109659637efd6650650183fe8d9df4b292bfe48a7d30147dc314d5ad32098"
+    },
+    {
+      "path": "results/runs/47457971285/extension-1-H040-actual-return145-iteration12-zero-face-history-continue/output/archived_frame_replay.json",
+      "old_blob": "a87cd3415f07a080cc6b27c7e7335fe647168d07",
+      "bytes": 31513,
+      "target": "results/runs/47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/output/archived_frame_replay.json",
+      "target_blob": "a87cd3415f07a080cc6b27c7e7335fe647168d07",
+      "relative_link": "../../../47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/output/archived_frame_replay.json",
+      "content_sha256": "32c252abe8f01f92109822bee0a95c1856b4c0ceca636e9508f2d72214db6c56"
+    },
+    {
+      "path": "results/runs/47457971285/extension-1-H040-actual-return145-iteration12-zero-face-history-continue/output/archived_harmonic_control_replay.json",
+      "old_blob": "8f1978358a328ca135aa4fddda165872f436e5c6",
+      "bytes": 14780,
+      "target": "results/runs/47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/output/archived_harmonic_control_replay.json",
+      "target_blob": "8f1978358a328ca135aa4fddda165872f436e5c6",
+      "relative_link": "../../../47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/output/archived_harmonic_control_replay.json",
+      "content_sha256": "8ef1a3ce008cfead939ef23501caeec49867284e001ede1b33701d253f25e796"
+    }
+  ]
+}
