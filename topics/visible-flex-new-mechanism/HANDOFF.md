@@ -24,13 +24,13 @@
 **47446296712诊断** fed98c8e/cb3898c0：旧C距.5限仅1.095e−5，g不触界；旧Ag120.045/实际求积73.876，最压点工作切导cos−.999249而材Jac1.151，不是材料Jac趋0。
 **47448026858精确已证** [旧g面积排除](results/R938-the-selected-complete-reference-requires-a-larger-diameter-than-the-current-thick-budget.md)d04bf963/最新blob9c76487c：248整格/7阶Taylor给Ag>37π。D≤4.71且reach≥D/10迫ε>1337671/9250000≈.144613；1ppm同比厚度迫D>5.09。只排该旧g/预算。art15901138085/473949/669fece25d057d768ef5523197d765868cecc5ac3bf455676858bec7dacb53a0。
 **47444833502实返失败** [唯一记录](notes/2026-12-04-47444833502-exact-spatial-and-material-rebases-do-not-prevent-the-new-complete-world-from-getting-worse.md)3935f7dd/9db2a99f：32新向26取/128幅，102因工作曲率拒，0参数门拒；三次真空间/材料重基6迹均0。五独立g4.564–5.873、κ4.786–5.893、D下4.85、球最高+.1456，比父体退步。mask.14近帽q≈.98峰未进工作滤器。g构造中可变，不能把旧g面积排除直接移给新g。art15901548211/161267637/f1a8c6f2c7b2df7929fa33700d4aac07fb389f492b0715c09b85707e570d1e5f；final2452439/3cb33f25cc92b180c70aa4f1d4175aa733a112c3008074e2b730193d2d4197fa。
-下一**明确回到474404较平实体、零旧方向重跑**，新参考面积等式Ag=AX消去一个紧支共同λ/p尺度，精确隐函数Jac投影P，双完整网共同最大谱/κ滤器，恢复物理mask.25。原g被排，初始g会改变；真实形/材料保留。这是新构造输入，不是冻结g精化。核/入口正写，未触发。
+下一**明确回到474404较平实体、零旧方向重跑**，新参考面积等式Ag=AX消去一个紧支共同λ/p尺度，精确隐函数Jac投影P，双完整网共同最大谱/κ滤器，恢复物理mask.25。原g被排，初始g会改变；真实形/材料保留。这是新构造输入，不是冻结g精化。**47451348764/J145453628875在算**，trigger33daa0db；核68dad48a/a3664ec7、entryd755120e/b190a314、cfg68a1523a、wf32419036/0d703777。双图面积求积等式，不是整域面积证；详[新输入](notes/2026-12-05-the-flatter-parent-is-continued-with-one-common-area-and-two-complete-metric-guards.md)。
 
 ## B. global：新真全时球与持续GLOBAL/GAPS
 
 纯F0∘ψτ有δE0；真微标179d9523/aa92a2c0能在有合格载体后付δE>0，但不修共同g。Hu2026定性存在/R9036近机器g/.1022D已读；后者全相宏<.171259D、硬件同世界旋转不可刚杠杆放大。
 标准圆环面smooth刚性、原R1273全内距、non-tight torus a0197a6f/e5b6e4cb全内距ε>.49、新balanced racetrack4de06c2a/34ce07ad及474454电影内距ε>.36均已登记，停止重复小拟合。非圆CK9eb27135/c40ea7e3纵周期仍欠；中心对称闭纤不能松成柔。
-**新47449710055/J145448072290** 真open-spine闭球，固定n=8有号反弯，九帧同极间内距S7.14259265、Ag/(2π)7.00005525、∫K+21.56637061；双极真K1。端极欧弦6.39831→2.00937给宏下2.19447。120系数、3新向18幅取.08/.08/0；heldg.695909/.696308、κ1.4062、r.69采球负，仍欠同g。note f2beaa87：2026-12-04-47449710055-two-fixed-polar-metrics-survive-the-full-sphere-motion-while-the-common-metric-error-remains-large.md，源a025aada/f027adbe。旧标外经线长S+2AΘ变化、局部E1→5.59正解释g≈.696，下一须真跨区重标/物形。整θ tube证明正在有向验证；474503首0格nan已修，不把采球称整域。GAPS由global持续写。
+**新47449710055/J145448072290** 真open-spine闭球，固定n=8有号反弯，九帧同极间内距S7.14259265、Ag/(2π)7.00005525、∫K+21.56637061；双极真K1。端极欧弦6.39831→2.00937给宏下2.19447。120系数、3新向18幅取.08/.08/0；heldg.695909/.696308、κ1.4062、r.69采球负，仍欠同g。note f2beaa87：2026-12-04-47449710055-two-fixed-polar-metrics-survive-the-full-sphere-motion-while-the-common-metric-error-remains-large.md，源a025aada/f027adbe。旧标外经线长S+2AΘ变化、局部E1→5.59正解释g≈.696，下一须真跨区重标/物形。**整θ tube已证**47450682721：1536格全过，reach≥.68/D0<6.64843，统一末τ δmat>2.17958、δE>.56946；正式2c907025/6ab25a47。仅原解析母体，勿移给更新图。GAPS由global持续写。
 
 ## C. exact：.50真肩完整体继续下降；同g边界/面积分布联立
 
