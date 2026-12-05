@@ -1,0 +1,25 @@
+{
+  "schema": "q151-H150-h060-real-5deg-F15-F5-cycle-same-control",
+  "legacy": {
+    "path": "results/runs/47168598134/extension-1-H060-actual-L2-return-135-to-zero-and-three-meetings/output/actual_phase_cycle_5deg.csv",
+    "sha256": "bcb077626093264e4fdc4dcbce3c75cb5e66ba268c360b6aa9c3369b794b7b00",
+    "history": "47168598134",
+    "manifest_sha256": "cb3f5f7450536198452163deb395b6046249d06497ee940c79f9e71f6172c8b2"
+  },
+  "canonical": {
+    "path": "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/phase_history.csv",
+    "sha256": "216083cb426cb57d618d28402ebda5636456c2db444de60eeb17a48994db92ff",
+    "history": 47458606490,
+    "manifest_git_sha1": "5ddf0a8d234f1ddda7b575d632e303439b90f360"
+  },
+  "h_mm": 0.6,
+  "bodies": "H150",
+  "material_ring_control": "same physical two material rings and orientation leg",
+  "legacy_native_space": "original 2985 F15, K57 plus 11 and 22 local meridian functions, M5",
+  "canonical_native_space": "3009, same 2970 Cartesian bulk columns, 39 direct-material phase columns",
+  "coarse_and_fine_denominator": "absolute canonical value; zero is reported as undefined and exact equality as equal",
+  "reference_sources": [
+    "results/free_shell_H060_complete_5deg_actual_phase_cycle_received_4f20805d.json",
+    "results/source_receipts/H060_actual_step5_complete_return_to_zero_4f20805d.json"
+  ]
+}
