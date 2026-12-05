@@ -316,6 +316,11 @@ jobs:
             git add -- "$receipts"
             if git diff --cached --quiet; then exit 0; fi
             git commit -m "q151 extension $CASE numerical receipts for $GITHUB_RUN_ID/$GITHUB_RUN_ATTEMPT"
+            python "$TASK/scripts/archive_old_owned_run_manifests_4f20805d.py" --task "$TASK" \
+              --publication-receipt "$receipts" --published-parent "$base"
+            if ! git diff --cached --quiet; then
+              git commit -m "Retain prior owned manifest bytes in immutable Git for $GITHUB_RUN_ID/$GITHUB_RUN_ATTEMPT"
+            fi
             if git push --no-thin origin HEAD:main; then exit 0; fi
             backoff
           done
