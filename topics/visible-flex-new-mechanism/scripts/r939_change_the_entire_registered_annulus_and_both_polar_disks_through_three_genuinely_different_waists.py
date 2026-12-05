@@ -342,10 +342,19 @@ class RestoredLeg:
                 Y=Y*np.array([1.,L,1.,L*L,L,1.])[:,None,None]
             W[:,ix]=Y+product(blend[:,:,None],W[:,ix]-Y)
         # A globally monotone C2 map in the physical y-coordinate. Both true donor mouths lie in its identity strip.
+        R=self.fit['containing_radius'];cut=self.fit['ball_identity'];width=R-cut
+        components=[G.Jet.array(W[:,:,j]) for j in range(3)]
+        ss=sum(part*part for part in components);d0=np.sqrt(ss.a[0])
+        radius=ss.chain(d0,.5/d0,-.25/d0**3)
+        t=np.maximum(d0-cut,0.)/width;b=1+t*t
+        clipped=radius.chain(np.where(d0>cut,cut+width*t/np.sqrt(b),d0),np.where(d0>cut,b**-1.5,1.),
+                              np.where(d0>cut,-3*t*b**-2.5/width,0.))
+        ratio=clipped/radius
+        W=np.stack([(part*ratio).a for part in components],axis=-1)
         base=.554+self.fit['slab_release']*self.tau;w=.006;yy=W[0,:,1];t=np.maximum(abs(yy)-base,0.)/w
         if np.any(t>0):
-            h=np.tanh(t);tail=abs(yy)>base;d1=np.where(tail,1-h*h,1.)
-            d2=np.where(tail,-2*np.sign(yy)*h*(1-h*h)/w,0.)
+            h=t/np.sqrt(1+t*t);tail=abs(yy)>base;d1=np.where(tail,(1+t*t)**-1.5,1.)
+            d2=np.where(tail,-3*np.sign(yy)*t*(1+t*t)**-2.5/w,0.)
             value=np.where(tail,np.sign(yy)*(base+w*h),yy)
             W[:,:,1]=G.Jet.array(W[:,:,1]).chain(value,d1,d2).a
         return W,g
@@ -376,7 +385,7 @@ def plan_length(definitions,options,fit):
         gate=chords+(a-np.sin(a)+b1-np.sin(b1))/B
         i=int(gate.argmax())
         rows.append(dict(beta=beta,chord=float(chords.max()),arc_charge=float(gate[i]),charge_site=float(u[i]),
-                         two_full_turn_times=float((a[i]+b1[i])/B)))
+                         two_full_turn_times=float((a[i]+b1[i])/B),max_two_turn_times=float(np.max(a+b1)/B)))
     # The last positive allowance is design freedom. This endpoint check is not a global distance proof.
     L=np.ceil(100*max(options['bridge_length'],max(v['arc_charge'] for v in rows)+fit['meridian_allowance']))/100
     return float(L),rows
