@@ -1,5 +1,8 @@
 # results：最近结论与完整历史索引
 
+- [四Released冻臂及真实面积场整域有理界](results/R939-all-four-released-frozen-supports-are-strictly-convex-and-the-actual-additive-area-field-has-exact-whole-angle-bounds.md)：全ρ与17径格、完整矢量半径上包；0新几何，不代整个混合桥。
+- [五正平方腰核的整象限单调与精确半径](results/R939-five-positive-square-angular-factors-have-exact-axis-radii-and-monotone-radius-on-every-quadrant.md)：正二差给全域导号；当前triangle Rmax精确为1+(69/100)(263801/495495)。
+
 - [R939：同高支撑、水平裁剪及最后小场的直径传递](results/R939-same-height-convex-support-enclosures-pass-through-the-actual-polar-gauge-and-the-last-small-space-field.md)：真正凸截面C0差经同高1-Lipschitz裁剪和小场传递；更紧初径仍须全高度支撑界。
 - [475614十初态定义的精确控制审计](notes/2026-12-05-47561463915-exact-zero-initial-controls-and-global-derivative-bounds-for-the-last-space-field.md)：五组后控全零、最后场全DV<.042473；0几何，不冒充新初reach证。
 
