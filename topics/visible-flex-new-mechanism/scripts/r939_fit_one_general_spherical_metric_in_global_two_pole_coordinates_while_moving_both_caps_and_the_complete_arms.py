@@ -191,7 +191,7 @@ def run(cfg,out):
     # Record naked world invariants with the same final shape. Its separate angular arclength label is immaterial here.
     check=physical.Mesh(91,61,.33,79,p)
     diagnostic=physical.verify(y,base,check,ts,.02,7.36)
-    geometry.append({k:v for k,v in diagnostic.items() if k!='g'})
+    geometry.append({k:v for k,v in diagnostic.items() if k in ('curvature','ordered_balls','D0_sample','D_ball_test','pole_chords','areas','signed_volumes','area_span','factors')})
     T=cyl.forward(np.linspace(-b.POLE+.06*cyl.S,b.POLE-.06*cyl.S,61))
     angle=TAU*np.arange(47)/47
     full=[];poles=[]
@@ -205,6 +205,16 @@ def run(cfg,out):
         e=np.linalg.eigvalsh(G)/ref[...,None]
         tip_error.append(dict(t=float(t),inverse_residual=err,developed_metric=float(np.max(abs(e-1)))))
         full.append(J)
+    initial=np.vstack([full[0][0].reshape(-1,3),poles[0][0]])
+    final=np.vstack([full[-1][0].reshape(-1,3),poles[-1][0]])
+    da=pdist(initial);db=pdist(final)
+    P=initial-initial.mean(axis=0);Q=final-final.mean(axis=0)
+    singular=np.linalg.svd(P.T@Q,compute_uv=False)
+    rms=np.sqrt(max(0.,(np.sum(P**2)+np.sum(Q**2)-2*singular.sum())/len(P)))
+    geometry[0].update(common_coordinate_chord_witness=float(np.max(abs(da-db))/2),
+                       common_coordinate_orthogonal_rms_lower_bound=float(rms),
+                       polar_marked_witness=float(abs(da[-1]-db[-1])/2),
+                       same_label_diameter_samples=[float(da.max()),float(db.max())])
     np.savez_compressed(out/'complete_worlds_and_jets.npz',T=T,angle=angle,worlds=np.stack(full),poles=np.stack(poles),
                         times=ts,reference_log_scale=scalar.matrix(T[:,None],angle)@coef)
     save();print('GLOBAL_SPHERE_WORLD',json.dumps(geometry),json.dumps(tip_error),flush=True)
