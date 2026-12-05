@@ -342,3 +342,8 @@ native76实际稀疏pull：公23:08:28/39 c7ea2656，私23:08:39 72ec2108；push
 ## 2026-12-05 00:08 UTC — native79两库实际pull
 
 47338694090/attempt29/J145455552542；public00:06:33/44 e245b4dd4dc690c83809e0ca0075cf8d383148b3，private00:06:44 73dd8c9f3739d6bc47406c00a660ab6ef6e095ea；00:06:46 push78bf5db558c93b84d625217df4118ea2a817d352。主agent在actual pulled heads重读根b9484a59、题54ea7190、私根f91824ac与QUEUE53455522不变，本会话继续。art15902474557/750/d39424ac174cbae466798e6e1d00d516a281b05aace28ced857c82c33788014e。下一00:30，绝限01:06:44 UTC。
+
+
+## 2026-12-05 00:15 UTC — 同一完整实体的新canonical谐坐标实返
+
+[474524唯一回执](notes/2026-12-05-47452427145-the-same-complete-sphere-in-canonical-coordinates-has-large-area-modes-but-the-harmonic-energy-gap-is-still-too-wide.md)：两新全场24,288/44,160点，hard6=0，图像原样；两Ritz维299/651能量乘积gap.168/.116，m2面积模.303/.321，m1.246/.255，但有限界>2未排。细图4个Jac负，不能作全局材料图；实际混矩双形导FD2.38e−9。下一真实连续A的周期Q1空间，0原谱试算重复。新workflow visible-r938-complete-canonical-harmonic-area-20261205.yml仅本题公开CI；全数组仅art15903370839/21683587/64b1249d2ab2202f31f3373893a3c017b751942d0635ca528ac1b940b74ab76b。
