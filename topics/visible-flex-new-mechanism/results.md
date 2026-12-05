@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [Three moving spheres with opposite lateral polar translations and actual initial reference metrics](results/R939-three-five-frame-families-with-opposite-lateral-pole-motion-have-the-required-image-gap-but-their-marked-rim-paths-and-curvatures-do-not-match.md) 实读30张完整场，半径.2997下最小位移支仍出现.17342的负向穿深；两类短链分别给.32036/.17037的必要误差数值。
+
 - [Opposite moving poles release the vertical height while preserving the genuine image and marked displacement](results/R939-opposite-horizontal-polar-translations-release-the-vertical-circle-separation-while-retaining-a-quantified-genuine-change-of-the-closed-image.md) 全时三组真实姿态均维持硬领，末极半距1.68/1.76/1.82分别给未标位移下界 .1815/.2615/.3215。
 
 - [Three compact spatial points exclude the expanded axial polar motion](results/R939-three-compact-spatial-points-and-the-two-true-hard-circles-exclude-the-expanded-axial-pole-motion-even-after-arbitrary-material-registration.md) 全2维g/任意整圈重新配准的1ppm排除在三个半径.030空间球内仍给 ε>.02470177。
