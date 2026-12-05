@@ -528,3 +528,8 @@ root/global全文复核21200cae：固定b的新ramification条件、八维relati
 ### 2026-12-05 22:57 UTC — 原principal全层的Gaussian整原函数
 
 root与global完整审06faf0a4，逐核signed有限Fourier、ρ=−219/137、非root-unit相位、π/barπ双局部下降及outside-p augmentation幂等。canonical zero-mean primitives与同一Hecke递推均保实际w；没有换Selmer局部条件。root增I⁴有限矩检测与反射中心化，global独立逐式确认NT relation及负代表元。混合三个compatible方向的√N polylog house稿已取a0da2bae全文读，下一步审其全局作用。执行环境尚未恢复，本次按已读API head保存，不称实际pull。
+
+
+### 2026-12-05 22:59 UTC — 原有理斜率的真实周期零
+
+root全文读bbbb127c并修R87段号引文为opposite-generator construction；global核零character、两真实D_d因子、common theta weight与任意vector的Schur intertwining。每固定斜率同一有限modulus给跨p周期，完整迹含a=0，未误作单位截断迹。前项bilateral整性及有限矩检测已推86f03d7da63db9da790886e3a09c6267629175a1。

@@ -481,3 +481,6 @@ R99已给两原signed rows的同一商卷积及固定跨p、跨j的Gaussian alph
 ### R99 原third primitive已全局整
 
 原product阶≥r的充要条件现是每层实际w_j∈I_j^r，包含两共轭Gaussian位，非仅p-adic局部原像。双bad给唯一整Q_j,3与同一Hecke树；有限层一至三次矩检测也已明算。剩余是这些**实际**第三原函数的height/几何约束或实际矩的非消失，不能只证任意整树可有同样局部递推。
+
+
+原R99树在每固定有理斜率有跨p统一层周期的精确零。若把此与全层I⁴整性合用，必须控制全部p-dependent标签；固定有限条斜率的零本身不决定principal矩。

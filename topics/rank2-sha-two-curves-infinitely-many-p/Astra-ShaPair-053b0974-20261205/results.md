@@ -361,3 +361,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R99 补篇 — 原principal树的双轴整原函数
 
 [完整证明](results/R99-supplement-bilateral-integral-primitives-of-the-original-principal-tree.md)。两真实S_d的不同degree因子给ρ=−219/137，精确反射barW_j(c)=η_jW_j(ρ/c)，η是固定有限S-unit集而非擅称Gaussian单位。原Mellin product阶≥r恰全部tame纤维和w_j∈I_j^r Z[i][G_j]；由π处有限measure、反射到barπ、其它位augmentation幂等逐位下降。双bad给原唯一augmentation-zero third primitive且保同一Hecke树。p>3时I⁴恰原一至三次矩模p^(j−1)为0及总和0；反射中心平方根使奇偶矩各落固定Gaussian直线。未给这些精确整条件的跨p失败供给。
+
+
+### R99 补篇 — 固定有理斜率的周期性精确零
+
+[完整证明](results/R99-supplement-periodic-zeros-on-fixed-rational-slopes.md)。每个c*=219t2/(137t1)，取D*=4(137t1²+219t2²)，则所有大split p在(barπ/π)^j≡1 mod2D*的层上有原完整trace U_j(c*)=W_j(c*)=0；全p统一周期可取(Z[i]/2D*)×的exponent。限制原两theta section至实际一维t1,t2子群，原chirp恰degree D*，同一finite Heisenberg变换标量且F*(0)=0。仅用R87对任意degree-D* vector的intertwining，不假原两独立截面的eigenvector性质传至product。此为固定cell，非principal全和。
