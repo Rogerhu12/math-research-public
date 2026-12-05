@@ -8,10 +8,10 @@ permissions:
   contents: read
 concurrency:
   group: serre-c19f8e22-session-sync
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   synchronize:
-    runs-on: ubuntu-24.04-arm
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - name: Actual sparse clones, pulls, and rules comparison
@@ -92,4 +92,4 @@ jobs:
           path: serre-c19f8e22-sync.json
           retention-days: 14
           if-no-files-found: error
-# Session pull receipt request: 2026-12-05 11:19 +08:00; ninth actual two-repository pull after executor disconnect and concurrent main advance
+# Session pull receipt request: 2026-12-05 11:25 +08:00; tenth actual two-repository pull request, replace stalled arm runner with x64 for synchronization only
