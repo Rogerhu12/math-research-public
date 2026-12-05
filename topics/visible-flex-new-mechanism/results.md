@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- **数值及连续坐标证** [Six new steps against an actual frozen frame and exact Bernstein restriction of the global chart](notes/2026-12-05-47495880507-six-actual-uniform-tensor-steps-at-one-frozen-physical-frame-and-a-refined-global-chart-certificate.md)：换到一个真实midG后，同G六取 .567663→.440689；34,020新/6,804复用scalar响应、72forward。原图不改而det证 .000149→.477117，末全τ>.359453；两独网.460596/.480724，r.736采球负，连续物理管与固定g ppm精化仍开。
+
 - [修后显式闭球的严格端径、材料幅与近点路径](results/R939-the-corrected-spindle-sphere-retains-certified-endpoint-motion-and-every-close-pair-on-nineteen-meshes-has-a-short-material-path.md)。无管前件的同末 $D_0<7.127096816$、Hausdorff 商距 $>.659034848$、材料商距 $>2.288903163$；全时间正材料图。19网近路仍非全管证。
 - [真实双变帽球的两次曲率修复与正材料重标](notes/2026-12-05-47495688726-two-local-changes-reduce-the-physical-bending-of-the-complete-spindle-movie-and-a-positive-material-fit-leaves-a-fourteen-percent-metric-gap.md)。四网物理峰最高1.29228，选定真中帧后两张持出网共同度量误差约0.1426。
 - [Five widening disks joined through two regular horizontal hard sections](results/R939-five-positive-horizontal-bridges-between-a-wide-shoulder-and-widening-spindles-keep-the-initial-diameter-but-fail-their-physical-curvature-tests.md) All five surfaces have positive measured charts and compact initial diameter 2.910. The independent metric spectrum spans .22677 to 2.85673 and principal curvature reaches 195.13.
