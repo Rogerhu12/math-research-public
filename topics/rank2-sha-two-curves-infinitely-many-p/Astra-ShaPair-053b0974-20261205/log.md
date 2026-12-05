@@ -108,7 +108,7 @@ R17正式main f556f1456a39f00bcce49dfaf0738619e7c213ae，已同步#85/7429104689
 
 R18正式6ed084aa，评论#85/7429257648与#86/7429257930。继续实际一次toric moment的跨p非零与完整Cartier原组合，不把这次同步当成数学阶段终点。
 
-## 2026-12-05 01:50 UTC：R18四平方原字与再次实际同步
+## 2026-12-05 01:47–01:48 UTC：R18四平方原字与再次实际同步
 
 恢复后两库重新部分克隆并真实pull，三规则blob均未变。公开clone所读2832d8ed6e5fecfc73e2f7ab6101498de168e428，私库d811ee215c00f7ad3628039eb12d4405b7a54374；发布helper还会在写入前再次实际pull并在HANDOFF记录准确公开SHA。当前本会/tmp后缀0150。
 
@@ -117,3 +117,5 @@ R18正式6ed084aa，评论#85/7429257648与#86/7429257930。继续实际一次to
 私库自6c7763d3至fe2f8f79的来源增量由global逐树核查：Astra-Sha2-484698d4-20261201/HANDOFF（32e1f5e64146ef77ef4ad6c03c558add0fd3ff5f）、Astra-Sha2-834295e7-20261202/HANDOFF（6f36489dc60cc874becc88ce92728128a06c1c03）、Astra-Sha2-95751727-20261202/HANDOFF（d68318d378444be629e461e5fdf2a0d7d13bad34），均在topics/bsd-rank-two-sha-finite/。其他16会话树未变；route-audit/Route-BSD-785ed155-20261203/REPORT仍57da5ce49308df184a46661a834c6eb26964ad98。新增固定/变权结果均未给本题原两行非零。
 
 #84 R25 5ea0f80a5af0f5350dfdbcd86b05ca32a29624c0已主代理全文读，完整共同K_p覆盖本会先前partial Cartier草稿的V/tame/Bell等步骤，停止重复登记这些部分。新FP Jψ₂及p≡5(8)各轨整逆接口继续接到其同一K_p。
+
+01:48原生正式推送42b4d19b885ebd777d579959e9d1cb456b27f86e。其后执行端恢复超时，再按规则8/17用API修正补篇矩阵的TeX行分隔符，并把预填01:50同步标签改为实际完成的01:47–01:48；数学内容未变，实际pull SHA保持原记录。

@@ -57,7 +57,7 @@
 
 ## 实际同步与规则
 
-两库01:50再次恢复本会/tmp的depth1/tree:0/sparse克隆并真实pull；当前后缀-0150。此前同步197f9c41已在main；本次按实际pull核三规则blob均未变。旧未推R7 recovery保留，不重推。
+两库01:47–01:48再次恢复本会/tmp的depth1/tree:0/sparse克隆并真实pull；当前后缀-0150。此前同步197f9c41已在main；本次按实际pull核三规则blob均未变。旧未推R7 recovery保留，不重推。
 
 - public_read_commit: 2832d8ed6e5fecfc73e2f7ab6101498de168e428
 - private_read_commit: d811ee215c00f7ad3628039eb12d4405b7a54374

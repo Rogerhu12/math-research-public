@@ -19,7 +19,7 @@ Every Hurwitz generator of norm \(Q\) has a representative in \(\mathcal P_Q\). 
 Under the reduction determined by \(\pi\),
 \[
  \beta\longmapsto
- \begin{pmatrix}a_\pi&b_\pi\-\bar b_\pi&\bar a_\pi\end{pmatrix}
+ \begin{pmatrix}a_\pi&b_\pi\\-\bar b_\pi&\bar a_\pi\end{pmatrix}
        \quad\hbox{in }M_2(\mathbb F_Q).
 \]
 The rank is one: the determinant is \(Q\) and an integral matrix divisible by \(Q\) has determinant divisible by \(Q^2\).
