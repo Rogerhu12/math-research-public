@@ -1,0 +1,35 @@
+{
+  "case": "a45-measured-fold-099-wall-minimum-and-conditional-flanks",
+  "run_id": 47526690887,
+  "job_id": 145694734062,
+  "archive_id": 15944572493,
+  "archive_name": "q151-extension-47526690887-1-a45-measured-fold-099-wall-minimum-and-conditional-flanks",
+  "archive_bytes": 2114214463,
+  "archive_sha256": "9fd426ad07f4ffab7dc3555134452513a636a7127e14cb270f37a911b37b6aa7",
+  "source_commit": "32d05eaf87e0da736dbe789a7d2fcccbedc63323",
+  "producer_script": "fold_a45_measured_local_fold_positive_neighbor_walls_4f20805d.py",
+  "producer_request": [
+    "parameters/fold_a45_positive_neighbor_thinner_from_measured_center_4f20805d.json",
+    "05b06e3f49452f3eee4c58132986c14cec280249fa9f87b779136de1a174e91a"
+  ],
+  "producer_job": [
+    "parameters/fold_a45_positive_neighbor_thinner_from_measured_center_4f20805d_job.json",
+    "46f209dad8055d8c3f6880d2c3467bd95653a4504be18e1903c1f3fc38414b61"
+  ],
+  "classification_source": [
+    "scripts/fold_a45_fixed_wall_reaction_minimum_and_flanks_4f20805d.py",
+    "18d95841a07b7152a84a2a8ff6fa89825eb368697812699ce60c78d733b085ae"
+  ],
+  "comparison_source": [
+    "scripts/fold_a90_joint_h00218_adaptive_sections_4f20805d.py",
+    "181eccce3a99d36a514d70cb03c75d366a936e80ec9fe777dd8c73b3ed88adca"
+  ],
+  "operators": {
+    "scripts/receive_a90_actual_positive_neighbor_wall_archive_4f20805d.py": "a80394c1b2f99f77209658ec4c717991c34ccf1b68aa09a3455468bb3cce0fd9",
+    "scripts/receive_a60_measured_minimum_from_original_affine_sections_4f20805d.py": "13be79e7792dc856442fcbc221b8b0005cefb3a75bc16ac4c3a5310638c83075",
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+    "scripts/fold_a45_measured_local_fold_positive_neighbor_walls_4f20805d.py": "e2c641dfa32eab80af899cb89aadb27c9d8bd1114bb807ad45838957697c5ac5",
+    "scripts/fold_a90_positive_neighbor_from_full_physical_rows_4f20805d.py": "67e274d8aefadaa19bd817c42bd382c1ea0e50555a631d0f29ca8fb4147145b1",
+    "scripts/fold_a90_measured_neighbor_wall_sides_4f20805d.py": "c7d3eec8b3b8f4fcff7ee67793afe24a5ada39df48acac294e4d1b35e99c82a8"
+  }
+}
