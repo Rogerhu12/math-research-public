@@ -22,7 +22,7 @@ def cat(*terms):
 
 def unit(x):
     h=v.vdot(x,x).sqrt().h
-    return x/I(h)
+    return x/I(np.asarray(h)[...,None])
 
 
 def data(wide,q):
