@@ -1,0 +1,22 @@
+{
+  "name": "H020-actual-150deg-iteration49-material-history-continue",
+  "script": "amplitude_actual_iteration_cached_history_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H020_actual_history_from_40deg_iteration29_4f20805d.json",
+    "--plan-sha",
+    "b3aa0734b0538c00aa920124a50ff472b00ee165ee9759ea1016933fa564dafb",
+    "--minutes",
+    "270",
+    "--max-steps",
+    "65",
+    "--resume",
+    "47398014025/1/H020-actual-40deg-iteration29-material-history-continue/15902589174/657cb1db6a14a2e3ee330a30c2524fc7263c6ed42f81574b243668b0e2e4de15"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "run": "47398014025",
+  "case": "contact-H040-fixed-free75-M12-signed-six-before-streamed-G5",
+  "source_sha": "8dc5ec215b9ac143c56f1e433ee298979b56e26b",
+  "receipt_path": "results/runs/47398014025/extension-1-contact-H040-fixed-free75-M12-signed-six-before-streamed-G5/run.json",
+  "receipt_sha256": "4f5034a263a0d842ad6bb7d910a0ca336b3c95a65a1e8b126f27f0d143e1d049",
+  "producer_solver_step": "failure",
+  "producer_sha256": "cbb80005f7853c082be10d163f4823484f3500fbc8000352e1ce6e0b883d11b3",
+  "artifact_id": 15897922475,
+  "zip_sha256": "8942aa5e7184dc5c04478b2c192bd55efaf80482b63f24c07b840481d85ecd30",
+  "zip_bytes": 555933,
+  "members": {
+    "field/progress.json": "db30e2627ef92cc503e6313287b712d627847c7d70ae86f9fe979b20722b9ffb",
+    "field/states/d2a4feafb5ccc2b83f7d7aec9517e42cf34505b547ec34bdfe3f087a6418e624.npz": "d2a4feafb5ccc2b83f7d7aec9517e42cf34505b547ec34bdfe3f087a6418e624",
+    "accepted_source_continuation.json": "6aa2392ba8a0fb9fb5706a08cf3bd424dabe6b38c941e4376a19d50127e1ae0c",
+    "phase_frame.json": "68791ded463db299e125d819d08b09f57bf2255feef0cdae36aadfa16f5a2218",
+    "same_field.json": "70777454380337bb74fa94b805e08a76e5fad593d0b06f950518aa4ba34c33a5",
+    "initial_fine/signed_source.json": "6568d39bbc591a46946a4ae95fb66e5988b73fc1756899dc352689b83a9fb6fb",
+    "loaded_frozen_implementations.json": "2beb932d2a857d6d38df026e9dc759ab4e713ea27d1bd08d262b9fb8f0440da8",
+    "failure_small.json": "43a84c6df969a3180abbd6434307c149b72ae11227fa1e6debca1bdce50a0f9b",
+    "field/optimizer_66f820057066bf61cb629aab68367e8b7c55505dc4a4f98748779b7197930d1a_374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb.npz": "b523ac5b6667abd7dbb048bc66479faa2e5b3a8f372ecfb2c2f82730ef27252f"
+  },
+  "endpoint_sha256": "d2a4feafb5ccc2b83f7d7aec9517e42cf34505b547ec34bdfe3f087a6418e624",
+  "x_sha256": "66f820057066bf61cb629aab68367e8b7c55505dc4a4f98748779b7197930d1a",
+  "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+  "optimizer_sha256": "b523ac5b6667abd7dbb048bc66479faa2e5b3a8f372ecfb2c2f82730ef27252f",
+  "physical_shell_gradient_sha256": "aff1c833c361041592980d3c824e5f625acdce9ce5a13f7c97325130ede0219b",
+  "state": {
+    "physical_shell_coordinates": 1827,
+    "allowed_shell": 1821,
+    "spring_coordinates": 0,
+    "angle_deg": 75,
+    "origin_index": 15,
+    "direction": "increasing",
+    "latest_g_inf": 0.007412584732370454,
+    "initial_g_inf": 0.014694374586237242,
+    "total_potential_J": 0.04088742739661697
+  },
+  "scope": "Use the original release, pose, basis and source implementation with the actual M12 state and its stored source gradient. At this stage the accepted state proceeds directly to the current physical tangent. Reserve stability classification and the independent source and surface checks for a stationary field."
+}
