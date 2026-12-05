@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1152（已证明）**　[原 theta Toda 在固定素数及所有惰性处的内容因子](results/R1152-the-fixed-and-inert-content-of-the-actual-theta-toda-polynomials.md)。三条实际来源在 $2$ 处均有完整双阶乘整除，在 $3$ 处逐项精确满足 $v_3([z^{\epsilon+6j}]U)=-j-v_3(j!)$。双侧 Hasse 导数给出每个多项式系数在 $3$ 与所有惰性 $q\ge5$ 的有限阶估值下界；单位模型每个好惰性处至少支付 $N^2/(q^2-1)+o_q(N^2)$，$17\mid34$ 使该处进一步加强。转回原曲线只计一次齐次因子。
+
 - **R1151（已证明）**：[原 theta Toda 的惰性退化、两层 Smith 因子及真正中央连续窗](results/R1151-the-inert-smith-layers-and-actual-central-minors-of-theta-toda.md)。普通基线、每个惰性 $q>17$ 的 $A_{q^2}\equiv-f^{q^2}\bmod q$ 及前 $q^2$ 阶的 content 单位均完整证明。原第六子序列的模 $q,q^2$ 最后非零位置给所有大 Hankel 方阵的前两 Smith 层；另一个移动连续窗保真正 $[z^{q+1}]S$，真实 whole 失败额外给一或两位。兼容素数集的同一非零窗口也已构造，但 CRT 中心的高度费用仍在。
 
 - **R1150（已证明）**：[每个原 Toda 多项式的 ordinary content 精确值](results/R1150-exact-ordinary-content-of-every-complete-theta-toda-polynomial.md)。对三条实际来源、每个普通 $q>17$ 及每个 $N$，全系数的公因子恰有 $v_q(\operatorname{cont}A_N)=2\sum_{i<N}v_q(i!)$。CM étale 拉回的原除子迫全部 $\mu_{q^a}$ 字符出现，Lucas–Schur 与任意特征 Wronskian 证明每个首方阵非零；不把一般位置替代原点标量。进一步收益须在 primitive 多项式或其指定原点评值上取得。

@@ -43,3 +43,5 @@
 2026-12-06（Asia/Taipei；18:54 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1151完整证明惰性generic首退化、原第六子序列两层Smith及实际中央移动窗，保全Taylor/raw区别和两端项；根全文核。新增共享 .github/workflows/rank2-sha-inert-theta-smith.yml，仅本workflow/脚本push或手动触发、contents:read、45分钟上限，以独立Abel展开和模q²消元核q23/29，专门检查高卷积端点及中央额外整除，不提交可重算输出。18:45终端恢复、18:50两库pull超时；公开fetch已到94285c2d且两README差异空，checkout未完成，不伪报pull。已备份全部草稿并处理本轮失败fetch临时pack，继续同步及净高度研究。
 
 2026-12-06（Asia/Taipei；19:06 UTC）｜同轮：公开真实pull成功4a837a0c2cbcd12a8936837172fd97c88e5d0718，根/题README diff空；私库新的浅层部分克隆真实pull成功9a3bfba1b4f78adcb1da7499d96d1265c9f1e5a7，根README hash与已读相同。系统磁盘再满，保全部草稿并尝试清本轮可重建旧克隆缓存，未修改其它会话工作树；终端19:09再次中断，继续退避恢复。
+
+2026-12-06（Asia/Taipei；19:30 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1152 登记原三截面在 2、3 和所有惰性素数处的同一 Toda 多项式系数整除、3 处逐权准确值与 17 处加强半径，保留物理模型的齐次缩放。继续核去除公因子后同一非零中央整数的净高度。
