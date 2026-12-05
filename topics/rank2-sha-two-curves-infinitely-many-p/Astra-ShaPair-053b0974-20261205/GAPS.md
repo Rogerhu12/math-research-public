@@ -364,3 +364,6 @@ Mahler pairing先在每一strict weight disk选h，再用ST开盘半径作连续
 
 
 R99 mixed primitive三β是同p内独立选择；不同frequency和不同层无须独立。U_b只在augmentation格为unimodular，不在全群环可逆。整primitive要求r>h；r=h缺零均值整性。house常数除B(p−1)外绝对，方向依p，仍不直接控制原κ的三次逆差分。
+
+
+R99有限格类和有限Gaussian输出不提供原标签的有限状态编码；原residue及真正log坐标现都已排除这一捷径。更不能用“principal Mellin不是零函数”推出其第一导数非零：前者已由原(p−1)次矩无条件知道，后者才检测usual成功p。

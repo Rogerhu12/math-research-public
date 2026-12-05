@@ -45,7 +45,7 @@
 
 - R97–98：八方向真实四阶像、全ordinary/inert annuli、native单列max和原numerator均已付，固定一线商及恢复PF仍保惯½HlogH成本。真Hankel与压缩det给同一代数数的方向收益和q>2H费用；fixed-rank全minor理想惯费用NHlogH，不推广initial或growing-rank。全χ μ=0，principal λ∈[4,48]；原V全ordinary盘解析恰真实W整除原Mellin乘积。八固定平方marker去nonhidden余商，hidden仍A⁴；依χ选marker不产一个全局整inverse。完整证明及量词见结果目录。
 
-- R99新原principal对象：两原单位商卷积V_j,c对应M137(ιT)M219(T)。无条件全大split p/全j/c，完整trace U_j/barπ^j取同一固定有限Gaussian集。二元integral Hermitian格、finite Heisenberg intertwiner、LT trace capture全证；exact树ΣW_child=(barπ+επ)W_j−εW_(j−1)，首层sum0。还须排除原product阶≥4；有限alphabet不当finite-state。新增原反射barW(c)=ηW(−219/(137c))，principal阶≥r恰每层tame纤维和w_j在Gaussian群环I^r；双bad给唯一整third primitive及同一Hecke树。I⁴精确检测为总和0及一至三次矩mod p^(j−1)为0，保原有限相位。每固定有理slope c=219t2/(137t1)，存在仅依slope的统一j周期使真实W_j(c)=0；这不是全units principal和。每p可一次选三个compatible wild方向，使实际mixed h≤3原函数全层house≪B(p−1)√N log^h(2N) j log²(j+2)；双bad时Gaussian整，保原Hecke。方向选择依p，不等于固定κ重复primitive或全局几何算子。
+- R99新原principal对象：两原单位商卷积V_j,c对应M137(ιT)M219(T)。无条件全大split p/全j/c，完整trace U_j/barπ^j取同一固定有限Gaussian集。二元integral Hermitian格、finite Heisenberg intertwiner、LT trace capture全证；exact树ΣW_child=(barπ+επ)W_j−εW_(j−1)，首层sum0。还须排除原product阶≥4；有限alphabet不当finite-state。新增原反射barW(c)=ηW(−219/(137c))，principal阶≥r恰每层tame纤维和w_j在Gaussian群环I^r；双bad给唯一整third primitive及同一Hecke树。I⁴精确检测为总和0及一至三次矩mod p^(j−1)为0，保原有限相位。每固定有理slope c=219t2/(137t1)，存在仅依slope的统一j周期使真实W_j(c)=0；这不是全units principal和。每p可一次选三个compatible wild方向，使实际mixed h≤3原函数全层house≪B(p−1)√N log^h(2N) j log²(j+2)；双bad时Gaussian整，保原Hecke。方向选择依p，不等于固定κ重复primitive或全局几何算子。所有大split p原principal series非零（R45/R49），但首导仍未知；原residue标签每层states≳p^(h/4)，真log标签跨H层states≳√H，均排finite-state捷径。
 
 ## 当前路线与未付处
 
@@ -59,7 +59,7 @@ R64原single/double支持及R86–94给固定p的usual有限双向判据；需�
 
 22:10公私partial clone真pull；22:29公库non-FF循环真pull/rebase五次后推送成功，末读dce4e565。三规则blob未变。R99首次原生校验遇环境重置；API恢复后核对保存，不称新pull。
 
-- public_read_commit: 4bcc17c64a637445ec348518e93e458db7b8ec71
+- public_read_commit: 99863984c6456c39c324f8fa2f4f5932d797db99
 - private_read_commit: 99491433ae3fa2b0fdcfa5d2a5e7a21e24ef5159
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

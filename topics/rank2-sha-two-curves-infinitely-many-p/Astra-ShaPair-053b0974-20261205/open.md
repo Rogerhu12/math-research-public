@@ -489,3 +489,6 @@ R99已给两原signed rows的同一商卷积及固定跨p、跨j的Gaussian alph
 ### R99 mixed third primitive的新实际预算
 
 双bad时每p有一个全塔兼容的三方向Gaussian整primitive，house为√N polylog N（附j log²j），不再是同一方向粗界N^(5/2)。但方向依p，且√N仍随导子增长。要用它排除双bad，须原对象特有的跨p约束或真global height差，不能把随机方向选择当已有固定低degree对应。
+
+
+原R99 finite-state路线已由实际数字树排除。下一步保固定old theta向量，找其未差分时特有的arithmetic pairing或全局height约束；单有finite alphabet、Hecke、bilateral reflection及整third primitive的结构不够。

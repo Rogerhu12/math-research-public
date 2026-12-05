@@ -371,3 +371,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R99 补篇 — 三个兼容方向的实际原函数大小
 
 [完整证明](results/R99-supplement-three-compatible-directions-and-original-primitive-size.md)。每个大split p可一次选β1,β2,β3∈Zp×，对全部j和h≤3，原w_j的mixed zero-mean primitive在I^(h+1)前提下Gaussian整、保原Hecke树，house≤CB(p−1)√N log^h(2N) j log²(j+2)，N=p^(j−1)，C绝对。U_b=(σ^b−1)/(σ−1)在augmentation格det=1给整换向；独立β的每frequency inverse first moment仅O(logN)，Parseval和一次summable概率选择控制同一三元组全层。未把三个独立方向换成原κ重复三次，也没有断言跨p同一固定isogeny。
+
+
+### R99 补篇 — 原树的实际数字复杂度
+
+[原单位数字的完整证明](results/R99-supplement-unbounded-states-of-the-original-residue-tree.md)与[真正log数字的完整证明](results/R99-supplement-unbounded-states-in-the-principal-logarithmic-coordinate.md)。R45/R49原(p−1)次矩给每个大split p的principal Mellin非零，非首导非零。原unit-label W及其tame-fibre sum每深h至少c_p p^(h/4)种完整后代函数：i的非有理进位及同一Hecke树迫重复pair产生非零周期，最终迫实际cell为0，和O(p^−h/2)非零measure质量计数矛盾。真正log坐标用logκ〈−219/137〉非有理及精确反射，跨前H层至少√((H−O_p(1))/2)种states；此较弱跨层下界不冒充同层指数。modπ固定alphabet注入只断未投影W，不扩到p-dependent tame和。
