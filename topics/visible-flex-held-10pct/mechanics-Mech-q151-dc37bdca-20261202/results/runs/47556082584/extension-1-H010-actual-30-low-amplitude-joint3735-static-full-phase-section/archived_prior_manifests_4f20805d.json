@@ -1,0 +1,8 @@
+{
+  "source_commit": "2c3a8254b11b0335de4d688ec63092bed98f1990",
+  "retained_current_manifest": "results/runs/47556082584/extension-1-H010-actual-30-low-amplitude-joint3735-static-full-phase-section/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 7865,
+  "tracked_directory_before_bytes": 199253380,
+  "registry_sha256": "454959a1bb9ec86af4eb28423ca00c15e773d9c05c61a1ed693eea19ca6a8002"
+}
