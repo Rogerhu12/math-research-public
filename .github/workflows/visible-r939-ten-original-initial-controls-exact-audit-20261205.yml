@@ -38,7 +38,7 @@ jobs:
           from pathlib import Path
           project=Path(os.environ['PROJECT']);raw=Path(os.environ['CONFIG']).read_bytes()
           def gitsha(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
-          assert gitsha(raw)=='1a2c4109f86ac28b53087bb934ddb9db29957567'
+          assert gitsha(raw)=='2e06950a6993e69cf58796d23ed640f43663ba10'
           cfg=json.loads(raw);repo=os.environ['GITHUB_REPOSITORY']
           counts=dict(checkout_sources=0,retrieved_pinned_blobs=0,retained_members=0)
           for name,expected in {cfg['source_script']:cfg['source_git_blob'],**cfg['dependency_blobs']}.items():
@@ -103,8 +103,8 @@ jobs:
               '--config',os.environ['CONFIG'],'--input',str(inp),'--out',str(out)])
           report=out/'initial-control-audit.json'
           receipt=dict(run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],
-              trigger=os.environ['GITHUB_SHA'],source_blob='290c1fac0d60af6c966796de05788a419b6343fc',
-              configuration_blob='1a2c4109f86ac28b53087bb934ddb9db29957567',status=answer.returncode,
+              trigger=os.environ['GITHUB_SHA'],source_blob='3940949aa8cb081a5bc374d63cc38992960f3f2e',
+              configuration_blob='2e06950a6993e69cf58796d23ed640f43663ba10',status=answer.returncode,
               outer_wall_ns=time.perf_counter_ns()-start)
           if report.exists():
               data=report.read_bytes();saved=json.loads(data)
