@@ -1,0 +1,16 @@
+{
+  "root": "results/runs/47480109520/extension-1-H060-first5-canonical-F2p5-3045-coordinate-fixed-phase-relaxation",
+  "run": 47480109520,
+  "job": 145555849104,
+  "artifact": 15917873230,
+  "bytes": 215003326,
+  "zip_sha256": "6eeac9aa3ff0e8aaef6fb4e0b9912f8238b9e5ee348d4cd343bf368bfbd4511d",
+  "source_commit": "3dde995cd11d829b5969853aad5a0713853eefc6",
+  "manifest_sha256": "164b6aa1697fc6802c01d7393adedb4729d4264b311f5a60d3f0cbce58a1b755",
+  "members": {
+    "initial/point_result.json": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65",
+    "correction/progress.json": "ed266a8b4b9406f2bda9243250353760e961a40847cee5f5ab1edb4821b63139",
+    "correction_identity.json": "1defaa9fa5c38ab98efcafb749d19fe4982cb5df937ae369ad9af6e8550074e5",
+    "first5_corrected_material_response.json": "a9d8d525dbd47b30a0356bc00070bd7ec2c97bf5d9662cfe1c540b989f005f85"
+  }
+}
