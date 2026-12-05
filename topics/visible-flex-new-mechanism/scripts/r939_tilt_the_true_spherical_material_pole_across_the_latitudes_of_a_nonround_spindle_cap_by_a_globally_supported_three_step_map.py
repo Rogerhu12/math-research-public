@@ -8,9 +8,9 @@ Jet=original.Jet
 def compact(x,inner,outer):
     value=x.a[0];ab=np.abs(value)
     t=np.clip((ab-inner)/(outer-inner),0.,1.)
-    q=1-t**3*(10+t*(-15+6*t))
-    q1=-30*t**2*(1-t)**2*np.sign(value)/(outer-inner)
-    q2=-60*t*(1-t)*(1-2*t)/(outer-inner)**2
+    q=1-t**4*(35+t*(-84+t*(70-20*t)))
+    q1=-140*t**3*(1-t)**3*np.sign(value)/(outer-inner)
+    q2=-420*t**2*(1-t)**2*(1-2*t)/(outer-inner)**2
     return x.chain(q,q1,q2)
 
 
@@ -36,7 +36,7 @@ class Tilted:
 
     def budgets(self,h):
         return dict(z_jacobian=self.model.lower_jacobian(h),
-                    x_jacobian=self.fx_min-1.875*abs(h-1.)*self.dx_per_h/(self.outer-self.inner),
+                    x_jacobian=self.fx_min-(35/16)*abs(h-1.)*self.dx_per_h/(self.outer-self.inner),
                     fixed_lower_half_height=self.floor,cap_x=self.cap_x_bound)
 
     def bind(self,F,angle):
@@ -89,9 +89,9 @@ class Chart:
         x0=X.a[0];sg=np.sign(x0);ab=np.abs(x0)
         width=self.m.outer-self.m.inner
         a=np.clip((ab-self.m.inner)/width,0,1)
-        bp=-sg*30*a**2*(1-a)**2/width
-        bpp=-60*a*(1-a)*(1-2*a)/width**2
-        bppp=-sg*60*(1-6*a+6*a*a)/width**3
+        bp=-sg*140*a**3*(1-a)**3/width
+        bpp=-420*a**2*(1-a)**2*(1-2*a)/width**2
+        bppp=-sg*840*a*(1-a)*((1-2*a)**2-a*(1-a))/width**3
         bppp=np.where((a>0)&(a<1),bppp,0.)
         yp=X.chain(bp,bpp,bppp)
         Yp=(g*m.S*self.cos_eta*(st-t*ct)+gp*Zp*dy)*yy +g*dy*yp*Xp
