@@ -1,0 +1,1 @@
+- **R1（已证明，中间结果）** [实际四方向有理有限覆盖近似的三重锐界与 exact jet 缺口](results/R1-sharp-rational-cover-approximation-and-native-jet-gap.md)，a82c5b6a83e00015e6f35b82b140af8ceff917c6。原四方向，十算子，固定素支撑分母 D~N^4，残差 ~N^-2，平方能量 4C log N+O(1)，并全 germ 几乎处处整；真正 exact jet 另有估值必要条件。不证明新成功研究素数。
