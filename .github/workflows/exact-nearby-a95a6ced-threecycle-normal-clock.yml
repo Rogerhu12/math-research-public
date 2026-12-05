@@ -1,4 +1,4 @@
-name: Exact nearby guarded three-cycle normal clock
+name: Exact nearby guarded second characteristic variations
 on:
   push:
     branches: [main]
@@ -8,20 +8,18 @@ on:
 permissions:
   contents: read
 jobs:
-  clock:
+  variations:
     runs-on: ubuntu-24.04
-    timeout-minutes: 55
+    timeout-minutes: 90
     strategy:
       fail-fast: false
-      max-parallel: 4
+      max-parallel: 3
       matrix:
         include:
-          - {p: '-.08', radius: '0', modes: 2048, slabs: 4096}
-          - {p: '-.06', radius: '0', modes: 2048, slabs: 4096}
-          - {p: '-.0775', radius: '.002500000001', modes: 1024, slabs: 2048}
-          - {p: '-.0725', radius: '.002500000001', modes: 1024, slabs: 2048}
-          - {p: '-.0675', radius: '.002500000001', modes: 1024, slabs: 2048}
-          - {p: '-.0625', radius: '.002500000001', modes: 1024, slabs: 2048}
+          - {p: '-.0697', modes: 1024, slabs: 2048}
+          - {p: '-.0697', modes: 2048, slabs: 4096}
+          - {p: '-.08', modes: 1024, slabs: 2048}
+          - {p: '-.06', modes: 1024, slabs: 2048}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -31,18 +29,15 @@ jobs:
           sparse-checkout: |
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-frozen-waist-integer-fourier.mjs
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-threecycle-clock-field.mjs
-            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-threecycle-clock-feet.mjs
-      - name: Continuous field, physical legs and full-bin Jacobian comparison
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-second-variation-diagnostic.mjs
+      - name: Actual Fourier-field characteristic jets
         working-directory: topics/visible-flex-exact-nearby/notes
         env:
           GUARDED_P: ${{ matrix.p }}
-          GUARDED_RADIUS: ${{ matrix.radius }}
-          GUARDED_ROWS: ${{ runner.temp }}/guarded-rows.json
+          GUARDED_RADIUS: '0'
           MODES: ${{ matrix.modes }}
           SLABS: ${{ matrix.slabs }}
         run: |
           node --version
-          sha256sum 2026-12-05-a95a6ced-frozen-waist-integer-fourier.mjs 2026-12-05-a95a6ced-threecycle-clock-field.mjs 2026-12-05-a95a6ced-threecycle-clock-feet.mjs
-          node --expose-gc 2026-12-05-a95a6ced-threecycle-clock-field.mjs "$MODES" "$SLABS"
-          sha256sum "$GUARDED_ROWS"
-          node --expose-gc 2026-12-05-a95a6ced-threecycle-clock-feet.mjs "$MODES" "$SLABS"
+          sha256sum 2026-12-05-a95a6ced-frozen-waist-integer-fourier.mjs 2026-12-05-a95a6ced-threecycle-clock-field.mjs 2026-12-05-a95a6ced-guarded-second-variation-diagnostic.mjs
+          node --max-old-space-size=7800 2026-12-05-a95a6ced-guarded-second-variation-diagnostic.mjs "$MODES" "$SLABS"
