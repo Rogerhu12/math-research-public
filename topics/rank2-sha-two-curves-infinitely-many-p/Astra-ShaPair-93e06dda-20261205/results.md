@@ -102,3 +102,7 @@
 ## R36：原cover变量线性jet只付logβ的三次方
 
 [完整证明](results/R36-logarithmic-dilation-cost-for-original-linear-pade-jets.md)。对实际H_{j,d}(ξ)=Y_{j,d}(√ξ)，任一非零degree≤L系数的线性组合首次非零jet≤C_{D,r}(L+1)(1+logβ)^{r−1}。r4时指数3，β=polylogX给loglogX³。全证保每层每色独有极、几何清极与整套归一；比R34/R35的cover粗界更紧。ξ列不自动native整，重复q分母和净预算未付。
+
+## R37：共同标量q因子lcm的线性对数
+
+[完整证明](results/R37-common-scalar-dilation-factors-have-linear-logarithmic-lcm.md)。J=X^a、ray素数表b≤(logX)^C：C>2有log lcm_{s≤J}gcd_b(b^s−1)≪JlogJ；C>3改进为θ(J)+O(J^{1−η})∼J。Vandermonde计全部q幂碰撞，大筛去大q尾，费马给小q主项。r次幂正好乘r；全原native算子仍需单独证明局部image与全局拼接。

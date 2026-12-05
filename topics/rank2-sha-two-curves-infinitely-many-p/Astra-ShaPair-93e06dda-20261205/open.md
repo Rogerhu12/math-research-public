@@ -112,3 +112,7 @@ S_D同时整且统一order2，能够作为真正共同清极因子；线性jet�
 ## R36当前实际缺口
 
 单β原cover线性jet阶已降到logβ³，足以避免此前β¹⁶阶数爆炸。现在须将该真实非零minor与native整列、所有重复β^{2k}−1分母相比较。多个β的scalar gcd可大幅缩小lcm，但单β的复延拓与多β的局部解不能未经桥接混为同一对象。
+
+## R37的scalar与native接口
+
+小表共同q因子的lcm只需exp(O(J))而非单β的exp(O(J²logβ))。这是对角特征值事实，不能直接充作native有限矩阵逆分母。R38正在补真实全jet image：ordinary原Mellin整性、其余formal height、固定非实CM端射与全局coker。所得多端射有限解仍须与单β的复解析和目标原非零比较。

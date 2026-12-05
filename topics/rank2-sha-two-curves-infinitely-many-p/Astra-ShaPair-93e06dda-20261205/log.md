@@ -272,3 +272,13 @@ R35 API顺推70c80be88eb76f3aa503fff0b67fe45b74f92eff，六文件远端精确核
 R36根全文主审：平方旧极集在固定Gaussian lattice，任意v盘计数O(1+v)，第k距离≥ck；每层每色L+1个primitive lift独有极resξ=2b^{2h}t res_P。两半整数半径同时给Q/Q逆与Q′界exp(O(L))，未偷掉LlogL。按各自R_j归一整套polynomial，逐层native pole剥除后Hadamardθ≈1/logb，最后P0只在同一层扩固定倍，因此损r−1而非r。覆盖坐标ξ而非u或native t，所有arch嵌入常数最大化；未从该界推模p单位。R37 scalar lcm已审，R38 native局部到全局及Gaussian额外端射由global独审。
 
 R36 API发布父f50bec8b8b568b157baa6b8483e78bf8e2fd7652；公根/题面blob和本会R35 HANDOFF均核同。API不是actual pull。
+
+## 2026-12-05 12:14–12:17 台北：R36回执、R37真正scalar lcm
+
+R36 fb8753834dea0a2cf705d7aaa39d8deee791d431六文件远端核同，#84回执7431671733。源Pappalardi CMB38(1995)465–468首页截图复核题名及Lemma2来源，不当新的原CM输入。
+
+R37根全文复核：K≫2J个不同ray素数乘积，每个q^e生成子群≤J（q2≤2J）；同一Vandermonde逐q每层碰撞累加给loglcm≪JlogJ。C>3选D∈(C/(C−1),min(2,C/2))，所有q^e<J^D；q>J+1属tame异常，固定小表在[J,J^D]大筛例外数J^{2D/C+o}；q²层只在q<J^{D/2}。费马补全部q≤J，遗漏小表权o(J)，得θ(J)+O(J^{1−η})。统一power band与q2均付；补z指数s与ξ指数2s区别。未把逐标量gcd当native Smith或全局亚纯多解。
+
+R38完整稿4fe1582633f1226306fa9712c144ef67cd1e330f由根和global交叉审：已核原R6固定K域及bar f关系、formal height缩放的整log/exp、DVR解q^{re_q}f而非f的措辞、ordinary真Iwasawa像避免gcd成本、Gaussian B的惰q尾、全局finite-coker和native交换syzygy。独审未发现结论漏洞，补表述后下一条正式保存。原非消失尚缺。
+
+R37 API发布父f0e43b4776219559237fd81092120c0bb16a303c；两公开规则blob及本会R36元文件一致，actual pull值不变。

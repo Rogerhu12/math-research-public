@@ -42,9 +42,11 @@ $$W_p=f_{137,2M}f_{219,M}-f_{137,M}f_{219,2M},\qquad M=p+1.$$
 - R33 bc8bc936：两原行全部2r反差分层在所有有限椭圆覆盖域之并上代数独立；r4比r2多四个独立整坐标。
 - R34 621a72a7：固定ordinary整σ section清所有Y极，复order2/type对β一致；u=1/x的八函数线性jet≤C_D(L+1)β¹⁶，坐标和分母另付。
 - R35 70c80be8：一般Y度D的完全显式消首递推；z、z²加入仍独立，P¹×E切向长度给终端A+2H+4AH（z²为A+H+4AH），未给minor的p估值。
-- R36（本次）：原ξ=z²线性Padé首次非零jet≤C_{D,r}(L+1)(1+logβ)^{r−1}；r4的代价降为logβ³。独有极插值与逐层两圈法全证。ξ多项式列不自动native整。
+- R36 fb875383：原ξ=z²线性Padé首次非零jet≤C_{D,r}(L+1)(1+logβ)^{r−1}；r4的代价降为logβ³。独有极插值与逐层两圈法全证。ξ多项式列不自动native整。
 
-当前：R37小表共同scalar q因子的lcm全证已主审，R38 native多端射有限jet与全局分母桥正在独审；继续真Padé分母及净预算。另一线在原固定dyadic III上计算Euler测度逆；伴随rank0/1非零不替代原signed cubic。两个目标均未完成。
+- R37（本次）：同一ray小素数表，g_s=gcd_b(b^s−1)的lcm_{s≤J}对数=θ(J)+O(J^{1−η})∼J，含q=2和所有高层。仅scalar因子，未当native Smith分母。
+
+当前：R38 native多端射有限jet与全局分母桥已通过独审，正补精确引用后提交；继续真Padé分母及净预算。另一线在原固定dyadic III上计算Euler测度逆；伴随rank0/1非零不替代原signed cubic。两个目标均未完成。
 
 ## 协调与不重做
 
@@ -56,4 +58,4 @@ $$W_p=f_{137,2M}f_{219,M}-f_{137,M}f_{219,2M},\qquad M=p+1.$$
 
 最近两库actual pull：公开921271032283fa0a81fffabfacfdb65fb02378e8、私有ee77d6e5bba3e6a25cfebff3e45edbc02ee7d489。公根blob b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。至少每小时原生pull，逐次比规则blob，有变读diff并立即遵守；API读取不冒充pull。非快进立即rebase再push，绝不force。
 
-执行端12:00再次离线；R35/R36按根8/17小文本API保全。反复断连、满盘及/tmp缓存丢失时仅重建本会可再生clone，来源/他会目录未改。11:56私库以tree:0后续fetch恢复actual pull ee77d6e5bba3e6a25cfebff3e45edbc02ee7d489，根未变。cone sparse-index用于避免724k条索引。R27/R29在原生不可用时按根8/17用小文本API，R28/R30原生发布。API读取不记actual pull。11:44评论限流退避后恢复，#84回执7431298492已补发R29–R31，R32回执7431352053，R33回执7431401266、R34回执7431433856，R35回执7431638958。详细失败、每个actual pull及提交SHA均在log；凭据只命令行临时环境。
+执行端12:00再次离线；R35–R37按根8/17小文本API保全。反复断连、满盘及/tmp缓存丢失时仅重建本会可再生clone，来源/他会目录未改。11:56私库以tree:0后续fetch恢复actual pull ee77d6e5bba3e6a25cfebff3e45edbc02ee7d489，根未变。cone sparse-index用于避免724k条索引。R27/R29在原生不可用时按根8/17用小文本API，R28/R30原生发布。API读取不记actual pull。11:44评论限流退避后恢复，#84回执7431298492已补发R29–R31，R32回执7431352053，R33回执7431401266、R34回执7431433856，R35回执7431638958，R36回执7431671733。详细失败、每个actual pull及提交SHA均在log；凭据只命令行临时环境。
