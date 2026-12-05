@@ -1,0 +1,36 @@
+{
+  "run_id": 47498768423,
+  "job_id": 145607815076,
+  "attempt": 1,
+  "case": "a45-h00285-connected-saddle-actual-fifth-section-G3",
+  "source_commit": "a401e240c8df2316cc9ea8902ca8b57e98620a81",
+  "archive_id": 15926573004,
+  "archive_bytes": 2092102192,
+  "archive_sha256": "fa994d1251d44549ce27fd0fc4c072bc5abb9289a631c5e6a43b316cdea8cf6f",
+  "root_member": "connected_root.json",
+  "seed_member": "connected_seed.json",
+  "material_member": "material_registration.json",
+  "minimum": {
+    "path": "results/source_receipts/a45_h00285_connected_near_full_minimum_4f20805d.json",
+    "sha256": "44bccad879b6e316a07fdbe44218b300d099a26c745d26bf31832dbd7b239e89"
+  },
+  "reference": {
+    "path": "results/runs/46709564962/phase-fine/direct_q151_n512_g4.json",
+    "sha256": "cb08104b7b6eb0a7403a769b170ea05bbab8d36fa7af59746bef096acd0f8757",
+    "wall_mm": 0.6
+  },
+  "degree": 45,
+  "h_mm": 0.00285,
+  "fixed_section_dimension": 3736,
+  "old_native_columns": 3720,
+  "added_columns": 24,
+  "common_middle_field": "84c2b2a8ab28ad4f4c35f630029ba635705052e62c837f2e0014324373936513",
+  "common_middle_C_mm": 7.456838297830067,
+  "source_request_sha256": "ab52badcc43e3fbb3a5febf02108bee487f80305ee734e3882d2e0b3d2314d30",
+  "source_request": "parameters/fold_a45_h00285_connected_saddle_4f20805d.json",
+  "producer_entry": "scripts/fold_a45_h00285_connected_fixed_wall_root_4f20805d.py",
+  "producer_sha256": "36baa2b6d6bad1e7c04f61f88d8074b8033ce496ae82737eb9a391ae8588dd10",
+  "middle_source": "47450905019/1/fold-a45-h00285-two-measured-sections-and-conditional-third/15910512904/acbf2b49eb508fd71edf31aa463b734a2793203db0636fecbe6f4823e368c4d9",
+  "middle_state": "e744e5d2abc928014d8392cb84db6ac40899484b31644d6cf2cd0681ffe8a108",
+  "archive_name": "q151-extension-47498768423-1-a45-h00285-connected-saddle-actual-fifth-section-G3"
+}
