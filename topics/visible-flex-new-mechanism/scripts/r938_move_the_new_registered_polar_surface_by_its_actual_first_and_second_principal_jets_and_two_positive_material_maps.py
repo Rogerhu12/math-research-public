@@ -432,6 +432,9 @@ def main():
     # This new reference is evaluated separately; the two complete physical stages above kept their original metric.
     new_metric,new_report=radialfit.select(clock,ref_values,reference,capacities,original_material,
                                           (max(world.xh+.006,.115),.989),1/.36**2)
+    with load_npz(src,op['parent_world']) as z:
+        new_report['whole_reference_enclosure']=radialfit.enclose_selected_polar_reference(
+            new_metric,z['parameters'][:3],op.get('conformal_proof_depth',3))
     new_report['definition']=write_obj('one-alternative-common-positive-radial-polar-metric.npz',
         spline_knots=new_metric.basis.t,spline_degree=new_metric.basis.k,interior_coefficients=new_metric.c,
         previous_reference=op['cone_definition']['sha256'],hard_open_interval_sides=[max(world.xh+.006,.115),.989])
