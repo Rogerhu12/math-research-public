@@ -2,84 +2,108 @@
 
 会话：Astra-rank2-Sha-e3e96b8a-20261205。**主目标未完成，持续研究。**
 
-## 完成门与完整旧档
+## 完成门和旧档
 
-先固定一条 $E/\mathbf Q$，证明秩至少二，并对无穷多个不同素数证明整个通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。允许固定有限族后抽屉。有限样本、相对 Sha、局部深度、条件非零及更多固定 $p$ 等价判据均不完成。
+固定一条 $E/\mathbf Q$，证明秩至少二，并对无穷多个不同素数证明整个通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限；允许先固定有限族再抽屉。有限样本、相对群、局部深度、条件非零和更多固定 $p$ 等价式均不完成。
 
-[同窗输入前的完整交接](HANDOFF-before-window-inputs-20261205.md) 原样保存截至 R1145 的公式、来源、规则恢复与读点，并链接所有更早交接。全部未解分支仍在 [open](open.md) 与其逐字归档；[results](results.md)、[GAPS](GAPS.md) 登记已付结论，不重做。
+[正权迹前的完整交接](HANDOFF-before-positive-traces-20261205.md) 逐字保存至 R1145、固定窗口三输入、所有来源和 pull 读点，连同更早旧档链。[open](open.md)、[GAPS](GAPS.md)、[results](results.md) 及其逐字档保留每个旧分支；已登记结论不重做。
 
-## 同一固定源及三个真实实现
+## 同一固定源与已付比较
 
-固定 $E:y^2=x^3+17$、$K=\mathbf Q(\omega)$，在好分裂 $p=\pi\bar\pi$ 选 $\pi$ 降为 Frobenius。$g\in\mathbf Q(E)^{\mu_6}$ 是原 CLS 的 $Dg=S$、$g(O)=0$ 的 primitive，$\kappa_p=D^{p-1}g(O)$。秩二给 $p^2\mid\kappa_p$；证明任意界以上有 $p$ 使 $v_p\kappa_p<4$ 足够，仍未完成。
+固定 $E:y^2=x^3+17$、$K=\mathbf Q(\omega)$，$\mathfrak f=(2)(1-\omega)(17)$、$N\mathfrak f=3468$。$\varpi=dx/(2y)$，$D$ 对偶，$g\in\mathbf Q(E)^{\mu_6}$ 是原 CLS 的 $Dg=S$、$g(O)=0$ 的 primitive；$\kappa_p=D^{p-1}g(O)$。秩二给 $p^2\mid\kappa_p$；无穷大 split $p$ 有 $v_p\kappa_p<4$ 即足够，尚未证明。
 
-R1139 [全文](results/R1139-one-fixed-rational-elliptic-unit-has-the-original-cls-derivative.md)：本原导子 $\mathfrak f=(2)(1-\omega)(17)$，$N\mathfrak f=3468$。$U_0,U_1\in K(E)$ 各576个单极点，$U_1=(U_0\circ[\omega])^{-1}$；$U=U_0^2/U_1\in\mathbf Q(E)$ 总极度1152、864个不同极点、最大极阶2。$U_i(O)=U(O)=1$，三者与一接触恰五。原规范化
+[R1139](results/R1139-one-fixed-rational-elliptic-unit-has-the-original-cls-derivative.md) 的固定 $U_0,U_1$ 和 $U=U_0^2/U_1\in\mathbf Q(E)$ 与一接触五；原总极度1152不可省。
 $$
- A=\log U_0+\omega\log U_1=M\int_O^Zg\varpi,\qquad
- e_1d\log U=Mg\varpi,\qquad D^p\log U=M\kappa_p .
+ A=\log U_0+\omega\log U_1=M\int_O^Zg\varpi=e_1\log U,\qquad D^p\log U=M\kappa_p.
 $$
-$A$ 接触恰七。两普通轴均有真实单位范数 $\prod_{h\in E[\pi]}U_i(Z+h)=U_i(\pi Z)$，所有非零 $\pi$-torsion 值全球整单位。不能省总极度或引入额外102指数。
+$A$ 接触七，真单位范数与全球整性已付。
 
-**R1142 的完整形式单层。** [全文](results/R1142-the-original-fourth-digit-is-a-ramified-elliptic-unit-logarithm.md)，7cc55514311e9a5337be9878436ad3871f42ef59。$\eta^*d\log(1+X)=b\varpi$、$1+\eta(T)=\zeta_p$，真 Teich 特征 $\chi=\omega_p$：
+[R1142](results/R1142-the-original-fourth-digit-is-a-ramified-elliptic-unit-logarithm.md) 取 $\eta^*d\log(1+X)=b\varpi$、$1+\eta(T)=\zeta_p$、$e=p-1$、真 Teich $\chi$：
 $$
- \mathscr L_p=\sum_{a\ne0}\chi(a)^{-1}\log_p U(aT),\quad
+ \mathscr L_p=\sum_{a\ne0}\chi(a)^{-1}\log U(aT),\quad
  \mathcal M(-1)=\frac b{M\tau(\chi^{-1})}\mathscr L_p,\quad
- \mathcal M(p-1)\equiv(p-1)^2\mathcal M(-1)\pmod{p^4}.
+ \mathcal M(e)\equiv e^2\mathcal M(-1)\pmod{p^4}.
 $$
-$v_p\tau=1/(p-1)$。完整 Green/Gauss、有限 Hecke $L(1)$ 及 Brumer 证明每个大普通 $p$ 的 $\mathscr L_p\ne0$；仍欠 $v_p\mathscr L_p<4+1/(p-1)$。若 $V^j=1+\mathfrak m_{K_\mathfrak p(T)}^j$，$e_\chi\log V^2=p\xi\mathbf Z_p$、$v_p\xi=1/(p-1)$；成功等价 $e_\chi U(T)\notin(e_\chi V^2)^{p^3}$。
+$v_p\tau=1/e$，$\mathcal M(e)=b^{-e}(1-\pi^p/p)\kappa_p$。全 Green/Gauss、有限 Hecke $L(1)$、Brumer 已证每个大普通 $p$ 的 $\mathscr L_p\ne0$；仍欠估值小于 $4+1/e$。
 
-**R1143 的全 Robert 格。** [全文](results/R1143-the-fixed-original-unit-generates-the-full-robert-eigenlattice.md)，1a368443b8989cc884e50ef6d35f898a1cd339e6：
+[R1143](results/R1143-the-fixed-original-unit-generates-the-full-robert-eigenlattice.md) 给完整 Robert 格 $e_\chi\overline C_0=\mathbf Z_pe_\chi U(T)$；原门为 $V^1/C_0$ 的 $\chi$ 长度至多3，$V^2$ 时至多2，异常素数也保留 $\mu_p$。R1140 的相反 étale prime-order 表达及无周期比较均在旧档；它们的非零未控制估值。
+
+## 原窗口的精确高度
+
+R1144 的高接触单极点生成元给每复嵌入短对数 $o(p\log p)$，完整总度与域度仍须付，证明见 results/旧档。
+
+令 $z=17/y^2$、$B=y/x^2$、$F=A/B=\sum f_jz^j$。
+[R1145](results/R1145-the-original-first-primitive-has-denominator-growth-36-over-35.md) 的完整系数共同分母满足 $\log d_L=(36/35)L+o(L)$；split/inert 首分母分别在 $6j+1=7q,5q$，固定2/3/17潜好模型成本仅对数。
+
+**[R1146](results/R1146-the-original-branch-constant-vector-has-denominator-growth-71-over-35.md)**：令 $\eta_j=(1/6)_j/(1/2)_j$、$W_j=(2j-1)\eta_jf_j$，原 $-P_m/(1-z)$ 的常数
 $$
- e_\chi\overline C_0=\mathbf Z_p e_\chi U(T).
+ c_m=\frac34\sum_{j\le m}W_j,\qquad
+ \log\operatorname{den}(c_0,\ldots,c_L)=\frac{71}{35}L+o(L).
 $$
-$C_0$ 是 CW §3 的整个 Robert 群，比较常数恰 $\epsilon_0/2$，无未知整指数。全局微分、规范化形式幂及固定双理想 smoothing 给证明；根已直接读 CW 原 §3/(42)。原成功门为 $\operatorname{length}(e_\chi V^1/e_\chi\overline C_0)\le3$，亦即以 $V^2$ 代 $V^1$ 时长度至多2。异常素数也有恰一层之差，局部 $\mu_p$ 未被对数抹去。
+split 的 $3/7$、inert 的 $1+3/5$ 及3处潜好半径抵消均已证；向量分母不等于个别 $c_m\ne0$ 或净正预算。
 
-**R1140 的相反 étale 单层。** [全文](results/R1140-the-entire-original-fourth-digit-on-prime-order-torsion.md)，3a66891a8f495a205d0d5381d673be90e082fa12。四个固定 $H_j$ 与 $\ell(u)=-pE_1^*(u)$ 给完整 $T_p\in K$；[Weil 配对/整格笔记](notes/2026-12-05-the-finite-weil-pairing-and-the-original-log-lattice.md)，667e434c52cde0121f7cc14ecdccceb9892cc01e，付 $\kappa_p\equiv\delta\bar f^{p-1}\bar\pi^{-p}T_p\bmod p^4$ 并消去原形式周期。$\sigma b=\bar\pi b$ 与 $b^p$ 已分开核对。六最近点给 $T_p\ne0$，仍欠所选普通处估值小于四；完整公式在旧交接与原文。
+[固定域同窗迹](notes/2026-12-05-a-fixed-field-hecke-trace-for-the-original-fourth-digit.md) 消去变特征域；[固定支撑/de Rham](notes/2026-12-05-fixed-torsion-support-for-the-full-window-hecke-trace.md) 由整 Riemann–Roch 给同窗真实四列
+$pc_m+\pi A_{1,m}+\pi^2A_{2,m}+\pi^3A_{3,m}\bmod\pi^4$，
+各低系数高度 $O(m)$。首因子是 $\pi$，$pc_m$ 独立保留；sigma、权及留数配对已付，BFK 正式章节已核。
 
-## 新的已付高度输入
+[无 CRT 完整参数式](notes/2026-12-05-crt-free-connected-angular-four-digits.md) 用同一个
+$P_{m,a}=[A([a]Z)/B]_{z\le m}$ 和 $hB=-1/(1-z)$。
+$\chi^{-1}$ 参数投影只留至多六个 $a^{1+\ell e}$，各迹系数估值恰 $\ell$；所有高共振的第四位合成已知 $-p(2+\mathcal H_{J-1})$ 校正，整体仍为原 $\mathcal M(e)$ 乘单位。原 $7p$ 整带和无限尾已付；本输入没有 CRT 成本，但还没有实际跨素数降秩/非零/净高度。
 
-**R1144 高接触、单极点生成元。** [全文](results/R1144-the-original-elliptic-unit-line-has-high-contact-generators-with-simple-poles.md)，36c137168ce5a5808cc39dccf3cff418344467d3。互素 $a\equiv1\bmod N\mathfrak f$、$c_a=\pm1$ 满足 $\sum c_a a^j=C\delta_{j1}$（$j\le r$）。$V_r=\prod U_0([a]Z)^{c_a}$ 接触大于 $r$，最大极阶1，总度恰 $576\sum(a^2-1)$，原特征比是单位。显式缓增 $r$ 给总度 $p^{o(1)}$、保四位短对数的各复嵌入大小 $o(p\log p)$。BDG 另给固定 $r$ 的 $r(r+1)$ 个素数支持。
+[两中心 beta 窗口](notes/2026-12-05-a-two-centre-rational-beta-window.md) 的 $O,H_3$ 真范数给全 split 同窗 $B_p\equiv2p\,c(P_m)\bmod p^4$，$c(z^j)=\eta_j$。人工正性可付，三位 CRT 恰抵三位收益。新增512948441251be45917b759a9886ca4a3f1d0daa证明真正 $A/w$ 的第一 $\pi$ 层极点不能消：完整系数共同分母增长超线性。勿混成 R1145 的 $A/B$。
 
-**R1145 原第一次积分的精确共同分母。** [全文](results/R1145-the-original-first-primitive-has-denominator-growth-36-over-35.md)，7eb62c20af3c0bbc05233cb81718c6e525ee5bc5。令 $z=17/y^2$、$B=y/x^2$、$F=A/B=\sum f_jz^j$，$d_L$ 是 $f_0,\ldots,f_L$ 的最小共同分母，则
+## 正权和两个全导数：原四位的新精确入口
+
+[正权四 tame 块](notes/2026-12-05-positive-mellin-weights-and-four-tame-blocks.md)。令 $h=e/6$、$H=w/t$、$J=t^6=z(1-z)^2/17$，$C_n=[w^n]t$。真正权坐标
 $$
- \log d_L=\frac{36}{35}L+o(L).
+ W_p(t)=e^{-1}\sum_{u\in\mu_e}u^{-1}[u]_E(t)\in\mathbf Z_p[[t]],\qquad
+ W_p/t=\sum_{d\ge0}C_{1+de}J^{dh}H^{1+de}.
 $$
-充分大 split $q$ 的第一次分母在 $6j+1=7q$，inert $q$ 在 $6j+1=5q$；2/3/17 潜好模型排除固定素数线性损失，高幂为 $o(L)$。这是完整系数向量，勿混同 R1136 分母超线性的加权标量。
+至 $z^{<4h}$ 恰四块，截断 $\widetilde W=tP_p(z)$ 保五位迹。对 $B_k=\operatorname{Tr}_\pi(D^kg\,\widetilde W^k)$、$k=1,2$，
+$$
+ v_\pi\kappa_p<4\quad\Longleftrightarrow\quad v_\pi(12B_1+B_2)<5.
+$$
+秩二及 $u_1\equiv1,u_2\equiv-2$ 消校准；反形式指数不可代到 $w(T)=0$。
 
-**固定窗口真实同源迹。** [完整笔记](notes/2026-12-05-a-fixed-field-hecke-trace-for-the-original-fourth-digit.md)，d3a1612ca458b49e6f42ab1c0026640a4c7a41a0。$h=-y/x$ 的逆角色核将短对数压至 $K$，固定 $dD_NB_p$ 全球整；双核 Weil 和给不使用未知 $\kappa_p$ 的模 $p^2$ 单位校准。整个 $(m,2m)$ 的同一个 $G_m$ 给 $B_{m,\mathfrak p}=(\operatorname{Tr}_{E[\pi]}G_m)(O)$。变特征域成本已经消去；单个变 $p$ 的小代理仍不足。
+[两个原导子全导数迹](notes/2026-12-05-two-pure-derivative-traces-at-the-original-conductor.md)。取原 $g$ 在 $z$ 的约化分母 $D_0$、$d=\deg D_0>2$、$N=\lceil4h/d\rceil$，以 $D_0^NP_p$ 的前 $4h$ 项构造
+$\widehat W=tQ_p/D_0^N$。它保持四块误差，极点全在原导子且 $3N+1<p$。
+$$
+ C_k=\operatorname{Tr}_\pi D^k(\widehat W^kg),\quad k=2,3,\qquad
+ v_\pi\kappa_p<4\ \Longleftrightarrow\ v_\pi(9C_2+4C_3)<5.
+$$
+组合仅有原支撑 $\pi^3Z_3,\pi^4Z_4$ 两列，无常数和新增射线；误差及阶乘整性已核。移动 $C_{1+de}$ 的共同高度仍须付。
 
-## 同窗的三个新输入与当前缺口
+[两 Hermite 中心](notes/2026-12-05-two-hermite-centres-for-the-original-fourth-digit.md)，已把 $C_2/(2\pi^3)$ 模 $\pi^2$ 写为 $-\operatorname{CT}_\infty(gR_2K_\rho)+\pi\chi_2\operatorname{CT}_\infty(gR_2L(1/z))$，$L=\sum(2/3)_n\xi^n/(n!(2n+1))$；$C_3/(6\pi^4)$ 是无 ray 的 $4h$ 系数。$\Psi_\pi=z^h+\pi A_\pi$ 第一 lift 与 $R_2$ 四块余式也由固定 O 中心核给出。剩下带权旧单位 Frobenius 商与实际移动块，未接到单个固定基的非 Wieferich。
 
-[固定扭点支撑笔记](notes/2026-12-05-fixed-torsion-support-for-the-full-window-hecke-trace.md)，372bdefdac8be88ba5ee2b12d547998c1a6050b6，及 de Rham 高度补充 c2030a8577719c22356f77361c52679f7794756c：在残余有限平坦 $E[\pi]-O$ 上作整 Riemann–Roch 插值，将同窗逆角色核的极点固定且各阶小于 $p$。固定射线类下实际迹为
+## 实际非中央支撑与下一处
+
+[原 Hecke 互反模式](notes/2026-12-05-reciprocal-original-hecke-modes.md)，证明密度一 split 素数至少有 $\gg\log p$ 个有序 $d$ 使相反 étale 轴原 Fourier 值 $F_{6d}F_{-6d}\ne0\bmod\pi$。用 $n=103$ 精确新层的真实 Gram，双极项非零来自原 $C_2\ne0$，同射线行列式和统一高度付异常集 $o(X/\log X)$。根已核全文与 CLS Theorem2.3/(24)；外部归一只用非零比例，不依赖多余精确尺度。此结果未给中央模式非零；继续真实整 Schur 和中央余式。
+
+[真实整 Schur](notes/2026-12-05-an-integral-central-preserving-hecke-schur-complement.md)：对 $h_i=(T_{307}-1)^4g_i$ 的实际 étale Gram 作整正交投影，密度一素数上主元和原源增广行列式皆单位。原中央 Mellin 仅乘 $1+p^4\mathbf Z_p$，原四位保留；残量范数仍单位，不能说非中央全被消去。两个推前方向已分清。
+
+[窗口 Abel 坐标](notes/2026-12-05-window-abel-coordinates-for-the-complete-ramified-test.md)：统一 $s_m=[w(t)]_{\le m}$、$H_m(s)ds=(A/w)\varpi$ 在 $m<p<2m$ 共用。$v^e=p h_p$ 由早期普通系数选定，$N_k=1+ke$、$k=4,\ldots,9$、Lagrange $\lambda_k$ 给
 $
- B_{m,\mathfrak p}\equiv p c_m+\pi A_{1,m}+\pi^2A_{2,m}+\pi^3A_{3,m}\pmod{\pi^4}.
+ \sum_{k=4}^9\lambda_k(p h_p)^k[s^{ke}]H_m\equiv-v^{-1}\mathscr L_p\pmod{p^4}.
 $
-保留独立 $pc_m$，分布首因子是 $\pi$。第三类精确 sigma 恒等式、$\mu_6$ 权和第二类留数配对给各低系数及 $c_m$ 高度 $O(m)$；不等于已有净正预算或整矩阵秩四。
+真 tame 坐标误差 $>1/2$，六节点消前五阶；半径 $p^{-1/(8e)}$ 的第一层极部与余项已全部核。它是有理系数形式微分，不是 $E$ 上有理微分；$s^6$ 下最高下标 $3e/2$。仍欠共同矩阵分母、非零、净收益。
 
-[无 CRT 的完整四位](notes/2026-12-05-crt-free-connected-angular-four-digits.md)，a2fc074eb962d8eed7a4d32bc24a699ef57cd02a：令 $w=\int\varpi$、$P_{m,a}=[A([a]Z)/B]_{z\le m}$，$hBP=-P/(1-z)$ 只在两个小分支纤维有极点。对乘法参数作特征投影精确得到
-$
- Z_{m,\pi}=\sum_{\ell=1}^{J}
- \frac{M D^{\ell(p-1)}g(O)}{(1+\ell(p-1))!}\,C_{\ell,m,\pi},
- \quad J=\left\lfloor\frac{6m}{p-1}\right\rfloor\le6,\quad v_p C_\ell=\ell.
-$
-原 $7p$ 整带、整个无限尾及真 trace 取整均已付。$\ell\ge2$ 的第四位全部合为 $-p(2+\mathcal H_{J-1})$ 的已知校正；整体仍为原 $\mathcal M(p-1)$ 乘单位。**CRT 成本已在这个输入中消去**，仍欠这个固定族的跨素数降秩、非零和高度。无条件角色消失不能重复计作坏 Sha 增益。
-
-[两个中心的有理 beta 窗口](notes/2026-12-05-a-two-centre-rational-beta-window.md)，c14e877e6f00d619fd43a4f4be12c1276fe39269：用原 $U$ 的 $O,H_3$ 两真范数和局部整幂基，得到同窗 $P_m\in\mathbf Z[z]$ 与 $B_p\equiv2p\,c(P_m)\bmod p^4$，$c(z^j)=(1/6)_j/(1/2)_j$。所有 split $p$ 均可用，无新增射线密度损失。$c(P_m)<0$ 可人工强制，但三位 CRT 成本恰抵坏素数的三位收益，正性不关闭主门。
-
-当前继续无 CRT 参数矩阵、正权一/二 Mellin 的共同形式核以及邻题完整 $C_q$。ordinary $a$ 幂基的 factorial/Abel 换元必须支付；同 $j=0$ 秩四的校准要求保 E17 的实际非零源。旧任意校准、有限平坦第二位误差、固定递推杀源、R1132–R1134 cap 仍容 Div 的边界均在旧档。R1135/Actions 47430627927 点高度反例不重做。global_frontier 保持全局，另外两代理继续实际矩阵与横向估值；主门前不停在阶段报告。
+global_frontier 专职全局与整个 $C_q$，其余代理攻原低列及实际 Schur。旧秩四反例、任意校准、有限平坦第二位、cap 边界保留；无条件非共振消失不可重复计坏 Sha 收益。继续 open 至完成。
 
 ## 规则和同步
 
-根 README blob b9484a599d60e395cafa7258690df32bca330fc2；课题 36f50420c011fb3fe8778771f7f93e56311d674e；私根 f91824ac60d4bc6180e9920d249caacfde83f714。每次真实 pull 比较根/题 README，有变只读 diff 并立即执行，至少每小时一次。数学公式用美元分隔符；新数学计算只公开 GitHub Actions。单条结论即推，非快进立即 pull/rebase 再推，绝不 force；不改根 LOG。
+根 README blob b9484a599d60e395cafa7258690df32bca330fc2；题 README 36f50420c011fb3fe8778771f7f93e56311d674e；私根 f91824ac60d4bc6180e9920d249caacfde83f714。真实 pull 至少每小时；每次比较根/题 README，有变只读 diff 立即执行。新数学计算仅公开 Actions，公式美元分隔符；单条结论即推，非快进 pull/rebase 重推，绝不 force；不改根 LOG。
 
 <!-- CURRENT_NATIVE_RECEIPTS -->
-公开真实 pull：2026-12-05 01:40:32 UTC，已读 1b1627e1f8b22fa6154d885c98eb30de9395bb6d；根/课题 README diff 空。
-私库真实 pull：2026-12-05 01:27:51 UTC，已读 3c08bcf84725b53bcf346aee637d95f59c08942c；根 README diff 空，QUEUE 本会话状态已核。
+公开真实 pull：2026-12-05 02:14:44 UTC，已读 fee00b10637bc0bdc58f4a1b7368c251ebe6017d；两 README diff 空。
+私库真实 pull：2026-12-05 02:14:38 UTC，已读 6d92b79881e1139167c41b87ae3730ad08570712；根 README diff 空，QUEUE 本会话状态已核。
 <!-- END_NATIVE_RECEIPTS -->
 
-私 QUEUE 登记提交 058255bfb14eab444a9486fd2eafb2accffb747a。实际私库路径保存在 scratch/math-research-latest-pull.json，目前 math-research-recovery-20261205-0021（tree:0/depth1/root-cone）；公库发布 helper 是 publish_rank2.py。01:01起环境离线/超时未冒记成功，恢复后清理已核无存活进程的空 index.lock，01:27 两库均真实 pull 成功。01:30 再次 offline 后继续 API 保存与论证；恢复后01:40公库再次真实pull，规则无变。/dev/shm 重连会丢失，稿另存 workspace/functions.store；凭据只临时命令行，不写文件。API 成功不冒充 pull。
+私 QUEUE 登记058255bfb14eab444a9486fd2eafb2accffb747a。私库路径/receipt 在 scratch/math-research-latest-pull.json；publish_rank2.py 与 pull_private_rank2.py 执行真 pull。/dev/shm 重连会丢，稿保 workspace/store；API 不冒充 pull，离线继续，凭据仅命令行。
 
 <!-- NATIVE_PULL_READ_HISTORY -->
-此前所有公开/私库读点原样保留于 [第一次积分前交接](HANDOFF-before-first-primitive-20261205.md) 及其旧档链。
-- 2026-12-05 01:27:51 UTC：private 3c08bcf84725b53bcf346aee637d95f59c08942c，根 README diff 空，QUEUE 已核。
+此前读点逐字保留于正权迹前交接及旧档链。
 - 2026-12-05 01:40:32 UTC：public 1b1627e1f8b22fa6154d885c98eb30de9395bb6d，两 README diff 空。
+- 2026-12-05 01:53:41 UTC：private f1aa1af3265f9d327fbd77655dede9dd633677eb，根 README diff 空，QUEUE 已核。
+- 2026-12-05 02:14:38 UTC：private 6d92b79881e1139167c41b87ae3730ad08570712，根 README diff 空，QUEUE 已核。
+- 2026-12-05 02:14:44 UTC：public fee00b10637bc0bdc58f4a1b7368c251ebe6017d，两 README diff 空。
 <!-- END_NATIVE_PULL_READ_HISTORY -->

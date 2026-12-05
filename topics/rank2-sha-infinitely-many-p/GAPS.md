@@ -100,3 +100,15 @@ R1134 的 $uJ$ 与 $uJ^2$ 模型具有相同全部循环点格、共同 cyclic c
 [固定支撑与 de Rham 高度](notes/2026-12-05-fixed-torsion-support-for-the-full-window-hecke-trace.md) 已给同窗整 Riemann–Roch 核、真实四列 $p,\pi,\pi^2,\pi^3$ 及低系数的线性高度；“四列”不是任意所需矩阵已降秩。[无 CRT 参数式](notes/2026-12-05-crt-free-connected-angular-four-digits.md) 进一步移去整个校准 CRT，用同一个 $A([a]Z)$ 截断、$hB=-1/(1-z)$ 和参数特征投影精确保完整四位。每窗至多六个原共振，$v_pC_\ell=\ell$；较高共振的全部第四位校正已合并为已知调和数系数，没有额外独立坏 Sha 约束。当前应直接研究此真实固定族的矩阵与高度，不再把 CRT 成本当这个新输入仍有的障碍。
 
 [两中心 beta 窗口](notes/2026-12-05-a-two-centre-rational-beta-window.md) 则把原真值写为 $2p c(P_m)\bmod p^4$，同一个有理 beta 矩适用于所有 split $p$。其正负号可人工强制，三位 CRT 的成本又恰等于整除收益，因此该构造自身尚无净正预算。两种输入的成本不能混用。
+
+## 正权原导数与实际互反支撑
+
+[R1146](results/R1146-the-original-branch-constant-vector-has-denominator-growth-71-over-35.md) 已算清原 $-P_m/(1-z)$ 常数向量的共同分母常数 $71/35$；这是真实线性常数，不能与别的展开或个别标量高度混用。[两中心笔记追加](notes/2026-12-05-a-two-centre-rational-beta-window.md) 又证明真正 $A/w$ 在所有第一普通层有非消去极点，系数共同分母超线性，固定第一芽的线性预算不成立。
+
+[正权四块](notes/2026-12-05-positive-mellin-weights-and-four-tame-blocks.md) 给无需未知单位校准的 $v_\pi\kappa_p<4\iff v_\pi(12B_1+B_2)<5$。[两个全导数](notes/2026-12-05-two-pure-derivative-traces-at-the-original-conductor.md) 进一步在同一原导子支撑给 $v_\pi\kappa_p<4\iff v_\pi(9C_2+4C_3)<5$，其中 $C_k=\operatorname{Tr}_\pi D^k(\widehat W^kg)$。只余 $\pi^3Z_3,\pi^4Z_4$ 两列；高极阶小于 $p$、全部误差和 rank-two 消元均已证明。现缺这些实际移动块的跨素数非零及共同高度，不能只凭每个 $p$ 的两列形式报完成。
+
+[互反原模式](notes/2026-12-05-reciprocal-original-hecke-modes.md) 已在密度一 split 素数证明 $\gg\log p$ 个有序非中央 $d$ 满足 $F_{6d}F_{-6d}\ne0\bmod\pi$，完整同射线 Gram 及增长层高度已付。这提供真实非中央主元；原中央第四位仍可能高整除，必须另证保原中央的 Schur 余式及其净算术收益。
+
+[真实整 Schur](notes/2026-12-05-an-integral-central-preserving-hecke-schur-complement.md) 已在密度一素数整消指定 $\gg\log p$ 个真实非中央主元，并保原中央四位；增广行列式同时证明残量范数仍为单位，尚须控制剩余全模式。[窗口 Abel 六节点](notes/2026-12-05-window-abel-coordinates-for-the-complete-ramified-test.md) 则在同窗一个 $H_m(s)ds=(A/w)\varpi$ 中以六个 $O(p)$ 下标完整恢复原判据，无跨素数 CRT。其形式坐标本身分母线性，但 $H_m$ 的分母与 Hermite–Padé 非零尚待证明；不可沿用原离散 $g$ 的 Hankel 估计到有对数分支的 $A/w$。
+
+[两 Hermite 中心](notes/2026-12-05-two-hermite-centres-for-the-original-fourth-digit.md) 已把两个全导数的完整剩余位写成固定 $O$ 核、固定无穷远超几何核、旧原导子 Frobenius 商和四个正权块；$\Psi_\pi$ 第一 lift 及单 $\pi$ Hermite 修正也已明确。原剩余式仍是带权旧单位商的整体，统一 $\delta_p(17)$ 在首位为零时消失，故没有转成单个基的非 Wieferich 门。

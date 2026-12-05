@@ -82,7 +82,9 @@ $$
 [R1145](results/R1145-the-original-first-primitive-has-denominator-growth-36-over-35.md) 给原 $A/B$ 在 $z=17/y^2$ 的系数向量精确共同分母常数 $36/35$，两类素数的首次分母和全部固定坏处均已付。继续此实际源的 Taylor/固定扭点极纤近似、同窗迹及参数 $A([a]Z)$ 的矩阵；Abel 换元、整数值基和行列式成本须单独证明。固定支撑插值的四列迹已证明，尚未取得净正预算。
 
 
-**当前无 CRT 输入。** [完整参数投影笔记](notes/2026-12-05-crt-free-connected-angular-four-digits.md) 用同窗 $-P_{m,a}(z)/(1-z)$ 给原第四位；只有至多六个 $a^{1+\ell(p-1)}$ 系数，精确估值和高共振校正已算齐。继续该固定多项式的实际矩阵、integer-valued/Abel 基成本及 E17 特有非零，不能把无条件非共振消失当多份坏 Sha 收益。[固定支撑笔记](notes/2026-12-05-fixed-torsion-support-for-the-full-window-hecke-trace.md) 的四列和所有低系数线性高度已证明；[两中心 beta](notes/2026-12-05-a-two-centre-rational-beta-window.md) 给全 split 同窗有理数，但三位 CRT 无净收益。正权 Mellin 的共同形式核仍在继续，未列已证结果。
+**当前无 CRT 输入。** [完整参数投影笔记](notes/2026-12-05-crt-free-connected-angular-four-digits.md) 用同窗 $-P_{m,a}(z)/(1-z)$ 给原第四位；只有至多六个 $a^{1+\ell(p-1)}$ 系数，精确估值和高共振校正已算齐。继续该固定多项式的实际矩阵、integer-valued/Abel 基成本及 E17 特有非零，不能把无条件非共振消失当多份坏 Sha 收益。[固定支撑笔记](notes/2026-12-05-fixed-torsion-support-for-the-full-window-hecke-trace.md) 的四列和所有低系数线性高度已证明；[两中心 beta](notes/2026-12-05-a-two-centre-rational-beta-window.md) 给全 split 同窗有理数，但三位 CRT 无净收益。正权的四块核现已在 [笔记](notes/2026-12-05-positive-mellin-weights-and-four-tame-blocks.md) 完成；原四位等价 $v_\pi(12B_1+B_2)<5$，无需额外局部单位校准。
+
+**原导子两列与真实非中央主元。** [R1146](results/R1146-the-original-branch-constant-vector-has-denominator-growth-71-over-35.md) 给实际常数向量精确共同分母 $71/35$。新 [两全导数迹](notes/2026-12-05-two-pure-derivative-traces-at-the-original-conductor.md) 保原极点，$v_\pi\kappa_p<4\iff v_\pi(9C_2+4C_3)<5$；只读 $\pi^3Z_3,\pi^4Z_4$。继续其完整原留数和两位 Hermite 纠正，不能假设移动正权系数已经有线性高度。[原 Hecke 互反模式](notes/2026-12-05-reciprocal-original-hecke-modes.md) 给密度一素数 $\gg\log p$ 个真实单位互反模式；继续保中央的整 Schur、共同矩阵非零与净预算，非中央多不等于中央非零。[两中心追加](notes/2026-12-05-a-two-centre-rational-beta-window.md) 已排除真正 $A/w$ 系数的线性共同分母捷径，允许改坐标或完整矩阵但须重新证明全部成本。
 
 ## 五、原其它分支保持开启
 
@@ -92,3 +94,7 @@ $$
 - **K=−7及旧计算入口。** 原标记双惰射线、全有限层列谱、D4 proper、真纯方向和此前open全部保留在至R1121逐字归档及其链接；不将旧计算成功范围扩充为未做结果。新数学计算只公开GitHub Actions。
 
 每个子问题完成后继续上述仍未闭的输入，主目标达标前不以阶段报告结束。
+
+[真实整 Schur](notes/2026-12-05-an-integral-central-preserving-hecke-schur-complement.md) 已在密度一素数整消指定 $\gg\log p$ 个真实非中央主元，并保原中央四位；增广行列式同时证明残量范数仍为单位，尚须控制剩余全模式。[窗口 Abel 六节点](notes/2026-12-05-window-abel-coordinates-for-the-complete-ramified-test.md) 则在同窗一个 $H_m(s)ds=(A/w)\varpi$ 中以六个 $O(p)$ 下标完整恢复原判据，无跨素数 CRT。其形式坐标本身分母线性，但 $H_m$ 的分母与 Hermite–Padé 非零尚待证明；不可沿用原离散 $g$ 的 Hankel 估计到有对数分支的 $A/w$。
+
+[两 Hermite 中心](notes/2026-12-05-two-hermite-centres-for-the-original-fourth-digit.md) 已把两个全导数的完整剩余位写成固定 $O$ 核、固定无穷远超几何核、旧原导子 Frobenius 商和四个正权块；$\Psi_\pi$ 第一 lift 及单 $\pi$ Hermite 修正也已明确。原剩余式仍是带权旧单位商的整体，统一 $\delta_p(17)$ 在首位为零时消失，故没有转成单个基的非 Wieferich 门。
