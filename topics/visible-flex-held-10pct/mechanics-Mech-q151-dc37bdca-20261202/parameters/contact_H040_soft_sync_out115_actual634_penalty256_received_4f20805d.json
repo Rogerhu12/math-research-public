@@ -1,0 +1,78 @@
+{
+  "run": "47494052375",
+  "case": "contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256",
+  "source_sha": "742f67f0c388e9f28975c021c4f5cfa6ee6efbfe",
+  "manifest_path": "results/runs/47494052375/extension-1-contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256/run.json",
+  "manifest_sha256": "14a49bdb8891b13fc20828bef63d14a9c787004a4557702d10fa64739dace01f",
+  "manifest_bytes": 23612,
+  "source_publication": "127f30e5272f5d0e146a7e92a72c99c63d3cf0a3",
+  "artifact": {
+    "id": 15924977513,
+    "bytes": 5311940,
+    "zip_sha256": "6215c683006b907b5bbb7bd7009ae3a7eea7cfde3aa7527841844a36a1292e0f"
+  },
+  "members": [
+    {
+      "member": "penalty_summary.json",
+      "path": "results/runs/47494052375/extension-1-contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256/output/penalty_summary.json",
+      "bytes": 42690,
+      "sha256": "d4a4f0be5e99981930f8ee55018c84c79135691c18301ee0bcfc2481546d70e7"
+    },
+    {
+      "member": "field/terminal.json",
+      "path": "results/runs/47494052375/extension-1-contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256/output/field/terminal.json",
+      "bytes": 25561,
+      "sha256": "17476275534fdad79d51c7a2d052532052893048cb7d4acace9daf86f3afd766"
+    },
+    {
+      "member": "field/spectrum.json",
+      "path": "results/runs/47494052375/extension-1-contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256/output/field/spectrum.json",
+      "bytes": 34781,
+      "sha256": "e7bc74f924052f584d9a17b5e47661a5415af19b06a408db3837865cd657d19c"
+    },
+    {
+      "member": "field/progress.json",
+      "path": "results/runs/47494052375/extension-1-contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256/output/field/progress.json",
+      "bytes": 11320,
+      "sha256": "ef24f50c9972332d47ac6dfdb7774059e9d16a56dc4d33a31bd80c28cbb67bc5"
+    }
+  ],
+  "parent": {
+    "run": "47477744253",
+    "case": "contact-H040-soft-sync-out115-actual634-finer-fingers",
+    "source_sha": "e35bc67bb26103686eef9f94c2f23d02196c42f8",
+    "receipt_path": "results/runs/47477744253/extension-1-contact-H040-soft-sync-out115-actual634-finer-fingers/run.json",
+    "receipt_sha256": "bb1b8d10540d5fd961795b0af60f76da6a42c1fbab5d5c3227eb7f6eee6e1aaa",
+    "artifact_id": 15920002760,
+    "zip_bytes": 65872,
+    "zip_sha256": "6b572d8678fff9c718598674e55ff4f6f436c73d65d4c835acff2134b30bb2c5",
+    "producer_solver_step": "success",
+    "script_sha256": "1e61d923f7737cf0a6eab99108758cdc5559fd576efd179740d8bb7df0f90366",
+    "args": [
+      "--plan",
+      "{task}/parameters/contact_H040_soft_sync_out115_actual634_finer_pads_4f20805d.json",
+      "--plan-sha256",
+      "1d4f84cc3e20a9d625334b60f12d67b74ecb07ee70b90df35c205199bf729930",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--kernel-cache-mib",
+      "14000",
+      "--tile-rings",
+      "4",
+      "--minutes",
+      "270"
+    ]
+  },
+  "parent_terminal_path": "results/runs/47477744253/extension-1-contact-H040-soft-sync-out115-actual634-finer-fingers/output/field/terminal.json",
+  "parent_terminal_sha256": "879d59fa1acffe22aa28f38f2de77b2181313dd5263792fff7365360a466a668",
+  "parent_manifest_original_bytes_source": "9087a7895c6a802e7f6214eeb4b2280f1fe4e146",
+  "parent_manifest_bytes": 4857,
+  "allowed_dimension": 634,
+  "springs": 2,
+  "index": 23,
+  "theta_deg": 115
+}
