@@ -44,6 +44,7 @@ class Source:
         def left(x,u):return conv*self.wide.raw(self.cut_s+self.L*x,u)
         def right(x,u):return conv*cap_six(self.S,self.h,self.H,self.cut+(1.-x)*self.L/self.S,u)
         self.left,self.right=left,right
+        self.minimum_jac=float("inf")
         self.ctl=yaw.reg.mat.Material(left,right,.18,lock=.001,stop=.0017,ramp=.0017)
         alpha=np.arange(257)*TAU/257
         def height(W):
@@ -61,7 +62,9 @@ class Source:
         if inside.any():
             ids=np.flatnonzero(inside)
             for k in range(0,len(ids),480):
-                ix=ids[k:k+480];w,b,_=self.ctl.labels(x[ix],u[ix])
+                ix=ids[k:k+480];w,b,report=self.ctl.labels(x[ix],u[ix])
+                self.minimum_jac=min(self.minimum_jac,report["minimum_material_jacobian"])
+                if self.minimum_jac<=0:raise ArithmeticError("Initial-wide material chart reverses")
                 V,info=self.orbit.evaluate(w[0],b[0]);W[:,ix]=yaw.compose(V,w,b)
         return W
 
