@@ -39,13 +39,15 @@ R88 还使任意模数、任意奇 $p$ 群商中的非零原二次方向（包�
 R1–R7 已证明原增广类的全深重建、同步最优见证、全奇研究素数的等价量词及真实分数矩与密度公式；R8–R13 已证明实际 CM 范数的全部好素赋值、移动分母及其外部 Kummer 读数与原混合坐标的区别。各独立证明、范围和已推提交号均在 [results](results.md)，不重复旧结论。
 
 - [R14](results/R14-four-fixed-germs-for-the-original-two-weight-determinant.md)以四个固定真germ的$t^p,t^{2p+1}$系数恢复同一个原$W_p\bmod p^4$；支付$H=tB/T$在所需jet中唯一负阶项$\lambda t^{p+1}/p$及全部主极点，首列直接引用旧R3。原低赋值的无限素数仍待证明。8df5c52097567b4ae8993963f03f23c291e0099d。
-- [R15](results/R15-original-fourier-sectors-and-the-exact-219-projection.md)：同一真尖点的两原Gauss向量精确落在137²/73²的不同分母部分；219行在同一原mark以3/2倍纯3分母投影重建，完整W不变，卷积非消失仍缺。
-  
+- [R15](results/R15-original-fourier-sectors-and-the-exact-219-projection.md)：同一真尖点的两原Gauss向量精确落在137²/73²的不同分母部分；219行在同一原mark以3/2倍纯3分母投影重建，完整W不变，卷积非消失仍缺。55c07fb619da2bd041dae8e7ccb4436f815b7d06。
+
+- [R16](results/R16-global-integral-operators-for-the-original-two-weight-determinant.md)：真正全局整算子δ、K保留原W的全深赋值；原一位D是固定有理单位κ⁴/4倍的同一超奇异mark上经典整尖形式k的模p值，无∞p非零。
+
 #85 R3 ground Fitting、R4真MW高度，以及#86 R7/R8原CM/Hecke对象、R10固定S单位消去、R11精确整数乘积均复用。我们独立得到的同一R11重排不重复登记。仍缺移动原乘积的跨研究素数非消失；其固定数域不使所有移动值成为同一固定Kummer元素。
 
 ## 同步、规则与环境
 
-最近两库 actual pull 的规则核读提交为公开8eeacc46a5722bc5ffa0d4140f1f83c777e5006c、私有29c8af16dd8656bd98ab06f8ba46a63080d86884。规则 blobs：公根 b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714，均未变。继续至少每小时实际 pull；每次核规则diff，非快进立即 rebase/push，不 force。API 检查不冒充 actual pull。
+最近两库 actual pull 的规则核读提交为公开8eeacc46a5722bc5ffa0d4140f1f83c777e5006c、私有65e8a142dae2940c8f87fd6498e7b0ec3daecad1。规则 blobs：公根 b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714，均未变。继续至少每小时实际 pull；每次核规则diff，非快进立即 rebase/push，不 force。API 检查不冒充 actual pull。
 
 执行端曾断连、清空临时缓存及磁盘满；08:04确认旧副本无独有内容后，仅重建本会公库可再生副本，部分克隆并actual pull成功，随后08:10再次遇磁盘写入失败；本会部分副本在 /workspace/scratch/93e06dda4ee1/Astra-ShaPair-93e06dda-20261205/repos。可用时一律原生git，非快进立即rebase；不可用时按根8/17仅用小文本API、检查新父提交且force=false。详细中断记录见log，凭据只在命令行临时环境。
 

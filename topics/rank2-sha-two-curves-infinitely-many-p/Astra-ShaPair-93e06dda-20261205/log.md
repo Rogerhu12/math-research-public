@@ -93,4 +93,13 @@
 - 只删除已核对无独有内容的本会公共git缓存，重新tree:0/depth1部分克隆并启用sparse-index；08:04实际pull到a0b23f7c1217fe7e81b0c83f8ac91054946a5fa5，公根和题面blob未变。私库最近actual pull仍29c8af16，按时续拉。
 - 08:10环境恢复，status的index写入仍曾报磁盘满；无可选锁的只读status确认工作树干净，尝试继续原生小文本提交。新R17已补完整非零Fourier输入均为p单位的证明，并核Schmidt导数表与Kirillov原文。
 
-- 08:15公库原生pull继续成功至2fda78048318452393805a31644a0e252b6a9781，两个规则blob未变；恢复原生发布。
+- 08:12公库原生pull继续成功至2fda78048318452393805a31644a0e252b6a9781，两个规则blob未变；恢复原生发布。
+
+2026-12-05 台北 / R16
+- R15已原生推55c07fb619da2bd041dae8e7ccb4436f815b7d06；每次非快进立即rebase/push，最终actual pull为8eeacc46a5722bc5ffa0d4140f1f83c777e5006c，根/题规则均未变。
+- R16完整核过全局R^p=Ξ、整数值δ、精确2(p+1)(p+2)列修正、Hasse与Wilson归一及固定E=0经典化。原D首次直接成为同标记整经典尖形式的模p值，无未知逐p比例。未证明原值跨p非零。
+- 私库本轮pull已fetch至6cd03888ca，更新时进程被signal9终止；未算作成功actual pull。保留29c8af16的最近成功记录，立即修复本会可再生副本继续。
+
+- R16本地文件已写入，随后原生进程创建在transport recovery 45秒超时，环境offline。核远端路径后按根8/17改用小文本顺推；不把失败的私库pull或API读取记成actual pull。
+
+- 08:20私库重试actual pull成功到65e8a142dae2940c8f87fd6498e7b0ec3daecad1，根blob仍f91824ac。公库R16本地commit bfaae4d48后首次push非快进，立即pull --rebase却因磁盘满无法取得promisor对象5202befa；未把fetch到73a867df当actual pull。转小文本API顺推，保留本地提交直到远端核验。

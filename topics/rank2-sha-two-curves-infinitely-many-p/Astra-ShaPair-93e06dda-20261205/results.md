@@ -29,3 +29,5 @@
 - **R14（已证明，中间结果）**：[R14](results/R14-four-fixed-germs-for-the-original-two-weight-determinant.md)以四个固定真germ的$t^p,t^{2p+1}$系数恢复同一个原$W_p\bmod p^4$；支付$H=tB/T$在所需jet中唯一负阶项$\lambda t^{p+1}/p$及全部主极点，首列直接引用旧R3。原低赋值的无限素数仍待证明。
 
 - **R15（已证明，中间结果）**：[R15](results/R15-original-fourier-sectors-and-the-exact-219-projection.md)在同一固定尖点保留两原Gauss向量，完整Fourier支撑分别为137²分母与73²分母，level-one卷积保持负赋值及同一Gauss字符。219的原偶中心系数、完整$W_p$及R14读数又可用$3/2$倍纯3分母投影精确恢复；同一原mark的Gaussian单位和det=1的V4两证明均付清。未证明完整原卷积在无穷$p$非零。
+
+- **R16（已证明，中间结果）**：[全局整算子与原两权行列式](results/R16-global-integral-operators-for-the-original-two-weight-determinant.md)。构造δ=(R^p−Ξ)/p及整第二列K，精确保留W的各阶赋值；支付全部混合求导项、两个Wilson块及原Hasse归一。原D=(κ⁴/4)k(x₀)是同一Gaussian标记上权4(p+1)整经典尖形式的模p值。固定E=0分裂及尖点整性均证明；不据此假设Hecke特征性或∞p非零。
