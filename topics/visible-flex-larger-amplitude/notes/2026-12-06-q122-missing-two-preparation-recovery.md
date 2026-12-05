@@ -1,0 +1,11 @@
+# q122 missing-two source preparation
+
+Only `notes/2026-11-13-strong-anchor-missing-two-source-prepare-r1.json` is retired. It was a completed source-only transform, with no response executed. Its compact 27,597 bytes have blob `097423e5a69acd0876bde98a39708fd02de2b053` and SHA-256 `a94eb9611ba33ad8c83e91bd703242af382a0623fab0b90ef5262e15c1aeeb46`.
+
+The original 30,629 bytes at revision `60321451c058c6a51da58c37ae5ec6f2d1145f74`, at the same path, have blob `10f642663400f2d117deeabb1880be08f9aa53b8` and SHA-256 `6e9ce4d3b15f0c0824ae5c199228c946eed7f052ecae6062f2a1549a4f402ac0`.
+
+[The complete replay](https://github.com/Rogerhu12/math-research-public/blob/191b378b39e21cb2a42c5e5008ee7855351593a1/.github/workflows/larger-199e704e-missing-two-replay.yml) fixes the historical revision, all source/input identities, original absolute working directory, Python environment and exact producer argv. [Run 47582917578](https://github.com/Rogerhu12/math-research-public/actions/runs/47582917578), job 145871270450, succeeded. It checked ten source hashes and every size/hash of twelve original arrays, totaling 20,338,662 bytes. Their complete independent recovery list is in the original 50,013-byte completed-six packet, SHA-256 `2e848e2b59507a4bec44546a4916fb54e461b59713c0b37a968313669dc97f30`. The transformed source has 22,897 bytes and SHA-256 `dd26ef8749f5988241d2ef00905ebf347f0701868772fd74b5e1a947ffae560f`.
+
+The run compared the reproduced original report byte for byte and then checked its compact form using Python JSON separators `(',', ':')` and one LF. Artifact 15959830193 contains the replay receipt and both derived reports; its ZIP has 18,018 bytes and SHA-256 `a56dac4b127aa297657d54eda7d0ae3469c709e3147bd3f6ddd8ef9d0b719efd`. Artifact retention does not replace the pinned source/input recovery.
+
+The original wait4 exit was zero. The preparation manifest inventories historical bytes. The production plan and actual metadata command read the completed-six packet and their own checkpoint/raw/tail, with no preparation-report input. Retention registers do not designate this report as a canonical recovery input. The failed earlier eight-column run, six recovered columns, all independent inputs, sources and later response keep their own status.
