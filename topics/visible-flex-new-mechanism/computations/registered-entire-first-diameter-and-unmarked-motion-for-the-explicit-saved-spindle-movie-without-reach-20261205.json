@@ -1,0 +1,19 @@
+{
+  "source_script": "scripts/r939_certify_the_first_full_spindle_movie_diameter_directly_from_its_saved_cartesian_fourier_and_polar_coefficients.py",
+  "source_git_blob": "a56b56854340bfee3cabd69247894bbba7dc913b",
+  "dependency_blobs": {
+    "scripts/r939_enclose_the_unregistered_diameter_and_the_same_endpoint_spindle_displacements_without_a_prior_normal_tube.py": "0a3a6b2ebca93e128c8aef950dc74a0c69218d70"
+  },
+  "source_run": 47494659686,
+  "artifact": 15922350606,
+  "zip_sha256": "86e2f2a1b2fecd9753ddb1069eca715d50587bd906099821aa185522f4fca24e",
+  "summary_sha256": "b4168ba65d817fee31b8c3bc5f3e5c57caf465bb61597c1cf42ad71e7808ca06",
+  "proof": {
+    "nang": 144,
+    "nr": 24,
+    "cap_na": 96,
+    "nq": 26,
+    "net": 16
+  },
+  "scope": "Prove the entire spatial endpoint bounds for the new single explicit C2 interpolant using its exact binary free parameters. Radial Bernstein convex hulls, integer trigonometric support queries and the analytic caps include all unsampled points, independently of any reach premise."
+}
