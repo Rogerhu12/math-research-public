@@ -2,6 +2,7 @@
 
 ## 新增结论
 
+- [Five whole-arm and material-coordinate changes on the restored true polar sphere](notes/2026-12-05-47489669550-restoring-the-true-polar-arclength-and-moving-both-arms-clears-the-sampled-normal-balls-on-three-whole-sphere-grids.md). All three sampled 0.743 ball tests clear in both signs. The independent relative Gram error is 0.220198. The conditional diameter and two displacements use the corrected hard-cap arclength. The intervening [failed donor check](notes/2026-12-05-47488928572-the-uninitialized-material-pole-breaks-the-common-cap-reference-before-any-whole-arm-or-label-displacement.md) records the uninitialized reference separately.
 - [Transported true rim jets, bounded turns, and five positive meridian clocks](results/R939-transporting-the-true-rim-jets-and-bounding-the-planar-turn-reduces-five-physical-curvature-peaks-while-equal-meridian-length-alone-increases-the-full-strain.md) The bounded-turn bodies reduce the five held curvature peaks to 4.99–7.96. A separate equal-length construction lowers the central squared-speed ratio to 1.095 but increases the full metric error.
 
 - [Five true quarter-shifted waists and counterrotated polar joins](results/R939-five-true-quarter-shifted-waists-and-counterrotated-polar-joins-close-their-rims-but-the-physical-curvature-and-common-tensor-fail.md) Both angular phase laws recover all six hard traces. The independent common-tensor errors are 2.2790 and 1.3782, and the true shoulder collar still has large curvature.
