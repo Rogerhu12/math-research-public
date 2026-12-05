@@ -97,6 +97,16 @@ For completeness, the exact difference matrix in this orthonormal frame is
 ```
 The angular metric remains identically `a²` before the residual is made small.
 
+There is a sharper exact two-variable test. Put `A=2T·w+|w|²` and `B=e·w`. The two eigenvalues of the displayed difference matrix give
+```
+relative metric error = (|A|+sqrt(A²+4B²))/2.                   (9a)
+```
+For every `ε>0`, error at most `ε` is equivalent to
+```
+B²+ε|A| ≤ ε².                                                (9b)
+```
+To verify the equivalence, (9b) first implies `|A|≤ε`, so the right side of `sqrt(A²+4B²)≤2ε−|A|` is nonnegative; squaring yields precisely (9b). This exact test can be much less restrictive than (9). For example, if `w` is perpendicular to both `T` and `e`, the exact error is `|w|²`, not a first-order quantity. Thus a search should retain (9a) or (9b) on its actual complete fields instead of rejecting every state that fails the sufficient norm bound (11). The normal component is still part of the actual spatial derivatives and curvature budget.
+
 With ordinary, unnormalized angular integration the kernel of the periodic primitive is
 ```
 K(v)=(π−v)/(2π),              0<v<2π.
