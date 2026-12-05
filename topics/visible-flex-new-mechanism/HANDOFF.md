@@ -4,8 +4,8 @@
 
 ## 同步、授权与恢复
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 00:48:35 UTC / 0cd86504546d1dc21bfdd4173a42a14bf62df935**。
-私库最近实际终端 pull 为 **2026-12-05 00:48:35 UTC / 622f04e8c668a79e6ad6958dc347db243e132ff8**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-05 01:09:33 UTC / f390251db49ae5bac9b90902f1181917b4f080e8**。
+私库最近实际终端 pull 为 **2026-12-05 01:09:33 UTC / 89614165aba7c18a8b9e40459057ae36a4202e14**；QUEUE本会话/2026-12-02进行中。
 [Native80–81回执](notes/2026-12-05-native80-and-native81-actual-pulls-and-unchanged-rules.md)6084af13/b5cb49e1。Native81 attempt31/J145472853783：公开/私pull00:48:35，push00:48:37主6db5e5f1cb0adc076a1f9c050c2c8a17a9bc3e5e；三README同，QUEUE2bd05cdd本行同。art15905565332，完整hash见回执。
 **下一01:10，绝限01:48:35 UTC，rerun145472853783；保上两句自动接口。**
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714。每pull/NFF即查双README，变只读差异。禁force；NFF即真实pull--rebase重推。
