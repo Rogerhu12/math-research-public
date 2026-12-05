@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[47551435108整体时空系数Gram试验](notes/2026-12-05-47551435108-two-global-coefficient-gram-fits-recover-physical-spindle-updates-with-a-negligible-tangent-rank-remainder.md)用两个25阶模型的6个实解在同一初g下取两次物步，五网最大谱误.216234→.207748→.200253，真κ/两球仍1.848282/+.024026。取回3D后切向剩余仅1.10e−9；无需为该微余做法向补形。下一实际移动初物体并以真新I0联立，同时单独证明初径及极距。
+
 [47550666230两完整螺旋极帽](notes/2026-12-05-47550666230-four-helical-spindle-cap-motions-preserve-the-exact-open-disk-metric-and-three-whole-surface-updates-reduce-the-measured-error.md)，原初物体/原g及两极保持。最后一对上下p/S=−.115/−.105的真开盘全时曲率≤1.31960/1.34965；三次自由物步以后五网最大谱误.216235、κ1.848283、.716异向球+.024149，完整共同g尚未达到。下一统一系数Gram锥读取全部站与三维恢复误差。
 
 [47549407570的两真扩大球帽](notes/2026-12-05-47549407570-two-larger-exact-spindle-disks-meet-the-new-initial-diameter-budget-but-their-connecting-sleeves-bend-too-sharply.md)在新初体的两个完整材帽上精确同g，初D仍<7.15645、两极同末位移保留。4新实体中选(.68,.70)，两次真步把五网最大相对谱误.321967降至.313560，最大κ4.86694、两球+.10606。自由接带仍失败；下个全族可改变两侧第二基本形式的混项。
