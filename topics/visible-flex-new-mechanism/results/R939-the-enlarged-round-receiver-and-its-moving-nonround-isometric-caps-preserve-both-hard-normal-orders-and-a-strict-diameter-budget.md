@@ -59,3 +59,31 @@ There is also a direct allowance for locating the true material rim from a unifo
 The entire actual waist and two shoulders through $s=.485$ lie inside origin radius $1.76912$: the conormal starts vertically and $|T_s|\le .632$ gives horizontal radius at most $1.627+.632(.485)^2/2$ and $|z|\le .485$. Every upper cap is above $1.2304$, leaving more than $.7454>2r$ to the whole shoulder. The signed width $.36$ of the two original shoulders, the cap inequalities above and this gap give the full disjoint normal tube and ordered balls on the hard union. In each of the seven families its diameter at every time is at most $2\max(1.76912,H(t))\le3.592$. If the initial free bridge is also inside radius $1.779$, the terminal poles give a whole unmarked Hausdorff displacement at least $.017$ after any rigid registration. The true marked waist discrepancy remains greater than $1.087$. These conclusions concern the hard union and the specified conditional diameter of the free bridge. The complete meridian, full normal tube across the free region, and a common full first form are separate requirements. [True moving waist and shoulder estimates](R939-a-finite-trigonometric-waist-widens-through-a-complete-negative-shoulder-and-bending-polar-disks-with-a-strict-space-and-material-displacement.md)
 
 The seven-schedule integer certificate completed in [run 47505281345, job 145628047343](https://github.com/Rogerhu12/math-research-public/actions/runs/47505281345/job/145628047343). The 143,360 closed time-and-azimuth boxes and endpoint norm checks are independent of the numerical selection of a free bridge.
+
+## Thirteen moving receivers for the four shorter true shoulder cuts
+
+For each row, fix $S,\alpha$, interpolate $h$ linearly from $h_0$ to $1$ and $H$ from $H_0$ to $H_1$, and take the same complete material disk as in (1). The rows are different hard inputs. Within a row the induced spherical material metric is independent of time. The last three columns hold on the full expanded hard cap, including its rim, at **every real time**. The maximum norm of the expanded physical cap is at most $H_0$ initially and at most $H_1$ throughout the corresponding row.
+
+| $S$ | $\alpha$ | $h_0$ | $H_0$ | $H_1$ | Lower $X_z$ | Upper $|\eta|$ | Lower principal radius |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1.1 | 0.79 | 0.91 | 1.768 | 1.794 | 1.3356 | 0.8425 | 0.9077 |
+| 1.18 | 0.815 | 0.895 | 1.77 | 1.794 | 1.2843 | 0.8771 | 0.9306 |
+| 1.24 | 0.79 | 0.89 | 1.773 | 1.796 | 1.2904 | 0.8566 | 0.9767 |
+| 1.31 | 0.79 | 0.935 | 1.773 | 1.796 | 1.2782 | 0.8369 | 1.1399 |
+| 1.19 | 0.895 | 0.9 | 1.773 | 1.794 | 1.2056 | 0.9553 | 0.9117 |
+| 1.15 | 0.952 | 0.915 | 1.771 | 1.794 | 1.1678 | 1.003 | 0.8893 |
+| 1.415 | 0.712 | 0.945 | 1.771 | 1.795 | 1.3315 | 0.7539 | 1.2782 |
+| 1.395 | 0.681 | 0.875 | 1.771 | 1.795 | 1.3521 | 0.7566 | 1.1102 |
+| 1.46 | 0.744 | 0.965 | 1.772 | 1.796 | 1.2903 | 0.7768 | 1.3643 |
+| 1.49 | 0.723 | 0.944 | 1.771 | 1.796 | 1.2995 | 0.766 | 1.3406 |
+| 1.52 | 0.765 | 0.967 | 1.772 | 1.795 | 1.2497 | 0.7969 | 1.4223 |
+| 1.47 | 0.831 | 0.955 | 1.772 | 1.795 | 1.1835 | 0.8698 | 1.3244 |
+| 1.325 | 0.858 | 0.935 | 1.772 | 1.795 | 1.1989 | 0.9058 | 1.1288 |
+
+For each of 128 closed time intervals and 160 azimuth intervals per family, bound the material-rim center height exactly as in the seven-family calculation above. For the bisection bound $\bar\eta$ on each cell the program additionally checks $D(\bar\eta)>0$ and $S d(\bar\eta)>r h$. Thus all $A_{w,\eta}>0$ and $D_w>0$ on that symmetric strip for $-r\le w\le r$. The comparison at fixed first coordinate and the two supporting-plane inequalities from (1) apply. The size bound takes the larger of the two endpoint bounds, with the independent singleton time $t=0$ supplying the initial size. The estimates use the exact decimal schedule endpoints as rational numbers.
+
+The sampled height cuts also retain a positive physical neighborhood in the true-data counterpart. Here $\tan\alpha<1.41$, $d> .57$, $h\ge.875$ and $b\le1.52$. The rim formulas above give $|\eta'|,|\psi'|<1.41$, $|\eta''|<4.22$ and $|\psi''|<7.02$. Since $0<D\le b$, $|D'|\le b+r/(2d)<1.84$ and $|D''|\le b+r/d+r/(4d^3)<2.65$, the magnitude of the second $u$ derivative of $D(\eta)\cos(\psi/h)$ is below 45. Its minimum on 1024 equally spaced original material angles differs from the true minimum by at most $(45/2)(\pi/1024)^2<.000213$. The shoulder estimate $.175\pi/1024<.00054$ holds on each of the shorter true shoulders. The cuts at $+.006$ and $-.0048$ leave room for the $.00255$ restoration on their respective hard sides. A finite approximation to the true shoulder still requires its own trace error to apply these margins to that particular represented surface.
+
+For each of the cuts $s=.045,.12,.205,.29$ even the shoulder retained through a further $.09$ satisfies $z\le .38$. The smallest hard separation exceeds $1.1678-.38=.7878>2r$. The two opposite shoulders have the previously proved true normal tube and lie inside the origin ball of radius $1.76912$. Consequently the true hard union and its reflected counterpart have both ordered rolling balls of radius $.36$ and diameter at most $3.592$ for the whole motion. If the complete initial free bridge lies inside radius $1.779$, the terminal poles imply unmarked Hausdorff displacement at least $.015$. The waist retains its previously proved marked discrepancy greater than $1.087$. Each of these conclusions explicitly leaves the shape and fundamental form of the free bridge to be determined.
+
+The new [dyadic verifier](../scripts/r939_enclose_all_thirteen_new_isometric_polar_disk_schedules_and_their_moving_outer_and_inner_centers_over_the_entire_time_interval.mjs) ran in [47509271407, job 145640549130](https://github.com/Rogerhu12/math-research-public/actions/runs/47509271407/job/145640549130). Its source was `1982adca0ba7bab6c6f812c7bc591cfda1e80008`, its fixed-point arithmetic source was `2b4f4c11cf715dbaacc0ad0adbbf85e2d06f9ebf`, and the thirteen-line output SHA-256 was `7c35986f33753114718e7d723d0663929ddf6241291b7bb83edeae4ba56583d7`. All thirteen rows returned enclosures across the 266,240 closed time-and-azimuth boxes.
