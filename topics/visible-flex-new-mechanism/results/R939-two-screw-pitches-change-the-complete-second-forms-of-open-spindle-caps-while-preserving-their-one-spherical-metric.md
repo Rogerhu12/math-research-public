@@ -61,28 +61,16 @@ The left side is convex for \(H>0\). It suffices, and for a rectangular paramete
 
 The discriminant simplification and its use for the wide moving cap were supplied by the parallel cap construction. The endpoint test in \(H\) follows from the convex sublevel above. The previously archived finite-interval estimates remain sufficient bounds for their original five-layout experiment.
 
-## The sharp extremal latitude and a closed whole-disk rolling bound
-
-**已证明。** For one actual cap write $d=\cos^2x$, $H=h^2$, $l=p/S$, and $J(d)=H d^2+(1-H)d-l^2$. The positive axial branch requires $J>0$. On that branch $J'>0$: for $l\ne0$ the positive root of the convex quadratic is greater than its minimum location, and for $l=0$ the same holds directly on its positive branch in $d>0$. The trace numerator in the preceding section equals $J'$. Therefore
-\[
- S^2\bigl(|\kappa_{\rm large}|-|\kappa_{\rm small}|\bigr)^2
- =\frac{(J')^2-4H J}{HJ}
- =\frac{(1-H)^2+4H l^2}{HJ(d)}.
-\]
-The two curvature magnitudes have constant product $S^{-2}$. Their larger magnitude consequently attains its maximum at the smallest $d$ in the retained disk. If the disk is centered at signed latitude $x_c$ and has material angular radius $a$, then $d_{\min}=\cos^2(|x_c|+a)$ when $|x_c|+a<\pi/2$. A disk reaching the chart axis has $d_{\min}=0$ and must be analyzed on a regular chart separately.
-
-For $B\ge S^{-1}$ set $C=SB-1/(SB)$. At fixed $h$ the exact closed curvature window on the regular disk is
+Solving the endpoint inequality explicitly for the squared pitch gives the admissible window
 \[
  l^2\le
  \frac{C^2 H d_{\min}[1-H(1-d_{\min})]-(1-H)^2}{H(C^2+4)} .
 \]
-On a box in $H$ and $l$, use the largest $l^2$ and the smallest eligible $d$. At that $d$, the sublevel inequality is
-\[
- H[1+C^2 d(1-d)]+H^{-1}+(4+C^2)l^2-2-C^2d\le0.
-\]
-It is convex in $H>0$, so both endpoints suffice. Regularity and the angular sheet condition are separate requirements.
+The right side must be nonnegative, with the regularity and angular chart conditions as above.
 
-There is also a direct two-signed rolling test throughout the cap, useful when the intrinsic disk is small enough. Suppose its geodesic diameter is $D_g$, $B D_g\le\pi$, and $rB\le1/\sqrt2$. Join any two cap points by a minimizing unit-speed geodesic of length $L\le D_g$ inside the disk. A spherical disk of angular radius $a<\pi/2$ has this property with $D_g=2Sa$. Write $T$ for the spatial tangent and $D=\int_0^L T$. Its turning bound is $|T'|\le B$, so
+## A two-sided rolling bound on the whole intrinsic disk
+
+**已证明。** There is also a direct two-signed rolling test throughout the cap, useful when the intrinsic disk is small enough. Suppose its geodesic diameter is $D_g$, $B D_g\le\pi$, and $rB\le1/\sqrt2$. Join any two cap points by a minimizing unit-speed geodesic of length $L\le D_g$ inside the disk. A spherical disk of angular radius $a<\pi/2$ has this property with $D_g=2Sa$. Write $T$ for the spatial tangent and $D=\int_0^L T$. Its turning bound is $|T'|\le B$, so
 \[
  |D|^2\ge\int_0^L\!\int_0^L\cos(B|s-u|)\,ds\,du
        =\frac{2(1-\cos(BL))}{B^2}.
