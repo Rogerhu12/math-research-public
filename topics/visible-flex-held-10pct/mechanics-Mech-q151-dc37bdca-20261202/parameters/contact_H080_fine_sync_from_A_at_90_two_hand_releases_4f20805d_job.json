@@ -1,0 +1,32 @@
+{
+  "name": "contact-H080-soft-sync-actual-90-from-A-two-releases-634-source",
+  "script": "contact_H080_two_releases_from_own_fine_first_return_fields_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
+    "--registration-sha256",
+    "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H080_soft_sync_206_actual_first_return_4f20805d.json",
+    "--resume-sha256",
+    "bfb4f36bce0676c6945c9fb1c3f99634f0d7fbe98868b08a7f4e1ff6983b099a",
+    "--release-plan",
+    "{task}/parameters/contact_H080_fine_sync_from_A_at_90_two_hand_releases_4f20805d.json",
+    "--release-plan-sha256",
+    "d54afbd5b765c8b7bf3cb2f31a2c3fdc5ea10535753ab7ca5ba47a9b72d44d5a"
+  ]
+}
