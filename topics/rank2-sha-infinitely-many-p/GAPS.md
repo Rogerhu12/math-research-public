@@ -144,3 +144,10 @@ R1134 的 $uJ$ 与 $uJ^2$ 模型具有相同全部循环点格、共同 cyclic c
 [真正固定二曲线](notes/2026-12-05-a-rank-two-quadratic-pair-with-complementary-primitive-poles.md) 为 $y^2=x^3+1680$ 与 $y^2=x^3+210000$，均秩二，实际CM导子同为 $(315)$。原数据、留数下降、无imprimitive残留和同一未分歧整环的 Mellin 同步均根核；所有split $K$ 的两whole群同时坏，都迫两个共轭半极包四阶零，不损失到需5分裂的素数子集。两嵌入的估值最小保持原双行，5惰时各半包单独等距。相对于同导子全包，节点半密度精确节省 $12\log2\,s(s-1)+O(s^{3/2})$，尚未给正的全部预算。
 
 同文的实际有理双行 $d_{a,k}(n)$ 在真同坏时有 $v_p d_{a,k}(h)\ge11-a-k$，无条件基线 $7-a-k$；共同周期的四阶首项共线产生额外一位。加/减包最近极分别在Norm1、Norm13，每个大 $n$ 的 $d_{1,3}(n),d_{2,3}(n)$ 至少一个非零，有全谱两侧界。继续把这两原行与指定共同minor接合，不能将移动 $n=h$ 的非零本身当已证明无穷成功。
+
+
+## 新固定窗与秩零薄源的准确剩余成本
+
+[同一非零边框](notes/2026-12-05-one-common-nonzero-border-for-a-window-of-actual-bad-primes.md) 已把所有 tagged 真坏素数的一位放进同一个非零有理 determinant；因此“没有共同非零数”不再是此构造的缺口。但标签成本 $10(s-1)\log n_0+O(s)$ 明确存在，尚无净预算。
+
+[秩零分母](notes/2026-12-05-a-rank-zero-denominator-and-a-sparse-euler-product-for-e17.md) 的 exact Euler 比保原 $\kappa$ 阈值及所有 $lh$ 的四位，principal 分母在非异常普通素数确为单位；其薄节点额外节省 $6s^2\log\log s$。缺口是**其它 tame 分支 rank0 导数分子造成的真实 denominator**。逐项商、additive有理函数比、multiplicative测度逆不能混淆；必须在上述同一非零 Hankel 或实际两源块矩阵上付整格与高度。粗略逐项清分母可能远超现有 arch 收益，尚未建立可用上界。
