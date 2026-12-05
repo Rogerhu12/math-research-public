@@ -234,3 +234,9 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 2026-12-05 [47536563077](notes/2026-12-05-47536563077-three-interior-strip-corrections-improve-the-transverse-returns-and-a-finite-physical-step-lowers-the-two-held-spindle-errors.md)：三步整条带有号矩、一个真物形步；两盲网 .184948/.185441，曲率/全管/共同g仍缺。
 
 2026-12-05 [47537500370](notes/2026-12-05-47537500370-one-periodic-rotation-field-sharply-reduces-the-two-cap-position-gaps-while-the-physical-metric-and-tube-still-fail.md)：真实全域旋向5步、上帽差最大.11312，真物形只取1/128，两独网完整误差.18496/.18527。
+
+### 2026-12-05 15:49 UTC — root / Astra-new-mechanism-4fe8b2c7-20261202
+- Native115两库15:24:48真pull/README原pin；Native116已发，私QUEUE本会话进行中。共享403已恢复，科学持续。
+- 475349一原全LP通过200976行；475367/371/376原生partial独核只推进新约束，最后9649/8813行仍失败；475381证小系数丢弃不能解释，0新solve、不放宽2e−8门。[完整续记](notes/2026-12-05-47537108577-and-47537676438-independent-partial-checks-add-new-rows-but-do-not-complete-the-two-full-spectral-models.md)。
+- 根完整复核单向finiteκ/球/SOC和固定标记Hopf至多二类；旧rank≤1二形定理已定位R940B11，不重发。实际物形/全局三坐标势与两材接口继续。
+- cap原片全cover与真实肩/腰已过，发现48width片精确C²差后清理共享有理jet，最终同图整初管定理待读；全族、共同g、精化及完整mesh未完成。
