@@ -1,0 +1,338 @@
+{
+  "parent_directory": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
+  "files": [
+    {
+      "commit": "56d06792d56a6050c0f18bf9e5ffc207aca7ccd9",
+      "path": "parameters/contact_H060_soft_sync_natural_A_actual10_unfinished15_resume_4f20805d.json",
+      "bytes": 2594,
+      "sha256": "5888d262cf0b778c710bf8c9e09857d3e100bb43e46feb502ca48fbc1db2d33d",
+      "blob": "35f8fc5114d666f2613d096d8201d63c7d6de2ae"
+    },
+    {
+      "commit": "56d06792d56a6050c0f18bf9e5ffc207aca7ccd9",
+      "path": "parameters/contact_H060_soft_sync_natural_A_actual10_unfinished15_4f20805d_job.json",
+      "bytes": 813,
+      "sha256": "d0374accb28707773a374960c6c1c149e419151e7895f97e5164c43f9b64a828",
+      "blob": "986f75e7267d290bc65d1bee08995e95a1fb05cd"
+    },
+    {
+      "commit": "56d06792d56a6050c0f18bf9e5ffc207aca7ccd9",
+      "path": "scripts/receive_contact_H060_soft_sync_natural_A_actual10_unfinished15_4f20805d.mjs",
+      "bytes": 4222,
+      "sha256": "1f9d26a1a9f55525696b5594c334215cabc71a4f56b566cc978ed4dae8b2915f",
+      "blob": "65fb37d4996c5d15f70b48d4f2bb9d8285b7fabf"
+    },
+    {
+      "commit": "56d06792d56a6050c0f18bf9e5ffc207aca7ccd9",
+      "path": "results/contact_H060_soft_sync_natural_A_actual10_unfinished15_4f20805d.json",
+      "bytes": 35971,
+      "sha256": "4bc64030f951f81b48a035f10a4272e2da2ee05698f479fb2ce6c202a9b3bf0d",
+      "blob": "e028091e4d6755db86fc69648314fd6e3e974491"
+    },
+    {
+      "commit": "37226526382442ee02966fde35675f450a4635cd",
+      "path": "scripts/contact_H020_fixed_270_H040_soft_115_same_fine_penalty_4f20805d.py",
+      "bytes": 20389,
+      "sha256": "d020b2ac4791a861b3d2d7a1062df9f7459c3ff76cd61dc93dfe48dfc2451b52",
+      "blob": "a8495d267708d4bf1a3d661be57733c0fd5010b9"
+    },
+    {
+      "commit": "37226526382442ee02966fde35675f450a4635cd",
+      "path": "parameters/contact_H020_fixed_sync_270_actual632_measured_penalty256_4f20805d.json",
+      "bytes": 8231,
+      "sha256": "880b7cd5da6b6da98116e1bb80d400d330a4714bf3cc3f34574290e4430e7bfa",
+      "blob": "cc1de454bcec270fed45c8f77b8709d076829feb"
+    },
+    {
+      "commit": "37226526382442ee02966fde35675f450a4635cd",
+      "path": "parameters/contact_H040_soft_sync_115_actual634_measured_penalty256_4f20805d.json",
+      "bytes": 8222,
+      "sha256": "a04a06fb2ca66b1b5aa0889c5c49c0dd521437a8bac78788f0c1d4c15200d524",
+      "blob": "fc5aadff7b595ada5e644de7feb2d358bdc4a4df"
+    },
+    {
+      "commit": "37226526382442ee02966fde35675f450a4635cd",
+      "path": "parameters/contact_H040_soft_sync_115_actual634_measured_penalty256_4f20805d_job.json",
+      "bytes": 585,
+      "sha256": "5d63c5a97ff2ea3f86c75cd2a8296d2f8fe93783e36b469392d31aa157ab550d",
+      "blob": "bf1d52f126a9e1715d1ef72ab52b12b155ee907c"
+    },
+    {
+      "commit": "18d9fe5abd84ab7cbfdf1a8a8e1c950c02a7bd76",
+      "path": "parameters/contact_H020_soft_sync65_actual_38_quadrature_weights_4f20805d.json",
+      "bytes": 22369,
+      "sha256": "b8fbba6b72717219a13316a697a147dad7e2dd1b6540aa133085919251dcc7ea",
+      "blob": "a0237b6cddee7e7a16140ba30a433a129c9794eb"
+    },
+    {
+      "commit": "18d9fe5abd84ab7cbfdf1a8a8e1c950c02a7bd76",
+      "path": "parameters/contact_H040_fixed_sync_return105_actual632_penalty256_38_original_weights_4f20805d_job.json",
+      "bytes": 818,
+      "sha256": "625780afb09bf1d6b92838e9341778c0ae477d78ab6140095a080126960e2682",
+      "blob": "7c216b787333007813bbe94cbf05f095df6102f8"
+    },
+    {
+      "commit": "18d9fe5abd84ab7cbfdf1a8a8e1c950c02a7bd76",
+      "path": "parameters/contact_H020_fixed_sync_out270_actual632_penalty256_38_original_weights_4f20805d_job.json",
+      "bytes": 804,
+      "sha256": "6c68cddadc7fb3faad87985f36b04be3fe5016a7bd03dba091a9eea98bbe4361",
+      "blob": "e5b7a1c414c415e42b4fe5d9801a69f7c5f419ca"
+    },
+    {
+      "commit": "a7c9206ee1c35df8c0971683e24883fa6c48657c",
+      "path": "parameters/contact_H060_sync_return90_polar_release_halfturn_readback_4f20805d.json",
+      "bytes": 8698,
+      "sha256": "9366ab01806f13a1e772f0b38c885b59e203346678b80ade3299fa05bf726b5a",
+      "blob": "c516cadef595847370ed1875aed23e6e06cad9a5"
+    },
+    {
+      "commit": "a7c9206ee1c35df8c0971683e24883fa6c48657c",
+      "path": "parameters/contact_H060_sync_return90_polar_release_halfturn_readback_4f20805d_job.json",
+      "bytes": 561,
+      "sha256": "ea5994703bf0aabe7abd34e96864ac1087af1d1251b9ca5751c7a208e852a478",
+      "blob": "afba9068e6f6d4aa70780d4bd4466f2038948702"
+    },
+    {
+      "commit": "a7c9206ee1c35df8c0971683e24883fa6c48657c",
+      "path": "scripts/contact_H060_sync_return90_polar_release_halfturn_readback_4f20805d.py",
+      "bytes": 22124,
+      "sha256": "158f74891ac035cf039b2e78b8024ed674df68bf9483ec05f1ae03515690cb25",
+      "blob": "38960bbd08ff45380b28718b443880a35296c031"
+    },
+    {
+      "commit": "7450186ffcfd64aacad6a006e9cd490dba4dacaa",
+      "path": "scripts/receive_contact_H020_fixed_90_and_sync270_H040_soft_sync115_actual_4f20805d.mjs",
+      "bytes": 5479,
+      "sha256": "3d59b1425b1a758a7a501d25ff1ae0705aecc8cb0969a93ce5c642e88cc546f9",
+      "blob": "31cf53a6c380a2ac1b83eba6cb00f743ce4a4f0b"
+    },
+    {
+      "commit": "7450186ffcfd64aacad6a006e9cd490dba4dacaa",
+      "path": "parameters/contact_H020_fixed_90_and_sync270_H040_soft_sync115_actual_4f20805d_sources.json",
+      "bytes": 4245,
+      "sha256": "1acc20d99c558dc2149e8e7b2f19a256e9e83bd01729a695e8533f40aff9be06",
+      "blob": "d453a4e66f83b4dd07dc21b786d80688694992e5"
+    },
+    {
+      "commit": "7450186ffcfd64aacad6a006e9cd490dba4dacaa",
+      "path": "results/contact_H020_fixed_90_and_sync270_H040_soft_sync115_actual_4f20805d.json",
+      "bytes": 47423,
+      "sha256": "a20e74e206ca56e6e157e6420360e97c84bd5713cfd51673b5065116e4f487f4",
+      "blob": "42b99754e33e06a8d78bb94e0b9694d963419762"
+    },
+    {
+      "commit": "5114b1c7d3b12a4b5f302f8e0c9de93d08e7fbec",
+      "path": "parameters/contact_H020_soft_sync65_fine_pads_penalty256_actual_4f20805d.json",
+      "bytes": 1810,
+      "sha256": "6092ba8df5c6f820e631e9815a37693145b6b89334428181dbbd7d3008bcb686",
+      "blob": "0811f88c5569214bf884cf5afeeda66081533f79"
+    },
+    {
+      "commit": "5114b1c7d3b12a4b5f302f8e0c9de93d08e7fbec",
+      "path": "scripts/receive_contact_H020_soft_sync65_fine_pads_penalty256_actual_4f20805d.mjs",
+      "bytes": 3793,
+      "sha256": "f47952147796ab1ecd926a0096b2a3dd83659f0331128dd33d55a325c7883807",
+      "blob": "2fd296f5c94d7d21c4b364941cc8489527c8193d"
+    },
+    {
+      "commit": "5114b1c7d3b12a4b5f302f8e0c9de93d08e7fbec",
+      "path": "results/contact_H020_soft_sync65_fine_pads_penalty256_actual_4f20805d.json",
+      "bytes": 28916,
+      "sha256": "eaedf207fadd5cbf6964369e71b2f67f6f5eec526413166f98e04dad0dbe9363",
+      "blob": "530bb45b8b04806ba5b44ab6954632f2e54de8a6"
+    },
+    {
+      "commit": "7688ee0fe5421682f59b4771dcf05320d3b0508a",
+      "path": "parameters/H060_soft_sync_return90_actual634_waist_release_4f20805d_source.json",
+      "bytes": 1696,
+      "sha256": "d1e867aceffdc9ef4eb108d696002798aa6680cfc33998408ad1cffdf1274186",
+      "blob": "d347eb6990e16a92dbf191820fecb891a927f271"
+    },
+    {
+      "commit": "7688ee0fe5421682f59b4771dcf05320d3b0508a",
+      "path": "results/H060_soft_sync_return90_actual634_waist_release_4f20805d.json",
+      "bytes": 21495,
+      "sha256": "8e67fee42e947e8af7ab1b08f325e07984251e244b353c9db6eaa8d61b823973",
+      "blob": "3ac0a14c6b62e2049f6cfe5d2aaf3a2ca77ce44e"
+    },
+    {
+      "commit": "7688ee0fe5421682f59b4771dcf05320d3b0508a",
+      "path": "scripts/receive_H060_soft_sync_return90_actual634_waist_release_4f20805d.mjs",
+      "bytes": 4370,
+      "sha256": "52794cb4a7eba5e948bf6b5eb8e3b5a071a3268bd486eca4a76002e709110826",
+      "blob": "0d63d901f4d9dd42d7f70679c5e4a6a2e07fba0b"
+    },
+    {
+      "commit": "317507d4b32a525fad7c48f63c55b00482235ed3",
+      "path": "parameters/contact_native_half_turn_first_and_return_4f20805d.json",
+      "bytes": 12988,
+      "sha256": "2474d164d571e7600493b97ffb993d7d9edb1d15922d3806242a755e739fd67e",
+      "blob": "aeade854c96549823dcc9c255a91d7f92c25062a"
+    },
+    {
+      "commit": "317507d4b32a525fad7c48f63c55b00482235ed3",
+      "path": "results/contact_native_half_turn_first_and_return_4f20805d.csv",
+      "bytes": 10830,
+      "sha256": "530bc4d74a431ae1f4af2818eab63ec1d0504e83e8977c1979aeaf48e2d71d1a",
+      "blob": "8319badc6d8cc2f0caa5b28974efcc000524968f"
+    },
+    {
+      "commit": "317507d4b32a525fad7c48f63c55b00482235ed3",
+      "path": "scripts/receive_contact_native_half_turn_first_and_return_4f20805d.mjs",
+      "bytes": 4953,
+      "sha256": "df4cdf76df2673b5a63fd1ebec17fc52526630fd6e86654808362c6a45cbbee5",
+      "blob": "33dfa8ea463c1656dee7b4395fccc5f6148288a3"
+    },
+    {
+      "commit": "ad00d7ecc725fb51e084f99c49e04fc458092107",
+      "path": "notes/contact_held_own_history_halfturn_candidate_4f20805d.md",
+      "bytes": 3484,
+      "sha256": "f667ab135ab274a76eab9dd69e5b4ce86d997e4d4ee25012ca2a18f8403b7021",
+      "blob": "085981a1994483cbf8426887f1b1fa50d893344c"
+    },
+    {
+      "commit": "ad00d7ecc725fb51e084f99c49e04fc458092107",
+      "path": "scripts/contact_held_own_history_halfturn_candidate_4f20805d.py",
+      "bytes": 6362,
+      "sha256": "20cd5f1fd2145b021615090792a1851c3721fd40dd235e9b2d43ca55334e03ac",
+      "blob": "ef0ffcf9f885a8efd50c5d35fc6594e9fd8cb664"
+    },
+    {
+      "commit": "705bf70148dc92c54f6bf1ebe42f3497a1330c56",
+      "path": "scripts/contact_held_639_low_rule_tangent_search_4f20805d.py",
+      "bytes": 5649,
+      "sha256": "ab45b1251a293145c5d94f252f639a68b39a7b037d6c7b1e1b17d4200defe550",
+      "blob": "c67d95cd105ddc52c674ed7ffba6ea2004190dcf"
+    }
+  ],
+  "jobs": [
+    {
+      "from": "parameters/contact_H060_soft_sync_natural_A_actual10_unfinished15_4f20805d_job.json",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H060_soft_sync_natural_A_first_return_4f20805d.json",
+        "--registration-sha256",
+        "5eb1d735eba0c7154b101fe17baa2d07f65046a0bdb992870668bf48f869eebd",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H060_soft_sync_natural_A_actual10_unfinished15_resume_4f20805d.json",
+        "--resume-sha256",
+        "5888d262cf0b778c710bf8c9e09857d3e100bb43e46feb502ca48fbc1db2d33d"
+      ],
+      "name": "contact-H060-soft-sync-first-return-after-actual10-from-own15-iterate",
+      "script": "contact_H060_soft_sync_natural_A_first_return_4f20805d.py"
+    },
+    {
+      "from": "parameters/contact_H040_soft_sync_115_actual634_measured_penalty256_4f20805d_job.json",
+      "name": "contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256",
+      "script": "contact_H020_fixed_270_H040_soft_115_same_fine_penalty_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H040_soft_sync_115_actual634_measured_penalty256_4f20805d.json",
+        "--registration-sha256",
+        "a04a06fb2ca66b1b5aa0889c5c49c0dd521437a8bac78788f0c1d4c15200d524",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "from": "parameters/contact_H040_fixed_sync_return105_actual632_penalty256_38_original_weights_4f20805d_job.json",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H040_fixed_sync_return105_actual632_penalty256_exact_weights_4f20805d.json",
+        "--registration-sha256",
+        "92d2d7459aaa26aff8621d767e47838b31f70050d57806c59a0a5ea7b16d5d69",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--weight-source",
+        "{task}/parameters/contact_H020_soft_sync65_actual_38_quadrature_weights_4f20805d.json",
+        "--weight-source-sha256",
+        "b8fbba6b72717219a13316a697a147dad7e2dd1b6540aa133085919251dcc7ea"
+      ],
+      "name": "contact-H040-fixed-sync-return105-632-penalty256-registered-38-weights",
+      "script": "contact_measured_synchronous_pad_penalty_exact_weights_4f20805d.py"
+    },
+    {
+      "from": "parameters/contact_H020_fixed_sync_out270_actual632_penalty256_38_original_weights_4f20805d_job.json",
+      "name": "contact-H020-fixed-sync-out270-632-penalty256-registered-38-weights",
+      "script": "contact_H020_fixed_270_H040_soft_115_same_fine_penalty_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H020_fixed_sync_270_actual632_measured_penalty256_4f20805d.json",
+        "--registration-sha256",
+        "880b7cd5da6b6da98116e1bb80d400d330a4714bf3cc3f34574290e4430e7bfa",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4",
+        "--weight-source",
+        "{task}/parameters/contact_H020_soft_sync65_actual_38_quadrature_weights_4f20805d.json",
+        "--weight-source-sha256",
+        "b8fbba6b72717219a13316a697a147dad7e2dd1b6540aa133085919251dcc7ea"
+      ]
+    },
+    {
+      "from": "parameters/contact_H060_sync_return90_polar_release_halfturn_readback_4f20805d_job.json",
+      "name": "contact-H060-soft-sync-return90-mapped-polar-release-real-641-field-readback",
+      "script": "contact_H060_sync_return90_polar_release_halfturn_readback_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H060_sync_return90_polar_release_halfturn_readback_4f20805d.json",
+        "--registration-sha256",
+        "9366ab01806f13a1e772f0b38c885b59e203346678b80ade3299fa05bf726b5a",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    }
+  ],
+  "scope": "Five actual requests. The two additional numerical aids are included as source only."
+}
