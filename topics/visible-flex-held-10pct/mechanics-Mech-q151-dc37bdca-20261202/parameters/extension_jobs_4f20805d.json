@@ -1,61 +1,23 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 168: follow the H080 fixed/free shell from natural A; close measured H040/H080 angular-source gaps and the H060 fixed/synchronous penalty axis; measure only the missing intermediate material directions at the H060 first 5-degree free-shell state.",
+  "purpose": "Extension 169: compare adjacent meridional spaces at the measured H080 fixed-gap/free-pole 50-degree state; read current tracked engineering-directory size. Preserve the new H060 true-source direction routine for a later actual-history continuation.",
   "jobs": [
     {
-      "name": "contact-H080-fixed-free-natural-A-phase633-kp256-out360-return0",
-      "script": "contact_H080_fixed_free_natural_A_phase633_4f20805d.py",
+      "name": "read-current-engineering-directory-tracked-Git-bytes",
+      "script": "read_tracked_directory_bytes_4f20805d.py",
       "args": [
-        "--registration",
-        "{task}/parameters/contact_H080_fixed_free_natural_A_phase633_4f20805d.json",
-        "--registration-sha256",
-        "8414f8dc490ee3c7989962b4d8ec180ab3e7d2dbe2efc78cc4ac45bf9529085f",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
         "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
+        "{out}"
       ]
     },
     {
-      "name": "contact-H040-soft-free270-2435-pressure-1024-to-2048-source",
-      "script": "contact_H040_pressure_2435_source2048_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_pressure_2435_source2048_4f20805d.json",
-        "--plan-sha256",
-        "2e993dafaecedbd34ad897a8f3bef507589f1945a02b250a1360bf8b4dc95c5c",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "14000"
-      ]
-    },
-    {
-      "name": "contact-H060-fixed-sync-out300-632-fine-pads-penalty128-to256",
-      "script": "contact_H060_fixedsync300_phase632_penalty256_4f20805d.py",
+      "name": "contact-H080-fixed-free-out50-actual633-to837-same-phase-finer-pads-kp256",
+      "script": "contact_H080_fixed_free50_measured_phase_K12_K16_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H060_fixedsync300_phase632_penalty256_4f20805d.json",
+        "{task}/parameters/contact_H080_fixed_free50_measured_phase_K12_K16_4f20805d.json",
         "--registration-sha256",
-        "e2cfecc1e7e6326430b8aa29b46b2bb93d254c961a634c84207419bafcd1297c",
+        "1d7d5dfb8cdce3ca2763f4aca007c7c91a5a7ab45d86a1db36ff7785a3f26046",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -68,46 +30,6 @@
         "4",
         "--minutes",
         "270"
-      ]
-    },
-    {
-      "name": "H060-actual-first5-canonical-F5-to-F2p5-material-virtual-work",
-      "script": "amplitude_H060_first5_material_angle_refinement_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/H060_first5_intermediate_material_angles_4f20805d.json",
-        "--plan-sha",
-        "b94e1e83be185ef84791ac1ca92cada742aa4cd001063a6632c24e67dca05b46",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "contact-H080-sync-return310-measured3584-first-1024-source",
-      "script": "contact_H080_sync3584_pressure_angular1024_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_sync3584_pressure_angular1024_4f20805d.json",
-        "--plan-sha256",
-        "dbdf5e2140eecd92dc147cc5f0bdcff71de582e34de91a7d7db77029aeef3690",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "14000"
       ]
     }
   ]

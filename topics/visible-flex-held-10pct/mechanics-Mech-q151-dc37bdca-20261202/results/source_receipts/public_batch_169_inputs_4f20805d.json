@@ -1,0 +1,149 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 169,
+  "request_sha256": "57219211c53175d8b061d9d773ce5c56af8e30749e6eb4f56415883b077f2ca2",
+  "jobs": [
+    {
+      "name": "read-current-engineering-directory-tracked-Git-bytes",
+      "script": "read_tracked_directory_bytes_4f20805d.py",
+      "args": [
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "contact-H080-fixed-free-out50-actual633-to837-same-phase-finer-pads-kp256",
+      "script": "contact_H080_fixed_free50_measured_phase_K12_K16_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H080_fixed_free50_measured_phase_K12_K16_4f20805d.json",
+        "--registration-sha256",
+        "1d7d5dfb8cdce3ca2763f4aca007c7c91a5a7ab45d86a1db36ff7785a3f26046",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    }
+  ],
+  "immutable_sources": [
+    {
+      "commit": "90497a048428efc5c399ccb6aaa448f79793923e",
+      "parent": "7ce80bc7570d038e1c8133ee1aced6f762bd1e40",
+      "files": [
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H080_fixed_free50_measured_phase_K12_K16_4f20805d.json",
+          "git_blob": "9d41d37ccf0bb03cf844e16bee771032e7828384",
+          "bytes": 5261,
+          "sha256": "1d7d5dfb8cdce3ca2763f4aca007c7c91a5a7ab45d86a1db36ff7785a3f26046",
+          "cp": "90497a048428efc5c399ccb6aaa448f79793923e"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H080_fixed_free50_measured_phase_K12_K16_job_4f20805d.json",
+          "git_blob": "07934599b0766932704056e5199fd95b7ef12e4b",
+          "bytes": 577,
+          "sha256": "d9bb8685dc082932ce97e165aabe257707ba96dae3c114f203f722d75dbb4bc3",
+          "cp": "90497a048428efc5c399ccb6aaa448f79793923e"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H080_fixed_free50_measured_phase_K12_K16_4f20805d.py",
+          "git_blob": "50f32377c8de71183101529ed3bd3b4e8aac3f72",
+          "bytes": 21582,
+          "sha256": "51754712084e407cd1837b613f4be13770d72a6dd512237302f9bc41973953e6",
+          "cp": "90497a048428efc5c399ccb6aaa448f79793923e"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H080_fixed_free50_phase_K16_chart_4f20805d.py",
+          "git_blob": "420527b8f58805f718770eca9bfc28d14bd415a0",
+          "bytes": 8307,
+          "sha256": "600d0d6ae81eba6929baf479f35bc0e1b92875815e7a45fe3aef973001728d2d",
+          "cp": "90497a048428efc5c399ccb6aaa448f79793923e"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H080_fixed_free50_phase_K16_equilibrium_4f20805d.py",
+          "git_blob": "b76cd2a9039d15dfe31636fec5fcdf5d9649af77",
+          "bytes": 10836,
+          "sha256": "30496493dbfbb624fc0f7c08e954c62ddefd7894abe9945b95a9e95f3c413ea2",
+          "cp": "90497a048428efc5c399ccb6aaa448f79793923e"
+        }
+      ]
+    },
+    {
+      "commit": "780b7b356126ed1eabbf17f7b2d077a1fe5153de",
+      "parent": "7ce80bc7570d038e1c8133ee1aced6f762bd1e40",
+      "files": [
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H060_first_cycle_truncated_current_source_4f20805d.py",
+          "git_blob": "1acf4db014b8bcfca461d46a7bf2dad4ddfdf7ed",
+          "bytes": 7432,
+          "sha256": "79f6f4efd5620e06cdbf3cb8c558955c8502829e121ae919a5d2c1e05a92bf00",
+          "cp": "780b7b356126ed1eabbf17f7b2d077a1fe5153de"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H060_first_cycle_truncated_current_source_dependencies_4f20805d.json",
+          "git_blob": "8f103e58a5f499dcf7ab4604c2936369fc9fe99f",
+          "bytes": 1312,
+          "sha256": "7ce70be4e4e5da5c7cb335186a1410c02514b8975db5f58ac5a411c3b1f7aed5",
+          "cp": "780b7b356126ed1eabbf17f7b2d077a1fe5153de"
+        }
+      ]
+    }
+  ],
+  "existing_script": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/read_tracked_directory_bytes_4f20805d.py",
+    "git_blob": "42872dff5c22ef49a03cc750bd13ba3ef64e303f",
+    "bytes": 3236,
+    "sha256": "34562d785ec996df02d776bc31e19c1e4e99aacc680a201ac126033394ab4e00",
+    "source": "05b1f5580b82e93d2c6e8bb62b7a5354fc77ae92"
+  },
+  "measured_parent": {
+    "run": 47459571142,
+    "artifact": 15909724083,
+    "artifact_bytes": 66454,
+    "artifact_sha256": "783e71e448153abda498b02eb5ae8009290fed998c8a50d116c6bc24236ccd13",
+    "h_mm": 0.8,
+    "theta_deg": 50,
+    "controls": "Fixed finger distance, lower pole free, own six upper-pole conditions and both zero finger travels.",
+    "original_shell_coordinates": 639,
+    "original_allowed_coordinates": 633,
+    "new_shell_coordinates": 843,
+    "new_allowed_coordinates": 837,
+    "unchanged": "M8; all 27 phase and rigid fields; 96x3072 contact quadrature; penalty 256; actual source rules.",
+    "scope": "The original K16 natural bulk matrix is reused from the same-thickness archive; no compliant loaded field, force, or spectrum is transferred. Only missing cross blocks and new allowed works are computed before necessary equilibrium correction."
+  },
+  "H060_direction_only": {
+    "dispatched": false,
+    "actual_parent": "Wait for the existing H060 first-cycle calculation to produce its next actual checkpoint.",
+    "scope": "Retain the accepted previous material tangent first. Before reconstructing a new complete tangent, try at most three corrections with at most two actual G5x512 Hessian-vector products each, including current contact. Original full energy/gradient and Armijo acceptance remain in force; the original complete tangent remains the fallback.",
+    "claimed_speedup": null
+  },
+  "capacity": {
+    "purpose": "Read tracked Git blobs to determine current headroom under the existing 200 MB directory rule.",
+    "last_measured_bytes_after_archive": 192262749,
+    "last_archive_run": 47461397725,
+    "mutates_or_deletes_data": false
+  },
+  "original_gates": {
+    "stationarity": 0.00002,
+    "adjacent_relative_difference": 0.02,
+    "added_physical_acceptance_gates": false
+  },
+  "rules": {
+    "public_root_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_root_blob": "97184886944bc839ebc52d95162523125f9608c8",
+    "last_actual_pulls_utc": [
+      "2026-12-05T01:49:01.029237+00:00",
+      "2026-12-05T01:49:06.414588+00:00"
+    ],
+    "next_refresh": "Original rules job was rerun at 02:40 UTC; wait for the actual new pull, rather than treating the request time as the pull time."
+  },
+  "publication_mode": "Small UTF-8 inputs and immutable Git blob references; actual arrays stay in Actions artifacts."
+}

@@ -1,0 +1,22 @@
+{
+  "name": "contact-H080-fixed-free-out50-actual633-to837-same-phase-finer-pads-kp256",
+  "script": "contact_H080_fixed_free50_measured_phase_K12_K16_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H080_fixed_free50_measured_phase_K12_K16_4f20805d.json",
+    "--registration-sha256",
+    "1d7d5dfb8cdce3ca2763f4aca007c7c91a5a7ab45d86a1db36ff7785a3f26046",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}
