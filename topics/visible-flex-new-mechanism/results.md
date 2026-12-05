@@ -8,6 +8,8 @@
 
 ## 新增结论
 
+- [Two complete metric-and-curvature changes enter the outward normal balls](results/R939-two-real-coupled-curvature-and-material-steps-reduce-the-five-state-metric-and-bending-peaks-but-enter-the-outward-normal-balls.md) Both measured peak quantities decrease. A .162898 chord enters the outward ball by .005482 at the larger step.
+
 - [两实际变帽球的全时硬管及严格初径/同末两位移](results/R939-the-changed-spindle-caps-and-their-full-sphere-retain-a-strict-initial-diameter-and-simultaneous-material-and-unmarked-motion.md)。$D_0<7.138694$、$\delta_E>.610243$、$\delta_{mat}>2.288903$。[全曲面实返](notes/2026-12-05-47500363836-moving-both-true-spindle-caps-and-the-central-spatial-strain-lowers-the-mutually-induced-metric-error.md)在独立网的共同中帧误差.135668/.135923。[旧修后球的自适应曲率覆盖](notes/2026-12-05-47499641017-adaptive-curvature-bounds-for-three-million-spindle-subcells-include-the-two-physical-normal-changes.md)只涵盖登记的核心胞元。
 
 - [Complete initial polar disk and twenty-four single-bow screens](results/R939-the-complete-initial-widening-disk-fits-both-size-budgets-and-none-of-twenty-four-common-pose-schedules-produces-a-single-parabolic-center-bridge.md) Directed initial origin radius below 1.415461 and weak halfwidth below .735946. No five-state parabolic schedule passed the sampled windows.
