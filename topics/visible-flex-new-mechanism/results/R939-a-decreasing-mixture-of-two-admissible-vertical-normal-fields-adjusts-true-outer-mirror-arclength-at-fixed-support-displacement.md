@@ -1,0 +1,21 @@
+# Adjusting a physical mirror length at fixed displacement of its two support endpoints
+
+Let $z=z_0+D x$, $D>0$, $0\le x\le1$, and let $h(z,\phi)$ be the horizontal support of a rolling center. Set $p=h_z$, $q=p/\sqrt{1+p^2}$, and $X=C+rN$ for a fixed $r>0$. Use a reflection angle $\phi$ where $h_\phi=h_{z\phi}=0$ along the whole center meridian. In that mirror $C=(h,z)$, $N=(1,-p)/\sqrt{1+p^2}$. Thus $X_z=(1-rq_z)(p,1)$. If $q_z<1/r$, the length between the two **center-height cuts** on the true outer mirror equals
+$$
+\mathcal L=D\int_0^1 (1-q^2)^{-1/2}\,dx-r[\arcsin q]_0^1.
+$$
+For endpoints on the original material circles, add the lengths of the fixed true donor pieces between their material labels and these cuts. Away from a reflection plane the missing azimuthal component generally contributes to the length. The signed formula there only gives a planar projection. [Physical rolling-center and outer height coordinates](../scripts/r939_read_the_actual_outer_rolling_surface_directly_at_degenerate_center_sections_and_register_every_regular_outer_bearing.py)
+
+Suppose two continuously differentiable fields $l(x,\phi)\le u(x,\phi)$ lie in a compact subinterval of $(-1,1)$, agree to first order in $x$ at both ends, differ on an open interval at every angle, and have $l_z,u_z\le B<1/r$. Let $P(q)=q/\sqrt{1-q^2}$ and let the prescribed support displacement per unit height $d=(h_1-h_0)/D$ lie strictly between $\int P(l)$ and $\int P(u)$ at every angle. For any finite $a\ge0$ put
+$$
+q=l+(u-l)\Lambda(c-ax),\qquad \Lambda(y)=1/(1+e^{-y}).
+$$
+The displacement equation $\int P(q)\,dx=d$ has exactly one real solution $c$. Indeed the two limits as $c\to\mp\infty$ are the endpoint integrals, and differentiation with respect to $c$ gives the positive mass $M=\int (1-q^2)^{-3/2}(u-l)\Lambda'(c-ax)\,dx$. At finite $a$, the implicit function theorem preserves the smooth angular and temporal dependence of the original data wherever their displacement intervals are strict. The field $h=h_0+D\int_0^x P(q)\,dx$ hits the full prescribed right displacement. The endpoint values and derivatives of $q$ give the specified $h_z$ and $h_{zz}$ there. The derivative in $z$ of the logistic factor is nonpositive, so $q_z\le B$ everywhere, independently of $a$. For the common center tube construction one can take $B<1/(2r)$, subject also to full horizontal convexity of $h$ and the original polar caps.
+
+Let $\mu$ be the probability measure with density $M^{-1}(1-q^2)^{-3/2}(u-l)\Lambda'$. Differentiating the displacement equation gives $dc/da=\int x\,d\mu$. Since $d(1-q^2)^{-1/2}/dq=qP'(q)$, the exact response on a physical mirror is
+$$
+\frac{d\mathcal L}{da}=-DM\,\operatorname{Cov}_{\mu}(q,x).
+$$
+The donor lengths and the endpoint angular correction have zero derivative. In particular the mirror length increases strictly on any interval where the covariance is negative. Even without a sign for the whole interval, every target strictly between the lengths evaluated at two finite concentrations has a finite solution by continuity. For two independent endpoint states with required matching mirror lengths, intersect any two such reached intervals and choose a common value in their intersection. Smooth selection in a changing state follows on a branch where the covariance stays away from zero. These are statements about the physical mirror and the integrated support. The transverse curvature, the positivity of $h+h_{\phi\phi}$, the full material metric and any additional hard correspondences require independent control.
+
+The infinite-concentration comparison also has a direct expression. Let $x_*$ be the unique interior point for which $\int_0^{x_*}P(u)+\int_{x_*}^1P(l)=d$ when $u-l>0$ in the interior. If $a\to\infty$, then $c(a)/a\to x_*$. Any limit outside $[0,1]$ would yield one of the excluded endpoint integrals. For an interior subsequential limit the logistic factor converges pointwise off that point to the indicator of its lower interval. Dominated convergence and strict increase in the cutoff determine the limit uniquely. The same convergence gives the limiting integral of $(1-q^2)^{-1/2}$. It is a computable endpoint of this construction and can be approached at finite concentrations with $q_z\le B$. The discontinuous limiting field itself need not be used as a surface.
