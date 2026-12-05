@@ -15,6 +15,7 @@ def main():
         ("archived_run_manifest_bodies_4f20805d.json", "q151-exact-git-manifest-recovery-v1", "run.json"),
         ("archived_completed_progress_bodies_4f20805d.json", "q151-exact-git-progress-recovery-v1", "progress.json"),
         ("archived_completed_fold_block_indexes_4f20805d.json", "q151-exact-git-fold-block-index-v1", "index.json"),
+        ("archived_old_held_ritz_summaries_4f20805d.json", "q151-exact-git-held-ritz-summary-v1", "ritz_summary.json"),
     )
     records = []
     for filename, schema, member in catalogs:
@@ -36,6 +37,8 @@ def main():
             raise ValueError("Out-of-scope recovery path")
         if member == "index.json" and ("/states/blocks/" not in item["path"] or "/extension-1-fold-" not in item["path"]):
             raise ValueError("Out-of-scope completed fold block index")
+        if member == "ritz_summary.json" and ("/extension-1-contact-" not in item["path"] or name.parent.name != "output"):
+            raise ValueError("Out-of-scope held Ritz summary")
         path = task/name
         if not path.exists():
             return False
@@ -50,6 +53,7 @@ def main():
     restored = 0
     restored_progress = 0
     restored_indexes = 0
+    restored_summaries = 0
     for source, items in pending.items():
         if len(source) != 40 or any(c not in "0123456789abcdef" for c in source):
             raise ValueError("Invalid immutable source commit")
@@ -65,7 +69,9 @@ def main():
         restored += len(items)
         restored_progress += sum(member == "progress.json" for _, member in items)
         restored_indexes += sum(member == "index.json" for _, member in items)
-    print(json.dumps(dict(restored_original_manifest_bodies=restored - restored_progress - restored_indexes,
+        restored_summaries += sum(member == "ritz_summary.json" for _, member in items)
+    print(json.dumps(dict(restored_original_manifest_bodies=restored - restored_progress - restored_indexes - restored_summaries,
+                          restored_original_held_ritz_summaries=restored_summaries,
                           restored_original_fold_block_indexes=restored_indexes,
                           restored_original_progress_bodies=restored_progress,
                           verified_registered_bodies=len(records), numerical_recomputations=0)))
