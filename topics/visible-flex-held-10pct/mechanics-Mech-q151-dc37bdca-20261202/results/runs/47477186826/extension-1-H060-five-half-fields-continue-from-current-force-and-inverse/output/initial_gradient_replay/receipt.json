@@ -1,0 +1,83 @@
+{
+  "signature": "38e2a82f30a79723028aa95c123c4a1cedbd09286f4cae9e51f4f78d0ff8f269",
+  "from_block": 328,
+  "total": 328,
+  "checkpoint_sha256": "64d7321e8778e4f7926619166055bdf5624a7d6711675c622aadc6345a7c8e62",
+  "fields": [
+    {
+      "degree": 0,
+      "actual_field_sha256": "a9e7b84b5592555cbf517ae65b183b862ff3b8a7c5ee45b7c7f6f30db7ec0c23",
+      "old_source_force_sha256": "12762f1595fdb01df16c63d8b8c812b10b51f06b8738d110fc481ff9d3390f5b",
+      "current_old_force_sha256": "bdde62c81746c2b311f505844fd8e3fb1c76659d50672f987a4ee9733a4026c2",
+      "canonical_source_force_sha256": "39c7d4e4785b54b4022b0a9777ad7be5565726a31c3aa24c3b4c5e93a06de0d8",
+      "current_canonical_force_sha256": "cdfb0018b229b2a3fd38b62828abc9d418b5dd1c251a75a14c39ec4dfe8b9e10",
+      "old_force_max_difference": 8.146483487792011e-12,
+      "canonical_force_max_difference": 8.146483487792011e-12,
+      "current_original_energies_J": [
+        0.000500446664479898,
+        0.012007404052036198
+      ],
+      "current_original_force_N": -5.122439519819632
+    },
+    {
+      "degree": 30,
+      "actual_field_sha256": "7fd12fd9e7115f3f61d6d5914d373636f3e5a831260997c130503abd560b04ef",
+      "old_source_force_sha256": "0215350cdd777dc5244a86d2ac665abc8649105f1ad46f17d2a293220b8b1e7d",
+      "current_old_force_sha256": "bcb56ef7be165583e54fef90d8993a67f99a1b79527ca9f2e9a711ea85ece3d2",
+      "canonical_source_force_sha256": "51180869eb6d827e2e9bd0f219a024312265a8f7b1fce91ab03f3e1d744fcc0a",
+      "current_canonical_force_sha256": "c4ce780b24a2fe2552749e9000d2cff0b1f382cf7aef2c733a172cde8fb9065b",
+      "old_force_max_difference": 9.010348023252845e-12,
+      "canonical_force_max_difference": 9.010348023252845e-12,
+      "current_original_energies_J": [
+        0.0011343721170546655,
+        0.033008779473005824
+      ],
+      "current_original_force_N": 0.17079425667574727
+    },
+    {
+      "degree": 45,
+      "actual_field_sha256": "ecfb9530c32d27e5ac0500b281c306ab93598dd68a0bc1a17a76b7a7750915d5",
+      "old_source_force_sha256": "52725b386cf66379b7b40fd82255b141bc97e2435e6a92072930798ac6696585",
+      "current_old_force_sha256": "0a118301ef13935ea425509e7b04e6f1ff35dd3bd733c605ff8342686c869e21",
+      "canonical_source_force_sha256": "c1453347fe866093a88039f24609786b103928bae60216f0da980c611a307f44",
+      "current_canonical_force_sha256": "ddbafe09839f7ad01d56cf55abb60044e3a17ef58ca1d5b4004395bfb931a642",
+      "old_force_max_difference": 9.527933997333093e-12,
+      "canonical_force_max_difference": 9.527933997333093e-12,
+      "current_original_energies_J": [
+        0.0016961140301863004,
+        0.052540176890409004
+      ],
+      "current_original_force_N": 4.703934225679736
+    },
+    {
+      "degree": 60,
+      "actual_field_sha256": "1a8652c0987d4cf0a5dcb5977b6bc443840fe792c6bdd0bd69374ab13d9342f6",
+      "old_source_force_sha256": "be90d51c50039714e9a70121621e275b081e2c116853f217ed245213d9ee4b1a",
+      "current_old_force_sha256": "c60b0aff5016cc1f6a2a3b01888f382dfb5f6319824c092ffafa96a1a7be032b",
+      "canonical_source_force_sha256": "e771bec00df02f8650a771be0572ea08c8265c47b3b54c86229638c6356b87ac",
+      "current_canonical_force_sha256": "325edb9bc6e0819a07863306d6abd05767bbc36bc9287f707415d35489c86e80",
+      "old_force_max_difference": 1.0482503753905803e-11,
+      "canonical_force_max_difference": 1.0482503753905803e-11,
+      "current_original_energies_J": [
+        0.0022051094766971585,
+        0.0709311764862277
+      ],
+      "current_original_force_N": 8.72051471736665
+    },
+    {
+      "degree": 90,
+      "actual_field_sha256": "e6840a2cef603a735fb60ea55d82d40175145a814d039fe09caa9f9553be456e",
+      "old_source_force_sha256": "83ab6653eab189c64b09c6e688db8cafcbc19dcd68acb23b193b135e7d63e290",
+      "current_old_force_sha256": "62b8a7916b1aff7ef7b3c9d3f5cc6f13909a650969b5e3028cd60cf7443556fc",
+      "canonical_source_force_sha256": "f9ed7ff6c2ae6b6b1eedbb4f5dcb47f2e3a30ae8674e76586d00a28f55dfcb29",
+      "current_canonical_force_sha256": "3382d65e22a3c8d4f68c7a7cea879957eac0caec42ff389745275d690050d4ae",
+      "old_force_max_difference": 1.0951239914902544e-11,
+      "canonical_force_max_difference": 1.0951239914902544e-11,
+      "current_original_energies_J": [
+        0.0026727867930996735,
+        0.08839198048353658
+      ],
+      "current_original_force_N": 12.354552685846711
+    }
+  ]
+}

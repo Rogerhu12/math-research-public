@@ -1,0 +1,9 @@
+{
+  "attempted_iterates": 47,
+  "physical_HVPs": 141,
+  "physical_HVP_seconds": 1370.8085679270002,
+  "selected_owner_kinds": {
+    "('amplitude_joint_material_half_read_4f20805d', 'CheckedRule')": true
+  },
+  "active": true
+}
