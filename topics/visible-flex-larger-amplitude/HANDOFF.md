@@ -67,26 +67,28 @@
 - 805893369344be7c647498a7baa500ff578d2393
 - ca6b2c2780596289144216be9a868635f9364c93
 - 04ca548e8457a2371d4995e31760526a08133735
+- bc417f848eed3338c4f45d5bae87a68256448bbf
 
 继续每次pull只读规则差异并记号，至少每小时一次；API不算pull。隔离public-publish实际pull --rebase、普通push，NFF立即循环。代理mother-publish另真pull读0e613927b7020b37caca317d80e6a1bd34203e98且双README无变；旧3处交接冲突双方记录全保。
 
 [接手前完整交接](https://github.com/Rogerhu12/math-research-public/blob/44b2a225208b2d83076ce381a53a1e31195c3ff4/topics/visible-flex-larger-amplitude/HANDOFF.md)、[本页压缩前完整记录](https://github.com/Rogerhu12/math-research-public/blob/2efe295663526b0a37fb7ff8b6cebe7cab6c281b/topics/visible-flex-larger-amplitude/HANDOFF.md)、[open](open.md)保留全部旧任务、失败、未知、活父责任；没有注销。专职[全局GAPS](GAPS-Astra-larger-199e704e-20261206.md)仍在维护。
 
-## 当前实体与已付范围
+## 当前实体与继续责任
 
-R1324目标8bb6da01458089261021c35f78fbfdc18a8f4dc8ad5a19db40aa565eb49a356a保A，极gate [.9965,.998]及精确平领；纯内在descriptor 8b6e86e01596deedb4d453f8a19ef5fe6b8e246798388f0b0c4a872081818e4e。改参数重算不冒原目标精化。R1330同8bb/3675/da28完整闭族已付2.56921<D<2.56925、reach≥.256926、δmat>.51840466>.20177D、δE>0；两帽/v≥.998精确，v≥.9971两闭领Gram≤8.6327906303042831e−7，主肩约.0038。其几何不能借新空间步。R1331/R1335同8bb自由环的ppm与139264盒保原范围；R1321–29的限定结论、原世界完整身份/源链均保存在[20e3完整交接](https://github.com/Rogerhu12/math-research-public/blob/20e3a5757fe18678df669c8cd781ad94798c40e0/topics/visible-flex-larger-amplitude/HANDOFF.md)。
+[压缩前完整H](https://github.com/Rogerhu12/math-research-public/blob/5a817767bd8b9c1c4d5006e6a36e51477df2ef73/topics/visible-flex-larger-amplitude/HANDOFF.md)、open及GAPS保全部旧源/参数/状态、失败、未知和活父，均未注销。
 
-## 正在执行的完整续接
+R1330同8bb/3675/da28完整闭族已付2.56921<D<2.56925、reach≥.256926、δmat>.51840466>.20177D、δE>0；极领Gram≤8.633e−7，主肩约.0038。其几何界不转借新物面。
 
-1. **双边主肩。** R1339/1341冻结2559619f7fdd2bd189bdcbf9636d456e5dbb6360cb9a22f4dd96a31b15c37b9d，完整v∈[.151,.514]精确非圆强C²族付κ<3.892038、法管.257及同一非零参数逐频物面C²收敛；幅度只知非零，两边仍自由。R1342两条原空间边圈必须真移；R1336/1340的纬口径、镜距和周期绕数仍保限定范围。R1343平帽缘至少两角m=n=0。新R1344已推fd4442c2ec6885bf95cb6842a039e51de2dfe7ae：偏Legendre正权积分给det Hess U=−ks³的真C²角模型，含两类特征/反号接线；对真实8bb/255帽角标量Darboux余量O(s^(13/4))，未付完整方程或物面。R1345保二jet平滑并真实Cartan积分给C²局部三维图，整|t|≤Ms^(5/8)扇Gram为O_M(s^(21/4))，仍非完整Darboux/整肩/闭族。继续零方向与双边六jet接合；未标负帽整盘恒柱入口另在实做。
-2. **全局面积。** R1332原0280>67.53ppm；R1333独立da28半面积>8.612849928819，任意材料图>65.62ppm，含R1328/R1330及68c。两个裸物面停止纯重参数，已加入真实空间面积行；原16段严格回执及Fermi全角混叠修正见已发证文和此前固定H。
-3. **真实空间/材料。** R1337固定8bb/68c两真空间半步把面积超87.24→46.37→23.72ppm；035a两网.003691709/.003693523。后空间22f2仅.01过固定墙，面积23.48454ppm；另在035a真物面做材料半步ff55f94b09f6e827f80d4564f7783906ec8ac6698d7c083550c31c1efe00af56，两网.003672912/.003674939，物像不变。11939B真实联合源码已推e6664b7de403d0c3c76e833200bc502f6e133595，[完整命令/状态](notes/2026-12-06-199e704e-material-on-moved-body.md)已保存；连续全图/法管均未付。单改径向目标仅.003689916，继续实际材料+径向目标联合候选全网核；换g只算新设计。完整父身份/命令/导数核与分支见上列固定2efe H。
-4. **精确母体。** R1338公共run47566135873真实新e704/a240：K48/314节点Lobatto内余量3.939e−14、G=.347515201、49端峰.002190010；真626帽谱≤1.878572330e−7，12帽接口均降，6肩接口4降2升，接缝仍未闭。三拟合径向建议与实际冻结参数差3.901953e−8，未重定义目标。另strict真实存档场用4096×512核补原625格后全626界9.983455132e−6，仍未1ppm；精确异常catch已修复，不为绿色状态重算原场。完整727帽的四源及公有重算工作流现保存：本地a240连续Gram≤1.884216567e−9，8cbc另支≤1.066395924e−9；公有返回待核。8cbc正则盘/帽共二jet、真锥反装和肩端在续接；临时C²闭体全O(3)商π/2约.1161D，继续提高真实振幅。
+新R1346同冻结61e新g：实际闭镜纬圈把宽带误差.0027降至约54–71ppm；另一实物从原中心继承全场/六jet，向左延到[.169,.440]，三完整网Gram≤.882528ppm，κ≤3.779426、ρ≤1.286358。实际两边位置差仍.008405/.006039，未接整面；全域有向Gram核正在续做。R1339/41同255精确非圆宽环及逐频收敛仍保双自由边范围；R1342原两边圈必须移动。R1336/40镜距与单绕均保原范围。R1343平帽缘必有两处m=n=0；R1344/45真平角模型及C²Cartesian局部延拓未付整肩。未标负帽恒柱新入口继续。
 
-仍欠同一闭实体/同一g整域1ppm、固定输入真正空间/频率/全部时间精化及多个最终共同材料mesh。原bare-.004全部消费、未知/活父和历次未解问题由open及其固定历史链完整保留，均未注销。
+R1332/33分别排0280/da28纯重参数到1ppm。R1337两真空间步把面积超87.24→23.72ppm；035a上材料半步ff55两网.003672912/.003674939，物像不变，[完整命令/状态](notes/2026-12-06-199e704e-material-on-moved-body.md)。后空间22f2仅.01过墙。连续全图/新管未付。真实材料+径向g联合候选全网在跑，换g只算新设计。
 
-## 保存、发布与恢复
+R1338母体肩/帽未闭。完整727帽源已推98065352762fe1ff346a3a085df065f437a86285，实际公有run47575409845成功、工件15956281584；全格/周期/六项二jet实际回执正入R1347，绿色状态不冒数值证。独立母体正则盘/帽/真锥与肩在续接，并联提高真实宏商；小幅临时闭体不能算20%。
 
-上列固定2efe及20e3 H保全部旧记录和恢复链。continuation-inputs、唯一小状态、原ZIP/回执在workspace；关键纯文本源另保。/tmp可失，offline/137/满盘只算中断，恢复补真pull。原manual dispatch实403（Resource not accessible by personal access token，runs=[]），不重复无变请求，普通CLI及授权push触发工作流继续。API快照90f93859bd54c26576c07e8b121ba2c4c8417cd5不算pull，恢复后的实际c7e200fba2d48c250d593f1274f5ed576bec9e73已登记。
+仍欠同一闭实体/同一g整域1ppm、全部时间的强C²族与reach、固定输入真正加密及多个完整共同材料mesh。旧bare-.004与历次未解事项见open固定链；继续实际端接、全局闭合和宏幅，不停在局部片。
 
-题<200000000B、H<10KB、open<30KB、MD<100KB；派生数据只Actions artifacts。根15只退已完可复算中期，源参/独立输入/赢家/末态/summary/未知活父保留。八份完整恢复说明均在notes/2026-12-06-199e704e-前缀：run42-intermediate-reports、run43-44-returned-intermediates、run45-returned-intermediates、two-r48-intermediate-domain-reports、r742-intermediate-left-handle-report、old-p-reconnaissance、first-p1-reconnaissance、q122-duplicate-prepare（.md）。最后旧P与P1-v1各单件经原件/资源/消费者/九源参独立核查，r2候选、最终证、头导出及全部源保留。逐结论CLI推，每次真pull核双README并登记完整号，NFF/ref竞争立即rebase重推。
+## 发布与恢复
+
+题<200000000B，H<10KB，open<30KB，MD<100KB；派生数值只Actions artifacts。根15的八份单件恢复说明与精确旧SHA/原命令在上述固定H及notes；全部源参、独立输入、赢家/末态/summary/未知活父保留。源码/唯一小状态/原ZIP保workspace；/tmp可失。满盘时仅清已逐Git blob核对的旧签出缓存，索引v4，不删数学历史。offline/137/满盘只算中断，恢复补真pull。
+
+原manual dispatch实403且runs=[]，不重复无变请求；普通CLI和授权push工作流继续。API快照不算pull。逐结论推，NFF/ref竞争立即pull --rebase重推；每次真pull读根/题差异并在上列记完整号，至少每小时一次。
