@@ -1,0 +1,18 @@
+{
+  "name": "a90-thinner-wall-upper-flank-original-G5-93-to-556",
+  "script": "fold_a90_minus_one_percent_original_G5_93_upper_wing_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a90_measured_neighbor_wall_thinner_4f20805d.json",
+    "--request-sha",
+    "f4156e41f7986f504f833ab61bbedf9e0f8bae82fcb8b9185d4628db764a475d",
+    "--minutes",
+    "264"
+  ]
+}

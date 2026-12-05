@@ -1,0 +1,29 @@
+{
+  "run_id": 47513089527,
+  "job_id": 145652604625,
+  "archive_id": 15940631400,
+  "archive_bytes": 1724627790,
+  "archive_sha256": "f3aa24efa8a68f9e41fdb6ee84339aa9b266e010f36b86e4766b4fb8b9b82caa",
+  "source_commit": "fee1a84e2ff00d0d31c39d1a42e516d612d284b6",
+  "archive_name": "q151-extension-47513089527-1-a90-coupled-fold-measured-local-minimum-099-wall-and-two-flanks",
+  "measured_read": [
+    "results/runs/47540123776/extension-1-a90-read-actual-minus-one-percent-local-minimum-and-measured-flanks/output/actual_90_degree_thinner_wall_and_conditional_flanks.json",
+    "9c8d1eee6bdc5374df47eed3326c16c88b05193fb853dec217a01d7ecb7ed7a3"
+  ],
+  "measured_read_publication": "4b0b50d93ef8054e25335917ce53fc5130283c77",
+  "read_manifest": [
+    "results/runs/47540123776/extension-1-a90-read-actual-minus-one-percent-local-minimum-and-measured-flanks/run.json",
+    "9ca36d1c037bb952b5d53fd9ccb06911cb65e0d0d5f11712a28f05a822de6f44"
+  ],
+  "read_manifest_bytes": 1784,
+  "physical_request": [
+    "parameters/fold_a90_measured_neighbor_wall_thinner_4f20805d.json",
+    "f4156e41f7986f504f833ab61bbedf9e0f8bae82fcb8b9185d4628db764a475d"
+  ],
+  "operators": {
+    "scripts/fold_a90_measured_neighbor_wall_sides_4f20805d.py": "c7d3eec8b3b8f4fcff7ee67793afe24a5ada39df48acac294e4d1b35e99c82a8",
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+    "scripts/fold_a90_positive_neighbor_from_full_physical_rows_4f20805d.py": "67e274d8aefadaa19bd817c42bd382c1ea0e50555a631d0f29ca8fb4147145b1"
+  },
+  "remaining_initial_G5_blocks": 463
+}
