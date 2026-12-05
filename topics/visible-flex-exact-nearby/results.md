@@ -122,4 +122,6 @@
 
 - [R400. 真负体两端的全频残差控制与完整根迹](results/R400-full-negative-residual-control-and-true-root-traces.md)：早晚两套耗散对角变量消两端不利奇项，闭三jet正majorant配未缩放vθ的精确对流抵消，给实际根C¹的u,v及整B/Bθ误差。另给真实双foot及对称三周期单标误差δ(2+e^Λ)。初腰强C² jets与连续全频残差须实证，尚未宣称某数值候选通过或整闭合。
 
-- [R401. 守根全部jets的真实负族及共同三轨道几何窗](results/R401-root-jet-preserving-negative-family-and-common-three-orbit-geometry.md)：冻结光滑腰上p∈[−.2,0]的显式紧支径向变形保持同R395正metric；两整参数块付全负shape<6.972、quarter<1.177及完整圆弧特征在根前相交。完全匹配后D≤4.445、held>.22362、H≥.900、reach≥.135；第三C⁴腰有各自同盒版。真实对称三轨道还须另付两端射击异号，完整C匹配仍开。
+- [R401. 守根全部jets的真实负族及共同三轨道几何窗](results/R401-root-jet-preserving-negative-family-and-common-three-orbit-geometry.md)：冻结光滑腰上p∈[−.2,0]的显式紧支径向变形保持同R395正metric；两整参数块付全负shape<6.972、quarter<1.177及完整圆弧特征在根前相交。完全匹配后D≤4.445、held>.22362、H≥.900、reach≥.135；第三C⁴腰有各自同盒版。真实对称三轨道的两端异号另由R402付清，完整C匹配仍开。
+
+- [R402. 守端真实负族中避开完整圆弧的对称三周期](results/R402-genuine-symmetric-three-cycle-on-the-guarded-negative-family.md)：同一冻结光滑腰在p=0与−.2的全部连续残差和三个物理脚严格异号，真IVT给三周期且(F³)′=1；真实partial normal钟有精确积分式。两个端点均保同R395正metric，完整C/B匹配仍待。
