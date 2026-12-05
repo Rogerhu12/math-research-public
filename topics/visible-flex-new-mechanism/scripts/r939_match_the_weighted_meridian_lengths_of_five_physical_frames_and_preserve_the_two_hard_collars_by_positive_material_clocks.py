@@ -46,7 +46,8 @@ class Clock:
     def __init__(self,B,phi,c,speed,style):
         self.B=B;self.style=style
         self.a=make_interp_spline(np.r_[phi,2*np.pi],np.r_[c,c[0]],k=5,bc_type='periodic')
-        self.speed=speed.T.copy()
+        self.speed=speed.T.copy();self.trim=min(.035,.45*float(min(c.min(),1-c.max())))
+        if self.trim<=0:raise ValueError('The stored spatial interpolation has no open amplitude margin')
     def read(self,s,u,prepared=None,full=True):
         P=self.B;I,B,D=P.read(s);v,vu,vuu=self.angle(u) if prepared is None else prepared
         contract=lambda a,b:np.einsum('...i,...i->...',a,b)
@@ -71,7 +72,11 @@ class Clock:
         a=1/fs;b=-fu/fs
         return g.Jet(s,a,b,-fss*a*a/fs,-a*(fss*b+fsu)/fs,-(fss*b*b+2*fsu*b+fuu)/fs)
     def deform(self,W,s,u):
-        c=g.Jet(self.a(u),0.,self.a(u,1),0.,0.,self.a(u,2))
+        v=self.a(u);c=g.Jet(v,0.,self.a(u,1),0.,0.,self.a(u,2))
+        for reverse in (False,True):
+            h=1-c if reverse else c;y=np.clip(h.a[0]/self.trim,0.,1.)
+            sw=fields.smooth(y);ds=30*y*y*(1-y)**2/self.trim;dds=60*y*(1-y)*(1-2*y)/self.trim**2
+            h=h*h.chain(sw,ds,dds);c=1-h if reverse else h
         D=delta(W,s,self.B.L,*self.style)
         return W+np.stack([(g.Jet.array(D[...,k])*c).a for k in range(3)],axis=-1)
     def material(self,reader,x,u):
