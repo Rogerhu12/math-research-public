@@ -11,7 +11,7 @@ class SweptCap:
         if not 0<min(h0,pr['h'])<=max(h0,pr['h'])<=1 or alpha/min(h0,pr['h'])>=np.pi/2:
             raise ValueError('The short subunit spindle hypotheses fail')
         a,b=rb.controls[:,rb.nphys:];s=np.linspace(low,high,count+1)
-        self.h=h0+s*d_h
+        self.h=h0+s*d_h;self.low_h=min(h0,pr['h']);self.high_h=max(h0,pr['h'])
         sup=np.maximum(a,0)+np.maximum(b,0)+np.max(rb.time.c)
         self.d_lift=(abs(pr['lift'])+max(abs(ba.spline.derivative().c))
                      +rb.masses@(np.exp(sup)*(abs(a)+4*abs(b)+max(abs(rb.time.derivative().c)))))
@@ -42,3 +42,24 @@ class SweptCap:
         f=self.floor-C[2]-half*(self.d_lift+S*self.dh*(2+self.cut/min(h)))
         bound=np.maximum.reduce([e1,e2,d3,f,np.full_like(f,xy-S*self.cut)])
         return min(C[2]-self.lo,float(np.min(bound)))-2e-9
+    def disk_gap(self,C,R):
+        # At every time node include the full spatial motion to its adjacent half step.
+        # Follow the same spherical (v,w), independently of the marked disk's constant phase.
+        C=np.asarray(C);S=self.S;h=self.h;alpha=self.cut
+        vbound=S*self.high_h*alpha*np.sin(alpha)**2/np.sqrt(1-self.high_h**2*np.sin(alpha)**2)
+        hbound=np.hypot(vbound,S*(1+np.sqrt(1+(alpha/self.low_h)**2)))
+        vel=self.d_lift+S*alpha*self.dyaw+hbound*self.dh
+        box=R+self.half*vel+2e-8
+        xf=abs(self.co*C[0]+self.si*C[1]);yf=abs(-self.si*C[0]+self.co*C[1])
+        xl=np.maximum(0.,xf-box)/S;xh=(xf+box)/S
+        # |E(v)|<=|v| and |E(v)|>=sin|v| on this subunit open disk.
+        vmin=np.minimum(alpha,xl);cmax=np.cos(vmin)
+        cmin=np.sqrt(np.maximum(0.,1-np.minimum(np.sin(alpha),xh)**2))
+        yl=np.maximum(0.,yf-box);yh=yf+box
+        ycap=S*h*cmax*np.sin(np.arccos(np.minimum(1.,np.cos(alpha)/cmax))/h)
+        zmin=self.centerZ+np.sqrt(np.maximum(0.,(S*h*cmin)**2-np.minimum(yh,S*h*cmin)**2))
+        zmax=self.centerZ+np.sqrt(np.maximum(0.,(S*h*cmax)**2-np.minimum(yl,S*h*cmax)**2))
+        horizontal=np.hypot(xf,yf)
+        margins=np.maximum.reduce((S*(xl-alpha),yl-ycap,zmin-C[2]-box,C[2]-box-zmax,
+                    self.floor-C[2]-box,np.hypot(horizontal,C[2]-self.bdg)-S*alpha-box))
+        return min(float(np.min(margins)),C[2]-R-self.lo)-2e-9
