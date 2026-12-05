@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1930：原第二交叉系数的最低权 CM 端点与准确第二位**：[R1930](results/R1930-original-lowest-weight-CM-endpoint-and-second-digit.md)：同一原六分点及指定素位上，权 $p-1$ 的真实非中央值 $J_{p,1}$ 满足 $b_{h',2}\ne0\iff v_p(J_{p,1})=1$；前三个端点同读第二位，其余移动权同读首位。整 zeta 加法与完整两次返回消去进位补偿。原指定第二位非零和全部 E 覆盖仍未证明。
+
 - **R1929：全部有理中间纤维与唯一实二次同源根域**：[R1929](results/R1929-complete-middle-fibres-and-real-quadratic-isogeny-fields.md)：在 $X_1(p^2)$ 的中间 $j$ 映射上，每个异常值恰有一个 $p(p^2-1)/2$ 次闭点；满像的整纤维为一个 $p^2(p^2-1)/2$ 次点。同源根域异常时恰有一个实二次子域，$p\equiv1\pmod4$ 时为 $\mathbf Q(\sqrt p)$；在全部实二次域的合成上准确两半分解。跨层空性仍与主目标等价，尚未证明。
 
 - **R1928：同一挠投影下原有理 j 的完整高度**：[R1928](results/R1928-one-torsion-projection-full-j-height.md)：一个准确反型有理简单商投影为挠时，原 $h(j)\ll p^2\log p$，覆盖全部分母及无穷位。型域整迹将分母界降至二次；整数对应、低次挠消子和同一全 Jacobian 整周期给实界。两个固定二挠符号另得无条件整高度界。其余原点仍缺挠投影，未限制全部异常素数。
