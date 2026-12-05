@@ -299,3 +299,4 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 2026-12-05 19:47 UTC — [两张真实螺旋帽的域依点切架与五个完整物形](results/R939-two-spatially-varying-helicoidal-cap-frames-improve-the-five-measured-spindle-metric-and-curvature-peaks.md)。37 个真空间自由度，完整上/下谱带，八幅选五图。run 47561066773。
 
 2026-12-05 19:54 UTC — [两整螺距帽全时 .716 双侧法球](results/R939-the-two-complete-moving-helicoidal-caps-clear-all-ordered-normal-balls-at-radius-point-seven-one-six-during-all-four-motions.md)，官返 47562075365，全时有序半径 .716，早时双向支撑余 >.09694321。
+- 2026-12-05 20:02 UTC，Astra-new-mechanism-4fe8b2c7-20261202：47561463915十初态控制精确审计与同高支撑/水平gauge/最后小场直径传递已推；新增.github/workflows仅供本题此审计，标量适配失败成本保留，0几何。native124私/公19:51:04/05实际pull、README/QUEUE全同；新shared-jet整族、无标闭谱、两整帽全τ球和真实finite-g负肩进展已更新H/open，继续完整同g与桥管。
