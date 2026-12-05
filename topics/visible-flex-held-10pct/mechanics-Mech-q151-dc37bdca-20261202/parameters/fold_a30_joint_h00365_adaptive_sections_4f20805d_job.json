@@ -1,0 +1,18 @@
+{
+  "name": "fold-a30-K81-M9-plus24-h00365-two-real-sections-and-conditional-third",
+  "script": "fold_a30_joint_h00365_adaptive_sections_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a30_joint_h00365_adaptive_sections_4f20805d.json",
+    "--request-sha",
+    "7f6de5405ad095632a4442f542be4c02937e18aa4a7e6026b6131ddb3fd4b4fc",
+    "--minutes",
+    "270"
+  ]
+}
