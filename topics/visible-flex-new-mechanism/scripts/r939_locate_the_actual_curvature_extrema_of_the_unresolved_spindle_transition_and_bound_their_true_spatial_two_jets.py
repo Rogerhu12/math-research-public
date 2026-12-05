@@ -98,7 +98,8 @@ def bounded(z,raw,er,indices,pose,cor,cw,t,s,u,radii,side):
             det=E*G-H**2
             if not (E>0 and det>0):return None
             disc=(e*G+E*g-2*f*H)**2-4*det*(e*g-f**2)
-            d=arb(0) if disc.upper()<0 else disc.nonnegative_part().sqrt()
+            if disc.upper()<0:raise ArithmeticError('unphysical negative principal discriminant')
+            d=disc.sqrt() if disc>0 else arb(0).union(disc.upper().sqrt())
             kk=[(e*G+E*g-2*f*H+w*d)/(2*det) for w in (-1,1)]
             q=[abs(k) for k in kk]
             lo=max(float(v.lower()) for v in q);hi=max(float(v.upper()) for v in q)
