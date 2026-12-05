@@ -199,3 +199,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1175 后的原门
 
 [真实 Heegner 逆极限及固定原曲线的特征零通常 Sha 判据](results/R1175-the-actual-heegner-limit-and-the-characteristic-zero-usual-sha-test.md) 已登记。须在无穷多个不同 p 证明这个原生几何字符特化 Zp 非零。其他 tame/野字符的 Heegner 点非挠、整 Iwasawa 对象非零以及固定原曲线的秩二都未保证该指定特化填满双严格线。
+
+
+## 原比值的新素数与原指定门
+
+[原比值阶数短注](notes/2026-12-06-projective-budget-prescribed-orders-of-the-original-ratio.md) 用R1171实际样本得到任意固定阶的新素数、任意固定Galois域的完全分裂新素数，以及两两互素的Φ₁₅范数。旧素数在后续样本满足p−1整除权；新素数首次样本必不满足。故这里只排除了原比值的有限素数支撑，没有证明任何一个新素数的principal导数非零。继续同一固定权窗的2/17相对估值与真正中央权。
