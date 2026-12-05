@@ -83,11 +83,14 @@ def deformation(X, J, s, u, t, anchors, x, cut, columns=False):
     for k, p in enumerate(X.polar):
         block = (x[12*k:12*(k+1)].reshape(3, 4) * T[:, None]).sum(axis=0)
         i = np.flatnonzero((p.side*s >= 0) & (theta < 2.75))
-        ih = np.flatnonzero((p.side*s >= 0) & (theta < 1.245))
+        ih = np.flatnonzero((p.side*s >= 0) & (theta < 1.16))
+        if not len(i):
+            if columns: jets.extend([np.zeros_like(y) for _ in range(12)])
+            continue
         allj = []
         wg = gates(X, s[i], 1.25, 2.75)
         wrot = (1-wg[0], -wg[1], -wg[2])
-        wh = gates(X, s[ih], X.inner if cut is None else cut[0], 1.245)
+        wh = gates(X, s[ih], X.inner if cut is None else cut[0], 1.16)
         wh = (1-wh[0], -wh[1], -wh[2])
         ycap = y[:, i].copy()
         at = np.searchsorted(i, ih)
