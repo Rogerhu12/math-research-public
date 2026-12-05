@@ -1,0 +1,144 @@
+{
+  "D150_body_specialization": {
+    "adapted_ast_sha256": "3f29851935d9e7a15319bc2e5a2e4267332c07471ec86d3078282a90cecc66f5",
+    "exact_original_source_recovered": true,
+    "explicit_replacements": [
+      {
+        "adapted": "a.out/'D150_native/reference_cache/native_preconditioner/reference.json'",
+        "original": "a.out/'reference_cache/native_preconditioner/reference.json'"
+      },
+      {
+        "adapted": "native_args=copy(a)\n    native_args.out=a.out/'D150_native'\n    Hnative=history.first.native_preconditioner(native_args,model,model.target_reference_contract)",
+        "original": "Hnative=history.first.native_preconditioner(a,model,source['contract'])"
+      },
+      {
+        "adapted": "body_size='D150'",
+        "original": "body_size='H150'"
+      }
+    ],
+    "original_ast_sha256": "080d2270ed91a508393ac48df4b8c2d91b2300a73c0f5d753a68c5ac81e05bb0"
+  },
+  "accepted_40_and_42p5_reused": true,
+  "coarse_45_used_as_seed": false,
+  "existing_progress_restored": null,
+  "identity": {
+    "actual_parent": {
+      "degree": 42.5,
+      "document_sha256": "ecf2820ecf55816141de5b525ff6b846bbfc08c4cec7a11ce9b40274f284ac76",
+      "field": {
+        "iteration": 41,
+        "member": "local_transition/points/cycle_001/states/f5da62a480fee4a4260d02a298112aead2e5fdf0221259bb2567aa13646fef65.npz",
+        "npz_sha256": "5e3dfcfb6b9157e450376a30db6e06757f5f931df1e94882ae6419908fdaaed9",
+        "x_sha256": "f5da62a480fee4a4260d02a298112aead2e5fdf0221259bb2567aa13646fef65"
+      },
+      "index": 1,
+      "node_contract": "f6dce8216c940e07ae59c417a11138f6427d8ef3800d53c7fbbd9bae1825cd29"
+    },
+    "entry_sha256": "bb2ca69c29edc87453b83d4e5ab9bfcb5c5617238aed749faf4010f2b8b5c0c2",
+    "fine_stopped_field": {
+      "iteration": 18,
+      "member": "local_transition/points/cycle_002/states/37e82303201a98ac908aac48a056d216b27ec4770a6d2db74f070d511b0ecd9a.npz",
+      "npz_sha256": "cbc74a5a1fc0d34a33d853bb10ea9c02937922e978448b480b39599bcbb96acd",
+      "x_sha256": "37e82303201a98ac908aac48a056d216b27ec4770a6d2db74f070d511b0ecd9a"
+    },
+    "fixed": {
+      "degree": 45.0,
+      "target_mm": 0.0
+    },
+    "natural_reference_sha256": "706ef61b1cbbf1ad24fffe2f5383228f73e1676bab13f7e9c89b3228ef3a66a7",
+    "parameter_sha256": "1732fcfe13a00f1d70fe3d1088e8cac4566a26bf0720f9b5face72449e7f7b30",
+    "physical_coarse_contract": "a2a5eea7553d1232b836895b5380dbe38dbfa6284bc18bc90e76d2346b708855",
+    "released": {
+      "degree": 45.0,
+      "target_mm": null
+    },
+    "rules": [
+      {
+        "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175",
+        "axes": {
+          "cap": {
+            "edges_sha256": "6034cbe33f1ba3f41ab08ba10547c4bd936e80b637a92085213799d8c026c3db",
+            "nodes": 48,
+            "panels": 16,
+            "q_first": 0.0020779369554300747,
+            "q_last": 0.2929220630445699,
+            "q_sha256": "e6bd76e61dfc189a255202b5298f264098afbec1f62317a42baad9e6cffced44",
+            "weights_sha256": "135c08547a942e3b9944f02454e1043495da842193720e8f26edb0942c4a6115"
+          },
+          "shoulder": {
+            "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+            "nodes": 2565,
+            "panels": 855,
+            "q_first": 0.0003599334840320824,
+            "q_last": 1.9161652940499445,
+            "q_sha256": "0142b97180b1ecfbe26314ed598d76e5c823ddf0ef4bf7e1e4913569c0f8072d",
+            "weights_sha256": "c31a24d396f35a0fa13a472201249d98883b2749d181071e157b0e137ac53023"
+          }
+        },
+        "cap_panels": 16,
+        "nt": 128,
+        "order": 3,
+        "original_shoulder_knots": 856,
+        "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "source_aligned": true,
+        "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+      },
+      {
+        "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175",
+        "axes": {
+          "cap": {
+            "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+            "nodes": 160,
+            "panels": 32,
+            "q_first": 0.00043245227262647077,
+            "q_last": 0.29456754772737354,
+            "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+            "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8"
+          },
+          "shoulder": {
+            "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+            "nodes": 4275,
+            "panels": 855,
+            "q_first": 0.00014981595351801376,
+            "q_last": 1.9161915587412588,
+            "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+            "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997"
+          }
+        },
+        "cap_panels": 32,
+        "nt": 128,
+        "order": 5,
+        "original_shoulder_knots": 856,
+        "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "source_aligned": true,
+        "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+      }
+    ],
+    "target_reference_contract": "e9735bc065aa517956405d9b16e96327627183f697a6c44a0958230b9a2600f8",
+    "window": "0b949f23301ff9a43f4c9f63c879638aa99fff24da332ad5e9e454b122e59340"
+  },
+  "source_proof": {
+    "ZIP_SHA256": "cac76c145c5bff153301e10433ad27772aa9786cd6e8b80ae1af771ab738077b",
+    "artifact": "15895572386",
+    "attempt": "1",
+    "case": "D150-two-local-phase-increments-from-actual40-to42p5-and45",
+    "members": {
+      "local_transition/points/cycle_001/forces/G3/f5da62a480fee4a4260d02a298112aead2e5fdf0221259bb2567aa13646fef65/G3_force.npz": "d8fa6deda735c372a7f0d613cac75d967f1e2d062774d5a63c134e608961bd8a",
+      "local_transition/points/cycle_001/forces/G5/f5da62a480fee4a4260d02a298112aead2e5fdf0221259bb2567aa13646fef65/G5_force.npz": "e0e169e47e16e3ac49bc2666a1c0e1b1bdad72cfb5588818d34b83363eba7911",
+      "local_transition/points/cycle_001/point_result.json": "ecf2820ecf55816141de5b525ff6b846bbfc08c4cec7a11ce9b40274f284ac76",
+      "local_transition/points/cycle_001/progress.json": "2f104f4443c6bb32788ea54b0ca14a98090645efd12ed1772d945c21d6b6606f",
+      "local_transition/points/cycle_001/states/f5da62a480fee4a4260d02a298112aead2e5fdf0221259bb2567aa13646fef65-witness.npz": "0c413b40165739085d463e611e63e50f5e11fdbaeee1c195286b3677d8becda7",
+      "local_transition/points/cycle_001/states/f5da62a480fee4a4260d02a298112aead2e5fdf0221259bb2567aa13646fef65.npz": "5e3dfcfb6b9157e450376a30db6e06757f5f931df1e94882ae6419908fdaaed9",
+      "local_transition/points/cycle_002/forces/G3/37e82303201a98ac908aac48a056d216b27ec4770a6d2db74f070d511b0ecd9a/G3_force.npz": "f05d84d4abda084e8dd63742304b994d13faec761043dbfa127784ac49461c05",
+      "local_transition/points/cycle_002/forces/G5/37e82303201a98ac908aac48a056d216b27ec4770a6d2db74f070d511b0ecd9a/G5_force.npz": "920ab46aa611fc9ebe8c50e8654ee31996b7624990fd37119165682ad24e422b",
+      "local_transition/points/cycle_002/point_result.json": "386d6d6e1cc61884237bff7dd1db9f516dde4ba958eaac4f851c8be4b3599f72",
+      "local_transition/points/cycle_002/progress.json": "6d8d20c5d0d92e65e4afdb66c5073b213c79e3c733d072d57adf87d9a9458c2d",
+      "local_transition/points/cycle_002/states/37e82303201a98ac908aac48a056d216b27ec4770a6d2db74f070d511b0ecd9a-witness.npz": "4fcec6d2da52a3437043c20840dba69b66466256ae3dd6cbd7ca1440f8ec30f2",
+      "local_transition/points/cycle_002/states/37e82303201a98ac908aac48a056d216b27ec4770a6d2db74f070d511b0ecd9a.npz": "cbc74a5a1fc0d34a33d853bb10ea9c02937922e978448b480b39599bcbb96acd",
+      "local_transition/summary.json": "806585533b8470bb1071883d4fea0f303e304e396605854befb0a56f3a3fe198",
+      "local_window_identity.json": "e35f45cbc4602ca5f8f36f4e3a2dc260acf3f5485c5bab659a96678c07b35c62"
+    },
+    "receipt_sha256": "1dcedb8218ef12b8a689ab0181ebc14cc593c2be187c5467f8ec7222633cdf81",
+    "run": "47423309641"
+  }
+}
