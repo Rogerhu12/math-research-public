@@ -6861,6 +6861,14 @@
       "producer_script": "read_H010_five_fixed_half_fields_from_original_completed_G5_source_checkpoints_4f20805d.py"
     },
     {
+      "path": "results/runs/47561527976/extension-1-a60-original-affine-fold-source-centers-and-cursors-read/run.json",
+      "bytes": 1764,
+      "sha256": "8d02b5787627963ae59579ad623152d4aa7482da97872e81febddf92b07d169c",
+      "git_blob": "a2512dfaf1ac689f40913903359f0575502f87a5",
+      "source_commit": "5f733d364a0e0159ba8c613188dac0578e6d13c7",
+      "producer_script": "receive_a60_actual_affine_coupled_fold_trials_and_source_cursors_4f20805d.py"
+    },
+    {
       "path": "results/runs/47561527976/extension-1-read-H020-H040-D150-own-73-point-originals-for-fine-controls/run.json",
       "bytes": 5957,
       "sha256": "63787f680a3c474a66b8f4d48d8068b6d49fbe9b5e8f3c28d9a4289a2d0f1159",
