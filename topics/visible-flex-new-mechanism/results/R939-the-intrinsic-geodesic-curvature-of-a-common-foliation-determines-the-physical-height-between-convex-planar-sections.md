@@ -61,3 +61,25 @@ $$
  v\theta_x-a\theta_u=-b_u .
 $$
 For a candidate to extend, the additional equation $v_x=a_u+b\theta_u$ must hold. Together these two equations say exactly that the vector-valued form $(ae+bn)\,dx+ve\,du$ is closed. Its angular period vanishes on the initial closed curve and hence throughout the annulus. Its plane primitive, with the selected initial point, and the primitive of $z'$ give the desired realization whenever the specified regularity and strictly convex single-turn condition hold. The formula retains a genuine free angular profile for the marked entrance itself. It does not impose a common horizontal material foliation on spatial charts whose physical heights depend on both material labels.
+
+
+## All remaining rotations are carried by straight vertical strips
+
+**Proved.** Retain the strictly convex section and regularity hypotheses of the preceding transport argument. Allow the marked entrance curves to be unknown. Let $x_0$ be one reference latitude. For the first immersion let $U(x,\xi)$ be the solution of $U_x=-a(x,U)/v(x,U)$ with $U(x_0,\xi)=\xi$, and write $\widetilde Y(x,\xi)=Y_1(x,U(x,\xi))$. Its derivatives are
+$$
+ \widetilde Y_x=b(x,U)n_1,\qquad
+ \widetilde Y_\xi=v(x,U)U_\xi e_1 .
+$$
+Here $U_\xi>0$. Define the closed subset $K$ of the reference circle by
+$$
+ K=\{\xi:\ b(x,U(x,\xi))=0\ \hbox{for every }x\}.
+$$
+Up to fixed translations and the initial choices of horizontal plane orientations, a second realization has $dY_2=R(\xi)\,dY_1$. Its $C^1$ rotation field satisfies $R'=0$ off $K$ and the two scalar closing equations
+$$
+ \int_0^{2\pi}R(\xi)\,Y_{1,u}(x_0,\xi)\,d\xi=0 .
+$$
+Indeed the transport equation gives $R=R(\xi)$ and commuting its two planar derivatives gives $R'(\xi)b(x,U)n_1=0$. The derivative of a rotation is either invertible as a plane linear map or zero. The period identity follows from closure of the reference circle.
+
+Conversely, any such periodic $C^1$ rotation gives a closed $C^1$ vector-valued form $R(\xi(x,u))dY_1$ in the original chart. The angular period vanishes by the displayed condition. It has a global $C^2$ primitive $Y_2$, and $(Y_2,z_1)$ has exactly the first metric. To stay within the stated class retain those rotations whose resulting planar leaves are simple and strictly convex. These conditions hold in particular for sufficiently small $C^1$ changes of the identity when the original compact annulus has a uniform positive lower bound for its planar curvatures.
+
+If $R$ is nonconstant, $R'$ is nonzero on an open subinterval of $K$. On that interval $\widetilde Y_x=0$ through the entire annulus. Thus a genuine bending with these *same horizontal material leaves* requires an open strip of straight vertical lines running all the way between its two boundaries. An isolated straight generator cannot carry a nonconstant $C^1$ rotation. A single latitude where $b$ is nonzero on a dense set already forces global rigid congruence without prescribing an entrance curve. For a straight vertical generalized cylinder $K$ is the whole circle, and the closing equations allow the different plane curves described above. Two freely varying material coordinates on a surface need not preserve this foliation.
