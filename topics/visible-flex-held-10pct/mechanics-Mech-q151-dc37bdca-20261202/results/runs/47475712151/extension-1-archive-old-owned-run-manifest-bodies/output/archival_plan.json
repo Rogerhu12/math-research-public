@@ -1,0 +1,751 @@
+{
+  "schema": "q151-old-owned-run-manifest-storage-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+  "task": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
+  "root_README_git_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+  "created_at_UTC": "2026-12-05T04:19:36.685848+00:00",
+  "selection": {
+    "run_id_less_than": 47474000000,
+    "minimum_body_bytes": 50000,
+    "only_own_script_suffix": true,
+    "only_run_json": true
+  },
+  "tracked_total_before_bytes": 201214919,
+  "selected_body_bytes": 10073273,
+  "expected_total_without_registry_bytes": 191141646,
+  "selected_count": 91,
+  "eligible_count": 91,
+  "files": [
+    {
+      "path": "results/runs/47464102611/extension-1-fold-a30-K81-M9-plus24-h00365-two-real-sections-and-conditional-third/run.json",
+      "bytes": 639644,
+      "sha256": "1bbc1af0446c2bee6f5e60de0cb4bc0634376fbf4c5372a79f2770d31aeb4921",
+      "git_blob": "20667fe54c95038273b21c158741a6c191e773a7",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_a30_joint_h00365_adaptive_sections_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47450905019/extension-1-fold-a45-h00285-two-measured-sections-and-conditional-third/run.json",
+      "bytes": 437065,
+      "sha256": "e965490b5b5814898f8a3289474aa2cc4aa96e534636c2287969ce11d1b4ab34",
+      "git_blob": "4a4c62b9bf750b327d914435611d19f1e4d840b9",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_a45_joint_h00285_adaptive_sections_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47449425507/extension-1-fold-a90-h00218-two-measured-sections-and-conditional-third/run.json",
+      "bytes": 436063,
+      "sha256": "ef786286db0e8ce652b19ca9b25c12d89815dc9c56e7d2ab56421f192fe85c44",
+      "git_blob": "0cce9bc7a958c87d54a8a406123f48ed591b8781",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_a90_joint_h00218_adaptive_sections_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47458606490/extension-1-H060-actual-step2p5-return142p5-source-iterate32-to-original-zero/run.json",
+      "bytes": 342618,
+      "sha256": "0bdab72f6ec1d80af0185c9ac4e1eea786df34fc547fee47cdb807c2507b44c7",
+      "git_blob": "f68ae643d6e16324a91f2bed3330808cc8836857",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_actual_iteration_cached_history_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/run.json",
+      "bytes": 256400,
+      "sha256": "9543cbe2f88ed2785f9f41526b7f5c847c6de5af4078822240c1ce428822ea7a",
+      "git_blob": "5ddf0a8d234f1ddda7b575d632e303439b90f360",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_actual_zero_face_history_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47398254849/extension-1-fold-a45-fixed-positive-wall-actual-force-minimum-and-flanks-at-M9-plus24/run.json",
+      "bytes": 148199,
+      "sha256": "77b5a11072f7284e99bec1bf5467afe3ae6229b513a8275ee6f97ff6d499d5f9",
+      "git_blob": "89bf2e2ea40be52cec1cc1efa6537327cbc95899",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_a45_fixed_wall_reaction_minimum_and_flanks_4f20805d.py"
+    },
+    {
+      "path": "results/runs/46931697963/extension-1-fold-a30-K21/run.json",
+      "bytes": 146874,
+      "sha256": "66faffce86dc14ca67ba4fea5607825622a3e2eab9aa6f3d6c9d5189a67d7f92",
+      "git_blob": "9f2cf6615d9a8f9a1daf9a0308347b7f9bbac476",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_folds_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47180386168/extension-1-escape-a90-original64-K49-h010-to-h005-true-pair/run.json",
+      "bytes": 146384,
+      "sha256": "7d06e56271a7a6f35a95dc2e88597c096362aa786537aa45b1bc65f6a6f80ec0",
+      "git_blob": "0d8ac758f8d96374790ab3136a724f46a46bbbf6",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_true_common_wall_continuation_4f20805d.py"
+    },
+    {
+      "path": "results/runs/46931697963/extension-1-fold-a45-K25/run.json",
+      "bytes": 145165,
+      "sha256": "f86de1f8b16f4953003daa66dc80b215255456e9f6d143ffb2cd56dadd627dfd",
+      "git_blob": "540832a1760e03985317b96813e7d2c883ccada5",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_folds_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47238973475/extension-1-H150-h010-three-actual-positive-i13-to23/run.json",
+      "bytes": 145017,
+      "sha256": "e51a4f7283aebbe2221fc409a7e4ff5d7a1d8e0577603b228f1e7f2898eed205",
+      "git_blob": "c2a537d6e1efb178f8b911d9812e4da52c82a383",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_stepwise_two_parent_predictor_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47044728558/extension-1-F90-source-span-g3g5-H150-five-figures/run.json",
+      "bytes": 140503,
+      "sha256": "468157222a6ba69063a2224dcabf3458a5a3ecbc024db99cea4c4a6cabd4d953",
+      "git_blob": "97db00c9306887d9402de4909895f427f8f812fe",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "free_paths_F90_source_span_figures_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47238973475/extension-1-fold-a90-original64-K65-M7-continue-actual-G3-outer-budget/run.json",
+      "bytes": 140095,
+      "sha256": "f0ab3462dd75901e6aaa11cf4f8ce26f157bceeda031a264ebcd883d2af0b300",
+      "git_blob": "245fd10e8b9f3bcf892e705d659ce3c4617ccc0a",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_K65_source_M5_to_M7_center_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47260661804/extension-1-H150-h010-h020-remaining-150-actual-positive-fields-odd-orbit/run.json",
+      "bytes": 138551,
+      "sha256": "d33eef9901e0f253ab5239f7b5e2fc59188337f11c14513aeb37e109e0b8d0e2",
+      "git_blob": "65cd61f7f9d76cefbe1efa72f3c1eac9d2a9ce32",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_registered_positive_path_source_angles_4f20805d.py"
+    },
+    {
+      "path": "results/runs/46931697963/extension-1-fold-a60-K21/run.json",
+      "bytes": 138325,
+      "sha256": "53fae7fcbb0694cbd4aba361d8a18ebc9a30b794791bf27dd5affc901200cd64",
+      "git_blob": "8f6ea52a543f72ce04b95a070dd28fd635bd7232",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_folds_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47356776583/extension-1-fold-a30-original48-K81-M9-actual-center-24-measured-material-directions/run.json",
+      "bytes": 136636,
+      "sha256": "c3427e80839f453ae1ae619471ad04ce5890bc8acf785cf84caf3753dda3ac7b",
+      "git_blob": "e63dc6e160faf55902ff2ee019385f341408685b",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_center_a30_original48_K81_24_materials_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47191054342/extension-1-H150-four-L2-actual-i1-budget-fields-to-i2/run.json",
+      "bytes": 136142,
+      "sha256": "40b2a16cad3f0dd9a4d8749b4c672e64eeac65cddef5fe4d95332c64215c7352",
+      "git_blob": "a9f287a56bcc5bf2d2e83941e7489348777f4968",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_stepwise_positive_fixed_curves_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-escape-a90-original64-K49-true-saddle-well-h0p010/run.json",
+      "bytes": 132925,
+      "sha256": "ec15d41f2326b7dd4068e8e963510f02cb18e591c65ef9f259ab8e09f4e5a098",
+      "git_blob": "65ed0a4aa3872f822b53a681cbf67898eab9f2fb",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_original_ring_fixed_wall_branches_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47249054908/extension-1-H150-h040-a60-a90-actual-i09-to23/run.json",
+      "bytes": 132194,
+      "sha256": "52268d50384aecf9b0b178d765c0689126b66fb447dea3031f69cd8cad31e3ca",
+      "git_blob": "bf94546bcee101875164ca350c89e6788788c99e",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_positive_paths_from_published_parents_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47249054908/extension-1-H150-h080-a60-a90-actual-i09-to23/run.json",
+      "bytes": 132194,
+      "sha256": "69b89499f6ddfb3021fd1f4143a7eac0900551ad85ca81cda1473056adf9f352",
+      "git_blob": "857da1854d8db88c3b61f947411035408e2f554c",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_positive_paths_from_published_parents_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47213375578/extension-1-H150-h010-actual-restored-angles-i3-to12/run.json",
+      "bytes": 132069,
+      "sha256": "bc42b055ba3bfab9ed74e8544c89588b1fc3396583e32373b28b7327eaec0671",
+      "git_blob": "d5dde7274220d7283249ec70a2eb05e6addc534b",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_stepwise_two_parent_predictor_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47168598134/extension-1-fold-source-a90-actual-K65-M5-to-M7-G3-G5/run.json",
+      "bytes": 131504,
+      "sha256": "ad8e28de5f13c1c482916e820bed2239c8c5aa1ab8966ed3e63596847af9e5af",
+      "git_blob": "0aa71426ef4c0b83331e84c0cd48e8d8003bce6c",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_K65_source_M5_to_M7_center_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47294168700/extension-1-H150-h040-105-and-h080-30-actual-positive-material-G5-odd-orbit/run.json",
+      "bytes": 126207,
+      "sha256": "084fe9073e3cae92177efeadd4abc78c1a252664cb19eac61d24098b23283e38",
+      "git_blob": "349427373e0703a762b694e8f921721a9508fc06",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_actual_registered_path_groups_source_orbit_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/run.json",
+      "bytes": 118932,
+      "sha256": "2804fd0e92c06e2fea436437da97bf6f2f6c990264ca428819c1da19d7450a5f",
+      "git_blob": "6c8667d8ddd6a99176c1381742fb0ddc96305461",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_actual_iteration_cached_history_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47156224346/extension-1-H150-four-L2-actual-amplitude-five-angles-i1-to2/run.json",
+      "bytes": 118763,
+      "sha256": "8e10a8568360105b7d696869a125c1a39d1ecea9a4198d1aac4b387542af8ac0",
+      "git_blob": "4c2c0692552eba9d5d8be46ad5796cefdac8ab98",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_stepwise_positive_fixed_curves_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47336326796/extension-1-fold-a60-original48-K65-M9-actual-chord-center-G3-step9-resume/run.json",
+      "bytes": 116591,
+      "sha256": "c62d5bf2b75787e1152ed572d5f077667694dd678c5704ccf94a0f4bc21cf304",
+      "git_blob": "df0c16686d27040f6a800a83062c76786f84149b",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_a60_actual_material_chord_center_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47293587313/extension-1-fold-a60-original48-K65-M9-actual-chord-near-full-center-G3-G5/run.json",
+      "bytes": 115389,
+      "sha256": "bad2ae205cb80e4d378196ff26588d636e2a6c54ea14d151c093ba30aa60a1b2",
+      "git_blob": "9f5d2ceef767de331b792dd03f13f73a7abcf410",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_a60_actual_material_chord_center_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-fold-source-a30-original-48ring-K65-to-K81-G3-G5/run.json",
+      "bytes": 111914,
+      "sha256": "5d43b64622d6778fe982d4bd29f7c46ea2d00a969e10ac9c51808e3cdc594271",
+      "git_blob": "fe2a97633012755771d36e7e9121171eebf2047b",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_actual_48ring_K65_to_K81_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47379568345/extension-1-H150-four-measured-L3-to-wide-shoulder-actual-corrections/run.json",
+      "bytes": 107349,
+      "sha256": "34e074a4b78fb9929a738eebb6e5e51f99cb4885887890eaacf27f5201784858",
+      "git_blob": "6cc84dac972a5e16e4a8abbe36c699de912f5af8",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_remaining_five_wide_anchors_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47341293163/extension-1-H010-H040-three-actual-wide-shoulder-fields-measured-interior-bands/run.json",
+      "bytes": 106940,
+      "sha256": "bada6d9cccba11903528dcc7e43061a360c92672d1517256793d2206e9a52104",
+      "git_blob": "c97887ade8a403fc929ff1ce10e1546276d8b25f",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_measured_wide_parent_source_relaxation_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47274920796/extension-1-H150-actual-original48-three-anchors-source-L2-to-L3/run.json",
+      "bytes": 106056,
+      "sha256": "66be6d9e8b9bb9bb5ff5dafa73f3221f5ec0a46e52586e7ad6b6b39271378cea",
+      "git_blob": "cba7e2f20f98c08687efa7baccbaf576e735a9e7",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_outer_actual_L2_to_L3_three_anchors_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47289328048/extension-1-H060-canonical-first5-full-fixed-phase-tangent-G3-G5/run.json",
+      "bytes": 105359,
+      "sha256": "a5c1b433fe4592e2e3218f29c038ec56ade454a41bcda71e2e5dd8528f5c47f9",
+      "git_blob": "9e017078f66a82ba95a4fc4462820d7296d40700",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_canonical_first5_complete_phase_tangent_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47200813531/extension-1-H060-full90-actual-M11-to-M13-membrane-peak/run.json",
+      "bytes": 105288,
+      "sha256": "89f42395fff6d5c2cac08dd961d524bc8b451b64f0b0db3e1ea23c8b4ee7c429",
+      "git_blob": "59ee056bfb2d562dc936b1052e35caa790cd1ac6",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_actual_H060_full90_M11_to_M13_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47377566574/extension-1-fold-a90-K65-M9-measured-material-center-G3-full-section-resume/run.json",
+      "bytes": 105224,
+      "sha256": "cbd468d7c9c144e37196e828beb098b4d76b9e130480c3d5025de69bc68af9e9",
+      "git_blob": "49f46f169f398beff17c27d09d3c18f2ab54913e",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_center_64ring_material_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47394422287/extension-1-D150-actual45-own-zero-face-complete-material-control-replay/run.json",
+      "bytes": 105113,
+      "sha256": "d6a182677f530c2357f269c5edc9e51bd6a41d67b82bd186647e925a837cf725",
+      "git_blob": "22504429bf77654075e177f698e8a8e24738aed1",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_D150_actual45_control_replayed_event_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47304670579/extension-1-H150-measured-h010-three-h040-full90-broad-meridian-actual-relaxation/run.json",
+      "bytes": 104852,
+      "sha256": "9fb13ccfebce790163bba6b1f74f1b2ad5490260852f99c4e6cb66224cacb215",
+      "git_blob": "75c783110acffd17f82fafbbbe2b13cba8443396",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_measured_outer_L3_to_wide_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47391155818/extension-1-H040-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/run.json",
+      "bytes": 103564,
+      "sha256": "bab70cabbaf10e528ed04760d666567fcbe82979dd603bddb42e162a9f4dcb28",
+      "git_blob": "0a28a6c16ed8a4dd944e52094e8fa1a2cd726126",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_H040_outgoing45_actual_zero_face_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47342392457/extension-1-fold-a45-original48-measured-material-center-parent-source-replay/run.json",
+      "bytes": 102300,
+      "sha256": "ec0bde6ed1c8682d0a6b3521df64693e914c38968b488473aaf1e69edc7c2063",
+      "git_blob": "529b5a119fa820cb4355a3a3d7859a94081116a9",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_center_a45_original48_verified_producer_sources_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47350839421/extension-1-H060-outgoing45-actual-zero-face-and-one-sided-KKT/run.json",
+      "bytes": 102040,
+      "sha256": "41bedc89f99a21c71bbd170c00d06b49e1804cdff0f758a8b153ba6ce65e25b5",
+      "git_blob": "69470324b0cc2166ee07487aafcb4dc7d651aa7b",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_H060_outgoing45_actual_zero_face_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47417867513/extension-1-H020-zero-H080-full-4107-shoulder-states-from-archived-native-grid/run.json",
+      "bytes": 101733,
+      "sha256": "1fbfe34a898407e78bce807cd48091e93542c58c0b02bcf053ba254106c6d1cf",
+      "git_blob": "99b05e76fa15379342cf5785d0992f924ddb09eb",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_two_shoulder_states_from_archived_native_grid_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47325759696/extension-1-fold-a90-original64-actual-M9-center-in-registered-material-space/run.json",
+      "bytes": 99604,
+      "sha256": "f940444453c9687afa1bcc5ae15b463380edb77e223b597206c5054432e06b6f",
+      "git_blob": "383d7a95a848e56da5c7168aa8ee8b1374ea768b",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_center_64ring_material_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47214967981/extension-1-H150-h010-original-a0-a30-from-i12-to-i23/run.json",
+      "bytes": 97423,
+      "sha256": "44e71f4cf0da290326b9cb665a80dfbe12a35b2777b2a4a54046e14f68522568",
+      "git_blob": "beb319afadfb394ae0921835e879fedfa4042061",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_stepwise_two_parent_predictor_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47168598134/extension-1-H060-three-actual-M9-anchors-to-M11-membrane-peak/run.json",
+      "bytes": 96471,
+      "sha256": "affc953156606fae2894992b27e4a5be955299f652f5de63833f1a7cb2a119c4",
+      "git_blob": "9dc65a65083e873fa4611a16a6ab12456a0b6b69",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_actual_angular_M11_three_anchors_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47398789644/extension-1-H020-H080-three-actual-3711-equator-and-shoulders-4173/run.json",
+      "bytes": 94153,
+      "sha256": "7cd64dacb664dd164a78a7c4a0f4fd48d039d76af98859cb64189a0c688b9727",
+      "git_blob": "64f6142150c3298acfab31a66ae661f2e43c6297",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_measured_local_peak_relaxation_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H080-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/run.json",
+      "bytes": 92312,
+      "sha256": "a13e07f5dba38bf71c1b969d2cb1494678624aad6d25a58ac5dcd84cb4d2a042",
+      "git_blob": "cd2bd9ef9befddf4cc5c66a829c5852b4091aa16",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_H080_outgoing45_actual_zero_face_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47450905019/extension-1-H010-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/run.json",
+      "bytes": 92312,
+      "sha256": "329cb00fcda9df272b9d8d2099a3eece0e1eefc66d020d9e7bb966fb442662bd",
+      "git_blob": "013dbcb4e5f8c99c7f4a321676c5cd143716955b",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_H010_outgoing45_actual_zero_face_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47408445327/extension-1-H020-zero-H080-full-4107-actual-shoulders-separate-native-caches/run.json",
+      "bytes": 91774,
+      "sha256": "ef2dc21ed24654c76026e521c1b5d4ad0d5611625a33bdc1c2d17b907b8203ff",
+      "git_blob": "0e3b31ea16ef0661805e7fa8be86c036b56cf355",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_two_shoulder_fields_scoped_preconditioners_4f20805d.py"
+    },
+    {
+      "path": "results/runs/46979793964/extension-1-read-F90-feasible-H060-K17/run.json",
+      "bytes": 89087,
+      "sha256": "9768334e8445103811a4ba2b43ffed61f8c8224cef4f078bf67857c237715dd6",
+      "git_blob": "2e260d0ad1aa1faf898b927bb95eb6a9a22d9de4",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_feasible_path_4f20805d.py"
+    },
+    {
+      "path": "results/runs/46980273054/extension-1-read-F90-feasible-H060-K17/run.json",
+      "bytes": 89087,
+      "sha256": "161370d6247e37b568b046dc3d4fdf6bd09d9e12f55378a4d9e97c9879e71835",
+      "git_blob": "4dd242bbc97592ecc7dd3c107e472f93ffe4451d",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_feasible_path_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47191054342/extension-1-H150-h010-actual-L2-positive-i3-to12/run.json",
+      "bytes": 88764,
+      "sha256": "3c32351ea0279aa1a78d4bfcd6e9f43b94133687343ca9c3929b5579105c5131",
+      "git_blob": "bc2c9cb6e06d473b9a47a72eb3b8774c0cbfa710",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_stepwise_two_parent_predictor_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47457971285/extension-1-H020-actual-outgoing45-stationary-zero-static-tangent/run.json",
+      "bytes": 88447,
+      "sha256": "d8e8d7f9305aa93f943fac81212d377a51892e9d630a7a73fe164882ee5b5063",
+      "git_blob": "ebddd3bfbe843ff5281619316a81c979fcff2ae2",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_H020_actual_zero45_static_section_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47270394616/extension-1-fold-a45-original48-K65-M7-to-M9-reuse-actual-native-components/run.json",
+      "bytes": 88162,
+      "sha256": "def65d107b99eb9e3d7dd98514e35978aa4943b442fdf339991c06a0906e8690",
+      "git_blob": "a4dc61d2052e7fc737dec32b84732b316f20ea62",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_a45_actual_original48_K65_M7_to_shared_M9_center_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47141520823/extension-1-fold-source-a60-original-48ring-K49-to-K65-G3-G5/run.json",
+      "bytes": 87916,
+      "sha256": "13a437d02638d6d16f75e3ca88ba40431f9ce158733057e1efc19ad1d7c6d808",
+      "git_blob": "45b981f72faf616a8ec65b487d6f41e8844f724c",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_actual_48ring_K49_to_K65_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47149935428/extension-1-fold-source-a45-original-48ring-K49-to-K65-G3-G5/run.json",
+      "bytes": 87916,
+      "sha256": "131ed6826b08453bf6a147f0e5b17310dac25fd045cc8cf5164475d25015f4ac",
+      "git_blob": "32c195b9c3419df193ee55cc40881fcbbb86e893",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_actual_48ring_K49_to_K65_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47149935428/extension-1-fold-source-a30-original-48ring-K49-to-K65-G3-G5/run.json",
+      "bytes": 86809,
+      "sha256": "3140a557a0b47790dc31a15c6a75fbc0539dddda0ee5c8aaab55acbcc0f7c760",
+      "git_blob": "a6e655b7bfc94bd496a8866f32f3988c5a815dc7",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_actual_48ring_K49_to_K65_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47122671430/extension-1-H150-four-thicknesses-actual-zero-well-L2-source/run.json",
+      "bytes": 82464,
+      "sha256": "62ea289c4eeb400ffd121290c09adb13c1203484326aae7fa73d0db8fdf4f8a5",
+      "git_blob": "8f4db74dcfdc5c5f06f54cc48ae8ee79e3c676c6",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_multithickness_L2_anchors_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47309669649/extension-1-H060-cached-canonical-F5-actual-prefix-resume-step2p5/run.json",
+      "bytes": 82003,
+      "sha256": "9bb55b4049bfa63b7da2d154c7df1f716c057ae88f1c84c1d7049ebcac91ba3a",
+      "git_blob": "fd6e1226dc4f3b0d57bad4e29b8726fd8c75d26f",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_cached_canonical_history_resume_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47151843517/extension-1-H060-three-actual-M7-anchors-to-M9-membrane-peak/run.json",
+      "bytes": 81605,
+      "sha256": "22739661913960ddc493a722868c631f05e35fea1e2ff9d4a338100df6d13a78",
+      "git_blob": "2ba575f5d22064479a5225c082a16f0f64591cdb",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_actual_angular_M9_three_anchors_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47110704060/extension-1-fold-source-a90-actual-K49-to-K65-G3-G5/run.json",
+      "bytes": 79062,
+      "sha256": "9783af004df566c96ad2fcb7d5f795d4ce37669b08f34399c9d4939bddb67911",
+      "git_blob": "745ebc2c20d9c4c5fa5eef306403ac3e8f0b9d1a",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_actual_K49_to_K65_source_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47267791095/extension-1-contact-h020-compliant-free-actual-second-cycle-from-15-native-curvature/run.json",
+      "bytes": 77907,
+      "sha256": "5cf4dc5f3ad39c6755b30ccd71e7a847c2bc6a6c8d2f465dd2dc315f5dbc3c2b",
+      "git_blob": "5b1ddf39b7b7d0af9fffd583a7ca0083f75e38a7",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "contact_H020_single_second_cycle_native_curvature_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47267791095/extension-1-contact-h020-compliant-sync-actual-second-cycle-from-15-native-curvature/run.json",
+      "bytes": 77907,
+      "sha256": "71d8a45d04bdacdf67d0d41a065039bf889cf9a253c1c09dec473ca04d63f6c5",
+      "git_blob": "0d70e285b320113caaf861a4708b3c27d0db2b69",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "contact_H020_single_second_cycle_native_curvature_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47267791095/extension-1-contact-h020-fixed-sync-actual-second-cycle-from-14-native-curvature/run.json",
+      "bytes": 77307,
+      "sha256": "115ac931638250b07b7ef4f571fd438701290ef9e4102300ca7f26cd50a659df",
+      "git_blob": "3bc5ffc176ea7e2c6abd2cb619afd121d3e1ad4c",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "contact_H020_single_second_cycle_native_curvature_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47267791095/extension-1-contact-h020-fixed-free-actual-second-cycle-from-15-native-curvature/run.json",
+      "bytes": 77302,
+      "sha256": "9888e70b73a138ccdcb5fca96c3833c351b96f6f6b8d0890f2c5547957e51f29",
+      "git_blob": "ebbd03c03ac6376cc7cf0a98774ccc4cf3e54dc9",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "contact_H020_single_second_cycle_native_curvature_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47114020726/extension-1-fold-source-a45-actual-48ring-K25-to-K33-G3-G5/run.json",
+      "bytes": 75610,
+      "sha256": "f881dfba89a67e0be477663d805d204578b15e888831b3207e24bd2249800a00",
+      "git_blob": "9ef3cf4ddcfa674db79603d70e92299ea89fdbe9",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_native_angle_actual_successor_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47110704060/extension-1-fold-source-a30-actual-48ring-K25-to-K33-G3-G5/run.json",
+      "bytes": 75445,
+      "sha256": "e190ac65ab308c3ba05cb1832920c3f28f2e2959b69dfeac2e4051c0e2e230fd",
+      "git_blob": "25e70c579779162d84391a9ff76b547e3d87013a",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_native_angle_actual_successor_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47110704060/extension-1-fold-source-a60-actual-48ring-K25-to-K33-G3-G5/run.json",
+      "bytes": 74562,
+      "sha256": "460431cef445c03a00834e47ebfe5c09df8b2f7a7a1797d6585aaec3c948c285",
+      "git_blob": "15fde5b1e620b375d5c2c539fa6f1d72506a1463",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_native_angle_actual_successor_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47307763421/extension-1-H150-h080-75-actual-i09-to23-positive-material-G5-odd-orbit/run.json",
+      "bytes": 71714,
+      "sha256": "a3c7a15f78d55328eff57061beebe385cedaec40bcbdf4e43eec0bf0025d5226",
+      "git_blob": "a953182086c60dd2534a7d4a6cf47a27e6de2cff",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_actual_registered_path_groups_source_orbit_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47133821200/extension-1-fold-source-a30-actual-48ring-K33-to-K49-G3-G5/run.json",
+      "bytes": 70734,
+      "sha256": "de88d603dd61b150d19356546977cc7fbc7c211f5b714c819fb3eaea063e2d34",
+      "git_blob": "f4156f537d88790925d2a9ffc86fcf20b68d6eba",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_native_angle_actual_successor_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47122671430/extension-1-fold-source-a60-actual-48ring-K33-to-K49-G3-G5/run.json",
+      "bytes": 69850,
+      "sha256": "a6d1bc1b0561bb358ac91123308646032dd1c302dbcbfa1361bc36fca7ad8923",
+      "git_blob": "aa516baabca2b6a1775832242d1871ff72547921",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_native_angle_actual_successor_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47133821200/extension-1-fold-source-a45-actual-48ring-K33-to-K49-G3-G5/run.json",
+      "bytes": 68796,
+      "sha256": "f2ceb1dcb2d01201214e4117fe18864b78d2724411f685a1c802b6b3e289c6a1",
+      "git_blob": "b68e891a332e003a6fe8a6a1ed44482f81be9075",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_native_angle_actual_successor_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47136847566/extension-1-H060-M5-to-M7-three-actual-L4-L3-anchors/run.json",
+      "bytes": 66740,
+      "sha256": "c48b97ce1fd971194b25692c67c292d1db25d1f483299f75b16a67747dae2991",
+      "git_blob": "307dfda474fb8a904122ad249b71d8bd10496030",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_actual_angular_M7_three_anchors_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47084885064/extension-1-fold-source-a30-actual-48ring-K21-to-K25-G3-G5/run.json",
+      "bytes": 64648,
+      "sha256": "6eafb32218584d3d6e559a89aeaecf4033424a4ef383717502595174889a2150",
+      "git_blob": "9942941a84075a1d71a315c34e2a065738311332",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_native_angle_actual_successor_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47014392602/extension-1-fold-schur-a90-K25-q48/run.json",
+      "bytes": 62097,
+      "sha256": "3e8928f77f4d02e9bec18236ef63706fc5dc7d5934600ee82ad79473e1499f18",
+      "git_blob": "af215682657d4e38fc6f03467ecba9379def7a03",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_fold_newton_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47377566574/extension-1-H010-two-measured-shoulders-full-gauge-metric-resume/run.json",
+      "bytes": 61939,
+      "sha256": "939c48b2908dbccbdcecd9054f93e63d956638f8efbf01978a121bc8e733b51c",
+      "git_blob": "5dea9878b242be1e461ea37037fc1850bfb18027",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_H010_shoulder_metric_recovery_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47464102611/extension-1-fold-a60-exact-chord-3745-common-material-fixed-wall-and-amplitude-relax/run.json",
+      "bytes": 60244,
+      "sha256": "c1515cc186de424ef1c02b932d80a869a729a23e577b650bfa20b62b231cc7be",
+      "git_blob": "c124074969a58d9ea374ebf8100c65742085c8dc",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_a60_actual_3745_fixed_section_relaxation_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47102319913/extension-1-fold-source-a45-actual-48ring-K21-to-K25-G3-G5/run.json",
+      "bytes": 60233,
+      "sha256": "3d1b8d0eb8eaa354f81b008071f74c350079572cdec8f41a7062ac23b660e543",
+      "git_blob": "f5cc68eae56de347c7e6cb7fe32e62ccec8ff178",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_native_angle_actual_successor_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47102319913/extension-1-fold-source-a60-actual-48ring-K21-to-K25-G3-G5/run.json",
+      "bytes": 60233,
+      "sha256": "919358c72e8347cc111801dfaf6c6c3b57d9af86f3769229355cbbd34ffd3f00",
+      "git_blob": "e40240c1f6752d4107ba4d81fd54a0485df5515d",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_native_angle_actual_successor_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47102319913/extension-1-fold-source-a90-actual-K33-to-K49-G3-G5/run.json",
+      "bytes": 59781,
+      "sha256": "3848a986cccf4b336f4fc2ce33eaa87dee49af659f7f784c5439707f95fa1579",
+      "git_blob": "196d5deae42e92d7a59324307feec73c61c16929",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "fold_actual_K33_to_K49_source_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47283505948/extension-1-contact-H060-fixed-sync-and-compliant-free-sync-11-signed-source-fields/run.json",
+      "bytes": 58013,
+      "sha256": "14ee55578ac9fcceb7f751f85847bed96ae0df6f97ce74dd90ad1e727d2174f6",
+      "git_blob": "6d0d8212f0f1353b43742062174da23b807b6366",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "contact_H060_three_fixture_shared_source_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47417867513/extension-1-H010-full-and-zero-4371-to-4503-at-the-measured-face-extrema/run.json",
+      "bytes": 57497,
+      "sha256": "2bc5998716c1613fe1a93554aa1078f5db69c24ab4b3257c16babf10f1b44c52",
+      "git_blob": "6882c4656629e8133b90e0aaa000e455278c3bc2",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_measured_face_extrema_meridian_continuation_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47232027285/extension-1-H150-h010-h020-sixty-actual-i3-to12-shared-odd-orbit/run.json",
+      "bytes": 56659,
+      "sha256": "38b532d1100d175e6911d08e25d209f1144e438d16083ec33c55b10e9d93a064",
+      "git_blob": "b3408447347540ea7e1fb9698877d37fac2da177",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_actual_registered_path_groups_source_orbit_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47214967981/extension-1-D150-60-actual-positive-i4-to23-odd-source-orbits/run.json",
+      "bytes": 56630,
+      "sha256": "b782581808316d04a6274bc3ec8caec0573f5fa8091fb80cc34acbd936a72045",
+      "git_blob": "8fddac70669b9cbc679ad8f8f114118937384f9a",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_fixed_path_angular_source_4f20805d.py"
+    },
+    {
+      "path": "results/runs/46931697963/extension-1-free-angular-h010-a45-a90-K25M7/run.json",
+      "bytes": 56441,
+      "sha256": "5192a71a8602442f52d7c372a082f44ffd8ef88f9ba71f4d21cc1a688dba6bba",
+      "git_blob": "d6563ca3fcb109ddaa38e22227fcd111115c5a05",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "free_paths_run_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47398789644/extension-1-H010-two-actual-4239-inner-shoulder-fields-4371/run.json",
+      "bytes": 56234,
+      "sha256": "93c9bf1fddd88a0ec3b900918e48c9bf193074a3a4d6adf16d6efa7230b84ef0",
+      "git_blob": "9533e65de01a3fbd6ed4a1f49f983c07f09056ae",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_measured_local_peak_relaxation_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47339909482/extension-1-H080-actual-phase-history-saved-prefix-material-increment/run.json",
+      "bytes": 55781,
+      "sha256": "68eaf8e31904683c9c325cef0e8ff4e22d137db643dba4069dbd0fc2cb448ac4",
+      "git_blob": "4e0bb2c815e0254ff64c834d8deebed339841832",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_archived_increment_cached_history_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47339909482/extension-1-D150-actual-phase-history-saved-prefix-material-increment/run.json",
+      "bytes": 54194,
+      "sha256": "6d61d42f66936e68968f837df68de95485d18f12b085f61b38a60e327a3abf31",
+      "git_blob": "38afe7f7db308a67031a6dd6425fab791457413a",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_archived_increment_cached_history_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47341293163/extension-1-H040-actual-history-from-saved20-material-increment/run.json",
+      "bytes": 53955,
+      "sha256": "07dac381d9cb0f1eabd722fbb85bf2059571be4fd50920be4f57d02148f3c389",
+      "git_blob": "2cfaece1aa8ecaba7dd71ca8c23b167851ddf977",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_archived_increment_cached_history_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47404844908/extension-1-H010-actual-35deg-iteration65-cached-G3-inverse-continue/run.json",
+      "bytes": 53921,
+      "sha256": "f70065f2cb66dbd66cd6419a097381753650342c37a7dcef077f51d782e3c939",
+      "git_blob": "7939841d72dd82c0957c926c4ce5a8f9a06c040b",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_actual_history_from_archived_force_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47370170054/extension-1-H010-two-3975-to-4239-shoulders-joint-source-knot-assignment/run.json",
+      "bytes": 53663,
+      "sha256": "2f107619dc68ded147b064d39bce6f30fe7d3234b440de0425d27bfb69a7ef9b",
+      "git_blob": "9ce7b4a0b8e17a55c2796f980e01e17fccda4321",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_H010_joint_support_knot_assignment_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47379568345/extension-1-D150-one-measured-L3-to-wide-shoulder-actual-corrections/run.json",
+      "bytes": 51674,
+      "sha256": "95aafe761e963c9e0119495bf483ac42d137a2eb830a422a1efc184c4ed76620",
+      "git_blob": "6d319a4a2bd45d3d79235e6c3b7da26a0c6d4c0b",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_remaining_five_wide_anchors_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47432932029/extension-1-H080-full90-retained-4107-two-measured-exterior-shoulders-4239/run.json",
+      "bytes": 51137,
+      "sha256": "cd182aa65ec2cb0942976f61e4ec68e90cf8b389e4a2b979c71685c3e87626ef",
+      "git_blob": "96de4bd74dd1868c330a735e25a4ae55da03c54f",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_H080_measured_exterior_4239_relaxation_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47156224346/extension-1-D150-L2-actual-amplitude-five-angles-i1-to3/run.json",
+      "bytes": 50873,
+      "sha256": "9291c19b7b70be4badc8c3198f87b2dd9c77c7c188430e020ecfd31c4df867a7",
+      "git_blob": "3d871d5345d97ffde67e139dfe06b1d28b988bf3",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_stepwise_positive_fixed_curves_4f20805d.py"
+    }
+  ],
+  "recovery": "Restore exact tracked bodies from source_commit; no shell calculation is repeated.",
+  "excluded": "All point results, numerical CSV files, figures, source scripts, parameter files, accepted report text and other sessions remain outside this selection."
+}
