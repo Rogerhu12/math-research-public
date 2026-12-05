@@ -31,7 +31,7 @@
 - R45真实annuli为单位measure的明确缩放副本。固定entire $Y_{b,r,d}$ 在native参数整当且仅当 $M_d\in T^r$（b真生成）。r1无条件，usual∞给r2；全部移动分母与复增长已付。
 - R45 exact radius：ordinary eligible b，r≤ord M时≥1，否则 $p^{-1/(p-1)}$；惰p原P与固定Y的radius恰 $p^{-p/(p^2-1)}$。没有把固定p渐近冒充统一height。
 - R45全深独立：任意有限素b>357、全部有限深度、两原d及(a,b)=1的整数缩放Y在含logz和全部整数缩放theta/elliptic的共同域上代数独立；差分引理与real-period证明完整。联合平移首jet界保type gap/双尺度，arch省旧清极项；原整数缩放有联合O(r) cutoff且den不移，polylog小窗对更大研究p无principal收益。
-- R44正beta模型：同一degree $N/8+O(1)$ 的有理正 $G_N$ 在全窗保两原H modp⁴；Gaussian/Radau处理奇偶共振。char0 rank q、modp rank q_p是无条件基线；实际beta谱在惰p为Fp、split为Fp²，全部原weights四位明确。
+- R44同一degree N/8正beta模型保全窗原H四位，char0 rank q/modp rank q_p均为基线；实际谱及共振已全付。
 - R46跨nongenerating b的饱和native整组合：余维≤wild+r(τ(p−1)−1)+max(0,r−ord M)，全部译元同系数。r2 simple zero只多一个principal条件。
 - R44正矩阵整行：以原 $a_{d,n}/\sqrt d\in\mathbf Q$ 的整前缀坐标平方和作对角，固定正Bezout阵同一非零det在两原bad下有一整行 $p^8$；通常保证仅 $p^4$。当前每窗收益O(N)、成本O(N²logN)，尚无净矛盾。
 
@@ -56,6 +56,9 @@
 
 - R54双标负支整Selmer=F/O；BT2020 GL2-type rank1逆给所有负混合角L′非零及该ABV coefficient-Sha=0。指定κ_qr未识别；若正MW两行独立，其双标socle恰原Sha[p]。
 
+
+- R55原全部order-p L′零等价各真coset同一指数小正值；shortest-line全误差O(h/√q)，短段至q^(35/256−ε)及product windows已控，q^(1/3)等中段仍欠。
+
 - R52固定惯素池的相容HNF与整syzygy付全球原像；无条件canonical entire R保每个原矩形理想，coeff≤√2 gcd(w_i³,w_j²)。有限S饱和指数log O_S(N)。仍须同类R无限支持，completion列不可当代数列。
 
 ## 当前路线与未付处
@@ -66,9 +69,9 @@
 
 ## 实际同步与规则
 
-09:34–09:38 UTC终端恢复，旧cwd已消失；在同路径重新depth1/tree:0部分克隆两库并真实pull main成功。公根/题面/私根blob均未变。此前终端502期间API CAS不记作pull。09:54 UTC环境再次reconnecting，终端收尾报告network approval取消；远端核R46精确子式已推、全窗补篇未推，按根8/17改fresh-head CAS保存。恢复后不重推旧R7或11f18dcc补篇。10:39及11:04重试仍502；两库API核规则未变，不记作pull。
+09:34–09:38 UTC终端恢复，旧cwd已消失；在同路径重新depth1/tree:0部分克隆两库并真实pull main成功。公根/题面/私根blob均未变。此前终端502期间API CAS不记作pull。09:54 UTC环境再次reconnecting，终端收尾报告network approval取消；远端核R46精确子式已推、全窗补篇未推，按根8/17改fresh-head CAS保存。恢复后不重推旧R7或11f18dcc补篇。10:39、11:04及11:25重试仍502；两库API核规则未变，不记作pull。
 
-- public_read_commit: 1b75d433d513cf16697484230336231f0dded92c
+- public_read_commit: 23582842592f9524a3b4ed76e60fd3171409abd9
 - private_read_commit: 5edb72d8a36700aa1a26cc6d6782abcc0e30f416
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

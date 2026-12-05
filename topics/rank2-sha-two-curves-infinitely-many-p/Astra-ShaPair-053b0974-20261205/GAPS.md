@@ -447,3 +447,6 @@ R53全局检查确实缩短一项：负rank1通常strict kernel已经通过每�
 
 
 R54又支付一项真实负支：从single-mark全零及double-mark根号−推整Selmer F/O，经已刊CM GL2-type rank1 converse得到所有负混合角简单零。唯一残class在新增prime真非零，但未识别为原κ_qr。双标正分支在两known MW row独立时严格等于原Sha[p]，显示缺口仍是原几何生产者/正even因子，而非负角未非零。
+
+
+R55对原两positive odd branch给exact全coset等值与原短线公式。支撑≤q^(35/256−ε)及θ<kt<1−θ的product windows已可排除总大误差，仍不是全角NV；尤其q^(1/3)未覆盖。这里保同一原字符而非换unmarked正权模型，故剩余是确切signed中段或所有coset共同等值的不可能性。

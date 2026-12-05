@@ -271,3 +271,8 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 ## R54：两个标记的负支全部混合角恰rank1
 
 完整证明：[双标负支](results/R54-the-double-marked-negative-branch-at-all-mixed-order-p-angles.md)。在R53活动q之外添另一惰r，single-mark负socle=0使double-mark残群注入r的1维transverse。真实Gauss根号为−，BT2026 rank0逆否给非零rational Selmer，故整W-Selmer恰F/O、两标皆活动时两处残local都非零。根亲读BT2020 Invent220 Th4.4全部GL2-type范围，得到每个实际混合χ_qχ_r负L′非零、该ABV rank1全Sha有限且选定coefficient-primary为0；任意两标可同取R51受控packet。原正侧若两已知MW行独立，double-mark残Selmer准确就是原Sha[p]；没有借负支去掉它。真正κ_qr生产者/指定外J下的正even中心值仍待比较。
+
+
+## R55：两原odd导数的每个真实角陪集恒等式
+
+完整证明：[原逐coset公式](results/R55-the-original-odd-derivatives-on-every-angular-coset.md)。原全部order-p角L′同时零当且仅当p个真S_d(c)全相等；共同值精确(1+q⁻¹)F_d(b_d/q)/p，为指数小正实数。原root+中心≥2阶使Mellin反演无残项，惰q Euler ψ((q))=−q全保。原ray相位与最短primitive方向公式的总误差O(h/√q)，单line径向误差经Poisson升指数但全尾不冒称指数。β33/64下双独立角短关系给≤X^(35/256−ε)方向的power-saving全q异常集；另有确定product windows θ<kt<1−θ。中间如length X^(1/3)仍未控，未由部分短线估计推出原非消失。

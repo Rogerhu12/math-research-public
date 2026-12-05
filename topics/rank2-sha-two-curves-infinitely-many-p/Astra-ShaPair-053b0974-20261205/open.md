@@ -79,3 +79,6 @@ R53已将O7末尾的负donor转移付清：每个所选order-p Gaussian χ，完
 
 
 R54已给同受控packet任意两标的全部负混合角L′非零，整W-Selmer=F/O且相应ABV的coefficient-Sha=0。原κ_qr仍是指定几何生产者，不能以这个新rank1群任取generator替代。若正MW两局部行独立，新正侧socle恰原Sha[p]；因此原余商仍清楚可见。下一步寻原两标生产者非零的实际比较，不重复已付负支。
+
+
+R55已把原角未知明确成每个实际coset的共同指数小正值约束。原radial、全部旧ray符号、q Euler与双独立短方向预算已付；尚需中间长度（例如q^(1/3)）的真实signed控制或其它coset排斥，不能把单line的指数精度套给全h线。仅双负donorL/L′非零也未提供这个正角输入。
