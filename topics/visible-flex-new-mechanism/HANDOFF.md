@@ -6,7 +6,7 @@
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-05 05:15:28 UTC / 55809b9dce357d12591055665f1b9f0332da7469**。
 私库最近实际终端 pull 为 **2026-12-05 05:15:28 UTC / 2208b4026c4a673a0b69e559250cf112cfe60dc3**；QUEUE本会话/2026-12-02进行中。
-[Native90](notes/2026-12-05-native90-real-terminal-pulls-and-the-unchanged-public-and-private-rules.md)848bdc57/9fc195c9，attempt40/J145543200777；push e69c6f6f/art15914584959，实际heads三README及QUEUE同，0科学重复。**Native91于05:00:22请求，J145553465249排队；未核实际pull，当前绝限05:44:25 UTC。保上两句自动接口。**
+[Native91](notes/2026-12-05-native91-real-terminal-pulls-and-the-unchanged-public-and-private-rules.md) attempt41/J145553465249；公开两次实际head55809b9d，私2208b402，push3582c29c/art15916852528；三README及QUEUE同，0科学重复。下次实际pull绝限06:15:28 UTC，提前排队。保上两句自动接口。
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714。每pull/NFF即查双README，变只读差异；NFF立刻真pull--rebase重推，禁force。
 无电脑，根§8小UTF8 API；科学仅公开Actions/数组仅工件。H<10KB/open<30KB/其他<100KB。三Astra ultra各守global/exact/cap，断则followup，不重启。
 
