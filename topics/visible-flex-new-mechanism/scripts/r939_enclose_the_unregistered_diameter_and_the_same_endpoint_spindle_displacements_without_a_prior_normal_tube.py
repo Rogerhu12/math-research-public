@@ -41,7 +41,7 @@ def raw_controls(z,it):
     X,V,K=a
     upper_core=frac(z['pole'])-frac(z['inner'])*frac(z['S'])
     lower_core=frac(z['pole'])-frac(z['outer'])*frac(z['S'])
-    mode=np.arange(len(weights))
+    mode=np.array(list(range(len(weights))),dtype=object)
     coeff=[];points=[];L=F(0);M=F(0)
     def packed(v):
         nonlocal L,M
@@ -82,6 +82,7 @@ def ffcloud(A,nang):
     exact=[[arb(2*j*k)*arb.pi()/nang for j in range(nang)] for k in range(kk)]
     ph=np.array([[[lower_int(x.cos(),T),lower_int(-x.sin(),T)] for x in row] for row in exact],dtype=np.int64)
     # Each query is an exact integer dot product. The scale and range assertions also bound every partial sum.
+    if kk>100 or np.abs(A).max()>128*Q:raise OverflowError('input Fourier range')
     bound=np.abs(A).sum(axis=(1,3),dtype=np.int64).max()
     if int(bound)*(T+2)>=2**62:raise OverflowError('Fourier dot budget')
     y=A.transpose(0,2,1,3).reshape(-1,2*kk)@ph.transpose(0,2,1).reshape(2*kk,nang)
@@ -157,7 +158,7 @@ def certificate(z,nang=128,nr=22,cap_na=96,nq=25,net=14):
         for sg in [-1,1]:
             q,v,du,dl=cap_points(z,it,sg,nr,cap_na,nq)
             pts.append(np.array(q if it==0 else v,dtype=np.int64));ce.append(du if it==0 else dl)
-        err=max([err,*ce],key=float)
+        for other in ce:err=(err+other+abs(err-other))/2
         width=integer_width(np.vstack(pts),dirs)
         if it==0:
             cosine=(1-arb(1)/(2*net**2)).sqrt()
