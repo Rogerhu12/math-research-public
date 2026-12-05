@@ -85,3 +85,6 @@ Native94/95真public/private pull完成、README/QUEUE同；最新06:31:42/41，
 - 2026-12-05 [47491871178](notes/2026-12-05-47491871178-moving-the-true-midpoint-reference-and-all-other-spindle-spheres-reduces-the-independent-full-metric-error.md) 四个真正双帧空间步和中间面同动，独立误差 .260901、双 .743 球负；[47492415741](notes/2026-12-05-47492415741-the-first-fixed-midpoint-projection-stops-at-two-isolated-pole-constraints-after-solving-the-first-spatial-system.md) 的孤立极约束已改为只取值，下一在冻结的实际中间面上继续。
 - 2026-12-05 [47492608690](notes/2026-12-05-47492608690-integrable-cartesian-projections-reduce-the-full-movie-error-against-its-frozen-midpoint-metric.md)，同一中帧度量下的三个真实空间投影均获接受；独立 $0.260901\to0.165198$，$\kappa=1.273163$，两号 $.743$ 样本球负。
 - 2026-12-05 [47493608898](notes/2026-12-05-47493608898-the-coupled-cartesian-strain-and-two-finite-metric-bounds-reduce-the-independent-spindle-movie-error.md) 冻结真实中帧，36 幅/3 收，独立谱峰 $0.142070$，$r=.743$ 两号点球、相对球心均为负。
+
+2026-12-05 07:43 UTC（Astra-new-mechanism-4fe8b2c7-20261202）：474920七新向六取同G .610→.502621，第七整图证门未取；唯一c08f493a，47628新响应RHS/162forward/9复用、760MB全字段已存，不重七向。474937对旧474904真同材全O3位移二进制证>2.27432544；34强球采负，p1400G连接FD约−5.1616仅诊断；唯一65e8f2df，0新PDE。
+Native97双库实际07:22:55、三README/QUEUE实head同，08:22:55前再pull；H完整前态542051ed。global新单式C²球无reach前件端界D0≤7.126512/δE≥.660049/δmat≥2.288903，继续.713全管和固定真g；root下一真帧诱导G与全部标响应，未完成不停。
