@@ -1,0 +1,19 @@
+{
+  "folder": "results/runs/47470335805/extension-1-a45-h00285-connected-saddle-from-actual-middle-negative-reaction",
+  "producer": "47470335805/1/a45-h00285-connected-saddle-from-actual-middle-negative-reaction/15922240867/4157ddd5f95d67ab48a127f011e60a9930e5f4a2c5d26d8ae5b74c18aa4f8029",
+  "manifest": {
+    "bytes": 601390,
+    "git_blob_sha1": "433f9b2372416fee018095e68327d0397facd594"
+  },
+  "progress": "points/section-005/G3/progress.json",
+  "first_variation_index": "points/section-005/G3/states/blocks/fast_inner_eg_8fb3ebff14ed01f80fd51896943c0d29ea70b0ad03122fb25428e9f1a572e076/index.json",
+  "files": {
+    "connected_root.json": "3dc417434966cb77f29f5ad7f8089e9f462748ad85c6f05ab9345dca1e204474",
+    "connected_seed.json": "24e80e8df8a8d90a444af8058ae6998eeacb85f9303247c1a58bd013a4b4aca3",
+    "identity.json": "c2685acfb2772b78085dcb8c961d0afc13b256ffdf1fb3759ecfb0c8a8ad7b9c",
+    "incomplete.json": "c2bbd164b5101c69409d3550d05a3e05daeb0e4b3f6d17246f4684374b0aa982",
+    "material_registration.json": "9193d22898f1fffe01c208f756abddd85310a9a8ee55c104523b15155a908c94",
+    "points/section-005/G3/progress.json": "5eacfcbf47b9a4045a9a9cb710484685ea0740769b7e823b19deb38b848f5e58",
+    "points/section-005/G3/states/blocks/fast_inner_eg_8fb3ebff14ed01f80fd51896943c0d29ea70b0ad03122fb25428e9f1a572e076/index.json": "51c300256f5e4a28c4f758971941330c22aac940394fc3fd9fb74fbc71ca54e1"
+  }
+}

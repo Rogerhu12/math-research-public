@@ -1,0 +1,129 @@
+{
+  "angle_deg": 45,
+  "h_mm": 0.00285,
+  "native_reference_h_mm": 0.034,
+  "old_coordinates": 3720,
+  "added_material_coordinates": 24,
+  "fixed_section_dimensions": 3736,
+  "all_35_phase_labels_reproduced": false,
+  "producer": "47470335805/1/a45-h00285-connected-saddle-from-actual-middle-negative-reaction/15922240867/4157ddd5f95d67ab48a127f011e60a9930e5f4a2c5d26d8ae5b74c18aa4f8029",
+  "manifest": {
+    "bytes": 601390,
+    "git_blob_sha1": "433f9b2372416fee018095e68327d0397facd594"
+  },
+  "original_request_sha256": "ab52badcc43e3fbb3a5febf02108bee487f80305ee734e3882d2e0b3d2314d30",
+  "common_middle": {
+    "x_sha256": "84c2b2a8ab28ad4f4c35f630029ba635705052e62c837f2e0014324373936513",
+    "state": "points/middle/G5/states/e744e5d2abc928014d8392cb84db6ac40899484b31644d6cf2cd0681ffe8a108.npz",
+    "state_sha256": "e744e5d2abc928014d8392cb84db6ac40899484b31644d6cf2cd0681ffe8a108",
+    "C_mm": 7.456838297830067
+  },
+  "measured_positive_to_negative_bracket_mm": [
+    6.379547633116199,
+    6.648870299294666
+  ],
+  "four_connected_sections": [
+    {
+      "C_mm": 7.1875156316516,
+      "force_interval_N": [
+        -2.3605548167079467e-7,
+        -1.4513599634770324e-8
+      ],
+      "k_interval_N_per_mm": [
+        -1.0792052808800184e-7,
+        -1.0792043807159872e-7
+      ],
+      "G3_state": "cc7eafc3e119e4982b26f91cb6fdc4839c20bd45a6524ecd550d66b9e749191c",
+      "G5_state": "0d906706e23b1ab6f74d0f1b7bf24292a9ec7b3edc081d5681c1e2b611f0f04f",
+      "G5_x": "f920565532a15a8e36162b90b0ab10dbc5478a8181db6f7b926e7a93835c6b2c",
+      "G5_energy_J": 9.834274859962568e-9,
+      "G5_r_N": -1.2597673553210576e-7,
+      "G5_k_N_per_mm": -1.0792049543825757e-7,
+      "actual_parent": "e744e5d2abc928014d8392cb84db6ac40899484b31644d6cf2cd0681ffe8a108",
+      "correction_to_predictor_ratio": 0.019219958300634096,
+      "oriented_increment": 0.9836937522904854
+    },
+    {
+      "C_mm": 6.918192965473133,
+      "force_interval_N": [
+        -8.247200639696458e-8,
+        -8.203109502048094e-8
+      ],
+      "k_interval_N_per_mm": [
+        -2.1315501227690036e-7,
+        -2.1315492809779637e-7
+      ],
+      "G3_state": "d7cfd5e59a014cf7eabd675ee3aa9fd0db8845c929a01a4bb722ff49b4a13fa7",
+      "G5_state": "3b7d8f8b694b4e5b61f77236d2c8acc8fde47d5af39e92a4f9e9a23dfb01b164",
+      "G5_x": "d55500016bac47e139e3c919ba223084e911e7202e9695f44379a330b1b868ff",
+      "G5_energy_J": 9.862948766063088e-9,
+      "G5_r_N": -8.22515223130178e-8,
+      "G5_k_N_per_mm": -2.1315498028273966e-7,
+      "actual_parent": "0d906706e23b1ab6f74d0f1b7bf24292a9ec7b3edc081d5681c1e2b611f0f04f",
+      "correction_to_predictor_ratio": 0.019479358282565203,
+      "oriented_increment": 0.9835672988575228
+    },
+    {
+      "C_mm": 6.648870299294666,
+      "force_interval_N": [
+        -1.2996538077942343e-8,
+        -1.2557168201429562e-8
+      ],
+      "k_interval_N_per_mm": [
+        -2.999473298633551e-7,
+        -2.9994724307111793e-7
+      ],
+      "G3_state": "815e4c6103f68831f24cfc1b80343536e70fceff7159d62b33b17de731a64b11",
+      "G5_state": "f1b43970487a6540825b4d12a12f27833cf0166205e2d3aca99b64c7e68f31e1",
+      "G5_x": "ab9b1a3e9299680b6677fde11a3bdcdaa7f2fc74a36aa54d43e4499f11e14f02",
+      "G5_energy_J": 9.876269907520012e-9,
+      "G5_r_N": -1.2776820136585318e-8,
+      "G5_k_N_per_mm": -2.999472975141433e-7,
+      "actual_parent": "3b7d8f8b694b4e5b61f77236d2c8acc8fde47d5af39e92a4f9e9a23dfb01b164",
+      "correction_to_predictor_ratio": 0.01976113560043014,
+      "oriented_increment": 0.9834401350886098
+    },
+    {
+      "C_mm": 6.379547633116199,
+      "force_interval_N": [
+        7.760396337817554e-8,
+        7.804093673759642e-8
+      ],
+      "k_interval_N_per_mm": [
+        -3.70075897742755e-7,
+        -3.700758245766543e-7
+      ],
+      "G3_state": "d23787b3ceaaf626be42678ed54384ff717d3a0abc686bf00afa92af21651606",
+      "G5_state": "3422a4fcc1fa0811170266fea396121f14ca253f2b6a63391bfa86090c94d51e",
+      "G5_x": "e0189e737d8e6850c49c3a45bdef38d6c0efa1f0d547b817162b8940e6cd0ea0",
+      "G5_energy_J": 9.867934706576644e-9,
+      "G5_r_N": 7.782248582304503e-8,
+      "G5_k_N_per_mm": -3.700758711613194e-7,
+      "actual_parent": "f1b43970487a6540825b4d12a12f27833cf0166205e2d3aca99b64c7e68f31e1",
+      "correction_to_predictor_ratio": 0.020067341547354758,
+      "oriented_increment": 0.9833132616045159
+    }
+  ],
+  "unfinished_G3": {
+    "C_mm": 6.6062734156338525,
+    "x": "808d96cb56445f5fd307801bd68cc608e5ebbbf771776343ac24157b78de2c20",
+    "state": "0f121354f8d7a1ffcfa4a050e84ebc42b2bc4d2fd0d887334d877accf3491208",
+    "parent": {
+      "C_mm": 6.648870299294666,
+      "incoming_h_mm": 0.00285,
+      "predicted_C_mm": 6.6062734156338525,
+      "state": "points/section-003/G5/states/f1b43970487a6540825b4d12a12f27833cf0166205e2d3aca99b64c7e68f31e1.npz",
+      "state_sha256": "f1b43970487a6540825b4d12a12f27833cf0166205e2d3aca99b64c7e68f31e1",
+      "x_sha256": "ab9b1a3e9299680b6677fde11a3bdcdaa7f2fc74a36aa54d43e4499f11e14f02"
+    },
+    "projected_inf": 0.00004573957404977497,
+    "first_variation_completed_blocks": 328,
+    "first_variation_total_blocks": 328,
+    "full_tangent_complete": false,
+    "G5_started": false
+  },
+  "stationary_saddle": null,
+  "internal_barrier_J": null,
+  "critical_h_mm": null,
+  "scope": "The bounds are two-source force observations on four locally continued, fixed-amplitude fields. The fifth section stopped during its G3 correction."
+}

@@ -1,0 +1,53 @@
+{
+  "angle_deg": 90,
+  "h_mm": 0.00218,
+  "K": 65,
+  "old_M": 9,
+  "new_M": 11,
+  "source_control_rings": 64,
+  "old_total": 3744,
+  "new_total": 4524,
+  "retained_true_material_corrections": 24,
+  "pair": [
+    "results/source_receipts/a90_h00218_connected_internal_well_saddle_and_barrier_4f20805d.json",
+    "45ef7f1a0f069014f92a1860809dcdf4049ddf13e07b957263c61a3617b6bb3e"
+  ],
+  "connected_minimum_plan": [
+    "parameters/fold_a90_h00218_connected_minimum_4f20805d.json",
+    "c5c502838fc828bd06bd575661ce23e70f4e8c84453fb33b7b8055979a6c1639"
+  ],
+  "middle_G5_checkpoint": "c353bd50973e3feb46a5c84d8404fec91a18466c71dc5566e3169e38e36de295",
+  "run_manifests": {
+    "saddle": [
+      745293,
+      "b00ec4053d0cbb5641b26e2f96707e9da7986381"
+    ],
+    "minimum": [
+      300985,
+      "c22559f580e4d6b6719f31734269cf42f2c7b982"
+    ]
+  },
+  "operators": {
+    "scripts/fold_a90_h00218_connected_fixed_wall_root_4f20805d.py": "a7f8287b1e8304a1dcf291b0ecdce3086fa541dd0de67bc338ae102cb40c1069",
+    "scripts/fold_a90_h00218_connected_root_inputs_4f20805d.py": "35f215e1f355b3749e60dea12b2c0156725ed1c94a36704c93585e3eba4fd002",
+    "scripts/fold_a90_joint_h00218_adaptive_sections_4f20805d.py": "181eccce3a99d36a514d70cb03c75d366a936e80ec9fe777dd8c73b3ed88adca",
+    "scripts/fold_original_ring_fixed_wall_branches_4f20805d.py": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+    "scripts/fold_original_K65_branch_to_wall_inputs_4f20805d.py": "8c71571017e0f04ad02c5f4410ea9b2c08e63c344fc8c66a6d100865f2963a99",
+    "scripts/fold_source_native_angle_4f20805d.py": "f9ab1b77d2e42114d3efcf45e02be9b831250c9c449730f4c10c8c445ae087d2",
+    "scripts/fold_source_center_4f20805d.py": "b01497553dac953e8d110e79e8a05e7f36099dc0ab5de1224d32d122743a9c4d",
+    "scripts/fold_source_derivatives_4f20805d.py": "aa4c18e4505e8b9b794e85271240bf86b408e8be66b8cbd72020103dfc00a04a",
+    "scripts/fold_theta256_saved_arrays_4f20805d.py": "d51900a1fbc0229260beee9df8f94daa20eafa9f905e9b355d2c727c85b79aa0",
+    "scripts/fold_source_blocks_4f20805d.py": "5bf9ef5351f9d6fcb8779dc47d4825b0318051c7266d7ac3dc528a8950f3c267",
+    "scripts/fold_a90_connected_pair_actual_center_4f20805d.py": "8de2c293f4703475dda7f252a8987bc07794e4f79477a9bd1a0a453f7b5e9dc2",
+    "scripts/fold_measured_24_material_space_4f20805d.py": "a20bf6b339c99a0a7be893a084d069d00400983869615482bce7dab433ffdfeb",
+    "scripts/amplitude_local_angular_order_4f20805d.py": "c8ad9a40d45d515a113aae680249d8160bef4fec19c96cbdc8febc9768c97fe4",
+    "scripts/amplitude_angular_M9_reference_border_4f20805d.py": "9fb83097542959a153ac8daf192e8788701b0f4e6eba10c4ca2137126869f6d9",
+    "scripts/fold_K65_angular_deformed_border_4f20805d.py": "615afec2250a25612461b218d5375d51fc5d75b0ecbeaaed4af5542641e9d680",
+    "scripts/koiter_block_tangent_kernel_4f20805d.py": "87f356c6adda9b91bfed0dc83296b46f41cb19ec9b61dd8c01baad9e5c477c1b",
+    "scripts/fold_true_material_phase_directions_4f20805d.py": "16e85148bbc79088562b46e8cd8774edd6232530279125d79c9387aa94150e48",
+    "scripts/amplitude_multithickness_registered_sweeps_4f20805d.py": "aad8eef60a39ef42d7c88f04e68fa546abe16fb9c78a0420758226f516c9f05e",
+    "scripts/fold_90_actual_M9_plus24_to_M11_natural_border_4f20805d.py": "d92c5029599927a6efed99c1628405eb702fc0a85bf9cd063b8b8fbd0ed9bb6e",
+    "scripts/fold_a90_nested_M11_source_sections_4f20805d.py": "64b21f0e4200976f0029ebe71bb32982bcbfaf08d025dda140a6761ab81ad3f7",
+    "scripts/fold_a90_actual_pair_M9_M11_shared_material_4f20805d.py": "5615c15eb48557a1f8b92fdc8c3f99b91057c10badead929dbd7b1a68500daf7"
+  }
+}

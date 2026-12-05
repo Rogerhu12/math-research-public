@@ -1,0 +1,22 @@
+{
+  "name": "contact-H020-soft-free-out295-actual-K32-to-K36-phase-fine-1859",
+  "script": "contact_H020_out295_K32_K36_phase_fine_pads_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H020_out295_K32_K36_phase_fine_pads_4f20805d.json",
+    "--plan-sha256",
+    "45ed5612089e9a831ebaf3c8623a00030a4be522df78d13ccea818cdef7654af",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4"
+  ]
+}

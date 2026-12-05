@@ -1,0 +1,20 @@
+{
+  "name": "a45-h00285-connected-saddle-actual-fifth-section-G3",
+  "script": "fold_a45_h00285_connected_fixed_wall_root_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a45_h00285_connected_saddle_4f20805d.json",
+    "--request-sha",
+    "ab52badcc43e3fbb3a5febf02108bee487f80305ee734e3882d2e0b3d2314d30",
+    "--minutes",
+    "190",
+    "--resume",
+    "47470335805/1/a45-h00285-connected-saddle-from-actual-middle-negative-reaction/15922240867/4157ddd5f95d67ab48a127f011e60a9930e5f4a2c5d26d8ae5b74c18aa4f8029"
+  ]
+}

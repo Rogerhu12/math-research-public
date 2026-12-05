@@ -1,88 +1,32 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 188: resume the H060 compliant/synchronous actual15 and H080 fixed/free actual30 hand fields after converting only module filenames to Path objects; correct the H040 compliant/free270 field using its saved genuine G5x4096 derivative; continue H080 free-amplitude returning135 from its own actual field; read the completed H010 first5 saved source forces. Receive the H060 fine free-phase prefix through returning20. Previously accepted fields and integrations are reused.",
+  "purpose": "Extension 189: continue the measured H020 soft/free295 K32 field in K36; finish the H060 2.5-degree actual returning history; resume the connected a45 saddle; compare the measured a90 well/saddle pair in M9 and M11 while reusing accepted old forces; continue the actual H010 outgoing165 field, necessary H060 near-A space checks, and the a30/a60 connected finite-wall branches. All original physical controls and engineering 2% comparisons remain unchanged.",
   "jobs": [
     {
+      "name": "contact-H020-soft-free-out295-actual-K32-to-K36-phase-fine-1859",
+      "script": "contact_H020_out295_K32_K36_phase_fine_pads_4f20805d.py",
       "args": [
-        "--registration",
-        "{task}/parameters/contact_H060_soft_sync_natural_A_first_return_4f20805d.json",
-        "--registration-sha256",
-        "5eb1d735eba0c7154b101fe17baa2d07f65046a0bdb992870668bf48f869eebd",
+        "--plan",
+        "{task}/parameters/contact_H020_out295_K32_K36_phase_fine_pads_4f20805d.json",
+        "--plan-sha256",
+        "45ed5612089e9a831ebaf3c8623a00030a4be522df78d13ccea818cdef7654af",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--through-index",
-        "144",
+        "--minutes",
+        "270",
         "--kernel-cache-mib",
         "14000",
         "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H060_soft_sync_natural_A_actual10_unfinished15_resume_4f20805d.json",
-        "--resume-sha256",
-        "5888d262cf0b778c710bf8c9e09857d3e100bb43e46feb502ca48fbc1db2d33d"
-      ],
-      "name": "contact-H060-soft-sync-real15-low-material-search-typed-file-paths",
-      "script": "contact_H060_soft_sync_15_low_search_typed_paths_4f20805d.py"
-    },
-    {
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H080_fixed_free_natural_A_phase633_4f20805d.json",
-        "--registration-sha256",
-        "8414f8dc490ee3c7989962b4d8ec180ab3e7d2dbe2efc78cc4ac45bf9529085f",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "22500",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H080_fixed_free_actual25_unfinished30_resume_4f20805d.json",
-        "--resume-sha256",
-        "0e5515a404d19152fbdfa54d7e449ecaacfec1984d900e3fa75c5065f8d5f140"
-      ],
-      "name": "contact-H080-fixed-free-real30-low-search-and-mapped-file-paths",
-      "script": "contact_H080_fixed_free_30_low_search_typed_paths_4f20805d.py"
-    },
-    {
-      "name": "contact-H040-soft-free270-2435-pressure-2048-to-4096-source",
-      "script": "contact_H040_pressure_2435_source4096_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_pressure_2435_source4096_4f20805d.json",
-        "--plan-sha256",
-        "573d0ae295f467b786cf436acd09eecddedcccbf899aab6fafbcc786f17da6ac",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "14000"
+        "4"
       ]
     },
     {
-      "name": "H080-return135-from-actual-return140-and-stopped33-with-own-zero-face",
-      "script": "amplitude_H080_return135_measured_face_and_actual_tail_4f20805d.py",
+      "name": "H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero",
+      "script": "amplitude_H060_fine_actual_return17p5_registered_source_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -91,20 +35,58 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/H080_return135_measured_zero_face_and_actual_tail_4f20805d.json",
+        "parameters/H060_step2p5_measured_return17p5_iter21_mapped_4f20805d.json",
         "--plan-sha",
-        "7caf78f4b4c3df1ae4aa6ad6e28c4400bf6ea0fbb1be6b30d3460397f59cbe3c",
+        "7f94307dcd7aea5c0ef3022b152a0a9f77937ef9fb4df8bfe3cc88f0da30c67c",
         "--minutes",
         "270",
         "--max-steps",
         "65",
         "--resume",
-        "47481123765/1/H080-return165-actual-iteration2-mapped-current-source/15919215243/878ded6965bcbdec0deb824e8b94501704de46ac57db8607e73b9fd86f82487e"
+        "47470335805/1/H060-fine-return135-from-measured-137p5-and-stopped30-to-original-zero/15920934729/c471af6fec4939fde0b14ba28424d3cb592f2263e076ce29f36bffb301b027fc"
       ]
     },
     {
-      "name": "H010-first5-actual-chord-225-complete-saved-G3-G5-readback",
-      "script": "amplitude_H010_actual_chord_225_saved_force_pair_readback_4f20805d.py",
+      "name": "a45-h00285-connected-saddle-actual-fifth-section-G3",
+      "script": "fold_a45_h00285_connected_fixed_wall_root_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a45_h00285_connected_saddle_4f20805d.json",
+        "--request-sha",
+        "ab52badcc43e3fbb3a5febf02108bee487f80305ee734e3882d2e0b3d2314d30",
+        "--minutes",
+        "190",
+        "--resume",
+        "47470335805/1/a45-h00285-connected-saddle-from-actual-middle-negative-reaction/15922240867/4157ddd5f95d67ab48a127f011e60a9930e5f4a2c5d26d8ae5b74c18aa4f8029"
+      ]
+    },
+    {
+      "name": "a90-h00218-M9-M11-linked-well-and-saddle-actual-material-sections",
+      "script": "fold_a90_actual_pair_M9_M11_shared_material_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a90_actual_pair_M9_M11_shared_material_4f20805d.json",
+        "--request-sha",
+        "c68739b476b97f371c3fa4e062ead4e524701286092cb61a2b0923996c5f7616",
+        "--minutes",
+        "185"
+      ]
+    },
+    {
+      "name": "H010-out165-actual-iteration65-continue-same-source",
+      "script": "amplitude_H010_actual_phase_history_from_mapped_checkpoint_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -113,11 +95,87 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H010_actual_chord_225_saved_force_pair_readback_4f20805d.json",
+        "parameters/H010_actual_out160_iteration65_mapped_current_source_4f20805d.json",
         "--plan-sha",
-        "779f6ebc20f89ab5eb696668b5dd6e10951fc585b38633d50f66e5b3d83f99ae",
+        "52fe683fb9e1b83c7cbb7efda2d9ac6679eafeb3ae589b6d7cd6784c662eb584",
         "--minutes",
-        "85"
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47484218549/1/H010-out160-actual-iteration65-mapped-current-source/15918909438/6e06cc3c2dde11d37c2cc387b28fad06902733e83d728fe35ca7b814b08c920e"
+      ]
+    },
+    {
+      "name": "H060-outgoing-10-15-20-measured-F2p5-material-responses",
+      "script": "amplitude_H060_near_A_F2p5_same_control_corrections_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H060_real_outgoing_10_15_20_same_control_F2p5_comparison_4f20805d.json",
+        "--plan-sha",
+        "351b94eb75dcb069aae0a9ad19df6c7e1e53eba3fc46eeb5322e296c0f10b588",
+        "--minutes",
+        "269"
+      ]
+    },
+    {
+      "name": "a30-h00365-connected-minimum-fresh-high-control-from-actual-middle",
+      "script": "fold_a30_high_amplitude_connected_root_from_measured_slopes_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a30_high_amplitude_connected_root_from_measured_slopes_4f20805d.json",
+        "--request-sha",
+        "4b7564957b233f2caf5025e26ea4d389d71926f9489358f4860029127b1a0bc1",
+        "--minutes",
+        "175"
+      ]
+    },
+    {
+      "name": "a60-h001909-own-connected-minimum-from-actual-three-source-fields",
+      "script": "fold_a60_same_wall_connected_amplitude_roots_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a60_same_wall_connected_amplitude_roots_minimum_4f20805d.json",
+        "--request-sha",
+        "f2d9a57914e12b6cce6b43cf1fb3c06d42489e8dcdf085553bb47dc5c9c5f8f9",
+        "--minutes",
+        "265"
+      ]
+    },
+    {
+      "name": "a60-h001909-own-connected-saddle-from-actual-three-source-fields",
+      "script": "fold_a60_same_wall_connected_amplitude_roots_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a60_same_wall_connected_amplitude_roots_saddle_4f20805d.json",
+        "--request-sha",
+        "4c36f4a0a54f9381804ce9531b0204d6d94734c22ba5f38b632c69ac6e7f26a1",
+        "--minutes",
+        "265"
       ]
     }
   ]

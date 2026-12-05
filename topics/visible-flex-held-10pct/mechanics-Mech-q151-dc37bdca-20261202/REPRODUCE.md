@@ -642,145 +642,13 @@ python scripts/amplitude_folds_4f20805d.py \
 
 第八至第十三批以前的逐条复现、两条固定间距真实检查点和早期失败原文已移至 [补算复现历史](notes/REPRO_EXTENSION_HISTORY_4f20805d.md)，保留全部命令、来源和验收范围。以下保留近期入口；历史归档不改变任何已存数值或已接受结果。
 
-### 11.18 已返回结果的实际复现、K25余项和工作流修复（4f20805d）
+### 11.18–11.52　早期握持实场、幅值路径与薄壳折点的复现
 
-本节原命令、参数与当时状态完整保存在[复现步骤11.18–11.37原记录](notes/REPRODUCE_HISTORY_1118_1137_4f20805d.md)。
+按当时使用的材料源、位移空间和控制条件查阅原命令与参数。
 
-### 11.19 K25两轴读场及局部角步、源分片驻点纠正（4f20805d）
-
-本节原命令、参数与当时状态完整保存在[复现步骤11.18–11.37原记录](notes/REPRODUCE_HISTORY_1118_1137_4f20805d.md)。
-
-### 11.20 四厚度归档与90°源分片平衡（4f20805d）
-
-本节原命令、参数与当时状态完整保存在[复现步骤11.18–11.37原记录](notes/REPRODUCE_HISTORY_1118_1137_4f20805d.md)。
-
-### 11.21 四厚度同场换权与实际第十四批（4f20805d）
-
-本节原命令、参数与当时状态完整保存在[复现步骤11.18–11.37原记录](notes/REPRODUCE_HISTORY_1118_1137_4f20805d.md)。
-
-### 11.22 实际接触切空间与30°保存场连接（4f20805d）
-
-本节原命令、参数与当时状态完整保存在[复现步骤11.18–11.37原记录](notes/REPRODUCE_HISTORY_1118_1137_4f20805d.md)。
-
-### 11.23 完整切线的等价块组装与手持覆盖表（4f20805d）
-
-本节原命令、参数与当时状态完整保存在[复现步骤11.18–11.37原记录](notes/REPRODUCE_HISTORY_1118_1137_4f20805d.md)。
-
-### 11.24 固定指距两端条件的完整实际往返（4f20805d）
-
-本节原命令、参数与当时状态完整保存在[复现步骤11.18–11.37原记录](notes/REPRODUCE_HISTORY_1118_1137_4f20805d.md)。
-
-### 11.25 第十五批：接触算子核验与源分片折点（4f20805d）
-
-本节原命令、参数与当时状态完整保存在[复现步骤11.18–11.37原记录](notes/REPRODUCE_HISTORY_1118_1137_4f20805d.md)。
-
-### 11.26 可恢复F90固定路径读场和K25单位差分布（4f20805d）
-
-本节原命令、参数与当时状态完整保存在[复现步骤11.18–11.37原记录](notes/REPRODUCE_HISTORY_1118_1137_4f20805d.md)。
-
-### 11.27 H150 0.8 mm的已返回原生路径（4f20805d）
-
-本节原命令、参数与当时状态完整保存在[复现步骤11.18–11.37原记录](notes/REPRODUCE_HISTORY_1118_1137_4f20805d.md)。
-
-### 11.28 第十六计算批：实际接触前缀与源积分路径（4f20805d）
-
-本节原命令、参数与当时状态完整保存在[复现步骤11.18–11.37原记录](notes/REPRODUCE_HISTORY_1118_1137_4f20805d.md)。
-
-### 11.29 第十七计算批：固定同步端真实续算和D150首次接收（4f20805d）
-
-本节原命令、参数与当时状态完整保存在[复现步骤11.18–11.37原记录](notes/REPRODUCE_HISTORY_1118_1137_4f20805d.md)。
-
-### 11.30 第十八计算批：实际握持父场的源积分与源折点空间核对（4f20805d）
-
-本节原命令、参数与当时状态完整保存在[复现步骤11.18–11.37原记录](notes/REPRODUCE_HISTORY_1118_1137_4f20805d.md)。
-
-### 11.31 第十九计算批：真实释放断点与F90必要读场（4f20805d）
-
-本节原命令、参数与当时状态完整保存在[复现步骤11.18–11.37原记录](notes/REPRODUCE_HISTORY_1118_1137_4f20805d.md)。
-
-### 11.32 第二十计算批：真实源父场、K41和首次K25归档接收（4f20805d）
-
-本节原命令、参数与当时状态完整保存在[复现步骤11.18–11.37原记录](notes/REPRODUCE_HISTORY_1118_1137_4f20805d.md)。
-
-### 11.33 第二十一计算批：留手边界、完整分类与必要空间续算（4f20805d）
-
-本节原命令、参数与当时状态完整保存在[复现步骤11.18–11.37原记录](notes/REPRODUCE_HISTORY_1118_1137_4f20805d.md)。
-
-### 11.34 第二十二计算批：手持空间加密与原门口径（4f20805d）
-
-本节原命令、参数与当时状态完整保存在[复现步骤11.18–11.37原记录](notes/REPRODUCE_HISTORY_1118_1137_4f20805d.md)。
-
-### 11.35 第二十三计算批：真实手持峰的源校正与相邻相位空间（4f20805d）
-
-本节原命令、参数与当时状态完整保存在[复现步骤11.18–11.37原记录](notes/REPRODUCE_HISTORY_1118_1137_4f20805d.md)。
-
-### 11.36 第二十四计算批：局部误差定位、实际折点和握持真峰（4f20805d）
-
-本节原命令、参数与当时状态完整保存在[复现步骤11.18–11.37原记录](notes/REPRODUCE_HISTORY_1118_1137_4f20805d.md)。
-
-### 11.37 第二十五计算批：真实80°峰校正与相位场圆周核对（4f20805d）
-
-本节原命令、参数与当时状态完整保存在[复现步骤11.18–11.37原记录](notes/REPRODUCE_HISTORY_1118_1137_4f20805d.md)。
-
-### 11.38 第二十六计算批：实际手持接触轴、局部经线与30°源中心（4f20805d）
-
-本批原命令、源身份和限制完整保留于[第26–36批原文](notes/REPRODUCE_batches26_to36_history_4f20805d.md)。
-
-### 11.39 第二十七计算批：单个真相位方向与真实握持前缀（4f20805d）
-
-本批原命令、源身份和限制完整保留于[第26–36批原文](notes/REPRODUCE_batches26_to36_history_4f20805d.md)。
-
-### 11.40 第二十八计算批：真实薄折点的物量与临界方向位置（4f20805d）
-
-本批原命令、源身份和限制完整保留于[第26–36批原文](notes/REPRODUCE_batches26_to36_history_4f20805d.md)。
-
-### 11.41 第二十九计算批：接触罚、真实局部空间、同材料环与相位密度（4f20805d）
-
-本批原命令、源身份和限制完整保留于[第26–36批原文](notes/REPRODUCE_batches26_to36_history_4f20805d.md)。
-
-### 11.42 第三十计算批：两个原48环源中心与同场完整周向切线（4f20805d）
-
-本批原命令、源身份和限制完整保留于[第26–36批原文](notes/REPRODUCE_batches26_to36_history_4f20805d.md)。
-
-### 11.43 第三十一计算批：实际K16后继与原始归档（4f20805d）
-
-本批原命令、源身份和限制完整保留于[第26–36批原文](notes/REPRODUCE_batches26_to36_history_4f20805d.md)。
-
-### 11.44 第三十二计算批：独立空间与峰采样的实际后继（4f20805d）
-
-本批原命令、源身份和限制完整保留于[第26–36批原文](notes/REPRODUCE_batches26_to36_history_4f20805d.md)。
-
-### 11.45 原h.2同步断点的精确祖参数恢复（4f20805d）
-
-本批原命令、源身份和限制完整保留于[第26–36批原文](notes/REPRODUCE_batches26_to36_history_4f20805d.md)。
-
-### 11.46 第三十四计算批：真实源折点、采样修复和同场峰（4f20805d）
-
-本批原命令、源身份和限制完整保留于[第26–36批原文](notes/REPRODUCE_batches26_to36_history_4f20805d.md)。
-
-### 11.47 第三十五计算批：实际手持K24与真实L2路径段（4f20805d）
-
-本批原命令、源身份和限制完整保留于[第26–36批原文](notes/REPRODUCE_batches26_to36_history_4f20805d.md)。
-
-### 11.48 第三十六计算批：细指垫真实K16后继与原60°档（4f20805d）
-
-本批原命令、源身份和限制完整保留于[第26–36批原文](notes/REPRODUCE_batches26_to36_history_4f20805d.md)。
-
-### 11.49 第36批计划标签修复（4f20805d）
-
-本批原命令、源身份和限制完整保留于[第26–36批原文](notes/REPRODUCE_batches26_to36_history_4f20805d.md)。
-
-### 11.50 第三十七计算批：三个源折点实际后继与新增列稳定运算（4f20805d）
-
-本批原命令、源身份与限制逐字保留于[第37–39批复现历史](notes/REPRODUCE_batches37_to39_history_4f20805d.md)。
-
-### 11.51 第三十八计算批：真实周向、峰带与五条幅值支路后继（4f20805d）
-
-本批原命令、源身份与限制逐字保留于[第37–39批复现历史](notes/REPRODUCE_batches37_to39_history_4f20805d.md)。
-
-### 11.52 第三十九计算批：80°真实K20后继与原0.8 mm整圈归档（4f20805d）
-
-本批原命令、源身份与限制逐字保留于[第37–39批复现历史](notes/REPRODUCE_batches37_to39_history_4f20805d.md)。
+- 11.18–11.37 包含四厚度换权、两端受持整圈、实际释放和独立积分。[原命令与参数](notes/REPRODUCE_HISTORY_1118_1137_4f20805d.md)
+- 11.38–11.49 包含接触罚、材料相位和峰值采样，以及 30°、60° 源截面的后继。[第26至36批逐项复现](notes/REPRODUCE_batches26_to36_history_4f20805d.md)
+- 11.50–11.52 包含三个源折点、五条方位幅值支路、80° 峰值与 0.8 mm 整圈。[第37至39批逐项复现](notes/REPRODUCE_batches37_to39_history_4f20805d.md)
 
 ### 11.53–11.55 第40至42批复现历史（4f20805d）
 
@@ -977,3 +845,7 @@ The hand and pressure receivers each take `TASK_ROOT REGISTRATION_PATH OUTPUT_PA
 Run `node scripts/receive_H060_actual_fine_return20_and_positive_amplitude_history_4f20805d.mjs` from this directory to reconstruct the137-control fine-return receipt. Its56 small source files include the unchanged90-row prefix,47 actual new points, returning-boundary acceptance and the unfinished17.5-degree checkpoint. The original474393-byte run manifest is verified in ordinary Git by the receiver; root used its immutable Git metadata. The subsequent eight-control restart files are prepared but not dispatched in188.
 
 H080 free-return135 and H010 first5 use the source-bound scripts and parameters already published in187. The latter reads saved arrays without new equilibrium, source integration or spectrum. The H040 pressure job uses its saved true4096 gradient before forming a search matrix. Existing source, strain, control and2% convergence requirements remain unchanged.
+
+### Extension 189 — saved fields and necessary adjacent spaces
+
+The nine job parameters, source identities, accepted-field reuse, two exact source-receiver commands and remaining convergence requirements are in[the batch189 reproduction note](notes/reproduction_batch_189_4f20805d.md). The[immutable input receipt](results/source_receipts/public_batch_189_inputs_4f20805d.json) records request SHA256 `5b6eaa254fdf194106332af31fc16e581f5d6a6dc66c8116595773f4955ccf07`, each source file and the two reproduced outputs.

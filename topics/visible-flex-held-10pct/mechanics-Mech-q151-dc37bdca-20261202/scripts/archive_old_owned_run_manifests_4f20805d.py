@@ -220,7 +220,9 @@ def compact_publication(task, root, source, receipts):
     paths = [path for path, item in current.items() if path != target and PATTERN.fullmatch(path)
              and item["mode"] == "100644" and item["bytes"] >= MIN_BODY_BYTES]
     linked = {(task/path).resolve() for path, item in current.items() if item["mode"] == "120000"}
-    paths = [path for path in paths if task/path not in linked]
+    from archive_prior_phase_summaries_4f20805d import published_markdown_targets
+    protected = published_markdown_targets(task, current, paths, basename="run.json")
+    paths = [path for path in paths if task/path not in linked and path not in protected]
     paths.sort(key=lambda path: (-current[path]["bytes"], path))
     removed, remove = 0, []
     for path in paths:
@@ -267,7 +269,24 @@ def compact_publication(task, root, source, receipts):
         subprocess.check_call(["git", "add", "--", status.relative_to(root).as_posix()], cwd=root)
     staged = git(root, "write-tree").decode().strip()
     after = sum(item["bytes"] for item in tree(root, staged, relative).values())
-    print(json.dumps(dict(archived_manifests=len(remove), tracked_before=before, tracked_after=after)))
+    summaries = None
+    if after > 194000000:
+        from archive_prior_phase_summaries_4f20805d import compact as compact_summaries
+        summaries = compact_summaries(task, root, source, target, current, linked, records, after)
+        if summaries:
+            status = receipts/"archived_prior_manifests_4f20805d.json"
+            if remove:
+                notice = json.loads(status.read_bytes())
+            else:
+                notice = dict(source_commit=source, retained_current_manifest=target,
+                              selected_count=0, removed_original_bytes=0, tracked_directory_before_bytes=before)
+            notice["prior_phase_summaries"] = summaries
+            status.write_bytes(dump(notice))
+            subprocess.check_call(["git", "add", "--", status.relative_to(root).as_posix()], cwd=root)
+            staged = git(root, "write-tree").decode().strip()
+            after = sum(item["bytes"] for item in tree(root, staged, relative).values())
+    print(json.dumps(dict(archived_manifests=len(remove), archived_prior_phase_summaries=summaries,
+                          tracked_before=before, tracked_after=after)))
     if after >= 200000000:
         raise RuntimeError("Receipt retained in the uploaded numerical artifact. More reversible room is required.")
 
