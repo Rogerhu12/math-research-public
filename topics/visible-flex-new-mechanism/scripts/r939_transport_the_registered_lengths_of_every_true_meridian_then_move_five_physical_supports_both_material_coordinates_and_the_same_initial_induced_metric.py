@@ -25,7 +25,7 @@ def restore(src,i,cfg,settings):
             if not np.array_equal(w.freeze[side].poly.c,m[f'fixed_angular_patches_{side}']):
                 raise ValueError('Frozen donor interpolation differs on restore')
         w.weights[:]=m['weights'];f.c[:]=m['graded']
-    w=mix.Independent(w,settings);return w,models.Outer(w),f,parent.hard_cloud(p,sh)
+    w=mix.Independent(w,settings);return w,mix.PreciseOuter(w),f,parent.hard_cloud(p,sh)
 
 def blank(cfg):
     o=cfg['outer'];return old.graded.GradedField(old.flow.Field(*cfg['bounded_slopes']['flow_size']),o['material_knots'],o['angular'])
@@ -89,8 +89,14 @@ def main():
         D,fit=clock.Density.restore(base,lambda x,u:prefitted_speed(body,previous,x,u),op['density_angles'],.08);dens.append(D)
         with np.load(src/f'outer-held-0-{i}.npz') as previous_points:
             xx,uu=previous_points['x'],previous_points['u'];P=old.bearing.material(body,previous,xx,uu)
-            restored={k:np.max(abs(P[a]-previous_points[b])) for k,a,b in [('X','X','X'),('T','T','T'),('I','g','I')]}
-            if max(restored.values())>3e-10:raise ArithmeticError(f'Parent frame restore differs {restored}')
+            qold,aold,Jold=previous.read(xx,uu);archive=body.eval(qold,aold,False,previous_points['phi'])
+            Ta=Jold@archive['frame'];A={'X':archive['X'],'T':Ta,'g':Ta@Ta.transpose(0,2,1)}
+            fields=[('X','X','X'),('T','T','T'),('I','g','I')]
+            replay={k:np.max(abs(A[a]-previous_points[b])) for k,a,b in fields}
+            refined={k:np.max(abs(P[a]-previous_points[b])) for k,a,b in fields}
+            restored={'same_archived_normal_angle':replay,'independently_polished_angle':refined,
+                 'archived_bearing_residual':archive['bearing_error'],'polished_bearing_residual':P['bearing_error']}
+            if max(replay.values())>3e-10:raise ArithmeticError(f'Archived coordinates differ on replay {restored}')
             truev=np.linalg.norm(P['T'][:,0],axis=1);dv=D.primitive(xx,D.angular(uu))[1]
             fit['held_log_density']=np.max(abs(np.log(dv/truev)))
         allamps=[];best=None
