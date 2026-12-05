@@ -1,0 +1,18 @@
+{
+  "name": "a90-101-wall-positive-center-with-eight-measured-control-rows",
+  "script": "fold_a90_positive_neighbor_from_full_physical_rows_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a90_101wall_actual_eight_row_center_4f20805d.json",
+    "--request-sha",
+    "8808289cebc4cc463909361c7f41d1544ae25515f06c4b0ef2b85758925f8554",
+    "--minutes",
+    "264"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "side": "thicker",
+  "original_plan": [
+    "parameters/fold_a90_measured_neighbor_wall_thicker_4f20805d.json",
+    "54900447bb83d13f8d3e919969a567dfd2e4711e1cb86c155a75fea9d7099e06"
+  ],
+  "observed_failure": [
+    "results/runs/47513089527/extension-1-a90-coupled-fold-measured-local-minimum-101-wall/output/incomplete.json",
+    "505cc2d2ae8e022a36d1dd188ae3b1bdf12de458756a083f639c7ef7615da702"
+  ],
+  "operators": {
+    "scripts/fold_a90_positive_neighbor_from_full_physical_rows_4f20805d.py": "67e274d8aefadaa19bd817c42bd382c1ea0e50555a631d0f29ca8fb4147145b1",
+    "scripts/fold_a90_measured_neighbor_wall_sides_4f20805d.py": "c7d3eec8b3b8f4fcff7ee67793afe24a5ada39df48acac294e4d1b35e99c82a8"
+  }
+}
