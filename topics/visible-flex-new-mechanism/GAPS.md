@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+2026-12-05 19:47 UTC，[两张真实螺旋帽的域依点切架与五个完整物形](results/R939-two-spatially-varying-helicoidal-cap-frames-improve-the-five-measured-spindle-metric-and-curvature-peaks.md)把此前保留南侧 1/4 场的五网度量、曲率、法球三峰同步降至 .19916245、1.65310002、+.02327318。同一原始度量和两真帽未变，接带完整真法管与 1ppm 尚缺。
+
 47559536892 两真圈架及两角导已恢复，三宽共30幅无联合入选。南侧.25真幅在同初g上误 .19993464、κ1.74286、球 .02332556，给后继留作联合起点。[回执](notes/2026-12-05-47559536892-the-full-rim-frame-recovers-the-helicoidal-spindle-caps-but-none-of-thirty-sleeve-trials-improves-all-five-layouts.md) 47559987343 已证 t≥.027 时四组跨盘都过 r=.716；早时只有整点距>1.31954760（球半径>.65977380），初极法投影仅 .29862/.39250。[有向全时评估](results/R939-the-real-pole-poses-separate-all-four-helicoidal-cap-pairs-after-the-first-point-zero-two-seven-of-the-motion.md)
 
 真整圈帽架已给两条空间续法。一条精确配全二迹且距圈 x 处度量误为 O(x²)；对现帽有一致正宽同盘 r=.716 两号全对管。另一条 Y=Ht+L(F0−H0) 在真同度量延拓域只有 (dL)(F0−H0) 导误。整桥宽、跨帽、全时同一固定 g 仍需实付。[证明](results/R939-the-full-moving-cap-frame-transports-an-actual-initial-sleeve-with-exact-two-jet-matching-and-quadratic-metric-error-at-the-rim.md)
