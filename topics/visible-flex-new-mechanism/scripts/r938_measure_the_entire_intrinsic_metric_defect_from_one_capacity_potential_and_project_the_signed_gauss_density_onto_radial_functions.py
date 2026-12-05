@@ -44,19 +44,34 @@ def measure(sol,geo,degree=14):
     return info,data
 
 
-def linear(form,sol,geo,d):
-    """One Dirichlet adjoint and the exact physical five-jet stress of R, including the changing trial capacity."""
+def variation_parts(sol,geo,d):
+    """Return (value-load, gradient-load, explicit five-jet stress) for any physical Galerkin basis.
+    The two loads give delta J's Dirichlet adjoint; they already contain quadrature weights.
+    The explicit stress is delta(R) with that response omitted.
+    """
     b=d['b'];g=d['g'];K=d['K'];delta=d['delta'];mass=sol['measure'];grad=sol['gradient_high'][:,:,0]
     HK=2*delta;Hb=g*g-(K/b)**2;Hv=-2*b*delta*d['gp'];H=b*delta**2
-    weighted=mass[:,None]*2*Hb[:,None]*d['iv']
-    rhs=form.capacity_basis.T@(mass*Hv)
-    for i in (0,1):rhs+=form.G[i][:,form.ii].T@weighted[:,i]
-    zv=cho_solve(sol['stiffness_factor'],rhs)
-    gz=np.stack([v[:,form.ii]@zv for v in form.G],axis=1)
+    weights=mass[:,None]*2*Hb[:,None]*d['iv']
     T=sol['tangent'];frame=geo['frame'];velocity=np.einsum('ni,nic->nc',d['iv'],T)
     D=np.concatenate((geo['first'],geo['second']),axis=1)*(geo['weights']*HK)[:,None,None]
     D[:,:2]+=(mass*(H-K*HK))[:,None,None]*frame
     D[:,:2]-=2*(mass*Hb)[:,None,None]*d['iv'][:,:,None]*velocity[:,None,:]
-    D[:,:2]-=signed.metric_pair(sol,grad,gz)
     D[:,:2]+=2*d['J']/d['capacity']*signed.metric_pair(sol,grad,grad)
-    return D/d['T']**2
+    return mass*Hv,weights,D/d['T']**2
+
+
+def finish_variation(sol,d,explicit_stress,adjoint_gradient):
+    """Add the response of the free Dirichlet coefficients to the complete derivative."""
+    result=explicit_stress.copy()
+    result[:,:2]-=signed.metric_pair(sol,sol['gradient_high'][:,:,0],adjoint_gradient)/d['T']**2
+    return result
+
+
+def linear(form,sol,geo,d):
+    """One Dirichlet adjoint and the exact physical five-jet stress, including the changing capacity."""
+    load,weighted,explicit=variation_parts(sol,geo,d)
+    rhs=form.capacity_basis.T@load
+    for i in (0,1):rhs+=form.G[i][:,form.ii].T@weighted[:,i]
+    zv=cho_solve(sol['stiffness_factor'],rhs)
+    gz=np.stack([v[:,form.ii]@zv for v in form.G],axis=1)
+    return finish_variation(sol,d,explicit,gz)
