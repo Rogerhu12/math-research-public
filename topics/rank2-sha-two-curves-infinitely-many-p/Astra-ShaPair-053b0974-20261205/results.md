@@ -333,3 +333,8 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 ## R68：同一固定向量的原 full toric period，全部 genus 分量消去
 
 [完整证明](results/R68-the-full-original-toric-period-and-elimination-of-the-genus-components.md)。在 R67 的同一 $\pi_0^B$ 中取固定 normalized selftwist $F=(1+\chi_D\circ\mathrm{nrd})F_{\rm ext}/2$，它逐点保整个 $B^1(\mathbb A)$ 的原 crossed theta。对每个 $4\mid n$，以两 torus quotient Haar probability，有 $P_{137,n}P_{219,n}=2\mathcal P_{\xi_n}(F^{(n)})$。自然 norm-one→full torus 为平方，先展开全部 genus 角色；在所有好 split $\ell$ 比较真正 tree depletion 与 R65 原 annuli，Chebotarev/Fourier 逐个消去额外 genus 角色，selftwist 使余下两项相等。所有 old lines、CM frames、root-of-unity Amice evaluation 和同一跨 $\ell$ 代数向量保留。首阶 Mellin 的无限非消失没有由此推出。
+
+
+## R69：真全局原单星类的固定系数域 Miller 无权范数
+
+[完整证明](results/R69-the-full-original-tame-class-as-one-fixed-field-miller-norm.md)。对每个充分大好 split p 与 M=pⁿ，固定 B′=K(R)，R 原始 bar-𝔭^{2n}-torsion，σR=R+T、T=MR、B=(B′)^σ。任 R64 真 q（不要求 Frob_p 满阶），F=B′L_q、D=F^{diag(s,σ)} 上同一规范 Miller function 的无权范数 $\mathcal V_q$ 满足 $\mathcal V_q=\xi_q^M|_D$ in $D^\times/D^{\times M^2}$，$\xi_q\in B^\times/B^{\times M}$ 来自原 b 的真实 CM 轴，且三者阶完全相同。μ_p(F)=1、restriction/inclusion 单射、两CM轴全阶、真实 old cofactor、usual/strict q条件均付；F/D处处不分歧，ξ落固定S virtual units。R66地方读取保留，但全局范数还能保留其地方不可见信息。仍缺原范数非M²次幂的无限供给。

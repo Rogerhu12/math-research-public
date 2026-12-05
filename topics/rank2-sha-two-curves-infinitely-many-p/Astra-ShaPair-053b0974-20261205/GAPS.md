@@ -530,3 +530,8 @@ The common Buium–Poonen reciprocity function belongs to the original combined 
 ### R68 已补 full torus/genus 比较
 
 R67 后的 genus 障碍现已在同一固定原向量上消去：原第 n jet 等于两倍一个 full toric period，角色正是 R67 指定的原角色。证明是对固定特征零周期在所有好 split l 的实际 depletion 比较；辅助 l 的 Chebotarev 消去的是有限 genus 分量，不是研究 p 的浅层 Mellin 非零性。后者仍缺；不能把这一 Chebotarev 用途改写成主目标成立。
+
+
+### R69 固定全局范数
+
+原全局 b_{q,n} 的全阶现等于同一固定系数域 B 的 virtual-unit 类 ξ_q，并等于真实 CM children 的无权 diagonal Miller norm 在 D 的 M²幂商中的阶。F/D处处不分歧、ξ所属群有限只描述所在群；不能推出某 ξ_q 非平凡。须在实际同一函数和原 q 星上产出非幂范数，不能换成任意局部点、任意环面标记或辅助群。对面 bar-𝔭 的所测 CM 轴局部值本来为0，tag ramification 不给信号。

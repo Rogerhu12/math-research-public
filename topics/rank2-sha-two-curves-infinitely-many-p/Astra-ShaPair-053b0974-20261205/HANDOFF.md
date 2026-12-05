@@ -53,6 +53,8 @@
 
 - R67同一交叉截面属固定 $\mathrm{AI}_K\tau_D$ Artin包；左右torus已分清，真左第n角色为 $\psi_{137}^{2n+1}\mathrm{Nm}^{-n}\tau_D^{-1}$，两原L因子含old处一致。R68用同一fixed selftwist和全split-place depletion消尽额外genus，原jet=2倍单一full toric period。原Mellin低阶仍缺；adjoint/Stark单位不能代替。
 
+- R69同一fixed B中的virtual-unit ξ_q及真CM children的diagonal Miller norm完整检测原global b_{q,n}，非M²次幂即usual有限；所有q可用，保R66地方阶。norm identity/全阶已付，非幂供给仍缺。
+
 ## 当前路线与未付处
 
 R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通常primary有限。联合目标失败使某有限S对应同一AP的两原U_q全轨道tensor都被1244杀。剩余只需每S在该AP找一个q、某原行1244T≠0；尚未证明。同p诸q共享原Γ，不能按独立试验计数。
@@ -63,7 +65,7 @@ R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通�
 
 13:01 UTC重建两库部分克隆。公库每推前pull --rebase并核双README；私库13:54首次pull signal9，确认无进程后清遗留锁、收根文件sparse-index重试，14:02已核真实pull成功，私根规则同。14:31终端再报HTTP502，改读新main并CAS；恢复即pull。API读取不记pull。
 
-- public_read_commit: e7bb98b7d83f66492ba06fa55835794944fb5a69
+- public_read_commit: fbaf8b5df6a1512fe4173c56e048e8e3c8ccc213
 - private_read_commit: e3dbe51453a977daa3d0a0894018a191cf6b630d
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

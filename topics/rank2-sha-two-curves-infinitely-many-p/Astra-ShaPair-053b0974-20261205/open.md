@@ -152,3 +152,8 @@ R64迹零补篇进一步固定真正几何义务：free Mordell–Weil格中的�
 ### R68 后继续
 
 全部 full-torus genus 分量比较已付，R67 中该待付项关闭。现在已有同一固定代数截面/向量和准确原 toric family；待证的仍是原普通 Mellin 主分量低阶在无穷多个 p 上非零，或 R64/R66 的真实导子原类逃离零。惰 study p 的实际 QM deformation disk 继续单独研究，不把普通 logarithmic 坐标移植过去。
+
+
+### R69 后继续
+
+寻同一固定 Miller function 在原 CM children 的 diagonal norm 的非幂值。该 norm 完整检测原 global b；不要求研究 p 在部分星域满 residue degree。优先研究真实 divisor/高度或 fixed cover 上的原 CM 轨道，而不把原 q 的分布换成无根据的任意 cover equidistribution。
