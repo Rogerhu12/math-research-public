@@ -355,3 +355,7 @@ native76实际稀疏pull：公23:08:28/39 c7ea2656，私23:08:39 72ec2108；push
 ### 2026-12-05 · 两个完整刚性弯肘和真直圆柱构成的新运动球面
 
 [全新输入](../visible-flex-new-mechanism/computations/registered-two-complete-rolling-elbows-with-true-polar-caps-and-their-whole-straight-connector-20261205.json) 在已登记的整帽数据上构造另一空间运动。两臂真实绕中央直轴转动，所有时相局部度量全相同。独立查整连接带的两端真相位差、全估计与十三时相两主率、两序法球、真材料Gram。数值选择三个输入；同材料圆柱的全域剪切门另证。源 `4e5a61512280ec1d2f552c3c48b502c19f5ff1b7`，0旧筛选或求解重复。本题公开Actions。
+
+### 2026-12-05 · 双刚肘的第一组跨时实形与两标联合求解
+
+首新物理母体为474556的 `1.005,2.04,2.14,.012,.30`。中央全相对刚转的固定标记障碍已单独定位。采用贯穿整个自由部分的单调方位变换作零阶，新变分在两臂及中央释放三世界坐标和两个材料变量，各时相共用五个完整时相第一基本形式的同一平均。纳入参考度量自身对控制的导数。冻结整帽，求最多5个新方向和6幅，末两独立全场检查。[登记](./computations/registered-complete-rolling-elbow-movie-with-joint-spatial-and-material-controls-20261205.json)。零旧筛查或旧优化重复。
