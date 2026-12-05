@@ -95,3 +95,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - R30[固定修正及无frame迹补篇](results/R30-supplement-fixed-corrections-and-frame-free-original-quadratic-trace.md)：G₁/G₂由成对旧极点的显式有理式给出，O处主部全消。以R11原Y=πE₁*和w=(Y^(p−1)/barπ−1)/(π(p−1))，CW(a)=−ε/(2β³)Tr(fw²+2G₁w/Y+G₂/Y²)。仅第一étale层，仍为R31同一首位，未得无限非零。
+
+
+- [R32](results/R32-the-full-symmetric-fourier-table-and-original-anticyclotomic-reading.md)：实际双轴完整Fourier表有精确dual transpose和compatible二维测度ρ_g。原ν⁻=2a−b恰为unit×∫(ℓ(a)+ℓ(v))²dρ_g；乘积推送是全部primitive cyclic slope traces的一次DFT。保fixed old Gauss与mixed负号，未得无限非零。raw表总和零而有非零列和，不可当正半定Gram。

@@ -281,3 +281,12 @@ R30已推1e6339bd4c5af20a77ffd8eb9ba070005361322c；#85 7432227024、#86 7432227
 root直接重读R11 blobd36a4f28373b22a7014ee4e0b8d2aba5a6122c77全部原Y、division identity(5)、generator-free(8)；独立核global的60f08e08ffe709b0a1fdbdcfdb3011f3f8d7a525。c=β²κ、Teich reciprocal一阶项和M₀=M₁两消去给准确ε/β与−ε/(2β³)前因子。另由固定残数配对直接给G₁/G₂，original_cycle复核其±T残数及O主部。两部分合为R30补篇，不另称新独立test。
 
 R31已推bd0a05c57a65c4b24d06675ea10727740e78e3d5，#85 7432261034、#86 7432261239。根与global均复核原全文，保全higher logarithmic moments；没有从自对偶推I₃=0。
+
+
+## 2026-12-05 05:10 UTC：R32 完整二维原测度与反圆分读数
+
+root与original_cycle独立逐行核global的48e6d8189bda53bdfb7b7eae75c4b01427ce4120，全部norm scalar、Weil交替符号、δ各层compatibility、r^mB pushforward、μ₄两轴投影和原mixed负号通过。ρ_g的完整product pushforward给每个原unit球的真slope trace公式。finite algebraic表有零总和和非零列和，故不能经仅scalar/置换变成Hermitian PSD；这不决定原二次log读数。
+
+R30无frame补篇已推19a4dfeab90669647b4d403a8564194a5186beda，#85 7432282634。本轮直接读母R37 blob4a081d2cad7b7739703f0985eb81c7b16b6d31e4全篇，复用其MW反对称非退化及明确Selmer余商限制；root和lit的初始检索仅得单点Bertrand，找到这个已登记双点证明后立即修正工作范围，未发布‘j_p未知’断言。
+
+增量读Calonge Fabregat arXiv:2611.09192v1（https://arxiv.org/pdf/2611.09192），Theorem A/B的Sha有限和detH非零前提、§5.1(H5)c₂≠0逐项核实，复用母题既有scope审计，无新黑箱。Agboola–Howard已刊Appendix A的Bertrand单点陈述与odd-sign tower范围亦核原文；未转到原rank2全Selmer。

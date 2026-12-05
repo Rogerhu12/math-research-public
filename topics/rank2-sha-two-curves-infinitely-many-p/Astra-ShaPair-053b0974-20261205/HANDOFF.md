@@ -18,6 +18,8 @@
 
 - 增核 Bachmann Lean f4299ce9096c29d65393aec86c31cfbd94ba0ac7 的真实终定理及同提交CI：三条 axioms 输出仅 propext、Classical.choice、Quot.sound。可按用户规则使用两项分别无限（非 Wolstenholme、底数2非 Wieferich）；无共同/分裂子列或原Robert接口。Matsusaka有限节点与Lozano判据沿用既审，未重做。
 
+- 复核母R37（blob4a081d2c）及4ec5 R9已有两点反对称高度非零；只付MW块，不给Selmer余商。Calonge 2611.09192v1沿用已审条件范围，不以Sha有限/c₂非零前提反推自身。
+
 - 新核已刊 Bourgain–Ford–Konyagin–Shparlinski, Michigan Math. J.59 (2010), Theorem1：最小非Wieferich整数底的对数幂界对每个大p成立，已精确接入R14原递推；该定理本身不提供原CLS迹非零。
 
 ## 接续资料与分工
@@ -28,12 +30,10 @@
 
 全部证明与结论边界见[结果目录](results.md)；未完命题见[open](open.md)和[GAPS](GAPS.md)。以下为接续索引，已登记内容直接引用。
 
-- R1–R17：usual Fitting、全研究p支撑、原Robert Kummer对象、无周期étale迹、完整换权成本、固定level32能量及polylog短源。R8原局部p⁴次幂恰为CLS第四整除；ordinary高层读数整行拉回r=2，不能逐层重复收费。
-- R18/R21：固定level32·9·73原Gaussian向量H_Q，同一π的原log为一次moment；全Hecke双行、nonsplit核和±i轴monodromy已付。R23给两个固定old CM测试之比及非scalar子射线首位，未留下独立Kummer项；regular-ray判据不外推scalar。
-- R19/R20：共同dyadic多项式、29984维固定Taylor行及两正列独立；实际Katz交比含增长圆分子域。独立性、次数或其他角浅值均不界原共同B_p的配对。
-- R22/R27：原完整四变量系数、两真极槽及M(−1)/M(−2)；正负矩仅差固定可逆阵。R27把两负矩modπ⁴完整化为n、2n、3n三个系数，保jm+k=kp共振；Cox–Hyde多项式用固定B与两次截断反序恢复。三槽不分别继承总和的深消失。
-- R24及补篇：原Sczech weighted functional恰读M_j；两类在固定全cusp表独立。完整A⁻/A⁺含零标记Laurent端点，j=1、2均有分离的固定unit行；原路径两端边界为零，其他cusp浅值不界原weighted值。
-- R25/R26：原完整对角半径p^(−2/(p−1))且非D-finite，跨h重复同一M幅度。消Z²分母后两slice在17维有理Fuchs系统，torsion值/jet在5维子系统；真HP零估计与同minor分母成本已付。两行prefix minor分母log=4LlogL+O(L)，原权整HP常数minor承担同阶norm成本，不能另给线性预算。
+- R1–R23：原usual Fitting及全p支撑、原Robert/Kummer对象、第一étale层无周期迹、原CLS第四整除、全old level32·9·73 Gaussian向量H_Q和完整双行。原测试比与growing-field交比、固定dyadic两行独立均已证；未付moving B_p的浅度。ordinary跨层重复同一r=2读数，不重复计费。
+- R24及补篇：原Sczech weighted functional精确读M_j，全cusp有两曲分离unit坐标，含零标记Laurent端点；原路径两端为零，其他cusp不能替代原全和。
+- R25/R26：原完整对角非D-finite；消分母slice在固定17维Fuchs系统，原jets在5维子系统。真HP零估计和同minor分母已付，两行prefix log成本4LlogL+O(L)，不能另给线性height预算。
+- R27：两原负矩modπ⁴的完整n、2n、3n三槽式，保jm+k=kp共振；三槽不分别继承总和深度，正负两moment只是固定可逆换基。
 - [R28](results/R28-full-usual-fitting-of-the-raw-resolvent-at-all-scalar-auxiliaries.md)：原Ω的JLK determinant经真cofactor和loc_v方阵，给全部split辅助（含scalar）、任意p^a ratio商的raw W∈I^s∏(I,p^{t_j})。s=2+δ和有限因子均属原通常群；PT的X↪Y只在基域转为非规范Zp商。219原H_Q²继承同理想；通常无限迫h₁²≡2h₁h₂≡0 modp^a。没有浅度供给。
 
 - [R29](results/R29-fixed-hypergeometric-series-for-both-original-negative-moments.md)：固定H''=4t²及真Lattès denominator cocycle，给Aπ=[B exp(pH)]_<n modπ⁴；π有有理五位lift。以h₅,d归一后的两原负矩完整三槽均为有理D_k,d(p)，共振与四位保留。old处全Qπ用固定数Frobenius商，但不等于截断primitive槽的解析取值。
@@ -48,13 +48,15 @@
 
 - R30[固定修正及无frame迹补篇](results/R30-supplement-fixed-corrections-and-frame-free-original-quadratic-trace.md)：G₁/G₂由成对旧极点的显式有理式给出，O处主部全消。以R11原Y=πE₁*和w=(Y^(p−1)/barπ−1)/(π(p−1))，CW(a)=−ε/(2β³)Tr(fw²+2G₁w/Y+G₂/Y²)。仅第一étale层，仍为R31同一首位，未得无限非零。
 
+- [R32](results/R32-the-full-symmetric-fourier-table-and-original-anticyclotomic-reading.md)：实际双轴完整Fourier表有精确dual transpose和compatible二维测度ρ_g。原ν⁻=2a−b恰为unit×∫(ℓ(a)+ℓ(v))²dρ_g；乘积推送是全部primitive cyclic slope traces的一次DFT。保fixed old Gauss与mixed负号，未得无限非零。raw表总和零而有非零列和，不可当正半定Gram。
+
 本轮已核JLK已刊定理的v2完整Ω版本、Lim–Sharifi非flat derived change及原#53 R17全部raw标记比较；不以未刊加强作前件。正在研究固定超几何系数的完整原数字、étale层真实一/二次moment、全辅助first moment浅度与非flat多点权成本。主目标仍未证，持续研究。
 
 ## 实际同步与规则
 
 两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50:41及04:55:59重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: 4de6b2c91161b79a1d598e6ddef3f195634a073a
+- public_read_commit: 3e80a3b1a9191c32ed409b6f4a5e55c1bc7dcf21
 - private_read_commit: 969c5c79b2a347444a15828fc1c998a3b5c6958f
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2

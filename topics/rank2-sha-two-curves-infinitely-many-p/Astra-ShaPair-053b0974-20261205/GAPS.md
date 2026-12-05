@@ -222,3 +222,10 @@ Q*_m的compatibility用dual-isogeny Pic⁰ pullback逐层证明，不能逐层�
 
 
 R30补篇以Miller/ζ addition精确给c=β²Y(P₁) modπ，原Teich carry对应u_x=Y(P₁)(w(xP₁)−w(P₁))。低两矩消去共同w(P₁)而得到whole trace，G₂常数亦由ΣY⁻²=0消去。成对极点式保所有残数和O归一；不能把该trace等同单个summand，也不独立于R31的CLS首位。
+
+
+## R32：全双轴规范与新目标
+
+[L] reciprocity用degree L²、微分L，完整θ(p)=1及G*=−N g([N/f₀]·)给准确1/L自对偶。P_m导子缩放和Q_m相反轴[p]标量互逆，Weilδ各层兼容；r^mB的两维邻层推送是同一个测度。primitive formal边界是1−ε/barπ，投影f→g对两principal权同除barλ√d。因此mixed负号确使原ν⁻读正(x+y)²。raw表非PSD仅排一种未付positivity，不排其他真实signed Gram。只在全product-pushforward原方向继续。
+
+文献scope复核：母R37 blob4a081d2cad7b7739703f0985eb81c7b16b6d31e4已用第三类互易及AST付j_p≠0；4ec5 R9/a091 R45已接到两原曲线。它允许通常Selmer存在额外正交部分，故不补全体Selmer上界。Calonge 2611.09192v1 Theorem A/B直接假Sha有限，§5.1(H5)直接假c₂≠0，不将其声明转为无条件非零定理。

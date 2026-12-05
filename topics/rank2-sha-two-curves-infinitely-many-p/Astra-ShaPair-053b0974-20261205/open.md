@@ -195,3 +195,8 @@ raw(W)现等于真finite层loc-cone coker Y_A的Fitting理想。Y_A含原通常S
 
 
 R30补篇已把两个固定RR修正化为成对简单有理式，并给整第一层algebra上的无frame迹。原Y第二位仍由随p的division polynomial决定；fixed old coefficients、去frame和无period不界全迹。继续只在这同一完整原迹上寻找水平浅度。
+
+
+## R32：原完整反圆分方向的乘积推送
+
+已把原ν⁻的CW坐标精确化为ρ_g上(ℓ(a)+ℓ(v))²积分，亦是z=av的真一变量measure二次矩。其finite cell为完整cyclic slope primitive trace的一次DFT，不能丢某些slopes或pC_s subtraction。需要这个实际原矩对无限研究p非零。母R37/4ec5 R9已付反对称MW高度j_p≠0，缺的是无预设通常Sha有限时由该块到此实际Katz读数的比较；不是重新证明MW非零。
