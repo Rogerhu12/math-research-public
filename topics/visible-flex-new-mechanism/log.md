@@ -254,3 +254,5 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 - cap原¼下硬姿被同对路径/弦ε>.012严排，改真腰/肩；exact异向实块与global真实硬帽刚姿并行。完整恢复15f01b35，H a82e7756；全题未完继续。
 
 - 47541443205/J145740374868 实返。两候选×20完整向量锥，零准入。[实物与工件](notes/2026-12-05-47541443205-two-rigid-motions-of-the-whole-upper-spindle-cap-lower-the-anchored-vector-period-and-miss-the-physical-metric-gate.md)。
+
+- 47542419497两个已验布局由47542650132/J145744164167恢复；两完整双偏极电影、40个新整向量锥与两独检全网已归档。[实返](notes/2026-12-05-47542650132-moving-the-two-material-poles-on-the-spindle-donors-preserves-the-hard-metric-and-exposes-an-unchanged-central-peak.md)。
