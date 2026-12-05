@@ -10,7 +10,7 @@ from scipy.optimize import linprog
 
 PER=2*np.pi
 
-def model(F,G,layer,x,u,trust=1.,stabilization=0.,capture=None):
+def model(F,G,layer,x,u,trust=1.,stabilization=0.,capture=None,solve_options=None):
     """Return a new innermost layer in an existing actual material composition.
 
     F['T'][n,i,k] and F['acc'][n,i,j,k] are the derivatives in the
@@ -60,7 +60,7 @@ def model(F,G,layer,x,u,trust=1.,stabilization=0.,capture=None):
         A_ub=sparse.vstack((A_ub,Uc,Lc),format='csr');b_ub=np.r_[b_ub,np.zeros(4*m)]
         objective=np.r_[objective,float(stabilization)];bounds.append((0.,float(trust)))
     if capture is not None:capture(A_ub,b_ub,objective,bounds)
-    result=linprog(objective,A_ub=A_ub,b_ub=b_ub,bounds=bounds,method='highs-ipm')
+    result=linprog(objective,A_ub=A_ub,b_ub=b_ub,bounds=bounds,method='highs-ipm',options=solve_options)
     report=dict(success=bool(result.success),status=int(result.status),message=str(result.message),
         variables=len(bounds),rows=A_ub.shape[0],nonzeros=A_ub.nnz,trust=float(trust),
         current_true_peak=float(np.max(abs(eigenvalues-1))),support_ranges=records)
