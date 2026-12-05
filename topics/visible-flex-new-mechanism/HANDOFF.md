@@ -4,8 +4,8 @@
 
 ## 同步、授权、完成标准
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 14:37:54 UTC / 31a70644c5e1ceeef6ba82563bd939f74da2c1d0**。
-私库最近实际终端 pull 为 **2026-12-05 14:37:53 UTC / d5cb6b83a5cd4e26cef5e8ce9c1554668781f721**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-05 15:02:56 UTC / 0f7c4f338d0f626dd7597ce1689cebffab081742**。
+私库最近实际终端 pull 为 **2026-12-05 15:02:55 UTC / 9ce5dc2bd38019fc5df41b383e82d50cb9cb8db1**；QUEUE本会话/2026-12-02进行中。
 [Native113](notes/2026-12-05-native113-both-repositories-pulled-main-and-the-four-rule-and-queue-files-agree-at-the-actual-heads.md) **0b2f6dd1/cb27720d**：47503243916 attempt13/J145709742694，pushbea27b419e8e62681a767e908283f1e8db84c933；实际头四文件读回同。art15938150496/777B/SHA见Native113。下一先排15:05，私绝限15:37:53/公15:37:54。保上述两句接口。
 规则根b9484a599d60e395cafa7258690df32bca330fc2／题54ea7190110fd3437ef032ea4d51363d401ac264／私f91824ac60d4bc6180e9920d249caacfde83f714／QUEUE e39961f09889a83457fdf1c71128ea43b7beed89。每pull含NFF立即查双README，变只读差异；禁force。旧47338694090空jobs勿重。
 无电脑/attach，根§8小UTF8 API；科学Actions、原数组仅工件，禁编码经tool传数组。H<10KB/open<30KB/其余MD<100KB；ownlog≤5行/轮，不动根LOG。三Astra ultra守global/exact/cap，断则followup。
