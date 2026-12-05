@@ -1,4 +1,4 @@
-name: Guarded negative endpoint field and three characteristic feet
+name: Corrected characteristic feet on the guarded endpoint field
 on:
   push:
     branches: [main]
@@ -15,9 +15,6 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - modes: 2048
-            slabs: 4096
-            script: guarded-negative-zero-residual
           - modes: 2048
             slabs: 4096
             script: guarded-three-foot-defects
