@@ -193,6 +193,8 @@
 
 ## 2026-12-05 13:49 UTC：48个独立材料峰的原位诊断
 
+- [An entire changing-waist sphere with two moving screw disks](results/R939-two-moving-spherical-screw-disks-and-the-changing-equal-perimeter-waist-fit-one-ambient-isotopy-of-the-certified-spindle.md) The three hard pieces have their common metrics and both rolling-ball inequalities for all times. At the same endpoint the whole embedded sphere has marked displacement above .89020066 and Hausdorff displacement above .06139909; the free-annulus metric and reach require additional estimates.
+
 - [Two recentered nonround disks on the actual wide spindle](results/R939-recentered-nonround-spherical-metric-disks-improve-the-material-bound-on-the-certified-wide-spindle.md) The clean marked subset forces displacement above .88122616, with two positive finite path and rolling tests. The enclosing convex receiver covers the entire regular tilted subdisk.
 
 - [A changing convex waist on a complete embedded spindle](results/R939-a-changing-convex-waist-of-fixed-perimeter-extends-to-a-whole-embedded-spindle-family-with-the-exact-cylindrical-material-metric.md) Positive curvature-radius fields of common perimeter give exact arclength cylinder isometries, a closed two-jet formula, and a whole-sphere embedding with an explicit volume Jacobian.
