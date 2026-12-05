@@ -1,0 +1,19 @@
+# Material first and second derivatives reach the polar sleeve and reduce the measured spindle curvature
+
+**Numerical result.** The reference is the actual initial surface retained by run 47553808309. Its coordinates and first fundamental form stay fixed throughout this run. On five layouts the largest absolute principal curvature fell from 1.848281 to 1.810995. The worst relative metric error fell from 0.200218 to 0.199863. The largest penetration of opposing normal balls at radius 0.716 fell from 0.023459 to 0.023326. These last two geometric measurements still exceed their targets. [Parent input](2026-12-05-47553808309-moving-the-initial-reference-in-one-spindle-gram-cone-preserves-the-diameter-budget-and-leaves-the-largest-focal-peak.md)
+
+Each stage used 23 material fields. Eight had prescribed first derivatives along active metric directions, eleven had prescribed second derivatives along active bending directions, and four moved pairs of nearby normal balls. The radial support on the side facing either hard cap ends before the cap. Its width varies with the distance to the cap. All perturbations vanish at the initial time, and their supports preserve both hard cap disks. Every field is applied to the actual Cartesian position and both spatial derivatives in the later frames. Five layouts supplied candidate locations. Four layouts entered the joint cone. All five entered the amplitude decision, so none of these five is a fresh holdout. [Physical field and acceptance test](../scripts/r939_place_true_material_slope_and_curvature_fields_at_the_remaining_spindle_extrema_and_measure_their_actual_control_at_every_failed_station.py)
+
+At the initial stage the limiting curvature on layout zero occurred at terminal time, at material coordinates (−6.257644, 0.256069), only 0.0480754 inside the free boundary. The measured sum of its first-order gains for unit Euclidean control of each vector was 11.4773. Elsewhere the same fields left a metric error of 0.198240 and a curvature of 1.594439 with negligible measured control. The first model predicted a metric error of 0.198240 and curvature near 1.60531 on its selected rows. On the changed surface the curvature peak moved to a different layout and material point. The first accepted amplitude was 0.28. At the next stage the largest curvature was at time 0.96745 and coordinates (−6.274500, 3.611936), 0.031220 inside the free boundary. Two further conic solutions produced no accepted amplitude.
+
+| Layout | Relative metric error | Maximum absolute principal curvature | Opposing-ball penetration |
+|---|---:|---:|---:|
+| 0 | 0.19826321 | 1.78024940 | 0.02311225 |
+| 1 | 0.19986227 | 1.81099469 | 0.02230846 |
+| 2 | 0.19896359 | 1.63231324 | 0.02332556 |
+| 3 | 0.19966418 | 1.70335269 | 0.02265610 |
+| 4 | 0.19892535 | 1.72580270 | 0.02251726 |
+
+Four 26 by 26 conic problems and 28 finite-amplitude trials were evaluated. The two stages had 26,680 and 26,686 constraint rows. All retain the same terminal pole separation 7.30. No conclusion about a continuous tube or a common metric follows from the sampled comparisons.
+
+Run 47554745960, job 145782280688, attempt 1, trigger 18d2caa4d4f7a25428ff5f36f70a0cd02312187a. Source blob 78751c14b798f19c2e430e18a4b1470b14ea749f. Configuration SHA256 528f4335738082280d8f61f1b699ecd4cba05fbf32eaaa1db11bb545541a9f53. Artifact 15947432263 has 258805412 bytes, SHA256 e40f215dfa07ec2ce257e09ace281908665ecc2555997ebe364581da3417d93c. Summary SHA256 564615aa16b4d0bbd0c98c8bd715044ef36761bdad128c73c8f395a0836497b4. Runtime including imports was 207.015 s. The artifact includes the physical two-jets, actual reference tensors, poles and pole normals on all five layouts, both sets of physical basis locations, finite candidate scores and conic outputs. [Configuration](../computations/actual-material-jet-coverage-of-the-remaining-spindle-focal-and-metric-peaks-20261205.json)
