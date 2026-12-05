@@ -39,3 +39,5 @@
 - R18 [四平方补篇](results/R18-supplement-the-same-first-residue-as-a-four-square-product.md)：原同一H_Q恰等于2倍规范Hurwitz norm-Q字；旧3处四项在全角群严格合并。固定旧模M的整数权乘积V_Q∈Q(i)×在同一π|Q处满足log(V_Q)=z m₁，任意p^a深度无倍数损失；还可取真norm-one反对称字。尚无该同位余数的跨研究p非幂供给。
 
 - [R19](results/R19-complete-dyadic-polynomial-and-fixed-original-robert-residues.md)（已证明，中间结果）：#84 R25完整第一位的三项作真dyadic反投影，得到同一个q·P̂_p(q⁴)，度3(p−1)/4，首项1/(2α)，可由固定D⁴三对角产生。两原行分别是固定Robert有理微分在同一无穷点的留数；全标记固定G余式给维数29984的共同B_p与两固定Taylor行。所有两正列minor非零，实际B_p的跨p配对非零未证。
+
+- [R20](results/R20-growing-cyclotomic-subfield-of-the-actual-two-curve-katz-ratio.md)（已证明，中间结果）：#86 R39实际两曲Katz交比R含增长圆分子域Qi(ω(137/219)²⁴)，以其完整Euler积的统一小扇区界证明稳定子必固定该根单位。实际次数在所有大split p上≫√logp，在relative-density-one子族≥p^(1/2−o(1))。不把R39未除det的估值传给分母可能更深的比值，不排有限精度小域代表，未得原局部非零。
