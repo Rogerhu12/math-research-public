@@ -1,0 +1,8 @@
+{
+  "adapted_ast_sha256": "07e57ce11de1eb896f5ef1f3ba1888498a3f83053b303f0918b610f7dd906bec",
+  "exact_original_source_recovered": true,
+  "historical_identity_rewritten": false,
+  "original_ast_sha256": "4daae30ae85dd206ece3ba4f37d828ffd92da30a346af3b1fddf95a316c1387c",
+  "original_predicate": "mapping_identity(audit['mapping']) == mapping_identity(mapping)",
+  "replay_predicate": "complete_mapping_replay(a, tmp, audit, mapping, source_H, model)"
+}
