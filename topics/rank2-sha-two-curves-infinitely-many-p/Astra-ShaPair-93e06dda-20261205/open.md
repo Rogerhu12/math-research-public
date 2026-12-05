@@ -70,3 +70,8 @@ The complete original first ordinary digit now has the exact expression A₂α �
 All integral tests at the same split auxiliary Q, with the old factors of R18 fixed, preserve the entire original period ideal (H_Q), uniformly over their local depth and including residual scalar Satake parameters. The original usual-primary depth condition therefore propagates through these tests without loss, but this enlargement yields no additional ideal generator.
 
 For the actual angular h, additive logarithmic convolution is invertible when ind_p(p)≠0, a condition compatible with the same fixed-p abelian Gaussian ray. The moved readings remain different: if the actual original order-p projection h is nonzero, their complete ker(ind_p)-orbit aggregation M has augmentation order ord_I(h)−1. It is outside (h), with the strict drop caused by the exact −T∂_T h term. An original arithmetic comparison producing this moved element, or a different generator while retaining the usual-Sha implication, is still missing. No nonzero h assumption has been established for infinitely many study primes.
+
+
+### R27 后的当前问题
+
+完整原第一位已有同一固定单位的真connected μp Haar公式与三固定有理函数的预定有限trace lift。该lift在√d·Q(i)中且有显式分母和p¹⁰log³高度，但只有modπ比较。须针对这一个原读数证明跨p非消失，或建立有利于整除预算的更高精度真实比较；不可把任取小代表、固定域或其他全深组合的估值移植过来。与#85R19的固定两行核和#86R39的真Katz行列式共同核对，不重做它们。

@@ -33,16 +33,9 @@ $$W_p=f_{137,2M}f_{219,M}-f_{137,M}f_{219,2M},\qquad M=p+1.$$
 
 - R1–R7：原全深有相位恢复、同步最优见证、全部奇研究素数的反向及等价量词、分数矩计数和真实单位密度。R6仍缺某个$0<\alpha<1$的真实无界矩下界。
 - R8–R13：实际CM范数全部好素赋值、固定新曲线移动分母；外部Kummer读数可任意而原混合仍零，故不能替代原判据。
-- R14：四个固定真germ恢复原$W_p\bmod p^4$，完整支付$H=tB/T$的唯一负阶项。
-- R15：同一真尖点137²/73²分母支撑分离；219原mark可用3/2倍纯3分母部分恢复。
-- R16：全局整算子δ、K，原D是同一原mark上经典整尖形式值，保原W全深赋值。
-- R17：同一尖点共同Gaussian输入的完整原卷积；第二列共同剪切保留，所需每个非零Fourier输入均为p单位。
-- R18：两个原行、两个真主部的四个Cartier像在全CM纤维独立；指定原mark泛函仍可杀掉它们。
-- R19：原η₁在O全纯、η₂仅简单极；真实2/5挠点函数与固定对合给原定向轨道迹，移动乘子仍在。
-- R20：两个原活动同余类输入有固定单位二minor；原D=0精确等价唯一vR primitive的末式$q_m=20(p-4)r_{m-1}$。
-- [R21](results/R21-one-fixed-plane-source-for-the-original-gaussian-residue.md)：固定平面多项式L及两个独立A_d在模$(p,t^{3p})$恢复原germ，完整Q₂给原D；抽取前的多项式微分全局Cartier-exact，不能由固定源推出带权留数非零。097f86b27117b733a43a27787b3b390bcc05ab24。
-
-- [R22](results/R22-fixed-vandermonde-moments-at-the-full-original-threshold.md)：固定Vandermonde插值在所有$x$阶≤p−1以模p^h恢复真B、U，并以固定源的有限迹矩恢复真g；完整原W模p^h由固定次数归一矩和真单位逆重建，h=4覆盖失败阈值。B归一分母恰一层p已支付；未证明组合非零。
+- R14–R17：固定真germ、尖点支撑和经典整算子恢复原W；完整Gaussian卷积的个别输入为单位，仍不能排原有号抵消。
+- R18–R20：全CM纤维四Cartier像独立；真定向迹及唯一primitive末式给指定mark的精确读数，未证其非零。
+- R21–R22：固定平面源与Vandermonde矩在完整模p⁴精度恢复原W，支付唯一p分母和真单位逆。抽取前Cartier-exact与固定源本身均不推出指定读数非零。
 
 - [R23](results/R23-actual-angular-correlations-and-the-original-order-p-energy.md)：#85 R16同一真Θ的固定Gaussian角相关有统一$O(\sqrt{I/Q}+Q^{-1})$误差；指定order-p商的谱质量$\ll_t(p/\log Q)^t+Q^{-1/4}$。全packet四差primitive的范数至少大$(\log Q)^{7/2}$；原商depth≥4不含这种有界primitive前件，未得原非零。cd4ccd0dd6c586069add5b2b046744b983bb4d62。
 
@@ -52,18 +45,20 @@ $$W_p=f_{137,2M}f_{219,M}-f_{137,M}f_{219,2M},\qquad M=p+1.$$
 
 - [R26](results/R26-all-integral-auxiliary-local-tests-preserve-the-original-first-residue-ideal.md)：R18固定Π的全部p整Q-local测试，其原完整period理想恰(H_Q)，含残余Satake重根且各深度无损。真order-p投影h非零时，移动极读数的完整kerL汇总M恰比h少一层增广，故不在该原理想。未得原m₁跨p非零。
 
-当前工作：R25完整kernel的Witt修正及固定单位比较；R26证明仅换Q-local测试不扩大原理想，须另外建立保原条件的新整体读数。
+- [R27](results/R27-original-ordinary-digit-from-a-fixed-unit-and-connected-haar.md)：在一族Σ(logp)/p发散的普通p上，用同一个固定椭圆单位和真connected μp Haar恢复完整原首位；三固定有理输入给预定√d·Q(i)提升，固定分母×α²清整、复界O(p¹⁰log³p)。只保modπ，未证跨p非零，不能继承其他全深表达式的估值。
+
+当前工作：继续原指定读数的跨p非消失；固定域和高度仅针对预定trace，不声称任意短lift有此检测能力。
 
 ## 协调与不重做
 
 三子代理按根规矩astra/ultra，global只做完成标准、动态来源与协作。R24/R25的#84回执为7429432523、7429555643；R25另见#86评论7429555184。
 
-#85 R3 ground Fitting、R4真MW高度，#86 R7/R8原CM/Hecke、R10固定S单位消去、R11整数乘积直接复用。#85 R16（297147a22f3252f797241b8091c5ca572d2875ed）全角能量为$a(Q+1)+O(\sqrt Q)$，尚未控制投到原order-p商后的有号和。#86 R35（b1c914ee3c05638b48b2c0695e2ace7eb9ab6c3f）在无穷普通研究p用同一固定除法源恢复真两位迹，仍无迹非零。#85 R18（6ed084aa550d550e4d4b085a58504620cf679650）真H_Q满足原W₂₁₉的理想等于(H_Q²)，原一阶矩非零等价原成功；此对象不同于R23的Θ。09:30轮1355debbf4963d1537355e267ef142aad307a48f已给固定有限𝒫的多深度X^δ真计数，仍未给α<1矩无界；接续勿重复。global继续读增量。
+#85 R3 ground Fitting、R4真MW高度，#86 R7/R8原CM/Hecke、R10固定S单位消去、R11整数乘积直接复用。#85 R16（297147a22f3252f797241b8091c5ca572d2875ed）全角能量为$a(Q+1)+O(\sqrt Q)$，尚未控制投到原order-p商后的有号和。#86 R35（b1c914ee3c05638b48b2c0695e2ace7eb9ab6c3f）在无穷普通研究p用同一固定除法源恢复真两位迹，仍无迹非零。#85 R18（6ed084aa550d550e4d4b085a58504620cf679650）真H_Q满足原W₂₁₉的理想等于(H_Q²)，原一阶矩非零等价原成功；此对象不同于R23的Θ。09:30轮1355debbf4963d1537355e267ef142aad307a48f已给固定有限𝒫的多深度X^δ真计数，仍未给α<1矩无界；接续勿重复。global继续读增量。#85 R19 f677b591已给R25原两行的固定29984维实现，R20 415fb773给真Katz交比的动域下界；#86 R39 34145998的真双Katz determinant仍缺原估值上界。
 
 自动接续每小时有效：06:30的85a4227b只给四个有限p证书；07:30的0f74c3b2给固定普通p各tame轴共同二次型。新会话勿重复本会R3的普通首层分裂放宽及R7的固定深度单位密度；统一$q\le X,p^j\le X^\delta$有效窗口或超奇非单位放宽是不同命题。
 
 ## 实际同步、规则与恢复
 
-最近两库actual pull：公开9360154ef5951acd007d64f130d43685e709f21e、私有22e1ed60b6462ae6b3a35f201c391d647ef311c0。公根blob b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。至少每小时原生pull，逐次比规则blob，有变读diff并立即遵守；API读取不冒充pull。非快进立即rebase再push，绝不force。
+最近两库actual pull：公开75f010e4ce3e5fdaf44f3a8cdf0782006c31e76d、私有07e19ce9ed23e021debeaec2661dc23e956d78a2。公根blob b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。至少每小时原生pull，逐次比规则blob，有变读diff并立即遵守；API读取不冒充pull。非快进立即rebase再push，绝不force。
 
-执行端曾断连及磁盘满；09:28再次确认两副本clean且本会R21–R23已推后，仅重建本会两可再生部分克隆，actual pull恢复，三个规则blob均未变。副本位于 /workspace/scratch/93e06dda4ee1/Astra-ShaPair-93e06dda-20261205/repos。可用时终端git；不可用时按根8/17小文本API并检查最新父提交。R25后本会public副本重建中断，恢复其sparse index后09:55实际pull成功且规则未变；私库再次pull因磁盘满不能写ref，未记成功。当前free=0，按根8/17小文本顺推。详细故障见log。凭据仅命令行临时环境。
+执行端曾断连及磁盘满；09:28再次确认两副本clean且本会R21–R23已推后，仅重建本会两可再生部分克隆，actual pull恢复，三个规则blob均未变。副本位于 /workspace/scratch/93e06dda4ee1/Astra-ShaPair-93e06dda-20261205/repos。可用时终端git；不可用时按根8/17小文本API并检查最新父提交。R25后本会public副本重建中断，恢复其sparse index后09:55实际pull成功且规则未变；私库再次pull因磁盘满不能写ref，未记成功。10:18将仅本会可再生clone缓存移至可用临时卷，原路径保留链接；随后私07e19ce9、公开a8a46006两次actual pull均成功，三规则blob未变。随后连续非快进均立即rebase重推；最后本会未推commit d88f4f53c87249541ed551c1d97a61af450342a8后临时卷亦满，按根8/17小文本API保全R27。详细故障见log。凭据仅命令行临时环境。

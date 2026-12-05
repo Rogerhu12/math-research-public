@@ -126,3 +126,8 @@ The new equality uses the exact R36 normalization, all nonzero modes, the vanish
 **Actual numerical separation:** the full original order-p aggregation h of the μ4-invariant coefficient function obeys M=A h−T∂_T h+c m(0)N for the aggregated moved poles. If h≠0 and aug(h)=0, then ord_I M=ord_I h−1. This is outside the complete local-test ideal, not merely a different basis vector. It does not assert that h≠0, that m(0)≠0, or that every conceivable enlarged global comparison is impossible.
 
 **New source checked:** root read LinIndep/Main.lean and the complete paper in henrik3141/FiniteMZVLinearIndependenceLean at 3eba70f1b09f81d3632e0c9012b64405703f240c. The already registered standard-axiom audit is #85/#86 commit3a552371280ec4639f22733a0fa2c61985f5bf20. Its fixed-rational three-term finite-Bernoulli independence has no original CM period comparison. The exact Matsusaka small-prime/large-prime determinant budget is 121/12−10>0; it must not be transplanted without a fixed characteristic-zero matrix and the matching original arithmetic row.
+
+
+## R27：固定三输入 Haar 的精度边界
+
+R27 (7)是两原CLS首位的完整公式；(10)中预定有理trace只同余一次，(11)–(12)固定特征线及分母/高度都不使这次同余升阶。普通格点最近代表已给任意残值O(√p)短lift，所以‘有小固定域代表’不是非零供给。R68处理另一原anticyclotomic读数、各深组合的强整除不可转给R27。剩余是真有号值的无穷研究p非消失或一个实际高精度比较与足够紧的大小预算，二者均未完成。

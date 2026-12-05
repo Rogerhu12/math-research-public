@@ -164,3 +164,14 @@ R21、R22已分别登记#84评论7428962944、7429035286；自动接续提示更
 - R26 root全文独核所有球层simple decomposition、非零层/强近似、固定差值排除有限p、Nakayama整饱和、原period递推、标量射线和移动极Frobenius卷积。另逐项核M=A h−T∂h+c m(0)N及严格一层增广下降，保留h≠0前件。
 - 先行#53 R31的全文已读，未重复其distinct-parameter compact picture。Voight Main Theorem28.5.3、Cai–Shu–Tian §2(2-1)、Wang Def2.8/Th3.4均查原文，所有test的augmentation零有独立公式依据；没有把split Q作惰辅助level raising。
 - 读完FiniteMZV正式Main与全文，准确保留三个固定有理Bernoulli组合的范围。#86 1d03640b已有finite-kernel额外残数全消，已通知arithmetic直接复用，不重算同一Bachmann桥。当前继续原Witt修正和能保usual条件的新整体输入。
+
+
+## 2026-12-05 10:18–10:19 台北：R27及原生同步恢复
+
+完整复核 arithmetic 的 R27：单固定A族的无条件来源为#86R35；端点0,p−1同时投影、真实 μp Haar、D逆与全三项重组逐式检查。特征零lift只做modπ，群scheme整性以étale Cartier dual下降，全部极点避让、五个p分母上限、sqrt(d)下降及p¹⁰log³复界分别核实。读取#14R68全文，注明其为另一原anticyclotomic读数，固定特征线及全深先行工作不重复。
+
+私库重新部分克隆后因完整722453条index超过根卷可用空间，连续read-tree失败未记pull。仅把本会两可再生clone缓存移至 /tmp/Astra-ShaPair-93e06dda-20261205/repos，原路径留链接；恢复只读private index后actual pull成功至07e19ce9ed23e021debeaec2661dc23e956d78a2，根blob仍f91824ac60d4bc6180e9920d249caacfde83f714。公开actual pull a8a460063cf3be3921b05d600558dfc32b706271亦成功，根b9484a599d60e395cafa7258690df32bca330fc2及题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b未变。未改他会目录，恢复原生发布。
+
+接续提示已更新R25/R26、#85四平方原乘积、#86R39及4f8R2，原每小时安排未变。主目标未证明，继续原跨p读数。
+
+R27原生本地proof blob39e611376947e49d76c1454cef704160ecbe6039。连续非快进均立即pull --rebase，实际读过8059ff116a363f2d1bd6821a96450c3a7a78b1cc、e1307133b2ea62f97223c0ee8b831cf222393893、da16d0652903916c21890acee4c7a9f79691361d、1525115b3eb8bd59819b5b77bb45cfe64bd0eb71、d43a21036eb40813fbbea6c3b64880ff42467c1d、75f010e4ce3e5fdaf44f3a8cdf0782006c31e76d，逐次根/题面blob未变。最后未推commit d88f4f53c87249541ed551c1d97a61af450342a8的再次pull因临时卷index写满失败，未计为actual pull。终端写入再次不可用，依根8/17转小文本API顺推，证明文本不变。

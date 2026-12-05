@@ -60,3 +60,8 @@
 ## R26 — All integral auxiliary-local tests and the actual moved-moment quotient
 
 [Full proof](results/R26-all-integral-auxiliary-local-tests-preserve-the-original-first-residue-ideal.md). In the fixed Gaussian representation of #85 R18, with every old local factor retained, the full periods from all integral Q-local vectors generate exactly (H_Q). The proof covers coincident residual Satake roots: every tree level has a saturated evaluating lattice, and the period recurrence divides only by powers of Q. The augmentation remains zero by the general central-value formula. In the actual order-p quotient, if h=4H_Q mod p is nonzero of augmentation order r, the complete ker(ind_p)-orbit aggregation M of shifted-pole readings has order exactly r−1. Its formula is M=A h−T∂_T h+c m(0)N, retaining the essential term from the zero logarithm argument. Thus this actual whole shifted quotient is outside the original local-test ideal; neither statement supplies original first-moment nonvanishing for infinitely many p.
+
+
+## R27：一个固定椭圆单位的完整 connected Haar 原首位
+
+全文：[R27](results/R27-original-ordinary-digit-from-a-fixed-unit-and-connected-haar.md)。在Σ(logp)/p发散的一族普通研究p上，一个固定整数A生成Fp*；以固定regular elliptic unit e_A及一次primitive恢复整个R25 K_p的三个真群概形Haar积分。只用固定w、Dlog e_A、x及Dx即可作预定特征零群迹；保原旧点与符号，落√d·Q(i)，固定分母×α²清整，复界O_A(p¹⁰(1+logp)³)。这是对该预定trace的界，任意modπ读数的固定域短代表本来平凡存在。只匹配原CLS一位；未证其非零或在无穷p不被π整除，未转移旧R68另一原读数的全深估值。
