@@ -3,13 +3,13 @@ The physical object is never replaced by planar triangles. Numerical quadrature
 values are diagnostics unless separately enclosed by directed integral bounds.
 """
 import numpy as np
-from scipy.sparse import coo_matrix,diags
+from scipy.sparse import coo_matrix,diags,csr_matrix
 from scipy.sparse.linalg import splu
 
 TAU=2*np.pi
 
 class ContinuousAnnulusQ1:
-    def __init__(self,q,u,W,modes=4):
+    def __init__(self,q,u,W,modes=4,retained=None):
         self.q=np.asarray(q);self.u=np.asarray(u);self.nr=len(q);self.nu=len(u);self.nn=self.nr*self.nu
         if q[0]!=0 or q[-1]!=1 or np.any(np.diff(q)<=0):raise ValueError('Both actual rims are required')
         du=TAU/self.nu
@@ -37,15 +37,41 @@ class ContinuousAnnulusQ1:
         self.inv=np.linalg.inv(self.I);self.area=np.sqrt(det);self.mass=self.weights*self.area
         self.A=self.area[:,None,None]*self.inv
         Q,U=self.G;w=self.weights;A=self.A
-        K=Q.T@(diags(w*A[:,0,0])@Q+diags(w*A[:,0,1])@U)
-        K+=U.T@(diags(w*A[:,1,0])@Q+diags(w*A[:,1,1])@U)
-        self.K=((K+K.T)*.5).tocsc()
+        if retained is None:
+            K=Q.T@(diags(w*A[:,0,0])@Q+diags(w*A[:,0,1])@U)
+            K+=U.T@(diags(w*A[:,1,0])@Q+diags(w*A[:,1,1])@U)
+            self.K=((K+K.T)*.5).tocsc()
+        else:
+            if not (np.array_equal(q,retained['q']) and np.array_equal(u,retained['u'])
+                and np.array_equal(W,retained['six_world_jets'].reshape(W.shape))):
+                raise ArithmeticError('Retained trial fields belong to a different actual continuous world')
+            self.K=csr_matrix((retained['stiffness_data'],retained['stiffness_indices'],
+                retained['stiffness_indptr']),shape=tuple(retained['stiffness_shape'])).tocsc()
         self.ii=np.arange(self.nu,(self.nr-1)*self.nu);self.ff=np.arange(1,self.nn)
         self.dirichlet=splu(self.K[self.ii][:,self.ii].tocsc(),permc_spec='MMD_AT_PLUS_A',diag_pivot_thresh=0,
             options={'SymmetricMode':True})
         self.free=splu(self.K[self.ff][:,self.ff].tocsc(),permc_spec='MMD_AT_PLUS_A',diag_pivot_thresh=0,
             options={'SymmetricMode':True})
-        self.modes=modes;self.solve()
+        self.modes=modes
+        if retained is None:self.solve()
+        else:self.restore_trials(retained)
+
+    def restore_trials(self,z):
+        labels=[dict(frequency=0,side='upper',kind='constant_difference')]
+        for k in range(1,self.modes+1):
+            for side in ('lower','upper'):
+                for kind in ('cos','sin'):labels.append(dict(frequency=k,side=side,kind=kind))
+        self.labels=labels;self.primal_coeff=z['primal_coefficients'].copy()
+        if self.primal_coeff.shape!=(self.nn,len(labels)):raise ArithmeticError('Retained trace dimension mismatch')
+        self.dual_coeff=z['dual_coefficients'].copy();self.dual_period=z['dual_periods'].copy()
+        self.angle_coeff=z['angle_coefficients'].copy()
+        self.primal_grad=self.gradient(self.primal_coeff);self.dual_grad=self.gradient(self.dual_coeff)
+        self.dual_grad[:,1]+=self.dual_period
+        self.angle_grad=z['angle_gradient'].copy();self.capacity_trial=z['capacity_trial'].copy()
+        self.angle=z['angle_trial'].copy();self.upper=z['upper'].copy();self.lower=z['lower'].copy()
+        self.capacity=float(self.upper[0,0])
+        self.angle_energy=float(np.sum(self.weights*np.einsum('ni,nij,nj->n',self.angle_grad,self.A,self.angle_grad)))
+        self.restored_paid_trial_fields=True
 
     def gradient(self,coeff):
         return np.stack([G@coeff for G in self.G],axis=1)
