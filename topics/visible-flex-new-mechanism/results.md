@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- **数值** [Three integrable Cartesian updates against one frozen midpoint immersion](notes/2026-12-05-47492608690-integrable-cartesian-projections-reduce-the-full-movie-error-against-its-frozen-midpoint-metric.md) give a 25-frame relative Gram peak of 0.165198, measured curvature 1.273163 and negative ordered normal-ball defects at radius 0.743 on three layouts.
+
 - **数值** [A true midpoint immersion and three complete moving-sphere comparisons](notes/2026-12-05-47491871178-moving-the-true-midpoint-reference-and-all-other-spindle-spheres-reduces-the-independent-full-metric-error.md) reduce the independent error to 0.260901 in four spatial updates. The subsequent [fixed-reference partial run](notes/2026-12-05-47492415741-the-first-fixed-midpoint-projection-stops-at-two-isolated-pole-constraints-after-solving-the-first-spatial-system.md) records the loss of an unused projection when a product quadrature check rejected the two extra poles.
 - [Three moving spheres with opposite lateral polar translations and actual initial reference metrics](results/R939-three-five-frame-families-with-opposite-lateral-pole-motion-have-the-required-image-gap-but-their-marked-rim-paths-and-curvatures-do-not-match.md) 实读30张完整场，半径.2997下最小位移支仍出现.17342的负向穿深；两类短链分别给.32036/.17037的必要误差数值。
 
