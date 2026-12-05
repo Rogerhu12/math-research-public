@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1947：原同尖点的近线性高度**：[R1947](results/R1947-short-integral-hecke-operators-and-near-linear-original-height.md)：R1923 的真实两覆盖、准确奇偶根数与去 p 导子 D₀≤c p²/log⁴p 内，整性及 h(j)≪p log p·min{p,(1+D₀)log p log(2pD₀)}；两固定二挠符号得 p log³p。同一尖点的大阶主系列均方、完整共轭补谱的短整对应、真实一二次矩与 HR/HL 范数下界均已支付。D₀≤p^{1−η} 时全部 q≥p 异常深度至多一，未排跨曲线无界首层。
+
 - **R1946：全负有理原三次表示的无D窗口相对秩**：[R1946](results/R1946-original-all-negative-discriminants-cubic-rank.md)：全部原有理j<1728、p≡1mod12真实异常的原S₃标准表示τ，都存在水平nt或ntp²的非CM权二g，使L(gτ,1)非零且A_g在原三次线域与Q同秩；不限制D、分母或高度。四元数在n的全部素因子处分歧使n|tr(M_iM_j)，合原p²同余得每个环类底纤维至多二；原三次权不消。新增Steinberg位的完整Euler及一般系数KLZ均付。辅助水平随j变化，原E的相应标记仍未付，不能据此宣布全D高度。
 
 - **R1945：不同原分解素数与完整CM整序的匹配**：[R1945](results/R1945-original-splitting-primes-and-distinct-cm-orders.md)：不限制原有理j的导子、分母和高度，R1944的实际奇数迹分解素数可选至少log p/(60·30^15)−3个，并与同样多互异的完整CM整序判别式d一一匹配；−p²<d<0、d≡1mod8、p在该序域惰。每条边是同一原满二/定向Cartan点的真实特化相遇，q整除H_d(j)分子。每阶至多十二个有标记绝对Galois轨、全部局部交数及原域赋值秩给任意顶点覆盖的下界；尚缺独立小顶点覆盖上界，未闭合主目标。
