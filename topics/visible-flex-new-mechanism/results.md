@@ -185,6 +185,8 @@
 
 ## 2026-12-05 13:49 UTC：48个独立材料峰的原位诊断
 
+- [A nonexpansive contraction of the full spindle in both horizontal and vertical coordinates](results/R939-a-nonexpansive-spatial-contraction-preserves-the-entire-original-waist-and-leaves-the-two-polar-material-disks-exactly-spherical-intrinsically.md) The whole waist is fixed and each hard cap undergoes an exact similarity. Two new initial shapes reach sample radius 1.41147 and fail the requested bending and tangent balls.
+
 - [A physical contraction of the certified spindle along its vertical axis](results/R939-compressing-the-whole-certified-spindle-only-in-physical-height-reduces-its-actual-size-and-loses-the-required-bending-on-the-second-layout.md) Three initial geometries reduce the radius. Their second layout detects focal and rolling-ball failures at the requested .2821 scale.
 
 - [The certified initial spindle with two moving tilted disks](results/R939-an-explicit-whole-time-deformation-of-the-certified-initial-spindle-moves-both-hard-disks-to-their-tilted-positions-and-fails-the-complete-bending-and-material-tests.md) A continuous embedded family realizes the selected cap poses. Its independent bending, ordered-ball and common-metric tests fail.
