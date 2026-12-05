@@ -1,0 +1,8 @@
+{
+  "source_commit": "1fe62d6d8226991ab206604ead76f63aeb408d69",
+  "retained_current_manifest": "results/runs/47536379766/extension-1-contact-H080-sync-return310-2048-spectrum-from-original-pressure-patches/run.json",
+  "selected_count": 2,
+  "removed_original_bytes": 15999,
+  "tracked_directory_before_bytes": 199214791,
+  "registry_sha256": "36844ce60921bed8543f1eb27215346ae74c2d45a450e42b601c4dd2d5444b87"
+}

@@ -5101,6 +5101,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47435091859/extension-29-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "6bf9b2c02a667e28c4f229320d406117113a141ca5bcf37eca44067115452506",
+      "git_blob": "9ba1c10e8da49dc79e47327bc2a35b6198fd798c",
+      "source_commit": "1fe62d6d8226991ab206604ead76f63aeb408d69",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47435091859/extension-3-rules-refresh/run.json",
       "bytes": 1428,
       "sha256": "c3f93d30e07e82070d567a71128be9d7abbe9baad3755cda36cc3585f8ab5cc6",
@@ -6427,6 +6435,14 @@
       "git_blob": "3889e1203847a81e4f5a783e187906da9b4a104f",
       "source_commit": "07d894966b4aa4a2ce2119f7f324d88c0d02e6ce",
       "producer_script": "fold_a45_measured_local_fold_positive_neighbor_walls_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47527596385/extension-1-H010-30deg-joint-wide-low-well-G3-at-95-with-own-current-gradient/run.json",
+      "bytes": 14570,
+      "sha256": "b3a6b8c98877164311af9c469c2cf17f39c5f2c556fb1d8f228f80b46a2c805f",
+      "git_blob": "d40434e5f7dd15c346825808e2bb89750e4aa64a",
+      "source_commit": "1fe62d6d8226991ab206604ead76f63aeb408d69",
+      "producer_script": "amplitude_H010_one_low30_joint_field_from_actual_iteration95_4f20805d.py"
     },
     {
       "path": "results/runs/47529887235/extension-1-a60-FFT-position-and-angular-jets-on-original-G3-G5-material-domain/run.json",
