@@ -217,12 +217,24 @@ def run(cfg,out):
         z['basis']=lie.basis(z,cfg)
         setup(z)
     rep=dict(parent=cfg['darboux_parent'],initial=cfg['restored_accepted_statistics'],stages=[])
-    def save():(out/'summary.json').write_text(json.dumps(rep,indent=2)+'\n')
+    def save():(out/'summary.json').write_text(json.dumps(rep,indent=2,default=lambda value:value.item())+'\n')
     save()
     for i,axis in enumerate(cfg['plane_directions']):
         axis=np.asarray(axis,dtype=float);axis/=np.linalg.norm(axis)
-        height,hd=reference_height_fit(worlds,axis,cfg,out,i)
-        coeff,ph=horizontal_fit(worlds,axis,cfg['plane_height_fraction']*height,cfg,out,i)
+        if i==0 and cfg.get('resume_stage_zero'):
+            old_path=Path(cfg['resume_stage_zero'])
+            restored={}
+            for name in ('new-height','new-phase','new-plane'):
+                path=old_path/(name+'-0.npz')
+                with np.load(path) as archive:
+                    restored[name]=archive['coefficients'].copy()
+                (out/path.name).write_bytes(path.read_bytes())
+            height=cfg['plane_height_fraction']*restored['new-height'][:,0]
+            coeff=height[:,None]*axis[None,:]+restored['new-plane']@ortho(axis).T
+            hd,ph=[],[]
+        else:
+            height,hd=reference_height_fit(worlds,axis,cfg,out,i)
+            coeff,ph=horizontal_fit(worlds,axis,cfg['plane_height_fraction']*height,cfg,out,i)
         item=dict(axis=axis.tolist(),height=hd,phase=ph,trials=[])
         rep['stages'].append(item);save()
         old=rep['initial'] if i==0 else [short(v) for v in space.aggregate(worlds,cfg)]
@@ -238,7 +250,7 @@ def run(cfg,out):
         if winner is not None:worlds=[changed(z,coeff,winner) for z in worlds]
         np.savez_compressed(out/f'three-cartesian-coefficients-{i}.npz',coeff=coeff,scale=0 if winner is None else winner)
         save();print('SIGNED_SPINDLE_HEIGHT_AND_PLANE',json.dumps(dict(stage=i,axis=item['axis'],accepted=winner,
-            phase_rows=sum(x[2] for x in ph),peak_initial_Darboux=max(x[2] for x in hd),
+            phase_rows=sum(x[2] for x in ph),restored_linear_systems=3 if i==0 and cfg.get('resume_stage_zero') else 0,peak_initial_Darboux=max((x[2] for x in hd), default=None),
             ranges=[(v['scale'],max(row['e'] for row in v['statistics'])) for v in item['trials']])),flush=True)
     rep['final']=[short(v) for v in space.aggregate(worlds,cfg)]
     for i,z in enumerate(worlds):np.savez_compressed(out/f'darboux-spindle-{i}.npz',**{k:z[k] for k in ('jets','s','u','times','poles','pole_normals','G')})
