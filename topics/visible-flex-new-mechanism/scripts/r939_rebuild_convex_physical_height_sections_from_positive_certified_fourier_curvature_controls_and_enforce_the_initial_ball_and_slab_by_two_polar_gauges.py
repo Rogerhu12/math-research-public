@@ -115,11 +115,11 @@ class Section:
         vals=self.log_radius(z.a[0],beta.a[0]);q=(-w.pull(*vals,z,beta)).exp()
         active=float(1-slope_gate(self.time/self.o['unlock_time'])[0]);diagnostic={}
         if active>0:
-            sphere=active/physical.root(self.o['ball']**2-z*z)
+            sphere=J(np.full_like(z.a[0],active))/physical.root(self.o['ball']**2-z*z)
             slab=active*physical.root((beta.sin()/self.o['width'])*(beta.sin()/self.o['width'])+(beta.cos()/self.o['major'])*(beta.cos()/self.o['major']))
             raw=q.a[0].copy();q=gauge_max(gauge_max(q,sphere,self.o['eta']),slab,self.o['eta'])
             diagnostic=dict(changed=int(np.sum(abs(q.a[0]-raw)>2e-12)),maximum_gauge_increase=float(np.max(q.a[0]-raw)))
-        return 1/q,diagnostic
+        return J(np.ones_like(q.a[0]))/q,diagnostic
     def evaluate(self,z,beta):
         R,diag=self.radius(z,beta)
         return np.stack(((R*beta.cos()).a,(R*beta.sin()).a,z.a),axis=-1),diag
