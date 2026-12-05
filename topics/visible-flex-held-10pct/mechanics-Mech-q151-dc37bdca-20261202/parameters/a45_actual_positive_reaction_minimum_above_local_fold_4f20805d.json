@@ -1,0 +1,51 @@
+{
+  "run_id": 47526690887,
+  "job_id": 145694734092,
+  "source_commit": "32d05eaf87e0da736dbe789a7d2fcccbedc63323",
+  "publication": "e4c67d7e4e3fc572ca08972b83271a5eaf3eb096",
+  "archive_id": 15937864038,
+  "archive_bytes": 419769465,
+  "archive_sha256": "0f72c6f084183456cb4ccb92e4ea69041a6b2c6e7c6bfb976b68c03411587d19",
+  "sources": {
+    "center": {
+      "path": "results/source_receipts/a45_measured_coupled_finite_space_fold_center_4f20805d.json",
+      "bytes": 12749,
+      "sha256": "8fe0e8cfb4c18ae3994593ad1a2cc99b161e187f719001a8187bee3d30604052"
+    },
+    "side": {
+      "path": "results/runs/47526690887/extension-1-a45-measured-fold-101-wall-minimum-and-conditional-flanks/output/measured_wall_side.json",
+      "bytes": 20794,
+      "sha256": "2f3d4b9f49a90eabcf48d5043516ef3e50772cc4f99bf4bd8dad276bd252d8c3"
+    },
+    "replay": {
+      "path": "results/runs/47526690887/extension-1-a45-measured-fold-101-wall-minimum-and-conditional-flanks/output/own_center_coordinate_replay.json",
+      "bytes": 3539,
+      "sha256": "2ea84d55fe98be861542990946b7e8bb525a74a8372c03dbbb1e84f91fef13b5"
+    },
+    "identity": {
+      "path": "results/runs/47526690887/extension-1-a45-measured-fold-101-wall-minimum-and-conditional-flanks/output/identity.json",
+      "bytes": 173,
+      "sha256": "320808ed54d6c5b4b060a34ee9fb34d225100027708c14d572a5a90b86597e9c"
+    },
+    "G3": {
+      "path": "results/runs/47526690887/extension-1-a45-measured-fold-101-wall-minimum-and-conditional-flanks/output/points/force-minimum-1/G3/progress.json",
+      "bytes": 17374,
+      "sha256": "3ca5f0354cda9e45e5d76ecbd46246c30c624a841f151a1a434b019d46f63cd0"
+    },
+    "G3source": {
+      "path": "results/runs/47526690887/extension-1-a45-measured-fold-101-wall-minimum-and-conditional-flanks/output/points/force-minimum-1/G3/source_block_receipts.json",
+      "bytes": 365,
+      "sha256": "f21484b84963a94409f6a81aadc4ab9d2483a7f8c216a3fe291fc47ca3a1766a"
+    },
+    "G5": {
+      "path": "results/runs/47526690887/extension-1-a45-measured-fold-101-wall-minimum-and-conditional-flanks/output/points/force-minimum-1/G5/progress.json",
+      "bytes": 16085,
+      "sha256": "8a4462255c89986543dabe64a91a07d6c0a9731101c15f18d8ef037f9eb89164"
+    },
+    "G5source": {
+      "path": "results/runs/47526690887/extension-1-a45-measured-fold-101-wall-minimum-and-conditional-flanks/output/points/force-minimum-1/G5/source_block_receipts.json",
+      "bytes": 365,
+      "sha256": "4e75bf2ab73008785c67e5731846ce4d1d8ce5327d05560be0b1dd8787a2eaa7"
+    }
+  }
+}
