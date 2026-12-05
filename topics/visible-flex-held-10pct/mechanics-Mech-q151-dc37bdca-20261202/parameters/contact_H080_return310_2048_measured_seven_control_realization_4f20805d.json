@@ -1,0 +1,58 @@
+{
+  "schema": "q151-two-actual-held-310-control-row-realizations",
+  "failed_run": {
+    "run": "47541350997",
+    "case": "contact-H080-sync-return310-3584-terminal-spectrum-original-typed-patch-frame",
+    "source_sha": "d1561ae68ae768e01f457bf2451ac2891250cc75",
+    "publication": "67c2b8a322e0d724af18ad5a1b71a04a7cb0e077",
+    "manifest_path": "results/runs/47541350997/extension-1-contact-H080-sync-return310-3584-terminal-spectrum-original-typed-patch-frame/run.json",
+    "manifest_bytes": 5970,
+    "manifest_sha256": "1350262fb4a022e2a9c89ba93d48df123272ab66644cc7fe7e4b53a2fbbd4e0a",
+    "artifact_id": 15941889420,
+    "zip_bytes": 241806,
+    "zip_sha256": "155be9dafa18a6caeb20df5247c69f5e311b4ed86283164e85b571bfce1b5160",
+    "outputs": {
+      "failure_terminal_spectrum.json": {
+        "bytes": 2578,
+        "sha256": "6d787369834f9472d4ab806ece9cfb2a12d08fa54fa5a5e2d8ad2346de67a3d4"
+      },
+      "field/progress.json": {
+        "bytes": 7051,
+        "sha256": "1241f3a73ec4d6198190998a257b956d160180782a29d49fc2499ecb91b8d8b4"
+      },
+      "field/terminal.json": {
+        "bytes": 38234,
+        "sha256": "494493c9ad20783804e04722b1cda25ca3f22b1ca9354257e7dc92ab1eb561b7"
+      },
+      "pressure_patch_replay.json": {
+        "bytes": 5814,
+        "sha256": "29dfe161876f3513f4f456ff11d2b473f63ca76aa341744d8bf4451c2b83acb1"
+      }
+    },
+    "scope": "The material-window coefficient and derivative replay passed. The subsequent combined frame check failed. The failed archive lacks the current matrix and its separate predicates."
+  },
+  "parent_control_publication": "75f010e4ce3e5fdaf44f3a8cdf0782006c31e76d",
+  "parent_control_registration": "results/runs/47455070554/extension-1-contact-H080-sync-return310-actual3584-current-Newton-after-pressure-screen/output/parent_control_replay.json",
+  "parent_control_document_sha256": "067ae657ce4e440885d33bbdab9dfb87f55f945b80cfc67d3fa3ceccd97a1ee8",
+  "accepted_parent_rows": {
+    "parent_A_raw": "08a56a0b79901f32b695e5cde225c6fa07ba9e1646e8ca24ed82c20437aa12f8",
+    "current_A_raw": "39ebe3f1284e12fa2cf95f71c180b1e7707886f9ed32293440a42386b0cb28f2",
+    "original_A_reproduced": false,
+    "measured_kept_rows_relative": 8.731254905336893e-17,
+    "added_rows_relative_to_signed_nullspace": 4.8578609769185683e-14,
+    "normalized_rows_times_W": 1.787420646241185e-15,
+    "retained_W": "f63be6ce68940ec9db67d8d00478ef4073e8b1e38bb5b58e53e17e7e48aaf27d",
+    "retained_H0": "21b2f9ce1c7105f8705ef00ee565f24bb3752042a3d240b0d7eb7a245d8f4d88"
+  },
+  "progress_sha256": "1241f3a73ec4d6198190998a257b956d160180782a29d49fc2499ecb91b8d8b4",
+  "terminal_sha256": "494493c9ad20783804e04722b1cda25ca3f22b1ca9354257e7dc92ab1eb561b7",
+  "implementations": {
+    "contact_H080_sync_return310_original_patch_coefficients_for_terminal_spectrum_4f20805d.py": "989214e635e2a29ec668af57465d1461ae4f074777abca67e92114ac8eaad5ef",
+    "contact_H080_return310_actual2048_retained_terminal_material_tangent_4f20805d.py": "34d6a4859d425c395d87a0ee3578c0ff98e50dcc5cae6b328d3a5b57bf8c6e89",
+    "contact_H080_sync3584_pressure_angular2048_4f20805d.py": "05e9bdcbafead6a8b082694476a90686d74b10dc95311e2c64e0a35af5dc0c1d",
+    "contact_H080_sync_return310_M24_pressure36_4f20805d.py": "20103470ed38ca9e830c835e7a7352ac561071744903beba8d424ad0e89e9159",
+    "contact_H080_sync_M24_pressure_parent_4f20805d.py": "a083453d74dc704f56793a6be574daa8327b836169685db59444785f53478abb",
+    "contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63"
+  },
+  "scope": "Record the actual complete seven rows, all combined-check predicates and typed contract differences on this runner. The original strict path remains available on literal equality. A change confined to A requires the original retained rows, natural matrix and permitted columns, 576 added physical row actions, zero support of the 36 pressure columns, actual projected forces, pad loads and separate end moments on independent original source records. Save the resulting spectrum under the verified actual operator. An incomplete or unrelated control change stops before spectral classification."
+}
