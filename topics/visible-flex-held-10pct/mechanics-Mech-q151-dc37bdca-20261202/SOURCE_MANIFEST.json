@@ -755,6 +755,40 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "measured_return295_and_h005_with_batch154_155_requests": {
+      "H020_soft_return295_839": {
+        "kind": "measured",
+        "publication_commit": "ef9adf478637ff19ec5160897eb3008b4c00829c",
+        "run_id": 47423309641,
+        "receipt": "results/contact_H020_soft_return295_actual839_phase_received_4f20805d.json",
+        "bytes": 41743,
+        "sha256": "af754c91aaa52030391600b2116a5f2c3981b12fac1fa21df430737379b47bd0"
+      },
+      "a90_h005_positive_local_reaction_minimum": {
+        "kind": "measured",
+        "publication_commit": "63d7cf55cc1519a14009b5b5e267b73194768346",
+        "run_id": 47422392463,
+        "receipt": "results/source_receipts/a90_h005_joint_measured_positive_reaction_minimum_and_flanks_4f20805d.json",
+        "bytes": 21042,
+        "sha256": "baa633b0afc490b4708dc231e60abf88a59b12c4e7da9bc2ce03a3f152d489a4"
+      },
+      "batch154": {
+        "kind": "request",
+        "publication_commit": "7ce80bc7570d038e1c8133ee1aced6f762bd1e40",
+        "run_id": 47449425507,
+        "receipt": "results/source_receipts/public_batch_154_inputs_4f20805d.json",
+        "bytes": 6662,
+        "sha256": "e48cd47c592944b60a96c200929bec3ba54ad8391af14cd4519f23c8f43c2144"
+      },
+      "batch155": {
+        "kind": "request",
+        "publication_commit": "3fdefb52b08df42d087d3f0f268051d6949c307a",
+        "run_id": 47450905019,
+        "receipt": "results/source_receipts/public_batch_155_inputs_4f20805d.json",
+        "bytes": 14571,
+        "sha256": "97a91e1c9cd1999d490a6b748c25e7778f306c6dbe910cae79da13ff0345759b"
+      }
+    },
     "section11_engineering_result_index_at_run122": {
       "release_commit": "4d051f435da94c36d0a8c1cfb53680b1b035c3fd",
       "project_git_tree": "4b39f0c83702e196a4bff64d50a646e4982ec45a",

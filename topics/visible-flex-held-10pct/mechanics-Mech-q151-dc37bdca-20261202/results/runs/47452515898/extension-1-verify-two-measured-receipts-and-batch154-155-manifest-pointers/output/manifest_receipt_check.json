@@ -1,0 +1,10 @@
+{
+  "source_receipt_sha256": "9333757c7f0ebd5edd72d5086318518b07ebbf0ee7a55e6223238b0eeff7b53c",
+  "verified_pointers": [
+    "H020_soft_return295_839",
+    "a90_h005_positive_local_reaction_minimum",
+    "batch154",
+    "batch155"
+  ],
+  "stage": "verified inputs for the workflow manifest publisher"
+}
