@@ -1,0 +1,427 @@
+name: Certify the true initial diameter of the three rounded moving sphere families
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-true-initial-diameter-of-all-three-joined-rounded-polar-spheres-20261205.yml'
+      - 'topics/visible-flex-new-mechanism/computations/certify_the_true_native_zero_offset_chart_and_the_sharper_whole_initial_diameter_of_three_rounded_moving_sphere_joins_20261205.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  wide-macroscopic-polar-disk-with-a-single-curved-join:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 100
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/certify_the_true_native_zero_offset_chart_and_the_sharper_whole_initial_diameter_of_three_rounded_moving_sphere_joins_20261205.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_bound_the_entire_initial_diameter_of_the_three_rounded_waist_joins_by_the_positive_inner_center_mass_and_their_actual_height_interpolations.py
+            /topics/visible-flex-new-mechanism/scripts/r939_certify_the_height_and_normal_longitude_coordinates_and_the_ball_size_of_the_original_negative_shoulder_before_its_positive_center_bridge.py
+            /topics/visible-flex-new-mechanism/scripts/r938_certify_only_the_far_normal_rim_of_the_original_wide_waist_at_ring_sixty_eight.py
+            /topics/visible-flex-new-mechanism/scripts/r939_measure_five_raised_receivers_with_true_center_port_spectra_and_both_physical_envelopes_on_their_actual_induced_initial_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r939_recover_the_outer_parallel_and_its_exact_material_two_jet_by_two_bracketed_physical_inversions_with_local_convergence.py
+            /topics/visible-flex-new-mechanism/scripts/r939_install_the_two_true_angular_endpoint_spectra_in_the_radial_control_net_of_each_moving_center_bridge.py
+            /topics/visible-flex-new-mechanism/scripts/r939_exchange_normalized_acceleration_witnesses_on_a_graded_center_bridge_with_all_three_true_angular_boundary_spectra.py
+            /topics/visible-flex-new-mechanism/scripts/r939_differentiate_the_complete_center_support_and_physical_bearing_envelopes_in_the_true_material_metric_of_a_widening_bridge.py
+            /topics/visible-flex-new-mechanism/scripts/r939_measure_five_moving_center_bridges_after_fitting_their_whole_splices_and_recover_both_complete_material_labels_on_the_outer_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r939_invert_a_center_bridge_and_evaluate_its_outer_parallel_as_one_physical_height_and_bearing_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r939_fit_the_complete_splice_curvature_of_both_center_donors_together_with_the_shape_of_the_entire_widening_bridge.py
+            /topics/visible-flex-new-mechanism/scripts/r939_invert_the_complete_polar_center_section_and_continue_the_native_waist_across_both_physical_splices.py
+            /topics/visible-flex-new-mechanism/scripts/r939_transform_all_six_horizontal_support_traces_between_a_physical_surface_and_its_rolling_center_at_the_true_offset_height.py
+            /topics/visible-flex-new-mechanism/scripts/r939_measure_the_actual_outer_parallel_of_five_wide_center_bridges_on_their_two_true_hard_material_registrations.py
+            /topics/visible-flex-new-mechanism/scripts/r939_fit_a_positive_horizontal_rolling_center_support_with_a_one_sided_acceleration_budget_and_two_original_spindle_ports.py
+            /topics/visible-flex-new-mechanism/scripts/r939_locate_the_two_true_rolling_center_circles_of_the_wide_negative_shoulder_and_the_widening_polar_disk_and_bound_their_allowed_support_acceleration.py
+            /topics/visible-flex-new-mechanism/scripts/r939_fit_one_induced_tensor_and_two_positive_material_maps_on_five_convex_horizontal_bridges_between_the_protected_wide_waist_and_spherical_disks.py
+            /topics/visible-flex-new-mechanism/scripts/r939_join_the_full_wide_shoulder_and_widening_spindles_through_ordered_horizontal_sections_with_both_material_ports.py
+            /topics/visible-flex-new-mechanism/scripts/r939_build_direct_wide_waist_to_open_spindle_annuli_with_a_true_narrow_initial_width_and_two_fixed_polar_marks.py
+            /topics/visible-flex-new-mechanism/scripts/r939_fit_the_direct_joins_of_five_widening_spindles_to_the_true_initial_metric_inside_the_slab_that_certifies_the_image_change.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_true_origin_radius_of_the_complete_protected_wide_shoulder.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_actual_wide_waist_normal_strip_in_six_material_body_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r938_directed_time_and_angular_models_for_the_combined_physical_Gauss_residual.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_continuous_curvature_budget_of_one_frozen_Codazzi_potential.py
+            /topics/visible-flex-new-mechanism/scripts/r939_bend_both_complete_polar_joins_toward_oppositely_shifted_caps_and_transport_the_initial_induced_material_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r939_test_the_registered_hard_distances_and_first_frame_induced_metric_of_five_complete_polar_surfaces_with_opposite_lateral_translations.py
+            /topics/visible-flex-new-mechanism/scripts/r939_enclose_the_unchanged_true_waist_to_complete_polar_disk_distance_gap_of_the_five_frame_schur_world_and_both_compact_mirror_bending_ranges.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bound_all_upward_mirror_lengths_from_both_heading_extrema_and_construct_their_three_physical_dwell_segments.py
+            /topics/visible-flex-new-mechanism/scripts/r939_reduce_the_common_shear_normal_speed_and_metric_of_five_registered_waist_bridges_with_both_hard_rims_and_actual_rolling_balls.py
+            /topics/visible-flex-new-mechanism/scripts/r939_change_the_five_physical_transverse_speeds_and_two_positive_labels_while_protecting_the_waist_to_whole_cap_distances.py
+            /topics/visible-flex-new-mechanism/scripts/r939_solve_for_the_schur_lapse_angular_speed_and_shear_of_five_moving_waists_under_real_curvature_ball_and_full_rim_distance_constraints.py
+            /topics/visible-flex-new-mechanism/scripts/r939_fit_the_whole_five_phase_polar_motion_to_one_meridian_length_profile_after_limiting_the_planar_turn_and_repairing_both_rim_collars.py
+            /topics/visible-flex-new-mechanism/scripts/r939_match_the_weighted_meridian_lengths_of_five_physical_frames_and_preserve_the_two_hard_collars_by_positive_material_clocks.py
+            /topics/visible-flex-new-mechanism/scripts/r939_carry_both_true_rim_defects_to_a_wider_collar_and_close_each_planar_normal_velocity_on_the_new_five_phase_polar_family.py
+            /topics/visible-flex-new-mechanism/scripts/r939_join_the_quarter_shifted_wide_waists_to_counterrotated_nonround_ruled_caps_by_closed_physical_turns_at_each_world_bearing.py
+            /topics/visible-flex-new-mechanism/scripts/r939_measure_and_change_five_complete_quarter_shifted_waists_and_counterrotated_ruled_caps_in_one_material_tensor.py
+            /topics/visible-flex-new-mechanism/scripts/r939_change_each_physical_radius_and_the_shared_material_tensor_by_the_actual_period_derivatives_of_all_three_ruled_cap_bridges.py
+            /topics/visible-flex-new-mechanism/scripts/r939_preserve_the_macroscopic_polar_poses_while_solving_all_three_material_angle_periods_and_reconstruct_the_actual_joins.py
+            /topics/visible-flex-new-mechanism/scripts/r939_construct_the_three_moving_ruled_cap_bridges_by_two_weighted_harmonic_fields_on_one_designed_cylindrical_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r939_rebuild_the_complete_three_phase_ruled_cap_motion_from_a_common_positive_radius_metric_and_both_true_hard_boundary_potentials.py
+            /topics/visible-flex-new-mechanism/scripts/r939_restore_the_three_ruled_polar_belts_and_fit_their_complete_joining_surfaces_to_local_curvature_and_cross_time_registered_chords.py
+            /topics/visible-flex-new-mechanism/scripts/r939_fit_one_complete_curved_annulus_to_each_genuinely_moving_ruled_polar_disk_and_measure_the_same_material_metric_and_all_ordered_balls.py
+            /topics/visible-flex-new-mechanism/scripts/r939_extend_the_complete_continuously_moving_intrinsically_displaced_spindle_disks_into_one_common_flat_ruled_annulus_through_a_positive_curvature_taper.py
+            /topics/visible-flex-new-mechanism/scripts/r938_develop_the_physical_short_negative_taper_and_continue_its_actual_normal_rulings_across_a_flat_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r939_build_three_full_curved_joining_surfaces_for_a_macroscopic_two_pole_motion_after_fitting_both_components_of_the_solid_waist_and_the_three_cone_placements.py
+            /topics/visible-flex-new-mechanism/scripts/r939_move_the_two_true_polar_disks_and_the_whole_conical_band_away_from_the_interior_and_exterior_balls_forced_by_the_reflection_plane.py
+            /topics/visible-flex-new-mechanism/scripts/r939_relocate_the_full_bending_cone_against_both_components_of_the_actual_closed_normal_tube_and_both_curved_leg_lengths.py
+            /topics/visible-flex-new-mechanism/scripts/r939_measure_the_whole_compact_and_extended_polar_pose_motion_and_enclose_its_cross_time_material_distance_witnesses.py
+            /topics/visible-flex-new-mechanism/scripts/r939_move_two_reflected_spherical_spindle_caps_through_a_full_pole_chord_gap_against_the_protected_waist_and_cross_time_shortcuts.py
+            /topics/visible-flex-new-mechanism/scripts/r939_enclose_every_time_and_both_normal_ball_orders_of_a_finitely_bending_cone_with_one_exact_spherical_length.mjs
+            /topics/visible-flex-new-mechanism/scripts/r939_join_every_registered_end_of_a_finitely_bending_cone_to_two_varying_spindle_caps_and_the_same_protected_wide_waist.py
+            /topics/visible-flex-new-mechanism/scripts/r939_select_one_clamped_radial_metric_from_every_time_slice_of_two_true_legs_and_a_common_conical_band.py
+            /topics/visible-flex-new-mechanism/scripts/r939_bound_complete_hard_cap_contact_and_all_material_leg_lengths_of_a_movable_nonround_cone_by_line_segment_supports.py
+            /topics/visible-flex-new-mechanism/scripts/r939_build_both_material_rims_and_all_spatial_jets_of_an_exact_nonround_conical_separator_inside_the_hard_diameter_budget.py
+            /topics/visible-flex-new-mechanism/scripts/r939_extend_all_three_log_radius_traces_across_both_curved_legs_of_an_exact_oval_cylinder_by_clamped_angular_modes.py
+            /topics/visible-flex-new-mechanism/scripts/r939_bound_each_curved_cylindrical_leg_under_arbitrary_material_circle_labels_by_cyclic_frechet_paths_and_reach_shortcuts.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_both_regular_height_graphs_around_a_registered_nonround_cylinder_and_adjust_their_physical_curvature_inside_the_diameter_polytope.py
+            /topics/visible-flex-new-mechanism/scripts/r938_build_two_strictly_ordered_log_radius_height_graphs_between_a_tilted_nonround_cylinder_and_both_actual_wide_hard_collars.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_two_independent_positive_radial_lapses_between_the_hard_shortcuts_and_the_all_phase_cylindrical_lower_bound.py
+            /topics/visible-flex-new-mechanism/scripts/r938_reduce_the_actual_curvature_of_both_positive_radial_height_graphs_with_two_ordered_normal_ball_and_metric_shape_constraints.py
+            /topics/visible-flex-new-mechanism/scripts/r938_construct_one_complete_positive_radius_height_graph_between_the_true_nonround_polar_disk_and_larger_shoulder.py
+            /topics/visible-flex-new-mechanism/scripts/r938_recover_two_nonround_cylinders_and_relocate_their_complete_rigid_bands_using_hard_cap_contact_and_distance_constraints.py
+            /topics/visible-flex-new-mechanism/scripts/r938_test_all_rotational_metrics_against_two_direct_short_hard_rim_routes_through_the_prescribed_nonround_cylinder.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_entire_displaced_polar_cap_and_its_reflection_against_both_signed_normal_offsets_of_a_nonround_cylinder.py
+            /topics/visible-flex-new-mechanism/scripts/r938_select_the_axis_center_length_and_radius_of_a_real_nonround_separating_cylinder_from_the_two_ordered_hard_contacts.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_two_registered_wide_worlds_and_their_two_curved_metric_legs_around_a_true_separating_nonround_cylinder.py
+            /topics/visible-flex-new-mechanism/scripts/r938_insert_a_true_constant_speed_nonround_cylinder_between_two_registered_polar_rims_and_compute_its_separation_cost.py
+            /topics/visible-flex-new-mechanism/scripts/r938_select_two_positive_radial_metric_segments_with_an_exact_prismatic_middle_latitude_and_three_shape_mean_anchors.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bound_the_distances_between_all_marked_hard_rim_pairs_through_an_exact_nonround_cylindrical_band.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bound_the_required_preimage_motion_of_every_nonexpansive_diameter_map_which_fixes_the_two_true_polar_rims.py
+            /topics/visible-flex-new-mechanism/scripts/r938_recover_two_displaced_wide_caps_with_an_ambient_diameter_diffeomorphism_and_free_signed_spatial_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r938_move_signed_cartesian_coefficients_before_the_fixed_diameter_map_and_differentiate_the_true_transported_two_jet.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_a_smooth_ambient_barrier_inside_the_complete_diameter_slabs_of_two_reflected_nonround_polar_caps.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_two_complete_displaced_polar_annuli_inside_their_verified_diameter_hulls_using_the_true_curvature_and_ordered_chords.py
+            /topics/visible-flex-new-mechanism/scripts/r938_regularize_the_diameter_hull_weights_and_smooth_two_complete_displaced_wide_surfaces_inside_their_certified_convex_hulls.py
+            /topics/visible-flex-new-mechanism/scripts/r938_control_finite_cartesian_shape_changes_with_the_actual_covariant_accelerations_and_two_moving_normal_ball_tests.py
+            /topics/visible-flex-new-mechanism/scripts/r938_construct_complete_off_axis_wide_worlds_in_a_single_diameter_budget_for_the_two_reflected_hard_caps_and_the_free_region.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bound_every_pair_of_displaced_polar_caps_and_clip_the_free_spatial_surface_to_a_diameter_controlled_convex_hull.py
+            /topics/visible-flex-new-mechanism/scripts/r938_measure_the_complete_displaced_polar_worlds_after_restoring_the_true_boundary_speed_and_preserving_the_diameter_ball.py
+            /topics/visible-flex-new-mechanism/scripts/r938_preserve_the_true_polar_collar_speed_and_the_original_diameter_ball_when_transporting_a_displaced_hard_donor.py
+            /topics/visible-flex-new-mechanism/scripts/r938_move_the_intrinsic_pole_before_immersing_the_complete_nonround_spherical_cap_and_transport_its_true_two_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r938_optimize_both_complete_diameter_bounded_annuli_with_ball_valued_control_points_and_competing_physical_crossings.py
+            /topics/visible-flex-new-mechanism/scripts/r938_vary_a_positive_tensor_partition_of_ball_valued_cartesian_targets_on_the_two_complete_bounded_wide_annuli.py
+            /topics/visible-flex-new-mechanism/scripts/r938_lower_the_two_polar_poses_into_a_certified_diameter_ball_and_remeasure_both_ends_after_local_principal_curvature_reductions.py
+            /topics/visible-flex-new-mechanism/scripts/r938_keep_both_hard_donors_inside_a_global_diameter_bound_and_correct_the_true_curvature_on_local_material_patches.py
+            /topics/visible-flex-new-mechanism/scripts/r938_test_both_true_conormals_at_every_registered_early_wide_rim_mark_with_a_penalized_annular_distance.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bend_rigid_horizontal_sections_by_an_integrated_rational_heading_and_fit_the_actual_vertical_metric_factor.py
+            /topics/visible-flex-new-mechanism/scripts/r938_tilt_a_whole_nonround_registered_polar_cap_about_its_true_pole_and_bend_the_full_annulus_by_global_ambient_diffeomorphisms.py
+            /topics/visible-flex-new-mechanism/scripts/r938_place_the_entire_earlier_wide_cap_using_both_rim_normals_material_phase_and_actual_meridian_path_capacity.py
+            /topics/visible-flex-new-mechanism/scripts/r938_change_both_complete_spatial_annuli_while_maximizing_an_actual_boundary_separation_potential_on_each_frozen_signed_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r938_lengthen_every_crossing_by_a_joint_spatial_and_scalar_calibration_cone_on_the_actual_marked_wide_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_two_signed_registered_radial_metric_factors_and_world_space_bends_after_the_two_true_polar_donor_transports.py
+            /topics/visible-flex-new-mechanism/scripts/r938_change_the_two_true_marked_polar_worlds_in_cartesian_balls_and_select_two_independent_radial_metric_factors.py
+            /topics/visible-flex-new-mechanism/scripts/r938_certify_the_new_gauss_mean_and_every_hard_phase_after_independent_signed_radial_and_circumferential_changes.py
+            /topics/visible-flex-new-mechanism/scripts/r938_join_the_admitted_polar_poses_to_the_entire_earlier_wide_world_by_the_actual_two_donor_difference.py
+            /topics/visible-flex-new-mechanism/scripts/r938_transport_only_the_true_marked_polar_donor_difference_and_fit_the_radial_conformal_factor_of_the_resulting_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_gauss_and_two_ended_mean_of_a_positive_radial_conformal_change_to_the_registered_polar_clock.py
+            /topics/visible-flex-new-mechanism/scripts/r938_compute_the_two_marked_annular_trial_energies_their_exact_boundary_pairing_and_their_physical_stresses.py
+            /topics/visible-flex-new-mechanism/scripts/r938_move_the_two_real_earlier_wide_collars_and_the_complete_annulus_using_both_marked_energies_and_normal_balls.py
+            /topics/visible-flex-new-mechanism/scripts/r938_compute_the_annular_harmonic_coordinates_both_hard_boundary_fluxes_and_their_spatial_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_change_the_world_position_using_the_variations_of_both_harmonic_boundary_fluxes_and_the_marked_annular_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_full_earlier_wide_world_after_matching_its_donors_on_common_spatial_rays_and_releasing_its_horizontal_centers.py
+            /topics/visible-flex-new-mechanism/scripts/r938_change_the_whole_earlier_wide_world_by_height_dependent_affine_sections_and_a_positive_height_clock.py
+            /topics/visible-flex-new-mechanism/scripts/r938_restore_the_earlier_wide_donor_collars_on_true_common_height_and_azimuth_rays.py
+            /topics/visible-flex-new-mechanism/scripts/r938_join_two_translated_caps_to_an_earlier_wide_shoulder_and_change_the_centers_and_curvatures_of_the_entire_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_translate_each_complete_wide_horizontal_section_and_vary_its_curvature_against_actual_two_sided_rolling_balls.py
+            /topics/visible-flex-new-mechanism/scripts/r938_preserve_the_earlier_translated_wide_sections_with_a_common_positive_clamped_cubic_support.py
+            /topics/visible-flex-new-mechanism/scripts/r938_check_all_phase_and_signed_mean_gates_for_two_offset_caps_and_one_earlier_complete_wide_shoulder.py
+            /topics/visible-flex-new-mechanism/scripts/r938_reconstruct_the_earlier_wide_shoulder_and_shifted_cap_sections_with_a_directed_positive_sharp_angular_spectrum.py
+            /topics/visible-flex-new-mechanism/scripts/r938_measure_the_complete_two_ended_vertical_slope_worlds_in_their_original_wide_material_and_at_both_true_collars.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_canonical_twice_integrated_wide_support_by_all_its_exact_cubic_bernstein_controls.py
+            /topics/visible-flex-new-mechanism/scripts/r938_build_two_ended_horizontal_slope_primitives_and_pay_both_full_angular_support_moments.py
+            /topics/visible-flex-new-mechanism/scripts/r938_mix_a_closed_vertical_slope_primitive_with_the_positive_wide_world_and_measure_the_actual_gradient_path_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r938_recover_the_unread_positive_horizontal_wide_material_field_and_certify_all_stored_curvature_controls.py
+            /topics/visible-flex-new-mechanism/scripts/r938_read_the_positive_wide_material_register_by_a_fixed_bracket_in_each_true_horizontal_section.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_every_horizontal_curvature_of_the_two_stored_wide_support_control_nets.py
+            /topics/visible-flex-new-mechanism/scripts/r938_register_two_complete_wide_surfaces_from_positive_horizontal_curvature_with_the_original_material_and_fixed_clocks.py
+            /topics/visible-flex-new-mechanism/scripts/r938_restore_both_original_wide_material_collars_and_read_the_relative_metric_on_a_positive_horizontal_support.py
+            /topics/visible-flex-new-mechanism/scripts/r938_minimize_the_actual_wide_support_bends_inside_positive_horizontal_curvature_controls.py
+            /topics/visible-flex-new-mechanism/scripts/r938_build_an_entire_wide_support_from_positive_horizontal_curvature_controls_and_the_original_donor_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r938_join_two_real_horizontal_wide_donor_sections_by_one_nonconvex_support_and_compare_every_measured_spatial_bend.py
+            /topics/visible-flex-new-mechanism/scripts/r938_develop_one_wide_surface_from_a_horizontal_support_under_both_principal_curvature_cones_and_intermediate_rim_distances.py
+            /topics/visible-flex-new-mechanism/scripts/r938_cut_the_registered_wide_shoulder_and_a_nonround_disk_at_constant_physical_heights_in_horizontal_normal_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r938_release_the_interior_vertical_mirrors_of_two_actual_wide_annuli_and_measure_their_whole_latitude_clocks.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_rotating_spatial_latitudes_to_their_registered_lengths_and_both_actual_principal_bends.py
+            /topics/visible-flex-new-mechanism/scripts/r938_smooth_and_turn_complete_wide_spatial_latitudes_while_preserving_the_two_registered_hard_boundaries.py
+            /topics/visible-flex-new-mechanism/scripts/r938_construct_two_new_registered_wide_surfaces_by_matching_the_spatial_latitudes_and_both_hard_metric_tests.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_true_radial_speed_and_the_curvature_vector_of_every_spatial_latitude_on_a_registered_wide_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_attach_two_hard_wide_rims_by_actual_bounded_planar_turns_in_every_physical_section_and_test_the_resulting_space_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r938_select_the_common_positive_heading_durations_and_pull_the_whole_wide_turning_surface_through_its_hard_material_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r938_propagate_three_positive_heading_durations_over_every_registered_spatial_wide_meridian.py
+            /topics/visible-flex-new-mechanism/scripts/r938_balance_the_two_true_wide_cap_mirrors_and_register_every_meridian_of_a_new_complete_bridge_by_arclength.py
+            /topics/visible-flex-new-mechanism/scripts/r938_recover_each_middle_radius_from_the_shared_physical_length_of_a_full_spatial_wide_meridian.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_a_new_wide_spatial_waist_and_a_nonround_polar_pose_after_both_hard_metric_tests.py
+            /topics/visible-flex-new-mechanism/scripts/r938_design_the_wide_meridian_radius_from_the_two_mean_shape_fluxes_and_the_original_hard_metric_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r938_join_two_genuine_wide_ports_through_a_free_horizontal_latitude_with_one_common_spatial_two_jet.py
+            /topics/visible-flex-new-mechanism/scripts/r938_test_the_two_hard_codazzi_means_on_the_new_wide_radial_lapse_before_developing_another_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_compare_both_true_wide_latitude_shape_means_with_the_entire_gauss_profile_of_a_registered_clock.py
+            /topics/visible-flex-new-mechanism/scripts/r938_select_a_new_wide_rotational_lapse_that_pays_every_registered_hard_rim_phase_on_the_complete_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_compare_every_shift_of_the_two_registered_wide_rims_with_a_globally_calibrated_new_radial_lapse.py
+            /topics/visible-flex-new-mechanism/scripts/r938_compare_frozen_wide_rim_distances_and_select_a_new_curvature_certified_reference_on_the_actual_space_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bound_registered_wide_rim_distances_by_material_paths_and_both_true_endpoint_tangent_planes.py
+            /topics/visible-flex-new-mechanism/scripts/r938_read_the_frozen_wide_height_on_original_meridians_before_changing_its_physical_vertical_component.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_a_single_material_height_speed_of_the_registered_wide_annulus_on_original_native_labels.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_both_actual_material_stretches_on_the_whole_wide_surface_after_the_cross_height_bending_step.py
+            /topics/visible-flex-new-mechanism/scripts/r938_control_both_material_stretches_of_an_affine_wide_radius_under_spatial_bending_and_contact_constraints.py
+            /topics/visible-flex-new-mechanism/scripts/r938_change_the_ring_fifty_wide_surface_using_cross_height_chords_and_its_full_cylindrical_hessian.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bound_the_full_ambient_hessian_on_cross_height_chords_of_the_registered_wide_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_two_separate_physical_peaks_by_changing_the_full_horizontal_curvature_numerator_of_the_wide_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r938_change_the_full_horizontal_curvature_numerator_and_the_two_true_spatial_bends_of_the_same_ring_fifty_wide_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_exchange_the_transverse_principal_bends_on_one_closed_wide_turning_field_without_changing_its_donors_or_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r938_limit_the_transverse_bending_of_the_same_wide_body_by_positive_angular_averages_of_its_reciprocal_radius.py
+            /topics/visible-flex-new-mechanism/scripts/r938_choose_the_actual_nonround_cap_height_and_cut_from_bounded_turning_fields_on_an_earlier_wide_shoulder.py
+            /topics/visible-flex-new-mechanism/scripts/r938_close_every_earlier_wide_meridian_with_two_ordered_bernstein_fields_of_bounded_planar_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r938_select_an_earlier_native_wide_shoulder_on_a_new_rotational_metric_and_solve_for_its_complete_spatial_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_transport_a_bounded_physical_wide_annulus_to_an_earlier_native_shoulder_section_and_its_original_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_continuous_curvature_budget_of_one_frozen_Codazzi_potential.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_a_bounded_wide_physical_annulus_and_both_material_labels_on_a_new_metric_clamped_to_the_two_actual_donors.py
+            /topics/visible-flex-new-mechanism/scripts/r938_move_the_complete_wide_surface_inward_and_outward_independently_while_changing_its_two_material_labels.py
+            /topics/visible-flex-new-mechanism/scripts/r938_choose_the_inverse_radial_lapse_and_material_radius_under_two_separate_full_bernstein_gauss_cones.py
+            /topics/visible-flex-new-mechanism/scripts/r938_rebuild_the_measured_wide_annulus_inside_a_bounding_ball_and_exchange_two_rolling_contacts_and_rim_distances.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bound_wide_distances_to_an_entire_hard_rim_through_ordered_world_heights_and_actual_short_chord_chains.py
+            /topics/visible-flex-new-mechanism/scripts/r938_optimize_the_curvature_and_two_rolling_ball_contacts_of_a_bounded_wide_surface_on_the_registered_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bound_the_complete_wide_surface_by_an_origin_ball_with_a_positive_horizontal_radius_and_two_unchanged_hard_rims.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_two_moving_wide_material_labels_and_the_whole_surface_with_its_actual_reflected_diameter_witness.py
+            /topics/visible-flex-new-mechanism/scripts/r938_differentiate_the_actual_reflected_wide_diameter_inside_the_curvature_and_both_rolling_ball_budgets.py
+            /topics/visible-flex-new-mechanism/scripts/r938_transport_both_wide_material_coordinates_and_the_world_tangents_on_the_frozen_two_fan_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r938_register_both_hard_ends_of_the_nondegenerate_wide_normal_fan_and_fit_the_world_on_one_fixed_radial_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r938_vary_the_true_cartesian_wide_surface_at_the_two_fan_labels_and_their_frozen_rotational_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r938_register_the_wide_world_by_the_two_opposed_normal_fans_and_a_positive_physical_arclength_clock.py
+            /topics/visible-flex-new-mechanism/scripts/r938_deform_the_same_complete_wide_world_by_the_variations_of_its_true_geodesics_curvature_and_contacts.py
+            /topics/visible-flex-new-mechanism/scripts/r938_exchange_the_true_focal_width_against_curvature_and_two_moving_ball_contacts_of_the_wide_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r938_differentiate_the_entire_registered_wide_normal_geodesic_and_its_jacobi_field_under_a_physical_shape_change.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_entire_nonround_wide_polar_donor_and_annulus_to_the_registered_normal_rays_and_equal_offset_lengths.py
+            /topics/visible-flex-new-mechanism/scripts/r938_vary_the_actual_nonround_wide_polar_disk_and_the_full_nonconvex_annulus_with_one_common_mirror_clock.py
+            /topics/visible-flex-new-mechanism/scripts/r938_measure_the_signed_wide_normal_fan_and_fixed_endpoint_lengths_on_a_moving_physical_spindle.py
+            /topics/visible-flex-new-mechanism/scripts/r938_recover_the_wide_rim_curvature_peak_and_measure_the_physical_normal_geodesics_of_the_released_world.py
+            /topics/visible-flex-new-mechanism/scripts/r938_follow_the_true_perpendicular_meridians_and_their_jacobi_fields_between_both_wide_material_rims.py
+            /topics/visible-flex-new-mechanism/scripts/r938_confine_the_high_angular_components_of_the_two_true_wide_rim_jets_to_short_physical_collars.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_actual_nonconvex_wide_world_with_just_two_equal_mirror_meridians_and_test_all_registered_offsets.py
+            /topics/visible-flex-new-mechanism/scripts/r938_exchange_physical_curvature_short_registered_paths_and_two_moving_balls_on_the_mirror_length_manifold.py
+            /topics/visible-flex-new-mechanism/scripts/r938_preserve_the_two_registered_mirror_lengths_while_releasing_the_other_nonconvex_wide_sections.py
+            /topics/visible-flex-new-mechanism/scripts/r938_join_both_actual_wide_donors_by_new_nonconvex_fixed_height_meridians_and_test_the_full_material_and_world_charts.py
+            /topics/visible-flex-new-mechanism/scripts/r938_register_one_equal_length_wide_radial_graph_through_both_complete_physical_donor_charts.py
+            /topics/visible-flex-new-mechanism/scripts/r938_construct_nonconvex_wide_meridians_at_one_common_physical_length_from_the_two_true_hard_graphs.py
+            /topics/visible-flex-new-mechanism/scripts/r938_choose_an_actual_elliptic_wide_disk_and_carry_two_saved_nonconvex_world_layouts_to_its_whole_registered_rim.py
+            /topics/visible-flex-new-mechanism/scripts/r938_change_the_anisotropy_and_axis_of_the_actual_nonround_wide_polar_disk_and_transport_its_whole_spatial_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_registered_wide_mirror_capacities_with_a_periodically_reduced_hard_fourier_frame.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_complete_nonround_wide_world_by_physical_height_sections_and_measure_every_registered_chain_again.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bend_the_actual_horizontal_wide_sections_to_raise_short_registered_distances_under_physical_curvature_and_ball_constraints.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bound_the_lengths_of_both_wide_convex_mirrors_by_all_their_fixed_center_supports.py
+            /topics/visible-flex-new-mechanism/scripts/r938_join_the_actual_nonround_wide_cap_by_positive_nested_supports_and_vary_the_full_spatial_sections.py
+            /topics/visible-flex-new-mechanism/scripts/r938_separate_short_registered_paths_on_convex_mixtures_of_the_true_nonround_wide_supports.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bound_the_unique_support_point_on_every_contracted_nonround_spindle_rim.py
+            /topics/visible-flex-new-mechanism/scripts/r938_average_the_true_contracted_nonround_polar_disks_and_recover_each_spatial_support_center.py
+            /topics/visible-flex-new-mechanism/scripts/r938_select_two_independent_mirror_support_sections_and_measure_their_complete_nonround_wide_surfaces.py
+            /topics/visible-flex-new-mechanism/scripts/r938_add_oblique_wide_support_sections_and_choose_their_weight_against_five_registered_distance_offsets.py
+            /topics/visible-flex-new-mechanism/scripts/r938_match_both_wide_mirror_lengths_using_the_actual_open_donor_graphs_and_each_running_spatial_support.py
+            /topics/visible-flex-new-mechanism/scripts/r938_lengthen_each_registered_wide_mirror_by_support_centers_in_its_own_spatial_plane.py
+            /topics/visible-flex-new-mechanism/scripts/r938_restore_the_two_selected_wide_polar_donors_and_bound_their_full_circle_support_by_coordinatewise_norm_enclosures.py
+            /topics/visible-flex-new-mechanism/scripts/r938_measure_the_new_true_round_polar_donors_on_the_complete_wide_shoulder_and_their_full_joined_surfaces.py
+            /topics/visible-flex-new-mechanism/scripts/r938_replace_a_true_round_polar_donor_by_an_explicit_nonround_isometric_spindle_on_the_same_complete_wide_assembly.py
+            /topics/visible-flex-new-mechanism/scripts/r938_build_the_full_wide_rolling_world_from_a_true_round_cap_with_a_positive_meridian_radius_taper.py
+            /topics/visible-flex-new-mechanism/scripts/r938_choose_a_round_upper_polar_donor_for_the_real_wide_shoulder_by_both_support_orders_and_registered_meridian_lengths.py
+            /topics/visible-flex-new-mechanism/scripts/r938_recover_both_true_transverse_wide_collars_on_the_uncut_new_rolling_support_without_a_material_interpolation.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_inactivity_of_inserted_rolling_centers_over_the_two_full_registered_wide_rims.py
+            /topics/visible-flex-new-mechanism/scripts/r938_build_new_wide_rolling_supports_around_the_forbidden_short_chain_neighborhoods_and_read_the_whole_world.py
+            /topics/visible-flex-new-mechanism/scripts/r938_insert_rolling_centers_to_clear_certified_spatial_chain_obstacles_in_the_supported_wide_world.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bound_registered_distances_of_any_thick_world_through_finitely_many_spatial_neighborhoods.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_wide_world_to_translated_registered_rim_paths_while_preserving_its_two_open_collars.py
+            /topics/visible-flex-new-mechanism/scripts/r938_move_the_wide_distance_paths_with_both_ordered_ball_constraints_and_real_second_form_trust.py
+            /topics/visible-flex-new-mechanism/scripts/r938_compare_translated_wide_rim_distances_and_vary_the_physical_lengths_of_their_registered_paths.py
+            /topics/visible-flex-new-mechanism/scripts/r938_measure_the_wide_surface_after_returning_the_squared_transverse_span_in_a_single_compact_polynomial.py
+            /topics/visible-flex-new-mechanism/scripts/r938_return_the_squared_transverse_distance_and_the_physical_wide_rim_slope_by_separate_moments.py
+            /topics/visible-flex-new-mechanism/scripts/r938_certify_the_full_tubular_coordinates_of_the_two_wide_fourier_rims.py
+            /topics/visible-flex-new-mechanism/scripts/r938_measure_the_complete_wide_surface_with_two_open_rims_in_true_transverse_spatial_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r938_join_the_two_wide_rims_over_true_spatial_transverse_distance_and_two_integrated_curvature_moments.py
+            /topics/visible-flex-new-mechanism/scripts/r938_join_the_selected_wide_canal_directly_to_its_two_archived_open_hard_pieces.py
+            /topics/visible-flex-new-mechanism/scripts/r938_restore_two_open_wide_donor_collars_through_the_same_tangent_plane_on_the_selected_canal.py
+            /topics/visible-flex-new-mechanism/scripts/r938_resolve_the_true_wide_canal_collar_and_optimize_both_full_material_coordinates_on_its_physical_image.py
+            /topics/visible-flex-new-mechanism/scripts/r938_calculate_two_positive_harmonic_material_coordinates_on_the_complete_normal_corrected_wide_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_measure_the_real_canal_collar_and_the_two_operating_radii_from_the_supported_wide_rim_directions.py
+            /topics/visible-flex-new-mechanism/scripts/r938_restore_both_registered_support_accelerations_and_move_the_wide_annulus_through_its_spatial_dirichlet_response.py
+            /topics/visible-flex-new-mechanism/scripts/r938_restore_the_actual_normal_acceleration_of_each_wide_hard_circle_and_vary_its_supported_spatial_sections.py
+            /topics/visible-flex-new-mechanism/scripts/r938_recover_the_two_tangential_material_accelerations_without_moving_the_normal_corrected_wide_support.py
+            /topics/visible-flex-new-mechanism/scripts/r938_compute_the_registered_dirichlet_response_and_its_normal_shape_derivative_on_one_complete_wide_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_measure_the_continuous_rolling_rim_maxima_and_restore_both_real_transverse_jets_on_the_wide_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_restore_the_actual_two_transverse_jets_on_a_thick_wide_support_using_a_positive_boundary_register_and_two_moments.py
+            /topics/visible-flex-new-mechanism/scripts/r938_keep_the_two_registered_support_rims_by_a_continuous_angular_maximum_and_invert_the_actual_spatial_height.py
+            /topics/visible-flex-new-mechanism/scripts/r938_solve_for_one_spatial_support_between_the_two_wide_gauss_rims_in_homogeneous_longitude_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r938_use_the_horizontal_support_at_each_world_height_and_differentiate_the_convex_wide_center_envelope_directly.py
+            /topics/visible-flex-new-mechanism/scripts/r938_construct_the_full_wide_annulus_from_its_vertical_or_horizontal_spatial_support_and_check_the_actual_offset_tube.py
+            /topics/visible-flex-new-mechanism/scripts/r938_select_a_short_true_smyth_disk_and_pay_all_ordered_supports_of_its_registered_wide_shoulder_mouth.py
+            /topics/visible-flex-new-mechanism/scripts/r938_restore_both_actual_wide_rims_after_selecting_a_shortened_and_scaled_smyth_cap_by_continuous_support_inequalities.py
+            /topics/visible-flex-new-mechanism/scripts/r938_join_the_complete_wide_shoulder_and_smyth_disk_with_a_rolling_center_support_and_read_its_own_radial_clock.py
+            /topics/visible-flex-new-mechanism/scripts/r938_check_all_pairs_of_rolling_centers_on_both_complete_finite_wide_rims_in_the_same_physical_pose.py
+            /topics/visible-flex-new-mechanism/scripts/r938_build_the_full_wide_annulus_from_two_registered_families_of_rolling_ball_centers_and_a_smooth_convex_support.py
+            /topics/visible-flex-new-mechanism/scripts/r938_recover_the_proper_radial_speed_and_curvature_of_the_area_and_circumference_clock_on_each_wide_world.py
+            /topics/visible-flex-new-mechanism/scripts/r938_equalize_the_two_families_of_physical_rim_distances_on_the_lower_contact_wide_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_move_the_complete_wide_annulus_by_the_two_families_of_boundary_distances_and_a_whole_second_derivative_budget.py
+            /topics/visible-flex-new-mechanism/scripts/r938_resume_the_two_wide_cauchy_resolutions_from_the_enclosed_opposite_rim_distances.py
+            /topics/visible-flex-new-mechanism/scripts/r938_replace_the_left_wide_band_by_its_compatible_negative_cauchy_position_and_test_access_to_both_hard_rims.py
+            /topics/visible-flex-new-mechanism/scripts/r938_match_the_fermi_initial_metric_and_both_material_derivatives_of_the_full_wide_spatial_shoulder_rim.py
+            /topics/visible-flex-new-mechanism/scripts/r938_develop_the_actual_wide_negative_shoulder_into_its_frozen_rotational_metric_from_the_whole_registered_left_rim.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bound_access_to_both_rims_of_a_fixed_wide_annulus_through_its_intervening_closed_latitudes.py
+            /topics/visible-flex-new-mechanism/scripts/r938_change_the_actual_wide_shoulder_band_and_free_end_geodesics_from_the_two_rim_area_root.py
+            /topics/visible-flex-new-mechanism/scripts/r938_transfer_physical_area_to_the_shoulder_band_while_varying_free_endpoint_shortcuts_and_both_normal_contacts.py
+            /topics/visible-flex-new-mechanism/scripts/r938_find_free_end_shortcuts_on_the_whole_wide_annulus_and_enclose_their_true_cartesian_lengths.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bracket_the_full_annular_area_and_register_the_actual_wide_world_by_two_positive_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r938_match_the_two_wide_area_densities_by_positive_radial_and_angular_primitives_fixing_both_open_collars.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_whole_cartesian_interpolation_while_solving_one_target_area_on_the_two_rim_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_recover_full_angular_speed_on_the_two_closed_wide_meridian_fields_and_remeasure_the_complete_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_rebuild_each_closed_wide_latitude_from_its_pulled_back_world_tangent_and_true_radial_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r938_close_every_wide_meridian_at_its_pulled_back_metric_speed_and_remeasure_the_complete_physical_bridge.py
+            /topics/visible-flex-new-mechanism/scripts/r938_shoot_every_native_wide_meridian_at_the_speed_of_its_actual_registered_target_tangent.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_complete_wide_world_and_its_two_material_coordinates_together_from_the_open_disk_result.py
+            /topics/visible-flex-new-mechanism/scripts/r938_solve_the_wide_shell_and_both_material_coordinates_in_one_pulled_back_metric_tensor.py
+            /topics/visible-flex-new-mechanism/scripts/r938_restore_the_actual_open_smyth_receiving_collar_and_move_the_short_meridians_of_the_complete_wide_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_extend_the_registered_smyth_disk_into_the_actual_thin_receiving_layer_and_measure_its_canonical_acceleration.py
+            /topics/visible-flex-new-mechanism/scripts/r938_control_the_actual_short_paths_between_the_two_wide_rims_while_fixing_an_open_polar_collar.py
+            /topics/visible-flex-new-mechanism/scripts/r938_check_the_area_capacity_of_the_wide_annulus_and_change_its_physical_metric_and_gauss_curvatures_on_the_same_labels.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_physical_wide_tangent_planes_and_gauss_curvatures_with_their_registered_band_areas.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_area_and_radial_occupancy_of_a_complete_wide_world_before_any_material_relabeling.py
+            /topics/visible-flex-new-mechanism/scripts/r938_repair_the_broad_wide_height_and_change_the_complete_physical_annulus_on_its_actual_harmonic_labels.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_physical_height_of_the_complete_wide_annulus_and_solve_its_two_harmonic_material_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r938_pull_the_physical_wide_cartesian_variations_back_to_the_actual_harmonic_latitudes.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_a_complete_bounded_wide_cartesian_annulus_from_the_returned_two_rim_green_position.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_complete_two_rim_green_position_and_its_two_angular_graph_determinants.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_full_cartesian_wide_harmonics_by_both_moving_normal_contacts_and_a_global_graph_budget.py
+            /topics/visible-flex-new-mechanism/scripts/r938_project_the_complete_two_rim_green_solution_onto_the_returned_wide_world_and_measure_both_true_peaks.py
+            /topics/visible-flex-new-mechanism/scripts/r938_recover_one_cartesian_green_position_from_all_primary_fields_of_the_two_wide_hard_rims.py
+            /topics/visible-flex-new-mechanism/scripts/r938_project_the_two_rim_green_field_and_its_full_metric_laplacian_onto_wide_spatial_diffeomorphisms.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_three_accepted_wide_ball_maps_to_finite_amplitude_and_test_a_fresh_material_and_world_grid.py
+            /topics/visible-flex-new-mechanism/scripts/r938_compose_the_registered_ambient_ball_steps_on_the_actual_wide_world_at_new_spatial_labels.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_actual_wide_sphere_to_its_repaired_metric_by_full_ball_diffeomorphisms_fixing_both_donors.py
+            /topics/visible-flex-new-mechanism/scripts/r938_move_the_complete_wide_world_by_localized_automorphisms_of_its_preserved_ball.py
+            /topics/visible-flex-new-mechanism/scripts/r938_compare_the_full_local_ball_deformation_with_the_material_gauss_metric_and_normal_contacts_of_the_wide_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_a_curvature_certified_rotational_metric_with_two_exact_donor_jets_to_one_complete_returned_wide_world.py
+            /topics/visible-flex-new-mechanism/scripts/r938_clamp_the_rotational_radius_to_both_exact_wide_donor_jets_and_certify_the_complete_gauss_budget.py
+            /topics/visible-flex-new-mechanism/scripts/r938_compare_the_certified_terminal_wide_radius_with_the_full_fixed_Fourier_rim_and_analytic_Smyth_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_both_terminal_radius_moments_on_the_true_arclengths_of_the_frozen_wide_bezier_pair.py
+            /topics/visible-flex-new-mechanism/scripts/r938_resolve_every_possible_positive_curvature_interval_in_the_actual_arclengths_of_two_changed_mirrors.py
+            /topics/visible-flex-new-mechanism/scripts/r938_reconstruct_the_physical_length_and_gauss_signs_of_a_returned_wide_mirror_pair_without_refitting.py
+            /topics/visible-flex-new-mechanism/scripts/r938_measure_the_full_rotation_and_position_between_two_registered_rims_at_every_material_angle.py
+            /topics/visible-flex-new-mechanism/scripts/r938_replace_both_excluded_wide_mirror_meridians_by_cartesian_curves_with_one_true_common_arclength.py
+            /topics/visible-flex-new-mechanism/scripts/r938_reduce_the_two_moving_ball_penetrations_and_the_new_right_bending_peak_of_the_wide_world.py
+            /topics/visible-flex-new-mechanism/scripts/r938_lower_bending_with_finite_two_moving_point_normal_ball_constraints_on_the_registered_wide_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bound_the_two_finite_moving_normal_ball_centers_of_an_actual_cylindrical_radius_field.py
+            /topics/visible-flex-new-mechanism/scripts/r938_keep_the_complete_world_radius_displacement_inside_every_fixed_rim_ball_support_interval.py
+            /topics/visible-flex-new-mechanism/scripts/r938_register_the_two_distinct_whole_meridian_world_positions_against_one_wide_material_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r938_vary_the_two_material_labels_on_the_complete_fixed_obstacle_avoiding_wide_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_rebuild_the_entire_wide_annular_meridians_around_the_measured_fixed_spherical_obstacles.py
+            /topics/visible-flex-new-mechanism/scripts/r938_find_complete_wide_meridians_between_the_two_true_rims_while_avoiding_the_fixed_normal_balls.py
+            /topics/visible-flex-new-mechanism/scripts/r938_move_the_two_physical_contact_pairs_and_the_new_curvature_peak_of_the_accepted_wide_end_collars.py
+            /topics/visible-flex-new-mechanism/scripts/r938_control_the_covariant_acceleration_of_the_wide_annulus_while_moving_both_ends_of_its_normal_ball_pairs.py
+            /topics/visible-flex-new-mechanism/scripts/r938_project_both_fixed_azimuth_end_collars_and_correct_the_ordered_normal_balls_of_the_bent_wide_image.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_two_true_wide_meridian_collars_in_a_radius_field_with_separate_inward_and_outward_room.py
+            /topics/visible-flex-new-mechanism/scripts/r938_rebuild_each_fixed_world_meridian_of_the_wide_outer_collar_from_its_two_end_tangents_and_curvatures.py
+            /topics/visible-flex-new-mechanism/scripts/r938_register_the_low_curvature_wide_meridian_image_by_two_free_labels_over_its_full_material_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_signed_cumulative_wide_latitude_azimuth_and_shape_on_every_angular_and_radial_cell.py
+            /topics/visible-flex-new-mechanism/scripts/r938_correct_the_right_curvature_peak_and_the_middle_register_after_three_accepted_world_steps.py
+            /topics/visible-flex-new-mechanism/scripts/r938_constrain_the_actual_right_meridian_curvature_and_the_two_ordered_spatial_ball_distances.py
+            /topics/visible-flex-new-mechanism/scripts/r938_recenter_the_returned_world_surface_and_localize_its_bends_at_the_right_rim_and_mid_meridian.py
+            /topics/visible-flex-new-mechanism/scripts/r938_redistribute_the_actual_world_meridian_bending_and_the_two_material_labels_of_the_wide_bridge.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_material_radius_window_and_the_world_meridian_bending_of_the_same_cylindrical_bridge.py
+            /topics/visible-flex-new-mechanism/scripts/r938_separate_true_cylindrical_shape_from_its_two_material_labels_with_clamped_curvature_controls.py
+            /topics/visible-flex-new-mechanism/scripts/r938_recover_both_cylindrical_curvature_jets_from_the_registered_azimuth_and_height.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_certified_wide_cylindrical_annulus_in_both_physical_rim_collars.py
+            /topics/visible-flex-new-mechanism/scripts/r938_relax_the_two_wide_rim_collars_and_fit_the_pointwise_eliminated_horizontal_radius.py
+            /topics/visible-flex-new-mechanism/scripts/r938_certify_the_released_wide_cylindrical_controls_one_radial_derivative_curve_at_a_time.py
+            /topics/visible-flex-new-mechanism/scripts/r938_read_the_pointwise_unique_horizontal_radius_and_its_actual_gradient_on_a_registered_wide_bridge.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_saved_wide_bridge_in_a_globally_ordered_bounded_cylindrical_chart.py
+            /topics/visible-flex-new-mechanism/scripts/r938_match_the_original_wide_rim_jets_exactly_in_an_ordered_cylindrical_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bound_the_azimuth_and_height_derivatives_of_the_complete_wide_cylindrical_bridge.py
+            /topics/visible-flex-new-mechanism/scripts/r938_vary_both_mirrors_and_all_three_fields_of_the_ordered_wide_cylindrical_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_register_the_two_wide_hard_rims_in_a_cylindrical_chart_with_controlled_azimuth_and_meridian_speed.py
+            /topics/visible-flex-new-mechanism/scripts/r938_evaluate_the_actual_mirror_and_angular_acceleration_traces_in_the_smooth_nonpositive_entrance_chart.py
+            /topics/visible-flex-new-mechanism/scripts/r938_make_one_whole_wide_bridge_from_the_two_released_mirrors_and_frequency_resolved_hard_rim_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r938_measure_the_two_changed_wide_meridians_against_the_full_spatial_frame_and_chord.py
+            /topics/visible-flex-new-mechanism/computations/lower-the-full-rigid-receivers-into-the-waist-diameter-budget-and-reduce-the-true-local-principal-curvatures-20261205.json
+            /topics/visible-flex-new-mechanism/computations/certify_the_true_native_zero_offset_chart_and_the_sharper_whole_initial_diameter_of_three_rounded_moving_sphere_joins_20261205.json
+            /topics/visible-flex-new-mechanism/computations/reduce-both-moving-contact-penetrations-and-world-curvature-from-the-hard-window-return-20261204.json
+            /topics/visible-flex-new-mechanism/computations/redistribute-the-world-bending-and-the-latitude-register-of-the-wide-cylinder-20261204.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Verify the actual physical grids, complete hard rims, and newly selected fixed metric
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,zipfile
+          from pathlib import Path
+          base=Path(os.environ['PROJECT']);cfg=json.loads((base/os.environ['CFG']).read_bytes())
+          def sha(b):return hashlib.sha256(b).hexdigest()
+          overlay=cfg;parent=overlay['parent'];b=(base/parent['path']).read_bytes()
+          assert sha(b)==parent['sha256'] and hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==parent['blob']
+          cfg=json.loads(b);cfg['sources']=overlay['extra']+cfg['sources'];cfg['source']=overlay['extra'][0]['path']
+          cfg.update({k:overlay[k] for k in ('offset_caps','displaced_return','carry_return','diameter_hull','hull_return','spatial_cones','strut','strut_return','hard_strut','partial_return','relocated_return','new_graph','moving_cone','pole_motion','pole_return','solid_motion','ruled_motion','ruled_return','weighted','bridge_return','weighted_return','period_fit','quarter_motion','velocity_motion','quarter_return','velocity_return','joint_schur','schur_return','waist_polar_distance','opposite_poles','width_motion','horizontal_centers','physical_center_grafts','previous_centers','moving_center_spectra','physical_splice_return','true_center_chart')})
+          cq=cfg['pole_motion']['cone_check'];ck=(base/cq['path']).read_bytes();assert hashlib.sha1(b'blob '+str(len(ck)).encode()+b'\0'+ck).hexdigest()==cq['blob']
+          Path('resolved-config.json').write_text(json.dumps(cfg,separators=(',',':')))
+          for ref in cfg['sources']:
+              b=(base/ref['path']).read_bytes()
+              assert 'sha256' not in ref or sha(b)==ref['sha256']
+              assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==ref['blob']
+              compile(b,ref['path'],'exec')
+          for k in ('basis_config','original_config'):
+              pin=cfg[k];b=(base/pin['path']).read_bytes();assert sha(b)==pin['sha256'] and hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==pin['blob']
+          slots={"native":["definition"]}
+          for name in slots:
+              pin=cfg[name]
+              folder=Path('returned')/name;folder.mkdir(parents=True)
+              z=folder/'paid.zip'
+              cmd=['curl','--fail','--silent','--show-error','--location','--retry','4','--retry-all-errors',
+                   '-H','Authorization: Bearer '+os.environ['GH_TOKEN'],os.environ['GITHUB_API_URL']+'/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(pin['artifact'])+'/zip']
+              with z.open('wb') as dest:subprocess.run(cmd,stdout=dest,check=True)
+              with z.open('rb') as f:assert z.stat().st_size==pin['zip_bytes'] and hashlib.file_digest(f,'sha256').hexdigest()==pin['zip_sha256']
+              files=[pin[k] for k in slots.get(name,('field',))]
+              with zipfile.ZipFile(z) as ar:
+                  for ref in files:
+                      matches=[x for x in ar.infolist() if not x.is_dir() and (x.filename.strip('/')==ref['archive_member'] if 'archive_member' in ref else Path(x.filename).name==ref['name'])]
+                      assert len(matches)==1
+                      b=ar.read(matches[0]);assert sha(b)==ref['sha256'] and len(b)==ref['bytes']
+                      (folder/ref['name']).write_bytes(b)
+              print('VERIFIED_SAFE_REFERENCE_INPUT',name,json.dumps(files),flush=True)
+          PY
+      - name: Install fixed numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all:
+          numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - name: Enclose only the new bearing, height, center width and radius of the original shoulder
+        run: |
+          python - <<'PY'
+          import os,sys,json,hashlib,subprocess,time
+          from pathlib import Path
+          base=Path(os.environ['PROJECT']);c=base/os.environ['CFG'];cfg=json.loads(Path('resolved-config.json').read_bytes())
+          out=Path('wide-macroscopic-polar-disk-with-a-single-curved-join');out.mkdir();start=time.perf_counter_ns()
+          try:code=subprocess.call([sys.executable,str(base/cfg['source']),'--config','resolved-config.json','--input','returned','--out',str(out)],timeout=87*60)
+          except subprocess.TimeoutExpired:code=124
+          r=dict(rc=code,outer_ns=time.perf_counter_ns()-start,run=os.environ['GITHUB_RUN_ID'],commit=os.environ['GITHUB_SHA'],
+                 configuration_sha256=hashlib.sha256(c.read_bytes()).hexdigest())
+          p=out/'summary.json'
+          if p.exists():
+              raw=p.read_bytes();d=json.loads(raw)
+              r.update(summary_bytes=len(raw),summary_sha256=hashlib.sha256(raw).hexdigest())
+              r.update(d)
+          (out/'receipt.json').write_text(json.dumps(r,allow_nan=False)+'\n')
+          print('WIDE_WHOLE_TRUE_INITIAL_DIAMETER_AND_ZERO_OFFSET_DONOR_CHART_RECEIPT '+json.dumps(r,allow_nan=False),flush=True)
+          sys.exit(code)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: wide-macroscopic-polar-disk-with-a-single-curved-join-${{ github.run_id }}-${{ github.run_attempt }}
+          path: wide-macroscopic-polar-disk-with-a-single-curved-join/
+          if-no-files-found: warn
+          retention-days: 7
