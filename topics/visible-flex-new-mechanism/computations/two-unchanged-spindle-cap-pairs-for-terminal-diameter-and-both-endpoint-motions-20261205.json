@@ -1,0 +1,18 @@
+{
+  "source_script": "scripts/r939_certify_a_terminal_diameter_and_a_registered_motion_using_only_the_two_unchanged_open_spindle_caps.py",
+  "source_git_blob": "1ddb899dd41112468034036e92e8d5d7df28168c",
+  "dependency_blobs": {},
+  "original_portable_run": 47509870833,
+  "source_artifact": 15928985320,
+  "source_sha256": "4d8275f8fa8a273601f71a9a4af2abf715f19816d356c8c66e7eca6284c14189",
+  "theta": [
+    "0",
+    "0.28",
+    "0.47",
+    "0.615"
+  ],
+  "angles": 192,
+  "quadrature": 256,
+  "D0": "7.156447804",
+  "scope": "Two actual original material cap point pairs at both endpoints with independently enclosed trigonometric and elliptic coordinates. The caps are the retained 475091 portable controls, including the true h and Rodrigues update, identical in the current received physical sphere. No sample diameter is used as an upper bound."
+}
