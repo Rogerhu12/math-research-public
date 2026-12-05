@@ -107,9 +107,9 @@ def main():
                     local=body.certificate(poly,radius)
                     prec=routes.gate.full_passage(body,A,B,middle_count,target_len)
                     upper=routes.evaluate(body,lo,up,radius,middle_count,prec,target_len)
-                    balls=signed.balls(body,cap_cells,plan['cover_oval'],radius)
-                    rec['tests'].append(dict(tag=tag,selected=proof,central=local,lower=prec,upper=upper,
-                        ordered_balls=balls,old_clock=str(target_len)))
+                    row=dict(tag=tag,selected=proof,central=local,lower=prec,upper=upper,old_clock=str(target_len))
+                    rec['tests'].append(row);write()
+                    row['ordered_balls']=signed.balls(body,cap_cells,plan['cover_oval'],radius)
                     write()
                 ref_length=Q(saved['clock']['physical_total'])
                 inspect(c,{},r,ref_length,'original saved complete cylinder')
