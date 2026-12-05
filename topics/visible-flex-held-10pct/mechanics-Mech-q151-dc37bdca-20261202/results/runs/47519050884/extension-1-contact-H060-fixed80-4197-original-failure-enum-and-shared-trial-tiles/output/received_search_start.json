@@ -1,0 +1,12 @@
+{
+  "registration_sha256": "45ced4b17c6d8eaae91a6fde45305ec953c72e1e63e12cc2545664328a9262af",
+  "run": "47491015309",
+  "endpoint": "269724711670f8f5ff7dcf237b004e69321a5085a4cd9807b70b640f004bb48d",
+  "x": "bb966d2b3b70bb51aaa993ead2a30fdcd48925d0d60ce448490bc1c9efd5e48e",
+  "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+  "true_shell_gradient": "0918b085b128127cfc139e92576ab601558282e159a62de1a4da5bf1482e6a59",
+  "operator": "03fe5397f628bd65f994df63da046f9e05b64fb658609b7608d9c9b4fd5a9de0",
+  "restored_source_tiles": 4436,
+  "producer_sha256": "ac2e9c9d518aed0ebd6cbdd6533290ef7af7768aa97340e446a55e973636a344",
+  "previous_producer": "ac2e9c9d518aed0ebd6cbdd6533290ef7af7768aa97340e446a55e973636a344"
+}

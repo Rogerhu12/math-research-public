@@ -1,0 +1,43 @@
+{
+  "owner": {
+    "state": "72c1b25dfe8b5a14ac3da79b2b390e0f83349929f245d1810086e261c280338c",
+    "signed_W": "c7ee2e9b245b2b62802499f748bc2252d4cf2ca47205323dffd9b31a9ddcdb0e",
+    "A": "f7680145d039fdced192f4a83facf3fd214fc63da59a087e234d7becb89fbbb2",
+    "W0": "d90a3a57986e8e3f41cb9fb598c3fcbc465db3bacb07a302bb701ac30f41d42b",
+    "C": "277c8edc34eeec94a998e2774a88379d1ffe1fa428e812e25ef3ded477b983f6",
+    "B": "4509fc7c49589b6e261baa21cf3686ca63404aa579a6c6143dd10810c890c380",
+    "H0": "2f45233884373a56529cc5150bdaffd98efe507b2cadf0c52b003c8c00d1a808"
+  },
+  "current_combined": "73274f6082e0f10745a34893523c501899b753cdca32ff642f9ce75c5bd550f2",
+  "original_combined": "c7ee2e9b245b2b62802499f748bc2252d4cf2ca47205323dffd9b31a9ddcdb0e",
+  "working_raw_equal": false,
+  "assembled_before_replay": "73274f6082e0f10745a34893523c501899b753cdca32ff642f9ce75c5bd550f2",
+  "proof": {
+    "signed_W0": "d90a3a57986e8e3f41cb9fb598c3fcbc465db3bacb07a302bb701ac30f41d42b",
+    "assembled_W": "73274f6082e0f10745a34893523c501899b753cdca32ff642f9ce75c5bd550f2",
+    "cross_sha256": "365dc5a42337ec2e3c730bc2e5c6786ebc2392dc0da1f0d7905808aee72d366b",
+    "extended_mantissa": 63,
+    "max_cross_absolute_error": 7.209876684392824e-16,
+    "max_dot_roundoff_bound": 2.906685938680409e-12,
+    "max_column_natural_squared_error": 2.264252016186491e-28,
+    "constraint_inf": 1.1102230246251565e-15,
+    "directional_relative": [
+      4.647822260462247e-16,
+      3.6357139256237203e-16,
+      7.262741703642077e-16
+    ],
+    "dense_vs_factor_projection_max": [
+      7.29737545254199e-17,
+      5.880933870918846e-17
+    ]
+  },
+  "stored_cross": {
+    "path": "reference_arrays/materialized_pressure_cross.npz",
+    "npz_sha256": "2cc6bf3e268e81b4c2cb6960b7505ee6f117babdc44020c8fae2ab6903a57e5f",
+    "raw_sha256": "365dc5a42337ec2e3c730bc2e5c6786ebc2392dc0da1f0d7905808aee72d366b",
+    "shape": [
+      4119,
+      72
+    ]
+  }
+}
