@@ -15,6 +15,7 @@ import r938_correct_a_whole_polar_material_foliation_and_certify_the_gauss_curva
 import r938_reconstruct_a_radial_conformal_metric_from_the_full_polar_capacity_area_profile_and_both_principal_stretches as stored
 import r938_recover_the_multimode_dirichlet_form_and_its_spatial_derivative_on_both_complete_registered_polar_rims as forms
 from r938_change_the_first_and_second_cartesian_jets_at_actual_principal_stretch_bend_and_ball_witnesses_of_the_complete_polar_surface import maps,ring
+import r938_measure_the_signed_gauss_area_in_intrinsic_capacity_coordinates_and_differentiate_its_complete_shape_and_trial_fields as gauss
 
 
 def load_npz(src,record):
@@ -63,12 +64,18 @@ class Layout:
         W=out['W'][:,ids];Q=self.Q[:,ids];A=self.A[:,ids]
         if '_energy' not in out:
             physical=np.stack([maps.compose(W[:,:,j],Q,A) for j in range(3)],axis=2)
-            sol=form.solve(physical);rot=form.strongest_rotation(sol);out['_energy']=(sol,rot)
-        sol,(ratio,phase,S,f)=out['_energy']
+            sol=form.solve(physical);rot=form.strongest_rotation(sol)
+            geo=gauss.geometry(physical,form.mass)
+            moments=gauss.moments(geo,sol['capacity_trial'],sol['angle'])
+            out['_energy']=(sol,rot,geo,moments)
+        sol,(ratio,phase,S,f),geo,moments=out['_energy']
         value=float((ratio-1)/(ratio+1))
         out['rec']['two_boundary_epsilon']=value
         out['rec']['physical_quadrature_area']=float(sol['measure'].sum())
-        out['peak']=np.r_[out['peak'][:6],value]
+        leading=max(moments['moments'],key=lambda z:z['amplitude'])
+        out['peak']=np.r_[out['peak'][:6],value,leading['amplitude']]
+        out['rec']['signed_gauss_area']=moments['signed_total']
+        out['rec']['leading_intrinsic_gauss_moment']=leading
         if not with_row:return
         def stress(grad):
             a=np.einsum('nij,nj->ni',sol['inverse'],grad)
@@ -76,13 +83,26 @@ class Layout:
             energy=np.sum(a*grad,axis=1)
             return (energy[:,None,None]*(sol['inverse']@sol['tangent'])-2*a[:,:,None]*ray[:,None,:])*sol['measure'][:,None,None]
         source=-2*(stress(sol['gradient_low']@f)+ratio*stress(sol['gradient_high']@(S@f)))/(1+ratio)**2
-        row=np.zeros(self.n)
+        active=gauss.trial_stresses(form,sol,geo,leading['mode'],leading['profile'])
+        phase_vector=np.asarray(leading['cosine_sine'])/max(leading['amplitude'],1e-15)
+        signed=0.;weak=0.
+        for coef,(v,direct,by_parts) in zip(phase_vector,active):
+            signed+=coef*direct;weak+=coef*by_parts
+        row=np.zeros(self.n);gauss_row=np.zeros(self.n);weak_row=np.zeros(self.n)
         for i in range(0,len(ids),180):
             sl=slice(i,i+180);D=self.bank.directions_at(ids[sl])
             dW=np.stack([D[1]*Q[k,sl,None,None]+D[2]*A[k,sl,None,None] for k in (1,2)],axis=1)
             row[:self.nb]+=np.einsum('nic,nicm->m',source[sl],dW)
+            weak_row[:self.nb]+=np.einsum('nic,nicm->m',weak[sl],dW)
+            gauss_row[:self.nb]+=np.einsum('nic,nicm->m',signed[sl,:2],dW)
+            for j,k,at in ((1,1,3),(1,2,4),(2,2,5)):
+                hess=(D[1]*Q[at,sl,None,None]+D[2]*A[at,sl,None,None]+
+                      D[3]*(Q[j,sl]*Q[k,sl])[:,None,None]+D[5]*(A[j,sl]*A[k,sl])[:,None,None]+
+                      D[4]*(Q[j,sl]*A[k,sl]+Q[k,sl]*A[j,sl])[:,None,None])
+                gauss_row[:self.nb]+=np.einsum('nc,ncm->m',signed[sl,at-1],hess)
         out['obstruction_row']=(6,np.array([value]),row[None])
-        out['phase']=phase
+        out['gauss_row']=(7,np.array([leading['amplitude']]),gauss_row[None])
+        out['weak_gauss_row']=weak_row;out['phase']=phase
         return sol,S,f,row
 
     def rows(self,c,out):
@@ -123,7 +143,7 @@ class Layout:
             radial=1-hs['sign']*np.einsum('ni,ni->n',N,hs['ray'])-hs['depth']/rr
             derivative=pad(ring.hit_columns(h,D,dn,rr))/rr+radial[:,None]*dr/rr
             groups.append((2+k,hs['depth']/rr,derivative))
-        groups.append(out['obstruction_row'])
+        groups.extend((out['obstruction_row'],out['gauss_row']))
         return groups
 
     def saved(self,out):
@@ -147,9 +167,9 @@ def direction(groups,peak,den,trust,variant):
     rows.extend((hstack((I,Z,-I)),hstack((-I,Z,-I))))
     maxima=np.maximum(peak,0.)/den
     importance=np.exp(2*(maxima-maxima.max()));importance/=importance.sum()
-    strength=np.array([1.35,1.,1.,1.,.25,.25,1.12]) if variant==0 else np.array([1.,1.5,1.3,1.2,.35,.35,.95])
+    strength=np.array([1.35,1.,1.,1.,.25,.25,1.12,.22]) if variant==0 else np.array([1.,1.5,1.3,1.2,.35,.35,.95,.25])
     weight=(.14+importance)*strength
-    upper=(np.maximum(0.,peak)+np.array([.0015,.002,.001,.0007,.0003,.0003,.00002]))/den
+    upper=(np.maximum(0.,peak)+np.array([.0015,.002,.001,.0007,.0003,.0003,.00002,.002]))/den
     res=linprog(np.r_[np.zeros(n),weight,np.full(n,.015/n)],A_ub=vstack(rows,format='csr'),
                 b_ub=np.r_[rhs,np.zeros(2*n)],bounds=[(-1,1)]*n+[(0,float(v)) for v in upper]+[(0,1)]*n,method='highs')
     if not res.success:raise ArithmeticError(res.message)
@@ -204,7 +224,7 @@ def main():
         if ib==0:
             if max(max(abs(z['rec']['gram']-a[0]),abs(z['rec']['curvature']-a[1])) for z,a in zip(read,parents))>2e-7:
                 raise ArithmeticError('The selected registered parent was not reproduced')
-            den=np.maximum(p,[.05,.06,.014,.005,.006,.008,.012]);doc['initial']=[z['rec'] for z in read]
+            den=np.maximum(p,[.05,.06,.014,.005,.006,.008,.012,.02]);doc['initial']=[z['rec'] for z in read]
         ws=write_obj('principal-centers-'+str(ib)+'.npz',**definition)
         group=dict(centers=ws,rows=np.bincount(definition['groups'],minlength=6).tolist(),iterations=[])
         doc['stages'].append(group);emit('start',dict(stage=ib,groups=group['rows'],initial=[z['rec'] for z in read]));record()
@@ -239,11 +259,22 @@ def main():
             def matrix(W):
                 physical=np.stack([maps.compose(W[:,:,j],qs,az) for j in range(3)],axis=2)
                 return m.boundary.solve(physical)
-            _,(rho,_,S0,v)=read[0]['_energy'];sv=S0@v
+            _,(rho,_,S0,v),_,_=read[0]['_energy'];sv=S0@v
             def value(bank):
                 r0=(v@bank['low']@v)/(sv@bank['high']@sv)
                 return (r0-1)/(r0+1)
-            delta=float((value(matrix(W0+eps*dW))-value(matrix(W0-eps*dW)))/(2*eps))
+            lead=read[0]['rec']['leading_intrinsic_gauss_moment']
+            co=np.asarray(lead['cosine_sine'])/max(lead['amplitude'],1e-15)
+            def two(W):
+                bank=matrix(W)
+                physical=np.stack([maps.compose(W[:,:,j],qs,az) for j in range(3)],axis=2)
+                geo=gauss.geometry(physical,m.boundary.mass)
+                h=gauss.test(bank['capacity_trial'],bank['angle'],lead['mode'],lead['profile'])[0]
+                return np.array([value(bank),geo['gauss_weights']@h@co/gauss.TAU])
+            delta,gauss_delta=(two(W0+eps*dW)-two(W0-eps*dW))/(2*eps)
+            group['difference']['direct_signed_gauss_area']=abs(float(gauss_delta-read[0]['gauss_row'][2][0]@vec))
+            group['difference']['integrated_by_parts_gauss_quadrature']=abs(float(gauss_delta-read[0]['weak_gauss_row']@vec))
+            if group['difference']['direct_signed_gauss_area']>2e-6:raise ArithmeticError('The signed Gauss area derivative failed')
             analytic=float(read[0]['obstruction_row'][2][0]@vec)
             group['difference']['fixed_boundary_ray']=abs(delta-analytic)
             if abs(delta-analytic)>2e-6:raise ArithmeticError('The actual normalized boundary derivative failed')
@@ -269,6 +300,7 @@ def main():
                     for m,w in zip(model,new):m.boundary_read(w)
                     actual=maxima(new)
                     if actual[6]>p[6]+1e-5:reasons.append('complete_two_boundary_response')
+                    if actual[7]>p[7]+.0015:reasons.append('signed_gauss_area')
                     score=merit(actual,den)
                     if score>=old-2e-6:reasons.append('joint_merit')
                 else:score=None
@@ -302,8 +334,10 @@ def main():
         sol=bf.solve(working[:,bf.ids])
         optimum=bf.fit_phase_modulus(sol,total_T)
         obj=write_obj('principal-polar-two-boundary-energies-'+str(i)+'.npz',lower=sol['low'],upper=sol['high'],
-                      fixed_reference=bf.reference(total_T,0.),capacity=sol['capacity_trial'],angle=sol['angle'],weights=sol['measure'])
-        doc['boundary'].append(dict(area=float(sol['measure'].sum()),all_reference_lower=optimum['all_clocks_epsilon_lower'],
+                      fixed_reference=bf.reference(total_T,0.),capacity=sol['capacity_trial'],angle=sol['angle'],weights=sol['measure'],
+                      signed_gauss_weights=gauss.geometry(working[:,bf.ids],bf.mass)['gauss_weights'])
+        doc['boundary'].append(dict(area=float(sol['measure'].sum()),gaussian_moments=gauss.moments(
+                              gauss.geometry(working[:,bf.ids],bf.mass),sol['capacity_trial'],sol['angle']),all_reference_lower=optimum['all_clocks_epsilon_lower'],
                               single_boundary_lower=optimum['single_rim_phase_lower_epsilon'],object=obj))
     record();emit('complete',dict(stages=[dict(held=g['held'],fields=g['fields'],definition=g['definition'],
                                       accepted=sum(v['accepted'] is not None for v in g['iterations'])) for g in doc['stages']],
