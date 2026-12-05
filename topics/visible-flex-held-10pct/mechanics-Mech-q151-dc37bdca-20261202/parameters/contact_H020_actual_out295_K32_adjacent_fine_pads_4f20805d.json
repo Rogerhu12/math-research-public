@@ -1,0 +1,32 @@
+{
+  "run": "47483578121",
+  "case": "contact-H020-soft-free-out295-actual-K28-to-K32-phase-fine-1655",
+  "source_sha": "fb7df239e5a22ff13802b7d1d88d153175c04cf3",
+  "job_id": 145561775609,
+  "artifact_id": 15921309792,
+  "archive_bytes": 34193351,
+  "archive_sha256": "f4fdc65b627bd6a994263f6ef36f87e692ad2b6fc0d896f1cdd744579a039ff9",
+  "producer": "contact_H020_out295_K28_K32_phase_fine_pads_4f20805d.py",
+  "producer_sha256": "e72530530b5e8b7192eef152b4bc371995e1e013a82f8eb853ff4df5f6c3d46c",
+  "plan": "parameters/contact_H020_out295_K28_K32_phase_fine_pads_4f20805d.json",
+  "plan_sha256": "110375f6dc3d8d00a77898318b091038d132534f1c4c4e6312bdb1f6a224e881",
+  "run_directory": "results/runs/47483578121/extension-1-contact-H020-soft-free-out295-actual-K28-to-K32-phase-fine-1655",
+  "manifest": {
+    "bytes": 8867,
+    "sha256": "9be0cb4e758ad36a2f845d7ed05104b84658d16507183e9b6d72aee5770092c9"
+  },
+  "members": {
+    "ritz_summary.json": {
+      "bytes": 75304,
+      "sha256": "90e5c06190f3d57e1293bd0e18edc19692a93e942e2dcce3a652a13f3c1d0d4c"
+    },
+    "progress.json": {
+      "bytes": 13415,
+      "sha256": "0adf64e56efbc2472e50149019dc88aec5e44d649fafad587e03eefd75612b3a"
+    },
+    "current_soft_spectrum.json": {
+      "bytes": 60966,
+      "sha256": "adb77f83aadf1fdf7deaa17cc3307ec70c7cf51b99954dd968d5a5acc00fa5a0"
+    }
+  }
+}
