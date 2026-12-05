@@ -112,3 +112,11 @@ R1134 的 $uJ$ 与 $uJ^2$ 模型具有相同全部循环点格、共同 cyclic c
 [真实整 Schur](notes/2026-12-05-an-integral-central-preserving-hecke-schur-complement.md) 已在密度一素数整消指定 $\gg\log p$ 个真实非中央主元，并保原中央四位；增广行列式同时证明残量范数仍为单位，尚须控制剩余全模式。[窗口 Abel 六节点](notes/2026-12-05-window-abel-coordinates-for-the-complete-ramified-test.md) 则在同窗一个 $H_m(s)ds=(A/w)\varpi$ 中以六个 $O(p)$ 下标完整恢复原判据，无跨素数 CRT。其形式坐标本身分母线性，但 $H_m$ 的分母与 Hermite–Padé 非零尚待证明；不可沿用原离散 $g$ 的 Hankel 估计到有对数分支的 $A/w$。
 
 [两 Hermite 中心](notes/2026-12-05-two-hermite-centres-for-the-original-fourth-digit.md) 已把两个全导数的完整剩余位写成固定 $O$ 核、固定无穷远超几何核、旧原导子 Frobenius 商和四个正权块；$\Psi_\pi$ 第一 lift 及单 $\pi$ Hermite 修正也已明确。原剩余式仍是带权旧单位商的整体，统一 $\delta_p(17)$ 在首位为零时消失，故没有转成单个基的非 Wieferich 门。
+
+## 当前入口：四个原椭圆样本，不再携带中间积分核
+
+[四原样本](notes/2026-12-05-four-original-elliptic-samples-for-the-complete-test.md) 以 $b_n=[w^{6n}]g$、$h=(p-1)/6$ 给 $I_3,I_4$ 的四项显式式，精确有 $v\kappa_p<4\iff v(I_3-5\pi I_4/3)<2$。直接 Mellin 差分、Wilson 和 rank-two 分情形已根核；这里只含原固定 meromorphic 源及固定 $K$ 中高度 $O(\log p)$ 的 scalar，没有旧指数系数、Hermite 除子、旧坐标 Frobenius 商或 Euler 积分。须在这些真实样本上证明同一个跨素数矩阵的降秩、非零和净预算；按 $p$ 取四项本身不完成。
+
+[单二扭点中心](notes/2026-12-05-one-centre-for-the-complete-original-fourth-digit.md)、[严格 $p$-typical 坐标](notes/2026-12-05-a-p-typical-coordinate-for-the-complete-original-test.md)、[原点唯一系数核](notes/2026-12-05-the-original-fourth-digit-as-one-origin-coefficient-kernel.md) 的全部局部误差与 finite part 均已证明。它们给四样本门的实际几何实现；旧 ray/Frobenius 商已消，不再作为此输入的缺口。首层抵消必须用正向 distinguished quotient；无限负 Laurent 尾在临界圆换序会误丢原数据。
+
+[旧规范首位分母](notes/2026-12-05-canonical-three-angular-coefficients-have-superlinear-denominators.md) 只排除旧 $W$ 代表的统一线性高度，不自动下界新门。[共同窗芽](notes/2026-12-05-window-abel-coordinates-for-the-complete-ramified-test.md) 的真实 shifted Hankel 现已由单一实对数分支证明非零，但归一绝对值下界 $e^{-O(r^2)}$ 排除给它套离散 $-3r^2\log r$。原 [Robert 局部轨道](notes/2026-12-05-a-growing-first-layer-rank-of-the-original-robert-orbit.md) 有 $\gg\sqrt p$ 维真实模 $p$ 方向，未控制指定中央角色。以上已付结果不能重复计作坏 Sha 的额外约束。
