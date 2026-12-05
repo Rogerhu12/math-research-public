@@ -11,6 +11,8 @@ from scipy.spatial.transform import Rotation
 import r939_evaluate_all_six_material_jets_of_the_portable_five_layout_spindle_from_polar_and_cartesian_control_arrays as portable
 
 
+import r939_correct_newly_detected_spindle_focal_peaks_by_compact_normal_quadratic_fields_on_the_actual_source_surface as focal
+
 engine=portable.design
 tr=engine.tr
 # Products of scalar and vector two-jets in the order value, s, u, ss, su, uu.
@@ -156,6 +158,7 @@ class Frame:
         d,j=cKDTree(X-r*N).query(X+r*N,k=2)
         i=np.arange(len(d));take=(j[:,0]==i).astype(int);j=j[i,take];d=d[i,take]
         best=np.argsort(d)[:keep];target=j[best];length=d[best]
+        if np.any(length<=1e-13):raise ValueError('coincident opposed ball centres')
         direct=(X[best]+r*N[best]-X[target]+r*N[target])/length[:,None]
         out=np.zeros((len(best),np.prod(SHAPE)))
         for idx,sgn in ((best,1),(target,-1)):
@@ -225,10 +228,14 @@ def run(cfg,out):
     model=portable.Spindle('spindle');cfg['pole']=model.pole;cfg['scale']=model.S
     layouts=[Layout(portable.arrays(f'world/complete-seven-field-update-{i}.npz'),cfg) for i in range(8)]
     allframes=[f for L in layouts for f in L.frames]
-    report=dict(source=cfg['source_run'],initial=[max(f.eps for f in L.frames) for L in layouts],steps=[],final=[])
+    report=dict(source=cfg['source_run'],initial=[max(f.eps for f in L.frames) for L in layouts],repairs=[],steps=[],final=[])
     zero=np.zeros(SHAPE);n=zero.size;history=[];best=max(report['initial'])
     def save():(out/'summary.json').write_text(json.dumps(report,indent=2)+'\n')
     save();print('POSE_SOURCE_AND_FIXED_REFERENCE',json.dumps(report['initial']),flush=True)
+    patches=focal.repair(layouts,engine,cfg,out,report,save)
+    np.savez_compressed(out/'accepted-physical-focal-corrections.npz',rows=patches)
+    best=max(f.eps for L in layouts for f in L.frames)
+    report['after_repair']=[verify_trial(L,zero,cfg['radius']) for L in layouts];save()
     for k in range(cfg['steps']):
         e=best-cfg['improvement_target'];rows=[];right=[]
         for f in allframes:
@@ -280,7 +287,10 @@ def run(cfg,out):
             break
         rec['best']=best;save();print('FINITE_CAP_MOTIONS',json.dumps(rec),flush=True)
         if not accepted:break
-    held=ninth(model,cfg);report['held_baseline']=max(f.eps for f in held.frames)
+    held=ninth(model,cfg);report['held_baseline']=verify_trial(held,zero,cfg['radius'])
+    for f in held.frames:
+        delta=focal.change(f,patches)
+        if np.any(delta):f.j=f.j+delta;f.update()
     for step in history:apply(held,step)
     layouts.append(held)
     for i,L in enumerate(layouts):
@@ -299,8 +309,10 @@ def run(cfg,out):
             pole.append(norm(v[0,:3]))
         endpoint_shift+=max(q.upper() for q in shifts)
         pole_shift+=max(q.upper() for q in pole)
-    d1=arb(cfg['terminal_lower'])-2*endpoint_shift;d0=arb('7.151795023')
-    report['directed']=dict(initial_upper='7.151795023',terminal_move=str(endpoint_shift),pole_move=str(pole_shift),
+    initial_correction=focal.endpoint_bound(patches,0);terminal_correction=focal.endpoint_bound(patches,1)
+    d1=arb(cfg['terminal_lower'])-2*(endpoint_shift+terminal_correction)
+    d0=arb('7.151795023')+2*initial_correction
+    report['directed']=dict(initial_upper=str(d0),terminal_move=str(endpoint_shift+terminal_correction),pole_move=str(pole_shift),initial_focal_move=str(initial_correction),terminal_focal_move=str(terminal_correction),
         terminal_lower=str(d1),image_motion_lower=str((d1-d0)/2),material_lower=str(arb('2.288903162')-pole_shift))
     np.savez_compressed(out/'accepted-rigid-cap-and-sleeve-steps.npz',coefficients=np.array(history).reshape(-1,*SHAPE))
     save();print('PHYSICAL_CAP_ENDPOINTS',json.dumps(report['directed']),flush=True)
