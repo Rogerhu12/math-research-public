@@ -69,3 +69,21 @@ Fix the material labels and a positive reference tensor \(G\). Set \(P_*=P_0G^{-
 For finitely many labeled points choose nonnegative weights summing to one. For the two-component case form \(M=\sum_i w_i P_{*,i}P_{*,i}^T\). Every choice of one common plane incurs maximum relative Gram error at least \(\lambda_{\min}(M)-1\). For the one-component case choose any unit material test ray at each retained point (points may be repeated with different rays) and its spatial image \(p_i\) under \(P_{*,i}\). Form \(M=\sum_i w_i(|p_i|^2\mathrm{Id}-p_ip_i^T)\). Since \(|(\mathrm{Id}-ee^T)p_i|^2=e^T(|p_i|^2\mathrm{Id}-p_ip_i^T)e\), the same lower bound holds for every fixed single spatial direction. Both witnesses can be evaluated over rational data without a matrix square root. In the latter case use \(p_ip_i^T=(P_{0,i}v_i)(P_{0,i}v_i)^T/(v_i^TG_i v_i)\) with any nonzero rational material ray \(v_i\); in the former use \(P_{0,i}G_i^{-1}P_{0,i}^T\). A rational positive-definiteness check for \(M-L\mathrm{Id}\) certifies the lower eigenvalue bound \(L\).
 
 Suppose the reference upper perturbation obeys \(G_i^{\rm true}\preceq(1+\eta)^2G_i\), and every retained spatial two-column differential is within \(\delta\) in operator norm after right multiplication by \(G_i^{-1/2}\). With a witness bound \(L>0\), the new guaranteed lower bound for the maximum relative Gram error is \((\max(0,\sqrt L-\delta)/(1+\eta))^2-1\). This follows from the triangle inequality in the weighted sum of squared lengths, first at a fixed normal or fixed displacement direction, and then by minimizing over it. The bounds refer to a single step with those fixed labels and the same spatial subspace at all tested points. A material change, successive different displacement directions, or testing each time with separately chosen subspaces has different quantifiers.
+
+## Simultaneous different directions on disjoint spatial regions
+
+Take finitely many disjoint open spatial balls. Inside ball \(j\) choose one constant unit vector \(e_j\) and any finite span of scalar fields compactly supported in that ball. Each point belongs to at most one active spatial region. The curvature matrices (1) apply with its own direction there. An ambient displacement \(x\mapsto x+e_jF_j(x)\) satisfying \(1+e_j\cdot\nabla F_j>0\) in its ball, extended by the identity, maps this ball onto itself by the line argument above. Thus all such changes can be made simultaneously and preserve embedding. The same argument applies at every time when the regions are disjoint at every time.
+
+A chord between two active regions with respective displacement directions \(e_i,e_j\) generally has a quadratic signed numerator. At a frozen parent write \(\delta n_i=n_i-n_{0,i}\) and \(\delta d=e_j f_j-e_i f_i\). The first-order part \(P=n_{0,i}\cdot d_0+n_{0,i}\cdot\delta d+\delta n_i\cdot d_0\) satisfies exactly
+\[
+ n_i\cdot d=P+AB,\qquad A=\delta n_i\cdot e_j,\quad B=f_j.
+\]
+All quantities on the right are affine or products of the two indicated scalars. The source displacement drops out of this product because \(\delta n_i\cdot e_i=0\). With \(\sigma=\pm1,\ \tau>0,\ c=a_{0,i}d_0\), a sufficient finite ordered-ball condition is
+\[
+ \begin{pmatrix}
+ 2c\cdot d+\sigma\,2r P& |c|&\sqrt{r/2}(\sqrt{\tau}A-\sigma B/\sqrt{\tau})\\
+ |c|&a_{\ell,i}&0\\
+ \sqrt{r/2}(\sqrt{\tau}A-\sigma B/\sqrt{\tau})&0&1
+ \end{pmatrix}\succeq0.
+\]
+Its Schur expression is no larger than \(|n_i||d|^2+\sigma\,2r\,n_i\cdot d\) because \(\sigma AB\ge-(\sqrt{\tau}A-\sigma B/\sqrt{\tau})^2/4\). The extra square has zero value and derivative at the parent. For same-direction regions or fixed ends the product vanishes identically and (2) applies directly. This gives finite-magnitude tests at every pair while allowing differently oriented regions to change in the same physical step.
