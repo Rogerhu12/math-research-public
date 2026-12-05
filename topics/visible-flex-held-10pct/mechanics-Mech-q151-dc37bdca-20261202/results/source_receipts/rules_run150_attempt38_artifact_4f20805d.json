@@ -1,0 +1,75 @@
+{
+  "run_id": 47435091859,
+  "workflow_attempt": 38,
+  "case": "rules-refresh",
+  "workflow_head": "bca1a15690548168808b782f33c720a84a9444b1",
+  "original_job_id_rerun": 145805915518,
+  "artifact": {
+    "id": 15951776493,
+    "name": "q151-extension-47435091859-38-rules-refresh",
+    "bytes": 1764,
+    "sha256": "c694acd914471f6d46281182bf15c05810a897158d538bc4eedaa7ce69f86998",
+    "member": "rules.json"
+  },
+  "verbatim_result": {
+    "path": "results/source_receipts/rules_run150_attempt38_original_4f20805d.json",
+    "bytes": 1548,
+    "sha256": "42e3cb55d153a0a40dfde29c6588773988aba551eea37041d2adbaf13ba0e36d"
+  },
+  "all_pulls_completed": true,
+  "completed_utc": {
+    "Rogerhu12/math-research-public": "2026-12-05T20:24:41.384199+00:00",
+    "Rogerhu12/math-research": "2026-12-05T20:25:57.822705+00:00"
+  },
+  "interval_since_previous_actual_pull_seconds": {
+    "Rogerhu12/math-research-public": 1799.205932,
+    "Rogerhu12/math-research": 1869.152809
+  },
+  "root_readmes_match_previous": true,
+  "public_topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+  "completed_job_id": 145815224027,
+  "mirrored_manifest": {
+    "path": "results/runs/47435091859/extension-38-rules-refresh/run.json",
+    "blob": "84147ec46c8b8abb48b0001c2aeeb9c8867d1cfe",
+    "source_commit": "982c091fa0f56b2a70c9bde6f9475cc5b86f8d75"
+  },
+  "rerun_requested_utc": "2026-12-05 20:24:00 UTC",
+  "rerun_request": {
+    "operation": "POST /repos/Rogerhu12/math-research-public/actions/jobs/145805915518/rerun",
+    "started_utc": "2026-12-05 20:24:00 UTC",
+    "tool_response": "Action completed."
+  },
+  "attempt_rows": [
+    {
+      "name": "rules-refresh",
+      "job_id": 145815224027,
+      "run_attempt": 38,
+      "started_utc": "2026-12-05T20:24:09Z",
+      "completed_utc": "2026-12-05T20:26:18Z",
+      "conclusion": "success",
+      "original_attempt_job_id": 145398187324,
+      "matches_original_execution_times": false
+    },
+    {
+      "name": "plan",
+      "job_id": 145815225341,
+      "run_attempt": 38,
+      "started_utc": "2026-12-04T22:07:02Z",
+      "completed_utc": "2026-12-04T22:07:09Z",
+      "conclusion": "success",
+      "original_attempt_job_id": 145398096699,
+      "matches_original_execution_times": true
+    },
+    {
+      "name": "contact-H060-soft-free270-original-pad-weights-current-Newton",
+      "job_id": 145815225981,
+      "run_attempt": 38,
+      "started_utc": "2026-12-04T22:07:11Z",
+      "completed_utc": "2026-12-04T22:07:46Z",
+      "conclusion": "failure",
+      "original_attempt_job_id": 145398187245,
+      "matches_original_execution_times": true
+    }
+  ],
+  "scope": "The request selected the previous rules-refresh job. Only rules-refresh has a new execution interval; other listed jobs retain their original execution times and conclusions."
+}
