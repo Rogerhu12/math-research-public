@@ -1,0 +1,14 @@
+{
+  "name": "read-a30-K81-M9-and-a45-K65-M11-original-fold-sources-and-cursors",
+  "script": "read_a30_K81_M9_and_a45_M11_measured_fold_sources_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--registration",
+    "parameters/read_a30_K81_M9_and_a45_M11_measured_fold_sources_4f20805d.json",
+    "--sha256",
+    "d5fa148d7fcd173b14511f91ee079dec74fbeb79eea81d557500f33fd45b673e"
+  ]
+}
