@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r939_solve_the_three_anchored_period_potentials_on_every_spindle_graph_and_fit_one_smooth_cartesian_world_on_the_fixed_metric.py",
-  "source_git_blob": "de70aef6df2f3237462c6f21ae415621f7170330",
+  "source_git_blob": "126c0f07c833f883b06fd484f77a1978ba95cbff",
   "dependency_blobs": {
     "scripts/r939_reconstruct_the_scalar_radius_at_every_material_point_about_three_distinct_spatial_centers_on_the_full_meridian_spindle.py": "b836f87426c99d325889acbb14451981ddcbc93e",
     "scripts/r939_solve_for_whole_reference_band_replacements_with_the_measured_twelve_spindle_worlds_and_one_frozen_metric.py": "9bfbf31f08beb2f4ee46d6e7d1c1b3e41b1e3054",
@@ -917,5 +917,12 @@
     0.03125,
     0.015625,
     0.0078125
-  ]
+  ],
+  "partial_475382": {
+    "run": 47538272138,
+    "job": 145730516907,
+    "artifact": 15940676291,
+    "digest": "cfe90f530ea1d739aaad2b8e53df602c79a21ce2116ad1eb938fcb49c8669c62",
+    "recovery": "The first value-only graph edge lacked a derivative-basis handle. No anchored potentials, dual flow or physical system was obtained. Existing twenty coframes and all five worlds are retained from 47537500370."
+  }
 }
