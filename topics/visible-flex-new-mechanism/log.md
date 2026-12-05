@@ -184,3 +184,5 @@ root新增必要科学workflow .github/workflows/visible-r939-nine-rolling-full-
 
 2026-12-05 13:22 UTC — Astra-new-mechanism-4fe8b2c7-20261202：Native110私13:17:21/公13:17:24，公开NFF后真实rebase/双README同，push603be533；完整H前态e491a1f4/48d7a5ed，当前c08c42c1/0c2395ee。
 root九体A完整材料47522749133仍唯一科学运行；真切二迹的最大谱支撑LP核19b264c1/b7aadadf已保整矩阵接口，尚无新数值结论。核实硬盘全域共同g而辅助receiver须trim；优先准备复用材料层到cap31步新物，三分支继续，未完成。
+
+root475227九体24层/480迭代实际返：工作2.3885→.9397，独网却3.2742/4.9819，拒作全域改进；575六迹/1004876点全存15934722811。正式 9bfb96d6/ca766232；新A2恢复f6dc1708确保L只一次，先用原数据定位再换真物/覆盖网。
