@@ -1,0 +1,32 @@
+{
+  "sources": {
+    "run": {
+      "path": "results/runs/47537653041/extension-1-a60-original-affine-saddle-and-connected-pair-from-actual-archive/run.json",
+      "bytes": 1769,
+      "sha256": "b7b7565c9c98581d15569026aed7e74043b2e9674bd95bbe18d67699fe191d4e"
+    },
+    "measured": {
+      "path": "results/runs/47537653041/extension-1-a60-original-affine-saddle-and-connected-pair-from-actual-archive/output/actual_60_degree_saddle_and_affine_pair.json",
+      "bytes": 13772,
+      "sha256": "afa3080974699606ef3e269646b27d20bc874a292172430ec3a6d6f6d135ad7d"
+    },
+    "registration": {
+      "path": "parameters/read_a60_same_branch_saddle_and_measured_affine_pair_4f20805d.json",
+      "bytes": 2421,
+      "sha256": "aed13dbd56064078fde2f6acb699191cacf09705539b230b3f296eba84fbb171"
+    },
+    "well": {
+      "path": "results/source_receipts/a60_actual_connected_minimum_with_original_chord_4f20805d.json",
+      "bytes": 4193,
+      "sha256": "5e1beb7c4ab0d7066cba5fbe05bd3fce4dce4b1a328062b3e38496faa170752a"
+    }
+  },
+  "readback": {
+    "run": 47537653041,
+    "job": 145728619087,
+    "publication": "715d6793d2ebb3c816487fcc543e12bfaa974f15",
+    "archive_id": 15940840770,
+    "archive_bytes": 4522,
+    "archive_sha256": "c6dafac45e47aa81e11feba9652f8780c5d2bd1e91e82f4f10cc74270c41b3f3"
+  }
+}
