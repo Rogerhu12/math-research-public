@@ -1,0 +1,79 @@
+{
+  "last_completed_index": 10,
+  "physical_model": "e06f47a5ead3c9c23dd7ffb2bee8abc5a63885ae44e4521177cfdc40d8154d1c",
+  "physical_plan_sha256": "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
+  "completed_node_objects_sha256": "ebe59b56918d1b92f604c05a49486ce431a30159fc18ea0a31a88d53b2db691b",
+  "candidate_objects_sha256": "a2b3f9415e8bce89d5dbe8a2a650961f14f9a933b5803d54774184178971907d",
+  "actual_parent": {
+    "x_sha256": "c7690a4be29ec69dcd0b9a65c8edba9f58740e34bab22641b3ed853f759ba042",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "operator": "ad0537f9e7bd8378df8370091e7986eed722f93f051d8f3b6722747c2cc2f916",
+    "endpoint": "path_objects/d6294514086fcb9dd3d2e512f78573ad8908a6f9e9d7842e63d2f9fc12582518.npz",
+    "material": "d3a06db269732bdfea24aa58fceb6b3d516e100e9ad56e1f2c72d5ee375d25ac.npz",
+    "raw_material_g": "47e795abf25e20a7d0c2f37c9a168a8d511e317f6bbc93edb6370cfa68aa4917"
+  },
+  "accepted_field_readback_indices": [
+    10
+  ],
+  "artifact_id": 15941389524,
+  "case": "contact-H060-fixed-free-actual40-pending45-through-first-return-G5-disk",
+  "previous_driver": "contact_H060_first_return_current_products_disk_4f20805d.py",
+  "previous_driver_sha256": "446f806e8a9d9e3a8a4cee3bb80b05c53812393ab8112953fceb18f198a79c69",
+  "receipt_path": "results/runs/47516201494/extension-1-contact-H060-fixed-free-actual40-pending45-through-first-return-G5-disk/run.json",
+  "receipt_sha256": "c48786c05ec960360dbe6a4ab883e72587b1041d56e49b607725d152bf37815d",
+  "run": "47516201494",
+  "source_sha": "1c5af2f2f493b9d80c8263340dd3db9d5fcb93d2",
+  "successor_implementations": {
+    "amplitude_fixed_sample_disk_cache_4f20805d.py": "f68d1d2c7a76ec5911a9a0f537b7586d754cea77183a5e247e2df61b46af20c2",
+    "amplitude_private_mapped_samples_4f20805d.py": "1058c357336a7624dbde3932ab1dbc07bbfa6f883f5831df8f2ade1fdab0358a",
+    "amplitude_stride_preserving_samples_4f20805d.py": "1eb28f898e016cf2a272f23c5921defbfc8fbfe2f2b3153032bc17950c016f38",
+    "contact_H060_first_cycle_from_measured_candidate_4f20805d.py": "5a1ef38dbd0bd772dc538297e157915545c72f5cfacf1128a4946127ec7812af",
+    "contact_H060_measured_chronological_chord_4f20805d.py": "a4e3f197f402a10e1dc5d0282658c397854f2d00f43358cd23fef0392ddc9b19",
+    "contact_H060_phase_chronology_from_true_25_current_4f20805d.py": "05e44c55503f09f7054b4b1b528509524707c5a5d081b24011d592cebc15bc70",
+    "contact_H060_previous_material_search_4f20805d.py": "eb6ea1f8421c433ece6fa342c06c4d8896766dae642c14947e13d5e458e99788",
+    "contact_held_private_tile_transport_4f20805d.py": "79586ccbe6a657de07e3f136fa43eac46849de46e0a744b96ecf3c4e466299ac",
+    "contact_H060_first_return_after_30_current_products_4f20805d.py": "b962abbf6fbe0129c05badd5d9c3d9c24ea0b0462f6bd0c735f6c9f5e3ca0d03",
+    "contact_H060_path_readback_tile_checkpoint_4f20805d.py": "ce4dc52f52d51dc69ee0ff2717aa396822815644ab01eb00c8b3d4d1c54d27fa",
+    "contact_H060_first_cycle_truncated_current_source_4f20805d.py": "79f6f4efd5620e06cdbf3cb8c558955c8502829e121ae919a5d2c1e05a92bf00",
+    "contact_H020_true_source_Krylov_direction_4f20805d.py": "8cc3cb24175e3aa73ae9760866d12a4362fc975e56556409b6a90572de1ec531",
+    "contact_H060_phase_path_current_tangent_4f20805d.py": "b73c14c31884c30a54145a45cc3cc929eb074c8e738d6abc639f438e64c971d7",
+    "contact_multiple_source_tiles_4f20805d.py": "59ebee12c57568607da8feff70e896134d7105198479229c3c705a28ffeadfdd",
+    "contact_H060_4131_chronology_disk_allocation_4f20805d.py": "4398968b4fe76e097ac9fca69dfe361d91b86f988c243d117b80f47738575c0b",
+    "contact_H060_first_return_current_products_disk_4f20805d.py": "446f806e8a9d9e3a8a4cee3bb80b05c53812393ab8112953fceb18f198a79c69",
+    "contact_held_private_tile_descriptor_quota_4f20805d.py": "b7bea5e647c0dbbf5bf6788aa72c6da99447afaf0e2eb2c8dfde122e3ccb43e3",
+    "contact_H060_4131_first_return_with_retained_cross_adjoint_4f20805d.py": "190113d581a6e5cf340b4560d7964b937ad2e9161342708ac0a50e853da01cbd",
+    "contact_639_retained_cartesian_cross_adjoint_4f20805d.py": "6337a1798c205d527392435b56f6b475ce00179ea98ae6c827cd545d0b1c731f"
+  },
+  "zip_bytes": 133662565,
+  "zip_sha256": "fa4715cb0ce77f47fc39294d9dbf02878530ec68fdb230f84cd62155fad7d58a",
+  "pointer_sha256": "d4e5b07a415d8b7762d8c2b007c9f0c8f7e2b7a3e8db474eac087facc95d95ed",
+  "optional_material_search": {
+    "pointer_sha256": "f53024ee1d2e736adaf084492b609d1e0deece39f97c96ff01ef5ae53c5c28ae",
+    "endpoint_sha256": "80f93ef7acf7b5a51dd172048157c895b359e5563912b848757cdde47d9c7ca8"
+  },
+  "transport_audit": "9ec26c27c26c9f1e4ae6d604a69f367d4f3a198f61dee08346f0f483862c300d",
+  "pending_chronological_candidate": {
+    "completed": false,
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "index": 11,
+    "name": "source_predecessor",
+    "operator_identity": "22482c4ffa8c11f8b8399c1ffa1e15c4fdefe588b605c5f204c41d0e614a5717",
+    "rule": "g5t512",
+    "seed_d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "seed_x": "c7690a4be29ec69dcd0b9a65c8edba9f58740e34bab22641b3ed853f759ba042",
+    "state": "7dce4e02b7bd4719a76c40dc21c629e61f25de34eeacbe8a0166a46abed8ff3c.npz",
+    "x_sha256": "4238a7073fa4330c6628006f56f51509d68c5b439f315d98a2b02701c6e883b1"
+  },
+  "pending_material": {
+    "member": "path_objects/f2cafae8d5a69bd8ccbf0e53a67a5682660237f2ae5a6853e19c61445ce30cd8.npz",
+    "raw_gradient": "87f9fc61413b5d46c9d7dca52a9d731efee2cdccb8dd5efff2e01c23ca10f16a",
+    "role": "Advanced 55-degree field from the actual accepted 50-degree state."
+  },
+  "matrix_source": {
+    "operator": "22482c4ffa8c11f8b8399c1ffa1e15c4fdefe588b605c5f204c41d0e614a5717",
+    "linearization_x": "d970c8b19d6faad21d266c06b051234711e75eac8e29b69dcef4b3b60971c69c",
+    "held_candidate_x": "4238a7073fa4330c6628006f56f51509d68c5b439f315d98a2b02701c6e883b1",
+    "complete_matrix_sha256": "5448d181837f2866ae4536a94c7b3fe9e56ab78d0bdaa535e9bade769363b8dd",
+    "scope": "The previously assembled material tangent is a search approximation at the advanced 55-degree candidate. Exact same-field reuse is tied to the original linearization coordinate."
+  }
+}
