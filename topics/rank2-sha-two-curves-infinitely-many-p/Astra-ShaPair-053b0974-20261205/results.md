@@ -426,3 +426,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ## R80：相反 Serre–Tate 平移迫每个非零物理源非 D-finite
 
 [完整证明](results/R80-opposite-serre-tate-translations-force-non-d-finite-physical-sources.md)。实际Y_i=U_iw_i在ℓ_i两个CM嵌入的完整Igusa盘都对μ_{ℓ_i^4}平移不变。通过Kummer p-divisible model、任意深全ℓ-level及真实Hodge multiplier，得到上/下两个真实unipotent Hecke branches。若Y有最小线性微分方程，两处解析恒等迫同一方程稳定于整个SL₂(Q_ℓ)；只用outside-∞ strong approximation加实lattice overgroup短证得到实稠密群，进而有限维正weight1解空间矛盾。R77没有声称Dfinite，本条排明确类别而非主目标。
+
+
+## R81：两原二次 tame unit 与固定有限方向的真全局分母下界
+
+[完整证明](results/R81-simultaneous-quadratic-tame-units-and-the-true-finite-direction-denominator-lower-bound.md)。任固定m个R77方向，明确Chebotarev类密度δ=2^{-m−6}使全部γ_i为quadratic核，而两原在n=(p−1)/2的Jacobi导数均为p单位。旧完整toric整数Θ和真measure平方恒等给偶p赋值；其O(p)整数上界把两prime twists中心非零升为unit。137p用Ouyang–Zhang Cor1.3及已刊Burungale–Tian在2的逆定理，219p用实际三点Rédei矩阵及Tian–Yuan–Zhang Th1.1，不把twist结论当原Sha。对任何逐H可变的有限源jet解，同一d_H的真实ST Gauss评价迫v_p(d_H)≥(H+1)/(p−1)−1/2，故liminf log d_H/(HlogH)≥δ。R77因此必有无限非零源；其真实首项全位下界又排任共同复盘的局部一致收敛。未计算principal M′。

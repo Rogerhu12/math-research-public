@@ -57,19 +57,19 @@
 
 - R72–74原signed阶给真实GH逐次首壳消零；双bad时三次真γ差分的完整Hodge截面越壳。四向固定算子及ordinary完整第二壳已付，wild常数保留；全位兼容预算续见R75–77。
 
-- R75–77在cofinite双bad下给全阶相容解析原像，前H公共分母exp(O(H))。R79排有限代数源；R80用各ℓ_i两CM轴真ST根平移，证明每个非零物理源在代数曲线坐标均非Dfinite。仍未矛盾。
+- R75–77在cofinite双bad下给相容解析原像、前H公共分母exp(O(H))。R79排有限代数源；R80每个非零物理源非Dfinite。R81用两原quadratic tame unit证任固定m方向的同一den至少exp((2^{-m−6}−o(1))HlogH)，故R77必无限非零且无共同盘正常收敛。仍非principal导。
 
 ## 当前路线与未付处
 
 R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通常primary有限。联合目标失败使某有限S对应同一AP的两原U_q全轨道tensor都被1244杀。剩余只需每S在该AP找一个q、某原行1244T≠0；尚未证明。同p诸q共享原Γ，不能按独立试验计数。
 
-R77相容原像与R79有限代数源障碍已付；缺无限解析族的独立约束。R78特征零minor已非零，正核有效阶数和同一矩阵全位净height，不能把其先验共同因子当bad增益。
+R81首次付原quadratic tame unit跨p正密度及有限方向真实全局下界，仍不算principal M′。R77无限族确无共同盘正常收敛，不能再等待该性质；继续原AS–Witt/CM星首导与其它实际输入。R78各位基线须扣净。
 
 ## 实际同步与规则
 
 公最近真pull/rebase至f561b6af，effective推a0499ca7；私16:59真pull完成defa0354（稀疏index1133字节）。两根/题面blob均未变。17:06终端再断，未推本地提交转接口CAS补交；接口读取不记pull。
 
-- public_read_commit: f5753da3363b4309bd5760834cee336855408935
+- public_read_commit: f35949782273dd648225529f49b544ba28dfb2d3
 - private_read_commit: defa0354bc74d3cf34ad048415a5657436deadaa
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

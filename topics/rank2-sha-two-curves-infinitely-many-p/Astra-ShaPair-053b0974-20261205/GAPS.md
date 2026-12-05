@@ -618,3 +618,8 @@ e86e0bc6证明的2s²log s来自实际完整ordinary moments及height-two parent
 ### R80 是实际非 D-finite，不能当反设矛盾
 
 两CM completion的true root branches作用在同一代数同余塔和同一最小ODE上，全部level与Hodge因子保留；实密度已用outside-∞版本逐步证明。结论显示R77实际非零源不属Dfinite类，不是R77在逻辑上自相矛盾。需要针对无限family的新全局约束。
+
+
+### R81 的真实跨p下界及其角色边界
+
+此前有限源障碍需代数性，R81现用原137p/219p同时analytic rank0供真实quadratic tame unit，精确同一d_H Gauss根评价得到δHlogH；无需Dfinite或各p选不同解。该有限方向障碍与R77的变量无限池不矛盾。R77首项非zero algebraic integer经product formula及正D_i,n还证明一固定complex嵌入无共同盘正常收敛。quadratic χ与原principal derivative为不同读数，不得把已证unit交换角色。高维短核向量也不自动给原affine target的小解。

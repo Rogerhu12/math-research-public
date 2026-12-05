@@ -168,3 +168,8 @@ root全文核e86e0bc6f2d2ee916b462c3abaf9127ac54c1c31，global独审通过；核
 ### R80 两处原 unipotent 分支（2026-12-05 17:08 UTC）
 
 root全文核6f92816fbdda8f85f084a5dd9f81432ebbc7af8c，global独审通过。Howe arXiv2003.11129v2原文Lemma3.2.7、Th6.2.1、Cor6.3.1的Kummer及全level根坐标已核，AMS端点失败后取作者稿。逐核最小ODE常数域下降、整盘延续、CM轴互换、根子群生成及正weight1有限维解空间。修原Voight引用scope：改用标准outside-∞逼近产生无界Cartan，再lattice overgroup+Zariski density证明实稠密。R78全位补篇已ef5b878f49b65727b47b43b7291dff4671796137；17:06 terminal offline继续接口。
+
+
+### R81 原二次单位与有限方向分母（2026-12-05 17:10 UTC）
+
+root全文核5cc8e05c3258a28c2748ebf262460819519a5039，global独审通过。Ouyang–Zhang作者稿Cor1.3、Burungale–Tian Annals203(2026)官方确述所有p含2、TYZ已刊原PDF Th1.1及Cor1.6证明均核；137的i=37与(38/137)=1、219p三点Rédei rank2、dyadic Kummer非方及中央单Frob密度逐项复核。旧R43/R36完整平方归一保barπ单位和固定整数alphabet，非零Θ的偶赋值+O(p)逼unit。核actual Igusa差分全盘、Gauss除因子1/2、同一d_H每H下界及第一非零项的所有arch嵌入。另明确此处不附R78大old域全分裂。R80已06714c59e376830f5c63d990b2ecad1ec9d50ef5；#84/#86同步评论7441896100/7441896339，含R75–80及尚缺原NV。
