@@ -23,6 +23,12 @@ def hi_sqrt(value):
     return root if root*root==value else root+Q(1,SCALE)
 
 
+def outward(x):return Q(-((-x.numerator*SCALE)//x.denominator),SCALE)
+
+
+def inward(x):return Q((x.numerator*SCALE)//x.denominator,SCALE)
+
+
 def cos_lower(x):return 1-x*x/2+x**4/24-x**6/720
 
 
@@ -34,17 +40,17 @@ def bounds(S,a,h0,h1,p,Nh,Nx):
         T=Q(0);minZ=Q(1)
         for ix in range(Nx):
             x0=a*ix/Nx;x1=a*(ix+1)/Nx
-            sn=x1-x1**3/6+x1**5/120;d=1-sn*sn
+            sn=outward(x1-x1**3/6+x1**5/120);d=inward(1-sn*sn)
             cos0=1-x0*x0/2+x0**4/24
             cv=cos_lower(a)/cos0
             vmax=hi_sqrt(2*(1-cv)/(1-a*a/12))
             jnum=d-p*p-hp*hp*d*(1-d)
             if jnum<=0 or 1-hp**2*sn**2<=0:raise ValueError('cap radius velocity domain')
-            az=(vmax+p*x1/(d-p*p))/hm+p*hp*sn/lo_sqrt(jnum)
+            az=outward((vmax+p*x1/(d-p*p))/hm+p*hp*sn/lo_sqrt(jnum))
             if az>=Q(3,2):raise ValueError('normal longitude could leave its single sheet')
-            nz=lo_sqrt(1-hp**2*sn**2)*cos_lower(az)
+            nz=inward(lo_sqrt(1-hp**2*sn**2)*cos_lower(az))
             if nz<=0:raise ValueError('normal longitude too wide')
-            minZ=min(minZ,nz);T=max(T,hp*sn/nz)
+            minZ=min(minZ,nz);T=max(T,outward(hp*sn/nz))
         # For every Gauss vector in the spherical convex wedge N_z>0,
         # |N_axis|<=T N_z, and N_axis=h sin(x).
         sin2=T*T/((1+T*T)*hm**2);d=1-sin2
