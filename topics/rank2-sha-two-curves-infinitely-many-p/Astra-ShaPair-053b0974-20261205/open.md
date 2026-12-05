@@ -65,3 +65,8 @@ R50精确斜率补篇：L_d=lim logNorm(b_(N,M,d))/min(N,M)=2Σ_(ordinary usual 
 ## O7：受控split研究p的同q原行及角非消失
 
 R51已无条件供给相对密度一split p、q≈p^(64/33)且同q两原MW有限行均非零；可固定一次unimodular basis令四原点在一个无限p子族都survive。通常local Kummer与vp(q+1)=1均已付。要与Sha目标相接还缺这个p≈q^.5156薄环类商的原角L′/原几何点非消失及原整下降；旧SA/R185 β>2/3短线误差不能搬到这里，也不能把MW本已存在的非零local row当Selmer余商界。
+
+
+## O8：同类整代表的无限支撑
+
+R52的无条件fixed entire R_d完全保R50的每个原矩形理想，coeff是真Gaussian整数且由gcd(w_i³,w_j²)界住；可以在它上面求真正全局支持。有限成功S另给相容小height原像和一轴S饱和相对指数O_S(N)，整个原像选择已付。仍不能从小entire subtraction保原极点或修正后X³Y²整除推出矛盾：任一整germ都有较粗product remainder。可用差异必须保同一original类，或实际控制代数原像及其旧torsion求值，不能把HNF completion当有限代数dilation和。

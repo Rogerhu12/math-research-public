@@ -26,10 +26,10 @@
 - R36–R38全层原θ与循环势/reflection；首邻energy unit及底数2非Wieferich密度不补原principal接口。
 - [全素来源](notes/all-prime-fixed-third-digit-source-closure.md)：a091 R3/R4同一 $\Phi_3$ 检测全素两原 $c_p$ 第四整除；母R1082/R1087与4ec5 R3/R2已付惰p通常比较。未解的是跨p非消失。
 - R43 $J_d=e_dP_d\otimes P_d$，$e=(1,-1)$，$P_d^{(4)}(0)=e_db_d$，$b=(32640,23040)$；所有导数整数。原s为 $-e_d(P_{d,p-1}/p)^2/(2a_p\bar\pi)$。
-- R43固定多项式 $P_{137}=U^{137}A_{137}(X)$、$P_{219}=U^{219}cA_{219}(X)$，$X=(\Sigma/U)^4,c^2=1-X$；完整表次数34/54已重算。gcd为 $X(X^2-2X+5)$；完整共同截面UD度13。余因子互素不替代移动导数非消失。
+- R43两原固定整数多项式与完整UD共同零除子已重算；gcd为X(X²−2X+5)，余因子互素不替代移动读数NV。
 - R43普通原整measure $\mu_d$，单位/非单位总质量均精确0。全k除p矩为原首矩unit倍。完整原toric恒等 $\theta_d=(e_d/2)M_dM_d^\#$，故 $\operatorname{ord}_TF=2\operatorname{ord}_TM$；第一目标只需inf p某 $M'_d(0)\ne0$，unit更强。
 - R43实际233：两s均0但普通Hankel均rank232；principal θ模233阶4、特征零阶2，$v_{233}(M'_d)=1$。两套完整证书已运行。
-- R44全素同一reciprocal $\mathscr J_d$ 与Delannoy logarithm读数；同窗六列保全reflection modp⁴，共同分母/height exp(O(N))。
+- R44全素原reciprocal/Delannoy同窗六列保reflection modp⁴，den/height exp(O(N))。
 - R45真实annuli为单位measure的明确缩放副本。固定entire $Y_{b,r,d}$ 在native参数整当且仅当 $M_d\in T^r$（b真生成）。r1无条件，usual∞给r2；全部移动分母与复增长已付。
 - R45 exact radius：ordinary eligible b，r≤ord M时≥1，否则 $p^{-1/(p-1)}$；惰p原P与固定Y的radius恰 $p^{-p/(p^2-1)}$。没有把固定p渐近冒充统一height。
 - R45全深独立：任意有限素b>357、全部有限深度、两原d及(a,b)=1的整数缩放Y在含logz和全部整数缩放theta/elliptic的共同域上代数独立；差分引理与real-period证明完整。联合平移首jet界保type gap/双尺度，arch省旧清极项；原整数缩放有联合O(r) cutoff且den不移，polylog小窗对更大研究p无principal收益。
@@ -52,6 +52,8 @@
 
 - R51 Fouvry2013 Lem7：密度一split p有q≈p^(64/33)，同q两原MW通常有限行均非零；一次固定basis可令四点在无限p全survive。cofactor²logq=o(p²)，但原order-p角L′和整下降未付。
 
+- R52固定惯素池的相容HNF与整syzygy付全球原像；无条件canonical entire R保每个原矩形理想，coeff≤√2 gcd(w_i³,w_j²)。有限S饱和指数log O_S(N)。仍须同类R无限支持，completion列不可当代数列。
+
 ## 当前路线与未付处
 
 首目标优先排除“所有充分大split p两原 $M'_d(0)$ 精确为0”；这是全素首目标失败的必要后果，比固定p⁴坏条件强。正在把整个 $M/T^2$ 的跨权Kummer关系放到真正平移列与全窗外幂中。unshifted单P行的明确额外divisor累计只O(HlogH)；H<p−1矩形不能从该p取得principal新增信息。
@@ -62,7 +64,7 @@
 
 09:34–09:38 UTC终端恢复，旧cwd已消失；在同路径重新depth1/tree:0部分克隆两库并真实pull main成功。公根/题面/私根blob均未变。此前终端502期间API CAS不记作pull。09:54 UTC环境再次reconnecting，终端收尾报告network approval取消；远端核R46精确子式已推、全窗补篇未推，按根8/17改fresh-head CAS保存。恢复后不重推旧R7或11f18dcc补篇。10:39重试仍502；两库API核规则未变，不记作pull。
 
-- public_read_commit: 2a3d2f375baae24a5f6b0329ee8be22eb1083704
+- public_read_commit: 0d64e447ecae5d934de92973cad2794f302c114a
 - private_read_commit: 036d2a38c35198675ff182d5534b3b56aedbec62
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

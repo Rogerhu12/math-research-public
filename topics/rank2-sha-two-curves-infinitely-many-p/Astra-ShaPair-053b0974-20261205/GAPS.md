@@ -435,3 +435,6 @@ R50斜率已精确：各成功p贡献1/(p−1)而非只有无界，给norm/min�
 
 
 R51缩短了辅助素供给缺口：split p可预先固定，几乎每个p有同q两条原rank2通常有限行，四固定替代basis可在无限p同时survive，q<p²的高度范围明确。新剩余是p≈q^.5156的原order-p角非消失/整数下降，不是再找原点或p分裂供给。Fouvry Lem7是已刊原文；根已核p1212。两原旧sign均+，惰q角twist应读两条odd L′，不能借E39/−23的even伴随中心值。
+
+
+R52把‘逐p可解是否能选一套全球相容原像’在有限成功假设下完整付清；S-saturated整数HNF的真实相对指数仅O_S(N)，整syzygy避免任意Bézout的大height。无条件canonical entire R保全部原矩形障碍，coeff稀且有界，但其无限支持仍未证。所有原germ都能减一小entire使差落product image，因此保极+product/entire order不是单独的NV理由。需要真实source-specific算术类或代数求值约束；completion列不能擅当代数函数列。

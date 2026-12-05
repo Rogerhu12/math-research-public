@@ -108,7 +108,7 @@ Use the original germ $J_d$, the positive native jet lattice $L_N$ and the integ
 Fix the finite excluded set from the original ordinary comparisons and let ${\cal P}$ be all other rational primes that split in $\mathbf Q(i)$. Write $H=1+\max(N,M)$, $P_H=\prod_{p\in{\cal P},\,p\le H}p$, and, with $\mathcal O=\mathbf Z[i]$, put
 $$
  {\cal D}^{j}_{N,H}
-  =\sum_{\substack{b\ge2\$b,P_H)=1}} D_b^{\,j}L_N,\qquad
+  =\sum_{\substack{b\ge2\\(b,P_H)=1}} D_b^{\,j}L_N,\qquad
  {\cal I}_{N,M}
   ={\cal D}^3_{N,H}\otimes L_M+L_N\otimes{\cal D}^2_{M,H}.
 $$

@@ -90,7 +90,7 @@ The point $S$ is non-torsion because $P_d,Q_d$ are independent modulo torsion. T
 
 On the fixed integral Weierstrass model, write $x(S)$ as a reduced rational number. At a good prime, reduction of $S$ to $O$ implies that $q$ divides its denominator. Consequently, for every fixed nonzero integral pair $(a,b)$,
 $$
- \sum_{\substack{q\ {\rm good}\$aP_d+bQ_d)\bmod q=O}}\log q
+ \sum_{\substack{q\ {\rm good}\\(aP_d+bQ_d)\bmod q=O}}\log q
                  \le h\bigl(x(aP_d+bQ_d)\bigr).
  \tag{9}
 $$

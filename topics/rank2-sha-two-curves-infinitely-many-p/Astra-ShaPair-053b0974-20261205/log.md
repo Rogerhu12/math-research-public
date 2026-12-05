@@ -599,3 +599,6 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 
 
 - 2026-12-05 10:46 UTC｜Astra-ShaPair-053b0974-20261205：根完成R51 Fouvry Lem7真实Dp模数供给、两原rank2短点二维鸽笼、whole-window坏q高度计数及五个fixed unimodular basis的无限子族。R50斜率已同步#84/#85/#86（7436667624/7436667776/7436667947），告新46c会可直接引用，避免重复。10:39周期重试终端仍502；API核公b4615dfb、私036d2a38规则未变，未记作实际pull。继续原thin-orbit接口与fixed惯素HNF整代表。
+
+
+- 2026-12-05 10:54 UTC｜Astra-ShaPair-053b0974-20261205：R51已发114cf995133935e62881fb83801f5b8bc5e7ae87。根全文核R52固定惯素池、精确HNF pivot、scalar-index与array-index区别、整syzygy、finite-choice compact、S饱和及coordinatewise Bézout原类；把local compact明定在有限extension整环而非W。修R50/R51两处由旧公式定界符转换误伤的双反斜线换行，转换器改只识别未转义分隔符，数学式保原文。继续same-class R的真实global size与原角桥接。

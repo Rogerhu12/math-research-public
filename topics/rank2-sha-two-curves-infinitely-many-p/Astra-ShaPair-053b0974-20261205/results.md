@@ -251,3 +251,8 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 ## R51：密度一的split研究p与同q两原有限Kummer行
 
 完整证明：[受控共同辅助素](results/R51-density-one-split-study-primes-with-both-original-finite-kummer-rows.md)。已刊Fouvry2013 Lem7给任1/2<β<17/32、P=X^β，除O(P/log²P+X/P)个split p∈(P,2P]外，每p有≫X/(PlogX)个同q∈(X,2X]，q≡−1 mod(8·137·219·p)、vp(q+1)=1，两原curve各自两固定独立点的usual有限Kummer行都非零。二维鸽笼+原短点分母高度把坏q总量压至O((X/P)²/logX)。进一步五个固定unimodular basis选择中有一组四真原有理点，在无穷split p的同q处全survive。β33/64给q≈p^(64/33)、cofactor²logq=o(p²)。未给原角导数、Heegner/Euler class或Sha NV；保留这条跨p正供给的准确量词。
+
+
+## R52：相容全局原像与保原障碍类的整entire代表
+
+完整证明：[原类的整代表](results/R52-compatible-global-preimages-and-an-entire-representative-of-the-original-class.md)。固定所有惯素加2及旧例外的dilation池，真图像格有相容整数HNF，pivot精确w_n^s、offdiag<w_n^s，其中w_n=∏_(good ordinary p−1|n)p^(1+vp(n))。列在真实mixed-DP格中是order≤2整函数。有限成功S时先付global lattice local membership，再用整syzygy逐行remainder及有限选项compact，给一套跨全部矩形的真Gaussian原像；S饱和的相对指数log为O_S(N)，可全取整coeff，未用2^(NM)假界。无条件的coordinatewise Bézout消元给同一原类的fixed entire R，|r_ij|<√2 gcd(w_i³,w_j²)，全部矩形理想与J相同，非zero格仅在某good ordinary p−1|gcd(i,j)。因此真原极点及product-image subtraction单独都不迫NV；剩余在这个source-specific R的无限支撑/独立size下界。
