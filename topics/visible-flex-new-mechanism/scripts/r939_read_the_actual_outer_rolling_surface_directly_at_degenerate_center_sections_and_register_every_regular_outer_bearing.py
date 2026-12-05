@@ -27,6 +27,7 @@ def actual(H,z,phi,r):
                 oriented_area=a*D,outer_horizontal_radius=np.divide(D,E,out=np.full_like(D,np.nan),where=E!=0))
 
 class Outer(bearing.Outer):
+    outer_geometry=staticmethod(actual)
     def __init__(self,w):
         self.w=w;self.p=w.p;self.r=w.p.r;self.maxerr=np.zeros(2);self.calls=0
         self.lo=w.z[0]-w.smooth[1];self.hi=w.z[-1]+w.smooth[1]
