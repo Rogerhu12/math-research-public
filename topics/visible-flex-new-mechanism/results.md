@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [Five widening disks joined through two regular horizontal hard sections](results/R939-five-positive-horizontal-bridges-between-a-wide-shoulder-and-widening-spindles-keep-the-initial-diameter-but-fail-their-physical-curvature-tests.md) All five surfaces have positive measured charts and compact initial diameter 2.910. The independent metric spectrum spans .22677 to 2.85673 and principal curvature reaches 195.13.
+
 - [Horizontal cuts for the whole continuous widening-disk family](results/R939-a-whole-family-of-widening-spherical-disks-reaches-horizontal-joining-circles-before-the-spindle-tips-and-keeps-its-hard-tube.md) A wider initial spindle includes its true cap in an explicit horizontal open collar. Its cap, rolling balls and terminal circles leave a registration-independent displacement above .0716 for a closure in the stated .74 slab.
 
 - **已证** [All points of the explicit spindle endpoints give $D_0<7.126512$, $\delta_E>0.660049$ and $\delta_{\rm mat}>2.288903$](results/R939-the-entire-explicit-spindle-movie-has-a-rigorous-initial-diameter-and-simultaneous-material-and-unmarked-endpoint-motion-without-a-tube-assumption.md). The [new 33-frame check](notes/2026-12-05-47494659686-a-single-twice-differentiable-spindle-movie-keeps-two-analytic-moving-caps-and-reveals-an-off-grid-bending-peak.md) reads the same saved $C^2$ spatial function between the original radial nodes.
