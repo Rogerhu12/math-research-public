@@ -402,3 +402,8 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 ### R99 补充：整个odd quotient与两个真实Kummer determinant
 
 完整证明：[whole odd quotient](results/R99-supplement-the-whole-odd-quotient-and-two-kummer-determinant-lifts.md)。对任有限研究例外集S，已核的shifted-form筛给无穷辅助q，其M=(q−1)_odd平方自由、q−1/M∈{8,16}、M所有素因子都是S外大split。cofinite双bad故迫同一个bounded-alphabet原向量w^odd∈I⁴ Z[i][C_M]，非若干不同l商的替代结论；原二三次全odd Kummer tensors皆零。另从原positive Taylor moments重建同α位W₁(c)的普通(q−1)阶导数多项式H_q(c⁻¹)，固定alphabet Lagrange投影与quadratic/cubic有限Fourier phase给Q(i)中的实际nonzero determinant，其同α位还原恰真Kummer张量。未用Hasse导数代普通导数；fixed-old分母、d₀偶纤维、Gaussian两坐标及generator换标均保留。仍须原det在它自己q位对任有限S外非平凡，别处非幂不能替代。
+
+
+### R100 补充：同一fixed Brandt函数的完整Gaussian环类periods
+
+完整证明：[full Gaussian ring-class periods](results/R100-supplement-the-full-gaussian-ring-class-periods.md)。在fixed old finite level将实际SU函数延拓为B×函数，identity norm component外取零；old局部中心−1保其真实特征，以even Dirichlet中心角色和右type完整构造，未预设它平凡。J按fixed角色阶放大后仍精确W_j(c)=b_p f^B(g_c)。全K×/Q× torus把两个squareclass合成一个轨；K类数1与固定old有限Fourier给原Σχ(c)W_j(c)=b_p φ(p^j)乘固定old角色的真实period和，probability Haar、μ4兼容和central inverse条件均保。faithful wild χ杀parent，因此是原principal measure的真实值；某单character值非零仍不提供trivial-character阶。

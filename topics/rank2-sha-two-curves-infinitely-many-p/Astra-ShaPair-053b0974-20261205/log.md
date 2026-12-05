@@ -572,3 +572,10 @@ root完整取读3a9164e7，global已独核R28/R32/R36全tame局部因子；root�
 ### 2026-12-05 23:34:54 UTC — 全奇群环条件及同位二三Kummer determinant
 
 root全文读00eff157，literature全文独审通过，root另亲读Fuchs等已刊记录、作者PDFProp3.8与§3.1 S_sq，全部参数和genus class1实核。精确H_q普通导数、两端zero、Gauss denominator乘opposite sum=M、有限Fourier cubic、negative Gaussian exponents和generator幂缩放逐项检查。没有把first tensor无条件零错当目标；没有把不同素位的det非幂移回本q。跨study前项已推58b9d01288473f9fcf321892e13186abab22178f，继续同一固定definite对象的谱及真实principal导数。
+
+
+### 2026-12-05 23:45:33 UTC — 真实完整B× torus extension
+
+root完整审f5b92与修正f222fd82，首段right-line/type wording已校准；old各中心sign先保留，用even Dirichlet和small principal subgroup付well-defined extension。完整A×U平均逐项核概率Haar、globalμ4及central inverse条件，父层消失只对faithful wild角色使用。global后续exact torus稿与original的CM分类稿均已缓存另审，不混入此独立结论。23:37向#85/#84/#86同步评论均遇GitHub secondary content creation403，五项已推结论的评论完整保留待退避补交；未称已发。23:43执行环境恢复，正以新depth1/tree0双库克隆补实际pull。
+
+23:44:58 UTC：公库新depth1/tree0 clone后的实际pull成功6919be5da37eb63e13f9a592bb6be90fe1ece5e8，公根/题面blob均原值。私库fresh clone已成功但pull merge因signal9中断；index130MB，正转cone sparse index后重试，仍未记新私pull。

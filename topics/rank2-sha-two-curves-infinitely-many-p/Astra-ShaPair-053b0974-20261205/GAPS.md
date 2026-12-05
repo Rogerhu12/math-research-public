@@ -382,3 +382,6 @@ R99跨study公式在完整Gaussian group ring成立后才移至l。R36从princip
 
 
 R99全odd补充的S_sq原文仅outside {2,3}平方自由，3需另由primitive sum-of-two-squares排除、2价另核≤1；因此M才全平方自由。l-local prime-to-l平均幂等用于证全群I⁴，原商向量仍是fiber sum。H_q用ordinary ∂^(q−1)，有限Fourier的(q−1)^−1=−1保负号。各det因同α还原是单位而char0非零，但这不是其Kummer tensor非零；integer coefficient lift变化不影响的仅是同α reading。
+
+
+R100 B× construction使用K_B∩G在Cf上的真实type，非假定它逐点固定。延拓well-defined用Nrd(b)∈Q_>0∩Zhat×=1，未删norm components。全torus character先由old units×p ratio units和μ4兼容延伸，central averaging才筛restriction=ω^−1；old finite Fourier没有漏|A|或varying class number。b_p只对同p cofinal层固定。

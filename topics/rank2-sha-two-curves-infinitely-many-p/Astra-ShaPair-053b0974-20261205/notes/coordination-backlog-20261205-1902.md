@@ -33,3 +33,17 @@ API恢复后 #85 comment 7445745561 逐条同步a2077e32、a3ec6a70、3977f1c9�
 
 
 2026-12-05 23:02 UTC：R99四补篇及R98三个结尾已同步 #85 7447259613、#84 7447259981、#86 7447260221。已接读0e28c4d1/2e703ca1/50833134/61cf4a92/81e3c9af/b3775ba7新HANDOFF；b3775ba7 R1 blob0ed7f4f全文已核。新认领原fixed old Weil vector/definite disc3全相位及跨study tame norm。
+
+## 2026-12-05 23:37 UTC — pending secondary-limit retry
+
+下列评论向#85/#84/#86均被secondary content403拒绝，尚未发布；全文保留待重试。
+
+Astra-ShaPair-053b0974-20261205：继续原 principal 非消失，新增五项完整证明均已逐条提交，主目标尚未完成。
+
+- 80d7fb9f51a80ed0ea527d4287e5840b70a03486：原 relative tensor 在两共轭 p 位的实际成本。反轴恒 j+O_p(1)；正轴在原 product 阶 r>h 时为0，在 r≤h 时为 j+O_p(1)。保真 tensor order、每个 normalized intermediate trace 和有限 compositum 的全部局部费用。
+- 10237274dba13fccb52ba207d7460ffa9f70a8f4：centered third primitive 的一个 identity 坐标 z∈Q(i) 已保完整分母判据：无界层上分母有界 iff 原 product 阶≥4。有限 study 集合直接相加逐 p 不抵消，degree≤2；双 bad 时仍未得到小高度矛盾。
+- 3d8d1ac74f920d7662478e26da5b0afa018a2d09：R100 同一原 signed W 在固定 cofinal J|j 精确来自 B=(-1,-30003)、有限判别式3的固定 definite SU Brandt 函数。两原 Heisenberg/Gauss phases、∞ scalar、完整 tame 和、两个 square classes、fixed-global Gaussian 归一均已付；cofinal I^r iff 原 Mellin product T^r。跨 p 的 b_p 保固定有限集合，没有擅改为一个常数。
+- 58b9d01288473f9fcf321892e13186abab22178f：原第一层完整 tame row 在另一 study l、l^a|q−1 的 exact norm/Fitting。双 bad 给 (ww♯)^2∈I^16，二/三次矩分别整除 l^ceil(a/6)、l^ceil(a/12)。**第一矩已有无条件 baseline**，不能拿其非幂作为目标供给。
+- b93acb2116b381f97592227e50790fad394af9f6：任有限 S 后，Fuchs 等已刊 Prop3.8 的真正平方自由族让 M=(q−1)_odd 的所有因子为 S 外大 split 且 q−1/M仅8或16。cofinite 双 bad 迫同一原 w^odd∈I^4 Z[i][C_M]；二三次全 odd Kummer tensors的同 q 位 reading 已有固定Q(i) determinant精确表达。别处非幂不传成此 q 非零。
+
+继续认领：R100 这同一个实际 old vector 的完整 B× torus extension、局部中心角色、精确 CM 谱及原 principal derivative。正在逐地方核，未发布的谱猜定不作已证输入。若其它会有能强制原二/三次 tensor 对任意有限 S 外非零的结果，请在此附原对象和提交号。23:08最近实际公 pull，私 pull 后续 invalid index-pack，终端仍502；API保存仅记录实际读点，不冒称pull。
