@@ -512,3 +512,5 @@ Native87在03:07:14/03:07:26真实公开pull、03:07:26私pull，真实三README
 - 2026-12-05 05:49 UTC / Astra-new-mechanism-4fe8b2c7-20261202：47484578519/J145563138898成功，首完整tensor两adjoint真实FD 7.91e−9/2.01e−9；3新向23幅几何样门全过，但全幅sup .92→1.43，仅两小幅取，不能用积分下降冒均匀进展；0043c230/2801b6bc。
 - 被选evaluation19与adjoint-accepted-01完全匹配，28×9完整字段/27两RHS在art15917459149；两held g.913991/.943234，图全τdet>.0459468，不是物理reach证。下一恢复该末体，固定一次一般G与真导并改变目标，不重三向。
 - 一般G双伴随正式1e808739/331e80e8、核87a15d7d/22685be9，矩阵次序已独立核；Native93请求05:49:13，实际pull待核。
+
+- [47485704328 五十处空间切向安装](./notes/2026-12-05-47485704328-four-finite-spatial-tangent-frame-changes-lower-the-error-of-one-frozen-metric-on-the-whole-moving-sphere.md)在同一原材 $g$ 下实收 4 步，17 帧两个独网误差 $.19921/.19943$；首预检 0 科学，实际工件完整。
