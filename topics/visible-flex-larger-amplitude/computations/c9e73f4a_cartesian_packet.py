@@ -58,8 +58,9 @@ def physical_tail(out,grid,bs,co,scale):
             for axis in range(3):p[axis,:,int(axis!=0)::2]+=poly[:,None]*co[axis,j]
         for axis in p:modes(out,axis)
 
-def packet(src,warm,collar,final,output,profile=None,physical=None):
+def packet(src,warm,collar,final,output,profile=None,physical=None,*,extra_edges=(),cartesian_tail=physical_tail):
     s,raw,mult,edges,_,_=inputs(src,warm);d=read(final,STATE if profile is None else profile.state_sha)
+    edges.extend(extra_edges)
     if physical is not None:
         bs,co,parent,scale=coordinates(physical)
         if profile is None or parent!=profile.state_sha:raise ValueError('Cartesian parent identity')
@@ -137,7 +138,7 @@ def packet(src,warm,collar,final,output,profile=None,physical=None):
         if profile is not None:
             out.write('GEOMETRY1\n')
             emit(out,[Dlo,Dlim,Clim,Rlim,cell])
-            if physical is not None:physical_tail(out,edges,bs,co,scale)
+            if physical is not None:cartesian_tail(out,edges,bs,co,scale)
     extra={} if profile is None else dict(state_sha256=profile.state_sha,
         lower_diameter=profile.lower_diameter,diameter=profile.diameter,curvature=profile.curvature,
         reach=profile.reach,witness_t=profile.witness_t,witness_cell=profile.witness_cell)
