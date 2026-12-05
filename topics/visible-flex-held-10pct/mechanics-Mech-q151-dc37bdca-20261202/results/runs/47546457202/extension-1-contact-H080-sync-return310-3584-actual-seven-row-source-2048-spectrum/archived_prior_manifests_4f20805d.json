@@ -1,0 +1,8 @@
+{
+  "source_commit": "111091b28446b57d652c378588344aed24a82cae",
+  "retained_current_manifest": "results/runs/47546457202/extension-1-contact-H080-sync-return310-3584-actual-seven-row-source-2048-spectrum/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 27863,
+  "tracked_directory_before_bytes": 199846719,
+  "registry_sha256": "86fe7959591bee4d9035c7686fc95254c6e9aaf4dcef42bc7de550d41ca5757c"
+}
