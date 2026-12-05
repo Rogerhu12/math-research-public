@@ -1,0 +1,6 @@
+{
+  "type": "ValueError",
+  "error": "No tested numeric runtime reproduced the two original interior-band SHA values",
+  "profile": "selection",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_measured_synchronous_pad_penalty_exact_weights_4f20805d.py\", line 269, in <module>\n    raise SystemExit(run(a))\n                     ^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_measured_synchronous_pad_penalty_exact_weights_4f20805d.py\", line 247, in run\n    raise ValueError('No tested numeric runtime reproduced the two original interior-band SHA values')\nValueError: No tested numeric runtime reproduced the two original interior-band SHA values\n"
+}
