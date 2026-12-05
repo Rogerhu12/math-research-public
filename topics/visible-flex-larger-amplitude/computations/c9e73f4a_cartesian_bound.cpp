@@ -97,7 +97,10 @@ bool tile7(const Block& p,int a,double sl,double sh,double ul,double uh,Test t,i
     if(sh-sl>=uh-ul)return tile7(p,a,sl,sm,ul,uh,t,depth+1,z)&&tile7(p,a,sm,sh,ul,uh,t,depth+1,z);
     return tile7(p,a,sl,sh,ul,um,t,depth+1,z)&&tile7(p,a,sl,sh,um,uh,t,depth+1,z);
 }
-int main(int argc,char** argv){try{
+#ifndef VISIBLE_CARTESIAN_ENTRY
+#define VISIBLE_CARTESIAN_ENTRY main
+#endif
+int VISIBLE_CARTESIAN_ENTRY(int argc,char** argv){try{
     if(argc!=5&&argc!=7)throw runtime_error("packet with geometry mode and arguments");
     ifstream f(argv[1]);int P,wi;f>>P>>K>>M>>N>>KM>>wi;
     if(K!=26||M!=11||N!=256||KM!=128||P<80||P>400||wi<0||wi>=P)throw runtime_error("unexpected dimensions");
@@ -134,6 +137,7 @@ int main(int argc,char** argv){try{
     if(wr.a<=0)throw runtime_error("lower diameter witness inconclusive");
     cout<<setprecision(17)<<"D_lower_verified "<<Dlower().a<<" squared_radius_margin "<<wr.a<<"\n";
     const string task=argv[2];
+    if(task=="load"&&argc==5)return 0;
     if(task=="point"){
         if(argc!=7)throw runtime_error("packet point piece local_s angle_cell_coordinate curvature_numerator_1e8");
         int piece=stoi(argv[3]),numer=stoi(argv[6]);double s=stod(argv[4]),u=stod(argv[5]);int a=(int)floor(u);

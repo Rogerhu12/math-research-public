@@ -97,13 +97,13 @@ b9a0939d2f311f3147f9b5125a851acb6f289572,
 
 ## 当前已付与尚欠
 
-**主态c92f**完整身份c92f8219ab802784820c7435cbaa29d72149994f7423da6f017bc915169354d3，固定g仍58e84798d9deebccd08a8730ee0c3e7e1c1ef11b10f4c0dfc09f98e5519ec686。真实2396父/7add锚/14845载体完整保留。[R1318](results/R1318-a-certified-axial-successor-with-one-fixed-metric.md)新158+158片有向核付2.56921<D<2.56925、reach≥.256926；新P的956×256核det>.6384562862，付全周期强C²、δmat>.51840466>.20177D及δE>0。原两网.00387595122/.00387810756，独立519/778网.00388286423/.00388291469；**整域1e−6、固定输入原容差精化与最终全网格仍未解**。
+**当前公开主态3675**完整身份36750e879a751e72c6698c4e9f72d7c977f43e82fd3ce83161bcb3a15105c7e4，固定g仍58e84798d9deebccd08a8730ee0c3e7e1c1ef11b10f4c0dfc09f98e5519ec686。真实2396父/7add锚/14845载体完整保留。[R1318](results/R1318-a-certified-axial-successor-with-one-fixed-metric.md)新158+158片有向核付2.56921<D<2.56925、reach≥.256926；新P的956×256核det>.6384562862，付全周期强C²、δmat>.51840466>.20177D及δE>0。正式47476797397/job145538058410/art15913589850已success；两原网.00387595121/.00387810755，独立519/778网.00388286424/.00388291470；**整域1e−6、固定输入原容差精化与最终全网格仍未解**。
 
 [R1316](results/R1316-certified-wide-2396-shoulder-and-global-material-motion.md)保2396本身全管/P；47467668839六接受完整实返见[transport](notes/2026-12-05-c9e73f4a-fixed-metric-transport.md)。[R1315](results/R1315-repaired-normal-tube-and-global-material-chart.md)属较早7e1态，其正式47471877628/job145522124967/art15911528944 success已全收。58e帽缘K斜率−27.8338，不触发R1306正斜率前提。[R1317](results/R1317-exact-positive-widened-shoulder-radius.md)只付备用规范半径的精确C²接缝与全肩正性，未付空间实现，不更换58e。
 
 ## 正在解决
 
-constructive从真实c92f的完整P及物面接续3XYZ，保两端；270旧试体1f8170的519留网.00405313失败，176/177管片通过亦非全证，已把真实漏峰回灌。新c92f组合在三网有实际下降，未借母证，仍核自身全管。conformal正对c92f做完整物面×精确P×58e的连续Gram有向消费，先ε=.004，含真柱/rolled帽/移动标及全相位。GLOBAL保持Gauss矩/几何联合检查并做真实刚转帽领的动态I₀后备，不把有限积分当严格排除。
+constructive从真实c92f的完整P及物面接续3XYZ，保两端；270旧试体1f8170的519留网.00405313失败，176/177管片通过亦非全证，已把真实漏峰回灌。新c92f组合在三网有实际下降，未借母证，仍核自身全管。conformal的[完整Gram入口](notes/2026-12-05-c9e73f4a-global-gram.md)以正式3675而非本地c92f认证：132点×12字段通过后八段全胞，先ε=.004，含真柱/帽/标及全相位；未收新实际返回。GLOBAL保持Gauss矩/几何联合检查并做真实刚转帽领的动态I₀后备，不把有限积分当严格排除。
 
 原Γ8f79全参考Cartesian正式47473486594/job145527373102已success，648/1989空间分别3/25接受；417源完整保持，最终密网.07305892405，有限κD9.99428，未付全管。完整源见[Cartesian](notes/2026-12-05-c9e73f4a-cartesian-shoulder.md)，回执继续登记。旧47442378323/job145423142051已03:55:30 UTC取消，仅父态两行，无接受或终checkpoint；不得记作数学失败或成功。
 
@@ -123,14 +123,6 @@ R1311付原2228宏材料商/像差/厚度，R1312付正宽真Γ柱，R1313付真
 
 题<200000000B、H<10000B，生成数据仅Actions工件。容量整理详log；run48及run49各十中间报告普通移出main，完整源/参数/末态/历史SHA与重算命令见[run48清单](notes/2026-12-05-c9e73f4a-retired-run48-intermediate-outputs.md)及[run49清单](notes/2026-12-05-c9e73f4a-retired-run49-intermediate-outputs.md)。不改写旧提交。
 
-API读（非pull、规则无变）2d22bfa654e4f16f8198e7baa9d295d1a6691580。
+后续API读（非pull，两README无变）：2d22bfa654e4f16f8198e7baa9d295d1a6691580、89ec9aeb161e5d971a0830d0badd80fbf1c5ce6a、6ce0ff66c2ef5c7af1f5575436ac4c558ab352c1、3c0cb3d3c41b89249a0d208eaa6c757aae2b2471、95505fc51f3e2731692fede82bd52dee85e8582e、ddf5b295beb1bc8f5c6eb930c12eea7e0513cc07。
 
-API读（非pull、规则无变）89ec9aeb161e5d971a0830d0badd80fbf1c5ce6a。
-
-API读（非pull、规则无变）6ce0ff66c2ef5c7af1f5575436ac4c558ab352c1。
-
-API读（非pull、规则无变）3c0cb3d3c41b89249a0d208eaa6c757aae2b2471。
-
-API只读同步（非pull），两README未变：95505fc51f3e2731692fede82bd52dee85e8582e。
-
-API只读同步（非pull），两README未变：ddf5b295beb1bc8f5c6eb930c12eea7e0513cc07。
+API只读同步（非pull），两README未变：b1d9cd65b201fad01dac14056123504b5d9caec2。
