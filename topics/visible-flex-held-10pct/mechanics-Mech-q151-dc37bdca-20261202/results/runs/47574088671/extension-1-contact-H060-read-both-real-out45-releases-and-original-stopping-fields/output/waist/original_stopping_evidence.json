@@ -1,0 +1,20 @@
+{
+  "archive": {
+    "run_id": 47544353611,
+    "job_id": 145749536663,
+    "source_commit": "63343a0f242c6dd29360be8352c9ce5834635694",
+    "archive_id": 15951983084,
+    "archive_name": "q151-extension-47544353611-1-contact-H060-fixed-free-held-out45-from-A-release-waist",
+    "archive_bytes": 1418896,
+    "archive_sha256": "9aa1e92db7ee9e39a60480fea9062b5823c93c6ed0970c1ef14bf8a8e0159f1f"
+  },
+  "hand": "waist",
+  "actual_failures": [],
+  "parent_replay_present": true,
+  "progress_present": true,
+  "contact_column_groups": [],
+  "original_quadrature_integrals": 0,
+  "stage": "complete",
+  "complete": true,
+  "numerical_progress_sha256": "ae02019c5c235e8f5a548c5b4538cfb1fdebad18f0a9f85b7aaafb84d6059502"
+}

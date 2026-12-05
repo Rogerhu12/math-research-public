@@ -1,0 +1,162 @@
+{
+  "archive": {
+    "archive_bytes": 148907391,
+    "archive_id": 15954597632,
+    "archive_name": "q151-extension-47544353611-1-contact-H060-fixed-free-held-out45-from-A-release-polar",
+    "archive_sha256": "f6abe6118dc1adeb8ef73d26ee6db916e64357223f42b3a38e58728a0170d2fa",
+    "job_id": 145749536594,
+    "run_id": 47544353611,
+    "source_commit": "63343a0f242c6dd29360be8352c9ce5834635694"
+  },
+  "actual_parent": {
+    "full_held_cycle_available": false,
+    "hand": "polar",
+    "held_operator": "1b46a29857d7becbac0f97b20bdb7e47440d5ceb64b071e521309876cfb32759",
+    "held_stationarity": 7.041103132159011e-06,
+    "loaded_index": 9,
+    "loaded_theta_deg": 45.0,
+    "model": "e06f47a5ead3c9c23dd7ffb2bee8abc5a63885ae44e4521177cfdc40d8154d1c",
+    "new_parent_shell_traversals": 0,
+    "source": {
+      "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "endpoint": "path_objects/cbfde7f4739a7ccb01c343d1008c4d3867a3acf0a20f993864f9fb491132ee9b.npz",
+      "held_stability": "not_assessed_on_this_ordinary_stationary_field",
+      "index": 9,
+      "material": "25866de0a87f4c2bbdd7ebabdf9994cdbc0a8d74aac29872b57ccf77db522f5c.npz",
+      "operator": "1b46a29857d7becbac0f97b20bdb7e47440d5ceb64b071e521309876cfb32759",
+      "raw_material_g": "88f7b1863b7c65f07236da3d44c97898f6235f7f452f5465906fabcc0d563496",
+      "source_members": {
+        "phase_release_candidates.json": "745091a5d82677138c51ad8644747eb21df36b709b2c2ca2a84ffaee8517e39b",
+        "source_faces_009_source_predecessor.json": "59eb23358acf8acbf2a7f563ff2323c8ae72c0ad2aa06be6e5759728d2f0317a",
+        "source_step_009.json": "85c0868fffa07f6fca881ee9aae03abce7fb9f9655b03e39ab96e7e03c207b2a"
+      },
+      "x_sha256": "f653b1ea65c5d2164f93c828756a2807099c004cd8f6acbca9ded3a63e7b1749"
+    }
+  },
+  "release_origin": {
+    "loaded_fingers": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "loaded_x": "f653b1ea65c5d2164f93c828756a2807099c004cd8f6acbca9ded3a63e7b1749",
+    "operator": "0425a098ce951e2c3f9d08439850e849e9b1ded32d83e684bb8fcb0de6cbc41d",
+    "parent_endpoint": "path_objects/cbfde7f4739a7ccb01c343d1008c4d3867a3acf0a20f993864f9fb491132ee9b.npz",
+    "parent_index": 9,
+    "physical": "e06f47a5ead3c9c23dd7ffb2bee8abc5a63885ae44e4521177cfdc40d8154d1c",
+    "release": "polar",
+    "theta_deg": 45.0
+  },
+  "stage": "received loaded parent",
+  "attempts": {
+    "from_loaded": {
+      "x": "1b99ab5e930e0a1f3450c717158b5694b56dc9c5c507c1b653cc4f00db66e5d2",
+      "extra": "6f4d7a19aaea5ce8f07891df10a444e2a4cf525706369859eabc2f6cd0bf4f55",
+      "state": "887338b855180e9ee2b087bcc09feabf37fca69dee7531186cc2004a20223c79.npz",
+      "gradient_inf": 4.311697904239262e-06,
+      "observed": {
+        "C_over_C0": 1.0000184335848097,
+        "amplitude_ratio": 1.000018433584812,
+        "bending_J": 2.038465944159869e-11,
+        "constraint_residual": 1.8643145419323184e-16,
+        "contact_J": 4.072490420259727e-12,
+        "drive_torque_Nm": null,
+        "extra_sha256": "6f4d7a19aaea5ce8f07891df10a444e2a4cf525706369859eabc2f6cd0bf4f55",
+        "finger_J": 0.0,
+        "finger_N": [
+          0.0001297234086853736,
+          0.00012695442958911355
+        ],
+        "finger_travel_mm": [
+          0.0,
+          0.0
+        ],
+        "fingers": [
+          {
+            "active_area_mm2": 0.020490958222609094,
+            "active_nodes": 2,
+            "center_travel_mm": 0.0,
+            "current_skin_body_mm": [
+              0.24990268658881773,
+              52.09312827276763,
+              0.2533221068374877
+            ],
+            "outward_center_force_N": 0.0001297234086853736,
+            "peak_material": {
+              "chart": "shoulder",
+              "q": 0.0041643952659271444,
+              "side": 1,
+              "u": 1.5667057113605347
+            },
+            "peak_overlap_mm": 4.876216169691361e-05,
+            "pressure_normal_force_N": 0.00012972447533997437
+          },
+          {
+            "active_area_mm2": 0.02521960728062493,
+            "active_nodes": 2,
+            "center_travel_mm": 0.0,
+            "current_skin_body_mm": [
+              -0.24989872036540292,
+              -52.09308815020479,
+              0.11391117435991399
+            ],
+            "outward_center_force_N": 0.00012695442958911355,
+            "peak_material": {
+              "chart": "shoulder",
+              "q": 0.0018712991071635238,
+              "side": 1,
+              "u": 4.708298364950328
+            },
+            "peak_overlap_mm": 2.886763032350359e-05,
+            "pressure_normal_force_N": 0.00012695736171321274
+          }
+        ],
+        "lower_yaw_correlation": 0.999999998987739,
+        "membrane_J": 1.993103956789836e-12,
+        "min_area_ratio": 0.9999999769368184,
+        "operator_identity": "0425a098ce951e2c3f9d08439850e849e9b1ded32d83e684bb8fcb0de6cbc41d",
+        "pose_rotation_rad": [
+          -0.001062458589398174,
+          -0.0005090235092359346,
+          -0.7802992582125656
+        ],
+        "pose_translation_mm": [
+          0.030219568467056215,
+          -0.0002956385682722706,
+          -0.21118681055395952
+        ],
+        "projected_C_mm": 8.977446513001922,
+        "projected_S_mm": -6.137266641727424e-07,
+        "projected_inf": 4.311697904239262e-06,
+        "projected_l2": 9.079118809070039e-06,
+        "proper_pose": true,
+        "quadrature_strain_extrema": {
+          "exterior_max": 1.3890104822326364e-07,
+          "exterior_min": -1.1350046096284967e-07,
+          "interior_max": 1.538569680248562e-07,
+          "interior_min": -1.4195705364450783e-07,
+          "middle_max": 3.856062635471403e-08,
+          "middle_min": -2.448557225361952e-08
+        },
+        "shell_J": 2.2377763398388525e-11,
+        "source_rule": "g5t512",
+        "total_potential_J": 2.645025381864825e-11,
+        "upper_pose_min_correlation": 0.9999999965040967,
+        "x_sha256": "1b99ab5e930e0a1f3450c717158b5694b56dc9c5c507c1b653cc4f00db66e5d2"
+      }
+    }
+  },
+  "complete": false,
+  "new_equilibria": 0,
+  "new_integrals": 0,
+  "raw_members": {
+    "release_parent_replay.json": {
+      "bytes": 1347,
+      "sha256": "59c23016349a94e6c212a2ff33f28a1b1901d38aa4cab571c96ca6361959f686"
+    },
+    "release_source/009-polar/progress.json": {
+      "bytes": 6941,
+      "sha256": "a479a653585cf2267218f76e8d4a83596aca606a003ff578ed1e340b0c7cabf4"
+    },
+    "release_source/009-polar/887338b855180e9ee2b087bcc09feabf37fca69dee7531186cc2004a20223c79.npz": {
+      "bytes": 30486,
+      "sha256": "887338b855180e9ee2b087bcc09feabf37fca69dee7531186cc2004a20223c79"
+    }
+  }
+}
