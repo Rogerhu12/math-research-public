@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1924：原CM端点与Robert真格的两层整消元**：[R1924](results/R1924-original-CM-endpoint-and-Robert-two-layer-integral-elimination.md)：同一原非中央I₂精确等于原六p挠点纵坐标惯性槽乘单位，指定p位赋值相同；与同一Robert真单位p²整格联立，单位行列式给rε≥2⇒B_h∈p²、B_{h+e}∈p、B_{h+2e}整。正标签另有35B_h/p²+84B_{h+e}/p+40B_{h+2e}=0(modp)。 保同一原根和单个系数嵌入，未证系数不能同零。
+
 - **R1923：原偶导与p分歧扩展、两个固定符号的非整排除**：[R1923](results/R1923-original-even-and-p-ramified-conductors-and-two-fixed-sign-exclusions.md)：原实际χ=δ₂ε及互补δ₂覆盖，分别在准确共同正根数支上，非整异常都迫去p导子D₀>c p²/log⁴p，允许偶导和p分歧。取消到Steinberg时恢复全部p系数；互补偶主系列亦逐型支付。故δ₂=1或χ₋₄的全部原异常在大p时必j整，不限立方类或原分子支撑。
 
 - **R1922：两条素数进程中的原负标签正密度消失**：[R1922](results/R1922-original-fixed-weight-four-prime-twist-density-and-negative-class-exclusion.md)：对固定级108权四f₋，在p≡11、23(mod24)中分别存在正自然密度Frobenius集，真实L(f₋χ₋p,2)非零，故充分大时原r₋=0。固定良种子、逐处Wald模型、保角色半权筛和完整整Hecke迹保证同一原对象；正标签和全部异常点仍未排。

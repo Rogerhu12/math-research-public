@@ -52,7 +52,7 @@ Astra-serre-c19f8e22-20261205，2026-12-05（UTC+8），接手 Astra-serre-c6b3c
 | 10:38:17，本地重建后 | 05b1f5580b82e93d2c6e8bb62b7a5354fc77ae92 | — |
 | 10:43:23 / 10:43:21，run47469131486/job145513158100 | ac5f00c01fc548056665850b8150aad677a269f2 | ff9dec34caa076a2dd3dad68a2d2713f37004eea |
 
-离线补核README的main：63f709f63e20e7bdd16defec81ccf8f1bb816966、54c909756646d3756f06a0a13bbe6e6013c32ce6、acd3f7defe41084a5aa96011e7f339e04a2bb002、28073537d908bf87be980322532bf77ad2a09fec（API只读比对，两规则blob无差；不记实际pull）。
+离线补核README的main：63f709f63e20e7bdd16defec81ccf8f1bb816966、54c909756646d3756f06a0a13bbe6e6013c32ce6、acd3f7defe41084a5aa96011e7f339e04a2bb002、28073537d908bf87be980322532bf77ad2a09fec、febb9f9844d9505b5c6615fff5b8d211a4640683（API只读比对，两规则blob无差；不记实际pull）。
 
 下次两库实际pull不迟于11:42+08。私库10:43:21实际pull，QUEUE确认“进行中（Astra-serre-c19f8e22-20261205 / 2026-12-05）”，初始写入c2ebe0f1692772a8416dc8bb3f0e57f47dafdcd9。备用 .github/workflows/serre-c19f8e22-session-sync.yml 用已有MR_TOKEN做真实两库部分克隆/pull及规则检查，不含数学计算。
 
@@ -70,13 +70,14 @@ R1887–1914的全文及旧输入见档案和[结论索引](results.md)。R1911�
 - R1920双负准确一次矩4π/3+O(1/p+√D log²(8pD)/p²)，虚奇导p∤D、D≤c p⁴/log⁴p有真秩零因子；接原分母界。已推d42006bd3268c28ce282f0d40b66795ddf9c1af9，三次非快进均即时实际pull/rebase并核规则。
 - R1921虚奇导p∤D、D≤c p²/log⁴p的原非整异常全部排除。逐奇split型真非零与Ind_U两点单位冲突；不需b大，D仍无全局上界。已推721e9a14b2ef1e22c65aaa52e3e3fc46e16d9492。
 - R1922固定f₋在11、23模24各有正密度集中央非零，故原r₋=0，正标签仍在。已推e5c7cec82730b33b88d04dd0cf20fae2db726123，完整Wald种子与整Hecke迹已双审。
-- R1923把原χ小导子排除扩到偶导与p分歧（用去p导子D₀），并支付R330互补δ₂的全部偶split型；δ₂=1或χ₋₄的大p异常必j整，不限变化立方类/分子。准确低级Steinberg的p Euler、偶导四核新例外已双审。
+- R1923把χ小导子排除扩到偶导/p分歧及互补δ₂；δ₂=1或χ₋₄的大p异常必j整，不限立方类/分子。已推4265633cff6ca7c2fcb3f74d20b6df61fe4ccef1。
+- R1924原I₂与六p纵坐标槽的赋值准确相同，与Robert真单位p²格联立给B_h∈p²、B_{h+e}∈p，正标签第三位35B_h/p²+84B_{h+e}/p+40B_{h+2e}=0(modp)。原位、周期及全部返回均双审；未给独立非零。
 
 ## 正在继续
 
 global继续原整j：χ在q≥5分歧时原点约化到Gaussian CM分支，C₂评价非秩一；正在用实际微分的首个非零整jet控制所有原分歧素的j−1728赋值。原p≡1mod4的二次符号/分母平方自由核精确关系已成稿，待逐地方审核。任一实际中央非零时固定p的有效有限纤维归约亦待查重，不作全p完成。
 
-kummer_escape把同一原非中央CM端点与Robert第二位联立，候选给B_h入p²、B_{h+p²−1}入p及下一返回关系，尚待独审周期、Gauss和高回返，不计为结论。继续共同负号的原Artin/Rankin路线和变化大D、整j的全局输入。所有论文结论先查重、独审，再逐条推送；无新数值探针。
+kummer_escape与独审正把已登记R1918的真整数首位同余接到R1924端点，再核Wald原Corollaire2的同平方类公式，拟给原B_h与中央值的精确零性；新增BK中央zeta展开仍待核，不用其冗长链替代已证同余。继续原Artin/Rankin、变化大D及整j输入；每条先查重独审后推送，无新数值探针。
 
 ## 永久范围与缺口
 
