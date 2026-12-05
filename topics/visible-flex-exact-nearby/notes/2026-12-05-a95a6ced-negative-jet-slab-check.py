@@ -2,7 +2,7 @@
 Use all output slabs, exact endpoint jumps and a scalar R400 continuation.
 The implementation is under review, so isolated rows are not a root result.
 """
-import argparse, ctypes, json, math
+import argparse, ctypes, hashlib, json, math
 from pathlib import Path
 import numpy as np
 from scipy.fft import irfft, next_fast_len
@@ -114,7 +114,9 @@ def run(args):
     fun.argtypes=[pd,pd,pd,ctypes.c_int,ctypes.c_int,ctypes.c_int,ctypes.c_double,pd,pd];fun.restype=ctypes.c_int
     work=next_fast_len(4*(M+8),real=True);G=irfft(F,n=work,norm='forward')
     state=np.stack([np.zeros_like(rho),-rho]).astype(complex);result=[]
+    entry=None
     for i in range(args.stop):
+        if i==args.start:entry=state.copy()
         data=cells[i];r=data[7:].reshape(4,d+1,2);m=(r[...,1]+r[...,0])/2;rerr=up(r[...,1]-r[...,0]+8*MACHINE*np.abs(m))
         if i:
             pol=gen.construct(state,G,i*h,h,p,gen.CDEFAULT,M)
@@ -122,11 +124,13 @@ def run(args):
         else:
             pol=np.zeros((p+1,2,M+1),dtype=complex);pol[0]=state;end=state
         if i>=args.start and (i-args.start)%args.stride==0:
+            if not np.isfinite(pol).all() or np.any(pol[:,0].real!=0) or np.any(pol[:,1].imag!=0):raise ValueError("invalid reflection or coefficient")
             E,H,delta=point_majorants(pol,end,F,fe,re,i,cells[i],m,rerr,rt,N,p,h,fun)
             result.append(np.concatenate([[i],data[:7],E.ravel(),H.ravel(),delta.ravel()]))
             if len(result)==1 or (len(result)%128==0):print(json.dumps({'checked':i,'physicalResidual':E.astype(float).tolist(),'physicalJets':H.astype(float).tolist()}),flush=True)
         state=end
-    np.savez_compressed(args.output,rows=np.array(result),header=np.array([M,J,N,d,h,rt,*re,*fe]))
+    np.savez_compressed(args.output,rows=np.array(result),header=np.array([M,J,N,d,h,rt,*re,*fe]),entry=entry,exit=state,
+       inputSHA=np.array(hashlib.sha256(Path(args.input).read_bytes()).hexdigest()))
     if args.stop==J:np.savez_compressed(args.output+'.rim.npz',state=state,F=F,FE=fe)
 
 if __name__=='__main__':
