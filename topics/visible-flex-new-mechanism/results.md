@@ -12,6 +12,8 @@
 
 ## 新增结论
 
+- [Two finite curvature matrices and two ordered material shears](results/R939-full-finite-physical-curvature-matrices-and-two-ordered-material-shears-leave-an-interior-metric-obstruction-on-the-measured-wide-bridges.md) An actual finite step is accepted. Shifted independent grids locate curvature 5.33168 at phase .25 and the limiting material compression in the interior near normalized radius .90056.
+
 - [Four direct outer-section and material steps](results/R939-four-joint-changes-of-the-initial-and-moving-outer-sections-reduce-the-terminal-free-to-free-penetration-while-preserving-the-actual-two-hard-ports.md) The maximum measured curvature falls from 6.5463 to 5.3908 and the terminal negative free-to-free penetration from .10997 to .06445. Actual new sampled initial diameter is 2.94255.
 
 - [Convex horizontal sections globalize the inward curvature bound](results/R939-convex-horizontal-sections-turn-the-inward-principal-curvature-bound-into-global-rolling-balls-and-give-focal-reach-on-a-common-axis.md) For a two-pole sphere whose convex horizontal sections have a common axis, its reach equals the reciprocal of the largest absolute principal curvature. The inward-ball result also holds for moving sectional centers.
