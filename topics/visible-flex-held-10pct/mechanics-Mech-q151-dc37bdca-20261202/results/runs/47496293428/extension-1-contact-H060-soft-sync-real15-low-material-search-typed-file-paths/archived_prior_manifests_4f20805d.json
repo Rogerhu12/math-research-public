@@ -1,0 +1,8 @@
+{
+  "source_commit": "d91ecf037fac362021cbb8db801ed0a632780a05",
+  "retained_current_manifest": "results/runs/47496293428/extension-1-contact-H060-soft-sync-real15-low-material-search-typed-file-paths/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 4856,
+  "tracked_directory_before_bytes": 199850865,
+  "registry_sha256": "6db6377851e4b262f763ce9e40f560e34f05cdced3d6a6203e33cfa7ed439ded"
+}
