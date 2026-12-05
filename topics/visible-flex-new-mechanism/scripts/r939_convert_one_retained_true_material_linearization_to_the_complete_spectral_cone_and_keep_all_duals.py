@@ -108,7 +108,7 @@ def main():
             peak_index=peak,base_W=W,reference_G=G0,
             base_q=d['base_q'],base_angle=d['base_angle'],base_J=d['base_J'],
             base_material_coeff=d['base_material_coeff'])
-        summary['model']=dict(rows=A.shape[0],variables=nv,nnz=A.nnz,**meta)
+        summary['model']=dict(rows=A.shape[0],nnz=A.nnz,**meta)
         settings=clarabel.DefaultSettings()
         settings.verbose=False;settings.max_iter=cfg['max_iter']
         settings.time_limit=cfg['solver_seconds'];settings.tol_gap_abs=cfg['solver_tolerance']
