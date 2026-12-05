@@ -1,0 +1,28 @@
+{
+  "name": "contact-H080-fixed-sync-real-i10-from-original-192-to-first-return",
+  "script": "contact_H020_free_H080_fixed_sync_measured_archive_continuation_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H080_fixed_sync_27phase_own_first_return_4f20805d.json",
+    "--registration-sha256",
+    "667f3182d7040f37fd9d30531ec90f7f6ea4687f4d143278c320c1382c2e8f23",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H080_fixed_sync_192_real_chronological_archive_4f20805d.json",
+    "--resume-sha256",
+    "b8fbdd4ef2cdf868df42656904db3e542de755a08ef6c1572dc11f7427cdae35"
+  ]
+}
