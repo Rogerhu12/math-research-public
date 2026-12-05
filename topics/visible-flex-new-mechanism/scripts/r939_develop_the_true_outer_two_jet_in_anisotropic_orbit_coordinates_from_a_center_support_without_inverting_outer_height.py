@@ -4,6 +4,7 @@ A reader returns h, h_Z, h_ZZ, h_phi, h_Zphi and rho at center coordinates.
 The physical coordinates are w=z/R**lam and beta=arg(X_x+iX_y).
 """
 import numpy as np
+from scipy.optimize import least_squares
 from scipy.spatial import cKDTree
 
 def fields(reader,z,phi,r,lam):
@@ -63,11 +64,11 @@ class Orbit:
         f=fields(reader,self.z,self.u,r,lam)
         self.prices=[float(f['det'].min()),float(f['support'].min())]
         self.tree=cKDTree(np.c_[f['w'],np.cos(f['beta']),np.sin(f['beta'])])
-    def evaluate(self,w,beta):
+    def evaluate(self,w,beta,return_nodes=False):
         w=np.asarray(w).ravel();beta=np.asarray(beta).ravel()
         _,j=self.tree.query(np.c_[w,np.cos(beta),np.sin(beta)])
         z=self.z[j].copy();u=self.u[j].copy();ids=np.arange(len(w))
-        W=np.empty((6,len(w),3));maxres=0.;mindet=np.inf;minflow=np.inf;maxmixed=0.
+        W=np.empty((6,len(w),3));maxres=0.;mindet=np.inf;minflow=np.inf;maxmixed=0.;recovered=0
         def residual(f,ii):return np.c_[f['w']-w[ii],circular(f['beta']-beta[ii])]
         for it in range(45):
             if not len(ids):break
@@ -96,6 +97,27 @@ class Orbit:
                 g=fields(self.reader,zz,uu,self.r,self.lam)
                 ok=np.max(abs(residual(g,ii)),axis=1)<err[todo]
                 z[ii[ok]]=zz[ok];u[ii[ok]]=uu[ok];accepted[todo[ok]]=True
-            if not accepted.all():raise ArithmeticError(f'No decreasing orbit step, residual {float(err[~accepted].max()):.8g}')
+            if not accepted.all():
+                for slot in np.flatnonzero(~accepted):
+                    ii=ids[slot];target=ii
+                    def fun(x):
+                        one=fields(self.reader,np.array([x[0]]),np.array([x[1]]),self.r,self.lam)
+                        return np.array([one['w'][0]-w[target],circular(one['beta'][0]-beta[target])])
+                    start=np.array([z[ii],u[ii]])
+                    candidates=[start]
+                    _,near=self.tree.query([w[ii],np.cos(beta[ii]),np.sin(beta[ii])],k=5)
+                    for j0 in np.atleast_1d(near):
+                        candidates.append(np.array([self.z[j0],start[1]+circular(self.u[j0]-start[1])]))
+                    winner=None
+                    for cand in candidates:
+                        rec=least_squares(fun,cand,jac='3-point',bounds=([self.lower,start[1]-.65],[self.upper,start[1]+.65]),xtol=2e-14,ftol=2e-14,gtol=2e-14,max_nfev=65)
+                        rerr=np.max(abs(fun(rec.x)))
+                        if winner is None or rerr<winner[0]:winner=(rerr,rec.x.copy())
+                        if rerr<5.e-11:break
+                    if winner[0]>=min(8.e-11,.999*err[slot]):
+                        raise ArithmeticError('Unresolved orbit; index, target w/bearing, center height/normal angle, least residual: '+str([int(ii),float(w[ii]),float(beta[ii]),float(winner[1][0]),float(winner[1][1]),float(winner[0])]))
+                    z[ii],u[ii]=winner[1];recovered+=1
         if len(ids):raise ArithmeticError('Orbit inverse exceeded its iteration limit')
-        return W,dict(maximum_inverse_residual=maxres,minimum_read_jacobian=mindet,minimum_positive_flow_support=minflow,unaveraged_mixed_normal_product_error=maxmixed)
+        meta=dict(maximum_inverse_residual=maxres,minimum_read_jacobian=mindet,minimum_positive_flow_support=minflow,unaveraged_mixed_normal_product_error=maxmixed,trust_region_recoveries=recovered)
+        if return_nodes:return W,meta,z,u
+        return W,meta
