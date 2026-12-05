@@ -341,3 +341,8 @@ R82 后留下的费用现在有匹配答案：每个固定非零 $Z_i$ 是 $\tfr
 ### 原个别CM点已非挠，完整平均仍待
 
 R90裸Euler补篇排除未投影的n^{-r}方案越过ordinary首壳；fixed Gaussian非principal可逆逆算子不受该结论排除，继续核同一physical germ全位条件。
+
+
+### R92 后的固定全局接口
+
+现在原usual finite/无限在joint old-split t_p=0处，恰对应同一固定A=dY₂在全部p-power壳的非零简单极/全盘bounded整。真正要补的是跨p的global coefficient或同一minor限制；无需再重证局部Mellin/Hecke比较。joint或t=0的素数供给没有附送，wild损保留。

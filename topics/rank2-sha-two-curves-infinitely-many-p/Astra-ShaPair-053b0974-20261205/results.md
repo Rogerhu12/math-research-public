@@ -201,3 +201,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R91 补篇 — 保原分子的graph jet及外幂下界
 
 [完整证明](results/R91-supplement-the-actual-graph-jet-and-exterior-denominator.md)。固定B_H=[z^j](z^aK(z)^b), a+b≤H的共同分母log norm/[k:Q]≥½HlogH−O(H)，其全大minor生成的实际格指数≥¼H²logH−O(H²)。各惰p的首非整系数迫局部整组合z^a(K−P)^e具有三角leading entries，Cauchy–Binet保同一全球矩阵。不同p可选不同整组合，不冒充同一minor逐处最大；这不是K单列或全去权图的下界。
+
+
+## R92 — 原负母全部ordinary环带与固定逆的完整极除子
+
+[完整证明](results/R92-all-ordinary-annuli-and-the-full-pole-divisor-of-the-fixed-inverse.md)。old全split处真实p-Hecke给ν_j=a_{p^j}λ^j[λ^j]_*ν_0及M_j=a_{p^j}(1+T)^{jℓλ}M。joint且t_p=0时，原usual Sha∞恰同一fixed K物理Taylor有界，也恰全整；bounded⇒bad方向无需joint/t条件。一差微分无条件全盘整。原A=dY₂在整个ST盘亚纯：每个primitive p^k-root的留数恰原M′乘完整Hecke和，若有限则每层各点真为简单极且赋值v_pM′−(k−1)；若无限则全盘有界。保central clopen masses及全部old/λ，不交换无穷measure和。未给无穷成功p。

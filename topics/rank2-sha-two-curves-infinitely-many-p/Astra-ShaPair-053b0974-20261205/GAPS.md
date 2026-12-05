@@ -201,3 +201,8 @@ E-split处的实际symbol prefix max不能凭density或逐n heights压成exp(O(H
 ## R91 真graph外幂的对象范围
 
 ½HlogH和¼H²logH已经保留原b^-分子，但作用于graph所有幂/shift的固定评价格，不是单个K的prefix，也不是全去权后不同forcing的评价格。此无条件惰下界不能归因于ordinary Sha∞假设。
+
+
+## R92 全盘等价的准确量词
+
+固定K的ordinary有界性已与原usual infinite相连，positive finite时真极恰在每一p-power shell；这项跨全部annuli的条件确实保原M′，不同于一次差已无条件的全盘整性。正向全盘bounded目前要求old完全split、joint tame及t_p=0；逆向bounded⇒bad不需后两项。不能默认这些wild生成素数有正密度，更不能将局部等价算作新成功p。下一步针对同一原A的全局minor，而非把B列补进后无条件可消的pole rank当增益。
