@@ -2,7 +2,7 @@
   "schema": "q151-exact-git-completed-grip-replay-render-and-storage-metadata-v1",
   "owner_session": "Mech-q151-4f20805d-20261202",
   "source_commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
-  "scope": "Eight completed original native grip cycles and one previous run with identical cycle, states and trace payloads, five completed radial refinements with separate accepted field reports, superseded phase plot metadata with their CSV and all three PNG bodies retained, and five already-applied storage plans. Each original body can be recovered byte for byte from source_commit. No nodal records, figures, load CSVs, matrices, active progress states or currently published formal results are removed.",
+  "scope": "Nine completed native grip runs reached index 144. Eight terminal fields are the ones in the retained native endpoint table. The earlier H060 fixed/synchronous run 46978155586 shared the input archive of run 46979218720 and ended in its own distinct field. The cycle, states and trace input hashes identify the upstream payloads. The catalog also records five completed radial refinements with their accepted field reports, superseded phase plot metadata with each CSV and three PNG bodies retained, and five applied storage plans. Each archived body is recoverable from its original path in source_commit.",
   "retained_native_closure": {
     "path": "results/contact_16_native_endpoint_closure_received_4f20805d.json",
     "git_blob": "686ac59d67c87423f92d8e647bcf42a9cd998788",
@@ -121,17 +121,22 @@
       "actual_rows": 145,
       "actual_releases": 8,
       "retained_i144_x_sha256": "2c018d423196da0f6043e1c4ab2ba23dfcb61b107ac0ecaae61c18ef4b7bb58f",
-      "cycle_sha256": "64d4b2d1cb2893d0d8d3000e198fd179a905cf32aff714ac7aebad49d808e9fc",
-      "states_sha256": "96f00c5869db7bf93a49680b2e535c5cd81183de4754f481e07b5d93d1da1ed0",
-      "trace_sha256": "f3f09ad0e489384b5ef5a09d93732e9b9ab1520c5d300ca9ef4b7daf9885bf90",
-      "repeated_same_original_outputs": {
-        "run": "46979218720",
-        "matched_original_outputs": [
+      "actual_i144_x_sha256": "e7b11877c33f78a4ad52a1ace1d824db2ada3045890ef642179a8a362a1802f7",
+      "input_cycle_sha256": "64d4b2d1cb2893d0d8d3000e198fd179a905cf32aff714ac7aebad49d808e9fc",
+      "input_states_sha256": "96f00c5869db7bf93a49680b2e535c5cd81183de4754f481e07b5d93d1da1ed0",
+      "input_trace_sha256": "f3f09ad0e489384b5ef5a09d93732e9b9ab1520c5d300ca9ef4b7daf9885bf90",
+      "earlier_run_has_distinct_final_state": true,
+      "common_input_payloads": {
+        "other_run": "46979218720",
+        "matching_input_members": [
           "contact_run.json",
           "cycle.json",
           "states.npz",
           "trace.csv"
-        ]
+        ],
+        "initial_prefix_rows": 87,
+        "initial_prefix_final_x_sha256": "5a121f4d876ee95277f770baea446991fc52fe90776ba8fab8c6ddb090ad9ed3",
+        "later_run_accepted_i144_x_sha256": "2c018d423196da0f6043e1c4ab2ba23dfcb61b107ac0ecaae61c18ef4b7bb58f"
       }
     },
     {
@@ -145,9 +150,10 @@
       "actual_rows": 145,
       "actual_releases": 10,
       "retained_i144_x_sha256": "2c018d423196da0f6043e1c4ab2ba23dfcb61b107ac0ecaae61c18ef4b7bb58f",
-      "cycle_sha256": "64d4b2d1cb2893d0d8d3000e198fd179a905cf32aff714ac7aebad49d808e9fc",
-      "states_sha256": "96f00c5869db7bf93a49680b2e535c5cd81183de4754f481e07b5d93d1da1ed0",
-      "trace_sha256": "f3f09ad0e489384b5ef5a09d93732e9b9ab1520c5d300ca9ef4b7daf9885bf90"
+      "actual_i144_x_sha256": "2c018d423196da0f6043e1c4ab2ba23dfcb61b107ac0ecaae61c18ef4b7bb58f",
+      "input_cycle_sha256": "64d4b2d1cb2893d0d8d3000e198fd179a905cf32aff714ac7aebad49d808e9fc",
+      "input_states_sha256": "96f00c5869db7bf93a49680b2e535c5cd81183de4754f481e07b5d93d1da1ed0",
+      "input_trace_sha256": "f3f09ad0e489384b5ef5a09d93732e9b9ab1520c5d300ca9ef4b7daf9885bf90"
     },
     {
       "path": "results/runs/47024586442/extension-1-resume-contact-h020-fixed-free-L2/output/contact_resume.json",
@@ -160,9 +166,10 @@
       "actual_rows": 145,
       "actual_releases": 10,
       "retained_i144_x_sha256": "d8ba13c686d15e8c04a4945371123b2e3dfffb94cccca4662360552564a48bf2",
-      "cycle_sha256": "eb6dd5d4b3bec3e06e6fc5f32c12442e46827285d5ddc6eb66031041ef2495b3",
-      "states_sha256": "3309e31f9e99b86d33340f58c623c0694e52b91c8b745324eb32e4b030003464",
-      "trace_sha256": "9cea83b35ad8c0a3f2610aff658876af14d93e0212876d3a62751a472f5ce32e"
+      "actual_i144_x_sha256": "d8ba13c686d15e8c04a4945371123b2e3dfffb94cccca4662360552564a48bf2",
+      "input_cycle_sha256": "eb6dd5d4b3bec3e06e6fc5f32c12442e46827285d5ddc6eb66031041ef2495b3",
+      "input_states_sha256": "3309e31f9e99b86d33340f58c623c0694e52b91c8b745324eb32e4b030003464",
+      "input_trace_sha256": "9cea83b35ad8c0a3f2610aff658876af14d93e0212876d3a62751a472f5ce32e"
     },
     {
       "path": "results/runs/47044728558/extension-1-resume-contact-h020-compliant-free-L2/output/contact_resume.json",
@@ -175,9 +182,10 @@
       "actual_rows": 145,
       "actual_releases": 10,
       "retained_i144_x_sha256": "068c4ac2465bb3b99d1fdd89a285310531e8179fa772398f62acd7db8988cc2f",
-      "cycle_sha256": "b8d65bccfd93ffdfe3820161909e9b3d91e101444334b9444f0a285dc3de2c40",
-      "states_sha256": "901a099b55f6efb8cdc6a82299e8d2f5987c6dc8c4879263dd2903d98fa490e9",
-      "trace_sha256": "12ecece4edea1b58bee530b2f09fc9be9712b0d8ca56404827e7351ab0021750"
+      "actual_i144_x_sha256": "068c4ac2465bb3b99d1fdd89a285310531e8179fa772398f62acd7db8988cc2f",
+      "input_cycle_sha256": "b8d65bccfd93ffdfe3820161909e9b3d91e101444334b9444f0a285dc3de2c40",
+      "input_states_sha256": "901a099b55f6efb8cdc6a82299e8d2f5987c6dc8c4879263dd2903d98fa490e9",
+      "input_trace_sha256": "12ecece4edea1b58bee530b2f09fc9be9712b0d8ca56404827e7351ab0021750"
     },
     {
       "path": "results/runs/47050351115/extension-1-resume-contact-h020-compliant-sync-L2-releases/output/contact_resume.json",
@@ -190,9 +198,10 @@
       "actual_rows": 145,
       "actual_releases": 8,
       "retained_i144_x_sha256": "bf0eb7eacdbe7cfab8ce28a4a4d85a7cadaa27a3f50bb346559011e9669bb193",
-      "cycle_sha256": "25eb2e64b6b7c6752a710019993138fb4bda1aff24d8388407c4536d86cae90d",
-      "states_sha256": "f1ecc922f4bc67c209f3d10d05e165388c5bfa4b042129fb7987ec265e342904",
-      "trace_sha256": "2d1df4693988403c7affc5d505acca87b1f82cb07bdc2b14e086cc661dc988a3"
+      "actual_i144_x_sha256": "bf0eb7eacdbe7cfab8ce28a4a4d85a7cadaa27a3f50bb346559011e9669bb193",
+      "input_cycle_sha256": "25eb2e64b6b7c6752a710019993138fb4bda1aff24d8388407c4536d86cae90d",
+      "input_states_sha256": "f1ecc922f4bc67c209f3d10d05e165388c5bfa4b042129fb7987ec265e342904",
+      "input_trace_sha256": "2d1df4693988403c7affc5d505acca87b1f82cb07bdc2b14e086cc661dc988a3"
     },
     {
       "path": "results/runs/47078461543/extension-1-resume-contact-h040-fixed-free-L2-from-130/output/contact_resume.json",
@@ -205,9 +214,10 @@
       "actual_rows": 145,
       "actual_releases": 10,
       "retained_i144_x_sha256": "27295abcc5cef8d42ba308c5611d54b95ca9f7dfd50f0bb2ed05b344ffd32032",
-      "cycle_sha256": "9a483c0b70d2f76af719834926f3c1811e0bae357316193e18dcdc8fa2c670ac",
-      "states_sha256": "81528b6437d49f51e8ec525769afa5f9a1c4a6b51d5a2d10e981be72bfe03f37",
-      "trace_sha256": "d0ad08b9a026f4923e1a89d769eb38c036756174c87563ec3f5bc1b9193b40d7"
+      "actual_i144_x_sha256": "27295abcc5cef8d42ba308c5611d54b95ca9f7dfd50f0bb2ed05b344ffd32032",
+      "input_cycle_sha256": "9a483c0b70d2f76af719834926f3c1811e0bae357316193e18dcdc8fa2c670ac",
+      "input_states_sha256": "81528b6437d49f51e8ec525769afa5f9a1c4a6b51d5a2d10e981be72bfe03f37",
+      "input_trace_sha256": "d0ad08b9a026f4923e1a89d769eb38c036756174c87563ec3f5bc1b9193b40d7"
     },
     {
       "path": "results/runs/47094511658/extension-1-contact-h040-fixed-sync-L2-actual90-resume/output/contact_resume.json",
@@ -220,9 +230,10 @@
       "actual_rows": 145,
       "actual_releases": 8,
       "retained_i144_x_sha256": "839452f905352b28d0ee60ae4c9f66a9dfe4b868dc2677f97a413f59ed5d5e50",
-      "cycle_sha256": "9ded4a07ee1c6ad0f4913f5f1ff6bac90b65e276500e0d795eb750cfeaec516f",
-      "states_sha256": "fb62c6c493d4674ccf11f4344fc26ee3b7a2867d199ca483b6d58135f27c0616",
-      "trace_sha256": "1162857ae3ec8c1cefcf8f70f25e00a345460b40cf9568e23bd17a4b1d11567b"
+      "actual_i144_x_sha256": "839452f905352b28d0ee60ae4c9f66a9dfe4b868dc2677f97a413f59ed5d5e50",
+      "input_cycle_sha256": "9ded4a07ee1c6ad0f4913f5f1ff6bac90b65e276500e0d795eb750cfeaec516f",
+      "input_states_sha256": "fb62c6c493d4674ccf11f4344fc26ee3b7a2867d199ca483b6d58135f27c0616",
+      "input_trace_sha256": "1162857ae3ec8c1cefcf8f70f25e00a345460b40cf9568e23bd17a4b1d11567b"
     },
     {
       "path": "results/runs/47098040898/extension-1-contact-h020-fixed-sync-from130-signed-ancestor/output/contact_resume.json",
@@ -235,9 +246,10 @@
       "actual_rows": 145,
       "actual_releases": 10,
       "retained_i144_x_sha256": "77aaab5192c603ca5b3aafddde27e6d526c137daa434856ed4388943ed609a06",
-      "cycle_sha256": "70e404d192e459b47da53704f62f94b8856700ff16e762d747e6381a81a79a96",
-      "states_sha256": "d60bbcf94e4deecbc913fdd3228dfb1a91bb81a3f986a6c4bae81aebe09ad30c",
-      "trace_sha256": "2cbe23e811ea4b0d91328d7722fc11c9fcc1e64f25a022346cf8d1b4adcbf75c"
+      "actual_i144_x_sha256": "77aaab5192c603ca5b3aafddde27e6d526c137daa434856ed4388943ed609a06",
+      "input_cycle_sha256": "70e404d192e459b47da53704f62f94b8856700ff16e762d747e6381a81a79a96",
+      "input_states_sha256": "d60bbcf94e4deecbc913fdd3228dfb1a91bb81a3f986a6c4bae81aebe09ad30c",
+      "input_trace_sha256": "2cbe23e811ea4b0d91328d7722fc11c9fcc1e64f25a022346cf8d1b4adcbf75c"
     },
     {
       "path": "results/runs/47149935428/extension-1-contact-h080-fixed-sync-L2-actual88-resume/output/contact_resume.json",
@@ -250,9 +262,10 @@
       "actual_rows": 145,
       "actual_releases": 10,
       "retained_i144_x_sha256": "eeab60cf3aa5ca132919a5faa5b55781892c6abdaa8e600a1f026ca3beadcbaa",
-      "cycle_sha256": "4ecd56c725b8c3f01bb65ebdb67137a5ea57d6dc8f66f778fcec71bfc2fcde9f",
-      "states_sha256": "c9f555659389baadf6303c0598739e26fbae5b456090f90f3edd7a29ba668d96",
-      "trace_sha256": "03f0ab0560f183ecfa9fc2ecb5f2341ff2fb54c3c52411cfaea0cf01ed8944b8"
+      "actual_i144_x_sha256": "eeab60cf3aa5ca132919a5faa5b55781892c6abdaa8e600a1f026ca3beadcbaa",
+      "input_cycle_sha256": "4ecd56c725b8c3f01bb65ebdb67137a5ea57d6dc8f66f778fcec71bfc2fcde9f",
+      "input_states_sha256": "c9f555659389baadf6303c0598739e26fbae5b456090f90f3edd7a29ba668d96",
+      "input_trace_sha256": "03f0ab0560f183ecfa9fc2ecb5f2341ff2fb54c3c52411cfaea0cf01ed8944b8"
     },
     {
       "path": "results/runs/47280244657/extension-1-D150-actual-canonical-F5-phase-history-step5/output/phase_history_figures/figures.json",
