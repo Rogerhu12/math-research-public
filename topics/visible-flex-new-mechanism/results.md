@@ -279,3 +279,5 @@
 - [Fifty-nine true coupled updates on five moving surfaces leave curvature, contact and common-metric defects](notes/2026-12-05-47487008488-fifty-nine-physical-and-material-updates-on-five-complete-moving-polar-spheres-leave-two-sided-contact-and-common-metric-errors.md).
 
 - [Horizontal level inclination, signed planar curvature and the complete admissible radial curvature interval on nonconvex sections.](results/R939-the-inclination-and-planar-curvature-of-every-horizontal-section-give-the-complete-admissible-interval-for-the-next-normal-turn.md)
+
+- [Five complete bounded-turn worlds close both true rims and reduce the sampled curvature and ball defects at all four positive times.](notes/2026-12-05-47488122658-bounded-physical-turns-close-all-five-moving-rims-and-substantially-reduce-four-curvature-and-rolling-ball-defects.md)
