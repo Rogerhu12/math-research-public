@@ -1,72 +1,72 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 183: continue the actual H060 fixed/synchronous and compliant/free natural-A histories through the first 360-degree outgoing and return cycle; refine the actual H020 compliant/free outgoing295 field from K28 to K32 while retaining its original physical controls, source material and phase fields.",
+  "purpose": "Extension 184: double only the contact penalty at the own measured H020 soft/synchronous65 and H040 fixed/synchronous return105 endpoints while retaining original pad-weight bytes and physical controls; continue H010 actual outgoing160 iteration65. Receive the complete H040 free-phase cycle, H020 fine pad result, and successful real rule-refresh attempt9.",
   "jobs": [
     {
-      "name": "contact-H060-fixed-sync632-from-real-i2-first-return144",
-      "script": "contact_H060_small_history_from_actual_prefix_4f20805d.py",
+      "name": "contact-H020-soft-sync-out65-634-fine-pads-penalty128-to256-exact-weights",
+      "script": "contact_measured_synchronous_pad_penalty_exact_weights_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H060_fixed_sync_632_from_actual_47464909476_through_return_4f20805d.json",
-        "--plan-sha256",
-        "1fc4a825198b942e42d771386b95243ff2059f0508fff5e32d15f8737d50a589",
+        "--registration",
+        "{task}/parameters/contact_H020_soft_sync_out65_fine_pad_two_spring_penalty256_exact_weights_4f20805d.json",
+        "--registration-sha256",
+        "e833a404a4a623a9a8a9b75aa566b8e4de65ca6d050d5626e5ce76efa4475121",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--tile-rings",
-        "4",
         "--kernel-cache-mib",
         "14000",
+        "--tile-rings",
+        "4",
         "--minutes",
         "270"
       ]
     },
     {
-      "name": "contact-H060-soft-free635-from-real-i0-first-return144",
-      "script": "contact_H060_small_history_from_actual_prefix_4f20805d.py",
+      "name": "contact-H040-fixed-sync-return105-632-penalty256-original-weight-capture",
+      "script": "contact_measured_synchronous_pad_penalty_exact_weights_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H060_soft_free_635_from_actual_47455070554_through_return_4f20805d.json",
-        "--plan-sha256",
-        "0dba75e8115ffffc2cfe87b8a2afd02d701901e052afa483e4cd99353169589e",
+        "--registration",
+        "{task}/parameters/contact_H040_fixed_sync_return105_actual632_penalty256_exact_weights_4f20805d.json",
+        "--registration-sha256",
+        "92d2d7459aaa26aff8621d767e47838b31f70050d57806c59a0a5ea7b16d5d69",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--tile-rings",
-        "4",
         "--kernel-cache-mib",
         "14000",
+        "--tile-rings",
+        "4",
         "--minutes",
         "270"
       ]
     },
     {
+      "name": "H010-out160-actual-iteration65-mapped-current-source",
+      "script": "amplitude_H010_actual_phase_history_from_mapped_checkpoint_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H020_out295_K28_K32_phase_fine_pads_4f20805d.json",
-        "--plan-sha256",
-        "110375f6dc3d8d00a77898318b091038d132534f1c4c4e6312bdb1f6a224e881",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--plan",
+        "parameters/H010_actual_out160_iteration65_mapped_current_source_4f20805d.json",
+        "--plan-sha",
+        "52fe683fb9e1b83c7cbb7efda2d9ac6679eafeb3ae589b6d7cd6784c662eb584",
         "--minutes",
         "270",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4"
-      ],
-      "name": "contact-H020-soft-free-out295-actual-K28-to-K32-phase-fine-1655",
-      "script": "contact_H020_out295_K28_K32_phase_fine_pads_4f20805d.py"
+        "--max-steps",
+        "65",
+        "--resume",
+        "47462810417/1/H010-own-45-degree-zero-face-actual-outgoing-and-return-history/15916663798/8f14b2c3c0c84b38cb63459a48ef5b200015d2ec1a77bd16fd993bcfc39f5b15"
+      ]
     }
   ]
 }

@@ -1,0 +1,144 @@
+{
+  "frame_plan": "parameters/contact_H020_soft_sync_out65_actual634_finer_pads_4f20805d.json",
+  "frame_plan_sha256": "e6b9a11125c42354822c8679ed12421a724c3065af5e315f3ee35d8faae1b57a",
+  "parent": {
+    "run": "47470335805",
+    "case": "contact-H020-soft-sync-out65-actual634-finer-fingers",
+    "source_sha": "cf20993a0c4bc9bd6092518dbaf9891ddb92bcad",
+    "job_id": 145517160851,
+    "receipt_path": "results/runs/47470335805/extension-1-contact-H020-soft-sync-out65-actual634-finer-fingers/run.json",
+    "receipt_sha256": "44cf8acc24acef59def05ced609031672817061ec9e320bfdd888aa0b9fc3d5b",
+    "artifact_id": 15914013833,
+    "zip_bytes": 66170,
+    "zip_sha256": "b28dd99d5a80ba343a2456b32c25707f5fa721a6d59449b6e05cd5236d3390ab",
+    "producer_solver_step": "success",
+    "script_sha256": "a4107e15e07f5f19d60c7f49cb31104b77cdb347a45f680541229e291474dce5",
+    "args": [
+      "--plan",
+      "{task}/parameters/contact_H020_soft_sync_out65_actual634_finer_pads_4f20805d.json",
+      "--plan-sha256",
+      "e6b9a11125c42354822c8679ed12421a724c3065af5e315f3ee35d8faae1b57a",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--kernel-cache-mib",
+      "14000",
+      "--tile-rings",
+      "4",
+      "--minutes",
+      "270"
+    ]
+  },
+  "members": {
+    "fingertip_summary.json": "acf61cbb70591c97f1f7e90eaaec8e3c0f253264be64fa2fe203ffa874480cab",
+    "field/terminal.json": "ce30fe1cccff2807bc3e41ad9dc1406df954aa0b20b3f40655c4e665d671f489",
+    "field/progress.json": "4007b4a88a0801735f1c3f7c244c0cff70dec56b3aebdd09a4c1a2c4bbfee75e",
+    "field/spectrum.json": "cff902c4e32c40d2364a965bfd4eb3dc569376f8f94ef74896949721bef79441",
+    "field/states/5c75953059ed8c8d28b178ff547215e33012ba853cffeb81792cf42ecb3890ab.npz": "5c75953059ed8c8d28b178ff547215e33012ba853cffeb81792cf42ecb3890ab",
+    "field/reference_arrays/shell_gradient.npz": "f58734c49ac7ffe9d74776a161419a2a9b7d892fd3ed64d6559816f4fb40adc0",
+    "field/reference_arrays/contact_gradient.npz": "41f00f8212b0c034586b92b6ba3727277790dae2260fc1b1ced2b04517df325f",
+    "field/reference_arrays/contact_travel_gradient.npz": "54051fbaa451bb13564ff9507e0289d6039fc56a8110604d1b4e0423dc804963",
+    "field/reference_arrays/spring_gradient.npz": "b6c08ea21f6c7c3f0dab7ce3827144e3c6294c3546ecd44cc97203f0db00194f",
+    "field/reference_arrays/projected_total.npz": "60700ae4085df895688f33c33235dd4415f7286fdff8464150b13e8dd053d4f4"
+  },
+  "penalty_N_per_mm3": [
+    128,
+    256
+  ],
+  "physical_geometry": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "old_weights": [
+    "36d321c3367284d82f5822553a36cc262f854387769367640258d0d0eb798c23",
+    "f958c80d1ea1a4283b9133627d09b7ce121bc956ea1fd61cd986131560fbe106",
+    "149b3d6fd5ca3447c4c5667177b614a3bf0f985b208f61181abf7137db265ccd",
+    "02b5b68de6ff5c534d5d6c106c85aab5b266015e23af045dad15c7cf8ec51344",
+    "77dc18d19640d2a06aa21e387924dc9a703ab1d672c7d6c5c38ef5e7e285b139",
+    "379626dc0c89e54c6d3dce62ab1fee9e909e135d77a717696d85dfa6c9948bfb",
+    "3a472f67658340c210b106b7719ffea0a5eaf183b265259602a4ce1935881f5f",
+    "f958c80d1ea1a4283b9133627d09b7ce121bc956ea1fd61cd986131560fbe106",
+    "149b3d6fd5ca3447c4c5667177b614a3bf0f985b208f61181abf7137db265ccd",
+    "02b5b68de6ff5c534d5d6c106c85aab5b266015e23af045dad15c7cf8ec51344",
+    "77dc18d19640d2a06aa21e387924dc9a703ab1d672c7d6c5c38ef5e7e285b139",
+    "379626dc0c89e54c6d3dce62ab1fee9e909e135d77a717696d85dfa6c9948bfb",
+    "3a472f67658340c210b106b7719ffea0a5eaf183b265259602a4ce1935881f5f"
+  ],
+  "fine_weights": [
+    "36d321c3367284d82f5822553a36cc262f854387769367640258d0d0eb798c23",
+    "d3b9eaf30417befcf6904b53126f5eea175f8d7bdf5983d20399f7c2400f7c54",
+    "371a186a278bc63b58066bba0e4aeda121ca592ab178470c769a4f471984dd8c",
+    "242f3ec0c6a9d0c69ccc3603b4ad0d7616b5abd66a4505e7e06ac12d93a997f5",
+    "21f739db034456bffceb8e2b20b97017ab8d0669e55a3e15cf41af7caf9cbe34",
+    "bc7d086a093c91631a0071c9b067178ebe500a9368577e07ce139f531caae016",
+    "51ca846ef37439c465c33b4356af9b6aa9b96a64f0f8f544abb3c6a8410eb928",
+    "d2d1b40278ce5a33e4e4326e963199958a2ec13919d8be3e0d210fa10f1ce434",
+    "02c426f150a746f35b113eb734b0ae4aa666f1428a653f1fc2fa76fbfe097005",
+    "e90604818c7ad6a2f3c0143e62163609668f6166e9e6c1442ce2177f07ff2e40",
+    "b0e7906ffa001d5a5f067a296562c14662dad39c14c26050c48d2fc456c5df95",
+    "e8d724c375a9b98faa8c8fcde3c1889049520ccb80680a0656716fb7457b4eaa",
+    "0335e656cdb7735e7156773696db03f500b5dc81442e607a6a93134024f6e019",
+    "d3b9eaf30417befcf6904b53126f5eea175f8d7bdf5983d20399f7c2400f7c54",
+    "371a186a278bc63b58066bba0e4aeda121ca592ab178470c769a4f471984dd8c",
+    "242f3ec0c6a9d0c69ccc3603b4ad0d7616b5abd66a4505e7e06ac12d93a997f5",
+    "21f739db034456bffceb8e2b20b97017ab8d0669e55a3e15cf41af7caf9cbe34",
+    "bc7d086a093c91631a0071c9b067178ebe500a9368577e07ce139f531caae016",
+    "51ca846ef37439c465c33b4356af9b6aa9b96a64f0f8f544abb3c6a8410eb928",
+    "d2d1b40278ce5a33e4e4326e963199958a2ec13919d8be3e0d210fa10f1ce434",
+    "02c426f150a746f35b113eb734b0ae4aa666f1428a653f1fc2fa76fbfe097005",
+    "e90604818c7ad6a2f3c0143e62163609668f6166e9e6c1442ce2177f07ff2e40",
+    "b0e7906ffa001d5a5f067a296562c14662dad39c14c26050c48d2fc456c5df95",
+    "e8d724c375a9b98faa8c8fcde3c1889049520ccb80680a0656716fb7457b4eaa",
+    "0335e656cdb7735e7156773696db03f500b5dc81442e607a6a93134024f6e019"
+  ],
+  "numeric_profile_sha256": "28dc9922c074390cc8058a9cabb3735f0bacf7383d1d08bb6ddb478da4ba14b6",
+  "terminal_x": "e8a60c0f8c1430971be8fccfd60cd7684cb124498ab7b7768290525e87e9096f",
+  "terminal_d": "9eca4a172f505dc3cb7b022a2506af4e4e5746400168bd1622468482f66bf59d",
+  "shell_gradient": "027faaa082d75d4a4e150e8f57a29f1e3fd1956817ef51e22bc580eef26e6d12",
+  "doubled_probe": {
+    "x": "e8a60c0f8c1430971be8fccfd60cd7684cb124498ab7b7768290525e87e9096f",
+    "d": "9eca4a172f505dc3cb7b022a2506af4e4e5746400168bd1622468482f66bf59d",
+    "penalty": 256,
+    "projected_inf": 3.006053048616723,
+    "complete_projected_sha256": "c117cff32af1969b01beae5706075286e48cf2cc51ea4bde47c0cd330e7912d3",
+    "opening_forces_N": [
+      0.7607470174014386,
+      0.7607470174013912
+    ],
+    "contact_J": 0.000005111401490411311,
+    "total_torque_Nm": 0.013620620567692676,
+    "upper_torque_Nm": 0.011534457387914535,
+    "lower_torque_Nm": 0.0020861631797781414
+  },
+  "geometry_checks": {
+    "H0": "7b1f3cffbce4717a2a9d77ed7a2132f34d6c61f7e165c36a3d0cad69a2d6b9e5",
+    "A_sync": "dfc81819ff392796f4e3ce9e9a28ff94c9298407deaddc0b939dcf309792018e",
+    "W_sync": "0d7b9985a8b7a0c42e9a8b6e4b3feb2cdb4c577c3b4c8e59b4597bdc8d9576d1"
+  },
+  "fixture": "H020-compliant-sync",
+  "own_centers_sha256": "c8f92a0969a7e004107510bb964b3943068d207fd9f63cb8e59b5c4ef831b4f9",
+  "source_profile_witness": [
+    {
+      "path": "results/runs/47449425507/extension-1-contact-H080-fixed-free-out50-fine-pads-actual633-current-Newton/output/numeric_profiles/native.json",
+      "sha256": "a6fdd722f5eca5bb5c53bb3c8e1af43a2ff47e7c68298f8f56d4494fe526680c",
+      "matches": true
+    },
+    {
+      "path": "results/runs/47449425507/extension-1-contact-H080-fixed-free-out50-fine-pads-actual633-current-Newton/output/numeric_profiles/source_avx2.json",
+      "sha256": "1e10c672f9cfbe6866b6f0b0822fc8e2a51304211c428cd1246aa7ea5b0ad134",
+      "matches": false
+    }
+  ],
+  "quadrature_transfer_sha256": "010bc1f18499f2a1a3d5c0ef8f97fcc111d55abe1a99f1b9650879bcce374dee",
+  "implementations": {
+    "contact_original_synchronous_pad_quadrature_4f20805d.py": "010bc1f18499f2a1a3d5c0ef8f97fcc111d55abe1a99f1b9650879bcce374dee",
+    "contact_measured_synchronous_pad_penalty_exact_weights_4f20805d.py": "753cf0d6cf23683f01a883bea6b09695e7a262974ebe62fd4a078289f1a77197",
+    "contact_H020_soft_sync_out65_actual634_finer_pads_4f20805d.py": "a4107e15e07f5f19d60c7f49cb31104b77cdb347a45f680541229e291474dce5"
+  },
+  "eligibility": "Retain the 38 original quadrature hashes. A native AVX512 worker previously reproduced the registered band hashes. When an immutable archive of the identical weight arrays is supplied, another worker may load them only at identical material q/u/side, shape and support. Each receiving case reconstructs its own two sphere centers, seven displacement controls and all contact and shell forces. A worker without an exact weight source exits before the physical calculation."
+}

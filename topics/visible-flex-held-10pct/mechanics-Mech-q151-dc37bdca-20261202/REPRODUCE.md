@@ -946,32 +946,18 @@ node scripts/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805
 
 完整命令、参数和SHA-256逐字保存在[第177至180批复现原文](REPRODUCE_177_180_4f20805d.md)，含0.2/0.6 mm受持实场、30°三截面、0.4 mm软指同步115°、首5°材料方向、90°连接井和0.8 mm真实4096角积分续算。归档原段4952字节，SHA-256 `6ca149fe43f5e3b4b4ac43388775ea1950a94fd1d84b4b868c082bd8858822ed`；原文来源提交 `f4a734b607c69ccba0adc0adbb9c34388d64ee95`。既有结果不重算，未收敛状态的限制保持不变。
 
-### 0.2 mm与0.8 mm实际自由返程的只读接收
+### 第181至183批原件与实际续算复现
 
-从本工程目录运行 `node scripts/receive_H020_H080_actual_return_progress_157_4f20805d.mjs`，重建 `results/source_receipts/H020_H080_actual_return_progress_157_4f20805d.json`，SHA-256应为 `9cc79713860ee485a8f40f17a7f16e0a7fa87044be32116d092a28b28425855f`。接收程序逐项核对原CSV、末个驻点、下一控制的实际进度、梯度及迭代矩阵元数据、执行入口和完整物理历程；不重新求解任何已接受的点。根端已用原14份小文件重建为完全相同的10599字节结果。
+完整命令、参数和原源核对保存在[第181至183批复现原文](REPRODUCE_181_183_4f20805d.md)。原文由提交 `fb7df239e5a22ff13802b7d1d88d153175c04cf3` 逐字移入，正文SHA-256 `b76ad8adde4ee55cbf79801b6a3f68681b22ea9564cd8d2e93c30c7697d1a8b7`；既有结果与所有未收敛标记保留。
 
-续算分别从0.2 mm返155°第3步、0.8 mm返165°第2步出发，精确命令和全部原工件在 `parameters/H020_actual_return155_mapped_current_source_4f20805d_job.json` 与 `parameters/H080_actual_return165_mapped_current_source_4f20805d_job.json`。原完整run.json分别169393/146811字节，只登记其Git对象与大小；Actions读取完整原件核对Git对象后另记SHA-256。实际原位形、真源梯度、数值逆矩阵和已完成父链各自复用。原物理程序、方位步长、驻值和相邻2%门不变；同厚度已有去程只给尚未启动的返程控制提供候选，仍逐点通过原模型检查。
+### 0.4 mm自由方位完整往返与0.1 mm实断点的接收
 
-### D150五个实际半幅断点的只读接收
+从本工程目录运行 `node scripts/receive_H040_actual_step5_complete_return_to_zero_4f20805d.mjs`，重建JSON与324行比较CSV，SHA-256分别为 `09fd0f1cb3667c5bfab933499831bed6e73deb0dc76a82fd4c85181d628df4e8`、`fa05bfa18572481983c9904bda279a671bdc045e925b942a79806f233d955943`。它逐字核旧43行前缀、逐点核31份原G3/G5字段及前驱，再计算去返同控差和5°网格梯形功；不重新积分。原266347字节清单以Git对象 `cada54ce9ae4ec0471ff3927e6b250b1896aaff3`核对，根端仅读该大清单的元数据。
 
-从本工程目录执行 `node scripts/receive_D150_five_mapped_half_fields_4f20805d.mjs .`，输出与 `results/source_receipts/D150_five_mapped_half_fields_iteration_69_70_4f20805d.json` 相同的5720字节JSON，SHA-256为 `fe753177f240c65908a92a28f428f0950a3f92a01161576f3deeff2b8296b9b9`。原运行47459571142的20725字节清单与13份小结果逐SHA核对；每个场独立保留其真实位形、六组几何导数、源梯度、数值逆和原源积分数组的摘要。五场均未驻定，不生成新的收敛能量曲线。
+运行 `node scripts/receive_H010_outgoing160_iteration65_4f20805d.mjs`，从七份原小文件重建7806字节收据，SHA-256 `fbfa63eaf3a7aef4e97a44b794f3177982e45d3781dc8c52919d0529a22abdfe`。160°原65步位形、G3/G5真梯度和数值逆各留摘要；完整命令见 `parameters/H010_actual_out160_iteration65_mapped_current_source_4f20805d_job.json`。新脚本绑定原H010零幅事件，已有0°至155°节点直接恢复。
 
-唯一续算命令见 `parameters/D150_five_actual_half_fields_current_source_search_4f20805d_job.json`，输入SHA-256 `e33ee8ed48bc3adf5e9d1433703b31d7009a45994dbf24e1f1baaa8f865bd26f`。从69/70/70/70/70步接着原D150、0.6 mm、五方位固定半幅松弛；当前真源Hessian乘向量至多三次只选择搜索方向，原标量拒步筛选、Armijo、真实G3/G5驻值及相邻2%响应门继续适用。完整数组仅保留在已登记工件中，不重复提交。
+### 两个同步握持实点的罚参数加密
 
-### 0.8 mm软指同步45°的已完成松腰与实际松极断点
+0.2 mm软指同步去65°的粗细指垫结果直接来自运行47470335805。正式小结果 `results/contact_H020_soft_sync_out65_actual634_finer_fingers_reception_4f20805d.json` SHA-256 `a3d98819bdf9b03b2a41175123233c3abdc751d1d01b78e68234c4a02d37bfb4`逐字段对应原summary、terminal、progress、spectrum及4852字节清单。
 
-原释放脚本 `scripts/contact_H080_soft_sync45_release_actual634_4f20805d.py`、物理参数 `parameters/contact_H080_soft_sync45_from_actual634_two_releases_4f20805d.json` 和实际运行47455070554共同给出 `results/contact_H080_sync45_actual634_release_waist_and_polar_budget_4f20805d.json`。新恢复参数SHA-256为 `fb5daf5eaa2ce26407729390afa5fd3c9fb243c8a5719c231861b7a19f3a31f4`，仅从该工件38911字节ZIP所存的自身松极G3位形及八个额外自由度继续。
-
-精确命令见 `parameters/contact_H080_sync45_actual641_polar_resume_job_4f20805d.json`。恢复程序先核原生产脚本、物理参数、同一受持父态和工件摘要；原 `sample_parent` 遇已完成松腰记录直接返回，随后验证其终点、最低模和源积分记录，不重新求解。松腰完成的632维结果不代替受持634维谱校准或从A到45°的历程；松极保留腰部双弹簧接触、放开极片并允许刚体姿态随动，其641维断点仍未驻定。原7500 MiB缓存设置保留。
-
-### 0.6 mm两条实际自然A前缀续至完整往返
-
-`results/contact_H060_fixed_sync_and_soft_free_actual_natural_A_prefixes_4f20805d.json`逐件绑定原运行47464909476与47455070554的清单、物理节点、路径指针及实际G5梯度。固定／同步已接受0°、5°、10°；软指／自由只接受A，5°候选尚未驻定。两条精确命令分别见 `parameters/contact_H060_fixed_sync_632_continue_from_real_prefix_job_4f20805d.json` 与 `parameters/contact_H060_soft_free_635_continue_from_real_prefix_job_4f20805d.json`，参数SHA-256为 `1fc4a825198b942e42d771386b95243ff2059f0508fff5e32d15f8737d50a589`、`0dba75e8115ffffc2cfe87b8a2afd02d701901e052afa483e4cd99353169589e`。
-
-既有 `scripts/contact_H060_small_history_from_actual_prefix_4f20805d.py`恢复各自全部连续已接受节点、当前候选及原材料场，向第144号控制继续；原632／635维控制、指垫及源积分均保持。未驻候选仍须通过原检查；不把独立受持点接入自然A历史。
-
-### 0.2 mm软指自由去295°的实际K28与K32加密
-
-`results/contact_H020_out295_actual_K28_phase_finer_pad_reception_4f20805d.json`摘录原运行47473411933的 `ritz_summary.json` 与 `current_soft_spectrum.json`，保留独立积分、共同48×512面峰、K24→K28逐量差及活动接触切线未定的分类。根端逐字段核对原8370字节清单及两件原JSON。
-
-K32入口和全部参数见 `parameters/contact_H020_out295_K28_K32_phase_fine_job_4f20805d.json`，参数SHA-256 `110375f6dc3d8d00a77898318b091038d132534f1c4c4e6312bdb1f6a224e881`。从原出程295°的1451维实场嵌入1655维，原27个相位列、旧允许基、自然矩阵及两根独立弹簧保持，新增204个径向方向。原源实际能量、梯度和接触决定步接受，空间响应继续按相邻2%核对；已接受K28场不重算。
+两条罚128→256的精确命令分别保存在 `parameters/contact_H020_soft_sync_out65_fine_pad_two_spring_penalty256_exact_weights_job_4f20805d.json` 与 `parameters/contact_H040_fixed_sync_return105_actual632_penalty256_exact_weights_job_4f20805d.json`。每条恢复自己终态、控制矩阵、中心和真壳梯度；0.2 mm保留两根独立弹簧，0.4 mm保持固定指距。材料指垫的13+25个原权重先逐SHA复现并写入工件，然后才开始罚256的实际松弛；无原权重的运行不报告新平衡结果。已有真实权重工件可由 `--weight-source`、`--weight-source-sha256`显式登记恢复，仍核每带原q/u/side及权重，不共享别的工况的位形、接触中心或控制矩阵。其余物理参数、实际源积分与相邻2%响应门不变。

@@ -1,0 +1,22 @@
+{
+  "name": "contact-H020-soft-sync-out65-634-fine-pads-penalty128-to256-exact-weights",
+  "script": "contact_measured_synchronous_pad_penalty_exact_weights_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H020_soft_sync_out65_fine_pad_two_spring_penalty256_exact_weights_4f20805d.json",
+    "--registration-sha256",
+    "e833a404a4a623a9a8a9b75aa566b8e4de65ca6d050d5626e5ce76efa4475121",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

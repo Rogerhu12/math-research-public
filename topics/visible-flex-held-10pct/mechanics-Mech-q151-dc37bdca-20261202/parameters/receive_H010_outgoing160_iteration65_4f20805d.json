@@ -1,0 +1,44 @@
+{
+  "r": "results/runs/47462810417/extension-1-H010-own-45-degree-zero-face-actual-outgoing-and-return-history",
+  "producer": "47462810417/1/H010-own-45-degree-zero-face-actual-outgoing-and-return-history/15916663798/8f14b2c3c0c84b38cb63459a48ef5b200015d2ec1a77bd16fd993bcfc39f5b15",
+  "meta": {
+    "history_identity.json": [
+      2106,
+      "e9d31d69151a525811532fd6babf945fb216a3bcfa8bd03b86cb42608d84da4a"
+    ],
+    "phase_history.csv": [
+      10814,
+      "915515e02de4a337c2574b4a35aac2656754d3b5300f9629d5bca3b4f3bdb6d8"
+    ],
+    "cache_driver.json": [
+      9175,
+      "ebbf631e9a614f84590301a3476963eaf610bed43f1575e39eca5e72eff05a61"
+    ],
+    "points/cycle_031/point_result.json": [
+      8530,
+      "3b8e69ac2f06ba4dd053469247ce3cc7c17ae0586cd1b2f71c5c1bcc80d851e8"
+    ],
+    "points/cycle_032/point_result.json": [
+      8591,
+      "c12707ff4bc8beeb3b89ef67cab382d75ecf1876df1ea4976e6a0c4e681074c0"
+    ],
+    "points/cycle_032/progress.json": [
+      17232,
+      "415de60cbf1379db5032695c0c100f97e1ae7c7b29f7d543ec666963c5fba1c4"
+    ],
+    "points/cycle_032/corrector_resume_cache.json": [
+      3320,
+      "f2dfd07c8fcd7e6b3410f6f3609b736bd1055d35925dc70e91fa0e4b30c6b547"
+    ]
+  },
+  "job": 145492268569,
+  "manifest": [
+    120397,
+    "fdf7d850ed77ee1ea5d501ad79948572d191491a"
+  ],
+  "archive_bytes": 486650099,
+  "execution_entry_sha256": "0cdda8c418118a840973c3fde3f1c82f82a2d551ccff76c927ab2a36d5a40374",
+  "execution_plan_sha256": "f5815382ded3fb967db32314b6070152ae3541c28d4df9d07da8ece68facd075",
+  "source_commit": "2b25ae5500b51091bf042d45358a9d6862747fe4",
+  "output": "results/source_receipts/H010_outgoing_through155_and_actual160_step65_4f20805d.json"
+}
