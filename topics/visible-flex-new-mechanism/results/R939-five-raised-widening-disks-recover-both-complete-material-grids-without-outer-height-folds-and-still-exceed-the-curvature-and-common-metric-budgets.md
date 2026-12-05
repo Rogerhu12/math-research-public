@@ -1,0 +1,21 @@
+# Five raised widening disks now have complete physical material fields on both grids, but the curvature and initial-metric errors remain too large
+
+**数值结果。** All five new closed-surface candidates supply the full six material position derivatives on two complete upper annular grids. The lower shoulder, reflected copy and polar caps come from the same prescribed pieces. Their true pole heights are $1.30+.165(10t^3-15t^4+6t^5)$. The disks retain $S=1.10$, cut $.83$ and $h=.69+.31(10t^3-15t^4+6t^5)$. The material reference in each table is the actual first induced tensor measured on that grid.
+
+The inner rolling-center surface has radius offset $r=.2997$. It installs the three measured true angular traces of each endpoint on six radial spline controls. The free angular and radial coefficients were fitted with the true normalized center acceleration, and an independent angular layout supplied additional inequalities. The calculation restored the five [earlier full center nets](R939-both-physical-center-splices-lower-the-first-two-widening-disk-curvature-peaks-but-three-later-outer-parallels-still-fold.md) directly as positional references. The two physical inverses use the actual outer world height and horizontal bearing. Both were evaluated to the stated residual tolerances before taking the material derivatives.
+
+| Time | Actual pole height | Eigenvalue range relative to the initial tensor, second grid | Peak curvature on that material grid | Independent peak curvature in center height and world normal angle |
+|---:|---:|---:|---:|---:|
+| 0 | 1.3000000 | 1.00000 to 1.00000 | 3.30377 | 4.32578 |
+| 0.25 | 1.3170801 | 0.52651 to 2.05907 | 3.32544 | 6.49224 |
+| 0.5 | 1.3825000 | 0.41070 to 2.89049 | 3.32078 | 3.98289 |
+| 0.75 | 1.4479199 | 0.41308 to 4.74291 | 3.32282 | 4.59237 |
+| 1 | 1.4650000 | 0.46410 to 5.43687 | 3.55661 | 4.46768 |
+
+The largest independent center accelerations $q_z$ were $1.88470$, $2.29558$, $1.81563$, $1.98069$ and $1.91832$. These readings leave the original outer height map locally increasing at distance $r$. Each corresponding independently measured outer principal-curvature peak exceeds $1/r=3.33667\ldots$. The work and material-angle grids miss several of the transverse peaks. No tested ordered normal-ball pair on either material layout had positive penetration; the independent focal witnesses prevent a claimed tube of radius $r$.
+
+The initial diameter witnesses were $2.85391$ and $2.85588$. The initial measured origin radii were $1.42816$ and $1.42931$. The terminal polar pair has distance $2.93$. The largest discrepancy among the six original hard traces over both rims, five times and two layouts was below $7.85\cdot10^{-8}$. The largest measured relative eigenvalue at the terminal time was $5.43688$, far above the required upper threshold. The two finite ordered-ball tests and the finite five-time family have distinct scopes from continuous all-time reach and isometry.
+
+A first variation is available directly from an inward-center support change. At fixed true outer height $Z=z-rp/\sqrt{1+p^2}$ and horizontal normal angle, the displacement of the center height cancels the variation of $r/\sqrt{1+p^2}$ in the outer support. Thus $\delta H=\delta h$ at the old center point. At fixed world bearing, differentiating $R=\min_\phi H/\cos(\phi-\beta)$ gives $\delta X_h=X_h\,\delta h/H$. The actual normal speed is $\delta h/\sqrt{1+p^2}$. For one space-variation column at each of the first four times, the largest reported position or material-tangent difference from the symmetric difference quotient was $8.0\cdot10^{-7}$. At the terminal time the largest such discrepancy was $1.23\cdot10^{-5}$ with difference step $10^{-5}$. These checks use only three spatial points at each time.
+
+[Official run 47499680683, job 145610649725](https://github.com/Rogerhu12/math-research-public/actions/runs/47499680683/job/145610649725) completed 958.526 seconds of scientific work. Artifact 15924323012 stores ten full material fields, their actual first forms, five independent height/normal grids and every generating center net. Its SHA-256 is <code>fd521e498de605648c175e3de27c54a0942a57fe8fe0963a47ffa5cf78e827b8</code>. These fields are available as starting shapes for further changes of the entire spatial family and its initial metric.
