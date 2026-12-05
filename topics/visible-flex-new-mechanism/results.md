@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [True orbit registration across three outer-height folds](results/R939-three-actual-wide-rolling-surfaces-with-folded-outer-heights-recover-their-material-metrics-in-the-same-ordered-orbit-chart.md) All three actual six-jets and both true hard openings are recovered on one layout. The half-time metric spectrum relative to the initial one spans 0.20775 to 4.09314.
+
 - [Three section centers bound the distance to every vertical reflection](results/R939-three-noncollinear-centers-of-horizontal-sections-quantitatively-separate-a-regular-rolling-sphere-from-every-vertical-reflection.md) The bound transfers to the outer rolling surface when its full one-sided center tube is known.
 
 - [Registered outer two-jets in flow coordinates](results/R939-the-real-outer-surface-has-two-registered-spatial-derivatives-in-flow-coordinates-even-where-its-height-folds.md) Two genuine angular traces and a same-angle ordering preserve both complete hard collars through a fold of outer physical height.
