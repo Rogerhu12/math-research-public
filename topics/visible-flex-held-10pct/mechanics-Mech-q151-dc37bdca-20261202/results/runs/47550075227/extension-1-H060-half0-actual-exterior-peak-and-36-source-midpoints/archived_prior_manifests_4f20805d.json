@@ -1,0 +1,8 @@
+{
+  "source_commit": "39b0977f4c8be27f41e090f17c6502bd974bde81",
+  "retained_current_manifest": "results/runs/47550075227/extension-1-H060-half0-actual-exterior-peak-and-36-source-midpoints/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1773,
+  "tracked_directory_before_bytes": 197325708,
+  "registry_sha256": "2b1a134a88f1b0fb638c8ca14eb5d2ad04472a4472d06ff46bca581871f58f98"
+}
