@@ -1,0 +1,22 @@
+{
+  "name": "contact-H020-soft-free-out295-actual-K20-to-K24-phase-fine-1247",
+  "script": "contact_H020_out295_K20_K24_phase_fine_pads_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H020_out295_K20_K24_phase_fine_pads_4f20805d.json",
+    "--plan-sha256",
+    "d91dffa3b0fd3e5a37e3f136d9c9e8a5d7e80b22ea42dd46aea4ca3b30fa9bc1",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4"
+  ]
+}
