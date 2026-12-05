@@ -1,0 +1,39 @@
+{
+  "original_run": 47506555501,
+  "original_archive_id": 15939156690,
+  "original_archive_sha256": "3843076e4ba94aeea984daecf04b6f3c46cdca7b0c4389c380bfb3c54945b2cb",
+  "actual_controls": 73,
+  "original_plot_index_present": true,
+  "complete_original_plot_index": true,
+  "original_png_entries": [
+    "amplitude_vs_orientation.png",
+    "energies_vs_orientation.png",
+    "torque_and_strains_vs_orientation.png"
+  ],
+  "copied_original_png": [
+    "amplitude_vs_orientation.png",
+    "energies_vs_orientation.png",
+    "torque_and_strains_vs_orientation.png"
+  ],
+  "rendered_from_original_fields": [],
+  "plot_index_sha256": "8e3bd567e0604dfc43664aa63e35f7fa05ce9b97f771ad93a29f54aa875e9a37",
+  "measured_csv": {
+    "member": "phase_history.csv",
+    "bytes": 24073,
+    "sha256": "20b5372fd308a17816283bf0eb7006c7fb2605dd75dad2b1c1aba78288e7f81d"
+  },
+  "figures": {
+    "phase_history_figures/amplitude_vs_orientation.png": {
+      "bytes": 93918,
+      "sha256": "f6848b94c4153670639c43c61e6db0e874447b0b0a9bfc4fd8fc454beaf6123d"
+    },
+    "phase_history_figures/energies_vs_orientation.png": {
+      "bytes": 121983,
+      "sha256": "54089141ec2f1f04bad743f1eadf656ce034f584b089145d7e158a6298122aee"
+    },
+    "phase_history_figures/torque_and_strains_vs_orientation.png": {
+      "bytes": 180181,
+      "sha256": "dd93a2d96683acc31aa62ba1f9f8f46903441a6c3740430204458afae9ecde00"
+    }
+  }
+}
