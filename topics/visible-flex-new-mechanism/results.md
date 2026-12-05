@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [Three physical wide-center repairs and a half-time focal fold](results/R939-six-real-section-changes-improve-three-wide-center-curvature-fits-but-an-independent-layout-rejects-the-half-time-outer-immersion.md) Six finite changes improved the preparatory curvature readings. The dense final half-time minimum focal factor is −0.447678; four common-metric line-search fractions were rejected.
+
 - [True orbit registration across three outer-height folds](results/R939-three-actual-wide-rolling-surfaces-with-folded-outer-heights-recover-their-material-metrics-in-the-same-ordered-orbit-chart.md) All three actual six-jets and both true hard openings are recovered on one layout. The half-time metric spectrum relative to the initial one spans 0.20775 to 4.09314.
 
 - [Three section centers bound the distance to every vertical reflection](results/R939-three-noncollinear-centers-of-horizontal-sections-quantitatively-separate-a-regular-rolling-sphere-from-every-vertical-reflection.md) The bound transfers to the outer rolling surface when its full one-sided center tube is known.
