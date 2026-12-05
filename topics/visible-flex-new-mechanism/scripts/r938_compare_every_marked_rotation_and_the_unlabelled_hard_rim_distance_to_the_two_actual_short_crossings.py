@@ -53,11 +53,12 @@ def compare_cloud(low,cap,shift,pose,n):
                 upper_angular_displacement=str(high.upper()),lower_angular_displacement=str(lo.upper()))
 
 def start_point(c,u):
-    z=acb(a(float(u)).cos(),a(float(u)).sin());power=acb(1);s=[acb(0)]*3
-    for w in c:
+    angle=a(float(u));s=[acb(0)]*3
+    for k0,w in enumerate(c):
+        v=k0*angle
+        power=acb(v.cos(),v.sin())
         for j,k in enumerate(w):
             s[j]=s[j]+power*acb(a(float(k.real)),a(float(k.imag)))
-        power*=z
     return [v.real for v in s]
 
 def obstruction(cloud,x,r,eps):
@@ -127,8 +128,19 @@ def main():
             X[-1]=ends.cap_box(a(float(g['v'][idx[-1,1]]))+beta,cap,shift,pose)[0]
             r=((a(float(cap[1]))+a(float(pose[3])))/5).lower()
             if float(shift[2])!=0:raise ValueError('Pole reflection height changed')
-            cloud=compare_cloud(lower,cap,shift,pose,M);z=obstruction(cloud,X,r,a(Q(1,10**6)))
-            doc['bodies'].append(dict(cap=cap,pose=pose.tolist(),hard_cloud=cloud,chain=z,source_indices=idx.tolist(),
+            def displacement(a,b):
+                return norm([u-v for u,v in zip(a,b)]).upper()
+            labelled=[str(displacement(old0,X[0])),str(displacement(old1,X[-1]))]
+            # This chain only needs one point on each correct component. Its actual ends need no assumed phase.
+            choose=lambda target,candidates:min(candidates,key=lambda q:float(displacement(target,q)))
+            X[0]=choose(old0,[X[0]]+[row[0] for row in lower[0]])
+            X[-1]=choose(old1,[X[-1]]+[ends.cap_box(2*arb.pi()*j/M,cap,shift,pose)[0] for j in range(M)])
+            doc['pending']=dict(body=i,labelled_endpoint_errors=labelled,
+                edge_lengths=[str(displacement(q,w)) for q,w in zip(X,X[1:])]);save()
+            cloud=compare_cloud(lower,cap,shift,pose,M);doc['pending']['cloud']=cloud;save()
+            z=obstruction(cloud,X,r,a(Q(1,10**6)))
+            del doc['pending']
+            doc['bodies'].append(dict(cap=cap,pose=pose.tolist(),hard_cloud=cloud,chain=z,source_indices=idx.tolist(),labelled_endpoint_errors=labelled,
                 endpoint_adjustment=[str(norm([u-v for u,v in zip(p0,p1)]).upper()) for p0,p1 in ((old0,X[0]),(old1,X[-1]))]));save()
         doc.update(status='complete',old_physical_solves=0,scope='The exact represented hard rims and the specified interior positional anchors are tested against every rotational reference. The unmarked Hausdorff bound allows arbitrary rim angle labels. Strictness and tolerances are listed separately for each direction of comparison.');save()
     except BaseException as e:
