@@ -38,6 +38,20 @@ $$
 $$
 are linear in every center velocity. The remaining scalar equation is $|p_t|^2+D_t=|p_0|^2+D_0$. Together these are necessary and sufficient for equality of the material first forms. A strict immersion further requires $|p_t+W_t|^2-[e_t\cdot(p_t+W_t)]^2>0$ everywhere. If $e_t$ has angular degree $m$, so do $Q_t,W_t$. All comparison equations have degree at most $2m$. Their Fourier coefficients, their continuous least-squares normal equations, and the squared angular residual are obtained from more than $4m$ equispaced samples in exact arithmetic. The seven-harmonic construction needs at least 29 samples for this step. The true angular equations concern all angles and all times. A finite set of sampled times alone does not enforce intermediate members.
 
+There are at most three coupled scalar unknowns even if the family has many members. Set $A_t p=(e_t\cdot p,2W_t\cdot p)$ and let $b_t$ be the two right sides of the comparison equations. With $\Pi_t=A_tA_t^+$, collect the linear conditions
+$
+ (1-\Pi_t)(b_t+A_0p_0)=0\quad\text{for every }t.
+$
+These cut out an affine set of possible $p_0$ in $\mathbb R^3$. On it let $h_t(p_0)=A_t^+(b_t+A_0p_0)$, an affine function of those same three variables. The entire remaining feasibility problem is
+$
+ D_t+|h_t(p_0)|^2-D_0-|p_0|^2
+ \begin{cases}
+ =0,&\mathop{\rm rank} A_t=3,\\
+ \le0,&\mathop{\rm rank} A_t<3 .
+ \end{cases}
+$
+Necessity follows from orthogonality to the kernel. Conversely choose $p_t=h_t(p_0)+v_t$, where $v_t$ lies in $\ker A_t$ and has squared length $D_0+|p_0|^2-D_t-|h_t(p_0)|^2$. This solves every angular and mean equation. Smooth choices still have the regularity and endpoint conditions below. In particular, if the linear constraints determine $p_0$ uniquely, the scalar tests at all other times require no nonlinear search.
+
 The same calculation permits a necessary convex test with *free* angular velocity as well. Write $A_t(u)=[Q_{t,s}\; I_3\; -[Q_t]_\times]$ and $y_t=(1,p_t,\omega_t)$. Then $A_t y_t=p_t+W_t$. The mixed and radial Gram entries divided by $a$ and by one, respectively, are $e_t^T A_t M_t e_1$ and $\mathop{\rm tr}(A_t^TA_t M_t)$, where $M_t=y_ty_t^T$ and $e_1$ selects the constant coordinate. Requiring $M_t\succeq0$, $(M_t)_{11}=1$ and the shared Gram equalities drops only the rank-one condition at each station. Infeasibility excludes those sections even with free angular and translational velocities. A feasible higher-rank matrix remains a relaxation. For a prescribed relative tolerance one may impose the two actual Loewner inequalities with the same positive reference matrix at each angle.
 
 ## Spatial development and registration
