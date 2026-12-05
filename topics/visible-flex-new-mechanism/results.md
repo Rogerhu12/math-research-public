@@ -107,3 +107,4 @@
 - [475112：原已验方向首次七个真实幅全部被旧r=.736弯曲门拒；0新QP/方程，fallback注册试验完成。](notes/2026-12-05-47511223656-seven-first-physical-amplitudes-of-the-retained-direction-fail-the-original-bending-budget.md)
 - [475132：42非anchor完整/密带时场共同谱下降至.111736，第三独立网反升.114824；全τ坐标正性已证，g容差仍未成。](notes/2026-12-05-47513241497-all-observed-material-times-improve-jointly-but-a-third-complete-layout-still-exceeds-the-native-error.md)
 - [475145：纯读45旧实际六迹/295478点即发现旧475091 κ1.407859，0新物理评价；原有限六网没有覆盖极过渡峰。](notes/2026-12-05-47514564477-the-retained-physical-six-jets-expose-a-polar-transition-curvature-peak-already-present-in-the-six-layout-input.md)
+- [475156 整极扇与赤道侧均有过弯，十云同场的七幅实试未降低最坏曲率。](notes/2026-12-05-47515682205-a-sector-field-exposes-a-persistent-terminal-focal-peak-on-the-reference-patched-spindle.md)
