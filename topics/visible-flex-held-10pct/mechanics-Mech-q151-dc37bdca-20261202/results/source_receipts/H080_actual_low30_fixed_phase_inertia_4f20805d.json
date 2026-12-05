@@ -1,0 +1,88 @@
+{
+  "size": "H150",
+  "h_mm": 0.8,
+  "field": {
+    "member": "points/cycle_006/states/f8a36856d4f844f58903d076bc6bfa26b0e5d9b6c15b454d3380abd450076bfc.npz",
+    "x_sha256": "f8a36856d4f844f58903d076bc6bfa26b0e5d9b6c15b454d3380abd450076bfc",
+    "npz_sha256": "7bcc461f3624387b63158b1d3285c10c3dc44d92573f68badefe5a019f7f34cd",
+    "iteration": 41
+  },
+  "control": {
+    "degree": 30,
+    "target_mm": null
+  },
+  "original_history": "47339909482/1/H080-actual-phase-history-saved-prefix-material-increment/15868580857/64590452a8a493ab2c1af5a789f56625b0234c372d5144dbecee0ba0c3b93d1c",
+  "previous": {
+    "index": 5,
+    "degree": 25,
+    "field": {
+      "member": "points/cycle_005/states/6d5aa822eae8eba145e3bc09c16554eb70ad9929d6cfa56357ae9b8a58445ca0.npz",
+      "x_sha256": "6d5aa822eae8eba145e3bc09c16554eb70ad9929d6cfa56357ae9b8a58445ca0",
+      "npz_sha256": "dac0fb6f84d05881ba932776dbe52655dceebc46863f31ce05fe7de060db3cc8",
+      "iteration": 37
+    },
+    "node_contract": "dd9d7a0eab95bf29ce39522ba865f3e7a739e7e1788c7f4e823616f2e7b6f463",
+    "document_sha256": "e4cf9a095959b5a1eea33db95c46368e5a9f84b48cb18caeb34073dbb3b26ce4"
+  },
+  "run_id": 47515027741,
+  "job_id": 145658561463,
+  "publication_commit": "9454e77a9ae775c5004e901fdfec023b9702c650",
+  "archive": {
+    "id": 15932496154,
+    "bytes": 588265720,
+    "sha256": "d56e3add11b36e3f5cf669fa32e44e1788c8c92584abacd9cef023a932b0c918"
+  },
+  "manifest": {
+    "bytes": 90251,
+    "sha256": "0e6674812e7eabc32dd38e04d54ec84ec41edcedba4f49c4d0ca9381d7d0fb66"
+  },
+  "summary_sha256": "5a8f3d39bf0a6372d891c919a6623e7d466802540e09035b27ebeca73dbfed7c",
+  "eigenvalue_sign_resolution": 1e-7,
+  "original_stationarity_gate": 0.00002,
+  "fixed_phase_classification": "positive_on_full_tangent",
+  "by_rule": {
+    "G3": {
+      "C_mm": 4.3303747736524505,
+      "S_reaction_N": 18.646991924671735,
+      "g_inf": 0.0000012363477412093906,
+      "torque_Nm": 0.1614969268701985,
+      "free_amplitude_derivative_N": -0.000001048713935851723,
+      "fixed_S_dimension": 3002,
+      "classification": "positive_on_full_tangent",
+      "negative": 0,
+      "near_zero": 0,
+      "lambda_min": 0.022449618763518482,
+      "lambda_max": 35.59689021889146,
+      "lowest_mode_residual": 6.395340852274267e-12,
+      "force_replay": 1.3695164915836778e-12,
+      "source_blocks": 328,
+      "physical_H_sha256": "3b887556e430a415a0c13b9bb4addc49760eeeddd3da8797e4f73af843559d43",
+      "source_index_sha256": "630626055517dbd933bac91d96ffa31baaf88ec3d123641817d49178c51ee118",
+      "spectrum_npz_sha256": "441b7eb6787339d86e6f87e34bfcb7a38ea63915a9b061a1f2f74119b25d702c",
+      "eigenvalues_raw_sha256": "f50c55c214eeb1a130f473dc67cb2350765419426fc0aae10b17b98a7509e3f1",
+      "lowest_physical_mode_raw_sha256": "b75910400456da5a810928a6e94c15f3864ff84b84b31889440e5b8cc57b23e7"
+    },
+    "G5": {
+      "C_mm": 4.3303747736524505,
+      "S_reaction_N": 18.646991937875,
+      "g_inf": 0.000001236349896863851,
+      "torque_Nm": 0.16149692698454876,
+      "free_amplitude_derivative_N": -0.0000010551430460133274,
+      "fixed_S_dimension": 3002,
+      "classification": "positive_on_full_tangent",
+      "negative": 0,
+      "near_zero": 0,
+      "lambda_min": 0.022449618771692846,
+      "lambda_max": 35.596890219254064,
+      "lowest_mode_residual": 6.217412262782569e-12,
+      "force_replay": 1.4169858703424065e-12,
+      "source_blocks": 556,
+      "physical_H_sha256": "5323f095e73759f139bc1c682f5b286c973cd750da04bb33826cb746be9b29cf",
+      "source_index_sha256": "76dfd05ef8acf804be9ad3e778aced7904753cb365cd05a880ca40c6ef3fa13f",
+      "spectrum_npz_sha256": "91f87524711621ae354726f5c905879d92be244ab6cfcebc63f8ff95a61aa521",
+      "eigenvalues_raw_sha256": "c136b039e54b3da9c299dee1ce10170705a1ecd304106920d2a82cb87664811d",
+      "lowest_physical_mode_raw_sha256": "a0929b09ce6b9a499474ac473719e5bec46dd31768f9d88bcd67213380170ecc"
+    }
+  },
+  "scope": "Canonical F5 positive-amplitude field at 30 degrees with a fixed phase. The reported phase reaction governs release of the phase restraint. The original complete eigenvalue and Hessian records are bound to the raw-array and part hashes in the published source manifest."
+}
