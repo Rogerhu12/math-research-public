@@ -1,0 +1,12 @@
+{
+  "name": "read-H060-midpoint-zero-phase-original-source-cursors-and-stop",
+  "script": "read_H060_actual_half0_source_rows_and_material_cursors_4f20805d.py",
+  "args": [
+    "--plan",
+    "parameters/read_H060_actual_half0_source_rows_and_material_cursors_4f20805d.json",
+    "--plan-sha",
+    "ae37bc878e0c9d7e44455f267fb0ef2edecb18243e62b2f293e8e1d911861f61",
+    "--out",
+    "{out}"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "source_request": [
+    "parameters/fold_a30_measured_middle_and_connected_saddle_coupled_center_4f20805d.json",
+    "4c9e85e257ce203b4c45ec0e98e52e413a185c00c54480fcfd1a79058cc1e630"
+  ],
+  "original_archive_registration": [
+    "parameters/read_a30_K81_M9_and_a45_M11_measured_fold_sources_4f20805d.json",
+    "d5fa148d7fcd173b14511f91ee079dec74fbeb79eea81d557500f33fd45b673e"
+  ],
+  "source_read": [
+    "results/runs/47571135896/extension-1-read-a30-K81-M9-and-a45-K65-M11-original-fold-sources-and-cursors/output/a30_K81_M9_original_coupled_fold_source.json",
+    "c58de648cb88bc168534764be4bbcf9fb667e8c2ad4ab791e0735936f90c951a"
+  ],
+  "contract": "6219203d381580acb7b11b5d4105856ac9e7b3ce3ed51dbb18e18f9c659b2a51",
+  "last_state": "4fd4cdeca6a4f29d839edbd6a740133a055d8c297f538b5ad424480d77939ec2",
+  "partial_index": {
+    "path": "points/center-G3-04/G3/states/blocks/full_section/index.json",
+    "sha256": "517f2ff757ddde4c5e73e98d73ce1b206e44b4af27d6a4cf5475a6a96c8abd31",
+    "contract": "ea2e7d0797187601188e4b5f5550b97cda9a40b6051c36fc264d0b319fbf0186",
+    "completed": 50,
+    "total": 328
+  },
+  "partial_state": "43baf919257d98dd9c3576e84a9723b647130b401e21c3f5b75eb5e1fdedf5fb",
+  "progress_sha256": "2362e8d3fbc1e4df86cb36928ffea9d34427e72a0e92107604eb67aa1bd75223",
+  "operators": {
+    "scripts/fold_a60_actual_six_G3_centers_and_seventh_192_source_continuation_4f20805d.py": "293c4fed4980f2effbd71354033f7f61321c1f0d883bdbb3d06f6d099f613d21",
+    "scripts/fold_a30_measured_middle_and_connected_saddle_coupled_center_4f20805d.py": "b0a0b84308dbe09dd3d5b976f5b59c95b4602db81d722be8973acd09b0a92301",
+    "scripts/fold_a60_actual_controlled_branch_coupled_center_4f20805d.py": "ce6eaeb79926e63beeaf1dc120a75e1d926ca86c844243ee5de898ec54a6e1e7",
+    "scripts/fold_a90_connected_pair_actual_center_4f20805d.py": "8de2c293f4703475dda7f252a8987bc07794e4f79477a9bd1a0a453f7b5e9dc2",
+    "scripts/fold_a90_minus_one_percent_original_G5_93_upper_wing_4f20805d.py": "491d8596e0f245ce6b27b148935dcda614dcbc09a9d0f4b13aeaba55f7614757",
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+    "scripts/fold_source_checkpoint_4f20805d.py": "6691ac5b29f085652d240e90c647dc194ba97d2d6d5709dd5580eab0b54169d9"
+  }
+}

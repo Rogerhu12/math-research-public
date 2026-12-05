@@ -1,0 +1,16 @@
+{
+  "jobs": [
+    {
+      "name": "five-shells-625-original-amplitude-fields-and-same-state-source-gradients",
+      "script": "read_five_fixed_curve_source_archives_4f20805d.py",
+      "args": [
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/read_five_fixed_curve_source_archives_4f20805d.json",
+        "--plan-sha",
+        "c488f642552fc074c78d94c405538d75e8345d3feca55f92252af244f4bb39ae"
+      ]
+    }
+  ]
+}

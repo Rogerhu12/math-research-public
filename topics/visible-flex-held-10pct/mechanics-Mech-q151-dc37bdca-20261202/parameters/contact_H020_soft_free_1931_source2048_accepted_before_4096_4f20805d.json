@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "run_id": 47546457202,
+    "job_id": 145756078263,
+    "artifact_id": 15955431059,
+    "bytes": 107736,
+    "sha256": "3e7a1b07daf92b1456643957a4ab83db35ac403e58bab987c8ad29377b70d105",
+    "source_commit": "53e5c95ba355985caaa9d2fdabb09c7e46a70b81"
+  },
+  "originals": {
+    "manifest": {
+      "path": "results/runs/47546457202/extension-1-contact-H020-soft-free-out295-1931-from-measured-G5-2048/run.json",
+      "publication": "6ecbdf1edefebd25f09ca9d155955279be0e9a76",
+      "bytes": 4881,
+      "sha256": "3a4e10cd086865cfca912f9dcee890b7752c1feb7fb01b392aa2d848e2c5402c"
+    },
+    "terminal": {
+      "path": "results/runs/47546457202/extension-1-contact-H020-soft-free-out295-1931-from-measured-G5-2048/output/field/terminal.json",
+      "publication": "6ecbdf1edefebd25f09ca9d155955279be0e9a76",
+      "bytes": 22979,
+      "sha256": "d7cbda6668dac2eac765b1cf3372b4e46f32efcf6fa6e0cb217a53bf82dd6403",
+      "output": "field/terminal.json"
+    },
+    "progress": {
+      "path": "results/runs/47546457202/extension-1-contact-H020-soft-free-out295-1931-from-measured-G5-2048/output/field/progress.json",
+      "publication": "6ecbdf1edefebd25f09ca9d155955279be0e9a76",
+      "bytes": 8157,
+      "sha256": "7a7246ae53f3bd8e5b1b2659535f75713a05cd9a49ac02d5578376ff24032fec",
+      "output": "field/progress.json"
+    },
+    "summary": {
+      "path": "results/runs/47546457202/extension-1-contact-H020-soft-free-out295-1931-from-measured-G5-2048/output/angular_summary.json",
+      "publication": "6ecbdf1edefebd25f09ca9d155955279be0e9a76",
+      "bytes": 3853,
+      "sha256": "dc68d173bd7fb00f53c4c7c78368c412d4d07d4bcdb9bd540f620d2d6119e1c7",
+      "output": "angular_summary.json"
+    },
+    "failure": {
+      "path": "results/runs/47546457202/extension-1-contact-H020-soft-free-out295-1931-from-measured-G5-2048/output/failure_small.json",
+      "publication": "6ecbdf1edefebd25f09ca9d155955279be0e9a76",
+      "bytes": 3402,
+      "sha256": "c5ade2b89b3f82c7f7091809af52937307a3da58706c21246560fd5e0df4c1bb",
+      "output": "failure_small.json"
+    },
+    "physical_request": {
+      "path": "parameters/contact_H020_K36_membrane_window_measured_source2048_4f20805d.json",
+      "publication": "53e5c95ba355985caaa9d2fdabb09c7e46a70b81",
+      "bytes": 3291,
+      "sha256": "8838cf8c1fa9b0cb4151c03653e07607ea3f1c5ecc7660040d627df84ebc8375"
+    },
+    "physical_job": {
+      "path": "parameters/contact_H020_K36_membrane_window_measured_source2048_4f20805d_job.json",
+      "publication": "53e5c95ba355985caaa9d2fdabb09c7e46a70b81",
+      "bytes": 552,
+      "sha256": "8a7833114c08e4f862f8d5877a648776313a4b5255b07f8b886a31b4cbea0bb9"
+    },
+    "previous_manifest": {
+      "path": "results/runs/47519050884/extension-1-contact-H020-soft-free-out295-1931-membrane-windows-512-to-1024/run.json",
+      "publication": "aa72da0163509af3149c76840086069760faffa5",
+      "bytes": 5545,
+      "sha256": "84dd261a5801e7ece8e518bc41ba5c031262d3e0de47b38b08187eda29980972"
+    },
+    "previous_terminal": {
+      "path": "results/runs/47519050884/extension-1-contact-H020-soft-free-out295-1931-membrane-windows-512-to-1024/output/field/terminal.json",
+      "publication": "aa72da0163509af3149c76840086069760faffa5",
+      "bytes": 38464,
+      "sha256": "99cc823226e32f68441bbdcec1d31e0beec9e458fd7ee19471e11985a2a56d9b",
+      "output": "field/terminal.json"
+    }
+  }
+}

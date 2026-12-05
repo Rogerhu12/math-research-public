@@ -17,6 +17,7 @@ def main():
         ("archived_completed_progress_bodies_4f20805d.json", "q151-exact-git-progress-recovery-v1", "progress.json"),
         ("archived_completed_fold_block_indexes_4f20805d.json", "q151-exact-git-fold-block-index-v1", "index.json"),
         ("archived_old_held_ritz_summaries_4f20805d.json", "q151-exact-git-held-ritz-summary-v1", "ritz_summary.json"),
+        ("archived_prior_joint_half_iteration_histories_4f20805d.json", "q151-exact-git-retired-fixed-half-iterations-v1", "prior_half_iteration"),
         ("archived_free_phase_iterations_with_retained_points_4f20805d.json", "q151-exact-git-retired-free-phase-iterations-v1", "retired_free_iteration"),
         ("archived_prior_history_restorations_4f20805d.json", "q151-exact-git-history-restoration-v1", "restoration.json"),
         ("archived_prior_boundary_replay_receipts_4f20805d.json", "q151-exact-git-boundary-replay-v1", "receipt.json"),
@@ -74,6 +75,25 @@ def main():
     def verify(item, member):
         name = Path(item["path"])
         matches = name.name == member
+        if member == "prior_half_iteration":
+            parts = name.parts
+            cases = (
+                "47464909476/extension-1-H080-five-half-fields-original-iterations-mapped-source-axis-replay",
+                "47468397611/extension-1-H150-h010-five-actual-half-fields-mapped-source-trial-energy-resume",
+                "47468397611/extension-1-H150-h020-five-actual-half-fields-mapped-source-trial-energy-resume",
+                "47468397611/extension-1-H150-h040-five-actual-half-fields-mapped-source-trial-energy-resume",
+                "47477186826/extension-1-H060-five-half-fields-continue-from-current-force-and-inverse",
+                "47491015309/extension-1-H020-five-half-fields-short-G3-search-from-measured-force-and-inverse",
+                "47504220341/extension-1-H010-five-half-fields-short-G3-search-from-measured-force-and-inverse",
+                "47504220341/extension-1-H040-five-half-fields-short-G3-search-from-measured-force-and-inverse",
+                "47504220341/extension-1-H060-a0-a30-half-fields-actual-coefficient-checkpoint",
+                "47504220341/extension-1-H060-a45-a60-a90-half-fields-actual-coefficient-checkpoint",
+                "47504220341/extension-1-H080-five-half-fields-short-G3-search-on-actual-material-axes",
+                "47536379766/extension-1-H040-five-half-fields-four-G5-and-current-zero-degree-G3-readback",
+            )
+            matches = (len(parts) == 8 and parts[:2] == ("results", "runs")
+                       and "/".join(parts[2:4]) in cases and parts[4:6] == ("output", "fields")
+                       and parts[6] in ("a0", "a30", "a45", "a60", "a90") and parts[7] == "progress.json")
         if member == "retired_free_iteration":
             parts = name.parts
             matches = (len(parts) == 8 and parts[:2] == ("results", "runs") and parts[2].isdigit()
@@ -293,7 +313,7 @@ def main():
             if not verify(item, member):
                 raise ValueError("Restoration did not produce the original body")
         restored += len(items)
-        restored_progress += sum(member in ("progress.json", "retired_free_iteration") for _, member in items)
+        restored_progress += sum(member in ("progress.json", "retired_free_iteration", "prior_half_iteration") for _, member in items)
         restored_indexes += sum(member == "index.json" for _, member in items)
         restored_summaries += sum(member == "ritz_summary.json" for _, member in items)
         restored_history_records += sum(member in ("restoration.json", "receipt.json") for _, member in items)

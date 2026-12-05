@@ -1,0 +1,39 @@
+{
+  "run_id": 47556082584,
+  "source_commit": "7419ec67b59e5301af4b3671832267b1c092cb01",
+  "archive_id": 15952686575,
+  "archive_name": "q151-extension-47556082584-1-H060-half0-original-native-equator-and-36-material-sources",
+  "archive_bytes": 214938967,
+  "archive_sha256": "ddf6f7206c213d17ad6ff2e1b6eb286958cbad4742a4086407a870fe7188a62f",
+  "original_job_id": 145786558140,
+  "source_programs": {
+    "scripts/amplitude_H060_half0_actual_equator_rows_and_material_phase_midpoints_4f20805d.py": "67acafa10d019f2aea8328daafed9e1701268579f07aec51b69ee35bcf1d77e6",
+    "scripts/amplitude_H060_fixed_half0_measured_exterior_peak_and_phase_midpoints_4f20805d.py": "9cb0885bc776f7469c56ebd13a1204f977548aba0efcb21599a78019e0ad523b",
+    "scripts/amplitude_H060_first5_F2p5_fixed_phase_correction_4f20805d.py": "f8946300c2e2f3fe0b0edaf35b21a61ee73c2026bfa7228deb39c9f6f19c8e52",
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  },
+  "source_plan": [
+    "parameters/H060_half0_actual_equator_rows_and_material_phase_midpoints_4f20805d.json",
+    "897f1770fb95865ac1d63da31902cd6c0a605a058da4a07d1615da01f8708a71"
+  ],
+  "source_job": [
+    "parameters/H060_half0_actual_equator_rows_and_material_phase_midpoints_4f20805d_job.json",
+    "7fff03f81a2bfe5d7d7f7ab441785ac6818413e4649bcc057a1d12b5cf239d56"
+  ],
+  "old_x_sha256": "a9e7b84b5592555cbf517ae65b183b862ff3b8a7c5ee45b7c7f6f30db7ec0c23",
+  "joint_x_sha256": "24ba120524e9c10c44e8c921c542dee43d3020a6f361b5f6a00316d1a3b285e8",
+  "current_G3_sha256": "79a17f3d0f47f11cb4e322f3e4abe04aba2398a23c0897df2606f17f35f30bc6",
+  "current_G5_sha256": "df37c3e31e547f50f6d014c5e7e06008d3575a925fa688d3e011155c0c8273f1",
+  "target_C_mm": 4.488711102974449,
+  "original_embedded_2985_x_sha256": "fd87f9600963f09d9306affdabd8a929743fd56b46ae80688aca250dc0fcd9f2",
+  "source_point_contract": "1dda008b53f99a48b7fc067ce15abe0b0f623e60033f8e0d7e0f8eaffa949a5c",
+  "source_frame_contract": "d09a0fd2f12a6b04ef1c1e6f2bd84856b255f1d65a168de9488d0bf9c485fe8e",
+  "source_point": [
+    "results/runs/47504220341/extension-1-H060-a0-a30-half-fields-actual-coefficient-checkpoint/output/fields/a0/result.json",
+    "f25edab4c7dd0399da3604039b8ce0af9bad5a1ffe7b99a446b03c7da6346ec9"
+  ],
+  "source_reference": [
+    "results/runs/47504220341/extension-1-H060-a0-a30-half-fields-actual-coefficient-checkpoint/output/joint_natural.json",
+    "f0b4f9553a8f9382a4ed80aba89b3a9a82b778e9f2e7c95f66faf1cdefb4b7ac"
+  ]
+}

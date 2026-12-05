@@ -1,0 +1,562 @@
+{
+  "schema": "q151-exact-git-retired-fixed-half-iterations-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "873ff642c37d335a775f64b035b49e1f4b04e054",
+  "project_tree": "b9e1056e8ad0528d90190fd8beb4df208858efe1",
+  "scope": "Historical iteration histories at i=12 from own earlier F15-to-F5 searches after five joint fields were measured for each listed H150 shell. Preserves original per-angle result files, coefficient/gradient/Hessian members, original ZIP sources, the D150 searches and all complete-cycle data.",
+  "evidence": {
+    "physical_receipts": {
+      "H010": {
+        "path": "results/source_receipts/H010_five_fixed_half_fields_joint_source_and_spatial_responses_4f20805d.json",
+        "bytes": 33580,
+        "sha256": "6a2ea70a20e37093459527fa3703fe76553154fb849c5e91b3fc30207b4b5e82"
+      },
+      "H020": {
+        "path": "results/source_receipts/H010_first5_chord_and_low30_checkpoint_H020_five_half_fields_4f20805d.json",
+        "bytes": 41572,
+        "sha256": "576768875e82df8b1dc9f3aecc89e9d45f91947ca9c43978c33f3f83c6cca3dc"
+      },
+      "H040": {
+        "path": "results/source_receipts/H040_five_fixed_half_fields_measured_joint_source_responses_4f20805d.json",
+        "bytes": 36728,
+        "sha256": "a898ed8c7e2e7c8acaa1351f9e2fa4ad4830ca7d386577f7c26428bd42538d61"
+      },
+      "H060": {
+        "path": "results/source_receipts/H060_five_fixed_half_fields_measured_joint_source_responses_4f20805d.json",
+        "bytes": 26214,
+        "sha256": "248504276c726276e1f9408764795f1a39a4c00f75a0ac3e73288ad1ad2b4efa"
+      },
+      "H080": {
+        "path": "results/source_receipts/H080_five_fixed_half_fields_measured_joint_source_responses_4f20805d.json",
+        "bytes": 36416,
+        "sha256": "615bfe25d3087545d820dcbb6db0d9b796a516835a37705e862c9c1b79d295f2"
+      }
+    },
+    "individual_bytes_sha256_git_blob_verified": true,
+    "original_files_read": 47,
+    "original_bytes": 1472454,
+    "markdown_scanned": 314,
+    "symlink_blobs_scanned": 6259,
+    "incoming_relative_links": 0,
+    "direct_markdown_links": 0
+  },
+  "files": [
+    {
+      "path": "results/runs/47464909476/extension-1-H080-five-half-fields-original-iterations-mapped-source-axis-replay/output/fields/a0/progress.json",
+      "bytes": 16585,
+      "git_blob": "5bc7f437463e2f808de069ca9d35d575409c7684",
+      "sha256": "816c1ad2d93a8bccde301710eba7c4d3d22a8fd2ab396c938a9403556e93c177",
+      "body": "H080",
+      "degree": 0,
+      "optimizer_status": "G3_iteration_budget",
+      "original_search_contract": "67b3e7ea33ea7b4f4e5634f3208ef5f2ed0e8f778579c4804a596d7189ecf85f",
+      "original_field_sha256": "9f692262ac59d65d28578e724ff09b2e568b75be37df700ef14ab35143271717"
+    },
+    {
+      "path": "results/runs/47464909476/extension-1-H080-five-half-fields-original-iterations-mapped-source-axis-replay/output/fields/a30/progress.json",
+      "bytes": 16725,
+      "git_blob": "0f53e0ea00764f8e8178e618e81bf15d88200b58",
+      "sha256": "de50ccca9322e672fa2b0196c36f05f9b207c2d2da0320a860993cf2dc906649",
+      "body": "H080",
+      "degree": 30,
+      "optimizer_status": "G3_iteration_budget",
+      "original_search_contract": "2679eda95f1744d979085ed9b9a7e57548f5851c3842d4292430c5d98d79f64c",
+      "original_field_sha256": "549088c59fb5c019b9cea68db479928b83c9bc20ac707a384e458912378d70be"
+    },
+    {
+      "path": "results/runs/47464909476/extension-1-H080-five-half-fields-original-iterations-mapped-source-axis-replay/output/fields/a45/progress.json",
+      "bytes": 16736,
+      "git_blob": "d4dd3c1dc21cd72f3bda8574ec5278e6e69d905c",
+      "sha256": "07cd8bea6a4b1b164ca1c1fe1d8648bad27b9cd72b12a3a32da6f7e2f6640f5e",
+      "body": "H080",
+      "degree": 45,
+      "optimizer_status": "G3_iteration_budget",
+      "original_search_contract": "d3cd98f2bd323f5d751be6a26484b209e29f816cd87a177dcc91f09543259b49",
+      "original_field_sha256": "87c71ab4db3bce9f86318be55673233652a4941548c895d4623cd7758ed16d13"
+    },
+    {
+      "path": "results/runs/47464909476/extension-1-H080-five-half-fields-original-iterations-mapped-source-axis-replay/output/fields/a60/progress.json",
+      "bytes": 16724,
+      "git_blob": "df4c8afd9259d6b343ead7cde863cbf936eee4cd",
+      "sha256": "4474fae209d91432dcb79bead68e186aa024b190151c0a6107f828d0fa3284e5",
+      "body": "H080",
+      "degree": 60,
+      "optimizer_status": "G3_iteration_budget",
+      "original_search_contract": "ce2e98d2a8800c0aed4824020bcda497dd0f75d5ecfd2ca2c02564636b2ccaf6",
+      "original_field_sha256": "3352a05ef1a2f9f6d1140f937c428ea9ef1b88cea7a5e9b867cde85c26a50858"
+    },
+    {
+      "path": "results/runs/47464909476/extension-1-H080-five-half-fields-original-iterations-mapped-source-axis-replay/output/fields/a90/progress.json",
+      "bytes": 16724,
+      "git_blob": "762fdd5d81bc9343e082cbb6bab1a41f9b059235",
+      "sha256": "696f07fad78786faa0ef5a3e41091fe4d24c37749cd1d9e507f846cc91ad9b53",
+      "body": "H080",
+      "degree": 90,
+      "optimizer_status": "G3_iteration_budget",
+      "original_search_contract": "01ba3db876f22901902ffcb4ac9f9639c36191016c27108ac21ee898370b819f",
+      "original_field_sha256": "3b8dc4b971bd6c029ce216d6e970b9f56d0bb86582c1af014ba5c8754b957d11"
+    },
+    {
+      "path": "results/runs/47468397611/extension-1-H150-h010-five-actual-half-fields-mapped-source-trial-energy-resume/output/fields/a0/progress.json",
+      "bytes": 17055,
+      "git_blob": "94fc0af257dca5d76ce898c19a7fe64e66d1bccd",
+      "sha256": "358fdce268680fa24e612727289faac3609ffda004e0f0317e451ef2fdf1802f",
+      "body": "H010",
+      "degree": 0,
+      "optimizer_status": "G3_iteration_budget",
+      "original_search_contract": "f6473d6fb3db6cd742dda75688b9241d006dc66119b5fb8c492f2aecab578fdd",
+      "original_field_sha256": "47cbfa2a8994842e9cc048b72fa2bfb1ecd1e3822e91b58ef8bcdd681995f9ff"
+    },
+    {
+      "path": "results/runs/47468397611/extension-1-H150-h010-five-actual-half-fields-mapped-source-trial-energy-resume/output/fields/a30/progress.json",
+      "bytes": 17522,
+      "git_blob": "db96bbf7511ce3a1002410314f1994c00a5ae3ee",
+      "sha256": "ac88c6013ed0e08e274a92aad76a8a95eb7d556bbc3de6d29cdfcb5281faf3b6",
+      "body": "H010",
+      "degree": 30,
+      "optimizer_status": "G3_iteration_budget",
+      "original_search_contract": "8bdce2d160f4ee9e5cc5fa9327f65935218d6b67c54b7a3102c46a55ec50da91",
+      "original_field_sha256": "2a9f25dd0c20f0bc13e0ffb64acedbffa145c6104c37c439245ff1ca476a988e"
+    },
+    {
+      "path": "results/runs/47468397611/extension-1-H150-h010-five-actual-half-fields-mapped-source-trial-energy-resume/output/fields/a45/progress.json",
+      "bytes": 17483,
+      "git_blob": "6855512f2230fa263ce97566e6477ef3d363b8d2",
+      "sha256": "1ba0fb9a98ee26c04df82f2c974d368a4f336aceb2dae5215923520fd1d8af8f",
+      "body": "H010",
+      "degree": 45,
+      "optimizer_status": "G3_iteration_budget",
+      "original_search_contract": "897fdece9b9ce71460cfb9782d2fb7211fe1e92afe200c1508fe1ef6cd0450de",
+      "original_field_sha256": "a91ce412c6c450a2305f3e38212072076a46fcfc4ccb6fa56d01e79e39645924"
+    },
+    {
+      "path": "results/runs/47468397611/extension-1-H150-h010-five-actual-half-fields-mapped-source-trial-energy-resume/output/fields/a60/progress.json",
+      "bytes": 17492,
+      "git_blob": "ee0544cb85582e2d4170f5b61c28c8fa1e7d1d1f",
+      "sha256": "6076f6ba7f3351da655c5d4b01f3eee3973c005b324b21969e04ccaf24ce6b2c",
+      "body": "H010",
+      "degree": 60,
+      "optimizer_status": "G3_iteration_budget",
+      "original_search_contract": "5860c9385e72988a097d4786e3c6809f54061151811e50d794a4251703376bcf",
+      "original_field_sha256": "8b090a2db16fbf77cbe32712c3f1e3fc835face957e111e1de6761298362ddb8"
+    },
+    {
+      "path": "results/runs/47468397611/extension-1-H150-h010-five-actual-half-fields-mapped-source-trial-energy-resume/output/fields/a90/progress.json",
+      "bytes": 17497,
+      "git_blob": "a50cf6557123ef53526afdbc3b303e49015867ec",
+      "sha256": "520a0a4af1cbd35847683b7f751e82265a42543d35a4ba7973f1914b6fe41ac2",
+      "body": "H010",
+      "degree": 90,
+      "optimizer_status": "G3_iteration_budget",
+      "original_search_contract": "ae291a86ccdb6dc58a5236cd29389491c8785b16289f6ddfbe56bc0c2a18fa4d",
+      "original_field_sha256": "49767bb32b5e7b8a6e5369c6e553479a242d81d7a788b9175b83bc5bf0d360e1"
+    },
+    {
+      "path": "results/runs/47468397611/extension-1-H150-h020-five-actual-half-fields-mapped-source-trial-energy-resume/output/fields/a0/progress.json",
+      "bytes": 17005,
+      "git_blob": "0e08f1e0b4bac3b674b5293feec7b738146859ab",
+      "sha256": "3991c869e6c9d5e7b62a29d6c1041707610c1cdf0fd6eee33ac3dc6ac98bc4d9",
+      "body": "H020",
+      "degree": 0,
+      "optimizer_status": "G3_iteration_budget",
+      "original_search_contract": "37af3a62df7a966b3842ff3a4bd2b618bffd598e539289ddf12c21a02899991d",
+      "original_field_sha256": "a6f9671f6a8c3d26c49417dc0a42be4be54c697cb759cb1457dfa105c873a749"
+    },
+    {
+      "path": "results/runs/47468397611/extension-1-H150-h020-five-actual-half-fields-mapped-source-trial-energy-resume/output/fields/a30/progress.json",
+      "bytes": 17233,
+      "git_blob": "a03a0b0d9648d95ea7a619d4bdc88b4a3fa14f0f",
+      "sha256": "72cf9726ede2d2d422b828a3e4bd93fd6130c15c8ef29ed8c720b99e0e616c45",
+      "body": "H020",
+      "degree": 30,
+      "optimizer_status": "G3_iteration_budget",
+      "original_search_contract": "604ff1722273f65fb421bdd4a32f95155c73ceb55034d325fd6c5a92702a8c35",
+      "original_field_sha256": "1f22e2d9c98e6f03cb5013220adac86887250dd34df88853c4d41841e108a18f"
+    },
+    {
+      "path": "results/runs/47468397611/extension-1-H150-h020-five-actual-half-fields-mapped-source-trial-energy-resume/output/fields/a45/progress.json",
+      "bytes": 17192,
+      "git_blob": "98ddf54200677b2f53af1bf1730ab08a1a638b41",
+      "sha256": "7c11a552bb868ea52894d266b9b47045c441195c3c94d42939563b4e74e63b22",
+      "body": "H020",
+      "degree": 45,
+      "optimizer_status": "G3_iteration_budget",
+      "original_search_contract": "5244d5c62efa6a3cf5e31a5879ea923e7b6c3b58cf34c8d05fba907a62507b36",
+      "original_field_sha256": "517e93915e5705c7498acb94fcdb3f5b6c6c5aff17dcf5e2e2e310d63a9a0e34"
+    },
+    {
+      "path": "results/runs/47468397611/extension-1-H150-h020-five-actual-half-fields-mapped-source-trial-energy-resume/output/fields/a60/progress.json",
+      "bytes": 17234,
+      "git_blob": "8b8afd64164af905429f7bf5271a9a48df4aaea8",
+      "sha256": "4f5b06954260522ddcb4d6dc237b6c496dc0d29151ade2df4b97b8cccd00eb33",
+      "body": "H020",
+      "degree": 60,
+      "optimizer_status": "G3_iteration_budget",
+      "original_search_contract": "9f743a64c06d257c63d0b4510e914554c1b36ce770609049ad4677cae4cff344",
+      "original_field_sha256": "9bc70ca6b83a29630cbcc773630129a7813048ecddb6a3874b2c2aa07185acf7"
+    },
+    {
+      "path": "results/runs/47468397611/extension-1-H150-h020-five-actual-half-fields-mapped-source-trial-energy-resume/output/fields/a90/progress.json",
+      "bytes": 17248,
+      "git_blob": "1ca8e49d764c0bf0ea4bb7e5bb206ca89ae81edb",
+      "sha256": "b1673bfbe8bce419695d36467cb2933763b7f9fafd54728713ab90ef262af879",
+      "body": "H020",
+      "degree": 90,
+      "optimizer_status": "G3_iteration_budget",
+      "original_search_contract": "3ad408f89e75657059292fe2a1b71ef07cc984de260e7e7321e315bb220d40b1",
+      "original_field_sha256": "7d12efed72a6b31a04e67c529d635ecec9e79367c31508d614d2a3e746108405"
+    },
+    {
+      "path": "results/runs/47468397611/extension-1-H150-h040-five-actual-half-fields-mapped-source-trial-energy-resume/output/fields/a0/progress.json",
+      "bytes": 17790,
+      "git_blob": "68611cb67afb7eaa0271015deba248e693ad42e1",
+      "sha256": "296cc13f8b943ee3e5d18650b9e14a57a80236ae120d8f0a78438637386d5d87",
+      "body": "H040",
+      "degree": 0,
+      "optimizer_status": "G3_iteration_budget",
+      "original_search_contract": "28f8e93c51657f56e56e9ddbc04e89cf6d423f05c74fc66a1049436a49518e9c",
+      "original_field_sha256": "b9ec4cf091be30471d5573129f48257ff147f093553f23ecb5ae0456db0e2d87"
+    },
+    {
+      "path": "results/runs/47468397611/extension-1-H150-h040-five-actual-half-fields-mapped-source-trial-energy-resume/output/fields/a30/progress.json",
+      "bytes": 18098,
+      "git_blob": "8b0e71c699905de538783b41b34abc5f34869571",
+      "sha256": "5814d76a47c5a7f9a9334815045a7d79f394ece0296ad8af231d5f10fc1a3c09",
+      "body": "H040",
+      "degree": 30,
+      "optimizer_status": "G3_iteration_budget",
+      "original_search_contract": "4097447e60ba27e7bc510202c8723be7904cc85fabc7bd5719a5c3f202b70c29",
+      "original_field_sha256": "030efad38cef0bf80d66ed7454e31592de1151b23dd4f30b1c69531ea525fec0"
+    },
+    {
+      "path": "results/runs/47468397611/extension-1-H150-h040-five-actual-half-fields-mapped-source-trial-energy-resume/output/fields/a45/progress.json",
+      "bytes": 17879,
+      "git_blob": "0b945bd54c9bcb571bbcece73530fa201abf1417",
+      "sha256": "b962c9845d374a9071a319c673a67bbc47a28d2314f5cf4847833f9e00492a0b",
+      "body": "H040",
+      "degree": 45,
+      "optimizer_status": "G3_iteration_budget",
+      "original_search_contract": "3fd03a9e616cf76fdee78890e1f3212f4634cfeb5520ceea93d2e87921731d61",
+      "original_field_sha256": "a8975170c5986feb3fa5569044f9be1c303b29f9e4afccdb3d0e009e0833dc8a"
+    },
+    {
+      "path": "results/runs/47468397611/extension-1-H150-h040-five-actual-half-fields-mapped-source-trial-energy-resume/output/fields/a60/progress.json",
+      "bytes": 17893,
+      "git_blob": "c9fb2d50620f20ee68c22f05f2bf49c756549ecd",
+      "sha256": "fad5d0845db501c7e1c8281ac8b66fac8584ad695f9c23b91754ceb8323d385e",
+      "body": "H040",
+      "degree": 60,
+      "optimizer_status": "G3_iteration_budget",
+      "original_search_contract": "01de1b41cd5692d90b73e8f156dd4a1eeb64e6cca83a2b958c658b5bfca1d0bd",
+      "original_field_sha256": "99174985ea32d30e9558980d68e44b3a898a3fae877159f56a165da78cef650d"
+    },
+    {
+      "path": "results/runs/47468397611/extension-1-H150-h040-five-actual-half-fields-mapped-source-trial-energy-resume/output/fields/a90/progress.json",
+      "bytes": 17916,
+      "git_blob": "b6f336d9330c38e1439d33044f7ebd801c6e6599",
+      "sha256": "ba6d987113e643e1285b6bafee07356e00d779f23938ec567ff04aa7f37121b1",
+      "body": "H040",
+      "degree": 90,
+      "optimizer_status": "G3_iteration_budget",
+      "original_search_contract": "532e6c43d6381ac1718687aafeea2e1688a2695c558117ac43e070291ce7291d",
+      "original_field_sha256": "2857310fb135ec5e5dd73786fe0add48cddcc1fafc5fa4b5090cf1d4946f3ba6"
+    },
+    {
+      "path": "results/runs/47477186826/extension-1-H060-five-half-fields-continue-from-current-force-and-inverse/output/fields/a0/progress.json",
+      "bytes": 37367,
+      "git_blob": "6d405ce6daaa7250ad438ccb05f65a987d4d42e2",
+      "sha256": "5524342a52f5c8430de9f627e66205fc5eeaa01e5514067c8a74cb758452ce59",
+      "body": "H060",
+      "degree": 0,
+      "optimizer_status": "correcting",
+      "original_search_contract": "1dda008b53f99a48b7fc067ce15abe0b0f623e60033f8e0d7e0f8eaffa949a5c",
+      "original_field_sha256": "0c34fbc7ae0b18d97bc4244f5752cebbd139c645f604c63c12be529fc71078c5"
+    },
+    {
+      "path": "results/runs/47477186826/extension-1-H060-five-half-fields-continue-from-current-force-and-inverse/output/fields/a30/progress.json",
+      "bytes": 32198,
+      "git_blob": "67ea8946f286424b00a222ef8af5d55b88f404f7",
+      "sha256": "83b9f2fcea53bab7e33a460ebe9fc4807cbe073f39584279f416d1672738930a",
+      "body": "H060",
+      "degree": 30,
+      "optimizer_status": "correcting",
+      "original_search_contract": "50a6a927ee892a7abcd92fa6892ba25c50a3ef5cd07aab04a185248d82e412fe",
+      "original_field_sha256": "b81166f9456cd84d38f71089cf0e43685bbf0b99cd71d396b926fc2813a7ba2c"
+    },
+    {
+      "path": "results/runs/47477186826/extension-1-H060-five-half-fields-continue-from-current-force-and-inverse/output/fields/a45/progress.json",
+      "bytes": 16719,
+      "git_blob": "544a10957200edf9f0116e39fd224413adcac89b",
+      "sha256": "ee8da03a1bafcdbff3db63f18f47048b6d2b1497f6de133094d555b326522d97",
+      "body": "H060",
+      "degree": 45,
+      "optimizer_status": "correcting",
+      "original_search_contract": "5585c80888c7d854fec7dc148c411e08cd976dec190b5a2f3274cc6d36a775fd",
+      "original_field_sha256": "2bf14fcdb44535042d7443656745137a9fe20b5161f5dca1f362518a0f507686"
+    },
+    {
+      "path": "results/runs/47477186826/extension-1-H060-five-half-fields-continue-from-current-force-and-inverse/output/fields/a60/progress.json",
+      "bytes": 16704,
+      "git_blob": "fde25eab3f51c5e6ee21dc722dcfeec1809d75b8",
+      "sha256": "474f033d7251948f63b3a32ea7f473ff765acf21bfc79a4c7e616bb8b4a2e9c2",
+      "body": "H060",
+      "degree": 60,
+      "optimizer_status": "correcting",
+      "original_search_contract": "2fb8fb6ba4a6f32e3d3da8b446d11b0a5ca90b73ae8148ef59c1625d4bdddd8d",
+      "original_field_sha256": "fe9f4fbe7330e121b6514b48fbbf9e201c4990efd4e06e9476503242fa4484a3"
+    },
+    {
+      "path": "results/runs/47477186826/extension-1-H060-five-half-fields-continue-from-current-force-and-inverse/output/fields/a90/progress.json",
+      "bytes": 16713,
+      "git_blob": "582d7755e7458602b87e5f564596ad6955105bd9",
+      "sha256": "0a067a63cfdbbafface81611086ac4e82f27b804386ff6699c35034d365f87e5",
+      "body": "H060",
+      "degree": 90,
+      "optimizer_status": "correcting",
+      "original_search_contract": "b5a6c3458fc03ae4dca616f7866fe30ca567a07d2d4fdb17f1725cf4fe8f0883",
+      "original_field_sha256": "e880ba9f89d2093790384183117fc90da4c8f72d56668161f1b86025a058b45d"
+    },
+    {
+      "path": "results/runs/47491015309/extension-1-H020-five-half-fields-short-G3-search-from-measured-force-and-inverse/output/fields/a0/progress.json",
+      "bytes": 48669,
+      "git_blob": "89b8a8ddd568a94765c6ae4fb17cb83f11faa656",
+      "sha256": "39a14ed3da83c80c03c239dd9431440ddab707f5f7eae9747050b4d1c78583f2",
+      "body": "H020",
+      "degree": 0,
+      "optimizer_status": "G3_assessed",
+      "original_search_contract": "37af3a62df7a966b3842ff3a4bd2b618bffd598e539289ddf12c21a02899991d",
+      "original_field_sha256": "e357a41ee3c141c40a40e77ca11087d022673d16398dad6a96eebca9d4083dc3"
+    },
+    {
+      "path": "results/runs/47491015309/extension-1-H020-five-half-fields-short-G3-search-from-measured-force-and-inverse/output/fields/a30/progress.json",
+      "bytes": 48914,
+      "git_blob": "2b299848c3db62300ea4bf1f57455874fdc5781e",
+      "sha256": "486230cdb318649c3cd67dea05b21635d371b2822a9409cf4bbb8cdf0b3e6db7",
+      "body": "H020",
+      "degree": 30,
+      "optimizer_status": "G3_assessed",
+      "original_search_contract": "604ff1722273f65fb421bdd4a32f95155c73ceb55034d325fd6c5a92702a8c35",
+      "original_field_sha256": "4f6f9ac8b072b9742c46eb444b5e1bdac484a6deef2aab6705d12bd422733b2e"
+    },
+    {
+      "path": "results/runs/47491015309/extension-1-H020-five-half-fields-short-G3-search-from-measured-force-and-inverse/output/fields/a45/progress.json",
+      "bytes": 48817,
+      "git_blob": "650c4001f54dee7e81bd9bf20351dcb7cbb9c0c6",
+      "sha256": "a2160034cefed73b45a059d5f4d8c6ced65f5ed5456457c530f97729928ec2d8",
+      "body": "H020",
+      "degree": 45,
+      "optimizer_status": "G3_iteration_budget",
+      "original_search_contract": "5244d5c62efa6a3cf5e31a5879ea923e7b6c3b58cf34c8d05fba907a62507b36",
+      "original_field_sha256": "cc5c57c1649b56c0632763dfbd8aac84b13f7f021ebef2c135d5998b5b9bd774"
+    },
+    {
+      "path": "results/runs/47491015309/extension-1-H020-five-half-fields-short-G3-search-from-measured-force-and-inverse/output/fields/a60/progress.json",
+      "bytes": 48884,
+      "git_blob": "d7e07d7d01dfdf8c20eb51060066f2e99f7369c2",
+      "sha256": "dc1c582bdba604187853d24e40fb5c1d45da838fef6308f5c44f94d88271fbd4",
+      "body": "H020",
+      "degree": 60,
+      "optimizer_status": "G3_assessed",
+      "original_search_contract": "9f743a64c06d257c63d0b4510e914554c1b36ce770609049ad4677cae4cff344",
+      "original_field_sha256": "6a38dff73d67fbda10ea4b42618f1eba7d17d91f21928126a070abe5da5e113a"
+    },
+    {
+      "path": "results/runs/47491015309/extension-1-H020-five-half-fields-short-G3-search-from-measured-force-and-inverse/output/fields/a90/progress.json",
+      "bytes": 48879,
+      "git_blob": "0e1029e6964b6cabd80d31489da932a2dcc3be9b",
+      "sha256": "48cb89186a8d1a9878300939f511bbbbc6f7ee54fda195b3e235b6a31c6ceccf",
+      "body": "H020",
+      "degree": 90,
+      "optimizer_status": "G3_assessed",
+      "original_search_contract": "3ad408f89e75657059292fe2a1b71ef07cc984de260e7e7321e315bb220d40b1",
+      "original_field_sha256": "26ff0c5c69bfc627f199062ee4e9d20fb29c7614f246920c898b06a1611a12a4"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-H010-five-half-fields-short-G3-search-from-measured-force-and-inverse/output/fields/a0/progress.json",
+      "bytes": 41740,
+      "git_blob": "36fea908515b027cf10adaae839e4f8ebde826f8",
+      "sha256": "eee6f257068d1eb925ba7a133f6f6f34e57c7fb834e50b0e566235b6a3b9ec9f",
+      "body": "H010",
+      "degree": 0,
+      "optimizer_status": "G3_assessed",
+      "original_search_contract": "f6473d6fb3db6cd742dda75688b9241d006dc66119b5fb8c492f2aecab578fdd",
+      "original_field_sha256": "48a32c81675466ed6107a0f1880f428c7eb2e6e6b26496bde80edfe35c2f7a62"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-H010-five-half-fields-short-G3-search-from-measured-force-and-inverse/output/fields/a30/progress.json",
+      "bytes": 46289,
+      "git_blob": "7f1429ef9e59e1b0ca74ba31c46f81c224025b65",
+      "sha256": "b52a161ecaea6c833ad5f1283c60168c391c8e7e1a275f2b7419f0531c90d4fd",
+      "body": "H010",
+      "degree": 30,
+      "optimizer_status": "G3_assessed",
+      "original_search_contract": "8bdce2d160f4ee9e5cc5fa9327f65935218d6b67c54b7a3102c46a55ec50da91",
+      "original_field_sha256": "b2817bd3a8ff313583ca72113fb5ea71bfccab57af148e29b4fed2eeae45e5a5"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-H010-five-half-fields-short-G3-search-from-measured-force-and-inverse/output/fields/a45/progress.json",
+      "bytes": 44618,
+      "git_blob": "e8547b72617b61804ff6f7c14f0f7bac5be0a7d9",
+      "sha256": "dd458680d2d568c7f8639b200eac4e4df78b2d4dc212c5329506ed512bb9caa3",
+      "body": "H010",
+      "degree": 45,
+      "optimizer_status": "G3_assessed",
+      "original_search_contract": "897fdece9b9ce71460cfb9782d2fb7211fe1e92afe200c1508fe1ef6cd0450de",
+      "original_field_sha256": "e34b4e32cb55b9cbb8b83f401b8f132033bfdb9d5f7da6fe92e5244968a71ade"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-H010-five-half-fields-short-G3-search-from-measured-force-and-inverse/output/fields/a60/progress.json",
+      "bytes": 41185,
+      "git_blob": "f21bebab4c3116544cddbd14538f2481de146a62",
+      "sha256": "2ec7746f48ac85f17fb341fa8b0f620cbfc4cd0dc9c7a7bda4928c82b281be8a",
+      "body": "H010",
+      "degree": 60,
+      "optimizer_status": "G3_assessed",
+      "original_search_contract": "5860c9385e72988a097d4786e3c6809f54061151811e50d794a4251703376bcf",
+      "original_field_sha256": "dd4b64e024dd3e313e044727eb955592daf7cb9bdd686fcad1b6297705e66844"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-H010-five-half-fields-short-G3-search-from-measured-force-and-inverse/output/fields/a90/progress.json",
+      "bytes": 38529,
+      "git_blob": "bd586f41c724a411dcc11f55e1bebd13eae2c5dc",
+      "sha256": "7b7cc4949b8dbc90f66bbdf1bfc648270207a8d76faeda90c3dc63c1e457ed17",
+      "body": "H010",
+      "degree": 90,
+      "optimizer_status": "G3_assessed",
+      "original_search_contract": "ae291a86ccdb6dc58a5236cd29389491c8785b16289f6ddfbe56bc0c2a18fa4d",
+      "original_field_sha256": "ddf689aa40ed1589c3f7b0cb634a4c73b9d0961b259d238305e1c5414245c275"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-H040-five-half-fields-short-G3-search-from-measured-force-and-inverse/output/fields/a0/progress.json",
+      "bytes": 44062,
+      "git_blob": "b04f1d9149bf070643528a74312c9e546cc515e0",
+      "sha256": "38b25b933ae2724747806416664271bb25cc3af4ba0345585c7da77b51c99f98",
+      "body": "H040",
+      "degree": 0,
+      "optimizer_status": "correcting",
+      "original_search_contract": "28f8e93c51657f56e56e9ddbc04e89cf6d423f05c74fc66a1049436a49518e9c",
+      "original_field_sha256": "b40843134aa69e8926f5e30e7b7b3c00fd8c67fc2302e8f9de2855f98e565db2"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-H060-a0-a30-half-fields-actual-coefficient-checkpoint/output/fields/a0/progress.json",
+      "bytes": 44189,
+      "git_blob": "084364f890b00eabccd591e5e2488f9d996e2d29",
+      "sha256": "a0e7c27de45c61579531e00e7c8340f5ddf43161741dd9e864c71db074fd1638",
+      "body": "H060",
+      "degree": 0,
+      "optimizer_status": "G3_assessed",
+      "original_search_contract": "1dda008b53f99a48b7fc067ce15abe0b0f623e60033f8e0d7e0f8eaffa949a5c",
+      "original_field_sha256": "24ba120524e9c10c44e8c921c542dee43d3020a6f361b5f6a00316d1a3b285e8"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-H060-a0-a30-half-fields-actual-coefficient-checkpoint/output/fields/a30/progress.json",
+      "bytes": 51011,
+      "git_blob": "3e92083b8b25d4c97cf960a166057c86542d1cc9",
+      "sha256": "7cde1f32c484f2bf2a55f598e87697a5ce9467b00488a581d711ed9ee10f5f67",
+      "body": "H060",
+      "degree": 30,
+      "optimizer_status": "G3_assessed",
+      "original_search_contract": "50a6a927ee892a7abcd92fa6892ba25c50a3ef5cd07aab04a185248d82e412fe",
+      "original_field_sha256": "9dbd4dc98d731a9598c13cb6cea6998647124a836c3b96fbfa06f7514376cd1c"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-H060-a45-a60-a90-half-fields-actual-coefficient-checkpoint/output/fields/a45/progress.json",
+      "bytes": 48064,
+      "git_blob": "dfa8dcf6a4bd43b60231c10b9e1d0b92c51ad6b4",
+      "sha256": "51fe0b5ed386d9085e33f4399ecbddfe472397333d380b706dd214ae47602599",
+      "body": "H060",
+      "degree": 45,
+      "optimizer_status": "G3_assessed",
+      "original_search_contract": "5585c80888c7d854fec7dc148c411e08cd976dec190b5a2f3274cc6d36a775fd",
+      "original_field_sha256": "3b88eedf1a3ee1e69af0cf9a015f53b005d59fea01b7b7cac189b9fc0749a4b9"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-H060-a45-a60-a90-half-fields-actual-coefficient-checkpoint/output/fields/a60/progress.json",
+      "bytes": 49338,
+      "git_blob": "d6d1f2c611dca31ca92b09f8ea433eadb59b97e0",
+      "sha256": "2846337e34b13ba8a662f034160ac62fe7070ea0fbce31aebdfa9a4105d375c0",
+      "body": "H060",
+      "degree": 60,
+      "optimizer_status": "G3_assessed",
+      "original_search_contract": "2fb8fb6ba4a6f32e3d3da8b446d11b0a5ca90b73ae8148ef59c1625d4bdddd8d",
+      "original_field_sha256": "4d2987005ec7154acffa372d3893c16b0f0d17c8a1e7732a491fbfd3fb2c5f37"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-H060-a45-a60-a90-half-fields-actual-coefficient-checkpoint/output/fields/a90/progress.json",
+      "bytes": 50929,
+      "git_blob": "41b16b3784aa4208141e019a37244356f9ee4c96",
+      "sha256": "4b61b20d8cff1116651b6ba2747e76def38bb96448e572f692bc9acf0d27c3ef",
+      "body": "H060",
+      "degree": 90,
+      "optimizer_status": "G3_assessed",
+      "original_search_contract": "b5a6c3458fc03ae4dca616f7866fe30ca567a07d2d4fdb17f1725cf4fe8f0883",
+      "original_field_sha256": "c6c3fa36c5908ec9f9f7975e579c11ef135e11281876db4e47b296153b00e70d"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-H080-five-half-fields-short-G3-search-on-actual-material-axes/output/fields/a0/progress.json",
+      "bytes": 42507,
+      "git_blob": "fcaca0f236c1691e42b38f67530bb578ee868e7a",
+      "sha256": "c53629e83bec9352671bf9d1e1bd77e67bc6ec9399809d0704f24bd59755a966",
+      "body": "H080",
+      "degree": 0,
+      "optimizer_status": "G3_assessed",
+      "original_search_contract": "67b3e7ea33ea7b4f4e5634f3208ef5f2ed0e8f778579c4804a596d7189ecf85f",
+      "original_field_sha256": "c37a40446ae5ca7bff808f579f3d1b7331a54344ce04c0e6e1794af6c6cacfe7"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-H080-five-half-fields-short-G3-search-on-actual-material-axes/output/fields/a30/progress.json",
+      "bytes": 43881,
+      "git_blob": "8c316857756efeede2d5ae5cdc23fcc4c73f35e5",
+      "sha256": "a0918a09bb97480f69dc9c35b88143757bca91c16550362eba7bfe7d00f88417",
+      "body": "H080",
+      "degree": 30,
+      "optimizer_status": "G3_assessed",
+      "original_search_contract": "2679eda95f1744d979085ed9b9a7e57548f5851c3842d4292430c5d98d79f64c",
+      "original_field_sha256": "b8a5ed3111854b97f43e45496b4fa3c9304c6cd12b02e450db96ae9bb5e7c76e"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-H080-five-half-fields-short-G3-search-on-actual-material-axes/output/fields/a45/progress.json",
+      "bytes": 42812,
+      "git_blob": "043133d8f79b607103b158affcf166cb0da35602",
+      "sha256": "011282a1c4b61ca38119402ab49f7d64ece86d11e461167377971ef729affc8a",
+      "body": "H080",
+      "degree": 45,
+      "optimizer_status": "G3_assessed",
+      "original_search_contract": "d3cd98f2bd323f5d751be6a26484b209e29f816cd87a177dcc91f09543259b49",
+      "original_field_sha256": "53afc1293d73f102805f09b3a385ac9b60a8491bb64a3602199d868a7bb9d14b"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-H080-five-half-fields-short-G3-search-on-actual-material-axes/output/fields/a60/progress.json",
+      "bytes": 43885,
+      "git_blob": "eb83f257522f3931fdff1b0ed2008cefc7598dcf",
+      "sha256": "7a14e5ca8db6fcccee72d6c2e9cd3b6ca0be4c13be31dc4ed32cb1406f6f8da9",
+      "body": "H080",
+      "degree": 60,
+      "optimizer_status": "G3_assessed",
+      "original_search_contract": "ce2e98d2a8800c0aed4824020bcda497dd0f75d5ecfd2ca2c02564636b2ccaf6",
+      "original_field_sha256": "e0e1413d5ac1756162922e23e07769d2ea753026fc3eb893897fa6d364c24cd8"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-H080-five-half-fields-short-G3-search-on-actual-material-axes/output/fields/a90/progress.json",
+      "bytes": 45461,
+      "git_blob": "ca3b21e05a0a3515e2136d3531ca8d93b98e1907",
+      "sha256": "1ab144e8fa73324c69c424f808a6f0b2dfe635a346895af88ba07e2261c6d0f3",
+      "body": "H080",
+      "degree": 90,
+      "optimizer_status": "G3_assessed",
+      "original_search_contract": "01ba3db876f22901902ffcb4ac9f9639c36191016c27108ac21ee898370b819f",
+      "original_field_sha256": "e3fbf29ea93fc886046688b27fe500b53d5815b6ee385f6dd3de1cfdf2149241"
+    },
+    {
+      "path": "results/runs/47536379766/extension-1-H040-five-half-fields-four-G5-and-current-zero-degree-G3-readback/output/fields/a0/progress.json",
+      "bytes": 44059,
+      "git_blob": "9dffa1e1bebf68f8189353b59cb09b6d96426018",
+      "sha256": "6cac70916ab1c4009accdcd1c8de29ac770bd4ff4e5e89c6ccd3851438005e13",
+      "body": "H040",
+      "degree": 0,
+      "optimizer_status": "G3_assessed",
+      "original_search_contract": "28f8e93c51657f56e56e9ddbc04e89cf6d423f05c74fc66a1049436a49518e9c",
+      "original_field_sha256": "b40843134aa69e8926f5e30e7b7b3c00fd8c67fc2302e8f9de2855f98e565db2"
+    }
+  ]
+}

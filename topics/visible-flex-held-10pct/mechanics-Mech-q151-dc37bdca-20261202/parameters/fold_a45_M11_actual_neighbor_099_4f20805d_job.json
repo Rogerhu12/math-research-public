@@ -1,0 +1,18 @@
+{
+  "name": "a45-M11-local-fold-099-wall-from-original-connected-center",
+  "script": "fold_a45_M11_two_positive_walls_from_own_measured_center_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a45_M11_actual_neighbor_099_4f20805d.json",
+    "--request-sha",
+    "ab729d96d2f164634499510b8b999193529aba8604f76d64d641799295fdbb69",
+    "--minutes",
+    "265"
+  ]
+}
