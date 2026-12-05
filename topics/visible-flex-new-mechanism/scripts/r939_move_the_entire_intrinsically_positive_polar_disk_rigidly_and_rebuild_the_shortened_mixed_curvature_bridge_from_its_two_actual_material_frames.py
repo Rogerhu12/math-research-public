@@ -133,14 +133,14 @@ def main(a,c):
     uv=TAU*(np.arange(97)+.431)/97;V=src.read(xv,uv)
     for t in (.25,.5,.75,1):
         lower=hard.get(False,t,x[lo],u)[:,:,up];pose_tests=select(net,lower)
-        record=dict(t=t,screened=pose_tests,families=[]);choices=[pose_tests[0]['parameters'],[0.,0.,0.,0.]]
+        record=dict(t=t,screened=pose_tests,families=[]);output['times'].append(record);save();choices=[pose_tests[0]['parameters'],[0.,0.,0.,0.]]
         horizontal=next(q['parameters'] for q in pose_tests if q.get('common_rigid_pose_of_reflected_caps'))
         if np.linalg.norm(choices[0])<1.e-5:choices=choices[:1]
         if min(np.linalg.norm(np.subtract(horizontal,q)) for q in choices)>.002:choices.append(horizontal)
         for i,par in enumerate(choices):
             rims=Rims(src,hard,a,c,t,cut,np.array(par));best=None;rows=[]
             for rr,rp,ra in ((.22,.22,.22),(.12,.31,.18),(.37,.19,.31)):
-                b=base.transport.World(rims,t,TAU*np.arange(640)/640,0.,rr,rp,ra)
+                b=base.transport.World(rims,t,TAU*(np.arange(640)+.281)/640,0.,rr,rp,ra)
                 Y=rims.read(b,xv,uv,V);stats=base.transport.graph.full(Y,V,xv,uv)
                 merit=max(abs(np.log(stats['mu'])))+1.2*np.log1p(max(0.,R*max(abs(np.asarray(stats['principal'])))-1))+6*max(q['penetration'] for q in stats['normal_balls'])
                 rows.append(dict(widths=[rr,rp,ra],diagnostics=stats,score=float(merit)))
@@ -152,7 +152,7 @@ def main(a,c):
             proof_set=np.concatenate((Z[0,0],Z[0,np.flatnonzero(x>=cut)[::3]].reshape(-1,3)))
             full['candidate_final_support_width']=hull_width(proof_set)
             record['families'].append(dict(poses=par,proposals=rows,chosen=widths,complete=full))
-        output['times'].append(record);save()
+            save()
     output['status']='complete';save()
 
 
