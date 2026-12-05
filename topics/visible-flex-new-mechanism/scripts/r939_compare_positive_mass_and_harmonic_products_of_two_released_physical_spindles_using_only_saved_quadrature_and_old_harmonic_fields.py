@@ -132,14 +132,25 @@ def main():
             form,data,state,product,geometry=current[index]
             if not np.array_equal(form.P,ref[0].P):raise ArithmeticError('Physical bodies have different hard traces')
             read=core.compare(state,ref[2]);top=[]
-            for branch,A,B,kind,factor in (
-                ('moving_dual',state['lower'],ref[2]['upper'],'dual',1),
-                ('moving_primal',ref[2]['lower'],state['upper'],'primal',-1),
-                ('moving_mass',product['mass_response'],ref[3]['mass_response'],'mass',1),
-                ('moving_mass_denominator',ref[3]['mass_response'],product['mass_response'],'mass',-1)):
+            invariant=np.flatnonzero(np.ptp(form.P[form.na:],axis=0)<5e-13)
+            if len(invariant)<2:raise ArithmeticError('Missing constant upper-rim trace space')
+            ix=np.ix_(invariant,invariant)
+            invread=core.compare({'upper':state['upper'][ix],'lower':state['lower'][ix]},
+                                {'upper':ref[2]['upper'][ix],'lower':ref[2]['lower'][ix]})
+            branches=[
+                ('moving_dual',state['lower'],ref[2]['upper'],'dual',1,None),
+                ('moving_primal',ref[2]['lower'],state['upper'],'primal',-1,None),
+                ('moving_mass',product['mass_response'],ref[3]['mass_response'],'mass',1,None),
+                ('moving_mass_denominator',ref[3]['mass_response'],product['mass_response'],'mass',-1,None),
+                ('upper_mark_invariant_dual',state['lower'][ix],ref[2]['upper'][ix],'dual',1,invariant),
+                ('upper_mark_invariant_primal',ref[2]['lower'][ix],state['upper'][ix],'primal',-1,invariant)]
+            for branch,A,B,kind,factor,indices in branches:
                 val,V=eigh(A,B)
                 for rank in range(1,cfg['stress_modes']+1):
-                    lam=float(val[-rank]);v=V[:,-rank]
+                    lam=float(val[-rank])
+                    if indices is None:v=V[:,-rank]
+                    else:
+                        v=np.zeros(form.P.shape[1]);v[indices]=V[:,-rank]
                     Q=form.stress(product if kind=='mass' else state,v,kind)
                     if factor<0:Q*=-lam
                     hcov=height_covector(data,geometry,Q)
@@ -160,7 +171,7 @@ def main():
                 conditional_common_metric_epsilon=(ratio-1)/(ratio+1),
                 conditional_initial_reference_epsilon=max((forward*forward-1)/(forward*forward+1),1-1/reverse),
                 requires_directed_integrals=True,mass_product_ratios_are_not_alone_an_error_certificate=True,
-                stresses=top))
+                upper_boundary_invariant_indices=invariant,upper_boundary_invariant_comparison=invread,stresses=top))
     emit('complete',dict(counts=counts,scientific_wall_ns=time.perf_counter_ns()-start,
          definitions=definitions,source_surfaces_unchanged=True,old_systems_not_resolved=True,
          files=[dict(name=p.name,bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest())
