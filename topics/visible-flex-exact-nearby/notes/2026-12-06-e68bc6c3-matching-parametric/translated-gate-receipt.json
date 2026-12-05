@@ -1,0 +1,36 @@
+{
+  "node": "v24.22.3",
+  "parameter": {
+    "t": 0,
+    "s": [
+      0,
+      0.0625
+    ],
+    "coordinate": "z=y-.005s"
+  },
+  "trialsUncompressed": {
+    "m": "85507f4d9548af9d22f30a946dbc193dca160fadea726ad714c2c3ab5aac589b",
+    "zero": "2d1d84d9edb938d6bc166e63bcbbfdeee763eb04dd170ffc3b71c4273694a63d",
+    "p": "37f5d96ba818548ae9c336273394a5ee709dda5e6cbfc59bfa5950b4d12d4782",
+    "translated": "d18938554522971776e3ae547eb2f4d0e73b91b2c65b01860bcfae85cfae5b2f"
+  },
+  "geometry": "4f3502ce28773a246bb118499b83ec0c02d0addbf49dde10c36ebcd85e3822f9",
+  "orderedShards": "a3e268d382f330ce779df0f14e53040456dc68764b0ec9cf15bc527f9ec9c17f",
+  "weights": "f501c8acee755a72ae5a3b20791c6772733a1a59a471d318e45f1dd75373bd29",
+  "factorCheck": {
+    "count": 996,
+    "minA": 1.0135598480144978,
+    "minK": 0.024999999895694507
+  },
+  "budget": {
+    "first": 93,
+    "end": 922,
+    "leaves": 996,
+    "z0": 0.6032064861910349,
+    "z1": 0.6284977435660741,
+    "addedAtLeft": "106496243374763293071119",
+    "signedFractionLower": "1001246312890442684344",
+    "admissibilityLower": "136939245700228234175236930511",
+    "scale": "1000000000000000000000000000000"
+  }
+}
