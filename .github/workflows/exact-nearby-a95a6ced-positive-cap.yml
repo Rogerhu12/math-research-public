@@ -1,0 +1,78 @@
+name: Exact nearby physical positive-cap cell validation
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-cap/design.mjs"
+      - "topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-cap/validate.cjs"
+      - ".github/workflows/exact-nearby-a95a6ced-positive-cap.yml"
+
+permissions:
+  contents: read
+
+env:
+  CAP_DIR: topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-cap
+
+jobs:
+  reference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      trial: ${{ steps.hash.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-cap/
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-physical-mixed-potential.mjs
+            /topics/visible-flex-exact-nearby/results/R395-positive-cap-budget.mjs
+            /topics/visible-flex-exact-nearby/results/R399-physical-mixed-disk-check.mjs
+      - name: Select the common finite trial
+        id: hash
+        run: |
+          set -euo pipefail
+          node --max-old-space-size=4096 "$CAP_DIR/design.mjs" "$RUNNER_TEMP/trial.json"
+          trial_hash=$(sha256sum "$RUNNER_TEMP/trial.json" | cut -d' ' -f1)
+          echo "sha=$trial_hash" >> "$GITHUB_OUTPUT"
+          sha256sum "$CAP_DIR/design.mjs" "$CAP_DIR/validate.cjs"
+      - name: Verify the amplitude, strict rim and two polar circles
+        run: |
+          set -euo pipefail
+          node --max-old-space-size=3072 "$CAP_DIR/validate.cjs" "$RUNNER_TEMP/trial.json" polar | tee "$RUNNER_TEMP/positive-polar.txt"
+          sha256sum "$RUNNER_TEMP/positive-polar.txt"
+
+  annulus:
+    needs: reference
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
+    env:
+      EXPECTED_TRIAL_SHA: ${{ needs.reference.outputs.trial }}
+      CAP_SHARD: ${{ matrix.shard }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-cap/
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-physical-mixed-potential.mjs
+            /topics/visible-flex-exact-nearby/results/R395-positive-cap-budget.mjs
+            /topics/visible-flex-exact-nearby/results/R399-physical-mixed-disk-check.mjs
+      - name: Verify one fixed residue class of all continuous annular segments
+        run: |
+          set -euo pipefail
+          node --max-old-space-size=4096 "$CAP_DIR/design.mjs" "$RUNNER_TEMP/trial.json"
+          echo "$EXPECTED_TRIAL_SHA  $RUNNER_TEMP/trial.json" | sha256sum --check
+          node --max-old-space-size=3072 "$CAP_DIR/validate.cjs" "$RUNNER_TEMP/trial.json" shard "$CAP_SHARD" 6 | tee "$RUNNER_TEMP/positive-shard.txt"
+          sha256sum "$RUNNER_TEMP/positive-shard.txt"
