@@ -18,7 +18,7 @@ The derivative is the previously established post-chart constant term; no old de
 
 ## Actual steps and numerical certificates
 
-The per-native-node trust interval was $\pm0.04$ in each of the sixteen variables. Each direction requested a 2% decrease of the preceding complete sampled error, allowed the registered common slack only on the metric rows, and minimized the same physical-coordinate quadratic under the original-unit KKT gate. All three directions were accepted at amplitude one.
+The per-native-node trust interval was $\pm0.04$ in each of the sixteen variables. Each direction requested a 2% decrease of the preceding complete sampled error, allowed the registered common slack only on the metric rows, and minimized the squared Euclidean norm of the sixteen constant increments under the original-unit KKT gate. All three directions were accepted at amplitude one.
 
 | Step | Metric rows in its completed model | Minimum model metric slack | Actual complete sampled maximum | New target queries | New anchor six-jet points |
 | --- | ---: | ---: | ---: | ---: | ---: |
