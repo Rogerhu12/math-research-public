@@ -1,0 +1,55 @@
+name: Exact rational checks of vertex-box projection angle bounds
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-exact-rational-vertex-box-projection-check-20261205.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rational-projection:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 10
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      KERNEL_BLOB: 'c306824dc18e0f3e143ac7c78dd09ac9dbaa9a3c'
+      CHECK_BLOB: 'e7ff42ca3ba39913f87a665c0cf672ffdcf1e749'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_bound_affine_projection_angles_from_actual_vertex_enclosures_with_exact_rational_polygon_extrema.py
+            /topics/visible-flex-new-mechanism/scripts/r939_check_rational_vertex_box_bounds_on_exact_spherical_projection_cases.py
+      - name: Check the two exact source blobs
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib, os
+          root=Path('topics/visible-flex-new-mechanism/scripts')
+          pairs=[
+            ('r939_bound_affine_projection_angles_from_actual_vertex_enclosures_with_exact_rational_polygon_extrema.py','KERNEL_BLOB'),
+            ('r939_check_rational_vertex_box_bounds_on_exact_spherical_projection_cases.py','CHECK_BLOB')]
+          for name,key in pairs:
+              content=(root/name).read_bytes()
+              digest=hashlib.sha1(b'blob '+str(len(content)).encode()+b'\0'+content).hexdigest()
+              assert digest==os.environ[key],(name,digest,os.environ[key])
+          print('RATIONAL_VERTEX_BOX_SOURCE_PINS_OK')
+          PY
+      - name: Compare against exact spherical projection and orientation identities
+        shell: bash
+        run: |
+          python3 topics/visible-flex-new-mechanism/scripts/r939_check_rational_vertex_box_bounds_on_exact_spherical_projection_cases.py --out rational-projection-check
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: rational-vertex-box-projection-check
+          path: rational-projection-check/
+          if-no-files-found: warn
+          retention-days: 30
