@@ -12,10 +12,16 @@ def main():
         row=dict(kind=kind,seconds=time.perf_counter()-start,**kw);rows.append(row);(out/'summary.json').write_text(json.dumps(rows,default=base.prev.base.mat.scalar,allow_nan=False))
         print('REGISTERED_ORDERED_SPATIAL',kind,json.dumps(row,default=base.prev.base.mat.scalar)[:4800],flush=True)
     read=lambda p:base.prev.base.base.read(folder/p)
+    prev_from_w=base.prev.base.base.from_w
     M=movie.Movie(cfg,folder);cap=M.cap(1.);H=base.prev.base.hard_frame(*M.hard(1.));cal=[base.area.Axis(i,cap,op) for i in (0,1)]
     effects=lambda a:[(s,np.array([a])) for s in cal]
     prev=base.prev;frames=[];archives=[]
+    counts={k:0 for k in ['reduced_conic_matrices_formed','new_reduced_conic_solves','full_original_kkt_checks','new_cuts_added']}
     for k in range(4):
+        if cfg.get('retained_ordered_model'):
+            for i in (2*k,2*k+1):
+                d=read(f'ordered-spindle-material-{i}.npz');archives.append(d);frames.append(prev_from_w(d['W']))
+            continue
         for raw,actions in [(f'selected-8-{k}.npz',M.after_joint(1.)),(f'eight-atlas-bent-original-material-{k}.npz',[])]:
             d=read(raw);F=base.compose(prev.base.base.from_w(d['W']),actions);archives.append(d);frames.append(F)
     ix=np.linspace(0,len(archives[0]['x'])-1,25,dtype=int);direct=M.eval(1.,archives[0]['x'][ix],archives[0]['u'][ix],True)
@@ -29,7 +35,11 @@ def main():
     for step in range(op['steps']):
         geom,F,G0=base.choose(frames,archives,op);theta=op['angle']+step*op['turn']
         broad=base.make(op,cap,theta,step);bf,origin=base.local.select(frames,cap,op);sf=E.fields(S,R,cap,op);fields=broad+bf+sf
-        sol,report,pred,area_col=base.fit(F,G0,H,E,S,R,fields,cal,op,1.,step,out,geom)
+        if cfg.get('retained_ordered_model'):
+            from r939_recover_the_full_phase_independent_spindle_shape_model_and_exchange_active_lorentz_cones_under_the_actual_area_constraint import solve
+            sol,report,pred,area_col=solve(F,G0,H,E,S,R,fields,cal,op,1.,step,out,geom,cfg,folder,counts)
+        else:
+            sol,report,pred,area_col=base.fit(F,G0,H,E,S,R,fields,cal,op,1.,step,out,geom)
         split=np.split(sol,np.cumsum([f.size for f in fields])[:-1])
         def scaled(a):
             act=list(zip(fields,[a*d for d in split]))
@@ -76,5 +86,5 @@ def main():
     files=[]
     for path in sorted(out.glob('*.npz')):
         with path.open('rb') as fh:files.append(dict(name=path.name,bytes=path.stat().st_size,sha256=hashlib.file_digest(fh,'sha256').hexdigest()))
-    (out/'retained-files.json').write_text(json.dumps(files));emit('complete',positive_steps=accepted,definitions=[v for v in files if v['name'].startswith('accepted-')])
+    (out/'retained-files.json').write_text(json.dumps(files));emit('complete',positive_steps=accepted,conic_work=counts,definitions=[v for v in files if v['name'].startswith('accepted-')])
 if __name__=='__main__':main()
