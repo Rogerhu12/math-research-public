@@ -1,0 +1,83 @@
+name: Exact nearby frozen-root second-moment comparison
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/exact-nearby-a95a6ced-root-moment.yml"
+      - "topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-root-moment/*.mjs"
+      - "topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-root-moment/*.cjs"
+      - "topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-exact-384-mixed-cap-input.json"
+
+permissions:
+  contents: read
+
+env:
+  CASE_DIR: topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-root-moment
+
+jobs:
+  select:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-root-moment/
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-exact-384-mixed-cap-input.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-physical-mixed-potential.mjs
+      - name: Generate and check both fixed trials
+        run: |
+          set -euo pipefail
+          node "$CASE_DIR/select.mjs" "$RUNNER_TEMP/selected"
+          sha256sum "$CASE_DIR"/*.mjs "$CASE_DIR"/*.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: selected-positive-root-moment
+          path: ${{ runner.temp }}/selected/
+          if-no-files-found: error
+          retention-days: 2
+
+  continuous:
+    needs: select
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        part: [root, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    env:
+      PART: ${{ matrix.part }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-root-moment/
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-cap/validate.cjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-exact-384-mixed-cap-input.json
+            /topics/visible-flex-exact-nearby/results/R395-positive-cap-budget.mjs
+            /topics/visible-flex-exact-nearby/results/R399-physical-mixed-disk-check.mjs
+      - uses: actions/download-artifact@v4
+        with:
+          name: selected-positive-root-moment
+          path: ${{ runner.temp }}/selected
+      - name: Verify the continuous physical fields for this part
+        run: |
+          set -euo pipefail
+          input="$RUNNER_TEMP/selected"
+          if [[ "$PART" == root ]]; then
+            node --max-old-space-size=3072 "$CASE_DIR/annulus-validate.cjs" "$input/annulus.json" polar | tee "$RUNNER_TEMP/polar.txt"
+            node --max-old-space-size=3072 "$CASE_DIR/root-validate.cjs" "$input/root.json" "$input/annulus.json" | tee "$RUNNER_TEMP/root.txt"
+            sha256sum "$RUNNER_TEMP/polar.txt" "$RUNNER_TEMP/root.txt"
+          else
+            node --max-old-space-size=3072 "$CASE_DIR/annulus-validate.cjs" "$input/annulus.json" shard "$PART" 12 | tee "$RUNNER_TEMP/annulus.txt"
+            sha256sum "$RUNNER_TEMP/annulus.txt"
+          fi
