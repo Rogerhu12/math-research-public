@@ -920,7 +920,7 @@ D150原两环的全部3009控制列、保留2985列及本身40°/45°原场的�
 
 ### 本会话旧大运行清单的原件恢复
 
-`results/source_receipts/archived_run_manifest_bodies_4f20805d.json`登记从当前主线移出的旧`run.json`正文，逐件保留原提交、Git对象号、字节数及SHA-256。它们仍在Git历史中；没有重新计算物理结果。首批只选择本会话在47300000000之前、生产脚本名带`4f20805d`且至少150000字节的旧运行清单；第171批沿用相同选择与恢复方法，将运行号截止扩至47430000000。171实际移出12件、2787372字节，精确恢复登记共67件；第175批请求把截止扩至47474000000、正文最小尺寸改为50000字节，并在选择时给完整恢复索引保留原100 KB上限的余量，不包含逐点数值、CSV、PNG或其他会话。工作流在运行原读件程序前自动恢复原件；独立复现时先在工程目录执行：
+`results/source_receipts/archived_run_manifest_bodies_4f20805d.json`登记从当前主线移出的旧`run.json`正文，逐件保留原提交、Git对象号、字节数及SHA-256。它们仍在Git历史中；没有重新计算物理结果。首批只选择本会话在47300000000之前、生产脚本名带`4f20805d`且至少150000字节的旧运行清单；第171批沿用相同选择与恢复方法，将运行号截止扩至47430000000。171实际移出12件、2787372字节，精确恢复登记共67件；第175批把截止扩至47474000000、正文最小尺寸改为50000字节，实际再移出91件、10073273字节，恢复登记共158件；应用时目录为192632402字节。完整恢复索引69329字节，仍在原100 KB上限内，不包含逐点数值、CSV、PNG或其他会话。工作流在运行原读件程序前自动恢复原件；独立复现时先在工程目录执行：
 
 ```bash
 python scripts/restore_archived_run_manifests_4f20805d.py
@@ -959,3 +959,16 @@ node scripts/receive_a30_h00365_joint_three_measured_sections_and_reaction_brack
 ### 0.4 mm软指同步去115°实场
 
 从本工程目录执行 `node scripts/contact_H040_soft_sync_out115_actual634_phase_received_4f20805d.mjs . /tmp/q151-H040-soft-sync115.json`。只读重建的JSON应有SHA-256 `ec444cdb8d12ccfa15ec43305399d062a49d20f8c3cb6826e6ad33c9255b989a`。参数绑定运行47450905019、59454字节工件及原634维终场、已存材料与接触梯度、指行程、七行极片条件和两根1 N/mm弹簧。原48×1536指垫的实测结果与96×3072的下一项请求分开记录；后者只有实际回件通过对应核对后才更新数值。
+
+### 首5°更密材料方向与90°极薄壁连接井的接收
+
+从本工程目录执行：
+
+```bash
+node scripts/receive_H060_first5_F2p5_actual_material_work_4f20805d.mjs
+node scripts/receive_a90_h00218_connected_near_full_minimum_4f20805d.mjs
+```
+
+两条均只读取已保存原件。第一条写回`results/source_receipts/H060_first5_F2p5_actual_material_work_4f20805d.json`，SHA-256为`712f1366985067a820944360f7218ea3b2396cdc987d61ad1a09b6c32ac8b292`；包含同一原5°物理场新增36方向的两套真实虚功，未把同场读数记为新平衡。第二条写回`results/source_receipts/a90_h00218_connected_near_full_minimum_4f20805d.json`，SHA-256为`d2e3d70a275e901e894265458c7be5ce744999e25340a7c8c93421a1b806399c`；列出90°、.00218 mm从共同中间截面连续到高幅井侧的两个实步、两源截面刚度、剩余幅反力和局部位置／能量分辨，未写入尚待测的鞍能与临界厚度。
+
+第179批的唯一首5°物理修正复用已存3009维G3完整切线、原源梯度和36方向自然交叉块，具体请求及每个不可变父见`results/source_receipts/public_batch_179_inputs_4f20805d.json`。旧切线只作搜索预条件，新位形仍经自身原模型能量、梯度与相邻响应核对。

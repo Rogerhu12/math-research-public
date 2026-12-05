@@ -1,0 +1,26 @@
+{
+  "case_directory": "results/runs/47466863228/extension-1-a90-h00218-connected-minimum-from-actual-middle-negative-reaction",
+  "source_commit": "151fd715efa147fbc8f3c538fac0ae7d0bffd122",
+  "job_id": 145505746446,
+  "producer": "47466863228/1/a90-h00218-connected-minimum-from-actual-middle-negative-reaction/15915001513/7de61c077d6dd3a845f643dc59b883513f811fc583dfcae67372f3734cd9294a",
+  "archive_bytes": 860096038,
+  "manifest_git_blob": "c22559f580e4d6b6719f31734269cf42f2c7b982",
+  "manifest_bytes": 300985,
+  "role": "minimum",
+  "h_mm": 0.00218,
+  "files": {
+    "output/connected_root.json": [
+      24757,
+      "7577af100bc64bf2a469334d6764f2356351990f09019bb8da18088059132a11"
+    ],
+    "output/connected_seed.json": [
+      2173,
+      "e139cbbb5804209eb6b06efde29bee2171b6bfebca728a1f41ddb504d07f37ef"
+    ],
+    "output/material_registration.json": [
+      19052,
+      "401294e6b1348bacf64cb5e961c5198a408824e3275125ef3403c1b177a1abd8"
+    ]
+  },
+  "output": "results/source_receipts/a90_h00218_connected_near_full_minimum_4f20805d.json"
+}

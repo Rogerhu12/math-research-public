@@ -1,50 +1,48 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 178: refine only fingertip quadrature at the actual H020 fixed/synchronous out270 and H040 compliant/synchronous out115 equilibria; publish the measured H040 field and consolidate repeated report detail with unchanged sources.",
+  "purpose": "Extension 179: relax the actual first5 H060 field after its 36 measured F2.5 material directions fail original stationarity; restore the H040 compliant/free natural-A start using the exact original floating-point penalty representation. Publish the connected a90 h0.00218 minimum with its finite radial resolution, actual storage receipt, and an unbound helper for future real hand-history prefixes.",
   "jobs": [
     {
-      "name": "contact-H020-fixed-sync-out270-actual632-finer-fingertips",
-      "script": "contact_H020_fixed_sync_out270_actual632_finer_pads_4f20805d.py",
+      "name": "H060-first5-canonical-F2p5-3045-coordinate-fixed-phase-relaxation",
+      "script": "amplitude_H060_first5_F2p5_fixed_phase_correction_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H020_fixed_sync_out270_actual632_finer_pads_4f20805d.json",
-        "--plan-sha256",
-        "a78be2a89d173400f7e5e32659180efbb6d5c0036bb4b9fc20cdfb3c31f5bb79",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--plan",
+        "parameters/H060_first5_F2p5_actual_fixed_phase_correction_4f20805d.json",
+        "--plan-sha",
+        "67c4116ccea925c19b04c5d25beabbdbf26cfc1443b817e045c800e02038d1d6",
         "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4"
+        "269"
       ]
     },
     {
-      "name": "contact-H040-soft-sync-out115-actual634-finer-fingers",
-      "script": "contact_H040_soft_sync_out115_actual634_finer_pads_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_soft_sync_out115_actual634_finer_pads_4f20805d.json",
-        "--plan-sha256",
-        "1d4f84cc3e20a9d625334b60f12d67b74ecb07ee70b90df35c205199bf729930",
+        "--registration",
+        "{task}/parameters/contact_H040_soft_free_A_original_penalty_repr_4f20805d.json",
+        "--registration-sha256",
+        "9225340cc2504990c825b47c2039ea78238e9cd7686edff73f079abb8851a19b",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--through-index",
+        "144",
         "--kernel-cache-mib",
         "14000",
         "--tile-rings",
         "4",
         "--minutes",
         "270"
-      ]
+      ],
+      "name": "contact-H040-soft-free-natural-A-phase635-fine-pads-original-penalty-replay",
+      "script": "contact_H040_soft_free_A_original_penalty_repr_4f20805d.py"
     }
   ]
 }

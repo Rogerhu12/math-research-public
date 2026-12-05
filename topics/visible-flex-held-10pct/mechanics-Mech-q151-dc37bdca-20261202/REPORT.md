@@ -640,6 +640,8 @@ $h_c(\alpha)$ 为近满幅亚稳井与邻鞍合并的厚度。严格等距 $F_\a
 | 45° | .00285 | 5.03293 / 7.45684 / 8.26481 | +.68560 / −.13847 / +.11976 | [3736维](results/source_receipts/a45_h00285_joint_three_measured_sections_and_reaction_brackets_4f20805d.json) |
 | 90° | .00218 | 6.80218 / 7.84048 / 8.37912 | +.04411 / −.04464 / +.15199 | [3736维](results/source_receipts/a90_h00218_joint_three_measured_sections_and_reaction_brackets_4f20805d.json) |
 
+90°、.00218 mm的正幅侧已从中间截面连续接到近满幅井，$C\approx8.05287$ mm，幅位置的局部线性分辨约.00779 mm，径向刚度+0.29751 µN/mm。G5井能7.79520×10⁻⁹ J；同支鞍能待测。[连接井与两次校正](results/source_receipts/a90_h00218_connected_near_full_minimum_4f20805d.json)
+
 M5四角均实算至中心厚度0.99和1.01倍两侧；30°薄侧鞍减井为1.27659×10⁻⁹ J。[近满幅分支](notes/section11_sources_4f20805d.md#近满幅折点)
 
 ![冻结17个临界中心的原生与源积分空间序列](results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/free_fold_original_and_source_ring_resolution_4f20805d.png)
@@ -734,6 +736,8 @@ W1→W2的经向最大差.5591%。但W2与F5在同一G5/256格的膜能仍差5.0
 **位移空间。** 5°整圈，两套材料相位空间的九项路径峰值相差<.492%，峰矩在20°（.087031、.087127 N·m）。25°–40°和140°–155°去返的九量、近零平台的三项能量与四项应变峰均差<.823%。近自然形的16个去返点中面峰均差>2%；5°的总能、膜能、矩、跨面峰差18.60%、499.43%、7.92%、31.16%。[同角和峰值比较](results/source_receipts/H060_full_cycle_F15_and_canonical_F5_same_control_4f20805d.json)
 
 ![H150、0.6 mm两种位移空间在5°至40°各自九项实测量的相对差，橙色格超过2%。](figures/H060_two_material_spaces_actual_outgoing_to40_4f20805d.png)
+
+去程首5°固定控制和同一位形，只把材料相位字典从5°加密为2.5°。新增36个独立方向后，两套积分的最大归一余力从1.12×10⁻⁶升至8.08×10⁻⁵，为驻定门的4.04倍。同场八项量相同，矩相对差1.59×10⁻⁷。原F5整圈结论限于该空间，3038维重新平衡后才有实际相邻响应。[首5°相位加密的同场虚功](results/source_receipts/H060_first5_F2p5_actual_material_work_4f20805d.json)
 
 固定F5字典含2970个位移方向和39个材料相位方向。2.5°步在42.5°、137.5°的幅均约.75678 mm，中间37点近零。
 
