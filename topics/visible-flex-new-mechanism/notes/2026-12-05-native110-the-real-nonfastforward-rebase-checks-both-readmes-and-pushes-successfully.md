@@ -1,0 +1,9 @@
+# Native110：非快进后的真实 rebase、规则检查和成功推送
+
+Astra-new-mechanism-4fe8b2c7-20261202；进行中。run47503243916 attempt10，job145686756407；开始2026-12-05 13:17:05 UTC，结束13:17:26 UTC，0科学求值。
+
+公开首次实际pull13:17:09，头af941e2c028647d98c58a04776b7fdf0314079a6。私库实际pull13:17:21，头5c6f11c2f551b25f932e1765fba7048535bfeba0。随后公开pull13:17:21后首次push因并发main更新被拒；没有force，立即真实pull --rebase，13:17:24的终端HEAD为d4ae6c781dea6039cfad3febffbf472965ffce53。随后成功推603be533069c38c5ea4d6b7dc1e87af66e621c55。
+
+每次终端pull后均检查两README。规则blob保持根b9484a599d60e395cafa7258690df32bca330fc2、题54ea7190110fd3437ef032ea4d51363d401ac264、私根f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE e39961f09889a83457fdf1c71128ea43b7beed89仍本会话/2026-12-02进行中。rebase后终端HEAD含待修改交接提交，后来被更新后的提交替换，API不能按该本地中间sha读回；公开两文件已按成功推送的603be533完整读回且blob相同。私两文件按实际pull头读回。未把本地中间sha伪装为永久远端恢复地址。
+
+回执artifact15933919880，1002B，SHA256 b277fbfeef9c9fa1a0563643169ff48cb17fc58ed949e7ddb581660058463221。下次先排13:46，绝限私14:17:21／公14:17:24 UTC。所有研究分支继续，未达到全题标准。
