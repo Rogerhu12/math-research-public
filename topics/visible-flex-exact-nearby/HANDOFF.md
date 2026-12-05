@@ -10,7 +10,7 @@
 
 **最近原生pull成功实读6ca14fd5dedd9c34cb5c18855293328d614a86e3（03:59 UTC发起，随后收成功回执）**。取hash时终端断线，04:02经同一commit文件核根README blob b9484a599d60e395cafa7258690df32bca330fc2、题blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，均无变。v15在/tmp/astra-exact-a95a6ced-public-v15，tree:0稀疏入口。此前五次nonff均即时rebase并成功核规则，最后推366b891f543ec063903aec1a834f4944784033a9；每一实读完整号保在[本次前H](notes/2026-12-05-a95a6ced-handoff-before-classical-root.md)。旧v14未推状态已完全救回公开main，勿盲推旧0f5f776；更早读号/备份递归见[通过R410的H](notes/2026-12-05-a95a6ced-handoff-through-r410.md)。
 
-04:41小文本归档首写409后立即尝试原生pull --rebase，仍exec502；读确认未建文件，再安全重试成功4912de88。此前完整H及所有递归回执保在[根微分前H](notes/2026-12-05-a95a6ced-handoff-before-root-differentiability.md)。环境offline时继续证明和允许的小文本提交；旧workspace clone勿直接推。
+04:41归档首写409后即pull --rebase，exec502，确认未建后重写4912de88；04:55/04:58 pull仍502。04:53另核公开514cd3d7d6d310fd92adfb589b01779786357fb6两README原blob无变，此不冒称pull。此前完整H及所有递归回执保在[根微分前H](notes/2026-12-05-a95a6ced-handoff-before-root-differentiability.md)。环境offline时继续证明和允许的小文本提交；旧workspace clone勿直接推。
 
 ## 真正缺口和已付替代判据
 
@@ -29,7 +29,7 @@ R401守端负族p∈[−.2,0]保根全部jets，自己的shape/quarter/条件D�
 ## 完整根图及已经核过的费用
 
 - **R399**：全部真实B=−Q′/a²图；盒1 ‖Q′‖≤.25、|Q″|≤1、osc≤.24；盒2 ‖Q′‖≤.25、−2≤Q″≤1.15、osc≤.230。全II<7.33、唯一实际盘；R413现已将整个盒升级为经典C²根。
-- **R403/405**：精确48Q的严格cut整C误差<.0036；根邻域三费门.00004/.0022/.32。全部旧977cells/307径向×1024角已成功，不重跑。
+- **R403/405**：全cut行与根邻域均已证，旧977cells及307×1024检查不重跑；完整费门见原证/归档。
 - **R407**：同p0真负体M8184/J12288/N131072八片及配对FFT、ω^j完整物理权、跨片跳已全付；真Q′≤.235227876，Q″∈[−1.125944,1.035196]，osc≤.216148625，严格入R399且相对48三门全过。守恒primitive到精确dyadic osc<1.682994e−9，到256/384为7.722884e−8/1.823609e−8；384首/二导费<.000012750/.020582。所有run/hash和根审保在R407及归档H，不能挪给guard输入。
 - **真负C矩**：[完整证书](notes/2026-12-05-a95a6ced-negative-rim-circular-moments.md)给mean∈[.7156625039303428,.7156636528889737]，cos2∈[−.04726647973123653,−.04726533032148238]。全FFT/钟/trig/积分费已付，0至32模表见证。
 - **R410**：同真Q的实际极κx>κy；严格cut上固定整B的极径向metric对有限非零cos C矩满射。其真根升级由R415/R417推进，不借cut逆半径。
@@ -39,7 +39,7 @@ R401守端负族p∈[−.2,0]保根全部jets，自己的shape/quarter/条件D�
 - **R416**（42459558，blob bb2a9c65）：Q在开弧C∞则实际正帽在其上有全部一侧C∞ jets，含Q′=0。非增径向cutoff+Volterra和完整dyadic能量逐步增阶，不借质量坐标顶边光滑。共同C^{l+6}输入给局部C^l输出；局部C^k响应≤CΔ^{(l−k)/(l+2)}。根全文审过；未含响应Fréchet或Calderón符号。
 
 - **R417**（927304ef，补节0453e81c）：同真p0/新一参族根上，固定整Q的任意有限非零cos C矩对极邻径向metric局部满射。compact bulk线性源、真极应力、单quarter H、adjoint根能量及strict band UCP均根审；仅径向族用R415非线性IFT。可保持已配head严格降整个加权tail；尚无总费用/极小存在。
-- **R418**（b1135165）：固定metric完整smooth Q图的连续线性Hadamard导数，含真根jets/regular pole，已根审。R404有限front须另补局部版；完整Calderón仍待。
+- **R418**（b1135165）：固定metric完整smooth Q图的连续线性Hadamard导数，含真根jets/regular pole，已根审。局部附节4de6b2c已付弧外仅C¹,¹的真实接收片微分，根已审；完整Calderón仍待。
 
 ## 当前三条实际工作
 
@@ -51,6 +51,6 @@ R401守端负族p∈[−.2,0]保根全部jets，自己的shape/quarter/条件D�
 
 R409已付真流W4∞、G=F³−π∈C3,1及小fold的G″连续；5024fd6补节另证原光滑腰及全guard的根u,v,B,C,Q纯角C∞，根已读审。有限fold只用原C³根界。根[Abel扫描引理](notes/2026-12-05-a95a6ced-parabolic-abel-scan-derivatives.md)已证明：若真G″(b)<0，则C¹ Abel钟、三扫导数比→d、全周期覆盖。真G″负号/整翼无另固定点仍待全j1/三脚证；guard强Q迁移亦正在另证，不能借p0。R398真前沿5+1/6入射及Levi消项不是整FIO。[周期化控制引理](notes/2026-12-05-a95a6ced-periodized-control-fredholm.md)只在实际完整canonical关系/权/紧余项及足够正则下给有限Schur。固定19/4底体不能无费用任意高Hs。
 
-根接续：finite完成R412端点余检并攻下降总费用/定量像半径；macro补R418有限front局部版，继攻真正Calderón与完整余项。global新4096/6144三对象付p=−.0698/−.0696及整盒真符号/强Q；旧C0伴随小盒二阶负候选的舍入及真cycle包含尚未齐，不当定论。R419正写punctured双脚C∞；根[Abel平滑引理](notes/2026-12-05-a95a6ced-smooth-punctured-abel-clock.md)已付，真punctured光滑后可保一阶扫描gap取光滑相位，无需端点高阶jets。完整FIO、有限border、当前残差非线性覆盖、R396全N候选仍开；旧R351/R347/R370、R338/R341等全部成功/失败义务见递归H/open归档。
+根接续：finite完成R412端点余检并攻下降总费用/定量像半径；macro写R420真实Calderón与完整余项，待根审。global新4096/6144三对象付p=−.0698/−.0696及整盒真符号/强Q；旧C0伴随小盒二阶负候选的舍入及真cycle包含尚未齐，不当定论。R419（514cd3d7）真双脚初1/7收缩、守front重标与末根局部传播给punctured C∞，根已审；根[Abel平滑引理](notes/2026-12-05-a95a6ced-smooth-punctured-abel-clock.md)已付，真punctured光滑后可保一阶扫描gap取光滑相位，无需端点高阶jets。硬握弧还强迫返回f在I∩G⁻¹I整段为零，晚转换/早周期块的真实Schur须一起付。完整FIO、有限border、非线性覆盖、R396全N候选仍开；旧R351/R347/R370、R338/R341等全部成功/失败义务见递归H/open归档。
 
 所有完整证明和源见[results.md](results.md)。持续到同一实际闭族满足全部标准才收尾。
