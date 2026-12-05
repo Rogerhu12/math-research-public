@@ -1,0 +1,63 @@
+{
+  "run_id": 47527596385,
+  "job_id": 145697528920,
+  "publication": "7eb252ff9b50a7a9b0c3f006dd68e9187a5ac2e4",
+  "case": "H010-30deg-joint-wide-low-well-G3-at-95-with-own-current-gradient",
+  "run_head": "c8b97248b063b8aa0b2a3ed051024bd993ea3bfb",
+  "script_sha256": "d1a36d8b750d45819e9cb1c4c40894509badbb13c1a017f8a157a32df2ad3f7b",
+  "artifact": {
+    "id": 15939025639,
+    "bytes": 215462796,
+    "sha256": "11bd0eac92d10ef339f1f96a57b50219f54f02b97bab5e6df88ee90de85d2b97"
+  },
+  "sources": {
+    "physical_plan": {
+      "ref": "7eb252ff9b50a7a9b0c3f006dd68e9187a5ac2e4",
+      "path": "parameters/amplitude_H010_low30_joint_material_relaxation_4f20805d.json",
+      "bytes": 2726,
+      "sha256": "ce86aeeb09d73f60178e74ebafb0c6ab4cbe5176be96a221a0a2b13618649647"
+    },
+    "producer_manifest": {
+      "ref": "7eb252ff9b50a7a9b0c3f006dd68e9187a5ac2e4",
+      "path": "results/runs/47527596385/extension-1-H010-30deg-joint-wide-low-well-G3-at-95-with-own-current-gradient/run.json",
+      "bytes": 14570,
+      "sha256": "b3a6b8c98877164311af9c469c2cf17f39c5f2c556fb1d8f228f80b46a2c805f"
+    },
+    "field_result": {
+      "ref": "7eb252ff9b50a7a9b0c3f006dd68e9187a5ac2e4",
+      "path": "results/runs/47527596385/extension-1-H010-30deg-joint-wide-low-well-G3-at-95-with-own-current-gradient/output/low_well_joint_results.json",
+      "bytes": 30704,
+      "sha256": "4146df6b8c542b86558c2f77fde3c698bfed2fad32fccd990cbd23eca8185145"
+    },
+    "material": {
+      "ref": "7eb252ff9b50a7a9b0c3f006dd68e9187a5ac2e4",
+      "path": "results/runs/47527596385/extension-1-H010-30deg-joint-wide-low-well-G3-at-95-with-own-current-gradient/output/joint_identity.json",
+      "bytes": 4484,
+      "sha256": "48cd51b656e3268dfe86c65dd761c46ddbc0308642f8b380f1cb66a6ffb47726"
+    },
+    "incoming": {
+      "ref": "7eb252ff9b50a7a9b0c3f006dd68e9187a5ac2e4",
+      "path": "results/runs/47527596385/extension-1-H010-30deg-joint-wide-low-well-G3-at-95-with-own-current-gradient/output/original_low30_iteration_95.json",
+      "bytes": 1470,
+      "sha256": "8777e41e1f536b043e87457ed24cdd445637282824b0964ac733045e9af661bc"
+    },
+    "progress": {
+      "ref": "7eb252ff9b50a7a9b0c3f006dd68e9187a5ac2e4",
+      "path": "results/runs/47527596385/extension-1-H010-30deg-joint-wide-low-well-G3-at-95-with-own-current-gradient/output/point/progress.json",
+      "bytes": 45455,
+      "sha256": "a97ba85b4ed37eeed487d3f8713f2a4155780b683aec31d941eec867b9d4996c"
+    },
+    "canonical": {
+      "ref": "7eb252ff9b50a7a9b0c3f006dd68e9187a5ac2e4",
+      "path": "results/runs/47387579401/extension-1-H010-actual-30deg-iteration65-signed-G3-force-continue/output/points/cycle_006/point_result.json",
+      "bytes": 8525,
+      "sha256": "fa654cde74c6a4b33dabcb204ec6ba07b221081641753227f5e65fcd9ff86080"
+    },
+    "wide": {
+      "ref": "7eb252ff9b50a7a9b0c3f006dd68e9187a5ac2e4",
+      "path": "results/runs/47304670579/extension-1-H150-measured-h010-three-h040-full90-broad-meridian-actual-relaxation/output/points/H150_h010-well30/result.json",
+      "bytes": 14275,
+      "sha256": "e28c8a97812f043b5e0c58068ad48cc96dca879df629bb40942415cb58e1b8d7"
+    }
+  }
+}
