@@ -51,7 +51,7 @@ def root_data(z,it,ids,A,offset,cfg):
     H=tr(M@C)@(M@C);eig,ev=np.linalg.eigh(H)
     v=matvec(C,ev[:,:,1]);mv=matvec(M,v);den=2*np.sum(mv*matvec(V,v),axis=1)
     valid&=(abs(den)>.08)&(eig[:,1]-eig[:,0]>.004)
-    df=np.zeros((len(ids),2));independent=[]
+    df=np.zeros((len(ids),2))
     for i,ix in enumerate(((3,4),(4,5))):
         Ki=Y[list(ix)].transpose(1,2,0);K0=Y0[list(ix)].transpose(1,2,0)
         dn=projected(AP[:,:,i,None],n)[:,:,0]/np.maximum(length,.001)[:,None]
@@ -67,7 +67,6 @@ def root_data(z,it,ids,A,offset,cfg):
     obs=tr(C)@(tr(M)@M+lap[:,:,None]*lap[:,None,:])@C
     defect=np.linalg.eigvalsh(obs)-1
     ep=ev[:,:,0];short=np.sqrt(np.maximum(0,1-eig[:,0]))
-    whiteax=matvec(tr(C),axial)
     v1=matvec(np.linalg.inv(tr(C)),ep*short[:,None])
     targets=(v1-axial)/np.maximum(length,.001)[:,None],(-v1-axial)/np.maximum(length,.001)[:,None]
     sdf=np.where((np.linalg.norm(targets[0]-df,axis=1)<=np.linalg.norm(targets[1]-df,axis=1))[:,None],targets[0],targets[1])
@@ -100,7 +99,7 @@ def fit(zs,order,A,offset,cfg,out,tag):
             data=root_data(z,it,ids,A,offset,cfg);ps=data['clean'];site=ids[ps]
             w=np.sqrt(.12+data['weight'][ps])
             t=lie.temporal(z['times'][it]);B=z['basis']
-            # Value and forced gradient are necessary on a regular exact radial branch.
+            # Value and forced gradient are necessary on a regular exact line-field branch.
             # The independently optimal axial factor tests and guides compatibility with that derivative.
             rows=[];vals=[]
             for j,v,m in ((0,data['f'][ps],cfg['field_value_weight']),
