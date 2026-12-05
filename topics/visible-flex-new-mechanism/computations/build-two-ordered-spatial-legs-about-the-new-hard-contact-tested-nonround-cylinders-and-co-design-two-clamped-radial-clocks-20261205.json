@@ -7,7 +7,7 @@
   "extra": [
     {
       "path": "scripts/r938_fit_both_regular_height_graphs_around_a_registered_nonround_cylinder_and_adjust_their_physical_curvature_inside_the_diameter_polytope.py",
-      "blob": "ab912005c27d454245aefe6f379e31939e0bba94"
+      "blob": "c41eda0ebb1435f6429620e7dd64ca4389589800"
     },
     {
       "path": "scripts/r938_build_two_strictly_ordered_log_radius_height_graphs_between_a_tilted_nonround_cylinder_and_both_actual_wide_hard_collars.py",
@@ -31,7 +31,7 @@
     },
     {
       "path": "scripts/r938_recover_two_nonround_cylinders_and_relocate_their_complete_rigid_bands_using_hard_cap_contact_and_distance_constraints.py",
-      "blob": "e1a4146cd488d2d8756df86f66a8adbf5fe01c0c"
+      "blob": "2f3a6505c6b295af642a6960fe3ac20e1c6d1e21"
     },
     {
       "path": "scripts/r938_test_all_rotational_metrics_against_two_direct_short_hard_rim_routes_through_the_prescribed_nonround_cylinder.py",
