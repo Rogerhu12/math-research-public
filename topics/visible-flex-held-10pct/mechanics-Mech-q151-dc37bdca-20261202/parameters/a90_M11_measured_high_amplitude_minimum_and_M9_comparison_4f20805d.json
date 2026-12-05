@@ -1,0 +1,33 @@
+{
+  "readback": {
+    "run": 47537653041,
+    "job": 145728619050,
+    "publication": "3bfc635a287446d6046025a6477876b13ecae07a",
+    "source_commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+    "archive_id": 15940596214,
+    "archive_bytes": 6131,
+    "archive_sha256": "3e9ad76e9bc00532452293eb5e71720f8fd56a45b1f73f64ce91d2e8296a91e4"
+  },
+  "sources": {
+    "run": {
+      "path": "results/runs/47537653041/extension-1-a90-read-actual-M11-high-amplitude-branch-and-adjacent-M9-root/run.json",
+      "bytes": 1763,
+      "sha256": "26a70a86129d4134acf6e8098bfd485e00c29bbac241c3082e50cc501a08d196"
+    },
+    "measured": {
+      "path": "results/runs/47537653041/extension-1-a90-read-actual-M11-high-amplitude-branch-and-adjacent-M9-root/output/actual_M11_minimum_and_adjacent_M9_root.json",
+      "bytes": 23056,
+      "sha256": "53c6160df5b76fe7d95406361da7c33672e8834173bf39561cd8e82ead3b26ab"
+    },
+    "M9": {
+      "path": "results/source_receipts/a90_h00218_connected_internal_well_saddle_and_barrier_4f20805d.json",
+      "bytes": 18982,
+      "sha256": "45ef7f1a0f069014f92a1860809dcdf4049ddf13e07b957263c61a3617b6bb3e"
+    },
+    "registration": {
+      "path": "parameters/read_a90_M11_measured_minimum_from_actual_204_fields_4f20805d.json",
+      "bytes": 1389,
+      "sha256": "fec5f912dd851e3aa30ee0f7a0c5fff6929315f9e059ca0b98030f839fde11ad"
+    }
+  }
+}
