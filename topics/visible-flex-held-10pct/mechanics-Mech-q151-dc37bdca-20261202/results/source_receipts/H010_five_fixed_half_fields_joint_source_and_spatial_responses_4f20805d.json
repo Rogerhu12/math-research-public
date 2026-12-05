@@ -1,0 +1,899 @@
+{
+  "h_mm": 0.1,
+  "dimensions": [
+    2985,
+    3009
+  ],
+  "fixed_directions": 3001,
+  "accepted_fields": 5,
+  "comparisons": 60,
+  "source_passing": 60,
+  "space_passing": 37,
+  "source_archive": {
+    "run_id": 47529887235,
+    "job_id": 145704516258,
+    "source_commit": "bf6c97ec1fee9c271c4503ba522e81166c7a973f",
+    "case": "H010-five-fixed-half-fields-current-five-G5-source-checkpoints",
+    "archive_id": 15938442366,
+    "archive_name": "q151-extension-47529887235-1-H010-five-fixed-half-fields-current-five-G5-source-checkpoints",
+    "archive_bytes": 215628768,
+    "archive_sha256": "e9ff93de57ea124c407193325be74d5bccf3ec496156afdefdaa62cece4e9aeb"
+  },
+  "read_archive": 15947977907,
+  "publication": "b2baa135d268a9d2b964073b2a22e2f085ebc003",
+  "source_files": {
+    "report": {
+      "ref": "b2baa135d268a9d2b964073b2a22e2f085ebc003",
+      "path": "results/runs/47556082584/extension-1-H010-read-original-five-fixed-half-field-G5-checkpoints-and-material-responses/output/H010_five_actual_half_fields_and_source_comparisons.json",
+      "bytes": 62030,
+      "sha256": "c557495701aa4fa0fc5c63b69fa57b4c5d2a698198e790f8ccabce004d3b91ff"
+    },
+    "manifest": {
+      "ref": "b2baa135d268a9d2b964073b2a22e2f085ebc003",
+      "path": "results/runs/47556082584/extension-1-H010-read-original-five-fixed-half-field-G5-checkpoints-and-material-responses/run.json",
+      "bytes": 1854,
+      "sha256": "1822ed96e313d63c0dcf0a0c1f4689e41b86e050ac598a5e8b2eebf8aa3ce2bf"
+    },
+    "registration": {
+      "ref": "b2baa135d268a9d2b964073b2a22e2f085ebc003",
+      "path": "parameters/H010_five_fixed_half_fields_from_original_completed_G5_source_checkpoints_4f20805d.json",
+      "bytes": 12561,
+      "sha256": "589f73db78df28a8bedd1b8a7f703ddd9ddd7791d927aa290e8be6b3c22bb71f"
+    },
+    "physical_plan": {
+      "ref": "b2baa135d268a9d2b964073b2a22e2f085ebc003",
+      "path": "parameters/amplitude_H150_h010_five_actual_half_material_verified_axes_4f20805d.json",
+      "bytes": 2938,
+      "sha256": "34e597e8ee423cdaba978494bb39c14493fc8453ec981e605d25d89ff5e31e67"
+    },
+    "original_G3_manifest": {
+      "ref": "f588b7bef2b7b79b2698950f5476ab5257bbcb60",
+      "path": "results/runs/47504220341/extension-1-H010-five-half-fields-short-G3-search-from-measured-force-and-inverse/run.json",
+      "bytes": 27366,
+      "sha256": "5ad48041d0871b7ecceb131d135dbb60a4b6626ee9b15116b58be95c9d75e1a8"
+    }
+  },
+  "rows": [
+    {
+      "angle": 0,
+      "amplitude_mm": 4.488711102974449,
+      "iteration": 156,
+      "field": "48a32c81675466ed6107a0f1880f428c7eb2e6e6b26496bde80edfe35c2f7a62",
+      "retained_parent": "451b3b357288179efc1434dc1ac9e12be054405ac65480626b391d0107897acc",
+      "G5_recovered_from": 25,
+      "source": {
+        "G3": {
+          "blocks": 328,
+          "force_sha256": "10609f3db32ad805484aeeb8e0cf8ed4ff0f69da8b9f73dd5877d48215fa03d9",
+          "rule_sha256": "a0ac35937c4be1858ee001b1b68b63eeb3fb0fbc70c2b42fad44c974e01d9bdf",
+          "projections": {
+            "projected_inf": 0.000001962886396922801,
+            "legacy_L2_retained_projected_inf": 0.0000019628881718581323,
+            "canonical_fixed_projected_inf": 0.0000029927632507645203
+          }
+        },
+        "G5": {
+          "blocks": 556,
+          "force_sha256": "3b48e168f9fd91aa1ca57640247f5e69f01d496ee00ca3c108aba39f8cbbd8ed",
+          "rule_sha256": "eaab20dfb5d176a4224e4b1e145bf977d7d340ef2a078c3567b95c40d544fc80",
+          "projections": {
+            "projected_inf": 0.0000019628932616335865,
+            "legacy_L2_retained_projected_inf": 0.00000196289503679694,
+            "canonical_fixed_projected_inf": 0.0000029929493680648896
+          }
+        }
+      },
+      "responses": {
+        "total_J": {
+          "G3": 0.0000627017898156701,
+          "G5": 0.00006270178991606674,
+          "retained_G5": 0.0000628073857799653,
+          "source_relative": 1.6011767282576658e-9,
+          "spatial_absolute": 1.0559586389855989e-7,
+          "spatial_relative": 0.0016840964833685225,
+          "spatial_pass": true
+        },
+        "membrane_J": {
+          "G3": 8.645223107179885e-7,
+          "G5": 8.64522317839992e-7,
+          "retained_G5": 9.65106852508363e-7,
+          "source_relative": 8.2380793737468e-9,
+          "spatial_absolute": 1.005845346683711e-7,
+          "spatial_relative": 0.11634694974640035,
+          "spatial_pass": false
+        },
+        "bending_J": {
+          "G3": 0.0000618372675049521,
+          "G5": 0.00006183726759822675,
+          "retained_G5": 0.00006184227892745695,
+          "source_relative": 1.5083888463737542e-9,
+          "spatial_absolute": 5.011329230194617e-9,
+          "spatial_relative": 0.0000810405993802081,
+          "spatial_pass": true
+        },
+        "C_mm": {
+          "G3": 4.4887111029744435,
+          "G5": 4.4887111029744435,
+          "retained_G5": 4.488711102974445,
+          "source_relative": 0,
+          "spatial_absolute": 1.7763568394002505e-15,
+          "spatial_relative": 3.9573873182062173e-16,
+          "spatial_pass": true
+        },
+        "S_mm": {
+          "G3": -1.2938144280539086e-15,
+          "G5": -1.2938144280539086e-15,
+          "retained_G5": -1.418964615545324e-15,
+          "source_relative": 0,
+          "spatial_absolute": 1.2515018749141546e-16,
+          "spatial_relative": 0.09672962735441137,
+          "spatial_pass": false
+        },
+        "C_reaction_N": {
+          "G3": -0.02498623948284443,
+          "G5": -0.02498623953674256,
+          "retained_G5": -0.024868236204057727,
+          "source_relative": 2.1571124752968054e-9,
+          "spatial_absolute": 0.00011800333268483301,
+          "spatial_relative": 0.004722732787032947,
+          "spatial_pass": true
+        },
+        "S_constraint_reaction_N": {
+          "G3": 5.770253035949297e-9,
+          "G5": 5.7702510239011475e-9,
+          "retained_G5": -1.1102588294302224e-8,
+          "source_relative": 3.486933481695408e-7,
+          "spatial_absolute": 1.6872839318203372e-8,
+          "spatial_relative": 2.9241083703835113,
+          "spatial_pass": false
+        },
+        "torque_Nm": {
+          "G3": 5.180199769153496e-11,
+          "G5": 5.180197961144425e-11,
+          "retained_G5": -9.967262291417241e-11,
+          "source_relative": 3.4902316183649773e-7,
+          "spatial_absolute": 1.5147460252561667e-10,
+          "spatial_relative": 2.9241083769731544,
+          "spatial_pass": false
+        },
+        "quadrature_mid_abs": {
+          "G3": 0.00008143824518672664,
+          "G5": 0.00008145115237839602,
+          "retained_G5": 0.0001076401046117527,
+          "source_relative": 0.000158465427345023,
+          "spatial_absolute": 0.000026188952233356674,
+          "spatial_relative": 0.3215295483075693,
+          "spatial_pass": false
+        },
+        "quadrature_exterior_abs": {
+          "G3": 0.0005763724406573098,
+          "G5": 0.0005763854422550184,
+          "retained_G5": 0.0005235529696659374,
+          "source_relative": 0.000022557123680536015,
+          "spatial_absolute": 0.000052832472589080985,
+          "spatial_relative": 0.09166170537267936,
+          "spatial_pass": false
+        },
+        "quadrature_interior_abs": {
+          "G3": 0.0004755621858129151,
+          "G5": 0.00047561657742837063,
+          "retained_G5": 0.000520871064930369,
+          "source_relative": 0.00011436021795042058,
+          "spatial_absolute": 0.0000452544875019984,
+          "spatial_relative": 0.09514909624615402,
+          "spatial_pass": false
+        },
+        "maximum_surface_abs": {
+          "G3": 0.0005763724406573098,
+          "G5": 0.0005763854422550184,
+          "retained_G5": 0.0005235529696659374,
+          "source_relative": 0.000022557123680536015,
+          "spatial_absolute": 0.000052832472589080985,
+          "spatial_relative": 0.09166170537267936,
+          "spatial_pass": false
+        }
+      }
+    },
+    {
+      "angle": 30,
+      "amplitude_mm": 4.488711102974449,
+      "iteration": 173,
+      "field": "b2817bd3a8ff313583ca72113fb5ea71bfccab57af148e29b4fed2eeae45e5a5",
+      "retained_parent": "ecc8078440fe1ef99a0b42e9a3708678884b46fb87a48915ef442606be15d517",
+      "G5_recovered_from": 95,
+      "source": {
+        "G3": {
+          "blocks": 328,
+          "force_sha256": "e2b75b27bf35b42783529b790214e0d6f0a684e3e6217bc762db966a9847f936",
+          "rule_sha256": "1c37cd4d572092a6399e3e0cb33dd598d9058b74d9099f374f66d7de423f3ef1",
+          "projections": {
+            "projected_inf": 0.0000019855586544471176,
+            "legacy_L2_retained_projected_inf": 0.000001985554041575003,
+            "canonical_fixed_projected_inf": 0.0000030198857206698137
+          }
+        },
+        "G5": {
+          "blocks": 556,
+          "force_sha256": "0d1cb2a5b87b860935f93ead35a34115058d73a7552d7888e33dc6f8a45bf62e",
+          "rule_sha256": "e045fde4dd1d9027936ce2b2c146ec4e7689a1a7a557ea3bf69efd1a40698f48",
+          "projections": {
+            "projected_inf": 0.0000019855548842920166,
+            "legacy_L2_retained_projected_inf": 0.0000019855502715437475,
+            "canonical_fixed_projected_inf": 0.0000030198812798888434
+          }
+        }
+      },
+      "responses": {
+        "total_J": {
+          "G3": 0.0001682395925329684,
+          "G5": 0.00016823959267381087,
+          "retained_G5": 0.00016833151399673357,
+          "source_relative": 8.371541313593803e-10,
+          "spatial_absolute": 9.192132292270769e-8,
+          "spatial_relative": 0.0005463715256427668,
+          "spatial_pass": true
+        },
+        "membrane_J": {
+          "G3": 0.0000014710143867385946,
+          "G5": 0.00000147101440187404,
+          "retained_G5": 0.0000015617494245187134,
+          "source_relative": 1.0289121145215487e-8,
+          "spatial_absolute": 9.073502264467341e-8,
+          "spatial_relative": 0.06168194038690511,
+          "spatial_pass": false
+        },
+        "bending_J": {
+          "G3": 0.0001667685781462298,
+          "G5": 0.00016676857827193682,
+          "retained_G5": 0.00016676976457221485,
+          "source_relative": 7.537811321520149e-10,
+          "spatial_absolute": 1.1863002780359688e-9,
+          "spatial_relative": 0.000007113452008336722,
+          "spatial_pass": true
+        },
+        "C_mm": {
+          "G3": 4.488711102974509,
+          "G5": 4.488711102974509,
+          "retained_G5": 4.488711102974504,
+          "source_relative": 0,
+          "spatial_absolute": 5.329070518200751e-15,
+          "spatial_relative": 1.1872161954618478e-15,
+          "spatial_pass": true
+        },
+        "S_mm": {
+          "G3": 4.3520742565306136e-14,
+          "G5": 4.3520742565306136e-14,
+          "retained_G5": 5.240252676230739e-14,
+          "source_relative": 0,
+          "spatial_absolute": 8.881784197001252e-15,
+          "spatial_relative": 0.20408163265306123,
+          "spatial_pass": false
+        },
+        "C_reaction_N": {
+          "G3": 0.0009555894754805976,
+          "G5": 0.0009555894515780106,
+          "retained_G5": 0.001058180241034229,
+          "source_relative": 2.5013447879229557e-8,
+          "spatial_absolute": 0.00010259078945621834,
+          "spatial_relative": 0.10735864579376138,
+          "spatial_pass": false
+        },
+        "S_constraint_reaction_N": {
+          "G3": 0.03910036518045422,
+          "G5": 0.03910036522956998,
+          "retained_G5": 0.03911803798477533,
+          "source_relative": 1.256145813006824e-9,
+          "spatial_absolute": 0.00001767275520535294,
+          "spatial_relative": 0.0004519844022323293,
+          "spatial_pass": true
+        },
+        "torque_Nm": {
+          "G3": 0.0003510204866317255,
+          "G5": 0.000351020487072658,
+          "retained_G5": 0.00035117914285767867,
+          "source_relative": 1.2561446333002595e-9,
+          "spatial_absolute": 1.5865578502068187e-7,
+          "spatial_relative": 0.0004519844022318891,
+          "spatial_pass": true
+        },
+        "quadrature_mid_abs": {
+          "G3": 0.0001419505855570556,
+          "G5": 0.0001419792678060373,
+          "retained_G5": 0.00015517627505279476,
+          "source_relative": 0.00020201716366711136,
+          "spatial_absolute": 0.00001319700724675745,
+          "spatial_relative": 0.09295024161405262,
+          "spatial_pass": false
+        },
+        "quadrature_exterior_abs": {
+          "G3": 0.0007734477835250641,
+          "G5": 0.0007734707692188666,
+          "retained_G5": 0.0007740857401540452,
+          "source_relative": 0.000029717598540598503,
+          "spatial_absolute": 6.149709351786293e-7,
+          "spatial_relative": 0.0007950797362383747,
+          "spatial_pass": true
+        },
+        "quadrature_interior_abs": {
+          "G3": 0.0007180573321939536,
+          "G5": 0.0007180601915363989,
+          "retained_G5": 0.0007149586612752649,
+          "source_relative": 0.0000039820372707289685,
+          "spatial_absolute": 0.0000031015302611339755,
+          "spatial_relative": 0.004319317931408759,
+          "spatial_pass": true
+        },
+        "maximum_surface_abs": {
+          "G3": 0.0007734477835250641,
+          "G5": 0.0007734707692188666,
+          "retained_G5": 0.0007740857401540452,
+          "source_relative": 0.000029717598540598503,
+          "spatial_absolute": 6.149709351786293e-7,
+          "spatial_relative": 0.0007950797362383747,
+          "spatial_pass": true
+        }
+      }
+    },
+    {
+      "angle": 45,
+      "amplitude_mm": 4.488711102974449,
+      "iteration": 167,
+      "field": "e34b4e32cb55b9cbb8b83f401b8f132033bfdb9d5f7da6fe92e5244968a71ade",
+      "retained_parent": "435c3bb6b748ff2b83291de68fba424aa354ea29fda71817ee9d569749160c2a",
+      "G5_recovered_from": 161,
+      "source": {
+        "G3": {
+          "blocks": 328,
+          "force_sha256": "9ce978d5291d965aa02ec6828e31bf4e7e7a68b329d14fe0464ffba988a7adb5",
+          "rule_sha256": "b74a7ffc74795f38b16cef8cd0ac986c1aad25afa237d468709ec174327b5211",
+          "projections": {
+            "projected_inf": 0.000001939926781049192,
+            "legacy_L2_retained_projected_inf": 0.000001939925531296827,
+            "canonical_fixed_projected_inf": 0.000003081000757145901
+          }
+        },
+        "G5": {
+          "blocks": 556,
+          "force_sha256": "5714908877d223ef1cfc0766f679e3b7444dc2e5be1cef3c2188320bef199413",
+          "rule_sha256": "88549251fa9bd4a56f272ccc3cc2a91c8cddeb9726d6e67ce0898abee2bab6f1",
+          "projections": {
+            "projected_inf": 0.0000019399123712629486,
+            "legacy_L2_retained_projected_inf": 0.0000019399111208793455,
+            "canonical_fixed_projected_inf": 0.0000030807267133126236
+          }
+        }
+      },
+      "responses": {
+        "total_J": {
+          "G3": 0.0002661887155435042,
+          "G5": 0.00026618871572422294,
+          "retained_G5": 0.0002662898204904697,
+          "source_relative": 6.789120295577563e-10,
+          "spatial_absolute": 1.0110476624674864e-7,
+          "spatial_relative": 0.00037982363742081123,
+          "spatial_pass": true
+        },
+        "membrane_J": {
+          "G3": 0.0000020526696650467454,
+          "G5": 0.000002052669687846175,
+          "retained_G5": 0.0000021562933269949475,
+          "source_relative": 1.1107208187786031e-8,
+          "spatial_absolute": 1.0362363914877249e-7,
+          "spatial_relative": 0.05048237413078511,
+          "spatial_pass": false
+        },
+        "bending_J": {
+          "G3": 0.0002641360458784575,
+          "G5": 0.00026413604603637674,
+          "retained_G5": 0.00026413352716347477,
+          "source_relative": 5.978708811715651e-10,
+          "spatial_absolute": 2.5188729019785285e-9,
+          "spatial_relative": 0.000009536270947402726,
+          "spatial_pass": true
+        },
+        "C_mm": {
+          "G3": 4.4887111029743805,
+          "G5": 4.4887111029743805,
+          "retained_G5": 4.488711102974379,
+          "source_relative": 0,
+          "spatial_absolute": 1.7763568394002505e-15,
+          "spatial_relative": 3.957387318206273e-16,
+          "spatial_pass": true
+        },
+        "S_mm": {
+          "G3": 6.927791673660977e-14,
+          "G5": 6.927791673660977e-14,
+          "retained_G5": 7.815970093361102e-14,
+          "source_relative": 0,
+          "spatial_absolute": 8.881784197001252e-15,
+          "spatial_relative": 0.1282051282051282,
+          "spatial_pass": false
+        },
+        "C_reaction_N": {
+          "G3": 0.023179039965853864,
+          "G5": 0.023179039969745355,
+          "retained_G5": 0.02329995505085827,
+          "source_relative": 1.6788837246712403e-10,
+          "spatial_absolute": 0.00012091508111291421,
+          "spatial_relative": 0.005216569852364019,
+          "spatial_pass": true
+        },
+        "S_constraint_reaction_N": {
+          "G3": 0.04225149183013698,
+          "G5": 0.04225149188485686,
+          "retained_G5": 0.04223789903772512,
+          "source_relative": 1.2950992266509207e-9,
+          "spatial_absolute": 0.000013592847131739527,
+          "spatial_relative": 0.0003217128325026381,
+          "spatial_pass": true
+        },
+        "torque_Nm": {
+          "G3": 0.0003793094809903312,
+          "G5": 0.0003793094814815745,
+          "retained_G5": 0.0003791874527538913,
+          "source_relative": 1.2950988586072463e-9,
+          "spatial_absolute": 1.2202872768317906e-7,
+          "spatial_relative": 0.0003217128325043116,
+          "spatial_pass": true
+        },
+        "quadrature_mid_abs": {
+          "G3": 0.00017242910137211346,
+          "G5": 0.00017246478798625006,
+          "retained_G5": 0.00019194067798174186,
+          "source_relative": 0.00020692116085424067,
+          "spatial_absolute": 0.0000194758899954918,
+          "spatial_relative": 0.11292676158941231,
+          "spatial_pass": false
+        },
+        "quadrature_exterior_abs": {
+          "G3": 0.0009374198384555557,
+          "G5": 0.000937513144592362,
+          "retained_G5": 0.000941314863146444,
+          "source_relative": 0.0000995251504946647,
+          "spatial_absolute": 0.000003801718554082012,
+          "spatial_relative": 0.004055109601407272,
+          "spatial_pass": true
+        },
+        "quadrature_interior_abs": {
+          "G3": 0.00090427697474307,
+          "G5": 0.0009050649932564213,
+          "retained_G5": 0.0009058205204574545,
+          "source_relative": 0.0008706761605218917,
+          "spatial_absolute": 7.555272010332246e-7,
+          "spatial_relative": 0.0008347767361047076,
+          "spatial_pass": true
+        },
+        "maximum_surface_abs": {
+          "G3": 0.0009374198384555557,
+          "G5": 0.000937513144592362,
+          "retained_G5": 0.000941314863146444,
+          "source_relative": 0.0000995251504946647,
+          "spatial_absolute": 0.000003801718554082012,
+          "spatial_relative": 0.004055109601407272,
+          "spatial_pass": true
+        }
+      }
+    },
+    {
+      "angle": 60,
+      "amplitude_mm": 4.488711102974449,
+      "iteration": 154,
+      "field": "dd4b64e024dd3e313e044727eb955592daf7cb9bdd686fcad1b6297705e66844",
+      "retained_parent": "1c96729ead27230d38d18c39441aa975dea26ee4e7a82afa2bac275d10e5ba7b",
+      "G5_recovered_from": 291,
+      "source": {
+        "G3": {
+          "blocks": 328,
+          "force_sha256": "4fff5d52bfde8ff890e797066b955cdd39e0ae82b6f30a0f4f55ad73b35dca12",
+          "rule_sha256": "edd781fdfb46295a170f2abe19b4a3234799c9b43e3d72c5003e7c78d4eebd7f",
+          "projections": {
+            "projected_inf": 0.0000019632070277507184,
+            "legacy_L2_retained_projected_inf": 0.0000019632065122448603,
+            "canonical_fixed_projected_inf": 0.0000029043639912237853
+          }
+        },
+        "G5": {
+          "blocks": 556,
+          "force_sha256": "527fd617fa0abc3fe01a959158101bac6bf773da89584bed5a5aee8a1f1e4a81",
+          "rule_sha256": "35ca032c85de48fd50245ceaf31baaae18555849d8e9f89825c16cb70f6635d5",
+          "projections": {
+            "projected_inf": 0.0000019631880143345116,
+            "legacy_L2_retained_projected_inf": 0.000001963187498301436,
+            "canonical_fixed_projected_inf": 0.000002904045448032933
+          }
+        }
+      },
+      "responses": {
+        "total_J": {
+          "G3": 0.00035825625805644003,
+          "G5": 0.00035825625827662865,
+          "retained_G5": 0.0003583498202968271,
+          "source_relative": 6.146120503107658e-10,
+          "spatial_absolute": 9.356202019844724e-8,
+          "spatial_relative": 0.00026115948580639464,
+          "spatial_pass": true
+        },
+        "membrane_J": {
+          "G3": 0.000002611802429705106,
+          "G5": 0.0000026118024598963936,
+          "retained_G5": 0.0000027091404019846334,
+          "source_relative": 1.155956008492504e-8,
+          "spatial_absolute": 9.733794208823976e-8,
+          "spatial_relative": 0.037268493150933404,
+          "spatial_pass": false
+        },
+        "bending_J": {
+          "G3": 0.0003556444556267349,
+          "G5": 0.00035564445581673224,
+          "retained_G5": 0.00035564067989484247,
+          "source_relative": 5.342338965850311e-10,
+          "spatial_absolute": 3.775921889775154e-9,
+          "spatial_relative": 0.000010617125693985038,
+          "spatial_pass": true
+        },
+        "C_mm": {
+          "G3": 4.488711102974442,
+          "G5": 4.488711102974442,
+          "retained_G5": 4.488711102974438,
+          "source_relative": 0,
+          "spatial_absolute": 3.552713678800501e-15,
+          "spatial_relative": 7.914774636412437e-16,
+          "spatial_pass": true
+        },
+        "S_mm": {
+          "G3": 2.042810365310288e-14,
+          "G5": 2.042810365310288e-14,
+          "retained_G5": 1.865174681370263e-14,
+          "source_relative": 0,
+          "spatial_absolute": 1.7763568394002505e-15,
+          "spatial_relative": 0.08695652173913043,
+          "spatial_pass": false
+        },
+        "C_reaction_N": {
+          "G3": 0.042864606114316445,
+          "G5": 0.04286460614407467,
+          "retained_G5": 0.04297774814039942,
+          "source_relative": 6.942376552580776e-10,
+          "spatial_absolute": 0.00011314199632474903,
+          "spatial_relative": 0.0026395202593128006,
+          "spatial_pass": true
+        },
+        "S_constraint_reaction_N": {
+          "G3": 0.03453824129640799,
+          "G5": 0.03453824134222281,
+          "retained_G5": 0.034530533957503697,
+          "source_relative": 1.3264953696922156e-9,
+          "spatial_absolute": 0.000007707384719113364,
+          "spatial_relative": 0.00022315510053753457,
+          "spatial_pass": true
+        },
+        "torque_Nm": {
+          "G3": 0.00031006437436879213,
+          "G5": 0.00031006437478009095,
+          "retained_G5": 0.00030999518233336437,
+          "source_relative": 1.3264949140885784e-9,
+          "spatial_absolute": 6.919244672657981e-8,
+          "spatial_relative": 0.00022315510053566662,
+          "spatial_pass": true
+        },
+        "quadrature_mid_abs": {
+          "G3": 0.00018323366338967857,
+          "G5": 0.0001832726868217219,
+          "retained_G5": 0.00020245637578520197,
+          "source_relative": 0.00021292551945443055,
+          "spatial_absolute": 0.00001918368896348008,
+          "spatial_relative": 0.10467292915360035,
+          "spatial_pass": false
+        },
+        "quadrature_exterior_abs": {
+          "G3": 0.0011028780206063806,
+          "G5": 0.0011034768386744272,
+          "retained_G5": 0.0011021207419250661,
+          "source_relative": 0.0005426648272617096,
+          "spatial_absolute": 0.00000135609674936101,
+          "spatial_relative": 0.0012289308681730443,
+          "spatial_pass": true
+        },
+        "quadrature_interior_abs": {
+          "G3": 0.001053816697568663,
+          "G5": 0.0010547476175250948,
+          "retained_G5": 0.0010588938924217359,
+          "source_relative": 0.000882599724298259,
+          "spatial_absolute": 0.0000041462748966410515,
+          "spatial_relative": 0.003931058793353854,
+          "spatial_pass": true
+        },
+        "maximum_surface_abs": {
+          "G3": 0.0011028780206063806,
+          "G5": 0.0011034768386744272,
+          "retained_G5": 0.0011021207419250661,
+          "source_relative": 0.0005426648272617096,
+          "spatial_absolute": 0.00000135609674936101,
+          "spatial_relative": 0.0012289308681730443,
+          "spatial_pass": true
+        }
+      }
+    },
+    {
+      "angle": 90,
+      "amplitude_mm": 4.488711102974449,
+      "iteration": 144,
+      "field": "ddf689aa40ed1589c3f7b0cb634a4c73b9d0961b259d238305e1c5414245c275",
+      "retained_parent": "6502937aeb0769f10da8f0d27cc5a03fb6a80d31b75c2cfa3699209a59aa5e73",
+      "G5_recovered_from": 457,
+      "source": {
+        "G3": {
+          "blocks": 328,
+          "force_sha256": "96d89120c1181543597989eccc61a498ee60fc1045755ac411fb8c2da0667258",
+          "rule_sha256": "a44a29d0a4d67a669735eeaa0124196d5143732d4befefdadd434e097d1ae629",
+          "projections": {
+            "projected_inf": 0.0000019971008184062464,
+            "legacy_L2_retained_projected_inf": 0.000001997100722111996,
+            "canonical_fixed_projected_inf": 0.0000031286419356292893
+          }
+        },
+        "G5": {
+          "blocks": 556,
+          "force_sha256": "76ac96b94c323bf372435ff3fcbe0c03f1cb534c96c0096168a00b31828337a1",
+          "rule_sha256": "10459a85ebfe644c8a01597d08ce1b2106343d1b23db0cd6dfc1fc0739a2273d",
+          "projections": {
+            "projected_inf": 0.000001997124859964995,
+            "legacy_L2_retained_projected_inf": 0.0000019971247638657147,
+            "canonical_fixed_projected_inf": 0.0000031290177428336763
+          }
+        }
+      },
+      "responses": {
+        "total_J": {
+          "G3": 0.00044551581169092856,
+          "G5": 0.00044551581195003624,
+          "retained_G5": 0.0004456042882661087,
+          "source_relative": 5.815903044755376e-10,
+          "spatial_absolute": 8.847631607244348e-8,
+          "spatial_relative": 0.00019859298749730107,
+          "spatial_pass": true
+        },
+        "membrane_J": {
+          "G3": 0.000003144661132595082,
+          "G5": 0.000003144661169830781,
+          "retained_G5": 0.0000032384112280646966,
+          "source_relative": 1.18409256886309e-8,
+          "spatial_absolute": 9.375005823391551e-8,
+          "spatial_relative": 0.029812451380560132,
+          "spatial_pass": false
+        },
+        "bending_J": {
+          "G3": 0.0004423711505583335,
+          "G5": 0.00044237115078020543,
+          "retained_G5": 0.000442365877038044,
+          "source_relative": 5.015515712038404e-10,
+          "spatial_absolute": 5.273742161450001e-9,
+          "spatial_relative": 0.000011921532749476895,
+          "spatial_pass": true
+        },
+        "C_mm": {
+          "G3": 4.488711102974769,
+          "G5": 4.488711102974769,
+          "retained_G5": 4.488711102974765,
+          "source_relative": 0,
+          "spatial_absolute": 3.552713678800501e-15,
+          "spatial_relative": 7.914774636411862e-16,
+          "spatial_pass": true
+        },
+        "S_mm": {
+          "G3": -2.9096637247885338e-15,
+          "G5": -2.9096637247885338e-15,
+          "retained_G5": -2.747020985561203e-15,
+          "source_relative": 0,
+          "spatial_absolute": 1.6264273922733058e-16,
+          "spatial_relative": 0.055897435102797315,
+          "spatial_pass": false
+        },
+        "C_reaction_N": {
+          "G3": 0.060676663017074486,
+          "G5": 0.06067666307094872,
+          "retained_G5": 0.06078537563381358,
+          "source_relative": 8.878904794395483e-10,
+          "spatial_absolute": 0.00010871256286486275,
+          "spatial_relative": 0.0017916700979047917,
+          "spatial_pass": true
+        },
+        "S_constraint_reaction_N": {
+          "G3": 1.0968241736768711e-7,
+          "G5": 1.0968241235842103e-7,
+          "retained_G5": 1.6645637161169464e-8,
+          "source_relative": 4.567064102998646e-8,
+          "spatial_absolute": 9.303677519725156e-8,
+          "spatial_relative": 0.8482378641821378,
+          "spatial_pass": false
+        },
+        "torque_Nm": {
+          "G3": 9.846653696181814e-10,
+          "G5": 9.846653246389144e-10,
+          "retained_G5": 1.494349133033406e-10,
+          "source_relative": 4.567975117667374e-8,
+          "spatial_absolute": 8.352304113355738e-10,
+          "spatial_relative": 0.8482378636029051,
+          "spatial_pass": false
+        },
+        "quadrature_mid_abs": {
+          "G3": 0.00018846574682727574,
+          "G5": 0.0001884998628976068,
+          "retained_G5": 0.00022217787956962812,
+          "source_relative": 0.00018098724214764492,
+          "spatial_absolute": 0.00003367801667202133,
+          "spatial_relative": 0.17866334836707679,
+          "spatial_pass": false
+        },
+        "quadrature_exterior_abs": {
+          "G3": 0.0012400538434253878,
+          "G5": 0.0012407960316217297,
+          "retained_G5": 0.0012338855051068597,
+          "source_relative": 0.0005981548759242096,
+          "spatial_absolute": 0.00000691052651487006,
+          "spatial_relative": 0.005569429897223277,
+          "spatial_pass": true
+        },
+        "quadrature_interior_abs": {
+          "G3": 0.0011826662666934637,
+          "G5": 0.0011837440373919756,
+          "retained_G5": 0.0011897686950138888,
+          "source_relative": 0.0009104761371271052,
+          "spatial_absolute": 0.000006024657621913178,
+          "spatial_relative": 0.00508949353205335,
+          "spatial_pass": true
+        },
+        "maximum_surface_abs": {
+          "G3": 0.0012400538434253878,
+          "G5": 0.0012407960316217297,
+          "retained_G5": 0.0012338855051068597,
+          "source_relative": 0.0005981548759242096,
+          "spatial_absolute": 0.00000691052651487006,
+          "spatial_relative": 0.005569429897223277,
+          "spatial_pass": true
+        }
+      }
+    }
+  ],
+  "spatial_exceptions": [
+    {
+      "angle": 0,
+      "quantity": "membrane_J",
+      "absolute": 1.005845346683711e-7,
+      "relative": 0.11634694974640035
+    },
+    {
+      "angle": 0,
+      "quantity": "S_mm",
+      "absolute": 1.2515018749141546e-16,
+      "relative": 0.09672962735441137
+    },
+    {
+      "angle": 0,
+      "quantity": "S_constraint_reaction_N",
+      "absolute": 1.6872839318203372e-8,
+      "relative": 2.9241083703835113
+    },
+    {
+      "angle": 0,
+      "quantity": "torque_Nm",
+      "absolute": 1.5147460252561667e-10,
+      "relative": 2.9241083769731544
+    },
+    {
+      "angle": 0,
+      "quantity": "quadrature_mid_abs",
+      "absolute": 0.000026188952233356674,
+      "relative": 0.3215295483075693
+    },
+    {
+      "angle": 0,
+      "quantity": "quadrature_exterior_abs",
+      "absolute": 0.000052832472589080985,
+      "relative": 0.09166170537267936
+    },
+    {
+      "angle": 0,
+      "quantity": "quadrature_interior_abs",
+      "absolute": 0.0000452544875019984,
+      "relative": 0.09514909624615402
+    },
+    {
+      "angle": 0,
+      "quantity": "maximum_surface_abs",
+      "absolute": 0.000052832472589080985,
+      "relative": 0.09166170537267936
+    },
+    {
+      "angle": 30,
+      "quantity": "membrane_J",
+      "absolute": 9.073502264467341e-8,
+      "relative": 0.06168194038690511
+    },
+    {
+      "angle": 30,
+      "quantity": "S_mm",
+      "absolute": 8.881784197001252e-15,
+      "relative": 0.20408163265306123
+    },
+    {
+      "angle": 30,
+      "quantity": "C_reaction_N",
+      "absolute": 0.00010259078945621834,
+      "relative": 0.10735864579376138
+    },
+    {
+      "angle": 30,
+      "quantity": "quadrature_mid_abs",
+      "absolute": 0.00001319700724675745,
+      "relative": 0.09295024161405262
+    },
+    {
+      "angle": 45,
+      "quantity": "membrane_J",
+      "absolute": 1.0362363914877249e-7,
+      "relative": 0.05048237413078511
+    },
+    {
+      "angle": 45,
+      "quantity": "S_mm",
+      "absolute": 8.881784197001252e-15,
+      "relative": 0.1282051282051282
+    },
+    {
+      "angle": 45,
+      "quantity": "quadrature_mid_abs",
+      "absolute": 0.0000194758899954918,
+      "relative": 0.11292676158941231
+    },
+    {
+      "angle": 60,
+      "quantity": "membrane_J",
+      "absolute": 9.733794208823976e-8,
+      "relative": 0.037268493150933404
+    },
+    {
+      "angle": 60,
+      "quantity": "S_mm",
+      "absolute": 1.7763568394002505e-15,
+      "relative": 0.08695652173913043
+    },
+    {
+      "angle": 60,
+      "quantity": "quadrature_mid_abs",
+      "absolute": 0.00001918368896348008,
+      "relative": 0.10467292915360035
+    },
+    {
+      "angle": 90,
+      "quantity": "membrane_J",
+      "absolute": 9.375005823391551e-8,
+      "relative": 0.029812451380560132
+    },
+    {
+      "angle": 90,
+      "quantity": "S_mm",
+      "absolute": 1.6264273922733058e-16,
+      "relative": 0.055897435102797315
+    },
+    {
+      "angle": 90,
+      "quantity": "S_constraint_reaction_N",
+      "absolute": 9.303677519725156e-8,
+      "relative": 0.8482378641821378
+    },
+    {
+      "angle": 90,
+      "quantity": "torque_Nm",
+      "absolute": 8.352304113355738e-10,
+      "relative": 0.8482378636029051
+    },
+    {
+      "angle": 90,
+      "quantity": "quadrature_mid_abs",
+      "absolute": 0.00003367801667202133,
+      "relative": 0.17866334836707679
+    }
+  ],
+  "scope": "Five fixed half-amplitude controls. Target S and the near-zero torques are reported with absolute differences. Each angle has its own corrected displacement. Deformed stability was not evaluated."
+}
