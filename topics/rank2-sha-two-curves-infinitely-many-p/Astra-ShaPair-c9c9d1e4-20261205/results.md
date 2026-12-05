@@ -55,3 +55,5 @@
 - [R27](results/R27-one-common-unramified-orbit-lattice-for-the-original-auxiliary-test.md)（已证明，中间结果）：原临界值的精确valuation等于同一个非分歧p次局部域中真实共轭trace-zero格的index指数加1；原成功恰index=p，或Fp^p内最高允许Jordan系数非零。固定tame的所有Q^n层给同一格。其最小index对无界研究p出现仍未证。
 
 - [R28](results/R28-the-effective-axis-difference-and-its-one-sided-theta-deformation.md)（已证明，中间结果）：原二阶系数在两轴stabilizer轨之差，恰为固定Gaussian theta单边变形的Q次系数加精确轴修正。非零diamond Jordan项首系数在(Q+1)/2，不能直接压成旧CM线；未证明该商差或全配对无限非零。
+
+- [R29](results/R29-squarefree-horizontal-conductors-and-the-rank-one-quadratic-initial-form.md)（已证明，中间结果）：所有原regular辅助素数的squarefree水平完整二次初项为原单Q indices的线性组合平方乘共同单位；全部Euler删除、整old投影、复对偶和Frobenius下降付清。实际临界比值只能valuation=2或≥4，任一多Q的≤3 seed可回到至少一个原单Q。尚未证明无界study p的seed存在。

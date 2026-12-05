@@ -68,12 +68,16 @@ R26 abdd3bf7已证：原219完整测试恰为旧固定Robert函数f=∂logR在�
 
 R27 c80f0678已证：相容正密度Q在同一个p次非分歧局部域给真实trace-zero轨道格W_Q，index=p^(vϖR−1)；原成功恰index=p或Fp^p内最高允许Jordan系数非零。固定tame角色的Q^n层严格给同一W_Q，不能用深层非零取代首层。
 
-R28已证：真实stabilizer商中两轴轨差为固定Gaussian theta变形的原Q次系数加精确轴修正；非平凡diamond Jordan修正首系数在(Q+1)/2，不能丢成旧CM线。完整配对非零仍缺。辅助正在直接处理R1全奇p、全深原Cq；toric核多辅助Q真实首项。
+R28 0b404102已证：真实stabilizer商中两轴轨差为固定Gaussian theta变形的原Q次系数加精确轴修正；非平凡diamond Jordan修正首系数在(Q+1)/2，不能丢成旧CM线。完整配对非零仍缺。辅助正在直接处理R1全奇p、全深原Cq；toric核多辅助Q真实首项。
+
+R29已证：任意有限个原regular Q的真squarefree水平最低二次项是Σv_i b_i/(r_i−s_i)的平方乘单位，删Euler给所有Q共用的正规常数。全因子与两复投影均付；valuation只可能2或≥4，故任一同族多Q的≤3 seed推出至少一个原单Q成功，seed尚未得到。
 
 ## 同步、规则与环境
 
-2026-12-05 00:03:37 UTC核查：环境恢复后重新部分克隆，并已实际pull两库main。公e4495da74e77e8069363a8f543a9b69316b396ee；私ca724f1793ce3a4cd21425ec2d143682951d1d77。三份规则blob均未变：公根b9484a599d60e395cafa7258690df32bca330fc2；题4efd0d91f756df1546b584bfcb5a0b57dd2a821b；私根f91824ac60d4bc6180e9920d249caacfde83f714。每次pull即核差异，至少每小时一次，只读改动并立刻依新规；QUEUE原条目正确。
+2026-12-05 00:09:03 UTC核查：再次恢复部分克隆并已实际pull两库main。公5f278aaa6cb2cfad13124dd8d4381124309a09d9；私6cb94f0db06d665462030d8c308f47a343fb94cd。三份规则blob均未变：公根b9484a599d60e395cafa7258690df32bca330fc2；题4efd0d91f756df1546b584bfcb5a0b57dd2a821b；私根f91824ac60d4bc6180e9920d249caacfde83f714。每次pull即核差异，至少每小时一次，只读改动并立刻依新规；QUEUE原条目正确。
 
-此前23:26–23:57 UTC native 502期间，依根8/17用API顺推本会小文本，不把API读点或未返回的push记成实际pull。00:03恢复两库/tmp与/dev/shm部分克隆；未删除他人文件。凭据仅命令行临时环境，不存文件。H<10KB，其余Markdown<100KB。R28写入后native提交命令因transport断开未启动，00:05查远端R28仍404，依根8/17以API顺推，不计为实际pull。
+此前23:26–23:57 UTC native 502期间，依根8/17用API顺推本会小文本，不把API读点或未返回的push记成实际pull。00:03的/tmp与/dev/shm克隆随环境重置消失，00:09改用workspace中本会独有c9c9d1e4-checkouts目录的两个浅部分克隆；未删除他人文件。凭据仅命令行临时环境，不存文件。H<10KB，其余Markdown<100KB。R28写入后native提交命令因transport断开未启动，00:05查远端R28仍404，依根8/17以API顺推，不计为实际pull。
 
 00:03 UTC #86合并补告R20/R22–27仍secondary403，保留完整待发文并延长退避；提交均已耐久，研究继续。GAPS含Hsieh–Yamana方向、Tanaka固定pro-ℓ塔及同行原lift限制；不用这些未匹配定理作水平非零。
+
+00:14 UTC：R29 native本地提交455aee9f后，两次pull分别90秒/55秒超时，未进入push；远端R29仍404。依根8/17 API顺推同一结论，不计失败pull为同步。

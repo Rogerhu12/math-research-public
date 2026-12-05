@@ -65,3 +65,7 @@
 2026-12-05（Asia/Taipei；核查2026-12-04 23:54:32 UTC）｜登记R27：原角块落同一非分歧p次局部域，整normal basis和全resolvent给精确index=p^(vϖR−1)，原非零恰index=p。root/global独立核field descent、Kummer相容及group-ring格，全部零值边界保留；固定tame的Q^n层仅乘Q^(n−1)，不改格。另读Tanaka2611.39345v1原文Thm1.1，只记不匹配范围不当黑盒。两根/题API规则未变，exec仍502，私实际pull距小时尚在继续恢复。
 
 2026-12-05 08:03 Asia/Taipei（00:03 UTC）｜环境恢复后重新部分克隆并实际pull：公e4495da7、私ca724f17；根与题规则blob均未变。登记R28：两真实stabilizer轴轨差的固定Gaussian theta变形，root逐项核canonical generator、全双射、异常Q轴、Euler depletion和diamond Jordan项；旧空间排除精确限于固定整格两退化像并排除固定minor素数。原总配对仍未非零。#86补告R20/R22–27仍403，退避保留。写入后native提交命令因transport断开未能启动，00:05 API查远端R28仍404，依根8/17顺推本会小文本，不计API为pull。
+
+2026-12-05 08:09 Asia/Taipei（00:09 UTC）｜临时环境再次重置，改于workspace本会独有checkout目录重新浅部分克隆并pull：公5f278aaa、私6cb94f0d，三规则blob未变。R28已推0b404102。登记R29：原单边Eisenstein输入对任意squarefree导子的完整一阶depletion、joint整old根投影、全部bad local/Betti/对偶，及实际Robert角二次型的公共平方常数；root与global分别核全式及Fp零集/进位/删除Euler。补v=3不发生，不误称已有非零seed。
+
+00:14 UTC｜R29 native本地提交455aee9f后pull两次超时（90/55秒），未开始push；远端文件404，依根8/17 API顺推，保留实际00:09同步点，不把超时计成功。
