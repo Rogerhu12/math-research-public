@@ -1,0 +1,104 @@
+{
+  "actual": {
+    "C_over_C0": 1.0889151575894007,
+    "amplitude_ratio": 1.09174497022833,
+    "bending_J": 0.0009039394001631526,
+    "constraint_residual": 5.166435110130242e-17,
+    "contact_J": 1.0734076530858198e-05,
+    "d_sha256": "dd3667e503b760233d4dd743d6ff27c7cd489a69712b18dfcf45bed59670b10d",
+    "drive_torque_Nm": 0.01864661425560343,
+    "finger_J": 0.0009822377987975877,
+    "finger_N": [
+      0.9910791082171831,
+      0.9910791082180309
+    ],
+    "finger_area_mm2": [
+      0.9693808588220095,
+      0.9693808588220095
+    ],
+    "finger_travel_mm": [
+      0.9910791082439349,
+      0.9910791082439293
+    ],
+    "lower_drive_torque_Nm": 0.0,
+    "lower_yaw_correlation": 0.9999901435307909,
+    "membrane_J": 0.0001564523341137189,
+    "min_area_ratio": 0.9998081799836994,
+    "operator_identity": "bbf736cd1ab9551c019bb044ef5fce68a7600a5deefa3adc1fbc4d97cb8a85f0",
+    "projected_C_mm": 9.775497386995765,
+    "projected_S_mm": -0.7052086865460243,
+    "projected_inf": 2.7165705331039887e-08,
+    "projected_l2": 4.2005513398046576e-08,
+    "proper_pose": true,
+    "quadrature_strain_extrema": {
+      "exterior_max": 0.0010074395330004011,
+      "exterior_min": -0.0007667027364758782,
+      "interior_max": 0.0009281712450393063,
+      "interior_min": -0.001095964008046079,
+      "middle_max": 0.0002817397794491192,
+      "middle_min": -0.00021148767569099838
+    },
+    "shell_J": 0.0010603917342768714,
+    "source_rule": "g5t512",
+    "total_potential_J": 0.0020533636096053175,
+    "upper_drive_torque_Nm": 0.01864661425560343,
+    "upper_pose_min_correlation": 0.999975944901952,
+    "x_sha256": "a0036ca3f31d7e50867c23e31007adc2c94ff1d5aa2e25b946cf5cd40fcb02aa"
+  },
+  "candidate_states": {
+    "same_control_native": {
+      "identical_seed_and_operator": null,
+      "resumed_iterate": null,
+      "seed_d": "00e6a274c6f75d662161542b07235e6c7a398668cbb13336f2b4d6cbb3666ce9",
+      "seed_x": "af2ba07b4906ce932ebb3f30eb0823018caf73e57e124717b5a2add59cedfed1",
+      "status": "Held as an independent original seed. The continued source field met the original stationarity criterion."
+    },
+    "source_predecessor": {
+      "identical_seed_and_operator": null,
+      "resumed_iterate": null,
+      "seed_d": "d145e39de7adc655772f99e21406f12c76e7e4a2ee365fe5e93bbe6e547cf64d",
+      "seed_x": "de1f930a12177dfcfbac8c441189aa21b0bd6703e4dedb2ee0f1b13adc1e894f",
+      "status": null
+    }
+  },
+  "continuity": "Numerical continuation from the previous actual G5 equilibrium.",
+  "detailed_sha256": "f025b5db9ed4291acc88d6adf905caab82c5a217ba4d670018ec8e96dd7fec65",
+  "dual_seed_reasons": [],
+  "endpoint": "path_objects/c2b5e885b84aa0183dcb7a9926f59f94d51a3e78eeb4d183fb20a0c83632a9f0.npz",
+  "index": 5,
+  "native_origin": {
+    "d_sha256": "00e6a274c6f75d662161542b07235e6c7a398668cbb13336f2b4d6cbb3666ce9",
+    "index": 5,
+    "kind": "native same-control candidate",
+    "source": "d7d426229911f68315d7ee829b142cf5e5ee2db4d123f42ca3cc4f82b860f40b",
+    "x_sha256": "8752d61c203991f71c0f4f2f64b28314b14b8f44248319fac8e58d9e285155f4"
+  },
+  "operator_identity": "bbf736cd1ab9551c019bb044ef5fce68a7600a5deefa3adc1fbc4d97cb8a85f0",
+  "sampled_positive_chain_from_declared_anchor": false,
+  "sampled_stationary_chain_from_declared_anchor": true,
+  "selected_seed": "source_predecessor",
+  "selected_spectrum_classification": "not_assessed_on_this_ordinary_stationary_field",
+  "selected_work": {
+    "absolute_work_defect_J": 2.7924231093778363e-05,
+    "delta_potential_J": 0.001207375620162416,
+    "finite_step_defect_above_diagnostic_scale": true,
+    "magnitude_for_branch_diagnostic_J": 0.0012352998512561943,
+    "role": "Finite-step work comparison on the selected chronology, separately from stationarity and stability.",
+    "roundoff_scale_J": 5.875693105827527e-17,
+    "trapezoidal_control_work_J": 0.0012352998512561943
+  },
+  "source_predecessor": "path_objects/4f76f0ccc6e8524187d0b8d59762f365b12c6cc98b67676ee77bbf61a6858181.npz",
+  "stable_on_fine_rule": null,
+  "stationary_on_fine_rule": true,
+  "theta_deg": 25.0,
+  "work_check": {
+    "absolute_work_defect_J": 2.7924231093778363e-05,
+    "delta_potential_J": 0.001207375620162416,
+    "finite_step_defect_above_diagnostic_scale": true,
+    "magnitude_for_branch_diagnostic_J": 0.0012352998512561943,
+    "native_seed_required_by_work": false,
+    "role": "Finite angle-step work diagnostic on the measured path. A trapezoidal discrepancy is not a stability or stationarity test.",
+    "roundoff_scale_J": 5.875693105827527e-17,
+    "trapezoidal_control_work_J": 0.0012352998512561943
+  }
+}
