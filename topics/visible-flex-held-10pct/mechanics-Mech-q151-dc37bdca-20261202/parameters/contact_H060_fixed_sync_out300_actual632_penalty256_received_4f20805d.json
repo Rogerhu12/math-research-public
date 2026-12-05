@@ -1,0 +1,65 @@
+{
+  "run": "47468647546",
+  "case": "contact-H060-fixed-sync-out300-632-fine-pads-penalty128-to256",
+  "source_sha": "05b1f5580b82e93d2c6e8bb62b7a5354fc77ae92",
+  "manifest_path": "results/runs/47468647546/extension-1-contact-H060-fixed-sync-out300-632-fine-pads-penalty128-to256/run.json",
+  "manifest_sha256": "3afa87facbb01be2ce09290b6445b15c9eaa4b3ed2061d9e128b0cb512d86b41",
+  "artifact": {
+    "id": 15913797939,
+    "bytes": 66526,
+    "zip_sha256": "632e10c08c23ba330c3d69c206ca08f4835e4496b72345c7c160c921084079ea"
+  },
+  "members": [
+    {
+      "member": "penalty_summary.json",
+      "path": "results/runs/47468647546/extension-1-contact-H060-fixed-sync-out300-632-fine-pads-penalty128-to256/output/penalty_summary.json",
+      "sha256": "172a6270007b3d689efb6e155bec63a01d25d8fe13d3afac22b62795d007c6bc"
+    },
+    {
+      "member": "field/terminal.json",
+      "path": "results/runs/47468647546/extension-1-contact-H060-fixed-sync-out300-632-fine-pads-penalty128-to256/output/field/terminal.json",
+      "sha256": "ea8caf6796163e251b17308325c3efbdaf22b14307d1c50fe274df4a092ed121"
+    },
+    {
+      "member": "field/spectrum.json",
+      "path": "results/runs/47468647546/extension-1-contact-H060-fixed-sync-out300-632-fine-pads-penalty128-to256/output/field/spectrum.json",
+      "sha256": "2bc7ebef315c8fa915f983dbc960ea220d8c012729fb9ed95a6c42578ae48e93"
+    },
+    {
+      "member": "field/progress.json",
+      "path": "results/runs/47468647546/extension-1-contact-H060-fixed-sync-out300-632-fine-pads-penalty128-to256/output/field/progress.json",
+      "sha256": "42a4f9f65562f65a57c671d7e22628d7d8b3f3eed43eb39ed39a49329a75654b"
+    }
+  ],
+  "parent": {
+    "run": "47452515898",
+    "case": "contact-H060-fixed-sync-out300-phase632-same-state-finer-fingertips",
+    "source_sha": "585cdebe5288ce66992b1750dc3ee89cd40b782c",
+    "artifact_id": 15909167956,
+    "zip_bytes": 62016,
+    "zip_sha256": "4670f8e381f52da7156967856d5a842f3d78d92a10bdebb5ff2eb51506ccded3",
+    "receipt_path": "results/runs/47452515898/extension-1-contact-H060-fixed-sync-out300-phase632-same-state-finer-fingertips/run.json",
+    "receipt_sha256": "fd7a2cd95d866ae56170f9af33e43ad6e1c11bd206b92f0ba685021fd9ff9bf4",
+    "script_sha256": "0af0ea6c15a5df1b1a3777b25586afc0c97b33d5843537f70552206e5806efa7",
+    "args": [
+      "--plan",
+      "{task}/parameters/contact_H060_fixedsync300_fine_fingertips_current_4f20805d.json",
+      "--plan-sha256",
+      "e2cef4e8db303744bfd61bb6f55859410f211a77e800376be6ba77561ce02628",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--kernel-cache-mib",
+      "7500",
+      "--tile-rings",
+      "4",
+      "--minutes",
+      "270"
+    ]
+  },
+  "parent_terminal_path": "results/runs/47452515898/extension-1-contact-H060-fixed-sync-out300-phase632-same-state-finer-fingertips/output/field/terminal.json",
+  "parent_terminal_sha256": "41d3d82e20dd34a306ac3d70fa9badd3b962fb20c40595396e8b144388920474"
+}
