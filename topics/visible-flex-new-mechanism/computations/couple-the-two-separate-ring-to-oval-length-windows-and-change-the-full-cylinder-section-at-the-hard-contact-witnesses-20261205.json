@@ -18,10 +18,6 @@
       "blob": "0ef68af3d3cbe29146c0c37d8f1834329f3babb9"
     },
     {
-      "path": "scripts/r938_fit_both_regular_height_graphs_around_a_registered_nonround_cylinder_and_adjust_their_physical_curvature_inside_the_diameter_polytope.py",
-      "blob": "ab912005c27d454245aefe6f379e31939e0bba94"
-    },
-    {
       "path": "scripts/r938_build_two_strictly_ordered_log_radius_height_graphs_between_a_tilted_nonround_cylinder_and_both_actual_wide_hard_collars.py",
       "blob": "19c3d4910da5f19ea2353670c36a8266d917b141"
     },
