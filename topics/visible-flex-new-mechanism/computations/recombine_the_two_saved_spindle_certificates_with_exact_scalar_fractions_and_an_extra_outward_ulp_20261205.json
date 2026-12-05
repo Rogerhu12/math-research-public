@@ -1,0 +1,24 @@
+{
+  "source": "scripts/r939_recombine_the_saved_initial_spindle_certificates_with_one_extra_outward_float_and_exact_rational_arithmetic.py",
+  "source_blob": "2d557e54b32ac5949bd61de031b962c9d60d2608",
+  "analytic_return": {
+    "artifact": 15940470346,
+    "zip_bytes": 9562,
+    "zip_sha256": "3de550f2156c415dfe3d81c6390dcd29f7fad23068b8b4e0ddb7bf8f93dca3f9",
+    "summary": {
+      "name": "summary.json",
+      "bytes": 10279,
+      "sha256": "689d402e46dfefc98c83da3684f4de7340a9e800ecedcb83aed8e7f5141ff2fd"
+    }
+  },
+  "junction_return": {
+    "artifact": 15940590776,
+    "zip_bytes": 11882,
+    "zip_sha256": "0baf050c34d932663297015a2cc0cac03547f90ba3d49a042f668cffdfcbd208",
+    "summary": {
+      "name": "summary.json",
+      "bytes": 1121,
+      "sha256": "d23e0d0a4f2acb8c0a8cbc3a16001f175f626f1b86550679b8937eb42730ec51"
+    }
+  }
+}
