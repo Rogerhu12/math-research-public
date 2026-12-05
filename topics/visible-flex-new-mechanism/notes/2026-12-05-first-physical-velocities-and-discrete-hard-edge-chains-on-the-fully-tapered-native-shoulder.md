@@ -30,3 +30,34 @@ A nonzero waist shape-amplitude parameter drives the lower shoulder. Four new sh
 The best of these RMS fits at 18 × 32 still has relative Gram spectrum $[.96865,1.13767]$ and principal curvatures $[-13.927,7.363]$ on the held finite configuration at $t=1/64$. At $t=1/32$ the corresponding spectrum spans $[.94557,1.36146]$ and the curvature ranges from $-11.394$ to $14.236$. Increasing the number of radial coefficients on the same work grid produced a severely ill-conditioned 28 × 48 reconstruction. This trial space and fit fail the stated strain and curvature conditions. These figures do not exclude other infinitesimal motions of the closed surface.
 
 The physical strain operator agreed with its direct directional evaluation within $1.4\times10^{-15}$. Simple principal-curvature directional finite differences agreed to relative error below $3.5\times10^{-8}$. Run 47571445517/J145835001978 took 28.684 scientific seconds. Artifact 15954113850 contains all three coefficient fields and twelve finite Cartesian two-jets (17,405,583 bytes, SHA-256 `8fdda1f88db8841ac7aacaf9536398493b051e3b50865aad9129cc5fa2d8d693`). [Physical velocity and finite reconstruction](../scripts/r939_eliminate_the_free_cartesian_velocity_of_the_whole_repaired_annulus_before_choosing_each_true_polar_disk_velocity_and_taking_a_finite_step.py)
+
+## Finite physical adjustments on six surfaces
+
+The two early surfaces were restored from saved 18 × 32 fields. The four later surfaces use the fitted cap and their own saved lower shoulder. A second fit changed all three coordinates in a new 12 × 24 space and recomputed the actual Gram matrix, both principal curvatures, and the two ordered rolling-ball penetrations. A closed-form nearest orthonormal tangent frame gave the gradient target. Relative to the initial connection, the covariant Hessian target retained the current physical normal with its principal curvatures clipped inside the target interval. Both source and target move in the contact derivatives. Free coefficients have zero radial jets through order two at both rims.
+
+| Time | Accepted steps | Full second-layout relative Gram range | Principal curvature range | Negative / positive penetration |
+|---:|---:|---:|---:|---:|
+| 0.015625 | 7 | 0.9672 … 1.1018 | -14.374 … 6.246 | 0.00455 / 0.00219 |
+| 0.03125 | 7 | 0.9192 … 1.3062 | -11.254 … 12.841 | 0.02084 / 0.01628 |
+| 0.25 | 7 | 0.5725 … 1.7523 | -105.168 … 63.137 | 0.07655 / 0.03852 |
+| 0.5 | 7 | 0.3929 … 1.4693 | -131.067 … 107.986 | 0.04766 / 0.02607 |
+| 0.75 | 7 | 0.2791 … 1.6323 | -130.485 … 135.318 | 0.05791 / 0.03571 |
+| 1 | 4 | 0.2295 … 1.6757 | -126.383 … 149.992 | 0.14349 / 0.08640 |
+
+At the final time the largest measured negative-ball penetration joins $(.88268,5.19322)$ to $(.14074,5.65137)$ in material coordinates. The associated positive-ball pair is $(.173,3.32790)$ to $(.23752,3.32790)$. These occupied interior material locations supply concrete inputs for subsequent position and normal constraints. The full early held-layout maximum Gram eigenvalue at $1/64$ decreased from $1.13766$ to $1.10178$, while its curvature still violated the required bound. Each full layout includes points outside the two subsets used for fitting.
+
+Run 47572352212/J145837829058 took 28.091 scientific seconds. Artifact 15954603369 contains six new coefficient fields and twelve complete physical two-jets (17,931,429 bytes, SHA-256 `bf699b433c79d854445e5fd423d6d6388869fe394bd0dc4ede47bfd8ce354dfe`). The previous trigger 47572164276 stopped at a missing transitive disk import, before any finite fit. [Finite physical fit](../scripts/r939_fit_the_actual_free_cartesian_annulus_to_the_tapered_full_shoulder_and_spinning_cap_by_a_covariant_second_derivative_projection.py)
+
+## Closing every material meridian with a three-component direction change
+
+For each fixed angular material label, let $v(x)>0$ be a proposed material speed and $q(x)$ a smooth vector matching the two hard endpoint unit tangents and their first derivatives. A scalar $B(x)$ is positive in the interior and has a double zero at each endpoint. For a constant three-vector $c$, use unit tangent $T=(q+Bc)/|q+Bc|$. Given the hard endpoint displacement $D$, the regularized potential
+\[
+ \int v(x)\frac{|q(x)+B(x)c|-|q(x)|}{B(x)}\,dx-D\cdot c
+\]
+is convex. Its integrand extends across the two endpoints by a limit when $q$ is nonzero there. When $|D|<\int v$, this potential is coercive. Indeed its quotient by $|c|$ has lower limit at least $\int v-|D|$ by dominated convergence along every convergent subsequence of unit directions. At a minimizer for which $q+Bc$ stays nonzero, the equation is $\int vT=D$. Its Jacobian is $\int vB(I-TT^\top)/|q+Bc|$, positive definite unless the directions are collinear almost everywhere. This conclusion gives a regular local family of roots when all inputs are smooth in their remaining parameters and the regularity hypotheses hold uniformly. Neither coercivity alone nor a positive grid test proves the required continuum nonvanishing.
+
+Three different direction proposals at four actual cap times, each at 256 angular material labels, closed all three discrete displacement components to at most $8.27\times10^{-13}$. The smallest quadrature Hessian eigenvalue was above $.0296$. The smallest sampled normalization denominator was only $.00172$. The fixed-speed input used a single quintic interpolation of the true held initial field. The true cap and lower donor six-jets were replayed before the experiment, with absolute component differences below $3.2\times10^{-15}$ at time zero. Each meridian was integrated and represented by a common Cartesian quintic mesh with periodic angular interpolation. A compact correction of only the Fourier remainder, using the true hard continuations at both boundaries, preserves the original hard open sheets.
+
+At time $1/4$ with negative added transverse component, the full second layout gave a maximum radial relative Gram error $.00039349$, full spectrum $[.09382,2.1367]$ and curvature $[-104.8,92.87]$. At terminal time the zero-bulge branch gave radial error $.00086942$ and full spectrum $[.00160,2.6464]$. The numerical three-vector length moments are solved, but the other two metric components and the physical bend remain too large. The interpolated speed agreed with its source at its own held sites to $9.3\times10^{-13}$; the other actual layout is checked separately in the receipt.
+
+Run 47573200639/J145840528648 took 33.346 scientific seconds. Artifact 15955052109 contains twelve complete meridian polynomials and 24 physical two-jets (103,826,022 bytes, SHA-256 `4a6e577e4fb612cc427f87f2b0d837f96a7b673d1440b0c2eb43ca049d5d9845`). [Finite three-component closures and actual coordinates](../scripts/r939_close_the_full_cartesian_meridians_at_both_real_tapered_rims_by_one_convex_tangent_translation_and_recover_all_six_material_derivatives.py)
