@@ -1,0 +1,127 @@
+{
+  "contract": "27444113aaed75930f7adb11d287de97d3593fbef153727ded68d40bd4afb946",
+  "degree": 0,
+  "h_mm": 0.4,
+  "old_x": "c48b28966123ffad85e7ab991b99bd8dc9375c5d723e80d2c69892153c980f9f",
+  "joined_x": "b40843134aa69e8926f5e30e7b7b3c00fd8c67fc2302e8f9de2855f98e565db2",
+  "locations": {
+    "G3": {
+      "exterior": {
+        "old_2985": {
+          "magnitude": 0.0021792833881485742,
+          "chart": "shoulder",
+          "side": 1,
+          "material_coordinate": 0.0003599334840320824,
+          "azimuth_radians": 3.141592653589793
+        },
+        "stationary_3009": {
+          "magnitude": 0.002249385185346401,
+          "chart": "shoulder",
+          "side": -1,
+          "material_coordinate": 0.0003599334840320824,
+          "azimuth_radians": 0.0
+        },
+        "maximum_pointwise_difference": {
+          "magnitude": 7.010179723211793e-05,
+          "chart": "shoulder",
+          "side": -1,
+          "material_coordinate": 0.0003599334840320824,
+          "azimuth_radians": 0.0
+        }
+      },
+      "interior": {
+        "old_2985": {
+          "magnitude": 0.0018766686176481938,
+          "chart": "shoulder",
+          "side": -1,
+          "material_coordinate": 0.06227683428640207,
+          "azimuth_radians": 3.141592653589793
+        },
+        "stationary_3009": {
+          "magnitude": 0.0018336223697814826,
+          "chart": "shoulder",
+          "side": 1,
+          "material_coordinate": 0.0642336096752137,
+          "azimuth_radians": 0.0
+        },
+        "maximum_pointwise_difference": {
+          "magnitude": 4.6893323586675575e-05,
+          "chart": "shoulder",
+          "side": -1,
+          "material_coordinate": 0.0003599334840320824,
+          "azimuth_radians": 0.0
+        }
+      }
+    },
+    "G5": {
+      "exterior": {
+        "old_2985": {
+          "magnitude": 0.0021793018266825746,
+          "chart": "shoulder",
+          "side": 1,
+          "material_coordinate": 0.00014981595351801376,
+          "azimuth_radians": 3.141592653589793
+        },
+        "stationary_3009": {
+          "magnitude": 0.002249403625478246,
+          "chart": "shoulder",
+          "side": -1,
+          "material_coordinate": 0.00014981595351801376,
+          "azimuth_radians": 0.0
+        },
+        "maximum_pointwise_difference": {
+          "magnitude": 7.010179880996602e-05,
+          "chart": "shoulder",
+          "side": -1,
+          "material_coordinate": 0.00014981595351801376,
+          "azimuth_radians": 0.0
+        }
+      },
+      "interior": {
+        "old_2985": {
+          "magnitude": 0.0018766686176481938,
+          "chart": "shoulder",
+          "side": -1,
+          "material_coordinate": 0.06227683428640207,
+          "azimuth_radians": 3.141592653589793
+        },
+        "stationary_3009": {
+          "magnitude": 0.0018336219098185672,
+          "chart": "shoulder",
+          "side": 1,
+          "material_coordinate": 0.06402349214469963,
+          "azimuth_radians": 0.0
+        },
+        "maximum_pointwise_difference": {
+          "magnitude": 4.6893324456243664e-05,
+          "chart": "shoulder",
+          "side": -1,
+          "material_coordinate": 0.00014981595351801376,
+          "azimuth_radians": 0.0
+        }
+      }
+    }
+  },
+  "source": {
+    "G3": {
+      "file": "sources/G3_increment.npz",
+      "sha256": "71e1d601be2e299b687df07fea622322a7bc3792fa4d407878428058be90c67a",
+      "blocks": 328,
+      "old_force_sha256": "29531d9f9a67bd07106434b36f98532e5f7b8bd3576beb03d1305cd0f8c822b0",
+      "witness_indices": [
+        1536,
+        2973
+      ]
+    },
+    "G5": {
+      "file": "sources/G5_increment.npz",
+      "sha256": "dbecbd6905620a31f140d3606b030e6c90836b469bd273b6344c5065b13e5000",
+      "blocks": 556,
+      "old_force_sha256": "17cbccda7bfd59c8a69c651d38af109bf4abb2f9b772b1e7c3fb911a575d6cb9",
+      "witness_indices": [
+        1536,
+        2973
+      ]
+    }
+  }
+}
