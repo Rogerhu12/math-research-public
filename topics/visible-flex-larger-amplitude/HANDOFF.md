@@ -107,7 +107,7 @@ b9a0939d2f311f3147f9b5125a851acb6f289572,
 
 原Γ8f79全参考Cartesian后继继续保留；625→1441的正式旧主值回执见[whole-volterra](notes/2026-12-05-c9e73f4a-whole-volterra.md)。新Cartesian核已修正低角网截谱，保持原417源世界，真实6jet跨格与父16字段均已核同；[Cartesian完整源及核验](notes/2026-12-05-c9e73f4a-cartesian-shoulder.md)随本批正式发布，实际新输出待收。GLOBAL持续检查全局capacity/有符号Gauss矩、固定g与几何的联合缺口，不把有限数值排除写成定理。
 
-旧47442378323/job145423142051仍在step9，必须收其实际末态。原射线及保持旧腰二jet的族已由腰K异号排除精确圆轨道，不重跑；完整失败范围见[equal-material-rays](notes/2026-12-05-c9e73f4a-equal-material-rays.md)。
+旧47442378323/job145423142051已在03:55:30 UTC被取消，根收完整log/ZIP：只有父态两行、没有接受步或终checkpoint；实际回执继续登记。原射线及保持旧腰二jet的族已由腰K异号排除精确圆轨道，不重跑；完整失败范围见[equal-material-rays](notes/2026-12-05-c9e73f4a-equal-material-rays.md)。
 
 ## 既有证明与完整责任
 
@@ -117,11 +117,11 @@ R1311付原2228宏材料商/像差/厚度，R1312付正宽真Γ柱，R1313付真
 
 ## 同步补记
 
-真pull每次两README无差异的全部读号留上方；03:08 UTC恢复后CLI真pull/rebase推R1315至51410fca486895ec84325e50447fc7c582f91b78。03:18 UTC又offline；根8/17 expected-head普通API保存不计pull，恢复继续真pull/rebase，非快进循环拉后推。
+真pull/rebase的全部规则读号留上方；03:55 UTC CLI推R1317至b81a25468b5f166fa91960a3bfebebeeaf00773a，NFF已真实rebase，两README无差异。04:00后又offline；按根8/17 expected-head普通API保存，不计pull，恢复继续真pull/rebase。
 
 离线API读号（非pull，两README逐次无变）：717ca4500a81d35c93052f0028710c3e16f31568、806a8a2cfdcc9d9d761b727efc17637a2b38b030、786958187092fa81543c4acf8b81fbd9e3d51929、de05e3114664b763efdd1bd18f78073d5e9f8309、5c0494706d3f86e13732e5a580c6aacbc3fb4a45、4fc1ad62dc33f3145477aeb8b69655ed7f62f18b。
 
-题<200000000B、H<10000B，生成数据仅Actions工件。容量整理详log；run48十中间报告普通移出main，完整源/参数/末态/历史SHA与重算命令见[保存清单](notes/2026-12-05-c9e73f4a-retired-run48-intermediate-outputs.md)。不改写旧提交。
+题<200000000B、H<10000B，生成数据仅Actions工件。容量整理详log；run48及run49各十中间报告普通移出main，完整源/参数/末态/历史SHA与重算命令见[run48清单](notes/2026-12-05-c9e73f4a-retired-run48-intermediate-outputs.md)及[run49清单](notes/2026-12-05-c9e73f4a-retired-run49-intermediate-outputs.md)。不改写旧提交。
 
 API读（非pull、规则无变）2d22bfa654e4f16f8198e7baa9d295d1a6691580。
 
@@ -130,3 +130,5 @@ API读（非pull、规则无变）89ec9aeb161e5d971a0830d0badd80fbf1c5ce6a。
 API读（非pull、规则无变）6ce0ff66c2ef5c7af1f5575436ac4c558ab352c1。
 
 API读（非pull、规则无变）3c0cb3d3c41b89249a0d208eaa6c757aae2b2471。
+
+API只读同步（非pull），两README未变：95505fc51f3e2731692fede82bd52dee85e8582e。
