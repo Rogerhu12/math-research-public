@@ -43,6 +43,8 @@ R295/R297原entire $S=\sigma^{34}x^2P_4(x^3)$、$P_4(X)=(X+17)(X-136)(X^2-68X/7+
 
 - [R1171](results/R1171-principal-gram-and-joint-frobenius-phases.md)：全普通角 Gram 给 principal 六维注入；真 S/H3/H5 的联合相位为不同 Poisson 乘积，系数能量分离且每个大 dyadic 区间有增长比值。尚缺 2/17 逐项分母控制。
 
+- [R1172](results/R1172-the-prescribed-heegner-component-as-a-miller-norm.md)：原生 χ̄p⁻¹ 的指定 CM 槽等价于单侧 Miller 普通范数非 p 次幂；所有有限估值皆 p 倍，剩真实单位/类群。惰性 q 检验在该类非零时比例 1−1/p。
+
 ## 当前接续
 
 global：原四次加权 toric 测度、固定权十的对侧 Katz 单位与单侧完整平方，继续追真实四次整数的横向首位。arithmetic：指定 Miller 范数、两惰辅助素的真实 CM 换槽下降，以及全深几何字符特化的非零。projective：原三源系数分离与 2/17 两临界位的相对估值。待审 R1172–R1175，逐条根审后即推；所有已发表结论见上，主目标仍未完成。

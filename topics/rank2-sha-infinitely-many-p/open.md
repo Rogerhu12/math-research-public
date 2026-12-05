@@ -179,3 +179,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1171 后的原门
 
 [完整原 ordinary Gram、联合 Frobenius 相位及实际三源系数的分离](results/R1171-principal-gram-and-joint-frobenius-phases.md) 已登记。需把实际系数比的同指标分离接到 2、17 两处的逐项相对估值或原中央普通精度。固定同余窗口已有定性分离，但 growing conductor 的额外同余不能无证明套用定量估计。
+
+
+## R1172 后的原门
+
+[指定 Heegner 剩余分量的单侧 CM Miller 范数](results/R1172-the-prescribed-heegner-component-as-a-miller-norm.md) 已登记。须独立证明指定 ordinary Miller 范数在无穷多个研究 p 上不是 p 次幂，或得到一个真实辅助 q 的非平凡检验。范数的理想除性和条件 Chebotarev 比例不能自给原类非零。

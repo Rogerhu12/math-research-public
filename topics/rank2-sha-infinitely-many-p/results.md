@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1172（已证明）**　[指定 Heegner 剩余分量的单侧 CM Miller 范数](results/R1172-the-prescribed-heegner-component-as-a-miller-norm.md)。把原标记 χ̄p⁻¹ 与指定 CM 槽的实际点类精确写成 K(E[p])/K(E[p̄]) 的普通域范数；其所有有限理想估值均为 p 倍。实际惰性辅助射线上标量检验等价于该类局部非零，并在原类非零的条件下有准确比例 1−1/p。
+
 - **R1171（已证明）**　[完整原 ordinary Gram、联合 Frobenius 相位及实际三源系数的分离](results/R1171-principal-gram-and-joint-frobenius-phases.md)。真实 p-depletion 在每条固定角同余上给完整 Gram，principal 的六维来源全都注入实际 Mellin。原 S/H3/H5 的共同系数相位遵守各自精确乘积 Poisson 律，由此得能量分离和每个大 dyadic 区间上的增长系数比；没有从 archimedean 极值跳到指定 p 赋值。
 
 - **R1170（已证明）**　[原主导数在整 theta 截面上的全层作用与固定四次整数](results/R1170-the-original-whole-theta-section-and-fixed-quartic-integer.md)。在同一普通好素数上统一全部素于 p 的扭点标记，用实际 Fourier 算子和稠密约化证明原主导数消失迫整截面双素位整除。原射线四次谐导数给具名 Gaussian 整数；一个有理整数的截断 p 赋值精确等于原主导数的截断赋值。
