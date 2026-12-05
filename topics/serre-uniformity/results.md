@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1923：原偶导与p分歧扩展、两个固定符号的非整排除**：[R1923](results/R1923-original-even-and-p-ramified-conductors-and-two-fixed-sign-exclusions.md)：原实际χ=δ₂ε及互补δ₂覆盖，分别在准确共同正根数支上，非整异常都迫去p导子D₀>c p²/log⁴p，允许偶导和p分歧。取消到Steinberg时恢复全部p系数；互补偶主系列亦逐型支付。故δ₂=1或χ₋₄的全部原异常在大p时必j整，不限立方类或原分子支撑。
+
 - **R1922：两条素数进程中的原负标签正密度消失**：[R1922](results/R1922-original-fixed-weight-four-prime-twist-density-and-negative-class-exclusion.md)：对固定级108权四f₋，在p≡11、23(mod24)中分别存在正自然密度Frobenius集，真实L(f₋χ₋p,2)非零，故充分大时原r₋=0。固定良种子、逐处Wald模型、保角色半权筛和完整整Hecke迹保证同一原对象；正标签和全部异常点仍未排。
 
 - **R1921：小虚二次导子区间的原非整排除**：[R1921](results/R1921-original-nonintegral-exclusion-small-imaginary-conductor-all-principal-types.md)：原χ=二挠符号·Cartan商号若为奇导虚二次且p∤D，则大p的原非整异常必D>c p²/log⁴p。逐奇主系列的准确一次矩给每型一个真秩零商；同一原q、同一尖点上的整轨道格迫uψe全零，与显式两点单位矩阵元矛盾。
