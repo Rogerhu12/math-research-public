@@ -1,0 +1,38 @@
+{
+  "parent": "47304670579/1/H150-measured-h010-three-h040-full90-broad-meridian-actual-relaxation/15827896670/ea727c9f534ffeb4db51b37074b87c3819deb853ea65e224197b78e1b9355cef",
+  "source_commit": "f7e607c618f19c34403d8f1b367dff16febfb40e",
+  "manifest_sha256": "9fb13ccfebce790163bba6b1f74f1b2ad5490260852f99c4e6cb66224cacb215",
+  "point_sha256": "e28c8a97812f043b5e0c58068ad48cc96dca879df629bb40942415cb58e1b8d7",
+  "x_sha256": "7b74011389cffa85a94418ff355e8a9d988fbccb63596411cae3848009696038",
+  "wide_matrix_component_sha256": {
+    "bending": "dfad311e707eb2cd96c219236048b675c643d7de6a9652ec8b7151bb279609f1",
+    "membrane": "ecb51a1ad55dc7da816eb313eaf30c919acbd9da47a471865ab2c3fb30c416e6"
+  },
+  "wide_plan": [
+    "parameters/amplitude_H150_four_measured_shoulder_L3_to_wide_4f20805d.json",
+    "0c48cfae304e5a00c228322a5e2ad23d4036058d33555cdb075c50c9b9074d51"
+  ],
+  "l3_plan": [
+    "parameters/amplitude_H060_actual_L2_zero_well_to_L3_4f20805d.json",
+    "5ec6868ead8e90e3fb45429e9641e38c876cf43e731a7ed63214dd7ed062f851"
+  ],
+  "half_plan": [
+    "parameters/amplitude_H150_h010_five_actual_half_material_verified_axes_4f20805d.json",
+    "34e597e8ee423cdaba978494bb39c14493fc8453ec981e605d25d89ff5e31e67"
+  ],
+  "canonical_low": [
+    "results/runs/47387579401/extension-1-H010-actual-30deg-iteration65-signed-G3-force-continue/output/points/cycle_006/point_result.json",
+    "fa654cde74c6a4b33dabcb204ec6ba07b221081641753227f5e65fcd9ff86080"
+  ],
+  "operators": {
+    "scripts/amplitude_H010_low30_joint_material_relaxation_4f20805d.py": "38019f8b48a8c1cd73b62311964a06193198f44caccdd17f5e792f5505963e46",
+    "scripts/amplitude_H010_low30_wide_joint_geometry_4f20805d.py": "681e742ad2e7ccfb893a1260b979d2b996ebae3977d14ab93eca64287d52ebec",
+    "scripts/amplitude_H150_actual_half_material_source_axes_4f20805d.py": "b0b00396b18f0fb202e44a240fbf6dcbb813a19aa1c6cd9dae0bf88f039bc5a9",
+    "scripts/amplitude_measured_outer_L3_to_wide_4f20805d.py": "efbb3387ed0dad81468759e77328e06280a3fbeb55d76e8466c22a8a4caca5d9",
+    "scripts/amplitude_measured_natural_frame_extension_4f20805d.py": "56b841d5fd1a50d9bae2b3015885a854901295746c1675896db8f5ea78447351",
+    "scripts/amplitude_H010_measured_chord_column_4f20805d.py": "de4bacd433b5f96cf0ee1a5b9fc090bbf6c69a52ce9fbe2d39bb5fe26fd00f72",
+    "scripts/amplitude_private_mapped_samples_4f20805d.py": "1058c357336a7624dbde3932ab1dbc07bbfa6f883f5831df8f2ade1fdab0358a",
+    "scripts/amplitude_actual_source_short_krylov_search_4f20805d.py": "16750f91b382b8fdcd244b91505131a24d020ffe1f1fb4be4bf0042403313995",
+    "scripts/amplitude_H060_five_half_fields_private_mapped_resume_4f20805d.py": "653040ad68f7dfda08f2d5b9cd15b09777f1c561a6c29f62cef5d9431a741e3f"
+  }
+}

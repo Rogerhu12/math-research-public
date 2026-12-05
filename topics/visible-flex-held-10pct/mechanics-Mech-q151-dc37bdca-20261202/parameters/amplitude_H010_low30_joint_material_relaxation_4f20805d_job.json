@@ -1,0 +1,20 @@
+{
+  "name": "H010-30deg-actual-wide-low-well-with-resolved-material-directions",
+  "script": "amplitude_H010_low30_joint_material_relaxation_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H010_low30_joint_material_relaxation_4f20805d.json",
+    "--plan-sha",
+    "ce86aeeb09d73f60178e74ebafb0c6ab4cbe5176be96a221a0a2b13618649647",
+    "--minutes",
+    "266",
+    "--max-steps",
+    "95"
+  ]
+}
