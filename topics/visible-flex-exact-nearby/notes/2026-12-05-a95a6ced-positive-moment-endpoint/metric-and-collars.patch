@@ -1,0 +1,209 @@
+--- design.mjs
++++ design.mjs
+@@ -1,3 +1,4 @@
+ import fs from "node:fs";
++const parameter=1;
+ function smoothStep(t) {
+   if (t <= 0) return 0;
+@@ -9,9 +10,9 @@
+ // R395's rigorous source uses the smooth width-1e-12 convolution.
+ function profileCurvature(y, amplitude) {
+-  const center = .325;
+-  const width = .2225;
++  const center=.325-.041*parameter;
++  const width=.2225+.0055*parameter;
+   const blend = smoothStep((y - .015) / .16);
+   const tail = 1 - smoothStep((y - center - 2.5 * width) / (.8 * width));
+-  const polynomial = 6.7 * y + 4 * y * y + 90 * y ** 3;
++  const polynomial=(6.7+8.3*parameter)*y+4*y*y+(90-130*parameter)*y**3;
+   const bump = .025 + amplitude * Math.exp(-(((y - center) / width) ** 2)) * tail;
+   return (1 - blend) * polynomial + blend * bump;
+@@ -30,5 +31,5 @@
+ 
+ function sampleR395Metric(rootRadius, rootSlope, cellCount, opticalLength) {
+-  const tailStart = 1.05930;
++  const tailStart=.325-.041*parameter+3.3*(.2225+.0055*parameter)+.00005;
+   function tailEnergy(amplitude) {
+     let state = [rootRadius, rootSlope, 0];
+@@ -42,6 +43,6 @@
+     return state[1] ** 2 + .025 * state[0] ** 2;
+   }
+-  let low = 3.3660;
+-  let high = 3.3672;
++  let low=1;
++  let high=6;
+   if (!(tailEnergy(low) < 1 && tailEnergy(high) > 1)) {
+     throw Error("R395 regular-pole amplitude did not bracket.");
+@@ -68,4 +69,5 @@
+   return {amplitude, samples};
+ }
++
+ 
+ function highCap(data, spectral=256, cells=900, iterations=24, cutCells=0, xlen=5, relaxation=.65, stretch=.055, maxSaved=0) {
+--- physical-jets.mjs
++++ physical-jets.mjs
+@@ -12,5 +12,5 @@
+ return {fft,expand,twoEven};}
+ const tool=fftMaker(width);
+-function profile(y){const w=.2225,p=.325,base=6.7*y+4*y*y+90*y**3,bp=6.7+8*y+270*y*y;const smooth=x=>x<=0?0:x>=1?1:x**3*(10+x*(-15+6*x)), ds=x=>x<=0||x>=1?0:30*x*x*(1-x)**2;
++function profile(y){const w=.228,p=.284,base=15*y+4*y*y-40*y**3,bp=15+8*y-120*y*y;const smooth=x=>x<=0?0:x>=1?1:x**3*(10+x*(-15+6*x)), ds=x=>x<=0||x>=1?0:30*x*x*(1-x)**2;
+ let x=(y-.015)/.16,l=(y-p-2.5*w)/(.8*w),G=field.amp*Math.exp(-(((y-p)/w)**2)),g=G*(1-smooth(l)),gp=G*(-2*(y-p)/w**2*(1-smooth(l))-ds(l)/(.8*w));return [(1-smooth(x))*base+smooth(x)*(.025+g),(1-smooth(x))*bp+smooth(x)*gp+ds(x)/.16*(.025+g-base)];}
+ const rr=[],means=[],inner=[];
+--- radial-weight.mjs
++++ radial-weight.mjs
+@@ -10,5 +10,5 @@
+ function twoEven(x,y,m){fft(x,y,-1);return [x,y].map(z=>Array.from({length:m+1},(_,j)=>z[j]*(j?2:1)/n));}
+ return {fft,expand,twoEven};}
+-function profile(y){const w=.2225,p=.325,base=6.7*y+4*y*y+90*y**3,bp=6.7+8*y+270*y*y;const smooth=x=>x<=0?0:x>=1?1:x**3*(10+x*(-15+6*x)), ds=x=>x<=0||x>=1?0:30*x*x*(1-x)**2;
++function profile(y){const w=.228,p=.284,base=15*y+4*y*y-40*y**3,bp=15+8*y-120*y*y;const smooth=x=>x<=0?0:x>=1?1:x**3*(10+x*(-15+6*x)), ds=x=>x<=0||x>=1?0:30*x*x*(1-x)**2;
+ let x=(y-.015)/.16,l=(y-p-2.5*w)/(.8*w),G=profileData.amp*Math.exp(-(((y-p)/w)**2)),g=G*(1-smooth(l)),gp=G*(-2*(y-p)/w**2*(1-smooth(l))-ds(l)/(.8*w));return [(1-smooth(x))*base+smooth(x)*(.025+g),(1-smooth(x))*bp+smooth(x)*gp+ds(x)/.16*(.025+g-base)];}
+ 
+--- metric.mjs
++++ metric.mjs
+@@ -117,5 +117,5 @@
+   return [expNegativePoint(z[1])[0],expNegativePoint(z[0])[1]];
+ }
+-const lead=rational(15,1000),peak=rational(325,1000),width=rational(2225,10000),blend=rational(16,100),floorK=rational(25,1000),end0=add(peak,mul(rational(5,2),width)),end1=add(peak,mul(rational(33,10),width)),tailWidth=sub(end1,end0);
++const lead=rational(15,1000),peak=rational(284,1000),width=rational(228,1000),blend=rational(16,100),floorK=rational(25,1000),end0=add(peak,mul(rational(5,2),width)),end1=add(peak,mul(rational(33,10),width)),tailWidth=sub(end1,end0);
+ function smooth(z){
+   return mul(mul(square(z),z),add(10,mul(z,add(-15,mul(6,z)))));
+@@ -142,5 +142,5 @@
+ function profile(s){
+   let W=cutoffJet(s,lead,blend),E=differenceJet([interval(1),interval(0),interval(0)],cutoffJet(s,end0,tailWidth)),u=div(sub(s,peak),width),u2=square(u),g=expNegative(u2);
+-  let G=[g,div(mul(-2,mul(u,g)),width),div(mul(sub(mul(4,u2),2),g),square(width))],P=[mul(s,add(rational(67,10),mul(s,add(4,mul(90,s))))),add(rational(67,10),mul(s,add(8,mul(270,s)))),add(8,mul(540,s))];
++  let G=[g,div(mul(-2,mul(u,g)),width),div(mul(sub(mul(4,u2),2),g),square(width))],P=[mul(s,add(interval(15),mul(s,add(4,mul(-40,s))))),add(interval(15),mul(s,add(8,mul(-120,s)))),add(8,mul(-240,s))];
+   let base=W[0][0]===S&&W[0][1]===S?[floorK,interval(0),interval(0)]:sumJet(P,productJet(W,differenceJet([floorK,interval(0),interval(0)],P))),bump=productJet(W,productJet(E,G));
+   return A=>sumJet(base,bump.map(x=>mul(A,x)));
+--- libmodified.cjs
++++ libmodified.cjs
+@@ -88,5 +88,5 @@
+ }
+ 
+-const trueAmp=range(interval("3.366704016"),interval("3.366704017")),tauPole=interval("1.05930");
++const trueAmp=range(interval("3.423640952"),interval("3.423640961")),tauPole=interval("1.03645");
+ function metricProfile(y){return y[0]>=tauPole[1]?[floorK,I0,I0]:profile(y)(trueAmp);}
+ function buildTable(){
+@@ -103,12 +103,12 @@
+ }
+ function rawThird(y){if(y[0]>=tauPole[1])return I0;
+- function cutoff(s,w){const j=cutoffJet(y,s,w);if(y[1]<s[0]||y[0]>add(s,w)[1])return [...j,I0];
+- let t=div(sub(y,s),w),t0=[maximum(0n,t[0]),minimum(S,t[1])];const val=div(add(60,mul(360,mul(t0,sub(t0,1)))),mul(square(w),w));
+- return [...j,y[0]<s[0]||y[1]>add(s,w)[1]?[minimum(0n,val[0]),maximum(0n,val[1])]:val];}
++ function cutoff(s,w){const j=cutoffJet(y,s,w);if(add(y,div(w,1000000000000))[1]<s[0]||sub(y,div(w,1000000000000))[0]>add(s,w)[1])return [...j,I0];
++ let pad=div(w,1000000000000),yy=[y[0]-pad[1],y[1]+pad[1]],t=div(sub(yy,s),w),t0=[maximum(0n,t[0]),minimum(S,t[1])];const val=div(add(60,mul(360,mul(t0,sub(t0,1)))),mul(square(w),w));
++ return [...j,yy[0]<s[0]||yy[1]>add(s,w)[1]?[minimum(0n,val[0]),maximum(0n,val[1])]:val];}
+  const diff=(b,c)=>b.map((v,i)=>sub(v,c[i])), sumj=(b,c)=>b.map((v,i)=>add(v,c[i])), fm=(b,c)=>[...productJet(b,c),add(add(mul(b[3],c[0]),mul(3,mul(b[2],c[1]))),add(mul(3,mul(b[1],c[2])),mul(b[0],c[3])))];
+  const W=cutoff(lead,blend),E=diff([interval(1),I0,I0,I0],cutoff(end0,tailWidth)),
+  u=div(sub(y,peak),width),us=square(u),g=expNegative(us),
+  G=[g,div(mul(-2,mul(u,g)),width),div(mul(sub(mul(4,us),2),g),square(width)),div(mul(mul(sub(12,mul(8,us)),u),g),mul(width,square(width)))],
+- P=[mul(y,add(rational(67,10),mul(y,add(4,mul(90,y))))),add(rational(67,10),mul(y,add(8,mul(270,y)))),add(8,mul(540,y)),interval(540)];
++ P=[mul(y,add(interval(15),mul(y,add(4,mul(-40,y))))),add(interval(15),mul(y,add(8,mul(-120,y)))),add(8,mul(-240,y)),interval(-240)];
+  const branch=sumj([floorK,I0,I0,I0],fm(E,G).map(v=>mul(v,trueAmp)));
+  return sumj(P,fm(W,diff(branch,P)))[3];
+@@ -188,5 +188,5 @@
+  else {table=buildTable();if(cache)fs.writeFileSync(cache,JSON.stringify(table,(k,v)=>typeof v==="bigint"?String(v):v));}
+  const nn=data.nodes,weights=data.weights,tab=buildTrig(512),segCache=new Map(),stats={count:0,splits:0,lo:1e100};
+- if(weights.length<947||!weights.every((p,i)=>Number.isFinite(p[1])&&p[1]>0&&(i===0||p[0]>weights[i-1][0]))||!(weights[526][0]>1.05930&&weights[946][0]<1.50&&weights[0][0]===nn[0].y&&weights[0][0]<.0166))throw Error("invalid coverage");
++ if(weights.length<947||!weights.every((p,i)=>Number.isFinite(p[1])&&p[1]>0&&(i===0||p[0]>weights[i-1][0]))||!(weights[526][0]>1.03645&&weights[946][0]<1.50&&weights[0][0]===nn[0].y&&weights[0][0]<.0166))throw Error("invalid coverage");
+  const rooti=fi(nn[0].y),atRoot=metricLocal(table,rooti,rooti).a,base=Number(atRoot.r[0][0])/Number(unit);
+  const eb=atRoot.err+atRoot.r.slice(1).reduce((x,row)=>x+Number(ab(row[0]))/Number(unit),0)+2e-13;
+--- root1.cjs
++++ root1.cjs
+@@ -1,13 +1,7 @@
+-// Direct interval validation on the root-adjacent Hamilton--Jacobi collar.
+-const fs = require("node:fs"), vm=require("node:vm"), crypto=require("node:crypto");
+-const here=__dirname;
+-const pinned=fs.readFileSync(here+"/../2026-12-05-a95a6ced-positive-cap/validate.cjs","utf8");
+-const digest=bytes=>crypto.createHash("sha256").update(bytes).digest("hex");
+-if(digest(pinned)!=="86b25e04dfc4ce0017eb329df982b905048215da91728ac9b6ff08c85c4e5914")throw Error("Expected the R403 verifier");
+-const section=pinned.substring(pinned.indexOf("const {S,interval"),pinned.indexOf("const raw=fs.readFileSync"));
+-const metricSource=fs.readFileSync(here+"/../../results/R395-positive-cap-budget.mjs","utf8");
+-const source399=fs.readFileSync(here+"/../../results/R399-physical-mixed-disk-check.mjs","utf8");
+-const gitBlob=s=>crypto.createHash("sha1").update("blob "+Buffer.byteLength(s)+"\0").update(s).digest("hex");
+-if(gitBlob(metricSource)!=="0edd08b166f11c1ee3f9fd46330f34ccd1aa4d5f"||gitBlob(source399)!=="95935cca7d4efc0bc2bb9e63795252d2693b2367")throw Error("Unexpected metric or input");
++const fs=require("node:fs"),vm=require("node:vm"),crypto=require("node:crypto");const here=__dirname;
++const section=fs.readFileSync(here+"/libmodified.cjs","utf8");
++const metricSource=fs.readFileSync(here+"/metric.mjs","utf8");
++const source399=fs.readFileSync(here+"/R399.mjs","utf8");
++const digest=x=>crypto.createHash("sha256").update(x).digest("hex");
+ const decimals=Function(source399.slice(source399.indexOf("const decimals="),source399.indexOf("function checkInput("))+"return decimals")();
+ const pdec=s=>{let [m,e="0"]=s.split("e"),[l,r=""]=m.split("."),shift=Number(e)-r.length,n=BigInt(l+r);return shift<0?rational(n,10n**BigInt(-shift)):rational(n*10n**BigInt(shift),1)};
+@@ -15,8 +9,8 @@
+ const {S,interval,rational,range,sub,add,mul,div,square,neg,absMax,rootMetric,profile,floorK,unit,oneBit,fi,shortjet,jet,di,shifted,buildTrig,buildTable,metricLocal,onSegment,avg}=lib;
+ const rootBytes=fs.readFileSync(process.argv[2]);
+-if(digest(rootBytes)!=="d585f000581b03751713e801d7dda2c1633673fbb71db961d652f94de6ae41cd")throw Error("Unexpected Q256 root trial");
+-const donor=fs.readFileSync(here+"/../2026-12-05-a95a6ced-exact-384-mixed-cap-input.json","utf8");
+-if(gitBlob(donor)!=="3b75d82c71b012eb0ee3f8f76e49a0098efd6f4c")throw Error("Unexpected donor");
+-const mixed=JSON.parse(donor).mixedNumerators.slice(0,256);
++if(digest(rootBytes)!=="0cd4569d6865b087ec27ee4441cc4c0e7c8da14713a056479713e9b2225f3baa")throw Error("Unexpected Q384 root trial");
++const donor=fs.readFileSync(here+"/signed384.json","utf8");
++
++const mixed=JSON.parse(donor).mixedNumerators.slice(0,384);
+ const data=JSON.parse(rootBytes);
+ const atrue=rootMetric(sub(rational(2,3),rational('993993685275221','10000000000000000000')))[0];
+@@ -93,7 +87,7 @@
+  Qy[0]=mf(a,view(model.mean));
+  const fields=[[P,0],[P,1],[P,2],[Py,0],[Q,1],[Q,2],[Q,3],[Qy,1],[Qy,2],[Qy,0]].map(([x,d])=>angField(x,d));
+- const dt=ibox(sub(y1,y0))[1],r=sf(cf(.002),times(.012,ibox(range(y0,y1))));
++ const dt=ibox(sub(y1,y0))[1],r=sf(cf(.00135),times(.014,ibox(range(y0,y1))));
+  for(let g=0;g<2;g++){const sg=g?1:-1,st=states[g],e0=hi(st.e0+.04*dt),e1=hi(st.e1+.6*dt);
+- const physical=fullResidual(model,y0,y1,mt,sg,".002",".012");
++ const physical=fullResidual(model,y0,y1,mt,sg,".00135",".014");
+  let r0=0,r1=0,l0=0,l1=0,l10=0,lf=0,dmin=Infinity,dmax=-Infinity,Fmin=Infinity;
+  for(let i=0;i<=N;i++){const [P0,pt,ptt,py,p,w,wt,pdy,wdy,qy]=fields.map(f=>f[i]);
+@@ -117,5 +111,5 @@
+ }
+ const stats=[fixedState(),fixedState()],tab=buildTable();
+-const middle=rational(1,50),end=rational(2,25),per=1;
++const middle=rational(1,50),end=rational(13,200),per=1;
+ let saved=[],cells=0;
+ for(let i=0;i<data.root.length-1;i++){
+@@ -130,12 +124,12 @@
+  if(b[0]>=end[0])break;
+ }
+-if(cells!==132||saved.length!==2||saved[0][0]!==.02||saved[1][0]!==.08)throw Error("Incomplete root collar");
++if(cells!==120||saved.length!==2||saved[0][0]!==.02||saved[1][0]!==.065)throw Error("Incomplete root collar");
+ console.log("cells",cells);
+ function closeComparisons(strictBytes){
+  const sha=crypto.createHash("sha256").update(strictBytes).digest("hex");
+- if(sha!=="d7c448a44e45186a8ecc1b99a09d57225d86ed51c00543cd6fde8e2650c89cf7")throw Error("Wrong matched inner trial");
++ if(sha!=="0d6e284fbf5efe32ea95d7411729f5176dbf0fa642a7d11cfa3b94c3a63fd43e")throw Error("Wrong matched inner trial");
+  const strict=JSON.parse(strictBytes),sn=strict.nodes,rn=data.root,rm=data.rootMean,w=strict.weights;
+  const index=(a,y,get)=>{let i=0;while(i+1<a.length-1&&get(a[i+1])<=y)i++;return i;};
+- const first=.02,last=.08, fixed=x=>x===first?middle:x===last?end:fi(x);
++ const first=.02,last=.065, fixed=x=>x===first?middle:x===last?end:fi(x);
+  const lines=[first,last].map(y=>{const p=fixed(y),i=index(sn,y,x=>x.y),q=index(rn,y,x=>x.s.y);
+  const ins=lib.section(onSegment(sn[i],sn[i+1],null),p,p),mt=metricLocal(tab,p,p),rc=rootCubics(q),t=div(sub(p,rc.y0),rc.h);
+--- annulus1.cjs
++++ annulus1.cjs
+@@ -1,16 +1,14 @@
+-const fs=require("node:fs"),vm=require("node:vm"),crypto=require("node:crypto");
+-const metricSource=fs.readFileSync(__dirname+"/../../results/R395-positive-cap-budget.mjs","utf8");
+-const reference=fs.readFileSync(__dirname+"/../2026-12-05-a95a6ced-positive-cap/validate.cjs","utf8");
+-const digest=bytes=>crypto.createHash("sha256").update(bytes).digest("hex");
+-if(digest(reference)!=="86b25e04dfc4ce0017eb329df982b905048215da91728ac9b6ff08c85c4e5914")throw Error("Unexpected R403 arithmetic");
+-if(crypto.createHash("sha1").update("blob "+Buffer.byteLength(metricSource)+"\0").update(metricSource).digest("hex")!=="0edd08b166f11c1ee3f9fd46330f34ccd1aa4d5f")throw Error("Unexpected R395 metric");
+-const library=reference.slice(reference.indexOf("const {S,interval"),reference.indexOf("function mainCap("));
++const fs=require("node:fs"),vm=require("node:vm"),crypto=require("node:crypto");const here=__dirname;
++const library=fs.readFileSync(here+"/libmodified.cjs","utf8");
++const metricSource=fs.readFileSync(here+"/metric.mjs","utf8");
++const source399=fs.readFileSync(here+"/R399.mjs","utf8");
++const digest=x=>crypto.createHash("sha256").update(x).digest("hex");
+ const {buildTable,buildTrig,polarCross,onSegment,section,metricLocal,bothSignedFields,boundPoly,minus,pack,fi,div,add,sub,mul,requireBound,unit,ab}=Function("vm","metricSource",library+"return {buildTable,buildTrig,polarCross,onSegment,section,metricLocal,bothSignedFields,boundPoly,minus,pack,fi,div,add,sub,mul,requireBound,unit,ab}")(vm,metricSource);
+ function verifyAnnulus(data,trials,polar){
+  const table=buildTable(),nn=data.nodes,weights=data.weights,tab=buildTrig(1024),segCache=new Map(),stats={count:0,splits:0,lo:Infinity};
+  const firstPolar=weights.findIndex(row=>row[0]>1.18),lastPolar=weights.length-1;
+- if(nn.length!==799||weights.length!==2395||firstPolar<1||!(weights[lastPolar][0]<1.50&&weights[firstPolar][0]>1.05930&&weights[0][0]===nn[0].y&&weights[0][0]<.02&&nn.at(-1).y===weights[lastPolar][0]))throw Error("Incomplete weighted field");
++ if(nn.length!==870||weights.length!==2608||firstPolar<1||!(weights[lastPolar][0]<1.50&&weights[firstPolar][0]>1.03645&&weights[0][0]===nn[0].y&&weights[0][0]<.02&&nn.at(-1).y===weights[lastPolar][0]))throw Error("Incomplete weighted field");
+  if(!weights.every(([y,w],i)=>Number.isFinite(y)&&Number.isFinite(w)&&w>0&&(!i||y>weights[i-1][0])))throw Error("Invalid radial weights");
+- if(!nn.every((n,i)=>n.u.length===n.uy.length&&n.u.length===n.uyy.length&&n.u.length<=320&&(!i||n.y>nn[i-1].y)))throw Error("Invalid Hermite nodes");
++ if(!nn.every((n,i)=>n.u.length===n.uy.length&&n.u.length===n.uyy.length&&n.u.length<=416&&(!i||n.y>nn[i-1].y)))throw Error("Invalid Hermite nodes");
+  function regularPair(i){
+    const left=nn[i],right=nn[i+1],m=Math.max(left.u.length,right.u.length);
+@@ -46,5 +44,5 @@
+ }
+ const input=fs.readFileSync(process.argv[2]);
+-if(digest(input)!=="d7c448a44e45186a8ecc1b99a09d57225d86ed51c00543cd6fde8e2650c89cf7")throw Error("Unexpected annular trial");
++if(digest(input)!=="0d6e284fbf5efe32ea95d7411729f5176dbf0fa642a7d11cfa3b94c3a63fd43e")throw Error("Unexpected annular trial");
+ const data=JSON.parse(input),mode=process.argv[3];
+ if(mode==="polar")verifyAnnulus(data,[],true);
