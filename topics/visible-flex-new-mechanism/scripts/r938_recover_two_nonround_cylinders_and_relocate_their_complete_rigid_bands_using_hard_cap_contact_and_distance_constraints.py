@@ -22,9 +22,12 @@ def main():
     args=ap.parse_args();cfg=json.loads(args.config.read_bytes());out=args.out;out.mkdir(exist_ok=True)
     spec=cfg['diameter_hull'];mark=cfg['donor_difference'];arc=cfg['offset_caps']
     start=time.perf_counter_ns();doc=dict(status='constructing a new full cylinder and two curved transitions',bodies=[])
+    def encode(z):
+        if isinstance(z,(np.ndarray,np.generic)):return z.tolist()
+        raise TypeError(type(z).__name__)
     def write():
         doc['inner_ns']=time.perf_counter_ns()-start
-        (out/'summary.json').write_text(json.dumps(doc,allow_nan=False)+'\n')
+        (out/'summary.json').write_text(json.dumps(doc,allow_nan=False,default=encode)+'\n')
     def read(slot,k):
         pin=cfg[slot][k];f=args.input/slot/pin['name'];raw=f.read_bytes()
         if len(raw)!=pin['bytes'] or hashlib.sha256(raw).hexdigest()!=pin['sha256']:raise ValueError('Changed physical input')
@@ -112,8 +115,15 @@ def main():
                     row['ordered_balls']=signed.balls(body,cap_cells,plan['cover_oval'],radius)
                     write()
                 ref_length=Q(saved['clock']['physical_total'])
-                inspect(c,{},r,ref_length,'original saved complete cylinder')
-                for seed in plan['starts']:
+                seeds=plan['starts']
+                if i==0:
+                    previous_rows=read('partial_return','summary')['bodies'][0]['parents'][0]
+                    if previous_rows['pose']!=old['pose'] or 'ordered_balls' not in previous_rows['tests'][0]:raise ValueError('Incomplete earlier certificate')
+                    rec['tests'].extend(previous_rows['tests'][:1]);rec['restored_official_job']=145535853096
+                    seeds=seeds[1:]+[[.038,-.175,.044,-.18,.05,.035,-.05]]
+                    write()
+                else:inspect(c,{},r,ref_length,'original saved complete cylinder')
+                for seed in seeds:
                     start=np.r_[seed[:5],c.P+seed[5],(c.s1-c.s0)*c.v+seed[6]]
                     trial,sol=search.run(start,plan['evaluations'])
                     inspect(trial,sol,r,ref_length,'new rigid center, orientation, oval size and axial length')
