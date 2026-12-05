@@ -156,3 +156,7 @@ a₂是实际trivial-Teichmüller Mellin二阶系数。全H插值去掉了c_p中
 ## R33审计：实际函数与定量性
 
 K含所有有限子格覆盖，避免仅在原椭圆域证明而遗漏isogeny逆。primitive lift残数证明针对实际两行不同odd annihilator极，不能替换为抽象独立函数假设。偏导与σ只在当层独立变量上交换，低层系数固定；每次Δg的Laurent常项为0排除新的常数c。最终只有char0代数独立，未获得任何模p minor单位声明。
+
+## R34审计：两种坐标和量化
+
+固定σ的整性只在ordinary p使用已发表唯一性，CM c=0为本题全证。uniform b的复界先固定旧极盘、再分b^k≤R/ε，避免额外b因子。九行稳定span的τ在C(E)不必满射，第一次依赖后forward稳定已足够；实际R33保证代入无核。首个jet的order不等其height或modp非零，所得β¹⁶也尚不足净预算。

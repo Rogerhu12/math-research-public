@@ -90,3 +90,7 @@
 ## R33：两原行全部反差分层的代数独立
 
 [完整证明](results/R33-algebraic-independence-of-the-two-original-difference-towers.md)。固定b>1、b≡1modN，每个r的2r个真实中心解Y_{j,d}在所有有限子格椭圆函数域之并K上代数独立。原极在越来越深lift上的无限不同留数排除两行的非零一阶coboundary；有限trace与实际Laurent常系数给全层归纳。r4的条件整性因此多出四个独立坐标，不是重复无条件r2；定量分母及净高度矛盾尚缺。
+
+## R34：固定ordinary整σ清极与八原函数有效jet
+
+[完整证明](results/R34-fixed-integral-sigma-clearing-and-effective-original-linear-jets.md)。同一固定S_D消掉所有Y_{j,d}的简单极，在所有大ordinary p的native t中为整unit；S_DY复order≤2且type对b≥2统一。八函数的u=1/x多项式系数线性组合，首次非零jet阶≤C_D(L+1)b¹⁶，给完整显式但粗的界。复系数界在z、整性在t；两者不能不付坐标成本直接合并为算术矛盾。

@@ -100,3 +100,7 @@ For the actual angular h, additive logarithmic convolution is invertible when in
 ## R33之后
 
 全塔实际代数独立已给char0喷射矩阵终有非零minor；这不等于固定大小jet、模p不降秩或小高度。现结合固定σ清极和显式零点估计，继续八坐标实际Padé及原完整局部整性预算。只证明四个无条件坐标也具备的性质不足利用usual双失败。
+
+## R34的共同section之后
+
+S_D同时整且统一order2，能够作为真正共同清极因子；线性jet存在也已有显式阶数。还须对实际选择的列逐项付native坐标整性与全局分母。ξ=z²的多项式列不能免费视为native整，清掉不同k的单列分母不能自动清掉Toeplitz反对角重复因子。

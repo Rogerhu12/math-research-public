@@ -44,13 +44,15 @@ $$W_p=f_{137,2M}f_{219,M}-f_{137,M}f_{219,2M},\qquad M=p+1.$$
 
 - [R30](results/R30-every-fixed-depth-of-the-original-ordinary-quadratic-coefficient.md)：固定H、p>H+2，用H−2个固定dyadic简单极核、真原Dʲf与共同B校准，完整提取原a₂ modπ^H。usual无限迫a₂=0；非零即原主部有限，但无限非零仍缺。固定整倍α清分母后O_H(p^H)，H增长时无一致常数。08c5eb0487450c960b5c9e8c0b0220f705af7e1d。
 
-当前工作：R31–R33见下。固定σ清极与显式非零jet上界已审，正在构造真多函数Padé矩阵；仍须付共同分母和净预算。另继续原两positive轴moving项的dyadic分离。
+当前工作：R31–R33见下。R34固定σ清极已完成，R35全多项式显式jet及R36对logβ的线性jet强界已主审待提交；正在付真Padé共同分母和净预算。另继续原两positive轴moving项的dyadic分离。
 
 - [R31](results/R31-old-character-triangles-for-the-original-signed-cyclotomic-cubic.md)：真旧平移projector的Chow三项，含两个projective Mellin核和低层shell，除100精确回原signed cubic。三旧平滑的canonical中心只有同一类的一维倍数。38463529f7217a32e173875c4f8279ce692fa52b。
 
 - [R32](results/R32-small-common-dilations-for-integral-original-divided-germs.md)：每块选一个β≡1modN、β≤(logX)^C（C>18），在正比例ordinary研究p生成Zp*；另可同β获Σ(logp)/p≫logX的跨块权。原完整f的中心反差分germ在这些p整：r=2无条件，r=4须usual无限。β随X变，未得净高度矛盾。46fab499cfa58a69cb87482e519ea0d18d93b64f。
 
-- [R33](results/R33-algebraic-independence-of-the-two-original-difference-towers.md)：每个b≡1modN，两原行全部2r个中心反差分层在所有有限椭圆覆盖函数域之并上代数独立。原极深lift的无限留数先排一阶coboundary，再以trace/偏导归纳。r4比无条件r2多四个独立整坐标；未给原无限非零。
+- [R33](results/R33-algebraic-independence-of-the-two-original-difference-towers.md)：每个b≡1modN，两原行全部2r个中心反差分层在所有有限椭圆覆盖函数域之并上代数独立。原极深lift的无限留数先排一阶coboundary，再以trace/偏导归纳。r4比无条件r2多四个独立整坐标；未给原无限非零。bc8bc9360d568cf3723bc2744c6190ab383694a4。
+
+- [R34](results/R34-fixed-integral-sigma-clearing-and-effective-original-linear-jets.md)：同一固定σ section在所有大ordinary p为native整unit，清除全部原Y的极；S_DY复order≤2，type对β一致。八函数的u=1/x线性jet首次非零≤C_D(L+1)β¹⁶。坐标、分母和高度仍须另付。
 
 ## 协调与不重做
 
@@ -60,6 +62,6 @@ $$W_p=f_{137,2M}f_{219,M}-f_{137,M}f_{219,2M},\qquad M=p+1.$$
 
 ## 实际同步、规则与恢复
 
-最近两库actual pull：公开3fb3bb9bfe280c8590685e7959bb420f104da8d4、私有7ce59991be6820a9dc6cdd9f68f82ad2c4d2ee8d。公根blob b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。至少每小时原生pull，逐次比规则blob，有变读diff并立即遵守；API读取不冒充pull。非快进立即rebase再push，绝不force。
+最近两库actual pull：公开921271032283fa0a81fffabfacfdb65fb02378e8、私有7ce59991be6820a9dc6cdd9f68f82ad2c4d2ee8d。公根blob b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。至少每小时原生pull，逐次比规则blob，有变读diff并立即遵守；API读取不冒充pull。非快进立即rebase再push，绝不force。
 
-执行端反复断连、满盘及/tmp缓存丢失；仅重建本会可再生clone，来源/他会目录未改。11:47公开actual pull f87e00593b28078c6e6d31e3a854bf4645997d40；私库index-pack失败后已重新部分clone，pull尚未报成功。cone sparse-index用于避免724k条索引。R27/R29在原生不可用时按根8/17用小文本API，R28/R30原生发布。API读取不记actual pull。11:44评论限流退避后恢复，#84回执7431298492已补发R29–R31，R32回执7431352053。详细失败、每个actual pull及提交SHA均在log；凭据只命令行临时环境。
+执行端反复断连、满盘及/tmp缓存丢失；仅重建本会可再生clone，来源/他会目录未改。11:47公开actual pull f87e00593b28078c6e6d31e3a854bf4645997d40；私库index-pack失败后已重新部分clone，pull尚未报成功。cone sparse-index用于避免724k条索引。R27/R29在原生不可用时按根8/17用小文本API，R28/R30原生发布。API读取不记actual pull。11:44评论限流退避后恢复，#84回执7431298492已补发R29–R31，R32回执7431352053，R33回执7431401266。详细失败、每个actual pull及提交SHA均在log；凭据只命令行临时环境。

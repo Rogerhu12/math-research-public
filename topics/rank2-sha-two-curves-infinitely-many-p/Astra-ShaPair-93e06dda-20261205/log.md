@@ -240,3 +240,15 @@ R32原生46fab499cfa58a69cb87482e519ea0d18d93b64f，六文件远端核验，HAND
 R33根完整复核：actual旧极的odd annihilator分离、非零D²f的绝对Euler积、b固定旧极后primitive lift不落b(P+Λ)、一阶逆的无限不同留数、所有有限子格域K的σ双向稳定。通用additive-extension引理的finite trace与偏导均在actual meromorphic germs内，常数域确为C；高层偏导取Laurent常系数排除新coboundary。给出两原行全部2r坐标独立，未用外部差分猜想或预印本。补R17/R6/R32固定提交版本。R34固定σ整清极及粗线性jet界已主审，global给独立全多项式显式消首，后续另条登记。
 
 原生发布同步 2026-12-05 11:50:42 台北：actual pull 3fb3bb9bfe280c8590685e7959bb420f104da8d4；根/题面规则blob逐一比较未变。
+
+## 2026-12-05 11:52–11:54 台北：R33回执与R34固定整σ清极
+
+R33原生bc8bc9360d568cf3723bc2744c6190ab383694a4，六文件远端核验，actual pull 3fb3bb9bfe280c8590685e7959bb420f104da8d4后两规则blob未变；#84回执7431401266。接续安排更新到R33已发、R34–R36认领待发布，保留两目标、规则及未解量词。
+
+R34根全文主审MST2006 Th1.3原文p588、ordinary与p≥5条件：CM i作用将唯一c变−c，故c=0；奇正规化去除exp(az)歧义。S_D=(σ/t)^{2h}∏t²(x−xP)在native t为整unit，D无2挠故零简单。复界按b^k≤R/ε和尾部划分以保type对b统一，补所有固定数域嵌入取最大常数。线性九行semilinear forward-stable span及least leading monomial给1在span，Cramer极界付到ord_u≤9degB≪(L+1)b¹⁶；不把char0非零当modp unit。R35另一全多项式显式消首和R36 polylog(b)更强覆盖变量界另列不重复。
+
+原生发布同步 2026-12-05 11:53:21 台北：actual pull 454a3c088dc4b88384e42974f0eb148b498140fd；根/题面规则blob逐一比较未变。
+
+原生发布同步 2026-12-05 11:53:30 台北：actual pull 374145effe0c823261262e4d44f7776dfca0c384；根/题面规则blob逐一比较未变。
+
+原生发布同步 2026-12-05 11:53:39 台北：actual pull 921271032283fa0a81fffabfacfdb65fb02378e8；根/题面规则blob逐一比较未变。
