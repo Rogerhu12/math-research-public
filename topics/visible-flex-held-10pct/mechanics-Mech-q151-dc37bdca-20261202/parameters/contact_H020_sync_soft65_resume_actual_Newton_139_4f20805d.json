@@ -1,0 +1,28 @@
+{
+  "run": "47414895521",
+  "case": "contact-H020-soft-sync-out65-current-634-G5-Newton",
+  "source_sha": "423702e5b054d3e9f2cc1841034c21c266355224",
+  "receipt_path": "results/runs/47414895521/extension-1-contact-H020-soft-sync-out65-current-634-G5-Newton/run.json",
+  "receipt_sha256": "54147b31fba62af9773d79a234f1cf15d732b93c027d961f22af5592e82dae52",
+  "producer_solver_step": "failure",
+  "artifact_id": 15904706180,
+  "zip_bytes": 42782,
+  "zip_sha256": "79f1c35adb61348a81cc158b6b8b8579bc0f38028f23d37ffb412967d9e5753b",
+  "registered_physical_resume": {
+    "worker": "contact_H020_sync_captured_force_Newton_4f20805d.py",
+    "worker_sha256": "ea315a7ada34a49f383b5b5db3c87634589e9927398e828dd4ccc7647b807f11",
+    "plan_sha256": "82cd8f8c66a393814d4cc517feefbeae57cbc7a3c446d6e70c6829e01205cfd4",
+    "current_state": "field/states/81857e733fed270482a59f21518a2852ba25f2038fb52ddcd8e92eb78ab7dd01.npz",
+    "state_sha256": "81857e733fed270482a59f21518a2852ba25f2038fb52ddcd8e92eb78ab7dd01",
+    "x_sha256": "2e09ebe38ac2efee6aa497f497c88f0ac10601412c0210151a38a43288002025",
+    "d_sha256": "6e19fa6fcffe6ddcc55cca3ad25e8420986298fb4d502b628a065898d4da553d",
+    "shell_gradient_path": "field/saved_g5_2e09ebe38ac2efee6aa497f497c88f0ac10601412c0210151a38a43288002025.npz",
+    "shell_gradient_raw_sha256": "0722f0ef8df395c1bc387ecaa389bcef240092c8ce11eeb7c78ddcc2ad1a928c",
+    "admitted_coordinates": 634,
+    "initial_total_J": 0.006316347714122546,
+    "current_total_J": 0.004302988169120693,
+    "initial_projected_inf": 3.947931995231161,
+    "current_projected_inf": 4.056924338888946,
+    "report": "Accepted line-search iterate on the true G5 rule. Stationarity, branch stability and the independent source and peak checks remain pending."
+  }
+}

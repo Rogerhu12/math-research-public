@@ -1,0 +1,56 @@
+{
+  "jobs": [
+    {
+      "name": "contact-H020-fixed270-sync-same-current-Newton-from-139-budget",
+      "script": "contact_H020_sync_captured_force_Newton_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H020_fixed_sync_out270_actual_639_G5_Newton_4f20805d.json",
+        "--plan-sha256",
+        "ff007e9e12b68609fa82b16ef400002ddacb7f05893228c42a09331045090e5f",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--kernel-cache-mib",
+        "12000",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H020_sync_fixed270_resume_actual_Newton_139_4f20805d.json",
+        "--resume-sha256",
+        "c9acef3242b107247434a2c25b3ad8870933c00869b85a7d0bc12d7eccb666f5"
+      ]
+    },
+    {
+      "name": "contact-H020-soft65-sync-same-current-Newton-from-139-budget",
+      "script": "contact_H020_sync_captured_force_Newton_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H020_soft_sync_out65_actual_639_G5_Newton_4f20805d.json",
+        "--plan-sha256",
+        "82cd8f8c66a393814d4cc517feefbeae57cbc7a3c446d6e70c6829e01205cfd4",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--kernel-cache-mib",
+        "12000",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H020_sync_soft65_resume_actual_Newton_139_4f20805d.json",
+        "--resume-sha256",
+        "940a73c178dec60e6105bc1fc4ff5060338f7d944d7773208575ab48d87da8b6"
+      ]
+    }
+  ]
+}
