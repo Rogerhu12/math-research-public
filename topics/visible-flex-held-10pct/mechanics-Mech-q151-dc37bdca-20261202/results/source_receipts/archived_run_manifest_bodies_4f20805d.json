@@ -5157,6 +5157,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47435091859/extension-35-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "2e6427faf27b083974a4e2715e1229b864ba816f0c903a68163f22ccb976b901",
+      "git_blob": "c162aa7806c4f1f70dc534a3aed12d05fb4a3ada",
+      "source_commit": "b2ffacc262f9d88d26ffcdcfff026c887f144516",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47435091859/extension-4-rules-refresh/run.json",
       "bytes": 1428,
       "sha256": "3ce8497cdfb5389d6b7636e1b573ed7db660d71161931bf02052f947e652ba35",
@@ -6611,6 +6619,14 @@
       "git_blob": "f2ab62085a79e80825accd84ce23153acf31b12c",
       "source_commit": "cc4309843536e7f79603ddf0da86ed8f189f72d0",
       "producer_script": "amplitude_half_fields_original_BFGS_step_memory_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47536379766/extension-1-a90-M11-coupled-fold-from-actual-4524-column-same-branch-section/run.json",
+      "bytes": 523356,
+      "sha256": "49fea2ad13d5f184515012a297b495e7c129835d30d0f681d63df77d8ee5b587",
+      "git_blob": "d9daa4e0a9ecc61f011be4ef28543423cb613c53",
+      "source_commit": "b2ffacc262f9d88d26ffcdcfff026c887f144516",
+      "producer_script": "fold_a90_M11_actual_shared_section_coupled_fold_4f20805d.py"
     },
     {
       "path": "results/runs/47536379766/extension-1-contact-H080-sync-return310-2048-spectrum-from-original-pressure-patches/run.json",

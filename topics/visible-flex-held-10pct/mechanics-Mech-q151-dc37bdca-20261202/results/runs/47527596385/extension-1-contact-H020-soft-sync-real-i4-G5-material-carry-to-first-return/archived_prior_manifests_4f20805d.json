@@ -1,0 +1,8 @@
+{
+  "source_commit": "b2ffacc262f9d88d26ffcdcfff026c887f144516",
+  "retained_current_manifest": "results/runs/47527596385/extension-1-contact-H020-soft-sync-real-i4-G5-material-carry-to-first-return/run.json",
+  "selected_count": 2,
+  "removed_original_bytes": 524785,
+  "tracked_directory_before_bytes": 199648034,
+  "registry_sha256": "637a718b8f709a48ed872fb2179c52011ace4618b30af4ee4500c6ee0925cbcd"
+}
