@@ -1,0 +1,78 @@
+{
+  "schema": "q151-four-measured-positive-low30-full-fixed-S-v1",
+  "stationarity_gate": 0.00002,
+  "spectral_sign_gate": 1e-7,
+  "archived_frame": [
+    "parameters/amplitude_observed_canonical_material_frame_4f20805d.json",
+    "44dd5a8f1714c6cd0339c844c9fe32eea9eac9ede39ac0f77bfb1935b9b1b153"
+  ],
+  "operators": {
+    "amplitude_H060_outgoing45_actual_zero_face_4f20805d.py": "a9df640e9397e30fb973710733275257d61fa5c44d91003e5a234c5445a471eb",
+    "amplitude_H060_zero_face_event_tangent_4f20805d.py": "210144cabf1707b131b04fb058dca9e88008895007f8d3791c66843eaa929045",
+    "amplitude_canonical_first5_complete_phase_tangent_4f20805d.py": "153d4d97cb52db24172ef53d0044c55976a7ec79d876d692dd9ca6d5e3a4be66",
+    "amplitude_canonical_F5_recovered_history_4f20805d.py": "529356b3ed08a2215cd08c9008a66357548611e350cc3b8cd39b3ccbdbe304e4",
+    "amplitude_archived_native_harmonic_replay_4f20805d.py": "3c3a1c8727965879e0e2b201a1c1a224c0d8c6e05afb0bf66a7e30192615b73a",
+    "amplitude_archived_canonical_material_frame_4f20805d.py": "2f5e033d8a168600a5bcf99df1917d416b34fbd9468cfc68b3896f5c33871820",
+    "amplitude_actual_deformed_section_4f20805d.py": "a20d159cabc58226ff5bd4e6152de5744c4bd6fd4526ff555b17ca2ab6dc6496",
+    "amplitude_saved_section_coordinates_4f20805d.py": "6dc55ae88c78d029da3dccac57a47ce2aae829fe5f3354074e5e41ed00dd0b40",
+    "amplitude_multithickness_L2_anchors_4f20805d.py": "d1c282473d322fe6db0423d1705662b148709f5e1d6ed0ce35f076ed6193c4fb",
+    "amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "amplitude_canonical_thickness_reference_4f20805d.py": "07365ecbed1aaf5dc5407279742c6d343bc8ec4cf501bec2940f7bf82fe8f7f5",
+    "amplitude_paths_4f20805d.py": "5c8b8b53885f0ce57c68548763da2bf616e9bb0bd29247aab78ffdfcf81b4472",
+    "amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+    "amplitude_branch_source_levels_4f20805d.py": "411972cf1982ed8d0f99c7de9aeb801e638cbb223b489d15ccd72c2e3b82430e",
+    "amplitude_private_mapped_samples_4f20805d.py": "1058c357336a7624dbde3932ab1dbc07bbfa6f883f5831df8f2ade1fdab0358a",
+    "amplitude_stride_preserving_samples_4f20805d.py": "1eb28f898e016cf2a272f23c5921defbfc8fbfe2f2b3153032bc17950c016f38",
+    "amplitude_fixed_sample_disk_cache_4f20805d.py": "f68d1d2c7a76ec5911a9a0f537b7586d754cea77183a5e247e2df61b46af20c2",
+    "fold_source_blocks_4f20805d.py": "5bf9ef5351f9d6fcb8779dc47d4825b0318051c7266d7ac3dc528a8950f3c267",
+    "koiter_block_tangent_kernel_4f20805d.py": "87f356c6adda9b91bfed0dc83296b46f41cb19ec9b61dd8c01baad9e5c477c1b",
+    "amplitude_D150_actual45_control_replayed_event_4f20805d.py": "6f596299040afc7b31a576895d6b3f1d4f75e62a064ef2d03e961dcd68837d43",
+    "amplitude_four_actual_low30_fixed_phase_inertia_4f20805d.py": "41ed6456b6d2eb19b439f01003366da3a97746be5dec4e365c38eff1b02e45ec"
+  },
+  "history_point": {
+    "body": "H150",
+    "h_mm": 0.4,
+    "degree": 30,
+    "producer": "47457971285/1/H040-actual-return145-iteration12-zero-face-history-continue/15916436797/d41ce29f9935619f7290d93ea4767d72efcef98a5c5deeea4833ce2a0fc124f5",
+    "publication_commit": "670af6d3122ed53b638d9a67467278ae2d27f913",
+    "archive_bytes": 421897372,
+    "entry_sha256": "8669cefd1f9eb4113c475233087a5c1354caea38202390f1ddbb31027ce2719e",
+    "source_commit": "ac1ee8bc3335ff968a345300113154727aac8427",
+    "manifest_git": {
+      "bytes": 266347,
+      "sha1": "cada54ce9ae4ec0471ff3927e6b250b1896aaff3"
+    },
+    "history_contract": "d79c929bd3b7f44b0e8e2ea702a9ec8aa52b8a0e20d3d12c1611e81e6c625f53",
+    "physical_plan": [
+      "parameters/amplitude_H040_exact_runtime_canonical_F5_history_step5_4f20805d.json",
+      "6f6bedf2640585beb9d6583e3e7fccb339f7aa59a007d07f459c9ceccee1df0d"
+    ],
+    "point": "points/cycle_006/point_result.json",
+    "progress": "points/cycle_006/progress.json",
+    "previous": "points/cycle_005/point_result.json",
+    "x_sha256": "1c8b92948590cc2d279497664761a5536d5dc0a460605b306a6eb3356cb58033",
+    "members": {
+      "history_identity.json": "f22da715e9819603c23890030ecadb290b498172b8c30befd40ab85768b02610",
+      "source.json": "8991953284e85e23fe69a4b181b4f9c5971cfd7f782f3eb8767fff6b76288f69",
+      "points/cycle_005/point_result.json": "052a8713d5f26bb9c066641bea4aee9cef0f68d5aef84ca8f833e7abbb02dac4",
+      "points/cycle_006/point_result.json": "cdb18e2c146944d6a6b3528ec4099c1e06c3a1dcef5402566534e0fc83acf262",
+      "points/cycle_006/progress.json": "56604522d8fcf6f21dac4dc4d6e29c9c926746ee46436f91e84bd18f601ad41d",
+      "thickness_reference_cache/full_F5/reference.json": "e508433e1d895f5c724e1787bda115dbbd2c8aca56cee6dbebd72b0bbab9db67",
+      "thickness_reference_cache/retained_canonical_F15/reference.json": "3fce108090fe879aa395dea442904fa4847cf8f5acb63acfd4f1da106e8f63a1",
+      "points/cycle_006/states/1c8b92948590cc2d279497664761a5536d5dc0a460605b306a6eb3356cb58033.npz": "3646ff4c62984d7c3a30cf2f87793ac3e8270295acbe903659f5c1b339881a6c",
+      "points/cycle_006/states/1c8b92948590cc2d279497664761a5536d5dc0a460605b306a6eb3356cb58033-witness.npz": "269e36d43c80b33a25d574d185cee0bd8acb5e60035e0e94550601f814bb0359",
+      "points/cycle_006/forces/G3/1c8b92948590cc2d279497664761a5536d5dc0a460605b306a6eb3356cb58033/G3_force.npz": "6ba7c22fce52181b24cc570ae5054c5dc6cef6f880e392a344d44bb25156900f",
+      "points/cycle_006/forces/G5/1c8b92948590cc2d279497664761a5536d5dc0a460605b306a6eb3356cb58033/G5_force.npz": "b7d2bb5cb43447b36ddd451287bb6fdb8f4ff79bf0429ea84b9efc4bd768636a",
+      "thickness_reference_cache/full_F5/whitening.npz": "02fb4f9c755be1e1acb69c5d36c0501bbc6c29663b423d213460d09705ebeef2",
+      "thickness_reference_cache/retained_canonical_F15/whitening.npz": "7b0ec32b8b30d99439fc68cef4b32cc9a64ddd6c18316ae7408f09fb22a618ca"
+    },
+    "restore_reference": [
+      "thickness_reference_cache/full_F5/reference.json",
+      "thickness_reference_cache/retained_canonical_F15/reference.json",
+      "thickness_reference_cache/full_F5/whitening.npz",
+      "thickness_reference_cache/retained_canonical_F15/whitening.npz"
+    ],
+    "original_G5_C_mm": 4.343364241932391,
+    "canonical_point": true
+  }
+}
