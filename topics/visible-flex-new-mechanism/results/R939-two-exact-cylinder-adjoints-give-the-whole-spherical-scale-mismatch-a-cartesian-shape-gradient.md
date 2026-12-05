@@ -408,3 +408,100 @@ The zero coordinate constants are a new material registration; old
 marked-displacement witnesses are therefore not transferred without
 checking them again. Positive reference-chart determinant, common
 metric convergence and the physical tube remain separate requirements.
+
+
+## 13. Use the retained forward factors for uniform full-tensor bands
+
+The two-adjoint construction above differentiates an integrated merit.
+For a uniform constraint, keep the same actual physical world, frozen
+general tensor, finite coordinate space and entire-end boundary energy.
+Let \(P=DX\), \(I=P^TP\), \(A=\sqrt{\det I}\,I^{-1}\), and let \(c_a\)
+be the two solved coordinate coefficient vectors. For an actual compact
+Cartesian change \(V_m\), put
+\[
+ \dot I_m=P^TDV_m+(DV_m)^TP.
+\]
+The exact conductivity variation is
+\[
+ \boxed{\quad
+ \dot A_m=\tfrac12\operatorname{tr}(I^{-1}\dot I_m)A
+       -\sqrt{\det I}\,I^{-1}\dot I_m I^{-1}.
+ \quad}                                                       \tag{13.1}
+\]
+
+Differentiate the complete two-coordinate weak equation itself. Its
+right-hand side for the response of component \(a\) is
+\[
+ M\dot c_{a,m}
+   =-\int_{\rm core} D\varphi^T\dot A_m\,D\chi_a\,dx\,du.       \tag{13.2}
+\]
+The compact physical columns and their first two jets vanish at the
+hard-cap boundaries and on both ends. Consequently \(\dot A_m=0\)
+there, and the exact Fourier end energy has zero variation. Its
+nonzero unvaried contribution is still part of the same matrix \(M\).
+Thus the already factored full forward matrix solves every column of
+(13.2). The entire-tail response is the harmonic extension of these
+same coefficient responses; setting the material-coordinate response
+to zero on a hard physical cap would be incorrect.
+
+Write \(B=D\chi\), \(C=B^{-1}\), \(H=C^TIC\), and evaluate the one fixed
+target \(G\) at \(y=\chi(p)\). For any linear combination of the physical
+columns,
+\[
+ \begin{split}
+  \dot y&=\varphi\dot c,& \dot B&=D(\varphi\dot c),&
+  Z&=\dot B C,\\
+  \dot H&=C^T\dot I C-Z^TH-HZ,&
+  \dot G&=G_{,a}\dot y^a.                                    \tag{13.3}
+ \end{split}
+\]
+The second equation in (13.3) is present even though the definition of
+the target is frozen: the physical material map moves its evaluation
+point. These formulas apply also to the entire tails, where
+\(\dot I=0\) but generally \(\dot B\ne0\) and \(\dot G\ne0\).
+
+For a fixed requested error \(e\ge0\), the finite first-variation band
+is the pair of affine matrix inequalities
+\[
+ (1-e)(G+\dot G)\preceq H+\dot H
+                \preceq(1+e)(G+\dot G).                     \tag{13.4}
+\]
+At any actual evaluated material point choose a fixed ray \(v\) with
+\(v^TGv=1\). Put \(u=Cv\) and \(h=Hv\). The upper support row has left
+side
+\[
+  2(Pu)\cdot(DV\,u)
+   -2h\cdot(\dot B\,u)
+   -(1+e)(v^TG_{,a}v)\dot y^a
+\]
+and upper bound \((1+e)v^TGv-v^THv\). The lower row is the negative of
+the same expression with \(1-e\), with bound
+\(v^THv-(1-e)v^TGv\). No derivative of \(v\) occurs.
+
+Whiten each of the two current affine matrices with a fixed
+\(WGW^T={\rm Id}\). A negative eigenvector supplies a separating ray
+\(v=W^Tq\); after it is chosen, that ray is kept fixed while forming
+the linear row. This is valid at repeated eigenvalues. The eigenvector
+is a witness for a matrix inequality, not a differentiable spectral
+coordinate.
+
+A phase slack \(\rho\ge0\) in these normalized support rows means
+adding \(\rho G\), with the **base** \(G\), to each of the two matrices
+in (13.4). It is not a replacement reference tensor and does not prove
+a finite tolerance \(e+\rho\): the term involving both a changed bound
+and \(\dot G\) would be of second order. Dense separation must scan
+the core and both entire-end quadratures at the chosen \(\rho\).
+The physical bending and trust constraints remain hard rows.
+Minimizing a positive physical Riesz norm within the relaxed rows
+selects a finite direction only.
+
+The registered implementation saves each new column response and its
+right-hand side before the quadratic master, saves every master and
+witness, and checks (13.3) by solving two genuinely displaced physical
+worlds. It keeps the original target definition and all previously paid
+target-query fields. A candidate is accepted only after solving its
+actual nonlinear coordinate equation and reading a strictly smaller
+maximum full relative-tensor error together with the current sampled
+physical curvature, both ordered-ball signs, and diameter gate.
+Neither (13.4), a phase-LP certificate, nor a finite collection of
+samples proves the continuous completion conditions.
