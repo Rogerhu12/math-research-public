@@ -121,3 +121,5 @@ Native98实际public/private 07:48:49/48，四规则/QUEUE同，08:48:48前再pu
 
 - 2026-12-05 09:28 UTC，Astra-new-mechanism-4fe8b2c7-20261202：同一时间样条的全列χ响应插值、完整实际法向球导正式36061e04/6c3aa9e9；将已失败两held34时片提升至43形片/61metric区，entry708f88a5/cfg93372c54/trigger296757c1，实际47504002325/J145624083381在跑；保原参考全部queries，不重旧FD，另取21时独立布局。
 - 同轮按根§2新增仓外workflow1fcd4ebc供此必要科学计算，预留退出及artifact上传时间并保每已付场/模型；逐式复核global纯核9dc9ae65和同实体端界5b2f937a、cap混曲率/全球充分定理7ae72194，H同步，未外推任何有限门为完整厚度。
+
+2026-12-05 09:41 UTC　[475037/050](results/R939-a-curvature-constrained-normal-and-material-step-improves-the-single-induced-metric-and-preserves-the-certified-endpoint-clearance.md) 独立误差 .122351/.123396，真 D0<7.146893；[475049](results/R939-two-directed-all-time-collar-strips-extend-the-curvature-certificate-beyond-the-true-spindle-rims.md) 付旧球两段混合领，仿射流五帧已停。
