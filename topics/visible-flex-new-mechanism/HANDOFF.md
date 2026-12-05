@@ -1,12 +1,12 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-05 03:57 UTC。** 持续至全标准；每条结论即推。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-05 04:13 UTC。** 持续至全标准；每条结论即推。
 
 ## 同步、授权与恢复
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-05 04:06:37 UTC / 889ef7524adb542511898ab26ed09f0add4dfd6c**。
 私库最近实际终端 pull 为 **2026-12-05 04:06:37 UTC / 648763fcd457a7befa3e7c212a1c4f3a5baea644**；QUEUE本会话/2026-12-02进行中。
-[Native88](notes/2026-12-05-native88-real-terminal-pulls-and-immediate-nonfastforward-recovery.md)63712889/0f8fa8e6，attempt38/J145526283727；一次NFF立刻真实pull/rebase，push b6b44214，工件15913746183。最后pull head为随后更新H前的本地中间commit，API404已明记；工作流本地双README检查有效。**Native89已于2026-12-05 04:03:42 UTC请求重跑J145526283727；排队不算已pull，下一实际pull绝限04:47:41 UTC。保留上两句自动接口。**
+[Native89](notes/2026-12-05-native89-real-terminal-pulls-and-the-unchanged-public-and-private-rules.md)224a7934/440ee571，attempt39/J145537411093；04:06:39推8287e4a6，工件15913819260。两实际公开heads与私head三README后读同、QUEUE本行同。**下次真实pull绝限05:06:37 UTC，约04:25提前请求。保留上两句自动接口。**
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714。每pull/NFF即查双README，变只读差异。禁force；NFF立即真实pull--rebase重推。
 无电脑，根§8小UTF8 API；科学仅公开Actions/数组仅工件。H<10KB/open<30KB/其余<100KB。三Astra ultra：global永久GLOBAL/GAPS、exact真大肩、cap真wide体；断则followup。旧3430未导anchor损失保留。
 
@@ -19,13 +19,13 @@
 
 根支r.48/D4.71，两硬口同parity。47468985981已6新步κ2.761923→2.703756、DN .219234→.215779，有限D4.792884/球+.032197。唯一1bb4a2d4/3528b42b；完整art15911776041/487657549/65c070ae0b13f635d41a147a43866c1306f46369a1aa6773fd82978fde0336b1。已付不重。
 
-**47472404134/J145523854875：1新有效方向、3幅1取，第二QP失败。** 144列；4DN+12真D/两符号球硬行，48κ软ρ。FD目标9.79e−7/64行7.43e−10/新增几何1.30e−10。首QP最终KKT原违反5.42e−13、站立6.83e−15，ρ0。实际末四κ2.596120/2.637510/2.646273/2.651393、DN .215426、D下4.790250、两符号球+.023544/+.029225，新移.013351，均比原完整有限读下降。第二phase原违反4.20e−6，SLSQP违反2.239e14后抛错，没有第二有效方向。唯一[实返与失败](notes/2026-12-05-47472404134-one-accepted-joint-geometry-world-step-before-the-next-quadratic-solve-fails.md)0214865b/c4274df1。art15913660963/174742011/8b48b47ba68300c9cb5c532f91c1cb833f73afd3c3c60c0cbf1532636035df2f；末定义95ec8b38、nodes f8a82b4c/df835e17、forms80141377/bb2e32fb；全部hash/费用见note。**下一先恢复已保存normal-linear-subproblem-0-1.npz，只换白化SPD/非负对偶QP，不重几何/探针；再由末真实体接新方向。**
+**47472404134/J145523854875：1新有效方向、3幅1取，第二QP失败。** 144列；4DN+12真D/两符号球硬行，48κ软ρ。FD目标9.79e−7/64行7.43e−10/新增几何1.30e−10。首QP最终KKT原违反5.42e−13、站立6.83e−15，ρ0。实际末四κ2.596120/2.637510/2.646273/2.651393、DN .215426、D下4.790250、两符号球+.023544/+.029225，新移.013351，均比原完整有限读下降。第二phase原违反4.20e−6，SLSQP违反2.239e14后抛错，没有第二有效方向。唯一[实返与失败](notes/2026-12-05-47472404134-one-accepted-joint-geometry-world-step-before-the-next-quadratic-solve-fails.md)0214865b/c4274df1。art15913660963/174742011/8b48b47ba68300c9cb5c532f91c1cb833f73afd3c3c60c0cbf1532636035df2f；末定义95ec8b38、nodes f8a82b4c/df835e17、forms80141377/bb2e32fb；全部hash/费用见note。**47476400247/J145536758411已仅恢复第二QP**：输入6159775B/1d5be116，白化后2迭代，原违反3.34e−15/站立2.24e−14、ρ0，目标+.479100969仍需实际下降验证。新圆盘交换2轮/误2.22e−16；0旧PDE/方向/旧QP例。唯一bc211e35/21c34771，工件15913469095/15929/9d83df14200023a96a3a2dfee3a821dd6a021fa9011195cc96348ea7591fbf40。
 
 宽盘 **47468983386** 6新向52幅4极小取/48κ拒；R、√R和完整物理伴随差分通过。末R188.88369/188.79928，√R13.74350/13.74043，κ2.037863近1/.49，DN .320936，新移.000851，D下4.638892。唯一7102816e/bff80ebc；art15911257119/684464770/c5da8ff28aed2c9a32a0f37a6139ce5c11d74ec48d54105b5fe059a837be8ac1。定义c2fb4ff0、末measure504928f9/6cc9b2c2、forms7d0a0e58/c3c67659；**末完整物理伴随stress e27f2e00/877b4e8d可投新方向，勿重旧伴随。** 父初解析D<4.699/reach≥.499/宏幅>1.4849，但原像任rotg已排ε>.25495，必须真改空间。
 
 **47471895280/J145522184840已完整返**：只恢复两末measure+Q1，0旧几何/PDE/旧degree14拟合。64/128/256区间三次径拟最终R186.94550/187.32143，仍保留旧R的98.9739%/99.2172%；不支持继续只加径拟，不称全径函数infimum。新sin²容量权6角矩/H4/K²均为有限近似场，不是真PDE严排。唯一[诊断](notes/2026-12-05-47471895280-new-local-radial-fits-do-not-remove-the-large-retained-capacity-density-defect.md)ada9f323/e8a57b16，art15913750926/57816400/d47368a28caa2c4ad58b87c557f1e0fda3e64edd8cd9acf0d76c2b82d40b0dba。下一真实宽盘步复用旧一容量measure/全物理伴随，舍去未存的旧18混合伴随目标，保DN硬行、真几何目标，新增有限κ/两动弦锥。
 
-有限锥源：全角分离82880520/41044175；真Hess/两动弦a5dffc93/5443e873；root交换a7b89321/1eb6ff44（ρ规范化、球硬、每master先保存），独审0ac0ec28/842aa1fb；真实normal列块6c296af1/e02923a6。**尚未跑新有限锥QP；它依赖失败的旧SLSQP，先改稳健solver。** 4×4 Hermitian曲率锥aa8081ca/4f257292已证；只有限站点仍非整管。
+有限锥源：全角分离82880520/41044175；真Hess/两动弦a5dffc93/5443e873；root交换a7b89321/1eb6ff44（ρ规范化、球硬、每master先保存），独审0ac0ec28/842aa1fb；真实normal列块6c296af1/e02923a6。**已换白化核418049db/f4dad00e，交换8933e850/9aa2a91f。新完整宽盘已触发377ed78a**，入口d655c2da/68c5f540、wf157f8df4、输入e3c64bbb/c8c8d19e；恢复两末容量measure/全stress，最多176新列，有限锥实际幅度门+全节点D≤4.89/两球门，0旧18混合伴随。 4×4 Hermitian曲率锥aa8081ca/4f257292已证；只有限站点仍非整管。
 
 ## B. global：已有严格厚大幅族，非平截形继续共同g
 
