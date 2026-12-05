@@ -75,3 +75,6 @@
 
 
 2026-12-06（Asia/Taipei；2026-12-05 21:29:07 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1165 从原 Jacobi 单元得到非零对数整数的双素位估值、wild 迹的真实有限字母与饱和类；固定 p 的主导数消失等价于具名主类消失。实际 Heisenberg 相关式还排除有界二次均值的余边界，但不产生跨 p 的原主导数非零。 根完整审过原 R85、house 补充与 R87 相位；复核 cyclotomic 末 p 块、relative different、双标记、邻对差与饱和递推；Green–Tao 原 Theorem 2.9 及勘误已读，所用一变量定量结论不受勘误影响。无新增数值实验。 主目标仍未完成，继续原指定门。
+
+
+2026-12-06（Asia/Taipei；2026-12-05 21:29:51 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1166 指定 Teichmüller 邻支在密度一的分裂素数上解析秩一，通常 Sha 有限；原曲与该邻曲的真实剩余普通局部条件相反，Poitou–Tate 给 s′∈{s,s+2}。邻群的指定素位 Sha[p] 维数至多一即可强迫原 usual Sha[p∞]=0。 根逐项核过真实残余同构、p 外惯性、p 处 de Rham 条件、无异常 Frobenius 及自对偶局部平面；已直接读 Skinner 2020 引言所述一般正向 Gross–Zagier–Kolyvagin–Logachev 定理和 Mazur–Rubin 2007 的局部对偶框架。没有把后来用于逆向定理的半稳定假设混入正向输入。 主目标仍未完成，继续原指定门。

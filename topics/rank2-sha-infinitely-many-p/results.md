@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1166（已证明）**　[负权相邻权二形式及真实剩余通常 Selmer 群的反射](results/R1166-negative-neighbour-selmer.md)。指定 Teichmüller 邻支在密度一的分裂素数上解析秩一，通常 Sha 有限；原曲与该邻曲的真实剩余普通局部条件相反，Poitou–Tate 给 s′∈{s,s+2}。邻群的指定素位 Sha[p] 维数至多一即可强迫原 usual Sha[p∞]=0。
+
 - **R1165（已证明）**　[原带符号对数在两 Gaussian 素位的精度及固定驯分歧域中的 wild 迹](results/R1165-the-original-signed-logarithm-and-its-wild-trace.md)。从原 Jacobi 单元得到非零对数整数的双素位估值、wild 迹的真实有限字母与饱和类；固定 p 的主导数消失等价于具名主类消失。实际 Heisenberg 相关式还排除有界二次均值的余边界，但不产生跨 p 的原主导数非零。
 
 - **R1164（已证明）**　[首个固定低权的实际 Katz 值与指定素位两位门](results/R1164-the-first-fixed-low-weight-katz-value-and-its-marked-prime.md)。两条固定秩二曲线在密度一分裂素数上，原principal反圆分权二位移及全部忠实权六中心值非零。完整插值给 $v_pF^-((1+p)^2-1)=2+v_\mathfrak pD$；whole失败迫指定 $v_\mathfrak pD\ge2$，并未从复非零推出低估值。

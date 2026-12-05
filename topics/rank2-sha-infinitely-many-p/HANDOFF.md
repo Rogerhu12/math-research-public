@@ -31,9 +31,11 @@ R295/R297原entire $S=\sigma^{34}x^2P_4(x^3)$、$P_4(X)=(X+17)(X-136)(X^2-68X/7+
 
 - [R1165](results/R1165-the-original-signed-logarithm-and-its-wild-trace.md)：原带符号对数双素位精度及非零 wild 迹；去共同尺度后固定 p 的有限字母饱和类精确读原 M′。实际 Heisenberg 相关排除有界 L² 余边界，尚无跨 p 非零。
 
+- [R1166](results/R1166-negative-neighbour-selmer.md)：真实负号权二邻曲在密度一 p 上秩一、通常 Sha 有限；原/邻实际剩余条件互补，s′∈{s,s+2}。指定邻 Sha[λ]≤1 则原 usual Sha[p∞]=0，所需横向界仍待证。
+
 ## 当前接续
 
-global：固定扭点平移的实际Jacobi参考、同一有限数域里的两标记未稳定字与全section整除。arithmetic：实际低权Katz指定素位、权二负号邻曲的通常Selmer反射、固定E137的真正Heegner指定特征primitive。projective：原S的16个coherent轨与固定代数转置、原principal中央精度。待审完整稿R1166/R1167/R1168/R1169均不得先冒称主目标或证明已发表；逐条根审后即推。
+global：固定扭点平移的实际Jacobi参考、同一有限数域里的两标记未稳定字与全section整除。arithmetic：实际低权Katz指定素位、权二负号邻曲的通常Selmer反射、固定E137的真正Heegner指定特征primitive。projective：原S的16个coherent轨与固定代数转置、原principal中央精度。待审完整稿R1167/R1168/R1169均不得先冒称主目标或证明已发表；逐条根审后即推。
 
 ## 公共计算回执
 
