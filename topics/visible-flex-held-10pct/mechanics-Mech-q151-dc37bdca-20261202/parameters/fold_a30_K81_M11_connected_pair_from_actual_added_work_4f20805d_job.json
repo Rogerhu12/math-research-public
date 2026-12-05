@@ -1,0 +1,18 @@
+{
+  "name": "a30-K81-M11-two-connected-roots-after-measured-972-additional-material-works",
+  "script": "fold_a30_K81_M11_connected_pair_from_actual_added_work_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a30_K81_M11_connected_pair_from_actual_added_work_4f20805d.json",
+    "--request-sha",
+    "b1e7fc0cda168a3e5a7a9a9526a9a19e10b80a9b197df1b9b034711931eb028d",
+    "--minutes",
+    "265"
+  ]
+}
