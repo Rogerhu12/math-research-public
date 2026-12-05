@@ -1,0 +1,14 @@
+{
+  "name": "a60-FFT-position-and-angular-jets-on-original-G3-G5-material-domain",
+  "script": "a60_phase_seed_fourier_derivatives_on_original_source_domain_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/a60_phase_seed_fourier_derivatives_on_original_source_domain_4f20805d.json",
+    "--plan-sha",
+    "c7ee081b6d8d6562afb818a3c241265be386f0c2fe29f70cbf88c2016bb7128f"
+  ]
+}

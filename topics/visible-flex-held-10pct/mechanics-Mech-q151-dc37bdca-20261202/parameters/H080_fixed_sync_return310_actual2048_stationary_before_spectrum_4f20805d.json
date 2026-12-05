@@ -1,0 +1,48 @@
+{
+  "schema": "q151-held-actual-source-terminal-reader-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "publication_ref": "fb4172c20ed96088ed328a837de270c30eecc0f9",
+  "run_id": "47501539093",
+  "job_id": 145616514895,
+  "case": "contact-H080-sync-return310-measured3584-1024-to-2048-source",
+  "source_commit": "75206bf3acbf4c3093140af24e9fc915ac34d7f5",
+  "producer_script_sha256": "05e9bdcbafead6a8b082694476a90686d74b10dc95311e2c64e0a35af5dc0c1d",
+  "archive": {
+    "id": 15936160841,
+    "bytes": 241654,
+    "sha256": "6236fa6936ed590729299f824a5f4200eb55205e671106b07fb5ce99fc5a6c0c"
+  },
+  "terminal_x": "848a22c95777f35a136de062c5d57f51f2a407843af7d31d1e7c1055f5919f53",
+  "zero_finger_d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+  "operator": "c00f0217e6c731241ecc15908755f89892f1afda2d547b1c899dc171d4be41f6",
+  "allowed_dimension": 3584,
+  "coefficient_dimension": 3591,
+  "stationarity_gate": 0.00002,
+  "adjacent_relative_gate": 0.02,
+  "files": {
+    "results/runs/47501539093/extension-1-contact-H080-sync-return310-measured3584-1024-to-2048-source/run.json": {
+      "bytes": 5520,
+      "sha256": "7ff73612654bd41f4c08f49229a307e1f6a9863157fd427492252406ce032def"
+    },
+    "results/runs/47501539093/extension-1-contact-H080-sync-return310-measured3584-1024-to-2048-source/output/angular_summary.json": {
+      "bytes": 6215,
+      "sha256": "706d4661ee1b642a2ddfb8d70cb9fa1330ee8f44fbd8bc03a616af1ce6bcc4a1"
+    },
+    "results/runs/47501539093/extension-1-contact-H080-sync-return310-measured3584-1024-to-2048-source/output/field/terminal.json": {
+      "bytes": 38234,
+      "sha256": "494493c9ad20783804e04722b1cda25ca3f22b1ca9354257e7dc92ab1eb561b7"
+    },
+    "results/runs/47501539093/extension-1-contact-H080-sync-return310-measured3584-1024-to-2048-source/output/field/progress.json": {
+      "bytes": 7051,
+      "sha256": "1241f3a73ec4d6198190998a257b956d160180782a29d49fc2499ecb91b8d8b4"
+    },
+    "results/runs/47501539093/extension-1-contact-H080-sync-return310-measured3584-1024-to-2048-source/output/initial2048.json": {
+      "bytes": 4171,
+      "sha256": "53c84392bd800b24fe7d877f8964b4862978d97e65570967078f6deeddcdf985"
+    },
+    "results/runs/47501539093/extension-1-contact-H080-sync-return310-measured3584-1024-to-2048-source/output/failure_small.json": {
+      "bytes": 3717,
+      "sha256": "9e6d48efa5feea546583fc281ae2095051e7b8f6fa65aa46f0e3e74d3bfa3638"
+    }
+  }
+}

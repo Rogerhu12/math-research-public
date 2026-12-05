@@ -21,6 +21,7 @@ def main():
         ("archived_prior_boundary_replay_receipts_4f20805d.json", "q151-exact-git-boundary-replay-v1", "receipt.json"),
         ("archived_prior_cache_and_closed_point_diagnostics_4f20805d.json", "q151-exact-git-superseded-cache-and-accepted-progress-v1", "prior_case_diagnostic"),
         ("archived_completed_contact_details_with_retained_summaries_4f20805d.json", "q151-exact-git-completed-contact-details-v1", "completed_contact_detail"),
+        ("archived_retired_held_point_spectra_4f20805d.json", "q151-exact-git-retired-contact-spectra-v1", "retired_held_spectrum"),
         ("archived_prior_phase_summaries_4f20805d.json", "q151-exact-git-prior-measured-phase-summaries-v1", "path_summary.json"),
     )
     search_names = ("corrector_resume_cache_use.json", "material_increment_predictor.json",
@@ -64,6 +65,14 @@ def main():
     def verify(item, member):
         name = Path(item["path"])
         matches = name.name == member
+        if member == "retired_held_spectrum":
+            parts = name.parts
+            in_case = (len(parts) >= 6 and parts[:2] == ("results", "runs") and parts[2].isdigit()
+                       and parts[3].startswith("extension-1-contact-") and parts[4] == "output")
+            top_names = ("current_fixed_spectrum.json", "current_soft_spectrum.json", "finer_pad_spectrum.json")
+            matches = in_case and ((len(parts) == 6 and name.name in top_names)
+                                  or (len(parts) == 8 and parts[5] in ("branches", "fields")
+                                      and name.name == "spectrum.json"))
         if member == "completed_contact_detail":
             parts = name.parts
             at_output = (len(parts) >= 6 and parts[:2] == ("results", "runs") and parts[2].isdigit()
@@ -133,6 +142,7 @@ def main():
     restored_prior_diagnostics = 0
     restored_phase_summaries = 0
     restored_contact_details = 0
+    restored_held_spectra = 0
     sources = sorted(pending)
     if any(len(s) != 40 or any(c not in "0123456789abcdef" for c in s) for s in sources):
         raise ValueError("Invalid immutable source commit")
@@ -170,8 +180,10 @@ def main():
         restored_history_records += sum(member in ("restoration.json", "receipt.json") for _, member in items)
         restored_prior_diagnostics += sum(member in ("prior_case_diagnostic", "accepted_phase_search") for _, member in items)
         restored_phase_summaries += sum(member == "path_summary.json" for _, member in items)
+        restored_held_spectra += sum(member == "retired_held_spectrum" for _, member in items)
         restored_contact_details += sum(member == "completed_contact_detail" for _, member in items)
-    print(json.dumps(dict(restored_original_manifest_bodies=restored - restored_progress - restored_indexes - restored_summaries - restored_history_records - restored_prior_diagnostics - restored_phase_summaries - restored_contact_details,
+    print(json.dumps(dict(restored_original_manifest_bodies=restored - restored_progress - restored_indexes - restored_summaries - restored_history_records - restored_prior_diagnostics - restored_phase_summaries - restored_contact_details - restored_held_spectra,
+                          restored_retired_held_point_spectra=restored_held_spectra,
                           restored_completed_contact_details=restored_contact_details,
                           restored_prior_phase_summaries=restored_phase_summaries,
                           restored_prior_numerical_cache_and_accepted_point_records=restored_prior_diagnostics,

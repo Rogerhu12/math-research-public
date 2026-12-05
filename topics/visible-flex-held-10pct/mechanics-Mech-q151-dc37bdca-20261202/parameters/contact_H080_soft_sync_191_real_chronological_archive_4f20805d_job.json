@@ -1,0 +1,28 @@
+{
+  "name": "contact-H080-soft-sync-real-i12-from-measured-191-to-first-return",
+  "script": "contact_H040_fixed_free_H080_soft_sync_archived_first_return_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
+    "--registration-sha256",
+    "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H080_soft_sync_191_real_chronological_archive_4f20805d.json",
+    "--resume-sha256",
+    "e4119669bdcb96d0e6b2c3e7231a1a259142a1901c5848a2f2b8616adec4e250"
+  ]
+}
