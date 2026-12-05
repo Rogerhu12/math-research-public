@@ -1,4 +1,4 @@
-name: Corrected characteristic feet on the guarded endpoint field
+name: Exact nearby original cached field slope difference
 on:
   push:
     branches: [main]
@@ -8,16 +8,9 @@ on:
 permissions:
   contents: read
 jobs:
-  physical:
+  finite-comparison:
     runs-on: ubuntu-24.04
-    timeout-minutes: 180
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - modes: 2048
-            slabs: 4096
-            script: guarded-three-foot-defects
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -26,12 +19,11 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-frozen-waist-integer-fourier.mjs
-            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-negative-zero-residual.mjs
-            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-three-foot-defects.mjs
-      - name: Enclose the guarded lower endpoint on its reconstructed field
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-continuous-negative-zero-residual.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-cached-field-slope-difference.mjs
+      - name: Compare only the two cached-time slope prescriptions
         working-directory: topics/visible-flex-exact-nearby/notes
         run: |
           node --version
-          sha256sum 2026-12-05-a95a6ced-{frozen-waist-integer-fourier,guarded-negative-zero-residual}.mjs
-          sha256sum 2026-12-05-a95a6ced-guarded-three-foot-defects.mjs
-          node 2026-12-05-a95a6ced-${{ matrix.script }}.mjs ${{ matrix.modes }} ${{ matrix.slabs }}
+          sha256sum 2026-12-05-a95a6ced-{frozen-waist-integer-fourier,continuous-negative-zero-residual,cached-field-slope-difference}.mjs
+          node 2026-12-05-a95a6ced-cached-field-slope-difference.mjs
