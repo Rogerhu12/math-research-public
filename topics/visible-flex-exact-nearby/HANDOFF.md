@@ -10,9 +10,11 @@
 
 ## 本次实际同步与提交
 
-已部分克隆两库。公库根/题README首次实读 `92ca463d040f66ade579e66035405397ab3764d5`；以后每次成功pull/rebase实读并核差异为空的号：`c8315ab027bdf1d9b4d0d1615f8d3cfb1e99a45b`、`d134065776a91bf23b1fd76d06fe47544a0f6ffb`、`9fd9b2e1c333561e7dd301f2df1eb24e19cb8a2d`、`383729dd5309df3bd2e861086e327145c4b38ae5`、`1b5090cb90d2cbc157b9b4620a62f70f8c2a1491`、`b4fb31048f9cbab2aaa3f41090054dc15fb1bb54`。接手H与新GAPS已原生推成 `5a9593f9b31c23963a3b56eab89928e7a6a2725f`；两次非快进均立即rebase重推成功。
+已部分克隆两库。公库根/题README首次实读 `92ca463d040f66ade579e66035405397ab3764d5`；以后每次成功pull/rebase实读并核差异为空的号：`c8315ab027bdf1d9b4d0d1615f8d3cfb1e99a45b`、`d134065776a91bf23b1fd76d06fe47544a0f6ffb`、`9fd9b2e1c333561e7dd301f2df1eb24e19cb8a2d`、`383729dd5309df3bd2e861086e327145c4b38ae5`、`1b5090cb90d2cbc157b9b4620a62f70f8c2a1491`、`b4fb31048f9cbab2aaa3f41090054dc15fb1bb54`、`1195d884611c2e6730b5479541316a7aee28a589`。接手H与新GAPS已原生推成 `5a9593f9b31c23963a3b56eab89928e7a6a2725f`；两次非快进均立即rebase重推成功。
 
-私库根全文实读 `e365820fba4a031eb35c729a3511f74bef5005f8`，后续成功pull实读 `96c2c6c92f00efe259b1eea4a2cb382a25c60cd4`、`a98428af82dcce23dafd170ee49d9f6a81da0281`，根规则无变。**QUEUE远端已登记本会话进行中，提交 `179150e986a73acc6a56b5fbb5b49dd3d3820a5e`**，只改本课题行。17:52至18:06 UTC终端离线，恢复后的fetch成功但保留未跟踪文件遇ENOSPC，尚未成功执行新pull；18:21再offline。按根规8/17继续小文本提交和推导，并退避重试原生同步。18:28 API核公共两README blob仍分别为 `b9484a599d60e395cafa7258690df32bca330fc2` / `7e2b93d66ee7dc61b0962cd6f2545dceb01daf12`，私根 `f91824ac60d4bc6180e9920d249caacfde83f714`。这些读取不是pull。凭据未写文件。
+后续原生成功pull/rebase实读 `04f5b3aa41ffe5f505dd2b721f4832b155d4373c`，两README差异为空。
+
+私库根全文实读 `e365820fba4a031eb35c729a3511f74bef5005f8`，后续成功pull实读 `96c2c6c92f00efe259b1eea4a2cb382a25c60cd4`、`a98428af82dcce23dafd170ee49d9f6a81da0281`，根规则无变。**QUEUE远端已登记本会话进行中，提交 `179150e986a73acc6a56b5fbb5b49dd3d3820a5e`**，只改本课题行。17:52至18:06 UTC终端离线，恢复后的fetch成功但保留未跟踪文件遇ENOSPC，尚未成功执行新pull；18:21再offline；18:47原生恢复、保全重复未跟踪文本并成功pull上述1195d884，根/题README差异为空。按根规8/17继续小文本提交和推导，并退避重试原生同步。18:28 API核公共两README blob仍分别为 `b9484a599d60e395cafa7258690df32bca330fc2` / `7e2b93d66ee7dc61b0962cd6f2545dceb01daf12`，私根 `f91824ac60d4bc6180e9920d249caacfde83f714`。这些读取不是pull。凭据未写文件。
 
 ## 当前可直接使用的严格结果
 
@@ -39,4 +41,4 @@
 2. amplitude继续R424–426同一整盘的外侧变形领、补帽与开放固定握区；静态刚帽不能直接接非圆动rim，解析整核本身不能假设有固定开片。整盘内.16法球已付，跨补帽的点对需自己证明。
 3. global保留全局GAPS，跟踪同题/外部进展。已有真球壳径向有限开像及逐级degree引理；尚无无限次可负担的实际过零。保持方向能推出同一个验收对象。
 
-完整正文和源以[results.md](results.md)为索引；新源为2026-12-06-e68bc6c3前缀。原生恢复后先保存与远端重名未跟踪文本再pull；本地仅对象提交 `427cbf75570aa2f5925862c700d89c919ff70135` 的三份global诊断仍待cherry-pick/push，未冒称已远端。新证明立即保存推送，至少每小时尝试真实pull并核规则；未完成前持续工作。
+完整正文和源以[results.md](results.md)为索引；新源为2026-12-06-e68bc6c3前缀。原生恢复后先保存与远端重名未跟踪文本再pull；global原对象提交 `427cbf75570aa2f5925862c700d89c919ff70135` 的三份有限留出诊断和旋转必要条件已原样cherry-pick；只作数值诊断，不充完整匹配。新证明立即保存推送，至少每小时尝试真实pull并核规则；未完成前持续工作。
