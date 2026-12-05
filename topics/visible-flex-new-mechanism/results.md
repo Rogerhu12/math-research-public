@@ -1,5 +1,9 @@
 # results：最近结论与完整历史索引
 
+- [R939：坐标误差盒＋reach的真切面夹角证](results/R939-certified-vertex-boxes-and-the-required-reach-control-inscribed-face-angles-without-physical-normal-data.md)：精确六带polygon和独立平衡stencil，不用真N；局部几何界不能代全局degree或真实点盒。
+- [475546另四真实材料层](notes/2026-12-05-47554611944-four-additional-complete-spectrum-directions-give-real-material-improvements-on-every-independent-layout.md)：同475469物像/475273初g，四次α1全部四网下降，完整family七非零槽与36场并集。
+- [475558两个新时间正系数候选](notes/2026-12-05-47555842615-two-new-positive-time-interpolants-improve-the-remaining-real-material-frames-without-using-failed-solver-vectors.md)：不用AlmostSolved向量、0新solver；两个α1四网全降，完整九非零槽保同初，当前九时四网最大谱误1.192609。
+
 - [R939：完整乘积锥子集＋dual零扩展的严格有限证明](results/R939-an-exact-active-product-cone-solve-with-zero-extended-duals-certifies-the-unchanged-full-material-problem.md)：不需Slater；明确原全primal/dual条件及有限残差价，不把浮点门升级全域等距。
 - [R939：任意近等距圆周注册接近单相＋显式真短领能量](results/R939-a-near-isometric-circle-registration-is-uniformly-close-to-a-phase-with-an-explicit-true-collar-energy-error.md)：紧相位误π(k−1)/(k+1)；限定保持对应材圈，P1另付。
 - [475485九真时完整谱材料](notes/2026-12-05-47548559876-nine-actual-times-with-the-complete-material-spectrum-and-one-gated-real-layer.md)：9模型仅1原门过且真四网下降，完整130成员；剩八数值失败不冒几何排除。
