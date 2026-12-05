@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1180（已证明）**　[原十七处临界覆盖上的主投影对数原函数](results/R1180-the-original-charge-prime-logarithmic-primitive.md)。原单位模型主投影的全部18倍权系数，除已知base289 digit预算外再得完整v₁₇(m)增益。真实17挠theta提升、对称刚化、μ18单重有限来源共同使全轴残数消去；在角商仿射直线上积分，再回到原系数格。
+
 - **R1179（已证明）**　[原系数比在固定二进制同余窗的解析插值](results/R1179-analytic-interpolation-of-the-original-binary-ratio.md)。在某固定2^a窗口，原h_m(S)=A(m)h_m(H3)，A为收敛2进解析函数且A(0)=0，故v₂(S/H3)≥v₂(m)−C。原临界覆盖上的有界逆在同一Gauss半径成立；Q8全八点fiber的真实共同二维因子只留一维残数。配套primitive还给全部原系数的digit加v₂(m)下界。
 
 - **R1178（已证明）**　[四个原混合中心值、固定非零轴修正及全部深度的对数阶](results/R1178-four-mixed-central-values-and-the-fixed-axis-correction.md)。四个真实权六中心值的固定组合精确读取原导数前四位；原部分轴对数在所有深度满足带固定有理数 C₁₃₇ 的递推，v₁₀₁(C₁₃₇)=−4。原导数若零，则每深度恰出现4j阶；非零时阶数最终恒定。真实球面平均会恢复全部轴，不能把该4j误作古典形式的斜率。
