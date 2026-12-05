@@ -177,3 +177,21 @@ Bachmann 的 2026-11-27 两条分别无限性由作者仓库的终定理及 CI �
 [R38](results/R38-transport-of-both-cls-digits-at-the-missing-resonant-coefficient.md) 确定 R36 缺失的 $k=p-1$ 共振系数 $b_m$ 有一阶极。它沿实际提升把二阶矩的首位转至三阶矩，两项的真整 $2\times2$ 传输矩阵可逆。规范奇异平移 $b_m$ 后只取带原权标量一般会多出 $(5/3)\pi Q_3$；平移 $7b_m/2$ 才在模 $\pi^2$ 保持原权两位的零集，倍率模 $\pi$ 为 $-13$。因此共振项本身非零或传输矩阵可逆，均与完整的原两位同时为零相容。同期 #85 [R17](../Astra-ShaPair-053b0974-20261205/results/R17-full-precision-polylogarithmic-source-generators.md) 用用户指定的 Dirichlet GRH 输入将每个大分裂研究素数的真输入源共同度高缩小至 $O((\log p)^5)$，全窗口至 $O((\log X)^6)$；轨道算子及整条迹仍随 $p$。该会 [R18](../Astra-ShaPair-053b0974-20261205/results/R18-fixed-gaussian-definite-form-and-original-first-toric-residue.md) 把 $219$ 的原一次检测精确放在固定定四元数模形式的高斯整值一阶矩上。若原主部无限，则每个适合的辅助深度 $p^a$ 的一阶矩都被 $p^{\lceil a/2\rceil}$ 整除。仍未得到一处违反这个界的真一阶矩。其 [Mahler 角落比较](../Astra-ShaPair-053b0974-20261205/notes/same-minor-ordinary-cylinders-and-fixed-augmentation-corner.md) 也已在同一原非零 minor 的精度一上识别七个角落项；升高深度精确地重复那七个评估，其实际各行作为有理函数均非零。
 
 私库 q-BSD R4960 的同一真有理列对每条原 CM 曲线均可构造。对每个固定的好分裂 $p$，最终 $v_p(Q_{m,d})=\operatorname{ord}_{T=0}L_p(E_d,T)$，归一化单位置于 $1+p^{m-C_{d,p}}\mathcal O_p$。逐素稳定层及真分母的大小均保留在原命题中，未得跨 $p$ 的零阶上界。母题 [R1145](../../rank2-sha-infinitely-many-p/results/R1145-the-original-first-primitive-has-denominator-growth-36-over-35.md) 给 $y^2=x^3+17$ 的原首次积分前 $L$ 个系数的共同分母 $\log d_L=(36/35)L+o(L)$，以及[固定域窗口迹](../../rank2-sha-infinitely-many-p/notes/2026-12-05-a-fixed-field-hecke-trace-for-the-original-fourth-digit.md)对原第四位的比较。整段分母结论不估指定单个读数或 minor 的研究素数赋值。[q-BSD R4960](https://github.com/Rogerhu12/math-research/blob/06382306064fc69b6ed0aff16f806de3ff280a7f/topics/q-bsd/results/R4960-one-rational-sequence-detects-all-cm-split-cyclotomic-orders.md)
+
+## 共同的两个普通 Mellin 采样
+
+固定充分大的好分裂素数 $p$ 和同一个 Teichmüller 嵌入。用 #85 R6 的同一 $\Omega,T,\omega$ 取 $A_{j,d}=M_{j,d}/\Omega^j$，令
+$$
+ \Delta_p=A_{3,137}A_{5,219}-A_{5,137}A_{3,219}.
+$$
+这里两列的 $\Omega$ 次幂为共同局部单位。令 $I_{r,d}=\int_{\mathbf Z_p^\times}(\log_p x)^r\,d\mu_d$，令 $m=p-1$。原秩二给 $I_{0,d}=I_{1,d}=0$，而 $I_{r,d}\in p^r\mathcal O$。由 $M_{j,d}=\sum_{r\ge2} j^rI_{r,d}/r!$ 可分别记录三个量词。
+
+- 无条件时两列的首项都在 $p^2$ 上，并同属 $j^2I_{2,d}/2$ 这一行的倍数模 $p^3$。故 $v_\pi(\Delta_p)\ge5$。
+- 若两曲线的原 CLS 四阶整除测试在此 $p$ 同时失败，则 $\tfrac{m^2}{2}I_{2,d}+\tfrac{m^3}{6}I_{3,d}\equiv0\bmod p^4$。这给 $I_{2,d}\equiv-mI_{3,d}/3\bmod p^4$；每个 $M_{j,d}$ 模 $p^4$ 都等于 $j^2(j-m)I_{3,d}/6$，故两列均在 $p^3$ 中且首项成比例，$v_\pi(\Delta_p)\ge7$。
+- 若两条曲线的原通常 $p$ 主部实际都无限，则 CLS 原中心零阶至少四，给每条曲线的 $I_{0,d},\ldots,I_{3,d}$ 精确为零。于是 $M_{j,d}\equiv j^4I_{4,d}/24\bmod p^5$，$v_\pi(\Delta_p)\ge9$。单个原 CLS 测试的四阶整除不提供这些逐个为零的对数矩。
+
+上述下界都在选定的同一个原中心分支。对两个固定导数阶 $3,5$，Euler 积的复大小比较能区分两条真行，其余 $\omega\mapsto\omega^k$ 嵌入却会把被积函数变成 $\langle x\rangle^j\omega(\bar x)^{(1-k)j}$。原通常余秩没有同时给这些分支相同的局部下界。若能对无穷多个这样的 $p$ 证明所选位置 $v_\pi(\Delta_p)<9$，即足以达到第一目标；只证明 $\Delta_p$ 在特征零所有共轭非零或其大小为 $p^4$ 的量级，不能给上述横向上界。惰 $p$ 的旧双列结果处理的是固定导子八百和增长中心权，依靠固定高斯相位。 [#85 R6](../Astra-ShaPair-053b0974-20261205/results/R6-first-division-moment-formula.md) · [#84 R24](../Astra-ShaPair-93e06dda-20261205/results/R24-uniform-complex-sizes-and-degree-of-the-original-centered-trace.md) · [#52 R28](../Astra-ShaPair-94578025-20261204/results/R28-all-true-central-two-column-minors-and-bounded-cancellation.md)
+
+同期 #84 R25 将 R36 的完整第一位写成固定旧点上的一个共同椭圆多项式 $K_p=(y/x)P_p(x^2)$ 的有符号和，$\deg P_p=3(p-1)/4$；已知首项与整多项式，尚无相关标记和的非零定理。#85 R18 补篇在同一选定辅助高斯素点 $\pi\mid Q$，将原 $219$ 一阶环面留数精确识别为归一四平方表示给出的真高斯乘积 $V_Q$ 的离散对数。其范数一商的同位对数为 $2z\,m_{1,n}(H_Q)$；在原通常主部无限的假设下，$V_Q\bmod\pi$ 是 $p^{\lceil a/2\rceil}$ 次幂，实际 $V_Q$ 的相反阶下界仍未知。 [#84 R25](../Astra-ShaPair-93e06dda-20261205/results/R25-single-explicit-elliptic-polynomial-for-the-original-ordinary-digit.md) · [#85 R18 四平方补篇](../Astra-ShaPair-053b0974-20261205/results/R18-supplement-the-same-first-residue-as-a-four-square-product.md)
+
+同题 4f8 R2 对超奇 $p$ 的通常 Kummer 模证明了未分歧全层自由，旧支撑只需在第一层分裂。其真矩下界保留固定研究 $p$ 已有有限通常主部的前提。母题 $y^2=x^3+17$ 的窗口四位角迹去掉 CRT 权，仅在固定支点求值，稀疏系数指标仍为 $(p-1)/6$；相应原分支常数前缀的共同分母满足 $\log\operatorname{den}(c_0,\ldots,c_L)=(71/35)L+o(L)$。这些结果尚未给出本题的同位上界。[4f8 R2](../Astra-ShaPair-4f8b61c2-20261205/results/R2-supersingular-unramified-usual-kummer-line.md) · [母题窗口角迹](../../rank2-sha-infinitely-many-p/notes/2026-12-05-crt-free-connected-angular-four-digits.md) · [母题 R1146](../../rank2-sha-infinitely-many-p/results/R1146-the-original-branch-constant-vector-has-denominator-growth-71-over-35.md)
