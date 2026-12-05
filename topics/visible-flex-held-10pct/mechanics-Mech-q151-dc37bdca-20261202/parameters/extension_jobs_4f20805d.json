@@ -1,23 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 175: create storage headroom by reversible exact-Git archival of owned run manifests; start H040 fixed/free, H040 compliant/free and H020 fixed/synchronous histories at natural A through the full first return. Publish measured H040 fine-pad return105 and actual rules refresh.",
+  "purpose": "Extension 176: complete the requested matrix of 16 hand conditions by starting the remaining four real first-return paths from their own natural A; retain the measured return105 material-family comparison.",
   "jobs": [
     {
-      "name": "archive-old-owned-run-manifest-bodies",
-      "script": "archive_old_owned_run_manifests_4f20805d.py",
-      "args": [
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "contact-H040-fixed-free-natural-A-phase633-fine-pads-out360-return0",
-      "script": "contact_H040_lower_free_histories_from_A_4f20805d.py",
+      "name": "contact-H020-compliant-free-from-A-phase635-out360-return0",
+      "script": "contact_H020_free_H080_fixed_sync_natural_histories_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H040_fixed_free_own_first_return_4f20805d.json",
+        "{task}/parameters/contact_H020_compliant_free_27phase_own_first_return_4f20805d.json",
         "--registration-sha256",
-        "2f2e39e52e968c85ba9a0b894c9959c499f57bbf50ebabdfa41022c9c35be2c0",
+        "b94aa9dbfc41fe23748b7e8a32bfa814f627a81dbb6d101bff2e04d9cc648d51",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -35,13 +27,13 @@
       ]
     },
     {
-      "name": "contact-H040-compliant-free-natural-A-phase635-fine-pads-out360-return0",
-      "script": "contact_H040_lower_free_histories_from_A_4f20805d.py",
+      "name": "contact-H020-fixed-free-from-A-phase633-out360-return0",
+      "script": "contact_H020_free_H080_fixed_sync_natural_histories_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H040_compliant_free_own_first_return_4f20805d.json",
+        "{task}/parameters/contact_H020_fixed_free_27phase_own_first_return_4f20805d.json",
         "--registration-sha256",
-        "7eab665d382e376a7c27f80c3b5fbaab53eb7a9b63c53a85cbb637be70bab72e",
+        "6ffcb8c01643dbd29eae7c0a5f1dd02bc2dd27c3715960172257483909cb8395",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -59,13 +51,37 @@
       ]
     },
     {
-      "name": "contact-H020-fixed-sync-632-own-source-natural-A-full-first-return",
+      "name": "contact-H080-fixed-sync-from-A-phase632-out360-return0",
+      "script": "contact_H020_free_H080_fixed_sync_natural_histories_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H080_fixed_sync_27phase_own_first_return_4f20805d.json",
+        "--registration-sha256",
+        "667f3182d7040f37fd9d30531ec90f7f6ea4687f4d143278c320c1382c2e8f23",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "contact-H040-soft-sync-634-own-source-natural-A-full-first-return",
       "script": "contact_synchronous_budget_frames_to_actual_natural_A_cycles_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H020_fixed_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
+        "{task}/parameters/contact_H040_soft_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
         "--registration-sha256",
-        "aaee482ef195f088456030b246ff502fb77de4164729d3bbb916ed9d8569d69e",
+        "8d64281a2c1da5a129ab0836a302bea916b4b6e9fea2979b4d52ce6cebf4730f",
         "--cache",
         "{cache}",
         "--grid-dir",
