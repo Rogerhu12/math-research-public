@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [Two moving disks and belts on one exact metric with uniform tubes](results/R939-the-two-continuously-moving-polar-disks-carry-one-exact-metric-through-a-positive-taper-and-a-finite-ruled-belt-with-whole-hard-piece-tubes.md) A single explicit positive taper, a .20 ruled extension, full hard-piece .30 strips, and a two-pole displacement of .95 reduce the problem to one free annulus on either side.
+
 - **已证明** [空间局部线性形变精确修复三个度量分量](./results/R939-a-local-spatial-affine-change-installs-all-three-metric-coefficients-with-an-explicit-whole-surface-tube-budget.md)，已给全表面两序法球的有限幅预算及中心周围的误差界。
 - **数值** [完整两极球面上的一个共同张量](./notes/2026-12-05-47484035094-one-general-tensor-improves-the-two-pole-reference-while-the-first-coupled-mobius-and-dilation-step-is-rejected.md)，十七帧误差 $.41659/.45041$，同一膨缩与六参数角图方向四幅全拒。
 - [The solid equatorial plane and two macroscopic endpoints](results/R939-the-solid-equatorial-plane-excludes-the-inverted-compact-pole-and-bounds-a-new-whole-macroscopic-first-frame.md) The inverted compact pole is strictly excluded. Two new full endpoint maps have the required displacement; their three measured joins fail thickness and common strain.
