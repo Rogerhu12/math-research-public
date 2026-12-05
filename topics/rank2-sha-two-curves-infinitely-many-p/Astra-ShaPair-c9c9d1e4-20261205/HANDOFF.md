@@ -47,7 +47,7 @@ Frei–Tinková已刊Mathematika（2026-11-26，DOI10.1112/mtk.70142），R12/14
 
 - R42 63e91ff5：整算子U_p²(8a_pD^(p−3)−5D^(2p−4))的原值模p²，与D^(p−1)f_d(O)/p²相差同一单位；四矩的二/三次系数同为6，保原两位完整判据。作用前的全好开集整性已付，仍需无穷p非零。
 
-- R43：惰p上四个真高坐标a=3/7/11/15以整插值恢复原h_p modp⁴；同一四行的两曲det经固定h₃归一为非零有理数，基线v≥5、双坏v≥7。全窗口坐标整性、高anchor单位和Euler正性主指数均付；每p非零不供统一上界。
+- R43 392ed0a8：惰p上四个真高坐标a=3/7/11/15以整插值恢复原h_p modp⁴；同一四行的两曲det经固定h₃归一为非零有理数，基线v≥5、双坏v≥7。全窗口坐标整性、高anchor单位和Euler正性主指数均付；每p非零不供统一上界。
 
 ## 正在推进
 
@@ -55,11 +55,13 @@ Frei–Tinková已刊Mathematika（2026-11-26，DOI10.1112/mtk.70142），R12/14
 
 R39真两χ行列式已有原处5/7/9阶阈值，尚缺横向上界；#85 R20 415fb773已证明其实际值域增长，不重做。R40固定四次角色给完整和的浅赋值，实际分支仍增长。R41已完成原K_p全部Bell/端项消元；notes已证两真实a_(d,4h+1)全体严格交替号及显式完整标量下界，但正性不排模p整除。继续其两真实有理系数序列的水平非零、固定Witt/椭圆对数补偿及原Cq全群迹。惰性旧137 R1082、219 4ec5 R3已给更强usual残余界，不重做私新稿较弱桥。
 
-同行#84 R25 5ea0f80a、#85 R19 f677b591已给首位共同K_p及固定旧支撑读数；#85 R22 06c9a218给固定四元germ对角，未证非零。GAPS 66219fb5含最新文献和量词审计；既有Bost/p-curvature、Gaussian逆级数分母和原高度障碍不重走。私q-bsd R4948的λ≤2或两λ和≤5仍缺横向上界。
+同行#84 R25 5ea0f80a、#85 R19 f677b591已给首位共同K_p及固定旧支撑读数；#85 R22 06c9a218给固定四元germ对角，未证非零。GAPS c06b428b含最新文献和量词审计；既有Bost/p-curvature、Gaussian逆级数分母和原高度障碍不重走。私q-bsd R4948的λ≤2或两λ和≤5仍缺横向上界。
+
+BFKS已刊Th1/4加R35五候选构造已给同一个polylog小b同时生成tame及principal units；原usual∞时单位measure可整除(1−[b])⁴，见c06b428b的simultaneous-generator笔记。固定b及全det分母仍缺。
 
 ## 同步、规则、环境
 
-2026-12-05：公库最近实际pull于03:06:27 UTC，d056608422efc6d306f541f231ad0740b0b7f2cc；私库03:06:50 UTC，7ce59991be6820a9dc6cdd9f68f82ad2c4d2ee8d。规则blob均未变：公根b9484a599d60e395cafa7258690df32bca330fc2、题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。每次pull查差异，至少每小时一次；失败/API读点不算pull，QUEUE原条目正确。
+2026-12-05：公库最近实际pull于03:31:55 UTC，f27bd8c12f99b3d18b1175ea369d99b57a8e549d；私库03:32:00 UTC，51c34dabd477da4f9e9ff79c48dafa526befc47f。规则blob均未变：公根b9484a599d60e395cafa7258690df32bca330fc2、题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。每次pull查差异，至少每小时一次；失败/API读点不算pull，QUEUE原条目正确。
 
-native间歇失效或磁盘满时按根8/17用最新main API CAS顺推本会小文本，不用force；实际pull失败/API读点不算pull。03:05环境恢复后重建/tmp本会tree:0、depth50两库，03:06实际pull均成功，三README未变。凭据仅命令行环境，H<10KB、其他MD<100KB。
-R35/R36/R38在#85已通告；R38评论7429340375，R37在#86评论7429147532。R40为8f5512a1、#86评论7430328648。R42 native本地aedbf83b首次push非快进，立即pull --rebase超时（仅fetch到c5590459，不记成功pull）；按根8/17改fresh-head CAS。R41及符号notes已推；02:57/02:59/03:05/03:17合并issue通告遇secondary限流，退避待补，数学继续；03:17再次offline，R43按根8/17用API保存。每个结论单独推送并通知对应issue。
+native失效时按根8/17用fresh-head API CAS顺推本会小文本，不用force；失败/API读点不算pull。03:31恢复后两库新tree:0 depth50部分clone/pull均成功，三README未变。凭据仅命令行环境，H<10KB、其他MD<100KB。
+R41及符号notes、R42、R43均已推并核远端；02:57/02:59/03:05/03:17 issue通告遇secondary限流，保存合并稿，退避至03:38再试。R42本地aedbf83b及03:35本地462d76a4 push非快进后均立即pull --rebase超时，不记成功pull。simultaneous-generator证明由global c06b428b先保存，root另一重复版本不推；03:37仅CAS补同步记录。每个结论推送并通知issue，数学持续。

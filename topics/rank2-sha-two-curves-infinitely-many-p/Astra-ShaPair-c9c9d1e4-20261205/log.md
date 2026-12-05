@@ -148,3 +148,14 @@ U_p=(D^p−a_pD)/p!在全好开集上整。实际四矩组合−5M4+18tM3−21t�
 高anchor h_((a+1)p−1)的单位也在完整最小除子验证：Cartier固定a项为一个绝对收敛的原混合Hecke值，全旧符号和dyadic因子均保留。四个工作高项本身同样单位，但其精确差保留原两位；单位本身不完成usual目标。
 
 R42已按fresh-head CAS推63e91ff5c89dce6cbe67ff24488e588cea0871d4，远端blobd3a0cdb4290f53dedc85a99c90223a4d4c186fc1逐字核。native aedbf83b首次push非快进后立即pull --rebase超时，仅fetch至c5590459，未记成功pull。03:17合并sign-note/R42评论仍secondary403，保存完整草稿，下一次至少03:38重试。环境再次offline，数学/API读继续；R43使用根8/17允许的小文本CAS。J_L带(4k+1)^−4的真实矩阵会破普通低秩，正在核完整预算，尚不作成功输入。
+
+
+## 03:37 UTC：两库同步与共同生成元的前件核对
+
+03:31:55公库实际pull f27bd8c12f99b3d18b1175ea369d99b57a8e549d；03:32:00私库实际pull 51c34dabd477da4f9e9ff79c48dafa526befc47f。重建/tmp本会0333两个tree:0 depth50部分clone；公根/题/私根README blob均未变。
+
+root亲读BFKS作者PDF Th1/4与R35全文，复核global五候选构造：tame生成b0≤41，m至多4个大素因子；若b0 Wieferich，a b0^j (0≤j≤4)既避四个tame坏类又保q_p(a)≠0。Th4给定量polylog同一b；原各自trivial-branch T⁴使共同(1−[b])⁴在单位measure全tame分量整可除。非单位annuli、固定b均未偷入。全局固定逆的Φ_n(b)大素质量在det上重复反对角长度，未约分可达L³，未证明actual numerator抵消。
+
+完整正文已由global c06b428b7a81b628a5937cf33623bbb5e43ec7ef先存notes/a-simultaneous-tame-and-principal-generator-and-the-rational-difference-budget.md，root逐字核。root本地另一同题正文462d76a4首次push非快进即pull --rebase，42秒超时；重复正文不另发布，仅按根8/17 CAS补H/log同步。03:37运行态重置后回读远端确认此前metadata操作未发生，才重试。
+
+亲读Bachmann frozen Main1.lean/README：base2无限性只对总素集，各分别无限不是共同子列。aux的α=−1+2i双基点式已命中旧421 R14 679112b9，不登记新几何。toric把R43高坐标的中心与参考之差算至p⁴，有限Li₂/Li₃项合回原中心时抵消，剩完整elliptic inverse-log B；没有从参考单位推出原非零。
