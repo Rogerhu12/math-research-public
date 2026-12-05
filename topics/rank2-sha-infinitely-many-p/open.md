@@ -189,3 +189,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1173 后的原门
 
 [原四次谐 toric 测度、固定权十标定与单侧 Katz 完整平方](results/R1173-the-original-fourth-harmonic-toric-measure-and-one-sided-katz-square.md) 已登记。原门仍需无穷多个不同 p 满足真实 conductor-one 四次整数 X₁(ω⁻²) 的具名赋值恰一，或直接原 M′ 非零。对侧整个单位分支、任意深野角色与其 Galois 轨的非零均不是原 rank-two 主支的中央非零。
+
+
+## R1174 后的原门
+
+[两个惰性辅助素数的真实 CM Heegner 下降及指定通常 Sha 判据](results/R1174-two-inert-primes-and-the-prescribed-cm-heegner-descent.md) 已登记。须对无穷多个不同 p 选中原生 χ̄p 与指定 CM 槽，等价地证明 R1172 的实际 Miller 范数非 p 次幂。邻系数域至少半数素位的好性质不推出原标记 λ₁ 的好性质。

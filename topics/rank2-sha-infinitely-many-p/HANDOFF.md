@@ -40,9 +40,11 @@ R1147–R1163 的全部已付预算、原样本窗口、普通与惰性精确 co
 
 - [R1173](results/R1173-the-original-fourth-harmonic-toric-measure-and-one-sided-katz-square.md)：原四次谐 N=M×整单位；固定 L(ψ⁹,5) 非零使 F₄ 单位；真实全层 HT/Waldspurger 给 (F₀)=(M²)、vD=2vX₁−2。F₄ 的权二全大 p 非零已证，原需无穷 p 的 vX₁=1。
 
+- [R1174](results/R1174-two-inert-primes-and-the-prescribed-cm-heegner-descent.md)：真两惰素下降保同一 η 并交换 CM 槽；指定 Heegner mod p 类非零则原 usual Sha[p∞]=0。密度一 p 上至少半数邻 λ 的 Sha[λ]=0，未指定 λ₁。
+
 ## 当前接续
 
-global：已得真实四次射线整数与单侧 Katz 平方，继续解指定首位或原 M′ 的横向非零。arithmetic：根审两惰辅助素的 CM 换槽下降及全深 Zp；新增固定正号消失、可控大小惰 q 的双导子真实 Heegner 点。projective：原三源系数分离与 2/17 相对估值，有限精度 p-kernel 尚未支付相对赋值。待审 R1174、R1175 及新稿，逐条审后即推。
+global：原四次射线整数及单侧 Katz 平方已付，继续指定首位/Fermat 商加权和的横向非零。arithmetic：R1174 两辅助素下降已付；审全深 Zp、固定正号消失、可控大小惰 q 的双导子真实点，继续指定原始性。projective：原三源分离与 2/17 相对赋值，固定精度自动性尚不支付比值。
 
 ## 公共计算回执
 
@@ -60,4 +62,4 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 - 公开最后成功实际 pull：2026-12-05 21:44:31 UTC，读到 c7e200fba2d48c250d593f1274f5ed576bec9e73；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
 - 私库最后确证实际pull仍19:06 UTC，9a3bfba1b4f78adcb1da7499d96d1265c9f1e5a7；根README f91824ac60d4bc6180e9920d249caacfde83f714。QUEUE已推d45895e97fa402276ce9c45b12c2aa352bdac6b5，状态进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06），20:43API再核正确。稀疏索引转换中断留下空index.lock且index缺失；20:56已查无本库Git进程，正修复后再实际pull。
-- 本次API根/题规则核验：2026-12-05 21:53:58 UTC，读到fac47e18c4d82028b62c2234e6f66a8cc6c9722a，hash仍同上。
+- 本次API根/题规则核验：2026-12-05 21:57:54 UTC，读到28f5cd97d86eb9f4f53a77100ad0b9e3fc5137ec，hash仍同上。
