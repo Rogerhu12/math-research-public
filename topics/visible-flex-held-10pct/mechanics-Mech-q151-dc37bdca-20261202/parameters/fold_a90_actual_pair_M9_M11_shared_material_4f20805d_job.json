@@ -1,0 +1,18 @@
+{
+  "name": "a90-h00218-M9-M11-linked-well-and-saddle-actual-material-sections",
+  "script": "fold_a90_actual_pair_M9_M11_shared_material_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a90_actual_pair_M9_M11_shared_material_4f20805d.json",
+    "--request-sha",
+    "c619946e4c2c6e090c669f9c155ff1b0c991c75b49932726f2baa7a110ed1229",
+    "--minutes",
+    "185"
+  ]
+}
