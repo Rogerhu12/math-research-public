@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r939_transfer_the_eleven_layout_spindle_to_complete_meridian_speed_fields_and_test_the_real_transverse_metric.py",
-  "source_git_blob": "7e7f98de07f7d909d8ea537c26a3a67dd582b531",
+  "source_git_blob": "f0d61e85735c46065189d293e3895c3b48f5409b",
   "dependency_blobs": {
     "scripts/r939_close_the_radial_speeds_and_transverse_projections_of_the_full_spindle_using_a_periodic_three_vector_endpoint_equation.py": "8f823863f892552abc2fe9b17e2d5479ffa53dd4",
     "scripts/r939_recover_ten_complete_spindle_worlds_and_test_integrable_polar_projections_with_the_actual_curvature_and_normal_balls.py": "5b287b5cb50dad72463f49842114dc0b5fe7479e",
