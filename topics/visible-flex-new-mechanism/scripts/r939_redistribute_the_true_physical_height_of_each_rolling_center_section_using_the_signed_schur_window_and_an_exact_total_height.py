@@ -3,7 +3,7 @@ import numpy as np
 from scipy import sparse
 from scipy.interpolate import BSpline
 from scipy.optimize import linprog
-from scipy.spatial import cKDTree
+from fractions import Fraction
 import r939_repair_the_one_sided_center_curvature_with_positive_section_sums_and_two_independent_displacements_of_actual_section_centers as previous
 op=previous.donor.op
 
@@ -16,6 +16,16 @@ class Height:
         self.mass=(knots[6:]-knots[:-6])/6.;self.c=np.ones(self.n)
         self.spline_t=knots;self.bounds=np.tile([.54,2.65],(self.n,1))
         self.bounds[:6]=1.;self.bounds[-6:]=1.
+    def close_mass(self,c):
+        q=list(map(Fraction.from_float,map(float,c)))
+        t=list(map(Fraction.from_float,map(float,self.spline_t)))
+        mass=[(t[i+6]-t[i])/6 for i in range(self.n)]
+        i=max(range(6,self.n-6),key=lambda j:float(mass[j])*min(c[j]-.54,2.65-c[j]))
+        q[i]=1-sum(mass[j]*(q[j]-1) for j in range(self.n) if j!=i)/mass[i]
+        if not Fraction(53,100)<q[i]<Fraction(266,100):raise ArithmeticError('Positive clock correction exceeds its physical interval')
+        c=c.copy();c[i]=float(q[i]);self.exact_pivot=(i,str(q[i].numerator),str(q[i].denominator))
+        return c
+
     def tables(self,z):
         x=np.clip((z-self.zl)/self.L,0.,1.)
         return self.basis(x),self.basis(x,nu=1)/self.L,self.integral(x)*self.L
@@ -109,7 +119,7 @@ class Height:
                 loss=max(-a['curvature'],-b['curvature'])+.17*(-a['curvature']-b['curvature'])
                 if best is None or loss<best[0]-3e-9:best=(loss,f,v.copy())
                 results.append([f,a['curvature'],b['curvature']])
-            self.c=best[2]
+            self.c=self.close_mass(best[2])
             _,__,ev=self.evaluate(broad,self.c)
             order=np.argsort(ev);points=[]
             for i in order:
