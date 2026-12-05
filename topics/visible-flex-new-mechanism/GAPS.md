@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[初体与初速度的实际联立试验](notes/2026-12-05-47530381381-a-new-separating-velocity-changes-the-early-spindle-motion-while-the-actual-initial-shape-remains-fixed.md)只取一个速度方向，初体全幅未获准，所以真实初体及 $I_0$ 仍是之前同一对象。真实初应变速率峰 .15542→.13204、RMS .01441→.01527；三独网初速峰 .13242–.13641。修改后的前时段保持双帽同一真球度量与终极距 7.30，但较晚原场仍使全时误差 .221–.222、两序球穿入。下一采取最坏方向的完整矩阵约束。
+
 [仅指定极距的真双帽运动](notes/2026-12-05-47529311571-two-free-spindle-caps-reach-the-prescribed-pole-separation-while-the-complete-initial-metric-and-rolling-balls-still-fail.md)已达到末极距 7.30，沿用严格初径给同末材料幅 >2.377、像距 >.07177。真正初态 $I_0$ 固定，8个硬速度与924个内部空间系数的离散消元把单位分离速率残差 RMS 从 .020166 降到 .010816。八站四十个新空间步的四个全标最大应变为 .22115–.22191，最大主曲率为 1.4957–1.7991，所有网仍出现法球穿入。两极姿态的自由度已用，下一输入要同时改变真实初形及其诱导参考，另行记录。此前[失败回执](notes/2026-12-05-47528844342-the-superunit-spindle-needs-the-real-branch-of-the-incomplete-elliptic-integral-before-the-polar-response-solve.md)停在超单位各向异性积分，没有已完成的速度消元。另有[任意刚体网络上的窄环供体定量界](results/R939-disjoint-narrow-planar-cuff-donors-in-arbitrary-rigid-networks-have-uniformly-small-total-motion-at-fixed-reach.md)，涵盖任意连通类型与端点真实近邻半径。
 
 [真实初帧度量与原全时极帽轨道](notes/2026-12-05-47527698643-continuing-the-actual-initial-spindle-metric-through-the-prescribed-cap-motion-misses-the-full-time-strain-and-ball-budgets.md)在47527698643从 $I_0$ 的严格初值实走25站，47个实空间校正。另三组23/26/28时的最大误差 .229948/.230376/.230525、曲率1.4510–1.4585、两序球仍穿，不能用短时段代替终相。非刚外条速度除刚体后约3.187、有限内场拟合残均方根 .05430，其中外条包含过渡；真正解析帽单独等距。下个输入释放相对帽姿和两帽形参，终两极距直接约束。
