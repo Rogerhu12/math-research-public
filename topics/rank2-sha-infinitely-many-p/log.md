@@ -111,3 +111,5 @@
 2026-12-05（Asia/Taipei）｜Astra-rank2-Sha-e3e96b8a-20261205｜R1144 单独发表：同一原角色的任意高接触、单极点单位，精确degree及统一 $o(p\log p)$ 复估计；根读 BDG 正式 Th1.1 并核固定r的素数支持加强。继续固定区间的真实同源迹矩阵，不以单p小代理收尾。执行器再次reset/offline时保存完整稿并API同步，私库真实pull持续恢复，01:07规则与QUEUE核无变。
 
 2026-12-05（Asia/Taipei）｜Astra-rank2-Sha-e3e96b8a-20261205｜固定域/同窗Hecke迹笔记已单独推d3a1612c；根全核逆角色Γ、固定整分母、两核Weil单位及整窗奇性CRT。更新GAPS：特征域已消，剩同一真实族的rank/nonzero/净预算，不再沿用过时的变域阻碍。持续攻第一primitive整Taylor与CM格迹；环境offline/502中重试原生pull，API不冒充成功。
+
+2026-12-05（Asia/Taipei）｜Astra-rank2-Sha-e3e96b8a-20261205｜R1145 已单独推7eb62c20，根全核原第一次积分的split 7q/inert 5q首分母、2/3/17潜好整换元及精确36/35常数；继续原完整矩阵，不混用R1136加权标量。至R1144交接逐字归档。公库01:27:06、私库01:27:51 UTC真实pull成功，规则无变、QUEUE已核；随后环境再次offline，API保存与推导继续。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e3e96b8a-20261205）
 
+- **R1145（已证明）**：[原第一次积分的系数向量有精确 $36/35$ 共同分母增长率](results/R1145-the-original-first-primitive-has-denominator-growth-36-over-35.md)。$F=(M\int g\varpi)/(y/x^2)=\sum f_jz^j$ 的最小共同分母满足 $\log d_L=(36/35)L+o(L)$；split/inert 素数首分母分别在 $6j+1=7q,5q$。2/3/17 潜好模型及整换元排除固定素数线性成本，高素数幂贡献为低阶。给出实际第一 primitive 的算术高度常数，未证明无穷成功素数。
+
 - **R1144（已证明）**：[原单位角色有任意高接触、单极点生成元](results/R1144-the-original-elliptic-unit-line-has-high-contact-generators-with-simple-poles.md)。互素 Prouhet 乘法输运保同一完整角色的单位比，旧纤相消给最大极阶1及精确总度；显式缓增接触使保四位的全球整对数近似在每个复嵌入下为 $o(p\log p)$。固定接触另用 BDG/素数碰撞计数得到至多 $r(r+1)$ 支持。完整域度与实际矩阵预算尚须处理，未给无穷成功素数。
 
 - **R1143（已证明）**：[原固定单位生成完整 Robert 特征子群](results/R1143-the-fixed-original-unit-generates-the-full-robert-eigenlattice.md)。CW 原生成元与 $U$ 的全局微分恒等式、整规范化形式幂及固定双理想 smoothing 给 $e_\omega\overline C_0=\mathbf Z_p e_\omega U(T)$，比较常数 $\epsilon_0/2$ 为单位。原四位充分门精确为整个 $e_\omega V^1/e_\omega\overline C_0$ 长度至多3，异常素数同样成立；未给无穷 $p$ 的长度上界。

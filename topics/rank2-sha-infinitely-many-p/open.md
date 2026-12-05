@@ -78,6 +78,9 @@ $$
 
 [R1144](results/R1144-the-original-elliptic-unit-line-has-high-contact-generators-with-simple-poles.md) 已给原角色的实际高接触单极点生成元，完整四位对数近似的每个复嵌入对数大小可降为 $o(p\log p)$；不是省略总度，精确总度与缓增接触的统一常数均已付。[固定域同源迹笔记](notes/2026-12-05-a-fixed-field-hecke-trace-for-the-original-fourth-digit.md) 已将整个素数区间由同一逆角色核转为同一 $G_m$ 的真实无权同源迹，固定整分母与原数值的单位校准均已付；正在证明此固定族的降秩、非零及净高度。仅变 $p$ 的小数值或普通整数剩余代表不足；同 $j=0$ 秩四源也有全部通用结构，须保留原 E17 特有的非零输入。
 
+
+[R1145](results/R1145-the-original-first-primitive-has-denominator-growth-36-over-35.md) 给原 $A/B$ 在 $z=17/y^2$ 的系数向量精确共同分母常数 $36/35$，两类素数的首次分母和全部固定坏处均已付。继续此实际源的 Taylor/固定扭点极纤近似、同窗迹及参数 $A([a]Z)$ 的矩阵；Abel 换元、整数值基和行列式成本须单独证明。固定支撑插值的四列迹在审查，尚未取得净正预算。
+
 ## 五、原其它分支保持开启
 
 - **E137 proper及中央位。** R1086全部无进位中央平方根同一首位；原v_p(R_{p+1})=1须无穷p，两共振不抵消不等于某首位非零。R1087高权两生成元条件与原Sha[p∞]=0等价，较高Smith因子非原usual因子。
