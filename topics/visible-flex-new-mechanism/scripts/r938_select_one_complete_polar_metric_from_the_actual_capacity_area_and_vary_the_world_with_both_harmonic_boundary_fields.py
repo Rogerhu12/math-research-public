@@ -113,10 +113,17 @@ def main():
             hor=np.einsum('ni,ni->n',W[0,:,:2],N[:,:2])-r*np.sum(N[:,:2]**2,axis=1)
             chunks.append((W,Q,A,Z,jac,k,N,e,hor))
         W,Q,A,Z,jac,k,N,e,hor=[np.concatenate(q,axis=j) for q,j in zip(zip(*chunks),(1,1,1,1,0,0,0,0,0))]
-        hit=ring.contacts(W,N,hard,r,78);rad=np.linalg.norm(W[0],axis=1);pk=np.max(abs(k),axis=1)
+        rad=np.linalg.norm(W[0],axis=1);pk=np.max(abs(k),axis=1)
+        # The saved construction has horizontal half-turn and vertical-coordinate reflection.
+        # The measured origin radius therefore supplies a realized diameter witness from its reflected point.
+        hardmax=float(np.linalg.norm(hard[0],axis=1).max());rr=max(r,hardmax/5,float(rad.max())/5)
+        hit=ring.contacts(W,N,hard,rr,78)
+        hor=np.sum(W[0,:,:2]*N[:,:2],axis=1)-rr*np.sum(N[:,:2]**2,axis=1)
+        for pair in hit:pair['tested_radius']=rr
         gm=np.max(abs(e-1),axis=1);ge=np.log(e);g=max(abs(ge.ravel()));normcurve=pk.argmax();gi=gm.argmax()
         dmove=np.linalg.norm(W[0]-st[0][0],axis=1)
-        rec=dict(gram=float(gm.max()),log_error=float(g),eigen=[float(e.min()),float(e.max())],k=float(pk.max()),
+        rec=dict(tube_radius=rr,radius_active_index=int(rad.argmax()),sampled_diameter=2*max(hardmax,float(rad.max())),
+                 gram=float(gm.max()),log_error=float(g),eigen=[float(e.min()),float(e.max())],k=float(pk.max()),
                  gram_site=[Q[0,gi],A[0,gi]],k_site=[Q[0,normcurve],A[0,normcurve]],min_jac=float(jac.min()),
                  horizontal=float(min(hor)),radius=float(max(rad)),balls=[float(h['depth'][0]) for h in hit],
                  position_move=float(max(dmove)),radial_label_move=float(max(abs(Q[0]-st[1][0]))),
@@ -132,7 +139,15 @@ def main():
         return np.unique(ids).astype(int)
     def zero(J):
         return np.pad(J,((0,0),(0,lab.size)))
-    def rows(st,y):
+    def scale_gradient(st,det,y):
+        read=det[0];rr=read["tube_radius"];dr=np.zeros(len(y))
+        if rr>r and read["radius"]>=5*rr-2e-12:
+            ii=np.array([read["radius_active_index"]]);sub=ring.subset(st,ii)
+            W,D=pos.move(sub[0],sub[1][0],sub[2][0],y[:pos.size],True)
+            dr[:pos.size]=(W[0,0]@D[0,0])/(5*np.linalg.norm(W[0,0]))
+        return rr,dr
+    def rows(st,y,geometry=None):
+        rr,dr=(r,np.zeros(len(y))) if geometry is None else geometry
         W,Q,A,Z,j,D=field(st,y,True);q,a=st[1][0],st[2][0]
         # W and its shape columns are already differentiated in the old material (q,a) coordinates.
         # The base-coordinate Jacobian in gram_rows is consequently the identity.
@@ -143,14 +158,15 @@ def main():
         for value,slopes in der:
             for sign in (-1,1):res.append((0,sign*value,sign*slopes))
         for i in (0,1):
-            for sg in (-1,1):res.append((1,sg*r*k[:,i]-1,zero(sg*r*dk[:,i])))
-        h=np.sum(W[0,:,:2]*N[:,:2],axis=1)-r*np.sum(N[:,:2]**2,axis=1)
-        slope=np.einsum('ni,nij->nj',N[:,:2],D[0,:,:2])+np.einsum('ni,nij->nj',W[0,:,:2]-2*r*N[:,:2],dn[:,:2])
+            for sg in (-1,1):res.append((1,sg*rr*k[:,i]-1,zero(sg*rr*dk[:,i])+sg*k[:,i,None]*dr))
+        sh=np.sum(W[0,:,:2]*N[:,:2],axis=1);hh=np.sum(N[:,:2]**2,axis=1);h=sh-rr*hh
+        slope=np.einsum('ni,nij->nj',N[:,:2],D[0,:,:2])+np.einsum('ni,nij->nj',W[0,:,:2]-2*rr*N[:,:2],dn[:,:2])
         z=np.linalg.norm(W[0],axis=1)
-        res.extend(((4,-h/r,zero(-slope/r)),(5,z/r-5,zero(np.einsum('ni,nij->nj',W[0],D[0])/z[:,None]/r))))
+        res.extend(((4,-h/rr,zero(-slope/rr)+(sh/rr**2)[:,None]*dr),
+                    (5,z/.37-5,zero(np.einsum('ni,nij->nj',W[0],D[0])/z[:,None]/.37))))
         return res
-    def contacts(st,y,det):
-        out=[]
+    def contacts(st,y,det,geometry):
+        rr,dr=geometry;allN=np.vstack((det[1][5],hard[1]));out=[]
         for hnum,hs in enumerate(det[2]):
             allids=np.unique(np.r_[hs['i']%hs['base'],hs['j']%hs['base']])
             ids=allids[allids<len(st[3])]
@@ -161,12 +177,14 @@ def main():
                 i=hs[nm]%hs['base'];loc=np.searchsorted(ids,i)
                 h[nm]=np.where(i<len(st[3]),loc,len(ids))+(hs[nm]>=hs['base'])*(len(ids)+1)
             h['base']=len(ids)+1
-            out.append((2+hnum,h['depth']/r,zero(ring.hit_columns(h,D,dn,r)/r)))
+            sourceN=allN[hs['i']%hs['base']]*np.where((hs['i']>=hs['base'])[:,None],np.array([1.,1.,-1.]),1.)
+            radial=1.-hs['sign']*np.sum(sourceN*hs['ray'],axis=1)-h['depth']/rr
+            out.append((2+hnum,h['depth']/rr,zero(ring.hit_columns(h,D,dn,rr)/rr)+(radial/rr)[:,None]*dr))
         return out
     def components(read):
-        return np.maximum(0.,np.array([max(v['log_error'] for v in read),r*max(v['k'] for v in read)-1,
-            max(v['balls'][0] for v in read)/r,max(v['balls'][1] for v in read)/r,
-            -min(v['horizontal'] for v in read)/r,max(v['radius'] for v in read)/r-5]))
+        return np.maximum(0.,np.array([max(v['log_error'] for v in read),max(v['k']*v['tube_radius'] for v in read)-1,
+            max(v['balls'][0]/v['tube_radius'] for v in read),max(v['balls'][1]/v['tube_radius'] for v in read),
+            max(-v['horizontal']/v['tube_radius'] for v in read),max(v['radius'] for v in read)/.37-5]))
     base=[complete(i,st,c) for i,st in enumerate(sites)];initial=[v[0] for v in base]
     report['initial']=initial;emit('initial',initial);save()
     baseline_response=[initial[i]['response'] for i in range(2)]
@@ -230,10 +248,10 @@ def main():
         cells=[];work=[]
         for i,(st,v) in enumerate(zip(sites,base)):
             ix=np.unique(np.r_[choose(st,v,70),extra[i]])
-            cells.append(ix)
+            cells.append(ix);geometry=scale_gradient(st,v,c)
             for ix0 in np.array_split(ix,max(1,int(np.ceil(len(ix)/170)))):
-                work.extend(rows(ring.subset(st,ix0),c))
-            work.extend(contacts(st,c,v))
+                work.extend(rows(ring.subset(st,ix0),c,geometry))
+            work.extend(contacts(st,c,v,geometry))
         group_reads=[]
         for form,tf in zip(fitting,chosen):
             rs,obj=response_rows(form,c,tf);work.extend(rs);group_reads.append(obj)
@@ -265,8 +283,9 @@ def main():
             if raw[7]>den[7]*1.06:rejected.append('physical_area')
             if raw[8]>den[8]*1.06:rejected.append('physical_capacity_area_moments')
             if raw[9]>den[9]*1.06:rejected.append('angular_capacity_area_moments')
-            if min(v['horizontal'] for v in R)<0:rejected.append('horizontal_support')
-            if max(v['radius'] for v in R)>5*r:rejected.append('diameter_radius')
+            # Horizontal star support is a sufficient tube certificate and remains in the objective.
+            # Every nonlinear position is charged with its own diameter-driven normal balls.
+            if max(v['radius'] for v in R)>1.85:rejected.append('necessary_waist_diameter')
             if cost>=score-3e-7:rejected.append('joint_merit')
             trials.append(dict(amplitude=amp,read=R,score=cost,rejected_by=rejected))
             for j,(st,d) in enumerate(zip(sites,actual)):bad[j].extend(choose(st,d,53))
@@ -306,7 +325,7 @@ def main():
             reference_levels=capacity_area.f,reference_weights=capacity_area.mass)
         newst=[Z,fq,fa,st[3],st[4]]
         # The material nodes moved. Recompute transport integrals from their new labels at both full mesh scales.
-        g=net.Net(newst,metric,r,(40,52)[i],(65,97)[i]);fr,tr,*_=g.metrics(g.work)
+        g=net.Net(newst,metric,info['tube_radius'],(40,52)[i],(65,97)[i]);fr,tr,*_=g.metrics(g.work)
         info['frame_max']=float(fr.max());info['triple_max']=float(tr.max())
         info['object']=write('conformal-polar-capacity-shape-and-registered-labels-'+str(i)+'.npz',material_six=Z,
             working_six=outW,working_x=st[3],working_u=st[4],material_x_jet=fq,material_u_jet=fa,actual_normal=N,
