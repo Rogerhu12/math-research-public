@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r939_compare_five_enlarged_spindle_receivers_on_true_outer_height_and_bearing_and_jointly_move_the_spatial_and_material_tensors.py",
-  "source_git_blob": "04e95937cad80c897d01fb7b150634533d3ae63d",
+  "source_git_blob": "09259e9e9a953e7e08759a581fa91952b4a401b7",
   "dependency_blobs": {
     "scripts/r938_design_one_hairpin_receiver_with_distinct_isometric_spindle_caps.py": "7f133675ad58410ce6f3bcc9ef98c5ef72433369",
     "scripts/r938_fit_the_full_torsion_and_register_a_single_closed_position_to_each_true_spindle_disk.py": "c7dd9ccb05245b33d40c4bf04e3a6ee66ebcdd73",
