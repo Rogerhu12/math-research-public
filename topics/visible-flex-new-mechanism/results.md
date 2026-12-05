@@ -159,3 +159,5 @@
 - [Fixed radial distances and the full induced metric determine a closed surface even across conical regions](results/R939-an-isometric-motion-of-a-closed-surface-that-preserves-every-material-distance-to-one-center-is-rigid-even-across-conical-regions.md) The complete gradient flow of squared radius extends the same rigid motion across open conical sheets.
 
 - [47521062019：两个真实修复物体的正质量与谐和乘积及全法向应力](notes/2026-12-05-47521062019-positive-mass-and-harmonic-products-detect-the-area-density-gap-of-the-repaired-physical-spindles-and-retain-their-normal-stresses.md)：5e99afd4/639cfa75；四新原/通量/伴随系统，0重旧PDE/物点/物步；细10迹比1.05072328、上端不变6维1.03120890，尚无有向积分。全应力art15933221430。
+
+- [Periodic latitude tangents and radial center velocities on fifteen spindle layouts](notes/2026-12-05-47521999431-periodic-latitude-tangents-and-radial-center-velocities-change-the-fifteen-layout-spindle.md) A .4-amplitude physical step reduced the fourteen participating layouts to .108968615 and the independent fifteenth to .109017721. The complete common metric and all-time reach remain open.
