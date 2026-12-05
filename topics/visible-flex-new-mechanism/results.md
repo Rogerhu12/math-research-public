@@ -2,6 +2,7 @@
 
 ## 新增结论
 
+- [两真极盘在整时的曲率及199格实身导数严格包](results/R939-all-times-of-the-explicit-spindle-sphere-have-enclosed-meridional-Fourier-controls-and-two-uniformly-thick-hard-caps.md)。两硬帽各自 $|\kappa|<1.048071$，整时真实核心已存三种导数控制表。[十幅五分量极射线试验](notes/2026-12-05-47497398608-two-five-component-extremal-strain-programs-overfit-the-first-active-directions-on-the-corrected-spindle-sphere.md)均未接受。
 - [The true lowest contracted disk point and two folded center bridges](results/R939-the-lowest-point-of-every-contracted-widening-disk-is-on-a-material-mirror-but-the-first-two-center-bridges-fold-at-their-physical-joints.md) The whole hard disk admits a certified center cutoff. Two grids detect actual focal and both signed ball failures at the original grafts.
 
 - **数值及连续坐标证** [Six new steps against an actual frozen frame and exact Bernstein restriction of the global chart](notes/2026-12-05-47495880507-six-actual-uniform-tensor-steps-at-one-frozen-physical-frame-and-a-refined-global-chart-certificate.md)：换到一个真实midG后，同G六取 .567663→.440689；34,020新/6,804复用scalar响应、72forward。原图不改而det证 .000149→.477117，末全τ>.359453；两独网.460596/.480724，r.736采球负，连续物理管与固定g ppm精化仍开。
