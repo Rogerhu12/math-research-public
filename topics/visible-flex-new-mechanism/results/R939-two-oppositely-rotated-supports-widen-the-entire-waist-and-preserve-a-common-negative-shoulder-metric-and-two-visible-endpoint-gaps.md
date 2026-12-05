@@ -48,3 +48,29 @@ Keep $S=b_0/h_0$ and $\alpha=h_0q_0$ fixed at the selected actual values $b_0=1.
 With $d_h=(1-h^2\sin^2\eta)^{1/2}$, the azimuthal principal radius $D_2=Sh\cos\eta/d_h$ increases with $h$ at fixed $\eta$, is at most $S$ for $h\le1$, and is greater than $.98$ throughout by the original endpoint bound. The other radius is $S^2/D_2\ge S$. At the actual marked pole the unordered principal curvatures are $\{h/S,1/(Sh)\}$, which differ between $\tau=0$ and $1$. Therefore these polar disk maps are physically different even after an ambient rigid motion fixing the corresponding pole and any intrinsic rotation about it.
 
 The horizontal position is the horizontal normal acted on by a positive diagonal matrix with entries $D_1=S E(\eta,h^2)/(h\sin\eta)$ and $D_2$. The ratios extend continuously across $\eta=0$, and $|\sin\eta|\le|E(\eta,h^2)|\le|\eta|$ gives $S\le D_1<1.89$. These are the same bounds needed for the fixed-height and projected-rim supports. More explicitly, $S\sin\alpha\,\operatorname{sinc}(\alpha/h_0)>.51$ bounds the length of the horizontal position below at the mouth, and $2\sqrt{.98(1.89)}/(.98+1.89)$ bounds its cosine with the horizontal normal below. The projected material mouth support remains above $.43$ by the same radial tangent estimate using $|\kappa_i|<1/.98$ and $S\alpha=b_0q_0<.553$. Along every meridian the radial tangent starts horizontal, hence its vertical displacement from the pole is bounded by $(S\alpha)^2/(2\cdot.98)<.157$. This separates the caps from the half-length shoulders by more than $.92$. The earlier signed-offset proof in axial coordinates uses $D_2>.98$, $S^2/D_2\ge S$, and the longitude range, so it applies through $.36$ to this whole family. In particular the caps never leave $|X_h|<.553$ and retain the same two poles. The construction, diameter, initial slab, and final lower half-width established above all continue to hold with these genuinely varying hard disks.
+
+## A spatial variation preserving both endpoint displacement budgets at every accepted coefficient
+
+The [three-phase Cartesian variation](../scripts/r939_change_the_entire_registered_annulus_and_both_polar_disks_through_three_genuinely_different_waists.py) can enforce the initial slab and the full diameter budget before choosing the two material coordinates. This is useful because the [first three measured bridges](../notes/2026-12-05-47481342636-three-complete-polar-surfaces-on-one-metric-with-genuinely-different-waists.md) left the initial slab. The estimates here hold pointwise and do not use a surface sampling grid.
+
+Set $R_c=1.8$ and $d_0=1.782$. Apply a radial map about the origin which is the identity through $d_0$ and sends larger radii $d$ to
+$$
+d_0+(R_c-d_0)\,\frac{t}{\sqrt{1+t^2}},\qquad
+t=\frac{d-d_0}{R_c-d_0}.
+$$
+Its first derivative beyond the join is $(1+t^2)^{-3/2}>0$ and its second derivative tends to zero at the join. The map is $C^2$, preserves every radius below the cutoff, and sends all finite points inside $B(0,1.8)$. Next apply the same scalar saturation to $|y|$ with threshold $.554+2.1\tau$, width $.006$, and the original sign. It only reduces $|y|$, so the spherical bound persists.
+
+Both maps are exactly the identity on the actual shoulders and caps at all times and in a neighborhood of their compact images. Indeed the shoulder radius is at most $\sqrt{1.706^2+.50^2}<1.782$ and the cap radius at most $\sqrt{.553^2+1.65^2}<1.782$. Rotation of a support direction by $\beta$ changes the support of the initial waist by at most $1.627\beta$. During a true shoulder the vertical initial meridian tangent and $|T_s|<.632$ permit at most $.632(.50)^2/2$ additional drift in $y$. Thus $|y|<.474+1.627(.33)\tau+.079<.554+2.1\tau$. The same inequality for the caps follows from $|X_h|<.553$.
+
+Write $Y$ for the twice-saturated position and take the new physical displacement
+$$
+Z=Y+\frac{R_c^2-|Y|^2}{2R_c}
+  \left(f_xY_x/R_c,\ \tau f_yY_y/R_c,\ f_z\right).
+$$
+Here $Y_x,Y_y$ are the two **Cartesian components**. The three amplitudes vanish on open material collars. Require
+$$
+ \max(\|f_x\|_\infty,\|f_y\|_\infty)^2+\|f_z\|_\infty^2\le1.
+$$
+The vector in parentheses has length at most one. Its coefficient is at most $R_c-|Y|$, and in the actual finite family the strict interior is preserved. At $\tau=0$ the $y$-component stays exactly as saturated, hence $|Z_y|<.56$ on the entire initial bridge. The finite basis uses nonnegative radial B-splines with a partition of unity. The maximum radial-control sum of absolute Fourier coefficients bounds each displayed supremum everywhere, including between sampled latitudes. Convex interpolation in time of admissible control arrays preserves the bound. Two subsequent degree-one material changes preserve each spatial image.
+
+The terminal hard waist and both poles still give the previously established least slab half-width $>.657$. The same endpoint registered displacement and full-image Hausdorff displacement therefore apply to all these spatial variations with the true hard pieces. These bounds alone do not supply immersion of a chosen bridge, the signed normal tube, or a common first form there. The finite reconstructed shoulders have their own measurable error relative to the analytic donors.
