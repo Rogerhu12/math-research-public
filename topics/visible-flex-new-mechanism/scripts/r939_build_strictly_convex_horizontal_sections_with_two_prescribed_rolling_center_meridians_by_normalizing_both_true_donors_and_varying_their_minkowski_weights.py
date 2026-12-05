@@ -118,7 +118,13 @@ class Normalized:
         a=z<=p.lo;b=z>=p.hi;i=~(a|b)
         if a.any():out[:,a]=p.left.section(z[a],u[a])
         if b.any():out[:,b]=p.right.section(z[b],u[b])
-        if i.any():out[:,i]=np.stack([v@self.weights.ravel() for v in self.design(z[i],u[i])])
+        if i.any():
+            t=(z[i]-p.lo)/(p.hi-p.lo);H=self.components(z[i],u[i])
+            lam,dl,ddl=[(self.spline(t,nu=k)@self.weights/(p.hi-p.lo)**k).T for k in range(3)]
+            def dot(a,b):return np.sum(a*b,axis=0)
+            V=np.stack([dot(lam,H[:,k]) for k in range(6)])
+            V[1]+=dot(dl,H[:,0]);V[2]+=2*dot(dl,H[:,1])+dot(ddl,H[:,0]);V[4]+=dot(dl,H[:,3])
+            out[:,i]=V
         return out
 
     def bump(self,z,u,k):
