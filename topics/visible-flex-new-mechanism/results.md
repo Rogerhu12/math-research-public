@@ -150,3 +150,7 @@
 - [Full-time protection of the true moving polar disk](results/R939-a-second-order-intrinsic-cover-keeps-the-entire-moving-polar-disk-inside-the-identity-region-of-the-new-initial-spindle-change.md)
 - [Strongly convex transverse potentials on actual inner parallel nodes](results/R939-a-finite-convex-hull-peeling-test-characterizes-smooth-strongly-convex-transverse-potentials-on-the-inner-parallel-spindle-nodes.md)
 - [An elementwise lower eigenvalue comparison for the entire closed surface](results/R939-a-facewise-crouzeix-raviart-comparison-of-the-entire-closed-spindle-spectrum-keeps-the-true-local-triangle-errors-and-density-bounds.md)
+
+- [The two rigorously enclosed initial donor belts and their remaining height interval](results/R939-the-two-free-donor-belts-of-the-new-size-bounded-initial-spindle-have-a-directed-focal-and-inner-support-certificate-to-their-constant-height-cuts.md).
+- [Three early time curvature corrections of the size-bounded spindle](notes/2026-12-05-47572140893-three-actual-early-time-curvature-peaks-are-reduced-on-the-entire-size-bounded-spindle-family.md).
+- [Nine closed spectra with local triangle errors at the new reference](notes/2026-12-05-47571740375-facewise-closed-spectral-comparisons-of-nine-spindle-surfaces-with-the-new-size-bounded-initial-reference.md).
