@@ -33,7 +33,7 @@ Then $a(c_g)=a_g$, $a(0)=0$, $x'=R_m\cos\gamma$ and $a'=-R_m\sin\gamma$. The rad
 
 Let $h=.69$ and $H=1.39$. For $v\le v_g$, the generating coordinates of the inner parallel at distance $b$ are $x-bh\sin v$ and $a-b\sqrt{1-h^2\sin^2v}$. The latter is nonnegative. From $E(v;h^2)\le v$, $\sin v\ge v\sin v_g/v_g$, and $1-\cos v\ge v^2(1-\cos v_g)/v_g^2$, the squared norm of any such center is bounded by
 $$
- u^2v^2+(H-b-kv^2)^2,quad
+ u^2v^2+(H-b-kv^2)^2,\quad
  u=S-bh\sin v_g/v_g,\quad
  k=Sh(1-\cos v_g)/v_g^2-bh^2/(1+c_g).
 $$
