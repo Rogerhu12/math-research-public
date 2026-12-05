@@ -326,3 +326,8 @@ binomial基替换仅det-one，不冒称整矩阵。非零初始Hankel由原x_n�
 ### R98 双变量障碍的坐标范围
 
 非有理reduction在包含origin与Gauss点的good-reduction affinoid中检验；只从原点Taylor整性推出rational reduction，未假设任意解析延拓都整。固定Möbius项通过near-identity Hensel变换处理，未投影掉其角混合。精确系数价专属R70 tame-linear图，其它平滑图只保prefix格。有限rank窗不等于跨p共同initial det。
+
+
+### R98 任意χ的μ与有限λ界区别
+
+μ=0用精确不同的Zp原子和有限p^h quotient，不要求χ阶有界；λ≤48另用有限degree的cyclotomic系数norm，只有principal或满足显式阈值者。一般χ仅异常计数及≤48/≥p二分。候选bin的Q-rank≤7排除的是固定有限det素，不是任意modp超平面都可当Q超平面。

@@ -31,7 +31,7 @@
 - R85每个原signed cell在反轴除点域全整、全复嵌入一致有界；R87同一原截面的signed两轴互反含全部Gauss相位。R88唯一trace-zero X在反轴完全整，bad恰全局整，非零时π分母精确j−1−v_pM′。其house/能量界、Gaussian常数校准及固定circle分布仍与bad兼容；不能换任意整原像或取振荡radial值作普通点值。
 - R90–94：同一完整负母Mellin与实际loc z同T阶；原usual有限恰M′非零，现对全部大Gaussian split p成立。R94整首项校准v([T^r]M)=v([T^r]B)只断首项。实际Qp connected线、旧Frob相位和全部annuli已付；原individual CM children非挠，裸Euler半径止于首壳。moving-p主分量非零仍缺。
 
-- R91固定四Gaussian逆K保完整wild/nonunit。scalar/half-weight真实图无条件非A-analytic，全去权谱仍超越；裸D的Esplit prefix≳HlogH，实际scalar graph与外幂惰成本分别½HlogH、¼H²logH。对象不同，不能把这些下界混为单列或neutral图结论。
+- R91固定逆保wild/nonunit；scalar图与外幂惯成本½HlogH、¼H²logH，裸D的Esplit成本≳HlogH。三者不可移作单列credit。
 
 - R92：joint/t=0及原E-Frob条件下，原usual∞恰固定K全盘整；finite给各p^k层非零simple pole，留数v(M′)−k+1。bounded⇒bad无需joint/t。一差无条件整；惰两真实b槽浅位非零与全位净预算仍缺，不能把未生成/wild/Esplit费用删去。
 
@@ -47,6 +47,8 @@
 
 - R98真Hankel：无穷非零D_N每方向v≥2N(N−1)，复端log(2/R)，其余费用保原forcing。原双GH闭首壳核不可meromorphic，固定Möbius亦无效；全deep尾无限秩且有有效原行窗。local minor依q，不控制同一initial D_N。
 
+- R98全χ原W均μ=0，principal λ∈[4,48]（canonical wild再乘p^t）；异常角数≪m/(logp)^(1/8)、高λ角≪m/(logp)^(1/7)。该角色密度不供应原principal NV。
+
 ## 当前路线与未付处
 
 R64原single/double支持及R86–94给固定p的usual有限双向判据；需无穷moving p排除两原principal M′同时消失。共同AP上的1244U_q全角张量、完整负母principal及trace-zero X都是原接口，尚无独立水平非零下界。
@@ -59,7 +61,7 @@ R93已付两原同一minor的线性列窗；R95已付真实十列全位index及�
 
 22:10公私partial clone真pull成功；22:18磁盘满后只复制本会public clone至内存卷，22:19真实pull/rebase及push恢复，读75a8dada；三规则blob未变。API不称pull。
 
-- public_read_commit: b0e2bae5d9b989f734504445e19b572ccfc6aec5
+- public_read_commit: 2b162808edd610d919bd7bcdc5109865e2ef28d2
 - private_read_commit: 99491433ae3fa2b0fdcfa5d2a5e7a21e24ef5159
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

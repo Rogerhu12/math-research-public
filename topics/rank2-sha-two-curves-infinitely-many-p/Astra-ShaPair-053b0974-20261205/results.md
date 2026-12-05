@@ -326,3 +326,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R98 补篇 — 双变量首壳的真障碍与有效秩窗
 
 [完整证明](results/R98-supplement-the-two-variable-inert-shell-and-an-effective-rank-window.md)。任大惯q，原K_b(u(s)+u(t))在两个闭首壳的好affinoid不可能meromorphic，独立于s_q与生成条件；固定Möbius分母亦不能改进。原4-tame reduction满足F(x)=F(y)+F(z)，H0=Cx⁴(1−ax^(q+1))；由F唯一branch value及x⁵恢复证明非有理。所有deep coefficient tails无限秩。更对每列余类r、N列j=r+(s−1)M，给≤(2M−1)L+M+4+M⌊L/(q−1)⌋的实际行窗和精确minor价。无除n的residue公式跨char q，未宣称same initial minor逐p取到。
+
+
+### R98 补篇 — 真49原子的Weierstrass次数和例外角色
+
+[完整证明](results/R98-supplement-weierstrass-degrees-and-the-exceptional-tame-characters.md)。所有大p、所有tameχ均μ(Wχ)=0；原principal用八维box及Vandermonde给4≤λ≤48。固定χ阶d且p>C_b^(2φ(d))时同样≤48，非hidden其实0；不推广到任意χ。任p的异常χ数分别≪m/(logp)^(1/8)、≪m/(logp)^(1/7)，来自真support的仿射rank8/7；λ≤48或λ≥p。canonical wild变量实际次数再乘p^t。已知真实distinguished母数时precision p^v原分子需vD jets，未计算原principal值。另有dyadic小阶例外界，皆保χ与p量词。

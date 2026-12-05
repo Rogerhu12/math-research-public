@@ -446,3 +446,8 @@ V_j已经有有限cover非代数性和原ordinary3/惯4判据；eligible/t0的su
 ### R98 双轴完整费用
 
 原K的独立双GH首壳已证不可同时meromorphic，固定Möbius改写无效；故不能用两次单轴Cauchy估计免掉小惯成本。真4-sector矩形已给有效rank，但该local minor依q，下一输入须作用于同一global algebraic minor或原principal，而非合并这些不同局部选择。
+
+
+### R98 真Weierstrass母数之后
+
+原principal母数次数有统一48界（canonical变量须乘p^t），但其余零点处原Mellin分子值仍未知。大多数tame角色可逆不等于指定principal非零，也不自动给一个标量在全部χ可逆。继续同一原目标的整除及全位矩阵，不以角密度替代prime密度。

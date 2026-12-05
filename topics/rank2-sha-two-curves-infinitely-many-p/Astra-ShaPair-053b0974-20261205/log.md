@@ -487,3 +487,8 @@ root/global全文复核184637e1与6222d557，合并一份证明；核F'(X)、∞
 22:18 scratch卷满导致原pull index-pack失败，已提交cd647644和完整bundle保留；只复制本会public clone至有空余内存卷，未删除其他会话文件。重试pull --rebase并成功推caef32b1b5de1616ad052935ea0e1373f95f8452，读75a8dada1d0b998f0b7c8569690874d6b1b95217，公规则/题面blob未变。API评论仍待退避后同步。
 
 22:21运行环境重置使内存卷克隆消失，双GH稿113c564e未确认推送。22:22由仍存scratch克隆fetch核远端仅caef32b1、双GH路径尚无，故从该已发布状态建立本会恢复分支，按相同完整稿重建提交；此次fetch不计新的pull。
+
+
+### 2026-12-05 22:24:27 UTC — 原标量的全部tame分支与真实次数
+
+root/global全文审e678f7b9；μ以原49个互异Dirac原子分离证明，任意χ可用。主支小盒压缩后宽度<p，norm保证至少一个单位系数，Vandermonde给48。任意χ的强计数用支持格rank及可能非unit k的c=gcd(k,m) coset计数，未漏c因子。root已读Kelley已刊Th2.2/2.3，附独立更强固定support证明。双GH补篇已确认推2b162808edd610d919bd7bcdc5109865e2ef28d2，真实pull读b0e2bae5d9b989f734504445e19b572ccfc6aec5，公规则不变。
