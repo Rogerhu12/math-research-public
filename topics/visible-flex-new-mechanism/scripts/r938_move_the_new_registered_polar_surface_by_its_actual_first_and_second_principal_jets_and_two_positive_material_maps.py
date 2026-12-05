@@ -265,6 +265,46 @@ def direction(groups,peak,den,trust,variant):
     return res.x[:n]*trust,res.x[n:n+ng]*den,diagnostics
 
 
+def clamped_gauss_moments(sol,geo,clock,reference_T,radial_mesh,eps=1e-6):
+    """Quadrature diagnostics on the new complete field for the two-sided signed moment bound."""
+    tau=2*np.pi
+    p,l,logp,_=clock.first(radial_mesh)
+    slope=float(np.max(np.abs(2*p*logp/l)))
+    pmax=float(p.max())
+    area=np.asarray(sol['measure'])
+    Kweight=geo['gauss_weights']
+    curvature_l2=float(np.sqrt(np.sum(Kweight**2/area)))
+    potential=sol['capacity_trial']
+    angle=sol['angle']
+    modulus_ratio=np.sqrt((1+eps)/(1-eps))
+    distortion=modulus_ratio-1
+    jacobian_error=2*distortion+(18*distortion/(1-18*distortion))**2
+    log_bound=(-np.log1p(-eps)+slope*reference_T/np.pi*(1+jacobian_error)*distortion
+               +jacobian_error+jacobian_error**2)
+    true_T_bounds=(reference_T/modulus_ratio,reference_T*modulus_ratio)
+    E_v=float(sol['high'][0,0])
+    E_angle=float(sol['angle_energy'])
+    lower=max(tau**2/E_angle,tau/true_T_bounds[1])
+    upper=min(E_v,tau/true_T_bounds[0])
+    modes=[]
+    weights=(np.sin(np.pi*potential)**2)*Kweight/tau
+    for m in range(1,7):
+        moment=weights@np.exp(1j*m*angle)
+        physical=max((2*np.pi**2/T+m*m*T)*log_bound/2 for T in true_T_bounds)
+        error=None
+        if lower<=upper:
+            error=(curvature_l2*pmax*np.sqrt((1+eps)*modulus_ratio)/tau
+                   *(reference_T*np.sqrt(max(E_v-lower,0.))
+                     +m*max(1.,reference_T/np.pi)*np.sqrt(max(E_angle-tau**2/upper,0.))))
+        modes.append(dict(order=m,cosine_sine=[float(moment.real),float(moment.imag)],amplitude=float(abs(moment)),
+                          bound_on_true_canonical_moment=float(physical),
+                          trial_energy_correction=None if error is None else float(error)))
+    return dict(relative_tolerance=eps,reference_T=reference_T,physical_curvature_l2=curvature_l2,
+                reference_log_squared_radius_lipschitz_sample=slope,reference_max_radius_sample=pmax,
+                primal_actual_trial=E_v,angle_actual_trial=E_angle,capacity_intersection=[lower,upper],modes=modes,
+                scope='Finite spatial quadrature and radial sampling. Empty capacity intersection is a separate finite energy diagnostic.')
+
+
 def main():
     cfg,src,out=map(Path,sys.argv[1:4]);op=json.loads(cfg.read_text())['operator'];start=time.perf_counter_ns()
     def write_obj(name,**arr):
@@ -426,7 +466,8 @@ def main():
         obj=write_obj('principal-polar-two-boundary-energies-'+str(i)+'.npz',lower=sol['low'],upper=sol['high'],
                       fixed_reference=bf.reference(total_T,0.),capacity=sol['capacity_trial'],angle=sol['angle'],weights=sol['measure'],
                       signed_gauss_weights=gauss.geometry(working[:,bf.ids],bf.mass)['gauss_weights'])
-        doc['boundary'].append(dict(area=float(sol['measure'].sum()),one_capacity=fixed_info,gaussian_moments=gauss.moments(
+        signed_test=clamped_gauss_moments(sol,geo,clock,total_T,ref_values['source_radius'])
+        doc['boundary'].append(dict(area=float(sol['measure'].sum()),one_capacity=fixed_info,clamped_signed_moments=signed_test,gaussian_moments=gauss.moments(
                               gauss.geometry(working[:,bf.ids],bf.mass),sol['capacity_trial'],sol['angle']),all_reference_lower=optimum['all_clocks_epsilon_lower'],
                               single_boundary_lower=optimum['single_rim_phase_lower_epsilon'],object=obj))
     # This new reference is evaluated separately; the two complete physical stages above kept their original metric.
