@@ -82,3 +82,33 @@ It agrees on open collars with the full radial development below and one fixed-r
 The radial rotation derivative is \(\zeta' W\) in its body coordinates. The angular derivative of \(\exp(\zeta W)\) has norm at most \(\zeta\|W_u\|\), by the same conjugation average. The translation derivative has the displayed bounds from \(d-\bar d\) and \(d_u\). The relative metric error therefore is at most \(2\eta+\eta^2\) everywhere on the sleeve, with regular immersion wherever \(\eta<1\). The coordinate norms are finite on a fixed nonpolar compact sleeve. For a \(C^2\) sewn map use inputs making \(A,d\) twice continuously differentiable in \(u\), as holds for smooth radial data and a smooth connection. For an interface construction of lower regularity, that requirement must be checked for the actual developed traces.
 
 In particular, on one fixed \(G\), uniform decay of the first signed moment in the free annulus (relative to \(d_{22}\)) and of the zeroth and first moments on one upper sleeve cross section suffices for uniform decay of the complete metric error after this explicit sewing. The statement allows the upper endpoint pose dictated by the constructed field; a prescribed pose requires its own position and orientation comparison. Conditions on reach, diameter, endpoint displacement and any convergence required of the physical family still concern the resulting sewn maps. A fixed macroscopic end condition cannot be replaced by letting the time interval shrink.
+
+## Fix the rotation field on both caps and integrate only its position form
+
+A different choice of unknown avoids integrating a trial connection around loops. Let \(Y\) be a genuine candidate immersion on the material cylinder and suppose both of its open caps already induce \(G\). In the preceding material frames put \(H=DD_0^{-1}\). Its polar rotation is the following two-by-two matrix, having positive denominator since \(\det H>0\):
+\[
+ U(H)=\frac{1}{\sqrt{(\operatorname{tr}H)^2+(H_{21}-H_{12})^2}}
+       \begin{pmatrix}
+       \operatorname{tr}H&H_{12}-H_{21}\\ H_{21}-H_{12}&\operatorname{tr}H
+       \end{pmatrix}.
+\]
+Indeed \(U(H)^TH\) is symmetric positive definite. With \(Q=E\,\operatorname{diag}(U(H),1)E_0^T\), \(QdX_0\) is the uniquely closest oriented isometric tangent map to \(dY\) in the reference Hilbert–Schmidt norm. This is the rectangular polar decomposition of \(dY\) on a \(G\)-orthonormal basis, completed by its oriented unit normal. On each genuine isometric cap \(QdX_0=dY\). The first material derivatives of \(Q\) require only the two real jets of \(X_0,Y\). The expression is independent of the particular orthonormal material basis.
+
+Choose any periodic rotation \(R\) equal to \(Q\) on both genuine cap sleeves, for example by multiplying \(Q\) on the left by successive exponentials of periodic compactly supported skew fields. Its rotation transport between two points is single valued. Its position form \(A=R\,dX_0\) induces exactly \(G\) pointwise. Set \(\alpha=A-dY\). On the cylinder with lower sleeve at \(s=s_0\), define the genuine periodic spatial map
+\[
+ Z(s,u)=Y(s,u)+\int_{s_0}^{s}\alpha_s(v,u)\,dv,\qquad
+ e(s,u)=\int_{s_0}^{s}[(\partial_uR)X_{0,s}-(\partial_sR)X_{0,u}](v,u)\,dv.
+\]
+Here subscripts on one-forms denote their coordinate components. Then \(Z_s=A_s,\ Z_u=A_u+e\), by equality of the reference mixed derivatives and agreement on the bottom sleeve. In particular the two-column relative Gram formula already given above applies with this \(R,e\), without a separate loop-rotation estimate. If the curl vanishes identically, \(e=0\) and \(Z\) is an isometric immersion of the immersed cylinder. The integral around the angular generator closes because \(Z\) is periodic and the form is exact on the lower sleeve.
+
+On the upper sleeve \(Z=Y+d(u)\). Its vector displacement \(d\) is the full radial integral of \(\alpha_s\) up to the sleeve and \(d_u=e\). Choose a cutoff \(\zeta(s)\) equal to zero near the lower end of this upper sleeve and one near its upper end. Subtract \(\zeta(d-d_*)\) from \(Z\) there, continue with the unchanged lower development, and use the true cap \(Y+d_*\) above. The resulting material differential differs from \(A\) on the sleeve by precisely
+\[
+ -\zeta'(d-d_*)\,ds+(1-\zeta)e\,du .
+\]
+Taking \(d_*=0\) gives exactly the prescribed upper cap in its original pose. If only its translation is free one may instead use the angular mean \(d_*\); the shortest circular arc gives \(\|d-d_*\|_\infty\le\pi\|e\|_\infty\) for material period \(2\pi\). For instance the Gram error on this join is bounded by \(2\eta+\eta^2\) whenever
+\[
+ |\zeta'|\,|d-d_*|\,|ds|_{G^{-1}}+|1-\zeta|\,|e|\,|du|_{G^{-1}}\le\eta .
+\]
+These conclusions apply to genuine differentiable fields. For a \(C^2\) closed construction require the corresponding two angular derivatives of the integrated form, with continuous traces across sleeve boundaries, or build and check a separate actual \(C^2\) Cartesian fit. A \(C^1\) rotation by itself does not supply that extra derivative. The auxiliary rotation's zero loop error and pointwise first form do not establish integrability of its position form, global reach, or the two endpoint displacements.
+
+For a discrete edge in material coordinates following a straight coordinate segment, use \(Y(b)-Y(a)\) exactly and integrate only \(\alpha\) along the edge. The endpoint Hermite rule is the average of the contracted endpoint values plus one twelfth the difference of their contracted derivatives, in the order start minus finish. For an infinitesimal left rotation \(\eta\) (identified with its axial vector), \(\delta A_i=\eta\times A_i\) and \(\delta(\partial_j A_i)=(\partial_j\eta)\times A_i+\eta\times\partial_j A_i\). All radial prefix translations, each transverse discrepancy and the top mean translation therefore have explicit derivatives. Finite quadrature errors remain to be bounded for a continuous certificate. A uniform reference strain bound can be checked independently on any \(C^2\) spatial fit through its actual differential.
