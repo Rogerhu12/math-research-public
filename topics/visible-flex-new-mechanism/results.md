@@ -1,5 +1,7 @@
 # 结果索引
 
+- **2026-12-05 08:57 UTC：** [475002 真实中帧与全体共同动的完整χ响应](notes/2026-12-05-47500202661-a-moving-actual-anchor-passes-the-complete-response-difference-and-takes-three-joint-physical-steps.md)（1dfe307a/9e4cb308）：新输入.440192三取→.422254，动δG差分2.012e−8，27区域配对0差；45新forward/13608新RHS/6804复用/0adjoint。每候选一真实g、候选间g同动，非此前固定g进展。47501354746恢复全部已付参考queries续6方向，辅助r=.716/Dgate7.16，仍待连续证明及ppm精化。
+
 - **2026-12-05 08:31 UTC：** [474983 九条新硬帽长路径](notes/2026-12-05-47498381566-nine-new-hard-cap-paths-give-no-positive-chord-obstruction-on-the-explicit-corrected-sphere.md)（ae743e64/919fcaca）：955090新六迹点、3图9路、0PDE，所选跨帽弦/路径无正间隙，不能严排或反证共同g；停止这项无间隙门，全部路径/查询保留。另47499051756恢复末十QP/当前6804响应，只续遗漏约束。
 
 - **2026-12-05 08:22 UTC：** [474968 同一真实固定g的五个后续实步](notes/2026-12-05-47496814885-five-more-physical-steps-at-the-unchanged-true-frame-metric-and-a-retained-unaccepted-direction.md)（780e23c1/e9c953e8）：.440689→.426041，独网.434240/.449022；六向五取、45新forward/40824新RHS、0adjoint；末图全τdet>.315004。第六向未取，保存当前6804响应与最后十QP，后续只补未分离cuts；不重旧解、不把这当ppm或reach。另47498381566在显式修后体新算硬帽长路，无PDE。
