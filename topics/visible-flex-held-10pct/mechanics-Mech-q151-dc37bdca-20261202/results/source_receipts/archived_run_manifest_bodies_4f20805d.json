@@ -6125,6 +6125,14 @@
       "producer_script": "contact_639_remaining_first_return_actual_resume_4f20805d.py"
     },
     {
+      "path": "results/runs/47509241740/extension-1-contact-H020-soft-free-out295-K36-actual-membrane-hotspots-1931/run.json",
+      "bytes": 7253,
+      "sha256": "c7c4e4e745f05e1f5aa5c2597c07ae1b1527566e41beea1e63d5484504516fef",
+      "git_blob": "e7260517636d6b47395eb5606d3862f44ea5e66c",
+      "source_commit": "96358686a69d0d456bef989a31ea59f9e3141486",
+      "producer_script": "contact_H020_K36_membrane_extrema_72_4f20805d.py"
+    },
+    {
       "path": "results/runs/47510675329/extension-1-a45-coupled-positive-wall-fold-from-measured-connected-pair/run.json",
       "bytes": 78062,
       "sha256": "5fe95d64dfdc176126debe4d5ea15920974fad8fbd06575187cd025cfcfbb905",
