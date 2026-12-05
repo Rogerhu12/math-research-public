@@ -86,15 +86,19 @@ class Layer:
             determinant_lower=[961,10000],hard_identity=[float(self.k[3]),float(self.k[-4])])
 
 class Surface:
-    def __init__(self,S,wide,index,out,counters):
+    def __init__(self,S,wide,index,out,counters,reader=None):
         self.index=index;self.S=S;self.out=out;self.counters=counters;self.serial=0
         left,right,lo,hi=cap.joint.model.donors(S,wide)
         self.M=cap.joint.model.mat.Material(left,right,.18,lock=.001,stop=.0017,ramp=.0017)
-        self.orbit=cap.joint.model.ray.Orbit(S.center,S.r,.18,lo,hi,36,63)
+        self.orbit=cap.joint.model.ray.Orbit(S.center if reader is None else reader,S.r,.18,lo,hi,36,63)
         self.counters['inverse_search_tables']+=1
         self.memory=OrderedDict();self.saved={};self.baselines={}
     def seed(self,x,u,W):
         self.baselines[digest((x,u))]=W.copy()
+    def raw(self,x,u):
+        w,b,info=self.M.labels(x,u)
+        src,inv,Z,phi=self.orbit.evaluate(w[0],b[0],return_nodes=True)
+        return cap.joint.model.ray.compose(src,w,b),Z,phi
     def eval(self,x,u):
         x=np.asarray(x).ravel();u=np.asarray(u).ravel();key=digest((x,u))
         if key in self.baselines:
@@ -107,9 +111,7 @@ class Surface:
             self.counters['new_field_cache_hits']+=1
             with np.load(self.saved[key]) as z:W=z['W']
         else:
-            w,b,info=self.M.labels(x,u)
-            src,inv,Z,phi=self.orbit.evaluate(w[0],b[0],return_nodes=True)
-            W=cap.joint.model.ray.compose(src,w,b)
+            W,Z,phi=self.raw(x,u)
             if not np.isfinite(W).all():raise ArithmeticError('Nonfinite actual two-jet')
             name=self.out/f'actual-frame-{self.index}-{self.serial:04d}.npz';self.serial+=1
             np.savez_compressed(name,x=x,u=u,W=W,base_z=Z,base_phi=phi,input_key=key)
