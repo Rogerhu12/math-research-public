@@ -11,7 +11,7 @@ import r939_close_the_radial_speeds_and_transverse_projections_of_the_full_spind
 import r939_recover_ten_complete_spindle_worlds_and_test_integrable_polar_projections_with_the_actual_curvature_and_normal_balls as polar
 
 prev=mer.prev
-core=mer.core
+core=mer.fit.core
 tr=mer.tr
 
 
