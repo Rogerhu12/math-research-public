@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- **[R1324](results/R1324-an-exact-extended-flat-polar-collar-on-a-certified-macroscopic-thick-movie.md)**：明确固定新8bb度量及真正正宽平领，指定物体全时D/reach、δmat>.20177D与δE>0均有证；两帽和延长平领严格等距。主肩仍约.0038685，新目标全肩和原容差精化继续。
+
 - **[R1323](results/R1323-certified-thick-descendant-and-a-full-phase-one-ppm-polar-collar.md)**：新315片实体自身全时D/reach与宏材料商/像差已证；同58e/49b7目标的两帽及两肩材料v≥.999全角全相位达1ppm，256闭角胞实际全正。主肩约.003827，整体未完成。
 
 - **[R1325](results/R1325-a-flat-cap-arc-excludes-a-linear-curvature-onset-for-the-frozen-metric.md)**：帽填盘的Gauss映射度与面积公式在纯C²下排除固定58e保原未标卷帽的精确等距领；不排有限ppm近似。已改用正宽精确平领的新固定目标，继续全肩求解。
