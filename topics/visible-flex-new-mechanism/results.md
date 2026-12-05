@@ -236,3 +236,5 @@
 - [三个真变宽腰和同一参考上的十个整面网](<notes/2026-12-05-47481342636-three-complete-polar-surfaces-on-one-metric-with-genuinely-different-waists.md>)。末腰半轴实值 1.55395 与 .77866，细肩上的三阶段完整桥误差 .857/.787/.778，峰曲率约 19.78/17.96/15.00。两真新肩按原标的角二阶差尚大，初图没有保持另一存在性构造的 .56 厚度条。
 
 - [由原材料角上的空间角加速度恢复一整张肩面](<results/R939-two-periodic-integrals-in-original-material-arclength-recover-one-complete-cartesian-shoulder-from-the-angular-acceleration-of-its-spatial-frame.md>)。对真实 $X_{uu}=P(-P'T+P\ell N)$ 及两次径迹作周期原函数和径向五次插值；整圈角二阶偏差恰为输入的向量均值，全部六迹具有明确的误差上界。
+
+- [两个新肩角二阶差的来源及全周期标架修复](<notes/2026-12-05-47482633014-the-widened-shoulder-two-jet-error-is-at-the-shifted-transition-and-decreases-under-periodic-frame-reconstruction.md>)。固定真材料标后，最大差落在旋转后的陡变角带；原位置的角二导跨网约 32，标架模型只差 .00505/.00656。8192 角的周期切向重建把同网对框误差降到 .01096/.01331。
