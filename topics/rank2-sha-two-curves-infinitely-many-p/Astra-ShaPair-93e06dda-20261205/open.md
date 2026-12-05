@@ -53,3 +53,8 @@ R21现把原germ写成固定平面源的真实第p迹矩，完整Q₂仍负责�
 R22已支付同一固定源在任意固定h的整精度，h=4足够原W阈值；固定多项式矩、归一分母及真实U单位逆共同组成整个计算。所缺依然是最终有权行列式而非各输入矩的跨p非零。不能把倒单位级数这一步隐藏后称原W是固定Frobenius单项，也不能抹去B的一层p分母。
 
 R23表明全角正能量在固定p的指定商上只占趋零的比例；真实角高阶差的有界primitive也已排除。但原失败只在商上要求depth≥4，并不提供该有界primitive。新算术输入须控制原商的二次系数，不能用完整packet的complex能量。这里辅助Q是Gaussian分裂，R6的原C_q为惰q，二者未有可倒用的直接矩比较。
+
+
+### R24 and the current ordinary interface
+
+R24 removes exact characteristic-zero vanishing for every large ordinary study prime, including the full original centered combination. It gives size ≍p at all embeddings and a growing Kummer orbit, but the abelian field below still grows and the matched local condition is not transported to all character embeddings. A proof must still bound the actual matched valuation for infinitely many p. Next use the full original R36 trace and its genuine Artin–Schreier cancellation, not an arbitrary rational function with the same pole order. In parallel, #85 R18's new H_Q gives an actual first augmentation moment; it is not the Θ of R23.

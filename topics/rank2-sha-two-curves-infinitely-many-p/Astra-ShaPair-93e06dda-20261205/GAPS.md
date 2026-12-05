@@ -105,3 +105,10 @@ R15把两原有限测试向量的全部local Gauss因素与固定尖点频率精
 ## R23的投影范围
 
 新输入是实际固定向量的全部固定角Hecke相关及指定p商的统一谱质量上界；它证明了为什么完整角能量的正下界不能原样投到该商。全packet四差primitive范数必须增长，但原usual双失败只给商的增广深度，不给有界primitive。Gaussian分裂Q与R6惰q也须保留区别。原跨p非零缺口没有缩短。
+
+
+## R24 audit: complete centered ordinary witness
+
+**Proved:** the actual center is O(p^(-1/4)) at every complex embedding; S₂,S₃≍√p and C_d≍p for each original d, all large ordinary p. The exact μ_((p−1)/4) Kummer action gives degree ≥(p−1)/12. Under actual usual-primary infinitude, the original branch's order-four Mellin vanishing forces S₂∈π² and S₃∈π, and every Kummer translate of C_d is in π² at that same place.
+
+**Still missing:** infinitely many original matched valuations below the failure threshold. Neither a nonzero short representative nor the archimedean bounds nor the Kummer orbit norm supplies this: the remaining cyclotomic/abelian field grows, and the genuine branch conditions at the other character embeddings have not been identified. New #85 R18 supplies the actual first toric moment m₁(H_Q), not its infinitude of nonzero values.

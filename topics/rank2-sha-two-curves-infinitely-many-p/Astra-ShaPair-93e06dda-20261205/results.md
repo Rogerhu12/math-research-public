@@ -45,3 +45,8 @@
 - **R22（已证明，中间结果）**：[全原阈值精度的固定Vandermonde矩](results/R22-fixed-vandermonde-moments-at-the-full-original-threshold.md)。两个真Picard–Fuchs级数在$x$阶≤p−1由固定h+1个归一多项式矩模p^h重建；偶周期归一分母恰一层p，保留而不假设整性。R21同一固定源的有限多jp迹矩以模p^h恢复原g；在真单位逆和原参数中Lagrange取系数，第一列误差p^h、第二列p^(h−1)，完整W误差仍p^h。h=4精确覆盖原失败阈值，无无限非零结论。
 
 - **R23（已证明，中间结果）**：[真实角Hecke相关与原order-p商能量](results/R23-actual-angular-correlations-and-the-original-order-p-energy.md)。在#85 R16同一整数Θ上，任意固定多个真实Gaussian角的相关主项为球面矩乘积，误差统一为$O(\sqrt{I/Q}+Q^{-1})$；全细层新旧谱和norm字符均支付。显式正谱密度及Fejér窗给指定order-p商谱质量$\ll_t(p/\log Q)^t+Q^{-1/4}$；全packet的固定角四差primitive至少大$(\log Q)^{7/2}$。不把完整角正能量、商复非零或此上界当原二次增广非零。
+
+
+## R24 — Complete centered ordinary trace: uniform size, degree, necessary local valuations
+
+[Full proof](results/R24-uniform-complex-sizes-and-degree-of-the-original-centered-trace.md). For every sufficiently large good ordinary study prime and each original curve, the two complete centered components have size comparable to √p at every complex embedding, while their original combined witness has size comparable to p. The proof gives a uniform p^(-1/4) cancellation bound for the actual center and a Kummer orbit of degree at least (p−1)/12. Actual infinitude of the usual primary group forces the separate component valuations ≥2 and ≥1. These do not bound the original matched valuation above; the target remains open.
