@@ -649,7 +649,7 @@ K65/M9增广空间内，90°、.005 mm的局部幅反力极小仍为+7.53033 µN
 | [90°，.00218](results/source_receipts/a90_h00218_connected_internal_well_saddle_and_barrier_4f20805d.json) | 6.99249／8.05287 | −.20474／+.29751 | 4.44863×10⁻¹¹ | .54964% | −.22287 |
 | [45°，.00285](results/source_receipts/a45_h00285_connected_well_saddle_and_barrier_4f20805d.json) | 6.60627／8.07642 | −.31214／+.49876 | 1.35542×10⁻¹⁰ | 1.33434% | −.30531 |
 
-两处定幅截面均正定，局部减薄均使 $R$ 上升。60°、.001909 mm在幅8.44416–8.75837 mm测得反力由负转正，另一侧仍为负值。[60°三截面](results/source_receipts/a60_actual_3745_wall_reaction_and_three_positive_thickness_sections_4f20805d.json)
+两处定幅截面均正定，局部减薄均使 $R$ 上升。60°、.001909 mm，保持原弦系数.1682177821的仿射支接得受限近满幅井，$C=8.594315$ mm，径向刚度+.88497 μN/mm。固定$C,S$的3736维截面正定；第3745个弦方向在自然度量下的独立分量尚未辨清，解除弦约束后的局部稳定性与本厚势垒待测。[定厚仿射支与两源切线](results/source_receipts/a60_actual_connected_minimum_with_original_chord_4f20805d.json) · [60°三截面](results/source_receipts/a60_actual_3745_wall_reaction_and_three_positive_thickness_sections_4f20805d.json)
 
 ![冻结17个临界中心的原生与源积分空间序列](results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/free_fold_original_and_source_ring_resolution_4f20805d.png)
 

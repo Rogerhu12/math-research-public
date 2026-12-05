@@ -81,7 +81,7 @@ H150规定等距族的参考弯垒为 $B=0.168745121242193(h/0.6\,{\rm mm})^3$ J
 
 45°、厚.00285 mm时，三个正定截面在幅5.03293、7.45684、8.26481 mm的G5放松反力为+.68560、−.13847、+.11976 µN。两源及余力传播估计均保留符号。各点从自己的同幅场降厚。从同一中间场，左支实接鞍6.60627 mm，右支实接井8.07642 mm，G5径向刚度分别为−.31214、+.49876 µN/mm。鞍减井1.35542×10⁻¹⁰ J，占本厚规定族弯垒1.33434%。定厚两根已收，折点厚度及空间比较待测。[实鞍、井与势垒](../../results/source_receipts/a45_h00285_connected_well_saddle_and_barrier_4f20805d.json) · [左支双源反力括区](../../results/source_receipts/a45_h00285_continued_saddle_bracket_4f20805d.json) · [连接右井](../../results/source_receipts/a45_h00285_connected_near_full_minimum_4f20805d.json) [实截面与余力估计](../../results/source_receipts/a45_h00285_joint_three_measured_sections_and_reaction_brackets_4f20805d.json)
 
-60°、.001908991 mm自同一中间场向两侧续至8.01998、8.75837 mm，三个固定截面的径向刚度均正。8.44416至8.75837 mm夹住由负转正的反力；已测左侧仍为负，鞍、井两根的能差待测。[三个实际截面](../../results/source_receipts/a60_actual_3745_wall_reaction_and_three_positive_thickness_sections_4f20805d.json)
+60°、.001908991 mm自同一中间场向两侧续至8.01998、8.75837 mm，三个固定截面的径向刚度均正。固定原弦系数.1682177821的仿射支已从中场接至$C=8.594315$ mm的受限井，线性位置分辨.001041 mm、G5能量4.2118351×10⁻⁹ J，3736维固定$C,S$截面正定。第3745个弦方向的独立余量仍未辨清。左侧实截面仍为负反力，尚无同支实鞍与本厚势垒。[受限井的原弦与分能](../../results/source_receipts/a60_actual_connected_minimum_with_original_chord_4f20805d.json) · [三个实际截面](../../results/source_receipts/a60_actual_3745_wall_reaction_and_three_positive_thickness_sections_4f20805d.json)
 
 ## 5 原报告的边界名称
 
