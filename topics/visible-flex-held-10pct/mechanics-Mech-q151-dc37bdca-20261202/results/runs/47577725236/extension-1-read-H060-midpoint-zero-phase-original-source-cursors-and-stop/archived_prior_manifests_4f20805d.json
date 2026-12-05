@@ -1,0 +1,8 @@
+{
+  "source_commit": "d8f3b70ac2d3ae944d1bc79a204c4b43b597acd7",
+  "retained_current_manifest": "results/runs/47577725236/extension-1-read-H060-midpoint-zero-phase-original-source-cursors-and-stop/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2254,
+  "tracked_directory_before_bytes": 198737598,
+  "registry_sha256": "09a87381b2b614a6c19ed81eda3a425401c81b25ec9b0c19734bf45fb4ba5d3e"
+}
