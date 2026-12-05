@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [Transported true rim jets, bounded turns, and five positive meridian clocks](results/R939-transporting-the-true-rim-jets-and-bounding-the-planar-turn-reduces-five-physical-curvature-peaks-while-equal-meridian-length-alone-increases-the-full-strain.md) The bounded-turn bodies reduce the five held curvature peaks to 4.99–7.96. A separate equal-length construction lowers the central squared-speed ratio to 1.095 but increases the full metric error.
+
 - [Five true quarter-shifted waists and counterrotated polar joins](results/R939-five-true-quarter-shifted-waists-and-counterrotated-polar-joins-close-their-rims-but-the-physical-curvature-and-common-tensor-fail.md) Both angular phase laws recover all six hard traces. The independent common-tensor errors are 2.2790 and 1.3782, and the true shoulder collar still has large curvature.
 
 - [A true quarter shift and a shorter polar displacement](results/R939-the-true-quarter-shift-of-the-wide-waist-and-a-shorter-polar-translation-pay-the-two-motion-bounds-at-the-same-endpoints.md) One pair of compact and expanded frames pays a marked displacement above .9323 and an unmarked Hausdorff gap of at least .3715 under a diameter upper bound of 2.997.
