@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [Three moving spindle and cone sections exclude a thick completion at the original pole height](results/R939-all-three-spindle-and-cone-sections-at-the-original-pole-height-exclude-a-thick-completion-in-either-global-normal-orientation.md) Run 47481497143 builds both complete curved joins at each time, then excludes both possible global normal orientations from hard witnesses alone.
+
 - **已证明** [两整球scale伴随及Cartesian形导](results/R939-two-exact-cylinder-adjoints-give-the-whole-spherical-scale-mismatch-a-cartesian-shape-gradient.md)（fbf6fdc2/11422132）：两个同一精确DtN算子的adjoint纳入全部极尾和共同参考的移动评价；得到固定物料stress S及任意多真实XYZ列的导数。真正同g帽的δI=0不等于共同图的帽scale不变；有限图须另付两谱畸变、全域chart与sup误差。
 
 - **数值** [两可变非圆极盘与整个移动桥](./notes/2026-12-05-47481100143-two-noncongruent-spindle-polar-disks-retain-their-entire-shared-metric-while-the-moving-bridge-misses-the-full-tensor.md)的九帧同一度量在真帽误差 $<7.7\,10^{-14}$，整球 $.158664/.158959$；包含一次失败后的完整恢复回执。
