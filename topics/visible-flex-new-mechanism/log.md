@@ -152,3 +152,4 @@ Native98实际public/private 07:48:49/48，四规则/QUEUE同，08:48:48前再pu
 - root 475145纯读45旧场揭κ1.407859，正式d96756a8；475112七首次幅全拒旧r=.736门，正式1e7d3294；结论均直推，不能以纯改标修真实曲率。
 - root 新47515427329恢复475127五实形+475117原标，固定真实I0，完整双材谱/精确全域逐层坐标证；仅科学Actions需求新增根外workflows，根§2授权，旧方程/面积/物步不重。
 - Native106真pull两库11:27:07、四文件同、push ddcbee4e，正式132b95d7；完整H前态29ad83a0/6ea4a4ad保后更新241cbb7e，open/results同步；三支新空间/九时/真实受体持续，未完成。
+- 475156 真整扇模型 1545 行/270 控，七幅实拒；新的独立终峰 1.400675，十云同固定度量 .110451，完整工件与正式记录 [7de29667](notes/2026-12-05-47515682205-a-sector-field-exposes-a-persistent-terminal-focal-peak-on-the-reference-patched-spindle.md)。
