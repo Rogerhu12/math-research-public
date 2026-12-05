@@ -45,7 +45,7 @@
 
 - R65两原真实乘法Mellin=M137M219；同一H=ΣP137,nP219,n uⁿ/n!落disc6紧quaternion曲线，保全old theta相位。精确同指标arch平均/全位radius已付；实际KS/Igusa给u=Ω²log q12及原section的ΩH标架，ordinary整图同源。惰/非principal费用未消。
 
-- R66同一old BP函数全q/n可用，原首导阶=Tr V modM阶，bad迫Z_q∈(F−1)²；共同超奇异主部、全Witt留数和单一ST导数均付。R78以真Gauss–Manin及同步Eisenstein行装入一个固定old域，完整角权保留；实际非零仍缺。
+- R66同一old BP函数全q/n可用，原首导阶=Tr V modM阶，bad迫Z_q∈(F−1)²；共同超奇异主部、全Witt留数和单一ST导数均付。R78以真Gauss–Manin/同步Eisenstein行装入固定old域；补篇给两原任意多q行的允许阶数非零minor。共同列本来模pⁿ同一，s阶det无条件有(s−1)n_p；全bad总s n_p只多n_p。模pⁿ非零仍缺。
 
 - R67同一交叉截面属固定 $\mathrm{AI}_K\tau_D$ Artin包；左右torus已分清，真左第n角色为 $\psi_{137}^{2n+1}\mathrm{Nm}^{-n}\tau_D^{-1}$，两原L因子含old处一致。R68用同一fixed selftwist和全split-place depletion消尽额外genus，原jet=2倍单一full toric period。原Mellin低阶仍缺；adjoint/Stark单位不能代替。
 
@@ -63,13 +63,13 @@
 
 R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通常primary有限。联合目标失败使某有限S对应同一AP的两原U_q全轨道tensor都被1244杀。剩余只需每S在该AP找一个q、某原行1244T≠0；尚未证明。同p诸q共享原Γ，不能按独立试验计数。
 
-R77相容原像与R79有限代数源障碍均已付；缺把真实无限解析族约束到可排范围的桥梁。R78固定域全角读数仍须非零，继续其真非对称部分及净height。
+R77相容原像与R79有限代数源障碍已付；缺无限解析族的独立约束。R78特征零minor已非零，正核有效阶数和同一矩阵全位净height，不能把其先验共同因子当bad增益。
 
 ## 实际同步与规则
 
-15:27重建公部分克隆，R72–74已native pull/rebase推送；私最近真pull14:54。15:46起终端离线，16:20重试仍502；按新main校规则CAS补交，不记pull，恢复即补私小时同步。评论限流已解除。
+公最近真pull16:25，bffbcb6c，根/题面未变。私16:24新克隆后的pull失败、完整索引129MB且status被137杀；最近真pull仍14:54。16:47仍502，16:49恢复后重建两库，私改no-checkout后先建稀疏索引；同步进行中。接口提交不记pull。
 
-- public_read_commit: 1c3c1329874cfc3ba046eff663a69b183e5f3406
+- public_read_commit: bb097914c5d5f995020a2adf1e51b5be296cf50b
 - private_read_commit: 390dcdc2733d5a16e73f0f016a21c89729ce0da5
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

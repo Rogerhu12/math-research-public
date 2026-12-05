@@ -406,3 +406,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ## R79：原 compact 截面没有有限个代数物理差分原像
 
 [完整证明](results/R79-no-finite-algebraic-sources-for-the-original-gaussian-differences.md)。任有限个不同split ray-prime真方向γ_i及任正次数r_i，不存在代数Hodge germs Y_i使 $f=\sum_i(T_{\gamma_i}-1)^{r_i}Y_i$。归一域迹先将任意代数cover下降同余塔；真双曲小球principal-value Petersson投影处理所有内部极点并与Hecke相容。对全部有限层holomorphic v，原Petersson相关系数的Z^m和绝对收敛且逐T_i不变，在f上是正球谱密度乘积；故分开整个有限image之和。旧421b R46的单方向方法已归先。若R77所有物理源代数，则必有无限非零源且cover degree+polar degree至少随激活阶k_i增长，不能全为ℓ_i的统一多项式。未证明R77原像具有所需代数性或复杂度界。
+
+
+### R78 补篇：两原允许阶数的非零耦合 minor 与无条件基线
+
+[完整证明](results/R78-supplement-nonzero-coupled-minors-and-their-unconditional-baseline.md)。在同一old域和任意有限研究p集上，同步选任意多实际q；完整PSL₂(F_q) Gram及原两T₅特征值给2r行独立，真实μ₄旧相位和Ratner乘积轨道证明允许k≡−1 mod m的列仍张满。故有非零2r阶minor；同一原全角首导使全bad时所有项模pⁿ为零。root另证所有列无条件已模pⁿ相同，det先有(s−1)n_p，bad总s n_p只多n_p；不得把行数乘大直接算净益。正平方相对范数保真正非对称读数，但还须付q分母、阶乘和固定坏位。

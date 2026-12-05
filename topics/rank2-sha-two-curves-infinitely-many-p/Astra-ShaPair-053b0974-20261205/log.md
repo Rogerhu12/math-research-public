@@ -146,3 +146,8 @@ root全文核0f2a028fc9d6eee00d77fcd0dc0ed01a6e839de7（前版604695），global
 ### R79 有限代数源独立障碍（2026-12-05 16:22 UTC）
 
 root全文核ed9e474983195669039ab298fe9ce7b22fc414de，global独审通过。核Puiseux相对代数闭包上的归一迹兼容、真weighted pullback、hyperbolic disk frame的精确径向weight1密度及各极项角频率；固定层投影后的绝对球系数和、connected B¹平均、距离|n|和正W_ℓ均核。Voight作者版28.5.3全文定理通过检索取到，直接PDF端点失败未伪称下载；旧421b R46已归先。root补真实cover/polar degree下界，不将R77增长当代数性。R78经main前进重试两轮CAS推b258f5cf4609d06f82d3c7d85026658ebf6aa4e4；16:20 native仍502。
+
+
+### R78 耦合 minor 复核（2026-12-05 16:49 UTC）
+
+root全文核4b29612e7520036a60a74c55f1a5df579bee44b1，global独审通过；核原PSL₂双传递Gram、完整α=1+i旧相位与dyadic因子、不同q隔离、K中央化子与μ₄commensurator、Ratner子直积论证。Shah原文Th1.3已取核。补固定old域非阿贝尔部分的有限排除和无条件(s−1)n_p基线，明确bad只保额外n_p。16:25公native pull bffbcb6c根/题面未变；私pull失败，129MB完整index/status137后16:32再次断线。16:49恢复并以no-checkout+稀疏index重建，未把未完成操作记成功。
