@@ -9,6 +9,8 @@ from collections import OrderedDict
 import hashlib
 import json
 import os
+import shutil
+from pathlib import Path
 
 import numpy as np
 
@@ -41,6 +43,10 @@ class CandidateActualReference(actual.TrueFrameReference):
             regular_everywhere=None,
             candidate_chart_certificate_pending=True,
             no_previous_world_certificate_transferred=True)
+        restore=experiment.cfg.get("restore_current_actual_reference") if serial==0 else None
+        if restore:
+            self.restore_definition(Path(restore),anchor_field)
+            return
         g,dg=self.tensor_from_jets(anchor_field["W"])
         file=self.folder/"fixed_true_frame_reference.npz"
         np.savez_compressed(file,
@@ -57,6 +63,68 @@ class CandidateActualReference(actual.TrueFrameReference):
             physical_frame_ode_step=.018)
         self.definition_sha256=hashlib.sha256(file.read_bytes()).hexdigest()
         self.save_manifest()
+
+
+    def restore_definition(self,directory,anchor_field):
+        file=directory/"fixed_true_frame_reference.npz"
+        manifest=json.loads((directory/"fixed_true_frame_reference_manifest.json").read_text())
+        digest=hashlib.sha256(file.read_bytes()).hexdigest()
+        if digest!=manifest["definition_sha256"]:
+            raise ArithmeticError("The retained actual-reference definition hash changed")
+        with np.load(file) as z:
+            pairs=[
+                (z["anchor_physical_coefficients"],self.coeff),
+                (z["reference_chart"],self.chart.coeff),
+                (z["reference_shift"],self.chart.constant),
+                (z["original_shape"],self.R.data["shape"]),
+                (z["original_reference"],self.R.data["reference"]),
+                (z["source_points"],self.E.source_points),
+                (z["physical_basis"],np.asarray(self.E.cfg["physical_basis"]))]
+            if any(not np.array_equal(a,b) for a,b in pairs):
+                raise ArithmeticError("A retained actual reference belongs to another world or chart")
+            if (float(z["anchor_time"])!=self.anchor_time
+                or int(z["anchor_time_index"])!=self.anchor_index
+                or int(z["reference_angular_nodes"])!=self.E.cfg["reference_angular_nodes"]):
+                raise ArithmeticError("The retained actual anchor sampling definition changed")
+        if not self.certificate.get("regular_everywhere"):
+            raise ArithmeticError("The unchanged actual anchor lacks its retained chart proof")
+        shutil.copy2(file,self.folder/file.name)
+        self.definition_sha256=digest
+        self.restored_definition_origin=manifest
+        self.gradient_checks=manifest.get("independent_reference_gradient_checks",[])
+        retained=self.folder/"retained-queries";retained.mkdir(exist_ok=True)
+        candidates=list(directory.glob("true-frame-reference-query-*.npz"))
+        candidates+=list((directory/"retained_true_frame_queries").glob("*.npz"))
+        copied=[]
+        for query in candidates:
+            with np.load(query) as z:
+                definition=str(z["reference_definition_sha256"])
+                if definition!=digest:
+                    raise ArithmeticError("A restored paired query belongs to another anchor")
+                coords=z["coordinates"].copy()
+                key=hashlib.sha256(coords.tobytes()).hexdigest()
+                if key!=str(z["query_sha256"]):
+                    raise ArithmeticError("A retained paired query has different coordinates")
+                needed={"anchor_world_six_jets","anchor_original_metric",
+                        "anchor_original_metric_gradient","anchor_chart_jacobian",
+                        "anchor_chart_hessian","anchor_core_mask"}
+                if not needed.issubset(z.files):
+                    raise ArithmeticError("The retained query did not preserve its paid physical jets")
+            sha=hashlib.sha256(query.read_bytes()).hexdigest()
+            target=retained/(sha+".npz")
+            if key in self.query_files:
+                if hashlib.sha256(self.query_files[key].read_bytes()).hexdigest()!=sha:
+                    raise ArithmeticError("Two retained queries disagree at the same input")
+                continue
+            shutil.copy2(query,target)
+            self.query_files[key]=target
+            copied.append(dict(name=target.name,bytes=query.stat().st_size,sha256=sha))
+        self.restored_query_records=copied
+        self.save_manifest()
+        print("RESTORED_ACTUAL_CANDIDATE_REFERENCE",json.dumps(dict(
+            definition_sha256=digest,paired_queries=len(copied),
+            new_reference_equations=0,new_physical_anchor_queries=0,
+            unchanged_current_actual_midpoint=True)),flush=True)
 
     def save_manifest(self):
         record=dict(
@@ -85,6 +153,16 @@ class CandidateActualReference(actual.TrueFrameReference):
             fixed_spectral_temperature=self.temperature,
             former_reference_queries_are_not_loaded=True,
             current_physical_evaluation_is_not_a_continuous_position_error_bound=True)
+        if hasattr(self,"restored_definition_origin"):
+            origin=self.restored_definition_origin
+            for key in ["anchor_parent_run","anchor_field_pattern","anchor_candidate_serial"]:
+                if key in origin:
+                    record[key]=origin[key]
+            record.update(restored_unchanged_reference=True,
+                current_restore_candidate_serial=self.serial,
+                restored_paid_target_queries=len(self.restored_query_records),
+                restored_query_records=self.restored_query_records,
+                restored_definition_source=self.E.cfg["selected_input_run"])
         (self.folder/"fixed_true_frame_reference_manifest.json").write_text(
             json.dumps(record,indent=2)+"\n")
         return record
