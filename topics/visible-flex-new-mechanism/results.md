@@ -185,6 +185,8 @@
 
 ## 2026-12-05 13:49 UTC：48个独立材料峰的原位诊断
 
+- [A single terminal waist circle excludes three-sixteenths with both shoulders released](results/R939-the-contracted-spindle-cannot-advance-even-its-first-marked-waist-circle-by-three-sixteenths-with-two-completely-free-terminal-shoulders.md) On both contracted inputs, 48 positions without normals exclude relative error .005. Early-rim position and normal data give stronger bounds.
+
 - [Three native circles exclude thirty integer advances on both compact spindles](results/R939-three-native-circles-on-the-contracted-spindles-exclude-thirty-advances-and-allow-a-smaller-test-of-independent-polar-poses.md) The revised tables include both hemispheres. Eight independent poses at smaller advances did not yield simultaneous marked-amplitude and path/contact margins.
 
 - [Both contracted spindles have new paths excluding a three-sixteenths shoulder advance](results/R939-the-new-short-paths-on-both-contracted-spindles-exclude-the-same-three-sixteenths-shoulder-motion-that-pays-the-waist-amplitude.md) On the same two terminal marks, new conditional 16-edge paths force relative error above .01544955 and .01538138. A .001 neighborhood of their interior initial vertices and of the two terminal positions is still excluded.
