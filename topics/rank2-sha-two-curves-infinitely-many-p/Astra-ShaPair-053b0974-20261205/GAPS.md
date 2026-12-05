@@ -341,3 +341,8 @@ Mahler pairing先在每一strict weight disk选h，再用ST开盘半径作连续
 ## R99 固定字母集与主导数之间
 
 新格同时改α和barα处，未用一元norm界直接升级二元取消；两原S_d的D_d逆因子逐个保留。所有finite Heisenberg operators按mod2Λ′记相位，零frequency的新theta character确为零。trace capture只沿同一p任意compatible c lifts用有限集，排除r<j，不假定p方向的生成。得到的W树虽全取固定有限值，树标签仍可有无限复杂度；Mellin前四阶的实际约束尚须独立处理。
+
+
+### R98 有限marker采样的量词
+
+8个leading quartic总有一个unit只检测给定log向量；非central character的unit component可以另选。真实联合像cokernel已付，个别inverse非代数性不能传给局部变tuple。多支曲线须先逐支A-analytic，再把全部local Green矩阵相加用同一权；固定有限S中的local linear combinations不能涵盖无穷p的逐支选择。

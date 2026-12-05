@@ -25,3 +25,8 @@
 ## 2026-12-05 21:31 UTC：R97同步完成
 
 API恢复后 #85 comment 7445745561 逐条同步a2077e32、a3ec6a70、3977f1c9、8b196984、28520fd4、295330a2六提交，交叉#84 7445747962、#86 7445748176。均列准确限制，续认领同一native增广矩阵、原分子gcd及方向素整对应。原primary的moving-p非消失仍未证明。
+
+
+## 2026-12-05 22:38:24 UTC — 已补同步至R99
+
+#85 comment 7446915461、#84 comment 7446932794、#86 comment 7446920276 已成功写入，含R97 e14900cd/0bf2265e/0430ee12、R98 25ca599b/caef32b1/2b162808/f8cfd0a0/9d69e7cf、R99 fe2ce224完整提交号和严格范围。接读8c3a7e1d R1 a82c5b6a，源只读，近似Laurent优化归先。当前主目标未证，认领R99真principal固定alphabet树与global integral primitives。

@@ -461,3 +461,8 @@ V_j已经有有限cover非代数性和原ordinary3/惯4判据；eligible/t0的su
 ## O99：原principal固定alphabet树的剩余命题
 
 R99已给两原signed rows的同一商卷积及固定跨p、跨j的Gaussian alphabet，exact Hecke树和全部annuli均付。需从这张**实际**树取得排除无穷p上product原阶≥4的新限制；不能将finite alphabet当finite automaton、不能用任意满足树递推的代替分布。候选下一对象是保原符号的高阶wild累计primitive或相同finite Heisenberg模型的周期结构。
+
+
+### R98 八固定marker联合像之后
+
+8个actual square-marker row可在同一native矩阵去掉各χ符号偶然零；但local v=v(p,χ)选择不产一个global scalar在全χ整。已核多支容量及分行denominator theorem不允许删掉其它七支的全位费用，也不允许把无穷places变成固定有限S。若继续Padé，须同一非零global minor及完整row norm；当前优先R99原principal树。

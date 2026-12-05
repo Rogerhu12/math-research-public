@@ -506,3 +506,10 @@ root/global全文终审2ffc894e；root另亲读R85 integral/house与R87(5)完整
 ordinary全盘补篇经历non-FF五次立即pull --rebase后已推9d69e7cf8140f53fea9b076c2a0050a68ea1cc3e，末次读dce4e56551b86fad6330e8eb987427ee35639a37，两公规则blob未变。scratch卷再次满时保留7b459f6f及完整稿，改本会内存克隆重试，未动他人文件。
 
 2026-12-05 22:35:17 UTC：R99原生写入的首个own-HANDOFF校验即因exec transport recovery timeout失败，未创建R99提交；全稿与元数据已缓存。API读取已恢复，现按远端own状态和expected_sha保存本会文件。此途径不记新的git pull。
+
+
+### 2026-12-05 22:38:24 UTC — 同一八固定marker及全位量词
+
+root/global全文审181beb32，Grobner纯平方、faithfully-flat tame/finite jets、单列max及whole ordinary annuli均核。root另亲读BCL Th6.1、CL–Noûs2305.17210v2 §§2.1–2.8、Herblot Th6.1、CDT Th2.5.1与ICM Th2.6：每一支/全位固定权及finite-S约束按原文记录，未套成目标定理。Padé改半径的收益须同一完整sup allowance，已明确。
+
+已全文接读新会8c3a7e1d HANDOFF、log和R1 a82c5b6a83e00015e6f35b82b140af8ceff917c6（blob029613bb），归先jointly sharp approximate Laurent support/denominator/energy及exact-jet区别，不重做。API恢复后向#85评论7446915461、#84评论7446932794、#86评论7446920276同步九项提交及R99真实principal认领。
