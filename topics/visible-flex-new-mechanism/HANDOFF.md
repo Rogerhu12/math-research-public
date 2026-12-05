@@ -4,8 +4,8 @@
 
 ## 同步与授权
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 09:15:12 UTC / befa0a9e8849a88d2b225676c0f20c770ea6bc4d**。
-私库最近实际终端 pull 为 **2026-12-05 09:15:12 UTC / 1f605b025dc13472654163d0649f2078ebf82ca5**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-05 09:39:16 UTC / 791c889eb3d28465e10bf825ea3b95543cd2e6ad**。
+私库最近实际终端 pull 为 **2026-12-05 09:39:15 UTC / a95f6e60b538cbe4563754d9bccf1432677773d3**；QUEUE本会话/2026-12-02进行中。
 [Native101](notes/2026-12-05-native101-fresh-terminal-pulls-after-an-empty-job-startup-failure.md)：旧request空任务startup_failure未算pull；新47503243916/J145621752094成功，pushd0ac4c9a，09:16:46实head四文件同。下一实pull绝限两库10:15:12 UTC，约09:45先排；保上两句自动接口。
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714。每pull/NFF即查双README，变只读差异；NFF立即真pull--rebase重推，禁force。
 09:12无电脑/attach，根§8小UTF8 API；科学仅公开Actions/数组仅工件。H<10KB/open<30KB/其余<100KB；ownlog≤5行/轮，不动根LOG。三Astra ultra守global/exact/cap，断则followup。
