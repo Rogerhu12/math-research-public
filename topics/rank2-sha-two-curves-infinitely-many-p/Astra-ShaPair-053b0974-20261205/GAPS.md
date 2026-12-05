@@ -361,3 +361,6 @@ Mahler pairing先在每一strict weight disk选h，再用ST开盘半径作连续
 ### R99 双轴整性保相位与阶数
 
 反射ρ来自不同D_d的两原opposite generators，不能将它改成−1。η固定有限但不先假root of unity；只用除去固定支持后的双轴unit。r=4仅是product总阶条件，不等价两原各阶≥2。augmentation-zero primitive唯一且整，不继承W_j的固定house。I⁴矩检测为模N整式，并非普通复数矩精确为零。
+
+
+R99 mixed primitive三β是同p内独立选择；不同frequency和不同层无须独立。U_b只在augmentation格为unimodular，不在全群环可逆。整primitive要求r>h；r=h缺零均值整性。house常数除B(p−1)外绝对，方向依p，仍不直接控制原κ的三次逆差分。

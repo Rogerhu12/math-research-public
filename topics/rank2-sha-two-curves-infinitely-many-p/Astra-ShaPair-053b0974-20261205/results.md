@@ -366,3 +366,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R99 补篇 — 固定有理斜率的周期性精确零
 
 [完整证明](results/R99-supplement-periodic-zeros-on-fixed-rational-slopes.md)。每个c*=219t2/(137t1)，取D*=4(137t1²+219t2²)，则所有大split p在(barπ/π)^j≡1 mod2D*的层上有原完整trace U_j(c*)=W_j(c*)=0；全p统一周期可取(Z[i]/2D*)×的exponent。限制原两theta section至实际一维t1,t2子群，原chirp恰degree D*，同一finite Heisenberg变换标量且F*(0)=0。仅用R87对任意degree-D* vector的intertwining，不假原两独立截面的eigenvector性质传至product。此为固定cell，非principal全和。
+
+
+### R99 补篇 — 三个兼容方向的实际原函数大小
+
+[完整证明](results/R99-supplement-three-compatible-directions-and-original-primitive-size.md)。每个大split p可一次选β1,β2,β3∈Zp×，对全部j和h≤3，原w_j的mixed zero-mean primitive在I^(h+1)前提下Gaussian整、保原Hecke树，house≤CB(p−1)√N log^h(2N) j log²(j+2)，N=p^(j−1)，C绝对。U_b=(σ^b−1)/(σ−1)在augmentation格det=1给整换向；独立β的每frequency inverse first moment仅O(logN)，Parseval和一次summable概率选择控制同一三元组全层。未把三个独立方向换成原κ重复三次，也没有断言跨p同一固定isogeny。
