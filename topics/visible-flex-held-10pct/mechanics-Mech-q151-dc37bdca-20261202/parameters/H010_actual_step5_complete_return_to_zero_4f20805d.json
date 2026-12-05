@@ -1,0 +1,60 @@
+{
+  "publication": "dd1b6994bb69e33f3ed9ea525da80129b26f97ce",
+  "readback_run": 47543295868,
+  "readback_job": 145746229066,
+  "readback_archive": {
+    "id": 15942378574,
+    "bytes": 30710,
+    "sha256": "037272e9a02232ea08b67b780739e93a3c6e07c1ff7e9acb72e0982a2e5cd021"
+  },
+  "original_producer_run": 47506555501,
+  "original_archive_id": 15941578769,
+  "original_archive_sha256": "74e3bdaabd5f5eeedbfb63ace1b7bfe873387576d876bc361388639ebedae01d",
+  "sources": {
+    "readback_manifest": {
+      "path": "results/runs/47543295868/extension-1-H010-read-original-out165-through-last-measured-control/run.json",
+      "bytes": 2171,
+      "sha256": "4804df2f0954edbc3b3ea6a35ed462a898b859a6a9ffc6474a584c744dd0786c"
+    },
+    "producer_registration": {
+      "path": "parameters/read_H010_actual_out165_through_last_original_control_4f20805d.json",
+      "bytes": 2096,
+      "sha256": "66c82b7166302e4a45a92885cbc7b422f4618578973248745a7dd35105e80bd5"
+    },
+    "prior_history": {
+      "path": "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/phase_history.csv",
+      "bytes": 11149,
+      "sha256": "b59101975618f2c0dc91e8f938b46433ed463835f737bea905117394c2bdad6d"
+    },
+    "prior_receipt": {
+      "path": "results/source_receipts/H010_outgoing160_and_actual_165_iteration65_4f20805d.json",
+      "bytes": 7840,
+      "sha256": "c2f8705ac3094efffefaee971a1c55f95d617d8301d1d8355120cd16622b2793"
+    },
+    "prior_registration": {
+      "path": "parameters/H010_outgoing160_and_actual_165_iteration65_4f20805d.json",
+      "bytes": 1223,
+      "sha256": "0976ef3b8874e9c871b2174f8d721d515ec2cb703f86f95860b3411095b4cb2a"
+    },
+    "status": {
+      "path": "results/runs/47543295868/extension-1-H010-read-original-out165-through-last-measured-control/output/H010_actual_160_to_last_control.json",
+      "bytes": 2423,
+      "sha256": "bb72627eee2b77065d7b72c07688b324b984ac4b77484834f57069da68784eb2"
+    },
+    "history": {
+      "path": "results/runs/47543295868/extension-1-H010-read-original-out165-through-last-measured-control/output/H010_original_measured_phase_history.csv",
+      "bytes": 24766,
+      "sha256": "1c93068241aa367733c5e6a7a61e5eaaddc69d366ea669e2827ade145ab3cfe4"
+    },
+    "comparisons": {
+      "path": "results/runs/47543295868/extension-1-H010-read-original-out165-through-last-measured-control/output/H010_actual_outgoing_return_comparisons.csv",
+      "bytes": 36564,
+      "sha256": "184a559e3cb016e8c137ca4c62fb77d0c7b4a3137d6f8a740e9d6ba99f60e4e3"
+    },
+    "new_sources": {
+      "path": "results/runs/47543295868/extension-1-H010-read-original-out165-through-last-measured-control/output/H010_new_return_field_sources.json",
+      "bytes": 62075,
+      "sha256": "f4191556465e215eabe36b3eb88b9a56e1b40c7c2e791881ed0d05e41ed02117"
+    }
+  }
+}

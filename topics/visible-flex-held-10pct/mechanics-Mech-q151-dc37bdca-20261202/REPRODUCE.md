@@ -893,3 +893,7 @@ node scripts/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805
 ### 批次215：实际前驱、松手与厚度
 
 [批次215复现](notes/reproduction_batch215_4f20805d.md)列真50°／待55°、真45°两类独立释放、四厚原73点对照及0.8 mm细角步。每个_job.json保留准确参数SHA。原55°搜索矩阵和当前位形区别记录，已受理场与原张量直接复用。
+
+## 批次216
+
+[原件、四接收器与四作业](notes/reproduction_batch216_4f20805d.md)登记完整H010首圈、五厚同角响应、H060五半幅与H020接触1024场。各接收器用对应parameters文件、工程根、正式结果路径可逐字重放。两接触续算仅用各自原场；H010细步独立从A出发。所有原件SHA、提交、R32实际pull与未收敛项见[发布收据](results/source_receipts/public_batch_216_sources_4f20805d.json)。

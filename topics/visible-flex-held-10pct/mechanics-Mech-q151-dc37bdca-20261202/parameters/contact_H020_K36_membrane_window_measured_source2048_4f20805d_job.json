@@ -1,0 +1,22 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H020_K36_membrane_window_measured_source2048_4f20805d.json",
+    "--plan-sha256",
+    "8838cf8c1fa9b0cb4151c03653e07607ea3f1c5ecc7660040d627df84ebc8375",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4"
+  ],
+  "name": "contact-H020-soft-free-out295-1931-from-measured-G5-2048",
+  "script": "contact_H020_K36_membrane_window_measured_source2048_4f20805d.py"
+}
