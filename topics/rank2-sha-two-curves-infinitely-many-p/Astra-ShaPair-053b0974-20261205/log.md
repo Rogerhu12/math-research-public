@@ -186,3 +186,7 @@ original 给出 cfe274a06d2ed897b7e10d2ccd71c4af69af7e64 的完整同一仿射�
 ### 2026-12-05 17:28 UTC — R78 有理列符号
 
 根与 global 分别全文复核 literature 的 e41a9ba022d6cca3d8249108e1f8d6c39ab5d48e。登记同一原 minor 的 sign 改号、精确 quotient 模公式和保留下来的全位 factorial；未混合不相容的两个预算。R82 已实际推至 963d6344，原登记时间更正为 native 提交的17:27。
+
+### 2026-12-05 17:31 UTC — R78 辅助 q 半径
+
+literature 全稿481d2ccd6dd7f17e68b8d49c541c71b3a86fc1c6经根全文读完、global独审通过。根核过[q]缩放各中间系数、Gauss分解群而非惯性、formal algebraic旋转到复杂Gram以及actual free-column minor的scope，登记原 q 导子费用的精确下极限。

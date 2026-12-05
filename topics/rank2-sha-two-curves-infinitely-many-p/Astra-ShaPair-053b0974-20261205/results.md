@@ -444,3 +444,7 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ### R78 补篇 — 有理列符号与严格扣净的部分首项增益
 
 [完整证明](results/R78-supplement-rational-column-signs-and-the-exact-partial-head-gain.md)。对同一原矩阵，在 $b-1$ 个指定行的细进程上仅乘 $\pm1$，保留非零及有效阶数窗口；除去 $h=s-b+1$ 个 bulk 列的真实 Mellin Vandermonde 后，all-bad 给恰 $b$ 个首项因子。Laplace 展开仍保 $h$ 行原 minor 的普通/惰全位阶乘基线；固定 $b$ 保首项，$b=s$ 则只留一行基线。此为同一实际 determinant 的精确交易，并没有独立的新原非消失。
+
+### R78 补篇 — 原全角行的精确辅助导子半径
+
+[完整证明](results/R78-supplement-the-exact-auxiliary-conductor-radius-of-the-original-angular-sector.md)。同一标记 q-star 在临界 Gauss 点的残余覆盖是 $Z=-y^q-1/y$，分解群在全部 $q+1$ 条线上传递；实际权的非零角 Fourier 分量、全 old Gram 与既有旋转独立排除下降。每条允许进程上 $\liminf v_q(A_k/k!)/k=-q/(q+1)$，故 $\liminf v_q(C_k)/k=2q/(q^2-1)$；两原行任意非零代数组合亦同。固定整数列组合的一个自由列 minor 同时在每个辅助 q 各有这个下极限，但未证明共用最坏列或最优精选列估值。

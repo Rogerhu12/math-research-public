@@ -636,3 +636,7 @@ R82 的 one-sided $U_i$ 已把 raw arch 费用降为 $C^n$，并保持同一解�
 ### R78 列符号：新增坏素数因子必须扣除保留行数的变化
 
 $rational\ \pm1$ 不另生有限位分母，允许细进程非零证明仍有效。但 cofactor 展开只留下 $h=s-b+1$ 行的原未改号行列式。固定 $b$ 的基线损失是已证公式的 $O_m((b-1)s\log s)$，不是对真实 valuation 的上界；$b=s$ 的全首项增益不保原二次阶乘项。
+
+### R78 原角 q 半径的 scope
+
+临界 Gauss 点使用完整分解群，不把分离残余扩张误称惯性。不同旋转的局部 Galois 置换经代数 formal coefficients 回到同一复杂原行，Ratner/Gram 才迫真实权常数而矛盾。结论是整条进程的半径与同一自由列 determinant 在每个 q 的分别下极限；不推出所有 q 的最坏列同时发生。
