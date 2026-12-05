@@ -1,0 +1,74 @@
+name: Enclose all fifty-seven transformed diameter slabs and the true polar receivers
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/enclose_both_genuine_waist_preserving_spindles_by_their_actual_transformed_receivers_and_all_retained_center_slabs_20261205.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  complete-size:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 18
+    env:
+      SRC: topics/visible-flex-new-mechanism/scripts/r939_enclose_the_complete_diameter_of_two_nonlinearly_contracted_spindles_from_all_fifty_seven_certified_center_slabs_and_the_true_transformed_receivers.py
+      CFG: topics/visible-flex-new-mechanism/computations/enclose_both_genuine_waist_preserving_spindles_by_their_actual_transformed_receivers_and_all_retained_center_slabs_20261205.json
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_enclose_the_complete_diameter_of_two_nonlinearly_contracted_spindles_from_all_fifty_seven_certified_center_slabs_and_the_true_transformed_receivers.py
+            /topics/visible-flex-new-mechanism/computations/enclose_both_genuine_waist_preserving_spindles_by_their_actual_transformed_receivers_and_all_retained_center_slabs_20261205.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Recover both scientific receipts and the saved true deformation controls
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,zipfile
+          from pathlib import Path
+          c=json.loads(Path(os.environ['CFG']).read_bytes());src=Path(os.environ['SRC']).read_bytes()
+          assert hashlib.sha1(b'blob '+str(len(src)).encode()+b'\0'+src).hexdigest()==c['source_blob']
+          for name in ('bounds','contracted'):
+              v=c[name];p=Path('ret')/name;p.mkdir(parents=True);f=p/'saved.zip'
+              with f.open('wb') as out:
+                  subprocess.run(['curl','--fail','--silent','--show-error','--location','--retry','4','--retry-all-errors','-H','Authorization: Bearer '+os.environ['GH_TOKEN'],os.environ['GITHUB_API_URL']+'/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(v['artifact'])+'/zip'],stdout=out,check=True)
+              with f.open('rb') as raw:assert f.stat().st_size==v['zip_bytes'] and hashlib.file_digest(raw,'sha256').hexdigest()==v['zip_sha256']
+              with zipfile.ZipFile(f) as ar:
+                  for item in v['files']:
+                      matches=[j for j in ar.namelist() if Path(j).name==item['name']];assert len(matches)==1
+                      data=ar.read(matches[0]);assert len(data)==item['bytes'] and hashlib.sha256(data).hexdigest()==item['sha256'];(p/item['name']).write_bytes(data)
+          PY
+      - name: Directly bound the complete free and retained pieces on each contracted spindle
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 python-flint==0.8.0
+          python "$SRC" --config "$CFG" --input ret --out results
+      - name: Report the complete diameter brackets
+        if: always()
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('results/summary.json')
+          if p.exists():
+              d=json.loads(p.read_bytes())
+              for v in d['bodies']:
+                  allfree=v.pop('all_free');v['worst_rows']=sorted(allfree,key=lambda a:a['upper'],reverse=True)[:4];v['rows']=len(allfree)
+              print('FULL_SIZE_RECEIPT '+json.dumps(d))
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: directed-whole-compact-spindle-sizes-${{ github.run_id }}-${{ github.run_attempt }}
+          path: results/
+          if-no-files-found: warn
+          retention-days: 7
