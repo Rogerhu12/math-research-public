@@ -1,0 +1,14 @@
+{
+  "name": "a30-read-original-connected-saddle-and-continuation-after-G5-block416",
+  "script": "receive_a30_measured_connected_branch_from_original_source_4f20805d.py",
+  "args": [
+    "--registration",
+    "parameters/read_a30_h00365_saddle_from_measured_G5_416_continuation_4f20805d.json",
+    "--sha256",
+    "87ec22b7a133ea5a2888eeb42238ef92c4dea8e805bcedce8746f17728db8e8b",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
