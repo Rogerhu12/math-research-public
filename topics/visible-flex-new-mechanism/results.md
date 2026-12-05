@@ -248,3 +248,5 @@
 - [Three complete varying bridges expose a rigorous initial-spindle width obstruction at the required reach.](notes/2026-12-05-47483486425-three-moving-complete-bridges-resolve-their-two-native-mouths-but-the-first-spindle-forces-the-image-outside-the-selected-slab-at-the-required-reach.md)
 
 - [Six independent analytic shoulder evolutions resolve the registered angular two-jets of the entire moving hard family.](notes/2026-12-05-47484500906-three-analytic-moving-waists-develop-to-the-complete-registered-negative-shoulders-with-sub-micrometre-angular-second-derivative-agreement.md)
+
+- [47484578519：完整张量两伴随与真实FD一致，但均匀误差挡住大幅Cartesian步](notes/2026-12-05-47484578519-two-full-tensor-adjoints-pass-physical-differences-but-uniform-metric-error-blocks-the-large-cartesian-steps.md)；0043c230/2801b6bc；3新方向23幅，2小幅取，完整同g/管仍开。
