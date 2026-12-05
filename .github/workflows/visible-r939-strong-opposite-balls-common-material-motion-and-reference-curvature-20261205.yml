@@ -1,0 +1,125 @@
+name: Read new opposite-ball and actual common-material diagnostics from the preserved spheres
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/registered-strong-opposite-balls-common-material-motion-and-fixed-reference-curvature-20261205.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  whole_tensor:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 40
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/registered-strong-opposite-balls-common-material-motion-and-fixed-reference-curvature-20261205.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_restore_the_fixed_cap_compatible_reference_and_its_exact_query_cache_without_repeating_its_definition.py
+            /topics/visible-flex-new-mechanism/scripts/r939_reuse_one_forward_factor_for_all_cartesian_columns_and_separate_uniform_full_tensor_bands.py
+            /topics/visible-flex-new-mechanism/scripts/r939_read_opposite_normal_balls_common_material_rigid_motion_and_the_unchanged_reference_curvature_on_saved_spheres.py
+            /topics/visible-flex-new-mechanism/scripts/r938_distribute_the_true_bishop_bend_through_both_arms_and_move_nonround_sections_on_the_entire_sphere_movie.py
+            /topics/visible-flex-new-mechanism/scripts/r938_deform_bent_spheres_with_a_fixed_polar_metric_area_and_distance_and_a_balanced_positive_gauss_measure.py
+            /topics/visible-flex-new-mechanism/scripts/r938_roll_two_rigid_capped_elbows_about_their_common_axis_and_measure_the_entire_connecting_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_move_both_true_spines_and_noncircular_sections_while_preserving_the_entire_material_latitude_length_at_every_time.py
+            /topics/visible-flex-new-mechanism/scripts/r939_integrate_two_finite_rotations_of_every_latitude_tangent_and_change_the_six_spatial_frame_velocities_of_the_entire_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r939_reduce_all_center_velocities_of_a_family_of_true_material_latitudes_to_three_scalar_unknowns.py
+            /topics/visible-flex-new-mechanism/scripts/r939_solve_the_mean_free_center_velocities_of_the_nonplanar_material_latitudes_and_integrate_the_actual_enclosed_volumes.py
+            /topics/visible-flex-new-mechanism/scripts/r939_continue_both_exact_nonround_polar_disks_through_every_moving_latitude_of_a_closed_spatial_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_construct_one_complete_positive_radius_height_graph_between_the_true_nonround_polar_disk_and_larger_shoulder.py
+            /topics/visible-flex-new-mechanism/scripts/r939_optimize_the_complete_two_spindle_cap_sphere_with_a_single_metric_and_two_fully_registered_angular_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r939_uniformize_the_whole_two_spindle_sphere_by_a_finite_cylinder_with_two_exact_fourier_ends.py
+            /topics/visible-flex-new-mechanism/scripts/r939_read_the_two_physical_polar_jets_and_all_cartesian_material_derivatives_in_the_same_global_sphere_chart.py
+            /topics/visible-flex-new-mechanism/scripts/r939_certify_every_time_and_both_poles_of_the_complete_spherical_material_chart_from_its_finite_spline_controls.py
+            /topics/visible-flex-new-mechanism/scripts/r939_recover_the_registered_sphere_world_tangents_and_common_scale_for_the_full_tensor_shape_adjoint.py
+            /topics/visible-flex-new-mechanism/scripts/r939_form_two_whole_sphere_scale_adjoint_loads_and_their_actual_cartesian_shape_stress.py
+            /topics/visible-flex-new-mechanism/scripts/r939_separate_all_saved_surface_points_by_a_four_by_four_covariant_bending_matrix.py
+            /topics/visible-flex-new-mechanism/scripts/r939_make_compact_c2_cartesian_sphere_changes_and_read_their_true_second_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r939_solve_the_actual_shape_quadratic_by_whitening_and_checked_nonnegative_projection.py
+            /topics/visible-flex-new-mechanism/scripts/r939_descend_the_complete_spherical_tensor_with_two_true_adjoints_and_dense_cartesian_bending_cuts.py
+            /topics/visible-flex-new-mechanism/scripts/r939_freeze_one_original_material_tensor_and_one_reference_chart_compatible_with_both_exact_caps.py
+            /topics/visible-flex-new-mechanism/scripts/r939_recover_a_single_tensor_and_both_true_material_derivatives_from_all_nine_world_two_jets.py
+            /topics/visible-flex-new-mechanism/computations/registered-strong-opposite-balls-common-material-motion-and-fixed-reference-curvature-20261205.json
+      - name: Restore only the selected new-world fields and their paired operators from the large prior artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15920800445/zip > selected.zip
+          echo 'de732c55a5084453a1f4f5c3096247049691010f0f6abf7d8afd54a26f10dd7f  selected.zip' | sha256sum -c -
+          unzip -q selected.zip 'summary.json' 'receipt.json' 'final_cartesian_world_and_two_global_charts.npz' 'fixed_hard_cap_compatible_reference.npz' 'fixed_reference_manifest.json' 'retained-original-world/*' 'geometry-uniform-held-*-time-*.npz' -d selected
+          echo 'fa06c063f6fd9db92b5669553e4ac75effc9c8c450b6729abaa0d63be7664c96  selected/summary.json' | sha256sum -c -
+          python - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          d=json.loads(Path('selected/summary.json').read_text())
+          print('RETAINED_COMPATIBLE_WORLD_COUNTS',json.dumps({k:d[k] for k in ['new_forward_solves','restored_forward_fields_reused','new_two_rhs_adjoint_solves','scientific_wall_ns']}))
+          for p in sorted(Path('selected').glob('*.npz')):
+              if not (p.name.startswith('field-') or p.name.startswith('final_') or p.name.startswith('fixed_hard')): continue
+              data=p.read_bytes()
+              print('RETAINED_COMPATIBLE_WORLD_FILE',json.dumps(dict(name=p.name,bytes=len(data),sha256=hashlib.sha256(data).hexdigest())))
+          PY
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install pinned numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - name: Restore immutable UTF8 source blobs, retain all new fields, and take new Cartesian steps
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import base64,hashlib,json,os,runpy,shutil,subprocess,sys,time,traceback
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);cfg=root/os.environ['CFG'];raw=cfg.read_bytes();c=json.loads(raw)
+          pins={c['source_script']:c['source_git_blob'],**c['dependency_blobs']}
+          for name,sha in pins.items():
+              file=root/name
+              src=file.read_bytes() if file.exists() else b''
+              blob=lambda v:hashlib.sha1(b'blob '+str(len(v)).encode()+b'\0'+v).hexdigest()
+              if blob(src)!=sha:
+                  data=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+sha]))
+                  src=base64.b64decode(data['content']);assert blob(src)==sha,name
+                  file.parent.mkdir(parents=True,exist_ok=True);file.write_bytes(src)
+              assert blob(src)==sha,name
+              compile(src,name,'exec')
+          script=root/c['source_script'];out=Path('result');out.mkdir()
+          sys.argv=[str(script),str(cfg),str(out)]
+          sys.path.insert(0,str(script.parent));t=time.perf_counter_ns()
+          rec=dict(run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],trigger=os.environ['GITHUB_SHA'],
+              source_blob=c['source_git_blob'],config_sha256=hashlib.sha256(raw).hexdigest(),
+              selected_input_run=c['selected_input_run'],selected_input_artifact=c['selected_input_artifact'],
+              restored_input_run=c['prior_run'],restored_input_artifact=c['prior_artifact'])
+          try:
+              runpy.run_path(str(script),run_name='__main__');rec['status']='complete'
+          except BaseException as err:
+              rec.update(status='partial',error=repr(err));traceback.print_exc();raise
+          finally:
+              rec['outer_wall_ns_including_import']=time.perf_counter_ns()-t
+              f=out/'summary.json'
+              if f.exists():
+                  data=f.read_bytes();rec.update(summary_bytes=len(data),summary_sha256=hashlib.sha256(data).hexdigest())
+                  sd=json.loads(data)
+                  print('STRONG_WORLD_DIAGNOSTIC_COUNTS',json.dumps({k:sd.get(k) for k in ['no_new_coordinate_or_adjoint_or_physical_optimization_solve','scientific_wall_ns']}),flush=True)
+              (out/'receipt.json').write_text(json.dumps(rec)+'\n')
+              print('STRONG_WORLD_DIAGNOSTIC_RECEIPT',json.dumps(rec),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: strong-opposite-balls-common-material-motion-and-reference-curvature-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 30
