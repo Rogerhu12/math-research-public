@@ -1,0 +1,127 @@
+{
+  "fields": [
+    {
+      "M": 8,
+      "run": "47444733136",
+      "case": "contact-H040-fixed-free-out75-actual1245-current-G5-Newton",
+      "source_sha": "33677625be2defba2c34f2f54e22a0451e41d8b7",
+      "producer": "4055dc00660a42cc687a6a7e48902d8d7fb315df76cb90d54f27151fb5616fa6",
+      "job": {
+        "args": [
+          "--registration",
+          "{task}/parameters/contact_H040_fixed75_actual1245_current_tangent_4f20805d.json",
+          "--registration-sha256",
+          "35b28d200bbd3188386ad7cdaea54ca686f9da537b0210dae3068cf8c2d47793",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--tile-rings",
+          "4",
+          "--kernel-cache-mib",
+          "14000",
+          "--minutes",
+          "270"
+        ],
+        "name": "contact-H040-fixed-free-out75-actual1245-current-G5-Newton",
+        "script": "contact_H040_fixed75_actual1245_current_tangent_4f20805d.py"
+      },
+      "receipt_path": "results/runs/47444733136/extension-1-contact-H040-fixed-free-out75-actual1245-current-G5-Newton/run.json",
+      "receipt_sha256": "c44904ee0bb376d3a35ee054875c0234c355d0a4dcf1122b2d04fc51254d5256",
+      "artifact_id": 15909121387,
+      "zip_sha256": "f78139ab663618743274a2e25e2877954711a22724f24335967f96ecf3ebe9be",
+      "zip_bytes": 365884,
+      "members": {
+        "field/progress.json": "ecb1f7f3780bca284465de191e7da30b823ab7802aae735d69f9df8e42c3a387",
+        "field/spectrum.json": "e080fec1221ba7a9aa2bc78dbe606b7565e241ac3b47e035cd39c63d02b6f66f",
+        "field/states/4df7cdc7d0491df220e933a0bcab07e6e343e87c1161b9008db419330283a254.npz": "4df7cdc7d0491df220e933a0bcab07e6e343e87c1161b9008db419330283a254",
+        "field/states/85267e78bc6b1fd58979fc0b95af0d7647b4c018c93308ececd212a04c9be7c5.npz": "85267e78bc6b1fd58979fc0b95af0d7647b4c018c93308ececd212a04c9be7c5",
+        "field/states/c50a3fce4157a4495c1ef94c81454311bc80f051734088dcd5c007559fe32e66.npz": "c50a3fce4157a4495c1ef94c81454311bc80f051734088dcd5c007559fe32e66",
+        "field/terminal.json": "128e64c57cbec737f88f68b25a2afc83c24a589f1d9b9f0dfdec9907293daf4e",
+        "phase_frame.json": "8d84e03f6fa0144f417eaf9b07ef8518ef180e2db11e2b704d1be1a5e97515a8"
+      }
+    },
+    {
+      "M": 12,
+      "run": "47453163981",
+      "case": "contact-H040-fixed-free-out75-M12-1821-current-tangent-from-actual-G5",
+      "source_sha": "5ca6614e8193528628cf5217c00e64645574f2e2",
+      "producer": "96e3ff5168bee4ca31c2675cde1de9524fffb3fbf23abeef5c3b2c21d904624f",
+      "job": {
+        "args": [
+          "--plan",
+          "{task}/parameters/contact_H040_fixed75_M12_delayed_frozen_source_4f20805d.json",
+          "--plan-sha256",
+          "9d270c3e56f998c6da9a97cd1bc56858aaafdcf3551309c42ec74147a8f33047",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--minutes",
+          "270",
+          "--tile-rings",
+          "4",
+          "--kernel-cache-mib",
+          "14000",
+          "--resume",
+          "{task}/parameters/contact_H040_fixed75_M12_1821_actual_current_source_4f20805d.json",
+          "--resume-sha256",
+          "d8c43ee7323dc0204bb61771403f2ae7128c8db6851c7327bc0d6a316e902fdb"
+        ],
+        "name": "contact-H040-fixed-free-out75-M12-1821-current-tangent-from-actual-G5",
+        "script": "contact_H040_fixed75_M12_1821_actual_current_source_4f20805d.py"
+      },
+      "receipt_path": "results/runs/47453163981/extension-1-contact-H040-fixed-free-out75-M12-1821-current-tangent-from-actual-G5/run.json",
+      "receipt_sha256": "f5a6b0ae5a00ac93acf82d4cd5234909d8b18861eb657e019d58ee21506a1db1",
+      "artifact_id": 15908582130,
+      "zip_sha256": "4e9492cf2330ca19a299b4a16b9656c0fd637f384fdee126c1b11b86871a2e02",
+      "zip_bytes": 534294,
+      "members": {
+        "field/progress.json": "02902f2e755ed28b0171449adcefb06abd59a820970aa479fea220ec4378b93c",
+        "field/spectrum.json": "fcae365cca08041375e528bdae5a23ac8ac2787f1904d8762e5a614fe5e15147",
+        "field/states/43e32763ab24b9948421b069543fb8afdb66b29336d17ed15e111982c7d91124.npz": "43e32763ab24b9948421b069543fb8afdb66b29336d17ed15e111982c7d91124",
+        "field/states/91eb40e3b54ce1aa8ccb692d7eeae6b78f39e98a3fa6826d865718b555a39b71.npz": "91eb40e3b54ce1aa8ccb692d7eeae6b78f39e98a3fa6826d865718b555a39b71",
+        "field/states/c4705bae262b1413b2d94a97b9b516d13b4074ef91508afb39793ce67fd570cf.npz": "c4705bae262b1413b2d94a97b9b516d13b4074ef91508afb39793ce67fd570cf",
+        "field/terminal.json": "6146c58b5df29e49a25e45463881fbe00255de47b2ee791f6bcaba9ec1a12478",
+        "phase_frame.json": "68791ded463db299e125d819d08b09f57bf2255feef0cdae36aadfa16f5a2218"
+      }
+    }
+  ],
+  "capture": {
+    "run": "47350839421",
+    "case": "contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum",
+    "source_sha": "eee8f81fe52866a9e148b4eec0503c0db5d3f720",
+    "receipt_path": "results/runs/47350839421/extension-1-contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum/run.json",
+    "receipt_sha256": "f82be3e59fa4cfe1379461080cd19019fd591d6dd7dfb1d43afef007f3b25f5c",
+    "artifact_id": 15857421710,
+    "zip_bytes": 86712983,
+    "zip_sha256": "fdad838b95a34c68aa7b7a922cb8f649d7bca7b0f72657b79013bda49b171ef6",
+    "capture_sha256": "800623b57c056e7a8238c6802e3b61c43e2a3956d338da25d266685fa4fd4442"
+  },
+  "physics": {
+    "contact_cycle_4f20805d.py": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+    "contact_waist_4f20805d.py": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+    "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+    "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+    "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+  },
+  "geometry": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "implementations": {
+    "contact_H040_fixed75_last_G5_by_saved_chart_4f20805d.py": "838f67b1d1d82c94120ecfc68d0940b8644453520b14d822695a52080aa8702e",
+    "contact_H020_fixed90_last_G5_secants_4f20805d.py": "83573a262f4f7e0ac45306a7802c85efa84d45cf131216424f48314bf8bb4f66",
+    "contact_K24_retained_geometry_phase_columns_4f20805d.py": "1b70af37ef4fe9059e1fc19c0d4f3f3e8d46cb81f0eef9412fc05f7bf1356ff2",
+    "contact_F15_held_face_peaks_4f20805d.py": "5aa0ed89f1d89fc341b12ded058c06cfc4ac077dcced4364560c5091dd9d2091",
+    "contact_readback_4f20805d.py": "89a0b6c094aa5b1f5274bd3e0e1cf82f343c55f05f69b52c187b59004c6b7fc3",
+    "contact_H040_out75_two_measured_phase_fields_radial96_4f20805d.py": "6f079321886560450b58e88bc3c631475b819b1c5f8f81ba57a5b6a25d5ee989"
+  }
+}
