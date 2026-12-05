@@ -55,3 +55,9 @@ R1327证明已推c8885adc698b30e76361ad34735f342c042bd12a；R1328证明b2823545e
 真实pull/rebase读号：ea87c264740655b3b65e85cae2509fef6b144e94；根与本题README无差异。
 
 真实pull/rebase读号：7419ec67b59e5301af4b3671832267b1c092cb01；根与本题README无差异。
+
+按根15另退10份已完整返回中期报告，原43/44两个任务虽取消但这些阶段有逐全文SHA核实；winner/最终返回/summary/status/源参/未知全保。[完整恢复](notes/2026-12-06-199e704e-run43-44-returned-intermediates.md)。报告105429B、恢复说明2996B，净省102433B。
+
+真实pull/rebase读号：788befa4b6417dfb117d992ac631f3107bdc5f4b；根与本题README无差异。
+
+真实pull/rebase读号：90d90f3cc48093eb975e5fde60414705ed4fa48f；根与本题README无差异。

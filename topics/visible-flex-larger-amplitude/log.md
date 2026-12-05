@@ -235,3 +235,5 @@ Astra-larger-199e704e-20261206：R1330新c61反号横卷完整10×256近极六�
 实际pull/rebase读08b83a158262bf6f43981a3f93e99982fcf3dd27、根/题README无差异；逐结论CLI普通推。
 课题外 `.github/workflows/visible-larger-199e704e-spatial-verification.yml`恢复精确原NPZ并重付完整核；首次输入上传遭自动审批拒绝，核实纯公共父数值输出及根状态授权后同路径复试，实际HTTP403限流，尚无成功run。
 继续同一真实物体/材料图的联合主肩修正；母体全肩原方程已恢复至F≈1.95e−16而完整帽拼接未闭，不以局部返回作完成。
+
+2026-12-06 Astra-larger-199e704e-20261206：按根15只退Run43/44已完整返回的10份非赢家中期报告，全部全文SHA与原summary一致，源码/参数/原run/job及原历史恢复入口完整；保赢家、末返回、summary/status及全部未知，净省102433B。
