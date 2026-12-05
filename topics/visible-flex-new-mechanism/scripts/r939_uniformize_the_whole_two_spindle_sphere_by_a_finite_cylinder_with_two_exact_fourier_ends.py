@@ -139,6 +139,30 @@ class Quadrature:
         return Chart(self.spaces,c),res
 
 
+    def response(self,chart,z,t,p,cap_factors,perturbed,ds):
+        """Galerkin derivative for physical metric variations on the same strip, including both cap tails."""
+        radius=b.shape(self.s)[1][:,None,None]
+        def metric(control,cap):
+            J=world.change(control,t,self.s,self.a,p,cap)[0]
+            G=np.stack([radius*J[1],J[2]],axis=-1)
+            return (G.swapaxes(-1,-2)@G).reshape(-1,2,2)
+        I=metric(z,cap_factors);root=np.sqrt(np.linalg.det(I))
+        inv=np.linalg.inv(I);A=root[:,None,None]*inv
+        X=A[:,0,0,None]*self.dx+A[:,0,1,None]*self.du
+        Y=A[:,1,0,None]*self.dx+A[:,1,1,None]*self.du
+        M=self.dx.T@(self.weights[:,None]*X)+self.du.T@(self.weights[:,None]*Y)+self.edge_energy
+        coordinates=np.stack([self.dx@chart.coeff+[1.,0.],self.du@chart.coeff+[0.,1.]],axis=1)
+        def rhs(control,cap):
+            dI=(metric(control,cap)-I)/ds
+            trace=np.einsum('nij,nji->n',inv,dI)
+            dA=.5*trace[:,None,None]*A-root[:,None,None]*(inv@dI@inv)
+            source=(dA@coordinates)*self.weights[:,None,None]
+            return -self.dx.T@source[:,0]-self.du.T@source[:,1]
+        loads=np.stack([rhs(control,cap) for control,cap in perturbed],axis=-1)
+        th=cho_solve(cho_factor((M+M.T)/2,check_finite=False),loads.reshape(self.spaces.size,-1),check_finite=False)
+        return th.reshape(loads.shape)
+
+
 class Chart:
     def __init__(self,spaces,coeff):
         self.basis=spaces;self.coeff=coeff;self.constant=np.zeros(2)
