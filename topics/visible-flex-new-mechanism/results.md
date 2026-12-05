@@ -17,6 +17,8 @@
 
 ## 历史索引
 
+- [Finite-tolerance propagation of hard chord directions through free material points](results/R939-discrete-turns-propagate-the-directions-of-two-hard-chords-through-an-arbitrary-material-chain-at-finite-metric-tolerance.md) A four-corner length bound propagates both terminal directions through an arbitrary initial material chain.
+
 - [等周正谱腰及完整23环负肩的同度量细化](results/R939-a-positive-tapered-waist-strengthens-the-material-witness-and-keeps-all-twenty-three-registered-shoulder-rings-below-the-target-curvature-at-four-times.md) 真实腰 δmat≥.91656666，四时完整肩独网≤.578 ppm，曲率门与全闭接帽分别记账。
 
 - [A shortened Fejér shoulder passes its new cap-pose screen](results/R939-a-shortened-sub-ppm-shoulder-and-adjusted-spinning-cap-pass-the-endpoint-screen-but-soft-two-ended-second-form-matching-misses-the-whole-annulus.md) The old fixed-g terminal shoulder can end at s=.0229941553 with sampled curvature below 3.225804. Two whole-annulus form fits to its repriced cap fail the full XYZ metric and both rolling-ball checks near the cap join.
