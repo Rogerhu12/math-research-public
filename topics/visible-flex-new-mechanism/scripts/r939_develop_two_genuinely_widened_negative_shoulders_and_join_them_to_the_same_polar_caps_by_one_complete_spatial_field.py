@@ -150,17 +150,21 @@ def main():
             w0=wa.evaluate(np.array([0.,np.pi/2]))[1]
             if beta==0.:
                 with np.load(src/options['base_rim']['name']) as old:
-                    native_u=old['u'];rho=old['rho'];rhot=old['rhot'];x0=old['physical_s']
-                    j=int(np.argmin(abs(x0-clock.end)));L0=float(old['L'])
-                    if abs(x0[j]-clock.end)>1.e-12:raise ValueError('The archived half-length donor is missing')
-                    primary=old['radial_position_velocity_acceleration'][j]/np.array([1.,L0,L0**2])[:,None,None]
+                    native_u=old['u'];rho=old['rho'];rhot=old['rhot'];L0=float(old['L'])
+                    if abs(.30+old['x'][-1]*L0-clock.end)>1.e-12:raise ValueError('The archived half-length donor is missing')
+                    full=old['radial_position_velocity_acceleration']
+                    primary=full[-1]/np.array([1.,L0,L0**2])[:,None,None]
                 if n!=options['levels'][-1]['angles']:continue
                 raw=primary
-                base=np.stack((wa.evaluate(np.linspace(0,TAU,len(angles),endpoint=False))[1],
-                               np.tile([0.,0.,1.],(len(angles),1)),np.zeros((len(angles),3))))
-                xyz=w0
-                cloudX=base[0];th=TAU*np.arange(len(angles))/len(angles)
-                cloudN=np.column_stack((np.cos(th),np.sin(th),0*th));stations=[];native_n=len(native_u)
+                with np.load(src/'restored-early-shoulder-cloud.npz') as early:
+                    cloudX=[early['X']];cloudN=[early['N']]
+                for base in full[::max(1,len(full)//20)]:
+                    T=base[1]/L0;k=1j*np.arange(len(native_u)//2+1);k[-1]=0.
+                    U=np.fft.irfft(np.fft.rfft(base[0],axis=0)*k[:,None],n=len(native_u),axis=0)/rho[:,None]
+                    N=np.cross(U,T);N/=np.linalg.norm(N,axis=1)[:,None]
+                    stride=max(1,len(native_u)//613)
+                    cloudX.append(base[0,::stride]);cloudN.append(N[::stride])
+                cloudX=np.concatenate(cloudX);cloudN=np.concatenate(cloudN);stations=[];native_n=len(native_u)
             else:
                 flow=inlet.native.Evolution(clock,wa,n)
                 native_u=flow.u;rho=flow.rho;rhot=flow.rhot
