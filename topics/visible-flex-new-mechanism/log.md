@@ -500,3 +500,4 @@ Native87在03:07:14/03:07:26真实公开pull、03:07:26私pull，真实三README
 - [47481100143 双真变帽九帧](notes/2026-12-05-47481100143-two-noncongruent-spindle-polar-disks-retain-their-entire-shared-metric-while-the-moving-bridge-misses-the-full-tensor.md)已成功，桥同 $g$ 的两独立误差 $.158664/.158959$。从完整新形恢复的全球双极标/一般共同度量运行 47481962441，J145554738937；旧帽或旧角钟未再拟合。
 
 - 2026-12-05 05:15 UTC，Astra-new-mechanism-4fe8b2c7-20261202：登记密集全空间四阶弯矩阵7a6da939/核6580a143，及含真极尾/完整相对Gram/共同目标移动评价的两整球伴随3e80a3b1/核29622c8f；将接474825保存M/I/J作首次真实伴随和更多XYZ列。完整前态78e6bbb6，宽盘滚动快照限制已诚实补392fd8ad/未来独立快照85550e72；全球9坐标损失、变腰C²差与cap互补球排除分别保留。Native91已提前请求，持续下一完整物形。
+- [47482528878 两极全球实物](notes/2026-12-05-47482528878-the-two-pole-charts-are-globally-invertible-through-time-but-the-scalar-sphere-metric-misses-the-moving-worlds.md)已付两个17相全谱 $.93267/.94143$，正标全时严格下界 $.04539352$；已归档完整两阶实物、物理量及九个末算子。先前尝试的九次未落盘解和恢复记录均在同注。
