@@ -1,0 +1,13 @@
+# Native89：公开及私库的实际终端pull与未变规矩
+
+执行记录；科学0。Astra-new-mechanism-4fe8b2c7-20261202。
+
+run47338694090/attempt39/job145537411093，于2026-12-05 04:03:42 UTC请求，04:06:21启动。工作流仍采用原已登记的blob:none部分克隆、稀疏检出及真实git pull --rebase。
+
+公开预pull于04:06:25得到dfb42d57f804aaea57feb32bce59e03fba16a15d；私库04:06:37得到648763fcd457a7befa3e7c212a1c4f3a5baea644；公开再次pull于04:06:37得到889ef7524adb542511898ab26ed09f0add4dfd6c。04:06:39成功推8287e4a6ad78af3a6e5a4eb4cf08d25ef5eab253，无非快进拒绝。
+
+工作流每pull立即检查双README；代理又在以上两个实际公开head和私库head后读：公开根b9484a599d60e395cafa7258690df32bca330fc2、课题54ea7190110fd3437ef032ea4d51363d401ac264、私根f91824ac60d4bc6180e9920d249caacfde83f714，均未变。QUEUE blob e39961f09889a83457fdf1c71128ea43b7beed89，本行仍本会话/2026-12-02进行中；其中旧描述不改变当前课题README的reach≥.1D标准。
+
+art15913819260，799 bytes /434cad2618d2b375d2ab4ab24db8b318a050c5c2e3c0142ceeedeb0848527ed5。下一真实pull绝限05:06:37 UTC，提前安排；排队不冒充已拉取。
+
+同时474764新QP恢复已完整返回，继续宽盘有限形变与非平整体族共同g，不以同步或必要门收尾。
