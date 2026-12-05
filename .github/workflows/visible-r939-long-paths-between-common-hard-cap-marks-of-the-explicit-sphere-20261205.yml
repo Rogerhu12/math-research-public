@@ -1,0 +1,93 @@
+name: Actual long paths between common hard-cap marks of the explicit sphere
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/registered-long-paths-between-common-hard-cap-marks-of-the-explicit-corrected-sphere-20261205.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  paths:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 45
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/registered-long-paths-between-common-hard-cap-marks-of-the-explicit-corrected-sphere-20261205.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_read_actual_long_paths_between_preserved_hard_cap_marks_of_the_explicit_corrected_spindle_sphere.py
+            /topics/visible-flex-new-mechanism/computations/registered-long-paths-between-common-hard-cap-marks-of-the-explicit-corrected-sphere-20261205.json
+      - name: Restore exactly the existing movie and compact physical correction
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15922350606/zip > movie.zip
+          echo '86e2f2a1b2fecd9753ddb1069eca715d50587bd906099821aa185522f4fca24e  movie.zip' | sha256sum -c -
+          unzip -q movie.zip 'movie-0.npz' -d selected-movie
+          echo '3dcc4cace97f5dbedb3de1b8c0ef5ca1b8f7537a1e13e759a54f86937c62bb0c  selected-movie/movie-0.npz' | sha256sum -c -
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15922961998/zip > normal.zip
+          echo 'f40d322328d75a77eb00558091c3f6112f301adc5539356a2a954742364bfb66  normal.zip' | sha256sum -c -
+          unzip -q normal.zip 'normal-fields.npz' -d selected-normal
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install pinned numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - name: Read new physical paths and retain every paid quadrature
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import base64,hashlib,json,os,runpy,shutil,subprocess,sys,time,traceback
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);cfg=root/os.environ['CFG'];raw=cfg.read_bytes();c=json.loads(raw)
+          pins={c['source_script']:c['source_git_blob'],**c['dependency_blobs']}
+          for name,sha in pins.items():
+              file=root/name;src=file.read_bytes() if file.exists() else b''
+              blob=lambda v:hashlib.sha1(b'blob '+str(len(v)).encode()+b'\0'+v).hexdigest()
+              if blob(src)!=sha:
+                  data=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+sha]))
+                  src=base64.b64decode(data['content']);assert blob(src)==sha,name
+                  file.parent.mkdir(parents=True,exist_ok=True);file.write_bytes(src)
+              assert blob(src)==sha,name
+              compile(src,name,'exec')
+          script=root/c['source_script'];out=Path('result');out.mkdir()
+          retained=out/'retained-physical-definition';retained.mkdir()
+          for key in ['movie_file','normal_file']:
+              file=Path(c[key]);shutil.copy2(file,retained/file.name)
+              print('RETAINED_PHYSICAL_DEFINITION',json.dumps(dict(name=file.name,bytes=file.stat().st_size,sha256=hashlib.sha256(file.read_bytes()).hexdigest())),flush=True)
+          sys.argv=[str(script),str(cfg),str(out)];sys.path.insert(0,str(script.parent));t=time.perf_counter_ns()
+          rec=dict(run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],trigger=os.environ['GITHUB_SHA'],source_blob=c['source_git_blob'],config_sha256=hashlib.sha256(raw).hexdigest(),movie_run=c['movie_run'],physical_run=c['physical_run'])
+          try:
+              runpy.run_path(str(script),run_name='__main__');rec['status']='complete'
+          except BaseException as err:
+              rec.update(status='partial',error=repr(err));traceback.print_exc();raise
+          finally:
+              rec['outer_wall_ns_including_import']=time.perf_counter_ns()-t
+              f=out/'summary.json'
+              if f.exists():
+                  data=f.read_bytes();rec.update(summary_bytes=len(data),summary_sha256=hashlib.sha256(data).hexdigest())
+                  sd=json.loads(data);rec['new_physical_point_queries']=sd.get('new_physical_point_queries');rec['scientific_wall_ns']=sd.get('scientific_wall_ns')
+              (out/'receipt.json').write_text(json.dumps(rec)+'\n')
+              print('LONG_PATH_RECEIPT',json.dumps(rec),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: explicit-sphere-hard-cap-long-paths-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 30
