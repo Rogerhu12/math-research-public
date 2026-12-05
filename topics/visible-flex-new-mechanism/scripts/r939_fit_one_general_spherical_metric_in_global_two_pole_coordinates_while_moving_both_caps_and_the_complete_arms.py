@@ -101,11 +101,13 @@ def interpolate_charts(ts,charts,new_times):
     return out
 
 
-def geometric_step(y,base,grid,ts,charts,scalar,coef,selected_columns):
+def geometric_step(y,base,grid,ts,charts,scalar,coef,selected_columns,quad):
     z,fac,_=physical.parameters(y,base);stats,raw=evaluation(y,base,grid,ts,charts,scalar,coef,True)
     cols=np.array(selected_columns)
     physical_part=[];field_part=[];chart_part=[];values=[]
     Bslots=np.eye(len(y))[cols]
+    perturb=[physical.parameters(y+2e-5*q,base)[:2] for q in Bslots]
+    global_responses=[]
     for t,ch,(basis,eiglog) in zip(ts,charts,raw):
         residual=eiglog-(basis@coef)[:,None];ix=spread_ids(abs(residual).max(axis=1),85)
         ij=np.unravel_index(ix,grid.X.shape);sx,bu=grid.X[ij],grid.U[ij]
@@ -113,12 +115,19 @@ def geometric_step(y,base,grid,ts,charts,scalar,coef,selected_columns):
         q,J=ch.get(sx,bu);inv=np.linalg.inv(J);H=inv.swapaxes(-1,-2)@I@inv;mu,vec=np.linalg.eigh(H)
         D=scalar.matrix(q[:,0],q[:,1],1,0)@coef+2*b.shape(grid.cyl.inverse(q[:,0]))[3]
         E=scalar.matrix(q[:,0],q[:,1],0,1)@coef
+        delta=quad.response(ch,z,t,grid.p,fac,perturb,2e-5)
+        global_responses.append(delta)
+        bases=[ch.basis.matrix(sx,bu,i,j) for i,j in [(0,0),(1,0),(0,1)]]
         d=[]
-        for direction in Bslots:
-            zz,ff,_=physical.parameters(y+2e-5*direction,base)
+        for column,(zz,ff) in enumerate(perturb):
+            coefficients=delta[...,column]
+            dx=bases[0]@coefficients
+            dJ=np.stack([bases[1]@coefficients,bases[2]@coefficients],axis=-1)
+            T=dJ@inv
+            target=(D*dx[:,0]+E*dx[:,1])[:,None]
             di=(grid.metric(zz,t,ff)[ij]-I)/2e-5
             dh=inv.swapaxes(-1,-2)@di@inv
-            d.append(np.einsum('nik,nij,njk->nk',vec,dh,vec,optimize=True)/mu)
+            d.append(np.einsum('nik,nij,njk->nk',vec,dh,vec,optimize=True)/mu-2*np.einsum('nik,nij,njk->nk',vec,T,vec,optimize=True)-target)
         time=np.array([t,t*(1-t)])
         physical_part.append(np.stack(d,axis=-1).reshape(-1,len(d)))
         field_part.append(np.repeat(-basis[ix],2,axis=0))
@@ -132,13 +141,14 @@ def geometric_step(y,base,grid,ts,charts,scalar,coef,selected_columns):
                 bounds=[(-v,v) for v in limits]+[(0,None)],method='highs')
     if not sol.success:raise ValueError(sol.message)
     dy=np.zeros(len(y));dy[cols]=sol.x[:len(cols)];j=len(cols)
-    return dy,sol.x[j:j+4].reshape(2,2),sol.x[j+4:-1],float(sol.x[-1])
+    chart_changes=np.stack(global_responses)@sol.x[:j]
+    return dy,sol.x[j:j+4].reshape(2,2),sol.x[j+4:-1],chart_changes,float(sol.x[-1])
 
 
-def shifted(charts,ts,delta):
+def shifted(charts,ts,delta,shape_derivative):
     out=[]
-    for t,ch in zip(ts,charts):
-        item=g.Chart(ch.basis,ch.coeff);item.constant=ch.constant+delta@np.array([t,t*(1-t)]);out.append(item)
+    for t,ch,dcoeff in zip(ts,charts,shape_derivative):
+        item=g.Chart(ch.basis,ch.coeff+dcoeff);item.constant=ch.constant+delta@np.array([t,t*(1-t)]);out.append(item)
     return out
 
 
@@ -168,12 +178,12 @@ def run(cfg,out):
                             shift=np.stack([ch.constant for ch in charts]),scalar=coef,times=ts)
     save();print('GLOBAL_SPHERE_INITIAL',worst(first),score,flush=True)
     for stage,columns in enumerate(cfg['columns']):
-        dy,da,dc,minimum=geometric_step(y,base,work,ts,charts,scalar,coef,columns)
+        dy,da,dc,dreg,minimum=geometric_step(y,base,work,ts,charts,scalar,coef,columns,quad)
         trials=[];keep=None
         for scale in [1.,.48,.21,.08]:
             candidate=y+scale*dy
             if not physical.physical_ok(candidate):continue
-            test_ch=shifted(charts,ts,scale*da);test_c=coef+scale*dc
+            test_ch=shifted(charts,ts,scale*da,scale*dreg);test_c=coef+scale*dc
             stats,_=evaluation(candidate,base,guard,ts,test_ch,scalar,test_c)
             s=worst(stats);trials.append(dict(scale=scale,max_error=s,min_chart=min(v['min_chart_jacobian'] for v in stats)))
             if s<score and min(v['min_chart_jacobian'] for v in stats)>.12:
