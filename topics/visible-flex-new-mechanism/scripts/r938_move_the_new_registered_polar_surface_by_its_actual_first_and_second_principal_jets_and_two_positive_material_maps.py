@@ -157,6 +157,9 @@ class Layout:
         self.q,self.a=self.Q[0],self.A[0]
         self.hard=hard;self.r=r;self.clock=clock;self.basis=basis;self.boundary=boundary;self.reference=reference
         self.bank=patches.CartesianBank(self.Z,self.q,hard_end,definition)
+        if 'normal_knots' in definition:
+            from r939_decompose_the_full_polar_strain_and_move_the_surface_by_a_smooth_normal_field_and_two_material_coordinates import NormalBank,JointBank
+            self.bank=JointBank(self.bank,NormalBank(self.Z,self.q,self.a,hard_end,definition))
         self.nb=self.bank.size;self.n=self.nb+basis.size
 
     def read(self,coef):
@@ -546,6 +549,14 @@ def main():
         extra,force_reports,energies=curvature_load_centers(sites,retained_forms,reference,world.xh,0 if recovered_centers else 16,(.14,.21,.3,.41),saved if ib==0 else None)
         if not recovered_centers:
             for key,values in extra.items():definition[key]=np.concatenate((definition[key],values),axis=0)
+        distributed=op.get('distributed_normal_field',False)
+        normal_fit=None;decomposition=None;distributed_step=None
+        if distributed:
+            import r939_decompose_the_full_polar_strain_and_move_the_surface_by_a_smooth_normal_field_and_two_material_coordinates as whole_normal
+            new_params,normal_fit=whole_normal.fit_normal(sites,retained_forms,np.linspace(0.,1.,20),9)
+            definition.update(new_params)
+            definition['shape_normal_knots']=np.array([max(.114,world.xh+.003),.158,.216,.294,.389,.503,.639,.77,.881,.949,.986])
+            definition['shape_normal_modes']=4
         model=[Layout(st,definition,basis,clock,hard,r,world.xh,form,reference) for st,form in zip(sites,retained_forms)]
         nb=model[0].nb;n=model[0].n;c=np.zeros(n)
         read=[m.read(c) for m in model]
@@ -558,9 +569,15 @@ def main():
             den=np.maximum(p,[.05,.06,.014,.005,.006,.008,.012,.02,.03]);doc['initial']=[z['rec'] for z in read]
         ws=write_obj('principal-centers-'+str(ib)+'.npz',**definition)
         group=dict(centers=ws,initial_curvature_loads=force_reports,recovered_centers=recovered_centers,rows=np.bincount(definition['groups'],minlength=6).tolist(),iterations=[])
-        doc['stages'].append(group);emit('start',dict(stage=ib,groups=group['rows'],initial=[z['rec'] for z in read]));record()
+        if distributed:
+            decomposition,weighted=whole_normal.decompose(sites,retained_forms,clock,basis,[m.bank.normal for m in model])
+            distributed_step=np.r_[np.zeros(len(definition['orders'])),weighted['actual_shape_and_label_direction']]
+            group['strain']=decomposition
+            group['normal_fit']=normal_fit
+            group['strain_fields']=write_obj('distributed-whole-strain-'+str(ib)+'.npz',**weighted)
+        doc['stages'].append(group);emit('start',dict(stage=ib,groups=group['rows'],strain=decomposition,initial=[z['rec'] for z in read]));record()
         orders=definition['orders']
-        scale=np.r_[np.choose(orders,[.035,.22,.7]),np.full(basis.count[0],.00065),np.full(basis.count[1],.00175)]
+        scale=np.r_[np.choose(orders,[.035,.22,.7]),np.full(nb-len(orders),.023),np.full(basis.count[0],.00065),np.full(basis.count[1],.00175)]
         # One complete physical and material variation, independently centered on real traces.
         idx=np.unique(np.linspace(170,len(model[0].q)-200,175,dtype=int));m=model[0];q=m.q[idx];a=m.a[idx]
         vec=scale*np.sin(np.arange(n)*.618+.27);u=m.bank.directions_at(idx)
@@ -619,16 +636,32 @@ def main():
             if op.get('finite_physical_cuts',False):
                 for m,state in zip(model,read):blocks.extend(finite_shape_blocks(m,state))
             cuts=[];finite_reports=[]
-            for ex in range(5 if blocks else 1):
-                step,ep,lp=direction(groups,p,den,trust*scale,stale%2,cuts)
-                if not blocks:break
-                ar,br,gap=finite_supports(blocks,step,n)
-                finite_reports.append(dict(pass_index=ex,maximum_excess=gap,new_rows=sum(len(z) for z in br)))
-                if not ar:break
-                cuts.extend(zip(ar,br))
+            if it==0 and distributed_step is not None:
+                # Evaluate the full physical two-dimensional least-squares proposal once, then return to the constrained solve.
+                ratio=float(np.max(abs(distributed_step)/(trust*scale)))
+                step=distributed_step/max(1.,ratio)
+                ep=np.full(len(p),-np.inf)
+                for k,v,J in groups:ep[k]=max(ep[k],float(np.max(v+J@step)))
+                lp=dict(proposal='distributed_full_strain',maximum_unscaled_coefficient_ratio=ratio)
+                if blocks:
+                    _,_,gap=finite_supports(blocks,step,n)
+                    finite_reports.append(dict(pass_index=0,maximum_excess=gap))
+            else:
+                for ex in range(5 if blocks else 1):
+                    step,ep,lp=direction(groups,p,den,trust*scale,stale%2,cuts)
+                    if not blocks:break
+                    ar,br,gap=finite_supports(blocks,step,n)
+                    finite_reports.append(dict(pass_index=ex,maximum_excess=gap,new_rows=sum(len(z) for z in br)))
+                    if not ar:break
+                    cuts.extend(zip(ar,br))
+                lp['proposal']='joint_spatial_and_material_exchange'
             lp['finite_physical_cones']=finite_reports
             key=hashlib.sha256(c.tobytes()+step.tobytes()).hexdigest()
-            if key in used or np.max(abs(step)/scale)<1e-9:break
+            if key in used or np.max(abs(step)/scale)<1e-9:
+                if it==0 and distributed_step is not None:
+                    group['zero_distributed_direction']=True
+                    continue
+                break
             used.add(key);old=merit(p,den);trials=[];accepted=None
             for amp in (1.,.55,.25,.1,.04,.016):
                 y=c+amp*step;der=labels.Coordinates(basis,y[nb:]).lower_derivatives()
