@@ -1,0 +1,102 @@
+{
+  "run": "47506555501",
+  "case": "contact-H020-fixed-free-first-return-from-actual-3-chronological",
+  "source_sha": "8dafc9b6258746beb42c2b450e5bab35f2511a99",
+  "job_id": 145632074416,
+  "receipt_path": "results/runs/47506555501/extension-1-contact-H020-fixed-free-first-return-from-actual-3-chronological/run.json",
+  "receipt_sha256": "b4b1ddee07e698e82f83b80320dd522110d06a07ea3350d84f07fff27e66334d",
+  "receipt_bytes": 15331,
+  "artifact_id": 15936804096,
+  "zip_bytes": 197439,
+  "zip_sha256": "db42572fc940f986b60e925ba768f9c4663e14759e96b00fd95d8de28541c3af",
+  "producer_solver_step": "failure",
+  "pointer_sha256": "5353e9a5d3ad7e4549f6e0c0f36eda94c342c435a0c2389c1e1b25f42892bc0c",
+  "source_registration_sha256": "6ffcb8c01643dbd29eae7c0a5f1dd02bc2dd27c3715960172257483909cb8395",
+  "owner_module": "contact_H020_free_H080_fixed_sync_natural_histories_4f20805d",
+  "original_script_sha256": "ab4caec17e7e9b4d4f3c7af8fe7ccc63e4f92626b836ccb2cdbbcfacf88c13ed",
+  "accepted_count": 7,
+  "allowed_shell": 633,
+  "control_rows_sha256": "6a3dbc071206fb3f6cdaa52d5263750d46807f2afc47bb2fd8be5aa6d4ae18c4",
+  "allowed_frame_sha256": "938ce1826d6969bf631a6d0877874a62984aa86d09885e7f0b73e43d4352fd94",
+  "springs": 0,
+  "producer_output_bytes": 632241,
+  "registered_outputs": {
+    "failure_select.json": {
+      "bytes": 5241,
+      "sha256": "54d86e9ace7008eb111e2ab8d8d3dfb325776c457067cdd3f7a8d89a52a52282"
+    },
+    "fixed_geometry_cache.json": {
+      "bytes": 23588,
+      "sha256": "57398ab8813cd249d14235fe61ae47d011539c7767632c0bab333e69f781ca9f"
+    },
+    "node_time_000.json": {
+      "bytes": 412,
+      "sha256": "548682714a4ba7d800a4e56570db23bb8f5e6271e3cdbdcb8972fead1fd557bf"
+    },
+    "node_time_001.json": {
+      "bytes": 415,
+      "sha256": "6319f07faa8ae9d1f8ae47adb2c2c88da6d2cfbf7cebd6f241747ffd64161436"
+    },
+    "node_time_002.json": {
+      "bytes": 415,
+      "sha256": "28c0d3668864c7aae934e1cb160606380512f58fc1d21cd0ec757770d7c86225"
+    },
+    "node_time_003.json": {
+      "bytes": 430,
+      "sha256": "ae01b4a57ff73cbc86367606949b69a7c7f98d6fe4be9f0d155a1b4548bfc9b3"
+    },
+    "node_time_004.json": {
+      "bytes": 441,
+      "sha256": "8ec5ed1755a9d08f5c56f6f3b0fa6da9caf174cc1c56963d7a81f20818769213"
+    },
+    "node_time_005.json": {
+      "bytes": 417,
+      "sha256": "3c71c15a26f413e046fcf49ad4a81b3bddfd716d5055d09a708acdea593dc36b"
+    },
+    "node_time_006.json": {
+      "bytes": 431,
+      "sha256": "38ad82e4da085399a0a3d4bae734818e1b8ee853293e4c7dc5c7474f3533347a"
+    },
+    "physical_000.json": {
+      "bytes": 11450,
+      "sha256": "f43daf31428764d922f41dbe4d563f707bba5e2b6b6a2f13b113a0db2d5112b1"
+    },
+    "physical_004.json": {
+      "bytes": 18232,
+      "sha256": "c2a4ec94aeedf13cb766266bc3652d23d6ded42dc58ac888f4f25ff8ef7f658b"
+    },
+    "source_path_progress.json": {
+      "bytes": 10809,
+      "sha256": "5353e9a5d3ad7e4549f6e0c0f36eda94c342c435a0c2389c1e1b25f42892bc0c"
+    },
+    "source_step_000.json": {
+      "bytes": 3902,
+      "sha256": "56c8bd0148764697b60dad51dac9de43408d51d40b8617a4f8c641c59b055fd1"
+    },
+    "source_step_001.json": {
+      "bytes": 4578,
+      "sha256": "548edade74424f4d5038b10789ea1a1e01e2c084318886e7e79bce034482336d"
+    },
+    "source_step_002.json": {
+      "bytes": 4573,
+      "sha256": "482837e8d1d619bb662032271da8f3c2ea27ff9ae2afc7fb9a3f98d8ecacd860"
+    },
+    "source_step_003.json": {
+      "bytes": 4583,
+      "sha256": "fd008ef44c40f72663ed55877033aed8a3779c48a4b89bd8b1a282a06eedd4e3"
+    },
+    "source_step_004.json": {
+      "bytes": 4776,
+      "sha256": "d0611bb600c388a8fdcea517c9bc5112f115b8f369527f51ea1b2c182865ce1d"
+    },
+    "source_step_005.json": {
+      "bytes": 4563,
+      "sha256": "0722b0f6f519148b28508ee997b0ba95f2f7ab6f7f13a1a5b931f1ab1ea1fd40"
+    },
+    "source_step_006.json": {
+      "bytes": 4581,
+      "sha256": "46ba777cbe4e58c9ab29fbcd85df3a734b2e4fe6162c6e2e44d3423dc59216a7"
+    }
+  },
+  "failure_member": "failure_select.json"
+}
