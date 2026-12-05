@@ -185,6 +185,8 @@
 
 ## 2026-12-05 13:49 UTC：48个独立材料峰的原位诊断
 
+- [A changing convex waist on a complete embedded spindle](results/R939-a-changing-convex-waist-of-fixed-perimeter-extends-to-a-whole-embedded-spindle-family-with-the-exact-cylindrical-material-metric.md) Positive curvature-radius fields of common perimeter give exact arclength cylinder isometries, a closed two-jet formula, and a whole-sphere embedding with an explicit volume Jacobian.
+
 - [A single terminal waist circle excludes three-sixteenths with both shoulders released](results/R939-the-contracted-spindle-cannot-advance-even-its-first-marked-waist-circle-by-three-sixteenths-with-two-completely-free-terminal-shoulders.md) On both contracted inputs, 48 positions without normals exclude relative error .005. Early-rim position and normal data give stronger bounds.
 
 - [Three native circles exclude thirty integer advances on both compact spindles](results/R939-three-native-circles-on-the-contracted-spindles-exclude-thirty-advances-and-allow-a-smaller-test-of-independent-polar-poses.md) The revised tables include both hemispheres. Eight independent poses at smaller advances did not yield simultaneous marked-amplitude and path/contact margins.
