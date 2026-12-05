@@ -169,3 +169,5 @@ Native108实际pull私12:23:09/公12:23:10，四规则/QUEUE未变；旧初体8.
 复用本题R894与邻题R890正质量/调和乘积现成理论，新增保留三角场的稀疏原/对偶和质量伴随实现；必要新增.github/workflows/visible-r939-retained-triangle-positive-mass-and-harmonic-products-20261205.yml检验三种实际度量变分，不新发旧理论、不重原科学输入。
 
 - GLOBAL 47519235220/J145671609012: 162 actual full-band proper poses, the first LP infeasible, 13th g=.109570083/κ1.37448115; all fits and 13 worlds saved, 890c9f5d/b0c1b63c.
+
+- GLOBAL 47520291158/J145674921604, fourteen layouts, same middle metric, working .108985820 and independent .109017691. Hard cap audit 47521347192/J145678189412 gives D1>8.0404207 from two interior terminal cap points, hence Hausdorff>.44198664003 at the stated D0. Formal notes b463f2bb/fbb7c58a; closed radius rigidity 5d383f33.
