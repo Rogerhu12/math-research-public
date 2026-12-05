@@ -1,32 +1,16 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 170: refine the fingertip quadrature at the measured H020 soft/synchronous outgoing-65 state and connect the two actual alpha-45 reaction roots at h=0.00285 mm. Publish the measured held field and the three thin-shell sections with their distinct geometric sampling scopes. Continue the actual H060 fine return through its measured 135-degree boundary event using an admissible true-source candidate or its own fixed-face correction.",
+  "purpose": "Extension 171: recover directory headroom with the existing exact-Git archival procedure; continue the actual H010 first-5-degree field from iteration 165 with original-source energy screening. Publish actual H060 fine-return comparisons and updated engineering conclusions.",
   "jobs": [
     {
-      "name": "contact-H020-soft-sync-out65-actual634-finer-fingers",
-      "script": "contact_H020_soft_sync_out65_actual634_finer_pads_4f20805d.py",
+      "name": "archive-old-owned-run-manifest-bodies",
+      "script": "archive_old_owned_run_manifests_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H020_soft_sync_out65_actual634_finer_pads_4f20805d.json",
-        "--plan-sha256",
-        "e6b9a11125c42354822c8679ed12421a724c3065af5e315f3ee35d8faae1b57a",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
         "--out",
-        "{out}",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
+        "{out}"
       ]
     },
     {
-      "name": "H060-fine-return135-from-measured-137p5-and-stopped30-to-original-zero",
-      "script": "amplitude_H060_fine_return135_actual_same_control_corrector_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -35,56 +19,16 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H060_actual_iteration_cached_history_step2p5_4f20805d.json",
+        "parameters/H010_actual_chord_iteration165_source_trial_energy_4f20805d.json",
         "--plan-sha",
-        "84c7410a8b99ebe028776d70e7c1eea563380f7d3f54c15430b32038256d7f3f",
+        "2f32d0f1ebe4f1a0657584d73f48b971052224161e3d69ed946b191be1099a01",
         "--minutes",
-        "270",
-        "--max-steps",
-        "145",
+        "269",
         "--resume",
-        "47458606490/1/H060-actual-step2p5-return142p5-source-iterate32-to-original-zero/15910966014/2ede0760971ec461ae0040d383adbe95297a61d66ef3bfff64927d039146c673",
-        "--return-request",
-        "parameters/amplitude_H060_fine_return135_actual_source_step_4f20805d.json",
-        "--return-request-sha256",
-        "425bd2d41d6ff1b9418a4efd4f67300b43cd5b99600201c3a37944e0f154f99b"
-      ]
-    },
-    {
-      "name": "a45-h00285-connected-saddle-from-actual-middle-negative-reaction",
-      "script": "fold_a45_h00285_connected_fixed_wall_root_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_a45_h00285_connected_saddle_4f20805d.json",
-        "--request-sha",
-        "ab52badcc43e3fbb3a5febf02108bee487f80305ee734e3882d2e0b3d2314d30",
-        "--minutes",
-        "269"
-      ]
-    },
-    {
-      "name": "a45-h00285-connected-minimum-from-actual-middle-negative-reaction",
-      "script": "fold_a45_h00285_connected_fixed_wall_root_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_a45_h00285_connected_minimum_4f20805d.json",
-        "--request-sha",
-        "d51a2a5f87088627b6bc335599a26a855ccf641562298e089d4beff3a4e3a7a4",
-        "--minutes",
-        "269"
-      ]
+        "47464909476/1/H010-five-degree-actual-chord-iteration105-restore-inverse-and-gradient/15911236612/6364d64e751bb059966e81598d89bfac918dfc56e2db97500829f1d4bc137af9"
+      ],
+      "name": "H010-five-degree-actual-chord-iteration165-same-source-Armijo-resume",
+      "script": "amplitude_H010_actual_chord_mapped_source_trial_resume_4f20805d.py"
     }
   ]
 }

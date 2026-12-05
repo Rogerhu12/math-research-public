@@ -1,0 +1,35 @@
+{
+  "producer": "47458606490/1/H060-actual-step2p5-return142p5-source-iterate32-to-original-zero/15910966014/2ede0760971ec461ae0040d383adbe95297a61d66ef3bfff64927d039146c673",
+  "publication": "d8e445daf12181f1a154a89c2affcbf6f6bb6a9b",
+  "manifest": {
+    "path": "results/runs/47458606490/extension-1-H060-actual-step2p5-return142p5-source-iterate32-to-original-zero/run.json",
+    "git_blob": "f68ae643d6e16324a91f2bed3330808cc8836857",
+    "bytes": 342618
+  },
+  "coarse": {
+    "path": "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/phase_history.csv",
+    "sha256": "216083cb426cb57d618d28402ebda5636456c2db444de60eeb17a48994db92ff",
+    "history": 47458606490,
+    "manifest_git_sha1": "5ddf0a8d234f1ddda7b575d632e303439b90f360"
+  },
+  "fine": {
+    "path": "results/runs/47458606490/extension-1-H060-actual-step2p5-return142p5-source-iterate32-to-original-zero/output/phase_history.csv",
+    "sha256": "321ae3351e858ac9da44426b1b2d5f5da861b70a01fa73ebe408ce3e09092741"
+  },
+  "previous_fine": {
+    "path": "results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/phase_history.csv",
+    "sha256": "2fb2a975c3485698ddafb8dbfa99cecada116046743a3856bd61d33e427c5265",
+    "history": "47416840103/1/H060-actual-step2p5-out177p5-from-saved-iteration1/15904579128/0a3c4c1f297924dfb866230d350fa2f2bf418b3e65140d3549bbe477703ef670",
+    "received_degrees_descending_to": 145
+  },
+  "stopped": {
+    "path": "results/runs/47458606490/extension-1-H060-actual-step2p5-return142p5-source-iterate32-to-original-zero/output/points/cycle_090/point_result.json",
+    "sha256": "c783df639cf17c1d54ed1957039955bda3e43a9775428385ab74aa7a72c7f230"
+  },
+  "progress": {
+    "path": "results/runs/47458606490/extension-1-H060-actual-step2p5-return142p5-source-iterate32-to-original-zero/output/points/cycle_090/progress.json",
+    "sha256": "bad67a37314e4daf72279466a87a1bc53cdc77ef3c32b03e977b10e2ab431f26"
+  },
+  "output": "results/runs/47458606490/extension-1-H060-actual-step2p5-return142p5-source-iterate32-to-original-zero/output/",
+  "contract": "3ddc0cf3763678ec9ed1c69b0cd4640ebb9f9ecb49caae9f04b16aeaebeff4e7"
+}

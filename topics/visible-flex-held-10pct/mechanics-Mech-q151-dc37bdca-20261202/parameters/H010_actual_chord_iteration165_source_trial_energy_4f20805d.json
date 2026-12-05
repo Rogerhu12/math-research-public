@@ -1,0 +1,56 @@
+{
+  "first_parent": "47464909476/1/H010-five-degree-actual-chord-iteration105-restore-inverse-and-gradient/15911236612/6364d64e751bb059966e81598d89bfac918dfc56e2db97500829f1d4bc137af9",
+  "first_manifest_sha256": "25a7f8922acb2e29efbdf5f8530a314b58b1e227b4a5df70dedaf56557c35542",
+  "first_source": "1dff6bccc716df7abfcfa672243a98695ac1e21d",
+  "first_entry_sha256": "90558c1428a7979c373a841e2919398aa6cc24d01ba59f06cebe81638a110a00",
+  "previous_execution_plan_sha256": "591b969bbd9392b51a78bb6277e70b623fd9937e5cd34f4fb11b595d446c8087",
+  "physical_plan": "parameters/amplitude_H010_actual_single_chord_first_phase_relaxation_4f20805d.json",
+  "physical_plan_sha256": "c3ad301c81593ddcfc635b06642c9102df624d9702c5c38d543fff313df705b2",
+  "first_members": {
+    "cache.json": "782d01fc697fb5e3be621f39f6cba9e1be117aa98bda0334b4f0ec50602cac6c",
+    "correction/corrector_resume_cache.json": "e4d4871e468cad5ee688ecf188fe05180a66e689ce26e9e2a3ee9e8254fd244e",
+    "correction/corrector_resume_cache.npz": "b56b985cb34384f36696a5a8932a8babfd7450954f2c50163f12df82a649112f",
+    "correction/corrector_resume_cache_use.json": "5721808cfec0e7e8a87d355c13df5af037d84c75c099a34e3c460f7dc598d4b4",
+    "correction/progress.json": "39832e8c0a03615af404b3019c239372981934c991615e9e0f9a27acd2c5ce1e",
+    "correction/states/bcbf4e62faf84c0bd3e47c5542a1c265853c4ade952d8c99f4e66a269e131e76-witness.npz": "385084792c075fd1a5802009cd49a7b6278847f8d925ed3547bf0c58edeb584c",
+    "correction/states/bcbf4e62faf84c0bd3e47c5542a1c265853c4ade952d8c99f4e66a269e131e76.npz": "dab6c3c060529a6faba3202da57e9cc7c732a1b93d152f42f2923f3c818573ca",
+    "identity.json": "79c7bcaba87be4ce69499e53f42a8d24ff8d53fa514f8236a5297717dd573596",
+    "incomplete.json": "3c32092df6dfafc11cb857c877331e13a307fab599fd1a5ebf9963e416a56a8c",
+    "initial_field.json": "4df343d8e95e8935dfe4739c32666214db7c3b9c242d8d329667d279c55015eb",
+    "mapped_execution.json": "b909882eee2ee9815637bfd832d3615ba28493bf1cfc284d58f8d87e5783db3e",
+    "natural_border.npz": "e09d27666b48ae788b2b2f5ed8470484d83c5bf6a71f368bebfbd8151d92d960",
+    "one_column_natural.json": "0e361978426dc8859e80794917c6df69901e1ed1bf3e47e82ccfdfde3196bc69",
+    "sources/G3-128-541a0c53fcf1662bdd99e9e1bf10ba1d24ab00804acb7d3ee1691c6356a9feee.npz": "62b9074d79ab3ad9cb85fbceac924cf47a0e8ba4aaf0c2d0ebc892dc28776235",
+    "sources/G3-128-bcbf4e62faf84c0bd3e47c5542a1c265853c4ade952d8c99f4e66a269e131e76.npz": "e7349ae6870e71e48dd0a3b34d0272c4c52b1a80a8c61f57a64539fa0b50867c"
+  },
+  "observed_iterate": {
+    "field": {
+      "member": "correction/states/bcbf4e62faf84c0bd3e47c5542a1c265853c4ade952d8c99f4e66a269e131e76.npz",
+      "x_sha256": "bcbf4e62faf84c0bd3e47c5542a1c265853c4ade952d8c99f4e66a269e131e76",
+      "npz_sha256": "dab6c3c060529a6faba3202da57e9cc7c732a1b93d152f42f2923f3c818573ca",
+      "iteration": 165
+    },
+    "last_G3": {
+      "iteration": 165,
+      "U_J": 0.000007921362549983893,
+      "full_inf": 0.0001102870803914012,
+      "retained_L1_inf": 0.00011028726817509035
+    },
+    "optimizer": {
+      "name": "corrector_resume_cache.npz",
+      "sha256": "b56b985cb34384f36696a5a8932a8babfd7450954f2c50163f12df82a649112f",
+      "gradient_sha256": "6f068a161a4cc9180705c6b567149b3d9d3c83472706bf92fbf29879b3f41f83",
+      "inverse_sha256": "db718dec2e1bbf0220f6ebf6fdbe3f98a05aa904ac1f45582cf6c487c82d1ec8"
+    },
+    "source_gradient_and_inverse_carried_from_105": true
+  },
+  "operators": {
+    "scripts/amplitude_H010_chord_actual_iteration_mapped_resume_4f20805d.py": "90558c1428a7979c373a841e2919398aa6cc24d01ba59f06cebe81638a110a00",
+    "scripts/amplitude_H010_first_phase_actual_chord_relaxation_4f20805d.py": "a2f743aa3fb8de2d1322b9020d127737109b0557bfa3210430f989f7149ee46a",
+    "scripts/amplitude_H060_five_half_fields_private_mapped_resume_4f20805d.py": "653040ad68f7dfda08f2d5b9cd15b09777f1c561a6c29f62cef5d9431a741e3f",
+    "scripts/amplitude_actual_corrector_numeric_resume_4f20805d.py": "197f98d003a9baabefbf31a366bf61af2679489e3672ca913a3694cb4e17bc63",
+    "scripts/amplitude_private_mapped_samples_4f20805d.py": "1058c357336a7624dbde3932ab1dbc07bbfa6f883f5831df8f2ade1fdab0358a",
+    "scripts/amplitude_H010_actual_chord_mapped_source_trial_resume_4f20805d.py": "b4a517fd663cf36fc7ce045f20f4e1bcdfe8ebd6add8d3ed8d81f82c68489655",
+    "scripts/amplitude_source_trial_energy_read_4f20805d.py": "8c94aa0a2898b968d71dc9d976dc19b49fbd2de97b4f69c9c138b3e7b6f99cb3"
+  }
+}

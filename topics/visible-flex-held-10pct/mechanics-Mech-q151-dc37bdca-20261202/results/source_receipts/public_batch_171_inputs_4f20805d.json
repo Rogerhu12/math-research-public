@@ -1,0 +1,412 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 171,
+  "request_sha256": "6ce3e2ea92883682be097e9cfbe2ef93a6b3f0ea99aaa0da101ef009e0dd40e2",
+  "jobs": [
+    {
+      "name": "archive-old-owned-run-manifest-bodies",
+      "script": "archive_old_owned_run_manifests_4f20805d.py",
+      "args": [
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H010_actual_chord_iteration165_source_trial_energy_4f20805d.json",
+        "--plan-sha",
+        "2f32d0f1ebe4f1a0657584d73f48b971052224161e3d69ed946b191be1099a01",
+        "--minutes",
+        "269",
+        "--resume",
+        "47464909476/1/H010-five-degree-actual-chord-iteration105-restore-inverse-and-gradient/15911236612/6364d64e751bb059966e81598d89bfac918dfc56e2db97500829f1d4bc137af9"
+      ],
+      "name": "H010-five-degree-actual-chord-iteration165-same-source-Armijo-resume",
+      "script": "amplitude_H010_actual_chord_mapped_source_trial_resume_4f20805d.py"
+    }
+  ],
+  "immutable_sources": [
+    {
+      "commit": "bc62f0cfc1d8a1db6754f1bb2aad58d1f6186431",
+      "parent": "aaa990a4637cbcfbe0b35d52d1a3b3dd806a67f5",
+      "files": [
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/H010_actual_chord_iteration165_source_trial_energy_4f20805d.json",
+          "git_blob": "da1248dade98e34c753accfb640298ec1a8cf5cf",
+          "bytes": 4441,
+          "sha256": "2f32d0f1ebe4f1a0657584d73f48b971052224161e3d69ed946b191be1099a01",
+          "cp": "bc62f0cfc1d8a1db6754f1bb2aad58d1f6186431"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/H010_actual_chord_iteration165_source_trial_energy_4f20805d_job.json",
+          "git_blob": "e2f92a5ade634a14caf28a30815f63a5b79c9053",
+          "bytes": 672,
+          "sha256": "af4b0834807919a620d6ef7af45b61212ae4720d3e317c84391721070d8f1c07",
+          "cp": "bc62f0cfc1d8a1db6754f1bb2aad58d1f6186431"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_H010_actual_chord_mapped_source_trial_resume_4f20805d.py",
+          "git_blob": "4bc957486b47e3e12c5af6c8fa31dcbe00b6e2c9",
+          "bytes": 5315,
+          "sha256": "b4a517fd663cf36fc7ce045f20f4e1bcdfe8ebd6add8d3ed8d81f82c68489655",
+          "cp": "bc62f0cfc1d8a1db6754f1bb2aad58d1f6186431"
+        }
+      ]
+    },
+    {
+      "commit": "5d796f6fb49edda14da6c99afb6e059e1b57294b",
+      "parent": "aaa990a4637cbcfbe0b35d52d1a3b3dd806a67f5",
+      "files": [
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_actual_return_edge_predictor_4f20805d.py",
+          "git_blob": "ea3af69f1d8cda896bd5db5a154fb2a297e83d28",
+          "bytes": 13786,
+          "sha256": "bb89a00fc5a615c05da0a94aa05a55310d3fd76de97ab6721db5579556beef99",
+          "cp": "5d796f6fb49edda14da6c99afb6e059e1b57294b"
+        }
+      ]
+    },
+    {
+      "commit": "2dc313043416b74ba9fc3e628b74f9e97bc31d8d",
+      "parent": "cf20993a0c4bc9bd6092518dbaf9891ddb92bcad",
+      "files": [
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/H060_actual_fine_return137p5_and_stopped135_4f20805d.json",
+          "git_blob": "71607b79799fe2f2661e6be34f0890c297a0fdc9",
+          "bytes": 2206,
+          "sha256": "40b49085101356d2bb829029913db3e1a6d0f964e9b00e0b6194850778f243a2",
+          "cp": "2dc313043416b74ba9fc3e628b74f9e97bc31d8d"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/H060_actual_fine_return137p5_and_stopped135_4f20805d.json",
+          "git_blob": "5061f287977aceb1c48b9c450d92f57d69bcf72d",
+          "bytes": 7789,
+          "sha256": "34ae2cb4c32e4f286996eea74157f1856a5c06e837564ff4970305b86be71b38",
+          "cp": "2dc313043416b74ba9fc3e628b74f9e97bc31d8d"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/receive_H060_actual_fine_return137p5_and_stopped135_4f20805d.mjs",
+          "git_blob": "4011e042a318dead964592291cbd9eb6c223f749",
+          "bytes": 6571,
+          "sha256": "a73cd8735f738bed8b77922bb21959cc60029e24a7d1f2ca635cf0e11e7add8d",
+          "cp": "2dc313043416b74ba9fc3e628b74f9e97bc31d8d"
+        }
+      ]
+    },
+    {
+      "commit": "5602d064bd77ee4c2ce5ad5799826583c3403009",
+      "parent": "2dc313043416b74ba9fc3e628b74f9e97bc31d8d",
+      "files": [
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPORT.md",
+          "git_blob": "5684c5f6b914c52eb1a498f4f54f22ca37ffff39",
+          "bytes": 98994,
+          "sha256": "2347712d62e703f8e96d70f928e22ed42f0cec5d3de885f2c029acb5b5b763c6",
+          "cp": "5602d064bd77ee4c2ce5ad5799826583c3403009"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/global_4f20805d/GAPS.md",
+          "git_blob": "8ad5578f12c484400cf26082b2b3c0cbd4d51c3b",
+          "bytes": 19164,
+          "sha256": "d766fd958897e751decd3167638eef6e9e150a3732502f0975fdd25bb19773c4",
+          "cp": "5602d064bd77ee4c2ce5ad5799826583c3403009"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/section11_measured_comparisons_4f20805d.md",
+          "git_blob": "a7ed78ce9e18cd51fe5f35cdc80d8723911b5f30",
+          "bytes": 29482,
+          "sha256": "6c00f45208fe524475c9adefd634e85b0fcc1b0a67a4f8bd2414c3da8674cec0",
+          "cp": "5602d064bd77ee4c2ce5ad5799826583c3403009"
+        }
+      ]
+    }
+  ],
+  "directory_storage": {
+    "measured": {
+      "schema": "q151-tracked-directory-bytes-v1",
+      "source_commit": "4bc1d135657b8fc0d2f195c2372f8a448840676d",
+      "task": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
+      "root_README_git_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+      "measured_at_UTC": "2026-12-05T02:55:49.374932+00:00",
+      "tracked_blob_count": 16947,
+      "tracked_total_bytes": 200651522,
+      "directory_limit_bytes": 200000000,
+      "remaining_bytes": -651522,
+      "within_existing_directory_limit": false,
+      "git_metadata_sha256": "74b50bf3f21a7d18a55da43b267fcd192d323ca223bb18d67204af735c75754a",
+      "grouped_bytes": {
+        ".gitignore": 25,
+        "REPORT.md": 97886,
+        "REPRODUCE.md": 91078,
+        "RUN_LOG.md": 93637,
+        "SOURCE_MANIFEST.json": 991715,
+        "figures": 5376963,
+        "notes": 1605531,
+        "parameters": 3730339,
+        "requirements.txt": 60,
+        "results": 175553860,
+        "scripts": 12826482,
+        "workflows": 283946
+      },
+      "largest_run_directories": [
+        {
+          "run_id": "46926975423",
+          "bytes": 9769261
+        },
+        {
+          "run_id": "46931697963",
+          "bytes": 9652203
+        },
+        {
+          "run_id": "47416840103",
+          "bytes": 4759781
+        },
+        {
+          "run_id": "47458606490",
+          "bytes": 3955468
+        },
+        {
+          "run_id": "47414895521",
+          "bytes": 2625287
+        },
+        {
+          "run_id": "47191054342",
+          "bytes": 2608699
+        },
+        {
+          "run_id": "47360470464",
+          "bytes": 2529339
+        },
+        {
+          "run_id": "47363289643",
+          "bytes": 2408755
+        },
+        {
+          "run_id": "47249054908",
+          "bytes": 2349684
+        },
+        {
+          "run_id": "47339909482",
+          "bytes": 2318004
+        },
+        {
+          "run_id": "47398014025",
+          "bytes": 2216362
+        },
+        {
+          "run_id": "47419595031",
+          "bytes": 2005437
+        },
+        {
+          "run_id": "46709564962",
+          "bytes": 1968156
+        },
+        {
+          "run_id": "47280244657",
+          "bytes": 1751943
+        },
+        {
+          "run_id": "47170403207",
+          "bytes": 1708727
+        },
+        {
+          "run_id": "47168598134",
+          "bytes": 1522276
+        },
+        {
+          "run_id": "46979218720",
+          "bytes": 1405661
+        },
+        {
+          "run_id": "47180386168",
+          "bytes": 1310234
+        },
+        {
+          "run_id": "46935118573",
+          "bytes": 1296396
+        },
+        {
+          "run_id": "47450905019",
+          "bytes": 1262341
+        },
+        {
+          "run_id": "47149935428",
+          "bytes": 1245348
+        },
+        {
+          "run_id": "47232027285",
+          "bytes": 1152116
+        },
+        {
+          "run_id": "47341293163",
+          "bytes": 1143902
+        },
+        {
+          "run_id": "47449425507",
+          "bytes": 1083776
+        }
+      ],
+      "largest_tracked_files": [
+        {
+          "path": "results/source_receipts/original_free_native_path_records_4f20805d.tar.gz",
+          "bytes": 1205891,
+          "git_blob": "4bad15bba65748debe71f9585ca3e11c8526c68b"
+        },
+        {
+          "path": "SOURCE_MANIFEST.json",
+          "bytes": 991715,
+          "git_blob": "15e482cc207bef28820d03da100549a68b40c937"
+        },
+        {
+          "path": "figures/q151_contact_shell_L1_4f20805d.png",
+          "bytes": 781723,
+          "git_blob": "6aa26a1cb2e046b9b7b180cb1d8b0f663c2febba"
+        },
+        {
+          "path": "figures/q151_contact_loads_L1_4f20805d.png",
+          "bytes": 775143,
+          "git_blob": "6903bc59f3546f631fed84b7cf9170443e7c6611"
+        },
+        {
+          "path": "results/runs/46715502967/surface-envelope/phase_surface_envelope_A.csv",
+          "bytes": 771332,
+          "git_blob": "c6cad831793d5d62680b7866a66f3c100874c017"
+        },
+        {
+          "path": "results/source_receipts/contact_first_level_original_cycles_4f20805d.tar.gz",
+          "bytes": 680264,
+          "git_blob": "03818dc5dacc0a117c3a5a4d000772fe93f09e18"
+        },
+        {
+          "path": "results/runs/46926975423/extension-1-contact-h040-compliant-sync-L2/output/cycle.json",
+          "bytes": 584622,
+          "git_blob": "a82e1b4df39fb4acee98a558a96626c1c052e1ac"
+        },
+        {
+          "path": "results/runs/46926975423/extension-1-contact-h060-compliant-sync-L2/output/cycle.json",
+          "bytes": 582618,
+          "git_blob": "3256dfd0a59cead8287df6f8f9e602f9f461ba8d"
+        },
+        {
+          "path": "results/runs/46926975423/extension-1-contact-h040-compliant-free-L2/output/cycle.json",
+          "bytes": 581730,
+          "git_blob": "c6105ff1a0bc08ab2197c4d017e2cb6b375fd73c"
+        },
+        {
+          "path": "results/source_receipts/completed_intermediate_solver_records_4f20805d.tar.gz",
+          "bytes": 576847,
+          "git_blob": "88c41e433adf97e782cad2b5659cb03d7ed113b9"
+        },
+        {
+          "path": "results/runs/46926975423/extension-1-contact-h080-compliant-sync-L2/output/cycle.json",
+          "bytes": 576117,
+          "git_blob": "6443c2efe2d715c871cceeaf27faff816e5cb37e"
+        },
+        {
+          "path": "results/runs/46926975423/extension-1-contact-h060-compliant-free-L2/output/cycle.json",
+          "bytes": 575461,
+          "git_blob": "d388083f5a13d3958e9fe0352ba86c6e58df7d87"
+        },
+        {
+          "path": "results/runs/46926975423/extension-1-contact-h080-compliant-free-L2/output/cycle.json",
+          "bytes": 573920,
+          "git_blob": "fa5d903faede9970ed33215736aa35bab95ff95a"
+        },
+        {
+          "path": "results/runs/46979218720/extension-1-resume-contact-h060-fixed-sync-L2/output/cycle.json",
+          "bytes": 573083,
+          "git_blob": "5c27c1d17ae965afdc4d7bd5110d676392bb9781"
+        },
+        {
+          "path": "results/runs/46926975423/extension-1-contact-h080-fixed-free-L2/output/cycle.json",
+          "bytes": 564251,
+          "git_blob": "870d95d61c4fd2dadfb8692590eb665b72d44fca"
+        },
+        {
+          "path": "results/runs/46979218720/extension-1-resume-contact-h060-fixed-free-L2/output/cycle.json",
+          "bytes": 564003,
+          "git_blob": "01c51db7231cae922d9a84bf112f753d18a8a567"
+        }
+      ],
+      "read_only": true,
+      "physics_file_contents_read": 0,
+      "new_shell_evaluations": 0,
+      "scope": "Tracked Git blob bytes at this immutable commit. This is directory housekeeping, not a new physical convergence criterion.",
+      "git_blob": "04c9749e24942beeeb1a75348bdb098dccc49a0b",
+      "source_sha256": "16d55c0e652665e121608527dab1c5ac6e1338ef58a692c21c96223ee21b4c9a",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47469652850/extension-1-read-current-engineering-directory-tracked-Git-bytes/output/tracked_directory_bytes.json"
+    },
+    "maintenance_script": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/archive_old_owned_run_manifests_4f20805d.py",
+      "bytes": 10363,
+      "sha256": "09998d1ed699760f384dc61f0b0e8f225d77d49882ae0c95221cd6acd2d4494d",
+      "previous_sha256": "74d734b1478a5a81f5f3352cd512fbfcce1a5ce40de716c62665002af3fe58c4",
+      "change": "Only the run ID upper bound moves from 47300000000 to 47430000000; selection and exact Git recovery are unchanged."
+    },
+    "selection": {
+      "run_id_less_than": 47430000000,
+      "minimum_run_json_bytes": 150000,
+      "only_own_producers": true,
+      "target_tracked_bytes_before_new_small_receipts": 170000000
+    },
+    "scope": "Ordinary Git in the existing archive job retains every selected original body by source commit, Git blob, SHA256 and byte count. The exact restore script and workflow integration are unchanged. No numerical point result, curve, CSV, PNG, physical script, parameter or other session is selected.",
+    "recovery_index": "results/source_receipts/archived_run_manifest_bodies_4f20805d.json",
+    "applied": false
+  },
+  "H010_continuation": {
+    "h_mm": 0.1,
+    "alpha_deg": 5,
+    "parent_run": 47464909476,
+    "artifact_id": 15911236612,
+    "artifact_sha256": "6364d64e751bb059966e81598d89bfac918dfc56e2db97500829f1d4bc137af9",
+    "actual_iteration": 165,
+    "actual_total_energy_J": 0.000007921362549983893,
+    "G3_full_projected_inf": 0.0001102870803914,
+    "retained_projected_inf": 0.0001102872681751,
+    "accepted_as_stationary": false,
+    "scope": "Restore the actual saved displacement, full gradient and inverse. Only clearly rejected line-search trials may use the already published scalar-only energy reader; all potentially accepted trials retain the original full gradient and acceptance rule."
+  },
+  "return_predictor": {
+    "dispatched": false,
+    "script": "scripts/amplitude_actual_return_edge_predictor_4f20805d.py",
+    "scope": "At a future new return control only, transport the same-shell accepted outgoing edge from the actual returning parent, project onto the original control, and try the original true-source Armijo. Existing progress and boundary events keep their original path. No duplicate history is launched."
+  },
+  "report": {
+    "bytes": 98994,
+    "sha256": "2347712d62e703f8e96d70f928e22ed42f0cec5d3de885f2c029acb5b5b763c6",
+    "prefix": "cfba34d94727d95739fbe7c5b591286184aaba29dfceca20d2177a0091fa98cb",
+    "suffix": "a8f66886938e83055be078e4bb19e39fe9418c96c66b4ca6b9fc3032db55c787",
+    "git_blob": "5684c5f6b914c52eb1a498f4f54f22ca37ffff39"
+  },
+  "log_archival": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/run_log_165_170_4f20805d.md",
+    "source_commit": "cf20993a0c4bc9bd6092518dbaf9891ddb92bcad",
+    "bytes": 11732,
+    "sha256": "008ca337ed9289a9d71fde4edb2b4f12c81119556b2e98f25c57f668da028155",
+    "unchanged_prefix_sha256": "ede72dfa46791f4d8a717e3067accc8c9765cfcf252b03b3f67ccf1967701c8a",
+    "verbatim": true
+  },
+  "original_gates": {
+    "stationarity": 0.00002,
+    "adjacent_relative_difference": 0.02,
+    "added_physical_acceptance_gates": false
+  },
+  "rules": {
+    "public_root_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_root_blob": "97184886944bc839ebc52d95162523125f9608c8",
+    "private_root_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+    "actual_pulls_utc": [
+      "2026-12-05T02:52:06.731683+00:00",
+      "2026-12-05T02:52:09.302014+00:00"
+    ],
+    "evidence": "results/source_receipts/rules_run150_attempt6_original_4f20805d.json"
+  },
+  "publication_mode": "Small UTF-8 input changes and existing immutable Git blobs. All large manifest body reads/deletions and exact recovery occur through the existing ordinary-Git Actions procedure."
+}
