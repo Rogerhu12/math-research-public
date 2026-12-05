@@ -1,15 +1,51 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 165: refine the actual H020 outgoing-295 compliant/free held field from K20 to K24; start the H060 fixed/synchronous history using its own captured natural geometry and fingertip quadratures; resume the real H010 5-degree chord at iteration 105 with its saved inverse and gradient; and continue the five H080 half-amplitude fields with their measured original material axes. Publish the actual H020 endpoint classification and two H040 held results, plus physical thickness and endpoint-to-B comparisons.",
+  "purpose": "Extension 166: evaluate the actual closed H060 free-shell cycle against natural A; follow the compliant-finger/synchronous-end H060 shell from natural A toward its full first return; refine the measured H040 synchronous return-105 fingertip quadrature; and trace the two alpha-90 amplitude roots at h=0.00218 mm from the same actual negative-reaction field. Publish the complete 73-point H060 free-shell cycle and the measured three-section thin-wall data.",
   "jobs": [
     {
-      "name": "contact-H020-soft-free-out295-actual-K20-to-K24-phase-fine-1247",
-      "script": "contact_H020_out295_K20_K24_phase_fine_pads_4f20805d.py",
+      "name": "H060-actual-canonical-step5-closed-cycle-natural-A-material-distance",
+      "script": "H060_actual_return_zero_material_distance_to_A_4f20805d.py",
+      "args": [
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H060_actual_return_zero_material_distance_to_A_4f20805d.json",
+        "--plan-sha",
+        "c8e21b97c32fe63c2e0cb0ffdb3d22a5986ca23b095a0730a0e24d7c4f7d2c6c"
+      ]
+    },
+    {
+      "name": "contact-H060-soft-sync-fine-pads-from-natural-A-through-first-return",
+      "script": "contact_H060_soft_sync_natural_A_first_return_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H060_soft_sync_natural_A_first_return_4f20805d.json",
+        "--registration-sha256",
+        "5eb1d735eba0c7154b101fe17baa2d07f65046a0bdb992870668bf48f869eebd",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "contact-H040-fixed-sync-return105-actual632-finer-fingertips",
+      "script": "contact_H040_fixed_sync_return105_actual632_finer_pads_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H020_out295_K20_K24_phase_fine_pads_4f20805d.json",
+        "{task}/parameters/contact_H040_fixed_sync_return105_actual632_finer_pads_4f20805d.json",
         "--plan-sha256",
-        "d91dffa3b0fd3e5a37e3f136d9c9e8a5d7e80b22ea42dd46aea4ca3b30fa9bc1",
+        "b5472b4cb086563e9a9c4ae0547cf6990281985df1a57e3eb411eb33e7b3bd04",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -25,30 +61,26 @@
       ]
     },
     {
+      "name": "a90-h00218-connected-saddle-from-actual-middle-negative-reaction",
+      "script": "fold_a90_h00218_connected_fixed_wall_root_4f20805d.py",
       "args": [
-        "--registration",
-        "{task}/parameters/contact_H060_fixed_sync_own_geometry_from_natural_A_4f20805d.json",
-        "--registration-sha256",
-        "41eeea0bffa7e80f7a44383b9863385143e492a0d3f3cc00902077a427ac96cd",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--through-index",
-        "2",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4",
+        "--request",
+        "parameters/fold_a90_h00218_connected_saddle_4f20805d.json",
+        "--request-sha",
+        "8b0bfdd1fb425a475d531c4f816fccecd09228dad5ec1e584a681618afd6463a",
         "--minutes",
-        "270"
-      ],
-      "name": "contact-H060-fixed-sync-own-phase632-fine-pads-natural-A-to-10",
-      "script": "contact_H060_fixed_sync_own_geometry_from_natural_A_4f20805d.py"
+        "269"
+      ]
     },
     {
+      "name": "a90-h00218-connected-minimum-from-actual-middle-negative-reaction",
+      "script": "fold_a90_h00218_connected_fixed_wall_root_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -56,37 +88,13 @@
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/H010_chord_45_measured_corrector_mapped_resume_4f20805d.json",
-        "--plan-sha",
-        "591b969bbd9392b51a78bb6277e70b623fd9937e5cd34f4fb11b595d446c8087",
+        "--request",
+        "parameters/fold_a90_h00218_connected_minimum_4f20805d.json",
+        "--request-sha",
+        "c5c502838fc828bd06bd575661ce23e70f4e8c84453fb33b7b8055979a6c1639",
         "--minutes",
-        "269",
-        "--resume",
-        "47459571142/1/H010-five-degree-measured-chord-step45-mapped-physical-resume/15908327094/f211633810b3af512d9e9c7b0628b9801e6478d9d5fe167642c908ad3d9a8db7"
-      ],
-      "name": "H010-five-degree-actual-chord-iteration105-restore-inverse-and-gradient",
-      "script": "amplitude_H010_chord_actual_iteration_mapped_resume_4f20805d.py"
-    },
-    {
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/H080_half_fields_actual_axes_mapped_resume_4f20805d.json",
-        "--plan-sha",
-        "a4483cba3302f9f3aae380aaa1cc1833ecd5016fb2ce3c9437c3780deac122df",
-        "--minutes",
-        "267",
-        "--resume",
-        "47419213137/1/H150-h080-five-actual-half-amplitudes-24-material-directions-corrected/15905159574/3d5c91fe98ba04c8589ee24f1d4028e2710d712dd34759854d393e803daea666"
-      ],
-      "name": "H080-five-half-fields-original-iterations-mapped-source-axis-replay",
-      "script": "amplitude_H080_half_fields_replay_natural_axes_mapped_resume_4f20805d.py"
+        "269"
+      ]
     }
   ]
 }

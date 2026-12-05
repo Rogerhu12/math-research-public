@@ -1,0 +1,32 @@
+{
+  "schema": "q151-canonical-h060-complete-five-degree-cycle",
+  "step_deg": 5,
+  "accepted_rows": 73,
+  "root": "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/",
+  "producer": "47458606490/1/H060-actual-step5-return20-source-iterate0-to-original-zero/15907199663/a1bdb03b75e2041b5dc975b63d09180f181f39920a094935cf45c7316094c06e",
+  "zip_bytes": 224295286,
+  "source_commit": "1b83c35657056d9387dded44cc92ed5285a83e69",
+  "receipt_commit": "446cdbe8acca8787cde6a201539ededa26310c94",
+  "manifest": {
+    "bytes": 256400,
+    "git_sha1": "5ddf0a8d234f1ddda7b575d632e303439b90f360"
+  },
+  "prior_csv": {
+    "path": "results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/output/phase_history.csv",
+    "sha256": "7fc4421eabc5d681a086e448215f42a483751e19080b5a9d967362e342c4f157"
+  },
+  "members": {
+    "csv": {
+      "path": "phase_history.csv",
+      "sha256": "216083cb426cb57d618d28402ebda5636456c2db444de60eeb17a48994db92ff"
+    },
+    "progress": {
+      "path": "points/cycle_072/progress.json",
+      "sha256": "2fc8a6331bed1f003d8cc7b59dfcc94d66aff706714080f141c9d41a8b392ecb"
+    },
+    "identity": {
+      "path": "history_identity.json",
+      "sha256": "258a211fe8b84166045cc099cfa5e8d0518139f807cb4fbede33aaf7566caa06"
+    }
+  }
+}

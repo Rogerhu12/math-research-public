@@ -1,0 +1,24 @@
+{
+  "name": "contact-H060-soft-sync-fine-pads-from-natural-A-through-first-return",
+  "script": "contact_H060_soft_sync_natural_A_first_return_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H060_soft_sync_natural_A_first_return_4f20805d.json",
+    "--registration-sha256",
+    "5eb1d735eba0c7154b101fe17baa2d07f65046a0bdb992870668bf48f869eebd",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

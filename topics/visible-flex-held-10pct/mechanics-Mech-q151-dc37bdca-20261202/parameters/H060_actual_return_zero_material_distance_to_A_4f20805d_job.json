@@ -1,0 +1,16 @@
+{
+  "jobs": [
+    {
+      "name": "H060-actual-canonical-step5-closed-cycle-natural-A-material-distance",
+      "script": "H060_actual_return_zero_material_distance_to_A_4f20805d.py",
+      "args": [
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H060_actual_return_zero_material_distance_to_A_4f20805d.json",
+        "--plan-sha",
+        "c8e21b97c32fe63c2e0cb0ffdb3d22a5986ca23b095a0730a0e24d7c4f7d2c6c"
+      ]
+    }
+  ]
+}

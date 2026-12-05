@@ -24,6 +24,8 @@
 
 ## 近满幅折点与厚度
 
+增广空间30°／45°／60°的降厚试步中，已驻定截面的幅反力和径向刚度仍为正；各自 $r/h^3$ 从25.67降至21.73、46.71至43.83、63.60至46.50 N/mm³。
+
 H150 的 .4/.6/.8 mm 和 D150 的 .6 mm 各自有45°双零谐波场。旋转同场的两个谐波反力，0°、30°沿正幅增量可降能；60°、90°沿正幅的一阶功为正，结合固定双谐波的正定截面，零端在本级分辨下为单边局部极小。45°的径向反力在数值分辨内，严格零与微小正幅未分。两个谐波同时放开时，四场均有下降方向。旧F15与固定F5采用不同的材料相位字典；四个同控制零端的三项能量和四项应变峰最大差.590%，七项都通过原2%门槛。这项比较只覆盖零端。30°失去近满幅后仍有非零低井。[四个实场的反力与七项对照](../results/source_receipts/four_actual_zero_amplitude_faces_legacy_and_canonical_45deg_4f20805d.json)
 
 在增广空间沿降厚试步，30°、45°、60°的已驻定截面上，幅反力和消元径向刚度均仍为正；按 $h^3$ 归一的幅反力分别从25.67→21.73、46.71→43.83、63.60→46.50 N/mm³。60°同厚、同幅加一个方向，能量下降而幅反力增至原阈348倍。90°固定 $h=.005$ mm、M9加24个材料方向后，G3与G5在 $C=6.75936$ mm均测得局部反力极小 +7.53033 µN。两翼 $C=6.53285/7.07150$ mm的G5反力分别为+7.54507/+7.56437 µN，径向刚度分别为−0.129704/+0.222367 µN/mm。两源各三处的3736维定幅截面均正；这三个控制没有夹住幅反力根，增广井、鞍的能差及正厚度合并点仍未定。[30°截面](../results/source_receipts/a30_actual_material_G3_sections_and_partial_tangent_4f20805d.json) · [45°和60°反力与刚度](../results/source_receipts/fold_center_45_60_observed_h_scaling_4f20805d.csv) · [90°局部反力极小及两翼](../results/source_receipts/a90_h005_joint_measured_positive_reaction_minimum_and_flanks_4f20805d.json)
@@ -42,7 +44,9 @@ H150 的 .4/.6/.8 mm 和 D150 的 .6 mm 各自有45°双零谐波场。旋转同
 
 ## 自由方位加载与返回
 
-.2 mm从A至145°共有30个点。45°–135°的19个近零幅点，最大绝对瓣幅5.33×10⁻¹⁵ mm；140°、145°瓣幅分别恢复至1.51266、2.97678 mm。各加载点均通过双源驻点检查，沿途未另作完整稳定性谱。[.2 mm去程实测](../results/source_receipts/H020_actual_phase_prefix_to_145_and_150_iteration49_4f20805d.json)。
+.2 mm去45°–135°的19个近零幅点，|C|≤5.33×10⁻¹⁵ mm；140°、145°分别恢复至1.51266、2.97678 mm。30点均双源驻定。45°另用原实场完整分类3002维固定S截面，两源最低曲率均为+.00108702。G5直接径向反力+5.84×10⁻⁶ N，消去截面余力后估计+1.04×10⁻¹⁰ N，低于本次线性估计的4.20×10⁻⁴ N数值分辨量。[45°原场切线与五角虚功](../results/runs/47457971285/extension-1-H020-actual-outgoing45-stationary-zero-static-tangent/output/boundary_event.json) [原去程](../results/source_receipts/H020_actual_phase_prefix_to_145_and_150_iteration49_4f20805d.json)
+
+.1 mm至40°的八个加载点、80项源积分比较均通过2%门槛。45°独立边界场的幅接近零，总能.215648 mJ，外／内峰.086703%／.082048%，两源3002维截面最低曲率+.000273562。G5直接幅反力+1.84306×10⁻⁷ N，径向刚度.00488661 N/mm；消去截面余力后的反力估计−8.42×10⁻¹⁴ N，在本次2.54×10⁻⁵ N数值分辨量内。[45°实际场与两源谱](../results/source_receipts/H010_actual_outgoing45_zero_face_and_positive_phase_section_4f20805d.json) · [0.1 mm至40°的逐点值](../results/runs/47404844908/extension-1-H010-actual-35deg-iteration65-cached-G3-inverse-continue/output/path_summary.json)。
 
 .4 mm自身45°场两源单侧余力2.27347×10⁻⁶、3002维截面正，径向刚度.303863 N/mm；至B的RMS .02325 mm，严格零幅未分。5°步实到180°并返回150°，返150°幅4.34336 mm；去45°–135°保持同一零幅场。60°／90°／120°的G5归一化径向功分别为+2.03194／+3.82741／+2.03194。[逐角实场与反力](../results/source_receipts/H040_actual_outgoing180_return150_and_boundary_lifts_4f20805d.json)。同为45°，.8 mm本厚的3002维截面最低+.01697984，释放瓣幅的径向刚度2.35496 N/mm；G5在单位正幅方向的直接反力+1.66419×10⁻⁶ N；消去固定双谐波截面余力后的线性估计为+1.27×10⁻¹³ N，本场余力的传播估计为8.13×10⁻⁵ N。[.8 mm零幅事件](../results/source_receipts/H080_actual_outgoing45_zero_face_and_positive_phase_section_4f20805d.json)。五厚度的5°–25°共同采样矩均以20°最大，25°幅比61.79%–62.29%。[五厚驱动矩](../notes/measured_subspace_and_held_refinements_4f20805d.md#不同尺寸与厚度) · [H150/.4零幅事件](../results/source_receipts/H040_actual_outgoing45_zero_face_4f20805d.json)
 
@@ -83,3 +87,5 @@ H150 的 .4/.6/.8 mm 和 D150 的 .6 mm 各自有45°双零谐波场。旋转同
 | [D150](../results/runs/47394422287/extension-1-D150-actual45-own-zero-face-complete-material-control-replay/output/boundary_event.json) | 0.6 | 34.33895 | 5.723% | 43.3078047 | 96.3397% | 2.92679 | — |
 
 本点总能斜率由 $1+2E_b/E$ 计算。相邻斜率由两个实测能量的对数差除以壁厚对数差获得。若随厚度改换支路或出现跳变，跨越该段的差商不能解释为同一驻定场的导数。各零端场本身的弯能占比也不同于沿逃逸路径的鞍、井能量差与规定弯垒之比。
+
+**90°、0.005 mm的势垒分能。** M5到M7的鞍能下降56.786 nJ，井能仅降0.155 nJ，势垒比因此从85.00%降至27.01%。两级的鞍减井膜能为+100.184、+40.010 nJ，弯能差为−17.175、−13.632 nJ。沿各自驻定支路，势垒能量对厚度的局部对数导数为0.586、−0.034，两级给出的差异仍大。[原井鞍分能](../results/fold_a90_actual_K65_M7_common_h005_received_4f20805d.json)
