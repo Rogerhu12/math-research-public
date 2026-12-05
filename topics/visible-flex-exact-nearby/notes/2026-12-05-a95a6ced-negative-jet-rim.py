@@ -30,7 +30,14 @@ def run(inp,lib,rim,parts):
     rows=np.vstack(rows)
     fjfinite=aud.W(F,3)
     rows=np.stack([packed.augment(row,raw[int(row[0])],fjfinite,fe,M,N) for row in rows])
-    errs,maxs=cmp.compose(rows,header,H);Eu0,Eu1,Eu2,Ev0,Ev1=errs
+    errs,maxs=cmp.compose(rows,header,H)
+    weighted_info=None
+    if os.getenv('ASTRO_WEIGHTED')=='1':
+        weighted=load_module('exact_weight','negative-jet-weighted.py')
+        we,wm,weighted_info=weighted.compose(rows,header,H,files,F,lib)
+        weighted_info['unweighted']=errs.tolist();weighted_info['weighted']=we.tolist()
+        errs=np.minimum(errs,we);maxs=np.minimum(maxs,wm)
+    Eu0,Eu1,Eu2,Ev0,Ev1=errs
     d=np.load(rim);state=np.ascontiguousarray(d['state'],np.complex128)
     if not np.array_equal(state,previous):raise ValueError('wrong final rim shard')
     if not np.all(d['F']==F) or not np.all(d['FE']==fe):raise ValueError('different physical clock')
@@ -63,6 +70,7 @@ def run(inp,lib,rim,parts):
          trueQprime=ep(aa*(B+beta0)),trueQsecondLower=-ep(aa*(out[7]+btTol+beta1)),
          trueQsecondUpper=ep(aa*(-out[6]+btTol+beta1)),
          trueQosc=ep(aa*(math.pi*out[8]+2*dsum+math.pi/2*beta0)))
+    if weighted_info is not None:result['physicalWeight']=weighted_info
     if 'ASTRO_RIM48' in os.environ:
         comp48=load_module('exact_48','negative-rim-48-comparison.py')
         result['complete48Difference']=comp48.compare(state,F,fe,os.environ['ASTRO_RIM48'],N,
