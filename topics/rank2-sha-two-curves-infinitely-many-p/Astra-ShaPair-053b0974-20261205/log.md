@@ -183,3 +183,14 @@ R23已推c3149a37543e7c655c39865824cc2c490d7936ce。三项补充统一评论#85/
 02:55及03:02 GitHub评论因secondary content-creation rate limit返回403；不是用户审批，007c66d的追加说明保留待补，退避期间继续证明与审阅。原生执行已恢复，继续正常git提交流程。
 
 R23补篇根全文核：严格same-center balanced半行列式、companion的实际同Ω primitive factor恒零、固定old selector、F²−χ像old排新层干扰、projector三个导数全保留。全star的κ乘积=det、stabilizer平均和0以及s†e′s=0逐条核；两分支相减只清共同off-eigenline项。两入轴的真实核ν(det(t_v,t_w))给log(w)，包括全局frame导数抵消与两端点各自0。最后B_a=εm/(2(a−ε))及ratio的factor2与ab=−1代数已重算。ε是原η二次符号，两个old lines在DΦ₃=Φ下标定。原usual目标尚未证明。
+
+
+## 2026-12-05：R24整jet及完整旧边界
+
+R23首位补篇原生push遇非快进后立即pull --rebase、重核规则并更新HANDOFF读点，已推c55904595a9b9d7859c536874d182cb100b2ae76。本次目录只有本会6个文件，未改题面或他会文件。
+
+根全文核R24：Sczech printed −D取整式负、外项分别因两residue总和0消、exact 1/π=α/p、有限生成旧Γ与固定coset各first coordinate非零；division polynomial给扭点U代数，旧square lattice∂U=−℘，每阶tensor的整Sym作用保有界分母。原f的特征零distribution给Σ_Tf(T)=0，π-primary保dyadic旧标；constant kernel只在完整λ和下消，Haar不丢位。
+
+补篇根核h_a A_a=(0,−1)、normalized P∞ coboundary不变性、实际Teich权无近似的(B)。两旧classes的normalizer CRT构造、Jacobi符号与cohom coboundary项均逐式核。根开https://arxiv.org/pdf/1001.2242读Theorem0.1及pp4–5证明，Γ(N)实际holonomy lift满足全部前件；有限整cochain矩阵给外有限集modp保持。原无限p深度仍未证明。
+
+私库8a12800d→a4c0fa42的19会HANDOFF目录只4变，另15整树相同；route-audit整个子树f5c382fa未变。4变为484698d4、834295e7、95751727、d05e1c1f，global已全读。R479普通/惰Selmer界仍增长，R480/481 pure仍有higher/mixed抵消；R160/161 balanced整对角oldtester unit未付；R250e/f保原未知r；R546–48 fixed开路/类群商/四分子gcd未界原支撑。相邻非CM权四Kato值的残像GL₂前件不适用于本题。

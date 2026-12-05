@@ -135,3 +135,8 @@ nonsplit torus的kernel只留odd角特征，固定73-unit常数在全原和中�
 ### R23同包首位的完整比较之后
 
 补篇已逐项消去两真实CM分支的旧Hecke导数，并保全双数compact-character扩张的两星核；它给原m₁(H_Q)的精确单位倍数。继续寻找随Q变化的独立限制；不能把U′认作#84 R26的固定局部test，也不能将companion恒零误用为原m₁非零。
+
+
+### R24固定边界上的实际加权读数
+
+两原完整类已在固定K∞及其全cusp restrictions中独立，且L_{p,j}([C_{d,j}])=αBⱼ⁻¹Mⱼ精确。需要证明指定moving L_{p,j}的完整原组合对无穷研究p不落深整除；固定2-row minor为unit不推出这个结论，因为实际两值无条件已在π²。不可丢边界某些cusp或以某一个parabolic period替代weighted全和。

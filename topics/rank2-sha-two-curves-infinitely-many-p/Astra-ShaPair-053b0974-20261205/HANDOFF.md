@@ -26,11 +26,7 @@
 
 ## 本会当前工作与结果
 
-- R1–R10已给全研究素数支撑、完整usual Fitting、固定p同时MW tame高度、原三级矩与单个Robert Kummer对象、Hilbert局部化及完整换权成本，准确证明/提交/边界见[结果目录](results.md)。R8的原一级V在同一选定位为p⁴次幂恰等价CLS第四整除；V非挠不供给跨p局部非零。已登记判据与局部比较不重做。
-
-- R11–R14：原CLS两数字的无周期étale有限迹、中心高斯完整调和和、dyadic局部比较以及共同坐标/短源递推均已证明，详见[结果目录](results.md)。首位与第二位精度分清，原完整带权和跨p非零未付。
-
-- R15–R17：固定整自相关、固定level32整数平方及全角能量、所有大split p的零损失polylog源均已证明；完整证明及边界见[结果目录](results.md)。全角能量和短源仍未控制原p商的最低jet，不重做。
+- R1–R17的完整证明、提交和边界见[结果目录](results.md)。已付原usual Fitting、全研究p支撑、原三级矩与Robert Kummer对象、无周期étale迹、中心调和和、完整换权成本、固定level32能量及polylog短源。R8原单位在选定位为p⁴次幂等价CLS第四整除；非挠与全角能量仍不控制原最低jet。
 
 - 已核并保存[原ordinary minor低角比较](notes/same-minor-ordinary-cylinders-and-fixed-augmentation-corner.md)：初始Mahler窗口为固定node-by-jet阵，与真pivot只得O(√n)秩差；正余秩给的七个低角modp条件在高层整行拉回r=2，不得重复收取估值。不得将同七条件逐层重复收费。
 
@@ -54,13 +50,15 @@
 
 - R23[首位补篇](results/R23-supplement-the-two-point-first-coefficient-and-opposite-branch.md) 在r不等于±1、±i的子射线，双数companion恒零分支消去全部旧Hecke输运项，精确得到[h]Z=m₁(H_Q)/((a_Q(Π))Φ₃(1))。真实两星核只留下原完整矩，无另一个固定Kummer项。
 
+- [R24](results/R24-three-integral-eisenstein-cocycle-sums-for-the-original-ordinary-test.md) 用固定Γ(N) cocycle的整jet把完整第四位降为三个余和。[补篇](results/R24-supplement-two-independent-original-classes-on-the-fixed-old-boundary.md)在K∞上定义真原weighted functional，精确读αBⱼ⁻¹Mⱼ；两原classes及完整固定边界以diamond区分而独立。两值仍恒在π²，未给指定组合跨p浅赋值。
+
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
 ## 实际同步与规则
 
 两库03:05:55 UTC再次depth1/tree:0/sparse克隆并真实pull成功（后缀0305），三规则blob未变。此前02:49至03:02执行端502导致本次略过一小时，恢复即同步；API不记pull。评论因secondary limit退避待补，原生流程已恢复。旧未推R7 recovery不重推。
 
-- public_read_commit: 3c8d5d5553d624086bd55feea037ed303936387c
+- public_read_commit: c3316313bb3553a67469a9459f10843220ed28c5
 - private_read_commit: a4c0fa423f01d2cdb0cdf28d40d3330200de8617
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
@@ -68,4 +66,4 @@
 
 历次实际pull见log。每次pull核规则，至少每小时同步；原生非快进立即pull --rebase再推，API用新HEAD的expected-SHA CAS，绝不force。
 
-最近正式main：R23 c3149a37543e7c655c39865824cc2c490d7936ce；R22双极槽补篇007c66d019ed0a7959b919341669bf924835e616；较早完整提交及边界见results.md/log.md。#85至7430498440、#84至7430498684、#86至7430498907已同步；007c66d的追加评论03:02仍受secondary限流，正文已保留待补。令牌仅临时命令环境，单MD<100KB，不提交可重算大数据。
+最近正式main：R23首位补篇c55904595a9b9d7859c536874d182cb100b2ae76；R23 c3149a37543e7c655c39865824cc2c490d7936ce；R22双极槽补篇007c66d019ed0a7959b919341669bf924835e616；较早完整提交及边界见results.md/log.md。#85至7430498440、#84至7430498684、#86至7430498907已同步；007c66d的追加评论03:02仍受secondary限流，正文已保留待补。令牌仅临时命令环境，单MD<100KB，不提交可重算大数据。

@@ -57,3 +57,8 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - R23 [首位补篇](results/R23-supplement-the-two-point-first-coefficient-and-opposite-branch.md)：在非标量regular子射线的同一双数空间，companion包在同一old numerator点恒零。balanced全star输运总导数零、旧Hecke投影的完整off-eigenline项相消、两入轴差核精确等于原log(w)。原标定下[h]Z=m₁(H_Q)/(a_Q(Π)Φ₃(1))；没有独立Kummer对数留在公式中，也未外推到标量射线。
+
+
+- [R24](results/R24-three-integral-eisenstein-cocycle-sums-for-the-original-ordinary-test.md)（已证明，中间结果）：固定旧标的Sczech cocycle一、二阶jets由有限生成Γ(N)及整Symʲ作用统一清分母；完整unweighted分量在特征零为零。原第四位检验等价3V₁₁−V₁₂/2+πV₂₂/4非零modπ³，全Teich权及Haar精度均保留。
+
+- R24[完整旧边界补篇](results/R24-supplement-two-independent-original-classes-on-the-fixed-old-boundary.md)：normalized K∞上真cohomology functional严格等于原αBⱼ⁻¹Mⱼ，无近似权。每条原类非零；旧diamond的不同Jacobi本征值证明两类线性独立。Menal-Ferrer–Porti的restriction单射把它们同时送入固定全cusp表，且独立性在所有大p保持；指定moving functional的两值仍恒π²，原组合浅度未证。

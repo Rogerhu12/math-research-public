@@ -160,3 +160,8 @@ R22 补篇两槽真正极点的原 inverse-character 和给 \(M(-2)\)，usual �
 ## R23实际双数输运
 
 非标量条件必须额外排r=±i；R18原regular只排±1。补篇的单位分母逐个核过，两个old lines以DΦ₃=Φ共同定标。原两入轴差核log(w)直接计算，不把U′套进固定Π local-test理想。所有共同输运项消去后仅为原moment的显式单位倍数，未引入新的可控制非零项。
+
+
+## R24的真实固定cohomology对象
+
+Sczech单项导数中的πᵏ本会先发现只是形式清分母；真正额外整性来自固定Γ(N)有限生成、old mark不越E₀支及整Symʲ的完整cocycle。补篇在standard parabolic规范为0的K∞定义实际functional，因此不会把某chosen cocycle代表的值误作cohom类不变量。F=cX₁ʲ的剩余coboundary由完整非平凡权和杀去。两个fixed classes非零由原M₁/M₂非零严格推出，diamond区分给两行独立。完整边界用已刊Menal-Ferrer–Porti Th0.1（根已读原文pp1–5，包括任一SL₂提升和j=1）单射，非未经证明的nonparallel口号。其modp独立性仍不界原functional深度。
