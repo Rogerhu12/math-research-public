@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": 47470335805,
+    "job_id": 145517160889,
+    "source_commit": "cf20993a0c4bc9bd6092518dbaf9891ddb92bcad",
+    "artifact_id": 15920934729,
+    "artifact_bytes": 302901658,
+    "archive_sha256": "c471af6fec4939fde0b14ba28424d3cb592f2263e076ce29f36bffb301b027fc"
+  },
+  "manifest": {
+    "path": "results/runs/47470335805/extension-1-H060-fine-return135-from-measured-137p5-and-stopped30-to-original-zero/run.json",
+    "bytes": 474393,
+    "git_blob": "be0ba96829e4bacab5f4662a6b1d64687fbacc3f"
+  },
+  "output": "results/runs/47470335805/extension-1-H060-fine-return135-from-measured-137p5-and-stopped30-to-original-zero/output/",
+  "contract": "3ddc0cf3763678ec9ed1c69b0cd4640ebb9f9ecb49caae9f04b16aeaebeff4e7",
+  "fine": {
+    "path": "results/runs/47470335805/extension-1-H060-fine-return135-from-measured-137p5-and-stopped30-to-original-zero/output/phase_history.csv",
+    "sha256": "1f2bb07b0ba793fd426c08071bceb29a0c06e69e261509e00054afdeb6082eee"
+  },
+  "previous_fine": {
+    "path": "results/runs/47458606490/extension-1-H060-actual-step2p5-return142p5-source-iterate32-to-original-zero/output/phase_history.csv",
+    "sha256": "321ae3351e858ac9da44426b1b2d5f5da861b70a01fa73ebe408ce3e09092741"
+  },
+  "coarse": {
+    "path": "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/phase_history.csv",
+    "sha256": "216083cb426cb57d618d28402ebda5636456c2db444de60eeb17a48994db92ff",
+    "history": 47458606490,
+    "manifest_git_sha1": "5ddf0a8d234f1ddda7b575d632e303439b90f360"
+  },
+  "identity": {
+    "path": "results/runs/47470335805/extension-1-H060-fine-return135-from-measured-137p5-and-stopped30-to-original-zero/output/history_identity.json",
+    "sha256": "1e1a1a452b21dba2c4be455177740574ece48e50fb07cbecb6039737c60de7db"
+  },
+  "admitted": {
+    "path": "results/runs/47470335805/extension-1-H060-fine-return135-from-measured-137p5-and-stopped30-to-original-zero/output/return_face_135/returned_boundary_controls.json",
+    "sha256": "c6ff6389293b5577d02ea70526608b28d0726d784ade6597f559a1d5175c8006"
+  },
+  "trials": {
+    "path": "results/runs/47470335805/extension-1-H060-fine-return135-from-measured-137p5-and-stopped30-to-original-zero/output/return_face_135/candidate_trials.json",
+    "sha256": "1285104839ba032b163bf24d778f17b9d468a076fb5d8ef67763845cab3ef8b4"
+  },
+  "pending": {
+    "path": "results/runs/47470335805/extension-1-H060-fine-return135-from-measured-137p5-and-stopped30-to-original-zero/output/points/cycle_137/progress.json",
+    "sha256": "4a8599bd12ca882d35e9814434a032d57e5d4e9d4addd9f48e3e3fe9c08eefb9"
+  },
+  "cache": {
+    "path": "results/runs/47470335805/extension-1-H060-fine-return135-from-measured-137p5-and-stopped30-to-original-zero/output/points/cycle_137/corrector_resume_cache.json",
+    "sha256": "f7a6ef5b41f254952fbf10c4a5d555a4b261228e8b70f9a2180aef12375b2ab0"
+  },
+  "limit": {
+    "path": "results/runs/47470335805/extension-1-H060-fine-return135-from-measured-137p5-and-stopped30-to-original-zero/output/incomplete.json",
+    "sha256": "b9676fb1bafcead7aaf39630a1b6a3c0f57123ed396d4e752b4dce6cd5b14957"
+  }
+}
