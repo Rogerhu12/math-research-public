@@ -1,0 +1,59 @@
+{
+  "completed": 328,
+  "contract_sha256": "6b94b2ceb769510f3ce2479b352ba72c5849ce1f4a6a6d479d245d4a1590823e",
+  "members": {
+    "energy_Nmm": [
+      {
+        "file": "21f7e2a1b9c704ebaeddfe7ae4c06ab14962177347cbf5b74598874a36eabddc.npz",
+        "sha256": "21f7e2a1b9c704ebaeddfe7ae4c06ab14962177347cbf5b74598874a36eabddc",
+        "start": 0,
+        "stop": 1
+      }
+    ],
+    "gradient": [
+      {
+        "file": "61256b0b19cc52cd1f01452f18abb0ae043893e385649ad578fc900d1befe853.npz",
+        "sha256": "61256b0b19cc52cd1f01452f18abb0ae043893e385649ad578fc900d1befe853",
+        "start": 0,
+        "stop": 3744
+      }
+    ],
+    "minimum_area_ratio": [
+      {
+        "file": "5cfe708cd1ad655f9d6c274c9af472c1a420fbdfaabb3b02aaf434544f87ee19.npz",
+        "sha256": "5cfe708cd1ad655f9d6c274c9af472c1a420fbdfaabb3b02aaf434544f87ee19",
+        "start": 0,
+        "stop": 1
+      }
+    ]
+  },
+  "phase": "fast_inner_eg_8fb3ebff14ed01f80fd51896943c0d29ea70b0ad03122fb25428e9f1a572e076",
+  "previous_members": {
+    "energy_Nmm": [
+      {
+        "file": "cd2ded5aca6de4c172457d5cbea7199c6bf229918ef1108757a1a787c93d67ad.npz",
+        "sha256": "cd2ded5aca6de4c172457d5cbea7199c6bf229918ef1108757a1a787c93d67ad",
+        "start": 0,
+        "stop": 1
+      }
+    ],
+    "gradient": [
+      {
+        "file": "ff9d4530ec0cf835386b10c062cae590fad5564677268259b3dfee78296a1e63.npz",
+        "sha256": "ff9d4530ec0cf835386b10c062cae590fad5564677268259b3dfee78296a1e63",
+        "start": 0,
+        "stop": 3744
+      }
+    ],
+    "minimum_area_ratio": [
+      {
+        "file": "5cfe708cd1ad655f9d6c274c9af472c1a420fbdfaabb3b02aaf434544f87ee19.npz",
+        "sha256": "5cfe708cd1ad655f9d6c274c9af472c1a420fbdfaabb3b02aaf434544f87ee19",
+        "start": 0,
+        "stop": 1
+      }
+    ]
+  },
+  "schema": "q151-source-fold-blocks-v1",
+  "total": 328
+}

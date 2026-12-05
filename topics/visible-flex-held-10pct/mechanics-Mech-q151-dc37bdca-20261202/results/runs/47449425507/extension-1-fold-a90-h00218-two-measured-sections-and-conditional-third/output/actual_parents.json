@@ -1,0 +1,101 @@
+{
+  "original_h_mm": 0.005,
+  "target_h_mm": 0.00218,
+  "native_reference_h_mm": 0.024,
+  "producer": {
+    "run_directory": "results/runs/47363289643/extension-1-fold-a90-h005-K65-M9-plus24-two-actual-G3-stride-preserving-resume",
+    "producer": "47363289643/1/fold-a90-h005-K65-M9-plus24-two-actual-G3-stride-preserving-resume/15882875664/224b7e3c891b5ba6ff164058f09552bf580bdb70042eeb0dafa2cee03b0907b8",
+    "archive_bytes": 434474387,
+    "producer_commit": "aa60bb41f4f6badece6933dd76434990928f1afa",
+    "job_id": 145146359564,
+    "script_sha256": "046ba25d96f474481c8bf4eb1d4264f90c9d3c96f4f6861ec7fead4ac2bb2c2e",
+    "request_sha256": "f60b289249663cc67cd5d433a880f1717a802158f33117c60d4a471e3c223fde",
+    "manifest": {
+      "bytes": 185881,
+      "sha256": "835229053f04c13c219fc4f7e1573888405c2b2b40e4e4bbf8e10591933d942d"
+    },
+    "execution_plan_sha256": "5228007f59ae51352e6851d5a6d8bf3ed36bb61944c82527b73d89f929b3b3e1"
+  },
+  "measured_minimum_C_mm": 6.759357930908283,
+  "linear_predictor_C_mm": 8.108346728916164,
+  "fields": {
+    "middle": {
+      "x_sha256": "656d9997744ff658d2257129b3bea405db07f6f6e52d0e7758cf42f6f14b452f",
+      "C_mm": 7.8404774745787655,
+      "member": "47363289643/1/fold-a90-h005-K65-M9-plus24-two-actual-G3-stride-preserving-resume/15882875664/224b7e3c891b5ba6ff164058f09552bf580bdb70042eeb0dafa2cee03b0907b8/points/minimum/G3/states/21492e7e7b50224df18b6e21ab393ba37a9fb422327d6a2855964967518664d7.npz",
+      "sha256": "21492e7e7b50224df18b6e21ab393ba37a9fb422327d6a2855964967518664d7",
+      "witness": {
+        "x_sha256": "656d9997744ff658d2257129b3bea405db07f6f6e52d0e7758cf42f6f14b452f",
+        "reference_actions_relative": 4.883671515485053e-16,
+        "six_jet_relative": [
+          1.89081937852828e-16,
+          2.3346697204645254e-16,
+          4.131947151806884e-16,
+          2.193854805316805e-16,
+          1.1765492912561057e-16,
+          4.892738321424184e-16
+        ],
+        "original_grid_raw_equal": false,
+        "changed_native_keys": [
+          "y0",
+          "yr",
+          "samples"
+        ],
+        "control_error_mm": 1.1120033552078383e-15,
+        "pose_inf": 9.187400560903982e-15
+      }
+    },
+    "upper": {
+      "x_sha256": "d98106c87023b5da178b6dd91523fe7c0faa37926dfe9bf73c7199dafed8d81f",
+      "C_mm": 8.37912299528444,
+      "member": "47363289643/1/fold-a90-h005-K65-M9-plus24-two-actual-G3-stride-preserving-resume/15882875664/224b7e3c891b5ba6ff164058f09552bf580bdb70042eeb0dafa2cee03b0907b8/points/minimum/G3/states/58324a886842512f4bb07892c3d927774318ede3e9dbb264633fd391b2cc88e2.npz",
+      "sha256": "58324a886842512f4bb07892c3d927774318ede3e9dbb264633fd391b2cc88e2",
+      "witness": {
+        "x_sha256": "d98106c87023b5da178b6dd91523fe7c0faa37926dfe9bf73c7199dafed8d81f",
+        "reference_actions_relative": 4.883671515485053e-16,
+        "six_jet_relative": [
+          1.8926153405102596e-16,
+          2.3346810198491867e-16,
+          5.164203794464371e-16,
+          3.230120332502412e-16,
+          1.3236177980064868e-16,
+          6.14871081261652e-16
+        ],
+        "original_grid_raw_equal": false,
+        "changed_native_keys": [
+          "y0",
+          "yr",
+          "samples"
+        ],
+        "control_error_mm": 7.105427357601002e-15,
+        "pose_inf": 7.354405962970229e-15
+      }
+    },
+    "lower": {
+      "x_sha256": "4b3c8ef36dc7a89ecbcf62441b9917747280524357218514ecba5b20c95791da",
+      "C_mm": 6.802176020881582,
+      "member": "47363289643/1/fold-a90-h005-K65-M9-plus24-two-actual-G3-stride-preserving-resume/15882875664/224b7e3c891b5ba6ff164058f09552bf580bdb70042eeb0dafa2cee03b0907b8/points/saddle/G3/states/4113f5bdc957513e73419548a7a81b5398d70fdb7827fffcaf17e02082a26f5d.npz",
+      "sha256": "4113f5bdc957513e73419548a7a81b5398d70fdb7827fffcaf17e02082a26f5d",
+      "witness": {
+        "x_sha256": "4b3c8ef36dc7a89ecbcf62441b9917747280524357218514ecba5b20c95791da",
+        "reference_actions_relative": 4.883671515485053e-16,
+        "six_jet_relative": [
+          1.887755356615849e-16,
+          2.334651753681976e-16,
+          2.0665553967356645e-16,
+          2.276242902961439e-16,
+          1.1765505643107227e-16,
+          3.6385933764177066e-16
+        ],
+        "original_grid_raw_equal": false,
+        "changed_native_keys": [
+          "y0",
+          "yr",
+          "samples"
+        ],
+        "control_error_mm": 7.105427357601002e-15,
+        "pose_inf": 8.15413558696357e-15
+      }
+    }
+  }
+}
