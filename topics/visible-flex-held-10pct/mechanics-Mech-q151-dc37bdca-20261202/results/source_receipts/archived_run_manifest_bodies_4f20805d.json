@@ -6877,6 +6877,14 @@
       "producer_script": "read_a90_actual_thinner_wall_continued_upper_flank_4f20805d.py"
     },
     {
+      "path": "results/runs/47550075227/extension-1-contact-H080-actual-seven-rows-size-property-and-2048-terminal-spectrum/run.json",
+      "bytes": 7179,
+      "sha256": "6e369100c9b3f27535a879507c91bdc154cbebb1fd817bea305797a348529487",
+      "git_blob": "983e91c55eb5006c0dc25478a1ce2f6f388718b4",
+      "source_commit": "ab4aae77c1fe7f64c1ae9f814bacf160724445c4",
+      "producer_script": "contact_H080_return310_seven_row_archive_size_and_terminal_spectrum_4f20805d.py"
+    },
+    {
       "path": "results/runs/47553641714/extension-1-H020-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/run.json",
       "bytes": 12699,
       "sha256": "7b0848fbabd68d88a76c53aa4b4abe7eccfcf78e7397d1edf49755bad4b971b4",

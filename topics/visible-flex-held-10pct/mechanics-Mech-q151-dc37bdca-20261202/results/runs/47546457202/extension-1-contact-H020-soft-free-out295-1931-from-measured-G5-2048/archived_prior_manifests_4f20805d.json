@@ -1,0 +1,8 @@
+{
+  "source_commit": "ab4aae77c1fe7f64c1ae9f814bacf160724445c4",
+  "retained_current_manifest": "results/runs/47546457202/extension-1-contact-H020-soft-free-out295-1931-from-measured-G5-2048/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 7179,
+  "tracked_directory_before_bytes": 199867676,
+  "registry_sha256": "df2e4627933d9090540fc7cc21b3975c68f12694b421b501439c4c1a9428a7d1"
+}
