@@ -1,5 +1,8 @@
 # results：最近结论与完整历史索引
 
+- [两真硬帽沿共同渐近方向进入四片有正宽的同度量直纹翼](results/R939-a-common-asymptotic-direction-continues-two-moving-helicoidal-caps-by-genuinely-ruled-wings-with-the-complete-fixed-material-metric.md)。475727三完整接体仍有曲率与法球违反。
+- [六条母线的全刚姿闭环逆和两张正帽的完整法导拼合]( results/R939-six-generator-lines-control-the-rigid-pose-of-an-entire-ruled-annulus-and-two-cap-normal-traces-close-a-common-metric.md)。给定量局部收缩，跨变号的正帽接合尚缺。
+
 - [新初g的三个完整材料谱模型](notes/2026-12-05-47571408270-two-of-three-complete-material-spectrum-models-pass-on-the-genuinely-changed-initial-metric.md)：两个原门通过；仅读原6W/新2G。
 - [两次真实材料拉回和新暴露负焦点](notes/2026-12-05-47572160479-two-real-material-pullbacks-improve-the-changed-reference-metric-and-expose-a-new-negative-focal-point.md)：半/末两布局真实下降；半κ−3.12329已交真空间修正。
 - [中段六新完整锥子集](notes/2026-12-05-47572369124-new-exact-cone-subsets-pass-the-middle-model-residual-bound-but-retain-the-almostsolved-status.md)：全残差1.54e−8但仍AlmostSolved；保原状态与数据，另给严格有限primal证。
