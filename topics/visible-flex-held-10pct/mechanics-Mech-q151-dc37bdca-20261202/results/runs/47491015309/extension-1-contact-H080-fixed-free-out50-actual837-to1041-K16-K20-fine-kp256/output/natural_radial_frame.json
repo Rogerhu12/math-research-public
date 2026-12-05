@@ -1,0 +1,172 @@
+{
+  "source_plan": "parameters/contact_H080_compliant_K20_K24_at_270_4f20805d.json",
+  "material_donor": "c1c75c7ed19fb9c1a5e7aca23644eb2f3e3eededb18eef99b93c5a78e6e94a1c",
+  "parent": "69677e46491f7926d7b8f108fc8a33c2e7e53f677e6e21a27f6bf8a4fbe1e5e5",
+  "A": "d890736606b51272944c342cf4c241f3aa0f56f8369553dc832486a2e4859297",
+  "W": "4b6e8d62b519164f2f939b27fe2a45c8cac78ff69c8155c34e304b856be6261b",
+  "H0": "2cc2b06d936349e3c4dcaa828effb6531a66ffcfc263cc64225539dbae7b7373",
+  "files": {
+    "A": {
+      "path": "reference_arrays/A.npz",
+      "npz_sha256": "b4cf77f34cf14be79469fd8183f9e61f4e9baff2d800715be6ed494354708e8d",
+      "raw_sha256": "d890736606b51272944c342cf4c241f3aa0f56f8369553dc832486a2e4859297",
+      "shape": [
+        6,
+        1047
+      ]
+    },
+    "H0_rows_0": {
+      "path": "reference_arrays/H0_rows_0.npz",
+      "npz_sha256": "fa203cde29c100d35e83a85f357a8f3da28619eb794ee6aeae6a59c9eb0dba44",
+      "raw_sha256": "4082e14d0d041edb13a4bb3f620f80b83ea62c8c7cbf18d6b6651d978ee7cea1",
+      "shape": [
+        256,
+        1047
+      ]
+    },
+    "H0_rows_256": {
+      "path": "reference_arrays/H0_rows_256.npz",
+      "npz_sha256": "3f78c32085cff292afa9900fa5c60f777fff0606b3be9b37a93cffcc906b8f2a",
+      "raw_sha256": "ec82e2cf77a9fae6f820c7f0366d7ef894954a5001f928712bd2c8c8acb5e499",
+      "shape": [
+        256,
+        1047
+      ]
+    },
+    "H0_rows_512": {
+      "path": "reference_arrays/H0_rows_512.npz",
+      "npz_sha256": "76b6f3bc791daa4886378d03790378311cbc6200d24aa200263e6742b46cc67a",
+      "raw_sha256": "de0970def8b83924a92e534806d76b36c600669227cd3fa6fd092e807c77e87b",
+      "shape": [
+        256,
+        1047
+      ]
+    },
+    "H0_rows_768": {
+      "path": "reference_arrays/H0_rows_768.npz",
+      "npz_sha256": "8fb991759ca9e941e04533caeabc28596bb18dc17edc9d327973aea7a612f991",
+      "raw_sha256": "5c3f31df7ce82a30ac4bfc784c3b2fb9f28e7d4f37868352a8ef5d196139d87d",
+      "shape": [
+        256,
+        1047
+      ]
+    },
+    "H0_rows_1024": {
+      "path": "reference_arrays/H0_rows_1024.npz",
+      "npz_sha256": "2fb1b820647bb5e46acf8c93709569d1e6334a4f94f7c89c2407ba22d2edb6f1",
+      "raw_sha256": "955d333767aed7efa7d0983ea5a8e9b4ec71e27f5d62da712bc1da8f86f0c80d",
+      "shape": [
+        23,
+        1047
+      ]
+    },
+    "W_rows_0": {
+      "path": "reference_arrays/W_rows_0.npz",
+      "npz_sha256": "ecd8456e0360e2867eb2003be259a63f81d874aef03d8326fc1dd1f16c47d800",
+      "raw_sha256": "a00283e4a5dd369fe881c78252dc5cb9d9fe5e344b59e70f7f7fbc3e9a856de8",
+      "shape": [
+        256,
+        1041
+      ]
+    },
+    "W_rows_256": {
+      "path": "reference_arrays/W_rows_256.npz",
+      "npz_sha256": "6bcd4348124d05193b328fedf9828f71673d641b5a140d608d6f0edfe9289e07",
+      "raw_sha256": "ba01d2b180747807d0022f38683c4700785966a421deb739ee9983faaba9d4e6",
+      "shape": [
+        256,
+        1041
+      ]
+    },
+    "W_rows_512": {
+      "path": "reference_arrays/W_rows_512.npz",
+      "npz_sha256": "1ecbb595a53e051d708e7f63d973ee1b83ce05880dcb25bde61bdf24ac34dfb1",
+      "raw_sha256": "f56d8b5bb7bf74cd257f079abb61b5b94a7a271fda34b1aad8217834480fe135",
+      "shape": [
+        256,
+        1041
+      ]
+    },
+    "W_rows_768": {
+      "path": "reference_arrays/W_rows_768.npz",
+      "npz_sha256": "585c0ea21ab2c54e86908d22d26b85ed1802bab301c7a51ee085699031528e04",
+      "raw_sha256": "992995a73a23e48196ee40569a6c3d16c048ad65cf372a0c18a7cd949183fbb7",
+      "shape": [
+        256,
+        1041
+      ]
+    },
+    "W_rows_1024": {
+      "path": "reference_arrays/W_rows_1024.npz",
+      "npz_sha256": "d6fb99aa83dbea0d68f540abe494578cf1eaafb97099c6833628e86abf582df1",
+      "raw_sha256": "2b220b50d06050f1d898c35b9036010c31cb1aa9c880eab0d3c93280d4410265",
+      "shape": [
+        23,
+        1041
+      ]
+    }
+  },
+  "native_combination": {
+    "original_allowed": 837,
+    "new_shell_directions": 204,
+    "original_travel": 0,
+    "target_allowed": 1041,
+    "common_physical": 831,
+    "signed_bulk_H0": "f3d12ca398fb30aa444da167d4cacf83854252c5f4c984f905af1ea9db7c70a6",
+    "signed_phase_H0": "593bbfab0daad41f81052e8c3acf3e66ff50070239fbe2a73ed43c6c491ea186",
+    "common_H0_exact": false,
+    "common_H0_relative": 3.9349781973419345e-16,
+    "common_H0_max_abs": 7.275957614183426e-11,
+    "common_A_exact": false,
+    "common_A_max_abs": 1.4918621893400541e-15,
+    "common_A_row_relative": 1.3565387738976887e-15,
+    "phase_column_action_relative_errors": [
+      1.1290324733471614e-15,
+      4.1895681342655345e-15,
+      3.3016442492383656e-15,
+      3.557779319143822e-15,
+      4.329683592120292e-15,
+      2.57540114381396e-15,
+      2.8731428663838303e-15,
+      3.525862498610724e-15,
+      3.554805377169274e-15,
+      3.6038485381213276e-15,
+      2.9587586469236147e-15,
+      3.7392246296236566e-15
+    ],
+    "source_metric_probes": [
+      {
+        "vector_sha256": "d3e92ec48e3c9cb673faf474202f31992ce96abdc0c27c07348fab573a11d6e4",
+        "relative_l2": 7.787968327869463e-16,
+        "maximum_absolute": 2.1827872842550278e-11
+      },
+      {
+        "vector_sha256": "9f925d9520732a67f87a13feea5cd97615badc51bb153b2aaf838a1b892a75cd",
+        "relative_l2": 5.81851291113732e-16,
+        "maximum_absolute": 1.2732925824820995e-11
+      }
+    ],
+    "new_cross_sha256": "58445159aba67756d66171261c08a891fbb8e965b193eb5386d95d4d6600c62b",
+    "target_native_H0_sha256": "2cc2b06d936349e3c4dcaa828effb6531a66ffcfc263cc64225539dbae7b7373",
+    "sign": "Native stress-free Koiter second derivative. The loaded Hessian and fixed-pad contact terms are computed separately at each measured state."
+  },
+  "physical_inclusion": {
+    "old_coordinates": 843,
+    "fine_coordinates": 1047,
+    "old_allowed": 837,
+    "fine_allowed": 1041,
+    "added": 204,
+    "old_columns_retained_exact": true,
+    "relative_A_restriction": 0.0,
+    "relative_H0_restriction": 0.0,
+    "control_residual": 8.881784197001252e-16,
+    "old_W_sha256": "edbfbaa05a3a685ae1e9c9ca6ad2eabe3626be767880896bff8f6f0afe0ee30a",
+    "fine_W_sha256": "4b6e8d62b519164f2f939b27fe2a45c8cac78ff69c8155c34e304b856be6261b",
+    "old_metric_min": 0.999999999916959,
+    "old_metric_floor": 1e-10,
+    "new_metric_min": 1638.0531054316352,
+    "new_metric_floor": 2.6681874937914702e-08,
+    "new_metric_floor_count": 0,
+    "Koiter_cross_after": 1.9732650429969614e-12
+  }
+}
