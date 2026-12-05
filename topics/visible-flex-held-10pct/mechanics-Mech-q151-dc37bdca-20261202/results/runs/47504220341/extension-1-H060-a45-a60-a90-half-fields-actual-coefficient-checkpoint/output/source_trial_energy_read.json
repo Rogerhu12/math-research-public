@@ -1,0 +1,14 @@
+{
+  "energy_only_sweeps": 343,
+  "ordinary_trial_gradients": 343,
+  "omitted_rejected_gradients": 0,
+  "exact_energy_comparisons": 343,
+  "energy_only_seconds": 442.73226504199374,
+  "ordinary_trial_seconds": 665.6524034609979,
+  "queries": {
+    "('amplitude_joint_material_half_read_4f20805d', 'CheckedRule', '5585c80888c7d854fec7dc148c411e08cd976dec190b5a2f3274cc6d36a775fd')": "same block scalar bytes",
+    "('amplitude_joint_material_half_read_4f20805d', 'CheckedRule', '2fb8fb6ba4a6f32e3d3da8b446d11b0a5ca90b73ae8148ef59c1625d4bdddd8d')": "same block scalar bytes",
+    "('amplitude_joint_material_half_read_4f20805d', 'CheckedRule', 'b5a6c3458fc03ae4dca616f7866fe30ca567a07d2d4fdb17f1725cf4fe8f0883')": "same block scalar bytes"
+  },
+  "energy_trial_ast_sha256": "a5ceba0489c8e72db653c81de63267cb0538fe6349cac80a6a1f5372070d5116"
+}

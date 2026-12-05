@@ -1,0 +1,30 @@
+{
+  "contract": "d09a0fd2f12a6b04ef1c1e6f2bd84856b255f1d65a168de9488d0bf9c485fe8e",
+  "fields": {
+    "45": {
+      "x_sha256": "3b88eedf1a3ee1e69af0cf9a015f53b005d59fea01b7b7cac189b9fc0749a4b9",
+      "source_stationarity_pass": true,
+      "G3_correction_iterations": 183,
+      "same_original_x": false,
+      "result_sha256": "adeb8a3c5e91ab1cfac0f1118b42f1d07b6e2768d90cf0814bb34917cece2aa0"
+    },
+    "60": {
+      "x_sha256": "4d2987005ec7154acffa372d3893c16b0f0d17c8a1e7732a491fbfd3fb2c5f37",
+      "source_stationarity_pass": true,
+      "G3_correction_iterations": 188,
+      "same_original_x": false,
+      "result_sha256": "921200020e70e496c8abff55092a622d3ea04aa51bd22475721a6d45e82a3ade"
+    },
+    "90": {
+      "x_sha256": "c6c3fa36c5908ec9f9f7975e579c11ef135e11281876db4e47b296153b00e70d",
+      "source_stationarity_pass": true,
+      "G3_correction_iterations": 194,
+      "same_original_x": false,
+      "result_sha256": "09984cba7cb7862d8e462cf1777ccbf32b0f34da73559115d864d413376d4656"
+    }
+  },
+  "pending": [],
+  "all_five_assessed": false,
+  "all_five_stationary": false,
+  "full_deformed_stability_established": false
+}

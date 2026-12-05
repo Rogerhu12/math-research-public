@@ -1,0 +1,79 @@
+{
+  "degrees": [
+    45,
+    60,
+    90
+  ],
+  "reference_checkpoint": "47444733136/1/H060-five-actual-half-fields-private-mapped-G3-correction/15913805114/a0f268b3955f756a7e2909e6bcaa2ef3322eb385848dadc5882747e425cd8b67",
+  "actual_numeric_resume": "47444733136/1/H060-five-actual-half-fields-private-mapped-G3-correction/15913805114/a0f268b3955f756a7e2909e6bcaa2ef3322eb385848dadc5882747e425cd8b67",
+  "last_published_fields": [
+    {
+      "degree": 45,
+      "observed": {
+        "member": "fields/a45/states/2bf14fcdb44535042d7443656745137a9fe20b5161f5dca1f362518a0f507686.npz",
+        "x_sha256": "2bf14fcdb44535042d7443656745137a9fe20b5161f5dca1f362518a0f507686",
+        "npz_sha256": "9cc0a11199767b344d43abde049044c850daec930e0154f5863aa2eaae65ea61",
+        "iteration": 74
+      },
+      "observed_G3": {
+        "iteration": 74,
+        "U_J": 0.05423586433604735,
+        "full_inf": 0.0031651957470645586,
+        "retained_L1_inf": 0.0022259756325917588
+      },
+      "original_available_field": {
+        "member": "fields/a45/states/2bf14fcdb44535042d7443656745137a9fe20b5161f5dca1f362518a0f507686.npz",
+        "x_sha256": "2bf14fcdb44535042d7443656745137a9fe20b5161f5dca1f362518a0f507686",
+        "npz_sha256": "9cc0a11199767b344d43abde049044c850daec930e0154f5863aa2eaae65ea61",
+        "iteration": 74
+      },
+      "same_coefficient_checkpoint": true
+    },
+    {
+      "degree": 60,
+      "observed": {
+        "member": "fields/a60/states/fe9f4fbe7330e121b6514b48fbbf9e201c4990efd4e06e9476503242fa4484a3.npz",
+        "x_sha256": "fe9f4fbe7330e121b6514b48fbbf9e201c4990efd4e06e9476503242fa4484a3",
+        "npz_sha256": "e3bdbabe5c9d538d2f95ae2443845a02e9a109fab5402680607226c61f7dde3b",
+        "iteration": 74
+      },
+      "observed_G3": {
+        "iteration": 74,
+        "U_J": 0.07313583738839956,
+        "full_inf": 0.00489327264302246,
+        "retained_L1_inf": 0.0019150656266970622
+      },
+      "original_available_field": {
+        "member": "fields/a60/states/fe9f4fbe7330e121b6514b48fbbf9e201c4990efd4e06e9476503242fa4484a3.npz",
+        "x_sha256": "fe9f4fbe7330e121b6514b48fbbf9e201c4990efd4e06e9476503242fa4484a3",
+        "npz_sha256": "e3bdbabe5c9d538d2f95ae2443845a02e9a109fab5402680607226c61f7dde3b",
+        "iteration": 74
+      },
+      "same_coefficient_checkpoint": true
+    },
+    {
+      "degree": 90,
+      "observed": {
+        "member": "fields/a90/states/e880ba9f89d2093790384183117fc90da4c8f72d56668161f1b86025a058b45d.npz",
+        "x_sha256": "e880ba9f89d2093790384183117fc90da4c8f72d56668161f1b86025a058b45d",
+        "npz_sha256": "c99ec5f6e2f8a09371bd8cd92bee6b9697c9e3fa3ce3cc89405d79d40cdb6ff5",
+        "iteration": 74
+      },
+      "observed_G3": {
+        "iteration": 74,
+        "U_J": 0.09106438776275524,
+        "full_inf": 0.004286477372243283,
+        "retained_L1_inf": 0.003630355136071116
+      },
+      "original_available_field": {
+        "member": "fields/a90/states/e880ba9f89d2093790384183117fc90da4c8f72d56668161f1b86025a058b45d.npz",
+        "x_sha256": "e880ba9f89d2093790384183117fc90da4c8f72d56668161f1b86025a058b45d",
+        "npz_sha256": "c99ec5f6e2f8a09371bd8cd92bee6b9697c9e3fa3ce3cc89405d79d40cdb6ff5",
+        "iteration": 74
+      },
+      "same_coefficient_checkpoint": true
+    }
+  ],
+  "observation_run": "47477186826/1/H060-five-half-fields-continue-from-current-force-and-inverse",
+  "recovery_scope": "Run 47477186826 retained progress JSON. The coefficient artifact upload failed. The listed 45/60/90 fields match the previous numerical archive; the 0/30 fields exist there only at its earlier iterations. All five observed projected forces were above the original gate."
+}
