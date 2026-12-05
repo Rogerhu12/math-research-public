@@ -1,0 +1,18 @@
+{
+  "name": "fold-a60-exact-chord-3745-common-material-fixed-wall-and-amplitude-relax",
+  "script": "fold_a60_actual_3745_fixed_section_relaxation_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/fold_a60_actual_3745_fixed_section_relaxation_4f20805d.json",
+    "--plan-sha",
+    "9f9ae9987b44defdd15c780d0390c6d935aa8fe94bfa5d692a649b9d364ea9c3",
+    "--minutes",
+    "270"
+  ]
+}
