@@ -1,0 +1,14 @@
+{
+  "name": "a90-read-original-G3-G5-coupled-fold-centers-and-resolution",
+  "script": "receive_a90_measured_coupled_fold_source_4f20805d.py",
+  "args": [
+    "--registration",
+    "parameters/a90_measured_coupled_fold_source_read_4f20805d.json",
+    "--sha256",
+    "63568942d591c25e5aee86dc2821f09a8d8e30390ab3a6afc206cbe180ccd470",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

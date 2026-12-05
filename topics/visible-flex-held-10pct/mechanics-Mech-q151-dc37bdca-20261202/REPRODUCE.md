@@ -869,3 +869,7 @@ See [batch 193](notes/reproduction_batch_193_4f20805d.md) for the exact prefix r
 ### Extension 194 — actual K36 and H060 prefix readback
 
 [Batch194](notes/reproduction_batch_194_4f20805d.md) gives both exact JavaScript receivers and four original-state continuations. The [input receipt](results/source_receipts/public_batch_194_inputs_4f20805d.json) records request SHA-256 `1105fc87b7ea9acd1066c2acc879d143cdbeb918c4105193e93d492eea5f5fb7`, all registered script/parameter identities,42 original readback texts, original pad-band checks,18th actual pull evidence and the15 reversible completed-index records. Accepted controls are distinguished from unfinished30/40-degree iterates; ordinary unsampled spectra and the failing membrane-peak comparison remain explicitly unresolved.
+
+### Extension 195 — same-branch barrier and actual starting hand loads
+
+[Batch195](notes/reproduction_batch_195_4f20805d.md) records the exact16-grip receiver command, the original45-degree paired energies, and two registered fold jobs. Its [input receipt](results/source_receipts/public_batch_195_inputs_4f20805d.json) binds request SHA-256 `93f57606d10396301b4fce5be4c8ab206bc656bba8f15ee1718e55fe0bdcf6d6`, original CSV/JSON identities, official stdout and archive checks, unchanged operators and reversible archived diagnostics. The90-degree job performs no new numerical integration. The45-degree job reads its own actual pair and middle field before solving the coupled equations.

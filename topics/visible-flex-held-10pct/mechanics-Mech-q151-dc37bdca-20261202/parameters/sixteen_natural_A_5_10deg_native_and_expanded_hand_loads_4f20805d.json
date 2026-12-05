@@ -1,0 +1,134 @@
+{
+  "schema": "q151-native-to-expanded-initial-hand-loads-v1",
+  "native_index": {
+    "path": "parameters/contact_native_half_turn_first_and_return_4f20805d.json",
+    "bytes": 12988,
+    "sha256": "2474d164d571e7600493b97ffb993d7d9edb1d15922d3806242a755e739fd67e",
+    "source_commit": "317507d4b32a525fad7c48f63c55b00482235ed3"
+  },
+  "comparison": "Compare measured positive-finger opening-axis reaction (N), total driving torque (N m), and total potential (J) at the same outgoing 5 and 10 degree controls from natural A. Signed percentage is 100*(native-expanded)/abs(expanded).",
+  "limits": "The native K12/M8/F15 trajectories and the available expanded trajectories can differ in material phase directions, fingertip sampling, penalty stiffness and displacement space. H060 fixed/free uses K24/M28. Differences report the combined change between these measured calculations, without isolating a single refinement axis or extending to the rest of a cycle.",
+  "cases": {
+    "h020-fixed-free": {
+      "path": "results/contact_H020_fixed_free_actual_first_return_measured_prefix_4f20805d.json"
+    },
+    "h020-fixed-sync": {
+      "path": "results/contact_H020_fixed_sync_actual_first_return_measured_prefix_4f20805d.json"
+    },
+    "h020-compliant-free": {
+      "path": "results/contact_H020_soft_free_actual_first_return_measured_prefix_4f20805d.json"
+    },
+    "h020-compliant-sync": {
+      "path": "results/contact_H020_soft_sync_actual_first_return_measured_prefix_4f20805d.json"
+    },
+    "h040-fixed-free": {
+      "path": "results/contact_H040_fixed_free_actual_first_return_measured_prefix_4f20805d.json"
+    },
+    "h040-fixed-sync": {
+      "path": "results/contact_H040_fixed_sync_actual_first_return_measured_prefix_4f20805d.json"
+    },
+    "h040-compliant-free": {
+      "path": "results/contact_H040_soft_free_actual_first_return_measured_prefix_4f20805d.json"
+    },
+    "h040-compliant-sync": {
+      "path": "results/contact_H040_soft_sync_actual_first_return_measured_prefix_4f20805d.json"
+    },
+    "h060-fixed-free": {
+      "node_paths": [
+        "results/runs/47416840103/extension-1-contact-H060-fixed-free-from-measured-10deg-iterate-through-return/output/path_objects/9b3ddc26037d6526569a2cfbe7747fac87d47bb33dcd50254e27af1a4c1d42dd.json",
+        "results/runs/47416840103/extension-1-contact-H060-fixed-free-from-measured-10deg-iterate-through-return/output/path_objects/f0455420d9fe1262fe1d70914dddce35cc14c8952537034bdad799a139cccd4d.json"
+      ]
+    },
+    "h060-fixed-sync": {
+      "path": "results/contact_H060_fixed_sync_and_soft_free_measured_prefix_25_35_4f20805d.json",
+      "case_key": "FS"
+    },
+    "h060-compliant-free": {
+      "path": "results/contact_H060_fixed_sync_and_soft_free_measured_prefix_25_35_4f20805d.json",
+      "case_key": "CF"
+    },
+    "h060-compliant-sync": {
+      "path": "results/contact_H060_soft_sync_natural_A_actual10_unfinished15_4f20805d.json"
+    },
+    "h080-fixed-free": {
+      "path": "results/contact_H080_fixed_free_natural_A_actual25_unfinished30_4f20805d.json"
+    },
+    "h080-fixed-sync": {
+      "path": "results/contact_H080_fixed_sync_actual_first_return_measured_prefix_4f20805d.json"
+    },
+    "h080-compliant-free": {
+      "path": "results/contact_H080_soft_free_actual_first_return_measured_prefix_4f20805d.json"
+    },
+    "h080-compliant-sync": {
+      "path": "results/contact_H080_soft_sync_actual_first_return_measured_prefix_4f20805d.json"
+    }
+  },
+  "expanded_inputs": {
+    "results/contact_H020_fixed_free_actual_first_return_measured_prefix_4f20805d.json": {
+      "bytes": 17126,
+      "sha256": "11b7e3e1207515ce4cee61a3eafdea924fab86a84e40a8fe6ffbf5167c60424c"
+    },
+    "results/contact_H020_fixed_sync_actual_first_return_measured_prefix_4f20805d.json": {
+      "bytes": 18755,
+      "sha256": "cee795e5dfbbaeef4bb083d60d1e98f9053d208170f02f1b2a6907d641bf253b"
+    },
+    "results/contact_H020_soft_free_actual_first_return_measured_prefix_4f20805d.json": {
+      "bytes": 17248,
+      "sha256": "c604baacce5bbddec35839eb3d939a8da7278d646c8071f191e6cb6bfd3bb9d0"
+    },
+    "results/contact_H020_soft_sync_actual_first_return_measured_prefix_4f20805d.json": {
+      "bytes": 18366,
+      "sha256": "cd02514e88fb6d1383fe463d298b462b23ab6d9b91c0b341963d0b0891c61292"
+    },
+    "results/contact_H040_fixed_free_actual_first_return_measured_prefix_4f20805d.json": {
+      "bytes": 25456,
+      "sha256": "eab59fbb92b52055b7320d48d67486d95b06b9dc53092b62e6fa6dfab1675325"
+    },
+    "results/contact_H040_fixed_sync_actual_first_return_measured_prefix_4f20805d.json": {
+      "bytes": 19148,
+      "sha256": "32c3fe06f08eeaa35ded11b4c2e9eeb755b1d7b31f6567e7f9ad056ba674a9fb"
+    },
+    "results/contact_H040_soft_free_actual_first_return_measured_prefix_4f20805d.json": {
+      "bytes": 23463,
+      "sha256": "73a10cb4672304067813d1e7f19b9a9cc61efcc4db0b6e26f4679b3ce06c2de5"
+    },
+    "results/contact_H040_soft_sync_actual_first_return_measured_prefix_4f20805d.json": {
+      "bytes": 18816,
+      "sha256": "452e7ff2f91dbee5a2fefb0b4895b2a5e5cb5272465045c68e43f44dba8c0ab9"
+    },
+    "results/runs/47416840103/extension-1-contact-H060-fixed-free-from-measured-10deg-iterate-through-return/output/path_objects/9b3ddc26037d6526569a2cfbe7747fac87d47bb33dcd50254e27af1a4c1d42dd.json": {
+      "bytes": 4557,
+      "sha256": "9b3ddc26037d6526569a2cfbe7747fac87d47bb33dcd50254e27af1a4c1d42dd"
+    },
+    "results/runs/47416840103/extension-1-contact-H060-fixed-free-from-measured-10deg-iterate-through-return/output/path_objects/f0455420d9fe1262fe1d70914dddce35cc14c8952537034bdad799a139cccd4d.json": {
+      "bytes": 4790,
+      "sha256": "f0455420d9fe1262fe1d70914dddce35cc14c8952537034bdad799a139cccd4d"
+    },
+    "results/contact_H060_fixed_sync_and_soft_free_measured_prefix_25_35_4f20805d.json": {
+      "bytes": 67552,
+      "sha256": "7cbc81fb04de575253167ece0ebac9b9a56fd87da2b0be027bdd63f7cb19399b",
+      "source_commit": "3c65818466f1264b5599c6715e1a5fee1fcd8383"
+    },
+    "results/contact_H060_soft_sync_natural_A_actual10_unfinished15_4f20805d.json": {
+      "bytes": 35971,
+      "sha256": "4bc64030f951f81b48a035f10a4272e2da2ee05698f479fb2ce6c202a9b3bf0d"
+    },
+    "results/contact_H080_fixed_free_natural_A_actual25_unfinished30_4f20805d.json": {
+      "bytes": 39988,
+      "sha256": "a4844bdf31bea0580427aa5477b3887328be44e6d1002cb564a931b08a9e5796"
+    },
+    "results/contact_H080_fixed_sync_actual_first_return_measured_prefix_4f20805d.json": {
+      "bytes": 23277,
+      "sha256": "559eb967628b5dc6b46524b7f008899d7be97aa8cf7f07b5c08f7f0a7433f2e4"
+    },
+    "results/contact_H080_soft_free_actual_first_return_measured_prefix_4f20805d.json": {
+      "bytes": 21029,
+      "sha256": "66d463bdbd6a6fbdc02f7e9faab7bb0cf497eee8308b339e8164dcdf3fe935dd"
+    },
+    "results/contact_H080_soft_sync_actual_first_return_measured_prefix_4f20805d.json": {
+      "bytes": 25573,
+      "sha256": "7b000a089142ce3702d3f2c954201090c2fbaaacc5a4b3869eb9921d734f53f7"
+    }
+  },
+  "expanded_default_source_commit": "32090bdf981a2b12dab32fe9e3555da49c88950e"
+}

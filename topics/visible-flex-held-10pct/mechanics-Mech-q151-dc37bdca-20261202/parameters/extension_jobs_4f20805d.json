@@ -1,103 +1,37 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 194: refine the measured H020 compliant/free 295-degree membrane extrema in72 additional independent local shell directions; continue each H060 actual first-return history from its own30-degree fixed/synchronous or40-degree compliant/free iterate; recover the H040 compliant/synchronous original contact quadratures and continue its actual15-degree iterate. Receive the original K36 and both H060 measured prefixes without recomputation. Original geometry, constitutive law, controls, source residual gates and adjacent2% engineering-response tolerance are retained.",
+  "purpose": "Extension 195: locate the45-degree local fold from its actually measured same-branch well/saddle pair and original48-ring middle field; independently read the completed90-degree coupled-fold archive without further numerical integration. Preserve original physical operators and distinguish source agreement, local rank, positive-thickness side validation and adjacent displacement-space convergence. Receive the measured sixteen-grip5/10-degree native-versus-expanded engineering responses without new physics.",
   "jobs": [
     {
-      "name": "contact-H020-soft-free-out295-K36-actual-membrane-hotspots-1931",
-      "script": "contact_H020_K36_membrane_extrema_72_4f20805d.py",
+      "name": "a45-coupled-positive-wall-fold-from-measured-connected-pair",
+      "script": "fold_a45_connected_pair_actual_center_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H020_out295_K36_membrane_peak_windows_4f20805d.json",
-        "--plan-sha256",
-        "7b1519b3dd33aac7cc5b0a55a5ac0b7832bfe5dec64bea4ab4050c3c632c300b",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--request",
+        "parameters/fold_a45_connected_pair_actual_center_4f20805d.json",
+        "--request-sha",
+        "4202960857366e06d0f137b100e55aa2999de31a38a11c157c08fef87c818718",
         "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4"
+        "267"
       ]
     },
     {
-      "name": "contact-H060-fixed-sync-632-actual30-chronological-first-return",
-      "script": "contact_H060_small_history_measured_chord_disk_readback_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H060_fixed_sync_from_actual_30_first_return_4f20805d.json",
-        "--plan-sha256",
-        "0d2123ba6b7bc9d5fad6f30f05fb7fc2b63132d39625a18e9764722192354218",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "-1",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "contact-H060-soft-free-635-actual40-chronological-first-return",
-      "script": "contact_H060_small_history_measured_chord_disk_readback_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H060_soft_free_from_actual_40_first_return_4f20805d.json",
-        "--plan-sha256",
-        "6a8a7d1a53ca9a82f39c732aeb4e10759b329796cef911de39212647e58749ef",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "-1",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "contact-H040-soft-sync-actual15-from-176-two-original-contact-rules",
-      "script": "contact_H040_soft_sync_actual15_registered_reference_at_same_state_4f20805d.py",
+      "name": "a90-read-original-G3-G5-coupled-fold-centers-and-resolution",
+      "script": "receive_a90_measured_coupled_fold_source_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H040_soft_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
-        "--registration-sha256",
-        "8d64281a2c1da5a129ab0836a302bea916b4b6e9fea2979b4d52ce6cebf4730f",
-        "--cache",
-        "{cache}",
+        "parameters/a90_measured_coupled_fold_source_read_4f20805d.json",
+        "--sha256",
+        "63568942d591c25e5aee86dc2821f09a8d8e30390ab3a6afc206cbe180ccd470",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H040_soft_sync_actual_first_return_measured_resume_4f20805d.json",
-        "--resume-sha256",
-        "52ec63aa8ce5f5489010f851e014e8d67e5f79b1063264d26b1f114661d6f627",
-        "--weight-plan",
-        "{task}/parameters/contact_H040_soft_sync_actual15_registered_reference_at_same_state_4f20805d.json",
-        "--weight-plan-sha256",
-        "73e6ffb358a8842922fbd7a0bad64361c7b09c648aef89bfe02785be471a7ea0"
+        "{out}"
       ]
     }
   ]

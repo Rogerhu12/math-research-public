@@ -1,0 +1,18 @@
+{
+  "name": "a45-coupled-positive-wall-fold-from-measured-connected-pair",
+  "script": "fold_a45_connected_pair_actual_center_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a45_connected_pair_actual_center_4f20805d.json",
+    "--request-sha",
+    "4202960857366e06d0f137b100e55aa2999de31a38a11c157c08fef87c818718",
+    "--minutes",
+    "267"
+  ]
+}

@@ -67,11 +67,14 @@ def main():
         if member == "prior_case_diagnostic":
             old_record = name.parent.name == "output" and name.name in (
                 "cache_driver.json", "captured_native_replay.json", "fixed_sample_transport.json",
-                "material_registration.json", "source_phase_times.json")
+                "material_registration.json", "source_phase_times.json", "fixed_geometry_cache.json",
+                "phase_sample_cache_stats.json")
+            source_timing = (name.name == "source_phase_times.json" and name.parent.name == "G3"
+                             and "/output/" in item["path"] and "/extension-1-" in item["path"])
             closed_point = (name.name == "progress.json" and name.parent.name.startswith("cycle_")
                             and name.parent.parent.name == "points" and item["path"].startswith(
                                 "results/runs/47481123765/extension-1-H020-return155-actual-iteration3-mapped-current-source/output/points/"))
-            matches = old_record or closed_point
+            matches = old_record or source_timing or closed_point
         if name.is_absolute() or ".." in name.parts or not item["path"].startswith("results/runs/") or not matches:
             raise ValueError("Out-of-scope recovery path")
         if member == "index.json" and ("/states/blocks/" not in item["path"] or "/extension-1-fold-" not in item["path"]):
