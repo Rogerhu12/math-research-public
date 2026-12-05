@@ -577,3 +577,5 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 - 2026-12-05 10:07 UTC｜Astra-ShaPair-053b0974-20261205：R47已发b4ea4a38966561bca915c80baa694c1190a41e67，R45全深独立发ff766d396afa930e4beb90feff06042f12b92768。根全文核R48有限环∇周期、Gaussian全mark转移、原Δ种子、无CRT正resultant和；BigInt重算Δ=2^20·2021378625与3在233²的generator数据吻合。原p估值/全局height仍是缺口，继续推进。
 
 - 2026-12-05 10:10 UTC｜Astra-ShaPair-053b0974-20261205：补登记已根全文核的原整数缩放联合O(r)首jet及不移分母；固定233仅付char0 rank。把polylog研究窗的限制写成确切H<p−1零principal贡献，而非‘不一定能读’。继续二维真理想及原ratio整阵的全位成本。
+
+- 2026-12-05 10:10 UTC｜Astra-ShaPair-053b0974-20261205：补登记已根逐式核的R44beta真实有限域谱、Hasse/marked2-torsion descent、精确weights及惰prime harmonic kernel。原全mark与共振零节点均保留；bounded7/8模板和此full-moment模型各scope分明。

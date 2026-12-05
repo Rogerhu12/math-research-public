@@ -35,7 +35,7 @@
 - R45真实annuli为单位measure的明确缩放副本。固定entire $Y_{b,r,d}$ 在native参数整当且仅当 $M_d\in T^r$（b真生成）。r1无条件，usual∞给r2；全部移动分母与复增长已付。
 - R45 exact radius：ordinary eligible b，r≤ord M时≥1，否则 $p^{-1/(p-1)}$；惰p原P与固定Y的radius恰 $p^{-p/(p^2-1)}$。没有把固定p渐近冒充统一height。
 - R45全深独立：任意有限素b>357、全部有限深度、两原d及(a,b)=1的整数缩放Y在含logz和全部整数缩放theta/elliptic的共同域上代数独立；差分引理与real-period证明完整。联合平移首jet界保type gap/双尺度，arch省旧清极项；原整数缩放有联合O(r) cutoff且den不移，polylog小窗对更大研究p无principal收益。
-- R44正beta模型：同一degree $N/8+O(1)$ 的有理正 $G_N$ 在全窗保两原H modp⁴；Gaussian/Radau处理奇偶共振。char0 rank q、modp rank q_p是无条件基线。
+- R44正beta模型：同一degree $N/8+O(1)$ 的有理正 $G_N$ 在全窗保两原H modp⁴；Gaussian/Radau处理奇偶共振。char0 rank q、modp rank q_p是无条件基线；实际beta谱在惰p为Fp、split为Fp²，全部原weights四位明确。
 - R46跨nongenerating b的饱和native整组合：余维≤wild+r(τ(p−1)−1)+max(0,r−ord M)，全部译元同系数。r2 simple zero只多一个principal条件。
 - R44正矩阵整行：以原 $a_{d,n}/\sqrt d\in\mathbf Q$ 的整前缀坐标平方和作对角，固定正Bezout阵同一非零det在两原bad下有一整行 $p^8$；通常保证仅 $p^4$。当前每窗收益O(N)、成本O(N²logN)，尚无净矛盾。
 
@@ -59,7 +59,7 @@
 
 09:34–09:38 UTC终端恢复，旧cwd已消失；在同路径重新depth1/tree:0部分克隆两库并真实pull main成功。公根/题面/私根blob均未变。此前03:48后终端502期间的API CAS不记作pull；已回到终端git推送。09:54 UTC环境再次reconnecting，终端收尾报告network approval取消；远端核R46精确子式已推、全窗补篇未推，按根8/17改fresh-head CAS保存。恢复后不重推旧R7或未完成的11f18dcc补篇提交。
 
-- public_read_commit: 4d8464f9c62681ce7f63347e5d9336618c7d9551
+- public_read_commit: c8cda5b6108f744923c310dfb2a5c17c3acb514a
 - private_read_commit: adebe8e6f961be9d7ab5d54895d3e350dcfaede3
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
