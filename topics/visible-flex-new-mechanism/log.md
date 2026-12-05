@@ -449,3 +449,11 @@ native82实际公开/私pull01:09:33，规则均同、QUEUE e39961f0本行仍进
 47466034625/J145502947725从四小步的完整物体继续，以真多项式一二jet同时处理主弯、法球方向和边界量；trigger d900dfa2d9be67be1ea6c36c093ea27885ed17cf，输入36386b65/7429ec22。根正在把单容量Gauss密度残差及完整一新Q1伴随接入474631已存宽盘，直接改XYZ，单列导数检查；未启动不称已有计算结果。
 
 global原连续真族已严格具全τreach .7315、D0<7.052653、同末δmat>3.011674/δE>.960673；最新af114c8a/529794a4又严格排原首末两实际像对任意共同g/任意重标的3ppm，主会话完整复核负曲率小球/面积比较。新474658真实九相XYZ继续，另明确新轴速δ(D)实改紧负K盆。cap正改离轴真帽，16新硬件47466960114/J145506022851待实返。exact474667新单试径144列真实方向FD过但只.012幅可取，g仍.15269、κ3.29573，唯一a9a9e6f2/1231d670；474580选g后的完整空间入口继续。以上都不是完成标准，HANDOFF/open继续列全g、全τ和同参数精化欠项。
+
+## 2026-12-05 02:45 UTC：八步全曲率结论、两新输入定位修复与Native86
+
+47466034625/J145502947725实返8唯一方向34幅8取，边界e .223111→.219234，节点κ虽降，四网maxκ2.761636→2.761923未降，D下4.79143/有限球正；唯一[6e4b65ee/f2f5052d](notes/2026-12-05-47466034625-eight-true-principal-and-ball-jet-steps-lower-boundary-incompatibility-but-unconstrained-curvature-sites-remain.md)，科学575268079489ns，所有方向、子问题、试幅及最后全物体保留。后继多峰门从该完整体恢复。
+
+新单容量首试47467750669/J145508658799和多κ首试47468608951/J145511453937均在源清单把PROJECT前缀加两次处失败，科学入口尚未进入，0新科学求值/0新PDE/0新方向，无summary/数值工件。公开[定位故障档06fe62a2/a9d392e6](notes/2026-12-05-two-new-physical-inputs-fail-before-scientific-evaluation-and-the-project-relative-manifests-are-corrected.md)保精确范围，不能计作科学结果。已修相对路径：真正单容量47468983386/J145512672787，trigger daa68888ec02010fd1cf72f441f1b15206175851；真正多κ47468985981/J145512680823，trigger54c909756646d3756f06a0a13bbe6e6013c32ce6，已进入实际求解步骤。前者不重474631原场，后者不重474660八向；QP两解析例/LP对偶/KKT及实幅四图单调门均随唯一新输入保存。
+
+Native86在02:44:08实际pull并核双README/私根/QUEUE，02:44:10实际push成功，详[同步档](notes/2026-12-05-native86-real-terminal-pulls-and-the-unchanged-public-and-private-rules.md)；未有规矩变化。全前态f9017f6b/f8812102。新的global连续改轴速全管214a2fab/0a0cfde2主已全文审；原中柱B=0的证明不套拟合缩柱，所有路线继续实际共g/全τ/精化。
