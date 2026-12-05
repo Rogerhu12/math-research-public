@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [475687 双整负翼帽](results/R939-two-complete-helicoidal-polar-disks-carry-the-same-sign-changing-metric-throughout-the-motion-and-pass-the-directed-normal-ball-tests.md)。两个全盘穿过抛物线进入开负曲率翼，对全时0.723双侧球有向通过；四个完整桥的五布局仍失度量与曲率。
+
 - [四Released冻臂及真实面积场整域有理界](results/R939-all-four-released-frozen-supports-are-strictly-convex-and-the-actual-additive-area-field-has-exact-whole-angle-bounds.md)：全ρ与17径格、完整矢量半径上包；0新几何，不代整个混合桥。
 - [五正平方腰核的整象限单调与精确半径](results/R939-five-positive-square-angular-factors-have-exact-axis-radii-and-monotone-radius-on-every-quadrant.md)：正二差给全域导号；当前triangle Rmax精确为1+(69/100)(263801/495495)。
 
