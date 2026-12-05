@@ -69,10 +69,42 @@ class Experiment:
         self.scalars = self.basis.six_scalars(self.R.X, self.R.U)
         self.base = []
         self.restore_reads = []
-        for it in range(9):
-            X, P, second, gap = self.R.frame(it)
-            self.base.append(cart.packed_world(X, P, second))
-            self.restore_reads.append(dict(time=float(self.times[it]), physical_metric_gap=gap))
+        self.start_coeff = np.zeros(self.basis.count)
+        self.saved_current_fields = []
+        self.archived_matrices = self.ops["complete_matrix"]
+        selected = cfg.get("selected_field_directory")
+        if selected:
+            selected = Path(selected)
+            definition = np.load(selected / "final_cartesian_world_and_two_global_charts.npz")
+            self.start_coeff = definition["physical_coefficients"].copy()
+            if self.start_coeff.shape != (self.basis.count,):
+                raise ValueError("The retained physical basis changed")
+            original_data = self.R.data
+            self.R.data = {key: original_data[key].copy() for key in original_data.files}
+            self.R.data["chart"] = definition["charts"].copy()
+            self.R.data["shift"] = definition["shifts"].copy()
+            if cfg.get("canonical_zero_shifts", False):
+                self.R.data["shift"][:] = 0.
+            for it, t in enumerate(self.times):
+                name = cfg["selected_field_pattern"].format(it=it)
+                saved = np.load(selected / name)
+                field = {key: saved[key].copy() for key in saved.files}
+                W = field["world_six_jets"]
+                P = np.moveaxis(W[1:3], 0, -1)
+                gap = float(np.max(abs(P.swapaxes(1, 2) @ P - field["metric"])))
+                if gap > 3e-10:
+                    raise ArithmeticError("The retained physical and operator fields do not match")
+                self.base.append(W - self.basis.jets(self.start_coeff, t, scalars=self.scalars))
+                self.saved_current_fields.append(field)
+                self.restore_reads.append(dict(time=float(t), physical_metric_gap=gap,
+                                                reused_selected_six_jet=name,
+                                                canonical_zero_shifts=bool(cfg.get("canonical_zero_shifts", False))))
+            self.archived_matrices = np.stack([v["source_matrix"] for v in self.saved_current_fields])
+        else:
+            for it in range(9):
+                X, P, second, gap = self.R.frame(it)
+                self.base.append(cart.packed_world(X, P, second))
+                self.restore_reads.append(dict(time=float(self.times[it]), physical_metric_gap=gap))
         self.tail = self.make_tails(*cfg["tail_quadrature"])
         self.evaluations = []
         self.steps = []
@@ -202,7 +234,7 @@ class Experiment:
             minimum_jacobian = min(minimum_jacobian, min_j)
             frame = dict(time=float(t), kind=solve_kind, weighted_objective=objective,
                          maximum_sampled_metric_error=max_error, minimum_jacobian=min_j,
-                         archived_matrix_gap=float(np.max(abs(M - self.ops["complete_matrix"][it]))) if restore else None,
+                         archived_matrix_gap=float(np.max(abs(M - self.archived_matrices[it]))) if restore else None,
                          archived_chart_residual_on_this_world=archived_residual,
                          current_forward_residual=float(np.linalg.norm(M @ c - RHS)),
                          core_and_both_whole_tails=reads)
@@ -430,7 +462,7 @@ class Experiment:
                     maximum_sampled_metric_error=max(v["maximum_sampled_metric_error"] for v in readings))
 
     def run(self):
-        coeff = np.zeros(self.basis.count)
+        coeff = self.start_coeff.copy()
         state = self.evaluate(coeff, "new-final-world-forward-and-first-adjoint",
                               restore=True, with_adjoint=True)
         self.initial_read = state["read"]
