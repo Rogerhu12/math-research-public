@@ -1,0 +1,22 @@
+{
+  "name": "H010-out160-actual-iteration65-mapped-current-source",
+  "script": "amplitude_H010_actual_phase_history_from_mapped_checkpoint_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H010_actual_out160_iteration65_mapped_current_source_4f20805d.json",
+    "--plan-sha",
+    "52fe683fb9e1b83c7cbb7efda2d9ac6679eafeb3ae589b6d7cd6784c662eb584",
+    "--minutes",
+    "270",
+    "--max-steps",
+    "65",
+    "--resume",
+    "47462810417/1/H010-own-45-degree-zero-face-actual-outgoing-and-return-history/15916663798/8f14b2c3c0c84b38cb63459a48ef5b200015d2ec1a77bd16fd993bcfc39f5b15"
+  ]
+}
