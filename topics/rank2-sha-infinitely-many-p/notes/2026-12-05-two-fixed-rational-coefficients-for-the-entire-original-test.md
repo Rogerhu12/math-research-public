@@ -121,3 +121,33 @@ $$
 Indeed the sum of the main entries on $I$ has this asymptotic by the convergent geometric series in $x^{-1}$, and $M-2\Delta>M/2$ makes the lower contribution exponentially smaller. This proves the asserted nonvanishing of $C$ for the fixed functional in (2). The identity for $\ell^tY_{d,v}$ retains all lower positive positions in the first two bands; none of their contributions is dropped in the rational numbers of the test.
 
 The fixed germs $t^6,z,g$ have Taylor coefficient of order $N$ with rational denominator dividing $D^{N+1}N!$ for a fixed integer $D$. This follows by rescaling the integral Weierstrass parameter at $O$ so the formal functions have integral expansions after a fixed scalar, and rescaling the invariant derivation by a fixed scalar to preserve that ring. The four extra powers $L^{-d-1}$ have a common denominator dividing $\operatorname{lcm}(1,\ldots,O(M))^4$ (with the upper limit replaced by a fixed integer multiple of $M$), of logarithm $O(M)$. In any inverse triangular path contributing to $Y_{d,v}$ at $a>0$, an auxiliary step of length $j'\ge1$ uses order $6(j'+1)\le12j'$. The positive steps sum to $a-a'$ for the starting main position $a'>0$, which uses order $6a'$. Their factorial denominators all divide $(12a)!$ by multinomial divisibility; each inverted diagonal contributes only a factor of $30$ or $6$. Including a step of the final short convolution in $\ell$ preserves the same bound at the terminal $a\le n$. Thus all four scalars $A,B,C,J$ have a common denominator of logarithm $O(M\log M)$. The fixed analytic germs and triangular path bound give archimedean absolute values $\exp(O(M))$ for all these scalars; for the two $z$ columns it suffices to take any exponential majorant for their Taylor coefficients. These estimates give the logarithmic height bound for (2). Even the separate divisibilities $p^2\mid K_0$ and $p\mid K_1$ in the local valuation sense provide at most $O(M)$ in the logarithm over the window by Chebyshev. No strict product-formula budget follows.
+## A sharper common denominator from the two formal heights
+
+With $n=2M+2\Delta$, the four rational numbers $A,B,C,J$ of (2) admit a common denominator $\mathscr D_n$ satisfying
+$$
+ \log\mathscr D_n\le 3n\log n+O(n).
+ \tag{9}
+$$
+In particular their archimedean estimates above give $h(K_0)\le3n\log n+O(n)$ and $h(K_1)\le6n\log n+O(n)$ for the usual logarithmic height of rational numbers.
+
+Here is the local bound accounting for all the displacements in the auxiliary inverse. Exclude a fixed finite set of primes, containing the bad reduction of $E$, denominators of the fixed formal germs and the prime factors of the diagonal coefficients $30,6,1$ of $V$. For a remaining prime $q$, let $Q=q$ if $q$ splits in $\mathbb Q(\sqrt{-3})$ and $Q=q^2$ if it is inert. Choose $\lambda$ in a finite extension of the local field with $v_q(\lambda)=1/(Q-1)$. Then
+$$
+ t(\lambda w)/(\lambda w)\ \text{and its inverse are integral formal series}.
+ \tag{10}
+$$
+At a split place use the Frobenius generator for the ordinary formal group, with $\pi$-multiplication equal to $Q$-power Frobenius on the special fibre. At an inert prime $q>3$, reduction is supersingular with trace zero, so the square of $q$-Frobenius is $[-q]$ and we use the unramified quadratic CM local field with uniformizer $-q$. In both cases the formal group is a Lubin–Tate group for that uniformizer and is strictly integrally isomorphic to the one with logarithm $l(X)=\sum_{m\ge0}X^{Q^m}/\pi^m$. Indeed the relevant multiplication has linear coefficient $\pi$ and reduces to $X^Q$; the strict isomorphism and this logarithm are Richard Crew, *Local Class Field Theory* (2019), Propositions 6.1.3.1–3, Corollary 6.1.3.4 and Proposition 6.2.1.1. [Crew, pp. 179–186](https://people.clas.ufl.edu/rcrew/files/LCFT.pdf) [The ordinary normalization used here](2026-12-05-a-p-typical-coordinate-for-the-complete-original-test.md)
+
+The series $l(\lambda X)/\lambda$ is integral with linear term $X$, since $(Q^m-1)/(Q-1)\ge m$. Its formal inverse is likewise integral. The strict integral change of parameter gives (10), since both logarithms have derivative one. Every integral formal germ $v(t)$ consequently has coefficient $[w^m]v$ of valuation at least $-\lfloor m/(Q-1)\rfloor$.
+
+For a row of type $j$ the sequence of auxiliary displacements has series
+$$
+ \sum_{d\ge0} f_j^F(d+1)w^{6d}
+       = w^{-4-j}D^{2-j}(t^6).
+$$
+The right side is $(t/w)^{4+j}$ times an integral series in $t$, since $D$ is an integral derivation on the good formal model and $D^{2-j}(t^6)$ vanishes to order $4+j$. Equation (10) thus proves, for $a'\le a$,
+$$
+ v_q(V_{a,a'})\ge-\lfloor6(a-a')/(Q-1)\rfloor .
+$$
+Triangular inversion preserves this same bound. The diagonal entries are units and each product in the recursion has total displacement $a-a'$. The only factors in a main entry in addition to the elliptic Taylor coefficient and integral numerator are powers of $6a+j$ of degree at most four. Thus if $\Lambda_n=\operatorname{lcm}(1,\ldots,6n+2)$, the valuations of all four numbers $\Lambda_n^4 A,\Lambda_n^4 B,\Lambda_n^4 C,\Lambda_n^4 J$ are at least $-\lfloor 6n/(Q-1)\rfloor$. This also accounts for the last convolution in $\ell$, whose displacements add to the same total. At finitely many excluded primes the existing factorial bound costs $O(n)$ in the logarithm. The same is true of $\Lambda_n^4$.
+
+The inert primes contribute $O(n)$, since $\sum_q\log q/(q^2-1)$ converges. At the split primes, the classical Mertens estimate for the progression $1\bmod3$ gives $\sum_{q\le x,\ q\equiv1\bmod3}\log q/(q-1)=\tfrac12\log x+O(1)$. Summing the stated floors up to $6n+1$ proves (9). The two height bounds follow on writing all four scalars with this one denominator; the numerator and denominator defining $K_1$ are quadratic in their four integer numerators. This improves the finite estimate while retaining a logarithmic factor beyond the divisibility furnished across one window.
