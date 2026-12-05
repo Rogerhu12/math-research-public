@@ -139,3 +139,10 @@
 - [Complete corrected hard shoulder and polar disk](results/R939-both-corrected-hard-disks-of-the-initial-spindle-have-strict-two-sided-focal-and-inner-parallel-support-bounds.md) have two-sided focal and inner-support enclosures on all 118,784 native cells and the entire analytic cap. [Twenty-four further physical changes](notes/2026-12-05-47566470687-twenty-four-real-spindle-steps-reduce-three-unmarked-spectral-gaps-and-the-terminal-curvature.md) reduce the three closed spectral ratios on both meshes, with the fine terminal curvature reaching 3.078790.
 
 - [Moving the true initial spindle at its principal curvature witnesses](results/R939-moving-the-true-initial-spindle-at-its-observed-focal-points-changes-the-induced-metric-and-preserves-the-strict-diameter-and-both-displacements.md) — run 47567739696. Initial curvature 1.6249659 → 1.5726232, with a uniformly bounded initial displacement below .000197596566266 and a newly induced reference tensor.
+
+- [Physical radial diameter change and its hard open pieces](results/R939-a-global-radial-diffeomorphism-reduces-the-initial-spindle-diameter-budget-while-preserving-both-complete-hard-pieces.md)
+- [The 48-step closed spindle and its two signed contacts](notes/2026-12-05-47567509001-twenty-four-further-real-contact-and-focal-changes-of-the-three-closed-spindle-scenes.md)
+- [Four changes of the actual size-bounded initial reference](notes/2026-12-05-47568014074-a-size-bounded-new-initial-reference-and-four-physical-curvature-releases.md)
+- [Full-time protection of the true moving polar disk](results/R939-a-second-order-intrinsic-cover-keeps-the-entire-moving-polar-disk-inside-the-identity-region-of-the-new-initial-spindle-change.md)
+- [Strongly convex transverse potentials on actual inner parallel nodes](results/R939-a-finite-convex-hull-peeling-test-characterizes-smooth-strongly-convex-transverse-potentials-on-the-inner-parallel-spindle-nodes.md)
+- [An elementwise lower eigenvalue comparison for the entire closed surface](results/R939-a-facewise-crouzeix-raviart-comparison-of-the-entire-closed-spindle-spectrum-keeps-the-true-local-triangle-errors-and-density-bounds.md)
