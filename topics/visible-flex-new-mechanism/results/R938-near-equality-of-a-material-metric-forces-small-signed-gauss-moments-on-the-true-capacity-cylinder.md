@@ -53,3 +53,49 @@ $$
  +m\max(1,T_*/\pi)\sqrt{E_\alpha-4\pi^2/C_+}\right]. \tag{2}
 $$
 The energy excesses bound the squared $I$-Dirichlet norms of the differences from the true minimizers. Compare these norms to the flat material gradients using $A\ge 1/k$. For the angle choose a constant phase so its difference has mean zero. The Dirichlet and mean-zero Neumann Poincaré constants are $T_*/\pi$ and $\max(1,T_*/\pi)$. Finally use $dA\le(1+\epsilon)(\max p)^2 dz\,du$, Cauchy–Schwarz with the true curvature, and the Lipschitz constants $\pi,m$ of the two factors of the test. The chosen constant phase preserves its modulus. Formula (2) permits the use of any certified upper bound on $\int K^2dA$, for example from a true reach and area bound. Rigorous application to a numerical witness requires bounds on the actual trial energies, moment, and curvature integral on the same physical surface.
+
+## A test against all rotational radii and material phases
+
+The angular test also eliminates the unknown function $p$ altogether. It uses two data from the physical surface, $T$ and a scalar measure of the variation of its conformal factor. For any real $c$ put
+$$
+ H_4=\left[\frac1{2\pi T}\int_X T^2|\nabla_Iv|^2
+ \left|-\log(T^2|\nabla_Iv|^2)-c\right|^4\,dA\right]^{1/4}.
+$$
+This is the normalized flat canonical $L^4$ norm of $2h-c$. Keep $\gamma,d$ from (1) and set
+$$
+ b_0=2\pi^2/T^2+m^2,\qquad b_1=4\pi^3/T^3+m^2\pi/T .
+$$
+If any rotational metric in any boundary-preserving registration has relative error at most $\epsilon$, then
+$$
+ |M_m|\le \frac T2
+ \left\{b_0[-\log(1-\epsilon)+d+d^2]
+ +\sqrt{1+d}\,H_4
+ \left[b_0d+\gamma\left(\frac{Tb_1}{\pi}
+      +m b_0\max(1,(1+\gamma)T/\pi)\right)\right]\right\}. \tag{3}
+$$
+
+Indeed, $F$ has singular-value ratio at most $1+\gamma$. The inverse coordinate map from the canonical cylinder to the material cylinder has the same distortion. The pullback of the flat material metric has conductivity $(DF\,DF^{\mathsf T}/\det DF)\circ F^{-1}$ with the same eigenvalue bounds as $A$. The inverse radial coordinate and inverse angle minimize its respective Dirichlet and free degree-one energies. Thus the preceding reflection argument applies in the opposite direction, giving $\|j^{-1}-1\|_{2,\rm can}\le d$ for the inverse normalized Jacobian evaluated at the inverse image. In particular,
+$$
+ \mathbb E_D|\log j|\le d+d^2,\qquad
+ \|2h(F)-c\|_{2,D}\le\sqrt{1+d}\,H_4 .
+$$
+The first estimate uses $\mathbb E_{\rm can}j^{-1}|\log j^{-1}|$. The second follows by Hölder after changing variables.
+
+Let $B=\Delta\psi$ and write $B_0(z,u)=B(rz,u+\delta)$, choosing $\delta$ as the mean of $a-u$ on the material cylinder. The two averages satisfy
+$$
+ \begin{split}
+ \mathbb E_{\rm can}(2h-c)B
+  &= \mathbb E_D(2h(F)-c)\big[(j-1)B(F)+B(F)-B_0\big]\\
+  &\quad+\mathbb E_D[\log(s/p(z)^2)-\log j]B_0 .
+ \end{split}
+$$
+The radial summand $\log(p(z)^2/r)-c$ has zero integral against $B_0$ at each $z$. Now $|B|\le b_0$, $|B_t|\le b_1$, $|B_a|\le m b_0$. The normalized material $L^2$ errors of $t-rz$ and $a-u-\delta$ are at most $\gamma T/\pi$ and $\gamma\max(1,T_*/\pi)$ by the preceding Dirichlet and Neumann estimates. Using $T_*\le(1+\gamma)T$ proves (3). The true scalar $H_4$ concerns the physical surface. Numerical use still requires control of its true capacity field.
+
+One can also remove the unknown material metric from (2). Take $C_-=4\pi^2/E_\alpha$, $C_+=E_w$. In the two gradient estimates use any verified Dirichlet and free Poincaré constants of the physical surface. For example, in a known parametrization on $[0,L_0]\times S^1$ suppose its area density is at most $s_0$ and its conductivity is at least $a_0\,{\rm Id}$. Then
+$$
+ \big||\widetilde M_m|-|M_m|\big|\le
+ \frac{\|K\|_{L^2(dA)}}{2\pi}\sqrt{s_0/a_0}
+ \left[L_0\sqrt{E_w-C_-}
+   +m\max(1,L_0/\pi)\sqrt{E_\alpha-4\pi^2/C_+}\right] .
+$$
+The constants refer to the known physical parametrization independently of the unknown rotational registration.
