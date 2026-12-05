@@ -37,3 +37,16 @@ For each of 48 material meridians, form the Jacobian of the three final position
 The restoration required nine and eight evaluations, respectively, including the final check. At both times all 15 subsequent projected updates were accepted for the reduced form objective. The final independent Gram maxima were $3.13493$ and $3.09183$. The peak curvature remained near $x=.9983$. The finite endpoint equations can therefore close while the actual interior still violates the metric and the two rolling-ball inequalities. The two observed peak penetrations after the terminal projected updates were $.27603$ and $.21254$ or less. The position and tangent checks concern this discrete meridian integration and these actual meshes. They alone do not certify continuous angular compatibility or immersion.
 
 Run 47566525379 (job 145819420591) took 18.490 seconds. Artifact 15951773669 (14,231,190 bytes, SHA-256 `e527f95d10ba97ceb6e5ca42dfc6a19a030dcad5cf9c2bd263632f1ad82e538b`) retains the restored and subsequently constrained forms, rotations and full XYZ two-jets on both layouts. [Nonlinear restoration and actual surface reconstruction](../scripts/r939_close_the_actual_six_boundary_pose_equations_before_correcting_gauss_codazzi_on_the_compactly_repaired_initial_spindle.py)
+
+## Projecting the restored endpoint frames onto one Cartesian annulus
+
+The physical reconstruction used the repaired initial embedding as the reference. It kept the lower shoulder and upper marked disk on open collars. At each of the two times it first projected both target derivatives and all three covariant Hessian components onto one Cartesian field. The squared fitting residual decreased from $100.868$ to $74.275$ at half time and from $104.895$ to $77.211$ at terminal time. Each field then took fourteen accepted updates using the realized logarithmic Gram matrix, principal curvatures and signed normal-ball distances.
+
+| Time | Held Gram spectrum, two donors | Held Gram spectrum after physical updates | Held signed curvatures after updates | Inward and outward maximum penetration |
+|---:|---:|---:|---:|---:|
+| $1/2$ | $[.10496,1.81627]$ | $[.10397,7.70396]$ | $[-21.047,21.577]$ | $.03394,\ .01926$ |
+| $1$ | $[.02462,2.40899]$ | $[.002798,7.17498]$ | $[-16.727,5000.278]$ | $.29303,\ .13899$ |
+
+The half-time donor's independent positive curvature peak was $152.816$. At terminal time the updated surface approached metric degeneracy near material coordinate $x=.62461$. Both signed rolling inequalities failed. These observations concern the sampled realized surfaces. Shortening the material shoulder supplies data on a shorter opening. An exact continuation would have to realize the prescribed metric on the remaining shoulder as well.
+
+Run 47567460034 (job 145822367921) took 25.630 seconds. Artifact 15953005661 (18,663,299 bytes, SHA-256 `951e6805a62a60a5fab63adf2aa112044a6a4097edb2935a4c1905b2ac151dce`) retains all twelve registered six-jet fields from the two donors, projected fields and physical updates on the two layouts, together with their coefficients. [Covariant projection and finite physical updates](../scripts/r939_project_the_end_restored_frames_and_shapes_onto_a_single_cartesian_field_in_the_physical_coordinates_of_the_new_thick_initial_spindle.py)
