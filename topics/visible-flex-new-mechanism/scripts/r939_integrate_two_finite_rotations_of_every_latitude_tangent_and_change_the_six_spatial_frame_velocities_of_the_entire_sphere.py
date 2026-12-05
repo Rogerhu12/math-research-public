@@ -199,7 +199,7 @@ def check(W,z,ts,cx,dh,angular=False):
             d,idx=tree.query(ends+sg*r*pn,k=2)
             pn_dist=np.where(idx[:,0]==len(X)+np.arange(2),d[:,1],d[:,0])
             bd.append(float(r-min(near.min(),pn_dist.min())));balls[a]=max(balls[a],bd[-1])
-        rows.append([float(np.max(abs(ev[j]-1))),float(np.max(abs(k))),*bd,ge,debt])
+        rows.append([float(np.max(abs(ev[j]-1))),float(np.max(np.abs(np.asarray(k)))),*bd,ge,debt])
     ar=certify_angles(z,ts,W.s,W.p,max(q[0] for q in rows)) if angular else None
     return dict(error=float(np.max(abs(ev-1))),angular_polynomial_bound=ar,minimum=float(ev.min()),
                 curv=max(q[1] for q in rows),balls=balls,D0=D,initial_sample_ball=Dsample,initial_speed_bound=speed,
