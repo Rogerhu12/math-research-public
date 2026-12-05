@@ -1,0 +1,351 @@
+{
+  "enabled": true,
+  "context": {
+    "registration": "e5e4559cc2adb25381f5eb6fd652bdc2f4ca2a6ac16a4191c54169462a58b67b",
+    "operator": "3cbbeec4dc766e3c167e53f641b99a9e6f0220491ca569a348eb3de2ed899b06"
+  },
+  "rule": {
+    "kind": "source",
+    "order": 5,
+    "nt": 1024,
+    "source_aligned": true,
+    "original_shoulder_knots": 856,
+    "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+    "cap_panels": 32,
+    "axes": {
+      "shoulder": {
+        "panels": 855,
+        "nodes": 4275,
+        "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+        "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997",
+        "q_first": 0.00014981595351801376,
+        "q_last": 1.9161915587412588
+      },
+      "cap": {
+        "panels": 32,
+        "nodes": 160,
+        "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+        "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+        "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8",
+        "q_first": 0.00043245227262647077,
+        "q_last": 0.29456754772737354
+      }
+    },
+    "u_sha256": "02057449682297d102f704e75c4016ef15af5eae96f79dac696a97c953278f9c",
+    "angular_weights_sha256": "4a6e8841180f90bd43bc42e97fcdd6d23561eb3c3afb9a244e7f950a8684a8e8",
+    "radial_node_and_weight_hashes": {
+      "shoulder": [
+        "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+        "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997"
+      ],
+      "cap": [
+        "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+        "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8"
+      ]
+    }
+  },
+  "budget_bytes": 14680064000,
+  "free_reserve_bytes": 2147483648,
+  "build_s": 4895.346963826005,
+  "compressed_write_s": 392.8909148689622,
+  "compressed_read_s": 437.58554041899924,
+  "mapped_write_verify_s": 0.9623811209885389,
+  "mapped_read_setup_s": 0.0,
+  "builds": 5713,
+  "compressed_hits": 7595,
+  "mapped_hits": 0,
+  "compressed_bytes_read": 73398814870,
+  "logical_mapped_bytes_returned": 0,
+  "compressed_stored_bytes": 14679762974,
+  "mapped_stored_bytes": 0,
+  "max_temporary_combined_bytes": 0,
+  "fallbacks": 0,
+  "mapped_tiles": 0,
+  "compressed_tiles": 1519,
+  "original_tiles": 2218,
+  "examples": [
+    {
+      "chart": "shoulder",
+      "side": 1,
+      "index": 0,
+      "radial_sha256": "9de063ff1397fbcca77b31f7001be67d4898bba6bcc8b7b9678c88d263a03c14",
+      "array_identities": {
+        "y0": {
+          "dtype": "<f8",
+          "shape": [
+            6,
+            4,
+            1024,
+            3
+          ],
+          "sha256": "557d7aaaef1e9cb077cd44ac161e301e68165dea1f3b79885876e2a855d9e0b7"
+        },
+        "B": {
+          "dtype": "<f8",
+          "shape": [
+            3,
+            4,
+            17,
+            36
+          ],
+          "sha256": "c20b9f39049f3631d35ae5b9d452f329aab85a8161b59ed12bf31f8aa4ea2d1f"
+        },
+        "H": {
+          "dtype": "<f8",
+          "shape": [
+            3,
+            1024,
+            17
+          ],
+          "sha256": "86f20dd9ef71223606f8532d56a7895ddaf12161cb6306a8f067aae490ff0358"
+        },
+        "extra": {
+          "dtype": "<f8",
+          "shape": [
+            27,
+            6,
+            4,
+            1024,
+            3
+          ],
+          "sha256": "a36bcd5c3327136ba93b096236e28b4ad4551d1bb1c3dd473a7dcca9cb871af3"
+        }
+      },
+      "actual_layouts": {
+        "y0": {
+          "strides": [
+            98304,
+            24576,
+            24,
+            8
+          ],
+          "pointer_mod_64": 16,
+          "writeable": true,
+          "aligned": true
+        },
+        "B": {
+          "strides": [
+            19584,
+            4896,
+            288,
+            8
+          ],
+          "pointer_mod_64": 32,
+          "writeable": true,
+          "aligned": true
+        },
+        "H": {
+          "strides": [
+            139264,
+            136,
+            8
+          ],
+          "pointer_mod_64": 0,
+          "writeable": true,
+          "aligned": true
+        },
+        "extra": {
+          "strides": [
+            589824,
+            98304,
+            24576,
+            24,
+            8
+          ],
+          "pointer_mod_64": 16,
+          "writeable": true,
+          "aligned": true
+        }
+      }
+    },
+    {
+      "chart": "cap",
+      "side": 1,
+      "index": 1069,
+      "radial_sha256": "858251f8114d41d5587c995f1960920f3393f33e98122e4d03cf661a9ced8cac",
+      "array_identities": {
+        "y0": {
+          "dtype": "<f8",
+          "shape": [
+            6,
+            4,
+            1024,
+            3
+          ],
+          "sha256": "2af7ac9d1da1080c113877fda84640506844c2e612ec99755ea8c5f1fdec9c9e"
+        },
+        "B": {
+          "dtype": "<f8",
+          "shape": [
+            3,
+            4,
+            17,
+            36
+          ],
+          "sha256": "07c9af8af99f2b5ec40cd6fffa3b34e240b5ead8cf9ab278e4a20198a470bb1b"
+        },
+        "H": {
+          "dtype": "<f8",
+          "shape": [
+            3,
+            1024,
+            17
+          ],
+          "sha256": "86f20dd9ef71223606f8532d56a7895ddaf12161cb6306a8f067aae490ff0358"
+        },
+        "extra": {
+          "dtype": "<f8",
+          "shape": [
+            27,
+            6,
+            4,
+            1024,
+            3
+          ],
+          "sha256": "510f5ca99cd3be938fe5d8a9bdce6030c57051558b039ed049725373b7cc3ce7"
+        }
+      },
+      "actual_layouts": {
+        "y0": {
+          "strides": [
+            98304,
+            24576,
+            24,
+            8
+          ],
+          "pointer_mod_64": 16,
+          "writeable": true,
+          "aligned": true
+        },
+        "B": {
+          "strides": [
+            19584,
+            4896,
+            288,
+            8
+          ],
+          "pointer_mod_64": 48,
+          "writeable": true,
+          "aligned": true
+        },
+        "H": {
+          "strides": [
+            139264,
+            136,
+            8
+          ],
+          "pointer_mod_64": 32,
+          "writeable": true,
+          "aligned": true
+        },
+        "extra": {
+          "strides": [
+            589824,
+            98304,
+            24576,
+            24,
+            8
+          ],
+          "pointer_mod_64": 32,
+          "writeable": true,
+          "aligned": true
+        }
+      }
+    },
+    {
+      "chart": "shoulder",
+      "side": -1,
+      "index": 1109,
+      "radial_sha256": "9de063ff1397fbcca77b31f7001be67d4898bba6bcc8b7b9678c88d263a03c14",
+      "array_identities": {
+        "y0": {
+          "dtype": "<f8",
+          "shape": [
+            6,
+            4,
+            1024,
+            3
+          ],
+          "sha256": "c8fee93d73103f67983598b5f7faf99d00bd51591dd38bb6568b17396b370c39"
+        },
+        "B": {
+          "dtype": "<f8",
+          "shape": [
+            3,
+            4,
+            17,
+            36
+          ],
+          "sha256": "eefc8a1ff98e7ec0ef1340f4e166a4a0e5c0f1d6e1170104e6aa94ace405bb44"
+        },
+        "H": {
+          "dtype": "<f8",
+          "shape": [
+            3,
+            1024,
+            17
+          ],
+          "sha256": "86f20dd9ef71223606f8532d56a7895ddaf12161cb6306a8f067aae490ff0358"
+        },
+        "extra": {
+          "dtype": "<f8",
+          "shape": [
+            27,
+            6,
+            4,
+            1024,
+            3
+          ],
+          "sha256": "a20521c578c6a9fa4d8d737ec4309c1f84c68aff986f13e48c78e8289e1ecbc6"
+        }
+      },
+      "actual_layouts": {
+        "y0": {
+          "strides": [
+            98304,
+            24576,
+            24,
+            8
+          ],
+          "pointer_mod_64": 32,
+          "writeable": true,
+          "aligned": true
+        },
+        "B": {
+          "strides": [
+            19584,
+            4896,
+            288,
+            8
+          ],
+          "pointer_mod_64": 32,
+          "writeable": true,
+          "aligned": true
+        },
+        "H": {
+          "strides": [
+            139264,
+            136,
+            8
+          ],
+          "pointer_mod_64": 0,
+          "writeable": true,
+          "aligned": true
+        },
+        "extra": {
+          "strides": [
+            589824,
+            98304,
+            24576,
+            24,
+            8
+          ],
+          "pointer_mod_64": 16,
+          "writeable": true,
+          "aligned": true
+        }
+      }
+    }
+  ]
+}
