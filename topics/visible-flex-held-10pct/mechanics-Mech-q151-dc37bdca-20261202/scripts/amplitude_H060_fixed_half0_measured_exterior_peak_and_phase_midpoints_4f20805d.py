@@ -245,7 +245,7 @@ def describe_peaks(values):
                     [row(v) for v in values],strict=True))
 
 
-def correct_field(a,model,off,A,D,W,x,g,point,record,rules,contract):
+def correct_field(a,model,off,A,D,W,x,g,point,record,rules,contract,remainder):
     initial=np.r_[x,np.zeros(36)]
     target=point['controls']
     saved=a.out/'correction/progress.json'
@@ -281,7 +281,12 @@ def correct_field(a,model,off,A,D,W,x,g,point,record,rules,contract):
                 forces[tag]=actual
             interested=all(v['qualified'] for v in results.values())
             result=dict(contract=contract,degree=0,h_mm=.6,target_C_mm=target['target_mm'],
-                actual_field=rec['field'],measured_sources=results,source_stationarity=interested,
+                actual_field=rec['field'],measured_sources=results,measured_fixed_directions=D.shape[1],
+                physical_coefficients=model.size,source_stationarity_on_resolved_section=interested,
+                full_3037_source_stationarity=interested if D.shape[1]==3037 else None,
+                unresolved_direction_work_N_mm={tag:(remainder.T@remaining_force).tolist()
+                                                for tag,remaining_force in forces.items()},
+                source_stationarity=interested if D.shape[1]==3037 else None,
                 held_and_midpoint_comparison={k:held.joint.comparisons(point['source'][k],v)
                     for k,v in results.items()},between_two_integrations=held.joint.comparisons(results['G3'],results['G5']),
                 original_field_reused=same,correction_iterations=i,displacement_spaces=[3009,3045],
@@ -390,7 +395,7 @@ def work(a,p,tmp):
             new.sample_cache=cache
         except OSError as e:
             radial.save(a.out/'cache_unavailable.json',dict(reason=str(e)))
-        correct_field(a,new,off,A,D,W,x,force,point,records,rules,contract)
+        correct_field(a,new,off,A,D,W,x,force,point,records,rules,contract,remainder)
     finally:
         new.sample_cache=None
         if cache is not None:
