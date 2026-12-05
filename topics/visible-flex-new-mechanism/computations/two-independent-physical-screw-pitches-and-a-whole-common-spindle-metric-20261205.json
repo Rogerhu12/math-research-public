@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r939_move_both_marked_polar_disks_by_independent_screw_pitches_and_extend_their_exact_spherical_metrics_to_actual_spindle_trials.py",
-  "source_git_blob": "4332b9528c65cb98aace51c1a664d52dab1c2058",
+  "source_git_blob": "9e9395b823c9a7e0dd83d695456ed2e5f3f8ab83",
   "dependency_blobs": {
     "scripts/r939_reconstruct_the_scalar_radius_at_every_material_point_about_three_distinct_spatial_centers_on_the_full_meridian_spindle.py": "b836f87426c99d325889acbb14451981ddcbc93e",
     "scripts/r939_solve_for_whole_reference_band_replacements_with_the_measured_twelve_spindle_worlds_and_one_frozen_metric.py": "9bfbf31f08beb2f4ee46d6e7d1c1b3e41b1e3054",
@@ -1436,5 +1436,13 @@
         2.9
       ]
     ]
-  ]
+  ],
+  "early_screw_evaluation": {
+    "run": 47550524409,
+    "job": 145768929270,
+    "first_candidate_layouts_constructed": 5,
+    "complete_metric_reads": 0,
+    "usable_saved_candidate_fields": 0,
+    "reason": "First full-geometry query needed the induced-reference whitening which is reconstructed from the stored initial tangents. New per-layout checkpoints run before geometry."
+  }
 }
