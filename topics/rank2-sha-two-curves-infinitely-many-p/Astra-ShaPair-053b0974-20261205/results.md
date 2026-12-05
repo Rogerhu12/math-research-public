@@ -92,3 +92,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - [R31](results/R31-exact-pure-katz-quadratic-coefficient-and-original-cls-moment.md)：每个finite cell的真实Weil–norm与固定old Gauss变换给同一compatible étale测度；两轴的μ₄投影和单一κ平移完全核清。原CW(a)=(p−1)∫ℓ²dμ_f/2为精确整等式，故U c_p/p²≡(p−1)CW(a) modp。CLS首位与R30纯首位不是两条独立约束；全四位仍有更高矩，非零性未证。
+
+
+- R30[固定修正及无frame迹补篇](results/R30-supplement-fixed-corrections-and-frame-free-original-quadratic-trace.md)：G₁/G₂由成对旧极点的显式有理式给出，O处主部全消。以R11原Y=πE₁*和w=(Y^(p−1)/barπ−1)/(π(p−1))，CW(a)=−ε/(2β³)Tr(fw²+2G₁w/Y+G₂/Y²)。仅第一étale层，仍为R31同一首位，未得无限非零。

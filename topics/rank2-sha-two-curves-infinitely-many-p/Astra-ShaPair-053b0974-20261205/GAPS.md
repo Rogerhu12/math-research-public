@@ -219,3 +219,6 @@ JLK v2的natural det-line相等在原Ω成立，不能只在normalization逐特�
 ## R31：两个原表示没有额外一维
 
 Q*_m的compatibility用dual-isogeny Pic⁰ pullback逐层证明，不能逐层任选κ；真正ν_f的球值为(ε/barπ)^m f([a]P_m)。formal i push及étale i pull虽共轭不同，ℓ都为零。两精确低矩为零使κ平移在二次矩消失。CW(a)的formal tame factor是p−1，无mixed用的primitive Euler乘子；CLS周期只留在其本来U中。由此同一首digit不能重复用于rank/divisibility计数。
+
+
+R30补篇以Miller/ζ addition精确给c=β²Y(P₁) modπ，原Teich carry对应u_x=Y(P₁)(w(xP₁)−w(P₁))。低两矩消去共同w(P₁)而得到whole trace，G₂常数亦由ΣY⁻²=0消去。成对极点式保所有残数和O归一；不能把该trace等同单个summand，也不独立于R31的CLS首位。

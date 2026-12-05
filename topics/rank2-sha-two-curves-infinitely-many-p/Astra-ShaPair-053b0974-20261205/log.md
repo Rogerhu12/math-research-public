@@ -274,3 +274,10 @@ R30首次CAS返回GraphQL未知错误，重读确认公HEAD已由其他课题前
 root完整重读母R1138 blobd9e029c48384ce3dbbc7dd9b00432360c10d562c、#86 R46 blob0aef62ce75c8e8e24e37ef1fc83c1d5a957cea1d、a091 R46 (2)/(3)与本会R6 (1)/(4)/(5)。global独立逐行审334772a31d576cadc03105e75ebe746d792a2da4通过：normalized K/J的N与π^m、固定τ_f=−f、old ε^m、Q*各层compatibility、两侧μ₄投影、κ平移及真实CW tame因子均精确。R31给整p-adic等式，不只modp，保留CLS原U的Ω₁。
 
 R30已推1e6339bd4c5af20a77ffd8eb9ba070005361322c；#85 7432227024、#86 7432227221。04:55:59终端再次502，真实双库pull仍待恢复。global已完成私库9aaa48e3→227d2c2bcfb93186b64af2765f56793532fc52b0的19会tree增量API审计，仅4份H改：484的R484–491、834的R164–167、957的E39/E433、d05的trace-zero/binary cusp均未补原whole无限p；此为API读取，未称pull。
+
+
+## 2026-12-05 04:59 UTC：R30 固定修正与无frame迹补篇
+
+root直接重读R11 blobd36a4f28373b22a7014ee4e0b8d2aba5a6122c77全部原Y、division identity(5)、generator-free(8)；独立核global的60f08e08ffe709b0a1fdbdcfdb3011f3f8d7a525。c=β²κ、Teich reciprocal一阶项和M₀=M₁两消去给准确ε/β与−ε/(2β³)前因子。另由固定残数配对直接给G₁/G₂，original_cycle复核其±T残数及O主部。两部分合为R30补篇，不另称新独立test。
+
+R31已推bd0a05c57a65c4b24d06675ea10727740e78e3d5，#85 7432261034、#86 7432261239。根与global均复核原全文，保全higher logarithmic moments；没有从自对偶推I₃=0。

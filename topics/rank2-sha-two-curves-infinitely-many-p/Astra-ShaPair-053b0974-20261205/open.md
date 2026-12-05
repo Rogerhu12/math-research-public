@@ -192,3 +192,6 @@ raw(W)现等于真finite层loc-cone coker Y_A的Fitting理想。Y_A含原通常S
 ## R31：精确相同的二次测度
 
 原pure CW系数已与CLS原测度二次ℓ矩整精度识别；finite layer比较不丢N、Gauss符号、ε^m或固定old归一。跨p问题仍是同一原二次矩/CLS后续第三位的浅度。不能把无周期étale表达与原formal Mellin表达合成两个横向独立条件；原Katz mixed b的独立研究仍须完整两个方向和Euler因子。
+
+
+R30补篇已把两个固定RR修正化为成对简单有理式，并给整第一层algebra上的无frame迹。原Y第二位仍由随p的division polynomial决定；fixed old coefficients、去frame和无period不界全迹。继续只在这同一完整原迹上寻找水平浅度。
