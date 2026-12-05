@@ -1,0 +1,8 @@
+{
+  "source_commit": "b2d4f2f43a8d34cf3a3277697c80ef18de222b51",
+  "retained_current_manifest": "results/runs/47537653041/extension-1-a60-original-affine-saddle-and-connected-pair-from-actual-archive/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1763,
+  "tracked_directory_before_bytes": 199240393,
+  "registry_sha256": "f452f93fe1ad0bb4d51e5e8f4b47c9425154f66a52ba5689d01cb5f4c6071f31"
+}
