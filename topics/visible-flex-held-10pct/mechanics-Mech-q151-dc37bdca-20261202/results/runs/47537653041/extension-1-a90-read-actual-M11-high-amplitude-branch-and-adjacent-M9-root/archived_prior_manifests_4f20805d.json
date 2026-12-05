@@ -1,0 +1,8 @@
+{
+  "source_commit": "34f98576ab612a31c2d192090f0ef5e2ffe8f57d",
+  "retained_current_manifest": "results/runs/47537653041/extension-1-a90-read-actual-M11-high-amplitude-branch-and-adjacent-M9-root/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 5957,
+  "tracked_directory_before_bytes": 199227382,
+  "registry_sha256": "d3c4759538482186b4ec115ebc03e724a7f4b4c684b8704043a54dff5d670a06"
+}
