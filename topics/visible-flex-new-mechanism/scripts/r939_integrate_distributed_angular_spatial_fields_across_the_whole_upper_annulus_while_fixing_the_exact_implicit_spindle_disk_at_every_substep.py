@@ -52,6 +52,12 @@ class Flow(generic.Displacement):
         return amp,gate_bound*amp*np.linalg.norm(self.e)+abs(self.e[2])*zg+abs(self.e@self.n)*sg
 
     def finite(self,X,c):
+        active=(X[:,2]>self.r.low)&(X[:,2]<self.r.high)
+        if not np.all(active):
+            p=np.zeros(len(X));grad=np.zeros_like(X);H=np.zeros((len(X),3,3))
+            if np.any(active):p[active],grad[active],H[active]=self.finite(X[active],c)
+            return p,grad,H
+        if not np.any(c):return np.zeros(len(X)),np.zeros_like(X),np.zeros((len(X),3,3))
         amp,B=self.bound(c);dt=1/self.steps
         if .5*dt*B>=self.op['midpoint_margin']:raise ValueError('Global midpoint monotonicity is not certified by the chosen coefficient bound')
         # All substeps translate in the same direction: propagate one scalar ambient jet.
