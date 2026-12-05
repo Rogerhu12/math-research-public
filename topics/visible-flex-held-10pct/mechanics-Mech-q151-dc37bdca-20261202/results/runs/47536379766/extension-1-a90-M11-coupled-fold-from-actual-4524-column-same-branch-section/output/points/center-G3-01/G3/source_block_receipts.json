@@ -1,0 +1,26 @@
+{
+  "indexes": {
+    "directional_derivatives": {
+      "completed": 328,
+      "contract_sha256": "e26845b14e0f08f02ad3ab093337e453941f19e86d0fbf1db9184a52b7b228bb",
+      "path": "states/blocks/directional_derivatives/index.json",
+      "sha256": "039991227b1aaeada5bbf2252ca42dfc05fa2a610f70f196c3e3a3c58bedd681",
+      "total": 328
+    },
+    "full_section": {
+      "completed": 328,
+      "contract_sha256": "3a5c9382559a4380533cce305eeb2cd6e3f4bc24e7421609119204e80647db0a",
+      "path": "states/blocks/full_section/index.json",
+      "sha256": "494379ffccbccf52c7c9b6aa332f520f2fba027a0160a5368c4bd87dcd7b53bb",
+      "total": 328
+    },
+    "line": {
+      "completed": 328,
+      "contract_sha256": "8144f9dd716c86829f97c663526730f62e236c89b7d7365eda4a17f47cc3a658",
+      "path": "states/blocks/line/index.json",
+      "sha256": "0f512c6b3c21f08960b4265cd05193430ca0e1769f844ea8c1cb516cf62076bb",
+      "total": 328
+    }
+  },
+  "schema": "q151-fold-block-bank-v1"
+}
