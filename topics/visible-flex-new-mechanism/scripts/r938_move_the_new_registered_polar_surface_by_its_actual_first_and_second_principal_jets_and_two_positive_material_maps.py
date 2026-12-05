@@ -57,20 +57,69 @@ def registered_density(clock):
                                              curvature_times_squared_radius=kp)
 
 
-def curvature_load_centers(layouts,forms,reference,hard_end,counts,radii):
+def restore_harmonic_fields(form,W,archive):
+    """Recover the archived trace forms and both trial fields; solve only the selected two shape rays."""
+    from scipy.linalg import cho_factor,cho_solve
+    if not np.array_equal(form.ids,archive['working_indices']):
+        raise ValueError('The stored response has different physical quadrature indices')
+    tangent=W[1:3].transpose(1,0,2)
+    gram=tangent@tangent.transpose(0,2,1);inv=np.linalg.inv(gram)
+    measure=form.mass*np.sqrt(np.linalg.det(gram))
+    mass_error=float(np.max(np.abs(measure-archive['physical_weights'])))
+    if mass_error>1e-10:raise ValueError('The physical quadrature of the saved two trial fields changed')
+    high=archive['upper'];low=archive['lower'];cap=archive['capacity_trial'];angle=archive['free_degree_one_angle']
+    basic=dict(high=high,low=low)
+    rotation=form.strongest_rotation(basic);ratio,_,S,v=rotation
+    Gx,Gu=form.G
+    A=inv*measure[:,None,None]
+    H=Gx.T@(A[:,0,0,None]*Gx+A[:,0,1,None]*Gu)+Gu.T@(A[:,1,0,None]*Gx+A[:,1,1,None]*Gu)
+    H=(H+H.T)/2
+    fact=cho_factor(H[np.ix_(form.ii,form.ii)],lower=True)
+    free=form.full[:-1]
+    degree=cho_factor(H[np.ix_(free,free)],lower=True)
+    cv=np.linalg.lstsq(form.capacity_basis,cap-form.capacity_lift,rcond=None)[0]
+    ca=np.linalg.lstsq(form.degree_basis[:,free],angle-form.working_angle,rcond=None)[0]
+    cap_grad=np.stack((1+Gx[:,form.ii]@cv,Gu[:,form.ii]@cv),axis=1)
+    angle_grad=np.stack((Gx[:,free]@ca,1+Gu[:,free]@ca),axis=1)
+    lift=np.stack([v0@(S@v) for v0 in form.lift],axis=1)
+    rhs=sum(G[:,form.ii].T@(A[:,i,0]*lift[:,0]+A[:,i,1]*lift[:,1]) for i,G in enumerate(form.G))
+    hc=cho_solve(fact,-rhs)
+    gradH=lift+np.stack([G[:,form.ii]@hc for G in form.G],axis=1)
+    dc=cho_solve(cho_factor(H[np.ix_(form.full,form.full)],lower=True),form.B[form.full]@v)
+    gradL=np.stack([G[:,form.full]@dc for G in form.G],axis=1)
+    energy=lambda p:float(np.einsum('ni,nij,nj->',p,A,p))
+    defects=[abs(energy(gradL)-v@low@v),abs(energy(gradH)-(S@v)@high@(S@v)),
+             abs(energy(cap_grad)-high[0,0]),abs(energy(angle_grad)-float(archive['free_angle_energy'])),
+             float(np.max(np.abs(form.capacity_lift+form.capacity_basis@cv-cap))),
+             float(np.max(np.abs(form.working_angle+form.degree_basis[:,free]@ca-angle)))]
+    if max(defects)>5e-7:raise ValueError(('The old trial fields or selected boundary gradients changed',defects))
+    sol=dict(high=high,low=low,capacity_trial=cap,angle=angle,measure=measure,tangent=tangent,inverse=inv,
+             angle_grad=angle_grad,angle_energy=float(archive['free_angle_energy']),stiffness_factor=fact,
+             degree_free=degree,gradient_high=cap_grad[:,:,None],archived_rays=(gradL,gradH))
+    audit=dict(physical_weight_difference=mass_error,selected_ray_and_trial_value_differences=defects,
+               restored_response_dimension=len(high),new_primal_and_stream_shape_rays=1)
+    return sol,rotation,audit
+
+
+def curvature_load_centers(layouts,forms,reference,hard_end,counts,radii,saved=None):
     """Select second-jet directions from the *prescribed* signed curvature residual of the actual world.
     At an isolated center, a normal quadratic changes K in proportion to the other principal curvature.
     """
     import r938_measure_the_signed_gauss_area_in_intrinsic_capacity_coordinates_and_differentiate_its_complete_shape_and_trial_fields as gauss
     import r938_measure_the_entire_intrinsic_metric_defect_from_one_capacity_potential_and_project_the_signed_gauss_density_onto_radial_functions as one
     pool=[];energies=[];ready=[]
-    for st,form in zip(layouts,forms):
+    for i,(st,form) in enumerate(zip(layouts,forms)):
         Z,Q,A=st[:3];ids=form.ids;W=Z[:,ids]
         physical=np.stack([maps.compose(W[:,:,k],Q[:,ids],A[:,ids]) for k in range(3)],axis=2)
-        sol=form.solve(physical);geo=gauss.geometry(physical,form.mass)
+        audit=None
+        if saved is None:
+            sol=form.solve(physical);rotation=form.strongest_rotation(sol)
+        else:
+            sol,rotation,audit=restore_harmonic_fields(form,physical,saved[i])
+        geo=gauss.geometry(physical,form.mass)
         info,state=one.measure(sol,geo,reference=reference)
         info['unconstrained_radial_variance']=one.measure(sol,geo)[0]['signed_square_residual']
-        ready.append((sol,form.strongest_rotation(sol),geo,gauss.moments(geo,sol['capacity_trial'],sol['angle']),info,state))
+        ready.append((sol,rotation,geo,gauss.moments(geo,sol['capacity_trial'],sol['angle']),info,state))
         free=(Q[0,ids]>hard_end+.003)&(Q[0,ids]<.996)&(W[0,:,2]>.502)
         N,k,dirs=patches.geometry(W)
         other=np.argmax(abs(k),axis=1);weak=1-other
@@ -79,7 +128,7 @@ def curvature_load_centers(layouts,forms,reference,hard_end,counts,radii):
         hot=np.flatnonzero(free)
         for i in hot[np.argsort(score[hot])[-min(950,len(hot)):]]:
             pool.append((float(score[i]),W[0,i],dirs[i,weak[i]],N[i]))
-        energies.append(dict(free_fraction=float(mass[free].sum()/max(float(mass.sum()),1e-16)),
+        energies.append(dict(restored_response=audit,free_fraction=float(mass[free].sum()/max(float(mass.sum()),1e-16)),
                              maximum_local_weight=float(score.max()),minimum_squared_speed=info['minimum_squared_speed']))
     R=np.array([np.diag((i,j,1.)) for i in (-1.,1.) for j in (-1.,1.)])
     ctr=[];axis=[];normal=[];size=[]
@@ -156,7 +205,11 @@ class Layout:
             ray=np.einsum('ni,nic->nc',a,sol['tangent'])
             energy=np.sum(a*grad,axis=1)
             return (energy[:,None,None]*(sol['inverse']@sol['tangent'])-2*a[:,:,None]*ray[:,None,:])*sol['measure'][:,None,None]
-        source=-2*(stress(sol['gradient_low']@f)+ratio*stress(sol['gradient_high']@(S@f)))/(1+ratio)**2
+        if 'archived_rays' in sol:
+            low_ray,high_ray=sol['archived_rays']
+        else:
+            low_ray,high_ray=sol['gradient_low']@f,sol['gradient_high']@(S@f)
+        source=-2*(stress(low_ray)+ratio*stress(high_ray))/(1+ratio)**2
         active=gauss.trial_stresses(form,sol,geo,leading['mode'],leading['profile'])
         phase_vector=np.asarray(leading['cosine_sine'])/max(leading['amplitude'],1e-15)
         signed=0.;weak=0.
@@ -287,6 +340,14 @@ def clamped_gauss_moments(sol,geo,clock,reference_T,radial_mesh,eps=1e-6):
     lower=max(tau**2/E_angle,tau/true_T_bounds[1])
     upper=min(E_v,tau/true_T_bounds[0])
     modes=[]
+    trial_T=tau/E_v
+    cap_grad=sol['gradient_high'][:,:,0]
+    b=np.einsum('ni,nij,nj->n',cap_grad,sol['inverse'],cap_grad)
+    can_weight=area*trial_T*b/tau
+    positive=b>0
+    log_density=-np.log(trial_T**2*b[positive])
+    shift=float(np.average(log_density,weights=can_weight[positive]))
+    H4=float(np.sum(can_weight[positive]*(log_density-shift)**4)**.25)
     weights=(np.sin(np.pi*potential)**2)*Kweight/tau
     for m in range(1,7):
         moment=weights@np.exp(1j*m*angle)
@@ -296,12 +357,14 @@ def clamped_gauss_moments(sol,geo,clock,reference_T,radial_mesh,eps=1e-6):
             error=(curvature_l2*pmax*np.sqrt((1+eps)*modulus_ratio)/tau
                    *(reference_T*np.sqrt(max(E_v-lower,0.))
                      +m*max(1.,reference_T/np.pi)*np.sqrt(max(E_angle-tau**2/upper,0.))))
-        modes.append(dict(order=m,cosine_sine=[float(moment.real),float(moment.imag)],amplitude=float(abs(moment)),
+        b0=2*np.pi**2/trial_T**2+m*m;b1=4*np.pi**3/trial_T**3+m*m*np.pi/trial_T
+        all_metrics=trial_T/2*(b0*(-np.log1p(-eps)+jacobian_error+jacobian_error**2)+np.sqrt(1+jacobian_error)*H4*(b0*jacobian_error+distortion*(trial_T*b1/np.pi+m*b0*max(1.,modulus_ratio*trial_T/np.pi))))
+        modes.append(dict(order=m,all_radii_bound_using_trial_capacity=float(all_metrics),cosine_sine=[float(moment.real),float(moment.imag)],amplitude=float(abs(moment)),
                           bound_on_true_canonical_moment=float(physical),
                           trial_energy_correction=None if error is None else float(error)))
     return dict(relative_tolerance=eps,reference_T=reference_T,physical_curvature_l2=curvature_l2,
                 reference_log_squared_radius_lipschitz_sample=slope,reference_max_radius_sample=pmax,
-                primal_actual_trial=E_v,angle_actual_trial=E_angle,capacity_intersection=[lower,upper],modes=modes,
+                primal_actual_trial=E_v,angle_actual_trial=E_angle,trial_T=trial_T,trial_H4=H4,trial_log_density_shift=shift,canonical_quadrature_mass=float(can_weight.sum()),capacity_intersection=[lower,upper],modes=modes,
                 scope='Finite spatial quadrature and radial sampling. Empty capacity intersection is a separate finite energy diagnostic.')
 
 
@@ -318,13 +381,20 @@ def main():
     world,_,hard,*_=ring.previous.reconstruct(src,op)
     with load_npz(src,op['continued_conformal_clock']) as z:
         parent=stored.ConformalClock(world.selected,z['knots'],z['coefficients'])
-    with load_npz(src,op['cone_definition']) as z:
-        clock=fol.Radius(parent,z['radius_knots']);clock.c[:]=z['reciprocal_coefficients']
-        if str(z['previous_metric'])!=op['continued_conformal_clock']['sha256']:raise ValueError('Reference identity')
+    original_input='archived_boundary_data' in op
+    if original_input:
+        clock=fol.Radius(parent,parent.knots);clock.c[:]=0.
+        active_reference=op['continued_conformal_clock']['sha256']
+        parent_definition=op['original_registered_definition']['sha256']
+    else:
+        with load_npz(src,op['cone_definition']) as z:
+            clock=fol.Radius(parent,z['radius_knots']);clock.c[:]=z['reciprocal_coefficients']
+            if str(z['previous_metric'])!=op['continued_conformal_clock']['sha256']:raise ValueError('Reference identity')
+        active_reference=op['cone_definition']['sha256'];parent_definition=active_reference
     sites=[];parents=[]
     for file in op['last_surfaces']:
         with load_npz(src,file) as f:
-            if str(f['definition'])!=op['cone_definition']['sha256']:raise ValueError('Source chart identity')
+            if str(f['definition'])!=parent_definition:raise ValueError('Source chart identity')
             sites.append([f[key] for key in ('material_six','material_x_jet','material_u_jet','working_x','working_u')])
             parents.append([float(abs(f['metric_eigenvalues']-1).max()),float(abs(f['principal_curvatures']).max())])
     reference,ref_report,ref_values=registered_density(clock)
@@ -333,11 +403,17 @@ def main():
     r=op['tube_radius']
     basis=maps.CoordinateBasis(op['new_label_knots'],op['principal_label_modes'])
     widths=op['principal_widths'];counts=op['principal_counts']
-    retained_forms=[forms.BoundaryForms(st,57+8*i,101+8*i,13,12,4) for i,st in enumerate(sites)]
+    saved=None;form_input=sites
+    if original_input:
+        saved=[];form_input=[]
+        for record,old in zip(op['archived_boundary_data'],op['original_lift_inputs']):
+            with load_npz(src,record) as z:saved.append({k:z[k] for k in z.files})
+            with load_npz(src,old) as z:form_input.append([z[k] for k in ('material_six','material_x_jet','material_u_jet','working_x','working_u')])
+    retained_forms=[forms.BoundaryForms(st,57+8*i,101+8*i,13,12,4) for i,st in enumerate(form_input)]
     eps=1e-5;den=None
     for ib,iterations in enumerate(op['principal_iterations']):
         definition=patches.pick([(st[0],st[1][0]) for st in sites],clock,hard,r,world.xh,counts,widths)
-        extra,force_reports,energies=curvature_load_centers(sites,retained_forms,reference,world.xh,16,(.14,.21,.3,.41))
+        extra,force_reports,energies=curvature_load_centers(sites,retained_forms,reference,world.xh,16,(.14,.21,.3,.41),saved if ib==0 else None)
         for key,values in extra.items():definition[key]=np.concatenate((definition[key],values),axis=0)
         model=[Layout(st,definition,basis,clock,hard,r,world.xh,form,reference) for st,form in zip(sites,retained_forms)]
         nb=model[0].nb;n=model[0].n;c=np.zeros(n)
@@ -446,7 +522,7 @@ def main():
             if stale>=3:break
         group['definition']=write_obj('principal-stage-'+str(ib)+'.npz',**definition,coeff=c,label_modes=op['principal_label_modes'],
                                      label_knots=basis.knots,parent_files=[st['name'] for st in op['last_surfaces']],
-                                     stage=ib,metric_definition=op['cone_definition']['sha256'])
+                                     stage=ib,metric_definition=active_reference)
         current=[m.saved(z) for m,z in zip(model,read)]
         group['held']=[z['rec'] for z in read]
         sites=[[z[k] for k in ('material_six','material_x_jet','material_u_jet','working_x','working_u')] for z in current]
@@ -478,7 +554,7 @@ def main():
             new_metric,z['parameters'][:3],op.get('conformal_proof_depth',3))
     new_report['definition']=write_obj('one-alternative-common-positive-radial-polar-metric.npz',
         spline_knots=new_metric.basis.t,spline_degree=new_metric.basis.k,interior_coefficients=new_metric.c,
-        previous_reference=op['cone_definition']['sha256'],hard_open_interval_sides=[max(world.xh+.006,.115),.989])
+        previous_reference=active_reference,hard_open_interval_sides=[max(world.xh+.006,.115),.989])
     doc['alternative_reference']=new_report
     record();emit('complete',dict(alternative_reference=new_report,stages=[dict(held=g['held'],fields=g['fields'],definition=g['definition'],
                                       accepted=sum(v['accepted'] is not None for v in g['iterations'])) for g in doc['stages']],
