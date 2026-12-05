@@ -1,0 +1,124 @@
+{
+  "C0_mm": 7.422533934205775,
+  "G3_G5_source": {
+    "G3": {
+      "C_mm": 3.5822162030600944,
+      "S_reaction_N": 9.575671977600543,
+      "g_inf": 1.9476372160184807e-06,
+      "torque_Nm": 0.06860425462669816
+    },
+    "G5": {
+      "C_mm": 3.5822162030600944,
+      "S_reaction_N": 9.575671984838147,
+      "g_inf": 1.9476241164613378e-06,
+      "torque_Nm": 0.06860425467855163
+    }
+  },
+  "control": {
+    "degree": 30.0,
+    "target_mm": null
+  },
+  "displacement_space_classification": "canonical F5 at this stored positive-amplitude field",
+  "field": {
+    "iteration": 42,
+    "member": "points/cycle_006/states/781257d04c55c7f3999c0b2eb8768dc95e8ae9de425fa775ecf4dc5ecc5529b2.npz",
+    "npz_sha256": "b20c9772d608ff63b4de450c1e18b1118cd2704ce5bb62ccc43214ff3a3d9862",
+    "x_sha256": "781257d04c55c7f3999c0b2eb8768dc95e8ae9de425fa775ecf4dc5ecc5529b2"
+  },
+  "h_mm": 0.6,
+  "new_equilibrium_solves": 0,
+  "new_natural_integrals": 0,
+  "original_source": "47462810417/1/D150-return150-actual-iteration11-zero-face-history/15917962153/3bc03506b9a621fdb4a142052f9bcf18c26fc98534abab452f53249450553382",
+  "previous_parent": {
+    "degree": 25.0,
+    "document_sha256": "f54cfb8e463e9658eeacf4c102e5f8210171b068cc09a587c12a5c1c0c883d47",
+    "field": {
+      "iteration": 35,
+      "member": "points/cycle_005/states/609261ffed7550492f9f7079014d2ad704ffe5f5ce8a8da37351c43933b2771f.npz",
+      "npz_sha256": "d6d468f91c449e0995a4efcf14d52d539349bb709688c8ad43de8b101815e569",
+      "x_sha256": "609261ffed7550492f9f7079014d2ad704ffe5f5ce8a8da37351c43933b2771f"
+    },
+    "index": 5,
+    "node_contract": "99d488ca24d64e81f275e5a3916b9127787b5a778609fab84ff20433287e729b"
+  },
+  "restored": null,
+  "schema": "q151-actual-low30-fixed-S-interior-inertia-v1",
+  "sixjet_relative": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "size": "D150",
+  "source_members": {
+    "D150_homothety.json": "647be0c7e4e9173bad93f9d37d3439e5740d0630d6b0df2e040dcc20b1183e38",
+    "D150_native/reference_cache/native_preconditioner/natural_native.npz": "e6c962990df402d93070d507f0e8cf4afcabd738b8f4bbc5ca2d0625d695816b",
+    "D150_native/reference_cache/native_preconditioner/reference.json": "2fd63b754ef51bfdeb30a86911383ffdd537a75c424944c28d59c52da8122e32",
+    "history_identity.json": "d5adf85dc930522502cdd5d55aac667db0e8a694141d46bdcb2948686373212b",
+    "points/cycle_005/point_result.json": "f54cfb8e463e9658eeacf4c102e5f8210171b068cc09a587c12a5c1c0c883d47",
+    "points/cycle_006/forces/G3/781257d04c55c7f3999c0b2eb8768dc95e8ae9de425fa775ecf4dc5ecc5529b2/G3_force.npz": "e94a448794d5e1b3ac65ed877cc1af642167c3a20806449fb9b439a340222a00",
+    "points/cycle_006/forces/G5/781257d04c55c7f3999c0b2eb8768dc95e8ae9de425fa775ecf4dc5ecc5529b2/G5_force.npz": "070b38f8b19cc05626805e468999c018201b2b072fe1422be340ea6909ad25b2",
+    "points/cycle_006/point_result.json": "e8e261a44398a8e39b7997e175c0958a9ed8a5f9617ab97d1066107fb2d0c060",
+    "points/cycle_006/progress.json": "0677f27744b70c0cefa0081df08976cf026a8e55574c62ab4d6e5381fb644777",
+    "points/cycle_006/states/781257d04c55c7f3999c0b2eb8768dc95e8ae9de425fa775ecf4dc5ecc5529b2-witness.npz": "d07b77c1064f5a4ec4e7c0d4138d4cc4063db26eee50f3d7c9571f1495f9557a",
+    "points/cycle_006/states/781257d04c55c7f3999c0b2eb8768dc95e8ae9de425fa775ecf4dc5ecc5529b2.npz": "b20c9772d608ff63b4de450c1e18b1118cd2704ce5bb62ccc43214ff3a3d9862",
+    "source.json": "f878a34aa3446cac033803f994abf6ec2654cb9026df9b14161d9c17edae0156",
+    "thickness_reference_cache/full_F5_D150/reference.json": "90adee9dea58fee7310bbee1820e5d7345712ded8674c441dcd0597b76e605ac",
+    "thickness_reference_cache/full_F5_D150/whitening.npz": "78d7edd9ce36e809ae91561b9313e5d63882a7548a30df323a00a3a92f98abe8",
+    "thickness_reference_cache/retained_canonical_F15_D150/reference.json": "1e40d11f2637c05461477c6ea8d05171f8d5da792797e37d19e45af75bfa3148",
+    "thickness_reference_cache/retained_canonical_F15_D150/whitening.npz": "11effede5f82ce82851ca5c3be69872bf4b3c42e6210edd54f67beaa44537ea1"
+  },
+  "tangents": {
+    "G3": {
+      "classification": "positive_on_full_tangent",
+      "complete": true,
+      "dimension": 3002,
+      "document": "source_tangents/G3/tangent.json",
+      "force_replay": 0.0,
+      "lambda_min": 0.01859583529665739,
+      "lowest_residual": 7.319845995967177e-12,
+      "near_zero": 0,
+      "negative": 0,
+      "physical": {
+        "C_positive": true,
+        "amplitude_first_variation_N": 1.2709240139408016e-06,
+        "amplitude_is_free": true,
+        "implied_torque_Nm": 0.06860425462669832,
+        "measured_C_derivative": 1.0000000000000002,
+        "measured_S_derivative": 6.432766083314203e-16,
+        "phase_constraint_reaction_N": 9.575671977600543,
+        "reported_torque_Nm": 0.06860425462669816,
+        "whole_fixed_S_tangent": 3002
+      },
+      "sha256": "1de587f6388507a8ec6f9a341cea2df97098993acc4250c15b6df279e609e326",
+      "status": "assembled"
+    },
+    "G5": {
+      "classification": "positive_on_full_tangent",
+      "complete": true,
+      "dimension": 3002,
+      "document": "source_tangents/G5/tangent.json",
+      "force_replay": 1.6074615641147477e-14,
+      "lambda_min": 0.018595835303870316,
+      "lowest_residual": 5.093892893572539e-12,
+      "near_zero": 0,
+      "negative": 0,
+      "physical": {
+        "C_positive": true,
+        "amplitude_first_variation_N": 1.2673969710127822e-06,
+        "amplitude_is_free": true,
+        "implied_torque_Nm": 0.0686042546785517,
+        "measured_C_derivative": 1.0000000000000002,
+        "measured_S_derivative": 6.432766083314203e-16,
+        "phase_constraint_reaction_N": 9.575671984838154,
+        "reported_torque_Nm": 0.06860425467855163,
+        "whole_fixed_S_tangent": 3002
+      },
+      "sha256": "a8daadc41fbaa21ad05d84e24975b50b306adf7ccb1d8c252451eaccb3e7e8fc",
+      "status": "assembled"
+    }
+  },
+  "two_source_classification": "positive_on_full_tangent"
+}

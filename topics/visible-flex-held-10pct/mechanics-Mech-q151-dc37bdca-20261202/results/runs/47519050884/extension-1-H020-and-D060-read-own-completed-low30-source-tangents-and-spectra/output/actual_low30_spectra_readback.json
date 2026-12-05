@@ -1,0 +1,194 @@
+[
+  {
+    "label": "H020",
+    "body": "H150",
+    "h_mm": 0.2,
+    "degree": 30.0,
+    "x_sha256": "c2eaf7adc8eff52b5bfe1f1a3bc3f3037f869541999d309c3b051ce1f2a5fdf9",
+    "measured_point": [
+      "results/runs/47481123765/extension-1-H020-return155-actual-iteration3-mapped-current-source/output/points/cycle_006/point_result.json",
+      "7eeea5263504886b988435e1ea51aaccd5b80d218dcf36fffed32a0004a1af15"
+    ],
+    "producer": "H020-actual-30deg-low-field-fixed-phase-3002-source-inertia",
+    "job_id": 145652604627,
+    "archive_id": 15931047900,
+    "archive_sha256": "7b672054fefdc53dba136c5e712c0fa110b017b1fb87d31dee76e9e10db02e80",
+    "archive_bytes": 587358339,
+    "source_commit": "fee1a84e2ff00d0d31c39d1a42e516d612d284b6",
+    "sources": {
+      "G3": {
+        "source_blocks": {
+          "completed": 328,
+          "total": 328,
+          "index_sha256": "fb13b181b9b805a22d665f1b76fe75a956b7a3ff707aafa66020399721cd0e67",
+          "contract_sha256": "cd7fb44ca03764852589ba5f245a1220bc8351db1e918693f37a4b11a8b1413c"
+        },
+        "status": "assembled",
+        "complete": true,
+        "classification": "positive_on_full_tangent",
+        "dimension": 3002,
+        "negative": 0,
+        "near_zero": 0,
+        "lambda_min": 0.0014627077052631879,
+        "lambda_max": 528.1960694705471,
+        "lowest_residual": 5.086261450155136e-12,
+        "force_replay": 0.0,
+        "spectrum_index_sha256": "f5d2fa9ba48c59b7bec35d15b1afb2c8818e4388c3377d702aed607bffc2936e",
+        "spectrum_npz_sha256": "3db0e3a8c70bdaff7a1ff0dafe9234e3a346c3086c97a4c24c70fb09286b3a92",
+        "eigenvalues_sha256": "c648cf18a3863429f9354e43653b1f8e9a197ef0266055d8d284e39d51b80946",
+        "tangent_sha256": "614e83e3e5f96e81926b18301f6c0442a97093dd53c19f984f8b3261e7046df9",
+        "free_amplitude_derivative_N": 1.9475807350406394e-07,
+        "phase_reaction_N": 0.3089034572020257,
+        "torque_Nm": 0.002684513648332361
+      },
+      "G5": {
+        "source_blocks": {
+          "completed": 556,
+          "total": 556,
+          "index_sha256": "9c6335885df2da4b2fb5c828cae7ee437413366f47e29044bb69a8c856f02779",
+          "contract_sha256": "aa83df4bcf39460775ad87b18cfbc28508a099e3c02cdc1aef6948548e5f75ff"
+        },
+        "status": "assembled",
+        "complete": true,
+        "classification": "positive_on_full_tangent",
+        "dimension": 3002,
+        "negative": 0,
+        "near_zero": 0,
+        "lambda_min": 0.0014627077061373623,
+        "lambda_max": 528.1960694712202,
+        "lowest_residual": 5.5846776692064955e-12,
+        "force_replay": 6.32386079008454e-15,
+        "spectrum_index_sha256": "f736424ee1a53932d727fed8355d43a28ea79b42b95c8c22b77ce2801cb245d9",
+        "spectrum_npz_sha256": "65000edd630c68deb546c9ee253414b8854b9792e8fd2771bb2aec684b1af2cd",
+        "eigenvalues_sha256": "dbe1b1ad09681ef528ea69c4cabce0a7803e899808de782431843d82b8db15e2",
+        "tangent_sha256": "f930fd062e149dea4a861df187426f3068f27e969fe6e091eedb41519ed07eb6",
+        "free_amplitude_derivative_N": 1.9456983239775391e-07,
+        "phase_reaction_N": 0.30890345757806514,
+        "torque_Nm": 0.002684513651600316
+      }
+    },
+    "full_tangent_classification": "positive_on_full_tangent",
+    "summary_sha256": "44cd21027daf0c7003639880a4c8c43092a107446b7b0118e67851dec0855dca",
+    "identity_sha256": "302352dae265cc6ae8378d560b1911c936d0c4033c89b3f8ae806c25961b28b4",
+    "C0_mm": 8.977422205948898,
+    "actual_forces": {
+      "G3": {
+        "C_mm": 4.345230824944547,
+        "S_reaction_N": 0.3089034572020257,
+        "g_inf": 8.252360026379945e-07,
+        "torque_Nm": 0.002684513648332361
+      },
+      "G5": {
+        "C_mm": 4.345230824944547,
+        "S_reaction_N": 0.30890345757806503,
+        "g_inf": 8.244383806102454e-07,
+        "torque_Nm": 0.002684513651600316
+      }
+    },
+    "sixjet_relative": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "status": "read_both_original_source_spectra"
+  },
+  {
+    "label": "D060",
+    "body": "D150",
+    "h_mm": 0.6,
+    "degree": 30.0,
+    "x_sha256": "781257d04c55c7f3999c0b2eb8768dc95e8ae9de425fa775ecf4dc5ecc5529b2",
+    "measured_point": [
+      "results/runs/47462810417/extension-1-D150-return150-actual-iteration11-zero-face-history/output/points/cycle_006/point_result.json",
+      "e8e261a44398a8e39b7997e175c0958a9ed8a5f9617ab97d1066107fb2d0c060"
+    ],
+    "producer": "D060-actual-30deg-low-field-fixed-phase-3002-source-inertia",
+    "job_id": 145652604650,
+    "archive_id": 15931416576,
+    "archive_sha256": "4d8fb0e30d77a1a70e74e99ca9ce5f2885d10472b1fd14b8ddd29249c6f49042",
+    "archive_bytes": 645161732,
+    "source_commit": "fee1a84e2ff00d0d31c39d1a42e516d612d284b6",
+    "sources": {
+      "G3": {
+        "source_blocks": {
+          "completed": 328,
+          "total": 328,
+          "index_sha256": "532a564436381151050ea58375885818093f86df8b834354970717b04826076a",
+          "contract_sha256": "fe61d96f89e7f70d263dcdf73f7ddf38c28295d0ef514b6e83817dac7eb1204d"
+        },
+        "status": "assembled",
+        "complete": true,
+        "classification": "positive_on_full_tangent",
+        "dimension": 3002,
+        "negative": 0,
+        "near_zero": 0,
+        "lambda_min": 0.01859583529665739,
+        "lambda_max": 42.886530040257504,
+        "lowest_residual": 7.319845995967177e-12,
+        "force_replay": 0.0,
+        "spectrum_index_sha256": "dd5b9826f70c675d8138b77405eafc9902ccfe6e78323f591d541c86a59c9a5f",
+        "spectrum_npz_sha256": "8e07035539349e042a52ce3793710c23a94e6ec36cbc1e3100ea9bb67c3ed83e",
+        "eigenvalues_sha256": "c598266f0f9a239cea334e6f1ab1e8dc4c6788a99f042cf00cc45ce75d5db329",
+        "tangent_sha256": "1de587f6388507a8ec6f9a341cea2df97098993acc4250c15b6df279e609e326",
+        "free_amplitude_derivative_N": 1.2709240139408016e-06,
+        "phase_reaction_N": 9.575671977600543,
+        "torque_Nm": 0.06860425462669816
+      },
+      "G5": {
+        "source_blocks": {
+          "completed": 556,
+          "total": 556,
+          "index_sha256": "2d7a8e3f1b1bb60c1279f30999008a5f82329c1668cb907baa7089a18340972f",
+          "contract_sha256": "50079ec1cef4ced639dc90f1e6f589346ff160e27fda9115b9ece242c163f21a"
+        },
+        "status": "assembled",
+        "complete": true,
+        "classification": "positive_on_full_tangent",
+        "dimension": 3002,
+        "negative": 0,
+        "near_zero": 0,
+        "lambda_min": 0.018595835303870316,
+        "lambda_max": 42.88653004064997,
+        "lowest_residual": 5.093892893572539e-12,
+        "force_replay": 1.6074615641147477e-14,
+        "spectrum_index_sha256": "3da726ab5f6fdf081ff1dd208296c6aeb0f6ddc0b61b3d51698bbe6a226431a2",
+        "spectrum_npz_sha256": "419302e479aae3e678cd23d32cb7de3e5dccf5f4f52a1ec856a44d6e38502b27",
+        "eigenvalues_sha256": "d032415629858a2ed56fd39216c2b2b8962889d3567b38bf2e485cbeaedda922",
+        "tangent_sha256": "a8daadc41fbaa21ad05d84e24975b50b306adf7ccb1d8c252451eaccb3e7e8fc",
+        "free_amplitude_derivative_N": 1.2673969710127822e-06,
+        "phase_reaction_N": 9.575671984838154,
+        "torque_Nm": 0.06860425467855163
+      }
+    },
+    "full_tangent_classification": "positive_on_full_tangent",
+    "summary_sha256": "723b49bd0173e6c4ce6f6ffb2011035bc22bc7c23535dacc98d16300616fd2df",
+    "identity_sha256": "b749958d17651bd72311eb1cbb164f9533b91d8cc1849fae17bc37e7aea9340b",
+    "C0_mm": 7.422533934205775,
+    "actual_forces": {
+      "G3": {
+        "C_mm": 3.5822162030600944,
+        "S_reaction_N": 9.575671977600543,
+        "g_inf": 1.9476372160184807e-06,
+        "torque_Nm": 0.06860425462669816
+      },
+      "G5": {
+        "C_mm": 3.5822162030600944,
+        "S_reaction_N": 9.575671984838147,
+        "g_inf": 1.9476241164613378e-06,
+        "torque_Nm": 0.06860425467855163
+      }
+    },
+    "sixjet_relative": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "status": "read_both_original_source_spectra"
+  }
+]
