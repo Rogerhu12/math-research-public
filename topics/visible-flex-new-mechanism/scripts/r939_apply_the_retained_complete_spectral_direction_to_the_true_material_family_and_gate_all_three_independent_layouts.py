@@ -67,6 +67,13 @@ def main():
             layer.c[:]=control;layer.certificate();layers.append(layer)
         x=ref['x'];u=ref['u'];G=ref['G'];cuts=ref['cuts']
         # This must be a hit of the retained physical cache, not old paid work.
+        qcheck=x.copy();acheck=u.copy()
+        for ll in reversed(layers):qcheck,acheck,_,_=ll.jet(qcheck,acheck)
+        basekey=mat.digest((qcheck,acheck))
+        if basekey not in S.saved:
+            raise ArithmeticError('Complete retained cache is missing the exact baseline; no old field reevaluated')
+        if not (np.array_equal(qcheck,d['base_q']) and np.array_equal(acheck,d['base_angle'])):
+            raise ArithmeticError('Reconstructed old material labels differ before any physical evaluation')
         calls0=counts['new_actual_six_jet_calls']
         baseline=mat.compose(S,layers,x,u)
         mismatch=float(np.max(abs(mat.pack(baseline)-d['base_W'])))
