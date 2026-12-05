@@ -44,7 +44,7 @@ def to_local(points,c,mirror):
     return out
 
 
-def balls(c,pre,m,r):
+def balls(c,pre,m,r,complementary=False):
     x,nu,er,rho=pre
     rr=a(float(r));e,P=a(float(c.e)),a(float(c.P))
     ell=a(float(c.v))*(a(float(c.s1))-a(float(c.s0)))
@@ -65,8 +65,9 @@ def balls(c,pre,m,r):
             h=g+sg*rr*normal
             arr.append([h.real,h.imag,zero])
     store=[bound(points,[(P+abs(sg)*rr*turn)*arb.pi()/m]*m) for points,sg in zip(cyl,(0,-1,1))]
-    half=up(ell/2);r_upper=up(rr);r_lower=int(np.floor(float(rr.lower())*S))-2
-    if not a(F(r_lower,S))<rr:raise ArithmeticError('Lower unit of the tested radius')
+    test=2*rr if complementary else rr
+    half=up(ell/2);r_upper=up(test);r_lower=int(np.floor(float(test.lower())*S))-2
+    if not a(F(r_lower,S))<test:raise ArithmeticError('Lower unit of the tested radius')
     if not a(F(half-5,S))<ell/2:raise ArithmeticError('Axial upper-distance allowance')
     def pair(v,vv):
         lhs,ce,cell=v;rhs,de,patch=vv
@@ -94,7 +95,17 @@ def balls(c,pre,m,r):
         for j,sg in enumerate((-1,1)):
             p=[[v+sg*rr*k for v,k in zip(pt,normal)] for pt,normal in zip(x,nu)]
             source=bound(to_local(p,c,mirror),[z*(1+rr/rho) for z in er])
-            groups.append(dict(reflection=mirror,sign=sg,band_source=pair(target,store[j+1]),cap_source=pair(source,store[0])))
+            if complementary:
+                # The interiors of global inside and outside tangent balls belong to different components.
+                groups.append(dict(reflection=mirror,sign=sg,aligned_normals=pair(source,store[2-j]),
+                                   reversed_normals=pair(source,store[j+1])))
+            else:
+                groups.append(dict(reflection=mirror,sign=sg,band_source=pair(target,store[j+1]),cap_source=pair(source,store[0])))
+    if complementary:
+        return dict(whole_cap_angular_cells=len(x),band_angular_cells=m,radius=r,groups=groups,
+                    align_clear=all(q['aligned_normals']['all_clear'] for q in groups),
+                    align_excluded=any(q['aligned_normals']['strict_intrusion'] for q in groups),
+                    reverse_excluded=any(q['reversed_normals']['strict_intrusion'] for q in groups))
     return dict(whole_cap_angular_cells=len(x),band_angular_cells=m,radius=r,groups=groups,
                 both_orders_clear=all(s[k]['all_clear'] for s in groups for k in ('band_source','cap_source')),
                 some_intersection=any(s[k]['strict_intrusion'] for s in groups for k in ('band_source','cap_source')))
