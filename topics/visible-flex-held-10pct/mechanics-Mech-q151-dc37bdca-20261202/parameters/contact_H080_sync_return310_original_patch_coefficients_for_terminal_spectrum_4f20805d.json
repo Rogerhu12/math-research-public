@@ -1,0 +1,157 @@
+{
+  "schema": "q151-two-original-pressure-patches-at-the-fixed-synchronous-310-degree-field",
+  "failed_run": {
+    "run_id": "47529887235",
+    "case": "contact-H080-fixed-sync-return310-3584-actual2048-terminal-spectrum",
+    "publication": "1b5569c330ce5e2556fd42d5a1ee43f4793bcc63",
+    "manifest_sha256": "60b8ac40b12e957693f2480e4fae8f292957a3c54ef448e9c9007af9ec6c8306",
+    "failure_sha256": "c2b62c61f32dee72fbc8ff05f57efb9a291651bc48e63195eba3b5dc0ba49cf0",
+    "archive_id": 15937426885,
+    "archive_bytes": 240029,
+    "archive_sha256": "99c3a675caa00eb4b369529dda246e6033cd8387548dcccf04fa7bf0a5c7a3a9",
+    "observed_message": "Changed mathematical field or rule",
+    "saved_current_owner": false,
+    "failed_before_material_tangent": true
+  },
+  "original_frame": {
+    "publication": "75f010e4ce3e5fdaf44f3a8cdf0782006c31e76d",
+    "screen_sha256": "86ae5e47ede5258f67725453ea8cd31c53b75b8add2573728e3a4c234b2031cd",
+    "reference_sha256": "803b00cc115fcf333dcb3a3b5e8770468fd0b4ffe3ec570ae264d8bc9ad55d9b",
+    "old_owner": {
+      "origin": "a94cc46769efa46044fab4433df983f104415d3f3c7874905c567b68332479c4",
+      "x": "2fd1580644b3136de384be231f895b3e7c80f65ff225d01c9a96a1e3679b5047",
+      "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "plan": "34b9f283e8c22923d654857f7966878e31477553e153fafd0453a748c746c988",
+      "patches": [
+        {
+          "label": "plus",
+          "source_peak": {
+            "chart": "shoulder",
+            "side": -1,
+            "q": 0.01164959169458124,
+            "u": 2.382783490515696
+          },
+          "sigma0": -0.01164959169458124,
+          "u0": 2.382783490515696,
+          "radius_mm": 4.764919065995629,
+          "radius_to_equivalent_active_disk": 5,
+          "g_sigma_sigma": 3706.4568629180762,
+          "g_sigma_u": -1.3878043024748912e-8,
+          "g_u_u": 3706.5768545268415,
+          "sigma_bound": 0.07826652529024908
+        },
+        {
+          "label": "minus",
+          "source_peak": {
+            "chart": "shoulder",
+            "side": -1,
+            "q": 0.01164959169458124,
+            "u": 5.524376144105489
+          },
+          "sigma0": -0.01164959169458124,
+          "u0": 5.524376144105489,
+          "radius_mm": 4.764919065995629,
+          "radius_to_equivalent_active_disk": 5,
+          "g_sigma_sigma": 3706.456862918076,
+          "g_sigma_u": -1.3808977630096652e-8,
+          "g_u_u": 3706.5768545268434,
+          "sigma_bound": 0.07826652529024908
+        }
+      ],
+      "source": "g5t512"
+    },
+    "assembly_registration": "34b9f283e8c22923d654857f7966878e31477553e153fafd0453a748c746c988",
+    "pressure_centers": [
+      {
+        "label": "plus",
+        "pressure_peak_material": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.01164959169458124,
+          "u": 2.382783490515696
+        },
+        "area_mm2": 2.853125798597309
+      },
+      {
+        "label": "minus",
+        "pressure_peak_material": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.01164959169458124,
+          "u": 5.524376144105489
+        },
+        "area_mm2": 2.853125798597309
+      }
+    ],
+    "radius_factors": [
+      5
+    ]
+  },
+  "terminal": {
+    "progress_sha256": "1241f3a73ec4d6198190998a257b956d160180782a29d49fc2499ecb91b8d8b4",
+    "operator": "c00f0217e6c731241ecc15908755f89892f1afda2d547b1c899dc171d4be41f6",
+    "physical_contract": {
+      "origin": "a94cc46769efa46044fab4433df983f104415d3f3c7874905c567b68332479c4",
+      "original_operator": "36482cde45eeeb04acbd204d148cf72181163f873dc618cdd82be5eca3786596",
+      "A": "dbfd21d50c4a25dfc67ef25687d0f5a7cca795777df5a3c7ec4dd1c257e4ae31",
+      "W": "d499946dac780e8aa34261476f3ebe6fe63e29eeb351d04d48909d18609ec9ad",
+      "H0": "1adebd24cc706f7eae8b1d3a47f8c191a973319b0227dffa734cbb75c96b2fb3",
+      "patches": [
+        {
+          "label": "plus",
+          "source_peak": {
+            "chart": "shoulder",
+            "side": -1,
+            "q": 0.01164959169458124,
+            "u": 2.382783490515696
+          },
+          "sigma0": -0.01164959169458124,
+          "u0": 2.382783490515696,
+          "radius_mm": 4.764919065995629,
+          "radius_to_equivalent_active_disk": 5,
+          "g_sigma_sigma": 3706.4568629180762,
+          "g_sigma_u": -1.3878043024748912e-8,
+          "g_u_u": 3706.5768545268415,
+          "sigma_bound": 0.07826652529024908
+        },
+        {
+          "label": "minus",
+          "source_peak": {
+            "chart": "shoulder",
+            "side": -1,
+            "q": 0.01164959169458124,
+            "u": 5.524376144105489
+          },
+          "sigma0": -0.01164959169458124,
+          "u0": 5.524376144105489,
+          "radius_mm": 4.764919065995629,
+          "radius_to_equivalent_active_disk": 5,
+          "g_sigma_sigma": 3706.456862918076,
+          "g_sigma_u": -1.3808977630096652e-8,
+          "g_u_u": 3706.5768545268434,
+          "sigma_bound": 0.07826652529024908
+        }
+      ],
+      "physical": 3591,
+      "allowed_shell": 3584,
+      "spring_coordinates": 0,
+      "source": "g5t512",
+      "common_face": [
+        96,
+        512
+      ],
+      "plan": "34b9f283e8c22923d654857f7966878e31477553e153fafd0453a748c746c988"
+    },
+    "accepted_state_sha256": "90314dc3194272ad07ce953d8f59e4ed2f2d616dae207f79b5a53e3402924fdb",
+    "accepted_x_sha256": "848a22c95777f35a136de062c5d57f51f2a407843af7d31d1e7c1055f5919f53",
+    "accepted_d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+  },
+  "owner_keys_defined_by_the_assembly_request_and_archived_parent": {
+    "origin": "a94cc46769efa46044fab4433df983f104415d3f3c7874905c567b68332479c4",
+    "x": "2fd1580644b3136de384be231f895b3e7c80f65ff225d01c9a96a1e3679b5047",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "plan": "34b9f283e8c22923d654857f7966878e31477553e153fafd0453a748c746c988",
+    "source": "g5t512"
+  },
+  "scope": "The failed run recorded its equality check but omitted the regenerated patch coefficients. The new entry reports those coefficients separately before loading the exact previously used material coefficients. The parent operator, loaded field, physical matrices, independent source gradients and contact model remain hash-registered to their own original records."
+}
