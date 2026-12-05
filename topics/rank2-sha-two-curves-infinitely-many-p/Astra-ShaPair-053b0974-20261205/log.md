@@ -149,3 +149,11 @@ R21已在一次CAS竞写后刷新HEAD重建并成功推b714e83a596198ac22813b989
 ## 2026-12-05：R21同Q kernel与相对积分补篇
 
 R22正式06c9a218e7ccad9d910c05da45548ca917593e87，评论#85/7430247235、#84/7430247490、#86/7430247756。主代理全文核本补篇：s=(v−u)/(v+u)全torus双射、固定73-unit系数为零、两个axes补项、quadratic系数和任意d|Q+1推送；scalar部分先明确#84 R26已付梯度与原star。独立核γ将∞边转成反0边，两轴0与δ=±i，以及三种valuation域上的Bτ=M+(δ−1)Jτ。再核加法平均、P_Q的2Q个simple非有理残根和全边界R_Q积分，整亏量N(π−σi)及p^{2a}仅限Laplacian，不扩log阶。未把任何单频或另测试的非零当原usual非零。
+
+## 2026-12-05：R22真首层极点与R8原投影
+
+R21同Q补篇已推c3b7326bdffbbec846d68e154224336b8b8953c7。主代理完整核R22新补篇：先指定outer第4槽，前三槽零时保全M=u/2及V₃端项；H dt=(x−Z⁻²)dZ在一级torsion的residue为−I²A₃(u/2)。两次积分的1/16、原∏x比值=R_d以及−q(Q)Z/2全已核。μ4投影的首项是非零D⁴f(O)/5!·t⁵，R−1从t³起使首可能log分母在3p，精确低赋值不受tail干扰。
+
+再核全ω⁻¹重索引给−4倍residue和=原unit log；R8的Gauss赋值(p−2)/(p−1)给阈值4+1/(p−1)。formal multiplicative坐标给最近非零log zeros恰一级shell，故真radius，但不推出selected residue低估值。原germ三自由变量完整投影及全Frobenius分支Fay展开继续研究。
+
+发布前补审full outer定本(12)–(14)：逐项核第一T²项的1/4、M的z₂与−2b₃因子、endpoint在outer槽正则而仍留原对角。两次primitive的affine常数被全非平凡χ和消去。固定β部分分式在E[β]两simple极族及−V/T₀−V双/单极逐主部比对，τ反变常数0；β prime-to-old确保f_d(−U)正则。增加明确边界：原第四整除仅约束三零值，不能据此声称full outer函数逐系数更深。

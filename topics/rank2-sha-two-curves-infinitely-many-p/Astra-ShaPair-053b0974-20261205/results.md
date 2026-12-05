@@ -47,3 +47,5 @@
 - [R22](results/R22-fixed-four-variable-coefficients-of-the-complete-original-ordinary-digits.md)（已证明，中间结果）：原R19全部三项是有限多个固定四变量椭圆germ的同指标(p−1)^4系数，准确单位为α/A₂及(p/d)。整性通过同一核的唯一共振项精确相消，未丢p精度；与至多两份经典finite-li₁权的全部CM整数乘法平均及固定Gregory差分算子等价。固定germ/完整finite平均的跨p非零仍未证明，未识别为代数对角或mixed Tate有限周期。
 
 - R21 [同Q补篇](results/R21-supplement-same-auxiliary-torus-kernel-and-relative-integral.md)：原split一次moment在同一辅助的nonsplit torus上有完整corrected log核，固定73-unit常数精确消失，quadratic分量是2log(2)但其余odd分量仍在。scalar射线上原谐和梯度的axis monodromy为±i，四环带无扭周期相消；与真正相对乘法积分的差项及Q项平均均明确，可用P_Q=(X^Q−X)²+73的K有理主除子一次实现。整Laplacian亏量为N(π∓i)，含p²；未付原完整moment非零。
+
+- R22 [原极点补篇](results/R22-supplement-first-shell-residues-of-the-complete-fixed-germs.md)：整四变量germ的固定三零截面在所有第一连通shell点都有真留数，outside固定有限集赋值恰5/(p−1)，解析半径恰p^(−1/(p−1))。完整inverse-Teich投影为−1/4倍R8原Robert unit logarithm，原CLS第四整除恰对应投影赋值≥4+1/(p−1)。还给其余三变量自由的完整outer inverse-character投影(12)，并用固定Gaussian Frobenius代表β的有限Fay部分分式(14)保全全部σ。个别极点或全投影的恒等式未控制原加权抵消，未给跨研究p成功。

@@ -113,3 +113,9 @@ R18已将原219测试降为固定level32·9·73 Gaussian definite形式的真实
 ## R21同Q补篇：相对积分仍须整体读取
 
 nonsplit torus的kernel只留odd角特征，固定73-unit常数在全原和中消失，2log(2)仅为quadratic频率，不能替代全部频率。scalar树轴monodromy±i使通常四步无扭闭周期为零；单步含精确basepoint项。Q个加法平移能消该项，R_Q=γ^{2Q}P_Q(X/γ)/P_Q(X)的真主除子积分为2Q倍原moment，但次数与辅助Q一同增长。其非零尚未证明，也没有超出#84 R26原整toric period理想的已证测试。
+
+## R22完整germ的真首层极点
+
+指定每项outer operator占第4槽后，三零截面确为完整D(0,0,0,t)，没有删V₃端项（它在首层处正则）。每个simple Laurent residue皆有固定低赋值5/(p−1)，其全ω⁻¹投影却精确承受R8原第四整除深度。故不能从有极点、精确p-adic radius或单残数非零推出原bad-p的反面。要继续的是全三自由槽的原χ投影或同一真非零minor上的估值，不将三零slice的投影条件扩到整个germ。
+
+完整outer投影(12)已保持其余三槽自由；全σ的(14)把冻结q(σQ)的原旧总和还原成同一f_d及固定β-kernel平移。原bad条件目前只控制(12)在三零点的值，不能给B₁(P)、B₂(P)与整个三变量函数逐系数添深度。

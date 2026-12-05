@@ -48,6 +48,8 @@
 
 - R21[同Q补篇](results/R21-supplement-same-auxiliary-torus-kernel-and-relative-integral.md) 给完整nonsplit-torus核与真实endpoint；scalar子射线原梯度的轴monodromy为±i，真单annulus与相对积分差项明确。Q项加法平均等于原moment，且由次数2Q的K有理主除子精确实现；不是固定全局unit非零。
 
+- R22[原极点补篇](results/R22-supplement-first-shell-residues-of-the-complete-fixed-germs.md) 指定outer第4槽后，整germ三零截面的每一级连通分点留数赋值恰5/(p−1)；完整ω⁻¹投影恰接R8原unit log，第四整除阈值4+1/(p−1)。另已给其余三槽自由的完整outer χ投影；一般σ用固定Gaussian β及Fay展开仍归同一原f_d。深度条件只控三零值，不控全函数；尚无无穷p低估值。
+
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
 ## 实际同步与规则
