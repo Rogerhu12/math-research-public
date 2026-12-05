@@ -406,3 +406,7 @@ native82实际公开/私pull01:09:33，规则均同、QUEUE e39961f0本行仍进
 **47461004042完成：6新方向/14幅、6步接受**，[唯一档](notes/2026-12-05-47461004042-six-boundary-constrained-normal-steps-change-the-complete-world-and-reduce-both-curvature-and-incompatibility.md)45426a48/f4891caf。88真normal方向，含24归一e荷载/16κ峰新中心；每布局top2完整de≤−.01e入QP。四图κ3.075→2.76175，e .228580→.224915，D下4.78590仍超4.71、node球最高+.03131。真移.08250/硬六0，OBJ改变。FD全目标1.35e−8/归一e2.93e−8；6κ拒/2merit拒；每新方向与已求试幅系数独存，current同名缓存仅最后。art15907985870/468918488/8f5c4998d6db506d4ed85c33ea8032de91f53555d31be3cb79bfb38f6444835e；最后定义668427ce、form52f221c7/6ccc5d25、nodee3c972cb/ac8ba598、OBJ0fa31ccb，完整hash见档。仍r.48/D4.71；从新物体重选真实方向，同时准备更大原始几何余量的宽盘种子，不重旧6步。
 
 异parity两真圆[正式引理](results/R939-two-coaxial-circles-with-opposite-relative-parities-give-a-centre-separation-sensitive-rigid-motion-lower-bound.md)ba4937b3/4db81d72：H1≥a时δmat≥2^(3/4)a，只限真实两端相反相对定向，不适用此U的±J。
+
+### 2026-12-05 · 恢复两组九时相紧凑初态与第三根
+
+47462504332/J145491204348已完整打印两组各九时相；第三组在试上端1.2前先碰面积余量，未得第三根。源将只从官方原job日志读回两条完整JSON，各九帧原样入档，同一展开端的旧23控路长直接复用。只新求第三组在正面积储备内的根。首次两初径包7.05370/7.05139，整时相样本最坏κ1.20257/1.18920，两序球均负，真共同g误仍在.85左右。[恢复输入](./computations/registered-restore-two-compact-sphere-worlds-and-resolve-the-third-area-bracket-20261205.json)。
