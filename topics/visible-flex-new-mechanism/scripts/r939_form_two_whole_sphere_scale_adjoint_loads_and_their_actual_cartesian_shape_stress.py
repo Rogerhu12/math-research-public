@@ -190,7 +190,9 @@ def read(point, weights):
     induced = C.swapaxes(1, 2) @ point["metric"] @ C
     area = point["physical_area"] / point["chart_jacobian"]
     relative = np.linalg.eigvalsh(induced / area[:, None, None])
-    K = induced * np.exp(-point["target_log"])[:, None, None]
+    K = point.get("relative_tensor")
+    if K is None:
+        K = induced * np.exp(-point["target_log"])[:, None, None]
     return dict(
         quadrature_points=len(weights),
         objective_kind=point["objective_kind"],
@@ -202,3 +204,65 @@ def read(point, weights):
         finite_quadrature_only=True,
         positive_samples_do_not_certify_a_global_chart=True,
         small_integral_error_does_not_certify_uniform_metric_error=True)
+
+
+def general_tensor_terms(metric, coordinates, map_gradient, target_tensor,
+                         target_tensor_gradient, weight=None, weight_gradient=None):
+    """Use one frozen general positive tensor G and its true two derivatives.
+
+    target_tensor_gradient[n,i,j,a] is d G_ij / d y^a in the same
+    common coordinates as target_tensor. The objective is
+    tr((G^{-1} H-Id)^2)/4, H=(Dchi)^{-T} I (Dchi)^{-1}.
+    """
+    G = np.asarray(target_tensor, dtype=float)
+    dG = np.asarray(target_tensor_gradient, dtype=float)
+    I = np.asarray(metric, dtype=float)
+    if G.shape != I.shape or dG.shape != I.shape + (2,):
+        raise ValueError("The common tensor and both derivatives use different material labels")
+    if (not np.isfinite(G).all() or not np.isfinite(dG).all()
+            or np.max(abs(G - G.swapaxes(1, 2))) > 1e-10 * max(1., float(np.max(abs(G))))):
+        raise ValueError("The reference tensor must be finite and symmetric")
+    if np.any(np.linalg.eigvalsh(G)[:, 0] <= 0):
+        raise ArithmeticError("The one common reference tensor is not positive")
+    R = np.linalg.inv(G)
+    log_scale = .5 * np.linalg.slogdet(G)[1]
+    scale_gradient = .5 * np.einsum("nij,njia->na", R, dG)
+    point = terms(I, coordinates, map_gradient, log_scale, scale_gradient,
+                  weight, weight_gradient)
+    C = point["inverse_map_gradient"]
+    H = C.swapaxes(1, 2) @ I @ C
+    white = np.linalg.inv(np.linalg.cholesky(G))
+    K = white @ H @ white.swapaxes(1, 2)
+    difference = K - np.eye(2)
+    phi = .25 * np.sum(difference * difference, axis=(1, 2))
+    RHR = R @ H @ R
+    DH = .5 * (RHR - R)
+    DG = .5 * (RHR - RHR @ H @ R)
+    DH = .5 * (DH + DH.swapaxes(1, 2))
+    DG = .5 * (DG + DG.swapaxes(1, 2))
+    j, omega = point["chart_jacobian"], point["weight"]
+    density = j * omega
+    flux = density[:, None, None] * (C @ (phi[:, None, None] * np.eye(2) - 2 * (DH @ H)))
+    direct = density[:, None, None] * (C @ DH @ C.swapaxes(1, 2))
+    reference_evaluation = np.einsum("nij,nija->na", DG, dG)
+    h = j[:, None] * (phi[:, None] * point["weight_gradient"]
+                     + omega[:, None] * reference_evaluation)
+    trace = np.einsum("nij,nij->n", DH, H)
+    point.update(
+        objective_kind="complete_general_reference_tensor",
+        relative_tensor=K, common_induced_tensor=H, target_tensor=G,
+        target_tensor_gradient=dG, induced_tensor_objective_derivative=DH,
+        target_tensor_objective_derivative=DG,
+        objective_density=density * phi, t=density * trace, q=None,
+        h=h, direct_metric_stress=direct, chart_flux=flux)
+    return point
+
+
+def general_reference_gradient(point, variation_at_chart, weights):
+    """Variation of the one shared target tensor, already in common coordinates."""
+    dG = np.asarray(variation_at_chart, dtype=float)
+    if dG.shape != point["target_tensor"].shape:
+        raise ValueError("The one reference variation uses different material points")
+    density = point["chart_jacobian"] * point["weight"] * np.asarray(weights)
+    return float(np.einsum("n,nij,nij->", density,
+                          point["target_tensor_objective_derivative"], dG))
