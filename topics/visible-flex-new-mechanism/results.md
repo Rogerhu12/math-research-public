@@ -194,3 +194,5 @@
 - [47471895280局部径向诊断](notes/2026-12-05-47471895280-new-local-radial-fits-do-not-remove-the-large-retained-capacity-density-defect.md)：新增64/128/256区间三次样条满秩投影，256后仍保原R的98.97%/99.22%；首sin²容量权m4试探矩.9112/.9131。0旧PDE/几何/拟合重算，不称完整径函数下确界或严格真角矩；接新的有限真曲率锥下空间变化。
 
 - [整族单位切纬圈的中心速度消元](<results/R939-the-translation-of-each-unit-tangent-latitude-can-be-eliminated-before-developing-a-whole-common-metric.md>)。指定共同度量时每个站的两条整角方程对三个中心速度线性，剩一个角均平方范数条件；自由共同度量时跨时间的非均项亦全线性。允许体角速度变化时得到一个七阶矩阵的必要凸检验。 对整族真正平移只余同一三个实数的线性条件与逐时二次式。[数值核验](<scripts/r939_reduce_all_center_velocities_of_a_family_of_true_material_latitudes_to_three_scalar_unknowns.py>)恢复每个中心并在原材料角重算完整两列。
+- [两硬圈的真实三维位置决定所有连接图所需的最小上伸长](<results/R939-two-registered-spatial-rims-determine-the-best-upper-metric-bound-of-any-annular-filling-through-divergence-free-vector-fluxes.md>)。固定材料度量和两端逐标三坐标，所有正定应力下的三坐标 Dirichlet 极小能给最优上伸长的平方，也等于无散空间通量与核范数积分的对偶。
+- [474707 的完整极盘空间形变、两标与另选共同径度量](<notes/2026-12-05-47470700809-forty-five-actual-polar-shape-and-material-updates-and-an-independently-enclosed-conformal-reference.md>)。48 个新方向中取 45 个，原共同度量两网误差到 0.15093 和 0.15080，最大实曲率约 3.271，两号法球仍有正穿；同一末物体上的新保领共形度量把单容量残量平方降至 38.115 和 37.420。
