@@ -304,3 +304,5 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 2026-12-05 20:04 UTC — [两端真法坐标与整个新物形](results/R939-the-signed-normal-coordinates-of-two-moving-helicoidal-caps-lower-the-complete-spindle-curvature-and-opposed-ball-defects-on-five-layouts.md)，47562719643，两宽全图真法坐标与五图完整对读，变量58、八幅择 .095。
 
 2026-12-05 20:30 UTC — [实改初体的两条精确同度量帽领](results/R939-two-larger-registered-helicoidal-collars-carry-one-exact-metric-on-a-genuinely-reshaped-initial-sphere-with-a-uniform-displacement-bound.md)，47565344740，实际四输入和单独冻结新初g的56列八幅对读。
+
+20:38 UTC 47566222954/J145818470013 真返。五布局新宽袖，单南 κ 2.882249→2.639992，g/球峰同原；晚部扩帽跨球严格，见 [结果](results/R939-wider-helicoidal-spindle-continuations-reduce-the-bending-on-five-layouts-and-a-polar-support-bound-separates-the-enlarged-collars.md)。
