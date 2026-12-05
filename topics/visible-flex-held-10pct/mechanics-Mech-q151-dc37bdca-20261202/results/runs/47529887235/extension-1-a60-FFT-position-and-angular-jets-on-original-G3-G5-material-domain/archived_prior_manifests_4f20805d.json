@@ -1,0 +1,8 @@
+{
+  "source_commit": "da54e525a8e653961a990ab38f5039c32915d6aa",
+  "retained_current_manifest": "results/runs/47529887235/extension-1-a60-FFT-position-and-angular-jets-on-original-G3-G5-material-domain/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 15331,
+  "tracked_directory_before_bytes": 198340141,
+  "registry_sha256": "4c17065485773aba9d3237ba34a06c085407045f604a4064afb2794f9aac449b"
+}
