@@ -12,9 +12,6 @@ recut=source.recut;op=source.op;old=source.old;joint=source.joint;before=source.
 
 def hardcloud(S,n,wide):
     X,N=joint.hardcloud(S,n,wide,S.r)
-    _,native=before.paid.audit.lower_rows(n,wide.ta,47)
-    pos=len(native)-1
-    N=np.vstack((N[:pos],native[-1:],N[pos:]))
     if X.shape!=N.shape:raise ValueError('Each registered hard point requires its true normal')
     return X,N
 
