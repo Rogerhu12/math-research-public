@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1932：原四阶同源的正号三维表示与完整有理高度**：[R1932](results/R1932-original-four-isogeny-monomial-full-height.md)：对全部原 $p\equiv1\pmod{12}$、$j>1728$ 有理点，四阶六线减三线的实际不可约表示 $\sigma_E$ 有正中央号；一个 $p^2$ 新、$W_{p^2}=+$ 的 $L(g\otimes\sigma_E,1)\ne0$ 即给完整 $h(j)\ll p^2\log p$。原全实三次域的实际二次扭经 Zhang 得秩零，不需 $L^\prime(g,1)$；六次点域消挠与长尖 $1/2$ 首槽同时支付非整分母。尚未证明每个变化的原点都有所需非零项。
+
 - **R1931：原三挠非分歧覆盖与小实导子下的完整高度**：[R1931](results/R1931-original-three-torsion-cover-and-full-height.md)：对原有理立方 j=t³，实际实角色 η=χ_(t²+12t+144) 的导子满足 (D,3p)=1、√D(1+log D)³log²p≤cp² 时，原9p²反型确有挠投影，完整 h(j)≪p²logp。非固定尖点的尖点差与次数O(p)的Hecke消子已付；共同负号、超大变化导子和非立方非整点继续保留。
 
 - **R1930：原第二交叉系数的最低权 CM 端点与准确第二位**：[R1930](results/R1930-original-lowest-weight-CM-endpoint-and-second-digit.md)：同一原六分点及指定素位上，权 $p-1$ 的真实非中央值 $J_{p,1}$ 满足 $b_{h',2}\ne0\iff v_p(J_{p,1})=1$；前三个端点同读第二位，其余移动权同读首位。整 zeta 加法与完整两次返回消去进位补偿。原指定第二位非零和全部 E 覆盖仍未证明。
