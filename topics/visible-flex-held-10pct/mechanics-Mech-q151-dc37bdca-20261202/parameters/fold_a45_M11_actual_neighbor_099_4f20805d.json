@@ -1,0 +1,30 @@
+{
+  "side": "thinner",
+  "relative_wall": 0.99,
+  "target_h_mm": 0.0030611042045785666,
+  "parent_state_sha256": "092048097ea4cedfee5b106be752db9a4bc3641510207f236142c9a6837686e4",
+  "measured_fold": [
+    "results/source_receipts/a45_M11_actual_fold_and_a30_three_K81_trials_before_fourth_source_4f20805d.json",
+    "1fd0ae910da22dd3335fb0f1d13481abbb9f81594aa611f32e5accef583aa8c6"
+  ],
+  "observed_original": [
+    "results/runs/47571135896/extension-1-read-a30-K81-M9-and-a45-K65-M11-original-fold-sources-and-cursors/output/a45_K65_M11_original_coupled_fold_source.json",
+    "944c3f54d225744a3b4466ea22eb0f437781f795c40c9ccffb245c15afb549fb"
+  ],
+  "actual_center_request": [
+    "parameters/fold_a45_M11_coupled_center_from_two_actual_M9_fields_4f20805d.json",
+    "96bd058a24e5e0965c7e55d5628a687fcaf08cd94a9dd21ab054175d4d5b948b"
+  ],
+  "archive_registration": [
+    "parameters/read_a30_K81_M9_and_a45_M11_measured_fold_sources_4f20805d.json",
+    "d5fa148d7fcd173b14511f91ee079dec74fbeb79eea81d557500f33fd45b673e"
+  ],
+  "operators": {
+    "scripts/fold_a45_M11_coupled_center_from_two_actual_M9_fields_4f20805d.py": "1dfc789f95c6695040e1b18c212922f3eac857321fe4f0fad87fcf9b9909182a",
+    "scripts/fold_a45_M11_own_measured_source_border_4f20805d.py": "0a4fa7536601888a42bc0f290e79843ccaf6767b6343308cfc8b3cdf337fb557",
+    "scripts/fold_a90_M11_neighbor_walls_from_measured_center_4f20805d.py": "50b0083f08d968c95105b42cb553ad857301b7d557e3387c6115ed04a9fedff0",
+    "scripts/fold_a90_measured_neighbor_wall_sides_4f20805d.py": "c7d3eec8b3b8f4fcff7ee67793afe24a5ada39df48acac294e4d1b35e99c82a8",
+    "scripts/fold_a90_connected_pair_actual_center_4f20805d.py": "8de2c293f4703475dda7f252a8987bc07794e4f79477a9bd1a0a453f7b5e9dc2",
+    "scripts/fold_a45_M11_two_positive_walls_from_own_measured_center_4f20805d.py": "9820af2bdd187b464be1a4db03010834a12f272adaaeef6bac0ebd5298769b35"
+  }
+}
