@@ -267,7 +267,24 @@ def compact_publication(task, root, source, receipts):
         subprocess.check_call(["git", "add", "--", status.relative_to(root).as_posix()], cwd=root)
     staged = git(root, "write-tree").decode().strip()
     after = sum(item["bytes"] for item in tree(root, staged, relative).values())
-    print(json.dumps(dict(archived_manifests=len(remove), tracked_before=before, tracked_after=after)))
+    summaries = None
+    if after > 194000000:
+        from archive_prior_phase_summaries_4f20805d import compact as compact_summaries
+        summaries = compact_summaries(task, root, source, target, current, linked, records, after)
+        if summaries:
+            status = receipts/"archived_prior_manifests_4f20805d.json"
+            if remove:
+                notice = json.loads(status.read_bytes())
+            else:
+                notice = dict(source_commit=source, retained_current_manifest=target,
+                              selected_count=0, removed_original_bytes=0, tracked_directory_before_bytes=before)
+            notice["prior_phase_summaries"] = summaries
+            status.write_bytes(dump(notice))
+            subprocess.check_call(["git", "add", "--", status.relative_to(root).as_posix()], cwd=root)
+            staged = git(root, "write-tree").decode().strip()
+            after = sum(item["bytes"] for item in tree(root, staged, relative).values())
+    print(json.dumps(dict(archived_manifests=len(remove), archived_prior_phase_summaries=summaries,
+                          tracked_before=before, tracked_after=after)))
     if after >= 200000000:
         raise RuntimeError("Receipt retained in the uploaded numerical artifact. More reversible room is required.")
 
