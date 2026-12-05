@@ -2,6 +2,8 @@
 
 ## 最新完整实物与精度范围
 
+- [真极半径接领与跨整面保球位移的八个实体](notes/R938-the-true-upper-collar-speed-reduces-the-displaced-polar-bending-peak-but-the-complete-wide-bridge-still-fails.md) 同偏极.66真上领峰44.72降至10.44，独网中段仍16.22；.82激活位移过渡产生另一大峰，正反两口六迹齐全。
+
 - [新弯速控制下的严格全时管与同末两位移](results/R938-redistributing-the-elbow-spine-turn-repairs-the-measured-negative-curvature-basin-and-preserves-the-complete-thick-large-sphere-motion.md)；[实际首末与九帧全张量](notes/2026-12-05-47467308664-changing-the-spine-curvature-and-central-length-reduces-the-whole-sphere-metric-error-but-misses-both-intrinsic-targets.md)两独立误差 $.98616/.98729$ 及 $.80775/.80873$。
 - [整球曲率面积的有限球谐与一个尺度控制全族同一度量](results/R938-finite-spherical-harmonics-of-the-signed-gauss-area-and-one-area-scale-control-a-single-metric-on-a-whole-moving-sphere.md)；[两极全域调和图的首九帧](notes/2026-12-05-47464918154-global-harmonic-charts-on-nine-elbow-spheres-and-their-first-true-conformal-world-deformations.md)。
 
