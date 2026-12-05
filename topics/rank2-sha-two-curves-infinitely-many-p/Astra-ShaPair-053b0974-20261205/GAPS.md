@@ -234,3 +234,8 @@ R30补篇以Miller/ζ addition精确给c=β²Y(P₁) modπ，原Teich carry对�
 ## R33：两次反演、四位权与原角投影
 
 y=tC^(−1/m)=z exp(−pS/m)，二次Lagrange后的系数因子为(−4)^−in/(im+k)。取τ^m=p，有限区间τ⁻¹Z(τt)及逆composition整；S权≥0，I^(k−1)f⁰权≥(k+3)/m，故h≥4在im+k−1系数估值≥5−i，扣唯一共振仍保四位。Fay的端点f′不可丢，k=2须独立第一变量先积分再取对角。connected torsion上只在真t变量以收敛Coleman primitives求值，不能把z(T)=0代入复Taylor级数。Lucas给D₁=−Σxʲ/j、D₂=Σ−2n xʲ/(j(j+n))，n个系数全部unit；这是实际角trace阵的满秩，不是尚未证明的跨p共同minor。
+
+
+## R32 环类补篇：原相位与正谱
+
+局部lattice的两个p投影均p^−m Zp，homothety全处unit⇒μ₄⇒s~±s。g的old translate sum零支付E₁*表达的constant。CRT b=f₀v(sh₊,h₋)−La给θ(a)=−θ(b)、χ(H_m)与四单位associate，故−4L/Ω_d无遗失；非平凡angular字符在两p位同导子。原F在字符最小层j计算；τχτχ⁻=p^j，不能把它当单位或省掉。Lapid–Rallis只用于cuspidal、trivial central character的真实Hecke谱，不作原矩NV假设。

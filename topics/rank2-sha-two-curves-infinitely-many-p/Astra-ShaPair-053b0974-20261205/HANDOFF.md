@@ -50,13 +50,15 @@
 
 - [R33](results/R33-complete-sigma-convolution-and-both-angular-determinants.md)：原两负矩全三槽经σ坐标给最多三次的完整Eisenstein卷积，积分Fay边界及逆权全保留。两个固定四斜率primitive族在原first shell分别给M(−k)乘满秩n阶角阵；特征零Taylor阵仍是原导数Hankel，未自动付同一个global minor的水平成本。
 
+- R32[环类谱补篇](results/R32-supplement-ring-class-spectrum-of-the-original-cyclic-sums.md)：全部unit slopes给真O_(p^m)环类packet；完整CRT/E₁*变换精确给−4p^m L(1,barψ barχ_ac)/Ω_d及原H_m相位。真product push还含r^m与Gauss，已刊Lapid–Rallis给central谱非负，未推出原二次矩非零。
+
 本轮已核JLK已刊定理的v2完整Ω版本、Lim–Sharifi非flat derived change及原#53 R17全部raw标记比较；不以未刊加强作前件。正在研究固定超几何系数的完整原数字、étale层真实一/二次moment、全辅助first moment浅度与非flat多点权成本。主目标仍未证，持续研究。
 
 ## 实际同步与规则
 
 两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: 8ca7c1b9c63f777311312fd1bbf7718ebeece798
+- public_read_commit: e01a7a058920e37239f8393190b3769e9436a394
 - private_read_commit: 969c5c79b2a347444a15828fc1c998a3b5c6958f
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2

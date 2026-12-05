@@ -101,3 +101,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - [R33](results/R33-complete-sigma-convolution-and-both-angular-determinants.md)：完整三槽变成S(z)=log(ρz/σ(ρz))的最多三次加法卷积，保所有in、共振、逆权及p⁴精度。固定带标记Fay式给真正双斜率有理核及原积分边界；两个四斜率primitive族精确读M(−k)Δ_k。全角矩阵Δ_k/p模π均满秩n，det理想准确含原moment的n次方；两族固定Taylor系数仍为原导数Hankel的阶乘重标，未证明跨p非消失。
+
+
+- R32[环类谱补篇](results/R32-supplement-ring-class-spectrum-of-the-original-cyclic-sums.md)：unit slopes的循环商恰有order Z+p^m Z[i]，同构仅s~−s。全old residues的continued E₁*经完整CRT给精确中央Hecke值，保−4p^m/Ω_d、χ(H_m)、pC_s subtraction和两p处最小导子。原product measure的primitive值额外有r^m τ(χ)，v_p τ=m/2；已刊Lapid–Rallis适用于此GL₂ induction，给central谱非负。未把phase-shifted正谱当成原quadratic非零。

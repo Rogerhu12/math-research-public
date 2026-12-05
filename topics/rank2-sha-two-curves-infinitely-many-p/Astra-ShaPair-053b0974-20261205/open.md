@@ -205,3 +205,8 @@ R30补篇已把两个固定RR修正化为成对简单有理式，并给整第一
 ## R33：完整卷积与原角行列式之后
 
 原M(−1)、M(−2)的三个槽和全部卷积已经合并并保持四位；同一first shell有精确满秩角矩阵乘各自原moment。尚须将这些真正native因子接入同一个特征零对象并支付它的实际全部极点、分母及高度，才可据产品公式排除无穷p深消失。首层重新选择的n×n trace矩阵不能直接等同固定Taylor Hankel阵，所有partial sums/其他Teich角也不能单独继承原总和深度。当前另研究含全角的同一窗口fixed rational determinant。
+
+
+## R32 环类谱后的原系数
+
+原product push的所有primitive Mellin值已精确接到同一旧曲线的ring-class central values；Gauss因子估值m/2，frame相位逐层兼容。中央谱非负不直接控制其带Gauss的二次log矩。下一步在保留完整原系数下做autocorrelation的有理下降及整数正化，并用已刊同p μ定理逐项核period/Euler的真实unit比较。不能把fixed-p高层字符NV当成跨p底层二次系数NV。

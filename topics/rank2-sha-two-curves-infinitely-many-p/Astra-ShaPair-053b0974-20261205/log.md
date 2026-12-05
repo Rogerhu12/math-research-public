@@ -297,3 +297,10 @@ R30无frame补篇已推19a4dfeab90669647b4d403a8564194a5186beda，#85 7432282634
 root完整核lit草稿f12f48084b5c991c3ca4136e1f451b5542ed702d；global独立全审通过。特别逐项核两次反演、S的σ归一、τ^m=p有限composition权、h≥4误差及唯一共振、全Fay积分端点、两种primitive的真正torsion取值、Lucas满角矩阵和两个Taylor阶乘。主目标仍未证。
 
 R32已推5ca695110a558b7567a3eea412a00a374de25699，#85 7432424894、#84 7432425047、#86 7432425196。05:24及本轮05:32 exec连接仍502，真实双库pull待恢复；本次以最新HEAD检查公根与题面blob均未变。继续核已刊Finis同p μ不变量原文及Lapid–Rallis；BHKO2408.13932当前只核到预印本，不把其未完整内证部分作黑箱。
+
+
+## 2026-12-05 05:38 UTC：R32 原环类中央谱
+
+root完整核original的0b99702881c91f0d90fdcaf27949bb9698d191b0，global独立核全CRT、−4L/Ω_d符号、primitive导子、H_m兼容与Gauss值，均通过。Lapid–Rallis已刊Annals157(2003)891–917 Th1及GL₂条件核原文。单独的BHKO段未作为证明输入纳入；Hsieh已刊JRAM688(2014)67–100 ThA/6.5和作者2021修订已定位，原measure与其Prop4.9的local epsilon比较另核。
+
+R33已推bcc80bbb2879be36acfd58cecdf98cada83ad647，#85 7432745789、#84 7432745956、#86 7432746117。此前CAS因main并发前移返回未知GraphQL，重新读新HEAD及本会H后从新base重建六文件，非force成功；未称API为实际pull。
