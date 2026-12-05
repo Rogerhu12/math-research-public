@@ -1,0 +1,20 @@
+{
+  "name": "H060-half0-actual-exterior-peak-and-36-source-midpoints",
+  "script": "amplitude_H060_fixed_half0_measured_exterior_peak_and_phase_midpoints_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H060_fixed_half0_measured_exterior_peak_and_phase_midpoints_4f20805d.json",
+    "--plan-sha",
+    "cfab2acd7b804c605637618a76cd3fb9da055ab6b148136278b63265583d1188",
+    "--minutes",
+    "268",
+    "--max-steps",
+    "80"
+  ]
+}
