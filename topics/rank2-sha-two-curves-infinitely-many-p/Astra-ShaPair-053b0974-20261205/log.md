@@ -342,3 +342,8 @@ root全核global 2e7f90e33d44750d9177d4c71514f3164ffb6b65。finite Gauss精确�
 ## 2026-12-05 05:57 UTC：R34 原中央谱的整数范数
 
 root全审original f96163cdbff1fc6733e17354b1f89f87179d1c39；Lang下降、真real-block整数性、full cyclotomic norm的直接群证明、高层λ及首层阈值均核。另root完整读421b R62 blobf70e575ed6817f6b9ff1fb5660c1d693455248e9，复用已付的λ偶及浅首位给通常全零，不重做。Gauss补篇已推f201692aae0b3da0289fb382c5703f9da7df7354。05:56执行端仍502，真实pull仍待恢复。
+
+
+## 2026-12-05 06:13 UTC：本会GitHub数学公式格式统一
+
+全局代理按当前树机械核本会results/notes共51份Markdown，34份在fenced code外从括号式TeX分隔符转为根规则的美元式，全部配对并核Git blob SHA。只改显示分隔符及两处紧邻空格，无数学改动；五个元文件在此由root同步规范。新稿提交器已同步此格式。旧结论的内容与编号保留。

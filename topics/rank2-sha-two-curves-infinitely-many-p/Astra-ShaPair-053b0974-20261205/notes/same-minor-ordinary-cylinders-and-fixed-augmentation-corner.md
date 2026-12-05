@@ -15,24 +15,24 @@ The raw measure $\nu$ sums the weighted pushforwards by
 $(v,x)\mapsto(\bar\pi^jv,\pi^{-j}x)$ with weight $c^j$ and subtraction at first coordinate zero. If $a\ne0\bmod p^r$, only $j=v_p(a)$ contributes. The unit class is
 $b=a/\bar\pi^j\bmod p^{r-j}$ and
 $[b]Q_{r-j}=[a]Q_r$, since $[\pi]$ acts on the étale line by the conjugate scalar $\bar\pi$. The second pushforward acts on the formal coordinate by $[\pi^{-j}]$. Thus the entire cylinder transform is exactly
-\[
+$$
  c^r f([a]Q_r+[\pi^{-r}]\iota(T)).                 \tag{1}
-\]
+$$
 
 Let $N=p^r$, $n=(N-1)/4$. The functions
-\[
+$$
  P_i(z)=\tfrac14\sum_{\eta\in\mu_4}\binom{\eta z}{4i},
  \qquad 0\le i\le n,
-\]
+$$
 form a basis modulo $p$ of all functions on $(\mathbb Z/N)/\mu_4$.
 The unsymmetrized binomial functions of indices $<N$ are periodic modulo $N$ after reduction, and their evaluation matrix on $0,\ldots,N-1$ is lower unitriangular. Substitution $z\mapsto\eta z$ preserves the binomial degree filtration, with integral coefficients by integer-valuedness and diagonal $\eta^k$ in degree $k$. Averaging retains exactly the pivots $4i$. The positive $i$ span the functions vanishing at zero.
 
 #53 R1 applies this binomial change on the full prefix through the last original pivot and removes the factorials on those actual indices. On the initial column window $0\le j\le n$, (1) identifies the resulting pairing, up to invertible basis changes, with the node-by-jet array of the fixed rational function
-\[
+$$
  {\cal R}_d(A,B)=\tfrac1{16}\sum_{\eta,\zeta\in\mu_4}
        f([\eta]W+[\zeta]Z),\qquad
  A=x(W)^2,\quad B=x(Z)^{-2}.
-\]
+$$
 The new rows are the nonzero orbit indicators. Each row transform is
 $4c^r{\cal R}_d$ at its node $W$, with $Z=[\pi^{-r}]\iota(T)$.
 The coefficients $[T^{4j}]$ of the averaged series change unit triangularly to $[B^j]$, since $B$ starts with a unit times $T^4$.
@@ -42,21 +42,21 @@ The original pivot set can include indices $>n$. If their number is $u$, total d
 ## The positive-corank corner does not replicate at higher layers
 
 Suppose the usual primary group has positive corank $\delta_d$. Its evenness and the integral augmentation argument in #14 R68 supplement (6) give at least $I^4$ on the distinguished two-variable branch. Put
-\[
+$$
  e_i(v)=1_{\mathbb Z_p^\times}(v)\binom{\ell(v)}i,
  \qquad \ell(v)=\log\langle v\rangle/\log(1+p)
-\]
+$$
 on units. Their pairings give the coefficients on this full tame, doubly primitive branch. Replacing the first $\ell$ by $-\ell$ for the opposite action changes the binomials unit triangularly by degree and preserves the whole corner. The change from $I^2$ to $I^4$ forces seven additional pairings of total degree two or three to vanish. This uses the **positive-corank assumption**; the individual CLS inequality $v_p(c_p)\ge4$ alone does not imply that containment.
 
 For $p\ge5$, all $e_i\bmod p$, $i\le3$, factor through $p^2$. These rows in the original pairing satisfy an equality of entire residual formal series. Write
 $f^0=\tfrac14\sum_{\eta\in\mu_4}f\circ[\eta]$. For $r\ge2$ and $Z=\iota(T)$,
-\[
+$$
  c^r\sum_{a\in(\mathbb Z/p^r)^\times}e_i(a)
    f^0([a]Q_r+[\pi^{-r}]Z)
  =
  c^2\sum_{b\in(\mathbb Z/p^2)^\times}e_i(b)
    f^0([b]Q_2+[\pi^{-2}]Z)\pmod p .               \tag{2}
-\]
+$$
 Averaging the second coordinate reindexes the full unit sum by each fourth root. On a fixed fiber $a\equiv b\bmod p^2$ the weight is constant, and the true $[\pi]$-norm applies $r-2$ times. Its coefficient is
 $c^r(\epsilon\pi)^{r-2}=c^2$, proving (2). The low-degree tests $e_j$ on the second coordinate also factor through $p^2$.
 

@@ -64,55 +64,55 @@ $\ell\le(\log q)^2$ 的剩余类不在 $H$。取 $q=p$ 为充分大素数，因 
 
 记 $\sigma_b$ 为原节点的 $b$ 乘法置换，$o_b$ 为其在 $G_p$ 中的阶，
 $a_b=\omega(b)/b\equiv1\pmod\pi$。R14 的原方程是
-\[
+$$
  (1-a_b\sigma_b)L=Z_b+(1-a_b)\kappa/\pi ,
-\]
+$$
 其中 $\kappa$ 是**所有节点共同的**常数。定义
-\[
+$$
  e_b={1\over o_b}\sum_{j=0}^{o_b-1}\sigma_b^j,\qquad
  S_o(a)=\sum_{j=0}^{o-1}a^j,\qquad
  Q_o(a,\sigma)=\sum_{j=1}^{o-1}(1+\cdots+a^{j-1})\sigma^j .
-\]
+$$
 因为 $o_b\mid n$，$o_b$ 是 $\pi$ 单位；又
 $S_{o_b}(a_b)\equiv o_b\pmod\pi$，亦为单位。R34 的整恒等式给
-\[
+$$
  I_b=-Q_{o_b}(a_b,\sigma_b)/S_{o_b}(a_b),\qquad
  (1-e_b)L=I_b(1-e_b)Z_b.                         \tag{1}
-\]
+$$
 这对 $a_b=1$ 也成立：多项式证明先消去因子 $a-1$，不在取值后除它。式(1)不除 $1-a_b^{o_b}$，故不需要非 Wieferich 条件，也不损失一位精度。
 
 取上一节得到的生成元 $b_1,\dots,b_t$。有限阿贝尔群中的平均投影可交换，其乘积为共同不变子空间的投影，亦即
 $\prod_j e_{b_j}=e_{G_p}=n^{-1}\sum_{g\in G_p}g$。望远镜展开得
-\[
+$$
  L-e_{G_p}L=
  \sum_{j=1}^{t}
  \left(\prod_{i<j}e_{b_i}\right)
  I_{b_j}(1-e_{b_j})Z_{b_j}.                       \tag{2}
-\]
+$$
 所有系数均 $\pi$ 整；等式可直接模任意 $\pi^r$。这只减去一个全局均值，并未分别把不同轨道的常数设成零。R11–R14 的原母判据允许这一共同平移，计算时保留同一组原 $J_r$，并在替换 $L$ 后重新计算整个二次、三次混合多项式，不能分别改动各项。因此(2)重建的仍是两条原曲线的完整读数，而非修改局部条件的对象。
 
 ## 5. 真有理源的次数和高度预算
 
 沿用 R14，置 $t=x^2$、$w=y/x$。奇素数 $b$ 的
-\[
+$$
  G_b(t)=\prod_{T\in E[b]\setminus\{O\}/\mu_4}(t-x(T)^2),
  \quad \deg G_b=(b^2-1)/4,\qquad
  {k_b\over w}={4tG_b'\over bG_b}.
-\]
+$$
 $G_b$ 是 $\mathbb Q[t]$ 中首一多项式，R14 已证明其对数高度 $O(b^2)$；
 $b=2$ 的源为 $(3t-1)/(2(t-1))$。包含 $Z_b$ 的另一因子是原共同框架 $w/\tau$ 和标量 $1/b$，不能据此删去框架；标量分母以 $2\prod b^2$ 整化即足，增加的对数高度只有 $O(\sum\log b)$。
 
 逐 $p$ 取
-\[
+$$
  D_p(t)=(t-1)\prod_{\substack{b\ {\rm selected}\\ b>2}}G_b(t).
-\]
+$$
 选出的个数 $O(\log p)$ 且每个 $b^2=O((\log p)^4)$，故
 $\deg D_p,h(D_p)=O((\log p)^5)$。乘上 $D_p$ 后每个源行分子的高度也满足同一界；乘积高度的二项式成本以总次数吸收，导数成本 $O(\log b)$ 亦被吸收。
 
 对窗口，令 $B=(\log(2X))^2$，先于 $p$ 固定
-\[
+$$
  D_X(t)=(t-1)\prod_{\substack{b\le B\\b\ {\rm odd\ prime}}}G_b(t).
-\]
+$$
 不用任何素数分布估计，$\sum_{b\le B}b^2\le\sum_{j\le B}j^2=O(B^3)$ 已给
 $\deg D_X,h(D_X)=O((\log X)^6)$，以及全部已整化分子的同一高度界。
 在原非零 $\bar\pi$-torsion 节点这些分母是单位：$b<p$，tame $b$-torsion 与非零 $\bar\pi$-torsion 不相交；$t=1$ 为旧二挠坐标，也不相交。原 Hensel 框架的导数为单位，故在模 $\pi^r$ 的读取中不另损精度。

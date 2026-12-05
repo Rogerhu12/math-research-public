@@ -129,7 +129,7 @@ nonsplit torus的kernel只留odd角特征，固定73-unit常数在全原和中�
 
 ### R22 双极槽之后
 
-补篇 (15)–(18) 已给原 \(M(-2)\) 与双槽投影的确切等式、Gauss/Jacobi 赋值和 CLS bad / 通常无限两种不同阈值。此负矩的复/局部非零及跨研究素数浅赋值仍未证明。模 \(p^4\) 的正负换基矩阵为 \(\bigl(\begin{smallmatrix}3&-1/2\\16&-3\end{smallmatrix}\bigr)\)，自逆；不能用多个同 product-character 的 Jacobi 副本声称新增独立 minor。固定截面非D-finite只排该 germ 的某类表示，不能替代原完整对角系数的非消失。
+补篇 (15)–(18) 已给原 $M(-2)$ 与双槽投影的确切等式、Gauss/Jacobi 赋值和 CLS bad / 通常无限两种不同阈值。此负矩的复/局部非零及跨研究素数浅赋值仍未证明。模 $p^4$ 的正负换基矩阵为 $\bigl(\begin{smallmatrix}3&-1/2\\16&-3\end{smallmatrix}\bigr)$，自逆；不能用多个同 product-character 的 Jacobi 副本声称新增独立 minor。固定截面非D-finite只排该 germ 的某类表示，不能替代原完整对角系数的非消失。
 
 
 ### R23同包首位的完整比较之后
