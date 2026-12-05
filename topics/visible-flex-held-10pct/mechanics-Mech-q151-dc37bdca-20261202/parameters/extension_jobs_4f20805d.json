@@ -1,9 +1,9 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "228: receive159 actual chronological grip load controls and published fold/load PNG metadata; resume the true H060 soft/synchronous75-degree and H080 fixed/free55-degree histories; recover49 already accepted other controls,625 original amplitude fields and ten missing original terminal gradients; recover both actual fine phase histories and the other100 H060 fields; preserve884 completed H060 half-field source blocks and the measured full-curve reference setup; verify actual R43/R44 pulls and retain whole historical logs.",
+  "purpose": "228a: correct the two case-directory labels rejected before all eight jobs in run47583914554; keep every numerical script, argv, registered source, source hash, and acceptance criterion from commit e97fb08dfdf07bb8270d528da8138f9e9b501297.",
   "jobs": [
     {
-      "name": "contact-H060-soft-sync-actual-75-accepted-through-next-G5-control-to-first-return",
+      "name": "contact-H060-soft-sync-from-75-to-first-return",
       "script": "contact_H060_soft_sync_H080_fixed_free_archive_early_G5_4f20805d.py",
       "args": [
         "--registration",
@@ -31,7 +31,7 @@
       ]
     },
     {
-      "name": "contact-H080-fixed-free-actual-55-accepted-through-next-G5-control-to-first-return",
+      "name": "contact-H080-fixed-free-from-55-to-first-return",
       "script": "contact_H080_fixed_free_from_measured_G5_candidate_second_search_block_4f20805d.py",
       "args": [
         "--registration",

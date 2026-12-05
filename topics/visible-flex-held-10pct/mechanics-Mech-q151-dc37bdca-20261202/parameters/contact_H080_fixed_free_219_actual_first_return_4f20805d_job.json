@@ -1,5 +1,5 @@
 {
-  "name": "contact-H080-fixed-free-actual-55-accepted-through-next-G5-control-to-first-return",
+  "name": "contact-H080-fixed-free-from-55-to-first-return",
   "script": "contact_H080_fixed_free_from_measured_G5_candidate_second_search_block_4f20805d.py",
   "args": [
     "--registration",
