@@ -1,0 +1,106 @@
+{
+  "enabled": true,
+  "budget_bytes": 14680064000,
+  "free_reserve_bytes": 2147483648,
+  "signature": {
+    "registration": "2e993dafaecedbd34ad897a8f3bef507589f1945a02b250a1360bf8b4dc95c5c",
+    "operator": "66cafe02ac9b67df892ded296ed80c525c4410f90ab7baee3c31895aef7046cb"
+  },
+  "rule": {
+    "kind": "source",
+    "order": 5,
+    "nt": 2048,
+    "source_aligned": true,
+    "original_shoulder_knots": 856,
+    "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+    "cap_panels": 32,
+    "axes": {
+      "shoulder": {
+        "panels": 855,
+        "nodes": 4275,
+        "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+        "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997",
+        "q_first": 0.00014981595351801376,
+        "q_last": 1.9161915587412588
+      },
+      "cap": {
+        "panels": 32,
+        "nodes": 160,
+        "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+        "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+        "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8",
+        "q_first": 0.00043245227262647077,
+        "q_last": 0.29456754772737354
+      }
+    },
+    "u_sha256": "51ed80a69691356f8f37a7503d70165d592d26116756aa42dc6465127a9e4407",
+    "angular_weights_sha256": "f61e28d73225f55318c03c1363d9fddf1ff12e8874b9ed12162468e3c5aa22fd",
+    "radial_node_and_weight_hashes": {
+      "shoulder": [
+        "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+        "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997"
+      ],
+      "cap": [
+        "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+        "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8"
+      ]
+    }
+  },
+  "hits": 1495,
+  "fallbacks": 0,
+  "misses": 3781,
+  "stored": 748,
+  "source_bytes": 25968411072,
+  "compressed_bytes": 14676552441,
+  "bytes_read": 29338478108,
+  "first_tiles_checked": [
+    {
+      "chart": "shoulder",
+      "side": 1,
+      "index": 0,
+      "raw_arrays": {
+        "y0": {
+          "dtype": "<f8",
+          "shape": [
+            6,
+            4,
+            2048,
+            3
+          ],
+          "sha256": "4882fcf0e7830ec6090b78ef2ff6a55a8aa1578333c45739d5d351add340b3ea"
+        },
+        "B": {
+          "dtype": "<f8",
+          "shape": [
+            3,
+            4,
+            33,
+            24
+          ],
+          "sha256": "ebd079a362354434ff7821ddefe0ad595adc4fad3daa5b408ecf3b89e4cdb38d"
+        },
+        "H": {
+          "dtype": "<f8",
+          "shape": [
+            3,
+            2048,
+            33
+          ],
+          "sha256": "d7fc6f7cf80245e911cf779258279ac3cd9404e289c8d9c66c30d139637c70f8"
+        },
+        "extra": {
+          "dtype": "<f8",
+          "shape": [
+            27,
+            6,
+            4,
+            2048,
+            3
+          ],
+          "sha256": "57f3be02426fec58acd268673af43af225bd00baac7ebacc9435e47dab0bc3fa"
+        }
+      }
+    }
+  ]
+}
