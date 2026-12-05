@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [Three section centers bound the distance to every vertical reflection](results/R939-three-noncollinear-centers-of-horizontal-sections-quantitatively-separate-a-regular-rolling-sphere-from-every-vertical-reflection.md) The bound transfers to the outer rolling surface when its full one-sided center tube is known.
+
 - [Registered outer two-jets in flow coordinates](results/R939-the-real-outer-surface-has-two-registered-spatial-derivatives-in-flow-coordinates-even-where-its-height-folds.md) Two genuine angular traces and a same-angle ordering preserve both complete hard collars through a fold of outer physical height.
 
 - [Wide polar receivers have uniform reach greater than .58855](results/R939-the-wide-true-spindle-disks-have-complete-moving-receivers-of-reach-greater-than-point-five-eight-eight-five-with-an-exact-round-terminal-sphere.md) The original material disks and open collars are retained, and the terminal receiver is the entire radius-1.10 sphere. The three initial pole heights have independent whole-receiver size bounds.
