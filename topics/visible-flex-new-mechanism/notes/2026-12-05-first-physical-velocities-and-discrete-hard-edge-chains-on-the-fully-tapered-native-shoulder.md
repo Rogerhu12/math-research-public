@@ -61,3 +61,31 @@ Three different direction proposals at four actual cap times, each at 256 angula
 At time $1/4$ with negative added transverse component, the full second layout gave a maximum radial relative Gram error $.00039349$, full spectrum $[.09382,2.1367]$ and curvature $[-104.8,92.87]$. At terminal time the zero-bulge branch gave radial error $.00086942$ and full spectrum $[.00160,2.6464]$. The numerical three-vector length moments are solved, but the other two metric components and the physical bend remain too large. The interpolated speed agreed with its source at its own held sites to $9.3\times10^{-13}$; the other actual layout is checked separately in the receipt.
 
 Run 47573200639/J145840528648 took 33.346 scientific seconds. Artifact 15955052109 contains twelve complete meridian polynomials and 24 physical two-jets (103,826,022 bytes, SHA-256 `4a6e577e4fb612cc427f87f2b0d837f96a7b673d1440b0c2eb43ca049d5d9845`). [Finite three-component closures and actual coordinates](../scripts/r939_close_the_full_cartesian_meridians_at_both_real_tapered_rims_by_one_convex_tangent_translation_and_recover_all_six_material_derivatives.py)
+
+## Positive longitudinal speed and the independent physical metric
+
+Run 47573894632, job 145842721721, constructed four transverse choices at each of the same four actual cap poses. All sixteen use the complete stored tapered shoulder and the spinning disk on their original material circles. For each angular label, the physical curve is $A+\xi D+U(\xi)$, with $U\perp e$. Its component along $e$ has the constant positive derivative $e\cdot D$. The two true end velocities and accelerations determine the end values and first derivatives of the transverse velocity by the chain rule. The constant part of that velocity closes the two ends. A zero-integral oscillatory transverse velocity gives a scalar parameter that closes total arclength. Inverting cumulative arclength defines the radial material coordinate. The terminal frame had minimum observed axial cosine 0.79160 over the chord direction and the two unit end tangents, with axial advance at least 0.50671. Positive speed on each meridian leaves embeddedness across distinct meridians to be verified.
+
+The original reconstruction combined two prior physical layouts. At equal radial coordinates their interpolated radial derivatives disagreed by up to 2.6454172 across the three retained jets. A new 41-by-109 layout augmented with donor bands, 94 radial stations total, evaluated the repaired initial position and all material derivatives directly. Comparing those six true fields with interpolation gave component maxima 0.0001028, 0.0184793, 0.0051119, 9.3122463, 0.8490376, 0.3535035 in the order X, Xx, Xu, Xxx, Xxu, Xuu. The following are actual spectral and ordered-ball results on the new layout for the candidate selected on the previous two layouts.
+
+| Time | Relative squared stretches | Signed principal curvatures | Maximum radial coefficient error | Negative / positive ball penetration |
+| --- | --- | --- | --- | --- |
+| 0.25 | 0.6464095 to 5.0378633 | -16.9619195 to 4.6202513 | 5.5785e-3 | 0.2198147 / 0.0056966 |
+| 0.5 | 0.5546609 to 4.3693552 | -23.5599573 to 6.8703350 | 5.5780e-3 | 0.2928829 / 0.0386845 |
+| 0.75 | 0.5349921 to 3.6106352 | -40.9680500 to 7.4116087 | 5.5807e-3 | 0.2942289 / 0.0451295 |
+| 1 | 0.4826149 to 2.6860963 | -58.7190293 to 11.7013358 | 5.5770e-3 | 0.2951072 / 0.1490417 |
+
+The lengths and inverse-length solves closed on the working quadrature to approximately 1e-14. The separate physical reference evaluation puts the radial coefficient error around 0.00558. The measured transverse stretch, principal curvatures and explicit ball contacts violate the target on each selected bridge. This experiment does not constrain other transverse functions. It supplies an independent initial field for subsequent spatial and material solves. The independent initial member was `new-independent-initial-physical-field.npz`, 1367383 bytes, SHA-256 `bdcf0b823e9d77a9d0a6ee33b07314900710a0b64840271b24f6e1457f83f876`. The full archive was 15955048707, 87100498 bytes, SHA-256 `7adbf36c7c34519468d6eb80eb8f2f2aa165b222932c7a7b5a2d7660331ea25b`. [Complete physical graph calculation](../scripts/r939_preserve_positive_speed_on_every_full_tapered_meridian_by_a_transverse_graph_with_exact_two_end_jets_and_one_scalar_physical_length_root.py)
+
+## Transport of the complete initial positions by both actual rim frames
+
+Run 47574358006, job 145844194646, constructed seven radial frame and centering choices at each of the four times. A periodic quaternion lift represented each target-to-source rim rotation. The normalized interpolation acted on every initial position in the annulus. Additional radial first and second derivatives at each edge restored its prescribed material jets. The interpolation parameters were selected on two prior layouts and the complete result was evaluated separately on the direct 94-by-109 layout. The following rows refer to that third physical layout.
+
+| Time | Relative squared stretches | Signed principal curvatures | Negative / positive ball penetration |
+| --- | --- | --- | --- |
+| 0.25 | 0.423663 to 1.426224 | -6.866283 to 7.163522 | 0.040197 / 0.022269 |
+| 0.5 | 0.312321 to 1.357540 | -16.018829 to 10.819707 | 0.127179 / 0.051351 |
+| 0.75 | 0.206617 to 1.366362 | -21.016639 to 12.689276 | 0.181048 / 0.063816 |
+| 1 | 0.106592 to 1.614415 | -22.648679 to 13.201718 | 0.260486 / 0.137668 |
+
+The earliest of the four states already exceeds the curvature ceiling on the independent layout and contains explicit contacts inside both ordered rolling balls. At terminal time the minimum squared stretch is 0.106592. All twelve selected spatial fields, including their two derivatives in each material coordinate, are in artifact 15955871509 (17648084 bytes, SHA-256 `60c7b5412038698eca8d2ac2ce516da6079b346698eb000fe6736fc834bf2a02`). They supply the boundary-value solver with actual interior geometries and contact locations. The 28-case calculation took 14.253 seconds. [Two-rim frame transport and exact boundary correction](../scripts/r939_transport_the_entire_true_spindle_by_a_nonzero_quaternion_blend_of_both_actual_rim_frames_and_correct_its_cartesian_boundary_jets.py)
