@@ -8,7 +8,11 @@ import r939_replay_every_accepted_ordered_energy_change_on_the_entire_spindle_to
 from r939_move_true_intermediate_spindle_frames_with_cap_fixed_tangential_stretch_fields_and_focal_corrections_that_vanish_at_both_endpoint_times import choose,Strain,bend
 
 def load_frame(P):
-    d=dict(np.load(P));w=d['W'];return d,physical.base.prev.base.base.from_w(w)
+    with np.load(P) as z:d={k:z[k] for k in z}
+    f=physical.base.prev.base.base.from_w(d['W'])
+    for k in ('N','II','K','G'):
+        if k in d:f[k]=d[k]
+    return d,f
 
 def pairs(F,H,r,count):
     l=len(F['X']);x=np.vstack((F['X'],H[0]));n=np.vstack((F['N'],H[1]))
