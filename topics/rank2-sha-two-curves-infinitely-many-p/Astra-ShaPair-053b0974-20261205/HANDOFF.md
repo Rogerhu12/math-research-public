@@ -8,7 +8,7 @@
 
 ## 首件工作：文献现状（2026-12-05 台北）
 
-先接读旧会已核版本，再做增量；完整版本、定理和限制在[文献记录](notes/literature-status-20261205.md)。
+先接读旧会已核版本，再做增量；完整版本、定理和限制在[文献记录](notes/literature-status-20261205.md)，另有[原根与Weil增量](notes/literature-increment-primitive-roots-and-weil-20261205.md)。
 
 - 已核 CLS I/II、Stein–Wuthrich、Banwait2609.08431v1、Chang–Xiao2611.38422v1、Kim2609.15328v2、Castella 作者稿；有限表、逐素判据及带非零前件的逆定理不补本题。Kim non-CM 条件不覆盖原曲线，Banwait Lean ClassicalInputs 无本题实例。
 - 增核2612.04472v1、2612.05177v1、Kriz–Nordentoft、Lee–Sun、Fuchs等Prop3.8；查 arXiv、已刊原文、Hexagon、Zenodo、作者GitHub、openai/math、指定RH Lean 同源树与公理。所查范围未取到本题全证；R17只用实际普通 Dirichlet GRH。
@@ -45,6 +45,8 @@
 
 - [R44 exact zero深resultant](results/R44-supplement-exact-zero-discs-and-deep-original-resultants.md)：两原共用周期给 $F_{d,h,r}(U+pY)\in p^rW[Y]$，binary resultant估值≥$(r-2)^2+4(r-2)$；正矩阵容许resultant本身零。只留实际研究行后成本O(r²N²)、保证收益O(r²N)，未补净差。
 
+- [R47有界正模板](results/R47-two-original-tests-on-one-bounded-positive-template.md)：真实两phase在Fp⁶上的trace方程以Weil界和满rank Hensel同时解任意兼容目标；q7/q8固定正有理模型保两原读数任意精度。tagged真实整行的收益 $8\log\Pi$ 恰由CRT分母 $8\log\Pi+O(1)$ 支付；未提供NV。
+
 ## 当前路线与未付处
 
 首目标优先排除“所有充分大split p两原 $M'_d(0)$ 精确为0”；这是全素首目标失败的必要后果，比固定p⁴坏条件强。正在把整个 $M/T^2$ 的跨权Kummer关系放到真正平移列与全窗外幂中。unshifted单P行的明确额外divisor累计只O(HlogH)；H<p−1矩形不能从该p取得principal新增信息。
@@ -55,7 +57,7 @@
 
 09:34–09:38 UTC终端恢复，旧cwd已消失；在同路径重新depth1/tree:0部分克隆两库并真实pull main成功。公根/题面/私根blob均未变。此前03:48后终端502期间的API CAS不记作pull；已回到终端git推送。09:54 UTC环境再次reconnecting，终端收尾报告network approval取消；远端核R46精确子式已推、全窗补篇未推，按根8/17改fresh-head CAS保存。恢复后不重推旧R7或未完成的11f18dcc补篇提交。
 
-- public_read_commit: a789d62029d16a03c917c829fc5ca939fa53bf99
+- public_read_commit: 7ea811afe72fc904ce5646862b18670d2c9f9266
 - private_read_commit: adebe8e6f961be9d7ab5d54895d3e350dcfaede3
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

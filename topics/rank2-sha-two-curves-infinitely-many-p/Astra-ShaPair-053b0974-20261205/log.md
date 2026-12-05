@@ -569,3 +569,5 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 - 2026-12-05 09:54 UTC｜环境reconnecting导致终端收尾报network approval取消，API核main仍仅R46Native。全窗补篇在本地11f18dcc待推，改fresh-head CAS保存；以后恢复先核已发表版本，不重复推旧本地提交。实际pull记录仍为此前成功的两库，API不计pull。
 
 - 2026-12-05 09:56 UTC｜Astra-ShaPair-053b0974-20261205：R46共同ideal补篇API发e3b50779ca85f5e8d5cb5ba4188aca932f2fc614。完成R44 exact-zero整disc与binary深resultant；根补实际研究行的主子阵降维，把成本改进为O(r²N²)而非只粗O(r²N²log(rN))，收益O(r²N)仍不足。根已读4ecR9§4的usual等价与原R32全Fourier表，转独立二维mixed约束。
+
+- 2026-12-05 10:00 UTC｜Astra-ShaPair-053b0974-20261205：R44深resultant已推ed45c95c7d90a09243986f17fa9150fb5890ccf5。根完整读R47实际phase/trace/Hensel/positive proof，去未核现代引文，仅用经典Weil；完成q7/q8固定模板和exact CRT成本。增读Fan–Pollack已刊GRH scope，不把Dirichlet GRH扩到Kummer Dedekind。继续无tag原源结构、二维整理想与原2adic非零。
