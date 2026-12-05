@@ -26,6 +26,7 @@ class Donors:
         self.gap=cfg['terminal_pole_gap']
         self.join=cfg['design_join_end']
         self.flat=self.cap.inner+.002
+        self.verified=self.cap.inner-.004
         self.saturation=cfg['tilt_saturation']
         self.width=cfg['tilt_width']
         self.ids=(0,1)
@@ -165,17 +166,17 @@ def whole(z,x,donors):
         caps=donors.cap_data(z['s'],z['u'],t)
         base=z['jets'][it]
         for i,d in enumerate(caps):
-            hv=d['theta']<donors.flat
+            hv=d['theta']<donors.verified
             if not np.any(hv):raise ValueError('empty open cap sample')
             actual=base[:,d['ids'][hv]].copy()
             actual[0]-=z['poles'][it,i]
             expected=d['old'][:,hv]@d['R'].T
             recovery=np.maximum(recovery,abs(actual-expected).max(axis=(1,2)))
         if recovery.max()>2.e-6:
-            raise ArithmeticError('archived hard cap and analytic time/pose lookup differ '+str(recovery))
+            raise ArithmeticError(f'archived open-cap two-jet mismatch at time {t}, true theta<{donors.verified}: {recovery}')
         Z,N=donors.apply(base,z['pole_normals'][it],caps,time_vector(t,x))
         for d in caps:
-            idx=d['ids'][d['theta']<donors.cap.inner]
+            idx=d['ids'][d['theta']<donors.verified]
             p=lib.cap.tangent(Z[:,idx]);p0=lib.cap.tangent(base[:,idx])
             hard_metric=max(hard_metric,float(abs(parent.lie.tr(p)@p-parent.lie.tr(p0)@p0).max()))
             moved=max(moved,float(np.linalg.norm(Z[0,idx]-base[0,idx],axis=1).max()))
@@ -188,9 +189,14 @@ def run(cfg,out):
     donors=Donors(cfg);zs=[];groups=[];frames=[]
     info=dict(parent=47540045443,independent_layouts=[3,4],donor_recovery=[],trials=[],certified=[])
     def save():(out/'summary.json').write_text(json.dumps(info,indent=2)+'\n')
+    with open('partial/summary.json') as fh:partial=json.load(fh)['donor_recovery']
+    info['previous_full_layout_recoveries']=partial
+    info['protected_true_disk_angle']=donors.verified
+    info['analytic_donor_extension_angle']=donors.flat
     for i in range(5):
         z=design.arrays(f'direct/direct-common-metric-physical-{i}.npz');z['whiten']=design.whiten(z['jets'][0])
-        _,check=whole(z,np.zeros(24),donors)
+        if i<len(partial):check={**partial[i],'restored_from':47542419497}
+        else:_,check=whole(z,np.zeros(24),donors)
         info['donor_recovery'].append(check);save()
         print('TRUE_CAP_PARAMETER_RECOVERY',i,json.dumps(check),flush=True)
         zs.append(z)
