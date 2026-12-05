@@ -660,3 +660,7 @@ $rational\ \pm1$ 不另生有限位分母，允许细进程非零证明仍有效
 ### R84 dyadic 非零的准确对象
 
 非零量是固定实际B_d的quadratic导数，值为原unit乘非零log_p2；它在principal一侧仍为2M'_d。31/48余轨的非挠性由同一原多项式在split primes的不可约与不同因子度完整证明，并有独立BigInt证书。任何依仅挠点Robert支撑的后续公式必须先处理这些实际极点。
+
+### R85 signed 全层信息不是新的平方norm
+
+四Gaussian指数Bézout固定相位和field；bad finite places用U零divisor闭包及O-section算vertical常数，不假定old碰撞消失。对原Amice值只用smooth torsion求值，不把torsion的零log代入additive Taylor。π方向整性经真实Galois置换传全部π位，反轴惯性给全部unit cell单轨。固定高度与逐cell非零已经证明，未把log加总的消去排除。

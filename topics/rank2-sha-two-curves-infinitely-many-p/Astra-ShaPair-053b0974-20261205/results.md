@@ -468,3 +468,7 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ## R84 — 真 dyadic 拉回、非挠余因子与两半类对数矩
 
 [完整证明](results/R84-the-true-dyadic-jacobi-pullback-and-its-two-half-class-logarithmic-moments.md)。同一原 $P_d$ 满足显式 $P_d((1+i)z)=R_d(z)P_d(z)^2$，所有old多项式与4阶极均保留。独立整数/有限域证书证明两个实际31、48阶余轨非挠，因此 $R_d$ 不能当作仅挠点Robert因子。R81素数上，固定和 $B_d=P_d+P_d((1+i)\cdot)$ 的真quadratic导数为 $-\ell_p(2)N_d(0)/2\ne0$，允许Wieferich素数；原平方/非平方两半矩分别 $M'_d\mp\ell_p(2)N_d(0)/4$。半和仍原principal $M'_d$，已证差的非零不替代它。清极后的完整加性三重卷积准确给出所余项。
+
+## R85 — 原有号傅里叶单元的有界高度反轴整塔
+
+[完整证明](results/R85-the-original-signed-fourier-cells-as-a-bounded-height-opposite-division-tower.md)。用四个Gaussian乘法的精确范数指数gcd，原 $P_d$ 在connected $\pi^j$-division上的真Amice值降至 $K(Q)$，非任意根选择；同一固定整数C使其全局整，canonical theta乘子给全部复嵌入一致绝对值界。完整Fourier inversion再给 $B_{a,j}=C\bar\pi^j\mu_d(a+p^j\mathbf Z_p)$ 在反侧除点域全整，原有号全层Parseval、各unit单元统一高度及真实迹关系均成立。R81进程上全部unit cells每层非零。原 $M'_d=0$ 则其同一log权整分子在全部π位被 $\pi^{j-1}$ 整除；所需原加权和非零/净height矛盾仍缺。

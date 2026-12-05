@@ -210,3 +210,7 @@ literature 3471f2801004c986a6b6c449ed16edc1a7ea8c04 经global与根全文独审�
 ### 2026-12-05 17:59:55 UTC — R84 原恒等式全文独审
 
 original dfbf21cd80022a30fc075a63b560c070c589a981经根/global分别全文审核。两方独立从原A表做exact division、squarefree和全部factor degrees；根附无Sage依赖证书。完整dyadic multiplier、原tame相位、Wieferich允许范围与加性卷积余项均保留。终端offline期间用现有Git接口继续保存，不报告为native pull。
+
+### 2026-12-05 18:03:34 UTC — R85 定向Fourier全文通过
+
+original e01cc35c843a6c54bf45ff5fc21315a007616c5f 经根/global独立全文审查；根核四个奇范数指数gcd、theta度量、全部finite vertical div、opposite Galois Fourier、trace及真正log权π理想。原签号保留；逐unit非零来自R81与域的传递作用。新输入将用于后续principal总和估计，未宣称usual目标完成。

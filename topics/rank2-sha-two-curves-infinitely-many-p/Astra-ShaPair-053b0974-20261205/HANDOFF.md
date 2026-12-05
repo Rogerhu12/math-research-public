@@ -13,7 +13,7 @@
 - 已核 CLS I/II、Stein–Wuthrich、Banwait2609.08431v1、Chang–Xiao2611.38422v1、Kim2609.15328v2、Castella、2612.04472v1、2612.05177v1及已刊CM整BSD、p进高度、sigma、toric μ定理；逐项scope、版本与原文在上述文献记录。它们没有提供本两原rank2曲线所缺的principal非消失。
 - arXiv、已刊原文、Hexagon、Zenodo、作者GitHub、openai/math、指定RH Lean同源树及公理已核；原GRH仅按其实际陈述使用。Bachmann Lean f4299ce9096c29d65393aec86c31cfbd94ba0ac7三条终定理/同提交CI的axioms仅propext、Classical.choice、Quot.sound；两个分别无穷结论不带共同split子列或原Robert接口。
 
-新公题20份HANDOFF、用户指定旧三会日志/open、旧#14/#16/#17/#52/#53/#55共462评论、新#84/#86已读；母题与私库19份BSD HANDOFF、路线REPORT（blob57da5ce4）已核。母R37/4ec5 R9的MW反对称高度已付，仍不提供通常Selmer余商。同行新5c9af817 R1真Robert平移保留，native净预算未闭。
+旧三会日志/open、全部新公题HANDOFF、旧6题462评论与#84/#86已读；母题、私库19份BSD交接、路线REPORT（57da5ce4）已核。旧MW反对称高度与Robert平移保留，未提供usual余商或净预算闭合。
 
 已核Agboola2026与Burungale–Disegni2020的非零前件/变参scope，见[高度增量](notes/literature-increment-heights-and-reciprocity-20261205.md)。BCGS2026不界最小支持，Buium–Poonen2009只检实际CL关系，见[全导子与CL增量](notes/literature-increment-kolyvagin-and-canonical-lifts-20261205.md)。R188 arbitrary-pair先例已归先。
 
@@ -54,6 +54,8 @@
 
 - R84原dyadic式P_d((1+i)z)=R_d(z)P_d(z)²保完整old因子；31/48阶零轨真非挠，不能当torsion Robert divisor。两半类log矩之差=原quadratic unit×log_p2已非零，半和仍是未知M′；完整加性卷积保三变量log余项。
 
+- R85原P的connected除点值已降至K(Q)，固定C后全整且arch一致有界；原cells在反侧barπ除点域，B=C barπ^j μ(cell)全整、逐个高度O(1)，保持全层Parseval与迹。R81族所有unit cells非零；M′=0给原log加权分子的全π理想整除，未给非零和。
+
 ## 当前路线与未付处
 
 R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通常primary有限。联合目标失败使某有限S对应同一AP的两原U_q全轨道tensor都被1244杀。剩余只需每S在该AP找一个q、某原行1244T≠0；尚未证明。同p诸q共享原Γ，不能按独立试验计数。
@@ -64,7 +66,7 @@ R81首次付原quadratic tame unit跨p正密度及有限方向真实全局下界
 
 公最近真pull/rebase17:49至f7927a16，根/题面未变；私17:40核真pull至f5c4d8ed，根未变。终端现offline，证明继续由Git API保存在原子目录；API读取不称作pull，恢复后继续native同步。
 
-- public_read_commit: 9e844564c692c505f6f95823e481f909159ec8ba
+- public_read_commit: afeca0f198cbf16e52b76d72077f174594f7841b
 - private_read_commit: f5c4d8edf54727f66d8a22b2f275a794f38489fd
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
