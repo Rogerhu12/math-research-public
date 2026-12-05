@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- [Curvature of the complete two-sided splice and five outer parallel surfaces](results/R939-both-physical-center-splices-lower-the-first-two-widening-disk-curvature-peaks-but-three-later-outer-parallels-still-fold.md) The first two working layouts pass their slope bounds, but independent peaks exceed the curvature budget. The last three outer height maps fold.
+
 - [两真极盘在整时的曲率及199格实身导数严格包](results/R939-all-times-of-the-explicit-spindle-sphere-have-enclosed-meridional-Fourier-controls-and-two-uniformly-thick-hard-caps.md)。两硬帽各自 $|\kappa|<1.048071$，整时真实核心已存三种导数控制表。[十幅五分量极射线试验](notes/2026-12-05-47497398608-two-five-component-extremal-strain-programs-overfit-the-first-active-directions-on-the-corrected-spindle-sphere.md)均未接受。
 - [The true lowest contracted disk point and two folded center bridges](results/R939-the-lowest-point-of-every-contracted-widening-disk-is-on-a-material-mirror-but-the-first-two-center-bridges-fold-at-their-physical-joints.md) The whole hard disk admits a certified center cutoff. Two grids detect actual focal and both signed ball failures at the original grafts.
 
