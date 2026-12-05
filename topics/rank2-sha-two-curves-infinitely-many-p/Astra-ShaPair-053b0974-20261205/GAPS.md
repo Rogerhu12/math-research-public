@@ -251,3 +251,8 @@ Hsieh已刊ThA/6.5假ordinary、自对偶、正号、p∤D_F；两原曲全满�
 ## R34：整正化各成本均属同一个原F
 
 σF为群平移，σ(FιF)=FιF；每primitive层乘barπ^(2j)后通过real/inversion对称从K下降Q。固定old poles与非p-primary点在good模型不相遇，固定B_d清非p分母。q_j−barπ²q_(j+1)的精度h+m−j恰支付P_≤j的p^(m−j)分母，不能直接省略projector成本。primitive谱16p^j JχJχ⁻¹、native T⁴系数、其高度和barecentral最小p^j缩放均保留。Hsieh μ=0只付高层全向量unit，未把它移到第四augmentation坐标。
+
+
+## R35：共同函数与局部块的对账
+
+Gaussian A球在全窗p为unit且覆盖每个μ₄类；取B=L/A使每个partial块为对应principal compression。原Euler谱以真dbarλu_*L相位归一，identity项来自α=1，余operator norm≤ζ_Q(i)(2)−1<1，故exact jet非零。每遗漏w个native层至少增阶w(w+1)/2；9q+t≤p时全部h!为unit。全entrywise极点度是D L²(ΣNa)(Σ1/Na)，不能用一个permutation的O(M³)替代。O处z/L使L代数消去，但V(x)V(x⁻¹)在所选惰ℓ有−4m₀²(q−1)+O(m₀q²)真估值；除它后首项正是原Taylor乘积。局部点不同，尚无从其额外深度到一个global系数的正净界。

@@ -220,3 +220,8 @@ R30补篇已把两个固定RR修正化为成对简单有理式，并给整第一
 ## R34：真实整正矩阵的指定系数
 
 原autocorrelation已经有整有理PSD正化，指定T⁴在任意精度上精确检测原CW²。高层至少一项unit和每个primitive central value非零均已由原μ=0兑现。待证的是这些特定整数矩阵的T⁴在无穷研究p至少一条不恒深；一般正性不足，例如(2−γ−γ⁻¹)³正半定且T⁴=0。接下来只用同一固定旧Φ/actual central-products的额外算术，不能把raw B表当Gram。
+
+
+## R35：同一个global对象已有，净算术转移仍缺
+
+一个固定H_(A,L/A)现在同时经过全窗口所有原connected fibres；每条局部首jet完整非零并含native矩，所有partial minor已用真实Euler近identity证明。另有同一O端的完整双Schur展开。需证明局部额外深度能够迫某个同一global Schur系数超出其真实高度/分母预算；原首项中的正权Mellin已自带同一个p⁴，不能再计局部的一份。共同L和惯性外素处Vande成本已显式保留，degree上界不可当小height或下界。

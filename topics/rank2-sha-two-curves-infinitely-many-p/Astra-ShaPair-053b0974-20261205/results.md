@@ -110,3 +110,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - [R34](results/R34-positive-integral-circulants-for-the-original-quadratic-coefficient.md)：完整C=F·ιF的Galois translation取消，primitive j层乘barπ^(2j)后是有理非负谱16p^j JχJχ⁻¹。固定B_d清所有非p分母，正整数q_j按真实projector p分母插值，给整数PSD循环阵A_m，T⁴准确读B_d²barπ^(2m)((1−r)/((p−1)s_d))²CW(ν⁻)² modp^(m−1)。系数/最大谱≤O_d(p⁴)（m2）或O_d(p^(3h+1))；Hsieh比较付高层unit及裸central谱至少p^j的有理整化成本，不付T⁴非零。
+
+
+- [R35](results/R35-one-global-elliptic-determinant-through-original-fibres.md)：单一H_(A,L/A)(P)=det(D^Jf)([a_iL/a_j]P)覆盖整个p窗口。Gaussian球各μ₄类+q个外素数倍无需移动模素数分布即全覆盖；实际Euler核经合法column inversion为I+E、||E||<1，所有matching partial minors非零，exact confluent首jet含q个原M(r)，邻jet的缺层成本三角增长。真实entrywise极点界含L²；O端除显式Vande后全系数为双Schur和，首项恰原Taylor乘积。精确表明局部满角因子与O首项不是可重复收费的独立p⁴，未证跨p盈余。

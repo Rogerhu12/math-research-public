@@ -318,3 +318,10 @@ root及global完整审original a926a39aabaa2c66e522b75d48402652d5ce89bb；finite
 root全核global 1646cb661a69b428b4c6cf8e3205a888d11c80e5；original独立通过。原Galois平移、nonp整性、各primitive层real下降、projector真实p分母、T⁴提取及arch预算均付。高层unit及最小有理整化成本改用已推R32全阶补篇的Hsieh比较，不用未刊BHKO。
 
 R32整regulator已推38f157d54a19797a6679535e6db4ed14c56d3432；root亲读DD原刊p.568 Th1.4。全局代理回整体缺口/同会与私库增量及其他课题真实无限p输入，JL固定Φ的局部energy稿交original接续；不把多个原等价式数作多个已缩短缺口。
+
+
+## 2026-12-05 05:49 UTC：R35 一窗同一有理det与完整成本
+
+root全读并核lit 2001c2ede5f06ce99d5bce4979194867cb238d7a；global亦独立全审通过。真Euler gauge/partial compression、Gaussian球覆盖及q块不交、full-confluence/邻jet、共同L和所有entrywise poles、O端双Schur及惰素Vande估值逐项核。更早单permutation O(M³)口头度估计已纠正，稿中从未使用；首项原p⁴不与shell重复算。
+
+R34已推f47965d8bdd948b30e82a563fb97851da8cfcf48，CAS首轮因并发前移重建父提交后成功；与R32整桥38f157d54a19797a6679535e6db4ed14c56d3432合报#85 7432894494、#86 7432894660。持续攻原跨p供给，未扩有限数值表。
