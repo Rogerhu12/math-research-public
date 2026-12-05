@@ -1,0 +1,361 @@
+{
+  "registration": {
+    "run": "47356776583",
+    "case": "contact-H020-soft-sync-65-from-signed-complete-source",
+    "source_sha": "8a942e81a2ce86a69a89aa8c5113bceae9bda244",
+    "receipt_path": "results/runs/47356776583/extension-1-contact-H020-soft-sync-65-from-signed-complete-source/run.json",
+    "receipt_sha256": "a76431c3aa349bde81c9ea76b843ec8ee76766473ea2b24c7002afb63352c24c",
+    "producer_solver_step": "failure",
+    "producer_sha256": "2b5f83c1e6a0e92a0c834d244da9076a1f106b2b83fe49db951ea0c93b58c5cf",
+    "producer_plan_sha256": "9548493181f8a3fb72579f2c6975379e7b7f7a391870b3278b45cce81f0f8f4f",
+    "artifact_id": 15878882810,
+    "zip_bytes": 86678494,
+    "zip_sha256": "cfb6fef231c7ccfa249c62d1b0f4b5cf21becea1b4f056f1e266653873918617",
+    "pointer": "fields/h020-compliant-sync-13/current_0de86dba1d99a5d5ec8d700cc1afe832dc8e1636ed1c2d14631b1e610f8bbeb2/progress.json",
+    "members": {
+      "failure_small.json": "dc0dd0430b4d124b0580666e4fc051025e4b90600633b622c128a1f4e85d8f89",
+      "single_force_progress.json": "9f44a972fc4f4c78f86688aa4dcbf4b56796501ade1ab48f50953cf544b38d55",
+      "captured_native/capture.json": "12832b858d8d6ae79789d3f670fcf94406f3e30757113f9e16e8486d6ff5fad5",
+      "frame_identity_audit.json": "f70e613774c53225ba896835bf053034a8b0ea767e4a1a4dc21ef896eea82562",
+      "frames.json": "b4b2ddbceb494eb6f5112fdc5cd87f89d779f05623aa58b3e5cfaafdfadc2fc7",
+      "physical_frame_audit.json": "ab3ce4c81f1c451a5389f8844baa1f6a941eb32f16cc2b4049e3934d674dcffc",
+      "source_field_replay.json": "657ec14378930ceb71e076bf50dc52eb6489728deb5dfcd28158623c85e1ab74",
+      "accepted_field_replay.json": "4f37445c9ca0a21826d4e916bf332eed648a040fed2b0b548771d33d0565e7c2",
+      "fields/h020-compliant-sync-13/current_0de86dba1d99a5d5ec8d700cc1afe832dc8e1636ed1c2d14631b1e610f8bbeb2/progress.json": "dd92fe32358754a893506fc9fe23f9ae78606d1a96136ff4dcc6f8e89bf06f43",
+      "fields/h020-compliant-sync-13/current_0de86dba1d99a5d5ec8d700cc1afe832dc8e1636ed1c2d14631b1e610f8bbeb2/states/06d4d78cfe1e3c43424d061afe765756f66a67e3ef77d61e851710dc51c64c30.npz": "06d4d78cfe1e3c43424d061afe765756f66a67e3ef77d61e851710dc51c64c30",
+      "fields/h020-compliant-sync-13/current_0de86dba1d99a5d5ec8d700cc1afe832dc8e1636ed1c2d14631b1e610f8bbeb2/saved_g5_6babb0e344014c1d42e6f090d53f09305f4acb0a12534ac73b268b200e250a2f.npz": "c3aab9e100815416294ef412a26a06dd4ad707af60a10374c2cfc1606bbbbaf0"
+    },
+    "shell_gradient_sha256": "e308bfcd1004b853020268d7a9e95b6e48fb49b80def4a2c1096af85a87c453e"
+  },
+  "fixture": "h020-compliant-sync",
+  "original_stage": "G5 accepted descent",
+  "initial": {
+    "membrane_J": 0.0019463442047245839,
+    "bending_J": 0.003148633925939725,
+    "shell_J": 0.005094978130664309,
+    "min_area_ratio": 0.9976605510421199,
+    "quadrature_strain_extrema": {
+      "middle_min": -0.0020543372098953292,
+      "middle_max": 0.0027301794248953317,
+      "exterior_min": -0.002983293026764656,
+      "exterior_max": 0.003814497984691307,
+      "interior_min": -0.004385650433156198,
+      "interior_max": 0.0029395076758444647
+    },
+    "source_rule": "g5t512",
+    "x_sha256": "7cdbc81312523c310396b81097f818ada57cd530940a5fc769039712857ad0b2",
+    "d_sha256": "23fefe3886999e3ffbc92eb374e971dc5bf35aa1e4e0fcbb3007eca0c6e90841",
+    "total_potential_J": 0.006923483567435744,
+    "contact_J": 1.7040205797234607e-05,
+    "finger_J": 0.0018114652309741996,
+    "drive_torque_Nm": 0.03960260745026309,
+    "upper_drive_torque_Nm": 0.01950678531212802,
+    "lower_drive_torque_Nm": 0.02009582213813507,
+    "finger_N": [
+      1.3459087699847574,
+      1.3459046610412484
+    ],
+    "finger_travel_mm": [
+      1.3459068697028842,
+      1.345906816995509
+    ],
+    "finger_area_mm2": [
+      1.279911033757653,
+      1.279911033757653
+    ],
+    "C_over_C0": 0.5518212300976022,
+    "projected_C_mm": 4.9538542606475024,
+    "projected_S_mm": -10.493253075351271,
+    "amplitude_ratio": 1.2925781112847592,
+    "projected_inf": 2.2317409562823496,
+    "projected_l2": 2.4171306061704425,
+    "constraint_residual": 5.509481759702339e-15,
+    "operator_identity": "6c5ebde0d655a8b9fbff5b112b24623295031863e04c71abda75c6f258aed0f8",
+    "upper_pose_min_correlation": 0.9996895917459633,
+    "lower_yaw_correlation": 0.9999710918187622,
+    "proper_pose": true
+  },
+  "last": {
+    "membrane_J": 0.0013733233050528758,
+    "bending_J": 0.0031582554487563324,
+    "shell_J": 0.004531578753809208,
+    "min_area_ratio": 0.9989337311336444,
+    "quadrature_strain_extrema": {
+      "middle_min": -0.0009998930176403724,
+      "middle_max": 0.0013729753332884305,
+      "exterior_min": -0.0029280390095947706,
+      "exterior_max": 0.0029897542751870882,
+      "interior_min": -0.0028276343693889685,
+      "interior_max": 0.0030864527452206907
+    },
+    "source_rule": "g5t512",
+    "x_sha256": "6babb0e344014c1d42e6f090d53f09305f4acb0a12534ac73b268b200e250a2f",
+    "d_sha256": "ba0541c37a6cf247139595196881e06da9447ee7f89341847fc28241c36de28c",
+    "total_potential_J": 0.006316347714122546,
+    "contact_J": 1.666847518559403e-05,
+    "finger_J": 0.0017681004851277425,
+    "drive_torque_Nm": 0.03944637649801223,
+    "upper_drive_torque_Nm": 0.0430996003464684,
+    "lower_drive_torque_Nm": -0.003653223848456171,
+    "finger_N": [
+      1.324725401583221,
+      1.333625077190187
+    ],
+    "finger_travel_mm": [
+      1.329350435630527,
+      1.3300482658702328
+    ],
+    "finger_area_mm2": [
+      1.1979472882712472,
+      1.2483856168270122
+    ],
+    "C_over_C0": 0.5552685934275173,
+    "projected_C_mm": 4.984802210071049,
+    "projected_S_mm": -10.501288819295269,
+    "amplitude_ratio": 1.2948621816519819,
+    "projected_inf": 3.947931995231161,
+    "projected_l2": 4.975691672446489,
+    "constraint_residual": 5.414222740388226e-15,
+    "operator_identity": "6c5ebde0d655a8b9fbff5b112b24623295031863e04c71abda75c6f258aed0f8",
+    "upper_pose_min_correlation": 0.9996786870906095,
+    "lower_yaw_correlation": 0.9999710581753424,
+    "proper_pose": true
+  },
+  "owner": "0de86dba1d99a5d5ec8d700cc1afe832dc8e1636ed1c2d14631b1e610f8bbeb2",
+  "field_sha256": "06d4d78cfe1e3c43424d061afe765756f66a67e3ef77d61e851710dc51c64c30",
+  "material_gradient_sha256": "e308bfcd1004b853020268d7a9e95b6e48fb49b80def4a2c1096af85a87c453e",
+  "raw_geometry_arrays": 84,
+  "frame": {
+    "H0": {
+      "shape": [
+        639,
+        639
+      ],
+      "raw_sha256": "7b1f3cffbce4717a2a9d77ed7a2132f34d6c61f7e165c36a3d0cad69a2d6b9e5"
+    },
+    "A_sync": {
+      "shape": [
+        7,
+        639
+      ],
+      "raw_sha256": "dfc81819ff392796f4e3ce9e9a28ff94c9298407deaddc0b939dcf309792018e"
+    },
+    "W_sync": {
+      "shape": [
+        639,
+        632
+      ],
+      "raw_sha256": "0d7b9985a8b7a0c42e9a8b6e4b3feb2cdb4c577c3b4c8e59b4597bdc8d9576d1"
+    }
+  },
+  "actual_theta_deg": 65.0,
+  "remaining_stationarity": 3.947931995231161,
+  "allowed": 634,
+  "equilibrium_accepted": false,
+  "source_integrations": 0,
+  "producer_chart_replay": {
+    "original_owner": {
+      "coordinates": {
+        "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+        "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+        "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+        "w": "31a0d35aeb5be5057fa39ff0d6a42181e65bb0e4dc05ded65c3b37de2c68d825",
+        "y0": "88d8099f89f64196117dd4d34168d3b812d27db7da0b45ed5b1da3b620f22368"
+      },
+      "phase": {
+        "retained": [
+          "rigid_rotation_0",
+          "rigid_rotation_1",
+          "rigid_rotation_2",
+          "revolution_minus_natural",
+          "phase_15",
+          "phase_30",
+          "phase_45",
+          "phase_60",
+          "phase_75",
+          "phase_90",
+          "phase_105",
+          "phase_120",
+          "phase_135",
+          "phase_150",
+          "phase_165"
+        ],
+        "added": [
+          "phase_7.5",
+          "phase_22.5",
+          "phase_37.5",
+          "phase_52.5",
+          "phase_67.5",
+          "phase_82.5",
+          "phase_97.5",
+          "phase_112.5",
+          "phase_127.5",
+          "phase_142.5",
+          "phase_157.5",
+          "phase_172.5"
+        ],
+        "native_coefficients": {
+          "phase_7.5": "a67d607d9fad86f27fb6c030784d5ce6167058be313db810a1e151edb0c3aa75",
+          "phase_22.5": "6bbf7008b6dc63b6e0c9bb5839f0e9bccb644f2f314e44723efcb8e15b5929ec",
+          "phase_37.5": "cfed146dfca1cb65c08f5a92fcf4e6f590cd501996d758aece1f8e8698bc7b75",
+          "phase_52.5": "aaab75efa60ff991a3effd583524617fdc50ae9a059b4e226008ce91cdd15f46",
+          "phase_67.5": "e7444cef2643e939dc5d181d985d0e350d6164b7d3331ceca45c9396199fc977",
+          "phase_82.5": "1f93709d4678824cc70ed87a8844fb26b1c6b20993e70c3ab81e40bcd594e2a3",
+          "phase_97.5": "37d25a2770386247dc304cbe6692548dbcd56544e181b9781dc7617ae45a98d8",
+          "phase_112.5": "9ac5e9f6c943e0b046004ab3d0c2622a108172960d2ec072611ee51925a42f80",
+          "phase_127.5": "3bd7661973c1a8fb594ef55cc0fdc54f7754cb6a9f7265dd7a1c336a337b63c0",
+          "phase_142.5": "3ce49452d030231041a71df9b8f74319ebcc346e762c907a366c59caae6dbc76",
+          "phase_157.5": "c3cd657777dac1df467f3360e36ff1044e3eec99a215632d061d5dd9fca42552",
+          "phase_172.5": "381daf88032b4be2899837906e1adb6bd722811834254b1ef15cc70cf5e20eec"
+        }
+      },
+      "source_geometry": {
+        "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "native_donor": "3a23e824ad7537d3f15fa6beec4fc8e2ddebcae487deee5fa5659848deffbe15",
+      "plan": "4bf9fdcfa0a80337fe7e27101e68771014e0583f83d7367f4c0278c8dd427195"
+    },
+    "current_owner": {
+      "coordinates": {
+        "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+        "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+        "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+        "w": "31a0d35aeb5be5057fa39ff0d6a42181e65bb0e4dc05ded65c3b37de2c68d825",
+        "y0": "ff714c32663aa5316040a72c3895ad474207862c56c9dee69f79d29407317baa"
+      },
+      "phase": {
+        "retained": [
+          "rigid_rotation_0",
+          "rigid_rotation_1",
+          "rigid_rotation_2",
+          "revolution_minus_natural",
+          "phase_15",
+          "phase_30",
+          "phase_45",
+          "phase_60",
+          "phase_75",
+          "phase_90",
+          "phase_105",
+          "phase_120",
+          "phase_135",
+          "phase_150",
+          "phase_165"
+        ],
+        "added": [
+          "phase_7.5",
+          "phase_22.5",
+          "phase_37.5",
+          "phase_52.5",
+          "phase_67.5",
+          "phase_82.5",
+          "phase_97.5",
+          "phase_112.5",
+          "phase_127.5",
+          "phase_142.5",
+          "phase_157.5",
+          "phase_172.5"
+        ],
+        "native_coefficients": {
+          "phase_7.5": "c32af074156dc01318a75a7ebadb925491a4e338cd8b56134a7b37d3f41d0e66",
+          "phase_22.5": "9a7602bdb053c8c8ad8015c260772791ad4c7ed062f3b0dcd1695e6784cb2abb",
+          "phase_37.5": "3edabb118d6d6a7275175e3636c7b4b326d2b764ae8c2b6c9b7a8e828e5e22b0",
+          "phase_52.5": "c9108b037a0fe8064f63bfb3de48e4780ced88912e28b4d78ad78de915e90d6a",
+          "phase_67.5": "278af7a628dbfd1362b4fff04e0469f25baa444d8a2a4c016e62e515f661af0a",
+          "phase_82.5": "1fc7e3eced29854cafa5810d8322d48545997a879b571809574ae2e0ebd9f3fc",
+          "phase_97.5": "320a1224f1ce90deb50b8a6274d37ec0fc1808c9681657b5ec2865066994534b",
+          "phase_112.5": "359f69ceef852aa26e2976748900bca7df44d7204d46a8d663607c5b64738e4a",
+          "phase_127.5": "74d7fc4182955bce4700f44bd470d96ed71e5eb89bbf7c7cfaa19bfdbef6dcaa",
+          "phase_142.5": "90753289b24a1e405d1f7c40358b4023bc4b824a9530da1eb1a8884c691a347a",
+          "phase_157.5": "d674e80f282dec7276669441a4573bdab9b0a6f24daab061a919e6162158a4bd",
+          "phase_172.5": "8aa14f20bae26db03be0d6b80bdc0311ed86b23525467f9ffa1ac5a1a687571d"
+        }
+      },
+      "source_geometry": {
+        "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "native_donor": "3a23e824ad7537d3f15fa6beec4fc8e2ddebcae487deee5fa5659848deffbe15",
+      "plan": "4bf9fdcfa0a80337fe7e27101e68771014e0583f83d7367f4c0278c8dd427195"
+    },
+    "changed_paths": [
+      [
+        "coordinates",
+        "y0"
+      ],
+      [
+        "phase",
+        "native_coefficients",
+        "phase_112.5"
+      ],
+      [
+        "phase",
+        "native_coefficients",
+        "phase_127.5"
+      ],
+      [
+        "phase",
+        "native_coefficients",
+        "phase_142.5"
+      ],
+      [
+        "phase",
+        "native_coefficients",
+        "phase_157.5"
+      ],
+      [
+        "phase",
+        "native_coefficients",
+        "phase_172.5"
+      ],
+      [
+        "phase",
+        "native_coefficients",
+        "phase_22.5"
+      ],
+      [
+        "phase",
+        "native_coefficients",
+        "phase_37.5"
+      ],
+      [
+        "phase",
+        "native_coefficients",
+        "phase_52.5"
+      ],
+      [
+        "phase",
+        "native_coefficients",
+        "phase_67.5"
+      ],
+      [
+        "phase",
+        "native_coefficients",
+        "phase_7.5"
+      ],
+      [
+        "phase",
+        "native_coefficients",
+        "phase_82.5"
+      ],
+      [
+        "phase",
+        "native_coefficients",
+        "phase_97.5"
+      ]
+    ],
+    "original_source_projected_force_difference_inf": 8.580203936722843e-13,
+    "maximum_control_row_relative": 1.5582895004384874e-15,
+    "maximum_new_column_jet_relative": 1.5793374951633727e-13,
+    "original_reference_files": {
+      "frame_identity_audit.json": "f70e613774c53225ba896835bf053034a8b0ea767e4a1a4dc21ef896eea82562",
+      "physical_frame_audit.json": "ab3ce4c81f1c451a5389f8844baa1f6a941eb32f16cc2b4049e3934d674dcffc",
+      "source_field_replay.json": "657ec14378930ceb71e076bf50dc52eb6489728deb5dfcd28158623c85e1ab74",
+      "accepted_field_replay.json": "4f37445c9ca0a21826d4e916bf332eed648a040fed2b0b548771d33d0565e7c2"
+    }
+  }
+}
