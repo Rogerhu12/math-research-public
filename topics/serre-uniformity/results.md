@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1935：原Hurwitz三次非零、实际秩零与完整高度**：[R1935](results/R1935-hurwitz-original-cubic-period-and-height.md)：在原 p≡1mod12、整j<1728 且二在实际虚二次域k分歧的分支，D≤2p² 或固定η>0下大p的D≤p^(4−η)，原三次类群周期在Hurwitz有限集有一至二点纤维而非零。准确2p²新、W₂=−及Wp²=+给原标准型；KLZ一般系数Selmer与一个普通系数位给真实三次同秩，进而完整h(j)≪p²logp。第二范围阈值无效；二未分歧、超大D及主异常素数界仍未支付。
+
 - **R1934：模八整立方六CM与全部原深十六排除**：[R1934](results/R1934-integral-cubes-on-eight-Cartan-and-six-CM-values.md)：模八非裂正规化子上的整立方 j 恰为六个 CM 值；原 p≡1mod3 整异常点因此不能落在该支。作者校正后的模十六完整有理点表仅余两个非 CM 值，分母指数16与原 p>37 条件矛盾，故全部原异常点排除深十六支。立方纤维正规化为 Y²=X³+8，另给固定S整立方j集合有限；不扩大至变化S或其它二进像。
 
 - **R1933：原八面体投影的任意系数秩零与模四强制零**：[R1933](results/R1933-original-octahedral-rank-bridge-and-forced-zero.md)：同一个原八面体投影的两中央值 $L(f\chi_{-4},1)L(f\otimes W,1)\ne0$，通过 BSV 严格 Selmer、单普通系数位及真实点的解析子群定理，给任意系数域的实际 Mordell–Weil 分量为挠；满模四时继而完整 $h(j)\ll p^2\log p$，允许 $j<1728$。另一方面 $p\equiv1\pmod4$ 的原模四非满支有 $B=C^4$、$\varepsilon_4=\delta_2=\varepsilon_p$，其一维偶扭迫上述第二值恒零。一般奇三维八面体表示的同型秩零引理亦已付；同一原点所需非零仍开放。
