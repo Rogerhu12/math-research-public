@@ -272,3 +272,9 @@ R41已消全部额外极点，原两H在degree p+D的同一个polynomial lift的
 
 
 R42已将common CM vector换成同一个固定theta的raw整数坐标，且其p-content在所有split study p为0。剩余不再是任意primitive-vector缩放：必须控制这两个固定old quadratic forms上的真实高导数除p²后的首位。正在核各k(p−1)的同一整列与固定old theta张量分解；未证明任何原无限非零。
+
+## R42 全倍权补篇：同一个原读数在所有 k(p−1) 的精确深度
+
+完整证明：[全倍权公式](results/R42-supplement-original-digits-on-every-multiple-of-the-ordinary-weight.md)。对每个允许的split p、每个正整数k（包括p|k），令t=v_p(k)、k₀=k/p^t、m=k(p−1)。实际固定整数满足p^(2+2t)|A_(d,m)，且A_(d,m)/p^(2+2t)≡−2barπ a_p^(2k−1)k₀²s_d (modp)。原全CM格、四extreme消失、full binomial各项估值及基点归一一起核；例外p不依赖k。另从固定theta的二次指数增长证明|A_(d,m)|≤C_d^m m!。尚未证明任一s_d在无穷p非零。
+
+同一p的k变化只复制同一s_d，不得把它计为k个独立条件；要利用跨p重叠还须对固定序列的真实非零项和高度给新论证。

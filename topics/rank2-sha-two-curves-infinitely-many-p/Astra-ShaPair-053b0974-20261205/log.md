@@ -440,3 +440,12 @@ root完整读655298869846aa55f79af2f63962faec7c8f0a5b，global独立全审通过
 root独立纯JS枚举全部363796 norm≤1536 primary四元数，weight2和weight6同Gaussian theta全系数相同；虚部0且全部Number.safe整数，最大295749974。36个ℓ5 mixed jets另独立全核0 mismatch。global独立BigInt复核同36项。Hurwitz导数D^p−aD、Bell、freq-axis唯一原字与unit-content核通；原s作用加R40 large-good限定，不含坏素137/73误用。
 
 R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 7434566070、#86 7434566245。global私库07:52增量至034cba3dbb3e5a843616e3bf7f575709e988462b，19H中4变、route不变，未给本题两curve NV。
+
+## 2026-12-05 08:20 UTC：R42全倍权公式复核并保存
+
+
+## R42 全倍权补篇：同一个原读数在所有 k(p−1) 的精确深度
+
+完整证明：[全倍权公式](results/R42-supplement-original-digits-on-every-multiple-of-the-ordinary-weight.md)。对每个允许的split p、每个正整数k（包括p|k），令t=v_p(k)、k₀=k/p^t、m=k(p−1)。实际固定整数满足p^(2+2t)|A_(d,m)，且A_(d,m)/p^(2+2t)≡−2barπ a_p^(2k−1)k₀²s_d (modp)。原全CM格、四extreme消失、full binomial各项估值及基点归一一起核；例外p不依赖k。另从固定theta的二次指数增长证明|A_(d,m)|≤C_d^m m!。尚未证明任一s_d在无穷p非零。
+
+根端与original均完整检查p|k的高项、双反向轴、λ−2e_dp^m的unit及theta归一；数学没有数值非消失前提。08:09:38终端仍exec-server 502，继续按fresh main读取规则并用expected-SHA CAS保存，未记作pull。

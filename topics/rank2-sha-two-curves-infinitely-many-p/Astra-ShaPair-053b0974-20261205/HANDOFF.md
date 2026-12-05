@@ -48,23 +48,21 @@
 
 - [全素来源核对](notes/all-prime-fixed-third-digit-source-closure.md)：a091 R3/R4的同一固定Φ₃已在所有大p检测两原c_p的第四整除；母R1082/R1087及4ec5 R3/R2给惰p的same weight-p usual Selmer比较。因此Φ₃的跨p非零足以完成目标，不再缺惰p算术接口。ordinary Jπ与CM模型仍只在split p使用。
 
-- [R40](results/R40-native-quadratic-digit-in-the-ordinary-cm-weight-two-p-lattice.md)：用full polynomial dual整格，原4barπ²s精确接到weight2p CM primitive vector的middle period P_m/p²；A5/A13固定有限矩阵核验选出原old line，两个extreme toric periods因原L(E_d,1)=0精确消失。P_m估值恰2⇔原s为unit；跨p估值上界未证。
-
-- R40[共同向量补篇](results/R40-supplement-one-unmarked-cm-vector-for-both-fixed-rows.md)：两行共用同一个Qi无old CM vector Z_n及同一单位因子，2barπ s_d≡−〈Z_n,G_(d,p−1)〉/p²。G是固定136/288个真实二次式的(p−1)次幂符号和；完整old transfer使两残余归一同时1，四个extreme式精确灭Z_n。浅度仍开。
-
-- R40[整投影补篇](results/R40-supplement-saturated-hecke-quotient-and-common-integer-readings.md)：T−λ的整像恰为CM line的annihilator；h(T)³/h(λ)³模p³为饱和投影，h=X²(X²−1)。两原s成为四个norm-p壳的普通整数A_(d,p)/p²除同一p-unit整数B_p，B_p模p显式非零。真实middle Hankel满秩p，尚无两指定A的跨p浅度。
+- R40及两补篇：full dual整格把两原s接到同一个无old CM vector Z_n的两个middle period/p²，完整old transfer使两残余归一均1；四extreme式由原L(E_d,1)=0精确消失。T−λ整像为Ann Z_n，h(T)³/h(λ)³模p³为饱和投影，h=X²(X²−1)。真实middle Hankel满秩p，两原整数仍缺跨p浅度；完整公式、四norm-p壳整数证书及Fourier根符号见[结果目录](results.md)。
 
 - [R41](results/R41-common-near-frobenius-map-with-the-complete-original-trace-difference.md)：两曲共用K_p=E[Q^p/E]_<p消全部old端；degree≤p+D的A=U^p+pUK_p使完整trace差modp⁵仅为pH_d dz/z²，H_d是unit倍原c_p，覆盖两种分解型。另degree≤5p/4+D+4给char0 exact纯迹。原Cauchy系数保真，尚未转成一个跨p固定矩阵。
 
 - [R42](results/R42-one-integral-theta-vector-for-both-original-ordinary-periods.md)：固定lemniscatic U的全Hecke函数恒等给原common CM vector的整数坐标u_k u_(n−k)。原θ在split p有u_(p−1)=a_p−1、u_(2p−2)=a_p(a_p−1)，raw vector本身p-primitive；原二次读数的固定整数缩放已明确。独立核36截面jets与weight2/6全1536，非抽样推全权。
 
+- [R42全倍权补篇](results/R42-supplement-original-digits-on-every-multiple-of-the-ordinary-weight.md)：对同一split p及全部k≥1，t=v_p(k)、m=k(p−1)，固定整数A_(d,m)被p^(2+2t)整除，商模p为−2barπ a_p^(2k−1)(k/p^t)²s_d。例外集合与k无关；|A_(d,m)|≤C_d^m m!。这是同一首位的一列相容式，不增加独立非消失条件。
+
 当前主攻R41同窗固定系数及实际rank/height比较，另继续R42固定theta中两个原middle整数的浅度。母R37已付MW反对称高度；所缺仍是原全通常Selmer余商/原读数的跨p非消失。
 
 ## 实际同步与规则
 
-两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18、06:41、07:12、07:38重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
+两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18、06:41、07:12、07:38、08:09重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: 39f9d37306a2c00d9b8a138a1e3faf7656d81a94
+- public_read_commit: 02875988f3f1a9c7f8ed0a5d77b85cb0e8bd0342
 - private_read_commit: 1a54dda4936a4419e85a7253d546e67017df734e
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2

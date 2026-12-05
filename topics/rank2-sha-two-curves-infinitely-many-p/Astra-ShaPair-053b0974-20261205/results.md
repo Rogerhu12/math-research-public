@@ -152,3 +152,7 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - [R42](results/R42-one-integral-theta-vector-for-both-original-ordinary-periods.md)（已证明，中间结果）：真实全split Hecke解析恒等把所有unmarked CM vectors放入同一个固定U(z₁)U(z₂)的整数Taylor坐标。Hurwitz p-curvature和完整frequency-axis比较给u_(p−1)=a_p−1、raw coordinate u_(2p−2)=a_p(a_p−1)为unit，故原两period的整体缩放有全p准确控制。原G的配对除p²读原s，尚无无穷p下一个digit非零。
+
+## R42 全倍权补篇：同一个原读数在所有 k(p−1) 的精确深度
+
+完整证明：[全倍权公式](results/R42-supplement-original-digits-on-every-multiple-of-the-ordinary-weight.md)。对每个允许的split p、每个正整数k（包括p|k），令t=v_p(k)、k₀=k/p^t、m=k(p−1)。实际固定整数满足p^(2+2t)|A_(d,m)，且A_(d,m)/p^(2+2t)≡−2barπ a_p^(2k−1)k₀²s_d (modp)。原全CM格、四extreme消失、full binomial各项估值及基点归一一起核；例外p不依赖k。另从固定theta的二次指数增长证明|A_(d,m)|≤C_d^m m!。尚未证明任一s_d在无穷p非零。
