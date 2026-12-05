@@ -74,7 +74,7 @@ class Curve:
             if np.max(np.abs(d))<4e-13:break
             l=np.where(d<0,u,l);h=np.where(d>0,u,h)
             nr=u-d*dot(X,X)/cross(X,V)
-            u=np.where((nr>=l)&(nr<=h),nr,(l+h)/2)
+            u=np.where(abs(d)<4e-13,u,np.where((nr>=l)&(nr<=h),nr,(l+h)/2))
         else:raise ArithmeticError('Initial physical bearing inversion failed')
         X,sp,e,n,rho,arc,_=self.old(u)
         r=np.linalg.norm(X,axis=1);unit=X/r[:,None];rs=dot(unit,e)
@@ -85,17 +85,24 @@ class Curve:
     def field(self,s,t):
         f0=self.old(np.zeros(1))[-1][0];start=t*curve.polar(np.array([f0]),self.P,self.c,self.s)[0][0]
         target=s+t*self.phase
-        j=np.floor((target-start)/self.arc[-1]);l=j*self.n;h=l+self.n
-        u=l+self.n*(target-start-j*self.arc[-1])/self.arc[-1]
-        for _ in range(45):
+        j=np.floor((target-start)/self.arc[-1])
+        beg=np.zeros(len(t),dtype=int);end=np.full(len(t),self.n,dtype=int)
+        at=curve.polar(self.gauss,self.P,self.c,self.s)[0]
+        local=target-j*self.arc[-1]
+        for _ in range(int(np.ceil(np.log2(self.n)))):
+            mid=(beg+end)//2;v=(1-t)*self.arc[mid]+t*at[mid]
+            beg=np.where(v<=local,mid,beg);end=np.where(v>local,mid,end)
+        l=beg.astype(float)+j*self.n;h=end.astype(float)+j*self.n;u=(l+h)/2
+        for _ in range(50):
             X,sp,e,n,rho,A,phi=self.old(u)
             A1,r1,Y=curve.polar(phi,self.P,self.c,self.s);rad=(1-t)*rho+t*r1
             d=(1-t)*A+t*A1-target
-            if np.max(np.abs(d))<2e-12:break
-            l=np.where(d<0,u,l);h=np.where(d>0,u,h)
+            done=abs(d)<3.e-12
+            if np.all(done):break
+            l=np.where((d<0)&~done,u,l);h=np.where((d>0)&~done,u,h)
             nr=u-d*rho/(sp*rad)
-            u=np.where((nr>=l)&(nr<=h),nr,(l+h)/2)
-        else:raise ArithmeticError('Interpolated curvature-radius arclength inversion failed')
+            u=np.where(done,u,np.where((nr>=l)&(nr<=h),nr,(l+h)/2))
+        else:raise ArithmeticError('Interpolated arc inversion failed: max residual '+str(np.max(abs(d)))+' at '+str(int(np.argmax(abs(d)))))
         gain=self.phase+A-A1;k=gain/rad
         Ft=Y-X+gain[:,None]*e
         return ((1-t)[:,None]*X+t[:,None]*Y,e,Ft,-n/rad[:,None],-k[:,None]*n,-(rad*k*k)[:,None]*n)
