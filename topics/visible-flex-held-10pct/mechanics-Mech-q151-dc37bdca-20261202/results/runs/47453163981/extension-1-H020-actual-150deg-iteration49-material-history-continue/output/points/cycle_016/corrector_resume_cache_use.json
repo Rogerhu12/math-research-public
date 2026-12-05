@@ -1,0 +1,58 @@
+{
+  "schema": "q151-actual-source-corrector-numerical-resume-v1",
+  "execution": {
+    "adapter_sha256": "197f98d003a9baabefbf31a366bf61af2679489e3672ca913a3694cb4e17bc63",
+    "execution_entry_sha256": "73abdadc6320b58be38832b705b2141c06cb8089a16d031b6c473cdafd8f6b49",
+    "execution_parameter_sha256": "b3aa0734b0538c00aa920124a50ff472b00ee165ee9759ea1016933fa564dafb",
+    "original_corrector_sha256": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "original_corrector_ast_sha256": "497f9c2c79e3e5625440b6708c782cf89cf5bf7802d7dbf33d4aea41e564d2cc",
+    "adapted_corrector_ast_sha256": "55e5a7cfab52aff64e119497d06c9b14833f417409ddeffc8bc3b008e0c2d4bb",
+    "original_line_search_BFGS_constraints_and_gates_unchanged": true,
+    "full_deformed_stability_not_inferred_from_numeric_inverse": true
+  },
+  "requested_owner": {
+    "node_contract": "060cbc62f2c095284eda7a189d869bc954e016b89160787f6f0fca0f77720bd5",
+    "original": {
+      "index": 16,
+      "physical_degree": 80.0,
+      "parent": {
+        "index": 15,
+        "degree": 75.0,
+        "field": {
+          "member": "points/cycle_015/states/0d366f618cd82b360c22a4743bae1e6a6f0503a7c6aa342d63dc8efb091a316d.npz",
+          "x_sha256": "0d366f618cd82b360c22a4743bae1e6a6f0503a7c6aa342d63dc8efb091a316d",
+          "npz_sha256": "8df7f92892fe86160e65d0d3182ae40c07c70a8a36404d55acb815dfb298c618",
+          "iteration": 0
+        },
+        "node_contract": "cd61565bd3361df1435c12ced390153043be4c369e525f4b61f4dd96c74238be",
+        "document_sha256": "06de89ac47c728784ad37a59901a4cf4eca6f0221bfd05189bca52813f0244ca"
+      },
+      "original_ring_q": [
+        0.0027717919587358225,
+        0.0027717919587358225
+      ]
+    },
+    "actual_previous_parent": {
+      "index": 15,
+      "degree": 75.0,
+      "field": {
+        "member": "points/cycle_015/states/0d366f618cd82b360c22a4743bae1e6a6f0503a7c6aa342d63dc8efb091a316d.npz",
+        "x_sha256": "0d366f618cd82b360c22a4743bae1e6a6f0503a7c6aa342d63dc8efb091a316d",
+        "npz_sha256": "8df7f92892fe86160e65d0d3182ae40c07c70a8a36404d55acb815dfb298c618",
+        "iteration": 0
+      },
+      "node_contract": "cd61565bd3361df1435c12ced390153043be4c369e525f4b61f4dd96c74238be",
+      "document_sha256": "06de89ac47c728784ad37a59901a4cf4eca6f0221bfd05189bca52813f0244ca"
+    },
+    "source_layout": "449f1d061483265231a8f2c1b1dea91d74040204f27d93d56be64331152e6ab8",
+    "physical_state_sha256": "0d366f618cd82b360c22a4743bae1e6a6f0503a7c6aa342d63dc8efb091a316d",
+    "coefficient_count": 3009,
+    "reduced_dimension": 3002,
+    "reduced_basis_sha256": "56a16c6a1f7802ee5fff05f1da2d65c390b9a4129c9b789c49c9540d955db3b0",
+    "original_corrector_sha256": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "energy_unit": "N_mm"
+  },
+  "restored_source_gradient": false,
+  "restored_BFGS_inverse": false,
+  "source_corrector_assessed": true
+}
