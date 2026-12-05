@@ -1,5 +1,5 @@
 """Enclose the dyadic rim's material mixed row and add the R400 field error."""
-import ctypes,hashlib,json,math,sys
+import ctypes,hashlib,json,math,os,sys
 from pathlib import Path
 import numpy as np
 from importlib.util import spec_from_file_location,module_from_spec
@@ -63,5 +63,9 @@ def run(inp,lib,rim,parts):
          trueQprime=ep(aa*(B+beta0)),trueQsecondLower=-ep(aa*(out[7]+btTol+beta1)),
          trueQsecondUpper=ep(aa*(-out[6]+btTol+beta1)),
          trueQosc=ep(aa*(math.pi*out[8]+2*dsum+math.pi/2*beta0)))
+    if 'ASTRO_RIM48' in os.environ:
+        comp48=load_module('exact_48','negative-rim-48-comparison.py')
+        result['complete48Difference']=comp48.compare(state,F,fe,os.environ['ASTRO_RIM48'],N,
+                wu,wv,fj,vmin,Br,Brr,B,beta0,beta1,Ev0)
     print(json.dumps(result,default=float))
 if __name__=='__main__':run(sys.argv[1],sys.argv[2],sys.argv[3],sys.argv[4:])
