@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1928：同一挠投影下原有理 j 的完整高度**：[R1928](results/R1928-one-torsion-projection-full-j-height.md)：一个准确反型有理简单商投影为挠时，原 $h(j)\ll p^2\log p$，覆盖全部分母及无穷位。型域整迹将分母界降至二次；整数对应、低次挠消子和同一全 Jacobian 整周期给实界。两个固定二挠符号另得无条件整高度界。其余原点仍缺挠投影，未限制全部异常素数。
+
 - **R1927：原分母平方类律与整点二次纠缠**：[R1927](results/R1927-original-denominator-squareclass-law-and-integral-entanglement.md)：p≡1mod4的全部原异常，j=A/B^p、r为B平方自由核、s=−sgn(j−1728)时，实际χ=δ₂ε=χ_sr且|A−1728B^p|=du²。共同根号仅由r模4决定；整j落两个固定负号扭，q≡1mod4的商域分歧素必q=a²+4p²n²。 r≡3mod4的非整支由R1923迫r≫p²/log⁴p；整点与其余分母仍未排。
 
 - **R1926：原CM接触全重数的整范数界**：[R1926](results/R1926-original-CM-contact-integral-norm-and-full-multiplicity-bound.md)：同一原反型商有挠投影时，Gaussian真接触素的完整重数之和为O(p²logp)。Q有理Hecke迹、全尖整性、Z[j]范数首项及原形式积分给逐素幂界；互补层扩到所有p的奇正赋值，并对δ₂=1/χ₋₄给一个无条件Gaussian主型筛。 未控制全部j高度或一般扭的挠投影存在性。
