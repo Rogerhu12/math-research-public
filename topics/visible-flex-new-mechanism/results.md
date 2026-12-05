@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [Three complete rounded-receiver joins lower the sampled diameter and expose a central inward contact](results/R939-three-complete-wide-sphere-joins-with-the-rounded-true-polar-receivers-fit-a-smaller-initial-diameter-but-their-free-middle-still-penetrates-an-inward-ball.md) Continuous receiver radii at least .32, complete actual free surfaces, two material grids and distinct inward-ball failures.
+
 - [The actual polar material disks extend to shorter convex receivers with reach at least .32](results/R939-the-true-wide-polar-disks-extend-to-complete-convex-receivers-with-radius-at-least-point-three-two-and-a-shorter-horizontal-axis.md) The retained disk extends across its true collar, a positive meridian-radius moment closes each receiver, and its initial upper size fits the required budget.
 
 [完整历史索引（本次拆分前原文）](results-archive-2026-12-05-before-direct-spectrum.md)保存全部先前登记条目，原相对链接位置不变；各唯一正式结果、输入、失败和费用仍保留在原文件中。此文件保留最近条目并继续追加。拆分仅遵守单文件大小限制，不重新判断或重复已完成结论。
