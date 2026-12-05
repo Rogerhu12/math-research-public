@@ -3,6 +3,7 @@ import argparse,hashlib,json,time
 from pathlib import Path
 from types import SimpleNamespace
 import numpy as np
+import r939_enclose_the_whole_initial_center_spindle_by_its_exact_highest_radius_at_the_true_physical_cut as sphere
 import r939_fit_a_parabolic_rolling_center_between_true_horizontal_sections_and_round_both_negative_slope_jumps_in_physical_height as par
 import r939_recover_the_outer_parallel_and_its_exact_material_two_jet_by_two_bracketed_physical_inversions_with_local_convergence as rec
 P=par.donor;old=P.baseline;w=P.world
@@ -50,6 +51,7 @@ def main():
         r=.2997;L=1.68;eps,width=q['rounding']
         wide=P.ExtendedWide(data,cfg['shifted']['ring']);left=Raised(P.ports.Donor(wide,False,r))
         lo=q['native_center_top']+width+.002;times=cfg['velocity_motion']['times'];spec=[]
+        doc['directed_initial_cap']=sphere.bound('1.10','.69','1.30','.2997','.83',str(width));write()
         for t in times:
             b=w.Body(wide,t,L);right=P.SpindleCenter(b.sp,r)
             hi=b.H-b.S*b.h+(b.S*b.h-r)*np.cos(b.q/b.h)-width-.002
