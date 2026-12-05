@@ -4,8 +4,8 @@
 
 ## 同步、规则与恢复
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 21:38:35 UTC / 98db839ef56d07f6d169ee2dafabe4647683ba7e**。
-私库最近实际终端 pull 为 **2026-12-05 21:38:34 UTC / 5e9ab71e45a5b1545b715cf966a979c54143554a**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-05 21:58:32 UTC / 68c6a5f547e8bdb70cf31acabf10eba5d8f1e398**。
+私库最近实际终端 pull 为 **2026-12-05 21:58:31 UTC / 5941153ea61592a63af3ebe8d76d5ba76f8a1a24**；QUEUE本会话/2026-12-02进行中。
 根b9484a599d60e395cafa7258690df32bca330fc2／题54ea7190110fd3437ef032ea4d51363d401ac264／私f91824ac60d4bc6180e9920d249caacfde83f714／QUEUE6dc78266908fc5c2509dd3e8dc5dc921b9735278；21:38以上持久SHA四件重核皆同。每pull含NFF比README，变化只读diff；禁force。
 实际git维护47566553512/J145819509814（trigger47b0f87b，worker8ae463c0/supervisor2470ecfe），20:38起每20min有限320min，job360min；真partial clone/pull、NFF即rebase推，H只改以上两句，用FETCH_HEAD持久远端SHA。旧47565412272已取消留工件。README/QUEUE归属变则停该worker交主审。
 第四App403约21:02:34–21:28:11，21:11仍403，三agent停独立探针并继续推导。21:01工具内存重置，仓库/Actions完整，没重旧科学。无电脑/attach，根§8小UTF8 API＋已授权Actions，数组仅工件。H<10KB/open<30KB/其他MD<100KB，ownlog≤5行/轮，不动根LOG。
