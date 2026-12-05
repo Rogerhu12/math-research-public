@@ -49,7 +49,12 @@ class Field:
         v,g,H=self.read(X,order)
         return v[:,None],g[:,None],None if H is None else H[:,None]
     def monotonicity_cost(self,c):
-        if self.mode<=2:return abs(c)*11*self.r
+        if self.mode<=2:
+            # Maxima of u^p(1-u)^q on [0,1] give global derivative bounds for the compact polynomial.
+            if self.mode==0:cost=(10/3)*(8/9)**4
+            elif self.mode==1:cost=1+2*(4/5)**4
+            else:cost=np.sqrt(1/11)*(10/11)**5+5*(3/11)**1.5*(8/11)**4
+            return abs(c)*self.r*cost
         if self.mode==3:return 0. # the translation direction is horizontal and its cutoff depends only on height
         return abs(c)*abs(self.e@self.v)
     def points(self,X,c):

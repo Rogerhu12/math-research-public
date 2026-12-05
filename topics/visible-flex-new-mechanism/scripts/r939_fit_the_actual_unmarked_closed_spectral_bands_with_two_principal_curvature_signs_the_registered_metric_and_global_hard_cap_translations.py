@@ -28,19 +28,21 @@ def reflect_columns(X,f):
 def shape_model(frames,refs,hard,meshes,fs,op):
     rows=[];rhs=[];n=len(fs)
     def add(D,Y,k,scale):
-        a=np.zeros((len(Y),n+4));a[:,:n]=D*scale;a[:,n+k]=-1
+        a=np.zeros((len(Y),n+6));a[:,:n]=D*scale;a[:,n+k]=-1
         rows.append(a);rhs.extend(-scale*Y)
-    for F,G,M in zip(frames,refs,meshes):
+    for layout,(F,G,M) in enumerate(zip(frames,refs,meshes)):
         D,y=fit.frame_rows(F,G,hard,fs,op)
         add(D[0],y[0],0,1.);add(-D[0],-y[0],0,1.)
         add(D[1],y[1]-1/op['r'],1,1.)
+        add(D[1],y[1]-1/op['r'],4+layout,1.)
         add(D[2],y[2],2,100.)
         cols=np.stack([np.einsum('rnd,nd->r',M['loads'],reflect_columns(M['X'],f)) for f in fs],axis=1)
         add(cols,M['ratios']-1,3,100.)
-    bounds=[(-op['bounds'][f.mode],op['bounds'][f.mode]) for f in fs]+[(0,None)]*4
-    A=np.vstack(rows);b=np.asarray(rhs);result=linprog(np.r_[np.zeros(n),op['weights']],A_ub=A,b_ub=b,bounds=bounds,method='highs-ds')
+    boxes=[min(op['bounds'][f.mode],.83/max(1e-14,f.monotonicity_cost(1.))) for f in fs]
+    bounds=[(-b,b) for b in boxes]+[(0,None)]*6
+    A=np.vstack(rows);b=np.asarray(rhs);result=linprog(np.r_[np.zeros(n),op['weights'],op['per_grid_k'],op['per_grid_k']],A_ub=A,b_ub=b,bounds=bounds,method='highs-ds')
     if not result.success:raise ArithmeticError(('Spindle physical closed-spectral model',result.message))
-    return result.x[:n],dict(epigraph=result.x[-4:].tolist(),maximum_violation=float((A@result.x-b).max()),rows=len(b))
+    return result.x[:n],dict(epigraph=result.x[-6:].tolist(),maximum_violation=float((A@result.x-b).max()),rows=len(b))
 
 def actual(frames,hard,meshes,fs,co):
     new=list(frames);H=hard;MS=[(v['X'].copy(),v['N'].copy(),v['F']) for v in meshes]
@@ -101,13 +103,15 @@ def main():
             emit('model',index=j,iteration=it,count=len(fs),sites=sites,peak_clearance=diagnosis,**report)
             old=measure.max(axis=0);worst=max(m['ratios'].max() for m in M)
             before=np.dot(op['weights'],[old[0],max(old[1]-1/op['r'],0.),100*max(0.,*old[2:]),100*(worst-1)])
+            save_fields(out,j,-(it+1),fs,cs,op,times[j],times[j-1],times[min(j+1,len(times)-1)])
+            (out/f'closed-spectral-spatial-layer-{j}-{-it-1}.npz').rename(out/f'complete-spatial-proposal-{j}-{it}.npz')
             taken=False
             for step in op['amplitudes']:
                 c=step*cs
                 new,hard,points=actual(F,H,M,fs,c);s=fit.measurements(new,G,hard,op['r'])
                 newm=s.max(axis=0);length=192*29;d=hard[0]-H[0]
                 rigid=max(abs(d[:length]).max(),abs(d[length:]-d[-1]).max(),abs(d[-1,2]),abs(hard[1]-H[1]).max())
-                eligible=rigid<3e-10 and newm[0]<=old[0]+op['metric_room'] and newm[1]<=old[1]+op['k_room'] and np.all(newm[2:]<=np.maximum(old[2:],0)+op['ball_room'])
+                eligible=rigid<3e-10 and newm[0]<=old[0]+op['metric_room'] and newm[1]<=old[1]+op['k_room'] and np.all(s[:,1]<=measure[:,1]+op['per_grid_k_room']) and np.all(newm[2:]<=np.maximum(old[2:],0)+op['ball_room'])
                 if eligible:
                     nextM=eigensystems(points,ref,len(M[0]['ratios']));nsol+=4;largest=max(m['ratios'].max() for m in nextM)
                     after=float(np.dot(op['weights'],[newm[0],max(newm[1]-1/op['r'],0.),100*max(0.,*newm[2:]),100*(largest-1)]))
