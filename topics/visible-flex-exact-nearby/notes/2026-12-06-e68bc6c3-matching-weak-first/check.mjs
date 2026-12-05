@@ -1,0 +1,26 @@
+import fs from "node:fs";
+import crypto from "node:crypto";
+import {gunzipSync} from "node:zlib";
+import {makeLibrary} from "../2026-12-06-e68bc6c3-matching-high-center/common.mjs";
+import {input} from "../2026-12-06-e68bc6c3-matching-pulse-center/common.mjs";
+import {fixed,profileFour} from "../2026-12-06-e68bc6c3-matching-pulse-metric-jets.mjs";
+import {weakLeaves} from "./weak-leaves.mjs";
+import {weakProxy} from "./weak-projection.mjs";
+import {rootProjected} from "./weak-root.mjs";
+import {aggregate} from "./aggregate.mjs";
+
+const [innerPath,rootPath,atlas]=process.argv.slice(2);
+if(!atlas)throw Error("node check.mjs INNER.JSON.GZ ROOT.JSON.GZ R447-METRIC-TABLE");
+const hash=x=>crypto.createHash("sha256").update(x).digest("hex");
+const bytes=(file)=>gunzipSync(fs.readFileSync(file));
+const tableFile=fs.readFileSync(atlas),raw=bytes(rootPath),ann=bytes(innerPath),inner=JSON.parse(ann);
+if(hash(ann)!=="27fab478d5ee661355e130e734e53f1699439604d0897e6026a2c68ce89410c2")throw Error("R447 inner trial");
+if(hash(tableFile)!=="6eacd776a13a163e0af3c75a30ea66491f9aa5ff28534887daf11709f404f91a")throw Error("R447 metric table");
+if(hash(raw)!=="0dfece73a2d2c79756242706f45474f748d223fd1d2ce8e0eb24bf52fd5ec206")throw Error("R447 root trial");
+const root=JSON.parse(raw),rows=root.root.slice(0,397).map((r,k)=>[r.s.y,root.signed[1][k].q[1],root.signed[1][k].qy[1]]);
+const table=JSON.parse(tableFile).map(r=>r.map(z=>z.map(BigInt))),L=makeLibrary(30200);
+const da=L.sub(L.fi(rows[0][1]),L.div(L.mul(L.square(table[0][0]),L.fi(input[0])),2));
+if(L.absMax(da)>L.interval(".000000000001")[0])throw Error("initial Q192 harmonic");
+const leaves=weakLeaves(inner,L,table,Array.from({length:2004-173},(_,j)=>j+173),1024);
+const projection=weakProxy(inner,L,table,fixed,profileFour,leaves,1024,24);
+console.log(JSON.stringify(aggregate(leaves,projection,rootProjected(rows,L,table,16)),null,2));
