@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1909：原完整 Tate 格与真实 CM 点的全局 Kummer 截断**：[R1909](results/R1909-original-nonsemisimple-Tate-lattice-and-global-CM-Kummer-truncation.md)：真实完整Tate格在W[q]/qH(q²)上自由秩二；one-p映射的泛Tate尺度已付。原全部raw MW除法迫Kummer在conductor商中全局为零，得到指定最优θ-Heegner点的p/p²可除表；s=2最大格无条件迫p²可除。未证该原点统一非可除。
+
 - **R1908：原 CM 特征商与两个真实局部点读数**：[R1908](results/R1908-original-CM-character-quotient-and-two-actual-local-point-reads.md)：原整个m部的最大CM特征商已精确分支；s=2原点经本原BT商和真实负前驱的两CM局部读数恰张成pW/p²，指定非CM点类仍为p²阶。最小格对齐由原负前驱的指定数字判定，未给全局CM指数上界。
 
 - **R1907：原四 CM 的短系数窗与完整 beta 尾项**：[R1907](results/R1907-original-four-CM-short-window-and-complete-beta-tail.md)：原四CM的同一K_p给无除p的约p/6短窗；固定k₀的绝对常数保留。完整beta有理式与原多项式之间的全部3k−1个尾极已明确，原二挠平移不保持尾零集，不能由完整beta值直接排原双碰撞。

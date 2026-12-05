@@ -12,6 +12,8 @@
 前会话 R1811–R1886 保留并细化上述全局量词；没有登记主目标已经完成。接续时先核新的论证真正减少哪项缺口。
 
 
+[R1909](results/R1909-original-nonsemisimple-Tate-lattice-and-global-CM-Kummer-truncation.md)：真实完整Tate格在W[q]/qH(q²)上自由秩二；one-p映射的泛Tate尺度已付。原全部raw MW除法迫Kummer在conductor商中全局为零，得到指定最优θ-Heegner点的p/p²可除表；s=2最大格无条件迫p²可除。未证该原点统一非可除。 同一个原q_C关系同时经完整paired包运输；仅指定本位，原最小格非对齐支仍只迫p可除。继续原θ点或指定全局群的独立非零输入。
+
 [R1908](results/R1908-original-CM-character-quotient-and-two-actual-local-point-reads.md)：原整个m部的最大CM特征商已精确分支；s=2原点经本原BT商和真实负前驱的两CM局部读数恰张成pW/p²，指定非CM点类仍为p²阶。最小格对齐由原负前驱的指定数字判定，未给全局CM指数上界。 负前驱仅为局部点；原全局除法须经完整Tate格和实际最优CM商继续。
 
 [R1907](results/R1907-original-four-CM-short-window-and-complete-beta-tail.md)：原四CM的同一K_p给无除p的约p/6短窗；固定k₀的绝对常数保留。完整beta有理式与原多项式之间的全部3k−1个尾极已明确，原二挠平移不保持尾零集，不能由完整beta值直接排原双碰撞。 尚需原两短窗全大素数不能同零；原三个必要零、独立(r,p)及全部E覆盖仍在。
