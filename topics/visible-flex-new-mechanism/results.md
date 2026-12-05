@@ -126,3 +126,5 @@
 - [归一边界下降约束后的六个真实空间步](notes/2026-12-05-47461004042-six-boundary-constrained-normal-steps-change-the-complete-world-and-reduce-both-curvature-and-incompatibility.md)。6新方向/14实际幅，六步均接受；四图最大κ3.075→2.762、边界必要量数值.22858→.22491，完整物体真移.08250；两法球与直径仍不合。
 
 - [相反相对定向两真圆的全刚体材料位移下界](results/R939-two-coaxial-circles-with-opposite-relative-parities-give-a-centre-separation-sensitive-rigid-motion-lower-bound.md)。精确假设下给中心距相关下界，H1≥a时至少2^(3/4)a；不适用于已有U两盘±J同像轨道，也不构成闭面柔性族。
+
+- [旋转环带的有号 Gauss 面积在内蕴调和角中的所有非零模消失](results/R938-signed-gauss-area-has-no-nonconstant-angular-moments-in-the-intrinsic-harmonic-coordinates-of-a-rotational-annulus.md)。两口固定真法向时，分部给只用位形二迹与变分一导的准确式；离散积分可独立由行列式逐点求导，两个调和标量分别有其伴随方程。
