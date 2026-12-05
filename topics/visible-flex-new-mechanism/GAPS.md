@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+47554745960 在 47553808309 的同一真实初度量上，将径向支撑延至距硬帽约 .0312 的袖口。两次各 23 个材料场、四个完整 PSD 模型与 28 个空间试幅，一幅获选。五网最大度量误差 .19986227、曲率 1.810995、相反两球穿 .02332556；原先控制不到的站仍有度量残差 .198240。五网均参与选取，全时连续管与共同度量仍待证。[实返](notes/2026-12-05-47554745960-material-first-and-second-jets-reach-the-polar-sleeve-and-reduce-the-largest-measured-spindle-curvature.md)
+
 [47553808309在一整体锥内实动初体和全家族](notes/2026-12-05-47553808309-moving-the-initial-reference-in-one-spindle-gram-cone-preserves-the-diameter-budget-and-leaves-the-largest-focal-peak.md)，新初位置最大移.002520、G0条目最大改.008024，安全球包含仍给D0<7.156448。新G0下五网谱峰.200218、真实κ1.848281、异向球+.023459。全几何与共同g仍未付，下一显式对症补上在原热点缺少径/角导的物理列。
 
 [47551435108整体时空系数Gram试验](notes/2026-12-05-47551435108-two-global-coefficient-gram-fits-recover-physical-spindle-updates-with-a-negligible-tangent-rank-remainder.md)用两个25阶模型的6个实解在同一初g下取两次物步，五网最大谱误.216234→.207748→.200253，真κ/两球仍1.848282/+.024026。取回3D后切向剩余仅1.10e−9；无需为该微余做法向补形。下一实际移动初物体并以真新I0联立，同时单独证明初径及极距。
