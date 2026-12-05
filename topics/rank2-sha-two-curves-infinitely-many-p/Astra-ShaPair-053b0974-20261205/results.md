@@ -351,3 +351,8 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原usual local group为0，研究𝔭处有限平坦CM/Weil pairing把整Kummer像送到整单位，另一轴处已strict。故所有有限位 valuation≡0 modM，原类分解为unit与Cl(B)[M]的真实障碍；两者非零性均未自动得到。
+
+
+## R71：固定负点、原 full star 的实规范与同一二次域端点
+
+[完整证明](results/R71-a-fixed-negative-point-and-the-two-endpoints-of-the-original-hecke-star.md)。用 R57 的固定负点 $P_-\in E(J)$ 与 full $[M]R=P_-$，tag 高度为 ĥ(P_-)/M²；虽系数域含μ_M，J在311的真实负作用使原正类restriction仍全阶单射。原full even-order star在Fourier前归一为Q多集、清固定torsion，构造同一 $h_q=g_q(X)/g_q(-X)$、$c_q=h_q(P_-)\in J^\times$，其中c_q不随p,n变化且Norm=1。真diagonal $D_q$满足 $[D_qc_q]=e_M(T,2\tilde b_q^{cl})$，cleared Gaussian因子逐字保留。c_q≡1 modq；非平凡则分母范数≥q²/4。ordinary checker支撑及R57真h degree=N均证；可动负倍点有新端点分母，但usual条件使对角赋值自动配平，仍缺实际unit/Frobenius非幂读数。BP Duke2009 Th2.5付所有精度共同有限排除。

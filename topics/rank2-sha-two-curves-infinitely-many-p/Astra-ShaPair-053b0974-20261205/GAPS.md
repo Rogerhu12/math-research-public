@@ -543,3 +543,8 @@ R69 degree-M 补篇已减少单slot函数次数，并使相对divisor两支撑�
 ### R70 的真实盘边界
 
 I₁在惰处把原线性radius成本降至可和的1/[p(p+1)]，但所有ordinary处仍有1/(p−1)极点，完全不依赖usual双bad。r≥2惰成本也恢复1/(p+1)。该固定global系数的½NlogN公共分母已实际算出，故不能用一次Euler积分的惰节省宣称跨p矛盾。下一项为真正保原torus/Hodge multiplier的γ-difference，不把degree-n division当principal Mellin division。
+
+
+### R71 固定二次域端点仍有真 diagonal
+
+对每个原q，h_q与c_q只依该全星及固定负P_-，不依p,n；[D_qc_q]保完整原类。端点非恒、普通checker大因子、q²/4分母下界及可动倍点的新素因子均不能删掉D_q。在所有通常好新位，v(D_q)≡−v(c_q) modM无条件成立。仍需同一diagonal product的单位/Frobenius读数，或跨q真正coherence矛盾。

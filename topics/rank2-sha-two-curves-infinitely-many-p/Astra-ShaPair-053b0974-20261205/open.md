@@ -162,3 +162,8 @@ R64迹零补篇进一步固定真正几何义务：free Mordell–Weil格中的�
 ### R70 后继续
 
 真实inert变形盘与原水平scalar比较已付；Euler一次/多次积分的准确半径和global分母已定。继续真norm-one γ差分的共振分量、完整Hodge multiplier及原Mellin阶。R69固定函数的真实全norm height亦继续，不能用单slot或单place成本代全部。
+
+
+### R71 后继续
+
+固定二次域端点与原diagonal formula已付。继续实际全norm的unit/Frobenius读数和跨q约束；不以端点新分母代原非幂。R68/R70的真signed toric/GH接口也继续，须保全部旧局部因子与真实符号对数。

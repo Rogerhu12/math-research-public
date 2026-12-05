@@ -33,7 +33,6 @@
 - R57共同largefactor包已付：每X≫X/logX个q、p>X^.667，同六固定点、两原全角L′/负L非零及actual full Cartan非扭。普通/惰p均可；正残socle仍1+dim原Sha[p]，不收R186第二GZ/index。
 - R59直接A′桥已付：两period、Reg与双Tam_q=p全保，BSW CM rank1/BF rank0给length Sha(A′)[p∞]=2d<e，d=0⇔原usual Sha[p]=0。新旧向量conjugation给真real y′；两splitting型单local modp² S≠0⇒原Sha[p∞]=0，无Cartan整格前件。无限NV尚未证。
 - R59完整共同quartic旧测试已付，真y_d∈E_d(L) norm0且0<ĥ≪h²logq=o(p)，原反射正投影index<e/2。q处beta=q/(q+1)²，两真star保q；不自动认同Cartan指数。
-- R58真实固定F₃及V_d=W′₂/L′₃：完整多Ω/Euler已付。所有good inert及ordinary bad处整；ordinary success处radius=p^(−1/(p−1))，全H分母斜率1/(p−1)。无生成元前件/lcm标签，单序列支撑准确；复radius0，有限支撑未排除。
 
 - R60全q障碍已付：任实际local varpi读数非零⇒母Sha[p∞]=0，无q大小/p∥前件。真远端W∈原E[p]；固定packet的r密度仅在d=0下为1−1/p。惯p同父qq′<cp³的W₂点分离、真Gaussian q权/p jet短坐标均已付，两种固定原q₀差分还证薄池两真Weil字非常数；moving-q首矩检测仍缺。
 
@@ -55,6 +54,8 @@
 
 - R70真QM变形盘/Hodge multiplier给Euler I₁的inert radius p^{-1/[p(p+1)]}，ordinary仍p^{-1/(p−1)}；r≥2惯成本恢复。固定global jet分母½NlogN+O(N)已证，故该积分不替代原Mellin检测。
 
+- R71固定负P_-的full division tag保原正类全阶；原full星给Q有理h_q及J中norm-one c_q（只依q），[D_qc_q]=原cleared类。端点新分母与diagonal赋值自动配平，仍须真实unit/Frobenius非幂。
+
 ## 当前路线与未付处
 
 R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通常primary有限。联合目标失败使某有限S对应同一AP的两原U_q全轨道tensor都被1244杀。剩余只需每S在该AP找一个q、某原行1244T≠0；尚未证明。同p诸q共享原Γ，不能按独立试验计数。
@@ -65,7 +66,7 @@ R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通�
 
 13:01重建两库部分克隆；14:31再遇HTTP502，期间CAS不记pull。14:53终端恢复，14:54两库真实pull成功，双公README及私根均未变。磁盘14:55余408M，仅写本会；旧故障与重试见log。
 
-- public_read_commit: 389376a018f39d218dcd9a7611a646b1c2a39f19
+- public_read_commit: b4c4a73dd07997b440983bbbddcf748db2c18f7f
 - private_read_commit: 390dcdc2733d5a16e73f0f016a21c89729ce0da5
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

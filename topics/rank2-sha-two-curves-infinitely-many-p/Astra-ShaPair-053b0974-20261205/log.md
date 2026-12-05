@@ -84,3 +84,8 @@ original稿2a8a3d、global独审；root复核真Hodge scalar、Newton边、非�
 ### 终端恢复、真实同步与 R69 整单位（2026-12-05 14:55 UTC）
 
 14:53 native恢复，14:54两库ff-only真实pull完成；公3f189e83f79fb2505815db1de4ce055b0e1e0f04，私390dcdc2733d5a16e73f0f016a21c89729ce0da5，三README blob均同。当前磁盘408M，未删他人文件。global补核R69 everywhere virtual-unit strengthening：旧处p-completion=0、𝔭处connected finite-flat Kummer/Weil pairing给整单位、对侧strict，证明已补；unit/class分量NV仍缺。恢复后改回native commit/pull --rebase/push流程。
+
+
+### R71 固定负点与原端点（2026-12-05 14:59:54 UTC）
+
+literature终稿5800b3，root/global全文核。明确(5)使用clear/rephase后的b^cl=[Cγ]tilde b，不把可逆因子删出exact pairing。原Kummer axis限制单射利用311处J负作用，不作一般μ_M Kummer单射；full-N reflection在单child旧map层核，无须偶群除2。读BP Duke2009 Th2.5及Shimura/fixed-rank scope；普通CL支撑、h的精确Q多集/多项式、q位塌缩、Siegel端点及其valuation自动配平均保限制。主目标仍开。前一native提交f311002b4c0e2fb216749e97f71921282f40c554经过4次pull/rebase/push成功；规则未变。
