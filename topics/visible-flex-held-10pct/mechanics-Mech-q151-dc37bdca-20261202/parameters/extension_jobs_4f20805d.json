@@ -1,47 +1,77 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 203: recover seven original archived outcomes in three independent read-only jobs while all sixteen fine held histories continue. Read both M11 startup stops, both connected 30-degree branches, the completed H010 five-degree chord readback, the original H010 low30 field and H020 half-amplitude 0/45-degree results. No shell energy integral, equilibrium correction, tangent or eigenproblem is recomputed by these readers.",
+  "purpose": "Extension 204: resume the two original M11 branches after fixing only their report-path construction; continue the measured 45-degree finite-space fold on its 0.99 and 1.01 thickness sides. Restore all original fields and completed source blocks. Publish measured first-phase/half-amplitude and fold receipts without recomputing their accepted solutions. Preserve original held histories for subsequent continuation.",
   "jobs": [
     {
-      "name": "a90-M11-read-two-original-continuation-stops-and-recovered-source-cursors",
-      "script": "receive_M11_material_continuation_start_and_source_cursors_4f20805d.py",
+      "name": "a90-M11-minimum-measured-middle-original-blocks-correct-report-path",
+      "script": "fold_a90_M11_role_report_path_from_original_middle_4f20805d.py",
       "args": [
-        "--registration",
-        "parameters/read_a90_M11_both_201_original_stops_and_saved_sources_4f20805d.json",
-        "--sha256",
-        "02fac6c228d75b52557ac351da21731d4c8974f9ef7f26628dc18f648cfdc91d",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
-      ]
-    },
-    {
-      "name": "a30-read-same-middle-measured-well-and-saddle-from-both-original-archives",
-      "script": "receive_a30_same_branch_pair_from_two_measured_archives_4f20805d.py",
-      "args": [
-        "--registration",
-        "parameters/read_a30_h00365_two_original_connected_branches_4f20805d.json",
-        "--sha256",
-        "b43c3332157de6064f4c1f6f14c0a01a9c6e7e7ef48a6ff3de2e8a5303ec8646",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
-      ]
-    },
-    {
-      "name": "H010-original-chord225-and-low30-and-H020-two-half-field-readbacks",
-      "script": "receive_H010_first5_finished_chord_from_original_publication_archive_4f20805d.py",
-      "args": [
-        "--registration",
-        "parameters/read_H010_225_source_H010_low30_and_H020_two_half_fields_4f20805d.json",
-        "--sha256",
-        "3c809e36b4e477a2179bff5348a7c1ecca6fa9172804d40ced0df6476c7cbc45",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--request",
+        "parameters/fold_a90_M11_continue_shared_middle_minimum_4f20805d.json",
+        "--request-sha",
+        "3e9d6ce7b802b36664aa43f30aa01db0d164cd6f4198ddb25d4e9ce0fb5c5782",
+        "--minutes",
+        "264"
+      ]
+    },
+    {
+      "name": "a90-M11-saddle-measured-middle-original-blocks-correct-report-path",
+      "script": "fold_a90_M11_role_report_path_from_original_middle_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a90_M11_continue_shared_middle_saddle_4f20805d.json",
+        "--request-sha",
+        "80cb87e7eca6d6906f14839cce37bb1e97c362e7a0963ac070d5ff74ec779a75",
+        "--minutes",
+        "264"
+      ]
+    },
+    {
+      "name": "a45-measured-fold-099-wall-minimum-and-conditional-flanks",
+      "script": "fold_a45_measured_local_fold_positive_neighbor_walls_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a45_positive_neighbor_thinner_from_measured_center_4f20805d.json",
+        "--request-sha",
+        "05b06e3f49452f3eee4c58132986c14cec280249fa9f87b779136de1a174e91a",
+        "--minutes",
+        "264"
+      ]
+    },
+    {
+      "name": "a45-measured-fold-101-wall-minimum-and-conditional-flanks",
+      "script": "fold_a45_measured_local_fold_positive_neighbor_walls_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a45_positive_neighbor_thicker_from_measured_center_4f20805d.json",
+        "--request-sha",
+        "884adade79d276724b48af1982b9d8d76ba0c32bdd83c7b996339b77569e46f0",
+        "--minutes",
+        "264"
       ]
     }
   ]

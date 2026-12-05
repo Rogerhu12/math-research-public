@@ -583,3 +583,7 @@ Received the original H150/.6 compliant/synchronous prefix through 25° and H150
 ## Extension 203 — independent original archive readers and explicit bending references
 
 Three archive-only jobs recover the two original M11 stops, both 30-degree connected branches and the H010 first-step/low30 plus H020 half-field records while all sixteen fine held histories continue. The two existing barrier records were exactly reprocessed with both whole-family and angle-specific prescribed bending denominators; the report now distinguishes them. The unused H080 fixed/free within-control search helper and its original measured 40-degree source detail are preserved without changing running jobs. Actual rules refresh attempt 24 completed both main pulls with unchanged README identities. [Reproduction and limitations](notes/reproduction_batch_203_4f20805d.md) · [Immutable inputs](results/source_receipts/public_batch_203_inputs_4f20805d.json). No new critical thickness or complete fine contact cycle is accepted by this readback batch.
+
+### 接续补算 204：实折点两侧与同场续算
+
+采用203已读回原工件：90°M11两支只修报告路径拼接，继承全部已存源块；45°以同场折点 .003047489723 mm 的0.99/1.01厚度继续。H150/.1去5°真实弦校正场与.2五角半幅的原两源读数纳入报告，分别标出位移空间未过2%的项目。26件已完成接触详细记录按原提交及双哈希归档，完整摘要保留，求解前恢复原路径。R25两仓实际pull于13:34 UTC完成，根README未变。四个数值任务及全部来源见[复现204](notes/reproduction_batch_204_4f20805d.md)和[输入清单](results/source_receipts/public_batch_204_inputs_4f20805d.json)。尚无已收敛临界厚度或完整加密握持圈结论。

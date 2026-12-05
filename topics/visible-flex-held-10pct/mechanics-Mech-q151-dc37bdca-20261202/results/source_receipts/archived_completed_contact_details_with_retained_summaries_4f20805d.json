@@ -1,0 +1,320 @@
+{
+  "schema": "q151-exact-git-completed-contact-details-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "d616cbeef30a5b180e65e03300c93417df0c8b54",
+  "scope": "Completed contact case details. Each retained sibling summary was verified at its original Git object and contains the SHA-256 of the detail in detailed_sha256. Dates and case controls belong to the original calculation.",
+  "files": [
+    {
+      "path": "results/runs/47077499725/extension-1-contact-F15-outgoing80-finer-finger-quadrature/output/contact_grid_result.json",
+      "bytes": 98247,
+      "git_blob": "f7e568b683587aac930cf3e9dd9088540eb3629a",
+      "sha256": "cd173f501b6bae2b6cf1f8ad1c22b868ab95d692b416f09d3dafcbf080c75f32",
+      "retained_summary": {
+        "path": "results/runs/47077499725/extension-1-contact-F15-outgoing80-finer-finger-quadrature/output/contact_grid_summary.json",
+        "bytes": 47145,
+        "git_blob": "fb604725d698cae5309a0fec49d65bc461ca187c",
+        "sha256": "67ecdd9d783c98f12db38c25e16f66252ef87f3141d193bc976563dc289e506a"
+      }
+    },
+    {
+      "path": "results/runs/47084885064/extension-1-contact-F15-outgoing80-fine-finger-kp128-to-256/output/penalty_result.json",
+      "bytes": 85417,
+      "git_blob": "7c13188da396b047fdb0c0d6e9fb7dac149afb43",
+      "sha256": "014202674350726382d548f0cbcf0ab4f2f6326d521395553f236439a2c1c47a",
+      "retained_summary": {
+        "path": "results/runs/47084885064/extension-1-contact-F15-outgoing80-fine-finger-kp128-to-256/output/penalty_summary.json",
+        "bytes": 47466,
+        "git_blob": "f405e32e34f5ed29c7e7ace5b403affe15dbe5a8",
+        "sha256": "f61cc804e597c82650e2ffc603d81081de480c2b172a53d45d49910efcf8cff3"
+      }
+    },
+    {
+      "path": "results/runs/47094511658/extension-1-contact-F15-30deg-decreasing-K16-to-K20/output/order20_result.json",
+      "bytes": 95748,
+      "git_blob": "d7afb6b499a9bc957d77c2bb3e93d09e2b395b35",
+      "sha256": "06cd895e19b8865e03a41da2301213ebaaa35f4237b89c45866be8483cea912a",
+      "retained_summary": {
+        "path": "results/runs/47094511658/extension-1-contact-F15-30deg-decreasing-K16-to-K20/output/order20_summary.json",
+        "bytes": 45477,
+        "git_blob": "0b4565989d76e67eecb2fdff7305997138be3864",
+        "sha256": "b6f38da9df25d6425b9602647c5bdd91eafb01fc7d4faad36005bc6e550c2fe4"
+      }
+    },
+    {
+      "path": "results/runs/47136847566/extension-1-contact-H080-compliant-free-270-source-and-actual-K24-pair/output/compliant_source_result.json",
+      "bytes": 91010,
+      "git_blob": "bef8d36c297c2c1cca0e95930ce1997bc40aaec3",
+      "sha256": "b9c58e59da6ff84775611af9506fc3d79e44dca0da930bb2e83f1ad70a81babf",
+      "retained_summary": {
+        "path": "results/runs/47136847566/extension-1-contact-H080-compliant-free-270-source-and-actual-K24-pair/output/compliant_source_summary.json",
+        "bytes": 56934,
+        "git_blob": "6d87367c5af32abeec3bac7d2b5e010c3a601931",
+        "sha256": "f3e30b03f0a32b377dfc345f90427bcc0fb5be6613391c1900b37fb7bfebebb5"
+      }
+    },
+    {
+      "path": "results/runs/47156224346/extension-1-contact-H020-fixed-free-90-force-and-surface-source/output/thin_fixed_peak_result.json",
+      "bytes": 99120,
+      "git_blob": "9aeaa5f41635d120a88c65f982c8a3acb6947ebc",
+      "sha256": "9860c56835c9ca1bff497f6ffb7bf160b92595e10f6e76feb58ef10b0ba4ec54",
+      "retained_summary": {
+        "path": "results/runs/47156224346/extension-1-contact-H020-fixed-free-90-force-and-surface-source/output/thin_fixed_peak_summary.json",
+        "bytes": 64216,
+        "git_blob": "a37fb3692ca8c4c617cd62b42e80a15bb93de08a",
+        "sha256": "4155de99f4b4d8e7f9c0bad28fce823b0ef5870d80b2bf7aeeeac24dee8d98f6"
+      }
+    },
+    {
+      "path": "results/runs/47156224346/extension-1-contact-H040-fixed-free-75-force-and-surface-source/output/thin_fixed_peak_result.json",
+      "bytes": 87184,
+      "git_blob": "06deaad21bc8cf5b07dce1456617a4b447ce8ab1",
+      "sha256": "ef586a211a8fb9cfa8af8338e0eeac8c81f24d3247497eb9ece55d3a65d5a593",
+      "retained_summary": {
+        "path": "results/runs/47156224346/extension-1-contact-H040-fixed-free-75-force-and-surface-source/output/thin_fixed_peak_summary.json",
+        "bytes": 53171,
+        "git_blob": "8da9924e5d36b694dd83b3e5c9d9cf290b0d0213",
+        "sha256": "ec5741fcc48dc7d64d049973195364c3a8f16e17964d8b4d1afa63ade7ead8e1"
+      }
+    },
+    {
+      "path": "results/runs/47168598134/extension-1-contact-H020-compliant-free-295-two-real-histories/output/branches/out295/branch_details.json",
+      "bytes": 45376,
+      "git_blob": "fe0d19c79b92a03f7f95660f3b0b66874f121518",
+      "sha256": "221502957b06dda4aafa0520d68383e5737b9711b92acb893fa12f06fe7fe827",
+      "retained_summary": {
+        "path": "results/runs/47168598134/extension-1-contact-H020-compliant-free-295-two-real-histories/output/branches/out295/branch_summary.json",
+        "bytes": 33077,
+        "git_blob": "2d07d5440d98aefaadc9b436ca02821c8ca86456",
+        "sha256": "9795a07c4226960d2b805fb0097afd984ee5eea5cedc7ff1bc7090facef2f435"
+      }
+    },
+    {
+      "path": "results/runs/47168598134/extension-1-contact-H020-compliant-free-295-two-real-histories/output/branches/return295/branch_details.json",
+      "bytes": 45224,
+      "git_blob": "a9db3bd1ed57c0b3afab6b9d348a301031a776f7",
+      "sha256": "3c7b274bfd7b0af52af3b1f4b5afbb6ca936df609f6218dca3678078960f9268",
+      "retained_summary": {
+        "path": "results/runs/47168598134/extension-1-contact-H020-compliant-free-295-two-real-histories/output/branches/return295/branch_summary.json",
+        "bytes": 32988,
+        "git_blob": "3177fda4522be686a35a330ee42e021e4f2ca454",
+        "sha256": "2a9d4723dcd06036ae56c118d60b18a599521d0ebc89c7e380504cdaa993837e"
+      }
+    },
+    {
+      "path": "results/runs/47168598134/extension-1-contact-H040-compliant-free-270-actual-amplitude-minimum/output/branches/minimum_amplitude/branch_details.json",
+      "bytes": 44678,
+      "git_blob": "6bdb7b956ca1a40e63ff76dbcb014507f4a9920a",
+      "sha256": "47f11ad20ff39072a82933b70061e29fec1e55de14be590c41ab69f121ed3f6e",
+      "retained_summary": {
+        "path": "results/runs/47168598134/extension-1-contact-H040-compliant-free-270-actual-amplitude-minimum/output/branches/minimum_amplitude/branch_summary.json",
+        "bytes": 32420,
+        "git_blob": "164d1955cc041c803351e527d0e52f189e1f8b18",
+        "sha256": "5acd1e9d30c90673810fe814f7383343243b221652ab118cf1be6f1fd23f63a2"
+      }
+    },
+    {
+      "path": "results/runs/47180386168/extension-1-contact-H040-compliant-free-actual-force59-surface89/output/branches/force_candidate/branch_details.json",
+      "bytes": 44232,
+      "git_blob": "559f01113cd4304c29f972c3b4163b03f40feec5",
+      "sha256": "8f88d2b13973530051b30192ba28b7bb706eba5e4b57d6e0e09e7b595b34b5ad",
+      "retained_summary": {
+        "path": "results/runs/47180386168/extension-1-contact-H040-compliant-free-actual-force59-surface89/output/branches/force_candidate/branch_summary.json",
+        "bytes": 32507,
+        "git_blob": "988e690283363a20086d6691c5ae4eed6398ea99",
+        "sha256": "0d8429c86baff1493970df619411c3d7c75352172171b3ce7fa77a85165570fb"
+      }
+    },
+    {
+      "path": "results/runs/47180386168/extension-1-contact-H040-compliant-free-actual-force59-surface89/output/branches/surface_candidate/branch_details.json",
+      "bytes": 44890,
+      "git_blob": "1e34731a04f08964679e9d351e800e1b5de9b6dc",
+      "sha256": "7ed212620210932eea5d7d0837a0c55e076971f74fabadcea7e52218b4e20108",
+      "retained_summary": {
+        "path": "results/runs/47180386168/extension-1-contact-H040-compliant-free-actual-force59-surface89/output/branches/surface_candidate/branch_summary.json",
+        "bytes": 32637,
+        "git_blob": "72edfd26837c7cbaea9728248e41262a8983dbd2",
+        "sha256": "2697dc18294a4388c08ccc626bec6b922ec55607dda671b07a66371b38d55222"
+      }
+    },
+    {
+      "path": "results/runs/47191054342/extension-1-contact-H080-fixed-sync-310-actual-force-torque-pair-and-surface/output/branches/out310/branch_details.json",
+      "bytes": 45471,
+      "git_blob": "4f253de0c222ead4fd4ed5587050fa3f83fd4c8c",
+      "sha256": "69e444934a6b1a16d93a89571c52966f8fa0a9ec39993afd88a3f58857072540",
+      "retained_summary": {
+        "path": "results/runs/47191054342/extension-1-contact-H080-fixed-sync-310-actual-force-torque-pair-and-surface/output/branches/out310/branch_summary.json",
+        "bytes": 33435,
+        "git_blob": "8a14e3fec0da2d997e6cc8befab0db8574c8f54a",
+        "sha256": "32e12cdeba3f6f29e792ec8f8947b511c3deb6ec27cebe806aaa96a58d1bc905"
+      }
+    },
+    {
+      "path": "results/runs/47191054342/extension-1-contact-H080-fixed-sync-310-actual-force-torque-pair-and-surface/output/branches/return310/branch_details.json",
+      "bytes": 44872,
+      "git_blob": "942c8708ed824c457006ebd569d337cd5e9c836d",
+      "sha256": "1b5a8d0d74adfd65734ca599e955a913c0dba6aabd846cd3383ab97ed40f86a2",
+      "retained_summary": {
+        "path": "results/runs/47191054342/extension-1-contact-H080-fixed-sync-310-actual-force-torque-pair-and-surface/output/branches/return310/branch_summary.json",
+        "bytes": 32880,
+        "git_blob": "41b500ee38d773b19f7c570acf0d426e0f102522",
+        "sha256": "27020915a0591ebf0ae3468aec8713808c136ffd237287f1cc49b8a3a26c2bc5"
+      }
+    },
+    {
+      "path": "results/runs/47205864405/extension-1-contact-H040-soft-270-K16-signed-finer-pad-replay/output/fine_pad_result.json",
+      "bytes": 61537,
+      "git_blob": "c90700b569927c0c786a97855b5a28d3974c638c",
+      "sha256": "8fb9287d308024648424258068f431c39a4a3e01b31dadb6de44d4dd34a8126f",
+      "retained_summary": {
+        "path": "results/runs/47205864405/extension-1-contact-H040-soft-270-K16-signed-finer-pad-replay/output/fine_pad_summary.json",
+        "bytes": 42646,
+        "git_blob": "3d3f07170a3ed650cef8aceb693ebf85782a18a4",
+        "sha256": "3d03f1b67d9a2e49e83fb6966fe9b0d99d7ec3189123b63ceb20a54dc1b7be66"
+      }
+    },
+    {
+      "path": "results/runs/47214967981/extension-1-contact-H020-soft-out295-K16-from-signed-finer-pad/output/fine_pad_result.json",
+      "bytes": 62354,
+      "git_blob": "b995092752d4cf662fdeae38cd7e01c1e1511c9d",
+      "sha256": "b6c164fa87ecfb6fdfd5caadb2a67cc7343112b8194fc649ef43244d06e0b90f",
+      "retained_summary": {
+        "path": "results/runs/47214967981/extension-1-contact-H020-soft-out295-K16-from-signed-finer-pad/output/fine_pad_summary.json",
+        "bytes": 43458,
+        "git_blob": "15e0e9fc37805faba6871352913f1f22a76f069c",
+        "sha256": "6f45048e5b4e5d12f3a56345d8d09eeb07cda2fb5e3866e56b2573437fc9006d"
+      }
+    },
+    {
+      "path": "results/runs/47224326225/extension-1-contact-H060-out30-M28-finer-pads-source-roles/output/fine_pad_result.json",
+      "bytes": 63255,
+      "git_blob": "cf9529ffb2441e66459fb938838f6be70f9e7c81",
+      "sha256": "0e499c8c24dc24b35a634ed4f22771d89df65d25050cbc2aea4a9643165188c6",
+      "retained_summary": {
+        "path": "results/runs/47224326225/extension-1-contact-H060-out30-M28-finer-pads-source-roles/output/fine_pad_summary.json",
+        "bytes": 44967,
+        "git_blob": "d70df1e99560496d18c7d2b0d37d7ebec08aa9ab",
+        "sha256": "b6e9b16c2b9f02d2aa0236f8f701393b160804d67ab522187b9af0ec190a99bc"
+      }
+    },
+    {
+      "path": "results/runs/47224326225/extension-1-contact-H080-soft-270-M12-finer-pads-checked-outer-band/output/fine_pad_result.json",
+      "bytes": 62719,
+      "git_blob": "93321d7eb8979fc7a4f4f93956c63797429e8469",
+      "sha256": "20129f15721ade17cebce3ee0280bba7f73018db1ca5644652a9f4fd5323d035",
+      "retained_summary": {
+        "path": "results/runs/47224326225/extension-1-contact-H080-soft-270-M12-finer-pads-checked-outer-band/output/fine_pad_summary.json",
+        "bytes": 44346,
+        "git_blob": "0c5d98c532e424c0c427f3b449bca19e26bdc30a",
+        "sha256": "be1ba2f3a0b4a81cb95a75ea8b282f48b2361cae648d6d6f0553e389e0828f6f"
+      }
+    },
+    {
+      "path": "results/runs/47227661233/extension-1-contact-H020-fixed-free-90-K24-M8-measured-finer-pads/output/fine_pad_result.json",
+      "bytes": 61489,
+      "git_blob": "e98b5d6ea0efc800f1b05aa365e7fd7a2a636504",
+      "sha256": "9377e6be61f98df8834654b670e4c963a17e28496adf81ee0e8cf1a232a8832a",
+      "retained_summary": {
+        "path": "results/runs/47227661233/extension-1-contact-H020-fixed-free-90-K24-M8-measured-finer-pads/output/fine_pad_summary.json",
+        "bytes": 43236,
+        "git_blob": "f62ad1927537242eb4f36d0b20ec4ea529c3ce0c",
+        "sha256": "5f7cdc04d3163b99675a0265a937e551681d203e28e221662870eb147f14e8a5"
+      }
+    },
+    {
+      "path": "results/runs/47227661233/extension-1-contact-H020-soft-return295-K16-fine-pads-guarded-native-band/output/fine_pad_result.json",
+      "bytes": 61908,
+      "git_blob": "18dc11cf6a24395bc82910a90fce58d955989d89",
+      "sha256": "ffaa745bbd6b42ea1c4dbb8020ad4d1bc6b500e6fb144aa380c3fb314c5af16b",
+      "retained_summary": {
+        "path": "results/runs/47227661233/extension-1-contact-H020-soft-return295-K16-fine-pads-guarded-native-band/output/fine_pad_summary.json",
+        "bytes": 43511,
+        "git_blob": "44a2a6bc28665bea324ecb0f2375f121a5af8870",
+        "sha256": "05d7afe77abf967404fce020620786e64244be01d72cc48e0b9f9cc85464250e"
+      }
+    },
+    {
+      "path": "results/runs/47232027285/extension-1-contact-H040-fixed-free-75-K24-M8-measured-finer-pads/output/fine_pad_result.json",
+      "bytes": 61855,
+      "git_blob": "33a5a686b0820012ac51d6718e757e3c8364e479",
+      "sha256": "7dd99ed71a4b6757ce5f0bc3ff43ec0c5c697d4820cbbbbbfdf43195b038ea90",
+      "retained_summary": {
+        "path": "results/runs/47232027285/extension-1-contact-H040-fixed-free-75-K24-M8-measured-finer-pads/output/fine_pad_summary.json",
+        "bytes": 43158,
+        "git_blob": "9e02a2389ecea0109e38c6b3fc09260f7d8e9ef0",
+        "sha256": "98117bcd1c848ee751c98b095461b5dd0360c08f5cc0ff0aa874845bc3211b37"
+      }
+    },
+    {
+      "path": "results/runs/47235743285/extension-1-contact-H060-fixed-out30-M28-kp128-to-256-same-fine-pads/output/penalty_result.json",
+      "bytes": 65551,
+      "git_blob": "043ba2878a7e58cf74f5108464f7be71718b8292",
+      "sha256": "beaa054827ab0143cffaedc92771cd1be7b8e3aa19c880b32109ba0001f90901",
+      "retained_summary": {
+        "path": "results/runs/47235743285/extension-1-contact-H060-fixed-out30-M28-kp128-to-256-same-fine-pads/output/penalty_summary.json",
+        "bytes": 46411,
+        "git_blob": "9653de7f151d15ee56a7b4a2138c4e87006cfa3b",
+        "sha256": "3d7080ad7d7490b413f20613993662b3a6420d697cfb207b7f5868fde177e249"
+      }
+    },
+    {
+      "path": "results/runs/47238973475/extension-1-contact-H020-fixed-out90-K24-M8-kp128-to-256-same-fine-pads/output/penalty_result.json",
+      "bytes": 63737,
+      "git_blob": "732f5fb9d590ef7a897d3d91161799f6937724fc",
+      "sha256": "9050c7b4ea197e72e82f57288a82ed7076387eb84c3795f9edd91b74911186bd",
+      "retained_summary": {
+        "path": "results/runs/47238973475/extension-1-contact-H020-fixed-out90-K24-M8-kp128-to-256-same-fine-pads/output/penalty_summary.json",
+        "bytes": 44582,
+        "git_blob": "dc6338ee50165ebd989f3391dd953963b6fb41e8",
+        "sha256": "017718aa024603eae58039ac87dac15cd4692038bba5833bdd2cc0823dfefdb7"
+      }
+    },
+    {
+      "path": "results/runs/47249054908/extension-1-contact-H040-fixed-out75-K24-M8-kp128-to-256-same-fine-pads/output/penalty_result.json",
+      "bytes": 63930,
+      "git_blob": "19cd4e961ff5909f7dd14e6a394c53151ec48948",
+      "sha256": "32f911186b5ddce113aa4f3fc55891f431ca26db4f8c400dc8ec7431e8f4ca0c",
+      "retained_summary": {
+        "path": "results/runs/47249054908/extension-1-contact-H040-fixed-out75-K24-M8-kp128-to-256-same-fine-pads/output/penalty_summary.json",
+        "bytes": 44770,
+        "git_blob": "203b032107399cd7c5ec1b6ae4f01a75d313aacc",
+        "sha256": "929bc6e4c8332f0e08c6136d74eac5f72361b78892f097b2b3981f84af618918"
+      }
+    },
+    {
+      "path": "results/runs/47275381911/extension-1-contact-H040-actual-G5-force59-and-surface89-fine-moving-pads/output/branches/force_candidate/branch_details.json",
+      "bytes": 44678,
+      "git_blob": "842f9d9efce209d21601fd326656e06cdeaddddc",
+      "sha256": "659de086ee9303efd4469de53ddeab8fb7aecc2924c3fc7d4ae1bf1364f297c3",
+      "retained_summary": {
+        "path": "results/runs/47275381911/extension-1-contact-H040-actual-G5-force59-and-surface89-fine-moving-pads/output/branches/force_candidate/branch_summary.json",
+        "bytes": 32920,
+        "git_blob": "4f8f0fd7d150ce1933645f419b72644eaff832ba",
+        "sha256": "1027d0cae2d0cd6d5d10c9953dbaa1229b44b7391c564610eaf878985173c642"
+      }
+    },
+    {
+      "path": "results/runs/47275381911/extension-1-contact-H040-actual-G5-force59-and-surface89-fine-moving-pads/output/branches/surface_candidate/branch_details.json",
+      "bytes": 44717,
+      "git_blob": "2805082c8abe0b7befa2214da2a4c891ca9d5b19",
+      "sha256": "7ea79af0d7140e2e078920b26568f4bf119833ba6495351a09f79668d22bc32e",
+      "retained_summary": {
+        "path": "results/runs/47275381911/extension-1-contact-H040-actual-G5-force59-and-surface89-fine-moving-pads/output/branches/surface_candidate/branch_summary.json",
+        "bytes": 32916,
+        "git_blob": "7d2c958c00f379a855c3930cde03ef5d01348175",
+        "sha256": "9e2d690415d2c4f48757f921b3bfcac5cfd13e4a500f8d53ab739c6558b4ada2"
+      }
+    },
+    {
+      "path": "results/runs/47284809603/extension-1-contact-H080-fixed-sync-return310-K24-M12-fine-pads-kp128-to-256/output/penalty_result.json",
+      "bytes": 64441,
+      "git_blob": "3773bdebe16d9d7fd76dfdd690e79d551f99cc1c",
+      "sha256": "d2b13951e6ab9ae20eb2fc430f67d4997e9f64065df5f01deae06f52713466b2",
+      "retained_summary": {
+        "path": "results/runs/47284809603/extension-1-contact-H080-fixed-sync-return310-K24-M12-fine-pads-kp128-to-256/output/penalty_summary.json",
+        "bytes": 45235,
+        "git_blob": "f3b062ba88d5b130254aecca6f1b24cbb1e255b7",
+        "sha256": "d5658e163ada0f99129492571228821bd43890101f7e64185f14d247a0814942"
+      }
+    }
+  ]
+}

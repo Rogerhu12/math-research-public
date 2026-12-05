@@ -1,0 +1,18 @@
+{
+  "name": "a90-M11-saddle-measured-middle-original-blocks-correct-report-path",
+  "script": "fold_a90_M11_role_report_path_from_original_middle_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a90_M11_continue_shared_middle_saddle_4f20805d.json",
+    "--request-sha",
+    "80cb87e7eca6d6906f14839cce37bb1e97c362e7a0963ac070d5ff74ec779a75",
+    "--minutes",
+    "264"
+  ]
+}

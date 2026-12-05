@@ -1,0 +1,50 @@
+{
+  "run_id": 47516201494,
+  "job_id": 145662247228,
+  "case": "a45-positive-fold-measured-whitening-from-own-complete-G3-328",
+  "source_commit": "1c5af2f2f493b9d80c8263340dd3db9d5fcb93d2",
+  "publication": "3a99cdd54b3f715f557c7e68b547433eac90fc21",
+  "archive_id": 15934692002,
+  "archive_name": "q151-extension-47516201494-1-a45-positive-fold-measured-whitening-from-own-complete-G3-328",
+  "archive_bytes": 854509280,
+  "archive_sha256": "18557dd4b35b2b115a235ef7ab8589936ce65033ac6587e931eacf4857da09f4",
+  "directory": "results/runs/47516201494/extension-1-a45-positive-fold-measured-whitening-from-own-complete-G3-328/output/",
+  "files": {
+    "connected_fold.json": {
+      "bytes": 34453,
+      "sha256": "eaf4c4da64e6f0a6dcbad782b5994cdad286a58df7867ddb98c702e5062e0089"
+    },
+    "material_registration.json": {
+      "bytes": 20734,
+      "sha256": "9193d22898f1fffe01c208f756abddd85310a9a8ee55c104523b15155a908c94"
+    },
+    "identity.json": {
+      "bytes": 173,
+      "sha256": "6f1479c2b1d98f939972541b939a891e53b5aca24702b3d4a3f2d6a7e7f42edd"
+    },
+    "paired_source_replay.json": {
+      "bytes": 3879,
+      "sha256": "44ce49d0dd329051ede3cd85573301993d5a4ee3deb4ff77443837332b75701f"
+    },
+    "connected_seed.json": {
+      "bytes": 2171,
+      "sha256": "8afae0d29996806fe5d34a31145465e8f52244cf812f5f3142e57d3ce820e911"
+    },
+    "points/center-G3-03/G3/progress.json": {
+      "bytes": 17330,
+      "sha256": "1727bc08463caa970210a1625cb6198c957e43caf00490b0b9b82898267add51"
+    },
+    "points/center-G3-03/G3/states/blocks/full_section/index.json": {
+      "bytes": 48198,
+      "sha256": "0189876d48ebef190df8a6c8d0f04576b1630d7b054dcb798f2b81c6b2211595"
+    },
+    "points/center-G5-01/G5/progress.json": {
+      "bytes": 16103,
+      "sha256": "3d38bc36078b3d811e680ef3079ca1bf6052e5a5835904711282e48d3d4e0709"
+    },
+    "points/center-G5-01/G5/states/blocks/full_section/index.json": {
+      "bytes": 48198,
+      "sha256": "ca80a6d1737db3718bf16c3aacf6373359ec435ca5b45cbfc328c933bb1b5f57"
+    }
+  }
+}

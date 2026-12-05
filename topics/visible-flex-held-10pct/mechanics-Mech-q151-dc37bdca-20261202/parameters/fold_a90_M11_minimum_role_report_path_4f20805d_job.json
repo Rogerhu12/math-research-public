@@ -1,0 +1,18 @@
+{
+  "name": "a90-M11-minimum-measured-middle-original-blocks-correct-report-path",
+  "script": "fold_a90_M11_role_report_path_from_original_middle_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a90_M11_continue_shared_middle_minimum_4f20805d.json",
+    "--request-sha",
+    "3e9d6ce7b802b36664aa43f30aa01db0d164cd6f4198ddb25d4e9ce0fb5c5782",
+    "--minutes",
+    "264"
+  ]
+}
