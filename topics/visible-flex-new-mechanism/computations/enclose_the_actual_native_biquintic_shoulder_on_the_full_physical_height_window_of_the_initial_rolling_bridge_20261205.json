@@ -9,7 +9,7 @@
   },
   "source": {
     "path": "scripts/r939_enclose_the_actual_wide_native_biquintic_center_and_its_six_support_traces_on_every_source_cell_meeting_the_initial_bridge.py",
-    "blob": "bb51abd3b0cb6366d2324e61aa486d9beeed6182"
+    "blob": "a6df9359da55fb791299687477566290773efbc7"
   },
   "dependencies": [
     {
@@ -41,6 +41,7 @@
     "height_cells": 128,
     "angle_cells": 4096,
     "radial_bisections": 3,
-    "batch": 1024
+    "batch": 1024,
+    "angular_bisections": 3
   }
 }
