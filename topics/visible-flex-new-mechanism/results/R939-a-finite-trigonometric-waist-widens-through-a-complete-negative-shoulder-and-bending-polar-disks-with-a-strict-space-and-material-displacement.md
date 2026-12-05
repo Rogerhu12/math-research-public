@@ -1,4 +1,4 @@
-# An analytic waist with 128 angular harmonics gives a moving half-length shoulder and a spatial separation bound
+# An analytic waist with highest turning harmonic 128 gives a moving half-length shoulder and a spatial separation bound
 
 Take $R=117/100$, $d=37/100$, $n=64$, and $m=4^{-n}\binom{2n}{n}$. Define the initial planar radius of curvature in the outer normal angle $\theta$ by
 $$
@@ -25,6 +25,6 @@ Writing the waist as a disk of radius $d$ plus a centrally symmetric convex rema
 $$
  d+(A-d)\sin(.33)\cos(.33)>.749 .
 $$
-The final long-axis support exceeds $d+(A-d)\cos(.33)$ with a possible non-strict inequality sufficient for all bounds here. After the same full material rotation $u\mapsto u+\pi\tau/2$, the two initially short axial points give a terminal discrepancy at least $d+(A-d)\cos(.33)-B>1.087>.3(3.60)$. Short transverse width increases by more than $.62$, using its terminal support lower bound $d+(A-d)\sin(.33)$.
+The final long-axis support is at least $d+(A-d)\cos(.33)$. After the same full material rotation $u\mapsto u+\pi\tau/2$, the two initially short axial points give a terminal discrepancy at least $d+(A-d)\cos(.33)-B>1.087>.3(3.60)$. Short transverse width increases by more than $.62$, using its terminal support lower bound $d+(A-d)\sin(.33)$.
 
 The shoulder proof requires $\min\rho_\beta\ge d/R$, $\max\rho_\beta<10.546$, initial support $>.4395$, and the outer norm bound above. All hold uniformly for this family. Its smooth angular data meet the periodic derivative continuation estimate in the same diagonal Cauchy system. The clock, upper and lower transported characteristic bounds, bounds on $T_z,N_z,e_z$, and four signed-horizontal-offset inequalities from the [half-length shoulder proof](R938-the-larger-marked-shoulder-continues-to-one-half-arclength-with-a-strict-point-three-six-normal-strip.md) therefore apply. No oscillatory mark or exact circular marking interval is needed. On the initial shoulder $|y|<.459+.632(.50)^2/2<.539$. The true disks remain within $|X_h|<.553$. The positive-radius completion can keep the entire initial image inside $|y|<.56$. At $\tau=1$ every direction has supporting half-width at least $\max(.749|n_h|,H|n_z|)$ from just the terminal waist and both true poles. Its least directional value exceeds $.675$ for $H\ge1.58$, which proves the stated whole-image separation. The two endpoint arguments are invariant under arbitrary rigid motions, including reflections.
