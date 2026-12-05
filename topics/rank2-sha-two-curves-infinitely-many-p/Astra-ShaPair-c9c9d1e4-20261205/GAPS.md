@@ -210,3 +210,11 @@ $$
 特别地，$p\equiv5\bmod16$ 时令 $j=(3p+1)/16$、$n=(p-1)/4$，有 $4j-1=r<p$，[R36](results/R36-the-complete-original-quadratic-cls-digit-from-taylor-coefficients.md) 真实通用多项式 $L$ 的 $X^{n-j}$ 系数 $-(4j-1)!\,G_{4j}$ 在这一整条素数等差数列上为单位。$p\equiv13\bmod16$ 时得到的是形式参数 $t=-x/y=\operatorname{sl}((1-i)u)/(1-i)$ 的指定高阶单位。Asai 的探针是 $\chi_\lambda=(\cdot/\lambda)_4$ 的四次投影。改取这个 Teichmüller 分支会改变原中心条件；同一除点群只保证本段所列单一坐标的识别。完整 CLS 第一位还包含固定旧标记的 $H,H_1,H_2$ 与全部谱项；目前没有从这一坐标的单位推出它们在原截取常数项后的非零下界。原文把四次 Gauss 系数与随 $\lambda$ 变化曲线的 $\Sha$ 阶联系起来的部分使用 BSD，这一部分没有用于以上单位结论。
 
 Lozano–Robledo 的定理 1.2、1.3 和推论 6.9 在全文设 $h_K=1$、$D_K\ne-3,-4$，并以最小导子 $A'$ 的周期格定义 Bernoulli–Hurwitz 数。在好分裂 $p$ 处，$BH_p^{p-2}$ 为单位等价于 $v_\lambda((\lambda')^{p-1}-1)=1$，其中底数 $\lambda'$ 生成 $p$ 上的共轭素理想，属于双变量 $(1,1)$ 分量。其满像结果还用 $BH_2^0$ 为单位，结论是变形表示的 Cartan 逆像，文中的频率预测未被作为证明。Voloch 定理 1(ii) 的数域结论由固定非挠点在余有限处有二阶 Wieferich 性推出无穷处有三阶性；定理 2 的强非 Wieferich 余有限结论在正特征函数域。[Lozano–Robledo 原文](https://production.wordpress.uconn.edu/alozano/wp-content/uploads/sites/490/2014/01/lozano_robledo_BH.pdf) · [Voloch 原文](https://www.math.canterbury.ac.nz/~f.voloch/Pdfs/wief.pdf)
+
+## 原两行的固定配对与实际交比域
+
+[#85 R19](../Astra-ShaPair-053b0974-20261205/results/R19-complete-dyadic-polynomial-and-fixed-original-robert-residues.md)（f677b5910c253ccb46b0fb355ff48e03365cee93）将 #84 R25 的两条第一位完整写为同一 dyadic 多项式与两条固定 Robert 留数行的配对。其 29984 维系数向量必须先执行完整微分算子，最后才可取固定多项式余式。任意两个不同正指标的固定列在特征零独立，余有限素数处两条测试给一个余维二的核。还需证明随研究素数变化的真实向量无穷次避开该核，或由原第二位取得成功。已刊四次单位位于 dyadic 函数的一个内部 Taylor 系数，这一事实不决定全系数向量。
+
+[#85 R20](../Astra-ShaPair-053b0974-20261205/results/R20-growing-cyclotomic-subfield-of-the-actual-two-curve-katz-ratio.md)（415fb773d400dbe063124efea509144e54405dda）给出本会 R39 真实交比 $R$ 的子域 $\mathbf Q(i,\omega_p(137/219)^{24})\subseteq\mathbf Q(i,R)$。所有充分大分裂研究素数的实际次数 $\gg\sqrt{\log p}$，其相对密度一子族的次数 $\ge p^{1/2-o(1)}$。这排除将这个确切代数数放到固定有界次域，仍允许只拟合物理素位有限精度的整代表。R39 的 $5,7,9$ 是跨乘行列式的下界，交比减一另含原乘积分母；研究目标仍需原匹配位的上界。#84 R26（583c47af25bab03d650f97e3f6b2b1f1f8f7240c）计算的完整辅助素数局部整测试理想恰由原 $H_Q$ 生成，故换边测试向量也没有给出 $H_Q$ 的水平非零。
+
+私库 834295e7 会 R158（c6d46f16b0532b1bc375f6bc51a5b03824102029）把 $E_{34}$ 的原 balanced 二次系数压到一个带标对数的定标极限，分子随权增长及原极限非零仍待证。d05e1c1f 会 R545（ce93067e139d4319ec9d6311858e2eb23fe077ad）给出 $E_{34}$ 普通原系数的同一有理序列，每项的特征零非零及分母增长均不排固定 $p$ 处极限零。二者没有给出这里的 $137,219$ 两行联合水平估值上界。
