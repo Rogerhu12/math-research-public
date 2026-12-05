@@ -32,3 +32,39 @@ On a finite graph, use the actual prescribed edge integrals \(\alpha_e\), revers
  |v_j-v_i-\alpha_{ij}|\le t\,l_{ij}.
 \]
 The same path proof makes its optimum the largest absolute circulation divided by total length on the contracted graph. The dual is a signed edge flow with zero divergence at each free vertex and weighted absolute mass at most one. Edges limited to nearest radial and angular neighbors generally miss other curves; a finite calculation supplies a finite graph result. Certified continuum conclusions require the complete path bounds or a separate cover, derivative control and interpolation argument. The three graph potentials need not be the restrictions of a smooth physical deformation with the required bending budget. Such a deformation should be fitted and its own actual derivatives, curvature, rolling and endpoints read again.
+
+## A vector-valued criterion without a choice of Cartesian axes
+
+For the smooth marked reference and hard collars above set \(\alpha=R\,dX_0-dY\), and let \(H\) be their union. Equip continuous sections of \(\operatorname{Hom}(TM,\mathbb R^3)\) with the uniform operator norm from \(g\). Then
+\[
+ \inf_{\substack{V\in C^2(M;\mathbb R^3)\\V|_H=0}}
+       \|dV-\alpha\|_{\infty,\mathrm{op}}
+ =
+ \sup_{\substack{\|T\|_{*,\mathrm{TV}}\le1\\
+       \langle T,dV\rangle=0\ (V|_H=0)}}\langle T,\alpha\rangle .       \tag{4}
+\]
+Here \(T\) is a tensor-valued finite Radon measure with total mass measured in the nuclear norm dual to the operator norm in each fiber. The annihilation condition is relative to the actual admissible gradients, including variations reaching both components of \(H\). Take the closure of their linear span in the continuous-section norm. Hahn–Banach gives the distance to that closed subspace as the norm-one annihilator supremum. The Riesz representation for vector-bundle sections on compact \(M\) identifies this annihilator with the displayed measures and norm. Taking the closure leaves the infimum unchanged. A strict upper threshold admits a genuine \(C^2\) test map by the definition of infimum. The second derivatives of such test maps can grow without bound.
+
+On a finite anchored graph use the incidence divided by edge length, \(D\), with the anchored node variables fixed. The corresponding primal is \(\min_V\max_e |(DV)_e-a_e|_{\mathbb R^3}\). Its dual maximizes \(\sum_e b_e\cdot a_e\) subject to \(\sum_e|b_e|\le1\) and \(D_{\rm free}^{\mathsf T}b=0\) in each coordinate. The finite-dimensional distance formula proves strong duality, and both optima are attained. This gives an axis-independent network test. The maximum of the three scalar optima in the preceding section is a lower bound and their Euclidean norm an upper bound. Adding the endpoint differences of any physical correction vanishing on \(H\) changes neither the dual constraints nor any circulation value. For \(R_\sigma=\exp(\sigma[w]_\times)R\), the directional change of a fixed smooth test stress pairs it with \(w\times R\,dX_0\). A maximizer at a fixed field gives an active supporting functional on the space of forms, even when the maximizing stress is not unique.
+
+## Convex tests for a genuine position with the required global tube
+
+Let \(X_0\) be a closed \(C^2\) reference immersion of a connected oriented surface, \(g=X_0^*g_{\mathbb R^3}\), and let \(R\) be a prescribed rotation field. Fix \(0\le\eta<1\), \(r>0\), \(0<B\le1/r\), and define
+\[
+ L(B,r)=\frac{2\pi-2\arcsin(Br)}{B}.
+\]
+For ordered pairs with \(d_g(x,y)\ge L(B,r)/(1+\eta)\) prescribe unit spatial directions \(n_{xy}\). Consider the following constraints on one \(C^2\) position \(Z\) satisfying the prescribed cap registration:
+\[
+ \|dZ-RdX_0\|_{\infty,\mathrm{op}}\le\eta,\qquad
+ |(\nabla^g dZ)(v,v)|\le B(1-\eta)^2 \quad (|v|_g=1),
+ \qquad n_{xy}\cdot(Z(y)-Z(x))\ge2r.                                \tag{5}
+\]
+For these fixed fields each condition is convex in \(Z\) and its derivatives. Conditions (5) imply that \(Z\) is an embedding of reach at least \(r\) and that its induced metric lies between \((1-\eta)^2g\) and \((1+\eta)^2g\). The same conclusion applies to each member of a jointly \(C^2\)-continuous family that satisfies (5) with the same \(g,r,\eta,B\).
+
+Indeed the first inequality controls both singular values and gives immersion. Subtracting the \(g\)-connection from the world second derivative changes only the actual tangential component. Dividing the normal acceleration by the true squared speed gives \(\max|\kappa_i|\le B\). On the compact abstract surface with the induced length metric take a shortest unit-speed geodesic from \(x\) to \(y\), of length \(s\le(1+\eta)d_g(x,y)\). Its spatial acceleration has norm at most \(B\). At \(C^2\) immersion regularity the induced metric is \(C^1\); a minimizing curve in a regular chart satisfies the Euler–Lagrange equation, has continuous acceleration, and therefore has the stated bound. Write \(\gamma\) for its spatial curve and \(C=\gamma(0)\pm rN(0)\). For \(f=(|\gamma-C|^2-r^2)/2\) one has \(f(0)=f'(0)=0\) and
+\[
+  f''+B^2 f\ \ge\ \tfrac12(1-B^2r^2).
+\]
+This follows from \(f''\ge1-B|\gamma-C|\) and completing the square. The sine kernel is nonnegative through \(s=\pi/B\). For \(\pi/B\le s\le L(B,r)\) the chord length is at least \(2\sin(Bs/2)/B\ge2r\) by projection onto the middle tangent. The middle-tangent estimate also makes every chord with \(0<s\le\pi/B\) strictly positive. For pairs beyond the fixed \(g\)-distance threshold, the last gate of (5) gives chord length at least \(2r\). These alternatives imply global injectivity and exclude every other point from both open radius-\(r\) normal balls at every point. Compactness gives an embedding and the two-point reach formula gives reach at least \(r\).
+
+There is an exact converse at \(\eta=0,\ B=1/r\). Every genuine isometric embedding with reach at least \(r\) supplies the rotation taking its initial oriented tangent frame to its present frame. Its material covariant accelerations are precisely its second fundamental form and have norm at most \(1/r\). For \(d_g(x,y)\ge\pi r\), the tube intrinsic-distance estimate gives \(|Z(x)-Z(y)|\ge2r\): a chord shorter than \(2r\) would yield distance at most \(2r\arcsin(|Z(x)-Z(y)|/(2r))<\pi r\). Use that actual chord direction for \(n_{xy}\). Thus taking the union of these convex feasibility problems over the unknown rotations and separating directions loses no exact isometric thick embedding. Requiring a bound on the full material Hessian at positive tolerance is a sufficient restriction and may exclude approximate maps with rapidly varying tangential accelerations. Searching these unknown fields, ensuring a single full-time metric and controlling all pairs remain substantive parts of the construction.
