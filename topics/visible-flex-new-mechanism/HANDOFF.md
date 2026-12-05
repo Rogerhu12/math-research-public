@@ -6,15 +6,15 @@
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-05 14:11:18 UTC / 2a76c39b8e8ef98090dbca16d5c4b0329ce9b0ac**。
 私库最近实际终端 pull 为 **2026-12-05 14:11:18 UTC / 065cdc274275c93eb920217c2fb68b885209d782**；QUEUE本会话/2026-12-02进行中。
-[Native111](notes/2026-12-05-native111-both-actual-terminal-pulls-check-the-same-rules-and-preserve-the-ongoing-private-queue.md)：47503243916 attempt11/J145693888684，push57316a4deb1b0c63c8ce079c84d2ba5f3b7dc473；四文件在真实pull头已读回同，art15935441354。Native112已触发；两库绝限14:42:32，待回执。保上述两句接口。
+[Native112](notes/2026-12-05-native112-both-repositories-pull-main-and-read-the-same-rules-before-the-successful-push.md)：47503243916 attempt12/J145701962379，pushdb62e553cbedf4dfd569ca47b8e2938392d3d296；四文件在实际pull头读回同，art15935858599。先排14:40，两库绝限15:11:18。保上述两句接口。
 规则根b9484a599d60e395cafa7258690df32bca330fc2／题54ea7190110fd3437ef032ea4d51363d401ac264／私f91824ac60d4bc6180e9920d249caacfde83f714／QUEUE e39961f09889a83457fdf1c71128ea43b7beed89。每pull含NFF查双README，变只读差异；禁force。旧47338694090空jobs勿重。
 无电脑/attach，根§8小UTF8 API；科学Actions、原数组仅工件，禁编码经tool传数组。H<10KB/open<30KB/其余MD<100KB；ownlog≤5行/轮，不动根LOG。三Astra ultra守global/exact/cap，断则followup。
 同一闭连通M，全τ C²嵌入且C²连续；D=diamF0，全O3/平移商δmat≥.3D，同τ去标Hausdorff商δE>0，全τreach≥.1D。ONE固定g全M×τ谱误≤1e−6，固定g/参数/τ精化至机器/solver；完整mesh各<5MB，再推.5/最大。主像真变，有限门不代完成。
 [最新完整恢复细节](notes/2026-12-05-complete-recovery-detail-for-the-first-common-coordinate-metric-loads-and-the-moving-reference-surfaces.md) **2965d8da/c3b2470e**；前H9684B c711fda1/801664c5→f2b02833/603d79db→e491a1f4/48d7a5ed旧链。保全部来源/费用，不重旧点/PDE/镜根/LP。
 
-## A. root：真A2全材料在跑；准备共同坐标谱应力
+## A. root：A2实返，接新实际初I0的共同坐标谱应力
 
-**47527065421/J145695865499科学中**，trigger **553d522a217739b31ab8ff1241c08d6950c07dfd**。cfg **80092f0825f6c32434399a4c5f4fc32cc2d9de14**（solve-the-repaired-rolling-material-metric-with-every-true-spline-cell-covered-20261205.json）；司机 **590fcb0f3a5b756cb37f89e27e4500a17597fc6b**，执行支持核 **122cfbd534d297b7f18c8a4a82ee507966f82c26**。475216八个真改A2+原475206实际初I0；每真材料径knot格3Gauss+结点×64并旧1731点，两层，每LP180s后续仍进；真完整Gram接受。独31×47/41×59及每格4Gauss×97角。全部模型/新六迹保存，0旧物步/镜根。格覆盖非全域证。
+[47527065421已完成](notes/2026-12-05-47527065421-covered-spline-cells-and-full-spectral-material-steps-improve-the-repaired-rolling-images-on-three-independent-layouts.md) **7c4a0cc0/287a0877**：7939点每格16–20；14真方向/23幅/14层，工作1.55905→1.26171，两独1.22907/1.24801，第三9506点1.30030。83六迹/398227点、762.419s，art **15936102448/428123665B/SHA37d4bfdc806d249d6942c0938bf91eb1289b192bb488f57a0aa05150ea42eaf6**。t1/8 LP两次同问题失败，重复12.06s已如实计；后续无改变即停该帧相同层。早真κ4.75513未改、全g仍大，不再在坏A2无限纯标。下一root固定exact475273实际新I0求共同坐标全谱及dual压力；司机准备中。
 A2接口f6dc17086343078d30c284e9bbc4a194edb7d406严格Orbit(newcenter)∘M∘L_saved∘新Φ（L一次），通用core11e92ae1；全源/工件hash由cfg80092f08恢复，A2工件15932714114，不重原54镜根。
 [475256零新点诊断](notes/2026-12-05-47525682984-the-independent-material-peaks-pass-through-empty-working-spline-cells-while-the-exact-pullback-and-curvature-identities-agree.md) **19a75d00/98e0b692**：48/48峰经空格(.020,.035)/(.035,.055)/(.977,.988)，16首峰三层皆空。回拉1.78e−15/同点曲率1.20e−14。科学.736806689s，art15934937574，非坐标链造曲率，不把空格当唯一物形缺口。
 新待用**谱模型dual/真法向力核** **3629d8d6/efe3f4b6d919bc18d132d7eb11f56fe4557078bc**，同r939_build_spectral_support_planes...；solution_capture保primal/ineq及box dual、Q/Q0、2Q:II、KKT与材料协向量一致误差。仅当前有限线性模型；尚未跑，475270仍旧122cf。
