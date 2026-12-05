@@ -124,7 +124,7 @@ def run(args):
         if i>=args.start and (i-args.start)%args.stride==0:
             E,H,delta=point_majorants(pol,end,F,fe,re,i,cells[i],m,rerr,rt,N,p,h,fun)
             result.append(np.concatenate([[i],data[:7],E.ravel(),H.ravel(),delta.ravel()]))
-            if len(result)==1 or (len(result)%128==0):print(json.dumps({'checked':i,'physicalResidual':E.tolist(),'physicalJets':H.tolist()}),flush=True)
+            if len(result)==1 or (len(result)%128==0):print(json.dumps({'checked':i,'physicalResidual':E.astype(float).tolist(),'physicalJets':H.astype(float).tolist()}),flush=True)
         state=end
     np.savez_compressed(args.output,rows=np.array(result),header=np.array([M,J,N,d,h,rt,*re,*fe]))
     if args.stop==J:np.savez_compressed(args.output+'.rim.npz',state=state,F=F,FE=fe)
