@@ -133,7 +133,13 @@ class Fit:
             lo=np.maximum(-trust,(-self.layer.box-a)/self.ls);hi=np.minimum(trust,(self.layer.box-a)/self.ls)
             bounds.extend(zip(lo.ravel(),hi.ravel()))
         bounds.extend([(0,None)]*(4*(nf+1)))
-        res=linprog(cost,A_ub=sparse.vstack(rows),b_ub=np.asarray(rhs),bounds=bounds,method='highs')
+        # A small absolute-control cost removes undetermined saturated coefficients in weakly measured cells.
+        F=sparse.vstack(rows,format='csr');Id=sparse.eye(self.nc,format='csr')
+        padding=sparse.csr_matrix((self.nc,total-self.nc))
+        absrows=sparse.vstack((sparse.hstack((Id,padding,-Id)),sparse.hstack((-Id,padding,-Id)))
+        F=sparse.vstack((sparse.hstack((F,sparse.csr_matrix((F.shape[0],self.nc)))),absrows),format='csr')
+        cost=np.r_[cost,np.full(self.nc,self.op['l1']/self.nc)]
+        res=linprog(cost,A_ub=F,b_ub=np.r_[rhs,np.zeros(2*self.nc)],bounds=bounds+[(0,None)]*self.nc,method='highs')
         if not res.success:
             return C,A,dict(before=oldstate,reason=res.message,accepted=0.,trials=[]),np.zeros_like(C),np.zeros_like(A)
         vec=res.x[:self.nc].reshape(self.na,self.n)*self.scale
