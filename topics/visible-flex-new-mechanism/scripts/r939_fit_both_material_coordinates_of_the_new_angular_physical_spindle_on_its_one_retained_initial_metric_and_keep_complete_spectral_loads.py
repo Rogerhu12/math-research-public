@@ -52,6 +52,11 @@ def main():
         book['physical_definition']=definition;(out/'physical-definition.json').write_text(definition+'\n')
         surfaces=[mat.Cached(Frame(M,t,op['physical_chunk']),i,out,counts,definition+';time='+str(t))
                   for i,t in enumerate(times)]
+        restored=[]
+        for path in sorted(args.input.glob('resume-actual-common-frame-*.npz')):
+            frame=int(path.name.split('-')[-2])
+            surfaces[frame].restore_cache(path);restored.append(dict(frame=frame,file=file_record(path)))
+        if restored:emit('restored_complete_actual_jets',dict(files=restored,old_calls_repeated=0))
         with np.load(args.input/'actual-fixed-initial-full-work-six-jet.npz') as d:
             oldx=d['x'];oldu=d['u'];oldW=d['W'];oldG=d['G'];oldhash=str(d['reference'])
             oldcuts=d['cuts'];occupancy=d['occupancy']
@@ -66,7 +71,7 @@ def main():
             ids=np.unique(np.r_[np.argsort(hot)[-12:],np.argsort(bend)[-8:],
                                np.linspace(11,len(hot)-13,9).astype(int)])
             extra_x=d['x'][ids];extra_u=d['u'][ids]-PER/4
-            extra_G=GG[ids];audit_X=d['X'][ids];audit_T=d['T'][ids];audit_II=d['II'][ids]
+            extra_G=GG[ids];audit_X=d['X'][ids];audit_T=d['T'][ids];audit_N=d['N'][ids];audit_II=d['II'][ids]
             extreme=int(np.argmax(hot))
             emit('retained_actual_hot_point',dict(points=len(ids),x=float(d['x'][extreme]),
                 u=float((d['u'][extreme]-PER/4)%PER),z=float(d['X'][extreme,2]),
@@ -107,10 +112,16 @@ def main():
                 Y=mat.unpack(W[:,-len(extra_x):])
                 errX=float(np.max(abs(Y['X']-audit_X)))
                 errT=float(np.max(abs(Y['T']-audit_T)))
-                NN,IIF=fundamental(Y);errII=float(np.max(abs(IIF-audit_II)))
+                NN,IIF=fundamental(Y)
+                alignment=np.einsum('ni,ni->n',NN,audit_N)
+                errN=float(np.max(abs(np.linalg.norm(audit_N,axis=1)-1.)))
+                signed=-np.einsum('nk,nijk->nij',audit_N,Y['acc'])
+                errII=float(np.max(abs(signed-audit_II)))
                 emit('retained_new_world_audit',dict(frame=i,position=errX,tangent=errT,second_form=errII,
+                    stored_normal_unit_error=errN,stored_to_cross_normal_alignment=[float(alignment.min()),float(alignment.max())],
+                    cross_convention_second_form_difference=float(np.max(abs(IIF-audit_II))),
                     points=len(extra_x),common_angle_shift=PER/4))
-                if errX>2e-9 or errT>2e-8 or errII>2e-7:
+                if errX>2e-9 or errT>2e-8 or errII>2e-7 or errN>2e-10 or np.max(abs(abs(alignment)-1))>2e-10 or alignment.min()*alignment.max()<0:
                     raise ArithmeticError('New whole-time physical adapter disagrees with retained common material data')
             for stage in range(op['layers']):
                 layer=mat.Layer(op['knots'],op['angular'],op['derivative_entry_bound'])
