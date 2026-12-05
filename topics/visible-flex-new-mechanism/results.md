@@ -119,3 +119,8 @@
 - [Four physical steps lower both closed spectral readings](notes/2026-12-05-47565476485-the-first-four-physical-steps-lower-the-closed-intrinsic-spectral-discrepancy-on-both-spindle-meshes.md). At the terminal frame the fine quotient fell to 1.0371961 and the measured peak curvature to 3.22921. [One quadratic inner support](notes/2026-12-05-47565509641-one-positive-quadratic-potential-separates-the-sampled-inner-parallel-of-the-corrected-initial-spindle.md) has a .198438 sample margin. [115,767 new true initial two-jets and complete donor controls](notes/2026-12-05-47566336882-the-complete-initial-spindle-donors-and-a-higher-free-bridge-curvature-are-measured-in-three-new-charts.md) locate a free curvature of 2.80804243, above the former sufficient radius budget at .35625.
 
 - [Wider continuations of the registered helicoidal spindle](results/R939-wider-helicoidal-spindle-continuations-reduce-the-bending-on-five-layouts-and-a-polar-support-bound-separates-the-enlarged-collars.md) — run 47566222954. Five frozen-metric layouts give peak curvature 2.639992 at the existing metric/ball peaks. Both enlarged cap disks clear all signed opposite balls after time .010633472.
+
+## 2026-12-05 20:45 UTC：新初的精确支撑部件与实际同步
+
+- [两共享周期支持和两完整经线](results/R939-the-resealed-periodic-supports-are-strictly-convex-and-both-complete-scalar-meridians-stay-inside-their-radius-target.md)：47563582862给真2π支持ρ>0及完整标量经线radius<1.781；仅四部件，完整混合/端替换仍待认证。
+- [Native125实际双pull及持久提交引用](notes/2026-12-05-native125-actual-pulls-five-nonfastforward-rebases-and-a-durable-readme-reference.md)、[第三共享限流与恢复](notes/2026-12-05-third-shared-api-limit-and-cached-new-support-and-relative-metric-work.md)：恢复后已补交，无旧科学重算。
