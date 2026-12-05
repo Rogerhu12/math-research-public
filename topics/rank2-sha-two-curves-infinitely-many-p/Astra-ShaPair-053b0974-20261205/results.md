@@ -281,3 +281,8 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 ## R55补篇：同一真实角表的Gaussian平移及平均误差
 
 完整证明：[原角表平移](results/R55-supplement-transporting-the-complete-angular-sums-through-gaussian-dilations.md)。任意old-good primitive a把原H最短v送到av/g，g为实际坐标gcd，真weight恰w(a)w(v)g；给同一H上的完整原S([a])公式及split-prime精确整除层测试。逐a误差O(hU²log²U/√q)，Gaussian divisor+真实off-row lattice的全池平均降至hU q^(−1/2+o(1))，β33/64可测U≤q^(1/64−ε)。对所有小a反向互素的rough columns，各固定d的矩阵准确只读w(v)x(v)、w(v)两矩，故不能仅以小平移宣布rational主方向独占。中段群分布仍未付。
+
+
+## R56：真代数旧点列、全product原像及实际极点
+
+完整证明：[原旧点与真代数列](results/R56-algebraic-old-mark-columns-and-the-actual-original-poles.md)。同旧作用的惯素差（亦可取两惯素乘积B≡1 modM的单D_B）给与R52完全同good局部像的全球代数三角基，未把HNF completion冒充代数。有限成功S下原修正K=J−E1−E2在所有annuli/tame块的两单轴像交恰full product，统一Gauss界合shell给真整矩阵。原完整J的crossed算子(bV−U)(bU−V)精确清旧水平/垂直极且保pooled像；真实nearest residue非零。规范单B逆元有确切additive首极B^sT*、同几何点短lift正则；B大时native半径恰1/√2且四处平方根branch。其它原像的真旧轨迹值可绝对收敛，仍不供共同邻域的解析延拓/全位净盈余。

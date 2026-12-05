@@ -85,3 +85,6 @@ R55已把原角未知明确成每个实际coset的共同指数小正值约束。
 
 
 R55平移补篇保原表并将全池平均dilation误差降一份U，可测q^(1/64−ε)大小的真Gaussian marks。但共同rough columns对每d仍准确只有两矩，包含v=1，尚无排除其signed抵消的依据。继续原子群中段/真正长mark控制。
+
+
+R56把代数finite-jet基、full product像、crossed真实清旧极与canonical inverse延拓全部付清；固定B的首极B^sT*与短lift不同，native首branch恰1/√2，证明不能从形式旧点零值推出整germ旧点零值。剩余同一global对象的全位净预算仍待；raw J的sigma清极不自动清有限S entire修正后的K。

@@ -453,3 +453,6 @@ R55对原两positive odd branch给exact全coset等值与原短线公式。支撑
 
 
 R55 shifted coset已在一个H表上给所有gcd层，平均误差省U而未移除rough列；每固定d共同rough块rank≤2不是原NV。此改进供后续amplification，不能单独算完成一个未付中段估计。
+
+
+R56原像的代数身份与局部shell product已不是缺口；实际正则旧点值的绝对收敛也已付。欠的是同一germ到旧点邻域的共同延拓或独立全位高度下界，canonical analytic inverse在同一点不同lift的真实极行为精确展示其界线。ordinary生成覆盖/非principal分量不能因换单B而省略。
