@@ -1,0 +1,26 @@
+{
+  "work_plan": [
+    "parameters/fold_a60_preserved_chord_actual24_material_work_4f20805d.json",
+    "37b81e326c3719193fec7c02516ef7d45d68d70abc1dd59e43fcf7e0ae48d09b"
+  ],
+  "actual_work": {
+    "producer": "47455070554/1/fold-a60-complete-328-G3-selected-fixed-material-and-actual-G5/15904754821/dd886d3befc17105975739e599a273ba9af1d270797ea6250a1863b1f0e8f137",
+    "manifest_sha256": "0fa0bf73c0db0c7816e2d5569aa7c77e15c02ff1dd85a88493610d0f51674d52",
+    "members": {
+      "exact_field_material_work.json": "0ee5760f953051bf9e24d7357b92f30bb7542699304a004046ae42fd75306f3e",
+      "actual_field.npz": "cda13725a5aafc9a7b7abfa40218673ffaa0c675de8381433a9ca3e21652552a",
+      "G3_exact_field.npz": "74264545542e380b9865797caefd49c2e80afaf3eb6fd894c03a4c8ff5c4b270",
+      "G5_exact_field.npz": "7940fcec1e8a1b8876e14754d8e5ddc7f91dad1d19d2bdd459fd3f2675f352b8"
+    }
+  },
+  "operators": {
+    "scripts/fold_a60_preserve_actual_chord_frame_4f20805d.py": "f5b50b7d888b24fcd688e5be4e891e4149fa5ad23c62aa847268df1d861436e1",
+    "scripts/fold_a60_exact_field_common_material_work_4f20805d.py": "5dd4169e81866cf52cbf883ca1905d274a726b8350d79058dff4dfa28704d5de",
+    "scripts/fold_a60_common_chord_measured_section_frame_4f20805d.py": "767454b65160d937fdafea28cc7f1b2335e1f78efbe4983da5b7a0a7d790a975",
+    "scripts/fold_a60_actual_3745_fixed_section_relaxation_4f20805d.py": "edf4f06cf4558bf40e5153fde41eac910a90e5c925ae86a84bfbad6a4b0131a8",
+    "scripts/amplitude_archived_canonical_material_frame_4f20805d.py": "2f5e033d8a168600a5bcf99df1917d416b34fbd9468cfc68b3896f5c33871820",
+    "scripts/amplitude_private_mapped_samples_4f20805d.py": "1058c357336a7624dbde3932ab1dbc07bbfa6f883f5831df8f2ade1fdab0358a",
+    "scripts/fold_single_phase_section_relax_4f20805d.py": "5bffc73dae3e254ec7a056704f4cd75adf356f823b12ef81d451f95be0212bbb",
+    "scripts/fold_a60_actual_M9_one_phase_section_4f20805d.py": "c3d20c0b835df8f5b9cd2dc3d1139c69220a0fc2ad9dcddf28cdb27ba637927e"
+  }
+}

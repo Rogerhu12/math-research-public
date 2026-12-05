@@ -1,56 +1,28 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 163: start the H060 fixed-finger/synchronous-end history at its own natural A through 10 degrees; assess the compliant synchronous return-90 field in its own captured physical model and fine contact pads; continue the real D150 return-150 state and H010 phase history from its accepted 45-degree zero event. Publish H010/H020 endpoint comparisons, D150 actual history, the same-thickness H150/D150 comparison and the updated engineering report. Recover original archived run manifests exactly before numerical readers.",
+  "purpose": "Extension 164: compute real relaxed fixed-amplitude sections at alpha 30 degrees and h 0.00365 mm, relax the measured alpha 60 common-material field in its full feasible section, and release either hand from the actual H060 compliant-finger/free-lower-end 270-degree held state. Publish measured H020 K16-to-K20 comparisons and the six zero-amplitude endpoint classifications. These are conditional physical continuations with the original stationarity and adjacent-level gates.",
   "jobs": [
     {
-      "name": "contact-H060-fixed-sync-actual-phase632-fine-pads-from-A-to-10",
-      "script": "contact_H060_fixed_sync_from_natural_A_phase632_4f20805d.py",
+      "name": "fold-a30-K81-M9-plus24-h00365-two-real-sections-and-conditional-third",
+      "script": "fold_a30_joint_h00365_adaptive_sections_4f20805d.py",
       "args": [
-        "--registration",
-        "{task}/parameters/contact_H060_fixed_sync_from_natural_A_phase632_4f20805d.json",
-        "--registration-sha256",
-        "0afaf323e312cb88a1ada74855d3e975afe82c5738b340b56dc57ad145f02f43",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--through-index",
-        "2",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4",
+        "--request",
+        "parameters/fold_a30_joint_h00365_adaptive_sections_4f20805d.json",
+        "--request-sha",
+        "7f6de5405ad095632a4442f542be4c02937e18aa4a7e6026b6131ddb3fd4b4fc",
         "--minutes",
         "270"
       ]
     },
     {
-      "name": "contact-H060-soft-sync-return90-real-634-fine-pads-and-mapped-free270",
-      "script": "contact_H060_soft_sync_return90_fine_pads_and_halfturn_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H060_soft_sync_return90_fine_pads_and_halfturn_4f20805d.json",
-        "--registration-sha256",
-        "168bd4993ee86af0f518e025edc738e33256a197b5e925b42266e0060e5b4ca9",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "D150-return150-actual-iteration11-zero-face-history",
-      "script": "amplitude_D150_actual_zero_face_history_4f20805d.py",
+      "name": "fold-a60-exact-chord-3745-common-material-fixed-wall-and-amplitude-relax",
+      "script": "fold_a60_actual_3745_fixed_section_relaxation_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -59,20 +31,16 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_D150_actual_zero_face_history_step5_4f20805d.json",
+        "parameters/fold_a60_actual_3745_fixed_section_relaxation_4f20805d.json",
         "--plan-sha",
-        "4a791e3ee0e2a1fb89b0792dd6c0133029ec0e3785365e59b3b0a83dc52fee5b",
+        "7c8c9d4395a4c6493b285f41cf2a6a5fada6e3003e8e5c01e82563e2a2396035",
         "--minutes",
-        "270",
-        "--max-steps",
-        "65",
-        "--resume",
-        "47419595031/1/D150-own-actual-zero-face45-and-original-outgoing-return-history/15906266130/fdab2b2251fc680215622a77c3025d9fa4e329c53be4d5c1c7442fe45dc5efa6"
+        "270"
       ]
     },
     {
-      "name": "H010-own-45-degree-zero-face-actual-outgoing-and-return-history",
-      "script": "amplitude_H010_actual_zero_face_history_4f20805d.py",
+      "name": "contact-H060-soft-free270-measured635-two-releases",
+      "script": "contact_H060_soft_free270_release_actual635_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -80,16 +48,16 @@
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/amplitude_H010_actual_zero_face_history_step5_4f20805d.json",
-        "--plan-sha",
-        "f5815382ded3fb967db32314b6070152ae3541c28d4df9d07da8ece68facd075",
+        "--registration",
+        "{task}/parameters/contact_H060_soft_free270_release_actual635_4f20805d.json",
+        "--registration-sha256",
+        "edb6798433f2e55fb53660d9c381c616757fd548681e607614489a15c61ceb8d",
         "--minutes",
         "270",
-        "--max-steps",
-        "65",
-        "--resume",
-        "47404844908/1/H010-actual-35deg-iteration65-cached-G3-inverse-continue/15891890279/f56d124e2e445b5f31fc0606837d04e4ef0ece869dc77311ed20a3666dffaa8c"
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4"
       ]
     }
   ]
