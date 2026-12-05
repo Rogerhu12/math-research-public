@@ -1,0 +1,304 @@
+name: Correct the complete polar position on the common metric by Cartesian Poisson fields and material maps
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-change-the-whole-polar-immersion-by-cartesian-poisson-fields-and-both-material-labels-20261205.yml'
+      - 'topics/visible-flex-new-mechanism/computations/20261205-whole-cartesian-poisson-changes-of-the-latest-polar-surface-on-a-verified-common-reference.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  read:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 240
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/20261205-whole-cartesian-poisson-changes-of-the-latest-polar-surface-on-a-verified-common-reference.json
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_move_the_new_registered_polar_surface_by_its_actual_first_and_second_principal_jets_and_two_positive_material_maps.py
+            /topics/visible-flex-new-mechanism/scripts/r939_correct_the_actual_cartesian_conductivity_residual_by_a_smooth_poisson_field_on_both_registered_material_layouts.py
+            /topics/visible-flex-new-mechanism/scripts/r939_read_the_full_material_hopf_differential_and_its_tangential_poisson_source_in_the_fixed_polar_reference.py
+            /topics/visible-flex-new-mechanism/scripts/r939_decompose_the_full_polar_strain_and_move_the_surface_by_a_smooth_normal_field_and_two_material_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r938_control_finite_cartesian_shape_changes_with_the_actual_covariant_accelerations_and_two_moving_normal_ball_tests.py
+            /topics/visible-flex-new-mechanism/scripts/r938_select_one_complete_positive_reference_for_the_physical_capacity_curvature_fields_while_preserving_both_hard_openings_and_the_full_material_strain_bounds.py
+            /topics/visible-flex-new-mechanism/scripts/r938_measure_the_entire_intrinsic_metric_defect_from_one_capacity_potential_and_project_the_signed_gauss_density_onto_radial_functions.py
+            /topics/visible-flex-new-mechanism/scripts/r938_measure_the_signed_gauss_area_in_intrinsic_capacity_coordinates_and_differentiate_its_complete_shape_and_trial_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r938_localize_the_true_spatial_normal_loads_of_annular_boundary_energies_and_build_compact_cartesian_bends.py
+            /topics/visible-flex-new-mechanism/scripts/r938_compose_two_positive_polar_material_coordinates_and_differentiate_both_complete_stretches_under_a_world_jet_change.py
+            /topics/visible-flex-new-mechanism/scripts/r938_change_the_first_and_second_cartesian_jets_at_actual_principal_stretch_bend_and_ball_witnesses_of_the_complete_polar_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r938_solve_for_a_whole_positive_angular_material_label_and_a_free_latitude_radius_in_two_exact_finite_amplitude_cones.py
+            /topics/visible-flex-new-mechanism/scripts/r938_correct_a_whole_polar_material_foliation_and_certify_the_gauss_curvature_of_its_reciprocal_radius.py
+            /topics/visible-flex-new-mechanism/scripts/r938_reconstruct_a_radial_conformal_metric_from_the_full_polar_capacity_area_profile_and_both_principal_stretches.py
+            /topics/visible-flex-new-mechanism/scripts/r938_measure_the_mixed_physical_area_modes_of_the_capacity_potential_and_the_free_winding_angle_on_the_whole_polar_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_recover_the_multimode_dirichlet_form_and_its_spatial_derivative_on_both_complete_registered_polar_rims.py
+            /topics/visible-flex-new-mechanism/scripts/r938_translate_the_entire_hard_polar_disk_and_fit_the_gauss_curvature_of_the_lower_registered_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_check_the_two_material_spline_rows_on_every_angular_cell_and_keep_nonlocal_spatial_chord_witnesses_in_the_fit.py
+            /topics/visible-flex-new-mechanism/scripts/r938_apply_registered_chord_length_constraints_to_both_physical_endpoints_and_both_inverse_material_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r938_measure_nonlocal_material_stretch_by_separating_the_ends_of_true_spatial_chords_on_the_full_fixed_polar_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_vary_the_two_forward_material_labels_and_localized_cartesian_bends_of_the_full_half_shoulder_annulus_together.py
+            /topics/visible-flex-new-mechanism/scripts/r938_restore_the_prescribed_circumference_on_complete_physical_latitudes_using_positive_chord_densities_and_their_actual_radial_two_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r938_measure_and_vary_the_actual_two_sided_penetration_depth_on_the_full_material_annulus_after_a_circumference_change.py
+            /topics/visible-flex-new-mechanism/scripts/r938_change_all_three_cartesian_fields_on_the_diagonal_shoulder_annulus_under_its_fixed_material_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r938_complete_the_two_extended_diagonal_shoulder_developments_and_the_cartesian_annuli_on_the_frozen_half_arclength_reference.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_full_larger_negative_shoulder_to_half_arclength_and_replace_the_retired_flat_polar_reference.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_full_negative_cauchy_collar_of_the_signed_polar_metric_and_attach_one_integrated_spatial_field_to_the_whole_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_follow_the_flat_normal_rulings_from_the_saved_signed_cauchy_rim_and_restore_an_angularly_regular_full_polar_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_vary_the_complete_signed_polar_world_and_both_registered_material_coordinates_at_the_lower_bending_peak.py
+            /topics/visible-flex-new-mechanism/scripts/r938_build_the_full_positive_radius_world_at_both_new_meridians_using_transverse_curvature_at_constant_physical_height.py
+            /topics/visible-flex-new-mechanism/scripts/r938_construct_one_complete_positive_radius_height_graph_between_the_true_nonround_polar_disk_and_larger_shoulder.py
+            /topics/visible-flex-new-mechanism/scripts/r938_change_the_whole_larger_waist_height_graph_and_its_two_material_coordinates_under_true_principal_curvature_and_normal_support.py
+            /topics/visible-flex-new-mechanism/scripts/r938_restart_the_saved_diagonal_cauchy_fields_and_reconstruct_one_tensor_hermite_negative_shoulder_at_original_material_labels.py
+            /topics/visible-flex-new-mechanism/scripts/r938_develop_the_full_relief_waist_in_fixed_turning_labels_and_a_rising_negative_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r938_rebuild_the_full_registered_shoulder_annulus_at_a_lower_true_cap_and_reduce_its_actual_gauss_and_metric_errors.py
+            /topics/visible-flex-new-mechanism/scripts/r938_select_a_complete_rotational_lapse_and_squared_radius_from_the_schur_intervals_of_a_lower_polar_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_gauss_budget_and_both_true_latitude_means_on_either_schur_fitted_polar_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r938_correct_the_actual_principal_normal_curvatures_on_the_new_polar_metric_at_selected_free_material_stations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_pull_the_two_spatial_material_derivatives_and_whole_chord_intervals_back_to_one_frozen_nonconstant_polar_lapse.py
+            /topics/visible-flex-new-mechanism/scripts/r938_update_the_full_lowered_polar_world_and_both_material_labels_on_a_frozen_nonconstant_metric_with_local_principal_bends.py
+            /topics/visible-flex-new-mechanism/scripts/r938_evaluate_general_horizontal_support_sections_and_recover_the_true_spatial_jet_in_world_azimuth.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_two_material_coordinates_and_the_physical_height_support_to_one_rotational_metric_on_the_lowered_polar_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r938_move_the_entire_lowered_polar_surface_in_three_physical_cylindrical_coordinates_and_recompute_its_material_and_curvature_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_eliminate_the_free_endpoint_position_and_frame_of_many_paths_from_the_registered_shoulder.py
+            /topics/visible-flex-new-mechanism/scripts/r938_measure_joint_displacement_and_parallel_tangent_moments_on_the_whole_material_grid_of_a_polar_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r938_control_the_entire_covariant_hessian_of_one_cartesian_material_map_while_varying_all_three_true_position_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_three_global_cylindrical_displacements_and_both_material_maps_to_actual_bending_and_contact_of_the_lowered_polar_surface.py
+            /topics/visible-flex-new-mechanism/computations/20261205-whole-cartesian-poisson-changes-of-the-latest-polar-surface-on-a-verified-common-reference.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install pinned numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - name: Recover and verify the complete stored physical and material position
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for retry_delay in 1 3 8 16 24; do
+            if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/15883454149/zip" > "$RUNNER_TEMP/larger-shoulder.zip"; then break; fi
+            sleep "$retry_delay"
+          done
+          python - <<'PY'
+          import hashlib,json,os,zipfile
+          from pathlib import Path
+          temp=Path(os.environ['RUNNER_TEMP'])
+          cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_text())
+          inp=cfg['input_archive'];op=cfg['operator'];a=temp/'larger-shoulder.zip'
+          assert a.stat().st_size==inp['bytes']
+          with a.open('rb') as f:assert hashlib.file_digest(f,'sha256').hexdigest()==inp['sha256']
+          folder=temp/'registered';folder.mkdir()
+          with zipfile.ZipFile(a) as z:
+              abi={Path(n).name:n for n in z.namelist()}
+              for k in [op['parent_world'],op['collar']]:
+                  raw=z.read(abi[k['name']]);assert len(raw)==k['bytes'] and hashlib.sha256(raw).hexdigest()==k['sha256']
+                  (folder/k['name']).write_bytes(raw)
+          PY
+      - name: Restore the previous selected complete affine world
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for retry_delay in 1 3 8 16 24; do
+            if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/15884710640/zip" > "$RUNNER_TEMP/saved-affine.zip"; then break; fi
+            sleep "$retry_delay"
+          done
+          python - <<'PY'
+          import hashlib,json,os,zipfile
+          from pathlib import Path
+          root=Path(os.environ['RUNNER_TEMP']);cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_text())
+          meta=cfg['affine_archive'];a=root/'saved-affine.zip';st=cfg['operator']['affine_parent']
+          with a.open('rb') as f:assert a.stat().st_size==meta['bytes'] and hashlib.file_digest(f,'sha256').hexdigest()==meta['sha256']
+          with zipfile.ZipFile(a) as data:
+              abi={Path(n).name:n for n in data.namelist()};raw=data.read(abi[st['name']])
+              assert len(raw)==st['bytes'] and hashlib.sha256(raw).hexdigest()==st['sha256']
+              (root/'registered'/st['name']).write_bytes(raw)
+          PY
+      - name: Verify the accepted circumference correction and its six further spatial updates
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for retry_delay in 1 3 8 16 24; do
+            if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/15885039171/zip" > "$RUNNER_TEMP/saved-circumference.zip"; then break; fi
+            sleep "$retry_delay"
+          done
+          python - <<'PY'
+          import hashlib,json,os,zipfile
+          from pathlib import Path
+          root=Path(os.environ['RUNNER_TEMP']);cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_text())
+          meta=cfg['circumference_archive'];a=root/'saved-circumference.zip';st=cfg['operator']['circumference_parent']
+          with a.open('rb') as f:assert a.stat().st_size==meta['bytes'] and hashlib.file_digest(f,'sha256').hexdigest()==meta['sha256']
+          with zipfile.ZipFile(a) as data:
+              abi={Path(n).name:n for n in data.namelist()};raw=data.read(abi[st['name']])
+              assert len(raw)==st['bytes'] and hashlib.sha256(raw).hexdigest()==st['sha256']
+              (root/'registered'/st['name']).write_bytes(raw)
+          PY
+      - name: Restore the complete lowered cap and the two material coordinates after its six accepted steps
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for retry_delay in 1 3 8 16 24; do
+            if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/15890618406/zip" > "$RUNNER_TEMP/previous-joint-world.zip"; then break; fi
+            sleep "$retry_delay"
+          done
+          python - <<'PY'
+          import hashlib,json,os,zipfile
+          from pathlib import Path
+          root=Path(os.environ['RUNNER_TEMP']);cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_text())
+          meta=cfg['joint_archive'];a=root/'previous-joint-world.zip';st=cfg['operator']['spatial_label_parent']
+          with a.open('rb') as f:assert a.stat().st_size==meta['bytes'] and hashlib.file_digest(f,'sha256').hexdigest()==meta['sha256']
+          with zipfile.ZipFile(a) as data:
+              abi={Path(n).name:n for n in data.namelist()};raw=data.read(abi[st['name']])
+              assert len(raw)==st['bytes'] and hashlib.sha256(raw).hexdigest()==st['sha256']
+              (root/'registered'/st['name']).write_bytes(raw)
+          PY
+      - name: Verify and restore the independent two-function rotational metric
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for retry_delay in 1 3 8 16 24; do
+            if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/15892735233/zip" > "$RUNNER_TEMP/frozen-rotational-metric.zip"; then break; fi
+            sleep "$retry_delay"
+          done
+          python - <<'PY'
+          import hashlib,json,os,zipfile
+          from pathlib import Path
+          root=Path(os.environ['RUNNER_TEMP']);cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_text())
+          meta=cfg['clock_archive'];a=root/'frozen-rotational-metric.zip';st=cfg['operator']['clock']
+          with a.open('rb') as f:assert a.stat().st_size==meta['bytes'] and hashlib.file_digest(f,'sha256').hexdigest()==meta['sha256']
+          with zipfile.ZipFile(a) as data:
+              abi={Path(n).name:n for n in data.namelist()};raw=data.read(abi[st['name']])
+              assert len(raw)==st['bytes'] and hashlib.sha256(raw).hexdigest()==st['sha256']
+              (root/'registered'/st['name']).write_bytes(raw)
+          PY
+      - name: Restore the independently selected reference on its complete hard openings
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for retry_delay in 1 3 8 16 24; do
+            if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/15903347793/zip" > "$RUNNER_TEMP/last-frozen-position.zip"; then break; fi
+            sleep "$retry_delay"
+          done
+          python - <<'PY'
+          import hashlib,json,os,zipfile
+          from pathlib import Path
+          root=Path(os.environ['RUNNER_TEMP']);cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_text())
+          meta=cfg['earlier_selected_clock_archive'];a=root/'last-frozen-position.zip';items=[cfg['operator']['continued_conformal_clock']]+cfg['operator']['original_lift_inputs']
+          with a.open('rb') as f:assert a.stat().st_size==meta['bytes'] and hashlib.file_digest(f,'sha256').hexdigest()==meta['sha256']
+          with zipfile.ZipFile(a) as data:
+              abi={Path(n).name:n for n in data.namelist()}
+              for st in items:
+                  raw=data.read(abi[st['name']]);assert len(raw)==st['bytes'] and hashlib.sha256(raw).hexdigest()==st['sha256']
+                  (root/'registered'/st['name']).write_bytes(raw)
+          PY
+      - name: Restore and verify the active metric used by the inherited physical fields
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for retry_delay in 1 3 8 16 24; do
+            if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/15913174479/zip" > "$RUNNER_TEMP/last-frozen-position.zip"; then break; fi
+            sleep "$retry_delay"
+          done
+          python - <<'PY'
+          import hashlib,json,os,zipfile
+          from pathlib import Path
+          root=Path(os.environ['RUNNER_TEMP']);cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_text())
+          meta=cfg['parent_active_reference_archive'];a=root/'last-frozen-position.zip';items=[cfg['operator']['parent_active_conformal_reference']]
+          with a.open('rb') as f:assert a.stat().st_size==meta['bytes'] and hashlib.file_digest(f,'sha256').hexdigest()==meta['sha256']
+          with zipfile.ZipFile(a) as data:
+              abi={Path(n).name:n for n in data.namelist()}
+              for st in items:
+                  raw=data.read(abi[st['name']]);assert len(raw)==st['bytes'] and hashlib.sha256(raw).hexdigest()==st['sha256']
+                  (root/'registered'/st['local_name']).write_bytes(raw)
+          PY
+      - name: Restore the complete last measured position and its two labels
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for retry_delay in 1 3 8 16 24; do
+            if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/15916547627/zip" > "$RUNNER_TEMP/last-frozen-position.zip"; then break; fi
+            sleep "$retry_delay"
+          done
+          python - <<'PY'
+          import hashlib,json,os,zipfile
+          from pathlib import Path
+          root=Path(os.environ['RUNNER_TEMP']);cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_text())
+          meta=cfg['physical_archive'];a=root/'last-frozen-position.zip';items=cfg['operator']['last_surfaces'] + cfg['operator']['archived_boundary_data'] + [cfg['operator']['prior_principal_stage']] + ([cfg['operator']['accepted_common_conformal_reference']] if cfg['operator']['accepted_common_conformal_reference']['sha256']!=cfg['operator']['parent_active_conformal_reference']['sha256'] else [])
+          with a.open('rb') as f:assert a.stat().st_size==meta['bytes'] and hashlib.file_digest(f,'sha256').hexdigest()==meta['sha256']
+          with zipfile.ZipFile(a) as data:
+              abi={Path(n).name:n for n in data.namelist()}
+              for st in items:
+                  raw=data.read(abi[st['name']]);assert len(raw)==st['bytes'] and hashlib.sha256(raw).hexdigest()==st['sha256']
+                  (root/'registered'/st['name']).write_bytes(raw)
+          PY
+      - name: Recover the paid native openings and hard sampled cloud
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for retry_delay in 1 3 8 16 24; do
+            if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/15861700079/zip" > "$RUNNER_TEMP/native-seam.zip"; then break; fi
+            sleep "$retry_delay"
+          done
+          python - <<'PY'
+          import hashlib,json,os,zipfile
+          from pathlib import Path
+          temp=Path(os.environ['RUNNER_TEMP'])
+          cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_text())
+          inp=cfg['native_archive'];op=cfg['operator'];a=temp/'native-seam.zip'
+          assert a.stat().st_size==inp['bytes']
+          with a.open('rb') as f:assert hashlib.file_digest(f,'sha256').hexdigest()==inp['sha256']
+          folder=temp/'registered';folder.mkdir(exist_ok=True)
+          with zipfile.ZipFile(a) as z:
+              abi={Path(n).name:n for n in z.namelist()}
+              info=json.loads(z.read(abi['summary.json']))
+              level=next(v for v in info['levels'] if v['angles']==16384)
+              records=[level['restart']]+[level['stations'][i]['object'] for i in op['cloud_stations']]
+              assert records[0]['name']==op['restart'] and records[0]['sha256']==op['restart_sha256']
+              for k in records:
+                  raw=z.read(abi[k['name']]);assert len(raw)==k['bytes'] and hashlib.sha256(raw).hexdigest()==k['sha256']
+                  (folder/k['name']).write_bytes(raw)
+          PY
+      - name: Measure the actual Poisson displacements, both material coordinates, curvature and both ordered contacts
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,runpy,sys,time,traceback
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);cfg=root/os.environ['CFG'];raw=cfg.read_bytes();c=json.loads(raw)
+          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()=='3907c9542334214ef0790a8930aa3629bb931b06'
+          for k,sha in {c['source_script']:c['source_git_blob'],**c['dependency_blobs']}.items():
+              src=(root/k).read_bytes()
+              assert hashlib.sha1(b'blob '+str(len(src)).encode()+b'\0'+src).hexdigest()==sha,k
+              compile(src,k,'exec')
+          script=root/c['source_script'];tmp=Path(os.environ['RUNNER_TEMP']);out=Path('result');out.mkdir()
+          sys.argv=[str(script),str(cfg),str(tmp/'registered'),str(out)]
+          sys.path.insert(0,str(script.parent));t=time.perf_counter_ns()
+          rec=dict(run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],trigger=os.environ['GITHUB_SHA'],
+              source_blob=c['source_git_blob'],config_sha256=hashlib.sha256(raw).hexdigest(),source_sha256=hashlib.sha256(script.read_bytes()).hexdigest())
+          try:
+              runpy.run_path(str(script),run_name='__main__');rec['status']='complete'
+          except BaseException as e:
+              rec.update(status='partial',error=repr(e));traceback.print_exc();raise
+          finally:
+              rec['outer_wall_ns_including_import']=time.perf_counter_ns()-t
+              f=out/'summary.json'
+              if f.exists():
+                  data=f.read_bytes();rec.update(summary_bytes=len(data),summary_sha256=hashlib.sha256(data).hexdigest(),contained_science_ns=json.loads(data)['inner_ns'])
+              (out/'receipt.json').write_text(json.dumps(rec)+'\n')
+              print('POLAR_PRINCIPAL_JET_WORLD_RECEIPT',json.dumps(rec),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: registered-complete-polar-principal-spatial-jets-and-two-positive-material-maps-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 7
