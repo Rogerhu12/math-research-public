@@ -252,3 +252,15 @@ R34根全文主审MST2006 Th1.3原文p588、ordinary与p≥5条件：CM i作用�
 原生发布同步 2026-12-05 11:53:30 台北：actual pull 374145effe0c823261262e4d44f7776dfca0c384；根/题面规则blob逐一比较未变。
 
 原生发布同步 2026-12-05 11:53:39 台北：actual pull 921271032283fa0a81fffabfacfdb65fb02378e8；根/题面规则blob逐一比较未变。
+
+## 2026-12-05 11:55–12:00 台北：R34回执、私库同步恢复、R35一般jet
+
+R34原生621a72a75e63ab10b4ab18e66fd3d1fd6427b8d6，六文件远端核验；两次非快进立即rebase再推。三次actual pull 454a3c088dc4b88384e42974f0eb148b498140fd、374145effe0c823261262e4d44f7776dfca0c384、921271032283fa0a81fffabfacfdb65fb02378e8均逐一比公根/题面未变；#84回执7431433856。
+
+私库83999又以index-pack退出；仅删除本会失败临时pack及已核验R32/R33的可重建staging，未碰他会。检查后本会private index仍1133bytes；将该副本后续promisor过滤从blob:none改tree:0以减少新树下载。git pull本身不收--filter选项，首次参数错误退出未作同步；改用remote.origin.partialclonefilter配置后native pull成功ee77d6e5bba3e6a25cfebff3e45edbc02ee7d489，私根f91824ac60d4bc6180e9920d249caacfde83f714未变。helper仅对private后续pull加入此配置，初次clone仍部分clone。
+
+R35由global草稿64af7420ed48c65261453c3aa0415debee62be80根全文审并重组为全初等证明：leading-monomial消首、非零性依实际R33、u-degree递推(b²+1)L+sD；z在K(Y)超越用最小多项式常项和periodic本征函数排除；cover双次数递推；P¹×E上V=∂z+D_E无经过原点的不变曲线，以Cartier截面和奇异局部intersection length给终端A+2H+4AH。排除z=∞分量，所有次数与multiplicity均支付。不重认领R34已有线性u界，不用Zorin黑盒。
+
+12:00执行端再次502，12:04仍离线，完整R35稿保存在会话中。按根8/17用小文本API保全；API父6b0af1ff747111ea2efe77a605b723941809ec9d的根/题面blob分别b9484a599d60e395cafa7258690df32bca330fc2、4efd0d91f756df1546b584bfcb5a0b57dd2a821b未变，本会HANDOFF仍是R34版本，无他人修改。未把API读取记actual pull，最近成功私库值为ee77d6e5、公开92127103。
+
+12:08首轮API ref返回GraphQL错误；重读main为66be5f8fdf57975c47a3216b26bab92ea4359f8c且R35路径无发布历史，未记成功。以当前父625cb0e7290c2f7f376382702498c41eb639421c重建，规则blob及本会R34 HANDOFF再次核同。

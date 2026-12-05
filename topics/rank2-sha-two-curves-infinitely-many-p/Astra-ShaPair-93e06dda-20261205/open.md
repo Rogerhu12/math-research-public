@@ -104,3 +104,7 @@ For the actual angular h, additive logarithmic convolution is invertible when in
 ## R34的共同section之后
 
 S_D同时整且统一order2，能够作为真正共同清极因子；线性jet存在也已有显式阶数。还须对实际选择的列逐项付native坐标整性与全局分母。ξ=z²的多项式列不能免费视为native整，清掉不同k的单列分母不能自动清掉Toeplitz反对角重复因子。
+
+## R35后的实际矩阵
+
+一般次数和cover变量的char0 jet阶已有全显示界，R36另审更小的线性logβ代价。继续针对选定原列计算全局分母，不能只引用一个非零数域minor；统一参数替换下首个pivot minor不变，但这不令ξ^aY列在native参数中自动整。

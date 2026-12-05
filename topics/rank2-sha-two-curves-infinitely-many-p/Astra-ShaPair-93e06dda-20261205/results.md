@@ -94,3 +94,7 @@
 ## R34：固定ordinary整σ清极与八原函数有效jet
 
 [完整证明](results/R34-fixed-integral-sigma-clearing-and-effective-original-linear-jets.md)。同一固定S_D消掉所有Y_{j,d}的简单极，在所有大ordinary p的native t中为整unit；S_DY复order≤2且type对b≥2统一。八函数的u=1/x多项式系数线性组合，首次非零jet阶≤C_D(L+1)b¹⁶，给完整显式但粗的界。复系数界在z、整性在t；两者不能不付坐标成本直接合并为算术矛盾。
+
+## R35：一般多项式及实际覆盖变量的显式jet
+
+[完整证明](results/R35-explicit-polynomial-jets-on-the-original-elliptic-cover.md)。n=2r、Y总度D时，m=binom(n+D,D)−1次消首给ord_u≤(b²+1)^mL+sD((b²+1)^m−1)/b²。原z、z²加入后仍独立；双次数递推后P¹×E切向长度给完全显示的终端阶界。含奇异分量局部长度证明。R34线性u特例直接引用；新范围是任意D及cover变量，仍不推出模p单位或净高度预算。
