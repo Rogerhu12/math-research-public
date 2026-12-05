@@ -1,0 +1,32 @@
+# Four bounded meridian patches exclude every rotational registration
+
+**Proved for the four full-amplitude spatial fields.** With the early wide shoulder and the lowered .82 and .66 polar donors, the four specified meridian control nets contain points incompatible with a thick $10^{-6}$ rotational realization. The lower bounds on the relative metric error range from $.091180$ to $.129907$. They allow a fresh radial metric and arbitrary identifications of both hard boundary circles. Simultaneous displacements as large as $.005355$ of every interior witness still exclude one part per million in all four cases.
+
+The radius hypothesis in this result is $\operatorname{reach}(S)\ge H/5$, where the two reflected hard poles are at vertical separation $2H$. This is necessary if the diameter in the reach requirement is the diameter of this closed body, as on the constant-diameter material sweep, or if the stipulated initial diameter is at least this separation. The argument imposes no such lower bound on the initial diameter of a different unrestricted motion.
+
+| Donor | Full-amplitude field | Crossing upper $U$ | Two-leg lower $F$ | Excess at $10^{-6}$ | Required metric error | Simultaneous spatial tolerance |
+|---|---|---:|---:|---:|---:|---:|
+| 0.82 | exact core 0 | 1.400715 | 1.540783 | 0.140068 | 0.095021 | 0.005667 |
+| 0.82 | exact core 2 | 1.402426 | 1.598154 | 0.195727 | 0.129907 | 0.007831 |
+| 0.82 | exact core 1 | 1.405395 | 1.539954 | 0.134558 | 0.09118 | 0.005359 |
+| 0.66 | exact core 0 | 1.212098 | 1.340579 | 0.12848 | 0.100409 | 0.005355 |
+
+In the [complete meridian construction](../notes/R938-the-complete-bounded-meridians-have-insufficient-length-on-most-hard-rim-directions-and-move-the-curvature-peak-into-the-interior.md), angular control nodes have material angles $2\pi j/192$. At those angles the quintic cardinal weights are exactly $(1,26,66,26,1)/120$. Every Cartesian point on the degree-eight meridian at $t=l/32$ is therefore an exact rational combination of the stored binary control points. The positive-speed integral only determines at which material coordinate that point occurs. Its cubic spline basis is integrated exactly by Simpson's rule on each dyadic knot interval, with rational basis values and directed enclosures of the positive speed coefficients. Every selected point satisfies $.228<x<.772$, using the actual binary end-lock and transition widths in the comparison. The cutoff there equals one. The certificate applies to the exact local patches, independently of the numerical evaluation of the old position in the two transition collars. In each patch the nine internal chain levels are $l=7,9,11,13,15,17,19,21,23,25$. The separate through-points have $(l,j)=(17,138),(17,145),(17,158),(15,65)$ in the order of the first table.
+
+The [two-rim distance theorem](R938-an-interior-point-and-two-free-hard-rim-distances-bound-every-rotational-registration-of-a-thick-annulus.md) applies to one such through-point and another crossing chain. The test covers each complete true represented rim with 512 angular intervals. It bounds position and conormal variation on each interval using the lower donor's stored Fourier polynomials or the analytic upper polar immersion followed by its exact rigid pose. The measured pole height is enclosed with the same pose. On each rim the 96 cells with smallest elementary chord bounds are also tested in six directed projections with the correct initial conormal. The remaining cells retain their full interval chord lower bounds. A positive excess means $F>U\sqrt{(1+10^{-6})/(1-10^{-6})}$, and all metric errors must satisfy $\varepsilon\ge(F^2-U^2)/(F^2+U^2)$.
+
+**Proved positional neighborhoods for the other archived proposals.** For the following rows the chain and through-point centers are the binary Cartesian values in the return. The bounds apply to every closed realization with the same two hard rims and a marked annular point in each stipulated ball. Identifying a binary evaluation with an exact material point of a reconstructed smooth field requires an evaluation error below the listed radius. The four full-amplitude rows above pay that identification directly by exact evaluation.
+
+| Donor | Returned field | Crossing upper $U$ | Two-leg lower $F$ | Excess at $10^{-6}$ | Required metric error | Simultaneous spatial tolerance |
+|---|---|---:|---:|---:|---:|---:|
+| 0.82 | previous complete bounded body | 1.421052 | 1.499288 | 0.078236 | 0.053542 | 0.004601 |
+| 0.82 | combined | 1.41489 | 1.478385 | 0.063494 | 0.04387 | 0.003728 |
+| 0.82 | marked metric | 1.39884 | 1.48653 | 0.087689 | 0.060726 | 0.004756 |
+| 0.82 | curvature | 1.417572 | 1.478317 | 0.060745 | 0.041935 | 0.003564 |
+| 0.66 | previous complete bounded body | 0.982969 | 1.333895 | 0.350925 | 0.296138 | 0.021064 |
+| 0.66 | combined | 1.064201 | 1.319806 | 0.255605 | 0.211997 | 0.015294 |
+| 0.66 | marked metric | 1.145245 | 1.309475 | 0.164229 | 0.133211 | 0.009803 |
+
+For the neighborhood test the source anchor may move by $\delta$. Each Euclidean leg lower bound loses at most $\delta$. For a fixed directional witness the projection loses at most $\delta$ and the truncated turning loss at most $2\delta$. Each crossing edge is enlarged by the sum of its two endpoint position errors before applying the intrinsic upper bound. Both terminal points are chosen on their exact hard circles. The conservative tolerances in the tables were rounded down after 36 exact rational bisections. They do not constrain the interior tangent planes.
+
+[Official run 47465522797, job 145501214258](https://github.com/Rogerhu12/math-research-public/actions/runs/47465522797/job/145501214258). Scientific runtime $3.461186181$ seconds. Summary 25414 bytes, SHA-256 `43dd3951ad75f5043243b9984b4e5533a0db4eefcca24dab69b8faca642ee10b`. Artifact 15908809797, 18820 bytes, ZIP SHA-256 `5d1352f94559f3087abeff0e31a198047d6cb354e0869d9f02855c22d88dde6b`. The return lists the Cartesian enclosures, every crossing edge, the two true rim endpoints, each exposed point's radial-clock enclosure and the individual metric and spatial certificates. [Directed test](../scripts/r938_certify_the_two_free_rim_geodesics_of_an_interior_anchor_and_a_transverse_short_chain.py) · [settings and identified inputs](../computations/enclose-the-two-free-orthogonal-rim-distances-through-one-actual-spatial-anchor-and-the-opposing-crossing-chain-20261205.json).
