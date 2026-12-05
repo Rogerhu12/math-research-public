@@ -53,3 +53,33 @@ H150 的 .4/.6/.8 mm 和 D150 的 .6 mm 各自有45°双零谐波场。旋转同
 0–40°八个共同角、九个物理量共72项粗细步相邻差均小于2%，2.5°步的驱动功.04261853 J，比能量增量低.268%。细步至175°的70个加载点最大双源余力5.21×10⁻⁶；700项源积分比较中697项通过2%门槛，其余三项为零幅，详见逐点原值。42.5°、137.5°瓣幅均约.75678 mm，中间37点近零；175°幅比98.18%。[细步逐点原值](../results/source_receipts/H060_actual_fine_history_to175_and177p5_budget_4f20805d.csv)
 
 **.6 mm零幅及返程。** 5°步的45°场两源单边余力1.843×10⁻⁶、3002维截面正，径向刚度1.00845 N/mm；若放开方位，$S$反力+8.75737 N可降能。45°–135°共19个近零幅单边驻点。140°重现正幅1.50738 mm。5°步返25°时幅5.58566 mm，2.5°步返145°时幅2.96671 mm。粗细同程44个共同角的396项中，41项越2%，集中在零幅平台的瓣幅／矩或180°近自然态；绝对差至多4.45×10⁻¹⁵ mm、1.42×10⁻¹⁶ N·m、2.13×10⁻¹⁷ J及1.88×10⁻¹⁰应变。粗步31个同角去返对只有零幅平台的瓣幅和矩出现相对越线，细步14对的126项均通过2%。[共同角逐量比较](../results/source_receipts/H060_actual_coarse_return25_and_fine_return145_4f20805d.csv) · [零幅反力与分辨率](../notes/measured_subspace_and_held_refinements_4f20805d.md#零幅及去返)
+
+## 六个近零幅场的径向刚度
+
+在各件自己的45°双源驻点保持 $S_{45°}=0$。$k_C$ 是用完整固定S截面切线消去其余形状自由度后，径向反力对幅值 $C$ 的局部导数。H150各厚度使用同一固定5°材料字典。表中G3与G5均取各自实切线的结果，对数斜率用相邻H150两行按 $\log(k_{C,2}/k_{C,1})/\log(h_2/h_1)$ 计算。
+
+| 尺寸 | 壁厚 $h$（mm） | $k_C$，G3（N/mm） | $k_C$，G5（N/mm） | $k_C/h^3$，G5（N/mm⁴） | 相邻对数斜率 |
+|---|---:|---:|---:|---:|---:|
+| H150 | 0.1 | 0.0048866129714 | 0.0048866129722 | 4.886613 | — |
+| H150 | 0.2 | 0.038643834977 | 0.038643834984 | 4.830479 | 2.98333 |
+| H150 | 0.4 | 0.30386342342 | 0.30386342347 | 4.747866 | 2.97511 |
+| H150 | 0.6 | 1.0084491577 | 1.0084491578 | 4.668746 | 2.95855 |
+| H150 | 0.8 | 2.3549617513 | 2.3549617516 | 4.599535 | 2.94808 |
+| D150 | 0.6 | 1.4610436436 | 1.4610436438 | 6.764091 | — |
+
+薄壁两场的零幅径向刚度仍为正。各自45°的直接径向反力及经线性放松估算的余力均很小，严格零与微小正幅仍在本次分辨量内。表中五个厚度的斜率描述这个局部响应。[H150/.1双源切线](../results/source_receipts/H010_actual_outgoing45_zero_face_and_positive_phase_section_4f20805d.json) · [H150/.2双源切线](../results/runs/47457971285/extension-1-H020-actual-outgoing45-stationary-zero-static-tangent/output/boundary_event.json) · [其余四场的放松刚度](../results/source_receipts/four_actual_zero_amplitude_faces_legacy_and_canonical_45deg_4f20805d.json)
+
+## 近零幅场与参考形B的距离
+
+两条控制环的径向二次谐波接近零时，其他形状自由度仍可运动。下表取六个45°实际场的G5固定双谐波读数。用自然形A的面积权重逐材料点与B比较，允许整体平移和正旋转。六个场中，配准前后的RMS之差均不超过1.13×10⁻¹⁴ mm。每行链接给出实际系数场身份、分项能量和配准定义。
+
+| 工况与实测来源 | 壁厚（mm） | 到B的RMS（µm） | RMS/壁厚 | 总能（mJ） | 弯能占比 | 本点总能对数斜率 | 相邻H150总能对数斜率 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [H150](../results/runs/47450905019/extension-1-H010-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/boundary_event.json) | 0.1 | 4.94164 | 4.942% | 0.2156482 | 99.3245% | 2.98649 | — |
+| [H150](../results/runs/47457971285/extension-1-H020-actual-outgoing45-stationary-zero-static-tangent/output/boundary_event.json) | 0.2 | 11.31456 | 5.657% | 1.7029854 | 98.7567% | 2.97513 | 2.98131 |
+| [H150](../results/runs/47391155818/extension-1-H040-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/boundary_event.json) | 0.4 | 23.25233 | 5.813% | 13.3010276 | 97.6552% | 2.95310 | 2.96540 |
+| [H150](../results/runs/47350839421/extension-1-H060-outgoing45-actual-zero-face-and-one-sided-KKT/output/boundary_event.json) | 0.6 | 34.73179 | 5.789% | 43.8827677 | 96.7361% | 2.93472 | 2.94398 |
+| [H150](../results/runs/47398014025/extension-1-H080-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/boundary_event.json) | 0.8 | 45.30187 | 5.663% | 101.9077919 | 96.1652% | 2.92330 | 2.92874 |
+| [D150](../results/runs/47394422287/extension-1-D150-actual45-own-zero-face-complete-material-control-replay/output/boundary_event.json) | 0.6 | 34.33895 | 5.723% | 43.3078047 | 96.3397% | 2.92679 | — |
+
+本点总能斜率由 $1+2E_b/E$ 计算。相邻斜率由两个实测能量的对数差除以壁厚对数差获得。若随厚度改换支路或出现跳变，跨越该段的差商不能解释为同一驻定场的导数。各零端场本身的弯能占比也不同于沿逃逸路径的鞍、井能量差与规定弯垒之比。

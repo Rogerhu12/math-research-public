@@ -1,0 +1,331 @@
+{
+  "degrees": [
+    0,
+    30,
+    45,
+    60,
+    90
+  ],
+  "phase_row_rotation": "Rows rotate by twice the physical angle. At C=S=0 their common 3001-dimensional kernel is invariant. Positive restriction to that kernel follows from the measured 3002-dimensional positive fixed-S section at 45 degrees.",
+  "scope": "The five angles share each thickness-specific zero field. The complete fixed-S spectrum was measured at 45 degrees only. Full and retained normalized radial works are distinguished at the weak boundary. The published static result is independent of other positive-amplitude fields.",
+  "cases": {
+    "H010": {
+      "h_mm": 0.1,
+      "run_id": 47450905019,
+      "case": "H010-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT",
+      "artifact_id": 15906669899,
+      "zip_sha256": "870523af6cc678b99166f0f6339a5bf11bb58b03a37a7412dc3ea84c8d538352",
+      "field": {
+        "iteration": 27,
+        "member": "event/states/79d4cbdca9e3b053d4f62275041962f20e36fcc3098c06e7d350a6dc95f81bd8.npz",
+        "npz_sha256": "03b7d848ba2158b33f139697fd3ffb0c627a846e19caedec79d2c96e1f7f5db2",
+        "x_sha256": "79d4cbdca9e3b053d4f62275041962f20e36fcc3098c06e7d350a6dc95f81bd8"
+      },
+      "static_only": false,
+      "sources": {
+        "G3": {
+          "fixed_CS_g_inf": 0.00000129401719124751,
+          "retained_fixed_CS_g_inf": 0.0000012940171912474355,
+          "stationarity_gate": 0.00002,
+          "canonical_harmonic_reactions_N": [
+            -0.042551398053605846,
+            1.8430641684161483e-7
+          ],
+          "source_gradient": {
+            "contract": "b70d79d10809c8992348523e630d8bab21d8dc8c69d3b14b6f2ae767310f409e",
+            "g_payload_sha256": "9b688afed7b1f21c0417417e7541a0b22db78b2437b1aacc286b81a3f395ea97",
+            "member": "event/forces/G3/79d4cbdca9e3b053d4f62275041962f20e36fcc3098c06e7d350a6dc95f81bd8/G3_force.npz",
+            "npz_sha256": "9e38ded442eb6fe56dd92f4212540ffdd94d0cf955603b39d1a3cdce9fdf6bb2",
+            "x_sha256": "79d4cbdca9e3b053d4f62275041962f20e36fcc3098c06e7d350a6dc95f81bd8"
+          },
+          "angles": {
+            "0": {
+              "radial_derivative_N": -0.042551398053605846,
+              "transverse_derivative_N": 1.8430641684161483e-7,
+              "normalized_radial_derivative": null,
+              "source_of_radial_work": "rotation_of_measured_two_harmonic_reactions",
+              "decision": "descent_for_increasing_C"
+            },
+            "30": {
+              "radial_derivative_N": -0.02127553941276386,
+              "transverse_derivative_N": 0.036850683834174794,
+              "normalized_radial_derivative": null,
+              "source_of_radial_work": "rotation_of_measured_two_harmonic_reactions",
+              "decision": "descent_for_increasing_C"
+            },
+            "45": {
+              "radial_derivative_N": 1.843064168390093e-7,
+              "transverse_derivative_N": 0.042551398053605846,
+              "normalized_radial_derivative": 0.000002272083939796796,
+              "source_of_radial_work": "same_gradient_directional_action_and_rotated_harmonic_pair",
+              "decision": "minimum_neighbourhood_exact_zero_or_small_positive_unresolved"
+            },
+            "60": {
+              "radial_derivative_N": 0.02127585864084198,
+              "transverse_derivative_N": 0.036850499527757964,
+              "normalized_radial_derivative": null,
+              "source_of_radial_work": "rotation_of_measured_two_harmonic_reactions",
+              "decision": "one_sided_minimum_with_positive_fixed_CS_section"
+            },
+            "90": {
+              "radial_derivative_N": 0.042551398053605846,
+              "transverse_derivative_N": -1.8430641683640378e-7,
+              "normalized_radial_derivative": null,
+              "source_of_radial_work": "rotation_of_measured_two_harmonic_reactions",
+              "decision": "one_sided_minimum_with_positive_fixed_CS_section"
+            }
+          },
+          "original_45_full_normalized_force": 0.000002272083939796796,
+          "original_45_retained_normalized_force": 6.423465039230732e-7,
+          "positive_fixed_S_free_C_dimension": 3002,
+          "lambda_min": 0.0002735619435120591,
+          "lowest_error": 7.722920187927232e-12,
+          "section_hessian_sha256": "f66d46923a014ef8381dcab2a9900627292e094f10d55e7d36df32fba3702575",
+          "completed_source_blocks": 328,
+          "relaxed_amplitude_model_at_45": {
+            "estimated_minimum_positive_C_mm": 1.7245782153875243e-11,
+            "face_projection_l2": 0.0000060039692990991445,
+            "fixed_face_residual_force_allowance_N": 0.000025362065211864397,
+            "linearized_force_and_quadratic_estimates": true,
+            "local_quadratic_energy_change_J": -7.266808901808087e-28,
+            "relaxed_force_N": -8.427346277449279e-14,
+            "relaxed_stiffness_N_per_mm": 0.004886612971366798,
+            "section_solve_residual": 3.060229697131151e-11,
+            "unrelaxed_force_N": 1.8430641683856819e-7
+          }
+        },
+        "G5": {
+          "fixed_CS_g_inf": 0.0000012940171879694762,
+          "retained_fixed_CS_g_inf": 0.0000012940171879694025,
+          "stationarity_gate": 0.00002,
+          "canonical_harmonic_reactions_N": [
+            -0.04255139811644134,
+            1.8430641995983886e-7
+          ],
+          "source_gradient": {
+            "contract": "b70d79d10809c8992348523e630d8bab21d8dc8c69d3b14b6f2ae767310f409e",
+            "g_payload_sha256": "cbdfa7e02552f1201a7b0658f49107437b8d2aac5c0b33b323900abc7359c9cd",
+            "member": "event/forces/G5/79d4cbdca9e3b053d4f62275041962f20e36fcc3098c06e7d350a6dc95f81bd8/G5_force.npz",
+            "npz_sha256": "e008f53043e164dcdd0c534c99475606d1afdf8fc99130debe65b9196d1906fd",
+            "x_sha256": "79d4cbdca9e3b053d4f62275041962f20e36fcc3098c06e7d350a6dc95f81bd8"
+          },
+          "angles": {
+            "0": {
+              "radial_derivative_N": -0.04255139811644134,
+              "transverse_derivative_N": 1.8430641995983886e-7,
+              "normalized_radial_derivative": null,
+              "source_of_radial_work": "rotation_of_measured_two_harmonic_reactions",
+              "decision": "descent_for_increasing_C"
+            },
+            "30": {
+              "radial_derivative_N": -0.02127553944417891,
+              "transverse_derivative_N": 0.03685068388859349,
+              "normalized_radial_derivative": null,
+              "source_of_radial_work": "rotation_of_measured_two_harmonic_reactions",
+              "decision": "descent_for_increasing_C"
+            },
+            "45": {
+              "radial_derivative_N": 1.8430641995723333e-7,
+              "transverse_derivative_N": 0.04255139811644134,
+              "normalized_radial_derivative": 0.0000022720839782410503,
+              "source_of_radial_work": "same_gradient_directional_action_and_rotated_harmonic_pair",
+              "decision": "minimum_neighbourhood_exact_zero_or_small_positive_unresolved"
+            },
+            "60": {
+              "radial_derivative_N": 0.021275858672262424,
+              "transverse_derivative_N": 0.03685049958217353,
+              "normalized_radial_derivative": null,
+              "source_of_radial_work": "rotation_of_measured_two_harmonic_reactions",
+              "decision": "one_sided_minimum_with_positive_fixed_CS_section"
+            },
+            "90": {
+              "radial_derivative_N": 0.04255139811644134,
+              "transverse_derivative_N": -1.843064199546278e-7,
+              "normalized_radial_derivative": null,
+              "source_of_radial_work": "rotation_of_measured_two_harmonic_reactions",
+              "decision": "one_sided_minimum_with_positive_fixed_CS_section"
+            }
+          },
+          "original_45_full_normalized_force": 0.0000022720839782410503,
+          "original_45_retained_normalized_force": 6.423465135029752e-7,
+          "positive_fixed_S_free_C_dimension": 3002,
+          "lambda_min": 0.00027356194352688517,
+          "lowest_error": 1.2064578514944966e-11,
+          "section_hessian_sha256": "4cd8b6fd25700410d73d2bf1b425ed4d3ddb393d4fac1c2761386ce1ddbde5b9",
+          "completed_source_blocks": 556,
+          "relaxed_amplitude_model_at_45": {
+            "estimated_minimum_positive_C_mm": 1.7237938978829607e-11,
+            "face_projection_l2": 0.000006004017682834889,
+            "fixed_face_residual_force_allowance_N": 0.000025362269595287506,
+            "linearized_force_and_quadratic_estimates": true,
+            "local_quadratic_energy_change_J": -7.26020069082774e-28,
+            "relaxed_force_N": -8.423513622764525e-14,
+            "relaxed_stiffness_N_per_mm": 0.004886612972182855,
+            "section_solve_residual": 4.9349451969446026e-11,
+            "unrelaxed_force_N": 1.8430641995632706e-7
+          }
+        }
+      },
+      "release_both_harmonics": "nonstationary_from_transverse_reaction_at_45"
+    },
+    "H020": {
+      "h_mm": 0.2,
+      "run_id": 47457971285,
+      "case": "H020-actual-outgoing45-stationary-zero-static-tangent",
+      "artifact_id": 15908235828,
+      "zip_sha256": "d7bb6cdc8b0f0aa1cac1a5d13c4c8b192369d54bd14bd6b2c7e769c52c568eb4",
+      "field": {
+        "iteration": 54,
+        "member": "points/cycle_009/states/6cab813f4a45a21047799873d307b1286c08ffe094757e432215c6434732082a.npz",
+        "npz_sha256": "124272b0b2b38a25fe4a6033b4ae372a97bb7b0f575bacb15ab6394bcb9d9faa",
+        "x_sha256": "6cab813f4a45a21047799873d307b1286c08ffe094757e432215c6434732082a"
+      },
+      "static_only": true,
+      "sources": {
+        "G3": {
+          "fixed_CS_g_inf": 0.000010225239129293293,
+          "retained_fixed_CS_g_inf": 0.00001031827476666281,
+          "stationarity_gate": 0.00002,
+          "canonical_harmonic_reactions_N": [
+            -0.33665258470498843,
+            0.000005840302811668894
+          ],
+          "source_gradient": {
+            "contract": "de4a48a719232f501f103de880c6fb8387398355ea736054248e6ca0cbc27710",
+            "g_payload_sha256": "177e2893c6537705f9df453cbb573e4b224e35d6af6f723c9be2ccaf866c7450",
+            "member": "points/cycle_009/forces/G3/6cab813f4a45a21047799873d307b1286c08ffe094757e432215c6434732082a/G3_force.npz",
+            "npz_sha256": "92f6279fcfd3cce81c8ba583c20bd2b1f94176224dc2688560b20771116787d0",
+            "x_sha256": "6cab813f4a45a21047799873d307b1286c08ffe094757e432215c6434732082a"
+          },
+          "angles": {
+            "0": {
+              "radial_derivative_N": -0.33665258470498843,
+              "transverse_derivative_N": 0.000005840302811668894,
+              "normalized_radial_derivative": -1.3019013073962764,
+              "source_of_radial_work": "same_gradient_directional_action_and_rotated_harmonic_pair",
+              "decision": "descent_for_increasing_C"
+            },
+            "30": {
+              "radial_derivative_N": -0.16832123450189354,
+              "transverse_derivative_N": 0.2915526107556184,
+              "normalized_radial_derivative": -0.7132168655382743,
+              "source_of_radial_work": "same_gradient_directional_action_and_rotated_harmonic_pair",
+              "decision": "descent_for_increasing_C"
+            },
+            "45": {
+              "radial_derivative_N": 0.00000584030281164828,
+              "transverse_derivative_N": 0.33665258470498843,
+              "normalized_radial_derivative": 0.00002561774002647245,
+              "source_of_radial_work": "same_gradient_directional_action_and_rotated_harmonic_pair",
+              "decision": "minimum_neighbourhood_exact_zero_or_small_positive_unresolved"
+            },
+            "60": {
+              "radial_derivative_N": 0.16833135020309484,
+              "transverse_derivative_N": 0.2915467704528067,
+              "normalized_radial_derivative": 0.7132597281557901,
+              "source_of_radial_work": "same_gradient_directional_action_and_rotated_harmonic_pair",
+              "decision": "one_sided_minimum_with_positive_fixed_CS_section"
+            },
+            "90": {
+              "radial_derivative_N": 0.33665258470498843,
+              "transverse_derivative_N": -0.000005840302811627667,
+              "normalized_radial_derivative": 1.3019013073962766,
+              "source_of_radial_work": "same_gradient_directional_action_and_rotated_harmonic_pair",
+              "decision": "one_sided_minimum_with_positive_fixed_CS_section"
+            }
+          },
+          "original_45_full_normalized_force": 0.00002561774002647245,
+          "original_45_retained_normalized_force": 0.000012493114352209048,
+          "positive_fixed_S_free_C_dimension": 3002,
+          "lambda_min": 0.0010870191588734654,
+          "lowest_error": 6.294587703215494e-12,
+          "section_hessian_sha256": "1d5cfd2deacabdae5b3eb09b72481812be7b99c3b966ba4d080655d4c8eeb93e",
+          "completed_source_blocks": 328,
+          "relaxed_amplitude_model_at_45": {
+            "estimated_minimum_positive_C_mm": 0,
+            "face_projection_l2": 0.00007053148718398233,
+            "fixed_face_residual_force_allowance_N": 0.000419717345945555,
+            "linearized_force_and_quadratic_estimates": true,
+            "local_quadratic_energy_change_J": 0,
+            "relaxed_force_N": 1.0366603148820772e-10,
+            "relaxed_stiffness_N_per_mm": 0.038643834977361,
+            "section_solve_residual": 3.163784828303889e-11,
+            "unrelaxed_force_N": 0.000005840302811652501
+          }
+        },
+        "G5": {
+          "fixed_CS_g_inf": 0.000010225184356230768,
+          "retained_fixed_CS_g_inf": 0.00001031821644079155,
+          "stationarity_gate": 0.00002,
+          "canonical_harmonic_reactions_N": [
+            -0.33665258522510544,
+            0.000005840302812799634
+          ],
+          "source_gradient": {
+            "contract": "de4a48a719232f501f103de880c6fb8387398355ea736054248e6ca0cbc27710",
+            "g_payload_sha256": "b4cd39eba111bbfb3e3e44bebffa4f1619e48e4eb494f92317ec115fa40e51f0",
+            "member": "points/cycle_009/forces/G5/6cab813f4a45a21047799873d307b1286c08ffe094757e432215c6434732082a/G5_force.npz",
+            "npz_sha256": "b626795ad9479cb888913dc727e17bbd66a05c901b32c68cf6fb16f78fd652fc",
+            "x_sha256": "6cab813f4a45a21047799873d307b1286c08ffe094757e432215c6434732082a"
+          },
+          "angles": {
+            "0": {
+              "radial_derivative_N": -0.33665258522510544,
+              "transverse_derivative_N": 0.000005840302812799634,
+              "normalized_radial_derivative": -1.3019013094076706,
+              "source_of_radial_work": "same_gradient_directional_action_and_rotated_harmonic_pair",
+              "decision": "descent_for_increasing_C"
+            },
+            "30": {
+              "radial_derivative_N": -0.16832123476195107,
+              "transverse_derivative_N": 0.29155261120605347,
+              "normalized_radial_derivative": -0.7132168666401996,
+              "source_of_radial_work": "same_gradient_directional_action_and_rotated_harmonic_pair",
+              "decision": "descent_for_increasing_C"
+            },
+            "45": {
+              "radial_derivative_N": 0.00000584030281277902,
+              "transverse_derivative_N": 0.33665258522510544,
+              "normalized_radial_derivative": 0.000025617740031425298,
+              "source_of_radial_work": "same_gradient_directional_action_and_rotated_harmonic_pair",
+              "decision": "minimum_neighbourhood_exact_zero_or_small_positive_unresolved"
+            },
+            "60": {
+              "radial_derivative_N": 0.1683313504631543,
+              "transverse_derivative_N": 0.2915467709032407,
+              "normalized_radial_derivative": 0.7132597292577235,
+              "source_of_radial_work": "same_gradient_directional_action_and_rotated_harmonic_pair",
+              "decision": "one_sided_minimum_with_positive_fixed_CS_section"
+            },
+            "90": {
+              "radial_derivative_N": 0.33665258522510544,
+              "transverse_derivative_N": -0.0000058403028127584065,
+              "normalized_radial_derivative": 1.3019013094076706,
+              "source_of_radial_work": "same_gradient_directional_action_and_rotated_harmonic_pair",
+              "decision": "one_sided_minimum_with_positive_fixed_CS_section"
+            }
+          },
+          "original_45_full_normalized_force": 0.000025617740031425298,
+          "original_45_retained_normalized_force": 0.000012493114350606164,
+          "positive_fixed_S_free_C_dimension": 3002,
+          "lambda_min": 0.001087019159066148,
+          "lowest_error": 5.6598499087876796e-12,
+          "section_hessian_sha256": "3993fe64d5fa2911953b9b0da30ef9bf914abd69251bfa60a5b715e07669c30c",
+          "completed_source_blocks": 556,
+          "relaxed_amplitude_model_at_45": {
+            "estimated_minimum_positive_C_mm": 0,
+            "face_projection_l2": 0.0000705313888373396,
+            "fixed_face_residual_force_allowance_N": 0.0004197167607069601,
+            "linearized_force_and_quadratic_estimates": true,
+            "local_quadratic_energy_change_J": 0,
+            "relaxed_force_N": 1.0366571706957764e-10,
+            "relaxed_stiffness_N_per_mm": 0.038643834984495556,
+            "section_solve_residual": 3.1172867791246124e-11,
+            "unrelaxed_force_N": 0.000005840302812789178
+          }
+        }
+      },
+      "release_both_harmonics": "nonstationary_from_transverse_reaction_at_45"
+    }
+  }
+}

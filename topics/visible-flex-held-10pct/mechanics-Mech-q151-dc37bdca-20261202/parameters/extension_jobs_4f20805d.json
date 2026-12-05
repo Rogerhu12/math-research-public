@@ -1,28 +1,54 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 164: compute real relaxed fixed-amplitude sections at alpha 30 degrees and h 0.00365 mm, relax the measured alpha 60 common-material field in its full feasible section, and release either hand from the actual H060 compliant-finger/free-lower-end 270-degree held state. Publish measured H020 K16-to-K20 comparisons and the six zero-amplitude endpoint classifications. These are conditional physical continuations with the original stationarity and adjacent-level gates.",
+  "purpose": "Extension 165: refine the actual H020 outgoing-295 compliant/free held field from K20 to K24; start the H060 fixed/synchronous history using its own captured natural geometry and fingertip quadratures; resume the real H010 5-degree chord at iteration 105 with its saved inverse and gradient; and continue the five H080 half-amplitude fields with their measured original material axes. Publish the actual H020 endpoint classification and two H040 held results, plus physical thickness and endpoint-to-B comparisons.",
   "jobs": [
     {
-      "name": "fold-a30-K81-M9-plus24-h00365-two-real-sections-and-conditional-third",
-      "script": "fold_a30_joint_h00365_adaptive_sections_4f20805d.py",
+      "name": "contact-H020-soft-free-out295-actual-K20-to-K24-phase-fine-1247",
+      "script": "contact_H020_out295_K20_K24_phase_fine_pads_4f20805d.py",
       "args": [
+        "--plan",
+        "{task}/parameters/contact_H020_out295_K20_K24_phase_fine_pads_4f20805d.json",
+        "--plan-sha256",
+        "d91dffa3b0fd3e5a37e3f136d9c9e8a5d7e80b22ea42dd46aea4ca3b30fa9bc1",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a30_joint_h00365_adaptive_sections_4f20805d.json",
-        "--request-sha",
-        "7f6de5405ad095632a4442f542be4c02937e18aa4a7e6026b6131ddb3fd4b4fc",
         "--minutes",
-        "270"
+        "270",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4"
       ]
     },
     {
-      "name": "fold-a60-exact-chord-3745-common-material-fixed-wall-and-amplitude-relax",
-      "script": "fold_a60_actual_3745_fixed_section_relaxation_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H060_fixed_sync_own_geometry_from_natural_A_4f20805d.json",
+        "--registration-sha256",
+        "41eeea0bffa7e80f7a44383b9863385143e492a0d3f3cc00902077a427ac96cd",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "2",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ],
+      "name": "contact-H060-fixed-sync-own-phase632-fine-pads-natural-A-to-10",
+      "script": "contact_H060_fixed_sync_own_geometry_from_natural_A_4f20805d.py"
+    },
+    {
       "args": [
         "--cache",
         "{cache}",
@@ -31,16 +57,18 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/fold_a60_actual_3745_fixed_section_relaxation_4f20805d.json",
+        "parameters/H010_chord_45_measured_corrector_mapped_resume_4f20805d.json",
         "--plan-sha",
-        "7c8c9d4395a4c6493b285f41cf2a6a5fada6e3003e8e5c01e82563e2a2396035",
+        "591b969bbd9392b51a78bb6277e70b623fd9937e5cd34f4fb11b595d446c8087",
         "--minutes",
-        "270"
-      ]
+        "269",
+        "--resume",
+        "47459571142/1/H010-five-degree-measured-chord-step45-mapped-physical-resume/15908327094/f211633810b3af512d9e9c7b0628b9801e6478d9d5fe167642c908ad3d9a8db7"
+      ],
+      "name": "H010-five-degree-actual-chord-iteration105-restore-inverse-and-gradient",
+      "script": "amplitude_H010_chord_actual_iteration_mapped_resume_4f20805d.py"
     },
     {
-      "name": "contact-H060-soft-free270-measured635-two-releases",
-      "script": "contact_H060_soft_free270_release_actual635_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -48,17 +76,17 @@
         "{grid}",
         "--out",
         "{out}",
-        "--registration",
-        "{task}/parameters/contact_H060_soft_free270_release_actual635_4f20805d.json",
-        "--registration-sha256",
-        "edb6798433f2e55fb53660d9c381c616757fd548681e607614489a15c61ceb8d",
+        "--plan",
+        "parameters/H080_half_fields_actual_axes_mapped_resume_4f20805d.json",
+        "--plan-sha",
+        "a4483cba3302f9f3aae380aaa1cc1833ecd5016fb2ce3c9437c3780deac122df",
         "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4"
-      ]
+        "267",
+        "--resume",
+        "47419213137/1/H150-h080-five-actual-half-amplitudes-24-material-directions-corrected/15905159574/3d5c91fe98ba04c8589ee24f1d4028e2710d712dd34759854d393e803daea666"
+      ],
+      "name": "H080-five-half-fields-original-iterations-mapped-source-axis-replay",
+      "script": "amplitude_H080_half_fields_replay_natural_axes_mapped_resume_4f20805d.py"
     }
   ]
 }

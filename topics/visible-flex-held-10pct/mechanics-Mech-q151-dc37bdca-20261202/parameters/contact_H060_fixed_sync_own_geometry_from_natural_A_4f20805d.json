@@ -1,0 +1,44 @@
+{
+  "shell_and_fixture": "parameters/contact_H060_fixedsync300_fine_fingertips_current_4f20805d.json",
+  "shell_and_fixture_sha256": "e2cef4e8db303744bfd61bb6f55859410f211a77e800376be6ba77561ce02628",
+  "pad_profile": "parameters/contact_H060_softfree_270_fine_pad_original_weights_4f20805d.json",
+  "pad_profile_sha256": "415ebeae18def2dd27a5b0b4c7631835cc7becfe980b9d8fdf19779617440c94",
+  "native_states_sha256": "5401357511b110867a601d9b5b682bbac5dd054ff40fb2837bc0f1a0331ea566",
+  "initial_shell_coordinates": "zero (the canonical natural shell)",
+  "initial_spring_travel_mm": [
+    0,
+    0
+  ],
+  "event_indices": {
+    "60": [
+      "independent force-peak reference at outgoing 300 degrees"
+    ],
+    "72": [
+      "loading direction reverses"
+    ],
+    "144": [
+      "return to zero, before release"
+    ]
+  },
+  "scope": "Fixed waist spacing and synchronous lower yaw. Natural-A chronological loading on the measured direct-phase displacement space. The separately computed 300-degree equilibrium supplies its frame, not a path state. The fixed/synchronous material chart owns both fingertip grids. The prior compliant/free hashes are comparison outputs. The original fixed/synchronous 300-degree forces and projected gradient are replayed before following the natural-A history.",
+  "implementations": {
+    "contact_H060_softfree_270_exact_original_pad_runtime_4f20805d.py": "28dc9922c074390cc8058a9cabb3735f0bacf7383d1d08bb6ddb478da4ba14b6",
+    "contact_source_path_history_4f20805d.py": "ced3ee64d259a9a1eadcf5b6208ec17e0150711801d8242c7ed8c59292b82df1",
+    "contact_held_source_event_continuation_4f20805d.py": "f27992ce87a62ccca5d6ce10d877414f0ec427cd8ce5279f183954881a0a3b2a",
+    "contact_source_face_axes_4f20805d.py": "e1256ea2a12e5b0ee163685b134ba0cdbf7031475a995c6727b1c1552e4a5806",
+    "contact_stable_chronological_source_select_4f20805d.py": "c1993a5244a8e7aab68803d7b37e53fab2f5f5c98b3adc9f3e737f04ce68efd1",
+    "contact_source_fixed_tile_cache_4f20805d.py": "e999347445af026206499d663fe9b42f78f64e1ad6b5d12eed2f52ecd5a2aa8b",
+    "contact_held_private_tile_transport_4f20805d.py": "79586ccbe6a657de07e3f136fa43eac46849de46e0a744b96ecf3c4e466299ac",
+    "contact_H060_fixed_sync_own_geometry_from_natural_A_4f20805d.py": "943a2ebcca6fa2a3dcf2e8e75d015f200c94835953e51d2fbce4c38bed1ccc5c"
+  },
+  "failed_run": {
+    "receipt_path": "results/runs/47462810417/extension-1-contact-H060-fixed-sync-actual-phase632-fine-pads-from-A-to-10/run.json",
+    "receipt_sha256": "05d4936b5450fd71432010c2f365b9370482b3c12decf82e4d230bcd37c2f8a6",
+    "source_sha": "2b25ae5500b51091bf042d45358a9d6862747fe4",
+    "artifact_id": 15908745978,
+    "zip_bytes": 4775,
+    "zip_sha256": "99b46e10accdcf8b051709797d582c28fe74d9c257065783dfaca5911207e1fc",
+    "failure_sha256": "644b6a8b06c400aa83735c624b78f8cacd5a84df9ceece507e3f0af5ebcdef86",
+    "capture_replay_sha256": "9ec80fb076fdceae497ccf3a02558c200979e6be9edf84588a2311c8ebbce784"
+  }
+}

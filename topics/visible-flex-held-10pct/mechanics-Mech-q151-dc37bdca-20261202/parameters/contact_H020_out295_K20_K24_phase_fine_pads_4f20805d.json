@@ -1,0 +1,100 @@
+{
+  "schema": "q151-H020-soft-out295-true-phase-fine-pad-K20-to-K24",
+  "anchor": {
+    "run": "47453163981",
+    "case": "contact-H020-soft-free-out295-K20-1043-current-G5-from-last-field",
+    "source_sha": "5ca6614e8193528628cf5217c00e64645574f2e2",
+    "receipt_path": "results/runs/47453163981/extension-1-contact-H020-soft-free-out295-K20-1043-current-G5-from-last-field/run.json",
+    "receipt_sha256": "1ee9278a657c4716d9d02386abc5c339e1a60d3dd67d5e964f8630e31ef9b676",
+    "artifact_id": 15905669297,
+    "zip_bytes": 14584675,
+    "zip_sha256": "bd6f60f71cb0889cd872b208bb9619668c5ef2a117bf0dc060114c31be48de2d",
+    "producer_sha256": "f937ca780e2629d661c27f838cf5315430e409ca11e2224f361f12afa5d1c27b",
+    "producer_plan": "parameters/contact_H020_out295_K16_K20_on_true_phase_finepads_4f20805d.json",
+    "producer_plan_sha256": "3fda8467ed185b84ff611079f23aad3f28ee9c8335cae5ede8996b56995c96e9",
+    "producer_handoff": "parameters/contact_H020_soft_out295_K20_1043_measured_current_4f20805d.json",
+    "producer_handoff_sha256": "a6ef93af3e20aa0f24e5b92069c585bec25354f7491b44cc9d37610ac58d0ce8",
+    "summary_sha256": "ceb8c7b7f44ef8ef3c3587dd007dc36f2390a307cecbb9db400a508c17de4b04",
+    "detailed_sha256": "97bd17ca4f80ce216389e31b9e28c15fd793ae57fffd3ec08e0c330feba88503",
+    "detail_name": "ritz_result.json",
+    "progress_sha256": "f56b5bffe9916cf41456847fa1181a3ea38f1e5c763e5f887b0c37bd55d0a8c9",
+    "spectrum_name": "current_soft_spectrum.json",
+    "spectrum_head": {
+      "dimension": 1043,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.0004644561379454765,
+      "tolerance": 0.0002,
+      "projected_inf": 0.000004037995065875322
+    },
+    "spectrum_sha256": "b807486e7a5f403f4386269220c1bb5961bd545e1d4d185384fccfd5b63bce9b",
+    "endpoint": "completed/a9c26dae126a3235c647bcf130cc85343e76024d11e479b2c1ad30502e00db1f.npz",
+    "endpoint_sha256": "a9c26dae126a3235c647bcf130cc85343e76024d11e479b2c1ad30502e00db1f",
+    "x_sha256": "0722fac6b5626ddbf46e9c24a2f58fdc9b9122b305681b19e8f45905133e6a7d",
+    "d_sha256": "7d9a36bb3d381e8c9c3971544c0d1e7434b6bb6ce0ec91d65a27a7dba51339c2",
+    "h_mm": 0.2,
+    "index": 59,
+    "direction": "increasing",
+    "theta_deg": 295
+  },
+  "coordinates": [
+    1047,
+    1041,
+    2
+  ],
+  "row_block": 256,
+  "old_full_allowed": 1043,
+  "target_full_allowed": 1247,
+  "phase_columns": 27,
+  "geometry_plan": "parameters/contact_H020_true_phase_out295_K16_same_space_fine_pads_4f20805d.json",
+  "geometry_plan_sha256": "3c5f5bc2708cb39f0fea0aaccd9f07e94fbd5f68eaa82a2045ebb0a539783ed4",
+  "bulk_K24": {
+    "run": "47205864405",
+    "case": "contact-H020-fixed-free-90-K20-to-K24",
+    "source_sha": "213de2bc21412e6ea82751054290292b191b3ab4",
+    "receipt_path": "results/runs/47205864405/extension-1-contact-H020-fixed-free-90-K20-to-K24/run.json",
+    "receipt_sha256": "6648cdf8968bf0fb9644f3901951eba0c8e0fc1dd81388e5004fd2161d6d7d6f",
+    "producer_sha256": "dcecf761e38235debd1bbe6d772f37fcc19c2abe005d5e3396fe84192e793ec4",
+    "artifact_id": 15779005932,
+    "zip_bytes": 19773948,
+    "zip_sha256": "639a78db6bf0843c7fe3a8aa5cc1b772694ff8bc265bc3410ee49737acdb81b5",
+    "size": 1239,
+    "solver_step": "success",
+    "plan_sha256": "a45df28c3388f1e9ce00ddb491a1008363d0b5bd84ab1227b6fb5a36b4aa8559",
+    "stage": "complete",
+    "target_frame_identity": {
+      "A_sha256": "673c72dacc60284fb67b006602c5800dc5a3de778cfe51f3dc1deffde6d487d4",
+      "W_sha256": "ca85ce8fc99a56e7c897975f3c31b649d7b97383a8afe6e1dc3ffa7034292b88",
+      "H0_sha256": "d7e2e5f96f62329203a1efcced28956ff60f25073ef3d05bf465205d6a4aeea8"
+    }
+  },
+  "source_K20_plan": "parameters/contact_H020_out295_K16_K20_on_true_phase_finepads_4f20805d.json",
+  "source_K20_plan_sha256": "3fda8467ed185b84ff611079f23aad3f28ee9c8335cae5ede8996b56995c96e9",
+  "source_K20_frame": {
+    "A_sha256": "631d537ccbe838adb44724092907b9ee654db732582cb655a21659f4a02870f0",
+    "W_sha256": "bde92858382a911b29eb9b7fdce2244ed94ef36fad8ec7996e2b5827d513ca9b",
+    "H0_sha256": "e3f48242df2e79c23aa5e5dbb564634c6f88ca0e97982db7ebce20ce96d994ea"
+  },
+  "grid": [
+    96,
+    3072
+  ],
+  "location_reader_sha256": "e510a6f30b933191dd782e1398a624d8a56562e1f77d8e6b3f8b008fb9ad8ad7",
+  "common_peak_reader_sha256": "fc5f1c208dfb55bf158f67f96790fd98e2dded9796a21e33360fa071adfc8fdc",
+  "phase_moment_sha256": "50930d9da3b1f35b86a305aad4bd0ff66a04c77b51df7b0a3d2eb0aaa6b8e6c5",
+  "descent_sha256": "2d425549ccdf598b486c32cc6520687e589d943a1b865c176582c09820388d4d",
+  "scope": "Only the K20 outgoing 295-degree phase equilibrium and its two finger travels seed K24. The separate fixed 90-degree archive contributes its stress-free bulk stiffness and upper registration only.",
+  "implementations": {
+    "contact_measured_finer_pad_field_4f20805d.py": "a6abc1f00d4c2716b803d5faa2406ad0a34490c7e3b5054d57d6efaf2a949817",
+    "contact_H020_phase_K24_radial_chart_4f20805d.py": "5cb72f77265e61b057f09c6c4d1f7f7fa87198e27ae5a06cf926085ae7da642b",
+    "contact_H020_K24_phase_two_spring_newton_4f20805d.py": "2d425549ccdf598b486c32cc6520687e589d943a1b865c176582c09820388d4d",
+    "contact_H020_phase_radial_chart_4f20805d.py": "82417fcd45356c69d1e91117298fd171229da6fa23f2c7eedd82c7e0f6e9cb35",
+    "contact_H020_radial_reference_sources_4f20805d.py": "53c2ed67b30f50869c52f825c075974b534fa108a225dc47f4e26d63599c9d91",
+    "contact_loaded_ritz_frame_4f20805d.py": "9edb6ddc119c0111e37f139263f55733503d61d0510c6ba16a9f06b0853389c3",
+    "contact_F15_ritz_order_map_4f20805d.py": "9e7701b637a22cf6bc60ce18adf72a866ec8e12903154957f0fa07592c910c78",
+    "contact_held_private_tile_transport_4f20805d.py": "79586ccbe6a657de07e3f136fa43eac46849de46e0a744b96ecf3c4e466299ac",
+    "contact_thin_fixed_peak_K16_K20_4f20805d.py": "fc5f1c208dfb55bf158f67f96790fd98e2dded9796a21e33360fa071adfc8fdc",
+    "contact_phase_shoulder_moments_4f20805d.py": "50930d9da3b1f35b86a305aad4bd0ff66a04c77b51df7b0a3d2eb0aaa6b8e6c5",
+    "contact_held_peak_material_locations_4f20805d.py": "e510a6f30b933191dd782e1398a624d8a56562e1f77d8e6b3f8b008fb9ad8ad7",
+    "contact_H020_out295_K20_K24_phase_fine_pads_4f20805d.py": "c0cb99cff124c0ab72dfa0794e02ebd194eb2a45521c0650cb503600a75796e1"
+  }
+}
