@@ -607,3 +607,8 @@ Three archive-only jobs recover the two original M11 stops, both 30-degree conne
 ### 第208批：三条真实手持断点与60°局部折点
 
 接续H020固定／自由、软指／自由至30°和H080固定／同步至50°的实际下一候选，原源梯度直接复用。接收K28细化点与60°几何分辨结果；第四任务沿60°原有限仿射支求耦合折点。普通末点、空间未收敛与谱未定各保原范围。R27双库实际pull完成，76份已终诊断用原封相对链接保留。[来源与复现](notes/reproduction_batch_208_4f20805d.md)。
+
+
+### 批次208a：归档已退役工作诊断
+
+逐份整读99个原诊断和39份原run.json（总138份），核93个原outputs成员及6个零改动SOURCE_MANIFEST发布回执；后者added、deferred、conflict均为空且前后manifest哈希相同。完整原字节固定在207提交，登记Git对象、大小、SHA256；恢复器在计算前恢复原路径。现行物理场、原控制、矩阵、谱、CSV和208的69个保留链接目标未变。此批不发起新计算。

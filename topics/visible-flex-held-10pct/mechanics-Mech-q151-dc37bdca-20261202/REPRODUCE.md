@@ -879,3 +879,8 @@ The [batch reproduction note](notes/reproduction_batch_202_4f20805d.md) lists th
 ### 第208批
 
 [第208批复现说明](notes/reproduction_batch_208_4f20805d.md) 对应三条本工况真路径和60°有限支折点；原封诊断链接不改变读取的字节。源、峰网、位移空间和稳定性仍分别验收。
+
+
+### 批次208a：原工作诊断恢复
+
+99份已退役工作诊断的完整原件由`results/source_receipts/archived_retired_work_diagnostics_4f20805d.json`登记。原恢复器新增此目录，仍在计算前按原提交、路径、Git对象和SHA256恢复；93项核对原producer成员，6个零改动发布回执单独核验。此批没有新数值或作业。
