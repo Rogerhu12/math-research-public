@@ -1,5 +1,5 @@
 """Directed full height and bearing support bound, using the exact saved initial coefficient bits."""
-import base64
+import zipfile
 import hashlib
 import io
 import json
@@ -33,9 +33,18 @@ def main():
     root,conf,out=map(Path,sys.argv[1:4]);cfg=json.loads(conf.read_bytes());out.mkdir(exist_ok=True)
     ctx.prec=118;t0=time.perf_counter_ns();f=cfg['data'];raw=(root/f['path']).read_bytes()
     gsha=hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()
-    if gsha!=f['blob']:raise ValueError('The registered portable coefficient file changed')
-    packed=json.loads(raw)['npz'];raw=base64.b64decode(packed['base64'])
-    if hashlib.sha256(raw).hexdigest()!=packed['sha256']:raise ValueError('Stored controls did not recover')
+    if gsha!=f['blob']:raise ValueError('The registered artifact manifest changed')
+    manifest=json.loads(raw)
+    archive=Path('original-wide-rolling.zip')
+    with archive.open('rb') as stream:
+        digest=hashlib.file_digest(stream,'sha256').hexdigest()
+    if archive.stat().st_size!=manifest['artifact']['bytes'] or digest!=manifest['artifact']['sha256']:
+        raise ValueError('The original Actions artifact has changed')
+    def member(source,entry):
+        data=source.read(entry['name'])
+        if len(data)!=entry['bytes'] or hashlib.sha256(data).hexdigest()!=entry['sha256']:
+            raise ValueError('An input member has changed: '+entry['name'])
+        return np.load(io.BytesIO(data),allow_pickle=False)
     h=A(Q(69,100));S=A(Q(11,10));H=A(Q(144,100));r=A(Q(3,10));vg=A(Q(836,1000));O=H-S*h
     g=h*vg.sin();cg=(1-g*g).sqrt();collar=A(Q(45,10000));a=S*h*vg.cos();R=S*cg/(h*vg.cos())
     d1=S*(h*h-1)/(h*vg.cos())**3;d2=-3*S*(h*h-1)*cg/(h*vg.cos())**5
@@ -45,8 +54,11 @@ def main():
     Xg=S*vg/nn*sum((1-(h*(vg*i/nn).sin())**2).sqrt() for i in range(1,nn+1))
     center_x_lower=Xg-bulk*g
     receiver=A(Q(1484061,1000000))-r
-    with np.load(io.BytesIO(raw),allow_pickle=False) as z:
-        C=z['c0'];zz=list(map(Q,map(float,z['z0'])));cc=[list(map(Q,map(float,row))) for row in z['weights'][0]]
+    with zipfile.ZipFile(archive) as source:
+        with member(source,manifest['meridian_splines'][0]) as mirror:
+            C=mirror['c'];zz=list(map(Q,map(float,mirror['z'])))
+        with member(source,manifest['spatial_anchors'][0]) as anchor:
+            cc=[list(map(Q,map(float,row))) for row in anchor['weights']]
     grid=[Q(float(i)) for i in [0]*6+[.065,.16,.29,.44,.60,.75,.89]+[1]*6]
     # The stored weight rows were normalized in floating point. For the mathematical positive
     # partition, take their exact positive rational values divided by their exact row sums.
