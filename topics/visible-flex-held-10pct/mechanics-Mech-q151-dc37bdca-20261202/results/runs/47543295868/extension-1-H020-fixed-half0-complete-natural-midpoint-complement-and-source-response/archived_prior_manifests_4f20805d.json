@@ -1,0 +1,8 @@
+{
+  "source_commit": "e173a1837d25c693091f2dc2bb1c0d738000b632",
+  "retained_current_manifest": "results/runs/47543295868/extension-1-H020-fixed-half0-complete-natural-midpoint-complement-and-source-response/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 8530,
+  "tracked_directory_before_bytes": 199032004,
+  "registry_sha256": "f87ca25a334d03c4c3698221e4a23997921a508818f5cf3478982c57bbb38d51"
+}

@@ -6437,6 +6437,14 @@
       "producer_script": "contact_H020_K36_membrane_actual_angular1024_4f20805d.py"
     },
     {
+      "path": "results/runs/47519050884/extension-1-contact-H060-fixed80-4197-original-failure-enum-and-shared-trial-tiles/run.json",
+      "bytes": 8530,
+      "sha256": "e86ace6e8d860b5fa57c73567fbcb276c4b0591dc902bb08c709cbba4a84149c",
+      "git_blob": "ae98fd3518c6d298fdc0af701141be7de7a012c7",
+      "source_commit": "e173a1837d25c693091f2dc2bb1c0d738000b632",
+      "producer_script": "contact_H060_fixed80_4197_shared_trials_4f20805d.py"
+    },
+    {
       "path": "results/runs/47522775808/extension-1-a30-read-same-middle-measured-well-and-saddle-from-both-original-archives/run.json",
       "bytes": 2050,
       "sha256": "4a988ecae11dc96aab31a827568bb40e0a05c8b8e4a0eddc202fb475f485320f",
