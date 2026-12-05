@@ -1,0 +1,50 @@
+{
+  "schema": "q151-exact-git-boundary-replay-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "483eca23a859cbc39df3cd3256768e647bdf14ae",
+  "scope": "Earlier, completed boundary-replay diagnostics; the original measured control records and original numerical archives are retained.",
+  "files": [
+    {
+      "path": "results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation/output/boundary_replay/receipt.json",
+      "bytes": 91722,
+      "sha256": "78e5da495edfa6d0e77f8234dcb132412b514669dc1a3ff4d83f4e04d9717a28",
+      "git_blob": "0909962ecf2d88470b06808c12e0585e4310fdca"
+    },
+    {
+      "path": "results/runs/47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/output/boundary_replay/receipt.json",
+      "bytes": 91901,
+      "sha256": "f706b6fcc9a49311f448ee709498517c1f1d1d1b47c8804a4080b8ed1364c3f2",
+      "git_blob": "8c7369b0c6fd041027b5e1075b78df7e6f3ce2c2"
+    },
+    {
+      "path": "results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/boundary_replay/receipt.json",
+      "bytes": 92171,
+      "sha256": "bd7013e2979f07ee3a3af6108d78f28b4ff4f17ef25570b6db17d2330ddf4889",
+      "git_blob": "5a0121eedd90803dbe6ef1a40e9deaf37c5eb0d4"
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-H080-own-45-degree-zero-face-actual-outgoing-and-return-history/output/boundary_replay/receipt.json",
+      "bytes": 90030,
+      "sha256": "9c42f55caea99e66d6f997a95e6bee0bb69717ac9ae9733498ac54ae525451e6",
+      "git_blob": "b04e3426e54a250aa5a3550f7ab868780d3b12fd"
+    },
+    {
+      "path": "results/runs/47457971285/extension-1-H040-actual-return145-iteration12-zero-face-history-continue/output/boundary_replay/receipt.json",
+      "bytes": 87686,
+      "sha256": "56b78de13ac83f94e5302ec63e51b35974db09117c3d18797a538c80542ad5d9",
+      "git_blob": "aac5b2d668695936029786c52a5f54cf83d7f486"
+    },
+    {
+      "path": "results/runs/47462810417/extension-1-D150-return150-actual-iteration11-zero-face-history/output/boundary_replay/receipt.json",
+      "bytes": 87964,
+      "sha256": "23213418bd29635259cb68ce1da3aca9ad8e21096a87bb9e280443801fc1a288",
+      "git_blob": "82c5ddbd146fb66b9911f9f0b60848938d66a37c"
+    },
+    {
+      "path": "results/runs/47462810417/extension-1-H010-own-45-degree-zero-face-actual-outgoing-and-return-history/output/boundary_replay/receipt.json",
+      "bytes": 92056,
+      "sha256": "df03742d2fad4799c7044bd77bae6c7fa145daacb2f73f96f010bfeeec31baab",
+      "git_blob": "ae2480e5365f29f4e58ec6dbef4a27000e15e53a"
+    }
+  ]
+}

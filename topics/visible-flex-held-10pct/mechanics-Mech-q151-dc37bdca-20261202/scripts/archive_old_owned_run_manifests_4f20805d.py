@@ -99,44 +99,9 @@ def select(task, root, out):
         "selected_body_bytes", "expected_total_without_registry_bytes", "selected_count", "eligible_count")}))
     print(json.dumps(dict(selected_count=len(selected), removed_bytes=removed, expected_bytes=total-removed)))
 
-def apply(task, root, plan_path, status):
-    plan_data = plan_path.read_bytes()
-    plan = json.loads(plan_data)
+def store_recovery_registry(task, root, records, remove):
     relative = task.relative_to(root).as_posix()
-    if plan["schema"] != "q151-old-owned-run-manifest-storage-v1" or plan["owner_session"] != SESSION or plan["task"] != relative:
-        raise ValueError("Different storage request")
-    if git(root, "rev-parse", "HEAD:README.md").decode().strip() != plan["root_README_git_blob"]:
-        raise ValueError("Root rules changed; read the actual diff before applying this request")
-    run_path = plan_path.parents[1]/"run.json"
-    run = json.loads(run_path.read_bytes())
-    if run["outputs"]["archival_plan.json"]["sha256"] != digest(plan_data):
-        raise ValueError("Changed recorded storage plan")
-    current = tree(root, "HEAD", relative)
     registry_path = task/REGISTRY
-    existing = json.loads(registry_path.read_bytes()) if registry_path.exists() else dict(files=[])
-    records = {row["path"]: row for row in existing["files"]}
-    remove = []
-    removed = 0
-    for item in plan["files"]:
-        name = item["path"]
-        match = PATTERN.fullmatch(name)
-        if (not match or int(match.group(1)) >= CUTOFF or item["bytes"] < MIN_BODY_BYTES
-            or item["source_commit"] != plan["source_commit"]
-            or not item["producer_script"].endswith(("_4f20805d.py", "_4f20805d.mjs"))):
-            raise ValueError("Out-of-scope manifest selection")
-        old = records.get(name)
-        if old and any(old[key] != item[key] for key in ("bytes", "sha256", "git_blob")):
-            raise ValueError("Conflicting previous recovery record")
-        present = current.get(name)
-        if present:
-            if present["git_blob"] != item["git_blob"] or present["bytes"] != item["bytes"]:
-                raise ValueError("Upstream changed a selected manifest: " + name)
-            data = (task/name).read_bytes()
-            if len(data) != item["bytes"] or digest(data) != item["sha256"]:
-                raise ValueError("Working body differs from original: " + name)
-            remove.append(relative + "/" + name)
-            removed += item["bytes"]
-        records.setdefault(name, item)
     registry = registry_document(records)
     encoded = dump(registry)
     if len(encoded) >= 1000000:
@@ -176,6 +141,47 @@ def apply(task, root, plan_path, status):
     registry_path.write_bytes(encoded)
     source_path.write_text(updated, encoding="utf-8")
     subprocess.check_call(["git", "add", "--", relative+"/"+REGISTRY, relative+"/SOURCE_MANIFEST.json"], cwd=root)
+    return encoded, updated
+
+def apply(task, root, plan_path, status):
+    plan_data = plan_path.read_bytes()
+    plan = json.loads(plan_data)
+    relative = task.relative_to(root).as_posix()
+    if plan["schema"] != "q151-old-owned-run-manifest-storage-v1" or plan["owner_session"] != SESSION or plan["task"] != relative:
+        raise ValueError("Different storage request")
+    if git(root, "rev-parse", "HEAD:README.md").decode().strip() != plan["root_README_git_blob"]:
+        raise ValueError("Root rules changed; read the actual diff before applying this request")
+    run_path = plan_path.parents[1]/"run.json"
+    run = json.loads(run_path.read_bytes())
+    if run["outputs"]["archival_plan.json"]["sha256"] != digest(plan_data):
+        raise ValueError("Changed recorded storage plan")
+    current = tree(root, "HEAD", relative)
+    registry_path = task/REGISTRY
+    existing = json.loads(registry_path.read_bytes()) if registry_path.exists() else dict(files=[])
+    records = {row["path"]: row for row in existing["files"]}
+    remove = []
+    removed = 0
+    for item in plan["files"]:
+        name = item["path"]
+        match = PATTERN.fullmatch(name)
+        if (not match or int(match.group(1)) >= CUTOFF or item["bytes"] < MIN_BODY_BYTES
+            or item["source_commit"] != plan["source_commit"]
+            or not item["producer_script"].endswith(("_4f20805d.py", "_4f20805d.mjs"))):
+            raise ValueError("Out-of-scope manifest selection")
+        old = records.get(name)
+        if old and any(old[key] != item[key] for key in ("bytes", "sha256", "git_blob")):
+            raise ValueError("Conflicting previous recovery record")
+        present = current.get(name)
+        if present:
+            if present["git_blob"] != item["git_blob"] or present["bytes"] != item["bytes"]:
+                raise ValueError("Upstream changed a selected manifest: " + name)
+            data = (task/name).read_bytes()
+            if len(data) != item["bytes"] or digest(data) != item["sha256"]:
+                raise ValueError("Working body differs from original: " + name)
+            remove.append(relative + "/" + name)
+            removed += item["bytes"]
+        records.setdefault(name, item)
+    encoded, updated = store_recovery_registry(task, root, records, remove)
     staged = git(root, "write-tree").decode().strip()
     after = sum(row["bytes"] for row in tree(root, staged, relative).values())
     status.parent.mkdir(parents=True, exist_ok=True)
@@ -190,16 +196,97 @@ def apply(task, root, plan_path, status):
         source_manifest_original_values_preserved=True)))
     print(json.dumps(dict(removed_now=len(remove), staged_bytes=after, exact_recovery_records=len(records))))
 
+def compact_publication(task, root, source, receipts):
+    """Retain a numerical receipt while recovering old run manifests from the published parent."""
+    relative = task.relative_to(root).as_posix()
+    target = receipts.resolve().relative_to(task).as_posix() + "/run.json"
+    if not PATTERN.fullmatch(target):
+        raise ValueError("Publication receipt is outside the owned run directory")
+    if git(root, "rev-parse", "HEAD^").decode().strip() != source:
+        raise ValueError("Storage must use the parent of the newly prepared receipt commit")
+    current = tree(root, "HEAD", relative)
+    before = sum(item["bytes"] for item in current.values())
+    if before < 197000000:
+        return
+    registry = task/REGISTRY
+    original = registry.read_bytes() if registry.exists() else b""
+    if original:
+        doc = json.loads(original)
+        if doc["schema"] != "q151-exact-git-manifest-recovery-v1" or doc["owner_session"] != SESSION:
+            raise ValueError("Different recovery registry")
+    else:
+        doc = {"files": []}
+    records = {item["path"]: item for item in doc["files"]}
+    paths = [path for path, item in current.items() if path != target and PATTERN.fullmatch(path)
+             and item["mode"] == "100644" and item["bytes"] >= MIN_BODY_BYTES]
+    linked = {(task/path).resolve() for path, item in current.items() if item["mode"] == "120000"}
+    paths = [path for path in paths if task/path not in linked]
+    paths.sort(key=lambda path: (-current[path]["bytes"], path))
+    removed, remove = 0, []
+    for path in paths:
+        item = current[path]
+        # Only an ordinary manifest that already exists at the *published* immutable parent.
+        name = relative + "/" + path
+        parent_oid = subprocess.run(["git", "rev-parse", "--verify", source+":"+name],
+                                    cwd=root, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+        if parent_oid.returncode or parent_oid.stdout.decode().strip() != item["git_blob"]:
+            continue
+        raw = (task/path).read_bytes()
+        try:
+            value = json.loads(raw)
+        except (json.JSONDecodeError, UnicodeDecodeError):
+            continue
+        job = value.get("job") if isinstance(value, dict) else None
+        script = job.get("script") if isinstance(job, dict) else None
+        if not isinstance(script, str) or not script.endswith(("_4f20805d.py", "_4f20805d.mjs")):
+            continue
+        blob = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
+        if len(raw) != item["bytes"] or blob != item["git_blob"]:
+            raise ValueError("Changed local run manifest: " + path)
+        new = dict(path=path, bytes=len(raw), sha256=digest(raw), git_blob=blob,
+                   source_commit=source, producer_script=script)
+        existing = records.get(path)
+        if existing and any(existing[k] != new[k] for k in ("bytes", "sha256", "git_blob")):
+            raise ValueError("Conflicting original recovery record for " + path)
+        records.setdefault(path, new)
+        next_bytes = len(dump(registry_document(records)))
+        if next_bytes >= 1000000:
+            if not existing:
+                del records[path]
+            break
+        remove.append(name)
+        removed += len(raw)
+        if before - removed + next_bytes - len(original) <= 194000000:
+            break
+    if remove:
+        encoded, _ = store_recovery_registry(task, root, records, remove)
+        status = receipts/"archived_prior_manifests_4f20805d.json"
+        status.write_bytes(dump(dict(source_commit=source, retained_current_manifest=target,
+            selected_count=len(remove), removed_original_bytes=removed,
+            tracked_directory_before_bytes=before, registry_sha256=digest(encoded))))
+        subprocess.check_call(["git", "add", "--", status.relative_to(root).as_posix()], cwd=root)
+    staged = git(root, "write-tree").decode().strip()
+    after = sum(item["bytes"] for item in tree(root, staged, relative).values())
+    print(json.dumps(dict(archived_manifests=len(remove), tracked_before=before, tracked_after=after)))
+    if after >= 200000000:
+        raise RuntimeError("Receipt retained in the uploaded numerical artifact. More reversible room is required.")
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--task", type=Path, default=Path(__file__).resolve().parents[1])
     parser.add_argument("--out", type=Path)
     parser.add_argument("--apply-plan", type=Path)
     parser.add_argument("--status", type=Path)
+    parser.add_argument("--publication-receipt", type=Path)
+    parser.add_argument("--published-parent")
     args = parser.parse_args()
     task = args.task.resolve()
     root = Path(git(task, "rev-parse", "--show-toplevel").decode().strip())
-    if args.apply_plan:
+    if args.publication_receipt:
+        if not args.published_parent:
+            parser.error("--published-parent requires the actual upstream commit")
+        compact_publication(task, root, args.published_parent, args.publication_receipt.resolve())
+    elif args.apply_plan:
         if not args.status:
             parser.error("--status is required with --apply-plan")
         apply(task, root, args.apply_plan, args.status)

@@ -1,0 +1,51 @@
+{
+  "angle_deg": 90,
+  "h_mm": 0.00218,
+  "source_commit": "151fd715efa147fbc8f3c538fac0ae7d0bffd122",
+  "iso": {
+    "path": "results/runs/46709564962/phase-fine/direct_q151_n512_g4.json",
+    "sha256": "cb08104b7b6eb0a7403a769b170ea05bbab8d36fa7af59746bef096acd0f8757",
+    "h_reference_mm": 0.6
+  },
+  "material": "results/runs/47466863228/extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction/output/material_registration.json",
+  "roles": {
+    "saddle": {
+      "producer": "47466863228/1/a90-h00218-connected-saddle-from-actual-middle-negative-reaction/15919972817/0ffa2dbc183cf24929ad1a90d9f199fc9c50cde9ccff9e4d7956dcc1537cd8e8",
+      "zip_bytes": 2149544365,
+      "folder": "results/runs/47466863228/extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction",
+      "point_file": "results/runs/47466863228/extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction/output/connected_root.json",
+      "seed_file": "results/runs/47466863228/extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction/output/connected_seed.json",
+      "identity_file": "results/runs/47466863228/extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction/output/identity.json",
+      "final_progress": {
+        "G3": "results/runs/47466863228/extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction/output/points/section-005/G3/progress.json",
+        "G5": "results/runs/47466863228/extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction/output/points/section-005/G5/progress.json"
+      }
+    },
+    "minimum": {
+      "producer": "47466863228/1/a90-h00218-connected-minimum-from-actual-middle-negative-reaction/15915001513/7de61c077d6dd3a845f643dc59b883513f811fc583dfcae67372f3734cd9294a",
+      "zip_bytes": 860096038,
+      "folder": "results/runs/47466863228/extension-1-a90-h00218-connected-minimum-from-actual-middle-negative-reaction",
+      "point_file": "results/runs/47466863228/extension-1-a90-h00218-connected-minimum-from-actual-middle-negative-reaction/output/connected_root.json",
+      "seed_file": "results/runs/47466863228/extension-1-a90-h00218-connected-minimum-from-actual-middle-negative-reaction/output/connected_seed.json",
+      "identity_file": "results/runs/47466863228/extension-1-a90-h00218-connected-minimum-from-actual-middle-negative-reaction/output/identity.json",
+      "final_progress": {
+        "G3": "results/runs/47466863228/extension-1-a90-h00218-connected-minimum-from-actual-middle-negative-reaction/output/points/section-002/G3/progress.json",
+        "G5": "results/runs/47466863228/extension-1-a90-h00218-connected-minimum-from-actual-middle-negative-reaction/output/points/section-002/G5/progress.json"
+      }
+    }
+  },
+  "inputs": {
+    "results/runs/46709564962/phase-fine/direct_q151_n512_g4.json": "cb08104b7b6eb0a7403a769b170ea05bbab8d36fa7af59746bef096acd0f8757",
+    "results/runs/47466863228/extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction/output/material_registration.json": "401294e6b1348bacf64cb5e961c5198a408824e3275125ef3403c1b177a1abd8",
+    "results/runs/47466863228/extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction/output/connected_root.json": "94f939a6c3bafde1798203c02ab1d5939505d11c6c12177da09af8dbd2f36308",
+    "results/runs/47466863228/extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction/output/connected_seed.json": "a103d43d9ade3428993af9ddd45ede66e64f2d66e0263d4f9ab877f3385a3de2",
+    "results/runs/47466863228/extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction/output/identity.json": "ac6b490205199662c7426c1e624d5412723596f873c6f7c4041e919f1780712e",
+    "results/runs/47466863228/extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction/output/points/section-005/G3/progress.json": "84d750acb8b8b39efc41b7d7408ce72bc3c81d27b0328ad7d15216542c21205b",
+    "results/runs/47466863228/extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction/output/points/section-005/G5/progress.json": "163d78164c603b28482cf41036a27cb89c0ed0dd8c8ae63a9ed4f4882312ec73",
+    "results/runs/47466863228/extension-1-a90-h00218-connected-minimum-from-actual-middle-negative-reaction/output/connected_root.json": "7577af100bc64bf2a469334d6764f2356351990f09019bb8da18088059132a11",
+    "results/runs/47466863228/extension-1-a90-h00218-connected-minimum-from-actual-middle-negative-reaction/output/connected_seed.json": "e139cbbb5804209eb6b06efde29bee2171b6bfebca728a1f41ddb504d07f37ef",
+    "results/runs/47466863228/extension-1-a90-h00218-connected-minimum-from-actual-middle-negative-reaction/output/identity.json": "3db4d3d0e9c515ea9144cafbb8836689738f49e78b5937704a34f4dd33d5d7ae",
+    "results/runs/47466863228/extension-1-a90-h00218-connected-minimum-from-actual-middle-negative-reaction/output/points/section-002/G3/progress.json": "d4b1800685e7f077ee7a336580ba750d0e0d35656fd28bb33d32de9e973eeccf",
+    "results/runs/47466863228/extension-1-a90-h00218-connected-minimum-from-actual-middle-negative-reaction/output/points/section-002/G5/progress.json": "53120106aaa6ca4549df6e68eb08b9aa8c249eb3b774db023d8ee5fdb25304e8"
+  }
+}

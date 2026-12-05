@@ -1,0 +1,22 @@
+{
+  "name": "contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256",
+  "script": "contact_H020_fixed_270_H040_soft_115_same_fine_penalty_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H040_soft_sync_115_actual634_measured_penalty256_4f20805d.json",
+    "--registration-sha256",
+    "a04a06fb2ca66b1b5aa0889c5c49c0dd521437a8bac78788f0c1d4c15200d524",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4"
+  ]
+}

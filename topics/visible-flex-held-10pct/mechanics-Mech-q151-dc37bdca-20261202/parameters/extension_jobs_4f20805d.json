@@ -1,13 +1,13 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 186: continue H060 fixed/free chronological hand loading from its actual 30-degree field; refine H080 fixed/free50 radially from its own K16 field; continue true G5x4096 H060 independent80 trials and H020 five actual half-amplitude fields. Receive actual H060 hand/release fields, H060 first5 material refinement and the complete D150 phase cycle. Exact metadata links retain original bytes; existing physics and gates are unchanged.",
+  "purpose": "Extension 187: resume the actual H060 compliant/synchronous hand history at its unfinished 15-degree field; refine three actual synchronous fingertip penalty fields using their original quadrature weights; read the synchronous H060 polar release from corresponding measured fields; continue the 90-degree actual well/saddle fold and the 30-degree saddle source Hessian. Receive the completed H020 free-phase cycle, other measured phase/release fields and two-source internal roots without repeating accepted computations.",
   "jobs": [
     {
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H060_first_phase_and_chronology_4f20805d.json",
-        "--plan-sha256",
-        "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
+        "--registration",
+        "{task}/parameters/contact_H060_soft_sync_natural_A_first_return_4f20805d.json",
+        "--registration-sha256",
+        "5eb1d735eba0c7154b101fe17baa2d07f65046a0bdb992870668bf48f869eebd",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -16,8 +16,6 @@
         "{out}",
         "--through-index",
         "144",
-        "--release-action",
-        "register",
         "--kernel-cache-mib",
         "14000",
         "--tile-rings",
@@ -25,21 +23,43 @@
         "--minutes",
         "270",
         "--resume",
-        "{task}/parameters/contact_H060_fixed_free_actual30_to_return_4f20805d.json",
+        "{task}/parameters/contact_H060_soft_sync_natural_A_actual10_unfinished15_resume_4f20805d.json",
         "--resume-sha256",
-        "2fd0ce748838e6d91c251ba784baaba1927a11126a103b0c6b42679a29f4ff64"
+        "5888d262cf0b778c710bf8c9e09857d3e100bb43e46feb502ca48fbc1db2d33d"
       ],
-      "name": "contact-H060-fixed-free-actual30-through-first-return-with-current-G5-products",
-      "script": "contact_H060_first_return_after_30_current_products_4f20805d.py"
+      "name": "contact-H060-soft-sync-first-return-after-actual10-own15-low-search",
+      "script": "contact_H060_soft_sync_actual15_low_material_search_4f20805d.py"
     },
     {
-      "name": "contact-H080-fixed-free-out50-actual837-to1041-K16-K20-fine-kp256",
-      "script": "contact_H080_fixed_free50_measured_phase_K16_K20_4f20805d.py",
+      "name": "contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256",
+      "script": "contact_H020_fixed_270_H040_soft_115_same_fine_penalty_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H080_fixed_free50_measured_phase_K16_K20_4f20805d.json",
+        "{task}/parameters/contact_H040_soft_sync_115_actual634_measured_penalty256_4f20805d.json",
         "--registration-sha256",
-        "f34c4cd4a16223e4dde2d3794d444fa0deae02cb09cfb43da902637edc82ec57",
+        "a04a06fb2ca66b1b5aa0889c5c49c0dd521437a8bac78788f0c1d4c15200d524",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "contact-H040-fixed-sync-return105-632-penalty256-registered-38-weights",
+      "script": "contact_measured_synchronous_pad_penalty_exact_weights_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H040_fixed_sync_return105_actual632_penalty256_exact_weights_4f20805d.json",
+        "--registration-sha256",
+        "92d2d7459aaa26aff8621d767e47838b31f70050d57806c59a0a5ea7b16d5d69",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -48,6 +68,56 @@
         "{out}",
         "--kernel-cache-mib",
         "14000",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--weight-source",
+        "{task}/parameters/contact_H020_soft_sync65_actual_38_quadrature_weights_4f20805d.json",
+        "--weight-source-sha256",
+        "b8fbba6b72717219a13316a697a147dad7e2dd1b6540aa133085919251dcc7ea"
+      ]
+    },
+    {
+      "name": "contact-H020-fixed-sync-out270-632-penalty256-registered-38-weights",
+      "script": "contact_H020_fixed_270_H040_soft_115_same_fine_penalty_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H020_fixed_sync_270_actual632_measured_penalty256_4f20805d.json",
+        "--registration-sha256",
+        "880b7cd5da6b6da98116e1bb80d400d330a4714bf3cc3f34574290e4430e7bfa",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4",
+        "--weight-source",
+        "{task}/parameters/contact_H020_soft_sync65_actual_38_quadrature_weights_4f20805d.json",
+        "--weight-source-sha256",
+        "b8fbba6b72717219a13316a697a147dad7e2dd1b6540aa133085919251dcc7ea"
+      ]
+    },
+    {
+      "name": "contact-H060-soft-sync-return90-mapped-polar-release-real-641-field-readback",
+      "script": "contact_H060_sync_return90_polar_release_halfturn_readback_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H060_sync_return90_polar_release_halfturn_readback_4f20805d.json",
+        "--registration-sha256",
+        "9366ab01806f13a1e772f0b38c885b59e203346678b80ade3299fa05bf726b5a",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
         "--tile-rings",
         "4",
         "--minutes",
@@ -55,34 +125,26 @@
       ]
     },
     {
+      "name": "a90-local-positive-wall-fold-from-linked-actual-well-and-saddle",
+      "script": "fold_a90_connected_pair_actual_center_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H060_fixed80_two_radii_actual_12_phase_4f20805d.json",
-        "--plan-sha256",
-        "c342725400783daa0c22925e511172ed41be627b42f533f8e92ad9abaf355d37",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--tile-rings",
-        "2",
-        "--kernel-cache-mib",
-        "14000",
+        "--request",
+        "parameters/fold_a90_connected_pair_actual_center_4f20805d.json",
+        "--request-sha",
+        "f7cbe3d12a3259c9fcdc203d72d5b8f2881d1f56b074af8a2162be95d6d382eb",
         "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H060_fixed80_4197_shared_trials_4f20805d.json",
-        "--resume-sha256",
-        "58d30d8eae3bf97e57f6a34caab626d759a75db24869b63e90bef3b8b12862e6"
-      ],
-      "name": "contact-H060-fixed80-two-pressure-radii-4197-shared-G5-from-real-budget",
-      "script": "contact_H060_fixed80_4197_shared_trials_4f20805d.py"
+        "261"
+      ]
     },
     {
-      "name": "H020-five-half-fields-short-G3-search-from-measured-force-and-inverse",
-      "script": "amplitude_half_fields_measured_force_inverse_search_4f20805d.py",
+      "name": "a30-h00365-connected-saddle-resume-first-G5-Hessian-block416",
+      "script": "fold_a30_h00365_connected_fixed_wall_root_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -90,16 +152,14 @@
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/H020_five_measured_half_fields_next_current_source_search_4f20805d.json",
-        "--plan-sha",
-        "1c30c5f97ab9d5db2b81c4fa0208c3f2968c75b5083a63a7c833ccdfb96c8000",
+        "--request",
+        "parameters/fold_a30_h00365_connected_saddle_4f20805d.json",
+        "--request-sha",
+        "611b39edaa96ddf4571d84d170084c1b7d1c2f502292f10e8fb43b4f4b4296b0",
         "--minutes",
         "269",
-        "--max-steps",
-        "120",
         "--resume",
-        "47468397611/1/H150-h020-five-actual-half-fields-mapped-source-trial-energy-resume/15917333518/4d71882c9a6f39d1f389cbe5249243a6c006d3fdceb05b6867739dcf93a0556c"
+        "47477186826/1/a30-h00365-connected-saddle-from-actual-middle-negative-reaction/15919228106/fb2f1f3cfa28a6b3622f8085b3f07a18977430f4e2294cb14b3f5e7149b40494"
       ]
     }
   ]

@@ -950,38 +950,20 @@ node scripts/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805
 
 完整命令、参数和原源核对保存在[第181至183批复现原文](REPRODUCE_181_183_4f20805d.md)。原文由提交 `fb7df239e5a22ff13802b7d1d88d153175c04cf3` 逐字移入，正文SHA-256 `b76ad8adde4ee55cbf79801b6a3f68681b22ea9564cd8d2e93c30c7697d1a8b7`；既有结果与所有未收敛标记保留。
 
-### 0.4 mm自由方位完整往返与0.1 mm实断点的接收
+### 第184至186批复现与精确恢复
 
-从本工程目录运行 `node scripts/receive_H040_actual_step5_complete_return_to_zero_4f20805d.mjs`，重建JSON与324行比较CSV，SHA-256分别为 `09fd0f1cb3667c5bfab933499831bed6e73deb0dc76a82fd4c85181d628df4e8`、`fa05bfa18572481983c9904bda279a671bdc045e925b942a79806f233d955943`。它逐字核旧43行前缀、逐点核31份原G3/G5字段及前驱，再计算去返同控差和5°网格梯形功；不重新积分。原266347字节清单以Git对象 `cada54ce9ae4ec0471ff3927e6b250b1896aaff3`核对，根端仅读该大清单的元数据。
+闭环、两种松手、指垫加密以及旧数据按原路径恢复的命令见[原文](REPRODUCE_184_186_4f20805d.md)。原文 5797 字节，SHA-256 `c8fe19f023d7a50517984f1d2a5cfc7f90d9d8902ce550c28103b1a9577d9731`，来源提交 `de9835e304b541554d8b51a51a0aca0935e3c899`。
 
-运行 `node scripts/receive_H010_outgoing160_iteration65_4f20805d.mjs`，从七份原小文件重建7806字节收据，SHA-256 `fbfa63eaf3a7aef4e97a44b794f3177982e45d3781dc8c52919d0529a22abdfe`。160°原65步位形、G3/G5真梯度和数值逆各留摘要；完整命令见 `parameters/H010_actual_out160_iteration65_mapped_current_source_4f20805d_job.json`。新脚本绑定原H010零幅事件，已有0°至155°节点直接恢复。
+### Extension 187: measured hand, free-phase and connected-root records
 
-### 两个同步握持实点的罚参数加密
+The exact job arguments and immutable input hashes are in `parameters/extension_jobs_4f20805d.json` and `results/source_receipts/public_batch_187_inputs_4f20805d.json`. The request SHA-256 is `5912dfbf102a95f0215a28855315f7bd3a048b47f2cd5655badd31978562ff92`. Its seven jobs continue the H060 compliant/synchronous actual 15-degree iterate, three actual synchronous penalty fields, the H060 synchronous polar-release readback, the 90-degree connected fold and the 30-degree saddle's saved G5 block416. The saved H060 0/5/10-degree nodes are reused. The first job uses the original G5 acceptance with at most six search steps from a current G3 material tangent; its ordinary controller remains the final corrector. This changes the search method only.
 
-0.2 mm软指同步去65°的粗细指垫结果直接来自运行47470335805。正式小结果 `results/contact_H020_soft_sync_out65_actual634_finer_fingers_reception_4f20805d.json` SHA-256 `a3d98819bdf9b03b2a41175123233c3abdc751d1d01b78e68234c4a02d37bfb4`逐字段对应原summary、terminal、progress、spectrum及4852字节清单。
+From this directory, the receivers reproduce the small formal tables from their registered original JSON/CSV files. The H020 complete-cycle, H010 outgoing160/unfinished165 and H/D comparison receivers take no command-line arguments:
+`node scripts/receive_H020_actual_step5_complete_return_to_zero_4f20805d.mjs`;
+`node scripts/receive_H010_outgoing160_and_actual_165_iteration65_4f20805d.mjs`;
+`node scripts/receive_H_D_73_measured_phase_controls_at_equal_thickness_4f20805d.mjs`.
+For H080 use `node scripts/receive_actual_return_before_zero_face_4f20805d.mjs parameters/receive_H080_actual_six_return_fields_through140_and_135_stop_4f20805d.json`.
 
-两条罚128→256的精确命令分别保存在 `parameters/contact_H020_soft_sync_out65_fine_pad_two_spring_penalty256_exact_weights_job_4f20805d.json` 与 `parameters/contact_H040_fixed_sync_return105_actual632_penalty256_exact_weights_job_4f20805d.json`。每条恢复自己终态、控制矩阵、中心和真壳梯度；0.2 mm保留两根独立弹簧，0.4 mm保持固定指距。材料指垫的13+25个原权重先逐SHA复现并写入工件，然后才开始罚256的实际松弛；无原权重的运行不报告新平衡结果。已有真实权重工件可由 `--weight-source`、`--weight-source-sha256`显式登记恢复，仍核每带原q/u/side及权重，不共享别的工况的位形、接触中心或控制矩阵。其余物理参数、实际源积分与相邻2%响应门不变。
+The connected 90-degree and 60-degree receivers take `TASK_ROOT PLAN_RELATIVE_PATH OUTPUT_PATH`; the 45-degree receiver uses its named parameter file internally. Hand prefix, penalty, three-field and coarse half-turn receivers take `TASK_ROOT REGISTRATION_PATH OUTPUT_PATH`. The synchronous waist receiver takes `REGISTRATION_PATH ORIGINAL_RUN_DIRECTORY OUTPUT_PATH`. Every source filename, original commit, byte count and SHA-256 is recorded in the corresponding parameter file and batch input receipt. The root replayed twelve formal outputs against136 original small texts without new shell integrations. Seven large source manifests were checked through immutable Git metadata; their full-body checks run in ordinary Git when invoking the original receivers.
 
-### 重复元数据和旧运行清单的精确存储
-
-`parameters/exact_owned_replay_metadata_links_184_4f20805d.json`登记92个重复元数据JSON及20个保留的普通文件。两端原Git对象、原字节数与SHA-256相同；原路径改为仓内相对链接，解析后仍读取同一正文。根端已独立读回20个目标并核对全部92条相对路径；本次净减2524572字节，另计计划和日志。六类均为本会话可重建的坐标／自然矩阵／来源回放元数据。
-
-旧`run.json`归档仍用 `scripts/archive_old_owned_run_manifests_4f20805d.py --out <输出目录>`；原运行号截止47474000000与自己的脚本后缀筛选不变，单件下限改为10000字节。计划与恢复索引由Actions直接经普通Git写入，恢复索引的实现容量为1MB；小文本API仅传脚本、参数和小收据。原目录200MB及单件5MB限制保持。实际删除量、完整恢复索引的大小及应用后的目录大小，以新运行的`archival_applied_4f20805d.json`为准；已有 `restore_archived_run_manifests_4f20805d.py`按原路径和不可变提交恢复全部原字节。
-
-### 第186a批容量恢复
-
-两份`exact_*_metadata*_185_4f20805d.json`计划登记158条同正文相对链接，普通文件原件保留。原归档脚本仅把运行号截止改为47483000000、小正文下限改为1000字节；其余筛选、SHA和历史恢复不变。本批无力学计算；实际应用记录与科学186输入分别登记。
-
-### 第186批：实际手持场、释放和自由方位整圈
-
-本批四条完整命令及参数摘要见 `results/source_receipts/public_batch_186_inputs_4f20805d.json` 与 `parameters/extension_jobs_4f20805d.json`。0.6 mm固定／自由从原30°位形先完成未读完的独立源，再续至首圈返零；0.8 mm固定／自由50°从实际K16场扩至K20；0.6 mm独立80°保留真实4096角源；0.2 mm五个半幅场从各自预算末态继续。已有驻点不重求，旧切线仅用于搜索，接受每步仍用真实能量和梯度。
-
-从本工程目录运行各接收脚本即可由登记的原JSON／CSV重新生成正式小结果，无新壳积分：`scripts/receive_H060_fixed_free_actual_first_30_and_independent_pressure_80_4f20805d.mjs`、`scripts/receive_H080_fixed_free_out50_K16_actual_phase_837_4f20805d.mjs`、`scripts/receive_H060_soft_free_270_actual635_waist_and_polar_releases_4f20805d.mjs`、`scripts/receive_H060_first5_measured_F2p5_stationary_response_4f20805d.mjs`、`scripts/receive_D150_actual_step5_complete_return_to_zero_4f20805d.mjs`；具体源提交、工件号、逐件SHA与根端复演摘要均在本批输入收据。D150原272043字节清单按Git对象核对，恢复大清单只在Git工作区进行。
-
-`parameters/exact_canonical_first5_registered_metadata_links_185_4f20805d.json`列出107个相同元数据副本及四个保留的普通文件；改为仓内相对链接后，原路径仍读到完全相同的正文。旧清单归档的实际应用量见 `results/source_receipts/archive_185_applied_directory_4f20805d.json`，所有原正文仍可按不可变提交恢复。
-
-另51个新回件中的精确副本见 `parameters/exact_owned_measured_metadata_replays_after_185_4f20805d.json`；23个原目标保持普通文件，额外净减984033字节。两组158条链接的目标都不在替换列表中，原路径、正文和数值身份不变。
-
-新增92份相同正文副本的相对链接计划与归档后容量记录见本批输入收据。
-
-The same restore script also verifies the three exact diagnostic catalogs.
+Before reproducing an earlier reader, run `python scripts/restore_archived_run_manifests_4f20805d.py`. It now also restores18 completed history-import diagnostics and7 completed boundary-replay receipts from commit `483eca23a859cbc39df3cd3256768e647bdf14ae`, checking original bytes, SHA-256 and Git blob identity. This restores original paths without recalculating physical fields. The new workflow retains its current receipt and performs ordinary exact archival of prior owned run manifests if the tracked directory reaches197MB; it targets194MB while preserving source values and immutable recovery records. Existing running workflows keep their original implementation.

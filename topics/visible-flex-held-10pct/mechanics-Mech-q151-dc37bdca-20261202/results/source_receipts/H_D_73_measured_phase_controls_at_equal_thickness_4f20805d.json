@@ -1,0 +1,193 @@
+{
+  "h_mm": 0.6,
+  "step_deg": 5,
+  "material_phase_spacing_deg": 5,
+  "source": {
+    "H150": {
+      "csv": {
+        "path": "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/phase_history.csv",
+        "sha256": "216083cb426cb57d618d28402ebda5636456c2db444de60eeb17a48994db92ff"
+      },
+      "original_cycle": {
+        "path": "results/source_receipts/H060_actual_step5_complete_return_to_zero_4f20805d.json",
+        "sha256": "659a364b6fbae0b52991ef35d59c8900c9692deea8d27a93275b7277814d4ca2"
+      }
+    },
+    "D150": {
+      "csv": {
+        "path": "results/runs/47462810417/extension-1-D150-return150-actual-iteration11-zero-face-history/output/phase_history.csv",
+        "sha256": "3b401b384825f3fbce1e706fc9df041762974bdb02ca6948c8804362ce20eb0b"
+      },
+      "original_cycle": {
+        "path": "results/source_receipts/D150_actual_step5_complete_return_to_zero_4f20805d.json",
+        "sha256": "457dd3a6dc290f2648e10d3628162e140f75495aa1c70803f5a20b35adcfc4f1"
+      }
+    }
+  },
+  "aligned_rows": 73,
+  "angle_controls": "0 to 180 to 0 at common material orientation. Row alignment includes both the angle and its outgoing or return history.",
+  "peak_definition": "Largest absolute measured value across all 73 rows of each independent history. Signed values and attaining row are retained. Near ties on the zero-amplitude plateau can attain their peak on opposite legs.",
+  "C0_mm": {
+    "H150": 8.977422205948898,
+    "D150": 7.422533934205775
+  },
+  "peak_measurements": {
+    "total_J": {
+      "H150": {
+        "signed_value": 0.043882767670876045,
+        "absolute": 0.043882767670876045,
+        "index": 9,
+        "leg": "out",
+        "degrees": 45
+      },
+      "D150": {
+        "signed_value": 0.04330780470605804,
+        "absolute": 0.04330780470605804,
+        "index": 9,
+        "leg": "out",
+        "degrees": 45
+      },
+      "D_minus_H_relative_to_H": -0.013102249364266919
+    },
+    "membrane_J": {
+      "H150": {
+        "signed_value": 0.001432294947173229,
+        "absolute": 0.001432294947173229,
+        "index": 45,
+        "leg": "return",
+        "degrees": 135
+      },
+      "D150": {
+        "signed_value": 0.001585189554713119,
+        "absolute": 0.001585189554713119,
+        "index": 9,
+        "leg": "out",
+        "degrees": 45
+      },
+      "D_minus_H_relative_to_H": 0.106747990587862
+    },
+    "bending_J": {
+      "H150": {
+        "signed_value": 0.04245047275295633,
+        "absolute": 0.04245047275295633,
+        "index": 9,
+        "leg": "out",
+        "degrees": 45
+      },
+      "D150": {
+        "signed_value": 0.04172261531295911,
+        "absolute": 0.04172261531295911,
+        "index": 45,
+        "leg": "return",
+        "degrees": 135
+      },
+      "D_minus_H_relative_to_H": -0.017146038496038542
+    },
+    "torque_Nm": {
+      "H150": {
+        "signed_value": 0.08712653600887939,
+        "absolute": 0.08712653600887939,
+        "index": 4,
+        "leg": "out",
+        "degrees": 20
+      },
+      "D150": {
+        "signed_value": 0.08599814814781093,
+        "absolute": 0.08599814814781093,
+        "index": 68,
+        "leg": "return",
+        "degrees": 20
+      },
+      "D_minus_H_relative_to_H": -0.012951138800622843
+    },
+    "membrane_peak_abs": {
+      "H150": {
+        "signed_value": 0.000980949613812062,
+        "absolute": 0.000980949613812062,
+        "index": 9,
+        "leg": "out",
+        "degrees": 45
+      },
+      "D150": {
+        "signed_value": 0.0011936954751630938,
+        "absolute": 0.0011936954751630938,
+        "index": 9,
+        "leg": "out",
+        "degrees": 45
+      },
+      "D_minus_H_relative_to_H": 0.21687746073346365
+    },
+    "exterior_peak_abs": {
+      "H150": {
+        "signed_value": 0.005238374421585248,
+        "absolute": 0.005238374421585248,
+        "index": 45,
+        "leg": "return",
+        "degrees": 135
+      },
+      "D150": {
+        "signed_value": 0.006312146076695658,
+        "absolute": 0.006312146076695658,
+        "index": 9,
+        "leg": "out",
+        "degrees": 45
+      },
+      "D_minus_H_relative_to_H": 0.20498184526211524
+    },
+    "interior_peak_abs": {
+      "H150": {
+        "signed_value": 0.004594376479410638,
+        "absolute": 0.004594376479410638,
+        "index": 28,
+        "leg": "out",
+        "degrees": 140
+      },
+      "D150": {
+        "signed_value": 0.0054470487748547475,
+        "absolute": 0.0054470487748547475,
+        "index": 28,
+        "leg": "out",
+        "degrees": 140
+      },
+      "D_minus_H_relative_to_H": 0.18559042761630404
+    },
+    "maximum_surface_abs": {
+      "H150": {
+        "signed_value": 0.005238374421585248,
+        "absolute": 0.005238374421585248,
+        "index": 45,
+        "leg": "return",
+        "degrees": 135
+      },
+      "D150": {
+        "signed_value": 0.006312146076695658,
+        "absolute": 0.006312146076695658,
+        "index": 9,
+        "leg": "out",
+        "degrees": 45
+      },
+      "D_minus_H_relative_to_H": 0.20498184526211524
+    }
+  },
+  "largest_measured_normalized_amplitude_difference": {
+    "index": 66,
+    "leg": "return",
+    "degrees": 30,
+    "H150": 0.4830708323488403,
+    "D150": 0.48261362161385735,
+    "D_minus_H_percentage_points": -0.045721073498294906
+  },
+  "trapezoidal_work": {
+    "H150": {
+      "out_J": 1.887523389757645e-8,
+      "return_J": 9.784409493989593e-9,
+      "cycle_J": 2.8659643391566042e-8
+    },
+    "D150": {
+      "out_J": -1.206346734701838e-8,
+      "return_J": 3.375817773107817e-9,
+      "cycle_J": -8.687649573910564e-9
+    }
+  },
+  "scope": "Observed geometry response at the same nominal physical thickness, material law, and prescribed orientation. All comparisons are based on the existing separately equilibrated five-degree histories, sampled quadrature-site extrema and source checks."
+}

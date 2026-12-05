@@ -1,0 +1,22 @@
+{
+  "name": "H080-return135-from-actual-return140-and-stopped33-with-own-zero-face",
+  "script": "amplitude_H080_return135_measured_face_and_actual_tail_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H080_return135_measured_zero_face_and_actual_tail_4f20805d.json",
+    "--plan-sha",
+    "7caf78f4b4c3df1ae4aa6ad6e28c4400bf6ea0fbb1be6b30d3460397f59cbe3c",
+    "--minutes",
+    "270",
+    "--max-steps",
+    "65",
+    "--resume",
+    "47481123765/1/H080-return165-actual-iteration2-mapped-current-source/15919215243/878ded6965bcbdec0deb824e8b94501704de46ac57db8607e73b9fd86f82487e"
+  ]
+}

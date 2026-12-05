@@ -1,0 +1,18 @@
+{
+  "name": "a90-local-positive-wall-fold-from-linked-actual-well-and-saddle",
+  "script": "fold_a90_connected_pair_actual_center_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a90_connected_pair_actual_center_4f20805d.json",
+    "--request-sha",
+    "f7cbe3d12a3259c9fcdc203d72d5b8f2881d1f56b074af8a2162be95d6d382eb",
+    "--minutes",
+    "261"
+  ]
+}

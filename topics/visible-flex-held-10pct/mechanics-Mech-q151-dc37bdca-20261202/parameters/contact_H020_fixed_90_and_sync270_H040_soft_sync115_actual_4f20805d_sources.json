@@ -1,0 +1,118 @@
+[
+  {
+    "run": "47468397611",
+    "case": "contact-H020-fixed-free90-actual1245-true-G5-Krylov-after-current-budget",
+    "producer": "93f433ca96d6285ae655183d04776266da309cfad5a404e8220b52c811a08f3d",
+    "head": "63d62de9042da43d05b698b77bb3fc2bdc7b318c",
+    "directory": "results/runs/47468397611/extension-1-contact-H020-fixed-free90-actual1245-true-G5-Krylov-after-current-budget",
+    "manifest": {
+      "bytes": 8613,
+      "sha256": "5d6d7b4fa4ed596e1c4a7f9b98fffda56e57d41f50388c215f161348695d61a7"
+    },
+    "artifact": {
+      "id": 15920126071,
+      "bytes": 400198,
+      "sha256": "d7a5095eab3654fe927a0e4d785d4710e843a82f0a95a31e629703896803ca54"
+    },
+    "angle_deg": 90,
+    "allowed": 1245,
+    "members": {
+      "field/terminal.json": {
+        "bytes": 27185,
+        "sha256": "ab5aac17c14700255247cec9934497a5d2b3feb2c141f79a225863ac8377493a"
+      },
+      "field/progress.json": {
+        "bytes": 11680,
+        "sha256": "9164120c841b9855ccca7f2b5cdf677cbfcc336d825e5980cde52cdf5ebc022a"
+      },
+      "field/spectrum.json": {
+        "bytes": 44952,
+        "sha256": "0930053738de12e296ef380bd3d5c6b0b9137f13fee711d797b36d0ed7d84cb2"
+      },
+      "phase_work_summary.json": {
+        "bytes": 4592,
+        "sha256": "8cc9d288f834bccb23d0e259feac4c091a44662b5633d3050a6c5d1456506a09"
+      },
+      "same_field.json": {
+        "bytes": 21037,
+        "sha256": "8480d5b1edb7bc7859c2a323d620aa6a4dc1338ab2d0eb048a378bc60d8224bf"
+      },
+      "krylov_exit.json": {
+        "bytes": 1873,
+        "sha256": "dffc18f5aec04564a40600f95904b3ca99db35172475e263042a0525c62ae23d"
+      }
+    }
+  },
+  {
+    "run": "47477744253",
+    "case": "contact-H020-fixed-sync-out270-actual632-finer-fingertips",
+    "producer": "d609dea4fb57fc503aab14b7fb2449774c5a8070754daa3cf1537a1f978887d6",
+    "head": "e35bc67bb26103686eef9f94c2f23d02196c42f8",
+    "directory": "results/runs/47477744253/extension-1-contact-H020-fixed-sync-out270-actual632-finer-fingertips",
+    "manifest": {
+      "bytes": 4867,
+      "sha256": "367091ab2665d15a19ccf8b417950e638dff884f05d4baf6ac61e7b70598f188"
+    },
+    "artifact": {
+      "id": 15919556544,
+      "bytes": 64387,
+      "sha256": "a855c42db4394803a4a99a6ffb9b8164ce8dc6576e2ab91be63ba30c84772ac2"
+    },
+    "angle_deg": 270,
+    "allowed": 632,
+    "members": {
+      "field/terminal.json": {
+        "bytes": 24851,
+        "sha256": "5454d4231efc10231d26e9acd9bd70617e2fe0a4d725b749e5f22ee3779d9dfb"
+      },
+      "field/progress.json": {
+        "bytes": 9872,
+        "sha256": "5ff8ba9582a355125b2196c634a911f76084567cda206475e33c1cecb6ac533b"
+      },
+      "field/spectrum.json": {
+        "bytes": 29060,
+        "sha256": "abe2f74b01303ff4f899981d123925d6492facd53a15f4cd9b21ad05953a0cb3"
+      },
+      "fingertip_summary.json": {
+        "bytes": 51385,
+        "sha256": "893997fb765261789f525724db53909fa0a49f47470a56bbf0c27774ffa69f22"
+      }
+    }
+  },
+  {
+    "run": "47477744253",
+    "case": "contact-H040-soft-sync-out115-actual634-finer-fingers",
+    "producer": "1e61d923f7737cf0a6eab99108758cdc5559fd576efd179740d8bb7df0f90366",
+    "head": "e35bc67bb26103686eef9f94c2f23d02196c42f8",
+    "directory": "results/runs/47477744253/extension-1-contact-H040-soft-sync-out115-actual634-finer-fingers",
+    "manifest": {
+      "bytes": 4857,
+      "sha256": "bb1b8d10540d5fd961795b0af60f76da6a42c1fbab5d5c3227eb7f6eee6e1aaa"
+    },
+    "artifact": {
+      "id": 15920002760,
+      "bytes": 65872,
+      "sha256": "6b572d8678fff9c718598674e55ff4f6f436c73d65d4c835acff2134b30bb2c5"
+    },
+    "angle_deg": 115,
+    "allowed": 634,
+    "members": {
+      "field/terminal.json": {
+        "bytes": 25503,
+        "sha256": "879d59fa1acffe22aa28f38f2de77b2181313dd5263792fff7365360a466a668"
+      },
+      "field/progress.json": {
+        "bytes": 10063,
+        "sha256": "0a34834939df6b4262827bc30d2b4187c218fdc96e70471e5e4281475729562f"
+      },
+      "field/spectrum.json": {
+        "bytes": 34806,
+        "sha256": "aad11595ecb2dd0d90dc99cb49c14d22edbd66d5abff53287c5d2f2a09e75493"
+      },
+      "fingertip_summary.json": {
+        "bytes": 51178,
+        "sha256": "4d3dcb5343439781fdffb1023aba6f5cf1ec0d551db396162121ec6013943ebf"
+      }
+    }
+  }
+]

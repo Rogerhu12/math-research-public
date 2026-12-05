@@ -1,0 +1,26 @@
+{
+  "name": "contact-H020-fixed-sync-out270-632-penalty256-registered-38-weights",
+  "script": "contact_H020_fixed_270_H040_soft_115_same_fine_penalty_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H020_fixed_sync_270_actual632_measured_penalty256_4f20805d.json",
+    "--registration-sha256",
+    "880b7cd5da6b6da98116e1bb80d400d330a4714bf3cc3f34574290e4430e7bfa",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4",
+    "--weight-source",
+    "{task}/parameters/contact_H020_soft_sync65_actual_38_quadrature_weights_4f20805d.json",
+    "--weight-source-sha256",
+    "b8fbba6b72717219a13316a697a147dad7e2dd1b6540aa133085919251dcc7ea"
+  ]
+}

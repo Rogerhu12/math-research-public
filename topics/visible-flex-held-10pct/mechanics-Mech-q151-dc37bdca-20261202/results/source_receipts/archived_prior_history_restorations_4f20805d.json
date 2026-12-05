@@ -1,0 +1,116 @@
+{
+  "schema": "q151-exact-git-history-restoration-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "483eca23a859cbc39df3cd3256768e647bdf14ae",
+  "scope": "Earlier, completed material-history import diagnostics; original point results, physical fields and raw source manifests are retained.",
+  "files": [
+    {
+      "path": "results/runs/47339909482/extension-1-D150-actual-phase-history-saved-prefix-material-increment/output/restoration.json",
+      "bytes": 7504,
+      "sha256": "1ebf452c6967e52bbb9d70c0ddbfb26a9d920b8d915e00d8ad3f332679fb3450",
+      "git_blob": "b0d81126ab71af833ec8da9dc02ac84cd0c24840"
+    },
+    {
+      "path": "results/runs/47339909482/extension-1-H010-actual-phase-history-saved-prefix-material-increment/output/restoration.json",
+      "bytes": 5437,
+      "sha256": "32cca0041612ca469056e3a1150d23811ab403af10c597e7a74f8f90f3c2226d",
+      "git_blob": "9d3bd5ac32042293e51f4d8811d50dd22d8bd29a"
+    },
+    {
+      "path": "results/runs/47339909482/extension-1-H020-actual-phase-history-saved-prefix-material-increment/output/restoration.json",
+      "bytes": 6143,
+      "sha256": "ebc379106b2780d4ab54d2eadb3b44e0fabdad4096524bdd63308cf64821d1f7",
+      "git_blob": "e05da0cf740e24fb502c90012bb26f95a851393a"
+    },
+    {
+      "path": "results/runs/47341293163/extension-1-H040-actual-history-from-saved20-material-increment/output/restoration.json",
+      "bytes": 8944,
+      "sha256": "981b3fdc47c6b7ceee370d67c35cf9295884d8fc411f51d67fa7f68302d99e4c",
+      "git_blob": "f8a0126e7acb93d636a870e08629e95a0eef2983"
+    },
+    {
+      "path": "results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/restoration.json",
+      "bytes": 34251,
+      "sha256": "88ac3324ad9325ee91d8f07a4267d92121a59cf33ffe26e26ba5f13227461b53",
+      "git_blob": "f1d2f5db5de22822dddaaf4505a31485509e8f20"
+    },
+    {
+      "path": "results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation/output/restoration.json",
+      "bytes": 17652,
+      "sha256": "0cc1d1f2b192404e27b2554a5a81591308c0896d3a426f35fb89a797898ecb48",
+      "git_blob": "c6fb8ccffebe35919df469ca3edc06d597dfeaa8"
+    },
+    {
+      "path": "results/runs/47387579401/extension-1-H010-actual-30deg-iteration65-signed-G3-force-continue/output/restoration.json",
+      "bytes": 15534,
+      "sha256": "83d0f398cc4e1d43d5f8e0ced2b69405ee890dcdf0f2d0d8518b19f7d0d63d6d",
+      "git_blob": "211d601b5835e334381a985b986f20166bd258cf"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/output/restoration.json",
+      "bytes": 18809,
+      "sha256": "cef1ec1bedb885318b12fbd04665506bf5855cd42d99f1133b97358233f8354e",
+      "git_blob": "26dc032f7fd7432256bceec553557efc28fefc02"
+    },
+    {
+      "path": "results/runs/47404844908/extension-1-H010-actual-35deg-iteration65-cached-G3-inverse-continue/output/restoration.json",
+      "bytes": 19708,
+      "sha256": "94e28f092fdacbf48ec1d5560bfb4c4fe3b833224af2eb45a69c217c7a9f3afa",
+      "git_blob": "eace7dc5af36cd9b2970f62509e36108ac42ee26"
+    },
+    {
+      "path": "results/runs/47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/output/restoration.json",
+      "bytes": 22101,
+      "sha256": "f5d659013600322b654d533486a6061947d948881c69640fff2d9e2cdfabd899",
+      "git_blob": "48c284087e524fc612535f64f33d9c4a5e702da5"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/output/restoration.json",
+      "bytes": 78832,
+      "sha256": "e071ed53e604ca473f531ff805a4149d2983f673ed91e1263842631cb9fa813a",
+      "git_blob": "8a7b20563506bdfaec45b152358b561ff14a95d9"
+    },
+    {
+      "path": "results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/restoration.json",
+      "bytes": 22055,
+      "sha256": "ada16ea45efd4ad408c54a940e63f65ceb0a1e5457a470cf82d27688bc196192",
+      "git_blob": "376d90c62212dcc03ceca99e90bbfef07e03b224"
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-H020-actual-150deg-iteration49-material-history-continue/output/restoration.json",
+      "bytes": 60683,
+      "sha256": "6fb740e12a55bf1cfe8fd835b98fb8bee2ba92970c3931dbae7d8012414f9d0c",
+      "git_blob": "5d807017a6d5aee88bab431d9b6ea23466f5b267"
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-H080-own-45-degree-zero-face-actual-outgoing-and-return-history/output/restoration.json",
+      "bytes": 22717,
+      "sha256": "0b7ba199ac8338dc2c3732ba0eec0706550bb3ad380939ea813d4af02a2314fe",
+      "git_blob": "4f1aaf69f85d954b79121c987b054cbcbc91adad"
+    },
+    {
+      "path": "results/runs/47457971285/extension-1-H040-actual-return145-iteration12-zero-face-history-continue/output/restoration.json",
+      "bytes": 83299,
+      "sha256": "897994e523b2aae27c04040e887305322f256a4d74f9ad0902432268ec443d48",
+      "git_blob": "717eb82e8fa60bf9b3b58c5b7f0e74e3a6ed671c"
+    },
+    {
+      "path": "results/runs/47462810417/extension-1-D150-return150-actual-iteration11-zero-face-history/output/restoration.json",
+      "bytes": 80893,
+      "sha256": "b2e010486c7fac909b718a06888e1c5572bc6a9465600ef2589ad9ee70a43729",
+      "git_blob": "c0873d524991804c6530df2aed92725cc959d645"
+    },
+    {
+      "path": "results/runs/47462810417/extension-1-H010-own-45-degree-zero-face-actual-outgoing-and-return-history/output/restoration.json",
+      "bytes": 25242,
+      "sha256": "de197237b42fc95e0db338d0137ab9f9cc9eb6f72e9cd1fa2079dc75ddb79332",
+      "git_blob": "5afe439685996bdfd24eaad3fec11554dd1fb87b"
+    },
+    {
+      "path": "results/runs/47481123765/extension-1-H020-return155-actual-iteration3-mapped-current-source/output/restoration.json",
+      "bytes": 86545,
+      "sha256": "e4125011b3eba0066716a2eb29fe909de923b6569627af07cac7ab2d9a27aa35",
+      "git_blob": "f17a4e6496bd9be897c0ea22d18f1acf27ed4c70"
+    }
+  ]
+}

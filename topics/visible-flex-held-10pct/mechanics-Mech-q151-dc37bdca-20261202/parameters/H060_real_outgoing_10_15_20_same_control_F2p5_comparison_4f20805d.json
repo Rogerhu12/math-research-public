@@ -1,0 +1,62 @@
+{
+  "first5_material_plan": [
+    "parameters/H060_first5_F2p5_actual_fixed_phase_correction_4f20805d.json",
+    "67c4116ccea925c19b04c5d25beabbdbf26cfc1443b817e045c800e02038d1d6"
+  ],
+  "qualified_first5_response": [
+    "results/runs/47480109520/extension-1-H060-first5-canonical-F2p5-3045-coordinate-fixed-phase-relaxation/output/first5_corrected_material_response.json",
+    "a9d8d525dbd47b30a0356bc00070bd7ec2c97bf5d9662cfe1c540b989f005f85"
+  ],
+  "history_producer": "47317152853/1/H060-restored-native-grid-cached-actual-step5-prefix-resume/15845726374/6bf010675dc1d72cdf6ba956ffd9a7913472706ceec2484c61f5ea928e73b402",
+  "history_manifest_sha256": "a3de7b0c2c8925178da4f990561fe7ca7f45a65ac7a6a844de6ca4dcf51d2742",
+  "history_manifest_bytes": 44931,
+  "history_original_receipt_commit": "6c8806d8dd0e78d93e16e724e5858acf1d9cf048",
+  "history_source_commit": "dd571c4fe232c44d04f0d4fb7984c5e93b10a15f",
+  "initial_F5_field": "a23f5d9d7abdf13fb1455d3fd3d3fa1660e22f226572dc4e83c8f37594472542",
+  "points": [
+    {
+      "degree": 10,
+      "x_sha256": "1202110e357b45a54fc052d258d28cc103ac95123ee175671a48b80db8ccab7a",
+      "document": [
+        "results/runs/47317152853/extension-1-H060-restored-native-grid-cached-actual-step5-prefix-resume/output/points/cycle_002/point_result.json",
+        "b2cc9e728cf50c73c0412aedf9d4925456c11b5974f0b39afc894d7b6f301594"
+      ],
+      "G3_sha256": "bbbe4a3ea0235a17565ac2e40cb654d881c2a8dd085145e553ba9a7f676e5328",
+      "G5_sha256": "1e4c5769e7a2393d22c77bbb6a0579f9514e570b460ad1d9e3ae0a3d48f40ef8"
+    },
+    {
+      "degree": 15,
+      "x_sha256": "427f3e373a4d39872b879429be254157e321f83a178ce02ea1276dc825f48eba",
+      "document": [
+        "results/runs/47317152853/extension-1-H060-restored-native-grid-cached-actual-step5-prefix-resume/output/points/cycle_003/point_result.json",
+        "eae133ddf2bbb28a2a327bbe48de477914fa38baddf297ec7a311aa5f9145571"
+      ],
+      "G3_sha256": "cafd74b1fda8148fabe544b96cb495d84f26f4fc0b6db418ed2230ed098eff5d",
+      "G5_sha256": "ea3f09900acb47c13893dff3f79e291fe6b9cf39e5aa03905a730edf00e81e3d"
+    },
+    {
+      "degree": 20,
+      "x_sha256": "9b355c826f86a964bf5f73f27e8a5769b041cd21e3b230fbd096e90555e52c29",
+      "document": [
+        "results/runs/47317152853/extension-1-H060-restored-native-grid-cached-actual-step5-prefix-resume/output/points/cycle_004/point_result.json",
+        "145599da990c6b3d950188679be4e668c3410c0cc85af6f7b9d2899e6e140159"
+      ],
+      "G3_sha256": "192d93d94dc11745c7ece77ffc175e6f9fd0188821df6e876be9ea7de75e1c00",
+      "G5_sha256": "811f241a29006ab3d4d4d4a8d88347b296bd1a442c2c8edc0a965329cae7794b"
+    }
+  ],
+  "operators": {
+    "scripts/amplitude_H060_first5_F2p5_measured_coordinates_4f20805d.py": "09f67d8d8b3bf51a2854f5fb5ac0421bc8dbb80cbae03b57e50dab3ef38f9dbd",
+    "scripts/amplitude_H060_first5_F2p5_fixed_phase_correction_4f20805d.py": "f8946300c2e2f3fe0b0edaf35b21a61ee73c2026bfa7228deb39c9f6f19c8e52",
+    "scripts/amplitude_H060_first5_material_angle_refinement_4f20805d.py": "4869484e37eb62ba6cc663b4ea7961890e8700f1f244298f4c887574dde90990",
+    "scripts/amplitude_canonical_first5_intermediate_material_angles_4f20805d.py": "469ee1e6219ed1601d5799e8070ca58a7fad7f08e738473b2f9caa78efa9fa22",
+    "scripts/amplitude_H010_measured_chord_column_4f20805d.py": "de4bacd433b5f96cf0ee1a5b9fc090bbf6c69a52ce9fbe2d39bb5fe26fd00f72",
+    "scripts/amplitude_joint_material_half_space_4f20805d.py": "ca7e078eab4897a85d8cddb1659293ebc6d846ca222d6e2a89f31457867d747f",
+    "scripts/amplitude_H010_common_field_chord_work_4f20805d.py": "667e67409fb6fad40900f2fd3533c88059a1b2875df9d144fc0832ca5b3fcd8b",
+    "scripts/amplitude_private_mapped_samples_4f20805d.py": "1058c357336a7624dbde3932ab1dbc07bbfa6f883f5831df8f2ade1fdab0358a",
+    "scripts/amplitude_actual_source_short_krylov_search_4f20805d.py": "16750f91b382b8fdcd244b91505131a24d020ffe1f1fb4be4bf0042403313995",
+    "scripts/amplitude_source_trial_energy_read_4f20805d.py": "8c94aa0a2898b968d71dc9d976dc19b49fbd2de97b4f69c9c138b3e7b6f99cb3",
+    "scripts/amplitude_H060_F2p5_measured_near_A_fields_4f20805d.py": "0a0f9ff705ea9c2d9ebdf14647c85f1d1b2511a52fd9e662191ee231eb4338ec",
+    "scripts/amplitude_H060_near_A_F2p5_same_control_corrections_4f20805d.py": "5cac84bb1f2b882fb0db064487086284249d3f8b5541e86794f28dd46b263d55"
+  }
+}

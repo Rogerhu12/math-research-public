@@ -1,0 +1,18 @@
+{
+  "name": "H060-outgoing-10-15-20-measured-F2p5-material-responses",
+  "script": "amplitude_H060_near_A_F2p5_same_control_corrections_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H060_real_outgoing_10_15_20_same_control_F2p5_comparison_4f20805d.json",
+    "--plan-sha",
+    "351b94eb75dcb069aae0a9ad19df6c7e1e53eba3fc46eeb5322e296c0f10b588",
+    "--minutes",
+    "269"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "h_mm": 0.6,
+  "step_deg": 5,
+  "material_phase_spacing_deg": 5,
+  "inputs": {
+    "H150": {
+      "csv": {
+        "path": "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/phase_history.csv",
+        "sha256": "216083cb426cb57d618d28402ebda5636456c2db444de60eeb17a48994db92ff"
+      },
+      "original_cycle": {
+        "path": "results/source_receipts/H060_actual_step5_complete_return_to_zero_4f20805d.json",
+        "sha256": "659a364b6fbae0b52991ef35d59c8900c9692deea8d27a93275b7277814d4ca2"
+      }
+    },
+    "D150": {
+      "csv": {
+        "path": "results/runs/47462810417/extension-1-D150-return150-actual-iteration11-zero-face-history/output/phase_history.csv",
+        "sha256": "3b401b384825f3fbce1e706fc9df041762974bdb02ca6948c8804362ce20eb0b"
+      },
+      "original_cycle": {
+        "path": "results/source_receipts/D150_actual_step5_complete_return_to_zero_4f20805d.json",
+        "sha256": "457dd3a6dc290f2648e10d3628162e140f75495aa1c70803f5a20b35adcfc4f1"
+      }
+    }
+  },
+  "result": "results/source_receipts/H_D_73_measured_phase_controls_at_equal_thickness_4f20805d.json"
+}
