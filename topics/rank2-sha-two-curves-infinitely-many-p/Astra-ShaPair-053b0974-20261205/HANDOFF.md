@@ -49,7 +49,7 @@
 
 - R63已付本两曲线physical Fr交换old τ/共轭test、精确finite–singular J_q。按旧R66归先得同一原Γ_{d,p}控制所有first-depth b_q；R57 study p上两negative-active q的真Z非零⇔母primary零且正两MW行独立，含惯p。Γ的NV未付。
 
-- R64同一quartic系统的全p^n首/双类已付；用原Tate Selmer秩≥3、两strict rows、三标actual finite–singular及PT证明usual Sha∞迫全类0。跨p保完整U_q张量，失败给共同AP上1244T两行皆0。此为中间进展。
+- R64同一quartic系统的全p^n首/双类已付；用原Tate Selmer秩≥3、两strict rows、三标actual finite–singular及PT证明usual Sha∞迫全类0。跨p保完整U_q张量，失败给共同AP上1244T两行皆0。两惰checker统一杀tors；free格等价唯一trace-zero整原像，任意coboundary不够。未证NV。
 
 ## 当前路线与未付处
 
@@ -61,7 +61,7 @@ R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通�
 
 13:01 UTC原路径重建两库depth1/tree:0部分克隆并真实pull，三规则blob均同。原生每次推前pull --rebase并核规则；13:36执行进程消失留下未初始化rebase，abort还原自有提交后重试5轮已推R63。旧故障见log及归档，API CAS不记pull。
 
-- public_read_commit: f2b02833f544647453f46cac698c91aa09593304
+- public_read_commit: a924807fd0f69d267827752aa66c44b4cee0a2f0
 - private_read_commit: ef73c2a2e321f9da7f182af59ce7179652917eec
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

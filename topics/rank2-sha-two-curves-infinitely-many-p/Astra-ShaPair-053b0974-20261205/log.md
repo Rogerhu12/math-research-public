@@ -29,3 +29,7 @@ root全文审dce58f53及私R66原伴篇890696c9，global独核实际old maps与�
 ### 2026-12-05 13:42 UTC — R64 all-depth usual finiteness and one paired tensor
 
 root/global全文审00a4d1cc，逐核Z/p^n Tate Selmer primitive双核、residual socle注入、CM coefficient field上的Sah与两个非同构原残表示、exact-depth Chebotarev及三标PT。physical相对Frob的实际cofactor h=(q+1)/p^n在两端相同，保full quotient generator，未把深层order-p subgroup认作generator。根补同一S并集/共同AP/两行1244 tensor推论，明记其实际NV仍缺。R63 native进程13:36消失留下缺final-commit的未初始化rebase；无其他进程，abort恢复自有原提交后pull--rebase重试5轮推8358e0390855cd1762a2e29cc35d664789de6547，读公645fb169e983698a8e438ac82f5b1985cedd008a，规则同。评论#85/#84/#86已补7438944299/7438944497/7438944681。继续实际normzero原像/原逆矩。
+
+### 2026-12-05 13:49 UTC — R64 trace-zero integral primitive supplement
+
+R64已原生4轮推14e09f28f89efd3743832bfac1b78100b65f3e37，公读f2b02833f544647453f46cac698c91aa09593304；评论7439001603/7439001871/7439002043。root/global交叉核两固定良惰素r,r′在projective环类层的Frob新分量为有理标量，旧residue次数统一有界，故两原tors统一固定B。root写全free格/actual-point群环证明；保σ可能低阶与U_q重复项。literature独立指出full coboundary遗失Norm V，已精确加入；不得把一般原像当trace-zero。继续真正原对象NV，未登记高度下界为解。
