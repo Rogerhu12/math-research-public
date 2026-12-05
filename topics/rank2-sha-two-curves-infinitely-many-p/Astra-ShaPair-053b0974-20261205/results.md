@@ -517,3 +517,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ### R88 补篇 — 原差分的Gaussian常数与所有整解
 
 [完整证明](results/R88-supplement-gaussian-constants-and-the-exact-integral-solutions-of-the-original-difference.md)。每层 $E=\pi^{j-1}X$ 的全π位共同residue降至 $\mathbf Z[i]/\pi^{j-1}$，其相容极限恰 $C\bar\pi M'_d(0)\in\mathbf Z_p$。取Gaussian最近lift，总可得到实际全整原像 $Y=X-t/\pi^{j-1}$，每个复嵌入距X至多 $1/\sqrt2$。无限精确trace相容要求所有t为单一Gaussian整数，原zero-trace进一步迫t=0。故逐层加有界常数不敏感的house/energy估计不能辨别本题；并未推出principal非消失。
+
+
+### R88 补篇 — 两个真bounded原像与固定圆丛分布
+
+[完整证明](results/R88-supplement-two-bounded-primitives-and-the-original-compact-circle-distribution.md)。原tame measure有唯一保R45缩放的整原像η，含全部annulus与总质量；实际X在两轴分别是η的单位cell与反轴Amice值减精确Ramanujan均值。bad时得真signed η两轴互反。复侧同一固定圆丛上 $\mathcal Z_g=-\sum_{m\ge0}U_g^m\Phi$ 在每个负vertical Sobolev阶统一受控，其完整tame Abel读数恰X；所有解保中心频率 $g^{2m}$，无L²/有限θ度解。真径向子列的对数周期振荡方差与原X平均平方有绝对双向界，因此不能将真实Abel值当普通径向极限。未由这些性质排除全局整读数。

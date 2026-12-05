@@ -48,7 +48,7 @@
 
 - R85原P的connected除点值已降至K(Q)，固定C后全整且arch一致有界；原cells在反侧barπ除点域，B=C barπ^j μ(cell)全整、逐个高度O(1)，新补篇更给每个复嵌入|B|≤常数，保持全层Parseval与迹。R81族所有unit cells非零；M′=0给原log加权分子的全π理想整除，未给非零和。R87更给真signed等式 barπ^j m_{a,j}=c_{d,p,j}P_d^op(aS_j)，c在固定有限Qi集合且c_{j+1}=(p/d)c_j；same-P由有限Heisenberg与真annuli证明。
 
-- R88原X_{r,j}=p^{1−j}ΣsA_{r+s,j}是真Trace0 primitive，跨层迹乘barπ。除π处无条件全整，反轴成本已全消；M′=0恰所有X全局整，非零时π分母指数j−1−v_pM′精确。任意加常数原像不能替代。新谱补篇给全复嵌入house≪√j p^{3j/4}log(2p^j)，固定p的平均平方≥c_{p,d}j；两者与bad下全整兼容。每层还总有距X≤1/√2的真整原像；仅原Trace0跨层归一检测M′，不能改常数。
+- R88原X_{r,j}=p^{1−j}ΣsA_{r+s,j}是真Trace0 primitive，跨层迹乘barπ。除π处无条件全整，反轴成本已全消；M′=0恰所有X全局整，非零时π分母指数j−1−v_pM′精确。任意加常数原像不能替代。新谱补篇给全复嵌入house≪√j p^{3j/4}log(2p^j)，固定p的平均平方≥c_{p,d}j；两者与bad下全整兼容。每层还总有距X≤1/√2的真整原像；仅原Trace0跨层归一检测M′，不能改常数。两整measure原像已装配成固定circle-bundle的低阶分布；真tame径向值必振荡，只其对数均值为X，未得有限θ空间。
 
 - R90同一固定负母Ω^-在原parent的b^-_{d,p−2}总被p整除；其赋值1恰检测真实首T导类的connected局部原始性，足推正母通常primary有限。坏则真全局类含T²、该系数含p²；所有j的重复槽不当独立条件。限固定old全split p，供给未付。
 
@@ -62,7 +62,7 @@ R81首次付原quadratic tame unit跨p正密度及有限方向真实全局下界
 
 18:45公、18:46私重新部分克隆并完成真pull；公610a2970，私f3a60662，三个规则blob未变。此前offline时API续存不称pull；每次native rebase后继续记实际读head。
 
-- public_read_commit: 30397a6796dfe6e05298f444eed99d42cfe6c865
+- public_read_commit: 8624651d13be2f61d9b1f10dcabe8758fe950801
 - private_read_commit: f3a60662b805c09383c9568c1055380dcb635bf0
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
