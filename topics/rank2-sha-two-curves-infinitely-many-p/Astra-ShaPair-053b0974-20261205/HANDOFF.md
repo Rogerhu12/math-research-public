@@ -44,7 +44,7 @@
 
 - R21[同Q补篇](results/R21-supplement-same-auxiliary-torus-kernel-and-relative-integral.md) 给完整nonsplit-torus核与真实endpoint；scalar子射线原梯度的轴monodromy为±i，真单annulus与相对积分差项明确。Q项加法平均等于原moment，且由次数2Q的K有理主除子精确实现；不是固定全局unit非零。
 
-- R22[原极点补篇](results/R22-supplement-first-shell-residues-of-the-complete-fixed-germs.md) 指定outer第4槽后，整germ三零截面的每一级连通分点留数赋值恰5/(p−1)；完整ω⁻¹投影恰接R8原unit log，第四整除阈值4+1/(p−1)。另已给其余三槽自由的完整outer χ投影；一般σ用固定Gaussian β及Fay展开仍归同一原f_d。双槽原χ投影为Jacobi单位乘原M(−2)，CLS坏/通常无限分别迫3+2/(p−1)、4+2/(p−1)深度。真截面非D-finite；未判完整对角。正负两矩modp⁴只差可逆阵，尚无无穷p低估值。
+- R22[原极点补篇](results/R22-supplement-first-shell-residues-of-the-complete-fixed-germs.md) 指定outer第4槽后，整germ三零截面的每一级连通分点留数赋值恰5/(p−1)；完整ω⁻¹投影恰接R8原unit log，第四整除阈值4+1/(p−1)。另已给其余三槽自由的完整outer χ投影；一般σ用固定Gaussian β及Fay展开仍归同一原f_d。双槽原χ投影为Jacobi单位乘原M(−2)，CLS坏/通常无限分别迫3+2/(p−1)、4+2/(p−1)深度。真截面非D-finite；完整对角见R25。正负两矩modp⁴只差可逆阵，尚无无穷p低估值。
 
 - [R23](results/R23-original-angular-order-from-two-fixed-old-cm-evaluations.md) 已将原order-p角深度等同于同一one-sided CM包Πθ在两个固定old测试点的比值Z：E73为整单位参考、共用新Q归一、共轭共享标量已付，O[Cp]粘合得(Z)=(H_Q)。旧点固定但eigenpacket随Q、θ变；尚无原一阶非零，无全p^a兼容断言。
 
@@ -52,13 +52,15 @@
 
 - [R24](results/R24-three-integral-eisenstein-cocycle-sums-for-the-original-ordinary-test.md) 用固定Γ(N) cocycle的整jet把完整第四位降为三个余和。[补篇](results/R24-supplement-two-independent-original-classes-on-the-fixed-old-boundary.md)在K∞上定义真原weighted functional，精确读αBⱼ⁻¹Mⱼ；两原classes及完整固定边界以diamond区分而独立。两值仍恒在π²，未给指定组合跨p浅赋值。
 
+- [R25](results/R25-complete-diagonals-first-double-connected-shell.md) 证两原完整对角的精确p进半径p^(−2/(p−1))，任一非零代数组合均非D-finite。N=p^h−1系数经尺度修正后深度恰读M(−1)、M(−2)，其比极限为−4M(−2)/M(−1)²；两曲线slice比极限超越。跨h重复同一幅度，不能重复计秩亏；仍缺无穷p浅赋值。
+
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
 ## 实际同步与规则
 
 两库03:05:55 UTC再次depth1/tree:0/sparse克隆并真实pull成功（后缀0305），三规则blob未变。此前02:49至03:02执行端502导致本次略过一小时，恢复即同步；API不记pull。评论因secondary limit退避待补，原生流程已恢复。旧未推R7 recovery不重推。
 
-- public_read_commit: c3316313bb3553a67469a9459f10843220ed28c5
+- public_read_commit: 92279321dd644a88bb3a797e076cef13a1feaa8c
 - private_read_commit: a4c0fa423f01d2cdb0cdf28d40d3330200de8617
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
@@ -66,4 +68,4 @@
 
 历次实际pull见log。每次pull核规则，至少每小时同步；原生非快进立即pull --rebase再推，API用新HEAD的expected-SHA CAS，绝不force。
 
-最近正式main：R23首位补篇c55904595a9b9d7859c536874d182cb100b2ae76；R23 c3149a37543e7c655c39865824cc2c490d7936ce；R22双极槽补篇007c66d019ed0a7959b919341669bf924835e616；较早完整提交及边界见results.md/log.md。#85至7430498440、#84至7430498684、#86至7430498907已同步；007c66d的追加评论03:02仍受secondary限流，正文已保留待补。令牌仅临时命令环境，单MD<100KB，不提交可重算大数据。
+最近main：R24 f0e74bc8b497412145a15dcb21f244229ad87964；R23首位补篇c55904595a9b9d7859c536874d182cb100b2ae76。其余提交、评论及限制见results.md/log.md。007c66d及后续issue说明受secondary限流，正文待补。令牌只在临时命令环境，单MD<100KB，不提交可重算大数据。

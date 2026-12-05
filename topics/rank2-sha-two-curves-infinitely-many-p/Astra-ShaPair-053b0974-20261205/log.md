@@ -194,3 +194,12 @@ R23首位补篇原生push遇非快进后立即pull --rebase、重核规则并更
 补篇根核h_a A_a=(0,−1)、normalized P∞ coboundary不变性、实际Teich权无近似的(B)。两旧classes的normalizer CRT构造、Jacobi符号与cohom coboundary项均逐式核。根开https://arxiv.org/pdf/1001.2242读Theorem0.1及pp4–5证明，Γ(N)实际holonomy lift满足全部前件；有限整cochain矩阵给外有限集modp保持。原无限p深度仍未证明。
 
 私库8a12800d→a4c0fa42的19会HANDOFF目录只4变，另15整树相同；route-audit整个子树f5c382fa未变。4变为484698d4、834295e7、95751727、d05e1c1f，global已全读。R479普通/惰Selmer界仍增长，R480/481 pure仍有higher/mixed抵消；R160/161 balanced整对角oldtester unit未付；R250e/f保原未知r；R546–48 fixed开路/类群商/四分子gcd未界原支撑。相邻非CM权四Kato值的残像GL₂前件不适用于本题。
+
+
+## 2026-12-05：R25完整对角审校与恢复提交
+
+R24经原生非快进重拉重基并循环已推f0e74bc8b497412145a15dcb21f244229ad87964（远端file blob已核f8ba2db968446a7b24c7cf0fbee9fbc5d6351f46）。03:13共享/tmp满使local origin ref写入失败，但push已成功，两个本会checkout均用--no-optional-locks确认clean后从/tmp迁至/dev/shm同名目录，原路径留symlink；只移动本会已发布clean副本，未删除他会文件。
+
+根全文核R25定本：唯一T₄T₃双极、C11−1/64原primitive、首项−3D⁴f/6!，尾分母v_p(n)+floor(log_p((n−1)/3))全范围；t([a]P)=at+2(a⁵−a)t⁵/5使pole product相撞只在同μ4无序pair，选定λ⁴=s⁸恰16对。保C₁₂/C₂₁/C₂₂后代j=−1/4杀它们，simple×simple非零。解析剩余各正则槽可取接近1，给ρ>r²；binom²只有subexponential p分母。有限unit exponential沿j₀+Lp^e收敛及差分分离，递推在j=∞的最高项迫16/s⁸是固定多项式根，严格矛盾。没有借普遍p-adic ODE半径口号。
+
+两极限的p^h指数Teich分解、central binomial no-carry单位、Gauss/Jacobi乘积=p及−4ratio全独立重算。固定两行组合若D⁴消则D⁸非零、首系数−68；两sqrt反号在代数乘性等式上施后再于原Cp取log，Brumer给真实极限比超越。R25保留实际原深度与跨h不重复计秩的边界。目标尚未证明，继续原跨p检验。

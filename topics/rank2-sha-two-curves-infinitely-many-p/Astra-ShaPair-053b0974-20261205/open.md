@@ -140,3 +140,8 @@ nonsplit torus的kernel只留odd角特征，固定73-unit常数在全原和中�
 ### R24固定边界上的实际加权读数
 
 两原完整类已在固定K∞及其全cusp restrictions中独立，且L_{p,j}([C_{d,j}])=αBⱼ⁻¹Mⱼ精确。需要证明指定moving L_{p,j}的完整原组合对无穷研究p不落深整除；固定2-row minor为unit不推出这个结论，因为实际两值无条件已在π²。不可丢边界某些cusp或以某一个parabolic period替代weighted全和。
+
+
+### R25原固定系数序列的分母缺口
+
+完整ordinary对角自身已证明非D-finite，因此不能把这个固定序列识别为固定有理函数的完整对角。真正slice系数b_N的修正赋值v_p(b_{p^h−1})+(p^h−1)/(p−1)最终恰等于v_p(M(−1))；完整d_N修正2倍尺度同理读M(−2)，零值时趋∞。两行比极限超越仍不给浅度。要控制跨p的这些实际缺口或同一可核minor，不能把h的增加重复当独立vanishing。

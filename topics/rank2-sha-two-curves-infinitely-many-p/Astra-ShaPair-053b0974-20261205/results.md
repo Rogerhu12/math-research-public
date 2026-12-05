@@ -62,3 +62,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 - [R24](results/R24-three-integral-eisenstein-cocycle-sums-for-the-original-ordinary-test.md)（已证明，中间结果）：固定旧标的Sczech cocycle一、二阶jets由有限生成Γ(N)及整Symʲ作用统一清分母；完整unweighted分量在特征零为零。原第四位检验等价3V₁₁−V₁₂/2+πV₂₂/4非零modπ³，全Teich权及Haar精度均保留。
 
 - R24[完整旧边界补篇](results/R24-supplement-two-independent-original-classes-on-the-fixed-old-boundary.md)：normalized K∞上真cohomology functional严格等于原αBⱼ⁻¹Mⱼ，无近似权。每条原类非零；旧diamond的不同Jacobi本征值证明两类线性独立。Menal-Ferrer–Porti的restriction单射把它们同时送入固定全cusp表，且独立性在所有大p保持；指定moving functional的两值仍恒π²，原组合浅度未证。
+
+
+- [R25](results/R25-complete-diagonals-first-double-connected-shell.md)（已证明，中间结果）：原四变量的**完整**对角在每个大split p的精确半径为p^(−2/(p−1))，并非D-finite；任一非零代数两行组合亦如此。证明保所有双/单极项，用t⁵首非线性分离pole products、j=−1/4只读simple×simple、有限指数多项式排真实P-recursion。N=p^h−1的两个全系数极限精确回原M(−1)、M(−2)，几何尺度后的深度恰是原深度；两curve的slice比极限由原unit行Brumer独立为超越数。跨h没有新增独立秩亏，全部性质仍不证明无限研究p成功。
