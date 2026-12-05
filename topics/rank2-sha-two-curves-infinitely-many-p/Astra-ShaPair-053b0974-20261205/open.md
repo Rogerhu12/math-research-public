@@ -238,3 +238,7 @@ R32孤立Gauss相位的准确分母现已支付。后续任何整Gram/phase-remo
 ## R34 原整数范数的水平任务
 
 N_(2,d,p)是真原central-product范数，v_pN_2≤3等价λ(F)≤3。原F经R32整桥和旧421b R62的unit-square比较已知λ偶；浅norm时原通常主部甚至为零。固定p的N_j→p^λ以及去p部的严格同余并不限制λ随p；待证无穷p至少一条N_2浅，或更弱的原二次系数不为零。不能把每层整数正性/完全norm结构当成该水平结论。
+
+### R35 小池后的同一系数缺口
+
+共同L已降至允许distinct divisor coverage的最优数量阶，但原O端系数的高度仍为二次阶，所有已知native整除累计仅线性阶。须在同一个全局有理对象/真实整行格证明额外跨p整除，保maximal population与factorial成本；不得复收同一原p⁴。

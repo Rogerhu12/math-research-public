@@ -273,3 +273,7 @@ R34级数的t_j整性由primitive trace=p^(j−2)B_d²barπ^(2j)(p b_j−b_(j−
 
 
 R34原范数：σ−1在W逐p层为Artin–Schreier满射，整V的反向norm可由唯一平方根归一；D下降Zp使实半范数真等完整圆分Norm(D)。非p素在全圆分norm的指数为ord_(p^n)(q)倍数，给去p部1 modp^n，不是未经证明的±号选择。root已全读421b R62 blobf70e575ed6817f6b9ff1fb5660c1d693455248e9：其(4)原integral Coleman与(5)unit-square经本R32传到F，故λ偶和λ≤3⇒通常全零是旧结论直接应用，未重登记其证明。
+
+### 小池成本更新
+
+R35小共同乘数补篇将log L降到O(log P loglog P)，没有付掉同一Schur系数的二次高度。q低层覆盖不等于所有population<p，相关confluence单位条件继续显式保留。

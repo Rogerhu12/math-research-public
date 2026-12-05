@@ -54,17 +54,19 @@
 
 - R34[原central整范数补篇](results/R34-supplement-integer-norms-of-the-native-primitive-central-products.md)：原C经整Lang单位写DιD、D∈Zp[[T]]；真实primitive正谱的实圆分整范数N_j满足去p部≡1 modp^(j−1)，高层N_j→p^λ。N_2的估值≤3等价λ≤3；旧421b R62再给λ偶及此时通常p主部全零，仍无无限p供给。
 
+- R35[小共同乘数补篇](results/R35-supplement-a-small-common-multiple-on-most-prime-windows.md)：同一近等长正整数label表覆盖每窗除$P^{2/3+o(1)}$外所有p，且log L=O(log P loglog P)，此共同除子阶最优；用已刊Montgomery–Vaughan large sieve。有限Vande/Schur分母、非零C_b及原p⁴因子重合均付，未得水平盈余。最大class与factorial单位条件仍逐项保留。
+
 当前沿原F的真正整正autocorrelation与固定旧Φ输入、同一窗口全角rational determinant的真实分母继续；不将μ=0或高层central NV算成底层二次NV。母R37已付MW反对称高度，所缺仍是原全通常Selmer余商/原读数的跨p非消失。
 
 ## 实际同步与规则
 
-两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
+两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: fa427814b4835b988a19050ac1b092a2893f0604
+- public_read_commit: b17ac72a36145736cd733374b280a55b2fb1e5c6
 - private_read_commit: 969c5c79b2a347444a15828fc1c998a3b5c6958f
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-每次pull核规则、至少每小时同步；非快进立即pull --rebase再推，API仅新HEAD的expected-SHA CAS，绝不force。历次同步、增量阅读及提交见log。最近R29全槽补篇9f0fd2a39fa199e3949e3b96bb0e382e4220e883与R28精确补篇c3af3cda150cabfe091a968ec13f40652c496900已在#85/#84/#86登记；R28主稿也已在源#53登记。令牌只在临时命令环境；单MD<100KB、HANDOFF<10KB。
+每次pull核规则、至少每小时同步；非快进立即pull --rebase再推，API仅新HEAD的expected-SHA CAS，绝不force。历次同步、增量阅读及提交见log。令牌只在临时命令环境；单MD<100KB、HANDOFF<10KB。
