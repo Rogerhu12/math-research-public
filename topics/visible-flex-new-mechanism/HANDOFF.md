@@ -4,8 +4,8 @@
 
 ## 同步、规则与完成标准
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 16:14:18 UTC / cb979bea52ed0b27e5e70dce41dd792ba1bc40cd**。
-私库最近实际终端 pull 为 **2026-12-05 16:14:18 UTC / c23c9959a3bc286e52d65290c3ba54ff0244834f**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-05 16:39:04 UTC / 63f34f20e375a9ada648ae440fa398333345c8b8**。
+私库最近实际终端 pull 为 **2026-12-05 16:39:03 UTC / f5a63cfac1605d020f6ee76d93a247561618c9f4**；QUEUE本会话/2026-12-02进行中。
 Native117 **92a7ec3e/6c3cdce6**：47503243916 attempt17/J145738361076，pushf87eb55794a8bd525c23c121398f153dd5da1035，art15941675623/747B；四实际头readback同pin。下一16:40，公私绝限17:14:18。保上述两句接口。
 规则根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私 **f91824ac60d4bc6180e9920d249caacfde83f714**／QUEUE **e39961f09889a83457fdf1c71128ea43b7beed89**。每pull含NFF立即查双README，变只读差异；禁force。
 无电脑/attach（16:09再查同），根§8 UTF8 API；数值Actions，原数组仅工件，禁经tool编码传。H<10KB/open<30KB/其余MD<100KB，ownlog≤5行/轮，不动根LOG。三持续agent：exact_jet_extension/cap_metric_completion/constructive_global_route。
