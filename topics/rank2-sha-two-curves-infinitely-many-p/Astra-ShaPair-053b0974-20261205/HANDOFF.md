@@ -48,7 +48,7 @@
 
 - R72–74原signed阶给真实GH逐次首壳消零；双bad时三次真γ差分的完整Hodge截面越壳。四向固定算子及ordinary完整第二壳已付，wild常数保留；全位兼容预算续见R75–77。
 
-- R75–77在cofinite双bad下给相容解析原像、前H公共分母exp(O(H))。R79排有限代数源；R80每个非零物理源非Dfinite。R81用两原quadratic tame unit证任固定m方向的同一den至少exp((2^{-m−6}−o(1))HlogH)，故R77必无限非零且无共同盘正常收敛；233原半阶精确(209,225)均unit而两首principal digit仍0，不能从半阶unit推首位；Thorner–Zaman更给实际∏ℓ>H^{1/3000}、个数≫logH/loglogH。仍非principal导。
+- R75–77在cofinite双bad下给相容解析原像及前H分母exp(O(H))；R79/80排有限代数源及非零Dfinite物理源。R81二次tame unit给固定m方向分母exp((2^{-m−6}−o(1))HlogH)，故必无限支撑且无physical共盘正常和；实际∏ℓ>H^{1/3000}。233半阶(209,225)均unit而principal首位均0，不能混同。详results。
 
 - R82 raw同一解共盘C^n且全位分母exp(O(H))；physical首项必须付ℓ^{3n/2}。真正horizontal缩放虽可共盘，其惰分母精确½HlogH+O(H)，对固定原f任意非范数一Gaussian缩放亦成立，不能忽略。
 
@@ -56,7 +56,7 @@
 
 - R85原P的connected除点值已降至K(Q)，固定C后全整且arch一致有界；原cells在反侧barπ除点域，B=C barπ^j μ(cell)全整、逐个高度O(1)，新补篇更给每个复嵌入|B|≤常数，保持全层Parseval与迹。R81族所有unit cells非零；M′=0给原log加权分子的全π理想整除，未给非零和。R87更给真signed等式 barπ^j m_{a,j}=c_{d,p,j}P_d^op(aS_j)，c在固定有限Qi集合且c_{j+1}=(p/d)c_j；same-P由有限Heisenberg与真annuli证明。
 
-- R88原X_{r,j}=p^{1−j}ΣsA_{r+s,j}是真Trace0 primitive，跨层迹乘barπ。除π处无条件全整，反轴成本已全消；M′=0恰所有X全局整，非零时π分母指数j−1−v_pM′精确。任意加常数原像不能替代。
+- R88原X_{r,j}=p^{1−j}ΣsA_{r+s,j}是真Trace0 primitive，跨层迹乘barπ。除π处无条件全整，反轴成本已全消；M′=0恰所有X全局整，非零时π分母指数j−1−v_pM′精确。任意加常数原像不能替代。新谱补篇给全复嵌入house≪√j p^{3j/4}log(2p^j)，固定p的平均平方≥c_{p,d}j；两者与bad下全整兼容。
 
 ## 当前路线与未付处
 
@@ -68,7 +68,7 @@ R81首次付原quadratic tame unit跨p正密度及有限方向真实全局下界
 
 18:10恢复后公/私均重新部分克隆并完成真pull；私1a9c6a4b。公随后逐次rebase，最近18:19读6ff90d37并推R87，三个规则blob未变。环境再次offline时用Git API续存，API读取不称pull。
 
-- public_read_commit: 61f42a4a3816a6cfea1347844d49f37233d56c24
+- public_read_commit: 76cd0ff1b54bb14a3eb7ab0339651e017ec19706
 - private_read_commit: 1a9c6a4b06847c50e6457e7ce94bc4d959331961
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

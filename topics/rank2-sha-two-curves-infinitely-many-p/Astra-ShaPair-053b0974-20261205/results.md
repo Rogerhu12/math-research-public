@@ -502,3 +502,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ## R89 — 原单支持标量恰读有限通常主部的一半长度
 
 [完整证明](results/R89-half-the-finite-usual-primary-length-from-the-original-single-support-scalar.md)。对每个充分大split p，在通常primary有限的前提下 $2v_p\Gamma_p=\operatorname{length}_{\mathbf Z_p}\Sha(E_d/\mathbf Q)[p^\infty]$。Guo交替配对与真nearby有限层给 $\ell S_t-2s_t=\ell\Sha$；完整Selmer complex的平方presentation保integral Katz长度，负rank1的1×1 Bockstein给真primitive高度单位比。用同一A、同一p-vector、固定旧τ′校准E1/E311参考，逐项消Haar/period/test公共标量，再与R86精确差相减。未假设正rank2 regulator，也没有由条件公式推出无穷p有限。Sha为零现在恰为原Γ单位；任意有限非零主部的成本也已精确。
+
+
+### R88 补篇 — 同一原迹零原像的双向复谱预算
+
+[完整证明](results/R88-supplement-the-two-sided-archimedean-spectral-budget-of-the-original-primitive.md)。对原 $X_{r,j}$，全部复嵌入统一有 $\max|X|\ll_d\sqrt j\,p^{3j/4}\log(2p^j)$；对每个固定充分大split p，平均平方 $p^{1-j}\sum_r|X_{r,j}|^2\ge c_{p,d}j$。上界使用原chirp的全乘法角色短频二次Gauss平均，处理奇深度退化驻点；下界在同一Gaussian除点塔估真实相关，仅四个Gaussian单位为对角，再用原差分式。常数下界不宣称跨p统一；增长本身与R88 bad时的全局整性相容，未提供principal非消失。

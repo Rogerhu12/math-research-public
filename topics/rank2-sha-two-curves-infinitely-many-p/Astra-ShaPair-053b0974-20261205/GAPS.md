@@ -694,3 +694,8 @@ whole-annulus η以f(x)−f(0)积分逐层拼接，连续性使每项趋零且�
 ### R89 全整校准的边界
 
 Guo对一般divisible Galois模的交替配对适用此非几何nearby字符；有限群两长块不是整个长度。负1×1 complex的Bockstein保vertical p，不能拿AH倒p的ThA代整公式。参考τ′在219的2处须重新选固定test，不能假定原向量仍test；同一A/p-vector及固定旧cover确保真正Haar/period标量只剩全大p单位比。长度公式保通常primary有限这一明确前提。
+
+
+## R88 谱补篇的精确边界（2026-12-05 18:44 UTC）
+
+同一原X满足 $\max|X|\ll_d\sqrt j\,p^{3j/4}\log(2p^j)$，而固定p的 $Q^{-1}\sum|X|^2\gg_{p,d}j$。没有任何一步从这两式推出代数整数障碍或跨素数非消失。所有r的π整除同属原principal读数；circulant除特征值的额外积仅Q，不是Q份自由信用。原有zero-trace与逐层trace必须保留，不能改用逐层随意加常数的integral primitive。
