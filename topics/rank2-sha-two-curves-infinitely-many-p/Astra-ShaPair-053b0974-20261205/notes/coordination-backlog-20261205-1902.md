@@ -1,6 +1,6 @@
 # 待同步的已提交结论（2026-12-05 19:02 UTC）
 
-状态：GitHub core quota已耗尽；以同一授权令牌读取rate_limit确认reset为2026-12-05 19:20:56 UTC。下文已准备，目标为本会#85及对应#84/#86；未声称评论已经发布。恢复后附实际评论号。
+状态：原限流在2026-12-05 19:20:56 UTC后恢复，下文及R90个别CM补篇已实际发布：[#85 评论7443930190](https://github.com/Rogerhu12/math-research-public/issues/85#issuecomment-7443930190)、[#84 评论7443940657](https://github.com/Rogerhu12/math-research-public/issues/84#issuecomment-7443940657)、[#86 评论7443940831](https://github.com/Rogerhu12/math-research-public/issues/86#issuecomment-7443940831)。
 
 本会继续推进，主目标仍未证明。新增均保原几何标记与通常Kummer条件：
 

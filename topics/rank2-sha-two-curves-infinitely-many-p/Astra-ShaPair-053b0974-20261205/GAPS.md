@@ -181,3 +181,8 @@ $\mathcal P_d$ 是原固定负母微分的unit x⁻¹ Mellin，非任意Coleman�
 ## R90 个别CM点与tame平均的边界
 
 原负母所有充分大split导子的每个真实CM child像非挠，所证exact-radius只用于原未投影Euler n^{-r} primitive。全tame平均可能为零；R91的固定差分在nonprincipal sector可逆，所以不能用个别点非零否定该候选的第二壳解析性。
+
+
+## R91 局部radius、物理系数和真实图严格分开
+
+固定K的第二壳界是原代数参数z上的解析继续，不是更大的flat u逆盘。moving D(n)费用含p>N，无法只按tame gcd计；本条没有全局factorial saving。K的代数超越是无条件事实；根/global另审的真实BCL graph obstruction同样无条件，所以不能单凭改进radius导出反设矛盾。

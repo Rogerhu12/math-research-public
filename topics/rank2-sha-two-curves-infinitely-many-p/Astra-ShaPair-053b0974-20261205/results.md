@@ -181,3 +181,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R90 补篇 — 每个原 split CM child 的非挠与裸Euler半径
 
 [完整证明](results/R90-supplement-individual-cm-neighbours-and-the-unprojected-euler-radius.md)。两固定惰checker使所有原环类塔中负曲线torsion统一有界，fixed非恒映射的有限fibres排除所有充分大导子上的每个原child像为挠点。原局部log逐点非零；Euler向量场在首壳各node为零，迫任意阶裸Euler primitive及其horizontal导数的同一physical radius精确为p^-1/(p−1)。真实full tame和仍可零，不限制fixed Gaussian差分在nonprincipal上的可逆贡献。
+
+
+## R91 — 同一负母的固定Gaussian二阶逆与physical第二壳
+
+[完整证明](results/R91-a-differentiated-fixed-gaussian-inverse-of-the-negative-mother.md)。以四固定norm-one方向和实五次域权构造D(n)，同一负母的K=∂_u D^-2 J在全部good位保首壳；direction生成且E-Frob非平凡的惰位无条件保第二壳，old全split ordinary bad位亦保第二壳。全部t_p野深保留，原整unit Mellin的T²和完整pZp部分逐项处理。对同一代数坐标给h_w(N)≤floor(N/(p−χ))+2max v_wD(n)及改进位cN/[p(p−χ)]+2t_p+O_c(1)，包含p>N；只得全局O(N²)裸symbol成本。几何证明K超越，但scalar真实图非A-analytic，未得usual结论。

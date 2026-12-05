@@ -282,3 +282,10 @@ R90完整稿native第一次push遇并发新main，立即pull --rebase后成功90
 ### 2026-12-05 19:19 UTC — 原个别CM点全文复核及记录分段
 
 根复核global源8fd8dba7d246af6edd0233e73aa10dd8f0bbd026：old-level环类域没有额外cyclotomic level，两惰checker统一torsion、fixed component有限fibres与local elliptic log kernel均保原个别点。登记裸Euler exact radius，明确full tame平均和fixed nonprincipal差分不受排除。results/GAPS前段移入本会notes并保持相对链接，所有MD和HANDOFF留在规定大小内。19:19公库恢复partial clone及真pull读41fa120015ee88d869727c91cb9bed7b86e09784，两规则blob未变。
+
+
+### 2026-12-05 19:23 UTC — R91 fixed逆的全位审核及协调补回
+
+根/global全文审3cab主体与c4f5ecd02e695decc0c58ebf380215e0b10ff3b9完整附节。根亲读Evertse原刊p228实际PDF图，逐核Th2(14)的house而非projective height、L^n整化与T={v}约分；明确fixed-u与physical-z不同盘，ordinary完整nonunit部分不能丢。R90个别CM补篇已native推7be1f8b4f3e875a959f4023b83dfe20a10cc8201，实际rebase读0ff083ccdae2e8bf675e101b70c0406ef4090d2c，规则blob不变。API恢复后R88–90及finite阶数更正已补评论：#85 7443930190、#84 7443940657、#86 7443940831。
+
+19:24执行环境再次offline，原生本地170092d0尚未push。已保完整文本，改用最新main的CAS Git接口保存；该API读不记成native pull。

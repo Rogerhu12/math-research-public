@@ -31,19 +31,21 @@
 - R85每个原signed cell在反轴除点域全整、全复嵌入一致有界；R87同一原截面的signed两轴互反含全部Gauss相位。R88唯一trace-zero X在反轴完全整，bad恰全局整，非零时π分母精确j−1−v_pM′。其house/能量界、Gaussian常数校准及固定circle分布仍与bad兼容；不能换任意整原像或取振荡radial值作普通点值。
 - R90同一负母完整Mellin P与实际负Heegner族同T阶；在old全split p上，原usual有限恰P′(0)≠0，也恰存在e使v_p b^-_{(p−1)p^e−1}<2(e+1)。bad给P∈T²及所有j的2+2v_pj整除。固定锚只给同prime-index特征零相对密度一非零，未给moving-p浅赋值。新补篇证明所有充分大split p的每个原CM child像均非挠，因此裸Euler primitives的physical radius精确止于首壳；不外推到带nonprincipal可逆项的固定差分。
 
+- R91固定四Gaussian方向的真实负母二阶逆K：所有good位首壳、joint inert无条件第二壳、joint old-split ordinary bad第二壳；physical代数坐标共同分母含全部t_p与p>N的D(n)。K几何超越但scalar图非A-analytic；继续完整去权后的全位实际条件。
+
 ## 当前路线与未付处
 
 R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通常primary有限。联合目标失败使某有限S对应同一AP的两原U_q全轨道tensor都被1244杀。剩余只需每S在该AP找一个q、某原行1244T≠0；尚未证明。同p诸q共享原Γ，不能按独立试验计数。
 
 R81首次付原quadratic tame unit跨p正密度及有限方向真实全局下界，仍不算principal M′。R82改为单侧缩放后，raw原像可共盘正常收敛，physical原像仍必须付ℓ^{3n/2}；任何exp(O(H))分母解均不能有physical共盘正常收敛。继续原AS–Witt/CM星首导与其它实际输入。R78各位基线须扣净。
 
-已推R90完整补篇90d90f3c。API core至19:20:56 UTC限流；[待同步评论](notes/coordination-backlog-20261205-1902.md)保全部提交号及finite阶数更正，恢复后补#85/#84/#86。
+R88–90及finite阶数更正已在API恢复后补同步，实际评论号见[协调记录](notes/coordination-backlog-20261205-1902.md)。R90个别CM非挠补篇已推7be1f8b4；R91与真实图核验继续。
 
 ## 实际同步与规则
 
 19:19公库恢复后再次partial clone并真pull 41fa1200；私库上次18:59真pull 2ad18892。三个规则blob未变。API限流与offline时仍保完整待提交文本，不把API读main称pull。
 
-- public_read_commit: 0ff083ccdae2e8bf675e101b70c0406ef4090d2c
+- public_read_commit: 91f1c50f60c3af6f2f514a38e08481cf288ce178
 - private_read_commit: 2ad1889234cdf2ad62c65066560c055164be6377
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
