@@ -23,14 +23,14 @@ def lipschitz_ratio(short,d):
     return 2*d*np.arcsin(x)
 
 
-def certified(pair,initial,eps):
+def certified(pair,initial,eps,hard_only=False):
     a0,a1,b0,b1=pair
     a,b=norm(a0,a1),norm(b0,b1)
     if b>a:a,b=b,a
     diameter=norm(*initial)
     k=((1+eps)/(1-eps)).sqrt()
     def margin(h):
-        r=(diameter-2*h)/10
+        r=arb(25459)/100000 if hard_only else (diameter-2*h)/10
         cap=2*r
         if not b+2*h<cap:return None
         return a-2*h-k*cap*((b+2*h)/cap).asin()
@@ -41,9 +41,10 @@ def certified(pair,initial,eps):
         mid=(lo+hi)//2;v=margin(arb(mid)/2**30)
         if v is not None and v>0:lo=mid
         else:hi=mid
-    r=diameter/10;L=2*r*(b/(2*r)).asin()
+    r=arb(25459)/100000 if hard_only else diameter/10;L=2*r*(b/(2*r)).asin()
     floor=(a*a-L*L)/(a*a+L*L)
-    return dict(large_chord=str(a),small_chord=str(b),initial_diameter_lower=str(diameter),
+    return dict(large_chord=str(a),small_chord=str(b),initial_witness_chord=str(diameter),
+          compared_source_radius=str(r),uses_only_unchanged_hard_poles=hard_only,
           exact_small_intrinsic_upper=str(L),gap_at_zero=str(m),epsilon_lower=str(floor),
           radius_numerator=lo,radius_denominator=2**30,radius_margin=str(margin(arb(lo)/2**30)))
 
@@ -104,7 +105,7 @@ def run(cfg,out):
         z=lib.ray.patch.portable.arrays(Path('pairworld')/name)
         initial,initial_indices=initial_witness(z)
         d=np.linalg.norm(initial[0]-initial[1])/10
-        count=0;targetpoints=0;positive=[0,0];top=[None,None]
+        count=0;targetpoints=0;positive=[0,0];top=[None]*4
         for it,t in enumerate(z['times']):
             if t==.5:continue
             pairs=raw_pairs(z,it,cfg)
@@ -120,17 +121,17 @@ def run(cfg,out):
                 a,b=sorted((ds,dr),reverse=True)
                 gap=a-lipschitz_ratio(b,d)
                 count+=1
-                if gap<=0:continue
-                positive[side]+=1
-                if top[side] is None or gap>top[side]['full_gap']:
-                    top[side]=dict(full_gap=gap,t=float(t),it=it,indices=list(ids),
-                        source_xyzu=np.stack((z['s'][list(ids)],z['u'][list(ids)]),axis=1).tolist(),
+                if gap>0:positive[side]+=1
+                for j,gapv in ((side,gap),(2+side,a-lipschitz_ratio(b,.25459))):
+                    if gapv<=0 or (top[j] is not None and gapv<=top[j]['full_gap']):continue
+                    top[j]=dict(full_gap=gapv,t=float(t),it=it,indices=list(ids),
+                        source_material=np.stack((z['s'][list(ids)],z['u'][list(ids)]),axis=1).tolist(),
                         reference_material=mat[loc].tolist(),points=np.concatenate((X,R)).tolist(),
                         initial_indices=initial_indices,initial_points=initial.tolist(),layout=name)
         for side,item in enumerate(top):
             if not item:continue
-            item['directed']=certified(item['points'],item['initial_points'],arb(1)/10**6)
-            key=('source_longer','middle_longer')[side]
+            item['directed']=certified(item['points'],item['initial_points'],arb(1)/10**6,side>=2)
+            key=('source_longer','middle_longer','source_longer_hard_poles','middle_longer_hard_poles')[side]
             old=report['winners'].get(key)
             if item['directed'] and (old is None or item['directed']['radius_numerator']>old['directed']['radius_numerator']):
                 report['winners'][key]=item
