@@ -436,3 +436,5 @@
 - [旧第16号二次模型的实际拒绝原因](notes/2026-12-05-47509505410-the-retained-rejection-is-a-metric-primal-residual-after-the-original-iteration-limit.md)是原metric primal1.945e−7，非raw负dual；只读保留文本，零新科学。另[475080原生求解超时](notes/2026-12-05-47508043822-the-pending-native-solve-does-not-return-and-the-last-checked-direction-is-preserved-for-actual-physical-trials.md)没有完成新QP或物步，500文件均保；接续原已验方向的首次真实物理门。
 
 - [475112 原显式球两侧混领十四真峰邻域](results/R939-correlated-cap-and-body-jets-certify-fourteen-positive-volume-neighborhoods-in-the-two-moving-spindle-transition-belts.md)。全部十四个时空盒在半宽 .0004 下严证主曲率绝对值 <1.328156，两侧实测最大处扩至 .001 后分别 <1.357819、1.355713。
+
+- [独立实形闭合全接环面积，再以两次真面积累积确定剩余剪切窗](results/R939-one-off-mirror-support-change-closes-the-true-annular-area-and-the-remaining-area-latitude-registration-has-one-exact-shear-window.md)。紧支外截面修正保持两条完整镜经线，面积对首态的真实变分消去一个系数。两端同面积密度开领固定后，在所选等面积纬内只需角相位满足同一个双向速度窗，两本征值互逆。
