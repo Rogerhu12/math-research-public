@@ -130,6 +130,7 @@ def main():
         print('REGISTERED_RIM_SPECTRAL_ORDER',kind,json.dumps(rec)[:5200],flush=True)
     for terminal_prefix in cfg['terminal_prefixes']:
         for level in ('coarse','fine'):
+            if f'{terminal_prefix}-{level}' in cfg.get('completed_layouts',[]):continue
             with np.load(folder/f'bounded-reference-{level}-mesh-0.npz') as z:
                 initial={k:z[k] for k in ('upper','lower','primal','stream','flux','G')}
                 tri,grad,weights,old_boundary=(z[k] for k in ('triangle','gradient','weights','hard_trace'))
@@ -174,7 +175,7 @@ def main():
                     z=np.r_[0.,best.x]
                 else:z=np.zeros(1)
                 d,v,q,ij,margin,scaled=values(z);limit=max(0.,scaled)**2 if q else None
-                report=dict(mask=mask,weights=d.tolist(),side=int(ij[0]),eigen_index=int(ij[1]),ratio=float(v[ij]),largest_ordered_ratio=float(v.max()),energy_margin=margin,unit_conductivity_error=q,collar_allowance=limit,constant_only=q==0)
+                report=dict(mask=mask,weights=d.tolist(),side=int(ij[0]),eigen_index=int(ij[1]),ratio=float(v[ij]),largest_ordered_ratio=float(v.max()),energy_margin=margin,unit_conductivity_error=q,collar_allowance=limit,constant_only=bool(q==0))
                 results.append(report);we.append(d);rates.append(v.max());limits.append(-1. if limit is None else limit)
             np.savez_compressed(out/f'all-phase-spectral-order-{level}.npz',initial_canonical=T0,terminal_canonical=T1,forms=np.stack(A),weights=we,largest_ratios=rates,conductivity_allowances=limits,coefficients_orders=np.array([0,1,1,2,2,1,1,2,2]),effective_N=N)
             top=sorted((r for r in results if not r['constant_only']),key=lambda r:-r['collar_allowance'])[:3]
