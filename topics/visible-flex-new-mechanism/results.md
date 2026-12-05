@@ -10,6 +10,8 @@
 
 ## 新增结论
 
+- [Twelve intermediate times of the corrected wide family](results/R939-the-continuous-five-center-interpolation-loses-its-outer-height-coordinate-at-all-twelve-intervening-material-times.md) All twelve reconstructed intermediate surfaces have a negative outer height rate. The four intermediate material layouts fail their chart check.
+
 - [Two exact center acceleration moments reduce the bending and outward-ball peaks](results/R939-twice-integrating-the-actual-center-acceleration-reduces-all-five-surface-bending-peaks-and-most-of-the-outward-ball-penetration.md) Five states and both actual material grids are recovered. Curvature remains above the required bound and two positive contacts persist.
 
 - [Sharp mixed-curvature window for the inner rolling center](results/R939-a-sharp-one-sided-center-curvature-window-and-a-convex-finite-step-control-both-normal-ball-signs-of-a-closed-rolling-surface.md) A finite convex support step is tangent to the true all-principal-curvature condition, and a signed-flow projection yields both sides of the normal tube on a complete sphere.
