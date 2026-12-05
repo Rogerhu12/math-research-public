@@ -387,3 +387,5 @@
 - [Continuous phases and nearly isometric registrations of the two true rims](results/R939-two-nearly-isometric-circular-rim-registrations-reduce-to-two-phases-with-explicit-collar-energy-and-boundary-interpolation-errors.md) gives interpolation error bounds for polygonal traces and phase-independent ordered-spectrum tests after adjoining flat collars with explicit primal and dual energies.
 
 - [47553808309 — a genuinely moving initial spindle in the shared coefficient cone](notes/2026-12-05-47553808309-moving-the-initial-reference-in-one-spindle-gram-cone-preserves-the-diameter-budget-and-leaves-the-largest-focal-peak.md) preserves the strict initial-diameter and endpoint budgets; its new induced reference gives maximum five-layout error 0.200218 and focal value 1.848281.
+
+- [47554702315 — two physical endpoints under arbitrary near-isometric registrations of both circular seams](notes/2026-12-05-47554702315-two-continuous-rim-registrations-leave-a-first-fourier-mode-energy-gap-on-both-physical-spindle-endpoints.md) records fine all-phase trial factors of 1.038276 and 1.039317 after charging the 1 ppm boundary error. The physical quadratures are numerical.
