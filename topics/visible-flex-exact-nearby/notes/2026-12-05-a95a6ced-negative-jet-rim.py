@@ -1,5 +1,5 @@
 """Enclose the dyadic rim's material mixed row and add the R400 field error."""
-import ctypes,json,math,sys
+import ctypes,hashlib,json,math,sys
 from pathlib import Path
 import numpy as np
 from importlib.util import spec_from_file_location,module_from_spec
@@ -11,11 +11,25 @@ cmp=load_module('comparison','negative-jet-compose.py')
 def run(inp,lib,rim,parts):
     M,J,N,d,h,rt,re,fe,rho,F,_=aud.read(inp)
     fj=aud.W(F,3)+fe;H=aud.mat(re,.65,fj)[:3];rows=[];header=None
-    for file in parts:
-        a=np.load(file);rows.append(a['rows']);header=a['header']
-    rows=np.vstack(rows);rows=rows[np.argsort(rows[:,0])]
+    digest=hashlib.sha256(Path(inp).read_bytes()).hexdigest()
+    files=sorted((np.load(file) for file in parts),key=lambda a:int(a['rows'][0,0]))
+    previous=None;boundaries=[]
+    for a in files:
+        block=a['rows'].copy();header=a['header']
+        if str(a['inputSHA'])!=digest:raise ValueError('different scalar input')
+        if previous is None:
+            expected=np.stack([np.zeros_like(rho),-rho]).astype(complex)
+            if not np.array_equal(a['entry'],expected):raise ValueError('wrong initial waist')
+        else:
+            difference=np.abs(a['entry']-previous)
+            cost=np.array([aud.mat(aud.W(z,3),.65,fj)[:3] for z in difference])
+            rows[-1][-1,22:28]=aud.up(rows[-1][-1,22:28]+cost.ravel())
+            boundaries.append(float(np.max(cost)))
+        rows.append(block);previous=a['exit']
+    rows=np.vstack(rows)
     errs,maxs=cmp.compose(rows,header,H);Eu0,Eu1,Eu2,Ev0,Ev1=errs
     d=np.load(rim);state=np.ascontiguousarray(d['state'],np.complex128)
+    if not np.array_equal(state,previous):raise ValueError('wrong final rim shard')
     if not np.all(d['F']==F) or not np.all(d['FE']==fe):raise ValueError('different physical clock')
     R=ctypes.CDLL(str(Path(lib).resolve())).astro_rim;pd=ctypes.POINTER(ctypes.c_double)
     R.restype=ctypes.c_int;R.argtypes=[pd,pd,ctypes.c_int,ctypes.c_int,pd];out=np.zeros(9)
@@ -41,7 +55,7 @@ def run(inp,lib,rim,parts):
     dg=ep(Br*(fj[0]+fe[0])+B*fj[1])
     dsum=ep(math.pi*(2*mesh)*dg+2*mesh*B*fj[0]+math.pi*fe[0]*B+rounderr)
     aa=1.323
-    result=dict(M=M,J=J,N=N,initial=H.tolist(),error=errs.tolist(),maxima=maxs.tolist(),
+    result=dict(M=M,J=J,N=N,shardJumpMaxima=boundaries,initial=H.tolist(),error=errs.tolist(),maxima=maxs.tolist(),
          dB=beta0,dBdtheta=beta1,approxMixed=B,approxDerivative=[out[6]-btTol,out[7]+btTol],
          trueQprime=ep(aa*(B+beta0)),trueQsecondLower=-ep(aa*(out[7]+btTol+beta1)),
          trueQsecondUpper=ep(aa*(-out[6]+btTol+beta1)),
