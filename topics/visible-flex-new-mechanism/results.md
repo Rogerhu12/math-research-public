@@ -410,3 +410,5 @@
 - [Seven actual updates to five surfaces and both outer material labels](notes/2026-12-05-47506719000-seven-joint-physical-and-registration-updates-preserve-five-outer-charts-but-leave-two-large-opposite-meridian-deficits.md).
 
 - [Six more retained original-KKT models before cancellation of the frozen-metric continuation](notes/2026-12-05-47499051756-retains-six-more-checked-quadratics-and-all-paid-responses-before-the-terminal-time-limit.md) records the six completed models, all 6,804 reused responses, the missing final runtime receipt and the pending matrix.
+
+- [475078 的五帧实外镜弧长和整面二阶读数](notes/2026-12-05-47507833988-the-true-outer-mirror-length-control-increases-both-weak-arcs-but-the-two-registered-length-windows-remain-disjoint.md) 记录三组受限转向、两套整图及弱镜长度的实际改善。最宽的两个五帧长度窗仍差 .08696/.13297，五张图均发生折叠。
