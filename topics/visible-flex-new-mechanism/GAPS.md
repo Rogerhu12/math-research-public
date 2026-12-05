@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[47547453568整三维Darboux弱矩阵与真实空间步](notes/2026-12-05-47547453568-the-full-weak-darboux-matrix-and-two-cartesian-updates-lower-all-five-spindle-metric-peaks.md)同时推进同一初g五网谱峰 .200071→.197814→.196602，原初面矩阵求积误 .00490–.01553，不能充连续证。最大曲率1.880119与.716两球穿入 .025598仍不足。下一改变初体及全时两个实际极盘的开口/接袖，再以新的真初g独立读取与求解。
+
 [47546445343的高度及两个水平位置](notes/2026-12-05-47546445343-a-signed-darboux-height-and-two-integrable-horizontal-coordinates-lower-the-metric-error-on-each-spindle-layout.md)复用3个已存正规解，再解6组，21实幅中收1。相同初g五网峰 .199326/.199228/.199609/.199622/.200071，最高曲率1.880168、.716异向球仍穿 .026310。下一在该五末场上对所有空间轴弱Darboux矩阵联立，以真初态及两套异网量化求积偏差。
 
 [47545361525的三非标量空间线场](notes/2026-12-05-47545361525-three-anisotropic-spatial-line-fields-have-regular-metric-roots-but-their-integrable-fits-fail-the-whole-spindle-test.md)在每组134148点中找到逾134110个正则根；可积拟合十五实幅均败，原五网峰 .20161746 保留。接下来让两个横向坐标和实际高度同时变化，逐点计算真实初g的Darboux方程和水平活动标架积分条件。
