@@ -1,0 +1,8 @@
+{
+  "source_commit": "68d8b3907726b67145924fa358961e8be1e87aa7",
+  "retained_current_manifest": "results/runs/47517057903/extension-1-a90-read-original-M11-material-force-sections-and-matrix-checkpoints/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2120,
+  "tracked_directory_before_bytes": 199582231,
+  "registry_sha256": "fb5e29271a2dee2eff0d9562975c59f3a022c092a17c6e5b1c3a71591ccd5ecb"
+}
