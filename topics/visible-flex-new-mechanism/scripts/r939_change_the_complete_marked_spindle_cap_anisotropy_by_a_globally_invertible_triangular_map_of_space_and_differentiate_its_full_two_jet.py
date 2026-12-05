@@ -92,9 +92,10 @@ class Replacement:
         self.xmax=S*ellipeinc(self.vmax,h0*h0)
         self.yflat=np.sin(theta0)
         self.ymax=np.sin((theta0+max_theta)/2)
-        # This bound follows from the intrinsic distance S*open, whose vertical component costs
-        # less here. The exact simple lower bound below holds for every cap parameter in the range.
-        cap_floor=H-S*self.high*(1-np.cos(self.open)*np.cos(self.open/self.low))
+        # On the unit sphere (v,w)->(v,w/h) has tangent operator norm at most 1/h.
+        # Its image of the intrinsic disk of radius open lies in the disk of radius open/h.
+        # For 0<t<pi/2, 1-cos(t)-t*sin(t)<0, so h*(1-cos(open/h)) decreases with h.
+        cap_floor=H-S*self.low*(1-np.cos(self.open/self.low))
         if cap_floor<=self.hi:raise ValueError(f'Both height cutoffs must be one on both open disks: {cap_floor}')
         self.cap_floor=cap_floor
 
