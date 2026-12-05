@@ -477,3 +477,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ## R86 — 通常主部有限与原单支持非零的固定素数等价
 
 [完整证明](results/R86-usual-primary-finiteness-and-the-original-single-support-nonvanishing.md)。对充分大split p，通常 $\Sha(E_d/\mathbf Q)[p^\infty]$ 有限（允许非零）当且仅当原quartic系统某有限q/深度的单支持类非零，也等价R83的 $\Gamma_p\ne0$。原AH两块 $T^{n_1},T^{n_2}$ 与负rank1增广高度unit，配同一622向量的未除test p-adic Gross–Zagier，给真点指数 $j+j^\vee=n_1+n_2$。取较小轴、真整p-族及单q finite–singular，若原全类零则PT迫 $k_t-t\ge s_t$，而 $k_t-s_t=O_p(1)$ 矛盾。整p稳定保完整群环F、所有q旧系数与通常局部条件；没有假设正rank2 regulator非退化。结论关闭R83固定p反向缺口，没有证明成功p无穷，也未把 $v_p\Gamma$ 等同Sha长度。
+
+
+### R85 补篇 — 每个原 signed cell 的全部复嵌入一致有界
+
+[完整证明](results/R85-supplement-a-uniform-house-bound-for-every-original-signed-cell.md)。同一原代数torsion值强制chirp $4c\equiv DB/A\pmod{p^j}$；真实Fourier变换是旋转方格上的degree $D=4d$ theta截面。共同指数 $p^j$ 子格上，全部Weyl平移正交，归一后 $L^2$ 范数等于原截面；固定小盘的均值不等式给 $|\sigma m_{a,j}|\le C_dp^{-j/2}$，故同一整数 $B_{a,j}$ 的每个复嵌入均一致有界。所有a及全部深度适用，原log加权和仍未由此证明非零。

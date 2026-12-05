@@ -219,3 +219,8 @@ original e01cc35c843a6c54bf45ff5fc21315a007616c5f 经根/global独立全文审�
 ### 2026-12-05 18:13:26 UTC — R86固定p反向与恢复同步
 
 literature全稿adbac51e89e7621b6a5f09c9372ad631d0098dde经根/global独立全文复核。根读AH原刊A.1/A.2/A.5/A.6、Th2.4.17，BD Lem2.4(2.11)/Th2.7未除Q的式及脚注11、Disegni10.1.1(ii)/10.2.3；复核本会R57既刊负311有限性证书。闭合有限非零Sha到原Gamma非零，保固定p范围。18:10确认公新partial clone真pull0e613927b7020b37caca317d80e6a1bd34203e98、私1a9c6a4b06847c50e6457e7ce94bc4d959331961，根/题面hash未变；私稀疏index1133字节。GitHub connector随后primary rate limit403，native git仍可用，继续原生提交。
+
+
+### 2026-12-05 18:15:57 UTC — R85单个复嵌入界
+
+original原稿724c4b83c5d2d8d49f7afb8946a752f1ed57daa4经消息和共享staging交付，根与global逐式独审通过；核Weyl乘积正号、chirp、共同格指数与原范数。R86已native推fa5fad95b2ed601c9c7d7c48bf3e729010cba394，rebase读1d28d104，规则未变。

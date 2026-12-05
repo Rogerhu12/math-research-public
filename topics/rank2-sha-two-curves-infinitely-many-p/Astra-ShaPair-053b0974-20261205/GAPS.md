@@ -669,3 +669,8 @@ $rational\ \pm1$ 不另生有限位分母，允许细进程非零证明仍有效
 ### R86 关闭R83的固定素数反向缺口
 
 AH的ordinary控制仅推两块数目，不偷设指数1；负同一rank1实际点的Bertrand高度足付增广unit，未假设正rank2非退化。未除test的实际GZ与原整Hom点族给真指数和；p稳定Euler因子在原q群环中先作用，不能先取augmentation。单q变形类除p^t后的局部饱和用残余无invariants，finite–singular保完整cofactor且不除非单位。所有原类零与有限Sha遂矛盾。已证等价仍完全是固定p陈述，跨p非消失是独立义务。
+
+
+### R85 的逐点 Fourier 相位不可丢
+
+原arithmetic specialization的unit phase先由整数周期迫为q次根，再由Gaussian乘法唯一给quadratic chirp；旋转theta与固定L2范数依赖这个同一相位。没有对每cell任意选平方根，也没有改取正绝对值。其house界已付，principal加权和仍另需输入。

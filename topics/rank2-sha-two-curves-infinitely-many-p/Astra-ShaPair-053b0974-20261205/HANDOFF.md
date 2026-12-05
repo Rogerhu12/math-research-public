@@ -54,7 +54,7 @@
 
 - R84原dyadic式P_d((1+i)z)=R_d(z)P_d(z)²保完整old因子；31/48阶零轨真非挠，不能当torsion Robert divisor。两半类log矩之差=原quadratic unit×log_p2已非零，半和仍是未知M′；完整加性卷积保三变量log余项。
 
-- R85原P的connected除点值已降至K(Q)，固定C后全整且arch一致有界；原cells在反侧barπ除点域，B=C barπ^j μ(cell)全整、逐个高度O(1)，保持全层Parseval与迹。R81族所有unit cells非零；M′=0给原log加权分子的全π理想整除，未给非零和。
+- R85原P的connected除点值已降至K(Q)，固定C后全整且arch一致有界；原cells在反侧barπ除点域，B=C barπ^j μ(cell)全整、逐个高度O(1)，新补篇更给每个复嵌入|B|≤常数，保持全层Parseval与迹。R81族所有unit cells非零；M′=0给原log加权分子的全π理想整除，未给非零和。
 
 ## 当前路线与未付处
 
@@ -66,7 +66,7 @@ R81首次付原quadratic tame unit跨p正密度及有限方向真实全局下界
 
 18:10恢复后确认公/私重新部分克隆并完成真实pull；公0e613927、私1a9c6a4b，根/题面三个blob均未变。后续每次native rebase仍逐一检查。
 
-- public_read_commit: 1d28d104f4aa6014270292e583f53033e585c873
+- public_read_commit: fa5fad95b2ed601c9c7d7c48bf3e729010cba394
 - private_read_commit: 1a9c6a4b06847c50e6457e7ce94bc4d959331961
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
