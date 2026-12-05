@@ -4,7 +4,7 @@
 
 ## 实际失败及保存的数据
 
-原失败归档为 artifact `15827238457`，26831 字节，SHA-256 `902395967c7b1e0ca11778b44cbd509837680079fc5c3cff5ba033d471fefd36`，源提交 `4f577c699336f5b9d6ffafd817cc7d93b0000c7e`。本次只读审核按原清单核验所有成员，并读取11份实际环境试验。首个环境中13个原网格数组有8个逐位相同，`dqq`、`polqq`、`samples`、`y0`、`yr` 不同；不能据此把重生成的坐标当作原张量的同一坐标。
+原失败归档为 artifact `15827238457`，26831 字节，SHA-256 `902395967c7b1e0ca11778b44cbd509837680079fc5c3cff5ba033d471fefd36`，源提交 `4f577c699336f5b9d6ffafd817cc7d93b0000c7e`。本次只读审核按[原清单](https://github.com/Rogerhu12/math-research-public/blob/0ec4fc1f1dac8319ca20c25faded70795a1881ec/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47309669649/extension-1-H060-cached-canonical-F5-actual-prefix-resume-step5/run.json)核验所有成员，并读取11份实际环境试验。首个环境中13个原网格数组有8个逐位相同，`dqq`、`polqq`、`samples`、`y0`、`yr` 不同；不能据此把重生成的坐标当作原张量的同一坐标。
 
 已有运行 `47289328048`（原0.6 mm首5°完整切线）保存了实际原生网格 `W1_native_material_capture/ritzgrid6_48_128_0.05000_2.npz`；运行 `47297257657` 保存了同一份逐位一致的小传输副本。该 NPZ 为14557000字节，SHA-256 `5a6eccc3d5ec227e686a99b563a9b1d22106544215416e78431881f0fd811e40`。本次实际重读全部12个已存 NPY 原始载荷，既符合两原生产者的签名，也逐项符合原 `explicit_native_frame` 的网格摘要。原 `Grid` 序列化不保存 `u`，失败机器此次生成的 `u` 本来就符合第13项原摘要；后续仍须由原选择器核验全部13项。
 

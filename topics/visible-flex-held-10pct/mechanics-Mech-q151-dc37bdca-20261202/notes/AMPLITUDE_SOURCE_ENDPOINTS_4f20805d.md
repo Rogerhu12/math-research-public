@@ -12,7 +12,7 @@
 | 实际G3纠正步 | 1 | 1 |
 | 数值来源 | [旧已完成单点小回执](../results/free_shell_H060_K17_full90_aligned_observed_4f20805d.json) | [原始生产结果](../results/runs/47016983500/extension-1-radial-K17-H060-zero90/output/radial_equilibrium.json) |
 
-满幅在先前本地计算完成，原16146字节大回执的SHA、恢复记录和源版本保存在小回执中；不声称丢失的本地NPZ已恢复。零幅来源run47016983500、job144012426515，生产提交cb7c0f6fa433969303214929f76c204219f79c0f，脚本 `amplitude_radial_refine_4f20805d.py` SHA a4e12b7f1db02282c60248d03c173e58d9e4b5fedd22fab4aa9bc559fa5928f4。零幅官方工件15686457641为14718字节，ZIP SHA 54c0317641857770acf1e2d74811d39bcb018627c44486abf906444dd0605f0c；04:59:09 UTC发布，普通CI提交ae8179b59ba02a72de6d3c341a860b82bf167ce1。[生产清单](../results/runs/47016983500/extension-1-radial-K17-H060-zero90/run.json)
+满幅在先前本地计算完成，原16146字节大回执的SHA、恢复记录和源版本保存在小回执中；不声称丢失的本地NPZ已恢复。零幅来源run47016983500、job144012426515，生产提交cb7c0f6fa433969303214929f76c204219f79c0f，脚本 `amplitude_radial_refine_4f20805d.py` SHA a4e12b7f1db02282c60248d03c173e58d9e4b5fedd22fab4aa9bc559fa5928f4。零幅官方工件15686457641为14718字节，ZIP SHA 54c0317641857770acf1e2d74811d39bcb018627c44486abf906444dd0605f0c；04:59:09 UTC发布，普通CI提交ae8179b59ba02a72de6d3c341a860b82bf167ce1。[生产清单](https://github.com/Rogerhu12/math-research-public/blob/ae8179b59ba02a72de6d3c341a860b82bf167ce1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47016983500/extension-1-radial-K17-H060-zero90/run.json)
 
 ## 已通过的范围
 

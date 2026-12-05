@@ -6,7 +6,7 @@
 
 原运行 `46931697963`，第 1 次尝试，作业 `143649483033`，算例 `free-all-H150-h040-K17`，源提交 `fa0a95e4e175de96e00964c071820d20b799863f`。工件 `15676207705` 共 2,490,263 字节，完整 ZIP 的 SHA-256 为 `3152cd582671c92ff7df24a460853900f415ad9db1b3cedd33ce07a932c8661e`。官方 run.json 的 SHA-256 为 `8dc4a32ff2bb37dc2bfba78c2de22054ddd3742851ae10fb7caa55f53400e750`。
 
-所有 333 个 ZIP 成员与官方清单的文件名、长度和 SHA-256 匹配。逐个解开 324 个 NPZ，重新计算 972 个 x、parent、record 的原始 NPY payload SHA-256，校验每个原生状态的标量记录、576 项系数向量及其父链接。固定幅值路径有 10 条独立父链，相位正返共用一条连续父链。[官方作业清单](../results/runs/46931697963/extension-1-free-all-H150-h040-K17/run.json)；[复现参数](../parameters/free_shell_H150_h040_K17_summary_4f20805d.json)。
+所有 333 个 ZIP 成员与官方清单的文件名、长度和 SHA-256 匹配。逐个解开 324 个 NPZ，重新计算 972 个 x、parent、record 的原始 NPY payload SHA-256，校验每个原生状态的标量记录、576 项系数向量及其父链接。固定幅值路径有 10 条独立父链，相位正返共用一条连续父链。[官方作业清单](https://github.com/Rogerhu12/math-research-public/blob/1a2ddabd739d52a9485035aee2bbc44530a52c31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/46931697963/extension-1-free-all-H150-h040-K17/run.json)；[复现参数](../parameters/free_shell_H150_h040_K17_summary_4f20805d.json)。
 
 ## 能量与相位控制
 

@@ -11,7 +11,7 @@
 | 固定指距，L1 | 0.156952 | 0.201017 | 0.978456 | 0.959417% |
 | 每指 1 N/mm，L1 | 0.112308 | 0.153726 | 0.318858 | 0.679730% |
 
-在同一粗级的 $\theta=90^\circ$，固定指距每指沿张合方向的反力约 8.31 N；弹性指距每指约 6.06 N，并各退让约 6.06 mm。这里是指定转角处的值，不能冒充整圈峰值。弹性工况壳的膜能约 0.002289 J、弯曲能约 0.072718 J，总势能还包括手指与罚接触储能。实际外形与最佳配准等距族之间的差异明显，低应变本身不能证明仍贴着等距族运动。[固定指距原回执](../results/runs/46921753317/extension-1-contact-h060-fixed-free-L1/run.json) · [弹性指距原回执](../results/runs/46921753317/extension-1-contact-h060-compliant-free-L1/run.json)
+在同一粗级的 $\theta=90^\circ$，固定指距每指沿张合方向的反力约 8.31 N；弹性指距每指约 6.06 N，并各退让约 6.06 mm。这里是指定转角处的值，不能冒充整圈峰值。弹性工况壳的膜能约 0.002289 J、弯曲能约 0.072718 J，总势能还包括手指与罚接触储能。实际外形与最佳配准等距族之间的差异明显，低应变本身不能证明仍贴着等距族运动。[固定指距原回执](https://github.com/Rogerhu12/math-research-public/blob/afd3850e45784ccc8c02e8989a93fd5d242cac45/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/46921753317/extension-1-contact-h060-fixed-free-L1/run.json) · [弹性指距原回执](https://github.com/Rogerhu12/math-research-public/blob/ebda1f267c2d2dc48a2f256d3a43324630af44e3/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/46921753317/extension-1-contact-h060-compliant-free-L1/run.json)
 
 固定壳空间下，把接触积分从 $(24,768)$ 加密为 $(48,1536)$，完整循环的力矩最大曲线归一差为 0.5266%，膜能 0.0962%，弯曲能 0.00645%，反力 0.0629%，表面应变峰 0.00929%；但是按活跃节点直接统计的接触面积仍相差约 4.94%，该层整体验收失败。面积边界需要连续场读回，而不是删除失败指标或放宽 2% 门槛。[实际相邻核对](../results/contact_quadrature_comparison_4f20805d.json)
 
