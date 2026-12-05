@@ -456,3 +456,7 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ### R66 补篇 — 真 Cartan 全角的变化与回原母点的精确迹
 
 [完整证明](results/R66-supplement-the-original-complete-angle-on-cartan-level-and-its-exact-raised-parent-traces.md)。在同一 disc622 old 曲线的实际非分裂 Cartan level 上，两原全角任一非零 $\mathbf F_p$ 组合具有真单超奇异极，极次数 $\le q(q-1)(p-1)(g-1)$。证明直接算 $\mathrm{PSL}_2(\mathbf F_q)$ 对 $(g-1)J$ 的完整增广模，再用 ordinary canonical lift 的真实导子增长排常数。因此所有足够高的真 auxiliary-conductor 母点两原全角均为 unit，全 Witt 角色有完整像。对同一族的完整惰 $\ell$ 球，实际 $S_{2j}=(-1)^j\ell^{j-1}(\ell+1)H(z_0)$、$S_{2j+1}=0$。逐点 unit 与原迹零完全相容，未称原 usual 非零。
+
+### R81 补篇 — 同一 233 原函数的半阶单位与首位反例
+
+[证明与证书](results/R81-supplement-the-actual-half-moments-at-233-and-the-principal-digit.md)。精确原 Hurwitz 递推给 $P_{137,116}=209$、$P_{219,116}=225\pmod{233}$，且233满足R81基础四个二次符号。已有R43证书两 $P_{d,232}/233\equiv0$ 而完整 $v_{233}(M'_d)=1$。这是同一原函数上的首位推论反例；没有套大p阈值，也不反驳完整 principal 非零。新计算独立复核并附最小可运行脚本。

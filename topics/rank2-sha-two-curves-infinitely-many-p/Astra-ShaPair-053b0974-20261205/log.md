@@ -198,3 +198,7 @@ original 全稿 b369ad8c188dc2a78c8512cbba2672d81a19a37f 由根/global 分别全
 ### 2026-12-05 17:37:05 UTC — R66 Cartan 与高母点全文通过
 
 literature 的 a520840f24af79936c8c732ea91ca3ac3d94ce76 经根/global 独立全文核验。根核增广模维数、完整prime-to-p level的连通/étale、canonical CM导子、实际极次数、Witt Nakayama、带central diamond的全球迹。所有非零均保真实 old相位与q角；原 fixed-parent 迹供给仍未付。
+
+### 2026-12-05 17:46:26 UTC — R81 的233半阶核验
+
+根在V8读取immutable196cf1bc的原A表，执行R43既刊Hurwitz block仅改mod=233、limit=116，得[209,225]，并独立核四个Legendre符号。原233完整principal计算不重做。新增可运行MJS与短补篇。native执行器17:40断线且shm清空，17:44重建公库真pull，规则blob未变；私17:40确认的真pull f5c4d8ed亦记入交接。

@@ -648,3 +648,7 @@ $rational\ \pm1$ 不另生有限位分母，允许细进程非零证明仍有效
 ### R66 的实际有限极点定理并未控制原母点
 
 增广模证法仅把 $z\mapsto-z$ 用于同一 J 的 Fourier 奇性；未将此在 q≡3 mod4 时非 PSL 的变换冒作 deck 元。真正 deck 动作为加法平移、平方缩放及 determinant-square Cartan。普通 canonical lift 保 prime-to-p 导子，故高 CM 点确不同。最初母点的真 Cartan 由原 CM 结构固定；任意 PSL 重新标记或高层点的非零不自动保该输入，精确迹递推已展示这一界限。
+
+### R81 半阶与principal首位
+
+原 $P_{d,(p-1)/2}$ 在R81符号族的unit不能直接代替原 $P_{d,p-1}/p$ 的unit；233确切两行同时反例已经付清。原principal全值在此非零且可除p，首目标允许这种情形。

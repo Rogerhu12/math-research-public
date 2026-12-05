@@ -51,7 +51,7 @@
 
 - R72–74原signed阶给真实GH逐次首壳消零；双bad时三次真γ差分的完整Hodge截面越壳。四向固定算子及ordinary完整第二壳已付，wild常数保留；全位兼容预算续见R75–77。
 
-- R75–77在cofinite双bad下给相容解析原像、前H公共分母exp(O(H))。R79排有限代数源；R80每个非零物理源非Dfinite。R81用两原quadratic tame unit证任固定m方向的同一den至少exp((2^{-m−6}−o(1))HlogH)，故R77必无限非零且无共同盘正常收敛；Thorner–Zaman更给实际∏ℓ>H^{1/3000}、个数≫logH/loglogH。仍非principal导。
+- R75–77在cofinite双bad下给相容解析原像、前H公共分母exp(O(H))。R79排有限代数源；R80每个非零物理源非Dfinite。R81用两原quadratic tame unit证任固定m方向的同一den至少exp((2^{-m−6}−o(1))HlogH)，故R77必无限非零且无共同盘正常收敛；233原半阶精确(209,225)均unit而两首principal digit仍0，不能从半阶unit推首位；Thorner–Zaman更给实际∏ℓ>H^{1/3000}、个数≫logH/loglogH。仍非principal导。
 
 - R82已付新的兼容同一解：raw全部系数C^n、physical系数C^nℓ^{3n/2}，全位共同分母仍exp(O(H))。任意此类physical解首系数必须≥e^{-Cn}ℓ^{3n/2}；配R81Support给实际根增长K_H≥c(log H)^{3/2}。真正horizontal缩放Z_i虽共盘且ordinary费用exp(O(H))，每个非零Z_i的全位分母却精确½HlogH+O(H)；此惰费用对固定原f的任意N(b)≠1 Gaussian缩放亦无条件成立。
 
@@ -63,10 +63,10 @@ R81首次付原quadratic tame unit跨p正密度及有限方向真实全局下界
 
 ## 实际同步与规则
 
-公17:23真pull/rebase至6cbbde7e，根/题面未变，R81Support已推4a670133；私最近真pull16:59至defa0354，根未变。重建后的native公clone可用。
+公17:44重建后真pull至b4fb3104，根/题面未变；私17:40已核真pull至f5c4d8ed，根未变。17:40执行器再次重置，已从已推提交恢复native公clone。
 
-- public_read_commit: 2c9bf095c2e45bedd971c6179cc67f15214a7f97
-- private_read_commit: defa0354bc74d3cf34ad048415a5657436deadaa
+- public_read_commit: 6ead0dee8eb07e4141f60c644c89955ea6825fff
+- private_read_commit: f5c4d8edf54727f66d8a22b2f275a794f38489fd
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
