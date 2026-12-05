@@ -2,6 +2,8 @@
 
 ## 最新完整实物与精度范围
 
+- [真早肩与偏极.82帽间首个非圆直柱排任旋转g](notes/R938-the-two-displaced-hard-rims-and-one-nonround-cylinder-exclude-every-rotational-metric-on-the-first-complete-layout.md) 全标相下界1.4078195095，两个真硬圈加原柱段上界1.236852900，强迫相对误差>.12875326；原柱整段刚移.03364仍排1ppm。
+
 - [两个保持真硬帽的光滑直径多面体及强制内部移动](notes/R938-two-smooth-diameter-polytopes-fix-the-displaced-polar-donors-and-short-rigid-ended-chains-force-an-interior-shape-change.md) D严格小于3.053953/3.051262；两旧真端链即使内部预像独立动.01772/.03228仍排该g。五步后新物体独网κ11.4613/12.6035且两序球均失败。
 
 - [七波全时弯臂整球](./notes/2026-12-05-47471227516-eight-actual-seven-wave-changes-cut-the-common-tensor-error-and-certify-the-entire-moving-spheres-tube-and-two-displacements.md) 的初径 $\le7.451238$、全时 reach $\ge.758383$，同末两种位移分别 $\ge2.239921$ 与 $.070999$。同一张量的两套独立整网实测误差 $.243993/.244686$，尚待真实空间修正。
