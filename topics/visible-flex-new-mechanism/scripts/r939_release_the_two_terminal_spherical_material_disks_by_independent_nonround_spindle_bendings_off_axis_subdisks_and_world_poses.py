@@ -71,7 +71,7 @@ class Model:
         if dist.l.max()>0:raise ArithmeticError('Retained native phase already excluded')
         self.src=old.rigid.cat(self.wa[::5],self.rx,self.rx*I(SIG),self.initial[marks[48:96]],self.initial[marks[144:]],
                                self.initial[[len(L)//2-1,len(L)-1]])
-        self.old=self.src.mid();self.ng=144 if dense else 64
+        self.old=self.src.mid();self.ng=160 if dense else 64
         X,N=native(wide,[0,3,6,9,12,15,18,20,23] if dense else [0,6,12,18,23],self.ng)
         self.nativeX=np.r_[X,X*SIG];self.nativeN=np.r_[N,N*SIG]
         self.rim=sphere(CUT*np.ones(48),np.arange(48)*2*np.pi/48)
