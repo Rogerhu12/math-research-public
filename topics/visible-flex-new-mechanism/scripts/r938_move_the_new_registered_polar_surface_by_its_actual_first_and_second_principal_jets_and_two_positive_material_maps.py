@@ -583,7 +583,7 @@ def main():
         if poisson:
             import r939_correct_the_actual_cartesian_conductivity_residual_by_a_smooth_poisson_field_on_both_registered_material_layouts as spatial_poisson
             source_knots=np.array([max(.114,world.xh+.003),.147,.183,.231,.298,.378,.472,.575,.680,.775,.852,.914,.957,.986])
-            new_params,poisson_report,operators=spatial_poisson.projection(sites,retained_forms,clock,world.xh,source_knots)
+            new_params,poisson_report,operators=spatial_poisson.projection(sites,retained_forms,clock,world.xh,source_knots,curvature_bound=1./r)
             definition.update(new_params)
         if distributed:
             import r939_decompose_the_full_polar_strain_and_move_the_surface_by_a_smooth_normal_field_and_two_material_coordinates as whole_normal
@@ -604,9 +604,14 @@ def main():
         ws=write_obj('principal-centers-'+str(ib)+'.npz',**definition)
         group=dict(centers=ws,initial_curvature_loads=force_reports,recovered_centers=recovered_centers,rows=np.bincount(definition['groups'],minlength=6).tolist(),iterations=[])
         if poisson:
-            distributed_step=np.r_[np.zeros(nb-9),np.ones(9),np.zeros(n-nb)]
-            group['poisson']=poisson_report
+            poisson_size=model[0].bank.normal.size
+            distributed_step=np.r_[np.zeros(nb-poisson_size),np.ones(poisson_size),np.zeros(n-nb)]
+            group['poisson']=poisson_report;group['poisson_curvature_bound']=1./r
             for i,layout in enumerate(model):
+                wave=np.tile(np.r_[np.ones(3),np.zeros(3)],3)
+                for name,proposal in [('conductivity',wave),('normal_source',1.-wave)]:
+                    part=layout.bank.apply(np.r_[np.zeros(nb-poisson_size),proposal])
+                    operators[name+'_unit_jet_change_'+str(i)]=np.linalg.norm(part-layout.Z,axis=2).max(axis=1)
                 trial=layout.bank.apply(distributed_step[:nb])
                 operators['unit_jet_change_'+str(i)]=np.linalg.norm(trial-layout.Z,axis=2).max(axis=1)
                 operators['unit_xyz_change_'+str(i)]=np.max(abs(trial[0]-layout.Z[0]),axis=0)
