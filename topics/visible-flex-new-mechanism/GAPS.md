@@ -1,5 +1,9 @@
 # 离完成还缺什么
 
+## 连续真双肘球与全球物料，2026-12-05 00:47 UTC
+
+[双刚肘的连续证明](./results/R938-two-rolling-rigid-elbows-preserve-the-complete-local-intrinsic-geometry-of-a-thick-sphere-during-a-large-motion.md)给全部时相 reach $\ge1$、初径 $<9.92$、同末 $\delta_{\rm mat}>3.00$ 和 $\delta_E>.45$。曲率场、面积元和各点的局部内在几何都保住。仅固定两极也有完整最短路差 $>.40$，任何共同度量误差仍 $>.042$；另外保持两圆柱边标时有尖锐剪切门 $>.86$。这张原空间电影必须真实改变。[第一次全空间/两标协同修改](./notes/2026-12-05-47456538236-the-first-joint-elbow-deformation-moves-the-middle-and-both-arms-but-retains-a-large-common-metric-error.md)真移最高 $.00366$，两个独立全场的同度量误差 $.932685/.932417$、曲率 $1.013525/1.010534$，尚未取得单一准入 $g$ 或其精化。此前[固定完整极帽的母体](./notes/2026-12-05-47454653437-carrying-both-entire-caps-preserves-their-shape-but-the-negative-annuli-exchange-curvature-with-the-middle.md)虽过几何样本门，负曲率连通分量又有独立的精确阻断。
+
 ## 两固定球极的新整体输入，2026-12-05 00:13 UTC
 
 [474497 完整回执](notes/2026-12-04-47449710055-two-fixed-polar-metrics-survive-the-full-sphere-motion-while-the-common-metric-error-remains-large.md)保存了全部时间的同一材料球面，角度参数 $1\leq\Theta\leq4.4$。两真圆极帽小邻域各自保持同一固有度量，原始实物另付同两极内距与面积、相同的总正高斯曲率和不消失的十六个反弯。三个全形方向的两个小幅在两独立真图上仍有 $.69591/.69631$ 度量误差；原外圈物料经线长 $S+2A\Theta$ 随时间真实改变。[474506 有向全转角证明](results/R938-a-closed-bent-sphere-preserves-two-polar-metrics-area-and-the-complete-minimizing-pole-distance-through-a-thick-large-motion.md)对原始未修改母体给出严格 reach $\geq.68$、$D<6.64843$、同一末相 $\delta_{\rm mat}>2.17958$ 及 $\delta_E>.56946$。[全重标内在球面积证](results/R938-intrinsic-ball-areas-exclude-every-registration-of-the-balanced-bent-sphere-movie-at-one-part-per-million.md)用初像全 $K<1.31$ 与末像一枚真实 $.2$ 球上 $K>1.80$，严格排除*这两张固定物像*的一切材料重标及共同参考，误差必须 $>.00039$；$\int K_+$ 相等不能给整曲率分布相同。原 $.696$ 数只属旧给定标的候选。[474524](notes/2026-12-05-47452429078-a-grounded-area-map-matches-the-full-sphere-density-and-the-first-joint-world-step-is-rejected.md)将整域面积元严格拉为逐点同一个函数，独立同度量误差 $.45005/.45009$，首个联合真形方向六幅全拒，故保留的物像仍在上述排除范围。下阶段须实改至少一张端部物像。
