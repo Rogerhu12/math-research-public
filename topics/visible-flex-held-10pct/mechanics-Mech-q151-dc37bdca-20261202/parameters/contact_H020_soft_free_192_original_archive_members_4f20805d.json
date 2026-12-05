@@ -1,0 +1,102 @@
+{
+  "run": "47506555501",
+  "case": "contact-H020-soft-free-first-return-from-actual-3-chronological",
+  "source_sha": "8dafc9b6258746beb42c2b450e5bab35f2511a99",
+  "job_id": 145632074408,
+  "receipt_path": "results/runs/47506555501/extension-1-contact-H020-soft-free-first-return-from-actual-3-chronological/run.json",
+  "receipt_sha256": "75f88532d569ac9368af2f9e67848aec5f64485a5a5f4d33b2ce2332fe87514f",
+  "receipt_bytes": 15331,
+  "artifact_id": 15937067847,
+  "zip_bytes": 202384,
+  "zip_sha256": "8e6888c6ba05698c641b070f03c61b6c09063fb08334f5f6ed2fb6e226f67474",
+  "producer_solver_step": "failure",
+  "pointer_sha256": "535925561def338fc04ed0b5f01b25e4169bb09435d15a042017156e32410aeb",
+  "source_registration_sha256": "b94aa9dbfc41fe23748b7e8a32bfa814f627a81dbb6d101bff2e04d9cc648d51",
+  "owner_module": "contact_H020_free_H080_fixed_sync_natural_histories_4f20805d",
+  "original_script_sha256": "ab4caec17e7e9b4d4f3c7af8fe7ccc63e4f92626b836ccb2cdbbcfacf88c13ed",
+  "accepted_count": 7,
+  "allowed_shell": 633,
+  "control_rows_sha256": "6a3dbc071206fb3f6cdaa52d5263750d46807f2afc47bb2fd8be5aa6d4ae18c4",
+  "allowed_frame_sha256": "938ce1826d6969bf631a6d0877874a62984aa86d09885e7f0b73e43d4352fd94",
+  "springs": 2,
+  "producer_output_bytes": 598226,
+  "registered_outputs": {
+    "failure_select.json": {
+      "bytes": 5077,
+      "sha256": "bcd594ace0f4c174ef4dcbf2b5be831af9facf3105b5865d2c061801937e23f9"
+    },
+    "fixed_geometry_cache.json": {
+      "bytes": 23586,
+      "sha256": "df035592093b813414b62add8e68ec8e13ebd1fa4ea306d74a31526bf7425ebd"
+    },
+    "node_time_000.json": {
+      "bytes": 412,
+      "sha256": "d0e7b5d4efd43c615efddc51870aed844626ebef3f735b51a2ccfa77549e8ea5"
+    },
+    "node_time_001.json": {
+      "bytes": 412,
+      "sha256": "efe1595ac1b8d266a2a7e40aad309f5577dec9a1f991d4aeaa147f8fab0108df"
+    },
+    "node_time_002.json": {
+      "bytes": 416,
+      "sha256": "fbb7b666e89fe2d7137809d549707c2da0df1ce2ce5e7b271ab2c0023a40c2ec"
+    },
+    "node_time_003.json": {
+      "bytes": 430,
+      "sha256": "201e1e5bcd16b7412ed8cb1c51b6e2e3fe6f16c79d7d1de4d990440817d7a2dc"
+    },
+    "node_time_004.json": {
+      "bytes": 436,
+      "sha256": "5e1d8f992723c28bd54832571a3c6e1f09a0e8833597fa52570797f63462118d"
+    },
+    "node_time_005.json": {
+      "bytes": 417,
+      "sha256": "8a49da87ff89f7feeb640db4989670fa23974c7492ef05ed94d7874cb8d06414"
+    },
+    "node_time_006.json": {
+      "bytes": 426,
+      "sha256": "113c7c0b56e77c5d8638d4cadbb21672f86e1c4e1a117465de527c97108e46c9"
+    },
+    "physical_000.json": {
+      "bytes": 11450,
+      "sha256": "8b4adb38f647d42ccff622fd543d3a1f3377a464d145113c4c81f268324ab1bb"
+    },
+    "physical_004.json": {
+      "bytes": 18205,
+      "sha256": "634a116a9d47ce60e23522cddaacbd26f006e2ce6e7c8e654d62598eb565980f"
+    },
+    "source_path_progress.json": {
+      "bytes": 10813,
+      "sha256": "535925561def338fc04ed0b5f01b25e4169bb09435d15a042017156e32410aeb"
+    },
+    "source_step_000.json": {
+      "bytes": 3902,
+      "sha256": "ad637673de3e9912ce70a723e6800ac4a2d3fffeba9ba6e28a6cec1f82c163c9"
+    },
+    "source_step_001.json": {
+      "bytes": 4632,
+      "sha256": "acd543eaa54894b0ef74308a437949c572d741cb92da095009d82b24f86d2263"
+    },
+    "source_step_002.json": {
+      "bytes": 4628,
+      "sha256": "80fb30058ee1e2d43bc41aa012d3b2b088577f7d8879e225e0a6cf10cfcef2db"
+    },
+    "source_step_003.json": {
+      "bytes": 4637,
+      "sha256": "c369ad676f3524c33ef5c0096c41592bb6d61724ef5d14315e5bf0f5aac2e0e8"
+    },
+    "source_step_004.json": {
+      "bytes": 4827,
+      "sha256": "deda7fc6cd3338a4e0c01354f6e95bee3716a14d8f03ed056cf4e45e0a93c49f"
+    },
+    "source_step_005.json": {
+      "bytes": 4626,
+      "sha256": "ffbf3ee75c75c10965d74260b9c9e3f997b1de7874579b87ceb58667393eb463"
+    },
+    "source_step_006.json": {
+      "bytes": 4624,
+      "sha256": "2887eb121e903d1f27583f3c654df23d214e9ee71b38e462213492b47d3d841b"
+    }
+  },
+  "failure_member": "failure_select.json"
+}

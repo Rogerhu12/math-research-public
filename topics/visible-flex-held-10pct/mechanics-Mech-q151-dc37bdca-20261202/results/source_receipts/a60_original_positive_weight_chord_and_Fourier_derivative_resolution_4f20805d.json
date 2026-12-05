@@ -1,0 +1,236 @@
+{
+  "source": {
+    "source_commit": "bf6c97ec1fee9c271c4503ba522e81166c7a973f",
+    "publication": "76d1917406098f9dc9ab9c6f19e6aa88803cdf11",
+    "run_id": "47529887235",
+    "job_id": 145704516242,
+    "artifact": {
+      "id": 15937301384,
+      "bytes": 17683,
+      "sha256": "838ae8732683ebb2911486694802a695b2dee14eabd23363a22b061a36e4ae86"
+    },
+    "files": {
+      "producer": {
+        "path": "results/runs/47529887235/extension-1-a60-FFT-position-and-angular-jets-on-original-G3-G5-material-domain/run.json",
+        "bytes": 2045,
+        "sha256": "eecb4108edea59e7a7302717b49820d85b75e2724eb61c1442273f384baead81"
+      },
+      "geometry": {
+        "path": "results/runs/47529887235/extension-1-a60-FFT-position-and-angular-jets-on-original-G3-G5-material-domain/output/phase_sampling_derivative.json",
+        "bytes": 27337,
+        "sha256": "c13dad973f0ad01ca294a70cd53fbfbc02490686043e3d106ee21f52a115d460"
+      },
+      "G3": {
+        "path": "results/runs/47529887235/extension-1-a60-FFT-position-and-angular-jets-on-original-G3-G5-material-domain/output/G3_geometry_by_chart_and_angle.json",
+        "bytes": 49524,
+        "sha256": "0e0e303ce51629a1bd8dbbb14175d449488857230e74454d2dbbeb9bf31db46b"
+      },
+      "G5": {
+        "path": "results/runs/47529887235/extension-1-a60-FFT-position-and-angular-jets-on-original-G3-G5-material-domain/output/G5_geometry_by_chart_and_angle.json",
+        "bytes": 49516,
+        "sha256": "0f73a4a94175100711406032bafe0202ffefdce676aa2d3b9a3dcaecbc31477b"
+      },
+      "affine": {
+        "path": "results/runs/47522775808/extension-1-a60-existing-minimum-original-chord-geometric-rank-and-source-work/output/actual_minimum_released_chord.json",
+        "bytes": 24861,
+        "sha256": "9e90367388f2dd34ce26f50d7ffffde6a2956ad10969f7461c1a3f8a279808af"
+      }
+    }
+  },
+  "angle_deg": 60,
+  "affine_h_mm": 0.0019089911941051888,
+  "affine_C_mm": 8.594315326515272,
+  "physical_x_sha256": "43953d5206851b75ac7e3cf9e00d1157fabf9bef55c9a85d0d9838756ca76686",
+  "last_affine_coefficient": 0.16821778205495375,
+  "raw_chord_normalization": 0.703445970847181,
+  "coordinate_units": "Per unit raw chord coefficient. Angular coordinates are in radians.",
+  "six_jet_order": [
+    "X",
+    "Xq",
+    "Xu",
+    "Xqq",
+    "Xqu",
+    "Xuu"
+  ],
+  "angular_derivative_order": [
+    "Xu",
+    "Xqu",
+    "Xuu"
+  ],
+  "cap_domain_lower_radius_model": 0,
+  "marker_outer_radius_model": 1e-9,
+  "rules": {
+    "G3": {
+      "contract": "794dcb4bc8038e1067b800896c72215600b0a57d9df3ea48cc8f2a716826a931",
+      "positive_reference_area_mm2": 85842.52356074251,
+      "charts": {
+        "shoulder_north": {
+          "radial_nodes": 2565,
+          "minimum_q_model": 0.0003599334840320824,
+          "maximum_q_model": 1.9161652940499445,
+          "reference_area_mm2": 41906.32598127217
+        },
+        "cap_north": {
+          "radial_nodes": 48,
+          "minimum_q_model": 0.0020779369554300747,
+          "maximum_q_model": 0.2929220630445699,
+          "reference_area_mm2": 1014.9357990990802
+        },
+        "shoulder_south": {
+          "radial_nodes": 2565,
+          "minimum_q_model": 0.0003599334840320824,
+          "maximum_q_model": 1.9161652940499445,
+          "reference_area_mm2": 41906.32598127217
+        },
+        "cap_south": {
+          "radial_nodes": 48,
+          "minimum_q_model": 0.0020779369554300747,
+          "maximum_q_model": 0.2929220630445699,
+          "reference_area_mm2": 1014.9357990990802
+        }
+      },
+      "affine_chord_RMS": [
+        6.08367837450696e-14,
+        2.2613206656885468e-13,
+        1.575143202587263e-13,
+        2.7551330172893715e-11,
+        2.2264993262673067e-11,
+        1.4304625355720301e-11
+      ],
+      "raw_chord_work_Nmm": -4.6996001487744536e-18,
+      "Fourier_geometry": {
+        "256": {
+          "separate_Fourier_jets_minus_analytic_RMS": [
+            4.995339970336198e-14,
+            2.2380834275686487e-13,
+            1.5465863906545795e-13,
+            2.753681042442742e-11,
+            2.2264869857503518e-11,
+            1.4304484483451663e-11
+          ],
+          "position_Fourier_derivatives_minus_separate_Fourier_jets_RMS": [
+            2.5653512520079956e-12,
+            2.5409081819456467e-11,
+            2.3922198985929286e-10
+          ],
+          "normal_derivative_differences_per_tangent_lengths_RMS": [
+            4.396429931497457e-14,
+            8.749558901760387e-15,
+            1.1801574500916262e-11
+          ],
+          "normal_Xuu_difference_per_tangent_lengths_max": 1.0980139332133379e-8
+        },
+        "512": {
+          "separate_Fourier_jets_minus_analytic_RMS": [
+            5.256348556080361e-14,
+            1.5258891833020868e-13,
+            5.3475615952346645e-14,
+            1.2956173977339881e-11,
+            1.6778150143359016e-13,
+            1.1953991973022987e-13
+          ],
+          "position_Fourier_derivatives_minus_separate_Fourier_jets_RMS": [
+            5.173543238820086e-12,
+            1.9940390559379936e-11,
+            9.959890530276648e-10
+          ],
+          "normal_derivative_differences_per_tangent_lengths_RMS": [
+            1.0211145744491392e-13,
+            2.648191929278023e-15,
+            3.7850005787156716e-11
+          ],
+          "normal_Xuu_difference_per_tangent_lengths_max": 2.8865546468371093e-8
+        }
+      },
+      "normalization": "Each chart mean square is weighted by its reference area, then the sum is square rooted."
+    },
+    "G5": {
+      "contract": "5d3cb6387a601a909d7c9d9d33e9ea5b5dd627048ac45a15ab7fb25cf8abf32c",
+      "positive_reference_area_mm2": 85842.5235607427,
+      "charts": {
+        "shoulder_north": {
+          "radial_nodes": 4275,
+          "minimum_q_model": 0.00014981595351801376,
+          "maximum_q_model": 1.9161915587412588,
+          "reference_area_mm2": 41906.32598127214
+        },
+        "cap_north": {
+          "radial_nodes": 160,
+          "minimum_q_model": 0.00043245227262647077,
+          "maximum_q_model": 0.29456754772737354,
+          "reference_area_mm2": 1014.9357990992141
+        },
+        "shoulder_south": {
+          "radial_nodes": 4275,
+          "minimum_q_model": 0.00014981595351801376,
+          "maximum_q_model": 1.9161915587412588,
+          "reference_area_mm2": 41906.32598127214
+        },
+        "cap_south": {
+          "radial_nodes": 160,
+          "minimum_q_model": 0.00043245227262647077,
+          "maximum_q_model": 0.29456754772737354,
+          "reference_area_mm2": 1014.9357990992141
+        }
+      },
+      "affine_chord_RMS": [
+        6.087288159558636e-14,
+        2.2613039190683262e-13,
+        1.5745082961034988e-13,
+        2.755134417828159e-11,
+        2.226497496657468e-11,
+        1.4304600858677961e-11
+      ],
+      "raw_chord_work_Nmm": -4.750683719551189e-18,
+      "Fourier_geometry": {
+        "256": {
+          "separate_Fourier_jets_minus_analytic_RMS": [
+            4.991796074285965e-14,
+            2.2380673903608282e-13,
+            1.5464685999368925e-13,
+            2.7536806392489314e-11,
+            2.2264853123131808e-11,
+            1.430446044878517e-11
+          ],
+          "position_Fourier_derivatives_minus_separate_Fourier_jets_RMS": [
+            2.5649206975958152e-12,
+            2.5409680297426046e-11,
+            2.39074951193489e-10
+          ],
+          "normal_derivative_differences_per_tangent_lengths_RMS": [
+            4.119796357167263e-14,
+            8.749764693149701e-15,
+            3.481097361287627e-11
+          ],
+          "normal_Xuu_difference_per_tangent_lengths_max": 1.554966711225755e-7
+        },
+        "512": {
+          "separate_Fourier_jets_minus_analytic_RMS": [
+            5.251071894761039e-14,
+            1.5258173612123245e-13,
+            5.34014603542833e-14,
+            1.295635172340178e-11,
+            1.677982316733381e-13,
+            1.193206610155578e-13
+          ],
+          "position_Fourier_derivatives_minus_separate_Fourier_jets_RMS": [
+            5.177196765774498e-12,
+            1.9939624040668568e-11,
+            9.948363210819684e-10
+          ],
+          "normal_derivative_differences_per_tangent_lengths_RMS": [
+            8.492058636562326e-14,
+            2.648153161411439e-15,
+            2.402826843619963e-10
+          ],
+          "normal_Xuu_difference_per_tangent_lengths_max": 0.0000015098204695204166
+        }
+      },
+      "normalization": "Each chart mean square is weighted by its reference area, then the sum is square rooted."
+    }
+  },
+  "finite_affine_minimum_retained": true,
+  "integrated_rule_chord_independence_established": false,
+  "continuous_exact_dependency_established": false,
+  "scope": "The cap includes its pole. Its positive-weight Gauss nodes lie beyond the material marker support in both rules. The angular interpolation and differentiation errors at those nodes are comparable to the residual of the last chord. The available six-jet and virtual-work readings resolve a minimum in the retained affine space. Independence of the extra direction and unrestricted local stability remain unresolved."
+}

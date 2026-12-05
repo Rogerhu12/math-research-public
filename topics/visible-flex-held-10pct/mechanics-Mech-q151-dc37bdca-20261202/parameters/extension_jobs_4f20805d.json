@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 207: resume the H040 fixed-gap/free-lower-pole chronological path from its own complete original archive, after the original small-file publication failed; measure only the 36 newly added feasible material directions at the already accepted H020 zero-degree fixed-half field; recover the already executed 90-degree positive-thickness-neighbor result directly from its official archive without repeating its equilibrium or material integrations.",
+  "purpose": "Extension 208: continue three actual held histories from their own saved next candidates and G5 material derivatives; H020 fixed/free and compliant/free have seven accepted nodes through 30 degrees, H080 fixed/synchronous has eleven through 50 degrees. Also solve the local coupled fold on the measured 60-degree affine branch using its own complete earlier source tangent and amplitude/thickness responses. Receive the completed K28 point and numerical resolution diagnostic without repeating their computations.",
   "jobs": [
     {
-      "name": "contact-H040-fixed-free-real-i8-from-measured-191-to-first-return",
-      "script": "contact_H040_fixed_free_H080_soft_sync_archived_first_return_4f20805d.py",
+      "name": "contact-H020-fixed-free-real-i6-from-original-192-to-first-return",
+      "script": "contact_H020_free_H080_fixed_sync_measured_archive_continuation_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H040_fixed_free_own_first_return_4f20805d.json",
+        "{task}/parameters/contact_H020_fixed_free_27phase_own_first_return_4f20805d.json",
         "--registration-sha256",
-        "2f2e39e52e968c85ba9a0b894c9959c499f57bbf50ebabdfa41022c9c35be2c0",
+        "6ffcb8c01643dbd29eae7c0a5f1dd02bc2dd27c3715960172257483909cb8395",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -25,14 +25,70 @@
         "--minutes",
         "270",
         "--resume",
-        "{task}/parameters/contact_H040_fixed_free_191_real_chronological_archive_4f20805d.json",
+        "{task}/parameters/contact_H020_fixed_free_192_real_chronological_archive_4f20805d.json",
         "--resume-sha256",
-        "3802aa7df9a037eb63bfc301c9bb455912752a8a25a9491f1ddbe1d5a70ea177"
+        "60d2679c9b104d36d88431dfc2686598af35a57823318182be904d92b18b7788"
       ]
     },
     {
-      "name": "H020-fixed-half-at-zero-degrees-36-midpoint-material-source-work",
-      "script": "H020_fixed_half_at_zero_degrees_midpoint_material_sources_4f20805d.py",
+      "name": "contact-H080-fixed-sync-real-i10-from-original-192-to-first-return",
+      "script": "contact_H020_free_H080_fixed_sync_measured_archive_continuation_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H080_fixed_sync_27phase_own_first_return_4f20805d.json",
+        "--registration-sha256",
+        "667f3182d7040f37fd9d30531ec90f7f6ea4687f4d143278c320c1382c2e8f23",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H080_fixed_sync_192_real_chronological_archive_4f20805d.json",
+        "--resume-sha256",
+        "b8fbdd4ef2cdf868df42656904db3e542de755a08ef6c1572dc11f7427cdae35"
+      ]
+    },
+    {
+      "name": "contact-H020-soft-free-real-i6-from-original-192-to-first-return",
+      "script": "contact_H020_free_H080_fixed_sync_measured_archive_continuation_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H020_compliant_free_27phase_own_first_return_4f20805d.json",
+        "--registration-sha256",
+        "b94aa9dbfc41fe23748b7e8a32bfa814f627a81dbb6d101bff2e04d9cc648d51",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H020_soft_free_192_real_chronological_archive_4f20805d.json",
+        "--resume-sha256",
+        "1c9812b6f0ab22031120bda597d5359581c583670a9ea44b08968a8492ff092b"
+      ]
+    },
+    {
+      "name": "a60-coupled-wall-fold-from-own-resolved-amplitude-and-thickness-response",
+      "script": "fold_a60_actual_controlled_branch_coupled_center_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -40,26 +96,12 @@
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/H020_fixed_half_at_zero_degrees_midpoint_material_sources_4f20805d.json",
-        "--plan-sha",
-        "2e1cf9a889032c66beb0a2992265a4a9bf82e047acf1577107805e4376c422b7",
+        "--request",
+        "parameters/fold_a60_actual_controlled_branch_coupled_center_4f20805d.json",
+        "--request-sha",
+        "9681793c00d29b10b9b1778735dfb2a0be7a9a6bc9f36c03ebd64a88efdcbc88",
         "--minutes",
         "265"
-      ]
-    },
-    {
-      "name": "a90-read-actual-plus-one-percent-wall-local-reaction-minimum",
-      "script": "receive_a90_actual_positive_neighbor_wall_archive_4f20805d.py",
-      "args": [
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--registration",
-        "parameters/a90_actual_plus_one_percent_wall_archive_readback_4f20805d.json",
-        "--sha256",
-        "b5cf764fc9a493b31a14cb143d2f08f41cc40058b6a8d7973e44292a60151d67"
       ]
     }
   ]

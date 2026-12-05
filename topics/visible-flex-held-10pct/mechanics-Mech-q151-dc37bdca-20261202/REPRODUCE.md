@@ -875,3 +875,7 @@ The [batch reproduction note](notes/reproduction_batch_202_4f20805d.md) lists th
 ### 第207批
 
 [第207批复现说明](notes/reproduction_batch_207_4f20805d.md) 对应三项原场动作；已完成的梯度、平衡和高阶源沿用原数据，新增方向功与原档标量接收分别输出。
+
+### 第208批
+
+[第208批复现说明](notes/reproduction_batch_208_4f20805d.md) 对应三条本工况真路径和60°有限支折点；原封诊断链接不改变读取的字节。源、峰网、位移空间和稳定性仍分别验收。
