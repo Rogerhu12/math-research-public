@@ -21,6 +21,7 @@ def main():
         ("archived_prior_boundary_replay_receipts_4f20805d.json", "q151-exact-git-boundary-replay-v1", "receipt.json"),
         ("archived_prior_cache_and_closed_point_diagnostics_4f20805d.json", "q151-exact-git-superseded-cache-and-accepted-progress-v1", "prior_case_diagnostic"),
         ("archived_completed_contact_details_with_retained_summaries_4f20805d.json", "q151-exact-git-completed-contact-details-v1", "completed_contact_detail"),
+        ("archived_retired_work_diagnostics_4f20805d.json", "q151-exact-git-retired-work-diagnostics-v1", "retired_working_check"),
         ("archived_retired_held_point_spectra_4f20805d.json", "q151-exact-git-retired-contact-spectra-v1", "retired_held_spectrum"),
         ("archived_prior_phase_summaries_4f20805d.json", "q151-exact-git-prior-measured-phase-summaries-v1", "path_summary.json"),
     )
@@ -65,6 +66,26 @@ def main():
     def verify(item, member):
         name = Path(item["path"])
         matches = name.name == member
+        if member == "retired_working_check":
+            parts = name.parts
+            old_case = (len(parts) >= 5 and parts[:2] == ("results", "runs")
+                        and parts[2].isdigit() and int(parts[2]) <= 47414895521
+                        and parts[3].startswith("extension-1-"))
+            case_output = old_case and parts[4] == "output"
+            historical_output = ("pad_replay_components.json", "native_runtime_attempts.json",
+                                 "cache_driver.json", "single_force_progress.json",
+                                 "accepted_field_replay.json", "sync_newton_progress.json")
+            matches = (
+                (old_case and len(parts) == 5 and name.name == "source_manifest_merge_4f20805d.json")
+                or (case_output and len(parts) == 6 and name.name in historical_output)
+                or (case_output and len(parts) == 8 and parts[5] == "native_runtime"
+                    and parts[6].startswith("mode_") and name.name == "native_runtime_probe.json")
+                or (case_output and len(parts) == 8 and parts[5] == "fields"
+                    and parts[3].startswith("extension-1-contact-") and name.name == "initial.json")
+                or (case_output and len(parts) == 7 and parts[5] == "moving_pad"
+                    and parts[3].startswith("extension-1-contact-") and name.name == "same_field.json")
+                or (case_output and parts[5:] == ("points", "D150_h060-a90-i00",
+                                                  "corrector_resume_cache_use.json")))
         if member == "retired_held_spectrum":
             parts = name.parts
             in_case = (len(parts) >= 6 and parts[:2] == ("results", "runs") and parts[2].isdigit()
@@ -178,7 +199,7 @@ def main():
         restored_indexes += sum(member == "index.json" for _, member in items)
         restored_summaries += sum(member == "ritz_summary.json" for _, member in items)
         restored_history_records += sum(member in ("restoration.json", "receipt.json") for _, member in items)
-        restored_prior_diagnostics += sum(member in ("prior_case_diagnostic", "accepted_phase_search") for _, member in items)
+        restored_prior_diagnostics += sum(member in ("prior_case_diagnostic", "accepted_phase_search", "retired_working_check") for _, member in items)
         restored_phase_summaries += sum(member == "path_summary.json" for _, member in items)
         restored_held_spectra += sum(member == "retired_held_spectrum" for _, member in items)
         restored_contact_details += sum(member == "completed_contact_detail" for _, member in items)
