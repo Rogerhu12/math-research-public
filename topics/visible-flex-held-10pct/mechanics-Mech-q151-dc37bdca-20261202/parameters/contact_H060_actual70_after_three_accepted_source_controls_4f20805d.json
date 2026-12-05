@@ -1,0 +1,66 @@
+{
+  "source_archive": {
+    "run_id": 47544353611,
+    "job_id": 145749536600,
+    "source_commit": "63343a0f242c6dd29360be8352c9ce5834635694",
+    "archive_id": 15953907626,
+    "archive_name": "q151-extension-47544353611-1-contact-H060-fixed-free-actual55-current-contact-and-prior-shell-first-return",
+    "archive_sha256": "ab738919d052720627b7dfea2db5d35d42b45f0ac31de838a9be045b201b7e55",
+    "archive_bytes": 134000590
+  },
+  "producer": {
+    "entry": [
+      "scripts/contact_H060_actual55_first_search_with_its_retained_material_4f20805d.py",
+      "90782036882c941a27c7aa8becdde0320b46da9710a2d0c2fa3b729e5ee3e01d"
+    ],
+    "registration": [
+      "parameters/contact_H060_actual55_first_search_with_its_retained_material_4f20805d.json",
+      "c1808795a10e49f7413122977fb605e375e6f5cce0498f92e032feb8ee0bd52b"
+    ],
+    "job": [
+      "parameters/contact_H060_actual55_first_search_with_its_retained_material_4f20805d_job.json",
+      "ced0ff8912dc57b1f069ac9c9f27ef4460ae01a800ee1117e3344ce875b6cc31"
+    ]
+  },
+  "entry_name": "contact_H060_4131_chronological_return_from_own_full_archive_4f20805d.py",
+  "accepted_count": 14,
+  "physical_model": "e06f47a5ead3c9c23dd7ffb2bee8abc5a63885ae44e4521177cfdc40d8154d1c",
+  "physical_plan_sha256": "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
+  "successor_implementations": {
+    "amplitude_fixed_sample_disk_cache_4f20805d.py": "f68d1d2c7a76ec5911a9a0f537b7586d754cea77183a5e247e2df61b46af20c2",
+    "amplitude_private_mapped_samples_4f20805d.py": "1058c357336a7624dbde3932ab1dbc07bbfa6f883f5831df8f2ade1fdab0358a",
+    "amplitude_stride_preserving_samples_4f20805d.py": "1eb28f898e016cf2a272f23c5921defbfc8fbfe2f2b3153032bc17950c016f38",
+    "contact_H060_first_cycle_from_measured_candidate_4f20805d.py": "5a1ef38dbd0bd772dc538297e157915545c72f5cfacf1128a4946127ec7812af",
+    "contact_H060_measured_chronological_chord_4f20805d.py": "a4e3f197f402a10e1dc5d0282658c397854f2d00f43358cd23fef0392ddc9b19",
+    "contact_H060_phase_chronology_from_true_25_current_4f20805d.py": "05e44c55503f09f7054b4b1b528509524707c5a5d081b24011d592cebc15bc70",
+    "contact_H060_previous_material_search_4f20805d.py": "eb6ea1f8421c433ece6fa342c06c4d8896766dae642c14947e13d5e458e99788",
+    "contact_held_private_tile_transport_4f20805d.py": "79586ccbe6a657de07e3f136fa43eac46849de46e0a744b96ecf3c4e466299ac",
+    "contact_H060_first_return_after_30_current_products_4f20805d.py": "b962abbf6fbe0129c05badd5d9c3d9c24ea0b0462f6bd0c735f6c9f5e3ca0d03",
+    "contact_H060_path_readback_tile_checkpoint_4f20805d.py": "ce4dc52f52d51dc69ee0ff2717aa396822815644ab01eb00c8b3d4d1c54d27fa",
+    "contact_H060_first_cycle_truncated_current_source_4f20805d.py": "79f6f4efd5620e06cdbf3cb8c558955c8502829e121ae919a5d2c1e05a92bf00",
+    "contact_H020_true_source_Krylov_direction_4f20805d.py": "8cc3cb24175e3aa73ae9760866d12a4362fc975e56556409b6a90572de1ec531",
+    "contact_H060_phase_path_current_tangent_4f20805d.py": "b73c14c31884c30a54145a45cc3cc929eb074c8e738d6abc639f438e64c971d7",
+    "contact_multiple_source_tiles_4f20805d.py": "59ebee12c57568607da8feff70e896134d7105198479229c3c705a28ffeadfdd",
+    "contact_H060_4131_chronology_disk_allocation_4f20805d.py": "4398968b4fe76e097ac9fca69dfe361d91b86f988c243d117b80f47738575c0b",
+    "contact_H060_first_return_current_products_disk_4f20805d.py": "446f806e8a9d9e3a8a4cee3bb80b05c53812393ab8112953fceb18f198a79c69",
+    "contact_held_private_tile_descriptor_quota_4f20805d.py": "b7bea5e647c0dbbf5bf6788aa72c6da99447afaf0e2eb2c8dfde122e3ccb43e3",
+    "contact_H060_4131_first_return_with_retained_cross_adjoint_4f20805d.py": "190113d581a6e5cf340b4560d7964b937ad2e9161342708ac0a50e853da01cbd",
+    "contact_639_retained_cartesian_cross_adjoint_4f20805d.py": "6337a1798c205d527392435b56f6b475ce00179ea98ae6c827cd545d0b1c731f",
+    "contact_H060_actual55_first_search_with_its_retained_material_4f20805d.py": "90782036882c941a27c7aa8becdde0320b46da9710a2d0c2fa3b729e5ee3e01d",
+    "contact_H060_4131_source_index_from_its_actual_archive_4f20805d.py": "f0f967a3db418324ac89872cc7213355817376e24c70f340008c66ad679985ee",
+    "contact_H060_4131_chronological_return_from_own_full_archive_4f20805d.py": "b31bbf027985222115732d9ecb9a7b3a89ecd6d73db082723b6232c8c855e7d0",
+    "contact_639_measured_material_search_call_times_4f20805d": "e7ad76c7eaf861ab6eb4c26ef91fa7b7bea15e036660dfa7d68cc0a553c44be5"
+  },
+  "source_publication": "cfd7010559e2b50580ccebcd4db1d229ff4d7125",
+  "source_manifest": {
+    "path": "results/runs/47544353611/extension-1-contact-H060-fixed-free-actual55-current-contact-and-prior-shell-first-return/run.json",
+    "bytes": 43664,
+    "sha256": "cbdb3ce9b812bdaeb3a4f7e19e33716d037d20d79b96ce616c9d64ca4f26ddc3"
+  },
+  "measured_source": {
+    "through_index": 13,
+    "from_index": 14,
+    "accepted_theta_degree": 65,
+    "candidate_x": "6a57548a45a13aa8d5ce53b85f66cdedd4689d138901d0180aaea99d5c6a1322"
+  }
+}
