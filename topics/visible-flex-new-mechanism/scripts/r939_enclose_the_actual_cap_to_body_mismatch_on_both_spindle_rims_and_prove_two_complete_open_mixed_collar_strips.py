@@ -77,7 +77,30 @@ def rim_controls(q,z,e):
     return raw,radius
 
 
-def test_width(delta,entry,B0,S,inner):
+def correction_jets(delta,side,pole,inner,S,rows,coeff):
+    low,high=sorted([side*(pole-inner*S),side*(pole-(inner+delta)*S)])
+    result=[arb(0) for _ in range(6)]
+    for row,cw in zip(rows,coeff):
+        if not cw:continue
+        sc,ws,wu,ls,lu=map(a.frac,[row[0],row[3],row[4],row[6],row[7]])
+        dist=max(F(0),low-sc,sc-high)
+        ec=1-dist**2/ws**2
+        if ec<=0:continue
+        e=a.av(ec);ps=2/a.av(ws);pu=2*e.sqrt()/a.av(wu)
+        pss=2/a.av(ws**2);puu=2/a.av(wu**2)
+        ls=a.av(abs(ls));lu=a.av(abs(lu));L=ls*a.av(ws)+lu*a.av(wu)*e.sqrt()
+        q=L**2/2;qs=L*ls;qu=L*lu
+        w=e**4;ds=4*e**3*ps;du=4*e**3*pu
+        ss=12*e**2*ps**2+4*e**3*pss
+        su=12*e**2*ps*pu;uu=12*e**2*pu**2+4*e**3*puu
+        vals=(w*q,ds*q+w*qs,du*q+w*qu,ss*q+2*ds*qs+w*ls**2,
+              su*q+ds*qu+du*qs+w*ls*lu,uu*q+2*du*qu+w*(lu**2+L*lu))
+        amp=a.av(abs(a.frac(cw)))*sum(a.av(a.frac(x))**2 for x in row[8:11]).sqrt()
+        result=[old+amp*v for old,v in zip(result,vals)]
+    return result
+
+
+def test_width(delta,entry,B0,S,inner,extra):
     w=delta/a.av(F(239999999,1000000000));S0=a.av(S);d=w
     # Quintic transition and its first two one-sided radial derivatives.
     weight=10*d**3
@@ -89,11 +112,11 @@ def test_width(delta,entry,B0,S,inner):
     distance=S0*delta
     d0=m0+distance*ms+distance**2*css/2
     ds=ms+distance*css;du=mu+distance*csu
-    es=ws*d0+weight*ds;eu=weight*du
+    es=ws*d0+weight*ds+extra[1];eu=weight*du+extra[2]
     q=(es**2+(eu/P)**2).sqrt()
-    hss=wss*d0+2*ws*ds+weight*css
-    hsu=(ws*du+weight*csu)/P+eu/P**2
-    huu=(weight*cuu+Pmax*es)/P**2
+    hss=wss*d0+2*ws*ds+weight*css+extra[3]
+    hsu=(ws*du+weight*csu+extra[4])/P+eu/P**2
+    huu=(weight*cuu+extra[5]+Pmax*es)/P**2
     H=(hss+huu+abs(hss-huu))/2+hsu
     if not q<1:return None
     return (B0+H)/(1-q)**2
@@ -119,9 +142,7 @@ def run(cfg,out):
     tables=c.lookup(na,f[0].shape[-3]);ids=np.arange(na);du=arb.pi()/na
     for capid,sg in enumerate((-1,1)):
         rim=sg*(pole-inner*S);other=sg*(pole-(inner+pad)*S);lo,hi=sorted((rim,other))
-        for row,wc in zip(cor,cw):
-            if wc and lo<a.frac(row[0])+a.frac(row[3]) and hi>a.frac(row[0])-a.frac(row[3]):
-                raise ArithmeticError('a physical correction intersects the candidate strip')
+        active=[row for row,wc in zip(cor,cw) if wc and lo<a.frac(row[0])+a.frac(row[3]) and hi>a.frac(row[0])-a.frac(row[3])]
         selected=[i for i,j in enumerate(ix) if s[j]<=hi and s[j+1]>=lo]
         i=next(i for i,j in enumerate(ix) if s[j]<=rim<=s[j+1])
         j=ix[i];v=(rim-s[j])/(s[j+1]-s[j])
@@ -144,7 +165,7 @@ def run(cfg,out):
             k=int(np.ceil(float(q.upper())*1e7))+2
             assert q<arb(k)/10**7
             return str(F(k,10**7))
-        record=dict(side=sg,input_radial_cell=int(j),extended_cap_curvature=ceiling(B0),
+        record=dict(side=sg,input_radial_cell=int(j),overlapping_physical_supports=len(active),extended_cap_curvature=ceiling(B0),
                     second_mismatch_ceilings=[ceiling(d) for d in second])
         maxima=[0.,0.,0.]
         for ep in range(len(t)-1):
@@ -178,7 +199,8 @@ def run(cfg,out):
         assert width>=F(239999999,1000000000)
         good=None
         for amount in range(1,2001):
-            d=F(amount,40000);k=test_width(a.av(d),record,a.av(F(record['extended_cap_curvature'])),S,inner)
+            d=F(amount,40000);extra=correction_jets(d,sg,pole,inner,S,cor,cw)
+            k=test_width(a.av(d),record,a.av(F(record['extended_cap_curvature'])),S,inner,extra)
             if k is None or not k<B:break
             good=[str(d),str(k)]
         record['proved_angular_width']=good
