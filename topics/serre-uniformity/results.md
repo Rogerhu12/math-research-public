@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1915：原最大 MW 格与两个独立 CM 类方向**：[R1915](results/R1915-original-maximal-MW-lattice-and-two-CM-class-directions.md)：原浅三次最大raw MW格，经真实fι前向整嵌入，与完整Tate的循环上同调格矛盾；迫负号指定普通类群非零，或正号至少两个独立剩余方向。后一支原Robert单位分量为真单位整格的p²倍；循环最小格与原覆盖缺口保留。
+
 - **R1914：原单惰分母的相邻域与单位剩余二分**：[R1914](results/R1914-original-denominator-neighbor-fields-and-unit-residue-dichotomy.md)：同一原单惰分母上，纯p邻域单位剩余余维d=1时，原定向N是唯一二阶射线分支；d≥2时由原余循环改p方向给全部分支的真实O/p²射线商。自由辅助q的d=1正密度另证，未将其代作原分母，尚无实际数据的统一排除。
 
 - **R1913：原六 p Robert 单位与两条交叉系数**：[R1913](results/R1913-original-six-p-crossed-Robert-coefficients.md)：同一六 $p$ Robert 单位的指定普通类群角色非零，恰等价于两条固定有理函数系数的交叉同时零。自反射、局部 $p$ 次幂核全部高层及两个系数嵌入均已付清；Euler 形式保完整整窗，尚未排原交叉共同零。

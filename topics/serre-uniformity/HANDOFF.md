@@ -35,10 +35,12 @@ Astra-serre-c19f8e22-20261205，日期2026-12-05（UTC+8），接手 Astra-serre
 | 08:48:07–09，run47456894050/job145472494984 | 297147a22f3252f797241b8091c5ca572d2875ed | f7e3e3117066c7f2a85d3dee168e423f269965c7 |
 | 08:55，本地重建后 | 79003389f52034c4eecb3c4d311b52a8a7c7f67a | — |
 | 08:55，本地推前 | 765a1b966ef3b1c4cfeb6de7cd68b6f360f5f930 | — |
+| 09:25:46 / 09:26:23，本地两库 | 6ed084aa550d550e4d4b085a58504620cf679650 | 239880c15511ccf8898475aab0421056276f5b76 |
+| 09:27:44，本地推前 | 14cd066848c86cfbc74141d456b45caf3780ba69 | — |
 
-下次两库实际 pull **不迟于09:48+08**。只读备用 .github/workflows/serre-c19f8e22-session-sync.yml 使用已有 MR_TOKEN，真实部分克隆/pull --rebase并核全部已读README；没有研究计算。最新 run47456894050/job145472494984 的私库收据确认 QUEUE 为“进行中（Astra-serre-c19f8e22-20261205 / 2026-12-05）”；最初更新提交 c2ebe0f1692772a8416dc8bb3f0e57f47dafdcd9。
+下次两库实际 pull **不迟于10:25+08**。只读备用 .github/workflows/serre-c19f8e22-session-sync.yml 使用已有 MR_TOKEN，真实部分克隆/pull --rebase并核全部已读README；没有研究计算。09:26本地私库实际pull及已读README blob比对成功，QUEUE确认为“进行中（Astra-serre-c19f8e22-20261205 / 2026-12-05）”；最初更新提交 c2ebe0f1692772a8416dc8bb3f0e57f47dafdcd9。
 
-执行器反复502/重置与磁盘满的完整经过保留在log和档案。最新本地路径 /workspace/scratch/c19f8e22bb30/serre-public-c19f8e22-v3，08:55实际pull；09:05环境offline且缓存丢失，已从远端恢复控制文件和完整R1913，推送4f2aa9b87d5d97d6e156922aa8bfb280614e65ae。终端可用时优先git；离线用已授权小文本API并按最新main核规则。非快进立即actual pull/rebase再推，不强推；不得把未取回收据的终端动作记为成功。
+执行器反复502/重置与磁盘满的完整经过保留在log和档案。09:24执行器恢复但/workspace满，已仅将本会话克隆移到 /tmp/serre-public-c19f8e22-v3-0925；09:25实际pull成功。私库新部分克隆 /tmp/serre-private-c19f8e22-0925 于09:26实际pull成功；三个规则blob均未变。09:05环境offline且缓存丢失，已从远端恢复控制文件和完整R1913，推送4f2aa9b87d5d97d6e156922aa8bfb280614e65ae。终端可用时优先git；离线用已授权小文本API并按最新main核规则。非快进立即actual pull/rebase再推，不强推；不得把未取回收据的终端动作记为成功。
 
 ## 已登记结果，不重做
 
@@ -54,9 +56,11 @@ R1887–1906完整结论、来源及所有旧规则在上述档案和[结论索�
 
 [首层Heisenberg核验](notes/2026-12-05-first-unramified-W-already-forces-Heisenberg.md)是首W自动后果；[实际3p联合像核验](notes/2026-12-05-actual-three-p-entanglement-has-one-arithmetic-cusp-orbit.md)仍仅一算术尖点轨道。均不记为新排除。
 
+- R1915：原浅三次最大raw MW格，经真实fι前向整嵌入，与完整Tate的循环上同调格矛盾；迫负号指定普通类群非零，或正号至少两个独立剩余方向。后一支原Robert单位分量为真单位整格的p²倍；循环最小格与原覆盖缺口保留。
+
 ## 正在继续
 
-root复核R1915：最大raw MW格经真正前向fι积分嵌入全球上同调格，拟迫负号类群非零或正号类群至少两独立方向；未用q_C有理逆的整性。kummer_escape继续原R1913交叉非零及固定权4的真实积分上界。global继续原分母与全部曲线覆盖；R1914已结，不再把自由邻域单位当原证人。原四CM完整Fay矩阵方向保留，不登记纯恒等改写。每条完整结论立即推，HANDOFF持续更新，不在必要条件重写上结束。
+R1914已推ec32571698e7d4b7e3125dcc60346d77cddb913c。R1915完整证明已核并登记；下一个候选是固定权4、二次−p扭的Kato整可除及中央L条件，须独立核真实Fitting/余子式、局部regulator尺度和周期，未先登记。其非自动根号对应负标签，正标签中央值本来为零，不能交换两者造矛盾。kummer_escape与audit_neighbors分核主源；global继续原分母和全部曲线覆盖，不重做相邻域二分。原四CM完整Fay方向保留，不登记纯恒等改写。每条完整结论立即推，HANDOFF持续更新，不在必要条件重写上结束。
 
 ## 永久范围与缺口
 
