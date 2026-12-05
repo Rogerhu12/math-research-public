@@ -1,0 +1,2 @@
+# 新增结论
+- R1 [Full signed multiplier evaluation lattice and conductor](results/R1-full-signed-evaluation-lattice-and-conductor.md)，f71cbb48f6d47da785dbea328e6d91b549305cf0。相对Smith恰两份D_I，绝对指数及独立乘数conductor均精确，保实际active indices。已证明中间结论，非通常Sha无限素支撑。
