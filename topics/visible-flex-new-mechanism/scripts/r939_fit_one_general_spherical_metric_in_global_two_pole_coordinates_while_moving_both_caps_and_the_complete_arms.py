@@ -39,7 +39,7 @@ class Grid:
 
 
 def logs(H,pos,cylinder):
-    radii=b.shape(cylinder.inverse(pos[...,0]))[1]
+    physical_s=cylinder.inverse(pos[...,0]);radii=b.shape(physical_s.ravel())[1].reshape(physical_s.shape)
     mu,V=np.linalg.eigh(H)
     if np.min(mu)<=0 or np.min(radii)<=0:raise ValueError('A reference or physical metric lost positivity')
     return np.log(mu/radii[...,None]**2),V
@@ -165,6 +165,8 @@ def run(cfg,out):
     quad=g.Quadrature(cyl,spaces,p,*cfg['quadrature'])
     work=Grid(cyl,p,*cfg['work']);guard=Grid(cyl,p,*cfg['guard'])
     charts,err=solve_charts(y,base,ts,quad,p)
+    np.savez_compressed(out/'initial_coordinate_solutions.npz',chart=np.stack([c.coeff for c in charts]),times=ts,
+                        residual=np.array(err),source_chart_basis=cfg['chart_basis'],cut=cyl.end)
     coef=np.zeros(scalar.size)
     first,pairs=evaluation(y,base,work,ts,charts,scalar,coef,True)
     coef,fit=fit_scalar(pairs,coef)
@@ -202,6 +204,21 @@ def run(cfg,out):
         save();print('GLOBAL_SPHERE_FULL',n,m,worst(report),min(v['min_chart_jacobian'] for v in report),flush=True)
     z,fac,_=physical.parameters(y,base)
     # Record naked world invariants with the same final shape. Its separate angular arclength label is immaterial here.
+    I_core=[];J_core=[];M_core=[];PA_core=[]
+    QX,QA=np.broadcast_arrays(quad.x[:,None],quad.a)
+    for t,ch in zip(ts,charts):
+        raw=world.change(z,t,quad.s,quad.a,p,fac)
+        C=np.stack([raw[-1][:,None,None]*raw[0][1],raw[0][2]],axis=-1)
+        I=C.swapaxes(-1,-2)@C
+        normalized=(np.sqrt(np.linalg.det(I))[...,None,None]*np.linalg.inv(I)).reshape(-1,2,2)
+        PA,J=ch.get(QX,QA);I_core.append(I);J_core.append(J);PA_core.append(PA)
+        D=quad.dx;E=quad.du;wq=quad.weights[:,None]
+        F=normalized[:,0,0,None]*D+normalized[:,0,1,None]*E
+        G=normalized[:,1,0,None]*D+normalized[:,1,1,None]*E
+        M_core.append(D.T@(wq*F)+E.T@(wq*G)+quad.edge_energy)
+    np.savez_compressed(out/'final_galerkin_operators.npz',times=ts,x=quad.x,u=quad.a,s=quad.s,weights=quad.weights,
+                        physical_metric=np.stack(I_core),coordinates=np.stack(PA_core),coordinate_jacobian=np.stack(J_core),
+                        complete_matrix=np.stack(M_core),basis_x=quad.dx,basis_u=quad.du,edge_energy=quad.edge_energy)
     check=physical.Mesh(91,61,.33,79,p)
     diagnostic=physical.verify(y,base,check,ts,.02,7.36)
     geometry.append({k:v for k,v in diagnostic.items() if k in ('curvature','ordered_balls','D0_sample','D_ball_test','pole_chords','areas','signed_volumes','area_span','factors')})
