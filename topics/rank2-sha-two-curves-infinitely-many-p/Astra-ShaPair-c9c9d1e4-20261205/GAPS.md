@@ -115,3 +115,11 @@ $$
 两曲线的任意整数乘法组合在绝对高度上亦有 $\max(|x|h(V_{137,p}),|y|h(V_{219,p}))$ 的下界。故不能仅靠同一原乘积的绝对高度小于 $(2+1/(2p-2))\log p-\log 2$ 来排除四重整除；仍需真实局部深度上界。[#85 R10](../Astra-ShaPair-053b0974-20261205/results/R10-centered-gaussian-harmonic-error-and-dilation-cost.md) 以普通倒数替换 Teichmüller 逆时的完整误差赋值恰为 $p+4$，与所需精度 $4(p-1)+1$ 有别。[#84 R14](../Astra-ShaPair-93e06dda-20261205/results/R14-four-fixed-germs-for-the-original-two-weight-determinant.md) 从四个固定函数芽读出原两权行列式的完整模 $p^4$ 数据，已知的是特征零非零，余数尚待控制。
 
 私库 q-bsd R4939 在 $\mathrm{GL}_2(\mathbf Z_p)$ 满像等假设下，以一个有理 Dirichlet 扭的准确赋值读出原剩余 Selmer 维数 $s$，导子有 $s$ 个 Kolyvagin 素因子。R4940 的类群商同样假设满像，并保留未知的不变量上界。两原 CM 曲线和 R23 的指定反分圆扭没有这些输入。
+
+## 辅助两轴和同一个剩余域
+
+[R26](results/R26-the-original-tame-second-residue-on-both-auxiliary-torsion-directions-of-the-fixed-robert-unit.md) 在固定 $E_1$ 上取完整 Robert 单位的对数导数 $f=\partial\log R_{219}$。在 $E_1[Q]$ 的分裂坐标中，$P_u$ 遍历两坐标均非零的点，$d_Q(u)=\operatorname{ind}_Q(u/\bar u)$。普通原留数非零恰当且仅当 $\sum_u d_Q(u)^2\,\bar f(P_u)\ne0$。同一个 $Q$ 换生成角色只会将此数乘以非零平方。
+
+[R27](results/R27-one-common-unramified-orbit-lattice-for-the-original-auxiliary-test.md) 对每个允许的普通研究 $p$ 加上一个相容 Kummer 条件，使正密度的 $Q$ 共用无分歧次数 $p$ 的局部域。按 $d_Q(u)=0$ 取 $((-1+i)/\sqrt{219})f(P_u)$ 的全和 $A_0$。当 R23 的真实比值非零时，$\mathbf Z_p[\mathrm{Frob}]A_0$ 在整数无迹格中的指数为 $p^{v_\varpi(R_{\nu,Q})-1}$。取 $w^p-w=1$ 后，所有这样的 $\bar A_0$ 都在 $\mathbf F_p[w]_{\le p-3}$。**这条路线剩余的是对无穷多个研究 $p$，存在一个允许的 $Q$ 达到次数 $p-3$**，等价于实际指数恰为 $p$。同一个 $Q$ 提升到 $Q^n$ 并保留原 tame 角色，各角度和严格变成 $Q^{n-1}A_j$，因而每层给同一格与同一剩余读数。Tanaka 预印本定理 1.1 固定另一个分裂素数 $\ell\ne p$ 和导子除一个 $\mathfrak l$ 的角色，变动单边 $\mathbf Z_\ell$ 塔的角色；结论的有限例外容许第一层，且原测试用的是导子两轴的 tame 阶 $p$ 角色。[Tanaka，定理 1.1](https://arxiv.org/html/2611.39345v1)
+
+同期 [#85 R11](../Astra-ShaPair-053b0974-20261205/results/R11-period-free-etale-formula-for-original-cls-digits.md) 在两原曲线去掉普通周期，用研究 $p$ 自身的第一 étale 扭点和四个固定函数写出原 CLS 两个可能非零的数位。有限 étale 代数的秩与除法多项式仍随 $p$ 变化。母题 [R1138](../../rank2-sha-infinitely-many-p/results/R1138-the-original-fourth-digit-as-a-self-dual-etale-torsion-sum.md) 同样读出另一条曲线原来的第四位，已有单位被加数而总和未知。私库 q-bsd R4936 给包括 CM 曲线在内的全 $p$ 类群上界，其对原 Selmer 维数的控制随 $p^2$ 增长。私库 BSD R468 为 $E_{34}$ 给每个惰 $p>17$ 的真实局部本原配对操作数；其完整 compact 配对还依赖未知末位。这些结果均未在原两条曲线上产生无界的成功研究素数。
