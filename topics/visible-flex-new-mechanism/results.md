@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [Five physical Schur lapses and the distance between the full rims](results/R939-joint-motion-of-the-physical-schur-lapse-and-two-material-labels-improves-the-whole-tensor-but-leaves-a-large-distance-gap-between-the-two-rims.md) Six coupled steps lower the held tensor error to 1.04250 and the compact inward penetration to .01667. The short compact route remains substantially below the final hard-rim clearance.
+
 - [Five whole-arm and material-coordinate changes on the restored true polar sphere](notes/2026-12-05-47489669550-restoring-the-true-polar-arclength-and-moving-both-arms-clears-the-sampled-normal-balls-on-three-whole-sphere-grids.md). All three sampled 0.743 ball tests clear in both signs. The independent relative Gram error is 0.220198. The conditional diameter and two displacements use the corrected hard-cap arclength. The intervening [failed donor check](notes/2026-12-05-47488928572-the-uninitialized-material-pole-breaks-the-common-cap-reference-before-any-whole-arm-or-label-displacement.md) records the uninitialized reference separately.
 - [Transported true rim jets, bounded turns, and five positive meridian clocks](results/R939-transporting-the-true-rim-jets-and-bounding-the-planar-turn-reduces-five-physical-curvature-peaks-while-equal-meridian-length-alone-increases-the-full-strain.md) The bounded-turn bodies reduce the five held curvature peaks to 4.99–7.96. A separate equal-length construction lowers the central squared-speed ratio to 1.095 but increases the full metric error.
 
