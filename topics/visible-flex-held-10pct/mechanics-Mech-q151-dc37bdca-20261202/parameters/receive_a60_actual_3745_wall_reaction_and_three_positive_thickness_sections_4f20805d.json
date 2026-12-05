@@ -1,0 +1,25 @@
+{
+  "case_path": "results/runs/47473411933/extension-1-fold-a60-own-3745-wall-derivative-and-relaxed-force-flanks",
+  "source_commit": "52553fd7bbf4b7357bdf04de90d0fc969d2a1b3b",
+  "producer": "47473411933/1/fold-a60-own-3745-wall-derivative-and-relaxed-force-flanks/15919805973/e59094cbe01912a30b994fe6cab0eec11f2c27838e4a08ce650ece75ae1827ce",
+  "artifact_bytes": 1687744943,
+  "manifest": {
+    "bytes": 580934,
+    "git_blob_sha1": "bbd96c11e29b5682d6454ecaceb89d676dd8c866"
+  },
+  "physical_request": [
+    "parameters/fold_a60_physical_wall_sections_from_3745_actual_field_4f20805d.json",
+    "95a3998ca7f6dbdfc6a95e419fdfc5e8f797acce965a5d883003c0cfc555fad2"
+  ],
+  "outputs": {
+    "identity.json": "a679fad2b4e61a3548fdae6d4c638c05891182ee6fd7beca9a91bdcfaed961e2",
+    "registered_chord_field.json": "f492b32a10b6151c0ee4804929d171329d26279b032c96222557e92a5033dd71",
+    "wall_and_sections.json": "d26779fef12201833198455a89f3c220336202afe7aa455399d3c7b67d598199",
+    "points/same_amplitude/G3/progress.json": "ba096dd6d8aa064ad656b46c8b2a43f1b30f06c15b603c159466151f83df15e3",
+    "points/same_amplitude/G5/progress.json": "ca9a8540e77c18d51b4a3458b506857484bb9e77cae816cdfe5f23b0a6ff36ed",
+    "points/force_flank/G3/progress.json": "d5c1115100f21b1615430075f04d494db261bd948611977188e7123178227e90",
+    "points/force_flank/G5/progress.json": "a30ef8920fe08e52b190e49220dc98931a645909139fe0d9448fed43edc5e15c",
+    "points/adaptive_flank/G3/progress.json": "8d4d333b036133bbbfe26d8d0c6d798d938e7d9c710cfae45b041067ec3ae6c8",
+    "points/adaptive_flank/G5/progress.json": "4928085cf11fd414e20ff1d970e515c47691d424c6f1d2de44766b68d88ab6b3"
+  }
+}
