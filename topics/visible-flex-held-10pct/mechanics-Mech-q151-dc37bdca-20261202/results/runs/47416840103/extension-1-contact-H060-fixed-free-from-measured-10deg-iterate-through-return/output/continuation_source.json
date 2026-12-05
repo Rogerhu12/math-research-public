@@ -1,0 +1,19 @@
+{
+  "implementation": "5a1ef38dbd0bd772dc538297e157915545c72f5cfacf1128a4946127ec7812af",
+  "method": {
+    "contact_H060_first_cycle_from_measured_candidate_4f20805d.py": "5a1ef38dbd0bd772dc538297e157915545c72f5cfacf1128a4946127ec7812af",
+    "contact_H060_measured_chronological_chord_4f20805d.py": "a4e3f197f402a10e1dc5d0282658c397854f2d00f43358cd23fef0392ddc9b19"
+  },
+  "original_plan": "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
+  "parent": "61982cfaf5f2c9df9ae80a7910e3a48d291daa1051a6e5bf28419d07fc6113d5",
+  "parent_pointer": "a03f941013c37685d719e2cf822d14fcfd49f603a6e27d207096fb7be5ab3d6c",
+  "retained_candidates": [
+    "0/source_predecessor",
+    "1/source_predecessor",
+    "2/source_predecessor"
+  ],
+  "retained_nodes": [
+    0,
+    1
+  ]
+}
