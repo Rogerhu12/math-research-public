@@ -220,7 +220,9 @@ def compact_publication(task, root, source, receipts):
     paths = [path for path, item in current.items() if path != target and PATTERN.fullmatch(path)
              and item["mode"] == "100644" and item["bytes"] >= MIN_BODY_BYTES]
     linked = {(task/path).resolve() for path, item in current.items() if item["mode"] == "120000"}
-    paths = [path for path in paths if task/path not in linked]
+    from archive_prior_phase_summaries_4f20805d import published_markdown_targets
+    protected = published_markdown_targets(task, current, paths, basename="run.json")
+    paths = [path for path in paths if task/path not in linked and path not in protected]
     paths.sort(key=lambda path: (-current[path]["bytes"], path))
     removed, remove = 0, []
     for path in paths:

@@ -69,14 +69,14 @@ def original_manifest(root, relative, parent, name, records):
         raise ValueError("Different recovered source manifest")
     return json.loads(data)
 
-def published_markdown_targets(task, current, candidates):
+def published_markdown_targets(task, current, candidates, basename="path_summary.json"):
     protected = set()
     names = set(candidates)
     for path, item in current.items():
         if item["mode"] != "100644" or not path.lower().endswith(".md"):
             continue
         text = (task/path).read_text(encoding="utf-8")
-        if "path_summary.json" not in text:
+        if basename not in text:
             continue
         for name in names - protected:
             if name in text:
@@ -85,7 +85,7 @@ def published_markdown_targets(task, current, candidates):
             # Also catch relative shorthand in a README inside a particular run.
             for href in text.split("](")[1:]:
                 local = href.split(")", 1)[0].split("#", 1)[0].strip(" <>")
-                if (local.endswith("path_summary.json") and "://" not in local and
+                if (Path(local).name == basename and "://" not in local and
                         ((task/path).parent/local).resolve() == task/name):
                     protected.add(name)
                     break
