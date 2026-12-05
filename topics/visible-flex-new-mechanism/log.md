@@ -216,3 +216,11 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 - 2026-12-05 14:27 UTC — [47530381381](notes/2026-12-05-47530381381-a-new-separating-velocity-changes-the-early-spindle-motion-while-the-actual-initial-shape-remains-fixed.md). One early physical velocity step passed. No anchor displacement passed. Four reconstructed movies retain the same genuine initial metric and late strain/ball defects.
 - 2026-12-05 14:47 UTC — [47531319779](notes/2026-12-05-47531319779-three-finite-spindle-changes-lower-the-four-layout-errors-against-the-moving-induced-initial-metric.md). Three accepted physical steps changed the true initial metric and lowered all four complete finite-grid errors. Both rolling-ball and strain thresholds still fail.
 - [Closed-generator translation annuli](results/R939-a-regular-translation-annulus-with-one-closed-generator-has-only-the-generalized-cylinder-flex-and-a-quantitative-planar-stability-bound.md) and [horizontal level components of a closed embedded surface](results/R939-a-continuous-isometric-motion-of-a-closed-embedded-surface-must-change-its-material-horizontal-levels.md). Both results specify the registration hypotheses; the second covers nonconvex sections and arbitrary genus.
+
+
+## 2026-12-05 14:52 UTC — Astra-new-mechanism-4fe8b2c7-20261202
+- Native113公14:37:54/私14:37:53实际pull，规则四pin同，pushbea27b41；下一15:05，正式0b2f6dd1/cb27720d。
+- 根§2必要新.workflow72fcbe94唯一触发89fcf6bd→47532174152/J145711590483，31成员/76源码已核，完整谱/两端压力科学live，原数组只工件。
+- 单初体精确reheight、十件恢复、LP同矩阵数值fallback、真Armijo与无变化停帧已落代码730e302d/ea1e1eed；不重复旧PDE/路径/镜根。
+- 根全文核过c95f424e任亏格非凸材料水平叶连续等距刚性；一般2D径向依u可改变叶，不作全机制排除。
+- exact475325末面积比1.083775878、9模比1.108124776均待有向积分才可严格转ε界；纯标仅保局部载荷，后续换真实物形。cap91.81396%属旧支持，新reseal初g严格单列。全题继续。
