@@ -1,13 +1,39 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 167: continue the measured H020 fixed/free outgoing-90 field with true G5 Hessian-vector searches and the existing full-tangent fallback; resume fifteen actual H150 half-amplitude fields with scalar energy screening of clearly rejected trials. Publish complete-cycle peak and spatial comparisons, the H060 return to natural A, measured held-field refinements and the actual alpha-60 common-material section.",
+  "purpose": "Extension 168: follow the H080 fixed/free shell from natural A; close measured H040/H080 angular-source gaps and the H060 fixed/synchronous penalty axis; measure only the missing intermediate material directions at the H060 first 5-degree free-shell state.",
   "jobs": [
     {
+      "name": "contact-H080-fixed-free-natural-A-phase633-kp256-out360-return0",
+      "script": "contact_H080_fixed_free_natural_A_phase633_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H020_fixed90_actual1245_current_tangent_4f20805d.json",
+        "{task}/parameters/contact_H080_fixed_free_natural_A_phase633_4f20805d.json",
         "--registration-sha256",
-        "0fccec19d038c4ffb6ab967c01a83619e2a1dbc45b84c688d8e5d7e54759b75c",
+        "8414f8dc490ee3c7989962b4d8ec180ab3e7d2dbe2efc78cc4ac45bf9529085f",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "contact-H040-soft-free270-2435-pressure-1024-to-2048-source",
+      "script": "contact_H040_pressure_2435_source2048_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_pressure_2435_source2048_4f20805d.json",
+        "--plan-sha256",
+        "2e993dafaecedbd34ad897a8f3bef507589f1945a02b250a1360bf8b4dc95c5c",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -19,38 +45,34 @@
         "--tile-rings",
         "4",
         "--kernel-cache-mib",
+        "14000"
+      ]
+    },
+    {
+      "name": "contact-H060-fixed-sync-out300-632-fine-pads-penalty128-to256",
+      "script": "contact_H060_fixedsync300_phase632_penalty256_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H060_fixedsync300_phase632_penalty256_4f20805d.json",
+        "--registration-sha256",
+        "e2cfecc1e7e6326430b8aa29b46b2bb93d254c961a634c84207419bafcd1297c",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--kernel-cache-mib",
         "14000",
-        "--resume",
-        "{task}/parameters/contact_H020_fixed90_true_source_Krylov_resume_4f20805d.json",
-        "--resume-sha256",
-        "83e3992202b382db7f5bf2d87964e00a32be724b5ad52d26f787071a1bc87599"
-      ],
-      "name": "contact-H020-fixed-free90-actual1245-true-G5-Krylov-after-current-budget",
-      "script": "contact_H020_fixed90_true_source_Krylov_resume_4f20805d.py"
-    },
-    {
-      "name": "H150-h010-five-actual-half-fields-mapped-source-trial-energy-resume",
-      "script": "amplitude_half_fields_mapped_source_trial_resume_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/H150_h010_five_half_fields_mapped_source_trial_energy_4f20805d.json",
-        "--plan-sha",
-        "e710cda3b2f7d1ef2071d48707ea294e0a940a092f81991db886692fe47ae4c9",
+        "--tile-rings",
+        "4",
         "--minutes",
-        "267",
-        "--resume",
-        "47428008708/1/H150-h010-five-actual-half-fields-physical-source-metric-replay/15907768770/1ed8470a51d3687b7612e5b84d731f6c4f0fdaf3ec812bd5d84f2f4885dbe9c2"
+        "270"
       ]
     },
     {
-      "name": "H150-h020-five-actual-half-fields-mapped-source-trial-energy-resume",
-      "script": "amplitude_half_fields_mapped_source_trial_resume_4f20805d.py",
+      "name": "H060-actual-first5-canonical-F5-to-F2p5-material-virtual-work",
+      "script": "amplitude_H060_first5_material_angle_refinement_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -59,33 +81,33 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/H150_h020_five_half_fields_mapped_source_trial_energy_4f20805d.json",
+        "parameters/H060_first5_intermediate_material_angles_4f20805d.json",
         "--plan-sha",
-        "f62450dd36a4f9a9668598efc889450b6aad98d759d864744e20144f50155479",
+        "b94e1e83be185ef84791ac1ca92cada742aa4cd001063a6632c24e67dca05b46",
         "--minutes",
-        "267",
-        "--resume",
-        "47428008708/1/H150-h020-five-actual-half-fields-physical-source-metric-replay/15908582460/d80e661e5708649b460a338eb436d37506804524c939973d6f26047c184a1c80"
+        "270"
       ]
     },
     {
-      "name": "H150-h040-five-actual-half-fields-mapped-source-trial-energy-resume",
-      "script": "amplitude_half_fields_mapped_source_trial_resume_4f20805d.py",
+      "name": "contact-H080-sync-return310-measured3584-first-1024-source",
+      "script": "contact_H080_sync3584_pressure_angular1024_4f20805d.py",
       "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_sync3584_pressure_angular1024_4f20805d.json",
+        "--plan-sha256",
+        "dbdf5e2140eecd92dc147cc5f0bdcff71de582e34de91a7d7db77029aeef3690",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/H150_h040_five_half_fields_mapped_source_trial_energy_4f20805d.json",
-        "--plan-sha",
-        "4a9515d8b72e558d8f2188e52b41f77cc54f234fde716ca2cee7ab4b24034b14",
         "--minutes",
-        "267",
-        "--resume",
-        "47428008708/1/H150-h040-five-actual-half-fields-physical-source-metric-replay/15907503064/8d011318508e9ba2e53ef1b32dfcff24709282dd4db396b520e8f903cd4d05bd"
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "14000"
       ]
     }
   ]

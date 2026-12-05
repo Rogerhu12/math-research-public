@@ -1,0 +1,79 @@
+{
+  "shell_and_fixture": "parameters/contact_H080_fixed_free_out50_same_phase_633_finer_fingertips_4f20805d.json",
+  "shell_and_fixture_sha256": "dbeac809afa2e39c13344ff6657077c9dcb9020802a8ecbb33ce11e299945b8f",
+  "pad_profile": "parameters/contact_H080_free50_phase633_penalty256_4f20805d.json",
+  "pad_profile_sha256": "d8e147aa37ba08f28542337840961e1725a499e2bc59b545886a7ae94130103f",
+  "reference_field": {
+    "run": "47459571142",
+    "case": "contact-H080-fixed-free-out50-633-fine-pads-penalty128-to256",
+    "source_sha": "0a35bc43cb934080317ed776b5997fdb3da045bb",
+    "job": {
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H080_free50_phase633_penalty256_4f20805d.json",
+        "--registration-sha256",
+        "d8e147aa37ba08f28542337840961e1725a499e2bc59b545886a7ae94130103f",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ],
+      "name": "contact-H080-fixed-free-out50-633-fine-pads-penalty128-to256",
+      "script": "contact_H080_free50_phase633_penalty256_4f20805d.py"
+    },
+    "producer": "b5a36668fa098ced089b562be277b9a7003eb5ef9591b838d10e3986db3eba30",
+    "artifact_id": 15909724083,
+    "zip_bytes": 66454,
+    "zip_sha256": "783e71e448153abda498b02eb5ae8009290fed998c8a50d116c6bc24236ccd13",
+    "receipt_path": "results/runs/47459571142/extension-1-contact-H080-fixed-free-out50-633-fine-pads-penalty128-to256/run.json",
+    "receipt_sha256": "61efa9d4fc4761e947b3a7b133e170d46d2edef547a74740f1f1a170c90acde3",
+    "members": {
+      "field/progress.json": "cad4645516a8bd8c3cefd0b814a7c6bb9f523768d81f0074c64dfcc6dd5faa98",
+      "field/reference_arrays/contact_gradient.npz": "aafa70530079b7f5a1efc6d5e6a94340f4765b56168f8823e8db9babd1201697",
+      "field/reference_arrays/contact_travel_gradient.npz": "e3c57704f63042b9215b9c5c4ebc87e5da304aa1da2bb888e63233c5b66565bf",
+      "field/reference_arrays/fixed_gap_travel.npz": "265fda8cbd5367c1a5c00c73cb307ec68cd7b67a92c51757ada4825b6108db3a",
+      "field/reference_arrays/projected_total.npz": "e334eb693186ab88776291d0084de80a488b4e54789e068866c46c4b1b181993",
+      "field/reference_arrays/shell_gradient.npz": "a073bef86b01c40ad26c47f168be38b0f18950b7d7f5c019e8cc9fb3ce5ff1f0",
+      "field/spectrum.json": "29483f3b66d87aeafa58f42e05d7274d3d0b262bcbb75d00efca12402f01efbf",
+      "field/states/95ec4c959f48313dd210696a9602195371e02686a093553027943ae2c664b19c.npz": "95ec4c959f48313dd210696a9602195371e02686a093553027943ae2c664b19c",
+      "field/terminal.json": "3433f7d7a64a6971b6e4ee0dab1b08bb5faa382a87cb73c5f3b28af1bccccade",
+      "penalty_summary.json": "401e66de4106a46f10ec2109478beaeb6d18deb6c7416c5f45074744617c9658"
+    }
+  },
+  "native_states_sha256": "d956121528c93d35a44068bafd5f7713df2af3af9d85041e889625efc1f34538",
+  "initial_shell_coordinates": "the zero canonical natural field",
+  "initial_fixed_gap_travels_mm": [
+    0,
+    0
+  ],
+  "event_indices": {
+    "10": [
+      "independent outgoing 50 degree force reference"
+    ],
+    "72": [
+      "loading direction reverses"
+    ],
+    "144": [
+      "actual returned zero before release"
+    ]
+  },
+  "implementations": {
+    "contact_H060_softfree_270_exact_original_pad_runtime_4f20805d.py": "28dc9922c074390cc8058a9cabb3735f0bacf7383d1d08bb6ddb478da4ba14b6",
+    "contact_source_path_history_4f20805d.py": "ced3ee64d259a9a1eadcf5b6208ec17e0150711801d8242c7ed8c59292b82df1",
+    "contact_held_source_event_continuation_4f20805d.py": "f27992ce87a62ccca5d6ce10d877414f0ec427cd8ce5279f183954881a0a3b2a",
+    "contact_source_face_axes_4f20805d.py": "e1256ea2a12e5b0ee163685b134ba0cdbf7031475a995c6727b1c1552e4a5806",
+    "contact_stable_chronological_source_select_4f20805d.py": "c1993a5244a8e7aab68803d7b37e53fab2f5f5c98b3adc9f3e737f04ce68efd1",
+    "contact_source_fixed_tile_cache_4f20805d.py": "e999347445af026206499d663fe9b42f78f64e1ad6b5d12eed2f52ecd5a2aa8b",
+    "contact_held_private_tile_transport_4f20805d.py": "79586ccbe6a657de07e3f136fa43eac46849de46e0a744b96ecf3c4e466299ac",
+    "contact_H080_fixed_free_natural_A_phase633_4f20805d.py": "ccfe393a0caae38645e77e3642090912979dae4da7fc4506a062933a8068021a"
+  },
+  "scope": "One complete 5-degree chronological traverse from the natural shell on the 633-direction direct-phase space and the 256 penalty. The independent 50-degree field is a replay check. The source equilibria, finer displacement spaces and angle-step comparison retain separate identities."
+}

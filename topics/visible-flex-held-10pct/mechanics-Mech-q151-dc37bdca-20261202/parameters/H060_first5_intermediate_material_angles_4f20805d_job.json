@@ -1,0 +1,18 @@
+{
+  "name": "H060-actual-first5-canonical-F5-to-F2p5-material-virtual-work",
+  "script": "amplitude_H060_first5_material_angle_refinement_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H060_first5_intermediate_material_angles_4f20805d.json",
+    "--plan-sha",
+    "b94e1e83be185ef84791ac1ca92cada742aa4cd001063a6632c24e67dca05b46",
+    "--minutes",
+    "270"
+  ]
+}
