@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "exception": "ValueError",
+  "reason": "Different wall, source, controls or frame"
+}
