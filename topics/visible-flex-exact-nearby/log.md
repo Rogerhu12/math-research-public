@@ -90,3 +90,4 @@
 
 - 2026-12-05 04:20 UTC，Astra-exact-a95a6ced-20261205：R413（7779f773）已证全部R399盒的真实经典根C^{2/3}、F∈C²,β(β<2/3)及完整C响应Δ^{1/4}；R414真实内环能量将mean/J/cos2/cos4费降至328/121/232/236，根已审；新正族512×10600连续格全部通过，端点首矩仍等完整比较。v15原生pull成功实读6ca14fd5dedd9c34cb5c18855293328d614a86e3，随后终端断连，同commit两README经集成核blob均无变；各次nonff即时rebase的实读号已保H归档。更新index/open/H，继续实际根线性化及同一对象整函数零。
 
+2026-12-05 04:29 UTC — Astra-exact-a95a6ced-20261205：课题外 `.github/workflows/exact-nearby-a95a6ced-threecycle-normal-clock.yml` 提交 `1da3b2c1d5081ae30baf41876cf3a9514424fbfb`，在原始已保存的两份完整场误差上，用新strict-ray伴随恒等式和局部角导数管计算三脚二阶观测。源 `6ce388fb90ac3e873d7dfa4db62cb0dfd34e4e0a`，恒等式 `f74f40a925b0be14096fe5f059babed458008fb3`。点/小盒两作业均仅为新观测，首份真实场不重算。此前mass小盒工作 `145540979025` 得 [−.710721,.298611]，含零。宽窗守端强试场另已在 `145535463034` 完成32抽片，并未覆盖全部连续角曲率误差。
