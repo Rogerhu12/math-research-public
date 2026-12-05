@@ -100,3 +100,57 @@ Indeed before the old signed summation the right partial fraction is
 The poles at \(Q=U,U+T_0\) have the indicated coefficients by the tangent \(\beta_\sigma\) and \([\beta_\sigma]T_0=T_0\). The double and simple terms at \(Q=-V,T_0-V\) are as in (13) with the indicated chain-rule factor. The constant difference vanishes by the same anti-invariance. The old normalization \(2\sum_Q\gamma_Q q(Q+P)=f_d(P)\) gives (14). The auxiliary kernel points have orders prime to the old conductor, so these fixed \(f_d(-U)\) are regular. On the old-split branch take \(\beta_\sigma=1\), where \(f_d(O)=0\) and \(2H_{d,1}=-D(q f_d)\). This branch exists independently of any auxiliary sieve. Formula (14) is also available on the other branches.
 
 These identities compute the character projection as an analytic function in the remaining slots, including its value from (10) at their common origin. Condition (11) controls this last value. A uniform lower bound on its failure for either curve does not follow from (12). In particular, (11) does not assert a coefficientwise depth bound for this three-variable function or for its shifted primitives.
+
+## Both genuine polar slots and the second negative moment
+
+Keep the fourth-slot choice above, assigning the remaining \(\mathfrak T\) in the first summand of R22 (4) to slot three, \({\bf w}\) in \({\bf M}\) to slot two and \({\bf e}\) to slot three. The three remaining slots of \({\bf C}\) can be ordered arbitrarily since its slot-four contribution is analytic. On the full four-variable germ, sum the residues in slots three and four over all first connected points with weight \(\chi=\omega^{-1}\) in both slots. Denote the result, a function of \(t_1,t_2\), by \({\cal S}^{(2)}_{d,p}\). With \(F_2\) as above,
+\[
+ {\cal S}^{(2)}_{d,p}
+   =-\frac{a_1a_2}4 J(\chi,\chi)
+      \sum_{c\ne0}\omega(c)^{-2}F_2(T_c),\qquad
+ J(\chi,\chi)=\sum_{x\ne0,1}\chi(x)\chi(1-x).                         \tag{15}
+\]
+Indeed every \(t_3\) factor in (12) is regular at this shell except \(\mathfrak T B_1\), since \(a_3=Z'(t_3)\) and \(b_3=1/(1-t_3)\) are analytic there. Its weighted residues are \(-\sum_b\chi(b)B_2(T_b)\) by the primitive identity already proved. Now \(T_a+T_b=T_{a+b}\) and \(F_2(O)=0\). At \(a+b=c\ne0\), make the substitution \(a=cx\) to obtain exactly \(J(\chi,\chi)\chi^2(c)\). The same calculation works for exponents \(j_1,j_2\equiv-1\bmod4\) replacing the two inverse characters, with Jacobi factor \(J(\omega^{j_1},\omega^{j_2})\) and character \(\omega^{j_1+j_2}\) in the last sum. For a fixed product character these give related readings of the same Fourier component.
+
+For the exact scalar interpretation, take the original unit measure restriction \(\mathbf1_\times\mu_d\), the formal isomorphism \(\iota\), the period \(\Omega_1\), and \(M(s)\) of [R8](R8-original-single-first-division-unit.md). For \(k=1,2\) put \(g_k=\sum_{b\ne0}\omega(b)^k\zeta_p^{-b}\). The R8 argument with \(k\) primitives gives
+\[
+ M(-k)=\frac{g_k}{p\Omega_1^k}
+         \sum_{a\ne0}\omega(a)^{-k}F_k(T_a).                          \tag{16}
+\]
+In detail, in the coordinate \(X\) of \(\widehat{\mathbf G}_m\) write \(\mathcal D=(1+X)d/dX\) and project by \(p^{-1}\sum_t\zeta_p^{-bt}\) times translation by \(\zeta_p^t\). On \(b\ne0\), the two analytic functions formed from this projection of \(F_k\) and \(\Omega_1^k\) times the Amice transform of \(\mathbf1_{b+p\mathbf Z_p}x^{-k}\mu_d\) have the same \(\mathcal D^k\). Their difference is a polynomial in \(\log(1+X)\) of degree \(<k\), by formal integration at zero and analytic continuation on this disk. That polynomial is invariant under torsion translation, whereas the two functions transform by the nontrivial character \(\zeta_p^b\), so the difference vanishes. Evaluate at zero and sum with weights \(\omega(b)^k\) to obtain (16).
+
+For completeness \(v_p(g_k)=1-k/(p-1)\) for \(k=1,2\). Expand each \(\zeta_p^{-b}=(1+\varpi)^{[-b]_p}\). Through order \(p-2-k\) the sums of the relevant polynomial times \(b^k\) vanish modulo \(p\), while in degree \(p-1-k\) the leading coefficient times the sum of \(b^{p-1}\) is nonzero. Earlier terms divisible by \(p\) have strictly greater \(\varpi\)-order than this leading term. This also gives \(v_p(J(\chi,\chi))=0\): multiply the Gauss sums with inverse exponents and group terms by their sum to obtain \(J(\chi,\chi)=G(\chi)^2/G(\chi^2)\) for one fixed nontrivial additive character. The same expansion gives \(v_pG(\chi)=1/(p-1)\), \(v_pG(\chi^2)=2/(p-1)\).
+
+Under the bad condition in (11), R8 gives \(M(-1)\in p^4\mathcal O\) and \(M(s)=T_s^2H_0(T_s)\) with \(T_s=(1+p)^s-1\), \(H_0\in\mathcal O[[Y]]\). Therefore \(H_0(T_{-1})\in p^2\mathcal O\), hence \(H_0(T_{-2})\in p\mathcal O\) and \(M(-2)\in p^3\mathcal O\). Equations (15)–(16) imply
+\[
+ v_p\bigl({\cal S}^{(2)}_{d,p}(0,0)\bigr)
+                        \ge 3+\frac2{p-1}.                          \tag{17}
+\]
+The factor \(a_1a_2\) in (15) specifies the full remaining dependence. Thus a smaller valuation in (17) suffices for the usual-primary finiteness conclusion.
+
+For the original usual \(\Sha(E_d/\mathbf Q)[p^\infty]\) itself to be infinite there is a stronger necessary inequality. From [CLS, arXiv:0901.3832v1](https://arxiv.org/pdf/0901.3832v1), (31)–(32), (37) and the parity argument in the proof of Theorem 2.2 (PDF pp. 8–10), the Selmer corank \(s_{\mathfrak p}=2+t_{\mathfrak p}\) is at least four. [R6](R6-first-division-moment-formula.md)'s integral comparison then gives \(\mathcal M(Y)\in Y^4\mathcal O[[Y]]\). Explicitly, at \(n_k=1+(p-1)p^k\) the same interpolation argument as in R6 bounds the original moment by \(4(k+1)\). If the first nonzero coefficient of \(\mathcal M\) had degree \(r<4\), evaluation at the corresponding parameters of valuation \(k+1\) would instead have valuation \(r(k+1)+O(1)\) for large \(k\), a contradiction. In particular \(M(-2)\in p^4\mathcal O\), so
+\[
+ \Sha(E_d/\mathbf Q)[p^\infty]\ \mathrm{infinite}
+ \quad\Longrightarrow\quad
+ v_p\bigl({\cal S}^{(2)}_{d,p}(0,0)\bigr)
+                        \ge 4+\frac2{p-1}.                          \tag{18}
+\]
+This uses the same usual local conditions throughout. The two shell bounds (17) and (18) have different hypotheses.
+
+These two negative moments give no third independent fourth-order reading beyond the two positive moments of [#84 R28](../../Astra-ShaPair-93e06dda-20261205/results/R28-two-fixed-kernels-for-the-full-original-ordinary-fourth-digit.md), commit 7fc40e2c32c3b7c262827522e3985ff0ec7d6403. Indeed the original first two central moments vanish, and, writing \(a=\frac12\int\log_p(x)^2\,d\mu_d\), \(b=\frac16\int\log_p(x)^3\,d\mu_d\), we have \(M(s)\equiv s^2a+s^3b\bmod p^4\) for the four fixed integers \(s=\pm1,\pm2\). Hence
+\[
+ \begin{pmatrix}M(-1)\\M(-2)\end{pmatrix}
+ \equiv
+ \begin{pmatrix}3&-1/2\\16&-3\end{pmatrix}
+ \begin{pmatrix}M(1)\\M(2)\end{pmatrix}\pmod{p^4}.
+\]
+The matrix has determinant \(-1\) and square equal to the identity. Nonzero individual shell residues do not prove that either complete negative moment has a small valuation; this supplement does not prove \(M(-2)\ne0\).
+
+## A differential equation cannot remove the actual poles
+
+The pole in (10) also shows that the characteristic-zero series of the three-zero slice is not D-finite over its number field \(K\). Suppose
+\(\sum_{j=0}^r a_j(t)S_{d,\sigma}^{(j)}(t)=0\), with \(a_j\in K[t]\) and \(a_r\ne0\). Choose a sufficiently large good ordinary \(p\) and a place of \(K\) above the designated Gaussian place. Outside a fixed finite set all coefficients of \(a_r\) are integral there and its lowest nonzero coefficient is a unit. Thus \(a_r(s)\ne0\) at every nonzero \(s\) with \(|s|_p<1\), because its lowest-degree term strictly dominates.
+
+The slice formula preceding (10) extends \(S_{d,\sigma}\) meromorphically to \(|t|_p<1\): the integrated factors and \(Z'\) are analytic there, and the only possible denominator away from the removable center comes from \(Z^2\). Clearing a power of \(Z\) extends the assumed differential identity throughout this disk by the identity theorem. Take \(s=t(T_a)\). By (10) the slice has a genuine pole of some order \(e\ge1\) at \(s\). In its Laurent expansion the summand \(a_rS_{d,\sigma}^{(r)}\) has pole order \(e+r\), strictly larger than every order in the other summands. Its leading coefficient is nonzero in characteristic zero, including when \(r=0\). This contradicts the identity.
+
+Taking a zero section preserves D-finiteness, so the displayed full four-variable germ is not multivariate D-finite either. This argument makes no assertion about the D-finiteness of its complete univariate diagonal. In particular it does not turn the pole statement into the required nonvanishing at infinitely many study primes.

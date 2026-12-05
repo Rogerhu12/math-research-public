@@ -51,3 +51,6 @@
 - R22 [原极点补篇](results/R22-supplement-first-shell-residues-of-the-complete-fixed-germs.md)：整四变量germ的固定三零截面在所有第一连通shell点都有真留数，outside固定有限集赋值恰5/(p−1)，解析半径恰p^(−1/(p−1))。完整inverse-Teich投影为−1/4倍R8原Robert unit logarithm，原CLS第四整除恰对应投影赋值≥4+1/(p−1)。还给其余三变量自由的完整outer inverse-character投影(12)，并用固定Gaussian Frobenius代表β的有限Fay部分分式(14)保全全部σ。个别极点或全投影的恒等式未控制原加权抵消，未给跨研究p成功。
 
 - [R23](results/R23-original-angular-order-from-two-fixed-old-cm-evaluations.md)（已证明，中间结果）：在同一Πθ=AI(ρξθπ)取两个固定old CM测试，P₁=2Φθ,1(g₃)、P₃=Φθ,3(1)，primitive L比分解为E219(γ)/E73(γ)乘固定rank-zero因子。E73参考为unit，新Q与73局部因子、共同Petersson范数和同一全局共轭scalar均已消；选定位vϖ(P₁/P₃)=vϖ H_Q(γ)。真order-p O[Cp]元粘合后同理想；固定点上的varying eigensection一阶非零仍未证明。
+
+
+R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi unit 乘原第二负矩；单 CLS bad 必须深至 \(3+2/(p-1)\)，通常主部无限则必须深至 \(4+2/(p-1)\)。给出投影/primitive 交换的完整证明；正、负两矩的第四位关系为行列式 \(-1\) 的固定矩阵，无新增第三读数。首层真极另排除该截面及全四变量 germ 的 D-finiteness；不涉及完整对角的 D-finiteness，不证明负二矩非零。

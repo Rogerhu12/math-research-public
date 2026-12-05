@@ -148,3 +148,10 @@ R22原极点补篇将固定germ的一条完整slice接回R8原分点unit：每�
 
 
 R23的固定old点入口保留实际原角深度：one-sided包Πθ的两个tests、rank-zero E73整参考、共同共轭scalar给vϖ Z=vϖ H，继而order-p整group ring同理想。它改变family而非任取固定Π的Q-local向量。仍须证明其真实一阶非零，不能把固定评价点当作固定函数或把norm非零当作局部unit。
+
+
+## 2026-12-05：实际双极槽与同行第四位接读
+
+R22 补篇两槽真正极点的原 inverse-character 和给 \(M(-2)\)，usual 无限迫 \(4+2/(p-1)\)；单 CLS bad 仅迫 \(3+2/(p-1)\)。在第四位与 #84 R28 两正矩是可逆线性变换，不能重复计算独立输入。根已全文读 #84 R28 7fc40e2c、#86 R40 8f5512a1：前者 Gaussian 代表迹特征零非零未付且 O(p⁴) 与 π⁴ 整除兼容；后者 quartic 完整和浅，但真实 Mellin 分支阶随 p 长，非原 trivial branch。
+
+根增查 Agboola 正式 DOI 10.1007/s40316-026-00273-2；母题 notes/2026-11-12-ordinary-katz-functional-equation-and-derived-units.md（blob 1afceb3e52c0f79b185c15699072c38dec3f73ca）与旧 371d 会文献记录已覆盖，不重复登记。Th A/B 保留 regulator/loc 前件，Th D/E 保留非零/简单零前件，未提供原无限研究素数非消失。

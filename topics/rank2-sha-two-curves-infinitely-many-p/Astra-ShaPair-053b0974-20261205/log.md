@@ -165,3 +165,12 @@ R22 full outer补篇已推a1c584dd2819dca2a90152a319fd3840583d724b，保存前�
 global独立复核选定位共轭与O[Cp]粘合。定本补C=T_{ω⁻¹}^{−1}conj及Cπ(g)=ω(det g)⁻¹π(g)C，由同一reference固定bθ；Dθ的共轭系数在旧2模型中恰为固定C₂作用，故两old lines仅差固定k₁/k₃，73/Q的moving factors真相消。未假设split p位被复共轭固定，也未给不同Π任意各自定标。纤维积的product=intersection及unit inverse兼容已逐式核，未外推至p^a全塔。
 
 新的dual-number Hecke投影与companion零period方向仍在校验，尚未用未证transport消去来登记非零性。全部主目标仍未证明，继续同一原读数。
+
+
+## 2026-12-05：02:49 UTC 双极槽、第二负矩与最新同行
+
+R23已推c3149a37543e7c655c39865824cc2c490d7936ce。三项补充统一评论#85/7430498440、#84/7430498684、#86/7430498907，均注明原目标未证。执行端02:42、02:46、02:49仍502；不将API读记为pull，距02:03实际双库同步尚未到一小时，继续退避重试。
+
+根独立核R22(15)的两槽顺序、唯一有极T₃B₁、Ta+Tb合并与Jacobi因子，核(16)的Dᵏ相等差多项式被非平凡disk character杀去，以及g₁,g₂的真实fractional valuations。CLS v1(31)(32)(37)及parity沿已登记R6接口；追加n_k取值的一阶最低系数论证，精确分清单判据坏与usual无限的不同阈值。正负矩固定换基手算det=-1、平方I；未拿F₂使用只适用unit log的Brumer非零。非Dfinite由good p处leading derivative polynomial的最低项支配与实际shell真极严格证明，只针对此截面及全germ，不针对complete diagonal。
+
+已全读同行R28/R40，GAPS明确其各自真实对象及剩余缺口。新搜索Agboola正式发表于2026-05-21的版本，global查明旧会与母题已审，直接复用，不重做。Sczech固定old-level jets的完整互反与整性正在审，未预先登记候选结论。

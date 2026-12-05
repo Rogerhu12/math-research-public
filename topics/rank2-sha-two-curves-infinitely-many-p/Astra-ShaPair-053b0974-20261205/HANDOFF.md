@@ -48,7 +48,7 @@
 
 - R21[同Q补篇](results/R21-supplement-same-auxiliary-torus-kernel-and-relative-integral.md) 给完整nonsplit-torus核与真实endpoint；scalar子射线原梯度的轴monodromy为±i，真单annulus与相对积分差项明确。Q项加法平均等于原moment，且由次数2Q的K有理主除子精确实现；不是固定全局unit非零。
 
-- R22[原极点补篇](results/R22-supplement-first-shell-residues-of-the-complete-fixed-germs.md) 指定outer第4槽后，整germ三零截面的每一级连通分点留数赋值恰5/(p−1)；完整ω⁻¹投影恰接R8原unit log，第四整除阈值4+1/(p−1)。另已给其余三槽自由的完整outer χ投影；一般σ用固定Gaussian β及Fay展开仍归同一原f_d。深度条件只控三零值，不控全函数；尚无无穷p低估值。
+- R22[原极点补篇](results/R22-supplement-first-shell-residues-of-the-complete-fixed-germs.md) 指定outer第4槽后，整germ三零截面的每一级连通分点留数赋值恰5/(p−1)；完整ω⁻¹投影恰接R8原unit log，第四整除阈值4+1/(p−1)。另已给其余三槽自由的完整outer χ投影；一般σ用固定Gaussian β及Fay展开仍归同一原f_d。双槽原χ投影为Jacobi单位乘原M(−2)，CLS坏/通常无限分别迫3+2/(p−1)、4+2/(p−1)深度。真截面非D-finite；未判完整对角。正负两矩modp⁴只差可逆阵，尚无无穷p低估值。
 
 - [R23](results/R23-original-angular-order-from-two-fixed-old-cm-evaluations.md) 已将原order-p角深度等同于同一one-sided CM包Πθ在两个固定old测试点的比值Z：E73为整单位参考、共用新Q归一、共轭共享标量已付，O[Cp]粘合得(Z)=(H_Q)。旧点固定但eigenpacket随Q、θ变；尚无原一阶非零，无全p^a兼容断言。
 
@@ -66,4 +66,4 @@
 
 历次实际pull见log。每次pull核规则，至少每小时同步；原生非快进立即pull --rebase再推，API用新HEAD的expected-SHA CAS，绝不force。
 
-正式main：R11 9e3424b8；R12 e245b4dd；R13 f816c1d925b081d155d8171295ade7fdc4bb87f9；R14 3b12d0e4e6aa01b06fbcc6af5d3870baad79066f；R15 41a2e7bad11b7e6c7f2ac6769e42c5360ca945b0；R16 297147a22f3252f797241b8091c5ca572d2875ed；R17 f556f1456a39f00bcce49dfaf0738619e7c213ae；R18 6ed084aa550d550e4d4b085a58504620cf679650。R19 f677b5910c253ccb46b0fb355ff48e03365cee93；R20 415fb773d400dbe063124efea509144e54405dda；R21 b714e83a596198ac22813b989865430447a2c5d2；R22 06c9a218e7ccad9d910c05da45548ca917593e87；更早见results.md。#85至7429257648、#86至7429257930、#53至7429155491已同步。#86 R31指出旧#53 definite比较已给不限制ν(2)的数值等式；本会R13新增是原Hilbert/real-torus局部证明和精确X⁻⁶。令牌仅临时命令环境；HANDOFF<10KB，单MD<100KB，不提交可重算大数据。
+正式main：R11 9e3424b8；R12 e245b4dd；R13 f816c1d925b081d155d8171295ade7fdc4bb87f9；R14 3b12d0e4e6aa01b06fbcc6af5d3870baad79066f；R15 41a2e7bad11b7e6c7f2ac6769e42c5360ca945b0；R16 297147a22f3252f797241b8091c5ca572d2875ed；R17 f556f1456a39f00bcce49dfaf0738619e7c213ae；R18 6ed084aa550d550e4d4b085a58504620cf679650。R19 f677b5910c253ccb46b0fb355ff48e03365cee93；R20 415fb773d400dbe063124efea509144e54405dda；R21 b714e83a596198ac22813b989865430447a2c5d2；R22 06c9a218e7ccad9d910c05da45548ca917593e87；更早见results.md。#85至7430498440、#84至7430498684、#86至7430498907已同步。R23 c3149a37543e7c655c39865824cc2c490d7936ce。#86 R31指出旧#53 definite比较已给不限制ν(2)的数值等式；本会R13新增是原Hilbert/real-torus局部证明和精确X⁻⁶。令牌仅临时命令环境；HANDOFF<10KB，单MD<100KB，不提交可重算大数据。
