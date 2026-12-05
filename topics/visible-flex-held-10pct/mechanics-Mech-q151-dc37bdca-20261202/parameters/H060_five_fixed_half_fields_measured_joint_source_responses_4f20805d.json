@@ -1,0 +1,113 @@
+{
+  "run_id": 47504220341,
+  "run_head": "5e0aaa9d0a0f1edbea8bc1f273bf5e5c4287964f",
+  "source_read_at": "2c6e083173746469a49143b9f4b53f30c22057fc",
+  "groups": [
+    {
+      "degrees": [
+        0,
+        30
+      ],
+      "artifact_id": 15942066803,
+      "artifact_bytes": 215170301,
+      "artifact_sha256": "e2df48fc3a26d5f3fdcdc9e9d17dbaa611531f60d3a20ce2feeb2370a026fc69"
+    },
+    {
+      "degrees": [
+        45,
+        60,
+        90
+      ],
+      "artifact_id": 15941198212,
+      "artifact_bytes": 215330341,
+      "artifact_sha256": "e5f785ed17fd0390cdc9896eaa268cb0a90dcf9b937afae62bb069dd3c2042e9"
+    }
+  ],
+  "sources": {
+    "manifest0": {
+      "path": "results/runs/47504220341/extension-1-H060-a0-a30-half-fields-actual-coefficient-checkpoint/run.json",
+      "bytes": 16597,
+      "sha256": "4bd682342a477eabf86a106345964eba69bc4987f7797352d344470c7e553dca"
+    },
+    "group0": {
+      "path": "results/runs/47504220341/extension-1-H060-a0-a30-half-fields-actual-coefficient-checkpoint/output/selected_group_results.json",
+      "bytes": 861,
+      "sha256": "e28cd260435142f5f993ed958a061df8ff6a6a78979f073e9876d61305fca108"
+    },
+    "manifest1": {
+      "path": "results/runs/47504220341/extension-1-H060-a45-a60-a90-half-fields-actual-coefficient-checkpoint/run.json",
+      "bytes": 21503,
+      "sha256": "b035477616b8343a6d20a484f43ec5c2c3fe7632e215320404914a0e2666d2ff"
+    },
+    "group1": {
+      "path": "results/runs/47504220341/extension-1-H060-a45-a60-a90-half-fields-actual-coefficient-checkpoint/output/selected_group_results.json",
+      "bytes": 1177,
+      "sha256": "b1ffbfc1cd21f7ea87ad43b6ab7909fc6e11d41e1d7d22ce40acbb172d32e2c0"
+    },
+    "plan1": {
+      "path": "parameters/H060_a45_a60_a90_half_from_available_numerical_checkpoints_4f20805d.json",
+      "bytes": 3295,
+      "sha256": "60e8cedebddc894be93379285312dcb809d76147b93d3966e46a1f50c934cb91"
+    },
+    "plan0": {
+      "path": "parameters/H060_a0_a30_half_from_available_numerical_checkpoints_4f20805d.json",
+      "bytes": 2493,
+      "sha256": "83d81ab30711f495d689a15e82e69b175b32193e83748b2654fc266b35b2c99b"
+    },
+    "new0": {
+      "path": "results/runs/47504220341/extension-1-H060-a0-a30-half-fields-actual-coefficient-checkpoint/output/fields/a0/result.json",
+      "bytes": 12343,
+      "sha256": "f25edab4c7dd0399da3604039b8ce0af9bad5a1ffe7b99a446b03c7da6346ec9"
+    },
+    "old0": {
+      "path": "results/runs/47106720222/extension-1-H060-L2-interiors-phase-source-bank-restored/output/points/fixed_a0_down_i12/source_result.json",
+      "bytes": 7006,
+      "sha256": "32e38968a254c394c9d1ae3892a9a91032dba2896ec01c223af91c5ce1b18c4c"
+    },
+    "new30": {
+      "path": "results/runs/47504220341/extension-1-H060-a0-a30-half-fields-actual-coefficient-checkpoint/output/fields/a30/result.json",
+      "bytes": 12277,
+      "sha256": "4c46f84837d3362a71afa06af1bfa89669a8175141aa3c9d35eba9b0008bc570"
+    },
+    "old30": {
+      "path": "results/runs/47106720222/extension-1-H060-L2-interiors-phase-source-bank-restored/output/points/fixed_a30_down_i12/source_result.json",
+      "bytes": 6923,
+      "sha256": "7d6b826c6829e1dbe01883362d0813624b18801d7434e53d89a0659a0854593d"
+    },
+    "new45": {
+      "path": "results/runs/47504220341/extension-1-H060-a45-a60-a90-half-fields-actual-coefficient-checkpoint/output/fields/a45/result.json",
+      "bytes": 12280,
+      "sha256": "adeb8a3c5e91ab1cfac0f1118b42f1d07b6e2768d90cf0814bb34917cece2aa0"
+    },
+    "old45": {
+      "path": "results/runs/47114020726/extension-1-H060-L2-fixed-from-i1-a45-90/output/points/fixed_a45_down_i12/source_result.json",
+      "bytes": 7262,
+      "sha256": "3d918446b9577fc39de2e5173d9a2418c73d226dd20291d2bce00e34a3684fd9"
+    },
+    "new60": {
+      "path": "results/runs/47504220341/extension-1-H060-a45-a60-a90-half-fields-actual-coefficient-checkpoint/output/fields/a60/result.json",
+      "bytes": 12301,
+      "sha256": "921200020e70e496c8abff55092a622d3ea04aa51bd22475721a6d45e82a3ade"
+    },
+    "old60": {
+      "path": "results/runs/47106720222/extension-1-H060-L2-interiors-phase-source-bank-restored/output/points/fixed_a60_down_i12/source_result.json",
+      "bytes": 6921,
+      "sha256": "a357c621f6c6e4c415592409949201c0de16dc201d5d88921b1b1fa9e29b747b"
+    },
+    "new90": {
+      "path": "results/runs/47504220341/extension-1-H060-a45-a60-a90-half-fields-actual-coefficient-checkpoint/output/fields/a90/result.json",
+      "bytes": 12385,
+      "sha256": "09984cba7cb7862d8e462cf1777ccbf32b0f34da73559115d864d413376d4656"
+    },
+    "old90": {
+      "path": "results/runs/47106720222/extension-1-H060-L2-interiors-phase-source-bank-restored/output/points/fixed_a90_down_i12/source_result.json",
+      "bytes": 7296,
+      "sha256": "d03c43e1e6b484a826870a1d69037b8b4c8ef11a8a1b9e0ab6fcb412fa0240e8"
+    },
+    "sharedFrame": {
+      "path": "results/runs/47504220341/extension-1-H060-a0-a30-half-fields-actual-coefficient-checkpoint/output/joint_identity.json",
+      "bytes": 14124,
+      "sha256": "2446c4cb9d6c74490ebd4489cd6d211c5d7c4b75ae8e528478b22ac27eb9b740"
+    }
+  }
+}
