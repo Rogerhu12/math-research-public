@@ -22,7 +22,8 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install exact rational series arithmetic
-        run: python -m pip install --only-binary=:all: python-flint==0.8.0
+        run: |
+          python -m pip install --only-binary=:all: python-flint==0.8.0
       - name: Compare both places on the same original weights
         shell: bash
         run: |
