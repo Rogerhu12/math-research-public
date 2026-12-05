@@ -185,6 +185,8 @@
 
 ## 2026-12-05 13:49 UTC：48个独立材料峰的原位诊断
 
+- [One true shoulder pair excludes its material quarter turn for every terminal cap pose](results/R939-one-marked-pair-on-the-certified-initial-native-shoulder-excludes-its-material-quarter-turn-for-every-terminal-cap-pose-and-free-bridge.md) The verified 16-edge initial path is shorter than 2.302769. Its two fixed later marks are farther than 2.330602, forcing arbitrary-common-metric error above .01201395.
+
 - [Six physical height changes at time .81125](results/R939-six-physical-height-changes-remove-most-of-the-resolved-late-focal-defect-of-the-wide-spindle-with-an-independent-positive-ball-contact-remaining.md) The independently located late focal radius increases from .22481063 to .29607149. A positive-side contact and material errors remain.
 
 - [初态闭球的完整有向管和实际直径](results/R939-the-initial-wide-spindle-with-exactly-common-radial-jets-is-a-closed-embedded-sphere-of-diameter-below-2.967861-and-reach-at-least-point-2979.md) 真有限肩、两解析帽和47个精确共jet，整球 D₀≤2.967860309513、reach≥.2979；新 I₀，后时同度量仍开。
