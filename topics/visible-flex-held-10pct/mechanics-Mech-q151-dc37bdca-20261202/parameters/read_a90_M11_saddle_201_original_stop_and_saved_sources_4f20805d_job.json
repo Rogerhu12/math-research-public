@@ -1,0 +1,14 @@
+{
+  "name": "a90-M11-read-original-saddle-start-failure-and-recovered-source-cursors",
+  "script": "receive_M11_material_continuation_start_and_source_cursors_4f20805d.py",
+  "args": [
+    "--registration",
+    "parameters/read_a90_M11_saddle_201_original_stop_and_saved_sources_4f20805d.json",
+    "--sha256",
+    "65d795cc7c559049818643446b0d8739aa64fe1b93450a2449fc15fa5e8c4b6b",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

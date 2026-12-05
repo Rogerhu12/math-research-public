@@ -1,0 +1,32 @@
+{
+  "archive_reader": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "cases": [
+    {
+      "run_id": 47520434089,
+      "job_id": 145675398411,
+      "attempt": 1,
+      "case": "a90-M11-own-negative-middle-to-connected-saddle",
+      "role": "saddle",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49",
+      "archive_id": 15933915605,
+      "archive_name": "q151-extension-47520434089-1-a90-M11-own-negative-middle-to-connected-saddle",
+      "archive_bytes": 518437120,
+      "archive_sha256": "495e6cc4f8252710eb20eec63f69823b05a2f61b4cd61a917f9a890a98ed0765",
+      "producer_entry": [
+        "scripts/fold_a90_M11_follow_original_measured_branch_4f20805d.py",
+        "b7c94a96bf6a3a98a1d24caf764fe4c93a142c41ed02f25537ebb46736452eea"
+      ],
+      "producer_request": [
+        "parameters/fold_a90_M11_continue_shared_middle_saddle_4f20805d.json",
+        "80cb87e7eca6d6906f14839cce37bb1e97c362e7a0963ac070d5ff74ec779a75"
+      ],
+      "original_job": [
+        "parameters/fold_a90_M11_continue_shared_middle_saddle_4f20805d_job.json",
+        "7868bc964007de0344ef62ee2115ca7ffb1992bd8c11e82e76d2fe536f68301a"
+      ]
+    }
+  ]
+}
