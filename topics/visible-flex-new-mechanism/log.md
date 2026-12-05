@@ -232,3 +232,5 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 2026-12-05 15:22 UTC — GLOBAL 47535230662/J145721039124, two whole-path SL(2) steps and one actual Cartesian step after 869 finite geometry rows; three held-outs mixed. [Record](notes/2026-12-05-47535230662-two-global-spindle-tensor-steps-shorten-the-cap-return-error-and-a-constrained-physical-step-has-mixed-held-results.md), art15939510670. [Full Möbius–Hopf torus classification](results/R939-a-fixed-marked-torus-metric-has-at-most-two-euclidean-classes-of-mobius-images-of-spherical-hopf-tori.md).
 
 2026-12-05 [47536563077](notes/2026-12-05-47536563077-three-interior-strip-corrections-improve-the-transverse-returns-and-a-finite-physical-step-lowers-the-two-held-spindle-errors.md)：三步整条带有号矩、一个真物形步；两盲网 .184948/.185441，曲率/全管/共同g仍缺。
+
+2026-12-05 [47537500370](notes/2026-12-05-47537500370-one-periodic-rotation-field-sharply-reduces-the-two-cap-position-gaps-while-the-physical-metric-and-tube-still-fail.md)：真实全域旋向5步、上帽差最大.11312，真物形只取1/128，两独网完整误差.18496/.18527。
