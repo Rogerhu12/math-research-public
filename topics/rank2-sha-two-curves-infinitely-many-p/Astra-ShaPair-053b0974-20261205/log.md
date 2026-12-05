@@ -311,3 +311,8 @@ original源a7325d88bc9b1a9ce326ca72827c37a0f4da4360经根/global全文独审。�
 original完整0b2985d0d03162b092ed3b1a40b54865cb034b9d经根/global独立全文通过。根重读R66全p-Hecke 276553e9及R90同old母双水平45e9f5a3，逐算λ/p因子、yσ的D1/D共轭、central球mass/D(1)^2的真正bounded additive gluing、逆向measure forcing和全壳Ramanujan投影。k≥2的leading a_p^(k−2)(1−a_p)由原nonanomalous保证非零，所有scope均在正文。
 
 同题增量巡检：global读18:28后全部9 issues/30 public H，仅新81e3会话有外部更新；根读其889b52a5全文，R1 finite-A_p前提和R2 weighted moment未给跨p供应。私19 H的834/957/484增量仍为其他原曲线的条件jet/denominator，详已收独审消息；未改动来源。
+
+
+### 2026-12-05 19:41 UTC — 真一次差整范数及双库恢复
+
+根/global全文独审7b9abdf45c8d2684f3809684bbeb8e56ea1def22，逐式核tame-linearized wild在one-forms的norm、B(A)≤1、ΠJ的ρ^m界和dZ₁恰p⁻1，ordinary逐环带与central residual ball的finite jet极限，以及全余位实际symbol。补明确size≥ρ³的系数不等式。公库已实际部分clone+pull 1df3f0b60b6eddb3c5f2850302171941f4cdf8e8，规则blob未变；私库partial clone已checkout，但pull以invalid index-pack output失败，最后成功仍18:59的2ad18892，本次不记pull成功，继续重试。R92已e42aacdc，#85评论7444103209。

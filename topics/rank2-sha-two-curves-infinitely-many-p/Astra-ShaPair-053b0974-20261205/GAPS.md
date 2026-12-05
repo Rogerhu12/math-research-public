@@ -206,3 +206,8 @@ E-split处的实际symbol prefix max不能凭density或逐n heights压成exp(O(H
 ## R92 全盘等价的准确量词
 
 固定K的ordinary有界性已与原usual infinite相连，positive finite时真极恰在每一p-power shell；这项跨全部annuli的条件确实保原M′，不同于一次差已无条件的全盘整性。正向全盘bounded目前要求old完全split、joint tame及t_p=0；逆向bounded⇒bad不需后两项。不能默认这些wild生成素数有正密度，更不能将局部等价算作新成功p。下一步针对同一原A的全局minor，而非把B列补进后无条件可消的pole rank当增益。
+
+
+## R92 一次差的真实size仍不含bad判别
+
+同一physical h_i的改进现在是整Gauss norm，不只是radius；t_p=0的joint子集有可求和size缺陷。但ordinary这一点及全盘整都是无条件，原bad多的一次Mellin零已经消耗在固定差分中。剩余E-split、nongenerating、wild费用不能省略，尤其不能把逐n symbol gcd代替同一完整measure的像格。

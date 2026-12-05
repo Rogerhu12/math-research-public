@@ -206,3 +206,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ## R92 — 原负母全部ordinary环带与固定逆的完整极除子
 
 [完整证明](results/R92-all-ordinary-annuli-and-the-full-pole-divisor-of-the-fixed-inverse.md)。old全split处真实p-Hecke给ν_j=a_{p^j}λ^j[λ^j]_*ν_0及M_j=a_{p^j}(1+T)^{jℓλ}M。joint且t_p=0时，原usual Sha∞恰同一fixed K物理Taylor有界，也恰全整；bounded⇒bad方向无需joint/t条件。一差微分无条件全盘整。原A=dY₂在整个ST盘亚纯：每个primitive p^k-root的留数恰原M′乘完整Hecke和，若有限则每层各点真为简单极且赋值v_pM′−(k−1)；若无限则全盘有界。保central clopen masses及全部old/λ，不交换无穷measure和。未给无穷成功p。
+
+
+### R92 补篇 — 一次真实Hecke差分的同一physical整jet
+
+[完整证明](results/R92-supplement-the-true-jet-cost-of-one-fixed-hecke-difference.md)。h_i=(g_i^*−1)A/dz在joint惰处及old-split ordinary处均无条件有ρ‖h_i‖≤p^{t_p}，ρ=p^-c/[p(p−χ)]，共同prefix分母≤floor[t_p+c(H+1)/(p(p−χ))]。t=0给真正graph size≥ρ³，普通更全盘整。原full forcing、wild log的恰一p抵消、坐标/微分导子完整付；其余good位保2vD−v(γ_i^n−1)、E-split和p>H实际费用，未得全位summable defect。

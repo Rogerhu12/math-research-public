@@ -33,7 +33,7 @@
 
 - R91固定四Gaussian方向的真实负母二阶逆K：所有good位首壳、joint inert无条件第二壳、joint old-split ordinary bad第二壳；physical代数坐标共同分母含全部t_p与p>N的D(n)。K几何超越但scalar图非A-analytic；scalar和half-weight的size缺陷在全部大惰p发散，已严格排除A-analytic。全去权K/J′亦有真实四向Petersson谱超越；其首壳极恰由原Z₁决定。裸D的E-split prefix已≳HlogH；真scalar graph幂表/外幂分别有½HlogH、¼H²logH惰下界，两者对象不同。继续完整去权后的全位实际条件。
 
-- R92原full p-Hecke把同一Mellin阶传到每个annulus。joint old-split且t_p=0时，usual Sha∞恰fixed物理K全盘bounded/全整；finite则A=dY₂在每个primitive p^k-root有非零simple pole，留数赋值v_pM′−(k−1)。反向bounded⇒bad无需joint/t。一差A_i却无条件全整；global minor须保原单A信息。
+- R92原full p-Hecke把同一Mellin阶传到每个annulus。joint old-split且t_p=0时，usual Sha∞恰fixed物理K全盘bounded/全整；finite则A=dY₂在每个primitive p^k-root有非零simple pole，留数赋值v_pM′−(k−1)。反向bounded⇒bad无需joint/t。一差A_i却无条件全整；惰joint亦有真ρ‖h_i‖≤p^t、t=0 size≥ρ³。global minor须保原单A信息和全部其余位费用。
 
 ## 当前路线与未付处
 
@@ -45,9 +45,9 @@ R88–90及finite阶数更正已在API恢复后补同步，实际评论号见[�
 
 ## 实际同步与规则
 
-19:19公库恢复后再次partial clone并真pull 41fa1200；私库上次18:59真pull 2ad18892。三个规则blob未变。API限流与offline时仍保完整待提交文本，不把API读main称pull。
+19:35公库恢复partial clone并真pull 1df3f0b6，规则未变。私库重克隆后pull遇invalid index-pack output，未记成功；最后成功18:59真pull 2ad18892，重试中。API限流与offline时仍保完整待提交文本，不把API读main称pull。
 
-- public_read_commit: 5c5b80348cae65b14bf7d8740f1f68639718c22c
+- public_read_commit: ef213b2ee32f8127068b5f46d083ac26d09e9c94
 - private_read_commit: 2ad1889234cdf2ad62c65066560c055164be6377
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
