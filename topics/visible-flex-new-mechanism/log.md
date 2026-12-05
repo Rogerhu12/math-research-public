@@ -514,3 +514,5 @@ Native87在03:07:14/03:07:26真实公开pull、03:07:26私pull，真实三README
 - 一般G双伴随正式1e808739/331e80e8、核87a15d7d/22685be9，矩阵次序已独立核；Native93请求05:49:13，实际pull待核。
 
 - [47485704328 五十处空间切向安装](./notes/2026-12-05-47485704328-four-finite-spatial-tangent-frame-changes-lower-the-error-of-one-frozen-metric-on-the-whole-moving-sphere.md)在同一原材 $g$ 下实收 4 步，17 帧两个独网误差 $.19921/.19943$；首预检 0 科学，实际工件完整。
+
+- [47487004676](notes/2026-12-05-47487004676-moving-the-two-actual-poles-improves-the-common-metric-and-marked-displacement-but-creates-a-normal-ball-penetration.md)：两帽有向三维刚移与同一真桥轴高、全部六迹归档。新25帧共同 $g$ 误差 .192570，同标位移下 2.297295，半径 .72 法球实穿 .067410。
