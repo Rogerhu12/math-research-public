@@ -1,0 +1,97 @@
+"""Install common spatial jets before any later time-dependent map is evaluated."""
+from pathlib import Path
+from types import MethodType
+import json
+import numpy as np
+from scipy.interpolate import BPoly
+import r939_merge_numerically_coincident_spindle_stations_and_rebuild_single_valued_exact_rational_hermite_traces as joined
+import r939_replay_every_accepted_ordered_energy_change_on_the_entire_spindle_together_with_both_true_interior_time_deformations as physical
+import r939_restore_just_the_bounded_initial_spindle_and_its_original_material_registration_from_ten_retained_arrays as original
+
+TAU=2*np.pi
+ORDERS=((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))
+
+def hermite(t,k):
+    # HERMITE columns correspond to value, first and second derivative at each endpoint.
+    return original.root.model.parent.native.hard.HERMITE(t,k)
+
+class Native:
+    """Biquintic Hermite shoulder. One 3 by 3 array at each physical station/periodic angular knot."""
+    def __init__(self,source):
+        self.grid=source.grid.copy();self.rad=source.rad.copy();self.first=source.first
+        # Source coefficient dimensions are (radial node, descending power index, angular cell, radial derivative, XYZ).
+        P=source.polys
+        self.nodes=np.stack((P[:,-1],P[:,-2],2*P[:,-3]),axis=2)
+        if self.nodes.shape!=(len(self.rad)-self.first,len(self.grid)-1,3,3,3):raise ValueError(('Native tensor shape',self.nodes.shape))
+        if self.first!=0:raise ValueError('The material reflection requires the original waist')
+        # Node axes are (angular derivative, radial derivative, Cartesian component).
+        if (self.nodes[0,:,0,0,2]!=0).any() or (self.nodes[0,:,0,1,:2]!=0).any() or (self.nodes[0,:,0,2,2]!=0).any():
+            raise ValueError('The saved position/velocity/acceleration contradict the exact waist reflection')
+    def raw(self,s,u):
+        s,u=np.broadcast_arrays(np.asarray(s),np.asarray(u));a=self.grid[0];u=a+np.mod(u-a,TAU)
+        i=np.clip(np.searchsorted(self.rad,s,side='right')-1,self.first,len(self.rad)-2)
+        j=np.clip(np.searchsorted(self.grid,u,side='right')-1,0,len(self.grid)-2)
+        j1=(j+1)%(len(self.grid)-1);hs=self.rad[i+1]-self.rad[i];hu=self.grid[j+1]-self.grid[j]
+        ts=(s-self.rad[i])/hs;tu=(u-self.grid[j])/hu
+        def values(t,d,k):
+            H=hermite(t,k).reshape(len(t),2,3)
+            return H*np.stack((np.ones_like(d),d,d*d),axis=1)[:,None,:]/d[:,None,None]**k
+        def evaluate(m,k):
+            H=values(ts,hs,m);K=values(tu,hu,k);res=np.zeros((len(s),3))
+            for l,ii in enumerate((i,i+1)):
+                for r,jj in enumerate((j,j1)):
+                    res+=np.einsum('ni,nj,njid->nd',H[:,l],K[:,r],self.nodes[ii-self.first,jj],optimize=True)
+            return res
+        return np.stack([evaluate(m,k) for m,k in ORDERS])
+
+class Periodic:
+    """One common normalized angular Hermite jet per knot, copied from the right endpoint values."""
+    def __init__(self,source):
+        self.grid=source.x.copy();c=source.c;n=len(self.grid)-1;h=np.diff(self.grid)
+        self.nodes=np.stack((c[0],5*(c[1]-c[0])/h,20*((c[2]-c[1])-(c[1]-c[0]))/(h*h)),axis=1)
+        if self.nodes.shape!=(n,3):raise ValueError('Periodic scalar source')
+    def __call__(self,u,nu=0):
+        u=np.mod(np.asarray(u),TAU);j=np.clip(np.searchsorted(self.grid,u,side='right')-1,0,len(self.grid)-2)
+        d=self.grid[j+1]-self.grid[j];t=(u-self.grid[j])/d;scale=np.stack((1+0*d,d,d*d),axis=-1)
+        H=hermite(t.ravel(),nu).reshape(t.shape+(2,3))
+        return np.sum((H[...,0,:]*self.nodes[j]+H[...,1,:]*self.nodes[(j+1)%len(self.nodes)])*scale,axis=-1)/d**nu
+
+def attach(initial,definition):
+    outer=initial.world.body
+    w=outer.body.s.w;inner=w.inner
+    native=w.p.raw.left;shoulder=Native(native)
+    native.raw=shoulder.raw
+    released=w.support.__self__
+    if released.w is not w or len(released.arms)!=4:raise ValueError('Unexpected physical donor topology')
+    base=inner.base;base.poly=joined.Shared(definition['meridians'],False)
+    # The two raw physical endpoints are supplied by the actual donor evaluators. A positive-width blend makes
+    # identity literal on both sides even when a sampled raw endpoint differs slightly from the true donor.
+    old=base.support
+    left,right=map(float,[base.raw_breaks[0],base.raw_breaks[-1]])
+    def corrected(this,z,u):
+        H=old(z,u);z=np.asarray(z);u=np.asarray(u)
+        for edge,sg,donor in ((left,1,this.p.left),(right,-1,this.p.right)):
+            span=2e-4;dist=sg*(z-edge);mask=(dist>0)&(dist<span)
+            if not np.any(mask):continue
+            D=donor.section(z[mask],u[mask]);t=dist[mask]/span
+            eta=t**3*(10+t*(-15+6*t));q=sg*30*t*t*(1-t)**2/span;qq=60*t*(1-t)*(1-2*t)/(span*span)
+            v=H[:,mask]-D
+            H[:,mask]=D+np.stack((eta*v[0],eta*v[1]+q*v[0],eta*v[2]+2*q*v[1]+qq*v[0],
+                                     eta*v[3],eta*v[4]+q*v[3],eta*v[5]))
+        return H
+    base.support=MethodType(corrected,base)
+    for j,f in enumerate(inner.freeze):
+        f.poly=joined.Shared(definition[f'angular_{j}'],True)
+        f.axes=f.poly(np.array([0.,np.pi/2]))
+    for arm in released.arms:
+        f=arm.freeze[0];f.poly=Periodic(f.poly);f.axes=f.poly(np.array([0.,np.pi/2]))
+        if arm.freeze[1] is not inner.freeze[1] or arm.base is not base:raise ArithmeticError('Shared actual donor lost')
+    return w,shoulder
+
+class Movie(physical.Movie):
+    def __init__(self,cfg,folder):
+        super().__init__(cfg,folder)
+        self.definition_path=Path(folder)/cfg['shared_actual_spindle_definition']
+        self.support,self.shoulder=attach(self.initial,json.loads(self.definition_path.read_text()))
+    def hard(self,t):
+        raise ValueError('The clean physical hard cloud requires regeneration at actual material coordinates')
