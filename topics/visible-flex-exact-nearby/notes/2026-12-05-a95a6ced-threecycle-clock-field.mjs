@@ -249,4 +249,4 @@ function main(){
 }
 if(typeof process!=='undefined'&&process.argv[1]?.endsWith('threecycle-clock-field.mjs'))main();
 
-export {beginRun,rk,slope,hermite,metric,ivMetric,rootTable,rowNorm,warpJetBudget};
+export {beginRun,rk,slope,hermite,metric,ivMetric,rootTable,rowNorm,warpJetBudget,radialDrift};
