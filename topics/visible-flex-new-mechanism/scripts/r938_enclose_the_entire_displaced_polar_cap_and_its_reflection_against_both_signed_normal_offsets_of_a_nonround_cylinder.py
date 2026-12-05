@@ -67,6 +67,7 @@ def balls(c,pre,m,r):
     store=[bound(points,[(P+abs(sg)*rr*turn)*arb.pi()/m]*m) for points,sg in zip(cyl,(0,-1,1))]
     half=up(ell/2);r_upper=up(rr);r_lower=int(np.floor(float(rr.lower())*S))-2
     if not a(F(r_lower,S))<rr:raise ArithmeticError('Lower unit of the tested radius')
+    if not a(F(half-5,S))<ell/2:raise ArithmeticError('Axial upper-distance allowance')
     def pair(v,vv):
         lhs,ce,cell=v;rhs,de,patch=vv
         near=10*S;hit=10*S;witness=None
