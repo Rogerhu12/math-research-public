@@ -1,0 +1,38 @@
+{
+  "schema": "q151-sixteen-measured-grip-load-bounds-159-v1",
+  "previous_receipt": "results/source_receipts/sixteen_grip_load_bounds_after_four_replayed_chronological_prefixes_4f20805d.json",
+  "H060_fixed_free": "results/contact_H060_fixed_free_215_measured_first_return_through65_4f20805d.json",
+  "extensions_receipt": "results/source_receipts/contact_219_two_measured_first_return_load_extensions_4f20805d.json",
+  "source_commits": {
+    "results/source_receipts/sixteen_grip_load_bounds_after_four_replayed_chronological_prefixes_4f20805d.json": "7292920f73fff8b9999dbd0751e2939a747d70af",
+    "results/contact_H060_fixed_free_215_measured_first_return_through65_4f20805d.json": "58f1807871413f0bac35ee20f4f02636cfea8d33",
+    "results/source_receipts/contact_219_two_measured_first_return_load_extensions_4f20805d.json": "5bbdae58c29823e0454f6526edac85d05ba12bfe"
+  },
+  "counts": {
+    "0.6/compliant/synchronous": [
+      9,
+      16
+    ],
+    "0.8/fixed/free_yaw": [
+      11,
+      12
+    ]
+  },
+  "inputs": {
+    "results/source_receipts/sixteen_grip_load_bounds_after_four_replayed_chronological_prefixes_4f20805d.json": {
+      "bytes": 35911,
+      "sha256": "6e5736c8dbf7b5b15ddf161f4d1f3090f67533265dfb6c0a6192db92071cc6ae",
+      "git_blob": "b35e1e9ab9bf5d003bb4f05c7779e89ce816990b"
+    },
+    "results/contact_H060_fixed_free_215_measured_first_return_through65_4f20805d.json": {
+      "bytes": 29757,
+      "sha256": "67ca571e25e76faee661211d4de9f15e9310f8d6895fcc4c15565d0befb9dde6",
+      "git_blob": "91da71781b9984e942f2729a5ae27344c3a0cde1"
+    },
+    "results/source_receipts/contact_219_two_measured_first_return_load_extensions_4f20805d.json": {
+      "bytes": 22304,
+      "sha256": "137e7fe90bf544ab5d97cfae20f0fca25caa6150a3c6d533e4022e1d050717e4",
+      "git_blob": "3f355ba1f1911e77424f6e36e36320f33e4f2a1c"
+    }
+  }
+}
