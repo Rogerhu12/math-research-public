@@ -1,0 +1,20 @@
+{
+  "name": "H150-h010-five-actual-half-fields-mapped-source-trial-energy-resume",
+  "script": "amplitude_half_fields_mapped_source_trial_resume_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H150_h010_five_half_fields_mapped_source_trial_energy_4f20805d.json",
+    "--plan-sha",
+    "e710cda3b2f7d1ef2071d48707ea294e0a940a092f81991db886692fe47ae4c9",
+    "--minutes",
+    "267",
+    "--resume",
+    "47428008708/1/H150-h010-five-actual-half-fields-physical-source-metric-replay/15907768770/1ed8470a51d3687b7612e5b84d731f6c4f0fdaf3ec812bd5d84f2f4885dbe9c2"
+  ]
+}
