@@ -1,0 +1,111 @@
+{
+  "run": "47408445327",
+  "case": "contact-H040-fixed-sync-return105-actual-632-current-G5-Newton",
+  "source_sha": "027c3a777a9f71ee8c7001d305a9d7af7fc094d8",
+  "receipt_path": "results/runs/47408445327/extension-1-contact-H040-fixed-sync-return105-actual-632-current-G5-Newton/run.json",
+  "receipt_sha256": "055c1a32b4eab527ed9a12ba14118eec96355b8fbb9906849cfe168c9a9b677e",
+  "producer_solver_step": "failure",
+  "producer_sha256": "6638d69352f4754997d454262906d53317c5a6ef455312647a89ef284e47306a",
+  "artifact_id": 15902581954,
+  "zip_bytes": 38403,
+  "zip_sha256": "8b8cfcbc93636bef2920333feb022fec6a5c55b4acbea6921340c4253212a620",
+  "producer_plan_sha256": "51d95cccc401ccceb48096fc56d4872450692f91deafd8c1f89b20647350f832",
+  "members": {
+    "failure_small.json": {
+      "bytes": 2358,
+      "sha256": "8735ed0cc53cbcf5742653e58f40392a16cf69df3f6721bb7ed37184f6f31182"
+    },
+    "field/progress.json": {
+      "bytes": 7952,
+      "sha256": "ca33ec8773635b491b539aea49e5e75f50081fb66a652e046cd0c33329239e23"
+    },
+    "field/states/e77834b0aed42bd7ec35dc07258117dae7ae66d2bafe4469d2fe63b883ffa7c7.npz": {
+      "bytes": 9994,
+      "npy_raw_payload_sha256": {
+        "d.npy": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "metadata.npy": "ce0508ab942b7445514a3f79d43f133f4d4866a030837fd708a5ef13f0ff6958",
+        "x.npy": "75ee5f7a3ca71528022133c211e3b95e819abc7095e736fe6d32f1cb92e46cef"
+      },
+      "sha256": "e77834b0aed42bd7ec35dc07258117dae7ae66d2bafe4469d2fe63b883ffa7c7"
+    },
+    "field/saved_g5_75ee5f7a3ca71528022133c211e3b95e819abc7095e736fe6d32f1cb92e46cef.npz": {
+      "bytes": 5995,
+      "npy_raw_payload_sha256": {
+        "gradient.npy": "cb24f0b08815e99592b030226325c4748af7b36235d13ae9ae4756d3641de0c0",
+        "metadata.npy": "0d5791db514e831eb08f5039df63f4048d55ec97116a9b876b520febfea967d3"
+      },
+      "sha256": "43808793ace95c188157f5e26b4ce9e3cd18c5dedcd3c9298c26dcba90fb2b00"
+    },
+    "fixed_source_cache.json": {
+      "bytes": 5767,
+      "sha256": "3ddfb288b3be0e83c5bfa6c09cfa808e32fe6d9ce8fab1fa6a380b0562439935"
+    },
+    "received_actual_budget.json": {
+      "bytes": 6589,
+      "sha256": "e4efeac087eef2a35343d25c3244847bd05f215904621c0f8f5cb56347d619dc"
+    },
+    "sync_newton_progress.json": {
+      "bytes": 6808,
+      "sha256": "1131ef393b0ae8998e3d7f3406e313d34e2eb578d12ba771cd747fd48680aa31"
+    }
+  },
+  "original_anchor": {
+    "run": "47350839421",
+    "case": "contact-H040-fixed-sync-return105-checked-frame-G5-continuation",
+    "source_sha": "eee8f81fe52866a9e148b4eec0503c0db5d3f720",
+    "receipt_path": "results/runs/47350839421/extension-1-contact-H040-fixed-sync-return105-checked-frame-G5-continuation/run.json",
+    "receipt_sha256": "8dae7739877e17a2da8da8accbd8585e5d8b573e9024452f83e38e60ae480bfe",
+    "producer_solver_step": "failure",
+    "producer_sha256": "57349588d133c6d14d00d41472693b310bdb74d8feb2f1152b9980f97635bdd9",
+    "producer_plan_sha256": "d6788caee6c4b5cb18638efd049485ac07e263b978582224662d054671d932a7",
+    "artifact_id": 15876157979,
+    "zip_bytes": 86661260,
+    "zip_sha256": "efcbae79801ad337a95f936610519902c61c47cbc0c4cc94ddbf76db4906d3a2",
+    "pointer": "fields/h040-fixed-sync-123/current_49cc921e67955a2b6cedf1e330f783d65e23076d6de4957e30fa61943b5f7777/progress.json",
+    "members": {
+      "failure_small.json": "1cd4c39c9703afc57b033f8b1880fe208c250fbbb7a5fb727965c97006a89383",
+      "single_force_progress.json": "8c709e4b886914c6247862fba46053b7d2e1b081fd14df3fb41791f0dd33e182",
+      "captured_native/capture.json": "4bbe9f62ad586d54019d4ac240495746164cddcc0c1d0bcebc7a30b26e59b58c",
+      "frame_identity_audit.json": "c184ff7dafd605f0e6d0513d90f7117903bc8204d2fc12be0e1d64c510d7b6b3",
+      "frames.json": "5741bb349050fb2c886bb79960cd8a0179da38cf222f83ac13ee8510bdce44b0",
+      "fields/h040-fixed-sync-123/current_49cc921e67955a2b6cedf1e330f783d65e23076d6de4957e30fa61943b5f7777/progress.json": "6ee5a04fb3e6ff047c49560ca097e580539d912ece76b57ab19e622db61bd1bb",
+      "fields/h040-fixed-sync-123/current_49cc921e67955a2b6cedf1e330f783d65e23076d6de4957e30fa61943b5f7777/states/a723e03209acc2c8aeb8a64aaacf853050d239802ce67d0b751aeaae7a83044e.npz": "a723e03209acc2c8aeb8a64aaacf853050d239802ce67d0b751aeaae7a83044e",
+      "fields/h040-fixed-sync-123/current_49cc921e67955a2b6cedf1e330f783d65e23076d6de4957e30fa61943b5f7777/saved_g5_d62de2a48b42645da032f611c493488e43879a338724fc321042d7140d55c412.npz": "2a2d1ce34a28b4284f36551bb101e741373cd2021322181d04399aa69231c167"
+    },
+    "shell_gradient_sha256": "d844a1b428296d4e87b90f2ea0d9f126852751b919107a5029155cabded78780"
+  },
+  "stage": "accepted actual G5 field",
+  "timeout": "Most recent G5 iterate and its 639 shell derivatives are saved",
+  "last": {
+    "origin": 123,
+    "direction": "decreasing",
+    "theta_deg": 105.00000000000001,
+    "x_sha256": "75ee5f7a3ca71528022133c211e3b95e819abc7095e736fe6d32f1cb92e46cef",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "raw_shell_g_sha256": "cb24f0b08815e99592b030226325c4748af7b36235d13ae9ae4756d3641de0c0",
+    "shell_coordinates": 639,
+    "complete_allowed": 632,
+    "independent_spring_travel_coordinates": 0,
+    "earlier_g_inf": 1.0481867713611044,
+    "g_inf": 0.14197770865435505,
+    "earlier_U_J": 0.04310427424764544,
+    "U_J": 0.04267031163902049,
+    "finger_N": [
+      2.857431829049089,
+      2.8574318466171924
+    ],
+    "upper_drive_torque_Nm": -0.027266670756993662,
+    "lower_drive_torque_Nm": -0.021502097898852164,
+    "stationarity_accepted": false
+  },
+  "previous_tile_cache": {
+    "budget_bytes": 7340032000,
+    "free_reserve_bytes": 2147483648,
+    "hits": 36311,
+    "misses": 19035,
+    "source_bytes": 12835203648,
+    "compressed_bytes": 7339900658,
+    "bytes_read": 176154016158
+  },
+  "continuation_scope": "Restore the latest field and its saved G5 gradient through the original producer's continuation argument. A larger optional disk cache retains the original free-space reserve. The source, tolerance, control and terminal checks retain their original definitions."
+}
