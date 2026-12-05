@@ -1,0 +1,9 @@
+{
+  "attempted_iterates": 65,
+  "physical_HVPs": 195,
+  "physical_HVP_seconds": 1013.5088222079997,
+  "selected_owner_kinds": {
+    "('amplitude_H010_measured_chord_column_4f20805d', 'Source')": true
+  },
+  "active": true
+}

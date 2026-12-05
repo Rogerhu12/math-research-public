@@ -1,0 +1,27 @@
+{
+  "field": {
+    "member": "point/states/202c7008a0bc17e81c2f8a8d050851f2a9b6547defdde6940954394a2375f0bc.npz",
+    "x_sha256": "202c7008a0bc17e81c2f8a8d050851f2a9b6547defdde6940954394a2375f0bc",
+    "npz_sha256": "6a891fa7c62a3b1203b8def2878c12e62cef05556dacd0c40a9b5fc27395119e",
+    "iteration": 95
+  },
+  "numerical_owner": {
+    "node_contract": "b1f78f74135840c44c75069c6d114db203bf1a0d781835312f5a5caca9a069fa",
+    "original": "bc8c89c2fe55d6a42da4338b3dfc3d3d72ffc3d8123fa8cb783cfc15634811b0",
+    "actual_previous_parent": {
+      "iteration": 24,
+      "member": "points/H150_h010-well30/states/7b74011389cffa85a94418ff355e8a9d988fbccb63596411cae3848009696038.npz",
+      "npz_sha256": "50bc2985562a29a707b0666671bab0ea9a542be0ff17b9308ac1b95b77956a22",
+      "x_sha256": "7b74011389cffa85a94418ff355e8a9d988fbccb63596411cae3848009696038"
+    },
+    "source_layout": "ba0b86ddf85c2d0574b77e03faa0bbea57a474174ee598e1e34ea3de0867d2e3",
+    "physical_state_sha256": "202c7008a0bc17e81c2f8a8d050851f2a9b6547defdde6940954394a2375f0bc",
+    "coefficient_count": 3735,
+    "reduced_dimension": 3728,
+    "reduced_basis_sha256": "2a79dbf8c25564d4ceac701d4581efbb72b77b98d75d15e558198ab9a894acd5",
+    "original_corrector_sha256": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "energy_unit": "N_mm"
+  },
+  "G3_projected_inf": 0.00010624471455232141,
+  "archive_sha256": "90253cc8e1df15109e10fe355a892c9ea7acbe9231bc72a2452220de8ca4ec2e"
+}
