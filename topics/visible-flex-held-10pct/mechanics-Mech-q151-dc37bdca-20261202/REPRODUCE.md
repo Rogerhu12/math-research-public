@@ -971,3 +971,17 @@ node scripts/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805
 ### 第186a批容量恢复
 
 两份`exact_*_metadata*_185_4f20805d.json`计划登记158条同正文相对链接，普通文件原件保留。原归档脚本仅把运行号截止改为47483000000、小正文下限改为1000字节；其余筛选、SHA和历史恢复不变。本批无力学计算；实际应用记录与科学186输入分别登记。
+
+### 第186批：实际手持场、释放和自由方位整圈
+
+本批四条完整命令及参数摘要见 `results/source_receipts/public_batch_186_inputs_4f20805d.json` 与 `parameters/extension_jobs_4f20805d.json`。0.6 mm固定／自由从原30°位形先完成未读完的独立源，再续至首圈返零；0.8 mm固定／自由50°从实际K16场扩至K20；0.6 mm独立80°保留真实4096角源；0.2 mm五个半幅场从各自预算末态继续。已有驻点不重求，旧切线仅用于搜索，接受每步仍用真实能量和梯度。
+
+从本工程目录运行各接收脚本即可由登记的原JSON／CSV重新生成正式小结果，无新壳积分：`scripts/receive_H060_fixed_free_actual_first_30_and_independent_pressure_80_4f20805d.mjs`、`scripts/receive_H080_fixed_free_out50_K16_actual_phase_837_4f20805d.mjs`、`scripts/receive_H060_soft_free_270_actual635_waist_and_polar_releases_4f20805d.mjs`、`scripts/receive_H060_first5_measured_F2p5_stationary_response_4f20805d.mjs`、`scripts/receive_D150_actual_step5_complete_return_to_zero_4f20805d.mjs`；具体源提交、工件号、逐件SHA与根端复演摘要均在本批输入收据。D150原272043字节清单按Git对象核对，恢复大清单只在Git工作区进行。
+
+`parameters/exact_canonical_first5_registered_metadata_links_185_4f20805d.json`列出107个相同元数据副本及四个保留的普通文件；改为仓内相对链接后，原路径仍读到完全相同的正文。旧清单归档的实际应用量见 `results/source_receipts/archive_185_applied_directory_4f20805d.json`，所有原正文仍可按不可变提交恢复。
+
+另51个新回件中的精确副本见 `parameters/exact_owned_measured_metadata_replays_after_185_4f20805d.json`；23个原目标保持普通文件，额外净减984033字节。两组158条链接的目标都不在替换列表中，原路径、正文和数值身份不变。
+
+新增92份相同正文副本的相对链接计划与归档后容量记录见本批输入收据。
+
+The same restore script also verifies the three exact diagnostic catalogs.

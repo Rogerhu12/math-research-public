@@ -1,0 +1,307 @@
+{
+  "schema": "q151-exact-git-fold-block-index-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "e0f9d531b2ea19f4e32a32b5f3101934dfa6e24e",
+  "files": [
+    {
+      "path": "results/runs/47110704060/extension-1-fold-source-a90-actual-K49-to-K65-G3-G5/output/G3/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "feaca8e14d030276731bb25ef31d3ec32f49b3c1",
+      "sha256": "b89b1e90d55ed003f9743a3c926e4ad458a9723504a63270125427b68e1a9db1"
+    },
+    {
+      "path": "results/runs/47110704060/extension-1-fold-source-a90-actual-K49-to-K65-G3-G5/output/G5/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "707f970ea0b788341975c7ee538f7f3c31e42d85",
+      "sha256": "a53eaab5bd8919a8be0b946a8d1b171b4e00123aabe4238a49eb32b684e0d19d"
+    },
+    {
+      "path": "results/runs/47141520823/extension-1-fold-source-a60-original-48ring-K49-to-K65-G3-G5/output/G3/segment-000/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "25887c6b6bcf338618cb8ea53484e8cb0cb154ad",
+      "sha256": "166885e4d15b93a8d520579e3c67dcc20bb5ffb7ed1d9936e1d98aebb4501cff"
+    },
+    {
+      "path": "results/runs/47141520823/extension-1-fold-source-a60-original-48ring-K49-to-K65-G3-G5/output/G5/segment-000/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "17d1dafae26f06d7252cb94a86732733e1469103",
+      "sha256": "89a25ac235cd3bb2fcff4f26d31f73c5eebcd05b51d5528622becc1c80871bcb"
+    },
+    {
+      "path": "results/runs/47149935428/extension-1-fold-source-a45-original-48ring-K49-to-K65-G3-G5/output/G3/segment-000/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "c681c2557b67429f5a54ae057f4eb160d923b606",
+      "sha256": "cb7c9485e1f2bd0b469bc19832a4715884c20084b443b44a663eb475b9621610"
+    },
+    {
+      "path": "results/runs/47149935428/extension-1-fold-source-a45-original-48ring-K49-to-K65-G3-G5/output/G5/segment-000/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "a29b135245742480a5296ee3c64e0d064e6f9b36",
+      "sha256": "e0cfefdbc92f9c7e80abd1f24764466aa198e4a49d05a2f62f93ffe973d66e4f"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-fold-a60-original48-actual-K65-lower-one-percent/output/points/force_minimum/G3/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "282f9b8040c502279ea9528d8916cb306ce5767b",
+      "sha256": "efa5caf84a85d1df83ca86fc4ee05d7b8c11d54b8a830e6bd0c7fc455e5a7946"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-fold-a60-original48-actual-K65-lower-one-percent/output/points/force_minimum/G5/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "f05578f8fbb0d354350790bca53dbcb3b7c50315",
+      "sha256": "91c995ca1bd08aabb1c62955bec3c80cf32dcc4db713c00e4d1fd1047e243bce"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-fold-a60-original48-actual-K65-lower-one-percent/output/points/minimum/G3/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "4d55201cc27af7d0c58133a3a28e14bb3da8bd62",
+      "sha256": "e65e4867e6d08c98e932759035e278dca1635f0400efa5902be442e95bd6585b"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-fold-a60-original48-actual-K65-lower-one-percent/output/points/minimum/G5/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "845e90f8ff87d9af29d9466c037c3209137ae2c5",
+      "sha256": "aa2ef119e82c17b216f7953a1f6384ca5988ac74dff61d7a01d46ec55e4e0364"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-fold-a60-original48-actual-K65-lower-one-percent/output/points/saddle/G3/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "d97b5f20bb2f87e7000e63e5007d1c083868e783",
+      "sha256": "5c975c2cbc520e35ac74d793245cec3fdb728bd1adf202582cea638df2aceed5"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-fold-a60-original48-actual-K65-lower-one-percent/output/points/saddle/G5/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "be5f119cf317ba774ef382fc0b98afec2c5dd125",
+      "sha256": "f772fdb8a7a9e6ad78f627fabba9aebe3fb713976d608561fc9b66e8d46fc2fc"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-fold-a60-original48-actual-K65-upper-one-percent/output/points/force_minimum/G3/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "7382387dedc77149040ce910b5a9c059a9895cf7",
+      "sha256": "9d36fc2f598e9b4388a8215cc07fb33ad064ef4942ee858c822e91c13f8c064c"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-fold-a60-original48-actual-K65-upper-one-percent/output/points/force_minimum/G5/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "ef132a246220e57333da694f748418882a0c24e4",
+      "sha256": "098f62f95bda738f6e6295d999a693af706fad432ac3c1e04daaf070669c9d76"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-fold-a60-original48-actual-K65-upper-one-percent/output/points/left_probe/G3/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "c297a27f787dc4ce71671577f4c14626d1fc015f",
+      "sha256": "981730bf94229d9bc1cf13035d71a0aaf2df7f96d67c93698f2dbdb05d0f4298"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-fold-a60-original48-actual-K65-upper-one-percent/output/points/left_probe/G5/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "0938bc6331706e7262dace2df723be84884d5496",
+      "sha256": "2e41121a910335f9b96472cbca27a443f3b51fadc07ef242b5500be39569e2ad"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-fold-a60-original48-actual-K65-upper-one-percent/output/points/right_probe/G3/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "c706183983dea2a5a9703a79d120fdf3df3c29bb",
+      "sha256": "e9e9b3c6a28697ff0ec24144ad06067c5968b5ca9d895aff06d839f15ff90405"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-fold-a60-original48-actual-K65-upper-one-percent/output/points/right_probe/G5/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "294c7c4897110db70f323bcd1b3a0a974be24d05",
+      "sha256": "64d5f73665eae93e3e4638161e66c394b5c3b0d6a35288b839aa2dad55940652"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-fold-source-a30-original-48ring-K65-to-K81-G3-G5/output/G3/segment-000/states/blocks/full_section/index.json",
+      "bytes": 26398,
+      "git_blob": "0c9de167eb7ac9597c016c0454b9be4fb37a0ecf",
+      "sha256": "16efd26b62e46d1f36cde2396aaeecf74c491b883388247affc091314a93879e"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-fold-source-a30-original-48ring-K65-to-K81-G3-G5/output/G5/segment-000/states/blocks/full_section/index.json",
+      "bytes": 26398,
+      "git_blob": "de077e3cfb4815b9c8282de76d76646128c63f43",
+      "sha256": "9637478b425e565f29d880d9c73e2c925fe6ab65e98813de504d29d0922aa5a9"
+    },
+    {
+      "path": "results/runs/47170403207/extension-1-fold-a45-original48-actual-K65-lower-one-percent/output/points/force_minimum/G3/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "fee7c1d098ddfa26b63ddf5f559cb00b878e9fb3",
+      "sha256": "6be3e026f61935094be3aa03b28a37b23bbba0480e16d7f34a15ee36fa36dabc"
+    },
+    {
+      "path": "results/runs/47170403207/extension-1-fold-a45-original48-actual-K65-lower-one-percent/output/points/force_minimum/G5/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "e022d662fdc201cd7d1a7d9cb6d8456681fe8374",
+      "sha256": "ff3994874ee9212323732747ea835164974dc597941786a180c01ed26876b827"
+    },
+    {
+      "path": "results/runs/47170403207/extension-1-fold-a45-original48-actual-K65-lower-one-percent/output/points/minimum/G3/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "23b38f0b8759c1dd4406829f5cafc5f59cab69a4",
+      "sha256": "45b0d077fa05fac88316852b6160489a288cfe34a0216fc3af9ac11893c89e35"
+    },
+    {
+      "path": "results/runs/47170403207/extension-1-fold-a45-original48-actual-K65-lower-one-percent/output/points/minimum/G5/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "651797c7d9b192ee35c9e8ebfb2479144b7fe592",
+      "sha256": "4b737b1f2cc83679e2218ccc428d5917b62e91ea776974f3bbb8f2e005a20090"
+    },
+    {
+      "path": "results/runs/47170403207/extension-1-fold-a45-original48-actual-K65-lower-one-percent/output/points/saddle/G3/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "badc561e510850d76f767d11cdd2e9a5d1599174",
+      "sha256": "249318fa76180af4ed28e59ca9ccc6912cc421c94a276f67b261450078dffb15"
+    },
+    {
+      "path": "results/runs/47170403207/extension-1-fold-a45-original48-actual-K65-lower-one-percent/output/points/saddle/G5/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "ae8d56e7dd450425460909a44a5c0f5e9349fff9",
+      "sha256": "1a79ca251220af6e9d75e6fde6497607959ffe7a0db0b663d481f773aa5c9678"
+    },
+    {
+      "path": "results/runs/47170403207/extension-1-fold-a45-original48-actual-K65-upper-one-percent/output/points/force_minimum/G3/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "4bb98224d0ac6d6f2a788d7b65969e6ae8ece7e4",
+      "sha256": "ce630dcf55f845d36c1dffa93c59936e3ff966acc2b317b4a2c0036bedc28754"
+    },
+    {
+      "path": "results/runs/47170403207/extension-1-fold-a45-original48-actual-K65-upper-one-percent/output/points/force_minimum/G5/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "20198dbb409cfefc078502d28156d3d3e3b24b2d",
+      "sha256": "3b91c2fbdaeb741ac3371e87388491f4ae43d6599282153d5ea5d857f2144a31"
+    },
+    {
+      "path": "results/runs/47170403207/extension-1-fold-a45-original48-actual-K65-upper-one-percent/output/points/left_probe/G3/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "e217b3e794d2d2dc48b1e32f0ce8d33595883003",
+      "sha256": "c271ad623d040a943c4d3429ed2b678d1596b79fde680f66098818c461686e5c"
+    },
+    {
+      "path": "results/runs/47170403207/extension-1-fold-a45-original48-actual-K65-upper-one-percent/output/points/left_probe/G5/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "62e77b0ae30f76f4d405d0f31cfae4fb0451a326",
+      "sha256": "b5ec1d49aef17c7f1ffcddcbefe2b01245d99b72116162bc6f6b35f46a3fccb3"
+    },
+    {
+      "path": "results/runs/47170403207/extension-1-fold-a45-original48-actual-K65-upper-one-percent/output/points/right_probe/G3/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "e636997906524b22097a168204c8739805d32ae3",
+      "sha256": "88fa69690d29f2ad19a8665d450b72cfa6f8005b48b4ff6d0b7fe38a96107769"
+    },
+    {
+      "path": "results/runs/47170403207/extension-1-fold-a45-original48-actual-K65-upper-one-percent/output/points/right_probe/G5/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "47662a7792301d9c6da85df7ddf063277ea64610",
+      "sha256": "c697180a34c6caedb03b00dcb7ffdebf5d40ee64da4b05c4d2c9a9a7b54369ff"
+    },
+    {
+      "path": "results/runs/47213375578/extension-1-fold-a60-original48-K65-M7-continue-actual-G3-budget/output/G3/states/blocks/full_section/index.json",
+      "bytes": 30736,
+      "git_blob": "e4263f0c933421b13ce27248cbed57bbfaf69cd8",
+      "sha256": "f9ab93dfedeb4d5f78843ebbb47cb915ed4597920dff28507cf986ac2599be75"
+    },
+    {
+      "path": "results/runs/47213375578/extension-1-fold-a60-original48-K65-M7-continue-actual-G3-budget/output/G5/states/blocks/full_section/index.json",
+      "bytes": 30736,
+      "git_blob": "1e17147c398aff42a8e2de8af31a6af9606f7388",
+      "sha256": "ce82a1f1259872d443540b909c37b7b1876eba609c8a0ee5c041fadfdace91be"
+    },
+    {
+      "path": "results/runs/47238973475/extension-1-fold-a90-original64-K65-M7-continue-actual-G3-outer-budget/output/G3/states/blocks/full_section/index.json",
+      "bytes": 30736,
+      "git_blob": "8971dee7b6c7fde6122eb1dd6fb0c8a31d9eb11e",
+      "sha256": "b42058f9ad227afec57a4954e7ffcf95576df8253592ade5c11b65481c6bd78c"
+    },
+    {
+      "path": "results/runs/47238973475/extension-1-fold-a90-original64-K65-M7-continue-actual-G3-outer-budget/output/G5/states/blocks/full_section/index.json",
+      "bytes": 30736,
+      "git_blob": "a538f7222753cf3f209be7b1d799330471def627",
+      "sha256": "fa74d2d3f334b978b6d4968adbf18ddfcc08c6814da2e856a0c67ea7b6ce835c"
+    },
+    {
+      "path": "results/runs/47247251839/extension-1-fold-a30-original48-K81-M7-continue-saved-G3-outer12/output/G3/states/blocks/full_section/index.json",
+      "bytes": 46254,
+      "git_blob": "56182b0461649a3f6a118b3648b63acb9b88ebc4",
+      "sha256": "ab5aa64c7f07163bf22662bea7873f79c5dc36e21bee2261a850cd3d3d37c1b4"
+    },
+    {
+      "path": "results/runs/47247251839/extension-1-fold-a30-original48-K81-M7-continue-saved-G3-outer12/output/G5/states/blocks/full_section/index.json",
+      "bytes": 46254,
+      "git_blob": "c0cbc598879958bdaba90a09761525d83b5be0b2",
+      "sha256": "61f95f07aade0d3c60fed0dbe5380005bc04e4562ad837e13718d9a60a03cf64"
+    },
+    {
+      "path": "results/runs/47247251839/extension-1-fold-a45-original48-K65-M7-continue-saved-G3-outer12/output/G3/states/blocks/full_section/index.json",
+      "bytes": 30736,
+      "git_blob": "62fdb1cad036f6c66520a6c0498baf2e146571b8",
+      "sha256": "0db178edd7a860e623a99952c9c65e1b8358ffededa98186c16b20f29a541a78"
+    },
+    {
+      "path": "results/runs/47247251839/extension-1-fold-a45-original48-K65-M7-continue-saved-G3-outer12/output/G5/states/blocks/full_section/index.json",
+      "bytes": 30736,
+      "git_blob": "f3f89be0aa890d9d2098dc23510b8f79e0f566ac",
+      "sha256": "9b2494b82f3c04ce73fd29f6cdef0269d3cb55738940709cd647f0ae21dec1b8"
+    },
+    {
+      "path": "results/runs/47249054908/extension-1-fold-a90-original64-K65-actual-near-full-M7-to-M9/output/G3/states/blocks/full_section/index.json",
+      "bytes": 47712,
+      "git_blob": "5a4996fe72ac654a86411099c1beeb8bec1c34d3",
+      "sha256": "0afdec14420770962b1354423da33883078b3be0e0da5d37ba9b7b5bafce8315"
+    },
+    {
+      "path": "results/runs/47288469971/extension-1-fold-a90-original64-K65-actual-near-full-M7-to-M9-resume-G3/output/G3/states/blocks/full_section/index.json",
+      "bytes": 47712,
+      "git_blob": "9e31ec31396898d68c8cd24ed6716df701d3ae07",
+      "sha256": "14aeaa0946df146255b9ffa64f1a8818c0aa1a97ec6b8589394afacc333f905c"
+    },
+    {
+      "path": "results/runs/47288469971/extension-1-fold-a90-original64-K65-actual-near-full-M7-to-M9-resume-G3/output/G5/states/blocks/full_section/index.json",
+      "bytes": 47712,
+      "git_blob": "aa2a945b7054fbd5bc4ba52df0698567ecd75717",
+      "sha256": "ccda273686d172f970993b94613fb20f503574da25c68f189a1d7f782118531b"
+    },
+    {
+      "path": "results/runs/47311366441/extension-1-fold-a90-h005-K65-M9-plus-24-measured-material-directions-actual-two-roots/output/points/minimum/G3/states/blocks/full_section/index.json",
+      "bytes": 48198,
+      "git_blob": "5894680662600338ab485798c9d9b4bbd76ffa96",
+      "sha256": "ab91e62c0a062bad953325abdd9c76530c0bacc436cf600bed888ee2a1a20185"
+    },
+    {
+      "path": "results/runs/47311366441/extension-1-fold-a90-h005-K65-M9-plus-24-measured-material-directions-actual-two-roots/output/points/saddle/G3/states/blocks/full_section/index.json",
+      "bytes": 48198,
+      "git_blob": "defc1ae962a8e9ed5d60fa29ef28c37fc63105a0",
+      "sha256": "7cc502fbfc87c88488cbeb2c413948c729affff7ae789a2c969d312454adaf40"
+    },
+    {
+      "path": "results/runs/47319565190/extension-1-fold-a30-original48-K81-M9-continue-actual-G3-budget/output/G3/states/blocks/full_section/index.json",
+      "bytes": 72498,
+      "git_blob": "a4a66d2f3889811bf47bef4301d9fa5306f230ea",
+      "sha256": "fca90956df292942ee86a532b3091ef97a943147dac2891b17fd001c08920ff1"
+    },
+    {
+      "path": "results/runs/47319565190/extension-1-fold-a30-original48-K81-M9-continue-actual-G3-budget/output/G5/states/blocks/full_section/index.json",
+      "bytes": 72498,
+      "git_blob": "cc75720930668cc6987b59355307fe27d7ed65e1",
+      "sha256": "ff29c18d1458afb04b5059f0c350757a014d754b997ea14d60e4b0c460b019ae"
+    },
+    {
+      "path": "results/runs/47319565190/extension-1-fold-a45-original48-K65-M9-continue-actual-G3-budget/output/G3/states/blocks/full_section/index.json",
+      "bytes": 47712,
+      "git_blob": "831528353902e09283a050a9323216c0da271c68",
+      "sha256": "9f679744915707f4bd76a6faf30d79b68a8d3cfd32b927bf528bac7372285b75"
+    },
+    {
+      "path": "results/runs/47319565190/extension-1-fold-a45-original48-K65-M9-continue-actual-G3-budget/output/G5/states/blocks/full_section/index.json",
+      "bytes": 47712,
+      "git_blob": "8441e5a52bdd58393749bc3e92a1f32b771df3bc",
+      "sha256": "79cca4375635e44956545e052387c20ebb361d0ab42848a60a29329b990eedc4"
+    },
+    {
+      "path": "results/runs/47342392457/extension-1-fold-a45-original48-measured-material-center-parent-source-replay/output/G3/states/blocks/full_section/index.json",
+      "bytes": 48198,
+      "git_blob": "9ddcd2522e4ab9882d5263a2e004745bb385958d",
+      "sha256": "bb518cb3de41e7fc7ed5c376e2b1c06e9e300760522149b9de5c96677589f665"
+    }
+  ]
+}

@@ -1,13 +1,105 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension186a storage recovery only. Replace158 exact owned metadata copies with same-content relative links; archive old owned run-manifest bodies on the present source commit through ordinary Git. Late measured returns raised the live directory over its limit. No mechanical solve is requested, and the prepared scientific186 request remains unpublished until the actual storage result is checked.",
+  "purpose": "Extension 186: continue H060 fixed/free chronological hand loading from its actual 30-degree field; refine H080 fixed/free50 radially from its own K16 field; continue true G5x4096 H060 independent80 trials and H020 five actual half-amplitude fields. Receive actual H060 hand/release fields, H060 first5 material refinement and the complete D150 phase cycle. Exact metadata links retain original bytes; existing physics and gates are unchanged.",
   "jobs": [
     {
-      "name": "archive-old-owned-run-manifest-bodies",
-      "script": "archive_old_owned_run_manifests_4f20805d.py",
       "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_first_phase_and_chronology_4f20805d.json",
+        "--plan-sha256",
+        "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--through-index",
+        "144",
+        "--release-action",
+        "register",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H060_fixed_free_actual30_to_return_4f20805d.json",
+        "--resume-sha256",
+        "2fd0ce748838e6d91c251ba784baaba1927a11126a103b0c6b42679a29f4ff64"
+      ],
+      "name": "contact-H060-fixed-free-actual30-through-first-return-with-current-G5-products",
+      "script": "contact_H060_first_return_after_30_current_products_4f20805d.py"
+    },
+    {
+      "name": "contact-H080-fixed-free-out50-actual837-to1041-K16-K20-fine-kp256",
+      "script": "contact_H080_fixed_free50_measured_phase_K16_K20_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H080_fixed_free50_measured_phase_K16_K20_4f20805d.json",
+        "--registration-sha256",
+        "f34c4cd4a16223e4dde2d3794d444fa0deae02cb09cfb43da902637edc82ec57",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_fixed80_two_radii_actual_12_phase_4f20805d.json",
+        "--plan-sha256",
+        "c342725400783daa0c22925e511172ed41be627b42f533f8e92ad9abaf355d37",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "2",
+        "--kernel-cache-mib",
+        "14000",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H060_fixed80_4197_shared_trials_4f20805d.json",
+        "--resume-sha256",
+        "58d30d8eae3bf97e57f6a34caab626d759a75db24869b63e90bef3b8b12862e6"
+      ],
+      "name": "contact-H060-fixed80-two-pressure-radii-4197-shared-G5-from-real-budget",
+      "script": "contact_H060_fixed80_4197_shared_trials_4f20805d.py"
+    },
+    {
+      "name": "H020-five-half-fields-short-G3-search-from-measured-force-and-inverse",
+      "script": "amplitude_half_fields_measured_force_inverse_search_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H020_five_measured_half_fields_next_current_source_search_4f20805d.json",
+        "--plan-sha",
+        "1c30c5f97ab9d5db2b81c4fa0208c3f2968c75b5083a63a7c833ccdfb96c8000",
+        "--minutes",
+        "269",
+        "--max-steps",
+        "120",
+        "--resume",
+        "47468397611/1/H150-h020-five-actual-half-fields-mapped-source-trial-energy-resume/15917333518/4d71882c9a6f39d1f389cbe5249243a6c006d3fdceb05b6867739dcf93a0556c"
       ]
     }
   ]

@@ -1,0 +1,101 @@
+{
+  "run": "47464102611",
+  "case": "contact-H060-soft-free270-measured635-two-releases",
+  "source_sha": "c5ca487f78a847cfd1ffa19e4bb521f94c71d904",
+  "producer": "4f097dc59f28e807bfa5469f8f50d6b3f9fb4f826a991e7ab05c8d53ccaa0eca",
+  "job": {
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--registration",
+      "{task}/parameters/contact_H060_soft_free270_release_actual635_4f20805d.json",
+      "--registration-sha256",
+      "edb6798433f2e55fb53660d9c381c616757fd548681e607614489a15c61ceb8d",
+      "--minutes",
+      "270",
+      "--kernel-cache-mib",
+      "14000",
+      "--tile-rings",
+      "4"
+    ],
+    "name": "contact-H060-soft-free270-measured635-two-releases",
+    "script": "contact_H060_soft_free270_release_actual635_4f20805d.py"
+  },
+  "receipt_path": "results/runs/47464102611/extension-1-contact-H060-soft-free270-measured635-two-releases/run.json",
+  "receipt_sha256": "d2cf2f078452bbbc2a6082465733705dfa59bd2b44ea0b886acd0da310fc1da4",
+  "receipt_bytes": 5211,
+  "artifact_id": 15917373197,
+  "zip_bytes": 80369,
+  "zip_sha256": "902e8510109b5f0393f5984aa3cffb074c4341732b941438792100a94507e637",
+  "members": {
+    "release_source/054-polar/39d6733206b25a3c019b10ff9bca63b96c75d384fcce0b247a41bd9b57a2025e.npz": {
+      "bytes": 243,
+      "npy_raw_payload_sha256": {
+        "mode.npy": "58544f5cf27dd23d8d9cdcfe0719764be6d66e5ae26732773f913f27edf68bea"
+      },
+      "sha256": "39d6733206b25a3c019b10ff9bca63b96c75d384fcce0b247a41bd9b57a2025e"
+    },
+    "release_source/054-polar/90b16ec9ea904f32dade77aceda47e28ea76fce6074ae269ac553c798e656124.npz": {
+      "bytes": 5152,
+      "npy_raw_payload_sha256": {
+        "mode.npy": "8e168812d5bb6f929eed20bba06554d277b57a8f07e69562dd3aa7538767995f"
+      },
+      "sha256": "90b16ec9ea904f32dade77aceda47e28ea76fce6074ae269ac553c798e656124"
+    },
+    "release_source/054-polar/b10064b2cc668f2253b088ec99b55d550614b72682d1973665205a8b7ba77243.npz": {
+      "bytes": 5298,
+      "npy_raw_payload_sha256": {
+        "extra.npy": "4d825ba2dd4fc1c4191d432314185a0b361eaee7f36b18e1c33da349c6b51822",
+        "x.npy": "76d56046acacd35f1742e40b352915b8a0a95f23921274183c3221d200980059"
+      },
+      "sha256": "b10064b2cc668f2253b088ec99b55d550614b72682d1973665205a8b7ba77243"
+    },
+    "release_source/054-polar/b8c3d961ca125d070d2607d802f45ccf8deca7de0ee6523d4ee6353cdfc6f923.npz": {
+      "bytes": 5459,
+      "npy_raw_payload_sha256": {
+        "extra.npy": "b5f4fc9eb058d3ca4e13bea091673a6ef08a2bd4953deecedbfd06d293818155",
+        "x.npy": "00c37015a988675db267e80bb94f0e68624f9be3c46e8985cdcfcdc481bcfe72"
+      },
+      "sha256": "b8c3d961ca125d070d2607d802f45ccf8deca7de0ee6523d4ee6353cdfc6f923"
+    },
+    "release_source/054-polar/c3c0753168cb3dac6c19ee2ce16cd1753385c6aa7432ca03b6ab059d2df9e448.npz": {
+      "bytes": 5315,
+      "npy_raw_payload_sha256": {
+        "extra.npy": "695513653fdd3a7cd7b0aa4a8477ae88b97df0106ba2fe17e8e48dd01986a82a",
+        "x.npy": "db4641493132abdc54b6a09454bec68329bfdce1eca1ffaed6a71ca0af180375"
+      },
+      "sha256": "c3c0753168cb3dac6c19ee2ce16cd1753385c6aa7432ca03b6ab059d2df9e448"
+    },
+    "release_source/054-polar/progress.json": {
+      "bytes": 85417,
+      "sha256": "1c26c356b3ff264505cf4666608f3a22770960a53ca4ee30cc289502bfa2b144"
+    },
+    "release_source/054-waist/1ba99d83dbe58a1780fa9c24d7de1ae11f09e9fdcd9d9e6baac428ec3e09b562.npz": {
+      "bytes": 5184,
+      "npy_raw_payload_sha256": {
+        "mode.npy": "94d333e36fd79b33227c57e8ebe203ef5383fa06dbd9dc59d2ac364d2bf17007"
+      },
+      "sha256": "1ba99d83dbe58a1780fa9c24d7de1ae11f09e9fdcd9d9e6baac428ec3e09b562"
+    },
+    "release_source/054-waist/dc56b22c26fa8cccc3426fcf34f057f00ca5631c03cbac6f2b9b1aa29b5c4ba0.npz": {
+      "bytes": 5194,
+      "npy_raw_payload_sha256": {
+        "extra.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "x.npy": "01d1ba2ad1a9d5c2290b02800f2841d4bef81566044d07244b9feb617b0ec2d1"
+      },
+      "sha256": "dc56b22c26fa8cccc3426fcf34f057f00ca5631c03cbac6f2b9b1aa29b5c4ba0"
+    },
+    "release_source/054-waist/progress.json": {
+      "bytes": 42007,
+      "sha256": "1b03674c20491220cf4be5cb98d18ac35843fdf0f9b30b80ddf9e42931146950"
+    },
+    "releases.json": {
+      "bytes": 28424,
+      "sha256": "7b8712202ee2c20f1eb1dce6a086c3e9d0c9b8a89fcf4a22fc388993456a3e7a"
+    }
+  }
+}

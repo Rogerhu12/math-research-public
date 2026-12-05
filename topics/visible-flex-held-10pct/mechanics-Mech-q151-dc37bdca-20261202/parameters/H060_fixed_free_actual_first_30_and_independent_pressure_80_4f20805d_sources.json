@@ -1,0 +1,82 @@
+[
+  {
+    "directory": "results/runs/47458606490/extension-1-contact-H060-fixed-free-actual25-current-material-to-first-return",
+    "manifest_bytes": 29892,
+    "manifest_sha256": "3419fb7bda0f168a1f3f9e78fd8d7df85a527680be0e3ea0efe04fe0dddb7b5d",
+    "producer": "05e44c55503f09f7054b4b1b528509524707c5a5d081b24011d592cebc15bc70",
+    "run": "47458606490",
+    "case": "contact-H060-fixed-free-actual25-current-material-to-first-return",
+    "source": "1b83c35657056d9387dded44cc92ed5285a83e69",
+    "archive": {
+      "id": 15917651315,
+      "bytes": 134004190,
+      "sha256": "79a55f2908e26c97e797c6fb429e1ed736a23feb06dc9d33e5549b18c83f8107"
+    },
+    "members": {
+      "source_path_progress.json": {
+        "bytes": 10699,
+        "sha256": "7ee6f210fe5a4e4b88f6277450a151525232f5dc5a0b7f6e342aea1c0aa858c2"
+      },
+      "phase_history_status.json": {
+        "bytes": 2124,
+        "sha256": "ecd1e7cc815f2101def2839d3e1cce39b42d720f3f8aff2cf41444b7b1ee0056"
+      },
+      "source_step_005.json": {
+        "bytes": 4790,
+        "sha256": "2afffd9c29f0f117c41063848607b8c0df481878c329553381f9c751cf9d95f0"
+      },
+      "source_step_006.json": {
+        "bytes": 4573,
+        "sha256": "a0ec37e9206a1de8d8b3eb89a2dd10341e5ae33f8a14e655fca4abe667441667"
+      },
+      "previous_material_H/selected_endpoint.json": {
+        "bytes": 527,
+        "sha256": "f961003a5a101b24ddd7cef58de4b5e6a3f565bb2cfe31bf96d4d898edffb6ce"
+      },
+      "source_transport_actual_pending_gradient.json": {
+        "bytes": 686,
+        "sha256": "9ec26c27c26c9f1e4ae6d604a69f367d4f3a198f61dee08346f0f483862c300d"
+      },
+      "source_faces_005_source_predecessor.json": {
+        "bytes": 24544,
+        "sha256": "26b069191fe7c1cd07fe1d30a04e018ff31f934ce32a8d5282c7f30d4ec29b77"
+      },
+      "path_objects/23d5115d9cc57c0881844fe396fd116b2b35773604294d0d912d29fea91cdc10.json": {
+        "bytes": 10230,
+        "sha256": "23d5115d9cc57c0881844fe396fd116b2b35773604294d0d912d29fea91cdc10"
+      },
+      "path_objects/1269e9ceb49b0d7a101db200d5d5c9c185d3b71a577975773248ccf3efb71a71.json": {
+        "bytes": 4376,
+        "sha256": "1269e9ceb49b0d7a101db200d5d5c9c185d3b71a577975773248ccf3efb71a71"
+      }
+    }
+  },
+  {
+    "directory": "results/runs/47458606490/extension-1-contact-H060-fixed80-dual-pressure-4197-current512-search-real4096",
+    "manifest_bytes": 5971,
+    "manifest_sha256": "71fd8c70c79193ccade35a68379be0a37060d1f6df6c42e4d3423bf016c5fa0c",
+    "producer": "e8dea5cb21e41986d506ef458dd86aab7d99592ded44d9ec17948f55987d50a8",
+    "run": "47458606490",
+    "case": "contact-H060-fixed80-dual-pressure-4197-current512-search-real4096",
+    "source": "1b83c35657056d9387dded44cc92ed5285a83e69",
+    "archive": {
+      "id": 15917856335,
+      "bytes": 4511665,
+      "sha256": "f42bbc0db864bcbf49f4307d54c78df5310288a5db349990c79302e697670308"
+    },
+    "members": {
+      "field/progress.json": {
+        "bytes": 3232,
+        "sha256": "8a151744a648eeb3ccd290445899e0b70f0280a329284f2d5b52698134a39679"
+      },
+      "field/search_rule_timing.json": {
+        "bytes": 273,
+        "sha256": "b071b3da45ac23886992dae4f96652699cc1fd0990efc2e77fc931d1edd2eb47"
+      },
+      "failure_small.json": {
+        "bytes": 2362,
+        "sha256": "a3f49cafa25b749ea4fafe79f27c22464e8a4f98aa193045e30ae8b8bb556d4a"
+      }
+    }
+  }
+]

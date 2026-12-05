@@ -1,0 +1,307 @@
+{
+  "schema": "q151-exact-git-held-ritz-summary-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "e0f9d531b2ea19f4e32a32b5f3101934dfa6e24e",
+  "files": [
+    {
+      "path": "results/runs/47106720222/extension-1-contact-F15-30deg-decreasing-K20-to-K24-signed-angle/output/ritz_summary.json",
+      "bytes": 36642,
+      "git_blob": "9271f9ff925cfca7d3d2d4af7866003ab26a3089",
+      "sha256": "9af1543407346e21f45b32a6b4cb1bfda8da03a9a43f72508948d0b2ec54d37f"
+    },
+    {
+      "path": "results/runs/47106720222/extension-1-contact-F15-30deg-increasing-K20-to-K24-signed-angle/output/ritz_summary.json",
+      "bytes": 36725,
+      "git_blob": "605bbd174251971a9a95cbe6b6741c00a541e57b",
+      "sha256": "9f89251825b03410b00812c83662b85e41a7f993815b47340601b4f0b677862d"
+    },
+    {
+      "path": "results/runs/47106720222/extension-1-contact-F15-outgoing80-kp256-K16-to-K20/output/ritz_summary.json",
+      "bytes": 36301,
+      "git_blob": "faa0be5768df09c324c8db8ef064e923b6a18d6f",
+      "sha256": "819dc9b5f39c5edc7d1635fbe40ff3c1eec867cd0cda10731c4fb801382c2b17"
+    },
+    {
+      "path": "results/runs/47114020726/extension-1-contact-F15-outgoing30-K24-M8-to-M12/output/ritz_summary.json",
+      "bytes": 43122,
+      "git_blob": "cb37a8b20c8cff07cc1434e1213657e6b91d0dcd",
+      "sha256": "00b9da5cb56d43cd4c5b514bdb0a07d71f80089b122501d70a51ccd8db85ee89"
+    },
+    {
+      "path": "results/runs/47116264978/extension-1-contact-F15-outgoing80-kp256-K20-to-K24-plus-h080-archive/output/ritz_summary.json",
+      "bytes": 39779,
+      "git_blob": "67f4a9a9d7a3a5b4fa66fda0c7052b111cf2a3e0",
+      "sha256": "fa10d0d3f6696f88291567e9c73a1d5801d6b8fd2d323cfa419dc167057ffde1"
+    },
+    {
+      "path": "results/runs/47133821200/extension-1-contact-F15-outgoing80-K24-M8-to-M12/output/ritz_summary.json",
+      "bytes": 55520,
+      "git_blob": "5887e656811ba0972c73c3ab160340827c8b5eb8",
+      "sha256": "9a0d3fea635b7d9cf72a95f4d364533498e77d4daff1bc02eeda8ba04d6cff3c"
+    },
+    {
+      "path": "results/runs/47136847566/extension-1-contact-F15-outgoing30-K24-M12-to-M16/output/ritz_summary.json",
+      "bytes": 57224,
+      "git_blob": "a0616df1ecf9ee7002465c32506edcbf455a84de",
+      "sha256": "0bd90c91738cbf9d0e488dd76fd5db324c35b3c88f600e07b5a5336702a475ae"
+    },
+    {
+      "path": "results/runs/47149935428/extension-1-contact-F15-outgoing80-K24-M12-to-M16/output/ritz_summary.json",
+      "bytes": 57273,
+      "git_blob": "270c011ae51ef5f64eed1c9989827a4f06464896",
+      "sha256": "ad049e28ad04706cb95350933bf4d398de12d0beec213d5b17bf397f6aa66e33"
+    },
+    {
+      "path": "results/runs/47151843517/extension-1-contact-F15-outgoing30-K24-M16-to-M20/output/ritz_summary.json",
+      "bytes": 66181,
+      "git_blob": "ca6f9a84e3bb89926cf275518c00222f03cac884",
+      "sha256": "be91fb549fe6bbc7b83905e42e13cd2de87749a20f7e5b837534fbefc1713371"
+    },
+    {
+      "path": "results/runs/47151843517/extension-1-contact-H080-compliant-free-270-K12-to-K16/output/ritz_summary.json",
+      "bytes": 57158,
+      "git_blob": "aa8db416d83c3bdc89491bdcb575e7941588afc3",
+      "sha256": "7047d7ab1dd96766576e66c2fce07b3b67ba2f7bcec1b8049bf4a5cdc2dfbbb0"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-contact-H080-compliant-free-270-K16-to-K20/output/ritz_summary.json",
+      "bytes": 58514,
+      "git_blob": "5f3e743cde8517a283748a8c202f03ea9f78b237",
+      "sha256": "6d27e363b3f40c2c2bf04db15365eb44bfc953be038945a30cb3b1591503bb94"
+    },
+    {
+      "path": "results/runs/47168598134/extension-1-contact-F15-outgoing80-K24-M16-to-M20/output/ritz_summary.json",
+      "bytes": 66427,
+      "git_blob": "c3650fd2a1be8a0fbc1489440342f7c09068bdbe",
+      "sha256": "ff58c37d91220d087774ccbbf33eaf40bc4322a0f38ad3c45c31566f637034fe"
+    },
+    {
+      "path": "results/runs/47168598134/extension-1-contact-H020-fixed-free-90-K12-to-K16/output/ritz_summary.json",
+      "bytes": 55665,
+      "git_blob": "63a1ba13360fe09e01cc3685ac1b1492392aad2a",
+      "sha256": "f034a0b0f3e8e6ba3619924ac2e09cf0158d844800d280f4dea54bb895a96fa1"
+    },
+    {
+      "path": "results/runs/47168598134/extension-1-contact-H040-fixed-free-75-K12-to-K16/output/ritz_summary.json",
+      "bytes": 55589,
+      "git_blob": "fc7b1ab9e7e5b591a0dc48fab8c1362617270bc6",
+      "sha256": "54e5ce04da514d423a63ba81b8109bc40f852f755e83fe0c8e4ee89dc9820956"
+    },
+    {
+      "path": "results/runs/47170403207/extension-1-contact-H080-compliant-free-270-K20-to-K24/output/ritz_summary.json",
+      "bytes": 57973,
+      "git_blob": "3d1a58f1c4c0a131ac674eed48ce2de3ac894749",
+      "sha256": "f837fa820b96d93961a1abf02f845df4233bc345d4e34f56e83dff262f7ad7cb"
+    },
+    {
+      "path": "results/runs/47180386168/extension-1-contact-H040-compliant-free-270-K12-to-K16/output/ritz_summary.json",
+      "bytes": 58343,
+      "git_blob": "c3fa6e6a5eb79286b123467b8ef597fd8da7962f",
+      "sha256": "f8e66d89f0a1310120b10a7e10bf44a32e59cc50315cf43e40105e1dd575ec00"
+    },
+    {
+      "path": "results/runs/47191054342/extension-1-contact-H020-compliant-free-out295-K12-to-K16/output/ritz_summary.json",
+      "bytes": 58635,
+      "git_blob": "4c6689e383109a97d8191126f8b6d46d090c3042",
+      "sha256": "085fe4f50a76784ee9a950005d40cbe8643a6f89b533f18246e11497a257fe2a"
+    },
+    {
+      "path": "results/runs/47191054342/extension-1-contact-H020-compliant-free-return295-K12-to-K16/output/ritz_summary.json",
+      "bytes": 58398,
+      "git_blob": "f4cd9ed74f2037b3f0f7f71cb2fb525c712134a8",
+      "sha256": "18ab7daee157f6f178f4fed0f54dfc9485b69617f1bd839001064f6fadc1cb2c"
+    },
+    {
+      "path": "results/runs/47191054342/extension-1-contact-H020-fixed-free-90-K16-to-K20/output/ritz_summary.json",
+      "bytes": 56351,
+      "git_blob": "0c23bfdb2ed96c32efc95825562de77c03020c75",
+      "sha256": "4434016d1f9fa1cc5da350a7a63cbdb0b2afa3d99bfd2aa50f38a0d094628cd3"
+    },
+    {
+      "path": "results/runs/47191054342/extension-1-contact-H080-compliant-free-270-K24-M8-to-M12/output/ritz_summary.json",
+      "bytes": 60257,
+      "git_blob": "17417026993800b9a10b7e345da58b89615ee68c",
+      "sha256": "de27cf0adcb59723b700250c6ce56bf6b30eeb1c0f4e77976a79f69f6142f2b4"
+    },
+    {
+      "path": "results/runs/47197802046/extension-1-contact-H060-fixed-free-30-K24-M24-to-M28/output/ritz_summary.json",
+      "bytes": 80349,
+      "git_blob": "824a2468c61b135995ddbb72209ab1a11773159d",
+      "sha256": "219e555e8b296f1ff23aa0245694453196b467316b80d0cff766f0ed0fea4c94"
+    },
+    {
+      "path": "results/runs/47200813531/extension-1-contact-H040-fixed-free-75-K16-to-K20/output/ritz_summary.json",
+      "bytes": 56561,
+      "git_blob": "81ddad716347b1c5a7b7044fcdbc02721f89dd89",
+      "sha256": "1d47e8182b89e623bc5c0f898c7585f067918c90281de9228a459c47a485fb21"
+    },
+    {
+      "path": "results/runs/47200813531/extension-1-contact-H060-fixed-free-80-K24-M20-to-M24/output/ritz_summary.json",
+      "bytes": 69239,
+      "git_blob": "5d036c2dc2e785aede91302726173e45232d13bf",
+      "sha256": "3539ebf525833918e04798f3d8e84bccb50ebb340b0209e8c044d652b4602af1"
+    },
+    {
+      "path": "results/runs/47205864405/extension-1-contact-H020-compliant-free-out295-K16-to-K20/output/ritz_summary.json",
+      "bytes": 17174,
+      "git_blob": "801dc7fdacf3a7ba085d921d9ea839dc9ae8caad",
+      "sha256": "5a2a180a9de9abf6efd51aa762d474be7394958291681a9acb7b033b655b6ba1"
+    },
+    {
+      "path": "results/runs/47205864405/extension-1-contact-H020-fixed-free-90-K20-to-K24/output/ritz_summary.json",
+      "bytes": 56339,
+      "git_blob": "17ea51db9e49c38cb8756deb16694568ee908e06",
+      "sha256": "f6cbd443897b201f243f20b3b7b01b23743ec15f88a3278f0f0eee8fe758410b"
+    },
+    {
+      "path": "results/runs/47205864405/extension-1-contact-H020-soft-out295-K16-fixed-phase-family-halfstep/output/ritz_summary.json",
+      "bytes": 25909,
+      "git_blob": "6816ee1e389ebbe3c4f48e833c1da37176c5ce68",
+      "sha256": "20d6415dd482e240e1cea4bb2d8fd6585ee8db261ed7844438a8a806f69bc3f1"
+    },
+    {
+      "path": "results/runs/47213375578/extension-1-contact-H040-fixed-free-75-K20-to-K24/output/ritz_summary.json",
+      "bytes": 56648,
+      "git_blob": "7dcd00bcdef4c4f2f3f8b1470696cb458f8bda7c",
+      "sha256": "0d0edb3249791a1a0d152ce607bb3942426b5f85e62ab38a418a87c347f77820"
+    },
+    {
+      "path": "results/runs/47213375578/extension-1-contact-H060-fixed-free-80-K24-M24-to-M28/output/ritz_summary.json",
+      "bytes": 72515,
+      "git_blob": "35377ee55cdb05d31450065fc0dccf5a44d18bf8",
+      "sha256": "d3835f8e6703f3e4db3ab60a1b1fd89f6f401de5b96d2726f66a61dbaa1bd36e"
+    },
+    {
+      "path": "results/runs/47214967981/extension-1-contact-H040-soft-270-K16-to-K20-on-fine-pads/output/ritz_summary.json",
+      "bytes": 61091,
+      "git_blob": "b94068beda7fe9bb017f87037276663dedf16cf6",
+      "sha256": "040f2ea9489e5d9970cef5d9c50dadaf91b4679c4d87608ab6a31f44a97f6bbe"
+    },
+    {
+      "path": "results/runs/47214967981/extension-1-contact-H080-fixed-sync-out310-K12-to-K16/output/ritz_summary.json",
+      "bytes": 70297,
+      "git_blob": "d775757eb3a9a5e5cff3f3af84cb96f8f8aa0cd5",
+      "sha256": "9eb94fd8f7debc7c80aaa06f68d6e5222f3bc51115fd483f3eb2002e1b03d347"
+    },
+    {
+      "path": "results/runs/47214967981/extension-1-contact-H080-fixed-sync-return310-K12-to-K16/output/ritz_summary.json",
+      "bytes": 70605,
+      "git_blob": "20310fc8d5118359013127b06a8659661bf08389",
+      "sha256": "1c5a7c4f446fd9d64cbf8b5662ec57bc3d820a3b086562814ace97820736c871"
+    },
+    {
+      "path": "results/runs/47227661233/extension-1-contact-H020-soft-out295-K16-to-K20-on-fine-pads/output/ritz_summary.json",
+      "bytes": 16482,
+      "git_blob": "2f4220068494d7730780afd2ecc898bb951d5b91",
+      "sha256": "5bf2168db1e58edf47b51191ad91b166ed32247ca8df85f60559d755962504d4"
+    },
+    {
+      "path": "results/runs/47228614340/extension-1-contact-H020-actual-return-zero-K16-two-releases-and-material-slide/output/ritz_summary.json",
+      "bytes": 55684,
+      "git_blob": "d75ea0f198d4538a0b57f4396a55f5b31a854764",
+      "sha256": "a009d75f64bf9bcad140081f26aa3845555553adbcce56d5fbc4a3c7617b17ed"
+    },
+    {
+      "path": "results/runs/47232027285/extension-1-contact-H040-soft-270-K20-to-K24-on-fine-pads/output/ritz_summary.json",
+      "bytes": 60904,
+      "git_blob": "836dbb81568524e5e2e82dcea5ad3790760ce3bb",
+      "sha256": "c8e6247919dcffa8a45e7697e210606f6bb26efc4c6b237fba10580aee217da9"
+    },
+    {
+      "path": "results/runs/47232027285/extension-1-contact-H080-soft-270-M12-to-M16-on-actual-fine-pads/output/ritz_summary.json",
+      "bytes": 73764,
+      "git_blob": "1138272481dab67bce224a08419e7afd87181a21",
+      "sha256": "74ba78709c58fe4cc3da0c3a75f1bd38c6849904a21c8f9795f6a93c50a8b321"
+    },
+    {
+      "path": "results/runs/47235743285/extension-1-contact-H020-soft-return295-K16-to-K20-on-fine-pads/output/ritz_summary.json",
+      "bytes": 16438,
+      "git_blob": "1715c67ac9b4ed124a8124ec59b0e36aad57dc01",
+      "sha256": "c3ea9296e711ee3be59a2807e23889a7878f9c14ffb0c909fa2d7a6d895c8a45"
+    },
+    {
+      "path": "results/runs/47235743285/extension-1-contact-H080-fixed-sync-return310-K16-to-K20/output/ritz_summary.json",
+      "bytes": 59284,
+      "git_blob": "c335729d2f69268f617122815b2cbb74c3ecd09d",
+      "sha256": "f7ec72000cd1892f30a06d5e37973a198aa7b24eb05cfe22e89bd85872c66315"
+    },
+    {
+      "path": "results/runs/47247251839/extension-1-contact-H080-fixed-sync-return310-K20-to-K24/output/ritz_summary.json",
+      "bytes": 59277,
+      "git_blob": "792e021d209232d3c26e90ee878552115e1ad2dc",
+      "sha256": "cfa279eb40b0ef9e9166acc0bdc7f4407700b9b855d1744390d20663668ca3e1"
+    },
+    {
+      "path": "results/runs/47249054908/extension-1-contact-H020-fixed-out90-K24-kp256-M8-to-M12/output/ritz_summary.json",
+      "bytes": 18340,
+      "git_blob": "787158b7684b75a3fa7dee4b75b25ad9068cdb47",
+      "sha256": "01a1cfc8cdb27313273290a8b5e847a5b6c36ba8e9fc234e60db3a4ea43025d8"
+    },
+    {
+      "path": "results/runs/47253833916/extension-1-contact-H020-soft-out295-F7p5-signed-G3-to-direct-G5-Newton/output/ritz_summary.json",
+      "bytes": 72340,
+      "git_blob": "e0e54faf416523a4b2290960373b149de92fd747",
+      "sha256": "3995c1e170d8adc80d95bd3d5a0c796326311b3175167909b1f0959e15356748"
+    },
+    {
+      "path": "results/runs/47253833916/extension-1-contact-H080-fixed-sync-return310-K24-M8-to-M12/output/ritz_summary.json",
+      "bytes": 64028,
+      "git_blob": "d84ee36a345655d683f4ab692b5774035f6813f0",
+      "sha256": "0769cc4c98ee7680ab34874ad57536df6ade02a6fdc905c8180269fd7942e847"
+    },
+    {
+      "path": "results/runs/47254868719/extension-1-contact-H040-fixed-out75-K24-kp256-M8-to-M12/output/ritz_summary.json",
+      "bytes": 18426,
+      "git_blob": "28175dee5416ddb972c49cffa97e94c14bde22e7",
+      "sha256": "db0bdb088df30537e07273cd60f66362595d1fe3ed36f4314db2c6b68c89cd3f"
+    },
+    {
+      "path": "results/runs/47261821872/extension-1-contact-H040-soft-out270-K24-M12-to-M16-same-fine-pads/output/ritz_summary.json",
+      "bytes": 28631,
+      "git_blob": "3e7a040050d4d08e7f93afe1dda34ed5bce670f7",
+      "sha256": "04433c1f710b61181a64567949f5a971ef5849e9f6aec4dae6eb45cd009b62c1"
+    },
+    {
+      "path": "results/runs/47270394616/extension-1-contact-H080-soft-out270-K24-M16-to-M20-same-fine-pads/output/ritz_summary.json",
+      "bytes": 65838,
+      "git_blob": "995e446271ea79f5334e4ef37763b346a87309a7",
+      "sha256": "b8977c9266d3b26d3dd5ff612e0e4eaf275a3549ac5808019602097b8d3a9665"
+    },
+    {
+      "path": "results/runs/47288469971/extension-1-contact-H020-fixed-out90-K24-M12-from-registered-G3-to-G5/output/ritz_summary.json",
+      "bytes": 19797,
+      "git_blob": "48a5f87c24bebb272f0f61755282cc1ec0ad2fc2",
+      "sha256": "b11425b645300a4304c1d3ff63f78c9703940a8ba373ef641097e5e3203f0680"
+    },
+    {
+      "path": "results/runs/47293587313/extension-1-contact-H080-fixed-sync-return310-kp256-M12-to-M16/output/ritz_summary.json",
+      "bytes": 62623,
+      "git_blob": "beb88620ed20f45dea786e44863187e934cbc81d",
+      "sha256": "a0f578521a037ed24bde4addcf15b2bf15c31495b66974e104fa063ed17db77c"
+    },
+    {
+      "path": "results/runs/47294168700/extension-1-contact-H020-true-phase-out295-on-finer-pads-K16-to-K20/output/ritz_summary.json",
+      "bytes": 18089,
+      "git_blob": "bcf07389d83961eb0bcf28e222c399e8eb79bb76",
+      "sha256": "149d9388c650256b6659552d4adfbb144d3a18ad90ad7c4e9de082682ffc59d0"
+    },
+    {
+      "path": "results/runs/47303600032/extension-1-contact-H080-fixed-sync-return310-kp256-M16-to-M20/output/ritz_summary.json",
+      "bytes": 29207,
+      "git_blob": "22b52c7103a3dc4fc2df8a634e112a8c6818c538",
+      "sha256": "f2d47fc79c21570848fda3f565a839c22c8d16b868bff5d1d67992073b261a74"
+    },
+    {
+      "path": "results/runs/47309669649/extension-1-contact-H080-fixed-sync-return310-kp256-M20-from-signed-frame/output/ritz_summary.json",
+      "bytes": 74438,
+      "git_blob": "5ddc2afb6ada0e144b63783ba7d3b649e11d1e4f",
+      "sha256": "31fccbf6c0eadeb8137494022673c78ee3ec183451f5a528835ec2ebfeceb67a"
+    },
+    {
+      "path": "results/runs/47338260804/extension-1-contact-H020-soft-out295-true-phase-K20-last-G5-gradient-continuation/output/ritz_summary.json",
+      "bytes": 20239,
+      "git_blob": "b17b0c9a7248e79b704520485ba8c5cd1636a889",
+      "sha256": "6c4226202f156bfdc0f18a5060c9b69d22131351d099977ae1fd55031d6b6df4"
+    }
+  ]
+}

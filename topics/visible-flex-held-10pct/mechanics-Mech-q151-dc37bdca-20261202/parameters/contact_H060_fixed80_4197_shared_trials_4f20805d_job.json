@@ -1,0 +1,26 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_fixed80_two_radii_actual_12_phase_4f20805d.json",
+    "--plan-sha256",
+    "c342725400783daa0c22925e511172ed41be627b42f533f8e92ad9abaf355d37",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "2",
+    "--kernel-cache-mib",
+    "14000",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H060_fixed80_4197_shared_trials_4f20805d.json",
+    "--resume-sha256",
+    "58d30d8eae3bf97e57f6a34caab626d759a75db24869b63e90bef3b8b12862e6"
+  ],
+  "name": "contact-H060-fixed80-two-pressure-radii-4197-shared-G5-from-real-budget",
+  "script": "contact_H060_fixed80_4197_shared_trials_4f20805d.py"
+}

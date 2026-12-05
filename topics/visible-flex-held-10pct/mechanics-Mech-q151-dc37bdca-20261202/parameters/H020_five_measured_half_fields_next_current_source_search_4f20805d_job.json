@@ -1,0 +1,22 @@
+{
+  "name": "H020-five-half-fields-short-G3-search-from-measured-force-and-inverse",
+  "script": "amplitude_half_fields_measured_force_inverse_search_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H020_five_measured_half_fields_next_current_source_search_4f20805d.json",
+    "--plan-sha",
+    "1c30c5f97ab9d5db2b81c4fa0208c3f2968c75b5083a63a7c833ccdfb96c8000",
+    "--minutes",
+    "269",
+    "--max-steps",
+    "120",
+    "--resume",
+    "47468397611/1/H150-h020-five-actual-half-fields-mapped-source-trial-energy-resume/15917333518/4d71882c9a6f39d1f389cbe5249243a6c006d3fdceb05b6867739dcf93a0556c"
+  ]
+}
