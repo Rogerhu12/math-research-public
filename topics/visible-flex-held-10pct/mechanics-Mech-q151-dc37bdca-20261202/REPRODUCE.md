@@ -889,3 +889,8 @@ The [batch reproduction note](notes/reproduction_batch_202_4f20805d.md) lists th
 ### 批次209：真历程和剩余验收
 
 四项精确请求见`notes/reproduction_batch209_4f20805d.md`及本批源收据。两条真历程先核原ZIP、控制、材料场和G5梯度，恢复已存候选；K32复用K28全部旧列与参考块；已驻3011/4096软指场只续剩余积分、面峰与谱。两个纯JSON接收器可重放新增正式数值；不得把它们当作完整圈或空间已收敛。
+
+
+### 批次209a：旧谱与L2段原件
+
+恢复器新增`archived_superseded_positive_contact_spectra_4f20805d.json`与`archived_completed_L2_amplitude_path_summaries_4f20805d.json`两登记。原32正文按Git对象及SHA恢复后再计算；正谱分类与520个逐点身份不变。运行记录与规则R28见本批源收据。

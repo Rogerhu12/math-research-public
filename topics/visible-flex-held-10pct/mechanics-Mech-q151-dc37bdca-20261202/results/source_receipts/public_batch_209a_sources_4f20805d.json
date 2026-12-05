@@ -1,0 +1,575 @@
+{
+  "schema": "q151-engineering-extension-publication-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": "209a",
+  "project": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/",
+  "parent_publication": "a2dfb438bebe44a833b8a09c04159710fa238dd8",
+  "changed_regular_files": [
+    {
+      "path": "results/source_receipts/archived_superseded_positive_contact_spectra_4f20805d.json",
+      "bytes": 51605,
+      "sha256": "40c7f43bca9e0adcf388b760e3b93a30e7e123fd822d15f2ff4c827f0eb58fcb",
+      "git_blob": "4e9bcaa7ac6cb79c9c36b571b6b2b18ef349fcf8",
+      "read_from_commit": "7693674cf090b5baf110569dd2278e7188dc8ebb"
+    },
+    {
+      "path": "results/source_receipts/archived_completed_L2_amplitude_path_summaries_4f20805d.json",
+      "bytes": 24057,
+      "sha256": "b8975daf9fdde753de4a370079127281156470a747eaecf115de41c676c95b20",
+      "git_blob": "6cc5e714ad77d250c04a3fa5db63937b78ba169c",
+      "read_from_commit": "9f2e57cd07df4eff395bea75ebf2a0e31420e67b"
+    },
+    {
+      "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+      "bytes": 16844,
+      "sha256": "a275fecc4a400c27adfa00be494789aacb286d481d0c6b42c6420c1807e82cdb",
+      "git_blob": "9c389f85e24df08aa94a780588e6bf79fd4b041b",
+      "read_from_commit": "7693674cf090b5baf110569dd2278e7188dc8ebb"
+    },
+    {
+      "path": "results/source_receipts/rules_run150_attempt28_original_4f20805d.json",
+      "bytes": 1548,
+      "sha256": "b91db823cb6dacd3affdf36ea487f1fe7c17a8da1a7dbcb804ef244df24d6323",
+      "git_blob": "720a44ee954b4d3e1fade4d3b160f5b62f2be398",
+      "read_from_commit": "fdcdd6a1bc763ca983af80ba29a71f43fdb8fa58"
+    },
+    {
+      "path": "results/source_receipts/rules_run150_attempt28_artifact_4f20805d.json",
+      "bytes": 2807,
+      "sha256": "ce9999042022843464cc3c19ae7669541423c01d8eb9ea5c2282560da10d4ced",
+      "git_blob": "42ccb8542097227f9729ecbadf7a13afc41ea201",
+      "read_from_commit": "fdcdd6a1bc763ca983af80ba29a71f43fdb8fa58"
+    },
+    {
+      "path": "RUN_LOG.md",
+      "bytes": 98786,
+      "sha256": "74530584261741c58d63ae11cdf8e1443fab1ff743076e850000d8806f434085",
+      "git_blob": "398decfd9f06a45828e4514615d51d265d451e5b"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 96785,
+      "sha256": "b0d1099a14a1d3309c49f090d649e2f5d7970e136bdf694a2cbfbdcb0ff03266",
+      "git_blob": "d7ac63922da5c22217b4b299917a20506da03e06"
+    },
+    {
+      "path": "notes/reproduction_batch209a_capacity_4f20805d.md",
+      "bytes": 2195,
+      "sha256": "5286069cc691da0098dd185edc65cd5ee37f74edc88fbd9dbd59c9a213960aa5",
+      "git_blob": "d9b455900e142124cc0ba7fbc315c9f86ce41c5d"
+    }
+  ],
+  "deletions": [
+    {
+      "path": "results/runs/47136847566/extension-1-contact-H080-compliant-free-270-source-and-actual-K24-pair/output/compliant_spectrum.json",
+      "git_blob": "00a7a3de7aae18f45fb15b48bc71e75e2229abf8",
+      "bytes": 34220
+    },
+    {
+      "path": "results/runs/47156224346/extension-1-contact-H020-fixed-free-90-force-and-surface-source/output/thin_fixed_peak_spectrum.json",
+      "git_blob": "07811cfa62b6397b1ebc733c45bae93784383132",
+      "bytes": 28541
+    },
+    {
+      "path": "results/runs/47156224346/extension-1-contact-H040-fixed-free-75-force-and-surface-source/output/thin_fixed_peak_spectrum.json",
+      "git_blob": "76eb36775303ac011c0388c0f526b78cad5374e5",
+      "bytes": 28522
+    },
+    {
+      "path": "results/runs/47253833916/extension-1-contact-H020-soft-out295-F7p5-signed-G3-to-direct-G5-Newton/output/spectrum.json",
+      "git_blob": "895b45ca8d2785be2b71ea2ed31a94b9dd534968",
+      "bytes": 39800
+    },
+    {
+      "path": "results/runs/47332887695/extension-1-contact-H040-soft-free-out270-K24-M12-twelve-real-material-directions/output/field/spectrum.json",
+      "git_blob": "10cdf2d56ae8000eac2072e260e019c45801acb1",
+      "bytes": 65705
+    },
+    {
+      "path": "results/runs/47335814193/extension-1-contact-H040-soft-free-out270-M16-actual-G3-to-enriched-G5/output/field/spectrum.json",
+      "git_blob": "452e0ad15fe1c598c97d8de912c3fad55ca1574c",
+      "bytes": 80548
+    },
+    {
+      "path": "results/runs/47444733136/extension-1-contact-H040-fixed-free-out75-actual1245-current-G5-Newton/output/field/spectrum.json",
+      "git_blob": "b4295fa67ed9fe26ce30532781340d74bb84f035",
+      "bytes": 44971
+    },
+    {
+      "path": "results/runs/47450905019/extension-1-contact-H040-soft-sync-out115-current-634-G5-from-measured-budget/output/field/spectrum.json",
+      "git_blob": "3ae48aa2fe6a918e3ed4c97f05efb0e0d093e3a2",
+      "bytes": 34737
+    },
+    {
+      "path": "results/runs/47452515898/extension-1-contact-H040-fixed-sync-return105-current-632-after-measured-Newton-budget/output/field/spectrum.json",
+      "git_blob": "57f6cab56bc660ac2000d63cbc56d5d4bc81189e",
+      "bytes": 29044
+    },
+    {
+      "path": "results/runs/47452515898/extension-1-contact-H060-fixed-sync-out300-phase632-same-state-finer-fingertips/output/field/spectrum.json",
+      "git_blob": "470dfe7b01a90051e5b740eeaae26ccc6806d55b",
+      "bytes": 29038
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-contact-H020-soft-free-out295-K20-1043-current-G5-from-last-field/output/current_soft_spectrum.json",
+      "git_blob": "612ae171df1773c3269c5d1d51f54e08fb9b69db",
+      "bytes": 45109
+    },
+    {
+      "path": "results/runs/47457971285/extension-1-contact-H020-soft65-sync-mapped-current-Newton-from-139-budget/output/field/spectrum.json",
+      "git_blob": "17319527f08794a80c1aedea311d958f8b1fffd7",
+      "bytes": 34768
+    },
+    {
+      "path": "results/runs/47459571142/extension-1-contact-H080-fixed-free-out50-633-fine-pads-penalty128-to256/output/field/spectrum.json",
+      "git_blob": "abfbad82f1da3a1c86fbfd251e776e2d6513b535",
+      "bytes": 29101
+    },
+    {
+      "path": "results/runs/47464909476/extension-1-contact-H020-soft-free-out295-actual-K20-to-K24-phase-fine-1247/output/current_soft_spectrum.json",
+      "git_blob": "2e6ff2b8784351b06b375ea24edcd7dcfab032a5",
+      "bytes": 50414
+    },
+    {
+      "path": "results/runs/47466863228/extension-1-contact-H040-fixed-sync-return105-actual632-finer-fingertips/output/field/spectrum.json",
+      "git_blob": "db25a21c5dce8d2e1d716a42817d4cf3b79481ec",
+      "bytes": 29093
+    },
+    {
+      "path": "results/runs/47477744253/extension-1-contact-H040-soft-sync-out115-actual634-finer-fingers/output/field/spectrum.json",
+      "git_blob": "aa7b9444d5f0d7801327bf252c9e5864c4eac6b1",
+      "bytes": 34806
+    },
+    {
+      "path": "results/runs/47491015309/extension-1-contact-H080-fixed-free-out50-actual837-to1041-K16-K20-fine-kp256/output/field/spectrum.json",
+      "git_blob": "f42e18d732a20dc3dbc8747f422f773f46ce3a20",
+      "bytes": 39653
+    },
+    {
+      "path": "results/runs/47501539093/extension-1-contact-H080-fixed-free-out50-actual1041-to1245-K20-K24-fine-kp256/output/field/spectrum.json",
+      "git_blob": "f8535100d71e53b43bf166d94d24e419ba03d85d",
+      "bytes": 44947
+    },
+    {
+      "path": "results/runs/47156224346/extension-1-D150-L2-actual-amplitude-five-angles-i1-to3/output/path_summary.json",
+      "git_blob": "782b036b35b1a420c1e7a15f91cb5dd20f8a0bdf",
+      "bytes": 12036
+    },
+    {
+      "path": "results/runs/47170403207/extension-1-D150-L2-actual-positive-i4-to23-a0-a30-a45/output/path_summary.json",
+      "git_blob": "87ac65c7430a75b96ff76613c5043dc77fa7d623",
+      "bytes": 47306
+    },
+    {
+      "path": "results/runs/47170403207/extension-1-D150-L2-actual-positive-i4-to23-a60-a90/output/path_summary.json",
+      "git_blob": "d888ba4486f24bdee222b6d40df9f1279cc223c2",
+      "bytes": 31673
+    },
+    {
+      "path": "results/runs/47191054342/extension-1-H150-four-L2-actual-i1-budget-fields-to-i2/output/path_summary.json",
+      "git_blob": "7533e52f814701d596e7f2989ecfa6f1a8bb7079",
+      "bytes": 31644
+    },
+    {
+      "path": "results/runs/47191054342/extension-1-H150-h010-actual-L2-positive-i3-to12/output/path_summary.json",
+      "git_blob": "c2a83a9ee39a0bbcd0321dbc62f195db7632bbf4",
+      "bytes": 15940
+    },
+    {
+      "path": "results/runs/47191054342/extension-1-H150-h020-actual-L2-positive-i3-to12/output/path_summary.json",
+      "git_blob": "45a6c2efd23975da18b8a3d1a60ee702545e4cfd",
+      "bytes": 31637
+    },
+    {
+      "path": "results/runs/47191054342/extension-1-H150-h040_h080-actual-L2-positive-i3-to8/output/path_summary.json",
+      "git_blob": "d9a3e50b629df255d3a03df1dc9347e650e509c5",
+      "bytes": 47325
+    },
+    {
+      "path": "results/runs/47213375578/extension-1-H150-h010-actual-restored-angles-i3-to12/output/path_summary.json",
+      "git_blob": "e3c5656913672048629851dad576a2927a6d9c94",
+      "bytes": 23823
+    },
+    {
+      "path": "results/runs/47213375578/extension-1-H150-h020-actual-restored-angles-i3-to12/output/path_summary.json",
+      "git_blob": "773786ffb3406107c820e5897042a58a19283e91",
+      "bytes": 8123
+    },
+    {
+      "path": "results/runs/47232027285/extension-1-H150-h020-five-actual-positive-paths-i13-to23/output/path_summary.json",
+      "git_blob": "6b413f46d87ba86c79f9b01bf34352e37608929e",
+      "bytes": 43415
+    },
+    {
+      "path": "results/runs/47249054908/extension-1-H150-h040-a0-a30-a45-actual-i09-to23/output/path_summary.json",
+      "git_blob": "f4e1f23ff4c4747f9381dd3914180da657192698",
+      "bytes": 35550
+    },
+    {
+      "path": "results/runs/47249054908/extension-1-H150-h040-a60-a90-actual-i09-to23/output/path_summary.json",
+      "git_blob": "62d4e4042db91aaf03219b7bbc0e8c97248e7fc2",
+      "bytes": 23823
+    },
+    {
+      "path": "results/runs/47249054908/extension-1-H150-h080-a0-a30-a45-actual-i09-to23/output/path_summary.json",
+      "git_blob": "f3d5e6b33d6d270f3305158bc2086f1559da0cca",
+      "bytes": 35551
+    },
+    {
+      "path": "results/runs/47249054908/extension-1-H150-h080-a60-a90-actual-i09-to23/output/path_summary.json",
+      "git_blob": "ff90a8583c9dedeaf7cd1031d412cdfe9eb22fee",
+      "bytes": 23823
+    }
+  ],
+  "capacity_validation": {
+    "whole_originals": 83,
+    "retired_positive_spectra": [
+      {
+        "path": "results/runs/47136847566/extension-1-contact-H080-compliant-free-270-source-and-actual-K24-pair/output/compliant_spectrum.json",
+        "dimension": 623,
+        "classification": "resolved_positive",
+        "counts": [
+          0,
+          0,
+          623
+        ]
+      },
+      {
+        "path": "results/runs/47156224346/extension-1-contact-H020-fixed-free-90-force-and-surface-source/output/thin_fixed_peak_spectrum.json",
+        "dimension": 621,
+        "classification": "resolved_positive",
+        "counts": [
+          0,
+          0,
+          621
+        ]
+      },
+      {
+        "path": "results/runs/47156224346/extension-1-contact-H040-fixed-free-75-force-and-surface-source/output/thin_fixed_peak_spectrum.json",
+        "dimension": 621,
+        "classification": "resolved_positive",
+        "counts": [
+          0,
+          0,
+          621
+        ]
+      },
+      {
+        "path": "results/runs/47253833916/extension-1-contact-H020-soft-out295-F7p5-signed-G3-to-direct-G5-Newton/output/spectrum.json",
+        "dimension": 839,
+        "classification": "resolved_positive",
+        "counts": [
+          0,
+          0,
+          839
+        ]
+      },
+      {
+        "path": "results/runs/47332887695/extension-1-contact-H040-soft-free-out270-K24-M12-twelve-real-material-directions/output/field/spectrum.json",
+        "dimension": 1823,
+        "classification": "resolved_positive",
+        "counts": [
+          0,
+          0,
+          1823
+        ]
+      },
+      {
+        "path": "results/runs/47335814193/extension-1-contact-H040-soft-free-out270-M16-actual-G3-to-enriched-G5/output/field/spectrum.json",
+        "dimension": 2399,
+        "classification": "resolved_positive",
+        "counts": [
+          0,
+          0,
+          2399
+        ]
+      },
+      {
+        "path": "results/runs/47444733136/extension-1-contact-H040-fixed-free-out75-actual1245-current-G5-Newton/output/field/spectrum.json",
+        "dimension": 1245,
+        "classification": "resolved_positive",
+        "counts": [
+          0,
+          0,
+          1245
+        ]
+      },
+      {
+        "path": "results/runs/47450905019/extension-1-contact-H040-soft-sync-out115-current-634-G5-from-measured-budget/output/field/spectrum.json",
+        "dimension": 634,
+        "classification": "resolved_positive",
+        "counts": [
+          0,
+          0,
+          634
+        ]
+      },
+      {
+        "path": "results/runs/47452515898/extension-1-contact-H040-fixed-sync-return105-current-632-after-measured-Newton-budget/output/field/spectrum.json",
+        "dimension": 632,
+        "classification": "resolved_positive",
+        "counts": [
+          0,
+          0,
+          632
+        ]
+      },
+      {
+        "path": "results/runs/47452515898/extension-1-contact-H060-fixed-sync-out300-phase632-same-state-finer-fingertips/output/field/spectrum.json",
+        "dimension": 632,
+        "classification": "resolved_positive",
+        "counts": [
+          0,
+          0,
+          632
+        ]
+      },
+      {
+        "path": "results/runs/47453163981/extension-1-contact-H020-soft-free-out295-K20-1043-current-G5-from-last-field/output/current_soft_spectrum.json",
+        "dimension": 1043,
+        "classification": "resolved_positive",
+        "counts": [
+          0,
+          0,
+          1043
+        ]
+      },
+      {
+        "path": "results/runs/47457971285/extension-1-contact-H020-soft65-sync-mapped-current-Newton-from-139-budget/output/field/spectrum.json",
+        "dimension": 634,
+        "classification": "resolved_positive",
+        "counts": [
+          0,
+          0,
+          634
+        ]
+      },
+      {
+        "path": "results/runs/47459571142/extension-1-contact-H080-fixed-free-out50-633-fine-pads-penalty128-to256/output/field/spectrum.json",
+        "dimension": 633,
+        "classification": "resolved_positive",
+        "counts": [
+          0,
+          0,
+          633
+        ]
+      },
+      {
+        "path": "results/runs/47464909476/extension-1-contact-H020-soft-free-out295-actual-K20-to-K24-phase-fine-1247/output/current_soft_spectrum.json",
+        "dimension": 1247,
+        "classification": "resolved_positive",
+        "counts": [
+          0,
+          0,
+          1247
+        ]
+      },
+      {
+        "path": "results/runs/47466863228/extension-1-contact-H040-fixed-sync-return105-actual632-finer-fingertips/output/field/spectrum.json",
+        "dimension": 632,
+        "classification": "resolved_positive",
+        "counts": [
+          0,
+          0,
+          632
+        ]
+      },
+      {
+        "path": "results/runs/47477744253/extension-1-contact-H040-soft-sync-out115-actual634-finer-fingers/output/field/spectrum.json",
+        "dimension": 634,
+        "classification": "resolved_positive",
+        "counts": [
+          0,
+          0,
+          634
+        ]
+      },
+      {
+        "path": "results/runs/47491015309/extension-1-contact-H080-fixed-free-out50-actual837-to1041-K16-K20-fine-kp256/output/field/spectrum.json",
+        "dimension": 1041,
+        "classification": "resolved_positive",
+        "counts": [
+          0,
+          0,
+          1041
+        ]
+      },
+      {
+        "path": "results/runs/47501539093/extension-1-contact-H080-fixed-free-out50-actual1041-to1245-K20-K24-fine-kp256/output/field/spectrum.json",
+        "dimension": 1245,
+        "classification": "resolved_positive",
+        "counts": [
+          0,
+          0,
+          1245
+        ]
+      }
+    ],
+    "original_spectrum_summaries_rebuilt_exactly": 18,
+    "original_spectrum_producer_manifests": 18,
+    "completed_path_summaries": [
+      {
+        "path": "results/runs/47156224346/extension-1-D150-L2-actual-amplitude-five-angles-i1-to3/output/path_summary.json",
+        "states": 15,
+        "manifest_bytes": 50873,
+        "manifest_body_read": false
+      },
+      {
+        "path": "results/runs/47170403207/extension-1-D150-L2-actual-positive-i4-to23-a0-a30-a45/output/path_summary.json",
+        "states": 60,
+        "manifest_bytes": 261592,
+        "manifest_body_read": false
+      },
+      {
+        "path": "results/runs/47170403207/extension-1-D150-L2-actual-positive-i4-to23-a60-a90/output/path_summary.json",
+        "states": 40,
+        "manifest_bytes": 175271,
+        "manifest_body_read": false
+      },
+      {
+        "path": "results/runs/47191054342/extension-1-H150-four-L2-actual-i1-budget-fields-to-i2/output/path_summary.json",
+        "states": 40,
+        "manifest_bytes": 136142,
+        "manifest_body_read": false
+      },
+      {
+        "path": "results/runs/47191054342/extension-1-H150-h010-actual-L2-positive-i3-to12/output/path_summary.json",
+        "states": 20,
+        "manifest_bytes": 88764,
+        "manifest_body_read": false
+      },
+      {
+        "path": "results/runs/47191054342/extension-1-H150-h020-actual-L2-positive-i3-to12/output/path_summary.json",
+        "states": 40,
+        "manifest_bytes": 175199,
+        "manifest_body_read": false
+      },
+      {
+        "path": "results/runs/47191054342/extension-1-H150-h040_h080-actual-L2-positive-i3-to8/output/path_summary.json",
+        "states": 60,
+        "manifest_bytes": 261627,
+        "manifest_body_read": false
+      },
+      {
+        "path": "results/runs/47213375578/extension-1-H150-h010-actual-restored-angles-i3-to12/output/path_summary.json",
+        "states": 30,
+        "manifest_bytes": 132069,
+        "manifest_body_read": false
+      },
+      {
+        "path": "results/runs/47213375578/extension-1-H150-h020-actual-restored-angles-i3-to12/output/path_summary.json",
+        "states": 10,
+        "manifest_bytes": 45628,
+        "manifest_body_read": false
+      },
+      {
+        "path": "results/runs/47232027285/extension-1-H150-h020-five-actual-positive-paths-i13-to23/output/path_summary.json",
+        "states": 55,
+        "manifest_bytes": 240051,
+        "manifest_body_read": false
+      },
+      {
+        "path": "results/runs/47249054908/extension-1-H150-h040-a0-a30-a45-actual-i09-to23/output/path_summary.json",
+        "states": 45,
+        "manifest_bytes": 196922,
+        "manifest_body_read": false
+      },
+      {
+        "path": "results/runs/47249054908/extension-1-H150-h040-a60-a90-actual-i09-to23/output/path_summary.json",
+        "states": 30,
+        "manifest_bytes": 132194,
+        "manifest_body_read": false
+      },
+      {
+        "path": "results/runs/47249054908/extension-1-H150-h080-a0-a30-a45-actual-i09-to23/output/path_summary.json",
+        "states": 45,
+        "manifest_bytes": 196944,
+        "manifest_body_read": false
+      },
+      {
+        "path": "results/runs/47249054908/extension-1-H150-h080-a60-a90-actual-i09-to23/output/path_summary.json",
+        "states": 30,
+        "manifest_bytes": 132194,
+        "manifest_body_read": false
+      }
+    ],
+    "retained_csvs": 5,
+    "matched_state_rows": 520,
+    "matched_whole_boundary_point_results": 28,
+    "preexisting_boundary_symlinks": [
+      {
+        "path": "results/runs/47191054342/extension-1-H150-four-L2-actual-i1-budget-fields-to-i2/output/points/H150_h010-a0-i01/point_result.json",
+        "path_git_blob": "806e6f7f63a51aa422c5584ab971a0346d3236d5",
+        "body_git_blob": "22ea74bb7585b45dbe0b4f70e4dbdc9af6c13174",
+        "body_bytes": 7707,
+        "sha256": "a0bbf29b823ab324416e3520f1716f3d19833a6722a6b96236964bfe41286568"
+      }
+    ],
+    "path_manifest_metadata_only": 14,
+    "oversized_original_manifest_bodies_not_read": 11,
+    "retained_link_targets_and_link_paths_unchanged": true,
+    "deleted_bytes": 1134686,
+    "peer_link_and_markdown_review": {
+      "reviewer": "pair_finish",
+      "engineering_tree": "d844820b39ee61ac0d033835fa58871ed5aafdbf",
+      "previous_full_tree": "134e9e747cd8235fe560398b099ee6fdfba6d0c3",
+      "previous_entries": 23422,
+      "whole_markdown_bodies": 295,
+      "previous_symbolic_links": 5527,
+      "unique_previous_link_texts": 2617,
+      "additional_links": 2,
+      "current_symbolic_links": 5529,
+      "incoming_direct_or_transitive_links_to_deleted_paths": 0,
+      "current_markdown_references_to_deleted_paths": 0
+    }
+  },
+  "rules_validation": {
+    "attempt": 28,
+    "newly_executed_job": 145717369343,
+    "official_artifact": 15938905863,
+    "all_original_body_matches": true,
+    "public_and_private_actual_pulls": true,
+    "completed_utc": {
+      "Rogerhu12/math-research-public": "2026-12-05T15:04:32.863020+00:00",
+      "Rogerhu12/math-research": "2026-12-05T15:04:37.611444+00:00"
+    },
+    "interval_seconds": {
+      "Rogerhu12/math-research-public": 1766.396481,
+      "Rogerhu12/math-research": 1768.652587
+    },
+    "root_and_topic_readmes_unchanged": true,
+    "other_attempt_rows_retain_their_original_execution_times": true
+  },
+  "rules_originals": [
+    {
+      "path": "results/runs/47435091859/extension-28-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "03d4507ff3129eefe4b414605aabe1e4c9646e03c97dfcdf36c023888b77b8c1",
+      "git_blob": "5b48f71eb26f33be4daf70d294836851bd64519f",
+      "read_from_commit": "8233e7b028e7d250c7389c13aff652a460ebf2b5"
+    },
+    {
+      "path": "results/runs/47435091859/extension-28-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "b91db823cb6dacd3affdf36ea487f1fe7c17a8da1a7dbcb804ef244df24d6323",
+      "git_blob": "720a44ee954b4d3e1fade4d3b160f5b62f2be398",
+      "read_from_commit": "8233e7b028e7d250c7389c13aff652a460ebf2b5"
+    }
+  ],
+  "publication_check": {
+    "baseline": "a2dfb438bebe44a833b8a09c04159710fa238dd8",
+    "reviewed_head": "4f73685c1ff6f429a7d56f3186b4f85b3ee13590",
+    "reviewed_engineering_tree": "d844820b39ee61ac0d033835fa58871ed5aafdbf",
+    "engineering_tracked_bytes_before": 199846256,
+    "write_delta_excluding_this_receipt": -1050308,
+    "write_delta_including_this_receipt": -1027813,
+    "engineering_tracked_bytes_after": 198818443,
+    "capacity_limit": 200000000,
+    "all_targets_match_reviewed_baseline": true,
+    "all_new_regular_files_below_100000_bytes": true,
+    "all_writes_within_engineering_directory": true,
+    "retired_files": 32,
+    "new_jobs": 0
+  },
+  "scope": "Exact archived originals remain recoverable before any calculation. No current fields, controls, arrays or classifications are altered. No new numerical jobs."
+}
