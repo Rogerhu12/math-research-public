@@ -185,6 +185,8 @@
 
 ## 2026-12-05 13:49 UTC：48个独立材料峰的原位诊断
 
+- [A physical contraction of the certified spindle along its vertical axis](results/R939-compressing-the-whole-certified-spindle-only-in-physical-height-reduces-its-actual-size-and-loses-the-required-bending-on-the-second-layout.md) Three initial geometries reduce the radius. Their second layout detects focal and rolling-ball failures at the requested .2821 scale.
+
 - [The certified initial spindle with two moving tilted disks](results/R939-an-explicit-whole-time-deformation-of-the-certified-initial-spindle-moves-both-hard-disks-to-their-tilted-positions-and-fails-the-complete-bending-and-material-tests.md) A continuous embedded family realizes the selected cap poses. Its independent bending, ordered-ball and common-metric tests fail.
 
 - [Complete waist displacement at reduced lower-rim advances](results/R939-the-largest-tested-native-advance-that-survives-the-initial-path-test-cannot-supply-the-required-material-displacement-on-the-whole-waist.md) At 9/48 one explicit rigid rotation keeps the whole marked waist below .858217; at 10/48 the waist exceeds the amplitude threshold and the unchanged shoulder fails the initial path test.
