@@ -12,6 +12,8 @@
 
 ## 新增结论
 
+- [Two positive horizontal control families attain initial size and fail at different curvature sites](results/R939-two-certified-positive-horizontal-control-families-attain-the-complete-initial-size-budget-and-fail-the-spatial-curvature-test-at-different-graft-and-gauge-sites.md) 19 true physical frames and five extra grids per family, signed balls, full two-layout material spectra, and directed row radii.
+
 - [475091 两场六网及同末严格端界](results/R939-two-independent-spherical-vector-fields-improve-six-complete-spindle-layouts-and-preserve-the-initial-body-and-both-endpoint-displacements.md)；[475077 五网物形与全轴截线门](results/R939-a-zero-initial-cartesian-field-improves-five-spindle-layouts-and-preserves-the-strict-motion-bounds-while-the-saved-jets-exclude-convex-height-sections.md)；[475095 两真混合肩及其有向局部值](notes/2026-12-05-47509543207-the-two-real-spindle-transition-belts-have-measured-curvature-peaks-below-the-midpoints-of-their-interval-enclosures.md)。47509870833两族可移植核/工件15928985320，十一布局回读≤8.882e−16。
 
 - [Whole initial size and both displacements on a common-axis section family](results/R939-smoothing-the-maximum-of-polar-section-gauges-keeps-the-two-actual-wide-polar-openings-and-enforces-the-global-initial-size-and-motion-budgets.md) The ring-23 and 1.39-to-1.27 spindle family admits complete C² spheres with strictly convex horizontal sections, initial D at most 3, material displacement above .9323 and unmarked displacement above .071. Free-region curvature and one material metric remain open.
