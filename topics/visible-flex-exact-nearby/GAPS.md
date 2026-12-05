@@ -14,11 +14,11 @@ R444 已在原正metric支付显式边界邻域 \(\sum j^2|h_j|\le.006\) 的真�
 
 R439 提供同一真实握盘的完整宏观 Dirichlet 球和非均值物理 \(C\) 端，外口值及一阶导与填盘相差 \(O(\rho^3)\)。当前正用其真实方向穿过重标平肩及负带，与满足两 Codazzi 和完整终 \(M=0\) 的 \(Z\) 参数化联解最后 Gauss 行。它不授任意独立负端 \(C,M\)，也不自动授第二正帽或完整负传播。只有实际完成整个接合，才能由反射/补帽得到闭嵌入，再核固定握区宏观直径和四个静止标记，排除含反射的全等。宏盘单独的空间旋转尚无 \(\delta_E>0\)。
 
-[R450](results/R450-a-genuine-sign-changing-angular-curvature-band-on-the-gripped-disk.md) 真双特征整核已跨过Q=0，全χ≤.030主曲率<4.29739，真实帧保U_z>.777/Nz>.425及中心支撑>.474；不能在变号口任意改径向k而忽略Gauss零点相容。[R448](results/R448-a-genuine-nonplanar-twisted-waist-and-full-spectrum-terminal-elimination.md) 的另一端是真非平错相腰和完整双侧平肩，终端整谱行已精确消元。[R453](results/R453-actual-support-and-size-of-the-twisted-waist-with-a-closed-surface-window.md) 证该实际肩的中心支撑>.8967/球半径<2.811，并复用R342给整个闭体的支持/曲率窗口。真正全Gauss桥、两端完整接缝和闭体存在仍是缺口。
+[R450](results/R450-a-genuine-sign-changing-angular-curvature-band-on-the-gripped-disk.md) 真双特征整核已跨过Q=0，全χ≤.030主曲率<4.29739，真实帧保U_z>.777/Nz>.425及中心支撑>.474；不能在变号口任意改径向k而忽略Gauss零点相容。[R448](results/R448-a-genuine-nonplanar-twisted-waist-and-full-spectrum-terminal-elimination.md) 的另一端是真非平错相腰和完整双侧平肩，终端整谱行已精确消元。[R453](results/R453-actual-support-and-size-of-the-twisted-waist-with-a-closed-surface-window.md) 证该实际肩的中心支撑>.8967/球半径<2.811，并复用R342给整个闭体的支持/曲率窗口。[R456](results/R456-a-gripped-macroscopic-negative-shoulder-with-positive-angular-curvature.md) 已从新七模真强口接出Q>.164至w≈1.67的真正负肩，整握盘完整像位移>.3026、全负形<4.01、原正形<5.553；这是新的可控真口，不同于旧Q变号端。真正全Gauss桥、两端完整接缝和闭体存在仍是缺口。全h、腰全函数与正/平/负复合应在同一成员上求解，不能只增加局部端。
 
 旧 R424–429/R432 二模非脐盘另有真平肩、完整像斜差 \(>.405\)、所有法球 .1812；其极与四模握接不能混用。
 
-**冻结负体的全 \(C\) 匹配。** R412 在同一真 \(Q_*\) 的实际正 metric 路径上取得一条非恒定 \(C\) 矩零。R422 整个两脉冲矩形有真实帽，\(L<1.658139,\mathrm{shape}<7.27\)；R427 输入费用为92/97。R445 已由R438外环/极、3663内环叶及双号各436根格接通真实全盘，\(t=0,s\in[0,1/16]\) 全闭条真cos4差 \(>3.9461\cdot10^{-6}\)。该条根环真交叉已解决。R447高端真d2<−7.906091e−6，给同纵支真d2零；R451横截t=.5又给真正首矩零。二者还不是同一点，完整首矩侧面与共同零点继续。R452的全族正holonomy权严格约束mean，全部非恒定矩若零则mean自动零；目前全部 \(C\) 行仍未同时为零。
+**冻结负体的全 \(C\) 匹配。** R412 在同一真 \(Q_*\) 的实际正 metric 路径上取得一条非恒定 \(C\) 矩零。R422 整个两脉冲矩形有真实帽，\(L<1.658139,\mathrm{shape}<7.27\)；R427 输入费用为92/97。R445 已由R438外环/极、3663内环叶及双号各436根格接通真实全盘，\(t=0,s\in[0,1/16]\) 全闭条真cos4差 \(>3.9461\cdot10^{-6}\)。该条根环真交叉已解决。R447高端真d2<−7.906091e−6，给同纵支真d2零；R451横截t=.5又给真正首矩零。二者还不是同一点。R455又在高端同一盘真证d1<−5.57e−6，与已有负d2同存；完整首矩侧面与共同零点继续。R452的全族正holonomy权严格约束mean，全部非恒定矩若零则mean自动零；目前全部 \(C\) 行仍未同时为零。
 
 R428 的共同完整匹配后短柱窗口已到 \(L<1.659,\mathrm{shape}<8.12,D\le4.100,\mathrm{reach}\ge.1231\)，保 held \(>.21061,H\) 直径 \(>.8385\)。这是完整匹配后的装配蕴含，不是正帽存在或零覆盖。
 

@@ -9,7 +9,11 @@ function rowAtTime(rows){
  for(let j=2;j<=12;j++)ch.push(2n*n*ch.at(-1)-d*d*ch.at(-2));
  return rows[0].map((v,i)=>v.map((a,k)=>{let x=a*den;for(let j=1;j<=12;j++)x+=2n*rows[j][i][k]*ch[j]*d**BigInt(12-j);return x/den;}));
 }
-const row=process.env.E68_APPROX_ROW ? JSON.parse(readFileSync(process.env.E68_APPROX_ROW)).map(x=>x.map(BigInt)) : rowAtTime((process.argv.includes('--with-primary')?new Function(primary+';return rows;')():new Function(rgen+';return generate();')())[5]);
+const runtimeRow=process.env.E68_APPROX_ROW ? JSON.parse(readFileSync(process.env.E68_APPROX_ROW)).map(x=>x.map(BigInt)) : rowAtTime((process.argv.includes('--with-primary')?new Function(primary+';return rows;')():new Function(rgen+';return generate();')())[5]);
+const row=JSON.parse(readFileSync(new URL('./2026-12-06-e68bc6c3-amplitude-asymptotic-characteristic-row.json',import.meta.url))).map(x=>x.map(BigInt));
+if(row.length!==runtimeRow.length)throw Error('Fourier row dimension');
+let difference=0n;for(let i=0;i<row.length;i++)for(let j=0;j<2;j++){const d=row[i][j]-runtimeRow[i][j];difference+=d<0n?-d:d;}
+if(difference*1000000000n>(1n<<62n))throw Error('independent generated rational slice exceeds allowed 1e-9 discrepancy');
 if(createHash('sha256').update(JSON.stringify(row.map(x=>x.map(String)))).digest('hex')!=='218855c38e03444bcce864afb0e2d0a453f73d05ec39310cc63757fe11d733a6')throw Error('certified rational slice changed');
 const count=Number(process.argv[2]||4096),fine=Number(process.argv[3]||65536);
 if(fine<8*count||fine&(fine-1)||count&(count-1))throw Error('grid');
@@ -25,4 +29,4 @@ const source=String.raw`function grid(row,N,n){
  return str;
 }`;
 const boxes=new Function(rutil+source+';return grid;')()(row,fine,count);writeFileSync(process.argv[4]||'/tmp/e68-asym-input.dat',boxes);
-console.log(JSON.stringify({count,fine,rowSha256:createHash('sha256').update(JSON.stringify(row.map(x=>x.map(String)))).digest('hex'),boxSha256:createHash('sha256').update(boxes).digest('hex')}));
+console.log(JSON.stringify({count,fine,runtimeDifferenceUnits:String(difference),rowSha256:createHash('sha256').update(JSON.stringify(row.map(x=>x.map(String)))).digest('hex'),boxSha256:createHash('sha256').update(boxes).digest('hex')}));

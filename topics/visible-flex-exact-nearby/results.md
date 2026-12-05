@@ -230,3 +230,7 @@
 - [R453. 真实错相腰的支撑和尺寸及闭面几何窗](results/R453-actual-support-and-size-of-the-twisted-waist-with-a-closed-surface-window.md)：实际R448整双侧肩中心支撑>.8967、包围球半径<2.811；复用R342得支撑>.175/k*<5.553/D≤5.74/held>.2874的完整静态条件窗，新四峰reach≥4/23。完整闭成员仍未构造。
 
 - [R454. 所选七模正填盘的真正逐点完整Cauchy口](results/R454-the-complete-pointwise-cauchy-port-of-the-selected-seven-harmonic-positive-filling.md)：1093全径层/1106闭微叶及全频残差给U误差<2.501e−14；985半凸给Uθ<9.93e−6、M<2.55e−5，并有C<4.01e−13/Cθ<1.60e−4。固定38项真端口可供新带，不冒领Mθ。
+
+- [R455. 同一高端真帽的两个负余弦接缝矩](results/R455-two-negative-true-cosine-moments-on-the-same-high-double-pulse-disk.md)：以比较势宽度、非负二次能量和连续弱积分，真d1<−5.57e−6，与R447同盘d2<−7.90609e−6并存；run47583359374核原三输入SHA成功。两矩同零及全C仍待。
+
+- [R456. 保持正圆曲率的宏观真握负肩](results/R456-a-gripped-macroscopic-negative-shoulder-with-positive-angular-curvature.md)：R454全38项真口经完整半线性特征核至w≈1.67，Q>.164、shape<4.01、U_z>.781/Nz>.395；真物理轴积分和完整斜支持给整握盘位移>.3026，仍须实际闭桥和全闭几何。
