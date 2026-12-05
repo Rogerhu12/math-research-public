@@ -142,3 +142,5 @@
 
 - [47519668879：复用R894/R890的三角场正质量/调和乘积实现](notes/2026-12-05-47519668879-the-existing-positive-mass-and-harmonic-product-tests-now-use-retained-annular-triangles-and-three-checked-metric-stresses.md)：两组非恒正张量上三类metric stress三尺度FD通过；共常数、真H(div)通量与Poisson伴随保留。只是新实现检查，0物面读，不重发旧定理；随后接新真实初体缓存。
 - [47518907158. Changing the true shoulder stops and comparing both marked boundaries on five physical spindles](notes/2026-12-05-47518907158-releasing-the-native-shoulder-clock-removes-the-initial-focal-spike-and-directly-compares-the-two-boundary-energies-on-five-real-spindles.md). Initial independent lower bend 8.817→2.800. All 28 new shape directions accepted. The moving terminal direct energy ratio is 1.077969 on the finer mesh and its two registered metric errors are .3044/.3131.
+
+- [Nine whole reference latitude bands and the independent thirteenth spindle layout](notes/2026-12-05-47519235220-nine-whole-reference-bands-on-the-actual-spindle-have-an-infeasible-first-bending-model.md). The first bending LP was infeasible, no finite amplitude was taken, and the new full-layout peak was .109570083.
