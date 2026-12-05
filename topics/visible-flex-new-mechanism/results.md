@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [Three direct joins between the true wide waist and genuinely widening polar disks](results/R939-three-material-registrations-of-the-bridge-between-a-genuinely-widening-spindle-and-the-fixed-wide-waist-fail-the-induced-metric-and-rolling-ball-tests.md) The hard-shoulder and inward-ball halfwidths are below .457239 and .553653. All three five-frame joins fail the initial-induced tensor and signed-ball tests; the best held spectrum spans .13002 to 7.0574.
+
 - **数值** [Three coupled Cartesian strain steps with finite spectral bounds and opposed rolling balls](notes/2026-12-05-47493608898-the-coupled-cartesian-strain-and-two-finite-metric-bounds-reduce-the-independent-spindle-movie-error.md) reduce the independent fixed-metric error from 0.165198 to 0.142070.
 
 - [Two fixed poles and a widening spindle force a positive image displacement](results/R939-two-fixed-poles-and-a-spindle-opening-from-a-narrow-section-to-a-spherical-disk-pay-a-registration-independent-image-displacement.md) 全时S1.10/q.83/h.45→1的硬盘真法管、起末同标差>.9323、限定初接带后任刚姿未标差>.2566。
