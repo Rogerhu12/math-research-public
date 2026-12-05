@@ -10,7 +10,7 @@
 
 47521062019真实正质量/谐和乘积已正式5e99afd4/639cfa75，四场零重旧PDE或曲面求值，细网正向比1.05072328、上端任意重标不变6维1.03120890。完整法向应力art15933221430；只属475189初末且缺有向积分，不迁新物。exact475228真面积/容量根虽能闭，却超曲率，已取原实际角向体；当前47524091265全XYZ与两标同解，且正在释放真上帽的完整同g realization 参数。
 
-root47522749133已正式失败独网：工作2.3885→.9397、独网3.2742/4.9819，575新六迹全存不重。诊断[47525682984](notes/2026-12-05-47525682984-the-independent-material-peaks-pass-through-empty-working-spline-cells-while-the-exact-pullback-and-curvature-identities-agree.md)零新几何，48/48峰经过空工作样条格，拉回及同点曲率误≤1.8e−15/1.2e−14。下一实际用475216 A2八个修正实体+原初I0，准确Orbit(newcenter)∘M∘旧L∘新Φ（f6dc1708），每真径knot格3Gauss+结点×≥64角，最大谱支撑核b7aadadf整矩阵保存且只真实Gram验收；新司机准备中。
+root47522749133已正式失败独网：工作2.3885→.9397、独网3.2742/4.9819，575新六迹全存不重。诊断[47525682984](notes/2026-12-05-47525682984-the-independent-material-peaks-pass-through-empty-working-spline-cells-while-the-exact-pullback-and-curvature-identities-agree.md)零新几何，48/48峰经过空工作样条格，拉回及同点曲率误≤1.8e−15/1.2e−14。下一实际用475216 A2八个修正实体+原初I0，准确Orbit(newcenter)∘M∘旧L∘新Φ（f6dc1708），每真径knot格3Gauss+结点×≥64角，最大谱支撑核b7aadadf整矩阵保存且只真实Gram验收；新司机590fcb0f/cfg80092f08已经唯一47527065421运行，trigger553d522a；第三独网用每格4Gauss×97角。
 
 第三完整受体原D₂族已有严格D0≤2.97908560508和两镜弧差>.04（2e2a3135/40a753d8），因此原族不能靠纯配准变共同g；52完整镜方向通过r.299门不代表全角/全τreach。cap已用真实旋转与缩放改变该输入，保初D，再解真面积。global目前同g15网.109017720842；三真物联立整矩阵第一次无primal、0物步，已恢复矩阵做约束生成，另以明确冻结的真实中帧作三轴嵌套可精化测试。新严格两硬帽证fbb7c58a保δE>.44198664；不同g不能混作同一收敛列。
 
@@ -50,7 +50,7 @@ exact新跨体DN的两侧形导已全文核对，period项与反侧λ因子正�
 
 ## E. 同步与恢复
 
-Native110私13:17:21/公13:17:24 UTC，NFF立即真实rebase并双README同，永久push603be533；Native111已排。绝限私14:17:21/公14:17:24。每pull含NFF查双README，变只读差异并记HANDOFF；结论即推，全部标准前持续。
+Native111私/公实际pull均13:42:32 UTC，双README/私规/QUEUE同，push57316a4d；先排14:10，两库绝限14:42:32。每pull含NFF查双README，变只读差异并记HANDOFF；结论即推，全部标准前持续。
 
 ## 1. 历史阶段与保留的完整物体
 
