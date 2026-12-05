@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [The solid equatorial plane and two macroscopic endpoints](results/R939-the-solid-equatorial-plane-excludes-the-inverted-compact-pole-and-bounds-a-new-whole-macroscopic-first-frame.md) The inverted compact pole is strictly excluded. Two new full endpoint maps have the required displacement; their three measured joins fail thickness and common strain.
+
 - [Two moving polar caps at macroscopic separation](results/R939-a-true-pole-separation-change-gives-the-required-macroscopic-gap-and-tests-the-six-moving-hard-polar-placements.md) One pose path survives the finite hard-pair tests, two are rigorously excluded, and both first complete joining surfaces fail thickness.
 
 - **已证明与数值** [双极全时正坐标及同一全球标量](./notes/2026-12-05-47482528878-the-two-pole-charts-are-globally-invertible-through-time-but-the-scalar-sphere-metric-misses-the-moving-worlds.md)有理验 $\det D\chi>.04539352$；两个独立十七帧实体全谱误差 $.93267/.94143$，全世界与末算子可恢复。
