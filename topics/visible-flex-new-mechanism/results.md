@@ -331,3 +331,5 @@
 - [17:00完整恢复](notes/2026-12-05-recovery-after-the-new-material-return-and-the-initial-thickness-extrema.md)保上述全部成本、工件、精确源pin与三并行分支新实际输入；root开始复用已付线性化的完整2×2双SOC模型。
 
 - [47544387677 — three physical scalar displacements along selected directions](notes/2026-12-05-47544387677-three-integrable-directional-changes-of-the-anisotropic-spindle-reduce-the-largest-fixed-metric-error-and-leave-a-focal-excess.md) reduce the five-layout maximum from .202514 to .20161746. Further [regular-branch compatibility along an anisotropic spatial line field](results/R939-an-anisotropic-spatial-line-field-forces-the-scalar-position-and-its-entire-first-derivative-on-each-regular-metric-branch.md) fixes the scalar gradient using the full spatial second jet.
+
+- [47544559793 moves the full marked polar cap and registered annulus](notes/2026-12-05-47544559793-the-moving-rigid-polar-cap-lowers-all-four-working-spectra-and-the-three-independent-terminal-spectra.md) lowered the four working spectral peaks and all three independent terminal peaks. The largest independently measured terminal spectral error was 1.987638 and both ordered terminal ball tests still failed.
