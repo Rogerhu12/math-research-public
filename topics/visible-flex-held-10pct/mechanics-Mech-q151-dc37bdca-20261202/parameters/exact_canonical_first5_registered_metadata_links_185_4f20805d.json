@@ -1,0 +1,1020 @@
+{
+  "schema": "q151-identical-owned-registered-metadata-links-v1",
+  "project": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
+  "baseline_commit": "f3a1de7201f6f333b6806a463383e3623b26ccff",
+  "project_tree": "adc66c4a2008c439799da63d923d7d2981dc9d04",
+  "scope": "Only these exact copies of four registered outputs of H060 first5 canonical F5 point and natural reference are replaced by their in-project relative links. The four retained original paths remain regular files.",
+  "owner_definition": "Original owner session is identified from the preserved producer script in the run manifest or its archived recovery record. The previous registered plan covers all but two matching owners, whose original run manifest records are included here.",
+  "additional_owner_records": [
+    {
+      "path": "results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation/run.json",
+      "bytes": 173107,
+      "sha256": "251c8fbeb74f05e46b77702f5657f36c5bf72c6414fd419dbc73d8fe035bccd9",
+      "git_blob": "dadf6f4a4ac5381546a79fbdbfbb6897055cd894",
+      "source_commit": "471203afecc13bbbaf8ceb0d4688bc6eb170a931",
+      "producer_script": "amplitude_actual_zero_face_history_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47394422287/extension-1-D150-actual45-own-zero-face-complete-material-control-replay/run.json",
+      "bytes": 105113,
+      "sha256": "d6a182677f530c2357f269c5edc9e51bd6a41d67b82bd186647e925a837cf725",
+      "git_blob": "22504429bf77654075e177f698e8a8e24738aed1",
+      "source_commit": "921271032283fa0a81fffabfacfdb65fb02378e8",
+      "producer_script": "amplitude_D150_actual45_control_replayed_event_4f20805d.py"
+    }
+  ],
+  "verified_regular_paths": 111,
+  "current_regular_matches": 107,
+  "retained_regular_originals": 4,
+  "canonical_link_inbound_check": {
+    "dirs": 1726,
+    "links": 2456,
+    "tested": 184682,
+    "inc": []
+  },
+  "classes": {
+    "cursor.json": {
+      "count": 33,
+      "net_bytes": 293997
+    },
+    "natural_references.json": {
+      "count": 33,
+      "net_bytes": 113520
+    },
+    "point_result.json": {
+      "count": 35,
+      "net_bytes": 434665
+    },
+    "source.json": {
+      "count": 6,
+      "net_bytes": 181026
+    }
+  },
+  "count": 107,
+  "net_saved_bytes": 1023208,
+  "rows": [
+    {
+      "path": "results/runs/47391155818/extension-1-H060-five-actual-half-fields-measured-joint-material-strided-resume/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H080-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47404844908/extension-1-H010-actual-35deg-iteration65-cached-G3-inverse-continue/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47408445327/extension-1-D150-own-actual-i12-fixed-amplitude-joint-material-work/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47408445327/extension-1-H150-own-actual-i12-fixed-amplitude-joint-material-work/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47418396785/extension-1-D150-five-actual-half-amplitudes-24-material-directions-corrected/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47419213137/extension-1-H150-h010-five-actual-half-amplitudes-24-material-directions-corrected/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47419213137/extension-1-H150-h020-five-actual-half-amplitudes-24-material-directions-corrected/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47419213137/extension-1-H150-h040-five-actual-half-amplitudes-24-material-directions-corrected/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47419213137/extension-1-H150-h080-five-actual-half-amplitudes-24-material-directions-corrected/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47423309641/extension-1-D150-two-local-phase-increments-from-actual40-to42p5-and45/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47428008708/extension-1-H150-h010-five-actual-half-fields-physical-source-metric-replay/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47428008708/extension-1-H150-h020-five-actual-half-fields-physical-source-metric-replay/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47428008708/extension-1-H150-h040-five-actual-half-fields-physical-source-metric-replay/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47444733136/extension-1-D150-local45-zero-face-from-measured42p5-and-compare-outgoing45/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47444733136/extension-1-H060-five-actual-half-fields-private-mapped-G3-correction/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47450905019/extension-1-H010-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-H020-actual-150deg-iteration49-material-history-continue/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-H080-own-45-degree-zero-face-actual-outgoing-and-return-history/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47457971285/extension-1-H020-actual-outgoing45-stationary-zero-static-tangent/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47457971285/extension-1-H040-actual-return145-iteration12-zero-face-history-continue/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47458606490/extension-1-H060-actual-step2p5-return142p5-source-iterate32-to-original-zero/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47459571142/extension-1-D150-five-real-half-fields-private-mapped-source-iteration-resume/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47459571142/extension-1-H150-h080-five-real-half-fields-private-mapped-source-iteration-resume/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47462810417/extension-1-H010-own-45-degree-zero-face-actual-outgoing-and-return-history/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47468397611/extension-1-H150-h020-five-actual-half-fields-mapped-source-trial-energy-resume/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47468647546/extension-1-H060-actual-first5-canonical-F5-to-F2p5-material-virtual-work/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "old_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "bytes": 9109,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "target_blob": "28315755a3f4a3b39039793641aec92da768dac4",
+      "relative_link": "../../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json",
+      "content_sha256": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09"
+    },
+    {
+      "path": "results/runs/47391155818/extension-1-H060-five-actual-half-fields-measured-joint-material-strided-resume/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H080-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47404844908/extension-1-H010-actual-35deg-iteration65-cached-G3-inverse-continue/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47408445327/extension-1-D150-own-actual-i12-fixed-amplitude-joint-material-work/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47408445327/extension-1-H150-own-actual-i12-fixed-amplitude-joint-material-work/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47418396785/extension-1-D150-five-actual-half-amplitudes-24-material-directions-corrected/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47419213137/extension-1-H150-h010-five-actual-half-amplitudes-24-material-directions-corrected/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47419213137/extension-1-H150-h020-five-actual-half-amplitudes-24-material-directions-corrected/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47419213137/extension-1-H150-h040-five-actual-half-amplitudes-24-material-directions-corrected/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47419213137/extension-1-H150-h080-five-actual-half-amplitudes-24-material-directions-corrected/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47423309641/extension-1-D150-two-local-phase-increments-from-actual40-to42p5-and45/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47428008708/extension-1-H150-h010-five-actual-half-fields-physical-source-metric-replay/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47428008708/extension-1-H150-h020-five-actual-half-fields-physical-source-metric-replay/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47428008708/extension-1-H150-h040-five-actual-half-fields-physical-source-metric-replay/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47444733136/extension-1-D150-local45-zero-face-from-measured42p5-and-compare-outgoing45/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47444733136/extension-1-H060-five-actual-half-fields-private-mapped-G3-correction/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47450905019/extension-1-H010-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-H020-actual-150deg-iteration49-material-history-continue/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-H080-own-45-degree-zero-face-actual-outgoing-and-return-history/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47457971285/extension-1-H020-actual-outgoing45-stationary-zero-static-tangent/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47457971285/extension-1-H040-actual-return145-iteration12-zero-face-history-continue/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47458606490/extension-1-H060-actual-step2p5-return142p5-source-iterate32-to-original-zero/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47459571142/extension-1-D150-five-real-half-fields-private-mapped-source-iteration-resume/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47459571142/extension-1-H150-h080-five-real-half-fields-private-mapped-source-iteration-resume/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47462810417/extension-1-H010-own-45-degree-zero-face-actual-outgoing-and-return-history/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47468397611/extension-1-H150-h020-five-actual-half-fields-mapped-source-trial-energy-resume/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47468647546/extension-1-H060-actual-first5-canonical-F5-to-F2p5-material-virtual-work/output/natural_references.json",
+      "old_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "bytes": 3556,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "target_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "relative_link": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "content_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    },
+    {
+      "path": "results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47391155818/extension-1-H060-five-actual-half-fields-measured-joint-material-strided-resume/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47394422287/extension-1-D150-actual45-own-zero-face-complete-material-control-replay/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H080-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47404844908/extension-1-H010-actual-35deg-iteration65-cached-G3-inverse-continue/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47408445327/extension-1-D150-own-actual-i12-fixed-amplitude-joint-material-work/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47408445327/extension-1-H150-own-actual-i12-fixed-amplitude-joint-material-work/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47418396785/extension-1-D150-five-actual-half-amplitudes-24-material-directions-corrected/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47419213137/extension-1-H150-h010-five-actual-half-amplitudes-24-material-directions-corrected/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47419213137/extension-1-H150-h020-five-actual-half-amplitudes-24-material-directions-corrected/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47419213137/extension-1-H150-h040-five-actual-half-amplitudes-24-material-directions-corrected/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47419213137/extension-1-H150-h080-five-actual-half-amplitudes-24-material-directions-corrected/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47423309641/extension-1-D150-two-local-phase-increments-from-actual40-to42p5-and45/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47428008708/extension-1-H150-h010-five-actual-half-fields-physical-source-metric-replay/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47428008708/extension-1-H150-h020-five-actual-half-fields-physical-source-metric-replay/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47428008708/extension-1-H150-h040-five-actual-half-fields-physical-source-metric-replay/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47444733136/extension-1-D150-local45-zero-face-from-measured42p5-and-compare-outgoing45/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47444733136/extension-1-H060-five-actual-half-fields-private-mapped-G3-correction/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47450905019/extension-1-H010-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-H020-actual-150deg-iteration49-material-history-continue/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-H080-own-45-degree-zero-face-actual-outgoing-and-return-history/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47457971285/extension-1-H020-actual-outgoing45-stationary-zero-static-tangent/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47457971285/extension-1-H040-actual-return145-iteration12-zero-face-history-continue/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47458606490/extension-1-H060-actual-step2p5-return142p5-source-iterate32-to-original-zero/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47459571142/extension-1-D150-five-real-half-fields-private-mapped-source-iteration-resume/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47459571142/extension-1-H150-h080-five-real-half-fields-private-mapped-source-iteration-resume/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47462810417/extension-1-H010-own-45-degree-zero-face-actual-outgoing-and-return-history/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47468397611/extension-1-H150-h020-five-actual-half-fields-mapped-source-trial-energy-resume/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47468647546/extension-1-H060-actual-first5-canonical-F5-to-F2p5-material-virtual-work/output/initial/point_result.json",
+      "old_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "bytes": 12569,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "target_blob": "f4eddae88d252d87c66246683e0f6d2c9aa97f04",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "content_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65"
+    },
+    {
+      "path": "results/runs/47391155818/extension-1-H060-five-actual-half-fields-measured-joint-material-strided-resume/output/initial/source.json",
+      "old_blob": "020f573b78dff1b0dcb441bcd60578f1e65f5c6b",
+      "bytes": 30278,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/source.json",
+      "target_blob": "020f573b78dff1b0dcb441bcd60578f1e65f5c6b",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/source.json",
+      "content_sha256": "7b936c0b65d25a55616eb492a2a68172467bd901678d0bdf1208279db8e3443f"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/output/initial/source.json",
+      "old_blob": "020f573b78dff1b0dcb441bcd60578f1e65f5c6b",
+      "bytes": 30278,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/source.json",
+      "target_blob": "020f573b78dff1b0dcb441bcd60578f1e65f5c6b",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/source.json",
+      "content_sha256": "7b936c0b65d25a55616eb492a2a68172467bd901678d0bdf1208279db8e3443f"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H080-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/initial/source.json",
+      "old_blob": "020f573b78dff1b0dcb441bcd60578f1e65f5c6b",
+      "bytes": 30278,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/source.json",
+      "target_blob": "020f573b78dff1b0dcb441bcd60578f1e65f5c6b",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/source.json",
+      "content_sha256": "7b936c0b65d25a55616eb492a2a68172467bd901678d0bdf1208279db8e3443f"
+    },
+    {
+      "path": "results/runs/47404844908/extension-1-H010-actual-35deg-iteration65-cached-G3-inverse-continue/output/initial/source.json",
+      "old_blob": "020f573b78dff1b0dcb441bcd60578f1e65f5c6b",
+      "bytes": 30278,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/source.json",
+      "target_blob": "020f573b78dff1b0dcb441bcd60578f1e65f5c6b",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/source.json",
+      "content_sha256": "7b936c0b65d25a55616eb492a2a68172467bd901678d0bdf1208279db8e3443f"
+    },
+    {
+      "path": "results/runs/47408445327/extension-1-D150-own-actual-i12-fixed-amplitude-joint-material-work/output/initial/source.json",
+      "old_blob": "020f573b78dff1b0dcb441bcd60578f1e65f5c6b",
+      "bytes": 30278,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/source.json",
+      "target_blob": "020f573b78dff1b0dcb441bcd60578f1e65f5c6b",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/source.json",
+      "content_sha256": "7b936c0b65d25a55616eb492a2a68172467bd901678d0bdf1208279db8e3443f"
+    },
+    {
+      "path": "results/runs/47408445327/extension-1-H150-own-actual-i12-fixed-amplitude-joint-material-work/output/initial/source.json",
+      "old_blob": "020f573b78dff1b0dcb441bcd60578f1e65f5c6b",
+      "bytes": 30278,
+      "target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/source.json",
+      "target_blob": "020f573b78dff1b0dcb441bcd60578f1e65f5c6b",
+      "relative_link": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/source.json",
+      "content_sha256": "7b936c0b65d25a55616eb492a2a68172467bd901678d0bdf1208279db8e3443f"
+    }
+  ]
+}
