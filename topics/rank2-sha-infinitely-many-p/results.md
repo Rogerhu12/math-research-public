@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1170（已证明）**　[原主导数在整 theta 截面上的全层作用与固定四次整数](results/R1170-the-original-whole-theta-section-and-fixed-quartic-integer.md)。在同一普通好素数上统一全部素于 p 的扭点标记，用实际 Fourier 算子和稠密约化证明原主导数消失迫整截面双素位整除。原射线四次谐导数给具名 Gaussian 整数；一个有理整数的截断 p 赋值精确等于原主导数的截断赋值。
+
 - **R1169（已证明）**　[固定扭点平移的原 Jacobi 参考与两普通标记中的真实射线字](results/R1169-fixed-torsion-translations-and-opposite-ordinary-ray-words.md)。以固定非零扭点平移保留原 Jacobi 截面，实际未稳定射线字在同一固定数域内可于两个 Gaussian 素位读取；单位质量由原 Fourier 互反校准。全失效迫除共同层尺度后的原对数整数落固定饱和格，并给两个标记相容的主导数同余。
 
 - **R1168（已证明）**　[固定曲线上的真实环类 Heegner 点及忠实剩余字符的至少一半支撑](results/R1168-fixed-curve-heegner-points-and-faithful-residual-support.md)。对固定 E137 及同一固定模参数化，密度一 p 上构造高度 O(log p) 的真实 H₂p 点，全部忠实复投影非挠。CM 阿贝尔扩张的固定高度下界与整群环盒计数给至少 (1/2−o(1))φ(p−1) 个忠实 mod p 投影非零。

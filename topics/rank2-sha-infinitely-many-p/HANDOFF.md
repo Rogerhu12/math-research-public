@@ -39,6 +39,8 @@ R295/R297原entire $S=\sigma^{34}x^2P_4(x^3)$、$P_4(X)=(X+17)(X-136)(X^2-68X/7+
 
 - [R1169](results/R1169-fixed-torsion-translations-and-opposite-ordinary-ray-words.md)：固定扭点参考保留原 Jacobi 标记；同一固定域两边读取未稳定射线字，真实质量校准与固定饱和格给原 M′ 的相容同余。无穷 p 非零尚缺。
 
+- [R1170](results/R1170-the-original-whole-theta-section-and-fixed-quartic-integer.md)：同一 p 统一所有 prime-to-p 扭点，原 M′ 消失迫整 theta 截面 p^(j−1) 整除；四次射线整数的截断赋值精确读 M′。横向非零待证。
+
 ## 当前接续
 
 global：固定扭点平移的实际Jacobi参考、同一有限数域里的两标记未稳定字与全section整除。arithmetic：实际低权Katz指定素位、权二负号邻曲的通常Selmer反射、固定E137的真正Heegner指定特征primitive。projective：原S的16个coherent轨与固定代数转置、原principal中央精度。待审完整稿R1169均不得先冒称主目标或证明已发表；逐条根审后即推。
