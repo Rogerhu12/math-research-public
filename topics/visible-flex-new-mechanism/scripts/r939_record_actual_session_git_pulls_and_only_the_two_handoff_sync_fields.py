@@ -53,9 +53,9 @@ try:
  # Public synchronization is independent of availability of the private repository.
  if stage=='main':
   first=run(public,'pull','--rebase','--no-autostash','origin','main',check=False)
-  first_head=git(public,'rev-parse','HEAD')
+  first_head=git(public,'rev-parse','FETCH_HEAD');first_local=git(public,'rev-parse','HEAD')
   first_blobs={p:git(public,'rev-parse','HEAD:'+p) for p in EXPECTED}
-  report['public_before_private']={'after_actual_pull':first_head,'public_utc':utc(),'returncode':first.returncode,'public_readme_blobs':first_blobs}
+  report['public_before_private']={'after_actual_pull':first_head,'local_after_rebase':first_local,'public_utc':utc(),'returncode':first.returncode,'public_readme_blobs':first_blobs}
   checkpoint();print('PUBLIC_PULL_BEFORE_PRIVATE '+json.dumps(report['public_before_private'],ensure_ascii=False,separators=(',',':')),flush=True)
   if first_blobs!=EXPECTED:raise ValueError('Public README changed after the independent pull; read its diff')
   if first.returncode and git(public,'diff','--name-only','--diff-filter=U'):
@@ -83,10 +83,10 @@ try:
  while True:
   before=git(public,'rev-parse','HEAD')
   public_pull=run(public,'pull','--rebase','--no-autostash','origin','main',check=False)
-  after=git(public,'rev-parse','HEAD')
+  after=git(public,'rev-parse','FETCH_HEAD');local_after=git(public,'rev-parse','HEAD')
   blobs={p:git(public,'rev-parse','HEAD:'+p) for p in EXPECTED}
   pubtime=utc()
-  row={'before':before,'after_actual_pull':after,'public_utc':pubtime,'public_readme_blobs':blobs}
+  row={'before':before,'after_actual_pull':after,'local_after_rebase':local_after,'public_utc':pubtime,'public_readme_blobs':blobs,'returncode':public_pull.returncode}
   row.update(report['private_pull']);row['queue_current_session_ongoing']=True
   report['rounds'].append(row);checkpoint()
   print('ACTUAL_PULL_ROUND '+json.dumps(row,ensure_ascii=False,separators=(',',':')),flush=True)
@@ -122,11 +122,20 @@ try:
     if current_blobs!=EXPECTED:
      report['changed_readmes_after_rebase_resolution']=current_blobs;checkpoint()
      raise ValueError('README changed while continuing the actual rebase; inspect its diff')
-   after=git(public,'rev-parse','HEAD');pubtime=utc()
+   local_after=git(public,'rev-parse','HEAD');pubtime=utc()
    row['after_original_pull_command']=row['after_actual_pull']
-   row['after_actual_pull']=after;row['public_utc']=pubtime
+   row['local_after_rebase']=local_after;row['public_utc']=pubtime
    row['completed_rebase_after_sync_only_conflict']=True
    checkpoint();print('ACTUAL_REBASE_COMPLETED '+json.dumps(row,ensure_ascii=False,separators=(',',':')),flush=True)
+  # FETCH_HEAD is the durable remote main read by this pull; local HEAD can be amended below.
+  # A rebase may drop a timestamp-only local commit, so never amend an upstream commit.
+  if stage=='main':
+   local_count=int(git(public,'rev-list','--count','FETCH_HEAD..HEAD'))
+   if local_count not in (0,1):raise RuntimeError('Unexpected unpublished history in disposable main-only synchronization clone')
+   own_unpublished_sync_commit=(local_count==1)
+  fetched_blobs={p:git(public,'rev-parse','FETCH_HEAD:'+p) for p in EXPECTED}
+  row['fetched_remote_readme_blobs']=fetched_blobs
+  if fetched_blobs!=EXPECTED:raise ValueError('Public README changed in fetched remote main; inspect its diff')
   h=public/TOPIC/'HANDOFF.md';content=h.read_text()
   content,n=re.subn(r'公开最近成功的终端 pull／双 README 检查为 \*\*[^*\n]+\*\*。',
       '公开最近成功的终端 pull／双 README 检查为 **'+pubtime+' / '+after+'**。',content,count=1)
