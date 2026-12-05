@@ -83,3 +83,4 @@ Native94/95真public/private pull完成、README/QUEUE同；最新06:31:42/41，
 根伴随结果§13/14新增全张量双带及真anchor诱导G耦合公式；.github/workflows新续算只服务本题归档恢复与新解，逐获取世界有全τ图证。Native96实际双库06:52:41、README/QUEUE同；07:52:41前再pull；本题log近94KB完整归档以守100KB上限。
 
 - 2026-12-05 [47491871178](notes/2026-12-05-47491871178-moving-the-true-midpoint-reference-and-all-other-spindle-spheres-reduces-the-independent-full-metric-error.md) 四个真正双帧空间步和中间面同动，独立误差 .260901、双 .743 球负；[47492415741](notes/2026-12-05-47492415741-the-first-fixed-midpoint-projection-stops-at-two-isolated-pole-constraints-after-solving-the-first-spatial-system.md) 的孤立极约束已改为只取值，下一在冻结的实际中间面上继续。
+- 2026-12-05 [47492608690](notes/2026-12-05-47492608690-integrable-cartesian-projections-reduce-the-full-movie-error-against-its-frozen-midpoint-metric.md)，同一中帧度量下的三个真实空间投影均获接受；独立 $0.260901\to0.165198$，$\kappa=1.273163$，两号 $.743$ 样本球负。
