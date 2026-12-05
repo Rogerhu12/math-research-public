@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+47559536892 两真圈架及两角导已恢复，三宽共30幅无联合入选。南侧.25真幅在同初g上误 .19993464、κ1.74286、球 .02332556，给后继留作联合起点。[回执](notes/2026-12-05-47559536892-the-full-rim-frame-recovers-the-helicoidal-spindle-caps-but-none-of-thirty-sleeve-trials-improves-all-five-layouts.md) 47559987343 已证 t≥.027 时四组跨盘都过 r=.716；早时只有整点距>1.31954760（球半径>.65977380），初极法投影仅 .29862/.39250。[有向全时评估](results/R939-the-real-pole-poses-separate-all-four-helicoidal-cap-pairs-after-the-first-point-zero-two-seven-of-the-motion.md)
+
 真整圈帽架已给两条空间续法。一条精确配全二迹且距圈 x 处度量误为 O(x²)；对现帽有一致正宽同盘 r=.716 两号全对管。另一条 Y=Ht+L(F0−H0) 在真同度量延拓域只有 (dL)(F0−H0) 导误。整桥宽、跨帽、全时同一固定 g 仍需实付。[证明](results/R939-the-full-moving-cap-frame-transports-an-actual-initial-sleeve-with-exact-two-jet-matching-and-quadratic-metric-error-at-the-rim.md)
 
 47555793828 严格解决四组非零螺距、八张真标盘在同一时刻的盘内两号全对法球，统一半径 >.75740764，当前选中两端 >.79453191/.78673530。相邻袖口、盘间和外环的全管及 g 仍独立。[证明及有理数据](results/R939-the-eight-helicoidal-spindle-disks-keep-their-common-spherical-metric-and-two-sided-balls-throughout-every-pitch-history.md)
