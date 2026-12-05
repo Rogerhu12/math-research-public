@@ -2,6 +2,9 @@
 
 ## 最新完整实物与精度范围
 
+- [新弯速控制下的严格全时管与同末两位移](results/R938-redistributing-the-elbow-spine-turn-repairs-the-measured-negative-curvature-basin-and-preserves-the-complete-thick-large-sphere-motion.md)；[实际首末与九帧全张量](notes/2026-12-05-47467308664-changing-the-spine-curvature-and-central-length-reduces-the-whole-sphere-metric-error-but-misses-both-intrinsic-targets.md)两独立误差 $.98616/.98729$ 及 $.80775/.80873$。
+- [整球曲率面积的有限球谐与一个尺度控制全族同一度量](results/R938-finite-spherical-harmonics-of-the-signed-gauss-area-and-one-area-scale-control-a-single-metric-on-a-whole-moving-sphere.md)；[两极全域调和图的首九帧](notes/2026-12-05-47464918154-global-harmonic-charts-on-nine-elbow-spheres-and-their-first-true-conformal-world-deformations.md)。
+
 - [十六个内禀偏极帽满足硬管预算，四十八张整面在上接带弯曲过大](notes/R938-sixteen-displaced-intrinsic-poles-fit-the-hard-radius-budget-but-their-wide-annuli-bend-too-sharply-at-the-upper-collar.md) ring23两硬口保持，.82/.66硬帽法半径>.469962/.338987；独立整面峰21.398/44.720，已核对上接带物理径与取样径。
 
 - [非圆正帽的内禀极点偏移](results/R938-an-off-axis-material-pole-gives-a-new-nonround-spatial-cap-with-the-same-exact-round-metric-and-a-uniform-hard-normal-ball.md) 保同一真球度量且在同一极位、同一切架显式改变两主曲率；全新真帽的连续两向法球有解析下界。
