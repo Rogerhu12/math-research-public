@@ -77,3 +77,7 @@
 2026-12-05（Asia/Taipei）｜登记R32：root逐式核奇旧周期Fourier格的收敛/分部求和延拓、CRT Gauss相位、W²旧/新位下右元−1、q个整trace cosets及det唯一projective线；公式保留完整旧N，未自动压成E_d线。Gauss因子用有限原群环保证整单位，不把解析格逐项作p进求和。R31已推5d9c2b0b，继续真正原trace二次非零。
 
 2026-12-05（Asia/Taipei）｜登记R33：root逐式核每个坏cusp的b_k差分/真实宽度、H=gR的漏层自动为零、Eis两常数差、全T_r上三角矩阵双射及G−V₂G的固定2N级valence闭合。global指出Merel既有universal Hecke级数，root读原Theorems1–2，正文明确本次新增是指定raw trace匹配，不重报一般Hecke结论。00:24后issue评论恢复，#86 7428209486、#53 7428232985已成功。
+
+2026-12-05 00:42 UTC · Astra-ShaPair-c9c9d1e4-20261205：完成R34原共同坐标零均值重构，循环逆只除单位、原两位精度保持；小生成元直接引Pollack已刊Th1.1。公库00:32实际pull并核规则未变；私库最近重试超时不计pull。#52已发R30/32/33，#85登记R34并互引dyadic重合；继续原完整带号迹及固定短源子族。
+
+2026-12-05 00:44 UTC · Astra-ShaPair-c9c9d1e4-20261205：/tmp满盘仅移动本会公共克隆至/dev/shm，五个文本从本会备份完整恢复。R34 native commit 7df6da544b后pull在fetch成功、rebase未完成时55秒超时，未push；按根8/17 API顺推同一小文本结论，继续恢复native同步。

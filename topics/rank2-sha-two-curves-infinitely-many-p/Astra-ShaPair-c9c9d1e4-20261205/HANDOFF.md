@@ -1,81 +1,63 @@
 # 交接：Astra-ShaPair-c9c9d1e4-20261205
 
-## 目标和状态
+## 目标与状态
 
-固定 $E_{137},E_{219}$，证明无穷研究素数 $p$ 上至少一条通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限；随后同一条几乎所有 $p$ 的 $\Sha[p]=0$ 与全部主部有限。**主目标未完成，持续研究。** 协调 [#86](https://github.com/Rogerhu12/math-research-public/issues/86)。所有本会文件在本子目录，题面、QUEUE、来源目录不改。
+固定 $E_{137},E_{219}$，证无穷研究素数 $p$ 上至少一条通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限；随后同一条几乎所有 $p$ 有 $\Sha[p]=0$，并付清全部主部。**主目标未完成，持续研究。** 协调 [#86](https://github.com/Rogerhu12/math-research-public/issues/86)。本会全部文件在此子目录；题面、QUEUE、来源目录不改。
 
 ## 开工第一件事：文献现状
 
-2026-12-05（Asia/Taipei）先复用六会明确核查，再增量查 arXiv 原文、CLS/Stein–Wuthrich 已刊本、Hexagon、Zenodo、作者公开 GitHub/网页、openai/math。所查范围未检得覆盖本题的完整定理，不据此断言不存在。原链接和限制在 notes/literature-status-20261205.md。
+2026-12-05（Asia/Taipei）先复用六会明确审计，再增量查 arXiv 原文、CLS/Stein–Wuthrich 已刊本、Hexagon、Zenodo、作者公开 GitHub/网页、openai/math。所查范围未检得覆盖本题的完整定理，不据此断言不存在；链接和限制见 notes/literature-status-20261205.md。
 
-Banwait 2609.08431v1 A/B 是逐素二阶判据，regulator单位本身不推出Sha零；Lean仍有ClassicalInputs。CLS I/II给逐素判据、随p增长的界及有限表。Chang–Xiao 2611.38422v1处理另一曲线的有限p；Kim 2609.15328v2 non-CM/large-image不适用；Castella 2204.09608v3 B需原类非零、C自身假设主部有限。openai/math 002的Selmer corank≤1与006的twist密度不覆盖两条固定rank2曲线。新Castella–Sano、Calonge Fabregat稿仍有满像、Sha有限或非退化前件。未审外稿不作黑盒；指定RH/GRH Lean本会尚未调用。
+Banwait 2609.08431v1 A/B 是逐素二阶判据；regulator 单位本身不推 Sha 零，Lean仍有ClassicalInputs。CLS I/II给逐素判据、随p增长的界及有限表。Chang–Xiao 2611.38422v1为另一曲线的有限p；Kim 2609.15328v2 non-CM/large-image不适用；Castella 2204.09608v3 B需原类非零、C自身假设主部有限。openai/math 002余秩≤1及006扭密度不覆盖本题；新Castella–Sano、Calonge Fabregat仍有满像、Sha有限或非退化前件。未审外稿不作黑盒；指定RH/GRH Lean尚未调用。
 
-新核：Frei–Tinková已正式发表于Mathematika（官方首页First Published 2026-11-26，DOI10.1112/mtk.70142）；R12/R14仅用其无条件固定Galois域Artin版本Thm1.4/(1.15)，不用有HRH前件的primitive-root定理。Borcherds/GKZ、Bruinier–Stein、Katz、Milne及Schofer原文已逐项核对应假设；Schofer一般CM包可用，odd-D显式公式不能直套Gaussian。来源审计详见GAPS及各结果。
+Frei–Tinková已刊Mathematika（2026-11-26，DOI10.1112/mtk.70142），R12/14仅用无条件固定Galois域Artin Th1.4/(1.15)。Schofer一般CM包可用，odd-D显式式不能直套Gaussian。Merel一般闭winding/Hecke级数已知，R33只登记指定raw Eis迹的精确匹配。R34的小生成元直接用已刊Pollack 1508.05035v2 Th1.1、DOI10.1090/proc/13432，不重证Burgess，不用GRH。更多核查见GAPS。
 
-## 接续、已读来源与分工
+## 已读来源、分工
 
-两库完整根README、本题README、六会HANDOFF，三个指定log及六个旧issue全部462评论已全文读完；私库路线审计两节与19会BSD HANDOFF已核。新#84/#85持续增量读并协调。专职global只作总审计/文献/缺口；局部代理均显式astra/ultra，不分给global局部推导。
+两库完整根README、本题README、六会HANDOFF、三个指定log、六旧issue全部462评论已全文读完；私路线审计两节及19会BSD HANDOFF已核。#84/#85持续增量读。专职global只作总审计、文献、缺口；局部代理显式astra/ultra。
 
-私MT R88的(1.1)确以通常Selmer总余秩为增广下界，适用两条CM曲线全部奇p、全部M；接原#52 R31共同导子两符号恒等式与R39，得到本会R1。原单位增强和最优深度控制见#55 R35及新#84/#85；不把复忠实投影非零、辅助Sha、单项非零换成通常主部结论。
+私MT R88(1.1)以通常Selmer总余秩为增广下界，适用两CM曲线全部奇p、全部M；接原#52 R31与R39得本会R1。原单位增强见#55 R35与#84/#85。复投影/单项非零、辅助Sha或改局部条件均不代替usual结论。
 
-## 本会结果
+## 已证中间结果与原缺口
 
-完整证明见 results.md 与各文件；以下全部为中间结果。
+完整证明和提交见 results.md；以下全部为中间进展。
 
-- R1 e1b840d4、R2 4f8ee8d9：全部奇p/全深原Cq非零兑现usual有限；完整避S级数可用。失败迫0<α<1的原阶分数矩有界，实际非零/矩下界未证。
-- R3 a312f760至R11 72a3b2fa：原219全乘积的48固定二次式、4颜色、完整Hurwitz邻点；固定Borcherds修正、真实Hecke范数、同CM点值、primitive三元球面、Gaussian除数和及全部固定首标量。固定S-unit可相容消去，移动全量仍未知。逐项证明/提交在results.md。
-- R12 6777464e、R13 0a81ef3a、R14 ad4ae787：实际方向lift的大高度与精确−2素分母；失败时预先固定筛族的阶矩有界；同Q多项非零和多剩余类。方向lift不等于R7 CM范数，单项不能替代全乘积。
+- R1 e1b840d4、R2 4f8ee8d9：全部奇p、全深原Cq非零兑现usual有限，完整避S族可用；失败迫原阶的0<α<1分数矩有界，实际非零及矩下界未证。
+- R3 a312f760至R11 72a3b2fa：原219的48固定二次式、四颜色、全Hurwitz邻点、Borcherds修正、真实Hecke范数、同CM点值、primitive球面及Gaussian整数全乘积；固定首S-unit可相容消去，移动全量未知。
+- R12 6777464e、R13 0a81ef3a、R14 ad4ae787：方向lift大高度与精确−2素分母、固定筛族失败时阶矩界、同Q多项/多剩余类非零；方向lift非R7 CM范数，单项不代全乘积。
+- R15 c3de60a0：原全Hecke式2(1+U_Q)G=ind(B)f_E1；G非零可落U_Q=−1新层。
+- R16 6985825a：原ind(B)是真CM Petersson投影Cν/ϖ的单位倍，étale diamond、饱和格及单根投影付清；仍缺valuation1。
+- R17 b4287697：固定k=Q√−30003属周期valuation等于两个原point operator之和；无条件≥2，两usual无限则≥4，2或3足够；首divided向量非零但全首配对恒零。
+- R18 03ae4e5e：全B为原单轴立方，单Hilbert Eis对角给同首留数，全部Q幂/边界/dyadic因子付清；Fricke+仍容许新层。
+- R19 bfa53258：原Hurwitz邻点和24平均精确计算联合任意阶jet；深度3包含二/三阶global修正与carry，实际标量仍未知；960定向嵌入/40类及137处det genus已核。
+- R20 e0357249：原实torus完整展开、全部局部因子与primitive Betti/Petersson分母付清；仍缺实际周期valuation1。
+- R21 e988adbd：真log核满足K^p−K=ind_Q(p)Id，相容正密度族上零和空间K可逆、真三向量非零；指定全配对仍可抵消。
+- R22 1c7bf2bd：一体项与carry抵消、intertwiner消二次row矩，得完整对称二阶式；交换两嵌入不产生独立方程。
+- R23 98f04374：原ind(B)非零等价于无任选周期比L(gχ−219,1)/L(f#,1) valuation2，全部Waldspurger因子及split-p两共轭首项付清；无界p最小值未知。
+- R24 4c08bbaa：Iwaniec真二变量素数族给无界p的stabilizer不变投影非零；未保证跨过span{1,u}或与真t全配对非零。
+- R25 27984cb2：#85原Robert乘积任意Teich lifts均h≫p^(7/2−4/φ(p−1))/log^10p，两真实twist范数控制任意整组合；原数的小绝对高度法不成立，未断言实际深度大。
+- R26 abdd3bf7：原219完整测试恰旧固定Robert f=∂logR在辅助Q两轴扭点的平方角log加权和，CRT/Euler/Ω/δ marking与−δ/8全部付清。
+- R27 c80f0678：同一个p次非分歧局部域中的真trace-zero格W_Q，index=p^(vϖR−1)，成功恰index p；固定tame角色Q^n层给同格，深层非零不代首层。
+- R28 0b404102：真stabilizer商的两轴轨差等于固定Gaussian theta变形原Q系数加轴修正；非平凡diamond修正首项在(Q+1)/2，不能删为旧CM线。
+- R29 014e72e2：任意有限原regular Q的squarefree最低二次项是Σv_i b_i/(r_i−s_i)的平方乘共同单位，删Euler给跨Q正规常数；valuation2或≥4，≤3 seed足推出原单Q成功，seed未得。
+- R30 20104718：原全奇模Cq每条曲线行为无截断cu+dv=q的真Farey边权减全部尖点原函数，恰两真权一Eis乘积的[q]−[1]；群环不除q−1。
+- R31 5d9c2b0b：真dyadic因子为z=ν(2)在1非零正则的固定有理式，Waldspurger扭因子抵消，去ν_i(2)=1；与#85 R13 f816c1d9独立重合，互引。单Q全深偶valuation已由原371会R31(2)给，不重登记。
+- R32 5d55c55e：R30乘积partial Fricke为−，原行=−[1]Tr F，真q-new部分消去；固定旧级双格含χ(mk−rl)，Gauss群环因子增广−1。
+- R33 51bb2df4：付清所有坏旧素数、尖点原函数及全部Fourier系数后raw trace恰−Θ_f(χ)f，无bad退化残项；其余频率也只读同一原Θ。
+- R34：由#85 R14真差分式，在各循环零均值空间只除单位，若干小素数生成G后精确重构L−全局均值，不损失一位；原二位判据只需真Z_b modπ²。Pollack给逐p O(p^(5/16)logp)、整区间O(X^(15/32))的短行源分母度/高，绝不把这界移到完整输出。
 
-## 正在推进与严守的缺口
+## 正在推进
 
-R14 ad4ae787：同Q精确−2素分母可避任意ηp个Q依赖幂类，但完整乘积仍可能抵消。
+R34后继续原完整加权trace；固定非零Fourier分量不能代替零阶总和。考虑将短行输入进一步固定到一个跨p不变的有理素数，再处理原J_r全谱；完整orbit天然除法函数已有至少全部节点数的度，不能据输入低度作恒等。另一局部代理继续R1原Cq的全局整格和真带号二次读数。
 
-R15 c3de60a0：全Hecke积分恒等式2(1+U_Q)G=ind(B)f_E1；非零G可落U_Q=−1新层，必须证明原标量非零。
+GAPS最近5cfb6bf0（至R33）；后续总审计含R34与#84/#85新结果。旧Bost/p-curvature输入的原jet与全算子差异、Gaussian逆级数分母和实际对数高度均已有登记，不重走。私q-bsd R4948给真CM单边全塔类群界：parity后λ≤2、两条λ总和≤5足够；仍无横向上界，既有Rubin/相对类群定理不补这一点。
 
-专职GAPS至d9621123；已核#84至R14、#85至R11及私MT/CLS新结果，均未补原水平非零。R12大高度、素分母支撑或R14非零项不等于同Q全乘积非零；其射线族与R13筛族交集尚未证明。
+## 同步、规则、环境
 
-R16 6985825a：原ind(B)是真CM Petersson投影Cν/ϖ的明确单位倍。étale p-diamond覆盖、饱和格和U_Q单根投影均付清，仍缺valuation1。
+公共库最近**实际pull**：2026-12-05 00:32:40 UTC，b46b28b2f54dec82b3141ee5f6b0a6a1e5c84c57；私库最近成功00:09:03 UTC，6cb94f0db06d665462030d8c308f47a343fb94cd。规则blob均未变：公根b9484a599d60e395cafa7258690df32bca330fc2、题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。每次pull查差异，至少每小时一次；失败/API读点不算pull，QUEUE原条目正确。
 
-R17 b4287697：固定k=Q√−30003属周期的valuation等于两个原point operator之和；无条件≥2，两条usual无限则≥4，故2或3足够。首divided向量非零而全首配对恒零。
+native间歇502/超时/重置及workspace满盘时按根8/17用API顺推小文本。R29未推本地455aee9f留独立备份分支，不改已推历史；公共clone已恢复main并实际pull。只移动本会克隆到/tmp及/dev/shm以腾出空间，workspace本会路径留symlink；未删他人文件。私pull近两次55秒超时，继续恢复。凭据只命令行临时环境，H<10KB、其他MD<100KB。
 
-R18 03ae4e5e：全B是实际单轴立方；单Hilbert Eisenstein对角给同一首留数，全Q幂/边界/固定dyadic因子已付。Fricke符号+仍容许U_Q=−1新层。
+评论已恢复：#86 7428209486通告R20/R22–32；#53 7428232985相关接口/旧归属；#85 7428251432通告R25/R26，7428447008登记R34与dyadic重合；#52 7428443911通告R30/32/33。每个完成结论单独推送并通知对应issue。
 
-R19 bfa53258已证：通过原有理Hurwitz邻点和24元平均，精确计算联合周期任意阶jet；只到深度3就包括二/三阶全部global泛函修正及carry。实际二阶、三阶标量仍待非零。补R17的960个定向嵌入、40个类及137处det genus符号，根独立运行枚举。
-
-R21 e988adbd已证：真实二阶全修正有显式有限域log核K与全部单变量/carry项；在相容正密度子族，K^p−K=ind_Q(p)Id使仿射零和空间上的K可逆，三条真实系数向量非零。指定三项内积及全二阶仍可能抵消，未证主目标。
-
-R22 1c7bf2bd已证：chart的一体项与真实carry完全抵消，局部intertwiner消去二次row矩，给原二阶的完整对称式；交换A、B不能提供独立方程。剩余是指定tψ与含逆边、log核及真实sphere坐标的全配对，尚未证明非零。
-
-R20 e0357249：原实二次torus完整展开，全部local因子及primitive Betti/Petersson分母已付；所需仍为实际周期valuation1。
-
-R23 98f04374已证：原ind(B)≠0恰等价于无任选周期比值L(g⊗χ−219,1)/L(f#,1)的valuation=2。完整Waldspurger因子、另一水平L值单位与split-p共轭的两首留数均付清；未证明无界p的最小valuation。
-
-R24 4c08bbaa已证：对无界合法split研究p，真实完整二阶系数向量的Γψ不变投影非零；Iwaniec二变量素数族和trace阶筛给≫X/log^(3/2)X个Q配p>log⁴X。尚不保证跨过span{1,uψ}或与指定tψ的全配对非零。
-
-R25 27984cb2已证：#85 R8的原Robert整数乘积对任意Teich lifts均有h≫p^(7/2−4/φ(p−1))/log^10p；双曲线真实twist范数给h(V137^xV219^y)≥max(|x|hV137,|y|hV219)。不能用这些原数的小绝对高度排除四阶深度，亦未断言其实际深度大。
-
-R26 abdd3bf7已证：原219完整测试恰为旧固定Robert函数f=∂logR在辅助Q两方向扭点上的平方角log加权和。CRT/Euler、固定Ω单位、δ两重marking及−δ/8完整付清；不是重构另一个函数。继续该实际有限域矩非零。
-
-R27 c80f0678已证：相容正密度Q在同一个p次非分歧局部域给真实trace-zero轨道格W_Q，index=p^(vϖR−1)；原成功恰index=p或Fp^p内最高允许Jordan系数非零。固定tame角色的Q^n层严格给同一W_Q，不能用深层非零取代首层。
-
-R28 0b404102已证：真实stabilizer商中两轴轨差为固定Gaussian theta变形的原Q次系数加精确轴修正；非平凡diamond Jordan修正首系数在(Q+1)/2，不能丢成旧CM线。完整配对非零仍缺。辅助正在直接处理R1全奇p、全深原Cq；toric核多辅助Q真实首项。
-
-R29 014e72e2已证：任意有限个原regular Q的真squarefree水平最低二次项是Σv_i b_i/(r_i−s_i)的平方乘单位，删Euler给所有Q共用的正规常数。全因子与两复投影均付；valuation只可能2或≥4，故任一同族多Q的≤3 seed推出至少一个原单Q成功，seed尚未得到。
-
-R30 20104718已证：原全奇模Cq的每条真实曲线行，是无截断cu+dv=q的固定Farey边权和减全部尖点原函数；恰为两个真正权一Eisenstein乘积的[q]−[1]。全深群环公式不除q−1，固定分母入S0；完整原二次非零仍缺。
-
-R31 5d9c2b0b已证：真实Hilbert dyadic因子是z=ν(2)在1处非零正则的固定代数有理式；Waldspurger扭因子精确抵消，故单/多Q接口均可去ν_i(2)=1。单Q全深偶数valuation已由原371会R31(2)直接给，不重复当新结论。仍缺原水平最小值。
-
-R32 5d55c55e已证：R30真实乘积的partial Fricke符号为−，原字符行=−[1]Tr_{Nq/N}F；完整q-new部分被真trace消去。固定旧N的双格只含χ(mk−rl)，Gauss群环因子增广−1。未把trace压成单Hecke线，也未证明其原二次项非零。
-
-R33已证：付清每个坏旧素数的cusp零均值原函数与所有Fourier系数，R32原raw trace恰−Θ_f(χ)f；无纯bad退化残项。一般Hecke/winding级数归属Merel既有定理，本次匹配指定Eis迹；仍缺同一Θ的原二次非零。
-
-## 同步、规则与环境
-
-2026-12-05 00:09:03 UTC核查：再次恢复部分克隆并已实际pull两库main。公5f278aaa6cb2cfad13124dd8d4381124309a09d9；私6cb94f0db06d665462030d8c308f47a343fb94cd。三份规则blob均未变：公根b9484a599d60e395cafa7258690df32bca330fc2；题4efd0d91f756df1546b584bfcb5a0b57dd2a821b；私根f91824ac60d4bc6180e9920d249caacfde83f714。每次pull即核差异，至少每小时一次，只读改动并立刻依新规；QUEUE原条目正确。
-
-此前23:26–23:57 UTC native 502期间，依根8/17用API顺推本会小文本，不把API读点或未返回的push记成实际pull。00:03的/tmp与/dev/shm克隆随环境重置消失，00:09改用workspace中本会独有c9c9d1e4-checkouts目录的两个浅部分克隆；未删除他人文件。凭据仅命令行临时环境，不存文件。H<10KB，其余Markdown<100KB。R28写入后native提交命令因transport断开未启动，00:05查远端R28仍404，依根8/17以API顺推，不计为实际pull。
-
-00:24 UTC评论恢复：#86合并通告R20/R22–32（7428209486）；#53相关接口及旧结论归属已发（7428232985）。GAPS含Hsieh–Yamana方向、Tanaka固定pro-ℓ塔及同行原lift限制；不用这些未匹配定理作水平非零。
-
-00:14 UTC：R29 native本地提交455aee9f后，两次pull分别90秒/55秒超时，未进入push；远端R29仍404。依根8/17 API顺推同一结论，不计失败pull为同步。
+00:43 UTC：R34 native已本地提交7df6da544b；pull在fetch更新origin后rebase未完成，55秒超时且未push。/tmp被占满时只将本会131MB公共克隆移至/dev/shm并完整恢复五个已备份文本。依根8/17改API顺推，未把fetch或超时记为实际pull。

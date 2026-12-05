@@ -65,3 +65,5 @@
 - [R32](results/R32-negative-partial-fricke-sign-and-fixed-level-determinant-trace.md)（已证明，中间结果）：R30原乘积的负partial Fricke符号、无q+1分母的完整level trace，及固定旧N双格上的整数行列式字符公式；Gauss群环因子在研究primary群上为单位。原字符行恰−[1]Tr，真正q-new项消去；固定旧级的指定二次项仍未非零。
 
 - [R33](results/R33-the-full-old-trace-and-all-bad-coefficients-of-the-original-eigenform.md)（已证明，中间结果）：R32的指定raw Eisenstein迹精确等于−Θ_f(χ)f，所有坏旧指数和常数均由真实尖点弧与Hecke双射付清，无纯bad退化残项。一般universal Hecke级数明确归属Merel既有定理；实际同一标量的二次项仍待非零。
+
+- **R34（已证明，中间结果）**：[原Gaussian迹的单位分母零均值重构](results/R34-unit-denominator-reconstruction-of-the-original-gaussian-trace.md)。几个小素数乘法循环的增广逆式精确给L−全局均值；不丢精度，原二位式只需源modπ²。Pollack给逐p及整区间共同源分母界，完整输出与实际非零仍未控制。
