@@ -36,29 +36,21 @@ R88 还使任意模数、任意奇 $p$ 群商中的非零原二次方向（包�
 
 完整证明及范围见 [results](results.md)，均为中间进展。
 
-- [R1](results/R1-phased-prime-power-reconstruction-of-the-original-quadratic-class.md)：原有相位全素数幂重建与精度。9cecb708c4f5578c3c80519480b6c697367254cf。
-- [R2](results/R2-all-depth-actual-auxiliaries-and-synchronised-relative-signs.md)：真辅助的全阶非零、相对相位同步、同域原点不增；仍无原迹跨$p$非零。2cefdc5c54ad65b18c775d583648def5887d61dc。
-- [R3](results/R3-optimal-original-augmentation-coefficients-at-a-fixed-ordinary-prime.md)：固定普通$p$的actual usual方阵与原首项最优值，首项估值为有限长度$A$。1d2aa2b0d2324696435e88ba30b736c9bfba6865。
-- [R4](results/R4-simultaneous-original-witnesses-at-different-study-primes.md)：任意有限研究素数的实际两色读数、完整分裂、精确深度与有限排除可同$q$实现。45db0d31d1d0c434ef255811a766a9fd5b24d5fb。
-- [R5](results/R5-all-odd-study-primes-and-optimal-original-classes.md)：最优反向推广至所有充分大奇研究$p$，含超奇异；第一目标等价于 $\sup_q\omega(\operatorname{ord}C_q)=\infty$。一个成功$p$已给任意高$p$幂阶，因此总阶无界不够。51d1e8a4809b561b811d6d9a7d6fa8db2dd2e219。
-- [R6](results/R6-fractional-moments-and-vanishing-primary-counting-exponent.md)：真实$\alpha$分数矩无界会迫零主部素集limsup计数指数至少$1-\alpha$，至少一固定曲线亦同；没有下界，也不称必要条件。3c18b81e89ffd4940e30a357105487d826058b2c。
-- [R7](results/R7-distribution-of-original-unit-classes-on-all-inert-auxiliaries.md)：全惰$q\equiv1\bmod p$的原单位精确相对密度为$1-p^{-k_p}$，可固定深度并对有限$p$独立；未知$k_p$仍不提供成功素数。50dcca87a9d25a55c9504adce77129b106d8fbcb。
-- [R8](results/R8-prime-support-of-the-actual-gaussian-cm-norm.md)：实际CM范数真素支撑：分裂素$O(Q)$、全部$O(Q^2)$，本原ST提升排除新增竖分量。f56738bb3b7526625d2efe83a36475183c7999b5。
-- [R9](results/R9-signed-split-prime-valuations-of-the-actual-cm-norm.md)：实际CM范数在好分裂素数的有符号赋值等于各真实标记Gaussian非对角虚部的乘积赋值；保留源扣$Q^2+Q$与固定修正。7a9ef028f35eb46dc0308ae79e7aec2f0fece560。
-- [R10](results/R10-signed-inert-prime-valuations-of-the-actual-cm-norm.md)：惰好素数的全部真局部权为Gross提升长度$(1+v_\ell N(x+ixi))/2$，或既有CM标记的$v_\ell\operatorname{Im}x$；实际正负重数、源扣和固定修正全保留。d1e5fbc8c40edaacf2a1f53e51bbc4838eb89e11。
-- [R11](results/R11-fixed-curve-cm-norms-with-exact-moving-denominators.md)：固定新$C_L$的真实范数与原范数有精确方向商；移动$P$给$v_P=-2m[F:\mathbf Q]$、高度和Kummer独立，尚无自身$Q$整积非零。22fa18e0bfa5154478a32d330ccd3277140cbabd。
-- [R12](results/R12-off-diagonal-kummer-readings-of-two-actual-cm-norms.md)：两个真实范数的对角剩余相同，但任意兼容有理阿贝尔$R$进程上外部Kummer读数以密度$1-1/p$不同；排除不依方向的共同原混合坐标身份。97689f781461350b9221f3a00fe31345b890227d。
-- [R13](results/R13-nonzero-cm-kummer-symbols-with-zero-original-mixed-coefficients.md)：任意有限多行真实CM范数的外部Kummer向量可指定，原两色混合系数仍全零；复用#85 R7先行usual determinant。f5c9a75e5f02c6373820e2f28d062c0011535ba8。
-- [R14](results/R14-four-fixed-germs-for-the-original-two-weight-determinant.md)以四个固定真germ的$t^p,t^{2p+1}$系数恢复同一个原$W_p\bmod p^4$；支付$H=tB/T$在所需jet中唯一负阶项$\lambda t^{p+1}/p$及全部主极点，首列直接引用旧R3。原低赋值的无限素数仍待证明。
+R1–R7 已证明原增广类的全深重建、同步最优见证、全奇研究素数的等价量词及真实分数矩与密度公式；R8–R13 已证明实际 CM 范数的全部好素赋值、移动分母及其外部 Kummer 读数与原混合坐标的区别。各独立证明、范围和已推提交号均在 [results](results.md)，不重复旧结论。
+
+- [R14](results/R14-four-fixed-germs-for-the-original-two-weight-determinant.md)以四个固定真germ的$t^p,t^{2p+1}$系数恢复同一个原$W_p\bmod p^4$；支付$H=tB/T$在所需jet中唯一负阶项$\lambda t^{p+1}/p$及全部主极点，首列直接引用旧R3。原低赋值的无限素数仍待证明。8df5c52097567b4ae8993963f03f23c291e0099d。
+- [R15](results/R15-original-fourier-sectors-and-the-exact-219-projection.md)：同一真尖点的两原Gauss向量精确落在137²/73²的不同分母部分；219行在同一原mark以3/2倍纯3分母投影重建，完整W不变，卷积非消失仍缺。
   
 #85 R3 ground Fitting、R4真MW高度，以及#86 R7/R8原CM/Hecke对象、R10固定S单位消去、R11精确整数乘积均复用。我们独立得到的同一R11重排不重复登记。仍缺移动原乘积的跨研究素数非消失；其固定数域不使所有移动值成为同一固定Kummer元素。
 
 ## 同步、规则与环境
 
-最近两库 actual pull 的规则核读提交为公开6985825a73420c3cd87b00a033d1936f5cde2ad1、私有29c8af16dd8656bd98ab06f8ba46a63080d86884。规则 blobs：公根 b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714，均未变。继续至少每小时实际 pull；每次核规则diff，非快进立即 rebase/push，不 force。API 检查不冒充 actual pull。
+最近两库 actual pull 的规则核读提交为公开8eeacc46a5722bc5ffa0d4140f1f83c777e5006c、私有29c8af16dd8656bd98ab06f8ba46a63080d86884。规则 blobs：公根 b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714，均未变。继续至少每小时实际 pull；每次核规则diff，非快进立即 rebase/push，不 force。API 检查不冒充 actual pull。
 
-执行端曾断连、清空临时缓存，本轮公库拉取又因磁盘满中止；已从已推提交恢复；本会部分副本在 /workspace/scratch/93e06dda4ee1/Astra-ShaPair-93e06dda-20261205/repos。可用时一律原生git，非快进立即rebase；不可用时按根8/17仅用小文本API、检查新父提交且force=false。详细中断记录见log，凭据只在命令行临时环境。
+执行端曾断连、清空临时缓存及磁盘满；08:04确认旧副本无独有内容后，仅重建本会公库可再生副本，部分克隆并actual pull成功，随后08:10再次遇磁盘写入失败；本会部分副本在 /workspace/scratch/93e06dda4ee1/Astra-ShaPair-93e06dda-20261205/repos。可用时一律原生git，非快进立即rebase；不可用时按根8/17仅用小文本API、检查新父提交且force=false。详细中断记录见log，凭据只在命令行临时环境。
 
 当前转向旧#52 R28（e8fd78dfa270c68b10a3340138f45b57851714cb）的真正原行列式$W_p=f_{137,2M}f_{219,M}-f_{137,M}f_{219,2M}$，惰$p$、$M=p+1$。双通常主部无限迫$v_p(W_p)\ge4$；须证明无穷$p$有赋值至多3。既有char0非零及取消上界不重做，已读R20补篇真实固定尖点傅里叶式；R14现将阈值精度落实为四个固定germ，继续其实际两色系数的共同赋值，而不重新换成无权或单一Fermat商。#86 R18单Hilbert周期和#85 R8原Robert单位深度由对应会话继续；不重复。
 
-每小时自动接续已启用，06:30轮已完成85a4227b会话并推90eef189f9415ef7c09c370bbee6f85feec8a6ea（四个有限p的原单位证书，不关闭无限量词）。下轮台北07:30；新轮用独立目录并读最新规则/issue。本会继续研究，不以定时设置当达标。
+每小时自动接续已启用。06:30轮85a4227b的90eef189给四个有限p证书；07:30轮0f74c3b2的720636a996b050580ad711cef2d6cac6e4094126给固定普通p、单条曲线全tame轴的共同原二次型；两者均未供应无穷成功p，不重复。保持完整目标和独立目录。
+
+R14的#84回执于07:36、07:52被GitHub secondary content限流拒绝，退避至08:23后补，不冒称已发。后续新结果继续各自单独提交、推送并报告提交号。

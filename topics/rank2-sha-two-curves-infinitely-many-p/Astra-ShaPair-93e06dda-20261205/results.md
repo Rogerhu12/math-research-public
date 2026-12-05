@@ -27,3 +27,5 @@
 - **R13（已证明，中间结果）**：[R13](results/R13-nonzero-cm-kummer-symbols-with-zero-original-mixed-coefficients.md)把#85 R7已证的异素数反例落实到固定$C_L$上的实际CM范数：任意有限多行可同时指定全部Kummer读数，而两原曲线各行的真实二次混合系数皆为零。通常Selmer的两变量计算直接引用先行结果，不重复登记；没有原跨$p$非零。
 
 - **R14（已证明，中间结果）**：[R14](results/R14-four-fixed-germs-for-the-original-two-weight-determinant.md)以四个固定真germ的$t^p,t^{2p+1}$系数恢复同一个原$W_p\bmod p^4$；支付$H=tB/T$在所需jet中唯一负阶项$\lambda t^{p+1}/p$及全部主极点，首列直接引用旧R3。原低赋值的无限素数仍待证明。
+
+- **R15（已证明，中间结果）**：[R15](results/R15-original-fourier-sectors-and-the-exact-219-projection.md)在同一固定尖点保留两原Gauss向量，完整Fourier支撑分别为137²分母与73²分母，level-one卷积保持负赋值及同一Gauss字符。219的原偶中心系数、完整$W_p$及R14读数又可用$3/2$倍纯3分母投影精确恢复；同一原mark的Gaussian单位和det=1的V4两证明均付清。未证明完整原卷积在无穷$p$非零。
