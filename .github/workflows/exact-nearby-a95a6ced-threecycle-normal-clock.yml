@@ -1,4 +1,4 @@
-name: Exact nearby guarded second characteristic variations
+name: Guarded physical first angular residual and narrower orbit signs
 on:
   push:
     branches: [main]
@@ -8,18 +8,18 @@ on:
 permissions:
   contents: read
 jobs:
-  variations:
+  enclose:
     runs-on: ubuntu-24.04
-    timeout-minutes: 90
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       max-parallel: 3
       matrix:
         include:
-          - {p: '-.0697', modes: 1024, slabs: 2048}
-          - {p: '-.0697', modes: 2048, slabs: 4096}
-          - {p: '-.08', modes: 1024, slabs: 2048}
-          - {p: '-.06', modes: 1024, slabs: 2048}
+          - {label: first-center, p: '-.0697', radius: '0', first: true}
+          - {label: left-end, p: '-.073', radius: '0', first: false}
+          - {label: right-end, p: '-.066', radius: '0', first: false}
+          - {label: first-bin, p: '-.0697', radius: '.000500000001', first: true}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -29,15 +29,30 @@ jobs:
           sparse-checkout: |
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-frozen-waist-integer-fourier.mjs
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-threecycle-clock-field.mjs
-            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-second-variation-diagnostic.mjs
-      - name: Actual Fourier-field characteristic jets
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-threecycle-clock-feet.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-physical-first-residual.mjs
+      - name: Continuous field and observations
         working-directory: topics/visible-flex-exact-nearby/notes
         env:
           GUARDED_P: ${{ matrix.p }}
-          GUARDED_RADIUS: '0'
-          MODES: ${{ matrix.modes }}
-          SLABS: ${{ matrix.slabs }}
+          GUARDED_RADIUS: ${{ matrix.radius }}
+          FIRST: ${{ matrix.first }}
+          GUARDED_ROWS: ${{ runner.temp }}/guarded-rows.json
+          FIRST_ROWS: ${{ runner.temp }}/first-rows.json
         run: |
           node --version
-          sha256sum 2026-12-05-a95a6ced-frozen-waist-integer-fourier.mjs 2026-12-05-a95a6ced-threecycle-clock-field.mjs 2026-12-05-a95a6ced-guarded-second-variation-diagnostic.mjs
-          node --max-old-space-size=7800 2026-12-05-a95a6ced-guarded-second-variation-diagnostic.mjs "$MODES" "$SLABS"
+          sha256sum 2026-12-05-a95a6ced-{frozen-waist-integer-fourier,threecycle-clock-field,threecycle-clock-feet,guarded-physical-first-residual}.mjs
+          node --expose-gc --max-old-space-size=7000 2026-12-05-a95a6ced-threecycle-clock-field.mjs 2048 4096
+          if [ "$FIRST" = true ]; then
+            node --expose-gc --max-old-space-size=7000 2026-12-05-a95a6ced-guarded-physical-first-residual.mjs 2048 4096
+            sha256sum "$FIRST_ROWS"
+          else
+            node --expose-gc --max-old-space-size=7000 2026-12-05-a95a6ced-threecycle-clock-feet.mjs 2048 4096
+          fi
+      - uses: actions/upload-artifact@v4
+        if: matrix.first
+        with:
+          name: guarded-first-${{ matrix.label }}
+          path: ${{ runner.temp }}/first-rows.json
+          if-no-files-found: error
+          retention-days: 14
