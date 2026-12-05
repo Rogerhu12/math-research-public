@@ -406,3 +406,5 @@
 
 - [A decreasing slope mixture adjusts the true outer mirror length at fixed support displacement](results/R939-a-decreasing-mixture-of-two-admissible-vertical-normal-fields-adjusts-true-outer-mirror-arclength-at-fixed-support-displacement.md).
 - [Seven actual updates to five surfaces and both outer material labels](notes/2026-12-05-47506719000-seven-joint-physical-and-registration-updates-preserve-five-outer-charts-but-leave-two-large-opposite-meridian-deficits.md).
+
+- [Six more retained original-KKT models before cancellation of the frozen-metric continuation](notes/2026-12-05-47499051756-retains-six-more-checked-quadratics-and-all-paid-responses-before-the-terminal-time-limit.md) records the six completed models, all 6,804 reused responses, the missing final runtime receipt and the pending matrix.
