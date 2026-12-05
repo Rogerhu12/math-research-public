@@ -381,3 +381,8 @@ R90裸Euler补篇排除未投影的n^{-r}方案越过ordinary首壳；fixed Gaus
 ### R95 真边界能量之后
 
 无需再先证明前像在finite cover下降：任全Schwarz盘解，乃至各H独立解的最小能量都发散，两行Gram的最低eigenvalue亦统一发散。现须真算术条件给其上界或足够强的同一代数det不等式；归一unit-disk period、sqrt(4Hn)与复共轭不可省略。兼容global tuple能贴近最小seed到O(1/H)，故不能期待兼容性额外给arch矛盾。
+
+
+### R94 首项整校准之后
+
+原Qp connected lattice、Euler因子和同一period的赋值抵消现已付；无需再把未知整常数作为跨p障碍。目标仍须原M′在无穷p非零（第二目标须几乎所有单位），首项等式本身不提供非零供给。

@@ -391,3 +391,8 @@ R96已native推c96c299be854a7b20bf59945bdbff21308869216，真实rebase读f711d16
 ### 2026-12-05 20:44 UTC：边界补篇保存与原生中断
 
 原生已形成边界补篇 d243afc1，但20:43 pull/rebase/push会话和私库filtered fetch/pull在执行环境reconnecting后取消；API读取确认远端main无该文件、own HANDOFF仍等于上一发布。按相同完整文本以expected_sha比较保存；不是git pull。私库前次pull另因index-pack失败。继续两原乘积八方向四次差分的真实首壳初值兼容性。
+
+
+### 2026-12-05 20:47 UTC — R94原整线首项校准
+
+original提出的校准已由root/global审定，现完整写出：nonanomalous rational pcompletion等于formal group，integral CM splitting及torsionfree Kummer cokernel证明connected H1被原点格全部占满；primitive e0之Néron log赋值1。LZ两公式的同一c与旧几何unit比较使C R(e)(0)为unit。范围限首个非零系数；无新的moving-p principal供给。终端仍offline，按main expected_sha安全保存，未冒称真实pull。

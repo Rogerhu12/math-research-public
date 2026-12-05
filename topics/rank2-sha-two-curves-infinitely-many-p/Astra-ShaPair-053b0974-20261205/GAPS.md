@@ -261,3 +261,8 @@ TYZ只提供所用twists，本文另经全部原old test及split-p pairing把它
 ## R95 谱障碍已降至实际H-jet能量，但无上界
 
 fixed-k cover equidistribution只逐k使用，未假设同一有限cover容纳所有commensurators；sharp H从正measure矩逼近得到，未偷换radial和ordinary系数和。真实Gram商是positive arch对象，尚非可直接乘积公式的algebraic minor。发散无速率，和exp(O(H^(5/4)))共同分母兼容，不能把它改称原principal nonvanishing。
+
+
+### R94 首项与完整商的严格区别
+
+新的首项校准允许任意有限T阶r，包括bad时r≥2；仅证明C R(e)(0)为单位。R(e)(T)的其余系数是否全整不从此推出。不得把首项等式扩成未经证明的整幂级数unit，更不把finite前提下r=1用于bad。

@@ -261,3 +261,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R95 补篇 — 真boundary能量、共同H窗及两行Gram
 
 [完整证明](results/R95-supplement-the-true-boundary-energy-and-two-row-gram.md)。各fixed commensurator频率用compact cover的Laplace圆均值ODE自证Petersson极限，再以正测度Stone–Weierstrass把径向界转成同一sharp H系数measure。对任何原十列H-jet解，真实最小归一能量E_H=Σ|b_n|²/(4HnD(γ^n))趋∞，无需前像automorphy；两原共同Gram的λ_min亦趋∞，包括H-dependent组合。给同一det(I₂+G_H)商。可兼容算术tuple取最小seed，额外energy仅O(1/H)，所以整性不另添发散arch罚；仍缺原bad可用的boundary上界和product-formula归一。
+
+
+### R94 补篇 — 原整connected线的首个非零系数
+
+[完整证明](results/R94-supplement-leading-coefficients-on-the-original-integral-line.md)。所有充分大Gaussian split p，在同一Néron/Igusa归一与原Qp local basis下，v_p([T^r]M)=v_p([T^r]B)。完整整Kummer像等于connected H1，primitive log恰v=1；regulator weight−1的Euler因子v=−1抵消，实际未平均Fourier式保同一de Rham标量。有限情形r=1给v_pM′=v_p log(loc(z/T)(0))−1。只校准首项，不宣称整商全为unit，也不产生新的principal非零素数。
