@@ -1,6 +1,6 @@
 # Parabolic Abel clocks and the derivatives of the three actual scans
 
-This note supplies the derivative and coverage part needed by the [periodized-control lemma](2026-12-05-a95a6ced-periodized-control-fredholm.md). Its hypotheses about the return map's second derivative and regularity must still be established for the member used in the complete matching problem. [R409](../results/R409-narrow-three-cycle-and-strict-normal-angle-derivative-gap.md) proves the strict normal-angle prefix derivative gap, but does not by itself prove those additional hypotheses or a full seam inverse.
+This note supplies the derivative and coverage part needed by the [periodized-control lemma](2026-12-05-a95a6ced-periodized-control-fredholm.md). [R409](../results/R409-narrow-three-cycle-and-strict-normal-angle-derivative-gap.md), including its fourth-angular-derivative supplement, proves the strict normal-angle prefix derivative gap and $G\in C^{3,1}$ for the actual folded family. The latter supplies the finite regularity below with $\alpha=1$. The hypothesis about the return map's strictly negative second derivative must still be established for the member used in the complete matching problem. No full seam inverse follows from these scalar-clock statements.
 
 ## A direct one-sided Abel construction
 
