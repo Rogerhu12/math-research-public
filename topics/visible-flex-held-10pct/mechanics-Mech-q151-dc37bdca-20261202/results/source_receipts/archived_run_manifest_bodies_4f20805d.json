@@ -4989,6 +4989,22 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47435091859/extension-16-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "764994c6e38cfb9722527eee2962c3a80e697c9bca7ab1aedc2379ccdc83e600",
+      "git_blob": "f50ac265d5a447cfea948f9838341c5d924c9733",
+      "source_commit": "fe9c30bda71237c01f6a53c24d640a6cb4cfd409",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47435091859/extension-17-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "46c13e6bc597a2b15931ad4c4f2682f3523bf8e99ffc1126daf2cb1d7aad6dbd",
+      "git_blob": "9e1b8af130e16a6863f88fe209705e35720a8bf9",
+      "source_commit": "fe9c30bda71237c01f6a53c24d640a6cb4cfd409",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47435091859/extension-2-rules-refresh/run.json",
       "bytes": 1428,
       "sha256": "cda9a3f75d4afd8571c5b285a3f5d2c930d0ddada36162a4eab7d095160a76e4",
@@ -5741,6 +5757,38 @@
       "producer_script": "contact_H040_lower_free_histories_from_A_4f20805d.py"
     },
     {
+      "path": "results/runs/47476804447/extension-1-contact-H020-compliant-free-from-A-phase635-out360-return0/run.json",
+      "bytes": 10056,
+      "sha256": "1eddbc1133b0ef2d47a928cdc33175c376e680b4679af6fbe1b33742673ea2c6",
+      "git_blob": "34ff6013155bd90d41025b00fed282575cab4d0c",
+      "source_commit": "fe9c30bda71237c01f6a53c24d640a6cb4cfd409",
+      "producer_script": "contact_H020_free_H080_fixed_sync_natural_histories_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47476804447/extension-1-contact-H020-fixed-free-from-A-phase633-out360-return0/run.json",
+      "bytes": 10044,
+      "sha256": "ecf409304d6f78b035131d0269fcadb8db2d5dabb68bb2bf0257253315bd7fbd",
+      "git_blob": "02b1feb56547dd362ef8f48602164afde8f10c75",
+      "source_commit": "fe9c30bda71237c01f6a53c24d640a6cb4cfd409",
+      "producer_script": "contact_H020_free_H080_fixed_sync_natural_histories_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47476804447/extension-1-contact-H040-soft-sync-634-own-source-natural-A-full-first-return/run.json",
+      "bytes": 8221,
+      "sha256": "3b9c86e784060cb16f0274c35ead5feb473de5a0b4a313d8bc6c6194a953e0dc",
+      "git_blob": "54056df20b5b52210bfa9f255d8031238e5f27ab",
+      "source_commit": "fe9c30bda71237c01f6a53c24d640a6cb4cfd409",
+      "producer_script": "contact_synchronous_budget_frames_to_actual_natural_A_cycles_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47476804447/extension-1-contact-H080-fixed-sync-from-A-phase632-out360-return0/run.json",
+      "bytes": 12729,
+      "sha256": "dc1cd38ba6125502da2287d15de1982b127aac693ae2a5a7a2c7ebc3b03976a4",
+      "git_blob": "109faa05a1abaa9a6d5e288568a94fd341ed670b",
+      "source_commit": "fe9c30bda71237c01f6a53c24d640a6cb4cfd409",
+      "producer_script": "contact_H020_free_H080_fixed_sync_natural_histories_4f20805d.py"
+    },
+    {
       "path": "results/runs/47477186826/extension-1-H060-five-half-fields-continue-from-current-force-and-inverse/run.json",
       "bytes": 22491,
       "sha256": "73a71d94244b25bb8a00394b4d68832dfcc34bba7dad7d76855d1d05efc8d15c",
@@ -5811,6 +5859,22 @@
       "git_blob": "d2debf0e23db7e23f33e134f65c9455789cc6f23",
       "source_commit": "844f0216686f62f1f6551823cb9c1457e352aa4d",
       "producer_script": "amplitude_actual_H020_H080_return_registered_source_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47482461623/extension-1-D150-five-half-fields-current-source-HVP-from-real-g-and-inverse/run.json",
+      "bytes": 25785,
+      "sha256": "0e1f14876384de2ee48f4f31f50385d98fa8637fcfdfeddf483c5d100cd8a818",
+      "git_blob": "c4e31ad13f54d1495773e99f128d93db18b72cff",
+      "source_commit": "fe9c30bda71237c01f6a53c24d640a6cb4cfd409",
+      "producer_script": "amplitude_half_fields_measured_force_inverse_search_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47482461623/extension-1-contact-H080-soft-sync45-actual641-polar-from-progress-waist-complete/run.json",
+      "bytes": 4403,
+      "sha256": "3961472da9dc1a96909370e9e33e80c6a3fc437670a91487212304ad11032069",
+      "git_blob": "2c3e56850e7440decbef80ad7f36ec52aee786d2",
+      "source_commit": "fe9c30bda71237c01f6a53c24d640a6cb4cfd409",
+      "producer_script": "contact_H080_soft_sync45_release_actual634_4f20805d.py"
     },
     {
       "path": "results/runs/47483578121/extension-1-contact-H020-soft-free-out295-actual-K28-to-K32-phase-fine-1655/run.json",
@@ -5931,6 +5995,14 @@
       "git_blob": "f7474cf3ede64ac6c2d450f2d7473d99b8bbe7fe",
       "source_commit": "feabe75fa11facb88bf47df2aa93e9236cf56973",
       "producer_script": "amplitude_H060_fine_actual_return17p5_registered_source_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47501539093/extension-1-contact-H080-soft-sync-first-return-from-actual-6-chronological/run.json",
+      "bytes": 2678,
+      "sha256": "1415f39191eae34ba730028f07cfd99e2d2d1cd9c98a561f8593d35f8ea14344",
+      "git_blob": "933f50fae2247c23479531bf229a1d57692cfcca",
+      "source_commit": "fe9c30bda71237c01f6a53c24d640a6cb4cfd409",
+      "producer_script": "contact_639_first_return_primary_source_disk_4f20805d.py"
     }
   ]
 }

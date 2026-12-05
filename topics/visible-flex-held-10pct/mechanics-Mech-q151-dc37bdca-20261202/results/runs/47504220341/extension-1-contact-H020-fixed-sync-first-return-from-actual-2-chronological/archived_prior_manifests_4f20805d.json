@@ -1,0 +1,8 @@
+{
+  "source_commit": "fe9c30bda71237c01f6a53c24d640a6cb4cfd409",
+  "retained_current_manifest": "results/runs/47504220341/extension-1-contact-H020-fixed-sync-first-return-from-actual-2-chronological/run.json",
+  "selected_count": 9,
+  "removed_original_bytes": 76774,
+  "tracked_directory_before_bytes": 199603978,
+  "registry_sha256": "1a607d3a0f59f3f4ea43ad9c48fe1ed931ec551ac9e5f290d83283e4b69ede22"
+}
