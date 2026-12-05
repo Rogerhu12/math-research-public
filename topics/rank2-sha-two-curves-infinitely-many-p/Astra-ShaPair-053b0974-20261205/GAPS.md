@@ -603,3 +603,8 @@ R66的ST补篇支付了原对象比较：真实整F=(V−r)L/p、保常数的p-d
 ### R78 minor 的总整除不能充作净增益
 
 root在4b29612e全文中补共同Igusa周期列归一后的rank-one同余：s列无条件相同modpⁿ，所以det先有(s−1)n_p；全bad的s n_p保证仅多n_p，一条坏曲线的r n_p未必高过基线。后续真正Vandermonde可能更大。特征零sector非零不说明原读数modpⁿ非零；q^{-k−1}全球导子分母和k!仍必须支付。
+
+
+### R78 完整 divided differences 的额外量
+
+同一单位measure使det/∏(X_l−X_j)整；全bad时该商至少模pⁿ为零。非单位尾项通过高阶截止和Lagrange分母完整吸收，没有把误差直接丢弃。仅由本步骤保证的额外仍是n_p。Gabrielov给有效但很大的阶数上界；“存在非零minor”不能与假设最早s个允许阶数非零混用，也没有证明其真实height下界。

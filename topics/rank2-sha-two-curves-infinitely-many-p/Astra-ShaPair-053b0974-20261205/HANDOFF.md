@@ -45,7 +45,7 @@
 
 - R65两原真实乘法Mellin=M137M219；同一H=ΣP137,nP219,n uⁿ/n!落disc6紧quaternion曲线，保全old theta相位。精确同指标arch平均/全位radius已付；实际KS/Igusa给u=Ω²log q12及原section的ΩH标架，ordinary整图同源。惰/非principal费用未消。
 
-- R66同一old BP函数全q/n可用，原首导阶=Tr V modM阶，bad迫Z_q∈(F−1)²；共同超奇异主部、全Witt留数和单一ST导数均付。R78以真Gauss–Manin/同步Eisenstein行装入固定old域；补篇给两原任意多q行的允许阶数非零minor。共同列本来模pⁿ同一，s阶det无条件有(s−1)n_p；全bad总s n_p只多n_p。模pⁿ非零仍缺。
+- R66同一old BP函数全q/n可用，原首导阶=Tr V modM阶，bad迫Z_q∈(F−1)²；共同超奇异主部、全Witt留数和单一ST导数均付。R78以真Gauss–Manin/同步Eisenstein行装入固定old域；补篇给两原任意多q行的允许阶数非零minor。共同列本来模pⁿ同一；有效窗口K(T)=[C(2+T+m)Q]^{Cm}已付。真Mellin Vandermonde含无条件全部节点差，全bad仅保额外n_p。模pⁿ非零仍缺。
 
 - R67同一交叉截面属固定 $\mathrm{AI}_K\tau_D$ Artin包；左右torus已分清，真左第n角色为 $\psi_{137}^{2n+1}\mathrm{Nm}^{-n}\tau_D^{-1}$，两原L因子含old处一致。R68用同一fixed selftwist和全split-place depletion消尽额外genus，原jet=2倍单一full toric period。原Mellin低阶仍缺；adjoint/Stark单位不能代替。
 
@@ -67,9 +67,9 @@ R77相容原像与R79有限代数源障碍已付；缺无限解析族的独立�
 
 ## 实际同步与规则
 
-公最近真pull16:25，bffbcb6c，根/题面未变。私16:24新克隆后的pull失败、完整索引129MB且status被137杀；最近真pull仍14:54。16:47仍502，16:49恢复后重建两库，私改no-checkout后先建稀疏索引；同步进行中。接口提交不记pull。
+公16:52真pull/rebase至bb097914，根/题面未变，minor推44fa6deb。私最近真pull仍14:54；16:49重建no-checkout后先建稀疏index（1133字节），checkout成功，pull仍运行。接口读/未完成pull不记成功。
 
-- public_read_commit: bb097914c5d5f995020a2adf1e51b5be296cf50b
+- public_read_commit: f561b6afaba74f4e1411b6cf0657ceb3a52fffb1
 - private_read_commit: 390dcdc2733d5a16e73f0f016a21c89729ce0da5
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

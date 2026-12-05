@@ -411,3 +411,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ### R78 补篇：两原允许阶数的非零耦合 minor 与无条件基线
 
 [完整证明](results/R78-supplement-nonzero-coupled-minors-and-their-unconditional-baseline.md)。在同一old域和任意有限研究p集上，同步选任意多实际q；完整PSL₂(F_q) Gram及原两T₅特征值给2r行独立，真实μ₄旧相位和Ratner乘积轨道证明允许k≡−1 mod m的列仍张满。故有非零2r阶minor；同一原全角首导使全bad时所有项模pⁿ为零。root另证所有列无条件已模pⁿ相同，det先有(s−1)n_p，bad总s n_p只多n_p；不得把行数乘大直接算净益。正平方相对范数保真正非对称读数，但还须付q分母、阶乘和固定坏位。
+
+
+### R78 补篇：有效共同 jet 窗口与原 Mellin Vandermonde
+
+[完整证明](results/R78-supplement-effective-jet-window-and-true-mellin-vandermonde.md)。每个T以后仍满秩，且可在 $T<k\le[C(2+T+m)Q]^{Cm}$ 搜索同一非零minor。先用实际紧商的旋转轨道排sector多项式，再以genus O(Q³)的曲线、Schwarzian代数方程和Gabrielov Th2(i)付有效零阶界。普通研究p处同一真实单位measure在 $X_j=(1+p)^{k_j+1}-1$ 求值；选择充分大T吸收非单位尾项后，原det无条件含全部Vandermonde。全bad只另保证n_p；其总跨p增量≤log gcd(q_i+1)，而q分母、k!及固定坏位尚在。
