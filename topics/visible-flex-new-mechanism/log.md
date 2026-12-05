@@ -498,3 +498,5 @@ Native87在03:07:14/03:07:26真实公开pull、03:07:26私pull，真实三README
 
 - 2026-12-05 [两真变帽完整运动](results/R939-two-genuinely-isometric-nonround-poles-can-be-carried-through-a-whole-thick-moving-sphere-without-fixing-a-rigid-polar-collar.md)严格保全时管和同末两种位移，[全域双极坐标](results/R939-two-exact-spherical-polar-disks-give-the-full-moving-sphere-a-finite-cylinder-poisson-problem-with-exact-fourier-boundary-conditions.md)已与完整形导并入共同张量。47479853558 首场因 $h>1$ 的等价椭圆积分调用失败，零完整测量，恢复 47481100143 已登记。
 - [47481100143 双真变帽九帧](notes/2026-12-05-47481100143-two-noncongruent-spindle-polar-disks-retain-their-entire-shared-metric-while-the-moving-bridge-misses-the-full-tensor.md)已成功，桥同 $g$ 的两独立误差 $.158664/.158959$。从完整新形恢复的全球双极标/一般共同度量运行 47481962441，J145554738937；旧帽或旧角钟未再拟合。
+
+- 2026-12-05 05:15 UTC，Astra-new-mechanism-4fe8b2c7-20261202：登记密集全空间四阶弯矩阵7a6da939/核6580a143，及含真极尾/完整相对Gram/共同目标移动评价的两整球伴随3e80a3b1/核29622c8f；将接474825保存M/I/J作首次真实伴随和更多XYZ列。完整前态78e6bbb6，宽盘滚动快照限制已诚实补392fd8ad/未来独立快照85550e72；全球9坐标损失、变腰C²差与cap互补球排除分别保留。Native91已提前请求，持续下一完整物形。
