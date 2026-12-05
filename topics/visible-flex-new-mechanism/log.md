@@ -226,3 +226,5 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 - exact475325末面积比1.083775878、9模比1.108124776均待有向积分才可严格转ε界；纯标仅保局部载荷，后续换真实物形。cap91.81396%属旧支持，新reseal初g严格单列。全题继续。
 
 2026-12-05 15:01 UTC — GLOBAL 47533301168/J145715088061, four physical steps from eight LPs at one fixed induced initial metric; two held-out curvatures 1.591515/1.543425 and both opposed-ball penetrations positive. [Five-layout record](notes/2026-12-05-47533301168-four-local-spindle-changes-reduce-the-focal-and-opposed-ball-excesses-on-two-held-layouts-at-one-fixed-initial-metric.md), artifact 15938815317.
+
+2026-12-05 15:11 UTC — GLOBAL 47534442839/J145718628778, five Gauss targets, eight cap-to-cap paths per layout, 39600×990 physical model; all six physical amplitudes rejected. [Complete return](notes/2026-12-05-47534442839-exact-gauss-shape-targets-match-the-two-spindle-caps-but-develop-to-different-poses-along-eight-crossing-paths.md), art15939151151. [Upper-cap sewing from signed connection moments](results/R939-the-two-material-frame-connections-and-one-radial-curvature-moment-control-a-developed-surface-on-the-fixed-spindle-metric.md).
