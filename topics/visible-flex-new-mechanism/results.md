@@ -185,6 +185,8 @@
 
 ## 2026-12-05 13:49 UTC：48个独立材料峰的原位诊断
 
+- [Exact receiver-axis integrals transfer the curvature certificate to the resealed initial bridge](results/R939-the-two-exact-receiver-axis-integrals-transfer-the-initial-curvature-cover-to-the-continuously-resealed-physical-bridge.md) The new initial diameter is below 2.97908560511. On the inherited 91.81396% of the center chart, two physical derivatives of the actual spatial resealing prove a local outer curvature radius above .2979999994484.
+
 - [Resealed initial diameter and 91.81396% directed curvature coverage of the original bridge](results/R939-inverting-the-actual-frozen-sections-certifies-over-ninety-one-percent-of-the-initial-rolling-bridge-and-bounds-its-continuously-resealed-initial-diameter.md) Actual frozen donor inverse boxes give the new initial D<2.979290744; the original-support Schur remainder is retained separately.
 
 - [Directed full-domain curvature test for the initial wide-spindle center](results/R939-a-directed-full-domain-schur-test-covers-over-half-the-original-initial-wide-rolling-bridge-and-retains-every-unresolved-cell.md) The original lower and upper donors certify 56.566596% of the full parameter area at .298; all 776844 unresolved rectangles are retained.
