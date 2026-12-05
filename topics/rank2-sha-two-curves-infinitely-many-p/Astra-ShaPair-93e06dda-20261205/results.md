@@ -39,3 +39,5 @@
 - **R19（已证明，中间结果）**：[原指定留数的定向Gaussian定点迹](results/R19-the-original-marked-residue-as-an-oriented-gaussian-fixed-point-trace.md)。精确支付原角参数剪切、单点/轨道的核、全部极部与log de Rham边界。两原向量共同的2/5挠点反字符函数在F处处为单位；处理dyadic有限det=1不能同层norm1提升的真实细节。固定带标记对合的F定点恰是原定向torus轨道，原判据为一个真实定点迹，未给迹跨p非零。
 
 - **R20（已证明，中间结果）**：[实际Gaussian Cartier活跃类中的两原输入](results/R20-two-original-inputs-on-each-active-gaussian-cartier-class.md)。复用旧R25真实j₈非零，证明八个旋转逆枝的全积单值，进而每个实际采样同余类上有固定unit二minor和固定部分和minor。明确区分满紧SL₂球投影与norm-one torus平均。两原digit同时零等价两条独立活跃微分分别有固定形状的vR primitive，极阶≤p−4；递推全分母为单位，唯一剩余是各自末项式。未得无穷p违背末式。
+
+- **R21（已证明，中间结果）**：[原指定Gaussian留数的同一固定平面源](results/R21-one-fixed-plane-source-for-the-original-gaussian-residue.md)。实际torsion-basis曲线商上构造无有限极的primitive，给固定L和两个K(t)独立A_d；其第p个真实迹矩在模$(p,t^{3p})$恢复原germ，并保留Q₂的完整角向剪切。明确付清定向轨道、无穷纤维、H稳定子、迹分子整性及零常数。抽取的多项式微分全局Cartier-exact，带原权后的指定留数仍未知。
