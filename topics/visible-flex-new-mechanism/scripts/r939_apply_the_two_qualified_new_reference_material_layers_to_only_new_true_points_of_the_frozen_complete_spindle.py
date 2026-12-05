@@ -1,7 +1,7 @@
 """Evaluate only genuinely new material points of the frozen full physical movie.
 
-The finite models are already solved and retained. This driver accepts no
-AlmostSolved vector and recomputes no old complete model or old physical grid.
+The finite models are already solved and retained. This driver requires either the original complete solved gate or a new directed
+finite feasibility proof, and recomputes no old complete model or physical grid.
 Every new source six-jet is retained before any trial can be rejected.
 """
 import argparse,hashlib,importlib,json,time
@@ -113,12 +113,23 @@ def main():
     with np.load(args.models/"proposed-new-reference-nine-time-material-family.npz",allow_pickle=False) as z:
         times=z["times"].copy();knots=z["knots"].copy();angular=int(z["angular"])
         entry=float(z["entry_bound"]);proposed=z["coeff"].copy()
-    accepted=np.zeros_like(proposed);history=[];movie=None;restore_ns=0
+    accepted=np.zeros_like(proposed)
+    if cfg.get("carry_accepted_family"):
+        with np.load(args.input/cfg["carry_accepted_family"],allow_pickle=False) as z:
+            assert np.array_equal(z["times"],times) and np.array_equal(z["knots"],knots)
+            assert int(z["angular"])==angular and float(z["entry_bound"])==entry
+            accepted=z["coeff"].copy()
+        if np.any(accepted[0]):raise ArithmeticError("The carried actual family changes the initial metric")
+    history=[];movie=None;restore_ns=0
     definition=cfg["frozen_physical_definition"]
     for index in cfg["time_indices"]:
         model=models[index]
-        if not (model["status"]=="Solved" and model["accepted_for_actual_trial"] and model["numeric_gate"]<=cfg["numeric_gate"]):
-            raise ArithmeticError("Unqualified complete finite model was requested")
+        primal=model.get("strict_primal_certificate",{})
+        verified=all(primal.get(k,False) for k in ("all_original_linear_rows",
+            "all_original_lorentz_cones","direct_original_affine_field","actual_stored_material_coefficients"))
+        if not (model["accepted_for_actual_trial"] and model["numeric_gate"]<=cfg["numeric_gate"] and (model["status"]=="Solved" or verified)):
+            raise ArithmeticError("Neither the complete solved gate nor a directed finite feasibility proof is available")
+        if np.any(accepted[index]):raise ArithmeticError("An already accepted actual time must not be repeated")
         stem="new-initial-material-model-"+str(index)
         with np.load(args.models/(stem+"-base.npz"),allow_pickle=False) as z:
             x=z["x"].copy();u=z["u"].copy();W=z["W"].copy()
