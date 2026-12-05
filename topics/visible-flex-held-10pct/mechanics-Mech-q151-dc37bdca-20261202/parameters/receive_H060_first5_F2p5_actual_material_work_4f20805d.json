@@ -1,0 +1,21 @@
+{
+  "directory": "results/runs/47468647546/extension-1-H060-actual-first5-canonical-F5-to-F2p5-material-virtual-work",
+  "producer": "47468647546/1/H060-actual-first5-canonical-F5-to-F2p5-material-virtual-work/15914369710/33bbdcee90ef3540a6fbffe2655e19782c18ae94f82e6c9b92ceadf100904148",
+  "job_id": 145512045377,
+  "source_commit": "05b1f5580b82e93d2c6e8bb62b7a5354fc77ae92",
+  "files": {
+    "run.json": [
+      11057,
+      "cd0ff63669e5955692f5ccf5a18226fda72c5000edb7879ff25cab70db54f622"
+    ],
+    "output/refinement_identity.json": [
+      6646,
+      "68f4bd025a3d401d4795435736aa2ab9ba7f5b0453c2438758928c1a8371b163"
+    ],
+    "output/first5_material_midpoint_result.json": [
+      28205,
+      "374ca147717a03ec739cf6b7f958e033d2d382c1e0ef08827be5762c797bb4e5"
+    ]
+  },
+  "output": "results/source_receipts/H060_first5_F2p5_actual_material_work_4f20805d.json"
+}
