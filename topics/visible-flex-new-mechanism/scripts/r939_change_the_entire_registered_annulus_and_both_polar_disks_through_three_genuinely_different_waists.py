@@ -11,6 +11,8 @@ from scipy.spatial import cKDTree
 
 import r939_develop_two_genuinely_widened_negative_shoulders_and_join_them_to_the_same_polar_caps_by_one_complete_spatial_field as parent
 
+import r939_recover_all_six_cartesian_derivatives_of_the_widened_shoulders_by_two_exact_periodic_integrals_in_original_material_arclength as arc
+
 G=parent.graph
 PER=2*np.pi
 AXES=((1,1),(1,2),(2,2))
@@ -372,6 +374,52 @@ def hard_sample(f,cloud,options,az,alpha):
     return (np.vstack((cloud[0],cap[0],[0.,0.,H])),np.vstack((cloud[1],parent.normal(cap),[0.,0.,1.])))
 
 
+
+def recover_new_shoulders(src,out,book,options,clock):
+    recovered={}
+    for phase in book['phase']:
+        beta=phase['beta']
+        if beta<=0:continue
+        previous=None;comparisons=[]
+        for lev in phase['levels']:
+            with np.load(src/lev['restart']['name']) as labels:
+                theta,u,r,rt=[labels[key] for key in ('theta','u','rho','rhot')]
+            stations=[];S=[];M=[]
+            for record in lev['stations']:
+                with np.load(src/record['name']) as st:
+                    source,dc=arc.data(theta,u,r,rt,st,clock)
+                    stations.append(float(st['s']));S.append(source);M.append(dc)
+            S=np.array(S);M=np.array(M);world=arc.ReconstructedShoulder(u,stations,S,M)
+            # These two traces are evaluated afresh in the same original material arclength at both resolutions.
+            marks=PER*(np.arange(697)+.311)/697
+            finegrid=PER*(np.arange(431)+.127)/431
+            X=[];N=[];gram=0.;curv=0.;close=np.zeros(3);rows=[]
+            for t in np.unique(np.r_[stations,(np.array(stations[1:])+stations[:-1])/2]):
+                field=world.traces(float(t))
+                W=field.at(finegrid);W=np.stack([W[i,j] for i,j in parent.orders])
+                normals,read=parent.inlet.rim_measures(W,clock.data(float(t))[0])
+                X.append(W[0]);N.append(normals);gram=max(gram,read['gram']);curv=max(curv,read['curvature'])
+                close=np.maximum(close,field.closure_error)
+                if float(t) in stations:
+                    pts=field.at(marks);rows.append(np.stack([pts[i,j] for i,j in parent.orders]))
+            rows=np.stack(rows)
+            if previous is not None:
+                diff=np.linalg.norm(rows-previous,axis=-1)
+                comparisons.append(dict(all_six=np.max(diff,axis=(0,2)).tolist(),
+                    terminal_six=np.max(diff[-1],axis=1).tolist(),
+                    end_Xuu_site=float(marks[diff[-1,-1].argmax()])))
+            previous=rows
+            last=world.traces(float(stations[-1]))
+            name=f'original-arclength-double-primitive-shoulder-{beta:.3f}-{len(u)}.npz'
+            np.savez_compressed(out/name,source=S,means=M,u=u,rho=r,rhot=rt,theta=theta,stations=stations,
+                                rise=options['rise'],beta=beta)
+            info=dict(native_resolution=len(u),gram=gram,curvature=curv,angular_seam_six=close.tolist(),
+                      angular_acceleration_mean=float(np.linalg.norm(last.closure[0])),
+                      definition=parent.inlet.file_info(out/name),cross=comparisons)
+            print('VARYING_CAP_AND_WAIST shoulder',json.dumps(dict(beta=beta,**info),allow_nan=False),flush=True)
+        recovered[beta]=(last,u,r,rt,(np.concatenate(X),np.concatenate(N)),info)
+    return recovered
+
 def plan_length(definitions,options,fit):
     """Pay the finite hard meridian chord and both true endpoint headings before fixing the one metric."""
     b,h0,q,H=options['cap'];S=b/h0;alpha=h0*q;B=1/fit['tube_radius'];rows=[]
@@ -397,9 +445,15 @@ def main():
     clock=parent.inlet.Clock(options);b,h0,q,H=options['cap'];S=b/h0;alpha=h0*q
     def emit(k,v):print('VARYING_CAP_AND_WAIST',k,json.dumps(parent.inlet.plain(v),allow_nan=False),flush=True)
     def file(name,**z):p=out/name;np.savez_compressed(p,**z);return parent.inlet.file_info(p)
+    sourcebook=json.loads((src/'widened-source-summary.json').read_text())
+    corrected=recover_new_shoulders(src,out,sourcebook,options,clock)
     definitions=[]
     for v in cfg['parent_definitions']:
-        with np.load(src/v['name']) as z:definitions.append((float(z['beta']),z['lower'].copy(),z['edge_u'].copy()))
+        with np.load(src/v['name']) as z:
+            beta=float(z['beta']);u=z['edge_u'].copy();lower=z['lower'].copy()
+            if beta in corrected:
+                hard=corrected[beta][0].at(u);lower=np.stack([hard[i,j] for i,j in parent.orders])
+            definitions.append((beta,lower,u))
     L,ends=plan_length(definitions,options,fit);options['bridge_length']=L
     pref,pc=parent.clock_values(clock,S,alpha,L,np.linspace(0,1,1001))
     book=dict(length=L,meridians=ends,reference_bernstein=pc.tolist(),phases=[])
@@ -410,15 +464,19 @@ def main():
     for idx,(beta,low,u) in enumerate(definitions):
         tau=beta/max(options['beta']);h=(1-tau)*h0+tau*fit['terminal_h']
         opt={**options,'cap':[S*h,h,alpha/h,H]}
-        uq,r,rt,primary,cloud=load_hard(src,beta)
-        rim=NativeRim(uq,r,rt,primary)
+        if beta in corrected:
+            rim,uq,r,rt,cloud,info=corrected[beta]
+            primary=rim.at(uq)[:,0]
+        else:
+            uq,r,rt,primary,cloud=load_hard(src,beta)
+            rim=NativeRim(uq,r,rt,primary);info=None
         true_az=np.linspace(0,PER,173,endpoint=False);right=G.cap_six(S,h,H,alpha,u)
         core=parent.ConvexLeg(G.Edge(u,low),G.Edge(u,right),L,fit['new_shape_widths'],options['phase_widths'],options['density_widths'])
         leg=RestoredLeg(core,rim,S,h,H,alpha,tau,fit);f=Family(leg,clock,opt,tau,fit)
         hard=hard_sample(f,cloud,opt,true_az,alpha)
         sx=np.arange(len(hard[0]))[::max(1,len(hard[0])//fit['work_hard_points'])]
         wh=(hard[0][sx],hard[1][sx]);c=np.zeros(f.size)
-        row=dict(beta=beta,cap=opt['cap'],sizes=[f.nrad,f.size],layouts=[])
+        row=dict(beta=beta,cap=opt['cap'],sizes=[f.nrad,f.size],layouts=[],shoulder=info)
         book['phases'].append(row)
         held=PER*(np.arange(311)+.282)/311
         xy=np.ones_like(held)
@@ -452,8 +510,8 @@ def main():
                      label_jac=jac,cyl_jac=cyl,spatial_controls=c,phase=phase,reference=pc)
             row['layouts'].append(ms);save();emit('geometry',dict(beta=beta,layout=j,**ms))
         row['definition']=file(f'complete-variable-waist-cap-and-cartesian-shape-{idx}.npz',
-            edge_u=u,lower=low,upper=right,native_u=uq,rho=r,rhot=rt,native_primary=primary,
-            spatial_controls=c,knots=f.knots,cosine_frequency=f.cf,cap=opt['cap'],reference=pc,length=L,beta=beta,phase=phase)
+            edge_u=u,lower=low,upper=right,native_u=uq,rho=r,rhot=rt,native_primary=primary,ingoing_type='original-arclength-primitive' if info else 'native-quintic',
+            ingoing_source_sha=info['definition']['sha256'] if info else '',spatial_controls=c,knots=f.knots,cosine_frequency=f.cf,cap=opt['cap'],reference=pc,length=L,beta=beta,phase=phase)
         save()
     emit('complete',dict(inner_ns=book['inner_ns'],length=L,phases=[dict(beta=r['beta'],
         layouts=r['layouts'],accepted=sum(x['accepted'] for x in r['history']),fd=r['fd'],
