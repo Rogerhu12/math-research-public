@@ -5907,6 +5907,14 @@
       "git_blob": "2bc89098d97c509ce6aa808bec95d07e9a197725",
       "source_commit": "3dad53e32a6b593a8d3bdc28dd44b24cb40048da",
       "producer_script": "amplitude_H080_return135_measured_face_and_actual_tail_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/run.json",
+      "bytes": 514937,
+      "sha256": "0040e78bd74925a47fd1d36a81e7702fd3078b88b113ad0ee30de38e72d67997",
+      "git_blob": "f7474cf3ede64ac6c2d450f2d7473d99b8bbe7fe",
+      "source_commit": "feabe75fa11facb88bf47df2aa93e9236cf56973",
+      "producer_script": "amplitude_H060_fine_actual_return17p5_registered_source_4f20805d.py"
     }
   ]
 }

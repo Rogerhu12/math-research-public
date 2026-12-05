@@ -1,0 +1,8 @@
+{
+  "source_commit": "feabe75fa11facb88bf47df2aa93e9236cf56973",
+  "retained_current_manifest": "results/runs/47494052375/extension-1-contact-H020-fixed-sync-out270-632-penalty256-registered-38-weights/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 514937,
+  "tracked_directory_before_bytes": 200139112,
+  "registry_sha256": "7dd4e4456cc586b4ac0ef75652c18d28a6a7d73b7382a60f4db090dc70dc91c7"
+}
