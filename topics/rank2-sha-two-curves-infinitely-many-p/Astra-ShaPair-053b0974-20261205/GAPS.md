@@ -623,3 +623,8 @@ e86e0bc6证明的2s²log s来自实际完整ordinary moments及height-two parent
 ### R81 的真实跨p下界及其角色边界
 
 此前有限源障碍需代数性，R81现用原137p/219p同时analytic rank0供真实quadratic tame unit，精确同一d_H Gauss根评价得到δHlogH；无需Dfinite或各p选不同解。该有限方向障碍与R77的变量无限池不矛盾。R77首项非zero algebraic integer经product formula及正D_i,n还证明一固定complex嵌入无共同盘正常收敛。quadratic χ与原principal derivative为不同读数，不得把已证unit交换角色。高维短核向量也不自动给原affine target的小解。
+
+
+### R81 方向下界的前件
+
+Thorner–Zaman给的∏_{actual A_H}ℓ>H^{1/3000}使用同一H-jet与R77在非例外ordinary p处完全整的更强结论。它不是单由global denom exp(O(H))推出；所数皆实际非零源，未把整个可选polylog池当支撑。4次arch范数指数仅属R77旧双侧U，若更换U须重新算，不影响范数乘积结论。

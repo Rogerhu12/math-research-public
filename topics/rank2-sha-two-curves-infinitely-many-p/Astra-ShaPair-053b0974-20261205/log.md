@@ -173,3 +173,8 @@ root全文核6f92816fbdda8f85f084a5dd9f81432ebbc7af8c，global独审通过。How
 ### R81 原二次单位与有限方向分母（2026-12-05 17:10 UTC）
 
 root全文核5cc8e05c3258a28c2748ebf262460819519a5039，global独审通过。Ouyang–Zhang作者稿Cor1.3、Burungale–Tian Annals203(2026)官方确述所有p含2、TYZ已刊原PDF Th1.1及Cor1.6证明均核；137的i=37与(38/137)=1、219p三点Rédei rank2、dyadic Kummer非方及中央单Frob密度逐项复核。旧R43/R36完整平方归一保barπ单位和固定整数alphabet，非零Θ的偶赋值+O(p)逼unit。核actual Igusa差分全盘、Gauss除因子1/2、同一d_H每H下界及第一非零项的所有arch嵌入。另明确此处不附R78大old域全分裂。R80已06714c59e376830f5c63d990b2ecad1ec9d50ef5；#84/#86同步评论7441896100/7441896339，含R75–80及尚缺原NV。
+
+
+### R81 实际方向乘积（2026-12-05 17:23 UTC）
+
+root全文核3425b01ec50cd9dab7f4389b58f23fce425d0de3；global提供最终版，弃未登记LO/GRH粗版本。Thorner–Zaman原刊Th3.1的Q^{521}阈值、degree-one、(DQn^n)^{-5}下界及modulus无额外素因子已核；固定F的C和h≤16B、Q≤C B⁴给2084/3000与21/3000，压R77稀例外并保同一实际jet。17:19新公clone已真pull51ccd05228979cf9ef7c196e5a4de12f786fb5a5，根/题面未变；原scratch路径被环境回收，公证明均由已推Git恢复。R81主篇#85评论7442028862。

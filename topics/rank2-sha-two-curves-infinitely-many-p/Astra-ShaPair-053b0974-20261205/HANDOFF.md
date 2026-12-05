@@ -57,7 +57,7 @@
 
 - R72–74原signed阶给真实GH逐次首壳消零；双bad时三次真γ差分的完整Hodge截面越壳。四向固定算子及ordinary完整第二壳已付，wild常数保留；全位兼容预算续见R75–77。
 
-- R75–77在cofinite双bad下给相容解析原像、前H公共分母exp(O(H))。R79排有限代数源；R80每个非零物理源非Dfinite。R81用两原quadratic tame unit证任固定m方向的同一den至少exp((2^{-m−6}−o(1))HlogH)，故R77必无限非零且无共同盘正常收敛。仍非principal导。
+- R75–77在cofinite双bad下给相容解析原像、前H公共分母exp(O(H))。R79排有限代数源；R80每个非零物理源非Dfinite。R81用两原quadratic tame unit证任固定m方向的同一den至少exp((2^{-m−6}−o(1))HlogH)，故R77必无限非零且无共同盘正常收敛；Thorner–Zaman更给实际∏ℓ>H^{1/3000}、个数≫logH/loglogH。仍非principal导。
 
 ## 当前路线与未付处
 
@@ -67,9 +67,9 @@ R81首次付原quadratic tame unit跨p正密度及有限方向真实全局下界
 
 ## 实际同步与规则
 
-公最近真pull/rebase至f561b6af，effective推a0499ca7；私16:59真pull完成defa0354（稀疏index1133字节）。两根/题面blob均未变。17:06终端再断，未推本地提交转接口CAS补交；接口读取不记pull。
+公17:19重建真pull至51ccd052，根/题面未变；私最近真pull16:59至defa0354，根未变。17:06断线后旧scratch与shm均被清，本会已提交证明由Git恢复；已恢复native公clone。
 
-- public_read_commit: f35949782273dd648225529f49b544ba28dfb2d3
+- public_read_commit: 6cbbde7eaf889b19d3f42834e681d0c38a5621e1
 - private_read_commit: defa0354bc74d3cf34ad048415a5657436deadaa
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
