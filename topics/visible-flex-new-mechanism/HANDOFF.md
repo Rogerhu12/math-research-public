@@ -24,7 +24,7 @@
 i7 α1真实粗/细g **1.003289/1.009428**，κ末2.921828；8179新点、1548复用、23.5531s。art**15955725779/4469469B/SHA517c1dbdb1c4b119b0a448d46c4519364b2590b3a35132440d789fec843739f2**；最新三槽族accepted-new-reference-nine-time-material-family.npz **18898B/SHA495b9089f2a1113cbf3095766830d053a2cd4ce9fccce683d43b0db935a6b8af**。i7两W为actual-material-pullback-7-0-{0,1}.npz。原材料x/u、W两阶拉回、source_x/u原M点、reference_G真新g。纯材不改物像/reach。
 **47574181990/J145843642812四中央新完整模型**：i2/3/5/6各9727点，原峰.963534/.564146/.750765/.947308→线性.270048/.359999/.585944/.663546；后三Solved原门过，i2AlmostSolved将对既存co严格全锥下降证。26.1674s、0几何/PDE/旧模型。art**15956020704/71933686B/SHA7117f52e3cb34d603f176a48d0c600252bfbc455cc76678fb5175bf85bdc89d9**；正式235e16da/54454a95。真实后继用83层源、carry上述三槽、只评新点。
 早i1完整布局0/2（不取热点1）原六迹的唯一新模型trigger**38d49f72a71637edd8da3118b6f8b6b9f4b71e55**，sourceb3cde9bb/configd323bd84，读取15955140062 early-repaired-true-two-jets-2.npz。真时.1797180823948236；不抽稀、不重几何。
-全材料核cb3b3752/SOCb5fbc5fb。新generic实际核929a203b、证核0085bbe0待交：严格finite primal可直接准入，不再用状态字串否决。各锚4/7/8时间不变；零槽1ulp校正是新插值。两个布局都参与优化，不称留出。
+全材料核cb3b3752/SOCb5fbc5fb。四新真实拉回唯一trigger275f6fe8，config206e3ecc/workflow83b63424；新generic实际核929a203b、证核0085bbe0已交：严格finite primal可直接准入，不再用状态字串否决。各锚4/7/8时间不变；零槽1ulp校正是新插值。两个布局都参与优化，不称留出。
 
 ## B. exact：全初连续证、83层后续实体与硬腰裁决
 
