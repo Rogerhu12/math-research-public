@@ -114,7 +114,8 @@ def typed_points(a,p,source,table,archive,blobs,found):
             unattested.append(label)
             continue
         info=progress['embedded_K17']
-        if info['old_K']!=17 or info['new_K']!=90 or progress.get('field')!=item['state']:
+        if (info['old_K']!=17 or info['new_K']!=57 or progress.get('field')!=item['state'] or
+                max(info['six_jet_relative'])>1.e-9 or info['ring_delta_mm']>1.e-9 or info['frame_delta']>1.e-8):
             unattested.append(label)
             continue
         seeds.add(info['embed_x_sha256'])
