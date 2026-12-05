@@ -5245,6 +5245,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47435091859/extension-45-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "a945b01ea59fbf5f97fa02d064decbe09739ac7066ac14502bb1fcd6f771dc84",
+      "git_blob": "07714d849f2fc9fab411ae51163e2df25617c1a8",
+      "source_commit": "4bb0a9f0e1134aef41c2ec9bfaa36b6820a48570",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47435091859/extension-5-rules-refresh/run.json",
       "bytes": 1428,
       "sha256": "8e1dba51a696f6da250624fbf24d4f4e568e0550d41850c31b0e815ed8d5532d",
@@ -6995,6 +7003,22 @@
       "git_blob": "e95fc0f744057baf85965976ffe1321aa6a3e730",
       "source_commit": "f3210bf98d99ed1a0acb2b630f5d02aa7722cc07",
       "producer_script": "read_H010_five_fixed_half_fields_from_original_completed_G5_source_checkpoints_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47556082584/extension-1-contact-H020-soft-sync-actual-40-and-next-field-to-first-return/run.json",
+      "bytes": 28714,
+      "sha256": "4cbba286fffdc67c11c2c1db671e49da6babb985b688b11d68d1153e7488869f",
+      "git_blob": "a485408ab156227d35489c4ebfafd588fede7744",
+      "source_commit": "4bb0a9f0e1134aef41c2ec9bfaa36b6820a48570",
+      "producer_script": "contact_H020_soft_sync_H080_soft_free_actual_639_search_first_return_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47556082584/extension-1-contact-H080-soft-free-original-205-prefix-to-first-return/run.json",
+      "bytes": 45117,
+      "sha256": "94cc9b6b069452234a44709680cc34ca262a3e48684c8125cca6d60cb2a2f28e",
+      "git_blob": "ce1b1dd49e2289a4d52170e48df47cde4c6d7939",
+      "source_commit": "4bb0a9f0e1134aef41c2ec9bfaa36b6820a48570",
+      "producer_script": "contact_H020_soft_sync_H080_soft_free_actual_639_search_first_return_4f20805d.py"
     },
     {
       "path": "results/runs/47561527976/extension-1-a30-K81-M11-972-added-works-at-connected-well-and-saddle/run.json",

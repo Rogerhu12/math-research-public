@@ -1,0 +1,8 @@
+{
+  "source_commit": "4bb0a9f0e1134aef41c2ec9bfaa36b6820a48570",
+  "retained_current_manifest": "results/runs/47577725236/extension-1-a45-M11-local-fold-101-wall-from-original-connected-center/run.json",
+  "selected_count": 3,
+  "removed_original_bytes": 75260,
+  "tracked_directory_before_bytes": 197301369,
+  "registry_sha256": "1a032a85f6ea453a42a5c9f4e6a548d75a2ee61a1926bb616a3a9e360c63a61c"
+}
