@@ -1,0 +1,96 @@
+{
+  "owner": {
+    "adapter_sha256": "bb89a00fc5a615c05da0a94aa05a55310d3fd76de97ab6721db5579556beef99",
+    "physical_contract": "e0fe20533252fada1581c16f4fd782f67ef5041acc7f58a02b5a01854b0bb9cc",
+    "node_contract": "e2885366e4f3cdc0684cbda23e420dfb2e7e27f42bb2ecff5d05e21c84a27edd",
+    "plan_sha256": "4e7102f9f89cf52e65337e655aa9a8be637600f8dd51a7c930b71467a2e0104d",
+    "h_mm": 0.8,
+    "scale": 1.0,
+    "degree": 140.0,
+    "index": 44,
+    "previous_return": {
+      "index": 43,
+      "degree": 145.0,
+      "field": {
+        "member": "points/cycle_043/states/37ed987682a87270cd405fb4538dd8b70fc167718d9e9fd43dd9abd8c06f3e66.npz",
+        "x_sha256": "37ed987682a87270cd405fb4538dd8b70fc167718d9e9fd43dd9abd8c06f3e66",
+        "npz_sha256": "419590350a3ded60dca6ea37761fe5fe2a3257e3dd27e63bfc2986009f6d2ef3",
+        "iteration": 0
+      },
+      "node_contract": "1fbcccc1265f419425f8f222e8132e03fc714d745360cdc8c1ac8c81f70e0037",
+      "document_sha256": "8397b38ae729aa1bdcbfd12a6bfb1630f4a5fe1fa4318e878d98511970bc8474"
+    },
+    "outgoing_start": "d7e2e7693a82ca06c38a704a476fe5c35b37271b664457e5ac615edeebc08fdc",
+    "outgoing_target": "9c5cd7dfc49af71798eaa1f4494884a9bb5130f1ea903a563c1e6e6afd56b932"
+  },
+  "file": "return_edge_fields.npz",
+  "sha256": "1c90df90d2bb492a8eee5e8f5c69d48307f374ad8e7a7f8f8b133a1226c9c7a6",
+  "arrays": {
+    "predictor": "9c97a5f67112f2bd0255f97bd9aa56d487a5f0cfdb2705cd1eb3d7a29e5d7e91",
+    "candidate": "0f7c7503281aa0bdefa9f3b0ab8a90284a2237b0297a00dead2d60b43a904532",
+    "baseline": "c8a5fe614eb817362e9b57ba31b3a3bb7772027723bd7cbef2d3ef3f468cfec9"
+  },
+  "actual_outgoing": [
+    {
+      "index": 29,
+      "degree": 145.0,
+      "node_contract": "1273d236a47e73311ec404f70da7f2e701944755d7579c7e86ace817b9d7592a",
+      "document": "points/cycle_029/point_result.json",
+      "document_sha256": "d7e2e7693a82ca06c38a704a476fe5c35b37271b664457e5ac615edeebc08fdc",
+      "field": {
+        "member": "points/cycle_029/states/5ed497682e0c36105c1fdd2b0d11ab1fbe4409c30b3f06c235bc9c1aff8fec2c.npz",
+        "x_sha256": "5ed497682e0c36105c1fdd2b0d11ab1fbe4409c30b3f06c235bc9c1aff8fec2c",
+        "npz_sha256": "5948567f92571dce75bca1fcfbfd3c8c9832881837740fa9fc0bde5bffadf399",
+        "iteration": 43
+      }
+    },
+    {
+      "index": 28,
+      "degree": 140.0,
+      "node_contract": "c509e8235a21b579450f5c4b9b016efff7ed49a7394fe5adbb191baabb465404",
+      "document": "points/cycle_028/point_result.json",
+      "document_sha256": "9c5cd7dfc49af71798eaa1f4494884a9bb5130f1ea903a563c1e6e6afd56b932",
+      "field": {
+        "member": "points/cycle_028/states/30f75578debe77a2b986a5e42bc35f9b4b3b1aba0260e2c674c704182a2ed953.npz",
+        "x_sha256": "30f75578debe77a2b986a5e42bc35f9b4b3b1aba0260e2c674c704182a2ed953",
+        "npz_sha256": "dcc244738e14445aa4501868eae9f93f1a11870f294652b697441e5385167276",
+        "iteration": 44
+      }
+    }
+  ],
+  "source_C_S_mm": [
+    [
+      2.961245251857098,
+      8.881784197001252e-15
+    ],
+    [
+      2.961245065595655,
+      0.0
+    ],
+    [
+      1.5043344564088121,
+      7.105427357601002e-15
+    ]
+  ],
+  "projected_C_S_mm": [
+    [
+      2.9277697025590035,
+      1.7763568394002505e-15
+    ],
+    [
+      1.5043342722529605,
+      0.0
+    ]
+  ],
+  "gauge_inf": [
+    1.529275685106329e-13,
+    1.767645920324895e-13
+  ],
+  "natural_distances": {
+    "outgoing_edge_H0_norm": 18.46419765263292,
+    "return_minus_outgoing_parent_H0_norm": 6.702776861553013e-06,
+    "projected_trial_minus_projected_return_parent_H0_norm": 18.439325896109032,
+    "projected_trial_minus_actual_return_parent_H0_norm": 18.464197649506243,
+    "projected_trial_minus_outgoing_target_H0_norm": 6.702505961483107e-06
+  }
+}

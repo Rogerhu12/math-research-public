@@ -1,0 +1,51 @@
+{
+  "contract": "bbedd6756e432c755fca1a4606f5696f7d4814a9dc29bd7c841d869228e87df4",
+  "identity": {
+    "task": "a55689098fbf7b19bf41ac40b8efd5a2c1a6b74dd20d1687ed623a9b91acdddb",
+    "label": "retained_canonical_F15",
+    "h_mm": 0.8,
+    "dimension": 2985,
+    "operator_sha256": "07365ecbed1aaf5dc5407279742c6d343bc8ec4cf501bec2940f7bf82fe8f7f5",
+    "H_sha256": "55ede020a62883ba9057d5b0282ed43a1183814ae5064c73a65e9ce2e3aefadd",
+    "gauge_sha256": "271d82b99e113082e6a01a1c6bf6d85bbd74e11ffcaaed8a3120f5165b87c9b8",
+    "source_reference_contract": "baacaf1ae404a75cb5f38d9de7e559d7967bf335afbb13f044a03da1b8755546",
+    "source_reference_identity": {
+      "task": "8f0f2ed026e3db122b9710dbcacb47ff6a10541881ae98712af2320ea4ab1772",
+      "label": "retained_canonical_F15",
+      "dimension": 2985,
+      "h_mm": 0.6,
+      "H_sha256": "3b945840b88ae1fd0f656b33bbe20b9b83f0ad891d3aa32c21fa499144c196cb",
+      "gauge_sha256": "271d82b99e113082e6a01a1c6bf6d85bbd74e11ffcaaed8a3120f5165b87c9b8",
+      "border_operator_sha256": "bce79db867492334e814bdac87377de26077152de2f3b27c064a1ad773c0b9cb"
+    },
+    "source_whitening_sha256": "554f2e68e7c8486d56cd3e47f90f6fdd07ac47e379a7300e7bb81e7a49312dc0"
+  },
+  "assessment": {
+    "h_mm": 0.8,
+    "identified": true,
+    "rigid_gauge_rank": 6,
+    "allowed_dimension": 2979,
+    "complete_natural_reference_sha256": "55ede020a62883ba9057d5b0282ed43a1183814ae5064c73a65e9ce2e3aefadd",
+    "natural_eigenvalue_range_in_source_coordinates": [
+      1.3333333336566122,
+      2.370370175855492
+    ],
+    "eigenvalues_sha256": "6ea0c48e3d4b63839744c8268734022c8caa85895b4a40f361897a8df5df1180",
+    "all_natural_eigenvalues_positive": true,
+    "eigenvalues_clipped": false,
+    "source_coordinates_cover_complete_allowed_space": true,
+    "new_physical_source_integrals": 0,
+    "deformed_stability_assessed": false,
+    "maximum_entry_whitening_error": 3.966469375171755e-10,
+    "whitening_error_gate": 1e-05,
+    "whitened_rigid_gauge_inf": 1.5130057643595273e-13,
+    "rigid_gauge_gate": 1e-08,
+    "actual_whitened_natural_eigenvalue_range": [
+      0.9999999995784167,
+      1.0000000002416367
+    ],
+    "actual_whitening_sha256": "852d750f6646d7475cb068493dfe0281d76eeae3e3391f1dd4fb3af242cc9f6e"
+  },
+  "accepted_reference_factorizations_repeated": false,
+  "npz_sha256": "2f2a5e51ab0fb6197e6085eb2172541bf7ddf050461a4d5694652970ce94c82f"
+}
