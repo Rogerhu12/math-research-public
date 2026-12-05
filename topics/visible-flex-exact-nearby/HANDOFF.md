@@ -16,7 +16,7 @@ v10 public部分clone并实际pull成功读头 **6ed084aa550d550e4d4b085a5850462
 
 v10 private部分clone/pull成功 **7e7f33ba0c7bc8e30ce8af3d3cb00c3ef28da946**（01:27 UTC收回执），根blob f91824ac60d4bc6180e9920d249caacfde83f714未变；QUEUE本地读行仍“进行中（Astra-exact-a95a6ced-20261205 / 2026-12-05）”，认领commit5663d0a3c746339cf3c26e9ba4c5383b1bd65762。此前v9私库尝试失败，现已补上实际成功。
 
-成功clone在/tmp/astra-exact-a95a6ced-public-v10和private-v10；环境反复offline、重置/tmp、workspace满盘，恢复后先核存活。workspace旧clone曾恢复18dbcfbe，后来fetch遇盘满/缺commit，勿直接从其旧树推。R393旧备份和d8dd状态均已补推，恢复细节/补丁hash在旧H。01:31后再offline时按根规8/17继续小文本推送和推导。Bernstein追加已推cd639f5c；未产生待推的原生新科学commit。
+成功clone在/tmp/astra-exact-a95a6ced-public-v10和private-v10；环境反复offline、重置/tmp、workspace满盘，恢复后先核存活。workspace旧clone曾恢复18dbcfbe，后来fetch遇盘满/缺commit，勿直接从其旧树推。R393旧备份和d8dd状态均已补推，恢复细节/补丁hash在旧H。01:31后再offline时按根规8/17继续小文本推送和推导。Bernstein追加已推cd639f5c；未产生待推的原生新科学commit。01:58新v12 clone在创建.git时即报No space left，未完成pull；按8/17小文本补R402索引/状态，先前v11成功记录仍有效。
 
 ## 不重做的历史与当前充分目标
 
@@ -35,7 +35,7 @@ R393规定真实高directional行后，若整B趋同一负根B*，真quarter补�
 - **R398**：第五阶腰折点沿真双特征生非零5+1/6阶前沿及首导，simple根Darboux未乘K的角一阶项精确消去。未给全FIO/正帽symbol/完整右逆。
 - **R399**：固定R395正metric上的整物理B图，盒‖Q′‖≤.25、‖Q″‖≤1、osc Q≤.24，第二盒−2≤Q″≤1.15、osc Q≤.230；每个足够近根真正盘唯一、全II<7.33。根C[Q]唯一弱*，含mean及全部负阶输出有显式连续模量。完整证明e65b59c…，第二盒f66462c…，弱根图91424e50…；全部整数checker/回执已推且根独核。这里直接规定整B，返回的整C必须再与同一负端C相等，不能偷用R393的另一边界条件。
 - **R400**（eee298aca…）：早(u/n,v)、晚(u,nv)对角化消不利奇项；三jet正majorant只用approx三导和residual二导；未缩放vθ的uθvθ项精确消掉，给真根u,v的C¹误差与B/Bθ。根uθθ仅W²∞。真两foot及对称3周期单标误差≤δ(2+expΛ)。已两代理独核，不能把没有通过的数字majorant视作通过。
-- **R401**（ee85328b…/源45bdc4e…）：G=.006 exp(4−1/[u(1−u)]),u=(x−.25)/.53，p∈[−.2,0]，a_p=a exp(pG),ds_p=exp(pG)(1+pG′/(log a)′)ds；守全部端jets及同R395正metric。两参数区间已严格付全负shape<6.972、quarter<1.177、完整plateau真特征在根前相交。若同一成员全匹配，D≤4.445/held>.22362/grip≥.900/reach≥.135，标记可安装。第三C⁴腰另有自身同盒/held>.22358版；尚无3周期真异号两端或整C闭合。
+- **R401**（ee85328b…/源45bdc4e…）：G=.006 exp(4−1/[u(1−u)]),u=(x−.25)/.53，p∈[−.2,0]，a_p=a exp(pG),ds_p=exp(pG)(1+pG′/(log a)′)ds；守全部端jets及同R395正metric。两参数区间已严格付全负shape<6.972、quarter<1.177、完整plateau真特征在根前相交。若同一成员全匹配，D≤4.445/held>.22362/grip≥.900/reach≥.135，标记可安装。第三C⁴腰另有自身同盒/held>.22358版；整C闭合仍开。
 
 第三有限阶腰仍是原[独立输入](notes/2026-12-05-a95a6ced-finite-order-waist-control-input.md)，不是冻结光滑腰。新增Bernstein锐化不改ε=10⁻⁵：‖g‖≤ε/5720、‖gφ‖≤21ε/286，故双梯度<5.99585321<6，旧entropy/support粗盒也内。H⁵腰lift已付严格负内F∈C⁴，匹配后可在固定圆柱安装四标签，完整K_s跳圈不会伪造孤立标记。未来m=19/4联折是第三种新输入，尚未付款，不能混同。
 
@@ -43,7 +43,7 @@ R393规定真实高directional行后，若整B趋同一负根B*，真quarter补�
 
 [冻结初腰整数Fourier](notes/2026-12-05-a95a6ced-frozen-waist-integer-fourier.md)及[回执](notes/2026-12-05-a95a6ced-frozen-waist-integer-fourier-receipt.md)已独核：156-bit完整尾/别名/FFT，physical频65536之后二导Wiener尾≤8.217e−13；原生等价命令、code-mode实际回执和两SHA256齐，不重跑。
 
-[连续负残差](notes/2026-12-05-a95a6ced-continuous-negative-zero-residual.md)的p=0、2048复模/4096时间段完整场通过R400零阶试管，声明保守Λ<1.873、∫wE<4.85e−6，纯场单标误差<.000270；根已核时间/角Bernstein、Cauchy半径、F尾恢复和正运算累计，初段时间导可跳。**不付Bθ**。原[三脚](notes/2026-12-05-a95a6ced-three-physical-foot-defects.md)算得约−.0022326，但重构斜率时刻(j+1)h与jh+h的浮点差已发现；正在独立精确dyadic比较补费/修正专复核，未把“端点/slopes逐位同源”误句保留作依据。global独立跑p=−.2新场/修正三脚，完整正号尚待。只有同族两端真异号才可IVT。
+[连续负残差](notes/2026-12-05-a95a6ced-continuous-negative-zero-residual.md)的p=0、2048复模/4096时间段完整场通过R400零阶试管，声明保守Λ<1.873、∫wE<4.85e−6，纯场单标误差<.000270；根已核时间/角Bernstein、Cauchy半径、F尾恢复和正运算累计，初段时间导可跳。**不付Bθ**。[三脚](notes/2026-12-05-a95a6ced-three-physical-foot-defects.md)真实S(0)∈(−.002513,−.001952)。原1120个缓存时刻差已由c124d3c及run47463388681全数补费：每脚速度积分<9.921e−20、终标量<6e−18，正文5d1532已修。**R402**（ffe1f17…）以同族p=−.2全场run47462763269和修正脚run47463063864得S(−.2)∈(.0041454,.0045117)，IVT给真正对称3cycle，硬圆弧严格在其空隙内、(F³)′=1；真partial normal脚钟及其无角导演化恒等式已付。这仍不付整C/整B接口，且只属冻结光滑腰。
 
 finite继续全连续j≤2与未缩放v的严格校核，诊断显示不对称B盒有余量，尚非正式C¹通过。global继续真实多换支时间τ及3fold主矩阵，单一3轨道不等于整F³=id，闭fold兼容也不等于control onto；抛物cohomology/端点dilation仍开。macro正用R399实际q图、全cell残差及精确非脐球尾作正帽后验比较；固定48多项式例不冒充真负端全B，完整C匹配始终保留。
 
