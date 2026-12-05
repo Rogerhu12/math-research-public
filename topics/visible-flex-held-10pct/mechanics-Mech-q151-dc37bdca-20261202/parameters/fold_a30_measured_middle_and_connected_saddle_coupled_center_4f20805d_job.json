@@ -1,0 +1,18 @@
+{
+  "name": "a30-K81-local-coupled-fold-from-measured-common-middle-and-own-saddle",
+  "script": "fold_a30_measured_middle_and_connected_saddle_coupled_center_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a30_measured_middle_and_connected_saddle_coupled_center_4f20805d.json",
+    "--request-sha",
+    "4c9e85e257ce203b4c45ec0e98e52e413a185c00c54480fcfd1a79058cc1e630",
+    "--minutes",
+    "265"
+  ]
+}
