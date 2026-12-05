@@ -1,0 +1,18 @@
+{
+  "execution_plan_sha256": "591b969bbd9392b51a78bb6277e70b623fd9937e5cd34f4fb11b595d446c8087",
+  "physical_plan_sha256": "c3ad301c81593ddcfc635b06642c9102df624d9702c5c38d543fff313df705b2",
+  "actual_parent": "47459571142/1/H010-five-degree-measured-chord-step45-mapped-physical-resume/15908327094/f211633810b3af512d9e9c7b0628b9801e6478d9d5fe167642c908ad3d9a8db7",
+  "manifest_sha256": "b52ed8567b5d7408f0d5059e3cea4682bd3a6663ac9e283b3943365c3b3c12c9",
+  "numerical_state": {
+    "adapter_sha256": "197f98d003a9baabefbf31a366bf61af2679489e3672ca913a3694cb4e17bc63",
+    "execution_entry_sha256": "90558c1428a7979c373a841e2919398aa6cc24d01ba59f06cebe81638a110a00",
+    "execution_parameter_sha256": "591b969bbd9392b51a78bb6277e70b623fd9937e5cd34f4fb11b595d446c8087",
+    "original_corrector_sha256": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "original_corrector_ast_sha256": "497f9c2c79e3e5625440b6708c782cf89cf5bf7802d7dbf33d4aea41e564d2cc",
+    "adapted_corrector_ast_sha256": "55e5a7cfab52aff64e119497d06c9b14833f417409ddeffc8bc3b008e0c2d4bb",
+    "original_line_search_BFGS_constraints_and_gates_unchanged": true,
+    "full_deformed_stability_not_inferred_from_numeric_inverse": true
+  },
+  "first_parent_had_stored_inverse": false,
+  "old_natural_border_reused": true
+}

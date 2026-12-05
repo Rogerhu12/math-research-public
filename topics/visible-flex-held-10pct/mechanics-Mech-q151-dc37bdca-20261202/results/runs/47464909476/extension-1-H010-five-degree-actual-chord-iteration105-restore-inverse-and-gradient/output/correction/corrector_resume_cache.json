@@ -1,0 +1,58 @@
+{
+  "schema": "q151-actual-source-corrector-numerical-resume-v1",
+  "owner": {
+    "node_contract": "2362626e2d3495f835e945369fb659737f4b24b44a831ad046b3990b37693b08",
+    "original": {
+      "field": {
+        "member": "points/cycle_001/states/f0b99a488f2f882e6db0ecde3c361662a6592302392ef1d1deef4f99e9574883.npz",
+        "x_sha256": "f0b99a488f2f882e6db0ecde3c361662a6592302392ef1d1deef4f99e9574883",
+        "npz_sha256": "75feed8cc5c77c9011911461817bfb1d8079dfed3e8ea437f88726d1b3fede12",
+        "iteration": 12
+      },
+      "history_parent": {
+        "index": 0,
+        "degree": 0.0,
+        "field": {
+          "analytic_undeformed_A": true,
+          "x_sha256": "301749369f61cbd006543aa7e440403b1b3c78a9a61c66153109a1c51342b61c"
+        },
+        "node_contract": "analytic_X_equals_A",
+        "document_sha256": null
+      }
+    },
+    "actual_previous_parent": {
+      "member": "points/cycle_001/states/f0b99a488f2f882e6db0ecde3c361662a6592302392ef1d1deef4f99e9574883.npz",
+      "x_sha256": "f0b99a488f2f882e6db0ecde3c361662a6592302392ef1d1deef4f99e9574883",
+      "npz_sha256": "75feed8cc5c77c9011911461817bfb1d8079dfed3e8ea437f88726d1b3fede12",
+      "iteration": 12
+    },
+    "source_layout": "ba0b86ddf85c2d0574b77e03faa0bbea57a474174ee598e1e34ea3de0867d2e3",
+    "physical_state_sha256": "bcbf4e62faf84c0bd3e47c5542a1c265853c4ade952d8c99f4e66a269e131e76",
+    "coefficient_count": 3010,
+    "reduced_dimension": 3003,
+    "reduced_basis_sha256": "cc16e2520ec837d959cae10cb2196d1e8acf15a1f18dcb91b6fd1c41b66bb467",
+    "original_corrector_sha256": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "energy_unit": "N_mm"
+  },
+  "execution": {
+    "adapter_sha256": "197f98d003a9baabefbf31a366bf61af2679489e3672ca913a3694cb4e17bc63",
+    "execution_entry_sha256": "90558c1428a7979c373a841e2919398aa6cc24d01ba59f06cebe81638a110a00",
+    "execution_parameter_sha256": "591b969bbd9392b51a78bb6277e70b623fd9937e5cd34f4fb11b595d446c8087",
+    "original_corrector_sha256": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "original_corrector_ast_sha256": "497f9c2c79e3e5625440b6708c782cf89cf5bf7802d7dbf33d4aea41e564d2cc",
+    "adapted_corrector_ast_sha256": "55e5a7cfab52aff64e119497d06c9b14833f417409ddeffc8bc3b008e0c2d4bb",
+    "original_line_search_BFGS_constraints_and_gates_unchanged": true,
+    "full_deformed_stability_not_inferred_from_numeric_inverse": true
+  },
+  "iteration": 165,
+  "has_BFGS_inverse": true,
+  "array": {
+    "name": "corrector_resume_cache.npz",
+    "sha256": "b56b985cb34384f36696a5a8932a8babfd7450954f2c50163f12df82a649112f",
+    "gradient_sha256": "6f068a161a4cc9180705c6b567149b3d9d3c83472706bf92fbf29879b3f41f83",
+    "inverse_sha256": "db718dec2e1bbf0220f6ebf6fdbe3f98a05aa904ac1f45582cf6c487c82d1ec8"
+  },
+  "payload_is_actual_iteration_state": true,
+  "original_BFGS_update_and_line_search_unchanged": true,
+  "physical_acceptance_checks_replaced": false
+}
