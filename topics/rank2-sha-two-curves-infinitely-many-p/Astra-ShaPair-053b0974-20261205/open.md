@@ -263,3 +263,6 @@ R40给primitive Qi-CM vector的实际middle period，两个extreme坐标精确�
 
 
 R40共同向量补篇已令两原G_(d,p−1)配同一个primitive Z_n，所有二次式及符号先于p固定。需用真实ordinary CM整Hecke方程控制两指定配对同时p³整除；四个extreme精确零及共同unit本身不做这个工作。
+
+
+R40饱和整投影现在把同一未决浅度完全写成两普通整数A_(d,p)的p³整除，分母B_p在所有大split p为unit；不能用已在(T−λ)整像中的四H再次计算约束。degree12算子模p³的四shell是norm p^12,p^10,p^8,p^6，真实高度和跨p结构仍需控制。

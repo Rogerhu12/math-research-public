@@ -54,13 +54,15 @@
 
 - R40[共同向量补篇](results/R40-supplement-one-unmarked-cm-vector-for-both-fixed-rows.md)：两行共用同一个Qi无old CM vector Z_n及同一单位因子，2barπ s_d≡−〈Z_n,G_(d,p−1)〉/p²。G是固定136/288个真实二次式的(p−1)次幂符号和；完整old transfer使两残余归一同时1，四个extreme式精确灭Z_n。浅度仍开。
 
+- R40[整投影补篇](results/R40-supplement-saturated-hecke-quotient-and-common-integer-readings.md)：T−λ的整像恰为CM line的annihilator；h(T)³/h(λ)³模p³为饱和投影，h=X²(X²−1)。两原s成为四个norm-p壳的普通整数A_(d,p)/p²除同一p-unit整数B_p，B_p模p显式非零。真实middle Hankel满秩p，尚无两指定A的跨p浅度。
+
 当前主攻上述真实差商的新端点和同一CM整格的指定middle period浅度。母R37已付MW反对称高度；所缺仍是原全通常Selmer余商/原读数的跨p非消失。
 
 ## 实际同步与规则
 
 两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18、06:41、07:12重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: cb352d5d4ca7acaecee8be4dd3051220974f4663
+- public_read_commit: 0c18352950dfb9f46f6a20dc2c05097a8cd6901d
 - private_read_commit: 2d9516cfeed922cee6b01486bf4a583da87fca58
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2

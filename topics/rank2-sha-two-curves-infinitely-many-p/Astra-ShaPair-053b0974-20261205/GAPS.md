@@ -315,3 +315,6 @@ R39的中央Cauchy残数为πH/[a_i²(b_j−a_i)] modπ⁵，H是unit倍原c_p�
 
 
 R40共同向量的norm-d ideal generator先按Lipschitz mod2 pattern归一，γ_y⁻¹=c_dj_y且σ(j_y)=W_d(y)；真β=γ_y⁻¹α_aγ_(α_a⁻¹y)给完整old重分解与sign。两old primitive reductions都为同一个Z_n的transfer，b_p同时1。于是两native readings不是任意独立高权坐标归一；但实际Hecke rank-one quotient的两指定值仍可能同时深，尚缺排除。
+
+
+R40整投影补篇已关掉可能的Hecke congruence-index缺口：λ的残余代数重数1，给全整饱和直和；h(T)^3/h(λ)^3是真projector modp³。G及T在j共轭后均有有理整系数，因此A/B为普通整数，非仅选定Gaussian位的整元。四个H全在(T−λ)S中。原middle bilinear form满秩p但signed，不能把full rank当成两个特定functional的浅度。

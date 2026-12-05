@@ -143,3 +143,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - R40 [共同向量补篇](results/R40-supplement-one-unmarked-cm-vector-for-both-fixed-rows.md)（已证明，中间结果）：用fixed integral norm-d generators及dyadic type逐项转移，将两原old periods放在同一个无old CM primitive vector上，且共同单位与modp标量全部明确。四个extreme forms精确零，两middle固定二次源的signed power sums除p²读原s；没有从共同归一推横向NV。
+
+
+- R40 [饱和整投影及普通整数补篇](results/R40-supplement-saturated-hecke-quotient-and-common-integer-readings.md)：T−λ全整Smith因子为units及一个0；degree12投影有unit分母，将两原读数同时接到四个primary Hecke壳所得普通整数A_(d,p)，共同B_p为unit并有显式modp式。原四极端零已在该饱和像中。degree(p−1)的真实Hankel配对对所有大split p满秩p，但不迫指定middle非零。
