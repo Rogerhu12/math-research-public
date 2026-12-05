@@ -221,3 +221,8 @@ E-split处的实际symbol prefix max不能凭density或逐n heights压成exp(O(H
 ## R92 惰两槽与ordinary窗口的浅位界限
 
 惰a₂单位已经转成两个真正fixed b槽的精确v=2，不再依赖移动y的选择；但未证明这在无穷p发生，且非单位不使整个Z₁为零。ordinary同一Hankel同余避免逐处另选minor；若原M′有限但p可除，首窗可能全整，不能把首窗整性等同bad。
+
+
+## R93 已付两原source满秩，仍需有效列与全位
+
+pure-wild锚是一种预先可选的固定four-tuple，不是假称每个已冻结方向都有该锚条件。变系数/常数依赖已分别排除；没有证明首2n列normal。实际minor仍须付最大列J、所有wild/nongenerating/Esplit及arch成本，不能从满秩自动取得small-height determinant。旧裸T5的virtual orthogonality未使用，改用旧det修正U的非比例与四同sphere本征值。

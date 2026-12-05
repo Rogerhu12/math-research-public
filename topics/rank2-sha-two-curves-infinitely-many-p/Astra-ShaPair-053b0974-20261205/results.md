@@ -221,3 +221,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R92 补篇 — 两个固定惰槽与原ordinary Hankel递阶同余
 
 [完整证明](results/R92-supplement-two-fixed-inert-slots-and-the-ordinary-hankel-window.md)。任大惰p的两原fixed Gauss–Manin b^-_p、b^-_(2p+1)均含p²；两者赋值恰2彼此等价，亦等价于原first-shell a₂单位。给同一目标椭圆的显式char-p有理原函数与Cartier系数，未把moving tame坐标直接替换。ordinary joint t=0、n≤m=p−1<2n时，同一fixed H_n满足p^(2n−m)detH_n≡±C_*^(2n−m)detH_(m−n) modp；C_*单位恰M′单位。包含s=0和高可除finite情形的准确边界，未给跨p单位供给。
+
+
+## R93 — 固定纯wild锚证明两原行真正满秩
+
+[完整证明](results/R93-two-original-rows-and-a-fixed-pure-wild-anchor.md)。预先选择一个大oldsplit且E-nonid锚ℓ，并把四Gaussian方向选为modℓ皆1、至少一个modℓ²非1。原individual CM child非挠使d(uK_d)在该first orbit每点有真非零residue；analytic⊕simple-pole的算子谱严格收敛，变系数有理依赖会使其为meromorphic函数的导数，矛盾。常数依赖用修正旧det-component的T5只证两Ω非比例，再对四共同sphere本征值的非零组合直接作Petersson谱。故1,A137,A219 over k(s)独立，任2n shifted行有非零同一minor；尚未界最大列。两原行共用m维pole space，ordinary双bad全消；不同于加B列。
