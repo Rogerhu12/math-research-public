@@ -1,0 +1,27 @@
+[
+  {
+    "shard_row": 2,
+    "body": "D060",
+    "degree": 45,
+    "i": 24,
+    "C_mm": 6.401754983058685e-16,
+    "preceding_csv_x_sha256": "6cb092ae37b7a26f7168a9d0d40fea72560838f3bdc6ed7609eabc904774be76",
+    "x_sha256": "7f194d8e1fd810178b92c618504d8bdd62989aee455782299fd3e77f533fdfcb",
+    "point_member": "points/a45/connection.json",
+    "point_sha256": "45f36281a4bf86344082e7ececea1fead16cf252aba3d4a8b67e96eb437c8f2c",
+    "contract": "61679b32ca778cc5aea0155826ee7734d2899d0f3bc0212e0ca4a3fe0af6a63f",
+    "state_member": "points/a45/states/7f194d8e1fd810178b92c618504d8bdd62989aee455782299fd3e77f533fdfcb.npz",
+    "state_member_sha256": "4b4dc096c3b4c02a9c6373eefd300fd39fa2a2afd60a36de6559ab6c3f35e7c1",
+    "G5": null,
+    "G3": {
+      "member": "points/a45/G3_force.npz",
+      "member_sha256": "1f2301eef78bd658c7b1d1d27623d3a480cab26bf5b063e0a4ae530a37634485",
+      "cursor": "points/a45/G3_force.json",
+      "cursor_sha256": "47194866c5be55a235102d2a28d08e091a8c0f3032eca03ab2adf847e1a66ad2",
+      "contract": "61679b32ca778cc5aea0155826ee7734d2899d0f3bc0212e0ca4a3fe0af6a63f",
+      "blocks": null,
+      "bank_row": null,
+      "gradient_sha256": "fc0b4c5ce7cc8a79f7d4143d02551451ff12773085ff249cba319615d1ae5ab0"
+    }
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "shard_row": 12,
+    "body": "D060",
+    "degree": 90,
+    "i": 1,
+    "C_mm": 7.113261686947201,
+    "preceding_csv_x_sha256": "a819e8d8cd744789b4f8f27cd5c5a2477cd5f1d43b5eecbfc5a2d4a9be7b91df",
+    "x_sha256": "ca8e7d1bbf5021f7ef10a3aad201807321be1d3a2bcf2e075cb55f5b70f5e109",
+    "point_member": "points/D150_h060-a90-i01/point_result.json",
+    "point_sha256": "a46ba7c79222bc4667ea2037317e505264e41ec1249da3c1fa53f8bca261e81d",
+    "contract": "34f76e42af44a2c752ace611e6a8aee1c3ea7558339044cd94debb2ab01ad490",
+    "state_member": "points/D150_h060-a90-i01/states/ca8e7d1bbf5021f7ef10a3aad201807321be1d3a2bcf2e075cb55f5b70f5e109.npz",
+    "state_member_sha256": "a17ee6a28c1c3342c20334632ceee87291d368bcf9140274e384c094a237443a",
+    "G5": {
+      "member": "G5_corrected/ca1453e2a3a8e4ea1b2808aa4929b73e93dcf179db78e8b4927bea8b7fff6585/source_block_556.npz",
+      "member_sha256": "9e7aeb05e540813068862bc56f2d662e5c2e710a50d33258945db909cc40a203",
+      "cursor": "G5_corrected/ca1453e2a3a8e4ea1b2808aa4929b73e93dcf179db78e8b4927bea8b7fff6585/cursor.json",
+      "cursor_sha256": "06f33034ecaeb62ca35e858564a9dc787f16edae2ff14e7c57777ef1908e80af",
+      "contract": "ca1453e2a3a8e4ea1b2808aa4929b73e93dcf179db78e8b4927bea8b7fff6585",
+      "blocks": 556,
+      "bank_row": null,
+      "gradient_sha256": "ae91739ec75a4bb080f35539d1742803427eb333541dd84c9050fbc9a148ff80"
+    },
+    "G3": null
+  },
+  {
+    "shard_row": 13,
+    "body": "D060",
+    "degree": 90,
+    "i": 2,
+    "C_mm": 6.803989439688623,
+    "preceding_csv_x_sha256": "ca8e7d1bbf5021f7ef10a3aad201807321be1d3a2bcf2e075cb55f5b70f5e109",
+    "x_sha256": "378b8b192b56698822a436a8dfcb75da959cc9e8d28198fbea668ca10d2126d5",
+    "point_member": "points/D150_h060-a90-i02/point_result.json",
+    "point_sha256": "43e7a0074c7d62890ef8c738add91fd82063e84bfa5970c3d07c912bf8498b6e",
+    "contract": "c705f0e4ebbdc8aa5f53f9eacfea97a9b158db589a5dcd7a89b93841feaab9f8",
+    "state_member": "points/D150_h060-a90-i02/states/378b8b192b56698822a436a8dfcb75da959cc9e8d28198fbea668ca10d2126d5.npz",
+    "state_member_sha256": "172ee3713d4e7130120f0e676702b70ea85f8ed46c2bdd2dbdbf1da5c8959d7f",
+    "G5": {
+      "member": "G5_corrected/b3109ee90feacf2b93d06d88c8e3f7dfe40210d96908100af055cabdec1b6540/source_block_556.npz",
+      "member_sha256": "f98d9b7c11d7638e8d4497818d83c223778a1b52f0c39530e2bb775e4e4a7840",
+      "cursor": "G5_corrected/b3109ee90feacf2b93d06d88c8e3f7dfe40210d96908100af055cabdec1b6540/cursor.json",
+      "cursor_sha256": "16355f18c7538c385834650038568babed55bfa470798989ce3c789daab2779d",
+      "contract": "b3109ee90feacf2b93d06d88c8e3f7dfe40210d96908100af055cabdec1b6540",
+      "blocks": 556,
+      "bank_row": null,
+      "gradient_sha256": "bf1fed1e1867ee7a76a8384b7d1d283eb8b6830b970dd0992f0cba65b9a02b2b"
+    },
+    "G3": null
+  },
+  {
+    "shard_row": 14,
+    "body": "D060",
+    "degree": 90,
+    "i": 3,
+    "C_mm": 6.494717192430054,
+    "preceding_csv_x_sha256": "378b8b192b56698822a436a8dfcb75da959cc9e8d28198fbea668ca10d2126d5",
+    "x_sha256": "91a8e8c9ac33b8fa66af392db259efe2eea9e18608420da4efb91d67b104c333",
+    "point_member": "points/D150_h060-a90-i03/point_result.json",
+    "point_sha256": "5e4f1cc08b406d616fed98f62d168776aab24a2b79aea23e98b1da06145f8ce3",
+    "contract": "819ffb375c8f895c44899e6063634c3bda58a70be03a3b7d220147910c58c0ed",
+    "state_member": "points/D150_h060-a90-i03/states/91a8e8c9ac33b8fa66af392db259efe2eea9e18608420da4efb91d67b104c333.npz",
+    "state_member_sha256": "63853d93ce1ceb78b54beb8889253e11d4a395a72359fc1168abc95b67f1a010",
+    "G5": {
+      "member": "G5_corrected/e8c76ea9afd7c9f99eb3525ae42df059f05c6576b12365dcf3286ff3c7248e15/source_block_556.npz",
+      "member_sha256": "cea15e4576e134ad69bb471e6a5f78ed52f925e0c1ad97e0373878f18ddd3e72",
+      "cursor": "G5_corrected/e8c76ea9afd7c9f99eb3525ae42df059f05c6576b12365dcf3286ff3c7248e15/cursor.json",
+      "cursor_sha256": "d09c762f9ddb78164f23910ca42d89dacf91a6770d1eb7908650438fd6543a67",
+      "contract": "e8c76ea9afd7c9f99eb3525ae42df059f05c6576b12365dcf3286ff3c7248e15",
+      "blocks": 556,
+      "bank_row": null,
+      "gradient_sha256": "c107cea5b26ef1d73c945c91b4ad251c8a8dd078b0f12d4809afe3fec057cf87"
+    },
+    "G3": null
+  }
+]

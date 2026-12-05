@@ -1,0 +1,12 @@
+[
+  {
+    "shard_row": 3,
+    "body": "H080",
+    "degree": 0,
+    "i": 0,
+    "C_mm": 8.977422205948898,
+    "x_sha256": "f43ac1624430255be02cceac77d3d8c762ac1129016da88a68a7a7a9f44065a3",
+    "provenance": "analytic natural A, zero coefficients",
+    "original_csv_document": "71145a5fe2f4c970f1969811c3fd37a90df58f8d53adef4250d1eb7ab801e98c"
+  }
+]

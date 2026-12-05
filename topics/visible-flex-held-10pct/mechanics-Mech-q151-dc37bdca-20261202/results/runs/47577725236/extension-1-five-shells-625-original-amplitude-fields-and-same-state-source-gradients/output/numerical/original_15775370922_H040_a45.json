@@ -1,0 +1,52 @@
+[
+  {
+    "shard_row": 24,
+    "body": "H040",
+    "degree": 45,
+    "i": 1,
+    "C_mm": 8.603362947367696,
+    "preceding_csv_x_sha256": "4ce0d6400ad7c1e577d32237e2fecd9c3db6493fd5c3f04f1cb8109bf5ad4b81",
+    "x_sha256": "612c652bb3b6328a7dda11fc6eb51eeada0bc0429f927815250cc608a24beeb9",
+    "point_member": "points/H150_h040-a45-i01/point_result.json",
+    "point_sha256": "f30482dd55c98e013a625e04ddee48f3b9373dbd73b801ffae79eca848db77d4",
+    "contract": "fdd6f95d69f85c98be87e0312ebb941eecf8abed4b1e792354f6a4873500078f",
+    "state_member": "points/H150_h040-a45-i01/states/612c652bb3b6328a7dda11fc6eb51eeada0bc0429f927815250cc608a24beeb9.npz",
+    "state_member_sha256": "e7f94cd03a85c54bb59464f53102abd9e15f48481b21e1be3d4cc9f08a456100",
+    "G5": {
+      "member": "G5_corrected/f38ca99c1aab06847e3b33cc54eeae87b24f367180453ec0a59f28a4292cdc39/source_block_556.npz",
+      "member_sha256": "bb952b042431cfe79e41aa73cbe6522c734cd60591e6b394124507497a408cec",
+      "cursor": "G5_corrected/f38ca99c1aab06847e3b33cc54eeae87b24f367180453ec0a59f28a4292cdc39/cursor.json",
+      "cursor_sha256": "3c94b928ac5b3fa50eff372fb5a09e965448ebb8a5a726fce664e0544f4e380c",
+      "contract": "f38ca99c1aab06847e3b33cc54eeae87b24f367180453ec0a59f28a4292cdc39",
+      "blocks": 556,
+      "bank_row": null,
+      "gradient_sha256": "1b9b508a57b70b3b4d6a5fb53dcc7820516369d1ccb8bbf8561854faabaa5ea1"
+    },
+    "G3": null
+  },
+  {
+    "shard_row": 25,
+    "body": "H040",
+    "degree": 45,
+    "i": 2,
+    "C_mm": 8.229303688786484,
+    "preceding_csv_x_sha256": "612c652bb3b6328a7dda11fc6eb51eeada0bc0429f927815250cc608a24beeb9",
+    "x_sha256": "b1d563e77126ce131e503aa1e1b92299d5396764d019a92ec48c184b982ad879",
+    "point_member": "points/H150_h040-a45-i02/point_result.json",
+    "point_sha256": "4c81c9b2e6d48297342fe805c05614f4497c492e9b618659da51ac622c65f127",
+    "contract": "1d8880b16380f61e388aa8c9e7bb92515be1b1c73a6902a69b26de2d9d0c64ea",
+    "state_member": "points/H150_h040-a45-i02/states/b1d563e77126ce131e503aa1e1b92299d5396764d019a92ec48c184b982ad879.npz",
+    "state_member_sha256": "e44317c3d8df5435f83fa599989d52ce459433bfcc87ce23fb89888cb2338294",
+    "G5": {
+      "member": "G5_corrected/8385044b7f358700acf59463b80e848a80061e57bbe5ca022c3334f0d56fca6f/source_block_556.npz",
+      "member_sha256": "4907b3ded60f8141d2a5472a7b510764703257ab9b8e9536dac29fdedc03a3dc",
+      "cursor": "G5_corrected/8385044b7f358700acf59463b80e848a80061e57bbe5ca022c3334f0d56fca6f/cursor.json",
+      "cursor_sha256": "7f294e64be8599ef2a62284e76b4146ed6cd868e70d8c896f97e2bbac95cf929",
+      "contract": "8385044b7f358700acf59463b80e848a80061e57bbe5ca022c3334f0d56fca6f",
+      "blocks": 556,
+      "bank_row": null,
+      "gradient_sha256": "bf3c246eed9cc3f97938d5bdf8e1b17b6cf14bd372d530da07aa01282a120ce0"
+    },
+    "G3": null
+  }
+]

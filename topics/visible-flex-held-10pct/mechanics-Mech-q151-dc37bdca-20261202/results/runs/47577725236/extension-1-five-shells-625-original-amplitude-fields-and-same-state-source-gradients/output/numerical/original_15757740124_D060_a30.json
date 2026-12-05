@@ -1,0 +1,77 @@
+[
+  {
+    "shard_row": 3,
+    "body": "D060",
+    "degree": 30,
+    "i": 1,
+    "C_mm": 7.113261686947199,
+    "preceding_csv_x_sha256": "41bf5a272d0128114e7ef6573cfb5fde2abce78fe6b3a68090a9f283a5027793",
+    "x_sha256": "d11782df9088975a8a504c562f167e4c52249b8a6ecfb9991f8c6c9235701dc6",
+    "point_member": "points/D150_h060-a30-i01/point_result.json",
+    "point_sha256": "0c6a5c58af6516336f09021e00216e359aa9315cefa7b61ea7a542715e1b9334",
+    "contract": "612c7531f4b20ac71af28a16360b787f4851db3b9f3428446c5f63ff7d3178ab",
+    "state_member": "points/D150_h060-a30-i01/states/d11782df9088975a8a504c562f167e4c52249b8a6ecfb9991f8c6c9235701dc6.npz",
+    "state_member_sha256": "1323db93a53ad0352d90beef8dfa39361607f080df68f9178717ce6d5e763af8",
+    "G5": {
+      "member": "G5_corrected/cec3c79a5de9047fd72b964cd9e74b3512df1f8c819e6975d833a9d2c05c0c4b/source_block_556.npz",
+      "member_sha256": "bef9e0a2629a27c756374d20647877e687f2183f3820384aeca1844a1c2c0c7a",
+      "cursor": "G5_corrected/cec3c79a5de9047fd72b964cd9e74b3512df1f8c819e6975d833a9d2c05c0c4b/cursor.json",
+      "cursor_sha256": "25e369ef21bf07e6b3cd3594f36d278f3ae1b81fa8a91d4200e080176251e7f4",
+      "contract": "cec3c79a5de9047fd72b964cd9e74b3512df1f8c819e6975d833a9d2c05c0c4b",
+      "blocks": 556,
+      "bank_row": null,
+      "gradient_sha256": "8ab045c699fb4ba32944c00d73945826f3473c55021fa2dce3bdab7feb015154"
+    },
+    "G3": null
+  },
+  {
+    "shard_row": 4,
+    "body": "D060",
+    "degree": 30,
+    "i": 2,
+    "C_mm": 6.8039894396886265,
+    "preceding_csv_x_sha256": "d11782df9088975a8a504c562f167e4c52249b8a6ecfb9991f8c6c9235701dc6",
+    "x_sha256": "dcc69adcb91e19c4e25df856541a566b4584d20485d6abda5dac5487f7dcc220",
+    "point_member": "points/D150_h060-a30-i02/point_result.json",
+    "point_sha256": "3858ec24406756a4a93ca54c765e08ef58c5c1693e67bf0db2ec75cd379d669d",
+    "contract": "3bb4c2f1cbf12a58a3f5ed46089d30e3ae81fdb8811cd540fdabcde762468efa",
+    "state_member": "points/D150_h060-a30-i02/states/dcc69adcb91e19c4e25df856541a566b4584d20485d6abda5dac5487f7dcc220.npz",
+    "state_member_sha256": "8c15f6aa93ad8a7826c3edfb061e1f81934ade26afbbb324dcc2d216bde867dc",
+    "G5": {
+      "member": "G5_corrected/1c7c738dbc9d7933ca2840185f55a1634ee0602855a3f7153406579eb1fae72c/source_block_556.npz",
+      "member_sha256": "79bd1ca7697c5e419a07e60e1106aef0e92fc35a074acce888ea766c2fb7d36b",
+      "cursor": "G5_corrected/1c7c738dbc9d7933ca2840185f55a1634ee0602855a3f7153406579eb1fae72c/cursor.json",
+      "cursor_sha256": "5ee064b60d173df392d52d59418ab50f5de37f407765353baf23548ae72fce2c",
+      "contract": "1c7c738dbc9d7933ca2840185f55a1634ee0602855a3f7153406579eb1fae72c",
+      "blocks": 556,
+      "bank_row": null,
+      "gradient_sha256": "3970d3a390ccc5515669c635e0d247568e7e7a9817daa8c1173515fa2bf8cd82"
+    },
+    "G3": null
+  },
+  {
+    "shard_row": 5,
+    "body": "D060",
+    "degree": 30,
+    "i": 3,
+    "C_mm": 6.49471719243005,
+    "preceding_csv_x_sha256": "dcc69adcb91e19c4e25df856541a566b4584d20485d6abda5dac5487f7dcc220",
+    "x_sha256": "18d807c1abea1607a831baebca13b7f797d785f777c40268adb6fa182de043d2",
+    "point_member": "points/D150_h060-a30-i03/point_result.json",
+    "point_sha256": "f98a2f29b8da21148c5878703cc66c9e8d5b4401447c619ddac0962f6417620b",
+    "contract": "073edd9086bcaaa6131d5638120bcd3ec093b2c76331216ab9ca0a02a2d69ba8",
+    "state_member": "points/D150_h060-a30-i03/states/18d807c1abea1607a831baebca13b7f797d785f777c40268adb6fa182de043d2.npz",
+    "state_member_sha256": "e68eba934ab62ad57717935c0c378e3c75a55f53a56322e13fa6c986ea68239c",
+    "G5": {
+      "member": "G5_corrected/d41f96e3094655971540873c147f485ceb355fecaadc40c76f6f443ef033f5d7/source_block_556.npz",
+      "member_sha256": "198a138fff1b70dbb0e27e52a1704ca4cc53b09115e75c48c6b98c15cc7cb498",
+      "cursor": "G5_corrected/d41f96e3094655971540873c147f485ceb355fecaadc40c76f6f443ef033f5d7/cursor.json",
+      "cursor_sha256": "bfcb6c3108e3809fa668515b97d46d714ab0a2f24493ca59101ab7038f78aa64",
+      "contract": "d41f96e3094655971540873c147f485ceb355fecaadc40c76f6f443ef033f5d7",
+      "blocks": 556,
+      "bank_row": null,
+      "gradient_sha256": "c3b6bb6e8c4036df43df508ac5410cba66d57e11593037644b630fe77d98ed1b"
+    },
+    "G3": null
+  }
+]
