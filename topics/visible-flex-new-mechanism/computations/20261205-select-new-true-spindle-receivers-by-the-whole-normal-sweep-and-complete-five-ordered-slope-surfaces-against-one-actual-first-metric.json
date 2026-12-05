@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r939_select_receiver_dimensions_by_all_five_real_support_displacements_then_fit_ordered_spatial_worlds_and_their_two_material_coordinates_to_the_initial_immersion.py",
-  "source_git_blob": "83913710063c9fcd19c1b2b7f486eb320c04d8e8",
+  "source_git_blob": "0c76906e6da407f412226da6ca5a974a1ee408fc",
   "dependency_blobs": {
     "scripts/r938_design_one_hairpin_receiver_with_distinct_isometric_spindle_caps.py": "7f133675ad58410ce6f3bcc9ef98c5ef72433369",
     "scripts/r938_fit_the_full_torsion_and_register_a_single_closed_position_to_each_true_spindle_disk.py": "c7dd9ccb05245b33d40c4bf04e3a6ee66ebcdd73",
@@ -25,7 +25,7 @@
     "scripts/r939_select_new_polar_heights_by_both_actual_mirror_paths_and_two_annular_areas_then_move_all_five_spatial_fields_against_one_true_metric.py": "1da012285489907b8982fbd9b7f56d180b868c11",
     "scripts/r939_construct_an_enlarged_final_round_receiver_and_a_new_initial_nonround_receiver_on_the_same_intrinsic_disk_with_guarded_physical_center_collars.py": "4928cbe10e777ebcd34e0b8b655b3564679ed3e0",
     "scripts/r939_recover_outer_height_and_bearing_by_two_ordered_inverses_and_differentiate_the_same_cartesian_jets_in_both_material_and_shape_variables.py": "c72f29e0106659b6769b171f16c009584a652d1f",
-    "scripts/r939_repair_horizontal_convexity_and_upper_rolling_center_turns_on_the_actual_integrated_slope_surface_with_clamped_global_spatial_controls.py": "bf7567efe5fe3f5d49a53528dac83fbc889f9461",
+    "scripts/r939_repair_horizontal_convexity_and_upper_rolling_center_turns_on_the_actual_integrated_slope_surface_with_clamped_global_spatial_controls.py": "069baa7694554045aa96630daa1e95d443913235",
     "scripts/r939_close_every_normal_angle_between_two_new_true_rolling_center_cuts_by_ordered_bounded_vertical_normal_components_and_one_periodic_support.py": "ae7aa02d936b1c6feadda98dcbe24e482db32709",
     "scripts/r939_compare_five_enlarged_spindle_receivers_on_true_outer_height_and_bearing_and_jointly_move_the_spatial_and_material_tensors.py": "09259e9e9a953e7e08759a581fa91952b4a401b7"
   },
@@ -97,7 +97,7 @@
       ]
     }
   ],
-  "scope": "A new fixed intrinsic cap radius and cut, an actual terminal round disk and five complete altered polar centers. Preserve both original material collars through larger clearances and compare at actual outer height and position bearing. Build four spatial cells, apply successively consistent positive turning bounds, and use closed-form spatial and material derivatives of each actual six-jet; retain the grids and both hard-path directions. No previously measured pair is reoptimized.",
+  "scope": "Choose entirely new receiver geometry at both hard ends through all five exact angular displacement families. Construct a single twice differentiable spatial support from integrated bounded slopes, repair the same real shape, and compare two complete material registrations with their respective real first-frame tensors.",
   "bounded_slopes": {
     "r": 0.36,
     "angular": 16,
