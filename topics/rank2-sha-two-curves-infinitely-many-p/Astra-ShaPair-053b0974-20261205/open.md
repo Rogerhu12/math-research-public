@@ -503,3 +503,6 @@ R99 mixed方向虽能由同三global右Galois自同构实现，但真实relative
 ## O100：同一固定definite form的真正principal导数
 
 R100已把原signed tree的cofinal样本精确置于一个固定非零、globally Gaussian normalized的disc3 Brandt函数，并证明cofinal条件检测原product阶。现须识别这个**同一**fixed old vector的Hecke/toric结构及其principal导数。有限Brandt集并不使原p-adic标签成为有限状态；某非principal环类period非零也不控制原principal导数。后续谱分解须保原标量、old phases及全部有限分量。
+
+
+原第一层W₁的cross-study必要条件已与R28 usual Fitting逐项接好。接下来要排除cofinite双bad，须同一original row的二/三次完整tame矩对任意有限excluded study set外给非零。第一矩原本无条件消失；旧局部Gauss范数、某别的toric向量或finite q验证不能替代此水平非零。

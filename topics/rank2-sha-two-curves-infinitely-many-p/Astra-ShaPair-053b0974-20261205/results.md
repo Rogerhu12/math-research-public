@@ -391,3 +391,9 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ## R100：原signed交叉迹的固定判别式三Brandt测试
 
 完整证明：[cofinal signed discriminant-three test](results/R100-cofinal-signed-discriminant-three-brandt-test.md)。原Hermitian plane $D=\operatorname{diag}(548,876)$ 的SU是 $B=(-1,-30003)$ 的norm-one group，ram恰3与∞。同一两原old Jacobi截面给固定有限Brandt集上的非零函数f；所有大split p与固定 $J\mid j$，真实 $W_j(c)=C_0c_{137,p,j}c_{219,p,j}f(d_c)$，标量在每p的cofinal层恒定、跨p仅取固定有限非零集合。完整Heisenberg符号和局部support，辅助binary Weil的rational scalar及∞正weight均逐项核，未丢相位。一次strong approximation和有限非回退图混合证明整个fixed finite set有同一Gaussian归一。principal tame和保全部p−1项及两squareclass；cofinal层I^r条件与原Mellin product的T^r等价。定理不声称f为单个Hecke特征向量，也未给原principal第一导数非零。
+
+
+### R99 补充：同一第一层树的跨study完整tame范数
+
+完整证明：[tame study prime](results/R99-supplement-a-tame-study-prime-on-the-original-first-level-tree.md)。任大split辅助q及大split study l≠q，l^a|q−1，原W₁沿C_(l^a)完整fibresum为w。两原R28 raw Robert向量、R32完整偶角色谱及R36原primitive向量给精确
+$(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{219}^\sharp$，保usual finite elementary divisors各两份。doublebad迫I^16和w mod l∈I⁴；完整深度二/三次ordinary矩分别有l^⌈a/6⌉、l^⌈a/12⌉整除。Gauss-radius证明未把mod l结论外推。**一阶矩的l^⌈a/4⌉整除已经无条件**（baseline I⁸），不能靠它的非幂求成功素数。上述均是同一Gaussian原row，不曾更换研究曲线或Selmer条件；二三矩的无限非零供给仍缺。

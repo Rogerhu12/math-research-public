@@ -376,3 +376,6 @@ R99 identity test以centered三个差分为准，真实反射距离是 $\log_\ka
 
 
 R100的辅助SL2与原SU须区分：前者用于清理scalar determinant并贡献∞的s，后者在∞固定Gaussian。J先含4与固定old modulus群指数，s_+是square才免binary quadratic scalar。b_p只对固定p的cofinal j恒定，跨p不能擅称同一个b_*；一个固定p的图遍历只用于整体Gaussian归一。ordinary limit在其自身π位取，不能转作另一study l处的极限。扩展到B×时各old局部中心−1的符号也不能由全局−1固定直接抹去。
+
+
+R99跨study公式在完整Gaussian group ring成立后才移至l。R36从principal角色扩到q层odd-primary tame时，moving conductor恰一、old split quadratic类型、3处rational uniformizer及dyadic μ4逐核；不漏q−1或临时除以l。I⁸基线已足第一矩l^⌈a/4⌉，所以必须研究二三次矩。I^16给Gauss disk radius l^(−a/12)，不是默认可开四次根得到整I⁴全深结论。

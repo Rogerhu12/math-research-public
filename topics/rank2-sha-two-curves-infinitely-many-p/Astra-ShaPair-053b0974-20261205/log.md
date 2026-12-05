@@ -562,3 +562,8 @@ root全文读e7cc4607，global此前独审；逐核centered translate、δ²原�
 ### 2026-12-05 23:31:29 UTC — 同一原交叉迹的固定disc3 Brandt函数
 
 root完整取读7ac13152，original独立全文审通过；再逐式核global splitting、真实D比、p侧Heis support与a=0 scalar、binary Weil∞生成元、cofinal unit-root limit。root亲读Wei Zhang(11.1)作者PDF完整式与有理theta不变，Voight已刊Th28.5.3明确S={∞,p}并补引用；Borade等2025 §4.1已核。固定p的nonbacktracking谱只用于遍历所有old Brandt值。未把所有p的b_p改成统一scalar；B×扩展的old中心character仍另审。前项identity test推10237274dba13fccb52ba207d7460ffa9f70a8f4；其上一日志分钟按clock校正为23:30。原生probe仍502，实际私pull恢复继续。
+
+
+### 2026-12-05 23:33:36 UTC — 原第一层完整tame范数与二三次深矩
+
+root完整取读3a9164e7，global已独核R28/R32/R36全tame局部因子；root复核s_d两倍、完整character Fourier inversion及原Gaussian全环身份。原一阶矩方案已改正：baseline I⁸即给同一第一矩，真正额外二三阶估值由b(T)b(−T/(1+T))²的Gauss norm推出。未把非principal或另一q位非幂当本题供给。R100已推3d8d1ac74f920d7662478e26da5b0afa018a2d09；其B×中心角色和精确CM谱另行审稿。
