@@ -1,0 +1,15 @@
+# Twenty-four spatial shape changes reduce three unmarked closed spectral gaps
+
+Each of the three active physical frames accepted eight spatial changes. Every accepted step reduced the current unmarked quotient on both triangulations. The fine terminal quotient fell from 1.037196112 to 1.031794384, and its largest sampled absolute principal curvature fell from 3.229210 to 3.078790. The preceding seven half-time trials had been rejected.
+
+| Time | Coarse / fine final quotient | Coarse / fine material error | Coarse / fine sampled absolute curvature | Final fine signed ball penetrations $(-,+)$ |
+|---:|---|---|---|---|
+| .5 | 1.008382781 / 1.009537419 | .849439 / .846196 | 2.840181 / 2.844497 | $-1.80623\,10^{-6}$, $+1.56294\,10^{-5}$ |
+| .820281918 | 1.023333931 / 1.025460984 | 1.045937 / 1.066008 | 2.830800 / 2.837535 | $-1.26626\,10^{-4}$, $-2.88100\,10^{-6}$ |
+| 1 | 1.029267555 / 1.031794384 | .906946 / .905680 | 2.875705 / 3.078790 | $-9.81740\,10^{-5}$, $+9.20370\,10^{-5}$ |
+
+The half-time negative-side penetration dropped from .000491592 to a negative value. The terminal positive-side penetration increased from .000041302 under the permitted per-step ball budget. The accepted fields thus improved the measured curvature and closed variational comparisons while leaving a positive terminal rolling-ball deficit. The smooth physical spectrum, every-time common metric and complete reach remain open.
+
+The new local model enforces a separate first-order upper bound on the near-worst curvature branches of each grid. If $k_j$ is the old absolute curvature at a selected point and $K$ is that grid's old maximum, its directional rise is bounded by $.62(K-k_j)$. Two separate focal epigraphs, the fixed-reference material spectrum, ordered ball rows and closed spectral shape loads remain in the model. The reported quotient uses the stronger convex-domain Crouzeix–Raviart correction $c=1/\pi^2+1/48$.
+
+Run 47566470687, job 145819243281, used 408.999199441 scientific seconds and 96 new closed spectral pencils. All 24 accepted coefficient arrays, matrices, retained upper-cap displacements, both actual source two-jets at all three times and the two final closed meshes at each time are in artifact 15953005064, 75,285,034 bytes, SHA256 `ca6409261e875937c132d393cc60f4c22d7a49145eddf20f3f0fdca7b9a4b8a7`. Every time shares the corrected actual initial induced metric. The continuous evaluator reads the preceding 15 plus four physical changes and then these 24 spatial fields in their saved order. [Full physical definition](../computations/20261205-complete-nine-time-spindle-and-common-material-definition-with-twenty-four-additional-accepted-closed-spectral-shape-layers.json) · [Actual shape model](../scripts/r939_continue_the_actual_closed_spectral_spindle_from_four_accepted_physical_steps_with_one_sided_focal_rows_for_each_mesh.py) · [Preceding four changes](2026-12-05-47565476485-the-first-four-physical-steps-lower-the-closed-intrinsic-spectral-discrepancy-on-both-spindle-meshes.md)
