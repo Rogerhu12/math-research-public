@@ -234,5 +234,6 @@
       1.34,
       1.44
     ]
-  }
+  },
+  "recovery": "The first trigger stopped at config resolution before loading geometry or doing any new numerical work."
 }
