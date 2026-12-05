@@ -1,0 +1,8 @@
+{
+  "source_commit": "89a8ee91bbd870c995a9b3ad68c790a539572bee",
+  "retained_current_manifest": "results/runs/47574088671/extension-1-contact-H060-read-both-real-out45-releases-and-original-stopping-fields/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 11120,
+  "tracked_directory_before_bytes": 199862843,
+  "registry_sha256": "831eb7471053f5339df0e0a84a9ed2153c230eb136eee815ff5777f713ca067a"
+}

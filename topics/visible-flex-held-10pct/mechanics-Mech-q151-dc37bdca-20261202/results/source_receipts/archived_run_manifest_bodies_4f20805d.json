@@ -6909,6 +6909,14 @@
       "producer_script": "amplitude_half_fields_shared_material_midpoint_sources_4f20805d.py"
     },
     {
+      "path": "results/runs/47553641714/extension-1-H080-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/run.json",
+      "bytes": 11120,
+      "sha256": "9a86bf4fd24e8368311d2f6440a07cd9a2712fd790196f4ea683b306c3cacb3f",
+      "git_blob": "9f99cd25da4293b8776ab8a36fde775d3187f5e3",
+      "source_commit": "89a8ee91bbd870c995a9b3ad68c790a539572bee",
+      "producer_script": "amplitude_half_fields_shared_material_midpoint_sources_4f20805d.py"
+    },
+    {
       "path": "results/runs/47556082584/extension-1-H010-actual-30-low-amplitude-joint3735-static-full-phase-section/run.json",
       "bytes": 118494,
       "sha256": "1b0754bbf93b078287aad06450442e8a8735554b61dedf74fc045520f119b1f6",
