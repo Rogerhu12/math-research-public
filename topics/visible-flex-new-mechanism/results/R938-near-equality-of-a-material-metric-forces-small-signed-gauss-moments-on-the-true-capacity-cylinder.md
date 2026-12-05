@@ -99,3 +99,26 @@ $$
    +m\max(1,L_0/\pi)\sqrt{E_\alpha-4\pi^2/C_+}\right] .
 $$
 The constants refer to the known physical parametrization independently of the unknown rotational registration.
+
+## Computing an upper bound without a true capacity derivative
+
+Work entirely in a known physical chart on $D_0=[0,L_0]\times S^1$. Suppose $\mu^2{\rm Id}\le I\le\Lambda^2{\rm Id}$, the conductivity eigenvalues are in $[1/\kappa,\kappa]$, and the physical area is at most $A_0$. One may take $\kappa=\Lambda/\mu$, or use sharper separate bounds on the anisotropy. Then $L_0/\kappa\le T\le\kappa L_0$. Write
+$$
+ q=\frac{\kappa-\kappa^{-1}}{\kappa+\kappa^{-1}}.
+$$
+Choose $0<\theta\le1$ with $q18^\theta<1$ and define $p_0$ by $1/p_0=(1-\theta)/2+\theta/4$. Put $a_0=p_0/2-1>0$ and $C_0=[L_0(1-q18^\theta)]^{-1}$. For every $\beta>0$, choose $c=-\log\beta$ in (3). Then
+$$
+ H_4^4\le(4/e)^4
+ \left[\frac{\beta A_0}{2\pi T}
+ +\frac{\beta^{-a_0}}{a_0^4}\frac{\Lambda^2L_0}{T}
+ \left(\frac{TC_0}{\mu}\right)^{p_0}\right]. \tag{4}
+$$
+All constants here concern the known chart. They can be poor on a highly distorted chart. The true modulus in (3) and (4) can be bounded on the preceding interval or the narrower trial-energy interval $[2\pi/E_w,E_\alpha/(2\pi)]$.
+
+For the proof, the gradient projection on the doubled rectangle has $L^2$ norm one. The $L^4$ bound 18 also holds on complex vector fields: the real scalar multiplier bound for each $H_\omega$ extends to complex scalars by averaging the fourth powers of its real projections over a constant phase, and the same component estimates apply. Interpolation yields $\|\Pi\|_{L^{p_0}\to L^{p_0}}\le18^\theta$. After odd reflection of $v-z/L_0$, the vector field $b=dv$ satisfies
+$$
+ b=dz/L_0+\Pi\bigl[{\rm Id}-2A/(\kappa+\kappa^{-1})\bigr]b.
+$$
+The multiplier in brackets has norm at most $q$. Its Neumann series gives $\|dv\|_{L^{p_0}(D_0),\mathrm{avg}}\le C_0$. Now let $\omega=T^2|\nabla_Iv|^2$. On $x\le1$, $x|\log x|^4\le(4/e)^4$. On $x\ge1$, $x|\log x|^4\le[4/(ea_0)]^4x^{1+a_0}$. Use these at $x=\omega/\beta$, together with $\omega\le T^2|dv|^2/\mu^2$ and $dA\le\Lambda^2 dz\,du$, in the defining integral for $H_4$. This proves (4).
+
+Consequently (3), (4) and the two trial-energy corrections can be applied without a computed true harmonic potential. They require verified bounds in one explicit physical chart, energies and signed moments of the explicit trial fields, and a bound on the physical integral of $K^2$. All of these are integrals or pointwise inequalities on the given surface and its prescribed test functions.
