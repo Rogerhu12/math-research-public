@@ -1,0 +1,8 @@
+{
+  "source_commit": "0b7b68d7e980d9ccf53d78cd862fcc0fb79722bb",
+  "retained_current_manifest": "results/runs/47548385341/extension-1-contact-H060-fixed80-4197-actual-second-trial-group-from-accepted-7a7edd/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 6485,
+  "tracked_directory_before_bytes": 197726450,
+  "registry_sha256": "ae33457829a63c69357287ec1bdb797114c230fd1b67535a079ab634ac394420"
+}
