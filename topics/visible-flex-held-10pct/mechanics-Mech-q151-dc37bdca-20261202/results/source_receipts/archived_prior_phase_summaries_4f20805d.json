@@ -141,6 +141,36 @@
       "producer_script": "amplitude_H010_actual_zero_face_history_4f20805d.py",
       "retained_curve": "results/runs/47462810417/extension-1-H010-own-45-degree-zero-face-actual-outgoing-and-return-history/output/phase_history.csv",
       "retained_curve_sha256": "915515e02de4a337c2574b4a35aac2656754d3b5300f9629d5bca3b4f3bdb6d8"
+    },
+    {
+      "path": "results/runs/47470335805/extension-1-H060-fine-return135-from-measured-137p5-and-stopped30-to-original-zero/output/path_summary.json",
+      "bytes": 667466,
+      "sha256": "6d8a49bef98cb63235b3ada85c8ad9214cd5bbc5e7530fb1f268d38b11db5110",
+      "git_blob": "8816b82f21e50922b8e0df10a86c3782eacc9e97",
+      "source_commit": "3e717669cc89f0b700114662c9f325433d274f72",
+      "producer_script": "amplitude_H060_fine_return135_actual_same_control_corrector_4f20805d.py",
+      "retained_curve": "results/runs/47470335805/extension-1-H060-fine-return135-from-measured-137p5-and-stopped30-to-original-zero/output/phase_history.csv",
+      "retained_curve_sha256": "1f2bb07b0ba793fd426c08071bceb29a0c06e69e261509e00054afdeb6082eee"
+    },
+    {
+      "path": "results/runs/47481123765/extension-1-H020-return155-actual-iteration3-mapped-current-source/output/path_summary.json",
+      "bytes": 355657,
+      "sha256": "0afbe28595f14acb79ed1515074b327edca9ee2e7a085927d09b2c90a7bba84e",
+      "git_blob": "4cd4542707233c297108443c039b939a8a098175",
+      "source_commit": "3e717669cc89f0b700114662c9f325433d274f72",
+      "producer_script": "amplitude_actual_H020_H080_return_registered_source_4f20805d.py",
+      "retained_curve": "results/runs/47481123765/extension-1-H020-return155-actual-iteration3-mapped-current-source/output/phase_history.csv",
+      "retained_curve_sha256": "467547ca42d2a4a5bd7a0c16cf08148fcbe7b9eba4c81116a523ad6618fdf1e6"
+    },
+    {
+      "path": "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/path_summary.json",
+      "bytes": 706469,
+      "sha256": "0f5db205c7d804f70ae66a55d11d659a6c74e7a9742ac8dabc71b8d99c7ce373",
+      "git_blob": "3a40ec5424c62db3af10153cac8bdd6f5d8a5bff",
+      "source_commit": "3e717669cc89f0b700114662c9f325433d274f72",
+      "producer_script": "amplitude_H060_fine_actual_return17p5_registered_source_4f20805d.py",
+      "retained_curve": "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/phase_history.csv",
+      "retained_curve_sha256": "7d9620ddabb5a042b46839d1ee0bdd7ee7b47b64390acff7f4a2336781802948"
     }
   ]
 }
