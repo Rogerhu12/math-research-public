@@ -2,6 +2,7 @@
 import json
 import sys
 from pathlib import Path
+from functools import lru_cache
 import numpy as np
 from numpy.polynomial.legendre import leggauss
 from scipy.optimize import brentq, minimize_scalar
@@ -18,6 +19,7 @@ CU,AU,DU,IU,unused=parent.cap(1.)
 Q=parent.Q
 NROLL=4
 
+@lru_cache(maxsize=32768)
 def rate_params(th,th1,keep,limit):
     V=(th1-th+keep)/(2*np.pi)
     alpha=np.arcsin(V)
