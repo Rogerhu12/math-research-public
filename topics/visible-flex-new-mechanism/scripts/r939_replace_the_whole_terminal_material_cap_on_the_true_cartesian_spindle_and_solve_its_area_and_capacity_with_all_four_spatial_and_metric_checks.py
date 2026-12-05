@@ -38,6 +38,19 @@ def material(Y,G):
     return float(abs(mu-1).max()),[float(mu.min()),float(mu.max())]
 
 
+def antipodal_cap_witness(S,h,H,alpha):
+    # Source plus horizontal half-turn plus reflection in the waist gives each true spatial antipode.
+    a=np.linspace(0,alpha,41)
+    x=S*cap.integrals(a,h)[0]
+    z0=H-S*h*(1-np.cos(a))
+    y=S*h*np.sin(a/h)
+    z1=H-S*h*(1-np.cos(a/h))
+    radii=np.stack((np.hypot(x,z0),np.hypot(y,z1)))
+    axis,j=np.unravel_index(np.argmax(radii),radii.shape)
+    return dict(radius=float(radii[axis,j]),alpha=float(a[j]),axis=int(axis),
+                point_before_yaw=([float(x[j]),0.,float(z0[j])] if axis==0 else [0.,float(y[j]),float(z1[j])]))
+
+
 def score(gram,bend,dn,da,dc,ball,op):
     v=np.array([gram,max(0.,bend-op['B']),max(0.,dn-1.),abs(da),abs(dc),max(ball,0.)])
     return float(np.asarray(op['weights'])@v)
@@ -127,6 +140,8 @@ def main():
             probes.append((x[0],.5*x[1],'half_height'))
     for h in op['fixed_height_probes']:
         probes.append((h,0.,'anisotropy_only'))
+    for h,l in op['visible_separation_probes']:
+        probes.append((h,l,'larger_diameter'))
     probes.insert(0,(w.cap.h,0.,'original'))
     with np.load(folder/'joint-independent-material-4-0.npz') as orig:
         idx=choose_samples(orig,op['material_points'])
@@ -153,9 +168,9 @@ def main():
             merit=score(gram,bend,max(dval),da,C/C0-1,ball,op)
             values.append(dict(shift=shifts[k],angle=phi,gram=gram,mu=mu,energy=dval,merit=merit))
         row=dict(h=h,lift=l,origin=origin,area_error=da,capacity_error=C/C0-1,curvature=bend,
-                 pole_height=w.pole+l,cloud=cl,phases=values,min_jacobian=model.lower_jacobian(h))
+                 pole_height=w.pole+l,cap_witness=antipodal_cap_witness(w.cap.S,h,w.pole+l,w.cap.alpha),cloud=cl,phases=values,min_jacobian=model.lower_jacobian(h))
         emit('physical_candidate',row)
-        if w.pole+l<op['terminal_pole_floor']:continue
+        if row['cap_witness']['radius']<op['terminal_cap_radius_floor']:continue
         for q in values:
             if origin=='original' and q['shift']==0:before=dict(row,**q)
             tested.append(dict(row,**q))
