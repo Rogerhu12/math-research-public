@@ -25,9 +25,13 @@ jobs:
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-moment-endpoint/
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-physical-mixed-potential.mjs
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-exact-384-mixed-cap-input.json
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.22.3'
       - name: Select exact Q384 trial and check altered metric amplitude
         working-directory: topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-moment-endpoint
         run: |
+          node --version
           node select.mjs "$RUNNER_TEMP/positive-end" design
           node select.mjs "$RUNNER_TEMP/positive-end" amplitude
       - uses: actions/upload-artifact@v4
@@ -64,6 +68,9 @@ jobs:
         with:
           name: positive-Q384-endpoint
           path: ${{ runner.temp }}/positive-end
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.22.3'
       - name: Verify true signed positive comparisons
         working-directory: topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-moment-endpoint
         env:
