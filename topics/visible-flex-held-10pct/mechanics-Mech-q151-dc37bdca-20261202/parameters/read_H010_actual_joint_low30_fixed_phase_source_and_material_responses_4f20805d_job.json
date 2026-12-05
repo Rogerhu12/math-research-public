@@ -1,0 +1,14 @@
+{
+  "name": "H010-read-own-measured-3735-low30-field-and-material-responses",
+  "script": "receive_H010_low30_actual_joint_field_or_last_iterate_4f20805d.py",
+  "args": [
+    "--registration",
+    "parameters/read_H010_actual_joint_low30_fixed_phase_source_and_material_responses_4f20805d.json",
+    "--sha256",
+    "f7d3682d65736cfb41091749ffda5b72dedd2662f4e41a9a191c427180beabcf",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
