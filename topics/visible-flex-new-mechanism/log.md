@@ -246,3 +246,9 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 2026-12-05 16:02 UTC｜[用真实闭路载荷改变整张旋转场](notes/2026-12-05-47539107317-changing-the-whole-spindle-rotation-by-its-binding-circulations-halves-the-position-obstruction-on-the-working-graphs.md)，47539107317四步把工作图最坏分量 .133492 降到 .068781，两独立图降到 .061118/.078509。实际闭面的同一度量误差仍约 .185，两号法球和主曲率尚未通过。
 
 2026-12-05 16:17 UTC｜47540372047/47540045443。[20图的整三维位置周期](results/R939-one-balanced-vector-flow-encloses-the-joint-three-dimensional-spindle-position-error-on-each-of-twenty-anchored-graphs.md)以整流和有向原始解夹住最优量，全宽<3.32e−9；[十二个有限空间模型](notes/2026-12-05-47540045443-two-finite-physical-spindle-steps-reduce-the-fixed-metric-error-on-all-five-layouts-and-increase-both-held-bending-peaks.md)两取，五网真实固定g误 .182910/.182811/.183500/.184174/.183790，两独网弯曲/球穿反升。下一改上帽实际刚姿与真实接带。
+
+### 2026-12-05 16:23 UTC — root / Astra-new-mechanism-4fe8b2c7-20261202
+- Native117公私16:14:18实际pull，四实际头README/QUEUE原pin；92a7ec3e/6c3cdce6，下一16:40、绝限17:14:18。
+- [新物形材料审计](notes/2026-12-05-47540468872-retains-the-new-physical-movie-complete-jets-and-stops-before-solving-at-an-oriented-second-form-audit.md)保16678完整源点，法号门停0LP；47541106865恢复原点续算，原料重包47.96MB，保同初g及两端全谱载荷。
+- 独核精确初C²全管85342916及向量势/固定g完整reach凸门afd01a5e；没有把初体或有限网误当全族。
+- cap原¼下硬姿被同对路径/弦ε>.012严排，改真腰/肩；exact异向实块与global真实硬帽刚姿并行。完整恢复15f01b35，H a82e7756；全题未完继续。
