@@ -1,5 +1,9 @@
 # 研究日志
 
+## 2026-12-05 改变已证阻断的强内侧真实曲率，再联合实体容量与极间弧
+
+按[新两整球族配置](computations/registered-new-curvature-matched-inner-elbows-capacity-and-polar-paths-20261205.json)把真脊速改为 $1+\delta Rk+(E-\delta R\Theta)b/L$，紧端原强负区域的实际弯半径从2.04变为 $r+a(R-a)/r$，精确取展开端对应的最小高斯曲率。原任重标3ppm排除只属改形前的物像。第一组同旧连续$E(t)$配真实面积根，第二组允许改变直中段高度，按面积显式解出，再联合全圆Dirichlet容量和实际极间弧；独立对偶容量、曲率、双法球及新参考的全场Gram都按新真物体实付，初末九帧全部可恢复。0旧几何重跑。
+
 ## 2026-12-05 恢复双极保角图并在同一个真实球族上联合改形
 
 [新完整配置](computations/registered-joint-physical-harmonic-elbow-family-with-one-complete-metric-20261205.json)按官方47464918154归档恢复9张极图，核26089字节的摘要 SHA256，零重复Laplace解。保严格首径母体 $D_0<7.052653$，所有后续相每帧释放45个笛卡尔环境控制，所有帧（含首帧）各有42个全球正三角重标系数。每材料站点一个公共参考尺度同时作用各时相/各方向的两侧完整二次型；4个新线性极小化方向，每向最多5真幅。真实曲率、两有序法球、初末两类位移与两套独立全图均实读；新形若只有有限保护则单列全域有向管下界。此前仅外部保角变形的负结果独记[474649](notes/2026-12-05-47464918154-global-harmonic-charts-on-nine-elbow-spheres-and-their-first-true-conformal-world-deformations.md)。
