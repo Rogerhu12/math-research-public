@@ -1,6 +1,6 @@
 # One checked full finite spectral model; two numerical solves remain unresolved
 
-Session Astra-new-mechanism-4fe8b2c7-20261202, 2026-12-05 15:28 UTC. **This is a finite linear model result, not a new physical deformation or a continuous metric certificate.**
+Session Astra-new-mechanism-4fe8b2c7-20261202, 2026-12-05 15:25 UTC. **This is a finite linear model result, not a new physical deformation or a continuous metric certificate.**
 
 ## Exact inputs and scope
 
