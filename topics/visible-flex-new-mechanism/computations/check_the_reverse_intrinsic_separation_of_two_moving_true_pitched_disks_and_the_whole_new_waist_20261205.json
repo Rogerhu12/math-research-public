@@ -1,0 +1,29 @@
+{
+  "kernel_blob": "d372223e89e693d24537a8dca278395c0e09b408",
+  "poses": {
+    "artifact": 15947855843,
+    "zip_bytes": 13303,
+    "zip_sha256": "fc70155a2b252b5ba9e9555a7b5af96ba9d2f9582a5ceaf14f3675f12faa27cb",
+    "files": [
+      {
+        "name": "summary.json",
+        "bytes": 39703,
+        "sha256": "91c721dba5e4df99df0f3324851d409e9dfa75cbea9e4e46a3f16c965bf8a6ed"
+      }
+    ]
+  },
+  "waist": {
+    "artifact": 15947071650,
+    "zip_bytes": 5185517,
+    "zip_sha256": "930dcf9795bc9e54a92037e90003f778373f1e9be0dd4745407e59fe1b9bc735",
+    "summary": {
+      "name": "summary.json",
+      "bytes": 22548,
+      "sha256": "c39798d4057d21562d9488a1a54d212eea12d66ece02ca03da5d14b8ff187cad"
+    }
+  },
+  "necessary_reach": "29627/100000",
+  "hard_disk_angle": "83/100",
+  "initial_gap_enclosure_angle": "832/1000",
+  "src_blob": "1c85312be1b400e0d8624e5ae992d52a3bbb8b36"
+}
