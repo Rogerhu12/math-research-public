@@ -1,5 +1,11 @@
 # results：最近结论与完整历史索引
 
+- [早时两完整布局的51826点材料模型](notes/2026-12-05-47576978993-one-complete-51826-point-material-model-on-the-two-entire-early-layouts.md)：保原AlmostSolved与完整103652锥，0旧模型重跑。
+- [四中首层真实拉回](notes/2026-12-05-47577414605-four-real-middle-material-pullbacks-are-accepted-after-one-directed-complete-model-proof.md)：i2全锥严格证后，四时α1全接受。
+- [早时严格证与第八个真实材料锚](notes/2026-12-05-47577979669-the-complete-early-proof-adds-the-eighth-real-material-anchor.md)：两完整图实际峰.107331/.106822，首层九时族完整。
+- [四中第二层新模型和真实有序复合](notes/2026-12-05-47579174724-four-true-second-material-layers-compose-with-the-retained-first-family.md)：i2/3/5/6细峰.339034/.371906/.637304/.664917；完整两层另存，不相加系数。
+- [112定义、13719活场的全空间全时正线速](results/R939-the-retained-directional-spindle-fields-are-whole-space-diffeomorphisms-throughout-the-entire-time-interval.md)：160bit Arb全过；每方向步速度>.979023685413，保持输入嵌入，范围不代父物/reach。
+
 - [厚双盖闭球的共振一阶真弯与冻结度量三阶相容投影](results/R939-a-thick-closed-two-cap-sphere-carries-a-standing-infinitesimal-bending-and-a-scalar-third-order-fixed-metric-test.md)。475828 有向初径≤4.271562、reach≥.76009；三个空间层的三阶投影趋近 −.004369，尚无严格非零证。
 
 - [全周真实弯带跨两个零曲率圆且保同一度量及双序 .39 法球](results/R939-one-closed-periodic-ruled-belt-and-both-of-its-mixed-curvature-collars-carry-the-same-metric-through-a-genuine-motion.md)。475799 五时两独网外圈正曲率；连续宽度另证为某统一正数，两个极盘待接。
