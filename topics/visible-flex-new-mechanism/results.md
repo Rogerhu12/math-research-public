@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [16个实际初始经线的三阶相容检验及细化后的符号反转](notes/2026-12-05-47583285564-changing-sixteen-actual-initial-meridians-lowers-the-cubic-but-the-coarse-sign-change-disappears-on-the-same-reference.md)。宽比1.46的一次粗正数在同一冻结初体两细解均负。
+
 - [早时两完整布局的51826点材料模型](notes/2026-12-05-47576978993-one-complete-51826-point-material-model-on-the-two-entire-early-layouts.md)：保原AlmostSolved与完整103652锥，0旧模型重跑。
 - [四中首层真实拉回](notes/2026-12-05-47577414605-four-real-middle-material-pullbacks-are-accepted-after-one-directed-complete-model-proof.md)：i2全锥严格证后，四时α1全接受。
 - [早时严格证与第八个真实材料锚](notes/2026-12-05-47577979669-the-complete-early-proof-adds-the-eighth-real-material-anchor.md)：两完整图实际峰.107331/.106822，首层九时族完整。
