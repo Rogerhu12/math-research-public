@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r939_select_new_polar_heights_by_both_actual_mirror_paths_and_two_annular_areas_then_move_all_five_spatial_fields_against_one_true_metric.py",
-  "source_git_blob": "8789b4abf0ab4ca2fd323e49cb3a71eafa8c9d86",
+  "source_git_blob": "1da012285489907b8982fbd9b7f56d180b868c11",
   "dependency_blobs": {
     "scripts/r938_design_one_hairpin_receiver_with_distinct_isometric_spindle_caps.py": "7f133675ad58410ce6f3bcc9ef98c5ef72433369",
     "scripts/r938_fit_the_full_torsion_and_register_a_single_closed_position_to_each_true_spindle_disk.py": "c7dd9ccb05245b33d40c4bf04e3a6ee66ebcdd73",
