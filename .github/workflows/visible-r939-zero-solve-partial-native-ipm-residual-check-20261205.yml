@@ -1,0 +1,146 @@
+name: Inspect saved partial IPM vectors without a new solve
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-zero-solve-partial-native-ipm-residual-check-20261205.yml'
+      - 'topics/visible-flex-new-mechanism/computations/20261205-zero-solve-full-residual-check-of-four-retained-native-ipm-partial-vectors.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  partial-ipm-check:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 65
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261205-zero-solve-full-residual-check-of-four-retained-native-ipm-partial-vectors.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_check_every_original_row_and_dual_residual_of_saved_native_ipm_partial_vectors_without_solving_again.py
+            /topics/visible-flex-new-mechanism/computations/20261205-zero-solve-full-residual-check-of-four-retained-native-ipm-partial-vectors.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore two unchanged matrices and four native partial primal-dual vectors
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import base64,hashlib,json,os,subprocess,time,zipfile
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);raw=Path(os.environ['CONFIG']).read_bytes()
+          def gitsha(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          assert gitsha(raw)=='52e337419db55536b4159d6fa8a3036b31443bed'
+          cfg=json.loads(raw);repo=os.environ['GITHUB_REPOSITORY'];retrieved=0
+          for name,sha in {cfg['source']:cfg['source_blob'],**cfg['dependencies']}.items():
+              target=project/name;data=target.read_bytes() if target.exists() else b''
+              if gitsha(data)!=sha:
+                  for attempt in range(6):
+                      answer=subprocess.run(['gh','api','repos/'+repo+'/git/blobs/'+sha],capture_output=True)
+                      if answer.returncode==0:
+                          data=base64.b64decode(json.loads(answer.stdout)['content']);break
+                      if attempt==5:raise RuntimeError('Pinned source retrieval failed')
+                      time.sleep(min(32,2**attempt))
+                  target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(data);retrieved+=1
+              assert gitsha(data)==sha;compile(data,name,'exec')
+          meta=cfg['parent'];archive=Path(os.environ['RUNNER_TEMP'])/'original-full-models.zip'
+          for attempt in range(6):
+              with archive.open('wb') as dest:
+                  answer=subprocess.run(['gh','api','repos/'+repo+'/actions/artifacts/'+str(meta['artifact'])+'/zip'],stdout=dest)
+              if answer.returncode==0:break
+              if attempt==5:raise RuntimeError('Retained original matrices could not be retrieved')
+              time.sleep(min(32,2**attempt))
+          with archive.open('rb') as f:
+              assert archive.stat().st_size==meta['zip_bytes'] and hashlib.file_digest(f,'sha256').hexdigest()==meta['zip_sha256']
+          folder=Path('retained-full-models');folder.mkdir(exist_ok=True)
+          wanted=['summary.json']
+          for frame,stage in cfg['models']:
+              wanted.extend([f'model-{frame}-{stage}-matrix.npz',f'model-{frame}-{stage}-data.npz'])
+          records=[]
+          with zipfile.ZipFile(archive) as z:
+              lookup={}
+              for member in z.infolist():
+                  if not member.is_dir():lookup.setdefault(Path(member.filename).name,[]).append(member)
+              for name in wanted:
+                  assert len(lookup.get(name,[]))==1
+                  data=z.read(lookup[name][0]);(folder/name).write_bytes(data)
+                  records.append(dict(name=name,bytes=len(data),sha256=hashlib.sha256(data).hexdigest()))
+          archive.unlink();old=(folder/'summary.json').read_bytes()
+          assert len(old)==meta['summary_bytes'] and hashlib.sha256(old).hexdigest()==meta['summary_sha256']
+          history=json.loads(old)
+          for frame,stage in cfg['models']:
+              rows=[r for r in history['rows'] if r['kind']=='linear_model' and r['frame']==frame and r['stage']==stage]
+              assert len(rows)==1 and not rows[0]['success']
+          resume=cfg['row_resume'];archive=Path(os.environ['RUNNER_TEMP'])/'saved-final-row-sets.zip'
+          for attempt in range(6):
+              with archive.open('wb') as dest:
+                  answer=subprocess.run(['gh','api','repos/'+repo+'/actions/artifacts/'+str(resume['artifact'])+'/zip'],stdout=dest)
+              if answer.returncode==0:break
+              if attempt==5:raise RuntimeError('Saved final original row identifiers could not be retrieved')
+              time.sleep(min(32,2**attempt))
+          with archive.open('rb') as f:
+              assert archive.stat().st_size==resume['zip_bytes'] and hashlib.file_digest(f,'sha256').hexdigest()==resume['zip_sha256']
+          with zipfile.ZipFile(archive) as z:
+              lookup={}
+              for member in z.infolist():
+                  if not member.is_dir():lookup.setdefault(Path(member.filename).name,[]).append(member)
+              assert len(lookup.get('summary.json',[]))==1
+              data=z.read(lookup['summary.json'][0])
+              assert len(data)==resume['summary_bytes'] and hashlib.sha256(data).hexdigest()==resume['summary_sha256']
+              (folder/'row-resume-summary.json').write_bytes(data);prior=json.loads(data)
+              for item in resume['members']:
+                  name=item['name'];assert len(lookup.get(name,[]))==1
+                  data=z.read(lookup[name][0])
+                  assert len(data)==item['bytes'] and hashlib.sha256(data).hexdigest()==item['sha256']
+                  (folder/name).write_bytes(data);records.append(dict(**item,source_artifact=resume['artifact']))
+              for frame,stage in cfg['models']:
+                  rows=[r for r in prior['rows'] if r['kind']=='full_result' and r['frame']==frame and r['stage']==stage]
+                  assert len(rows)==1 and not rows[0]['success']
+          archive.unlink()
+          out=Path('partial-ipm-check');out.mkdir(exist_ok=True)
+          (out/'retained-input-manifest.json').write_text(json.dumps(dict(parent=meta,row_resume=resume,files=records),separators=(',',':'))+'\n')
+          print('PARTIAL_IPM_CHECK_RESTORED',json.dumps(dict(source_blobs=1,retrieved_blobs=retrieved,
+              input_members=len(records),unresolved_full_models=2,new_physical_evaluations=0,reassembled_models=0)),flush=True)
+          PY
+      - name: Install fixed numerical dependencies
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Inspect only the saved partial vectors against the original rows and bounds
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,sys,time
+          from pathlib import Path
+          cfg=Path(os.environ['CONFIG']);c=json.loads(cfg.read_bytes());out=Path('partial-ipm-check')
+          tick=time.perf_counter_ns()
+          try:rc=subprocess.call([sys.executable,str(Path(os.environ['PROJECT'])/c['source']),
+              '--config',str(cfg),'--input','retained-full-models','--out',str(out)],timeout=55*60)
+          except subprocess.TimeoutExpired:rc=124
+          row=dict(run=os.environ['GITHUB_RUN_ID'],trigger=os.environ['GITHUB_SHA'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],
+              source_blob=c['source_blob'],configuration_blob='52e337419db55536b4159d6fa8a3036b31443bed',status=rc,outer_wall_ns=time.perf_counter_ns()-tick)
+          p=out/'summary.json'
+          if p.exists():
+              raw=p.read_bytes();doc=json.loads(raw);row.update(summary_bytes=len(raw),
+                  summary_sha256=hashlib.sha256(raw).hexdigest(),scientific_status=doc['status'],
+                  solved_full_models=doc['solved_full_models'])
+          (out/'receipt.json').write_text(json.dumps(row)+'\n')
+          print('PARTIAL_IPM_CHECK_RECEIPT',json.dumps(row),flush=True);sys.exit(rc)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: partial-ipm-check-full-row-models-${{ github.run_id }}-${{ github.run_attempt }}
+          path: partial-ipm-check/
+          retention-days: 30
+          if-no-files-found: warn
