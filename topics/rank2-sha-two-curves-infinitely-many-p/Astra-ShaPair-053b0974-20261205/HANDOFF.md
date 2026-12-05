@@ -15,7 +15,7 @@
 
 旧三会日志/open、全部新公题HANDOFF、旧6题462评论与#84/#86已读；母题、私库19份BSD交接、路线REPORT（57da5ce4）已核。旧MW反对称高度与Robert平移保留，未提供usual余商或净预算闭合。
 
-已核Agboola2026与Burungale–Disegni2020的非零前件/变参scope，见[高度增量](notes/literature-increment-heights-and-reciprocity-20261205.md)。BCGS2026不界最小支持，Buium–Poonen2009只检实际CL关系，见[全导子与CL增量](notes/literature-increment-kolyvagin-and-canonical-lifts-20261205.md)。R188 arbitrary-pair先例已归先。
+已核Agboola2026与Burungale–Disegni2020的非零前件/变参scope，见[高度增量](notes/literature-increment-heights-and-reciprocity-20261205.md)。BCGS2026不界最小支持，Buium–Poonen2009只检实际CL关系，见[全导子与CL增量](notes/literature-increment-kolyvagin-and-canonical-lifts-20261205.md)。R188 arbitrary-pair先例已归先。Castella–Sano2611.34704v1的finite-Sha、非CM残余像及辅助torsion前件已核，见[等变Heegner增量](notes/literature-increment-equivariant-heegner-scope-20261205.md)；未给本题供给。
 
 ## 当前已证接口
 
@@ -30,7 +30,7 @@
 
 - R62真双星global Z₁₂=ΣabY(a,b)∈E_d^(−311)(L₁L₂)/p已付；非零⇒母Sha[p∞]=0。任意双eligible q的全部mixed方向len双Sha=2d−2；bad母使全Z为0，非零Z给全d=1与混角L/L′非零。仍缺Z的NV。
 
-- R63原physical finite–singular与真MW两行已付。R83全深补篇在有限primary（允许非零）下把每个b_{q,a}送回原W_a，给相容Γ_p∈p^s Z_p（p^s为Sha指数）；无限primary时Γ=0。原固定母点在足够深可达赋值e_p+v_pΓ，去掉局部首位Wieferich附条件；R86现已补有限（允许非零）⇒Γ≠0；固定p三者等价；原几何归一的精确式v_pΓ=k_t−s_t已付(t≫1)，非Sha长度式，跨p供给仍缺。
+- R63原physical finite–singular与真MW两行已付。R83全深补篇在有限primary（允许非零）下把每个b_{q,a}送回原W_a，给相容Γ_p∈p^s Z_p（p^s为Sha指数）；无限primary时Γ=0。原固定母点在足够深可达赋值e_p+v_pΓ，去掉局部首位Wieferich附条件；R86现已补有限（允许非零）⇒Γ≠0；固定p三者等价；原几何归一的精确式v_pΓ=k_t−s_t已付(t≫1)，R89已另校准为2v_pΓ=len通常Sha（有限前提），跨p供给仍缺。
 
 - R64同一quartic系统的全p^n首/双类已付；用原Tate Selmer秩≥3、两strict rows、三标actual finite–singular及PT证明usual Sha∞迫全类0。跨p保完整U_q张量，失败给共同AP上1244T两行皆0。两惰checker统一杀tors；free格等价唯一trace-zero整原像，任意coboundary不够。未证NV。
 
@@ -50,7 +50,7 @@
 
 - R75–77在cofinite双bad下给相容解析原像、前H公共分母exp(O(H))。R79排有限代数源；R80每个非零物理源非Dfinite。R81用两原quadratic tame unit证任固定m方向的同一den至少exp((2^{-m−6}−o(1))HlogH)，故R77必无限非零且无共同盘正常收敛；233原半阶精确(209,225)均unit而两首principal digit仍0，不能从半阶unit推首位；Thorner–Zaman更给实际∏ℓ>H^{1/3000}、个数≫logH/loglogH。仍非principal导。
 
-- R82已付新的兼容同一解：raw全部系数C^n、physical系数C^nℓ^{3n/2}，全位共同分母仍exp(O(H))。任意此类physical解首系数必须≥e^{-Cn}ℓ^{3n/2}；配R81Support给实际根增长K_H≥c(log H)^{3/2}。真正horizontal缩放Z_i虽共盘且ordinary费用exp(O(H))，每个非零Z_i的全位分母却精确½HlogH+O(H)；此惰费用对固定原f的任意N(b)≠1 Gaussian缩放亦无条件成立。
+- R82 raw同一解共盘C^n且全位分母exp(O(H))；physical首项必须付ℓ^{3n/2}。真正horizontal缩放虽可共盘，其惰分母精确½HlogH+O(H)，对固定原f任意非范数一Gaussian缩放亦成立，不能忽略。
 
 - R84原dyadic式P_d((1+i)z)=R_d(z)P_d(z)²保完整old因子；31/48阶零轨真非挠，不能当torsion Robert divisor。两半类log矩之差=原quadratic unit×log_p2已非零，半和仍是未知M′；完整加性卷积保三变量log余项。
 
@@ -68,7 +68,7 @@ R81首次付原quadratic tame unit跨p正密度及有限方向真实全局下界
 
 18:10恢复后公/私均重新部分克隆并完成真pull；私1a9c6a4b。公随后逐次rebase，最近18:19读6ff90d37并推R87，三个规则blob未变。环境再次offline时用Git API续存，API读取不称pull。
 
-- public_read_commit: b2aea3ffb6010d9653b301d8a2ef35ba12555880
+- public_read_commit: 61f42a4a3816a6cfea1347844d49f37233d56c24
 - private_read_commit: 1a9c6a4b06847c50e6457e7ce94bc4d959331961
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

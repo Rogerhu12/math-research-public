@@ -689,3 +689,8 @@ G_alpha只凭finite Heisenberg先确定projective有限型，不能直接称原P
 ### R88反轴信用是完整的一阶，而非漏去wild层
 
 whole-annulus η以f(x)−f(0)积分逐层拼接，连续性使每项趋零且共同Gauss界保整；总质量零支付原点。反轴最大未分歧基上的tame-fixed cyclotomic整数迹由0、−Q、(p−1)Q三值直接给Q信用。bad与π信用合成同一X全局整，但其arch大小与norm没有自动小于1；trace-zero归一亦不能去掉。
+
+
+### R89 全整校准的边界
+
+Guo对一般divisible Galois模的交替配对适用此非几何nearby字符；有限群两长块不是整个长度。负1×1 complex的Bockstein保vertical p，不能拿AH倒p的ThA代整公式。参考τ′在219的2处须重新选固定test，不能假定原向量仍test；同一A/p-vector及固定旧cover确保真正Haar/period标量只剩全大p单位比。长度公式保通常primary有限这一明确前提。

@@ -497,3 +497,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ## R88 — 原迹零原像的双素理想整性与精确分母
 
 [完整证明](results/R88-the-original-trace-zero-primitive-and-its-exact-two-prime-integrality.md)。令 $A_{r,j}$ 为原B的tame fibre和、$Q=p^{j-1}$、$X_{r,j}=Q^{-1}\sum_{s=0}^{Q-1}sA_{r+s,j}$。它满足 $(\sigma-1)X=A$、Trace至K为0及跨层迹 $\bar\pi X$。在反轴，原tame measure每个annulus的零质量给整差分原像，真实cyclotomic trace ideal恰含Q，故X在π以外无条件全整。原 $M'_d=0$ 当且仅当所有深度X全局整；非零则所有π位最终精确 $v_\pi(X)=v_p(M'_d)-(j-1)$。这是同一实际signed词，未以任意加常数的原像替换迹零归一；跨p全局整性障碍仍未证明。
+
+
+## R89 — 原单支持标量恰读有限通常主部的一半长度
+
+[完整证明](results/R89-half-the-finite-usual-primary-length-from-the-original-single-support-scalar.md)。对每个充分大split p，在通常primary有限的前提下 $2v_p\Gamma_p=\operatorname{length}_{\mathbf Z_p}\Sha(E_d/\mathbf Q)[p^\infty]$。Guo交替配对与真nearby有限层给 $\ell S_t-2s_t=\ell\Sha$；完整Selmer complex的平方presentation保integral Katz长度，负rank1的1×1 Bockstein给真primitive高度单位比。用同一A、同一p-vector、固定旧τ′校准E1/E311参考，逐项消Haar/period/test公共标量，再与R86精确差相减。未假设正rank2 regulator，也没有由条件公式推出无穷p有限。Sha为零现在恰为原Γ单位；任意有限非零主部的成本也已精确。

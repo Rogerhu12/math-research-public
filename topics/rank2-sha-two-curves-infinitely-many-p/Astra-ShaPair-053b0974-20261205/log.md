@@ -239,3 +239,8 @@ literature共享稿fbe1169a470fc9a8fec7a876cb8f7035fa811732由根/global分别�
 ### 2026-12-05 18:27:24 UTC — R88双侧真正整性
 
 original全稿6f848ef956438b931692662a14467383c26ac9c2经根/global分别独核。根检查unit Mellin一次整除仅用mass0、连续test减f(0)拼全环带、Z的tame-fixed局部域、Ramanujan三值迹及跨层trace零唯一性。R86精确指数差已API推ec5f1d503f807740f84a6def6b0d026f9e1a2503，当前没有把API核main记成native pull。
+
+
+### 2026-12-05 18:33:09 UTC — R89完整整比较与文献scope增量
+
+literature全稿5f64700510c40ae6b74df21795463c761c0c1d0d经根/global分别全文核。根复核Guo p126/Th2、AH integral R0条件及FRG3.3.1、BS作者v3的perfect/base-change/Bockstein、TYZ1/311参考、BD2.13与同A adjoint period；改finite-layer splitting说明为usual离散Kummer群的divisible分裂。219旧2需换test保留。另将先前逐原文已核Castella–Sano2611.34704v1 scope写入notes与HANDOFF；未调用新稿作本题定理。R88已6ae369ba77b8d9a8e8d6aac93a0958abcd7dd036。
