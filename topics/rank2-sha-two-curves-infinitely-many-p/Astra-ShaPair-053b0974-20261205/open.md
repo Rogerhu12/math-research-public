@@ -172,3 +172,8 @@ R28现已对所有split Q∤6pd和p^a|Q−1保留原raw W的全部通常Fitting�
 ## R29：完整有理三槽的原非消失
 
 H为固定双椭圆primitive，Aπ modπ⁴只需[B exp(pH)]_<n，π modπ⁵亦有有理lift，故原两个负矩除共同unit和固定h₅,d后有完整有理公式D_k,d(p)。需证明对无穷p至少一条原完整组合没有第四整除。三槽合在一起才是原标量，不能分别继承其深度；截断H与logB不能用old点上的全Qπ值直接取代。现继续核将三槽所有截断合并成固定有限germ表，仍须另付同一native非消失。
+
+
+## R28 精确理想后的同一浅度问题
+
+raw(W)现等于真finite层loc-cone coker Y_A的Fitting理想。Y_A含原通常Selmer dual且余项为两aux有限Frobenius群，regular ray上余项零。需要浅度供给才可排original δ≥2；精确等号本身不提供它，scalar处也不能除以W3套regular判据。后续只操作这个同一原Y_A/原word，不把其他局部条件群替换进目标。

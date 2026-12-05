@@ -80,3 +80,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - [R29](results/R29-fixed-hypergeometric-series-for-both-original-negative-moments.md)（已证明，中间结果）：固定H(X)=−Σ(1/4)_l X^l/(4l(3/4)_l)满足log Qα=NαH−H∘Φα，H''_z=4t²。原Aπ可由[B exp(pH)]_<n恢复modπ⁴，无反序；connected π亦有完全有理的五位lift S_p。以固定h₅,d归一，两原负矩的完整三槽成为有理D_k,d(p)，保jm+k=kp共振及第四位。全部old分点的未截断Qπ值另有固定数Frobenius quotient；不把它替换截断原槽，跨p浅度未证。
+
+
+- R28[精确主理想补篇](results/R28-supplement-exact-raw-robert-fitting-ideal.md)：非异常unramified study晶格上p exp*是整同构，完整normal-basis resolvent是group-ring unit；故原raw(W)=Fitt⁰_R(Y_A)而非仅包含。真Y_A是附loc方阵coker，0→Xusual(A,D)→Y_A→两个aux Frobenius有限项→0；scalar项未丢，regular ray两项为零。不假设Fitting在该扩张乘法，未给跨p浅度。

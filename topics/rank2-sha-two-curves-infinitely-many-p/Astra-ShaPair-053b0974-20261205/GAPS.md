@@ -199,3 +199,8 @@ JLK v2的natural det-line相等在原Ω成立，不能只在normalization逐特�
 ## R29：原三槽的固定H与有理lift已付
 
 完整normalized homogeneous Lattès maps的composition scalar在(0,1)等于1；div Qα与4t²的双极相同给固定H，未引入外部未证period。Aπ的forward truncation严格<n，避免B_n的p分母；π的五位式保Φπ的一阶校正。D_k,d(p)仍保两个原M及共振分母，不能凭有理性或固定源自动推出无限非零。旧点固定单位描述(8)是未截断多项式值，未冒充截断germ值。
+
+
+## R28 精确等号核对
+
+有限层dual Kummer整格满于connected H¹，由无异常、unramified normal basis及Tate完美对偶得p exp*双向满射。全部old trace与ratio-kernel corestriction已在真实zeta特化类中；后置三个单位及完整resolvent不除任何p-degree。PT local H⁰给Y_A/X_A两条aux Frobenius项，P作用平凡但它们在scalar处可非零；不将扩张的Fitting擅自乘开。此为固定层识别，非非消失。

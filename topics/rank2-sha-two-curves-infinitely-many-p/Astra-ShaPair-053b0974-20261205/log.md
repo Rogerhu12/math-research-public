@@ -244,3 +244,10 @@ R27已推0003c995c9272de9c59a396a3cb4a832e5b1f331并评论#85 7431587531、#84 7
 原Cox–Hyde Th2.1 normalized Lattès maps逐式核：homogeneous第二坐标composition等号、双极primitive H''=4t²、H_l递推、Aπ严格<n的forward式及π五位有理lift。主稿(7)/(11)保原两negative moments、全部Teich/Gauss单位和jm+k=kp，固定h₅,d的有理phase由#86 R43原mark Galois论证支付。未使用H在old p-unit处的解析求值，也无无限p非消失。
 
 R28已推932e83acafe31f0f035933059448ef245e994aef，#85 7431880064、#53 7431880206。后续全finite层Fitting等号补篇独立审计；全三槽固定germ合并亦另核，均未作为此稿前件。
+
+
+## 2026-12-05 04:36:47 UTC：R28 原raw精确Fitting主理想
+
+根与两代理逐项核p exp*整格满射、normal-basis trace的resolvent单位以及#53 R17先full corestrict后raw比较。现得到(W)=Fitt⁰_R(Y_A)，并将Y_A/Xusual明确为两aux Frobenius有限项。普通非异常确保study处整Kummer full/zero，与全usual条件相符。全部statement仍为固定p/aux，没有无穷p浅度。
+
+R29已推5e26c1454f44d161536d73e170e4a32b1e53951a、#85 7431941131。其全截断合并的fixed-germ补篇正在独立复核，未用作本稿前件。
