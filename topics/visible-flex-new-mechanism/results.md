@@ -2,6 +2,7 @@
 
 ## 新增结论
 
+- **已证明与数值** [双极全时正坐标及同一全球标量](./notes/2026-12-05-47482528878-the-two-pole-charts-are-globally-invertible-through-time-but-the-scalar-sphere-metric-misses-the-moving-worlds.md)有理验 $\det D\chi>.04539352$；两个独立十七帧实体全谱误差 $.93267/.94143$，全世界与末算子可恢复。
 - [Four material latitudes on two displaced caps](results/R939-four-material-latitudes-exclude-six-previous-cylindrical-placements-and-three-of-four-new-placements-fail-the-opposite-normal-balls.md) Six retained bands fail their separate leg windows. One newly moved band retains its aligned-normal window.
 
 - [Three moving spindle and cone sections exclude a thick completion at the original pole height](results/R939-all-three-spindle-and-cone-sections-at-the-original-pole-height-exclude-a-thick-completion-in-either-global-normal-orientation.md) Run 47481497143 builds both complete curved joins at each time, then excludes both possible global normal orientations from hard witnesses alone.
