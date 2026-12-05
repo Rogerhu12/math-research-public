@@ -1,0 +1,30 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_first_phase_and_chronology_4f20805d.json",
+    "--plan-sha256",
+    "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--release-action",
+    "register",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H060_actual70_after_three_accepted_source_controls_4f20805d.json",
+    "--resume-sha256",
+    "83f9dfd406eaaaabd9617df44488442bbed5b3555b54f89bcea80598a5732985"
+  ],
+  "name": "contact-H060-fixed-free-from-actual65-and-advanced70-to-first-return",
+  "script": "contact_H060_4131_chronological_return_from_own_full_archive_4f20805d.py"
+}
