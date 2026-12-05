@@ -1,0 +1,15 @@
+{
+  "entry": "scripts/contact_H060_first_cycle_truncated_current_source_4f20805d.py",
+  "entry_sha256": "79f6f4efd5620e06cdbf3cb8c558955c8502829e121ae919a5d2c1e05a92bf00",
+  "implementation_sha256": {
+    "contact_H020_true_source_Krylov_direction_4f20805d.py": "8cc3cb24175e3aa73ae9760866d12a4362fc975e56556409b6a90572de1ec531",
+    "contact_H060_phase_path_current_tangent_4f20805d.py": "b73c14c31884c30a54145a45cc3cc929eb074c8e738d6abc639f438e64c971d7",
+    "contact_H060_previous_material_search_4f20805d.py": "eb6ea1f8421c433ece6fa342c06c4d8896766dae642c14947e13d5e458e99788",
+    "contact_parent_stream_rule_4f20805d.py": "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e",
+    "koiter_block_tangent_kernel_4f20805d.py": "87f356c6adda9b91bfed0dc83296b46f41cb19ec9b61dd8c01baad9e5c477c1b"
+  },
+  "call": "Substitute this correct function for the identically shaped previous_material_search.correct import in a future, registered continuation from the actual path checkpoint.",
+  "source": "G5 over all original shoulder and cap tiles, 512 azimuths",
+  "case": "H060 fixed gap, free lower end, K24 M28 and twelve extra material directions",
+  "status": "Source only. No new physics was run; factorization time, products, current-G5 trial acceptance and savings are recorded on actual use."
+}
