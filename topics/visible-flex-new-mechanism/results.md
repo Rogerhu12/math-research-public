@@ -185,6 +185,8 @@
 
 ## 2026-12-05 13:49 UTC：48个独立材料峰的原位诊断
 
+- [One antipodal material pair determines the three-sixteenths waist displacement to within .000014](results/R939-one-antipodal-waist-pair-almost-determines-the-three-sixteenths-rigid-displacement-and-prices-the-actual-bending-of-two-independent-spindle-contractions.md) The whole waist has $d>.85167130355317$. Six larger fractional advances fail the old native-rim path test. Two physical contractions and a third material layout expose the remaining curvature and ball deficits.
+
 - [A strictly smaller spindle with a uniform complete normal tube](results/R939-a-genuine-vertical-deformation-of-the-certified-initial-spindle-strictly-decreases-its-diameter-and-retains-a-uniform-complete-normal-tube.md) For all $0\le d\le .0007$ the full closed surface has reach at least .2963624. The final diameter is below 2.961915, and the original marked waist and rigid caps retain their open collars.
 
 - [A nonexpansive contraction of the full spindle in both horizontal and vertical coordinates](results/R939-a-nonexpansive-spatial-contraction-preserves-the-entire-original-waist-and-leaves-the-two-polar-material-disks-exactly-spherical-intrinsically.md) The whole waist is fixed and each hard cap undergoes an exact similarity. Two new initial shapes reach sample radius 1.41147 and fail the requested bending and tangent balls.
