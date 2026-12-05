@@ -2,6 +2,8 @@
 
 ## 非平面纬线的共同度量与真实可变极帽，2026-12-05
 
+[全时单式 $C^2$ 笛卡尔曲面与两个解析变帽](notes/2026-12-05-47494659686-a-single-twice-differentiable-spindle-movie-keeps-two-analytic-moving-caps-and-reveals-an-off-grid-bending-peak.md)已可离网复原。新 33 帧谱峰 $0.141905$、曲率 $1.390612$，半径 $0.743$ 的点对球和相对球心各有约 $1.2\,10^{-5}$ 实穿。[同一明确物形的无条件连续端点证明](results/R939-the-entire-explicit-spindle-movie-has-a-rigorous-initial-diameter-and-simultaneous-material-and-unmarked-endpoint-motion-without-a-tube-assumption.md)给出 $D_0<7.126511247$、$D_1>8.446609430$、同末 $\delta_E>0.660049091$、$\delta_{\rm mat}>2.288903164$；不依赖法管。对此物形，若全时 reach 至少 $0.713$ 即够。此半径的连续法管与百万分之一共同诱导度量尚缺。
+
 [继续冻结同一真实中帧，联立三个空间分量并施加有限幅上下度量约束](notes/2026-12-05-47493608898-the-coupled-cartesian-strain-and-two-finite-metric-bounds-reduce-the-independent-spindle-movie-error.md)，三网峰为 $0.136198/0.136842/0.142070$。独立网曲率峰 $1.297534$，半径 $0.743$ 的两向点球及相对内外球心扫描均负，选出的两法向对将半径限为 $0.7536040851$。同端有条件初径 $<7.147942$、未标位移 $>0.648249$，全域管与百万分之一精度仍待证。
 
 [冻结真实中间面的度量，三次全时笛卡尔投影](notes/2026-12-05-47492608690-integrable-cartesian-projections-reduce-the-full-movie-error-against-its-frozen-midpoint-metric.md)把三张完整网的相对谱误差降至 $0.163042/0.164117/0.165198$。独立二十五时刻的两谱范围是 $[0.8373055,1.1651980]$，曲率峰 $1.273163$，半径 $0.743$ 的两号点对球样本均负。带 $0.001$ 定位窗并假定真初始 reach 至少 $D_0/10$ 时，有 $D_0<7.209113$、$\delta_E>0.612278$ 和 $\delta_{\rm mat}>2.2869029$。连续法管及百万分之一的全时同度量仍待证明。
