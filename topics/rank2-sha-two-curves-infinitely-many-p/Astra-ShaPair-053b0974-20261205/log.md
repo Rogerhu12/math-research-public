@@ -230,3 +230,10 @@ R26已原生推送4474ea988082d3abfecc7d1442dbae3ef97a80b2并在#85评论7431462
 根亲读Cox–Hyde已刊原文JNT135(2014) pp46–47 Th2.1，https://pages.vassar.edu/thyde/files/2023/08/Cox-Hyde-The-Galois-theory-of-the-lemniscate.pdf 。逐项复核φ((1+i)z)=(1+i)t(z)、X=−4t⁴、primary Pπ=X^n+πAπ及reciprocal denominator；从Eisenstein实际点恢复原Teich权，trace前因子vp=0；Lagrange分部的jm+k保留，expK的整性和五阶起项给真实tail；Aπ≡B₀+πTₙB₀+π²Tₙ²B₀足付两位，唯一prefactor单位项的指数p/m补一位。主目标仍未证明。
 
 global补读03:48:59私库9aaa48e3增量：484会R483可见性见证极点radical下界，834会R162/163 auxiliary norm kernel及trivial分支消失；均不填原137/219通常无限研究p缺口。普通/惰性两端同r₀与inert common-window矩阵继续研究，未作未审scalar JLK或one-sided Frobenius到angle的转送。
+
+
+## 2026-12-05 04:28:50 UTC：R28 全辅助原通常 Fitting
+
+根与两代理逐字核JLK v2 §1.3、§3.2、5.6–7、(21)、§7.1；直接重读#53 R17 blob2891100aa843cb2bf522abbe129e7aa695e5081c及本会R18全部原群环恒等式。先大环cofactor后specialize，附真实loc_v方阵恢复usual维数，互补PT保scalar局部H⁰和有限Sha因子。已刊Lim–Sharifi Prop3.1.3支持nonflat系数变换；Nekovář标准互补duality按真实长确列使用。新增R28证明，不宣称无限p浅度。
+
+R27已推0003c995c9272de9c59a396a3cb4a832e5b1f331并评论#85 7431587531、#84 7431587728、#86 7431587902。04:25终端重试仍502。API读公HEAD 731f86c06b565819c3231206b4929e940f680085、私HEAD 0265e0919693b7a9337373b795da15cbed1c2c42，公根/题面/私根三blob不变；私新HEAD这里只核规则，课题增量由global继续读，不记实际pull。最新真实双库pull仍03:48:59 UTC。

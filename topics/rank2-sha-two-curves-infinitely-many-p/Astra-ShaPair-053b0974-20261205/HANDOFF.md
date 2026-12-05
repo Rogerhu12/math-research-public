@@ -26,40 +26,27 @@
 
 ## 本会当前工作与结果
 
-完整证明、提交、边界及全部 R1–R25 见[结果目录](results.md)。以下只保留接续所需索引；已登记内容直接引用，不重做。
+全部证明与结论边界见[结果目录](results.md)；未完命题见[open](open.md)和[GAPS](GAPS.md)。以下为接续索引，已登记内容直接引用。
 
-- R1–R17已付 usual Fitting、全研究p支撑、原Robert Kummer对象、无周期étale迹、完整换权成本、固定level32能量和polylog短源。R8原单位在选定位为p⁴次幂等价CLS第四整除。原ordinary minor低角比较见notes/same-minor-ordinary-cylinders-and-fixed-augmentation-corner.md：高层七个modp条件整行拉回r=2，不得逐层重复收费。
+- R1–R17：usual Fitting、全研究p支撑、原Robert Kummer对象、无周期étale迹、完整换权成本、固定level32能量及polylog短源。R8原局部p⁴次幂恰为CLS第四整除；ordinary高层读数整行拉回r=2，不能逐层重复收费。
+- R18/R21：固定level32·9·73原Gaussian向量H_Q，同一π的原log为一次moment；全Hecke双行、nonsplit核和±i轴monodromy已付。R23给两个固定old CM测试之比及非scalar子射线首位，未留下独立Kummer项；regular-ray判据不外推scalar。
+- R19/R20：共同dyadic多项式、29984维固定Taylor行及两正列独立；实际Katz交比含增长圆分子域。独立性、次数或其他角浅值均不界原共同B_p的配对。
+- R22/R27：原完整四变量系数、两真极槽及M(−1)/M(−2)；正负矩仅差固定可逆阵。R27把两负矩modπ⁴完整化为n、2n、3n三个系数，保jm+k=kp共振；Cox–Hyde多项式用固定B与两次截断反序恢复。三槽不分别继承总和的深消失。
+- R24及补篇：原Sczech weighted functional恰读M_j；两类在固定全cusp表独立。完整A⁻/A⁺含零标记Laurent端点，j=1、2均有分离的固定unit行；原路径两端边界为零，其他cusp浅值不界原weighted值。
+- R25/R26：原完整对角半径p^(−2/(p−1))且非D-finite，跨h重复同一M幅度。消Z²分母后两slice在17维有理Fuchs系统，torsion值/jet在5维子系统；真HP零估计与同minor分母成本已付。两行prefix minor分母log=4LlogL+O(L)，原权整HP常数minor承担同阶norm成本，不能另给线性预算。
+- [R28](results/R28-full-usual-fitting-of-the-raw-resolvent-at-all-scalar-auxiliaries.md)：原Ω的JLK determinant经真cofactor和loc_v方阵，给全部split辅助（含scalar）、任意p^a ratio商的raw W∈I^s∏(I,p^{t_j})。s=2+δ和有限因子均属原通常群；PT的X↪Y只在基域转为非规范Zp商。219原H_Q²继承同理想；通常无限迫h₁²≡2h₁h₂≡0 modp^a。没有浅度供给。
 
-- [R18](results/R18-fixed-gaussian-definite-form-and-original-first-toric-residue.md)及四平方补篇给固定level32·9·73的原Gaussian整数向量H_Q，同一π的原log读数恰一次moment；E3参考在各p^a深度为unit。usual无限迫v(m₁,p^a)≥ceil(a/2)，未给跨p浅度。[R21](results/R21-complete-two-row-hecke-identity-for-the-original-four-square-word.md)付全Hecke双行等式；同Q补篇保全nonsplit核、±i轴monodromy、相对积分端点和次数2Q的真实主除子。另一个Shimura收缩不自动成为原一次moment。
-
-- [R19](results/R19-complete-dyadic-polynomial-and-fixed-original-robert-residues.md)给完整首位的共同dyadic多项式及固定29984维Taylor行；任意两正指标列minor非零，实际共同B_p未受控。[R20](results/R20-growing-cyclotomic-subfield-of-the-actual-two-curve-katz-ratio.md)证#86 R39实际交比含Qi(ω(137/219)²⁴)，所有大split p次数≫√logp、密度一≥p^(1/2−o(1))。未排有限精度整替代，det的5/7/9估值不能不计分母传给比值。
-
-- [R22](results/R22-fixed-four-variable-coefficients-of-the-complete-original-ordinary-digits.md)给有限旧Frobenius分支的完整固定四变量(p−1)^4系数，唯一共振整项抵消，所有endpoint保留。[极点补篇](results/R22-supplement-first-shell-residues-of-the-complete-fixed-germs.md)的完整outer投影回原M(−1)，真双极槽回原M(−2)；CLS坏/通常无限对双槽分别迫3+2/(p−1)、4+2/(p−1)。正负两矩modp⁴只差可逆阵，没有新增第三读数。
-
-- [R23](results/R23-original-angular-order-from-two-fixed-old-cm-evaluations.md)将原order-p角深度写成同一one-sided CM包两个固定old测试之比Z，E73整参考、共用Q归一与全局scalar已付，O[Cp]粘合给(Z)=(H_Q)，未外推p^a。[首位补篇](results/R23-supplement-the-two-point-first-coefficient-and-opposite-branch.md)在r非±1、±i的子射线精确给[h]Z=m₁(H_Q)/(a_Q(Π)Φ₃(1))；companion消去全部共同旧Hecke输运，未留下独立Kummer项。
-
-- [R24](results/R24-three-integral-eisenstein-cocycle-sums-for-the-original-ordinary-test.md)以固定Γ(N)整cocycle jets读取完整第四位；[边界补篇](results/R24-supplement-two-independent-original-classes-on-the-fixed-old-boundary.md)在K∞上定义原weighted functional，恰读αBⱼ⁻¹Mⱼ。两原类与固定全边界由diamond区分而独立，Menal-Ferrer–Porti单射已核。[显式尖点补篇](results/R24-supplement-explicit-complete-cusp-coordinates.md)给含x′=0的完整A⁻/A⁺公式；两曲在j=1、2均有显式分离的固定unit行，j=2为primitive k⁴d权4 Euler值。原路径两端边界为0，其他尖点浅值尚不界原weighted值。
-
-- [R25](results/R25-complete-diagonals-first-double-connected-shell.md)证两原完整对角的精确p进半径p^(−2/(p−1))，任一非零代数组合均非D-finite。N=p^h−1的修正系数极限精确读M(−1)、M(−2)，比为−4M(−2)/M(−1)²；两曲slice比极限超越。跨h重复同一幅度，不能重复计秩亏。
-
-- [R26](results/R26-common-holonomic-numerators-and-original-shell-pade-cost.md)消去共同Z²分母后给完整原两slice的17维有理Fuchs系统，真实torsion值/一阶jet在5维子系统中；monodromy独立与Cramer给真HP零估计≤17N+C。两原prefix共同分母log=2LlogL+O(L)，所有两行minor共同分母log=4LlogL+O(L)。两near-L真实列付下界，保原常数权的整HP常数minor须承担4LlogL−O(L)；此为无条件成本，不是坏Sha的新增整除。R42对有理input的全good-open整U_p不能不补偿外推到primitive模块。
-
-- [R27](results/R27-original-negative-moments-from-three-lemniscatic-coefficients.md)把原M(−1)、M(−2)模π⁴化为同三个位置n、2n、3n的系数，n=(p−1)/4；共振jm+k=kp保留。Cox–Hyde的原分点多项式以固定B=Z/t和两次截断反序重建modπ³，足够保全两位。输入为同一原r_d与aV_d，没有换Teich分支；三分项不分别继承总和的深消失，仍无无限p浅值。
-
-当前继续：非flat真多点权与同minor成本；inert高坐标的共同window；原toric第一moment的固定theta/CM轨比较；旧边界到原weighted路径的精确系数。判据、独立类或其他角分支的浅值不算目标完成。
-
-全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
+本轮已核JLK已刊定理的v2完整Ω版本、Lim–Sharifi非flat derived change及原#53 R17全部raw标记比较；不以未刊加强作前件。正在研究固定超几何系数的完整原数字、étale层真实一/二次moment、全辅助first moment浅度与非flat多点权成本。主目标仍未证，持续研究。
 
 ## 实际同步与规则
 
-两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功（各目录后缀见log）；公根、题面、私根三个规则blob未变。API读取不记作pull。03:38评论恢复，#85 7431226606、#84 7431231887、#86 7431232209已补交前次待发说明。旧未推R7 recovery不重推。
+两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:25重试仍502，API读取不记作pull；继续重试并以新HEAD的expected-SHA CAS保存。下次两库真实pull不晚于04:48:59 UTC尝试。旧未推R7 recovery不重推。
 
-- public_read_commit: 12072373d76875e0ab889b668a49e09749d06f47
-- private_read_commit: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
+- public_read_commit: 6ce388fb90ac3e873d7dfa4db62cb0dfd34e4e0a
+- private_read_commit: 0265e0919693b7a9337373b795da15cbed1c2c42
+- 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-每次pull核规则、至少每小时同步；非快进立即pull --rebase再推，API仅新HEAD的expected-SHA CAS，绝不force。历次同步、增量阅读及提交见log。
-
-最近已推：R26 4474ea988082d3abfecc7d1442dbae3ef97a80b2；R24显式尖点eafe702a5e7bd1e27692a9e8c9d0ac48f173ba5d。03:57 R26已评论#85 7431462491，其余提交及协调见log。令牌只在临时命令环境；单MD<100KB，HANDOFF<10KB。
+每次pull核规则、至少每小时同步；非快进立即pull --rebase再推，API仅新HEAD的expected-SHA CAS，绝不force。历次同步、增量阅读及提交见log。最近已推R27 0003c995c9272de9c59a396a3cb4a832e5b1f331、R26 4474ea988082d3abfecc7d1442dbae3ef97a80b2；#85 7431587531/#84 7431587728/#86 7431587902已登记R27。令牌只在临时命令环境；单MD<100KB、HANDOFF<10KB。

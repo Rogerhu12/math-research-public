@@ -74,3 +74,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - [R27](results/R27-original-negative-moments-from-three-lemniscatic-coefficients.md)（已证明，中间结果）：原两个负矩都是同一connected degree-n trace乘共同单位；精确Teich权由原Eisenstein polynomial重建。Lagrange反演只须三个系数n、2n、3n即可保modπ⁴，j=k时kp共振不得删。原Aπ多项式以固定超几何B=Z/t、两次截断反序恢复modπ³；j=k=1指数中的p恰付省去的第四位。全部old标记、两个原矩和第四位精度保留；没有分别给三项深度，也未得跨p非零。
+
+
+- [R28](results/R28-full-usual-fitting-of-the-raw-resolvent-at-all-scalar-auxiliaries.md)（已证明，中间结果）：JLK完整非正规群环的实际zeta determinant先给真cofactor，再特化并附上原study局部化一行。所有split辅助Q（含两类scalar Frobenius）、任意p^a ratio商上的原raw W进入I^s∏(I,p^{t_j})，s=2+δ及有限初等因子全为原通常Selmer/Sha。互补PT只给X↪Y，随后仅在trivial-P基域取抽象Zp商，未倒转PT箭头。R18全角平方亦进入同理想，通常无限迫h₁²与2h₁h₂模p^a均零。原first moment的跨p浅度仍未证。

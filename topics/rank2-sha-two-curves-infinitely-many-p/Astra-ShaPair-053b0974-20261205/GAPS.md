@@ -189,3 +189,8 @@ Sczech单项导数中的πᵏ本会先发现只是形式清分母；真正额外
 ## R27：原负矩的三个系数与固定反序
 
 现有原M(−1)、M(−2)的完整modπ⁴三系数式，两个源分别为固定有理r_d与aV_d，原分点多项式由B=Z/t的两次截断反序恢复。Cox–Hyde的primary归一、原字符与共振分母均已支付。n=(p−1)/4仍随p增长，指数j+k/(p−1)及全原卷积尚需水平控制；不能把总和深消失分给各列。此等价表达不增加第三个独立moment，也不完成无限素数目标。
+
+
+## 2026-12-05 R28：已支付全scalar原通常因子
+
+JLK v2的natural det-line相等在原Ω成立，不能只在normalization逐特征比较；先得大环z=u cofactor，再作nonflat specialization。附真loc_v方阵后基域coker秩是usual s，原global H²只给strict r，两者明确区分。PT互补cone保所有非零局部H⁰；Xusual整注入基域Y，同秩Zp分类给非规范trivial-P商，从而完整finite Sha因子保留。所有后置原marked transfers为R-linear。没有由这些必要整除推出任何新的研究p成功。下一项仍为同一原角moment的浅度，或证明真正完整原CLS数的无穷p非零。
