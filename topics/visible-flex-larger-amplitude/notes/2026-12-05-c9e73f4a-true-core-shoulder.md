@@ -26,11 +26,11 @@ python computations/c9e73f4a_true_core_joint.py step3.json shape4.json collar.js
 
 正式[47459881105](https://github.com/Rogerhu12/math-research-public/actions/runs/47459881105)/job145482516584/art15905543371成功，源提交44cd7618f726ccd3c7da8540e588783d769f95ad。根实读全部科学行，并从日志抽出7441B报告独立重算SHA。Python3.12.16、mpmath1.3.0；同724701B真实collar的最后有理结果为
 
-$
+$$
 \frac{859012544652664835909}{10^{21}}
 \le r_\Gamma\le
 \frac{859012544652664836082}{10^{21}}.
-$
+$$
 
 区间宽1.73e−19。所用二进半径0x1.b7d07e04461c4p−1与真值的绝对差上界为217456470740443/1073741824000000000000000000000，小于2.026e−16（根独立整数交叉相乘核实）。ZIP3790B的SHA256为bc3f26860991b141b61770a56aa60db452bcc6d4bd949988f6daeb379eda66f2，arclength.json的SHA256为b8c9758841bb8a4580f9a374f5b7ae6b03474d19686f1e7812b40e348ba13f5e。每个材料子弧和其余图计算的连续包围仍需另付；整体弧长精度不支付整肩Gram。
 

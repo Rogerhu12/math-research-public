@@ -198,6 +198,8 @@ class Bank:
             for small in (rowtimes(c,phase[:,1:]),rowtimes(ct,phase[:,1:])+rowtimes(c*phit,rate[:,1:]),
                           rowtimes(c*phiu,rate[:,1:])):
                 f=np.zeros((N,g.dim));f[:,ids]=small;self.dbase.append(f)
+        if hasattr(chart,'transport'):
+            chart.transport.apply(self,g,self.t,self.u,jac,chart.transport_mix,(B,D,H))
         self.W=self.dW=None
 
     def fields(self,c):
