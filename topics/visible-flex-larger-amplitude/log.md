@@ -343,3 +343,7 @@ q122准备报告实际rc0且actual_response_executed=false；当前三份同1305
 ## 2026-12-06 · R1351：整肩双侧法向坐标
 
 [R1351](results/R1351-embedded-two-sided-normal-collar-of-the-extended-shoulder.md)对原435b全712片×2048角、两端8192角×256偏移给出±.2581法向映射嵌入，κ<3.85、|X|<1.29；全部18批count=0，端图轴向隔离>.111085。固定偏移度数1、端图随偏移单调和法向Jacobian给整个三维参数积单射。仅限有边环带的法向坐标；闭体与边缘法锥问题继续。源码24f2ad89d85b4011345ca098df1fb038244d64b5，证明8fd767acf969bcfb55e417e423841943f35d732d。
+
+## 2026-12-06 Astra-larger-199e704e：frontload准备输出的实际精确恢复
+
+公开run47583871778/job145874275449从60321451固定源码及原cwd真实执行source-only producer，28个源SHA、44749B变换worker、29829B原报告和26857B当前压缩报告全部逐字/哈希通过。根已完整读当前报告、执行源和实际日志；全局检查现行消费者及31份retention无canonical或生产输入引用。仅退役这一已完准备输出；永久恢复说明见notes/2026-12-06-frontload-source-preparation-recovery.md，源码、独立输入、完成态、活父及未知状态不变。真pull88fc4aec1cbb6e4dfc6f73e38ccaf37578d9fe73后双README无差异，号已入H。数学主线继续同一新帽/原肩真实回代及完整桥构造。
