@@ -5125,6 +5125,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47435091859/extension-31-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "e31f3349b5338a61bd036256cbfcc933e328286446230d33e069346ade15d3fa",
+      "git_blob": "90740269672865589ce246f9eb9a3ed9e3a1d462",
+      "source_commit": "cc4309843536e7f79603ddf0da86ed8f189f72d0",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47435091859/extension-4-rules-refresh/run.json",
       "bytes": 1428,
       "sha256": "3ce8497cdfb5389d6b7636e1b573ed7db660d71161931bf02052f947e652ba35",
@@ -6237,6 +6245,22 @@
       "producer_script": "amplitude_half_fields_original_BFGS_step_memory_4f20805d.py"
     },
     {
+      "path": "results/runs/47504220341/extension-1-H060-a0-a30-half-fields-actual-coefficient-checkpoint/run.json",
+      "bytes": 16597,
+      "sha256": "4bd682342a477eabf86a106345964eba69bc4987f7797352d344470c7e553dca",
+      "git_blob": "6e74b4488d489fbe85ac8ae9093dd7bea921be13",
+      "source_commit": "cc4309843536e7f79603ddf0da86ed8f189f72d0",
+      "producer_script": "amplitude_half_fields_original_BFGS_step_memory_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-H060-a45-a60-a90-half-fields-actual-coefficient-checkpoint/run.json",
+      "bytes": 21503,
+      "sha256": "b035477616b8343a6d20a484f43ec5c2c3fe7632e215320404914a0e2666d2ff",
+      "git_blob": "1f1607757505264a302bbc1c05a17f81f8accee2",
+      "source_commit": "cc4309843536e7f79603ddf0da86ed8f189f72d0",
+      "producer_script": "amplitude_half_fields_original_BFGS_step_memory_4f20805d.py"
+    },
+    {
       "path": "results/runs/47504220341/extension-1-contact-H020-fixed-sync-first-return-from-actual-2-chronological/run.json",
       "bytes": 8315,
       "sha256": "203094a4836b8f8445c312318ea1205a61ea0e58ff3d3dd057fd710f9aa842b1",
@@ -6363,6 +6387,14 @@
       "git_blob": "e721af874c2e3588343a550045d259c315439b87",
       "source_commit": "f1b93880e12db9eabf2e5fd1fb9490d4d6a6bf8f",
       "producer_script": "receive_a60_measured_minimum_from_original_affine_sections_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47516201494/extension-1-contact-H060-fixed-free-actual40-pending45-through-first-return-G5-disk/run.json",
+      "bytes": 38556,
+      "sha256": "c48786c05ec960360dbe6a4ab883e72587b1041d56e49b607725d152bf37815d",
+      "git_blob": "919efa7f5fc1808df5aa15a3237208066caa4a63",
+      "source_commit": "cc4309843536e7f79603ddf0da86ed8f189f72d0",
+      "producer_script": "contact_H060_first_return_current_products_disk_4f20805d.py"
     },
     {
       "path": "results/runs/47516201494/extension-1-contact-H060-fixed80-4197-resume-registered-G5-4096-trial-tiles/run.json",
@@ -6493,6 +6525,22 @@
       "producer_script": "receive_a90_actual_positive_neighbor_wall_archive_4f20805d.py"
     },
     {
+      "path": "results/runs/47533966593/extension-1-contact-H080-fixed-free-out50-actual1449-to1653-K28-K32-fine-kp256/run.json",
+      "bytes": 27842,
+      "sha256": "034ca6092a633f7bf39920fa2a5013cdd6858bc0538185ecb4076cd602d43d08",
+      "git_blob": "0925112f344ef53c4ee834141bc0a997bea2eef1",
+      "source_commit": "cc4309843536e7f79603ddf0da86ed8f189f72d0",
+      "producer_script": "contact_H080_fixed_free50_measured_phase_K28_K32_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47536379766/extension-1-H040-five-half-fields-four-G5-and-current-zero-degree-G3-readback/run.json",
+      "bytes": 27872,
+      "sha256": "ec41ac16060fc8b08af99aea5771c1f80f4bc167f6b9e3d249398c5611f55c30",
+      "git_blob": "f2ab62085a79e80825accd84ce23153acf31b12c",
+      "source_commit": "cc4309843536e7f79603ddf0da86ed8f189f72d0",
+      "producer_script": "amplitude_half_fields_original_BFGS_step_memory_4f20805d.py"
+    },
+    {
       "path": "results/runs/47536379766/extension-1-contact-H080-sync-return310-2048-spectrum-from-original-pressure-patches/run.json",
       "bytes": 5957,
       "sha256": "b2a695fae14431491093f02646205f36c4f38e2a0110c39c3ed34ae442dd9881",
@@ -6531,6 +6579,22 @@
       "git_blob": "d0134508b2146689029657cd0471ad5cf6748f47",
       "source_commit": "b258f5cf4609d06f82d3c7d85026658ebf6aa4e4",
       "producer_script": "read_a90_actual_negative_neighbor_wall_and_measured_flanks_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47541350997/extension-1-contact-H080-sync-return310-3584-terminal-spectrum-original-typed-patch-frame/run.json",
+      "bytes": 5970,
+      "sha256": "1350262fb4a022e2a9c89ba93d48df123272ab66644cc7fe7e4b53a2fbbd4e0a",
+      "git_blob": "cb7521ae5f9f47aaca906da459e4f0866c8b6723",
+      "source_commit": "cc4309843536e7f79603ddf0da86ed8f189f72d0",
+      "producer_script": "contact_H080_sync_return310_original_patch_coefficients_for_terminal_spectrum_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47543295868/extension-1-H010-read-original-out165-through-last-measured-control/run.json",
+      "bytes": 2171,
+      "sha256": "4804df2f0954edbc3b3ea6a35ed462a898b859a6a9ffc6474a584c744dd0786c",
+      "git_blob": "d1f4eb1add96e39908985abe2c53d9489d119968",
+      "source_commit": "cc4309843536e7f79603ddf0da86ed8f189f72d0",
+      "producer_script": "read_H010_actual_out165_through_last_original_control_4f20805d.py"
     }
   ]
 }

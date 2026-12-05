@@ -1,0 +1,8 @@
+{
+  "source_commit": "cc4309843536e7f79603ddf0da86ed8f189f72d0",
+  "retained_current_manifest": "results/runs/47543295868/extension-1-H080-original-73-control-amplitude-energy-torque-strain-plots/run.json",
+  "selected_count": 8,
+  "removed_original_bytes": 141940,
+  "tracked_directory_before_bytes": 197348880,
+  "registry_sha256": "f6505c6a0152baa053d6fe2b843800efca5271783bb8307a151ddbdd51b8ecad"
+}
