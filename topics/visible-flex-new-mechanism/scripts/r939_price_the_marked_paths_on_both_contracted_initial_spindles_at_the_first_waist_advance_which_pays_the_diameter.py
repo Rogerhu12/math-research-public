@@ -68,7 +68,7 @@ class Position:
             polynomials=[size.local_poly(v,L,H)[0] for v in fields]
             # Bound first/second derivatives on t in [0,1] in the local
             # power basis. The s<.91 constraint is proved by canonical().
-            th=(polynomials[0]+polynomials[1])/2
+            th=(polynomials[0]+polynomials[1])*(arb(1)/2)
             def norm(poly,n):
                 return sum(abs(poly[j])*math.prod(range(j-n+1,j+1)) for j in range(n,len(poly)))
             th1,th2=norm(th,1),norm(th,2)
