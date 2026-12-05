@@ -52,7 +52,6 @@ class Arc:
         breaks=np.unique(np.r_[np.linspace(0,1,opt['pieces']+1),[.018,.047,.091,.913,.956,.982]])
         knot=np.r_[np.zeros(k),breaks,np.ones(k)];self.knots=knot
         self.s=BSpline(knot,np.eye(len(knot)-k-1),k);n=self.s.c.shape[0];self.L=p.hi-p.lo
-        self.B=native.moment.sl.bern
         self.indices=np.arange(2,n-2);self.base=np.zeros(n)
         a=np.array([self.u]);self.left=p.left.section(np.array([p.lo]),a)[:,0]
         self.right=p.right.section(np.array([p.hi]),a)[:,0]
@@ -107,7 +106,7 @@ def solve(arcs,target,op,allow):
             rate=a.A@a.coeff(y);A=a.A[:,a.indices]
             for val,jac,slack in ((a.wall-h,-H,-2),(h-op['floor'],H,None),
                                    (a.bound-rate,-A,-1),(a.bound+rate,A,-1)):
-                cj=np.zeros((len(h) if jac is H or jac.shape[0]==len(h) else len(rate),D))
+                cj=np.zeros((len(val),D))
                 cj[:,sl]=jac
                 if slack is not None:
                     cj[:,slack]=1;val=val+x[slack]
