@@ -291,3 +291,6 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 - 2026-12-05 18:41 UTC，同会话：新增本仓库.github/workflows中八锥精度、活动锥、六锥续算、两真幅与四真幅工作流，供本题复用存量矩阵和运行新真实点；不动根LOG、不上传原数组。
 - 2026-12-05 18:41 UTC — 47554745960，固定真初 g 的 23 个材料场与四个 PSD，五网最大 κ 1.810995、g 误差 .19986227；[完整实返](notes/2026-12-05-47554745960-material-first-and-second-jets-reach-the-polar-sleeve-and-reduce-the-largest-measured-spindle-curvature.md)。
 - 2026-12-05 18:48 UTC — 47555793828 对八张真帽逐时间全盘证出两号法球，统一 r>.75740764；[有理回执](results/R939-the-eight-helicoidal-spindle-disks-keep-their-common-spherical-metric-and-two-sided-balls-throughout-every-pitch-history.md)。
+- 2026-12-05 19:32 UTC，Astra-new-mechanism-4fe8b2c7-20261202：补交475546四真正材层和475558两邻时正系数真候选，完整九时九槽/36场并集；两个AlmostSolved向量仍未用，固定参考与物像不变。
+- 2026-12-05 19:32 UTC，同会话：新增坐标盒/平衡stencil的有理夹角核及47559704495精确球面/瘦面校验，明确真点盒、全degree及初体闭C²基础仍待付；新辅助workflow仅运行该新核。
+- 2026-12-05 19:32 UTC，同会话：18:52:57–19:24:27共享App403期间持续推导缓存，恢复补交；native123真私/公pull均19:24:49，间隔<1h，三README同pin，私QUEUE本行仍进行中，下次19:50。
