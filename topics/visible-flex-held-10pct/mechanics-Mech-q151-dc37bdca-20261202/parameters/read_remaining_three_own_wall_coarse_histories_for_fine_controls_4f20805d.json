@@ -1,0 +1,98 @@
+{
+  "schema": "q151-own-wall-coarse-originals-for-fine-history-inventory-v1",
+  "new_source_integrals": 0,
+  "new_control_points": 0,
+  "cases": [
+    {
+      "label": "H020",
+      "size": "H150",
+      "h_mm": 0.2,
+      "job": {
+        "path": "parameters/H020_actual_return155_mapped_current_source_4f20805d_job.json",
+        "bytes": 662,
+        "git_blob_sha1": "f016df7122c979d13dc1b7eb037fa39c4e51a47a",
+        "sha256": "70e79434d1b5079b778a7e08872dd38e276f95e8a6c0d4ce829088e4124435fb"
+      },
+      "completed_receipt": {
+        "path": "results/source_receipts/H020_actual_step5_complete_return_to_zero_4f20805d.json",
+        "bytes": 25721,
+        "git_blob_sha1": "3a2575e787283463755544a0c3da8916546131fb",
+        "sha256": "a6a3261386c054a89e3aca623c651ce5f43579d840c983467a7b6b10d8afb9c9"
+      },
+      "execution": {
+        "path": "parameters/H020_actual_return155_mapped_current_source_4f20805d.json",
+        "bytes": 16692,
+        "git_blob_sha1": "0217b95aacdfa8dcbc524c32f556a6c8006dc56f",
+        "sha256": "318c7ef89f4da8ade13ef798ae6043f8814f2f81ff1e20dd35e1811f7ab9a111"
+      },
+      "physical": {
+        "path": "parameters/amplitude_H020_exact_runtime_canonical_F5_history_step5_4f20805d.json",
+        "bytes": 5850,
+        "git_blob_sha1": "5bd9bcaa57745d6090d197a4e85516476e361043",
+        "sha256": "81b30f14a248c2a5172114067d180347853ed7523e6159f86cbb1fa5c24b61f5"
+      }
+    },
+    {
+      "label": "H040",
+      "size": "H150",
+      "h_mm": 0.4,
+      "job": {
+        "path": "parameters/H040_actual_return145_iteration12_zero_face_history_4f20805d_job.json",
+        "bytes": 777,
+        "git_blob_sha1": "97bd9967582e8606e7fd70a3eb576a9d527d105e",
+        "sha256": "81c7687df48241a4fa6969a6b69f461524cadf6ca0493079bc391507894685a8"
+      },
+      "completed_receipt": {
+        "path": "results/source_receipts/H040_actual_step5_complete_return_to_zero_4f20805d.json",
+        "bytes": 27042,
+        "git_blob_sha1": "75c9f3b56be23f61dcf59b51baddfbcb4b84055b",
+        "sha256": "09fd0f1cb3667c5bfab933499831bed6e73deb0dc76a82fd4c85181d628df4e8"
+      },
+      "execution": {
+        "path": "parameters/amplitude_H040_actual_zero_face_history_step5_4f20805d.json",
+        "bytes": 14880,
+        "git_blob_sha1": "ba2363c9f217a70efc2ffbae6f1b69dbe111168f",
+        "sha256": "2e5b5d3d2ff65e6b99699f720540f8f0c4dc438354b0c519f40534eb4f0de006"
+      },
+      "physical": {
+        "path": "parameters/amplitude_H040_exact_runtime_canonical_F5_history_step5_4f20805d.json",
+        "bytes": 5850,
+        "git_blob_sha1": "d3505863d6fb13e66737d86a9e471bdf5fdd7807",
+        "sha256": "6f6bedf2640585beb9d6583e3e7fccb339f7aa59a007d07f459c9ceccee1df0d"
+      }
+    },
+    {
+      "label": "D060",
+      "size": "D150",
+      "h_mm": 0.6,
+      "job": {
+        "path": "parameters/D150_actual_return150_iteration11_zero_face_history_4f20805d_job.json",
+        "bytes": 765,
+        "git_blob_sha1": "ceb959f6b14b7a51cc069f588d293a1d96ea8b45",
+        "sha256": "c868d6e5fc32f8099c72bab19951729bf391a257ae227e111146d9283af508d9"
+      },
+      "completed_receipt": {
+        "path": "results/source_receipts/D150_actual_step5_complete_return_to_zero_4f20805d.json",
+        "bytes": 27139,
+        "git_blob_sha1": "3545e827e8005fb814a6ad8df315e64c903fd2e4",
+        "sha256": "457dd3a6dc290f2648e10d3628162e140f75495aa1c70803f5a20b35adcfc4f1"
+      },
+      "execution": {
+        "path": "parameters/amplitude_D150_actual_zero_face_history_step5_4f20805d.json",
+        "bytes": 15679,
+        "git_blob_sha1": "e120c9a1b5e7f8e106a6ca25ca252c23b9ac1aeb",
+        "sha256": "4a791e3ee0e2a1fb89b0792dd6c0133029ec0e3785365e59b3b0a83dc52fee5b"
+      },
+      "physical": {
+        "path": "parameters/amplitude_D150_actual_canonical_F5_history_step5_4f20805d.json",
+        "bytes": 5967,
+        "git_blob_sha1": "27269a3cdfe632fa71eed4b471b2ff09e3f8fcbb",
+        "sha256": "45de07a25d9095259b77d7464510102f5ca3f76a89407d0a22a91e6c86c8ca0e"
+      }
+    }
+  ],
+  "operators": {
+    "read_H080_measured_return135_through_last_original_control_4f20805d.py": "2264335917fdb09a17e535d97bc9ec1424a1c63e188e1b43101bfc5a6c2beb7f",
+    "receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  }
+}

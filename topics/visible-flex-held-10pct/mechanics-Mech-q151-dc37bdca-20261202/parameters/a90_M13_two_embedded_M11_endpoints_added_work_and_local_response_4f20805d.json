@@ -1,0 +1,71 @@
+{
+  "producer": {
+    "run_id": 47550075227,
+    "job_id": 145767533858,
+    "case": "a90-M13-added-780-virtual-works-and-current-response-at-both-M11-roots",
+    "source_commit": "f7927a16266e27a72a383c3d15c2a167c4c09de7",
+    "archive_id": 15947131550,
+    "archive_name": "q151-extension-47550075227-1-a90-M13-added-780-virtual-works-and-current-response-at-both-M11-roots",
+    "archive_sha256": "1e12348135c1b8e653f56b380315e21adc8dc1cf3ad0b5eeeef0243ed1a75373",
+    "archive_bytes": 487113454,
+    "manifest_publication": "52850cf52a9da9d27a5099375acf981ab432f66c",
+    "manifest_bytes": 110013,
+    "manifest_git_blob_sha1": "3eb01a7c3498cd476d2006cea67a72d8bc92d4c8"
+  },
+  "sources": {
+    "report": {
+      "path": "results/runs/47550075227/extension-1-a90-M13-added-780-virtual-works-and-current-response-at-both-M11-roots/output/M13_endpoints_virtual_work_and_local_response.json",
+      "ref": "52850cf52a9da9d27a5099375acf981ab432f66c",
+      "bytes": 30282,
+      "sha256": "231dce123cdbf6d032cbf038563b94c9d6c389bbc4753e11dfd934fafa30eb42"
+    },
+    "pair": {
+      "path": "results/source_receipts/a90_M11_and_a60_affine_connected_wells_saddles_and_barriers_4f20805d.json",
+      "ref": "f7927a16266e27a72a383c3d15c2a167c4c09de7",
+      "bytes": 25041,
+      "sha256": "28bb8c92794c6b92c4d2256dbbf3aa2a96d9084ac63e0765eb8b325fbe632c4e"
+    },
+    "G3_first_variation": {
+      "path": "results/runs/47550075227/extension-1-a90-M13-added-780-virtual-works-and-current-response-at-both-M11-roots/output/points/M11_actual_endpoints/G3/states/blocks/two_endpoints_M12_M13_virtual_work/index.json",
+      "ref": "52850cf52a9da9d27a5099375acf981ab432f66c",
+      "bytes": 1790,
+      "sha256": "3788d7f0d8cacec5832c7fc4aebb323f20e261741a4fce22be44b89c481a1c97"
+    },
+    "G3_selected_HVP": {
+      "path": "results/runs/47550075227/extension-1-a90-M13-added-780-virtual-works-and-current-response-at-both-M11-roots/output/points/M11_actual_endpoints/G3/states/blocks/endpoint_selected_current_HVP/index.json",
+      "ref": "52850cf52a9da9d27a5099375acf981ab432f66c",
+      "bytes": 773,
+      "sha256": "e52bafa87284a51c179638d39c0bbc935711c2ad2c557ddb2891816d82888100"
+    },
+    "G5_first_variation": {
+      "path": "results/runs/47550075227/extension-1-a90-M13-added-780-virtual-works-and-current-response-at-both-M11-roots/output/points/M11_actual_endpoints/G5/states/blocks/two_endpoints_M12_M13_virtual_work/index.json",
+      "ref": "52850cf52a9da9d27a5099375acf981ab432f66c",
+      "bytes": 1790,
+      "sha256": "3387087027c80d0de9bccd42e669c5ad50a1c87fec111971d56533d1fd2bd0e5"
+    },
+    "G5_selected_HVP": {
+      "path": "results/runs/47550075227/extension-1-a90-M13-added-780-virtual-works-and-current-response-at-both-M11-roots/output/points/M11_actual_endpoints/G5/states/blocks/endpoint_selected_current_HVP/index.json",
+      "ref": "52850cf52a9da9d27a5099375acf981ab432f66c",
+      "bytes": 773,
+      "sha256": "097588235ccf8571f3d139ebfba4d897480be7206633eaafb7e01e6ddec92a0d"
+    },
+    "native_index": {
+      "path": "results/runs/47550075227/extension-1-a90-M13-added-780-virtual-works-and-current-response-at-both-M11-roots/output/reference_matrices/50fad7c543f800883df2f47ce91181301ab6645eb2506840267c07007fab34fb/index.json",
+      "ref": "52850cf52a9da9d27a5099375acf981ab432f66c",
+      "bytes": 32744,
+      "sha256": "803a039594a2f7205c7df275551f42cd5bf79f82891509cfcf635815173b43bc"
+    },
+    "coordinates": {
+      "path": "results/runs/47550075227/extension-1-a90-M13-added-780-virtual-works-and-current-response-at-both-M11-roots/output/reference_matrices/adf71367e860c194a35aa89ceebd2a2955a6c12419a43b1d19ab49989345caea/M13_physical_coordinates.json",
+      "ref": "52850cf52a9da9d27a5099375acf981ab432f66c",
+      "bytes": 253,
+      "sha256": "adff77a4749a1891ee6bd20f9214a00926ff3b9659cdf25454a5895b20ee4233"
+    },
+    "identity": {
+      "path": "results/runs/47550075227/extension-1-a90-M13-added-780-virtual-works-and-current-response-at-both-M11-roots/output/identity.json",
+      "ref": "52850cf52a9da9d27a5099375acf981ab432f66c",
+      "bytes": 173,
+      "sha256": "986b789370cf6b6d413f4b46c18eb06339d73b1165b35f2817435cde82688703"
+    }
+  }
+}

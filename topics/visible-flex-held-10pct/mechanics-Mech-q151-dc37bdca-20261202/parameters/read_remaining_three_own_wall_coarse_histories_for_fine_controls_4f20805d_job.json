@@ -1,0 +1,14 @@
+{
+  "name": "read-H020-H040-D150-own-73-point-originals-for-fine-controls",
+  "script": "read_remaining_three_own_wall_coarse_histories_for_fine_controls_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--registration",
+    "parameters/read_remaining_three_own_wall_coarse_histories_for_fine_controls_4f20805d.json",
+    "--sha256",
+    "ed3183f5f05aeea9261c29431ea3fbf7d5d5071d8980a39715fb0bdfa3343c2f"
+  ]
+}

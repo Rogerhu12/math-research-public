@@ -1,0 +1,64 @@
+{
+  "schema": "q151-measured-prefix-load-lower-bounds-v2",
+  "previous_receipt": "results/source_receipts/sixteen_actual_grip_prefixes_observed_load_lower_bounds_208_4f20805d.json",
+  "previous_control_pairs": 107,
+  "scope": "Maxima of absolute readings on each accepted, from-A chronological path, separately for both per-finger opening forces and both pole and combined torques. Values bound what the completed path must reach. The 16 paths have different extents, and a pending control or a peak of an independently seeded stationary field does not enter.",
+  "inputs": {
+    "results/source_receipts/sixteen_actual_grip_prefixes_observed_load_lower_bounds_208_4f20805d.json": {
+      "bytes": 31583,
+      "sha256": "cf6904f9ca5116e57999de4cc59a28ee125fa70f1c7e6f2321cc5611e730cecc"
+    },
+    "results/contact_H020_soft_sync_205_accepted_first_return_prefix_4f20805d.json": {
+      "bytes": 42505,
+      "sha256": "4a3325a58ce4566043744fcd0d77cadfa9ef26b8cc0cdebb096e13a20ec5ad3d"
+    },
+    "results/contact_H060_fixed_free_actual45_50_and_pending55_4f20805d.json": {
+      "bytes": 40421,
+      "sha256": "3376dca487fc7311eccc771df7b3cc581bb30c359a146e95cf292b57d73e2fef"
+    },
+    "results/contact_H060_soft_sync_202_accepted_first_return_prefix_4f20805d.json": {
+      "bytes": 41639,
+      "sha256": "8fe33c0fbd66ee14ab4361f20b5f467e8b50bc5379ca1f5836d026056483d9f4"
+    },
+    "results/contact_H080_fixed_free_202_accepted_first_return_prefix_4f20805d.json": {
+      "bytes": 30909,
+      "sha256": "b3673a91867120a7d095460bc61903ccea2252180ad677915dbeb624bc890c93"
+    }
+  },
+  "updates": [
+    {
+      "thickness_mm": 0.2,
+      "waist": "compliant",
+      "lower_pole": "synchronous",
+      "source": "results/contact_H020_soft_sync_205_accepted_first_return_prefix_4f20805d.json",
+      "source_publication": "9e6df913bb579378ea680ba005fc59047bc88e14",
+      "previous_final_endpoint": "path_objects/15a4838833f0fd880dd81bdd88351812fdc640b0792d42728dee0ba585d0ce96.npz"
+    },
+    {
+      "thickness_mm": 0.6,
+      "waist": "fixed",
+      "lower_pole": "free_yaw",
+      "source": "results/contact_H060_fixed_free_actual45_50_and_pending55_4f20805d.json",
+      "source_publication": "020eca0b2ad01ffde3ddca78db14bebae62088b5",
+      "previous_final_endpoint": "path_objects/fe7f9f5dec9d1bf4883c48845a29330a8996296f6e64b52ba040e4c6882d82c3.npz"
+    },
+    {
+      "thickness_mm": 0.6,
+      "waist": "compliant",
+      "lower_pole": "synchronous",
+      "source": "results/contact_H060_soft_sync_202_accepted_first_return_prefix_4f20805d.json",
+      "source_publication": "8c4a789a1f88a7bdcde0df9864a0c02d7506f0e1",
+      "previous_final_endpoint": "path_objects/7420962208e31648c56479140248b4582c5575e0131f522a81c316c5b44764dc.npz"
+    },
+    {
+      "thickness_mm": 0.8,
+      "waist": "fixed",
+      "lower_pole": "free_yaw",
+      "source": "results/contact_H080_fixed_free_202_accepted_first_return_prefix_4f20805d.json",
+      "source_publication": "502d44615880e7d082c2705114432fc8abd4870e",
+      "previous_final_endpoint": "path_objects/8e9fc0a9836f77d93d267d785b52ddadacd275e9b3753bb2ae7310da7c82642d.npz"
+    }
+  ],
+  "source_commit": "7419ec67b59e5301af4b3671832267b1c092cb01",
+  "expected_control_pairs": 120
+}

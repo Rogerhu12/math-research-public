@@ -1,0 +1,22 @@
+{
+  "side": "thinner",
+  "relative_wall": 0.99,
+  "target_h_mm": 0.002257190540514041,
+  "parent_state_sha256": "33c254edd058156429d2766c3d82de632be42c1b015fb87b583abb709b3b1213",
+  "measured_fold": [
+    "results/source_receipts/a90_two_source_M11_coupled_fold_and_M9_comparison_4f20805d.json",
+    "179f398a4c0af5616254fc7a1cb7aef7c6acf1bfa0e57afe186a8f3e55e76661"
+  ],
+  "actual_center_request": [
+    "parameters/fold_a90_M11_actual_shared_section_coupled_fold_4f20805d.json",
+    "1750ba42224a512ce5d96e839d914f76fcf08a04afac319e72d5da8f0660485a"
+  ],
+  "operators": {
+    "scripts/fold_a90_M11_follow_original_measured_branch_4f20805d.py": "b7c94a96bf6a3a98a1d24caf764fe4c93a142c41ed02f25537ebb46736452eea",
+    "scripts/receive_a90_M11_original_material_work_and_connected_sections_4f20805d.py": "702caeb8f7fe0bfaeb1acef81fded1c921553f70df2d77128fa91aac4e69ec00",
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+    "scripts/fold_a90_M11_actual_shared_section_coupled_fold_4f20805d.py": "7ae81d7cf3912b8d0b6c616a164078e1c1dbd980e8466ae5f151e5491215dfc9",
+    "scripts/fold_a90_measured_neighbor_wall_sides_4f20805d.py": "c7d3eec8b3b8f4fcff7ee67793afe24a5ada39df48acac294e4d1b35e99c82a8",
+    "scripts/fold_a90_M11_neighbor_walls_from_measured_center_4f20805d.py": "50b0083f08d968c95105b42cb553ad857301b7d557e3387c6115ed04a9fedff0"
+  }
+}

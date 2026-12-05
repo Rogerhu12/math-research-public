@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 220: continue only the actual run205 H020 compliant/synchronous 40-degree prefix and its unaccepted 45-degree successor, and restore the original run205 H080 compliant/free archive before accepting or extending any new node. Preserve each fixture's own physical frame, contacts, two finger displacements, true G5 energy/gradient and original acceptance. Read original H010 five-half-field checkpoints without new integration; evaluate the full deformed fixed-phase tangent at the measured H010 low30 state; recover H060 half0 physical equatorial rows with the original geometric tolerance before computing missing material directions. Receive actual same-parent a30 well/saddle, both M9 a90 neighboring walls, and the M11 a90 fold with thickness-axis 2-percent pass separated from amplitude, membrane, strain, barrier and own-side gaps. Preserve exact repeated results through relative links and retain recoverable obsolete plots in Git. No completed hand cycle, final critical thickness or thin-limit theorem is claimed.",
+  "purpose": "221: continue two measured hand histories first; read three own-wall coarse originals and the original affine a60 fold without new integration; correct the actual M13 connected pair, measure a30 added work and a90 M11 own neighboring walls.",
   "jobs": [
     {
-      "name": "contact-H020-soft-sync-actual-40-and-next-field-to-first-return",
-      "script": "contact_H020_soft_sync_H080_soft_free_actual_639_search_first_return_4f20805d.py",
+      "name": "contact-H080-soft-sync-actual-90-and-next-field-to-first-return",
+      "script": "contact_H040_fixed_free_H080_soft_sync_639_measured_search_first_return_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H020_soft_sync_first_cycle_from_natural_A_4f20805d.json",
+        "{task}/parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
         "--registration-sha256",
-        "c7e8754ab5107fe49f55c0be754f4530bf2ea198facaaa6337017b80c379cbdc",
+        "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -25,19 +25,19 @@
         "--minutes",
         "270",
         "--resume",
-        "{task}/parameters/contact_H020_soft_sync_205_actual_first_return_4f20805d.json",
+        "{task}/parameters/contact_H080_soft_sync_206_actual_first_return_4f20805d.json",
         "--resume-sha256",
-        "8fd4d6a57ae6fe464f2c0d0de6d2016ef0cf69bccefa412ee1c76403a583f88c"
+        "bfb4f36bce0676c6945c9fb1c3f99634f0d7fbe98868b08a7f4e1ff6983b099a"
       ]
     },
     {
-      "name": "contact-H080-soft-free-original-205-prefix-to-first-return",
-      "script": "contact_H020_soft_sync_H080_soft_free_actual_639_search_first_return_4f20805d.py",
+      "name": "contact-H040-fixed-free-actual-55-and-next-field-to-first-return",
+      "script": "contact_H040_fixed_free_H080_soft_sync_639_measured_search_first_return_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H080_compliant_free_first_return_phase_4f20805d.json",
+        "{task}/parameters/contact_H040_fixed_free_own_first_return_4f20805d.json",
         "--registration-sha256",
-        "8251e6f4918b9396ff64dcd36eb159d5ec02aa811af873627b4d980f21fd3fe8",
+        "2f2e39e52e968c85ba9a0b894c9959c499f57bbf50ebabdfa41022c9c35be2c0",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -53,37 +53,33 @@
         "--minutes",
         "270",
         "--resume",
-        "{task}/parameters/contact_H080_soft_free_205_actual_first_return_4f20805d.json",
+        "{task}/parameters/contact_H040_fixed_free_207_actual_first_return_4f20805d.json",
         "--resume-sha256",
-        "e384fdd3e24d2ba1b7d722d05e642e122f74a6e16893218c003e5e83382ae403"
+        "3335ef3ec19fe0aceffb469e2c3c0b150220633d986efa644870579398bd5f5c"
       ]
     },
     {
-      "name": "H010-actual-30-low-amplitude-joint3735-static-full-phase-section",
-      "script": "amplitude_H010_actual_positive_low30_3735_fixed_phase_tangent_4f20805d.py",
+      "name": "read-H020-H040-D150-own-73-point-originals-for-fine-controls",
+      "script": "read_remaining_three_own_wall_coarse_histories_for_fine_controls_4f20805d.py",
       "args": [
-        "--cache",
-        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/H010_actual_positive_low30_3735_fixed_phase_tangent_4f20805d.json",
-        "--plan-sha",
-        "9ad041ebed0eb02b007e729ea81491f4fe003658305ccd2511e2cb67ff23148b",
-        "--minutes",
-        "265"
-      ]
-    },
-    {
-      "name": "H010-read-original-five-fixed-half-field-G5-checkpoints-and-material-responses",
-      "script": "read_H010_five_fixed_half_fields_from_original_completed_G5_source_checkpoints_4f20805d.py",
-      "args": [
         "--registration",
-        "parameters/H010_five_fixed_half_fields_from_original_completed_G5_source_checkpoints_4f20805d.json",
+        "parameters/read_remaining_three_own_wall_coarse_histories_for_fine_controls_4f20805d.json",
         "--sha256",
-        "589f73db78df28a8bedd1b8a7f703ddd9ddd7791d927aa290e8be6b3c22bb71f",
+        "ed3183f5f05aeea9261c29431ea3fbf7d5d5071d8980a39715fb0bdfa3343c2f"
+      ]
+    },
+    {
+      "name": "a60-original-affine-fold-source-centers-and-cursors-read",
+      "script": "receive_a60_actual_affine_coupled_fold_trials_and_source_cursors_4f20805d.py",
+      "args": [
+        "--registration",
+        "parameters/a60_actual_affine_coupled_fold_trials_and_source_cursors_4f20805d.json",
+        "--sha256",
+        "6f2b308a42370a946ed6ce460c9c71483d116780e71156274b8cbd8226a78747",
         "--grid-dir",
         "{grid}",
         "--out",
@@ -91,8 +87,8 @@
       ]
     },
     {
-      "name": "H060-half0-original-native-equator-and-36-material-sources",
-      "script": "amplitude_H060_half0_actual_equator_rows_and_material_phase_midpoints_4f20805d.py",
+      "name": "a90-M13-real-connected-pair-from-one-relaxed-interior-and-measured-endpoints",
+      "script": "fold_a90_M13_connected_pair_from_measured_added_work_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -100,14 +96,66 @@
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/H060_half0_actual_equator_rows_and_material_phase_midpoints_4f20805d.json",
-        "--plan-sha",
-        "897f1770fb95865ac1d63da31902cd6c0a605a058da4a07d1615da01f8708a71",
+        "--request",
+        "parameters/fold_a90_M13_connected_pair_from_measured_added_work_4f20805d.json",
+        "--request-sha",
+        "c8e4c2e7463445e2a4319a25e085a8d2e724d015db7b7594c513d87ba770e695",
         "--minutes",
-        "268",
-        "--max-steps",
-        "80"
+        "265"
+      ]
+    },
+    {
+      "name": "a30-K81-M11-972-added-works-at-connected-well-and-saddle",
+      "script": "fold_a30_K81_M11_virtual_work_at_connected_roots_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a30_K81_M11_virtual_work_at_connected_roots_4f20805d.json",
+        "--request-sha",
+        "6b00e88240127aed7d4e1a6925e38809a2f2d36202ddfc4f8fe49ac5075bd1fa",
+        "--minutes",
+        "265"
+      ]
+    },
+    {
+      "name": "a90-M11-actual-neighbor-099-of-two-source-center",
+      "script": "fold_a90_M11_neighbor_walls_from_measured_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a90_M11_actual_neighbor_099_4f20805d.json",
+        "--request-sha",
+        "8d6b292618f438f939a809fbdc3340278c92109862d4e673b9f9d8c79ce39f68",
+        "--minutes",
+        "265"
+      ]
+    },
+    {
+      "name": "a90-M11-actual-neighbor-101-of-two-source-center",
+      "script": "fold_a90_M11_neighbor_walls_from_measured_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a90_M11_actual_neighbor_101_4f20805d.json",
+        "--request-sha",
+        "1c93307d522ff6cd957ffc2ec81768b1fbee3d27054ec91bf48372fce77798e7",
+        "--minutes",
+        "265"
       ]
     }
   ]

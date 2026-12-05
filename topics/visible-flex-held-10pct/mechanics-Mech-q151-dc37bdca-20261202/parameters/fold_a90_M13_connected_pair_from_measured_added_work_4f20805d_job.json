@@ -1,0 +1,18 @@
+{
+  "name": "a90-M13-real-connected-pair-from-one-relaxed-interior-and-measured-endpoints",
+  "script": "fold_a90_M13_connected_pair_from_measured_added_work_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a90_M13_connected_pair_from_measured_added_work_4f20805d.json",
+    "--request-sha",
+    "c8e4c2e7463445e2a4319a25e085a8d2e724d015db7b7594c513d87ba770e695",
+    "--minutes",
+    "265"
+  ]
+}

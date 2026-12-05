@@ -1,0 +1,29 @@
+{
+  "run_id": 47532673636,
+  "job_id": 145713157061,
+  "attempt": 1,
+  "case": "a60-coupled-wall-fold-from-own-resolved-amplitude-and-thickness-response",
+  "source_commit": "6af1286d9ec7d5170179af8dd314ecf409ca0075",
+  "archive_id": 15949042462,
+  "archive_name": "q151-extension-47532673636-1-a60-coupled-wall-fold-from-own-resolved-amplitude-and-thickness-response",
+  "archive_bytes": 1382666720,
+  "archive_sha256": "d813a89c85acb1e8bc3b861ab06dee137680a01a7621c7b14e53b08fc9af386b",
+  "degree": 60,
+  "model_size": 3745,
+  "fixed_dimension": 3736,
+  "producer_request": "parameters/fold_a60_actual_controlled_branch_coupled_center_4f20805d.json",
+  "producer_request_sha256": "9681793c00d29b10b9b1778735dfb2a0be7a9a6bc9f36c03ebd64a88efdcbc88",
+  "source_branch": [
+    "results/source_receipts/a60_actual_3745_wall_reaction_and_three_positive_thickness_sections_4f20805d.json",
+    "6102c366f2fe65229e4e1d32bbff5128496ee0598c628deeed0805cc2d954552"
+  ],
+  "accepted_endpoints": [
+    "results/source_receipts/a90_M11_and_a60_affine_connected_wells_saddles_and_barriers_4f20805d.json",
+    "28bb8c92794c6b92c4d2256dbbf3aa2a96d9084ac63e0765eb8b325fbe632c4e"
+  ],
+  "operators": {
+    "scripts/fold_a60_actual_controlled_branch_coupled_center_4f20805d.py": "ce6eaeb79926e63beeaf1dc120a75e1d926ca86c844243ee5de898ec54a6e1e7",
+    "scripts/receive_a90_measured_coupled_fold_source_4f20805d.py": "0fbaaad06dd1e4d26e135a98a2dea1626e003fb78a43d3ed9d49580d6d3eab3d",
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  }
+}
