@@ -6,6 +6,12 @@
 
 ## 新增结论
 
+- **[R1329](results/R1329-a-compulsory-bend-and-a-constructive-gram-correction-at-the-rolled-axes.md)**：8bb真卷轴的C²精确续接必有二形变化E(h)≥ch²，排C⁴及保持原小片的重参；同一固定g有显式三积分真实线化修正，精确剩DΔXᵀDΔX=O(s⁶)。仅局部扇区；常用宽度首步变坏、四平点及全局收敛未付。
+
+- **[R1328](results/R1328-a-thick-spatial-successor-with-a-wider-one-ppm-material-collar.md)**：固定8bb及3675，真da28新肩和更早物理展开各自全管/直径已付；两侧全材料v≥.9971、全角全相位相对Gram≤8.633e−7，v≥.998和两帽精确。目标未改，主肩仍约.00382。
+
+- **[R1327](results/R1327-a-thick-504-coordinate-body-with-the-exact-extended-polar-metric.md)**：完整五百零四坐标5a0b后代接入新8bb平领，原308全体加1072材料片近领核给强C²厚闭族与>.20177D材料商；两帽与v≥.998精确，主肩约.003827。
+
 - **[R1326](results/R1326-pointwise-preservation-of-height-forces-rigidity-on-a-closed-surface.md)**：连通紧闭浸入面上，若强C²精确等距族可经连续刚体规约让每材料点世界高度固定，则全族刚性。无凸性/有限秩分界假设；只限等高前提，不排当前纬圈高度变化的路线。
 
 - **[R1324](results/R1324-an-exact-extended-flat-polar-collar-on-a-certified-macroscopic-thick-movie.md)**：明确固定新8bb度量及真正正宽平领，指定物体全时D/reach、δmat>.20177D与δE>0均有证；两帽和延长平领严格等距。主肩仍约.0038685，新目标全肩和原容差精化继续。
