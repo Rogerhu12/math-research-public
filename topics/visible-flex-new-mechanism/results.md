@@ -290,3 +290,5 @@
 - 2026-12-05｜[用真实闭路载荷改变整张旋转场](notes/2026-12-05-47539107317-changing-the-whole-spindle-rotation-by-its-binding-circulations-halves-the-position-obstruction-on-the-working-graphs.md)，47539107317四步把工作图最坏分量 .133492 降到 .068781，两独立图降到 .061118/.078509。实际闭面的同一度量误差仍约 .185，两号法球和主曲率尚未通过。
 
 - [Compact spatial shears fitting a marked point’s first and second forms](results/R939-one-fixed-spatial-direction-gives-affine-finite-curvature-and-two-sided-ball-cones-for-an-entire-changing-surface.md) attain the best single-direction relative metric error, with any specified second form at finitely many disjoint centers. The optimum is zero when the original stretch eigenvalues straddle one. (`be936696`)
+
+- 2026-12-05｜[20图的整三维位置周期](results/R939-one-balanced-vector-flow-encloses-the-joint-three-dimensional-spindle-position-error-on-each-of-twenty-anchored-graphs.md)以整流和有向原始解夹住最优量，全宽<3.32e−9；[十二个有限空间模型](notes/2026-12-05-47540045443-two-finite-physical-spindle-steps-reduce-the-fixed-metric-error-on-all-five-layouts-and-increase-both-held-bending-peaks.md)两取，五网真实固定g误 .182910/.182811/.183500/.184174/.183790，两独网弯曲/球穿反升。下一改上帽实际刚姿与真实接带。
