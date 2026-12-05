@@ -2,6 +2,8 @@
 
 ## 最新完整实物与精度范围
 
+- [两个保持真硬帽的光滑直径多面体及强制内部移动](notes/R938-two-smooth-diameter-polytopes-fix-the-displaced-polar-donors-and-short-rigid-ended-chains-force-an-interior-shape-change.md) D严格小于3.053953/3.051262；两旧真端链即使内部预像独立动.01772/.03228仍排该g。五步后新物体独网κ11.4613/12.6035且两序球均失败。
+
 - [七波全时弯臂整球](./notes/2026-12-05-47471227516-eight-actual-seven-wave-changes-cut-the-common-tensor-error-and-certify-the-entire-moving-spheres-tube-and-two-displacements.md) 的初径 $\le7.451238$、全时 reach $\ge.758383$，同末两种位移分别 $\ge2.239921$ 与 $.070999$。同一张量的两套独立整网实测误差 $.243993/.244686$，尚待真实空间修正。
 
 - [完整非圆平面纬的独立实物](./notes/2026-12-05-47473113866-a-second-real-broad-section-update-preserves-every-material-circumference-and-reaches-the-transverse-curvature-budget.md) 严格保每时每圈的角系数，测试全张量 $.276227/.276134$；[九相三维与双标签的五个新方向](./notes/2026-12-05-47474716998-nine-complete-worlds-and-two-positive-material-labels-take-three-finite-steps-against-one-common-tensor.md) 在另两全网为 $.855516/.855522$。[比较曲面的有号距离、法夹角和曲率给连续全管](./results/R939-the-signed-distance-to-any-tubular-comparison-surface-transfers-a-full-normal-tube-from-height-angle-and-actual-curvature.md)。
