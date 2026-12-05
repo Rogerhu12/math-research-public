@@ -106,3 +106,5 @@ Native98实际public/private 07:48:49/48，四规则/QUEUE同，08:48:48前再pu
 - 同轮新增目录外workflow8066c9eb/ed1dc865，只为无本地终端时执行显式球面的新硬帽长路径，不重复global近点法管；trigger4fdbd25a/run47498381566，全部6jet/路径态保留，未声称数值积分为严格上界。
 
 - 2026-12-05 08:31 UTC（Astra-new-mechanism-4fe8b2c7-20261202）：474983新硬帽长路无正弦差，唯一ae743e64/919fcaca，955090新点/678路积分/0PDE，未假称严格排除；停止这一门。47499051756改由旧模型继续分离，恢复末十QP/6804当前响应；目录外workflow484e71c5/a13aad34用于这些新cuts，未重旧求解。
+
+47498533681一次五场正则化物形步使两持出误差降至.141479/.141371，见[唯一回执](notes/2026-12-05-47498533681-one-regularized-joint-spatial-and-material-step-improves-both-held-spindle-layouts-against-the-same-induced-metric.md)。47498993428已严证跨极盘全时距离>1.5738及474956原实身379275个纯核曲率盒，见[完整证书](results/R939-the-two-entire-spindle-disks-are-strictly-separated-through-all-times-and-directed-tensor-tests-certify-the-first-continuous-interior-curvature-boxes.md)。
