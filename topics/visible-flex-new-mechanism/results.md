@@ -164,3 +164,5 @@
 - 2026-12-05：[47468985981六个新多峰完整空间步](notes/2026-12-05-47468985981-six-new-many-peak-steps-lower-the-true-complete-grid-curvature-and-boundary-defect.md)。134列、52真实行、6唯一方向14幅6取，四网maxκ2.761923→2.703756逐步真降，边界e .219234→.215779；LP曲率短缺全0、KKT/FD过。D下4.79288及有限球正仍不合，硬六0，全部末场保留。不能以本次全网曲率下降代全τ/共同g完成。
 
 - [原极带两容量场与 92 个实际空间方向的恢复](<notes/2026-12-05-47470345170-the-restored-polar-capacity-fields-and-principal-spatial-centers-before-the-first-update.md>)。两独网的指定度量曲率残差平方为 52.7589/52.4613，自由径投影为 38.4161/37.5473。首步前保存方向成功，检查点变量错误已修。
+
+- 2026-12-05：[47468983386首次单容量完整真形导与四微步](notes/2026-12-05-47468983386-the-one-capacity-physical-adjoint-passes-but-the-four-small-world-steps-use-the-curvature-margin.md)。144列，6唯一方向52幅4取，R/√R新稀疏伴随FD过；14字段/10伴随/stress全存。√R 13.74455→13.74350，e .320953→.320936，κ2.000054→2.037863接近1/.49；移仅.000851，硬六0、有限球负。14阶径拟合余未分离，不把R全当角变差，继续新径空间与真实多峰/有限幅门。
