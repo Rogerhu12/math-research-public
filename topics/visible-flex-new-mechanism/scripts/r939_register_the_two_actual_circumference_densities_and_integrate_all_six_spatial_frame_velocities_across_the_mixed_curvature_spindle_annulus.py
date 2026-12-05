@@ -14,7 +14,7 @@ from scipy.spatial.transform import Rotation
 import r939_move_the_entire_intrinsically_positive_polar_disk_rigidly_and_rebuild_the_shortened_mixed_curvature_bridge_from_its_two_actual_material_frames as body
 import r938_restore_the_prescribed_circumference_on_complete_physical_latitudes_using_positive_chord_densities_and_their_actual_radial_two_jets as circ
 
-base=body.base;arc=body.arc;disk=body.disk;TAU=body.TAU
+base=body.base;arc=body.arc;g=body.g;disk=body.disk;TAU=body.TAU
 Jet=circ.Jet
 unit=lambda q:q/np.maximum(1.e-12,np.linalg.norm(q,axis=-1))[...,None]
 col=lambda q:q[...,None]
@@ -182,6 +182,7 @@ def main(a,c):
             reg=Registered(rims,blend,src,161,amp);X=reg.read(w2,u2,ref)
             frame=Velocity(w2,X,ref,rims,13);fit=frame.fit()
             if fit['derivative_error']>8.e-7:raise ArithmeticError(fit)
+            rec['active_fit']=dict(amplitude=amp,fit=fit,controls=arc.spec.save_npz(a.out/f'active-integrated-latitude-velocity-{t}-{amp}.npz',knots=frame.knots,coefficients=frame.c));save()
             rd=[]
             for j,(wx,uu,orig,current) in enumerate(((w2,u2,ref,X),(w3,u3,ref3,None),(x,u,W,None))):
                 if current is None:current=reg.read(wx,uu,orig)
