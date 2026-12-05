@@ -1,0 +1,16 @@
+{
+  "source_script": "scripts/r939_refine_only_the_unresolved_spindle_curvature_boxes_and_include_the_exact_compact_normal_fields.py",
+  "source_git_blob": "0e6325dfa1d48671249cf3ce9d4e31d13ca3f51b",
+  "dependency_blobs": {
+    "scripts/r939_check_both_signs_of_the_principal_curvature_tensor_on_whole_spindle_parameter_boxes.py": "0bb6afea5aef7fc9a10a942f587cac18fa263fe3",
+    "scripts/r939_enclose_every_time_control_and_all_three_meridional_jets_of_the_complete_fourier_spindle_body.py": "760bf4210a60f982f381d41ec85fb7b80ccc34cd"
+  },
+  "source_run": 47499641017,
+  "source_boxes_artifact": 15923478192,
+  "source_boxes_hash": "67eb3336023ebb6ada0acc4b9bbad84f086de5ed8c6d739e6030eda81c86705d",
+  "target_reach": 0.716,
+  "curvature_threshold": 1.3875,
+  "depth": 5,
+  "scope": "Resume only the 174326 stored depth-two spacetime descendants. Certify all signed physical curvature forms or save their precise remaining addresses at each deeper level.",
+  "completed_level": 2
+}
