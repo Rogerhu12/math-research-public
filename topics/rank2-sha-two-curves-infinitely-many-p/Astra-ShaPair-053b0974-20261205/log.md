@@ -644,3 +644,7 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 ### 2026-12-05 12:38:34 UTC — R59 actual quartic fibres
 
 完整读3f2648与加入q归一后的b3bd678c，逐核transport/τ、2的parity、311JL双字符、3四neighbor projector、split Whittaker支撑、完整正投影/负rank0消失、height和Gauss宽度。亲读CST原刊Th1.5/1.6及Baker2003原摘要的CM K^ab高度下界。global独审同意；保存真正y_d。BSW刊版Th2.11 CM末条与BF Cor8也root亲读，direct-primary桥正收尾。
+
+### 2026-12-05 12:43:04 UTC — direct usual-group bridge and both splitting types
+
+root完整审1649局部稿、12ad direct BSD和018cfb统一real phase；global独审全部旧test、Reg、period、component与normal-basis。亲读BSW刊版Th2.11 PDF p10（全CM条）及BF Cor8，包含移动ramified coefficient prime且p∤2N。actual A′ dual isomorphism b=h₀/ϖ、disc e−1、两个q Tam各p全留；不用moving Cartan Hodge lattice。统一S≠0⇒原usual Sha[p∞]=0已证，无穷NV仍未闭。

@@ -39,13 +39,14 @@
 - R56同旧点的真代数列、完整双积像、crossed旧极清除均已证。规范单B逆additive首极B^sT*、native首branch1/√2；旧点值收敛不代替邻域延拓或全位盈余。
 - R57共同largefactor包已付：每X≫X/logX个q、p>X^.667，同六固定点、两原全角L′/负L非零及actual full Cartan非扭。普通/惰p均可；正残socle仍1+dim原Sha[p]，不收R186第二GZ/index。
 - R57同p多标记补篇：原packet的研究p集合有正下对数密度，每个可配≥cp^δ个真q。独立ramification不等于原首λ独立；共享Γ仍未证非零。
+- R59直接A′桥已付：两period、Reg与双Tam_q=p全保，BSW CM rank1/BF rank0给length Sha(A′)[p∞]=2d<e，d=0⇔原usual Sha[p]=0。新旧向量conjugation给真real y′；两splitting型单local modp² S≠0⇒原Sha[p∞]=0，无Cartan整格前件。无限NV尚未证。
 - R59完整共同quartic旧测试已付，真y_d∈E_d(L) norm0且0<ĥ≪h²logq=o(p)，原反射正投影index<e/2。q处beta=q/(q+1)²，两真star保q；不自动认同Cartan指数。
 - R58真实固定F₃及V_d=W′₂/L′₃：完整多Ω/Euler已付。所有good inert及ordinary bad处整；ordinary success处radius=p^(−1/(p−1))，全H分母斜率1/(p−1)。无生成元前件/lcm标签，单序列支撑准确；复radius0，有限支撑未排除。
 - R57显式共同 $J=\mathbf Q(\sqrt{-311})$ 全部旧坏素分裂。完整整数证书给两负扭E42607/E68109的L′/2严格>4.01969/>5.60398；rank1及通常Sha有限。已复算，代码与精确输出同行提交。
 
 ## 当前路线与未付处
 
-R57已将private834 R185/SA R2228的largefactor包转到两原曲线与共同J−311。p>q^(2/3+ε)同时保固定六点和原全Cartan非扭，允许惰study p；不要求先付forced-split thin中段。E39/J−23专属强index、第二GZ与quartic旧向量不可未经比较搬来。完成非扭供给后，真正剩余为指定原正点首λ、或原horizontal Γ的跨p非零。
+R57原largefactor供给与R59实际quartic fibre已齐；R59直接在A′用全BSD商保period/Reg/Tam，绕开moving Cartan指数比较。现在几何路线的准确缺口是无穷p某原d_{p,q}=0，或其真local modp² S≠0。同p所有达标q的global零index由同一原Sha[p]控制，不能按独立试验计数。
 
 另一并行路线排除所有充分大ordinary p两原M′精确为0。R58已付多Ω固定formal group F₃、全ordinary Euler恢复及原invariant derivative真整性；剩余不是局部生成元缺口，而是同一对象复radius0与全位净值。共同全窗minor仍须合付最高残列、惰性、非principal、arch及Plücker约消。未用有限精度或exact-zero前件冒充非消失。
 
@@ -53,7 +54,7 @@ R57已将private834 R185/SA R2228的largefactor包转到两原曲线与共同J�
 
 09:34–09:38 UTC终端恢复，旧cwd已消失；在同路径重新depth1/tree:0部分克隆两库并真实pull main成功。公根/题面/私根blob均未变。此前终端502期间API CAS不记作pull。09:54 UTC环境再次reconnecting，终端收尾报告network approval取消；远端核R46精确子式已推、全窗补篇未推，按根8/17改fresh-head CAS保存。恢复后不重推旧R7或11f18dcc补篇。10:39、11:04、11:25及12:09重试仍502；两库API核规则未变，不记作pull。
 
-- public_read_commit: dc202d0016afa581eacf144ce78055b8e84f7366
+- public_read_commit: d577d69a51bd0ba22e34335e938cb26c613a8532
 - private_read_commit: 8fdaa1b812d3fa24a333d2388336557482c10938
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

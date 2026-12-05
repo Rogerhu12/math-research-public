@@ -108,3 +108,7 @@ V_d=(d/dt)W₂/L′₃的原Taylor系数在所有good inert及ordinary M′=0处
 ## R59：实际固定曲线点已造出
 
 共同quartic τ、两E0及每个旧place的test/dual、真实partial trace和正CM相位均已支付。y_d的height=o(p)，非零反射正点index<e/2。下一项直接在A′=ker ResE→E上核两period/Reg/Tam与rank1/rank0 BSD，可避开移动Cartan Hodge整格比较；不能从index<e/2自动得0。
+
+### R59：全比较已付后的首位问题
+
+BSW/BF已刊CM范围包括当前moving系数域及inert研究p。actual A′直接Reg/period/Tam算式给统一length=2d<e。两原y′的同一real phase、ordinary unram normal basis和inert GM分别支付单S_p读数；S≠0足够原Sha[p∞]=0。现在不欠Cartan整指数、p splitting选择或negative供体；欠的是在无穷不同p上实际S非零（充分）或global d=0（等价原Sha[p]=0）。此单位判据比第一目标的仅有限还强。

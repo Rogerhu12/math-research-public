@@ -480,3 +480,7 @@ p惰时F=Qp²(ζp)^{c}全分歧degree p−1，ϖ=i(ζ−ζ⁻¹)为uniformizer�
 ## R59 actual geometric supply
 
 −311特有旧2/311、E219的3、73/137split测试已逐项供，旧非消失完整搬到真实E_d(L) partial fibre。其point height及Gauss算子+Baker CM abelian lower bound给e/2宽度。仅有正高度或小于e/2的index仍不能排index1…；跨p原首位仍未证。
+
+### R59 direct bridge closes a comparison, not nonvanishing
+
+full Reg为discB·∏||u_j||²/(pϖ_j)，p估值偏移−2；两actual Tam_q各1完全抵消，period product/A_E^e为p-unit，positive/negative torsion皆无。全BSD商同源转移不私拆因子。因真实conjugation重相位，全部splitting型length=2d<e。原global d零恰Sha(E)[p]零；local first residue只充分，不存在local零⇒global零的断言。多q供应和q-star分离若使用，仍须给真加权和或global d非零/零的信息。
