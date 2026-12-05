@@ -47,18 +47,20 @@
 
 - [R11](results/R11-period-free-etale-formula-for-original-cls-digits.md) 已把 R6 两个可能非零数字合写为原相反 étale 一级除法代数的有限迹：四个固定有理核、除法多项式及一个有限二项式校正。利用两个 Mellin 零点整体换周期，模 p⁴ 精度保留；最终(9)不含周期、框架或 Teichmüller 选择。R49/R51 的坐标单位性直接引用。所需无穷 p 的完整迹非零仍未证明。
 
+- [R12](results/R12-centered-gaussian-harmonic-test-for-original-cls-digits.md) 已将原两数字化为中心高斯区的完整调和和：恰(p−1)/4行，每行真CM除法核极阶<p/2；总核共极数为Θ(p²)，不能合并按p/2收费。原零矩消去共同Fermat商，首位只需特殊纤维；第二位仍用实际étale点modπ²。保留旧标记加权修正与原dyadic f_d，尚无跨p完整迹非零。
+
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
 ## 实际同步与规则
 
-两库均已部分克隆和真实 pull。本会 symlink 位于 /workspace/scratch/1353d4881126/sha-pair-053b0974-repos/{public,private}，当前指向 /tmp 下本会克隆。旧未推 R7 的 recovery/053b0974-native-r7-87cd4c48b 保留，不重复推送。
+两库均已部分克隆和真实 pull。本会 symlink 位于 /workspace/scratch/1353d4881126/sha-pair-053b0974-repos/{public,private}，当前指向 /tmp/sha-pair-053b0974-public-0000、private-0000。旧未推 R7 的 recovery/053b0974-native-r7-87cd4c48b 保留，不重复推送。
 
-- public_read_commit: 2be8d4501f6b505bbd75f8ff4f7dd819a04343c3
-- private_read_commit: 62ef23a6d836e44fc1616735a2ebf8072af7a434
+- public_read_commit: b105d02fbdf7edb0530c5f29ebb618e0f8531755
+- private_read_commit: cea3edcc26d50535507e6679cd10cd3b4800d004
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-2026-12-04 23:17–23:21 UTC 两库真实 pull 成功，规则未变。每次pull核规则，至少每小时同步；API读取不记pull。23:23起终端502/offline，23:47重试仍失败，按根规则8/17以小文本API继续；日志另记API基准。非快进在终端可用时立即pull --rebase重推，API使用新父提交和expected_sha，绝不force。
+2026-12-05 00:00–00:01 UTC 两库重新部分克隆并真实pull成功，三规则blob未变。每次pull核规则，至少每小时同步；API读取不记pull。R12原生bb311cff提交后，pull/rebase期间终端再次离线（transport recovery timeout），main路径查询仍空，按规则8/17续用小文本API；不将未完成的pull计成功。非快进在终端可用时pull --rebase，API按新head顺推，绝不force。
 
-正式main：R6 1c4c43ef；R7 f899f517；R8 ca652c05；R9 f32be9adac2c0302838d33467b4ee0cd0f69bde7；R10 28ff9394c725ea8ea5e9445356de9f219f3faaef。R3–R10协调评论已在#85/#86成功，见log；旧孤立/未推提交不引用。令牌仅临时命令环境；HANDOFF<10KB、单MD<100KB，不提交可重算大数据。
+正式main：R6 1c4c43ef；R7 f899f517；R8 ca652c05；R9 f32be9adac2c0302838d33467b4ee0cd0f69bde7；R10 28ff9394c725ea8ea5e9445356de9f219f3faaef。R11正式main 9e3424b83bdb55919b3f37557defa43dba629469；其#85评论遭secondary403，退避待补。R3–R10协调评论已成功，见log；旧孤立/未推提交不引用。令牌仅临时命令环境；HANDOFF<10KB、单MD<100KB，不提交可重算大数据。

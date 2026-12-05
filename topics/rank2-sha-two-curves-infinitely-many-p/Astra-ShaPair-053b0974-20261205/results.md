@@ -21,3 +21,5 @@
 - [R10](results/R10-centered-gaussian-harmonic-error-and-dilation-cost.md)（已证明，中间结果）：完整中心高斯换权误差恰从 v_τ=p+4 开始；真实消除p、2p−1共振的整CM滤器必付p²乘子成本，失去原p⁴读数。未排除固定低阶滤器或完整椭圆核。正式提交 28ff9394c725ea8ea5e9445356de9f219f3faaef。
 
 - [R11](results/R11-period-free-etale-formula-for-original-cls-digits.md)（已证明，中间结果）：两原 CLS c_p 的模π⁴数字由相反 étale 一级除法代数上的四个固定有理核、除法多项式与有限二项式校正的迹给出。两个 Mellin 零点允许整体换周期；最终式(9)在原代数中且无周期/框架选择。未证明完整迹对无穷研究p非零。
+
+- [R12](results/R12-centered-gaussian-harmonic-test-for-original-cls-digits.md)（已证明，中间结果）：原CLS两数字的完整中心高斯调和式保留全部原标记与dyadic核。首位仅特殊纤维；第二位只需实际étale点modπ²，无点式Witt商除法损失。恰(p−1)/4行各极阶<p/2，但共极Θ(p²)；跨研究p的完整迹非零未证。

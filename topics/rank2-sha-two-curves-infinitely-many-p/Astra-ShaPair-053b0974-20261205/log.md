@@ -44,3 +44,9 @@ R10 API基准 fed98c8e5d2a4ed8d3fd54abc6fa44e9ff7bbf0d 的两规则blob仍未变
 R10正式main 28ff9394c725ea8ea5e9445356de9f219f3faaef、#85评论7427242482。R11沿用旧R49/R51的单位坐标和同源恒等式，保留原全部标记和傅里叶相位，完成三个矩的整体周期替换及两数字的原étale迹(9)；仍缺无穷p的完整迹非零。补上results.md的R9/R10索引。23:47终端重试仍502；按根规则8/17继续API小文本，实际pull记录不变，公根/题面blob复核未变。
 
 本次API发布基准 93a5974cb08b54bcb28e908328092ceac19cbae4；与实际pull分开记录。
+
+## 2026-12-05 00:03 UTC：R12中心高斯完整调和式
+
+本会完成R12：原最小CM导子、固定四核微分传递和dyadic f_d等式，整体消共同Fermat商，兼容tame投影保留模π⁴，中心(p−1)/4行与真实Θ(p²)共极数均已证明；未得无穷p非零。00:00–00:01两库重建部分克隆并真实pull成功，公b105d02f、私cea3edcc，三规则blob未变。原生bb311cff提交后，pull/rebase运行中终端失联，报告network approval cancelled及transport recovery timeout，并无可执行的审批提示；00:04 main路径查询为空，按规则8/17续用小文本API。R11 main 9e3424b8已验证，#85评论23:50/23:55均secondary403，退避补交；继续同一完整迹的rank/高度。
+
+R12 API发布基准 0b40410275c8c36ba1f73769f8138dfd68776248，根/题面blob与已读一致；实际pull提交另列。
