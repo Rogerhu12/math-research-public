@@ -10,6 +10,8 @@
 
 ## 新增结论
 
+- [A terminal pole ceiling for every admissible weak mirror](results/R939-the-registered-weak-mirror-bounds-the-final-pole-height-of-every-slab-confined-center-bridge-with-the-original-wide-shoulder.md) The true hard diameter and initial slab force $H_1<1.430918$. The raised pole at $1.465$ requires common relative error above $0.0123231$.
+
 - [Twelve intermediate times of the corrected wide family](results/R939-the-continuous-five-center-interpolation-loses-its-outer-height-coordinate-at-all-twelve-intervening-material-times.md) All twelve reconstructed intermediate surfaces have a negative outer height rate. The four intermediate material layouts fail their chart check.
 
 - [Two exact center acceleration moments reduce the bending and outward-ball peaks](results/R939-twice-integrating-the-actual-center-acceleration-reduces-all-five-surface-bending-peaks-and-most-of-the-outward-ball-penetration.md) Five states and both actual material grids are recovered. Curvature remains above the required bound and two positive contacts persist.
