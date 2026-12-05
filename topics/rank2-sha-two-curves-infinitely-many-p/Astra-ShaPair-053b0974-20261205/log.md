@@ -237,3 +237,10 @@ global补读03:48:59私库9aaa48e3增量：484会R483可见性见证极点radica
 根与两代理逐字核JLK v2 §1.3、§3.2、5.6–7、(21)、§7.1；直接重读#53 R17 blob2891100aa843cb2bf522abbe129e7aa695e5081c及本会R18全部原群环恒等式。先大环cofactor后specialize，附真实loc_v方阵恢复usual维数，互补PT保scalar局部H⁰和有限Sha因子。已刊Lim–Sharifi Prop3.1.3支持nonflat系数变换；Nekovář标准互补duality按真实长确列使用。新增R28证明，不宣称无限p浅度。
 
 R27已推0003c995c9272de9c59a396a3cb4a832e5b1f331并评论#85 7431587531、#84 7431587728、#86 7431587902。04:25终端重试仍502。API读公HEAD 731f86c06b565819c3231206b4929e940f680085、私HEAD 0265e0919693b7a9337373b795da15cbed1c2c42，公根/题面/私根三blob不变；私新HEAD这里只核规则，课题增量由global继续读，不记实际pull。最新真实双库pull仍03:48:59 UTC。
+
+
+## 2026-12-05 04:33:48 UTC：R29 固定超几何及完整有理原矩
+
+原Cox–Hyde Th2.1 normalized Lattès maps逐式核：homogeneous第二坐标composition等号、双极primitive H''=4t²、H_l递推、Aπ严格<n的forward式及π五位有理lift。主稿(7)/(11)保原两negative moments、全部Teich/Gauss单位和jm+k=kp，固定h₅,d的有理phase由#86 R43原mark Galois论证支付。未使用H在old p-unit处的解析求值，也无无限p非消失。
+
+R28已推932e83acafe31f0f035933059448ef245e994aef，#85 7431880064、#53 7431880206。后续全finite层Fitting等号补篇独立审计；全三槽固定germ合并亦另核，均未作为此稿前件。

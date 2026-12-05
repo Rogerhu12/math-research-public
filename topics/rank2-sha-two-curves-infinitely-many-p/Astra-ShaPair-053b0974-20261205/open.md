@@ -167,3 +167,8 @@ nonsplit torus的kernel只留odd角特征，固定73-unit常数在全原和中�
 ## R28：全部辅助上的原 usual Fitting 后仍待的浅度
 
 R28现已对所有split Q∤6pd和p^a|Q−1保留原raw W的全部通常Fitting因子 I^(2+δ)∏(I,p^{t_j})，去掉p∤Imλ；219在Q≡1 mod8的同一H_Q²继承它，无须除以W3。需在这个真实扩大族证明足以排除δ≥2的浅系数；目前h₁²≡2h₁h₂≡0 modp^a只是必要条件。原index与m₁的双向判据仍有R18/R13的regular-ray前件，未外推到scalar。精确有限层Fitting等号另核，不作为本结果前件。
+
+
+## R29：完整有理三槽的原非消失
+
+H为固定双椭圆primitive，Aπ modπ⁴只需[B exp(pH)]_<n，π modπ⁵亦有有理lift，故原两个负矩除共同unit和固定h₅,d后有完整有理公式D_k,d(p)。需证明对无穷p至少一条原完整组合没有第四整除。三槽合在一起才是原标量，不能分别继承其深度；截断H与logB不能用old点上的全Qπ值直接取代。现继续核将三槽所有截断合并成固定有限germ表，仍须另付同一native非消失。

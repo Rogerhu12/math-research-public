@@ -194,3 +194,8 @@ Sczech单项导数中的πᵏ本会先发现只是形式清分母；真正额外
 ## 2026-12-05 R28：已支付全scalar原通常因子
 
 JLK v2的natural det-line相等在原Ω成立，不能只在normalization逐特征比较；先得大环z=u cofactor，再作nonflat specialization。附真loc_v方阵后基域coker秩是usual s，原global H²只给strict r，两者明确区分。PT互补cone保所有非零局部H⁰；Xusual整注入基域Y，同秩Zp分类给非规范trivial-P商，从而完整finite Sha因子保留。所有后置原marked transfers为R-linear。没有由这些必要整除推出任何新的研究p成功。下一项仍为同一原角moment的浅度，或证明真正完整原CLS数的无穷p非零。
+
+
+## R29：原三槽的固定H与有理lift已付
+
+完整normalized homogeneous Lattès maps的composition scalar在(0,1)等于1；div Qα与4t²的双极相同给固定H，未引入外部未证period。Aπ的forward truncation严格<n，避免B_n的p分母；π的五位式保Φπ的一阶校正。D_k,d(p)仍保两个原M及共振分母，不能凭有理性或固定源自动推出无限非零。旧点固定单位描述(8)是未截断多项式值，未冒充截断germ值。

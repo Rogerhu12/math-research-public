@@ -36,17 +36,19 @@
 - R25/R26：原完整对角半径p^(−2/(p−1))且非D-finite，跨h重复同一M幅度。消Z²分母后两slice在17维有理Fuchs系统，torsion值/jet在5维子系统；真HP零估计与同minor分母成本已付。两行prefix minor分母log=4LlogL+O(L)，原权整HP常数minor承担同阶norm成本，不能另给线性预算。
 - [R28](results/R28-full-usual-fitting-of-the-raw-resolvent-at-all-scalar-auxiliaries.md)：原Ω的JLK determinant经真cofactor和loc_v方阵，给全部split辅助（含scalar）、任意p^a ratio商的raw W∈I^s∏(I,p^{t_j})。s=2+δ和有限因子均属原通常群；PT的X↪Y只在基域转为非规范Zp商。219原H_Q²继承同理想；通常无限迫h₁²≡2h₁h₂≡0 modp^a。没有浅度供给。
 
+- [R29](results/R29-fixed-hypergeometric-series-for-both-original-negative-moments.md)：固定H''=4t²及真Lattès denominator cocycle，给Aπ=[B exp(pH)]_<n modπ⁴；π有有理五位lift。以h₅,d归一后的两原负矩完整三槽均为有理D_k,d(p)，共振与四位保留。old处全Qπ用固定数Frobenius商，但不等于截断primitive槽的解析取值。
+
 本轮已核JLK已刊定理的v2完整Ω版本、Lim–Sharifi非flat derived change及原#53 R17全部raw标记比较；不以未刊加强作前件。正在研究固定超几何系数的完整原数字、étale层真实一/二次moment、全辅助first moment浅度与非flat多点权成本。主目标仍未证，持续研究。
 
 ## 实际同步与规则
 
 两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:25重试仍502，API读取不记作pull；继续重试并以新HEAD的expected-SHA CAS保存。下次两库真实pull不晚于04:48:59 UTC尝试。旧未推R7 recovery不重推。
 
-- public_read_commit: 6ce388fb90ac3e873d7dfa4db62cb0dfd34e4e0a
+- public_read_commit: 22008c5f61c3f930cd81190113be415ed9bea9ec
 - private_read_commit: 0265e0919693b7a9337373b795da15cbed1c2c42
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-每次pull核规则、至少每小时同步；非快进立即pull --rebase再推，API仅新HEAD的expected-SHA CAS，绝不force。历次同步、增量阅读及提交见log。最近已推R27 0003c995c9272de9c59a396a3cb4a832e5b1f331、R26 4474ea988082d3abfecc7d1442dbae3ef97a80b2；#85 7431587531/#84 7431587728/#86 7431587902已登记R27。令牌只在临时命令环境；单MD<100KB、HANDOFF<10KB。
+每次pull核规则、至少每小时同步；非快进立即pull --rebase再推，API仅新HEAD的expected-SHA CAS，绝不force。历次同步、增量阅读及提交见log。最近已推R28 932e83acafe31f0f035933059448ef245e994aef、R27 0003c995c9272de9c59a396a3cb4a832e5b1f331；R28已评论#85 7431880064与源#53 7431880206，R27已登记#84/#86。令牌只在临时命令环境；单MD<100KB、HANDOFF<10KB。

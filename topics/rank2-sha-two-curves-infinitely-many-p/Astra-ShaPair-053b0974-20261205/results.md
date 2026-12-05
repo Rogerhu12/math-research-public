@@ -77,3 +77,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - [R28](results/R28-full-usual-fitting-of-the-raw-resolvent-at-all-scalar-auxiliaries.md)（已证明，中间结果）：JLK完整非正规群环的实际zeta determinant先给真cofactor，再特化并附上原study局部化一行。所有split辅助Q（含两类scalar Frobenius）、任意p^a ratio商上的原raw W进入I^s∏(I,p^{t_j})，s=2+δ及有限初等因子全为原通常Selmer/Sha。互补PT只给X↪Y，随后仅在trivial-P基域取抽象Zp商，未倒转PT箭头。R18全角平方亦进入同理想，通常无限迫h₁²与2h₁h₂模p^a均零。原first moment的跨p浅度仍未证。
+
+
+- [R29](results/R29-fixed-hypergeometric-series-for-both-original-negative-moments.md)（已证明，中间结果）：固定H(X)=−Σ(1/4)_l X^l/(4l(3/4)_l)满足log Qα=NαH−H∘Φα，H''_z=4t²。原Aπ可由[B exp(pH)]_<n恢复modπ⁴，无反序；connected π亦有完全有理的五位lift S_p。以固定h₅,d归一，两原负矩的完整三槽成为有理D_k,d(p)，保jm+k=kp共振及第四位。全部old分点的未截断Qπ值另有固定数Frobenius quotient；不把它替换截断原槽，跨p浅度未证。
