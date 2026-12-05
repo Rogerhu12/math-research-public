@@ -386,3 +386,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ### R66 补篇：两原 old 函数的超奇异主部与全 pⁿ Witt 留数
 
 [完整证明](results/R66-supplement-supersingular-principal-parts-and-full-witt-residues.md)。在实际disc622、R66 eligible determinant orbit上，两原BP函数的极点恰为旧微分非零的超奇异点，均为简单极点；同一λ_s把两行主部写作λ_s Ω_d(s)^p。实际T₅的−2/+2与共同old校正证明两AS类独立。完整q+1星的整数角权构造div G_q=D_q−pⁿD′，同一canonical Witt向量给原首导的无除法全pⁿ留数公式；两AS–Witt类几何像满。仍须证明这些特定CM星的G_q对原类有非零配对，几何满像不代此步骤。Buzzard修订作者稿及Rülling勘误Th2核原文；母R1082/R135等先例已归先。
+
+
+### R66 补篇：完整原星的单一 Serre–Tate 导数
+
+[完整证明](results/R66-supplement-one-original-serre-tate-derivative-at-every-depth.md)。对同一两条完整旧微分Ω_d，令k=φ(pⁿ)−1，全部q+1实际CM children满足 $(1-u_p)\psi(\Delta_s y_d)=\sum_v j(v)(\theta_v^k H_{d,v})(1)\bmod p^n$。由在Vx处的完整p+1 Hecke关系得 $(V-u)(V-r)L/p$ 的精确p-depletion，再由有界Amice measure得一次高导数；常数项、cofactor与旧diamond均保留。对任意ST单位重标b因b^{-φ(pⁿ)}同余1，原读数不变。补F本身ordinary全图整性和modp的真实companion比较，不借仅away-p特征值相等识别旧向量。仍无所需非零供给。

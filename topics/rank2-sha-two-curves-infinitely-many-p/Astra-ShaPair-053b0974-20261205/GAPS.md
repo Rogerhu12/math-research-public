@@ -576,3 +576,6 @@ I₁在惰处把原线性radius成本降至可和的1/[p(p+1)]，但所有ordina
 
 
 R66超奇异补篇给几何AS–Witt满像，但目标读数是原CM star的固定整数角权留数。两者量词不同；还没有这些G_q的必要span或非零配对。结果只断言eligible determinant orbit，不把别的old分量自动纳入。
+
+
+R66的ST补篇支付了原对象比较：真实整F=(V−r)L/p、保常数的p-depletion和完整角权均已证。仍须证明至少一条原微分的该高导数在某真实star全角和不为零。不能以同一Hecke eigenpacket中的任意非零形式替换。

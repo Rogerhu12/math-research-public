@@ -126,3 +126,8 @@ root全文核immutable e999f239bf2e8c4e5e91fef40aef9c8c825e242d，global已独�
 ### R66 全Witt留数补篇（2026-12-05 16:05 UTC）
 
 root/global全文审0b53f4b6ae2770dde01602c7fcb1279a55f1aa6a；root亲读Buzzard Th4.7(iv,v)及Prop5.1证明、Rülling勘误Th2与Rülling–Saito原文。限定eligible old determinant orbit，保同一λ_s、完整pⁿ整数角权及canonical Frobenius两种用途区别。补母R1082/R135和旧depleted-trace先例，未重复登记其原对象。R76已52c676931915157c9ca19fde663a507c482624cf，#85合报R75–76评论7440945346；16:04 native再次502，继续保待同步。
+
+
+### R66 全星ST单导数补篇（2026-12-05 16:07 UTC）
+
+root全文核121e1505d0782e8862ff0253a5f0623d147a0439，global独审通过。完整Hecke关系确在Vx求而非x；depleted原函数保全部常数，用Mahler measure证明φ(pⁿ)−1导数同余。root补Φ∘v_p−[π]Φ的整formal-group证明，原作者代理确认，明确F modp就是BP f；第一段限制eligible old orbit。前一Witt补篇已671597cd603091167b4254a9125a2418e1dd36bd。继续真实固定域CM装配与全局兼容原像。

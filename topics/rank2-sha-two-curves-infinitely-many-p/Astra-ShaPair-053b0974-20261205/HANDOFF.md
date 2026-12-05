@@ -45,7 +45,7 @@
 
 - R65两原真实乘法Mellin=M137M219；同一H=ΣP137,nP219,n uⁿ/n!落disc6紧quaternion曲线，保全old theta相位。精确同指标arch平均/全位radius已付；实际KS/Igusa给u=Ω²log q12及原section的ΩH标架，ordinary整图同源。惰/非principal费用未消。
 
-- R66同一old BP函数全q/n可用，原首导阶=Tr V modM阶，bad迫Z_q∈(F−1)²。补证eligible old分量两行共同超奇异主部、几何AS独立及全pⁿ Witt留数；特定CM星的非零配对仍缺。
+- R66同一old BP函数全q/n可用，原首导阶=Tr V modM阶，bad迫Z_q∈(F−1)²。两行共同超奇异主部、全Witt留数及单一ST高导数均付；真正CM星非零读数仍缺。
 
 - R67同一交叉截面属固定 $\mathrm{AI}_K\tau_D$ Artin包；左右torus已分清，真左第n角色为 $\psi_{137}^{2n+1}\mathrm{Nm}^{-n}\tau_D^{-1}$，两原L因子含old处一致。R68用同一fixed selftwist和全split-place depletion消尽额外genus，原jet=2倍单一full toric period。原Mellin低阶仍缺；adjoint/Stark单位不能代替。
 
@@ -71,7 +71,7 @@ R75–76已付同一全位native格的指数分母及有限H小height原像。�
 
 15:27重建公部分克隆，R72–74已native pull/rebase推送；私最近真pull14:54。15:46起终端离线，15:59重试仍502；按新main校规则CAS补交，不记pull，恢复即补私小时同步。评论限流已解除。
 
-- public_read_commit: ed0a57fa5e5de1495d084b5904a533de257213a2
+- public_read_commit: 0361b0deeb759b19d861f3e7e63316296e7f1c1c
 - private_read_commit: 390dcdc2733d5a16e73f0f016a21c89729ce0da5
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
