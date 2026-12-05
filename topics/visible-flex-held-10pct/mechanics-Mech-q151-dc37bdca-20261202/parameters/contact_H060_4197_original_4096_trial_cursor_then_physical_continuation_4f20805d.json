@@ -1,0 +1,24 @@
+{
+  "producer_job": [
+    "parameters/contact_H060_fixed80_4197_second_actual_trial_group_from_7a7edd_4f20805d_job.json",
+    "36248e34b8a66c1ca338a4d5757ed2140e6ad797008a981126164c71e05e08f8"
+  ],
+  "producer_request": [
+    "parameters/contact_H060_fixed80_4197_second_actual_trial_group_from_7a7edd_4f20805d.json",
+    "7fcbef4913c8268d1d88b533a48078eb5b308703e67328ac69d0d1694405bd66"
+  ],
+  "physical_ancestor": [
+    "parameters/contact_H060_fixed80_4197_second_actual_trial_group_from_7a7edd_4f20805d.json",
+    "7fcbef4913c8268d1d88b533a48078eb5b308703e67328ac69d0d1694405bd66"
+  ],
+  "producer_entry_sha256": "ac2e9c9d518aed0ebd6cbdd6533290ef7af7768aa97340e446a55e973636a344",
+  "archive": {
+    "run_id": 47550075227,
+    "source_commit": "f7927a16266e27a72a383c3d15c2a167c4c09de7",
+    "job_id": 145767533820,
+    "archive_name": "q151-extension-47550075227-1-contact-H060-fixed80-4197-actual-second-trial-group-from-accepted-7a7edd",
+    "archive_id": 15956827046,
+    "archive_bytes": 5508754,
+    "archive_sha256": "871fc3218793a3b5d5aeb27fdd58bf5a4cada8866d070f97c17d5e13da91c5f1"
+  }
+}
