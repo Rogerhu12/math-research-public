@@ -1,0 +1,8 @@
+{
+  "source_commit": "4dfb50d176ebc17c4fb4e13a967452d81a25a931",
+  "retained_current_manifest": "results/runs/47550075227/extension-1-H040-half0-actual-inner-and-outer-peaks-full-midpoint-space/run.json",
+  "selected_count": 2,
+  "removed_original_bytes": 24539,
+  "tracked_directory_before_bytes": 199574857,
+  "registry_sha256": "1e017f7aded59f2874da9cc319caff2f4410ea7c144552a443641daa65275cc6"
+}
