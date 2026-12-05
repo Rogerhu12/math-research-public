@@ -1,0 +1,22 @@
+{
+  "name": "contact-H060-fixed-sync-632-actual30-chronological-first-return",
+  "script": "contact_H060_small_history_measured_chord_disk_readback_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_fixed_sync_from_actual_30_first_return_4f20805d.json",
+    "--plan-sha256",
+    "0d2123ba6b7bc9d5fad6f30f05fb7fc2b63132d39625a18e9764722192354218",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "-1",
+    "--minutes",
+    "270"
+  ]
+}
