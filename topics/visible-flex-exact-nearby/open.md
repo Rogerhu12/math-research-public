@@ -60,9 +60,9 @@ R393的高directional图+完整B收敛判据仍可用于**改变后的同一个�
 
 ### 新已付：真实根的矩微分与局部全阶正则
 
-[R415](results/R415-true-rim-circular-moment-differentiability-under-interior-metric-control.md)已证明固定完整Q时，任意有限紧支内部径向metric族的全部光滑根C矩为C¹。证明在真正根的平均Codazzi质量能量中处理全部B=0点，γ>1/2支付skew截断，零L²迹唯一性及moving endpoints给实际导数。它尚不提供满射、统一逆常数或覆盖当前误差的半径；真实根有限满射另在R417审核。
+[R415](results/R415-true-rim-circular-moment-differentiability-under-interior-metric-control.md)已证明固定完整Q时，任意有限紧支内部径向metric族的全部光滑根C矩为C¹。证明在真正根的平均Codazzi质量能量中处理全部B=0点，γ>1/2支付skew截断，零L²迹唯一性及moving endpoints给实际导数。它尚不提供满射、统一逆常数或覆盖当前误差的半径；[R417](results/R417-open-finite-circular-images-at-the-true-parabolic-rim.md)现已付真实根有限满射及保持已配head的整个加权tail下降；仍无总下降费用/极小存在或覆盖非零残差的像半径。
 
-[R416](results/R416-local-smooth-positive-root-jets-on-smooth-primitive-arcs.md)已证明Q光滑的任一开弧上，真实正帽具有全部一侧光滑jets。全局仍只假定原C¹,¹盒；质量标量方程的非增径向cutoff、Volterra及dyadic能量逐步增阶，不借未知的质量顶边高正则。有限阶一致版及R414给局部C^k响应的任意小于1指数Hölder模（需足够多的共同输入导数）。R409的光滑冻结腰/guard纯角C∞补节也已核；R404有限front仍只用它自己的有限正则。正侧完整输入可微性与实际Calderón关系继续另证。
+[R416](results/R416-local-smooth-positive-root-jets-on-smooth-primitive-arcs.md)已证明Q光滑的任一开弧上，真实正帽具有全部一侧光滑jets。全局仍只假定原C¹,¹盒；质量标量方程的非增径向cutoff、Volterra及dyadic能量逐步增阶，不借未知的质量顶边高正则。有限阶一致版及R414给局部C^k响应的任意小于1指数Hölder模（需足够多的共同输入导数）。R409的光滑冻结腰/guard纯角C∞补节也已核；R404有限front仍只用它自己的有限正则。[R418](results/R418-differentiating-the-complete-positive-root-primitive-chart.md)现已付完整Q的真实连续线性Hadamard导数及局部接收弧版，允许弧外仅全局C¹,¹；平均能量/零L²迹将各局部极限识别成同一全域Jacobi态。实际Calderón关系及完整余项继续另证。
 
 ### 新已付输入族与正在完成的首矩存在检验
 
@@ -70,6 +70,12 @@ R393的高directional图+完整B收敛判据仍可用于**改变后的同一个�
 
 旧metric的Q256负二模已由R411全部验证通过，是真正严格负端点。t1的Q384正二模仍须其全部根/环/球尾比较通过。它们的脚本、精确输入、运行和现状见HANDOFF及各自notes。真实两端符号完成后，整C的强连续性给某参数第一非恒定C矩为零；这只解决一条必要匹配行。其余所有C行必须在同一最终参数/控制上消除，不能用一个矩的中值定理代替完整匹配。
 
+
+### 已付的非前沿光滑性与必须保留的硬弧条件
+
+[R419](results/R419-smooth-two-foot-coordinates-and-punctured-three-cycle-return.md)已证明R404自己的真实双脚坐标、根接收片和F/G在三个front之外C∞。腰部是精确两脚几何消奇项后的1/7收缩，非依赖冻结FIO。[Abel平滑引理](notes/2026-12-05-a95a6ced-smooth-punctured-abel-clock.md)将实际C¹时钟在基本段商圆上平滑，整个punctured翼保导数比1±ε及单位移位；固定转换窗可用任意有限阶空间，不要求端点高阶渐近。实际G″负号、合适翼及全边界关系依然须各自证明。
+
+全局求解另须明确付腰部硬弧约束。若真实消元给u∘G−u=f而握弧I规定u=0，那么I∩G⁻¹(I)上的f必须逐点为零；只付Abel周期化观测不足。较晚转换窗与早前沿窗口的两个函数块及其相互反馈必须在同一真实算子的Schur中一起处理。R420正在审核真正正侧Calderón局部符号和完整余项，未视为全问题的右逆。
 
 ## 3. 可变输入和逐N真实有限问题
 
