@@ -1,13 +1,13 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-05 12:23 UTC。** 全题标准前持续，每结论即推；子项后接open。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-05 12:26 UTC。** 全题标准前持续，每结论即推；子项后接open。
 
 ## 同步、授权、标准
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-05 12:23:10 UTC / 8c60718b53c1b074b15d319fbfdd1d14904ce24d**。
 私库最近实际终端 pull 为 **2026-12-05 12:23:09 UTC / 7ec9207ead18a3984aa005a3128f04f22fca38f4**；QUEUE本会话/2026-12-02进行中。
-[Native107](notes/2026-12-05-native107-the-actual-public-and-private-pulls-preserve-the-current-rules-and-ongoing-queue.md)c5e1564a/a6f85bdd：47503243916 attempt7/J145663897240，真实部分克隆/pull后推6a07236a；四文件实际头读同。下次实际pull绝限私12:53:42/公12:53:43，12:25先排。保以上两句接口。
-规则根b9484a59/题54ea7190/私f91824ac/QUEUE e39961f0，完整blob见Native107；每pull/NFF查双README，变只读差异；NFF循环真实pull--rebase，禁force；旧47338694090空jobs勿重。
+[Native108](notes/2026-12-05-native108-the-public-and-private-terminal-pulls-preserve-the-rules-during-the-real-lower-join-repair.md)140f9476/1dc4ab50：47503243916 attempt8/J145671901514，四文件实际头同，推487542c9；下次绝限私13:23:09/公13:23:10，12:52先排。保以上两句接口。
+规则根b9484a59/题54ea7190/私f91824ac/QUEUE e39961f0，完整blob见Native108；每pull/NFF查双README，变只读差异；NFF循环真实pull--rebase，禁force；旧47338694090空jobs勿重。
 无电脑/attach，根§8小UTF8 API；科学仅Actions/数组仅工件。H<10KB/open<30KB/其余<100KB；ownlog≤5行/轮，不动根LOG。三Astra ultra守global/exact/cap，断则followup。
 同一闭连通M，全τ C²嵌入且在C²连续；D=diamF0，全O3/平移商δmat≥.3D，同τ去标Hausdorff商δE>0，全τreach≥.1D。ONE固定g全M×τ谱误≤1e−6，固定g/参数/τ精化至机器/solver；完整mesh各<5MB，再推.5/最大。主像真变，有限门非完成。
 [前完整9673B](notes/2026-12-05-state-before-releasing-the-true-lower-stop-and-new-cross-body-boundary-energies.md)35acf83a/394acb71，链29362483/771d6a5f→29ad83a0/6ea4a4ad→5837e98d/c636a104→7629e605/ddc58eba及更旧。全部费用/失败/恢复地址不重。results原96946B在[旧索引](results-archive-2026-12-05-before-direct-spectrum.md)0b852f84/f3382e3f；主索引近段，GAPS由global维护。
@@ -15,7 +15,7 @@
 ## A. root：已保存固定DN见证，接新体的质量信息
 
 **47516452311/J145662969091完成**，[正式](notes/2026-12-05-47516452311-three-nested-primal-and-dual-boundary-energy-tests-expose-the-fixed-initial-bridges-rotational-anisotropy.md)221beb70/1b073a8f。原475127初形+475117标的actual I0，两硬圆9模同64节点PL边值，20×64/40×128/80×256嵌套3primal+3真div-free dual。π/2 finest lower/upper **1.076998499708**；20新firstjet/161280点、19.654秒。art **15930997199/6106015B/SHA9f727df971bdb6937263b160509b33c882135381f52853c1dcaf10e3ca75b50e**，3矩阵12完整witness。源08e939c6、cfg45dd172e，fullsha前态。
-**47517587202/J145666469033完成**，[正式](notes/2026-12-05-47517587202-two-new-quadrature-rules-preserve-the-gap-of-one-retained-rotational-energy-witness-without-resolving-any-system.md)fc35aaaf/d146d78c。仅恢复同finest π/2 witness：Duffy4/6新积分，U6=1.000000897669578、L6=1.07700254561043、比 **1.077001578818878**；相邻U/L差−1.407e−7/+1.123e−7。0新系统/形步/面积根，260新firstjet/2129920点，256.134秒。art **15931668506/237722553B/SHA0d9c5806c5b9d6f77be5b4f642d19f4a1df2f2edef4ec4cd42058105edd7d652**；260原firstjet及2fixed-integrals都保，禁止重这批点。
+**47517587202/J145666469033完成**，[正式](notes/2026-12-05-47517587202-two-new-quadrature-rules-preserve-the-gap-of-one-retained-rotational-energy-witness-without-resolving-any-system.md)8c60718b/6bb50794。仅恢复同finest π/2 witness：Duffy4/6新积分，U6=1.000000897669578、L6=1.07700254561043、比 **1.077001578818878**；相邻U/L差−1.407e−7/+1.123e−7。0新系统/形步/面积根，260新firstjet/2129920点，256.134秒。art **15931668506/237722553B/SHA0d9c5806c5b9d6f77be5b4f642d19f4a1df2f2edef4ec4cd42058105edd7d652**；260原firstjet及2fixed-integrals都保，禁止重这批点。
 源 **dd1ec7f7498bd580decec45723e2398393cbf61a**、cfg **c1c77bd04273fd72f2c50e49a7239a5a485d4c11**；summary e7e93477。若完成有向积分，固定I0 ε≥.03707343/任意g≥.01854309；1ppm任意g总误差许可eL+C²eU<.07699765。**现非严格连续排除**，两规则稳定不代有向界。只针对原初体/完整空间镜族，修初形后不能搬旧DN值。
 完整真镜必要式a398320f已核：硬钟u→−u−πτ，精确共同g迫S1，0/.5迫初两真镜同长；原1.65772653/1.69533270不等。近镜式bab231fd另控实际反射准共形畸变；微小破镜不自动修g。
 **新跨体DN由exact做，root不重。** root已全文核其5122acc0/1a036709：period项w=∇ψ+c e_u，dual导−wᵀδA w；反侧eigh(L0,Ut)导−λ∇pᵀδA∇p，输出Rθ的自身导在Gram消掉。特征cluster须用完整压缩矩阵，有限幅完整eigh仍为实际接受门。
