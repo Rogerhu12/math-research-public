@@ -134,3 +134,7 @@
 - [相反相对定向两真圆的全刚体材料位移下界](results/R939-two-coaxial-circles-with-opposite-relative-parities-give-a-centre-separation-sensitive-rigid-motion-lower-bound.md)。精确假设下给中心距相关下界，H1≥a时至少2^(3/4)a；不适用于已有U两盘±J同像轨道，也不构成闭面柔性族。
 
 - [两硬圈带符号测地曲率为非正常数时，内蕴 Gauss 面积的角向振荡控制全环旋转度量误差](results/R938-signed-gauss-area-has-no-nonconstant-angular-moments-in-the-intrinsic-harmonic-coordinates-of-a-rotational-annulus.md)。全体非零模消失给真旋转度量；一个真容量势与径向函数的加权曲率残差给全环相对 Gram 上界，两硬口材料相位与开领仍须配准。[双势形导](scripts/r938_measure_the_signed_gauss_area_in_intrinsic_capacity_coordinates_and_differentiate_its_complete_shape_and_trial_fields.py)和[单势残差与形导](scripts/r938_measure_the_entire_intrinsic_metric_defect_from_one_capacity_potential_and_project_the_signed_gauss_density_onto_radial_functions.py)分别读取实际二迹。
+
+- [两图重新定位真实边界荷载的12方向](notes/2026-12-05-47462848668-relocalized-boundary-forces-accept-four-small-physical-steps-but-the-curvature-guard-now-dominates.md)。66实际幅、4接受，最大边界量降至.223111，κ约2.76164和球+.03426仍失败；完整末体可直接续。
+
+- [首次完整宽盘实体及曲率拒绝门](notes/2026-12-05-47463194176-the-first-wider-polar-world-retains-its-thickness-but-its-new-boundary-steps-all-hit-curvature.md)。未变物体κ约2.000054/D下4.638885，边界量.320953；4互异方向/24独立幅均拒。循环另发生8重复方向/48重复幅，已如实付账并在后继修复，末世界仍原种子。
