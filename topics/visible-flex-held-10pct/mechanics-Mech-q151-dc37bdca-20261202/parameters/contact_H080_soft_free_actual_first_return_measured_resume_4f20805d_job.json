@@ -1,0 +1,28 @@
+{
+  "name": "contact-H080-soft-free-first-return-from-actual-4-chronological",
+  "script": "contact_639_first_return_actual_chronological_resume_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H080_compliant_free_first_return_phase_4f20805d.json",
+    "--registration-sha256",
+    "8251e6f4918b9396ff64dcd36eb159d5ec02aa811af873627b4d980f21fd3fe8",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "22500",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H080_soft_free_actual_first_return_measured_resume_4f20805d.json",
+    "--resume-sha256",
+    "6bb7a082abcabcd7aa604a3cf0dcf1666a066176065547878ded47855b160b01"
+  ]
+}
