@@ -1,48 +1,32 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 179: relax the actual first5 H060 field after its 36 measured F2.5 material directions fail original stationarity; restore the H040 compliant/free natural-A start using the exact original floating-point penalty representation. Publish the connected a90 h0.00218 minimum with its finite radial resolution, actual storage receipt, and an unbound helper for future real hand-history prefixes.",
+  "purpose": "Extension 180: continue the actual H080 compliant/free outgoing270 3011-coordinate G5x4096 budget endpoint, sharing one exact material geometry tile across candidate states while preserving separate true energies/gradients and original Armijo/source/strain gates.",
   "jobs": [
     {
-      "name": "H060-first5-canonical-F2p5-3045-coordinate-fixed-phase-relaxation",
-      "script": "amplitude_H060_first5_F2p5_fixed_phase_correction_4f20805d.py",
       "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
         "--plan",
-        "parameters/H060_first5_F2p5_actual_fixed_phase_correction_4f20805d.json",
-        "--plan-sha",
-        "67c4116ccea925c19b04c5d25beabbdbf26cfc1443b817e045c800e02038d1d6",
-        "--minutes",
-        "269"
-      ]
-    },
-    {
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H040_soft_free_A_original_penalty_repr_4f20805d.json",
-        "--registration-sha256",
-        "9225340cc2504990c825b47c2039ea78238e9cd7686edff73f079abb8851a19b",
+        "{task}/parameters/contact_H080_soft_270_pressure36_and_twelve_phase_4f20805d.json",
+        "--plan-sha256",
+        "b65dd125fb7627e75aa0b9133e0341da746dc86ccf82894df4ee4c9e48c81ecb",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--through-index",
-        "144",
         "--kernel-cache-mib",
         "14000",
         "--tile-rings",
-        "4",
+        "2",
         "--minutes",
-        "270"
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H080_soft_3011_actual4096_shared_trial_resume_4f20805d.json",
+        "--resume-sha256",
+        "6235adb33162d885cedf4b75fe2b6157235b24f823c0226a2fd53fc0554c8f72"
       ],
-      "name": "contact-H040-soft-free-natural-A-phase635-fine-pads-original-penalty-replay",
-      "script": "contact_H040_soft_free_A_original_penalty_repr_4f20805d.py"
+      "name": "contact-H080-soft-free270-3011-4096-real-shared-trials-from-155",
+      "script": "contact_H080_soft_3011_shared_true_trial_resume_4f20805d.py"
     }
   ]
 }

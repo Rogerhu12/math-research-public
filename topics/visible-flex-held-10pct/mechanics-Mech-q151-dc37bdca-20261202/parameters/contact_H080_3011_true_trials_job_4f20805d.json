@@ -1,0 +1,26 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_270_pressure36_and_twelve_phase_4f20805d.json",
+    "--plan-sha256",
+    "b65dd125fb7627e75aa0b9133e0341da746dc86ccf82894df4ee4c9e48c81ecb",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "2",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H080_soft_3011_actual4096_shared_trial_resume_4f20805d.json",
+    "--resume-sha256",
+    "6235adb33162d885cedf4b75fe2b6157235b24f823c0226a2fd53fc0554c8f72"
+  ],
+  "name": "contact-H080-soft-free270-3011-4096-real-shared-trials-from-155",
+  "script": "contact_H080_soft_3011_shared_true_trial_resume_4f20805d.py"
+}

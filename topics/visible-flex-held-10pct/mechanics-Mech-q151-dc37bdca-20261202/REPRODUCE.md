@@ -972,3 +972,12 @@ node scripts/receive_a90_h00218_connected_near_full_minimum_4f20805d.mjs
 两条均只读取已保存原件。第一条写回`results/source_receipts/H060_first5_F2p5_actual_material_work_4f20805d.json`，SHA-256为`712f1366985067a820944360f7218ea3b2396cdc987d61ad1a09b6c32ac8b292`；包含同一原5°物理场新增36方向的两套真实虚功，未把同场读数记为新平衡。第二条写回`results/source_receipts/a90_h00218_connected_near_full_minimum_4f20805d.json`，SHA-256为`d2e3d70a275e901e894265458c7be5ce744999e25340a7c8c93421a1b806399c`；列出90°、.00218 mm从共同中间截面连续到高幅井侧的两个实步、两源截面刚度、剩余幅反力和局部位置／能量分辨，未写入尚待测的鞍能与临界厚度。
 
 第179批的唯一首5°物理修正复用已存3009维G3完整切线、原源梯度和36方向自然交叉块，具体请求及每个不可变父见`results/source_receipts/public_batch_179_inputs_4f20805d.json`。旧切线只作搜索预条件，新位形仍经自身原模型能量、梯度与相邻响应核对。
+
+
+### Extension 180: actual H080 compliant/free outgoing 270-degree 3011-coordinate continuation
+
+The source budget receipt `results/contact_H080_soft270_3011_4096_search_budget_47450905019_4f20805d.json` binds run 47450905019, artifact 15915481954 and all original small documents/array hashes. Its current projected residual is 0.004735006704620912 N mm, above the unchanged 2e-5 threshold. It is not a converged terminal field. The accepted endpoint archive SHA-256 is `0b0bba9b2f6ec9a17efbc632096ee5aa1c4bdd65a16db911c64a3685f48f5aed`; the displacement raw-array hash is separately registered.
+
+Run the single job in `parameters/contact_H080_3011_true_trials_job_4f20805d.json` through the existing extension workflow. It restores that endpoint, its true G5×4096 material gradient and the already complete 4436-block material-direction screen. The original physical plan SHA-256 remains `b65dd125fb7627e75aa0b9133e0341da746dc86ccf82894df4ee4c9e48c81ecb`; the continuation registration is `6235adb33162d885cedf4b75fe2b6157235b24f823c0226a2fd53fc0554c8f72`.
+
+The 512-angle tangent supplies search directions only. For each 4096-angle material tile, the original scalar Koiter evaluator computes complete energy, coefficient gradient and surface extrema separately at every candidate. Every candidate edge uses the actual accepted parent's 4096-angle energy and gradient in the original Armijo condition. A second step can be accepted only after its own parent. Every 32 tiles the signed cumulative arrays are saved atomically; an interruption resumes only after candidate, source rule, physical state, operator and payload checks. The two independent source axes, surface sampling, stationarity and adjacent-response gates remain unchanged.
