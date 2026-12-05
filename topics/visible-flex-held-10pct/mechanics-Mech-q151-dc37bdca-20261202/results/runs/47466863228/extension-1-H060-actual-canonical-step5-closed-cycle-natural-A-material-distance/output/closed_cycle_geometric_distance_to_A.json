@@ -1,0 +1,53 @@
+{
+  "schema": "q151-canonical-closed-cycle-end-to-natural-A-material-RMS",
+  "measured_field": {
+    "member": "points/cycle_072/states/003fbc519e91e61ef1019edb43f032ef4d4d3ce61b36e45fba2674050362f4d1.npz",
+    "x_sha256": "003fbc519e91e61ef1019edb43f032ef4d4d3ce61b36e45fba2674050362f4d1",
+    "npz_sha256": "8d9b08e9f175dc68e79284f10928556f40eedd919af37c53ad18991327195221",
+    "iteration": 6
+  },
+  "natural_A_coefficients": "all 3009 zero",
+  "original_spline_source": "results/runs/47084885064/extension-1-source-H060-three-real-L1-parents-to-local-meridian-L2/output/local_progress.json",
+  "source_grid": "5a6eccc3d5ec227e686a99b563a9b1d22106544215416e78431881f0fd811e40",
+  "source_frame": "f2dfe348f5d2eee2ff7db0e88f335c94f85e588e2eee0430319e9412ee04fc57",
+  "material_lanes": "two shoulders and two caps, original 464 by 128 material points",
+  "normalization": "natural A area; original meridian weights and full periodic azimuth",
+  "native_final_controls_mm": [
+    8.977422197163254,
+    3.3861802251067274e-15
+  ],
+  "minus_original_G5_controls_mm": [
+    0.0,
+    7.064336982519076e-16
+  ],
+  "original_G5_B_registered_rms_mm": 3.6782929331358347,
+  "area_A_mm2": 85842.52359730861,
+  "material_points": 59392,
+  "unaligned_rms_mm": 4.615613714211142e-09,
+  "aligned_rms_mm": 4.615577695817201e-09,
+  "max_unaligned_material_point_difference_mm": 1.0685144603986637e-08,
+  "max_aligned_material_point_difference_mm": 1.0682504317955497e-08,
+  "final_minus_A_centroid_mm": [
+    3.912711598339026e-16,
+    -8.68741271935045e-16,
+    -1.296071759423455e-18
+  ],
+  "actual_to_A_rotation": [
+    [
+      1.0000000000000002,
+      -3.1681610290132416e-13,
+      1.1992360414037641e-18
+    ],
+    [
+      3.1681725345916096e-13,
+      1.0000000000000004,
+      4.268263680785328e-18
+    ],
+    [
+      -1.1992379799349493e-18,
+      -4.26836560201409e-18,
+      1.0
+    ]
+  ],
+  "determinant": 1.0000000000000007
+}
