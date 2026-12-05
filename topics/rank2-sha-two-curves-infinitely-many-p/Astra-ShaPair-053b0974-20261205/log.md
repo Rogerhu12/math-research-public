@@ -640,3 +640,7 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 ### 2026-12-05 12:25:08 UTC — R58 fixed formal group and invariant derivative
 
 完整读70e2CM核、f933固定F₃和22456导数稿，root逐核Lagrange主pole、CM trace分布、c_(pn−1) congruence、Dwork整互逆、真实Ω³、全部Euler及质量δ₀、Stirling/单位壳tail的全H斜率；补写惰缩放log的iterate证明。global独立复核。三篇保存，真实V_d原Taylor无lcm标签，ordinary支撑恰原usual有限；复radius0仍未闭。新h*舍入方案虽能保bounded cross项，保证净预算仍临界，未作为NV登记。
+
+### 2026-12-05 12:38:34 UTC — R59 actual quartic fibres
+
+完整读3f2648与加入q归一后的b3bd678c，逐核transport/τ、2的parity、311JL双字符、3四neighbor projector、split Whittaker支撑、完整正投影/负rank0消失、height和Gauss宽度。亲读CST原刊Th1.5/1.6及Baker2003原摘要的CM K^ab高度下界。global独审同意；保存真正y_d。BSW刊版Th2.11 CM末条与BF Cor8也root亲读，direct-primary桥正收尾。

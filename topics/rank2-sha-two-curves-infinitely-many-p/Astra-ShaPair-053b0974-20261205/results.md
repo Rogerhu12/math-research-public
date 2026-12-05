@@ -296,3 +296,5 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 - R57 [同p多真标记与对数密度](results/R57-supplement-many-actual-cartan-marks-at-logarithmically-many-study-primes.md)：手证variable-cofactor二线性筛，再用真模Mp的Brun–Titchmarsh，得每X的p窗内Σ1/p≥c′且每p有≥cX^δ个通过R57全部测试的q。累积给研究p正下对数密度及≥cp^δ真标记；未指定split，不把ramification独立当原κ非消失独立。
 
 - [R58原CM核](results/R58-a-fixed-cm-kernel-for-the-original-principal-pole.md)、[固定形式群](results/R58-one-fixed-formal-group-and-all-ordinary-denominator-primes.md)及[原invariant导数](results/R58-supplement-the-original-invariant-derivative-with-exact-support.md)：用真实R=1/t核及L_r=Σc_(n−1)^r t^n/n付同一全球F₃和Ω³整frame。完整Euler壳恢复后真V_d=W′₂/L′₃在所有good inert及ordinary M′=0处整；ordinary M′≠0处radius恰p^(−1/(p−1))，所有H的真实分母指数斜率1/(p−1)。因此单一原Taylor序列good分母支撑恰usual有限的ordinary素数，无fixed-b条件、无lcm标签。有限支撑可作一次整缩放，但复radius严格0，尚无NV。
+
+- [R59实际quartic fibre](results/R59-the-actual-common-quartic-fibres-on-the-two-fixed-curves.md)：固定E0,d:y²=x³+311d²x与u⁴=−311，完整支付2、311、219的3、旧split73/137及q原测试；q的归一beta=q/(q+1)²配两unaveraged stars恰q。构造真y_d∈E_d(L) trace0，0<ĥ(y)≪h²logq=o(p)。两个实际反射正投影至少一个非零，非零者原λ-index<e/2。未用移动Cartan指数比较，未证first digit非零。

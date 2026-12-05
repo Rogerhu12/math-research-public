@@ -104,3 +104,7 @@ $D=-311$ 的全部旧处分裂及两负扭rank1、通常Sha有限已由完整整
 ## R58：单一真原系数序列的分母支撑
 
 V_d=(d/dt)W₂/L′₃的原Taylor系数在所有good inert及ordinary M′=0处全整；ordinary M′≠0处精确radius p^(−1/(p−1))，每H分母指数H/(p−1)+o(H)。故good分母支撑恰成功ordinary p。有限支撑⇒某固定A使A V_d(At)∈Z[[t]]。然而复radius严格0，不能从此调用解析代数化；未证明该真实单序列的分母素支撑无限。
+
+## R59：实际固定曲线点已造出
+
+共同quartic τ、两E0及每个旧place的test/dual、真实partial trace和正CM相位均已支付。y_d的height=o(p)，非零反射正点index<e/2。下一项直接在A′=ker ResE→E上核两period/Reg/Tam与rank1/rank0 BSD，可避开移动Cartan Hodge整格比较；不能从index<e/2自动得0。

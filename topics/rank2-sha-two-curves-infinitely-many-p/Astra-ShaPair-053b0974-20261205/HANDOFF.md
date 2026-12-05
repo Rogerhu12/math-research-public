@@ -13,6 +13,7 @@
 - 已核 CLS I/II、Stein–Wuthrich、Banwait2609.08431v1、Chang–Xiao2611.38422v1、Kim2609.15328v2、Castella 作者稿；有限表、逐素判据及带非零前件的逆定理不补本题。Kim non-CM 条件不覆盖原曲线，Banwait Lean ClassicalInputs 无本题实例。
 - 增核2612.04472v1、2612.05177v1、Kriz–Nordentoft、Lee–Sun、Fuchs等Prop3.8；查 arXiv、已刊原文、Hexagon、Zenodo、作者GitHub、openai/math、指定RH Lean 同源树与公理。所查范围未取到本题全证；R17只用实际普通 Dirichlet GRH。
 - Bachmann Lean f4299ce9096c29d65393aec86c31cfbd94ba0ac7 三条真实终定理及同提交CI，axioms仅 propext、Classical.choice、Quot.sound。可用非Wolstenholme、底数2非Wieferich分别无限；不带共同/split子列或原Robert接口。Matsusaka、Lozano沿用既审。Calonge2611.09192v1仅条件范围。
+- 新核已刊BSW2026《A refined non-vanishing...》§2.3.2 Th2.11及末尾CM条：任ordinary/nonordinary p∤2N；BF2024 Cor8为CM rank0整BSD。实际moving系数域可用，整商同源转移保period/Reg/Tam，未对原rank2套该rank1定理。
 - 已刊 Bourgain–Ford–Konyagin–Shparlinski, Michigan Math.J.59(2010) Th1 给每个大p最小非Wieferich底对数幂界，R14接真实递推；不提供原CLS迹非零。
 - Hsieh JRAM688(2014) ThA/6.5及2021修订：原 ordinary 自对偶正号branch的μ为局部和；原2和219的3处均零。Prop4.9的实际Gauss/周期/old Euler已比较，未用BHKO预印本黑箱。
 - Chan Forum Math.Sigma8(2020)e25 §§3、5.3–5.5，尤其Lemma5.15(c)，仅按实际scope用于R42，2处符号另证。
@@ -38,6 +39,7 @@
 - R56同旧点的真代数列、完整双积像、crossed旧极清除均已证。规范单B逆additive首极B^sT*、native首branch1/√2；旧点值收敛不代替邻域延拓或全位盈余。
 - R57共同largefactor包已付：每X≫X/logX个q、p>X^.667，同六固定点、两原全角L′/负L非零及actual full Cartan非扭。普通/惰p均可；正残socle仍1+dim原Sha[p]，不收R186第二GZ/index。
 - R57同p多标记补篇：原packet的研究p集合有正下对数密度，每个可配≥cp^δ个真q。独立ramification不等于原首λ独立；共享Γ仍未证非零。
+- R59完整共同quartic旧测试已付，真y_d∈E_d(L) norm0且0<ĥ≪h²logq=o(p)，原反射正投影index<e/2。q处beta=q/(q+1)²，两真star保q；不自动认同Cartan指数。
 - R58真实固定F₃及V_d=W′₂/L′₃：完整多Ω/Euler已付。所有good inert及ordinary bad处整；ordinary success处radius=p^(−1/(p−1))，全H分母斜率1/(p−1)。无生成元前件/lcm标签，单序列支撑准确；复radius0，有限支撑未排除。
 - R57显式共同 $J=\mathbf Q(\sqrt{-311})$ 全部旧坏素分裂。完整整数证书给两负扭E42607/E68109的L′/2严格>4.01969/>5.60398；rank1及通常Sha有限。已复算，代码与精确输出同行提交。
 
@@ -51,7 +53,7 @@ R57已将private834 R185/SA R2228的largefactor包转到两原曲线与共同J�
 
 09:34–09:38 UTC终端恢复，旧cwd已消失；在同路径重新depth1/tree:0部分克隆两库并真实pull main成功。公根/题面/私根blob均未变。此前终端502期间API CAS不记作pull。09:54 UTC环境再次reconnecting，终端收尾报告network approval取消；远端核R46精确子式已推、全窗补篇未推，按根8/17改fresh-head CAS保存。恢复后不重推旧R7或11f18dcc补篇。10:39、11:04、11:25及12:09重试仍502；两库API核规则未变，不记作pull。
 
-- public_read_commit: 59f5b22d8bec983da3da798b5d62bfeb828424c2
+- public_read_commit: dc202d0016afa581eacf144ce78055b8e84f7366
 - private_read_commit: 8fdaa1b812d3fa24a333d2388336557482c10938
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

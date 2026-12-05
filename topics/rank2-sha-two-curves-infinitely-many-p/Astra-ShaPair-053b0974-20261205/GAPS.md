@@ -476,3 +476,7 @@ p惰时F=Qp²(ζp)^{c}全分歧degree p−1，ϖ=i(ζ−ζ⁻¹)为uniformizer�
 ## R58 exact fixed unary support, remaining archimedean cost
 
 多Ω相容性由原formal coefficient congruence+Dwork指数直接支付，不借几何K3模型。主simple pole由R=1/t−1/z固定源给出；完整Eulers的p^−a以真invariant导数的ξ因子清掉，惯位由ν正赋值给全整。现在无nongenerator、large tame Φ或人工lcm标签缺口。固定原V_d support exact、全H slope exact已证，但Arch radius0；formal group不是V_d的群同态结构，不能用一维群代数化代替新的全位估计。R50原二维与R58新一维都未给跨p非消失。
+
+## R59 actual geometric supply
+
+−311特有旧2/311、E219的3、73/137split测试已逐项供，旧非消失完整搬到真实E_d(L) partial fibre。其point height及Gauss算子+Baker CM abelian lower bound给e/2宽度。仅有正高度或小于e/2的index仍不能排index1…；跨p原首位仍未证。
