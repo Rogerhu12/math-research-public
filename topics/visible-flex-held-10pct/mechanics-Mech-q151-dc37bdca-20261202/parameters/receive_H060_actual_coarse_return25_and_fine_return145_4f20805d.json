@@ -1,0 +1,71 @@
+{
+  "schema": "q151-H060-canonical-F5-coarse-and-fine-final-return-prefix-v1",
+  "coarse": {
+    "step_deg": 5,
+    "accepted_rows": 68,
+    "root": "results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/output/",
+    "producer": "47416840103/1/H060-step5-return145-from-actual-iteration1/15905285590/badb4cba8b7217ee47bc05ea4781e89f28fad42074462dce310cfc8411a83cfd",
+    "zip_bytes": 294017407,
+    "manifest": {
+      "bytes": 236715,
+      "git_sha1": "5a59079600ef24ba7e445ca3cbe8d4b8780a5a23"
+    },
+    "source_commit": "f2463861550a992c94d01f20223921b5bbec8d84",
+    "prior_csv": {
+      "path": "results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation/output/phase_history.csv",
+      "sha256": "5f0228f035e87284d3666d4ea67ac41b1004da5a68acf2eb14dc528c4a7b40f0"
+    },
+    "members": {
+      "csv": {
+        "path": "phase_history.csv",
+        "sha256": "7fc4421eabc5d681a086e448215f42a483751e19080b5a9d967362e342c4f157"
+      },
+      "incomplete": {
+        "path": "incomplete.json",
+        "sha256": "75f57eca394dc256da277fb847a1a37fafbf3c6ecd4942e56fdff7755d792536"
+      },
+      "progress": {
+        "path": "points/cycle_068/progress.json",
+        "sha256": "86580f5811206c47f4200ac5d8b934c91f8ca37eb912aa6ae55977f574fb3e6e"
+      },
+      "cache": {
+        "path": "points/cycle_068/corrector_resume_cache.json",
+        "sha256": "6de89b7a73a31dfb4437a639d73f769b1d3433a4f762e2747016bd9f2b7d4898"
+      }
+    }
+  },
+  "fine": {
+    "step_deg": 2.5,
+    "accepted_rows": 87,
+    "root": "results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/",
+    "producer": "47416840103/1/H060-actual-step2p5-out177p5-from-saved-iteration1/15904579128/0a3c4c1f297924dfb866230d350fa2f2bf418b3e65140d3549bbe477703ef670",
+    "zip_bytes": 297026507,
+    "manifest": {
+      "bytes": 327511,
+      "git_sha1": "ef2046e2086b64094b0f892e7b30b16af30e3ac6"
+    },
+    "source_commit": "f2463861550a992c94d01f20223921b5bbec8d84",
+    "prior_csv": {
+      "path": "results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/phase_history.csv",
+      "sha256": "79478193050aec588af7045e9f6f754de25061c3fadd82754fd8da57e0fe7d4f"
+    },
+    "members": {
+      "csv": {
+        "path": "phase_history.csv",
+        "sha256": "2fb2a975c3485698ddafb8dbfa99cecada116046743a3856bd61d33e427c5265"
+      },
+      "incomplete": {
+        "path": "incomplete.json",
+        "sha256": "75f57eca394dc256da277fb847a1a37fafbf3c6ecd4942e56fdff7755d792536"
+      },
+      "progress": {
+        "path": "points/cycle_087/progress.json",
+        "sha256": "cd1ba05cc413ce6995a34ddb746b5d6b4e857fc494554a9037001fa7b99ba5df"
+      },
+      "cache": {
+        "path": "points/cycle_087/corrector_resume_cache.json",
+        "sha256": "a05d85063df4fa028eb7bd9b983cdb899b29cbe80a5ef871334a679b8b9716c1"
+      }
+    }
+  }
+}
