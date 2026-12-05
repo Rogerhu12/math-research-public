@@ -32,10 +32,8 @@
 - R45真annuli、固定Y native整性⇔M∈T^r、各eligible b精确radius、全有限深/尺度代数独立已证；未将fixedp渐近冒充统一height。R47–48模板/CRT不供NV。
 - R49所有i有v₂(Pd,4i)=i+(6或8)+v₂i，真同权整数G全非零；all-R shifts exact bad给线性赋值，M′非零仅O(logR)。高度O(iRlog(iR))，未有净盈余。
 - R50同一个二维原native/惰DP格，ordinary支撑恰通常有限；成功p斜率m/(p−1)+O_p(logm)，全局lim logNorm/m=2Σ_success logp/(p−1)。有限支撑有限prime-power积，未得独立下界；惰½nlogn成本保留。
-- R51 Fouvry密度一split p有q≈p^(64/33)，同q两原MW有限行非零；五basis与双负池的20选择可固定四正两负于无限p。真Weil pairing/负usual Sel_p strict kernel0。此forced-split thin供给是可选加强。
 - R53惰p补篇已付full coefficient order、actual lattice唯一性及p处通常/q处横截条件，容许largefactor的惰子列；尚无几何factoring或首ϖ非零。
 - R53实际逐位比较：受控ordinary p全部order-p负Gaussian donor的Sel_λ∞=0，BT2026 Th3.1给真L(1)非零；正socle仍1+dim原Sha[p]。R54双标负侧Sel=F/O，BT2020 Th4.4普通GL2型rank1逆给混合L′非零；不自动扩至惰p或识别原κ。
-- R55原全角同零⇔各真coset同一指数小正值；短线、全Gaussian平移与平均误差已付。原thin中段未闭，但largefactor R185/SA R2228无需这个中段。
 - R57共同largefactor包已付：每X≫X/logX个q、p>X^.667，同六固定点、两原全角L′/负L非零及actual full Cartan非扭。普通/惰p均可；正残socle仍1+dim原Sha[p]，不收R186第二GZ/index。
 - R57同p多标记补篇：原packet的研究p集合有正下对数密度，每个可配≥cp^δ个真q。独立ramification不等于原首λ独立；共享Γ仍未证非零。
 - R59直接A′桥已付：两period、Reg与双Tam_q=p全保，BSW CM rank1/BF rank0给length Sha(A′)[p∞]=2d<e，d=0⇔原usual Sha[p]=0。新旧向量conjugation给真real y′；两splitting型单local modp² S≠0⇒原Sha[p∞]=0，无Cartan整格前件。无限NV尚未证。
@@ -49,6 +47,8 @@
 
 - R62真双星global Z₁₂=ΣabY(a,b)∈E_d^(−311)(L₁L₂)/p已付；非零⇒母Sha[p∞]=0。任意双eligible q的全部mixed方向len双Sha=2d−2；bad母使全Z为0，非零Z给全d=1与混角L/L′非零。仍缺Z的NV。
 
+- R63已付本两曲线physical Fr交换old τ/共轭test、精确finite–singular J_q。按旧R66归先得同一原Γ_{d,p}控制所有first-depth b_q；R57 study p上两negative-active q的真Z非零⇔母primary零且正两MW行独立，含惯p。Γ的NV未付。
+
 ## 当前路线与未付处
 
 R57原largefactor供给与R59实际quartic fibre已齐；R59直接在A′用全BSD商保period/Reg/Tam，绕开moving Cartan指数比较。现在几何路线的准确缺口是无穷p某原d_{p,q}=0，或其真local modp² S≠0。同p所有达标q的global零index由同一原Sha[p]控制，不能按独立试验计数。
@@ -59,7 +59,7 @@ R57原largefactor供给与R59实际quartic fibre已齐；R59直接在A′用全B
 
 13:01 UTC在原路径重新depth1/tree:0部分克隆两库并真实pull main，三规则blob均同。此前09:54–12:54终端502期间API CAS不记pull；旧本地目录已被清空，历史故障/重试见log及R59以前日志。12:46评论secondary limit已退避，12:56补发成功。原生推送严格pull --rebase后重试，不force。
 
-- public_read_commit: 9da2d1302ab2678c8094dd00b771c7bcaf444457
+- public_read_commit: 645fb169e983698a8e438ac82f5b1985cedd008a
 - private_read_commit: ef73c2a2e321f9da7f182af59ce7179652917eec
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

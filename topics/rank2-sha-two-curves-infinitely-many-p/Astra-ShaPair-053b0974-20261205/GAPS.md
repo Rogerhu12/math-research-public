@@ -496,3 +496,7 @@ The two actual V_d are differentially algebraically independent over convergent 
 ## R62 — the same global two-conductor class
 
 For arbitrary eligible distinct q1,q2 the actual conjugate quartic double fibre produces Z12 in E^-(L1L2)/p. Its nonzero class forces all mixed depths d_h=1 through the exact primary equality length Sha(A_h)+length Sha(A_h^-)=2d_h−2 and the mother's usual two-prime strict subgroup. A bad mother annihilates every such global mixed class. The two moving Euler/star factors are q1q2, the four Tamagawa p factors are retained, and the sign of the second remote moment is even. The next local reciprocity must follow physical Frobenius of each fixed marked old parent, not a global relabelling that erroneously leaves the negative one-mark projection in place.
+
+## R63 — exact relative Frobenius, with the prior general bivector credited
+
+The physical collapse exchanges the positive and negative old quartic tests, and the complete cofactor on the finite elliptic group is retained. The normalized first-tame finite–singular map is paid for these two original sources. The resulting single Gamma is still an arithmetic value, not a chosen normalization. Its actual negative elliptic double-moment iff now holds for both study splitting types on R57 study primes; this is a zero-set comparison, not an absolute-scalar comparison with another central kernel. The next all-depth investigation concerns nonzero first Kolyvagin classes modulo p^n and the original primary's divisible part.

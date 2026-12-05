@@ -124,3 +124,7 @@ BSW/BF已刊CM范围包括当前moving系数域及inert研究p。actual A′直�
 ## R62：完整两角global混矩
 
 任意eligible q₁,q₂上的原Z₁₂=ΣabY(a,b)（在真实E_d^(−311)(L₁L₂)/p）非零足够；母bad p使所有这些global类为零。它保同一negative quartic test，非独立的两次试验，亦不是普通Brandt矩阵乘积。下一输入是实际relative Frobenius在一个导子处的finite/singular比较，须让old weights与映射一起conjugate；正一标首矩的互反标量/其非零仍须证明。
+
+## R63：真实共同标量与全深目标
+
+原τ测试与其共轭在physical Frobenius下的finite–singular归一已付；所有first-depth q的真b_q共享同一原Γ_{d,p}。R57研究p上其非零等价母wholeprimary为0。必须研究这个原标量，不能由可任意选择MW rows宣称非零。另正推进同一固定quartic系统模p^n的首Kolyvagin类，以直接检测最初允许finite nonzero的primary目标；尚未将全深推导作为已证项。

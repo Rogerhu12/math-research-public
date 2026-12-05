@@ -21,3 +21,7 @@ root完整审c7863f5e，global逐式独审通过。独核h_- transport/τ^-、fu
 ### 2026-12-05 13:19 UTC — corrected provenance and height literature scope
 
 R62已推af941e2c028647d98c58a04776b7fdf0314079a6。随后global发现私R188追加的arbitrary-pair positive scalar篇；root全文读2429be38并立即修R62末段归先，保本会negative elliptic point object的准确差别。新查并亲读Agboola2026刊版Theorems A/B、5.6、6.1/6.3，及Burungale–Disegni1803.09268v2 Th1.1；均未供原固定rank2随p非消失，实际前件记入文献增量。继续共轭old test的真finite/singular桥，不重做已有通用Γ构造。
+
+### 2026-12-05 13:29 UTC — R63 actual finite–singular comparison
+
+root全文审dce58f53及私R66原伴篇890696c9，global独核实际old maps与每个符号。physical相对Frob不先倒置old标签；τ/h_±/γ全部共轭，ι与η给精确J_q。严格first-tame层发表，深层generator/cofactor问题未偷称unit。单类在p及old位usual、支持q strict逐位证明；通用PT外幂构造明确归先R66。加入真正negative Z12在R57 study p上的both-splitting iff，以sing B非零而非额外惯p rank1 converse反推。共同Γ仍无跨p NV。R62归先修订已推3fa6b3f540653e4028654fcacec61b9ca6979a7e。
