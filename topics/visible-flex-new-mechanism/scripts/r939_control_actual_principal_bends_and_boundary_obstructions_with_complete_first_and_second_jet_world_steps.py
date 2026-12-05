@@ -117,6 +117,8 @@ class JointNormalWorld:
         z['residual']=self.residual(z);z['read']['residual_norm']=float(np.linalg.norm(z['residual']))
         return z
     def functional(self,form,index,linear=False):
+        cached=getattr(form,'_actual_shape_functional_cache',None)
+        if cached is not None:return cached if linear else (cached[0],None)
         c=self.c;scale=1/np.sqrt(len(self.quads));mixed=form.mixed_read()
         vals=np.linalg.norm(np.asarray(mixed['real_vector']).reshape(-1,2),axis=1)
         rr=[vals*c['shape_mixed_weight']*scale];rows=[]
@@ -134,12 +136,16 @@ class JointNormalWorld:
             if linear:
                 stress=(form.boundary_stress('upper',i,j)+form.boundary_stress('lower',i,j))/(2*den)
                 rows.append(project(stress)*c['shape_boundary_weight']*scale)
-        rr.append(np.array(bd));return np.r_[tuple(rr)],np.asarray(rows) if linear else None
+        rr.append(np.array(bd));answer=(np.r_[tuple(rr)],np.asarray(rows) if linear else None)
+        if linear:form._actual_shape_functional_cache=answer
+        return answer
     def residual(self,z):
         rows=[o.fun(z['gx'])/np.sqrt(len(self.geo)) for o in self.geo]
         rows.extend(self.functional(f,i)[0] for i,f in enumerate(z['forms']))
         return np.concatenate(rows)
     def linearization(self,z):
+        key=(id(self.geo),z['a'].tobytes());cached=getattr(self,'_actual_linearization_cache',None)
+        if cached is not None and cached[0]==key:return cached[1]
         n=len(z['a']);blocks=[];res=[];scale=1/np.sqrt(len(self.geo))
         for obj in self.geo:
             r=obj.fun(z['gx'])*scale;J=obj.jac(z['gx'])
@@ -151,7 +157,8 @@ class JointNormalWorld:
             blocks.append(A);res.append(r[ids])
         for i,f in enumerate(z['forms']):
             r,J=self.functional(f,i,True);blocks.append(J);res.append(r)
-        return np.concatenate(res),np.vstack(blocks)
+        answer=(np.concatenate(res),np.vstack(blocks));self._actual_linearization_cache=(key,answer)
+        return answer
     def constraint_terms(self,z,terms=None,linear=True):
         values=[];rows=[];selected=[]
         if terms is None:
@@ -360,6 +367,8 @@ def main():
         initial_max=current['read']['maximum_curvature']
         curvature_ceiling=max(1/c['test_radius'],initial_max*c['shape_curvature_ceiling_factor'])
         gap_ceiling=current['read']['maximum_capacity_angle_gap']*c['shape_gap_ceiling_factor']+1e-5
+        damping=c['shape_initial_damping'];seen_directions={};seen_trials={}
+        doc['same_world_trial_reads_skipped']=0;doc['identical_directions_skipped']=0
         for stage in range(c['shape_stages']):
             if stage:
                 pairread=world.setup_geometry(a,stage)
@@ -367,7 +376,6 @@ def main():
             iterations=[];row=dict(stage=stage,starting_pairs=pairread,iterations=iterations,
                 curvature_ceiling=curvature_ceiling,energy_gap_ceiling=gap_ceiling)
             doc['stages'].append(row);write()
-            damping=c['shape_initial_damping']
             for iteration in range(c['shape_iterations']):
                 r,J=world.linearization(current)
                 diagonal=np.sqrt(np.maximum(np.sum(J*J,axis=0),1e-12));scale=1/diagonal
@@ -387,10 +395,20 @@ def main():
                     selected_boundary_terms=np.array(terms),boundary_values=boundary_values,actual_boundary_derivative=Cboundary@da)
                 previous=float(np.linalg.norm(current['residual']));previous_dn=current['read']['maximum_numerical_DN_epsilon']
                 trials=[];accepted=None
-                for trial_index,shrink in enumerate(c['shape_step_scales']):
-                    amplitude=alpha*shrink;trial_a=a+amplitude*da;physical=world.physical(trial_a);rr=physical['read']
-                    tr=dict(amplitude=amplitude,physical=rr)
-                    trials.append(tr)
+                direction_key=(a.tobytes(),da.tobytes());duplicate=seen_directions.get(direction_key)
+                if duplicate is None:seen_directions[direction_key]=(stage,iteration)
+                else:doc['identical_directions_skipped']+=1
+                trial_scales=c['shape_step_scales'] if duplicate is None else []
+                for trial_index,shrink in enumerate(trial_scales):
+                    amplitude=alpha*shrink;trial_a=a+amplitude*da;trial_key=trial_a.tobytes()
+                    if trial_key in seen_trials:
+                        paid_trial=seen_trials[trial_key]
+                        trials.append(dict(amplitude=amplitude,physical=dict(paid_trial['physical']),
+                            status='skipped_already_paid_same_complete_world',previous_evaluation=paid_trial['evaluation_id']))
+                        doc['same_world_trial_reads_skipped']+=1;continue
+                    physical=world.physical(trial_a);rr=physical['read']
+                    tr=dict(amplitude=amplitude,physical=rr,evaluation_id=[stage,iteration,trial_index])
+                    trials.append(tr);seen_trials[trial_key]=tr
                     if rr['maximum_curvature']>curvature_ceiling or rr['minimum_original_orientation']<c['minimum_seed_area_ratio']:
                         tr['status']='rejected_actual_geometry';continue
                     candidate=world.evaluate(trial_a,physical=physical);tr['physical']=dict(candidate['read'])
@@ -405,13 +423,14 @@ def main():
                 if accepted is None:damping=min(10.,damping*4)
                 ir=dict(iteration=iteration,previous_residual=previous,accepted_amplitude=accepted,
                     trust=trust,trials=trials,current=dict(current['read']),damping=damping,
-                    constrained_step=qp,linear_subproblem=info(linfile),actual_direction=info(direction_file))
+                    constrained_step=qp,linear_subproblem=info(linfile),actual_direction=info(direction_file),
+                    duplicate_direction_of=duplicate)
                 iterations.append(ir)
                 if accepted is not None:
                     ir['definition']=save_definition(out,'normal-stage-'+str(stage)+'-iteration-'+str(iteration),
                         model,normals,a,old,c)
                     ir['current_paid_fields']=save_complete(out,'normal-current',world,current,c,with_balls=False)
-                print('BOUNDARY_CONSTRAINED_WORLD_ITERATION',json.dumps(plain(ir),allow_nan=False),flush=True);write()
+                print('JET_GUARDED_COMPLETE_WORLD_ITERATION',json.dumps(plain(ir),allow_nan=False),flush=True);write()
                 del J,A,H;gc.collect()
             row['complete_world']=save_complete(out,'normal-stage-'+str(stage),world,current,c);write()
         doc['final_definition']=save_definition(out,'normal-final-complete-definition',model,normals,a,old,c)
@@ -429,6 +448,6 @@ def main():
     finally:
         if a is not None and model is not None and old is not None:
             doc['last_definition']=save_definition(out,'normal-last-complete-definition',model,normals,a,old,c)
-        write();print('BOUNDARY_CONSTRAINED_WORLD_RESULT',json.dumps(plain(doc),allow_nan=False),flush=True)
+        write();print('JET_GUARDED_COMPLETE_WORLD_RESULT',json.dumps(plain(doc),allow_nan=False),flush=True)
 
 if __name__=='__main__':main()
