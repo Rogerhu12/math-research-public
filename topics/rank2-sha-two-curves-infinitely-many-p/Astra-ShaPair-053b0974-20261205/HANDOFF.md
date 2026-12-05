@@ -33,23 +33,15 @@
 
 全部完整证明见[结果目录](results.md)，准确剩余命题见[open](open.md)与[GAPS](GAPS.md)。已登记结论直接引用，以下保留当前接口。
 
-- R1–R36及补篇：通常Fitting、完整Robert/CLS标记、fixed germs及第一étale层二次矩已整对齐；CLS首位与pure CW是同一读数。R32原product-push F为Robert反圆分特化的整unit倍，δ给ord F≥2+δ；完整Gauss/old period后Hsieh给μ=0。λ偶，λ≤3即λ=2时usual零；缺无穷p浅度。
+- R1–R35保通常Kummer/Fitting与完整Robert/CLS。R32原F与整localization为unit倍，usual余秩δ给ord_T F≥2+δ；完整Gauss/old period后已刊Hsieh给μ(F)=0。正性、高层unit、小乘数及真实elliptic det仍未给指定首位NV。
 
-- R33–R36保留全三槽卷积、真全局elliptic det、positive integral norms、最优阶小乘数、固定definite Φ的Θ_j及整循环势。高层unit/正性不控指定首位；full边界p^h精度可压到O_d(ph)未知。全部native整除/极点/分母/height见[结果目录](results.md)，不重复计费。
+- R36–R38：固定Φ的全部Θ_j与原θ、循环势及reflection已付。R38真首邻平方和对所有大split p为unit，但尚非principal合并/CW²。R37给base2 non-Wieferich下密度≥1/54及每倍8窗正比例，仍缺split与原Robert接口。
 
-- R37从已核Lean同commit的定量引理给base2 non-Wieferich正下密度≥1/54及每倍8窗正比例；尚无split交集/原Robert接口，dyadic Artin恒1。R38完整旧W与Φ±核验给两真首邻平方和在所有大split p为unit；未作原principal合并，不能当成CW²。见[结果目录](results.md)。
+- R39/R41保原c_p的Cauchy scalar；共同near-Frobenius map给modp⁵原纯trace。固定窗有理分母log d_M=½MlogM+O(M)；CRT整替代height exp(O(M))，不保复系数非零minor。
 
-- R39/R41在完整old端保留原c_p的Cauchy scalar，构造两曲共同near-Frobenius map，modp⁵只有指定纯trace；固定窗的有理分母及CRT代价已付。跨p同一真实非零minor仍开，见[结果目录](results.md)。
+- [全素来源核对](notes/all-prime-fixed-third-digit-source-closure.md)：a091 R3/R4同一Φ₃检测所有大p两原c_p第四整除；母R1082/R1087及4ec5 R3/R2付惰p usual比较。算术接口已闭，跨p非消失未证。
 
-- [全素来源核对](notes/all-prime-fixed-third-digit-source-closure.md)：a091 R3/R4的同一固定Φ₃已在所有大p检测两原c_p的第四整除；母R1082/R1087及4ec5 R3/R2给惰p的same weight-p usual Selmer比较。因此Φ₃的跨p非零足以完成目标，不再缺惰p算术接口。ordinary Jπ与CM模型仍只在split p使用。
-
-- R40及两补篇：full dual整格把两原s接到同一个无old CM vector Z_n的两个middle period/p²，完整old transfer使两残余归一均1；四extreme式由原L(E_d,1)=0精确消失。T−λ整像为Ann Z_n，h(T)³/h(λ)³模p³为饱和投影，h=X²(X²−1)。真实middle Hankel满秩p，两原整数仍缺跨p浅度；完整公式、四norm-p壳整数证书及Fourier根符号见[结果目录](results.md)。
-
-- [R42](results/R42-one-integral-theta-vector-for-both-original-ordinary-periods.md)：固定lemniscatic U的全Hecke函数恒等给原common CM vector的整数坐标u_k u_(n−k)。原θ在split p有u_(p−1)=a_p−1、u_(2p−2)=a_p(a_p−1)，raw vector本身p-primitive；原二次读数的固定整数缩放已明确。独立核36截面jets与weight2/6全1536，非抽样推全权。
-
-- [R42全倍权补篇](results/R42-supplement-original-digits-on-every-multiple-of-the-ordinary-weight.md)：对同一split p及全部k≥1，t=v_p(k)、m=k(p−1)，固定整数A_(d,m)被p^(2+2t)整除，商模p为−2barπ a_p^(2k−1)(k/p^t)²s_d。例外集合与k无关；|A_(d,m)|≤C_d^m m!。这是同一首位的一列相容式，不增加独立非消失条件。
-
-- [R41共同窗口](results/R41-supplement-one-common-window-and-its-exact-denominator-cost.md)：同一五列多项式在M/2+2<p≤M保原trace modp⁵；其真实有理分母log d_M=½MlogM+O(M)。按原同余作CRT可得exp(O(M))高度整替代，但不保原复系数；共同非零minor及估值仍未付。
+- R40/R42：full dual整格和old transfer把两原s接同一CM vector，固定theta给整数坐标。所有k≥1的A_(d,k(p−1))/p^(2+2v_p k)模p为同一s的明确unit倍，例外与k无关。完整证明、符号及36截面/1536系数证书见[结果目录](results.md)。
 
 - [R43](results/R43-the-two-fixed-jacobi-sources-as-signed-integral-squares.md)：完整原J_d=e_dP_d⊗P_d，固定P_d有整数导数，e=(1,−1)、b=(32640,23040)，P_d^(4)(0)=e_db_d。两原s是−e_d(P_d^(p−1)(0)/p)²/(2a_p barπ)。完整2、3处符号及根端两个J44整数证书已核；无穷p至少一个P_d导数估值1仍开。
 
@@ -61,13 +53,15 @@
 
 - [R43全深自相关](results/R43-supplement-the-full-original-toric-measure-is-the-jacobi-autocorrelation.md)：原θ_d=(e_d/2)M_d M_d^#为完整测度恒等，全部old/tame/parent及1/2已付。λ(F)=2λ(M)，特征零ord_T F=2ord_T M；第一目标只须无穷p一条M′(0)在Qp非零，unit是更强充分条件。μ(M)=0仍不决定这个一阶矩。
 
+- [R43实际233](results/R43-supplement-the-two-actual-principal-digits-and-hankel-ranks-at-233.md)：两原s皆0但普通Hankel均rank232；principal θ模233恰阶4、特征零恰阶2，v233(M′)=1。两套根端完整证书已运行。
+
 当前主攻R44同conic两端与实际rank/height比较，另继续R43两个固定单变量原源的移动导数浅度。母R37已付MW反对称高度；所缺仍是原全通常Selmer余商/原读数的跨p非消失。
 
 ## 实际同步与规则
 
 两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18、06:41、07:12、07:38、08:09、08:37重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: e01f4918e4380c8d10b2f4fc0fbf7c88244efcfd
+- public_read_commit: e5bb79cc8dc9a9a6edf5c3af4128ef204c9f9448
 - private_read_commit: c14e2c5dcd78ff821334bd2ec02dc432c02769f2
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2

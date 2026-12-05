@@ -362,3 +362,7 @@ Hurwitz环中D^pR=a_pDR、扇区去常数、V^p=0和Bell式给D^pU=a_pDU；有�
 ## R43：全部深度的原toric测度等于单源自相关
 
 完整证明：[全深原自相关](results/R43-supplement-the-full-original-toric-measure-is-the-jacobi-autocorrelation.md)。在R38固定的两个有号primitive dyadic向量、完整old与tame和、global unit quotient及父项归一下，原θ_d=(e_d/2) M_d M_d^#精确成立为整个W[[T]]的测度，M_d为真实P_d测度单位部分的principal投影。证明在任意primitive ray用R42函数Hecke恒等，先付矩阵转置与c₀=barπ⁻¹，再逐词付γ_y old转移；删首逆像与删末parent分开，唯一全局1/2保留。由R36原比较，μ(F_d)=2μ(M_d)、λ(F_d)=2λ(M_d)、ord_T F_d=2ord_T M_d；[T²]θ_d=−e_d M_d′(0)²/2在特征零精确。已刊μ(F)=0给μ(M)=0。原s=0迫真实principal circulant多一维核，但没有一般ordinary Hankel的相应推论。
+
+## R43：真实233例子区分principal kernel与普通Hankel
+
+完整证明及两套可执行证书：[233原实例](results/R43-supplement-the-two-actual-principal-digits-and-hankel-ranks-at-233.md)。原P232 mod233³分别9934887=233²·183、2497294=233²·46；P464余数2985895、7437593。两D_d与X⁵⁸−9的resultant模233为36、164，原233×233整数Hankel均rank232。独立全54056个unit words给θ模233恰阶4（未归一第4读数141、89），两原s都0；两权组合又给v233(M′)=1、特征零ord_Tθ=2。根端复跑全部多项式Hurwitz及原旧字遍历，original另从norm-d原字核P232。此例排除从模p首位0直接推普通Hankel额外亏秩；不反驳更强的M′=0特征零前件，不充当无限量词结论。
