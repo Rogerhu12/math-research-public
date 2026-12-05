@@ -396,3 +396,8 @@ R90裸Euler补篇排除未投影的n^{-r}方案越过ordinary首壳；fixed Gaus
 ### R97 首壳常数现已精确检测signed阶
 
 Q(1)不再是未付的局部因子。每个大惰p首非零C恰在k=s，且价已精确。四阶在s=4时必须非零中心、s>4时可零中心；尚未证明任一类的moving-p频率，不可用s=4一支代替全doublebad反证。
+
+
+### R97 八维实际谱与像格之后
+
+同一正乘积的有限jet能量与八方向像格已直接证好，不需再借负母类比。仍须把原forcing和同一算术对象的全部局部费用联系起来；joint 330列指数不控制单个chosen scalar inverse，真正原target分母与ambient determinant须分开。

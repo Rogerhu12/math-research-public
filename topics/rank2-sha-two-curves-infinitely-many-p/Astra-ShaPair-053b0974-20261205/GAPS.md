@@ -276,3 +276,8 @@ fixed-k cover equidistribution只逐k使用，未假设同一有限cover容纳�
 ### R97 精确首非零阶不替代阶数上界
 
 普通锚仅用于消除同一旧有理因子在identity的零，并未先挑一个已成功锚。新C_s非零跟随原signed series首项本来非零；它精确定位边界，但没有迫s≤3或给任何usual成功p。所有s>4情形须保留；B_(p^ν)单位足够，未假设其有p进极限。
+
+
+### R97 八方向临界的四项费用
+
+真实weight1系数能量没有负微分的1/n；八维|θ|^-8给定性发散。O(H^(9/8))是单一physical joint image格指数，2^-14 HlogH为真实正target分母下界，O(H²)为固定arch rescale covolume。没有用其中任一项冒充另一个量，或由此推算principal成功频率。

@@ -41,7 +41,7 @@
 
 - R96在R81进程加311独立负号，TYZ两个真Rédei rank与原old/split新p toric test给两负母quadratic分量非零。实际点degree有界、formal log估值O(p²)，任固定m方向的原H-jet共同integer denominator有logD_H≳(2^(-7-m)/3)HlogH。此为nonprincipal实际target费用，不是usual成功p。
 
-- R97：真实两原乘积八方向四次像已付。惯首壳C4∈p⁴，第一位为原fixed h_(p+1)/p³；ordinary anchor证明旧Q(1)非零，故首个非零C_k恰k=s，v(C_s)=s+½v(a137a219)；任预定330个初值的越壳条件恰Σc_a(logγ)^a=−C4。可逐p取整中心，不可据此声称共同k中心。固定代数线性微分算子不能杀水平constant；继续同一全球quotient和原principal限制。
+- R97：真实两原乘积八方向四次像已付。惯首壳C4∈p⁴，第一位为原fixed h_(p+1)/p³；ordinary anchor证明旧Q(1)非零，故首个非零C_k恰k=s，v(C_s)=s+½v(a137a219)；任预定330个初值的越壳条件恰Σc_a(logγ)^a=−C4。可逐p取整中心，不可据此声称共同k中心。固定代数线性微分算子不能杀水平constant。八维真同窗能量临界发散，physical像格log index O(H^(9/8))，保原positive target的2^-14 HlogH下界；继续同一全球quotient和principal限制。
 
 ## 当前路线与未付处
 
@@ -55,7 +55,7 @@ R93已付两原同一minor的线性列窗；R95已付真实十列全位index及�
 
 20:51公库重新partial clone并实际pull读5b8b8ada；私库浅层祖先断开后以filtered深32快照实际pull成功读e8ea1ca3（20:54）。三规则blob均未变。离线时仅API保存，未称pull。
 
-- public_read_commit: 053a5f55df69510ae74a5dd4eac99e34fa578a32
+- public_read_commit: 066f4f1364664a00305f7d454a9f78ca2212c325
 - private_read_commit: e8ea1ca32819d5369dda9a7e60a3a63313b946a9
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

@@ -276,3 +276,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R97 补篇 — 首个非零首壳值的精确位置及赋值
 
 [完整证明](results/R97-supplement-the-exact-first-nonzero-shell-value.md)。在一个固定ordinary split锚用原R43的ordF=2ordM和实际参考m!κ单位，证明R72共同旧因子Q(1)≠0；全部cross terms及有限代数校准保留，不要求锚处usual有限。对每个充分大惰p，s=(r137+r219)/2，原C_k在k<s全零，C_s非零且v(C_s)=s+½v(a137 a219)。下一Euler微分残数恰−C_s。故doublebad时s=4恰C4非零，s>4时C4=0；没有证明两类频率，也没有跨p principal供给。
+
+
+### R97 补篇 — 八方向真同窗能量和physical像格
+
+[完整证明](results/R97-supplement-eight-rotation-energy-and-the-physical-index.md)。原weight1 crossed section的同H测度H⁻¹Σ|Rⁿh_n|²δ_(γⁿ)趋有全torus正密度的真Hecke谱，四次符号八维临界使最小原像平均能量趋∞。同一global格V_H∩ΣL_aV_H之log index为O(H^(9/8))，含全部𝔭^j和固定坏位；arch rescale仍O(H²)。原positive R81给真实target任前像分母liminf logD/(HlogH)≥2^-14。三量相容，未给净乘积公式矛盾。
