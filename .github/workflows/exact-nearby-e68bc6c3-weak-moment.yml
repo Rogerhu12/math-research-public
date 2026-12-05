@@ -1,0 +1,76 @@
+name: Exact nearby R455 weak first-moment observation
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/exact-nearby-e68bc6c3-weak-moment.yml"
+      - "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-weak-first/*.mjs"
+
+permissions:
+  contents: read
+
+jobs:
+  weak-moment:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/results/R395-positive-cap-budget.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-root-moment/
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-cap/validate.cjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-exact-384-mixed-cap-input.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-center/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-center/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-weak-first/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "18.20.8"
+      - name: Select the immutable R447 trial bytes
+        working-directory: topics/visible-flex-exact-nearby/notes
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/e68-r455"
+          mkdir -p "$out/ann" "$out/fine"
+          center=2026-12-06-e68bc6c3-matching-pulse-center
+          high=2026-12-06-e68bc6c3-matching-high-center
+          declare -A tried
+          shopt -s nullglob
+          for bin in "$(command -v node)" /usr/bin/node "$RUNNER_TOOL_CACHE"/node/*/x64/bin/node; do
+            [[ -x "$bin" ]] || continue
+            build=$("$bin" -p "process.versions.v8")
+            [[ -z "${tried[$build]:-}" ]] || continue
+            tried[$build]=1
+            "$bin" --version
+            echo "$build"
+            "$bin" "$center/select.mjs" inner "$out/ann" 1 0
+            ann=$(gzip -dc "$out/ann/inner.json.gz" | sha256sum | cut -d ' ' -f 1)
+            echo "annulus $ann"
+            [[ "$ann" == 27fab478d5ee661355e130e734e53f1699439604d0897e6026a2c68ce89410c2 ]] || continue
+            "$bin" "$high/select-fine-root.mjs" "$out/fine"
+            root=$(gzip -dc "$out/fine/root.json.gz" | sha256sum | cut -d ' ' -f 1)
+            echo "root $root"
+            [[ "$root" == 0dfece73a2d2c79756242706f45474f748d223fd1d2ce8e0eb24bf52fd5ec206 ]] || continue
+            echo "R455_NODE=$bin" >> "$GITHUB_ENV"
+            exit 0
+          done
+          echo "No available selector reproduced both registered R447 checksums."
+          exit 1
+      - name: Integrate the new weak observation
+        working-directory: topics/visible-flex-exact-nearby/notes
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/e68-r455"
+          "$R455_NODE" --input-type=module -e 'import {makeLibrary} from "./2026-12-06-e68bc6c3-matching-high-center/common.mjs"; process.stdout.write(JSON.stringify(makeLibrary().buildTable(),(_,z)=>typeof z==="bigint"?String(z):z))' > "$out/metric-table.json"
+          sha256sum "$out/metric-table.json"
+          "$R455_NODE" 2026-12-06-e68bc6c3-matching-weak-first/check.mjs "$out/ann/inner.json.gz" "$out/fine/root.json.gz" "$out/metric-table.json" | tee "$out/receipt.json"
+          sha256sum "$out/receipt.json"
