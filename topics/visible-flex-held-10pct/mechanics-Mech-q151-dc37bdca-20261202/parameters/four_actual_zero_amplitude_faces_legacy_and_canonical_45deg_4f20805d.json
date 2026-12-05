@@ -1,0 +1,131 @@
+{
+  "schema": "q151-measured-zero-amplitude-same-control-comparison-v1",
+  "output": "results/source_receipts/four_actual_zero_amplitude_faces_legacy_and_canonical_45deg_4f20805d.json",
+  "point_control": {
+    "degree": 45,
+    "target_C_mm": 0,
+    "target_S_mm": 0
+  },
+  "fine_denominator": "canonical_F5 G5",
+  "rows": [
+    {
+      "body": "H150",
+      "h_mm": 0.4,
+      "original_table": [
+        "results/H150_h040_L2_125_actual_zero_connections_4f20805d.csv",
+        "2d2faf1ac49a2ccadb37a23c7a5e0484a5d52a06952b1c3c7bd540470b562ec9"
+      ],
+      "original_table_registration": [
+        "results/H150_h040_L2_125_actual_zero_connections_4f20805d.json",
+        "8dc06a8212380458c43a2c67f034def0cac2bf9fbac998bc970fe54fd703e5c5"
+      ],
+      "canonical_zero_event": [
+        "results/runs/47391155818/extension-1-H040-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/boundary_event.json",
+        "3f47faf60a05dbe531032e0eff0941ee4f7683b6018019ed588cd5fcefaa261a"
+      ],
+      "original_point_x_sha256": "c8bff0130315a21ee13d82a0ddf9af46c675bdafdec037cc5017d09984d26f26",
+      "canonical_x_sha256": "cc0a29e1af5e0a5dbcdd3cf48028d0e9b0f48961dbaa1fa591e12d811bb14772",
+      "direct_KKT_points": []
+    },
+    {
+      "body": "H150",
+      "h_mm": 0.6,
+      "original_table": [
+        "results/H060_L2_fixed_125_4f20805d.csv",
+        "71145a5fe2f4c970f1969811c3fd37a90df58f8d53adef4250d1eb7ab801e98c"
+      ],
+      "original_table_registration": [
+        "results/H060_L2_fixed_125_summary_4f20805d.json",
+        "dd6b9bf2898c152de0e84beb783df05fc3f99d1244ebf353f35ea1506f3a7e48"
+      ],
+      "canonical_zero_event": [
+        "results/runs/47350839421/extension-1-H060-outgoing45-actual-zero-face-and-one-sided-KKT/output/boundary_event.json",
+        "f891d0e8a6e735a52bbdb08add216e157b2f67a66abc0db0430042af046edc0f"
+      ],
+      "original_point_x_sha256": "35e1c784d64ab1ba6e7c35dc494be05d6a29feb8a45f1bdca3a9bad37059294c",
+      "canonical_x_sha256": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf",
+      "direct_KKT_points": [
+        [
+          "results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation/output/points/cycle_012/point_result.json",
+          "16c34317b9c3d0685931fb3466cf56584f0140903c790d0e8078cac286ee233f"
+        ],
+        [
+          "results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation/output/points/cycle_018/point_result.json",
+          "70fb3f17c1840032d8b707ad06d837e29562daed8ce9bb31661f29c0df0394b8"
+        ],
+        [
+          "results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation/output/points/cycle_024/point_result.json",
+          "0d5c6cdc6d862d318ef5b9ad5dbbfdda97f467c6088df3016d9ec003b1d817ee"
+        ]
+      ]
+    },
+    {
+      "body": "D150",
+      "h_mm": 0.6,
+      "original_table": [
+        "results/D150_h060_L2_125_own_zero_endpoints_4f20805d.csv",
+        "58a66787320dcb6ed0133f9201e41b06de1e78dd660453d6fff8be6b103e238d"
+      ],
+      "original_table_registration": [
+        "results/D150_h060_L2_125_own_zero_endpoints_4f20805d.json",
+        "2b38d902d95b222a26e8372fe23aa36aeea4a1ca67963468dc7fff5cc5cedbcd"
+      ],
+      "canonical_zero_event": [
+        "results/runs/47394422287/extension-1-D150-actual45-own-zero-face-complete-material-control-replay/output/boundary_event.json",
+        "5248d01fb046627241fcec278be85a03d79b27f931efea371b684e80e9e34053"
+      ],
+      "original_point_x_sha256": "7f194d8e1fd810178b92c618504d8bdd62989aee455782299fd3e77f533fdfcb",
+      "canonical_x_sha256": "2640876cfa5f1a6cf53aca6708ad12a7706e63ece3776adfa008910b581b53fa",
+      "direct_KKT_points": []
+    },
+    {
+      "body": "H150",
+      "h_mm": 0.8,
+      "original_table": [
+        "results/H150_h080_L2_125_actual_zero_connections_4f20805d.csv",
+        "f5f43d4e7bae7ad4d6b2c4e3e75746ae0260191c3f26e26a88fb5f03a7940e0a"
+      ],
+      "original_table_registration": [
+        "results/H150_h080_L2_125_actual_zero_connections_4f20805d.json",
+        "b8d89ff0677b33e9101a75277d3df5ed15b303be979c7c9049045b20c92fbd56"
+      ],
+      "canonical_zero_event": [
+        "results/runs/47398014025/extension-1-H080-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/boundary_event.json",
+        "32ab536da4a12c93b868cc8ea7ed51db3edd1344a8dfc6b2a53b48d50c654130"
+      ],
+      "original_point_x_sha256": "1f1a182b7a1018feae198175e98add7040bfe4ad4773a086738ae9c6cd0aa4d5",
+      "canonical_x_sha256": "186730be14b468e2c9f82f731c8bda052bd068c78c5fd76d60643300ddbfc10c",
+      "direct_KKT_points": []
+    }
+  ],
+  "harmonic_rows_and_lift": [
+    {
+      "source": [
+        "scripts/free_shell_4f20805d.py",
+        "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd"
+      ],
+      "definition": "projected_equator"
+    },
+    {
+      "source": [
+        "scripts/amplitude_paths_4f20805d.py",
+        "5c8b8b53885f0ce57c68548763da2bf616e9bb0bd29247aab78ffdfcf81b4472"
+      ],
+      "definition": "PathSolver.control"
+    },
+    {
+      "source": [
+        "scripts/amplitude_H060_zero_face_event_tangent_4f20805d.py",
+        "210144cabf1707b131b04fb058dca9e88008895007f8d3791c66843eaa929045"
+      ],
+      "definition": "radial_slope"
+    }
+  ],
+  "degrees": [
+    0,
+    30,
+    45,
+    60,
+    90
+  ]
+}
