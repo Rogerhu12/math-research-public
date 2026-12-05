@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r939_evaluate_all_six_material_jets_of_the_portable_five_layout_spindle_from_polar_and_cartesian_control_arrays.py",
-  "source_git_blob": "e26970c2b72cead407358d648f133272eb0f1058",
+  "source_git_blob": "c1d9c6e5f08e96a757be21b45d106c17575904bb",
   "dependency_blobs": {
     "scripts/r939_form_all_five_integrable_strain_components_and_separate_extremal_bands_on_the_explicit_spindle_sphere.py": "8f123968bb7c5b02b7e3852b80c8ee1a370fb0fc",
     "scripts/r939_change_the_true_offgrid_principal_bending_and_both_angular_and_radial_labels_of_the_complete_explicit_spindle_sphere.py": "98f6ec914e3bca7ad591148e00220900827b4c94",
@@ -48,8 +48,10 @@
     "scripts/r939_couple_two_material_coordinates_to_normal_displacements_of_the_actual_capped_spindle_with_one_unchanged_induced_metric.py": "0ded8fd22e704c5fdbe6ddfd82ba5098aafa182f",
     "scripts/r939_change_all_spindle_frames_by_one_rotated_integrable_cartesian_field_so_that_the_full_metric_difference_is_exactly_affine.py": "fa07b3df3407016b10b79669021372acc1b0966c",
     "scripts/r939_reconstruct_the_common_field_spindle_at_arbitrary_material_points_and_read_a_fifth_shifted_whole_movie.py": "483864b8a8beb9327744f5cec73fb80502ad7664",
-    "scripts/r939_move_the_registered_spindle_with_a_time_varying_amplitude_that_fixes_the_entire_initial_surface_and_separate_both_complete_metric_bands.py": "08b44f61d22b697499a76f584193290197d34542"
+    "scripts/r939_move_the_registered_spindle_with_a_time_varying_amplitude_that_fixes_the_entire_initial_surface_and_separate_both_complete_metric_bands.py": "08b44f61d22b697499a76f584193290197d34542",
+    "scripts/r939_change_the_anchor_and_the_terminal_spindle_by_two_independent_integrable_fields_and_bound_their_exact_finite_metric_residual.py": "7eb7a6bd18e4acecd6c96c40dd80717d8ac55af1"
   },
   "original_plan": "computations/registered-zero-initial-five-layout-common-spindle-field-with-positive-quadratic-metric-cones-20261205.json",
-  "scope": "Single portable package with all small control arrays and pinned source, plus a finite five-cloud recovery check and direct verification of the entire material polar chart at its pole and on three nonzero latitudes."
+  "scope": "Single portable package with all small control arrays and pinned source, plus a finite five-cloud recovery check and direct verification of the entire material polar chart at its pole and on three nonzero latitudes.",
+  "coupled_plan": "computations/registered-two-independent-true-cartesian-spindle-fields-and-a-sixth-unsolved-material-grid-20261205.json"
 }
