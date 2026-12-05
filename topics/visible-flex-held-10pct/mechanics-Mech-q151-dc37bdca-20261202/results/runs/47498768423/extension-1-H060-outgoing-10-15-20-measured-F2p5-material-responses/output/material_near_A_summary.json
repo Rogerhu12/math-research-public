@@ -1,0 +1,52 @@
+{
+  "contract": "f46f10c318f88e30eaadbe75d3f350db74b7ef9b1b34939cda17234c1f052057",
+  "initial_source_work": {
+    "G3": {
+      "contract": "3d974254fffd9cd8543ec2b946905600413115961df3128ae1c557c5b40365de",
+      "blocks": 328,
+      "order": 3,
+      "member": "initial_work/G3.npz",
+      "sha256": "5aadae4324aed32333f872693562bf41d3d3d9aaf1a274503027ac1601a626cd",
+      "field_degrees": [
+        10.0,
+        15.0,
+        20.0
+      ]
+    },
+    "G5": {
+      "contract": "595ba3705beceae60361d436e81ce49f42b4846dfc2f082d1052de852fc436d9",
+      "blocks": 556,
+      "order": 5,
+      "member": "initial_work/G5.npz",
+      "sha256": "fe358457fde54d4680d295e36b4e31954c8961b8b9fdf4ff915a400472a5232a",
+      "field_degrees": [
+        10.0,
+        15.0,
+        20.0
+      ]
+    }
+  },
+  "controls": {
+    "10.0": {
+      "status": "measured",
+      "response_sha256": "2e9baf457f368496bb470944b714c23f9b6f41ad4ad4b6be259a1d56e1f841c2",
+      "source_stationarity_both": true,
+      "qualified_adjacent_responses": true
+    },
+    "15.0": {
+      "status": "measured",
+      "response_sha256": "5a38043e147b773992fb2ec788a80af0ce010f536704797a04c9982a64697f64",
+      "source_stationarity_both": true,
+      "qualified_adjacent_responses": true
+    },
+    "20.0": {
+      "status": "measured",
+      "response_sha256": "14a076ce9c744532838601fe5aa19eb4533f65bbf7dd5710e93fb26c7ebd4d79",
+      "source_stationarity_both": true,
+      "qualified_adjacent_responses": true
+    }
+  },
+  "source_natural_entries_reassembled": 0,
+  "original_F5_equilibria_recomputed": false,
+  "independent_comparisons_at_measured_history_controls": true
+}
