@@ -97,7 +97,7 @@ class Site:
             def second(m):
                 return lib.scale(m[3],a*a)+lib.scale(m[4],2*a*b)+lib.scale(m[5],b*b)-lib.derivative(m,T)
             A=self.row(ids,[(second,sign*N[ids]),(lambda m:lib.derivative(m,vv),-2*value[ids,None]*Pv)])
-            rows.append((A,np.maximum(value[ids]+1e-7,cfg['refine_bend_gate'])-value[ids],1))
+            rows.append((A,cfg['refine_bend_gate']-value[ids],1))
         return rows
 
     def score(self,x,balls=False):
@@ -200,6 +200,8 @@ def run(cfg,out):
         np.savez_compressed(out/f'nested-rhs-{ix}.npz',rhs=b,kind=tag)
         r.update(rows=A.shape[0],nonzero=A.nnz);save()
         picked=zero.copy();best=peak
+        start_k=max(a['k'] for a in before);best_k=start_k
+        threshold=max(cfg['verify_k'],start_k-cfg['minimum_bend_repair'])
         for it,kind,v,violation in directions(A,b,tag,cfg['nested_boxes'][ix],cfg['nested_iterations']):
             r['solves'].append(dict(iteration=it,kind=kind,residual=violation))
             np.savez_compressed(out/f'nested-direction-{ix}-{it}-{kind}.npz',x=v)
@@ -208,11 +210,12 @@ def run(cfg,out):
                 x=amp*v;vals=scores(groups,x,False)
                 e=max(a['e'] for a in vals);k=max(a['k'] for a in vals)
                 test=dict(it=it,kind=kind,amp=amp,e=e,k=k);r['trials'].append(test);save()
-                if e>=best-1e-8 or k>cfg['verify_k']:continue
+                if e>=best-1e-8 or k>min(threshold,max(best_k,cfg['verify_k'])):continue
                 gaps=[f.score(x,True)['ball'] for g in groups for f in g if f.poles is not None]
                 test['ball']=max(gaps);save()
                 if max(gaps)>0:continue
-                picked=x.copy();best=e;best_amp=amp;r['chosen']=test;break
+                picked=x.copy();best=e;best_k=k;best_amp=amp;r['chosen']=test
+                test['passes_finite_curvature_target']=bool(k<=cfg['verify_k']);break
             if best_amp==1:break
         np.savez_compressed(out/f'nested-selected-{ix}.npz',x=picked,grid=grid,spatial_knots=level.knots,time_knots=level.tk)
         r['after']=scores(groups,picked,True)
