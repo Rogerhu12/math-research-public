@@ -1,0 +1,8 @@
+{
+  "source_script": "scripts/r939_bound_the_endpoints_and_the_complete_two_coordinate_jacobian_after_the_contact_constrained_spindle_normal_step.py",
+  "source_git_blob": "abbe66dd85068e2ed5ea70118956b54df1475b67",
+  "dependency_blobs": {},
+  "parent_run": 47503768811,
+  "source_of_initial_supports": 47502187220,
+  "scope": "Transfer two independently certified continuous endpoint bounds through the accepted actual shape field, certify the two new triangular coordinates on the whole time interval, and retain both original pole marks."
+}
