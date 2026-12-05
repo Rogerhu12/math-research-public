@@ -27,10 +27,27 @@ class AllObservedSpectrum(previous.DirectSpectrum):
             retained_source_artifact=cfg["retained_relative_artifact"],
             previous_actual_target_derivative_check=self.old["new_objective_directional_check"],
             repeated_old_derivative_checks=0,observed_layouts_now_in_the_objective=True)
+        self.coefficients=np.zeros((len(self.times),self.basis.size,2))
+        self.time_spline=CubicSpline(self.times,self.coefficients,axis=0)
+        self.records["restored_new_dense_source_field_reads"]=0
+        self.records["retained_dense_run"]=cfg["retained_dense_run"]
+        self.records["retained_dense_artifact"]=cfg["retained_dense_artifact"]
+        shutil.copy2(Path(cfg["retained_dense_directory"])/"summary.json",self.out/"retained-dense-partial-summary.json")
         self.save()
 
     def source(self,t,s,u,name):
-        if name.startswith(("new-dense-collars-","new-third-")):
+        if name.startswith("new-dense-collars-"):
+            file=Path(self.cfg["retained_dense_directory"])/"sources"/(name+".npz")
+            with np.load(file) as z:
+                if float(z["time"])!=float(t) or not np.array_equal(z["s"],s) or not np.array_equal(z["u"],u):
+                    raise ArithmeticError("The paid dense source field changed")
+                W,I=z["world_six_jets"].copy(),z["tensor"].copy()
+            target=self.out/"sources"/file.name
+            if not target.exists():shutil.copy2(file,target)
+            self.records["restored_new_dense_source_field_reads"]+=1
+            if t==.5:self.retain_reference(s,u,W,"restored exact dense anchor source")
+            return W,I
+        if name.startswith("new-third-"):
             return parent.Experiment.source(self,t,s,u,name)
         return super().source(t,s,u,name)
 
