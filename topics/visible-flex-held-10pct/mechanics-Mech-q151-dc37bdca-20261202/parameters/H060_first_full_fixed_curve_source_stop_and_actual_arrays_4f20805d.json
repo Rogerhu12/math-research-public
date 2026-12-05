@@ -1,0 +1,30 @@
+{
+  "archive": {
+    "run_id": 47574088671,
+    "job_id": 145843383560,
+    "source_commit": "c55b20ba8781fb9e2a035fe89b0d00f2c8eed030",
+    "archive_id": 15955443541,
+    "archive_name": "q151-extension-47574088671-1-H060-fixed30-actual-25-controls-shared-material-sources-and-corrections",
+    "archive_bytes": 214905877,
+    "archive_sha256": "d84a1f5a25ec1eb8f69795a6495643f2f543971a5448b27613f103dcab26be45",
+    "case": "H060-fixed30-actual-25-controls-shared-material-sources-and-corrections"
+  },
+  "physical_plan": [
+    "parameters/H060_fixed30_full_curve_material_corrections_4f20805d.json",
+    "90f3baed308fabe620c22967d8edcd1a05579936165c97a59ae48cbd9beff1dc"
+  ],
+  "original_job": [
+    "parameters/H060_fixed30_full_curve_material_corrections_4f20805d_job.json",
+    "52aeba9f8ff9bd6c97fa28d234416c280d3b6993517135247219c71ee88ac00d"
+  ],
+  "physical_entry": [
+    "scripts/amplitude_H060_fixed30_full_curve_material_corrections_4f20805d.py",
+    "51ca5bcb4ced2f18a02f3c2c19a2cb08bd42da88cfadb7b445af147eae365c14"
+  ],
+  "readers": [
+    [
+      "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+      "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+    ]
+  ]
+}
