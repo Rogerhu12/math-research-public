@@ -354,3 +354,5 @@
 
 - [47546019651 — 完整2×2谱锥通过全部原数值门](notes/2026-12-05-47546019651-the-complete-finite-spectral-cone-solves-the-retained-endpoint-model-with-all-original-numerical-gates.md)：复用真实已付linearization，38迭代一次新SOC，站立5.409e−9、gap5.391e−12；完整Q/Q0与所有矩阵保留。
 - [47546716645 — 真正非线性材料层在工作集与三held均降](notes/2026-12-05-47546716645-one-actual-positive-material-layer-from-the-complete-spectral-cone-improves-all-four-retained-layouts.md)：0新求解，1真幅+3独布局，末实际谱1.981878→1.112401，三held1.0924–1.1174。完整family只改末第2层，真τ插值及初g不变。
+
+- [All-axis weak Darboux matrix](results/R939-all-spatial-heights-of-a-closed-isometric-surface-obey-one-symmetric-weak-darboux-matrix-measured-with-first-spatial-derivatives.md) and [47547453568, the initial quadrature audit and two physical steps](notes/2026-12-05-47547453568-the-full-weak-darboux-matrix-and-two-cartesian-updates-lower-all-five-spindle-metric-peaks.md). Five-layout fixed-reference peak .200071→.196602, with maximum principal curvature 1.88012.
