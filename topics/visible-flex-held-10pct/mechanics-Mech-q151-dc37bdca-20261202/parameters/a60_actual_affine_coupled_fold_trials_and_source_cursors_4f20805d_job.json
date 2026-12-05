@@ -1,0 +1,14 @@
+{
+  "name": "a60-original-affine-fold-source-centers-and-cursors-read",
+  "script": "receive_a60_actual_affine_coupled_fold_trials_and_source_cursors_4f20805d.py",
+  "args": [
+    "--registration",
+    "parameters/a60_actual_affine_coupled_fold_trials_and_source_cursors_4f20805d.json",
+    "--sha256",
+    "6f2b308a42370a946ed6ce460c9c71483d116780e71156274b8cbd8226a78747",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
