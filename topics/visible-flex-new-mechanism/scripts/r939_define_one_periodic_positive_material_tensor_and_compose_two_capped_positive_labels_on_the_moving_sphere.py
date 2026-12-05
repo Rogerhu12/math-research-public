@@ -16,6 +16,7 @@ class Reference:
         nr,na=len(self.rad),len(self.ang)
         if len(u)!=nr*na or not np.array_equal(u,np.tile(self.ang,nr)):raise ValueError('material grid')
         self.h=TAU/na;self.u0=self.ang[0]
+        if np.max(abs(self.ang-(self.u0+self.h*np.arange(na))))>2e-12:raise ValueError("uniform periodic angular net required")
         p=self.radius(s)[0]
         P=np.stack([np.ones(len(p)),p],axis=-1)
         c=np.linalg.cholesky(g/P[:,:,None]/P[:,None,:])
@@ -41,7 +42,7 @@ class Reference:
         # Advanced radial/angular indices share the leading point index.
         if C.shape!=(len(s),4,4,3):raise ValueError(('spline cells',C.shape))
         v=np.einsum('nikd,ni,nk->nd',C,B,W);vs=np.einsum('nikd,ni,nk->nd',C,Bs,W);vu=np.einsum('nikd,ni,nk->nd',C,B,Wu)
-        phase=(self.pole-abs(s))/self.S;w,wd=gate((phase-.69)/.075);wd*=(-np.sign(s)/(.075*self.S))
+        phase=(self.pole-abs(s))/self.S;w,wd=gate((phase-.666)/.018);wd*=(-np.sign(s)/(.018*self.S))
         vs=w[:,None]*vs+wd[:,None]*v;vu*=w[:,None];v*=w[:,None]
         p,dp=self.radius(s)
         a,m,c=np.exp(v[:,0]),v[:,1],np.exp(v[:,2])
