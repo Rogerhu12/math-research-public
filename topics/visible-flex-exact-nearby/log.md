@@ -65,3 +65,5 @@
 2026-12-05 02:45 UTC（Astra-exact-a95a6ced）：根规13课题外 `.github/workflows/exact-nearby-a95a6ced-full-wave-cap.yml`（dd5bb359）只复用旧八片，新核物理权消去二阶输运放大及128/192/256/384谐波试边界到真负迹的连续距离。
 
 - 2026-12-05 02:54 UTC，Astra-exact-a95a6ced-20261205：R403–R409完整证明/源及各自回执已推；实际冻结负端全B严格进入R399，返回整C匹配仍开。R408球尾线性弱响应与R409全窄参数导数间隙已独核，继续同一对象的整函数闭合；旧八片PDE只重聚合新加权账，不重跑。v13原生partial clone/pull实读45e6d7d、两README无变，02:52再502后按8/17小文本同步公开研究状态；旧公开交接已归档，H保持<10KB。
+
+2026-12-05 02:55 UTC（Astra-exact-a95a6ced）：根规13课题外 `.github/workflows/exact-nearby-a95a6ced-full-wave-cap.yml`（8145287a）复用既有全部区间/谐波输入，只新核负体守恒Codazzi原函数费用及精确定义整数的短回执。
