@@ -284,3 +284,9 @@ R42已将common CM vector换成同一个固定theta的raw整数坐标，且其p-
 完整证明：[共同窗口补篇](results/R41-supplement-one-common-window-and-its-exact-denominator-cost.md)。对M/2+2<p≤M，一张跨p的五列多项式EΣT^j[L^j/(j!E)]_≤M（L=logW，0≤j≤4）保留两原trace差modp⁵；原H只需前四列。实际有理系数共同分母d_M满足log d_M=½MlogM+O(M)，上下界均给完整证明，split ℓ的精确log系数估值为−k−v_ℓ(k)。另可按每系数所需的原始模p^(4−j)同余作CRT，得到高度exp(O(M))的整系数替代，旧端零点和两原读数均保留。CRT改变原来的复系数，因此不提供非零共同minor，也不宣称所需rank/height矛盾已成立。
 
 未付项是同一张实际共同矩阵的非零minor及各处估值；不能把有理分母成本或CRT高度之一单独当成跨p不可能性论证。
+
+## R43：两原固定Jacobi截面的带符号整数平方分解
+
+完整证明：[原Jacobi平方](results/R43-the-two-fixed-jacobi-sources-as-signed-integral-squares.md)。完整旧v_d,W_d,γ_y给固定J_d(z,w)=Σξ_yU(L_y)U(M_y)，精确有J_d=e_dP_d(z)P_d(w)，e_137=1、e_219=−1；P_d=(1/b_d)∂₂⁴J_d(z,0)，b_137=32640、b_219=23040，所有P_d^(m)(0)∈Z，固定且独立于研究素数。根端以BigInt从136/288个实际旧字独立算出J_137[4,4]=1065369600、J_219[4,4]=−530841600。证明保留2处Weil相位及219的惰3处：后者的三点Fourier各特征空间为一维，两个坐标旋转迫同一个真实有限Schwartz向量分离。通常原读数满足p|P_d^(p−1)(0)，2a_p barπ s_d≡−e_d(P_d^(p−1)(0)/p)²(modp)。待证仍为无穷p至少一个导数不被p²整除。
+
+固定函数非零（P_d^(4)(0)=e_db_d）不推出移动阶数p−1处的浅度；原测度首位的平方分解不能取消未证的非消失前件。

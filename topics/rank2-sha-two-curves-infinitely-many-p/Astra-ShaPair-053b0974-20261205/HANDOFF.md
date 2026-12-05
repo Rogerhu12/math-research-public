@@ -40,9 +40,7 @@
 
 - R36及三补篇：固定definite整数Φ的Θ_j与ordinary θ完整接原F；整循环势mean读原s全部数字，两行有共同reflection、norm-square及even energy。首s由真实norm-p邻点jets给出；full P¹边界的收缩在p^h精度只需O_d(ph)未知。原s跨p非零仍未证；详见[结果目录](results.md)。
 
-- [R37](results/R37-positive-density-from-the-verified-base-two-determinant.md)：从已核Bachmann Lean同commit的定量引理，人类证明base2 non-Wieferich全素下密度≥1/54，且每个倍8窗有正比例，可避density-zero例外。未推split交集或原Robert NV；反圆分dyadic Artin恒1，不能误作生成元。
-
-- [R38](results/R38-unit-first-neighbor-energies-of-both-original-old-projections.md)：固定Φ±四类与完整旧W表自足核；真首邻平方和E_d(p)=(p+1)c_d+O(√p)，两非整数均值1262080/9453、1044480/2701给每个大split p的E_d为p-unit。coset theta/Deligne保全部det cells；此数尚未作原principal合并，不等于CW²。
+- R37从已核Lean同commit的定量引理给base2 non-Wieferich正下密度≥1/54及每倍8窗正比例；尚无split交集/原Robert接口，dyadic Artin恒1。R38完整旧W与Φ±核验给两真首邻平方和在所有大split p为unit；未作原principal合并，不能当成CW²。见[结果目录](results.md)。
 
 - [R39](results/R39-reciprocal-completion-and-the-original-scalar-cauchy-term.md)：原c_p的完整ordinary scalar出现在真Frobenius差商的中央残数，系数为full-rank Cauchy阵；reciprocal completion保四位、所有log槽和实际old值。新评价端点、moving coincidence极点尚未付成一个跨p固定矩阵，未给rank亏。
 
@@ -58,13 +56,15 @@
 
 - [R41共同窗口](results/R41-supplement-one-common-window-and-its-exact-denominator-cost.md)：同一五列多项式在M/2+2<p≤M保原trace modp⁵；其真实有理分母log d_M=½MlogM+O(M)。按原同余作CRT可得exp(O(M))高度整替代，但不保原复系数；共同非零minor及估值仍未付。
 
-当前主攻R41同窗固定系数及实际rank/height比较，另继续R42固定theta中两个原middle整数的浅度。母R37已付MW反对称高度；所缺仍是原全通常Selmer余商/原读数的跨p非消失。
+- [R43](results/R43-the-two-fixed-jacobi-sources-as-signed-integral-squares.md)：完整原J_d=e_dP_d⊗P_d，固定P_d有整数导数，e=(1,−1)、b=(32640,23040)，P_d^(4)(0)=e_db_d。两原s是−e_d(P_d^(p−1)(0)/p)²/(2a_p barπ)。完整2、3处符号及根端两个J44整数证书已核；无穷p至少一个P_d导数估值1仍开。
+
+当前主攻R41同窗固定系数及实际rank/height比较，另继续R43两个固定单变量原源的移动导数浅度。母R37已付MW反对称高度；所缺仍是原全通常Selmer余商/原读数的跨p非消失。
 
 ## 实际同步与规则
 
 两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18、06:41、07:12、07:38、08:09重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: 4db639951d9ea4cc4989a22a0a881fe816695d9f
+- public_read_commit: f94f8d3bd4a0759f09154cbe352ec44a8bad3568
 - private_read_commit: 1a54dda4936a4419e85a7253d546e67017df734e
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
