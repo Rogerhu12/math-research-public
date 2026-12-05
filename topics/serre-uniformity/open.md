@@ -11,6 +11,8 @@
 
 前会话 R1811–R1886 保留并细化上述全局量词；没有登记主目标已经完成。接续时先核新的论证真正减少哪项缺口。
 
+[R1931](results/R1931-original-three-torsion-cover-and-full-height.md)：对原有理立方 j=t³，实际实角色 η=χ_(t²+12t+144) 的导子满足 (D,3p)=1、√D(1+log D)³log²p≤cp² 时，原9p²反型确有挠投影，完整 h(j)≪p²logp。非固定尖点的尖点差与次数O(p)的Hecke消子已付；共同负号、超大变化导子和非立方非整点继续保留。 p≡1mod12 的原整 t≡3mod9 仍强制该反型全中央值为零，二次高度界也不排首层异常。
+
 [R1930](results/R1930-original-lowest-weight-CM-endpoint-and-second-digit.md)：对同一原第二交叉系数，最低权 $p-1$ 已给 $b_{h',2}\ne0\iff v_p(J_{p,1})=1$；完整原返回证明此前无条件第一位为零，第二位才有内容。仍须证明指定素位不再被 $p$ 整除，不能用非中央 Euler 非零或另一共轭素位代替，也未支付全部 E 覆盖。
 
 [R1929](results/R1929-complete-middle-fibres-and-real-quadratic-isogeny-fields.md)：已将全体原异常 $j$ 与中间映射 $X_1(p^2)\to X(1)$ 的唯一 $t_p=p(p^2-1)/2$ 次闭点严格对应；这些点的跨 $p$ 几何同源类有限性与主目标等价。另可要求 $\Phi_p(j,Y)$ 在固定的全部实二次域合成上不可约；异常时恰分成两个 $(p+1)/2$ 次因子。现有固定层有限性、仅有理源 $j$ 以及仅一次因子的定理均不支付所需跨层排除。
