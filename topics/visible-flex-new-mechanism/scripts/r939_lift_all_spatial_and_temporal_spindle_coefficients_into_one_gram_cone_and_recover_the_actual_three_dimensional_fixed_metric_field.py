@@ -53,13 +53,14 @@ def marks_for(worlds,cfg,index):
     return marks
 
 
-def arrays(worlds,cfg,coords,training,edge):
+def arrays(worlds,cfg,coords,training,edge,basis_evaluator=None):
     w1=[];w2=[];curves=[];balls=[];counts=[]
     for iz in training:
         z=worlds[iz]
         for it in wide.lie.select_times(z,cfg['lift_times']):
             f=repair.frame(z,it,cfg);n=len(z['s']);t=z['times'][it]
-            B=all_basis(f['Y'],z['s'],t,coords.marks,edge)
+            B=(all_basis(f['Y'],z['s'],t,coords.marks,edge) if basis_evaluator is None
+               else basis_evaluator(z,it,coords,edge))
             rate=np.max(abs(f['rate']),axis=1)
             # Regular coverage and both tails of the actual spectrum.
             ids=np.unique(np.r_[np.arange(iz+it,n,cfg['lift_stride']),np.argsort(rate)[-cfg['lift_hot']:],
@@ -158,11 +159,12 @@ def model(coords,W,V,curves,balls,cfg,out,stage):
     return records
 
 
-def trial(source,coords,edge,C,amp):
+def trial(source,coords,edge,C,amp,basis_evaluator=None):
     Y=source['jets'];Z=Y.copy()
     for it,t in enumerate(source['times']):
         if t==0:continue
-        B=all_basis(Y[it],source['s'],t,coords.marks,edge)
+        B=(all_basis(Y[it],source['s'],t,coords.marks,edge) if basis_evaluator is None
+           else basis_evaluator(source,it,coords,edge))
         Z[it]+=amp*(B@C)
     return {**source,'jets':Z}
 
