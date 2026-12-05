@@ -464,3 +464,10 @@ root/global全文核6d08035378f63bec405e6afd2fc9cd203012f8a2。L(Y0K)=W²/Y0³ K
 
 
 2026-12-05 21:56:01 UTC：原生已形成PF补篇10e3a4e9；发起push时exec CreateProcess返回No such file or directory，未启动push进程。保留相同完整稿，按远端own HANDOFF与expected_sha核对后API同步；不是新的git pull。
+
+
+### 2026-12-05 21:59 UTC — R98同一原逆的一次真实差分
+
+root/global完整审bf3215716c115e7ff7535fcfe850f9da021b14e9。复端直接用已登记R79估计的first derivative，不重做谱衰减；它允许L²已存在的新target。原处3/4阈值、全壳necessity中只乘U_b、B及U_l/l可逆域逐核。四个真X盘给Z3/Φ0 p^-3+10/p，进一步缩盘支付logg价及same physical operator范数，t0有summable size。另核same-native η gcd差，以及原R81 χ的τ/(p−1)价1/2和截断误差；l_j高度只在p≤√H累故δ/2，合八列δ。该nonprincipal真实费用始终保留。
+
+PF补篇已按expected_sha API推0430ee12d7c2a2d925454a85f5fbd150a7e4fc29；原生push未启动，不称新pull。新的原Hankel已有完整稿，global/root已核，下一步付小惰位的同一双变量核。

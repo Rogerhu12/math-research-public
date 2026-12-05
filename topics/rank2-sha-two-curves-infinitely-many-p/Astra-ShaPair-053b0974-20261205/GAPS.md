@@ -311,3 +311,8 @@ D_i对γ↔γ^-1不变，因此可为标量格选择vγ=1；其它方向norm互�
 ### R97 PF输出不能混同无极与整性
 
 L的整monic性来自好GM模型和KS cyclic pivot，不能只以Wronskian非零代替。首非整检测取固定r-tame部分、所有p足够大，无需joint/marker条件。全图powers才给½HlogH费用；单列系数、小图及外幂各为不同量。
+
+
+## R98 most-good local不等于all-place
+
+s≥4只是doublebad的必要后果，不能把反向解析命题改称两原usual∞的充要。ordinary order≥3也可包含恰一条finite。有限级谱的一阶导数复用R79，不把L²可解当有限级下降。单j下界只累p≤√H以付l_j深度，八j共同才可每p取unit并累至H；源为原quadratic角色，不能移到principal。

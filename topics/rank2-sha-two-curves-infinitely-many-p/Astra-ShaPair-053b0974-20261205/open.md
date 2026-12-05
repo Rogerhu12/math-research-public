@@ -431,3 +431,8 @@ g_n两四元块共同因子为o(n)，deep principal的U_n gcd每固定p足够深
 ### R97 恢复period后再微分未去掉整图障碍
 
 L(Y0K)的确切对象、首败和graph费用已核，不再用它作为summable形状捷径。继续同一V_j=(T_j−1)K_b的真差分：它在源算子上直接杀kernel，需付nongenerating、wild、marker-split以及相反方向处支持损失。新的有限级谱判别只能作global代数性一端。
+
+
+### R98 真差分的两端已核，整全位账仍未闭
+
+V_j已经有有限cover非代数性和原ordinary3/惯4判据；eligible/t0的summable真形状也已付。不能用此宣称反证成立：原quadratic nongenerating类无条件有首壳极及HlogH实际target费用。继续同一K/V的真实Hankel/Padé矩阵，或针对原principal的独立跨p输入；marker-split高阶角仍须逐项保留。

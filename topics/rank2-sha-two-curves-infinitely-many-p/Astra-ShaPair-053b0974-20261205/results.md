@@ -311,3 +311,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R97 补篇 — 恢复两Hodge因子后的真Picard–Fuchs输出
 
 [完整证明](results/R97-supplement-the-restored-picard-fuchs-operator-and-its-first-integral-loss.md)。固定U=L(Y0K_b)=W²K_b''/Y0³确消水平常数，保eligible惯首壳解析及真ordinary bounded前件。但每个充分大惯p，在首非零固定r-tame扇，Φ0²f_r的r+p+1系数首败为2c k_r/p，真monic L输出p+r−1位仍价−1。故实际U图的共同power-jet分母≥½HlogH−O(H)，BCL size不可加；不声称U单列已有该下界。杀meromorphic中心并未去掉真实首Newton费用。
+
+
+## R98 — 原四阶逆的一次真差分
+
+[完整证明](results/R98-one-true-difference-of-the-original-fourth-order-inverse.md)。固定V_j=(T_j−1)K_b保原物理线。用R79已有real-analytic finite-level cross density的**一阶**判别证明其非代数，虽8维L²解已存在。所有大ordinary处bounded⇒原乘积ord≥3，eligible/t0处逆向；所有大惯处跨完整首壳⇒s≥4，无joint/marker前件，eligible处逆向。s≥4、eligible/t0给同一真图size≥p^-19/[p(p+1)]，保wild3t及其它位。p>H的目标费用差因新增η而减至多o(H²)。但R81真实quadratic类给本V_j单列den liminf≥2^-15 HlogH，八列共同≥2^-14，且每该处真首壳不可延；这份nongenerating费用无条件存在，不是principal供给。
