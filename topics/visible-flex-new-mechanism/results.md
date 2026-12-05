@@ -288,3 +288,5 @@
 - [Exact rational subspace witnesses on the physical moving sphere](notes/2026-12-05-47538921081-exact-dyadic-stresses-rule-out-every-single-spatial-direction-and-every-fixed-spatial-plane-at-the-retained-material-correspondence.md) force retained endpoint error above 0.91886 for any one direction or 0.08454 for any fixed plane with the given labels. (`41ef8681`)
 
 - 2026-12-05｜[用真实闭路载荷改变整张旋转场](notes/2026-12-05-47539107317-changing-the-whole-spindle-rotation-by-its-binding-circulations-halves-the-position-obstruction-on-the-working-graphs.md)，47539107317四步把工作图最坏分量 .133492 降到 .068781，两独立图降到 .061118/.078509。实际闭面的同一度量误差仍约 .185，两号法球和主曲率尚未通过。
+
+- [Compact spatial shears fitting a marked point’s first and second forms](results/R939-one-fixed-spatial-direction-gives-affine-finite-curvature-and-two-sided-ball-cones-for-an-entire-changing-surface.md) attain the best single-direction relative metric error, with any specified second form at finitely many disjoint centers. The optimum is zero when the original stretch eigenvalues straddle one. (`be936696`)
