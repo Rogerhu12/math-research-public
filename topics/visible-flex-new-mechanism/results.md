@@ -185,6 +185,8 @@
 
 ## 2026-12-05 13:49 UTC：48个独立材料峰的原位诊断
 
+- [Two complete spindles fit the diameter required by the three-sixteenths marked waist](results/R939-two-actually-contracted-spindles-fit-the-entire-diameter-required-by-the-certified-three-sixteenths-waist-displacement.md) All 57 free slabs and the complete receivers give $D_0<2.838619$, paying the marked amplitude. The four-grid curvature and rolling-ball failures are separately quantified.
+
 - [One antipodal material pair determines the three-sixteenths waist displacement to within .000014](results/R939-one-antipodal-waist-pair-almost-determines-the-three-sixteenths-rigid-displacement-and-prices-the-actual-bending-of-two-independent-spindle-contractions.md) The whole waist has $d>.85167130355317$. Six larger fractional advances fail the old native-rim path test. Two physical contractions and a third material layout expose the remaining curvature and ball deficits.
 
 - [A strictly smaller spindle with a uniform complete normal tube](results/R939-a-genuine-vertical-deformation-of-the-certified-initial-spindle-strictly-decreases-its-diameter-and-retains-a-uniform-complete-normal-tube.md) For all $0\le d\le .0007$ the full closed surface has reach at least .2963624. The final diameter is below 2.961915, and the original marked waist and rigid caps retain their open collars.
