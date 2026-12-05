@@ -1,0 +1,22 @@
+{
+  "name": "contact-H060-soft-sync-return90-fine-634-release-waist",
+  "script": "contact_H060_sync_return90_waist_release_actual634_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H060_sync_return90_waist_release_actual634_4f20805d.json",
+    "--registration-sha256",
+    "4a32c5b214f8070f99c95be005cdf893fc32280fc75427e8b8ffa0c965c47848",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

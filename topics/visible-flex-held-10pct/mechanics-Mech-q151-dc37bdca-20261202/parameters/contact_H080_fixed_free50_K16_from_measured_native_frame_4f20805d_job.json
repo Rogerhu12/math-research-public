@@ -1,0 +1,26 @@
+{
+  "name": "contact-H080-out50-K16-837-resume-actual-native-frame",
+  "script": "contact_H080_fixed_free50_K16_from_measured_native_frame_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H080_fixed_free50_measured_phase_K12_K16_4f20805d.json",
+    "--registration-sha256",
+    "1d7d5dfb8cdce3ca2763f4aca007c7c91a5a7ab45d86a1db36ff7785a3f26046",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--frame",
+    "{task}/parameters/contact_H080_fixed_free50_K16_from_measured_native_frame_4f20805d.json",
+    "--frame-sha256",
+    "b3c847695fdc7f2cb3337dda491ce0243cdf05cfc4ae18b00cf75f56cc70a581"
+  ]
+}

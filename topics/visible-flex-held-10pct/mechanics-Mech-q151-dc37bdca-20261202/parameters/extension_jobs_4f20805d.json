@@ -1,34 +1,54 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 171: recover directory headroom with the existing exact-Git archival procedure; continue the actual H010 first-5-degree field from iteration 165 with original-source energy screening. Publish actual H060 fine-return comparisons and updated engineering conclusions.",
+  "purpose": "Extension 172: release the waist from the actual H060 synchronous return-90 fine-pad field; resume H080 out-50 K16 from its already measured native frame. Publish actual paired hand states and local zero-amplitude response derived from six measured fields.",
   "jobs": [
     {
-      "name": "archive-old-owned-run-manifest-bodies",
-      "script": "archive_old_owned_run_manifests_4f20805d.py",
+      "name": "contact-H060-soft-sync-return90-fine-634-release-waist",
+      "script": "contact_H060_sync_return90_waist_release_actual634_4f20805d.py",
       "args": [
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "args": [
+        "--registration",
+        "{task}/parameters/contact_H060_sync_return90_waist_release_actual634_4f20805d.json",
+        "--registration-sha256",
+        "4a32c5b214f8070f99c95be005cdf893fc32280fc75427e8b8ffa0c965c47848",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/H010_actual_chord_iteration165_source_trial_energy_4f20805d.json",
-        "--plan-sha",
-        "2f32d0f1ebe4f1a0657584d73f48b971052224161e3d69ed946b191be1099a01",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4",
         "--minutes",
-        "269",
-        "--resume",
-        "47464909476/1/H010-five-degree-actual-chord-iteration105-restore-inverse-and-gradient/15911236612/6364d64e751bb059966e81598d89bfac918dfc56e2db97500829f1d4bc137af9"
-      ],
-      "name": "H010-five-degree-actual-chord-iteration165-same-source-Armijo-resume",
-      "script": "amplitude_H010_actual_chord_mapped_source_trial_resume_4f20805d.py"
+        "270"
+      ]
+    },
+    {
+      "name": "contact-H080-out50-K16-837-resume-actual-native-frame",
+      "script": "contact_H080_fixed_free50_K16_from_measured_native_frame_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H080_fixed_free50_measured_phase_K12_K16_4f20805d.json",
+        "--registration-sha256",
+        "1d7d5dfb8cdce3ca2763f4aca007c7c91a5a7ab45d86a1db36ff7785a3f26046",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--frame",
+        "{task}/parameters/contact_H080_fixed_free50_K16_from_measured_native_frame_4f20805d.json",
+        "--frame-sha256",
+        "b3c847695fdc7f2cb3337dda491ce0243cdf05cfc4ae18b00cf75f56cc70a581"
+      ]
     }
   ]
 }
