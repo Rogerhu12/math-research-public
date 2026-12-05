@@ -1,6 +1,6 @@
 # A physical-potential comparison with an exact nonumbilic polar cap
 
-Continue the positive-disk conventions and the actual existence class of [R399](../results/R399-finite-amplitude-full-physical-mixed-curvature-chart-on-the-R395-disks.md). Inward meridian arclength is $y$, $v=a_y$, $b=v/a$, and $r=L-y$ is distance to the regular pole. The outward mixed tensor entry is $-q_\theta/a^2$.
+Continue the positive-disk conventions and the actual existence class of [R399](../../results/R399-finite-amplitude-full-physical-mixed-curvature-chart-on-the-R395-disks.md). Inward meridian arclength is $y$, $v=a_y$, $b=v/a$, and $r=L-y$ is distance to the regular pole. The outward mixed tensor entry is $-q_\theta/a^2$.
 
 ## The comparison and its rim derivative
 
@@ -95,8 +95,28 @@ The outward R395 metric table uses the refined amplitude. Every tenth integratio
 
 Subtract the summed norm of all positive radial powers and the propagated remainder. On the remaining angular polynomial use 512 closed intervals on $[0,\pi/2]$. At the nearest node the value and first two derivatives are evaluated, with third derivative bounded by the coefficient sum weighted by $(2j)^3$. Machin's alternating arctangent formula encloses $\pi$; 25 sine and cosine terms on $[0,\pi/2]$ leave error below $10^{-43}$. Binary64 enters the conservative norm bounds and last trigonometric comparisons. The trigonometric table entries have error below $10^{-14}$. In angular sums of at most 289 terms the usual $\gamma_n=n2^{-52}/(1-n2^{-52})$ bound gives error below $10^{-12}$ times the coefficient norm, also for the differentiated sums after their mesh-width factors. The algorithm subtracts $2\cdot10^{-11}(1+\|p_0\|_1)$ there. Fewer than 20000 coefficients enter each radial-tail sum, which has $2\cdot10^{-11}$ relative padding. Integer norm conversions carry $10^{-13}$ relative padding. Adaptive radial subdivision changes no trial field.
 
-## Polar join and scope of a full pass
+## Polar join and completed full-circle enclosure
 
-Use (1) with the selected binary64 value of $k=.8807720247$, $R=\sqrt{40}$, and $x=a^2/40$. The two binomial functions of $x\sin^2\theta$ and $k^2x\sin^2\theta$ have degree-seven approximants. Their coefficient magnitudes are at most one and their input magnitudes are bounded by $.011$, so each remaining tail is less than $2\cdot10^{-15}$. Integrating $aA_0$ and the signed $aW$ between circular cuts accounts for the change in potential mean. Weight indices 526 and 946 select the complete circles, near $y=1.18069$ and $y=1.49961$. A native outward check gave an upper crossing greater than $.00004900$ and a lower crossing less than $-.00004881$. Five preliminary continuous annular cells passed both signs; a complete certificate requires every intervening closed cell and the common trial digest.
+Use (1) with the selected binary64 value of $k=.8807720247$, $R=\sqrt{40}$, and $x=a^2/40$. The two binomial functions of $x\sin^2\theta$ and $k^2x\sin^2\theta$ have degree-seven approximants. Their coefficient magnitudes are at most one and their input magnitudes are bounded by $.011$, so each remaining tail is less than $2\cdot10^{-15}$. Integrating $aA_0$ and the signed $aW$ between circular cuts accounts for the change in potential mean. Weight indices 526 and 946 select the complete circles, near $y=1.18069$ and $y=1.49961$. A native outward check gave an upper crossing greater than $.00004900$ and a lower crossing less than $-.00004881$. All six interval shards subsequently passed on the same trial.
 
-For a complete successful pass, $.0036 A(A-W)-W(K+B^2)>0$ on the whole rim gives $\|C_{\rm actual}-(K+B^2)/A\|_\infty<.0036$. The two axis enclosures use $B=0$ and $A\pm W$. This gives a pointwise enclosure of the actual entire circular row on that strict cut for R399's specified exact polynomial boundary input. It does not prescribe the actual negative trace of the finite-amplitude waist or establish the limiting seam equality.
+On the entire actual rim the verified inequality $.0036 A(A-W)-W(K+B^2)>0$ on the whole rim gives $\|C_{\rm actual}-(K+B^2)/A\|_\infty<.0036$. The two axis enclosures use $B=0$ and $A\pm W$. This gives a pointwise enclosure of the actual entire circular row on that strict cut for R399's specified exact polynomial boundary input. It does not prescribe the actual negative trace of the finite-amplitude waist or establish the limiting seam equality.
+
+
+The verified strict cut is at $y\simeq.01649258$. The lower bound for $A-W$ exceeds $.11968545$. The numerator in the $.0036$ test has lower bound $.00000559363$. Outward rounding of the axis entries gives
+$$
+ .59425642243685528<C(0)<.59654407583719844,qquad
+ .79925051008295085<C(\pi/2)<.80339418244935035 .
+$$
+
+The [completed reference and six annular jobs](https://github.com/Rogerhu12/math-research-public/actions/runs/47464655392) used commit `a3be7c395429f25c8caf8a49c7acb08af6b948c5`. Every job regenerated trial SHA256 `7ea2f27e7605b028157959ae4af681cb9d3bd441ca9d82204880fe4f673c6ccf`. The design and interval checker SHA256 were respectively `c5c089ad968997ac9bfa80e4082f1b234747128fd79aae4ba762e928e21416fb` and `86b25e04dfc4ce0017eb329df982b905048215da91728ac9b6ff08c85c4e5914`. Reference job 145498346517 produced stdout SHA256 `b501a04050138c2feca162663c5ca9322003899ced3c18b014c5bdcc89ef37c8`. The six residue classes cover all 946 base cells. The 31 adaptive bisections gave 977 certified closed leaf cells.
+
+| Residue mod 6 | Job | Certified leaves | Bisections | Minimum logged signed margin (approx.) | Stdout SHA256 |
+|---|---:|---:|---:|---:|---|
+| 0 | 145498701361 | 165 | 7 | 1.989647e-5 | `f2f04b7505ed78342ae8ed67dac60aec19e7ce8966d5bfd3784f70b0b74403a2` |
+| 1 | 145498701358 | 161 | 3 | 4.161275e-6 | `54752796fa91b7939f732c4303b49b9cc52b3f79d5bc0876c92d36c447aaa73b` |
+| 2 | 145498701360 | 163 | 5 | 1.989685e-5 | `65623be3c9662e9a82c42ef7920d8d24ebf3884cad9648a3c9ba3906b0e4b2ff` |
+| 3 | 145498701373 | 164 | 6 | 1.989626e-5 | `19cd04cd629cb8e8d0e08fe14adf2da686077ac67e8dee8a2ddaa68dd31b89dc` |
+| 4 | 145498701336 | 161 | 4 | 1.989760e-5 | `28104620d76386c09c22bc477d641e0334e61678a809698ea15c74b8a5058800` |
+| 5 | 145498701409 | 163 | 6 | 1.989705e-5 | `92805e65e4990f5068565ad6763e0a22b4f3e3d5bea2690d3c92cd686e540c39` |
+
+Both signed residual inequalities therefore hold on the continuous full annulus, and the two polar crossings close both comparisons all the way to the regular pole. This completes the claimed full-circle enclosure for the exact polynomial boundary data.
