@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [Opposite moving poles release the vertical height while preserving the genuine image and marked displacement](results/R939-opposite-horizontal-polar-translations-release-the-vertical-circle-separation-while-retaining-a-quantified-genuine-change-of-the-closed-image.md) 全时三组真实姿态均维持硬领，末极半距1.68/1.76/1.82分别给未标位移下界 .1815/.2615/.3215。
+
 - [Three compact spatial points exclude the expanded axial polar motion](results/R939-three-compact-spatial-points-and-the-two-true-hard-circles-exclude-the-expanded-axial-pole-motion-even-after-arbitrary-material-registration.md) 全2维g/任意整圈重新配准的1ppm排除在三个半径.030空间球内仍给 ε>.02470177。
 
 - **已证明** [Two fitted spindle-sphere metrics violate the Gauss bound for every thick exact limit](results/R939-the-two-fitted-material-tensors-of-the-registered-spindle-sphere-cannot-be-limits-of-uniformly-thick-isometric-approximations.md). A directed cell gives $K<-88022$ for both. Local area comparison excludes convergence at fixed reach 0.00338. [The one-common-tensor fit and true spatial change](notes/2026-12-05-47490718962-a-single-three-component-tensor-fits-the-full-registered-movie-and-one-new-spatial-step-preserves-the-sampled-balls.md) reached an independent finite error of 0.215901 on its actual physical family.
