@@ -194,3 +194,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1174 后的原门
 
 [两个惰性辅助素数的真实 CM Heegner 下降及指定通常 Sha 判据](results/R1174-two-inert-primes-and-the-prescribed-cm-heegner-descent.md) 已登记。须对无穷多个不同 p 选中原生 χ̄p 与指定 CM 槽，等价地证明 R1172 的实际 Miller 范数非 p 次幂。邻系数域至少半数素位的好性质不推出原标记 λ₁ 的好性质。
+
+
+## R1175 后的原门
+
+[真实 Heegner 逆极限及固定原曲线的特征零通常 Sha 判据](results/R1175-the-actual-heegner-limit-and-the-characteristic-zero-usual-sha-test.md) 已登记。须在无穷多个不同 p 证明这个原生几何字符特化 Zp 非零。其他 tame/野字符的 Heegner 点非挠、整 Iwasawa 对象非零以及固定原曲线的秩二都未保证该指定特化填满双严格线。

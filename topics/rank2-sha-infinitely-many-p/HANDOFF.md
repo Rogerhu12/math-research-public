@@ -42,9 +42,11 @@ R1147–R1163 的全部已付预算、原样本窗口、普通与惰性精确 co
 
 - [R1174](results/R1174-two-inert-primes-and-the-prescribed-cm-heegner-descent.md)：真两惰素下降保同一 η 并交换 CM 槽；指定 Heegner mod p 类非零则原 usual Sha[p∞]=0。密度一 p 上至少半数邻 λ 的 Sha[λ]=0，未指定 λ₁。
 
+- [R1175](results/R1175-the-actual-heegner-limit-and-the-characteristic-zero-usual-sha-test.md)：真 Heegner 逆极限给同一 E137 的双严格 Zp，mod p 为指定原点类。保所有 p^M 层、固定类饱和及 q 惯性成本，Zp≠0 即原 usual Sha[p∞] 有限；横向 Zp 非零未付。
+
 ## 当前接续
 
-global：原四次射线整数及单侧 Katz 平方已付，继续指定首位/Fermat 商加权和的横向非零。arithmetic：R1174 两辅助素下降已付；审全深 Zp、固定正号消失、可控大小惰 q 的双导子真实点，继续指定原始性。projective：原三源分离与 2/17 相对赋值，固定精度自动性尚不支付比值。
+global：真实四次射线整数、单侧 Katz 平方与 small Gaussian ratio 的 Fermat 商加权读数；继续横向非零。arithmetic：R1174/R1175 的原生 mod p/特征零桥已付；审固定正号消失、大小可控惰 q 的双导子点及原始指数，不能以其他角色非零代指定 Zp。projective：原比值与 2/17 临界相对估值；有限精度自动性及 Thue–Mahler 非中央读数尚不能付主门。
 
 ## 公共计算回执
 
@@ -62,4 +64,4 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 - 公开最后成功实际 pull：2026-12-05 21:44:31 UTC，读到 c7e200fba2d48c250d593f1274f5ed576bec9e73；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
 - 私库最后确证实际pull仍19:06 UTC，9a3bfba1b4f78adcb1da7499d96d1265c9f1e5a7；根README f91824ac60d4bc6180e9920d249caacfde83f714。QUEUE已推d45895e97fa402276ce9c45b12c2aa352bdac6b5，状态进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06），20:43API再核正确。稀疏索引转换中断留下空index.lock且index缺失；20:56已查无本库Git进程，正修复后再实际pull。
-- 本次API根/题规则核验：2026-12-05 21:57:54 UTC，读到28f5cd97d86eb9f4f53a77100ad0b9e3fc5137ec，hash仍同上。
+- 本次API根/题规则核验：2026-12-05 22:00:01 UTC，读到a71454b4b2c059a2363d0625e363f39289bdd363，hash仍同上。
