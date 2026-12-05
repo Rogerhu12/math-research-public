@@ -264,3 +264,5 @@
 - [At most two Euclidean classes of projected Hopf tori on one marked metric](results/R939-a-fixed-marked-torus-metric-has-at-most-two-euclidean-classes-of-mobius-images-of-spherical-hopf-tori.md). The spherical height, fibre direction and remaining complex phase recover the embedding up to ambient rigid motion.
 
 - [Finite curvature and both rolling balls for a spatial change along one fixed direction](results/R939-one-fixed-spatial-direction-gives-affine-finite-curvature-and-two-sided-ball-cones-for-an-entire-changing-surface.md) gives affine, first-variation-tight matrix tests for arbitrary material scalar fields and the exact vertical-speed curvature pencils for a common height profile. (`ab379ba6`)
+
+- [The complete intermediate spindle strips and their actual physical update.](notes/2026-12-05-47536563077-three-interior-strip-corrections-improve-the-transverse-returns-and-a-finite-physical-step-lowers-the-two-held-spindle-errors.md) Three determinant-preserving corrections and one finite Cartesian step lower the held metric errors to .184948 and .185441. The free upper-cap poses remain angle dependent and both normal-ball tests still fail.
