@@ -606,7 +606,7 @@ K144 的差分诊断保留失败曲线和原阈值；扩大预设步长区间须
 
 从A去程，.6 mm固定／自由到30°时每指2.28721 N、上矩+.05043 N·m；同厚固定／同步已至25°，每指2.09276 N；软指／自由至35°，每指1.90976 N、上矩+.04796 N·m。软指／同步去10°的最佳瓣方位仅−.1485°。.8 mm固定／自由去25°每指4.46529 N、上矩+.08220 N·m。[16项真实履历及断点](notes/global_4f20805d/GAPS.md#0-捏端手的整圈两种松手与手力)
 
-**5°至10°的初始载荷。** 十六条逐角实测的自然A去程中，角位移加倍时每指开口力增至4.086–4.184倍、合矩8.041–8.378倍、总势16.027–16.695倍。[十六种握法与厚度组合的两点读数](notes/section11_measured_comparisons_4f20805d.md#起步角度加倍的实测载荷)
+**5°至10°的初始载荷。** 十六条逐角实测的自然A去程中，角位移加倍时每指开口力增至4.086–4.184倍、合矩8.041–8.378倍、总势16.027–16.695倍。同角比较原F15与扩维场，5°时三项同时相差≤2%的有4/16种，10°时有2/16种；差异含位移空间、指垫积分和罚参数的共同变化。[同角绝对响应](results/source_receipts/sixteen_natural_A_5_10deg_native_and_expanded_hand_loads_4f20805d.json) · [十六种握法与厚度组合的两点读数](notes/section11_measured_comparisons_4f20805d.md#起步角度加倍的实测载荷)
 
 两极同步去10°，.2／.4／.6 mm在同一罚参数128下将固定指距换为每指1 N/mm软簧，开口力分别降低7.53%／25.08%／47.47%，合矩降低7.23%／24.77%／47.02%。.8 mm两工况的开口力相差66.21%、合矩相差65.93%，同时改变了罚参数（固定256、软指128）。[八个按各自前驱达到的实场](notes/section11_measured_comparisons_4f20805d.md#起步角度加倍的实测载荷)
 
@@ -650,7 +650,7 @@ M7→M9的30°、45°折点幅值差<.08%，各角的折点厚度还差约35%；
 | 45° | .00285 | 5.03293 / 7.45684 / 8.26481 | +.68560 / −.13847 / +.11976 | [3736维](results/source_receipts/a45_h00285_joint_three_measured_sections_and_reaction_brackets_4f20805d.json) |
 | 90° | .00218 | 6.80218 / 7.84048 / 8.37912 | +.04411 / −.04464 / +.15199 | [3736维](results/source_receipts/a90_h00218_joint_three_measured_sections_and_reaction_brackets_4f20805d.json) |
 
-90°、.00218 mm，双源从同一负反力中间场连续接到鞍与井：瓣幅6.99249／8.05287 mm，定幅截面均正，G5径向刚度−.20474／+.29751 µN/mm。**实鞍减井为4.44863×10⁻¹¹ J，占同厚规定族弯垒的.54964%。** 在此厚度的同一对驻支上，归一势垒对 $\ln h$ 的局部斜率为−.22287，减薄的初始趋势是上升。 45°、.00285 mm的正侧接至井，幅8.07642 mm，刚度+.49876 µN/mm；同源左支在6.37955至6.64887 mm夹住鞍，根能待定。60°、.001909 mm在幅8.44416–8.75837 mm有由负转正的反力，左侧另一点仍负。[90°同支井鞍](results/source_receipts/a90_h00218_connected_internal_well_saddle_and_barrier_4f20805d.json) · [45°井](results/source_receipts/a45_h00285_connected_near_full_minimum_4f20805d.json) · [60°三截面](results/source_receipts/a60_actual_3745_wall_reaction_and_three_positive_thickness_sections_4f20805d.json)
+90°、.00218 mm，双源从同一负反力中间场连续接到鞍与井：瓣幅6.99249／8.05287 mm，定幅截面均正，G5径向刚度−.20474／+.29751 µN/mm。**实鞍减井为4.44863×10⁻¹¹ J，占同厚规定族弯垒的.54964%。** 在此厚度的同一对驻支上，归一势垒对 $\ln h$ 的局部斜率为−.22287，减薄的初始趋势是上升。 45°、.00285 mm的同源两支也接至鞍与井，幅为6.60627／8.07642 mm，G5径向刚度−.31214／+.49876 µN/mm。实鞍减井1.35542×10⁻¹⁰ J，占同厚规定族弯垒的1.33434%，归一势垒局部厚度斜率为−.30531。60°、.001909 mm在幅8.44416–8.75837 mm有由负转正的反力，左侧另一点仍负。[90°同支井鞍](results/source_receipts/a90_h00218_connected_internal_well_saddle_and_barrier_4f20805d.json) · [45°同支井鞍](results/source_receipts/a45_h00285_connected_well_saddle_and_barrier_4f20805d.json) · [60°三截面](results/source_receipts/a60_actual_3745_wall_reaction_and_three_positive_thickness_sections_4f20805d.json)
 
 M5四角均实算至中心厚度0.99和1.01倍两侧；30°薄侧鞍减井为1.27659×10⁻⁹ J。[近满幅分支](notes/section11_sources_4f20805d.md#近满幅折点)
 

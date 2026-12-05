@@ -79,7 +79,7 @@ H150规定等距族的参考弯垒为 $B=0.168745121242193(h/0.6\,{\rm mm})^3$ J
 
 30°、厚.00365 mm的三个4648维截面在幅5.41537、6.76198、8.10860 mm处分别得G5反力+0.10203、−0.16219、+0.19133 µN。两源反力与各场线性余力传播区间均保留三个符号。各点分别从其同幅原场降厚，左鞍和右井仍待沿同一支分别接出实际反力根。[实测三截面](../../results/runs/47464102611/extension-1-fold-a30-K81-M9-plus24-h00365-two-real-sections-and-conditional-third/output/fixed_sections.json)
 
-45°、厚.00285 mm时，三个正定截面在幅5.03293、7.45684、8.26481 mm的G5放松反力为+.68560、−.13847、+.11976 µN。两源及余力传播估计均保留符号。各点从自己的同幅场降厚。现从中间场实接右井至8.07642 mm，G5径向刚度+.49876 µN/mm，左支四个实截面把振幅根夹在6.37955至6.64887 mm，根能及鞍减井待测。[左支双源反力括区](../../results/source_receipts/a45_h00285_continued_saddle_bracket_4f20805d.json) · [连接右井](../../results/source_receipts/a45_h00285_connected_near_full_minimum_4f20805d.json) [实截面与余力估计](../../results/source_receipts/a45_h00285_joint_three_measured_sections_and_reaction_brackets_4f20805d.json)
+45°、厚.00285 mm时，三个正定截面在幅5.03293、7.45684、8.26481 mm的G5放松反力为+.68560、−.13847、+.11976 µN。两源及余力传播估计均保留符号。各点从自己的同幅场降厚。从同一中间场，左支实接鞍6.60627 mm，右支实接井8.07642 mm，G5径向刚度分别为−.31214、+.49876 µN/mm。鞍减井1.35542×10⁻¹⁰ J，占本厚规定族弯垒1.33434%。定厚两根已收，折点厚度及空间比较待测。[实鞍、井与势垒](../../results/source_receipts/a45_h00285_connected_well_saddle_and_barrier_4f20805d.json) · [左支双源反力括区](../../results/source_receipts/a45_h00285_continued_saddle_bracket_4f20805d.json) · [连接右井](../../results/source_receipts/a45_h00285_connected_near_full_minimum_4f20805d.json) [实截面与余力估计](../../results/source_receipts/a45_h00285_joint_three_measured_sections_and_reaction_brackets_4f20805d.json)
 
 60°、.001908991 mm自同一中间场向两侧续至8.01998、8.75837 mm，三个固定截面的径向刚度均正。8.44416至8.75837 mm夹住由负转正的反力；已测左侧仍为负，鞍、井两根的能差待测。[三个实际截面](../../results/source_receipts/a60_actual_3745_wall_reaction_and_three_positive_thickness_sections_4f20805d.json)
 
