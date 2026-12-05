@@ -12,7 +12,7 @@ Astra-larger-c9e73f4a-20261205。课题未完成。[上轮缺口及原始材料]
 
 R1306 对旧帽和旧 $g$ 的闭合给出真正排除。R1308 支付新帽、新腰的全域线性 Codazzi 条件；非线性 Gauss 和空间闭合仍开。原 2228f6f4 图有限网谱误差 .00544182；加密采样曲率本身不缩短第二、三项。[接手时完整交接](https://github.com/Rogerhu12/math-research-public/blob/b658b6b7c2d1bf971bef34e6f7afd406d9ce771d/topics/visible-flex-larger-amplitude/HANDOFF.md)。
 
-[R1309](results/R1309-spherical-material-circle-actions-and-the-exact-full-orbit-metric-error.md)把静态球上**存在任意材料旋转**改写为真实整面保角因子给出的六维矩阵存在非零核，并给出每个候选流在整个区间上的最优固定度量误差。对于三镜、非常曲率的球，所有可能旋转的极点必须是三个实际空间坐标轴交点对中的一对；另外两对具有相同内蕴 Gauss 曲率。于是三个真实轴点对曲率各异便足以完全排除该固定像，且无需数值保角坐标。旧真滚盘的极点曲率零，2228 两个腰轴点的全二阶数值给异号；后两数尚需可靠包围才能用于严格排除。曲率不等本身不给 $10^{-6}$ 的误差下界。可改变整个空间图再寻找本征的旋转流；只重标相同图的整像位移始终为零，需在真正可搬运的标片接缝另付共同度量、整像区分及全时法管。
+[R1309](results/R1309-spherical-material-circle-actions-and-the-exact-full-orbit-metric-error.md)把静态球上**存在任意材料旋转**改写为真实整面保角因子给出的六维矩阵存在非零核，并给出每个候选流在整个区间上的最优固定度量误差。对于三镜、非常曲率的球，所有可能旋转的极点必须是三个实际空间坐标轴交点对中的一对；另外两对具有相同内蕴 Gauss 曲率。于是三个真实轴点对曲率各异便足以完全排除该固定像，且无需数值保角坐标。原2228裸面真滚盘极点曲率为零。以归档2286/2228为输入，有理 de Boor 全二阶复核两个腰轴点分别为 $9.28643<K_1<9.28644$、$-1.89175<K_2<-1.89174$（[精确消费者与实际大分数](notes/2026-12-05-c9e73f4a-equal-material-rays.md)，源码`c9e73f4a_waist_axial_K.py`）。这严格排除该裸面上的任意有效等距圆作用。曲率不等本身不给 $10^{-6}$ 的误差下界。可改变整个空间图再寻找本征的旋转流；只重标相同图的整像位移始终为零，需在真正可搬运的标片接缝另付共同度量、整像区分及全时法管。
 
 ## 实际整面流、真实材料相位与闭合
 
@@ -20,8 +20,15 @@ R1306 对旧帽和旧 $g$ 的闭合给出真正排除。R1308 支付新帽、新
 
 对已空间闭合的自由设计，设实际诱导度量为 $I$，$h$ 在球面恰有两个 Morse 极点。其水平圈的 Hamilton 流周期为 $T(c)=\int_{h=c}d\ell_I/|\nabla_I h|$。由余面积公式，$J=\operatorname{Area}_I\{h<c\}/(2\pi)$ 满足 $dJ/dc=T(c)/(2\pi)$，其真实流所有水平圈均在 $2\pi$ 返回。在非极盘区可由原生有符号径坐标上的 $h_s>0$ 保证无临界点，极盘用真公式检查。两条经向镜面使每圈四段的面积积分相同，故 $\pi/2$ 确实交换两组腰部对径标。若用任意真实半径函数 $r(s)$ 的硬旋转盘，其固定角钟的势为 $\pm\int r(s)\,ds+\mathrm{const}$。这些构造可直接在实际闭世界提供材料周期和幅度见证；尚需计算该流的真实整域 Gram，并冻结同一 $g$ 作精化。自由肩的平面接腰未闭时，重新定钟不能修补位置或二阶连接。八标镜面双体的通用平方误差公式已在 [R1243](results/R1243-an-oblique-spherical-spindle-disk-on-a-thick-nonconvex-closed-comparison.md) 给出；新 Bonnet 帽需要新实物上的参数和直径、全时厚度以及整肩共同度量。
 
+## 当前两条精确结构检查与硬柱分支
+
+原2228的两条腰轴曲率各异。任何保持腰整二阶迹、让全腰仍是一条轨道的改形也保留这对值，故现有从 $t^3$ 起的正倍乘全族不能有该精确圆度量；改变参考 $A$、换钟或加密不能修复这条等曲率条件。mixed 的有限 Gram 约 .006086 仍是试算。另一条原生 joint1 的已冻结第一参考度量实际触犯 R1305 的必要预算，10.281967 已超过限额 10。这个结论限于该参考及所证约束；两项都未证明全部其他世界有正的数值误差底。
+
+在同一原2228的首个真实正侧解析片，保持轴坐标 $x(t,u)$，只改两个横向坐标的 $t$ 向加速度。抹去宽 $w$ 的腰内加速度，用两处支撑分离的多项式回补其零、一阶矩，积分便得到真实原腰曲线 $\Gamma$ 的正宽广义柱，外侧原肩及其二阶迹完全恢复。对某个充分小的正有理 $w$，中心第二形式趋近原腰两条主曲率中经向分量的凸缩放，外部真正 $C^2$ 近原世界；R1311 严格曲率、支持、直径余量遂给同一新世界的厚度、材料与标记结论。芯上用真实轴长和 $\Gamma$ 弧长角即得精确不变度量，此存在命题没有把整个肩的度量一并确定。现在固定 $H=1/256,w=1/4194304$ 的724701字节真系数包已在本地用有向区间覆盖：90696检验盒、79807终止叶、无未解盒，四个曲率正定式、直径及内支持全部严格通过，真实柱半宽 $>6.3284260047\times10^{-7}$。独立公开47455340038/job145467260240/artifact15903418946已success，724701B有理系数逐字相同、同90696盒全部通过；固定候选的嵌入由SPD支持流投影的单叶覆盖证明支付，完整八余量与工件SHA见[R1312](results/R1312-a-positive-width-exact-product-collar-on-the-certified-2228-sphere.md)。**共同度量仍须在这个真腰柱与原极盘之间的全部肩上实现。** 若新肩继续变化，每个最后冻结世界还需同物件厚度证明和全域 Gram／精化；此前自由 Codazzi 的非线性 Gauss 与空间闭合责任仍在。
+
 ## 邻题与换物件
 
 - [母题 R9036](../visible-flexible-closed-surface/results/R9036-a-complete-fixed-metric-numerical-family-with-free-deep-refinement.md)的固定输入、全时管和五网格可复用；[R9032](../visible-flexible-closed-surface/results/R9032-bf5e-all-time-material-and-image-upper-bounds.md)严证原命名族材料比小于 .171259。
 - [邻题同轴同向双盘](../visible-flex-new-mechanism/results/R938-two-coaxial-evenly-oriented-planar-poles-on-a-rounded-u-shaped-sheet-have-a-strict-thickness-and-material-amplitude-budget.md)已有真闭球 $D<4.49$、reach $>.46699$；在两极实现相反材料角向即可用两单位圆得 $\delta_{\rm mat}\ge\sqrt2$。实际 U 形产品的前后内距失配排除直接重标。首个真实全空间连接区 run47417579394 的独立两网 Gram 为 7.97784／7.45573，主曲率为 38.2391／6.10585，该次变形没有继承厚度。其余强肩在真实半弧长兑现，整闭仍待。[相邻试算](../visible-flex-new-mechanism/notes/2026-12-04-47417579394-the-exact-thick-u-seed-has-poor-material-conditioning-and-its-first-free-bridge-develops-off-grid-curvature-peaks.md)。
-- Hu (2026), *Smooth isometric bending of a closed sphere*, 定理 2.5、10.3，给出定性精确闭族；其选非径向解的 $q$ 改变设计度量，同一度量的变量是相位，内外平领均逐点固定；宏幅未付。[作者论文](https://hexagonmath.org/2611.00534v1)。
+- 本题 [R1234](results/R1234-a-whole-small-static-cap-to-cap-weld-from-a-physical-oscillator-a-flat-half-cylinder-and-a-nonlinear-midpoint-boundary.md) 已证一闭 $C^2$ 球具有非环境回转的有效内蕴等距圆；[R1236](results/R1236-a-thick-closed-oscillator-sphere-with-a-prescribed-finite-waist-and-a-true-positive-radius-shape-changing-branch.md) 的实际小分支还给 $D<5.36$、全相位 reach $>.80$ 与材料位移 $\ge4f|\sigma|$。其存在区间能否达到 $|\sigma|\ge D/(20f)$ 仍开。全闭面 $K\ge0$ 会因闭凸刚性排除这种运动，局部凸腰、两端平盘或分片解析均不触发该全域条件。[闭 $C^2$ 的凸性命题7.1](https://ghomi.math.gatech.edu/Papers/nonnegative.pdf)及[只对等变嵌入和额外主曲率假设适用的原始文献](../visible-flex-new-mechanism/notes/intrinsic-rotation-literature-scope-20261114.md)。
+- Hu (2026), *Smooth isometric bending of a closed sphere*, 定理 2.5、10.3，给出定性精确闭族；其选非径向解的 $q$ 改变设计度量，同一度量的变量是相位，内外平领均逐点固定；宏幅未付。其命题2.3的非径向盘若接引理2.4第一步的未加标旋转帽，本身便有全局内蕴圆，平环固定环境轴而非径向高度阻止整个圆由空间转动实现。[作者论文](https://hexagonmath.org/2611.00534v1)。
