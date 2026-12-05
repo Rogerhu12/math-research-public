@@ -1,0 +1,804 @@
+{
+  "peaks": {
+    "five_degree_entire_cycle_legacy_vs_canonical": {
+      "C_mm": {
+        "compared": {
+          "leg": "outgoing",
+          "degree": 0,
+          "signed_value": 8.977422205948898,
+          "absolute_peak": 8.977422205948898
+        },
+        "reference": {
+          "leg": "out",
+          "degree": 0,
+          "signed_value": 8.977422205948898,
+          "absolute_peak": 8.977422205948898
+        },
+        "relative_to_abs_reference": 0,
+        "passes_2pct": true
+      },
+      "total_J": {
+        "compared": {
+          "leg": "outgoing",
+          "degree": 45,
+          "signed_value": 0.04388293051674589,
+          "absolute_peak": 0.04388293051674589
+        },
+        "reference": {
+          "leg": "out",
+          "degree": 45,
+          "signed_value": 0.043882767670876045,
+          "absolute_peak": 0.043882767670876045
+        },
+        "relative_to_abs_reference": 0.000003710929790612608,
+        "passes_2pct": true
+      },
+      "membrane_J": {
+        "compared": {
+          "leg": "returning",
+          "degree": 135,
+          "signed_value": 0.0014322439752124055,
+          "absolute_peak": 0.0014322439752124055
+        },
+        "reference": {
+          "leg": "return",
+          "degree": 135,
+          "signed_value": 0.001432294947173229,
+          "absolute_peak": 0.001432294947173229
+        },
+        "relative_to_abs_reference": 0.00003558761477444003,
+        "passes_2pct": true
+      },
+      "bending_J": {
+        "compared": {
+          "leg": "outgoing",
+          "degree": 45,
+          "signed_value": 0.04245068695885747,
+          "absolute_peak": 0.04245068695885747
+        },
+        "reference": {
+          "leg": "out",
+          "degree": 45,
+          "signed_value": 0.04245047275295633,
+          "absolute_peak": 0.04245047275295633
+        },
+        "relative_to_abs_reference": 0.000005046019213528854,
+        "passes_2pct": true
+      },
+      "torque_Nm": {
+        "compared": {
+          "leg": "returning",
+          "degree": 20,
+          "signed_value": 0.0870306963366668,
+          "absolute_peak": 0.0870306963366668
+        },
+        "reference": {
+          "leg": "out",
+          "degree": 20,
+          "signed_value": 0.08712653600887939,
+          "absolute_peak": 0.08712653600887939
+        },
+        "relative_to_abs_reference": 0.0011000055391026233,
+        "passes_2pct": true
+      },
+      "membrane_peak_abs": {
+        "compared": {
+          "leg": "returning",
+          "degree": 135,
+          "signed_value": 0.0009857707591324739,
+          "absolute_peak": 0.0009857707591324739
+        },
+        "reference": {
+          "leg": "out",
+          "degree": 45,
+          "signed_value": 0.000980949613812062,
+          "absolute_peak": 0.000980949613812062
+        },
+        "relative_to_abs_reference": 0.004914773656596323,
+        "passes_2pct": true
+      },
+      "exterior_peak_abs": {
+        "compared": {
+          "leg": "returning",
+          "degree": 135,
+          "signed_value": 0.005223377884820466,
+          "absolute_peak": 0.005223377884820466
+        },
+        "reference": {
+          "leg": "return",
+          "degree": 135,
+          "signed_value": 0.005238374421585248,
+          "absolute_peak": 0.005238374421585248
+        },
+        "relative_to_abs_reference": 0.002862822615922022,
+        "passes_2pct": true
+      },
+      "interior_peak_abs": {
+        "compared": {
+          "leg": "outgoing",
+          "degree": 40,
+          "signed_value": 0.004594872546887964,
+          "absolute_peak": 0.004594872546887964
+        },
+        "reference": {
+          "leg": "out",
+          "degree": 140,
+          "signed_value": 0.004594376479410638,
+          "absolute_peak": 0.004594376479410638
+        },
+        "relative_to_abs_reference": 0.00010797275311435703,
+        "passes_2pct": true
+      },
+      "maximum_surface_abs": {
+        "compared": {
+          "leg": "returning",
+          "degree": 135,
+          "signed_value": 0.005223377884820466,
+          "absolute_peak": 0.005223377884820466
+        },
+        "reference": {
+          "leg": "return",
+          "degree": 135,
+          "signed_value": 0.005238374421585248,
+          "absolute_peak": 0.005238374421585248
+        },
+        "relative_to_abs_reference": 0.002862822615922022,
+        "passes_2pct": true
+      }
+    },
+    "canonical_loading_only_five_vs_2p5_degrees": {
+      "C_mm": {
+        "compared": {
+          "leg": "out",
+          "degree": 0,
+          "signed_value": 8.977422205948898,
+          "absolute_peak": 8.977422205948898
+        },
+        "reference": {
+          "leg": "out",
+          "degree": 0,
+          "signed_value": 8.977422205948898,
+          "absolute_peak": 8.977422205948898
+        },
+        "relative_to_abs_reference": 0,
+        "passes_2pct": true
+      },
+      "total_J": {
+        "compared": {
+          "leg": "out",
+          "degree": 45,
+          "signed_value": 0.043882767670876045,
+          "absolute_peak": 0.043882767670876045
+        },
+        "reference": {
+          "leg": "out",
+          "degree": 50,
+          "signed_value": 0.0438827676708653,
+          "absolute_peak": 0.0438827676708653
+        },
+        "relative_to_abs_reference": 2.449331987847328e-13,
+        "passes_2pct": true
+      },
+      "membrane_J": {
+        "compared": {
+          "leg": "out",
+          "degree": 45,
+          "signed_value": 0.0014322949179197098,
+          "absolute_peak": 0.0014322949179197098
+        },
+        "reference": {
+          "leg": "out",
+          "degree": 45,
+          "signed_value": 0.0014322950831731737,
+          "absolute_peak": 0.0014322950831731737
+        },
+        "relative_to_abs_reference": 1.1537668867900146e-7,
+        "passes_2pct": true
+      },
+      "bending_J": {
+        "compared": {
+          "leg": "out",
+          "degree": 45,
+          "signed_value": 0.04245047275295633,
+          "absolute_peak": 0.04245047275295633
+        },
+        "reference": {
+          "leg": "out",
+          "degree": 50,
+          "signed_value": 0.042450472587692134,
+          "absolute_peak": 0.042450472587692134
+        },
+        "relative_to_abs_reference": 3.89310620319644e-9,
+        "passes_2pct": true
+      },
+      "torque_Nm": {
+        "compared": {
+          "leg": "out",
+          "degree": 20,
+          "signed_value": 0.08712653600887939,
+          "absolute_peak": 0.08712653600887939
+        },
+        "reference": {
+          "leg": "out",
+          "degree": 20,
+          "signed_value": 0.0871265667145807,
+          "absolute_peak": 0.0871265667145807
+        },
+        "relative_to_abs_reference": 3.524263892493788e-7,
+        "passes_2pct": true
+      },
+      "membrane_peak_abs": {
+        "compared": {
+          "leg": "out",
+          "degree": 45,
+          "signed_value": 0.000980949613812062,
+          "absolute_peak": 0.000980949613812062
+        },
+        "reference": {
+          "leg": "out",
+          "degree": 45,
+          "signed_value": 0.0009809492029220653,
+          "absolute_peak": 0.0009809492029220653
+        },
+        "relative_to_abs_reference": 4.1886980029059896e-7,
+        "passes_2pct": true
+      },
+      "exterior_peak_abs": {
+        "compared": {
+          "leg": "out",
+          "degree": 45,
+          "signed_value": 0.005238374076629141,
+          "absolute_peak": 0.005238374076629141
+        },
+        "reference": {
+          "leg": "out",
+          "degree": 47.5,
+          "signed_value": 0.005238374680045296,
+          "absolute_peak": 0.005238374680045296
+        },
+        "relative_to_abs_reference": 1.1519148430051475e-7,
+        "passes_2pct": true
+      },
+      "interior_peak_abs": {
+        "compared": {
+          "leg": "out",
+          "degree": 140,
+          "signed_value": 0.004594376479410638,
+          "absolute_peak": 0.004594376479410638
+        },
+        "reference": {
+          "leg": "out",
+          "degree": 140,
+          "signed_value": 0.0045943756323957976,
+          "absolute_peak": 0.0045943756323957976
+        },
+        "relative_to_abs_reference": 1.8435907465602047e-7,
+        "passes_2pct": true
+      },
+      "maximum_surface_abs": {
+        "compared": {
+          "leg": "out",
+          "degree": 45,
+          "signed_value": 0.005238374076629141,
+          "absolute_peak": 0.005238374076629141
+        },
+        "reference": {
+          "leg": "out",
+          "degree": 47.5,
+          "signed_value": 0.005238374680045296,
+          "absolute_peak": 0.005238374680045296
+        },
+        "relative_to_abs_reference": 1.1519148430051475e-7,
+        "passes_2pct": true
+      }
+    },
+    "fine_loading_source": {
+      "path": "results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/phase_history.csv",
+      "sha256": "2fb2a975c3485698ddafb8dbfa99cecada116046743a3856bd61d33e427c5265",
+      "history": "47416840103/1/H060-actual-step2p5-out177p5-from-saved-iteration1/15904579128/0a3c4c1f297924dfb866230d350fa2f2bf418b3e65140d3549bbe477703ef670",
+      "received_degrees_descending_to": 145
+    },
+    "definition": "Each maximum uses the absolute response across the measured set. Equal maxima may occur at more than one control on the zero-amplitude plateau."
+  },
+  "schema": "q151-H060-5deg-entire-cycle-legacy-versus-canonical-material-dictionaries",
+  "controls": 73,
+  "quantities_per_control": 9,
+  "comparisons": 657,
+  "classification_by_original_controls": {
+    "natural_controls": 3,
+    "positive_near_natural_control": 16,
+    "other_positive_amplitude": 16,
+    "nearly_zero_amplitude": 38
+  },
+  "statistics": {
+    "natural_controls": {
+      "C_mm": {
+        "passed": 3,
+        "total": 3,
+        "undefined_relative": 0,
+        "maximum_absolute": 3.346205676990621e-7,
+        "maximum_relative": 3.72735692217748e-8,
+        "maximum_relative_at": {
+          "degree": 0,
+          "leg": "return",
+          "F15": 8.977421862542686,
+          "F5": 8.977422197163254
+        }
+      },
+      "total_J": {
+        "passed": 1,
+        "total": 3,
+        "undefined_relative": 1,
+        "maximum_absolute": 1.6563237062603281e-15,
+        "maximum_relative": 240.49971664907073,
+        "maximum_relative_at": {
+          "degree": 0,
+          "leg": "return",
+          "F15": 1.6632107152320568e-15,
+          "F5": 6.887008971728566e-18
+        }
+      },
+      "membrane_J": {
+        "passed": 1,
+        "total": 3,
+        "undefined_relative": 1,
+        "maximum_absolute": 1.2699805299366096e-15,
+        "maximum_relative": 240.18202516279496,
+        "maximum_relative_at": {
+          "degree": 0,
+          "leg": "return",
+          "F15": 1.2752681051790776e-15,
+          "F5": 5.2875752424679534e-18
+        }
+      },
+      "bending_J": {
+        "passed": 1,
+        "total": 3,
+        "undefined_relative": 1,
+        "maximum_absolute": 3.863431763237185e-16,
+        "maximum_relative": 241.5499777497625,
+        "maximum_relative_at": {
+          "degree": 180,
+          "leg": "out",
+          "F15": 3.879426099788668e-16,
+          "F5": 1.5994337067270528e-18
+        }
+      },
+      "torque_Nm": {
+        "passed": 1,
+        "total": 3,
+        "undefined_relative": 1,
+        "maximum_absolute": 1.2650248589861166e-15,
+        "maximum_relative": 23.745582323443788,
+        "maximum_relative_at": {
+          "degree": 0,
+          "leg": "return",
+          "F15": 1.1319254444107085e-15,
+          "F5": 4.574252606447376e-17
+        }
+      },
+      "membrane_peak_abs": {
+        "passed": 1,
+        "total": 3,
+        "undefined_relative": 1,
+        "maximum_absolute": 1.0742351943887712e-9,
+        "maximum_relative": 8.235621492791799,
+        "maximum_relative_at": {
+          "degree": 180,
+          "leg": "out",
+          "F15": 1.204672854173038e-9,
+          "F5": 1.304376597842667e-10
+        }
+      },
+      "exterior_peak_abs": {
+        "passed": 1,
+        "total": 3,
+        "undefined_relative": 1,
+        "maximum_absolute": 1.0543687042321002e-9,
+        "maximum_relative": 2.855849203217828,
+        "maximum_relative_at": {
+          "degree": 180,
+          "leg": "out",
+          "F15": 1.4235649149578242e-9,
+          "F5": 3.69196210725724e-10
+        }
+      },
+      "interior_peak_abs": {
+        "passed": 1,
+        "total": 3,
+        "undefined_relative": 1,
+        "maximum_absolute": 1.2732415629316314e-9,
+        "maximum_relative": 3.359499099652408,
+        "maximum_relative_at": {
+          "degree": 180,
+          "leg": "out",
+          "F15": 1.6522390042654802e-9,
+          "F5": 3.789974413338488e-10
+        }
+      },
+      "maximum_surface_abs": {
+        "passed": 1,
+        "total": 3,
+        "undefined_relative": 1,
+        "maximum_absolute": 1.2732415629316314e-9,
+        "maximum_relative": 3.359499099652408,
+        "maximum_relative_at": {
+          "degree": 180,
+          "leg": "out",
+          "F15": 1.6522390042654802e-9,
+          "F5": 3.789974413338488e-10
+        }
+      }
+    },
+    "positive_near_natural_control": {
+      "C_mm": {
+        "passed": 12,
+        "total": 16,
+        "undefined_relative": 0,
+        "maximum_absolute": 0.20307079717486332,
+        "maximum_relative": 0.023038459696361424,
+        "maximum_relative_at": {
+          "degree": 5,
+          "leg": "out",
+          "F15": 8.611355160604566,
+          "F5": 8.814425957779429
+        }
+      },
+      "total_J": {
+        "passed": 8,
+        "total": 16,
+        "undefined_relative": 0,
+        "maximum_absolute": 0.0002982829169494068,
+        "maximum_relative": 0.18603799204928972,
+        "maximum_relative_at": {
+          "degree": 175,
+          "leg": "out",
+          "F15": 0.0019016270170640673,
+          "F5": 0.0016033441001146605
+        }
+      },
+      "membrane_J": {
+        "passed": 4,
+        "total": 16,
+        "undefined_relative": 0,
+        "maximum_absolute": 0.0003016576811742375,
+        "maximum_relative": 4.994289331086625,
+        "maximum_relative_at": {
+          "degree": 5,
+          "leg": "return",
+          "F15": 0.00036205820288542256,
+          "F5": 0.00006040052171118504
+        }
+      },
+      "bending_J": {
+        "passed": 16,
+        "total": 16,
+        "undefined_relative": 0,
+        "maximum_absolute": 0.00000665732172409287,
+        "maximum_relative": 0.0021872246478064246,
+        "maximum_relative_at": {
+          "degree": 5,
+          "leg": "return",
+          "F15": 0.0015395688141786237,
+          "F5": 0.0015429435784034824
+        }
+      },
+      "torque_Nm": {
+        "passed": 8,
+        "total": 16,
+        "undefined_relative": 0,
+        "maximum_absolute": 0.003707907080366765,
+        "maximum_relative": 0.07923967613335015,
+        "maximum_relative_at": {
+          "degree": 5,
+          "leg": "return",
+          "F15": 0.03889994645628786,
+          "F5": 0.03604384393618365
+        }
+      },
+      "membrane_peak_abs": {
+        "passed": 0,
+        "total": 16,
+        "undefined_relative": 0,
+        "maximum_absolute": 0.00041033692604881627,
+        "maximum_relative": 2.319560732244189,
+        "maximum_relative_at": {
+          "degree": 175,
+          "leg": "out",
+          "F15": 0.0005872395383444122,
+          "F5": 0.00017690278494992585
+        }
+      },
+      "exterior_peak_abs": {
+        "passed": 8,
+        "total": 16,
+        "undefined_relative": 0,
+        "maximum_absolute": 0.00033876317305753744,
+        "maximum_relative": 0.31155379423325036,
+        "maximum_relative_at": {
+          "degree": 175,
+          "leg": "return",
+          "F15": 0.0014260976216436982,
+          "F5": 0.0010873344485861608
+        }
+      },
+      "interior_peak_abs": {
+        "passed": 8,
+        "total": 16,
+        "undefined_relative": 0,
+        "maximum_absolute": 0.0001701711088014314,
+        "maximum_relative": 0.1575876217542426,
+        "maximum_relative_at": {
+          "degree": 175,
+          "leg": "out",
+          "F15": 0.0012500218414104476,
+          "F5": 0.0010798507326090162
+        }
+      },
+      "maximum_surface_abs": {
+        "passed": 4,
+        "total": 16,
+        "undefined_relative": 0,
+        "maximum_absolute": 0.00033876317305753744,
+        "maximum_relative": 0.31155379423325036,
+        "maximum_relative_at": {
+          "degree": 175,
+          "leg": "return",
+          "F15": 0.0014260976216436982,
+          "F5": 0.0010873344485861608
+        }
+      }
+    },
+    "other_positive_amplitude": {
+      "C_mm": {
+        "passed": 16,
+        "total": 16,
+        "undefined_relative": 0,
+        "maximum_absolute": 0.008192094255534244,
+        "maximum_relative": 0.0014666293766714147,
+        "maximum_relative_at": {
+          "degree": 155,
+          "leg": "out",
+          "F15": 5.577468731744414,
+          "F5": 5.585660825999948
+        }
+      },
+      "total_J": {
+        "passed": 16,
+        "total": 16,
+        "undefined_relative": 0,
+        "maximum_absolute": 0.00000631579147365377,
+        "maximum_relative": 0.00023011003054304154,
+        "maximum_relative_at": {
+          "degree": 155,
+          "leg": "return",
+          "F15": 0.02745314832958162,
+          "F5": 0.027446832538107965
+        }
+      },
+      "membrane_J": {
+        "passed": 16,
+        "total": 16,
+        "undefined_relative": 0,
+        "maximum_absolute": 0.000006419041792991398,
+        "maximum_relative": 0.006922700935935221,
+        "maximum_relative_at": {
+          "degree": 155,
+          "leg": "out",
+          "F15": 0.0009336643254467505,
+          "F5": 0.000927245283653759
+        }
+      },
+      "bending_J": {
+        "passed": 16,
+        "total": 16,
+        "undefined_relative": 0,
+        "maximum_absolute": 2.2737059351962685e-7,
+        "maximum_relative": 0.0000068912060130832895,
+        "maximum_relative_at": {
+          "degree": 30,
+          "leg": "return",
+          "F15": 0.032994538248537486,
+          "F5": 0.032994310877943966
+        }
+      },
+      "torque_Nm": {
+        "passed": 16,
+        "total": 16,
+        "undefined_relative": 0,
+        "maximum_absolute": 0.00018160085558879824,
+        "maximum_relative": 0.002202428178461376,
+        "maximum_relative_at": {
+          "degree": 155,
+          "leg": "return",
+          "F15": -0.08227323574919221,
+          "F5": -0.082454836604781
+        }
+      },
+      "membrane_peak_abs": {
+        "passed": 16,
+        "total": 16,
+        "undefined_relative": 0,
+        "maximum_absolute": 0.0000067840332566804174,
+        "maximum_relative": 0.008222146294143765,
+        "maximum_relative_at": {
+          "degree": 30,
+          "leg": "out",
+          "F15": 0.0008318767783848418,
+          "F5": 0.0008250927451281614
+        }
+      },
+      "exterior_peak_abs": {
+        "passed": 16,
+        "total": 16,
+        "undefined_relative": 0,
+        "maximum_absolute": 0.00003357329525447046,
+        "maximum_relative": 0.007804944334128872,
+        "maximum_relative_at": {
+          "degree": 155,
+          "leg": "out",
+          "F15": 0.004335115217554119,
+          "F5": 0.004301541922299649
+        }
+      },
+      "interior_peak_abs": {
+        "passed": 16,
+        "total": 16,
+        "undefined_relative": 0,
+        "maximum_absolute": 0.000019616982007909962,
+        "maximum_relative": 0.004921721398760731,
+        "maximum_relative_at": {
+          "degree": 155,
+          "leg": "return",
+          "F15": 0.003966179941168083,
+          "F5": 0.003985796923175993
+        }
+      },
+      "maximum_surface_abs": {
+        "passed": 16,
+        "total": 16,
+        "undefined_relative": 0,
+        "maximum_absolute": 0.00003357329525447046,
+        "maximum_relative": 0.007804944334128872,
+        "maximum_relative_at": {
+          "degree": 155,
+          "leg": "out",
+          "F15": 0.004335115217554119,
+          "F5": 0.004301541922299649
+        }
+      }
+    },
+    "nearly_zero_amplitude": {
+      "C_mm": {
+        "passed": 2,
+        "total": 38,
+        "undefined_relative": 0,
+        "maximum_absolute": 1.0658141036401503e-14,
+        "maximum_relative": 2.5,
+        "maximum_relative_at": {
+          "degree": 100,
+          "leg": "return",
+          "F15": -5.329070518200751e-15,
+          "F5": 3.552713678800501e-15
+        }
+      },
+      "total_J": {
+        "passed": 38,
+        "total": 38,
+        "undefined_relative": 0,
+        "maximum_absolute": 1.6284586984438576e-7,
+        "maximum_relative": 0.000003710929790612608,
+        "maximum_relative_at": {
+          "degree": 45,
+          "leg": "out",
+          "F15": 0.04388293051674589,
+          "F5": 0.043882767670876045
+        }
+      },
+      "membrane_J": {
+        "passed": 38,
+        "total": 38,
+        "undefined_relative": 0,
+        "maximum_absolute": 5.1360031284343466e-8,
+        "maximum_relative": 0.00003585855862627766,
+        "maximum_relative_at": {
+          "degree": 45,
+          "leg": "out",
+          "F15": 0.0014322435578884255,
+          "F5": 0.0014322949179197098
+        }
+      },
+      "bending_J": {
+        "passed": 38,
+        "total": 38,
+        "undefined_relative": 0,
+        "maximum_absolute": 2.1420590113480076e-7,
+        "maximum_relative": 0.000005046019213528854,
+        "maximum_relative_at": {
+          "degree": 45,
+          "leg": "out",
+          "F15": 0.04245068695885747,
+          "F5": 0.04245047275295633
+        }
+      },
+      "torque_Nm": {
+        "passed": 2,
+        "total": 38,
+        "undefined_relative": 0,
+        "maximum_absolute": 3.999729260648046e-17,
+        "maximum_relative": 10.925137413863487,
+        "maximum_relative_at": {
+          "degree": 90,
+          "leg": "return",
+          "F15": -7.142815494867307e-20,
+          "F5": -5.989713365116846e-21
+        }
+      },
+      "membrane_peak_abs": {
+        "passed": 38,
+        "total": 38,
+        "undefined_relative": 0,
+        "maximum_absolute": 0.000004821970467004406,
+        "maximum_relative": 0.0049156189627028845,
+        "maximum_relative_at": {
+          "degree": 135,
+          "leg": "return",
+          "F15": 0.0009857707591324739,
+          "F5": 0.0009809487886654695
+        }
+      },
+      "exterior_peak_abs": {
+        "passed": 38,
+        "total": 38,
+        "undefined_relative": 0,
+        "maximum_absolute": 0.000014997045955778346,
+        "maximum_relative": 0.002862920008459733,
+        "maximum_relative_at": {
+          "degree": 45,
+          "leg": "out",
+          "F15": 0.005223377030673363,
+          "F5": 0.005238374076629141
+        }
+      },
+      "interior_peak_abs": {
+        "passed": 38,
+        "total": 38,
+        "undefined_relative": 0,
+        "maximum_absolute": 5.720229687925654e-8,
+        "maximum_relative": 0.00001261320262948267,
+        "maximum_relative_at": {
+          "degree": 45,
+          "leg": "out",
+          "F15": 0.00453517001698752,
+          "F5": 0.0045351128146906405
+        }
+      },
+      "maximum_surface_abs": {
+        "passed": 38,
+        "total": 38,
+        "undefined_relative": 0,
+        "maximum_absolute": 0.000014997045955778346,
+        "maximum_relative": 0.002862920008459733,
+        "maximum_relative_at": {
+          "degree": 45,
+          "leg": "out",
+          "F15": 0.005223377030673363,
+          "F5": 0.005238374076629141
+        }
+      }
+    }
+  },
+  "canonical_source": {
+    "path": "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/phase_history.csv",
+    "sha256": "216083cb426cb57d618d28402ebda5636456c2db444de60eeb17a48994db92ff",
+    "history": 47458606490,
+    "manifest_git_sha1": "5ddf0a8d234f1ddda7b575d632e303439b90f360"
+  },
+  "legacy_source": {
+    "path": "results/runs/47168598134/extension-1-H060-actual-L2-return-135-to-zero-and-three-meetings/output/actual_phase_cycle_5deg.csv",
+    "sha256": "bcb077626093264e4fdc4dcbce3c75cb5e66ba268c360b6aa9c3369b794b7b00",
+    "history": "47168598134",
+    "manifest_sha256": "cb3f5f7450536198452163deb395b6046249d06497ee940c79f9e71f6172c8b2"
+  },
+  "scope": "Same body, thickness, material control, 5-degree step and leg; compares the two relaxed states in their respective dictionaries. The duplicated original 180-degree turning state is counted once."
+}

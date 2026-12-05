@@ -1,0 +1,414 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 167,
+  "request_sha256": "247fc91d31aac7e8755dcce89871d9c1692550640d1fd35a32292046b65ba1d5",
+  "jobs": [
+    {
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H020_fixed90_actual1245_current_tangent_4f20805d.json",
+        "--registration-sha256",
+        "0fccec19d038c4ffb6ab967c01a83619e2a1dbc45b84c688d8e5d7e54759b75c",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "14000",
+        "--resume",
+        "{task}/parameters/contact_H020_fixed90_true_source_Krylov_resume_4f20805d.json",
+        "--resume-sha256",
+        "83e3992202b382db7f5bf2d87964e00a32be724b5ad52d26f787071a1bc87599"
+      ],
+      "name": "contact-H020-fixed-free90-actual1245-true-G5-Krylov-after-current-budget",
+      "script": "contact_H020_fixed90_true_source_Krylov_resume_4f20805d.py"
+    },
+    {
+      "name": "H150-h010-five-actual-half-fields-mapped-source-trial-energy-resume",
+      "script": "amplitude_half_fields_mapped_source_trial_resume_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H150_h010_five_half_fields_mapped_source_trial_energy_4f20805d.json",
+        "--plan-sha",
+        "e710cda3b2f7d1ef2071d48707ea294e0a940a092f81991db886692fe47ae4c9",
+        "--minutes",
+        "267",
+        "--resume",
+        "47428008708/1/H150-h010-five-actual-half-fields-physical-source-metric-replay/15907768770/1ed8470a51d3687b7612e5b84d731f6c4f0fdaf3ec812bd5d84f2f4885dbe9c2"
+      ]
+    },
+    {
+      "name": "H150-h020-five-actual-half-fields-mapped-source-trial-energy-resume",
+      "script": "amplitude_half_fields_mapped_source_trial_resume_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H150_h020_five_half_fields_mapped_source_trial_energy_4f20805d.json",
+        "--plan-sha",
+        "f62450dd36a4f9a9668598efc889450b6aad98d759d864744e20144f50155479",
+        "--minutes",
+        "267",
+        "--resume",
+        "47428008708/1/H150-h020-five-actual-half-fields-physical-source-metric-replay/15908582460/d80e661e5708649b460a338eb436d37506804524c939973d6f26047c184a1c80"
+      ]
+    },
+    {
+      "name": "H150-h040-five-actual-half-fields-mapped-source-trial-energy-resume",
+      "script": "amplitude_half_fields_mapped_source_trial_resume_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H150_h040_five_half_fields_mapped_source_trial_energy_4f20805d.json",
+        "--plan-sha",
+        "4a9515d8b72e558d8f2188e52b41f77cc54f234fde716ca2cee7ab4b24034b14",
+        "--minutes",
+        "267",
+        "--resume",
+        "47428008708/1/H150-h040-five-actual-half-fields-physical-source-metric-replay/15907503064/8d011318508e9ba2e53ef1b32dfcff24709282dd4db396b520e8f903cd4d05bd"
+      ]
+    }
+  ],
+  "immutable_sources": [
+    {
+      "commit": "a9ec511c90241292e2ff084e08adccf4639ae9b4",
+      "parent": "aaa990a4637cbcfbe0b35d52d1a3b3dd806a67f5",
+      "files": [
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/H150_h010_five_half_fields_mapped_source_trial_energy_4f20805d.json",
+          "git_blob": "505a82109abadcfbbc5c26426388bcf06133f711",
+          "status": "added"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/H150_h010_five_half_fields_mapped_source_trial_energy_4f20805d_job.json",
+          "git_blob": "1c151188e598142d58e6ce69e453a1c012e79f3a",
+          "status": "added"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/H150_h020_five_half_fields_mapped_source_trial_energy_4f20805d.json",
+          "git_blob": "505f95bc635a5863e65d549839ce2ba68f520b4e",
+          "status": "added"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/H150_h020_five_half_fields_mapped_source_trial_energy_4f20805d_job.json",
+          "git_blob": "34babdbf455960e5335228177af75734e7e8a081",
+          "status": "added"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/H150_h040_five_half_fields_mapped_source_trial_energy_4f20805d.json",
+          "git_blob": "4274610812a0ce94e31ebd023b791b24b1e2f7df",
+          "status": "added"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/H150_h040_five_half_fields_mapped_source_trial_energy_4f20805d_job.json",
+          "git_blob": "90f4810a0c27c7682b88bc5b9bcbbeb79e0a0b4b",
+          "status": "added"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_half_fields_mapped_source_trial_resume_4f20805d.py",
+          "git_blob": "72b6d07c6ec0b2517376d29db9e7e25a9724c278",
+          "status": "added"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_source_trial_energy_read_4f20805d.py",
+          "git_blob": "f7b1adf9ab2951d4439a28eaee8140e29e02af98",
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "commit": "1057817f82fa70f3adb089b3a1cf912ab27f05f3",
+      "parent": "7ce80bc7570d038e1c8133ee1aced6f762bd1e40",
+      "files": [
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H020_fixed90_true_source_Krylov_resume_4f20805d.json",
+          "git_blob": "339887355854f6adab2e613bdff0de9f4a84bda0",
+          "status": "added"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H020_fixed90_true_source_Krylov_resume_job_4f20805d.json",
+          "git_blob": "b0b9d8d4a6a3b8f78bfe82549881a94c510e9360",
+          "status": "added"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_fixed90_true_source_Krylov_resume_4f20805d.py",
+          "git_blob": "6ddf33b1a1620e8dbe67b58eab46fa31de457aa4",
+          "status": "added"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_true_source_Krylov_direction_4f20805d.py",
+          "git_blob": "0b6091abd99ce630d731787eeabb9695b892fc0f",
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "commit": "245fef4b556d24d36239a459249f44d350ba38d4",
+      "parent": "7ce80bc7570d038e1c8133ee1aced6f762bd1e40",
+      "files": [
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H040_out75_M8_M12_and_out270_source1024_4f20805d.json",
+          "git_blob": "e3ecff7f323d676e9a4f2e6d74ca8a69cc202848",
+          "status": "added"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/contact_H040_out75_M8_M12_and_out270_source1024_4f20805d.json",
+          "git_blob": "2dcdfcdf8a30ce9cba26a4417098b9d3b13d25c3",
+          "status": "added"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H040_out75_M8_M12_and_out270_source1024_4f20805d.mjs",
+          "git_blob": "30e2022f2732f49d7b081206c9ec444a69d311a3",
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "commit": "500a264f2fcb2ef8fcce2d41441088504b7018ca",
+      "parent": "7ce80bc7570d038e1c8133ee1aced6f762bd1e40",
+      "files": [
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_three_fixed_gap_measured_axes_4f20805d.json",
+          "git_blob": "8cce044492cd7f749097684711f1a7ef9d41c610",
+          "status": "added"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/contact_three_fixed_gap_measured_axes_4f20805d.json",
+          "git_blob": "e2c25519cdee693ec41a27df6474ca63196cd12d",
+          "status": "added"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_three_fixed_gap_measured_axes_4f20805d.mjs",
+          "git_blob": "69f6ff2ccd0f1f176f3c0af1142857f868c5b05c",
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "commit": "22ddd97754b2ef58f354d955a64f101684da3e4c",
+      "parent": "aaa990a4637cbcfbe0b35d52d1a3b3dd806a67f5",
+      "files": [
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/a60_actual_3745_section_and_single_chord_comparison_4f20805d.json",
+          "git_blob": "b8eb126899e9f6c3129d42e4509fc3394c58f019",
+          "status": "added"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/a60_actual_3745_section_and_single_chord_comparison_4f20805d.json",
+          "git_blob": "1c184b1ab5aa0e2cdd7ff7cb16b852443c28de99",
+          "status": "added"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/receive_a60_actual_3745_section_and_single_chord_comparison_4f20805d.mjs",
+          "git_blob": "3c0921733facf09f34a2402c62952e5d5ec58fee",
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "commit": "047833b782def8bbff730940fe7bac8945bd054e",
+      "parent": "b599da4d8adcd35d403b4893322564aac61c8da2",
+      "files": [
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPORT.md",
+          "git_blob": "5a5308c5d4112ca8ee6a5ab7c475c32352e4e87f",
+          "status": "modified"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/global_4f20805d/GAPS.md",
+          "git_blob": "6621552c1c9c385bf23d82a04ef96ebc15d5cd17",
+          "status": "modified"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/section11_measured_comparisons_4f20805d.md",
+          "git_blob": "09a830d490e98915027c81489826993e43823bed",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "commit": "b7ae546a83394ed3987e0aa8c9e92601ddbbccd6",
+      "parent": "ad4ef3bf1aa40803829655fe32e176210a90a752",
+      "files": [
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/H060_full_cycle_F15_and_canonical_F5_same_control_4f20805d.json",
+          "git_blob": "62f382d535dc108079828cb76f451ef7db5d92b4",
+          "status": "modified"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/H060_full_cycle_F15_and_canonical_F5_same_control_4f20805d.json",
+          "git_blob": "fddb0d2eb3a727bf5306a3c0fadc41ecae76f576",
+          "status": "modified"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/receive_H060_full_cycle_F15_and_canonical_F5_same_control_4f20805d.mjs",
+          "git_blob": "bd56b6cfc871afcf04e367ee9a5cfd478132a1c2",
+          "status": "modified"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/H060_full_cycle_F15_and_canonical_F5_same_control_4f20805d.csv",
+          "git_blob": "80fbc586fc463e7b1d57c3ce68db5f1ec698558f",
+          "status": "added",
+          "inherited_from": "ad4ef3bf1aa40803829655fe32e176210a90a752"
+        }
+      ]
+    }
+  ],
+  "physical_scope": {
+    "H020_Krylov": {
+      "h_mm": 0.2,
+      "theta_deg": 90,
+      "fingers": "fixed",
+      "lower_end": "free",
+      "parent_run": 47428554747,
+      "artifact": 15908767915,
+      "artifact_sha256": "517e2ed2a6aeb44c3629551dcfceb6605915af7dede47c24647b48253d09b36e",
+      "x_sha256": "a54754879036272613e0513db9e522c3742238e27aa85a3e5ebb6b3dd3ba5c58",
+      "gradient_sha256": "1a13622d2d674facded782195274c329ed546e7841db6798d6d86d5fe4b67eed",
+      "starting_projected_inf": 1.8335952897450758,
+      "starting_potential_J": 0.006199173734034542,
+      "coordinates": [
+        1251,
+        1245
+      ],
+      "true_source_rule": "G5x512",
+      "source_tiles": 2218,
+      "products_per_step": 3,
+      "steps_before_original_fallback": 10,
+      "claimed_speedup": null
+    },
+    "half_amplitudes": {
+      "h_mm": [
+        0.1,
+        0.2,
+        0.4
+      ],
+      "angles_deg": [
+        0,
+        30,
+        45,
+        60,
+        90
+      ],
+      "parent_run": 47428008708,
+      "actual_iterations": [
+        [
+          9,
+          11,
+          11,
+          11,
+          11
+        ],
+        [
+          9,
+          10,
+          10,
+          10,
+          10
+        ],
+        [
+          13,
+          15,
+          14,
+          14,
+          14
+        ]
+      ],
+      "old_BFGS_saved": false,
+      "old_final_G5_saved": false,
+      "scalar_code_sha256": "8c94aa0a2898b968d71dc9d976dc19b49fbd2de97b4f69c9c138b3e7b6f99cb3",
+      "wrapper_sha256": "c59018a2e2498bf2336d402d8476f2d1509f2a7251b272298245fafaf8c8eab0",
+      "scope": "Original scalar energy and original full accepted-trial gradients. Only clearly rejected trials may omit unused gradients. No physical source or tolerance changes."
+    }
+  },
+  "measured_results": [
+    {
+      "path": "results/runs/47466863228/extension-1-H060-actual-canonical-step5-closed-cycle-natural-A-material-distance/output/closed_cycle_geometric_distance_to_A.json",
+      "run_id": 47466863228,
+      "sha256": "2e64d6ed8eba425fa62523306204fdcbad7083fb44241338eeab58199ea92d77",
+      "bytes": 1926,
+      "material_points": 59392,
+      "unaligned_rms_mm": 4.615613714211142e-9,
+      "aligned_rms_mm": 4.615577695817201e-9,
+      "max_aligned_difference_mm": 1.0682504317955497e-8
+    },
+    {
+      "path": "results/source_receipts/H060_full_cycle_F15_and_canonical_F5_same_control_4f20805d.json",
+      "commit": "b7ae546a83394ed3987e0aa8c9e92601ddbbccd6",
+      "csv_git_blob": "80fbc586fc463e7b1d57c3ce68db5f1ec698558f",
+      "spatial_peak_count": 9,
+      "all_peak_comparisons_pass_2pct": true,
+      "peak_torque_Nm": 0.08712654,
+      "peak_surface_strain": 0.00523837,
+      "peak_shell_J": 0.043882767670876045,
+      "scope": "Two finite-space complete-cycle maxima and the complete finer outgoing leg. The finer return and near-natural pointwise responses remain separate."
+    },
+    {
+      "path": "results/contact_H040_out75_M8_M12_and_out270_source1024_4f20805d.json",
+      "bytes": 57621,
+      "sha256": "682c8e2f783c1b2a2e97fc46428edadf8635c7bf4725c0ac4959a71750291a20"
+    },
+    {
+      "path": "results/contact_three_fixed_gap_measured_axes_4f20805d.json",
+      "bytes": 90998,
+      "sha256": "a17904a4e12410e96cfd8d35536cf9f4f47eea6607538ea54f2b883bab785e20",
+      "scope": "Three independent held fields with separate quadrature, displacement-space and penalty axes."
+    },
+    {
+      "path": "results/source_receipts/a60_actual_3745_section_and_single_chord_comparison_4f20805d.json",
+      "bytes": 8418,
+      "sha256": "ce5bc368abe118894ece49b291992dc553893f95a9933d42bb146b0738ad2f13",
+      "resolved_fixed_dimension": 3736,
+      "additional_chord_independence_resolved": false,
+      "critical_thickness_measured": false
+    }
+  ],
+  "report": {
+    "path": "REPORT.md",
+    "git_blob": "5a5308c5d4112ca8ee6a5ab7c475c32352e4e87f",
+    "bytes": 99281,
+    "sha256": "f46fc753c8e69e6cfc6e6f29e42fd62894cd49d14afd46ba3380b523837cc046",
+    "prefix": "cfba34d94727d95739fbe7c5b591286184aaba29dfceca20d2177a0091fa98cb",
+    "suffix": "a8f66886938e83055be078e4bb19e39fe9418c96c66b4ca6b9fc3032db55c787",
+    "source_chain": [
+      "8344944f5bcc7f0c6c96e15989962c6cf5813288",
+      "b599da4d8adcd35d403b4893322564aac61c8da2",
+      "047833b782def8bbff730940fe7bac8945bd054e"
+    ]
+  },
+  "original_gates": {
+    "stationarity": 0.00002,
+    "adjacent_relative_difference": 0.02,
+    "added_physical_acceptance_gates": false
+  },
+  "rules": {
+    "public_root_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_root_blob": "97184886944bc839ebc52d95162523125f9608c8",
+    "last_actual_pulls_utc": [
+      "2026-12-05T01:49:01.029237+00:00",
+      "2026-12-05T01:49:06.414588+00:00"
+    ]
+  },
+  "publication_mode": "Small UTF-8 files and existing immutable Git blobs during unavailable local execution; no binary or large file bodies are transferred through the API."
+}

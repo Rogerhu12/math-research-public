@@ -1,51 +1,13 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 166: evaluate the actual closed H060 free-shell cycle against natural A; follow the compliant-finger/synchronous-end H060 shell from natural A toward its full first return; refine the measured H040 synchronous return-105 fingertip quadrature; and trace the two alpha-90 amplitude roots at h=0.00218 mm from the same actual negative-reaction field. Publish the complete 73-point H060 free-shell cycle and the measured three-section thin-wall data.",
+  "purpose": "Extension 167: continue the measured H020 fixed/free outgoing-90 field with true G5 Hessian-vector searches and the existing full-tangent fallback; resume fifteen actual H150 half-amplitude fields with scalar energy screening of clearly rejected trials. Publish complete-cycle peak and spatial comparisons, the H060 return to natural A, measured held-field refinements and the actual alpha-60 common-material section.",
   "jobs": [
     {
-      "name": "H060-actual-canonical-step5-closed-cycle-natural-A-material-distance",
-      "script": "H060_actual_return_zero_material_distance_to_A_4f20805d.py",
-      "args": [
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/H060_actual_return_zero_material_distance_to_A_4f20805d.json",
-        "--plan-sha",
-        "c8e21b97c32fe63c2e0cb0ffdb3d22a5986ca23b095a0730a0e24d7c4f7d2c6c"
-      ]
-    },
-    {
-      "name": "contact-H060-soft-sync-fine-pads-from-natural-A-through-first-return",
-      "script": "contact_H060_soft_sync_natural_A_first_return_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H060_soft_sync_natural_A_first_return_4f20805d.json",
+        "{task}/parameters/contact_H020_fixed90_actual1245_current_tangent_4f20805d.json",
         "--registration-sha256",
-        "5eb1d735eba0c7154b101fe17baa2d07f65046a0bdb992870668bf48f869eebd",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "contact-H040-fixed-sync-return105-actual632-finer-fingertips",
-      "script": "contact_H040_fixed_sync_return105_actual632_finer_pads_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_fixed_sync_return105_actual632_finer_pads_4f20805d.json",
-        "--plan-sha256",
-        "b5472b4cb086563e9a9c4ae0547cf6990281985df1a57e3eb411eb33e7b3bd04",
+        "0fccec19d038c4ffb6ab967c01a83619e2a1dbc45b84c688d8e5d7e54759b75c",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -54,15 +16,21 @@
         "{out}",
         "--minutes",
         "270",
+        "--tile-rings",
+        "4",
         "--kernel-cache-mib",
         "14000",
-        "--tile-rings",
-        "4"
-      ]
+        "--resume",
+        "{task}/parameters/contact_H020_fixed90_true_source_Krylov_resume_4f20805d.json",
+        "--resume-sha256",
+        "83e3992202b382db7f5bf2d87964e00a32be724b5ad52d26f787071a1bc87599"
+      ],
+      "name": "contact-H020-fixed-free90-actual1245-true-G5-Krylov-after-current-budget",
+      "script": "contact_H020_fixed90_true_source_Krylov_resume_4f20805d.py"
     },
     {
-      "name": "a90-h00218-connected-saddle-from-actual-middle-negative-reaction",
-      "script": "fold_a90_h00218_connected_fixed_wall_root_4f20805d.py",
+      "name": "H150-h010-five-actual-half-fields-mapped-source-trial-energy-resume",
+      "script": "amplitude_half_fields_mapped_source_trial_resume_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -70,17 +38,19 @@
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a90_h00218_connected_saddle_4f20805d.json",
-        "--request-sha",
-        "8b0bfdd1fb425a475d531c4f816fccecd09228dad5ec1e584a681618afd6463a",
+        "--plan",
+        "parameters/H150_h010_five_half_fields_mapped_source_trial_energy_4f20805d.json",
+        "--plan-sha",
+        "e710cda3b2f7d1ef2071d48707ea294e0a940a092f81991db886692fe47ae4c9",
         "--minutes",
-        "269"
+        "267",
+        "--resume",
+        "47428008708/1/H150-h010-five-actual-half-fields-physical-source-metric-replay/15907768770/1ed8470a51d3687b7612e5b84d731f6c4f0fdaf3ec812bd5d84f2f4885dbe9c2"
       ]
     },
     {
-      "name": "a90-h00218-connected-minimum-from-actual-middle-negative-reaction",
-      "script": "fold_a90_h00218_connected_fixed_wall_root_4f20805d.py",
+      "name": "H150-h020-five-actual-half-fields-mapped-source-trial-energy-resume",
+      "script": "amplitude_half_fields_mapped_source_trial_resume_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -88,12 +58,34 @@
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a90_h00218_connected_minimum_4f20805d.json",
-        "--request-sha",
-        "c5c502838fc828bd06bd575661ce23e70f4e8c84453fb33b7b8055979a6c1639",
+        "--plan",
+        "parameters/H150_h020_five_half_fields_mapped_source_trial_energy_4f20805d.json",
+        "--plan-sha",
+        "f62450dd36a4f9a9668598efc889450b6aad98d759d864744e20144f50155479",
         "--minutes",
-        "269"
+        "267",
+        "--resume",
+        "47428008708/1/H150-h020-five-actual-half-fields-physical-source-metric-replay/15908582460/d80e661e5708649b460a338eb436d37506804524c939973d6f26047c184a1c80"
+      ]
+    },
+    {
+      "name": "H150-h040-five-actual-half-fields-mapped-source-trial-energy-resume",
+      "script": "amplitude_half_fields_mapped_source_trial_resume_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H150_h040_five_half_fields_mapped_source_trial_energy_4f20805d.json",
+        "--plan-sha",
+        "4a9515d8b72e558d8f2188e52b41f77cc54f234fde716ca2cee7ab4b24034b14",
+        "--minutes",
+        "267",
+        "--resume",
+        "47428008708/1/H150-h040-five-actual-half-fields-physical-source-metric-replay/15907503064/8d011318508e9ba2e53ef1b32dfcff24709282dd4db396b520e8f903cd4d05bd"
       ]
     }
   ]

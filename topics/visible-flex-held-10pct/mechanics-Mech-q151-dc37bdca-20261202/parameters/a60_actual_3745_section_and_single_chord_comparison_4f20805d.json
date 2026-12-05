@@ -1,0 +1,37 @@
+{
+  "source": "results/runs/47464102611/extension-1-fold-a60-exact-chord-3745-common-material-fixed-wall-and-amplitude-relax",
+  "producer": "47464102611/1/fold-a60-exact-chord-3745-common-material-fixed-wall-and-amplitude-relax/15909197770/0cab901974514ee4c996c387e46038b5ba727732ad7cc25e87c5eaac822b3f94",
+  "job_id": 145496551678,
+  "manifest": {
+    "bytes": 60244,
+    "sha256": "c1515cc186de424ef1c02b932d80a869a729a23e577b650bfa20b62b231cc7be"
+  },
+  "source_sha": "c5ca487f78a847cfd1ffa19e4bb521f94c71d904",
+  "entry": "fold_a60_actual_3745_fixed_section_relaxation_4f20805d.py",
+  "script_sha256": "edf4f06cf4558bf40e5153fde41eac910a90e5c925ae86a84bfbad6a4b0131a8",
+  "plan": "parameters/fold_a60_actual_3745_fixed_section_relaxation_4f20805d.json",
+  "plan_sha256": "7c8c9d4395a4c6493b285f41cf2a6a5fada6e3003e8e5c01e82563e2a2396035",
+  "files": {
+    "fixed_section_result.json": {
+      "bytes": 19074,
+      "sha256": "154c4e6d45eebd5ca072799ae2830aefee99689e3eb5a3921561300763874b48"
+    },
+    "section_identity.json": {
+      "bytes": 4615,
+      "sha256": "1cd2bdeff7df9295442a4a708ca06be122d6fdcaef93ba6e11306b2e54d2fc43"
+    },
+    "G3/progress.json": {
+      "bytes": 9642,
+      "sha256": "09f1fd880c3b331c1370a572e1ec4e275335f4c162250bab87938f94b70f074f"
+    },
+    "G5/progress.json": {
+      "bytes": 1011,
+      "sha256": "a4c80b3ff8a1d412de49b89e18354319dee8da81a1987ae8c1801c9a24db7923"
+    },
+    "registered_chord_field.json": {
+      "bytes": 3694,
+      "sha256": "ab7340fcbe6db082534c6a4b2fd3aa5882e21459bbeec71902bbc12ca8287098"
+    }
+  },
+  "output": "results/source_receipts/a60_actual_3745_section_and_single_chord_comparison_4f20805d.json"
+}
