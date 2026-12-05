@@ -33,5 +33,43 @@
     "blob": "ffde1af12c4dee2d967af1d869bc252c42b99ab8",
     "source_commit": "b69ed6ea6fb6a7401cf28e699e2b1a35386bbe0d"
   },
-  "rerun_requested_utc": "2026-12-05 11:04:01 UTC"
+  "rerun_requested_utc": "2026-12-05 11:04:01 UTC",
+  "rerun_request": {
+    "operation": "POST /repos/Rogerhu12/math-research-public/actions/jobs/145642978892/rerun",
+    "started_utc": "2026-12-05 11:04:01 UTC",
+    "tool_response": "Action completed."
+  },
+  "attempt_rows": [
+    {
+      "name": "rules-refresh",
+      "job_id": 145650865295,
+      "run_attempt": 20,
+      "started_utc": "2026-12-05T11:04:09Z",
+      "completed_utc": "2026-12-05T11:04:54Z",
+      "conclusion": "success",
+      "original_attempt_job_id": 145398187324,
+      "matches_original_execution_times": false
+    },
+    {
+      "name": "plan",
+      "job_id": 145650866324,
+      "run_attempt": 20,
+      "started_utc": "2026-12-04T22:07:02Z",
+      "completed_utc": "2026-12-04T22:07:09Z",
+      "conclusion": "success",
+      "original_attempt_job_id": 145398096699,
+      "matches_original_execution_times": true
+    },
+    {
+      "name": "contact-H060-soft-free270-original-pad-weights-current-Newton",
+      "job_id": 145650866812,
+      "run_attempt": 20,
+      "started_utc": "2026-12-04T22:07:11Z",
+      "completed_utc": "2026-12-04T22:07:46Z",
+      "conclusion": "failure",
+      "original_attempt_job_id": 145398187245,
+      "matches_original_execution_times": true
+    }
+  ],
+  "scope": "The request selected the previous rules-refresh job. The attempt listing retained the original start and completion times and conclusions for plan and contact; only rules-refresh has a new execution interval."
 }
