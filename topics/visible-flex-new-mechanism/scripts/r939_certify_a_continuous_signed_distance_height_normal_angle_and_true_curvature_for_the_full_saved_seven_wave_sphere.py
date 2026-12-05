@@ -55,12 +55,15 @@ class Bounds:
         vh=np.einsum('j,ji,jk->ik',np.linalg.norm(vf,axis=1),ff,ff)
         H=choose(np.linalg.eigvalsh(vh)[-1]);dd=choose(np.linalg.svd(vfD,compute_uv=False)[:,0].max())
         daU=choose(np.linalg.svd(da,compute_uv=False)[0])
-        er=np.sum(np.linalg.norm(df,axis=1));amp=choose(er+oldbase*daU/SCALE)
         v=lambda a:arb(int(a))/SCALE
-        I=np.diag([arb(1)]*3);Hs=np.array([[sum(sum(q*q for q in row).sqrt()*xi[i]*xi[j] for row,xi in zip(V,freq))
+        def norm_upper(row):
+            return sum(abs(q).upper()**2 for q in row).sqrt().upper()
+        height_upper=sum(norm_upper(row) for row in dV)+v(daU)*oldbase
+        amp=choose(float(height_upper.upper()))
+        I=np.diag([arb(1)]*3);Hs=np.array([[sum(norm_upper(row)*xi[i]*xi[j] for row,xi in zip(V,freq))
                                            for j in range(3)] for i in range(3)],object)
         assert pos(I*v(H)-Hs) and pos(I*v(daU)**2-DA.T@DA)
-        assert sum(sum(x*x for x in row).sqrt() for row in dV)+v(daU)*oldbase<v(amp)
+        assert height_upper<v(amp), (str(height_upper),amp,oldbase,daU)
         # All signs act on the same spatial derivative and all parameter values use the same true time Bernstein form.
         for sign in SIG.tolist():
             D=A.copy();DD=DA.copy()
