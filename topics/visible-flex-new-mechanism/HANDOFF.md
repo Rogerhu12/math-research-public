@@ -8,7 +8,7 @@
 私库最近实际终端 pull 为 **2026-12-05 21:18:30 UTC / c8fe3a66ec1662c1c4f8a01fa8c1fd4fa37337b4**；QUEUE本会话/2026-12-02进行中。
 根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私 **f91824ac60d4bc6180e9920d249caacfde83f714**／QUEUE **6dc78266908fc5c2509dd3e8dc5dc921b9735278**。每pull含NFF核README；变只读差异；禁force。21:28恢复再核根/题未变。
 实际同步47566553512/J145819509814，trigger47b0f87b，worker8ae463c0、supervisor2470ecfe；20:38起每20min，有限320min，job360min；21:18已实读。worker只改本节两同步句；引用FETCH_HEAD持久远端SHA，local_after_rebase单列；NFF真pull/rebase后重推，README/QUEUE归属变则停该worker交审。旧47565412272已取消并存工件。
-第四App403约21:02:34–21:28:45；根21:11探针仍403，三代理停并行探针、继续推导。21:01工具内存重置，仓库/Actions留存完整；不因此重跑旧科学。环境仍无电脑/attach，根§8小UTF8 API＋已授权Actions，数组仅工件。H<10KB/open<30KB/其他MD<100KB，ownlog≤5行/轮，不动根LOG。
+第四App403约21:02:34–21:28:11；根21:11探针仍403，三代理停并行探针、继续推导。21:01工具内存重置，仓库/Actions留存完整；不因此重跑旧科学。环境仍无电脑/attach，根§8小UTF8 API＋已授权Actions，数组仅工件。H<10KB/open<30KB/其他MD<100KB，ownlog≤5行/轮，不动根LOG。
 [本次之前H](notes/2026-12-05-handoff-before-the-changed-reference-material-models-and-the-complete-new-fejer-shoulder.md)保完整旧三路及同步；更早20:40/20:00链在内。results历史archive-20261205-2005/INDEX.md，47454366/5166a94e。持续代理 exact_jet_extension/cap_metric_completion/constructive_global_route（后者GAPS），不新起重复任务。
 
 ## 不变的完成标准
@@ -17,7 +17,7 @@
 
 ## A. root：新实际初g上的完整材料求解
 
-**47571408270正在运行**，trigger4a6b5adcced4cb21c6a35deb1967c8cb1280c341。脚本 e125a1e70f0ec5d03e91a71259b51f291c4631b8，config ebe6b4423091659d97a02256569adfe73346497b，workflow bc2e0fe9de46cfcf8baa887a10ef2f57737dc4e5。名含new-reference-complete-material-models，配置20261205-three-new-complete-material-models-on-the-forty-eight-step-physical-movie-and-the-new-true-initial-metric.json。
+**47571408270已返，16.8376s：i4/i8 Solved且完整2e−8门过，i7 AlmostSolved/1.679e−7不接受；art15954512168/53934678B/SHA5d482d47a1a5ba8803fd2ff05809b7f7af02d69d0aaaa3ca35eae69234176cc3**，trigger4a6b5adcced4cb21c6a35deb1967c8cb1280c341。脚本 e125a1e70f0ec5d03e91a71259b51f291c4631b8，config ebe6b4423091659d97a02256569adfe73346497b，workflow bc2e0fe9de46cfcf8baa887a10ef2f57737dc4e5。名含new-reference-complete-material-models，配置20261205-three-new-complete-material-models-on-the-forty-eight-step-physical-movie-and-the-new-true-initial-metric.json。
 仅取旧基family、48步实体6个W、真正新初2个G；i4/7/8两布局拼成3个完整2×2谱SOC。Layer28knots/16角/entry.32，769变量；Clarabel .11.1、90s每模、全KKT2e−8且Solved才可真试，不放松AlmostSolved。存全部A/E、基W/G、primal/dual/slack与荷载。0新几何/逆/旧模型重复。本阶段只提议。
 输入工件：15952592169/70557415/SHA93485c55fb7c50d03d9321d5fe0270b5c8b24ff02ab909870a82deddb170397f（family49936B/SHA3fae378ef30c572c0da87da909d568161211a73711b084b6b3d12ffe15ac1824）；15952538713/76632138/SHA7288c1c9b76ba98b80ce7ed982573fa829123e6b92f9e35d42cc7288b7dfee65（6个closed-shape-world-{4,7,8}-{0,1}）；15952702188/19701543/SHAe13a97c185dba8aab5bf0ddebbfc1e6ea1b3db148fbfa8457964f8a859739e3c（new-initial-certified-size-reference-{0,1}）。
 **紧接真非线性拉回**：只在已过完整门的方向新坐标测原48步物体，外恒等区复用W；所有源六迹马上缓存。原点新G作为目标；box内缩保证全局标签微分同胚；两布局整体峰真下降才接受。纯材不改物像/reach/δE，不能伪加物曲率变化门。不同后续物层不可偷迁该真读。
