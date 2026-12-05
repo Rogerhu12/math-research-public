@@ -1,0 +1,8 @@
+{
+  "source_commit": "56ea9425a6c837bdc9d4a6feb2975d2be895fe44",
+  "retained_current_manifest": "results/runs/47577725236/extension-1-contact-H020-soft-free-out295-1931-actual2048-finish4096-peaks-spectrum/run.json",
+  "selected_count": 2,
+  "removed_original_bytes": 3194,
+  "tracked_directory_before_bytes": 198724500,
+  "registry_sha256": "b9ad43f9ad785873cf7580517c880d3f7c159e9b50ea3e67e7dd56b32116e1f8"
+}
