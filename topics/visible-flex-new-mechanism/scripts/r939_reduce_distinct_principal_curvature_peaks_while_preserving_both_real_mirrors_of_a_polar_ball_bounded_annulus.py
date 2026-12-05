@@ -31,7 +31,9 @@ def one(z,u,site):
 def summed(z,u,sites,co):
     a=np.zeros((6,len(z)))
     for b,c in zip(sites,co):
-        if c:a+=c*one(z,u,b)
+        if c:
+            keep=(abs(z-b[0])<b[2]) & (abs(fold(u)-b[1])<b[3])
+            if keep.any():a[:,keep]+=c*one(z[keep],u[keep],b)
     return a
 
 def spatial_rows(w,z,u,me):
