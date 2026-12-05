@@ -464,3 +464,7 @@ R56原像的代数身份与局部shell product已不是缺口；实际正则旧�
 ### R53 inert appendix
 
 p惰时F=Qp²(ζp)^{c}全分歧degree p−1，ϖ=i(ζ−ζ⁻¹)为uniformizer；η在K_p完全平凡。本地绝对不可约使actual Tate lattice与E⊗O_F同型，足以搬通常Kummer有限条件。不可把局部格唯一性当成原cycle factoring或first digit供给。
+
+### R57 simultaneous transfer
+
+全族fixed-modulus sieve、six-point denominator height、四均值同short-line误差、Galois orbit、J旧split与q full Cartan order逐项付清。第一目标不再依赖ordinary强制thin中段，未指定p split类型。generic residual比较保usual类，positive socle1+w、negative0；这不是w=0。不同q的κ首位可能经同一Γ控制，不许把多q当概率独立。

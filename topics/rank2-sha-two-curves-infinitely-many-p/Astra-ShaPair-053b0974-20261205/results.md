@@ -290,3 +290,5 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 - [R57](results/R57-one-explicit-common-negative-rank-one-donor-field.md)（已证明，中间结果）：共同 $J=\mathbf Q(\sqrt{-311})$ 分裂全部旧坏素；完整有限整数证书给 $L'(E_{42607},1)/2>4.01969$、$L'(E_{68109},1)/2>5.60398$，故两负扭均秩一且通常Sha有限。已独立执行所有系数与尾界；固定供体不代替原正点首λ非零。
 
 - R53 [惰研究素数补篇](results/R53-supplement-the-inert-study-prime-cartan-coefficient-lattice.md)：完整系数环由真Galois trace给出，ϖ=i(ζ−ζ⁻¹)；局部表示与原Tate模块标量扩张一致，残余局部绝对不可约给actual lattice唯一性。p处通常有限条件、q处有限/横截两线与full matrix Galois algebra均整比较。未供原点首ϖ非零。
+
+- R57 [共同大素因子包](results/R57-supplement-the-simultaneous-original-large-factor-cartan-packet.md)：每大X有≫X/logX个q≡−1(mod1244)，p>X^.667，六固定点同q活跃；两原全部order-p Gaussian角均L′≠0且共同−311 companion L≠0。实际full Cartan trace非扭，普通/惰研究p均可；正socle仍1+dim原Sha[p]，未收E39专属第二GZ/index。

@@ -36,11 +36,12 @@
 - R53实际逐位比较：受控ordinary p全部order-p负Gaussian donor的Sel_λ∞=0，BT2026 Th3.1给真L(1)非零；正socle仍1+dim原Sha[p]。R54双标负侧Sel=F/O，BT2020 Th4.4普通GL2型rank1逆给混合L′非零；不自动扩至惰p或识别原κ。
 - R55原全角同零⇔各真coset同一指数小正值；短线、全Gaussian平移与平均误差已付。原thin中段未闭，但largefactor R185/SA R2228无需这个中段。
 - R56同旧点的真代数列、完整双积像、crossed旧极清除均已证。规范单B逆additive首极B^sT*、native首branch1/√2；旧点值收敛不代替邻域延拓或全位盈余。
+- R57共同largefactor包已付：每X≫X/logX个q、p>X^.667，同六固定点、两原全角L′/负L非零及actual full Cartan非扭。普通/惰p均可；正残socle仍1+dim原Sha[p]，不收R186第二GZ/index。
 - R57显式共同 $J=\mathbf Q(\sqrt{-311})$ 全部旧坏素分裂。完整整数证书给两负扭E42607/E68109的L′/2严格>4.01969/>5.60398；rank1及通常Sha有限。已复算，代码与精确输出同行提交。
 
 ## 当前路线与未付处
 
-优先将private834 R185/SA R2228的largefactor包转到两原曲线与共同J−311。其p>q^(2/3+ε)可同时保固定六点和原全Cartan非扭，允许惰study p；不要求先付forced-split thin中段。E39/J−23专属强index、第二GZ与quartic旧向量不可未经比较搬来。完成非扭供给后，真正剩余为指定原正点首λ、或原horizontal Γ的跨p非零。
+R57已将private834 R185/SA R2228的largefactor包转到两原曲线与共同J−311。p>q^(2/3+ε)同时保固定六点和原全Cartan非扭，允许惰study p；不要求先付forced-split thin中段。E39/J−23专属强index、第二GZ与quartic旧向量不可未经比较搬来。完成非扭供给后，真正剩余为指定原正点首λ、或原horizontal Γ的跨p非零。
 
 另一并行路线排除所有充分大ordinary p两原M′精确为0。original正在核多Ω固定formal group F₃与同一native全ordinary Euler恢复；任何未闭证明不计结果。共同全窗minor仍须合付最高残列、惰性、非principal、arch及Plücker约消。未用有限精度或exact-zero前件冒充非消失。
 
@@ -48,7 +49,7 @@
 
 09:34–09:38 UTC终端恢复，旧cwd已消失；在同路径重新depth1/tree:0部分克隆两库并真实pull main成功。公根/题面/私根blob均未变。此前终端502期间API CAS不记作pull。09:54 UTC环境再次reconnecting，终端收尾报告network approval取消；远端核R46精确子式已推、全窗补篇未推，按根8/17改fresh-head CAS保存。恢复后不重推旧R7或11f18dcc补篇。10:39、11:04、11:25及12:09重试仍502；两库API核规则未变，不记作pull。
 
-- public_read_commit: 312f85151aaccbd8a6e6c90124a81872e6331153
+- public_read_commit: 980e9990436519bf5e8f367c36d2f2d652beeb59
 - private_read_commit: 8fdaa1b812d3fa24a333d2388336557482c10938
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
