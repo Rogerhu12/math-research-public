@@ -21,6 +21,7 @@ def rigid(w,c,forward):
 
 
 def widths(first,last,L,desired):
+    if not 0<desired<.5:raise ValueError('The two density collars must have disjoint interiors')
     z0,z1=enclosure(first.z),enclosure(last.z)
     span=z1[0]-z0[1]
     v=[enclosure(x.z_s) for x in (first,last)]
@@ -85,6 +86,7 @@ def maskblend(A,B,s,L,t0,t1):
 
 class World:
     def __init__(self,c,L,u,X0,X1,option):
+        if not 0<option['seam']<.25:raise ValueError('The two true hard restores must be disjoint')
         self.c,self.L,self.options=c,L,option
         C0=c.jets(np.full_like(u,c.s0),u);C1=c.jets(np.full_like(u,c.s1),u)
         A,H,J,B=[graph.Edge(u,rigid(w,c,False)) for w in (X0,C0,C1,X1)]
@@ -107,7 +109,11 @@ class World:
             x=maskblend(before,raw,sr,self.L,lo+w,lo+2*w)
             y=maskblend(x,after,sr,self.L,hi-2*w,hi-w)
             out[:,select]=y
-            logs.append(dict(axis=j,minimum_density=float(aux['density_controls'].min()),
+            local=rigid(y,c,False);h=local[...,0]+1j*local[...,1]
+            az_s=(h[1]/h[0]).imag;az_u=(h[2]/h[0]).imag
+            jac=local[1,:,2]*az_u-local[2,:,2]*az_s
+            logs.append(dict(axis=j,final_physical_height_bearing_jacobian=float(jac.min()),
+                final_minimum_horizontal_radius=float(np.min(abs(h[0]))),minimum_density=float(aux['density_controls'].min()),
                 minimum_material_jacobian=float(aux['chart_jacobian'].min()),
                 minimum_bearing_derivative=float(aux['phase'][2].min()),bernstein_width=edge.certificate))
         return out,logs
