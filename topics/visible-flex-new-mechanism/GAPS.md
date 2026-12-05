@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+2026-12-05 20:04 UTC，[两端真法坐标与整个新物形](results/R939-the-signed-normal-coordinates-of-two-moving-helicoidal-caps-lower-the-complete-spindle-curvature-and-opposed-ball-defects-on-five-layouts.md)恢复三幅度域并在 .19、.39 两宽上找到真实法投影，五组全峰 .198819415/1.631021/+.0209876。另线 cap 的真负肩 ring23 首固定g传播（475627，末误 3.645e−6、三刻误 9.061e−5、末κ3.516）是局部接片，待其同g精化及曲率证。
+
 2026-12-05 19:54 UTC，[两整螺距帽全时 .716 双侧法球](results/R939-the-two-complete-moving-helicoidal-caps-clear-all-ordered-normal-balls-at-radius-point-seven-one-six-during-all-four-motions.md)已包括四个运动、两帽间双向全角以及原来缺的最初 .027 时间。五组布局中的实际接带曲率、接带或帽对接带的全局球以及全体共同度量仍缺。
 
 2026-12-05 19:47 UTC，[两张真实螺旋帽的域依点切架与五个完整物形](results/R939-two-spatially-varying-helicoidal-cap-frames-improve-the-five-measured-spindle-metric-and-curvature-peaks.md)把此前保留南侧 1/4 场的五网度量、曲率、法球三峰同步降至 .19916245、1.65310002、+.02327318。同一原始度量和两真帽未变，接带完整真法管与 1ppm 尚缺。
