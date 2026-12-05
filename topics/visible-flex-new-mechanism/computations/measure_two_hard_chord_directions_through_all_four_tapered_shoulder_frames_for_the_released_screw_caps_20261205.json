@@ -9,7 +9,7 @@
   },
   "source": {
     "path": "scripts/r939_propagate_two_known_chord_directions_through_both_sampled_material_layouts_of_the_tapered_shoulder_spindle.py",
-    "blob": "79d5a4eed447ca18334ac16ce08cd029b3a5a3e3"
+    "blob": "5346df0cfb66a7ec58a05735b29221929b26bdfe"
   },
   "dependencies": [
     {
