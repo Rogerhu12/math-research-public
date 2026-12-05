@@ -89,6 +89,7 @@ class Polar:
             quats.append(q)
             self.records.append({'h':float(chosen[0]),'principal_phase':float(chosen[1]),
                                  'max_weighted_cap_residual':float(np.max(abs(residual(chosen))))})
+        self.free=(points[:,idx].copy(),np.array(quats),np.array(par))
         self.quats=CubicSpline(times,np.array(quats),bc_type='natural')
         self.params=CubicSpline(times,np.array(par),axis=0,bc_type='natural')
         ctrl=bernstein_bounds(self.quats,times)
@@ -117,6 +118,10 @@ class Body:
         if not len(u)%2 and self.k[-1]==len(u)//2:self.w[-1]=1.
         phase=np.exp(-1j*self.k*u[0])/len(u)
         a=np.fft.rfft(J[:,[0,1,3]],axis=3)[:,:,:,:len(self.k)]*phase[None,None,None,:,None]
+        self.integrate(s,times,width,a)
+
+    def integrate(self,s,times,width,a):
+        self.s=s;self.free=a;self.width=width
         X,V,K=a[:,0],a[:,1],a[:,2]
         knots=[0]
         for i in range(1,len(s)-1):
@@ -188,3 +193,26 @@ class Movie:
     def pole_data(self,t):
         ab=[p.pole_data(t) for p in self.polar]
         return tuple(np.stack(q) for q in zip(*ab))
+
+    def save(self,path):
+        data=dict(times=self.ts,s=self.body.s,modes=self.body.k,weights=self.body.w,width=self.body.width,
+                  S=self.S,pole=self.pole,inner=self.inner,outer=self.outer,cartesian_trace=self.body.free)
+        for i,p in enumerate(self.polar):
+            for key,arr in zip(['C','quat','h_phase_yaw'],p.free):data[f'{key}_{i}']=arr
+        np.savez_compressed(path,**data)
+
+    @classmethod
+    def load(cls,path):
+        z=np.load(path)
+        X=cls.__new__(cls)
+        X.ts=z['times'];X.S=float(z['S']);X.pole=float(z['pole'])
+        X.inner=float(z['inner']);X.outer=float(z['outer'])
+        X.body=Body.__new__(Body);X.body.k=z['modes'];X.body.w=z['weights']
+        X.body.integrate(z['s'],X.ts,float(z['width']),z['cartesian_trace'])
+        X.polar=[]
+        for i,side in enumerate([-1,1]):
+            p=Polar.__new__(Polar);p.S=X.S;p.pole=X.pole;p.side=side
+            p.free=tuple(z[f'{field}_{i}'] for field in ['C','quat','h_phase_yaw'])
+            p.C,p.quats,p.params=[CubicSpline(X.ts,v,axis=0,bc_type='natural') for v in p.free]
+            X.polar.append(p)
+        return X
