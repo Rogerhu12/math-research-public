@@ -3,8 +3,8 @@
   "sources": [
     {
       "path": "scripts/r938_compare_every_marked_rotation_and_the_unlabelled_hard_rim_distance_to_the_two_actual_short_crossings.py",
-      "blob": "10481bcc9e3b1f236f1d3e431e324176e974ce3c",
-      "sha256": "b1dff812eca8a442d9b4854ae724e5a5e5db7c8d5459ad7556cc7a78674758ca"
+      "blob": "060315fe0a2ac29c628096f315ac140afac0d983",
+      "sha256": "51bfb76ffd1a87939eeb6ad74b7f411aebec9d2458f6b422bdb7a554e2002d1d"
     },
     {
       "path": "scripts/r938_test_both_true_conormals_at_every_registered_early_wide_rim_mark_with_a_penalized_annular_distance.py",
@@ -3583,7 +3583,7 @@
     }
   },
   "any_radial": {
-    "labels": 512,
+    "labels": 640,
     "pose_indices": [
       0,
       1
