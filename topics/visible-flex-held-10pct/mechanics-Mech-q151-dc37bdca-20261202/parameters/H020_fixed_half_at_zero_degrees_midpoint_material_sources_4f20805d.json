@@ -22,7 +22,7 @@
     "refinement_identity.json": "68f4bd025a3d401d4795435736aa2ab9ba7f5b0453c2438758928c1a8371b163"
   },
   "operators": {
-    "scripts/H020_fixed_half_at_zero_degrees_midpoint_material_sources_4f20805d.py": "fa7abfc64100af4e03832c397181b77089ad64a67aa84e43d7de220731dca93d",
+    "scripts/H020_fixed_half_at_zero_degrees_midpoint_material_sources_4f20805d.py": "64b532c14e041b304b4316bdce4f73af1d4aeaa30b51a9eef2108382a851f090",
     "scripts/amplitude_H060_first5_material_angle_refinement_4f20805d.py": "4869484e37eb62ba6cc663b4ea7961890e8700f1f244298f4c887574dde90990",
     "scripts/amplitude_canonical_first5_intermediate_material_angles_4f20805d.py": "469ee1e6219ed1601d5799e8070ca58a7fad7f08e738473b2f9caa78efa9fa22",
     "scripts/receive_original_low30_and_fixed_half_source_results_4f20805d.py": "733800d22093056846fe7641b87615178f18fe9c45870f9b97bc48dc88bf46c1",

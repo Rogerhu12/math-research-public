@@ -246,6 +246,13 @@ def report(a,p,model,x,entry,accepted,rule_values,proof,frame_record,ids,corr):
     scale={}
     for tag,(s,gradient) in rule_values.items():
         scale[tag]=float(np.abs(chosen)@(s['absolute_work']+np.abs(corr).T@np.abs(gradient[ids])))
+    # A unit physical motion bounds the full dual 2-norm. In an arbitrary
+    # H0-orthonormal basis with at most 3037 allowed coordinates, its work
+    # divided by sqrt(3037) also bounds the full component infinity norm.
+    upper_dimension=3001+36
+    unit_norm=float(np.sqrt(max(0.,chosen@((A+A.T)*.5)@chosen)))
+    lower={k:(abs(v)/(unit_norm*np.sqrt(upper_dimension)) if unit_norm>0 else 0.)
+           for k,v in tested.items()}
     return dict(h_mm=.2,degree=0,fixed_C_mm=entry['controls']['target_mm'],x_sha256=radial.digest(x),
         old_joint_matrix_sha256=accepted['joint_matrix_sha256'],fixed_original_dimension=3001,
         measured_native_chart=frame_record,source_results=out,natural_subset_eigenvalues=vals.tolist(),
@@ -255,7 +262,9 @@ def report(a,p,model,x,entry,accepted,rule_values,proof,frame_record,ids,corr):
         absolute_contribution_scale=scale,
         arithmetic_scale_estimate={k:np.finfo(float).eps*v for k,v in scale.items()},unit_natural_check=float(chosen@A@chosen),
         original_stationarity_gate=radial.GATE,measured_G3_subset_dual_norm=float(amp),
-        both_sources_fall_by_more_than_original_force_scale=bool(max(tested.values()) < -radial.GATE),
+        natural_unit_direction_exceeds_force_scale_on_both_rules=bool(max(tested.values()) < -radial.GATE),
+        complete_allowed_dimension_upper_bound=upper_dimension,full_orthonormal_force_inf_lower_bound=lower,
+        both_inf_lower_bounds_exceed_original_gate=bool(min(lower.values())>radial.GATE and max(tested.values())<0.),
         full_expanded_stationarity_assessed=False,new_equilibria=0,scope='Both source values belong to one feasible fixed C/S motion. '
         'A resolved negative derivative gives a descent witness. The natural norm covers this measured subspace. '
         'A small subset value alone cannot certify stationarity in the full joint space.')
