@@ -11,6 +11,8 @@
 
 前会话 R1811–R1886 保留并细化上述全局量词；没有登记主目标已经完成。接续时先核新的论证真正减少哪项缺口。
 
+[R1942](results/R1942-original-all-rational-adjoint-smooth-exceptional-pairs.md)：全体原有理j、所有异常素数同余类：任意固定A>0、η>0、ε>0，在R(j)≤p^A且原商导子d_p≤p^(8√e−η)时，p≤Y的实际(j,p)对仅O_A,η,ε(Y^ε)。仅对两个三维伴随因子用KM零密度，一次二次因子保留Burgess界；原自卷积正系数和平滑数把检验长度从p²扩至p^(2u)，u<√e。坏伴随恢复至多八个j，再用R1837深度积控制每段素数重数。仍允许稀疏无穷列及超多项式支撑。
+
 [R1941](results/R1941-original-integral-cubes-rare-fields-and-exceptional-pairs.md)：对原整j及全部p>37、p≡1mod12异常素数，固定j的共同真迹控制其乘积。每个D∈[X,2X]段除Oε(X^ε)个二次域外，该域所有实际j同时有异常素数乘积≤Cε(logX)^Bε；违例实际(j,p)对也仅Oε(X^ε)。有限像坏表示只恢复域，另以二同源秩界及固定S的定量整点定理逐域计j。故任意固定A下，p≤Y、D(j)≤p^A的实际异常对为O_A,ε(Y^ε)。允许稀疏无穷列，未给绝对p界。
 
 [R1940](results/R1940-original-dyadic-Frobenius-and-empty-ramified-negative-branch.md)：对全部原有理j及p≡1mod4，二处真Frobenius小迹结合当地三挠分拆号，迫二分歧时p≡5mod8、v₂j=6、j/64≡5mod8及sgn(j−1728)·b≡1mod4。因此所有整j<1728的原商域在二未分歧，R1935原应用全空。原整立方偶参数只余t≡0或20mod32，分别负侧二惰、正侧二分歧；负侧三次角色二导子恰(2)，正侧f=1。无D/R窗口；剩余原点和主异常素数界仍开放。
