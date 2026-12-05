@@ -42,7 +42,7 @@ R14 ad4ae787：同Q精确−2素分母可避任意ηp个Q依赖幂类，但完�
 
 R15 c3de60a0：全Hecke积分恒等式2(1+U_Q)G=ind(B)f_E1；非零G可落U_Q=−1新层，必须证明原标量非零。
 
-专职GAPS至529dba95；已核#84至R14、#85至R10及私MT/CLS新结果，均未补原水平非零。R12大高度、素分母支撑或R14非零项不等于同Q全乘积非零；其射线族与R13筛族交集尚未证明。
+专职GAPS至147079ac；已核#84至R14、#85至R11及私MT/CLS新结果，均未补原水平非零。R12大高度、素分母支撑或R14非零项不等于同Q全乘积非零；其射线族与R13筛族交集尚未证明。
 
 R16 6985825a：原ind(B)是真CM Petersson投影Cν/ϖ的明确单位倍。étale p-diamond覆盖、饱和格和U_Q单根投影均付清，仍缺valuation1。
 
@@ -66,20 +66,14 @@ R25 27984cb2已证：#85 R8的原Robert整数乘积对任意Teich lifts均有h�
 
 R26 abdd3bf7已证：原219完整测试恰为旧固定Robert函数f=∂logR在辅助Q两方向扭点上的平方角log加权和。CRT/Euler、固定Ω单位、δ两重marking及−δ/8完整付清；不是重构另一个函数。继续该实际有限域矩非零。
 
-R27已证：相容正密度Q在同一个p次非分歧局部域给真实trace-zero轨道格W_Q，index=p^(vϖR−1)；原成功恰index=p或Fp^p内最高允许Jordan系数非零。固定tame角色的Q^n层严格给同一W_Q，不能用深层非零取代首层。
+R27 c80f0678已证：相容正密度Q在同一个p次非分歧局部域给真实trace-zero轨道格W_Q，index=p^(vϖR−1)；原成功恰index=p或Fp^p内最高允许Jordan系数非零。固定tame角色的Q^n层严格给同一W_Q，不能用深层非零取代首层。
 
-R28原商坐标的theta变形在审；辅助随后转回R1全奇p、全深原Cq的更弱目标。
+R28已证：真实stabilizer商中两轴轨差为固定Gaussian theta变形的原Q次系数加精确轴修正；非平凡diamond Jordan修正首系数在(Q+1)/2，不能丢成旧CM线。完整配对非零仍缺。辅助正在直接处理R1全奇p、全深原Cq；toric核多辅助Q真实首项。
 
 ## 同步、规则与环境
 
-最近公库实际pull：f13c8a8f61445cd2ab65293015ce6afa6f8ab90d（2026-12-04 23:15:07 UTC）；根/题规则blob核对未变。
-最近私库实际pull：f2237662e27bcc5585c28b62af3233341103d1c8（2026-12-04 23:06:16 UTC）；根/题规则blob核对未变。
-根/题blob：公 b9484a599d60e395cafa7258690df32bca330fc2 / 4efd0d91f756df1546b584bfcb5a0b57dd2a821b；私根 f91824ac60d4bc6180e9920d249caacfde83f714。每次实际pull即核差异，至少每小时一次；只读改动并立刻依新规。QUEUE原唯一条目正确。
+2026-12-05 00:03:37 UTC核查：环境恢复后重新部分克隆，并已实际pull两库main。公e4495da74e77e8069363a8f543a9b69316b396ee；私ca724f1793ce3a4cd21425ec2d143682951d1d77。三份规则blob均未变：公根b9484a599d60e395cafa7258690df32bca330fc2；题4efd0d91f756df1546b584bfcb5a0b57dd2a821b；私根f91824ac60d4bc6180e9920d249caacfde83f714。每次pull即核差异，至少每小时一次，只读改动并立刻依新规；QUEUE原条目正确。
 
-R15 c3de60a0、R16 6985825a、R17 b4287697均native顺推成功；R18在执行器重置后按根8/17 API顺推03ae4e5e。23:05/23:06 UTC已恢复两库部分克隆；workspace满盘，仅用现有临时挂载，未删除他人文件。凭据只在命令行临时环境，未存文件；H<10KB，其余Markdown<100KB。
+此前23:26–23:57 UTC native 502期间，依根8/17用API顺推本会小文本，不把API读点或未返回的push记成实际pull。00:03恢复两库/tmp与/dev/shm部分克隆；未删除他人文件。凭据仅命令行临时环境，不存文件。H<10KB，其余Markdown<100KB。R28写入后native提交命令因transport断开未启动，00:05查远端R28仍404，依根8/17以API顺推，不计为实际pull。
 
-23:26:58 UTC查询R19 native执行会话失败，终端offline/502；23:27 API所读main 0b90a2a218b155359f84c07df6576bb8f9bda7ed中R19仍404。依根8/17保留本会小文本并顺推，不把未返回的native push或API刷新记作实际pull。两规则blob此次API核查仍未变；继续重试环境，同时继续推导和审稿。
-
-新增原文审计：Hsieh–Yamana§4接口可用，Thm7.4的weight方向不匹配；Tanaka2611.39345v1 Thm1.1固定pro-ℓ塔，不能给原tame最低ϖ²。#85 R7禁止转移offdiagonal lift非零。详见GAPS及source-scope笔记。
-
-23:54:32 UTC API复核公3711b6a9、私e0e2a0f6，两根和题规则blob均未变；exec仍502，继续恢复，不计API为pull。issue评论403延长退避，待补R20/R22及后续SHA。
+00:03 UTC #86合并补告R20/R22–27仍secondary403，保留完整待发文并延长退避；提交均已耐久，研究继续。GAPS含Hsieh–Yamana方向、Tanaka固定pro-ℓ塔及同行原lift限制；不用这些未匹配定理作水平非零。

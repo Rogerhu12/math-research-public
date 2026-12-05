@@ -63,3 +63,5 @@
 2026-12-05（Asia/Taipei）｜登记R26：旧R219的同一正规导数在辅助Q两方向torsion上的原二阶测试。root重算primary CRT与Ω/M、旧marking的δ两重原像、偶投影−δ/4及二阶−δ/8；完整p积分性和primitive denominator单位由固定曲线直接核。附H的dlog唯一性完整pushforward证明，明确Finis塔范围不适用最低tame位数。R25已推27984cb2；继续真实Frobenius与加权总和。
 
 2026-12-05（Asia/Taipei；核查2026-12-04 23:54:32 UTC）｜登记R27：原角块落同一非分歧p次局部域，整normal basis和全resolvent给精确index=p^(vϖR−1)，原非零恰index=p。root/global独立核field descent、Kummer相容及group-ring格，全部零值边界保留；固定tame的Q^n层仅乘Q^(n−1)，不改格。另读Tanaka2611.39345v1原文Thm1.1，只记不匹配范围不当黑盒。两根/题API规则未变，exec仍502，私实际pull距小时尚在继续恢复。
+
+2026-12-05 08:03 Asia/Taipei（00:03 UTC）｜环境恢复后重新部分克隆并实际pull：公e4495da7、私ca724f17；根与题规则blob均未变。登记R28：两真实stabilizer轴轨差的固定Gaussian theta变形，root逐项核canonical generator、全双射、异常Q轴、Euler depletion和diamond Jordan项；旧空间排除精确限于固定整格两退化像并排除固定minor素数。原总配对仍未非零。#86补告R20/R22–27仍403，退避保留。写入后native提交命令因transport断开未能启动，00:05 API查远端R28仍404，依根8/17顺推本会小文本，不计API为pull。

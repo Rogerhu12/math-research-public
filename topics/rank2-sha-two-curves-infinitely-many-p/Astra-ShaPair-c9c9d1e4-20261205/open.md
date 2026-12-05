@@ -45,3 +45,5 @@ R25证明#85 R8的原整数lifts产品不可能具有用于四阶深度反证的
 R26把原单临界值最低ϖ²项写成旧f=∂logR219的实际辅助Q双轴torsion矩；函数固定且所有lower moments已付，但全二次加权和仍需非零。它不同于研究p本身的first-division点集；不能互换，也不由pole非零或一般elliptic measure非零推出最低矩非零。
 
 R27给实际共同局部格W_Q及最小index=p的等价目标；每个非零W_Q满秩或所有Q的向量落同一不可约Qp增广空间，并不证明整index最小。Q^n固定tame旧层只乘单位。必须比较真正不同Q或找到能付最小整index的输入；不以normal basis或一般span非零替代。
+
+R28已付真实两轴轨差的theta变形与全部异常轴修正，R24的trace单对数在商中取消；变形具有实际非零diamond Jordan项，直接作旧E1投影会遗失它。仍须控制该实际商分量和R22全配对，不由变形形式自身非零推出。
