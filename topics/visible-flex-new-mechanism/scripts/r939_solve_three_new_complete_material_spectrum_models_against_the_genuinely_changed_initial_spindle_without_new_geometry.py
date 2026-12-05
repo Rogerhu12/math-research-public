@@ -1,6 +1,6 @@
 """New complete material-spectrum models at the newly changed true initial metric.
 
-Every source six-jet is read from the 24-step physical movie's retained fields.
+Every source six-jet is read from the retained physical movie named in the configuration.
 The three positive times are beyond the new initial layer's exact time support.
 Only the target metric changes to the already retained genuine new F_0 metric.
 This stage forms and solves new finite models; it does not evaluate any world,
@@ -112,7 +112,6 @@ def main():
     for name in cfg["new_initial_reference_files"]:
         with np.load(a.input/name,allow_pickle=False) as z:
             refs.append({key:z[key].copy() for key in ("x","u","G")})
-    coefficients=np.zeros((len(old_times),1,(len(knots)-4)*angular,2))
     # Obtain the exact supported size from the proven map implementation.
     prototype=mat.Layer(knots,angular,entry)
     coefficients=np.zeros((len(old_times),1,prototype.size,2))
