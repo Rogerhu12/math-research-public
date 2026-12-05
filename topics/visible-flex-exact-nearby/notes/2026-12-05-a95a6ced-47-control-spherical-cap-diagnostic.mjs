@@ -16,31 +16,6 @@ function fairbody(a0,l0,opts={}) {
  if(s>=tau){let a=Math.sin(square*r)/square,v=Math.cos(square*r);return [r/a,v,1,square,a];}
  let t=Math.max(0,s/ds),j=Math.min(count-1,Math.floor(t)),f=t-j,aa=tail.x[j]*(1-f)+tail.x[j+1]*f,vl=tail.v[j]*(1-f)+tail.v[j+1]*f,cc=Math.sqrt(Math.max(0,1-vl*vl))/aa,k=kval(s,A);return [r/aa,-vl,k/cc**2,cc,aa];}
  return {coeff,L,tau,A,tail:tail.a,F,forK:s=>kval(s,A),v:s=>s<.001?l0:tail.v[Math.min(count,Math.floor(s/ds))],a:s=>s<.001?a0:tail.x[Math.min(count,Math.floor(s/ds))]};}
-/** Original-spectral metric, then localized negative-potential controls and
- * exact circular-arc-preserving nonresonant angular basis. Floating diagnostic.
- *
- * node THIS_FILE.mjs --task physical --nodes 512 --modes 36 --res 390
- * node THIS_FILE.mjs --task chart --nodes 512 --modes 36 --res 420 --pole 8 --end .00005
- *
- * For the second command the dense 1536-quadrant-point sampled R393 projection
- * starts at a projected directional discrepancy .00028674, falls to .00007796
- * after one linear-response correction and settles at .00009765. The final
- * physical mixed sine-coefficient l2 is .00015848 and mixed rim sup on these
- * modes is .00053091. The elevated high angular projection is unresolved. This
- * is not the genuine infinite R371 chart or an equality of either full row.
- * These inputs use the altered oscillator's positive curvature, with a rounded
- * true positive pole below projected physical radius .002. They do not use
- * the separate Gaussian-and-sphere R395 positive metric.
- *
- * In raw angle r the additional g_m=cos(mr)+Re(e^{2ir}H_m(e^{6ir})) has
- * zero trace on the entire plateau in the continuum formula, since the outer
- * function F has boundary phase -chi/3 there, and the inner analytic factor
- * has real part -cos(m chi/6)/|F|. The code evaluates both Hilbert transforms
- * by finite FFTs. The full weighted circumference is subtracted before physical
- * integration. The fitted auxiliary m=2,8,... negative potential multipliers
- * start beyond the established local grip. Geometry of this perturbed input
- * is separate from the R392 and R395 certified frozen targets.
- */
 function makeProfile(H,pot,controls){let count=10000,top=5,dx=top/count,ZZ=new Float64Array(count+1),PP=new Float64Array(count+1),root=Math.cbrt(pot);ZZ[0]=1;
 function Q(x){let q=pot-x*x*x;if(!controls.length||x<=.26||x>=root)return q;let t=Math.sqrt(x*x*x),rt=Math.sqrt(pot),phi=.5*(t*Math.sqrt(Math.max(q,0))+pot*Math.asin(Math.min(1,t/rt))),phase=phi*2/(pot* Math.PI/2),r=(x-.26)/(root-.26);
  function sm(u){if(u<=0)return 0;if(u>=1)return 1;return u**3*(10+u*(-15+6*u));}
