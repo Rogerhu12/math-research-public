@@ -296,3 +296,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R97 补篇 — 一个固定四阶标量及其未受控行列式
 
 [完整证明](results/R97-supplement-one-fixed-fourth-order-scalar-and-its-uncovered-cost.md)。固定b>0，以D_i=T_i+T_i^-1−2和两个四元Q_b块构原物理算子A_b。对(−b/p)=−1，精确vA_b(n)=4 min_i v(γ_i^n−1)，含ordinary及惯型；ordinary全生成t=0原全measure有界逆恰原乘积∈T⁴，惯逆有明确唯一首壳中心。复真实八角能量发散。其实际4|n扇的单scalar determinant按有理norm有½H²Σlogℓ_i主项，受控惯marker素贡献仅O(H^(9/8))，故主项在marker split。未把它当原h_n/A_b(n)共同分母，也未转移330列index界。
+
+
+### R97 补篇 — 真原分子与一条目标列的cokernel
+
+[完整证明](results/R97-supplement-the-original-numerator-and-the-one-target-cokernel.md)。把A_b两真rational块约成g_n(x_n+√−b y_n)/D_n，已刊Grieve–Wang给log g_n=o(n)，primitive Q_n=x_n²+b y_n²有4nΣlogℓ主项。原k_n=h_n/A_b(n)整母数精确新增g_nQ_n/gcd(U_n,g_nQ_n)（除固定S），保原h_n=U_n/V_n。p>H+1的native换基真正整可逆，目标clearing是max(e_n−v h_n)_+，增广minor长度为Σe_n减此max。ordinary/inert真principal足够深塔中U_n已无条件p-unit，未知仍在V_n去掉指数主项后的原斜率；不能据此给跨p principal NV。

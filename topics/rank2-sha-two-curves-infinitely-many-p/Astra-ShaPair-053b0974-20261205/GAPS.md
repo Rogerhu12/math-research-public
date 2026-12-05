@@ -296,3 +296,8 @@ h0在k[[z]]但非代数；每个finite jet的商是真k线，含常数的U_H才�
 ### R97 scalar与joint格不可互换
 
 (−b/p)=−1给一次固定系数扩域中的真unit符号公式；完全split marker处仍有真实余项，不能删去。单scalar determinant含各grade乘积，而目标prefix只需一条列的clearing。所有归一的复rescale、p依赖中心和原h_n分子继续保留；外加参数族平均不等于固定b定理。
+
+
+### R97 一列max与深塔分母
+
+gcd公式无需(V_n,Q_n)=1，按p|V或p∤V两支由(U,V)=1给出。GW只控制独立旋转块g_n，不控制原中央值U_n。增广矩阵的一条列只生成一个cyclic submodule，长度为max而非sum。原principal深塔U_n无p因子为无条件陈述，保两种精确指数项和p依赖阈值，不给ν=0的单位或阶数界。

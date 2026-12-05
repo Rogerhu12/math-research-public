@@ -440,3 +440,10 @@ root/global完整审定885b6ceaa57b62e58f2877a225a4aed40c2c7842。根重新读42
 root/global完整审定7dd2b6a8c64f77f6d229f9d6c018de3c3cca7403。两次各向异性保even原支、复半径与临界谱，ordinary全annuli及惯中心均继承真R97原框。det计算限定4|n扇，有理norm/[fielddegree]两种归一不混；固定坏素用真实p进解析分支和最邻近整数处理O_p(H)，不冒称O(logn)逐项bound。
 
 精确平方已native推28520fd4dce825d5979ee1e184e01976d7f1fb2f；末次pull读bd85c04b872014f0f847b0695badf8768929ae08（21:26），两公规则blob未变。随后exec transport disconnected并离线，未称新的pull；本稿先缓存，恢复后立即保存与评论同步。Grieve–Wang作者版Th4.3(i)已root亲读，正在单独整理原分子/Cramer补篇。
+
+
+### 2026-12-05 21:40 UTC — 原分子、同一增广矩阵和真实principal尾
+
+root实际读R49 blob471a7a76真v2公式及Grieve–Wang2020作者版Th4.3(i)定理。literature/global分别核分块无公因子、整基primitivity、p|V时仍成立的exact denominator式。补完整native GM递归及i-projector证明p>H+1整可逆；同一列的annihilator为交，故取max，field weights与integer clearing各自明确。global再给两种真principal深塔精确v(h_m)，root核factorial p^ν−1及R97式(3)，U_m在此已无条件p-unit；未把尾性质外推第一层。
+
+21:31 API恢复，以expected_sha保存固定scalar为295330a26fd71d5a42b435b6d23d7da185287eff；这是API同步，不是git pull。已向#85评论7445745561及#84/#86评论7445747962/7445748176报六项R97提交和限制。继续查新的原native period/GM消constant对象，不把环境determinant和可动b均值当target进展。

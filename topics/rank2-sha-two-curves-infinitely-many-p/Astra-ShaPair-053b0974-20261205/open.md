@@ -416,3 +416,8 @@ Q(1)不再是未付的局部因子。每个大惰p首非零C恰在k=s，且价�
 ### R97 固定scalar之后
 
 真正单scalar已冻结并保原forcing，局部可消条件与完整wild均明确。它在marker split处有quadratic环境determinant成本；下一步只能考察同一物理增广矩阵和原h_n分子是否实际抵消，不得把这个裸det的总价当成一条目标列的prefix母数。每个有限窗临时选择另一个b也不产生同一固定全局逆。
+
+
+### R97 真分子/Cramer之后
+
+g_n两四元块共同因子为o(n)，deep principal的U_n gcd每固定p足够深后为0。p>H的无损native矩阵范围不含该p原principal权。下一输入须在同一原始slopes/first coefficients或浅层给跨p控制，不能把两个不同窗口拼成成功p。继续核period-twisted GM对象的全位费用及一次真差分的finite-cover限制。
