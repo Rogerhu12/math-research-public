@@ -1,0 +1,11 @@
+{
+  "index": 9,
+  "theta_deg": 45.0,
+  "accepted_x": "1de7313993a98364378beca3b79b68657263440d6d5e0061f2154aaa38d32536",
+  "accepted_d": "4f7c8b86d6087c875da097497546b94f1a232fb16fec8e686714146c09976ca5",
+  "chronological_solve_seconds_this_attempt": 2639.9937379859985,
+  "readback_seconds": 0.0002606720008770935,
+  "resumed_candidates": [],
+  "selected_seed": "source_predecessor",
+  "allowed_coordinates": 635
+}
