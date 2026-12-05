@@ -25,3 +25,6 @@
 
 
 2026-12-05（Asia/Taipei）｜同轮续：4cc1f04密度一实际tame单位分支、ab09e2f第二秩零扭的精确原阈值与Euler全因子消去、d2e15cb双固定门的ordinary/inert half-height均根完整复核。直接核Montgomery–Vaughan Theorem2、Crew原§6.1.3/§6.2.1和已登记公开central-value整数证书。support占比趋一后3/4实际单位，B仅19/31 mod60的薄谱；双factorial及共同矩阵净预算仍明确开放。04:40公开、04:41私库真实pull重试均终端502；04:41 API核三README hashes未变、QUEUE仍本会话，未把API冒充pull。继续恢复和原问题研究。
+
+
+2026-12-05（Asia/Taipei）｜同轮续：370cc0b正固定壳reference、b282746整数shift、d0ddca0双原Taylor块的same-matrix薄谱及最优分离清分母、0ae0a01纯二维完整原门均根全文核。157eaaa/显示修复8418f2a给B6/B30每连续窗真实非零，并在同一D上兼容双alternants、ordinary包差、whole坏T_n四位；根逐段核two-source period、Laplace正性、nested差幺模、nonunit两端及Newton损失，且直接核Montgomery–Vaughan Cor11.19。B6 ordinary3/4与conditional6的两主量已付，仍须全global费用。邻题新R28/R29、旧2611.09192范围已核对接续入口，未把其未证seed当结论。05:08两库真实pull仍502、API根/题README hashes不变；成功读点未伪造，持续重试。GAPS及H按大小规则先逐字归档。

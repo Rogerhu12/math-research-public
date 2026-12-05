@@ -72,3 +72,14 @@
 [第二rank0 Euler因子](notes/2026-12-05-two-rank-zero-twists-remove-two-complete-euler-progressions.md) 经公开严格central-value证书成立，$B=3A_{17}A_{2125}$ 在全部原central样本保原阈值，除稀疏异常。Euler半群仅19/31 mod60，Hankel第二项提升到 $-9s^2\log\log s$；真实两源乘积的双factorial必须计。global继续有理极限1所允许的固定壳消去/整数shift单位参考源，integral继续实际projective整格与prime标签。
 
 双固定有理系数的half-height追加把同一共同分母缩到 $3n\log n+O(n)$，仍大于窗口收益 $O(n)$。horizontal继续完整双轴prefix与低band边界的同一净预算；不得只增加等价读门或删除边界。
+
+
+## 每个连续窗都非零的原projective矩阵
+
+[新同矩阵三项](notes/2026-12-05-a-nonzero-projective-minor-retaining-the-central-four-digits-and-both-alternants.md) 已证明B6/B30的每个d、每个u都非零；固定负实CM幂使Laplace同号，同时保持所有split处真单位dilation。central先除T_n^t，nested整幺模差和Newton列差给同一D上的双alternants、ordinary净项及whole坏增量。B6为 $(3/4)s^2\log s-O(s^2)$ 与 $6s\log s+O(s)$，B30为3/2与12。继续这一指定D的全global height；不再依赖未统一的非零平移、不把普通行与双alternant重复计费。
+
+[纯二维原门](notes/2026-12-05-the-complete-test-in-a-two-dimensional-pure-elliptic-matrix.md) 给同一pure b矩阵的完整双prefix和 $E_{12}-5pE_{22}/4$ 四位读数；全部两轴边界保留。当前要把实际moving反对角变成同一非零cofactor的真实额外因子。
+
+[正固定壳参考](notes/2026-12-05-a-positive-rational-reference-with-fixed-euler-shells-removed.md)、[整数shift](notes/2026-12-05-integral-shift-filtering-for-the-complete-euler-source.md) 与 [双Taylor块](notes/2026-12-05-the-archimedean-and-integral-costs-of-two-original-taylor-blocks.md) 各自的实际分母/因子数量和arch改进均已完整审核。双Taylor块的最优分离清分母存在首阶差；global已转原五行和单factorial半极两源的同一Gram紧height，不再仅调双factor参数。
+
+邻题053b的R28完整usual Fitting、R29 hypergeometric与完整germ补篇，及c9的R29 squarefree二次式已定位；它们仍保留原跨素数低估值seed缺口。原所有C_q与norm任务继续开启。
