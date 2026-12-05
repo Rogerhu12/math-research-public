@@ -12,6 +12,8 @@
 
 ## 新增结论
 
+- [Convex horizontal sections globalize the inward curvature bound](results/R939-convex-horizontal-sections-turn-the-inward-principal-curvature-bound-into-global-rolling-balls-and-give-focal-reach-on-a-common-axis.md) For a two-pole sphere whose convex horizontal sections have a common axis, its reach equals the reciprocal of the largest absolute principal curvature. The inward-ball result also holds for moving sectional centers.
+
 - [475067/073 四网降误及同末严格幅度/端径](results/R939-a-single-rotated-cartesian-field-improves-all-four-complete-spindle-meshes-with-certified-endpoint-motion-after-a-finite-amplitude-cut.md)；[有限矩阵钟与零初态空间场](results/R939-one-rotated-integrable-cartesian-correction-on-all-frames-cancels-the-entire-quadratic-part-of-the-actual-metric-difference.md)；[475065 傅里叶核心全时闭边](results/R939-the-complete-fourier-core-of-the-corrected-spindle-movie-has-principal-curvatures-strictly-below-1-point-3875-at-all-times.md)；[475057 完整刚姿补片实测](notes/2026-12-05-47505712516-moving-eighteen-full-midpoint-patches-lowers-the-working-spindle-error-and-slightly-raises-both-held-maxima.md)。
 
 - [Seventeen physical outer bridges at the raised and lowered poles](results/R939-seventeen-direct-physical-outer-bridges-at-the-raised-initial-and-lowered-final-poles-preserve-convex-sections-and-exhibit-a-terminal-two-point-obstruction.md) All measured horizontal radii stay positive. The terminal free-to-free inward ball penetration is .110854, with independent material stretch eigenvalues .2688 through 3.5355.
