@@ -124,8 +124,8 @@ def main():
                     write()
                 else:inspect(c,{},r,ref_length,'original saved complete cylinder')
                 for seed in seeds:
-                    start=np.r_[seed[:5],c.P+seed[5],(c.s1-c.s0)*c.v+seed[6]]
-                    trial,sol=search.run(start,plan['evaluations'])
+                    seed_vector=np.r_[seed[:5],c.P+seed[5],(c.s1-c.s0)*c.v+seed[6]]
+                    trial,sol=search.run(seed_vector,plan['evaluations'])
                     inspect(trial,sol,r,ref_length,'new rigid center, orientation, oval size and axial length')
                 rec['status']='All proposed finite fields and complete cap pairs measured';write()
         doc.update(status='complete',scope='Conditional on the target reach, BLW short paths use only exact hard rim points and two actual points at rational axial fractions of the same cylinder, joined by its exact product geodesic. The independent all-phase lower bounds apply to all connecting annuli retaining these three hard subsets. Only the original rigid insert has the previously selected complete Cartesian transitions and clock. The new inserts are candidate geometric data; all their signed ball tests cover the entire analytic polar cap and its reflected copy.');write()
