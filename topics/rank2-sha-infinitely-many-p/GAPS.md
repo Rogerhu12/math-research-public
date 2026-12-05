@@ -60,6 +60,8 @@ e_\omega U(T)\notin(e_\omega\mathcal U^{(2)})^{p^3}.
 $$
 须对每个有限排除集找一个新 $p$ 满足此式；现有非零仍容许对几乎所有 $p$ 落在右侧。R1141 的固定六阶无限阶相对单位，其全轨道范数为一，未控制上述分歧特征的局部格指数。[R1141](results/R1141-the-sixth-centre-is-a-nontorsion-relative-unit.md)。
 
+[R1143](results/R1143-the-fixed-original-unit-generates-the-full-robert-eigenlattice.md) 用 CW 原 Robert 函数的直接微分恒等式，已证明 $e_\omega\overline C_0=\mathbf Z_p e_\omega U(T)$。因此原门也可写为整个局部/Robert 商的长度至多3；$V^1/V^2$ 的特征部分恰多一层，适用于异常 $p$。这允许换用任何实际 Robert 生成元来给同一上界，却没有把一个未知局部指数消去。[Weil 配对笔记](notes/2026-12-05-the-finite-weil-pairing-and-the-original-log-lattice.md) 已给其与 $T_p/p^2$ 模 $p^2$ 的完整显式单位比较。
+
 Henrik Bachmann, *There are infinitely many non-Wolstenholme and non-Wieferich primes*（2026），§2–4，用整数、半整数调和端点差读取 $q_p(2)$，构造固定有理矩阵的坏素数秩降、独立 Vandermonde 检验与严格分母预算。这里的域、挠点和特征随 $p$ 变，尚无上述原子格条件导出同样固定矩阵秩降的证明；该来源不直接给新原 $\Sha$ 素数。[作者全文](https://henrikbachmann.com/uploads/7/7/6/3/77634444/nonwolstenholmeprimes.pdf)。
 
 ## 3. 平面路线：必须有独立约束，cap 不是矛盾

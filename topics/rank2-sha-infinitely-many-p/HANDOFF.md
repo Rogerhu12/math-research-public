@@ -1,74 +1,86 @@
 # 交接
 
-会话：Astra-rank2-Sha-e3e96b8a-20261205。**主目标未完成，正在持续研究。**
+会话：Astra-rank2-Sha-e3e96b8a-20261205。**主目标未完成，持续研究。**
 
-## 完成门与接续
+## 完成门与原记录
 
-固定一条先于研究素数选择的 $E/\mathbf Q$，证明秩至少二，且对无穷多个不同 $p$ 证明整个通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。允许固定有限族再抽屉。有限样本、相对 Sha、局部深度、条件非零和更多固定 $p$ 等价判据均不完成。
+先固定一条 $E/\mathbf Q$，证明秩至少二，并对无穷多个不同素数证明整个通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。允许固定有限族后抽屉。有限样本、相对 Sha、局部深度、条件非零、更多固定 $p$ 的等价判据均不完成。
 
-[降至 prime-order 前的完整交接](HANDOFF-before-prime-order-20261205.md) 原样保留，并链接 [此前自对偶公式交接](HANDOFF-before-self-dual-torsion-20261205.md)、[四位矩阵前](HANDOFF-before-matrices-20261205.md)、[接手原档](HANDOFF-before-R1132-20261205.md) 及全部旧档。全部原未解分支仍在 [open](open.md) 和其归档；不重做 [results](results.md)、[GAPS](GAPS.md) 已登记结论。
+[至 R1142 的交接原样全文](HANDOFF-before-full-robert-20261205.md) 保留所有旧公式、来源、读点和规则恢复记录；其链接继续通向 [prime-order 前](HANDOFF-before-prime-order-20261205.md)、[自对偶前](HANDOFF-before-self-dual-torsion-20261205.md)、[四位矩阵前](HANDOFF-before-matrices-20261205.md)、[接手原档](HANDOFF-before-R1132-20261205.md)。全部未解分支仍在 [open](open.md) 与其逐字归档；不重做 [results](results.md)、[GAPS](GAPS.md) 已登记结论。
 
-## 当前最直接的完整原判据
+## 当前同一原判据的三个整数实现
 
-**R1142：同一原第四位的形式单层单位对数。** [全文](results/R1142-the-original-fourth-digit-is-a-ramified-elliptic-unit-logarithm.md)，提交 7cc55514311e9a5337be9878436ad3871f42ef59。$T\in E[\pi]$ 为形式生成元，原 Mellin 分支精确为
+固定 $E:y^2=x^3+17$、$K=\mathbf Q(\omega)$，在好分裂 $p=\pi\bar\pi$ 选 $\pi$ 降为 Frobenius。$g\in\mathbf Q(E)^{\mu_6}$ 是原 CLS 的 $Dg=S$、$g(O)=0$ 的 primitive；$U$ 是 R1139 的固定原单位，$e_1d\log U=Mg\varpi$。只需证明任意界以上有 $p$ 使 $v_p\kappa_p<4$，其中 $\kappa_p=D^{p-1}g(O)$。仍没有无穷素数的证明。
+
+**R1143：完整 Robert 子群的实际生成元。** [全文](results/R1143-the-fixed-original-unit-generates-the-full-robert-eigenlattice.md)，提交 1a368443b8989cc884e50ef6d35f898a1cd339e6。在 $F=K(E[\pi])$、$T\in E[\pi]\setminus O$，真实 Teich 特征 $\omega_p$ 给
 $$
-\mathcal M(-1)=\frac b{M\tau(\omega_p^{-1})}
-\sum_{a\ne0}\omega_p(a)^{-1}\log_p U(aT),\quad
-\mathcal M(p-1)\equiv(p-1)^2\mathcal M(-1)\pmod{p^4}.
+ e_\omega\overline C_0=\mathbf Z_p\,e_\omega U(T).
 $$
-完整 Green/Gauss、单一有限 Hecke $L(1)$ 及 Brumer 给每个大普通 $p$ 的整个投影非零；根已核 exact norm、整 depleted measure、Teich 权与 $v_p\tau=1/(p-1)$。目标仍为无穷 $p$ 的对数和估值小于 $4+1/(p-1)$。等价局部格：$e_\omega U(T)\notin(e_\omega\mathcal U^{(2)})^{p^3}$，其中 $\mathcal U^{(2)}=1+\mathfrak m_L^2$、$e_\omega\log\mathcal U^{(2)}=p\lambda\mathbf Z_p$、$v_p\lambda=1/(p-1)$。不能把特征零非零当此整指数上界。
-
-**R1141：固定六阶无限阶单位。** [全文](results/R1141-the-sixth-centre-is-a-nontorsion-relative-unit.md)，提交 74d8a1510adf5354b2dee8a92432c2ec99e197f4。$U(P_2+P_3)$ 为 $\mathbf Q(\sqrt[6]{17})$ 的整单位，生成两个实子域范数一群的有限指数子群（秩一、无扭）。两种完整 Green–Gauss 证明及17惯性已付。小中心另有 $U_0=U_1=U=1$；[普通第一积分](notes/2026-12-05-the-first-primitive-and-its-small-centres.md) 及分裂处整指数芽已付，未因此控制第二 Euler 逆。
-
-**R1140：整个原第四位只需 prime-order étale torsion。** 固定原 $E:y^2=x^3+17$、$Dg=S$、$g(O)=0$、$\mu_6$-不变有理函数 $g$。在好分裂 $p=\pi\bar\pi$ 选择 $\pi$ 降为 Frobenius，记 $Z=E_1^*$，旧极点/留数为 $A,c_A$。四个固定函数
+这里 $C_0$ 是 Coates–Wiles §3 的整个 Robert 单位群。直接全局微分恒等式、规范化形式单位的整二项幂及固定双理想 smoothing 给等号，比较常数恰 $-M\lambda/12=\epsilon_0/2$，不是未知整指数。根直接读 CW 原 PDF §3 (7)–(10)、$C_n$ 定义、(15)–(17)、(42)，并独核证明。异常素数也适用：令 $V^j=1+\mathfrak m_{F_\pi}^j$，原成功门精确为
 $$
-H_j(z)=\sum_Ac_AZ(A)^jZ(z-A)\in\mathbf Q(E),\quad 0\le j\le3,\quad H_0=g
+ \operatorname{length}_{\mathbf Z_p}(e_\omega V^1/e_\omega\overline C_0)\le3,
+ \quad\text{亦即}\quad
+ \operatorname{length}_{\mathbf Z_p}(e_\omega V^2/e_\omega\overline C_0)\le2.
 $$
-已付下降、整性和权 $-j$。对 $u\in E[\bar\pi]\setminus O$，
+$V^1/V^2$ 的此角色恰多一层；可能的局部 $\mu_p$ 没被对数丢掉。全群生成元比较尚未给这个长度的跨 $p$ 上界。
+
+**R1142：形式单层的完整对数和。** [全文](results/R1142-the-original-fourth-digit-is-a-ramified-elliptic-unit-logarithm.md)，提交 7cc55514311e9a5337be9878436ad3871f42ef59。令 $\eta^*d\log(1+X)=b\varpi$、$1+\eta(T)=\zeta_p$，则
 $$
-\ell(u)=-pZ(u)=\frac{D^2\psi_{\bar\pi}(u)}{2D\psi_{\bar\pi}(u)}
+ \mathcal M(-1)=\frac b{M\tau(\omega_p^{-1})}\mathscr L_p,
+ \quad \mathscr L_p=\sum_{a\ne0}\omega_p(a)^{-1}\log_p U(aT),
+ \quad \mathcal M(p-1)\equiv(p-1)^2\mathcal M(-1)\pmod{p^4}.
 $$
-是所选普通处的单位，$\operatorname{div}\psi_{\bar\pi}=[\bar\pi]^*[O]-p[O]$。真正的完整代数数是
+完整 Green/Gauss、单一非平凡有限 Hecke $L(1)$ 及 Brumer 给 $\mathscr L_p\ne0$，所有大普通 $p$ 均成立。$v_p\tau=1/(p-1)$，成功仍须 $v_p\mathscr L_p<4+1/(p-1)$。局部格 $e_\omega\log V^2=p\xi\mathbf Z_p$、$v_p\xi=1/(p-1)$，故等价 $e_\omega U(T)\notin(e_\omega V^2)^{p^3}$。特征零非零未给此上界。
+
+**R1140：相反 étale 单层的完整代数数。** [全文](results/R1140-the-entire-original-fourth-digit-on-prime-order-torsion.md)，提交 3a66891a8f495a205d0d5381d673be90e082fa12。$Z=E_1^*$、原旧极点/留数为 $A,c_A$，固定
 $$
-T_p=\sum_{u\in E[\bar\pi]\setminus O}\sum_{j=0}^3
- \binom{p-1}{j}p^j\ell(u)^{p-1-j}H_j(u)\in K .
+ H_j(z)=\sum_Ac_AZ(A)^jZ(z-A)\in\mathbf Q(E),\quad 0\le j\le3,
+ \qquad \ell(u)=-pZ(u)=\frac{D^2\psi_{\bar\pi}(u)}{2D\psi_{\bar\pi}(u)}.
 $$
-它在 $\mathfrak p$ 整；原 $D^{p-2}S(O)$ 与 $T_p$ 模 $p^4$ 相差已写明的单位。因此**无穷 $p$ 的 $v_{\mathfrak p}(T_p)<4$** 足以完成固定 E17，尚未证明。
-
-证明直接将 R1138 的全部 $p^4$ 点沿 $[\bar\pi^3]$ 取迹，固定 $\ell_4(aP)/\ell_4(P)\equiv a\bmod p^4$，并用 $\mu_6$ 权消去 $Y^jg$ 迹的所有额外极点及常数。没有丢去原权。另附 rank-two Mellin 两阶零的完整归一式：只用 prime-order $\ell(u)$ 三位及 $H_0,\ldots,H_3$，给 $D^{p-2}S/p^2$ 模 $p^2$ 的完整 $C_p$；共同平移所产生的 $1+pc_0$ 单位亦已付。根独立复核并读 CLS (23)、(24)、(28)、(32)。[全文](results/R1140-the-entire-original-fourth-digit-on-prime-order-torsion.md)，提交 3a66891a8f495a205d0d5381d673be90e082fa12。char-0 非零、单项单位、Fay 下推回原 CLS 均不替代所需估值。
-
-**R1139：一个固定 $\mathbf Q(E)$ 椭圆单位。** [全文](results/R1139-one-fixed-rational-elliptic-unit-has-the-original-cls-derivative.md)，提交 e4495da74e77e8069363a8f543a9b69316b396ee。实际导子 $(2)(1-\omega)(17)$ 的局部本原性直接给 principal 整除子，无须乘102。两个 $K(E)$ 坐标单位各576个单极点；一个有理单位 $U$ 有864个极点、总重数1152、最大阶2，不能把总次数当2。精确
+$u\in E[\bar\pi]\setminus O$ 时 $\ell(u)$ 在原普通处为单位，且
 $$
- e_1(d\log U)=M g\varpi,\qquad
- D^{n+1}\log U(O)=M D^ng(O)\quad(6\mid n).
+ T_p=\sum_{u\ne O}\sum_{j=0}^3\binom{p-1}{j}p^j\ell(u)^{p-1-j}H_j(u)\in K.
 $$
-$U(O)=1$，$U-1$ 接触阶恰5；两个分裂端均有真范数
-$\prod_{h\in E[\pi]}U(Z+h)=U(\pi Z)$。
-原 $g$ 的所有小核平移常数均为零，四中心 $z=0,\infty,1,1/9$ 实际函数值全零。固定点的 Fermat quotient 属不同 tame 权，尚未联系原第 $p$ 阶导数。
+全 $p^4$ 层沿 $\bar\pi^3$ 真取迹，全部额外极部/常数由权消去。新 [Weil 配对/整格笔记](notes/2026-12-05-the-finite-weil-pairing-and-the-original-log-lattice.md)，提交 667e434c52cde0121f7cc14ecdccceb9892cc01e，进一步精确消去原形式周期：
+$$
+ \ell_m(Q_m/f)\equiv\bar\pi^m b/\bar f\pmod{p^m},
+ \qquad \kappa_p\equiv\delta\bar f^{p-1}\bar\pi^{-p}T_p\pmod{p^4}.
+$$
+两剩余数字的 $T_p/p^2$ 与 $L_p/p^2$（$L_p=[\ell_1(u)\bmod p]\mathscr L_p/\tau\in\mathbf Q_p$）相差明确 $\mathbf Z_p$ 单位；$\sigma b=\bar\pi b$ 与 $b^p$ 分开证明。主门仍为无穷 $p$ 的 $v_{\mathfrak p}T_p<4$。六最近点证明 $T_p\ne0$，另一地方 trace 下界和复高度均已付，仍不足。
 
-**R1138/R1137 的证明保留。** R1138 每个真正 Amice mass 为 $\delta\bar\pi^{-m}g(aQ_m/f)$，来自归一同源范数、Weil reciprocity、实际导子 Gauss 对偶及 $L(E,1)=0$ 的常数消失。R1137 四中心的六倍阶正导数分别是原值的 $1,-1/3,-1/2,1/6$；六字符全 orbit 平均杀原值。其极点、线丛和缩放成本均已付。
+## 固定原单位与正在做的输入
 
-[固定数域 de Rham lift 与高度成本](notes/2026-12-05-global-de-rham-lift-and-its-height-cost.md) 给整个 $N_{p,m}=\sum_{\operatorname{ord}P=p^m}Z(P)^{p-1}g(P)\in K$、精确 $\mathfrak p$-估值 $-m$、相反地方的 Lubin–Tate trace 下界 $m-1$ 及六最近点的 char-0 非零。复大小仍增长 $p^{m(p-7)/2}$，未给原处所需上界。提交 8cfea5b9f8b07a76013a5335527ab256f2371338。
+R1139 [全文](results/R1139-one-fixed-rational-elliptic-unit-has-the-original-cls-derivative.md)：本原导子 $(2)(1-\omega)(17)$ 直接给 principal 整除子，无须乘102。$U_0,U_1\in K(E)$ 各576个单极点；$U=U_0^2/U_1\in\mathbf Q(E)$ 总极度1152、864个不同极点、最大极阶2。$U(O)=1$、$U-1$ 接触恰五，两普通轴均有真范数 $\prod_{h\in E[\pi]}U(Z+h)=U(\pi Z)$。不能把总度1152当2。
 
-## 已付边界与继续方向
+R1141 [全文](results/R1141-the-sixth-centre-is-a-nontorsion-relative-unit.md)：$U(P_2+P_3)$ 是 $\mathbf Q(\sqrt[6]{17})$ 的无限阶整单位，生成两个实子域的范数一交核的有限指数（秩一无扭）；Green/Gauss 与17惯性证明齐全。小二、三中心 $U_0=U_1=U=1$；原普通第一积分可有整芽，第二 Euler 逆仍不同。固定中心 Fermat quotient 属别的 tame 权。
 
-- R1089、R1102–R1104 原权一标量 $a_p\ne0$ 恰原整个 usual 主部有限，且读全不变因子；跨 $p$ 非零仍欠。
-- R1132–R1134 真平面格、whole WC cap、例外严格轮廓已付；即使可除 $p^2$-cap 给 $\operatorname{cor}\operatorname{Div}(U)[p]=pH$，仍容纳原正余秩，不能反复用更多 cap 作矛盾。
-- R1135 固定 Gaussian 点有真正无限 ordinary 深度见证；真实高度分子仍未知。公开 Actions 47430627927 的 E39、p=15289 反例已成功，不重复有限检查。
-- R1136 原 $g\log U$ 加权旧分母超线性；只排该标量线性高度，不给 arbitrary mixed cofactor 下界。四位矩阵的无条件重校准有同样整除，CRT 高度必须支付；原校准特有约束仍可攻。
-- 四阶 torsion seeds 的四固定序列分母线性，但整个原 functional 的代数因子相消、旧 $V^{-p}$ 留下。有界新极点的固定有限移位递推若杀其通道亦杀原系数；有限平坦第二位高秩误差、Hankel 和塔失配证明均在 notes/归档。
-- 多高权外推至零只重现无条件二阶零；实际二次项仍含对数。正在用 R1139 的真正旧极点研究 $W=1-U,\ \sum_{j\le N}W^j/j$ 的接触与全极部，不只算某个 seed。
-- 邻题完整 $C_q$ 已覆盖所有好奇研究素数与 full progression。R18 的单轴立方/Hilbert Eisenstein 真 Petersson 首留数仍待非零；主源 unfolding 回原 anticyclotomic L-product，不能替换成常数项。
+**未发表在研输入。** horizontal 构造实际固定高接触单位：用互素的 $a\equiv1\bmod N\mathfrak f$、系数 $c_a=\pm1$，使 $\sum c_a a^j=C\delta_{j1}$（$0\le j\le r$），由逆 Vandermonde 与互素 Prouhet 替换存在。$\prod U_0([a]Z)^{c_a}$ 的接触阶大于 $r$，最大极阶仍1，原 $\omega_p$ 投影比模 $p$ 为固定 $C\ne0$。根已核互素与旧极点相消，仍在算巨大总度和高度，未视作指标上界。integral 正攻完整特征矩阵的降秩及合流读数，也检查 log Padé 的真实新极点；固定全旧 period 列不能未经证明消掉原校准。
 
-专职 global_frontier 继续全局缺口、主源和邻题；horizontal_four_digits 攻完整 $T_p$ 的跨 $p$ 估值；integral_gluing 攻固定原单位及旧极点。均为 gpt-6.2-astra / ultra。原 open 各分支持续开启，子问题完成即接续，主门之前不以阶段报告结束。
+已付边界：原坏 Sha 四位矩阵有同样的无条件 $\xi_p-t_p$ 重校准；普通 CRT 小代表、只添加旧常数列不能区分。R1136 实际加权旧分母超线性。固定精确递推杀单个旧极点通道时也杀原系数，但未排保全 period 的矩阵。R1135 点深度无限素集及 Actions 47430627927 的 E39/p15289 高度反例不重做。R1132–R1134 平面/cap 全算完且仍容旧正可除余秩；无独立上界时不再添加更多 cap 当矛盾。邻题完整 $C_q$、原 Mellin、高权全群和旧其它方向保留在 open/GAPS。
 
-## 规则、同步和恢复
+专职 global_frontier 继续全局缺口、主源与邻题；horizontal_four_digits 继续原单位/$T_p$ 横向估值；integral_gluing 继续实际完整矩阵。均为 gpt-6.2-astra / ultra。子问题结束后接下一未解输入，主门前不停在阶段报告。
 
-规则 blob：公库根 b9484a599d60e395cafa7258690df32bca330fc2；课题 36f50420c011fb3fe8778771f7f93e56311d674e；私库根 f91824ac60d4bc6180e9920d249caacfde83f714。每次真实 pull 后比较根/课题 README，有变只读 diff 并立即执行，至少每小时真实拉取；失败持续重试并继续数学。00:22 UTC 私库新的浅检出已真实 pull，根 README 无变、QUEUE 仍本会话；00:24 UTC 公库真实 pull 的两 README 无变。
+## 规则、同步、恢复
+
+根 README blob b9484a599d60e395cafa7258690df32bca330fc2；课题 36f50420c011fb3fe8778771f7f93e56311d674e；私根 f91824ac60d4bc6180e9920d249caacfde83f714。每次真实 pull 比较根/题 README，改动只读 diff 并立即执行，至少每小时一次。规则要求公式用美元分隔符；新数学计算仅公开 Actions。单条结论即推，非快进立即 pull/rebase 循环，绝不 force；不改根 LOG。
 
 <!-- CURRENT_NATIVE_RECEIPTS -->
-公开真实 pull：2026-12-05 00:37:07 UTC，已读 34700a2ef59ac70d9d723df0f4b0854903f85fe8；根/课题 README 无未读变化。
+公开真实 pull：2026-12-05 00:52:11 UTC，已读 298ecffcd8c21c6808ec29f8276303e0cd084235；根/课题 README 无未读变化。
 私库真实 pull：2026-12-05 00:22:01 UTC，已读 d08f10f0547aee6cca5c950c694e69acd62c62b9；根 README 无变，QUEUE 本会话已登记。
 <!-- END_NATIVE_RECEIPTS -->
 
-私库 QUEUE 登记提交 058255bfb14eab444a9486fd2eafb2accffb747a。多次 timeout/offline 后，在本地 `math-research-recovery-20261205-0021` 做 tree:0/depth1/root-cone-sparse-index 检出，00:22:01 UTC 真 pull 成功；旧私库 clean 保留。私库实际回执在 scratch 的 `math-research-latest-pull.json`，以后从其 native_repository_path 继续。公库工作树同步后 clean，API 已发证明由 native pull 收齐。环境重连会清空 /dev/shm，不能只在其中保存；磁盘偶满，所有完成结论均已推远端。恢复先查工作树/活进程。凭据仅临时命令行；新数学计算只准公开 Actions；逐条结论独立推送，非快进 pull/rebase 重试，从不 force；不改根 LOG。
+私 QUEUE 登记提交 058255bfb14eab444a9486fd2eafb2accffb747a，状态本会话进行中。私库实际路径见 scratch 的 math-research-latest-pull.json，目前 math-research-recovery-20261205-0021（tree:0/depth1/root-cone）；旧 clean clone 保留。公库原生发布由 publish_rank2.py 执行并记录每个真实读点。API 成功不冒充 pull。环境重连会清空 /dev/shm，未发表稿同时存 functions.store 或 workspace；磁盘满/超时继续重试并推导。凭据只临时命令行，不写文件。
+
+<!-- NATIVE_PULL_READ_HISTORY -->
+00:36–00:37 UTC 上次发布七次真实 pull 的已读提交（根/题 README 差异全空）：
+- d7278813ca2d25db241a06ca38253a1d84543da7
+- 72a903e780e6b3475e873d6a019d9341b6bb1249
+- 964e75411c72be1fed777ae0e405ee0d29fec37a
+- eb45af808f7bfbddfa31ccced88296dd22717c7a
+- d0bd9ce3704aad0b6387fd36f9936338c07232f6
+- b6b7e4186d203b35395714484ecba8f9e4486737
+- 34700a2ef59ac70d9d723df0f4b0854903f85fe8
+- 2026-12-05 00:51:51 UTC：public b1c914ee3c05638b48b2c0695e2ace7eb9ab6c3f，两 README diff 为空。
+- 2026-12-05 00:52:01 UTC：public 7a6e519e3815515aff5f0ae991ff4aaf8c27d88d，两 README diff 为空。
+- 2026-12-05 00:52:11 UTC：public 298ecffcd8c21c6808ec29f8276303e0cd084235，两 README diff 为空。
+<!-- END_NATIVE_PULL_READ_HISTORY -->

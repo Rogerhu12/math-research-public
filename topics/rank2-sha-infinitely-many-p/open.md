@@ -12,6 +12,8 @@ R1089：原权一一射线κ_ℓ≠0当且仅当整个usual Sha[p∞]有限。R1
 
 **同一原分支的真正分歧单位格。** [R1142](results/R1142-the-original-fourth-digit-is-a-ramified-elliptic-unit-logarithm.md) 已付一次形式 $\pi$ 阶点的完整 Teich 对数、Gauss 估值与原第四位的双向比较；$\mathcal M(-1)$ 每个好普通 $p$ 非零。令 $\mathcal U^{(2)}=1+\mathfrak m_{K_{\mathfrak p}(T)}^2$，仍须无穷 $p$ 有 $e_\omega U(T)\notin(e_\omega\mathcal U^{(2)})^{p^3}$。局部对数格为 $p\lambda\mathbf Z_p$、$v_p\lambda=1/(p-1)$，故这是同一个估值上界而非有限性的新假设。固定六阶中心的无限阶相对单位见 [R1141](results/R1141-the-sixth-centre-is-a-nontorsion-relative-unit.md)；其非零不足以支付这个变 $p$ 的指数。原始跨 $p$ 门没有因更多等价表达自动关闭。
 
+[R1143](results/R1143-the-fixed-original-unit-generates-the-full-robert-eigenlattice.md) 现给原 $e_\omega U(T)$ 与整个 Robert 特征子群的整相等（固定显式单位比）。在所有大分裂 $p$，包括异常情形，上述原门等价 $\operatorname{length}_{\mathbf Z_p}(e_\omega V^1/e_\omega\overline C_0)\le3$；仍须实际跨 $p$ 上界，不能把整个群的生成元已知当指数已知。新的 [Weil 配对整格比较](notes/2026-12-05-the-finite-weil-pairing-and-the-original-log-lattice.md) 消去形式周期并明确 $\kappa_p\equiv\delta\bar f^{p-1}\bar\pi^{-p}T_p\bmod p^4$，两剩余数字不存在额外未知指数。
+
 ## 二、同一governing射线的完整忠实群已经算清
 
 [R1122](results/R1122-governing-rays-realize-the-whole-base-residual-sha-on-faithful-rank-one-quotients.md)补上原解析族与原class/unit Artin测试的接合。对所有充分大惰p，R1121正密度辅助族全部忠实ψ137η解析秩一；原Hall类指数d_eta=h−1，Y_eta=k^{h−1}，e′_eta=1−ε，整个Sha(B∨/I)[p∞]=k^d，Sha(B₀∨/Q)[p∞]=(Z/p)^d，其中d=dim_Fp Sha(E137/Q)[p]、h=2+d−ε。B₀∨→B₀有实际Q-symmetric同构；相对群均有限，但d仍允许包含base Div。

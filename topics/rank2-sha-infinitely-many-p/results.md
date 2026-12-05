@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e3e96b8a-20261205）
 
+- **R1143（已证明）**：[原固定单位生成完整 Robert 特征子群](results/R1143-the-fixed-original-unit-generates-the-full-robert-eigenlattice.md)。CW 原生成元与 $U$ 的全局微分恒等式、整规范化形式幂及固定双理想 smoothing 给 $e_\omega\overline C_0=\mathbf Z_p e_\omega U(T)$，比较常数 $\epsilon_0/2$ 为单位。原四位充分门精确为整个 $e_\omega V^1/e_\omega\overline C_0$ 长度至多3，异常素数同样成立；未给无穷 $p$ 的长度上界。
+
 - **R1142（已证明）**：[原第四位恰为一次形式挠点的分歧椭圆单位对数](results/R1142-the-original-fourth-digit-is-a-ramified-elliptic-unit-logarithm.md)。同一固定 $U$、真实 Teich 特征和估值 $1/(p-1)$ 的 Gauss 和给原 $\mathcal M(-1)$；完整 Green–Gauss/有限 Hecke $L(1)$ 与 Brumer 证明该整个投影每个大普通 $p$ 非零。秩二消失又给 $\mathcal M(p-1)\equiv(p-1)^2\mathcal M(-1)\pmod{p^4}$，故原门精确为此对数和估值小于 $4+1/(p-1)$。非零不控制该上界，无穷素数仍未证明。
 
 - **R1141（已证明）**：[六阶中心给固定无限阶相对单位](results/R1141-the-sixth-centre-is-a-nontorsion-relative-unit.md)。原 $U(P_2+P_3)$ 是 $\mathbf Q(\sqrt[6]{17})$ 的整单位，其到实二次及实三次子域的范数均为一，生成此秩一无扭相对单位群的有限指数子群。完整 Green–Gauss 投影及两小模分布给严格非扭性，17 处惯性反演与其它地方的分离给整性；仍须原分歧特征的局部指数控制。
