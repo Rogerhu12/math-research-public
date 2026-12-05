@@ -24,9 +24,9 @@
 
 - R1–R35保完整Robert/CLS和通常条件；R32原F阶≥2+δ、δ为偶数，Hsieh给μ(F)=0，未供首位NV。
 - R36–R38全层原θ与循环势/reflection；首邻energy unit及底数2非Wieferich密度不补原principal接口。
-- R39/R41完整原 $c_p$ 的Cauchy scalar、共同near-Frobenius map及modp⁵纯trace。共同窗分母 $\log d_M=\frac12M\log M+O(M)$；CRT高度exp(O(M))不自动保复非零minor。
+- R39/R41原Cauchy scalar、共同near-Frobenius及modp⁵纯trace；共同窗分母½MlogM+O(M)，CRT不保复非零minor。
 - [全素来源](notes/all-prime-fixed-third-digit-source-closure.md)：a091 R3/R4同一 $\Phi_3$ 检测全素两原 $c_p$ 第四整除；母R1082/R1087与4ec5 R3/R2已付惰p通常比较。未解的是跨p非消失。
-- R40/R42 full dual整格、old transfer、固定theta整数坐标及全k递推。$A_{d,k(p-1)}/p^{2+2v_p(k)}$ 模p为原s的明确unit倍，例外与k无关。
+- R40/R42 full dual、old transfer及固定theta全k递推，A_(d,k(p−1))/p^(2+2vp(k))模p为原s的明确unit倍。
 - R43 $J_d=e_dP_d\otimes P_d$，$e=(1,-1)$，$P_d^{(4)}(0)=e_db_d$，$b=(32640,23040)$；所有导数整数。原s为 $-e_d(P_{d,p-1}/p)^2/(2a_p\bar\pi)$。
 - R43固定多项式 $P_{137}=U^{137}A_{137}(X)$、$P_{219}=U^{219}cA_{219}(X)$，$X=(\Sigma/U)^4,c^2=1-X$；完整表次数34/54已重算。gcd为 $X(X^2-2X+5)$；完整共同截面UD度13。余因子互素不替代移动导数非消失。
 - R43普通原整measure $\mu_d$，单位/非单位总质量均精确0。全k除p矩为原首矩unit倍。完整原toric恒等 $\theta_d=(e_d/2)M_dM_d^\#$，故 $\operatorname{ord}_TF=2\operatorname{ord}_TM$；第一目标只需inf p某 $M'_d(0)\ne0$，unit更强。
@@ -50,6 +50,8 @@
 - R48原有限微分环自证2进周期，p≡5 mod2^64原两列Δ非零。R49进一步证全部i有v2(Pd,4i)=i+(6或8)+v2(i)，正深resultant和Z扩至所有4|h。
 - R49同一整数G_(d,i,R)全部非零，v2精确；用原U同权消去Ω，p−1|4i时读取k(p−1)log(1+p)M′，exact bad给p^((R+1)(1+vp(k)))。高度O(Ri log(Ri))，仍缺跨p净盈余。
 
+- R50原二维J的同一shared dilation格覆盖全部ordinary p；支撑准确对应usual primary有限，每个成功p深度指数无界。惰DP格使其在固定有限S整环，短轴m给有限支撑log norm=O_S(m)。仍需无限不同支撑或超线性下界，½nlogn基成本保留。
+
 ## 当前路线与未付处
 
 首目标优先排除“所有充分大split p两原 $M'_d(0)$ 精确为0”；这是全素首目标失败的必要后果，比固定p⁴坏条件强。正在把整个 $M/T^2$ 的跨权Kummer关系放到真正平移列与全窗外幂中。unshifted单P行的明确额外divisor累计只O(HlogH)；H<p−1矩形不能从该p取得principal新增信息。
@@ -60,8 +62,8 @@
 
 09:34–09:38 UTC终端恢复，旧cwd已消失；在同路径重新depth1/tree:0部分克隆两库并真实pull main成功。公根/题面/私根blob均未变。此前终端502期间API CAS不记作pull。09:54 UTC环境再次reconnecting，终端收尾报告network approval取消；远端核R46精确子式已推、全窗补篇未推，按根8/17改fresh-head CAS保存。恢复后不重推旧R7或未完成的11f18dcc补篇提交。
 
-- public_read_commit: e659cb65977f3a7252c10471e5d92ee042fbaa10
-- private_read_commit: adebe8e6f961be9d7ab5d54895d3e350dcfaede3
+- public_read_commit: f734bd6a79687461cf0cf244685256f4620a2804
+- private_read_commit: e553d214b6f4fac20dcc4bb5acf00f2053ac5bd4
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714

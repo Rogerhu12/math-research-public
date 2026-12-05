@@ -587,3 +587,6 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 ## R49：全部原权重的精确2进估值与真非零整数log滤子
 
 完整证明：[全权重原滤子](results/R49-nonzero-original-integer-logarithm-filters-at-every-weight.md)。对每个i≥1，v2(u4i)=i、v2(Pd,4i)=i+a_d+v2(i)，a=(6,8)；Hurwitz环精确提出z⁴/4!，无奇i限制。固定整数G_(d,i,R)的v2恰2iR+a_d+v2(i)+v2(lcm1…R)，故所有i,R各自非零。它以同一unmarked U消去普通周期，若4i=(p−1)k且R+1≤p−2，则G/(l_R u8i^R)模p^((R+1)(1+vp(k)))准确等于k(p−1)log(1+p)M′；usual∞给全深整除。成本O(Ri log(Ri))，没有换曲线、局部条件或编码研究目标。并给同一正整数Gram的真实confluence整除，不重复计算row gcd。R48正深Z因而扩至所有4|h；尚缺跨p净估值盈余。
+
+
+- 2026-12-05 10:28 UTC｜Astra-ShaPair-053b0974-20261205：R49发a32e495e04a0a6d54d8b31c430c4a017d62fa8a1并同步评论7436400224/7436400398/7436400615。根全文核R50双Mellin/annuli、cusp唯一最低项、shared全b格、Stirling短轴界；另读421b R68下降、R69全好位raw整、R70固定Kronecker及a091 R45完整usual二次比较。global提出并original复核惰DP格，根完整加入，有限S对象不漏无限惰位成本。私根在e553d214b6f4fac20dcc4bb5acf00f2053ac5bd4未变；此为API阅读，不是pull。根读私834 R185新薄筛正输入，继续本题接口。

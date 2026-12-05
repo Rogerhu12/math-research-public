@@ -231,3 +231,8 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 ## R49：全部原权重的精确2进估值与真非零整数log滤子
 
 完整证明：[全权重原滤子](results/R49-nonzero-original-integer-logarithm-filters-at-every-weight.md)。对每个i≥1，v2(u4i)=i、v2(Pd,4i)=i+a_d+v2(i)，a=(6,8)；Hurwitz环精确提出z⁴/4!，无奇i限制。固定整数G_(d,i,R)的v2恰2iR+a_d+v2(i)+v2(lcm1…R)，故所有i,R各自非零。它以同一unmarked U消去普通周期，若4i=(p−1)k且R+1≤p−2，则G/(l_R u8i^R)模p^((R+1)(1+vp(k)))准确等于k(p−1)log(1+p)M′；usual∞给全深整除。成本O(Ri log(Ri))，没有换曲线、局部条件或编码研究目标。并给同一正整数Gram的真实confluence整除，不重复计算row gcd。R48正深Z因而扩至所有4|h；尚缺跨p净估值盈余。
+
+
+## R50：两原二维源的同一全ordinary障碍理想
+
+完整证明：[共同原二维整格](results/R50-one-original-rectangular-ideal-for-all-ordinary-primes.md)。以421b R68/R70的固定S_(k,l,d)/√d构造J，完整两Euler、两annuli与双Mellin整比较给usual∞时J=D_b³A+D_c²C。共用所有(b,P_H)=1的有限可计算整格去除生成元限制；其规范Gaussian理想支撑准确是通常primary有限的ordinary素数，每个成功素在同一递增矩形中指数无界。单一raw cusp S_(n²,n³)的有限两分支估值为4e+O(1)/5e+O(1)，坏为≥8e+4。短轴m的理想指数≤vp(m!)+3(1+floor log_p(m/(p−1)))；若仅有限成功素则log norm=O_S(m)。以惰factorial DP格修复全部惰位后，该理想确在一个固定有限S整环上，普通整格不变。仍须证明无限不同支撑，惰DP的½m logm arch成本保留；未把各p两原像当全球原像。
