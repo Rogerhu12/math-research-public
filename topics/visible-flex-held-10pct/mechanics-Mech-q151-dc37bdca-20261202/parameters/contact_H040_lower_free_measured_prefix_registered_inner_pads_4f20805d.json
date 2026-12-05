@@ -1,0 +1,34 @@
+{
+  "owner": "contact_H040_soft_free_A_original_penalty_repr_4f20805d",
+  "resume_sha256": "59af92848ea329ac0dd638582793740a6bdb21cd0397d39dffcc45247dbfc786",
+  "own_quadrature_sha256": "4fbd83a6868fbfa95eb8105fee900b85fb970f4de04bf10e72c15e7a7653c130",
+  "continuation_sha256": "ab4caec17e7e9b4d4f3c7af8fe7ccc63e4f92626b836ccb2cdbbcfacf88c13ed",
+  "springs": 2,
+  "A": "6a3dbc071206fb3f6cdaa52d5263750d46807f2afc47bb2fd8be5aa6d4ae18c4",
+  "W": "efe429bcc9bff85b37a21bba7d75f6e7cfc55f5e890823544db00a7147dbca00",
+  "H0": "6274fb20c9f13915d03468de2e33dd2a7efb6161c0e2dd94e0bc149b97cfed1d",
+  "pad": [
+    96,
+    3072,
+    128
+  ],
+  "geometry": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "centers": "d2df85f01550b3f3ef6d4d1021d526410b5bdef333108c8922fb769138a1d0f5",
+  "bank": {
+    "run": "47494052375",
+    "case": "contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256",
+    "source_sha": "742f67f0c388e9f28975c021c4f5cfa6ee6efbfe",
+    "receipt_path": "results/runs/47494052375/extension-1-contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256/run.json",
+    "receipt_sha256": "14a49bdb8891b13fc20828bef63d14a9c787004a4557702d10fa64739dace01f",
+    "producer_solver_step": "success",
+    "artifact_id": 15924977513,
+    "zip_bytes": 5311940,
+    "zip_sha256": "6215c683006b907b5bbb7bd7009ae3a7eea7cfde3aa7527841844a36a1292e0f",
+    "index_sha256": "40013ab1187d32b9ec75486d813cfa1ddba2a53bf7e178a91cd7f4a70f7a8ffa"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "contact-H040-soft-free-after-actual30-replay-own-25-bands-to-first-return",
+  "script": "contact_H040_lower_free_measured_prefix_registered_inner_pads_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H040_soft_free_A_original_penalty_repr_4f20805d.json",
+    "--registration-sha256",
+    "9225340cc2504990c825b47c2039ea78238e9cd7686edff73f079abb8851a19b",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H040_soft_free_actual_first_return_measured_resume_4f20805d.json",
+    "--resume-sha256",
+    "59af92848ea329ac0dd638582793740a6bdb21cd0397d39dffcc45247dbfc786",
+    "--weight-plan",
+    "{task}/parameters/contact_H040_lower_free_measured_prefix_registered_inner_pads_4f20805d.json",
+    "--weight-plan-sha256",
+    "3b92f2556bb29c4851231816faee323b19eda3de4f3495e0b8f8d1b7bb7fb385"
+  ]
+}
