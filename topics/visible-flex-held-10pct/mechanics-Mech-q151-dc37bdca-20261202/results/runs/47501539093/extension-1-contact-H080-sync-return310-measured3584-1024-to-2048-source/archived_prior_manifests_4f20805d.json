@@ -1,0 +1,8 @@
+{
+  "source_commit": "f2593eb21ef3ab3c39fcb33dc3c05376dd8e2736",
+  "retained_current_manifest": "results/runs/47501539093/extension-1-contact-H080-sync-return310-measured3584-1024-to-2048-source/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1791,
+  "tracked_directory_before_bytes": 198530649,
+  "registry_sha256": "31003d29ec092c317c529504c19397f325bb8bb64bc94c40b67babdf3eeaa3d9"
+}
