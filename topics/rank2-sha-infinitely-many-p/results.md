@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1153（已证明）**　[同一 Toda 多项式的复处高度与扣除各处整除后的二次预算](results/R1153-the-exact-archimedean-and-net-quadratic-budget-of-theta-toda.md)。原 $A_N$ 的系数上界为 $K^N(4\gamma)^H\prod_{j<N}j!$，$H=N(N-1)/2$。按同一单位模型扣去 R1150–R1152 的普通、固定与惰性因子后，净预算的剩余二次系数有显式表达；即使再计 $7,13$ 的普通下界，该上界的二次系数仍严格为正。实际原始系数高度及中央特化可另有抵消。
+
 - **R1152（已证明）**　[原 theta Toda 在固定素数及所有惰性处的内容因子](results/R1152-the-fixed-and-inert-content-of-the-actual-theta-toda-polynomials.md)。三条实际来源在 $2$ 处均有完整双阶乘整除，在 $3$ 处逐项精确满足 $v_3([z^{\epsilon+6j}]U)=-j-v_3(j!)$。双侧 Hasse 导数给出每个多项式系数在 $3$ 与所有惰性 $q\ge5$ 的有限阶估值下界；单位模型每个好惰性处至少支付 $N^2/(q^2-1)+o_q(N^2)$，$17\mid34$ 使该处进一步加强。转回原曲线只计一次齐次因子。
 
 - **R1151（已证明）**：[原 theta Toda 的惰性退化、两层 Smith 因子及真正中央连续窗](results/R1151-the-inert-smith-layers-and-actual-central-minors-of-theta-toda.md)。普通基线、每个惰性 $q>17$ 的 $A_{q^2}\equiv-f^{q^2}\bmod q$ 及前 $q^2$ 阶的 content 单位均完整证明。原第六子序列的模 $q,q^2$ 最后非零位置给所有大 Hankel 方阵的前两 Smith 层；另一个移动连续窗保真正 $[z^{q+1}]S$，真实 whole 失败额外给一或两位。兼容素数集的同一非零窗口也已构造，但 CRT 中心的高度费用仍在。

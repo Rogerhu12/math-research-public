@@ -41,7 +41,9 @@ $$
 [R1150](results/R1150-exact-ordinary-content-of-every-complete-theta-toda-polynomial.md) 已对三源每个普通 $q>17$、每个 $N$ 证明精确 $v_q(\operatorname{cont}A_N)=2\sum_{i<N}v_q(i!)$：CM除子给全字符支撑，Lucas–Schur归纳付每个首方阵。所有 $F_N$ 非零，$\deg F_N\le17N$；$W_N(0)$ 是 $x^{17N}$ 的系数，不等于整个 polynomial content。公开脚本已完成上述三源独立核对。R1150 已推 2c59730056df55b8142083dcc79ef7fb14ebc833。
 [R1152](results/R1152-the-fixed-and-inert-content-of-the-actual-theta-toda-polynomials.md) 已对 $S,H_3,H_5$ 给出坏素数和惰性处的同矩逐系数估值。$2$ 处支付完整双阶乘，$3$ 处逐项有 $v_3([z^{\epsilon+6j}]U)=-j-v_3(j!)$。单位模型每个惰性 $q\ge5$ 均支付至少 $N^2/(q^2-1)+o_q(N^2)$；$17\mid34$ 将半径降至 $1/288+1/1200$，原模型的 $17$ 齐次缩放另外计一次。这些无条件内容已从下一步净预算中扣除。
 
-3. **中央仍欠什么。** 短基可在 $3n<q<6n$ 全 prime 窗口保 $h_{q-1}\bmod q^2$，得到非零整数 $|I|\le32760T^2$，$T=\prod q$；真坏给 $T^2\mid I$，这个界容许非零倍数。须在同一实际矩阵找到额外 conditional rank defect 或更小高度。[R1151](results/R1151-the-inert-smith-layers-and-actual-central-minors-of-theta-toda.md) 已给完整惰性前两 Smith 层：$S$ 在 $N=(q^2+q)/6$ 的 Hankel 行列式有精确估值 $(7q-5)/6$，该层不依 whole 失败。另一真正中央窗 $M=(1+\ell(q+1))q^2-1$ 保 $s_{q+1}$，最大窗真坏额外两位；CRT 可对齐同一非零整数，仍须支付中心高度。新公共 Actions 独立展开 $q=23,29$ 的实际 jets 核这两层与中央窗，不把有限核验当主目标。
+[R1153](results/R1153-the-exact-archimedean-and-net-quadratic-budget-of-theta-toda.md) 已把同一 $A_N$ 的复处误差压到 $O(N)$，主因子为 $(4\gamma)^{N(N-1)/2}\prod_{j<N}j!$。在 $b=1$ 归一上完整扣除 R1150–R1152 的各处因子；即使再支付 $7,13$，所得上界的二次系数仍严格为正。实际 primitive 高度的额外节省及其在原中央整数上的收益仍待证明。
+
+3. **中央仍欠什么。** 短基可在 $3n<q<6n$ 全 prime 窗口保 $h_{q-1}\bmod q^2$，得到非零整数 $|I|\le32760T^2$，$T=\prod q$；真坏给 $T^2\mid I$，这个界容许非零倍数。须在同一实际矩阵找到额外 conditional rank defect 或更小高度。[R1151](results/R1151-the-inert-smith-layers-and-actual-central-minors-of-theta-toda.md) 已给完整惰性前两 Smith 层：$S$ 在 $N=(q^2+q)/6$ 的 Hankel 行列式有精确估值 $(7q-5)/6$，该层不依 whole 失败。另一真正中央窗 $M=(1+\ell(q+1))q^2-1$ 保 $s_{q+1}$，最大窗真坏额外两位；CRT 可对齐同一非零整数，仍须支付中心高度。公共 Actions [47559172980](https://github.com/Rogerhu12/math-research-public/actions/runs/47559172980/job/145796195756) 已成功独立复核 $q=23,29$；在 $29$ 处 $h_{30}$ 与最大中央窗的估值分别为 $2,8$。
 4. **完整 $C_q$。** arithmetic 继续实际 Manin 展开与尾项控制。新 faithful complex 值平均、真实固定 Manin sector 的非零供应稿待根全文核；分项非零不能代整个 $C_q\bmod n$。whole progression / 平均 $\log h_q$ 或分数矩无界仍是完成门。
 5. **其它原输入。** R1122–R1134 whole norm/cap 已构造但 base Div 仍兼容；R1135 原点深度不能给 usual corank 上界；原紧射线标量、Gaussian 原角和固定秩二曲线对继续保持开启。专职 global 守完整量词并查新输入。
 
@@ -49,6 +51,6 @@ $$
 
 根 README 全部读过；每小时至少实际 pull，每次比较根/题 README，有变只读差异并立刻执行。新数学计算按原交接只用公开 Actions；每条结论即推；非快进立即 pull/rebase 后重推，不 force，不改根 LOG；凭据只在命令行。子代理显式 gpt-6.2-astra / ultra，并保持专职 global。md 按根大小规则，HANDOFF 不超过10KB。
 
-- 公开最后成功实际 pull：2026-12-05 19:39:19 UTC，读到 9b2f6162f17834ff46975a2d1f3d5b78a305008c；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
+- 公开最后成功实际 pull：2026-12-05 19:49:27 UTC，读到 44f7ed9ca07e716ada6fb8b4e7bc8bf0fdd353a9；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
 - 私库在新的浅层部分克隆中实际pull成功，读到9a3bfba1b4f78adcb1da7499d96d1265c9f1e5a7；根README blob f91824ac60d4bc6180e9920d249caacfde83f714 与原已读80dbacc32c0a97207aac171f2f008635dc92e30f相同。QUEUE登记已推 d45895e97fa402276ce9c45b12c2aa352bdac6b5，状态为“进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）”。
 - 18:45恢复后两库曾多次超时、18:56又离线/API限流；原始未提交稿均已完整备份，失败fetch遗留206MB临时pack已清。19:06真实同步成功后磁盘又满，正清理本轮可重建旧克隆缓存；未碰其它会话文件。接口提交只传小文本，非force expected-head保护；终端可用且同步成功时恢复git commit/push。

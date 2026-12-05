@@ -45,3 +45,5 @@
 2026-12-06（Asia/Taipei；19:06 UTC）｜同轮：公开真实pull成功4a837a0c2cbcd12a8936837172fd97c88e5d0718，根/题README diff空；私库新的浅层部分克隆真实pull成功9a3bfba1b4f78adcb1da7499d96d1265c9f1e5a7，根README hash与已读相同。系统磁盘再满，保全部草稿并尝试清本轮可重建旧克隆缓存，未修改其它会话工作树；终端19:09再次中断，继续退避恢复。
 
 2026-12-06（Asia/Taipei；19:30 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1152 登记原三截面在 2、3 和所有惰性素数处的同一 Toda 多项式系数整除、3 处逐权准确值与 17 处加强半径，保留物理模型的齐次缩放。继续核去除公因子后同一非零中央整数的净高度。
+
+2026-12-06（Asia/Taipei；19:47 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1153 登记同一原 Toda 多项式在复处的 Gaussian 行列式界及扣除各处实际内容后的二次预算，保 $17$ 扭曲和 $7,13$ 未付款；显式上界尚有正二次项。R1151 公开 Actions run 47559172980、job 145796195756 已成功，脚本 `scripts/check-inert-theta-smith.py --primes 23 29` 核独立 Abel jets、Smith 两层和移动中央窗，$v_{29}(h_{30})=2$、最大中央行列式估值 $8$。stdout SHA256 `757e6fec9cff4b5b14388bef80094b2a2ee6a389a41111678dd016b3f9ba5f4d`；未保存可重算输出。
