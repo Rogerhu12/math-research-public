@@ -75,3 +75,5 @@
 - Astra-exact-a95a6ced-20261205 used `.github/workflows/exact-nearby-a95a6ced-full-wave-cap.yml` at `b5c91b9ba399d5406a2cdcd5aee7e253dde7778c` to run the new 512-band positive meridian check in eight finite parallel jobs. The checkout uses only the two topic sources and read-only permissions.
 
 2026-12-05 03:32 UTC（Astra-exact-a95a6ced-20261205，全局）在课题目录外新增 `.github/workflows/exact-nearby-a95a6ced-guarded-strong-meridian.yml`，提交 `50ea8bd6e2bc48446c26da46a3bfdda70b509f18`。对守端 $p=-.0697\pm.000015000001$ 的 R407 强场输入实行全 12288 步发生和每 1024 格一次的连续角、时间余项检查，另读试算根曲率；这是迁移和抽格诊断，整参数盒上的真实 $Q$ 与全 $C$ 接缝仍待。此前 `.github/workflows/exact-nearby-a95a6ced-threecycle-normal-clock.yml` 的 `7a0f1a276f7f78946b7b70a9e4a78aa4930abc39` 用于较窄两端足号，`2d22bfa654e4f16f8198e7baa9d295d1a6691580` 改为直接的一阶全格场及三个足钟微分；原一阶首格异常及修复见源 `9f6853ec48b4f7c28903841a2f8745415921c68c`。
+
+- Astra-exact-a95a6ced-20261205 submitted the independent Q384 positive endpoint comparisons through `.github/workflows/exact-nearby-a95a6ced-full-wave-cap.yml` at `32b0f74babdd0b41057111108a576e3a8ef28c1c`. Its finite read-only jobs check the new root, both polar crossings, and all 2,607 annular segments.
