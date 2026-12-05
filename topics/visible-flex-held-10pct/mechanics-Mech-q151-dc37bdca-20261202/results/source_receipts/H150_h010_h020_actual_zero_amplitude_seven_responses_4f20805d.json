@@ -1,0 +1,210 @@
+{
+  "source_registration": {
+    "matched_degree": 45,
+    "amplitude_mm": 0,
+    "phase_sine_mm": 0,
+    "primary_source": "G5/128",
+    "max_adjacent_relative": 0.02,
+    "cases": [
+      {
+        "thickness_mm": 0.1,
+        "canonical_record_form": "corrected_face",
+        "canonical_point": [
+          "results/runs/47450905019/extension-1-H010-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/boundary_event.json",
+          "bccf13960be26790e2c3a94418c1876a4e695b58480af93c918cf0010dfabd5b"
+        ],
+        "canonical_x_sha256": "79d4cbdca9e3b053d4f62275041962f20e36fcc3098c06e7d350a6dc95f81bd8",
+        "original_table": [
+          "results/H150_h010_L2_125_actual_zero_connections_4f20805d.csv",
+          "43b2fea587012011591f285f89917d6da712e6885f58d94836887e1ce1b3ff28"
+        ],
+        "original_table_registration": [
+          "results/H150_h010_L2_125_actual_zero_connections_4f20805d.json",
+          "750268a46f52acfae4194fa38b22921a71aedfb4b24c5df300f923e14d22421c"
+        ]
+      },
+      {
+        "thickness_mm": 0.2,
+        "canonical_record_form": "accepted_phase_boundary",
+        "canonical_point": [
+          "results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/output/points/cycle_009/point_result.json",
+          "ccf05c557d75081f3cb8f7f7940b061efd54db44e0e82daf5468cf20333af2e0"
+        ],
+        "canonical_x_sha256": "6cab813f4a45a21047799873d307b1286c08ffe094757e432215c6434732082a",
+        "original_table": [
+          "results/H150_h020_L2_125_actual_zero_connections_4f20805d.csv",
+          "eb21773f1239f0d897b13cad9931f04fc465e17fb9049219f344358dd522712e"
+        ],
+        "original_table_registration": [
+          "results/H150_h020_L2_125_actual_zero_connections_4f20805d.json",
+          "d7d0d9fc96885ec8cec6ae1b6eed60cdc0209bddd99fce46f503c5585a087cc6"
+        ]
+      }
+    ]
+  },
+  "source": "Both original G5 angular grids have 128 points.",
+  "rows": [
+    {
+      "h_mm": 0.1,
+      "measured_angle_deg": 45,
+      "F15_space": "L2 K57 meridian, M5, F15",
+      "F15_source_rule": "G5/128",
+      "F15_field_sha256": "9b3afe4119e8c378514a01ceffa0b41fd559b2db222dd6c19ddf6ee9a742b61e",
+      "canonical_field_sha256": "79d4cbdca9e3b053d4f62275041962f20e36fcc3098c06e7d350a6dc95f81bd8",
+      "F15_CS_mm": [
+        -3.892972768395539e-16,
+        0
+      ],
+      "canonical_CS_mm": [
+        -2.8187261898882276e-16,
+        7.105427357601002e-15
+      ],
+      "responses": {
+        "total_J": {
+          "F15": 0.000215648344129045,
+          "canonical_F5": 0.00021564822237290167,
+          "absolute_difference": 1.2175614333485678e-10,
+          "relative_to_abs_canonical_F5": 5.646053651409864e-7,
+          "passes_2pct": true
+        },
+        "membrane_J": {
+          "F15": 0.0000014567196367292168,
+          "canonical_F5": 0.0000014567525235709457,
+          "absolute_difference": 3.288684172890081e-11,
+          "relative_to_abs_canonical_F5": 0.000022575448606936412,
+          "passes_2pct": true
+        },
+        "bending_J": {
+          "F15": 0.0002141916244923158,
+          "canonical_F5": 0.00021419146984933072,
+          "absolute_difference": 1.5464298507646308e-10,
+          "relative_to_abs_canonical_F5": 7.219847979251649e-7,
+          "passes_2pct": true
+        },
+        "quadrature_mid_abs": {
+          "F15": 0.00012994813421628366,
+          "canonical_F5": 0.00013021228246939834,
+          "absolute_difference": 2.641482531146825e-7,
+          "relative_to_abs_canonical_F5": 0.002028597057860198,
+          "passes_2pct": true
+        },
+        "quadrature_exterior_abs": {
+          "F15": 0.0008664020134363968,
+          "canonical_F5": 0.0008670296657012223,
+          "absolute_difference": 6.276522648254908e-7,
+          "relative_to_abs_canonical_F5": 0.0007239109452130087,
+          "passes_2pct": true
+        },
+        "quadrature_interior_abs": {
+          "F15": 0.0008204408277554512,
+          "canonical_F5": 0.0008204843952036242,
+          "absolute_difference": 4.356744817300348e-8,
+          "relative_to_abs_canonical_F5": 0.0000530996670109626,
+          "passes_2pct": true
+        },
+        "maximum_surface_abs": {
+          "F15": 0.0008664020134363968,
+          "canonical_F5": 0.0008670296657012223,
+          "absolute_difference": 6.276522648254908e-7,
+          "relative_to_abs_canonical_F5": 0.0007239109452130087,
+          "passes_2pct": true
+        }
+      },
+      "all_seven_within_2pct": true,
+      "C_reaction_N": {
+        "F15": 2.7085893935018946e-7,
+        "canonical": 1.843064199572188e-7,
+        "absolute_difference": 8.655251939297066e-8
+      },
+      "existing_45deg_stability": {
+        "G3": {
+          "dimension": 3002,
+          "classification": "positive",
+          "lambda_min": 0.0002735619435120591
+        },
+        "G5": {
+          "dimension": 3002,
+          "classification": "positive",
+          "lambda_min": 0.00027356194352688517
+        }
+      }
+    },
+    {
+      "h_mm": 0.2,
+      "measured_angle_deg": 45,
+      "F15_space": "L2 K57 meridian, M5, F15",
+      "F15_source_rule": "G5/128",
+      "F15_field_sha256": "cac9b78566e32c02def08285cda0cba343c535d723b8ecd545424ec15c5c8c2d",
+      "canonical_field_sha256": "6cab813f4a45a21047799873d307b1286c08ffe094757e432215c6434732082a",
+      "F15_CS_mm": [
+        8.073891823069567e-16,
+        0
+      ],
+      "canonical_CS_mm": [
+        1.3173352390965187e-19,
+        -7.105427357601002e-15
+      ],
+      "responses": {
+        "total_J": {
+          "F15": 0.0017029872321208106,
+          "canonical_F5": 0.0017029854175747462,
+          "absolute_difference": 1.8145460644030525e-9,
+          "relative_to_abs_canonical_F5": 0.0000010655088679427344,
+          "passes_2pct": true
+        },
+        "membrane_J": {
+          "F15": 0.00002117166887778863,
+          "canonical_F5": 0.000021173382311063682,
+          "absolute_difference": 1.713433275051337e-9,
+          "relative_to_abs_canonical_F5": 0.00008092392844368661,
+          "passes_2pct": true
+        },
+        "bending_J": {
+          "F15": 0.001681815563243022,
+          "canonical_F5": 0.0016818120352636826,
+          "absolute_difference": 3.527979339440837e-9,
+          "relative_to_abs_canonical_F5": 0.0000020977251116458465,
+          "passes_2pct": true
+        },
+        "quadrature_mid_abs": {
+          "F15": 0.00026699873331373456,
+          "canonical_F5": 0.00026757020558602305,
+          "absolute_difference": 5.714722722884881e-7,
+          "relative_to_abs_canonical_F5": 0.002135784404832628,
+          "passes_2pct": true
+        },
+        "quadrature_exterior_abs": {
+          "F15": 0.0018181305524313939,
+          "canonical_F5": 0.0018184989967264995,
+          "absolute_difference": 3.6844429510563687e-7,
+          "relative_to_abs_canonical_F5": 0.0002026090175297746,
+          "passes_2pct": true
+        },
+        "quadrature_interior_abs": {
+          "F15": 0.0016741819079215963,
+          "canonical_F5": 0.0016746029510317057,
+          "absolute_difference": 4.2104311010946437e-7,
+          "relative_to_abs_canonical_F5": 0.0002514286206470997,
+          "passes_2pct": true
+        },
+        "maximum_surface_abs": {
+          "F15": 0.0018181305524313939,
+          "canonical_F5": 0.0018184989967264995,
+          "absolute_difference": 3.6844429510563687e-7,
+          "relative_to_abs_canonical_F5": 0.0002026090175297746,
+          "passes_2pct": true
+        }
+      },
+      "all_seven_within_2pct": true,
+      "C_reaction_N": {
+        "F15": -0.0000019232671105115492,
+        "canonical": 0.000005840302812772693,
+        "absolute_difference": 0.000007763569923284242
+      },
+      "existing_45deg_stability": null
+    }
+  ],
+  "scope": "The comparison covers seven measured responses at this shared double-zero control. Each thickness uses its independently measured fields. The physical charts change meridional, azimuthal and phase displacement coordinates together. Phase-path stability and positive amplitudes are assessed separately.",
+  "new_equilibrium_solves": 0,
+  "new_source_integrals": 0
+}

@@ -1,0 +1,43 @@
+{
+  "matched_degree": 45,
+  "amplitude_mm": 0,
+  "phase_sine_mm": 0,
+  "primary_source": "G5/128",
+  "max_adjacent_relative": 0.02,
+  "cases": [
+    {
+      "thickness_mm": 0.1,
+      "canonical_record_form": "corrected_face",
+      "canonical_point": [
+        "results/runs/47450905019/extension-1-H010-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/boundary_event.json",
+        "bccf13960be26790e2c3a94418c1876a4e695b58480af93c918cf0010dfabd5b"
+      ],
+      "canonical_x_sha256": "79d4cbdca9e3b053d4f62275041962f20e36fcc3098c06e7d350a6dc95f81bd8",
+      "original_table": [
+        "results/H150_h010_L2_125_actual_zero_connections_4f20805d.csv",
+        "43b2fea587012011591f285f89917d6da712e6885f58d94836887e1ce1b3ff28"
+      ],
+      "original_table_registration": [
+        "results/H150_h010_L2_125_actual_zero_connections_4f20805d.json",
+        "750268a46f52acfae4194fa38b22921a71aedfb4b24c5df300f923e14d22421c"
+      ]
+    },
+    {
+      "thickness_mm": 0.2,
+      "canonical_record_form": "accepted_phase_boundary",
+      "canonical_point": [
+        "results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/output/points/cycle_009/point_result.json",
+        "ccf05c557d75081f3cb8f7f7940b061efd54db44e0e82daf5468cf20333af2e0"
+      ],
+      "canonical_x_sha256": "6cab813f4a45a21047799873d307b1286c08ffe094757e432215c6434732082a",
+      "original_table": [
+        "results/H150_h020_L2_125_actual_zero_connections_4f20805d.csv",
+        "eb21773f1239f0d897b13cad9931f04fc465e17fb9049219f344358dd522712e"
+      ],
+      "original_table_registration": [
+        "results/H150_h020_L2_125_actual_zero_connections_4f20805d.json",
+        "d7d0d9fc96885ec8cec6ae1b6eed60cdc0209bddd99fce46f503c5585a087cc6"
+      ]
+    }
+  ]
+}

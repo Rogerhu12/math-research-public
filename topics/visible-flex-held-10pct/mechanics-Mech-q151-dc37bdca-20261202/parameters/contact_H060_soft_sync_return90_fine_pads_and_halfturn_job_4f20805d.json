@@ -1,0 +1,22 @@
+{
+  "name": "contact-H060-soft-sync-return90-real-634-fine-pads-and-mapped-free270",
+  "script": "contact_H060_soft_sync_return90_fine_pads_and_halfturn_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H060_soft_sync_return90_fine_pads_and_halfturn_4f20805d.json",
+    "--registration-sha256",
+    "168bd4993ee86af0f518e025edc738e33256a197b5e925b42266e0060e5b4ca9",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}
