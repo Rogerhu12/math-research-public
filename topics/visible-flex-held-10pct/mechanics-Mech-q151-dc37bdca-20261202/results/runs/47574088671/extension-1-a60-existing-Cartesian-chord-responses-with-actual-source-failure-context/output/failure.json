@@ -1,0 +1,74 @@
+{
+  "type": "ValueError",
+  "message": "Old physical coordinate has no recorded Hessian entries",
+  "context": {
+    "stage": "saved Cartesian tangent and two actual control lifts",
+    "completed": [],
+    "file": "a60_released_chord_two_control_response_at_middle_and_saddle_4f20805d.py",
+    "archive": 15919805973,
+    "role": "middle",
+    "rule": "G3",
+    "state": "35d440addd6f285b17739b2cd55de922f65dd3afc412fd152328a513ffd1418e",
+    "original_x": "f9f16d356c2e6ae583c38cbcb9b84d5c40a505ff4f9a5aebdf256e8de99a0929",
+    "shape": [
+      3745
+    ]
+  },
+  "traceback": [
+    {
+      "file": "a60_released_chord_response_with_original_failure_context_4f20805d.py",
+      "line": 63,
+      "function": "main",
+      "statement": "original.main()"
+    },
+    {
+      "file": "a60_released_chord_two_control_response_at_middle_and_saddle_4f20805d.py",
+      "line": 243,
+      "function": "main",
+      "statement": "out['fields'][role]=read_archive(z,role,reg,p,data['physical'],branch,pair)"
+    },
+    {
+      "file": "a60_released_chord_response_with_original_failure_context_4f20805d.py",
+      "line": 39,
+      "function": "archive",
+      "statement": "return original_archive(z,role,*rest)"
+    },
+    {
+      "file": "a60_released_chord_two_control_response_at_middle_and_saddle_4f20805d.py",
+      "line": 205,
+      "function": "read_archive",
+      "statement": "results[label]=read_field(z,entries[label],role,label,plan,physical,common,results.get('G3'))"
+    },
+    {
+      "file": "a60_released_chord_response_with_original_failure_context_4f20805d.py",
+      "line": 43,
+      "function": "field",
+      "statement": "row=original_field(z,entry,role,label,*rest)"
+    },
+    {
+      "file": "a60_released_chord_two_control_response_at_middle_and_saddle_4f20805d.py",
+      "line": 162,
+      "function": "read_field",
+      "statement": "out = response(H,g,np.vstack((gauge,c)))"
+    },
+    {
+      "file": "a60_released_chord_response_with_original_failure_context_4f20805d.py",
+      "line": 55,
+      "function": "response",
+      "statement": "result=original_response(H,g,rows)"
+    },
+    {
+      "file": "a60_released_chord_two_control_response_at_middle_and_saddle_4f20805d.py",
+      "line": 52,
+      "function": "response",
+      "statement": "require(np.all(largest > 0), 'Old physical coordinate has no recorded Hessian entries')"
+    },
+    {
+      "file": "receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+      "line": 23,
+      "function": "require",
+      "statement": "raise ValueError(message)"
+    }
+  ],
+  "existing_files": []
+}
