@@ -5149,6 +5149,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47435091859/extension-34-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "abca9f46270d93cf3cd8422449360b88118a8e68415662c221af0c5c8f3907e8",
+      "git_blob": "e12cc185354e4514e196f28a4d07dab29a2d6e2f",
+      "source_commit": "b516a8b753ac736811fcf88883e13f6fe6ba3ac4",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47435091859/extension-4-rules-refresh/run.json",
       "bytes": 1428,
       "sha256": "3ce8497cdfb5389d6b7636e1b573ed7db660d71161931bf02052f947e652ba35",
@@ -6731,6 +6739,14 @@
       "git_blob": "5f5ae2966a327e7d907a55d7d155eaffd410237f",
       "source_commit": "df0ee8d27b7b52cfddea9e428f1bcc84df838d74",
       "producer_script": "read_H010_registered_73_control_plots_from_small_archive_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47550075227/extension-1-a90-read-continued-upper-flank-of-negative-thinner-wall-minimum/run.json",
+      "bytes": 1758,
+      "sha256": "909047c38a03c35daad70611b98d3b760a83b9cd86f3070f7043e0fcf8f4b4df",
+      "git_blob": "8ff940cdbf146f6e3ebf22cb4a562319e1a17c6d",
+      "source_commit": "b516a8b753ac736811fcf88883e13f6fe6ba3ac4",
+      "producer_script": "read_a90_actual_thinner_wall_continued_upper_flank_4f20805d.py"
     }
   ]
 }

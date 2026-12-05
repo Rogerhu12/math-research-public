@@ -1,0 +1,8 @@
+{
+  "source_commit": "b516a8b753ac736811fcf88883e13f6fe6ba3ac4",
+  "retained_current_manifest": "results/runs/47550075227/extension-1-a30-read-measured-continued-high-minimum-and-common-parent-barrier/run.json",
+  "selected_count": 2,
+  "removed_original_bytes": 3187,
+  "tracked_directory_before_bytes": 197229628,
+  "registry_sha256": "928ff6a45e285aeb53e32106984089e6c92baa65ac8bc282b8f87f8be048bfac"
+}
