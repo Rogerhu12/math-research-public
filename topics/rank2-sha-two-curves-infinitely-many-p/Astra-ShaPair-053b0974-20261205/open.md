@@ -120,3 +120,7 @@ BSW/BF已刊CM范围包括当前moving系数域及inert研究p。actual A′直�
 ## R61：未平滑的原逆矩
 
 两原V的真实全位预算、同一外幂斜率及首圈natural boundary已经确定。一次固定b的真Mellin平滑同时给globally bounded、同F₃结构和两行DA独立，故不能从这些性质本身推出原分母支撑无限。需利用未平滑的首pole，等价地原平滑measure的unit x⁻¹矩，且保每个新Borel除阶乘的真实有限位成本。
+
+## R62：完整两角global混矩
+
+任意eligible q₁,q₂上的原Z₁₂=ΣabY(a,b)（在真实E_d^(−311)(L₁L₂)/p）非零足够；母bad p使所有这些global类为零。它保同一negative quartic test，非独立的两次试验，亦不是普通Brandt矩阵乘积。下一输入是实际relative Frobenius在一个导子处的finite/singular比较，须让old weights与映射一起conjugate；正一标首矩的互反标量/其非零仍须证明。

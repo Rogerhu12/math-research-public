@@ -45,6 +45,8 @@
 
 - R61两真V的精确Gevrey type、heat首圈及DA独立已付；同一2×2外幂ordinary两annuli斜率与arch主项均确定。一次原Mellin平滑可无条件全整并保DA独立；所需信息仍是未平滑首pole/原unit x⁻¹矩，未得NV。
 
+- R62真双星global Z₁₂=ΣabY(a,b)∈E_d^(−311)(L₁L₂)/p已付；非零⇒母Sha[p∞]=0。任意双eligible q的全部mixed方向len双Sha=2d−2；bad母使全Z为0，非零Z给全d=1与混角L/L′非零。仍缺Z的NV。
+
 ## 当前路线与未付处
 
 R57原largefactor供给与R59实际quartic fibre已齐；R59直接在A′用全BSD商保period/Reg/Tam，绕开moving Cartan指数比较。现在几何路线的准确缺口是无穷p某原d_{p,q}=0，或其真local modp² S≠0。同p所有达标q的global零index由同一原Sha[p]控制，不能按独立试验计数。
@@ -55,7 +57,7 @@ R57原largefactor供给与R59实际quartic fibre已齐；R59直接在A′用全B
 
 09:34–09:38 UTC终端恢复，旧cwd已消失；在同路径重新depth1/tree:0部分克隆两库并真实pull main成功。公根/题面/私根blob均未变。此前终端502期间API CAS不记作pull。09:54 UTC环境再次reconnecting，终端收尾报告network approval取消；远端核R46精确子式已推、全窗补篇未推，按根8/17改fresh-head CAS保存。恢复后不重推旧R7或11f18dcc补篇。10:39、11:04、11:25、12:09、12:43及12:54重试仍502。12:58再次恢复但cwd消失，13:01已重建partial clones并真实pull两库，三规则blob仍同；此前API不记pull。12:46评论secondary limit已退避，12:56补发成功。
 
-- public_read_commit: 46526c55810fdeb757a371a78eeabc88fa70d105
+- public_read_commit: d764b61458a0353b239f808293ebe7bcf3906c54
 - private_read_commit: ef73c2a2e321f9da7f182af59ce7179652917eec
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

@@ -13,3 +13,7 @@ root全文审R60实际远端r第一矩及其Kummer下降、完整p² translation
 ### 2026-12-05 13:12 UTC — R61 exact heat transforms and one genuine exterior vector
 
 root完整审45357f1b与a59b6170；亲读Nesterenko1996原刊p1321 Cor4/5（原链接失效后由期刊PDF按钮取新原文，并核图像中的beta公式）。逐核原theta multiplier、Gaussian divisor sum、全部首圈Poisson cusp、native/invariant transform的Volterra互逆，以及非线性首边界卷积分割。global独立审末节，修‘finite differential-field transcendence degree’为‘finite ordinary transcendence degree’，没有把diff.trdeg=2误作无限。再独核同一2×2 Plücker向量ordinary前两annuli与真arch峰窗，保D_m实际分母及固定b平滑反例的unit inverse moment。R60已原生pull--rebase重试3次成功推433be9e170b54ac30622fa46665addbfec54293f，最后读公0c4e310f16b629854ca3e50cbdc046256ba4007a；评论#85/#84/#86 7438494784/7438494968/7438495177。主目标仍未解决，继续真实首混矩与原逆矩。
+
+### 2026-12-05 13:15:05 UTC — R62 arbitrary two-conductor mixed moment
+
+root完整审c7863f5e，global逐式独审通过。独核h_- transport/τ^-、fullC_p²双星、两个mixed root signs、完整q₁q₂局部ratio、总Tam p⁴及direct norm-kernel Reg/period，得2d−2。母strict两q维≥w给bad⇒d≥2（不借未证Sha parity），真实模p二次有限差分及零marginals给同一global Z=0；反向Z≠0迫每h d=1。任何finite checker是充分检测，不取代global NV。正研究physical Frobenius下共轭old test的finite/singular互反，其结果未提前登记。R61已推34eafdf328d026270054e7049caeef56f49cc2ee。

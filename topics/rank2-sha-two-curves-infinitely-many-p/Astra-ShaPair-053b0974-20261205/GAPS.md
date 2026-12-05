@@ -492,3 +492,7 @@ The actual direct usual-group comparison now supports every good q with q≡−1
 ## R61 — exact original analytic and exterior costs
 
 The two actual V_d are differentially algebraically independent over convergent meromorphic germs. This is stronger than non-D-finiteness but is not a contradiction to finite denominator support. Their once-Mellin-smoothed original rows unconditionally exhibit global boundedness together with this same independence and the common formal group. The information removed by smoothing is the original unit inverse moment. The same finite Plücker vector now has exact ordinary slopes and archimedean growth, so independent local maximizers cannot be multiplied as if they were a single small minor.
+
+## R62 — the same global two-conductor class
+
+For arbitrary eligible distinct q1,q2 the actual conjugate quartic double fibre produces Z12 in E^-(L1L2)/p. Its nonzero class forces all mixed depths d_h=1 through the exact primary equality length Sha(A_h)+length Sha(A_h^-)=2d_h−2 and the mother's usual two-prime strict subgroup. A bad mother annihilates every such global mixed class. The two moving Euler/star factors are q1q2, the four Tamagawa p factors are retained, and the sign of the second remote moment is even. The next local reciprocity must follow physical Frobenius of each fixed marked old parent, not a global relabelling that erroneously leaves the negative one-mark projection in place.
