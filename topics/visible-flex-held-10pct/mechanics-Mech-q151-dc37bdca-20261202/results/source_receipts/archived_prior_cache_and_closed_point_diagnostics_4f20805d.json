@@ -1403,6 +1403,293 @@
       "git_blob": "c6a1e20779f2c835f78b59e32381db04fcde8d20",
       "sha256": "a7000e96035f8e5bc0126673c9caba1a095d11b77a6ccec80b02cc80b25c8a25",
       "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47391155818/extension-1-H060-five-actual-half-fields-measured-joint-material-strided-resume/output/geometry_cache.json",
+      "bytes": 1646,
+      "git_blob": "f67136d40ae99940954263b64894df9671f59f58",
+      "sha256": "64915b1e84eadb9ad3b0bf4b5e635315b5b3584afb913c9fa22bfb89babaec8d",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47398254849/extension-1-fold-a45-fixed-positive-wall-actual-force-minimum-and-flanks-at-M9-plus24/output/fixed_geometry_cache.json",
+      "bytes": 1778,
+      "git_blob": "c056dceaadec4edbd697e046a6013f50d15b545a",
+      "sha256": "dc652c437ee0c5417a39f07fc136deef1d53e9ef657c629656d4d80b640e1fc8",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47414895521/extension-1-fold-a30-fixed-positive-wall-actual-local-force-minimum-and-flanks/output/fixed_geometry_cache.json",
+      "bytes": 1777,
+      "git_blob": "a7fa48002453c41675a56b9fb8a67e4d45b53e1b",
+      "sha256": "7973082badbc4acf581ed50b4e39391afb5a1e6b4866c16d0c86ca307e523f0f",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47418396785/extension-1-D150-five-actual-half-amplitudes-24-material-directions-corrected/output/geometry_cache.json",
+      "bytes": 1656,
+      "git_blob": "5ac39a9bcc10b0c80d32e4eeb69f105b67288a1a",
+      "sha256": "c742246ac60be2503820f71a690d5b924c0455691f0b601d16ef1ca8ef45cfb0",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47419213137/extension-1-H150-h080-five-actual-half-amplitudes-24-material-directions-corrected/output/geometry_cache.json",
+      "bytes": 1649,
+      "git_blob": "0c33ac560ce86a43a676ce6c0512de1e3dd2cdb3",
+      "sha256": "854ac547896ab36b0f6adb2c1bae978210c88c001bc3daa9be5ccf3e1e995a1a",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47428008708/extension-1-H150-h010-five-actual-half-fields-physical-source-metric-replay/output/geometry_cache.json",
+      "bytes": 1645,
+      "git_blob": "a6561260fb858b990f76752e001b01731a6cdfe9",
+      "sha256": "a442a57c1d2f2b4c57f1144bfabef5e94e6138ae88c9beb0d0e1d1d925d0e9a3",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47428008708/extension-1-H150-h020-five-actual-half-fields-physical-source-metric-replay/output/geometry_cache.json",
+      "bytes": 1649,
+      "git_blob": "bd23edd6edede76164810b3d49d398b8f40b9205",
+      "sha256": "a2259f648a639e2f5f2c0fef938c62682328d9c8d11a77b57837bfbb92f879a6",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47428008708/extension-1-H150-h040-five-actual-half-fields-physical-source-metric-replay/output/geometry_cache.json",
+      "bytes": 1649,
+      "git_blob": "7577b6f40f33fd144df8b8f258a38a27209a279c",
+      "sha256": "dc9572fa705275f23127f44b5cecc1be658e86abc00dd2feca87dee3edd770bc",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47477186826/extension-1-H060-five-half-fields-continue-from-current-force-and-inverse/output/geometry_cache.json",
+      "bytes": 15491,
+      "git_blob": "1d7895a3ca4678f9a0f83c6ed8cb3a6a8395c1c4",
+      "sha256": "6a28d2a4aa4b10c16f347b9e5e4ae1e2f13bdf44110135352ae613b7ce72bb28",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47491015309/extension-1-contact-H060-fixed-free-actual30-through-first-return-with-current-G5-products/output/phase_sample_cache_stats.json",
+      "bytes": 16835,
+      "git_blob": "ee48d63c1487b9b77e9fe98890e35d5e794df728",
+      "sha256": "3418d02af7266abbf050e2b80248aeefbed4774957c4cafae7cab3b07783b47c",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47491015309/extension-1-contact-H060-fixed80-two-pressure-radii-4197-shared-G5-from-real-budget/output/fixed_source_cache.json",
+      "bytes": 4741,
+      "git_blob": "5b7c8b2660bc50fb567cd3c1275494b65b16855d",
+      "sha256": "f48c1ce9b96d815a221ad4c7cd6941cc76ef9c0c2f23373d2bd03021174a53d0",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47496293428/extension-1-contact-H060-soft-sync-real15-low-material-search-typed-file-paths/output/fixed_geometry_cache.json",
+      "bytes": 21001,
+      "git_blob": "bf75593a2ac3d57a4161b9c432e5e858f3f8c9c9",
+      "sha256": "ecacab9dc21f93679c8278394b6d0f9c2cb8ef24d5c006b2b2237a8ad310b139",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47496293428/extension-1-contact-H080-fixed-free-real30-low-search-and-mapped-file-paths/output/fixed_geometry_cache.json",
+      "bytes": 23609,
+      "git_blob": "d1b9276b3a54cbc394b0e3d33623626646a2dde0",
+      "sha256": "59b59b67fd6fc83d8ff92c2b4a1484e6f513d0216895fc8d083a0e5021d09c96",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-H010-five-half-fields-short-G3-search-from-measured-force-and-inverse/output/geometry_cache.json",
+      "bytes": 15494,
+      "git_blob": "2613910862d4cbb2dfbf03c7194c839eab4d0d6a",
+      "sha256": "2b1a9d1effc6672e02b60276143b6524cc611bc2686a42f8cdc6e2f005e01922",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-H040-five-half-fields-short-G3-search-from-measured-force-and-inverse/output/geometry_cache.json",
+      "bytes": 15492,
+      "git_blob": "3caa39984444e45590157e569aa0368dbf754648",
+      "sha256": "871b5af72e1e0986d1877ee73fd5eef136b982a8585d48a42dfd9cefe58b8b41",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-H060-a0-a30-half-fields-actual-coefficient-checkpoint/output/geometry_cache.json",
+      "bytes": 15492,
+      "git_blob": "4533086062ec3c6f5ebeef983d416605b6cfc5a0",
+      "sha256": "70114ffb911b1e26cd230822bd4b2e4dac9c97333cc02d5c27bebee23377509b",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-H060-a45-a60-a90-half-fields-actual-coefficient-checkpoint/output/geometry_cache.json",
+      "bytes": 15489,
+      "git_blob": "167a7e42b5e4bc8b29e4a70377782b310a7353c6",
+      "sha256": "36249548b47dd821324282a4dbd231130108e6518374e81ce97fc64de8a31f0b",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-H080-five-half-fields-short-G3-search-on-actual-material-axes/output/geometry_cache.json",
+      "bytes": 15494,
+      "git_blob": "589d7bcc1d9aee801408194b78bf31f93e952fff",
+      "sha256": "1de95a34d7cdc7c6d98df59c8dbcb4ab61deb2993836e8db6a565ff2db7e88c7",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-contact-H080-soft-sync-actual35-original-36-and-own-outer-to-first-return/output/fixed_geometry_cache.json",
+      "bytes": 23596,
+      "git_blob": "5f6075b91d7b91ac7e218ff0ff2e814f381149cd",
+      "sha256": "9a15eeda32c1c25bffaecebfc0850e9e0a5b42f36fa27793ed920fe74e270805",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47506555501/extension-1-contact-H020-fixed-free-first-return-from-actual-3-chronological/output/fixed_geometry_cache.json",
+      "bytes": 23588,
+      "git_blob": "642c97470b4e1ac75649641580abda6d80dceec2",
+      "sha256": "57398ab8813cd249d14235fe61ae47d011539c7767632c0bab333e69f781ca9f",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47506555501/extension-1-contact-H020-soft-free-first-return-from-actual-3-chronological/output/fixed_geometry_cache.json",
+      "bytes": 23586,
+      "git_blob": "36aa3176fa36ef171a8b75168d26e8b77271f510",
+      "sha256": "df035592093b813414b62add8e68ec8e13ebd1fa4ea306d74a31526bf7425ebd",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47506555501/extension-1-contact-H080-fixed-sync-first-return-from-actual-5-chronological/output/fixed_geometry_cache.json",
+      "bytes": 23589,
+      "git_blob": "4704d48db3df4a8b4286c4a7da4482eb8b5213a9",
+      "sha256": "ef80a37ef8a431605ab29bf2a3b7b6e13fd6dca8b15016938cc4cd84e7268e50",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47507609700/extension-1-contact-H080-soft-free270-3011-finish-registered-4096-trial-tiles/output/fixed_source_cache.json",
+      "bytes": 5886,
+      "git_blob": "d03548d46b8578d4bb8011500097a19805f43cdd",
+      "sha256": "72a3a278aec252aa3097b011fcc3441c81acc6635248091397c837c97d59cf08",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47515027741/extension-1-contact-H080-fixed-free-out50-actual1245-to1449-K24-K28-fine-kp256/output/fixed_geometry_cache.json",
+      "bytes": 12209,
+      "git_blob": "3d8818d73044de4a97dcf049e87a4973afd17446",
+      "sha256": "0017bf778fc78ce09831891963677cdf8f16c55a666588274e47478c793cb1e0",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47516201494/extension-1-contact-H060-fixed-free-actual40-pending45-through-first-return-G5-disk/output/phase_sample_cache_stats.json",
+      "bytes": 23962,
+      "git_blob": "48ce9e6c4114bf9a51accf9b2726789fda84fa7d",
+      "sha256": "3bf1440117cb74d6df9505549337e4306ba5775974042a0bb87f0bef0fbd2b14",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47519050884/extension-1-contact-H060-fixed80-4197-original-failure-enum-and-shared-trial-tiles/output/fixed_source_cache.json",
+      "bytes": 4745,
+      "git_blob": "69035760688c1ab2037e7570ce9b63e77de2ea0b",
+      "sha256": "8d3b561e42e81b5ebce2a9ba8ac6194535b1e72a61599791250b7e508446a6d0",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47522775808/extension-1-contact-H060-soft-sync-real-i5-and-next-iterate-to-first-return/output/fixed_geometry_cache.json",
+      "bytes": 23588,
+      "git_blob": "60b4da9daf64cece288beb0a4f816407adac98d3",
+      "sha256": "9d9de6b0fb8670ce3c02607e80c40e6ff7c9da39672105a7cc225664243b8602",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47522775808/extension-1-contact-H080-fixed-free-real-i8-and-next-iterate-to-first-return/output/fixed_geometry_cache.json",
+      "bytes": 23595,
+      "git_blob": "03b3f808edec8a05c34b8f94011f5439f0586016",
+      "sha256": "fd5af1724994770706c2d0553dee505a4adbe42915ba8ee63a1f16bdf2489e7f",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47527596385/extension-1-contact-H020-soft-sync-real-i4-G5-material-carry-to-first-return/output/fixed_geometry_cache.json",
+      "bytes": 23594,
+      "git_blob": "64ebc55c19234582291b57c175372a8924232084",
+      "sha256": "43bc6701826674f2ca8bae8365db54577d52d9f7d65a17cc350df8aed15a6923",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47529887235/extension-1-contact-H080-soft-sync-real-i12-from-measured-191-to-first-return/output/fixed_geometry_cache.json",
+      "bytes": 23594,
+      "git_blob": "396ca35e34ce2233810d92fc08c15f0503938609",
+      "sha256": "e28338fe3e90f2da904a8f097e403917c3f1edb8bedec5ba2a1a0b3d0893ac23",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47530530083/extension-1-contact-H040-fixed-free-real-i8-from-measured-191-to-first-return/output/fixed_geometry_cache.json",
+      "bytes": 23600,
+      "git_blob": "269737f6780c97c634a8138569c24c14de5b77ce",
+      "sha256": "867478a302ab4581892d40b77a83cc33d14a92510df360e349031dfae9974b78",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47533966593/extension-1-contact-H080-fixed-free-out50-actual1449-to1653-K28-K32-fine-kp256/output/fixed_geometry_cache.json",
+      "bytes": 12210,
+      "git_blob": "a755028c3ff28231b73b0708f097462e0a73083d",
+      "sha256": "af0fbfeb0adb6ecb036903994e2ce04fc73ae395d9b602cb55500998acd15128",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47533966593/extension-1-contact-H080-soft-free270-3011-actual4096-terminal-remaining8192-faces-spectrum/output/fixed_source_cache.json",
+      "bytes": 3524,
+      "git_blob": "4b6285da2992c06682c6f7ae31153cf44e27a911",
+      "sha256": "07e4fdadc08988f58b4d972ba7000cabb67696b56daa1f6d5bbd104037d9957c",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47536379766/extension-1-H040-five-half-fields-four-G5-and-current-zero-degree-G3-readback/output/geometry_cache.json",
+      "bytes": 15489,
+      "git_blob": "278de73d70d07159a21125024b9608f1168ac1f3",
+      "sha256": "51e22ad428262b20f1c577c865ca8089fb0a4e3d4bc334ace4cd8d72ef3f01ff",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47506555501/extension-1-contact-H020-fixed-free-first-return-from-actual-3-chronological/output/independent_geometry_cache.json",
+      "bytes": 23255,
+      "git_blob": "4ba13a18576cc58f25f4d85bb9e836c5a8c0c798",
+      "sha256": "ea3365a11d5a7fcf3d8efeabe9221a82fe40072613393e2ee0ecaab0fa53e266",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47506555501/extension-1-contact-H020-soft-free-first-return-from-actual-3-chronological/output/independent_geometry_cache.json",
+      "bytes": 23258,
+      "git_blob": "834f36ea577220ff953992de4c6bb89cd05edeb4",
+      "sha256": "a6a0206583c888ef391bbe5de5b254429e6735249c4a4167cd38c5953d3bd756",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47506555501/extension-1-contact-H080-fixed-sync-first-return-from-actual-5-chronological/output/independent_geometry_cache.json",
+      "bytes": 23259,
+      "git_blob": "924224af138392f50e7d78b33713e280232ff027",
+      "sha256": "e8092bdc4f20b1416e2167291b199fac219ed7709318a9f975a854fa4747e28d",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47522775808/extension-1-contact-H060-soft-sync-real-i5-and-next-iterate-to-first-return/output/independent_geometry_cache.json",
+      "bytes": 23588,
+      "git_blob": "955555f73e188a5049a98bb02e54be6aaed04ed0",
+      "sha256": "2f7eb921988e9294d7a0b8631607708368f9e94b3cf450a966b5b87b12bdfa36",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47522775808/extension-1-contact-H080-fixed-free-real-i8-and-next-iterate-to-first-return/output/independent_geometry_cache.json",
+      "bytes": 23245,
+      "git_blob": "cb764ce708b3354088a9622e33ea2bd04959a34c",
+      "sha256": "fa11b792b01dff8460844fd25a894c091dd752582a9f9ae5d0c7eeb1475db6c9",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47527596385/extension-1-contact-H020-soft-sync-real-i4-G5-material-carry-to-first-return/output/independent_geometry_cache.json",
+      "bytes": 23593,
+      "git_blob": "0569299d9bda50a877767f9f192be4ea316ea938",
+      "sha256": "1cf1684d26f255c2c4f56358d4739b3367b631063aacbd91a0ed1d83491cb6e6",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+    },
+    {
+      "path": "results/runs/47529887235/extension-1-contact-H080-soft-sync-real-i12-from-measured-191-to-first-return/output/independent_geometry_cache.json",
+      "bytes": 23257,
+      "git_blob": "c03c335e172557f2b7a92ee8cfce5f7bd2402051",
+      "sha256": "bb67372a85ac381a8a5203c56711c87abd1ee8cf7ad718535828d4914fc82843",
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
     }
   ]
 }

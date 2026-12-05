@@ -36,7 +36,53 @@ ALLOWED = {
         (353755, "b6c52e311ccaaeb44d64ce9fc4b68f9d18236ac6", "amplitude_D150_actual_zero_face_history_4f20805d.py"),
     "results/runs/47462810417/extension-1-H010-own-45-degree-zero-face-actual-outgoing-and-return-history/output/path_summary.json":
         (155239, "c492019664c988977ffcb106337dbd59c2b29cdd", "amplitude_H010_actual_zero_face_history_4f20805d.py"),
+    "results/runs/47404844908/extension-1-H010-actual-35deg-iteration65-cached-G3-inverse-continue/output/path_summary.json":
+        (41427, "3622f97b81cf337da88866abaf992df45a519899", "amplitude_actual_history_from_archived_force_4f20805d.py"),
+    "results/runs/47481123765/extension-1-H080-return165-actual-iteration2-mapped-current-source/output/path_summary.json":
+        (217446, "999b856bb45089a8e6c2dc44d2ccc45088a24b54", "amplitude_actual_H020_H080_return_registered_source_4f20805d.py"),
+    "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/path_summary.json":
+        (160172, "ab71f75ad31c055ff586f11c107d4de0d3f3be25", "amplitude_H010_actual_phase_history_from_mapped_checkpoint_4f20805d.py"),
 }
+
+RESTORATION_LEDGER = {
+    "results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/restoration.json":
+        (134311, "482d84004887c51c221f3cfa92472bd99dee10fb", "amplitude_actual_iteration_cached_history_4f20805d.py"),
+    "results/runs/47458606490/extension-1-H060-actual-step2p5-return142p5-source-iterate32-to-original-zero/output/restoration.json":
+        (171920, "960507a501e5b5c9f6d28ddc2cd457946f29846f", "amplitude_actual_iteration_cached_history_4f20805d.py"),
+    "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/restoration.json":
+        (124254, "11bdd80891bd07b21fb132d72237fb565eadceeb", "amplitude_actual_zero_face_history_4f20805d.py"),
+    "results/runs/47470335805/extension-1-H060-fine-return135-from-measured-137p5-and-stopped30-to-original-zero/output/restoration.json":
+        (179928, "423b5648f6b83dd4745e3b7927f2c2e429079cba", "amplitude_H060_fine_return135_actual_same_control_corrector_4f20805d.py"),
+    "results/runs/47481123765/extension-1-H080-return165-actual-iteration2-mapped-current-source/output/restoration.json":
+        (74501, "9c931cb0c45b8ae1234503446f22dff24fa8db02", "amplitude_actual_H020_H080_return_registered_source_4f20805d.py"),
+    "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/restoration.json":
+        (61749, "7d1c4b96e35711194916338c3b2b4196cbb4b70f", "amplitude_H010_actual_phase_history_from_mapped_checkpoint_4f20805d.py"),
+    "results/runs/47496293428/extension-1-H080-return135-from-actual-return140-and-stopped33-with-own-zero-face/output/restoration.json":
+        (92338, "4a1d63ef41474d44784162f7f9220a38d99bce19", "amplitude_H080_return135_measured_face_and_actual_tail_4f20805d.py"),
+    "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/restoration.json":
+        (251607, "3b78832d9f3594b0677903505404f31ff8b81618", "amplitude_H060_fine_actual_return17p5_registered_source_4f20805d.py"),
+}
+
+
+def only_restored_hashes(raw):
+    """Keep a restoration report in main if its contents include any unrecognized data."""
+    try:
+        document = json.loads(raw)
+    except (json.JSONDecodeError, UnicodeDecodeError):
+        return False
+    if not isinstance(document, dict):
+        return False
+    allowed_fields = {"contract", "producer", "manifest_sha256", "restored_members",
+                      "actual_producer_entry_sha256", "original_physical_entry_sha256",
+                      "accepted_previous_cache_driver_sha256", "producer_manifest_rewritten"}
+    members = document.get("restored_members")
+    if set(document) != allowed_fields or document["producer_manifest_rewritten"] is not False:
+        return False
+    if not isinstance(document["producer"], str) or not isinstance(members, dict) or not members:
+        return False
+    digests = [document[key] for key in allowed_fields - {"producer", "restored_members", "producer_manifest_rewritten"}]
+    return all(isinstance(value, str) and len(value) == 64 and
+               all(ch in "0123456789abcdef" for ch in value) for value in (*digests, *members.values()))
 
 def git(root, *args):
     return subprocess.check_output(["git", *args], cwd=root)
@@ -99,11 +145,13 @@ def compact(task, root, source, current_receipt, current, linked, manifests, bef
     if doc.get("schema") != SCHEMA or doc.get("owner_session") != SESSION:
         raise ValueError("Different phase-summary registry")
     records = {row["path"]: row for row in doc["files"]}
+    candidates = {**ALLOWED, **RESTORATION_LEDGER}
     protected = published_markdown_targets(task, current, ALLOWED)
-    ordered = sorted(ALLOWED, key=lambda p: (-ALLOWED[p][0],p))
+    protected.update(published_markdown_targets(task, current, RESTORATION_LEDGER, basename="restoration.json"))
+    ordered = sorted(candidates, key=lambda p: (-candidates[p][0], p))
     removed, paths = 0, []
     for name in ordered:
-        size, oid, script = ALLOWED[name]
+        size, oid, script = candidates[name]
         item = current.get(name)
         if (name in protected or task/name in linked or not item or item["mode"] != "100644"
                 or item["bytes"] != size or item["git_blob"] != oid):
@@ -121,7 +169,7 @@ def compact(task, root, source, current_receipt, current, linked, manifests, bef
         if not manifest or manifest.get("job", {}).get("script") != script:
             continue
         outputs = manifest.get("outputs", {})
-        summary = outputs.get("path_summary.json", {})
+        summary = outputs.get(Path(name).name, {})
         curve = outputs.get("phase_history.csv", {})
         curve_name = case+"/output/phase_history.csv"
         if summary.get("bytes") != size or not curve or curve_name not in current:
@@ -133,11 +181,15 @@ def compact(task, root, source, current_receipt, current, linked, manifests, bef
         sha = hashlib.sha256(raw).hexdigest()
         if len(raw) != size or blob_oid(raw) != oid or sha != summary.get("sha256"):
             raise ValueError("Different registered summary: "+name)
+        if name in RESTORATION_LEDGER and not only_restored_hashes(raw):
+            continue
         saved = records.get(name)
         if saved and (saved["git_blob"] != oid or saved["sha256"] != sha or saved["bytes"] != size):
             raise ValueError("Conflicting previous summary registration")
         records.setdefault(name, dict(path=name, bytes=size, sha256=sha, git_blob=oid,
             source_commit=source, producer_script=script, retained_curve=curve_name, retained_curve_sha256=curve["sha256"]))
+        if name in RESTORATION_LEDGER:
+            records[name]["kind"] = "hash_only_restoration_ledger"
         paths.append(full)
         removed += size
         doc["files"] = [records[k] for k in sorted(records)]

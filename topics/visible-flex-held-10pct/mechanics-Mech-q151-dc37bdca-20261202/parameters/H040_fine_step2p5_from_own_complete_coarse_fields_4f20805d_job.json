@@ -1,0 +1,20 @@
+{
+  "name": "H040-own-real-phase-history-145-controls-from-original-complete-73",
+  "script": "amplitude_H020_H040_fine_history_from_own_complete_inventories_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H040_fine_step2p5_from_own_complete_coarse_fields_4f20805d.json",
+    "--plan-sha",
+    "b93c81926c1cd3a5ebcbfcc70f22cd84cf6218595aa1f48ea6ffc5a891f6bf60",
+    "--minutes",
+    "270",
+    "--max-steps",
+    "65"
+  ]
+}

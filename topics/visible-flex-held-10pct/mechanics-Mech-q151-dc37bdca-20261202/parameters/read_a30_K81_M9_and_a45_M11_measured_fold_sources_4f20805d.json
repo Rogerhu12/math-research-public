@@ -1,0 +1,51 @@
+{
+  "cases": [
+    {
+      "degree": 30,
+      "K": 81,
+      "M": 9,
+      "model_size": 4656,
+      "fixed_dimension": 4648,
+      "job_id": 145724694875,
+      "run_id": 47536379766,
+      "source_commit": "9cd494095475836ccf72bd3ae19d259ac6ac0c6f",
+      "archive_id": 15951132333,
+      "archive_name": "q151-extension-47536379766-1-a30-K81-local-coupled-fold-from-measured-common-middle-and-own-saddle",
+      "archive_sha256": "3b124326f41ac9594bcc0fc5d6de12e0c0340c9e1f744c517291971bb855f3bf",
+      "archive_bytes": 1326737003,
+      "producer_request": [
+        "parameters/fold_a30_measured_middle_and_connected_saddle_coupled_center_4f20805d.json",
+        "4c9e85e257ce203b4c45ec0e98e52e413a185c00c54480fcfd1a79058cc1e630"
+      ],
+      "output": "a30_K81_M9_original_coupled_fold_source.json"
+    },
+    {
+      "degree": 45,
+      "K": 65,
+      "M": 11,
+      "model_size": 4524,
+      "fixed_dimension": 4516,
+      "job_id": 145736326102,
+      "run_id": 47540123776,
+      "source_commit": "0361b0deeb759b19d861f3e7e63316296e7f1c1c",
+      "archive_id": 15951431330,
+      "archive_name": "q151-extension-47540123776-1-a45-M11-coupled-fold-from-both-actual-48-ring-M9-center-fields",
+      "archive_sha256": "21b3ddfa4cd22641303316ae7b71c695e30b21d632208416f572a4081574bbc2",
+      "archive_bytes": 1751910714,
+      "producer_request": [
+        "parameters/fold_a45_M11_coupled_center_from_two_actual_M9_fields_4f20805d.json",
+        "96bd058a24e5e0965c7e55d5628a687fcaf08cd94a9dd21ab054175d4d5b948b"
+      ],
+      "output": "a45_K65_M11_original_coupled_fold_source.json"
+    }
+  ],
+  "operators": {
+    "scripts/receive_a60_actual_affine_coupled_fold_trials_and_source_cursors_4f20805d.py": "2b29d3d3dd00ed184d2f29e55d42cccec7f890f0a83680775b3eb96fd7ac151c",
+    "scripts/receive_a90_measured_coupled_fold_source_4f20805d.py": "0fbaaad06dd1e4d26e135a98a2dea1626e003fb78a43d3ed9d49580d6d3eab3d",
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+    "scripts/fold_a30_measured_middle_and_connected_saddle_coupled_center_4f20805d.py": "b0a0b84308dbe09dd3d5b976f5b59c95b4602db81d722be8973acd09b0a92301",
+    "scripts/fold_a45_M11_coupled_center_from_two_actual_M9_fields_4f20805d.py": "1dfc789f95c6695040e1b18c212922f3eac857321fe4f0fad87fcf9b9909182a",
+    "scripts/fold_a90_connected_pair_actual_center_4f20805d.py": "8de2c293f4703475dda7f252a8987bc07794e4f79477a9bd1a0a453f7b5e9dc2",
+    "scripts/fold_a45_M11_own_measured_source_border_4f20805d.py": "0a4fa7536601888a42bc0f290e79843ccaf6767b6343308cfc8b3cdf337fb557"
+  }
+}

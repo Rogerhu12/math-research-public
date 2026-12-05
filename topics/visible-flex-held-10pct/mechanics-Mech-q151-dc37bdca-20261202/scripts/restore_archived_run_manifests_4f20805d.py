@@ -72,6 +72,10 @@ def main():
     def verify(item, member):
         name = Path(item["path"])
         matches = name.name == member
+        if member == "path_summary.json" and item.get("kind") == "hash_only_restoration_ledger":
+            from archive_prior_phase_summaries_4f20805d import RESTORATION_LEDGER
+            expected = RESTORATION_LEDGER.get(item["path"])
+            matches = bool(expected and expected == (item["bytes"], item["git_blob"], item["producer_script"]))
         if member == "completed_output_record":
             parts = name.parts
             own_output = (len(parts) >= 6 and parts[:2] == ("results", "runs")
@@ -187,7 +191,17 @@ def main():
             closed_point = (name.name == "progress.json" and name.parent.name.startswith("cycle_")
                             and name.parent.parent.name == "points" and item["path"].startswith(
                                 "results/runs/47481123765/extension-1-H020-return155-actual-iteration3-mapped-current-source/output/points/"))
-            matches = old_record or source_timing or closed_point
+            independent_cache = (name.name == "independent_geometry_cache.json" and len(name.parts) == 6
+                                 and name.parent.name == "output" and (name.parts[2], name.parts[3]) in (
+                                     ("47506555501", "extension-1-contact-H020-fixed-free-first-return-from-actual-3-chronological"),
+                                     ("47506555501", "extension-1-contact-H020-soft-free-first-return-from-actual-3-chronological"),
+                                     ("47506555501", "extension-1-contact-H080-fixed-sync-first-return-from-actual-5-chronological"),
+                                     ("47522775808", "extension-1-contact-H060-soft-sync-real-i5-and-next-iterate-to-first-return"),
+                                     ("47522775808", "extension-1-contact-H080-fixed-free-real-i8-and-next-iterate-to-first-return"),
+                                     ("47527596385", "extension-1-contact-H020-soft-sync-real-i4-G5-material-carry-to-first-return"),
+                                     ("47529887235", "extension-1-contact-H080-soft-sync-real-i12-from-measured-191-to-first-return"),
+                                 ))
+            matches = old_record or source_timing or closed_point or independent_cache
         if name.is_absolute() or ".." in name.parts or not item["path"].startswith("results/runs/") or not matches:
             raise ValueError("Out-of-scope recovery path")
         if member == "index.json":

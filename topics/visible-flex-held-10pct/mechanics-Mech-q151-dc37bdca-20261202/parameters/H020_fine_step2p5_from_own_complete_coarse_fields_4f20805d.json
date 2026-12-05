@@ -1,0 +1,37 @@
+{
+  "schema": "q151-own-wall-fine-history-from-complete-coarse-inventory-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "size": "H150",
+  "h_mm": 0.2,
+  "phase_step_degrees": 2.5,
+  "scheduled_controls": 145,
+  "coarse_execution": [
+    "parameters/H020_actual_return155_mapped_current_source_4f20805d.json",
+    "318c7ef89f4da8ade13ef798ae6043f8814f2f81ff1e20dd35e1811f7ab9a111"
+  ],
+  "coarse_physical": [
+    "parameters/amplitude_H020_exact_runtime_canonical_F5_history_step5_4f20805d.json",
+    "81b30f14a248c2a5172114067d180347853ed7523e6159f86cbb1fa5c24b61f5"
+  ],
+  "own_inventory": [
+    "results/runs/47561527976/extension-1-read-H020-H040-D150-own-73-point-originals-for-fine-controls/output/H020/coarse_history_inventory.json",
+    "b6d5061b8cf8317c3f3c90f33d6c48bca1ac69eb6f1fc8db9b4ae88f01741da0"
+  ],
+  "own_reference_inventory": [
+    "results/runs/47561527976/extension-1-read-H020-H040-D150-own-73-point-originals-for-fine-controls/output/H020/own_natural_reference_inventory.json",
+    "bde9cd41f5058ca311a90dd4637eac4d02d6a9b27f841a8fa39ae1ede7e8eb6e"
+  ],
+  "original_archive_sha256": "f9e9ea9b5def827a4450b566d8eef931bde173ac74b9aeb9bbc2ec80fb93f013",
+  "operators": {
+    "amplitude_H150_fine_history_from_own_coarse_fields_4f20805d.py": "f669bdd51ee6092525765b76f173c2ade9f89ebdd83c55dcb351f6a08599643f"
+  },
+  "acceptance": {
+    "original_stationarity_and_two_source_gates_unchanged": true,
+    "own_true_fine_parent_per_control": true,
+    "coarse_points_may_recur_only_at_same_actual_control_with_real_parent_descent": true,
+    "interpolation_is_trial_only": true,
+    "new_reference_tensors_or_factorizations": false,
+    "no_claim_of_angle_step_convergence_before_complete_measured_comparison": true
+  },
+  "scope": "Continue the actual natural-A phase history with 2.5 degree controls, using only this wall's original material fields, source gradients and natural references. Reuse an original coarse field only when the inherited actual parent and same-control physical acceptance permit it."
+}

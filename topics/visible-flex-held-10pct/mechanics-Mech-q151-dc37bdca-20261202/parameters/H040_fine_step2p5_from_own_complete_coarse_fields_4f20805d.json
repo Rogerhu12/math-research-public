@@ -1,0 +1,37 @@
+{
+  "schema": "q151-own-wall-fine-history-from-complete-coarse-inventory-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "size": "H150",
+  "h_mm": 0.4,
+  "phase_step_degrees": 2.5,
+  "scheduled_controls": 145,
+  "coarse_execution": [
+    "parameters/amplitude_H040_actual_zero_face_history_step5_4f20805d.json",
+    "2e5b5d3d2ff65e6b99699f720540f8f0c4dc438354b0c519f40534eb4f0de006"
+  ],
+  "coarse_physical": [
+    "parameters/amplitude_H040_exact_runtime_canonical_F5_history_step5_4f20805d.json",
+    "6f6bedf2640585beb9d6583e3e7fccb339f7aa59a007d07f459c9ceccee1df0d"
+  ],
+  "own_inventory": [
+    "results/runs/47561527976/extension-1-read-H020-H040-D150-own-73-point-originals-for-fine-controls/output/H040/coarse_history_inventory.json",
+    "a9dc70bc8421501c359c17b0518992820cd3b9dbead762c5a417f20e9bd05139"
+  ],
+  "own_reference_inventory": [
+    "results/runs/47561527976/extension-1-read-H020-H040-D150-own-73-point-originals-for-fine-controls/output/H040/own_natural_reference_inventory.json",
+    "631274aad6dfbefc58243b6470ea79718a353b72ba280d45338dae67fc8fa3d7"
+  ],
+  "original_archive_sha256": "d41ce29f9935619f7290d93ea4767d72efcef98a5c5deeea4833ce2a0fc124f5",
+  "operators": {
+    "amplitude_H150_fine_history_from_own_coarse_fields_4f20805d.py": "f669bdd51ee6092525765b76f173c2ade9f89ebdd83c55dcb351f6a08599643f"
+  },
+  "acceptance": {
+    "original_stationarity_and_two_source_gates_unchanged": true,
+    "own_true_fine_parent_per_control": true,
+    "coarse_points_may_recur_only_at_same_actual_control_with_real_parent_descent": true,
+    "interpolation_is_trial_only": true,
+    "new_reference_tensors_or_factorizations": false,
+    "no_claim_of_angle_step_convergence_before_complete_measured_comparison": true
+  },
+  "scope": "Continue the actual natural-A phase history with 2.5 degree controls, using only this wall's original material fields, source gradients and natural references. Reuse an original coarse field only when the inherited actual parent and same-control physical acceptance permit it."
+}

@@ -1,0 +1,32 @@
+{
+  "source_request": [
+    "parameters/fold_a60_actual_controlled_branch_coupled_center_4f20805d.json",
+    "9681793c00d29b10b9b1778735dfb2a0be7a9a6bc9f36c03ebd64a88efdcbc88"
+  ],
+  "source_archive_registration": [
+    "parameters/a60_actual_affine_coupled_fold_trials_and_source_cursors_4f20805d.json",
+    "6f2b308a42370a946ed6ce460c9c71483d116780e71156274b8cbd8226a78747"
+  ],
+  "measured_source_read": [
+    "results/runs/47561527976/extension-1-a60-original-affine-fold-source-centers-and-cursors-read/output/a60_original_affine_fold_source_read.json",
+    "4d6246e5dc75682cbbdee96d1ee1700787938b5f8531306381e07043087ddd2f"
+  ],
+  "physical_contract": "4035b6a478e94185bbc71e61366d87f1087fe5c7aa19b7375bdd902c915f0024",
+  "accepted_trial_count": 6,
+  "last_complete": "a677f763321f7e85571ae6d15110cdde8f329dfc9277f4cc0556d7cfd4159832",
+  "partial_field": "ad45bf58d68b537d19405f04cc9e5fbf7c5861535f3ab19adfd73b017b607d43",
+  "partial_index": {
+    "path": "points/center-G3-07/G3/states/blocks/full_section/index.json",
+    "sha256": "a1638003e7cee17b59fc284e471f94f772236977d6f538d327034550037b138d",
+    "contract": "20f08cc551f7d2494304120e534e230e69a75c359d8921d70f4e2611562bd9a2",
+    "completed": 192,
+    "total": 328
+  },
+  "operators": {
+    "scripts/fold_a60_actual_controlled_branch_coupled_center_4f20805d.py": "ce6eaeb79926e63beeaf1dc120a75e1d926ca86c844243ee5de898ec54a6e1e7",
+    "scripts/fold_a90_connected_pair_actual_center_4f20805d.py": "8de2c293f4703475dda7f252a8987bc07794e4f79477a9bd1a0a453f7b5e9dc2",
+    "scripts/fold_a90_minus_one_percent_original_G5_93_upper_wing_4f20805d.py": "491d8596e0f245ce6b27b148935dcda614dcbc09a9d0f4b13aeaba55f7614757",
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+    "scripts/fold_source_checkpoint_4f20805d.py": "6691ac5b29f085652d240e90c647dc194ba97d2d6d5709dd5580eab0b54169d9"
+  }
+}

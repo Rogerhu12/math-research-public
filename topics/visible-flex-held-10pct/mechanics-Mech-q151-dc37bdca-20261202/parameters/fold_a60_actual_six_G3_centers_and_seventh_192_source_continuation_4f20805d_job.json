@@ -1,0 +1,18 @@
+{
+  "name": "a60-coupled-affine-fold-from-six-accepted-centers-and-G3-section7-block192",
+  "script": "fold_a60_actual_six_G3_centers_and_seventh_192_source_continuation_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a60_actual_controlled_branch_coupled_center_4f20805d.json",
+    "--request-sha",
+    "9681793c00d29b10b9b1778735dfb2a0be7a9a6bc9f36c03ebd64a88efdcbc88",
+    "--minutes",
+    "265"
+  ]
+}

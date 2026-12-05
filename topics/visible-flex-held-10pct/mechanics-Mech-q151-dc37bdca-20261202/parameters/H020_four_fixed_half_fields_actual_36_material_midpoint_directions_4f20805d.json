@@ -1,0 +1,54 @@
+{
+  "producer": {
+    "run_id": 47553641714,
+    "job_id": 145778759422,
+    "source_commit": "e6f52f97893d07fe4aebe1b16edda18532cdedea",
+    "archive_id": 15950743664,
+    "archive_bytes": 215984304,
+    "archive_sha256": "43c508b8ab5fddadf1efad18f5230e835b4eb852098f64d7fdbac4a74a05fa2e"
+  },
+  "source_files": {
+    "run": {
+      "path": "results/runs/47553641714/extension-1-H020-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/run.json",
+      "ref": "8679860872056368851f4bd2070151145cece0ae",
+      "bytes": 12699,
+      "sha256": "7b0848fbabd68d88a76c53aa4b4abe7eccfcf78e7397d1edf49755bad4b971b4"
+    },
+    "identity": {
+      "path": "results/runs/47553641714/extension-1-H020-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/output/identity.json",
+      "ref": "8679860872056368851f4bd2070151145cece0ae",
+      "bytes": 6042,
+      "sha256": "6228606b0c4007d6a0d958a47aec76cce6de98f62a745226b19585c5182b5f6d"
+    },
+    "initial": {
+      "path": "results/runs/47553641714/extension-1-H020-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/output/all_actual_unchanged_field_projections.json",
+      "ref": "8679860872056368851f4bd2070151145cece0ae",
+      "bytes": 24911,
+      "sha256": "2efbd998637843a8592ec0d6e14c81fef2c998496aafe757b27bf6a5566d6e1e"
+    },
+    "a30": {
+      "path": "results/runs/47553641714/extension-1-H020-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/output/angles/30/material_midpoint_responses.json",
+      "ref": "8679860872056368851f4bd2070151145cece0ae",
+      "bytes": 21829,
+      "sha256": "f06b823e86bb704cb5d8e1444beab2c2d2d72971dc803c54a6d02d6bef6d985b"
+    },
+    "a45": {
+      "path": "results/runs/47553641714/extension-1-H020-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/output/angles/45/material_midpoint_responses.json",
+      "ref": "8679860872056368851f4bd2070151145cece0ae",
+      "bytes": 21809,
+      "sha256": "de8e324140bdbe277beb707741e184c6ecc5a16749bce99e8aae8d4eb1bdfa62"
+    },
+    "a60": {
+      "path": "results/runs/47553641714/extension-1-H020-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/output/angles/60/material_midpoint_responses.json",
+      "ref": "8679860872056368851f4bd2070151145cece0ae",
+      "bytes": 21781,
+      "sha256": "676ce123375d5a49f47d1f37f431965244b4ff0cc884b68a9bd5f9259a867e59"
+    },
+    "a90": {
+      "path": "results/runs/47553641714/extension-1-H020-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/output/angles/90/material_midpoint_responses.json",
+      "ref": "8679860872056368851f4bd2070151145cece0ae",
+      "bytes": 21881,
+      "sha256": "e8fd9e54d8bfaf84c475b7e9f69171a31f3450dd70afea81bdd7cf5e32446d08"
+    }
+  }
+}
