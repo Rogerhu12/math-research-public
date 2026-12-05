@@ -1,0 +1,172 @@
+{
+  "H150_h010-a0-i12": {
+    "G3": {
+      "legacy_gradient_sha256": "6d93cf9aa8b7147011364bacab4797a269a72acdfd75548d92808631311f97cc",
+      "canonical_at_legacy_sha256": "9a6f0ee5ee15545c5e8c024a307a37e584af7e62d3d7593e02353e83d1224abb",
+      "current_g_inf": 9.910688206093878e-07,
+      "current_g_l2": 3.894668895206626e-06,
+      "screen_g_inf": 9.910688206093878e-07,
+      "screen_g_l2": 3.894668895206626e-06,
+      "source_control_reactions_N": [
+        -0.024868236150428172,
+        -1.1102584744156392e-08
+      ],
+      "signed_source_S_reaction_N": -1.1102584744156392e-08,
+      "source_torque_Nm": -9.967259101046048e-11,
+      "all_39_virtual_work_relative": 1.383916310541966e-15,
+      "original_24_max": 0.007702635733374958
+    },
+    "G5": {
+      "legacy_gradient_sha256": "1af519f6c0fcb25c2cd3d23c1c5de2a772c5f83b39182c7238f90f15394860b7",
+      "canonical_at_legacy_sha256": "101c5749dbc0df65930a0327672b6b0b72b47c1f53263eb04a381d7936b25765",
+      "current_g_inf": 9.910830930598174e-07,
+      "current_g_l2": 3.894664441600591e-06,
+      "screen_g_inf": 9.910830930598174e-07,
+      "screen_g_l2": 3.894664441600591e-06,
+      "source_control_reactions_N": [
+        -0.024868236204057727,
+        -1.1102588285343646e-08
+      ],
+      "signed_source_S_reaction_N": -1.1102588285343646e-08,
+      "source_torque_Nm": -9.967262296722191e-11,
+      "all_39_virtual_work_relative": 1.31677438050537e-14,
+      "original_24_max": 0.0077026357356226784
+    }
+  },
+  "H150_h010-a30-i12": {
+    "G3": {
+      "legacy_gradient_sha256": "bbdb0aa628c6c381e8a953b4ac0095b90b0493e49a1531ff09da71b8b5932bfc",
+      "canonical_at_legacy_sha256": "5f400f306778996b3fbdf67332e9fc755cba29ca7ff2e0ee5472669829e7ed77",
+      "current_g_inf": 1.8910837488557575e-06,
+      "current_g_l2": 1.0002905766118386e-05,
+      "screen_g_inf": 1.8910837488557575e-06,
+      "screen_g_l2": 1.0002905766118386e-05,
+      "source_control_reactions_N": [
+        0.0010581802642846772,
+        0.039118037937204614
+      ],
+      "signed_source_S_reaction_N": 0.039118037937204614,
+      "source_torque_Nm": 0.0003511791424306161,
+      "all_39_virtual_work_relative": 1.2701157400124563e-15,
+      "original_24_max": 0.0062728822315042026
+    },
+    "G5": {
+      "legacy_gradient_sha256": "0ec9b762a718c281547beae6bf48488e7fba4c79d9a9d3ab1b5f0437361ab897",
+      "canonical_at_legacy_sha256": "a51b9ddd2e50ecda78c6ef344ce0cf8135745743571f3ebe5fb6dc8d0ea6bd54",
+      "current_g_inf": 1.8910833413484596e-06,
+      "current_g_l2": 1.0002894548338522e-05,
+      "screen_g_inf": 1.8910833413484596e-06,
+      "screen_g_l2": 1.0002894548338522e-05,
+      "source_control_reactions_N": [
+        0.0010581802410342918,
+        0.0391180379847753
+      ],
+      "signed_source_S_reaction_N": 0.0391180379847753,
+      "source_torque_Nm": 0.00035117914285767834,
+      "all_39_virtual_work_relative": 1.4837523570898625e-14,
+      "original_24_max": 0.006272882231462355
+    }
+  },
+  "H150_h010-a45-i12": {
+    "G3": {
+      "legacy_gradient_sha256": "cc7ba87adc88adab6853ce9df17112f6bc62c01cf52d32df2146cb5ab818ce48",
+      "canonical_at_legacy_sha256": "3acaba4003c8c640ad6dc9b0527bec4608b5cc3e74fd6c9cd2ef6029bdba54b9",
+      "current_g_inf": 1.8291402888129733e-06,
+      "current_g_l2": 8.430046698430681e-06,
+      "screen_g_inf": 1.8291402888129733e-06,
+      "screen_g_l2": 8.430046698430681e-06,
+      "source_control_reactions_N": [
+        0.02329995504523271,
+        0.042237898985109906
+      ],
+      "signed_source_S_reaction_N": 0.042237898985109906,
+      "source_torque_Nm": 0.0003791874522815426,
+      "all_39_virtual_work_relative": 1.5382389372681216e-15,
+      "original_24_max": 0.007378423239861493
+    },
+    "G5": {
+      "legacy_gradient_sha256": "4e0b646989b92bc3eee0b479b06c56c04d099a9639935162b58b71351fcf92ea",
+      "canonical_at_legacy_sha256": "887dfa99b22939bfc2529dde8a066a4915f3decac61a55dc5da2eb53432fe2aa",
+      "current_g_inf": 1.8291353192623002e-06,
+      "current_g_l2": 8.430105201334398e-06,
+      "screen_g_inf": 1.8291353192623002e-06,
+      "screen_g_l2": 8.430105201334398e-06,
+      "source_control_reactions_N": [
+        0.023299955050858252,
+        0.04223789903772511
+      ],
+      "signed_source_S_reaction_N": 0.04223789903772511,
+      "source_torque_Nm": 0.00037918745275389147,
+      "all_39_virtual_work_relative": 1.3748984589723179e-14,
+      "original_24_max": 0.007378423243593223
+    }
+  },
+  "H150_h010-a60-i12": {
+    "G3": {
+      "legacy_gradient_sha256": "ba317d4c4b08db36e1b5a6bc605eb33c6397631fce9723a77c2ff52723ac08df",
+      "canonical_at_legacy_sha256": "4f5e4f15f8cbd08696b7e94703e8a15dec1ebce7a47f7c7e7ecbd893b2b9891c",
+      "current_g_inf": 1.299186359443463e-06,
+      "current_g_l2": 7.504006449811233e-06,
+      "screen_g_inf": 1.299186359443463e-06,
+      "screen_g_l2": 7.504006449811233e-06,
+      "source_control_reactions_N": [
+        0.042977748107978095,
+        0.034530533915100935
+      ],
+      "signed_source_S_reaction_N": 0.034530533915100935,
+      "source_torque_Nm": 0.0003099951819526963,
+      "all_39_virtual_work_relative": 1.7338019041301944e-15,
+      "original_24_max": 0.006460445481540342
+    },
+    "G5": {
+      "legacy_gradient_sha256": "6b5b81655eca480bc6bfd52d41d65a12b0c89e62b5a70d2020a32a443d692fce",
+      "canonical_at_legacy_sha256": "67455eadfcf5e4232cc8cddc6db154215e20d34387e2c5a6a917d13a47fd1f25",
+      "current_g_inf": 1.2992220777074797e-06,
+      "current_g_l2": 7.504033510994588e-06,
+      "screen_g_inf": 1.2992220777074797e-06,
+      "screen_g_l2": 7.504033510994588e-06,
+      "source_control_reactions_N": [
+        0.04297774814039942,
+        0.03453053395750369
+      ],
+      "signed_source_S_reaction_N": 0.03453053395750369,
+      "source_torque_Nm": 0.00030999518233336426,
+      "all_39_virtual_work_relative": 1.7203252711261996e-14,
+      "original_24_max": 0.006460445469423597
+    }
+  },
+  "H150_h010-a90-i12": {
+    "G3": {
+      "legacy_gradient_sha256": "03265c350c6427ea819aed816ce775a712f2095c50456b37387054c8c97c25c6",
+      "canonical_at_legacy_sha256": "b67800f5d426f92965645e59f06c23b1f1a3f41df64b2d790ba63000f408355e",
+      "current_g_inf": 8.947565372749953e-07,
+      "current_g_l2": 4.1522434210262204e-06,
+      "screen_g_inf": 8.947565372749953e-07,
+      "screen_g_l2": 4.1522434210262204e-06,
+      "source_control_reactions_N": [
+        0.06078537558011204,
+        1.6645643809907974e-08
+      ],
+      "signed_source_S_reaction_N": 1.6645643809907974e-08,
+      "source_torque_Nm": 1.494349720882891e-10,
+      "all_39_virtual_work_relative": 1.992329912159363e-15,
+      "original_24_max": 0.006695319687111893
+    },
+    "G5": {
+      "legacy_gradient_sha256": "4d8abc81b03403c33b2ae4422d4fa87da889546e61d7a3bffb7680a8fc7ea064",
+      "canonical_at_legacy_sha256": "37009ebdb412eff81fb1536c8e360bcd1d2bc833e1b7011661735c78ac520fb7",
+      "current_g_inf": 8.947565371394007e-07,
+      "current_g_l2": 4.152170799060162e-06,
+      "screen_g_inf": 8.947565371394007e-07,
+      "screen_g_l2": 4.152170799060162e-06,
+      "source_control_reactions_N": [
+        0.06078537563381356,
+        1.6645637144666698e-08
+      ],
+      "signed_source_S_reaction_N": 1.6645637144666698e-08,
+      "source_torque_Nm": 1.4943491238887147e-10,
+      "all_39_virtual_work_relative": 1.473170543886404e-14,
+      "original_24_max": 0.006695319685875157
+    }
+  }
+}

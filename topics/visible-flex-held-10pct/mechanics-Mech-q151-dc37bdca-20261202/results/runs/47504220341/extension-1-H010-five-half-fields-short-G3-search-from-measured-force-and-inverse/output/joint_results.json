@@ -1,0 +1,28 @@
+{
+  "contract": "c57db86b5cc8e277ac34b776ebcc90499a179fbe415cc56292820c63b54cd3ed",
+  "assessed": {},
+  "pending": [
+    {
+      "point": "H150_h010-a0-i12",
+      "reason": "Saved measured source forces and peaks through block 25"
+    },
+    {
+      "point": "H150_h010-a30-i12",
+      "reason": "Saved measured source forces and peaks through block 95"
+    },
+    {
+      "point": "H150_h010-a45-i12",
+      "reason": "Saved measured source forces and peaks through block 161"
+    },
+    {
+      "point": "H150_h010-a60-i12",
+      "reason": "Saved measured source forces and peaks through block 291"
+    },
+    {
+      "point": "H150_h010-a90-i12",
+      "reason": "Saved measured source forces and peaks through block 457"
+    }
+  ],
+  "all_five_stationary": false,
+  "deformed_stability_assessed": false
+}
