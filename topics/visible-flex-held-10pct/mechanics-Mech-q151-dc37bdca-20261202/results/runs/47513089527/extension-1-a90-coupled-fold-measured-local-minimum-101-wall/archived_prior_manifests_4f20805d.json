@@ -1,0 +1,8 @@
+{
+  "source_commit": "f1b93880e12db9eabf2e5fd1fb9490d4d6a6bf8f",
+  "retained_current_manifest": "results/runs/47513089527/extension-1-a90-coupled-fold-measured-local-minimum-101-wall/run.json",
+  "selected_count": 2,
+  "removed_original_bytes": 3197,
+  "tracked_directory_before_bytes": 199547739,
+  "registry_sha256": "583574467377506d19b22672a2ef3a27159bb71ecd279a836e46cc83cef1b3ac"
+}
