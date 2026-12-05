@@ -115,3 +115,7 @@
 - [R396. 真截帽的弱混合行收敛及一个单侧低行检验](results/R396-weak-mixed-row-convergence-and-one-scalar-upper-test.md)：统一全II界、每一固定物理B模趋真负根且limsup(α+|β|)≤0，即由PSD弱序、真实quarter lift和Le–Savin恢复完整C²接合；附同子列可变腰/正metric紧性版。实际全N候选和低单侧条件仍未取得。
 
 - [R397. 真正极附近径向控制独立实现任意有限混合行](results/R397-polar-radial-control-of-every-finite-mixed-row-list.md)：同一真实directional截帽图内，非脐极及帽自身quarter条件下，实际极支紧径向metric导数对任意有限物理B模满射；cofactor应力/极Airy均值、glancing消周期乘子、完整边界jets均付，并可用cos4任意小移开脐极。只给每个实际基点的局部像，不授有限误差半径或逐N公共紧性。
+
+- [R398. 真负体第五阶折点的分数阶入射前沿及simple根高度算子](results/R398-true-fractional-incoming-front-and-simple-root-height-operator.md)：在真实变系数双特征系统上，经有限依赖、窄脉冲比较、先定尺度再取极限证明非零5+1/6阶入射前沿及一阶导；完整Darboux算子的所有未乘K角一阶项由Codazzi精确消去。只给真实局部前沿与Levi结构，未把冻结EPD或主符号当正帽/全逆。
+
+- [R399. R395真实正盘上全部物理混合曲率的有限幅图](results/R399-finite-amplitude-full-physical-mixed-curvature-chart-on-the-R395-disks.md)：整条平滑Q满足‖Q′‖≤.25、‖Q″‖≤1、osc Q≤.24时，每个充分近根的正截帽均有唯一真实解B=−Q′/a²；真实primitive最大值、Hamilton–Jacobi双障碍与4800格整数界给全盘II<7.33、C¹,¹根极限及内部唯一。4096角格另付48谐波精确多项式例；它不是整个真实负端B。另一角曲率C的完整匹配仍须解。
