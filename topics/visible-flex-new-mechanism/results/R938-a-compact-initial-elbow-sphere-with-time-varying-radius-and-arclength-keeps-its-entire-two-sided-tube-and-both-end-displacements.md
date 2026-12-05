@@ -1,6 +1,6 @@
 # A compact-initial elbow sphere with varying radius and arclength keeps its complete normal tube
 
-There is a continuous family of closed embedded $C^2$ spheres with one fixed pair of material poles, constant physical area, $\operatorname{reach}\ge .7315$, initial diameter $D_0<7.311404$, and, at the same final time, $\delta_{\rm mat}>3.00$ and $\delta_E>.831$. Its arms have genuinely changing cross sections and genuinely changing arclength. The two previously tested angular coordinates have substantial common-metric errors. A common first fundamental form for this family remains open.
+There is a continuous family of closed embedded $C^2$ spheres with one fixed pair of material poles, constant physical area, $\operatorname{reach}\ge .7315$, initial diameter $D_0<7.052653$, and, at the same final time, $\delta_{\rm mat}>3.011674$ and $\delta_E>.960673$. Its arms have genuinely changing cross sections and genuinely changing arclength. The two previously tested angular coordinates have substantial common-metric errors. A common first fundamental form for this family remains open.
 
 ## The continuous family
 
@@ -59,3 +59,15 @@ For any positive distance $b<R_*$ the level at distance $b$ from the open spine 
 The exact old polar caps have the same axial tip displacements. In the compact aligned stance, adding $E$ changes only the common horizontal tip coordinate, so the polar separation is still $<2.953$. In the opposed stance $E=D=0$ and the original polar separation is $>8.974$. The half-difference of the two marked chord lengths gives $\delta_{\rm mat}>3.0105>.3D_0$ after every rigid motion and translation. The terminal diameter is at least its polar separation; Hausdorff distance bounds the change of diameter by twice the distance. The unmarked rigid-motion quotient consequently has $\delta_E>(8.974-7.311404)/2>.831$ at the same end time.
 
 The [numerical three-family comparison](../notes/2026-12-05-47462784473-three-compact-initial-elbow-spheres-keep-the-sampled-normal-balls-and-expose-the-full-metric-error.md) uses nine numerical root-selected frame controls. The continuous proof uses the explicitly rounded $E(t)$ above and its exact implicit area root. The reported curvature and displacement bounds cover both sets of controls in the indicated ranges, with the initial diameter enclosure here using the displayed exact compact $E=.48129$. [Directed output, 618 bytes, SHA256 a7567f84eb9a33335d9259696b0ffe03ed5c08c54467f1955c600495e7b49fed](https://github.com/Rogerhu12/math-research-public/actions/runs/47463760163/artifacts/15907943536).
+
+## Independent enclosure of the actual compact diameter
+
+For the exact compact $E=.48129$ above, [run 47464584518, job 145498108488](https://github.com/Rogerhu12/math-research-public/actions/runs/47464584518) gives positive normalized area excess $>.00015664$ at $D=.17339$ and negative excess $<-.00014735$ at $D=.17349$. The previous monotonicity identifies the unique root within this interval. The area evaluation first integrates the angular mean of $h$ exactly and encloses the remaining term with numerator $D^2f_x^2$ and positive denominator $\sqrt{(Lh)^2+D^2f_x^2}+Lh$. It uses 8192 radial subdivisions and 96 angular bins before adding the exact constant and varying linear pieces.
+
+Use center $(2.37308,0,0)$ and the two meridians $\cos v=\pm1$ on both identical compact arms. Outward enclosures of the centerline integral in 98304 subdivisions include the complete open subintervals. On the axial terminal extension each generator is straight, so the supremum is attained at an endpoint. On each fixed polar cap the initial meridian angle is $q^2/(2e)$ up to $e=.001$; afterwards the unscaled radius is exactly $\cos(q-e/2)$ and the axial displacement equals the integrated onset plus $\sin(q-e/2)-\sin(e/2)$. The proof uses 128 onset bins followed by 16384 correlated trigonometric intervals. The upper bounds for twice the distance to the common center are $7.052652419$ on the arms and middle, $7.029169895$ on the terminal straight patches and $7.032734290$ on the complete caps. The compact polar chord is $<2.950651$. Hence the same true motions and the same endpoints satisfy
+$$
+D_0<7.052653,\quad \operatorname{reach}\ge.7315,\quad
+\delta_{\rm mat}>(8.974-2.950651)/2>3.011674,\quad
+\delta_E>(8.974-7.052653)/2>.960673 .
+$$
+[Directed summary and reconstruction receipt](https://github.com/Rogerhu12/math-research-public/actions/runs/47464584518/artifacts/15908373144), ZIP 787 bytes, SHA256 `5265d99152f92c319a699a98870668ad14824dd20605e55af7ed4af83a31b25a`.
