@@ -1,0 +1,22 @@
+{
+  "name": "H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero",
+  "script": "amplitude_H060_fine_actual_return17p5_registered_source_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H060_step2p5_measured_return17p5_iter21_mapped_4f20805d.json",
+    "--plan-sha",
+    "7f94307dcd7aea5c0ef3022b152a0a9f77937ef9fb4df8bfe3cc88f0da30c67c",
+    "--minutes",
+    "270",
+    "--max-steps",
+    "65",
+    "--resume",
+    "47470335805/1/H060-fine-return135-from-measured-137p5-and-stopped30-to-original-zero/15920934729/c471af6fec4939fde0b14ba28424d3cb592f2263e076ce29f36bffb301b027fc"
+  ]
+}

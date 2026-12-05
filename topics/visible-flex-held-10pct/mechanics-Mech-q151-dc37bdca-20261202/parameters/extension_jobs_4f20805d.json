@@ -1,6 +1,6 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 187: resume the actual H060 compliant/synchronous hand history at its unfinished 15-degree field; refine three actual synchronous fingertip penalty fields using their original quadrature weights; read the synchronous H060 polar release from corresponding measured fields; continue the 90-degree actual well/saddle fold and the 30-degree saddle source Hessian. Receive the completed H020 free-phase cycle, other measured phase/release fields and two-source internal roots without repeating accepted computations.",
+  "purpose": "Extension 188: resume the H060 compliant/synchronous actual15 and H080 fixed/free actual30 hand fields after converting only module filenames to Path objects; correct the H040 compliant/free270 field using its saved genuine G5x4096 derivative; continue H080 free-amplitude returning135 from its own actual field; read the completed H010 first5 saved source forces. Receive the H060 fine free-phase prefix through returning20. Previously accepted fields and integrations are reused.",
   "jobs": [
     {
       "args": [
@@ -27,139 +27,97 @@
         "--resume-sha256",
         "5888d262cf0b778c710bf8c9e09857d3e100bb43e46feb502ca48fbc1db2d33d"
       ],
-      "name": "contact-H060-soft-sync-first-return-after-actual10-own15-low-search",
-      "script": "contact_H060_soft_sync_actual15_low_material_search_4f20805d.py"
+      "name": "contact-H060-soft-sync-real15-low-material-search-typed-file-paths",
+      "script": "contact_H060_soft_sync_15_low_search_typed_paths_4f20805d.py"
     },
     {
-      "name": "contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256",
-      "script": "contact_H020_fixed_270_H040_soft_115_same_fine_penalty_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H040_soft_sync_115_actual634_measured_penalty256_4f20805d.json",
+        "{task}/parameters/contact_H080_fixed_free_natural_A_phase633_4f20805d.json",
         "--registration-sha256",
-        "a04a06fb2ca66b1b5aa0889c5c49c0dd521437a8bac78788f0c1d4c15200d524",
+        "8414f8dc490ee3c7989962b4d8ec180ab3e7d2dbe2efc78cc4ac45bf9529085f",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--minutes",
-        "270",
+        "--through-index",
+        "144",
         "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4"
-      ]
-    },
-    {
-      "name": "contact-H040-fixed-sync-return105-632-penalty256-registered-38-weights",
-      "script": "contact_measured_synchronous_pad_penalty_exact_weights_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H040_fixed_sync_return105_actual632_penalty256_exact_weights_4f20805d.json",
-        "--registration-sha256",
-        "92d2d7459aaa26aff8621d767e47838b31f70050d57806c59a0a5ea7b16d5d69",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--kernel-cache-mib",
-        "14000",
+        "22500",
         "--tile-rings",
         "4",
         "--minutes",
         "270",
-        "--weight-source",
-        "{task}/parameters/contact_H020_soft_sync65_actual_38_quadrature_weights_4f20805d.json",
-        "--weight-source-sha256",
-        "b8fbba6b72717219a13316a697a147dad7e2dd1b6540aa133085919251dcc7ea"
-      ]
-    },
-    {
-      "name": "contact-H020-fixed-sync-out270-632-penalty256-registered-38-weights",
-      "script": "contact_H020_fixed_270_H040_soft_115_same_fine_penalty_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H020_fixed_sync_270_actual632_measured_penalty256_4f20805d.json",
-        "--registration-sha256",
-        "880b7cd5da6b6da98116e1bb80d400d330a4714bf3cc3f34574290e4430e7bfa",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4",
-        "--weight-source",
-        "{task}/parameters/contact_H020_soft_sync65_actual_38_quadrature_weights_4f20805d.json",
-        "--weight-source-sha256",
-        "b8fbba6b72717219a13316a697a147dad7e2dd1b6540aa133085919251dcc7ea"
-      ]
-    },
-    {
-      "name": "contact-H060-soft-sync-return90-mapped-polar-release-real-641-field-readback",
-      "script": "contact_H060_sync_return90_polar_release_halfturn_readback_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H060_sync_return90_polar_release_halfturn_readback_4f20805d.json",
-        "--registration-sha256",
-        "9366ab01806f13a1e772f0b38c885b59e203346678b80ade3299fa05bf726b5a",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "a90-local-positive-wall-fold-from-linked-actual-well-and-saddle",
-      "script": "fold_a90_connected_pair_actual_center_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_a90_connected_pair_actual_center_4f20805d.json",
-        "--request-sha",
-        "f7cbe3d12a3259c9fcdc203d72d5b8f2881d1f56b074af8a2162be95d6d382eb",
-        "--minutes",
-        "261"
-      ]
-    },
-    {
-      "name": "a30-h00365-connected-saddle-resume-first-G5-Hessian-block416",
-      "script": "fold_a30_h00365_connected_fixed_wall_root_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_a30_h00365_connected_saddle_4f20805d.json",
-        "--request-sha",
-        "611b39edaa96ddf4571d84d170084c1b7d1c2f502292f10e8fb43b4f4b4296b0",
-        "--minutes",
-        "269",
         "--resume",
-        "47477186826/1/a30-h00365-connected-saddle-from-actual-middle-negative-reaction/15919228106/fb2f1f3cfa28a6b3622f8085b3f07a18977430f4e2294cb14b3f5e7149b40494"
+        "{task}/parameters/contact_H080_fixed_free_actual25_unfinished30_resume_4f20805d.json",
+        "--resume-sha256",
+        "0e5515a404d19152fbdfa54d7e449ecaacfec1984d900e3fa75c5065f8d5f140"
+      ],
+      "name": "contact-H080-fixed-free-real30-low-search-and-mapped-file-paths",
+      "script": "contact_H080_fixed_free_30_low_search_typed_paths_4f20805d.py"
+    },
+    {
+      "name": "contact-H040-soft-free270-2435-pressure-2048-to-4096-source",
+      "script": "contact_H040_pressure_2435_source4096_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_pressure_2435_source4096_4f20805d.json",
+        "--plan-sha256",
+        "573d0ae295f467b786cf436acd09eecddedcccbf899aab6fafbcc786f17da6ac",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "14000"
+      ]
+    },
+    {
+      "name": "H080-return135-from-actual-return140-and-stopped33-with-own-zero-face",
+      "script": "amplitude_H080_return135_measured_face_and_actual_tail_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H080_return135_measured_zero_face_and_actual_tail_4f20805d.json",
+        "--plan-sha",
+        "7caf78f4b4c3df1ae4aa6ad6e28c4400bf6ea0fbb1be6b30d3460397f59cbe3c",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47481123765/1/H080-return165-actual-iteration2-mapped-current-source/15919215243/878ded6965bcbdec0deb824e8b94501704de46ac57db8607e73b9fd86f82487e"
+      ]
+    },
+    {
+      "name": "H010-first5-actual-chord-225-complete-saved-G3-G5-readback",
+      "script": "amplitude_H010_actual_chord_225_saved_force_pair_readback_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_actual_chord_225_saved_force_pair_readback_4f20805d.json",
+        "--plan-sha",
+        "779f6ebc20f89ab5eb696668b5dd6e10951fc585b38633d50f66e5b3d83f99ae",
+        "--minutes",
+        "85"
       ]
     }
   ]
