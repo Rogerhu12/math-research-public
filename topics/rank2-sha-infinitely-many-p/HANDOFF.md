@@ -44,13 +44,13 @@ $$
 [R1153](results/R1153-the-exact-archimedean-and-net-quadratic-budget-of-theta-toda.md) 已把同一 $A_N$ 的复处误差压到 $O(N)$，主因子为 $(4\gamma)^{N(N-1)/2}\prod_{j<N}j!$。在 $b=1$ 归一上完整扣除 R1150–R1152 的各处因子；即使再支付 $7,13$，所得上界的二次系数仍严格为正。实际 primitive 高度的额外节省及其在原中央整数上的收益仍待证明。
 
 3. **中央仍欠什么。** 短基可在 $3n<q<6n$ 全 prime 窗口保 $h_{q-1}\bmod q^2$，得到非零整数 $|I|\le32760T^2$，$T=\prod q$；真坏给 $T^2\mid I$，这个界容许非零倍数。须在同一实际矩阵找到额外 conditional rank defect 或更小高度。[R1151](results/R1151-the-inert-smith-layers-and-actual-central-minors-of-theta-toda.md) 已给完整惰性前两 Smith 层：$S$ 在 $N=(q^2+q)/6$ 的 Hankel 行列式有精确估值 $(7q-5)/6$，该层不依 whole 失败。另一真正中央窗 $M=(1+\ell(q+1))q^2-1$ 保 $s_{q+1}$，最大窗真坏额外两位；CRT 可对齐同一非零整数，仍须支付中心高度。公共 Actions [47559172980](https://github.com/Rogerhu12/math-research-public/actions/runs/47559172980/job/145796195756) 已成功独立复核 $q=23,29$；在 $29$ 处 $h_{30}$ 与最大中央窗的估值分别为 $2,8$。
-4. **完整 $C_q$。** arithmetic 继续实际 Manin 展开与尾项控制。新 faithful complex 值平均、真实固定 Manin sector 的非零供应稿待根全文核；分项非零不能代整个 $C_q\bmod n$。whole progression / 平均 $\log h_q$ 或分数矩无界仍是完成门。
+4. **完整 $C_q$。** arithmetic 继续实际 Manin 展开与尾项控制。新 faithful complex 值平均、真实固定 Manin sector 的非零供应稿待根全文核；分项非零不能代整个 $C_q\bmod n$。whole progression / 平均 $\log h_q$ 或分数矩无界仍是完成门。 [R1154](results/R1154-the-original-tame-height-multiplier-at-every-depth.md) 在 $E_{137},E_{219}$ 分别证明唯一 $\Lambda_{p,E}$ 把同一固定点对的几何驯高度行列式乘成原二次项，保任意深度、全辅助轴和 Hecke 因子。其非零恰当通常 $\Sha[p^\infty]$ 有限，有限时估值恰为群阶估值。需跨无穷多个研究 $p$ 控制真比例。
 5. **其它原输入。** R1122–R1134 whole norm/cap 已构造但 base Div 仍兼容；R1135 原点深度不能给 usual corank 上界；原紧射线标量、Gaussian 原角和固定秩二曲线对继续保持开启。专职 global 守完整量词并查新输入。
 
 ## 规则与真实同步
 
 根 README 全部读过；每小时至少实际 pull，每次比较根/题 README，有变只读差异并立刻执行。新数学计算按原交接只用公开 Actions；每条结论即推；非快进立即 pull/rebase 后重推，不 force，不改根 LOG；凭据只在命令行。子代理显式 gpt-6.2-astra / ultra，并保持专职 global。md 按根大小规则，HANDOFF 不超过10KB。
 
-- 公开最后成功实际 pull：2026-12-05 19:49:27 UTC，读到 44f7ed9ca07e716ada6fb8b4e7bc8bf0fdd353a9；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
+- 公开最后成功实际 pull：2026-12-05 19:55:15 UTC，读到 89549db0e5f4628bd55c9ba6a53b87c386a1a532；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
 - 私库在新的浅层部分克隆中实际pull成功，读到9a3bfba1b4f78adcb1da7499d96d1265c9f1e5a7；根README blob f91824ac60d4bc6180e9920d249caacfde83f714 与原已读80dbacc32c0a97207aac171f2f008635dc92e30f相同。QUEUE登记已推 d45895e97fa402276ce9c45b12c2aa352bdac6b5，状态为“进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）”。
 - 18:45恢复后两库曾多次超时、18:56又离线/API限流；原始未提交稿均已完整备份，失败fetch遗留206MB临时pack已清。19:06真实同步成功后磁盘又满，正清理本轮可重建旧克隆缓存；未碰其它会话文件。接口提交只传小文本，非force expected-head保护；终端可用且同步成功时恢复git commit/push。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1154（已证明）**　[原完整二次项在所有普通素数幂上的固定几何驯高度公式](results/R1154-the-original-tame-height-multiplier-at-every-depth.md)。对 $E_{137},E_{219}$ 各自和每个充分大的普通 $p$，同一 $\Lambda_{p,E}\in\mathbf Z_p$ 将固定有理点对的驯高度行列式乘为原 Mazur–Tate 二次项，在任意 $p^j$ 与任意个良好惰性辅助轴同时成立，保留完整 $(-2)^{1-|Q|}$ 因子。通常 $\Sha[p^\infty]$ 无限时 $\Lambda_{p,E}=0$，有限时其估值为群阶的 $p$ 估值；并得到两个辅助素数完整普通公因子的行列式整除。
+
 - **R1153（已证明）**　[同一 Toda 多项式的复处高度与扣除各处整除后的二次预算](results/R1153-the-exact-archimedean-and-net-quadratic-budget-of-theta-toda.md)。原 $A_N$ 的系数上界为 $K^N(4\gamma)^H\prod_{j<N}j!$，$H=N(N-1)/2$。按同一单位模型扣去 R1150–R1152 的普通、固定与惰性因子后，净预算的剩余二次系数有显式表达；即使再计 $7,13$ 的普通下界，该上界的二次系数仍严格为正。实际原始系数高度及中央特化可另有抵消。
 
 - **R1152（已证明）**　[原 theta Toda 在固定素数及所有惰性处的内容因子](results/R1152-the-fixed-and-inert-content-of-the-actual-theta-toda-polynomials.md)。三条实际来源在 $2$ 处均有完整双阶乘整除，在 $3$ 处逐项精确满足 $v_3([z^{\epsilon+6j}]U)=-j-v_3(j!)$。双侧 Hasse 导数给出每个多项式系数在 $3$ 与所有惰性 $q\ge5$ 的有限阶估值下界；单位模型每个好惰性处至少支付 $N^2/(q^2-1)+o_q(N^2)$，$17\mid34$ 使该处进一步加强。转回原曲线只计一次齐次因子。

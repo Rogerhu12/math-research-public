@@ -50,6 +50,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 
 **整个 $C_q$。** 邻题 c9c9d1e4 R1 与053b0974 R3已把充分判据扩大到所有好奇 $p$ 和任意深度。对每个有限 $S$，须在整个 $q\equiv-1\bmod 4\prod S_{odd}$ 素数级数中找到一个完整 $C_q\ne0$；旧 norm 筛非强制。或证原 $h_q$ 的平均 $\log h_q$ /某 $0<\alpha<1$ 分数矩无界。指定分项、Fricke对、固定分量、非退化高度、无界阶和一阶平均都不足。93e06dda 的固定 $p$ 最优读数与有限同步已知，不重做。
 
+[R1154](results/R1154-the-original-tame-height-multiplier-at-every-depth.md) 对 $E_{137},E_{219}$ 分别给出所有良好惰性辅助轴和所有 $p^j$ 上的同一几何比例 $\Lambda_{p,E}$，其非零性恰表示原通常 $\Sha[p^\infty]$ 有限。两辅助素数的交叉差已含 $\gcd((q-1)/2,(r-1)/2)$ 的完整容许普通部分。尚须在无穷多个不同普通 $p$ 上证其中一条曲线的比例非零，或从原标量整除获得足够的跨素数高度约束。
+
 **指定原点和 Gaussian 原函数。** R1135给真实原点深度非整除的无穷普通见证，但 strict Selmer 余秩仍 $1+c_p$，固定深度在原归一化中消去；须控真正全局高度分子。R1123–R1125的固定/moving原CM点独立及半长残余轨已付，仍缺指定 tame 投影的小高度非零。R1113–R1115全分支 $\mu=0$、全部 divided derivatives 非零不排中央总质量抵消；R1120第二Gaussian中心失算术性，不能免费多中心。full-tame CRT真degree0及所有原principal parts仍要付。
 
 **完整 governing 射线与通常群。** R1122已接原解析和Artin条件，并精确给faithful whole有限群 $k^d$、原 $d=\dim\Sha(E_{137})[p]$；交集不是旧缺口，base Div仍容纳其中。R1126任意深完整迹核读原 $\Sha[p^B]$，还需同一完整格的小于既有斜率的独立上界。R1127–R1129同平面whole群与所有整块已付。R1130–R1134真实原点norm、旧线cap、全部循环方向及一例外严格方向都已构造；即使 $p^2$ cap来自原Div，也只给 $\mathrm{cor}\,\mathrm{Div}(U)[p]=pH$，与正余秩相容。必须在同一指定目标有独立norm消失与真正Div非零norm，不能混用纯因子或不同中间域。
