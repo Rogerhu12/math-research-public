@@ -1,0 +1,18 @@
+{
+  "name": "a90-M11-own-negative-middle-to-connected-saddle",
+  "script": "fold_a90_M11_follow_original_measured_branch_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a90_M11_continue_shared_middle_saddle_4f20805d.json",
+    "--request-sha",
+    "80cb87e7eca6d6906f14839cce37bb1e97c362e7a0963ac070d5ff74ec779a75",
+    "--minutes",
+    "264"
+  ]
+}

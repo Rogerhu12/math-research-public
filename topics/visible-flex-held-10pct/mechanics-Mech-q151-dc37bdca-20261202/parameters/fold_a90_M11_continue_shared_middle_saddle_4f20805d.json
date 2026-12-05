@@ -1,0 +1,19 @@
+{
+  "role": "saddle",
+  "archive_registration": [
+    "parameters/read_a90_M11_original_pair_and_source_checkpoints_4f20805d.json",
+    "5ac3d3001433319b7aa62806f82c8fb8ed317507b0bcd7f270a7a24c4252745c"
+  ],
+  "observed_original": [
+    "results/runs/47517057903/extension-1-a90-read-original-M11-material-force-sections-and-matrix-checkpoints/output/M11_original_pair_and_checkpoint_readback.json",
+    "6fc3eb2f256e9ce14feb258a3ff9da3084426e0764ea3e57d04980d44db93078"
+  ],
+  "shared_middle": "3d4115ad8b4f3840ad7a0f8242d85bb418457c1d248c515d8a086e86f48f2e1e",
+  "initial_high": "9e87faf54f5c2263d70f35c0d33574b892aa75f90cc57fcbaf13d3d78230d06e",
+  "partial_G5_state": "75e0cebee8be657002a620e8c73c8280481ab398dbec3a4e454137131c74498c",
+  "operators": {
+    "scripts/fold_a90_M11_follow_original_measured_branch_4f20805d.py": "b7c94a96bf6a3a98a1d24caf764fe4c93a142c41ed02f25537ebb46736452eea",
+    "scripts/receive_a90_M11_original_material_work_and_connected_sections_4f20805d.py": "702caeb8f7fe0bfaeb1acef81fded1c921553f70df2d77128fa91aac4e69ec00",
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  }
+}
