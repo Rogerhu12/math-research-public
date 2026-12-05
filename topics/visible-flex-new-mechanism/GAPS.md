@@ -2,7 +2,7 @@
 
 ## 两臂空间弯向与整球共同度量，2026-12-05
 
-[完整空间弯臂证明](./results/R938-spreading-the-curvature-direction-of-both-elbows-preserves-the-whole-tube-and-the-pointwise-curvatures-but-exposes-a-global-intrinsic-shear.md)给全部时相 reach $\ge1$，并在同一物料下逐点保两主曲率、面积和高斯曲率。[21次真末态与选定九帧](./notes/2026-12-05-47468849233-twenty-one-spatial-bishop-endpoints-preserve-the-curvature-fields-and-select-a-one-third-error-complete-motion.md)把含剪切的完整同张量误差降至 $.320151$，最末极弦 $8.28176$；首末积分 $\int|\nabla K|^2dA$ 不同，纯圆横截电影仍须真改形。接续同时释放首侧、末侧的非圆截面和实际轴向位置。
+[完整空间弯臂证明](./results/R938-spreading-the-curvature-direction-of-both-elbows-preserves-the-whole-tube-and-the-pointwise-curvatures-but-exposes-a-global-intrinsic-shear.md)给全部时相 reach $\ge1$，并在同一物料下逐点保两主曲率、面积和高斯曲率。[21次真末态与选定九帧](./notes/2026-12-05-47468849233-twenty-one-spatial-bishop-endpoints-preserve-the-curvature-fields-and-select-a-one-third-error-complete-motion.md)把含剪切的完整同张量误差降至 $.320151$，最末极弦 $8.28176$；首末积分 $\int|\nabla K|^2dA$ 不同，纯圆横截电影仍须真改形。[有向末极弦](notes/2026-12-05-47469337657-the-continued-bishop-sphere-has-a-certified-endpoint-chord-and-rejects-all-four-noncircular-section-directions.md)与紧起时解析球将初径收至 $7.03$、同末材料幅 $>2.6369$ 和无标形距 $>.5974$，原全域同张量误差严 $<.321$。[首个全时世界波的四次接受](notes/2026-12-05-47470446835-four-actual-ambient-shape-and-material-changes-improve-the-whole-bishop-sphere-tensor-while-retaining-the-spatial-budgets.md)真正改变首末及其间的实体，两布局峰 $.25570/.25595$、两侧法球均负，整时空间预算待有向系数复核。
 
 ## 新负曲率轴速与九帧共同物料，2026-12-05
 
