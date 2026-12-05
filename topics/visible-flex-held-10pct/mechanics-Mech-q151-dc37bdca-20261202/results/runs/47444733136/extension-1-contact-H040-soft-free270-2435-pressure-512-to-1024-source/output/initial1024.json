@@ -1,0 +1,118 @@
+{
+  "owner": {
+    "physical_parent": {
+      "origin": "079581011da9f74bc13e8b457d826a05b1ddbd763392d0283ba0908ea078b607",
+      "original_operator": "91f6c73fc4efa17477b5330fb4986beafe7d46ae998df8e689bac9591a9bcb08",
+      "A": "ee30af67f51ff4f88c34febd11bd0dced5d188e48c0cd1dac84274cfe0f4e20b",
+      "W": "bfcaee5e690f568cb0dcd30395aa31150a7c2c6e7290106c55befa24959054c2",
+      "H0": "c02f6a6f79922287228908b7e5d2f213e5e43f42b657427adaf600cad795b45e",
+      "patches": [
+        {
+          "label": "plus",
+          "source_peak": {
+            "chart": "shoulder",
+            "side": 1,
+            "q": 0.005613897321490572,
+            "u": 3.141592653589793
+          },
+          "sigma0": 0.005613897321490572,
+          "u0": 3.141592653589793,
+          "radius_mm": 3.534563595500468,
+          "radius_to_equivalent_active_disk": 5.0,
+          "g_sigma_sigma": 3706.456863283791,
+          "g_sigma_u": -9.934201987098722e-14,
+          "g_u_u": 3706.470290927637,
+          "sigma_bound": 0.05805723186313548
+        },
+        {
+          "label": "minus",
+          "source_peak": {
+            "chart": "shoulder",
+            "side": 1,
+            "q": 0.005613897321490572,
+            "u": 0.0
+          },
+          "sigma0": 0.005613897321490572,
+          "u0": 0.0,
+          "radius_mm": 3.534563595500468,
+          "radius_to_equivalent_active_disk": 5.0,
+          "g_sigma_sigma": 3706.456863283791,
+          "g_sigma_u": 0.0,
+          "g_u_u": 3706.470290927637,
+          "sigma_bound": 0.05805723186313548
+        }
+      ],
+      "physical": 2439,
+      "allowed_shell": 2433,
+      "spring_coordinates": 2,
+      "source": "g5t512",
+      "common_face": [
+        48,
+        512
+      ],
+      "plan": "743fda60a145b0da104f68ecaff6651a1cc978a5eb2238fdbec179f83605e92b"
+    },
+    "endpoint": "080246c1a645dcb4c4a04b83f3143ef019373f97f0c7e05bc4878b6073dee010",
+    "source": "g5t1024",
+    "registration": "403ba582972e796b1ab821fd9c3a95ffdc017b7ca0254316d094c9d09bf96bd3",
+    "old_operator": "ec954317f8a3805df8cf3c126737c3575f3f18081db1707d9530a7df20d23d65",
+    "source_axes": [
+      "g3t1024",
+      "g5t2048"
+    ]
+  },
+  "measured": {
+    "membrane_J": 0.0008608676900194119,
+    "bending_J": 0.03666476722312774,
+    "shell_J": 0.03752563491314715,
+    "min_area_ratio": 0.9991915120895882,
+    "quadrature_strain_extrema": {
+      "middle_min": -0.0011633740779915381,
+      "middle_max": 0.0016494052293652278,
+      "exterior_min": -0.01029934260569895,
+      "exterior_max": 0.0056170584057302275,
+      "interior_min": -0.0052062969275480445,
+      "interior_max": 0.010337805467283911
+    },
+    "source_rule": "g5t1024",
+    "x_sha256": "4e988e6505eba08e9cb2839af56fe7c900c3525f24e416343b5360613ba499c4",
+    "d_sha256": "00f0b087d015f395093cc94d09ed70731d13f95f36150f9721838f29882c600e",
+    "total_potential_J": 0.042399506141958324,
+    "contact_J": 2.8243761702558084e-05,
+    "finger_J": 0.004845627467108618,
+    "drive_torque_Nm": -1.3299036651370778e-07,
+    "upper_drive_torque_Nm": -1.3299036651370778e-07,
+    "lower_drive_torque_Nm": 0.0,
+    "finger_N": [
+      2.201278594689495,
+      2.2012785936518555
+    ],
+    "finger_travel_mm": [
+      2.201278599106115,
+      2.201278597391674
+    ],
+    "finger_area_mm2": [
+      1.7969169856440226,
+      1.7969169856440226
+    ],
+    "C_over_C0": -0.7402856159284769,
+    "projected_C_mm": -6.645752016309169,
+    "projected_S_mm": 2.4380630111350792e-05,
+    "amplitude_ratio": 0.7402856159334585,
+    "projected_inf": 0.006435626222483299,
+    "projected_l2": 0.007734865028071855,
+    "constraint_residual": 2.3869795029440866e-15,
+    "operator_identity": "ddd5ddd44c3582d390d4eafb41fb78fb1e2724f71f61f0af6590e49626a49ef9",
+    "upper_pose_min_correlation": 0.9997123841785746,
+    "lower_yaw_correlation": 1.0000650554304793,
+    "proper_pose": true
+  },
+  "material_gradient": {
+    "path": "reference_arrays/shell_gradient.npz",
+    "npz_sha256": "15242c9d7a6fc353d0a636cc4a8735c315f170007173de56bf2227d94ca1d86e",
+    "raw_sha256": "7c8fb73c13097a993b83ed78ef72c88179ebe89763292f8053aa988adae4783c",
+    "shape": [
+      2439
+    ]
+  }
+}
