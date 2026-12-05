@@ -1,0 +1,22 @@
+{
+  "name": "contact-H060-soft-free635-from-real-i0-first-return144",
+  "script": "contact_H060_small_history_from_actual_prefix_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_soft_free_635_from_actual_47455070554_through_return_4f20805d.json",
+    "--plan-sha256",
+    "0dba75e8115ffffc2cfe87b8a2afd02d701901e052afa483e4cd99353169589e",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "14000",
+    "--minutes",
+    "270"
+  ]
+}
