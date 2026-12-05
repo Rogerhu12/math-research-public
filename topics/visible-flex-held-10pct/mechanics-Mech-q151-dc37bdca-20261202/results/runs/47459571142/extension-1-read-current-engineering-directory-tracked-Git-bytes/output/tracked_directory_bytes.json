@@ -1,0 +1,211 @@
+{
+  "schema": "q151-tracked-directory-bytes-v1",
+  "source_commit": "0a35bc43cb934080317ed776b5997fdb3da045bb",
+  "task": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
+  "root_README_git_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+  "measured_at_UTC": "2026-12-05T01:11:20.873127+00:00",
+  "tracked_blob_count": 15317,
+  "tracked_total_bytes": 206593701,
+  "directory_limit_bytes": 200000000,
+  "remaining_bytes": -6593701,
+  "within_existing_directory_limit": false,
+  "git_metadata_sha256": "d0f11e3073431d7b4b30c98a80ec32452f50dfb8caddc113a5d2178c469049e3",
+  "grouped_bytes": {
+    ".gitignore": 25,
+    "REPORT.md": 99062,
+    "REPRODUCE.md": 90130,
+    "RUN_LOG.md": 92516,
+    "SOURCE_MANIFEST.json": 991249,
+    "figures": 5376963,
+    "notes": 1560230,
+    "parameters": 3545357,
+    "requirements.txt": 60,
+    "results": 182232118,
+    "scripts": 12322045,
+    "workflows": 283946
+  },
+  "largest_run_directories": [
+    {
+      "run_id": "46931697963",
+      "bytes": 14178271
+    },
+    {
+      "run_id": "46926975423",
+      "bytes": 9769261
+    },
+    {
+      "run_id": "47416840103",
+      "bytes": 4759781
+    },
+    {
+      "run_id": "47191054342",
+      "bytes": 3045525
+    },
+    {
+      "run_id": "47249054908",
+      "bytes": 2896637
+    },
+    {
+      "run_id": "47170403207",
+      "bytes": 2643293
+    },
+    {
+      "run_id": "47414895521",
+      "bytes": 2625287
+    },
+    {
+      "run_id": "47360470464",
+      "bytes": 2529339
+    },
+    {
+      "run_id": "47180386168",
+      "bytes": 2513931
+    },
+    {
+      "run_id": "47363289643",
+      "bytes": 2408755
+    },
+    {
+      "run_id": "47339909482",
+      "bytes": 2318004
+    },
+    {
+      "run_id": "47398014025",
+      "bytes": 2216362
+    },
+    {
+      "run_id": "47227661233",
+      "bytes": 2200364
+    },
+    {
+      "run_id": "47419595031",
+      "bytes": 2005437
+    },
+    {
+      "run_id": "46709564962",
+      "bytes": 1968156
+    },
+    {
+      "run_id": "47228614340",
+      "bytes": 1828791
+    },
+    {
+      "run_id": "47161130215",
+      "bytes": 1759009
+    },
+    {
+      "run_id": "47280244657",
+      "bytes": 1751943
+    },
+    {
+      "run_id": "47156224346",
+      "bytes": 1676232
+    },
+    {
+      "run_id": "47213375578",
+      "bytes": 1653935
+    },
+    {
+      "run_id": "47168598134",
+      "bytes": 1522276
+    },
+    {
+      "run_id": "47205864405",
+      "bytes": 1488605
+    },
+    {
+      "run_id": "46979218720",
+      "bytes": 1405661
+    },
+    {
+      "run_id": "47232027285",
+      "bytes": 1392167
+    }
+  ],
+  "largest_tracked_files": [
+    {
+      "path": "results/source_receipts/original_free_native_path_records_4f20805d.tar.gz",
+      "bytes": 1205891,
+      "git_blob": "4bad15bba65748debe71f9585ca3e11c8526c68b"
+    },
+    {
+      "path": "SOURCE_MANIFEST.json",
+      "bytes": 991249,
+      "git_blob": "cb44d17cb5c36377170c11d551f675566b6ba527"
+    },
+    {
+      "path": "results/runs/47228614340/extension-1-H060-full90-actual-M13-complete-G5-256-and-G3-fixed-section/run.json",
+      "bytes": 971630,
+      "git_blob": "6cbb5dec3ecdd703aada15909a05a8ca4fb8abd3"
+    },
+    {
+      "path": "figures/q151_contact_shell_L1_4f20805d.png",
+      "bytes": 781723,
+      "git_blob": "6aa26a1cb2e046b9b7b180cb1d8b0f663c2febba"
+    },
+    {
+      "path": "figures/q151_contact_loads_L1_4f20805d.png",
+      "bytes": 775143,
+      "git_blob": "6903bc59f3546f631fed84b7cf9170443e7c6611"
+    },
+    {
+      "path": "results/runs/46715502967/surface-envelope/phase_surface_envelope_A.csv",
+      "bytes": 771332,
+      "git_blob": "c6cad831793d5d62680b7866a66f3c100874c017"
+    },
+    {
+      "path": "results/runs/46931697963/extension-1-fold-a90-K25/run.json",
+      "bytes": 720163,
+      "git_blob": "6fdadac62570f01f7d9827ec9a7213d208cdbed8"
+    },
+    {
+      "path": "results/source_receipts/contact_first_level_original_cycles_4f20805d.tar.gz",
+      "bytes": 680264,
+      "git_blob": "03818dc5dacc0a117c3a5a4d000772fe93f09e18"
+    },
+    {
+      "path": "results/runs/47197802046/extension-1-fold-a30-original48-actual-K81-both-one-percent-sides/run.json",
+      "bytes": 637362,
+      "git_blob": "7270c93b82e7d6967fbebfa974a43359443c8c9f"
+    },
+    {
+      "path": "results/runs/47227661233/extension-1-H060-actual-M11-zero90-complete-G5-256-and-G3-section/run.json",
+      "bytes": 635751,
+      "git_blob": "c94da5fa0739ab92bfe551cd987ec82b5081a2b5"
+    },
+    {
+      "path": "results/runs/47227661233/extension-1-H060-actual-M11-well30-complete-G5-256-and-G3-section/run.json",
+      "bytes": 635749,
+      "git_blob": "f8c5a8653bad0cf01fa996c37530abdd68063701"
+    },
+    {
+      "path": "results/runs/47180386168/extension-1-H060-M7-finish-six-saved-spectra-direct-coordinate-recovery/run.json",
+      "bytes": 598213,
+      "git_blob": "cda13a204bd40140a9e097ee67a591bbb9da39e3"
+    },
+    {
+      "path": "results/runs/47205864405/extension-1-H060-M7-finish-two-well-JSON-ignore-signed-temporary-files/run.json",
+      "bytes": 597451,
+      "git_blob": "302782db6b0b1e06277235a8ff4a03a0e7de1fad"
+    },
+    {
+      "path": "results/runs/47156224346/extension-1-H060-actual-M7-three-complete-deformed-source-sections/run.json",
+      "bytes": 596234,
+      "git_blob": "36746e4225a7b367d6b9bfa61861fe97c50f18a5"
+    },
+    {
+      "path": "results/runs/46926975423/extension-1-contact-h040-compliant-sync-L2/output/cycle.json",
+      "bytes": 584622,
+      "git_blob": "a82e1b4df39fb4acee98a558a96626c1c052e1ac"
+    },
+    {
+      "path": "results/runs/46926975423/extension-1-contact-h060-compliant-sync-L2/output/cycle.json",
+      "bytes": 582618,
+      "git_blob": "3256dfd0a59cead8287df6f8f9e602f9f461ba8d"
+    }
+  ],
+  "read_only": true,
+  "physics_file_contents_read": 0,
+  "new_shell_evaluations": 0,
+  "scope": "Tracked Git blob bytes at this immutable commit. This is directory housekeeping, not a new physical convergence criterion."
+}
