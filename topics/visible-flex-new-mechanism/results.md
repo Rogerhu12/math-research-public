@@ -35,6 +35,8 @@
 
 ## 历史索引
 
+- [Full form development and two-rim flux on the real tapered spindle](notes/2026-12-05-developing-all-three-second-form-components-between-the-true-rims-and-testing-their-two-dimensional-boundary-flux.md) The two-boundary reconstruction retained large actual curvature after 48 steps. The numerical signed-flux test reached 0.8502 of its available support.
+
 - [The full weak Codazzi boundary flux for a fixed two-dimensional metric](results/R939-the-full-two-dimensional-weak-codazzi-boundary-flux-characterizes-the-gauss-and-focal-convex-relaxation-on-a-fixed-metric-annulus.md) A sharp Gauss and focal convex hull, with a signed option on positive-curvature components, gives necessary and sufficient tests for the relaxed two-boundary second-form problem.
 
 - [Four moving shoulders extend into a sampled sub-ppm free collar](notes/2026-12-05-the-aligned-material-continuation-crosses-the-original-shoulder-interface-below-one-ppm-at-four-times.md) The same fixed metric gives 0.796–0.950 ppm on a 47×1077 layout through free x=.0017. The next region still contains a mixed Gauss-curvature transition.
