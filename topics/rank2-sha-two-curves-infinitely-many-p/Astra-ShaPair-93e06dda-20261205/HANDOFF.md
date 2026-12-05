@@ -14,6 +14,7 @@
 - Coates–Liang–Sujatha I/II、Stein–Wuthrich 2013、Chang–Xiao 2611.38422 的已核结论未关闭无限量词；Kim 2609.15328v2 的 non-CM/残余满像条件不覆盖原曲线。原 Castella 类的无限非零仍待证明。
 - 旧会已查 arXiv、已刊本、Hexagon、Zenodo、作者公开 GitHub 与 openai/math；仅复用明确写出的检查，不声称本轮逐一重访所有旧文献，也不由检索未得断言文献不存在。
 - 本轮增量原文与作者仓库核查在 [详细笔记](notes/literature-status-20261205.md)。2612.04472、2612.05691、2612.05177 等新文的准确前件未给本题原二阶非零；openai/math 的目录及 Lean 清单与旧核版本相同。未把未公认预印本作为无证明黑盒。
+- 本轮针对固定Gaussian留数又核外文正文与版本，见[增量文献笔记](notes/literature-update-fixed-gaussian-residue-20261205.md)。固定Taylor全次数、超奇U_p整除、较高Kolyvagin导数和秩零扩域结果均未供给本题原跨p非零；作者摘要项另标明，未当黑盒。
 - 指定 RH/Dirichlet GRH Lean 五主定理按其实际复零点陈述可用；本会 R1–R5 未调用它们，不将其误作 $p$ 进估值定理。
 
 ## 已读与协作
@@ -47,7 +48,7 @@ R1–R7 已证明原增广类的全深重建、同步最优见证、全奇研究
 
 ## 同步、规则与环境
 
-最近两库 actual pull 的规则核读提交为公开8eeacc46a5722bc5ffa0d4140f1f83c777e5006c、私有65e8a142dae2940c8f87fd6498e7b0ec3daecad1。规则 blobs：公根 b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714，均未变。继续至少每小时实际 pull；每次核规则diff，非快进立即 rebase/push，不 force。API 检查不冒充 actual pull。
+最近两库 actual pull 的规则核读提交为公开28f47add4d821d7c375338607fbc9534b3548c16、私有9e70d5b2db1219823e2650a6ebcac555e5a60910。规则 blobs：公根 b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714，均未变。继续至少每小时实际 pull；每次核规则diff，非快进立即 rebase/push，不 force。API 检查不冒充 actual pull。
 
 执行端曾断连、清空临时缓存及磁盘满；08:04确认旧副本无独有内容后，仅重建本会公库可再生副本，部分克隆并actual pull成功，随后08:10再次遇磁盘写入失败；本会部分副本在 /workspace/scratch/93e06dda4ee1/Astra-ShaPair-93e06dda-20261205/repos。可用时一律原生git，非快进立即rebase；不可用时按根8/17仅用小文本API、检查新父提交且force=false。详细中断记录见log，凭据只在命令行临时环境。
 
@@ -61,4 +62,6 @@ R14–R18均已单独推送，08:28在#84评论7428289101一并登记提交号�
 
 - [R18](results/R18-four-independent-cartier-images-and-nonzero-original-gaussian-convolutions.md)：两原行两个真主部的四个Cartier像在全部CM纤维上线性独立；固定有限jp频率内实际Gaussian卷积秩4，对每个充分大惰p成立。原separator给定的线性和仍可为零。55edd53515a58cd40cd5505ac9c12afb1ccb6e1a。
 
-- [R19](results/R19-the-original-marked-residue-as-an-oriented-gaussian-fixed-point-trace.md)：原η₁在O全纯、η₂至多简单极且留数D^(1/p)；给全极部正合列及原核。真正2/5挠点函数u补共同torus符号，固定ι的F定点恰为定向原轨道，原D变成固定Artin代数中的真实迹。移动乘子未消去，非零仍缺。
+- [R19](results/R19-the-original-marked-residue-as-an-oriented-gaussian-fixed-point-trace.md)：原η₁在O全纯、η₂至多简单极且留数D^(1/p)；给全极部正合列及原核。真正2/5挠点函数u补共同torus符号，固定ι的F定点恰为定向原轨道，原D变成固定Artin代数中的真实迹。移动乘子未消去，非零仍缺。9784ae44c30ff8b6a3be478d9e72ce29740a1f00。
+
+- [R20](results/R20-two-original-inputs-on-each-active-gaussian-cartier-class.md)：只保留原第一行实际采样的j≡1或3(4)后，两真输入仍有固定unit二minor；复用旧R25的j₈。原D=0精确等价唯一vR多项式primitive及末式q_m=20(p−4)r_{m−1}，全卷积相消仍未排除。

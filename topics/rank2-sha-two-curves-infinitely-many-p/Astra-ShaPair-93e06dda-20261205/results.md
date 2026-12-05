@@ -37,3 +37,5 @@
 - **R18（已证明，中间结果）**：[四个独立Cartier像与实际Gaussian卷积非零](results/R18-four-independent-cartier-images-and-nonzero-original-gaussian-convolutions.md)。利用全Gaussian纤维的权二值及Serre导数注入、Cartier不同极阶与固定线丛次数，得到四个真卷积列在1≤j≤2g−1+3degF的实际jp频率上秩4。原向量与R17修改向量分别证明；不能把全纤维满秩推成原mark的非零。
 
 - **R19（已证明，中间结果）**：[原指定留数的定向Gaussian定点迹](results/R19-the-original-marked-residue-as-an-oriented-gaussian-fixed-point-trace.md)。精确支付原角参数剪切、单点/轨道的核、全部极部与log de Rham边界。两原向量共同的2/5挠点反字符函数在F处处为单位；处理dyadic有限det=1不能同层norm1提升的真实细节。固定带标记对合的F定点恰是原定向torus轨道，原判据为一个真实定点迹，未给迹跨p非零。
+
+- **R20（已证明，中间结果）**：[实际Gaussian Cartier活跃类中的两原输入](results/R20-two-original-inputs-on-each-active-gaussian-cartier-class.md)。复用旧R25真实j₈非零，证明八个旋转逆枝的全积单值，进而每个实际采样同余类上有固定unit二minor和固定部分和minor。明确区分满紧SL₂球投影与norm-one torus平均。两原digit同时零等价两条独立活跃微分分别有固定形状的vR primitive，极阶≤p−4；递推全分母为单位，唯一剩余是各自末项式。未得无穷p违背末式。
