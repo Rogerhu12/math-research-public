@@ -118,3 +118,49 @@ $$
 For several times with fixed positive weights, these expressions add while there is only one $\ell_*$. In the unrestricted quadratic case the minimizing reference log-factor is their weighted mean at the *same* common coordinate. In a prescribed finite linear space it is the corresponding weighted projection. If this minimization is solved accurately, its stationarity removes the derivative of the fitted reference from the derivative of the minimized objective; the physical gradients (8) still use each world's full chart response.
 
 This provides an economical way to change actual whole surfaces and one common general metric together. It does not substitute a separate metric per time. A final construction must still demonstrate the common tensor bound on the entire sphere and all times, convergence with the reference and parameter range fixed, an actual global chart, the material displacement, unmarked shape displacement, and the complete two-sided normal tube.
+
+## The complete finite metric tensor uses the same two adjoints
+
+The scalar objective has an immediate extension that includes the actual anisotropy of a finite coordinate map. This matters before its harmonic-coordinate discretization has converged. Set
+$$
+ K=\rho_*(\chi)^{-1}C^TIC
+$$
+and replace $\Phi(e)$ in (1) by a differentiable function $\Psi(K)$ of the full symmetric positive matrix. Write $D=\partial\Psi/\partial K$, a symmetric matrix. For example
+$$
+ \Psi(K)=\tfrac14\|K-I_2\|_F^2,\qquad D=(K-I_2)/2.                \tag{9}
+$$
+The objective is zero precisely when the full relative tensor is the identity. This implication does not assume that the finite chart is exactly conformal; it still requires an actual global diffeomorphism for the common material interpretation.
+
+The direct metric stress and the chart-gradient and chart-value sources are now
+$$
+ R_0=\frac{j\omega}{\rho_*}CDC^T,\qquad
+ F=j\omega C(\Psi I_2-2DK),\qquad
+ h=j\big(\Psi\nabla\omega-\omega(D:K)\nabla\ell_*\big).           \tag{10}
+$$
+The row and column convention for $F$ is $F_{ia}$, as in (5). Solve the same two adjoints with right side
+$\int_{\mathcal C}(F_{ia}\partial_iE\eta+h_aE\eta)\,dp$.
+Their $T$ is unchanged from (7), and
+$$
+ S=R_0-\tfrac12(T:A)I^{-1}+dI^{-1}TI^{-1},\qquad
+ \dot{\mathcal J}=2\int_\Omega(DX\,S):D\dot X\,dp.              \tag{11}
+$$
+
+To check every term, put $Z=\dot B C$. Then
+$$
+ \dot K=\rho_*^{-1}C^T\dot I C-Z^TK-KZ
+              -K\,\nabla\ell_*\cdot\dot\chi .
+$$
+Contraction with $D$, combined with
+$\dot j=j\,C_{ia}\partial_i\dot\chi_a$ and the derivative of the weight,
+gives (10). Eliminating the chart responses uses (5)--(6) exactly as before.
+For the original log-area functional,
+$\Psi(K)=\Phi(\tfrac12\log\det K)$ and
+$D=\tfrac12\Phi'K^{-1}$; (10) reduces to (2)--(3), verifying the scalar specialization.
+
+The reference-log derivative is
+$-\int_{\mathcal C}j\omega(D:K)\dot\ell_*(\chi)\,dp$, and the two post-chart
+shift derivatives are again $\int h\,dp$. The full-tensor objective is not
+quadratic in $\ell_*$, so the earlier log-mean elimination is specific to the
+log-area quadratic objective. For the finite implementation, the actual
+$K$, common reference and full response operator must be used consistently
+in both the adjoint and any directional check.
