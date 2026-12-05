@@ -1,0 +1,20 @@
+{
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H080_half_fields_actual_axes_mapped_resume_4f20805d.json",
+    "--plan-sha",
+    "a4483cba3302f9f3aae380aaa1cc1833ecd5016fb2ce3c9437c3780deac122df",
+    "--minutes",
+    "267",
+    "--resume",
+    "47419213137/1/H150-h080-five-actual-half-amplitudes-24-material-directions-corrected/15905159574/3d5c91fe98ba04c8589ee24f1d4028e2710d712dd34759854d393e803daea666"
+  ],
+  "name": "H080-five-half-fields-original-iterations-mapped-source-axis-replay",
+  "script": "amplitude_H080_half_fields_replay_natural_axes_mapped_resume_4f20805d.py"
+}

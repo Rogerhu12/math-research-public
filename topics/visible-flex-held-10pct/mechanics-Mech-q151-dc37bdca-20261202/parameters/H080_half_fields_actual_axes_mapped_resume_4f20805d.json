@@ -1,0 +1,24 @@
+{
+  "execution_plan": "parameters/H150_h080_five_half_fields_mapped_actual_iterations_4f20805d.json",
+  "execution_plan_sha256": "d1425ce13a7ed199591e1bc5c8956f4ada29bb22d96f51bb95ccb08f36e474ee",
+  "previous_stop": {
+    "producer": "47459571142/1/H150-h080-five-real-half-fields-private-mapped-source-iteration-resume/15906402997/95e01298fb6eb385d6486e63db189ec1729d7282a89149116931bb278e4c343c",
+    "manifest_sha256": "afc4dcb2dcccf3fb63dcbe910b5bb21f8fe7d211a0ad83d180d27eeb4c90c663",
+    "source_sha": "0a35bc43cb934080317ed776b5997fdb3da045bb",
+    "implementation_sha256": "705fe0e653a306af886e2d01c8346c82514c4694c48f936b5a6d24e1dd59b184",
+    "plan_sha256": "d1425ce13a7ed199591e1bc5c8956f4ada29bb22d96f51bb95ccb08f36e474ee",
+    "incomplete_sha256": "94d1513d9639060dedbb9493ccf875ad47f80a4244fc2d8eb1f15e7ede46ad3e"
+  },
+  "operators": {
+    "scripts/amplitude_H080_half_fields_replay_natural_axes_mapped_resume_4f20805d.py": "1a50e7dfea0f4f0481cbf1816511b365c419f2789cb27f35c6822e3c31697363",
+    "scripts/amplitude_actual_half_fields_mapped_material_resume_4f20805d.py": "705fe0e653a306af886e2d01c8346c82514c4694c48f936b5a6d24e1dd59b184",
+    "scripts/amplitude_actual_corrector_numeric_resume_4f20805d.py": "197f98d003a9baabefbf31a366bf61af2679489e3672ca913a3694cb4e17bc63",
+    "scripts/amplitude_actual_i12_measured_material_corrections_4f20805d.py": "7857fbfc9cb0c295de48e9c9720b180bca31975b3ec3eb585c8c0f0514326f3b",
+    "scripts/amplitude_H150_actual_half_material_corrections_4f20805d.py": "04ed0085ed95e762fb8203984b9b5543ae037ff25e04496e920253ac46f02e45",
+    "scripts/amplitude_H150_actual_half_material_source_axes_4f20805d.py": "b0b00396b18f0fb202e44a240fbf6dcbb813a19aa1c6cd9dae0bf88f039bc5a9",
+    "scripts/amplitude_H060_five_half_fields_private_mapped_resume_4f20805d.py": "653040ad68f7dfda08f2d5b9cd15b09777f1c561a6c29f62cef5d9431a741e3f",
+    "scripts/amplitude_private_mapped_samples_4f20805d.py": "1058c357336a7624dbde3932ab1dbc07bbfa6f883f5831df8f2ade1fdab0358a",
+    "scripts/amplitude_H060_five_joint_half_material_corrections_4f20805d.py": "beb5124161d1a7879924b5c10b7fa2b73d6fb72300e258085d363f622c6be2a7"
+  },
+  "original_fixed_amplitude_contract": "439b094b2e36526747c8a22e4a3d37e7222f9e8eee8ca8cfa2f329a8ae493ac5"
+}
