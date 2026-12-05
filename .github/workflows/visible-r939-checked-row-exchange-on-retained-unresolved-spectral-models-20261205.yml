@@ -1,0 +1,122 @@
+name: Check every retained row after solving only unresolved spectral model subsets
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-checked-row-exchange-on-retained-unresolved-spectral-models-20261205.yml'
+      - 'topics/visible-flex-new-mechanism/computations/20261205-checked-row-exchange-on-three-retained-unresolved-full-spectral-models.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  checked-exchange:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 65
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261205-checked-row-exchange-on-three-retained-unresolved-full-spectral-models.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_solve_retained_full_material_linear_models_by_checked_row_exchange_without_reassembling_any_physical_derivative.py
+            /topics/visible-flex-new-mechanism/scripts/r939_positive_cylindrical_material_maps_and_exact_spectral_chain_rules_on_any_retained_true_two_jet.py
+            /topics/visible-flex-new-mechanism/scripts/r939_build_spectral_support_planes_for_true_full_material_refinement_on_retained_two_jets.py
+            /topics/visible-flex-new-mechanism/computations/20261205-checked-row-exchange-on-three-retained-unresolved-full-spectral-models.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore exactly the unresolved original matrices and their physical linearization states
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import base64,hashlib,json,os,subprocess,time,zipfile
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);raw=Path(os.environ['CONFIG']).read_bytes()
+          def gitsha(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          assert gitsha(raw)=='5ef3d6df0f53237051e4a24e5a798b74bf787e5d'
+          cfg=json.loads(raw);repo=os.environ['GITHUB_REPOSITORY'];retrieved=0
+          for name,sha in {cfg['source']:cfg['source_blob'],**cfg['dependencies']}.items():
+              target=project/name;data=target.read_bytes() if target.exists() else b''
+              if gitsha(data)!=sha:
+                  for attempt in range(6):
+                      answer=subprocess.run(['gh','api','repos/'+repo+'/git/blobs/'+sha],capture_output=True)
+                      if answer.returncode==0:
+                          data=base64.b64decode(json.loads(answer.stdout)['content']);break
+                      if attempt==5:raise RuntimeError('Pinned source retrieval failed')
+                      time.sleep(min(32,2**attempt))
+                  target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(data);retrieved+=1
+              assert gitsha(data)==sha;compile(data,name,'exec')
+          meta=cfg['parent'];archive=Path(os.environ['RUNNER_TEMP'])/'original-full-models.zip'
+          for attempt in range(6):
+              with archive.open('wb') as dest:
+                  answer=subprocess.run(['gh','api','repos/'+repo+'/actions/artifacts/'+str(meta['artifact'])+'/zip'],stdout=dest)
+              if answer.returncode==0:break
+              if attempt==5:raise RuntimeError('Retained original matrices could not be retrieved')
+              time.sleep(min(32,2**attempt))
+          with archive.open('rb') as f:
+              assert archive.stat().st_size==meta['zip_bytes'] and hashlib.file_digest(f,'sha256').hexdigest()==meta['zip_sha256']
+          folder=Path('retained-full-models');folder.mkdir(exist_ok=True)
+          wanted=['summary.json','actual-fixed-initial-full-work-six-jet.npz']
+          for frame,stage in cfg['models']:
+              wanted.extend([f'model-{frame}-{stage}-matrix.npz',f'model-{frame}-{stage}-data.npz'])
+          records=[]
+          with zipfile.ZipFile(archive) as z:
+              lookup={}
+              for member in z.infolist():
+                  if not member.is_dir():lookup.setdefault(Path(member.filename).name,[]).append(member)
+              for name in wanted:
+                  assert len(lookup.get(name,[]))==1
+                  data=z.read(lookup[name][0]);(folder/name).write_bytes(data)
+                  records.append(dict(name=name,bytes=len(data),sha256=hashlib.sha256(data).hexdigest()))
+          archive.unlink();old=(folder/'summary.json').read_bytes()
+          assert len(old)==meta['summary_bytes'] and hashlib.sha256(old).hexdigest()==meta['summary_sha256']
+          history=json.loads(old)
+          for frame,stage in cfg['models']:
+              rows=[r for r in history['rows'] if r['kind']=='linear_model' and r['frame']==frame and r['stage']==stage]
+              assert len(rows)==1 and not rows[0]['success']
+          out=Path('checked-row-exchange');out.mkdir(exist_ok=True)
+          (out/'retained-input-manifest.json').write_text(json.dumps(dict(parent=meta,files=records),separators=(',',':'))+'\n')
+          print('RETAINED_ROW_EXCHANGE_RESTORED',json.dumps(dict(source_blobs=3,retrieved_blobs=retrieved,
+              input_members=len(records),unresolved_full_models=3,new_physical_evaluations=0,reassembled_models=0)),flush=True)
+          PY
+      - name: Install fixed numerical dependencies
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Solve reduced row sets and check all original inequalities before retaining full duals
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,sys,time
+          from pathlib import Path
+          cfg=Path(os.environ['CONFIG']);c=json.loads(cfg.read_bytes());out=Path('checked-row-exchange')
+          tick=time.perf_counter_ns()
+          try:rc=subprocess.call([sys.executable,str(Path(os.environ['PROJECT'])/c['source']),
+              '--config',str(cfg),'--input','retained-full-models','--out',str(out)],timeout=55*60)
+          except subprocess.TimeoutExpired:rc=124
+          row=dict(run=os.environ['GITHUB_RUN_ID'],trigger=os.environ['GITHUB_SHA'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],
+              source_blob=c['source_blob'],configuration_blob='5ef3d6df0f53237051e4a24e5a798b74bf787e5d',status=rc,outer_wall_ns=time.perf_counter_ns()-tick)
+          p=out/'summary.json'
+          if p.exists():
+              raw=p.read_bytes();doc=json.loads(raw);row.update(summary_bytes=len(raw),
+                  summary_sha256=hashlib.sha256(raw).hexdigest(),scientific_status=doc['status'],
+                  solved_full_models=doc['solved_full_models'])
+          (out/'receipt.json').write_text(json.dumps(row)+'\n')
+          print('RETAINED_ROW_EXCHANGE_RECEIPT',json.dumps(row),flush=True);sys.exit(rc)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: checked-retained-full-row-models-${{ github.run_id }}-${{ github.run_attempt }}
+          path: checked-row-exchange/
+          retention-days: 30
+          if-no-files-found: warn
