@@ -1,0 +1,10 @@
+{
+  "source_script": "scripts/r939_bound_the_two_retained_spindle_deformations_and_their_changing_polar_disks_at_every_intermediate_time.py",
+  "source_git_blob": "e15a8b05f11106f8b180bdc1b68857ccb9cffca5",
+  "dependency_blobs": {},
+  "retained": [
+    47498533681,
+    47500363836
+  ],
+  "scope": "Recover only the retained finite coefficients. Certify the all-time new cap shapes and their mutual separation, both end displacements, both diameter bounds and both quotient-motion witnesses independently of any global tube assumption."
+}
