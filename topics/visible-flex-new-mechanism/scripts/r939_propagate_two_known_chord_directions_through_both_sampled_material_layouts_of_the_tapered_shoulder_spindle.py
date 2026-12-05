@@ -7,7 +7,7 @@ import numpy as np
 import r939_refit_the_eleven_actual_screw_cap_parameters_against_every_saved_tapered_shoulder_front_and_both_normal_ball_orders_at_four_times as pose
 
 spec=pose.geom;g=spec.gc;TAU=2*np.pi
-k=(1.000001/.999999)**.5
+metric_ratio=(1.000001/.999999)**.5
 r=.29627;R0=.29788
 
 
@@ -18,8 +18,8 @@ def intervals(P,pad=2.e-7):
     D=P[:,1:]-P[:,:-1];d=np.linalg.norm(D,axis=-1)
     skip=np.linalg.norm(P[:,2:]-P[:,:-2],axis=-1)
     if np.any(d+pad>=2*R0):raise ArithmeticError('An initial edge exceeds the reach comparison range')
-    lower=lambda a:2*r*np.sin(np.minimum(np.pi/2,np.maximum(0.,a-pad)/(2*r*k)))
-    lo=lower(d);hi=2*R0*k*np.arcsin((d+pad)/(2*R0));span=lower(skip)
+    lower=lambda a:2*r*np.sin(np.minimum(np.pi/2,np.maximum(0.,a-pad)/(2*r*metric_ratio)))
+    lo=lower(d);hi=2*R0*metric_ratio*np.arcsin((d+pad)/(2*R0));span=lower(skip)
     if lo.min()<=0:raise ArithmeticError('Zero chord in the selected chain')
     cs=np.minimum.reduce([(span*span-a*a-b*b)/(2*a*b) for a in (lo[:,:-1],hi[:,:-1]) for b in (lo[:,1:],hi[:,1:])])
     if cs.max()>1.+1.e-8:raise ArithmeticError(('Inconsistent proposed chord bounds',float(cs.max())))
@@ -91,11 +91,15 @@ def read(a,c,layout,v,coef):
                 P=W[0,js[None,:],ja];xm=left[0,ja[:,0]];x0=left[1,ja[:,1]]
                 def cap(k):
                     return frame(c,v,t,np.full(n,x[js[k]]),u[ja[:,k]])
-                x1=cap(-2);xp=cap(-1);gap,w,cost,th,lo,hi=propose(P,(xm,x0,x1,xp))
-                idx=int(gap.argmax());jrow=ja[idx]
+                x1=cap(-2);xp=cap(-1)
+                admissible=np.all(np.linalg.norm(np.diff(P,axis=1),axis=-1)+2.e-7<2*R0,axis=1)
+                keep=np.flatnonzero(admissible)
+                if not len(keep):continue
+                gap,w,cost,th,lo,hi=propose(P[keep],tuple(z[keep] for z in (xm,x0,x1,xp)))
+                idx=int(gap.argmax());origin=int(keep[idx]);jrow=ja[origin]
                 records.append(dict(layout=layout,t=t,nominal_edges=m,angular_increment=slope,
                     i=int(jrow[1]),j=int(jrow[-2]),gap=float(gap[idx]),upper=float(cost[idx]),w=w[idx].tolist(),
-                    endpoint_dot=float(w[idx]@(x1[idx]-x0[idx])),radial=js.tolist(),angular=jrow.tolist(),
+                    admissible=int(len(keep)),endpoint_dot=float(w[idx]@(x1[origin]-x0[origin])),radial=js.tolist(),angular=jrow.tolist(),
                     maximum_local_turn=float(th[idx].max()),minimum_edge_lower=float(lo[idx].min()),
                     original_shapes=[list(W.shape),list(C.shape)]))
     return records
@@ -110,7 +114,7 @@ def main(a,c):
             records=a.out/f'all-directional-chains-{name}-{layout}.json'
             records.write_text(json.dumps(rows,separators=(',',':')))
             out['rows'].append(dict(pose=name,layout=layout,top=[max([r for r in rows if r['t']==t],key=lambda k:k['gap'])
-                for t in sorted(set(r['t'] for r in rows))],evaluations=sum(r['original_shapes'][0][2] for r in rows)));save()
+                for t in sorted(set(r['t'] for r in rows))],evaluations=sum(r['admissible'] for r in rows)));save()
     out['status']='complete';save()
 
 
