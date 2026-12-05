@@ -215,9 +215,13 @@ class Paths:
         i,j=pair
         angles,chain=self.initial_angles(pre,i,j)
         folder=self.out/("path-%02d-%02d-%02d"%(frame,i,j));folder.mkdir()
-        serial=0;best_value=np.inf;best_angles=None
+        serial=0;best_value=np.inf;best_angles=None;cache={}
         def evaluate(a,order,record=True):
             nonlocal serial,best_value,best_angles
+            key=(int(order),np.asarray(a,dtype=float).tobytes())
+            if key in cache:
+                length,gradient=cache[key]
+                return length,gradient.copy()
             q,w=np.polynomial.legendre.leggauss(order);q,w=(q+1)/2,w/2
             v=np.column_stack([np.diff(self.s),np.diff(a)])
             points=np.column_stack([self.s[:-1],a[:-1]])[:,None,:]+q[None,:,None]*v[:,None,:]
@@ -241,6 +245,7 @@ class Paths:
                     quadrature=q,weights=w,gradient=grad,length=length,cap_legs=[l,r])
                 serial+=1
                 if length<best_value:best_value,best_angles=length,a.copy()
+                cache[key]=(length,grad.copy())
             return length,grad
         start,_=evaluate(angles,self.cfg["path_quadrature"])
         answer=minimize(lambda a:evaluate(a,self.cfg["path_quadrature"]),angles,
