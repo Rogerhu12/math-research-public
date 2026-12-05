@@ -124,6 +124,21 @@ def main():
             rr,_,Y,fields,_=st.read(C,fixed_d=float(spline(j/16)))
             co=ball(st,Y,hard[j],rr['cap_shift'],op['speed_grid'][-1],op['held_contacts'],9901+j)
             hyp=horizontal.fitting.invariants(m,dict(hard_trace=F['hard_trace']),fields[0],fields[1],j)
+            idx,eig=np.unravel_index(np.abs(Y['K']).argmax(),Y['K'].shape)
+            rr.update(peak=dict(source_x=float(m.d['x'][idx]),source_u=float(m.d['u'][idx]),
+                      actual_u=float((m.d['u'][idx]-j*2*np.pi/64)%(2*np.pi)),
+                      old_z=float(F['X'][idx,2]),new_z=float(Y['X'][idx,2]),normal_z=float(Y['N'][idx,2]),
+                      signed=float(Y['K'][idx,eig])))
+            if lev=='fine' and j in (8,16):
+                ix=np.unique(np.r_[idx,np.linspace(1,len(m.w)-2,13).astype(int)])
+                basefield=model.eval(ts[j],m.d['x'][ix],m.d['u'][ix]-j*2*np.pi/64,True)
+                param=st.band@C
+                actual=shape.Shear(basefield,param[:st.nphys].reshape(st.sh),op['z_grid'],op['horizontal_grid']).Y
+                hspeed=fitter.speeds.PositiveHeight(actual['X'][:,2],op['speed_grid'])
+                true=hspeed.apply(actual,np.exp(param[st.nphys:]+spline(j/16)))
+                errs={key:float(np.max(abs(true[key]-Y[key][ix]))) for key in ('X','T','N','K','II')}
+                if max(errs.values())>8e-7:raise ArithmeticError(f'Full material jets fail the same physical tensor comparison: {errs}')
+                emit('full_jets',dict(step=j,errors=errs))
             height=model.parent.parameters['lift']*j/16+float(model.spline(j/16))+rr['cap_shift']
             emit('actual',dict(level=lev,total_lift=height,lower_terminal_hausdorff_if_endpoint=max(0.,init+height),
                                 ordered_balls=co,**rr,**hyp))
