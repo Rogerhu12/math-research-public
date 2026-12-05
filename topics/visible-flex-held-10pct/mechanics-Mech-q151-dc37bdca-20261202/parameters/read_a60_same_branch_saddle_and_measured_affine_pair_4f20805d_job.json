@@ -1,0 +1,14 @@
+{
+  "name": "a60-original-affine-saddle-and-connected-pair-from-actual-archive",
+  "script": "read_a60_same_branch_saddle_and_measured_affine_pair_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--registration",
+    "parameters/read_a60_same_branch_saddle_and_measured_affine_pair_4f20805d.json",
+    "--sha256",
+    "aed13dbd56064078fde2f6acb699191cacf09705539b230b3f296eba84fbb171"
+  ]
+}

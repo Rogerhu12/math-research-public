@@ -1,0 +1,55 @@
+{
+  "run_id": 47498768423,
+  "job_id": 145607815040,
+  "attempt": 1,
+  "case": "a60-h001909-own-connected-saddle-from-actual-three-source-fields",
+  "source_commit": "a401e240c8df2316cc9ea8902ca8b57e98620a81",
+  "archive_id": 15939970075,
+  "archive_name": "q151-extension-47498768423-1-a60-h001909-own-connected-saddle-from-actual-three-source-fields",
+  "archive_bytes": 2108264442,
+  "archive_sha256": "e759338e93097212de42fd7b09999f7321160a7bae380f39d01dac0ef62e7612",
+  "degree": 60,
+  "h_mm": 0.0019089911941051888,
+  "fixed_section_dimension": 3736,
+  "old_native_columns": 3720,
+  "added_columns": 25,
+  "preserved_affine_chord_columns": 1,
+  "independent_material_columns": 24,
+  "producer_entry": [
+    "scripts/fold_a60_same_wall_connected_amplitude_roots_4f20805d.py",
+    "2f5253d61b1f635c47cc7020b11fa5712eabec5a8d9a3557cadf3c3c38677399"
+  ],
+  "producer_request": [
+    "parameters/fold_a60_same_wall_connected_amplitude_roots_saddle_4f20805d.json",
+    "4c36f4a0a54f9381804ce9531b0204d6d94734c22ba5f38b632c69ac6e7f26a1"
+  ],
+  "original_wall_receipt": [
+    "results/source_receipts/a60_actual_3745_wall_reaction_and_three_positive_thickness_sections_4f20805d.json",
+    "6102c366f2fe65229e4e1d32bbff5128496ee0598c628deeed0805cc2d954552"
+  ],
+  "original_wall_registration": [
+    "parameters/receive_a60_actual_3745_wall_reaction_and_three_positive_thickness_sections_4f20805d.json",
+    "baecea278d306e071dbd71f46abee20cb298552ac8c9ebfc6ec75294eb78e8ee"
+  ],
+  "original_wall_plan": [
+    "parameters/fold_a60_physical_wall_sections_from_3745_actual_field_4f20805d.json",
+    "95a3998ca7f6dbdfc6a95e419fdfc5e8f797acce965a5d883003c0cfc555fad2"
+  ],
+  "archive_reader": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "measured_well": [
+    "results/source_receipts/a60_actual_connected_minimum_with_original_chord_4f20805d.json",
+    "5e1beb7c4ab0d7066cba5fbe05bd3fce4dce4b1a328062b3e38496faa170752a"
+  ],
+  "family_bending_reference": [
+    "results/runs/46709564962/phase-fine/direct_q151_n512_g4.json",
+    "cb08104b7b6eb0a7403a769b170ea05bbab8d36fa7af59746bef096acd0f8757"
+  ],
+  "minimum_reader": [
+    "scripts/receive_a60_measured_minimum_from_original_affine_sections_4f20805d.py",
+    "13be79e7792dc856442fcbc221b8b0005cefb3a75bc16ac4c3a5310638c83075"
+  ],
+  "reference_h_mm": 0.6
+}
