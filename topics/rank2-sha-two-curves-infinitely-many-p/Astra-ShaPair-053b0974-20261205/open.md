@@ -99,3 +99,7 @@ R18已将原219测试降为固定level32·9·73 Gaussian definite形式的真实
 ## R20：实际联合交比的域与局部精度
 
 已用R39的全Euler积扇区控制证明实际交比的增长圆分子域，并非仅给其一个增长的容纳域。这样不能将它精确降到固定或有界次域后直接取范数。未排的是在匹配素位只到有限精度的整代表，或利用不同分支真信息的联合范数。R39阈值5/7/9属于D，不属于未经分母校准的R−1；原两曲同时usual无限的反设仍未被排除。
+
+## R21：全Hecke两行及实际投影
+
+原norm-mQ字的主行U_Q Pπ和补行Pπ^opp在同一个π处加起来，才在prime-to-level系数等于a_m(Π)H_Q/2；不能删补行，不能先将complex eigenvector换成其有理trace。共同Artin W可实现为F=Q√−73的class-field单位分量，但Π⊗W仍含原E219与参考E3。T7-equivariant转送到levelQ Shimura类的收缩必为零，不能作为原非零桥；DHRV Th1.2的奇素判别式前件也不覆盖本F。真正原angular/相对CM字的非零继续研究。

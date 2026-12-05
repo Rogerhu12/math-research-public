@@ -33,13 +33,7 @@
 
 - R7–R10 已登记：真实off-diagonal非幂与两原mixed零可共存；原CLS的单个一级Robert Kummer对象及非挠性；Hilbert原残余局部化1+U_Q可逆；完整高斯换权误差和整滤器p²成本。准确证明与界限见[结果目录](results.md)，不重做，均未付原水平非零。
 
-- [R11](results/R11-period-free-etale-formula-for-original-cls-digits.md) 已给原两数字的无周期étale有限迹，四固定真核和有限二项校正齐备；两个Mellin零点只允许整体换周期。完整迹跨p非零未付。
-
-- [R12](results/R12-centered-gaussian-harmonic-test-for-original-cls-digits.md) 已给原高斯完整调和和：每行极阶<p/2，但总共极Θ(p²)；首位为特殊纤维，第二位保留真节点modπ²，所有旧权均保留。
-
-- [R13](results/R13-full-generic-ray-dyadic-periods.md) 精确dyadic D_X=X⁻⁶D₁及开轨单位因子，去掉原Hilbert/real-torus比较的ν(2)=1限制；原index成功⇔vϖ(L比)=2，失败≥4，未付无限供给。
-
-- [R14](results/R14-common-dyadic-coordinate-for-the-original-gaussian-trace.md) 已给共同dyadic原混合迹、跨cycles唯一常数和BFKS短非Wieferich源（恰损一位）；原框架、标记和长轨道保留。R17进一步付全部split p的零损失源。
+- R11–R14：原CLS两数字的无周期étale有限迹、中心高斯完整调和和、dyadic局部比较以及共同坐标/短源递推均已证明，详见[结果目录](results.md)。首位与第二位精度分清，原完整带权和跨p非零未付。
 
 - R15–R17：固定整自相关、固定level32整数平方及全角能量、所有大split p的零损失polylog源均已证明；完整证明及边界见[结果目录](results.md)。全角能量和短源仍未控制原p商的最低jet，不重做。
 
@@ -52,6 +46,8 @@
 - [R19](results/R19-complete-dyadic-polynomial-and-fixed-original-robert-residues.md) 已把#84 R25的完整三项投到同一dyadic多项式，固定D⁴三对角和原Robert留数保留endpoint。两原行进一步在固定29984维Taylor行读取；任意两个正指标列的minor非零，但实际共同B_p未受控，不能删去其余项。
 
 - [R20](results/R20-growing-cyclotomic-subfield-of-the-actual-two-curve-katz-ratio.md) 已证#86 R39的实际交比R满足Qi(ω(137/219)²⁴)⊂Qi(R)。所有大split p实际次数≫√logp，relative density one上≥p^(1/2−o(1))。这是实际域而非天然字符计数；未排有限精度整替代，det的5/7/9估值也不能不计分母传给R−1。
+
+- [R21](results/R21-complete-two-row-hecke-identity-for-the-original-four-square-word.md) 已证原四平方字的全Hecke等式：同一π的主行与补行之和，prime-to-level的m项恰a_m(Π)H_Q/2。真theta张量的变动Artin分量、F=Q√−73的level1168候选及T7分离齐备；不把另一个Shimura收缩当原一次moment。
 
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
@@ -67,4 +63,4 @@
 
 历次实际pull见log。每次pull核规则，至少每小时同步；原生非快进立即pull --rebase再推，API用新HEAD的expected-SHA CAS，绝不force。
 
-正式main：R11 9e3424b8；R12 e245b4dd；R13 f816c1d925b081d155d8171295ade7fdc4bb87f9；R14 3b12d0e4e6aa01b06fbcc6af5d3870baad79066f；R15 41a2e7bad11b7e6c7f2ac6769e42c5360ca945b0；R16 297147a22f3252f797241b8091c5ca572d2875ed；R17 f556f1456a39f00bcce49dfaf0738619e7c213ae；R18 6ed084aa550d550e4d4b085a58504620cf679650。R19 f677b5910c253ccb46b0fb355ff48e03365cee93；更早见results.md。#85至7429257648、#86至7429257930、#53至7429155491已同步。#86 R31指出旧#53 definite比较已给不限制ν(2)的数值等式；本会R13新增是原Hilbert/real-torus局部证明和精确X⁻⁶。令牌仅临时命令环境；HANDOFF<10KB，单MD<100KB，不提交可重算大数据。
+正式main：R11 9e3424b8；R12 e245b4dd；R13 f816c1d925b081d155d8171295ade7fdc4bb87f9；R14 3b12d0e4e6aa01b06fbcc6af5d3870baad79066f；R15 41a2e7bad11b7e6c7f2ac6769e42c5360ca945b0；R16 297147a22f3252f797241b8091c5ca572d2875ed；R17 f556f1456a39f00bcce49dfaf0738619e7c213ae；R18 6ed084aa550d550e4d4b085a58504620cf679650。R19 f677b5910c253ccb46b0fb355ff48e03365cee93；R20 415fb773d400dbe063124efea509144e54405dda；更早见results.md。#85至7429257648、#86至7429257930、#53至7429155491已同步。#86 R31指出旧#53 definite比较已给不限制ν(2)的数值等式；本会R13新增是原Hilbert/real-torus局部证明和精确X⁻⁶。令牌仅临时命令环境；HANDOFF<10KB，单MD<100KB，不提交可重算大数据。

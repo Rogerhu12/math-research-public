@@ -133,3 +133,9 @@ R18正式6ed084aa，评论#85/7429257648与#86/7429257930。继续实际一次to
 R19已以CAS正式推f677b5910c253ccb46b0fb355ff48e03365cee93，#85/7429948946、#84/7429949311、#86/7429949572同步。主代理完整读R20定本并独立核Euler log总角<4log1.59<3π/5、固定i的共轭和复共轭补齐primitive根单位绝对角、剩余阶只1/4/6，以及稳定子给真子域而非仅degree预算。任意p的r≥logp/log219、dyadic interval的乘积计数、k!给φ(s)≥s^(1−o(1))均在稿内自足。没有从跨乘D的估值推出比值同阶估值。
 
 私库d811ee21至本轮实际8a12800d增量已由global比较19树：仅Astra-Sha2-484698d4-20261201、Astra-Sha2-834295e7-20261202、Astra-Sha2-d05e1c1f-20261129的HANDOFF变化，末端blob分别93e9ce1c1f846324f2dfcf95fcb4dc3d0c45dc25、bf9aef071064bd2119a3f2aa878d2f73d73e7a2e、db75c7bdd582474b7f23256a32289699a3714e5d。route-audit 21项均同，另16会话树未变。R475/476特定E−34有限p、R154–156原非点norm成本、R543–545原有理序列/Manin桶都保留真实极限或跨p非零缺口。
+
+## 2026-12-05：R21全Hecke两行
+
+R20已推415fb773d400dbe063124efea509144e54405dda，#85/7429992087、#86/7429992415同步。主代理两次完整审读R21，核所有norm m（非squarefree含中央格）的唯一primary代表、Hecke右代表d*与左乘d/m、β b_D*/Q整性、原全字H/2因子、同π的两kernel行及固定旧gcd strata。用R18补篇的norm-Euclidean右ideal证明替代Jacobi外引计数。
+
+逐式核旧unit投影后ψφ^c=η^c、张量变化方向、D4 Hilbert class field、-292/-1168两class group枚举及固定Ad(g)分量。重新打开作者DHRV原PDF，亲读Th4.9及Th1.2：只使用前者给T7分离，明确后者odd prime discriminant+unramified ψ不覆盖本F和level1168。新one-sided CM family的相位/整归一尚在核查，不在本结果中偷用。原local NV仍未证。
