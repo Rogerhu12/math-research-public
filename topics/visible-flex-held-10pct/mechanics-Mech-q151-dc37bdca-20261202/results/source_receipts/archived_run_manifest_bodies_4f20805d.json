@@ -6221,6 +6221,14 @@
       "producer_script": "contact_639_remaining_first_return_readback_cache_4f20805d.py"
     },
     {
+      "path": "results/runs/47506555501/extension-1-contact-H020-soft-free-first-return-from-actual-3-chronological/run.json",
+      "bytes": 15331,
+      "sha256": "75f88532d569ac9368af2f9e67848aec5f64485a5a5f4d33b2ce2332fe87514f",
+      "git_blob": "b746e92cb702e4b7ab10392346d5eb30dd7a447a",
+      "source_commit": "b6b1f42a792e37235b73b542204b99ad35f154d9",
+      "producer_script": "contact_639_remaining_first_return_readback_cache_4f20805d.py"
+    },
+    {
       "path": "results/runs/47506555501/extension-1-contact-H080-fixed-sync-first-return-from-actual-5-chronological/run.json",
       "bytes": 21120,
       "sha256": "4b826441fe2f616a9402ac15c6a2a1dab5b6dbafe3619ce780a66c916b228556",
