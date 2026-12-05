@@ -209,19 +209,13 @@ def integrate(field,angular,n,target):
         avg=None;v=arb(0)
         for j,iw in enumerate(NC):
             pt=left+(right-left)*j/7
-            key=str(pt.mid())
-            if key in cache:
-                # The same shared endpoint, including exact rational enclosure.
-                data=cache[key]
-            else:
-                data=angular.read(field,pt)
-                if j in (0,7):cache[key]=data
-            tab,vv=data;wt=arb(iw)/17280
+            tab,vv=angular.read(field,pt);wt=arb(iw)/17280
             avg=tab*wt if avg is None else avg+tab*wt
             v+=vv*wt
         m=angular.average*avg;lb=arb(0);ub=arb(0)
         for i in range(angular.n):
-            nm=sum(abs(m[i,k]).lower()**2 for k in range(3)).sqrt()
+            lower=[abs(m[i,k]).lower() for k in range(3)]
+            nm=sum((v if v>0 else arb(0))**2 for v in lower).sqrt()
             lb+=nm-be
             ub+=(m[i,3]+se).sqrt()
         length=(right-left)*field.pc['d']
