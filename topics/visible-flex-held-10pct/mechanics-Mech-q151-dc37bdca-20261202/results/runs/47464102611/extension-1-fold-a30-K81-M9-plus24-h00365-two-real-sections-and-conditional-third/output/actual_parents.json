@@ -1,0 +1,107 @@
+{
+  "source": "47414895521/1/fold-a30-fixed-positive-wall-actual-local-force-minimum-and-flanks/15904687516/2e0fa18685ed5ee14bec90105a3f358ae9e8a478b9c056ba8da9e52dfb132702",
+  "old_h_mm": 0.011558767283154324,
+  "new_h_mm": 0.00365,
+  "fields": {
+    "middle": {
+      "C_mm": 6.76198212952455,
+      "x_sha256": "3c07517a4a8a37d924a135362081c3ac70677b780232136768832a0b46ed328a",
+      "member": "points/minimum_force/G3/states/abf96ead2588089f5af3ccb52b681ee0631cbc7ffd250213a80aa0d2fd78001f.npz",
+      "sha256": "abf96ead2588089f5af3ccb52b681ee0631cbc7ffd250213a80aa0d2fd78001f",
+      "witness": {
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "native_grid_raw_equal": true,
+        "different_native_arrays": [],
+        "native_four_point_rule": {
+          "q_max_abs": 2.220446049250313e-16,
+          "w_max_abs": 7.632783294297951e-17,
+          "side_equal": true,
+          "angular_max_abs": 0.0
+        },
+        "reference_three_actions_relative": 0.0,
+        "ring_error_mm": 0.0,
+        "control_rows_relative": 0.0,
+        "gauge_rows_relative": 0.0,
+        "actual_control_error_mm": 2.6645352591003757e-15,
+        "pose_inf": 3.892441924335799e-13
+      },
+      "original_membrane_tangent_work_N": -2.7642300301333548e-06,
+      "original_bending_tangent_work_N": 2.2620419093832307e-05,
+      "frozen_field_and_old_radial_tangent_work_N": -1.606119294426401e-07
+    },
+    "upper": {
+      "C_mm": 8.108595460416884,
+      "x_sha256": "bd70355b3100782a51b73b498f42699f2df5b20c77637e0de8b8e51fb06e7671",
+      "member": "points/minimum_force/G3/states/0178c57a24813ddf416f3da10585aaa13a7ed4b6f644589c3fa6ea58319eb081.npz",
+      "sha256": "0178c57a24813ddf416f3da10585aaa13a7ed4b6f644589c3fa6ea58319eb081",
+      "witness": {
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "native_grid_raw_equal": true,
+        "different_native_arrays": [],
+        "native_four_point_rule": {
+          "q_max_abs": 2.220446049250313e-16,
+          "w_max_abs": 7.632783294297951e-17,
+          "side_equal": true,
+          "angular_max_abs": 0.0
+        },
+        "reference_three_actions_relative": 0.0,
+        "ring_error_mm": 0.0,
+        "control_rows_relative": 0.0,
+        "gauge_rows_relative": 0.0,
+        "actual_control_error_mm": 2.6645352591003757e-15,
+        "pose_inf": 6.8833827526759706e-15
+      },
+      "original_membrane_tangent_work_N": -3.191855686954538e-06,
+      "original_bending_tangent_work_N": 3.818303640009745e-05,
+      "frozen_field_and_old_radial_tangent_work_N": 1.9438797563870847e-07
+    },
+    "lower": {
+      "C_mm": 5.415368798632215,
+      "x_sha256": "1c3a164f92374bdc7f2770219c331d64e55d6989197ef0c8073038a99bb6b276",
+      "member": "points/minimum_force/G3/states/6ca5a00181a386d5b8f3188887e5e16f6a2c2d1fc4f2e4d0e02ea418e1eee1e5.npz",
+      "sha256": "6ca5a00181a386d5b8f3188887e5e16f6a2c2d1fc4f2e4d0e02ea418e1eee1e5",
+      "witness": {
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "native_grid_raw_equal": true,
+        "different_native_arrays": [],
+        "native_four_point_rule": {
+          "q_max_abs": 2.220446049250313e-16,
+          "w_max_abs": 7.632783294297951e-17,
+          "side_equal": true,
+          "angular_max_abs": 0.0
+        },
+        "reference_three_actions_relative": 0.0,
+        "ring_error_mm": 0.0,
+        "control_rows_relative": 0.0,
+        "gauge_rows_relative": 0.0,
+        "actual_control_error_mm": 1.7763568394002505e-15,
+        "pose_inf": 7.351896869067787e-13
+      },
+      "original_membrane_tangent_work_N": -5.987503016655529e-07,
+      "original_bending_tangent_work_N": 9.265165555733018e-06,
+      "frozen_field_and_old_radial_tangent_work_N": 1.0266888803960516e-07
+    }
+  },
+  "scope": "Old tangent work only selects new fixed-C seeds."
+}
