@@ -25,3 +25,5 @@ Astra-larger-199e704e-20261206。接手时读到公开提交 `44b2a225208b2d8307
 - 母题的 [R9036](../visible-flexible-closed-surface/results/R9036-a-complete-fixed-metric-numerical-family-with-free-deep-refinement.md) 和相邻 [R300](../visible-flex-held-10pct/results/R300-the-fixed-height-lower-curvature-marker-variant.md) 已有可复用的标盘张量转移、整时空度量审计和材料网格交付；同一 bf5e 图的已证材料商上界 $<.171259D$ 排除了直接移用该图。相邻 [exact-nearby](../visible-flex-exact-nearby/HANDOFF.md) 的整函数正负区匹配仍开。[new-mechanism](../visible-flex-new-mechanism/HANDOFF.md) 的 clean 初体已有完整初时直径及法管；这些数据不支付后继全相位的共同度量和厚度。
 
 定性文献中，Hu 的定理 2.5、10.3 给出了非平凡闭球面等距族；对目前 $D/5$ 的振幅，定理未给常数。Ghomi–Qiu–Raffaelli–Zhang 的定理 1.1 给出不可数多个同度量嵌入，其原文明确保留连续变形问题。相关构造的可借部分已在本题 R957、R1234–36 登记。[Hu，2026](https://hexagonmath.org/2611.00534v1)；[Ghomi 等，2026](https://arxiv.org/abs/2611.17269)。
+
+**本会话的推进。** [R1322](results/R1322-the-frozen-cap-collar-has-a-strict-four-ppm-defect.md) 在原 0280 的一个实际帽缘点严格证明相对谱误差超过 $4\times10^{-6}$。此前保留同一帽缘一阶 jet 的空间泡、材料剪切和标量法向修正均继承它；须开放影响帽缘邻域的自由度。在端部有修正的候选上，该旧反例的前提已改变。下一步对新帽缘及误差主峰分别核对同一 $g^+$ 的全域最大误差与固定输入精化。帽面正则条件 $K(s)\sim-cs$ 仍使精确延拓在原平口不能具有指数 $>1/2$ 的 Hölder 连续形算子，课题的强 $C^2$ 连续性允许更弱的模。

@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- **[R1322](results/R1322-the-frozen-cap-collar-has-a-strict-four-ppm-defect.md)**：在原0280/3675/58e的帽缘给真实有向点证，误差严格>4ppm；原内部XYZ、旧normal、原材料剪切全保此点，受限空间不可能达1ppm。结论仅限保同一阶jet的类，新增直到帽缘的修正已在实际推进。
+
 - **[R1321](results/R1321-two-global-material-corrections-on-the-same-certified-0280-body.md)**：原后复合实际两接受、完整物理同0280；全有理detD新P>.63808，继承原全时几何/宏材料商/像差。两独立网降到.00385750049/.00386151132，仍未付整域1e−6和原容差精化。
 
 - **[R1320](results/R1320-a-certified-cartesian-descendant-of-the-fixed-3675-chart.md)**：正式552真XYZ两接受得到0280/cd51，完整190+190新核给2.56921<D<2.56925、reach≥.256926；同一3675材料图给强C²全时宏材料商>.20177D和非零像差。独立两网.00386436642/.00387015337均降，整域1e−6仍未付；下一精化完整g⁺以58e加固定帽profile明确冻结。

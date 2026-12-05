@@ -4,7 +4,7 @@
 
 ## 当前实际接续
 
-[R1321](results/R1321-two-global-material-corrections-on-the-same-certified-0280-body.md)已收原材料两步与全局图，物理0280不变；末f0e042两独立网.00385750049/.00386151132仍远高于1e−6。原法向实际方向e13b/4已收，两网略降但其完整法管未付。从这些非零状态继续同g⁺完整求解。内部支撑冻结帽缘可能阻断真正精化，全局代理正在检查；新空间方案与新构造并行，不将局部下降称作完成。
+[R1321](results/R1321-two-global-material-corrections-on-the-same-certified-0280-body.md)已收原材料两步与全局图，物理0280不变；末f0e042两独立网.00385750049/.00386151132仍远高于1e−6。原法向实际方向e13b/4已收，两网略降但其完整法管未付。从这些非零状态继续同g⁺完整求解。[R1322](results/R1322-the-frozen-cap-collar-has-a-strict-four-ppm-defect.md)已严格证明旧固定帽缘一阶jet的空间不能达1ppm；直达帽缘的新C²补正已在实算并作新连续证；新空间方案与新构造并行，不将局部下降称作完成。
 
 ## 规则与完整历史
 
