@@ -37,6 +37,8 @@ $$
 
 - [R1156](results/R1156-the-actual-fixed-manin-sector-at-every-large-study-prime.md)：同一实际 Manin 前段在每个充分大研究 $p$ 有双非零供应，单一固定级数内平均对数阶无界。完整尾项的相消尚未排除。
 
+- [R1157](results/R1157-the-same-reduced-numerators-at-split-and-inert-primes.md)：同一非零 $B_n$ 的实际约分后分子同时保 split/inert 原门，基线和真坏增量各为 $(6+o(1))N\log N$；所需分子高度节省仍欠。
+
 ## 当前接续与公共验证
 
 专职 global 守原量词及真正横向输入；projective 继续同一个 Toda 的精确有限处整格与有符号复处费用；arithmetic 继续完整 Manin 尾项、真实低权 Katz 值及其指定素位估值。同一 $B_n$ 分子门、惰性精确内容、2/3 物理子式和17整格的完整证明正逐条登记；主目标继续要求原中央的真实额外收益。whole norm/cap、指定原点、Gaussian 原角及紧射线其它 open 均保持开启。
@@ -53,4 +55,4 @@ $$
 - 公开最后成功实际 pull：2026-12-05 20:13:17 UTC，读到 545328420260b75996c016800929b6fb8be2e7a1；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
 - 私库最后实际 pull 于19:06 UTC成功，读到9a3bfba1b4f78adcb1da7499d96d1265c9f1e5a7；根README blob f91824ac60d4bc6180e9920d249caacfde83f714 与最初已读相同。QUEUE状态已推 d45895e97fa402276ce9c45b12c2aa352bdac6b5：“进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）”。
 
-- 20:23 UTC终端离线时API读8c823ea7672fd40db3c0bc05f0d088d8812ab3f6，两README hashes未变；这不是实际pull。私库20:09实际pull超时，20:13再试遇执行器离线；恢复后继续真实同步。
+- 最近 API 核查：2026-12-05 20:25:55 UTC，读到 4187cec9c79a9d85d81a0ec52eb14a1ac1fe6a24；两README hashes与已读相同。终端离线期间此项不是实际pull；私库20:09实际pull超时、20:13重试离线，恢复后继续同步。

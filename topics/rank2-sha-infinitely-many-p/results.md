@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1157（已证明）**　[同一列约分后分子的分裂与惰性中央整除](results/R1157-the-same-reduced-numerators-at-split-and-inert-primes.md)。原 $B_n=[z^{6n}]S/[z^{6n}]H_3$ 全部非零；两种约化的门落在同一约分后分子。保底权积的对数为 $(6+o(1))N\log N$，whole 失败再付同阶权积。尚缺该同一分子的严格高度节省。
+
 - **R1156（已证明）**　[每个充分大研究素数上的真实固定 Manin 前段](results/R1156-the-actual-fixed-manin-sector-at-every-large-study-prime.md)。已有完整双坐标证书固定一段真实路径；在一个固定辅助级数中，每个充分大的研究 $p$ 都按比例至少 $1-4/p$ 读到这段的双非零。前段平均对数阶无界；其完整尾项仍可能严格抵消，未推出原完整类非零。
 
 - **R1155（已证明）**　[忠实角色一次矩与原完整二次权整数提升](results/R1155-faithful-first-moments-and-complete-integral-quadratic-lifts.md)。对每个固定合法辅助级数中的相对密度一素数，两个原共同导子模符号的忠实 Fourier 均方均至少为常数乘 $q$；完整二次权整数提升平均平方至少为常数乘 $n^4q$。证明保留两个真实旧 Euler 因子及全部权项。整数提升非零和很大仍与原 $C_q\bmod n$ 为零相容，尚须控制完整余数。
