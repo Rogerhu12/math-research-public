@@ -1,0 +1,100 @@
+{
+  "rootJSON": "c283822cf4e90419a4a122774ffbb142d8551cd05bc80bc90d8389c540249ee8",
+  "innerJSON": "2d1d84d9edb938d6bc166e63bcbbfdeee763eb04dd170ffc3b71c4273694a63d",
+  "metricTable": "0b489507323542ab467aa410d7376563e2edd8c4f31297a02d5df1fb7d5241eb",
+  "metricParameter": {
+    "t": 0,
+    "s": 0,
+    "amplitudeBracket": [
+      2.9944369909,
+      2.9944369913
+    ]
+  },
+  "rootSigned": [
+    {
+      "sign": -1,
+      "cells": 436,
+      "minF": 0.00036747222474868573
+    },
+    {
+      "sign": 1,
+      "cells": 436,
+      "minF": 0.00036757983582494787
+    }
+  ],
+  "annulus": {
+    "weightIntervals": 2890,
+    "shards": [
+      {
+        "residue": 0,
+        "leaves": 954,
+        "splits": 231,
+        "lower": 8.229096846615249e-11,
+        "failures": 0
+      },
+      {
+        "residue": 1,
+        "leaves": 964,
+        "splits": 241,
+        "lower": 8.16264126356218e-11,
+        "failures": 0
+      },
+      {
+        "residue": 2,
+        "leaves": 956,
+        "splits": 234,
+        "lower": 1.5256584719353784e-10,
+        "failures": 0
+      },
+      {
+        "residue": 3,
+        "leaves": 947,
+        "splits": 225,
+        "lower": 5.106418486365743e-11,
+        "failures": 0
+      }
+    ]
+  },
+  "polar": {
+    "v": {
+      "start": 1408,
+      "end": 1734,
+      "upperGap": [
+        "637958247245029035434677",
+        "637994690741212716251696"
+      ],
+      "lowerGap": [
+        "-199648793101759771316982",
+        "-199612349605576090499963"
+      ],
+      "meanGain": [
+        "15340229016958519608160415893",
+        "15340229053390095395845601490"
+      ],
+      "wGain": [
+        "1958316252793360272948602",
+        "1958316264713756267752842"
+      ]
+    },
+    "margin": "662287633292597851584594",
+    "lo": 1.1806324723003123,
+    "hi": 1.489060476292595,
+    "knots": 762
+  },
+  "rootAnnulus": {
+    "commonKnots": 288,
+    "interval": [
+      0.04000773303589903,
+      0.0809975075090277
+    ],
+    "lowerSurplus": 3.7290544360193333e-7,
+    "upperSurplus": 3.7320767692989726e-7
+  },
+  "moment4": {
+    "pressureLower": 0.0031321672257850815,
+    "pressureFeeUpper": 0.000036542415071587,
+    "frozenInputFee": 0.00001059279673,
+    "donorUpper": 0.0030810858835361703,
+    "strictGap": 0.0000039461
+  }
+}
