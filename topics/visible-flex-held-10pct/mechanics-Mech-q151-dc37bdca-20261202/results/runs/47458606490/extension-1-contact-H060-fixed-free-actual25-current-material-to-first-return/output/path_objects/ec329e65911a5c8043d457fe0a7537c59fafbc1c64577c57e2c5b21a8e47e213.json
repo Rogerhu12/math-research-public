@@ -1,0 +1,90 @@
+{
+  "actual": {
+    "C_over_C0": 1.0084090797709324,
+    "amplitude_ratio": 1.008409621485147,
+    "bending_J": 4.308722643807077e-06,
+    "constraint_residual": 3.4044504081416475e-17,
+    "contact_J": 1.050873128408565e-07,
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "drive_torque_Nm": 0.00022695112604958088,
+    "finger_J": 0.0,
+    "finger_N": [
+      0.05761933782976908,
+      0.05761933782547735
+    ],
+    "finger_area_mm2": [
+      0.1465889715015305,
+      0.1465889715015305
+    ],
+    "finger_travel_mm": [
+      0.0,
+      0.0
+    ],
+    "lower_drive_torque_Nm": 0.0,
+    "lower_yaw_correlation": 0.999999515080395,
+    "membrane_J": 4.275366823126806e-07,
+    "min_area_ratio": 0.999988363701593,
+    "operator_identity": "562510700c623c41c53e816e9174c9a6af0127868d2865cde5cbc722e2faf2f2",
+    "projected_C_mm": 9.052771701834107,
+    "projected_S_mm": -0.009383467766598817,
+    "projected_inf": 1.440612274258241e-07,
+    "projected_l2": 2.7509338417183154e-07,
+    "proper_pose": true,
+    "quadrature_strain_extrema": {
+      "exterior_max": 6.153326903200365e-05,
+      "exterior_min": -5.088538857502873e-05,
+      "interior_max": 7.102001050603935e-05,
+      "interior_min": -6.478129597482562e-05,
+      "middle_max": 1.7996654115607886e-05,
+      "middle_min": -1.3165311869773174e-05
+    },
+    "shell_J": 4.736259326119757e-06,
+    "source_rule": "g5t512",
+    "total_potential_J": 4.841346638960614e-06,
+    "upper_drive_torque_Nm": 0.00022695112604958088,
+    "upper_pose_min_correlation": 0.9999983313041999,
+    "x_sha256": "8297a1db3b8d22cc9ab69547a296c68e755fff964dea676a1d8ff871ed6c6164"
+  },
+  "origin": {
+    "embedded_five_J": 4.848438221424367e-06,
+    "final_five_J": 4.841346638960614e-06,
+    "method": "The actual zero state continued to five degrees in the retained subspace, then the same five-degree hand was relaxed in all 4125 directions.",
+    "parent": {
+      "artifact_id": 15852694374,
+      "case": "contact-H060-fixed-natural-5-and-10-plus-independent30-direct-phase",
+      "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "endpoint": "states/26e0c59c11aae5e14af87ce6bbc9d586305ccdad4d4590d540100d1ea9d50819.npz",
+      "endpoint_sha256": "26e0c59c11aae5e14af87ce6bbc9d586305ccdad4d4590d540100d1ea9d50819",
+      "phase_frame_sha256": "cfea9327e2be1e17469113c0afb59e6561769d59c91ed80a48c5643f519349c0",
+      "producer_solver_step": "success",
+      "receipt_path": "results/runs/47332887695/extension-1-contact-H060-fixed-natural-5-and-10-plus-independent30-direct-phase/run.json",
+      "receipt_sha256": "e38dd3f87da2ffc38353b4279bd1e53449b5a711deddd9904347e87354e0cf2f",
+      "run": "47332887695",
+      "source_sha": "41efc92933b47cf12bf45d03b5dd6f4d1c659aa6",
+      "spectrum_sha256": "3674c14b5e108fc5da6d35aa1c2d8f25e7ec3c33dd4d77304cd6c7067874c8db",
+      "summary_sha256": "e4464e9b3e9ef70855b2a73d7653bca1313387b659a460c9b55e0d48916372ee",
+      "terminal_sha256": "3b31d4d3a57c80a929aa2c0e386038023424994dcb6854b2e04a8f56c42213f7",
+      "x_sha256": "8297a1db3b8d22cc9ab69547a296c68e755fff964dea676a1d8ff871ed6c6164",
+      "zip_bytes": 965658,
+      "zip_sha256": "998ba43823ef1858a1263f800405597b831cc86988a723d7a4a740fbf5c330d6"
+    },
+    "parent_seed_x": "b4f23935ef97d6b5ef6fcd82fcc660bde5be475969dcfb022b24c6b23f312fb6",
+    "zero_at_actual_5_deg_J": 0.0031997228139168696
+  },
+  "seed_d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+  "seed_x": "b14b55a662a31006d27664c239f1cf63f31968ef8ab9971666f7c98680b0810d",
+  "spectrum": {
+    "method": "identical signed physical state and operator",
+    "previous": {
+      "classification": "resolved_positive",
+      "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "dimension": 4125,
+      "lambda_min": 0.8813122016881983,
+      "operator_identity": "562510700c623c41c53e816e9174c9a6af0127868d2865cde5cbc722e2faf2f2",
+      "original_classification": "resolved_positive",
+      "source_spectrum_sha256": "3674c14b5e108fc5da6d35aa1c2d8f25e7ec3c33dd4d77304cd6c7067874c8db",
+      "tolerance": 0.0002,
+      "x_sha256": "8297a1db3b8d22cc9ab69547a296c68e755fff964dea676a1d8ff871ed6c6164"
+    }
+  }
+}

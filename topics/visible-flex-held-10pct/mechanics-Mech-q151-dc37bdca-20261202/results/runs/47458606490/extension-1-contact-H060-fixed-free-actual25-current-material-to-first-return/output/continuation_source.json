@@ -1,0 +1,31 @@
+{
+  "implementation": "05e44c55503f09f7054b4b1b528509524707c5a5d081b24011d592cebc15bc70",
+  "method": {
+    "amplitude_fixed_sample_disk_cache_4f20805d.py": "f68d1d2c7a76ec5911a9a0f537b7586d754cea77183a5e247e2df61b46af20c2",
+    "amplitude_private_mapped_samples_4f20805d.py": "1058c357336a7624dbde3932ab1dbc07bbfa6f883f5831df8f2ade1fdab0358a",
+    "amplitude_stride_preserving_samples_4f20805d.py": "1eb28f898e016cf2a272f23c5921defbfc8fbfe2f2b3153032bc17950c016f38",
+    "contact_H060_first_cycle_from_measured_candidate_4f20805d.py": "5a1ef38dbd0bd772dc538297e157915545c72f5cfacf1128a4946127ec7812af",
+    "contact_H060_measured_chronological_chord_4f20805d.py": "a4e3f197f402a10e1dc5d0282658c397854f2d00f43358cd23fef0392ddc9b19",
+    "contact_H060_phase_chronology_from_true_25_current_4f20805d.py": "05e44c55503f09f7054b4b1b528509524707c5a5d081b24011d592cebc15bc70",
+    "contact_H060_previous_material_search_4f20805d.py": "eb6ea1f8421c433ece6fa342c06c4d8896766dae642c14947e13d5e458e99788",
+    "contact_held_private_tile_transport_4f20805d.py": "79586ccbe6a657de07e3f136fa43eac46849de46e0a744b96ecf3c4e466299ac"
+  },
+  "original_plan": "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
+  "parent": "353502ea5751f82d992125dd0c35f6ef955c7eab609dd1e5a01e42b8961895aa",
+  "parent_pointer": "a3e86976f1126b6cc21b18cb77d313a80ee28f81994023296bb11749c23369d8",
+  "retained_candidates": [
+    "0/source_predecessor",
+    "1/source_predecessor",
+    "2/source_predecessor",
+    "3/source_predecessor",
+    "4/source_predecessor",
+    "5/source_predecessor"
+  ],
+  "retained_nodes": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}
