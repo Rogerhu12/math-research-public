@@ -640,6 +640,8 @@ $h_c(\alpha)$ 为近满幅亚稳井与邻鞍合并的厚度。严格等距 $F_\a
 | 45° | .00285 | 5.03293 / 7.45684 / 8.26481 | +.68560 / −.13847 / +.11976 | [3736维](results/source_receipts/a45_h00285_joint_three_measured_sections_and_reaction_brackets_4f20805d.json) |
 | 90° | .00218 | 6.80218 / 7.84048 / 8.37912 | +.04411 / −.04464 / +.15199 | [3736维](results/source_receipts/a90_h00218_joint_three_measured_sections_and_reaction_brackets_4f20805d.json) |
 
+90°、.00218 mm的正幅侧已从中间截面连续接到近满幅井，$C\approx8.05287$ mm，幅位置的局部线性分辨约.00779 mm，径向刚度+0.29751 µN/mm。G5井能7.79520×10⁻⁹ J；同支鞍能待测。[连接井与两次校正](results/source_receipts/a90_h00218_connected_near_full_minimum_4f20805d.json)
+
 M5四角均实算至中心厚度0.99和1.01倍两侧；30°薄侧鞍减井为1.27659×10⁻⁹ J。[近满幅分支](notes/section11_sources_4f20805d.md#近满幅折点)
 
 ![冻结17个临界中心的原生与源积分空间序列](results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/free_fold_original_and_source_ring_resolution_4f20805d.png)

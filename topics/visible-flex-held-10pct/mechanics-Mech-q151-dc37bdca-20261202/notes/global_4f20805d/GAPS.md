@@ -63,7 +63,7 @@ H150规定等距族的参考弯垒为 $B=0.168745121242193(h/0.6\,{\rm mm})^3$ J
 
 同一0.005 mm、M9加24个材料方向，$C=6.75935793$ mm处的局部松弛反力极小为+7.53033×10⁻⁶ N。左右实际测点的反力也为正，G5径向刚度分别为−1.29704×10⁻⁷和+2.22367×10⁻⁷ N/mm，两个独立积分规则的六个3736维定幅截面全部正定。此厚度的三个点未夹住反力根。[同厚度极小及两翼的实际两源结果](../../results/runs/47422392463/extension-1-fold-a90-h005-joint-24-measured-reaction-minimum-and-flanks/output/fixed_wall_force_profile.json)
 
-把厚度减至.00218 mm，三个3736维正定截面在幅6.80218、7.84048、8.37912 mm的G5放松反力为+.04411、−.04464、+.15199 µN。两套积分规则及本点余力传播估计均保留三个符号。若三点位于同一连续稳定截面支，前一对夹住幅向鞍，后一对夹住井。三处各从.005 mm同幅场降厚得到，两根与鞍减井的能差仍待实测。[两区间与六个实截面](../../results/runs/47449425507/extension-1-fold-a90-h00218-two-measured-sections-and-conditional-third/output/fixed_sections.json)
+把厚度减至.00218 mm，三个3736维正定截面在幅6.80218、7.84048、8.37912 mm的G5放松反力为+.04411、−.04464、+.15199 µN。两套积分规则及本点余力传播估计均保留三个符号。若三点位于同一连续稳定截面支，前一对夹住幅向鞍，后一对夹住井。三处各从.005 mm同幅场降厚得到。现已从中间点实际接到右侧近满幅井，幅约8.05287 mm，线性分辨.00779 mm，G5井能7.79520×10⁻⁹ J；同支左鞍与势垒待测。[右井实测](../../results/source_receipts/a90_h00218_connected_near_full_minimum_4f20805d.json) [两区间与六个实截面](../../results/runs/47449425507/extension-1-fold-a90-h00218-two-measured-sections-and-conditional-third/output/fixed_sections.json)
 
 30°、厚.00365 mm的三个4648维截面在幅5.41537、6.76198、8.10860 mm处分别得G5反力+0.10203、−0.16219、+0.19133 µN。两源反力与各场线性余力传播区间均保留三个符号。各点分别从其同幅原场降厚，左鞍和右井仍待沿同一支分别接出实际反力根。[实测三截面](../../results/runs/47464102611/extension-1-fold-a30-K81-M9-plus24-h00365-two-real-sections-and-conditional-third/output/fixed_sections.json)
 
