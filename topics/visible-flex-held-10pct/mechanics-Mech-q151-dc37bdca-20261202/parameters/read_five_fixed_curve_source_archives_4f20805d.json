@@ -1,0 +1,210 @@
+{
+  "schema": "q151-fixed-amplitude-owned-field-preservation-v1",
+  "routes": {
+    "path": "parameters/five_geometries_fixed_amplitude_original_field_routes_4f20805d.json",
+    "sha256": "01f0f460d83a444d570faf4b92711f3ec321190c2675e3767e5250149a5f4de4"
+  },
+  "source_readers": {
+    "scripts/amplitude_H060_fixed_curve_archived_source_fields_4f20805d.py": "2920f2ffed7ed2fd03ede561fea2ed504bcf80ce23b5bf72dcd5255a1234ac69",
+    "scripts/amplitude_nested_equilibria_4f20805d.py": "4e1adfb51c1e688f02683badf9ce9b838127f27a893b271f059a2e51127cbbb3",
+    "scripts/receive_five_geometries_fixed_amplitude_original_field_routes_4f20805d.mjs": "7f3a2dd87ecf1c878b40262b53812f3dca654c4b53104bac9f9b2a381c34f591",
+    "scripts/amplitude_fixed_curve_registered_source_gradients_4f20805d.py": "21f53a4e022e2868d2eddfefecb3724fb5f80d21542f9e275f75c6406220ef44"
+  },
+  "producers": [
+    {
+      "archive_id": 15787766880,
+      "archive_name": "q151-extension-47213375578-1-H150-h010-actual-restored-angles-i3-to12",
+      "archive_sha256": "4107b10bc94d3a6f2508c3f6b5f746e1de4dc798598c5b8c2f4abc00a8b641e2",
+      "archive_bytes": 3453115,
+      "run_id": 47213375578,
+      "source_commit": "7c4c1360fe5800b57f072cd615f4410c2ccdc658"
+    },
+    {
+      "archive_id": 15785427151,
+      "archive_name": "q151-extension-47213375578-1-H150-h020-actual-restored-angles-i3-to12",
+      "archive_sha256": "5df62f99d75e464444d3f7deac506c606cfa7dea6f0dd7193c3c97e2dd63f1ff",
+      "archive_bytes": 1152803,
+      "run_id": 47213375578,
+      "source_commit": "7c4c1360fe5800b57f072cd615f4410c2ccdc658"
+    },
+    {
+      "archive_id": 15786804510,
+      "archive_name": "q151-extension-47214967981-1-H150-h010-original-a0-a30-from-i12-to-i23",
+      "archive_sha256": "556d450f2e7b4e16b3047aa5a91d28a68efb7110a74f47127522a76903a661f7",
+      "archive_bytes": 2529588,
+      "run_id": 47214967981,
+      "source_commit": "c6289c6d7242979f34085e3ef1c8398ae184ae24"
+    },
+    {
+      "archive_id": 15803522160,
+      "archive_name": "q151-extension-47238973475-1-H150-h010-three-actual-positive-i13-to23",
+      "archive_sha256": "ce7f0bb8ebc2bd2fd96d5f739d221d18336ce662c0d32492925afcec43bb743d",
+      "archive_bytes": 3782343,
+      "run_id": 47238973475,
+      "source_commit": "41dc56d341bd22ac10278a14e019f577acb7f7d0"
+    },
+    {
+      "archive_id": 15804785054,
+      "archive_name": "q151-extension-47232027285-1-H150-h020-five-actual-positive-paths-i13-to23",
+      "archive_sha256": "6c768856d1cef906ce08911e834b2a8da4fd89eb546f72396d6cefb6533e0858",
+      "archive_bytes": 6309651,
+      "run_id": 47232027285,
+      "source_commit": "1eea012cad2887c94491c3ef9238157d538f0ccb"
+    },
+    {
+      "archive_id": 15776552358,
+      "archive_name": "q151-extension-47191054342-1-H150-h010-actual-L2-positive-i3-to12",
+      "archive_sha256": "8e1279bfe389303db153b4c50d6f032aa0a6782ec113a0631d71a8bdf0b20e13",
+      "archive_bytes": 2279370,
+      "run_id": 47191054342,
+      "source_commit": "ed6927c738519820a4a5e6b411cbbebdbf52cab7"
+    },
+    {
+      "archive_id": 15783970709,
+      "archive_name": "q151-extension-47191054342-1-H150-h020-actual-L2-positive-i3-to12",
+      "archive_sha256": "d450e7f31ae591c20ac90037083e1809b1a01867526ec16e50684147dfae9f39",
+      "archive_bytes": 4558025,
+      "run_id": 47191054342,
+      "source_commit": "ed6927c738519820a4a5e6b411cbbebdbf52cab7"
+    },
+    {
+      "archive_id": 15788083950,
+      "archive_name": "q151-extension-47191054342-1-H150-h040_h080-actual-L2-positive-i3-to8",
+      "archive_sha256": "28cd6093a38b8a734d55ef0aa041871e67ee561bc5cebcb85c4178135adf3e60",
+      "archive_bytes": 6763783,
+      "run_id": 47191054342,
+      "source_commit": "ed6927c738519820a4a5e6b411cbbebdbf52cab7"
+    },
+    {
+      "archive_id": 15775370922,
+      "archive_name": "q151-extension-47191054342-1-H150-four-L2-actual-i1-budget-fields-to-i2",
+      "archive_sha256": "6a7ea215ff54fc7b70de5f77d21f4659be1e48eba2aba76d97ac143a710d3e91",
+      "archive_bytes": 3657852,
+      "run_id": 47191054342,
+      "source_commit": "ed6927c738519820a4a5e6b411cbbebdbf52cab7"
+    },
+    {
+      "archive_id": 15810607008,
+      "archive_name": "q151-extension-47249054908-1-H150-h040-a0-a30-a45-actual-i09-to23",
+      "archive_sha256": "c75658af182cd55c622420ae16b3339a25412b886978a074776df31ac4ac1ebf",
+      "archive_bytes": 5111618,
+      "run_id": 47249054908,
+      "source_commit": "2f45b77623717a012cc04a8915b900b34f934b1b"
+    },
+    {
+      "archive_id": 15815954287,
+      "archive_name": "q151-extension-47249054908-1-H150-h040-a60-a90-actual-i09-to23",
+      "archive_sha256": "7d1cb9d29a15737584a66eef7be0e96be93143dd750fdb342a4b5878df784d5c",
+      "archive_bytes": 3437255,
+      "run_id": 47249054908,
+      "source_commit": "2f45b77623717a012cc04a8915b900b34f934b1b"
+    },
+    {
+      "archive_id": 15826611657,
+      "archive_name": "q151-extension-47249054908-1-H150-h080-a0-a30-a45-actual-i09-to23",
+      "archive_sha256": "bc253455ed335be73d7f637fad4baf08e057b046b6020d3a1aeeaa1d47f4a286",
+      "archive_bytes": 5095515,
+      "run_id": 47249054908,
+      "source_commit": "2f45b77623717a012cc04a8915b900b34f934b1b"
+    },
+    {
+      "archive_id": 15823978901,
+      "archive_name": "q151-extension-47249054908-1-H150-h080-a60-a90-actual-i09-to23",
+      "archive_sha256": "f4db2566d9904ef2c2560b7f662f0893c2e6fed55aa49f0e5c33c201af87e85e",
+      "archive_bytes": 3416346,
+      "run_id": 47249054908,
+      "source_commit": "2f45b77623717a012cc04a8915b900b34f934b1b"
+    },
+    {
+      "archive_id": 15757740124,
+      "archive_name": "q151-extension-47156224346-1-D150-L2-actual-amplitude-five-angles-i1-to3",
+      "archive_sha256": "7f6f863b5891af111c19bd707af271f520f0a427a703192ce6c0668dba6fc307",
+      "archive_bytes": 1321547,
+      "run_id": 47156224346,
+      "source_commit": "4f883b27cfd0105c336eed6419096eb7dc3181c7"
+    },
+    {
+      "archive_id": 15776630708,
+      "archive_name": "q151-extension-47170403207-1-D150-L2-actual-positive-i4-to23-a0-a30-a45",
+      "archive_sha256": "cc1e13e7895688ce872d29232113e8d2342bb23788e2006392dbfb887db7947a",
+      "archive_bytes": 6771536,
+      "run_id": 47170403207,
+      "source_commit": "ba0329cd43eebf958ac91d6b2ce9a82e5edc0a5c"
+    },
+    {
+      "archive_id": 15778940489,
+      "archive_name": "q151-extension-47170403207-1-D150-L2-actual-positive-i4-to23-a60-a90",
+      "archive_sha256": "5aac4f31910cfab4b4d9d6bb5c10c8d1451025b55a6f282901ea8294a0c847ce",
+      "archive_bytes": 4560432,
+      "run_id": 47170403207,
+      "source_commit": "ba0329cd43eebf958ac91d6b2ce9a82e5edc0a5c"
+    },
+    {
+      "archive_id": 15747388747,
+      "archive_name": "q151-extension-47136847566-1-H150-L2-actual-fixed-full-a30-45-60-90",
+      "archive_sha256": "3057101aa92ced1e1cea1bb976d0f8da7551867437c1ea4f711fdd00649b1e32",
+      "archive_bytes": 1407008,
+      "run_id": 47136847566,
+      "source_commit": "7f035a1fc24e33c055ef054f6f5c5bee353b9d91"
+    },
+    {
+      "archive_id": 15747771504,
+      "archive_name": "q151-extension-47136847566-1-D150-L2-actual-fixed-full-a30-45-60-90",
+      "archive_sha256": "0b49abe846fee6b32bf842a99cb10b2ec8220b366c28787fd4ebaece46febeaf",
+      "archive_bytes": 356655,
+      "run_id": 47136847566,
+      "source_commit": "7f035a1fc24e33c055ef054f6f5c5bee353b9d91"
+    },
+    {
+      "archive_id": 15839405560,
+      "archive_name": "q151-extension-47294168700-1-H150-h010-five-terminal-connections-from-actual-a60-step8",
+      "archive_sha256": "2c06e0a0cf85ec6914673ce763425e2c7792a6e57e17ff2356f7e00db2f02e33",
+      "archive_bytes": 14383696,
+      "run_id": 47294168700,
+      "source_commit": "1f5a574c23230a802c989980e12a6e7db205b2f1"
+    },
+    {
+      "archive_id": 15868911016,
+      "archive_name": "q151-extension-47341293163-1-H150-h020-five-terminal-connections-from-actual-a60-step30",
+      "archive_sha256": "bb0a46246dd05377138cc0feca741e197508d92b93bc2cdddccf30a6199a2306",
+      "archive_bytes": 14383628,
+      "run_id": 47341293163,
+      "source_commit": "c4fb4a19cfc98ee4a77fdade6e3f5ed69c724b00"
+    },
+    {
+      "archive_id": 15849588802,
+      "archive_name": "q151-extension-47332887695-1-H150-h040-five-terminal-connections-from-actual-a60-step7",
+      "archive_sha256": "c568e65d57967fe1456b8ff59d2f1ff94d3a9d6ee4c450c04f63f7567df15af9",
+      "archive_bytes": 14379104,
+      "run_id": 47332887695,
+      "source_commit": "41efc92933b47cf12bf45d03b5dd6f4d1c659aa6"
+    },
+    {
+      "archive_id": 15829171667,
+      "archive_name": "q151-extension-47307763421-1-H150-h080-five-actual-i23-to-own-signed-zero",
+      "archive_sha256": "2ad88fb3285fb975c7274f62e815e05ca1caa847b760fb56bd659bddb2847fb6",
+      "archive_bytes": 457196,
+      "run_id": 47307763421,
+      "source_commit": "19df9197f2969b4d5c49a10fda0987bb714a2db1"
+    },
+    {
+      "archive_id": 15831570694,
+      "archive_name": "q151-extension-47304670579-1-D150-five-actual-terminal-connections-from-saved-a90-step13",
+      "archive_sha256": "dca07a5e24ec5c630109cf52ddbb051f12f184d0b4ba42cdd21ad7e9b755aa6a",
+      "archive_bytes": 14577695,
+      "run_id": 47304670579,
+      "source_commit": "f7e607c618f19c34403d8f1b367dff16febfb40e"
+    }
+  ],
+  "purpose": "Preserve original numerical coefficient vectors and stored gradients at those same coefficients. Parent identities and source members are recorded independently per curve. No operator evaluation or new equilibrium.",
+  "rule_records": {
+    "G3": [
+      "results/runs/47513089527/extension-1-H040-actual-30deg-low-field-fixed-phase-3002-source-inertia/output/source_tangents/G3/tangent.json",
+      "6b39c58fdad72d70a5ac72a0ed5d80c72080d997ed8acc1df0ac10f67efe62a6"
+    ],
+    "G5": [
+      "results/runs/47513089527/extension-1-H040-actual-30deg-low-field-fixed-phase-3002-source-inertia/output/source_tangents/G5/tangent.json",
+      "e1ac9dcf6b71cbb3d9907010166f16233ece9de38073ca1aa2b87b0ef423c0b8"
+    ]
+  }
+}
