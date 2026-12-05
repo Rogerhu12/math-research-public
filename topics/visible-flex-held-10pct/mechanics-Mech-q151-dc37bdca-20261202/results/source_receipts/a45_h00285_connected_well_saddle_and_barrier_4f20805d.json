@@ -1,0 +1,107 @@
+{
+  "readback": {
+    "run_id": 47507609700,
+    "attempt": 1,
+    "job_id": 145635394879,
+    "source_commit": "32090bdf981a2b12dab32fe9e3555da49c88950e",
+    "case": "a45-h00285-read-connected-saddle-and-actual-well-barrier",
+    "solver_step": "success",
+    "publication_step": "failed_after_numerical_artifact_uploaded",
+    "stdout_utc": "2026-12-05T10:19:02.9518886Z",
+    "stdout_json_bytes": 2312,
+    "stdout_json_with_newline_sha256": "7c910e752acfca1b64753ac91c70487c4469dafa79cb1d00df6c6a79bfbf998b",
+    "archive_id": 15927099428,
+    "archive_name": "q151-extension-47507609700-1-a45-h00285-read-connected-saddle-and-actual-well-barrier",
+    "archive_bytes": 18582,
+    "archive_sha256": "6e606e6f6e7d81cd79adbc6a86f438962538ea56540acdf70acb81ead3f30d77",
+    "member": "actual_a45_pair.json",
+    "entry": "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "entry_sha256": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+    "plan": "parameters/a45_h00285_connected_saddle_and_well_archived_source_read_4f20805d.json",
+    "plan_sha256": "b63aa116f420218c7e46f9a6d8f51b4d5c327353e89b9e6dd8960f58494bcbca"
+  },
+  "saddle_producer": {
+    "run_id": 47498768423,
+    "attempt": 1,
+    "job_id": 145607815076,
+    "case": "a45-h00285-connected-saddle-actual-fifth-section-G3",
+    "source_commit": "a401e240c8df2316cc9ea8902ca8b57e98620a81",
+    "archive_id": 15926573004,
+    "archive_bytes": 2092102192,
+    "archive_sha256": "fa994d1251d44549ce27fd0fc4c072bc5abb9289a631c5e6a43b316cdea8cf6f"
+  },
+  "archive_sha256": "fa994d1251d44549ce27fd0fc4c072bc5abb9289a631c5e6a43b316cdea8cf6f",
+  "minimum_document": {
+    "path": "results/source_receipts/a45_h00285_connected_near_full_minimum_4f20805d.json",
+    "sha256": "44bccad879b6e316a07fdbe44218b300d099a26c745d26bf31832dbd7b239e89"
+  },
+  "angle_deg": 45,
+  "h_mm": 0.00285,
+  "common_middle_C_mm": 7.456838297830067,
+  "common_middle_field": "84c2b2a8ab28ad4f4c35f630029ba635705052e62c837f2e0014324373936513",
+  "source_status": "solved_on_traced_finite_material_branch",
+  "paired_barrier": {
+    "minimum_C_mm": 8.076417093531106,
+    "saddle_C_mm": 6.6062734156338525,
+    "minimum_position_resolution_mm": 0.007346019770524477,
+    "saddle_position_resolution_mm": 0.0015400370620109623,
+    "bending_reference_J": 1.0157954381709815e-8,
+    "by_rule": {
+      "G3": {
+        "minimum_J": 9.740996199479721e-9,
+        "saddle_J": 9.876538363269991e-9,
+        "delta_U_J": 1.355421637902696e-10,
+        "delta_U_over_reference": 0.013343450728064284,
+        "percent": 1.3343450728064283,
+        "minimum_membrane_J": 6.47053236994644e-10,
+        "saddle_membrane_J": 2.197709108681004e-9,
+        "minimum_bending_J": 9.093942962485076e-9,
+        "saddle_bending_J": 7.678829254588988e-9,
+        "delta_membrane_J": 1.55065587168636e-9,
+        "delta_bending_J": -1.4151137078960887e-9,
+        "d_ratio_d_log_h_at_stationary_fields": -0.3053086898044032,
+        "minimum_k_N_per_mm": 4.987572223603715e-7,
+        "saddle_k_N_per_mm": -3.121431255288653e-7,
+        "saddle_r_N": 2.6119741827378363e-10,
+        "saddle_fixed_gradient_inf": 5.008339897091509e-16,
+        "minimum_local_energy_correction_scales_J": {
+          "fixed_face_residual_J": 5.406189461455609e-29,
+          "radial_residual_J": 1.3457467089170658e-14
+        },
+        "saddle_local_energy_correction_scales_J": {
+          "fixed_face_residual_J": 1.845403766808073e-29,
+          "radial_residual_J": 3.7015709201248116e-16
+        }
+      },
+      "G5": {
+        "minimum_J": 9.740996169793086e-9,
+        "saddle_J": 9.876538314424243e-9,
+        "delta_U_J": 1.3554214463115693e-10,
+        "delta_U_over_reference": 0.013343448841945094,
+        "percent": 1.3343448841945094,
+        "minimum_membrane_J": 6.470532038346288e-10,
+        "saddle_membrane_J": 2.197709056466434e-9,
+        "minimum_bending_J": 9.093942965958457e-9,
+        "saddle_bending_J": 7.678829257957808e-9,
+        "delta_membrane_J": 1.550655852631805e-9,
+        "delta_bending_J": -1.4151137080006493e-9,
+        "d_ratio_d_log_h_at_stationary_fields": -0.3053086860527512,
+        "minimum_k_N_per_mm": 4.987572014906552e-7,
+        "saddle_k_N_per_mm": -3.1214314685860275e-7,
+        "saddle_r_N": 2.612192835077005e-10,
+        "saddle_fixed_gradient_inf": 1.1709292423878762e-11,
+        "minimum_local_energy_correction_scales_J": {
+          "fixed_face_residual_J": 2.7938523314742043e-21,
+          "radial_residual_J": 1.3457467089170658e-14
+        },
+        "saddle_local_energy_correction_scales_J": {
+          "fixed_face_residual_J": 3.5621073044362765e-21,
+          "radial_residual_J": 3.7015709201248116e-16
+        }
+      }
+    }
+  },
+  "number_of_continuation_records": 5,
+  "relative_source_spread_in_delta_U": 1.4135170084800373e-7,
+  "scope": "Two source readings on the connected 48-ring M9 plus 24 material family at one positive thickness. Five saddle continuation records retain the same measured middle field as the well. The local energy and position estimates are numerical resolution diagnostics. The thickness of the fold, its displacement-space comparison and the thin-wall limit remain separate measurements."
+}
