@@ -152,3 +152,5 @@
 - [47466759131 在同一完整空间曲面输送整圈径向坐标](notes/2026-12-05-47466759131-one-trial-radial-coordinate-transports-the-entire-lower-polar-rim-to-the-upper-rim-on-two-complete-spatial-layouts.md)。一个144列真空间与径标方向仅取0.012，整上口角偏约0.113而端角导约0.21至3.14，两布局原Gram和两侧球穿量略升。
 
 - 2026-12-05：[47466034625八个新的主弯/法球/边界同约束完整空间步](notes/2026-12-05-47466034625-eight-true-principal-and-ball-jet-steps-lower-boundary-incompatibility-but-unconstrained-curvature-sites-remain.md)。104真列、8唯一方向34幅8取，归一边界量.223111→.219234；全四网κ2.761636→2.761923未降、D下4.79143及有限法球正，硬六0。FD目标1.22e−7/约束1.85e−8，全部新方向/场及费用保留；不能以节点κ下降代全域下降。
+
+- [正度量误差下，真容量柱上的带符号 Gauss 曲率角矩](<results/R938-near-equality-of-a-material-metric-forces-small-signed-gauss-moments-on-the-true-capacity-cylinder.md>)。在原材料共形筒上控制两个势的四次方可积导数，给出对任意注册、任意曲率符号均成立的显式角矩上限。两个实测势可用能量余项代入，保留真曲率积分与数值求积误差。
