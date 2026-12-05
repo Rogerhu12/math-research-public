@@ -260,3 +260,6 @@ R39已把同一个原H接入full-rank中央Cauchy项。下一步须支付两个�
 
 
 R40给primitive Qi-CM vector的实际middle period，两个extreme坐标精确为0。需证明两行中至少一条在无穷split p有vπ(P_m)=2，或从同一整格得到更弱的特征零原二次非零。CM vector存在、primitive整体有unit、普通残余line唯一与high-weight L值特征零非零，都不保证指定middle period浅度；不可改变primitive normalization规避此点。
+
+
+R40共同向量补篇已令两原G_(d,p−1)配同一个primitive Z_n，所有二次式及符号先于p固定。需用真实ordinary CM整Hecke方程控制两指定配对同时p³整除；四个extreme精确零及共同unit本身不做这个工作。

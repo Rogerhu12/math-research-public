@@ -403,3 +403,10 @@ root全读a091 R3/R4、母R1082/R1087及4ec5 R3/R2，记录同一fixed Φ₃对�
 root全读original 3bf9861e60f48b173b4cd8e3db204a2cd86dc123，global独立全审通过。逐项核norm-p²列计数及axis补偿、整个polynomial上的p²整除、DS−J恒等式、K(W)平方digit和零、ordinary谱的残余逆与两固定小Hecke唯一line。CM full eigensystem取Qi系数，dyadic order unit group记号明示；未使用ramified extension的含混modp。原old torus和infinity extreme因子逐一核到L(E_d,1)，不将任意old translate值称toric period。
 
 root执行的有限秩和整数本征核验记录在正文。P_m/p²精确接原s，但高权非零未补跨p浅度；original继续两行共同unmarked CM vector的完整old-transfer，lit继续真新endpoint，global仍做全局审计。R39及全素来源已推6d589fcbfb112150799d665b3094daaa6c82e60d。
+
+
+## 2026-12-05 07:21:04 UTC：R40 两行共同primitive vector
+
+root与global分别全读25b1178f188aedce618814b3178515b9dd21b188。核fixedγ_y mod2、dyadic右译c_d^-1、β的全处整性和primary符号、完整norm-p枚举、unitary d^-m、两augmentation projections及b_p同为1；J3中的共同系数2barπ无遗漏d单位。所有fixed-source极端零仍是原toric periods，未称middle浅度已付。
+
+R39/R40已分别推6d589fcbfb112150799d665b3094daaa6c82e60d、6718eaec2ca20a398b5c74d2974406f896c4f4c9，并合报#85 7434017176、#84 7434017354、#86 7434017509。R40首次CAS遇新HEAD后立即重取HEAD和规则、expected-SHA重推成功，未force。

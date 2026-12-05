@@ -312,3 +312,6 @@ R39的中央Cauchy残数为πH/[a_i²(b_j−a_i)] modπ⁵，H是unit倍原c_p�
 在S*=Hom_Zp(Zp[X,Y]_(2p−2),Zp)的full dual中，p⁻²(v⊗(X^(p−1)−Y^(p−1))²)(A_p−Rπ−Rbarπ)整，且读原4barπ²s。其primitive ordinary CM vector Z的残余由两个固定小Hecke矩阵和A_p唯一选定；root已独立跑完整有限秩及四项整数本征核验。原同一old toric integral的两极端P₀、P_(2p−2)精确零，middle P_(p−1)可除p²，并有unit倍P_m/p²≡unit倍s modp。
 
 此处使用Qi系数及选定split embedding；不以ramified系数扩张中的“modp”偷换residue field。完整Z按该full dual primitive，未声称此归一有global height上界。缺口是指定P_m的上赋值；已刊/已登记高权central nonvanishing只给非零，不给v=2，原near-central Katz特化也不是新增独立标量。
+
+
+R40共同向量的norm-d ideal generator先按Lipschitz mod2 pattern归一，γ_y⁻¹=c_dj_y且σ(j_y)=W_d(y)；真β=γ_y⁻¹α_aγ_(α_a⁻¹y)给完整old重分解与sign。两old primitive reductions都为同一个Z_n的transfer，b_p同时1。于是两native readings不是任意独立高权坐标归一；但实际Hecke rank-one quotient的两指定值仍可能同时深，尚缺排除。

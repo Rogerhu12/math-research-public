@@ -140,3 +140,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - [R40](results/R40-native-quadratic-digit-in-the-ordinary-cm-weight-two-p-lattice.md)（已证明，中间结果）：原first-neighbor二次读数变成weight2p CM vector在full polynomial dual内的middle old toric period；两extreme period精确为零，primitive reduction唯一为原ordinary line。完整整functional的1/p²已在每nonaxis polynomial系数支付；p-independent finite rank与exact eigen核验均通过。得到vπ(P_m)=2⇔原s unit，尚无无限p赋值上界。
+
+
+- R40 [共同向量补篇](results/R40-supplement-one-unmarked-cm-vector-for-both-fixed-rows.md)（已证明，中间结果）：用fixed integral norm-d generators及dyadic type逐项转移，将两原old periods放在同一个无old CM primitive vector上，且共同单位与modp标量全部明确。四个extreme forms精确零，两middle固定二次源的signed power sums除p²读原s；没有从共同归一推横向NV。
