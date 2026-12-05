@@ -102,3 +102,5 @@
 
 - [The resealed negative shoulder and its two hard disks on nine physical times](notes/2026-12-05-47561453064-nine-actual-times-on-the-same-resealed-spindle-reference-and-two-new-physical-disk-clouds.md) regenerate the actual reference and both full marked layouts. The fine third-quarter metric peak is 1.25047 and the terminal curvature reaches 3.26233.
 - [Closed, unmarked spectral intervals on the complete triangulated spindle](notes/2026-12-05-47562111678-unmarked-closed-eigenvalue-comparisons-on-both-polar-disks-and-every-free-bridge-of-the-resealed-spindle.md) compare ten nonconstant modes in both reflection parities. The terminal third-mode ratio is 1.036229 and 1.038731 on the two meshes. Transfer to the smooth physical surface remains open.
+
+- [两端真法坐标与整个新物形](results/R939-the-signed-normal-coordinates-of-two-moving-helicoidal-caps-lower-the-complete-spindle-curvature-and-opposed-ball-defects-on-five-layouts.md)。47562719643 在同一初度量得到五网 .198819415、κ1.631021、球+.0209876。宽 .19 真袖裸测度量误差 ≤.000480014，宽 .62 撞到轴因子并整段弃。
