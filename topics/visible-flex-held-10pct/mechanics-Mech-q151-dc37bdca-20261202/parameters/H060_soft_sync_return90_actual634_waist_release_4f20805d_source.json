@@ -1,0 +1,37 @@
+{
+  "run": "47472429506",
+  "case": "contact-H060-soft-sync-return90-fine-634-release-waist",
+  "source_sha": "93f70b9dfa0da9a56991eb11c4504d741d45b822",
+  "producer": "5a606bbea0569bd3c87672798f8250ccdd81df071a4d37152c19048ec88d8f65",
+  "receipt_path": "results/runs/47472429506/extension-1-contact-H060-soft-sync-return90-fine-634-release-waist/run.json",
+  "receipt_sha256": "a57257dffb0612838b22edd1634b9134aeea09a36a695220759967b06a25c04b",
+  "receipt_bytes": 2940,
+  "artifact_id": 15917962099,
+  "zip_bytes": 29690,
+  "zip_sha256": "30464689b56fc933fa9fc9e2154adc37d5459a1c81ec1b86a781d751144ff7a0",
+  "members": {
+    "release_source/126-waist/cd4c7b863ffa394fcb2b7def2b2f72e08396f0aac99a50fb2943ee56330c9d2b.npz": {
+      "bytes": 5183,
+      "npy_raw_payload_sha256": {
+        "extra.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "x.npy": "6c452b1d147f8159941ce297c2ebf540ded7acd87fc8fd534892ab4a918cec42"
+      },
+      "sha256": "cd4c7b863ffa394fcb2b7def2b2f72e08396f0aac99a50fb2943ee56330c9d2b"
+    },
+    "release_source/126-waist/eb9e8bb4587f5496f7c5b71fe65826399cc121d94893e2e5bc8bc01b672b48bb.npz": {
+      "bytes": 5177,
+      "npy_raw_payload_sha256": {
+        "mode.npy": "f8041c53a267c53e6c2feb0aa5fb212eed5d0d44fbda7fafb2bd069d3ca82e27"
+      },
+      "sha256": "eb9e8bb4587f5496f7c5b71fe65826399cc121d94893e2e5bc8bc01b672b48bb"
+    },
+    "release_source/126-waist/progress.json": {
+      "bytes": 42034,
+      "sha256": "6bbff4a42916fa41c229ca98be6bf9c23a1478aeea336acea7fec5191f944d74"
+    },
+    "releases.json": {
+      "bytes": 15250,
+      "sha256": "102b733975ecfe66c88b7ffc49bd495f6dbb92fca0875a952c364ec2ce7fc7a9"
+    }
+  }
+}
