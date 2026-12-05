@@ -4,7 +4,7 @@
 
 ## 当前实际接续
 
-[R1332](results/R1332-the-total-area-of-the-0280-core-excludes-one-ppm-for-every-material-map.md)以总面积严格排除0280 core上任意材料重参数的1ppm目标：全闭物理半面积>8.612866353353而固定8bb半面积<8.612284761757，最小误差>67.53ppm。只改圈外帽无效；不同da28 core另核，必须真正改变主肩世界。新空间步将使用面积微分这一全域标量，而非把更多材料自由度当作能绕过面积。
+[R1332](results/R1332-the-total-area-of-the-0280-core-excludes-one-ppm-for-every-material-map.md)以总面积严格排除0280 core上任意材料重参数的1ppm目标：全闭物理半面积>8.612866353353而固定8bb半面积<8.612284761757，最小误差>67.53ppm。只改圈外帽无效；[R1333](results/R1333-the-da28-core-preserves-a-sixty-five-ppm-whole-area-excess.md)另对da28独立给>65.62ppm，覆盖R1328/R1330和同物面68c材料后继。必须真正改变主肩世界。新空间步将使用面积微分这一全域标量，而非把更多材料自由度当作能绕过面积。
 
 [R1331](results/R1331-an-embedded-full-angle-shoulder-annulus-with-a-continuous-sub-ppm-gram-bound.md)给同8bb主肩材料v∈[.240,.274]的完整整周新物面：连续Gram≤1.136618e−8、连续主曲率/半径及嵌入已付。它的两边圈尚不接R1330，真实两端位置和一/二阶jet差在证明中保留；正K区需双边同时配准并让实际边界/中央圈改变，不能用薄缓冲冒作C²等距拼接。新初圈参数和137节点生成完全可复现，后续真实固定g精化将用分析式Rvv移除原有限差分floor。
 

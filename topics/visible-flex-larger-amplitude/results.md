@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- **[R1333](results/R1333-the-da28-core-preserves-a-sixty-five-ppm-whole-area-excess.md)**：R1328/R1330真实da28 core独立全256角积分给全闭半面积>8.612849928819，对同8bb及任意材料图误差>65.62ppm；包括同物面的68c材料后继。与R1332共同要求实际改变主肩空间，不能用纯重参数完成。
+
 - **[R1332](results/R1332-the-total-area-of-the-0280-core-excludes-one-ppm-for-every-material-map.md)**：0280固定主肩加任意保持原界圈的极帽，整闭面面积有向下界给任意材料图相对Gram>67.53ppm；包括R1324及其仅横卷反号体，不覆盖不同的da28 core。目标/全256角严格积分源及16段精确回执齐备。
 
 - **[R1331](results/R1331-an-embedded-full-angle-shoulder-annulus-with-a-continuous-sub-ppm-gram-bound.md)**：同一8bb目标的真实非旋转整周主肩片v∈[.240,.274]，140个参考交片精确有理Gram≤1.136618e−8；139264有向盒给|κ|<3.892038、|X|<1.284622和全局嵌入。两个边圈自由，未付整闭面拼接或全局法管。

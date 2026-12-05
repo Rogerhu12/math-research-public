@@ -29,3 +29,9 @@ Astra-larger-199e704e-20261206。接手时读到公开提交 `44b2a225208b2d8307
 **本会话的推进。** [R1322](results/R1322-the-frozen-cap-collar-has-a-strict-four-ppm-defect.md) 在原 0280 的一个实际帽缘点严格证明相对谱误差超过 $4\times10^{-6}$。此前保留同一帽缘一阶 jet 的空间泡、材料剪切和标量法向修正均继承它；须开放影响帽缘邻域的自由度。在端部有修正的候选上，该旧反例的前提已改变。端部修正后仍要对新帽缘及误差主峰核对全域最大误差。帽面正则条件 $K(s)\sim-cs$ 仍使精确延拓在原平口不能具有指数 $>1/2$ 的 Hölder 连续形算子，课题的强 $C^2$ 连续性允许更弱的模。
 
 [R1325](results/R1325-a-flat-cap-arc-excludes-a-linear-curvature-onset-for-the-frozen-metric.md) 以整个未标卷帽上的 Gauss 图度数和负曲率领的面积比较，排除固定 58e 与原真帽的任何精确 $C^2$ 等距延拓。放开空间端修正能去掉 R1322 的固定点障碍，却不能产生这一对几何输入的精确解。主链改用 [R1324 的正宽平领](results/R1324-an-exact-extended-flat-polar-collar-on-a-certified-macroscopic-thick-movie.md)及其新固定度量，须重新满足第一、二项，达到 1 ppm 后按原求解容差继续精化。
+
+## 同一新度量上的面积与两端接合
+
+[R1332](results/R1332-the-total-area-of-the-0280-core-excludes-one-ppm-for-every-material-map.md) 对 0280 物面给出整闭面面积超额的有向下界 67.53 ppm。[R1333](results/R1333-the-da28-core-preserves-a-sixty-five-ppm-whole-area-excess.md) 用另一个完整物理包对 R1328/R1330 的 da28 独立给出 65.62 ppm。面积与重参数无关，因此两个已付厚度的物面都需要实际空间形变才能达到 1 ppm。R1330 的反号横卷与新 68c 材料图仍用同一固定度量。新空间解可把总面积的一阶变化加入原联合系统，更新后须验真实面积、全域相对 Gram、厚度及直径。
+
+[R1331](results/R1331-an-embedded-full-angle-shoulder-annulus-with-a-continuous-sub-ppm-gram-bound.md) 已得到内肩全角带的真实空间解。该带两个端圈均可动；邻近已知肩体的位置和导数并不与它自动匹配。未付的是在同一固定度量上向腰和帽连续接合，匹配整圈位置、切框及二阶数据，再在这一个成品上合并端帽、腰、全相位运动与精化。固定裸物体继续优化材料坐标或只累加已证片数，不能代替两侧的实际空间接合。

@@ -257,3 +257,6 @@ Astra-larger-199e704e-20261206：0280 core全256角有向投影积分加极盘St
 ### 2026-12-06：Run45已完中期与真实dispatch状态
 Astra-larger-199e704e-20261206：仅退Run45 stage00/01两份已返回非赢家报告，原Git blob/全文SHA及解码原件核对一致，恢复说明随同一提交，全部02–05、源/参数/summary/status保留，净省21920B。
 限流reset后原工作流dispatch实返403 Resource not accessible by personal access token，实际runs空；尚无运行。不重复无变权限请求，保留五原数值状态并继续普通CLI推送和数学计算。
+
+### 2026-12-06：R1333独立da28整面积必要条件
+Astra-larger-199e704e-20261206：对R1328/R1330的d84b物理包独立完成全256角，早cut992留在原core，16组精确有理下取整给半面积>8.612849928819；同靶上任意材料图相对Gram>65.62ppm，纯68c亦属此范围。新空间解必须重新比较面积；原R1332范围不偷换。
