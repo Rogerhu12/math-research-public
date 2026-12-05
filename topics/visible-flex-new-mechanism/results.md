@@ -201,3 +201,5 @@
 - [Two of three nested physical spline levels reduce one frozen induced metric on the spindle. A new seventeenth layout gives .1085724, and the working curvature 1.399038 still exceeds the design limit.](notes/2026-12-05-47525618712-two-levels-reduce-the-same-frozen-spindle-metric-error-and-the-third-has-no-admissible-step.md)
 
 - [A laterally localized space diffeomorphism tilts the intrinsic material pole across the unequal principal curvatures of a true spindle cap, while fixing a whole lower half-space.](./results/R939-a-global-triangular-deformation-of-space-replaces-a-complete-marked-spindle-disk-by-another-realization-of-the-same-spherical-metric.md#displacing-the-intrinsic-pole-across-spindle-latitudes)
+
+- [A full 25-station continuation against the actual initial spindle metric reduces strain at all four measured layouts and fails both curvature and contact.](notes/2026-12-05-47527698643-continuing-the-actual-initial-spindle-metric-through-the-prescribed-cap-motion-misses-the-full-time-strain-and-ball-budgets.md)
