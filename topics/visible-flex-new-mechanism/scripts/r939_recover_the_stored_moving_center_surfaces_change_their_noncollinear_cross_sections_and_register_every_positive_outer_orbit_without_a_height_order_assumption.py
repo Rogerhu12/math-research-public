@@ -121,7 +121,7 @@ def main():
                     v['construction_issue']=row.get('construction_issue');write();continue
                 S=restore(row);change=relax.Shape(S,tau);weights=paid.audit.weights(tau)
                 change.coeff=np.einsum('i,ij->j',weights,np.stack(changes))
-                if tau>0:change.coeff[-2:]=np.clip(change.coeff[-2:],.045,.22)
+                if min(change.coeff[-2:])<.045-1e-12 or max(change.coeff[-2:])>.22+1e-12:raise ValueError('Interpolated center clock exited its positive amplitude interval')
                 shape=Physical(S,change)
                 if tau>0:
                     x=np.array([.28,.72]);c=64*x**3*(1-x)**3*tau
