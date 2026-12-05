@@ -1,0 +1,17 @@
+# Four accepted ambient changes improve the common tensor on the moving Bishop spheres
+
+Eight new joint directions changed the actual initial, intervening and terminal spheres, their two material coordinates, and the reference induced by the two moving endpoints. Four directions were accepted. The two independent complete nine-frame reads gave maximum relative metric errors **$.25569729$ and $.25595007$**, down from $.32015131$ on the original spatial Bishop motion. Their peak absolute principal curvatures were $1.07418526$ and $1.07393549$. The remaining defect is about a quarter of the reference metric.
+
+The physical maps use symmetric matrices and four spatially oblique smooth waves, with three positive Bernstein time controls. The angular correction extends through the free round polar charts. The radial correction vanishes on open neighborhoods of the sharp curvature transitions. These choices let the material clock move freely at the poles while the spatial map acts on each true point and both derivatives in the ambient world. The single reference is the arithmetic mean of the **changed** endpoint forms and is used for all nine frames and both independent layouts. The larger of the independent signed normal-ball deficits was $-1.73\,10^{-7}$ on the first side and $-3.18\,10^{-7}$ on the second. The measured material Jacobian stayed above $.98367$.
+
+| Accepted physical step | Maximum nine-frame error on the fixed acceptance layout |
+|---|---:|
+| Initial polar gauge | .313591 |
+| 1 | .261905 |
+| 2 | .255896 |
+| 3 | .255639 |
+| 4 | .255351 |
+
+The other four stages improved the linearized objective. None of their proposals improved the measured metric while retaining the complete geometric bounds. All 40 amplitudes and eight directions are saved. The final coefficients give numerical evaluations of the analytic whole-time inequalities of reach $.78465155$, initial diameter at most $7.46711969$, material displacement at least $2.25037885$, and unmarked endpoint displacement at least $.08406440$. Their reach and material-amplitude margins over the prescribed ratios are $.03793958$ and $.01024295$, respectively. These coefficient evaluations use floating arithmetic. The retained formula and the directed endpoint development fix the meaning of each bound and make a separate outward-rounded check possible. [Whole-time physical inequalities](../results/R938-spreading-the-curvature-direction-of-both-elbows-preserves-the-whole-tube-and-the-pointwise-curvatures-but-exposes-a-global-intrinsic-shear.md) · [Certified initial and terminal pole comparison](./2026-12-05-47469337657-the-continued-bishop-sphere-has-a-certified-endpoint-chord-and-rejects-all-four-noncircular-section-directions.md)
+
+Run 47470446835, job 145517468626, attempt 1. Trigger **febb9f9844d9505b5c6615fff5b8d211a4640683**, source blob **c7a5fdd82ae983f4f9cc66821c4785291d01f4f2**, configuration SHA-256 **995672ecc00da0370b254eb7c9cefe9e0da9b14eaa733b6aa3546b13dc5c0e02**. The 39,612-byte summary has SHA-256 **e915eb87e7ea045323672eb13bb42cdb5f4207368f0c342c4923ed8ad17aef84**. The 8,389-byte ZIP has SHA-256 **34099a0cd188f33a081ba51ba3ca1e01644b77f94b143d84a08150155f92c11c**. [Official run](https://github.com/Rogerhu12/math-research-public/actions/runs/47470446835) · [Artifact 15911421666](https://github.com/Rogerhu12/math-research-public/actions/runs/47470446835/artifacts/15911421666)
