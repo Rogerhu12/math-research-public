@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r939_promote_both_complete_material_layouts_and_dense_polar_transition_fields_to_one_exact_time_coupled_spectrum_objective.py",
-  "source_git_blob": "23c3de271d6b01db30c46f4bd88012bdb634d539",
+  "source_git_blob": "48270f79b2455fe6f99e982b81b7b4754ef6397d",
   "dependency_blobs": {
     "scripts/r939_certify_every_time_and_both_poles_of_the_complete_spherical_material_chart_from_its_finite_spline_controls.py": "007b33ed9aad88bd1a330bb96dcdf13764c28a22",
     "scripts/r939_refine_the_existing_whole_time_chart_certificate_by_exact_radial_and_time_bernstein_restriction.py": "3d1c37668a9865aa0ba2fba046ba7b9d6f5aad81",
@@ -54,7 +54,7 @@
   "orientation_sectors": 48,
   "orientation_radial_depth": 1,
   "orientation_time_depth": 1,
-  "scope": "Restore the 475121 working and failed independent complete fields, all 430 actual-reference queries and all old coordinate equations. The physical world and actual native reference are unchanged. The new smooth actual-spectrum objective includes EVERY nonanchor time and point of both the 17-time working and 19-time formerly independent fields, coupled to the original nine time-node coefficients by their exact same cubic spline weights. Add genuinely new 41-by-73 samples in each true polar transition strip at all nine coordinate times. New all-layout iterates are compared against the JOINT native identity baseline, not just the failed previous candidate. The full actual-target spectrum gradient is reused with the explicit time-weight chain rule; no old directional check, old eight PDEs or old 32-step optimization is repeated. Test actual amplitudes of the best new joint controls under the whole-time material chart certificate, then take a new complete 23-time layout. Every actual query, newly evaluated source field and failed trial is retained. Literal polar-label identity preserves the two-pole material witness and all physical images remain unchanged.",
+  "scope": "Restore the 475121 working and failed independent complete fields, all 430 actual-reference queries and all old coordinate equations. The physical world and actual native reference are unchanged. The new smooth actual-spectrum objective includes EVERY nonanchor time and point of both the 17-time working and 19-time formerly independent fields, coupled to the original nine time-node coefficients by their exact same cubic spline weights. Add genuinely new 41-by-73 samples in each true polar transition strip at all nine coordinate times. New all-layout iterates are compared against the JOINT native identity baseline, not just the failed previous candidate. The full actual-target spectrum gradient is reused with the explicit time-weight chain rule; no old directional check, old eight PDEs or old 32-step optimization is repeated. Test actual amplitudes of the best new joint controls under the whole-time material chart certificate, then take a new complete 23-time layout. Every actual query, newly evaluated source field and failed trial is retained. Literal polar-label identity preserves the two-pole material witness and all physical images remain unchanged. Run 47513026085 stopped at the first zero-amplitude tensor read because the time-spline object had not been initialized. Its nine new dense source fields were already saved. Restore those exact fields and initialize the identity spline; do not repeat any of those nine physical evaluations. No optimizer state or finite amplitude had completed before that stop.",
   "retained_relative_directory": "retained",
   "retained_relative_run": 47512110756,
   "retained_relative_artifact": 15928884776,
@@ -75,5 +75,10 @@
     67,
     0.431,
     23
-  ]
+  ],
+  "retained_dense_directory": "partial-dense",
+  "retained_dense_run": 47513026085,
+  "retained_dense_artifact": 15928634942,
+  "retained_dense_archive_sha256": "04c9f7925b19794925764b69e2f15098c034b599a0c69333d916f50987d98667",
+  "retained_dense_summary_sha256": "8b27c8ed7e08aa59f44bfc208870882d3d66d22a90fca4d339231a38302fe6dd"
 }
