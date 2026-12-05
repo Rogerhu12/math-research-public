@@ -1,0 +1,22 @@
+{
+  "name": "contact-H020-soft-free-out295-1931-membrane-windows-512-to-1024",
+  "script": "contact_H020_K36_membrane_actual_angular1024_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H020_K36_membrane_actual_angular1024_4f20805d.json",
+    "--plan-sha256",
+    "e5e4559cc2adb25381f5eb6fd652bdc2f4ca2a6ac16a4191c54169462a58b67b",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4"
+  ]
+}
