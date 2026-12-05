@@ -4,8 +4,8 @@
 
 ## 同步、授权与恢复
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 00:06:44 UTC / e245b4dd4dc690c83809e0ca0075cf8d383148b3**。
-私库最近实际终端 pull 为 **2026-12-05 00:06:44 UTC / 73dd8c9f3739d6bc47406c00a660ab6ef6e095ea**；QUEUE为本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-05 00:28:59 UTC / 8c8660cba74f4d12df444db0c3af1b56e02925d4**。
+私库最近实际终端 pull 为 **2026-12-05 00:28:59 UTC / b0681205dd65ae4c2cb7ce191eaca327e6bf81d8**；QUEUE为本会话/2026-12-02进行中。
 [Native77–78回执](notes/2026-12-04-native77-and-native78-the-actual-non-fast-forward-rebase-and-successful-push.md)8017c30a/ea39eb13。**native79** 47338694090/attempt29/J145455552542：public00:06:33/44主e245b4dd4dc690c83809e0ca0075cf8d383148b3，private00:06:44主73dd8c9f3739d6bc47406c00a660ab6ef6e095ea，push00:06:46 **78bf5db558c93b84d625217df4118ea2a817d352**。主agent按actual heads重读3README+QUEUE均同。art15902474557/750/d39424ac174cbae466798e6e1d00d516a281b05aace28ced857c82c33788014e。
 **下一2026-12-05 00:30，绝限01:06:44 UTC，rerun145455552542；保上两句自动接口。**
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE53455522。每pull及NFF后立查双README，变则只读差异。禁force；NFF即真实pull--rebase重推。
