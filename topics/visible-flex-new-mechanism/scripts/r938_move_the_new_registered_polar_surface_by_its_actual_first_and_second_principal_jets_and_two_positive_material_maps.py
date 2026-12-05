@@ -60,14 +60,23 @@ def registered_density(clock):
 def restore_harmonic_fields(form,W,archive):
     """Recover the archived trace forms and both trial fields; solve only the selected two shape rays."""
     from scipy.linalg import cho_factor,cho_solve
-    if not np.array_equal(form.ids,archive['working_indices']):
+    compact='physical_weights' not in archive
+    if compact and not all(key in archive for key in ('upper','lower','weights','capacity','angle','signed_gauss_weights')):
+        raise ValueError('Incomplete archived principal-stage response')
+    if 'working_indices' in archive and not np.array_equal(form.ids,archive['working_indices']):
         raise ValueError('The stored response has different physical quadrature indices')
     tangent=W[1:3].transpose(1,0,2)
     gram=tangent@tangent.transpose(0,2,1);inv=np.linalg.inv(gram)
     measure=form.mass*np.sqrt(np.linalg.det(gram))
-    mass_error=float(np.max(np.abs(measure-archive['physical_weights'])))
+    mass_error=float(np.max(np.abs(measure-archive['weights' if compact else 'physical_weights'])))
     if mass_error>1e-10:raise ValueError('The physical quadrature of the saved two trial fields changed')
-    high=archive['upper'];low=archive['lower'];cap=archive['capacity_trial'];angle=archive['free_degree_one_angle']
+    high=archive['upper'];low=archive['lower']
+    cap=archive['capacity' if compact else 'capacity_trial'];angle=archive['angle' if compact else 'free_degree_one_angle']
+    if compact:
+        gauss_error=float(np.max(np.abs(gauss.geometry(W,form.mass)['gauss_weights']-archive['signed_gauss_weights'])))
+        if gauss_error>1e-9:raise ValueError('The current curvature quadrature differs from its archived field')
+    # The constant-boundary-difference stream has flux 2*pi; its lower energy equals (2*pi)^2/E_angle.
+    free_energy=float(archive['free_angle_energy']) if 'free_angle_energy' in archive else (2*np.pi)**2/low[0,0]
     basic=dict(high=high,low=low)
     rotation=form.strongest_rotation(basic);ratio,_,S,v=rotation
     Gx,Gu=form.G
@@ -89,12 +98,12 @@ def restore_harmonic_fields(form,W,archive):
     gradL=np.stack([G[:,form.full]@dc for G in form.G],axis=1)
     energy=lambda p:float(np.einsum('ni,nij,nj->',p,A,p))
     defects=[abs(energy(gradL)-v@low@v),abs(energy(gradH)-(S@v)@high@(S@v)),
-             abs(energy(cap_grad)-high[0,0]),abs(energy(angle_grad)-float(archive['free_angle_energy'])),
+             abs(energy(cap_grad)-high[0,0]),abs(energy(angle_grad)-free_energy),
              float(np.max(np.abs(form.capacity_lift+form.capacity_basis@cv-cap))),
              float(np.max(np.abs(form.working_angle+form.degree_basis[:,free]@ca-angle)))]
     if max(defects)>5e-7:raise ValueError(('The old trial fields or selected boundary gradients changed',defects))
     sol=dict(high=high,low=low,capacity_trial=cap,angle=angle,measure=measure,tangent=tangent,inverse=inv,
-             angle_grad=angle_grad,angle_energy=float(archive['free_angle_energy']),stiffness_factor=fact,
+             angle_grad=angle_grad,angle_energy=free_energy,stiffness_factor=fact,
              degree_free=degree,gradient_high=cap_grad[:,:,None],archived_rays=(gradL,gradH))
     audit=dict(physical_weight_difference=mass_error,selected_ray_and_trial_value_differences=defects,
                restored_response_dimension=len(high),new_primal_and_stream_shape_rays=1)
@@ -477,11 +486,15 @@ def main():
     world,_,hard,*_=ring.previous.reconstruct(src,op)
     with load_npz(src,op['continued_conformal_clock']) as z:
         parent=stored.ConformalClock(world.selected,z['knots'],z['coefficients'])
-    original_input='original_registered_definition' in op
+    original_input='original_registered_definition' in op or 'prior_principal_stage' in op
     if original_input:
         clock=fol.Radius(parent,parent.knots);clock.c[:]=0.
         active_reference=op['continued_conformal_clock']['sha256']
-        parent_definition=op['original_registered_definition']['sha256']
+        if 'prior_principal_stage' in op:
+            with load_npz(src,op['prior_principal_stage']) as prior:
+                if str(prior['metric_definition'])!=active_reference:raise ValueError('The previous principal stage used another reference')
+            parent_definition=op['prior_principal_stage']['sha256']
+        else:parent_definition=op['original_registered_definition']['sha256']
     else:
         with load_npz(src,op['cone_definition']) as z:
             clock=fol.Radius(parent,z['radius_knots']);clock.c[:]=z['reciprocal_coefficients']
@@ -658,7 +671,7 @@ def main():
         capacities.append((sol['measure'],fixed_data));original_material.append((st[1][0],maps.metric_read(st[0],clock,st[1][0])[1][1]))
         optimum=bf.fit_phase_modulus(sol,total_T)
         obj=write_obj('principal-polar-two-boundary-energies-'+str(i)+'.npz',lower=sol['low'],upper=sol['high'],
-                      fixed_reference=bf.reference(total_T,0.),capacity=sol['capacity_trial'],angle=sol['angle'],weights=sol['measure'],
+                      working_indices=bf.ids,free_angle_energy=sol['angle_energy'],fixed_reference=bf.reference(total_T,0.),capacity=sol['capacity_trial'],angle=sol['angle'],weights=sol['measure'],
                       signed_gauss_weights=gauss.geometry(working[:,bf.ids],bf.mass)['gauss_weights'])
         signed_test=clamped_gauss_moments(sol,geo,clock,total_T,ref_values['source_radius'])
         doc['boundary'].append(dict(area=float(sol['measure'].sum()),one_capacity=fixed_info,clamped_signed_moments=signed_test,gaussian_moments=gauss.moments(
