@@ -47,7 +47,7 @@ def axes(d,opt,r0,cut):
             if depth<12:
                 mid=(lx+hx)*.5;visit(lx,mid,depth+1);visit(mid,hx,depth+1)
             else:
-                s=aq(cell['t0'])+aq(cell['h'])*(roi(lx).union(roi(hx)))
+                s=aq(cell['t0'])+cell['h']*(roi(lx).union(roi(hx)))
                 data.append([s,ai(h[1]),ai(q[1])])
         visit(0.,1.,0)
     if not data or strong is None:raise ArithmeticError('The true weak cut is unbracketed')
@@ -73,18 +73,18 @@ def bounds(opt,lower,strong,ring):
     total=arb(0);area=arb(0);n=opt['panels']
     for i in range(n):
         x=aq(Q(i,n)).union(aq(Q(i+1,n)));z=z0+length*x
-        g=(R**2-(z-oc_z)**2).nonnegative_part().sqrt()
+        g=arb(0).max(R**2-(z-oc_z)**2).sqrt()
         low=arb(0).max(oc_h-g)
         ql=arb(-1).max(q1-B*length*(1-x));qu=arb(1).min(q0+B*length*x)
         if ql>qu:raise ArithmeticError('Actual endpoint turn is incompatible with the required radius')
-        dist=arb(0).max(ql).max(-qu);norm=(1-dist*dist).nonnegative_part().sqrt()
+        dist=arb(0).max(ql).max(-qu);norm=arb(0).max(1-dist*dist).sqrt()
         total+=norm*length/n;area+=(U-low)*length/n
     end=(h1-U)*q1-(h0-U)*q0-r0*(q1.asin()-q0.asin())
     center_arc=total+B*area+(h1-U)*q1-(h0-U)*q0
     bound=X0-ring+S*h*theta+total+B*area+end
     ratio=((1+eps)/(1-eps)).sqrt()
     Rstrong,Zstrong=strong;lhs=ratio*bound
-    limit=Zstrong+(lhs**2-Rstrong**2).nonnegative_part().sqrt()
+    limit=Zstrong+arb(0).max(lhs**2-Rstrong**2).sqrt()
     den=B*length-q1+q0
     rows=[]
     for H1 in map(aq,opt['terminal_heights']):
@@ -108,5 +108,8 @@ def main():
     lower,strong,ring,leaves=axes(d,opt,aq(opt['center_offset']),roi(opt['z0']))
     ans=dict(status='complete',native=cfg['native']['definition'],cut_bracket_cells=leaves,weak_true_cut=list(map(str,lower)),
              terminal_strong_material_ring23=list(map(str,strong)),native_station=str(ring),result=bounds(opt,lower,strong,ring))
+    hard_r=Q.from_float(float(np.nextafter(float(strong[0].lower()),-np.inf)))/5
+    ans['necessary_hard_radius_lower']=str(aq(hard_r).lower())
+    ans['result_for_necessary_hard_radius']=bounds(dict(opt,radius=hard_r),lower,strong,ring)
     ans['elapsed_ns']=time.perf_counter_ns()-tick;a.out.mkdir(exist_ok=True);(a.out/'summary.json').write_text(json.dumps(ans)+'\n')
 if __name__=='__main__':main()
