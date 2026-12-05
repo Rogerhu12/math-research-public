@@ -4,7 +4,7 @@
 
 对固定 $E_{137},E_{219}$，证明无穷多个 $p$ 上至少一条通常 $\Sha[p^\infty]$ 有限。**主目标尚未证明，持续研究。** 达标后还须同一曲线几乎所有 $\Sha[p]=0$，并处理有限例外主部。通常 Kummer 局部条件保留。本题 README、私库 QUEUE 已存在，未修改；来源只读，文件均在本会目录。
 
-协调 [#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进 #84/#86。全部证明见[结果目录](results.md)，剩余准确命题见[open](open.md)和[GAPS](GAPS.md)。global 子代理专职整体缺口、路线与同行监控；original 做原生平移/外幂，literature 做全素原矩阵，均为规定 Astra/ultra。
+协调 [#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进 #84/#86。全部证明见[结果目录](results.md)，剩余准确命题见[open](open.md)和[GAPS](GAPS.md)。global 专职整体审查，original 做原生/逆矩，literature 做实际几何，均为规定 Astra/ultra。
 
 ## 首件工作：文献现状（2026-12-05 台北）
 
@@ -49,17 +49,19 @@
 
 - R63已付本两曲线physical Fr交换old τ/共轭test、精确finite–singular J_q。按旧R66归先得同一原Γ_{d,p}控制所有first-depth b_q；R57 study p上两negative-active q的真Z非零⇔母primary零且正两MW行独立，含惯p。Γ的NV未付。
 
+- R64同一quartic系统的全p^n首/双类已付；用原Tate Selmer秩≥3、两strict rows、三标actual finite–singular及PT证明usual Sha∞迫全类0。跨p保完整U_q张量，失败给共同AP上1244T两行皆0。此为中间进展。
+
 ## 当前路线与未付处
 
-R57原largefactor供给与R59实际quartic fibre已齐；R59直接在A′用全BSD商保period/Reg/Tam，绕开moving Cartan指数比较。现在几何路线的准确缺口是无穷p某原d_{p,q}=0，或其真local modp² S≠0。同p所有达标q的global零index由同一原Sha[p]控制，不能按独立试验计数。
+R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通常primary有限。联合目标失败使某有限S对应同一AP的两原U_q全轨道tensor都被1244杀。剩余只需每S在该AP找一个q、某原行1244T≠0；尚未证明。同p诸q共享原Γ，不能按独立试验计数。
 
 另一并行路线排除所有充分大ordinary p两原M′精确为0。R58已付多Ω固定formal group F₃、全ordinary Euler恢复及原invariant derivative真整性；剩余不是局部生成元缺口，而是同一对象复radius0与全位净值。共同全窗minor仍须合付最高残列、惰性、非principal、arch及Plücker约消。未用有限精度或exact-zero前件冒充非消失。
 
 ## 实际同步与规则
 
-13:01 UTC在原路径重新depth1/tree:0部分克隆两库并真实pull main，三规则blob均同。此前09:54–12:54终端502期间API CAS不记pull；旧本地目录已被清空，历史故障/重试见log及R59以前日志。12:46评论secondary limit已退避，12:56补发成功。原生推送严格pull --rebase后重试，不force。
+13:01 UTC原路径重建两库depth1/tree:0部分克隆并真实pull，三规则blob均同。原生每次推前pull --rebase并核规则；13:36执行进程消失留下未初始化rebase，abort还原自有提交后重试5轮已推R63。旧故障见log及归档，API CAS不记pull。
 
-- public_read_commit: 645fb169e983698a8e438ac82f5b1985cedd008a
+- public_read_commit: f2b02833f544647453f46cac698c91aa09593304
 - private_read_commit: ef73c2a2e321f9da7f182af59ce7179652917eec
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

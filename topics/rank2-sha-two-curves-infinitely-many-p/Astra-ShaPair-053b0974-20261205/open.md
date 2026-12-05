@@ -127,4 +127,8 @@ BSW/BF已刊CM范围包括当前moving系数域及inert研究p。actual A′直�
 
 ## R63：真实共同标量与全深目标
 
-原τ测试与其共轭在physical Frobenius下的finite–singular归一已付；所有first-depth q的真b_q共享同一原Γ_{d,p}。R57研究p上其非零等价母wholeprimary为0。必须研究这个原标量，不能由可任意选择MW rows宣称非零。另正推进同一固定quartic系统模p^n的首Kolyvagin类，以直接检测最初允许finite nonzero的primary目标；尚未将全深推导作为已证项。
+原τ测试与其共轭在physical Frobenius下的finite–singular归一已付；所有first-depth q的真b_q共享同一原Γ_{d,p}。R57研究p上其非零等价母wholeprimary为0。必须研究这个原标量，不能由可任意选择MW rows宣称非零。同一固定quartic系统模p^n的首/双Kolyvagin类已由R64付清，并直接检测允许finite nonzero的primary目标。
+
+## R64：共同完整角张量的实际非消失
+
+对任意有限S包含两行固定例外，取共同约化AP：q≡3(mod8)、q≡310(mod311²)、q≡1(modℓ) 对所有奇ℓ∈S\{311}。需找到一个good q及d∈{137,219}使1244T_{q,d}≠0，其中T=Σu⊗Y_q,d(u)∈U_q⊗E_d(H_q)是同一未按study p分组的实际全轨道。R64证明目标失败会迫该AP全q的两T都被1244杀；不必先证明某固定AP上阶无界，不可用固定q₀非恒定Weil字或不同对象代替。原全p^n首类的有限性桥已经付清；余项是上述原对象的NV。

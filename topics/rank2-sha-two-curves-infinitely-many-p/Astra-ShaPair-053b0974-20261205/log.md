@@ -25,3 +25,7 @@ R62已推af941e2c028647d98c58a04776b7fdf0314079a6。随后global发现私R188追
 ### 2026-12-05 13:29 UTC — R63 actual finite–singular comparison
 
 root全文审dce58f53及私R66原伴篇890696c9，global独核实际old maps与每个符号。physical相对Frob不先倒置old标签；τ/h_±/γ全部共轭，ι与η给精确J_q。严格first-tame层发表，深层generator/cofactor问题未偷称unit。单类在p及old位usual、支持q strict逐位证明；通用PT外幂构造明确归先R66。加入真正negative Z12在R57 study p上的both-splitting iff，以sing B非零而非额外惯p rank1 converse反推。共同Γ仍无跨p NV。R62归先修订已推3fa6b3f540653e4028654fcacec61b9ca6979a7e。
+
+### 2026-12-05 13:42 UTC — R64 all-depth usual finiteness and one paired tensor
+
+root/global全文审00a4d1cc，逐核Z/p^n Tate Selmer primitive双核、residual socle注入、CM coefficient field上的Sah与两个非同构原残表示、exact-depth Chebotarev及三标PT。physical相对Frob的实际cofactor h=(q+1)/p^n在两端相同，保full quotient generator，未把深层order-p subgroup认作generator。根补同一S并集/共同AP/两行1244 tensor推论，明记其实际NV仍缺。R63 native进程13:36消失留下缺final-commit的未初始化rebase；无其他进程，abort恢复自有原提交后pull--rebase重试5轮推8358e0390855cd1762a2e29cc35d664789de6547，读公645fb169e983698a8e438ac82f5b1985cedd008a，规则同。评论#85/#84/#86已补7438944299/7438944497/7438944681。继续实际normzero原像/原逆矩。
