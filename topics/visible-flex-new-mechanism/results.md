@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [Wide polar receivers have uniform reach greater than .58855](results/R939-the-wide-true-spindle-disks-have-complete-moving-receivers-of-reach-greater-than-point-five-eight-eight-five-with-an-exact-round-terminal-sphere.md) The original material disks and open collars are retained, and the terminal receiver is the entire radius-1.10 sphere. The three initial pole heights have independent whole-receiver size bounds.
+
 - [Mirror-normalized wide center bridges preserve positive planar radii](results/R939-mirror-normalized-sections-remove-the-negative-horizontal-radii-of-eighteen-wide-center-bridges-but-their-outer-heights-fold.md) Eighteen actual time/pose fields closed the two real mirrors. All eighteen had a height fold, with .015088 terminal positive-ball penetration in the third held layout.
 
 - [Both true mirror displacement windows stay open](results/R939-the-two-true-material-mirrors-of-the-wide-shoulder-and-the-rounded-polar-disk-pass-eleven-all-time-one-sided-turn-displacement-windows.md) Eleven pole-height schedules pass the two real one-sided center-turn endpoint tests over 512 time cells per schedule.
