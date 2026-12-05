@@ -229,3 +229,8 @@ original原稿724c4b83c5d2d8d49f7afb8946a752f1ed57daa4经消息和共享staging�
 ### 2026-12-05 18:19:12 UTC — R87 原signed两轴公式
 
 original完整本地稿cd1980418cdcbd0a4e4f5983721aeb259242e9ce由根/global各自全文独核。根逐算Weyl交换符号、k∈2Λ消sign、S_j两次π相容、每个finite residue cycle的密网、非primitive点的四Gaussian恢复及c全部finite位。补篇house已native推39b0977f4c8be27f41e090f17c6502bd974bde81；保持跨p principal NV未证。
+
+
+### 2026-12-05 18:23:52 UTC — R86精确指数差
+
+literature共享稿fbe1169a470fc9a8fec7a876cb8f7035fa811732由根/global分别全文核；根确认PT缩小singular处方、finite Selmer到离散群的单射、primal差的真正深到浅映射和原p-stable Euler单位。R83–87已同步#85评论7443069638、#84评论7443075006、#86评论7443075173。R87实际native提交5aca1f8260bec990ced124c1eb04899d48c9a8d1已确认；执行环境再次offline，以下API保存不冒称pull。

@@ -30,7 +30,7 @@
 
 - R62真双星global Z₁₂=ΣabY(a,b)∈E_d^(−311)(L₁L₂)/p已付；非零⇒母Sha[p∞]=0。任意双eligible q的全部mixed方向len双Sha=2d−2；bad母使全Z为0，非零Z给全d=1与混角L/L′非零。仍缺Z的NV。
 
-- R63原physical finite–singular与真MW两行已付。R83全深补篇在有限primary（允许非零）下把每个b_{q,a}送回原W_a，给相容Γ_p∈p^s Z_p（p^s为Sha指数）；无限primary时Γ=0。原固定母点在足够深可达赋值e_p+v_pΓ，去掉局部首位Wieferich附条件；R86现已补有限（允许非零）⇒Γ≠0；固定p三者等价，跨p供给仍缺。
+- R63原physical finite–singular与真MW两行已付。R83全深补篇在有限primary（允许非零）下把每个b_{q,a}送回原W_a，给相容Γ_p∈p^s Z_p（p^s为Sha指数）；无限primary时Γ=0。原固定母点在足够深可达赋值e_p+v_pΓ，去掉局部首位Wieferich附条件；R86现已补有限（允许非零）⇒Γ≠0；固定p三者等价；原几何归一的精确式v_pΓ=k_t−s_t已付(t≫1)，非Sha长度式，跨p供给仍缺。
 
 - R64同一quartic系统的全p^n首/双类已付；用原Tate Selmer秩≥3、两strict rows、三标actual finite–singular及PT证明usual Sha∞迫全类0。跨p保完整U_q张量，失败给共同AP上1244T两行皆0。两惰checker统一杀tors；free格等价唯一trace-zero整原像，任意coboundary不够。未证NV。
 
@@ -64,9 +64,9 @@ R81首次付原quadratic tame unit跨p正密度及有限方向真实全局下界
 
 ## 实际同步与规则
 
-18:10恢复后确认公/私重新部分克隆并完成真实pull；公0e613927、私1a9c6a4b，根/题面三个blob均未变。后续每次native rebase仍逐一检查。
+18:10恢复后公/私均重新部分克隆并完成真pull；私1a9c6a4b。公随后逐次rebase，最近18:19读6ff90d37并推R87，三个规则blob未变。环境再次offline时用Git API续存，API读取不称pull。
 
-- public_read_commit: 6ff90d374e38f5e2842239a6f6b8784c52ab3824
+- public_read_commit: 906c1e492c1adbbb8b94ab15071d87c4b9bb9cc5
 - private_read_commit: 1a9c6a4b06847c50e6457e7ce94bc4d959331961
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

@@ -679,3 +679,8 @@ AH的ordinary控制仅推两块数目，不偷设指数1；负同一rank1实际�
 ### R87 的同一截面与同一相位
 
 G_alpha只凭finite Heisenberg先确定projective有限型，不能直接称原P的eigen。原annuli与coherent S_j在每个finite residue cycle的密除点网上才把相邻型连成同一P；r=1的scalar operator是anchor。恢复phase用integral norm代表和四指数gcd，随后全a Galois等变迫c在Qi。故有真实signed等式；主log加权和仍未排消。
+
+
+### R86 精确式的归一与双向系数映射
+
+精确 $v_p\Gamma=k_t-s_t$ 使用实际未平均ordinary点族与固定old单位，不能继承任意分式GZ family的p倍归一。PT给的c′仅在较小系数层，差落primal有限ordinary Selmer；其降层在离散cohomology中是乘 $p^{N-t}$，所以可杀，不要求低类lift到紧Selmer。两次support检测分开选取，避免错误的残余同型独立假设。

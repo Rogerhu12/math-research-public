@@ -487,3 +487,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ## R87 — 同一原截面的全深有号 Fourier 两轴互反
 
 [完整证明](results/R87-exact-signed-fourier-reciprocity-with-the-same-original-jacobi-section.md)。对每个充分大split p及所有j，真实原质量满足 $\bar\pi^j m_{a,j}=c_{d,p,j}P^{op}_d(aS_j)$，包括非primitive和零a；$S_j$ 是反侧除点生成元，$pS_{j+1}=\bar\pi_\pi^2S_j$。全部常数属于独立p,j的固定有限 $\mathbf Q(i)^\times$ 集，且 $c_{j+1}=(p/d)c_j$。证明以完整Weyl chirp构造真正有限Heisenberg算子，按模2D的有限周期与原annulus逐点比较，迫变换是原P本身；四Gaussian乘法恢复代数相位，Galois及各有限位消去任意常数选择。原principal和现在是真对侧同一截面带全部log权的和，未证明其非零。
+
+
+### R86 补篇 — 原几何整归一下的精确专化损失
+
+[完整证明](results/R86-supplement-the-exact-precision-loss-of-the-original-specialisation.md)。固定充分大split p且通常primary有限时，任一真正dual old族在 $\rho_t(\gamma)=1+p^t$ 上满足 $v_p\Gamma_p=k_t-s_t$（充分大t）；$k_t$ 为原负母点整指数，$p^{s_t}$ 为同一正dual ordinary Selmer的最大元阶。反向PT先实现缩小的singular处方，再用primal有限群的深到浅系数映射杀余差；另一边在另一个support用真正primitive值检测。没有把任意p倍缩放的GZ family当原点，没有把最大元阶当群长度。
