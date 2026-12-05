@@ -112,3 +112,7 @@ V_d=(d/dt)W₂/L′₃的原Taylor系数在所有good inert及ordinary M′=0处
 ### R59：全比较已付后的首位问题
 
 BSW/BF已刊CM范围包括当前moving系数域及inert研究p。actual A′直接Reg/period/Tam算式给统一length=2d<e。两原y′的同一real phase、ordinary unram normal basis和inert GM分别支付单S_p读数；S≠0足够原Sha[p∞]=0。现在不欠Cartan整指数、p splitting选择或negative供体；欠的是在无穷不同p上实际S非零（充分）或global d=0（等价原Sha[p]=0）。此单位判据比第一目标的仅有限还强。
+
+## R60：全q的真正第一矩
+
+坏研究p会使所有q≡−1(mod1244)、p|q+1的原y′局部varpi首位消失；这包含p端modp²读数与任意惰r端椭圆有限群第一矩。q现在可无界。需要在同一真实旧测试和τ/[i]/h transport下证明某个首矩非零，或直接证明global d=0。R60固定packet的r-Chebotarev密度以d=0为前件，不能反用。正在把有限群第一矩写成原E[p] Weil pairing字并研究真实derived Hecke检测；无权用旁支scalar Brandt值替换。

@@ -27,22 +27,21 @@
 
 - R1–R35保完整Robert/CLS与通常条件；R32原F阶≥2+δ，δ偶数且μ(F)=0。a091 R3/R4同一Φ₃检测两原c_p第四整除；母R1082/R1087及4ec5已付惰p通常比较。未供跨p非消失。
 - R43同一真原行 $J_d=e_dP_d\otimes P_d$，e=(1,−1)，四阶导e·(32640,23040)，全导数整数。普通原整measure单位/非单位总质量均0；完整toric恒等θ=(e/2)MM♯，故F阶=2M阶。首目标只需inf p某M′≠0。233两原s=0而M′赋值1，完整证书已跑。
-- R44正beta/Gram、真整行、深resultant均保全窗；收益/成本未净盈余。R46真实record最大子式同一分数理想与非principal损耗已付；nongenerator额外principal条件只有一个，不能倍计。
 - R45真annuli、固定Y native整性⇔M∈T^r、各eligible b精确radius、全有限深/尺度代数独立已证；未将fixedp渐近冒充统一height。R47–48模板/CRT不供NV。
 - R49所有i有v₂(Pd,4i)=i+(6或8)+v₂i，真同权整数G全非零；all-R shifts exact bad给线性赋值，M′非零仅O(logR)。高度O(iRlog(iR))，未有净盈余。
 - R50同一个二维原native/惰DP格，ordinary支撑恰通常有限；成功p斜率m/(p−1)+O_p(logm)，全局lim logNorm/m=2Σ_success logp/(p−1)。有限支撑有限prime-power积，未得独立下界；惰½nlogn成本保留。
-- R52固定惯素池相容HNF及整syzygy付全球原像，有限S饱和log指数O_S(N)。无条件canonical entire R保全部原矩形理想；completion列不能当代数列。
 - R51 Fouvry密度一split p有q≈p^(64/33)，同q两原MW有限行非零；五basis与双负池的20选择可固定四正两负于无限p。真Weil pairing/负usual Sel_p strict kernel0。此forced-split thin供给是可选加强。
 - R53惰p补篇已付full coefficient order、actual lattice唯一性及p处通常/q处横截条件，容许largefactor的惰子列；尚无几何factoring或首ϖ非零。
 - R53实际逐位比较：受控ordinary p全部order-p负Gaussian donor的Sel_λ∞=0，BT2026 Th3.1给真L(1)非零；正socle仍1+dim原Sha[p]。R54双标负侧Sel=F/O，BT2020 Th4.4普通GL2型rank1逆给混合L′非零；不自动扩至惰p或识别原κ。
 - R55原全角同零⇔各真coset同一指数小正值；短线、全Gaussian平移与平均误差已付。原thin中段未闭，但largefactor R185/SA R2228无需这个中段。
-- R56同旧点的真代数列、完整双积像、crossed旧极清除均已证。规范单B逆additive首极B^sT*、native首branch1/√2；旧点值收敛不代替邻域延拓或全位盈余。
 - R57共同largefactor包已付：每X≫X/logX个q、p>X^.667，同六固定点、两原全角L′/负L非零及actual full Cartan非扭。普通/惰p均可；正残socle仍1+dim原Sha[p]，不收R186第二GZ/index。
 - R57同p多标记补篇：原packet的研究p集合有正下对数密度，每个可配≥cp^δ个真q。独立ramification不等于原首λ独立；共享Γ仍未证非零。
 - R59直接A′桥已付：两period、Reg与双Tam_q=p全保，BSW CM rank1/BF rank0给length Sha(A′)[p∞]=2d<e，d=0⇔原usual Sha[p]=0。新旧向量conjugation给真real y′；两splitting型单local modp² S≠0⇒原Sha[p∞]=0，无Cartan整格前件。无限NV尚未证。
 - R59完整共同quartic旧测试已付，真y_d∈E_d(L) norm0且0<ĥ≪h²logq=o(p)，原反射正投影index<e/2。q处beta=q/(q+1)²，两真star保q；不自动认同Cartan指数。
 - R58真实固定F₃及V_d=W′₂/L′₃：完整多Ω/Euler已付。所有good inert及ordinary bad处整；ordinary success处radius=p^(−1/(p−1))，全H分母斜率1/(p−1)。无生成元前件/lcm标签，单序列支撑准确；复radius0，有限支撑未排除。
 - R57显式共同 $J=\mathbf Q(\sqrt{-311})$ 全部旧坏素分裂。完整整数证书给两负扭E42607/E68109的L′/2严格>4.01969/>5.60398；rank1及通常Sha有限。已复算，代码与精确输出同行提交。
+
+- R60全q障碍已付：任实际local varpi读数非零⇒母Sha[p∞]=0，无q大小/p∥前件。真远端W∈原E[p]；固定packet的r密度仅在d=0下为1−1/p。惯p同父qq′<cp³的W₂点分离、真Gaussian q权/p jet短坐标均已付，两种固定原q₀差分还证薄池两真Weil字非常数；moving-q首矩检测仍缺。
 
 ## 当前路线与未付处
 
@@ -52,10 +51,10 @@ R57原largefactor供给与R59实际quartic fibre已齐；R59直接在A′用全B
 
 ## 实际同步与规则
 
-09:34–09:38 UTC终端恢复，旧cwd已消失；在同路径重新depth1/tree:0部分克隆两库并真实pull main成功。公根/题面/私根blob均未变。此前终端502期间API CAS不记作pull。09:54 UTC环境再次reconnecting，终端收尾报告network approval取消；远端核R46精确子式已推、全窗补篇未推，按根8/17改fresh-head CAS保存。恢复后不重推旧R7或11f18dcc补篇。10:39、11:04、11:25及12:09重试仍502；两库API核规则未变，不记作pull。
+09:34–09:38 UTC终端恢复，旧cwd已消失；在同路径重新depth1/tree:0部分克隆两库并真实pull main成功。公根/题面/私根blob均未变。此前终端502期间API CAS不记作pull。09:54 UTC环境再次reconnecting，终端收尾报告network approval取消；远端核R46精确子式已推、全窗补篇未推，按根8/17改fresh-head CAS保存。恢复后不重推旧R7或11f18dcc补篇。10:39、11:04、11:25、12:09、12:43及12:54重试仍502。12:58再次恢复但cwd消失，13:01已重建partial clones并真实pull两库，三规则blob仍同；此前API不记pull。12:46评论secondary limit已退避，12:56补发成功。
 
-- public_read_commit: d577d69a51bd0ba22e34335e938cb26c613a8532
-- private_read_commit: 8fdaa1b812d3fa24a333d2388336557482c10938
+- public_read_commit: 0c4e310f16b629854ca3e50cbdc046256ba4007a
+- private_read_commit: ef73c2a2e321f9da7f182af59ce7179652917eec
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714

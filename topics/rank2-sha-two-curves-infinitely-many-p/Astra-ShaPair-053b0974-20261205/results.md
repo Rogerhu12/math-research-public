@@ -300,3 +300,9 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 - [R59实际quartic fibre](results/R59-the-actual-common-quartic-fibres-on-the-two-fixed-curves.md)：固定E0,d:y²=x³+311d²x与u⁴=−311，完整支付2、311、219的3、旧split73/137及q原测试；q的归一beta=q/(q+1)²配两unaveraged stars恰q。构造真y_d∈E_d(L) trace0，0<ĥ(y)≪h²logq=o(p)。两个实际反射正投影至少一个非零，非零者原λ-index<e/2。未用移动Cartan指数比较，未证first digit非零。
 
 - R59 [真local digit/GM](results/R59-supplement-the-local-first-digit-and-its-supersingular-jets.md)、[直接primary比较](results/R59-supplement-the-primary-order-from-the-actual-fixed-fibre.md)、[统一real phase](results/R59-supplement-one-real-phase-and-one-local-reading-in-both-splitting-types.md)：直接在A′=ker Res(E)→E保实际两period、Reg、两个Tam_q=p，BSW已刊CM rank1及BF rank0给length Sha(A′)[p∞]=2d_{p,q}<p−1，d=0⇔原usual Sha(E)[p]=0。原quartic test的conjugation给真y′；普通unram normal basis及惰GM各给单个真modp²读数S_p(y′)，其非零⇒原Sha[p∞]=0，无moving Cartan整格前件。未证无穷p非零，同p多q的global零index完全相关。
+
+- R60 [远端有限域第一矩](results/R60-finite-field-checkers-and-exact-conditional-frobenius-density.md)：同一真实y′的W_{q,r}=[(r+1)/p]Σj red_r(s^j y′)直接落原E[p]的Frob−线；W≠0⇒原Sha[p∞]=0。已付单一Q上Kummer类及固定packet下r的条件密度：d=0时基集r惰且p∥r+1中比例1−1/p，d>0全部零。没有研究p的NV。
+- R60 [任意辅助q与W₂分离](results/R60-supplement-all-auxiliary-primes-and-marked-neighbour-separation.md)：只要实际任一local varpi读数非零，GZ反推rank1/0，再由两Sha长度和=2d及母usual strict kernel注入得原Sha[p∞]=0。故坏p对所有q≡−1(mod1244)、p|q+1均消失，无size或p∥要求；惯p同一父点在qq′<cp³内无cross-q W₂碰撞。分离不等于首矩独立。
+- R60 [同一实际项的短Gaussian坐标](results/R60-supplement-short-gaussian-coordinates-for-the-actual-first-digit.md)：uniform source order O⊂M⁻¹(Z[i]+Z[i]J)、J²=−Cp；每destination有norm≪√p短return。实际U=a+bJ同时决定q端Artin字与p端jet ηab/r_v，a,b为唯一短lift，保old phases与constant/linear两项；未证总signed读数非零。
+
+- R60 [真有限椭圆字的固定有符号见证](results/R60-supplement-fixed-signed-witness-for-the-elliptic-checker-word.md)：从同一固定原packet (p₀,q₀)取P⁻=(s₀−s₀⁻¹)y′₀及P⁺=(s₀+s₀⁻¹−2)y′₀，二者非挠且每old parent系数和0。对全部实际rephase的有限列表，薄(p,r)池排除O(X^.999)后，两原true Weil字均在该固定原q₀星上非常数；剩余研究p仍正下对数密度。此固定q₀字不等于moving q的首矩，后者的检测仍待证。

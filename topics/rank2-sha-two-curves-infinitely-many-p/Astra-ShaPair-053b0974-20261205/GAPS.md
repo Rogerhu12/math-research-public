@@ -484,3 +484,7 @@ p惰时F=Qp²(ζp)^{c}全分歧degree p−1，ϖ=i(ζ−ζ⁻¹)为uniformizer�
 ### R59 direct bridge closes a comparison, not nonvanishing
 
 full Reg为discB·∏||u_j||²/(pϖ_j)，p估值偏移−2；两actual Tam_q各1完全抵消，period product/A_E^e为p-unit，positive/negative torsion皆无。全BSD商同源转移不私拆因子。因真实conjugation重相位，全部splitting型length=2d<e。原global d零恰Sha(E)[p]零；local first residue只充分，不存在local零⇒global零的断言。多q供应和q-star分离若使用，仍须给真加权和或global d非零/零的信息。
+
+## R60 — a universal auxiliary-prime obstruction, not an auxiliary-prime nonvanishing theorem
+
+The actual direct usual-group comparison now supports every good q with q≡−1 (mod1244) and p|q+1, without Xi-size or p∥ hypotheses, in the direction local nondivisibility ⇒ original Sha[p∞]=0. A bad mother p thus annihilates the real first moment for every such q. The exact remote checker W retains E[p], and its conditional density 1−1/p is proved only after d=0. Even a nonconstant genuine elliptic weight on the old finite fibre still needs a theorem that one of these actual derived torus words detects it. Pairwise W₂ separation in qq′<cp³ does not give that theorem.
