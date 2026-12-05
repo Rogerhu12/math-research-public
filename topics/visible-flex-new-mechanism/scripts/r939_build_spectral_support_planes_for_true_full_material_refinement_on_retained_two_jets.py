@@ -4,13 +4,14 @@ This is a local model only. The caller must evaluate complete nonlinear Gram
 matrices on both working grids, keep only actual improvement, and apply the
 Layer's exact global coefficient certificate. No physical image is changed.
 """
+import time
 import numpy as np
 from scipy import sparse
 from scipy.optimize import linprog
 
 PER=2*np.pi
 
-def model(F,G,layer,x,u,trust=1.,stabilization=0.,capture=None,solve_options=None,solution_capture=None):
+def model(F,G,layer,x,u,trust=1.,stabilization=0.,capture=None,solve_options=None,solution_capture=None,solve_methods=None):
     """Return a new innermost layer in an existing actual material composition.
 
     F['T'][n,i,k] and F['acc'][n,i,j,k] are the derivatives in the
@@ -60,14 +61,29 @@ def model(F,G,layer,x,u,trust=1.,stabilization=0.,capture=None,solve_options=Non
         A_ub=sparse.vstack((A_ub,Uc,Lc),format='csr');b_ub=np.r_[b_ub,np.zeros(4*m)]
         objective=np.r_[objective,float(stabilization)];bounds.append((0.,float(trust)))
     if capture is not None:capture(A_ub,b_ub,objective,bounds)
-    result=linprog(objective,A_ub=A_ub,b_ub=b_ub,bounds=bounds,method='highs-ipm',options=solve_options)
+    methods=tuple(solve_methods) if solve_methods is not None else ('highs-ipm',)
+    if not methods or any(s not in ('highs-ipm','highs-ds','highs') for s in methods):
+        raise ValueError('Explicit supported HiGHS methods required')
+    attempts=[];dual_report=None
+    # A numerical failure may use a different algorithm on the very same
+    # already assembled matrix. An infeasible problem is not rebuilt or retried.
+    for index,method in enumerate(methods):
+        tick=time.perf_counter_ns()
+        result=linprog(objective,A_ub=A_ub,b_ub=b_ub,bounds=bounds,method=method,options=solve_options)
+        attempt=dict(index=index,method=method,success=bool(result.success),status=int(result.status),
+            message=str(result.message),wall_ns=time.perf_counter_ns()-tick,
+            iterations=int(getattr(result,'nit',0) or 0))
+        attempts.append(attempt)
+        if solution_capture is not None:
+            payload,dual_report=finite_model_stresses(F,G,layer,x,u,result,A_ub,b_ub,objective,bounds,U)
+            dual_report.update(solver_method=method,solver_attempt=index)
+            solution_capture(payload,dual_report)
+        if result.success or result.status not in (1,4):break
     report=dict(success=bool(result.success),status=int(result.status),message=str(result.message),
         variables=len(bounds),rows=A_ub.shape[0],nonzeros=A_ub.nnz,trust=float(trust),
-        current_true_peak=float(np.max(abs(eigenvalues-1))),support_ranges=records)
-    if solution_capture is not None:
-        payload,dual_report=finite_model_stresses(F,G,layer,x,u,result,A_ub,b_ub,objective,bounds,U)
-        solution_capture(payload,dual_report)
-        report['finite_model_dual']=dual_report
+        current_true_peak=float(np.max(abs(eigenvalues-1))),support_ranges=records,
+        solver_attempts=attempts,assembled_models=1)
+    if dual_report is not None:report['finite_model_dual']=dual_report
     if not result.success:return None,report
     z=np.stack((result.x[:m],result.x[m:2*m]),axis=1)
     report.update(predicted_peak=float(result.x[2*m]),maximum_normalized_control=float(np.max(abs(z))),
