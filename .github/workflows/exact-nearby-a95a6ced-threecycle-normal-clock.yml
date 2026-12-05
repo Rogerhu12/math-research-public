@@ -1,0 +1,48 @@
+name: Exact nearby guarded three-cycle normal clock
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-a95a6ced-threecycle-normal-clock.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  clock:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include:
+          - {p: '-.08', radius: '0', modes: 2048, slabs: 4096}
+          - {p: '-.06', radius: '0', modes: 2048, slabs: 4096}
+          - {p: '-.0775', radius: '.002500000001', modes: 1024, slabs: 2048}
+          - {p: '-.0725', radius: '.002500000001', modes: 1024, slabs: 2048}
+          - {p: '-.0675', radius: '.002500000001', modes: 1024, slabs: 2048}
+          - {p: '-.0625', radius: '.002500000001', modes: 1024, slabs: 2048}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-frozen-waist-integer-fourier.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-threecycle-clock-field.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-threecycle-clock-feet.mjs
+      - name: Continuous field, physical legs and full-bin Jacobian comparison
+        working-directory: topics/visible-flex-exact-nearby/notes
+        env:
+          GUARDED_P: ${{ matrix.p }}
+          GUARDED_RADIUS: ${{ matrix.radius }}
+          GUARDED_ROWS: ${{ runner.temp }}/guarded-rows.json
+          MODES: ${{ matrix.modes }}
+          SLABS: ${{ matrix.slabs }}
+        run: |
+          node --version
+          sha256sum 2026-12-05-a95a6ced-frozen-waist-integer-fourier.mjs 2026-12-05-a95a6ced-threecycle-clock-field.mjs 2026-12-05-a95a6ced-threecycle-clock-feet.mjs
+          node --expose-gc 2026-12-05-a95a6ced-threecycle-clock-field.mjs "$MODES" "$SLABS"
+          sha256sum "$GUARDED_ROWS"
+          node --expose-gc 2026-12-05-a95a6ced-threecycle-clock-feet.mjs "$MODES" "$SLABS"
