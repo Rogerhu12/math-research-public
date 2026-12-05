@@ -1,10 +1,38 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 213: continue the 60-degree connected affine saddle from its four measured G3/G5 sections and fifth-section G3 complete/G5 124-of-556 source, preserving the original field, wall, chord and actual branch. Restore the exact original Python numeric types in four H080 return310 patch-registration fields and complete the already stationary 2048-rule field's 3584-direction terminal spectrum with unchanged physical inputs and strict ownership checks. Receive the measured 60-degree force bracket without claiming a saddle or barrier. Record actual two-repository main pulls from rules attempt30. All existing hand histories continue in their own jobs.",
+  "purpose": "Extension 214: receive the measured H080 73-control 5-degree orientation cycle and recover its own complete original figures; read the H010 original 423903948-byte archive after its accepted outgoing160 prefix without re-solving any accepted field; continue the 90-degree 0.99-wall high-amplitude flank from its actual 93-of-556 G5 block cursor; complete only the missing natural cross block for the measured H020 zero-degree half-amplitude field and test the full fixed-C/S projection before any necessary same-control correction. Preserve source, space, step, stability and full-hand-cycle qualifications. Record the actual two-repository main pulls from rules attempt31.",
   "jobs": [
     {
-      "name": "a60-connected-affine-saddle-from-four-accepted-sections-and-G5-block124",
-      "script": "fold_a60_connected_saddle_actual_G5_124_of_556_4f20805d.py",
+      "name": "H080-original-73-control-amplitude-energy-torque-strain-plots",
+      "script": "read_H080_complete_phase_plot_sources_4f20805d.py",
+      "args": [
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--registration",
+        "parameters/H080_complete_phase_plot_sources_4f20805d.json",
+        "--sha256",
+        "9bd31a74200f12f8e4a1ce0b30c6223378ded8adad5a6c7aedd9bd4ee4bd229e"
+      ]
+    },
+    {
+      "name": "H010-read-original-out165-through-last-measured-control",
+      "script": "read_H010_actual_out165_through_last_original_control_4f20805d.py",
+      "args": [
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--registration",
+        "parameters/read_H010_actual_out165_through_last_original_control_4f20805d.json",
+        "--sha256",
+        "66c82b7166302e4a45a92885cbc7b422f4618578973248745a7dd35105e80bd5"
+      ]
+    },
+    {
+      "name": "a90-thinner-wall-upper-flank-original-G5-93-to-556",
+      "script": "fold_a90_minus_one_percent_original_G5_93_upper_wing_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -13,42 +41,30 @@
         "--out",
         "{out}",
         "--request",
-        "parameters/fold_a60_same_wall_connected_amplitude_roots_saddle_4f20805d.json",
+        "parameters/fold_a90_measured_neighbor_wall_thinner_4f20805d.json",
         "--request-sha",
-        "4c36f4a0a54f9381804ce9531b0204d6d94734c22ba5f38b632c69ac6e7f26a1",
+        "f4156e41f7986f504f833ab61bbedf9e0f8bae82fcb8b9185d4628db764a475d",
         "--minutes",
-        "265"
+        "264"
       ]
     },
     {
+      "name": "H020-fixed-half0-complete-natural-midpoint-complement-and-source-response",
+      "script": "H020_fixed_half_zero_complete_phase_midpoint_section_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_sync3584_pressure_angular2048_4f20805d.json",
-        "--plan-sha256",
-        "8f8835afe7964df5012a6491a67feac1c480a3667368ba4497457175836b3d94",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--plan",
+        "parameters/H020_fixed_half_zero_complete_phase_midpoint_section_4f20805d.json",
+        "--plan-sha",
+        "8ff66fb01d06e4f27d8f849e7bda32f743948ad1463a16c42098093df541881f",
         "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "14000",
-        "--resume",
-        "{task}/parameters/contact_H080_fixed_sync_return310_3584_actual2048_terminal_spectrum_4f20805d.json",
-        "--resume-sha256",
-        "0ba02f50ed57f8f55b0a3e1bd6a23bbf5f1dcfb58b419f3cbb97fda6b4891d84",
-        "--patch-registration",
-        "{task}/parameters/contact_H080_sync_return310_terminal_spectrum_with_original_typed_patch_contract_4f20805d.json",
-        "--patch-registration-sha256",
-        "440477f0b3c40292e1c1cafe94ef1b099070c2a0691a61a2e5bcdd89b32a028b"
-      ],
-      "name": "contact-H080-sync-return310-3584-terminal-spectrum-original-typed-patch-frame",
-      "script": "contact_H080_sync_return310_original_patch_coefficients_for_terminal_spectrum_4f20805d.py"
+        "265"
+      ]
     }
   ]
 }

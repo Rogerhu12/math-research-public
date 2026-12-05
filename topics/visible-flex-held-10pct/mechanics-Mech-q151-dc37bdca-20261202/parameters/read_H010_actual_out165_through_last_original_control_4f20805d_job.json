@@ -1,0 +1,14 @@
+{
+  "name": "H010-read-original-out165-through-last-measured-control",
+  "script": "read_H010_actual_out165_through_last_original_control_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--registration",
+    "parameters/read_H010_actual_out165_through_last_original_control_4f20805d.json",
+    "--sha256",
+    "66c82b7166302e4a45a92885cbc7b422f4618578973248745a7dd35105e80bd5"
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "thin_wall_90": {
+    "source": {
+      "run_id": 47513089527,
+      "job_id": 145652604625,
+      "archive_id": 15940631400,
+      "archive_bytes": 1724627790,
+      "archive_sha256": "f3aa24efa8a68f9e41fdb6ee84339aa9b266e010f36b86e4766b4fb8b9b82caa",
+      "source_commit": "fee1a84e2ff00d0d31c39d1a42e516d612d284b6"
+    },
+    "original_fold": {
+      "x_sha256": "b0667c80848b518940c7635df3918f1d8f90d0ce7b2aaec8f67cdea4707f83fd",
+      "state_sha256": "57947cb23633a0f6d36aeb299e9c61367cfa982581904f721b39cbdb1deb3d98",
+      "C_mm": 7.555844063556434,
+      "h_mm": 0.0022636133749746315
+    },
+    "relative_wall": 0.99,
+    "h_mm": 0.002240977241224885,
+    "physical_and_fixed": [
+      3744,
+      3736
+    ],
+    "minimum": {
+      "C_mm": 7.55922112955102,
+      "reaction_interval_N": [
+        -1.845652398603386e-8,
+        -1.6960983609056764e-8
+      ],
+      "k_interval_N_per_mm": [
+        1.317594995003719e-11,
+        1.3248927836922763e-11
+      ],
+      "source": {
+        "G3": {
+          "x": "9471577744f103971dc5abdf78fb51d71cb766cbe67530a2e2235d39393e4090",
+          "state": "d5834d40dba2a91abb24d9d385bf53c7820fa0225a8236c9da596bda6e6a5652",
+          "source_index": "23faa27f4df81504b3b3dc0305d1a21ae2e59df86e7eab8fcc49b4297ffa316f",
+          "r_N": -1.77112911769717e-8,
+          "relaxed_r_N": -1.7705994988865145e-8,
+          "k_N_per_mm": 1.3218034235156645e-11,
+          "source_force_uncertainty_N": 5.902459117962133e-10
+        },
+        "G5": {
+          "x": "9471577744f103971dc5abdf78fb51d71cb766cbe67530a2e2235d39393e4090",
+          "state": "88837d099fe53777197221b1b3a148bd3833510027930d94320fe8129b8f73e2",
+          "source_index": "37af3f1c82ce2717696d4db087ab21829d36c5d257f284b261b49184f09fc199",
+          "r_N": -1.7711513438356875e-8,
+          "relaxed_r_N": -1.770599415673375e-8,
+          "k_N_per_mm": 1.320684355180331e-11,
+          "source_force_uncertainty_N": 7.450097155455902e-10
+        }
+      }
+    },
+    "quadratic_model_offsets": {
+      "G3": [
+        -0.000028640630129516715,
+        -1.8928641478420542e-16
+      ],
+      "G5": [
+        -0.000028616389038932564,
+        -1.8896608652736072e-16
+      ]
+    },
+    "connected_low_amplitude_flank": {
+      "C_mm": 7.185268300006269,
+      "reaction_interval_N": [
+        1.0610556722860858e-8,
+        1.1630134712761581e-8
+      ],
+      "k_interval_N_per_mm": [
+        -1.4638624633542702e-7,
+        -1.463861549725043e-7
+      ],
+      "source": {
+        "G3": {
+          "x": "8fb15b61a81ff88c24815eb492a45f9b7da9e020d7f67c620fb54a47916934a1",
+          "state": "1beeb337bdc77a2f93851746c3be14e205c1dbc0ef8c4ff829d1ba5d5818407c",
+          "source_index": "7c068cc530c33be054e8a44411113abaaae2ed0bac8f4c6bfebc6ac31faf8cfa",
+          "r_N": 1.1120465679641005e-8,
+          "relaxed_r_N": 1.1120465689403304e-8,
+          "k_N_per_mm": -1.4638619261057807e-7,
+          "source_force_uncertainty_N": 3.148072864120776e-14
+        },
+        "G5": {
+          "x": "8fb15b61a81ff88c24815eb492a45f9b7da9e020d7f67c620fb54a47916934a1",
+          "state": "77f8826aca68e66e4ab5970d1c8a793443abdbded0ddb4c67ea8b38ae4e245a2",
+          "source_index": "a60b286291460a9cf304a1bd05557f478412fd28a29c0dc0f610fcbd1d97cfcb",
+          "r_N": 1.1120219698733329e-8,
+          "relaxed_r_N": 1.112047173688911e-8,
+          "k_N_per_mm": -1.4638620869735326e-7,
+          "source_force_uncertainty_N": 5.096569283866651e-10
+        }
+      }
+    },
+    "unfinished_high_amplitude_flank": {
+      "G3": {
+        "C_mm": 7.828543889903857,
+        "x": "417c6ce01061dc274107cd84d667950baf84a5674a53e448f7d0e892673e6111",
+        "parent": "88837d099fe53777197221b1b3a148bd3833510027930d94320fe8129b8f73e2",
+        "state": "eb6f55add9734a75cf59f4342c252fb3c04e31ee17154fe96cfae9ef7dee0969",
+        "status": "solved",
+        "index": "6a22fd3a9c395e6ce15422be9c9ad6ff42d53c24175f9277385c7270a44be874",
+        "completed": 328,
+        "total": 328
+      },
+      "G5": {
+        "C_mm": 7.828543889903857,
+        "x": "417c6ce01061dc274107cd84d667950baf84a5674a53e448f7d0e892673e6111",
+        "parent": "eb6f55add9734a75cf59f4342c252fb3c04e31ee17154fe96cfae9ef7dee0969",
+        "state": "12ebbc833b9909b1c16f81a329b3bedc0ecd241ead0194ec115f3272e49dcd56",
+        "status": "assembling_source_section",
+        "index": "f0046bf874397ef97494e2ffe9d23a87f472ca7c91aee54460debb5b222295e8",
+        "completed": 93,
+        "total": 556
+      }
+    },
+    "remaining_high_G5_blocks": 463,
+    "two_positive_flanks_measured": false,
+    "displacement_space_qualified": false
+  },
+  "fixed_half_field_H150": {
+    "h_mm": 0.2,
+    "degree": 0,
+    "target_C_mm": 4.488711102974449,
+    "field": "e357a41ee3c141c40a40e77ca11087d022673d16398dad6a96eebca9d4083dc3",
+    "original_allowed": 3001,
+    "geometric_midpoints": 36,
+    "positive_natural_subset_rank": 36,
+    "positive_subset_extreme_eigenvalues": [
+      0.00636492178199993,
+      0.6677355089880707
+    ],
+    "natural_subset_resolution": 5.483094315873447e-15,
+    "actual_natural_action_error": 3.444213265091721e-16,
+    "natural_unit_norm_squared": 0.9999999999999933,
+    "original_stationarity_gate": 0.00002,
+    "source": {
+      "G3": {
+        "original_projected_inf": 0.000010081610610124565,
+        "original_gradient": "ab349afaf05d3d5155924e97977c038d591dc2694de9456e8af6531135079a85",
+        "midpoint_source": "3257af06f100f4e55bc0ac393435f2e59b0539c0ce697b734ac4afbed249df7c",
+        "work_in_same_unit_direction": -0.0000017651900937926047,
+        "normalized_subset_inf": 0.0000012040292840457226,
+        "normalized_subset_l2": 0.000001765190093792605
+      },
+      "G5": {
+        "original_projected_inf": 0.000010081610298610594,
+        "original_gradient": "249e136722dcb44074b570f65f72c41ed8c8ed8efb70f0848229f0d05139baae",
+        "midpoint_source": "6c061dc0dabfb065ce83859768ece57fbd563ba35d5781c68a4c176e1349f5f8",
+        "work_in_same_unit_direction": -0.0000017652706177726407,
+        "normalized_subset_inf": 0.0000012039868676744482,
+        "normalized_subset_l2": 0.0000017652706424713487
+      }
+    },
+    "complete_expanded_projection_available": false,
+    "full_joint_natural_cross_pending": true,
+    "source_scope": "One prescribed fixed C/S field and 36 physical midpoint directions on both original integration rules."
+  }
+}

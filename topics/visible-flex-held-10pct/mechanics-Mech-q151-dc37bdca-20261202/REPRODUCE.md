@@ -885,3 +885,7 @@ node scripts/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805
 ### 批次213a：旧部分历程PNG
 
 [归档范围](notes/reproduction_batch213a_capacity_4f20805d.md)列36张旧图的原路径和对象登记。原恢复脚本在执行端按完整字节、Git对象及SHA256恢复；二进制图体不通过对话工具读取。全部数值与当前图保留。
+
+### 批次214：原闭圈、薄侧与36方向
+
+本批四项入口、原档大小/哈希、两个0job接收器及各自验收界限见[批次214复现](notes/reproduction_batch214_4f20805d.md)。H8恢复原完整图；H1只读真实后继；90°续同x原93块；H2仅补天然交叉后判联合投影。已受理场和原能量不重新计算。准确参数保存在各_job.json与本批提交的extension_jobs_4f20805d.json。
