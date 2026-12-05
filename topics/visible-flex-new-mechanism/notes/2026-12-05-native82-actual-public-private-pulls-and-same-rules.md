@@ -1,0 +1,9 @@
+# Native82：实际公开/私有 pull 与双 README 同步
+
+2026-12-05 01:23:45 UTC登记。run47338694090/attempt32/job145481016795；科学求解0。
+
+公开首pull：2026-12-05 01:09:22 UTC，主f390251db49ae5bac9b90902f1181917b4f080e8。公开复pull：2026-12-05 01:09:33 UTC，主f390251db49ae5bac9b90902f1181917b4f080e8。私有pull：2026-12-05 01:09:33 UTC，主89614165aba7c18a8b9e40459057ae36a4202e14。实际push：2026-12-05 01:09:35 UTC，主408f91ef31944f0524e328385a46b23381ac93df，成功；本轮无非快进。
+
+每次实际pull后立即查根/题README，公开根b9484a599d60e395cafa7258690df32bca330fc2、课题54ea7190110fd3437ef032ea4d51363d401ac264、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。主agent再按上述实际公开/私有head读三README及QUEUE；QUEUE新blob e39961f09889a83457fdf1c71128ea43b7beed89，本课题仍Astra-new-mechanism-4fe8b2c7-20261202 / 2026-12-02进行中。QUEUE旧简介不覆盖当前课题README的一成reach标准。
+
+回执工件15905398064，747字节，zip SHA256 a498403b74d694ae1af88f9728fa6da3d229bb5cc3307dd8bca8edacbc999fc8。下一计划01:30，绝限02:09:33 UTC，rerun145481016795。HANDOFF两实际pull句保留自动接口，NFF仍立即实际pull--rebase/复查规则后重推。
