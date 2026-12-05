@@ -216,3 +216,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R92 补篇 — 真首壳留数与同一Hankel的极空间
 
 [完整证明](results/R92-supplement-the-common-first-shell-residue-and-the-fixed-hankel-matrix.md)。joint ordinary任意t_p的原首壳共同留数为−pM′/[(p−1)log(1+p)p^(2t)Q(0)²]，故原finite恰全p−1点真极，bad恰无极。一差微分的各向异性Petersson谱仍发散，故超越。原同一Hankel的principal-part rank精确m，按列多线性只收min(n,m)份极费用；two-row [A,B]虽固定源独立，但B自带极使局部剪切无条件，不能计为bad增益。所有wild和E-split费用保留。
+
+
+### R92 补篇 — 两个固定惰槽与原ordinary Hankel递阶同余
+
+[完整证明](results/R92-supplement-two-fixed-inert-slots-and-the-ordinary-hankel-window.md)。任大惰p的两原fixed Gauss–Manin b^-_p、b^-_(2p+1)均含p²；两者赋值恰2彼此等价，亦等价于原first-shell a₂单位。给同一目标椭圆的显式char-p有理原函数与Cartier系数，未把moving tame坐标直接替换。ordinary joint t=0、n≤m=p−1<2n时，同一fixed H_n满足p^(2n−m)detH_n≡±C_*^(2n−m)detH_(m−n) modp；C_*单位恰M′单位。包含s=0和高可除finite情形的准确边界，未给跨p单位供给。

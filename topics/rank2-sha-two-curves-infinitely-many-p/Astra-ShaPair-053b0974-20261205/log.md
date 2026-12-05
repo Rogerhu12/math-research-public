@@ -321,3 +321,12 @@ original完整0b2985d0d03162b092ed3b1a40b54865cb034b9d经根/global独立全文�
 ### 2026-12-05 19:50 UTC — 真首壳与固定Hankel独核
 
 literature 98f16067a4eba3d59783aae9586984474bf4a7b5经根/global全文核：ordinary任意t的真实M′常数、有限wild fixed nodes、inert共同Z₁ residue、一次差各向异性积分、同一actual P′/P rank与所有余项范数。明确two-row[A,B]消元两种usual情形均无条件。一次差norm已native8dfd728dc2c0d9ca0d1fb9da85875e407e04922c，rebase读ef213b2ee32f8127068b5f46d083ac26d09e9c94，规则未变。私pull两次invalid index-pack output，继续显式filter+浅fetch重试，未记作成功。
+
+
+### 2026-12-05 19:55 UTC — 固定惰两槽与真Hankel窗口
+
+original 88e8f6e97a1317451096e743c43a4064e32a1de6经根/global全文独审。根逐核a₁/b、B₂=(m+1)a₂、原两个factorial赋值、B_p/Y^p的真实导数及Cartier抽系数；ordinary nonprincipal整逆、唯一首共振度m−1、fixed-z三角变换和同一个H_n的bottom-r行缩放已核。
+
+19:52私库同步已恢复：显式git fetch --filter=blob:none --depth=4，然后在无编辑的只读clone checkout origin/main snapshot，再实际git pull --ff-only --depth=4成功，读c7207498e244e65d226812d1beb6a79f2b063196；根blob仍f91824ac。fetch所报remote-tracking forced update来自浅历史边界更新，无任何远端force push。公首壳Hankel已0a50acff2ba25806a1c7e8f743978fa6b710f6d3，真rebase读c3671c45defbe911c9096d2877e413a6620a1a3c。
+
+写入前原生clone路径被执行环境回收，首个状态检查尚未执行，未产生该项本地commit；用最新main的CAS保存完整已审稿，最后实际公/私pull仍以上记录。

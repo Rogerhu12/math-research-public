@@ -216,3 +216,8 @@ E-split处的实际symbol prefix max不能凭density或逐n heights压成exp(O(H
 ## R92 同一Hankel的pole rank成本
 
 真正第一壳极空间rank=m=p±1，所以不能让每个entry各自承担一次全scalar分母；同一minor已有精确rank上界。但首壳pole rank在p≤2n汇总只O(n²)，其消去本身还未压过完整wild/Esplit/arch成本。aux B列在finite和bad均可剪切，不能用它偷计净收益。
+
+
+## R92 惰两槽与ordinary窗口的浅位界限
+
+惰a₂单位已经转成两个真正fixed b槽的精确v=2，不再依赖移动y的选择；但未证明这在无穷p发生，且非单位不使整个Z₁为零。ordinary同一Hankel同余避免逐处另选minor；若原M′有限但p可除，首窗可能全整，不能把首窗整性等同bad。
