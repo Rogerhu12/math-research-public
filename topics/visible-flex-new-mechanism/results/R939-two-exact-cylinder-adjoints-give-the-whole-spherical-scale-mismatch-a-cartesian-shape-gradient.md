@@ -255,16 +255,13 @@ the eigenvalues of their pairs with \(H_0\). With \(n\) anchors and
 \[
  G=\frac12\left[
  \left(\frac1{2n}\sum_{i=1}^n
-       \operatorname{tr}(H_0^{-1}I_i)^p\right)^{1/p}
+       \operatorname{tr}[(H_0^{-1}I_i)^p]\right)^{1/p}
  +
  \left(\frac1{2n}\sum_{i=1}^n
-       \operatorname{tr}(H_0^{-1}I_i)^{-p}\right)^{-1/p}
+       \operatorname{tr}[(H_0^{-1}I_i)^{-p]\right)^{-1/p}
  \right]H_0
 \]
-uses the trace of each indicated matrix power. For clarity,
-\(\operatorname{tr}(H_0^{-1}I_i)^p\) in this display means
-\(\operatorname{tr}[(H_0^{-1}I_i)^p]\), and similarly for the negative
-power; it does not mean the \(p\)-th power of the trace. Positive
+uses the trace of each indicated matrix power. Positive
 eigenvalues make this smooth as a function of the positive tensors,
 including at repeated eigenvalues. The same expression in every
 coordinate chart defines one tensor on the entire sphere. Identical
