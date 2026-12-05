@@ -57,7 +57,7 @@ def radial_controls(x,lock,stop,ramp):
 
 class Material:
     def __init__(self,left,right,lam=.18,lock=.001,stop=.0015,ramp=.055):
-        if not 0<lock<.02 or not 0<stop<ramp<.40 or 2*(lock+stop)>=1:
+        if not 0<lock<.02 or not 0<stop<=ramp<.40 or 2*(lock+stop)>=1:
             raise ValueError('Invalid hard-collar and angular transition widths')
         self.left,self.right,self.lam=left,right,lam
         self.lock,self.stop,self.ramp=lock,stop,ramp
