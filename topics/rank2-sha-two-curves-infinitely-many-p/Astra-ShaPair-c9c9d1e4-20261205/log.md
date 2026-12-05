@@ -119,3 +119,11 @@
 02:28:27 UTC 公库实际pull至e8f06b7c400ba80fc343a405d4752e331f4803af；02:28:50 UTC 私库实际pull至0a09497645f1791c3c102328358683210d5aef41；三README blob均未变。新建本会/tmp部分克隆可用。
 
 R40 native第一次非快进后立即pull --rebase成功（02:29:57 UTC，9dfd949dc7c08f43e8cb9bf06481af6a54717828），根及题README未变并更新H；第二次推送非快进后立即pull --rebase，fetch至b5526d268后42秒超时，未计该次pull成功。按根8/17改用最新main API CAS保留完全相同小文本，不用force。
+
+## 02:50 UTC：R41 全 Miller / Hasse 平方及真实有理行
+
+完整核两稿740fc9aa、7f035150和补证83358a6b。在k(E)先逐Miller本征线付2/3 Bell多项式，零模及9α^-2x^pv均保留；Weil互反的O处tame符号−1给规范Δ_p，整个K_p=−α^-1Δ_p²D^{p−4}x。原全g1核留数0使R36 Fourier端点延至m=p−2，付一阶mean；U_p整算子与原measure另独立核零/一矩。坐标加cD的两个差项在两条实际signed行都零。
+
+旧CM Galois与conjugation逐符号给g_d=(f_d+f_d∘[i])/(2barλ√d)∈Q(E)，固定三元源的标准diagonal只在n≡1mod4出现。原first digit=(A2/8)(p/d)barλ√d·a_(d,p)。已查重：a091R4早有全p固定一元Φ_s、#85R22有四元；R41新增为whole Hasse平方与消参数，不把固定表示再算首创或主目标。global核旧Miller/Hasse文未见同一普通K_p恒等。
+
+惰性新private8201的桥比已登137 R1082/219 4ec5 R3弱；首一元模p系数受rank2恒迫零，不作目标。继续真p²/p³位。02:50写入时native离线，按根8/17最新main CAS推本会小文本；最近成功实际pull及规则读点不变。

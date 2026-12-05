@@ -79,3 +79,5 @@
 - **R39（已证明，中间结果）**：[两条原角色的非零Katz采样行列式及三个局部阈值](results/R39-a-nonzero-two-character-katz-determinant-and-three-local-orders.md)。同一个Ω、Teich角色与division frame的固定权(2,4)真行列式，在每一复嵌入有|D|∼p³；交比严格离1并下降K(μ_(p−1)/2)。原所选处：rank2无条件v≥5，两CLS原测试失败v≥7，两通常主部实际无限v≥9。精确有理Euler界与旧标记符号已付清；剩余圆分字符域仍增长，未从复非零推所选处上界。
 
 - [R40](results/R40-shallow-quartic-sums-of-the-two-complete-original-robert-derivatives.md)（已证明，中间结果）：p≡5 mod8 时，两条完整原 Robert 导数的四次角色和分别只有 {3/4,7/4}、{1/4,5/4} 两种所选 π 赋值，较高值迫对面 barπ 为单位。固定整分母、全旧签名、Hecke 边界非零、S⁴∈Q(i) 和全复范数均付清；真实 H 模态对应 Mellin 分支阶 (p−1)/4，原通常主部目标仍未证。
+
+- [R41](results/R41-a-hasse-translation-square-for-the-complete-original-ordinary-test.md)（已证明，中间结果）：原K_p的完整Miller谱逐线为真平方加导数，全部三Bell项及x^pv端项合为一次规范Hasse平移算子的复合平方。原零/一log矩消全部坐标差，给明确Q三元diagonal的prime系数及模4支持；U_p=(D^p−a_pD)/p!整算子另给独立复核。固定一元/四元先前表示归属a091R4/#85R22，本条不宣称首次fixed germ。原模p非零仍待证。
