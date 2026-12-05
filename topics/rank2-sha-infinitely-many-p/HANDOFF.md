@@ -34,9 +34,11 @@ R1164–R1172 的原标记、实际 Selmer 条件、整点支撑、联合相位�
 
 - [R1177](results/R1177-two-conductor-moments-and-fixed-mordell-weil-detection.md)：q≤p^(2−ε) 双导子首矩对全部q一致；真辅助点全忠实轨非挠、原生辅助簇 usual Sha[ϖ∞]=0。大量小q中1−o(1)检测固定MW，原 σ−1 指数尚欠。
 
+- [R1178](results/R1178-four-mixed-central-values-and-the-fixed-axis-correction.md)：D=48X₁−36X₂+16X₃−3X₄≡12λ⁵log(1+p)N′ modπ⁵；D≡24L₁+π⁴C₁₃₇，v₁₀₁C=−4。全深2(Lⱼ−π⁵Lⱼ₋₁)+π⁴ʲC/12读取同一导数；零迫vLⱼ=4j。
+
 ## 当前接续
 
-global：已审全深四次轴修正稿待独立推送；继续原投影与固定3次扭参考。arithmetic：纯q唯一剩余素位及真实σ−1指数，不能用辅助秩一有限性代原门。projective：2处同一Gauss半径逆已独审，固定窗比值解析稿待独立推送；17处原投影primitive及同一S的第6导数校准继续根审。22:48 UTC终端因磁盘满后离线，实际pull恢复持续重试；已审结论改用可用连接器提交，本地未推R1177须恢复后核对再对齐。
+global：R1178全深固定轴律已登记，继续固定三次扭E153的严格中心与同2/17实际参考向量。arithmetic：R1177之后纯q唯一素位、真实低高点及σ−1指数。projective：2处同半径逆和固定窗解析比值已独审待独立登记；17处原projection primitive及同一S第6导数校准继续审。终端22:48 UTC磁盘满后离线；实际pull持续重试，审定结论通过连接器提交。恢复后先保留本地未推R1177，再核对已发布版本并对齐。
 
 ## 公共计算回执
 
@@ -56,4 +58,4 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 - 公开最后成功实际 pull：2026-12-05 22:43:28 UTC，读到 17a1fc8e6c225b11a77bde894bb15ef30a7104dc；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
 - 私库最后确证实际pull：2026-12-05 21:59:43 UTC，77f45177ee1efb61040a6e3b3f7101d6a43441f8；根README相对已读9a3bfba1b4f78adcb1da7499d96d1265c9f1e5a7的diff空，blob仍 f91824ac60d4bc6180e9920d249caacfde83f714。QUEUE确证仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）；多浅边界经局部deepen64和实际ff-only pull接通，稀疏索引正常。
-- 本次API根/题规则核验：2026-12-05 22:51:26 UTC，读到d2efb5c8b1843437d01c49d96b71303dfca3b4b2，hash仍同上。
+- 本次API根/题规则核验：2026-12-05 22:53:11 UTC，读到879e67a7232bbc6892b7a72d88faa2bae45114e9，hash仍同上。

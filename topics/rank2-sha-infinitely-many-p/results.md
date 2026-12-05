@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1178（已证明）**　[四个原混合中心值、固定非零轴修正及全部深度的对数阶](results/R1178-four-mixed-central-values-and-the-fixed-axis-correction.md)。四个真实权六中心值的固定组合精确读取原导数前四位；原部分轴对数在所有深度满足带固定有理数 C₁₃₇ 的递推，v₁₀₁(C₁₃₇)=−4。原导数若零，则每深度恰出现4j阶；非零时阶数最终恒定。真实球面平均会恢复全部轴，不能把该4j误作古典形式的斜率。
+
 - **R1177（已证明）**　[双导子整轨首矩、小辅助素数与固定有理点检测](results/R1177-two-conductor-moments-and-fixed-mordell-weil-detection.md)。双导子真实首矩对 q≤p^(2−ε) 一致，给密度一 p 上每个可用惰 q 的所有忠实实际 Heegner 投影非挠；原生辅助秩一簇的指定 primary 通常 Sha 为零。Fouvry 完整例外界给同一小 q 池，二点短关系计数使其中1−o(1)比例检测原固定 Mordell–Weil 子群。
 
 - **R1176（已证明）**　[固定临界中心、唯一辅助 Selmer 直线与同一邻簇的另一指定素位](results/R1176-fixed-critical-centers-and-the-unique-auxiliary-selmer-line.md)。固定权四中心使原生正号剩余 Selmer 在所有充分大分裂 p 消失；任一 vₚ(q+1)=1 的惰辅助素上，两份真 CM 形式的离散 Selmer 同为一条无额外有限项的线，实际辅助点的统一元本原性恰检测原标记点类。固定权十还给同一负号邻簇的 λ₅-primary Sha 在相对密度3/4输入上为零。
