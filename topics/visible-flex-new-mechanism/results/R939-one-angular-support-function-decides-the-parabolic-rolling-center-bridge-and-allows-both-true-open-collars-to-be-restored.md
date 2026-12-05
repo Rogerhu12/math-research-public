@@ -36,3 +36,24 @@ $$
 Set $f(p)=(1+p^2)^{3/2}$. On the bounded range of slopes the Jensen error $\int f(p)\psi_\epsilon-f(\int p\psi_\epsilon)$ is bounded by a fixed constant times the variance. Within a single smooth piece the variance is $O(\epsilon^2)$. Across a cut with mixing weights $\lambda,1-\lambda$, it is $O(\epsilon^2)+O(\min(\lambda,1-\lambda))$. The smaller tail of a symmetric unimodal kernel is bounded by $2\epsilon\,\psi_\epsilon(z-z_i)$. The negative jump term thus dominates the mixing error for sufficiently small $\epsilon$, while the uniform strict curvature margin absorbs $O(\epsilon^2)$. This proves the one-sided bound for the smoothed support. On fixed transition intervals at positive distance from the cuts, the convolution converges in $C^2$ to the original piece. Smooth cutoffs there restore both exact open donors and keep the strict margins. The operations are uniform on a compact time family under the stated uniform bounds. A strict compact spatial enclosure survives for sufficiently small smoothing.
 
 For the corresponding regular full closed center surface with positive sections and regular poles, the established [horizontal-support tube criterion](whole-horizontal-support-shapes-with-a-convex-reach-constraint-and-their-true-spherical-area.md) applies to $X=C_{\rm world}+rN$ through the two-sided normal strip. A given hard shoulder, any remaining pieces, common material registration and isometry must still satisfy their own full-domain hypotheses. Equation (1) alone certifies neither those pieces nor their common metric.
+
+## Exact compact enclosure of a contracted spindle above a fixed center height
+
+For the widening spherical spindle put $S>r$, $0<h\le1$, $H>Sh$, $d(v)=\sqrt{1-h^2\sin^2v}$,
+$$
+ A(v)=S E(v,h^2)-rh\sin v,\qquad D(v)=Sh\cos v-rd(v).
+$$
+Here $E(v,h^2)=\int_0^v d(s)\,ds$. In world coordinates the center point is $(A(v),D(v)\sin w,H-Sh+D(v)\cos w)$. Fix a positive cutoff $k=Z_c-H+Sh<Sh-r$. The part with center height at least $Z_c$ has $|v|\le v_*$, where $D(v_*)=k$. The radius $D(v)$ strictly decreases on the positive meridian until the cut, and
+$$
+ \cos v_*=\frac{S k+r\sqrt{k^2+(S^2-r^2)(1-h^2)}}{h(S^2-r^2)} .
+$$
+The largest absolute weak-axis center coordinate is exactly $\sqrt{(Sh-r)^2-k^2}$, attained at $v=0$ on the cut. At each $v$ the largest squared center norm is $F(v)=A(v)^2+(H-Sh+D(v))^2$, attained at $w=0$. The derivative is
+$$
+ F'(v)/2=(S d(v)-rh\cos v)\,J(v),\quad
+ J(v)=S E(v,h^2)-\frac{h\sin v}{d(v)}(H-Sh+Sh\cos v).
+$$
+The factor multiplying $J$ is strictly positive. Since
+$$
+ d(v)^3J'(v)=S(1-h^2)-h(H-Sh)\cos v,\qquad J(0)=0,
+$$
+$J$ can only change sign from negative to positive on $(0,v_*]$. Consequently the exact largest center norm is $\max(H-r,\sqrt{A(v_*)^2+Z_c^2})$. In particular, the radius of the union of its centered balls of radius $r$ about the world origin is this number plus $r$. For an initially centrally symmetric bridge the analogous estimate on the whole hard shoulder together with the convex enclosure of its two joined center circles supplies an initial diameter upper bound. A separate direction of angular thickness and a strict spatial enclosure give the corresponding small reserve for smoothing.
