@@ -2,6 +2,8 @@
 
 ## 最新完整实物与精度范围
 
+- [十六个内禀偏极帽满足硬管预算，四十八张整面在上接带弯曲过大](notes/R938-sixteen-displaced-intrinsic-poles-fit-the-hard-radius-budget-but-their-wide-annuli-bend-too-sharply-at-the-upper-collar.md) ring23两硬口保持，.82/.66硬帽法半径>.469962/.338987；独立整面峰21.398/44.720，已核对上接带物理径与取样径。
+
 - [非圆正帽的内禀极点偏移](results/R938-an-off-axis-material-pole-gives-a-new-nonround-spatial-cap-with-the-same-exact-round-metric-and-a-uniform-hard-normal-ball.md) 保同一真球度量且在同一极位、同一切架显式改变两主曲率；全新真帽的连续两向法球有解析下界。
 
 - [四个真实有理整角片对任意旋转度量的严格排除](results/R938-four-exposed-bounded-meridian-patches-exclude-every-rotational-registration-and-quantify-the-required-spatial-change.md) 不依赖旧领浮点，四个全幅片的必要标距误差至少.091180，全部真实内锚可同移.005355仍排一百万分之一。
