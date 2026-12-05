@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[47543284864的两组显著变帽与真实整桥](notes/2026-12-05-47543284864-two-markedly-anisotropic-spindle-cap-families-respect-their-own-curvature-budgets-and-produce-excess-bending-in-the-connecting-surface.md)保持原初g和两极，硬盘全时κ<1.283；初次真全桥κ达1.88044/2.21695。首组十二模型三实取后五谱误 .201502/.200493/.201958/.201847/.202514，仍有球穿。下一以全场挑真实空间单轴，解可积标量改形和全部有序球/弯曲锥。
+
 [47542650132：两真帽的材料球面极点移动](notes/2026-12-05-47542650132-moving-the-two-material-poles-on-the-spindle-donors-preserves-the-hard-metric-and-exposes-an-unchanged-central-peak.md)恢复五网原真盘六迹至2.06e−15，两新全体在第四网降弯，中央固定g峰仍 .184174。未证全域管。下一从保存的joint分支扩大两帽各自主曲率的变化，并把真实更新延伸到中央。
 
 [47541443205：整上帽真实刚转、横移与接带](notes/2026-12-05-47541443205-two-rigid-motions-of-the-whole-upper-spindle-cap-lower-the-anchored-vector-period-and-miss-the-physical-metric-gate.md)的两个完整新姿态都未过准入。工作图向量上界 .087782→.087771，五网中三网真实度量峰升，球仍穿入。下一改变球面材料极点，保留同一个硬帽度量和两个实际极点。
