@@ -1,0 +1,11 @@
+{
+  "source_script": "scripts/r939_certify_the_full_euclidean_position_period_of_the_saved_spindle_coframes_with_a_single_balanced_vector_flow_on_each_graph.py",
+  "source_git_blob": "6d2d3c0f1e9b8413eb72b8d7379c235ef0728138",
+  "dependency_blobs": {},
+  "parent": 47539107317,
+  "artifact": 15940682139,
+  "digest": "63a4f32fd4178ef27717c96c49193720c28395182a688f703ac7c55706e4c08a",
+  "flux_bits": 40,
+  "maximum_certification_gap": 0.00008,
+  "scope": "Twenty actual stored finite Hermite cochains at the four moving times of five layouts. The Euclidean graph norm couples all three position components at every edge. Integer circulation repair and interval primal and dual values refer to the explicit binary normalized cochain and dyadic edge lengths. No unknown smooth curve or geometry is inferred from the finite certificate."
+}
