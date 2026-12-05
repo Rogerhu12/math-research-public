@@ -125,3 +125,17 @@
 - [R401. 守根全部jets的真实负族及共同三轨道几何窗](results/R401-root-jet-preserving-negative-family-and-common-three-orbit-geometry.md)：冻结光滑腰上p∈[−.2,0]的显式紧支径向变形保持同R395正metric；两整参数块付全负shape<6.972、quarter<1.177及完整圆弧特征在根前相交。完全匹配后D≤4.445、held>.22362、H≥.900、reach≥.135；第三C⁴腰有各自同盒版。真实对称三轨道的两端异号另由R402付清，完整C匹配仍开。
 
 - [R402. 守端真实负族中避开完整圆弧的对称三周期](results/R402-genuine-symmetric-three-cycle-on-the-guarded-negative-family.md)：同一冻结光滑腰在p=0与−.2的全部连续残差和三个物理脚严格异号，真IVT给三周期且(F³)′=1；真实partial normal钟有精确积分式。两个端点均保同R395正metric，完整C/B匹配仍待。
+
+- [R403. 有限幅严格正切口上的完整圆曲率行后验证书](results/R403-a-certified-full-circular-curvature-row-on-a-finite-amplitude-strict-positive-cut.md)：同R395和精确48谐波Q，977个连续时间角格给真帽全圈C与明确试行sup差<.0036；两个真正非脐球尾圈闭上下障碍。6片/reference全部通过，不把此多项式当负端全Q。
+
+- [R404. 三个分数阶前沿落在自身真实三周期](results/R404-three-fractional-fronts-on-their-own-genuine-orbit.md)：正常角两侧零积分校正保材料钟和硬圆弧，二维中值定理把19/4阶三个front放在同一新负体的自身3cycle；C⁴∩H⁵腰与受控负几何成立。全正帽相位/完整C匹配仍须证明。
+
+- [R405. 整原函数邻域的真实根弱曲率带](results/R405-a-full-boundary-primitive-neighborhood-with-a-weak-curvature-band-at-the-true-root.md)：R399全输入相对Q48的osc/一导/二导≤.00004/.0022/.32时，307径向×1024全角HJ证书给根a*C a.e.在明确P0±.085内，含C¹,¹输入。真实内帽复用R403；未付负端是否在该邻域或完整相等。
+
+- [R406. 两侧相同的解析根度量及完整条件几何](results/R406-analytic-common-root-collar-with-full-cap-geometry.md)：可把正metric只在任意小根collar改成负振子的解析延拓，保持原球极、cofactor和R399两盒；非零K的四孤立germ区别全部根圈。若同一实际输入全匹配，则D<4.446、held>.22350、reach>.1345和固定H≥.900；改变metric后根数值输出须重付。
+
+- [R407. 冻结负体的完整混合曲率由真实正帽达到](results/R407-complete-frozen-negative-mixed-curvature-attained-by-a-genuine-positive-cap.md)：8184模/12288整连续时间片、完整FFT配对舍入及所有跳费给真Q′<.235228、−1.201689<Q″<1.110940、oscQ<.216149，严格入R399第二盒；真实正帽弱根整B等于同负根。返回整C仍须匹配，不能冒用已规定高directional行的R393。
+
+- [R408. 全部弱圆曲率行的线性原函数响应](results/R408-lipschitz-transfer-of-the-complete-weak-circular-row.md)：真球尾Codazzi的gnomonic势、半周正Green核与椭圆锥估计把极积分精确化边值，给同R395全帽|meanδC|≤3216 oscδQ、‖JδC‖∞≤6379 oscδQ，二模矩≤6097 oscδQ。整数640步新证书已成功；只控弱行，不授点态或零接缝。
+
+- [R409. 真三周期的窄参数区间与正常角严格导数间隙](results/R409-narrow-three-cycle-and-strict-normal-angle-derivative-gap.md)：完整场/三脚六项连续证书给S(−.08)>0>S(−.06)及整个区间−.062<log d<−.046；某同一真周期上.939<d<.956，充分小R404同轨折点也保此界。三真实初扫距为D、D/d、D；全回返二阶/固定点集和完整接口逆仍待。
