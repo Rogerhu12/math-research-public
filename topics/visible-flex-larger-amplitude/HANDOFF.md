@@ -80,7 +80,7 @@ R1324目标8bb6da01458089261021c35f78fbfdc18a8f4dc8ad5a19db40aa565eb49a356a保A�
 
 [本页压缩前完整交接](https://github.com/Rogerhu12/math-research-public/blob/edccb94b477382e8ba274029439e74884ca7ab3f/topics/visible-flex-larger-amplitude/HANDOFF.md)保此前细节并衔接全部旧记录。continuation-inputs、唯一小状态及回执仍在workspace，关键纯文本源另存工具会话；原数值小状态只留workspace。/tmp可失，offline/137/满盘只算执行中断。
 
-原数值dispatch在公共父/授权核验后仍实403 Resource not accessible by personal access token、runs=[]。不重复无变权限请求；五小状态保留，普通CLI/push工作流继续。凭据只临时命令行。
+原manual dispatch实403（Resource not accessible by personal access token，runs=[]），不重复无变请求。五状态保留，CLI/push工作流继续。
 
 题<200000000B、H<10KB、open<30KB、MD<100KB；派生数据只Actions artifacts。根15只退已完可复算中期，源参/独立输入/赢家/末态/summary/未知活父保留。五份完整恢复说明在notes/2026-12-06-199e704e-前缀：run42-intermediate-reports、run43-44-returned-intermediates、run45-returned-intermediates、two-r48-intermediate-domain-reports、r742-intermediate-left-handle-report（.md）；固定20e3 H保完整恢复细节。
 
