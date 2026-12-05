@@ -81,3 +81,19 @@ def hard(X,N,c,pole,height,radii):
     Y=X.copy();NN=N.copy()
     Y[top]=D+pole;Y[top,:2]+=sh;NN[top]=Q
     return Y,NN
+
+
+def tangents(F,c,pole,height,radii):
+    """Evaluate only the two physical tangent rows when an area or energy uses no Hessian."""
+    n=2*len(height);sh=c[:n].reshape(-1,2);ang=c[n:].reshape(-1,3)
+    ctr=np.asarray(pole).copy();ctr[:2]+=sh.sum(axis=0)
+    B,B1,_=step(F['X'][:,2],height);D=F['X'].copy()-ctr;D[:,:2]+=B@sh
+    T=F['T'].copy();T[:,:,:2]+=T[:,:,2,None]*(B1@sh)[:,None,:]
+    r=np.linalg.norm(D,axis=1)
+    ri=np.einsum('ni,nji->nj',D,T)/np.where(r>0,r,1)[:,None]
+    B,B1,_=step(r,radii);vals=(1-B)@ang;slopes=-B1@ang
+    for axis in range(3):
+        ai=slopes[:,axis,None]*ri
+        T=rotate(T+ai[:,:,None]*np.cross(np.eye(3)[axis],D)[:,None,:],axis,vals[:,axis])
+        D=rotate(D,axis,vals[:,axis])
+    return T
