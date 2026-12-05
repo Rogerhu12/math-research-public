@@ -86,6 +86,13 @@ def step(surfaces,fields,x,u,opt):
                     B.multiply(fac[:,None]),sparse.csr_matrix((len(x),total-offsets[i+1]))]
             X.append(sparse.hstack(pieces));rhs.append(wt*log[:,j] if j==k else np.zeros(len(x)))
     for s in surfaces:mom.append(area_axes(s.w,*opt['moment_grid']))
+    # The geometric rows have native units of inverse spatial length.
+    if opt.get('bends') is not None:
+        for i,s in enumerate(surfaces):
+            R,M=opt['bends'](s.w)
+            X.append(sparse.hstack([sparse.csr_matrix((len(R),offsets[i])),sparse.csr_matrix(M),
+                                    sparse.csr_matrix((len(R),total-offsets[i]-n0))],format='csr'))
+            rhs.append(R)
     budget=opt['moment_weight']*np.sqrt(len(x))
     def physical(i,j,a,b):
         v,M=mom[i];w,N=mom[j];row=np.zeros(total)
