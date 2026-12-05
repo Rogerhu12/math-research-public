@@ -39,7 +39,7 @@ R393证明这个条件自动补两低行、真实周期及全部二形，R373恢
 
 ## 2c. 已付的真实正帽误差传递与剩余整函数条件
 
-[R403](results/R403-a-certified-full-circular-curvature-row-on-a-finite-amplitude-strict-positive-cut.md)对精确48谐波原函数在y≈.01649258真实严格切口给整圈C的sup误差<.0036，含真正非脐球尾的上下比较。[R405](results/R405-a-full-boundary-primitive-neighborhood-with-a-weak-curvature-band-at-the-true-root.md)另给真根邻域：相对该Q48的osc、首导、二导差分别≤.00004、.0022、.32，即根a*C a.e.落在明确P0±.085。R407第一强比较已付前两门，二导差目前只得[−.384642,.336980]，尚未满足.32；新物理加权比较只重用已有八片数据，不能把待算量算成已付。
+[R403](results/R403-a-certified-full-circular-curvature-row-on-a-finite-amplitude-strict-positive-cut.md)对精确48谐波原函数在y≈.01649258真实严格切口给整圈C的sup误差<.0036，含真正非脐球尾的上下比较。[R405](results/R405-a-full-boundary-primitive-neighborhood-with-a-weak-curvature-band-at-the-true-root.md)另给真根邻域：相对该Q48的osc、首导、二导差分别≤.00004、.0022、.32，即根a*C a.e.落在明确P0±.085。R407后补物理权比较已用同一八片实证全部三门：oscδQ≤.000030209389、首导≤.00188729762、二导区间[−.308897410,.261235140]。真实完整Q因此已有这条全根弱C带，二形整接合仍未获得。
 
 [R408](results/R408-lipschitz-transfer-of-the-complete-weak-circular-row.md)在同一R395正metric上给真正全输入线性弱估计：$|\langle\delta C\rangle|\le3216\,\operatorname{osc}\delta Q$、$\|J\delta C\|_\infty\le6379\,\operatorname{osc}\delta Q$，其中$J=(-\partial_\theta^2)^{-1}$作用于去均值行；归一二模矩成本≤6097 oscδQ。球尾gnomonic势精确消去极积分，短整数验证已通过。这使高模严格试Q能把全部遗漏输入传递到整个弱C，但不直接控制点态C或构造零接缝。
 
@@ -64,6 +64,8 @@ R393证明这个条件自动补两低行、真实周期及全部二形，R373恢
 ## 4. 已付的控制与当前必须补的量
 
 [R397](results/R397-polar-radial-control-of-every-finite-mixed-row-list.md)在**同一真实directional截帽图**内证明：帽自身quarter条件成立且极非脐时，仅极附近支紧径向metric控制，就能独立调整任意预给有限组物理B模。完整对偶应力、共变cofactor、极Airy均值、glancing消period乘子及实际边界jets均已付；任意小cos4真实图输入能移开脐极。R395旋转参考附近确有满足条件的帽。负根R394的V界不能自动当作任意正帽的V界。
+
+[R410](results/R410-actual-nonumbilic-pole-and-fixed-complete-mixed-curvature-controls.md)在同R407真全B帽上证明极严格非脐；对其自身quarter严格的真实heat截帽，极控可保持全B并读取任意有限非零cosine C矩。完整边界jets及唯一period已付。这是实际基点上的开像，不含统一半径或根图可微性。
 
 现在要取得的是**容纳当前有限残差的实际像半径**，或者能保持上述公共紧性与几何的完整继续。仅有每N局部满秩，或各个不同基点的小开像，不提供这个半径。极控的实际小列只能作为全局求解的一部分；不能用它们忽略费用。
 
