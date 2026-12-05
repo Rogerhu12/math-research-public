@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [Two moving polar caps at macroscopic separation](results/R939-a-true-pole-separation-change-gives-the-required-macroscopic-gap-and-tests-the-six-moving-hard-polar-placements.md) One pose path survives the finite hard-pair tests, two are rigorously excluded, and both first complete joining surfaces fail thickness.
+
 - **已证明与数值** [双极全时正坐标及同一全球标量](./notes/2026-12-05-47482528878-the-two-pole-charts-are-globally-invertible-through-time-but-the-scalar-sphere-metric-misses-the-moving-worlds.md)有理验 $\det D\chi>.04539352$；两个独立十七帧实体全谱误差 $.93267/.94143$，全世界与末算子可恢复。
 - [Four material latitudes on two displaced caps](results/R939-four-material-latitudes-exclude-six-previous-cylindrical-placements-and-three-of-four-new-placements-fail-the-opposite-normal-balls.md) Six retained bands fail their separate leg windows. One newly moved band retains its aligned-normal window.
 
