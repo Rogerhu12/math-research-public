@@ -328,3 +328,8 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 ## R67：同一原交叉截面的固定 Artin 包与左右 Gaussian torus
 
 [完整证明](results/R67-the-fixed-left-artin-packet-and-the-two-gaussian-torus-actions.md)。保留 R65 全部 old theta marks，真右 $T_R$ 周期给固定 $\pi_0=\operatorname{AI}_{K/\mathbb Q}\tau_D$ 的 norm-one 限制，projective field 为 $K(\sqrt{30003})$。真左 $T_L$ 第 $n\equiv0\pmod4$ 原 CM jet 的角色为 $\xi_n=\rho_{137}^{2n+1}\tau_D^{-1}$；division places 的 splitting correction 已付，含 3 处 $i\mapsto-1$。以 $\xi_n^{\rm ar}=\psi_{137}^{2n+1}\mathrm{Nm}^{-n}\tau_D^{-1}$，Rankin 因子正是两原 $L(\psi_d^{2n+1},n+1)$。这一步识别 norm-one 周期；full torus 的 genus 分量尚须另证，不把有限 Artin adjoint/Stark 单位当作原始 Mellin 首阶。global 全核、原刊 scope 已核。
+
+
+## R68：同一固定向量的原 full toric period，全部 genus 分量消去
+
+[完整证明](results/R68-the-full-original-toric-period-and-elimination-of-the-genus-components.md)。在 R67 的同一 $\pi_0^B$ 中取固定 normalized selftwist $F=(1+\chi_D\circ\mathrm{nrd})F_{\rm ext}/2$，它逐点保整个 $B^1(\mathbb A)$ 的原 crossed theta。对每个 $4\mid n$，以两 torus quotient Haar probability，有 $P_{137,n}P_{219,n}=2\mathcal P_{\xi_n}(F^{(n)})$。自然 norm-one→full torus 为平方，先展开全部 genus 角色；在所有好 split $\ell$ 比较真正 tree depletion 与 R65 原 annuli，Chebotarev/Fourier 逐个消去额外 genus 角色，selftwist 使余下两项相等。所有 old lines、CM frames、root-of-unity Amice evaluation 和同一跨 $\ell$ 代数向量保留。首阶 Mellin 的无限非消失没有由此推出。

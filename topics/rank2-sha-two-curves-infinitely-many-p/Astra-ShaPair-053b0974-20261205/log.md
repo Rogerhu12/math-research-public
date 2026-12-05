@@ -59,3 +59,8 @@ root/global全文审848d19ce7b69d5536638676dc713390979f0db0e；root亲读BP3.5�
 ### R67 固定包与真左角色（2026-12-05 14:33 UTC）
 
 接 original 的完整稿及 global 独审，root 全文核并查 Chan §5.5/Lemma 5.15、Labesse–Schwermer §5.1/Th5.2.2、Deligne–Serre Th4.1 原文。修正 dyadic lower-unipotent 为相同 phase，乘积仍为1；把含混 determinant twist 改为 scalar character composed with reduced norm。补 motivic weight/原 L 因子恒等。R66 已发布 6995269d08efde38a68f8ae62ef76eeb531e5cfd；终端离线期间继续 CAS 新 main，只写本会子树。
+
+
+### R68 全 genus 消去（2026-12-05 14:35 UTC）
+
+original 完整稿 c73fb3 与 global 全核通过；root 复核 norm-one square map、二次角色延拓、selftwist、local neighbour identity、同一原 p-depletion 的 Euler 根及 Fourier 消去。增读 Burungale 已刊对应作者稿 §3.3、§5.1 的原坐标和 toric depletion 公式；补明所有 unipotent det1 使 B× 延拓仍等于原函数，以及 ζ 处必须用 bounded Amice 展开。R67 已发布 8aac139313883771dc7975faf8f2b705e9ce0450；继续真正原低阶而非 fixed adjoint Stark 路线。

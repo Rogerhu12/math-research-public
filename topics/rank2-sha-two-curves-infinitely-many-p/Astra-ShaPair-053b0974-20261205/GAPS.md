@@ -525,3 +525,8 @@ The common Buium–Poonen reciprocity function belongs to the original combined 
 ### R67 后的精确 toric 输入
 
 两原交叉截面已识别在固定 dihedral Artin 包的 norm-one 限制；实际左角色随 n 为 $\psi_{137}^{2n+1}\mathrm{Nm}^{-n}\tau_D^{-1}$。它在 n=0 给原两椭圆曲线因子，不等于固定 adjoint 的有限 Dirichlet/Stark 角色。自然 norm-one→full torus 映射为平方，故先保留所有 quadratic norm genus extensions；须逐个付 genus 和，才可把原 jet 认作一个 full toric period。即使此比较完成，仍须证明原普通 Mellin 低阶对无穷多个 p 非零。
+
+
+### R68 已补 full torus/genus 比较
+
+R67 后的 genus 障碍现已在同一固定原向量上消去：原第 n jet 等于两倍一个 full toric period，角色正是 R67 指定的原角色。证明是对固定特征零周期在所有好 split l 的实际 depletion 比较；辅助 l 的 Chebotarev 消去的是有限 genus 分量，不是研究 p 的浅层 Mellin 非零性。后者仍缺；不能把这一 Chebotarev 用途改写成主目标成立。

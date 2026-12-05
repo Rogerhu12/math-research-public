@@ -147,3 +147,8 @@ R64迹零补篇进一步固定真正几何义务：free Mordell–Weil格中的�
 ### R67 后继续
 
 固定 Artin 包与真左角色已付；接着核全 genus 消去，保同一原函数及所有旧向量，然后研究该 full toric family 的原 Mellin 首阶。固定 adjoint 单位的非零性不能代替这一角色。
+
+
+### R68 后继续
+
+全部 full-torus genus 分量比较已付，R67 中该待付项关闭。现在已有同一固定代数截面/向量和准确原 toric family；待证的仍是原普通 Mellin 主分量低阶在无穷多个 p 上非零，或 R64/R66 的真实导子原类逃离零。惰 study p 的实际 QM deformation disk 继续单独研究，不把普通 logarithmic 坐标移植过去。
