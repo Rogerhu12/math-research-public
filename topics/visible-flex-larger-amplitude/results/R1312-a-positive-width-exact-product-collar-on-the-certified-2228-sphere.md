@@ -75,3 +75,20 @@ Both Sylvester tests enclose the two complete principal curvatures, including bo
 For this fixed candidate, embeddedness also follows directly from the complete support condition. The linear flow $z\mapsto\exp(\tau A_0)z$ has exactly one intersection with the Euclidean unit sphere on each nonzero orbit. Its projection $\pi_{A_0}$ is smooth and its differential has kernel spanned by $A_0z$. The strict support gives $\langle A_0X,n\rangle>0$, so $X\ne0$ and $\pi_{A_0}\circ X:S^2\to S^2$ is a local diffeomorphism. Compactness makes it a covering; connectedness and the target's simple connectivity make it one-sheeted. Hence $X$ is embedded. The same argument applies to the unchanged marked caps using R1311's uniform phase bounds. R723-A now applies to this particular fixed world, without an unspecified closeness threshold.
 
 The physical product halfwidth is strictly greater than $6.3284260047\times10^{-7}$, from $w\min x_t$; the core has $x_t<2.69486073$. This physical width differs from the native parameter $w$. The inherited material displacement comes from the two waist antipodal pairs. The three fixed-height $10^{-8}$ cap markers supply only the strict image quotient. Neither the local product metric nor these geometric bounds solve the full intervening shoulder.
+
+## 实际独立公开复现（2026-12-05）
+
+真实 [run47455340038](https://github.com/Rogerhu12/math-research-public/actions/runs/47455340038)、job145467260240、artifact15903418946 在提交18dbcfbe81d19c21b009dfad0af65fc9397cc79c成功。Python3.12.16、numpy2.3.5、mpmath1.3.0，原2286/2228两个归档逐件核验。全部七片及31条细分历史已实读：90696检验盒、79807合格叶、最深4、0未解。四个曲率正定余量、直径、完整支持、轴向导数和法向平方八项依次为
+
+```text
+17.694644707972696
+0.00022703346442888526
+1.102799050300973e-5
+6.711846179196407e-5
+0.40856352270960444
+1.5879166052345979
+2.6543342505256313
+3.9171802047055317
+```
+
+真实柱半宽下界仍6.328426004709316e−7。原有本地证与公开证的两个余量末位有浮点平台差异，均严格为正；**724701B的有理曲面系数包逐字相同**，并未更换几何输入。公开ZIP为204572B、SHA256 `0bc14a8690c06e77ce203243201b4ba1a5e33598e64da4bb702fdbb521e5737f`。`geometry/collar.json` 的SHA256仍 `10f7c47a9aa767fee2e32ff3d6d15bbb9ca6daa513f2af03a38dff38cdfc136f`；`geometry/enclosure.json`和`enclosure.jsonl`均1427B、SHA256 `e3d8c5533930baa928f5cac0e40b5dbab48f3c634267d211d175d339faa4cd5a`；`inputs.json` SHA256 `aafc87bcd3b661a259dae9540cc9816f132ed8e9b59ad07fd27c549a679b6cf8`。所有完整数组只在该工件，仓库保留完整生成/有向包围源码。它支付这一固定新世界的几何与真实柱，不支付尚未解出的全肩共同度量。

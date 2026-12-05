@@ -25,6 +25,9 @@ e2c192780edbe3428c00cbdbf374ed690e432441
 99a01056f09ac9d79720cd5b4796fb3b355c7083
 e884397621f9d442caaf19d19af2999ed93d7b11
 ab2dd5f6a4b0b6e38ac980163fcef6c4118c5f86
+667e434c52cde0121f7cc14ecdccceb9892cc01e
+eb733c551cee4fcac39c3107f1c7d17f9ad4caa4
+c88185cce4cda0ffac602cd0a3c1f6a95e64bac8
 
 
 根/本题/定义README、原HANDOFF/log/open和活跃notes已整读。根/topic规则blob b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e；私根 f91824ac60d4bc6180e9920d249caacfde83f714。私库2026-12-05 04:50真partial clone/pull到 dd8c51b52303140083b35fc9aabf1ec94a94a351，QUEUE仍本会话进行中。
@@ -54,7 +57,7 @@ d57bd1647e5634849c822c2269684003c181a083,
 b9a0939d2f311f3147f9b5125a851acb6f289572,
 85b7e2079be5987d269de2f4f314a186d612325e。
 
-API规则核 fb1eb642e22e0b5f11295eeeb8f8441b69316cfe 两README无差异，不算pull；00:02:28UTC已重建partial clone并真pull286a4b4374，两README无差异；00:10:50UTC又重建partial clone并真pull95d75ee1，两README仍不变，回CLI普通发布。NFF均实际pull --rebase后普通重推。执行器断连时按根8/17以expected-head普通快进保存，恢复即回CLI；最新CLI已成功发表fe7015c5136e731c337292e3b2b6e3e11d4bbaae；其后执行器offline，暂按根8/17以expected-head普通快进续存实际回执，恢复后立即回真pull/CLI。22:18UTC REST403已退避恢复。完整逐次断连/重建历史见[前H](https://github.com/Rogerhu12/math-research-public/blob/8543d5c14278f9bfe2ba1e0272bab83144431be9/topics/visible-flex-larger-amplitude/HANDOFF.md)。
+最新实际partial clone/pull为00:42:44 UTC、667e434c52cde0121f7cc14ecdccceb9892cc01e，两README无差异；两盘随后写满，当前按根8/17以expected-head普通快进保存，恢复即回CLI。NFF均真pull --rebase再普通推；执行器中断时按根8/17以expected-head普通快进保存，恢复立即回CLI真pull，API核不冒充pull。完整历次中断及容量导航见[固定前H](https://github.com/Rogerhu12/math-research-public/blob/18dbcfbe81d19c21b009dfad0af65fc9397cc79c/topics/visible-flex-larger-amplitude/HANDOFF.md)。
 
 根15仅保源/参数/run/SHA，数据只工件；题<200000000B、H<10000B。历史容量明细见log：本次仅run32/34的重复观察JSON指向b658固定全行，所有源参/输入/非替换行逐字保留，直接净17830B。GLOBAL持续复核。[接手前H](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)、[open](open.md)、[实读记录](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)保完整旧科学责任；这里只压重复导航。
 
@@ -71,7 +74,7 @@ API规则核 fb1eb642e22e0b5f11295eeeb8f8441b69316cfe 两README无差异，不�
 
 - **[R1311](results/R1311-strict-thickness-diameter-and-visible-material-motion-on-the-2228-sphere.md)**：同一原2228带标强C²族，D<2.566299、δmat>.51840466>.202D、δE>0、全时reach≥100000/389666>.1D。公开47445703598/job145434493591/artifact15899736976全部59片和完整支持已实读通过。像差只由固定10⁻⁸标高给正性，主缺口仍整域共同g、固定输入真精化及最终网格。新世界必须重新证管，换作用须核真极旋转/腰对径交换。
 
-- **[R1312](results/R1312-a-positive-width-exact-product-collar-on-the-certified-2228-sphere.md)**：保持原Γ/真帽/旧外肩，以有限有理两矩造精确正宽柱；H=1/256、w=2⁻²²七片，本地90696盒/79807叶全过，真半宽>6.3284260e−7，原宏幅/全管/小标均保。完整源及独立公开核已发；全肩共同g仍须解。
+- **[R1312](results/R1312-a-positive-width-exact-product-collar-on-the-certified-2228-sphere.md)**：保持原Γ/真帽/旧外肩，以有限有理两矩造精确正宽柱；H=1/256、w=2⁻²²七片，本地90696盒/79807叶全过，真半宽>6.3284260e−7，原宏幅/全管/小标均保。完整源公开18dbcfb；实际47455340038/job145467260240/artifact15903418946已成功，同724701B真系数SHA10f7c47a…；公开90696盒/79807叶/0未解，完整回执在R1312。全肩共同g仍须解。
 
 - R1305/R1306：原wide g配真腰或真卷帽已被严格排除；不能在该原g上只换初值继续。
 - R1307：共同无限平权遗漏法向势响应，仅排指定有界C²表达。
