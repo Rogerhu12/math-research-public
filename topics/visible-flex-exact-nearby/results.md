@@ -208,3 +208,11 @@
 - [R442. 可生长真负肩上的精确第一剪切矩跟踪](results/R442-exact-first-moment-tracking-on-a-growing-fourfold-negative-collar.md)：同一真零的全函数径向反馈严格负，光滑接层可选真实起时，使一整段M4恒零或跟踪小目标；半径斜率仍增，不是完整腰零。
 
 - [R443. 同一握负盘的.1722完整法球](results/R443-radius-01722-normal-balls-on-the-gripped-disk-and-finite-negative-band.md)：新全角全时间frame核给实际Nz>.3941，结合R437旧盘、两次高度隔离与短测地，整个R436盘所有有序点对过.1722；可付D≤5.74的旧盘reach份额，新桥仍另核。
+
+- [R444. 原正四模盘的显式全谐波Dirichlet邻域](results/R444-a-quantified-all-harmonic-dirichlet-neighborhood-on-the-original-positive-fourfold-disk.md)：原极\(r^2\)解析，\(\sum j^2|h_j|\le.006\)的偶四重边界扰动经严格双障碍/Guan5.1给真实凸嵌入填盘，固定输入后可接握；所选解的数值DN和后桥另付。
+
+- [R445. 真正正帽闭参数条的严格第四余弦号](results/R445-a-true-fourth-cosine-sign-on-a-closed-interval-of-genuine-positive-caps.md)：\(t=0,s\in[0,1/16]\)的全根/3663内环/外环/极及真交叉闭合，统一真实输入费后整条\(d_2>3.9461e-6\)；仍需对面、两矩同零和完整C。
+
+- [R446. 所选正填盘的真实完整外圈响应](results/R446-the-true-rim-response-of-the-selected-minus-cosine-twenty-positive-filling.md)：全径全角残差及累积径障碍给负cos20真实径导误差<2.54e−7、C误差<4.07e−6、混合迹原函数误差<1.61e−6；强M和外桥另付。
+
+- [R448. 真非平错相腰与完整终端消元](results/R448-a-genuine-nonplanar-twisted-waist-and-full-spectrum-terminal-elimination.md)：真实period根和显式发展给w=2.4、双侧宽.144的精确平肩，自己全点对.185球；全谱Z使错相腰Q奇/P偶行严格消去，仍须整个Gauss零与全桥点对。

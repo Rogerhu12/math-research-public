@@ -1,0 +1,21 @@
+/* Exact rational comparisons for the elementary constants in the reflected-rotation waist. */
+const D=1000000n;
+const q=s=>{s=String(s);let [a,b='']=s.split('.');return BigInt(a||0)*D+BigInt((b+'000000').slice(0,6));};
+const times=(...xs)=>xs.reduce((a,b)=>a*b,1n);
+const need=(b,n)=>{if(!b)throw Error(n);};
+const U=q('0.99498'),H=q('0.995'),mu=q('.1'),lo=q('.06'),hi=q('.085');
+const D2lo=mu*mu+2n*lo*U-hi*hi,D2hi=mu*mu+2n*hi*H;
+need(U*U<D*D-mu*mu&&H*H>D*D-mu*mu,'A');
+need(q('.94')**2n*D2hi<(4n*mu*D)**2n&&q('1.15')**2n*D2lo>(4n*mu*D)**2n,'Q');
+need((4n*mu*H*D*D)**2n<q('.971')**2n*(D*D-mu*mu)**2n*(mu*mu+2n*hi*U-hi*hi),'lower gamma');
+need((4n*mu*(U-lo))**2n>q('1.03')**2n*(mu*mu+2n*lo*H),'upper gamma');
+need(q('.94')*(U-hi)>q('.85')*D&&q('1.15')*H*D<q('1.17')*(D*D-mu*mu),'turn margin');
+need(D*D*(D*D-mu*mu)>(q('.84')*q('1.17'))**2n,'projected radius');
+need(q('1.973')**2n>D*D+q('1.7')**2n,'ruling length');
+need((D*D+q('1.7')**2n)*q('1.15')<q('2.35')*q('.796')*q('2.4'),'principal curvature');
+need(q('.37')*D*D+q('.06')*q('1.973')*q('2.4')<q('.273')*q('2.4')*D,'centerline chord');
+const x=q('.1635');need(2n*q('.84')*(6n*x*D*D-x**3n)>6n*q('.273')*D**3n,'short turn');
+need(q('.327')*D<q('.385')*q('.85')&&q('.385')*D+q('.06')*q('1.7')<q('.488')*D,'short angle');
+need((q('.06')**2n+q('.488')**2n)*q('2.4')**2n<(q('1.19')*D)**2n,'short geodesic');
+need(q('2.35')*q('1.19')<3n*D*D&&q('2.35')*q('.185')<D*D,'normal-ball gate');
+console.log('gamma in (-.085,-.06), J >= .796, |principal k| < 2.35, short length < 1.19, normal balls .185');
