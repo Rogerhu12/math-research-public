@@ -1,0 +1,20 @@
+{
+  "name": "a30-h00365-connected-saddle-resume-first-G5-Hessian-block416",
+  "script": "fold_a30_h00365_connected_fixed_wall_root_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a30_h00365_connected_saddle_4f20805d.json",
+    "--request-sha",
+    "611b39edaa96ddf4571d84d170084c1b7d1c2f502292f10e8fb43b4f4b4296b0",
+    "--minutes",
+    "269",
+    "--resume",
+    "47477186826/1/a30-h00365-connected-saddle-from-actual-middle-negative-reaction/15919228106/fb2f1f3cfa28a6b3622f8085b3f07a18977430f4e2294cb14b3f5e7149b40494"
+  ]
+}
