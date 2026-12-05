@@ -1,0 +1,98 @@
+name: Release the whole terminal cap pose against the certified marked initial paths
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/release_the_entire_terminal_cap_pose_and_test_the_sampled_waist_phases_against_the_true_initial_rim_paths_20261205.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  terminal-rigid-window:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 16
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/release_the_entire_terminal_cap_pose_and_test_the_sampled_waist_phases_against_the_true_initial_rim_paths_20261205.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_test_every_sampled_waist_phase_and_arbitrary_rigid_terminal_round_cap_poses_against_the_verified_initial_hard_rim_paths.py
+            /topics/visible-flex-new-mechanism/computations/release_the_entire_terminal_cap_pose_and_test_the_sampled_waist_phases_against_the_true_initial_rim_paths_20261205.json
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Verify the actual physical grids, complete hard rims, and newly selected fixed metric
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,zipfile
+          from pathlib import Path
+          base=Path(os.environ['PROJECT'])
+          cfg=json.loads((base/os.environ['CFG']).read_bytes())
+          def blob(b):return hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()
+          def sha(b):return hashlib.sha256(b).hexdigest()
+          assert blob(Path('README.md').read_bytes())=='b9484a599d60e395cafa7258690df32bca330fc2'
+          assert blob((base/'README.md').read_bytes())=='54ea7190110fd3437ef032ea4d51363d401ac264'
+          assert blob((base/cfg['source']).read_bytes())==cfg['source_blob']
+          Path('resolved-config.json').write_text(json.dumps(cfg))
+          slots={'graph_return':['vertices','paths']}
+          for name in slots:
+              pin=cfg[name]
+              folder=Path('returned')/name;folder.mkdir(parents=True)
+              z=folder/'paid.zip'
+              cmd=['curl','--fail','--silent','--show-error','--location','--retry','4','--retry-all-errors',
+                   '-H','Authorization: Bearer '+os.environ['GH_TOKEN'],os.environ['GITHUB_API_URL']+'/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(pin['artifact'])+'/zip']
+              with z.open('wb') as dest:subprocess.run(cmd,stdout=dest,check=True)
+              with z.open('rb') as f:assert z.stat().st_size==pin['zip_bytes'] and hashlib.file_digest(f,'sha256').hexdigest()==pin['zip_sha256']
+              files=[pin[k] for k in slots.get(name,('field',))]
+              with zipfile.ZipFile(z) as ar:
+                  for ref in files:
+                      matches=[x for x in ar.infolist() if not x.is_dir() and (x.filename.strip('/')==ref['archive_member'] if 'archive_member' in ref else Path(x.filename).name==ref['name'])]
+                      assert len(matches)==1
+                      b=ar.read(matches[0]);assert sha(b)==ref['sha256'] and len(b)==ref['bytes']
+                      (folder/ref['name']).write_bytes(b)
+              print('VERIFIED_SAFE_REFERENCE_INPUT',name,json.dumps(files),flush=True)
+          PY
+      - name: Install interval and optimization libraries
+        run: python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - name: Test every sampled lower mark and the full rigid freedom of the round terminal cap
+        run: |
+          python - <<'PY'
+          import os,sys,json,hashlib,subprocess,time
+          from pathlib import Path
+          base=Path(os.environ['PROJECT']);c=base/os.environ['CFG'];cfg=json.loads(Path('resolved-config.json').read_bytes())
+          out=Path('terminal-rigid-window');out.mkdir();start=time.perf_counter_ns()
+          try:code=subprocess.call([sys.executable,str(base/cfg['source']),'--config','resolved-config.json','--input','returned','--out',str(out)],timeout=87*60)
+          except subprocess.TimeoutExpired:code=124
+          r=dict(rc=code,outer_ns=time.perf_counter_ns()-start,run=os.environ['GITHUB_RUN_ID'],commit=os.environ['GITHUB_SHA'],
+                 configuration_sha256=hashlib.sha256(c.read_bytes()).hexdigest())
+          p=out/'summary.json'
+          if p.exists():
+              raw=p.read_bytes();d=json.loads(raw)
+              r.update(summary_bytes=len(raw),summary_sha256=hashlib.sha256(raw).hexdigest())
+              r.update(d)
+          (out/'receipt.json').write_text(json.dumps(r,allow_nan=False)+'\n')
+          print('WIDE_FULL_RIGID_TERMINAL_MARKED_POSE_RECEIPT '+json.dumps(r,allow_nan=False),flush=True)
+          sys.exit(code)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: terminal-rigid-window-${{ github.run_id }}-${{ github.run_attempt }}
+          path: terminal-rigid-window/
+          if-no-files-found: warn
+          retention-days: 7
