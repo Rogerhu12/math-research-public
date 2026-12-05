@@ -1,0 +1,12 @@
+{
+  "run": "47501539093",
+  "case": "contact-H080-fixed-free-out50-actual1041-to1245-K20-K24-fine-kp256",
+  "source_sha": "75206bf3acbf4c3093140af24e9fc915ac34d7f5",
+  "receipt_path": "results/runs/47501539093/extension-1-contact-H080-fixed-free-out50-actual1041-to1245-K20-K24-fine-kp256/run.json",
+  "receipt_sha256": "78b00e9d70e187afc75761fa87527e89f1f58a5f17c6241fab8e966857b1b227",
+  "producer_solver_step": "success",
+  "artifact_id": 15928619265,
+  "zip_bytes": 25227404,
+  "zip_sha256": "467fe0a503ad09ebd682a0d0a03f293c93fddf0cff316eaa700c5286f9cb31f2",
+  "index_sha256": "1aea543db9697e52953f5c7518cb5399a41b7f8efdf0dcc5f9144a4b232e5ec6"
+}
