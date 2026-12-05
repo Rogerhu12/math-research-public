@@ -99,3 +99,24 @@ The workflow .github/workflows/visible-larger-c9e73f4a-knot-repair.yml fixes Pyt
 |c9e73f4a_cap_slope.py|1406|3cbfb63b98e83a1b3321898ecb642f99ded9fb8d85f3418f2e7d5bacd5388f1b|
 
 Workflow9907B, SHA256 582ddafe01e4f9c9259a023288195ebf535114c533bb94e8724138b36c53b46f. All five new sources and the imported exact geometry kernels are stored in this topic.
+
+
+## Actual formal receipt, 2026-12-05
+
+[Run47471877628/job145522124967](https://github.com/Rogerhu12/math-research-public/actions/runs/47471877628/job/145522124967) completed successfully at source51410fca486895ec84325e50447fc7c582f91b78. Artifact15911528944 is1207988B, full ZIP SHA2562095a666a86d6c2d46ff80a09e86ebfd6c06617978cf5181c0cb94d5f6ea8c3b. The complete304 geometric rows passed. Their output files and the1296B material chart agree byte-for-byte with the local directed proof. The formal finite-audit file has its own hash below; its phase covariance roundoff differs from the local run. Both spatial peaks remain .003909756292527576/.003911168503963141, and the192 physical cases give .003852001353640996.
+
+|formal output|SHA256|
+|---|---|
+|tube.log|350f31eeee6bddce91203a03e73b0d534159853b70d4dfb67c278c57ed7d7431|
+|physical.packet|47ad08128cf5de43dcdbe6980ea579ed37330ca67f08ed318e61440d93eceea3|
+|inputs.json|586e170039518a51e967b2d81bb70ea5c6aa9525952a0535714b28a702b025e8|
+|diameter.log|5ffa8f00575671b9de6e5f0bbd455e0ad276417fde07a70a3ebdb82775301f50|
+|repaired.json|7e1a20f8742f45c6d6c69ab9486a6ae104bcd2c71393f8eb96f82f951d286904|
+|fixed-gram.jsonl|8dc6a4a8414ecf7b19f35c0831f39e817101eb9f5a19294379b029b2966a9f0f|
+|generator.json|97510f3d5a089db46143b372ce2c8119b7fccdb994df42272d914e603adbea0e|
+|packet.json|cbd6b2a1ae1dee39da5c80bfea3be8a1bf640aefe02c71ec3bb9accc592dea56|
+|verified.json|d7aeae8b2110a8a2cf4127d26a9ab0110b4b09d97b3399a52f7c23b0a832af98|
+|cap-slope.json|debca2dd5d095a1b6c44e35aa0e38c379b19a820970abdbe674b72ea3b5a6bd3|
+|material-chart.jsonl|faa974ec7dfc62a64077e5c9d0775865705528f38b4d0eed953a7e70e6a6a560|
+
+The final spatial score already converts the physical-normalized eigenvalues by abs(lambda/(1+lambda)); the reported survey is relative to the fixed target. The conic training epigraph and its predicted residual use a different normalization. All geometric/chart signs and the full negative cap-edge slope were actually returned; this receipt does not supply a continuous1e−6 Gram bound.

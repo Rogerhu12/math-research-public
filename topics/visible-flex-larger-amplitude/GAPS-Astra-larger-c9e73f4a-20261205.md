@@ -50,4 +50,4 @@ R1306 对旧帽和旧 $g$ 的闭合给出真正排除。R1308 支付新帽、新
 
 ## 7e1修补后的全管与全球材料图
 
-[R1315](results/R1315-repaired-normal-tube-and-global-material-chart.md)已付7e1全152+152几何及805×256材料核：2.56996<D<2.57000、reach≥.257002、det DP>.6291411；完整C²全球逆图已证明。有限Gram仍.00391116850。新2396六接受至.00388128036，须独立重付几何/P；1e−6和原容差精化仍未解。58e帽缘斜率为负，不触发R1306正斜率前提。
+[R1315](results/R1315-repaired-normal-tube-and-global-material-chart.md)已付7e1全152+152几何及805×256材料核：2.56996<D<2.57000、reach≥.257002、det DP>.6291411；完整C²全球逆图已证明。有限Gram仍.00391116850。新2396六接受至.00388128036，已由[R1316](results/R1316-certified-wide-2396-shoulder-and-global-material-motion.md)独立重付几何/P：2.56922<D<2.56926、reach≥.256927、detDP>.6291157；整域1e−6和原容差精化仍未解。58e帽缘斜率为负，不触发R1306正斜率前提。

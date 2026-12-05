@@ -108,3 +108,48 @@ $$
 |c9e73f4a_refined_bound.cpp|8218|e6eb76348bf58921b94cf52f4c00892f45d2f048f25e69a8bbb3af115cd4def0|
 
 工作流visible-larger-c9e73f4a-wide-shoulder.yml（6393B，c6ab35ac3ad57c5f52920269a4177dfb035752c51daa56d95cf80699c18b2abf）和visible-larger-c9e73f4a-transport-geometry.yml（8263B，05f232bf57f9601fa8620d5bf9361d83f3035b9b03ce50e92d1521866bf77b38）分别运行新真实纠正和已定位的严格失败复现；完整路径均在.github/workflows。实际依赖固定为父NumPy2.3.5/SciPy1.18.1/OSQP1.1.3及Clarabel0.11.1。旧两工作流只按本提交标记跳过冷重跑，其原输入与入口保持。根全文审新增源/工作流及仅两处shared hook，核全部真实父身份；正式新结果继续收取。
+
+
+## Formal414c exclusion and actual six-step wide continuation
+
+The failed414c thickness proof was reproduced by [47467668780/job145508392194](https://github.com/Rogerhu12/math-research-public/actions/runs/47467668780/job/145508392194), sourceab2a38c65f30418cacf0005dc19d44710857fbaf. Artifact15908884752 is1173364B, ZIP SHA25654538fc73d8a57e03b2fbbe80f9c7c91390915c4efa62d9390b18709031df69d. All152 diameter pieces passed (40578 tested,39745 leaves,depth7), giving2.56996<D<2.57000. The strict negative curvature pencils have upper bounds−3.1576358185623499e−16 at cutoff3.89112807 and−5.6479521747550687e−13 at10/2.56996. They independently reproduce D max|κ|−10>108736943/2500000000000. The exclusion concerns that complete414c state only.
+
+|formal failure output|SHA256|
+|---|---|
+|physical.packet|2065f87ffc516746ba67178bb580c744abf7bcf5e00ecf6ff7aeb3e324beaa23|
+|point.log|3b3e1ae8ce5a2a0a0247b485cc49f7507c303f027047f806291fd847c4263a4c|
+|inputs.json|5070c2affed93d20e30ca04a3092c7f54ab09351f94c6f794e373c0e9a4cce82|
+|packet.json|632e393ff5322fb1330f2b218e10e203a7bcfe8edd27b7f6bf0d48a04c653d03|
+|diameter.log|afa0d624c6b5a89eeea279ca2056c4e5d6e9db93c9a34fa3e03310ad09e359eb|
+|verified.json|ef2d6f3a039459bf8f7504d527e241ac0b800ef559a0b894a5f6c44915d44524|
+
+The distinct wide-shoulder continuation completed in [47467668839/job145508392626](https://github.com/Rogerhu12/math-research-public/actions/runs/47467668839/job/145508392626), at the same sourceab2. Artifact15910807668 is409008B, ZIP SHA2561224aebc7c500bf89ccc515ab16fbf524764901399ade03a40b4820f44b0fa35. The root read all35 scientific rows and all11 output hashes. It preserves the full58e target,7add anchor and original nonzero14845 carrier. Six actual accepted steps were:
+
+|stage|accepted multiplier|finite fixed-g spectral peak|complete state SHA256|
+|---|---:|---:|---|
+|wide 1|0.04|0.003907905256616592|c43082e995cb2a30afe35e13f3b70c5f88538274ff6764576588560d28afedb2|
+|wide 2|0.04|0.0039071525750029815|e1ffe8b67cc4a64e94082be2d74192ac57b6f9d018d6cff61554611600e99e25|
+|wide 3|0.04|0.0039061041311097187|ca2d4cb082632f0e3c63f1792431de1e399cc47fe4ea20bca527879710849b9e|
+|wide 4|0.1|0.003904464743621982|e46a0c2d1bcb08829f9afa3275ec6f0443ec08eb45bab855b00ef50b6cf0e28c|
+|wide-refined 1|0.04|0.0038994956885983843|042b593906972e0358815f02236a3a7dae45ebda97dafed5b6ab585db30ffb12|
+|wide-refined 2|0.2|0.0038812803557163756|2396da47dba8eba60c2ab6ca752fd7c8f18b5a159e8d1d80b24c203e0463334f|
+
+The actual10→12 material enrichment copied all six jets within2.220446049250313e−16 and changed the Gram readout by6.096739866429113e−16. It retained the identical physical object and target before taking two further physical steps. Both final4880/4886×253 surveys peak at(.2284090909090909,0), with .0038812803557163756, and sampled Jacobian minimum .6741847167203571. The192 physical phase cases give .003807699415839045, target covariance1.8399974617492286e−12. These final survey peaks already convert each physical-normalized eigenvalue λ to abs(λ/(1+λ)), so are target-g relative scores, not raw conic epigraphs.
+
+The final finite geometry readout was Dsample2.5692389464298633, κDsample9.999466422098246, max|κ|3.8919955016224557 at(.08923911051063052,.11802316506648582), and a finite chord-radius ratio .10003207556938412. Those samples alone did not prove reach. The subsequent complete **new-world** diameter, normal tube and805×256 material-map computation is now proved in [R1316](../results/R1316-certified-wide-2396-shoulder-and-global-material-motion.md): 2.56922<D<2.56926, reach≥.256927, detDP>.6291157. This uses neither the failed414c tube nor the7e1 certificate as a substitute for actual evaluation.
+
+Each of the six cut-exchange solves reached its20-round cap while still discovering87–102 geometric rows near its final rounds. Their final whole-work predictions .00404–.00463 were above their active epigraphs; the first returned Solved and the next five AlmostSolved. These are finite linearized solve statuses. They are not certificates of a converged whole-domain minimax solution. The original side constraints, physical candidate line searches and changed peak locations explain the small accepted multipliers. The new route adds independent Cartesian directions and continues from the real2396 state.
+
+|complete wide output|SHA256|
+|---|---|
+|states/wide-refined1.json|042b593906972e0358815f02236a3a7dae45ebda97dafed5b6ab585db30ffb12|
+|states/material-transport.json|14845cc8b23487bfa6d81c200343b61fd450377dca737b59e6fd8939ea0652d7|
+|states/wide-final.json|2396da47dba8eba60c2ab6ca752fd7c8f18b5a159e8d1d80b24c203e0463334f|
+|states/wide-refined2.json|2396da47dba8eba60c2ab6ca752fd7c8f18b5a159e8d1d80b24c203e0463334f|
+|states/state-model.json|3f64e99b4daeb7a21111dbb6e5ee0817c8f65648a9ee190d9790925d33fb0727|
+|inputs.json|586e170039518a51e967b2d81bb70ea5c6aa9525952a0535714b28a702b025e8|
+|states/wide1.json|c43082e995cb2a30afe35e13f3b70c5f88538274ff6764576588560d28afedb2|
+|states/wide3.json|ca2d4cb082632f0e3c63f1792431de1e399cc47fe4ea20bca527879710849b9e|
+|wide.jsonl|dcebcd1d83cf58e4f40ce6745fddeea9c66ef3c421789bf51dce5803c165a8b4|
+|states/wide2.json|e1ffe8b67cc4a64e94082be2d74192ac57b6f9d018d6cff61554611600e99e25|
+|states/wide4.json|e46a0c2d1bcb08829f9afa3275ec6f0443ec08eb45bab855b00ef50b6cf0e28c|

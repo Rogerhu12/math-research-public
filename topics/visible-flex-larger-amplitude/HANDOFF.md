@@ -92,36 +92,32 @@ d57bd1647e5634849c822c2269684003c181a083,
 b9a0939d2f311f3147f9b5125a851acb6f289572,
 85b7e2079be5987d269de2f4f314a186d612325e。
 
-此前CLI00ef11ec1a7dae1e9f0dc29724fbb903dd36827f；本批非快进继续真pull/rebase逐次核规则再推，失败候选不计发布。根15：完整源码/参数/run/SHA留题内，生成数据只工件；题<200000000B、H<10000B。容量去重均可逆，科学内容不删，详log。完整旧科学责任由[原H](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)、[open](open.md)及[接手实读](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)保留。GLOBAL持续检查全局缺口。
+## 当前已付与尚欠
 
-## 当前真实输入与解算
+- **主态2396**：完整身份2396da47dba8eba60c2ab6ca752fd7c8f18b5a159e8d1d80b24c203e0463334f，固定g为58e84798d9deebccd08a8730ee0c3e7e1c1ef11b10f4c0dfc09f98e5519ec686。原7add锚及14845非零carrier完整保留。[R1316](results/R1316-certified-wide-2396-shoulder-and-global-material-motion.md)已独立付全152+152几何与805×256材料核：2.56922<D<2.56926，reach≥.256927，detDP>.6291157；强C²全族的δmat>.51840466>.20177D和δE>0已付。两有限网相同固定g峰.00388128036，**整域1e−6及原容差精化仍未解**，不得借几何付度量。
+- 真实六接受来自47467668839/job145508392626/art15910807668；完整35行/11SHA及旧414c正式严格失厚回执在[transport](notes/2026-12-05-c9e73f4a-fixed-metric-transport.md)。2396的连续几何/P是其自身实际新计算，所有源码/参数/原输出身份在R1316。
+- [R1315](results/R1315-repaired-normal-tube-and-global-material-chart.md)属较早7e1态，正式47471877628/job145522124967/art15911528944已success，304完整几何行和最终1296B材料图均返回。58e帽缘K斜率−27.8338，不触发R1306正斜率前提。
 
-基础真物理输入2228/2286的完整run/job/artifact与SHA在[接手实读](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)及各消费者；所有新世界须独立核验。
+## 正在解决
 
-- **固定g真柱全肩**：完整58e84798d9deebccd08a8730ee0c3e7e1c1ef11b10f4c0dfc09f98e5519ec686、原7add锚/14845非零carrier/guide全部继承。旧414c有严格Dκ>10的内结反证，见[实返](notes/2026-12-05-c9e73f4a-fixed-metric-transport.md)。[R1315](results/R1315-repaired-normal-tube-and-global-material-chart.md)的7e1a20f8742f45c6d6c69ab9486a6ae104bcd2c71393f8eb96f82f951d286904全152+152片实核2.56996<D<2.57000、reach≥.257002>.1D，完整805×256材料核det>.6291411；稠审Gram仍.00391116850。新宽肩47467668839/job145508392626/art15910807668六接受末2396da47dba8eba60c2ab6ca752fd7c8f18b5a159e8d1d80b24c203e0463334f两网.00388128036，根已读35科学行/11SHA；新世界全几何/P另核，正接独立纵向世界自由。R1315本地最终1296B全图回执已付；58e帽缘K斜率−27.8338，不触发R1306正斜率条件。公开全复核随本批发布，正式回执待收，不借旧证。
-- **原射线和保持旧腰二jet的路线已封存**：[全部实际回执/精确排除](notes/2026-12-05-c9e73f4a-equal-material-rays.md)。mixed峰约.006086；原射线47452750690的全114048盒及C²已付，但旧腰两轴精确K异号，所有从t³起的倍乘仍不能把腰当精确圆轨道，已取消此族自由A后继。旧47442378323仍在step9，必须收真实末态。
-- 旧exchange/Hamiltonian/mobile各真实失败、通过边界和全部run/SHA仍由[压短前完整H](https://github.com/Rogerhu12/math-research-public/blob/28073537d908bf87be980322532bf77ad2a09fec/topics/visible-flex-larger-amplitude/HANDOFF.md)及所链完整notes保留，均已读，不重跑相同输入。
+主线沿2396加入三分量Cartesian自由，native图中固定完整T=DPᵀdiag(A²,R²)DP及原P，保真Γ柱/腰/帽邻域不动；首144列由全局M6/M8诊断选角模，正取真实新步。独立8轴+低秩材料试步未通过密网，峰从训练点移出，未记为接受。最终survey已有λ/(1+λ)转换，报告的是目标g谱，不能再二次转换或混用训练epigraph。
 
-## 已证范围与完整既有责任
+原Γ8f79全参考Cartesian后继继续保留；625→1441的正式旧主值回执见[whole-volterra](notes/2026-12-05-c9e73f4a-whole-volterra.md)。新Cartesian核已修正低角网截谱，保持原417源世界，真实6jet跨格与父16字段均已核同；待发布正确观测的独立续算。GLOBAL持续检查全局capacity/有符号Gauss矩、固定g与几何的联合缺口，不把有限数值排除写成定理。
 
-[R1311](results/R1311-strict-thickness-diameter-and-visible-material-motion-on-the-2228-sphere.md)付原2228+三标的宏材料/像差/全时厚度，不能转借新世界；[R1312](results/R1312-a-positive-width-exact-product-collar-on-the-certified-2228-sphere.md)付同Γ帽的正宽真柱；[R1313](results/R1313-scalar-gauss-residual-controls-a-closed-cartesian-shoulder.md)付两端真矩下F控制的闭世界转移，小F未解。所有严格数/公开回执及旧R1305–10范围见原正文、[根索引](results.md)、GAPS，不取消原责任。
+旧47442378323/job145423142051仍在step9，必须收其实际末态。原射线及保持旧腰二jet的族已由腰K异号排除精确圆轨道，不重跑；完整失败范围见[equal-material-rays](notes/2026-12-05-c9e73f4a-equal-material-rays.md)。
 
-[本批压短前完整H](https://github.com/Rogerhu12/math-research-public/blob/dc54b9f818fa228955091f3148e940149e78514d/topics/visible-flex-larger-amplitude/HANDOFF.md)逐项保全部慢势/bf5e/全谱Gauss/Bonnet及R1292–1303原责任、各已读note/run/job/artifact/失败/未知；只合重复导航，不取消任务或重跑旧输入。open和GAPS全部未决继续有效。
+## 既有证明与完整责任
 
-执行器断续失效；根8/17普通expected-head API保存不计pull。恢复即真pull/rebase，逐次两README无差异的全读号均留上方；非快进持续拉后再推。
+R1311付原2228宏材料商/像差/厚度，R1312付正宽真Γ柱，R1313付真两端矩下Gauss残量到闭Cartesian肩的转移，R1314付真rolled帽有符号端值及椭圆面积缺额>.22438；各自范围、证明、输入与未付条件见[results](results.md)。这些结论不代替当前同一世界的共同g精化。
 
-## 接着实际解决
+此前R1292–1310、慢势/bf5e/全谱Gauss/Bonnet、exchange/Hamiltonian/mobile及所有旧失败/未知的完整责任仍由[原接手H](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[全几何前H](https://github.com/Rogerhu12/math-research-public/blob/dc54b9f818fa228955091f3148e940149e78514d/topics/visible-flex-larger-amplitude/HANDOFF.md)、[近期完整H](https://github.com/Rogerhu12/math-research-public/blob/28073537d908bf87be980322532bf77ad2a09fec/topics/visible-flex-larger-amplitude/HANDOFF.md)及所链notes保全。[open](open.md)、[GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)全部未决有效，不删除任务。
 
-沿R1312真Γ柱联合整肩世界和新g，冻结全部物理输入后真精化。原Γ主值正式47466672013/job145505074883/art15909443200：625→1441、两层较密Gram .09965862889→.08463196662；末8f79b90b77fc33ce35650dd72d63c644f5053a0bea13d060268823b5e7f6d62d与同一全参考接真实Cartesian后继，完整回执见[两端肩](notes/2026-12-05-c9e73f4a-whole-volterra.md)。主线58e g仍接非零carrier，宽肩47467668839实际返回另逐条收验；不得借旧厚度。必须同一闭解付齐宏材料商、全时reach、像差、1e−6固定g精化和全材料网格；径向有限D/κ/法弦仅数值读数。
+## 同步补记
 
-## 全肩有符号核与同步补记
+真pull每次两README无差异的全部读号留上方；03:08 UTC恢复后CLI真pull/rebase推R1315至51410fca486895ec84325e50447fc7c582f91b78。03:18 UTC又offline；根8/17 expected-head普通API保存不计pull，恢复继续真pull/rebase，非快进循环拉后推。
 
-[R1314](results/R1314-rolled-cap-endpoint-signed-work-and-actual-shoulder-audits.md)付真帽面积端值、椭圆缺额>.22438及局部正负例；两实际场平均Gauss余量仍.0586605/.171612，未解全肩。完整四输出、原证明及全部身份见正文。
+离线API读号（非pull，两README逐次无变）：717ca4500a81d35c93052f0028710c3e16f31568、806a8a2cfdcc9d9d761b727efc17637a2b38b030、786958187092fa81543c4acf8b81fbd9e3d51929、de05e3114664b763efdd1bd18f78073d5e9f8309、5c0494706d3f86e13732e5a580c6aacbc3fb4a45、4fc1ad62dc33f3145477aeb8b69655ed7f62f18b。
 
-执行器曾offline的API核（非pull，两README无变）：717ca4500a81d35c93052f0028710c3e16f31568、806a8a2cfdcc9d9d761b727efc17637a2b38b030、786958187092fa81543c4acf8b81fbd9e3d51929、de05e3114664b763efdd1bd18f78073d5e9f8309、5c0494706d3f86e13732e5a580c6aacbc3fb4a45。
+题<200000000B、H<10000B，生成数据仅Actions工件。容量整理详log；run48十中间报告普通移出main，完整源/参数/末态/历史SHA与重算命令见[保存清单](notes/2026-12-05-c9e73f4a-retired-run48-intermediate-outputs.md)。不改写旧提交。
 
-03:08 UTC终端恢复后的全部真pull/rebase号已入上方；R1315由CLI推51410fca486895ec84325e50447fc7c582f91b78，正式47471877628/job145522124967正在跑。03:18 UTC再次offline，根8/17 API保存，恢复继续真pull。
-
-根15仅移走run48的00–09可再生中间报告145151B；全源码/参数/最终两阶段/原结论不变，十整份历史身份和完整重算命令见[保存清单](notes/2026-12-05-c9e73f4a-retired-run48-intermediate-outputs.md)。
-
-API同步读号（非pull）：4fc1ad62dc33f3145477aeb8b69655ed7f62f18b；两README无变。
+API只读同步（非pull），两README未变：2d22bfa654e4f16f8198e7baa9d295d1a6691580。
