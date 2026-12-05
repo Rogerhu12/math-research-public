@@ -13,7 +13,7 @@ import receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d as archives
 branch, radial, center, cp, require = side.branch, side.radial, side.center, side.cp, side.require
 ENTRY = Path(__file__)
 REG = ['parameters/fold_a90_minus_one_percent_original_G5_93_upper_wing_4f20805d.json',
-       '101e66adce49abfeb817794034c981a939d3f16f472b44ec3cf3aec6ce16987ad']
+       '101e66adce49abfeb817794034c981a939d3f16f472b44ec3cf3aec6ce16987a']
 ROLE = 'section-021'
 MINIMUM = 'force-minimum-1'
 
