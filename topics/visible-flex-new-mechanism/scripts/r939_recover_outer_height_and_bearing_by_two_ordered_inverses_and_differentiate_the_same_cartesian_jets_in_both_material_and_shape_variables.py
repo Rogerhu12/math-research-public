@@ -53,7 +53,7 @@ class Outer:
         if (upper<=lower).any():raise ArithmeticError('Two physical endpoint heights cross at a normal angle')
         l=t<=lower;h=t>=upper;mid=~(l|h);H=np.empty((6,n));C=np.empty((6,n));zc=np.empty(n)
         if l.any():H[:,l]=p.raw.left.section(t[l],u[l])
-        if h.any():H[:,h]=broad.PolarCenter(p.raw.right,0.).section(t[h],u[h])
+        if h.any():H[:,h]=type(p.right)(p.raw.right,0.).section(t[h],u[h])
         outside=l|h
         if outside.any():
             c,q,_=cm.center.offset.offset_data(H[:,outside],-r);C[:,outside]=c;zc[outside]=t[outside]+r*q
