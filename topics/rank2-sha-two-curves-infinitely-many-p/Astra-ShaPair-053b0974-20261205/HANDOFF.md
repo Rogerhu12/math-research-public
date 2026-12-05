@@ -63,13 +63,15 @@
 
 - [R45 joint jets](results/R45-supplement-joint-native-translation-jets-of-the-entire-primitives.md)：所有原平移导数列有定量首jet界，保type gap、真实稀池和双尺度log y；原arch界省去旧Σn log(L+1)清极成本。native Smith、同一非零minor及跨位移动分母净预算仍开。
 
+- [R44 beta正模型](results/R44-supplement-one-integral-positive-beta-model-for-the-entire-prime-window.md)：同一degree N/8+O(1)的有理正G_N在全窗每p整、保两原H modp⁴；Gaussian/Radau保奇偶共振。其char0 Hankel rank q、modp恰q_p是先验，仍需原bad额外rank；共同den/height exp(O(N))已付。
+
 当前主攻R45真实整函数的共同jet与全位预算；R44同conic两端与惰p路径并行。母R37已付MW反对称高度；所缺仍是原全通常Selmer余商/原读数的跨p非消失。
 
 ## 实际同步与规则
 
 两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18、06:41、07:12、07:38、08:09、08:37、09:09重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: 816bec162af2258ebcb7f6768e1eb2ec34e1597a
+- public_read_commit: 630186470a2942e98edba5ff71b8a16e5b833518
 - private_read_commit: c14e2c5dcd78ff821334bd2ec02dc432c02769f2
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2

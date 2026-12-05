@@ -543,3 +543,11 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 完整证明：[joint jets](results/R45-supplement-joint-native-translation-jets-of-the-entire-primitives.md)。A中m个不同b∈[y/2,y]、j1/2及全部0≤a≤L的真实formal translation columns，与常数共同有统一首次非零jet界 C N B log(2NB)（两深另乘log(2y)），N=2L+2，B保归一Gaussian相邻type间隙倒数和。证明用每块原theta除quasi-period后的整点插值、全活跃包络及双尺度三圆，未把定性type分离代替定量界。原稀池可同时取S_j≪m²log(2m)log y，保原coverage/lcm。真正系数界为exp(C(n+L+1)) b^(−2jn)n^(−n)，同row minor因此省去旧清极的Σn log(L+1)成本；但原(b^(2(n+h))−1)^j、row换坐标和native Smith均未被免除。μ的i不变性允许〈b,i〉真生成units，不允许未生成的b冒充eligible。
 
 根端全文逐步复核二维greedy packing与Lagrange分母、逆Taylor三角卷积、坏phase面积、含inactive竞争者的完整gap预算、两深三圆及真实Cauchy系数界；global独立完整审查通过。补入μ的[i]不变证明及full slope list措辞，未更改数学界。
+
+## 2026-12-05 09:19:05 UTC：R44 p整positive beta共同模型
+
+## R44：全窗同一p整positive beta模型，degree N/8+O(1)
+
+完整证明：[真正beta窗口模型](results/R44-supplement-one-integral-positive-beta-model-for-the-entire-prime-window.md)。Pfaff把原两sector及所有u,γ保留为同一β(1/2,3/4) Stieltjes M的原系数测试，全部半幂和标量写明。对N/2+2<p≤N，s=(p−ε)/4，局部q_p=ceil(s/2)；s偶用真实Gaussian、s奇用包括零原子的Radau，精确只读μ₀…μ_(s−1)。beta及shifted Hankel行列式逐因子证明其p-unit，避免误读split共振μ_s。用全p⁴系数CRT及dyadic Chebyshev小扰动，得到同一有理G_N=A/D，degree q=ceil((N+1)/8)，全部系数共同den/height exp(O(N))且在每研究p整；char0为q个正实节点正权，所有原H modp⁴保真。同一个无限Hankel在char0 rank q、每p rank恰q_p。这是每p先验rank，尚非原bad条件迫出的额外亏秩。
+
+根端全文核Pfaff残数常数、beta determinant的Vandermonde证明、奇s Radau零节点、每因子<p、CRT模数和dyadic误差、Chebyshev四分角interlacing及全部四位原标记。修清CRT numerator模P_N的措辞。较弱N/3内部草稿由此替代，未将先验rank重复计入坏素数收益。
