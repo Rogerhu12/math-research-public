@@ -82,3 +82,28 @@ $$
  A-4t_0d'+2t_0^2d\le(K_+-K_0)\lambda^2d.
 $$
 Indeed, the omitted term $2(d'-t_0d)^2/d$ is nonnegative. Taking $t_0=d'_{\rm old}/d_{\rm old}$ gives equality of both the value and the first variation at a chosen positive old field. These true finite-amplitude restrictions on $d$ can be included with (2), the hard collars, and the modulus equality in a single convex calculation. They constrain the target curvature. The spatial second form and the Gauss–Codazzi compatibility of the candidate immersion on this target require their own tests.
+
+## Every registered terminal angle attainable under a given shear bound
+
+The fixed foliation also gives a test independent of both radial coefficients. If (1) holds, the angle between the covectors $dw,d\theta$ in the physical cometric obeys
+$$
+ \frac{|\langle dw,d\theta\rangle_I|}{|dw|_I|d\theta|_I}\le\varepsilon .
+$$
+They are orthogonal in the reference cometric. In the reference-orthonormal frame the physical cometric has condition number at most $(1+\varepsilon)/(1-\varepsilon)$. For positive eigenvalues $l,h$, the maximum absolute correlation between the two coordinate covectors is $(h-l)/(h+l)$, by rotating the eigenframe; the maximum is at a rotation by $\pi/4$. With $c=-F/G$, $d=[\varepsilon/\sqrt{1-\varepsilon^2}]\sqrt D/G$ this gives the shear condition
+$$
+ |\theta_w+c\theta_u|\le d\theta_u,\qquad \theta_u>0.               \tag{5}
+$$
+
+Suppose $0<\varepsilon<1$ and the cylinder coefficients have two continuous derivatives. Fix both boundary label lifts, with positive derivatives, and let $f=\theta_R^{-1}\circ\theta_L$ on a common lift. Integrate $U_\pm'=c(w,U_\pm)\pm d(w,U_\pm)$ from $U_\pm(w_L)=u_0$. Then the full endpoint condition
+$$
+ U_-(w_R,u_0)\le f(u_0)\le U_+(w_R,u_0)\quad\text{for every }u_0   \tag{6}
+$$
+is necessary and sufficient for a smooth positive angular registration satisfying (5), with regularity inherited from the data. If a constant terminal phase is free, use $\theta_R(U_-)-\theta_L(u_0)\le\delta\le\theta_R(U_+)-\theta_L(u_0)$ at every $u_0$, using the convention $\theta_R(f)=\theta_L+\delta$. The same real lift of $\delta$ must work throughout the circle. Open hard collars with prescribed angular fields are first checked directly against (5); the free strip has their induced end traces. Matching additional transverse derivatives of those traces needs its own construction or a collar with strict slack.
+
+For necessity, $\theta$ is nonincreasing on the minus trajectory and nondecreasing on the plus trajectory. For sufficiency write $U_s'=c+s d$ for constant $s\in[-1,1]$ and the same initial condition, with the right side evaluated along the trajectory. For fixed $s$, the initial-value derivative $A=\partial_{u_0} U_s$ is positive, $A(w_L)=1$. The parameter derivative is
+$$
+ \partial_s U_s(w)=A(w)\int_{w_L}^w d(v,U_s(v))/A(v)\,dv .
+$$
+It is strictly positive at the terminal end. Condition (6) therefore determines a periodic $s(u_0)$ taking the terminal solution to $f(u_0)$. The implicit function theorem applies also at $s=\pm1$ by extending the parameter slightly for the proof. Along the chosen family the actual initial-value derivative is $A[1+s'(u_0)\int d/A]$. The bracket is monotone for each fixed $u_0$ and has positive end values $1$ and $f'(u_0)/A(w_R)$. Each interior circle is a degree-one diffeomorphism. Its inverse transports $\theta_L$ and gives (5). At zero tolerance $d=0$ and the unique transport by $c$ must match the required terminal registration.
+
+This equivalence concerns shear. Given both complete radial profiles, (2) still checks both absolute stretches. Conditions (5) and (6) identify a radial foliation whose shear fails even when the two profiles, full angular lift and common terminal phase are all free. A read on sampled or interpolated geometry needs an enclosure on the true characteristic transport before it yields an exclusion for the continuous surface.
