@@ -8,7 +8,7 @@ $$
  R_n^\sharp=(1-7^{-Bn})^4 R_n .
 $$
 Take $\alpha=1$ for $B=24$ and $\alpha=\sqrt{-3}$ for $B\equiv6\bmod12$. For $s=2d$ use rows $u\le n\le N=u+s-1$, $u\ge1$, and the following two blocks
-$
+$$
  R_n^\sharp x_k^n,\qquad \alpha^{Bn} P_n x_k^n,\qquad
  x_k=k^{-B},\quad y_k=k^B,\quad 1\le k\le d.
 $$
