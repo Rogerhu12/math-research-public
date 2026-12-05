@@ -244,3 +244,5 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 2026-12-05 15:53 UTC｜[双帽全图势](notes/2026-12-05-47538533565-sixty-anchored-circulations-detect-position-incompatibility-and-a-single-physical-step-reduces-the-edge-error-on-five-spindle-layouts.md)，47538272138首边停；47538533565实得60势、3个有限模型与1/64物步，五网真实边误均降，空间峰及两号管仍失败。
 
 2026-12-05 16:02 UTC｜[用真实闭路载荷改变整张旋转场](notes/2026-12-05-47539107317-changing-the-whole-spindle-rotation-by-its-binding-circulations-halves-the-position-obstruction-on-the-working-graphs.md)，47539107317四步把工作图最坏分量 .133492 降到 .068781，两独立图降到 .061118/.078509。实际闭面的同一度量误差仍约 .185，两号法球和主曲率尚未通过。
+
+2026-12-05 16:17 UTC｜47540372047/47540045443。[20图的整三维位置周期](results/R939-one-balanced-vector-flow-encloses-the-joint-three-dimensional-spindle-position-error-on-each-of-twenty-anchored-graphs.md)以整流和有向原始解夹住最优量，全宽<3.32e−9；[十二个有限空间模型](notes/2026-12-05-47540045443-two-finite-physical-spindle-steps-reduce-the-fixed-metric-error-on-all-five-layouts-and-increase-both-held-bending-peaks.md)两取，五网真实固定g误 .182910/.182811/.183500/.184174/.183790，两独网弯曲/球穿反升。下一改上帽实际刚姿与真实接带。
