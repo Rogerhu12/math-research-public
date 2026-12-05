@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r939_fit_one_general_spherical_metric_in_global_two_pole_coordinates_while_moving_both_caps_and_the_complete_arms.py",
-  "source_git_blob": "25139fa11fa283915ca32e38942440953e0a39f0",
+  "source_git_blob": "3dac5334e74a2d9757f487cfc27b32e2a473d224",
   "dependency_blobs": {
     "scripts/r938_distribute_the_true_bishop_bend_through_both_arms_and_move_nonround_sections_on_the_entire_sphere_movie.py": "04c628e8cf55a02ce2ec1d614e5b077c0f801fc5",
     "scripts/r938_deform_bent_spheres_with_a_fixed_polar_metric_area_and_distance_and_a_balanced_positive_gauss_measure.py": "f027adbe0a1fb08a15b9af85d680a46c7f79e009",
@@ -101,5 +101,16 @@
       26
     ]
   ],
-  "scope": "Restore precisely the completed two-spindle-and-whole-bridge shape, without repeating its angular-arclength optimizer. Derive two actual coordinates per time by an elliptic problem on the whole punctured sphere with analytic polar extensions. Select one generally nonrotational positive metric on those shared material coordinates. Fit two independent true spatial directions (29 physical columns combined over two optimizations) with the full Galerkin shape response, the two pole-fixing coordinate constants and the common scalar. Compare every metric eigenvalue on independent 17-time layouts without refitting. For the stored continuous cubic-in-time maps, bound the full determinant by rational splines and Arb trigonometric enclosures. Export the initial, final and seven intervening actual complete Cartesian worlds with both common material derivatives at 2867 points and both regular Cartesian pole jets. Absolute volume, collision, principal curvature, original diameter sample and material chord/RMS witnesses concern the new physical shape. The spatial figures are numerical unless an additional continuous physical enclosure is reported."
+  "scope": "Restore precisely the completed two-spindle-and-whole-bridge shape, without repeating its angular-arclength optimizer. Derive two actual coordinates per time by an elliptic problem on the whole punctured sphere with analytic polar extensions. Select one generally nonrotational positive metric on those shared material coordinates. Fit two independent true spatial directions (29 physical columns combined over two optimizations) with the full Galerkin shape response, the two pole-fixing coordinate constants and the common scalar. Compare every metric eigenvalue on independent 17-time layouts without refitting. For the stored continuous cubic-in-time maps, bound the full determinant by rational splines and Arb trigonometric enclosures. Export the initial, final and seven intervening actual complete Cartesian worlds with both common material derivatives at 2867 points and both regular Cartesian pole jets. Absolute volume, collision, principal curvature, original diameter sample and material chord/RMS witnesses concern the new physical shape. The spatial figures are numerical unless an additional continuous physical enclosure is reported.",
+  "recovery": {
+    "run": 47481962441,
+    "job": 145554738937,
+    "partial_artifact": 15916379927,
+    "partial_sha256": "c25630b368b260cd15943476d425feeedc464b9970030cc2e133a24fbc98a512",
+    "completed_nine_coordinate_solves": 1,
+    "saved_new_material_fields": 0,
+    "completed_reference_fits": 0,
+    "completed_new_physical_steps": 0,
+    "reason": "The original one-dimensional cap profile received a rectangular full-angle array on the first evaluation. Its indexing failed before the first common tensor or any physical step. The partial artifact contains only a 443-byte archive receipt. Restore the same nine short Galerkin solutions, checkpoint them before the true reference evaluation, flatten-and-reshape radial evaluations and retain the final physical I, coordinates, J and two-ended matrix for the adjoint."
+  }
 }
