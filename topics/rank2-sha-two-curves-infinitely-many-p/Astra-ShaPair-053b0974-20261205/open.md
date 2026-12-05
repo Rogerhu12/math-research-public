@@ -200,3 +200,8 @@ R30补篇已把两个固定RR修正化为成对简单有理式，并给整第一
 ## R32：原完整反圆分方向的乘积推送
 
 已把原ν⁻的CW坐标精确化为ρ_g上(ℓ(a)+ℓ(v))²积分，亦是z=av的真一变量measure二次矩。其finite cell为完整cyclic slope primitive trace的一次DFT，不能丢某些slopes或pC_s subtraction。需要这个实际原矩对无限研究p非零。母R37/4ec5 R9已付反对称MW高度j_p≠0，缺的是无预设通常Sha有限时由该块到此实际Katz读数的比较；不是重新证明MW非零。
+
+
+## R33：完整卷积与原角行列式之后
+
+原M(−1)、M(−2)的三个槽和全部卷积已经合并并保持四位；同一first shell有精确满秩角矩阵乘各自原moment。尚须将这些真正native因子接入同一个特征零对象并支付它的实际全部极点、分母及高度，才可据产品公式排除无穷p深消失。首层重新选择的n×n trace矩阵不能直接等同固定Taylor Hankel阵，所有partial sums/其他Teich角也不能单独继承原总和深度。当前另研究含全角的同一窗口fixed rational determinant。

@@ -290,3 +290,10 @@ root与original_cycle独立逐行核global的48e6d8189bda53bdfb7b7eae75c4b01427c
 R30无frame补篇已推19a4dfeab90669647b4d403a8564194a5186beda，#85 7432282634。本轮直接读母R37 blob4a081d2cad7b7739703f0985eb81c7b16b6d31e4全篇，复用其MW反对称非退化及明确Selmer余商限制；root和lit的初始检索仅得单点Bertrand，找到这个已登记双点证明后立即修正工作范围，未发布‘j_p未知’断言。
 
 增量读Calonge Fabregat arXiv:2611.09192v1（https://arxiv.org/pdf/2611.09192），Theorem A/B的Sha有限和detH非零前提、§5.1(H5)c₂≠0逐项核实，复用母题既有scope审计，无新黑箱。Agboola–Howard已刊Appendix A的Bertrand单点陈述与odd-sign tower范围亦核原文；未转到原rank2全Selmer。
+
+
+## 2026-12-05 05:34 UTC：R33 全σ卷积与两个原角行列式
+
+root完整核lit草稿f12f48084b5c991c3ca4136e1f451b5542ed702d；global独立全审通过。特别逐项核两次反演、S的σ归一、τ^m=p有限composition权、h≥4误差及唯一共振、全Fay积分端点、两种primitive的真正torsion取值、Lucas满角矩阵和两个Taylor阶乘。主目标仍未证。
+
+R32已推5ca695110a558b7567a3eea412a00a374de25699，#85 7432424894、#84 7432425047、#86 7432425196。05:24及本轮05:32 exec连接仍502，真实双库pull待恢复；本次以最新HEAD检查公根与题面blob均未变。继续核已刊Finis同p μ不变量原文及Lapid–Rallis；BHKO2408.13932当前只核到预印本，不把其未完整内证部分作黑箱。

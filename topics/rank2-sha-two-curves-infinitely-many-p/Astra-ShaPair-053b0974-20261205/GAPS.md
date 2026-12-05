@@ -229,3 +229,8 @@ R30补篇以Miller/ζ addition精确给c=β²Y(P₁) modπ，原Teich carry对�
 [L] reciprocity用degree L²、微分L，完整θ(p)=1及G*=−N g([N/f₀]·)给准确1/L自对偶。P_m导子缩放和Q_m相反轴[p]标量互逆，Weilδ各层兼容；r^mB的两维邻层推送是同一个测度。primitive formal边界是1−ε/barπ，投影f→g对两principal权同除barλ√d。因此mixed负号确使原ν⁻读正(x+y)²。raw表非PSD仅排一种未付positivity，不排其他真实signed Gram。只在全product-pushforward原方向继续。
 
 文献scope复核：母R37 blob4a081d2cad7b7739703f0985eb81c7b16b6d31e4已用第三类互易及AST付j_p≠0；4ec5 R9/a091 R45已接到两原曲线。它允许通常Selmer存在额外正交部分，故不补全体Selmer上界。Calonge 2611.09192v1 Theorem A/B直接假Sha有限，§5.1(H5)直接假c₂≠0，不将其声明转为无条件非零定理。
+
+
+## R33：两次反演、四位权与原角投影
+
+y=tC^(−1/m)=z exp(−pS/m)，二次Lagrange后的系数因子为(−4)^−in/(im+k)。取τ^m=p，有限区间τ⁻¹Z(τt)及逆composition整；S权≥0，I^(k−1)f⁰权≥(k+3)/m，故h≥4在im+k−1系数估值≥5−i，扣唯一共振仍保四位。Fay的端点f′不可丢，k=2须独立第一变量先积分再取对角。connected torsion上只在真t变量以收敛Coleman primitives求值，不能把z(T)=0代入复Taylor级数。Lucas给D₁=−Σxʲ/j、D₂=Σ−2n xʲ/(j(j+n))，n个系数全部unit；这是实际角trace阵的满秩，不是尚未证明的跨p共同minor。

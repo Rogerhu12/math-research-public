@@ -98,3 +98,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - [R32](results/R32-the-full-symmetric-fourier-table-and-original-anticyclotomic-reading.md)：实际双轴完整Fourier表有精确dual transpose和compatible二维测度ρ_g。原ν⁻=2a−b恰为unit×∫(ℓ(a)+ℓ(v))²dρ_g；乘积推送是全部primitive cyclic slope traces的一次DFT。保fixed old Gauss与mixed负号，未得无限非零。raw表总和零而有非零列和，不可当正半定Gram。
+
+
+- [R33](results/R33-complete-sigma-convolution-and-both-angular-determinants.md)：完整三槽变成S(z)=log(ρz/σ(ρz))的最多三次加法卷积，保所有in、共振、逆权及p⁴精度。固定带标记Fay式给真正双斜率有理核及原积分边界；两个四斜率primitive族精确读M(−k)Δ_k。全角矩阵Δ_k/p模π均满秩n，det理想准确含原moment的n次方；两族固定Taylor系数仍为原导数Hankel的阶乘重标，未证明跨p非消失。

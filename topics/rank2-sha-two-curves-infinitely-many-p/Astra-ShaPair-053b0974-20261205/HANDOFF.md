@@ -38,9 +38,7 @@
 
 - [R29](results/R29-fixed-hypergeometric-series-for-both-original-negative-moments.md)：固定H''=4t²及真Lattès denominator cocycle，给Aπ=[B exp(pH)]_<n modπ⁴；π有有理五位lift。以h₅,d归一后的两原负矩完整三槽均为有理D_k,d(p)，共振与四位保留。old处全Qπ用固定数Frobenius商，但不等于截断primitive槽的解析取值。
 
-- R28[精确主理想补篇](results/R28-supplement-exact-raw-robert-fitting-ideal.md)：p exp*和完整normal-basis resolvent均为整同构，raw(W)=Fitt⁰(Y_A)。Y_A含usual finite层dual，商为两个实际aux Frobenius有限项；scalar误差保留，非scalar两项为零。固定层等号仍无跨p浅度。
 
-- R29[全槽固定germ补篇](results/R29-supplement-complete-original-moments-from-fixed-one-variable-germs.md)：两原矩完整合并为固定G_{k,d}B^{i−k}(logB)^aH^b（i≤3,a+b≤3）在in的系数，保共振和B_n的p分母。无moving截断源，但logB/B逆仍在，不自动给D-finiteness或跨p共同minor盈余。
 
 - [R30](results/R30-complete-first-ordinary-etale-quadratic-digit-on-one-layer.md)：原opposite-study层的JLK/局部整格另核，不把Q≠p定理直接外推。完整首étale二次读数由第二层降到第一层，保M₀=M₁=0、全部tame标记及两个固定old修正G₁/G₂。四个固定Miller函数在≫X/log²X的研究p上给完整递推；另以固定chord/tangent和有限对数进位多项式给所有充分大ordinary p的加法递推。所得仍是原pure CW(a)首位，未证明无限非零，也不把CLS首位当额外独立读数。
 
@@ -50,13 +48,15 @@
 
 - [R32](results/R32-the-full-symmetric-fourier-table-and-original-anticyclotomic-reading.md)：实际双轴完整Fourier表有精确dual transpose和compatible二维测度ρ_g。原ν⁻=2a−b恰为unit×∫(ℓ(a)+ℓ(v))²dρ_g；乘积推送是全部primitive cyclic slope traces的一次DFT。保fixed old Gauss与mixed负号，未得无限非零。raw表总和零而有非零列和，不可当正半定Gram。
 
+- [R33](results/R33-complete-sigma-convolution-and-both-angular-determinants.md)：原两负矩全三槽经σ坐标给最多三次的完整Eisenstein卷积，积分Fay边界及逆权全保留。两个固定四斜率primitive族在原first shell分别给M(−k)乘满秩n阶角阵；特征零Taylor阵仍是原导数Hankel，未自动付同一个global minor的水平成本。
+
 本轮已核JLK已刊定理的v2完整Ω版本、Lim–Sharifi非flat derived change及原#53 R17全部raw标记比较；不以未刊加强作前件。正在研究固定超几何系数的完整原数字、étale层真实一/二次moment、全辅助first moment浅度与非flat多点权成本。主目标仍未证，持续研究。
 
 ## 实际同步与规则
 
-两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50:41及04:55:59重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
+两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: 3e80a3b1a9191c32ed409b6f4a5e55c1bc7dcf21
+- public_read_commit: 8ca7c1b9c63f777311312fd1bbf7718ebeece798
 - private_read_commit: 969c5c79b2a347444a15828fc1c998a3b5c6958f
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
