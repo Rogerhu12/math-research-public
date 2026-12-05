@@ -82,7 +82,7 @@ class Family:
         den=self.knots[idx+6]-self.knots[idx+1]
         derivative=np.divide(5*np.diff(cc,axis=0),den[:,None],
                              out=np.zeros_like(cc[:-1]),where=den[:,None]>0)
-        qmin=float(np.min(1-abs(derivative).sum(axis=1)))
+        qmin=float(min(1.,np.min(1+derivative[:,0]-abs(derivative[:,1:]).sum(axis=1))))
         amin=float(np.min(1-abs(coeff[4]*self.sf).sum(axis=1)))
         norm=float(np.hypot(max(value[0],value[1]),value[2]))
         return qmin,amin,norm
@@ -252,6 +252,25 @@ def loss(f,x,u,c,hard,want,shape_layout):
     return v,np.vstack((J,w*js)) if want else None,stats
 
 
+def admissible_step(f,c,step):
+    groups=[np.arange(f.sections[2].stop),np.arange(f.size)[f.sections[3]],np.arange(f.size)[f.sections[4]]]
+    answer=np.zeros_like(c);fractions=[]
+    for group,index in zip(groups,(2,0,1)):
+        def legal(t):
+            d=c.copy();d[group]+=t*step[group];b=f.bounds(d)
+            return b[index]<.994 if index==2 else b[index]>.016
+        if legal(1.):lam=1.
+        else:
+            lo,hi=0.,1.
+            for _ in range(26):
+                mid=(lo+hi)/2
+                if legal(mid):lo=mid
+                else:hi=mid
+            lam=.95*lo
+        answer[group]=lam*step[group];fractions.append(lam)
+    return answer,fractions
+
+
 def optimize(f,c,hard,path,report):
     spec=f.fit
     train=grid(*spec['work_grid'],0,spec['extra_stations'])
@@ -272,7 +291,8 @@ def optimize(f,c,hard,path,report):
                     curvature=float(np.max(abs(g[3]@probe-ks))/max(1,np.max(abs(ks)))))
             if max(fd.values())>.008:raise ArithmeticError('Real six-jet variation failed '+str(fd))
         ata=A.T@A;scale=np.maximum(np.diag(ata),1e-6)
-        step=solve(ata+np.diag(ridge*scale),-A.T@v,assume_a='pos')
+        raw=solve(ata+np.diag(ridge*scale),-A.T@v,assume_a='pos')
+        step,block_fraction=admissible_step(f,c,raw)
         attempts=[];success=False
         for factor in spec['amplitudes']:
             trial=c+factor*step;qmin,amin,mag=f.bounds(trial)
@@ -284,7 +304,7 @@ def optimize(f,c,hard,path,report):
                 attempts.append(dict(factor=factor,accepted=True,actual=actual));break
             attempts.append(dict(factor=factor,actual=actual))
         ridge=max(2e-6,ridge*.76) if success else min(1.e7,ridge*6.)
-        history.append(dict(index=iteration,old=old,ridge=ridge,accepted=success,trials=attempts))
+        history.append(dict(index=iteration,old=old,ridge=ridge,block_fraction=block_fraction,accepted=success,trials=attempts))
         np.savez_compressed(path,controls=c,fd=np.array(list(fd.values())),stage=iteration)
         report(history,c,fd)
         if iteration>5 and not any(h['accepted'] for h in history[-5:]):break
