@@ -105,7 +105,29 @@ def main():
     source = dict(center.run.__globals__, __file__=__file__, frame=source_frame, seed=restored_seed,
                   roots=SimpleNamespace(make_section_solver=solver), section=section, branch=branch)
     exec(compile(configured, __file__+"::measured_fold", "exec"), source)
-    branch.bound(branch.main, __file__=__file__, run=source["run"])()
+    solve = source["run"]
+
+    def solve_with_readback(a, plan, temporary):
+        try:
+            return solve(a, plan, temporary)
+        finally:
+            result = a.out / "connected_fold.json"
+            if result.is_file():
+                raw = result.read_bytes()
+                record = json.loads(raw)
+                keys = ("order","h_mm","C_mm","r_N","relaxed_r_N","k_N_per_mm","dr_dh_N_per_mm",
+                        "dk_dC_N_per_mm2","dk_dh_N_per_mm2","fixed_lambda_min","section_g_inf",
+                        "source_force_error_N","linear_h_C_resolution_mm","npz_sha256","x_sha256")
+                def public(row):
+                    return {k: row[k] for k in keys if k in row}
+                report = {k: record[k] for k in ("status","local_fold_h_mm","local_source_linear_h_envelope_mm",
+                          "source_h_relative_difference","source_h_pass_2pct","converged_critical_h_mm",
+                          "displacement_space_convergence_verified","side_validation_complete") if k in record}
+                report.update(connected_fold_sha256=archive_reader.digest(raw), connected_fold_bytes=len(raw),
+                              centers={k: public(row) for k,row in record["measured_centers"].items()},
+                              last_trial=public(record["trials"][-1]) if record["trials"] else None)
+                print("measured_fold_summary " + json.dumps(report, separators=(",",":"), allow_nan=False),flush=True)
+    branch.bound(branch.main, __file__=__file__, run=solve_with_readback)()
 
 
 if __name__ == "__main__":
