@@ -608,3 +608,8 @@ root在4b29612e全文中补共同Igusa周期列归一后的rank-one同余：s列
 ### R78 完整 divided differences 的额外量
 
 同一单位measure使det/∏(X_l−X_j)整；全bad时该商至少模pⁿ为零。非单位尾项通过高阶截止和Lagrange分母完整吸收，没有把误差直接丢弃。仅由本步骤保证的额外仍是n_p。Gabrielov给有效但很大的阶数上界；“存在非零minor”不能与假设最早s个允许阶数非零混用，也没有证明其真实height下界。
+
+
+### R78 同一矩阵的全位阶乘保底
+
+e86e0bc6证明的2s²log s来自实际完整ordinary moments及height-two parent GH参数，与bad hypothesis无关。固定m的aτ(odd m)常数可用，但依m的O项不可跨p当uniform；m>4也不等于首sector的m/2。此为真实整除下界，不是原det的所有赋值或height等式，更未给原usual首导非零。

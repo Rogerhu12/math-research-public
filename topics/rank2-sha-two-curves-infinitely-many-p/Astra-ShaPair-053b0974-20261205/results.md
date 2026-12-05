@@ -416,3 +416,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ### R78 补篇：有效共同 jet 窗口与原 Mellin Vandermonde
 
 [完整证明](results/R78-supplement-effective-jet-window-and-true-mellin-vandermonde.md)。每个T以后仍满秩，且可在 $T<k\le[C(2+T+m)Q]^{Cm}$ 搜索同一非零minor。先用实际紧商的旋转轨道排sector多项式，再以genus O(Q³)的曲线、Schwarzian代数方程和Gabrielov Th2(i)付有效零阶界。普通研究p处同一真实单位measure在 $X_j=(1+p)^{k_j+1}-1$ 求值；选择充分大T吸收非单位尾项后，原det无条件含全部Vandermonde。全bad只另保证n_p；其总跨p增量≤log gcd(q_i+1)，而q分母、k!及固定坏位尚在。
+
+
+### R78 补篇：同一原 minor 的全素数阶乘因子
+
+[完整证明](results/R78-supplement-a-common-all-prime-factorial-divisor-of-the-original-minor.md)。对实际A=q^{-k−1}C的同一s阶minor，所有好ordinary处用完整Amice product measure和整数值Stirling矩阵付∏_{a<s}a!，再用x^m残类碰撞；所有好inert处以真实Morita/GH同一亲本周期和t(w)等距盘，精确比较k!导数、共同CM角色及Cauchy–Binet的不同Taylor行。q_i>s时，无条件全位共同因子至少2s²log s−O_X(s²)。固定m=2^a u还得aτ(u)s²log s−O_{X,m}(s²)，m>4不能消首sector全部阶乘；q导子分母未消。各p的基线与条件整除不得未经商计算相加。

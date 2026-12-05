@@ -156,3 +156,10 @@ root全文核4b29612e7520036a60a74c55f1a5df579bee44b1，global独审通过；核
 ### R78 有效阶数和原节点差（2026-12-05 16:54 UTC）
 
 root全文读7954b7960b5a2fab4099f2a38e6fb3e1a6a641cb，global独审通过。核紧商轨道离开任意紧集排sector多项式、低次数t/y图及整纤维trace-Cramer分母、6m+1维Schwarzian多项式系统；Gabrielov作者PDF §3 Th2(i)(5)原文核p≥N−1、δ≥1及非零轨道前件。核实际F_i单位measure、全部非单位尾项的Lagrange吸收、同一Vandermonde商常数及bad额外n_p。minor原生非快进两轮pull --rebase后推44fa6debd06f98b61124c6d3758eb49ea808220d，读bb097914，#85评论7441692858。私新index仅1133字节，真实pull仍运行。
+
+
+### R78 全位共同因子（2026-12-05 17:01 UTC）
+
+root全文核e86e0bc6f2d2ee916b462c3abaf9127ac54c1c31，global独审通过；核全部nonunit Amice积分、真实m次幂节点、inert GH/代数水平坐标同轴单位、KS投影恰k!、Yu首strict盘等距与不同Taylor行。补固定m的精确AP平均常数及非uniform限制。有效窗口已native推a0499ca7e78a393f15f89b4150926ea6836a1eba。私原生pull终于完成defa0354bc74d3cf34ad048415a5657436deadaa，根blob未变，no-checkout先sparse-index使index从旧129MB降至1133字节；/workspace余9.9MB，保本会shm克隆可写，不动其它会话文件。
+
+17:06推送尝试因exec transport恢复45秒超时失败，终端随后offline。结论已存本会完整bundle，转按最新main核规则的CAS补交；原本地f2d5baf7未冒称已推。
