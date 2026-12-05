@@ -52,7 +52,9 @@ def main():
             value=float(co[j,axis]);box=float(layer.box[j,axis])
             assert abs(value)<=box
             v.append(arb(1) if value==box else arb(-1) if value==-box else R(value)/R(box))
-    peak=Fraction(cfg["certified_peak"]);v.append(R(peak))
+    peak=Fraction(cfg["certified_peak"]);baseline=Fraction(cfg.get("baseline_lower_bound","1"))
+    if not peak<baseline:raise ArithmeticError("No strictly separated finite descent bounds were supplied")
+    v.append(R(peak))
     assert len(v)==A.shape[1]
     counts=dict(exact_input_interval_products=0,original_linear_rows=0,original_lorentz_cones=0,
         direct_affine_symmetric_fields=0,new_solvers=0,new_geometry_points=0,new_material_inverses=0,new_pdes=0)
@@ -73,9 +75,9 @@ def main():
         old=(R(H[0,0]),R(H[0,1]),R(H[1,1]))
         if witnessed is None:
             for sign in (-1,1):
-                a=1-sign*old[0];b=1-sign*old[2]
+                a=R(baseline)-sign*old[0];b=R(baseline)-sign*old[2]
                 if a<0 or b<0 or a*b-old[1]**2<0:
-                    witnessed=dict(point=j,sign=sign,baseline_objective_strictly_greater_than="1")
+                    witnessed=dict(point=j,sign=sign,baseline_objective_strictly_greater_than=str(baseline))
                     break
         h00=old[0]+dot_row(E[0],j,v,counts)
         h01=old[1]+dot_row(E[1],j,v,counts)
