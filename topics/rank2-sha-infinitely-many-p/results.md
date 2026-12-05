@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1168（已证明）**　[固定曲线上的真实环类 Heegner 点及忠实剩余字符的至少一半支撑](results/R1168-fixed-curve-heegner-points-and-faithful-residual-support.md)。对固定 E137 及同一固定模参数化，密度一 p 上构造高度 O(log p) 的真实 H₂p 点，全部忠实复投影非挠。CM 阿贝尔扩张的固定高度下界与整群环盒计数给至少 (1/2−o(1))φ(p−1) 个忠实 mod p 投影非零。
+
 - **R1167（已证明）**　[原始截面的十六个 coherent 轨与固定代数求积](results/R1167-sixteen-coherent-orbits-and-the-original-algebraic-quadrature.md)。原 S 的 Hermitian 投影由恰十六个点核给出；其中十二点非挠，真正四项代数求积精确恢复原源。按这些实际频率的密度得严格 Gaussian 预算改进，但完整高度预算的净常数仍为正。
 
 - **R1166（已证明）**　[负权相邻权二形式及真实剩余通常 Selmer 群的反射](results/R1166-negative-neighbour-selmer.md)。指定 Teichmüller 邻支在密度一的分裂素数上解析秩一，通常 Sha 有限；原曲与该邻曲的真实剩余普通局部条件相反，Poitou–Tate 给 s′∈{s,s+2}。邻群的指定素位 Sha[p] 维数至多一即可强迫原 usual Sha[p∞]=0。

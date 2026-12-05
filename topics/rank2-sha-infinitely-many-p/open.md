@@ -159,3 +159,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1167 后的原门
 
 [原始截面的十六个 coherent 轨与固定代数求积](results/R1167-sixteen-coherent-orbits-and-the-original-algebraic-quadrature.md) 已登记。新的固定四项转置需在原 principal 中央赋值或两临界坏素位的逐项比值上提供算术增益。轨数、非挠性、独立源与严格但有限的 archimedean 改进，均未越过原无限素数门。
+
+
+## R1168 后的原门
+
+[固定曲线上的真实环类 Heegner 点及忠实剩余字符的至少一半支撑](results/R1168-fixed-curve-heegner-points-and-faithful-residual-support.md) 已登记。必须选中原生标记 χ̄p 的指定 CM 分量，或给出覆盖它的无穷 p 算术论证。忠实字符的正比例非零未指定该标签；整数 p 倍高度比例 p² 亦不能直接用于只有 π 整除的信息。

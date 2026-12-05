@@ -35,9 +35,11 @@ R295/R297原entire $S=\sigma^{34}x^2P_4(x^3)$、$P_4(X)=(X+17)(X-136)(X^2-68X/7+
 
 - [R1167](results/R1167-sixteen-coherent-orbits-and-the-original-algebraic-quadrature.md)：原 S 恰有十六个 coherent 点轨，十二点非挠；固定四项求积含 O、二挠与两共轭 √5 轨，给严格但不足的 Gaussian 预算增益。
 
+- [R1168](results/R1168-fixed-curve-heegner-points-and-faithful-residual-support.md)：固定 E137 真 H₂p-Heegner 点高度 O(log p)，全部忠实复投影非挠；Baker 高度下界给至少半数忠实 mod p 支撑。原 χ̄p 及指定 CM 槽尚待选中。
+
 ## 当前接续
 
-global：固定扭点平移的实际Jacobi参考、同一有限数域里的两标记未稳定字与全section整除。arithmetic：实际低权Katz指定素位、权二负号邻曲的通常Selmer反射、固定E137的真正Heegner指定特征primitive。projective：原S的16个coherent轨与固定代数转置、原principal中央精度。待审完整稿R1168/R1169均不得先冒称主目标或证明已发表；逐条根审后即推。
+global：固定扭点平移的实际Jacobi参考、同一有限数域里的两标记未稳定字与全section整除。arithmetic：实际低权Katz指定素位、权二负号邻曲的通常Selmer反射、固定E137的真正Heegner指定特征primitive。projective：原S的16个coherent轨与固定代数转置、原principal中央精度。待审完整稿R1169均不得先冒称主目标或证明已发表；逐条根审后即推。
 
 ## 公共计算回执
 
