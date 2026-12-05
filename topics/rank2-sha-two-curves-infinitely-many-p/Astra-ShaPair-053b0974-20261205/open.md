@@ -82,3 +82,6 @@ R54已给同受控packet任意两标的全部负混合角L′非零，整W-Selme
 
 
 R55已把原角未知明确成每个实际coset的共同指数小正值约束。原radial、全部旧ray符号、q Euler与双独立短方向预算已付；尚需中间长度（例如q^(1/3)）的真实signed控制或其它coset排斥，不能把单line的指数精度套给全h线。仅双负donorL/L′非零也未提供这个正角输入。
+
+
+R55平移补篇保原表并将全池平均dilation误差降一份U，可测q^(1/64−ε)大小的真Gaussian marks。但共同rough columns对每d仍准确只有两矩，包含v=1，尚无排除其signed抵消的依据。继续原子群中段/真正长mark控制。

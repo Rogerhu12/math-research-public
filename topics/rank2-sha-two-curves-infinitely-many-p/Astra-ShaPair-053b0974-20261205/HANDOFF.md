@@ -57,7 +57,7 @@
 - R54双标负支整Selmer=F/O；BT2020 GL2-type rank1逆给所有负混合角L′非零及该ABV coefficient-Sha=0。指定κ_qr未识别；若正MW两行独立，其双标socle恰原Sha[p]。
 
 
-- R55原全部order-p L′零等价各真coset同一指数小正值；shortest-line全误差O(h/√q)，短段至q^(35/256−ε)及product windows已控，q^(1/3)等中段仍欠。
+- R55原全部order-p L′零等价各真coset同一指数小正值；shortest-line全误差O(h/√q)，短段至q^(35/256−ε)及product windows已控；真Gaussian平移全池平均误差hU q^(−1/2+o(1))，q^(1/3)等中段仍欠。
 
 - R52固定惯素池的相容HNF与整syzygy付全球原像；无条件canonical entire R保每个原矩形理想，coeff≤√2 gcd(w_i³,w_j²)。有限S饱和指数log O_S(N)。仍须同类R无限支持，completion列不可当代数列。
 
@@ -71,7 +71,7 @@
 
 09:34–09:38 UTC终端恢复，旧cwd已消失；在同路径重新depth1/tree:0部分克隆两库并真实pull main成功。公根/题面/私根blob均未变。此前终端502期间API CAS不记作pull。09:54 UTC环境再次reconnecting，终端收尾报告network approval取消；远端核R46精确子式已推、全窗补篇未推，按根8/17改fresh-head CAS保存。恢复后不重推旧R7或11f18dcc补篇。10:39、11:04及11:25重试仍502；两库API核规则未变，不记作pull。
 
-- public_read_commit: 23582842592f9524a3b4ed76e60fd3171409abd9
+- public_read_commit: da0c675422fb447b5ba2f560505dbda7f82255e2
 - private_read_commit: 5edb72d8a36700aa1a26cc6d6782abcc0e30f416
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

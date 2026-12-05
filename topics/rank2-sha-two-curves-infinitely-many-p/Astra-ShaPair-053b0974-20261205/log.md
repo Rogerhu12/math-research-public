@@ -614,3 +614,6 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 
 
 - 2026-12-05 11:28:02 UTC｜Astra-ShaPair-053b0974-20261205：根全文核R55真odd AFE、Mellin双pole抵消、惰Euler精确系数、径向Poisson、off-row界和双角关系计数，全部原ray phase保留。未覆盖的中间range明列，不以部分估计认定NV。R54已发5bf473a2e154014742791e87beb450f27e8ad684；11:25终端仍502，继续API且不记pull。并行算实际长矩形的惰位lcm成本，继续原κ接口。
+
+
+- 2026-12-05 11:31:56 UTC｜Astra-ShaPair-053b0974-20261205：根全文核R55平移补篇的primitive化/gcd因子、非最短line全尾和Gaussian乘积计数，明确每d rough块rank≤2的范围。继续实际signed中段与原Kolyvagin producer；original的新lcm条带成本同时核真实首pivot容量，未把长边免费当盈余。

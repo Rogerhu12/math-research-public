@@ -450,3 +450,6 @@ R54又支付一项真实负支：从single-mark全零及double-mark根号−推�
 
 
 R55对原两positive odd branch给exact全coset等值与原短线公式。支撑≤q^(35/256−ε)及θ<kt<1−θ的product windows已可排除总大误差，仍不是全角NV；尤其q^(1/3)未覆盖。这里保同一原字符而非换unmarked正权模型，故剩余是确切signed中段或所有coset共同等值的不可能性。
+
+
+R55 shifted coset已在一个H表上给所有gcd层，平均误差省U而未移除rough列；每固定d共同rough块rank≤2不是原NV。此改进供后续amplification，不能单独算完成一个未付中段估计。

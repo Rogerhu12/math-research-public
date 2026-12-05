@@ -276,3 +276,8 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 ## R55：两原odd导数的每个真实角陪集恒等式
 
 完整证明：[原逐coset公式](results/R55-the-original-odd-derivatives-on-every-angular-coset.md)。原全部order-p角L′同时零当且仅当p个真S_d(c)全相等；共同值精确(1+q⁻¹)F_d(b_d/q)/p，为指数小正实数。原root+中心≥2阶使Mellin反演无残项，惰q Euler ψ((q))=−q全保。原ray相位与最短primitive方向公式的总误差O(h/√q)，单line径向误差经Poisson升指数但全尾不冒称指数。β33/64下双独立角短关系给≤X^(35/256−ε)方向的power-saving全q异常集；另有确定product windows θ<kt<1−θ。中间如length X^(1/3)仍未控，未由部分短线估计推出原非消失。
+
+
+## R55补篇：同一真实角表的Gaussian平移及平均误差
+
+完整证明：[原角表平移](results/R55-supplement-transporting-the-complete-angular-sums-through-gaussian-dilations.md)。任意old-good primitive a把原H最短v送到av/g，g为实际坐标gcd，真weight恰w(a)w(v)g；给同一H上的完整原S([a])公式及split-prime精确整除层测试。逐a误差O(hU²log²U/√q)，Gaussian divisor+真实off-row lattice的全池平均降至hU q^(−1/2+o(1))，β33/64可测U≤q^(1/64−ε)。对所有小a反向互素的rough columns，各固定d的矩阵准确只读w(v)x(v)、w(v)两矩，故不能仅以小平移宣布rational主方向独占。中段群分布仍未付。
