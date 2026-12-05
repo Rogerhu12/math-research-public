@@ -142,6 +142,8 @@
 
 - [R410. 同一整B真帽的严格非脐极及固定B的有限圆曲率控制](results/R410-actual-nonumbilic-pole-and-fixed-complete-mixed-curvature-controls.md)：真根全扇有序、热核保序和球极椭圆角点障碍证明κx>κy；自身quarter严格的真实截帽上，保持整B时极邻径向metric对任意有限非零cosine C矩局部满射。含唯一period和完整边界jets；无统一半径或完整零解。
 
+- [R411. 冻结真实接缝的严格负圆曲率第二矩](results/R411-a-strictly-negative-second-circular-moment-on-the-genuine-frozen-seam.md)：原R395正metric和R407同p0整B下，归一〈(C[Q*]−C*)cos2θ〉∈(−.003517,−.001264)，故sup差>.00198且一开弧不同；2394环段/132根格/球极全部验证，R414完整真输入费计入。这个固定组合及其R393全B趋零方案已排除；提供改变正metric的严格负端点。
+
 - [R413. 全物理B图的经典根和整个C强连续](results/R413-classical-root-curvature-and-strong-continuity-of-the-complete-mixed-chart.md)：全部R399两盒C¹,¹ Q的实际正帽根C∈C^{2/3}、F∈C²,β（任β<2/3）；Savin内collar正下界、真固定period质量钟/Airy余项和全轴冻结逆两次提升均付。全盒uniform并有sup C响应≤C_box(oscδQ)^{1/4}，不含Fréchet/FIO或整接缝零。
 
 - [R414. 完整弱圆曲率的内环能量传递](results/R414-interior-energy-transfer-of-the-full-weak-circular-response.md)：精确平均Codazzi散度、对偶范数和Caccioppoli从固定正内环传到根，给Δ=oscδQ的mean/J/cos2/cos4费分别<328/121/232/236倍；原R395实际盘及C¹,¹输入无条件成立，BigInt源原生通过。变metric须先付自身chart/shape及同径向盒。
