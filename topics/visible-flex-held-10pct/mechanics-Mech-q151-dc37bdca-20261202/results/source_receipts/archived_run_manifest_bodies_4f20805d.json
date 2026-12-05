@@ -6163,6 +6163,14 @@
       "git_blob": "96b7ec6c857737858faa32fda5ba42cbabc43e18",
       "source_commit": "c0cbe5b44680862a16cbb394cbdafcf7a2d0b26a",
       "producer_script": "amplitude_four_actual_low30_fixed_phase_inertia_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47516201494/extension-1-contact-H060-fixed80-4197-resume-registered-G5-4096-trial-tiles/run.json",
+      "bytes": 2079,
+      "sha256": "81701b334cbeccba7070f747563449fb442f5f04671cef9fe92e6ee1e2ad7729",
+      "git_blob": "680830054b5d28436d51bb5b51af2c82790fca06",
+      "source_commit": "83d584aa9c55fba50e39b06a1dff7788036a8d5d",
+      "producer_script": "contact_H060_fixed80_4197_shared_trials_4f20805d.py"
     }
   ]
 }

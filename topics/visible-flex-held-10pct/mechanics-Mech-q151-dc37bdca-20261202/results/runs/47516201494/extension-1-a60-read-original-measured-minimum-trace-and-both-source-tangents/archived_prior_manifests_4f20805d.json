@@ -1,0 +1,8 @@
+{
+  "source_commit": "83d584aa9c55fba50e39b06a1dff7788036a8d5d",
+  "retained_current_manifest": "results/runs/47516201494/extension-1-a60-read-original-measured-minimum-trace-and-both-source-tangents/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2079,
+  "tracked_directory_before_bytes": 199508302,
+  "registry_sha256": "d84dde23ba677ee2216b0ac07828de3052cf0e3a0ef36e6a109ca1211a529b71"
+}
