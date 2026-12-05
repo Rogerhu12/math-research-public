@@ -1,0 +1,105 @@
+{
+  "contract": "46c4194783869d4d960cfdfc5e2e0520b192b3f900635943bb6955926dbbff4d",
+  "history": [
+    {
+      "iteration": 0,
+      "energy_J": 0.001603344099708484,
+      "x_sha256": "844fbd0a3066006a58e010b670e7afb3afa0e8481b97dcc09729715ca3b763e9",
+      "C_mm": 8.814425957779429,
+      "S_mm": 4.440892098500626e-16,
+      "torque_Nm": 0.036043817371964985,
+      "projected_inf": 8.07839338508946e-05,
+      "projected_l2": 0.0001582725657509618,
+      "retained_F5_projected_inf": 1.1221285524634097e-06,
+      "new_36_projected_inf": 8.07839338508946e-05,
+      "pose_inf": 1.7763568394002505e-13,
+      "positive_amplitude": true,
+      "constraint_pose_pass": true,
+      "method": "current_G3_short_PCG",
+      "step": 1.0,
+      "source_slope_Nmm": -2.4590508126723805e-08,
+      "pcg_actions": [
+        {
+          "source_blocks": 328,
+          "d_H_d_Nmm": 2.5519203264664927e-08,
+          "roundoff_scale": 5.6738102393419555e-24,
+          "step": 0.9816353643430415,
+          "remaining_linear_residual_l2_ratio": 0.049199431623967636,
+          "energy_slope_Nmm": -2.4590508126723805e-08
+        }
+      ],
+      "pcg_stop": "short physical model ready",
+      "trial_source": {
+        "member": "sources/G3-128-21abba4c99c8fb6a47400da91f27b7429eb3880b5f14364330467664f5e469ce.npz",
+        "sha256": "7db9070a6b593c507e73fdee1c4f93c8910531533b535a007f50c0c67409f859",
+        "gradient_sha256": "15601c6922445fc7af2b2e590bd7ca8246176c897506e7b922ccd37288a74093",
+        "coverage": {
+          "rule": {
+            "order": 3,
+            "nt": 128,
+            "source_aligned": true,
+            "original_shoulder_knots": 856,
+            "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+            "cap_panels": 16,
+            "axes": {
+              "shoulder": {
+                "panels": 855,
+                "nodes": 2565,
+                "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+                "q_sha256": "0142b97180b1ecfbe26314ed598d76e5c823ddf0ef4bf7e1e4913569c0f8072d",
+                "weights_sha256": "c31a24d396f35a0fa13a472201249d98883b2749d181071e157b0e137ac53023",
+                "q_first": 0.0003599334840320824,
+                "q_last": 1.9161652940499445
+              },
+              "cap": {
+                "panels": 16,
+                "nodes": 48,
+                "edges_sha256": "6034cbe33f1ba3f41ab08ba10547c4bd936e80b637a92085213799d8c026c3db",
+                "q_sha256": "e6bd76e61dfc189a255202b5298f264098afbec1f62317a42baad9e6cffced44",
+                "weights_sha256": "135c08547a942e3b9944f02454e1043495da842193720e8f26edb0942c4a6115",
+                "q_first": 0.0020779369554300747,
+                "q_last": 0.2929220630445699
+              }
+            },
+            "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+            "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175"
+          },
+          "contract": "7cc438a34f82848fd41e06567d6c5858ee30b7ad55df2699c081a522b3244f1c",
+          "blocks": 328,
+          "restored": 0,
+          "sha256": "7db9070a6b593c507e73fdee1c4f93c8910531533b535a007f50c0c67409f859"
+        }
+      }
+    },
+    {
+      "iteration": 1,
+      "energy_J": 0.0016033440874132319,
+      "x_sha256": "21abba4c99c8fb6a47400da91f27b7429eb3880b5f14364330467664f5e469ce",
+      "C_mm": 8.814425038489542,
+      "S_mm": 6.661338147750939e-16,
+      "torque_Nm": 0.03604384350402701,
+      "projected_inf": 3.572020512986772e-06,
+      "projected_l2": 7.786964697133672e-06,
+      "retained_F5_projected_inf": 3.572020512986772e-06,
+      "new_36_projected_inf": 2.2552259144998407e-06,
+      "pose_inf": 1.9630254730579458e-13,
+      "positive_amplitude": true,
+      "constraint_pose_pass": true
+    }
+  ],
+  "original_material_field": "a23f5d9d7abdf13fb1455d3fd3d3fa1660e22f226572dc4e83c8f37594472542",
+  "source_preconditioner": [
+    "results/runs/47289328048/extension-1-H060-canonical-first5-full-fixed-phase-tangent-G3-G5/output/source_tangents/G3/tangent.json",
+    "39c4b26ef35e6eedc229ec411557a90441b88658c530a290f0829a276d59bc5f"
+  ],
+  "accepted_old_equilibrium_recomputed": false,
+  "old_source_natural_entries_reassembled": 0,
+  "new_spectra": 0,
+  "field": {
+    "member": "correction/21abba4c99c8fb6a47400da91f27b7429eb3880b5f14364330467664f5e469ce.npz",
+    "x_sha256": "21abba4c99c8fb6a47400da91f27b7429eb3880b5f14364330467664f5e469ce",
+    "g_sha256": "15601c6922445fc7af2b2e590bd7ca8246176c897506e7b922ccd37288a74093",
+    "sha256": "6923ce4351db0ffdc4acae6966afc1c1053c679ff7dbe6b73bad3aa176bc7251",
+    "iteration": 1
+  }
+}
