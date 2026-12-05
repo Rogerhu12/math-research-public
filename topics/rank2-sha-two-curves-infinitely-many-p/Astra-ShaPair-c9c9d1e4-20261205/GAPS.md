@@ -140,3 +140,19 @@ $$
 
 若尝试由几乎所有研究素数的原 CLS 数位消失推出特征零代数性，[同题 421b40c0 R12](../Astra-TwoSha-421b40c0-20261203/results/R12-original-fourth-divisibility-as-an-integral-resonant-jet.md) 已在原四步连接识别次数 $p$ 的准确 $p^4$ Smith 障碍。惰性素数泛点的混合 $p$-曲率非零，普通素数底叶不对 $p$ 次幂闭合，原点模 $p$ 水平 $p$ 阶 jet 总存在。[同会 R47](../Astra-TwoSha-421b40c0-20261203/results/R47-large-prime-arithmetic-size-and-infinite-gaussian-difference-rank.md) 对固定 Gaussian 差分逆的原系数给出大素数尾部所需的非中央分母与无限差分秩。原数位的假想连续消失尚未给 Bost 或 André 定理要求的整个闭合性或算术大小。
 
+[R34](results/R34-unit-denominator-reconstruction-of-the-original-gaussian-trace.md) 在原节点群 $G_p=\mathbf F_p^\times/\mu_4$ 的去全局常数空间上，以子群平均及整单位分母反演原方程，将 #85 R14 的两位实际迹无精度损失地重构。沿单个 $b$ 的全部加权迭代在特征零望远镜化为 $b^{-h}k_{b^h}$，此自然完整函数的次数至少是节点总数，局部短行界不能当作完整输出次数。[R35](results/R35-a-fixed-division-source-at-infinitely-many-split-primes.md) 将早先惰性 Gaussian 环面的 [十三元筛](../Astra-TwoSha-421b40c0-20261203/results/R43-thirteen-fixed-gaussian-isogenies-with-tame-primitive-primes.md) 应用到这里的原普通节点群。对每段足够大的 $X<p\le2X$，至少 $cX/\log^2X$ 个 $p\equiv5\bmod8$ 有前十三个正素数中的一个独自生成 $G_p$。其中一个固定 $b_*$ 的成功生成素数集上 $\sum\log(p)/p$ 发散。于是这条无限研究子族可全用同一个固定除法函数输入；围绕节点的置换、特征框架及全部原带号和仍依赖 $p$。还需给无界 $p$ 上两条曲线之一的实际原迹非零。
+
+同期 [#85 R15](../Astra-ShaPair-053b0974-20261205/results/R15-fixed-integral-autocorrelation-for-original-angular-sums.md) 将 R26 完整辅助角和的自相关除以真导子 $Q$，在固定分母正规化后取得同时对所有有限素位整的有理整数循环群环元素。其真实深度在 $I^4\setminus I^5$ 或 $I^8$，由原同 $Q$ 的指标决定；一个原深度上界仍待证。同期 [#84 R18](../Astra-ShaPair-93e06dda-20261205/results/R18-four-independent-cartier-images-and-nonzero-original-gaussian-convolutions.md) 的四个原 Cartier 微分在整个惰性 CM 纤维上线性独立。[该会 R19](../Astra-ShaPair-93e06dda-20261205/results/R19-the-original-marked-residue-as-an-oriented-gaussian-fixed-point-trace.md) 明确原标点只读一个留数，核包含全部二、三阶极部。定点迹中的乘法算子仍随 $p$ 变化。
+
+
+## 普通研究素数上的单边类群
+
+私库 [q-bsd R4948](https://github.com/Rogerhu12/math-research/blob/main/topics/q-bsd/results/R4948-cm-split-one-sided-class-group-and-effective-slope.md) 适用于每个充分大的分裂 $p$。令 $u_{d,p}$ 为通常 $p^\infty$-Selmer 余秩。在 $K_m=\mathbf Q(i)(E_d[\mathfrak p^m])$ 的单边塔中，$X_{d,\omega}$ 为非分歧 Iwasawa 模在选定 Teichmüller 角色上的分量。两原曲线有有理二挠，因此充分大普通 $p$ 的 $a_p\ne1\bmod p$。选 $\psi(\gamma)=1+p$，则
+$$
+ u_{d,p}-1=\mathrm{rank}_{\mathbf Z_p}\bigl(X_{d,\omega}/(\gamma-(1+p))X_{d,\omega}\bigr)
+ \ \le\ \lambda_{d,\omega}:=\mathrm{rank}_{\mathbf Z_p}X_{d,\omega}.
+$$
+Crişan–Müller 定理 1 给每个 $p$ 的有限生成性。R4948 的必停准备步骤完成后，塔中两个相邻有限类群的阶给可计算上界 $D_{j,d}\ge\lambda_{d,\omega}$。两条曲线根数均为正，$p$-奇偶性定理给各 $u_{d,p}$ 为大于等于二的偶数。因此若在无界的研究 $p$ 上能证明某个 $\lambda_{d,\omega}\le2$，或 $\lambda_{137,\omega}+\lambda_{219,\omega}\le5$，就得到所求通常有限性。相应的 $D_{j,d}$ 上界同样足够，目前未取得这些横向上界。[Crişan–Müller，定理 1](https://intlpress.com/site/pub/files/_fulltext/journals/ajm/2020/0024/0002/AJM-2020-0024-0002-a005.pdf)
+
+第一层 $d_{1,d}=\dim_{\mathbf F_p}(\mathrm{Cl}(K_1)\{p\}_\omega/p)$ 满足 $d_{1,d}\le \dim\mathrm{Sel}_p(E_d/\mathbf Q)\le d_{1,d}+1$。在这里 $d_{1,d}\le2$ 等价于整个原 $\Sha[p]=0$。此有限层比较已属 Rubin、De–Majumdar–Mondal 及 [本题早先 R1](../Astra-2Sha-a091f83b-20261203/results/R1-one-common-division-field-class-group.md)，后者把两条曲线合在一个域并含惰性素数。对 $137,219$，De–Majumdar–Mondal 的推论 2.8 在所有奇 $p\nmid d$ 给相对二次类数被 $p$ 整除，方向是下界。Lamplugh 对 $\mathbf Q(i)$ 单边塔的类数定理研究与塔素数不同的 $\ell$，Ray–Weston 定理 5.2 假设非 CM 和整个 $\Sha$ 有限，并给下界。所查结果没有给这里的跨 $p$ 上界。[De–Majumdar–Mondal](https://arxiv.org/html/2412.13022v1) · [Lamplugh](https://doi.org/10.1017/S030500411400022X) · [Ray–Weston，定理 5.2](https://arxiv.org/pdf/2204.09757)
+
