@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r939_audit_the_exact_dyadic_second_order_joins_and_both_true_reflection_traces_of_the_fixed_spindle_reference.py",
-  "source_git_blob": "4ea78b3f19cae098c58c01d68d396521c38c7cd9",
+  "source_git_blob": "528aece65a844dbafdd1685b2a2de402bc2d0dc9",
   "dependency_blobs": {},
   "restore": [
     {
@@ -26,5 +26,11 @@
       ]
     }
   ],
-  "scope": "Exact dyadic seams and reflection traces of fixed initial reference 475273. No changed geometry and no old solve."
+  "scope": "Exact dyadic seams and reflection traces of fixed initial reference 475273. No changed geometry and no old solve.",
+  "previous_attempt": {
+    "run": 47560195695,
+    "job": 145799447700,
+    "checked_seams": 0,
+    "failure": "Stored clamped knots include empty spans. Compare the adjacent nonempty physical intervals."
+  }
 }
