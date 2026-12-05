@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [厚双盖闭球的共振一阶真弯与冻结度量三阶相容投影](results/R939-a-thick-closed-two-cap-sphere-carries-a-standing-infinitesimal-bending-and-a-scalar-third-order-fixed-metric-test.md)。475828 有向初径≤4.271562、reach≥.76009；三个空间层的三阶投影趋近 −.004369，尚无严格非零证。
+
 - [全周真实弯带跨两个零曲率圆且保同一度量及双序 .39 法球](results/R939-one-closed-periodic-ruled-belt-and-both-of-its-mixed-curvature-collars-carry-the-same-metric-through-a-genuine-motion.md)。475799 五时两独网外圈正曲率；连续宽度另证为某统一正数，两个极盘待接。
 
 - [原全有限锥上的有向严格可行下降证](results/R939-a-retained-material-direction-has-a-directed-feasible-descent-certificate-on-every-original-affine-metric-cone.md)：保留实际系数与 AlmostSolved 状态，全原锥和独立 H/E 同证；0 新优化。
