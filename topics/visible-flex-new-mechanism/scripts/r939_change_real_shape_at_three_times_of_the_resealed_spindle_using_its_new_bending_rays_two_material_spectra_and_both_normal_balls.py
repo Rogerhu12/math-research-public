@@ -112,7 +112,7 @@ def main():
                 emit('trial',time_index=idx,iteration=it,amplitude=rate,accepted=bool(ok),hard_displacement_or_normal=herror,
                      true_measures=vals.tolist(),merit=[float(oldmerit),float(newmerit)])
                 if not ok:continue
-                np.savez_compressed(out/f'joined-spindle-real-shape-{idx}-{it}.npz',iteration=it,anchor=ts[idx],left=ts[idx-1],right=ts[min(idx+1,len(ts)-1)],
+                np.savez_compressed(out/f'joined-spindle-real-shape-{idx}-{it}.npz',iteration=it,anchor=ts[idx],left=(ts[idx-1]+ts[idx])/2,right=(ts[min(idx+1,len(ts)-1)]+ts[idx])/2,
                     coeff=coeff,centers=[p.center for p in b],normals=[p.e for p in b],tangents=[p.v for p in b],radii=[p.rad for p in b],
                     strain_center=[p.center for p in s],strain_axis=[p.e for p in s],strain_radius=[p.rad for p in s],strain_steps=[p.steps for p in s],op_json=json.dumps(op))
                 frames=nextF;hard=(H['X'],H['N']);last=vals;accepted.append(rate);taken=True;break
