@@ -23,7 +23,8 @@ from scipy.spatial.distance import pdist
 import r939_move_the_true_reference_frame_and_every_physical_sphere_with_complete_implicit_coordinate_responses as parent
 
 previous,adj,bend,green=parent.previous,parent.adj,parent.bend,parent.green
-cart,qp=previous.cart,previous.qp
+cart=previous.cart
+import r939_solve_the_unchanged_physical_quadratic_by_sparse_splitting_and_check_every_original_primal_dual_equation as qp
 coupled,orientation=parent.coupled,parent.orientation
 emit=previous.emit
 
@@ -84,10 +85,29 @@ class ObservedActualAnchor(parent.JointActualAnchor):
         self.observation_records=[]
         self.ball_linearization_records=[]
         super().__init__(cfg,out)
-        self.observed_layouts=[
-            self.geometry_layout(np.linspace(0,1,17),description,"held-%d"%i)
-            for i,description in enumerate(cfg["promoted_layouts"])]
-        self.observed_weights=CubicSpline(self.times,np.eye(len(self.times)))(np.linspace(0,1,17))
+        self.observation_specs=cfg["promoted_specs"]
+        selected_read=[row for row in self.old_summary["evaluations"]
+            if row["serial"]==cfg["selected_evaluation_serial"]]
+        if len(selected_read)!=1:
+            raise ArithmeticError("The selected prior observation record is ambiguous")
+        self.retained_geometry_by_name={}
+        self.retained_metric_by_name={}
+        for spec in self.observation_specs:
+            index=spec["source_index"]
+            if spec["retained_source"]=="promoted":
+                metric=selected_read[0]["promoted_layouts"][index]
+                geometry=self.old_summary["promoted_final_geometry"][index]
+            elif spec["retained_source"]=="held":
+                metric=self.old_summary["held"][index]
+                geometry=metric["geometry"]
+            else:
+                raise ValueError("Unknown retained observation source")
+            self.retained_metric_by_name[spec["name"]]=metric
+            self.retained_geometry_by_name[spec["name"]]=geometry
+        self.observed_layouts=[self.geometry_layout(np.linspace(0,1,spec["time_count"]),
+            spec["layout"],spec["name"]) for spec in self.observation_specs]
+        self.observed_weights=[CubicSpline(self.times,np.eye(len(self.times)))(layout["times"])
+            for layout in self.observed_layouts]
         self.current_constraint_frames=[]
         self.save_summary()
 
@@ -100,7 +120,10 @@ class ObservedActualAnchor(parent.JointActualAnchor):
             promoted_time_responses_are_the_same_chart_spline=True,
             additional_time_coordinate_equations=0,
             joint_error_includes_every_promoted_layout=True,
-            promoted_final_geometry=getattr(self,"promoted_final_geometry",None))
+            promoted_final_geometry=getattr(self,"promoted_final_geometry",None),
+            separate_bending_radius=self.cfg.get("bending_radius",self.cfg["radius"]),
+            unchanged_normal_ball_radius=self.cfg["radius"],
+            observation_specs=getattr(self,"observation_specs",self.cfg.get("promoted_specs")))
         file.write_text(json.dumps(previous.plain(data),indent=2,allow_nan=False)+"\n")
 
     def geometry_layout(self,times,description,name):
@@ -110,10 +133,9 @@ class ObservedActualAnchor(parent.JointActualAnchor):
 
     def geometry(self,coeff,layout,label,all_pairs=True):
         # Reuse the exact old finite geometry at precisely the unchanged input.
-        if np.array_equal(coeff,self.start_coeff) and layout["name"].startswith("held-"):
-            i=int(layout["name"].split("-")[-1])
-            old_promoted=self.old_summary.get("promoted_final_geometry") or [v["geometry"] for v in self.old_summary["held"]]
-            return dict(old_promoted[i],unchanged_old_physical_geometry_restored=True)
+        if np.array_equal(coeff,self.start_coeff) and layout["name"] in self.retained_geometry_by_name:
+            return dict(self.retained_geometry_by_name[layout["name"]],
+                unchanged_old_physical_geometry_restored=True)
         reads=[]
         for it,(t,W0) in enumerate(zip(layout["times"],layout["base"])):
             W=W0+self.basis.jets(coeff,float(t),scalars=layout["scalars"])
@@ -130,6 +152,9 @@ class ObservedActualAnchor(parent.JointActualAnchor):
 
     def evaluate(self,physical_coeff,label,restore=False,with_adjoint=False):
         state=super().evaluate(physical_coeff,label,restore,with_adjoint)
+        for frame in state["fields"]:
+            frame["bending"]=bend.DenseCovariantBending(
+                frame["W"],self.cfg.get("bending_radius",self.cfg["radius"]))
         number=state["read"]["serial"]
         charts=np.stack([f["chart"] for f in state["fields"]])
         shifts=np.stack([f["shift"] for f in state["fields"]])
@@ -138,7 +163,7 @@ class ObservedActualAnchor(parent.JointActualAnchor):
             CC=CubicSpline(self.times,charts)(layout["times"])
             SS=CubicSpline(self.times,shifts)(layout["times"])
             interpolation_error=float(np.max(abs(np.tensordot(
-                self.observed_weights,charts,axes=(1,0))-CC)))
+                self.observed_weights[il],charts,axes=(1,0))-CC)))
             if interpolation_error>2e-12:
                 raise ArithmeticError("The response interpolation differs from the actual chart spline")
             x,u=layout["X"].ravel(),layout["U"].ravel()
@@ -163,9 +188,9 @@ class ObservedActualAnchor(parent.JointActualAnchor):
                     chart_coefficients=cc,chart_shift=shift,
                     relative_tensor=point["relative_tensor"],time=t,
                     original_points=np.column_stack((x,u)))
-                observed.append(dict(W=W,point=point,bending=bend.DenseCovariantBending(W,self.cfg["radius"]),
+                observed.append(dict(W=W,point=point,bending=bend.DenseCovariantBending(W,self.cfg.get("bending_radius",self.cfg["radius"])),
                     time=float(t),scalars=layout["scalars"],basis_zero=B0,basis_x=Bx,basis_u=Bu,
-                    time_weights=self.observed_weights[it],layout=il,layout_time=it,
+                    time_weights=self.observed_weights[il][it],layout=il,layout_time=it,
                     saved_field=file.name,chart=cc,shift=shift))
             reads.append(dict(layout=il,frames=records,
                 maximum_sampled_metric_error=max(v["maximum_sampled_metric_error"] for v in records)))
@@ -365,6 +390,7 @@ class ObservedActualAnchor(parent.JointActualAnchor):
             np.savez_compressed(self.out / ("uniform-master-%02d-%02d.npz" % (iteration, exchange)),
                                 H=H, C=C, upper=upper, hard_rows=len(bh),
                                 requested_error=requested, prior_direction=direction)
+            self.save_summary()
             stream = io.StringIO()
             try:
                 with contextlib.redirect_stdout(stream):
@@ -449,7 +475,7 @@ class ObservedActualAnchor(parent.JointActualAnchor):
             expected[0]["maximum_sampled_metric_error"])
         if abs(state["read"]["working_maximum_sampled_metric_error"]-old_working)>3e-9:
             raise ArithmeticError("The original working tensor peak changed at the restored world")
-        old_observed=(expected[0].get("promoted_layouts") or self.old_summary["held"])
+        old_observed=[self.retained_metric_by_name[spec["name"]] for spec in self.observation_specs]
         for new,old in zip(state["read"]["promoted_layouts"],old_observed):
             if abs(new["maximum_sampled_metric_error"]-old["maximum_sampled_metric_error"])>3e-9:
                 raise ArithmeticError("The previously paid independent tensor read changed")
@@ -458,7 +484,7 @@ class ObservedActualAnchor(parent.JointActualAnchor):
         state["all_time_certificate"]=self.initial_chart_certificate
         working=self.geometry_layout(self.times,self.cfg["geometry"],"working")
         geo=self.initial_geometry()
-        promoted=self.old_summary.get("promoted_final_geometry") or [v["geometry"] for v in self.old_summary["held"]]
+        promoted=[self.retained_geometry_by_name[spec["name"]] for spec in self.observation_specs]
         self.initial_read["geometry"]=geo
         self.initial_read["promoted_geometry_restored_without_old_all_pairs_scan"]=promoted
         self.save_summary()
@@ -467,7 +493,8 @@ class ObservedActualAnchor(parent.JointActualAnchor):
             state["ball_frames"]=self.initialize_ball_frames(state,promoted)
             groups=self.complete_responses(state,iteration)
             direction,model=self.uniform_direction(state,groups,iteration)
-            if iteration==0:self.ball_response_difference(state["ball_frames"],direction)
+            if iteration==0 and self.cfg.get("check_ball_difference",True):
+                self.ball_response_difference(state["ball_frames"],direction)
             old_error=state["read"]["maximum_sampled_metric_error"]
             selected=None;trials=[]
             for amplitude in self.cfg["amplitudes"]:
@@ -535,7 +562,7 @@ class ObservedActualAnchor(parent.JointActualAnchor):
         self.promoted_final_geometry=promoted
         for i,description in enumerate(self.cfg["held"]):
             layout=self.geometry_layout(np.linspace(0,1,self.cfg["validation_time_count"]),
-                description,"validation-%d"%i)
+                description,self.cfg["validation_names"][i])
             rec=previous.Experiment.held_read(self,state,layout,"promoted-validation-%d"%i)
             self.held.append(rec);self.save_summary()
             emit("PROMOTED_INDEPENDENT_VALIDATION",dict(layout=i,
