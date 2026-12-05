@@ -1,0 +1,14 @@
+{
+  "name": "H020-and-D060-read-own-completed-low30-source-tangents-and-spectra",
+  "script": "receive_H020_D060_actual_low30_source_spectra_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--registration",
+    "parameters/read_H020_D060_actual_low30_source_spectra_4f20805d.json",
+    "--sha256",
+    "7ec0b0130aa1a4584838cd3c176291bbcee945c8bab301d05c4dbf329a54c369"
+  ]
+}

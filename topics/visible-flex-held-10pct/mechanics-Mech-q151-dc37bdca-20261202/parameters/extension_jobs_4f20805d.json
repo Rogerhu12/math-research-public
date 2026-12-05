@@ -1,20 +1,68 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 199: read the original90-degree M11 numerical archive whose physical step completed but small-result publication failed. Retain actual natural matrices,780 added virtual works,source cursors,fields and connected-root ancestry; report an adjacent-space barrier only if the original archive contains both qualified roots. Perform no new integrals or equilibrium solves.",
+  "purpose": "Extension 200: continue the actual H020 compliant/free 295-degree field on G5 angular1024; read the already completed H020 and D060 fixed-phase low30 spectra from their own original archives; repair only the original producer-status enum for the H060 80-degree shared-trial continuation. Receive the existing H040 fixed-phase full tangent and a60 affine-branch minimum without recomputing accepted physics.",
   "jobs": [
     {
-      "name": "a90-read-original-M11-material-force-sections-and-matrix-checkpoints",
-      "script": "receive_a90_M11_original_material_work_and_connected_sections_4f20805d.py",
+      "name": "contact-H020-soft-free-out295-1931-membrane-windows-512-to-1024",
+      "script": "contact_H020_K36_membrane_actual_angular1024_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H020_K36_membrane_actual_angular1024_4f20805d.json",
+        "--plan-sha256",
+        "e5e4559cc2adb25381f5eb6fd652bdc2f4ca2a6ac16a4191c54169462a58b67b",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "H020-and-D060-read-own-completed-low30-source-tangents-and-spectra",
+      "script": "receive_H020_D060_actual_low30_source_spectra_4f20805d.py",
       "args": [
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
         "--registration",
-        "parameters/read_a90_M11_original_pair_and_source_checkpoints_4f20805d.json",
+        "parameters/read_H020_D060_actual_low30_source_spectra_4f20805d.json",
         "--sha256",
-        "5ac3d3001433319b7aa62806f82c8fb8ed317507b0bcd7f270a7a24c4252745c"
+        "7ec0b0130aa1a4584838cd3c176291bbcee945c8bab301d05c4dbf329a54c369"
       ]
+    },
+    {
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_fixed80_two_radii_actual_12_phase_4f20805d.json",
+        "--plan-sha256",
+        "c342725400783daa0c22925e511172ed41be627b42f533f8e92ad9abaf355d37",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "2",
+        "--kernel-cache-mib",
+        "14000",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H060_fixed80_4197_registered_shared_trial_tiles_actual_status_4f20805d.json",
+        "--resume-sha256",
+        "45ced4b17c6d8eaae91a6fde45305ec953c72e1e63e12cc2545664328a9262af"
+      ],
+      "name": "contact-H060-fixed80-4197-original-failure-enum-and-shared-trial-tiles",
+      "script": "contact_H060_fixed80_4197_shared_trials_4f20805d.py"
     }
   ]
 }

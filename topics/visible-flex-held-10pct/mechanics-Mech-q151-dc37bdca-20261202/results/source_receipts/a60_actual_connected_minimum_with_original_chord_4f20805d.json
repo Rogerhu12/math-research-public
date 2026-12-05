@@ -1,0 +1,114 @@
+{
+  "degree": 60,
+  "h_mm": 0.0019089911941051888,
+  "role": "high-amplitude local minimum on the measured affine material branch",
+  "C_mm": 8.594315326515272,
+  "source_observed_sign_bracket_mm": [
+    8.444160952020571,
+    8.594315326515272
+  ],
+  "r_interval_N": [
+    3.2351751670333397e-10,
+    9.213934418942683e-10
+  ],
+  "slope_interval_N_per_mm": [
+    8.849669241428566e-7,
+    8.849669723964038e-7
+  ],
+  "local_linearized_position_scale_mm": 0.001041161445425424,
+  "local_energy_correction_scales_J": {
+    "G3": {
+      "fixed_face_residual_J": 3.737958130424452e-29,
+      "radial_residual_J": 4.796596638840715e-16
+    },
+    "G5": {
+      "fixed_face_residual_J": 5.9255683642713125e-21,
+      "radial_residual_J": 4.796596638840715e-16
+    }
+  },
+  "physical_coordinates": 3745,
+  "fixed_C_S_dimension": 3736,
+  "preserved_chord_coordinate": 0.16821778205495375,
+  "additional_chord_resolved": false,
+  "all_35_target_labels_reproduced": false,
+  "common_middle_x": "f9f16d356c2e6ae583c38cbcb9b84d5c40a505ff4f9a5aebdf256e8de99a0929",
+  "common_middle_state": "4e5d73abde947c4611002ded10720cbae6d1d42be70b6345a9f0096bf7d004bb",
+  "steps": [
+    {
+      "C_mm": 8.620041643871748,
+      "parent": "4e5d73abde947c4611002ded10720cbae6d1d42be70b6345a9f0096bf7d004bb",
+      "state_G5": "8db850d2e84a544a6427ffd957e8a2e1e06eadca3ab1a260620cb30c4b0c6549",
+      "force_interval_N": [
+        1.3724857270373937e-8,
+        3.445818288121907e-8
+      ],
+      "oriented_increment": 1.0081066191223274,
+      "correction_to_predictor": 0.009398019866022834
+    },
+    {
+      "C_mm": 8.594315326515272,
+      "parent": "8db850d2e84a544a6427ffd957e8a2e1e06eadca3ab1a260620cb30c4b0c6549",
+      "state_G5": "2cb06fcfe7b0d9ffd993d98de2e0053a3188d025efd56edaa3295dd85f98dc7f",
+      "force_interval_N": [
+        3.2351751670333397e-10,
+        9.213934418942683e-10
+      ],
+      "oriented_increment": 0.9988194966532951,
+      "correction_to_predictor": 0.0013661970356398908
+    }
+  ],
+  "by_rule": {
+    "G3": {
+      "state": "9c5097467986f26195f7e5ac2e51d185526327168f1a0c567f9f95571773b138",
+      "x": "43953d5206851b75ac7e3cf9e00d1157fabf9bef55c9a85d0d9838756ca76686",
+      "U_J": 4.211835155000059e-9,
+      "Um_J": 1.0536454978793453e-10,
+      "Ub_J": 4.1064706052121246e-9,
+      "mid_abs": 0.0000053768298076195455,
+      "exterior_abs": 0.00002854171984405441,
+      "interior_abs": 0.000029516017398342946,
+      "g_inf": 1.2193708504261535e-15,
+      "lambda_min_fixed_C_S": 0.00014148391264531818,
+      "r_N": 6.22499899065507e-10,
+      "relaxed_r_N": 6.224982397160387e-10,
+      "k_N_per_mm": 8.849669543866825e-7,
+      "source_blocks": 328
+    },
+    "G5": {
+      "state": "2cb06fcfe7b0d9ffd993d98de2e0053a3188d025efd56edaa3295dd85f98dc7f",
+      "x": "43953d5206851b75ac7e3cf9e00d1157fabf9bef55c9a85d0d9838756ca76686",
+      "U_J": 4.211835121426261e-9,
+      "Um_J": 1.0536451456883567e-10,
+      "Ub_J": 4.106470606857426e-9,
+      "mid_abs": 0.0000053768298076195455,
+      "exterior_abs": 0.00002854171984405441,
+      "interior_abs": 0.00002951648511546674,
+      "g_inf": 1.4351813875810144e-11,
+      "lambda_min_fixed_C_S": 0.00014148391347385765,
+      "r_N": 6.224249124303825e-10,
+      "relaxed_r_N": 6.224860461672197e-10,
+      "k_N_per_mm": 8.84966942152578e-7,
+      "source_blocks": 556
+    }
+  },
+  "paired_barrier_J": null,
+  "critical_thickness_mm": null,
+  "numerical_source": {
+    "run": 47498768423,
+    "job": 145607815055,
+    "commit": "a401e240c8df2316cc9ea8902ca8b57e98620a81",
+    "archive_id": 15929937204,
+    "archive_bytes": 852260054,
+    "archive_sha256": "ca82240ecc35732ec6afbed3389b666c0dbf5eb2828c0590a8dfa5ae520549b8",
+    "original_root_member_bytes": 28089,
+    "original_root_member_sha256": "f520b9ee2972f30196e1d65a65c54294bd0588997e4f469265fcb99fcd236a5c"
+  },
+  "readback": {
+    "run": 47516201494,
+    "job": 145662247342,
+    "archive_id": 15931269190,
+    "archive_sha256": "83d4c7cfed030ae4ca0df54e97ccd6df1cb0552f2aa40f18cd5d8beea156ecc2",
+    "publication_commit": "8909b40d0629df691b7889197ae0e0800328d404",
+    "source_sha256": "25f09482b69dc10fc1720e2662fc6fe0c11c15000498920dcc78bde5b475924f"
+  }
+}

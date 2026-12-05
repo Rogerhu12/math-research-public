@@ -1,0 +1,35 @@
+{
+  "original_case": 47498768423,
+  "original_job": 145607815055,
+  "original_archive_id": 15929937204,
+  "original_archive_bytes": 852260054,
+  "original_archive_sha256": "ca82240ecc35732ec6afbed3389b666c0dbf5eb2828c0590a8dfa5ae520549b8",
+  "reader_run": 47516201494,
+  "reader_job": 145662247342,
+  "reader_source": "1c5af2f2f493b9d80c8263340dd3db9d5fcb93d2",
+  "publication_commit": "8909b40d0629df691b7889197ae0e0800328d404",
+  "reader_archive_id": 15931269190,
+  "reader_archive_bytes": 4221,
+  "reader_archive_sha256": "83d4c7cfed030ae4ca0df54e97ccd6df1cb0552f2aa40f18cd5d8beea156ecc2",
+  "root": "results/runs/47516201494/extension-1-a60-read-original-measured-minimum-trace-and-both-source-tangents",
+  "reader_registration": [
+    "parameters/read_a60_measured_minimum_from_original_affine_sections_4f20805d.json",
+    "ee92d467e359b7863000bb337dfa61ab5b235a397d08a2b083c06c0383d8cf4b"
+  ],
+  "reader": [
+    "scripts/receive_a60_measured_minimum_from_original_affine_sections_4f20805d.py",
+    "13be79e7792dc856442fcbc221b8b0005cefb3a75bc16ac4c3a5310638c83075"
+  ],
+  "manifest": [
+    "results/runs/47516201494/extension-1-a60-read-original-measured-minimum-trace-and-both-source-tangents/run.json",
+    "f48b0d991b5c0bc0141b9283da9fee651110e53c4f324bcf77c9bb78afdac164"
+  ],
+  "report": [
+    "results/runs/47516201494/extension-1-a60-read-original-measured-minimum-trace-and-both-source-tangents/output/actual_60deg_connected_minimum.json",
+    "25f09482b69dc10fc1720e2662fc6fe0c11c15000498920dcc78bde5b475924f"
+  ],
+  "original_wall": [
+    "results/source_receipts/a60_actual_3745_wall_reaction_and_three_positive_thickness_sections_4f20805d.json",
+    "6102c366f2fe65229e4e1d32bbff5128496ee0598c628deeed0805cc2d954552"
+  ]
+}

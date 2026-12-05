@@ -841,3 +841,7 @@ node scripts/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805
 ### Extension199 — original M11 matrix and branch readback
 
 [Batch199](notes/reproduction_batch_199_4f20805d.md) gives the exact archive-reader command and producer identity. Request SHA-256 is `8cf24c9d03ed4ff1d132030d40bf051991dd72a6c27be4380902b5f32580673a`; the [source receipt](results/source_receipts/public_batch_199_inputs_4f20805d.json) binds the original2.1GB numerical artifact, its finite-space model and the checked reader dependencies. No new integral or equilibrium solve is requested. A paired barrier is reported only if the original archive contains both qualified roots from the same M11 middle field; critical thickness and spatial convergence are not inferred from execution success.
+
+## Extension 200
+
+[Actual contact angular refinement, original low30 spectra and the recovered60-degree affine minimum](notes/reproduction_batch_200_4f20805d.md). The three-job request has SHA-256 `80bfc6be7a246d176410c75abe7d596c9f9eb10a6cefb58d437fe98e5e3a5d7c`. The source receipt is [public_batch_200_inputs_4f20805d.json](results/source_receipts/public_batch_200_inputs_4f20805d.json). All accepted physical fields and matrices are reused; no new critical thickness or completed refined grip cycle is assigned by this batch.
