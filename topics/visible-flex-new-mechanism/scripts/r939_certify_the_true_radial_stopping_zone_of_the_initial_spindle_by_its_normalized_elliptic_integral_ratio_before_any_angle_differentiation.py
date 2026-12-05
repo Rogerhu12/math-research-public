@@ -17,7 +17,9 @@ two=I(2)
 
 def positive_series(t,order):
     """Enclose R and its first two derivatives for F(x)=S*x*R(x²)."""
-    if np.any(t.l<0) or np.any(t.h>=1):raise ArithmeticError('Normalized polar series outside its physical interval')
+    # Both callers supply m=g² or m*cos²(u). Their exact lower endpoint is nonnegative.
+    if np.any(t.h<0) or np.any(t.h>=1):raise ArithmeticError('Normalized polar series outside its physical interval')
+    t=I(np.maximum(0,t.l),t.h)
     base=polar.SERIES;n=len(base)
     derivative=[]
     for j in range(order,n):

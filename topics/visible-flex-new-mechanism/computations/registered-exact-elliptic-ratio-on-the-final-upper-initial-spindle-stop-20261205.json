@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r939_certify_the_true_radial_stopping_zone_of_the_initial_spindle_by_its_normalized_elliptic_integral_ratio_before_any_angle_differentiation.py",
-  "source_git_blob": "5c6cd6068a8f003ec3320cb605ba9f932bb1a7c1",
+  "source_git_blob": "f8c35931b0e6ea0c0eb4ef1a5ae3b7e3a6367352",
   "dependency_blobs": {
     "scripts/r939_certify_all_four_released_frozen_supports_and_the_actual_additive_area_polynomial_without_restoring_the_world.py": "2c8b06fac1d761140158e18d54501b7369e4398e",
     "scripts/r939_certify_the_new_shared_angular_supports_and_both_complete_scalar_meridians_by_exact_bernstein_bounds.py": "2ef18bcac71ac7be93f4a14b25df1a442a472159",
