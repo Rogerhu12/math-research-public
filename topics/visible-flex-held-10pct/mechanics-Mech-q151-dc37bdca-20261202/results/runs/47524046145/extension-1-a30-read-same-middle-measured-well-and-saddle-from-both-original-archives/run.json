@@ -1,0 +1,37 @@
+{
+  "attempt": "1",
+  "case": "a30-read-same-middle-measured-well-and-saddle-from-both-original-archives",
+  "job": {
+    "args": [
+      "--registration",
+      "parameters/read_a30_h00365_two_original_connected_branches_4f20805d.json",
+      "--sha256",
+      "b43c3332157de6064f4c1f6f14c0a01a9c6e7e7ef48a6ff3de2e8a5303ec8646",
+      "--out",
+      "{out}",
+      "--grid-dir",
+      "{grid}"
+    ],
+    "name": "a30-read-same-middle-measured-well-and-saddle-from-both-original-archives",
+    "script": "receive_a30_same_branch_pair_from_two_measured_archives_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1779, "sha256": "a1ece94071e1db948186d3a7a2e8ca0893748c6f4531b4e68fd48c48bfcefbea"},
+    "actual_30deg_connected_minimum.json": {"bytes": 9558, "sha256": "c3a91c9a31add6931867f0d578842893ebbf8a2c9105193eb581dc7f6225139d"},
+    "actual_30deg_connected_saddle.json": {"bytes": 15211, "sha256": "db5f5ed8ea29b3b16e9e2fae395fce8c0be8590ad3772496de0bc698480fba88"},
+    "two_original_30_degree_branches.json": {"bytes": 1439, "sha256": "02e044402c1e214a5c664e41d5e46db83511ce2c15964c0b2694068cc5be3285"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "9593fa371a0501add3863bbed91efad53edcf5b4c5d341dc5ef92e8f9df3357e",
+  "run_id": "47524046145",
+  "script_sha256": "b1402e600b2e65395e7b81cbdcdd23279f96c7d5b5a926fc2228a14d841c2c72",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "d616cbeef30a5b180e65e03300c93417df0c8b54"
+}
