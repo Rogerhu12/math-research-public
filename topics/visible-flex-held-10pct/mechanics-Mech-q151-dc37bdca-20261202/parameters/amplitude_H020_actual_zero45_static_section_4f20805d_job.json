@@ -1,0 +1,18 @@
+{
+  "name": "H020-actual-outgoing45-stationary-zero-static-tangent",
+  "script": "amplitude_H020_actual_zero45_static_section_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H020_actual_zero45_static_section_4f20805d.json",
+    "--plan-sha",
+    "01f9fc124a0c070430e867bd33aec843d53557a895eb6f7a53cf7a42620f1357",
+    "--minutes",
+    "270"
+  ]
+}

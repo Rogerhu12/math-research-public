@@ -1,0 +1,974 @@
+{
+  "schema": "q151-same-zero-amplitude-legacy-and-canonical-fixed-face-comparison-v1",
+  "cells": [
+    {
+      "body": "H150",
+      "h_mm": 0.4,
+      "degree": 45,
+      "legacy_G5_source": "G5/128",
+      "legacy_source": "individually_corrected_i23_to_zero",
+      "legacy_x_sha256": "c8bff0130315a21ee13d82a0ddf9af46c675bdafdec037cc5017d09984d26f26",
+      "canonical_x_sha256": "cc0a29e1af5e0a5dbcdd3cf48028d0e9b0f48961dbaa1fa591e12d811bb14772",
+      "measured_CS_mm": {
+        "legacy": [
+          -4.018788904541407e-16,
+          3.552713678800501e-15
+        ],
+        "canonical": [
+          4.947881048548688e-18,
+          3.552713678800501e-15
+        ]
+      },
+      "compared": {
+        "total_J": {
+          "legacy_G5": 0.013301061367894045,
+          "canonical_G5": 0.013301027598185832,
+          "absolute_difference": 3.3769708212075256e-8,
+          "relative_to_abs_canonical_G5": 0.0000025388796439067017,
+          "within_2pct": true
+        },
+        "membrane_J": {
+          "legacy_G5": 0.00031186603093061506,
+          "canonical_G5": 0.0003118842836188611,
+          "absolute_difference": 1.8252688246045076e-8,
+          "relative_to_abs_canonical_G5": 0.00005852391160675097,
+          "within_2pct": true
+        },
+        "bending_J": {
+          "legacy_G5": 0.01298919533696343,
+          "canonical_G5": 0.012989143314566971,
+          "absolute_difference": 5.202239645833717e-8,
+          "relative_to_abs_canonical_G5": 0.000004005067555147803,
+          "within_2pct": true
+        },
+        "quadrature_mid_abs": {
+          "legacy_G5": 0.0006068795838143164,
+          "canonical_G5": 0.0006051686632894495,
+          "absolute_difference": 0.0000017109205248668716,
+          "relative_to_abs_canonical_G5": 0.002827179642063763,
+          "within_2pct": true
+        },
+        "quadrature_exterior_abs": {
+          "legacy_G5": 0.0035760267574429724,
+          "canonical_G5": 0.0035781366483164786,
+          "absolute_difference": 0.0000021098908735061803,
+          "relative_to_abs_canonical_G5": 0.0005896619053100973,
+          "within_2pct": true
+        },
+        "quadrature_interior_abs": {
+          "legacy_G5": 0.0031576511021232613,
+          "canonical_G5": 0.00315906095147107,
+          "absolute_difference": 0.0000014098493478086234,
+          "relative_to_abs_canonical_G5": 0.00044628747892695876,
+          "within_2pct": true
+        },
+        "maximum_surface_abs": {
+          "legacy_G5": 0.0035760267574429724,
+          "canonical_G5": 0.0035781366483164786,
+          "absolute_difference": 0.0000021098908735061803,
+          "relative_to_abs_canonical_G5": 0.0005896619053100973,
+          "within_2pct": true
+        }
+      },
+      "canonical_same_field_release": {
+        "sources": {
+          "G3": {
+            "stored_gradient_sha256": "d6d2ffc6d9726a70f285d78f83e5b756c165c12c2f1971bf4de052d971c49742",
+            "fixed_face_projected_l2": 0.000007434717571022955,
+            "measured_45deg_positive_fixed_S_section_lambda_min": 0.004319810908617434,
+            "measured_fixed_S_dimension": 3002,
+            "reaction_plane_norm_N": 2.6431518989645744,
+            "at_45deg_relaxed_force_N": -8.030989068418343e-14,
+            "at_45deg_face_force_allowance_N": 0.00006191164885498783,
+            "at_45deg_relaxed_stiffness_N_per_mm": 0.30386342342315853,
+            "angles": [
+              {
+                "degree": 0,
+                "delta_U_per_increasing_C_N": -2.6431518989641782,
+                "transverse_reaction_N": -0.0000014469301405911372,
+                "retained_radial_N": -2.6431518986708626,
+                "retained_transverse_N": -0.0000014147706320385804,
+                "normalized_radial_derivative": null,
+                "normalization_from_same_field": null
+              },
+              {
+                "degree": 30,
+                "delta_U_per_increasing_C_N": -1.3215772025603483,
+                "transverse_reaction_N": 2.289035967098988,
+                "retained_radial_N": -1.3215771745627392,
+                "retained_transverse_N": 2.289035982924723,
+                "normalized_radial_derivative": null,
+                "normalization_from_same_field": null
+              },
+              {
+                "degree": 45,
+                "delta_U_per_increasing_C_N": -0.0000014469301405911372,
+                "transverse_reaction_N": 2.6431518989641782,
+                "retained_radial_N": -0.0000014147706320385804,
+                "retained_transverse_N": 2.6431518986708626,
+                "normalized_radial_derivative": -0.0000022734682019910684,
+                "normalization_from_same_field": {
+                  "measured_degree": 45,
+                  "mm_per_natural_unit": 1.5712356374270724
+                }
+              },
+              {
+                "degree": 60,
+                "delta_U_per_increasing_C_N": 1.32157469640383,
+                "transverse_reaction_N": 2.2890374140291283,
+                "retained_radial_N": 1.3215747241081235,
+                "retained_transverse_N": 2.2890373976953553,
+                "normalized_radial_derivative": null,
+                "normalization_from_same_field": null
+              },
+              {
+                "degree": 90,
+                "delta_U_per_increasing_C_N": 2.6431518989641782,
+                "transverse_reaction_N": 0.0000014469301405911372,
+                "retained_radial_N": 2.6431518986708626,
+                "retained_transverse_N": 0.0000014147706320385804,
+                "normalized_radial_derivative": null,
+                "normalization_from_same_field": null
+              }
+            ]
+          },
+          "G5": {
+            "stored_gradient_sha256": "64ed366e2e16fea0e4c0523636c48e0a8ccf5aed0d636bb0c80dbc7cfbbef4e5",
+            "fixed_face_projected_l2": 0.0000074348091676831925,
+            "measured_45deg_positive_fixed_S_section_lambda_min": 0.0043198109092569955,
+            "measured_fixed_S_dimension": 3002,
+            "reaction_plane_norm_N": 2.6431519023258474,
+            "at_45deg_relaxed_force_N": -8.116250727237505e-14,
+            "at_45deg_face_force_allowance_N": 0.00006191241160845107,
+            "at_45deg_relaxed_stiffness_N_per_mm": 0.3038634234684436,
+            "angles": [
+              {
+                "degree": 0,
+                "delta_U_per_increasing_C_N": -2.6431519023254513,
+                "transverse_reaction_N": -0.0000014469301343276873,
+                "retained_radial_N": -2.643151902069268,
+                "retained_transverse_N": -0.0000014147706270412758,
+                "normalized_radial_derivative": null,
+                "normalization_from_same_field": null
+              },
+              {
+                "degree": 30,
+                "delta_U_per_increasing_C_N": -1.3215772042409795,
+                "transverse_reaction_N": 2.289035970009939,
+                "retained_radial_N": -1.3215771762619377,
+                "retained_transverse_N": 2.2890359858678315,
+                "normalized_radial_derivative": null,
+                "normalization_from_same_field": null
+              },
+              {
+                "degree": 45,
+                "delta_U_per_increasing_C_N": -0.0000014469301343276873,
+                "transverse_reaction_N": 2.6431519023254513,
+                "retained_radial_N": -0.0000014147706270412758,
+                "retained_transverse_N": 2.643151902069268,
+                "normalized_radial_derivative": -0.0000022734681921904873,
+                "normalization_from_same_field": {
+                  "measured_degree": 45,
+                  "mm_per_natural_unit": 1.5712356374270724
+                }
+              },
+              {
+                "degree": 60,
+                "delta_U_per_increasing_C_N": 1.3215746980844718,
+                "transverse_reaction_N": 2.289037416940073,
+                "retained_radial_N": 1.3215747258073305,
+                "retained_transverse_N": 2.2890374006384584,
+                "normalized_radial_derivative": null,
+                "normalization_from_same_field": null
+              },
+              {
+                "degree": 90,
+                "delta_U_per_increasing_C_N": 2.6431519023254513,
+                "transverse_reaction_N": 0.0000014469301343276873,
+                "retained_radial_N": 2.643151902069268,
+                "retained_transverse_N": 0.0000014147706270412758,
+                "normalized_radial_derivative": null,
+                "normalization_from_same_field": null
+              }
+            ]
+          }
+        },
+        "conclusions": [
+          {
+            "degree": 0,
+            "measured_direction": "decreasing_energy_for_feasible_positive_C",
+            "fixed_angle_engineering_interpretation": "feasible_descent_from_zero",
+            "direct_natural_units_both_sources": false
+          },
+          {
+            "degree": 30,
+            "measured_direction": "decreasing_energy_for_feasible_positive_C",
+            "fixed_angle_engineering_interpretation": "feasible_descent_from_zero",
+            "direct_natural_units_both_sources": false
+          },
+          {
+            "degree": 45,
+            "measured_direction": "within_original_45deg_force_resolution",
+            "fixed_angle_engineering_interpretation": "local_minimum_neighborhood_boundary_location_unresolved",
+            "direct_natural_units_both_sources": true
+          },
+          {
+            "degree": 60,
+            "measured_direction": "increasing_energy_for_feasible_positive_C",
+            "fixed_angle_engineering_interpretation": "boundary_minimum_on_resolved_fixed_face",
+            "direct_natural_units_both_sources": false
+          },
+          {
+            "degree": 90,
+            "measured_direction": "increasing_energy_for_feasible_positive_C",
+            "fixed_angle_engineering_interpretation": "boundary_minimum_on_resolved_fixed_face",
+            "direct_natural_units_both_sources": false
+          }
+        ],
+        "whole_harmonic_plane_released": "nonstationary_on_both_rules",
+        "physical_scope": "The first variations use the measured gradient on feasible unit-C lifts. R(2a) rotates both constraint rows and the dual reaction. The fixed-C/S tangent is common to all angles and is contained in the measured positive 45-degree fixed-S section. Positive inward work and the positive fixed-face section give the constrained boundary-minimum interpretation at the resolution of the measured face. Strong raw slope signs agree for G3/G5 and the retained lifts. Normalized values only use the original angle or an independently recorded same-field lift; a 90-degree change reverses both rows. No raw force in N is tested against the stationarity threshold in the natural reference coordinates."
+      },
+      "small_radial_force_N": {
+        "legacy": 0.00000318357220943676,
+        "canonical": -0.0000014469301344854976,
+        "absolute_difference": 0.000004630502343922258,
+        "force_sign_classification_inferred": false
+      }
+    },
+    {
+      "body": "H150",
+      "h_mm": 0.6,
+      "degree": 45,
+      "legacy_G5_source": "G5 on 855 shoulder spans with 32 cap panels and 128 azimuths",
+      "legacy_source": "same_two_constraints_zero_field",
+      "legacy_x_sha256": "35e1c784d64ab1ba6e7c35dc494be05d6a29feb8a45f1bdca3a9bad37059294c",
+      "canonical_x_sha256": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf",
+      "measured_CS_mm": {
+        "legacy": [
+          -1.928314159833721e-16,
+          -1.7763568394002505e-15
+        ],
+        "canonical": [
+          4.863270337298283e-18,
+          5.329070518200751e-15
+        ]
+      },
+      "compared": {
+        "total_J": {
+          "legacy_G5": 0.04388293051674813,
+          "canonical_G5": 0.043882767670876045,
+          "absolute_difference": 1.628458720856485e-7,
+          "relative_to_abs_canonical_G5": 0.000003710929841686477,
+          "within_2pct": true
+        },
+        "membrane_J": {
+          "legacy_G5": 0.001432242999000542,
+          "canonical_G5": 0.0014322949179197098,
+          "absolute_difference": 5.191891916779892e-8,
+          "relative_to_abs_canonical_G5": 0.00003624876309915758,
+          "within_2pct": true
+        },
+        "bending_J": {
+          "legacy_G5": 0.04245068751774759,
+          "canonical_G5": 0.04245047275295633,
+          "absolute_difference": 2.1476479125648318e-7,
+          "relative_to_abs_canonical_G5": 0.000005059184911940151,
+          "within_2pct": true
+        },
+        "quadrature_mid_abs": {
+          "legacy_G5": 0.0009857700411460312,
+          "canonical_G5": 0.000980949613812062,
+          "absolute_difference": 0.000004820427333969207,
+          "relative_to_abs_canonical_G5": 0.004914041726604667,
+          "within_2pct": true
+        },
+        "quadrature_exterior_abs": {
+          "legacy_G5": 0.005223376322138523,
+          "canonical_G5": 0.005238374076629141,
+          "absolute_difference": 0.000014997754490617653,
+          "relative_to_abs_canonical_G5": 0.00286305526700159,
+          "within_2pct": true
+        },
+        "quadrature_interior_abs": {
+          "legacy_G5": 0.004535169753766575,
+          "canonical_G5": 0.0045351128146906405,
+          "absolute_difference": 5.6939075934216155e-8,
+          "relative_to_abs_canonical_G5": 0.000012555161968578331,
+          "within_2pct": true
+        },
+        "maximum_surface_abs": {
+          "legacy_G5": 0.005223376322138523,
+          "canonical_G5": 0.005238374076629141,
+          "absolute_difference": 0.000014997754490617653,
+          "relative_to_abs_canonical_G5": 0.00286305526700159,
+          "within_2pct": true
+        }
+      },
+      "canonical_same_field_release": {
+        "sources": {
+          "G3": {
+            "stored_gradient_sha256": "fdc37453bef79c9d01f4b2499348b97dbc746cef3e368027902e2f7830e56e09",
+            "fixed_face_projected_l2": 0.000008153894669194233,
+            "measured_45deg_positive_fixed_S_section_lambda_min": 0.009647952630387896,
+            "measured_fixed_S_dimension": 3002,
+            "reaction_plane_norm_N": 8.757370412776885,
+            "at_45deg_relaxed_force_N": -1.6056600495413752e-14,
+            "at_45deg_face_force_allowance_N": 0.00008211902190251548,
+            "at_45deg_relaxed_stiffness_N_per_mm": 1.0084491577094026,
+            "angles": [
+              {
+                "degree": 0,
+                "delta_U_per_increasing_C_N": -8.757370412776774,
+                "transverse_reaction_N": -0.0000013908540399239066,
+                "retained_radial_N": -8.757370413883885,
+                "retained_transverse_N": -0.0000013448034779105418,
+                "normalized_radial_derivative": -7.086002254839766,
+                "normalization_from_same_field": {
+                  "measured_degree": 90,
+                  "mm_per_natural_unit": 0.8091472577774569
+                }
+              },
+              {
+                "degree": 30,
+                "delta_U_per_increasing_C_N": -4.378686410903319,
+                "transverse_reaction_N": 7.584104552387882,
+                "retained_radial_N": -4.378686371575918,
+                "retained_transverse_N": 7.584104576371949,
+                "normalized_radial_derivative": -3.7265624046768444,
+                "normalization_from_same_field": {
+                  "measured_degree": 120,
+                  "mm_per_natural_unit": 0.851068575131885
+                }
+              },
+              {
+                "degree": 45,
+                "delta_U_per_increasing_C_N": -0.0000013908540399239066,
+                "transverse_reaction_N": 8.757370412776774,
+                "retained_radial_N": -0.0000013448034779105418,
+                "retained_transverse_N": 8.757370413883885,
+                "normalized_radial_derivative": -0.0000012052584640843478,
+                "normalization_from_same_field": {
+                  "measured_degree": 45,
+                  "mm_per_natural_unit": 0.866559990436149
+                }
+              },
+              {
+                "degree": 60,
+                "delta_U_per_increasing_C_N": 4.378684001873456,
+                "transverse_reaction_N": 7.584105943241922,
+                "retained_radial_N": 4.378684042307968,
+                "retained_transverse_N": 7.584105921175427,
+                "normalized_radial_derivative": 3.726560354222115,
+                "normalization_from_same_field": {
+                  "measured_degree": 60,
+                  "mm_per_natural_unit": 0.8510685750850422
+                }
+              },
+              {
+                "degree": 90,
+                "delta_U_per_increasing_C_N": 8.757370412776774,
+                "transverse_reaction_N": 0.0000013908540399239066,
+                "retained_radial_N": 8.757370413883885,
+                "retained_transverse_N": 0.0000013448034779105418,
+                "normalized_radial_derivative": 7.086002254839766,
+                "normalization_from_same_field": {
+                  "measured_degree": 90,
+                  "mm_per_natural_unit": 0.8091472577774569
+                }
+              }
+            ]
+          },
+          "G5": {
+            "stored_gradient_sha256": "3353e5b51ce8258d31176d1b7ecc4e9355b09542589b02a37371862be518791a",
+            "fixed_face_projected_l2": 0.000008154093397984717,
+            "measured_45deg_positive_fixed_S_section_lambda_min": 0.009647952631601888,
+            "measured_fixed_S_dimension": 3002,
+            "reaction_plane_norm_N": 8.757370422068414,
+            "at_45deg_relaxed_force_N": -2.2745694218299926e-14,
+            "at_45deg_face_force_allowance_N": 0.00008212102332645659,
+            "at_45deg_relaxed_stiffness_N_per_mm": 1.008449157835274,
+            "angles": [
+              {
+                "degree": 0,
+                "delta_U_per_increasing_C_N": -8.757370422068304,
+                "transverse_reaction_N": -0.0000013908540363630576,
+                "retained_radial_N": -8.75737042327616,
+                "retained_transverse_N": -0.0000013448034807022512,
+                "normalized_radial_derivative": -7.086002262357986,
+                "normalization_from_same_field": {
+                  "measured_degree": 90,
+                  "mm_per_natural_unit": 0.8091472577774569
+                }
+              },
+              {
+                "degree": 30,
+                "delta_U_per_increasing_C_N": -4.378686415549081,
+                "transverse_reaction_N": 7.584104560434584,
+                "retained_radial_N": -4.378686376272058,
+                "retained_transverse_N": 7.584104584505896,
+                "normalized_radial_derivative": -3.7265624086307088,
+                "normalization_from_same_field": {
+                  "measured_degree": 120,
+                  "mm_per_natural_unit": 0.851068575131885
+                }
+              },
+              {
+                "degree": 45,
+                "delta_U_per_increasing_C_N": -0.0000013908540363630576,
+                "transverse_reaction_N": 8.757370422068304,
+                "retained_radial_N": -0.0000013448034807022512,
+                "retained_transverse_N": 8.75737042327616,
+                "normalized_radial_derivative": -0.0000012052584610090365,
+                "normalization_from_same_field": {
+                  "measured_degree": 45,
+                  "mm_per_natural_unit": 0.866559990436149
+                }
+              },
+              {
+                "degree": 60,
+                "delta_U_per_increasing_C_N": 4.378684006519223,
+                "transverse_reaction_N": 7.58410595128862,
+                "retained_radial_N": 4.378684047004103,
+                "retained_transverse_N": 7.584105929309377,
+                "normalized_radial_derivative": 3.726560358175984,
+                "normalization_from_same_field": {
+                  "measured_degree": 60,
+                  "mm_per_natural_unit": 0.8510685750850422
+                }
+              },
+              {
+                "degree": 90,
+                "delta_U_per_increasing_C_N": 8.757370422068304,
+                "transverse_reaction_N": 0.0000013908540363630576,
+                "retained_radial_N": 8.75737042327616,
+                "retained_transverse_N": 0.0000013448034807022512,
+                "normalized_radial_derivative": 7.086002262357986,
+                "normalization_from_same_field": {
+                  "measured_degree": 90,
+                  "mm_per_natural_unit": 0.8091472577774569
+                }
+              }
+            ]
+          }
+        },
+        "conclusions": [
+          {
+            "degree": 0,
+            "measured_direction": "decreasing_energy_for_feasible_positive_C",
+            "fixed_angle_engineering_interpretation": "feasible_descent_from_zero",
+            "direct_natural_units_both_sources": true
+          },
+          {
+            "degree": 30,
+            "measured_direction": "decreasing_energy_for_feasible_positive_C",
+            "fixed_angle_engineering_interpretation": "feasible_descent_from_zero",
+            "direct_natural_units_both_sources": true
+          },
+          {
+            "degree": 45,
+            "measured_direction": "within_original_45deg_force_resolution",
+            "fixed_angle_engineering_interpretation": "local_minimum_neighborhood_boundary_location_unresolved",
+            "direct_natural_units_both_sources": true
+          },
+          {
+            "degree": 60,
+            "measured_direction": "increasing_energy_for_feasible_positive_C",
+            "fixed_angle_engineering_interpretation": "boundary_minimum_on_resolved_fixed_face",
+            "direct_natural_units_both_sources": true
+          },
+          {
+            "degree": 90,
+            "measured_direction": "increasing_energy_for_feasible_positive_C",
+            "fixed_angle_engineering_interpretation": "boundary_minimum_on_resolved_fixed_face",
+            "direct_natural_units_both_sources": true
+          }
+        ],
+        "whole_harmonic_plane_released": "nonstationary_on_both_rules",
+        "physical_scope": "The first variations use the measured gradient on feasible unit-C lifts. R(2a) rotates both constraint rows and the dual reaction. The fixed-C/S tangent is common to all angles and is contained in the measured positive 45-degree fixed-S section. Positive inward work and the positive fixed-face section give the constrained boundary-minimum interpretation at the resolution of the measured face. Strong raw slope signs agree for G3/G5 and the retained lifts. Normalized values only use the original angle or an independently recorded same-field lift; a 90-degree change reverses both rows. No raw force in N is tested against the stationarity threshold in the natural reference coordinates."
+      },
+      "small_radial_force_N": {
+        "legacy": 2.6630324475751358e-9,
+        "canonical": -0.0000013908540369438139,
+        "absolute_difference": 0.000001393517069391389,
+        "force_sign_classification_inferred": false
+      }
+    },
+    {
+      "body": "D150",
+      "h_mm": 0.6,
+      "degree": 45,
+      "legacy_G5_source": "G5 / 128-angle",
+      "legacy_source": "individually_corrected_i23_to_zero",
+      "legacy_x_sha256": "7f194d8e1fd810178b92c618504d8bdd62989aee455782299fd3e77f533fdfcb",
+      "canonical_x_sha256": "2640876cfa5f1a6cf53aca6708ad12a7706e63ece3776adfa008910b581b53fa",
+      "measured_CS_mm": {
+        "legacy": [
+          6.401754983058685e-16,
+          8.881784197001252e-16
+        ],
+        "canonical": [
+          2.1143522810171548e-16,
+          -5.329070518200751e-15
+        ]
+      },
+      "compared": {
+        "total_J": {
+          "legacy_G5": 0.04330798344416828,
+          "canonical_G5": 0.04330780470605804,
+          "absolute_difference": 1.7873811024304853e-7,
+          "relative_to_abs_canonical_G5": 0.000004127157020684682,
+          "within_2pct": true
+        },
+        "membrane_J": {
+          "legacy_G5": 0.0015851579577374007,
+          "canonical_G5": 0.001585189554713119,
+          "absolute_difference": 3.159697571837074e-8,
+          "relative_to_abs_canonical_G5": 0.000019932616654220273,
+          "within_2pct": true
+        },
+        "bending_J": {
+          "legacy_G5": 0.04172282548643088,
+          "canonical_G5": 0.04172261515134492,
+          "absolute_difference": 2.103350859594677e-7,
+          "relative_to_abs_canonical_G5": 0.000005041272825217131,
+          "within_2pct": true
+        },
+        "quadrature_mid_abs": {
+          "legacy_G5": 0.001200383443259075,
+          "canonical_G5": 0.0011936954751630938,
+          "absolute_difference": 0.000006687968095981213,
+          "relative_to_abs_canonical_G5": 0.0056027422698133635,
+          "within_2pct": true
+        },
+        "quadrature_exterior_abs": {
+          "legacy_G5": 0.006293941970441721,
+          "canonical_G5": 0.006312146076695658,
+          "absolute_difference": 0.000018204106253937036,
+          "relative_to_abs_canonical_G5": 0.0028839805088076626,
+          "within_2pct": true
+        },
+        "quadrature_interior_abs": {
+          "legacy_G5": 0.0053953367292820294,
+          "canonical_G5": 0.005390506136005842,
+          "absolute_difference": 0.000004830593276187664,
+          "relative_to_abs_canonical_G5": 0.0008961298168128881,
+          "within_2pct": true
+        },
+        "maximum_surface_abs": {
+          "legacy_G5": 0.006293941970441721,
+          "canonical_G5": 0.006312146076695658,
+          "absolute_difference": 0.000018204106253937036,
+          "relative_to_abs_canonical_G5": 0.0028839805088076626,
+          "within_2pct": true
+        }
+      },
+      "canonical_same_field_release": {
+        "sources": {
+          "G3": {
+            "stored_gradient_sha256": "66dd5e49fc811b92bdcff32cc158af9079e6a8126cfb338238a00375919b8f22",
+            "fixed_face_projected_l2": 0.000008338791555130526,
+            "measured_45deg_positive_fixed_S_section_lambda_min": 0.01402987767993574,
+            "measured_fixed_S_dimension": 3002,
+            "reaction_plane_norm_N": 10.476964259358065,
+            "at_45deg_relaxed_force_N": -2.1269964955578252e-13,
+            "at_45deg_face_force_allowance_N": 0.00008330646212246836,
+            "at_45deg_relaxed_stiffness_N_per_mm": 1.46104364361905,
+            "angles": [
+              {
+                "degree": 0,
+                "delta_U_per_increasing_C_N": -10.476964259358006,
+                "transverse_reaction_N": 0.0000010998205143340005,
+                "retained_radial_N": -10.476964258224266,
+                "retained_transverse_N": 0.0000011068944814843912,
+                "normalized_radial_derivative": null,
+                "normalization_from_same_field": null
+              },
+              {
+                "degree": 30,
+                "delta_U_per_increasing_C_N": -5.238481177206498,
+                "transverse_reaction_N": 9.073317753055907,
+                "retained_radial_N": -5.238481170513393,
+                "retained_transverse_N": 9.073317755611042,
+                "normalized_radial_derivative": null,
+                "normalization_from_same_field": null
+              },
+              {
+                "degree": 45,
+                "delta_U_per_increasing_C_N": 0.0000010998205143340005,
+                "transverse_reaction_N": 10.476964259358006,
+                "retained_radial_N": 0.0000011068944814843912,
+                "retained_transverse_N": 10.476964258224266,
+                "normalized_radial_derivative": 7.941827710286045e-7,
+                "normalization_from_same_field": {
+                  "measured_degree": 45,
+                  "mm_per_natural_unit": 0.7221021623935531
+                }
+              },
+              {
+                "degree": 60,
+                "delta_U_per_increasing_C_N": 5.238483082151508,
+                "transverse_reaction_N": 9.073316653235391,
+                "retained_radial_N": 5.238483087710873,
+                "retained_transverse_N": 9.073316648716562,
+                "normalized_radial_derivative": null,
+                "normalization_from_same_field": null
+              },
+              {
+                "degree": 90,
+                "delta_U_per_increasing_C_N": 10.476964259358006,
+                "transverse_reaction_N": -0.0000010998205143340005,
+                "retained_radial_N": 10.476964258224266,
+                "retained_transverse_N": -0.0000011068944814843912,
+                "normalized_radial_derivative": null,
+                "normalization_from_same_field": null
+              }
+            ]
+          },
+          "G5": {
+            "stored_gradient_sha256": "191ba1e49e5f4d01a5f3def8f27b7648f11ecbe50047d97464dd51065d9558ae",
+            "fixed_face_projected_l2": 0.000008338963729721926,
+            "measured_45deg_positive_fixed_S_section_lambda_min": 0.014029877681543481,
+            "measured_fixed_S_dimension": 3002,
+            "reaction_plane_norm_N": 10.476964269321241,
+            "at_45deg_relaxed_force_N": -2.1282628436947223e-13,
+            "at_45deg_face_force_allowance_N": 0.00008330818219069135,
+            "at_45deg_relaxed_stiffness_N_per_mm": 1.4610436437869818,
+            "angles": [
+              {
+                "degree": 0,
+                "delta_U_per_increasing_C_N": -10.476964269321183,
+                "transverse_reaction_N": 0.0000010998205227936071,
+                "retained_radial_N": -10.476964268291086,
+                "retained_transverse_N": 0.000001106894488818802,
+                "normalized_radial_derivative": null,
+                "normalization_from_same_field": null
+              },
+              {
+                "degree": 30,
+                "delta_U_per_increasing_C_N": -5.238481182188079,
+                "transverse_reaction_N": 9.073317761684274,
+                "retained_radial_N": -5.238481175546796,
+                "retained_transverse_N": 9.073317764329166,
+                "normalized_radial_derivative": null,
+                "normalization_from_same_field": null
+              },
+              {
+                "degree": 45,
+                "delta_U_per_increasing_C_N": 0.0000010998205227936071,
+                "transverse_reaction_N": 10.476964269321183,
+                "retained_radial_N": 0.000001106894488818802,
+                "retained_transverse_N": 10.476964268291086,
+                "normalized_radial_derivative": 7.941827771510378e-7,
+                "normalization_from_same_field": {
+                  "measured_degree": 45,
+                  "mm_per_natural_unit": 0.7221021623935531
+                }
+              },
+              {
+                "degree": 60,
+                "delta_U_per_increasing_C_N": 5.238483087133104,
+                "transverse_reaction_N": 9.073316661863752,
+                "retained_radial_N": 5.23848309274429,
+                "retained_transverse_N": 9.07331665743468,
+                "normalized_radial_derivative": null,
+                "normalization_from_same_field": null
+              },
+              {
+                "degree": 90,
+                "delta_U_per_increasing_C_N": 10.476964269321183,
+                "transverse_reaction_N": -0.0000010998205227936071,
+                "retained_radial_N": 10.476964268291086,
+                "retained_transverse_N": -0.000001106894488818802,
+                "normalized_radial_derivative": null,
+                "normalization_from_same_field": null
+              }
+            ]
+          }
+        },
+        "conclusions": [
+          {
+            "degree": 0,
+            "measured_direction": "decreasing_energy_for_feasible_positive_C",
+            "fixed_angle_engineering_interpretation": "feasible_descent_from_zero",
+            "direct_natural_units_both_sources": false
+          },
+          {
+            "degree": 30,
+            "measured_direction": "decreasing_energy_for_feasible_positive_C",
+            "fixed_angle_engineering_interpretation": "feasible_descent_from_zero",
+            "direct_natural_units_both_sources": false
+          },
+          {
+            "degree": 45,
+            "measured_direction": "within_original_45deg_force_resolution",
+            "fixed_angle_engineering_interpretation": "local_minimum_neighborhood_boundary_location_unresolved",
+            "direct_natural_units_both_sources": true
+          },
+          {
+            "degree": 60,
+            "measured_direction": "increasing_energy_for_feasible_positive_C",
+            "fixed_angle_engineering_interpretation": "boundary_minimum_on_resolved_fixed_face",
+            "direct_natural_units_both_sources": false
+          },
+          {
+            "degree": 90,
+            "measured_direction": "increasing_energy_for_feasible_positive_C",
+            "fixed_angle_engineering_interpretation": "boundary_minimum_on_resolved_fixed_face",
+            "direct_natural_units_both_sources": false
+          }
+        ],
+        "whole_harmonic_plane_released": "nonstationary_on_both_rules",
+        "physical_scope": "The first variations use the measured gradient on feasible unit-C lifts. R(2a) rotates both constraint rows and the dual reaction. The fixed-C/S tangent is common to all angles and is contained in the measured positive 45-degree fixed-S section. Positive inward work and the positive fixed-face section give the constrained boundary-minimum interpretation at the resolution of the measured face. Strong raw slope signs agree for G3/G5 and the retained lifts. Normalized values only use the original angle or an independently recorded same-field lift; a 90-degree change reverses both rows. No raw force in N is tested against the stationarity threshold in the natural reference coordinates."
+      },
+      "small_radial_force_N": {
+        "legacy": 7.895542035134607e-7,
+        "canonical": 0.0000010998205221961541,
+        "absolute_difference": 3.1026631868269344e-7,
+        "force_sign_classification_inferred": false
+      }
+    },
+    {
+      "body": "H150",
+      "h_mm": 0.8,
+      "degree": 45,
+      "legacy_G5_source": "G5/128",
+      "legacy_source": "individually_corrected_i23_to_zero",
+      "legacy_x_sha256": "1f1a182b7a1018feae198175e98add7040bfe4ad4773a086738ae9c6cd0aa4d5",
+      "canonical_x_sha256": "186730be14b468e2c9f82f731c8bda052bd068c78c5fd76d60643300ddbfc10c",
+      "measured_CS_mm": {
+        "legacy": [
+          -9.914961108601159e-16,
+          -3.552713678800501e-15
+        ],
+        "canonical": [
+          -2.83405335436261e-16,
+          -1.0658141036401503e-14
+        ]
+      },
+      "compared": {
+        "total_J": {
+          "legacy_G5": 0.10190822734183591,
+          "canonical_G5": 0.1019077919423415,
+          "absolute_difference": 4.3539949441673276e-7,
+          "relative_to_abs_canonical_G5": 0.000004272484822976812,
+          "within_2pct": true
+        },
+        "membrane_J": {
+          "legacy_G5": 0.003907936842581656,
+          "canonical_G5": 0.003907983037423309,
+          "absolute_difference": 4.619484165243465e-8,
+          "relative_to_abs_canonical_G5": 0.000011820635148634825,
+          "within_2pct": true
+        },
+        "bending_J": {
+          "legacy_G5": 0.09800029049925425,
+          "canonical_G5": 0.09799980890491819,
+          "absolute_difference": 4.815943360630959e-7,
+          "relative_to_abs_canonical_G5": 0.000004914237501527686,
+          "within_2pct": true
+        },
+        "quadrature_mid_abs": {
+          "legacy_G5": 0.0013121836997089258,
+          "canonical_G5": 0.0013044883686680944,
+          "absolute_difference": 0.000007695331040831303,
+          "relative_to_abs_canonical_G5": 0.005899118172045008,
+          "within_2pct": true
+        },
+        "quadrature_exterior_abs": {
+          "legacy_G5": 0.0069127461319282305,
+          "canonical_G5": 0.006932521098512622,
+          "absolute_difference": 0.0000197749665843917,
+          "relative_to_abs_canonical_G5": 0.002852492809381342,
+          "within_2pct": true
+        },
+        "quadrature_interior_abs": {
+          "legacy_G5": 0.006022288662964476,
+          "canonical_G5": 0.006018437628936222,
+          "absolute_difference": 0.000003851034028253333,
+          "relative_to_abs_canonical_G5": 0.0006398727154266473,
+          "within_2pct": true
+        },
+        "maximum_surface_abs": {
+          "legacy_G5": 0.0069127461319282305,
+          "canonical_G5": 0.006932521098512622,
+          "absolute_difference": 0.0000197749665843917,
+          "relative_to_abs_canonical_G5": 0.002852492809381342,
+          "within_2pct": true
+        }
+      },
+      "canonical_same_field_release": {
+        "sources": {
+          "G3": {
+            "stored_gradient_sha256": "6a823e1e6d4b6b836dd2c2c2e4eb12139f0c5359d72ad539db2435511b0d2f96",
+            "fixed_face_projected_l2": 0.00000708149151883793,
+            "measured_45deg_positive_fixed_S_section_lambda_min": 0.016979835649866094,
+            "measured_fixed_S_dimension": 3002,
+            "reaction_plane_norm_N": 20.408471073428043,
+            "at_45deg_relaxed_force_N": 1.3497536419556538e-13,
+            "at_45deg_face_force_allowance_N": 0.00008130932896060294,
+            "at_45deg_relaxed_stiffness_N_per_mm": 2.354961751320855,
+            "angles": [
+              {
+                "degree": 0,
+                "delta_U_per_increasing_C_N": -20.408471073427975,
+                "transverse_reaction_N": 0.0000016641884627163334,
+                "retained_radial_N": -20.408471071068085,
+                "retained_transverse_N": 0.000001639715253238724,
+                "normalized_radial_derivative": null,
+                "normalization_from_same_field": null
+              },
+              {
+                "degree": 30,
+                "delta_U_per_increasing_C_N": -10.204234095484502,
+                "transverse_reaction_N": 17.67425523408273,
+                "retained_radial_N": -10.204234115498979,
+                "retained_transverse_N": 17.674255219802397,
+                "normalized_radial_derivative": null,
+                "normalization_from_same_field": null
+              },
+              {
+                "degree": 45,
+                "delta_U_per_increasing_C_N": 0.0000016641884627163334,
+                "transverse_reaction_N": 20.408471073427975,
+                "retained_radial_N": 0.000001639715253238724,
+                "retained_transverse_N": 20.408471071068085,
+                "normalized_radial_derivative": 9.482364744407802e-7,
+                "normalization_from_same_field": {
+                  "measured_degree": 45,
+                  "mm_per_natural_unit": 0.5697891170854779
+                }
+              },
+              {
+                "degree": 60,
+                "delta_U_per_increasing_C_N": 10.204236977943474,
+                "transverse_reaction_N": 17.67425356989427,
+                "retained_radial_N": 10.204236955569106,
+                "retained_transverse_N": 17.674253580087147,
+                "normalized_radial_derivative": null,
+                "normalization_from_same_field": null
+              },
+              {
+                "degree": 90,
+                "delta_U_per_increasing_C_N": 20.408471073427975,
+                "transverse_reaction_N": -0.0000016641884627163334,
+                "retained_radial_N": 20.408471071068085,
+                "retained_transverse_N": -0.000001639715253238724,
+                "normalized_radial_derivative": null,
+                "normalization_from_same_field": null
+              }
+            ]
+          },
+          "G5": {
+            "stored_gradient_sha256": "ffbfcc588f54a8a84f6353dc5bf742d29761554a1053716ebb525c9f6505495e",
+            "fixed_face_projected_l2": 0.000007082644001688575,
+            "measured_45deg_positive_fixed_S_section_lambda_min": 0.01697983565170964,
+            "measured_fixed_S_dimension": 3002,
+            "reaction_plane_norm_N": 20.40847109162358,
+            "at_45deg_relaxed_force_N": 1.2659318036278413e-13,
+            "at_45deg_face_force_allowance_N": 0.00008132256173139307,
+            "at_45deg_relaxed_stiffness_N_per_mm": 2.354961751576261,
+            "angles": [
+              {
+                "degree": 0,
+                "delta_U_per_increasing_C_N": -20.40847109162351,
+                "transverse_reaction_N": 0.0000016641884712425973,
+                "retained_radial_N": -20.40847108944776,
+                "retained_transverse_N": 0.0000016397152719077866,
+                "normalized_radial_derivative": null,
+                "normalization_from_same_field": null
+              },
+              {
+                "degree": 30,
+                "delta_U_per_increasing_C_N": -10.204234104582262,
+                "transverse_reaction_N": 17.67425524984053,
+                "retained_radial_N": -10.204234124688801,
+                "retained_transverse_N": 17.674255235719674,
+                "normalized_radial_derivative": null,
+                "normalization_from_same_field": null
+              },
+              {
+                "degree": 45,
+                "delta_U_per_increasing_C_N": 0.0000016641884712425973,
+                "transverse_reaction_N": 20.40847109162351,
+                "retained_radial_N": 0.0000016397152719077866,
+                "retained_transverse_N": 20.40847108944776,
+                "normalized_radial_derivative": 9.482364792808616e-7,
+                "normalization_from_same_field": {
+                  "measured_degree": 45,
+                  "mm_per_natural_unit": 0.5697891170854779
+                }
+              },
+              {
+                "degree": 60,
+                "delta_U_per_increasing_C_N": 10.204236987041249,
+                "transverse_reaction_N": 17.674253585652057,
+                "retained_radial_N": 10.20423696475896,
+                "retained_transverse_N": 17.6742535960044,
+                "normalized_radial_derivative": null,
+                "normalization_from_same_field": null
+              },
+              {
+                "degree": 90,
+                "delta_U_per_increasing_C_N": 20.40847109162351,
+                "transverse_reaction_N": -0.0000016641884712425973,
+                "retained_radial_N": 20.40847108944776,
+                "retained_transverse_N": -0.0000016397152719077866,
+                "normalized_radial_derivative": null,
+                "normalization_from_same_field": null
+              }
+            ]
+          }
+        },
+        "conclusions": [
+          {
+            "degree": 0,
+            "measured_direction": "decreasing_energy_for_feasible_positive_C",
+            "fixed_angle_engineering_interpretation": "feasible_descent_from_zero",
+            "direct_natural_units_both_sources": false
+          },
+          {
+            "degree": 30,
+            "measured_direction": "decreasing_energy_for_feasible_positive_C",
+            "fixed_angle_engineering_interpretation": "feasible_descent_from_zero",
+            "direct_natural_units_both_sources": false
+          },
+          {
+            "degree": 45,
+            "measured_direction": "within_original_45deg_force_resolution",
+            "fixed_angle_engineering_interpretation": "local_minimum_neighborhood_boundary_location_unresolved",
+            "direct_natural_units_both_sources": true
+          },
+          {
+            "degree": 60,
+            "measured_direction": "increasing_energy_for_feasible_positive_C",
+            "fixed_angle_engineering_interpretation": "boundary_minimum_on_resolved_fixed_face",
+            "direct_natural_units_both_sources": false
+          },
+          {
+            "degree": 90,
+            "measured_direction": "increasing_energy_for_feasible_positive_C",
+            "fixed_angle_engineering_interpretation": "boundary_minimum_on_resolved_fixed_face",
+            "direct_natural_units_both_sources": false
+          }
+        ],
+        "whole_harmonic_plane_released": "nonstationary_on_both_rules",
+        "physical_scope": "The first variations use the measured gradient on feasible unit-C lifts. R(2a) rotates both constraint rows and the dual reaction. The fixed-C/S tangent is common to all angles and is contained in the measured positive 45-degree fixed-S section. Positive inward work and the positive fixed-face section give the constrained boundary-minimum interpretation at the resolution of the measured face. Strong raw slope signs agree for G3/G5 and the retained lifts. Normalized values only use the original angle or an independently recorded same-field lift; a 90-degree change reverses both rows. No raw force in N is tested against the stationarity threshold in the natural reference coordinates."
+      },
+      "small_radial_force_N": {
+        "legacy": -0.0000016463243653196594,
+        "canonical": 0.000001664188469850936,
+        "absolute_difference": 0.0000033105128351705954,
+        "force_sign_classification_inferred": false
+      }
+    }
+  ],
+  "reaction_rotation_scope": "Both harmonics released allows a descent direction along the negative reaction covector. The 45-degree F15 comparison is separate from the five-direction canonical field readback.",
+  "relative_denominator": "canonical_F5 G5",
+  "meridian_and_step_comparisons_replaced": 0,
+  "new_equilibrium_solves": 0,
+  "new_source_integrals": 0,
+  "complete_source_angular_refinement_claimed": false,
+  "strict_space_nesting_inferred": false,
+  "interior_amplitudes_verified_by_this_comparison": 0,
+  "scope": "The measured legacy F15 and canonical F5 fields meet the same two zero harmonic controls on the body and thickness of the row. Compare only their recorded G5 energy and quadrature strain peaks; the small radial forces remain separate. The H150 0.6 mm table uses its common zero projected to 45 degrees."
+}

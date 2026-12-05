@@ -1,105 +1,109 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 158: start the H060 compliant/free fine-pad phase-635 history at natural A through 10 degrees, independently release the two hands from the actual H080 compliant synchronous 45-degree phase-634 field, continue the actual H080 synchronous return-310 pressure field in 3584 allowed coordinates, and resume the measured sixty-degree material work using its complete archived G3 source. Publish the D150 step comparison and H020/H080 history updates through the existing source-pointer publisher. All completed equilibria and archived source integrals are reused.",
+  "purpose": "Extension 159: read the twelve already completed thirty-degree G3 sections from ordinary checked-out Git files; classify the actual accepted H020 outgoing-45 zero field on its own source tangents; resume both actual H020 synchronous states from run 139 with verified private mapped geometry transport; continue the H040 return-145 history from its own iteration-12 state. Publish measured zero-amplitude endpoint classifications, the H060 fine contact observations and the fourth actual hourly rules refresh. Reuse accepted states and saved source gradients; retain the original stationarity and adjacent-resolution gates.",
   "jobs": [
     {
-      "name": "verify-five-measured-phase-and-batch156-157-manifest-pointers",
-      "script": "check_measured_manifest_sources_4f20805d.py",
+      "name": "read-a30-fixed-positive-wall-twelve-actual-G3-sections",
+      "script": "receive_a30_actual_fixed_wall_G3_sections_before_time_budget_4f20805d.py",
       "args": [
-        "--receipt",
-        "{task}/results/extension_measured_phase_paths_and_batch156_157_manifest_4f20805d.json",
-        "--receipt-sha256",
-        "bb67eeccf1fc0958187a979647c2559797a3cfafc2fe1abc6fdee839289c6a55",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "contact-H060-compliant-free-actual-phase635-fine-pads-from-A-to-10",
-      "script": "contact_H060_compliant_free_from_natural_A_phase635_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H060_soft_free_fine_pad_635_natural_path_4f20805d.json",
-        "--registration-sha256",
-        "b26191a8b14e352624f483fa0b1dded7dddf11ebca46942c241aefa9776e412c",
-        "--through-index",
-        "2",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--kernel-cache-mib",
-        "7500",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "contact-H080-soft-sync-actual634-held45-release-waist-and-polar",
-      "script": "contact_H080_soft_sync45_release_actual634_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_soft_sync45_from_actual634_two_releases_4f20805d.json",
-        "--plan-sha256",
-        "6dab8459042c8341277a6d6af19b3568ec08b50e4452c72f2b1e9617f1cd75e8",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--kernel-cache-mib",
-        "7500",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "contact-H080-sync-return310-actual3584-current-Newton-after-pressure-screen",
-      "script": "contact_H080_sync_augmented3584_actual_screen_Newton_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H080_sync_return310_actual3584_screen_4f20805d.json",
-        "--registration-sha256",
-        "8b4deadcc860234774818e949e66572d1f68d14502c788d28f08f3c51b0ad985",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--kernel-cache-mib",
-        "7500",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "fold-a60-complete-328-G3-selected-fixed-material-and-actual-G5",
-      "script": "fold_a60_exact_field_selected_direction_resume_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
         "--out",
         "{out}",
         "--plan",
-        "parameters/fold_a60_exact_field_selected_direction_resume_4f20805d.json",
+        "parameters/receive_a30_actual_fixed_wall_G3_sections_before_time_budget_4f20805d.json",
         "--plan-sha",
-        "410a644dab9af1f3db52317693a90c70b0b4eb5fb1c339d111894c2491b23b75",
+        "bc3bdaf9c926a5e31fc93102933dab9d181e4d3b0ba52d8a2d9d4f7a53e08475"
+      ]
+    },
+    {
+      "name": "H020-actual-outgoing45-stationary-zero-static-tangent",
+      "script": "amplitude_H020_actual_zero45_static_section_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H020_actual_zero45_static_section_4f20805d.json",
+        "--plan-sha",
+        "01f9fc124a0c070430e867bd33aec843d53557a895eb6f7a53cf7a42620f1357",
         "--minutes",
-        "267",
+        "270"
+      ]
+    },
+    {
+      "name": "contact-H020-fixed270-sync-mapped-current-Newton-from-139-budget",
+      "script": "contact_H020_sync_139_mapped_actual_gradients_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H020_fixed_sync_out270_actual_639_G5_Newton_4f20805d.json",
+        "--plan-sha256",
+        "ff007e9e12b68609fa82b16ef400002ddacb7f05893228c42a09331045090e5f",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
         "--resume",
-        "47452515898/1/fold-a60-measured-chord-preserved-with-24-fixed-material-tests/15904196148/f0bfb147208f7f9e14c944af21c3b069a30ca746a7f191a94a22e2d27235b807"
+        "{task}/parameters/contact_H020_sync_fixed270_resume_actual_Newton_139_4f20805d.json",
+        "--resume-sha256",
+        "c9acef3242b107247434a2c25b3ad8870933c00869b85a7d0bc12d7eccb666f5"
+      ]
+    },
+    {
+      "name": "contact-H020-soft65-sync-mapped-current-Newton-from-139-budget",
+      "script": "contact_H020_sync_139_mapped_actual_gradients_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H020_soft_sync_out65_actual_639_G5_Newton_4f20805d.json",
+        "--plan-sha256",
+        "82cd8f8c66a393814d4cc517feefbeae57cbc7a3c446d6e70c6829e01205cfd4",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H020_sync_soft65_resume_actual_Newton_139_4f20805d.json",
+        "--resume-sha256",
+        "940a73c178dec60e6105bc1fc4ff5060338f7d944d7773208575ab48d87da8b6"
+      ]
+    },
+    {
+      "name": "H040-actual-return145-iteration12-zero-face-history-continue",
+      "script": "amplitude_H040_actual_zero_face_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H040_actual_zero_face_history_step5_4f20805d.json",
+        "--plan-sha",
+        "2e5b5d3d2ff65e6b99699f720540f8f0c4dc438354b0c519f40534eb4f0de006",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47414895521/1/H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/15904766023/6fae39af66ec10246c3dd305427b527fb2f2050b41a7307ea201c52e2d58d1a5"
       ]
     }
   ]

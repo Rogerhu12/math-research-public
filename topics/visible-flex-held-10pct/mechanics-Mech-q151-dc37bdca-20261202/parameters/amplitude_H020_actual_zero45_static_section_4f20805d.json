@@ -1,0 +1,55 @@
+{
+  "schema": "q151-actual-h020-canonical-zero45-stationary-static-tangent-v1",
+  "stationarity_gate": 0.00002,
+  "tangent_sign_gate": 1e-7,
+  "archived_frame": [
+    "parameters/amplitude_observed_canonical_material_frame_4f20805d.json",
+    "44dd5a8f1714c6cd0339c844c9fe32eea9eac9ede39ac0f77bfb1935b9b1b153"
+  ],
+  "history_point": {
+    "producer": "47398014025/1/H020-actual-40deg-iteration29-material-history-continue/15902589174/657cb1db6a14a2e3ee330a30c2524fc7263c6ed42f81574b243668b0e2e4de15",
+    "manifest_git": {
+      "bytes": 118932,
+      "sha1": "6c8667d8ddd6a99176c1381742fb0ddc96305461"
+    },
+    "source_commit": "8dc5ec215b9ac143c56f1e433ee298979b56e26b",
+    "entry_sha256": "73abdadc6320b58be38832b705b2141c06cb8089a16d031b6c473cdafd8f6b49",
+    "point": "points/cycle_009/point_result.json",
+    "progress": "points/cycle_009/progress.json",
+    "previous": "points/cycle_008/point_result.json",
+    "history_contract": "81c8158ec7e5049820d3a8906dd69438ef4a0b778ef6d5546de02fe47611a5c2",
+    "physical_plan": [
+      "parameters/amplitude_H020_exact_runtime_canonical_F5_history_step5_4f20805d.json",
+      "81b30f14a248c2a5172114067d180347853ed7523e6159f86cbb1fa5c24b61f5"
+    ],
+    "x_sha256": "6cab813f4a45a21047799873d307b1286c08ffe094757e432215c6434732082a",
+    "members": {
+      "source.json": "65118bf8e8b050e1b8cf82b2385dfa31b314826fbf05b0cc8dba41e7979e85d1",
+      "history_identity.json": "8b91449797e4189fac0d7068d989c7e1e9a9aa0736200c078c72abf26cdc035b",
+      "points/cycle_009/progress.json": "1a0440f5e0def8827918736612a258295c1c01b71980d7f4e99c42c083d9ad44",
+      "points/cycle_008/point_result.json": "fe3136ba34d38f8c6d457aaf0ee21b58d7129a47ae5e28fc2f1a25a25281ddcd",
+      "points/cycle_009/point_result.json": "ccf05c557d75081f3cb8f7f7940b061efd54db44e0e82daf5468cf20333af2e0",
+      "points/cycle_009/states/6cab813f4a45a21047799873d307b1286c08ffe094757e432215c6434732082a.npz": "124272b0b2b38a25fe4a6033b4ae372a97bb7b0f575bacb15ab6394bcb9d9faa",
+      "points/cycle_009/states/6cab813f4a45a21047799873d307b1286c08ffe094757e432215c6434732082a-witness.npz": "e204e3223ccbd58a29f39c4904c0dcd7cd09259c5f458f167311b98cbe2fa529",
+      "points/cycle_009/forces/G3/6cab813f4a45a21047799873d307b1286c08ffe094757e432215c6434732082a/G3_force.npz": "92f6279fcfd3cce81c8ba583c20bd2b1f94176224dc2688560b20771116787d0",
+      "points/cycle_009/forces/G5/6cab813f4a45a21047799873d307b1286c08ffe094757e432215c6434732082a/G5_force.npz": "b626795ad9479cb888913dc727e17bbd66a05c901b32c68cf6fb16f78fd652fc"
+    }
+  },
+  "operators": {
+    "amplitude_H060_outgoing45_actual_zero_face_4f20805d.py": "a9df640e9397e30fb973710733275257d61fa5c44d91003e5a234c5445a471eb",
+    "amplitude_H060_zero_face_event_tangent_4f20805d.py": "210144cabf1707b131b04fb058dca9e88008895007f8d3791c66843eaa929045",
+    "amplitude_canonical_first5_complete_phase_tangent_4f20805d.py": "153d4d97cb52db24172ef53d0044c55976a7ec79d876d692dd9ca6d5e3a4be66",
+    "amplitude_canonical_F5_recovered_history_4f20805d.py": "529356b3ed08a2215cd08c9008a66357548611e350cc3b8cd39b3ccbdbe304e4",
+    "amplitude_archived_native_harmonic_replay_4f20805d.py": "3c3a1c8727965879e0e2b201a1c1a224c0d8c6e05afb0bf66a7e30192615b73a",
+    "amplitude_archived_canonical_material_frame_4f20805d.py": "2f5e033d8a168600a5bcf99df1917d416b34fbd9468cfc68b3896f5c33871820",
+    "amplitude_actual_deformed_section_4f20805d.py": "a20d159cabc58226ff5bd4e6152de5744c4bd6fd4526ff555b17ca2ab6dc6496",
+    "amplitude_saved_section_coordinates_4f20805d.py": "6dc55ae88c78d029da3dccac57a47ce2aae829fe5f3354074e5e41ed00dd0b40",
+    "amplitude_multithickness_L2_anchors_4f20805d.py": "d1c282473d322fe6db0423d1705662b148709f5e1d6ed0ce35f076ed6193c4fb",
+    "amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "amplitude_canonical_thickness_reference_4f20805d.py": "07365ecbed1aaf5dc5407279742c6d343bc8ec4cf501bec2940f7bf82fe8f7f5",
+    "amplitude_paths_4f20805d.py": "5c8b8b53885f0ce57c68548763da2bf616e9bb0bd29247aab78ffdfcf81b4472",
+    "amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+    "amplitude_branch_source_levels_4f20805d.py": "411972cf1982ed8d0f99c7de9aeb801e638cbb223b489d15ccd72c2e3b82430e",
+    "amplitude_H020_actual_zero45_static_section_4f20805d.py": "7f5da87d3ec482d7f0b4d44998c28a1bdd9f980794f097dd2360f01254e44ed0"
+  }
+}
