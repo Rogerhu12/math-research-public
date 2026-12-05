@@ -112,8 +112,8 @@ def bounded_displacement(state,components,budget,width,gram):
     def E(V):
         w=entries(V)
         return gate[:,None]*DC(V,w)+(gp*w[3])[:,None]*C
-    n=len(X.l)
-    axes=[I(np.broadcast_to(v,(n,3))) for v in np.eye(3)]
+    point_count=len(X.l)
+    axes=[I(np.broadcast_to(v,(point_count,3))) for v in np.eye(3)]
     d0,d1,d2=[E(v) for v in axes]
     tr=d0[:,0]+d1[:,1]+d2[:,2]
     crosses=[transform.cross(d1,d2),transform.cross(d2,d0),transform.cross(d0,d1)]
