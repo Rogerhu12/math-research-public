@@ -11,6 +11,8 @@
 
 前会话 R1811–R1886 保留并细化上述全局量词；没有登记主目标已经完成。接续时先核新的论证真正减少哪项缺口。
 
+[R1929](results/R1929-complete-middle-fibres-and-real-quadratic-isogeny-fields.md)：已将全体原异常 $j$ 与中间映射 $X_1(p^2)\to X(1)$ 的唯一 $t_p=p(p^2-1)/2$ 次闭点严格对应；这些点的跨 $p$ 几何同源类有限性与主目标等价。另可要求 $\Phi_p(j,Y)$ 在固定的全部实二次域合成上不可约；异常时恰分成两个 $(p+1)/2$ 次因子。现有固定层有限性、仅有理源 $j$ 以及仅一次因子的定理均不支付所需跨层排除。
+
 [R1928](results/R1928-one-torsion-projection-full-j-height.md)：同一原点只要有一个准确反型有理简单投影为挠，便有完整 $h(j)\ll p^2\log p$；固定型的整数谱投影、型域整迹和全 Jacobian 整周期下界已付。两个固定二挠符号有无条件整高度应用。仍缺一般原点有挠投影以及高度与异常素数的矛盾比较；$p^b\ll h(j)+1$ 只把本范围深度压至 $b\le2$，不排 $b=1$。
 
 [R1927](results/R1927-original-denominator-squareclass-law-and-integral-entanglement.md)：p≡1mod4的全部原异常，j=A/B^p、r为B平方自由核、s=−sgn(j−1728)时，实际χ=δ₂ε=χ_sr且|A−1728B^p|=du²。共同根号仅由r模4决定；整j落两个固定负号扭，q≡1mod4的商域分歧素必q=a²+4p²n²。 r≡3mod4的两种实符号都已接R1923；整j的同域/镜像余支及r≡1mod4、超界r仍需独立排除。

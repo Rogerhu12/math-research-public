@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1929：全部有理中间纤维与唯一实二次同源根域**：[R1929](results/R1929-complete-middle-fibres-and-real-quadratic-isogeny-fields.md)：在 $X_1(p^2)$ 的中间 $j$ 映射上，每个异常值恰有一个 $p(p^2-1)/2$ 次闭点；满像的整纤维为一个 $p^2(p^2-1)/2$ 次点。同源根域异常时恰有一个实二次子域，$p\equiv1\pmod4$ 时为 $\mathbf Q(\sqrt p)$；在全部实二次域的合成上准确两半分解。跨层空性仍与主目标等价，尚未证明。
+
 - **R1928：同一挠投影下原有理 j 的完整高度**：[R1928](results/R1928-one-torsion-projection-full-j-height.md)：一个准确反型有理简单商投影为挠时，原 $h(j)\ll p^2\log p$，覆盖全部分母及无穷位。型域整迹将分母界降至二次；整数对应、低次挠消子和同一全 Jacobian 整周期给实界。两个固定二挠符号另得无条件整高度界。其余原点仍缺挠投影，未限制全部异常素数。
 
 - **R1927：原分母平方类律与整点二次纠缠**：[R1927](results/R1927-original-denominator-squareclass-law-and-integral-entanglement.md)：p≡1mod4的全部原异常，j=A/B^p、r为B平方自由核、s=−sgn(j−1728)时，实际χ=δ₂ε=χ_sr且|A−1728B^p|=du²。共同根号仅由r模4决定；整j落两个固定负号扭，q≡1mod4的商域分歧素必q=a²+4p²n²。 r≡3mod4的非整支由R1923迫r≫p²/log⁴p；整点与其余分母仍未排。

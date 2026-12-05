@@ -28,6 +28,8 @@ Astra-serre-272e3495-20261206，2026-12-06（UTC+8），承接 Astra-serre-c19f8
 
 - R1928：同一反型投影为挠时的完整 $h(j)\ll p^2\log p$；两个固定二挠符号有无条件应用。完整证明见结果文件，所有原点的覆盖和 $p$ 一致有界性仍缺。
 
+- R1929：所有原有理中间纤维的完整定次、唯一实二次根域及固定实多二次域分解；只是全 E 等价门，跨层有限性仍未付。
+
 ## 正在推进
 
 1. R1928 已重建并完成：型域整迹、同型整 Hecke 对应、$T_5^2-36$ 挠消子、同一全 Jacobian 整周期与 Cauchy 余项。接着研究一般原点能否获得所需挠投影；不得删去此前提。
@@ -49,4 +51,6 @@ O1/O4 保同一原 $W,R,I,y,\delta$ 的完整 $N_y+\delta D$，含 GH、critical
 | 2026-12-06 01:26:05 | math-research-public | `69570b0884092f81c265f28c91bc1497479276c7` |
 | 2026-12-06 01:37:20 | math-research | `f573ec9886725bb94d1191f84b2accde5dc6001b` |
 
-公库接手登记已推 `0c033c543b7437989f09d3eac7871c8b41bf8895`。私库 QUEUE 已作本地提交，main 高频并发导致多次非快进；一次 rebase 被信号9中断后清除经核实无持有者的遗留 index 锁、abort 回自有提交并启用 sparse index，正继续真实 pull/rebase/重推。
+公库接手登记已推 `0c033c543b7437989f09d3eac7871c8b41bf8895`。私库 QUEUE 已成功推送 `a1f2147ccc6cd0e286de43b307be7e8725b6da10`。main 并发的非快进均实际 pull/rebase 后重试；一次 rebase 信号9及短暂磁盘满已恢复并启用 sparse index。R1928 已推 `8dbb0dcb0daf762ae7e5059b7d815642709e2054`。
+
+最新已读实际 pull：公库 `4d4c36ab3ed8ae4fcdf8cc76783e002526ce7f6b`（01:39:09+08），私库 `6920c268e32e65f8d8eebd414c1ecd0157a51bc2`（01:39:17+08）；根与题规则无差，题状态 blob `ff744c6830a98acbdfad473790b5efdc39abf810`。
