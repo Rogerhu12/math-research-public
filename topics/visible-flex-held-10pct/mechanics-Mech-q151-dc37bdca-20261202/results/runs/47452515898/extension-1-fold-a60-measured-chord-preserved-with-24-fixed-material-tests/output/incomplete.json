@@ -1,0 +1,4 @@
+{
+  "reason": "bad operand type for abs(): 'list'",
+  "exception": "TypeError"
+}
