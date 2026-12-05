@@ -1,0 +1,130 @@
+name: Directed all-time positive line speeds of112 retained spindle definition groups
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-all-time-retained-field-line-speeds-20261205.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual-parameter-line-speed-certificate:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 20
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261205-directed-all-time-line-speeds-for-the-112-retained-spatial-definition-groups.json
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/20261205-directed-all-time-line-speeds-for-the-112-retained-spatial-definition-groups.json
+            /topics/visible-flex-new-mechanism/computations/20261205-the-full-size-bounded-spindle-with-ordered-real-cap-clearances-and-six-layout-physical-curvature-and-contact-updates.json
+            /topics/visible-flex-new-mechanism/scripts/r939_certify_all_time_positive_line_speeds_of_the_saved_closed_initial_and_early_spindle_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r939_change_one_actual_initial_spindle_with_a_positive_radial_diffeomorphism_and_localized_normal_quadratics_continuously_in_time.py
+            /topics/visible-flex-new-mechanism/scripts/r939_develop_the_three_new_local_curvature_and_stretch_repairs_on_the_shared_spindle_initial_surface_at_arbitrary_material_points_and_times.py
+            /topics/visible-flex-new-mechanism/scripts/r939_evaluate_the_closed_spectral_spindle_shape_layers_at_any_time_using_true_polar_clearances_and_both_material_derivatives.py
+            /topics/visible-flex-new-mechanism/scripts/r939_move_true_spindle_sections_and_the_entire_upper_disk_with_spatial_fields_selected_from_the_unmarked_closed_spectral_loads.py
+            /topics/visible-flex-new-mechanism/scripts/r939_protect_the_current_complete_spindle_cap_before_each_spatial_substep_after_any_preceding_horizontal_pose_change.py
+            /topics/visible-flex-new-mechanism/scripts/r939_repair_the_new_true_early_curvature_peak_in_the_entire_spindle_motion_using_time_local_spatial_bends_on_three_unmoved_material_layouts.py
+            /topics/visible-flex-new-mechanism/scripts/r939_replay_the_entire_changed_reference_spindle_with_a_quadratic_intrinsic_cap_cover_and_both_motion_and_material_sources.py
+      - name: Read only the pinned source and112 retained coefficient definitions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import base64,hashlib,json,os,subprocess,time,zipfile
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);repo=os.environ['GITHUB_REPOSITORY']
+          def gitsha(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          raw=Path(os.environ['CONFIG']).read_bytes();assert gitsha(raw)=='30f2ef6698a5e4db2079decd29bcf100c9a096af'
+          cfg=json.loads(raw)
+          pins={**cfg['required_source_blobs'],cfg['source_script']:cfg['source_git_blob'],
+                cfg['definition_configuration']:cfg['definition_configuration_git_blob']}
+          for name,expected in pins.items():
+              path=project/name;data=path.read_bytes() if path.exists() else b''
+              if gitsha(data)!=expected:
+                  for attempt in range(6):
+                      ans=subprocess.run(['gh','api','repos/'+repo+'/git/blobs/'+expected],capture_output=True)
+                      if ans.returncode==0:
+                          data=base64.b64decode(json.loads(ans.stdout)['content']);break
+                      if attempt==5:raise RuntimeError('Pinned source unavailable: '+name)
+                      time.sleep(min(32,2**attempt))
+                  path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(data)
+              assert gitsha(data)==expected,name
+              if name.endswith('.py'):compile(data,name,'exec')
+          parent=json.loads((project/cfg['definition_configuration']).read_text())
+          assert cfg['groups']==dict(closed=parent['closed_shape_definitions'],
+              initial=parent['initial_focal_definitions'],early=parent['early_local_focal_definitions'])
+          folder=Path(os.environ['RUNNER_TEMP'])/'actual-line-speed-input';folder.mkdir(exist_ok=True)
+          out=Path('actual-all-time-line-speeds');out.mkdir(exist_ok=True);manifest=[]
+          for meta in cfg['restore']:
+              archive=folder.parent/(str(meta['id'])+'-actual-line-speeds.zip')
+              for attempt in range(6):
+                  with archive.open('wb') as stream:
+                      ans=subprocess.run(['gh','api','repos/'+repo+'/actions/artifacts/'+str(meta['id'])+'/zip'],stdout=stream)
+                  if ans.returncode==0:break
+                  if attempt==5:raise RuntimeError('Pinned parameter archive unavailable')
+                  time.sleep(min(32,2**attempt))
+              assert archive.stat().st_size==meta['bytes']
+              with archive.open('rb') as stream:assert hashlib.file_digest(stream,'sha256').hexdigest()==meta['sha256']
+              with zipfile.ZipFile(archive) as z:
+                  lookup={}
+                  for item in z.infolist():
+                      if not item.is_dir():lookup.setdefault(Path(item.filename).name,[]).append(item)
+                  for rec in meta['files']:
+                      matches=lookup.get(rec['name'],[]);assert len(matches)==1,rec['name']
+                      data=z.read(matches[0]);digest=hashlib.sha256(data).hexdigest()
+                      assert ('bytes' not in rec or len(data)==rec['bytes']) and ('sha256' not in rec or digest==rec['sha256'])
+                      (folder/rec['name']).write_bytes(data)
+                      manifest.append(dict(name=rec['name'],bytes=len(data),sha256=digest,source_archive=meta['id']))
+              archive.unlink()
+          assert len(manifest)==sum(map(len,cfg['groups'].values()))==112
+          data=json.dumps(manifest,indent=2)+'\n'
+          (folder/'input-manifest.json').write_text(data);(out/'input-manifest.json').write_text(data)
+          print('ACTUAL_LINE_SPEED_RESTORE',json.dumps(dict(parameter_definitions=len(manifest),source_pins=len(pins),
+              new_geometry_evaluations=0)),flush=True)
+          PY
+      - name: Install exact-input interval arithmetic
+        run: |
+          python3 -m venv "$RUNNER_TEMP/actual-line-speed-runtime"
+          "$RUNNER_TEMP/actual-line-speed-runtime/bin/pip" install --only-binary=:all: numpy==2.3.5 python-flint==0.8.0
+      - name: Certify every active directional speed for the whole time interval
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,os,resource,subprocess,time
+          from pathlib import Path
+          start=time.perf_counter_ns();project=Path(os.environ['PROJECT'])
+          cfg=json.loads(Path(os.environ['CONFIG']).read_text())
+          out=Path('actual-all-time-line-speeds')
+          ans=subprocess.run([str(Path(os.environ['RUNNER_TEMP'])/'actual-line-speed-runtime/bin/python'),
+              str(project/cfg['source_script']),'--config',os.environ['CONFIG'],
+              '--input',str(Path(os.environ['RUNNER_TEMP'])/'actual-line-speed-input'),'--out',str(out)])
+          receipt=dict(run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],
+              trigger=os.environ['GITHUB_SHA'],source_blob='bfd6980d77fe8e36e7d4b3358f08c63f2b930dac',configuration_blob='30f2ef6698a5e4db2079decd29bcf100c9a096af',
+              process_status=ans.returncode,outer_wall_ns=time.perf_counter_ns()-start,
+              maximum_child_rss_kib=resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss)
+          report=out/'summary.json'
+          if report.exists():
+              data=report.read_bytes();saved=json.loads(data)
+              receipt.update(scientific_status=saved['status'],counts=saved['counts'],report_bytes=len(data),
+                  report_sha256=hashlib.sha256(data).hexdigest())
+          (out/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          print('ACTUAL_LINE_SPEED_RECEIPT',json.dumps(receipt),flush=True)
+          raise SystemExit(ans.returncode)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: actual-all-time-line-speeds
+          path: actual-all-time-line-speeds/
+          if-no-files-found: warn
+          retention-days: 30
