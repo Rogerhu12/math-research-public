@@ -145,3 +145,7 @@ R20已推415fb773d400dbe063124efea509144e54405dda，#85/7429992087、#86/7429992
 R21已在一次CAS竞写后刷新HEAD重建并成功推b714e83a596198ac22813b989865430447a2c5d2，#85/7430074791、#86/7430075064同步。主代理全文审阅R22(1)–(9)：Wilson阶乘、变参数残数只看首个p分母之前、m=p−1两polar项精确抵消、V₂/V₃符号以及四外槽α幂逐项核对。特别保留c=q(σQ)、h=u(σQ)为外部常数再作Lie导数，两者分别冻结原qᵖ/uᵖ，不能混成同一endpoint。
 
 核finite-li₁全权正交：h=p−1−k−i的唯一存活项给beta分式，所有所需k在p分母之外，无endpoint多项式。fixed Gregory积分恒等及差分的t-adic收敛另逐式核。补单H真实p−3系数2a_p/p+整项，说明只主张完整抽取整性。global已查两主题，无同一ordinary四变量定本先例；#55 R20为惰p移动输入，#86 R36和#84 R25为本结果直接原对象前件。Matsusaka固定nested harmonic与Rosen conjectural sequential period不能代入本椭圆全和。未声称代数对角、固定mixed Tate动机或原水平NV。
+
+## 2026-12-05：R21同Q kernel与相对积分补篇
+
+R22正式06c9a218e7ccad9d910c05da45548ca917593e87，评论#85/7430247235、#84/7430247490、#86/7430247756。主代理全文核本补篇：s=(v−u)/(v+u)全torus双射、固定73-unit系数为零、两个axes补项、quadratic系数和任意d|Q+1推送；scalar部分先明确#84 R26已付梯度与原star。独立核γ将∞边转成反0边，两轴0与δ=±i，以及三种valuation域上的Bτ=M+(δ−1)Jτ。再核加法平均、P_Q的2Q个simple非有理残根和全边界R_Q积分，整亏量N(π−σi)及p^{2a}仅限Laplacian，不扩log阶。未把任何单频或另测试的非零当原usual非零。

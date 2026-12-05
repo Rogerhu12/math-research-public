@@ -137,3 +137,6 @@ R21给原H_Q四平方字的完整两行Hecke恒等式及其primitive Artin张量
 
 
 R22已经给完整原首位的固定四变量系数，按有限旧Frobenius作用分支；唯一p分母共振抵消。等价finite-li₁平均带全部原CM乘法与符号，不是单个li₁(2)。固定germ有椭圆log倒数和积分，finite平均有增长的[a]；现有mixed-Tate有限MZV或固定代数对角结论尚未给此完整原系数的非零。
+
+
+R21同Q补篇未换辅助素点：原角读数的nonsplit核保留全部odd频率和endpoint；scalar树的±i轴monodromy阻止直接读成通常无扭Jacobian闭周期。确有次数2Q的单个K有理主除子积分等于2Q倍原moment。它保留全部相对CM端点，跨Q非零/固定单位比较仍未证明。

@@ -45,3 +45,5 @@
 - [R21](results/R21-complete-two-row-hecke-identity-for-the-original-four-square-word.md)（已证明，中间结果）：原四平方字的所有prime-to-level norm-mQ壳满足K_Q(m)=a_m(Π)H_Q/2，非squarefree由Hurwitz norm-Euclidean右ideal支付。同π处first-row与opposite-row完整相加才得到此Hecke系统。固定旧字符theta积的真正变动Artin分量及F=Q√−73/unit representation已识别；T7分离表明Hecke-equivariant转送到levelQ Shimura收缩不提供原一次moment。未证明跨研究p非零。
 
 - [R22](results/R22-fixed-four-variable-coefficients-of-the-complete-original-ordinary-digits.md)（已证明，中间结果）：原R19全部三项是有限多个固定四变量椭圆germ的同指标(p−1)^4系数，准确单位为α/A₂及(p/d)。整性通过同一核的唯一共振项精确相消，未丢p精度；与至多两份经典finite-li₁权的全部CM整数乘法平均及固定Gregory差分算子等价。固定germ/完整finite平均的跨p非零仍未证明，未识别为代数对角或mixed Tate有限周期。
+
+- R21 [同Q补篇](results/R21-supplement-same-auxiliary-torus-kernel-and-relative-integral.md)：原split一次moment在同一辅助的nonsplit torus上有完整corrected log核，固定73-unit常数精确消失，quadratic分量是2log(2)但其余odd分量仍在。scalar射线上原谐和梯度的axis monodromy为±i，四环带无扭周期相消；与真正相对乘法积分的差项及Q项平均均明确，可用P_Q=(X^Q−X)²+73的K有理主除子一次实现。整Laplacian亏量为N(π∓i)，含p²；未付原完整moment非零。

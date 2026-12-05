@@ -109,3 +109,7 @@ R18已将原219测试降为固定level32·9·73 Gaussian definite形式的真实
 对每个旧Frobenius作用σ，已给两个固定germ D_{d,σ}，α C_{d,p}=A₂(p/d)Δ⁴_{p−1}D_{d,σ}。全部三项、固定旧符号与Frobenius冻结常数、endpoint均保留；这是第一位，非第二位。单H的p−3系数有p分母，完整sector积分使实际抽取避开它，故不可任意删其中一半。
 
 同一抽取还可用W_{r,p}(a)=(1−a)^{r−1}li₁,p(a)/(r−1)!的全CM平均，没有遗漏endpoint多项式。此实现去log倒数却引入a=1,…,p−1的全部[a]，不能同时声称固定代数复杂度。固定Gregory算子亦为无界阶。非Wieferich底2或已证有限MZV线性独立不直接给这个两原signed平均非零；下一步须建立其完整比较或直接估计。
+
+## R21同Q补篇：相对积分仍须整体读取
+
+nonsplit torus的kernel只留odd角特征，固定73-unit常数在全原和中消失，2log(2)仅为quadratic频率，不能替代全部频率。scalar树轴monodromy±i使通常四步无扭闭周期为零；单步含精确basepoint项。Q个加法平移能消该项，R_Q=γ^{2Q}P_Q(X/γ)/P_Q(X)的真主除子积分为2Q倍原moment，但次数与辅助Q一同增长。其非零尚未证明，也没有超出#84 R26原整toric period理想的已证测试。
