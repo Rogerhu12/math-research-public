@@ -1,4 +1,4 @@
-name: Exact nearby original cached field slope difference
+name: Exact nearby second-jet residual feasibility
 on:
   push:
     branches: [main]
@@ -8,9 +8,23 @@ on:
 permissions:
   contents: read
 jobs:
-  finite-comparison:
+  differentiated:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 160
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - script: 2026-12-05-a95a6ced-taylor-coefficient-defect.py
+            args: '4096 4800'
+          - script: 2026-12-05-a95a6ced-taylor-coefficient-defect.py
+            args: '8192 9200'
+          - script: 2026-12-05-a95a6ced-jet-majorant-navigation.py
+            args: '8192 9200 8 184'
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -18,12 +32,15 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-frozen-waist-integer-fourier.mjs
-            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-continuous-negative-zero-residual.mjs
-            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-cached-field-slope-difference.mjs
-      - name: Compare only the two cached-time slope prescriptions
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-raw-angle-taylor-residual-diagnostic.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-taylor-coefficient-defect.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-jet-majorant-navigation.py
+      - name: Install the two numerical dependencies
+        run: |
+          python3 -m venv "$RUNNER_TEMP/jetenv"
+          "$RUNNER_TEMP/jetenv/bin/python" -m pip install --disable-pip-version-check 'numpy==2.3.5' 'scipy==1.17.0'
+      - name: Run the new differentiated test
         working-directory: topics/visible-flex-exact-nearby/notes
         run: |
-          node --version
-          sha256sum 2026-12-05-a95a6ced-{frozen-waist-integer-fourier,continuous-negative-zero-residual,cached-field-slope-difference}.mjs
-          node 2026-12-05-a95a6ced-cached-field-slope-difference.mjs
+          sha256sum 2026-12-05-a95a6ced-{raw-angle-taylor-residual-diagnostic,taylor-coefficient-defect,jet-majorant-navigation}.py
+          "$RUNNER_TEMP/jetenv/bin/python" ${{ matrix.script }} ${{ matrix.args }}
