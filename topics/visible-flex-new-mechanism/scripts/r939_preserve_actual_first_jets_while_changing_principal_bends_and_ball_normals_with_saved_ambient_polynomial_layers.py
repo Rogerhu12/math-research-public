@@ -74,3 +74,27 @@ def polynomial_centre_identities(centres,radii,tangents,orders,normals,c,pole_he
             row['second_jet_error']=float(np.max(abs(H[take]-expected)))
         rows[str(order)]=row
     return rows
+
+def true_principal_curvature_row(W,B,normal_directions,point,branch=None):
+    """Differentiate one signed-principal branch's absolute value on the actual XYZ world.
+    B are the full six scalar patch jets, so every column is B_j times one fixed
+    ambient direction. Both delta II and delta I and the exact delta normal are used.
+    """
+    W=np.asarray(W).reshape(6,-1,3);P=W[1:3,point];I=P@P.T
+    N=np.cross(P[0],P[1]);N/=np.linalg.norm(N)
+    vv=W[3:,point]@N;II=np.array([[vv[0],vv[1]],[vv[1],vv[2]]])
+    inverse_cholesky=np.linalg.inv(np.linalg.cholesky(I))
+    values,Q=np.linalg.eigh(inverse_cholesky@II@inverse_cholesky.T)
+    if branch is None:branch=int(np.argmax(abs(values)))
+    signed=float(values[branch]);alpha=inverse_cholesky.T@Q[:,branch]
+    v=alpha@P;accel=alpha[0]**2*W[3,point]+2*alpha[0]*alpha[1]*W[4,point]+alpha[1]**2*W[5,point]
+    A=B[:,point];Ndot=normal_directions@N
+    dn=-(P.T@np.linalg.inv(I)@(A[1:3]*Ndot[None,:])).T
+    first=alpha[0]*A[1]+alpha[1]*A[2]
+    second=alpha[0]**2*A[3]+2*alpha[0]*alpha[1]*A[4]+alpha[1]**2*A[5]
+    delta_II=second*Ndot+dn@accel
+    delta_I=2*first*(normal_directions@v)
+    row=np.sign(signed)*(delta_II-signed*delta_I)
+    return abs(signed),row,branch,dict(signed_principal_curvature=signed,
+        other_principal_curvature=float(values[1-branch]),principal_ray_norm=float(np.linalg.norm(v)),
+        principal_ray_normal_dot=float(v@N))
