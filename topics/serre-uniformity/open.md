@@ -12,6 +12,8 @@
 前会话 R1811–R1886 保留并细化上述全局量词；没有登记主目标已经完成。接续时先核新的论证真正减少哪项缺口。
 
 
+[R1921](results/R1921-original-nonintegral-exclusion-small-imaginary-conductor-all-principal-types.md)：原χ=二挠符号·Cartan商号若为奇导虚二次且p∤D，则大p的原非整异常必D>c p²/log⁴p。逐奇主系列的准确一次矩给每型一个真秩零商；同一原q、同一尖点上的整轨道格迫uψe全零，与显式两点单位矩阵元矛盾。 这是该导子子区的真实排除，无分母大小前提；D尚可随原E无界，其他符号/分歧和整j保留。原χ同时落在R1920范围时，剩余大导子带仍有原分母上界。
+
 [R1920](results/R1920-actual-double-negative-newspace-central-moment-and-denominator-bound.md)：对每个奇导虚二次χ且p∤D，D≤c p⁴/log⁴p时，准确4p²-new、W₄=Wp²=−空间中有真实中央非零形式。2-sign投影、奇项Gauss完成及1/(p+1)旧空间扣除给主项4π/3；若χ来自原非整异常，则R1919分母整除实际适用。 原χ尚未被迫落在该符号、互素与导子范围；有上界的只是分母，不是全部j高度或异常p。
 
 [R1919](results/R1919-original-nonintegral-denominator-divisibility-and-all-anti-packet-ranks.md)：对每个原非整j异常点，任一4p²双负新型的原差点投影为零，就迫真实分母b整除仅依赖p及有限型的Dπ^(2p)，并有log b<2p⁴log(2p³)。超界则全部反型商都有真非挠像和中央零；未排全部商共同零。 原固定尖点整格方法已有登记；新量词覆盖全部原非整点及任一反型型。还需在同一实际χ上支付足够的中央非零，或给原分母/分子独立约束。

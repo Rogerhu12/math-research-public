@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1921：小虚二次导子区间的原非整排除**：[R1921](results/R1921-original-nonintegral-exclusion-small-imaginary-conductor-all-principal-types.md)：原χ=二挠符号·Cartan商号若为奇导虚二次且p∤D，则大p的原非整异常必D>c p²/log⁴p。逐奇主系列的准确一次矩给每型一个真秩零商；同一原q、同一尖点上的整轨道格迫uψe全零，与显式两点单位矩阵元矛盾。
+
 - **R1920：双负新空间一次矩与原分母界**：[R1920](results/R1920-actual-double-negative-newspace-central-moment-and-denominator-bound.md)：对每个奇导虚二次χ且p∤D，D≤c p⁴/log⁴p时，准确4p²-new、W₄=Wp²=−空间中有真实中央非零形式。2-sign投影、奇项Gauss完成及1/(p+1)旧空间扣除给主项4π/3；若χ来自原非整异常，则R1919分母整除实际适用。
 
 - **R1919：原全非整分母的有限型整除**：[R1919](results/R1919-original-nonintegral-denominator-divisibility-and-all-anti-packet-ranks.md)：对每个原非整j异常点，任一4p²双负新型的原差点投影为零，就迫真实分母b整除仅依赖p及有限型的Dπ^(2p)，并有log b<2p⁴log(2p³)。超界则全部反型商都有真非挠像和中央零；未排全部商共同零。

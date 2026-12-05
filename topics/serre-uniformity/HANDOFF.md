@@ -50,7 +50,7 @@ Astra-serre-c19f8e22-20261205，2026-12-05（UTC+8），接手 Astra-serre-c6b3c
 | 10:21:57，本地推前 | d43a21036eb40813fbbea6c3b64880ff42467c1d | — |
 | 10:22:09，本地推前 | 75f010e4ce3e5fdaf44f3a8cdf0782006c31e76d | — |
 
-离线补核README的main：c5ca487f78a847cfd1ffa19e4bb521f94c71d904（API只读比对，两规则blob无差；不记作实际pull）。
+离线补核README的main：63f709f63e20e7bdd16defec81ccf8f1bb816966（API只读比对，两规则blob无差；不记作实际pull）。
 
 下次两库实际pull **不迟于11:11+08**。私库10:13:13实际pull并核README，QUEUE确认为“进行中（Astra-serre-c19f8e22-20261205 / 2026-12-05）”，初始写入c2ebe0f1692772a8416dc8bb3f0e57f47dafdcd9。只读备用 .github/workflows/serre-c19f8e22-session-sync.yml 用已有MR_TOKEN做真实两库部分克隆/pull及规则检查，不含数学计算。
 
@@ -69,11 +69,13 @@ R1887–1914的完整证明、数值探针状态与全部旧规则见上述逐�
 
 - R1920：真实双负新空间的中央一次矩主项4π/3，误差O(1/p+√D log²(8pD)/p²)；原χ虚、奇导且p∤D、D≤c p⁴/log⁴p时至少一个反型商秩零，原b因此有R1919整除。其余χ和整j仍开放。
 
+- R1921：原χ虚、奇导、p∤D且D≤c p²/log⁴p的所有非整异常被排。每个奇split型（含奇二次Steinberg）真中央非零，原整积分迫算子全零，与Ind_U中的两点单位冲突。不需b大，仍无全原D上界。
+
 ## 正在继续
 
-R1916已推f4d135f095512bd4410426bded30592ac6b7cda7，R1917已推279c8266ecdde08c3fe29997bcbd2e37d1a037cc。R1918已推b3e7161ca2f3e2ee540758179cb5eec3a1676b8a。R1919已推4b962743341bf92720b705971b4d74a79faf6231。R1920全文经root与audit_neighbors核真投影、完整Gauss抵消及去旧后登记。
+R1916已推f4d135f095512bd4410426bded30592ac6b7cda7，R1917已推279c8266ecdde08c3fe29997bcbd2e37d1a037cc。R1918已推b3e7161ca2f3e2ee540758179cb5eec3a1676b8a。R1919已推4b962743341bf92720b705971b4d74a79faf6231。R1920已推d42006bd3268c28ce282f0d40b66795ddf9c1af9，三次非快进均立即实际pull/rebase且核规则无差。R1921经root与audit_neighbors独立核全过程后登记。
 
-R1921候选：逐奇split主系列（含奇二次Steinberg）非零的一致一次矩，结合Ind_U置换格上的二点单位，拟排原χ虚奇且p∤D、D≤c p²/log⁴p的全部非整异常。独审已核KMV权二nebentype公式、两整格算子与误差；root继续逐项复核后提交。偶导/p分歧及R330互补盖另存待审。固定权四素数扭密度候选的整Hecke trace-span有很强一般推论，root正在额外挑战，未登记为结论；Robert第二位另保候选。每条完成即推，不将任何导子子区或正密度当全异常素数有限。
+global继续已登记R330互补盖、偶导/p分歧的量词扩展及原整j在χ分歧处的真实约化；尚不借尖点单位排椭圆分歧点。共同负号拟用原S₃标准Artin表示和准确Rankin因子，超大D仍缺独立控制。固定权四素数扭密度的整Hecke trace-span会有很强一般推论，root与audit_neighbors正在额外挑战，未登记。kummer_escape另把原Robert第二位与同一非中央CM端点联接，需核Gauss相位、真实高回返和p整常数。终端重置时先保全文、用已授权小文本API核新main补交；继续研究。
 
 ## 永久范围与缺口
 
