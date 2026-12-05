@@ -7,6 +7,14 @@ import r939_join_the_full_wide_shoulder_and_widening_spindles_through_ordered_ho
 import r939_fit_the_direct_joins_of_five_widening_spindles_to_the_true_initial_metric_inside_the_slab_that_certifies_the_image_change as old
 g=surface.g
 
+def gram(W):
+    V=np.moveaxis(W[1:3],0,-2)
+    return V@V.swapaxes(-1,-2)
+
+def relative(G,W):
+    C=np.linalg.inv(np.linalg.cholesky(G));ev=np.linalg.eigvalsh(C@gram(W)@C.swapaxes(-1,-2))
+    return [float(ev.min()),float(ev.max())]
+
 def cutoff(x,a,b):
     t=(x-a)/(b-a);p=(4*t*(1-t)).power(3)
     p.a[:,(t.a[0]<=0)|(t.a[0]>=1)]=0.
@@ -26,7 +34,7 @@ def compose(W,x,u):
     return np.stack(out,axis=-1)
 
 def fit_angles(G,W,x,u):
-    ref=np.linalg.inv(np.linalg.cholesky(G));I=old.pose.gram(W);H=ref@I@ref.swapaxes(-1,-2)
+    ref=np.linalg.inv(np.linalg.cholesky(G));I=gram(W);H=ref@I@ref.swapaxes(-1,-2)
     scale=np.linalg.norm(H,axis=(-1,-2)).clip(.5)
     z=(H-np.eye(2))/scale[:,None,None];columns=[]
     for i in range(4):
@@ -104,13 +112,13 @@ def main():
             y=np.ravel(v);return np.sort(np.partition(y,-n)[-n:])
         for i,b in enumerate(bodies):
             W,info=b.field(x,u)
-            if G is None:G=old.pose.gram(W)
+            if G is None:G=gram(W)
             c=np.zeros(4) if i==0 else fit_angles(G,W,x,u);best=None
             for rate in ([0.] if i==0 else [0.,.55,1.]):
                 if rate:
                     v,a=labels(x,u,rate*c);P,report=b.field(v.a[0],a.a[0]);V=compose(P,v,a)
                 else:V=W;report=info
-                pair=old.pose.relative(G,V)
+                pair=relative(G,V)
                 score=max(abs(np.log(np.maximum(1e-12,pair))))
                 if best is None or score<best[0]:best=(score,rate,V,report,pair)
             _,rate,W,info,pair=best;angles.append(rate*c);C=shape_columns(b,W);A.append((W,C))
@@ -122,9 +130,9 @@ def main():
             out=[];G=None
             for i,(W,C) in enumerate(A):
                 Y=exert(W,C,c[8*i:8*i+8])
-                if G is None:G=old.pose.gram(Y)
+                if G is None:G=gram(Y)
                 else:
-                    P=np.linalg.inv(np.linalg.cholesky(G));v=np.linalg.eigvalsh(P@old.pose.gram(Y)@P.swapaxes(-1,-2))
+                    P=np.linalg.inv(np.linalg.cholesky(G));v=np.linalg.eigvalsh(P@gram(Y)@P.swapaxes(-1,-2))
                     log=abs(np.log(np.maximum(v,1e-14)))/2
                     out.extend(top(log,12));out.append(np.sqrt(np.mean(log**2)))
                 k=old.pose.previous.geom.geometry(Y)[3]
@@ -140,8 +148,8 @@ def main():
             for i,b in enumerate(bodies):
                 v,a=labels(xx,uu,angles[i]);P,info=b.field(v.a[0],a.a[0]);W=compose(P,v,a)
                 Y=exert(W,shape_columns(b,W),c[8*i:8*i+8]).reshape((6,)+sz+(3,))
-                if G is None:G=old.pose.gram(Y)
-                q=old.earlier.energy.metrics(Y,hard[i],.2997);q['relative']=old.pose.relative(G,Y)
+                if G is None:G=gram(Y)
+                q=old.earlier.energy.metrics(Y,hard[i],.2997);q['relative']=relative(G,Y)
                 q['slab']=float(max(abs(Y[0,:,:,1]).max(),abs(hard[i][0][:,1]).max()))
                 q['field']=save(f'horizontal-widening-{i}-{l}.npz',W=Y,x=xx.reshape(sz),u=uu.reshape(sz))
                 q['chart']=info
