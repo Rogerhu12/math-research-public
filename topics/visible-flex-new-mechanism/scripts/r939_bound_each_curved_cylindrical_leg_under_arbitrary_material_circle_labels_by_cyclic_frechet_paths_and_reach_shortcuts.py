@@ -100,10 +100,10 @@ def check_case(c,hard,points,r,total,count,layers):
         minsum=sum(low,ell)
         # The previously registered two-outer-rim bound requires the hard labels up to rigid phase.
         # It is used only in the rigid-phase row. The previous short upper has no labeling requirement.
-        if key=='arbitrary_phase':minsum=minsum.max(total_lower)
+        if key=='arbitrary_phase':minsum=max(minsum.lower(),total_lower.lower())
         maxsum=None if any(z is None for z in hi) else sum(hi,ell)
         if total_upper is not None:
-            maxsum=total_upper if maxsum is None else maxsum.min(total_upper)
+            maxsum=total_upper if maxsum is None else min(maxsum.upper(),total_upper.upper())
         comps=[(x,y) for x,y in zip(low,hi) if y is not None]
         if maxsum is not None:comps.append((minsum,maxsum))
         gaps=[((x**2-y**2)/(x**2+y**2)).lower() for x,y in comps if x+y>0]
