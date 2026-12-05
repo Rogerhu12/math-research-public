@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[仅指定极距的真双帽运动](notes/2026-12-05-47529311571-two-free-spindle-caps-reach-the-prescribed-pole-separation-while-the-complete-initial-metric-and-rolling-balls-still-fail.md)已达到末极距 7.30，沿用严格初径给同末材料幅 >2.377、像距 >.07177。真正初态 $I_0$ 固定，8个硬速度与924个内部空间系数的离散消元把单位分离速率残差 RMS 从 .020166 降到 .010816。八站四十个新空间步的四个全标最大应变为 .22115–.22191，最大主曲率为 1.4957–1.7991，所有网仍出现法球穿入。两极姿态的自由度已用，下一输入要同时改变真实初形及其诱导参考，另行记录。此前[失败回执](notes/2026-12-05-47528844342-the-superunit-spindle-needs-the-real-branch-of-the-incomplete-elliptic-integral-before-the-polar-response-solve.md)停在超单位各向异性积分，没有已完成的速度消元。另有[任意刚体网络上的窄环供体定量界](results/R939-disjoint-narrow-planar-cuff-donors-in-arbitrary-rigid-networks-have-uniformly-small-total-motion-at-fixed-reach.md)，涵盖任意连通类型与端点真实近邻半径。
+
 [真实初帧度量与原全时极帽轨道](notes/2026-12-05-47527698643-continuing-the-actual-initial-spindle-metric-through-the-prescribed-cap-motion-misses-the-full-time-strain-and-ball-budgets.md)在47527698643从 $I_0$ 的严格初值实走25站，47个实空间校正。另三组23/26/28时的最大误差 .229948/.230376/.230525、曲率1.4510–1.4585、两序球仍穿，不能用短时段代替终相。非刚外条速度除刚体后约3.187、有限内场拟合残均方根 .05430，其中外条包含过渡；真正解析帽单独等距。下个输入释放相对帽姿和两帽形参，终两极距直接约束。
 
 [同一冻结中帧的三层实物加密](notes/2026-12-05-47525618712-two-levels-reduce-the-same-frozen-spindle-metric-error-and-the-third-has-no-admissible-step.md)在47525618712实付67幅。前两层使十六网和三过渡区的共同峰 .109197017→.108761127→.108644183、曲率峰 1.40695693→1.40284658→1.39903805，尚高于 1/.716。第十七独网 .108883409→.108572377；第三层36432维的24幅无一通过。工作场全部73728小格有点，仍欠格内控制及收敛。
