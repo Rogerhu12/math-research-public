@@ -1,0 +1,17 @@
+{
+  "schema": "q151-applied-manifest-storage-v1",
+  "plan_sha256": "4d7fb5cb695c08da2cc176431a0d2495819a0409a38aeeffa71fded54c5c6c96",
+  "source_commit": "2f33f2a00a4253b5d1105185a248523ea8d9815e",
+  "actual_latest_base": "aa51cb393f8032a5db5a103399b5151c0e3e4c7e",
+  "removed_now_count": 55,
+  "removed_now_bytes": 15989900,
+  "registered_original_bodies": 55,
+  "registry_bytes": 23616,
+  "registry_sha256": "60756c0065213ad719149ca736ff2a8e58bc4383f9787ef6c4b931647a38ad60",
+  "staged_tree": "191ca5118db6dfbadd96a24b84d4420c1e86eee8",
+  "staged_directory_bytes_before_final_small_publication": 192262749,
+  "existing_directory_limit_bytes": 200000000,
+  "within_existing_limit": true,
+  "numerical_recomputations": 0,
+  "source_manifest_original_values_preserved": true
+}

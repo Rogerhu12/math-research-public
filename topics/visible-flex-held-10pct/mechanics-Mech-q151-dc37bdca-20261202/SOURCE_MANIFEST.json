@@ -21690,5 +21690,14 @@
       "provenance_sha256": "774431e7ec1a4f2e12116d2bd87e401a3dfea372d9ef34f075910ba35dc82108",
       "provenance_bytes": 17293
     }
+  },
+  "engineering_archived_run_manifests_4f20805d": {
+    "owner_session": "Mech-q151-4f20805d-20261202",
+    "registry": "results/source_receipts/archived_run_manifest_bodies_4f20805d.json",
+    "registry_sha256": "60756c0065213ad719149ca736ff2a8e58bc4383f9787ef6c4b931647a38ad60",
+    "original_body_count": 55,
+    "restore_script": "scripts/restore_archived_run_manifests_4f20805d.py",
+    "preserves_original_bytes": true,
+    "recalculation_required": false
   }
 }

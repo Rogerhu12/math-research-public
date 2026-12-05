@@ -1,0 +1,10 @@
+{
+  "schema": "q151-old-owned-run-manifest-storage-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "2f33f2a00a4253b5d1105185a248523ea8d9815e",
+  "tracked_total_before_bytes": 208200633,
+  "selected_body_bytes": 15989900,
+  "expected_total_without_registry_bytes": 192210733,
+  "selected_count": 55,
+  "eligible_count": 55
+}
