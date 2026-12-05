@@ -89,3 +89,41 @@ class Independent:
         rem=(abs(self.co)@M.ravel())*.5*(np.pi/n)**2
         vals=D2@self.co.T
         return float(np.max(np.maximum(0.,-vals.min(axis=0)+rem))),float(np.max(abs(vals).max(axis=0)+rem))
+
+class PreciseOuter(physical.Outer):
+    """Recover the exact stored normal directions for a replay and polish new roots before differentiating."""
+    def eval(self,x,u,second=False,archived_phi=None):
+        self.calls+=1
+        chart=old.bearing.chart2(self.p,x,u+self.p.t*np.pi/2)
+        z,beta=chart[:,0];J=chart[:,1:3].transpose(2,1,0)
+        if np.linalg.det(J).min()<=0:raise ArithmeticError('The physical height-bearing coordinates lost orientation')
+        if archived_phi is None:
+            initial=super().eval(x,u,False)
+            phi=initial['phi'].copy()
+            for _ in range(8):
+                H=self.w.support(z,phi);h,p,k,hp,b,rho=H
+                res=phi-beta+np.arctan2(hp,h)
+                if abs(res).max()<3e-14:break
+                phi-=res*((h*h+hp*hp)/(h*rho))
+        else:phi=np.asarray(archived_phi)
+        H=self.w.support(z,phi);h,p,k,hp,b,rho=H
+        res=phi-beta+np.arctan2(hp,h)
+        if abs(res).max()>(2.05e-8 if archived_phi is not None else 5e-12):
+            raise ArithmeticError(f'Actual material-bearing inverse residual {abs(res).max()}')
+        F=old.direct.actual(H,z,phi,0.);R=np.hypot(h,hp);s=R/h
+        Z,U=J[:,:,0],J[:,:,1];Fq=p/h;Fa=hp/h;v=b/h-p*hp/h**2
+        l1=Z*Fq[:,None]+U*Fa[:,None]
+        er=np.c_[np.cos(beta),np.sin(beta),0*beta];et=np.c_[-er[:,1],er[:,0],0*beta]
+        X=R[:,None]*er;X[:,2]=z
+        T=R[:,None,None]*(l1[:,:,None]*er[:,None,:]+U[:,:,None]*et[:,None,:]);T[:,:,2]=Z
+        F.update(X=X,frame=T,chart=J,Z=z,phi=phi,H=H,C=H,R=R,bearing_error=abs(res).max())
+        if second:
+            zz=k/h-Fq*Fq-h/rho*v*v;zu=h/rho*v*s*s;aa=s*s-h/rho*s**4
+            A=np.empty((len(x),2,2,3))
+            for i,j,col in ((0,0,3),(0,1,4),(1,1,5)):
+                zj,uj=chart[:,col]
+                l2=zz*Z[:,i]*Z[:,j]+zu*(Z[:,i]*U[:,j]+U[:,i]*Z[:,j])+aa*U[:,i]*U[:,j]+Fq*zj+Fa*uj
+                v1=R*(l2+l1[:,i]*l1[:,j]-U[:,i]*U[:,j]);v2=R*(l1[:,i]*U[:,j]+l1[:,j]*U[:,i]+uj)
+                val=v1[:,None]*er+v2[:,None]*et;val[:,2]=zj;A[:,i,j]=A[:,j,i]=val
+            F['acc']=A
+        return F
