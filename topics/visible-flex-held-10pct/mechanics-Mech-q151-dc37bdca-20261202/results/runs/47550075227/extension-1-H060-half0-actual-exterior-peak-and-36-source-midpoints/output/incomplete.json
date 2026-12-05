@@ -1,0 +1,5 @@
+{
+  "plan_sha256": "cfab2acd7b804c605637618a76cd3fb9da055ab6b148136278b63265583d1188",
+  "kind": "ValueError",
+  "reason": "Different reference frame, source cells, or quadrature weights"
+}
