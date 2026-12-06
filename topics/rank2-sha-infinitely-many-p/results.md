@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1202（已证明）**　[原中心首位的两个真实谐和theta系数](results/R1202-the-original-center-as-two-harmonic-theta-coefficients.md)。同一g=1+p原Z精确化为范p²与范p两壳的谐和多项式系数；原12单位、右π第二列、π²边界及旧有限selector全部保留，固定tame层、权3p−1。
+
 - **R1201（已证明）**　[原树的完整E289谱与真实反对称斜率](results/R1201-the-actual-e289-jacquet-langlands-tree-and-antisymmetric-slopes.md)。原W_j逐点乘真实ρ_p^j后是同一E289定四元数JL向量，完整旧toric η保留；全函数Tp而非单一Satake数据锁定全部谱。每个充分大split p至少cp²实际p²单位斜率反对称非零。
 
 - **R1200（已证明）**　[原两完整卷积不能相消与秩零邻的独立检测](results/R1200-the-two-original-convolutions-cannot-cancel.md)。同一原双惰素上M1=0恰X=Y=0；真实三次旧右线的转置给X+Y，其Waldsp平方为固定单位乘M1M3。任一固定q1后，真实q2能独立控制M3/M5四种零模式；两者非零给原E17的三次旧二阶单位，未换成平凡旧输入。

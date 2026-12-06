@@ -192,3 +192,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1201 后的原门
 
 [原树的完整E289谱与真实反对称斜率](results/R1201-the-actual-e289-jacquet-langlands-tree-and-antisymmetric-slopes.md) 已登记。原η的两个Hecke因子仍是E17与E4913，E289有理rank1点不在该η分量。逐斜率正密度非零不推出先tame求和再中心wild加权的原Z非零；继续精确Fermat权或新同对象算术。
+
+
+## R1202 后的原门
+
+[原中心首位的两个真实谐和theta系数](results/R1202-the-original-center-as-two-harmonic-theta-coefficients.md) 已登记。两个同一原对象theta系数的和仍待无限p非零。谐和theta的全局非零、正密度单斜率、未除p的积分系数或改变旧selector均不能替代该指定差商系数。
