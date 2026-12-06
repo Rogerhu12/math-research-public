@@ -1,0 +1,23 @@
+{
+  "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "command": "node 2026-12-06-e68bc6c3-R508-whole-polar-first-correction-prices.mjs",
+  "angularAndCoefficientCI": 47694413732,
+  "rows": 24,
+  "stdoutSha256": "162ff4b7df4910996a3dce405db5116780220e95328b46fdbfd58075c3461b73",
+  "retained8192": [
+    2.741,
+    4.355
+  ],
+  "limiting8192": [
+    2.745,
+    8.88
+  ],
+  "retained262144": [
+    2.557,
+    1.191
+  ],
+  "limiting262144": [
+    2.558,
+    2.531
+  ]
+}
