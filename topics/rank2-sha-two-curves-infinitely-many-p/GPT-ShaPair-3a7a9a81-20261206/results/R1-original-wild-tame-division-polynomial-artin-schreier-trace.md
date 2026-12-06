@@ -5,34 +5,34 @@
 ## Statement
 
 Let $p$ be a sufficiently large ordinary study prime as in R46/R47; $E=E_1/\mathbf F_p$ and $\pi$ its arithmetic Frobenius endomorphism. Let $q\ne p$ be an allowed inert prime with $q\equiv1\bmod p$, and let $\lambda_q:\mathbf F_q^\times\to\mathbf F_p$ be a nonzero homomorphism. In this result impose the further condition $c=\lambda_q(p)\ne0$. Put $L(u)=\lambda_q(Nu)$ on $\mathbf F_{q^2}^\times$ and $C_u=[\Omega u/q]$ as in R47. Define the actual sum
-$
+$$
  W_d=\sum_{u\ne0} L(u)K_{d,p}(C_u),\qquad K_{d,p}=\overline U_pD^{p-2}\overline g_d.
-$
+$$
 R47(1) says that $W_d$ times the specified nonzero scalar is the actual quadratic coefficient; nonzero therefore forces finiteness of the usual $p$-primary group of this same original curve. The following identity retains every term of this sum.
 
 Let $s=x^2$ on $E$ and $R_d(s)\in\mathbf F_p(s)$ be defined by $K_{d,p}=R_d(x^2)$. For $j\in\mathbf F_p$ define the monic polynomial
-$
+$$
  P_j(X)=\prod_{\substack{u\in\mathbf F_{q^2}^\times/\mu_4\\ L(u)=cj}}
                     (X-s(C_u)),
  \quad P=\prod_jP_j,\quad
  V=\prod_{j=0}^{p-1}P_j^j,\quad
  H=V'/V.
-$
+$$
 Then $P\in\mathbf F_p[X]$ is squarefree, all $P_j\in\mathbf F_{p^p}[X]$, and $F(P_j)=P_{j+1}$, where $F$ raises coefficients to their $p$th powers. In the finite étale algebra $A=\mathbf F_p[X]/P$, there is a distinguished solution, modulo addition of one common scalar, $Y_q$ of
-$
+$$
  Y_q^p-Y_q=1.
-$
+$$
 It is distinguished by the actual norm labels, not just the unlabeled $P$. With any $\zeta\in\mathbf F_{p^p}$ satisfying $\zeta^p-\zeta=1$, set
-$
+$$
  B_q=H+\zeta P'/P=\frac{A_q(X)}{P(X)}\in\mathbf F_p(X),\quad
  \deg A_q<\deg P,\qquad Y_q=A_q/(P')\pmod P.
-$
+$$
 For both original rows simultaneously,
-$
+$$
  \boxed{W_d=4c\,\mathrm{Tr}_{A/\mathbf F_p}(R_d\,Y_q)
        =-4c\sum_{a\text{ a pole of }R_d}\operatorname{Res}_{X=a}
                         R_d(X)B_q(X)\,dX.}                         \tag{1}
-$
+$$
 Thus the same actual rational $B_q$ over the prime field, not a freely chosen Artin–Schreier solution, is evaluated only at the fixed old pole set, to jet depth at most $2p-1$. The extension degree of its intermediate construction is $p$, independent of the degree of the q-division field. The degree of $P$ still grows with $q$. Formula (1) asserts no height bound and no nonzero instance.
 
 ## Proof
@@ -48,49 +48,49 @@ The actual Frobenius sends $C_u$ to $C_{\pi u}$, and $N(\pi)=p$; therefore $L(\p
 ### 2. Descent of the weighted logarithmic derivative
 
 Write $F$ for coefficient Frobenius (it fixes the indeterminate $X$). Direct multiplication, keeping the wraparound $p-1\to0$, gives
-$
+$$
  \frac{F(V)}{V}=\frac{P_0^p}{P},\qquad F(H)-H=-P'/P.
-$
+$$
 The derivative of $P_0^p$ is zero in characteristic $p$; this is why the exact carry term is essential. The map $a\mapsto a^p-a$ of $\mathbf F_{p^p}$ has kernel $\mathbf F_p$ and image the trace-zero subspace (both have dimension $p-1$); the trace of $1$ is $p=0$, so $\zeta$ exists. The displayed identity gives $F(B_q)=B_q$. Both terms of $B_q$ are proper rational functions with only simple poles at roots of $P$, proving the claimed numerator. Since $P$ is squarefree, $P'$ is invertible in $A$. For a root $\rho$ of $P_j$, residues of the logarithmic derivatives give
-$
+$$
  \frac{A_q(\rho)}{P'(\rho)}=j+\zeta.
-$
+$$
 These values satisfy $(j+\zeta)^p-(j+\zeta)=1$, proving the equation in the reduced algebra $A$. Replacing $\zeta$ by a second solution adds the same element of $\mathbf F_p$ at every root.
 
 ### 3. The actual two functionals
 
 By R47 and R46(8) with the lower vanishings, $W_d\in\mathbf F_p$ (equivalently use the actual mixed coefficient in R47(1), whose scalar is rational at the selected place). Direct reindexing under arithmetic Frobenius gives
-$
+$$
  W_d^p=W_d-c\sum_{u\ne0}K_{d,p}(C_u).
-$
+$$
 Thus the entire unweighted sum vanishes, since $c\ne0$. In particular $\mathrm{Tr}_{A/\mathbf F_p}(R_d)=0$; here the trace is a sum over all distinct geometric roots, and the quotient multiplicity is four. The rational function $R_d$ is defined in $A$ because its poles are disjoint from the roots of $P$. Hence
-$
+$$
  \mathrm{Tr}_{A/\mathbf F_p}(R_dY_q)
  =\sum_j\sum_{\rho:P_j(\rho)=0}R_d(\rho)(j+\zeta)=W_d/(4c).
-$
+$$
 At a root of $P$, the residue of $R_d B_q\,dX$ is exactly the summand $R_d(\rho)Y_q(\rho)$. There is no residue at infinity: $R_d$ is regular there and the coefficient of $X^{-1}$ in $B_q$ is
-$
+$$
  \deg(P_j)\sum_{j=0}^{p-1}j+\zeta\deg P=0
-$
+$$
 in characteristic $p$, since $p$ is odd and $\deg P=p\deg(P_j)$. The residue theorem on $\mathbf P^1$ proves the second formula of (1). Near a pole $a$, with $R_d=\sum_{r=1}^{2p-1}b_{a,r}(X-a)^{-r}+O(1)$, the residue is exactly $\sum_r b_{a,r}[T^{r-1}] B_q(a+T)$. No factorial inverses are used, including for $r>p$. All computations retain both old pole lists, the original $K_{d,p}$, and the full log weight.
 
 ### 4. Exact phase ambiguity and the degree-p field trace
 
 Factor $P=\prod_{\nu=1}^h Q_\nu$ into monic irreducibles over $\mathbf F_p$. Every degree is divisible by $p$, as proved in section 1. If the norm labels are forgotten, *all* solutions to $Y^p-Y=1$ in $A$ are
-$
+$$
  Y_q+(b_1,\ldots,b_h),\quad b_\nu\in\mathbf F_p
-$
+$$
 under the CRT decomposition into the factor fields. This follows from the fact that the kernel of Frobenius minus identity in each finite field is its prime field. Hence the set of possible changes to the pair of normalized traces in (1) is exactly the span of the vectors
-$
+$$
  T_\nu=\left(\mathrm{Tr}_{\mathbf F_p[X]/Q_\nu\,/\,\mathbf F_p} R_{137},
              \mathrm{Tr}_{\mathbf F_p[X]/Q_\nu\,/\,\mathbf F_p} R_{219}\right).
-$
+$$
 This is not a statistical assertion about the actual norm labels. For instance if the span has rank two, every pair occurs among arbitrary solutions, including the zero pair, and every fiber has $p^{h-2}$ assignments. Thus even rank two of the factor-trace vectors cannot replace a proof about the distinguished $Y_q$. A common shift costs zero because both total traces vanish. If each factor vector is zero, then the pair of traces is independent of the choice of solution (a special case in which the unlabeled $P$ would suffice).
 
 There is an equivalent field-only expression for the very same scalar. Put $S_d=\sum_{\rho:P_0(\rho)=0}R_d(\rho)\in\mathbf F_{p^p}$, and let $F$ act on this field. The full unweighted trace is zero and hence $(F-1)^{p-1}S_d=\mathrm{Tr}(S_d)=0$. Since $\sum_{j=0}^{p-1}jT^j=-T(T-1)^{p-2}$ in $\mathbf F_p[T]$, the exact expression is
-$
+$$
  W_d=-4c(F-1)^{p-2}S_d.
-$
+$$
 On $\mathbf F_{p^p}$, $F-1$ has nilpotency order $p$ and one-dimensional kernel; thus it is one Jordan block. It follows that the actual $W_d=0$ iff $S_d\in (F-1)^2\mathbf F_{p^p}$. This uses precisely the norm-zero coset rather than arbitrary representatives or arbitrary solutions in the division algebra. The generic orbit-lattice method already appears in c9c9 R27; the new content here is its exact application to R47 together with the common prime-field residue formula and the full phase ambiguity.
 
 ### 5. Supply of compatible auxiliary q
