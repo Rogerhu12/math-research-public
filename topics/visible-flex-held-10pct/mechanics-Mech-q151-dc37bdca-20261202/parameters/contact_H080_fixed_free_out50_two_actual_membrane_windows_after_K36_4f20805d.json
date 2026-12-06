@@ -1,0 +1,50 @@
+{
+  "case": "contact-H080-fixed-free50-two-windows-with-registered-K36-equator",
+  "archive": {
+    "run_id": 47638598702,
+    "job_id": 146047556773,
+    "source_commit": "706ec2d8d022daa48318eee110c58008cb04d1f0",
+    "archive_id": 15984747002,
+    "archive_name": "q151-extension-47638598702-1-contact-H080-fixed-free50-two-windows-with-registered-K36-equator",
+    "archive_sha256": "a2c4bc6d3aeca23b5a5cc447510f2ddcd780ffe49276d0bcb082e3a410d2d568",
+    "archive_bytes": 247296
+  },
+  "inputs": {
+    "manifest": {
+      "publication": "dbd8b70e21c7eba46dcf5029a850f794c72635a5",
+      "path": "results/runs/47638598702/extension-1-contact-H080-fixed-free50-two-windows-with-registered-K36-equator/run.json",
+      "bytes": 7372,
+      "sha256": "95ecaa7e9f615eaba377b65ff9799387a212ab0dd403d89c7fc1431e554fa9c3"
+    },
+    "prior": {
+      "publication": "706ec2d8d022daa48318eee110c58008cb04d1f0",
+      "path": "results/contact_H080_fixed_free_out50_true_K36_fine_kp256_4f20805d.json",
+      "bytes": 23957,
+      "sha256": "a8b21e26078111d1ffc4cbb6df5edf74cdd9a16d2c8f4e5d780b1bc362996e1d"
+    },
+    "field": {
+      "publication": "dbd8b70e21c7eba46dcf5029a850f794c72635a5",
+      "path": "results/runs/47638598702/extension-1-contact-H080-fixed-free50-two-windows-with-registered-K36-equator/output/actual_50_membrane_displacement_comparison.json",
+      "bytes": 23124,
+      "sha256": "8ccfb4dde1a9d0ce6f808aeed3874eca6b545824826b93f8cdf9450d33ee6b79"
+    },
+    "terminal": {
+      "publication": "dbd8b70e21c7eba46dcf5029a850f794c72635a5",
+      "path": "results/runs/47638598702/extension-1-contact-H080-fixed-free50-two-windows-with-registered-K36-equator/output/peak_field/terminal.json",
+      "bytes": 15116,
+      "sha256": "b19d9e13a9b8ec96f9efd9e221665b28ab0a0e071e3950db118e12bfb3f8f3b5"
+    },
+    "progress": {
+      "publication": "dbd8b70e21c7eba46dcf5029a850f794c72635a5",
+      "path": "results/runs/47638598702/extension-1-contact-H080-fixed-free50-two-windows-with-registered-K36-equator/output/peak_field/progress.json",
+      "bytes": 5913,
+      "sha256": "802a4b4f01839f1085298d95ea612692eb034282c95076b46e3807ca3b022abe"
+    },
+    "equator": {
+      "publication": "dbd8b70e21c7eba46dcf5029a850f794c72635a5",
+      "path": "results/runs/47638598702/extension-1-contact-H080-fixed-free50-two-windows-with-registered-K36-equator/output/K36_two_ring_cartesian_observations.json",
+      "bytes": 2477,
+      "sha256": "90f47b77cdcea542247ff5ccdc397e292a254b102088c0fa9fdb66cbbea1921e"
+    }
+  }
+}
