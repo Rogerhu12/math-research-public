@@ -43,7 +43,7 @@ The source two-jets use numerical quadrature of a specified continuous $C^2$ sea
 
 ## Actual outcome
 
-The initialization integrated the geometric mean of the radial perpendicular speed over the *native* material parallels. Its total proposed distance was $2.99204131417$. On the work and independent layouts the eikonal residuals were respectively $715.040111817$ and $714.796608428$. The independent Gaussian-curvature residual, divided by four in the objective, was $.961737241$. The mean-curvature fit used to initialize $k$ is a fit to the actual **Gaussian** curvature; no radial mean-curvature restriction was imposed.
+The initialization integrated the geometric mean of the radial perpendicular speed over the *native* material parallels. Its total proposed distance was $2.99204131417$. On the work and independent layouts the eikonal residuals were respectively $715.040111817$ and $714.796608428$. The independent Gaussian-curvature residual, divided by four in the objective, was $.961737241$. The profile $k$ was initialized by fitting the actual Gaussian curvature. Mean curvature was allowed to depend on both material coordinates.
 
 The corresponding Jacobi endpoint was
 $$
