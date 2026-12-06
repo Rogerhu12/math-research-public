@@ -1,0 +1,156 @@
+{
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "rootMeanFromRun": 47669919167,
+  "cells": 8192,
+  "interpretation": "Even threefold eigenmodes of the curvature-angle operator, ordered by j. Optical-label incident modes require a change of basis.",
+  "rows": [
+    {
+      "side": 0,
+      "meanQTimes1e8": [
+        "100700399",
+        "100700450"
+      ],
+      "crudeOffset": 15.23,
+      "orders": [
+        {
+          "j": 978,
+          "errorCeilingMillionths": 2511717,
+          "normalizedEigenfrequency": [
+            2911,
+            2917
+          ],
+          "wholeFormQ128": [
+            "138630781764337313394009974734707475580431",
+            "139283537180803447549214153446958053603062"
+          ],
+          "roundedForm": [
+            407.3992520351397,
+            409.3175277964513
+          ]
+        },
+        {
+          "j": 1120,
+          "errorCeilingMillionths": 2191807,
+          "normalizedEigenfrequency": [
+            3334,
+            3339
+          ],
+          "wholeFormQ128": [
+            "151733777137836056752925050864572152360488",
+            "152366691211436437936721742779973563278110"
+          ],
+          "roundedForm": [
+            445.90549463613553,
+            447.7654619313186
+          ]
+        },
+        {
+          "j": 1575,
+          "errorCeilingMillionths": 1556556,
+          "normalizedEigenfrequency": [
+            4690,
+            4694
+          ],
+          "wholeFormQ128": [
+            "190433313938157639563853331618840043196396",
+            "191088548272403316875471619418261633532594"
+          ],
+          "roundedForm": [
+            559.6332118566786,
+            561.5587725026053
+          ]
+        },
+        {
+          "j": 1717,
+          "errorCeilingMillionths": 1427441,
+          "normalizedEigenfrequency": [
+            5113,
+            5117
+          ],
+          "wholeFormQ128": [
+            "201702155990997321887540255097071610103787",
+            "202375778493115835091939492200530072194571"
+          ],
+          "roundedForm": [
+            592.7493622902329,
+            594.7289609048007
+          ]
+        }
+      ]
+    },
+    {
+      "side": 1,
+      "meanQTimes1e8": [
+        "91952407",
+        "91953090"
+      ],
+      "crudeOffset": 12.42,
+      "orders": [
+        {
+          "j": 978,
+          "errorCeilingMillionths": 2028922,
+          "normalizedEigenfrequency": [
+            3188,
+            3193
+          ],
+          "wholeFormQ128": [
+            "93214290592281050609919289056445139056635",
+            "96113652923115465928755686267681320345637"
+          ],
+          "roundedForm": [
+            273.9321800178336,
+            282.4526401200407
+          ]
+        },
+        {
+          "j": 1120,
+          "errorCeilingMillionths": 1770806,
+          "normalizedEigenfrequency": [
+            3652,
+            3656
+          ],
+          "wholeFormQ128": [
+            "101241317111578289798573794955014471284499",
+            "104136958509722688531749498400267664351459"
+          ],
+          "roundedForm": [
+            297.52149083617013,
+            306.031016099985
+          ]
+        },
+        {
+          "j": 1575,
+          "errorCeilingMillionths": 1258001,
+          "normalizedEigenfrequency": [
+            5137,
+            5140
+          ],
+          "wholeFormQ128": [
+            "123437209297603596664058524375418813191843",
+            "126352806642641038372597436116526206075229"
+          ],
+          "roundedForm": [
+            362.7493555265034,
+            371.3175260474134
+          ]
+        },
+        {
+          "j": 1717,
+          "errorCeilingMillionths": 1153730,
+          "normalizedEigenfrequency": [
+            5600,
+            5603
+          ],
+          "wholeFormQ128": [
+            "129528270129403487922067169328334048463070",
+            "132451666829993347294233625712041384675272"
+          ],
+          "roundedForm": [
+            380.64937452224257,
+            389.24046528913243
+          ]
+        }
+      ]
+    }
+  ]
+}
