@@ -1,0 +1,8 @@
+{
+  "source_commit": "a088f2e8c2688e5da7c034fc874d1a839bc4e869",
+  "retained_current_manifest": "results/runs/47639919658/extension-1-read-H040-fixed-free-246-actual-held-path-and-stop/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 4771,
+  "tracked_directory_before_bytes": 199573296,
+  "registry_sha256": "a1a83725d881ee4eaee06b03e9bda27936ddef15ad7d28d60e045d82dca2b936"
+}
