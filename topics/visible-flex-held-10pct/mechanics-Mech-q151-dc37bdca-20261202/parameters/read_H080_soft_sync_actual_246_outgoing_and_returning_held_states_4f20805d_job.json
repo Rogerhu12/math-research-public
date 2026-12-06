@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-sync-actual-246-entire-accepted-prefix-and-return",
+  "script": "read_H080_soft_sync_actual_246_outgoing_and_returning_held_states_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_sync_actual_246_outgoing_and_returning_held_states_4f20805d.json",
+    "--plan-sha256",
+    "77244326279fd9dc0fc7beb30074db01269a6d4fe6df10cf337938722644776e",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}
