@@ -1,0 +1,14 @@
+{
+  "name": "recover-289-four-receipts-and-read-H040-actual-274-held-window",
+  "script": "read_H060_4197_source_cursor_three_289_paths_and_actual_H040_274_window_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_4197_source_cursor_three_289_paths_and_actual_H040_274_window_4f20805d.json",
+    "--plan-sha256",
+    "2a583fd88c2ee34c7f19262d101db35ff48d76d1c55b2e31c54a9ea4571f19ea",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
