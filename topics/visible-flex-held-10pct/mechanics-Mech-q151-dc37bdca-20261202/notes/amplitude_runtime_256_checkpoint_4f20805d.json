@@ -1,0 +1,88 @@
+{
+  "prior": {
+    "commit": "d6c3816405fb9a4aa515fb42950b552232cec7d3",
+    "path": "notes/amplitude_runtime_253_checkpoint_4f20805d.json",
+    "sha256": "b7bc59796cfaec663b34a66b080671413de3dd4287374b1681b1eb73ef514803"
+  },
+  "as_of": "2026-12-06T08:30Z",
+  "published": {
+    "source": "85e69e069b2a354a414ab0bf9bfed1ef4aaa8c04",
+    "actual_run": 47626063811,
+    "low30": {
+      "commit": "46dcc4c7902d098a7797e61c8cb41c5988cf7462",
+      "job_id": 146008298224,
+      "driver": "scripts/amplitude_H010_actual_low30_combined_shoulder_and_phase_response_4f20805d.py"
+    },
+    "affine60_reader": {
+      "commit": "bd8559131b81017e963f3c72626f9a84b626def4",
+      "job_id": 146008298159,
+      "actual_folder": "results/runs/47626063811/extension-1-read-a60-M11-measured-affine-well-saddle-and-original-source-cursors"
+    }
+  },
+  "queued_checkpoints": {
+    "archive_30_thin_upper": [
+      "a4b716b38414860d340fad14ed9468fe1af76a9d",
+      "checkpoint/mech-q151-4f20805d-read-k81-upper-flank-250-original",
+      [
+        [
+          "scripts/read_a30_K81_upper_flank_from_the_completed_thin_wall_continuation_4f20805d.py",
+          7537,
+          "e88d8817053af40e3237351520e8c8da48dcd4f53c84f7d571d37ba15cbf8b2c"
+        ],
+        [
+          "parameters/read_a30_K81_upper_flank_from_the_completed_thin_wall_continuation_4f20805d.json",
+          3422,
+          "38ac470e8cfd47f5f1301ae5b220098860603817577cbb4556c7ccade2a85999"
+        ],
+        [
+          "parameters/read_a30_K81_upper_flank_from_the_completed_thin_wall_continuation_4f20805d_job.json",
+          458,
+          "d57172eae3d3f74c99367bce1332207289caa282001a3a14c4c4950b136748ef"
+        ]
+      ]
+    ],
+    "affine_60_minimum_receipt": [
+      "b1262f3040ec4ff0bbc05948811f39a48e8b6e00",
+      "checkpoint/mech-q151-4f20805d-measured-60-affine-M11-minimum-and-saddle-prefix",
+      [
+        [
+          "scripts/receive_a60_M11_measured_affine_minimum_and_current_saddle_section_4f20805d.mjs",
+          9876,
+          "aefd1420c994409b41541da54e9055b179c25f77faeb1941b149a1ef38c31a09"
+        ],
+        [
+          "parameters/a60_M11_measured_affine_minimum_and_current_saddle_section_4f20805d.json",
+          2841,
+          "b9a690180e2b0ced467c444de5f952bb33d5d3666c2688cc2a60c384fc91a7da"
+        ],
+        [
+          "results/source_receipts/a60_M11_measured_affine_minimum_and_current_saddle_section_4f20805d.json",
+          22068,
+          "55d9ac22e0f22a40d0dd6fa91bdad6e78697be8ca83b4e328478ea2d76742703"
+        ]
+      ]
+    ],
+    "affine_60_actual_saddle": [
+      "77cf4b4ba1853295aa0aad4e12059386e1fd8e22",
+      "checkpoint/mech-q151-4f20805d-a60-M11-saddle-actual-108-blocks",
+      [
+        [
+          "scripts/fold_a60_M11_saddle_from_the_second_108_block_source_and_original_minimum_4f20805d.py",
+          7994,
+          "867b5578d8ec1b38880edd4b54f56591539d7d7a9f420b73aff35c6077266a6b"
+        ],
+        [
+          "parameters/fold_a60_M11_saddle_from_the_second_108_block_source_and_original_minimum_4f20805d.json",
+          1930,
+          "ea7374cfc897e294ae96d543086d444d065cb2c64c9c1ad9bec181f615583e4a"
+        ],
+        [
+          "parameters/fold_a60_M11_saddle_from_the_second_108_block_source_and_original_minimum_4f20805d_job.json",
+          536,
+          "cad6838e5beec0dd1e274fda53e22c36cb2772ee4d993bd48c3520e70ac2de11"
+        ]
+      ]
+    ]
+  },
+  "scope": "The actual 60-degree affine M11 minimum and the signed 108-block G3 saddle prefix are preserved. The reduced reaction, eight endpoint observables and retained affine angle are reported independently of the local fold and the unconstrained chord interpretation. The lead checks the original 30/60 folds, 45/30 upper flanks, 90-degree M15 and second-thickness M13, and the actual H1 free 30-degree source."
+}
