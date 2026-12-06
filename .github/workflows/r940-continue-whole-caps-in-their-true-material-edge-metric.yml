@@ -38,6 +38,7 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16012624657/zip" > "$RUNNER_TEMP/curved.zip"
           echo "6b41ee8a40fb0b424e7437cab6ab988456d8ffd5a83ee653a0d1f4a0c4c5f3b9  $RUNNER_TEMP/caps.zip" | sha256sum -c -
           echo "05b45b10638c62ad98e052d53f97d2e877ee5c7be746a3020f80d2213de57081  $RUNNER_TEMP/curved.zip" | sha256sum -c -
+          mkdir -p inputs/planar inputs/curved
           unzip -q "$RUNNER_TEMP/caps.zip" -d inputs/planar
           unzip -q "$RUNNER_TEMP/curved.zip" -d inputs/curved
       - name: Project real deforming cap positions back to all true material lengths
