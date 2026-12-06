@@ -1,0 +1,1 @@
+Restore 16011901221. Compute the four true unrounded world labels and all seven tetrahedron widths, with independent exact rational numerators and a rounding budget. No new polyhedral solution.
