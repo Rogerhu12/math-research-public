@@ -1,0 +1,27 @@
+{
+  "source_script": "scripts/r940_enclose_the_whole_initial_diameter_of_the_two_rim_rectifying_bridge_from_its_ruled_edges_and_integer_width_directions.py",
+  "source_git_blob": "778b6fd5f0de0bf7028d2e548eecdbad5ff1e792",
+  "dependency_blobs": {
+    "scripts/r940_evaluate_a_whole_flat_outer_annulus_and_four_planar_open_seats_on_a_finitely_bending_mixed_curvature_translation_disk.py": "c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e",
+    "scripts/r940_join_both_complete_spatial_rims_of_the_disk_and_its_reflection_by_a_closed_isometric_rectifying_strip_with_two_independent_soft_space_curves.py": "54ef6eadc125cd0710d7d229b29dfcb2d79888f9",
+    "scripts/r940_develop_the_explicit_helical_return_of_both_true_translation_rims_and_certify_the_fixed_material_domain_over_the_whole_bending_parameter.py": "3008d85609b1b058d046df57b350d326f3424849"
+  },
+  "restore": [],
+  "designs": [
+    [
+      0.15,
+      5.89
+    ],
+    [
+      0.55,
+      6.3
+    ],
+    [
+      1.12,
+      6.87
+    ]
+  ],
+  "direction_denominator": 24,
+  "initial_phase": 1,
+  "units": 10000000
+}
