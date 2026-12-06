@@ -1,0 +1,52 @@
+{
+  "schema": "amplitude-runtime-increment-v1",
+  "initial": {
+    "commit": "4b1a0dfa273d2c7e05d92409c1957e887d4e75d9",
+    "path": "notes/amplitude_runtime_248_checkpoint_4f20805d.json",
+    "bytes": 81214,
+    "sha256": "77146a9561a9b61e10ad7901d303207cc02f9053b6026f6dee6e6daccc918a85"
+  },
+  "main249": "a72c20beec7ce67848ba69c49a1159566b82d6ee",
+  "main250": "e6c5022cff4f51d9b2103a9f0f436c67f5d9fb71",
+  "utc": "2026-12-06 06:53:53 UTC",
+  "jobs": {
+    "run": 47619107750,
+    "thin_upper_95": 145987106690,
+    "a90_M15_angular_work": 145987106705,
+    "a30_M11_hc": 145987106789,
+    "a60_M11_affine_hc": 145987106794,
+    "source_poll_owner": "root"
+  },
+  "old_60_M11_pair": {
+    "run": 47600992866,
+    "job": 145931187490,
+    "entry": "scripts/fold_a60_M11_actual_connected_pair_at_the_measured_wall_4f20805d.py"
+  },
+  "next_M15_when_actual": [
+    "dac0e6d77de09325eacc91bb7da6b028db1d7882",
+    "checkpoint/mech-q151-4f20805d-m15-actual-pair-material-source-modules-06dec",
+    [
+      [
+        "scripts/fold_a90_M15_parent_material_from_completed_added_work_4f20805d.py",
+        7184,
+        "d7a81f8607de5e0618ab4890967a01f3bb6bf7767dfa5e25a90372d77f6ee631"
+      ],
+      [
+        "scripts/fold_a90_M15_deformed_section_and_connected_root_trace_4f20805d.py",
+        6514,
+        "305234a002afc070ee99a35a3e475bcaf8ffc34171e32536e4468f280fbe4965"
+      ],
+      [
+        "scripts/fold_a90_M15_actual_connected_pair_from_measured_material_work_4f20805d.py",
+        5562,
+        "9119165ff45a447ce0f581e80c435f31b3ac4c0eb410ee7e5829786755393d86"
+      ]
+    ]
+  ],
+  "source_60_if_only_in_ZIP": {
+    "path": "scripts/read_a60_M11_affine_endpoints_from_measured_original_branches_4f20805d.py",
+    "sha256": "6edfe47fb5eb4f9b243672dab601af8f3743d8202405577f1ce0dc6b35d0a663",
+    "source": "\"\"\"Read the actual affine M11 branch states, source cursors and any connected root pair at 60 degrees.\"\"\"\nimport hashlib\nimport inspect\nimport io\nfrom pathlib import Path\nfrom tempfile import TemporaryDirectory\nfrom types import SimpleNamespace\nfrom zipfile import ZipFile\n\nimport numpy as np\nimport read_a90_original_M13_connected_pair_and_source_cursors_4f20805d as common\n\narchive,require=common.original,common.require\n\n\ndef collector(chord):\n    require(hashlib.sha256(Path(common.__file__).read_bytes()).hexdigest()=='906ef128d9495501d4bfa20ffe83ff9ecb7f222a2e8a543b7704970f7ffe5857',\n            'Changed original archive state reader')\n    def affine_state(z,row,order,C,p):\n        m=archive.read_state(z,row,order,C,p)\n        with np.load(io.BytesIO(z.read(row['state'])),allow_pickle=False) as data:\n            require(data['x'][-1]==chord,'Different affine chord at this measured endpoint')\n        return m\n    body=inspect.getsource(common.collect).replace('M11','M9').replace('M13','M11')\n    edits=[\n        (\"physical['work_receipt']\",\"physical['added_work']\",2),\n        (\"report_name = 'connected_M11_pair.json'\",\"report_name = 'a60_actual_affine_connected_M11_pair.json'\",1),\n        (\"r['actual_source']\",\"r['measured_work']\",1),\n        (\"r['measured_M9_pair']\",\"r['original_pair']\",1),\n        (\"work['common_M9_middle_G5']\",\"work['common_M9_middle']\",1),\n        (\"r['angle_deg'] == p['degree'] == 90\",\"r['angle_deg'] == p['degree'] == 60 and (r['K'],r['M'])==(65,11) and r['affine_chord']==chord\",1),\n        (\"work['actual_natural_reference']\",\"work['coordinate_contract']['natural_sha256']\",1),\n        (\"m['angle_deg'] == 90\",\"m['angle_deg'] == 60\",1),\n        (\"m['M'] == 13\",\"m['M'] == 11\",2),\n        (\"5304\",\"4525\",2),\n        (\"5296\",\"4516\",3),\n        (\"v['M11_saddle_minus_well']\",\"v['M11_saddle_minus_minimum']\",1),\n        (\"v['retained_M9_barrier_J']\",\"v['original_M9_barrier_J']\",1),\n        (\"v['endpoint_responses'][role]\",\"v['endpoint_responses'][old]\",1),\n    ]\n    for old,new,count in edits:\n        require(body.count(old)==count,'Different actual source-reader interface '+old)\n        body=body.replace(old,new)\n    scope=dict(common.collect.__globals__,chord=chord,original=SimpleNamespace(read_state=affine_state))\n    exec(compile(body,__file__+'::affine_M11','exec'),scope)\n    return scope['collect']\n\n\ndef run(a,p):\n    job=common.read_registered(p['producer_job'])\n    archive.original(common.BASE/p['producer_entry'][0],p['producer_entry'][1])\n    physics=common.read_registered(p['producer_request'])\n    formal=common.read_registered(physics['added_work'])\n    request=common.read_registered(physics['work_request'])\n    pair=common.read_registered(request['pair'])['a60_affine']\n    chord=pair['affine_chord_coordinate']\n    require((p['old_native_columns'],p['added_columns'],p['fixed_section_dimension'])==(3745,780,4516)\n            and physics['h_mm']==p['h_mm']==formal['h_mm']==pair['h_mm'] and formal['native_h_mm']==.028\n            and formal['physical']==4525 and formal['fixed_CS']==4516 and formal['old_physical']==3745\n            and (physics['angle_deg'],physics['K'])==(60,65) and p['degree']==formal['angle_deg']==pair['degree']==60\n            and formal['affine_chord_coordinate']==chord and formal['common_M9_middle']==pair['common_middle_G5'],\n            'Different source wall, retained affine section, or neighboring angular space')\n    collect=collector(chord)\n    a.out.mkdir(parents=True,exist_ok=True)\n    a.grid_dir.mkdir(parents=True,exist_ok=True)\n    with TemporaryDirectory(dir=a.grid_dir) as folder:\n        path=Path(folder)/'original60.zip'\n        archive.archive_download(p,path)\n        with ZipFile(path) as z:\n            result=collect(z,p,job,physics,formal,pair)\n    result['affine_chord_coordinate']=chord\n    result['degree']=60\n    result['scope']='The terminal affine coefficient is fixed throughout this displacement-space and wall comparison.'\n    groups={}\n    for kind in ('source_cursors','latest_states'):\n        for name,entry in result.pop(kind,{}).items():\n            groups.setdefault(Path(name).parts[1],{}).setdefault(kind,{})[name]=entry\n    result['source_records']={}\n    for node,entry in sorted(groups.items()):\n        where=a.out/'M11_original_sections'\n        where.mkdir(exist_ok=True)\n        path=where/(node+'.json')\n        archive.save(path,entry)\n        result['source_records'][node]=dict(member=str(path.relative_to(a.out)),bytes=path.stat().st_size,\n                                            sha256=hashlib.sha256(path.read_bytes()).hexdigest())\n    archive.save(a.out/'actual_a60_M11_affine_pair_and_source_cursors.json',result)\n    return result\n"
+  },
+  "scientific_scope": "Read actual M13 or M15 equal-wall endpoint forces, local energy scales, and genuine connected roots before producing an adjacent barrier. Separate hc for K81/30 and affine 60 from any M13 barrier or decrease in thickness. H.6/30 is in batch245; H.6 freeC zero remains the root-owned batch249."
+}
