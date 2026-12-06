@@ -226,3 +226,8 @@
 - 2026-12-06：[33个真时的完整材图与共同度量主动时对](results/R940-refining-the-full-joined-spindle-to-thirty-three-times-identifies-two-different-active-pairs-and-tests-the-seventeen-time-metric.md)。34,895 个新物点加 833 个复用点；两布局的有限最优误差约 .4559834/.4348748。
 - 2026-12-06：[按各材图真实腰统一外法后修正时刻 .429718 的有序球](results/R940-calibrating-each-actual-spindle-chart-at-the-waist-corrects-a-signed-rolling-measurement-and-allows-three-true-middle-shape-improvements.md)。先前混法号的内侧值已在原文更正。三个实物场把同点曲率峰 3.65727 降到 3.16672，外侧穿入仍约 .000315。
 - 2026-12-06：[三场修补与 33 时完整母体](results/R940-the-three-earlier-exterior-calibrated-spindle-repairs-replay-on-the-full-movie-with-thirty-three-time-tensor-fingerprints.md)。两图各 34 个真材点全二阶复核；另时刻五图独立统一外法后，原双序统计得以复现。
+
+- [A stationary hemispherical receiver passes every material reflection inequality](results/R940-a-directed-return-circle-covers-all-upper-material-bearings-against-a-stationary-hemisphere-and-a-flat-exterior-wall-can-separate-the-inside-core.md).
+- [An implicit closed skin with true hard contact and an exact weighted focal-radius price](results/R940-prescribed-interior-and-exterior-ball-centers-give-an-explicit-skin-with-exact-hard-contact-and-a-variance-price-for-every-free-normal.md).
+- [The complete U-shaped connecting core has initial diameter below 9.85](results/R940-the-whole-initial-u-shaped-core-between-two-genuinely-unfolding-disks-and-an-eccentric-cylinder-preserves-their-large-marked-diameter-budget.md).
+- [One global diffeomorphism carries both true moving translation caps and fixes the round receiver](results/R940-one_global_spatial_map_transports_both_actual_translation_caps_and_their_reflection_on_fixed_material_while_fixing_the_eccentric_cylinder.md).
