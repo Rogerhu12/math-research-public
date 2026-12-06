@@ -34,5 +34,6 @@
   "append_length": 0.045,
   "material_shift_start": 0.002,
   "material_shift_width": 0.008,
-  "old_diameter": 4.99291043
+  "old_diameter": 4.99291043,
+  "recovery": "Run 47634196044 evaluated its first new frame but the squared-condition native Cholesky audit rejected 4.398e-9 before saving. No complete fields were archived. Use the same physical formula, save every frame before checking, invert the unsquared material coframe, and certify the enlarged auxiliary graph cutoff that contains the new wing through |Y|=.075."
 }
