@@ -1,0 +1,111 @@
+{
+  "schema": "R487-direct-scalar-first-true-cap-KW-step-v1",
+  "status": "finite floating BVP only; full continuous residual is explicitly nonzero",
+  "degree": 46,
+  "warp": 0.43,
+  "gamma": -0.0000014060577135211963,
+  "eta": -0.0000014060577135211963,
+  "lambda": 4.6320880472582664e-7,
+  "lambda_metric": 0,
+  "cfg": {},
+  "anchor": 414,
+  "target": 0.11684735196900431,
+  "diagnostic": {
+    "error": 1.9227050507275578e-11,
+    "minW": 0.6515068851510523,
+    "maxD": -0.46363943236375055,
+    "lambda": 4.6320880472582664e-7,
+    "northMeanResidual": 2.0580190112848284e-16,
+    "gauge": -7.105427357601002e-14,
+    "amplitude": 0.11684735196900398
+  },
+  "parts": [
+    "R487-direct-scalar-first-state-000.json",
+    "R487-direct-scalar-first-state-032.json",
+    "R487-direct-scalar-first-state-064.json"
+  ],
+  "partPrefix": "2026-12-06-e68bc6c3-",
+  "harmonicFile": "2026-12-06-e68bc6c3-R487-scalar-harmonic-coordinate-checkpoint.json",
+  "inputCommit": "7ec1490a90ab066971c31d3157945d885777a135",
+  "finiteReport": {
+    "before": {
+      "error": 0.0000032602234248599316,
+      "minW": 0.651506203776328,
+      "maxD": -0.4636400195813319,
+      "lambda": 0,
+      "northMeanResidual": -1.0783217309524862e-14,
+      "gauge": -3.496615699205563e-7,
+      "amplitude": 0.11684735196900431
+    },
+    "steps": [
+      {
+        "a": 1,
+        "error": 1.9227050507275578e-11,
+        "minW": 0.6515068851510523,
+        "maxD": -0.46363943236375055,
+        "lambda": 4.6320880472582664e-7,
+        "northMeanResidual": 2.0580190112848284e-16,
+        "gauge": -7.105427357601002e-14,
+        "amplitude": 0.11684735196900398
+      }
+    ],
+    "accepted": true,
+    "etaStep": -0.0000014060577135211963,
+    "lambdaStep": 4.6320880472582664e-7,
+    "pivot": 0.000008159502050142983,
+    "borderDet": -5632554580.455505,
+    "capStats": {
+      "fullCalls": 4,
+      "cacheHits": 2,
+      "lowJacCalls": 2
+    },
+    "seconds": 363.023
+  },
+  "fullResidual": {
+    "status": "floating complete angular-polynomial formula at sampled radial positions",
+    "count": 4852,
+    "angles": 201,
+    "radial": 4,
+    "maxF": 0.0011998585466133375,
+    "minW": 0.6514724829472317,
+    "maxBtt": -0.46361162227090513,
+    "maxShape": 4.908605173750297,
+    "integral": 0.00010686769068835517,
+    "peak": {
+      "i": 213,
+      "t": 0.25,
+      "w": 1.0014553040963745,
+      "k": 0.006276720310668392,
+      "sampledF": 0.0011998292892399978,
+      "angularInterpolationFee": 2.925737333984045e-8
+    }
+  },
+  "referenceDifference": {
+    "status": "floating samples, not a continuous tube proof",
+    "radial": [
+      0,
+      0.5,
+      1
+    ],
+    "angles": 97,
+    "deltaR": 0.0000025909213623442895,
+    "deltaRtOverReferenceW": 0.00001786192023026914,
+    "deltaRaOverReferenceW": 0.0000024109295974918748,
+    "maxMetricRelative": 0.0000016726882119399988,
+    "peak": {
+      "i": 682,
+      "t": 1,
+      "y": 3.141592653589793,
+      "dr": 8.688792174638138e-7,
+      "dt": 0.00001786192023026914,
+      "da": 3.811222051863791e-18
+    }
+  },
+  "operatorProjectionDefect": {
+    "degree34": 6.661338147750939e-16,
+    "degree46": 0.00004566193342936398,
+    "degree50": 0.00940430619271726,
+    "physicalDegree": 128,
+    "remedy": "analytic untruncated Mobius principal operator before retained projection; nonlinear polar correction separately numerical"
+  }
+}
