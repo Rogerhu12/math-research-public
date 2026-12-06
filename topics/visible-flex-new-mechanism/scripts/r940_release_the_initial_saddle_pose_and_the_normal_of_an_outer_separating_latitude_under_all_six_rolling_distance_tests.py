@@ -17,7 +17,8 @@ CONSTRAINTS=[(-1,0,1),(1,0,1),(0,-1,1),(0,1,1),(-1,1,2),(1,-1,2)]
 def physical(mode,p,u):
     a,b,dx,dy,dz=mode
     A=Rotation.from_rotvec([a,b,0]).as_matrix()
-    X,N=search.cap(p,u,0,0.)
+    X,N=search.cap(p,u,0)
+    X=X.copy();X[:,2]-=search.H
     return X@A.T+np.array([dx,dy,search.H+dz]),N@A.T
 def film(mode,p,u,t):
     # In the stationary lid frame the upper pole follows Rot(-t)d. The cap itself has its true
