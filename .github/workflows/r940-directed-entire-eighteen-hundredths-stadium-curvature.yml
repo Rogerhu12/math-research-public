@@ -1,0 +1,48 @@
+name: Certify the full 0.18 stadium and two controlled-return support bounds
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/run-directed-eighteen-hundredths-stadium-return-20261206.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-ordered-cover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_eighteen_hundredths_stadium_return_curvature_by_two_initial_characteristic_angles.js
+            /topics/visible-flex-new-mechanism/scripts/r940_check_the_rational_constants_for_the_global_radial_support_of_the_two_stronger_stadium_returns.py
+      - name: Check the two inputs and corresponding rules
+        run: |
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = 54ea7190110fd3437ef032ea4d51363d401ac264
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_certify_the_eighteen_hundredths_stadium_return_curvature_by_two_initial_characteristic_angles.js)" = 2eece99a61d7aecfb4690d6d62d9ed25ac50b62d
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_check_the_rational_constants_for_the_global_radial_support_of_the_two_stronger_stadium_returns.py)" = be4d64d725e9fb9816664ed73802958daa8e3f43
+      - name: Certify the whole support and curvature with exact arithmetic
+        run: |
+          mkdir stadium-integer-cover
+          python3 topics/visible-flex-new-mechanism/scripts/r940_check_the_rational_constants_for_the_global_radial_support_of_the_two_stronger_stadium_returns.py | tee stadium-integer-cover/support.txt
+          node topics/visible-flex-new-mechanism/scripts/r940_certify_the_eighteen_hundredths_stadium_return_curvature_by_two_initial_characteristic_angles.js | tee stadium-integer-cover/curvature.json
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          report = json.loads(Path('stadium-integer-cover/curvature.json').read_text())
+          assert report['visited'] == 3096 and report['passed'] == 3045
+          assert int(report['upper']) == 1046828544742768223
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: directed-stadium-return-curvature-and-support
+          path: stadium-integer-cover/
+          retention-days: 45
