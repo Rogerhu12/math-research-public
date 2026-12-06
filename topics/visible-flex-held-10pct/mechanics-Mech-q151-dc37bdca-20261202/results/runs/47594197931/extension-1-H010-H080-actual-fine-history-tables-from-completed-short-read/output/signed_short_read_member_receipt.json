@@ -1,0 +1,61 @@
+{
+  "archive_id": 15963290963,
+  "archive_sha256": "0d869fcb8bb98824541688840cece6f3c1966d5fdfa65dbfe2b73a79e261e06f",
+  "members": {
+    "actual_two_wall_fine_histories.json": {
+      "member": "actual_two_wall_fine_histories.json",
+      "sha256": "997fe16b1bd97942d07e16a672c88774d43c47ea83a1002d34c9c5107714b149",
+      "bytes": 1559
+    },
+    "H080/actual_fine_history.json": {
+      "member": "H080/actual_fine_history.json",
+      "sha256": "c2ebb26c84da75d379ef7ace4b3b5137a82212b9e73052161ab1375f81913e55",
+      "bytes": 7626
+    },
+    "H080/original_phase_history.csv": {
+      "member": "H080/original_phase_history.csv",
+      "sha256": "92cc100a572f8ffa4b4d2f69f676ccef7a9fcf1da6150dd5d089b3216739ae4b",
+      "bytes": 47901
+    },
+    "H080/accepted_field_sources.csv": {
+      "member": "H080/accepted_field_sources.csv",
+      "sha256": "41e54c5d0660fabe416ded8113c71c6bdf66d7ebd651f35d9f116b8711cb892e",
+      "bytes": 77160
+    },
+    "H080/step5_to_step2p5.csv": {
+      "member": "H080/step5_to_step2p5.csv",
+      "sha256": "a0780791bebd48dc370a557ea994613317a65e9caf10b31ef58dbf3d5101701b",
+      "bytes": 67516
+    },
+    "H080/outgoing_to_return.csv": {
+      "member": "H080/outgoing_to_return.csv",
+      "sha256": "779dd77a1f660febbaba93e9f2206e78c894a926bd426968cfeaa709180dfa2e",
+      "bytes": 78846
+    },
+    "H010/actual_fine_history.json": {
+      "member": "H010/actual_fine_history.json",
+      "sha256": "4226dc87a5ff79c703bd6b630fb013c51eb477ec49cbc8f9929eecd3eb21a721",
+      "bytes": 7842
+    },
+    "H010/original_phase_history.csv": {
+      "member": "H010/original_phase_history.csv",
+      "sha256": "c0e2ac3aa35e0b23d218e3f3def5a0ec314ac8e7d008291ae192469176a1d5f4",
+      "bytes": 49306
+    },
+    "H010/accepted_field_sources.csv": {
+      "member": "H010/accepted_field_sources.csv",
+      "sha256": "19fb5da3ed228cd3e434f7c21780a5e50083f7d7453f060a63db6b6f4a4aea89",
+      "bytes": 76459
+    },
+    "H010/step5_to_step2p5.csv": {
+      "member": "H010/step5_to_step2p5.csv",
+      "sha256": "5ae5830c57c9da2d74bd90ea4e07db3085e309bbd8b26729f8e988a92fa95c3b",
+      "bytes": 67983
+    },
+    "H010/outgoing_to_return.csv": {
+      "member": "H010/outgoing_to_return.csv",
+      "sha256": "153f612a12678893a1ee4b0eedcf87f00d08f07a168c702c23a68a4410ed1dee",
+      "bytes": 91769
+    }
+  }
+}
