@@ -88,3 +88,16 @@ It converts their power coefficients to Bernstein coefficients using exact fract
 The original push `15cb4c623bf7126f6bb80b8b1286e8b47c47f6e9` generated run **47635837489**, job **146038687135**. The verifier visited **27** dyadic cells, retained **14** leaves (eight proving nonnegative orientation and six establishing all three strict radial bounds), and certified exact total length **one**. No cell remained. The exact quadratic lower bound, linear radial support and final squared radius lower bound returned were respectively $5756668911/62500000000$, $1115469/1000000$ and $10252001/9000000$. Artifact **15981469885**, **2,820 bytes**, SHA256 `13a6284ec80d6375cddf3281568c532ac7c275b382328bdefb4181c49347246a`, contains the exact rational control bounds for all leaves. Source blob `1f4d371a4cccb8dd164fbe56a8780b306367a63f`; the source performs arithmetic over Python fractions.
 
 This calculation used no old curvature-cover cell or physical point-pair read. It certifies all source angles of the lower fan against the lower solid only. The lower fan against the upper solid and the remaining upper fan are separate nonlocal requirements.
+
+## The upper edge's complete normal fan also clears the lower core
+
+On the upper core edge the wall normal has zero vertical component, while the Enneper face normal has positive vertical component. Every unit vector \(N\) of their shorter arc has \(N_z\ge0\). With \(q=.865766\) and \(v=\cos2u\), its radius-\(S\) ball center has
+\[
+ B_z=H+q^2v-R\frac{1-q^2}{1+q^2}+S N_z.
+\]
+If \(B_z\ge g+S\) the open ball misses the whole lower core by height. Otherwise \(v<-.77\), using \(g+S\le1.5008\) and the exact values of \(H,q,R\). Both coordinate reflections preserve the two core pieces, so put \(u\) in the first quadrant. Then \(\sin u>.94,\ \cos^2u<.115\) and
+\[
+ P_y\ge(q-j)\sin u-B>.13,\qquad
+ (N_{\rm hard})_y=\frac{2q\sin u}{1+q^2}>.92 .
+\]
+The formulas in the preceding section give \(-P'_x=\sin u(A-12B\cos^2u)>1.59\) and \(|P'_y|<.54\). In particular \((n_w)_y=-P'_x/|P'|>.92\). Every unit normal in the intervening arc is a positive convex combination of these endpoints renormalized to unit length. The normalization can only increase its positive \(y\)-component, so \(N_y>.92\) and \(B_\rho\ge B_y>.13+.9996(.92)>1.04\). The center height satisfies \(B_z\ge H-q^2-R(1-q^2)/(1+q^2)>1.32>g\). Thus this center is another outward and upward translate of \((p_0+S,g)\). Both complete exterior fans of the upper body now clear the entire lower core. Their tests against the upper body require separate all-edge inequalities.
