@@ -59,6 +59,7 @@ def run(out):
                 for chart,pp in enumerate((p,h.second_chart(p))):
                     got=h.evaluate(pp,t)/(1+h.A(t)**2)**2
                     contains_exact(got,direct_gap(x,y,Q,d,r,t,chart));count+=1
+    print("PHASE_RATIONAL_ROTATIONS_PAID",count,flush=True)
     zero=(0,0,0);axis=(0,0,1)
     gap=h.one_axis_minimum_gap((3,4,2),(0,13,-1),axis,zero,2)
     contains_exact(gap,F(69))
