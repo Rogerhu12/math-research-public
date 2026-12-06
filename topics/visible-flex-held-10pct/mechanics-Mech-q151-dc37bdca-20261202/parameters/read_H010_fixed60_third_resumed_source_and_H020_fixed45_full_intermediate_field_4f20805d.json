@@ -1,0 +1,47 @@
+{
+  "middle_reader": "f1109bef26c6a8e703ad8c7cf08b85a56d5525ed7256171425a3a543aedda427",
+  "H010_60_i03": {
+    "archive": {
+      "run_id": 47662536221,
+      "job_id": 146123137284,
+      "source_commit": "d9b46938ca9fbddefa3bf2ae44dcc8a466da453e",
+      "archive_id": 15994306796,
+      "archive_name": "q151-extension-47662536221-1-H010-60-third-fixed-control-last-88-G5-blocks-at-the-measured-81st-field",
+      "archive_bytes": 215630613,
+      "archive_sha256": "ab79de85a080fb58bc52bb1820c56d329fb31aee12514fdf812bf3fd8f4adf9e"
+    },
+    "worker": [
+      "scripts/amplitude_H010_fixed60_third_control_from_its_468_measured_G5_blocks_4f20805d.py",
+      "f9d08b5ae531ccd436b8661611eed655e8f917f80b0bad3ee6fa207549b32be0"
+    ],
+    "physical_plan": [
+      "parameters/amplitude_H010_fixed60_third_control_from_its_468_measured_G5_blocks_4f20805d.json",
+      "e48663a57b2962554da039a4155b13264fd3e0e377ee3a9780e9434f80d30a01"
+    ]
+  },
+  "H020_45_i00": {
+    "archive": {
+      "run_id": 47661783888,
+      "job_id": 146120755541,
+      "source_commit": "d89876dd16248d0887261e279956403197d0520c",
+      "archive_id": 15994497148,
+      "archive_name": "q151-extension-47661783888-1-H020-45-full-amplitude-between-its-original-and-eighty-first-fields",
+      "archive_bytes": 216901291,
+      "archive_sha256": "2755e70a071171e6a9a6c3f57fd193f3eb741e53e4a03d69c9e0465341249650"
+    },
+    "worker": [
+      "scripts/amplitude_H020_fixed45_full_endpoint_at_the_intermediate_3009_material_level_4f20805d.py",
+      "b9ffc65e7044a27c751014b8a44c98a889985d58f0d870f4b1a7d52b627a209f"
+    ],
+    "physical_plan": [
+      "parameters/amplitude_H020_fixed45_full_endpoint_at_the_intermediate_3009_material_level_4f20805d.json",
+      "fb1fbdf27acd5bb5192e90edb84cc52a8a42c54d18a34f9329aac9b8171555cb"
+    ],
+    "accepted_fine": {
+      "path": "results/source_receipts/H020_fixed45_full_amplitude_at_the_measured_eighty_first_material_field_4f20805d.json",
+      "ref": "9a2c45e00ace8530f565ac1c0c7dc864e4ca946f",
+      "bytes": 12935,
+      "sha256": "64ac9cb8994742a5ddbe0587f9e265cc4d265f6647f3e5993c02671da5bd4ac9"
+    }
+  }
+}
