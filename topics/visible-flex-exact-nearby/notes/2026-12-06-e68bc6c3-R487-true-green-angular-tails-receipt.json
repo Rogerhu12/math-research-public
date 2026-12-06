@@ -1,0 +1,102 @@
+{
+  "status": "directed whole-angular tails of the specified final-field Green conductivity; no finite coefficient contraction claimed",
+  "scalarStateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "input": "R496 final whole-annulus bidirectional complex bounds, physical |Im(3 theta)|<=.017",
+  "radialScaleRange": [
+    0.84,
+    2.15
+  ],
+  "originalBeltramiComplexModulusUpper": 1.7335308729749601,
+  "coefficientOrder": [
+    "scaled Beltrami mu",
+    "B11",
+    "B12",
+    "B22"
+  ],
+  "complexModulusUpper": [
+    5.716358073454019,
+    20.816195161985128,
+    1.3103130456684557,
+    44.159906220081496
+  ],
+  "fftNodes": 4096,
+  "retainedPhysicalModes": 1536,
+  "weightedRows": [
+    {
+      "weight": "0",
+      "tails": [
+        3.0458341756696917e-9,
+        1.1091446304985287e-8,
+        6.981711439415355e-10,
+        2.3529623202596376e-8
+      ],
+      "retainedAliases": [
+        4.417902516889307e-15,
+        1.6087851708461183e-14,
+        1.0126789168883803e-15,
+        3.4129100789064324e-14
+      ]
+    },
+    {
+      "weight": ".001",
+      "tails": [
+        1.5042820132765436e-8,
+        5.477863276697743e-8,
+        3.4481400938021885e-9,
+        1.1620852259646655e-7
+      ],
+      "retainedAliases": [
+        2.05254389201069e-14,
+        7.474366316037729e-14,
+        4.704875033980578e-15,
+        1.585627503020035e-13
+      ]
+    },
+    {
+      "weight": ".002",
+      "tails": [
+        7.458509009610653e-8,
+        2.716026133535538e-7,
+        1.7096517627041132e-8,
+        5.761833918969748e-7
+      ],
+      "retainedAliases": [
+        9.536055656557955e-14,
+        3.4725675521323575e-13,
+        2.1858704389136215e-14,
+        7.366776505108385e-13
+      ]
+    },
+    {
+      "weight": ".005",
+      "tails": [
+        0.00000936362282814544,
+        0.00003409775904680518,
+        0.0000021463451009856726,
+        0.00007233569007710325
+      ],
+      "retainedAliases": [
+        9.563079138153335e-12,
+        3.4824081894685316e-11,
+        2.192064806029678e-12,
+        7.387652636338404e-11
+      ]
+    },
+    {
+      "weight": ".00995",
+      "tails": [
+        0.03202878254070988,
+        0.11663324438410226,
+        0.007341690471571854,
+        0.24742817282726828
+      ],
+      "retainedAliases": [
+        1.9170151917984438e-8,
+        6.980836722996748e-8,
+        4.394213907318e-9,
+        1.480929116134589e-7
+      ]
+    }
+  ],
+  "remaining": "finite DFT coefficients with arithmetic error; full radial second-derivative interpolation prices; genuine cap extension; posterior trial pair and KW pairing"
+}
