@@ -1,0 +1,21 @@
+{
+  "rows": [
+    {
+      "m": 3,
+      "reducedSourceUpper": 1.715460568514767e-11,
+      "actualNodeCorrectionUpper": 4.706520996445258e-8,
+      "actualWholeH1CorrectionUpper": 6.14076874111686e-8
+    },
+    {
+      "m": 7,
+      "reducedSourceUpper": 2.311198551171559e-11,
+      "actualNodeCorrectionUpper": 3.809081924139692e-8,
+      "actualWholeH1CorrectionUpper": 5.2051733886973396e-8
+    }
+  ],
+  "zeroShiftWholeRawGaussSup": 4.4177563992591484e-9,
+  "fullAllAngularSourceUpper": 2.2516360527649116e-11,
+  "zeroShiftNewMetricUpper": 2.8014123126594533e-11,
+  "zeroShiftNewMultiplierUpper": 7.512768429764598e-16,
+  "zeroShiftAreaWeakSourceUpper": 1.3240168070423176e-11
+}

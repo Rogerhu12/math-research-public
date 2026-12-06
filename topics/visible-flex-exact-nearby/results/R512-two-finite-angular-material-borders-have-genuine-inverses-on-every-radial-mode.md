@@ -66,3 +66,7 @@ $$
 at auxiliary zero. The full-angular source estimate by itself gives no inverse for the omitted angular modes.
 
 [Actual two-run inputs, outputs, hashes and four native synchronization receipts](../notes/2026-12-07-e68bc6c3-R487-low-material-two-observer-receipt.json) · [Q160 interval combination](../notes/2026-12-07-e68bc6c3-R487-certified-low-material-inverses.mjs) · [Final spectral and response prices](../notes/2026-12-07-e68bc6c3-R487-certified-low-material-inverses-receipt.json)
+
+## Sharper particular source at the measured terminal radius
+
+Using the already certified R497 terminal log-radius in the nonlinear northern cap, the complete body and both true caps now give full-angular weak dual norm $<2.251637\cdot10^{-11}$. For these same two R512 inverses, the actual $m=3,7$ whole radial $H^1$ particular Newton responses are respectively $<6.140770\cdot10^{-8}$ and $<5.205175\cdot10^{-8}$. Their nodal norms are $<4.706522\cdot10^{-8}$ and $<3.809083\cdot10^{-8}$. [Signed terminal-radius proof and receipts](../notes/2026-12-07-e68bc6c3-R487-final-radius-particular-response.md)
