@@ -39,7 +39,7 @@
 
 - R100全fixed-S translates：保原λ₀与完整ordinary父层后，全部任长非交换words的实际整measure恰生成原(M137♯M219) ideal；无T-pole。raised parent非零可全在新s-unit角色，inert首星norm/log再投影也可全杀；此路不能凭换向量降低原阶。
 
-- R101：固定H=U((1+100i)z)−U((1−100i)z)的原principal首导在每个大split p恰h_p(β/barβ)(1−barπ⁻¹)≠0。原degree13公共divisor、全部Weyl相位与固定全纯多项式Bezout已证；物理乘法仍是additive convolution。真正[π^k]-support表示若有4k−D_k→∞则完成该p至少一条finite，但strict范数界未付。
+- R101：固定H=U((1+100i)z)−U((1−100i)z)的原principal首导在每个大split p恰h_p(β/barβ)(1−barπ⁻¹)≠0。原degree13公共divisor、全部Weyl相位与固定全纯多项式Bezout已证；物理乘法仍是additive convolution。真正[π^k]-support表示若有4k−D_k→∞则完成该p至少一条finite，但strict范数界未付。四权真实厚化已得双bad下D≥4k−1−v(M′H)，reduced fibre仅见k−1。
 
 ## 当前路线与未付处
 
@@ -51,9 +51,9 @@ R64原single/double支持及R86–94给固定p的usual有限双向判据；需�
 
 ## 实际同步与规则
 
-01:01:36 UTC执行端恢复，新clean分支actual pull读59c493b3、公根/题面未变；00:45:09 private实际pull读16182ab3、私根未变。离线期间五项经main CAS保存，均已进入native sparse目录；API读点未冒称actual pull。#85/84/86最新同步IDs 7448738698/7448738864/7448739007。
+01:23 UTC fixed donor native推aabe128976，actual pull读7d2adb63、公根/题面未变；00:45:09 private实际pull读16182ab3、私根未变。离线期间五项经main CAS保存，均已进入native sparse目录；API读点未冒称actual pull。#85/84/86最新同步IDs 7448738698/7448738864/7448739007。
 
-- public_read_commit: 7d2adb63fc3605f1689a780390d9a2e750d2754f
+- public_read_commit: 328a0d5ff08c06000792b53b05bf588dd3fe90f5
 - private_read_commit: 16182ab3518598b9f0031b13f83dbcc8c6daf35f
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

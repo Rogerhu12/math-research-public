@@ -664,3 +664,8 @@ root全文核c837654c，global独立全审通过。核同norm Weyl规范、四�
 root全文读9574b829，global独立全文审至(8)通过。root此前已全文读R43两个原多项式/共同divisor与integral sigma原规范。逐核β=1+100i的norm/两旧prime因子、E[10]上h=20ia的Weyl相位1、H exact order4；B/G–Bezout的degree2466/30与T处4/2极阶逐核，C219的二扭相消为1−X。全Amice乘法按additive convolution，µ4精确杀前三阶；small-shift项只扣logκ的1与共同D_k一次。H首导nonzero用Gaussian ratio非扭，不偷用无穷non-Wieferich。前项native已推25c049aeaf1ffb74d22afed3463420f401607e4c（一次nonFF后立即actual pull/rebase成功，readf52075d9规则未变）。01:04 #85内容评论403 secondary临时限流，未成功；正文要点已排队，先退避。01:09执行端再次offline，已审全文和metadata仍保remote blob/V8，并继续用可用写入路径保存。
 
 01:11:39 API primary限额亦已耗尽，首个main read即403，未产生R101 commit；01:15执行端恢复，直接以既有已审bundle走native写入与actual pull/rebase推送。两个临时阻断均未被记作成功。
+
+
+### 2026-12-06 01:25 UTC — 原isogeny第四厚化的精确四权成本
+
+root全文读9d5dd4f7及原R101 frame，global全文独审通过。核μ4使原乘法参数前三阶亦为零、bounded quotient仍bounded；每个真实p^k单位cell的四矩经有限Fourier、χ=ω^{-m}ψ给同一个analytic C_d，保所有α的完整Z_p指数。4N节点互异、F_k distinguished和LTE的4k−1均核。前项fixed donor native已推aabe128976d2a2fc03463cb725f6b3ed6e953e8c，实际pull读7d2adb63fc3605f1689a780390d9a2e750d2754f、公根题面未变。此前两次ENOSPC后仅保己方临时包记录、继续推；没有将失败视为成功。

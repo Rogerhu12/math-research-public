@@ -587,3 +587,8 @@ canonical相位、每个retained Euler、cyclic odd quotient和identity反射已
 ## O101：完整isogeny系数表示的严格范数任务
 
 固定H已有所有大ordinary p的exact char0首导非零、全部原common divisor与固定全纯Bezout。现在必须证明真正H·B_k([π^k])=Σ A_a,k([π^k])P_d(a)(α_a,k z)，α为formal unit，B_k(0)=1，A/B均bounded且μ4不变，并使其共同Amice清分母D_k满足4k−D_k→∞。普通Bézout既不给这种support也不给D_k；仅unit finite-fibre的Fourier逆不含完整非约化origin和其它fibres。当前正在逐个保留零至三阶矩核四族插值费用，未把临界4k估计当严格节省。
+
+
+### O101 四权厚化已经闭合
+
+第四无穷小邻域本身已强制4k−1−v_p(M′H)的双bad下界；不是只有完整极限才出现此代价。后续全base表示若要转移donor首导，须在同一actual unit dilations和bounded measures上给严格节省，或用新的全局算术排除临界达到。reduced fibre的逆Fourier估计不够。

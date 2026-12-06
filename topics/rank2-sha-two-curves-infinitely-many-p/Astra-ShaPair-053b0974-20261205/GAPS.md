@@ -460,3 +460,6 @@ X_d=C/e_d V_d是全层全site恒等式，原P_d符号平方和ordinary parent均
 ## R101：fixed donor与通常Sha之间仍需的比较
 
 H的principal首导对每个大split p在char0非零，未声称modp单位；H在物理section ideal中不等于M_H在原angular measure ideal中。对[π^k]-support系数，只有共同D_k的严格4k预算能使误差趋0。未知usual Sha未被普通几何共同零或formal quotient删去。
+
+
+R101四权补充已精确证明真实mod X_k⁴所需分母下界4k−1−v(M′H)；仅reduced纤维的k−1不是可用的全层预算。剩余须付实际全support表示的严格上界或独立原首导非零。
