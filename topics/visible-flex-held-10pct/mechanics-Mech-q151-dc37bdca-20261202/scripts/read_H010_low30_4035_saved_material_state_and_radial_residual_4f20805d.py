@@ -62,7 +62,7 @@ def measured(z, p, out):
             radial_max_Nmm=max(map(abs,group['added_radial_work_Nmm'])),
             material_max_Nmm=max(map(abs,group['added_material_work_Nmm'])),
             original_gradient=group['old_force_sha256'],embedded_gradient=group['full_force_sha256'],
-            full_natural_HVP_relative=group['full_natural_HVP_relative'])
+            full_natural_HVP_relative=group['full_natural_HVP_relative'] if tag=='G3' else None)
     raw=z.read(PROGRESS)
     oid=sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()
     require(len(raw)==p['progress_size'] and oid==p['progress_git_sha1'],
