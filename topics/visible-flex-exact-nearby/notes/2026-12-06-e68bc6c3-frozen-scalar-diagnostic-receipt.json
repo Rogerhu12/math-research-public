@@ -1,0 +1,57 @@
+{
+  "schema": "complete-angular-polynomial-scalar-diagnostic-summary-v1",
+  "inputSHA256": "27ecf1809afe400522f7d0ff342c23960b666e5dc8cbe0f22c9b840cf3c5ae09",
+  "evaluatorSHA256": "ff58bce33235b381475119afbba5ecc0bb951ee12b45d9f2b430339d3cfb380e",
+  "nodeCount": 409,
+  "panels": 408,
+  "mode": 3,
+  "angularDegree": 32,
+  "radialPositions": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "angleNodes": 257,
+  "extrema": {
+    "maxF": {
+      "i": 136,
+      "t": 0.25,
+      "w": 1.0037407534010385,
+      "k": -0.5841861599182863,
+      "maxSampleF": 0.37747206110916953,
+      "fullAngleF": 0.3796077522566445,
+      "fullAngleW": 0.6817358833086287,
+      "fullAngleBtt": -0.5056554744536365,
+      "minSampleAbsBtt": 0.5083703234003946,
+      "maxG": 1.9850249873751105
+    },
+    "minW": {
+      "i": 135,
+      "t": 1,
+      "w": 1.001851168327399,
+      "k": 0.06267223135534018,
+      "maxSampleF": 0.08108771145373157,
+      "fullAngleF": 0.08182488837195065,
+      "fullAngleW": 0.6474127142193609,
+      "fullAngleBtt": -0.5434064734563805,
+      "minSampleAbsBtt": 0.5451699949851733,
+      "maxG": 0.4635627637941815
+    },
+    "maxBtt": {
+      "i": 169,
+      "t": 0.5,
+      "w": 1.241719901226146,
+      "k": -0.1409698583536347,
+      "maxSampleF": 0.03035831543230999,
+      "fullAngleF": 0.03061314086786929,
+      "fullAngleW": 1.2349675428849756,
+      "fullAngleBtt": -0.34614626801890497,
+      "minSampleAbsBtt": 0.3478494969797613,
+      "maxG": 0.5916344261926324
+    }
+  },
+  "status": "floating arithmetic at radial samples; no interval, no continuous radial, no polar fill, no nonlinear correction",
+  "formula": "degree<=64 Fourier coefficients; max interpolation error <= h_theta^2/8 times the exact finite Fourier l1 norm of the second derivative"
+}
