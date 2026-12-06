@@ -457,3 +457,8 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 ### R99 补充：两个原始self rows在整个筛选塔的整性
 
 完整证明：[full self tower](results/R99-supplement-the-self-rows-on-the-full-sifted-tower.md)。逐site、逐depth、全部tame标记有X_d=C/e_d·V_d(x_j(c))，e137=1、e219=−1；由已登记R43(5)与绝对self unit-cell同一parent递推和同一depth-zero得出，不另猜Hamilton格类。cofinite双bad前件下Fuchs族的每条原self表全U_j都满足64X_d∈I⁴。ℓ|M平方自由Sylow由actual跨study平方、modℓ首项和12ℓI⊂I⁴；higher完整fibres用true recurrence；wild由M_d♯M_d与λ-unit parent归纳；2-part统一64。于是Y也有同一64整性，未提供principal首导非零。
+
+
+### R99 补充：每个指定角圆柱中的实际共同零盒
+
+完整证明：[angular zero boxes](results/R99-supplement-diagonal-zero-boxes-in-every-angular-cylinder.md)。固定q后可用Gaussian ray classes选g_i=δ_i/barδ_i为所有U_J的full generators。若q^k∏ℓ_i^H_i≤q^(J/(12+η))，在上述同一正密度返回层上，每个c₀∈U_k有一个lift c，使两原self rows在c∏g_i^a_i、0≤a_i≤H_i全严格零，且盒子vertices不同。证明用Sardari已证四变量odd target的6+ε定理和实际local exact解，未用其4指数猜想。k,H可随J线性增长。单方向同一个raw第二primitive在−1…H+1为等差段，两方向同一个mixed primitive为加法分离；Fuchs反设下乘64后值/斜率全整。每圆柱有一lift不等于整fiber零，identity初值和斜率未控制。

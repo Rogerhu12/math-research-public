@@ -562,3 +562,8 @@ canonical相位、每个retained Euler、cyclic odd quotient和identity反射已
 ### 原self表的完整整性已经付清
 
 连续零区间的整数primitive现在可直接用两个原self rows的64I⁴，而非借crossed表替代。尚缺把同一原old test的这些整数约束转换为S外研究素数成功的强制输入。
+
+
+### 指定圆柱的零盒已经有实际提升
+
+不能再把‘某个prefix是否含长实际零段’列为欠项：在定量范围q^k∏ℓ_i^H_i≤q^(J/(12+η))已对每prefix证明。正向剩余是这些同一primitive的整数等差/加法分离片段如何控制identity及完整纤维，而非另取一组随机方向借其house。

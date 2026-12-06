@@ -435,3 +435,8 @@ R100 B× construction使用K_B∩G在Cf上的真实type，非假定它逐点固�
 ### self与Hamilton标记核定
 
 X_d=C/e_d V_d是全层全site恒等式，原P_d符号平方和ordinary parent均已保留。I⁴来自cofinite双bad反设，不能反过来无条件断言通常Sha无限，也不自动给反设矛盾。
+
+
+### Sardari零盒的准确量词
+
+四变量仅用odd目标、任modulus与逐place exact lift的已证6+ε指数；正指数slack使同一大J统一所有允许classes。一个圆柱含一段真实零轨道不表示每个lift零，也未产生principal低阶非零。

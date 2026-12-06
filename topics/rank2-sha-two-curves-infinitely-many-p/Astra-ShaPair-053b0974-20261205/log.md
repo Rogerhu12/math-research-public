@@ -637,3 +637,8 @@ root全文核efdf438a与Jacobi原文Eq(1.1)，global独立全审通过。Hirschh
 ### 2026-12-06 00:49 UTC — 原self塔逐点身份与64整性
 
 root全文读3fc67fcd及已登记R43全autocorrelation稿（尤其(5)）；global独立全审通过。核两个base均0、common index确可重编号、ε²=1、parent同标签；逐Sylow的modℓ开平方仅用ℓ>8，不把char0平方理想任意开根。true higher fibre和wild Inf保I⁴均核准。零池已CAS推dd53e9991cce8c7ee7fd5dbec0722eb01c2dfe14，base ed9cf27d公根/题面blob未变；执行端offline期间持续API发布已审内容并保留实际pull待恢复。
+
+
+### 2026-12-06 00:50 UTC — 原对角表在每个角圆柱中的长连续零盒
+
+root全文核19e0bc52，global独立全审通过。root亲读Sardari arXiv1510.00462v4(5Sep2018) Th1.2全statement，已刊Duke168(2019)1887–1927，使用四变量odd N的6+ε而非Conj1.3的4。CRT local vector(1,h,c₀,0)、barδ^H整除y、real ball避轴、2ε<η余量、Gaussian唯一分解判distinct与单/双方向difference telescoping逐核。其64整性现在明确引用刚提交的原self塔aa826b9e3f3564d50b636cd0d7456f372349710b，CAS一次竞争后重读main成功。零池#85已评7448679513。
