@@ -1,0 +1,69 @@
+name: Stronger entire negative belts and controlled-return closed spheres
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/run-stronger-negative-belts-controlled-return-spheres-20261206.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: visible-r940-strong-negative-belts-controlled-return-20261206
+  cancel-in-progress: false
+jobs:
+  complete-physical-references:
+    runs-on: ubuntu-latest
+    timeout-minutes: 140
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      SCRIPT: topics/visible-flex-new-mechanism/scripts/r940_build_two_stronger_entire_negative_curvature_belts_and_their_controlled_return_closed_spheres.py
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261206-strong-negative-belts-and-controlled-return-spheres.json
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_build_two_stronger_entire_negative_curvature_belts_and_their_controlled_return_closed_spheres.py
+            /topics/visible-flex-new-mechanism/computations/20261206-strong-negative-belts-and-controlled-return-spheres.json
+            /topics/visible-flex-new-mechanism/scripts/r940_transport_two_opposed_stadium_axes_through_an_entire_isometric_constant_negative_curvature_belt_in_all_phases.py
+            /topics/visible-flex-new-mechanism/scripts/r940_close_the_existing_constant_negative_curvature_belts_with_a_smooth_transverse_cylindrical_cap_and_a_controlled_radial_return.py
+      - name: Verify actual source blobs and current rules
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib,os
+          pairs=[('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),
+            ('topics/visible-flex-new-mechanism/README.md','54ea7190110fd3437ef032ea4d51363d401ac264'),
+            (os.environ['SCRIPT'],'94c6e16e2033905fafb7b4ac316fff4a9652067e'),(os.environ['CONFIG'],'6527ae2d45767602e2590d1184f9a438eee789ec'),
+            ('topics/visible-flex-new-mechanism/scripts/r940_transport_two_opposed_stadium_axes_through_an_entire_isometric_constant_negative_curvature_belt_in_all_phases.py','bd8c05633dfba6d46899bd656c6bb3448e8f753a'),
+            ('topics/visible-flex-new-mechanism/scripts/r940_close_the_existing_constant_negative_curvature_belts_with_a_smooth_transverse_cylindrical_cap_and_a_controlled_radial_return.py','99bd17067e22087e4f8b7acc05d6142d259e991e')]
+          for name,want in pairs:
+              data=Path(name).read_bytes()
+              got=hashlib.sha1(b'blob '+str(len(data)).encode()+bytes([0])+data).hexdigest()
+              assert got==want,(name,got,want)
+              print('LITERAL_STRONG_CLOSED_INPUT',name,got,flush=True)
+              if name.endswith('.py'):compile(data,name,'exec')
+          PY
+      - name: Prepare the same proven numerical runtime with explicit versions
+        run: |
+          python3 -m venv "$RUNNER_TEMP/strong-stadium-runtime"
+          "$RUNNER_TEMP/strong-stadium-runtime/bin/pip" install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 python-flint==0.9.0
+      - name: Develop both genuinely new complete periodic inputs and their whole closed references
+        run: |
+          "$RUNNER_TEMP/strong-stadium-runtime/bin/python" "$SCRIPT" --config "$CONFIG" --out stronger-closed-stadium-references
+      - name: Preserve actual full fields, both endpoints, independent refinement and whole geometry
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: stronger-closed-stadium-references
+          path: stronger-closed-stadium-references/
+          if-no-files-found: error
+          retention-days: 45
