@@ -29,6 +29,24 @@
       }
     },
     "rawQuadraticScalar": "21.164",
-    "scaledRawQuadraticJoint": "229.1226763274220601"
+    "jointByMobiusWidth": {
+      "0": {
+        "vUpper": "2.2121200000000001",
+        "scaledRawQuadraticJoint": "229.1277559245900601"
+      },
+      ".004": {
+        "vUpper": "2.2150823910400001",
+        "scaledRawQuadraticJoint": "229.2531538674008315"
+      },
+      ".035": {
+        "vUpper": "2.2380409216000001",
+        "scaledRawQuadraticJoint": "230.2249879241843103"
+      },
+      ".045": {
+        "vUpper": "2.2454468992000001",
+        "scaledRawQuadraticJoint": "230.5384827812112389"
+      }
+    },
+    "correction": "replaces obsolete common 229.123 from the unjustified v<=2.212"
   }
 }

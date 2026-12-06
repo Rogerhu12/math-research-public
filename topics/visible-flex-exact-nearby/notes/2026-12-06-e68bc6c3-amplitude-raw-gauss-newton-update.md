@@ -31,15 +31,15 @@ $$
  +\operatorname{cof}B:T_2+\det(T_1+T_2)
  -K(W_2+2ve+2z\delta)+q(W_1+W_2+2(v+z)\delta).
 $$
-This retains all mixed scalar and metric terms. The positive exponential series gives $|e|\le2.0001\epsilon^2$, $|\delta|\le2.00003\epsilon$. Use $|v|\le2.212$, $|W_1|\le6.046\epsilon$, $|W_2|\le2\epsilon^2$. In $T_1$ each diagonal has size at most $4.511\epsilon$ and the off-diagonal at most $1.512\epsilon$. For $T_2$ these bounds are $3.0001\epsilon^2$ and $\epsilon^2$. Substitution using $|A|<8.152$, $|M|<1.141$, $|C|<7.525$, $|K|<9.582$ gives a whole quadratic-and-higher price of $229.123\epsilon^2$. These same input bounds hold on the full original Möbius strip of width $.045$.
+This retains all mixed scalar and metric terms. The positive exponential series gives $|e|\le2.0001\epsilon^2$, $|\delta|\le2.00003\epsilon$. Use $|W_1|\le6.046\epsilon$, $|W_2|\le2\epsilon^2$. In $T_1$ each diagonal has size at most $4.511\epsilon$ and the off-diagonal at most $1.512\epsilon$. For $T_2$ these bounds are $3.0001\epsilon^2$ and $\epsilon^2$. Substitution using $|A|<8.152$, $|M|<1.141$, $|C|<7.525$, $|K|<9.582$ gives the width-dependent quadratic prices in the table. The earlier common $229.123$ was obtained from an unproved $|v|\le2.212$ even on the real axis and is withdrawn. The R489/R494 radius bounds give $v_b\le(2.103375+.000007623)^2/2<2.21210924$, hence $|v_b+c|<2.21212$ on real angles. For the true material Möbius inverse, $|d\theta/dy|\le(1-a^2)/[3(1+a^2-2a\cosh(.045))]<.84$, $a$ the dyadic $.43$. Integrating vertically in $y$, the complete bound $|v_\theta|\le.512w$ yields $|v_b+c|\le2.21212+.84(.512)(1.722)r$ at Möbius width $r\le.045$. At width $.045$ the resulting quadratic price is $230.539\epsilon^2$.
 
-In each column below the remaining linear fee is $(a+b|c|)\epsilon$. Add the fixed metric column to $21.164\epsilon^2$, or the simultaneous column to $229.123\epsilon^2$.
+In each column below the remaining linear fee is $(a+b|c|)\epsilon$. Add the fixed metric column to $21.164\epsilon^2$, or the simultaneous column to the last tabulated constant times $\epsilon^2$.
 
-| $|\Im y|$ | Scalar $a$ | Scalar $b$ | Scalar and metric $a$ | Scalar and metric $b$ |
-|---:|---:|---:|---:|---:|
-| real | $.000002771$ | $23140$ | $.000002888$ | $24326$ |
-| $.004$ | $.000005609$ | $35016$ | $.000005770$ | $36256$ |
-| $.035$ | $.000113651$ | $138938$ | $.000114663$ | $140557$ |
+| $|\Im y|$ | Scalar $a$ | Scalar $b$ | Scalar and metric $a$ | Scalar and metric $b$ | Joint quadratic |
+|---:|---:|---:|---:|---:|---:|
+| real | $.000002771$ | $23140$ | $.000002888$ | $24326$ | $229.128$ |
+| $.004$ | $.000005609$ | $35016$ | $.000005770$ | $36256$ | $229.254$ |
+| $.035$ | $.000113651$ | $138938$ | $.000114663$ | $140557$ | $230.225$ |
 
 Write $f_r=\|F_b\|_r$, $f_{1,r}=\|(F_b)_y\|_r$ and $J=7.54\ge|y_\theta|$. The R497 whole-radial majorants give these by summing the 195 coefficients with weights $e^{rj}$ and $je^{rj}$. At real angles use the tighter per-slice moments. Adding $c$ increases only the zeroth derivative bound, by at most $19.164|c|$. R499 gives the half-plane lower bounds $m_W,m_C$ for $\Re W,\Re(-C)$ from those on the real line $(.63157,.38823)$ and outer width $.045$ $(.56890,.24325)$. The scalar fee is bounded by
 $$
