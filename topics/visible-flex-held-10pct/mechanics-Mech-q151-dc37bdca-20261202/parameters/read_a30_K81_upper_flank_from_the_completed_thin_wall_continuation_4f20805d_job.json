@@ -1,0 +1,14 @@
+{
+  "name": "read-a30-K81-thin-upper-flank-after-completing-the-second-source",
+  "script": "read_a30_K81_upper_flank_from_the_completed_thin_wall_continuation_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/read_a30_K81_upper_flank_from_the_completed_thin_wall_continuation_4f20805d.json",
+    "--request-sha",
+    "38ac470e8cfd47f5f1301ae5b220098860603817577cbb4556c7ccade2a85999"
+  ]
+}
