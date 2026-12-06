@@ -527,6 +527,10 @@ K144 的差分诊断保留失败曲线和原阈值；扩大预设步长区间须
 
 **首圈载荷。** 16种握持共385个实控。0.8 mm软指同步整圈的开口力峰为每指9.98628 N（90°、270°），合矩绝对峰为0.282179 N·m（去110°，负向）。同厚固定指距、两极同步在去105°测得每指21.39242 N，在去60°测得下极矩0.244302、合矩0.518134 N·m；下极自由时去55°上极矩达0.496371 N·m。这些未走完的首程只给全圈峰值下界。.4 mm软指、下极自由的合矩在去90°近零，至95°为−.021570 N·m。[16种握法的385个实控与峰位](results/source_receipts/sixteen_grip_load_bounds_with_actual_385_controls_4f20805d.json) · [219点时的截止角与载荷图](results/runs/47591750880/extension-1-plot-actual-219-grip-load-bounds-and-outgoing-coverage/output/grip_first_return_measured_219_load_bounds_and_coverage.png)
 
+![0.8 mm软指、双极同步的145个真实控制，按去返次序给出手力、分矩、瓣幅、能量和三面源点峰](results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/output/H080_soft_sync_145_actual_held_cycle.png)
+
+阴影为返程。去90°时总势为0.190820 J，其中壳膜能0.001045 J、弯能0.089713 J；上下极矩均接近零，每指仍需9.98628 N。[145点原数表](results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/output/H080_soft_sync_145_actual_held_controls.csv)
+
 **粗层16圈返零。** .2 mm四种握法的i0与i144在手框架内材料RMS差1.641–1.696 mm，刚体配准后1.639–1.692 mm；下极片中心偏移.1213–.1668 mm，每指多11个活动节点。.4、.6、.8 mm共十二圈，手框架RMS最大1.327×10⁻⁶ mm，下极片中心位移最大7.93×10⁻⁷ mm，活动集相同。
 
 **.2 mm第二圈。** K12/M8/F15、5°步长下，四种握法各从首圈末态再续144点。两次返零场的材料RMS差为3.04×10⁻⁶至1.01×10⁻⁵ mm，活动集相同。软指／自由的中间同角场仍可相差1.67 mm。[返零力、圈功与谱分类](notes/held_and_free_shell_measurement_tables_4f20805d.md#薄壁第二圈)
