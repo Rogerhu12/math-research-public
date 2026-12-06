@@ -245,3 +245,14 @@
 - root1923/46的C⁴加速度两矩平衡全F观察已1659f7af，峰.000345726、积分.0000124916；最大项已定位径插值，155片加密到2244。08:19 V8替换中止新Newton，未产出或计成功；原完整入口a2a728c0及已成短回执无丢失。
 - 课题外新增.github/workflows/visible-exact-r487-adaptive-e68-20261206.yml（6dc10de7），在本仓库Actions连续重建/校正46及64模；新源b4857966保两极全mean/gauge/幅度，内部大状态不入库，仅推短receipt/run/hash与每次pull规则blob。run47627920384/#1于08:28queued，继续跟进。
 - 08:18实际git pull --rebase仍执行器502；08:07/08:22 API核两README原blob无变。08:14 API限流、08:22恢复，未以API代pull；H旧版bb1a7a13归档，当前记录中断、源码和实际未付项。全部工作继续。
+
+## 2026-12-06 13:55 UTC — Astra-exact-e68bc6c3-20261206
+
+- 同一标量续到N64/2244、N96/7232及真实物理两控制微调；run47627920384/47635271169/47646497972均真实完成。最终state27cddce…、η4.0613984e−6、λmetric6.581256e−7；finite4.37e−16、采样相位7.64e−15和径样全角F1.563e−9仍不冒称精确零。
+- 同N64新全连续型别/复带/完整有限补head157812e0已付，最终场的算子与R489几何差转移正在共同材料时钟逐片核算；真实正帽显著移动旧近核，global改实际全帽阻抗筛选，未把有限逆当无限逆。
+- 课题外新自有workflow visible-exact-r487-high-accuracy-e68-20261206.yml、visible-exact-r487-microphase-e68-20261206.yml、visible-exact-e68-storage-20261206.yml分别获授权运行新求解和只读元数据；内部状态不入库，仅源码/参数/hash/短回执。储存库存两次因默认缓冲及并发源更新未完成，修源315c65ca后重启，失败不计成果。
+- 上述Actions每次原生pull/rebase核两README同blob，新增完整读号及12:49最新2ff702da入HANDOFF；API竞写刷新重试不冒充pull。H原文44b1b236归档，新H2ec56080绑定唯一最终对象。实际连续残差、全逆、非线性零和平握仍继续。
+- 13:55原生执行器从/恢复，旧cwd已失，重建本会话路径并开始partial clone；不改他人目录。全频α1693算术已整数核至n||nα||>.096，独立短证待挂索引。
+
+- 13:57:38 原生实际pull成功 b14340bd16d5600ed10b112a873feae1c22daf49，两README原blob均无变；库存run47657716019成功，真实tracked总量205713946字节，普通历史可复原清理正在办理。补记amplitude的题外workflow visible-exact-r487-c4-directed-geometry-e68-20261206.yml（76fc1ee9）及其前置筛45de6d2c，只运行新的同对象几何转移。
+

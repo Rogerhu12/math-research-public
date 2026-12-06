@@ -12,6 +12,8 @@
 
 根blob b9484a599d60e395cafa7258690df32bca330fc2，题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，私根f91824ac60d4bc6180e9920d249caacfde83f714。API08:07/08:22/10:15核两README无变，不冒充pull。本地最后成功04:19为0716a0185193e129b191664d482646c986425c73；其后502/超时/09:36、11:15、13:30左右environment_offline，进程未启动。仍至少每小时尝试，原生失败用获授权自有Actions续进，每次实际pull核两blob，变化只读diff立即执行。
 
+13:57:38本地恢复并重建partial clone，实际pull **b14340bd16d5600ed10b112a873feae1c22daf49**，两README均原blob未变。工作树/workspace/scratch/273ae71315f0/public-sync；最终场临时生成首跑内存exit137，改512MB old-space继续，完成缓存仅scratch。库存第三run47657716019成功，总205713946字节；继续普通删除可重算冗余并保历史清单，不改写历史。
+
 自有Actions已真实部分克隆/pull/rebase并检查两规则：
 - adaptive run47627920384成功，08:31–08:35各SHA详[同步回执](notes/2026-12-06-e68bc6c3-R487-adaptive-ci-sync.json)及前H；非快进循环rebase最终推成。
 - high-accuracy run47635271169成功；10:12:06读9162ae5627b68ebba084178ff539fad480e10669；10:15:10读4894d99e89cce638ee482b6ff8d01630866b7d4e。
