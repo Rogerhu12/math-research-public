@@ -1,6 +1,6 @@
 {
   "run": "47700644878",
-  "seconds": 0,
+  "seconds": 144.862,
   "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
   "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
   "fileSha256": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb",
@@ -25,6 +25,18 @@
     "retainedWidth": 4,
     "originalWidth": 30
   },
-  "status": "verified final cache; starting new weighted physical comparison",
-  "complete": false
+  "status": "incomplete weighted physical return",
+  "complete": false,
+  "progress": {
+    "parents": 1,
+    "total": 3673,
+    "layers": 4,
+    "unmet": 0,
+    "guard": 3,
+    "highest": 3,
+    "lower": 0.3970749203035865,
+    "sum": 3.4201672346436447e-19,
+    "s": 0.9966624987446784,
+    "peak": 1.5100640225912598e-16
+  }
 }
