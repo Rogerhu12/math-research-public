@@ -1,0 +1,71 @@
+{
+  "half": {
+    "target": "1693x²+2228x+733, larger root",
+    "turn": "half integer",
+    "bInterval": [
+      0.695,
+      0.705
+    ],
+    "bounds": {
+      "plus": 0.093,
+      "minus": 0.038
+    },
+    "finiteTests": 796,
+    "firstPlus": {
+      "j": 7,
+      "t": -9,
+      "q160Lower": "150851890219311743171850491166883873869548929858"
+    },
+    "firstMinus": {
+      "j": 100,
+      "t": -131,
+      "q160Lower": "56207620348762966624620571950965289690327074568"
+    },
+    "largeIndexNormIntervals": {
+      "positive": [
+        25,
+        37
+      ],
+      "negative": [
+        -31,
+        -27
+      ]
+    },
+    "infinityBegins": 200
+  },
+  "quarter": {
+    "b": [
+      0.69885,
+      0.7005
+    ],
+    "bothSignsAndAllMaslovResidues": true,
+    "full": 0.00012,
+    "indexAtLeast200": 0.003,
+    "head": [
+      {
+        "start": 1,
+        "end": 199,
+        "tested": 1990,
+        "threshold": 0.00012,
+        "closest": {
+          "j": 18,
+          "t": -47,
+          "sign": 1,
+          "q160": "178207340568755073464934319944599784922718178"
+        }
+      },
+      {
+        "start": 200,
+        "end": 1023,
+        "tested": 8240,
+        "threshold": 0.003,
+        "closest": {
+          "j": 902,
+          "t": -2363,
+          "sign": 1,
+          "q160": "4452509363113227325261276154535394102874218881"
+        }
+      }
+    ]
+  }
+}
