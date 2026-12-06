@@ -1,0 +1,25 @@
+{
+  "source": {
+    "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_256_controls_4f20805d.json",
+    "ref": "9058d94ddfda3743e386ebcbc3fc4e814b7dc129",
+    "bytes": 38940,
+    "sha256": "de8d9baef49ecb6347113dbf62e2daeefc7f7a83a85fc2aa80d630f655d4a432"
+  },
+  "accepted_controls": 256,
+  "fold_sources": {
+    "csv": {
+      "path": "results/runs/47619922309/extension-1-plot-actual-fold-centers-and-measured-grip-prefix-loads/output/actual_fold_centers_at_four_nonzero_angles.csv",
+      "ref": "48a8f23b6895dec9a3f78819e22970bb04d616be",
+      "git_blob": "2eceebcbd71f33c1d3ba96403e9b07caffb04bf4",
+      "bytes": 1070,
+      "sha256": "19a840edb98b7b989fc2e8a3178234e0ea3b739373c53bf54fa5ce0285728a82"
+    },
+    "png": {
+      "path": "results/runs/47619922309/extension-1-plot-actual-fold-centers-and-measured-grip-prefix-loads/output/actual_fold_centers_at_four_nonzero_angles.png",
+      "ref": "48a8f23b6895dec9a3f78819e22970bb04d616be",
+      "git_blob": "178c743819407e4c75c167707c91a70d05ffb833",
+      "bytes": 113591,
+      "sha256": "3e4b4fe87af43211df150c7ac0f0aba41fb554ca37d8414d17da751149b71a5c"
+    }
+  }
+}
