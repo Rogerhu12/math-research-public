@@ -1,0 +1,23 @@
+name: R940 certify the large unrolling positive translation disks
+on:
+  push:
+    paths: ['.github/workflows/r940-price-the-entire-genuinely-unrolling-positive-curvature-translation-disks-with-their-fixed-eccentric-receiver.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Run the directed scalar certificate for every phase and both complete caps
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/2627434781ee5601647b6a77d8db66a9ae8f135b/topics/visible-flex-new-mechanism/scripts/r940_certify_a_single_exact_nonrotational_positive_disk_metric_from_an_orthogonal_pair_of_large_finite_translation_bendings.py' -o certificate.py
+          test "$(git hash-object certificate.py)" = eec7db53213aecdfef1ace702f43854e21edce5f
+          python -m pip install --only-binary=:all: python-flint
+          python certificate.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: entire-positive-curvature-translation-disks-and-eccentric-receiver
+          path: result/
+          retention-days: 28
