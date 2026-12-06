@@ -26,7 +26,7 @@ def run(a, p, tmp):
     original_restore = old.translation.translated(saved.restore, [
         ('two_saved_45_intermediate_fields.zip', 'two_saved_60_intermediate_fields.zip'),
         ('two_original_45_intermediate_states.json', 'two_original_60_intermediate_states.json'),
-    ], physical=physical)
+    ], physical=physical, __file__=__file__)
 
     def recover(case, identity, temp):
         original_restore(case, identity, temp, results, a.plan_sha)
