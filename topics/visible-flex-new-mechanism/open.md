@@ -1,5 +1,17 @@
 # open：大振幅新机制
 
+## 2026-12-06 19:36 UTC：新完整强负K物形已全管通过，整帽共同g仍是当前缺口
+
+**未完成，继续。** 原初U与原硬盘/新完整rectifying带的连续全管都已完成；18:30记录中的50个余盒已由47685627787全部闭合，不再重复该核。
+
+新 **d=.18** 原负带＋真实q=j²回程＋B3.72/R.996两完整凸盖，已[强带主文](results/R940-weighted-angular-derivatives-continue-the-whole-stadium-cauchy-belt-until-an-explicit-amplitude-bound.md)651bab0c严证全τ support>.997、全角/phase/y |κ|≤1.046828544742768223，因而整个C²闭物形族reach≥.95。3096有向整数盒、3045叶、0余；原样47692108717/J146216710647复现，不依赖有限PDE点。根[完整初径](results/R940-the-stronger-stadium-reference-has-an-entire-initial-diameter-between-9.4634552-and-9.4634604.md)c78492b0严格9.4634552<D0<9.4634604；宏窗(.94,.95]的四材料标也合格。**只有负带共同g，不能算完成。** 根整个新场47689169043/J146207457819尚在推进，保留原唯一任务。d=.20的literal同clock已有真实S22<−1.05798，和真初D合并排题管；不要重该clock。
+
+任何完成的精确共同g若含此整个负领，[负腰有限轨道定理](results/R940-a-complete-common-metric-extension-of-the-negative-curvature-stadium-belt-changes-unmarked-shape-at-all-but-finitely-many-macroscopic-phases.md)ddd3ec0a已保证宏窗除有限时刻外δE>0，不需借未共g盖的终径或微标记。
+
+原cap整平侧/正K开领41e0130b继续有效，但[原文已6fc12910修正](results/R940-the-whole-variable-width-flat-side-of-the-stadium-cap-moves-on-one-metric-and-continues-through-a-positive-curvature-collar.md)：tinyψ出口在τ≥.19违反实际原顶材路<3.815，不能续原完整帽；任一般盖至少一轴真κ_v>.0374。原.04和新强d的双镜初g又有完整ruling/顶路径门，不误推任非镜C²。**真实新输入**用d=.18、圆柱轴绕y旋.12，source4195f7d9/trigger1d4c2e6a，真实初D<9.49559而原.95管保；先查低返镜是否仍锁，再必要时真实改变非镜return初g，继而求整个新GC帽，不能只转上盖声称释放低部。
+
+exact已补全实际正x图到几何C²盘e483c734（1411有向叶），但薄Seeley领的κ和同g未付。原五锚R1.05半球与α=.54小帽均在全λ出现真几何/负足门，停止这些固定控制。新α=.26/S2浅帽99相有共同两镜长7.8/6.44，续全λ有向连通选支与全二维非平接带；唯一新c99a09ed任务，未成完整同g闭族。
+
 ## 2026-12-06 18:30 UTC：完整几何与共同度量的缺口分别记录
 
 **未完成，继续。** 当前完整初U球已达 $D<9.74002,\ \operatorname{reach}\ge .97600$，两原盘和筒在真开领完整保留。exact的新整个闭rectifying带共同平g及初径上界9.9047031已成，旧接收筒用r=.991可付README厚度；新真空间曲带与原两盘的连续接触核仍有50个余盒，正在唯一续算。真正mixed-K完整盖尚缺。
