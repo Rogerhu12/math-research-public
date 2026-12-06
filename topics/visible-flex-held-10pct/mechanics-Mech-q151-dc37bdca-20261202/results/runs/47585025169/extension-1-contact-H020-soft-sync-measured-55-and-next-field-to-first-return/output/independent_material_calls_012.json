@@ -1,0 +1,24 @@
+[
+  {
+    "source": "g3t512",
+    "origin": "current scheduled source traversal",
+    "operator": "5630c1a5993efc6b2175c2bac92e8d68fc73f5a6bbed6c43da264e9afdd5fad2",
+    "endpoint": "path_objects/66a71b180ff3855badff70153a9c846e9a51e57d5008375c48b0fc66951e2895.npz",
+    "x": "e235b3655174f4f40d8322e8380b2177fbd8c8bff6e73efbe719aa3383a29ba3",
+    "d": "08da876c316194471c8bf2ade4687e210e6e8c8d31a7d51bcdb7c3efb9f0bf7b",
+    "material_traversals": 1,
+    "member": "independent_material/g3t512/e235b3655174f4f40d8322e8380b2177fbd8c8bff6e73efbe719aa3383a29ba3.npz",
+    "raw_gradient": "84f031a00fe2a688decaef085d228b41e962a276c4907353d259422b5bcb38bf"
+  },
+  {
+    "source": "g5t256",
+    "origin": "current scheduled source traversal",
+    "operator": "5630c1a5993efc6b2175c2bac92e8d68fc73f5a6bbed6c43da264e9afdd5fad2",
+    "endpoint": "path_objects/66a71b180ff3855badff70153a9c846e9a51e57d5008375c48b0fc66951e2895.npz",
+    "x": "e235b3655174f4f40d8322e8380b2177fbd8c8bff6e73efbe719aa3383a29ba3",
+    "d": "08da876c316194471c8bf2ade4687e210e6e8c8d31a7d51bcdb7c3efb9f0bf7b",
+    "material_traversals": 1,
+    "member": "independent_material/g5t256/e235b3655174f4f40d8322e8380b2177fbd8c8bff6e73efbe719aa3383a29ba3.npz",
+    "raw_gradient": "f39f12eede4d7f33d5f4b67c23a9e14128eee2d9cd52771a1ed99e280df3455f"
+  }
+]
