@@ -1,0 +1,25 @@
+{
+  "status": "absolute change of the full material finite part on the R513 scalar interval",
+  "sourceState": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "absC": 2.3949e-08,
+  "sidePrices": [
+    {
+      "side": 0,
+      "bulkDerivativeUpper": 85700.13731439016,
+      "innerDerivativeUpper": 0.04734366846009634,
+      "endpointD0Derivative": 0.0110353588613455,
+      "endpointD1Derivative": 0.18611125521438546,
+      "halfChange": 0.004024311937350074
+    },
+    {
+      "side": 1,
+      "bulkDerivativeUpper": 255754.0251260437,
+      "innerDerivativeUpper": 0.09713028100230801,
+      "endpointD0Derivative": 0.033175430292240335,
+      "endpointD1Derivative": 1.327429176562154,
+      "halfChange": 0.01206130750140966
+    }
+  ],
+  "numberOfRealTimeBoxes": 4253,
+  "normalizedChange": 0.0017067372309158247
+}

@@ -1,0 +1,47 @@
+{
+  "status": "directed material first-phase finite part at the fixed physical scalar",
+  "identity": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "clock": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+  "halves": [
+    [
+      1.1917739044470512,
+      1.1939211819930666
+    ],
+    [
+      5.395000852499967,
+      5.411293811803363
+    ]
+  ],
+  "b": [
+    0.698878507734006,
+    0.7008350776316207
+  ],
+  "regularizedEndpointD2": [
+    {
+      "side": 0,
+      "all_t_2e-5_D2": [
+        -3.463902775659639,
+        -3.2335606754226958
+      ]
+    },
+    {
+      "side": 1,
+      "all_t_2e-5_D2": [
+        -29.255344663340438,
+        -28.42065622692627
+      ]
+    }
+  ],
+  "outerCut": [
+    4.671438214745623,
+    5.45,
+    6.230900331177979
+  ],
+  "angularNodes": 2048,
+  "innerAngularCells": 8192,
+  "acceptedTimeBoxes": [
+    2282,
+    3032
+  ],
+  "scope": "fixed c=0 material mean; individual all-harmonic scattering remainder and the nonlinear inverse are separate"
+}
