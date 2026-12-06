@@ -18,3 +18,16 @@ The final compact Cartesian displacement of the initial spindle uses a cubic per
 Run 47629834207, job 146019584630, used source `3cb2785109047992c5e439c8aa2626b773a06df2` and trigger `300853faeff2eb493f3f8a24872e539029d95206`. Its 16 evaluations proved 16 positive determinants in 122.815085483 seconds including imports. Artifact 15979337466 has 8088 bytes and SHA-256 `e03b4aeb07c5e280cbae66dd53d4f6ab0c70785c847e571cde2575fb46e2a9fd`. The artifact retains each old and new determinant interval and the directed widths through every subsequent map.
 
 The preceding cell certificate resolved 662214 subdivided rectangles. Its outstanding partition contains 391838 child rectangles and 229 parent rectangles. These cells have different sizes. The point computation above leaves that partition intact. The initial global rolling radius, time-dependent tube and simultaneous material metric condition still require separate proofs.
+
+## Whole rectangles at the actual Cartesian bearing
+
+The next computation used the same initial embedding and tested the signed curvature pencils at radius (0.356055) across every remaining height–angle rectangle. Within each candidate angular control segment of the last Cartesian deformation, a directed positive series bounds the actual bearing. De Casteljau evaluation and the convex hull of the cubic controls provide intersecting enclosures for the field and its required derivatives. This retains the coupling between position and the final angular spline segment throughout each rectangle.
+
+| Partition examined | Examined | Strictly certified | Left for refinement |
+|---|---:|---:|---:|
+| Previous mixed-resolution remainder | 392067 | 47318 | 344749 |
+| Four children of each remaining rectangle | 1378996 | 837428 | 541568 |
+
+The certificate covers **63.07840563850455% of the incoming parameter area**. Area here is height times the fraction of one complete normal-angle turn. The exact unresolved parameter area is `3059458096862935143639827152982817913/8166776806102523123120990578362437074944`. The smallest lower endpoint on the subdivided generation was −0.06081663342089989. No cell had a negative upper bound at the sufficient radius or at the smaller radius used by the necessary test. The full initial focal bound remains open.
+
+Run [47630502824](https://github.com/Rogerhu12/math-research-public/actions/runs/47630502824), job `146021710059`, took 1703.491851997 seconds. Its source blob is `20b3ed2f8bc6a88ec876157a052b02d0b5ffcb05`. Artifact `15980373285` has 94286 bytes and SHA-256 `90628d059ee4bd0b99482603f3e82d5116648716060147cb169e4d1ec8eea3c6`. The member `remaining-mixed-resolution-initial-focal-cells-after-physical-Cartesian-bearing.json` enumerates all 541568 unresolved rectangles for continuation.
