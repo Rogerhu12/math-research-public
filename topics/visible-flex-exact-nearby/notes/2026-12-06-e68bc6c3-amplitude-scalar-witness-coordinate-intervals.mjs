@@ -79,3 +79,5 @@ function shapeTube(nodes,ts,fullMetric){
 
 export {axisIntegral, localCertificate, supportTube, shapeTube};
 
+
+export function profileIntegrationPrimitives(){return {box,plus,minus,times,divi,square,sqrtR,down,up,hullR,absmax,absmin,widen,rowsOf,trigs,angularCoeffs,unhexR};}
