@@ -1,0 +1,35 @@
+# A convex eccentric exterior and two area-exchanging straight sleeves
+
+Let \(r_0\) be the outer radius of a rotational inward collar with a fixed planar boundary circle, and let \(g>0\). Instead of centering that circle inside a larger translated *round* exterior, take the planar convex body
+\[
+ K=(r_0+g)\overline B_2+\big(M e+
+       \{M\cos v\,e+m\sin v\,e^\perp:0\le v\le2\pi\}_{\rm conv}\big),
+ \qquad 0<m\le M .
+\]
+The ellipse contains the origin. In normal direction \(n\), with \(c=n\cdot e,\ s=n\cdot e^\perp\), its complete support and curvature radius are
+\[
+ h=r_0+g+Mc+\sqrt{M^2c^2+m^2s^2},\qquad
+ h+h''=r_0+g+\frac{M^2m^2}{(M^2c^2+m^2s^2)^{3/2}}.
+\]
+In particular \(K\) contains the whole opening and its width-\(g\) collar. Its extent, its supporting tangent and its transverse curvature can all change independently of the circular material opening. Both the exterior and the inward collar are actual parts of the new initial induced metric.
+
+With \(X_K=h n+h'n^\perp\), sweep the same smooth unit-speed half-roll used in [the closed handle](R940-three-closed-rolling-spheres-with-a-clamped-oscillatory-opening-pass-the-whole-diameter-reach-and-both-motion-tests.md). Write its planar primitives \(A'=\cos\theta,\ B'=\sin\theta\), with \(0\le\theta'\le1\) and the symmetric turn from 0 through \(\pi\). For external roll scale \(r_o>1\), all signed parallels with \(|d|\le1\) have
+\[
+ X_d=X_K+(r_oA+d\sin\theta)n+(-r_oB+d\cos\theta)e_z .
+\]
+Their heights strictly descend in the interior since the derivative is \(-(r_o+d\theta')\sin\theta\). Symmetry about the half-turn station and \(0\le\theta'\le1\) give \(A\ge\sin\theta\) on both halves. Thus each horizontal support is that of \(K\) enlarged by a nonnegative disk. All levels are embedded strictly convex circles, with the correct norm and full period. The upper plane sheet occupies \(K\setminus B(r_0)\) and the lower disk fills \(K\). The generator has \(\theta'=0\) at both ends, so the complete sheets join in \(C^2\). This proves the global signed-offset assertion for the stationary exterior. Joining it to a wider flare and handle still requires the separation of the moving parts from all the stationary ones on the very same signed parallels.
+
+For a moving straight sleeve, then a circular elbow of radius scale \(R\), then another straight sleeve of the same tube radius \(a>1\), release the **length of the upper straight sleeve as well as the lower**. The end of the lower elbow has no hard material position. The next genuinely specified upper boundary is the entrance into the curved nose. If the smooth elbow turns through \(\beta\), its physical centerline length is \(R\beta/(1-e_0)\) with the selected turn taper \(e_0=.024\). Fix the single centerline length
+\[
+ S=L_-(t)+R\beta(t)/(1-e_0)+L_+(t)
+\]
+and keep both straight lengths positive. Prescribing \(\beta(t)\) and \(L_+(t)\) then gives \(L_-(t)\) exactly. All three pieces together have area \(2\pi aS\), since the area density in centerline arclength and actual angular bearing is \(a(1-a\kappa\cos\phi)\). The rest of the shape has fixed area. The old single-sleeve contraction lost \(2\pi a\cdot .96\). Releasing \(L_+\) provides a new family of actual upper nose positions and length schedules, in addition to varying the curve of the elbow.
+
+The [two-stage material area map](R940-a-complete-moving-circular-pipe-can-be-registered-at-exactly-common-area-in-its-original-two-true-collar-frames.md) applies on the whole interval \([0,S]\). For clarity write \(B_t(s)\) for the cumulative true turn, choose a smooth \(k_t^*(x)\) supported in the interior with integral \(\beta(t)\) and \(a\sup|k_t^*|<1\), and set \(B_t^*(x)=\int_0^x k_t^*\). The angular clock \(\alpha_t(x)\) is constant on both true end collars with the required external rotation and terminal material phase. Solve
+\[
+ \phi-a k_t^*(x)\sin\phi=u+\alpha_t(x),\qquad
+ s-a B_t(s)\cos\phi=x-a B_t^*(x)\cos\phi .
+\]
+Both equations are strictly monotone in the unknown variable. Holding \(\phi\) fixed, the second equation gives \(h_t\,ds\wedge d\phi=h_t^*\,dx\wedge d\phi\), where \(h_t=1-a\kappa_t\cos\phi,\ h_t^*=1-ak_t^*\cos\phi\). Holding \(x\) fixed in the first equation gives \(h_t^*\phi_u=1\). Hence every time has the identical pulled-back area form \(a\,dx\wedge du\). At the two ends the cumulative turns agree in open collars, so \(s=x\) and the specified material bearing matches each adjacent surface. The initial pulled-back tensor includes this initial coordinate change. Relative eigenvalues of the full two-dimensional metric must still be measured or enclosed on the resulting body, as must thickness and both motion witnesses.
+
+The new numerical source is `7cc5a980be6aed208aba53fc3aa5376c56c1b7bd`. It uses the actual support of each noncircular shell in each sampled spatial direction, evaluates true endpoint positions and transfers the six diagonal path templates to the new reference radii and lengths before screening poses. The first numerical search is a finite screen.
