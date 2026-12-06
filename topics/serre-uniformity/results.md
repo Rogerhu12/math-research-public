@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1961：同一分歧素数的 Heegner 一点 Selmer 群与实际 CM 切向和**：[R1961](results/R1961-ramified-prime-Heegner-Selmer-line-and-original-CM-tangent.md)：对全部充分大p≡11mod12，E'_p:y²=x³−4p³的L′(1)非零即实际未除类数的Heegner迹生成整个p-Selmer，秩一且Sha[p]=0；同一判别素数p的点有限条件、两固定小水平与两次Euler互反均付。原带标CM轨道的一阶切向和T_p准确检测该真点当地非p倍；T_p≠0直接给解析秩一及R1959对偶槽零。固定母曲线中央值用严格尾级数正性证明。未证明全部T_p非零，主目标开放。
+
 - **R1960：原分歧CM比较与同一实二次域的全部环类值**：[R1960](results/R1960-original-ramified-CM-collisions-and-one-real-splitting-field.md)：全部原异常p>37、任意有理j与全部导子f，取M=Q√−p及真实F=KM：A_f=b^hH_{d_M f²}(a/b)的奇估值奇素除子q≠p均在F裂。p3mod4或p1mod4且平方分母时全部奇素除子均裂；一般分母仅留q≡1mod4、(q/p)=(r/q)=−1的偶估值行。普通碰撞真Fq Frobenius在p分歧CM序多一位标量，迫4q≥|d_M|p²(f/q^v_qf)²。原二挠保留，三处补齐；纯CM偶估值与新增原限制分开。未强制同一F惰碰撞，主目标开放。
 
 - **R1959：原对偶Selmer线与低权二次扭曲**：[R1959](results/R1959-original-dual-Selmer-line-and-low-weight-quadratic-twist.md)：原p≡11mod12的对偶槽S_barα在同一素位等价于E'_p:y²=x³−4p³的实际剩余表示，但p处真Kummer线不同；两分歧跳跃相差p−1。若t为该曲线p-Selmer维、z为原p处严格核维，则dim_Fp² S_barα=2z+1−t，且槽零恰(t,z)=(1,0)。完整二下降与p∞奇偶给Sel₂维数准确为一；X≤p²的真非挠点给局部非p倍证书。未推出解析秩一、Sha有限或该点必存在。
