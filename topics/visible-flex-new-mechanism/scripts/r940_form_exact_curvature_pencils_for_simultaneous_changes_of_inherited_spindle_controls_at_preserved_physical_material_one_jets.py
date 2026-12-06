@@ -24,7 +24,7 @@ def signed_form(W,hint):
 class LockedGraphs:
     def __init__(self,W,hint,stages,outer,apply_height,mask=None):
         self.stages=stages;self.outer=outer;self.apply_height=apply_height
-        self.before=W.copy();self.hint=hint.copy();self.dimensions=[];self.blocks=[];self.controls=[]
+        self.before=W.copy();self.hint=hint.copy();self.dimensions=[];self.blocks=[];self.controls=[];self.suffix_audits=[]
         moves=[(k,i,f,c,h) for k,stage in enumerate(stages) for i,(f,c,h) in enumerate(stage)]
         intermediate=W.copy()
         locations=[]
@@ -49,12 +49,20 @@ class LockedGraphs:
             Z=null_space(E,rcond=3e-12)
             if Z.shape[1]==0:continue
             # Use the actual suffix. A single nonzero synthetic tangent is sufficient for D(Psi)e.
+            def suffix(W):
+                W=apply_height(W,h)
+                for _,_,g,co,dz in moves[index+1:]:
+                    W=inverse.graph(W,g,co,False)
+                    W=apply_height(W,dz)
+                return fit.replay(W,outer)
             tracer=np.zeros_like(Y);tracer[0]=Y[0];tracer[1]=axes[2]
-            tracer=apply_height(tracer,h)
-            for _,_,g,co,dz in moves[index+1:]:
-                tracer=inverse.graph(tracer,g,co,False)
-                tracer=apply_height(tracer,dz)
-            tracer=fit.replay(tracer,outer)
+            tracer=suffix(tracer)
+            q=np.flatnonzero(active)[:3]
+            world,DV,DD=inverse.cartesian_derivatives(suffix,Y[0,q])
+            err=float(np.max(abs(DV@axes[2]-tracer[1,q])))
+            if err>2e-9:raise ArithmeticError('The three parameter planes did not reproduce the suffix transverse derivative')
+            self.suffix_audits.append(dict(group=[k,i],points=q.tolist(),directional_error=err,
+                                           maximum_spatial_hessian_component=float(abs(DD).max())))
             if np.max(abs(tracer[0]-self.final[0]))>2e-10:raise ArithmeticError('The frozen suffix did not retain every true position')
             normal_factor=-np.einsum('ni,ni->n',self.N,tracer[1])
             depth=inverse.depth_values(s,f.depth,bool(getattr(f,'odd',False)))[0]
@@ -105,7 +113,7 @@ class LockedGraphs:
             if violation<=1e-8:break
             R=np.concatenate([R,V.transpose(0,2,1)],axis=1)
         W,changes=self.actual(ans.x[:-1]);K,n,G,II=signed_form(W,self.hint)
-        IIpred=np.linalg.inv(inv)@T@np.linalg.inv(inv).transpose(0,2,1)
+        IIpred=L@T@L.transpose(0,2,1)
         residual=dict(position=float(abs(W[0]-self.final[0]).max()),tangent=float(abs(W[1:3]-self.final[1:3]).max()),
                       signed_II=float(abs(II-IIpred).max()),curvature=float(abs(K-e).max()),
                       output_metric=float(abs(G-self.G).max()),normal=float(abs(n-self.N).max()),
