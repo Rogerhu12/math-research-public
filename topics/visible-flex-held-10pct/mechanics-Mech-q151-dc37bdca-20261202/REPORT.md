@@ -599,7 +599,7 @@ M9的45°、90°均已验本支折点两侧。M11的45°厚侧为正，薄侧为
 | [90° M13，.00218](results/source_receipts/a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.json) | 6.78962／7.89642 | −.25182／+.32819 | 5.87552×10⁻¹¹ | .72594%，−.23228 | .72594%，−.23228 |
 | [60°固定弦，.00190899](results/source_receipts/a90_M11_and_a60_affine_connected_wells_saddles_and_barriers_4f20805d.json) | 6.03688／8.59432 | −.35022／+.88497 | 5.61166×10⁻¹⁰ | 10.3253%，−.60230 | 13.0579%，−.76170 |
 
-60°的井、鞍与折点取固定原弦系数.1682177821。3736维定幅截面为正；M9双源折点在厚.002537559 mm、幅7.496610 mm，局部厚度区间.002537093–.002538025 mm。两侧及相邻空间待核。增加780个方向后，原井／鞍最大余力2.530／2.037×10⁻⁵，均超过2×10⁻⁵。原弦位移与节点插值误差同量级，弦曲率小于二阶分辨尺度，放开后的稳定性仍未分辨。[对应截面、源分辨率与原件](notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
+60°的井、鞍与折点取固定原弦系数.1682177821。3736维定幅截面为正；M9双源折点在厚.002537559 mm、幅7.496610 mm，局部厚度区间.002537093–.002538025 mm。两侧及相邻空间待核。M11在厚.001908991 mm接得同支实井，幅8.49188 mm、总能4.18656×10⁻⁹ J。M9→M11井的膜能、幅刚度、外面绝峰分别差18.76%、19.54%、2.499%，其余五项通过。鞍侧第二截面的G3已完成108/328块，M11能垒待同支鞍实测。[实井与鞍侧截面](results/source_receipts/a60_M11_measured_affine_minimum_and_current_saddle_section_4f20805d.json) 原弦位移与节点插值误差同量级，弦曲率小于二阶分辨尺度，放开后的稳定性仍未分辨。[对应截面、源分辨率与原件](notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
 
 ![冻结17个临界中心的原生与源积分空间序列](results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/free_fold_original_and_source_ring_resolution_4f20805d.png)
 
