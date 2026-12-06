@@ -121,3 +121,33 @@ The macro two-jet field gives material-opposite receiver distances $8.068499$ an
 The full macro field and original material jets are in artifact 16013855143, 100429681 bytes, SHA-256 `da662aa09fbbf057f9d5e87b65e61bd242ad7d195fa30e4d936eede41ae8eb14`. The corresponding near-phase data are in artifact 16012214736, 100228242 bytes, SHA-256 `a24abb3beb9ca074b25fdb6ef94da6de301d114813944599af6efac0e22dcaab`.
 
 [Smooth hard-rim cone fields and spherical aperture root](../scripts/r940_transfer_the_actual_hard_rim_scalar_by_smooth_unit_lipschitz_physical_distance_envelopes_and_match_the_full_prescribed_solid_angle.py)
+
+## The solid-angle deficit is the signed integral of the actual scalar Gauss defect
+
+Let $k=g-dr\otimes dr$, $v=\nabla_g r$, $H=\nabla_g^2r$ and $\gamma=k/r^2$. The graph Gauss equation and the connection change for $k$ give
+$K_k=K_g/\lambda-\det_g H/\lambda^2$ and $\nabla_k^2r=H/\lambda$. In two dimensions $K_\gamma=r^2(K_k+\Delta_k\log r)$. Expanding the determinant of $rH+dr\otimes dr-g$ now yields the pointwise identity
+
+$$
+K_\gamma-1=\frac{r^2}{\lambda}(K_g-\det_g b),
+\qquad (1-K_\gamma)dA_\gamma=\frac{r}{w}(\det_g b-K_g)dA_g .
+$$
+
+If the full hard two-jet matches a genuine spherical boundary collar, $\gamma$ and its first derivatives give precisely its boundary geodesic curvature. For the positive-support disk and the same degree branch as above, Gauss–Bonnet therefore gives
+
+$$
+\mathcal A(r)-\Omega_H=\int_D \frac{r}{w}(\det_g b-K_g)\,dA_g .
+$$
+
+Its absolute value bounds the total absolute frame-curvature defect from below. A cancellation of the signed integral can coexist with large positive and negative local Gauss defects.
+
+There is a test on each real receiving ring which requires only the current radial two-jet. Along a smooth material boundary choose a $g$-unit tangent $T$ and the inward $g$-unit conormal $E$. Put $a=dr(T)$, $c=dr(E)$, and $k_g=\langle\nabla^g_T T,E\rangle_g$. In this frame the oriented area factor of $\gamma$ is $\sqrt\lambda/r^2$ and its squared tangential factor is $(1-a^2)/r^2$. In the inward component the connection change is
+
+$$
+\langle\nabla^\gamma_T T,E\rangle_g
+=k_g+\frac c\lambda\left(\frac{1-a^2}r-H(T,T)\right)
+=k_g-\frac{c\,b(T,T)}{\sqrt\lambda}.
+$$
+
+Consequently the boundary geodesic-curvature density is
+$k_\gamma\,ds_\gamma=(\sqrt\lambda k_g-c\,b(T,T))\,ds_g/(1-a^2)$.
+On the true cylindrical receiver at $y=1.34$, $k_g=0$ and the inward conormal to the cap is $+e_y$. The signed integral on the entire upper cap is its spherical area minus $2\pi$ plus this boundary integral. Subtracting it from the complete-disk deficit yields the separate signed return integral. Their sum of absolute values is a lower bound for the integral of the absolute Gauss defect, even when the total solid-angle mismatch is zero.
