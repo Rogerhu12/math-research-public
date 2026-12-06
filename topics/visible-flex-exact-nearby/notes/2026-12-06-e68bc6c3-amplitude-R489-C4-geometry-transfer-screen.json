@@ -1,0 +1,61 @@
+{
+  "status": "floating full-angle and continuous-polynomial screen; independent endpoint integration and rounding fees are still required",
+  "run": "47650237874",
+  "node": "v24.22.3",
+  "modes": 448,
+  "radialDegree": 9,
+  "active": 7289,
+  "minOldStep": 0.00004935054069399314,
+  "minW": 0.009625736511972573,
+  "warp": 0.43,
+  "maxima": {
+    "v": {
+      "bound": 0.000014254357955196166,
+      "time": 6.377867859610133,
+      "w": 1.677831520985488,
+      "oldPanel": 648,
+      "newPanel": 4415
+    },
+    "p_w": {
+      "bound": 0.00009671299159002312,
+      "time": 6.495342613416435,
+      "w": 1.712028641928178,
+      "oldPanel": 683,
+      "newPanel": 5268
+    },
+    "va_w": {
+      "bound": 0.0000069027080071790805,
+      "time": 4.874974769466316,
+      "w": 1.019775513627727,
+      "oldPanel": 277,
+      "newPanel": 1044
+    },
+    "ss": {
+      "bound": 0.0012190664706813023,
+      "time": 4.65944981631273,
+      "w": 1.001405477843131,
+      "oldPanel": 208,
+      "newPanel": 526
+    },
+    "st": {
+      "bound": 0.000050526661564474715,
+      "time": 5.058581509293086,
+      "w": 1.0603679887223043,
+      "oldPanel": 346,
+      "newPanel": 1280
+    },
+    "tt": {
+      "bound": 0.0012001534453275153,
+      "time": 4.904139297940807,
+      "w": 1.024955569111584,
+      "oldPanel": 284,
+      "newPanel": 1051
+    }
+  },
+  "tailRaw": 2.155104473666301e-24,
+  "metricPhase": 6.581255954053919e-7,
+  "eta": 0.000004061398403453756,
+  "southEndpointMismatch": 0,
+  "northEndpointMismatch": 0,
+  "target": "R489"
+}
