@@ -1,29 +1,99 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "251: recover seven original grip archives using the actual signed-reader interface; refine only the measured H040 soft-grip strain locations; render the actual four-angle fold coordinates and227-control load bounds; record R57 real pulls.",
+  "purpose": "252: continue four actual sequential held-shell archives from their last accepted state; read and preserve the original stopping diagnostics before advancing the unchanged physical controls.",
   "jobs": [
     {
-      "name": "read-seven-original-grip-archives-with-correct-signed-paths",
-      "script": "read_seven_signed_grip_archives_from_their_original_requests_4f20805d.py",
+      "name": "contact-H040-soft-free-from-actual-235-parent-to-first-return",
+      "script": "contact_four_sequential_235_grips_from_their_two_actual_archives_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/read_seven_signed_grip_archives_from_their_original_requests_4f20805d.json",
-        "--plan-sha256",
-        "e19d43f0fd0c3c6e546f9d0b10ccdf01fc57356fd463f73eea5bbe8fe4a5839b",
+        "--registration",
+        "{task}/parameters/contact_H040_soft_free_A_original_penalty_repr_4f20805d.json",
+        "--registration-sha256",
+        "9225340cc2504990c825b47c2039ea78238e9cd7686edff73f079abb8851a19b",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H040_soft_free_235_two_actual_held_archives_to_first_return_4f20805d.json",
+        "--resume-sha256",
+        "4f92a98019de2b8de50d75e7e2d41ee3776d1d3329c085b720f6161ea4af70c2"
       ]
     },
     {
-      "name": "contact-H040-soft-free270-twelve-local-displacements-at-three-strain-peaks",
-      "script": "contact_H040_soft_free270_three_measured_peaks_next_displacement_space_4f20805d.py",
+      "name": "contact-H020-fixed-sync-from-actual-235-parent-to-first-return",
+      "script": "contact_four_sequential_235_grips_from_their_two_actual_archives_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H020_fixed_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
+        "--registration-sha256",
+        "aaee482ef195f088456030b246ff502fb77de4164729d3bbb916ed9d8569d69e",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H020_fixed_sync_235_two_actual_held_archives_to_first_return_4f20805d.json",
+        "--resume-sha256",
+        "6b2e000b1433cad7e86816983448a33db920a7ac1a02aae99c39240a4efbd12f"
+      ]
+    },
+    {
+      "name": "contact-H040-fixed-sync-from-actual-235-parent-to-first-return",
+      "script": "contact_four_sequential_235_grips_from_their_two_actual_archives_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H040_fixed_sync_first_cycle_from_natural_A_4f20805d.json",
+        "--registration-sha256",
+        "4568b1b5e70fedf39c7a9480ec95dc98a4a5c176f4bfe7808188cec95dbf6692",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H040_fixed_sync_235_two_actual_held_archives_to_first_return_4f20805d.json",
+        "--resume-sha256",
+        "49890cff2c33d8af19b3f2121e14d967d8a66843132dac890b7fb529e1db9068"
+      ]
+    },
+    {
+      "name": "contact-H060-fixed-sync-from-actual-235-parent-to-first-return",
+      "script": "contact_four_sequential_235_grips_from_their_two_actual_archives_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H040_soft_free270_three_measured_peaks_next_displacement_space_4f20805d.json",
+        "{task}/parameters/contact_H060_fixed_sync_235_two_actual_held_archives_to_first_return_4f20805d.json",
         "--plan-sha256",
-        "155753be1085f0772cb763a78116acb871442129940d3474481b88c2b8eab128",
+        "ddded64d88b52eea3d941193c83a2b412b752fd94b2e7f48f59f677fe558ad0e",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -33,21 +103,9 @@
         "--tile-rings",
         "4",
         "--kernel-cache-mib",
-        "12000",
+        "-1",
         "--minutes",
         "270"
-      ]
-    },
-    {
-      "name": "plot-actual-fold-centers-and-measured-grip-prefix-loads",
-      "script": "plot_four_measured_local_fold_centers_4f20805d.py",
-      "args": [
-        "--plan",
-        "parameters/plot_four_measured_local_fold_centers_4f20805d.json",
-        "--sha256",
-        "26f65d0fac4d300f811cf00a23648796991ae395b36f580f60389dff4fa1ab34",
-        "--out",
-        "{out}"
       ]
     }
   ]

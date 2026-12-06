@@ -1,0 +1,113 @@
+{
+  "run_id": 47595560239,
+  "job_id": 145911634597,
+  "source_commit": "6525aad02042abbc3ec2083feb5519edaab81050",
+  "case": "contact-H040-soft-free-from-actual-223-archive-to-first-return",
+  "archive_name": "q151-extension-47595560239-1-contact-H040-soft-free-from-actual-223-archive-to-first-return",
+  "archive_id": 15975011508,
+  "archive_sha256": "c6789f7dcd3c3595072c228f411a94864507f01ffb5cc623614ffe774b90de3f",
+  "archive_bytes": 3808347,
+  "zip_bytes": 3808347,
+  "producer_job": [
+    "parameters/contact_H040_soft_free_223_signed_actual_archive_to_first_return_4f20805d_job.json",
+    "109252d047b8584cb4b79ccabc20a072d39cc92274b6cfec6c68cc0b7eae5cfd"
+  ],
+  "producer_request": [
+    "parameters/contact_H040_soft_free_223_signed_actual_archive_to_first_return_4f20805d.json",
+    "7c85c1c28dd3723f734b6c0ad7adc0c0ea3c42f557f78666dc2a88a4449751e5"
+  ],
+  "producer_entry": [
+    "scripts/contact_four_actual_223_archives_to_first_return_4f20805d.py",
+    "b76fb8f40b842a0592d6927ca11b3fb4868906899b6fe62c03866cdcfd12a1d9"
+  ],
+  "owner_module": "contact_H040_soft_free_A_original_penalty_repr_4f20805d",
+  "source_registration_sha256": "9225340cc2504990c825b47c2039ea78238e9cd7686edff73f079abb8851a19b",
+  "physical_model": {
+    "A": "6a3dbc071206fb3f6cdaa52d5263750d46807f2afc47bb2fd8be5aa6d4ae18c4",
+    "H0": "6274fb20c9f13915d03468de2e33dd2a7efb6161c0e2dd94e0bc149b97cfed1d",
+    "W": "efe429bcc9bff85b37a21bba7d75f6e7cfc55f5e890823544db00a7147dbca00",
+    "capture": "800623b57c056e7a8238c6802e3b61c43e2a3956d338da25d266685fa4fd4442",
+    "centers": "d2df85f01550b3f3ef6d4d1021d526410b5bdef333108c8922fb769138a1d0f5",
+    "fixture": "H040-compliant-free",
+    "frame": "45aa03ca715cdae88ce30b71812677b835780a90bad1dc3fef606e63be43c2d1",
+    "geometry": {
+      "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+      "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+      "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+      "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+    },
+    "native": "314394c4fe9d62e148e783115ef9aa59f3b4a1fa8e183f446fc8759fc7b5ada2",
+    "pad": [
+      96,
+      3072,
+      128
+    ],
+    "reference_weights": [
+      "7b62d16a55c0b2b54844c490e417ed6ea2df72821e12f98353205f543c9c2af6",
+      "be80d303a7dc2ea94ce7e4299d8e003bda832f26aa4ecd94763cbba466408fe2",
+      "165bbaf996d2edeb41610607d6a472df123d49da9223aba9d38a31539f7a50c4",
+      "55da3fbd34573781a4deab4c21f14e2e9d20d2ded903188339ad60701fc0fc92",
+      "f065b6cddfe40c4635f110cc78a8c183062dfc51edf79487da0190ab15adb7fa",
+      "1fc04459ba4e3ecf43420acf0ef02110f9bff3e09fe02a26bae6f1ab51f8a26a",
+      "aaca80edf23933c958a366f962fbab5f45ec9de297a4eb018afd42588e63283d",
+      "bc1fdbf62e1d5f8f715382a1ee9306aaf83c3318889559b03b0f83ce6bacd7d8",
+      "d556326d43c4150a228cf2861e95f2eab96f47c630d807fe749046085693044e",
+      "767a8fe2535d81a0c44e1642e34f6e6279871ce5615edbcf8a922b06f2f98d74",
+      "9339af6dfdc55532bd9c1c249dd5da8fb349bf8231b5eb1e116a85281f77557e",
+      "8ac9cbbeb3de761a31b55f62c8a783c12ca0d6009c7f89571578f72a984b22bc",
+      "92138072443cce9568d44dc8d5100074876940abe27ff3a72aa85a1e67147cc9",
+      "be80d303a7dc2ea94ce7e4299d8e003bda832f26aa4ecd94763cbba466408fe2",
+      "165bbaf996d2edeb41610607d6a472df123d49da9223aba9d38a31539f7a50c4",
+      "55da3fbd34573781a4deab4c21f14e2e9d20d2ded903188339ad60701fc0fc92",
+      "f065b6cddfe40c4635f110cc78a8c183062dfc51edf79487da0190ab15adb7fa",
+      "1fc04459ba4e3ecf43420acf0ef02110f9bff3e09fe02a26bae6f1ab51f8a26a",
+      "aaca80edf23933c958a366f962fbab5f45ec9de297a4eb018afd42588e63283d",
+      "bc1fdbf62e1d5f8f715382a1ee9306aaf83c3318889559b03b0f83ce6bacd7d8",
+      "d556326d43c4150a228cf2861e95f2eab96f47c630d807fe749046085693044e",
+      "767a8fe2535d81a0c44e1642e34f6e6279871ce5615edbcf8a922b06f2f98d74",
+      "9339af6dfdc55532bd9c1c249dd5da8fb349bf8231b5eb1e116a85281f77557e",
+      "8ac9cbbeb3de761a31b55f62c8a783c12ca0d6009c7f89571578f72a984b22bc",
+      "92138072443cce9568d44dc8d5100074876940abe27ff3a72aa85a1e67147cc9"
+    ],
+    "source_rule": "g5t512",
+    "spring_coordinates": 2,
+    "start": "natural A at zero with both travels zero"
+  },
+  "allowed_shell": 633,
+  "spring_coordinates": 2,
+  "control_rows_sha256": "6a3dbc071206fb3f6cdaa52d5263750d46807f2afc47bb2fd8be5aa6d4ae18c4",
+  "allowed_frame_sha256": "efe429bcc9bff85b37a21bba7d75f6e7cfc55f5e890823544db00a7147dbca00",
+  "fine_weights": [
+    "7b62d16a55c0b2b54844c490e417ed6ea2df72821e12f98353205f543c9c2af6",
+    "be80d303a7dc2ea94ce7e4299d8e003bda832f26aa4ecd94763cbba466408fe2",
+    "165bbaf996d2edeb41610607d6a472df123d49da9223aba9d38a31539f7a50c4",
+    "55da3fbd34573781a4deab4c21f14e2e9d20d2ded903188339ad60701fc0fc92",
+    "f065b6cddfe40c4635f110cc78a8c183062dfc51edf79487da0190ab15adb7fa",
+    "1fc04459ba4e3ecf43420acf0ef02110f9bff3e09fe02a26bae6f1ab51f8a26a",
+    "aaca80edf23933c958a366f962fbab5f45ec9de297a4eb018afd42588e63283d",
+    "bc1fdbf62e1d5f8f715382a1ee9306aaf83c3318889559b03b0f83ce6bacd7d8",
+    "d556326d43c4150a228cf2861e95f2eab96f47c630d807fe749046085693044e",
+    "767a8fe2535d81a0c44e1642e34f6e6279871ce5615edbcf8a922b06f2f98d74",
+    "9339af6dfdc55532bd9c1c249dd5da8fb349bf8231b5eb1e116a85281f77557e",
+    "8ac9cbbeb3de761a31b55f62c8a783c12ca0d6009c7f89571578f72a984b22bc",
+    "92138072443cce9568d44dc8d5100074876940abe27ff3a72aa85a1e67147cc9",
+    "be80d303a7dc2ea94ce7e4299d8e003bda832f26aa4ecd94763cbba466408fe2",
+    "165bbaf996d2edeb41610607d6a472df123d49da9223aba9d38a31539f7a50c4",
+    "55da3fbd34573781a4deab4c21f14e2e9d20d2ded903188339ad60701fc0fc92",
+    "f065b6cddfe40c4635f110cc78a8c183062dfc51edf79487da0190ab15adb7fa",
+    "1fc04459ba4e3ecf43420acf0ef02110f9bff3e09fe02a26bae6f1ab51f8a26a",
+    "aaca80edf23933c958a366f962fbab5f45ec9de297a4eb018afd42588e63283d",
+    "bc1fdbf62e1d5f8f715382a1ee9306aaf83c3318889559b03b0f83ce6bacd7d8",
+    "d556326d43c4150a228cf2861e95f2eab96f47c630d807fe749046085693044e",
+    "767a8fe2535d81a0c44e1642e34f6e6279871ce5615edbcf8a922b06f2f98d74",
+    "9339af6dfdc55532bd9c1c249dd5da8fb349bf8231b5eb1e116a85281f77557e",
+    "8ac9cbbeb3de761a31b55f62c8a783c12ca0d6009c7f89571578f72a984b22bc",
+    "92138072443cce9568d44dc8d5100074876940abe27ff3a72aa85a1e67147cc9"
+  ],
+  "producer_weight_plan": [
+    "parameters/contact_H040_lower_free_measured_prefix_registered_inner_pads_4f20805d.json",
+    "3b92f2556bb29c4851231816faee323b19eda3de4f3495e0b8f8d1b7bb7fb385"
+  ],
+  "accepted_count": 20,
+  "pointer_sha256": "e44cb0acf60beb7f6be16922d4f5dcc91e0955149f41672fb88c8c7b8ca5c5e0"
+}

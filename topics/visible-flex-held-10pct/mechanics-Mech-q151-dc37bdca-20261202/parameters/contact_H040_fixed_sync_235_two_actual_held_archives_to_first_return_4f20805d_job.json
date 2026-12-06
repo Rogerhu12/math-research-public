@@ -1,0 +1,28 @@
+{
+  "name": "contact-H040-fixed-sync-from-actual-235-parent-to-first-return",
+  "script": "contact_four_sequential_235_grips_from_their_two_actual_archives_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H040_fixed_sync_first_cycle_from_natural_A_4f20805d.json",
+    "--registration-sha256",
+    "4568b1b5e70fedf39c7a9480ec95dc98a4a5c176f4bfe7808188cec95dbf6692",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H040_fixed_sync_235_two_actual_held_archives_to_first_return_4f20805d.json",
+    "--resume-sha256",
+    "49890cff2c33d8af19b3f2121e14d967d8a66843132dac890b7fb529e1db9068"
+  ]
+}
