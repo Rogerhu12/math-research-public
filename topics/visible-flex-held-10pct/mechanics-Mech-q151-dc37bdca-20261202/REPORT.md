@@ -525,7 +525,7 @@ K144 的差分诊断保留失败曲线和原阈值；扩大预设步长区间须
 
 **受持瓣方位。** 九场按材料面积拟合参考族。.6 mm固定指距、下极自由去5°时最优方位−.0294°，位置RMS .0355 mm，规定方位−5°为.6336 mm。.2 mm固定／同步去270°则两种拟合均为.004843 mm。[九场位置与拟合角](notes/held_and_free_shell_measurement_tables_4f20805d.md#受持形与规定方位)
 
-**首圈载荷。** 16种握持共509个实控。0.8 mm软指的两种握法各测得每指开口力峰9.98628 N。同步整圈合矩绝对峰为0.282179 N·m（去110°，负向）。下极自由时下矩为零，上极承担全部驱动矩，绝对峰为0.282207 N·m（去70°，正向）。同厚固定指距、两极同步在去105°测得每指21.39242 N，在去60°测得下极矩0.244302、合矩0.518134 N·m；下极自由时去55°上极矩达0.496371 N·m。这些未走完的首程只给全圈峰值下界。.4 mm软指、下极自由的合矩在去90°近零，至95°为−.021570 N·m。[16种握法的509个实控与峰位](results/source_receipts/sixteen_grip_load_bounds_with_actual_509_controls_4f20805d.json) · [219点时的截止角与载荷图](results/runs/47591750880/extension-1-plot-actual-219-grip-load-bounds-and-outgoing-coverage/output/grip_first_return_measured_219_load_bounds_and_coverage.png)
+**首圈载荷。** 16种握持共522个实控。0.8 mm软指的两种握法各测得每指开口力峰9.98628 N。同步整圈合矩绝对峰为0.282179 N·m（去110°，负向）。下极自由时下矩为零，上极承担全部驱动矩，绝对峰为0.282207 N·m（去70°，正向）。同厚固定指距、两极同步在去105°测得每指21.39242 N，在去60°测得下极矩0.244302、合矩0.518134 N·m；下极自由时去60°上极矩达0.518117 N·m，去65°每指20.71916 N。这些未走完的首程只给全圈峰值下界。.4 mm软指、下极自由的合矩在去90°近零，至95°为−.021570 N·m。[16种握法的522个实控与峰位](results/source_receipts/sixteen_grip_load_bounds_with_actual_522_controls_4f20805d.json) · [219点时的截止角与载荷图](results/runs/47591750880/extension-1-plot-actual-219-grip-load-bounds-and-outgoing-coverage/output/grip_first_return_measured_219_load_bounds_and_coverage.png)
 
 ![0.8 mm软指、双极同步的145个真实控制，按去返次序给出手力、分矩、瓣幅、能量和三面源点峰](results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/output/H080_soft_sync_145_actual_held_cycle.png)
 
@@ -589,7 +589,7 @@ $h_c(\alpha)$ 为近满幅亚稳井与邻鞍合并的厚度。严格等距 $F_\a
 | 45° | .00304749→.00309202 | 1.4403% | 7.36955→7.22034 | 2.0665% |
 | 90° | .00226361→.00227999 | .7183% | 7.55584→7.38644 | 2.2935% |
 
-M9的30°、45°、90°折点两侧均已实测。90° M11也已测得，减薄1%时反力呈正／负／正，增厚1%时反力谷底为正。45° M11厚侧为正；薄侧中心为负，低幅翼为正，高幅翼待核。本角能量与三个面峰仍超2%。[四角折点图](results/runs/47619922309/extension-1-plot-actual-fold-centers-and-measured-grip-prefix-loads/output/actual_fold_centers_at_four_nonzero_angles.png) · [反力与空间比较](notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
+M9的30°、45°、90°折点两侧均已实测。90° M11也已测得，减薄1%时反力呈正／负／正，增厚1%时反力谷底为正。45° M11增厚1%的实测反力谷底为正，减薄1%的低幅翼、谷底、高幅翼也实测为正／负／正。本角能量与三个面峰仍超2%。[四角折点图](results/runs/47619922309/extension-1-plot-actual-fold-centers-and-measured-grip-prefix-loads/output/actual_fold_centers_at_four_nonzero_angles.png) · [反力与空间比较](notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
 
 **90°、.00218 mm的鞍减井能垒在M9→M11、M11→M13分别相差18.05%、7.603%。** M13的井、鞍及分能见下表。到M13，井／鞍的幅值、三项能量及内外面峰均过2%，中面峰仍差5.133%／2.723%，径向刚度差4.376%／4.012%。30° M11已从同支负反力中场接得井幅7.715631 mm，幅刚度+.551903 µN/mm；该支鞍及能垒待核。[30°实井](results/runs/47615121425/extension-1-a30-K81-M11-minimum-from-actual-negative-middle-and-saved-source/output/a30_K81_connected_M11_pair.json) · [90°两源井鞍与空间比较](results/source_receipts/a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.json)
 
