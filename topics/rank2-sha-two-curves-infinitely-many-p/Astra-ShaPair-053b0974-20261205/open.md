@@ -104,3 +104,8 @@
 ### R102 补充：第二个整局部坐标与完整二次检验之后
 
 原F,R是整局部坐标，真实第三层检测完整m² jet；四原angular对数特征零代数线性独立。v(R)≤2或该jet非零可推出本usual primary为零，仍缺无穷p估值上界。 完整结果见[R102 补充：第二个整局部坐标与完整二次检验](results/R102-the-second-integral-local-coordinate-and-the-complete-degree-two-test.md)。
+
+
+### R102 补充：第二整坐标的七个完整纯临界值之后
+
+第二整坐标模p³精确由七个原complete纯临界值的有理W_dp给出，W_dp特征零非零；v(W)≤2仍待无限供给。原p/p²两权有高一位强同余，其首位不是独立新机会。 完整结果见[R102 补充：第二整坐标的七个完整纯临界值](results/R102-seven-complete-pure-critical-values-for-the-second-integral-coordinate.md)。

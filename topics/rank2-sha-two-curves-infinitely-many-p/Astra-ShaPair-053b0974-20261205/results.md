@@ -29,3 +29,10 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 已证明的中间结果；完整证明：[R102-the-second-integral-local-coordinate-and-the-complete-degree-two-test.md](results/R102-the-second-integral-local-coordinate-and-the-complete-degree-two-test.md)。
 
 在原strict Néron/Lubin–Tate frame，F=pA、R=(B−(1+p)A)/p构成M₁的整基对偶；完整原Robert列满足v(F)≥D、v(R)≥D−1。真实第三层M₃补齐mixed表遗漏的坐标，给U/m³的两个完整坐标。原full-conductor angular unit四分量由Kronecker与Brumer得特征零代数线性独立，仍不控制估值。usual p-parity及有限Cassels–Tate pairing给v(R)≤2或原m² jet非零时本Sha[p∞]=0；无穷p阈值尚未证明。
+
+
+### R102 补充：第二整坐标的七个完整纯临界值
+
+已证明的中间结果；完整证明：[R102-seven-complete-pure-critical-values-for-the-second-integral-coordinate.md](results/R102-seven-complete-pure-critical-values-for-the-second-integral-coordinate.md)。
+
+在已付strict Néron/Lubin–Tate frame，原A/B的真实第一层Fourier和可截断至四层modp⁴，binomial重组给恰七个complete pure critical h_k的W_dp∈Q，且W_dp≡R(z_d,1)/bar f_d modp³。原full Euler/old trace全留，最高权唯一dominance证明W_dp在所有大p特征零非零；其p估值≤2足以Sha[p∞]=0。两原W平方和正且惰p估值为两值最小估值的二倍。另得bar h_{p²}−h_p∈p^{D+1}、两者∈p^D，明确母题weight-p²首位与现mixed首位同源，不能重复计数。仍无无穷p估值上界。

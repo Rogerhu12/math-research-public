@@ -43,6 +43,7 @@
 - 两原 signed 已统一到同一圆分除法多项式 P_h、真实 Lattès 范数及共同 normal-basis 整格；两个固定旧评价的共尾 I³ membership 精确等价于相应原系数为零，尚未证明水平逃离。
 - 共同 old 轨道迹在真圆分统一参数的首系数精确为 ±2a mod p，首阶 S_n+3；仅检测原 a 的单位首位，不替代有任意有限估值的实际非零。
 - 原局部 F,R 两行构成整坐标，实际第三层补齐全部 m² jet；四个原有限角对数由 Brumer 得特征零代数线性独立。usual p-parity 与 Cassels–Tate 给 D 偶，v(R)≤2 或原二次 jet 非零推出本 p-primary 为零；所需无穷 p 估值界仍缺。
+- 第二整坐标模 p³ 已由七个完整纯临界值给出一个特征零非零的有理 W_dp；v(W)≤2 仍缺水平供给。原 p/p² 两权有高一位强同余，母题与 mixed 的同源首位不能重复计数。
 
 ## 正在推进
 
@@ -50,9 +51,9 @@
 
 ## 实际同步与规则
 
-03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85最后成功comment7451584427（2026-12-06 04:32:16 UTC）；新结论逐条附提交号。
+03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85最后成功comment7451806555（2026-12-06 04:50:59 UTC）；新结论逐条附提交号。
 
-- public_read_commit: 798462c8e974d38607f673c2a8af7d2a05402cfd
+- public_read_commit: 2938f96d68ba7d97bc5c607819cccaf4726c1d42
 - private_read_commit: 2687407746acb5c115409cf81613b84b70dda2a9
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
