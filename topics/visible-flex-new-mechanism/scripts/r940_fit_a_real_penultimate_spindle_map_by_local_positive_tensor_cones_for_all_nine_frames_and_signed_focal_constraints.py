@@ -68,7 +68,7 @@ def select(layouts,fields):
     return out
 
 
-def model(rows,layouts,catalog,fields,area_arrays):
+def model(rows,layouts,catalog,fields,area_arrays,area_offsets=None,peak_drop=.024,target_drop=.012,bend_weight=.065):
     n=len(fields);m=sum(len(z[0]) for z in rows);N=2*n+3*m+2;ispec=N-2;ibend=N-1
     ri=[];ci=[];va=[];b=[];cones=[]
     def block(value,columns):
@@ -91,20 +91,20 @@ def model(rows,layouts,catalog,fields,area_arrays):
         ids=np.unique(ids);dz=np.stack([tm.derivatives(f,d['W'][0,ids],d['N'][ids],K[ids],V[ids],None,None)[0] for f in fields],axis=-1)
         for sign in (-1,1):
             a=np.zeros((len(ids)*2,N));a[:,:n]=sign*dz.reshape(-1,n);a[:,ibend]=-1
-            linear(a,(hmax-.024-sign*K[ids]).ravel())
-    for d,r in area_arrays:
+            linear(a,(hmax-peak_drop-sign*K[ids]).ravel())
+    for area_index,(d,r) in enumerate(area_arrays):
         den=np.sqrt(np.linalg.det(d['G']));q=den[:,None,None]*np.linalg.inv(d['G'])/2
         dG=rep.gradG(d,[(False,f) for f in fields])
         v=np.einsum('pij,pijl->pl',q,dG);weight=np.atleast_2d(r['weights'])
         w=weight@v/(weight@np.sqrt(np.linalg.det(r['G']))+fit.core.HARD)[:,None]
         for sign in (-1,1):
-            a=np.zeros((len(w),N));a[:,:n]=sign*w;linear(a,np.full(len(w),3.5e-6))
+            a=np.zeros((len(w),N));a[:,:n]=sign*w;linear(a,np.full(len(w),3.5e-6)-sign*(0. if area_offsets is None else area_offsets[area_index]))
     # Two epigraph quantities have finite lower and upper bounds even if every spatial basis coefficient vanishes.
     for col,lo,hi in [(ispec,-.15,.24),(ibend,-.13,.15)]:
         a=np.zeros((2,N));a[0,col]=1;a[1,col]=-1;linear(a,np.array([hi,-lo]))
     cones.append(clarabel.NonnegativeConeT(len(b)));start=0
     current=max(float(shared['actual_error'].max()) for d,shared in layouts)
-    target=current-.012;t=(1+target)/(1-target)
+    target=current-target_drop;t=(1+target)/(1-target)
     for ids,forms,change in rows:
         for i,A in enumerate(forms):
             pivot=2*n+3*(start+i);base=cone(A)
@@ -118,7 +118,7 @@ def model(rows,layouts,catalog,fields,area_arrays):
                     block(-scale*base[j],data);cones.append(clarabel.SecondOrderConeT(3))
         start+=len(ids)
     A=sparse.coo_matrix((va,(ri,ci)),shape=(len(b),N)).tocsc();rhs=np.asarray(b)
-    objective=np.zeros(N);objective[n:2*n]=3e-5;objective[ispec]=1;objective[ibend]=.065
+    objective=np.zeros(N);objective[n:2*n]=3e-5;objective[ispec]=1;objective[ibend]=bend_weight
     settings=clarabel.DefaultSettings();settings.verbose=False;settings.max_iter=120;settings.max_threads=1;settings.time_limit=120
     s=clarabel.DefaultSolver(sparse.csc_matrix((N,N)),objective,A,rhs,cones,settings).solve()
     z=np.asarray(s.x)
