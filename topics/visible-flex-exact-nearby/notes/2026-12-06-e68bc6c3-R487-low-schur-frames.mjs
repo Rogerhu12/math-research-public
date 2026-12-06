@@ -1,5 +1,5 @@
-export function runLow({time,material,caps,mobius,M,sub=1,substep=.6,cuts=[]}){
- const e=M+1,h=e+2,N=time.length-1,mid=467,anchor=414,rows=2*e+4,vec=n=>new Float64Array(n),mat=(m,n)=>Array.from({length:m},()=>vec(n)),a=Float64Array.from({length:e},(_,j)=>j?Math.SQRT2:1),d=Float64Array.from({length:e},(_,j)=>(1+9*j*j)**.25),eta=2*e,kw=eta+1,gauge=eta+2,amp=eta+3;
+export function runLow({time,material,caps,mobius,M,sub=1,substep=.6,cuts=[],mid=467,anchor=414}){
+ const e=M+1,h=e+2,N=time.length-1,rows=2*e+4,vec=n=>new Float64Array(n),mat=(m,n)=>Array.from({length:m},()=>vec(n)),a=Float64Array.from({length:e},(_,j)=>j?Math.SQRT2:1),d=Float64Array.from({length:e},(_,j)=>(1+9*j*j)**.25),eta=2*e,kw=eta+1,gauge=eta+2,amp=eta+3;
  function weak(f){
   const D=mat(e,e),B=mat(e,e),C=mat(e,e),force=mat(e,2);
   for(let i=0;i<e;i++){for(let j=0;j<e;j++){const z=a[i]*a[j]*.5,k=Math.abs(i-j),l=i+j;D[i][j]=z*(f[0][k]+f[0][l]);B[i][j]=-3*j*z*(f[1][l]+Math.sign(j-i)*f[1][k]);C[i][j]=9*i*j*z*(f[2][k]-f[2][l])+z*(f[3][k]+f[3][l]);}

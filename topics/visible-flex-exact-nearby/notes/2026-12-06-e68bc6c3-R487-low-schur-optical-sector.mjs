@@ -1,11 +1,11 @@
 export function physicalOpticalGrid(P,outCoef,N=512,sub=3){
- const L=2*Math.PI/3,a=.43,X=(1+a*a)/(1-a*a),Y=2*a/(1-a*a),t0=P.times[467],metric=P.metric;let l=t0,r=metric.northJoin;
+ const L=2*Math.PI/3,a=P.state.warp,X=(1+a*a)/(1-a*a),Y=2*a/(1-a*a),t0=P.times[P.mid??467],metric=P.metric;let l=t0,r=metric.northJoin;
  for(let j=0;j<65;j++){const t=(l+r)/2;if(metric.at(t).k<0)l=t;else r=t;}const turn=(l+r)/2;
  function H(t){let s=t;for(let j=1;j<=outCoef.length;j++)s+=outCoef[j-1]*Math.sin(3*j*t);return s;}
  function invH(x){let a=x-.15,b=x+.15;for(let j=0;j<42;j++){let t=(a+b)/2;if(H(t)<x)a=t;else b=t;}return (a+b)/2;}
- function field(t){let i=0,b=847;while(b-i>1){const m=(i+b)>>1;if(t>=P.times[m])i=m;else b=m;}const f=(t-P.times[i])/(P.times[i+1]-P.times[i]),cf=P.trial.coefficients(i,f),m=metric.at(t),w2=m.w*m.w;
+ function field(t){let i=0,b=P.times.length-1;while(b-i>1){const m=(i+b)>>1;if(t>=P.times[m])i=m;else b=m;}const f=(t-P.times[i])/(P.times[i+1]-P.times[i]),cf=P.trial.coefficients(i,f),m=metric.at(t),w2=m.w*m.w;
   return theta=>{const c=Math.cos(3*theta),s=Math.sin(3*theta),z=1+a*a-2*a*c,cy=((1+a*a)*c-2*a)/z,sy=((1-a*a)*s)/z,J=3*(X+Y*cy),JJ=-3*Y*sy*J;
-   let C=1,S=0,v=0,p=0,vy=0,vyy=0,py=0;for(let j=0;j<47;j++){const x=cf[j][0],y=cf[j][1];v+=x*C;p+=y*C;vy-=j*x*S;vyy-=j*j*x*C;py-=j*y*S;const c1=C*cy-S*sy,s1=C*sy+S*cy;C=c1;S=s1;}
+   let C=1,S=0,v=0,p=0,vy=0,vyy=0,py=0;for(let j=0;j<cf.length;j++){const x=cf[j][0],y=cf[j][1];v+=x*C;p+=y*C;vy-=j*x*S;vyy-=j*j*x*C;py-=j*y*S;const c1=C*cy-S*sy,s1=C*sy+S*cy;C=c1;S=s1;}
    const va=J*vy,btt=(J*J*vyy+JJ*vy+m.u*p)/w2-1,bst=(J*py-m.u*va)/w2,W=2*v-(p*p+va*va)/w2,K=m.k/w2;
    return {speed:(-bst-Math.sqrt(Math.max(0,-K*W)))/btt,h:Math.sqrt(Math.max(0,-K))/W};};
  }
