@@ -1,0 +1,18 @@
+{
+  "name": "contact-H080-fixed-free50-quarter-radius-and-independent-sources-after-physical-freeze",
+  "script": "contact_H080_fixed_free50_quarter_radius_sources_after_freezing_the_actual_shell_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_fixed_free50_quarter_radius_sources_after_freezing_the_actual_shell_4f20805d.json",
+    "--plan-sha256",
+    "f0eca3d6e0fcd4416fc4ee90cc3b726c1acfe2df17232f5851898a3b910d9d7a",
+    "--cache",
+    "{cache}",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}",
+    "--minutes",
+    "268"
+  ]
+}
