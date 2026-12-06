@@ -13,8 +13,8 @@ function isqrt(n){if(n===0n)return 0n;let x=1n<<BigInt(Math.ceil(n.toString(2).l
 const sqrt=a=>[isqrt(a[0]*ONE),isqrt(a[1]*ONE)+1n],pt=a=>{let x=(a[0]+a[1])>>1n;return [x,x];};
 
 function floatHex(x){const v=new DataView(new ArrayBuffer(8));v.setFloat64(0,x,false);return v.getBigUint64(0,false).toString(16).padStart(16,'0');}
-export function priceIntegratedC4Strip(controls,times,radii,tag='.065'){
- const as=v=>hex(floatHex(v)),rad=qr(1n,1n<<48n),widen=x=>[x[0]-rad[1],x[1]+rad[1]],A=as(.43),oneMinus=sub(one,sq(A)),dA=div(mul(I(3),add(one,sq(A))),oneMinus),dB=div(mul(I(6),A),oneMinus),halfB=div(dB,two),wInfl=ex([I('-.00000186')[0],I('.00000186')[1]]),eU=I('.00165')[1],hullAll=a=>a.reduce(hull);
+export function priceIntegratedC4Strip(controls,times,radii,tag='.065',wideControl=false){
+ const as=v=>hex(floatHex(v)),rad=qr(1n,1n<<48n),widen=x=>[x[0]-rad[1],x[1]+rad[1]],A=as(.43),oneMinus=sub(one,sq(A)),dA=div(mul(I(3),add(one,sq(A))),oneMinus),dB=div(mul(I(6),A),oneMinus),halfB=div(dB,two),logPrice=I(wideControl?'.00011536':'.00000186')[1],wInfl=ex([-logPrice,logPrice]),eU=I(wideControl?'.000648':'.00165')[1],hullAll=a=>a.reduce(hull);
  const cosD=Array.from({length:controls.e+3},(_,j)=>{const b=ex(mul(I(tag),I(j)));return div(add(b,div(one,b)),two)[1]-ONE;}),expo=Array.from({length:controls.e+3},(_,j)=>ex(mul(I(tag),I(j)))[1]),hi=a=>Number(a)/2**128*(1+1e-15)+1e-15,maxima={};let badW=0n,badT=0n;
  function mark(k,x){if(x>=(maxima[k]||0n))maxima[k]=x;}
  function price(a){let s=0n,d=0n;for(let j=0;j<a.length;j++){const x=abs(a[j])[1];s+=x;d+=cd(x*(expo[j]-ONE),ONE);}return{s,d,p:s+d};}
@@ -34,4 +34,3 @@ export function priceIntegratedC4Strip(controls,times,radii,tag='.065'){
 }
 export function borderBounds(H){let upper=0n;for(let j=1;j<H[0].length;j++){let m=0n;for(const row of H)m=max(m,abs(hex(floatHex(row[j])))[1]);const e=ex(mul(I('.025'),I(j))),sh=div(sub(e,div(one,e)),two);upper+=cd(m*sh[1],ONE);}return Number(upper)/2**128+1e-14;}
 export function tailBudget(m,N){if(m<0||N<=m)throw Error('separated integer bands');const rate=I('.025'),qn=ex(neg(mul(two,rate))),q=I(1),den=sub(q,qn),a=I(1+3*(N+1)),v=add(div(a,den),div(mul(I(3),qn),sq(den))),factor=sqrt(mul(I(2*(2*m+1)*(1+3*m)),v)),price=mul(mul(add(I(290),div(I(2863),I(3*(N+1)))),factor),ex(neg(mul(rate,I(N+1-m))))),fs=mul(ex(neg(mul(rate,I(N+1)))),sqrt(div(two,mul(den,I(3*(N+1))))));const show=x=>Number(x[1])/2**128*(1+3e-15);return {m,N,homogeneous:show(price),metricBorder:show(mul(I(120000000),fs)),frozenKWBorder:show(mul(I(45),fs))};}
-

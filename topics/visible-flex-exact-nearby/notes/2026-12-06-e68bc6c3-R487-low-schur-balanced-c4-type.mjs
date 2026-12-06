@@ -13,9 +13,9 @@ function isqrt(n){if(n===0n)return 0n;let x=1n<<BigInt(Math.ceil(n.toString(2).l
 const sqrt=a=>[isqrt(a[0]*ONE),isqrt(a[1]*ONE)+1n],pt=a=>{let x=(a[0]+a[1])>>1n;return [x,x];};
 
 function floatHex(x){const v=new DataView(new ArrayBuffer(8));v.setFloat64(0,x,false);return v.getBigUint64(0,false).toString(16).padStart(16,'0');}
-export function certifyIntegratedC4Type(controls,times,radii){
+export function certifyIntegratedC4Type(controls,times,radii,wideControl=false){
  const N=256,P=1n<<21n,unit=ONE/P,as=v=>hex(floatHex(v)),ctIndex=x=>((x%(2*N))+2*N)%(2*N),tab=Array(N+1),qt=x=>[Number(fd(x[0],unit)),Number(cd(x[1],unit))],rad=qr(1n,1n<<48n);
- const widen=x=>[x[0]-rad[1],x[1]+rad[1]],A=as(.43),oneMinus=sub(one,sq(A)),dA=div(mul(I(3),add(one,sq(A))),oneMinus),dB=div(mul(I(6),A),oneMinus),halfB=div(dB,two),wInfl=ex([I('-.00000186')[0],I('.00000186')[1]]),eU=I('.00165')[1];
+ const widen=x=>[x[0]-rad[1],x[1]+rad[1]],A=as(.43),oneMinus=sub(one,sq(A)),dA=div(mul(I(3),add(one,sq(A))),oneMinus),dB=div(mul(I(6),A),oneMinus),halfB=div(dB,two),logPrice=I(wideControl?'.00011536':'.00000186')[1],wInfl=ex([-logPrice,logPrice]),eU=I(wideControl?'.000648':'.00165')[1];
  tab[0]=one;tab[N]=neg(one);tab[N/2]=zero;
  function co(i){i=ctIndex(i);if(i>N)i=2*N-i;if(tab[i])return tab[i];if(i>N/2)return neg(co(N-i));return tab[i]=sqrt(div(add(one,co(i*2)),two));}
  const CT=Array.from({length:2*N},(_,i)=>qt(co(i))),hullAll=a=>a.reduce(hull);
@@ -45,4 +45,3 @@ export function certifyIntegratedC4Type(controls,times,radii){
  });
  return {panels,polarPanels,minW,maxBtt,upperSS,upperPolarBtt,upperPolarST,lowDet,angularCells:N,radialModel:'globally twice integrated quintic acceleration and its endpoint balancing bubble',chunk};
 }
-
