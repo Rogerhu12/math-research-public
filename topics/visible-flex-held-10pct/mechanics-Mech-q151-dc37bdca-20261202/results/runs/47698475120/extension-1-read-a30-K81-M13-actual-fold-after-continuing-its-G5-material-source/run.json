@@ -1,0 +1,37 @@
+{
+  "attempt": "1",
+  "case": "read-a30-K81-M13-actual-fold-after-continuing-its-G5-material-source",
+  "job": {
+    "args": [
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--registration",
+      "parameters/read_a30_K81_M13_actual_local_fold_after_its_115th_G5_source_block_4f20805d.json",
+      "--sha256",
+      "7a6cf29836b3a11ab40d79b25084caaeef46eb34c220a97b2770ec12c0778ade"
+    ],
+    "name": "read-a30-K81-M13-actual-fold-after-continuing-its-G5-material-source",
+    "script": "read_a30_K81_M13_actual_local_fold_after_its_115th_G5_source_block_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1788, "sha256": "b233bf61a9908245d9fca4c1cd6d61f319aa4678439a9bba17d62ca04a26fe19"},
+    "actual_K81_M13_fold_after_G5_continuation.json": {"bytes": 21394, "sha256": "75f09f30ea01833b107f87a0b6f08cb6298ba3e4f825638309c903d18e7eb06a"},
+    "registered_blob_prefetch.json": {"bytes": 23076, "sha256": "e77cf7ca9e7d1b308a7275adbda45c22683ae8dc8d2610b8d19b88cc201c3d05"},
+    "registered_blob_prefetch_summary.json": {"bytes": 801, "sha256": "8660720e3c4045bf7b5569c467ac69114da70f1164121d4d576a4e749fa9cfd8"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "9b2431c599f4d7d1fef21d718e87b28c3e005e6eb3927f86cab41b2276203260",
+  "run_id": "47698475120",
+  "script_sha256": "0b5849748cc2b8633d9c0611a937539c8b872733a435d6081a978d23bc58fc12",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "ff2adc052cbe8e37d9001812a128ad24a852f17c"
+}
