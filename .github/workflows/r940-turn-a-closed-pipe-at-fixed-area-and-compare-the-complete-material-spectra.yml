@@ -1,0 +1,55 @@
+name: Turn the complete handle at fixed area and read the entire two-dimensional metric in common coordinates
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-turn-a-closed-pipe-at-fixed-area-and-compare-the-complete-material-spectra.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: changed-rolled-shells-and-polar-mode-fields
+          run-id: 47604080407
+          github-token: ${{ github.token }}
+          path: previous
+      - uses: actions/download-artifact@v4
+        with:
+          name: fresh-directional-changed-shell-and-the-complete-clamped-mode-pencil
+          run-id: 47605497468
+          github-token: ${{ github.token }}
+          path: exact
+      - name: Restore the original moving equations and the newly changed static exterior
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/ea7f808d6d117df6cac70e1ea7c794b946fdafd7/topics/visible-flex-new-mechanism/scripts/r940_match_the_inward_critical_slope_collar_across_a_real_nonaxisymmetric_elbow_to_the_regular_modes_of_a_complete_curved_nose.py" -o closed.py
+          test "$(git hash-object closed.py)" = "0088903a68cda17e313c760048a7acd26468bf70"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/a0488c5a3c86ffac5bce8230785924a73183bad9/topics/visible-flex-new-mechanism/scripts/r940_select_a_physically_inclined_end_of_a_closed_eccentric_elbow_against_registered_paths_and_the_joint_whole_tube_moment.py" -o inclined.py
+          test "$(git hash-object inclined.py)" = "c59095b7914081b277f834d88670938f6fa7dcf9"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/83d1f9796d9f5fe1773098f20562eee9e74bd4d1/topics/visible-flex-new-mechanism/scripts/r940_resolve_the_full_registered_hard_mark_width_only_after_every_saved_inward_collar_path_has_passed.py" -o marks.py
+          test "$(git hash-object marks.py)" = "6d8020238a2d5d4e7e6510f178224dcb5b0a373a"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/5f3c4a250b7787f0840f37e785ccc295c11a59bd/topics/visible-flex-new-mechanism/scripts/r940_redistribute_the_true_turn_of_a_complete_rolling_pipe_at_constant_material_area_and_develop_its_original_metric_on_each_actual_surface.py" -o whole.py
+          test "$(git hash-object whole.py)" = "0b7cab93aa7caa451591e2301361323600387c46"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/ea71d7daeb99c2fe9095a0f4d9d4068bc0ba5b99/topics/visible-flex-new-mechanism/computations/area-preserving-material-transport-on-the-new-turned-handle-20261206.json" -o inputs.json
+          test "$(git hash-object inputs.json)" = "20dd9338d961839ca12a616cbb777646a67c2856"
+          python -m py_compile *.py
+          python -m pip install --disable-pip-version-check numpy scipy
+      - name: Carry the actual hard markers and evaluate distinct two-ended operators
+        run: python -u whole.py inputs.json previous exact results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: constant-area-elbow-physical-pose-and-complete-material-tensors
+          path: results
+          if-no-files-found: warn
+          retention-days: 45
