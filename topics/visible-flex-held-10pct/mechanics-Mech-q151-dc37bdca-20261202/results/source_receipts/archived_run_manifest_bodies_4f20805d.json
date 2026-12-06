@@ -8285,6 +8285,14 @@
       "producer_script": "read_four_held_paths_from_their_253a_archived_equilibria_4f20805d.py"
     },
     {
+      "path": "results/runs/47651965168/extension-1-H010-zero-eighth-actual-control-in-the-intermediate-material-space/run.json",
+      "bytes": 14499,
+      "sha256": "f34792cd85a63fc8e5d7721612359f1743febeda957cadd17f7dd602c31bb3ac",
+      "git_blob": "688f01ab927d46abbffe33512c09408d3a903cd4",
+      "source_commit": "e625dc3f537998767e256b13987104e55c6aaa46",
+      "producer_script": "amplitude_H010_fixed_zero_eighth_control_between_measured_material_fields_4f20805d.py"
+    },
+    {
       "path": "results/runs/47651965168/extension-1-a30-K81-M13-added-work-on-actual-M11-well-and-saddle/run.json",
       "bytes": 9476,
       "sha256": "809f9898bbf62681714100f66e54feb3c04b3c7eea240444169e8ec20881172e",
