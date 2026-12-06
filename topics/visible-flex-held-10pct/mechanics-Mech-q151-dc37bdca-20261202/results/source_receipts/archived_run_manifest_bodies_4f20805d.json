@@ -5253,6 +5253,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47435091859/extension-46-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "386d0d1ad34a943d32109fb037052ce7ef67a13d98e99cf9cec840c68c163ca8",
+      "git_blob": "101252a78e09e09d3f89632b107ca9722d022155",
+      "source_commit": "0e241c86d375a02fcd84479e51a337a22ea6e037",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47435091859/extension-5-rules-refresh/run.json",
       "bytes": 1428,
       "sha256": "8e1dba51a696f6da250624fbf24d4f4e568e0550d41850c31b0e815ed8d5532d",
@@ -7099,6 +7107,14 @@
       "git_blob": "27e6909863312dbb5fb2145a03f8d14b18a1764d",
       "source_commit": "7e21a81a98e32528e27eeb28a4d3b01801e2fbb7",
       "producer_script": "fold_a30_K81_M11_connected_pair_from_actual_added_work_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47577725236/extension-1-a30-K81-coupled-fold-from-three-accepted-G3-and-current-fourth-block50/run.json",
+      "bytes": 566201,
+      "sha256": "cf1cb2c52eec1c867bcdff6591e5e258d5cb1449158b943a6a6feeb8fbc3530d",
+      "git_blob": "81fc421be0cc5bfbb7a65e591329bce16f9762fb",
+      "source_commit": "0e241c86d375a02fcd84479e51a337a22ea6e037",
+      "producer_script": "fold_a30_K81_three_actual_centers_and_fourth_50_source_4f20805d.py"
     },
     {
       "path": "results/runs/47577725236/extension-1-a45-M11-local-fold-101-wall-from-original-connected-center/run.json",
