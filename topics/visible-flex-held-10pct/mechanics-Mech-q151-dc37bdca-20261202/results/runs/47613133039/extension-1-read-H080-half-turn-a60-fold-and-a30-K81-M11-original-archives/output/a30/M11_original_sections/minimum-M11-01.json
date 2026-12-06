@@ -1,0 +1,56 @@
+{
+  "source_cursors": {
+    "points/minimum-M11-01/G3/states/blocks/full_section/index.json": {
+      "member": "points/minimum-M11-01/G3/states/blocks/full_section/index.json",
+      "sha256": "00c8072531686cf4b65de46a46351b1fb093453a3ded8a8af851cf8b8dbcba71",
+      "completed": 328,
+      "total": 328,
+      "contract": "49b621c42d460494ebe059f6401ceb2b9db7afdf42ed109b7f091b6b53091586"
+    },
+    "points/minimum-M11-01/G5/states/blocks/full_section/index.json": {
+      "member": "points/minimum-M11-01/G5/states/blocks/full_section/index.json",
+      "sha256": "44e04d4df4d46d21e78f423f651a8c5f89ccb2dc7457b358c70a00de9407bedb",
+      "completed": 556,
+      "total": 556,
+      "contract": "8d6d902cd7824ba72892c01f82f975ae0502897d696bbd03693a094fefc3bb50"
+    }
+  },
+  "latest_states": {
+    "points/minimum-M11-01/G3/progress.json": {
+      "member": "points/minimum-M11-01/G3/states/c4cf8333e36ff13477cd423038c6ab9a75c24ca995e2938ce5867401f38ac03a.npz",
+      "progress_sha256": "ad071f89f60ad9deb8f354a2ba0caa7786f52488acd4bc633a8af8403224d912",
+      "checkpoint_sha256": "c4cf8333e36ff13477cd423038c6ab9a75c24ca995e2938ce5867401f38ac03a",
+      "x_sha256": "243b982470f6404777c98d2cf33d4f83e69eba5f4d3d9587cd0cd34c6ddb0046",
+      "C_mm": 7.750538290649112,
+      "h_mm": 0.00365,
+      "order": 3,
+      "status": "solved",
+      "parent": {
+        "C_mm": 6.76198212952455,
+        "incoming_h_mm": 0.00365,
+        "predicted_C_mm": 7.750538290649112,
+        "state": "points/same_middle_M11/G5/states/20d24e9cc52211846deb51ab62cef3f2c6b4a08f22997d714be1d5c0ee2ba028.npz",
+        "state_sha256": "20d24e9cc52211846deb51ab62cef3f2c6b4a08f22997d714be1d5c0ee2ba028",
+        "x_sha256": "06dcd8a64db2a2a4b54a3557f670591020c8e25b3b4ce2c2a8bdb8de80df9374"
+      }
+    },
+    "points/minimum-M11-01/G5/progress.json": {
+      "member": "points/minimum-M11-01/G5/states/269fecd172473911085d0532ee0a724da734721ea75928171573b905ef29a9c5.npz",
+      "progress_sha256": "9d1a15499fbcab30e7dc28675cfda5f81fb6b7d79f70633ccb8fd4aeb8454675",
+      "checkpoint_sha256": "269fecd172473911085d0532ee0a724da734721ea75928171573b905ef29a9c5",
+      "x_sha256": "243b982470f6404777c98d2cf33d4f83e69eba5f4d3d9587cd0cd34c6ddb0046",
+      "C_mm": 7.750538290649112,
+      "h_mm": 0.00365,
+      "order": 5,
+      "status": "solved",
+      "parent": {
+        "C_mm": 7.750538290649112,
+        "incoming_h_mm": 0.00365,
+        "predicted_C_mm": 7.750538290649112,
+        "state": "points/minimum-M11-01/G3/states/c4cf8333e36ff13477cd423038c6ab9a75c24ca995e2938ce5867401f38ac03a.npz",
+        "state_sha256": "c4cf8333e36ff13477cd423038c6ab9a75c24ca995e2938ce5867401f38ac03a",
+        "x_sha256": "243b982470f6404777c98d2cf33d4f83e69eba5f4d3d9587cd0cd34c6ddb0046"
+      }
+    }
+  }
+}

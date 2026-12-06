@@ -1,0 +1,56 @@
+{
+  "source_cursors": {
+    "points/minimum-M11-02/G3/states/blocks/full_section/index.json": {
+      "member": "points/minimum-M11-02/G3/states/blocks/full_section/index.json",
+      "sha256": "f2dd7bb6cba0be43b2eb7059edeb63fd06775ac91e47cb15fd56a074ab1fea58",
+      "completed": 328,
+      "total": 328,
+      "contract": "6773afbbed531334574a36c25b3dac1b8ce77fcb2fb0cf14b1df8a858a501548"
+    },
+    "points/minimum-M11-02/G5/states/blocks/full_section/index.json": {
+      "member": "points/minimum-M11-02/G5/states/blocks/full_section/index.json",
+      "sha256": "c0ce63c66dce4cc7b98e0c706d8887c437b7c68c218d5076defbe8408ae12058",
+      "completed": 62,
+      "total": 556,
+      "contract": "5d316d71bea6950d8f7d60dc9297d0c376de8ea71129ca005cc100358f774fd3"
+    }
+  },
+  "latest_states": {
+    "points/minimum-M11-02/G3/progress.json": {
+      "member": "points/minimum-M11-02/G3/states/297b78c8660f72bbc726e35c9a334407819b7f4de93da9f650aec2ad00cc757e.npz",
+      "progress_sha256": "a58cc59ec634923c6c53fa315f5d97df749cde50a5d9dceeb15a5f6927117ff8",
+      "checkpoint_sha256": "297b78c8660f72bbc726e35c9a334407819b7f4de93da9f650aec2ad00cc757e",
+      "x_sha256": "45e59d4b20afdc78eb4619443c6dad57f0d43791de34df56a46dacbb4add103c",
+      "C_mm": 7.256260210086831,
+      "h_mm": 0.00365,
+      "order": 3,
+      "status": "solved",
+      "parent": {
+        "C_mm": 7.750538290649112,
+        "incoming_h_mm": 0.00365,
+        "predicted_C_mm": 7.256260210086831,
+        "state": "points/minimum-M11-01/G5/states/269fecd172473911085d0532ee0a724da734721ea75928171573b905ef29a9c5.npz",
+        "state_sha256": "269fecd172473911085d0532ee0a724da734721ea75928171573b905ef29a9c5",
+        "x_sha256": "243b982470f6404777c98d2cf33d4f83e69eba5f4d3d9587cd0cd34c6ddb0046"
+      }
+    },
+    "points/minimum-M11-02/G5/progress.json": {
+      "member": "points/minimum-M11-02/G5/states/b8eceafd416333015138df077e4f520d2018d209704b9e941a7404082dbbec7c.npz",
+      "progress_sha256": "68776c4fea1968cf3153e76f192ab0e98260f38fcb354d80f0e0bd177be60b92",
+      "checkpoint_sha256": "b8eceafd416333015138df077e4f520d2018d209704b9e941a7404082dbbec7c",
+      "x_sha256": "45e59d4b20afdc78eb4619443c6dad57f0d43791de34df56a46dacbb4add103c",
+      "C_mm": 7.256260210086831,
+      "h_mm": 0.00365,
+      "order": 5,
+      "status": "assembling_source_section",
+      "parent": {
+        "C_mm": 7.256260210086831,
+        "incoming_h_mm": 0.00365,
+        "predicted_C_mm": 7.256260210086831,
+        "state": "points/minimum-M11-02/G3/states/297b78c8660f72bbc726e35c9a334407819b7f4de93da9f650aec2ad00cc757e.npz",
+        "state_sha256": "297b78c8660f72bbc726e35c9a334407819b7f4de93da9f650aec2ad00cc757e",
+        "x_sha256": "45e59d4b20afdc78eb4619443c6dad57f0d43791de34df56a46dacbb4add103c"
+      }
+    }
+  }
+}

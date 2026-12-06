@@ -1,0 +1,219 @@
+{
+  "owners": {
+    "contact-H060-soft-free-from-16-received-actual-states-through-first-return": {
+      "h_mm": 0.6,
+      "centers_sha256": "199206a9b277781fe47ce69c11b8f6d19ed13c2363f71bb82dcd522984754df1",
+      "source": {
+        "path": "parameters/contact_H060_soft_free_211_actual_first_return_4f20805d.json",
+        "sha256": "fdff703ba512d6c8810f6a334c5da84bb6f55e207b7915d21898a4a7b0851ef2",
+        "commit": "7292920f73fff8b9999dbd0751e2939a747d70af"
+      }
+    },
+    "contact-H040-soft-sync-from-13-received-actual-states-through-first-return": {
+      "h_mm": 0.4,
+      "centers_sha256": "d2df85f01550b3f3ef6d4d1021d526410b5bdef333108c8922fb769138a1d0f5",
+      "source": {
+        "path": "parameters/contact_H040_soft_sync_211_actual_first_return_4f20805d.json",
+        "sha256": "8de40370f3ecec6f2144895257b9dd2e9d99dfb3d6ea235cfba81297514aa9a1",
+        "commit": "7292920f73fff8b9999dbd0751e2939a747d70af"
+      }
+    },
+    "contact-H060-soft-sync-from-75-to-first-return": {
+      "h_mm": 0.6,
+      "centers_sha256": "199206a9b277781fe47ce69c11b8f6d19ed13c2363f71bb82dcd522984754df1",
+      "source": {
+        "path": "parameters/contact_H060_soft_sync_219_actual_first_return_4f20805d.json",
+        "sha256": "4dafdbca1ba7eb748ccc63c5e4a307133e7f9d62285fd166a411d986b8edf74d",
+        "commit": "ac3e4b463056e566170bf967a5deaec2b17ed9b3"
+      }
+    },
+    "contact-H080-fixed-free-from-55-to-first-return": {
+      "h_mm": 0.8,
+      "centers_sha256": "034f266c212f344c47fa41b5f18aa89998e647c73f2ba7cec94049841bbbf064",
+      "source": {
+        "path": "parameters/contact_H080_fixed_free_219_actual_first_return_4f20805d.json",
+        "sha256": "00a98192420af7edc569a698500e25afb936d5c279697148c8309ac860c52776",
+        "commit": "ac3e4b463056e566170bf967a5deaec2b17ed9b3"
+      }
+    },
+    "contact-H020-soft-sync-measured-55-and-next-field-to-first-return": {
+      "h_mm": 0.2,
+      "centers_sha256": "c8f92a0969a7e004107510bb964b3943068d207fd9f63cb8e59b5c4ef831b4f9",
+      "source": {
+        "path": "parameters/contact_H020_soft_sync_220_actual_first_return_4f20805d.json",
+        "sha256": "a4df133fdb3fcd5db7f294c144068d2fba9205f20bdc73c42c369755e3aad79c",
+        "commit": "f3f13a141a5ef6e964c795845823e866e05bbe86"
+      }
+    },
+    "contact-H080-soft-free-measured-100-and-next-field-to-first-return": {
+      "h_mm": 0.8,
+      "centers_sha256": "034f266c212f344c47fa41b5f18aa89998e647c73f2ba7cec94049841bbbf064",
+      "source": {
+        "path": "parameters/contact_H080_soft_free_220_actual_first_return_4f20805d.json",
+        "sha256": "c659c002b59796d739f261c891ed95d3f64456b3591cb0b9728ae20aa647aec0",
+        "commit": "f3f13a141a5ef6e964c795845823e866e05bbe86"
+      }
+    },
+    "contact-H040-fixed-free-from-70-to-first-return": {
+      "h_mm": 0.4,
+      "centers_sha256": "d2df85f01550b3f3ef6d4d1021d526410b5bdef333108c8922fb769138a1d0f5",
+      "source": {
+        "path": "parameters/contact_H040_fixed_free_221_actual_first_return_4f20805d.json",
+        "sha256": "6db2c5ff6f04ea2feab7626835bc89d2302f7c857156cdd68d23419834668433",
+        "commit": "c9370b385086e7d737774efbeed88ab73cb0da73"
+      }
+    },
+    "contact-H080-soft-sync-from-signed-221-archive-to-first-return": {
+      "h_mm": 0.8,
+      "centers_sha256": "034f266c212f344c47fa41b5f18aa89998e647c73f2ba7cec94049841bbbf064",
+      "source": {
+        "path": "parameters/contact_H080_soft_sync_221_signed_archive_to_first_return_4f20805d.json",
+        "sha256": "bc8b8f6fddef4ae841760f16767661da2bb3d09ca5c5e784ce82db0c0f5910ca",
+        "commit": "c9370b385086e7d737774efbeed88ab73cb0da73"
+      }
+    },
+    "contact-H020-fixed-free-from-65-to-first-return": {
+      "h_mm": 0.2,
+      "centers_sha256": "c8f92a0969a7e004107510bb964b3943068d207fd9f63cb8e59b5c4ef831b4f9",
+      "source": {
+        "path": "parameters/contact_H020_fixed_free_222_actual_first_return_4f20805d.json",
+        "sha256": "f2976e9b1c3273b724eabb577c90d2c3b50046c1c02892213d58d3a275e2a202",
+        "commit": "92e6a5a6dbdebaf05e113211e99bacd4cbbcf8ff"
+      }
+    },
+    "contact-H020-soft-free-from-signed-222-archive-to-first-return": {
+      "h_mm": 0.2,
+      "centers_sha256": "c8f92a0969a7e004107510bb964b3943068d207fd9f63cb8e59b5c4ef831b4f9",
+      "source": {
+        "path": "parameters/contact_H020_soft_free_222_signed_archive_to_first_return_4f20805d.json",
+        "sha256": "899b2fde44bf2cf4c68c88ea57aa930e2fe85757f61aa08f6d019ca71943675b",
+        "commit": "92e6a5a6dbdebaf05e113211e99bacd4cbbcf8ff"
+      }
+    },
+    "contact-H080-fixed-sync-from-signed-222-archive-to-first-return": {
+      "h_mm": 0.8,
+      "centers_sha256": "034f266c212f344c47fa41b5f18aa89998e647c73f2ba7cec94049841bbbf064",
+      "source": {
+        "path": "parameters/contact_H080_fixed_sync_222_signed_archive_to_first_return_4f20805d.json",
+        "sha256": "0f1087ac19a93733ff17e9cc24f9671ccf771dbca51c2d3999977eb136c2eab5",
+        "commit": "f92aa5cd85ea4058dee74a857f81dab0d9406493"
+      }
+    },
+    "contact-H040-soft-free-from-actual-223-archive-to-first-return": {
+      "h_mm": 0.4,
+      "centers_sha256": "d2df85f01550b3f3ef6d4d1021d526410b5bdef333108c8922fb769138a1d0f5",
+      "source": {
+        "path": "parameters/contact_H040_soft_free_223_signed_actual_archive_to_first_return_4f20805d.json",
+        "sha256": "7c85c1c28dd3723f734b6c0ad7adc0c0ea3c42f557f78666dc2a88a4449751e5",
+        "commit": "6525aad02042abbc3ec2083feb5519edaab81050"
+      }
+    },
+    "contact-H020-fixed-sync-from-actual-223-archive-to-first-return": {
+      "h_mm": 0.2,
+      "centers_sha256": "c8f92a0969a7e004107510bb964b3943068d207fd9f63cb8e59b5c4ef831b4f9",
+      "source": {
+        "path": "parameters/contact_H020_fixed_sync_223_signed_actual_archive_to_first_return_4f20805d.json",
+        "sha256": "c0bad382dffeffa9afd592ec079ef304719966bba336071e446634d08284da7d",
+        "commit": "6525aad02042abbc3ec2083feb5519edaab81050"
+      }
+    },
+    "contact-H040-fixed-sync-from-actual-223-archive-to-first-return": {
+      "h_mm": 0.4,
+      "centers_sha256": "d2df85f01550b3f3ef6d4d1021d526410b5bdef333108c8922fb769138a1d0f5",
+      "source": {
+        "path": "parameters/contact_H040_fixed_sync_223_signed_actual_archive_to_first_return_4f20805d.json",
+        "sha256": "52a0593772814bd8810477b2f13c509dea534d6667e133f8206d201b1d8700ea",
+        "commit": "6525aad02042abbc3ec2083feb5519edaab81050"
+      }
+    },
+    "contact-H060-fixed-sync-from-actual-223-archive-to-first-return": {
+      "h_mm": 0.6,
+      "centers_sha256": "199206a9b277781fe47ce69c11b8f6d19ed13c2363f71bb82dcd522984754df1",
+      "source": {
+        "path": "parameters/contact_H060_fixed_sync_223_signed_actual_archive_to_first_return_4f20805d.json",
+        "sha256": "cdfbc095aa843489bd0f8f156ca3d25a75fd02f16443042e8d8ce38c5cde8c24",
+        "commit": "6525aad02042abbc3ec2083feb5519edaab81050"
+      }
+    },
+    "contact-H060-fixed-free-from-last-actual-4131-state-through-first-return": {
+      "h_mm": 0.6,
+      "centers_sha256": "199206a9b277781fe47ce69c11b8f6d19ed13c2363f71bb82dcd522984754df1",
+      "source": {
+        "path": "parameters/contact_H060_4131_continue_from_signed_latest_measured_history_4f20805d.json",
+        "sha256": "1fd8ee50b1d1ed90928ae0bd13e603efc6172e403feee971465c95fb2d76f75a",
+        "commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca"
+      }
+    }
+  },
+  "centers": [
+    {
+      "h_mm": 0.2,
+      "centers_mm": [
+        [
+          5.3141859519400926e-15,
+          61.89361115056327,
+          0
+        ],
+        [
+          -1.59547952822478e-14,
+          -61.89361115056327,
+          0
+        ]
+      ],
+      "float64_le_sha256": "c8f92a0969a7e004107510bb964b3943068d207fd9f63cb8e59b5c4ef831b4f9",
+      "center_swap_error_mm": 1.0640609330307708e-14
+    },
+    {
+      "h_mm": 0.4,
+      "centers_mm": [
+        [
+          5.320309185935829e-15,
+          61.99361115056327,
+          0
+        ],
+        [
+          -1.597316498423501e-14,
+          -61.99361115056327,
+          0
+        ]
+      ],
+      "float64_le_sha256": "d2df85f01550b3f3ef6d4d1021d526410b5bdef333108c8922fb769138a1d0f5",
+      "center_swap_error_mm": 1.0652855798299182e-14
+    },
+    {
+      "h_mm": 0.6,
+      "centers_mm": [
+        [
+          5.326432419931566e-15,
+          62.09361115056326,
+          0
+        ],
+        [
+          -1.5991534686222224e-14,
+          -62.09361115056326,
+          0
+        ]
+      ],
+      "float64_le_sha256": "199206a9b277781fe47ce69c11b8f6d19ed13c2363f71bb82dcd522984754df1",
+      "center_swap_error_mm": 1.0665102266290658e-14
+    },
+    {
+      "h_mm": 0.8,
+      "centers_mm": [
+        [
+          5.332555653927302e-15,
+          62.193611150563264,
+          0
+        ],
+        [
+          -1.6009904388209433e-14,
+          -62.193611150563264,
+          0
+        ]
+      ],
+      "float64_le_sha256": "034f266c212f344c47fa41b5f18aa89998e647c73f2ba7cec94049841bbbf064",
+      "center_swap_error_mm": 1.067734873428213e-14
+    }
+  ],
+  "new_history_nodes": 0
+}

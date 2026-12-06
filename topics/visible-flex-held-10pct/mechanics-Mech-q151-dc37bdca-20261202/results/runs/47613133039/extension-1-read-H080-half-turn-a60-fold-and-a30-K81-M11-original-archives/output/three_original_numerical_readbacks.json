@@ -1,0 +1,26 @@
+{
+  "H080_halfturn": {
+    "member": "H080_halfturn/original_half_turn_comparison_receipt.json",
+    "bytes": 1022,
+    "sha256": "d53afc3a6a6d5e92b56a39f69a41c4c8aa399469b8cadfb59529f7f4ca5b07e9",
+    "status": null,
+    "archive_id": 15970258813,
+    "archive_sha256": "ebf53e729603b0b2435050abebb497318e5728dd70a6513c021958b4c7c8a69d"
+  },
+  "a60": {
+    "member": "a60/a60_actual_affine_fold_after_six_measured_G3_sections.json",
+    "bytes": 28451,
+    "sha256": "16eb1906ee8364da95e8a671e64ea28a9ab785cf47bc27fc9f86a77e053864e3",
+    "status": "two_source_local_fold_candidates",
+    "archive_id": 15966524030,
+    "archive_sha256": "930da522ee57c0239f63edd71580bdc9d746372a145e8028c68080cc3c9be051"
+  },
+  "a30": {
+    "member": "a30/actual_a30_K81_M11_pair_and_source_cursors.json",
+    "bytes": 5119,
+    "sha256": "96cace2319a9953b9e41b7e44c2af4180dfc6420763af469f47689e87f97ea52",
+    "status": null,
+    "archive_id": 15970572396,
+    "archive_sha256": "eaee6e3bd747bce54ed0f77bb3cfa1adf4c92dfd4c6f3121e094afdd02b02b0e"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "source": {
+    "run_id": 47606232291,
+    "source_commit": "5d122a26835776d5b2b946e8cf2bcd0ab100d497",
+    "job_id": 145949295427,
+    "archive_id": 15970258813,
+    "archive_bytes": 5821665,
+    "archive_sha256": "ebf53e729603b0b2435050abebb497318e5728dd70a6513c021958b4c7c8a69d"
+  },
+  "original_outputs": {
+    "held_half_turn_registered_sources.json": {
+      "bytes": 9053,
+      "sha256": "33eeb81cc22b0a60fbd76936df35639e2c9eb27837c07ba7c06ea66486b0b6e4"
+    },
+    "actual_half_turn_contact_replay.json": {
+      "bytes": 12039,
+      "sha256": "d8b9f868ae2871bcf974239c33141e0791ecfa1ffa945486b3c0e1d421b03f99"
+    }
+  },
+  "fixture": {
+    "path": "results/contact_H080_soft_sync_206_accepted_first_return_prefix_4f20805d.json",
+    "sha256": "6b0c6cb70b13bea6e10c240ae41d0bdc03ef67a2241c62eba9b9d43b730bb0f3",
+    "commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca"
+  },
+  "measured_indices": [
+    14,
+    16,
+    18
+  ],
+  "new_history_nodes": 0,
+  "new_equilibria": 0,
+  "new_source_integrations": 0
+}
