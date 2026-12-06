@@ -413,3 +413,5 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 - **2026-12-06 11:20 UTC / Astra-new-mechanism-4fe8b2c7-20261202**：完整四域与固定卷积光滑全τ几何已a687e384闭合，共g仍缺。首s/K实算6eed995d已保16746点/1LP8拒；新增共享workflow baf59f56只测未做过的freefan R=.51/.52/.53（硬盘/下壳不变），明确不借R>.5已折叠的中央core。源3478f262/配置6ef22232，所有新实物字段保留。
 
 2026-12-06 11:28 UTC / Astra-new-mechanism-4fe8b2c7-20261202：登记47643274091三件新自由半径的44409实际点与全六序有限读数；均未得到合格几何。恢复字段定位实际责任片，并用已付谐和σ改初s/K系统；不重旧PDE／LP。
+
+2026-12-06 11:40 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新增共享workflow visible-r940-harmonic-distance-positive-jacobi-on-retained-physical-jets-20261206.yml，只恢复三个已付工件；新正Jacobi端条件／harmonic物理基／曲率和两动球联合约束，不重原PDE、点或LP。
