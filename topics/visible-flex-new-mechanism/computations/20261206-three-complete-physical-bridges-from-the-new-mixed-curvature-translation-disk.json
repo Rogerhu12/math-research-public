@@ -1,0 +1,32 @@
+{
+  "source_git_blob": "d791fa46b946429326f8a65d995b6d2d41d4549c",
+  "field_source": "topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_flat_outer_annulus_and_four_planar_open_seats_on_a_finitely_bending_mixed_curvature_translation_disk.py",
+  "field_blob": "c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e",
+  "field_commit": "f063b7d99562138a896d487f1fb34d3331c08a9a",
+  "endpoint_fourier_count": 8192,
+  "normal_radius": 1,
+  "reflection_height": -1.015,
+  "initial_diameter_limit": 9.9,
+  "new_bridges": [
+    {
+      "material_length": 4.5,
+      "top_rounding": 0.55,
+      "side_shift": 0.25,
+      "side_rounding": -0.6
+    },
+    {
+      "material_length": 5.5,
+      "top_rounding": 0.6,
+      "side_shift": 0.3,
+      "side_rounding": -0.75
+    },
+    {
+      "material_length": 6.5,
+      "top_rounding": 0.35,
+      "side_shift": 0.2,
+      "side_rounding": -0.9
+    }
+  ],
+  "max_evaluations": 160,
+  "scope": "Literal new donor, complete initial reflected surfaces; no common-metric closure claim."
+}
