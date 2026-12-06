@@ -1,0 +1,30 @@
+{
+  "source_git_blob": "34d315cc7ef05988981072402536fc8845a43191",
+  "meridian_import": "8ea1c0b8e4a5f0c6e9b650a0e1f4440971bf3164",
+  "width": 0.018,
+  "core_depth": 8,
+  "meridian_intervals": 4096,
+  "shapes": [
+    {
+      "tau": 1.7259545484170484,
+      "aspect": 0.68,
+      "seam": 0.42763189321210054,
+      "bulge": -0.18,
+      "skew": 0
+    },
+    {
+      "tau": 1.6227766254655478,
+      "aspect": 0.68,
+      "seam": 0.45831668865322034,
+      "bulge": -0.45,
+      "skew": 0
+    },
+    {
+      "tau": 1.5727236884449778,
+      "aspect": 0.72,
+      "seam": 0.44972636233747915,
+      "bulge": -0.33,
+      "skew": -1
+    }
+  ]
+}
