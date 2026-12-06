@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R2003：固定五处排除原 Eisenstein 立方的全部五模十二支**：[R2003](results/R2003-fixed-five-adic-trace-excludes-the-entire-original-Eisenstein-cubic-five-mod-twelve-branch.md)：真实K=Q√−3、J∈Q³、p>37时无条件p11mod12，覆盖j̄0及任意原分母。Lemos排真子群后原三线射影像恰D8，R1927把B=t²+12t+144的平方类迫为3，故真实模三Cartan商域为Q(i)。固定五处同一个好二扭的真整数迹被p整除而模三非零，与Hasse矛盾。合R2001，非零余类仍只许p23mod24；十一模十二的其余点、非立方J及变化K尚未排。
+
 - **R2002：原负权四的两歧 Frobenius 与全 p 指定九类门**：[R2002](results/R2002-original-negative-weight-four-ramified-Frobenius-and-specified-nine-class-obstructions.md)：p23mod24且h(−p)三素时，六次普通三类循环及两指定歧素Frobenius精确判低点Q₃自由坐标三可除；给两个独立于标记比例的负中央非零条件。进一步对全部p11mod12，负中央零迫C·D·R或C·F·R去2、3类群剥除基域类后具有t倍率7的九商；两商都被三杀即原负值非零。真整局部挠、Flach有限商及常系数corestr均已核。应用仍限R1912原浅析取；不将自动三属类或通过九门当中央零。
 
 - **R2001：全部原非零立方剩余只允许 p≡23 mod24**：[R2001](results/R2001-two-CM-mark-pairs-force-the-original-nonzero-cubic-prime-to-23-mod-24.md)：真实 K=Q(ζ₃)、J∈Q³、v_p(J)=0、p>37 时，无有限例外地 p≡23 mod24。Gaussian 真三标记12与66的完整p线零圈排5mod12；−8锚20及其真实二下行标记把11mod24压到120个固定二次数范数，九个候选素数上全部16个剩余j的实际迹非零，故全被原超奇性排除。允许任意原分母；仍留j̄0、23mod24、非立方J与变化K。
