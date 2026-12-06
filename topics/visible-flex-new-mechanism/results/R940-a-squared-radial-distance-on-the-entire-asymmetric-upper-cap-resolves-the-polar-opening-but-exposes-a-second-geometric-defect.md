@@ -1,0 +1,31 @@
+# A squared radial distance on the entire asymmetric upper cap resolves the polar opening but exposes a second geometric defect
+
+The initial metric in all the material charts is the original $d=.18$ stadium sphere with the asymmetric plane cut. The true supporting normal and the original angular material origin are retained. The two near phases use the selected low-frequency nonplanar waists with four fixed marks. At $.95$ the input is the saved original 2048-angle terminal belt, shifted by $.32$ in material arclength. The complete upper return and cap are tested together. Their central inverses supply the lower pieces.
+
+For $f=|Y|^2/2$, the exact problem has $w^2=2f-|df|_g^2>0$ and $b=(\nabla^2_gf-g)/w$. The physical frame-curvature density per unit area is $(\sqrt{2f}/w)|\det_g b-K_g|$. A regular single-valued world position also requires actual frame compatibility, hard two-jet matching and agreement at the pole. The implementation consumes the saved reference Cartesian two-jets, cap transition roots and regular polar chart and optimizes the scalar field in the same material coordinates.
+
+[Exact scalar equation, physical development and whole normal tube](R940-one-squared-radial-distance-controls-the-whole-common-metric-development-and-the-global-normal-tube.md)
+
+## The positive small-phase initialization
+
+At $\tau=.025$, eight accepted scalar steps reduced the sampled maximum physical frame-curvature density from $1.10291414$ to $.32860675$. The maximum virtual principal curvature was $1.11248497$. On the 384-angle independent layout the truly developed return had relative Gram error $.02576796$ and maximum absolute curvature $1.08163620$. The separate Cartesian polar graph had relative Gram error $1.78\times10^{-7}$, but the rays coming from the hard boundary reached the same material pole at different positions. The spread from its chosen physical position reached $.28370665$ and the rotations differed by up to $.06950203$ radians. The uncorrected upper ray chart consequently failed both Gram and curvature by large factors. The finite two-sided rolling balls also intersected. This calculation has one actual geometric pole failure even though the virtual shape operator is finite throughout.
+
+Run 47705046126, job 146257547819, stored both layouts in artifact 16010672907, 32,891,177 bytes, SHA-256 `56e1bd8f09a8f8f7b99cc6f1f1a3592d19e38bab17d084cb4fed112d9973bca6`. The $.10$ and $.95$ jobs encountered $w^2<0$ in the original extension of the boundary scalar before their first nonlinear step.
+
+[Full scalar solver and independent Cartesian polar graph](../scripts/r940_solve_the_single_squared_radial_distance_equation_and_develop_the_true_return_and_both_upper_cap_charts.py)
+
+## One common polar frame and its physical price
+
+Denote by $P(s)$ the actual rotation obtained by continuing each upper ray to the pole and let $R_*=P(0)$. The measured rotations are within one logarithm chart. Multiply the incoming position by $\exp(\chi\log(R_*P(s)^T))$ on the left. The cutoff $\chi$ is identically zero near the hard waist and identically one near the true pole. The original upper polar graph is a circular cylinder in this neighborhood. Material rays there follow straight lines in its regular $(x,z)$ coordinates, because the parallel offset multiplies the core $x$ by a fixed factor and leaves the core $z$ unchanged. The transformed rays therefore coincide in the continuum with development from the single polar frame. A Cartesian radial graph and a smooth annular cutoff enforce the actual common position in the numerical reconstruction.
+
+Run 47705587215 compared the two cuts $.35< (X_0)_y<4.20$ and $.40<(X_0)_y<3.18$. They use only the two saved previous developments and a new short integration in the regular polar chart. Both fine reconstructions agree with the common Cartesian position to $1.03\times10^{-12}$ on 648 overlap points. The return–cap seam mismatch is below $6.64\times10^{-14}$. Their respective true upper Gram errors are $2874.005$ and $3941.273$ and their true maximum absolute curvatures exceed $9.68\times10^6$ and $4.37\times10^4$. The worst Gram site is close to $(-4.29965,1.93743,.00333)$, outside the polar neighborhood. For the wider cutoff the outer and inner finite ball gaps are $-.61174$ and $-.61672$. These two globally joined positions repair the polar identification and fail the geometric budgets elsewhere.
+
+Job 146259271286, artifact 16010882177, 65,685,291 bytes, SHA-256 `d3b2cd77407baf2d0ed34dffd0e36465cb2114b004d0b91a565bcc32cc738f85`.
+
+[Physical polar-frame correction and actual six-jets](../scripts/r940_close_the_actual_spherical_holonomy_on_the_saved_strongcut_development_and_join_its_whole_regular_pole_chart.py)
+
+## The two larger phases need a different initial scalar extension
+
+With $\rho=.955$, the variable $\psi=\sqrt{2f-\rho^2}$ turns $w\ge\rho$ into $|d\psi|_g\le1$. Run 47705993621 retained the true hard zero-, first- and second-order data for $\psi$. It carried the angular value difference through the complete return before reducing its amplitude in physical cap height. Sixteen successive cone exchanges read the real material samples and adjusted 130 smooth ambient basis functions and four affine terms. The largest initial values of $|d\psi|_g-.99997$ exceeded 142 at $.10$ and 591 at $.95$. They occur in the same narrow cap region where the polar-frame correction found its large strain. The final coefficient vectors still violate the support or positivity constraints, so the larger two phases never entered a valid Darboux development. Artifacts 16010263999 and 16011555489 contain the actual coefficients and exchanged sites. This excludes those trial fields only.
+
+[Exact Lipschitz extension and its hard-jet conditions](R940-the-complete-radial-support-constraint-is-a-lipschitz-extension-problem-with-exact-hard-jets-and-a-strictly-feasible-initial-family.md) · [Two real support exchanges on every sampled piece](../scripts/r940_initialize_the_complete_strongcut_squared_distance_by_a_true_unit_lipschitz_field_and_an_active_second_order_cone_solve.py)
