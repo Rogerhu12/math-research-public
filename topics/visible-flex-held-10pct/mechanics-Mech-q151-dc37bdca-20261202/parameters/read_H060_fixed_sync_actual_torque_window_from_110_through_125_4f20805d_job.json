@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-fixed-sync-279-actual-torque-window-and-stop",
+  "script": "read_H060_fixed_sync_actual_torque_window_from_110_through_125_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_fixed_sync_actual_torque_window_from_110_through_125_4f20805d.json",
+    "--plan-sha256",
+    "b94e2f23734100ba41393da83df1238b5f3c144ef7ce90e2d59b9ed3789817c3",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

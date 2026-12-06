@@ -1,0 +1,49 @@
+{
+  "source_commit": "537e4f98df5ed37526d00bce1a2a1ba19112581b",
+  "published_loads": [
+    "results/source_receipts/sixteen_grip_load_bounds_with_actual_572_controls_4f20805d.json",
+    "332e960443984438b20030d028dc5d4ef94b6b6c578b51b0334defe0d6793029"
+  ],
+  "operators": {
+    "scripts/read_compact_H080_and_H060_completed_path_receipts_from_256_4f20805d.py": "c090418b785dfe9e538a229ff9e56c7f9e39d5c2fc6410c3026cb0aa3b60d1e1",
+    "scripts/read_H080_actual_held_path_short_archive_and_H060_high_order_continuation_4f20805d.py": "c419e717768d93e058b484346840069802e7c0fdc4ff84f221764bec561cab65",
+    "scripts/read_H080_soft_sync_actual_246_outgoing_and_returning_held_states_4f20805d.py": "45461606c0dfa513cb0382113f353f5239daf6f2fe760997557d1ca8109f926b",
+    "scripts/read_ten_actual_grip_prefixes_from_registered_fields_4f20805d.py": "e479e91f2e5114715c1bf8cfbadab2f895ab155d1a66580679cefef65ea59ef9",
+    "scripts/read_H020_H060_H080_registered_grip_paths_from_244_actual_archives_4f20805d.py": "f7403a92089da6b4aa22d68763dbb8368ba086f5acffbe76171c48e8324071de",
+    "scripts/contact_H020_free_H080_fixed_sync_from_signed_sequential_material_fields_4f20805d.py": "9d17b7a4f91e60976af4fad44c01ddf5c67c9bdbfa42051f92650b23f733332e",
+    "scripts/contact_H040_soft_sync_from_own_223_held_source_4f20805d.py": "6f8af8bc55263097bc25e82c4e47e5476d9312857353e1e55f58b2ecd90ad55f",
+    "scripts/contact_four_actual_223_archives_to_first_return_4f20805d.py": "b76fb8f40b842a0592d6927ca11b3fb4868906899b6fe62c03866cdcfd12a1d9",
+    "scripts/read_H040_H060_H080_three_actual_249_grip_histories_4f20805d.py": "590310fdad8f1053265ae7b29ea04b01007d28cbd702d779d016df267f0cd3fc"
+  },
+  "cases": [
+    {
+      "key": "H060_fixed_sync",
+      "job": "contact-H060-fixed-sync-actual-115-120-125-torque-window",
+      "producer": [
+        "scripts/contact_H060_fixed_sync_from_actual_110_through_competing_120_degree_window_4f20805d.py",
+        "6f4115628404ffbd08a1aa6b3eef80cdff02681c2e6cc78427b78745f70620cd"
+      ],
+      "producer_request": [
+        "parameters/contact_H060_fixed_sync_from_actual_110_through_competing_120_degree_window_4f20805d.json",
+        "e80b352bf649cd5f9ba9a69f996bb3e55b6ea90e61800d0421a72c161fc1a8a4"
+      ],
+      "registration": [
+        "parameters/contact_H060_fixed_sync_own_geometry_from_natural_A_4f20805d.json",
+        "41eeea0bffa7e80f7a44383b9863385143e492a0d3f3cc00902077a427ac96cd"
+      ],
+      "producer_job": [
+        "parameters/contact_H060_fixed_sync_from_actual_110_through_competing_120_degree_window_4f20805d_job.json",
+        "bed2a4b0af0e28fe84285378c872af89455f447fb8e6809d438317ef8e751c6f"
+      ],
+      "archive": {
+        "run_id": 47653014133,
+        "job_id": 146093115150,
+        "source_commit": "537e4f98df5ed37526d00bce1a2a1ba19112581b",
+        "archive_name": "q151-extension-47653014133-1-contact-H060-fixed-sync-actual-115-120-125-torque-window",
+        "archive_id": 16000862313,
+        "archive_bytes": 734309,
+        "archive_sha256": "f91a5ac20ce96ebee6007b1009c2e0efe17f127fae2259bd4be977f0e97e0b1f"
+      }
+    }
+  ]
+}
