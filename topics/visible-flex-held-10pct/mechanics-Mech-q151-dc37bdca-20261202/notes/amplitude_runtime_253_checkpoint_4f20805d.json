@@ -1,0 +1,184 @@
+{
+  "prior_runtime": {
+    "commit": "97cc9abccea42b662158b706ebb68c504119c222",
+    "path": "notes/amplitude_runtime_250_checkpoint_4f20805d.json",
+    "sha256": "1625bbbafef8c62b0edfa1ffa9e3c22a62b0b060154098b768c3d209a9a13953"
+  },
+  "as_of": "2026-12-06T07:40Z",
+  "known_run250": {
+    "run": 47619107750,
+    "thin_upper_95": 145987106690,
+    "a90_M15_angular_work": 145987106705,
+    "a30_M11_hc": 145987106789,
+    "a60_M11_affine_hc": 145987106794,
+    "source_poll_owner": "root"
+  },
+  "Q1": {
+    "D150_two_accepted_half_fields": [
+      "942898c4ac0223560405f89a2ec591569aecaf74",
+      "checkpoint/mech-q151-4f20805d-d150-true-half0-half90-own3045-source-receipt-06dec",
+      [
+        [
+          "scripts/receive_D150_zero_and_ninety_half_fields_in_the_measured_3045_material_space_4f20805d.mjs",
+          6241,
+          "67393e89c5c52d54600bd545638e6f8c3e3acca0e3dccd04a5d85b3f3e7aa9e5"
+        ],
+        [
+          "parameters/D150_zero_and_ninety_half_fields_in_the_measured_3045_material_space_4f20805d.json",
+          2548,
+          "126ae0e00b6ad32e0b9fcdbda7473ebee3c7fc27905bd2cd3dce7a085c18f390"
+        ],
+        [
+          "results/source_receipts/D150_zero_and_ninety_half_fields_in_the_measured_3045_material_space_4f20805d.json",
+          35267,
+          "9b13a6c71d576a8f50cd9c67448037dfdc519edffae3c289bcb9c05a5c75475d"
+        ]
+      ]
+    ],
+    "selected_positive_H4_H8_D150": [
+      "386ac1ab7883e6329c47863ba94cf5afddd89229",
+      "checkpoint/mech-q151-4f20805d-selected-13-full-peak-controls-from-verified-original-field-shards-06dec",
+      [
+        [
+          "scripts/amplitude_selected_positive_peak_fields_from_verified_source_shards_4f20805d.py",
+          2621,
+          "05d4b42b8c26a577f76806568767bba408181d22197154df6acdf4c7dc093d6e"
+        ],
+        [
+          "scripts/amplitude_D150_four_original_full_amplitude_fields_in_own_material_space_4f20805d.py",
+          7978,
+          "4928f5db53f73808f188dc79a2ef331ff3004b29af455801b5be1c6fa0354f14"
+        ],
+        [
+          "parameters/D150_four_full_fields_original_source_owners_4f20805d.json",
+          5936,
+          "5a32f5fc8ed4b4930bd5281a6271b7ee9d39dce10581a4782f1fb2e7692027c9"
+        ],
+        [
+          "parameters/H040_selected_positive_amplitudes_with_their_own_source_gradients_4f20805d.json",
+          1678,
+          "55329a1885f3ca312896d3630b183489cd19e86001fa90feeb93dcda083d8ed2"
+        ],
+        [
+          "parameters/H040_selected_positive_amplitudes_with_their_own_source_gradients_4f20805d_job.json",
+          546,
+          "97eb45697872259e15f22d6162a470513ce8239b3d26b92f8b3078c17ffad398"
+        ],
+        [
+          "parameters/H080_selected_positive_amplitudes_with_their_own_source_gradients_4f20805d.json",
+          1678,
+          "eb0192dcca5e853b17a51f40da5f8321fe2df66e81b0b2db278e3fe12f991260"
+        ],
+        [
+          "parameters/H080_selected_positive_amplitudes_with_their_own_source_gradients_4f20805d_job.json",
+          546,
+          "6f9452210babf2be16d839f12d88cb623aeff0e7675617ae55a99f4282d9c374"
+        ],
+        [
+          "parameters/D150_selected_full_amplitude_material_fields_from_own_measured_border_4f20805d.json",
+          10002,
+          "f5b4fe1457b19b886027d2a62b172ce41e9c22f18f781acda66c3755f67ca998"
+        ],
+        [
+          "parameters/D150_selected_full_amplitude_material_fields_from_own_measured_border_4f20805d_job.json",
+          550,
+          "7e8032a7ea3bc5ffd94cf35ebdff870840d77662787e0ac5777fb9552311fc3d"
+        ]
+      ]
+    ],
+    "H060_canonical_zero": {
+      "event": "results/runs/47350839421/extension-1-H060-outgoing45-actual-zero-face-and-one-sided-KKT/output/boundary_event.json",
+      "sha256": "f891d0e8a6e735a52bbdb08add216e157b2f67a66abc0db0430042af046edc0f",
+      "x": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf",
+      "already_accepted": "Seven compared source measures and the release of both harmonic controls. Continued work on the joined-coordinate zero state is separate."
+    }
+  },
+  "Q2": {
+    "active": [
+      "30-degree M11 coupled local center",
+      "60-degree M11 affine coupled local center",
+      "60-degree M9 adjacent thickness controls",
+      "45-degree M11 thinner upper flank",
+      "30-degree M9 thinner upper flank"
+    ]
+  },
+  "Q4": {
+    "a90_M15_added_work": {
+      "publication": "7370a8512dd3a15d8310748db06a84eeef37100d",
+      "member": "results/runs/47619107750/extension-1-a90-M15-added-work-at-both-actual-M13-endpoints-h00218/output/M15_endpoints_virtual_work_and_local_response.json",
+      "sha256": "b15449cdea8b0e5056ff31f519160685c04b307c3bf22fdb28848572a0de4e47",
+      "formal": [
+        "cbeecc7eeab1e1abdfa793bf4e2a0f2d1fc3da8e",
+        "checkpoint/mech-q151-4f20805d-90-M15-780-measured-virtual-works-and-actual-three-source-records",
+        [
+          [
+            "scripts/receive_a90_M15_measured_780_directions_at_the_two_actual_M13_roots_4f20805d.mjs",
+            5604,
+            "5e2b0f4a09580d08b4d0a687811f536372cf7199c1a8f8ff79cf777e649439fc"
+          ],
+          [
+            "parameters/a90_M15_measured_780_directions_at_the_two_actual_M13_roots_4f20805d.json",
+            3993,
+            "fafcf9cafff9c3a5cb89218c44c7352fb3384d2f02f825e43b6b19a5f6765645"
+          ],
+          [
+            "results/source_receipts/a90_M15_measured_780_directions_at_the_two_actual_M13_roots_4f20805d.json",
+            15760,
+            "3e8dbdbf89d7b5427cf5fef7c1b397e0eb1d7635060aa5321e7ea5b8944f3951"
+          ]
+        ]
+      ],
+      "M15_equilibria_not_yet_accepted": true,
+      "registered_pair_modules": [
+        "dac0e6d77de09325eacc91bb7da6b028db1d7882",
+        "checkpoint/mech-q151-4f20805d-m15-actual-pair-material-source-modules-06dec",
+        [
+          [
+            "scripts/fold_a90_M15_parent_material_from_completed_added_work_4f20805d.py",
+            7184,
+            "d7a81f8607de5e0618ab4890967a01f3bb6bf7767dfa5e25a90372d77f6ee631"
+          ],
+          [
+            "scripts/fold_a90_M15_deformed_section_and_connected_root_trace_4f20805d.py",
+            6514,
+            "305234a002afc070ee99a35a3e475bcaf8ffc34171e32536e4468f280fbe4965"
+          ],
+          [
+            "scripts/fold_a90_M15_actual_connected_pair_from_measured_material_work_4f20805d.py",
+            5562,
+            "9119165ff45a447ce0f581e80c435f31b3ac4c0eb410ee7e5829786755393d86"
+          ]
+        ]
+      ],
+      "registered_pair_parameters": [
+        "fc91f525ebcb5e0879af448d419a9177c2083433",
+        "checkpoint/mech-q151-4f20805d-90-M15-actual-connected-pair-with-frozen-four-source-gradients",
+        [
+          [
+            "parameters/fold_a90_M15_actual_connected_pair_from_measured_material_work_4f20805d.json",
+            3931,
+            "7816b55c0815e7ec326a54593048a51db32202a34ba814a68fb8dd69d9be05b1"
+          ],
+          [
+            "parameters/fold_a90_M15_actual_connected_pair_from_measured_material_work_4f20805d_job.json",
+            515,
+            "a12dbee591c69a53d0d4aa1d103ed2e08d8c928d7937937cf546f0dc36bfcb99"
+          ]
+        ]
+      ]
+    },
+    "a30_M11_minimum": {
+      "publication": "1f090ea5a8eb3708f92dae7984a7de97d0dcaef0",
+      "member": "results/runs/47615121425/extension-1-a30-K81-M11-minimum-from-actual-negative-middle-and-saved-source/output/a30_K81_connected_M11_pair.json",
+      "bytes": 61115,
+      "sha256": "c5e40a68a0402747b6eb0949339523f1cb8e550b12840926ff7ceb8556e23666",
+      "C_mm": 7.715631020891429
+    },
+    "a60_M11_pair": {
+      "run": 47600992866,
+      "job": 145931187490,
+      "entry": "scripts/fold_a60_M11_actual_connected_pair_at_the_measured_wall_4f20805d.py"
+    }
+  },
+  "status_owner": "The lead checks scheduler states. Read the resulting official reports and currently owned quantitative steps."
+}
