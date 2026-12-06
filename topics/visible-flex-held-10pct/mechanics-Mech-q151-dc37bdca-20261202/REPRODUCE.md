@@ -299,3 +299,8 @@ node scripts/receive_closed_fixed_amplitude_and_free_phase_peak_measurements_by_
 第301批已完成的四角临界厚度图由已签原数据生成；0.6 mm／90°原响应只接收实际小JSON，不增加3009中间求解。第302批的0.1 mm／90°满幅和第4控制只读取原第300批两续场档案，各自比对已有3045细场，绝不重算已受细场或已受第3控制。
 
 第302批七项作业的脚本、参数、实际ARGV及逐件SHA见[本批来源](results/source_receipts/public_batch_302_launch_sources_4f20805d.json)。60°三个M11角色分别从各自原正式归档读取双源全切线，只新增实际方向的直接积分及局部松弛作用；记录原弦系数、八约束作用、原场及每块源身份。尚无实际释放解时输出自由弦hc／净垒为空。
+
+
+### 303：H150／.2 mm、90°满幅原场的中间空间
+
+第300批 `H020-fixed90-i00-from-its-measured-3045-field-to-the-3009-section` 的实际结果已在运行47698475120／作业146236851680发布。入口脚本及参数仍用该批登记；3045原场第82步复用，3009场在两套新积分后未再迭代。数值原件位于 `results/runs/47698475120/extension-1-H020-fixed90-i00-from-its-measured-3045-field-to-the-3009-section/output/`，`actual_projected_middle_material_response.json` 为20204字节／SHA256 `c38cb7e3d026191d480e8d72363d67b0452bcaeb798f53a313277e45775e1bbe`，`fields/i00/material_midpoint_responses.json` 为16165字节／`258a00e69d3b73bd0cea812379de7e00ee2267b737e8586db9e89491e6caf6e2`，二者固定Git提交 `c4482fd825f6f7bbc1c88e431dedfb2260da4f49`。前者含原细场官方归档、各场x/g、分项相邻比较；后者含3009场的328／556块真实材料覆盖。按文件中的源值计算三能三面，不以零次校正替代积分。
