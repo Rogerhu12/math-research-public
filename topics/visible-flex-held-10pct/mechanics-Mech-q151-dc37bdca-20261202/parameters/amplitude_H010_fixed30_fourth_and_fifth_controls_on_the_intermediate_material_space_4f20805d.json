@@ -1,0 +1,60 @@
+{
+  "controls": [
+    4,
+    5
+  ],
+  "curve_plan": [
+    "parameters/H010_fixed30_preserved_fields_own_material_space_4f20805d.json",
+    "a185687a32157d7428c8b967e811807c1f4ba72158d171c91944300c295c9386"
+  ],
+  "case": "H010-fixed30-measured-midsurface-i4-and-membrane-energy-i5",
+  "archive": {
+    "run_id": 47647018622,
+    "job_id": 146074206383,
+    "source_commit": "1a687f576b2cd92b7d747ed0930294979ddc75f4",
+    "archive_id": 15992459059,
+    "archive_name": "q151-extension-47647018622-1-H010-fixed30-measured-midsurface-i4-and-membrane-energy-i5",
+    "archive_bytes": 215903309,
+    "archive_sha256": "6b2424da7c07cfb1e236fd213ab180826d312b68b52e4043568b3957906dc83c"
+  },
+  "producer_manifest": {
+    "path": "results/runs/47647018622/extension-1-H010-fixed30-measured-midsurface-i4-and-membrane-energy-i5/run.json",
+    "ref": "cd6d5e129b3398f05912822462012d843de92002",
+    "bytes": 20908,
+    "sha256": "349826d529673a5199b1ca205635f03f8d5b4e8f736ca63650fe0ea5006d3593"
+  },
+  "fine_worker": [
+    "scripts/amplitude_H010_fixed30_two_original_interior_peak_controls_4f20805d.py",
+    "55d4f578e16b3a662fa004a1a3f6b9a8056549f69a2f3b0defffcf60ce706cc8"
+  ],
+  "fine_request": [
+    "parameters/amplitude_H010_fixed30_two_original_interior_peak_controls_4f20805d.json",
+    "1389c3bac3972c6713ce25c4ef730898c0f86d5969f3ad839049fb346ea18378"
+  ],
+  "fine_responses": {
+    "4": "6068062cc416340f9fe796bcefa9831097dedc537f91ffddc2446ea74f9a98b3",
+    "5": "76b2f2fb4be5b5d196aac47ec51892886364bba56980510fa3857621699d0269"
+  },
+  "fine_fields": {
+    "4": {
+      "member": "correction/55700d5df4875d38cddab0e2c509c0551232ff0b184f4cda9a0e66a60b56661c.npz",
+      "x_sha256": "55700d5df4875d38cddab0e2c509c0551232ff0b184f4cda9a0e66a60b56661c",
+      "g_sha256": "124705e5f80f00096e1fd5594f7060076b571d1bec58a52d19dac86c83412535",
+      "sha256": "51a66dcb0965644e9b12650632efcd27f38f38cbf2497400843600597780b6ce",
+      "iteration": 4
+    },
+    "5": {
+      "member": "correction/eece74646a8dfc8d04d60055747af009a225c891950eca4cacdd4c36bfc8edde.npz",
+      "x_sha256": "eece74646a8dfc8d04d60055747af009a225c891950eca4cacdd4c36bfc8edde",
+      "g_sha256": "b7b010c40dd161f50b35659f6c60c6780cd37de225714ba8f4605074f31b06fc",
+      "sha256": "3f560e24950226ad8391db464503f553f215b4dded5ac609acfebefc598de52e",
+      "iteration": 5
+    }
+  },
+  "intermediate_worker": "5ebfa0539f586e26e304d596d4bda09506ec393bbcadda1705a66554293c2dc9",
+  "operators": {
+    "scripts/amplitude_H010_fixed30_two_actual_intermediate_material_fields_4f20805d.py": "5ebfa0539f586e26e304d596d4bda09506ec393bbcadda1705a66554293c2dc9",
+    "scripts/amplitude_H010_fixed30_two_original_interior_peak_controls_4f20805d.py": "55d4f578e16b3a662fa004a1a3f6b9a8056549f69a2f3b0defffcf60ce706cc8",
+    "scripts/amplitude_H010_fixed30_fourth_and_fifth_controls_on_the_intermediate_material_space_4f20805d.py": "64eb85c40de50a19f5d46a577d149cb426a4596545df9852d58142d36c17f897"
+  }
+}
