@@ -1,0 +1,12 @@
+{
+  "contract": "7e1ff0d9634b98eb9cb11eb4f42fcefe6fd7e0293227aa49a9f22e8fb793984d",
+  "history": [],
+  "source": "G3",
+  "field": {
+    "member": "correction/5ed470015739d5b1c3d2c4b2ddb9246143aeddd0ca224adba060dd3434b13377.npz",
+    "x_sha256": "5ed470015739d5b1c3d2c4b2ddb9246143aeddd0ca224adba060dd3434b13377",
+    "g_sha256": "1602f3a2dd29664be0736a932c955f8bf8e0874bcff8d25e3d529b3432f45dbd",
+    "sha256": "6a0ee0d454f3a31515c8ca7b42381a52a71023e0f515c3f0c42e86b04703fa9e",
+    "iteration": 0
+  }
+}
