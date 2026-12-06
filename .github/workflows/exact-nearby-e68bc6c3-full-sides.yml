@@ -1,0 +1,71 @@
+name: Exact nearby entire frequency side proofs
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/exact-nearby-e68bc6c3-full-sides.yml"
+      - "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-full-sides/batch.json"
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      cases: ${{ steps.cases.outputs.cases }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-full-sides/batch.json
+      - id: cases
+        run: python -c 'import os,json; p="topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-full-sides/batch.json"; print("cases="+json.dumps(json.load(open(p)),separators=(",",":")),file=open(os.environ["GITHUB_OUTPUT"],"a"))'
+  cell:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.cases) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/results/R395-positive-cap-budget.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-root-moment/
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-cap/validate.cjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-exact-384-mixed-cap-input.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-center/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-parametric/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-inner/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-first-faces/receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-full-sides/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.22.3"
+      - name: Pay every requested half segment from the true rim to its regular pole
+        working-directory: topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-full-sides
+        env:
+          MATERIAL: ${{ matrix.side }}
+          SEGMENT: ${{ matrix.segment }}
+          HALVES: ${{ matrix.halves }}
+        run: python run.py "$MATERIAL" "$SEGMENT" "$HALVES"
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: unresolved-side-${{ matrix.side }}-${{ matrix.segment }}
+          path: ${{ runner.temp }}/side-*/half-*/parts/part-*.json
+          if-no-files-found: ignore
+          retention-days: 1
