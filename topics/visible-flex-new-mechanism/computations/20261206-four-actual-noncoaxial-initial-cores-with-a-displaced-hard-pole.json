@@ -1,0 +1,33 @@
+{
+  "source_git_blob": "f6a22f764a6b5bfc6b65fe66a7c60458607b077a",
+  "parent_source_git_blob": "893cb5142ea26cb5f2d60ce9dbb93d0aac23ee04",
+  "parent": {
+    "id": 15986006914,
+    "sha256": "76ac376f85e0c2caeeb10b2e3f3571d725c2eaafa53c0e73fcab4a0f2b94ee96",
+    "members": [
+      "smaller-geometry.json",
+      "smaller-clock-5-0-work.npz"
+    ]
+  },
+  "radius": 0.4699,
+  "new_displacements": [
+    [
+      0.14,
+      0
+    ],
+    [
+      0.29,
+      0
+    ],
+    [
+      0,
+      0.14
+    ],
+    [
+      0,
+      0.29
+    ]
+  ],
+  "scope": "Each new actual whole free core is read, not a repeated hard-pose search. A strict real positive core gap and star domain precede all curvature and ball gates. The changed pole orbit requires its own final marked quotient certificate.",
+  "diameter_limit": 4.6503936
+}
