@@ -99,3 +99,8 @@
 ### R102 补充：原 old 轨道迹的精确分歧首系数之后
 
 原共同old轨道迹在真u_h的首系数精确±2a modp，首阶S_n+3；只检测单位首位，非任意有限估值的非零。 完整结果见[R102 补充：原 old 轨道迹的精确分歧首系数](results/R102-the-sharp-ramification-coefficient-of-the-actual-old-orbit-traces.md)。
+
+
+### R102 补充：第二个整局部坐标与完整二次检验之后
+
+原F,R是整局部坐标，真实第三层检测完整m² jet；四原angular对数特征零代数线性独立。v(R)≤2或该jet非零可推出本usual primary为零，仍缺无穷p估值上界。 完整结果见[R102 补充：第二个整局部坐标与完整二次检验](results/R102-the-second-integral-local-coordinate-and-the-complete-degree-two-test.md)。

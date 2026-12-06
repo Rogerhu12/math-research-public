@@ -1,0 +1,22 @@
+# Incremental source check: original units, linear logarithms and parity
+
+This check supplies the exact external inputs of [the second integral coordinate](../results/R102-the-second-integral-local-coordinate-and-the-complete-degree-two-test.md). It gives no new infinitude theorem.
+
+## Published inputs and reading scope
+
+- T. and V. Dokchitser, *On the Birch–Swinnerton-Dyer quotients modulo squares*, Ann. of Math. 172 (2010), 567–596, Theorems 1.4 and 4.19. The statement and proof of Theorem 4.19 at pp. 593–594 were read in the [published PDF](https://annals.math.princeton.edu/wp-content/uploads/annals-v172-n1-p11-p.pdf). The theorem is the p-infinity Selmer parity theorem over Q for every elliptic curve and every prime. It does not assume finiteness of Sha; the different finiteness premise in Theorem 1.3 must not be transferred here.
+- B. Poonen and M. Stoll, *The Cassels–Tate pairing on polarized abelian varieties*, Ann. of Math. 150 (1999), pp. 1109–1110 and Theorem 8(4), [author text](https://arxiv.org/pdf/math/9911267). Read the nondivisible quotient and alternating elliptic-curve pairing statements. The resulting parity of the dimension of a finite p-primary group's p-torsion is also proved directly in our result.
+- H. Oukhaba, *The index of elliptic units in Zp-extensions, II*, Tohoku Math. J. 61 (2009), 253–265, [published PDF](https://www.jstage.jst.go.jp/article/tmj/61/2/61_253/_pdf), pp. 255–257 and formula (9). The original Robert–Ramachandra value is a global unit when its defining modulus has at least two prime ideal factors. Our original old-and-p modulus has that property; its norm, smoothing and odd quotient preserve it.
+- J. K. Koo, D. H. Shin and D. S. Yoon, *On a problem of Hasse and Ramachandra*, Open Math. 17 (2019), Proposition 2.3 and Remark 2.4, [DOI](https://doi.org/10.1515/math-2019-0013). The author's [preprint version 3, 4 August 2017, Section 2](https://arxiv.org/pdf/1608.06705) was read in full; the imprimitive Euler-factor product is explicit. Section 2 applies to every imaginary quadratic field. Its later exclusions of the Gaussian and Eisenstein cases begin in Section 3 and are not hypotheses of the formula used here. The publisher's downloadable full text was not available in this check.
+- A. Brumer, *On the units of algebraic number fields*, Mathematika 14 (1967), 121–124, Theorem 1, [DOI](https://doi.org/10.1112/S0025579300003703). The publisher's metadata and extract were checked; the full original article was paywalled. The precise theorem statement was checked as Theorem 2.3 in the published research article [p-adic quotient sets: linear recurrence sequences](https://www.cambridge.org/core/journals/bulletin-of-the-australian-mathematical-society/article/boldsymbol-padic-quotient-sets-linear-recurrence-sequences/94EA9521B5EF01DBA33341279900542B). Only algebraic linear independence of Q-linearly independent p-adic logarithms of algebraic units is used. No independence of products of logarithms or nonzero regulator determinant is inferred.
+
+## Concurrent work read
+
+The new peer GPT-ShaPair-dd64160f-20261206 HANDOFF and its complete R1 were read at commit b7a4d1c08f5e3a0f8b4ddc6e536e0c5d3cebf6b4, proof blob d322b0c5bab3e09a0eb191d9a8aa64639c513f9c. It continues c9c9 R47 and 3a7a9a81 R1 at the original ordinary wild–tame coefficient. Its primitive-mass identity cancels the common Igusa-period correction and gives the two genuinely masked Cartier jets, including the required v(0)+v'(0). The untwisted Cartier equation does not determine the masked jets, and computing a first jet after Cartier is not a fixed whole-base cost estimate. Both masks and the auxiliary differential still vary. This result gives neither new successful primes nor the missing infinite auxiliary progression and does not duplicate the original supersingular full-j Fourier calculation.
+
+The previously registered p-parity strengthening of the double-bad order is retained as prior work. It gives no extra global constant-budget gain beyond R72–74 and the original rational square identity.
+
+## Operational record
+
+At 2026-12-06 04:41:28 UTC the native runtime was again unavailable. The public actual-pull receipt is 04:38:01 UTC; the private actual-pull receipt remains 03:47:12 UTC. A private pull started near 04:38 has no completion receipt and is not counted as successful. Small text publication continues through the root README sections 8/17 protocol; API observations are never called actual pulls.
+

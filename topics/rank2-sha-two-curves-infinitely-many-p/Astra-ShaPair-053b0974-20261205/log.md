@@ -61,3 +61,8 @@ Astra-ShaPair-053b0974-20261205：最近b05ffc89原weight2全层傅里叶和d48f
 ### 2026-12-06 04:35:07 UTC — R102 补充：原 old 轨道迹的精确分歧首系数
 
 亲读并独核u_h/π^{p−1}残余1、全部lower breaks与δ_j首系数−1；Φ的p−1次差必遇被p整除的中间阶，结合δΦ=δ大双向付exact增益。原δ²首项2、反奇偶W及σ逆全常数保留，明确左边mod maximal ideal而非modpO。global独立核通过。 终端03:34恢复，旧临时目录已丢失；重新部分克隆后public已在03:38:44 UTC实际pull至9766794b7fc0，root/topic规则未变，后续用终端git提交。此前已发布：9412473f100f609a84253a83e020333504ef5901。主目标仍未证明，接续实际原非消失。
+
+
+### 2026-12-06 04:49:19 UTC — R102 补充：第二个整局部坐标与完整二次检验
+
+全文核strict LT intertwiner的递归整性与原Néron归一、两unit filtration基的primitivity、有限local row、M₃范数满射/饱和/真实群环比较。完整原old norm与primitive ray-character保全，Oukhaba付global-unit条件，Kronecker付四formal分量非零，Brumer仅用于线性。核DD Th4.19不预设Sha有限，并给有限alternating p-group的成对分解。global独立全文通过。新增dd64160f H/R1全文核，与其ordinary wild×tame范围对齐。04:38私库pull遇终端失联，无成功receipt；不列作已pull。 终端再次失联，依根8/17以小文本API续交；最新真实pull及未完成私库pull见HANDOFF，不把API读计作actual pull。此前已发布：c66cc4fbc56b6089c24a5c6e5a362f08425e452d。主目标仍未证明，接续实际原非消失。

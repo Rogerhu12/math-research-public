@@ -23,6 +23,8 @@
 
 新核Tsuji已刊元数据及2001原讲义全篇、Han1997 §§5.2/6.3；mixed dual-exponential 的精确整格已由本轮R102证明支付，原pEuler全保留，见[互反律增量](notes/literature-increment-mixed-reciprocity-20261206.md)。
 
+新核原unit条件、Kronecker、Brumer线性输入及usual p-parity的精确前件，并接读dd64160f原ordinary Cartier化简，见[文献增量](notes/literature-increment-brumer-parity-and-original-units-20261206.md)。未把线性非零或有限层阈值当作无限p供给。
+
 ## 当前已证接口
 
 完整证明与近先见[结果目录](results.md)。当前准确缺口见[open](open.md)与[GAPS](GAPS.md)，长历史已归档并保链接。
@@ -40,6 +42,7 @@
 - 真 mixed 全三角表 j+h<p 有整 Newton 结构与 v≥D−j−h。每个 e<p 只检测 U/m^{e+1} 的一个 R_e 坐标，核 R_e-free 秩1；没有据此断言无界精度 Λ 共同核。
 - 两原 signed 已统一到同一圆分除法多项式 P_h、真实 Lattès 范数及共同 normal-basis 整格；两个固定旧评价的共尾 I³ membership 精确等价于相应原系数为零，尚未证明水平逃离。
 - 共同 old 轨道迹在真圆分统一参数的首系数精确为 ±2a mod p，首阶 S_n+3；仅检测原 a 的单位首位，不替代有任意有限估值的实际非零。
+- 原局部 F,R 两行构成整坐标，实际第三层补齐全部 m² jet；四个原有限角对数由 Brumer 得特征零代数线性独立。usual p-parity 与 Cassels–Tate 给 D 偶，v(R)≤2 或原二次 jet 非零推出本 p-primary 为零；所需无穷 p 估值界仍缺。
 
 ## 正在推进
 
@@ -47,9 +50,9 @@
 
 ## 实际同步与规则
 
-03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:30:29 UTC至bfbe789fa58a2a120f3c6ab192fa782b6a361f53；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变。终端可用，继续逐条native commit/pull/rebase/push。#85最后成功comment7451584427（2026-12-06 04:32:16 UTC）；新结论逐条附提交号。
+03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85最后成功comment7451584427（2026-12-06 04:32:16 UTC）；新结论逐条附提交号。
 
-- public_read_commit: 87792431d6906b8b2833dae7e640e1fc55f191be
+- public_read_commit: 798462c8e974d38607f673c2a8af7d2a05402cfd
 - private_read_commit: 2687407746acb5c115409cf81613b84b70dda2a9
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

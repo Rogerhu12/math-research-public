@@ -22,3 +22,10 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 已证明的中间结果；完整证明：[R102-the-sharp-ramification-coefficient-of-the-actual-old-orbit-traces.md](results/R102-the-sharp-ramification-coefficient-of-the-actual-old-orbit-traces.md)。
 
 在真K_h=Q(ζ_{p^h})^Δ、h=n+1，用共同uniformizer u_h=v_h−(p−1)与D_{d,h}=(−1)^h E_d(P_hP_{h−1})，证明ord_hD≥S_n+3且D/u_h^{S_n+3} mod u_h=(−1)^{⌊n/2⌋+1}2(a_d^ε modp)，S_n为原反奇偶cyclotomic度数。Δ_j u_h首项−u_h^{b_j+1}，每Φ_{p^j}对r≡3modp精确提升p^j且保首系数；σ^{-1}不改常数。任一层取等号 iff 原a为单位。保持mod u_h与modpO_Kh区别，只给单位首位，非无限p供给。
+
+
+### R102 补充：第二个整局部坐标与完整二次检验
+
+已证明的中间结果；完整证明：[R102-the-second-integral-local-coordinate-and-the-complete-degree-two-test.md](results/R102-the-second-integral-local-coordinate-and-the-complete-degree-two-test.md)。
+
+在原strict Néron/Lubin–Tate frame，F=pA、R=(B−(1+p)A)/p构成M₁的整基对偶；完整原Robert列满足v(F)≥D、v(R)≥D−1。真实第三层M₃补齐mixed表遗漏的坐标，给U/m³的两个完整坐标。原full-conductor angular unit四分量由Kronecker与Brumer得特征零代数线性独立，仍不控制估值。usual p-parity及有限Cassels–Tate pairing给v(R)≤2或原m² jet非零时本Sha[p∞]=0；无穷p阈值尚未证明。
