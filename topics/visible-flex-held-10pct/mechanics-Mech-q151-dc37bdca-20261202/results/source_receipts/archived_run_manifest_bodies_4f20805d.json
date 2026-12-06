@@ -7637,6 +7637,14 @@
       "producer_script": "amplitude_H010_H020_selected_original_controls_in_own_material_space_4f20805d.py"
     },
     {
+      "path": "results/runs/47606232291/extension-1-H020-a45-original-peak-and-endpoint-material-comparisons/run.json",
+      "bytes": 74266,
+      "sha256": "201ed595ed1ace985c77d3b2baa043c550e6acf323d2b701601be661d8107cbf",
+      "git_blob": "4cf5430c010b2965734d48f26b80b2ddb38eba33",
+      "source_commit": "67c1c02e7573562eceda47800f0de9d659b3d19c",
+      "producer_script": "amplitude_H010_H020_selected_original_controls_in_own_material_space_4f20805d.py"
+    },
+    {
       "path": "results/runs/47606232291/extension-1-H020-a60-original-peak-and-endpoint-material-comparisons/run.json",
       "bytes": 74266,
       "sha256": "6f009eb7917a41ed763ddf0660517c00ac8f2035b0d548174c8e1ffc4957f764",

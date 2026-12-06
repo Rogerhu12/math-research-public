@@ -1,0 +1,8 @@
+{
+  "source_commit": "67c1c02e7573562eceda47800f0de9d659b3d19c",
+  "retained_current_manifest": "results/runs/47645286909/extension-1-H010-zero-angle-membrane-energy-at-eighth-actual-amplitude/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 74266,
+  "tracked_directory_before_bytes": 199920401,
+  "registry_sha256": "b168d6df549e7fe701d05b3cde0b4d5293027ee4c1f5013eb606ff95f2bf4869"
+}
