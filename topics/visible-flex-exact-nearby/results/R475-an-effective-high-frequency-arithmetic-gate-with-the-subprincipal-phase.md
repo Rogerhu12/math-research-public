@@ -38,6 +38,9 @@ $$
 $$
 The integer $D$ is odd; take $\ell=D/(4\sqrt5)$. This proves (2) in both cases. In particular the possible bounded accumulation values of $j(j\alpha-m-\chi)$ lie in the indicated discrete set. This is only a sufficient spectral separation device: no claim that every point of either lattice occurs as an accumulation value is needed.
 
+
+The same arithmetic proof works for any integers $A>0,B,C$ with $B^2-4AC=5$ and $A$ odd, using $\alpha=(-B-\sqrt5)/(2A)$. The lattices are unchanged, and every occurrence of $139$ in (2), (3) is replaced by $A$; the rational cutoff becomes $J^2\ge2AM^2/\eta$. Indeed $Q(m,j)=Am^2+Bmj+Cj^2=\sqrt5s+As^2/j^2$, while the half-integer numerator is odd because $A$ is odd. This covers the prospective threefold targets $-(587+\sqrt5)/902$ and $-(769+\sqrt5)/1178$, from $(A,B,C)=(451,587,191)$ and $(589,769,251)$. Their actual geometric return and subprincipal interval still require their own proof.
+
 ## 2. A uniform finite cutoff
 
 Let $B$ be a compact real interval, and suppose
