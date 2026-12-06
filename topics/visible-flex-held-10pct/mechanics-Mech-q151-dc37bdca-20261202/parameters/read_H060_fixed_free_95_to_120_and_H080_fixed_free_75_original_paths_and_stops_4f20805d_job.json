@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-fixed-free-actual-95-120-and-H080-fixed-free-75-stop",
+  "script": "read_H060_fixed_free_95_to_120_and_H080_fixed_free_75_original_paths_and_stops_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_fixed_free_95_to_120_and_H080_fixed_free_75_original_paths_and_stops_4f20805d.json",
+    "--plan-sha256",
+    "59b88f72269cbf48ce18aab17f5ee48fc30145f8ed5568dbbdcedc6fa12e026d",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}
