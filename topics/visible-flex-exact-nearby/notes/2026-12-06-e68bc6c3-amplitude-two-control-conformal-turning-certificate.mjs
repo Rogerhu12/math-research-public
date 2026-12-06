@@ -50,4 +50,13 @@ function certifyAmplitudes(data){
  if(!(s1[1]<I(-19)[0]&&s1[0]>I(-22)[1]&&s2[0]>I('2.1')[1]&&s2[1]<I('2.5')[0]&&signs[0][0]>0n&&signs[1][1]<0n&&signs[2][1]<0n&&signs[3][0]>0n))throw Error(JSON.stringify({s1:s1.map(t=>Number(t)/Number(ONE)),s2:s2.map(t=>Number(t)/Number(ONE)),signs:signs.map(v=>v.map(t=>Number(t)/Number(ONE)))}));
  return {accepted,maxDepth,scalePower:128,amplitudeBound:'.000010',logColumnBound:'.000103',mainZoneLower:String(control),firstSlope:s1.map(String),secondSlope:s2.map(String),rootEndCurvatures:signs.map(v=>v.map(String)),maxAcceptedColumn:String(maxColumn)};}
 
-const {readFileSync}=await import('node:fs');const input=JSON.parse(readFileSync(new URL('./2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json',import.meta.url),'utf8'));console.log(JSON.stringify(certifyAmplitudes(input)));
+function baselineCurvatureRange(data){
+ const chart=chartJets(data);let leaves=0,peak=I(1)[1];
+ function cover(z,depth){const E=abs(add(chart.jet(z)[1],repairBox(z)))[1];
+  if(E<I(32)[0]){leaves++;peak=max(peak,E);return;}
+  if(depth===24)throw Error('unbounded baseline curvature');const m=pt(z)[0];cover([z[0],m],depth+1);cover([m,z[1]],depth+1);
+ }
+ for(const p of chart.pieces)cover([p.l[0],p.h[1]],0);
+ return {strictUpper:Number(peak)/2**128+1e-12,accepted:leaves,scope:'entire unperturbed bridge; the two analytic caps have |k|<=1'};
+}
+const {readFileSync}=await import('node:fs');const input=JSON.parse(readFileSync(new URL('./2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json',import.meta.url),'utf8'));console.log(JSON.stringify(process.argv.includes("--base-k-range")?baselineCurvatureRange(input):certifyAmplitudes(input)));
