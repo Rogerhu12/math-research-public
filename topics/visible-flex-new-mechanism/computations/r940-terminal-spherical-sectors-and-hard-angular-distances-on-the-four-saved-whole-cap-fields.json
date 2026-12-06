@@ -1,0 +1,26 @@
+{
+  "source": "f8edafd2160cff4e135147b96c14e446900c3aad",
+  "terminal_artifacts": [
+    16011977451,
+    16013855143,
+    16013921760,
+    16014700053
+  ],
+  "sector_grid": [
+    16,
+    16
+  ],
+  "angular_witnesses": [
+    16,
+    32,
+    64
+  ],
+  "refinement": [
+    4,
+    2,
+    1
+  ],
+  "tolerance": 0.000001,
+  "full_solved_states": 0,
+  "graph": "True material meridians, latitude arcs and original cap-transition nodes"
+}
