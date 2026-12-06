@@ -1,0 +1,135 @@
+{
+  "run": 47710588163,
+  "job": 146275080142,
+  "commit": "6297cdca0ccd381d7d77185efc071ae77c6c6b84",
+  "classification": "finite response design at v_b using the R516 finite output polynomial",
+  "input": {
+    "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+    "clock": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+    "cache": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb",
+    "coefficientHash": "6a232aeb31a24d6abcf6748df81d79de95a5592cb429e69bb11af464b3eb048a",
+    "panels": 19601,
+    "angles": 160,
+    "capModes": 14,
+    "anchor": 5.244888502563817,
+    "source": "selected direction design only"
+  },
+  "material": [
+    {
+      "m": 3,
+      "control": "lambda",
+      "nominalH1": 168.40351309281058,
+      "eta": 7.820413323983097,
+      "auxiliary": -0.0006731024361526134,
+      "nominalWeakNodalResidual": 4.521352323814208e-11,
+      "gauges": [
+        1.4317436125566019e-11,
+        -2.410349697612446e-12
+      ],
+      "resultSha256": "661ac712a9cba9ab20891c7c0bebb89aee345c4946c4aa409ebb93aeb2bf30cc",
+      "coefficientHash": "6a232aeb31a24d6abcf6748df81d79de95a5592cb429e69bb11af464b3eb048a",
+      "positiveLoadHash": "e6ae5c2972cbd8c64022620457fb1e5df13d411c08d973eed469a18f8866df68"
+    },
+    {
+      "m": 3,
+      "control": "nu",
+      "nominalH1": 2.3196867440769116,
+      "eta": -0.09352419879896813,
+      "auxiliary": 0.0000032160068136140907,
+      "nominalWeakNodalResidual": 7.195904028894917e-13,
+      "gauges": [
+        -2.1629920077259612e-13,
+        1.1812165828795074e-14
+      ],
+      "resultSha256": "fc59b2eb923131258f6cbbe4c23fce20dbcd1681563b731216e5d092bc1424eb",
+      "coefficientHash": "6a232aeb31a24d6abcf6748df81d79de95a5592cb429e69bb11af464b3eb048a",
+      "positiveLoadHash": "e6ae5c2972cbd8c64022620457fb1e5df13d411c08d973eed469a18f8866df68"
+    },
+    {
+      "m": 7,
+      "control": "lambda",
+      "nominalH1": 132.2679817866201,
+      "eta": 6.222579016529902,
+      "auxiliary": 0.000004548155566487342,
+      "nominalWeakNodalResidual": 1.1778379134198516e-10,
+      "gauges": [
+        3.3733016380210756e-12,
+        -4.162871436452775e-12
+      ],
+      "resultSha256": "d6e16470e0ae2458654392ad97acde042a9648d6efb0abc60e5d1b4680fcdddc",
+      "coefficientHash": "6a232aeb31a24d6abcf6748df81d79de95a5592cb429e69bb11af464b3eb048a",
+      "positiveLoadHash": "e6ae5c2972cbd8c64022620457fb1e5df13d411c08d973eed469a18f8866df68"
+    },
+    {
+      "m": 7,
+      "control": "nu",
+      "nominalH1": 2.181614128315068,
+      "eta": -0.08623969658985313,
+      "auxiliary": 6.704447859953447e-8,
+      "nominalWeakNodalResidual": 1.54336200937355e-12,
+      "gauges": [
+        -1.0240419623386288e-13,
+        -4.1604632065872504e-15
+      ],
+      "resultSha256": "15c997317a27a58c0c4edc4ebc65798f80111c243887f61d6fdba7e647b24957",
+      "coefficientHash": "6a232aeb31a24d6abcf6748df81d79de95a5592cb429e69bb11af464b3eb048a",
+      "positiveLoadHash": "e6ae5c2972cbd8c64022620457fb1e5df13d411c08d973eed469a18f8866df68"
+    }
+  ],
+  "phase": [
+    {
+      "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+      "clock": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+      "angles": 64,
+      "subdivisions": 1,
+      "rays": "positive physical root-to-root; parity gives the negative leg",
+      "c": 0,
+      "source": "finite response design and nominal H0 label; no interval",
+      "fullRadialGrid": 7004,
+      "normalizedSouthernMean": 1.0000000016955681,
+      "jacRange": [
+        0.6068410099961331,
+        2.583555799119288
+      ],
+      "meanOneFoot": -0.6948896305411743,
+      "phaseDerivativeRadian": {
+        "pure constant": -0.9959204357758145,
+        "pure eta": 0.1505315210790688,
+        "pure lambda": -5.670699424667331,
+        "m3 lambda solved": -10.65103354764822,
+        "m3 nu solved": 0.03809604209805267,
+        "m7 lambda solved": -9.943363905960366,
+        "m7 nu solved": 0.03491295621869298
+      }
+    },
+    {
+      "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+      "clock": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+      "angles": 128,
+      "subdivisions": 2,
+      "rays": "positive physical root-to-root; parity gives the negative leg",
+      "c": 0,
+      "source": "finite response design and nominal H0 label; no interval",
+      "fullRadialGrid": 7004,
+      "normalizedSouthernMean": 1.000000000001166,
+      "jacRange": [
+        0.6068329262638164,
+        2.5945378152448875
+      ],
+      "meanOneFoot": -0.6948921699394368,
+      "phaseDerivativeRadian": {
+        "pure constant": -0.9959252859905847,
+        "pure eta": 0.15047547775434647,
+        "pure lambda": -5.670714483673732,
+        "m3 lambda solved": -10.651479546728716,
+        "m3 nu solved": 0.03810129076703096,
+        "m7 lambda solved": -9.943727867265507,
+        "m7 nu solved": 0.03491782518090486
+      }
+    }
+  ],
+  "nativeMainPulls": [
+    "96673595e8de946a5783ad648ca6f02bc2886bd4",
+    "a1c1a6cf2cc629119b48ff53cd452ae117fcff69"
+  ]
+}
