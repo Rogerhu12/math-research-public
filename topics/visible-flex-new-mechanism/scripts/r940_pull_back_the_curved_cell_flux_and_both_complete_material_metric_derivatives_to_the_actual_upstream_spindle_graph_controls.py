@@ -109,4 +109,4 @@ def metric_control_rows(W,final,reference,stages,outer,apply_height,coordinates)
         ray_P=np.einsum('nia,nib->nab',V[ii],P[ii])
         ray_dP=np.einsum('nia,nikb->nakb',V[ii],dP)
         dimensional[ii,:,sl]=2*np.einsum('nac,nakc->nak',ray_P,ray_dP)
-    return eig,dimensional
+    return eig,dimensional,V
