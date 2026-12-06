@@ -1,0 +1,30 @@
+name: R940 certify a true extrinsic chord change on the selected fixed-metric saddle
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-selected-saddle-true-characteristic-chords.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  curves:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Restore the original finite coefficients and directed curve development
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/37778892ff24956c6a1b7cf1dda1686e24066095/topics/visible-flex-new-mechanism/scripts/r940_develop_the_four_true_incoming_characteristic_curves_and_certify_their_changed_spatial_chords.py' -o curve.py
+          test "$(git hash-object curve.py)" = f0a0998af6a2e146ec84c650a6f165592ef6b083
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/bab097dc7c76a272b2f1464b9ab9fe124141f23d/topics/visible-flex-new-mechanism/computations/r940-selected-four-signed-saddle-trace-coefficients-at-the-first-variable-material-pose.txt' -o trace.txt
+          test "$(git hash-object trace.txt)" = 55bce7b33285111c475a25a2aa5e4db6a660fbd4
+          python -m pip install --disable-pip-version-check --only-binary=:all: python-flint
+          python -m py_compile curve.py
+      - name: Integrate four independent physical incoming curves with directed global error
+        run: |
+          python -u curve.py trace.txt result 10000
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-selected-saddle-rigid-chord-enclosures
+          path: result/
+          retention-days: 21
