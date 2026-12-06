@@ -1,0 +1,257 @@
+{
+  "utc": "2026-12-06 07:39:21 UTC",
+  "previous_source": {
+    "c": "d88ac79d7fdf871817453b5b7097891135fe318f",
+    "tree": "9f72def821dd3baf7c37746d95e5bc64d137698c",
+    "inputs": [
+      [
+        "notes/batch253_global_measured_controls_and_rules_checkpoint_4f20805d.json",
+        9062,
+        "510c13370b8cfcca94454363492955c31474437bd7cefc8c3a2c22bbe02ce829"
+      ]
+    ]
+  },
+  "recovery_functions": {
+    "receiveRulesStream": "async function receiveRulesStream(round,run,attempt,previousRef,parentPath,request,extra={}) {\nconst g=eval('('+load('getFn')+')'),read=eval('('+load('filefn')+')'),h=eval('('+load('H')+')')(),r=load('r'),path='results/runs/'+run+'/extension-'+attempt+'-rules-refresh/',base='results/source_receipts/rules_refresh_round'+round+'_',name='q151-extension-'+run+'-'+attempt+'-rules-refresh';\nconst tasks=[()=>read(parentPath,previousRef),()=>g('/actions/runs/'+run+'/attempts/'+attempt+'/jobs'),()=>g('/actions/runs/'+run+'/artifacts?name='+name),()=>g('/commits?path='+encodeURIComponent(load('b')+path+'output/rules.json')+'&per_page=1')];\nconst got=[];for(let i=0;i<tasks.length;i+=3)got.push(...await Promise.allSettled(tasks.slice(i,i+3).map(run=>run())));for(const x of got)if(x.status==='rejected')throw x.reason;\nconst [prior,js,arts,listing]=got.map(x=>x.value),old=JSON.parse(prior.content),rules=js.jobs.find(z=>z.name==='rules-refresh'),art=arts.artifacts?.find(z=>z.name===name),ref=listing[0]?.sha;if(!art||art.expired||!ref||!rules||rules.conclusion!=='success')return {pending:true,job:rules&&[rules.id,rules.status,rules.conclusion],archive:art?.id,source:ref};\nconst [mf,rf,rw]=await Promise.all([read(path+'run.json',ref),read(path+'output/rules.json',ref),g('/actions/runs/'+run)]);const m=JSON.parse(mf.content),v=JSON.parse(rf.content),repos=v.repositories,expect=[r,'Rogerhu12/math-research'];if(m.attempt!==String(attempt)||!v.all_pulls_completed||rw.head_sha!==rules.head_sha||m.source_sha!==rules.head_sha||v.source_sha!==m.source_sha||m.job?.script!=='rules_pull_private_sparse_index_4f20805d.py'||m.job?.name!=='rules-refresh'||JSON.stringify(m.job?.args)!==JSON.stringify(['--work','{grid}/rules-checkout','--out','{out}/rules.json'])||m.script_sha256!=='b815923d1b64a96b2d15e56ee15005c1ae2629fed1610de4f973d5d34cbd52f0'||String(m.run_id)!==String(run)||repos.length!==2||expect.some(n=>repos.filter(x=>x.repository===n&&x.status==='actual_pull_completed').length!==1)||m.outputs['rules.json'].bytes!==h.bytes(rf.content)||m.outputs['rules.json'].sha256!==h.sha(rf.content)||!Number.isInteger(art.size_in_bytes)||!/^sha256:[0-9a-f]{64}$/.test(art.digest))throw Error('Changed rules or original provenance');\nconst us=s=>BigInt(Date.parse(s))*1000n+BigInt((s.match(/\\.(\\d+)/)?.[1]||'').padEnd(6,'0').slice(3,6)||0),all=Object.fromEntries(repos.map(row=>[row.repository,row.completed_utc]));const n=Object.fromEntries(repos.map(row=>[row.repository,Number(us(row.completed_utc)-us(old.completed_utc[row.repository]))/1e6]));if(Object.values(n).some(s=>s<=0))throw Error('Non-increasing real pull time');\nconst info={round,run_id:run,run_number:rw.run_number,workflow_attempt:attempt,workflow_head:m.source_sha,case:'rules-refresh',previous_round:{source_commit:previousRef,artifact_path:parentPath,artifact_sha256:h.sha(prior.content),original_result_path:old.verbatim_result.path,original_result_sha256:old.verbatim_result.sha256},completed_job_id:rules.id,job:{name:rules.name,started_utc:rules.started_at,completed_utc:rules.completed_at,conclusion:rules.conclusion},all_pulls_completed:true,completed_utc:all,interval_since_previous_actual_pull_seconds:n,root_readmes_match_previous:repos.every(z=>z.root_matches_last_read),public_topic_readme:repos.find(z=>z.repository===r).topic_readme_blob,request,artifact:{id:art.id,name:art.name,bytes:art.size_in_bytes,sha256:art.digest.slice(7),member:'rules.json'},verbatim_result:{path:base+'original_4f20805d.json',bytes:h.bytes(rf.content),sha256:h.sha(rf.content),git_blob:rf.sha},mirrored_manifest:{path:path+'run.json',bytes:h.bytes(mf.content),sha256:h.sha(mf.content),blob:mf.sha,source_commit:ref},...extra};\nconst target=base+'artifact_4f20805d.json';const cp=await eval('('+load('checkpointFn')+')')(ref,{[info.verbatim_result.path]:rf.content,[target]:JSON.stringify(info,null,2)+'\\n'},'real-two-repository-pulls-round-'+round,'Record both actual repository pulls at refresh '+round);return{cp,info,target};\n}",
+    "extendGripReceipt": "function extendGripReceipt(prev, priorMeta, candidates) {\n  const h=eval('('+load('H')+')')(), prior=JSON.parse(prev);\n  if(h.bytes(prev)!==priorMeta.bytes||h.sha(prev)!==priorMeta.sha256)throw Error('Different prior cases');\n  const inputs={[priorMeta.path]:{ref:priorMeta.ref,bytes:priorMeta.bytes,sha256:priorMeta.sha256}};\n  const documents={[priorMeta.path]:prior}, sources=[];\n  const key=c=>[c.thickness_mm,c.waist,c.lower_pole].join('/');\n  const last=Object.fromEntries(prior.cases.map(c=>[key(c),c.accepted_controls]));\n  let added=0;\n  for(const source of candidates){\n    if(h.bytes(source.content)!==source.bytes||h.sha(source.content)!==source.sha256)throw Error('Different input '+source.path);\n    const data=JSON.parse(source.content),cases={};\n    for(const c of data.cases){\n      const id=key(c);\n      if(last[id]!==c.previous_count||c.accepted.length!==c.accepted_count-c.previous_count||!c.accepted.length)\n        throw Error('Incomplete or overlapping '+id);\n      cases[id]=[c.previous_count,c.accepted_count];last[id]=c.accepted_count;added+=c.accepted.length;\n    }\n    sources.push({path:source.path,cases});documents[source.path]=data;\n    inputs[source.path]={ref:source.ref,bytes:source.bytes,sha256:source.sha256};\n  }\n  const count=prior.accepted_case_control_pairs+added;\n  const plan={schema:'q151-sixteen-grip-chronologies-signed-load-continuation-v1',prior:priorMeta.path,\n    previous_count:prior.accepted_case_control_pairs,accepted_count:count,sources,inputs};\n  const original=load('q252gripMjs').split('const channels')[1].split('const [root, parameters, output]')[0];\n  const out=Function('const channels'+original+';return build;')()(plan,documents);\n  if(out.accepted_case_control_pairs!==count)throw Error('Different number of actual controls');\n  const stem='sixteen_grip_load_bounds_with_actual_'+count+'_controls_4f20805d';\n  return {count,files:{['parameters/'+stem+'.json']:JSON.stringify(plan,null,2)+'\\n',\n    ['results/source_receipts/'+stem+'.json']:JSON.stringify(out,null,2)+'\\n'}};\n}"
+  },
+  "rule58": {
+    "cp": {
+      "c": "3b6879ee9a6fcc247a2abe679ceeece10a72104c",
+      "tree": "975b3aa5df1b8a44321d9c5312ddf23a27feac62",
+      "inputs": [
+        [
+          "results/source_receipts/rules_refresh_round58_original_4f20805d.json",
+          1548,
+          "5133cdab779663df2f4dcc12e9edbc0649cbb8aaaf36da417721401b139119fc"
+        ],
+        [
+          "results/source_receipts/rules_refresh_round58_artifact_4f20805d.json",
+          2413,
+          "19a6c2cc4367e259e943ead6e2443f3e3b69f09fd33daac6c8421eeb60a1ce46"
+        ]
+      ]
+    },
+    "info": {
+      "round": 58,
+      "run_id": 47601112973,
+      "run_number": 239,
+      "workflow_attempt": 7,
+      "workflow_head": "8c3bb56f5640536142b9b7def636ff35e03fa6af",
+      "case": "rules-refresh",
+      "previous_round": {
+        "source_commit": "cd86a9f90da4fd2659b8a7f6e68b08a6c4137359",
+        "artifact_path": "results/source_receipts/rules_refresh_round57_artifact_4f20805d.json",
+        "artifact_sha256": "2976e0c1a1cbff7380eacde9a0d52a9d7216452332816eef7d29a2155ccc5021",
+        "original_result_path": "results/source_receipts/rules_refresh_round57_original_4f20805d.json",
+        "original_result_sha256": "f0ab4ddfa490147a6c1ae763f3f14cd3f411c3a7334bc27c85b13b7c3b0a0666"
+      },
+      "completed_job_id": 145991542423,
+      "job": {
+        "name": "rules-refresh",
+        "started_utc": "2026-12-06T07:09:56Z",
+        "completed_utc": "2026-12-06T07:13:49Z",
+        "conclusion": "success"
+      },
+      "all_pulls_completed": true,
+      "completed_utc": {
+        "Rogerhu12/math-research-public": "2026-12-06T07:13:33.369696+00:00",
+        "Rogerhu12/math-research": "2026-12-06T07:13:36.132973+00:00"
+      },
+      "interval_since_previous_actual_pull_seconds": {
+        "Rogerhu12/math-research-public": 2008.120633,
+        "Rogerhu12/math-research": 1935.080027
+      },
+      "root_readmes_match_previous": true,
+      "public_topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+      "request": {
+        "mode": "single_job_rerun_on_independent_rules_anchor",
+        "requested_utc": "2026-12-06 07:03:00 UTC",
+        "operation": "POST /repos/Rogerhu12/math-research-public/actions/jobs/145983920068/rerun",
+        "previous_job_id": 145983920068,
+        "accepted": true
+      },
+      "artifact": {
+        "id": 15975144214,
+        "name": "q151-extension-47601112973-7-rules-refresh",
+        "bytes": 3182,
+        "sha256": "47c2c7a985b1e686a6efbcc3e719d9e52c848d7027f69a44c3badcc23afa6313",
+        "member": "rules.json"
+      },
+      "verbatim_result": {
+        "path": "results/source_receipts/rules_refresh_round58_original_4f20805d.json",
+        "bytes": 1548,
+        "sha256": "5133cdab779663df2f4dcc12e9edbc0649cbb8aaaf36da417721401b139119fc",
+        "git_blob": "47d83fc5e10a9c6809650f9e5c0eab46dcff05b1"
+      },
+      "mirrored_manifest": {
+        "path": "results/runs/47601112973/extension-7-rules-refresh/run.json",
+        "bytes": 1561,
+        "sha256": "64fe6208f0574defc70cbc6fb10e7e43436a3c381153cccdaa921a40bf6ffd3f",
+        "blob": "e21859e3338bd9412574fdb9652e9fb91e54c045",
+        "source_commit": "39bc9c49c5343d02eae47d1edf5afc0ae78c7693"
+      }
+    },
+    "target": "results/source_receipts/rules_refresh_round58_artifact_4f20805d.json"
+  },
+  "rule59": {
+    "request": {
+      "mode": "single_job_rerun_on_independent_rules_anchor",
+      "requested_utc": "2026-12-06 07:36:00 UTC",
+      "original_job": 145991542423,
+      "res": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Action completed."
+          }
+        ],
+        "structuredContent": {
+          "success": true
+        },
+        "isError": false
+      }
+    },
+    "status": {
+      "utc": "2026-12-06 07:38:54 UTC",
+      "job": 146000175907,
+      "cond": null,
+      "status": "in_progress"
+    },
+    "anchor": 47601112973,
+    "attempt": 8
+  },
+  "completed_fold_figure": {
+    "source": "results/runs/47619922309/extension-1-plot-actual-fold-centers-and-measured-grip-prefix-loads",
+    "ref": "48a8f23b6895dec9a3f78819e22970bb04d616be",
+    "outputs": {
+      "W1_native_material_capture/capture.json": {
+        "bytes": 1761,
+        "sha256": "1145f23cbd7142a2549e176fc034e480bbf7309256755a829e4f15c7229d8af6"
+      },
+      "actual_fold_centers_at_four_nonzero_angles.csv": {
+        "bytes": 1070,
+        "sha256": "19a840edb98b7b989fc2e8a3178234e0ea3b739373c53bf54fa5ce0285728a82"
+      },
+      "actual_fold_centers_at_four_nonzero_angles.png": {
+        "bytes": 113591,
+        "sha256": "3e4b4fe87af43211df150c7ac0f0aba41fb554ca37d8414d17da751149b71a5c"
+      },
+      "registered_blob_prefetch.json": {
+        "bytes": 13641,
+        "sha256": "4187d15787d699cdaf7439d0c6703ef98140158401cf9e3cb7bfb18f2b77ec6a"
+      },
+      "registered_blob_prefetch_summary.json": {
+        "bytes": 801,
+        "sha256": "063647afd5f49fc560e615a49f5df819b71c1b71fe8f7267fcd654338f81efd4"
+      }
+    }
+  },
+  "docs": {
+    "c": "961bb1c2736d3515b0888db92d2b148bde0bc67c",
+    "tree": "e67389c688c135428cdca3f2ef81cf8219efb25d",
+    "inputs": [
+      [
+        "REPORT.md",
+        94955,
+        "4e20d933ce8e96d05f586a004ee4d0b19bedd97cceb7f4ea18876ab74c17e406"
+      ],
+      [
+        "notes/global_4f20805d/GAPS.md",
+        62193,
+        "0e9b1cd4ba26bf210aebbacdaf0b6ea29dc481d1755552b5284add137fdb1d60"
+      ],
+      [
+        "notes/held_and_free_shell_measurement_tables_4f20805d.md",
+        22255,
+        "e3e1e36fe6c9de7d101fcfed4a73e903605c04f8bda5f494ba37224c404c0792"
+      ]
+    ]
+  },
+  "grip256": {
+    "c": "9058d94ddfda3743e386ebcbc3fc4e814b7dc129",
+    "tree": "8f00e189cc6b2268f6104d27cbd61b745db4d844",
+    "inputs": [
+      [
+        "scripts/receive_sixteen_grip_load_bounds_with_actual_256_controls_4f20805d.mjs",
+        5570,
+        "d2cfca2a24ef906805ac64c5b9a28a13d4e293f9b28a1c7aecca1539ba5bbf67"
+      ],
+      [
+        "parameters/sixteen_grip_load_bounds_with_actual_256_controls_4f20805d.json",
+        3738,
+        "d35c10e55e2591d645df5e22db141832d18b589056bccded827b25e77e4cd2d4"
+      ],
+      [
+        "results/source_receipts/sixteen_grip_load_bounds_with_actual_256_controls_4f20805d.json",
+        38940,
+        "de8d9baef49ecb6347113dbf62e2daeefc7f7a83a85fc2aa80d630f655d4a432"
+      ]
+    ]
+  },
+  "plot256": {
+    "c": "c44449fe2c343e5b6c686d354fd7c4d2bd3e5dad",
+    "tree": "6b423a4236754541cd381dbd9bb589af6ebf6dd4",
+    "inputs": [
+      [
+        "scripts/plot_actual_grip_prefix_256_and_register_existing_fold_figure_4f20805d.py",
+        5805,
+        "97b50a7737db7142edb13b4d7cd64f38fdcbf2e6efabd37d0a3257704112680b"
+      ],
+      [
+        "parameters/plot_actual_grip_prefix_256_and_register_existing_fold_figure_4f20805d.json",
+        1149,
+        "a295454d5566e50be784753dc0584581b27da59307aee561ff32ed085aa0d055"
+      ],
+      [
+        "parameters/plot_actual_grip_prefix_256_and_register_existing_fold_figure_4f20805d_job.json",
+        464,
+        "1303c0c080171e9afa88d5e45989b4e6a12f0fd380da4eea3ca93b361cd90aa3"
+      ]
+    ]
+  },
+  "original_grip_sources": [
+    {
+      "path": "results/runs/47619922309/extension-1-read-seven-original-grip-archives-with-correct-signed-paths/output/three_grip_histories/H040_soft_sync/result.json",
+      "ref": "3db3e50cbe2b759d5b2f501af2891f9f18e17ec4",
+      "bytes": 5632,
+      "sha256": "487c6f74b2a9926893162808d29ad4a76bee6e1a4e4b51434ab5c3f70c3f6944"
+    },
+    {
+      "path": "results/runs/47619922309/extension-1-read-seven-original-grip-archives-with-correct-signed-paths/output/three_grip_histories/H060_soft_free/result.json",
+      "ref": "3db3e50cbe2b759d5b2f501af2891f9f18e17ec4",
+      "bytes": 4541,
+      "sha256": "a2e97bdd7afe722f8ed547a5c01b970e6c9fef60e58d20a3cc036cb8112d666e"
+    },
+    {
+      "path": "results/runs/47619922309/extension-1-read-seven-original-grip-archives-with-correct-signed-paths/output/three_grip_histories/H080_fixed_sync/result.json",
+      "ref": "3db3e50cbe2b759d5b2f501af2891f9f18e17ec4",
+      "bytes": 7675,
+      "sha256": "b3d7e3bef3d87de16f48994504e9aa7b4d7e8d07757be0753572f8cca4f28129"
+    },
+    {
+      "path": "results/runs/47619922309/extension-1-read-seven-original-grip-archives-with-correct-signed-paths/output/two_releases_two_histories/H020_fixed_free/result.json",
+      "ref": "3db3e50cbe2b759d5b2f501af2891f9f18e17ec4",
+      "bytes": 3859,
+      "sha256": "9d708076dc71b3460639c25fb5eec82b8a074d10298cd35eeb5ad373bc5eb418"
+    },
+    {
+      "path": "results/runs/47619922309/extension-1-read-seven-original-grip-archives-with-correct-signed-paths/output/two_releases_two_histories/H020_soft_free/result.json",
+      "ref": "3db3e50cbe2b759d5b2f501af2891f9f18e17ec4",
+      "bytes": 7580,
+      "sha256": "eebbb9e1be6acf6d7edbfdce058c8a392a85d2c8914606b8aaa271535bc88623"
+    }
+  ],
+  "minimum_K81_M11": {
+    "source": "results/runs/47615121425/extension-1-a30-K81-M11-minimum-from-actual-negative-middle-and-saved-source",
+    "ref": "1f090ea5a8eb3708f92dae7984a7de97d0dcaef0",
+    "actual_C_mm": 7.715631020891429,
+    "sha256": "c5e40a68a0402747b6eb0949339523f1cb8e550b12840926ff7ceb8556e23666",
+    "bytes": 61115
+  },
+  "capacity_latest_root": {
+    "ref": "6ba3a4405679676fb2cbfedf19db735612958544",
+    "tracked_bytes": 199231088
+  },
+  "next": "Wait for actual R59 on sole rules job and the published 256-render result. The four-angle PNG/CSV already exist. No physical work in this checkpoint."
+}
