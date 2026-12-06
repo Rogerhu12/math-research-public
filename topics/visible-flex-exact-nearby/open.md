@@ -8,7 +8,20 @@
 
 单独两块、开盘、有限矩零、局部满秩、训练网格零和条件预算均不能代替闭族。当前两条主路均保留明确的整函数缺口。
 
-## 2. 带真实握区的宏观四模盘：当前优先的完整闭桥
+
+## 当前优先：同一三重整球的完整标量零与全局逆
+
+实际两根weakGerm径族已保存18/25/34模完整输入和Möbius真实材料角核。34模固定γ=.704159701635579、538径panel、ε=.207125034972，完整像点云约5.1193%，尚无连续几何证。南北沿真实材料方向的二角jet分别重建，含全部过渡导数的同一标量v覆盖整个环带及两切圈；root独立同默认319钟、156角/3径分样点得|F|峰.0072823261、Wmin.647272614。这仍是近解和点样。
+
+[R478](results/R478-two-genuine-threefold-polar-caps-with-full-quantitative-boundary-graphs.md)与[R484](results/R484-a-full-scalar-dirichlet-chart-on-both-threefold-positive-polar-caps.md)支付两真实完整正帽及scalar Dirichlet→Neumann图。实际端口全函数和解析Jac接口已861f2e65，正在接入真正v,p中央方程。早先12物理模诊断虽有限残差1.22e−13，λ=−.00432394不能删；旧24模未收。新的[30阶Möbius scalar核](notes/2026-12-06-e68bc6c3-mobius-scalar-bvp-kernel.mjs)保两物理均值与轴心gauge，显式提供真cap和KW权接口；默认仍是诊断边界与forcing。
+
+[R482](results/R482-the-northern-scalar-mean-row-follows-from-threefold-spherical-holonomy.md)给真北mean兼容，[R483](results/R483-a-scalar-border-that-vanishes-by-the-axial-kazdan-warner-identity.md)给可自动消去的KW border。仍须取得全模解、正W、完整Jacobi逆与有效修正半径；有限Galerkin零不替代真解。
+
+[R479](results/R479-the-complete-optical-rotation-row-and-both-regular-turning-derivatives.md)/[R480](results/R480-effective-two-derivative-control-of-the-full-angular-airy-interaction.md)的全角转点计算已有证明。旧32标量光学末半的角势粗价约3319，不能授Neumann全逆；当前把Airy限于两端短窗，严格负中带改用物理τ的两支null通量，一阶系数样点积分为个位数。必须对同一新标量付款，不能沿用旧相位/旧几何。跨段C²试场的高阶正规化另须处理。
+
+原完整C路线同步继续：[R469](results/R469-a-wider-genuine-first-moment-continuum-and-a-horizontal-zero-exclusion.md)真首零连通域已[7/32,23/32]×[-1,1]；[R481](results/R481-a-positive-scalar-threshold-identity-for-the-complete-frozen-seam.md)将全C相等变为整阈值正体积曲线相等。现已用现存真实rim/矩保存整目标包络，未重跑旧成功PDE；实际正metric反解仍待。
+
+## 2. 原宏观四模盘：保留的完整闭桥路线
 
 ### 已经在同一盘上付清的部分
 
@@ -114,11 +127,11 @@ R411 已严格排除**原 R395 正 metric 与冻结 p0**这一个组合，不能
 
 [R455](results/R455-two-negative-true-cosine-moments-on-the-same-high-double-pulse-disk.md) 以原R447完整字节输入的新弱能量观测，真证高端同一盘d1<−5.57e−6且d2<−7.90609e−6。原先首矩信号被点态压力宽度淹没的问题已通过内部势能法解决；run47583359374成功。[R457](results/R457-a-genuine-first-moment-zero-on-a-strip-of-strictly-positive-fourth-moment-defect.md) 已在t=0的闭低条真证d1(0,0)>8.6426e−6、d1(0,1/16)<−1.6439e−6。因此同一实际盘有d1=0且d2>3.9461e−6，而且该条任何首矩零都保d2正。[R458](results/R458-a-genuine-first-moment-zero-on-a-strip-of-strictly-negative-fourth-moment-defect.md) 已完成高条 $t=1,-1/16\le s\le0$：左端 $d_1>.00001231578687$，右端 $d_1<-.00000558008$，整条 $d_2<-3.1445036\cdot10^{-6}$。故该同一真实高条有第一矩零且第四矩负，所有首矩零都保后者。下一步仍须贯穿 $t$ 的整侧面或真实零集连接。两条完整 $s$ 侧的实际射幅与 $t=0,1$ 两横边整段射幅现已付；$s=+1$ 的新短条根及两极交叉通过，根环比较继续。不得用未证明连续的选根拼成路径；两个矩共同零之后仍须全C零。
 
-[R469](results/R469-a-wider-genuine-first-moment-continuum-and-a-horizontal-zero-exclusion.md) 原位扩至整个 $[1/4,21/32]\times[-1,1]$：两条s侧真实首矩严格异号，R467直接给横贯该完整频带的同一紧连通零集。两个t端首矩零限制于 $(-5/8,5/8)$；新低 $s\in[1/16,1/8]$ 的真实首矩零均有 $d_2>3.72283808\cdot10^{-6}$。仍须整二维度或实际零集连接，继而完整C。
+[R469](results/R469-a-wider-genuine-first-moment-continuum-and-a-horizontal-zero-exclusion.md) 原位扩至整个 $[7/32,23/32]\times[-1,1]$：两条s侧真实首矩严格异号，R467直接给横贯该完整频带的同一紧连通零集。两个t端首矩零限制于 $(-5/8,5/8)$；新低 $s\in[1/16,1/8]$ 的真实首矩零均有 $d_2>3.72283808\cdot10^{-6}$。仍须整二维度或实际零集连接，继而完整C。
 
 [R471](results/R471-averaged-shape-transfer-for-the-genuine-double-pulse-family.md) 从同一实际平均形及内部纬度能量把全R422矩输入费用由92/97先收为54/57、再收为43/46；后一步的实际平均能量和26纬度段节省已付。低条所有真实首矩零均有 $d_2>9.515508\cdot10^{-6}$，高条均有 $d_2<-8.713912\cdot10^{-6}$。这些仍是两条不同横边上的性质。
 
-[R477](results/R477-sixteen-genuine-frozen-rows-and-a-full-profile-gap.md) 对同一R455高盘付sup>.00191049696、L2>.00120876603的完整差；只改mean/前三非恒行保此下界，改metric会动高行，未排全族。R469真首零连通域已[1/4,21/32]，两t端首零限制于(−5/8,5/8)；新第八余弦横贯零集未与首矩零合一。
+[R477](results/R477-sixteen-genuine-frozen-rows-and-a-full-profile-gap.md) 对同一R455高盘付sup>.00191049696、L2>.00120876603的完整差；只改mean/前三非恒行保此下界，改metric会动高行，未排全族。R469真首零连通域已[7/32,23/32]，两t端首零限制于(−5/8,5/8)；新第八余弦横贯零集未与首矩零合一。
 
 R415–418 的有限真实开像及保已配头降整个加权尾、R420/421 的真实正 Airy 与跨轴算子都已存在。尚无包含当前完整残差的非线性球、同一几何紧类下的逐 $N$ 零列，或排除坏边界的真实极小化论证。R417 的局部可行方向不能替代这些全局费用。守端三前沿路线使用自身输入；完整负传播、全函数硬端约束和有限边框仍须在一个自洽成员上支付。
 
