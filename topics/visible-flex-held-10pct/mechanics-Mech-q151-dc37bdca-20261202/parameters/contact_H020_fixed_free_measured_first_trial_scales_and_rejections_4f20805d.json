@@ -1,0 +1,48 @@
+{
+  "run_id": 47565662588,
+  "case": "contact-H020-fixed-free-from-9-archived-actual-states-to-first-return",
+  "sources": {
+    "manifest": {
+      "path": "results/runs/47565662588/extension-1-contact-H020-fixed-free-from-9-archived-actual-states-to-first-return/run.json",
+      "publication": "da6b7c9f1d295cb4c49fbffe107ac292d9e71534",
+      "bytes": 27289,
+      "sha256": "c2a92c8de6d0973080fd5c7ecad32d4b63c4e2549913e0e4bb1e58777831f06d"
+    },
+    "pointer": {
+      "path": "results/runs/47565662588/extension-1-contact-H020-fixed-free-from-9-archived-actual-states-to-first-return/output/source_path_progress.json",
+      "publication": "da6b7c9f1d295cb4c49fbffe107ac292d9e71534",
+      "bytes": 17718,
+      "sha256": "b93645cedc2d22de3f164f64c7935e6225a04ba0cc246f83549ea6c53c7b62fd"
+    },
+    "timing": {
+      "path": "results/runs/47565662588/extension-1-contact-H020-fixed-free-from-9-archived-actual-states-to-first-return/output/actual_material_search_call_times.json",
+      "publication": "da6b7c9f1d295cb4c49fbffe107ac292d9e71534",
+      "bytes": 13713,
+      "sha256": "25fc1aabcea3a8f340ed09fdde2d5339def171bc2b85a93d7518d4487ed56e8d"
+    },
+    "detail10": {
+      "path": "results/runs/47565662588/extension-1-contact-H020-fixed-free-from-9-archived-actual-states-to-first-return/output/path_objects/774ff63b7c49dc443596d156b1377125d923d18fbd241976f6b01f0ad1ecb161.json",
+      "publication": "da6b7c9f1d295cb4c49fbffe107ac292d9e71534",
+      "bytes": 29808,
+      "sha256": "774ff63b7c49dc443596d156b1377125d923d18fbd241976f6b01f0ad1ecb161"
+    },
+    "detail11": {
+      "path": "results/runs/47565662588/extension-1-contact-H020-fixed-free-from-9-archived-actual-states-to-first-return/output/path_objects/7053d633b9756d8eea0f4cf3fd23a000d0d52ac0cf56c2f47bc5bceecfbdf5e2.json",
+      "publication": "da6b7c9f1d295cb4c49fbffe107ac292d9e71534",
+      "bytes": 25191,
+      "sha256": "7053d633b9756d8eea0f4cf3fd23a000d0d52ac0cf56c2f47bc5bceecfbdf5e2"
+    },
+    "detail12": {
+      "path": "results/runs/47565662588/extension-1-contact-H020-fixed-free-from-9-archived-actual-states-to-first-return/output/path_objects/1d967ba42e10d7b670744896b071678ed55d6e0a6aa550e6a3531b7b063121a4.json",
+      "publication": "da6b7c9f1d295cb4c49fbffe107ac292d9e71534",
+      "bytes": 25063,
+      "sha256": "1d967ba42e10d7b670744896b071678ed55d6e0a6aa550e6a3531b7b063121a4"
+    },
+    "detail13": {
+      "path": "results/runs/47565662588/extension-1-contact-H020-fixed-free-from-9-archived-actual-states-to-first-return/output/path_objects/33b818b3695d5275686db8257c27c69942bd57250052b712472d4cb80a4fcc2b.json",
+      "publication": "da6b7c9f1d295cb4c49fbffe107ac292d9e71534",
+      "bytes": 25569,
+      "sha256": "33b818b3695d5275686db8257c27c69942bd57250052b712472d4cb80a4fcc2b"
+    }
+  }
+}
