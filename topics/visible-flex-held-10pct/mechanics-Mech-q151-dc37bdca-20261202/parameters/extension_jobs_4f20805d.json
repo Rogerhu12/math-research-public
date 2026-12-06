@@ -1,24 +1,80 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "231: read the 49 already measured chronological grip controls using the producer's original JSON-number ownership; extend the preserved H150/.2 mm 30-degree fixed-amplitude curve in its own material space while reusing its accepted i12 and all available same-field sources.",
+  "purpose": "232: continue the two actual grip histories from their original #221 fields; read the completed unpublished M13 pair and M11 thinner-wall archives without recomputation; test the two neighboring thicknesses of the measured K81 30-degree local fold.",
   "jobs": [
     {
-      "name": "ten-actual-first-return-loads-from-registered-fields",
-      "script": "read_ten_actual_grip_prefixes_from_registered_fields_4f20805d.py",
+      "name": "contact-H040-fixed-free-from-70-to-first-return",
+      "script": "contact_H040_fixed_free_H080_soft_sync_selected_material_from_221_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/read_ten_actual_grip_prefixes_from_registered_fields_4f20805d.json",
-        "--plan-sha256",
-        "3c6171383819d651e9ca61ee2a2dcb9147faf0fed416a1e8579f476c0b562071",
+        "--registration",
+        "{task}/parameters/contact_H040_fixed_free_own_first_return_4f20805d.json",
+        "--registration-sha256",
+        "2f2e39e52e968c85ba9a0b894c9959c499f57bbf50ebabdfa41022c9c35be2c0",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H040_fixed_free_221_actual_first_return_4f20805d.json",
+        "--resume-sha256",
+        "6db2c5ff6f04ea2feab7626835bc89d2302f7c857156cdd68d23419834668433"
       ]
     },
     {
-      "name": "H020-30-fixed-curve-actual-fields-own-3045-material-space",
-      "script": "amplitude_H020_fixed30_from_preserved_fields_in_own_material_space_4f20805d.py",
+      "name": "contact-H080-soft-sync-from-signed-221-archive-to-first-return",
+      "script": "contact_H080_soft_sync_221_signed_archive_to_first_return_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
+        "--registration-sha256",
+        "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H080_soft_sync_221_signed_archive_to_first_return_4f20805d.json",
+        "--resume-sha256",
+        "bc8b8f6fddef4ae841760f16767661da2bb3d09ca5c5e784ce82db0c0f5910ca"
+      ]
+    },
+    {
+      "name": "a90-original-M13-pair-and-M11-thinner-wall-readback",
+      "script": "read_a90_original_M13_pair_and_M11_thinner_wall_4f20805d.py",
+      "args": [
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--registration",
+        "parameters/read_a90_original_M13_pair_and_M11_thinner_wall_4f20805d.json",
+        "--sha256",
+        "bd521843989496f55a286fa75f46920935dee96630eef37f786f1043fc98b0c4"
+      ]
+    },
+    {
+      "name": "a30-K81-first-local-fold-099-neighbor-wall",
+      "script": "fold_a30_K81_actual_neighbor_walls_from_first_local_center_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -26,14 +82,30 @@
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/H020_fixed30_preserved_fields_own_material_space_4f20805d.json",
-        "--plan-sha",
-        "ed931c2fac8f2feb1037231764dd700bd42ba898f549c8a1ec639548d374d49b",
+        "--request",
+        "parameters/fold_a30_K81_actual_099_neighbor_wall_4f20805d.json",
+        "--request-sha",
+        "7cbc42b53fecec60253c964adb22ba7d62bfee3f75c772ef3e860219fc11d1f8",
         "--minutes",
-        "268",
-        "--max-steps",
-        "80"
+        "265"
+      ]
+    },
+    {
+      "name": "a30-K81-first-local-fold-101-neighbor-wall",
+      "script": "fold_a30_K81_actual_neighbor_walls_from_first_local_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a30_K81_actual_101_neighbor_wall_4f20805d.json",
+        "--request-sha",
+        "9053e198f4ccd5a21c2d47ab2e18a269f386293aef7aedec663edf2accf4e200",
+        "--minutes",
+        "265"
       ]
     }
   ]

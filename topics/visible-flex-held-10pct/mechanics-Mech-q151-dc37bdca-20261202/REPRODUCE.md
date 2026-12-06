@@ -79,3 +79,7 @@ python scripts/restore_archived_run_manifests_4f20805d.py
 ### 第231批
 
 [49旧握持实控读回与H150/.2 mm、30°原定幅曲线材料细化](notes/reproduction_batch231_4f20805d.md)。前者只修原JSON数值类型对应的归属签名，后者复用原25场与已受理半幅，逐量核两级结果；本批不预先宣告新增数值收敛。
+
+### 第232批
+
+[两条真实手持接续、30°两邻厚及90°完成工件的纯读](notes/reproduction_batch232_4f20805d.md)。三个接收结果均逐字重放核验；每个新任务的稳定作业JSON、原ZIP、当前场、允许空间及未通过量见本批记录。

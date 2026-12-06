@@ -1,0 +1,14 @@
+{
+  "name": "a90-original-M13-pair-and-M11-thinner-wall-readback",
+  "script": "read_a90_original_M13_pair_and_M11_thinner_wall_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--registration",
+    "parameters/read_a90_original_M13_pair_and_M11_thinner_wall_4f20805d.json",
+    "--sha256",
+    "bd521843989496f55a286fa75f46920935dee96630eef37f786f1043fc98b0c4"
+  ]
+}

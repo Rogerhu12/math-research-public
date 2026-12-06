@@ -1,0 +1,28 @@
+{
+  "name": "contact-H080-soft-sync-from-signed-221-archive-to-first-return",
+  "script": "contact_H080_soft_sync_221_signed_archive_to_first_return_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
+    "--registration-sha256",
+    "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H080_soft_sync_221_signed_archive_to_first_return_4f20805d.json",
+    "--resume-sha256",
+    "bc8b8f6fddef4ae841760f16767661da2bb3d09ca5c5e784ce82db0c0f5910ca"
+  ]
+}

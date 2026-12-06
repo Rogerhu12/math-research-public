@@ -1,0 +1,27 @@
+{
+  "run_id": 47561527976,
+  "job_id": 145803710152,
+  "source_commit": "c1e39808146627679d68f20a4a15adc9e8266f6a",
+  "case": "a90-M13-real-connected-pair-from-one-relaxed-interior-and-measured-endpoints",
+  "archive_id": 15961920734,
+  "archive_name": "q151-extension-47561527976-1-a90-M13-real-connected-pair-from-one-relaxed-interior-and-measured-endpoints",
+  "archive_bytes": 3520602185,
+  "archive_sha256": "6f147a3790fa80d4b7a9ff17ffc27b5c222a062320c1e6d1e99199dad1ede729",
+  "degree": 90,
+  "h_mm": 0.00218,
+  "old_native_columns": 4524,
+  "added_columns": 780,
+  "fixed_section_dimension": 5296,
+  "producer_request": [
+    "parameters/fold_a90_M13_connected_pair_from_measured_added_work_4f20805d.json",
+    "c8e4c2e7463445e2a4319a25e085a8d2e724d015db7b7594c513d87ba770e695"
+  ],
+  "producer_job": [
+    "parameters/fold_a90_M13_connected_pair_from_measured_added_work_4f20805d_job.json",
+    "ea5511cbc487327e99a713fdcbff1c448dd684371809a14b707219f27183ca00"
+  ],
+  "producer_entry": [
+    "scripts/fold_a90_M13_connected_pair_from_measured_added_work_4f20805d.py",
+    "93ba19069bc488a978dc3ac21e1d81c92f25bee701d7ac8dc53d2dcd1e05fcef"
+  ]
+}

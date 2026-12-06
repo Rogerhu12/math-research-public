@@ -1,0 +1,69 @@
+{
+  "additional_measured_case_controls": 3,
+  "cases": [
+    {
+      "case": "H040_fixed_free",
+      "thickness_mm": 0.4,
+      "waist": "fixed",
+      "lower_pole": "free_yaw",
+      "spring_coordinates": 0,
+      "allowed_shell": 633
+    }
+  ],
+  "sources": {
+    "H040_fixed_free/manifest": {
+      "path": "results/runs/47561527976/extension-1-contact-H040-fixed-free-actual-55-and-next-field-to-first-return/run.json",
+      "publication": "08deb58a298dcc7a4fd353f752864097e5e65a86",
+      "bytes": 28312,
+      "sha256": "8bfcb134ce45431ae8737d7fbad688054824b9daee53ffbdf918b2f237227469"
+    },
+    "H040_fixed_free/pointer": {
+      "path": "results/runs/47561527976/extension-1-contact-H040-fixed-free-actual-55-and-next-field-to-first-return/output/source_path_progress.json",
+      "publication": "08deb58a298dcc7a4fd353f752864097e5e65a86",
+      "bytes": 18750,
+      "sha256": "0a04d90e78ee3789185934c785d32e2a63cabc9da1a6e587aba9868ff287b618"
+    },
+    "H040_fixed_free/physical_continuation": {
+      "path": "parameters/contact_H040_fixed_free_207_actual_first_return_4f20805d.json",
+      "publication": "c1e39808146627679d68f20a4a15adc9e8266f6a",
+      "bytes": 9293,
+      "sha256": "3335ef3ec19fe0aceffb469e2c3c0b150220633d986efa644870579398bd5f5c"
+    },
+    "H040_fixed_free/new_registration": {
+      "path": "parameters/contact_H040_fixed_free_221_actual_first_return_4f20805d.json",
+      "publication": "05acfda9ed9527c6c3aa4246865af08c3864ff12",
+      "bytes": 10087,
+      "sha256": "6db2c5ff6f04ea2feab7626835bc89d2302f7c857156cdd68d23419834668433"
+    },
+    "H040_fixed_free/actual_original_chronological_prefix_from_archive.json": {
+      "path": "results/runs/47561527976/extension-1-contact-H040-fixed-free-actual-55-and-next-field-to-first-return/output/actual_original_chronological_prefix_from_archive.json",
+      "publication": "08deb58a298dcc7a4fd353f752864097e5e65a86",
+      "bytes": 26153,
+      "sha256": "ba61814128a99915d19e22c901813b662d37bf7b04b2be6726ea99ef35e00f93"
+    },
+    "H040_fixed_free/physical_012.json": {
+      "path": "results/runs/47561527976/extension-1-contact-H040-fixed-free-actual-55-and-next-field-to-first-return/output/physical_012.json",
+      "publication": "08deb58a298dcc7a4fd353f752864097e5e65a86",
+      "bytes": 17907,
+      "sha256": "1a686daa41ce5d8a5e87180242fb007dfea771b0affcb9e777fba22afa68a375"
+    },
+    "H040_fixed_free/source_step_012.json": {
+      "path": "results/runs/47561527976/extension-1-contact-H040-fixed-free-actual-55-and-next-field-to-first-return/output/source_step_012.json",
+      "publication": "08deb58a298dcc7a4fd353f752864097e5e65a86",
+      "bytes": 4769,
+      "sha256": "7b7731bdf6830227370b40a6180c5f0f0ac60af14f1656ba92dcb022632a1b68"
+    },
+    "H040_fixed_free/source_step_013.json": {
+      "path": "results/runs/47561527976/extension-1-contact-H040-fixed-free-actual-55-and-next-field-to-first-return/output/source_step_013.json",
+      "publication": "08deb58a298dcc7a4fd353f752864097e5e65a86",
+      "bytes": 4546,
+      "sha256": "dc21ac1e4d82ba237beb69964a0d286532b1211fdccdcf9cbf62770241a0aa30"
+    },
+    "H040_fixed_free/source_step_014.json": {
+      "path": "results/runs/47561527976/extension-1-contact-H040-fixed-free-actual-55-and-next-field-to-first-return/output/source_step_014.json",
+      "publication": "08deb58a298dcc7a4fd353f752864097e5e65a86",
+      "bytes": 4555,
+      "sha256": "73fa2b0899830ea88a96ecf3925f0005f70e42c684fcf35b3d2492c1bb278c07"
+    }
+  }
+}
