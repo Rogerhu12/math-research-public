@@ -40,14 +40,31 @@ class Arc:
         a,h,hd=self.raw(idx,u)
         return a-self.offset[idx],h,hd
     def inverse(self,idx,target,u):
-        lo=target-TAU;hi=target+TAU;x=np.clip(u,lo,hi)
-        for _ in range(15):
-            a,h,_=self.values(idx,x);r=a[:,0]-target
-            if abs(r).max()<7.e-13:break
-            hi=np.where(r>0,np.minimum(hi,x),hi);lo=np.where(r<0,np.maximum(lo,x),lo)
-            step=x-r/h[:,0];x=np.where((step>=lo)&(step<=hi),step,(hi+lo)/2)
-        if abs(self.values(idx,x)[0][:,0]-target).max()>2.e-11:raise ArithmeticError('unresolved positive inverse')
-        return x
+        # Because the positive lift fixes zero and adds 2pi per turn, these two material
+        # angles bracket the root independently of variation in density or angular phase.
+        turn=np.floor(target/TAU)
+        lo=turn*TAU;hi=(turn+1)*TAU
+        xl=np.clip(u,lo,hi)
+        for _ in range(10):
+            a,h,_=self.values(idx,xl);r=a[:,0]-target
+            done=abs(r)<5.e-13
+            if np.all(done):return xl
+            hi=np.where((r>0)&~done,xl,hi);lo=np.where((r<0)&~done,xl,lo)
+            step=xl-r/h[:,0]
+            xl=np.where(done,xl,np.where((step>lo)&(step<hi),step,(lo+hi)/2))
+        # Finish only unresolved labels. Every iteration halves a genuine monotone bracket.
+        missing=abs(self.values(idx,xl)[0][:,0]-target)>=5.e-13
+        if np.any(missing):
+            ids=idx[missing];val=target[missing];l=lo[missing];h=hi[missing]
+            for _ in range(55):
+                m=(l+h)/2;r=self.values(ids,m)[0][:,0]-val
+                l=np.where(r<=0,m,l);h=np.where(r>=0,m,h)
+            xl[missing]=(l+h)/2
+        residual=abs(self.values(idx,xl)[0][:,0]-target)
+        if residual.max()>2.e-11:
+            j=int(residual.argmax())
+            raise ArithmeticError(('positive angular inverse',float(residual[j]),int(idx[j]),float(target[j]),float(xl[j])))
+        return xl
     def field(self,u,t,choice):
         xx,uu=np.meshgrid(self.x,u,indexing='ij');idx=np.broadcast_to(np.arange(len(self.x))[:,None],xx.shape).ravel()
         x=xx.ravel();u=uu.ravel();th=np.pi*x/self.L;s=np.sin(th);c=np.cos(th);l=np.pi/self.L
