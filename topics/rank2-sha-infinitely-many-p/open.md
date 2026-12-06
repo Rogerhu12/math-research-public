@@ -197,3 +197,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1202 后的原门
 
 [原中心首位的两个真实谐和theta系数](results/R1202-the-original-center-as-two-harmonic-theta-coefficients.md) 已登记。两个同一原对象theta系数的和仍待无限p非零。谐和theta的全局非零、正密度单斜率、未除p的积分系数或改变旧selector均不能替代该指定差商系数。
+
+
+## R1203 后的原门
+
+[原中心首位降到固定层权p+1](results/R1203-the-original-center-in-weight-p-plus-one.md) 已登记。权已从3p−1降为p+1，原a_p加a_1仍需无限p非零。不能由固定层、模形式的某系数非零或q展开整体内容代替这两个带实际旧右移的指定系数。
