@@ -1,0 +1,14 @@
+{
+  "status": "floating numerical design; no continuous residual or existence certificate",
+  "runId": "47635271169",
+  "nodeVersion": "v24.22.3",
+  "parentRun": "47627920384",
+  "parentStateSha256": "2da6e6e1f5c0fffd5bea07a13ac1ede9d738eed407da6aae7dd6b19bf3cdff2f",
+  "seedNodes": 2244,
+  "nodes": 7232,
+  "splitPanels": 1039,
+  "maxInterpolation": 1.801216484206278e-7,
+  "threshold": 3e-11,
+  "target": 5e-13,
+  "reports": []
+}
