@@ -1,0 +1,93 @@
+name: Visible exact physical material finite part
+on:
+  push:
+    paths:
+      - '.github/workflows/visible-exact-r508-material-fp-e68-20261206.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: visible-exact-r508-material-fp-e68
+  cancel-in-progress: false
+jobs:
+  finite-part:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Check out the physical sources and compare both rules
+        run: |
+          set -euo pipefail
+          git init
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c protocol.version=2 fetch --filter=blob:none --depth=1 origin main
+          git sparse-checkout init --cone
+          git sparse-checkout set topics/visible-flex-exact-nearby
+          git checkout -B main FETCH_HEAD
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          mkdir -p "$RUNNER_TEMP/fp/cache"
+          git pull --rebase origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          git rev-parse HEAD | tee "$RUNNER_TEMP/fp/pulls.txt"
+          gh run download 47685692130 -R "$GITHUB_REPOSITORY" -n r487-final-27cddce-86e3bde-47685692130 -D "$RUNNER_TEMP/fp/cache"
+          python -m pip install --quiet numpy
+      - name: Integrate each regularized end and all physical angular modes
+        run: |
+          set -euo pipefail
+          task_dir="$RUNNER_TEMP/fp"
+          notes=topics/visible-flex-exact-nearby/notes
+          task_src="$notes/r508_physical_material_integral"
+          check_rules() {
+            git pull --rebase origin main
+            test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+            git rev-parse HEAD | tee -a "$task_dir/pulls.txt"
+          }
+          c=$(find "$task_dir/cache" -name physical-input.v8 -type f -print -quit)
+          test -n "$c"
+          (
+           node --max-old-space-size=2048 "$task_src/physical-time-input.mjs" "$c" "$task_dir" | tee "$task_dir/metric.log"
+          ) &
+          metric_pid=$!
+          while [ ! -f "$task_dir/roots.json" ]; do
+            kill -0 "$metric_pid" || { wait "$metric_pid"; exit 3; }
+            sleep 4
+          done
+          python -u "$task_src/integrate.py" "$task_dir" --inner-only | tee "$task_dir/inner.log"
+          wait "$metric_pid"
+          (
+            for j in 0 1 2 3; do
+              python -u "$task_src/integrate.py" "$task_dir" --shards 4 --shard "$j" > "$task_dir/part-$j.log" 2>&1 &
+              ids[$j]=$!
+            done
+            failed=0
+            for j in 0 1 2 3; do wait "${ids[$j]}" || failed=1; tail -6 "$task_dir/part-$j.log"; done
+            test "$failed" = 0
+            python "$task_src/combine.py" "$task_dir" 4
+          ) &
+          worker=$!
+          previous=$(date +%s)
+          while kill -0 "$worker" 2>/dev/null; do
+            if [ $(( $(date +%s) - previous )) -ge 2600 ]; then check_rules; previous=$(date +%s); fi
+            sleep 35
+          done
+          wait "$worker"
+          result=2026-12-07-e68bc6c3-R508-physical-material-integral-receipt.json
+          sync=2026-12-07-e68bc6c3-R508-physical-material-integral-sync.txt
+          check_rules
+          cp "$task_dir/material-finite-part-receipt.json" "$notes/$result"
+          cp "$task_dir/pulls.txt" "$notes/$sync"
+          git add "$notes/$result" "$notes/$sync"
+          git commit -m "Price the material phase on the complete physical negative band"
+          until git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)" push origin main; do
+            check_rules
+            cp "$task_dir/pulls.txt" "$notes/$sync"
+            git add "$notes/$sync"
+            git commit --amend --no-edit
+          done
