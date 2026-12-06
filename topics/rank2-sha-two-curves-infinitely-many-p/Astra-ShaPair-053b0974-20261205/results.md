@@ -183,3 +183,6 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 
 
 - [R138补篇：共享原U分母的二同源coset](results/R138-supplement-the-shared-unary-polynomial-on-the-two-isogeny-coset.md)：所有good plus Q的B_(Fr−1)精确二字符乘积、N/8与原Z_Q Möbius全积；保原刚化和未平方sign。真集合来自固定degree2 isogeny的非平凡coset，原marks在平凡coset；尚未等同原J正纤维积。
+
+
+- [R138第二补篇：同原Bα上的canonical C_Q](results/R138-second-supplement-the-canonical-root-on-the-shared-unary-polynomial.md)：直接使用私R355实际half和u，在真二字符coset上以fixed degree2/1函数恢复未开根的C_Q；保T0坐标与四deck相位。私R356另一fixed cover归先，原正纤维全族比较仍未证。

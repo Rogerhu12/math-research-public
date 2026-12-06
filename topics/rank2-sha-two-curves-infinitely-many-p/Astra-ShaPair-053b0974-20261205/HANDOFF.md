@@ -24,30 +24,32 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 完整旧接口、同步史和全部 R1–R130 细节见[已纠正归档](notes/handoff-interfaces-through-R130-corrected-20261206.md)。72d3定性density、6f31/ea01c4b6全深独立性、私95751727/daa9e1e的R337（E137坏137整个主部有限）均全文归先；2-primary归Evink–Top–Top。有限例外尚未全部处理。
 
-截至R137及R136旧Legendre补篇的完整接口见[上一交接归档](notes/handoff-interfaces-through-R137b-20261206.md)。R112对每个大研究p供正密度plus Q使真marked Miller Z_Q非p次幂；R128–131给原角同层唯一c_p∈Z_p，c_p≠0即可界whole指数，split情形亦有反向。c_p的跨p非零未证。方向已纠正，usual局部条件保持。
+截至R140及R138首补篇的完整接口见[本轮交接归档](notes/handoff-interfaces-through-R140-20261206.md)；更早证明和归先沿其链接保留，归档不表示未闭问题已解决。
 
-R129和R137现均覆盖两原曲、全大split/inert p及所有深度a：通常Sha含阶p^a元⇒每个相应Q的两个原角modp^a零；whole无限⇒其整个p-primary角消失。R137真实fine3保g3、b∈9Z3、12旧sheet及fine trace6H，解除了旧ceil(a/2)损失；例外独立Q/a/ℓ。
+**whole-primary入口：** R129与R137对两原曲、所有充分大split/inert p及每层a保通常Kummer：通常Sha含阶p^a元⇒每个相应Q两个原角modp^a零；whole无限⇒原角整个p-primary消失。137有唯一相容c_p∈Z_p，同层原角=c_p·η(v_Q)·固定Miller角，c_p≠0即给whole指数界；split反向R131亦证。R137真实fine3保g3、b∈9Z3、12旧sheet及trace6H，已解除旧half-depth。例外固定，与Q/a/ℓ无关。
 
-R132–135逐角识别原137×1、219×3真实theta相关，完整旧type和绝对常数分别−2、−1；有限域Taylor与字母gcd精确恢复B⁴。R135固定Cartier RR维界34/54及共同高度不自动增加usual行；Q929原H=0、高坐标142≠0的反例已存notes。R136 plus B_im⁴=G_+(0)^(8s)，固定137同源pencil、shifted旧Legendre period非挠；规范marked transport均Z_Q^137。原P137/Uδ=κΘχ(C/B)、κ²=−1/δ，真正全旧轨Traceπ保原H，但规范norm∞端1；oldη投影仍rank1。
+R112对每个大研究p已供正密plus Q使真Z_Q非p次幂，但原c_p非零未供。若仅有限成功素集S，Q≡9 mod16且Q≠1 modS中各奇素数的合适AP上两曲四个原角都identity；对每个S证明一次原角非identity即够。仅孤立角阶无界不够。
 
-[R138原迹与同一Fr−1除法函数](results/R138-the-original-angular-trace-and-the-frobenius-minus-one-division-function.md)用Qu+Ev=1、α=barπ−1、E=N−(a_Q−1)²，在真奇核以Bπ及Bk/Bα插值U_ar，得到原H的特征零mixed trace，保任意good study p读数。共终π≡5 mod8、2 mod137上，真实α-trace及其Wα=Σα/Σ^N给全部F_Q点核；Wα modbarπ=yL_N(x²)，固定Z_Q取其两个原marked导数比。偶α核留在E1，不经[2]冒充双射；研究p|N时不逐项断言1/α整。两种读取已放到同一函数，但原角乘积到Miller或AP非identity尚未证明。
+**原source与现有共同函数：** R132–135保两完整旧type、真实137×1/219×3 unary相关，绝对常数−2/−1及有限域结果式。R136在plus给B_im⁴=G_+(0)^(8s)。R135高Cartier坐标不自动是usual额外行，Q929原H0而高坐标142的反例已存。
 
-[R139原219旧73两轨](results/R139-the-original-219-section-on-the-two-old-isogeny-orbits.md)精确P219/P3δ=κΘχ(R)、κ²=−4/δ；真even度3 multiplicity保原四邻，全部55系数根核，signed平方矩0、立方矩−3。单一旧L、实际代数residue给Sω=κΣr_A dlog L(Z−A)，真实reference权与old3均保。分离端逐角Trace及规范norm∞端1；R=r·[1+i]^*r使旧非挠单位在终值相消。root/global全exact脚本及全文核；未把加法迹或旧单位当原水平非零。
+R136旧Legendre投影及R139分别严格P137/Uδ=κΘR、κ²=−1/δ，P219/P3δ=κΘR、κ²=−4/δ；后者完整degree3 multiplicity与四邻保留。单一旧单位L的实际residue微分Sω=κΣr_A dlog L(Z−A)恢复原source。两原规范norm∞端都1，固定非挠旧period不可替换该终值。
 
-私957/R355（c5ea8e32，canonical48e4b35a）已全文归先：原v在J_T的真half和canonical C_Q∈(F_Q×)^4、C_Q⁸=Z_Q；全角Π_Q^+/C_Q∈μ8仍未证，五例只校准。
+[R138](results/R138-the-original-angular-trace-and-the-frobenius-minus-one-division-function.md)以Bπ及Bk/Bα真U_ar特征零插值，α=barπ−1；原mixed trace及原marked导数比同用Wα。偶α核留E1，p|N不逐项断言1/α整。[首补篇](results/R138-supplement-the-shared-unary-polynomial-on-the-two-isogeny-coset.md)在全部plus Q给Bα(X)=∏((1−X)²−vX)，v^n=−1、χ(v+4)=−1、N/8因子，原Z_Q是其fixed Möbius全积。集合为固定degree2-isogeny的非平凡coset，原marks在平凡coset。
 
-[R140全原角的相对Weil符号](results/R140-a-relative-weil-symbol-for-the-full-original-angular-row.md)在特征零用真正P_d′,ar作速度、group-log整数lift作权，显式slopes f_J及balanced O项给dual-number principal divisor。固定旧L互反与实际κr_A线性和恢复全部Xi、完整群环H及任意modm原角首矩；2/4、两个Euler分子、usual研究处整性都保。未把代数residue当整数幂，也未由modQ加法推mod(Q−1)乘法。root/global全文独核。
+[R138第二补篇](results/R138-second-supplement-the-canonical-root-on-the-shared-unary-polynomial.md)对私R355同一个canonical C_Q直接给C_Q=∏_{v∈V_Q}u²g(x₁,v)g(x₂,v)/g(x₃,v)，g=(x²−1)²−vx²。四个DW的deck character相消，x(A)=0处g=1严格保；不任取第八根。与原正纤维Π_Q^+的全族比较仍未证。
 
-[R138二同源补篇](results/R138-supplement-the-shared-unary-polynomial-on-the-two-isogeny-coset.md)在全部good plus Q精确Bα(X)=∏_{v^n=−1,χ(v+4)=−1}((1−X)²−vX)，有N/8因子；原Z_Q=∏ c⁸(x_+/x_−)²(v−v_+)/(v−v_−)。同一原U_ar分母，偶核sign严格相消。此集合是固定φ:E1→y²=x³+4x非平凡有理coset的μ4商，原marks在平凡coset；不需R138较强ray。根/global全文核，根5个独立Miller比较一致。它与原J_Q正纤维的完整乘积比较仍未证。
+[R140](results/R140-a-relative-weil-symbol-for-the-full-original-angular-row.md)在特征零用原reference theta为dual-number速度，显式slopes和balanced O项，经真旧L Weil互反恢复全原H群环与modm首角；residue是线性权，2/4、两Euler分子及usual研究处整性都保。没有由modQ加法冒推出mod(Q−1)乘法。
 
-当前继续R132–140单一原theta trace及结果式到固定marked Miller值的实际互反，以及跨p原角阶供给。若仅有限成功p为S，R129/R137及两原表的even系数使Q≡9 mod16、Q≠1 mod每个S中odd素数的合适AP上两曲全部原B恒identity；必须在每个此类AP证明一次原B非identity。这里只是准确待证接口。只有完整证明列results，有限数证列notes。
+**最新归先：** 私957/R355（c5ea8e32，48e4b35a）原v的真half与canonical C_Q⁸=Z_Q；R356（b49bb4fe，f27a0b70）将同C_Q写成fixed h∘[2]的C2³全split纤维乘积，c与branch修正完整。公6da0/R1（32850ab7，687339c3）固定旧非挠V的独立Kummer证明它不能成为原B的固定非挠乘法修正于正密度；不排moving C_Q或a=0比较。这些根/global均全文核，不重做。
+
+当前继续两个真实原约束的共同primitive73·137·Q网及原Bα到fixed marked范数的完整互反；主目标和后续整体目标均未完成。
 
 ## 实际同步与规则
 
-最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28、16:59、17:19、18:10:28、18:46:51、19:21:50两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；17:10再403，17:18 probe仍拒，17:26:22恢复后先原子续交方向修订。18:11:31再遇403；18:26:02单probe恢复；19:08:38再403，完整待交稿保留，global唯一probe于19:23:48恢复。18:27 API重读私根同blob，private_read_commit为只读更新，非actual pull。
+最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28、16:59、17:19、18:10:28、18:46:51、19:21:50两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；17:10再403，17:18 probe仍拒，17:26:22恢复后先原子续交方向修订。18:11:31再遇403；18:26:02单probe恢复；19:08:38再403，完整待交稿保留，global唯一probe于19:23:48恢复。19:44 API重读私根同blob；19:54:17两库literal pull仍启动前502。private_read_commit为只读更新，非actual pull。
 
-- public_read_commit: 34bf340d23849c9682ea4dafd0869041ecaad983
-- private_read_commit: 22b7d72cb3836e61a50850a41983f1c2762853d9
+- public_read_commit: f8c5938eb86f6250a1a5a1e0d96c8993c13b884f
+- private_read_commit: e09585c244d9bddb2a2ffe569155323d176bc19d
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
