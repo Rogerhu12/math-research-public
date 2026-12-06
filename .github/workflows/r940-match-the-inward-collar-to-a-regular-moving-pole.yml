@@ -1,0 +1,36 @@
+name: Match an inward clamped collar to the regular pole of its closed elbow
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-match-the-inward-collar-to-a-regular-moving-pole.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  match:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the frozen physical equations and new geometry inputs
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/ea7f808d6d117df6cac70e1ea7c794b946fdafd7/topics/visible-flex-new-mechanism/scripts/r940_match_the_inward_critical_slope_collar_across_a_real_nonaxisymmetric_elbow_to_the_regular_modes_of_a_complete_curved_nose.py" -o closed.py
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/2d6ee8d43537290385eb55e93ed608fd0cd82d81/topics/visible-flex-new-mechanism/computations/eccentric-inward-tail-regular-polar-mode-pencil-20261206.json" -o inputs.json
+          test "$(git hash-object closed.py)" = "0088903a68cda17e313c760048a7acd26468bf70"
+          test "$(git hash-object inputs.json)" = "dab63fb93754fa09ae0fc77f480b8fca367a1291"
+          python -m py_compile closed.py
+          python -m pip install --disable-pip-version-check numpy scipy
+      - name: Screen hard geometry and solve each surviving two-ended physical pencil
+        run: python -u closed.py inputs.json results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: inward-critical-collar-closed-elbow-mode-equations
+          path: results
+          if-no-files-found: warn
+          retention-days: 45
