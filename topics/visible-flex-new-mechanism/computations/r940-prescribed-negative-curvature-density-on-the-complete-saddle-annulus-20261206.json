@@ -17,6 +17,8 @@
   "angular": 1536,
   "radial": 64,
   "prior_hard_window": 47618080538,
-  "engine_git_blob": "305d25ec6cdbd45122c032914239004925955ef2",
-  "cartesian_git_blob": "c6b876da274ab32de6031aee1d34be6061be481c"
+  "engine_git_blob": "02b5204fdc837552dffaba01c58899532f6a264a",
+  "cartesian_git_blob": "c6b876da274ab32de6031aee1d34be6061be481c",
+  "prior_incomplete_run": 47628535321,
+  "prior_completed_quadrants": 0
 }
