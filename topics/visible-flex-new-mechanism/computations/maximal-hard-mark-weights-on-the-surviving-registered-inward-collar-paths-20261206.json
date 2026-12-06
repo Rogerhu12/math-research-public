@@ -1,0 +1,20 @@
+{
+  "shape": {
+    "nose": 1.025,
+    "bend": 2.085,
+    "flare": 1.019,
+    "shell_radius": 3.46,
+    "shell_offset": 0.7,
+    "outer_roll": 1.035
+  },
+  "orders": [
+    6,
+    9,
+    12,
+    15
+  ],
+  "pole_cut": 0.002,
+  "slabs": 18,
+  "tail_layers": 7,
+  "max_poses": 8
+}
