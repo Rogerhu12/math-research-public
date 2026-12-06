@@ -1,0 +1,1248 @@
+{
+  "source_commit": "5aab33fac36c5203cb16fdfffceaaebf0d878cc8",
+  "space": "original signed L2/F15 fixed C and S curves",
+  "measure_order": [
+    "total_J",
+    "membrane_J",
+    "bending_J",
+    "mid_abs",
+    "exterior_abs",
+    "interior_abs",
+    "maximum_surface_abs"
+  ],
+  "controls_per_curve": 25,
+  "number_of_curves": 30,
+  "sections": [
+    {
+      "body": "H150",
+      "h_mm": 0.1,
+      "source": {
+        "h_mm": 0.1,
+        "path": "results/H150_h010_L2_125_actual_zero_connections_4f20805d.csv",
+        "sha256": "43b2fea587012011591f285f89917d6da712e6885f58d94836887e1ce1b3ff28",
+        "body": "H150",
+        "bytes": 66302
+      },
+      "curves": [
+        {
+          "degree": 0,
+          "peak_control_indices": [
+            [
+              24
+            ],
+            [
+              5
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ]
+          ],
+          "peak_values": [
+            0.0002156483441235201,
+            0.0000020963393342151844,
+            0.00021419165344372447,
+            0.00012994326808342984,
+            0.0008664032740586642,
+            0.0008204430937836526,
+            0.0008664032740586642
+          ],
+          "sampled_energy_rise_from_full_J": 0.0002156483441235201,
+          "strict_interior_energy_minima": [],
+          "strict_interior_energy_maxima": []
+        },
+        {
+          "degree": 30,
+          "peak_control_indices": [
+            [
+              0
+            ],
+            [
+              5
+            ],
+            [
+              0
+            ],
+            [
+              4
+            ],
+            [
+              24
+            ],
+            [
+              0
+            ],
+            [
+              24
+            ]
+          ],
+          "peak_values": [
+            0.00023512974319836477,
+            0.0000030275386245973646,
+            0.0002336155763588055,
+            0.0002416020085381733,
+            0.0008664026958013363,
+            0.0008359943018587943,
+            0.0008664026958013363
+          ],
+          "sampled_energy_rise_from_full_J": 0,
+          "strict_interior_energy_minima": [
+            12
+          ],
+          "strict_interior_energy_maxima": []
+        },
+        {
+          "degree": 45,
+          "peak_control_indices": [
+            [
+              0
+            ],
+            [
+              4
+            ],
+            [
+              0
+            ],
+            [
+              4
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ],
+          "peak_values": [
+            0.0004334091682048415,
+            0.000004207001923109043,
+            0.00043054162160914355,
+            0.00027232324839838843,
+            0.001171365315436703,
+            0.0011556398325862144,
+            0.001171365315436703
+          ],
+          "sampled_energy_rise_from_full_J": 0,
+          "strict_interior_energy_minima": [],
+          "strict_interior_energy_maxima": []
+        },
+        {
+          "degree": 60,
+          "peak_control_indices": [
+            [
+              0
+            ],
+            [
+              4
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ],
+          "peak_values": [
+            0.0006099243811227353,
+            0.000005178691332257553,
+            0.0006058075381614976,
+            0.0002962214398049125,
+            0.0014271192874100724,
+            0.0014101486480104521,
+            0.0014271192874100724
+          ],
+          "sampled_energy_rise_from_full_J": 0,
+          "strict_interior_energy_minima": [],
+          "strict_interior_energy_maxima": []
+        },
+        {
+          "degree": 90,
+          "peak_control_indices": [
+            [
+              0
+            ],
+            [
+              4
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ],
+          "peak_values": [
+            0.0007711219265547644,
+            0.000006143510076913886,
+            0.0007658542248759768,
+            0.000328558059072199,
+            0.001587875018324561,
+            0.0015863270725666513,
+            0.001587875018324561
+          ],
+          "sampled_energy_rise_from_full_J": 0,
+          "strict_interior_energy_minima": [],
+          "strict_interior_energy_maxima": []
+        }
+      ]
+    },
+    {
+      "body": "H150",
+      "h_mm": 0.2,
+      "source": {
+        "h_mm": 0.2,
+        "path": "results/H150_h020_L2_125_actual_zero_connections_4f20805d.csv",
+        "sha256": "eb21773f1239f0d897b13cad9931f04fc465e17fb9049219f344358dd522712e",
+        "body": "H150",
+        "bytes": 65881
+      },
+      "curves": [
+        {
+          "degree": 0,
+          "peak_control_indices": [
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ]
+          ],
+          "peak_values": [
+            0.0017029872321126123,
+            0.00002117160139109902,
+            0.0016818156307215133,
+            0.0002669960895885791,
+            0.001818130777362044,
+            0.0016741821251947879,
+            0.001818130777362044
+          ],
+          "sampled_energy_rise_from_full_J": 0.0017029872321126123,
+          "strict_interior_energy_minima": [],
+          "strict_interior_energy_maxima": []
+        },
+        {
+          "degree": 30,
+          "peak_control_indices": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              4
+            ],
+            [
+              24
+            ],
+            [
+              0
+            ],
+            [
+              24
+            ]
+          ],
+          "peak_values": [
+            0.0018572476128455434,
+            0.00002340731520435929,
+            0.001833840297641184,
+            0.00038343285358079433,
+            0.0018181311876908643,
+            0.0016828729900262478,
+            0.0018181311876908643
+          ],
+          "sampled_energy_rise_from_full_J": 0,
+          "strict_interior_energy_minima": [
+            12
+          ],
+          "strict_interior_energy_maxima": []
+        },
+        {
+          "degree": 45,
+          "peak_control_indices": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ],
+          "peak_values": [
+            0.00342251732187719,
+            0.00004371335669172665,
+            0.0033788039651854633,
+            0.00045507417949652666,
+            0.002452920380213434,
+            0.00230588714900655,
+            0.002452920380213434
+          ],
+          "sampled_energy_rise_from_full_J": 0,
+          "strict_interior_energy_minima": [],
+          "strict_interior_energy_maxima": []
+        },
+        {
+          "degree": 60,
+          "peak_control_indices": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ],
+          "peak_values": [
+            0.004815405655919784,
+            0.00006221469260584747,
+            0.0047531909633139365,
+            0.0005257606364817429,
+            0.002969479108974509,
+            0.002797347260239511,
+            0.002969479108974509
+          ],
+          "sampled_energy_rise_from_full_J": 0,
+          "strict_interior_energy_minima": [],
+          "strict_interior_energy_maxima": []
+        },
+        {
+          "degree": 90,
+          "peak_control_indices": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ],
+          "peak_values": [
+            0.006087340214308498,
+            0.00007911911514149662,
+            0.006008221099167001,
+            0.0005818064095376564,
+            0.0033483312120927583,
+            0.003130267730814389,
+            0.0033483312120927583
+          ],
+          "sampled_energy_rise_from_full_J": 0,
+          "strict_interior_energy_minima": [],
+          "strict_interior_energy_maxima": []
+        }
+      ]
+    },
+    {
+      "body": "H150",
+      "h_mm": 0.4,
+      "source": {
+        "h_mm": 0.4,
+        "path": "results/H150_h040_L2_125_actual_zero_connections_4f20805d.csv",
+        "sha256": "2d2faf1ac49a2ccadb37a23c7a5e0484a5d52a06952b1c3c7bd540470b562ec9",
+        "body": "H150",
+        "bytes": 65177
+      },
+      "curves": [
+        {
+          "degree": 0,
+          "peak_control_indices": [
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ]
+          ],
+          "peak_values": [
+            0.013301061367904847,
+            0.00031186588360203343,
+            0.012989195484302813,
+            0.0006068831332510685,
+            0.0035760275617914956,
+            0.0031576508051438124,
+            0.0035760275617914956
+          ],
+          "sampled_energy_rise_from_full_J": 0.013301061367904847,
+          "strict_interior_energy_minima": [],
+          "strict_interior_energy_maxima": []
+        },
+        {
+          "degree": 30,
+          "peak_control_indices": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ],
+            [
+              24
+            ],
+            [
+              0
+            ],
+            [
+              24
+            ]
+          ],
+          "peak_values": [
+            0.014491056490721806,
+            0.00035688327613216266,
+            0.014134173214589643,
+            0.0006727492108571975,
+            0.003576026761136,
+            0.003370771912831822,
+            0.003576026761136
+          ],
+          "sampled_energy_rise_from_full_J": 0,
+          "strict_interior_energy_minima": [
+            12
+          ],
+          "strict_interior_energy_maxima": []
+        },
+        {
+          "degree": 45,
+          "peak_control_indices": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ],
+          "peak_values": [
+            0.02670610082699943,
+            0.0006450062334725093,
+            0.026061094593526922,
+            0.0009085596359492868,
+            0.004947969756588159,
+            0.004464355632316318,
+            0.004947969756588159
+          ],
+          "sampled_energy_rise_from_full_J": 0,
+          "strict_interior_energy_minima": [],
+          "strict_interior_energy_maxima": []
+        },
+        {
+          "degree": 60,
+          "peak_control_indices": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ],
+          "peak_values": [
+            0.03757449419429523,
+            0.0008978349155027363,
+            0.036676659278792496,
+            0.0010879885991472384,
+            0.006026363459893054,
+            0.005430956661216416,
+            0.006026363459893054
+          ],
+          "sampled_energy_rise_from_full_J": 0,
+          "strict_interior_energy_minima": [],
+          "strict_interior_energy_maxima": []
+        },
+        {
+          "degree": 90,
+          "peak_control_indices": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ],
+          "peak_values": [
+            0.047501742046739924,
+            0.0011239460958534337,
+            0.04637779595088649,
+            0.0012730383284287475,
+            0.006867778586100274,
+            0.006123219435830101,
+            0.006867778586100274
+          ],
+          "sampled_energy_rise_from_full_J": 0,
+          "strict_interior_energy_minima": [],
+          "strict_interior_energy_maxima": []
+        }
+      ]
+    },
+    {
+      "body": "H150",
+      "h_mm": 0.6,
+      "source": {
+        "h_mm": 0.6,
+        "path": "results/H060_L2_fixed_125_4f20805d.csv",
+        "sha256": "71145a5fe2f4c970f1969811c3fd37a90df58f8d53adef4250d1eb7ab801e98c",
+        "body": "H150",
+        "bytes": 60340
+      },
+      "curves": [
+        {
+          "degree": 0,
+          "peak_control_indices": [
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ]
+          ],
+          "peak_values": [
+            0.04388293051674813,
+            0.001432242999000542,
+            0.04245068751774759,
+            0.0009857700411460312,
+            0.005223376322138523,
+            0.004535169753766575,
+            0.005223376322138523
+          ],
+          "sampled_energy_rise_from_full_J": 0.04388293051674813,
+          "strict_interior_energy_minima": [],
+          "strict_interior_energy_maxima": []
+        },
+        {
+          "degree": 30,
+          "peak_control_indices": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              0
+            ],
+            [
+              24
+            ]
+          ],
+          "peak_values": [
+            0.04776465791235445,
+            0.0016072797519405492,
+            0.0461573781604139,
+            0.0009857700411460312,
+            0.005223376322138523,
+            0.005029888014266006,
+            0.005223376322138523
+          ],
+          "sampled_energy_rise_from_full_J": 0,
+          "strict_interior_energy_minima": [
+            12
+          ],
+          "strict_interior_energy_maxima": []
+        },
+        {
+          "degree": 45,
+          "peak_control_indices": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ],
+          "peak_values": [
+            0.08809545138578437,
+            0.0028294994497245016,
+            0.08526595193605986,
+            0.001346718194217964,
+            0.0071826245661904455,
+            0.006969299316103283,
+            0.0071826245661904455
+          ],
+          "sampled_energy_rise_from_full_J": 0,
+          "strict_interior_energy_minima": [],
+          "strict_interior_energy_maxima": []
+        },
+        {
+          "degree": 60,
+          "peak_control_indices": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ],
+          "peak_values": [
+            0.12400236524249511,
+            0.003872035465004967,
+            0.12013032977749015,
+            0.001608118623691708,
+            0.008786081898638009,
+            0.008345754360486353,
+            0.008786081898638009
+          ],
+          "sampled_energy_rise_from_full_J": 0,
+          "strict_interior_energy_minima": [],
+          "strict_interior_energy_maxima": []
+        },
+        {
+          "degree": 90,
+          "peak_control_indices": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ],
+          "peak_values": [
+            0.15681804063875218,
+            0.004797237175320325,
+            0.15202080346343186,
+            0.0018653477047818868,
+            0.010069359946001043,
+            0.009658520289706242,
+            0.010069359946001043
+          ],
+          "sampled_energy_rise_from_full_J": 0,
+          "strict_interior_energy_minima": [],
+          "strict_interior_energy_maxima": []
+        }
+      ]
+    },
+    {
+      "body": "H150",
+      "h_mm": 0.8,
+      "source": {
+        "h_mm": 0.8,
+        "path": "results/H150_h080_L2_125_actual_zero_connections_4f20805d.csv",
+        "sha256": "f5f43d4e7bae7ad4d6b2c4e3e75746ae0260191c3f26e26a88fb5f03a7940e0a",
+        "body": "H150",
+        "bytes": 64706
+      },
+      "curves": [
+        {
+          "degree": 0,
+          "peak_control_indices": [
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ]
+          ],
+          "peak_values": [
+            0.10190822734183629,
+            0.0039079368920196525,
+            0.09800029044981663,
+            0.001312183739579372,
+            0.006912746132406748,
+            0.006022288908063358,
+            0.006912746132406748
+          ],
+          "sampled_energy_rise_from_full_J": 0.10190822734183629,
+          "strict_interior_energy_minima": [],
+          "strict_interior_energy_maxima": []
+        },
+        {
+          "degree": 30,
+          "peak_control_indices": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ],
+          "peak_values": [
+            0.11086187190070584,
+            0.004361384269445142,
+            0.1065004876312607,
+            0.0013121837555495307,
+            0.006912746002973126,
+            0.007006560878388962,
+            0.007006560878388962
+          ],
+          "sampled_energy_rise_from_full_J": 0,
+          "strict_interior_energy_minima": [
+            12
+          ],
+          "strict_interior_energy_maxima": []
+        },
+        {
+          "degree": 45,
+          "peak_control_indices": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ],
+          "peak_values": [
+            0.2047119239152872,
+            0.007514364630653836,
+            0.19719755928463337,
+            0.0017248029211205601,
+            0.009203762749605956,
+            0.009796107812231015,
+            0.009796107812231015
+          ],
+          "sampled_energy_rise_from_full_J": 0,
+          "strict_interior_energy_minima": [],
+          "strict_interior_energy_maxima": []
+        },
+        {
+          "degree": 60,
+          "peak_control_indices": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ],
+          "peak_values": [
+            0.28834797136551865,
+            0.010149630397543801,
+            0.27819834096797486,
+            0.0020664585094149392,
+            0.01121738068580392,
+            0.011776326359677116,
+            0.011776326359677116
+          ],
+          "sampled_energy_rise_from_full_J": 0,
+          "strict_interior_energy_minima": [],
+          "strict_interior_energy_maxima": []
+        },
+        {
+          "degree": 90,
+          "peak_control_indices": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ],
+          "peak_values": [
+            0.36482238713594695,
+            0.01249225498922193,
+            0.35233013214672504,
+            0.002274204891981891,
+            0.012922028502834013,
+            0.013473038489825347,
+            0.013473038489825347
+          ],
+          "sampled_energy_rise_from_full_J": 0,
+          "strict_interior_energy_minima": [],
+          "strict_interior_energy_maxima": []
+        }
+      ]
+    },
+    {
+      "body": "D150",
+      "h_mm": 0.6,
+      "source": {
+        "path": "results/D150_h060_L2_125_own_zero_endpoints_4f20805d.csv",
+        "h_mm": 0.6,
+        "body": "D150",
+        "sha256": "58a66787320dcb6ed0133f9201e41b06de1e78dd660453d6fff8be6b103e238d",
+        "bytes": 63732
+      },
+      "curves": [
+        {
+          "degree": 0,
+          "peak_control_indices": [
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ]
+          ],
+          "peak_values": [
+            0.043307983444162985,
+            0.0015851580539879401,
+            0.04172282539017504,
+            0.0012003837332099192,
+            0.006293943007978122,
+            0.005395334475985827,
+            0.006293943007978122
+          ],
+          "sampled_energy_rise_from_full_J": 0.043307983444162985,
+          "strict_interior_energy_minima": [],
+          "strict_interior_energy_maxima": []
+        },
+        {
+          "degree": 30,
+          "peak_control_indices": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              24
+            ],
+            [
+              24
+            ],
+            [
+              0
+            ],
+            [
+              24
+            ]
+          ],
+          "peak_values": [
+            0.047121755706473506,
+            0.001768419666197476,
+            0.04535333604027603,
+            0.0012003837357472725,
+            0.006293942128670152,
+            0.006257278052824007,
+            0.006293942128670152
+          ],
+          "sampled_energy_rise_from_full_J": 0,
+          "strict_interior_energy_minima": [
+            12
+          ],
+          "strict_interior_energy_maxima": []
+        },
+        {
+          "degree": 45,
+          "peak_control_indices": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ],
+          "peak_values": [
+            0.08697148642258803,
+            0.0030703157857813437,
+            0.08390117063680669,
+            0.0015919717564613063,
+            0.008436873813351837,
+            0.0087445373041829,
+            0.0087445373041829
+          ],
+          "sampled_energy_rise_from_full_J": 0,
+          "strict_interior_energy_minima": [],
+          "strict_interior_energy_maxima": []
+        },
+        {
+          "degree": 60,
+          "peak_control_indices": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ],
+          "peak_values": [
+            0.12247079237655716,
+            0.0041661670696665045,
+            0.11830462530689065,
+            0.0019007416813589012,
+            0.010350615284069786,
+            0.010499487983138699,
+            0.010499487983138699
+          ],
+          "sampled_energy_rise_from_full_J": 0,
+          "strict_interior_energy_minima": [],
+          "strict_interior_energy_maxima": []
+        },
+        {
+          "degree": 90,
+          "peak_control_indices": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ],
+          "peak_values": [
+            0.15492474044738835,
+            0.005139102278720252,
+            0.1497856381686681,
+            0.002129979852214558,
+            0.011901022810336667,
+            0.0120579774352265,
+            0.0120579774352265
+          ],
+          "sampled_energy_rise_from_full_J": 0,
+          "strict_interior_energy_minima": [],
+          "strict_interior_energy_maxima": []
+        }
+      ]
+    }
+  ],
+  "scope": "Peak indices refer to the original measured fixed controls. Spatial refinement of a peak and convergence over every intermediate control are separate numerical questions."
+}
