@@ -1,0 +1,75 @@
+name: Twelve actual tilted initial cores with new nested charts and radial floors
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261206-run-twelve-new-tilted-cores-and-changed-floors-once.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r940-tilted-core-astra-4fe8b2c7
+  cancel-in-progress: false
+jobs:
+  actual-tilted-initial-core:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONPATH: '${{ github.workspace }}'
+      SCRIPT: topics/visible-flex-new-mechanism/scripts/r940_build_actual_tilted_initial_saddles_with_a_nested_core_domain_and_new_floor_and_normal_fans.py
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261206-twelve-actual-tilted-initial-cores-with-three-different-floor-lifts.json
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_build_actual_tilted_initial_saddles_with_a_nested_core_domain_and_new_floor_and_normal_fans.py
+            /topics/visible-flex-new-mechanism/computations/20261206-twelve-actual-tilted-initial-cores-with-three-different-floor-lifts.json
+      - name: Read exact rules and the new scientific input
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib,json,os
+          def blob(s): return hashlib.sha1(b'blob '+str(len(s)).encode()+b'\0'+s).hexdigest()
+          for path,pin in [('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topics/visible-flex-new-mechanism/README.md','54ea7190110fd3437ef032ea4d51363d401ac264'),(os.environ['SCRIPT'],'56cc9a4e95832224adc9d02b0039f8c406945557'),(os.environ['CONFIG'],'293fbfce5d97955cea1345f811001ab787299401')]:
+              actual=blob(Path(path).read_bytes())
+              assert actual==pin,(path,actual,pin)
+              print('ACTUAL_PIN',path,actual,flush=True)
+          compile(Path(os.environ['SCRIPT']).read_bytes(),os.environ['SCRIPT'],'exec')
+          PY
+      - name: Restore the original analytic core and fan engines
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3dde1ea2a0770d9510b067a9e36a655c42a4e5ee/topics/visible-flex-new-mechanism/scripts/r940_build_the_complete_inward_core_as_a_true_graph_and_round_its_actual_saddle_rim_before_fitting_the_whole_ball_conditions.py" -o r940_build_the_complete_inward_core_as_a_true_graph_and_round_its_actual_saddle_rim_before_fitting_the_whole_ball_conditions.py
+          test "$(git hash-object r940_build_the_complete_inward_core_as_a_true_graph_and_round_its_actual_saddle_rim_before_fitting_the_whole_ball_conditions.py)" = "43676d135239855d535a1c0d4c39c62ad83486bf"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/bb8e6ec834ade29c65ecda59740a97cb810c5601/topics/visible-flex-new-mechanism/scripts/r940_build_a_raised_radial_core_with_two_actual_normal_fans_and_a_complete_vertical_curtain.py" -o r940_build_a_raised_radial_core_with_two_actual_normal_fans_and_a_complete_vertical_curtain.py
+          test "$(git hash-object r940_build_a_raised_radial_core_with_two_actual_normal_fans_and_a_complete_vertical_curtain.py)" = "aa609acad4012273d0f9cdd6fbc66858bd0b6a35"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/f9626ff8b77f9b790f2e904c45a63d5866c8a05d/topics/visible-flex-new-mechanism/scripts/r940_twist_the_complete_smaller_inward_core_before_rebuilding_its_true_parallel_surface_and_both_circular_normal_fans.py" -o core_first_yaw.py
+          test "$(git hash-object core_first_yaw.py)" = "893cb5142ea26cb5f2d60ce9dbb93d0aac23ee04"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/fa7d0f6624132075c988cb15d40e940da91ff5a3/topics/visible-flex-new-mechanism/scripts/r940_construct_the_actual_noncoaxial_initial_core_and_both_true_normal_fans_for_a_displaced_hard_pole.py" -o noncoaxial_core.py
+          test "$(git hash-object noncoaxial_core.py)" = "f6a22f764a6b5bfc6b65fe66a7c60458607b077a"
+          python3 -m venv "$RUNNER_TEMP/static-intrinsic-runtime"
+          "$RUNNER_TEMP/static-intrinsic-runtime/bin/pip" install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+          "$RUNNER_TEMP/static-intrinsic-runtime/bin/python" -m py_compile *.py
+      - name: Read each new tilted core with its own actual floor and both normal fans
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          "$RUNNER_TEMP/static-intrinsic-runtime/bin/python" "$SCRIPT" --config "$CONFIG" --out actual-tilted-initial-cores
+      - name: Save each new core, ordinary parallel surface and actual circular fans
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: actual-tilted-initial-cores-fields
+          path: actual-tilted-initial-cores/
+          if-no-files-found: error
+          retention-days: 45
