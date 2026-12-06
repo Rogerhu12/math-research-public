@@ -81,4 +81,3 @@ if __name__=="__main__":
         return f"{v//u}.{v%u:0{n}d}"
     print(json.dumps({"endSup":up(a),"endDerivativeSup":up(b),
         "firstSixChordLower":[str((angular_denominator(i)*10**9)//1/10**9) for i in range(1,7)]},indent=2))
-

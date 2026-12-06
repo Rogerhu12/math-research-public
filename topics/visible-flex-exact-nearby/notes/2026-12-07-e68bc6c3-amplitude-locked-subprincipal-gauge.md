@@ -44,7 +44,7 @@ $$
 Extend $U$ by the identity on the complementary modes. $U$ is exactly unitary, including at the cutoff. For real $f$, put $f_0=\|f\|_\infty$, $f_d=\|f'\|_\infty$, $f_{[1]}=f_0+f_d/(2J)$. The identity $[D,T_f]=-iT_{f'}$ gives both $\|K_f\|_{0\to1},\|K_f\|_{-1\to0}\le f_{[1]}$ and $\|K_f\|_{0\to0}\le f_0/J$. It gives $\|iT_aD^{-1}-K_a\|_{-1\to1}\le a_d/2$. For either sign and $0\le t\le1$, Duhamel's commutator formula gives
 $$
  \|e^{\pm tK_g}\|_{\pm1\to\pm1}\le1+t g_d/J^2,\qquad
- \|e^{\pm tK_g}-I\|_{-1\to0},\ 
+ \|e^{\pm tK_g}-I\|_{-1\to0},\
  \|e^{\pm tK_g}-I\|_{0\to1}\le t g_{[1]}.
 $$
 For the first bound use $\|[D,K_g]\|_{0\to0}\le g_d/J$ and $\|z\|_0\le J^{-1}\|z\|_1$; the dual estimate follows by adjoint. For the second, write the exponential difference as the integral of $K_g e^{tK_g}$ on $L^2$, and use the adjoint for the other order.
@@ -65,3 +65,12 @@ The [R515 arithmetic](../results/R515-the-signed-first-phase-on-the-locked-three
 
 The [rational calculator](2026-12-07-e68bc6c3-amplitude-locked-subprincipal-gauge.py) takes upper bounds on all positive coefficients through $M$, a two-sided residual $\sum_{|j|>M}j^2|\widehat a_j|$, and $B_2$. It uses the actual $2|\sin(\pi j\alpha)|$ bounds mode by mode and the all-integer lower bound $.3846/j$ on the remaining tail. Its two input conventions distinguish the material primitive and the full directional coefficient. Only the endpoint part and its two norm bounds have been evaluated on the locked field here. A complete return estimate still needs the material Fourier enclosure, directional wave remainders and complementary blocks.
 
+## A finite gauge and a uniform material error
+
+There is a less demanding form for an actual finite-part enclosure. Choose a real symbol $a_L$ with the exact mean $\bar a$ for which the preceding gauge is priced. It may be a finite Fourier polynomial, or may include the known end coboundary exactly. Leave $r=a-a_L$ as a function with $\|r\|_\infty\le d$. Use the same $B'_2$ formula with $a_L,g_L$ and the *physical* $B_2$ of the original return. On the conjugated **$H^{-1}$** block the additional term is $e^{-G}iT_rD^{-1}e^{G_+}R$. Its $H^{-1}\to L^2$ norm is at most $(1+g_d/J^2)d$, because $D^{-1}:H^{-1}\to L^2$ is isometric and the left exponential is unitary on $L^2$. The true model inverse maps $L^2\to H^{-1}$ with norm at most $1/.6123940$ for $J\ge200$. The sufficient contraction test on this block is therefore
+$$
+ (1+g_d/J^2)d+B'_2/J+
+ \sum_\sigma (1+g_d/J^2)^{1+\sigma}B^{\rm adj}_{1+\sigma}/J^\sigma
+ <.6123940 .
+$$
+Here the additional original error bound is $H^{-1}\to H^\sigma$, or equivalently its adjoint $H^{-\sigma}\to H^1$. Use that orientation for this test. No derivative or Wiener second moment of the remaining $r$ enters it. In particular one can take $a_L=\bar a$ and $g_L=0$ if the entire angular oscillation is bounded in the uniform norm. This form preserves the physical early and late endpoint contributions when the input enclosure is already the complete directional phase.
