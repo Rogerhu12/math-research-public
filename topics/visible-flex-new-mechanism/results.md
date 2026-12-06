@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [同一非旋转度量承载整个正出口相位族](results/R940-a-single-nonrotational-metric-continues-every-positive-rim-phase-and-its-curvature-trace-detects-unmarked-motion-in-any-closed-completion.md)。内在曲率的单侧导数逐标固定整圆。任闭补件只有有限种硬盘登记，任一严格标幅时间窗都含真正去标形变。
+
 - [正曲率真出口接整圈可展环带](results/R940-the-new-positive-curvature-outlet-has-an-exact-registered-developable-extension-of-unit-width-and-a-short-completely-thick-exit.md)。给出同一精确度量的一单位材料径宽、全角无折的真实登记、整尾曲率 <2.22。首 .001 径宽与硬盘、静盖保全部单位法球和 9.986 直径预算。
 
 - [七个径向共度量的真盘跨入正曲率区](results/R940-seven-radial-metric-disks-with-angular-mean-curvature-cross-from-negative-to-positive-curvature-and-two-scaled-cuts-have-complete-normal-strips.md)。d025-c040 两个出口整盘的普通法管半径均超过物理 1，所有材料点对全相短弦界成立，内偏移边圈投影严格星形。
