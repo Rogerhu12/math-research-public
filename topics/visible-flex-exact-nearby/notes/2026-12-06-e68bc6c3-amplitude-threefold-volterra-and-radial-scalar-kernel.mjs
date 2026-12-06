@@ -106,13 +106,29 @@ function spinFourth(m,ds,u,rho,eps,A,B,shift){if(options.angularOrder===2)return
  const L=l+(a[k]-2*l+a[j]-v*cz+w*by)/24,V=v+(bp-2*v+bm-w*ax+l*cz)/24,W=w+(c[k]-2*w+c[j]-l*by+v*ax)/24,tt=Math.sqrt(L*L+V*V+W*W),sn=Math.sin(tt)/tt,co=Math.cos(tt),dd=2*(Math.sin(tt/2)/tt)**2*(L*x+V*y+W*z),nx=co*x+sn*(V*z-W*y)+L*dd,ny=co*y+sn*(W*x-L*z)+V*dd;
  z=co*z+sn*(L*y-V*x)+W*dd;x=nx;y=ny;}return y-Math.cos(Math.PI/MODE);
 }
+function clockGradient(mat,u,rho,eps,A,B,shift){
+ const {m,n,ds,C,T}=mat,fourth=options.angularOrder!==2,cw=fourth?clockCache.get(m):ds;const G=Array(m),H=Array(m),X=Array(m),Gx=vec(m),Gy=vec(m);
+ const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],minus=(a,b)=>a.map((q,j)=>q-b[j]),ghost=(i,sg)=>[G[i][0],sg*G[i][1],G[i][2]];
+ for(let i=0;i<m;i++)G[i]=[-rho*(1+eps*(A[i]+shift))*cw[i],rho*eps*B[i]*cw[i],-u*cw[i]];
+ function unpack(i){let l=ghost(Math.max(0,i-1),i?1:-1),r=ghost(Math.min(m-1,i+1),i+1<m?1:-1);return [l,r,minus(r,l)];}
+ const rot=(h,a,sg)=>{const w=Math.hypot(...h),s=sg*Math.sin(w)/w,c=Math.cos(w),dot=h[0]*a[0]+h[1]*a[1]+h[2]*a[2],v=2*(Math.sin(w/2)/w)**2*dot,p=cross(h,a);return a.map((x,j)=>c*x+s*p[j]+h[j]*v);};
+ let x=[0,1,0];for(let i=0;i<m;i++){let h=G[i];if(fourth){const [l,r,d]=unpack(i),cr=cross(h,d);h=h.map((v,j)=>v+(l[j]+r[j]-2*v-cr[j])/24);}
+ H[i]=h;x=rot(h,x,1);X[i]=x;}
+ let lambda=[0,1,0];for(let i=m-1;i>=0;i--){const h=H[i],t=Math.hypot(...h),y=cross(X[i],lambda),hy=cross(h,y),hy2=cross(h,hy),a=2*(Math.sin(t/2)/t)**2,b=t<.05?1/6-t*t/120+t**4/5040:(t-Math.sin(t))/t**3,z=y.map((v,j)=>v-a*hy[j]+b*hy2[j]);lambda=rot(h,lambda,-1);
+ if(!fourth){Gx[i]+=z[0];Gy[i]+=z[1];continue;}
+ const [l,r,d]=unpack(i),zd=cross(z,d),gz=cross(G[i],z),j=Math.max(0,i-1),k=Math.min(m-1,i+1);
+ Gx[i]+=(22*z[0]+zd[0])/24;Gy[i]+=(22*z[1]+zd[1])/24;
+ Gx[j]+=(z[0]-gz[0])/24;Gy[j]+=(i?1:-1)*(z[1]-gz[1])/24;
+ Gx[k]+=(z[0]+gz[0])/24;Gy[k]+=(i+1<m?1:-1)*(z[1]+gz[1])/24;
+ }
+ let d=vec(2*n),sum=0;for(let i=0;i<m;i++){const x=-rho*eps*cw[i]*Gx[i],y=rho*eps*cw[i]*Gy[i];sum+=x;for(let j=0;j<n;j++){d[j]+=x*C[i][j];d[n+j]+=y*T[i][j];}}return {d:Float64Array.from(d,v=>-v/sum),sum};
+}
 function fields(mat,row,z,eps,jac=false){
  const {C,T,m,n,ds}=mat,{u,k}=row,rho=Math.sqrt(1-u*u),c=k/(rho*rho);let A=vec(m),B=vec(m);for(let i=0;i<m;i++)for(let j=0;j<n;j++){A[i]+=C[i][j]*z[j];B[i]+=T[i][j]*z[n+j];}
  let a0=-A.reduce((v,x,i)=>v+x*ds[i]*MODE/Math.PI,0),der=0;const doSpin=(x)=>spinFourth(m,ds,u,rho,eps,A,B,x);
  if(eps){der=-eps*rho*rho*Math.PI/MODE*Math.sin(Math.PI/MODE);for(let jj=0;jj<5;jj++){const f=doSpin(a0),d=.0006;if(Math.abs(f)<3e-15)break;der=(doSpin(a0+d)-doSpin(a0-d))/(2*d);a0-=f/der;if(!Number.isFinite(a0)||Math.abs(eps*a0)>2)throw Error('ring period');}
  const d=.0005;der=(doSpin(a0+d)-doSpin(a0-d))/(2*d);}
- let da0=vec(2*n);if(jac&&eps)for(let j=0;j<2*n;j++){let d=.00004,ar=j<n?A:B,b=j<n?C:T;for(let i=0;i<m;i++)ar[i]+=d*b[i][j%n];let p=spin(m,ds,u,rho,eps,A,B,a0);for(let i=0;i<m;i++)ar[i]-=2*d*b[i][j%n];let f=spin(m,ds,u,rho,eps,A,B,a0);for(let i=0;i<m;i++)ar[i]+=d*b[i][j%n];da0[j]=-(p-f)/(2*d*der);}
-
+ let da0=jac&&eps?clockGradient(mat,u,rho,eps,A,B,a0).d:vec(2*n); 
  let out=vec(2*n),J=jac?mx(2*n,2*n):null,peak=0,minQ=3,va=jac?vec(2*n+2):null,vb=jac?vec(2*n+2):null;
  if(jac&&!mat.XC){mat.XC=[];mat.XS=[];for(let i=0;i<m;i++){const y=(i+.5)*Math.PI/m;mat.XC.push(Float64Array.from({length:2*n+2},(_,j)=>Math.cos(j*y)/m));mat.XS.push(Float64Array.from({length:2*n+2},(_,j)=>Math.sin(j*y)/m));}}
  for(let j=0;j<n;j++){out[n+j]=-u*(1+c)*z[n+j];if(jac)J[n+j][n+j]=-u*(1+c);for(let k=Math.max(0,j-1);k<=Math.min(n-1,j+1);k++){const q=MODE*(k+1)*(k===j?mat.A:mat.B/2);out[j]+=q*z[n+k];if(jac)J[j][n+k]+=q;}}
