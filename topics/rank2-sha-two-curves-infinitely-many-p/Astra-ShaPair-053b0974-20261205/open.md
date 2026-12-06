@@ -124,3 +124,6 @@ R147把原137两分量的固定order17/34 CM theta关系、全部ray平方角群
 
 
 R147补篇现已完成两单侧ray F/S与双侧Ψ的真正inclusion–exclusion，得到整个P U_Q Tr(βΩ_Q)=H′_Q P fΠ。Qn的右kernel边界连augmentation都可非零，且在a_n=0时会单独留下depleted部分；故通常Sha约束只直接作用于completed行。原非回溯Q递推已全付；下一缺口是该completed投影period与真实J_T标记的独立评价，而非再证明它属于同一Hecke模块。
+
+
+R147第二补篇保留P后真正2-old translates，将三completed项的表示tensor统一为原E137/E1相反平方射线加两个fixed order17槽；未评旧17特殊值或规范linear period。私R365的finite-primary前件不能由MW混合高度非零删除；R367已付total length但未供一般cp非零；R368仅增fixed37。公7c95真实Shapiro障碍表明R145还须控制actual moving norm的额外算术，已归先。
