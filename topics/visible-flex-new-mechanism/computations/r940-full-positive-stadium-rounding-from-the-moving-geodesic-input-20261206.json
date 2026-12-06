@@ -1,0 +1,24 @@
+{
+  "base": "6318308e473fc9724d81084624c9028d2806600d",
+  "side": "1500e9aad2c9688dd9ccf511f3ce6ff80bad605c",
+  "source": "144252b21413e45ed44ce99c2794e0648f4a1c82",
+  "direction": "Gauss–Codazzi on the actual fixed polynomial smooth-maximum branch; individual fields and sampled XYZ compatibility",
+  "layouts": [
+    [
+      192,
+      12,
+      320
+    ],
+    [
+      384,
+      24,
+      640
+    ]
+  ],
+  "phases": [
+    0,
+    0.25,
+    0.75,
+    0.95
+  ]
+}
