@@ -126,7 +126,7 @@ def bernstein_on_minus_one_to_one(p):
     n=len(p)-1
     powers=[sum((p[i]*comb(i,j)*((-1)**(i-j))*2**j
                  for i in range(j,n+1)),arb(0)) for j in range(n+1)]
-    return tuple(sum((powers[j]*A(F(comb(k,j),comb(n,j)))
+    return tuple(sum((powers[j]*comb(k,j)/comb(n,j)
                       for j in range(k+1)),arb(0)) for k in range(n+1))
 
 
