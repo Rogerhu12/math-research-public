@@ -1,0 +1,149 @@
+{
+  "schema": "q151-paired-documentation-and-rule-receiving-260",
+  "previous_checkpoint": "a23ea44e45b337143968997c188255f2e5f6bcd7",
+  "main_259": {
+    "commit": "c19402d15808d61214b04e4561312ed516f8e82a",
+    "B": "9da5f285956946b1c182993a623ee36b60a43207",
+    "bytes": 199250167
+  },
+  "capacity": {
+    "commit": "162c2c151050d6df1ba4bb54752d07ea275f586c",
+    "parent": "74554326116ec3061af13410b24193f6c67235fe",
+    "root": "b8cbfb0bed69ca5aede2fbfe6eeaa9faf4130fb6",
+    "B": "3a4208353fb910813cbc7f99020549e1336ea420",
+    "priorB": "7a0f6f4992b24d334fd72fc6d1f5ce0653cd3c70",
+    "before": 199545644,
+    "bytes": 198606443,
+    "net": 939201,
+    "files": 68
+  },
+  "catalog": {
+    "path": "results/source_receipts/archived_completed_runtime_and_coordinate_transport_checks_4f20805d.json",
+    "bytes": 41501,
+    "sha256": "39a76714bfdda8d7288e5527025a3c797f790ce9c6d37ac1a139d34e91e7f220"
+  },
+  "restorer": {
+    "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+    "bytes": 51112,
+    "sha256": "e05164ab8e2da05f408c5bb8457f75438a536cec83ec579302fd8569adb2ea08"
+  },
+  "measured_load_385": {
+    "c": "b692cd86bc889cb9dde38c6a406189f9ff9ef630",
+    "tree": "dcf6c8161dec90f4c79adaee50e86b585c15144c",
+    "inputs": [
+      [
+        "scripts/receive_sixteen_grip_load_bounds_with_actual_385_controls_4f20805d.mjs",
+        5925,
+        "dd779d226fcc80aabd33ae992f284b5f48b18598cd08c2713d8e8d42041be23b"
+      ],
+      [
+        "parameters/sixteen_grip_load_bounds_with_actual_385_controls_4f20805d.json",
+        1909,
+        "9ead4f603e1e01959b05100a85a663e56833ee5a827108dbea42ba6f666c8eaa"
+      ],
+      [
+        "results/source_receipts/sixteen_grip_load_bounds_with_actual_385_controls_4f20805d.json",
+        36973,
+        "4683981e3c0e65f9072ce313008d2b4af172940ddde62c403bb489710864f5eb"
+      ]
+    ]
+  },
+  "document_259": {
+    "c": "f4b6e075146a7c116f8846527ea4d27ee6a206f3",
+    "tree": "456623699aa11c9f89c9c3e355ca434af4bbdf8c",
+    "inputs": [
+      [
+        "REPORT.md",
+        98972,
+        "ad01d1d6ce90539e3dcb84636ed93d43a24e3ee86fb6748802253e22ee512b58"
+      ],
+      [
+        "notes/global_4f20805d/GAPS.md",
+        66799,
+        "ad9ed752ea72b7050a34d0cb0325092da467021a0a53484a8fc93c26c49fc869"
+      ],
+      [
+        "notes/held_and_free_shell_measurement_tables_4f20805d.md",
+        29109,
+        "6b164ba11047b989c1974f5f6d4b686c6d369eadd96d58a2853becca9d3fedbd"
+      ]
+    ]
+  },
+  "document_260": {
+    "c": "9191bad974b1fc7d5525e6fdb9dcf99647e8afe6",
+    "tree": "a247b69028ddd3a4d6e393ec2a0cc5e9be6aeda3",
+    "inputs": [
+      [
+        "REPORT.md",
+        98059,
+        "204e3fea71e606dc01e8226b014deff71164991011f19d6a79bc4a72716f0a0e"
+      ],
+      [
+        "notes/global_4f20805d/GAPS.md",
+        67033,
+        "44fbe2b9f3951e22b25756e13303d546e47fd5f359bc493e1a9e3635a4008aea"
+      ],
+      [
+        "notes/held_and_free_shell_measurement_tables_4f20805d.md",
+        29693,
+        "9fcd20cfbbf34733c71d290dd98137ca395831be04a0475816aecd1129c1199a"
+      ]
+    ]
+  },
+  "figure_260": {
+    "c": "74d998955dc70b5ac6ea1b6ff5d061a29a91ca61",
+    "tree": "2fa362764f855aecd579e9e3e45db62e7871b9cc",
+    "inputs": [
+      [
+        "scripts/plot_H080_soft_sync_actual_complete_first_held_cycle_4f20805d.py",
+        8572,
+        "be4aef7f6b0f73e5a7cc6ead6ea307e4ec9ca358e15b9ee210fd4917a43c5bf7"
+      ],
+      [
+        "parameters/plot_H080_soft_sync_actual_complete_first_held_cycle_4f20805d.json",
+        651,
+        "13c9f66e675a1496dfcd1fc9b57cac1f72277d4ca35705500d1c37ab5b3ec8be"
+      ],
+      [
+        "parameters/plot_H080_soft_sync_actual_complete_first_held_cycle_4f20805d_job.json",
+        424,
+        "60259c2b6d8d697b197d8a4d1412c10553c000cf5473fba50e2d03a87cfa0d79"
+      ]
+    ]
+  },
+  "rule_62": {
+    "checkpoint": "149fc83421a2dbc773982b10884a9078f8ee803b",
+    "artifact_path": "results/source_receipts/rules_refresh_round62_artifact_4f20805d.json",
+    "job_id": 146023677350,
+    "run_id": 47601112973,
+    "attempt": 11,
+    "completed_utc": {
+      "Rogerhu12/math-research-public": "2026-12-06T09:07:32.321864+00:00",
+      "Rogerhu12/math-research": "2026-12-06T09:07:34.976203+00:00"
+    }
+  },
+  "rule_63_requested": {
+    "job_id": 146023677350,
+    "request_utc": "2026-12-06 09:34:00 UTC",
+    "run_id": 47601112973,
+    "expected_attempt": 12,
+    "repeated_request": false
+  },
+  "sources": {
+    "reader_script": "scripts/read_compact_H080_and_H060_completed_path_receipts_from_256_4f20805d.py",
+    "reader_commit": "0b39a7e66955de70022ba20844f1c0cf62eff414",
+    "actual_soft_sync": {
+      "ref": "897f3d53a624d5945216f263a78a7c2f16094548",
+      "path": "results/runs/47630955029/extension-1-publish-two-signed-grip-path-counts-loads-and-returns-from-256/output/H080_soft_sync_signed_path.json",
+      "bytes": 57613,
+      "sha256": "ad13f625b7c40acbedaa08047d59a33425cfcb87b20e90022b841586f8249280"
+    },
+    "actual_fixed_free": {
+      "ref": "897f3d53a624d5945216f263a78a7c2f16094548",
+      "path": "results/runs/47630955029/extension-1-publish-two-signed-grip-path-counts-loads-and-returns-from-256/output/H060_fixed_free_signed_path.json",
+      "bytes": 9701,
+      "sha256": "0ea48b40067cdbd2b38f7081bbd2a26ece23bf63a78fd120153d561465f95b77"
+    }
+  },
+  "pending": "The 145-control graphic was submitted to the parent as a pure renderer. Record an actual PNG only after the job finishes. Receive R63 with the previous R62 artifact and actual rule readback. Keep all source hashes on the original committed files."
+}
