@@ -9,8 +9,8 @@ const up=x=>{if(!Number.isFinite(x)||x<0)throw Error('finite nonnegative source 
 export function priceLocalVariationalPort(parameters){
  const {width,hamiltonBound,instantDeviation,averageDeviation,exponentialError,
   A0,inverseB0,C0,D0}=Object.fromEntries(Object.entries(parameters).map(([k,x])=>[k,up(x)]));
- if(!width)throw Error('positive element width required');
- const e=averageDeviation+mul(instantDeviation,ep(mul(width,hamiltonBound))[1]-ONE)+divide(exponentialError,width);
+ const widthLower=as(parameters.width)[0];if(widthLower<=0n)throw Error('positive element width required');
+ const e=averageDeviation+mul(instantDeviation,ep(mul(width,hamiltonBound))[1]-ONE)+divide(exponentialError,widthLower);
  const loss=mul(inverseB0,e);if(loss>=ONE)throw Error('no local block inverse bound');
  const newB=divide(inverseB0,ONE-loss),oldP=mul(inverseB0,ONE+A0),deltaP=mul(newB,mul(e,oldP+ONE)),newP=oldP+deltaP;
  /* In x=(y_left,Delta), Delta=(y_right-y_left)/h, p_left=B^-1(Delta-A y_left).
