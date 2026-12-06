@@ -1,0 +1,32 @@
+{
+  "schema": "sixteen_grip_load_bounds_with_actual_570_controls_4f20805d",
+  "previous_total": 568,
+  "measured_total": 570,
+  "case": "0.6/fixed/free_yaw",
+  "sources": {
+    "prior": {
+      "ref": "7f98a3818b690917c4cbd01230aa3f30be4d9870",
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_568_controls_4f20805d.json",
+      "bytes": 38442,
+      "sha256": "b4f71d128f58f1621d687af0d3115455524a061b5479b4177dfef4c8e6763bc2"
+    },
+    "manifest": {
+      "ref": "0596704b1a860a71453704c4f135c867df0149a4",
+      "path": "results/runs/47658602810/extension-1-read-H060-fixed-free-actual-4131-archive-from-80-degrees/run.json",
+      "bytes": 2191,
+      "sha256": "0d72d514e54afc6c52009614e7b45485f185f07ea1a9aee24f986327ec04cd88"
+    },
+    "summary": {
+      "ref": "0596704b1a860a71453704c4f135c867df0149a4",
+      "path": "results/runs/47658602810/extension-1-read-H060-fixed-free-actual-4131-archive-from-80-degrees/output/H060_fixed_free_4131_from_80_actual_prefix_and_stop.json",
+      "bytes": 7561,
+      "sha256": "10d1d4c2d013082e701aef321572e539bc9fd1fb048577da1f45979e3a3c1da8"
+    },
+    "rows": {
+      "ref": "0596704b1a860a71453704c4f135c867df0149a4",
+      "path": "results/runs/47658602810/extension-1-read-H060-fixed-free-actual-4131-archive-from-80-degrees/output/new_controls_017_to_018.json",
+      "bytes": 3812,
+      "sha256": "4ce4cd8e1d9250b5598adde485e98b6b88a646adcf732f67c3ca178cd6b0407a"
+    }
+  }
+}
