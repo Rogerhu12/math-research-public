@@ -1,74 +1,38 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "274: accept the converged 60-degree affine barrier, continue only two necessary grip peak windows and three actual amplitude peak controls, and read the H020 60-degree source archive.",
+  "purpose": "275: receive the measured H010 fixed30 full endpoint and H020 fixed60 zero endpoint, and the actual a60 M9 neighbor walls; read four held-path archives and the a30 M11 saddle archive; continue only the original H020 fixed60 full endpoint.",
   "jobs": [
     {
-      "name": "read-H020-60-actual-zero-endpoint-and-saved-full-amplitude-material-field",
-      "script": "read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py",
+      "name": "read-four-actual-held-paths-from-their-signed-253a-source-fields",
+      "script": "read_four_held_paths_from_their_253a_archived_equilibria_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_four_held_paths_from_their_253a_archived_equilibria_4f20805d.json",
+        "--plan-sha256",
+        "e0f486f34a75542e6ef4953bcfcf533712de739db5370ede2cae16613f05f64b",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-K81-M11-saddle-completed-source-progress-and-original-stop",
+      "script": "read_a30_K81_M11_resumed_saddle_from_its_measured_third_material_section_4f20805d.py",
       "args": [
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
         "--request",
-        "{task}/parameters/read_H020_fixed60_two_actual_selected_controls_and_saved_full_amplitude_field_4f20805d.json",
+        "parameters/read_a30_K81_M11_resumed_saddle_from_its_measured_third_material_section_4f20805d.json",
         "--request-sha",
-        "9728ce37db8ad82176cf285f1f2133adfd4c1182cca6ef28a711ad986732f14b"
+        "5afdda7276107cd1993272b31285f5f78e89729310eca314f1669c9a65595cdd"
       ]
     },
     {
-      "name": "contact-H040-soft-sync-from-95-to-competing-peak-115",
-      "script": "contact_H040_soft_sync_and_H060_soft_free_to_their_measured_peak_windows_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H040_soft_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
-        "--registration-sha256",
-        "8d64281a2c1da5a129ab0836a302bea916b4b6e9fea2979b4d52ce6cebf4730f",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H040_soft_sync_from_95_to_competing_peak_115_4f20805d.json",
-        "--resume-sha256",
-        "3fa29a3ecbc9b5a3ea90ccdbddb19ccbff40317b3b3bd5f1b627f87fbd653819"
-      ]
-    },
-    {
-      "name": "contact-H060-soft-free-from-110-to-competing-peak-120",
-      "script": "contact_H040_soft_sync_and_H060_soft_free_to_their_measured_peak_windows_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H060_soft_free_from_110_to_competing_peak_120_4f20805d.json",
-        "--plan-sha256",
-        "fd2ae4f881a575ea580e18424af1c333be51564840f3d0602eb45e29e6ec0a66",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "-1",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "H010-fixed30-measured-midsurface-i4-and-membrane-energy-i5",
-      "script": "amplitude_H010_fixed30_two_original_interior_peak_controls_4f20805d.py",
+      "name": "H020-60-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs",
+      "script": "amplitude_H020_fixed60_full_endpoint_from_its_measured_80th_field_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -77,33 +41,13 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H010_fixed30_two_original_interior_peak_controls_4f20805d.json",
+        "parameters/amplitude_H020_fixed60_full_endpoint_from_its_measured_80th_field_4f20805d.json",
         "--plan-sha",
-        "1389c3bac3972c6713ce25c4ef730898c0f86d5969f3ad839049fb346ea18378",
+        "653a9f1d32ef75c9b38c19dc98dfddc3e6ebee66a7f59aacddb4841cafec2cad",
         "--max-steps",
         "80",
         "--minutes",
         "268"
-      ]
-    },
-    {
-      "name": "H020-30-fixed-control-4-midplane-peak-from-original-curve-sources",
-      "script": "amplitude_H020_fixed30_measured_fourth_control_from_the_original_curve_sources_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/H020_fixed30_measured_fourth_control_from_the_original_curve_sources_4f20805d.json",
-        "--plan-sha",
-        "f07d3e62f772ef452b937401686ac204aa5394739c788d76dc71e86d817535be",
-        "--max-steps",
-        "80",
-        "--minutes",
-        "265"
       ]
     }
   ]

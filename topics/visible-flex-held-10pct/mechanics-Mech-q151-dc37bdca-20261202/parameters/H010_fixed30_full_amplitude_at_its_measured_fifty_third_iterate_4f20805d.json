@@ -1,0 +1,56 @@
+{
+  "archive": {
+    "run_id": 47632287468,
+    "job_id": 146027390581,
+    "source_commit": "c19402d15808d61214b04e4561312ed516f8e82a",
+    "archive_id": 15985665477,
+    "archive_name": "q151-extension-47632287468-1-H010-30-full-amplitude-endpoint-from-its-actual-19th-accepted-iterate",
+    "archive_bytes": 218295793,
+    "archive_sha256": "3585550a700901682cb6de3f382c5ea2678f2e1420da1347758f66c1ee428a9c"
+  },
+  "reader": {
+    "source_commit": "5d0a46424376f3ad32a89e14a79b618a554ccdb7",
+    "run_id": 47645186287,
+    "job_id": 146068401767,
+    "case": "read-H010-30-degree-full-endpoint-after-actual-nineteenth-iterate-continuation"
+  },
+  "sources": {
+    "index": {
+      "ref": "1a687f576b2cd92b7d747ed0930294979ddc75f4",
+      "path": "results/runs/47645186287/extension-1-read-H010-30-degree-full-endpoint-after-actual-nineteenth-iterate-continuation/output/original_material_control_index.json",
+      "bytes": 12967,
+      "sha256": "17d4d133aa71d5012a330684c80e0b3fe19b0193021d080fdbc7ddd1db809bc1"
+    },
+    "control": {
+      "ref": "1a687f576b2cd92b7d747ed0930294979ddc75f4",
+      "path": "results/runs/47645186287/extension-1-read-H010-30-degree-full-endpoint-after-actual-nineteenth-iterate-continuation/output/control_00.json",
+      "bytes": 6315,
+      "sha256": "f85b80fcd850e1d452ba2aa038a23aa97f340b145790271b465462c6748fe41d"
+    },
+    "response": {
+      "ref": "1a687f576b2cd92b7d747ed0930294979ddc75f4",
+      "path": "results/runs/47645186287/extension-1-read-H010-30-degree-full-endpoint-after-actual-nineteenth-iterate-continuation/output/full_endpoint_original_response.json",
+      "bytes": 21403,
+      "sha256": "ce5bc62704eb1da95915df01dc1410335a5b197878d019ecc45a5dae9dd05011"
+    },
+    "history": {
+      "ref": "1a687f576b2cd92b7d747ed0930294979ddc75f4",
+      "path": "results/runs/47645186287/extension-1-read-H010-30-degree-full-endpoint-after-actual-nineteenth-iterate-continuation/output/full_endpoint_actual_force_history.json",
+      "bytes": 16594,
+      "sha256": "c64b8c9c8c343064e4259b4f379bff5d5e247a1633b489d5673d3d755163684c"
+    },
+    "progress": {
+      "ref": "1a687f576b2cd92b7d747ed0930294979ddc75f4",
+      "path": "results/runs/47645186287/extension-1-read-H010-30-degree-full-endpoint-after-actual-nineteenth-iterate-continuation/output/full_endpoint_original_progress.json",
+      "bytes": 64482,
+      "sha256": "a6eba9e3a557d5581d8d666cd31a31e9102df2a5b69d041a8460a41bed90e18e"
+    },
+    "coarse": {
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "path": "results/runs/47136847566/extension-1-H150-L2-actual-fixed-full-a30-45-60-90/output/points/H150_h010-a30-i00/point_result.json",
+      "bytes": 10571,
+      "sha256": "09689c04176d42864917fffb9eec9c8ae3fd8407e324bcc2560b9876e34c48b7"
+    }
+  },
+  "scope": "Receive the preserved actual endpoint and force history; retain accepted controls."
+}

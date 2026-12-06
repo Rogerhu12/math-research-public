@@ -1,0 +1,14 @@
+{
+  "name": "read-four-actual-held-paths-from-their-signed-253a-source-fields",
+  "script": "read_four_held_paths_from_their_253a_archived_equilibria_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_four_held_paths_from_their_253a_archived_equilibria_4f20805d.json",
+    "--plan-sha256",
+    "e0f486f34a75542e6ef4953bcfcf533712de739db5370ede2cae16613f05f64b",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

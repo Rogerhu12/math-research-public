@@ -1,0 +1,351 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "body": "H020",
+  "h_mm": 0.2,
+  "angle_deg": 60,
+  "selected_controls": [
+    0,
+    24
+  ],
+  "accepted_index": 24,
+  "original_parent_x": "ef03581bdcc1a2bb9ea4c0ecd2ee22546a5c1586a0829376e1060fab440c5f80",
+  "original_x": "63f15b2be16e74931bf0411e2bec2efc9009ae07433c168968334726d80c9194",
+  "actual_corrected_x": "17ab5ec5e7e1fe73812a01e0a46ee6bc233832426813a42dcd18ca0b1e33cbb2",
+  "correction_steps": 6,
+  "physical_dimensions": [
+    2985,
+    3045
+  ],
+  "fixed_control_and_pose_rows": 8,
+  "allowed_fine_directions": 3037,
+  "original_connection": {
+    "path": "results/runs/47341293163/extension-1-H150-h020-five-terminal-connections-from-actual-a60-step30/output/points/a60/connection.json",
+    "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+    "bytes": 13281,
+    "sha256": "cc64cd6026d3cfcffaf24de39b8cc879380b90159cae1dec8dffaa326e13784f",
+    "git_blob": "64e06b3f1d7be9a2d857594d2e17e0243ac1b66c"
+  },
+  "original_response": {
+    "member": "fields/i24/material_midpoint_responses.json",
+    "bytes": 21829,
+    "sha256": "de5bad0fcaac31e774f521f3ade2faede30ea870ce9ac674af218e1f170d72e1"
+  },
+  "material_contract": "31775ce275a23cbc4b05d442eb09aaf975274f98d46929bcc6abc7ecd3b77556",
+  "natural_reference": "f5bb2c17ca2ebbfe74537ec76cadedf75c86baa5a29f4935104dd84ca4642440",
+  "midpoint_transform": "e8334e2d251ff6fde08fa919641a799883db139454abb410b63d7123dbdfda9a",
+  "by_rule": {
+    "G3": {
+      "x": "17ab5ec5e7e1fe73812a01e0a46ee6bc233832426813a42dcd18ca0b1e33cbb2",
+      "g": "01770610eb7f375dbcc680757339f00d66a8ea4748cae6777ff9a095eea7b6cb",
+      "source_member": "fields/i24/sources/G3-128-17ab5ec5e7e1fe73812a01e0a46ee6bc233832426813a42dcd18ca0b1e33cbb2.npz",
+      "completed_blocks": 328,
+      "projected_inf": 0.000013673962458419126,
+      "qualified": true
+    },
+    "G5": {
+      "x": "17ab5ec5e7e1fe73812a01e0a46ee6bc233832426813a42dcd18ca0b1e33cbb2",
+      "g": "64191ea21192dafff38f980539e4e5cd98d8e8377faa05bd0b9a421bd70dccc2",
+      "source_member": "fields/i24/sources/G5-128-17ab5ec5e7e1fe73812a01e0a46ee6bc233832426813a42dcd18ca0b1e33cbb2.npz",
+      "completed_blocks": 556,
+      "projected_inf": 0.000013673997092853666,
+      "qualified": true
+    }
+  },
+  "comparisons": {
+    "total_J": {
+      "G5_2985": 0.0017029872321296718,
+      "G5_3045": 0.0017029854200345668,
+      "spatial_G5": [
+        1.812095105045708e-9,
+        0.0000010640696530501867,
+        true,
+        false
+      ],
+      "G3_G5": [
+        1.5591028901945636e-12,
+        9.155115903240777e-10,
+        true,
+        false
+      ]
+    },
+    "membrane_J": {
+      "G5_2985": 0.000021171670197462422,
+      "G5_3045": 0.00002117129976244451,
+      "spatial_G5": [
+        3.70435017912668e-10,
+        0.000017497037124276037,
+        true,
+        false
+      ],
+      "G3_G5": [
+        1.6249880876117138e-13,
+        7.675429028189657e-9,
+        true,
+        false
+      ]
+    },
+    "bending_J": {
+      "G5_2985": 0.0016818155619322094,
+      "G5_3045": 0.0016818141202721223,
+      "spatial_G5": [
+        1.4416600870991586e-9,
+        8.572053651600296e-7,
+        true,
+        false
+      ],
+      "G3_G5": [
+        1.3966041864654777e-12,
+        8.30415305491372e-10,
+        true,
+        false
+      ]
+    },
+    "C_mm": {
+      "G5_2985": 0,
+      "G5_3045": 0,
+      "spatial_G5": [
+        0,
+        null,
+        null,
+        true
+      ],
+      "G3_G5": [
+        0,
+        null,
+        null,
+        true
+      ]
+    },
+    "S_mm": {
+      "G5_2985": -1.7763568394002505e-15,
+      "G5_3045": -8.881784197001252e-16,
+      "spatial_G5": [
+        8.881784197001252e-16,
+        1,
+        false,
+        false
+      ],
+      "G3_G5": [
+        0,
+        0,
+        true,
+        false
+      ]
+    },
+    "C_reaction_N": {
+      "G5_2985": 0.16839812800066672,
+      "G5_3045": 0.16838965559918093,
+      "spatial_G5": [
+        0.00000847240148579842,
+        0.00005031426340086672,
+        true,
+        false
+      ],
+      "G3_G5": [
+        2.600742954328439e-10,
+        1.5444790507315992e-9,
+        true,
+        false
+      ]
+    },
+    "S_constraint_reaction_N": {
+      "G5_2985": 0.29167719722661006,
+      "G5_3045": 0.291658684369678,
+      "spatial_G5": [
+        0.000018512856932051402,
+        0.00006347438949764416,
+        true,
+        false
+      ],
+      "G3_G5": [
+        4.5045589480707804e-10,
+        1.5444624794238056e-9,
+        true,
+        false
+      ]
+    },
+    "torque_Nm": {
+      "G5_2985": 5.982703328323663e-19,
+      "G5_3045": 2.991201164078577e-19,
+      "spatial_G5": [
+        2.9915021642450864e-19,
+        1.000100628526802,
+        false,
+        false
+      ],
+      "G3_G5": [
+        4.619847565258215e-28,
+        1.5444790610334403e-9,
+        true,
+        false
+      ]
+    },
+    "quadrature_mid_abs": {
+      "G5_2985": 0.00026699955976716304,
+      "G5_3045": 0.0002675879217246852,
+      "spatial_G5": [
+        5.88361957522157e-7,
+        0.0021987612659419976,
+        true,
+        false
+      ],
+      "G3_G5": [
+        2.981853503914236e-8,
+        0.00011143453279562423,
+        true,
+        false
+      ]
+    },
+    "quadrature_exterior_abs": {
+      "G5_2985": 0.0018181303867453877,
+      "G5_3045": 0.0018183346763767112,
+      "spatial_G5": [
+        2.042896313234413e-7,
+        0.00011234985175034844,
+        true,
+        false
+      ],
+      "G3_G5": [
+        0.0000014483653782977439,
+        0.0007965339918522682,
+        true,
+        false
+      ]
+    },
+    "quadrature_interior_abs": {
+      "G5_2985": 0.0016741818222529743,
+      "G5_3045": 0.0016744847662418664,
+      "spatial_G5": [
+        3.029439888920307e-7,
+        0.00018091773362139551,
+        true,
+        false
+      ],
+      "G3_G5": [
+        0.0000025701590856781406,
+        0.0015348954720241993,
+        true,
+        false
+      ]
+    },
+    "maximum_surface_abs": {
+      "G5_2985": 0.0018181303867453877,
+      "G5_3045": 0.0018183346763767112,
+      "spatial_G5": [
+        2.042896313234413e-7,
+        0.00011234985175034844,
+        true,
+        false
+      ],
+      "G3_G5": [
+        0.0000014483653782977439,
+        0.0007965339918522682,
+        true,
+        false
+      ]
+    }
+  },
+  "main_observables": [
+    "total_J",
+    "membrane_J",
+    "bending_J",
+    "quadrature_mid_abs",
+    "quadrature_exterior_abs",
+    "quadrature_interior_abs"
+  ],
+  "main_axes": {
+    "source": {
+      "passed": 6,
+      "assessed": 6,
+      "maximum_relative_difference": 0.0015348954720241993
+    },
+    "spatial": {
+      "passed": 6,
+      "assessed": 6,
+      "maximum_relative_difference": 0.0021987612659419976
+    }
+  },
+  "reused_midpoint": {
+    "path": "results/runs/47553641714/extension-1-H020-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/output/angles/60/material_midpoint_responses.json",
+    "ref": "8679860872056368851f4bd2070151145cece0ae",
+    "bytes": 21781,
+    "sha256": "676ce123375d5a49f47d1f37f431965244b4ff0cc884b68a9bd5f9259a867e59"
+  },
+  "full_amplitude": {
+    "qualified": false,
+    "iteration": 80,
+    "source": "G3",
+    "saved_x": "3e470635a865dc95a4d453517c9ba2d7ac380100af179c8c10e2afcddcba3aa2",
+    "saved_g": "883961f636980a66d17ea21eef558f75142ff7ab39969d68e5094ae1081ed30f",
+    "member": {
+      "member": "fields/i00/correction/3e470635a865dc95a4d453517c9ba2d7ac380100af179c8c10e2afcddcba3aa2.npz",
+      "bytes": 47678,
+      "sha256": "0c5b8434cc3e6124efaeb60a63455f03ec6855bea62c85eec97d5888c2ca3734"
+    },
+    "progress": {
+      "member": "fields/i00/correction/progress.json",
+      "bytes": 96937,
+      "sha256": "039c453b6f6410cc636c91e1b7239b6a1219393ba682a86f3fc97f664f16cc11"
+    }
+  },
+  "remaining_controls": [
+    0
+  ],
+  "new_equilibria": 0,
+  "new_source_integrations": 0,
+  "original_sources": {
+    "original": {
+      "path": "results/runs/47647018622/extension-1-read-H020-60-actual-zero-endpoint-and-saved-full-amplitude-material-field/output/actual_selected_fixed_amplitude_sources_and_responses.json",
+      "ref": "dbb2dc1b967d90d99ec0614cb73538423d67582d",
+      "bytes": 14278,
+      "sha256": "ef84943231f658729717674a56b35d9e975cd172c6ad90f833723e7a98fa507e",
+      "git_blob": "a122389aaa6b17fb94977e2dbad710975de92e4d"
+    },
+    "manifest": {
+      "path": "results/runs/47647018622/extension-1-read-H020-60-actual-zero-endpoint-and-saved-full-amplitude-material-field/run.json",
+      "ref": "dbb2dc1b967d90d99ec0614cb73538423d67582d",
+      "bytes": 2418,
+      "sha256": "bd35ccde753cccbe7c3b0cfb3851a2b47f0d77ddcf8b08f24ea3d4e304df31d5",
+      "git_blob": "8cc5d92ffce2d8cfc6245f84719967e0201b0f2c"
+    },
+    "curve": {
+      "path": "parameters/H020_fixed60_preserved_fields_own_material_space_4f20805d.json",
+      "ref": "4901d683659febf08a2efdac4aacf9f23933c60d",
+      "bytes": 3035,
+      "sha256": "6e4bc26b00c1b8f0f0d46533051da78f389e5a3e7352e6fb87dbccee346ea539",
+      "git_blob": "9b36bfbdf44c169162a3e65a760ecb7fcada9cd0"
+    },
+    "connection": {
+      "path": "results/runs/47341293163/extension-1-H150-h020-five-terminal-connections-from-actual-a60-step30/output/points/a60/connection.json",
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "bytes": 13281,
+      "sha256": "cc64cd6026d3cfcffaf24de39b8cc879380b90159cae1dec8dffaa326e13784f",
+      "git_blob": "64e06b3f1d7be9a2d857594d2e17e0243ac1b66c"
+    },
+    "reader_registration": {
+      "path": "parameters/read_H020_fixed60_two_actual_selected_controls_and_saved_full_amplitude_field_4f20805d.json",
+      "ref": "1a687f576b2cd92b7d747ed0930294979ddc75f4",
+      "bytes": 1386,
+      "sha256": "9728ce37db8ad82176cf285f1f2133adfd4c1182cca6ef28a711ad986732f14b",
+      "git_blob": "94f52e4a82c2335c58eac7d4b3570ac400167058"
+    }
+  },
+  "archives": [
+    {
+      "id": 15986503423,
+      "name": "q151-extension-47647018622-1-read-H020-60-actual-zero-endpoint-and-saved-full-amplitude-material-field",
+      "bytes": 11672,
+      "sha256": "b7ecc408d60ae528ab31d1343453c526e0e2783f2684102f9751f5503d421c05",
+      "run_id": 47647018622,
+      "source_commit": "1a687f576b2cd92b7d747ed0930294979ddc75f4"
+    },
+    {
+      "id": 15985802798,
+      "name": "q151-extension-47606232291-1-H020-a60-original-peak-and-endpoint-material-comparisons",
+      "bytes": 217203723,
+      "sha256": "b1d883639e08e1b55cd63b8c82a5f867b9ac7f2df7becea12c55a43bb78eb570",
+      "run_id": 47606232291,
+      "source_commit": "5d122a26835776d5b2b946e8cf2bcd0ab100d497"
+    }
+  ]
+}
