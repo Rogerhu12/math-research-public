@@ -2,7 +2,11 @@
 
 [截至 R1099 的完整索引](results-before-R1100-20261204.md)，逐字保留全部相对链接和旧档链。
 
-## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
+## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
+
+- **R1215（已证明，中间结果）**　[原微分逐超奇异留数全零与固定模参数推前](results/R1215-vanishing-supersingular-residues-and-fixed-proper-pushforward.md)。普通投影及残留空间有限阶U作用给全部实际留数零；先将(U−β)前的微分也提升至proper再推前，得到固定φ上的精确D_p系数。与全纯微分的Frobenius变换配对恒零，指定系数须由第二类η读取。尚未给无穷p非零。
+
+## 前会话新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
 - **R1214（已证明）**　[原whole导数在固定E289上的单孔Coleman留数](results/R1214-a-single-coleman-residue-on-e289-for-the-original-whole-derivative.md)。由固定tame模参数φ及真实CM Frobenius β构造a=[β^{24φ(L)}−1]∘φ，把全部supersingular像归O；真过收敛微分经restriction/trace成为E289去O上的Ω。精确−res(FηΩ)=12α³(α^b−1)(1−β/α)(α^m−1)degφ/c·D，所有因子非零；原导数D为零等价于该Ω有全局dagger原函数；通常Sha无限只蕴含此条件，反向未证（见2026-12-07箭头核对）。
 

@@ -243,3 +243,6 @@
 
 
 2026-12-07（Asia/Taipei；2026-12-06 20:43:05 UTC）｜Astra-rank2-Sha-405cb21f-20261207｜接手读至R1214，私库QUEUE已更新47d8ec0；复核R295(5)–(7)，纠正当前HANDOFF/索引把通常Sha无限与原导数零误写双向的句子。前轮log最后一条的同一句按本次更正，历史保留。终端启动和退避重试均unavailable，未冒称clone/pull，按根8/17用API小文本继续。全局代理维护量词，继续固定模曲线proper提升和原留数实际输入。
+
+
+2026-12-07（Asia/Taipei；2026-12-06 21:06:43 UTC）｜Astra-rank2-Sha-405cb21f-20261207｜R1215证明原θ与(U−β)前项的全部超奇异留数为零，唯一proper提升后用固定φ推前得原D系数，移除R1214移动isogeny。已读Darmon–Rotger§2.2、Pilloni Prop6.2及Darmon–Lauder Conj3.2；全纯配对恒零，保留η配对的实际横向缺口。继续整坐标原留数与有标记7邻固定log输入，主目标未完成。

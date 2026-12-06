@@ -170,3 +170,10 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1214 后的原门
 
 [原whole导数在固定E289上的单孔Coleman留数](results/R1214-a-single-coleman-residue-on-e289-for-the-original-whole-derivative.md) 已登记。原D已经是指定单孔留数，且trace的ramification、Frobenius functoriality与exact项留数全付。这个重写仍没有证明留数横向非零；须对真正Ω的主部/CM单位或独立算术点比较取值，不能用非零Fη或非零全局源替代。
+
+
+## R1215 后的实际问题
+
+[R1215](results/R1215-vanishing-supersingular-residues-and-fixed-proper-pushforward.md) 证明原 $\theta_p$ 在每个超奇异环均无留数，并由固定 $\phi$ 得
+$\phi_*\vartheta_p=12\alpha^3(\alpha^b-1)(1-\beta/\alpha)(\deg\phi/c)D_p[\omega]$。
+真正需要的是固定第二类配对 $\langle\phi^*\eta,\vartheta_p\rangle$ 的跨素数非零；与全纯 $\omega$ 的配对恒零，不能用只见 Hodge 商的公式替代它。$\vartheta_p$ 仍随 $p$ 变化。继续把真实 $\Omega_p$ 写为仿射 dagger 坐标并计算该泛函；同时查实际七邻旧/新标记能否提供非零的固定对数来源。
