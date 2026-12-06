@@ -161,3 +161,81 @@ def curvature_components(W,field,co,N,hint):
     err=np.max(abs(pieces.sum(axis=2)-k))
     if err>3e-8:raise ArithmeticError(('Finite shape decomposition does not reproduce the direct curvatures',err))
     return new,nn,k,pieces,float(err)
+
+
+def inverse_contact(W,field,c):
+    if c==0:return W
+    ids=np.flatnonzero(field.active(W[0]))
+    if not len(ids):return W
+    out=W.copy()
+    for off in range(0,len(ids),1024):
+        ii=ids[off:off+1024]
+        y=W[0,ii];v=y-field.center
+        if field.kind=='rotation':
+            x=field.geometry(y,-c)[0]
+        else:
+            # Translation fixes its axial lines. Positive dilation fixes rays.
+            if field.kind=='scale':
+                r=np.sqrt(np.maximum(np.einsum('ni,nij,nj->n',v,np.broadcast_to(field.form,(len(v),3,3)),v),0.))
+                direction=v/np.maximum(r,1e-300)[:,None]
+                t=r.copy();lo=np.zeros_like(t);hi=np.ones_like(t)
+                def line(z):return field.center+z[:,None]*direction
+            else:
+                direction=np.broadcast_to(-field.axis,y.shape)
+                t=np.zeros(len(y));lo=np.full_like(t,min(0.,c));hi=np.full_like(t,max(0.,c))
+                def line(z):return y+z[:,None]*direction
+            for _ in range(40):
+                x=line(t)
+                q,g,_=field.window(x)
+                if field.kind=='translation':
+                    res=t-c*q;dt=1+c*(g@field.axis)
+                else:
+                    res=t*(1+c*q)-r;dt=1+c*q+c*t*np.einsum('ni,ni->n',g,direction)
+                if np.max(abs(res),initial=0.)<2e-14:break
+                if np.min(dt)<=0:raise ArithmeticError('Nonpositive derivative on a contact fiber')
+                lo=np.where(res<=0,t,lo);hi=np.where(res>=0,t,hi)
+                candidate=t-res/dt
+                t=np.where((candidate>=lo)&(candidate<=hi),candidate,(lo+hi)/2)
+            x=line(t)
+        pos,J,H=field.geometry(x,c)
+        err=np.max(abs(pos-y))
+        if err>1.5e-13:raise ArithmeticError(('The contact inverse has a position residual',field.kind,err))
+        out[0,ii]=x
+        def inv(v):return np.linalg.solve(J,v[:,:,None])[:,:,0]
+        for i in (1,2):out[i,ii]=inv(W[i,ii])
+        for i,j,k in ((1,1,3),(1,2,4),(2,2,5)):
+            part=np.einsum('nabc,nb,nc->na',H,out[i,ii],out[j,ii])
+            out[k,ii]=inv(W[k,ii]-part)
+    return out
+
+
+def before_contact_groups(W,operations,profile):
+    for block,b in reversed(operations):
+        W=inverse_height(W,b,profile)
+        for field,c in reversed(block):
+            W=inverse_contact(W,field,c)
+    return W
+
+
+def cartesian_derivatives(apply,X):
+    """Three parameter planes recover a spatial map's position, Jacobian and Hessian."""
+    X=np.asarray(X,float);n=len(X)
+    pairs=((0,1),(0,2),(1,2));E=np.eye(3)
+    planes=np.zeros((6,3*n,3));planes[0]=np.tile(X,(3,1))
+    for a,(i,j) in enumerate(pairs):
+        sl=slice(a*n,(a+1)*n)
+        planes[1,sl]=E[i];planes[2,sl]=E[j]
+    Y=apply(planes)
+    if Y.shape!=planes.shape:raise ValueError('The spatial evaluator changed the packed jet shape')
+    P=Y[0,:n].copy();J=np.zeros((n,3,3));H=np.zeros((n,3,3,3))
+    for a,(i,j) in enumerate(pairs):
+        sl=slice(a*n,(a+1)*n)
+        if np.max(abs(Y[0,sl]-P),initial=0.)>3e-11:raise ArithmeticError('Cartesian position depends on the test frame')
+        J[:,:,i]=Y[1,sl];J[:,:,j]=Y[2,sl];H[:,:,i,i]=Y[3,sl];H[:,:,j,j]=Y[5,sl]
+        H[:,:,i,j]=H[:,:,j,i]=Y[4,sl]
+    for a,(i,j) in enumerate(pairs):
+        sl=slice(a*n,(a+1)*n)
+        err=max(np.max(abs(u-v)/(1+abs(v)),initial=0.) for u,v in
+                [(J[:,:,i],Y[1,sl]),(J[:,:,j],Y[2,sl]),(H[:,:,i,i],Y[3,sl]),(H[:,:,j,j],Y[5,sl])])
+        if err>5e-9:raise ArithmeticError(('The spatial derivative depends on the test plane',err))
+    return P,J,H
