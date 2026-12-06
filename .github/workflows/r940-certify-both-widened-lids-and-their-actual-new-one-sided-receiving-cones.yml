@@ -1,0 +1,40 @@
+name: Verify two complete wide static lids and their actual off-axis cones on the certified positive-rim disk
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-certify-both-widened-lids-and-their-actual-new-one-sided-receiving-cones.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  wider:
+    strategy:
+      fail-fast: false
+      matrix:
+        slab: [0,1,2,3,4,5,6,7]
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: frozen-actual-positive-exit-normal-data-${{ matrix.slab }}
+          run-id: 47657411198
+          github-token: ${{ github.token }}
+          path: saved
+      - name: Test both genuine changed lower bodies and both receiving annuli without redeveloping the disk
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/4852ca5f49f4f97d4ced73ef236566e72056a954/topics/visible-flex-new-mechanism/scripts/r940_certify_two_widened_true_lids_and_two_complete_one_sided_receiving_annuli_against_each_entire_positive_exit_disk.py" -o check.py
+          test "$(git hash-object check.py)" = "8835515a5270ea0c8b4482bedfb47d972a657507"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy python-flint
+          python -u check.py saved/source.npz 0 output/short
+          python -u check.py saved/source.npz 1 output/full
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: changed-static-lid-true-cones-${{ matrix.slab }}
+          path: output
+          retention-days: 45
