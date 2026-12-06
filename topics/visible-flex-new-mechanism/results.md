@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [An exact full-profile curved return and the obstruction to all-coordinate translation tilings](results/R940-a-curved-generating-edge-locks-the-axis-of-a-finite-translation-grid-and-a-profile-affine-strip-transports-the-whole-changing-edge.md). Controlled all-phase angular transport, a genuine moving reflection plane and all hard unit-ball comparisons, run 47673684783.
+
 - [A thick finitely bending disk with a complete flat rim and four planar open interfaces](results/R940-a-finitely-bending-thick-translation-disk-has-a-complete-flat-outer-annulus-and-four-moving-planar-open-seats.md). Directed run 47670734389 supplies every hard comparison and eight full six-jet fields; [positive central donor and classical source](results/R940-one-complete-positive-curvature-metric-disk-unfolds-by-a-large-finite-amount-without-material-relabeling-and-fits-a-true-reflected-hard-window.md).
 
 - [新双盘的整高偏心赤道直筒](results/R940-an-entire-finite-height-moving-cylinder-fits-the-reflected-positive-disk-and-places-a-registered-flat-end-at-real-positive-height.md)。原正出口的真双盘与新半高 .30 的整筒通过全部硬件球与初内球直径 <4.099；[双镜赤道的全桥否证](results/R940-a-moving-eccentric-plane-equator-and-both-positive-curvature-sides-fit-the-two-reflected-disks-with-their-correct-material-orientation.md) 不要求中间采用 Fermi 坐标。[正出口的角解析宽度门](results/R940-the-complex-asymptotic-directions-of-every-positive-outlet-phase-limit-the-angular-regularity-of-a-new-common-metric-continuation.md) 给出固定共同度量时的高频必要项。
