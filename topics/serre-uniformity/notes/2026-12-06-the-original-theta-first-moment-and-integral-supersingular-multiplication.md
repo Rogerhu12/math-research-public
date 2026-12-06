@@ -68,3 +68,20 @@
 - Emerton, *Supersingular elliptic curves, theta series and weight two modular forms*, (0.2), Thm 0.5, pp.5–6：[作者全文](https://math.uchicago.edu/~emerton/pdffiles/two.pdf#page=6)。
 - Dimitrov–Nyssen, *Test vectors for trilinear forms when at least one representation is not supercuspidal*, Thm 5(a)：[全文](https://arxiv.org/pdf/1005.0724#page=10)。
 - Katz, *p-adic properties of modular schemes and modular forms*, Thm 1.6.1、Cor. 1.6.2；Harris–Kudla, *On a conjecture of Jacquet*, (0.1)：[全文](https://www.math.toronto.edu/skudla/harris.kudla.III.final.pdf#page=1)。
+
+
+## 5. 同一 Artin 表示的奇、偶两项
+
+\(\chi^{-1}=\chi^c\)，所以 \(V_\chi=V_{\chi^{-1}}\) 为同一个表示。可选同一第二条 spin，第一条依次用 \(\xi\chi,\xi\chi^{-1}\)。因此在原中心值支撑上容许同时取奇、偶两个独立的整除。令 \(z=\zeta_n\)，在共同层定义
+\[
+ D_1=\frac{h_{1,\chi}-h_{1,\chi^{-1}}}{z-z^{-1}},\qquad
+ D_2=\frac{h_{1,\chi}+h_{1,\chi^{-1}}-2h_{1,0}^{[p]}}{z+z^{-1}-2}.
+\]
+两分母的主理想分别是 \((z-1)\)、\((z-1)^2\)。逐个与 \(p\) 互素的原理想 \(\mathfrak a\) 求 Fourier 系数，若 \(\chi(\mathfrak a)=z^c\)，相应 Laurent 多项式为 \((z^c-z^{-c})/(z-z^{-1})\) 和 \((z^c+z^{-c}-2)/(z+z^{-1}-2)\)，各自整；在剩余域的值为 \(c,c^2\)。因此 \(D_1,D_2\) 的级数皆有整系数。对与全部导子互素的指标 \(m\)，将 \(\mathfrak a\) 与 \(\bar{\mathfrak a}\) 配对，利用 \(\xi^c/\xi=\delta|_{G_K}\)。第一项在 \(\delta(m)=+1\) 消失，第二项在 \(\delta(m)=-1\) 消失。分别选裂于 \(K\)、在 \(k\) 惰/裂且 \(c\ne0\bmod\ell\) 的素数，两个非零系数分别为 \(2\xi(\mathfrak a)c\) 与 \(2\xi(\mathfrak a)c^2\)。故它们在共同层的两个级数线性无关。乘非零 \(h_2(p^2z)\) 仍线性无关；与第4节相同的整模型条件适用。按第3节取迹时低补偿项在特征零为零，两个迹皆仅支撑于同一 \(V_\chi\) 的非零谱。迹后独立性另需证明。
+
+还有一个无整分母的 \(p\) 局部计算能区别这两阶的可见性。设 \(c(x)\in\mathbf F_\ell\) 是原 tame \(\chi\) 在 \(\mathbf F_{p^2}^\times/\mathbf F_p^\times\) 的约化离散对数，要求它非零（本处原 \(p\) 惯性在旋转商指数至多3，\(\ell\ge5\)）。取有限剩余域扩张包含 \(p(p-1)\) 次单位根。在每个由 \(({\rm Tr}\,x,{\rm N}\,x)\) 指定的纤维上 \(c(x)\) 的和为零，因为非实元素与 \(x^p\) 成对，\(c(x^p)=-c(x)\)，而 \(\mathbf F_p^\times\) 上为零。平方和则在任一 \(c(x)\ne0\) 的纤维为 \(2c(x)^2\ne0\)。对 \(\mathbf F_p\times\mathbf F_p^\times\) 作 Fourier 变换的阶 \(p(p-1)\) 素于 \(\ell\)，所以存在非零的
+\[
+     \sum_{x\in\mathbf F_{p^2}^\times}
+      c(x)^2\,\mu({\rm N}x)\,\psi(a\,{\rm Tr}x).
+\]
+当 \(a=0\) 时，每个给定范数的核陪集上 \(c\) 取遍 \(\mathbf F_\ell\) 相同次数（范数一群在 projective torus 余指数二），\(\sum_{i\bmod\ell} i^2=0\)。当 \(\mu=1\) 时，迹零的非零元素属于同一个二阶 projective 类，\(c=0\)；固定任一非零迹，其全部元素各取正好一个来自除迹零以外所有 projective 类的代表，同样平方和为零。因此非零结果确有 \(a\ne0,\mu\ne1\)；以 \(x\mapsto a^{-1}x\) 可固定 \(a=1\)，仅乘非零 \(\mu(a^{-2})\)。一次平方差在这些真实局部 Gauss 和上可见，线性差在同一局部对称测试上完全消失。此处只用可逆的加法与乘法 Fourier 变换，未从局部 Gauss 和推出全球否定。
