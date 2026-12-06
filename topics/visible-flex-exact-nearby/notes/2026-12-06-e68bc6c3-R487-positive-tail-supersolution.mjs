@@ -117,7 +117,12 @@ export function radialPositiveCapBounds(controls,times,radii,data,etaValue,signe
   if(polarDet[side]===null||polarDet[side]<=0n)throw Error('unfixed type at a polar cutoff');
   const upTa=south[1]+lowerTail,lowTb=south[0]+upperTail,trim=I('.24')[0],
    outer=rows.filter(r=>side?as(times[r.i+1])[1]>lowTb+trim:as(times[r.i])[0]<upTa-trim);
-  return {entireAssumingAbsFAtMostOneOver600:integrate(rows,side,2),remainderOutsideCollarWithoutResidualAssumption:integrate(outer,side,0),
+  const whole={};
+  if(signedMetric){
+   try {whole.entireWithoutResidualAssumption=integrate(rows,side,0);}
+   catch (err){if(!String(err?.message).startsWith('Riccati envelope escaped at panel '))throw err;whole.unconditionalComparisonStopped=err.message;}
+  }
+  return {...whole,entireAssumingAbsFAtMostOneOver600:integrate(rows,side,2),remainderOutsideCollarWithoutResidualAssumption:integrate(outer,side,0),
    polarDetLower:show([polarDet[side],polarDet[side]])[0],truncatedAtPhysicalTau:side?times[outer[0].i]:times[outer.at(-1).i+1]};
  });
  return {sides:conclusions,fixedAngleScale:21,angularHalfPeriodCells:N,endpointDefinition:'coefficient enclosures integrated from the published balanced acceleration jets',type:'outwardly rounded radial supersolution for both complete positive slices on the finite scalar domain'};
