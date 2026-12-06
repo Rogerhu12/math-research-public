@@ -1,0 +1,47 @@
+{
+  "cases": [
+    {
+      "body": "H060",
+      "original_job": {
+        "name": "H060-three-remaining-full-amplitude-peaks-own-material-space",
+        "script": "amplitude_H060_three_measured_full_amplitude_fields_on_own_material_space_4f20805d.py",
+        "args": [
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--plan",
+          "parameters/H060_three_full_amplitude_endpoints_recovered_material_4f20805d.json",
+          "--plan-sha",
+          "276aab87c502dbc5f386db9b403c81a83b7bb07b27d264174e15bb9f15c5bc7d",
+          "--max-steps",
+          "80",
+          "--minutes",
+          "265"
+        ]
+      },
+      "producer_plan": {
+        "ref": "271b0d7956b6907a0337daeff3a8bef8b59ea63f",
+        "path": "parameters/H060_three_full_amplitude_endpoints_recovered_material_4f20805d.json",
+        "bytes": 7417,
+        "sha256": "276aab87c502dbc5f386db9b403c81a83b7bb07b27d264174e15bb9f15c5bc7d"
+      },
+      "archive": {
+        "run_id": 47613133039,
+        "source_commit": "271b0d7956b6907a0337daeff3a8bef8b59ea63f",
+        "archive_id": 15993451559,
+        "archive_name": "q151-extension-47613133039-1-H060-three-remaining-full-amplitude-peaks-own-material-space",
+        "archive_bytes": 218507511,
+        "archive_sha256": "70af2c453050061c811bcc195d4908e679303d96beafbb3f94efde34adf97925"
+      }
+    }
+  ],
+  "operators": {
+    "scripts/read_H060_actual_full_amplitude_material_fields_at_45_60_and_90_degrees_4f20805d.py": "ea803b46b1bc8fab58e74028b26e2285b2e64f3fb3977f098cc9ce5b81a83c8f",
+    "scripts/amplitude_H060_three_measured_full_amplitude_fields_on_own_material_space_4f20805d.py": "8fc98e9c78940c88c97aece5716c1931a6d81538900efade908ed1ed57884bcc",
+    "scripts/amplitude_H040_H080_selected_fixed_curve_peak_controls_4f20805d.py": "c7586417f53ba34d7acd5a9f853c16db610b9686f12bb44a00f7ae7c72a1a2fd",
+    "scripts/amplitude_saved_positive_peak_fields_and_same_source_work_4f20805d.py": "14e938bd04daf38c356dfbc120a320550f27a742eaae77a754ca8a35e4b628ae"
+  }
+}
