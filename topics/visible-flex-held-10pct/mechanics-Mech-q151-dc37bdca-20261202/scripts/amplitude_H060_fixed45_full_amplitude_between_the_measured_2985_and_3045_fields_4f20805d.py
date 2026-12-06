@@ -46,7 +46,7 @@ def source_field(a, case, tmp):
 
 
 def model(a, phys, tmp):
-    root,point,original,x,witness=measured.owner.checked_source(a,phys,tmp)
+    root,point,original,x,_,witness=measured.owner.checked_source(a,phys,tmp)
     shell,solver,rules,_,_=measured.owner.original_model(a,phys,tmp,root,point,original,x,witness)
     return shell,solver,rules,dict(old_matrix_sha256=radial.digest(shell._reference))
 
