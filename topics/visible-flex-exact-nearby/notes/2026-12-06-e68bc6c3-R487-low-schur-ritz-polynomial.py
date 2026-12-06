@@ -90,7 +90,7 @@ def coordinates(L,R,l,r,unit):
     return Ball([q0.c[0],q1.c[0]],q0.e+q1.e+TINY)
 def extend(a):
     return Ball([v[:,None,None] for v in a.c],np.broadcast_to(a.e,a.c[0].shape)[:,None,None])
-def hfield(allv,sl,ss,grid,idx,t):
+def hfield(allv,sl,ss,grid,idx,t,second=False):
     h=grid[idx+1]-grid[idx]
     H=box(np.nextafter(h,-np.inf)[:,None,None],np.nextafter(h,np.inf)[:,None,None])
     inv=box(np.nextafter(1/np.nextafter(h,np.inf),-np.inf)[:,None,None],
@@ -103,4 +103,7 @@ def hfield(allv,sl,ss,grid,idx,t):
     t=extend(t)
     y=compose(c,t);yp=times(inv,compose([scale(row,j) for j,row in enumerate(c) if j],t))
     df=plus(v1,v0,-1);lin=plus(v0,times(df,t));lp=times(df,inv)
+    if second:
+        twice=[scale(row,j*(j-1)) for j,row in enumerate(c) if j>=2]
+        return y,yp,times(times(inv,inv),compose(twice,t))
     return y,yp,lin,lp
