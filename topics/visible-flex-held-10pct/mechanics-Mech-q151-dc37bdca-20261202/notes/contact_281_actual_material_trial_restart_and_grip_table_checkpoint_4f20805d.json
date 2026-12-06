@@ -1,0 +1,319 @@
+{
+  "role": "contact refinement",
+  "utc": "2026-12-06T13:39:09Z",
+  "repository": "Rogerhu12/math-research-public",
+  "directory": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
+  "active_root_polls": true,
+  "latest_previous_checkpoint": {
+    "commit": "89ef7e46600fa41693a2cdd9602b97a3bb3b7224",
+    "file": "notes/contact_279_measured_competing_windows_and_received_568_source_checkpoint_4f20805d.json"
+  },
+  "physical_pending": {
+    "H8_return310": [
+      "277",
+      146088078267,
+      "pure reader job is separate; new H8 solver 3599 started 12:54:13. Prior formal at 4c1d5f48e86f415072491e4b5736d259fdf2e472."
+    ],
+    "H4_return105": [
+      "278",
+      47651965168,
+      146089868845,
+      "pure original 638 receipt; no new solve. Wait for final reader fields before claiming values"
+    ],
+    "H8_softfree270": [
+      "278",
+      47651965168,
+      146089868796,
+      "same 3017 source checkpoint, two trial banks from 254."
+    ],
+    "H4_softfree270": [
+      "273",
+      "actual 2447 from saved 12 new directions"
+    ],
+    "H6_fixedfree80": [
+      "265",
+      146049965754,
+      "4197 current 4096 accepted, integral8192 same partial"
+    ],
+    "H2_softfree295": [
+      "257",
+      146017615480,
+      "4096 correction from actual nonstationary gradient"
+    ],
+    "H6_softsync90": [
+      "268",
+      146056657064,
+      "from 85 to 87.5 to 90"
+    ],
+    "H4_softsync115_H6_softfree120": [
+      "274",
+      "both limited to measured windows"
+    ]
+  },
+  "received_four_253a": {
+    "commit": "5a013b898c29b767714d6e4b1f9477616b03674d",
+    "parent": "b1553c2fee1bdf3e940ba321c572f8cf22fd1b3b",
+    "files": [
+      [
+        "scripts/receive_four_measured_253a_held_branches_and_29_additional_loads_4f20805d.mjs",
+        8119,
+        "6a8584cc985a0eee18d66724d3a60f0bdfd387ec3c4d6f076c6bce971c2637d1"
+      ],
+      [
+        "parameters/four_measured_253a_held_branches_and_29_additional_loads_4f20805d.json",
+        3278,
+        "090bcf0a7423f8e97a011db0757b77536032b241be2d53106aa16ccdbee7c97f"
+      ],
+      [
+        "results/source_receipts/four_measured_253a_held_branches_and_29_additional_loads_4f20805d.json",
+        63594,
+        "b21317cb524930837d5df40e204b1a04bcf4fd853ec7247ce0282c62af860cda"
+      ]
+    ]
+  },
+  "next_H6_fixedsync_115_120_125": {
+    "commit": "50ea0e2afba185b911bb0a7cdf2d735b3c8b7515",
+    "parent": "acada325b7cf8e246214f43e098d2ace4eec9ada",
+    "files": [
+      [
+        "scripts/contact_H060_fixed_sync_from_actual_110_through_competing_120_degree_window_4f20805d.py",
+        3815,
+        "6f4115628404ffbd08a1aa6b3eef80cdff02681c2e6cc78427b78745f70620cd"
+      ],
+      [
+        "parameters/contact_H060_fixed_sync_from_actual_110_through_competing_120_degree_window_4f20805d.json",
+        8450,
+        "e80b352bf649cd5f9ba9a69f996bb3e55b6ea90e61800d0421a72c161fc1a8a4"
+      ],
+      [
+        "parameters/contact_H060_fixed_sync_from_actual_110_through_competing_120_degree_window_4f20805d_job.json",
+        595,
+        "bed2a4b0af0e28fe84285378c872af89455f447fb8e6809d438317ef8e751c6f"
+      ]
+    ]
+  },
+  "current_four_source_sha": {
+    "run": 47651391913,
+    "source": "b00120e13fe324aba402a95dfc2c3ed66dd84124",
+    "cas": "read-four-actual-held-paths-from-their-signed-253a-source-fields",
+    "dir": "results/runs/47651391913/extension-1-read-four-actual-held-paths-from-their-signed-253a-source-fields",
+    "pub": "a485c37fd8d78511ddd8ebff2ae314e4237cef84"
+  },
+  "successful_receipt": {
+    "archive": {
+      "run_id": 47651391913,
+      "job_id": 146088078267,
+      "source_commit": "b00120e13fe324aba402a95dfc2c3ed66dd84124",
+      "archive_id": 15988538043,
+      "archive_name": "q151-extension-47651391913-1-read-four-actual-held-paths-from-their-signed-253a-source-fields",
+      "archive_bytes": 25154,
+      "archive_sha256": "5d3313f7b3b76970fffdf023103d0903ed4f6c754a1ee291cc61d1d2bddc9f96"
+    },
+    "case": "read-four-actual-held-paths-from-their-signed-253a-source-fields",
+    "reader_source": "b00120e13fe324aba402a95dfc2c3ed66dd84124",
+    "inputs": {
+      "manifest": {
+        "publication": "a485c37fd8d78511ddd8ebff2ae314e4237cef84",
+        "path": "results/runs/47651391913/extension-1-read-four-actual-held-paths-from-their-signed-253a-source-fields/run.json",
+        "bytes": 3138,
+        "sha256": "ffa8311bf2e66db3c37919c1c95796d953670678f7f6d113b81c3e16d836153d"
+      },
+      "counts": {
+        "publication": "a485c37fd8d78511ddd8ebff2ae314e4237cef84",
+        "path": "results/runs/47651391913/extension-1-read-four-actual-held-paths-from-their-signed-253a-source-fields/output/measured_grip_counts_and_stops.json",
+        "bytes": 5102,
+        "sha256": "cb62aed6b73bc970e70e1bce9871dcefd897c6d62950a1f34f5dd9dbd1487584"
+      },
+      "H040_soft_free": {
+        "publication": "a485c37fd8d78511ddd8ebff2ae314e4237cef84",
+        "path": "results/runs/47651391913/extension-1-read-four-actual-held-paths-from-their-signed-253a-source-fields/output/H040_soft_free_signed_path.json",
+        "bytes": 9967,
+        "sha256": "83d7204272f3c78180faf1cf6ca5110e4405c55c9f1bdd68ca365e85309c3a06"
+      },
+      "H020_fixed_sync": {
+        "publication": "a485c37fd8d78511ddd8ebff2ae314e4237cef84",
+        "path": "results/runs/47651391913/extension-1-read-four-actual-held-paths-from-their-signed-253a-source-fields/output/H020_fixed_sync_signed_path.json",
+        "bytes": 16869,
+        "sha256": "f9bd7d754f5690f149ecde9e703f845de9d10cfd31932a8ada55f3b0f6dd6c76"
+      },
+      "H040_fixed_sync": {
+        "publication": "a485c37fd8d78511ddd8ebff2ae314e4237cef84",
+        "path": "results/runs/47651391913/extension-1-read-four-actual-held-paths-from-their-signed-253a-source-fields/output/H040_fixed_sync_signed_path.json",
+        "bytes": 19416,
+        "sha256": "ded4274cc1147dabdb93f90bb7e2caadd3d538448cc4e675ad9ea406232ba6cf"
+      },
+      "H060_fixed_sync": {
+        "publication": "a485c37fd8d78511ddd8ebff2ae314e4237cef84",
+        "path": "results/runs/47651391913/extension-1-read-four-actual-held-paths-from-their-signed-253a-source-fields/output/H060_fixed_sync_signed_path.json",
+        "bytes": 14230,
+        "sha256": "96308643e1005579a904abdc022d650c6567e6bc550d5b89439123393065e81c"
+      },
+      "registration": {
+        "publication": "0f215238ff1fb132a432f76722af8787fe655152",
+        "path": "parameters/read_four_held_paths_from_their_253a_archived_equilibria_4f20805d.json",
+        "bytes": 6968,
+        "sha256": "e0f486f34a75542e6ef4953bcfcf533712de739db5370ede2cae16613f05f64b"
+      },
+      "prior": {
+        "publication": "7b585555ff8131bebbbbb4e108908d596849a37f",
+        "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_539_controls_4f20805d.json",
+        "bytes": 37639,
+        "sha256": "35079f398ae2fe8b791fc53d31a110acc4f663ae7e04f482480de3d4c9ed609d"
+      }
+    }
+  },
+  "four_results": [
+    {
+      "thickness_mm": 0.4,
+      "waist": "compliant",
+      "lower": "free_yaw",
+      "previous": 20,
+      "n": 22,
+      "last": 105.00000000000001,
+      "endpoint": "path_objects/9da3a4848d364bae69fdff3b96818f863496735d5765a844befffb2b5c9d3fdd.npz"
+    },
+    {
+      "thickness_mm": 0.2,
+      "waist": "fixed",
+      "lower": "synchronous",
+      "previous": 8,
+      "n": 17,
+      "last": 80,
+      "endpoint": "path_objects/c60ace7e239bcc7202d5c7edabbab64b86d93c76f37e1215b37547ff413ebcd2.npz"
+    },
+    {
+      "thickness_mm": 0.4,
+      "waist": "fixed",
+      "lower": "synchronous",
+      "previous": 11,
+      "n": 20,
+      "last": 95,
+      "endpoint": "path_objects/52e8355fde853128d8205f1b4bdd141614964f74a257b80b4111998b8f739a55.npz"
+    },
+    {
+      "thickness_mm": 0.6,
+      "waist": "fixed",
+      "lower": "synchronous",
+      "previous": 14,
+      "n": 23,
+      "last": 110,
+      "endpoint": "path_objects/c4d490551dff6b4546c0644500696887291f507d9ba8e9ea8a4d6a4a20b929f4.npz"
+    }
+  ],
+  "current_inventory": "539+29=568; global 568 table under pair curation",
+  "helpers": {
+    "api": "async p=>{const r=await tools.mcp__codex_apps__github_fetch({url:'https://api.github.com/repos/'+load('repo')+p});if(r.isError)throw Error(JSON.stringify(r.content).slice(0,280));const v=r.structuredContent;return typeof v.content==='string'?JSON.parse(v.content):v.structuredContent}",
+    "fs": "async(k,p,ref)=>{const result=await tools.mcp__codex_apps__github_fetch_file({repository_full_name:load('repo'),path:load('br')+'/'+p,ref});if(result.isError||typeof result.structuredContent?.content!=='string')throw Error(JSON.stringify(result.content).slice(0,220));const b=result.structuredContent.content;if(unescape(encodeURIComponent(b)).length>=100000)throw Error('Material above limit');store(k,b);return b.length}",
+    "sha": "function(input){const s=unescape(encodeURIComponent(input));const len=s.length;const words=[];for(let i=0;i<len;i++)words[i>>>2]=(words[i>>>2]||0)|(s.charCodeAt(i)<<(24-(i%4)*8));words[len>>>2]=(words[len>>>2]||0)|0x80<<(24-(len%4)*8);words[(((len+8)>>>6)<<4)+15]=(len*8)>>>0;let P=[],N=2;while(P.length<64){let ok=true;for(let j=2;j*j<=N;j++)if(N%j===0){ok=false;break}if(ok)P.push(N);N++}const K=P.map(n=>(Math.cbrt(n)%1*4294967296)|0);let h=P.slice(0,8).map(n=>(Math.sqrt(n)%1*4294967296)|0);const rot=(v,k)=>(v>>>k)|(v<<(32-k));for(let i=0;i<words.length;i+=16){let w=[],[a,b,c,d,e,f,g,j]=h;for(let t=0;t<64;t++){if(t<16){w[t]=words[i+t]|0}else{let v=w[t-15],u=w[t-2];w[t]=((rot(v,7)^rot(v,18)^v>>>3)+w[t-16]+(rot(u,17)^rot(u,19)^u>>>10)+w[t-7])|0}let T1=(j+(rot(e,6)^rot(e,11)^rot(e,25))+((e&f)^(~e&g))+K[t]+w[t])|0,T2=((rot(a,2)^rot(a,13)^rot(a,22))+((a&b)^(a&c)^(b&c)))|0;j=g;g=f;f=e;e=(d+T1)|0;d=c;c=b;b=a;a=(T1+T2)|0}h=[a,b,c,d,e,f,g,j].map((x,n)=>(x+h[n])|0)}return h.map(x=>(x>>>0).toString(16).padStart(8,'0')).join('')}",
+    "read_whole_h4hot": "async(k,p,ref,expected)=>{const f=eval(load('fs')),sg=eval('('+load('sha')+')');if(!load(k))await f(k,p,ref);const s=load(k);if(expected&&sg(s)!==expected)throw Error('Unexpected digest for '+p);return [k,unescape(encodeURIComponent(s)).length,sg(s)]}",
+    "cp": "async(files,branch,message)=>{const repo=load('repo'),api=eval(load('api')),sg=eval('('+load('sha')+')');const A=async(name,args)=>{let r=await tools[name](args);if(r.isError)throw Error(JSON.stringify(r.content).slice(0,255));return r.structuredContent};const parent=(await api('/git/ref/heads/main')).object.sha,base=(await api('/git/commits/'+parent)).tree.sha;const elements=Object.entries(files).map(([file,content])=>{if(unescape(encodeURIComponent(content)).length>=100000)throw Error('file too large');return {path:load('br')+'/'+file,mode:'100644',type:'blob',content}});const tree=await A('mcp__codex_apps__github_create_tree',{repository_full_name:repo,base_tree_sha:base,tree_elements:elements});const c=await A('mcp__codex_apps__github_create_commit',{repository_full_name:repo,parent_sha:parent,tree_sha:tree.sha,message});await A('mcp__codex_apps__github_create_branch',{repository_full_name:repo,branch_name:branch,sha:c.sha});return {commit:c.sha,parent,files:Object.entries(files).map(([p,s])=>[p,unescape(encodeURIComponent(s)).length,sg(s)])}}"
+  },
+  "last_main": "1b1a7bca6227ef89d97e2a303b9737a6b18a4516",
+  "new_convergence_matrix": {
+    "commit": "10355c42d4d5960c4f9479cedfe7e802c929feac",
+    "parent": "2081f005650ee87365051b5de36c8c02b13ce82a",
+    "files": [
+      [
+        "notes/contact_sixteen_grip_cases_measured_peaks_and_engineering_convergence_4f20805d.md",
+        9134,
+        "84b9c6dcc133758e017bcdd148dc40e37a157537af5b41f99185e3514ef10410"
+      ]
+    ]
+  },
+  "H2_295_archive_and_reference_trials": {
+    "source": {
+      "commit": "197dfb1ee743cf83ff25f2c1847f4fdfac9d84f6",
+      "parent": "2081f005650ee87365051b5de36c8c02b13ce82a",
+      "files": [
+        [
+          "scripts/contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.py",
+          13962,
+          "73a4e45f0d0a6f03d8972634431dd6046a10b3ee81a0ab77f6d4e7be2f24d20d"
+        ],
+        [
+          "parameters/contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.json",
+          1878,
+          "866759d8a45de411348fa6aad2551576a1aad5f7e38a4c5b089b25eb33c45cfd"
+        ],
+        [
+          "parameters/contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d_job.json",
+          854,
+          "057708a980a09b12ba14e1b61c1be8017160972ce5d00a1f520597507d3dcfcf"
+        ]
+      ]
+    },
+    "registration": {
+      "owner": "623d8a7171fb24d369b98fa16d693ccbe43c8e8aba779db26a973e9f8e0b3dcf",
+      "original_plan_sha256": "f05ed15e70c1c6bfe688a2d5ec0c4a4427e91f4b747e12410c2726f2fa514fde",
+      "archive": {
+        "archive_id": 15989447311,
+        "archive_name": "q151-extension-47629205235-1-contact-H020-soft-free295-replay-four-signed-windows-for-4096-correction",
+        "archive_bytes": 47914,
+        "archive_sha256": "f76a0e59e81b31d07d1166067ff83bd8154180f91cb554cae5ff48a6e9b70c2c",
+        "run_id": 47629205235,
+        "source_commit": "750e74b4e5dbf36703d163022539a9afca8475a7"
+      },
+      "manifest": {
+        "path": "results/runs/47629205235/extension-1-contact-H020-soft-free295-replay-four-signed-windows-for-4096-correction/run.json",
+        "commit": "5162df4dc5f5e7f990201ad2ab4df37dfa6565ce",
+        "sha256": "29c9e9ab9a85621e89965046724bab749dca64cce228cd11cbf9448f8d359e14"
+      },
+      "members": {
+        "actual_4096_held_correction.json": {
+          "bytes": 11738,
+          "sha256": "1840e803135f881ad7e0208ce5c397655e8982db003c1bfea67094aa46e74297"
+        },
+        "failure_small.json": {
+          "bytes": 3192,
+          "sha256": "e4bc6d2492bcb291ceb2f86bc159c128fe2e57107a0a62ab9a15007422b0f9fd"
+        },
+        "peak_field/fine_trials.jsonl": {
+          "bytes": 532,
+          "sha256": "cacb9a60d37201e9226f36a76d104b449be91d8eac3331be6f189c2e824e6c9b"
+        },
+        "peak_field/progress.json": {
+          "bytes": 8766,
+          "sha256": "02a8c7285a409bf4106fb582f2035c204d8d66131a3e6b8b77050e1b64094a98"
+        },
+        "peak_field/saved_g5_e84b51e5f30e354681d183f62115d6cbf201ca6930e8d147659192644b6234cf.npz": {
+          "bytes": 16071,
+          "sha256": "d0c37beb04e9a8d10a82063877e627e208e8dd743203ce9db0f424b181f0c5e1"
+        },
+        "peak_field/states/7b03539922e2d253e4254216e62f246bd9e0c29998b9ab76e0014dc7b85e47a5.npz": {
+          "bytes": 19710,
+          "sha256": "7b03539922e2d253e4254216e62f246bd9e0c29998b9ab76e0014dc7b85e47a5"
+        }
+      }
+    },
+    "source_failed_run": {
+      "pub": "5162df4dc5f5e7f990201ad2ab4df37dfa6565ce",
+      "dir": "results/runs/47629205235/extension-1-contact-H020-soft-free295-replay-four-signed-windows-for-4096-correction",
+      "path": "results/runs/47629205235/extension-1-contact-H020-soft-free295-replay-four-signed-windows-for-4096-correction/run.json"
+    },
+    "status": "Peer reviewed. 257 timed out evaluating a reference trial; use original G5/4096 physical model and checkpoint per 32 true material tiles. No new accepted held nodes or independent stationary claim."
+  },
+  "H4_return105": {
+    "formal": "0062297b9d7f01f34a798e3cf73429e3c5436d39",
+    "scope": "632 to 638 allowed: hand and equatorial response converged, two surfaces still unconverged; 638 to 644 real outer and inner peak directions",
+    "second": "0c2a5ed44d6bdb5c542be7a336719d1227f3be76",
+    "run": "47654926914",
+    "job": "146099086513"
+  },
+  "H8_fixed50": {
+    "second": "d4fc075427e9a41961c5c5c51cb371c10bce71d2",
+    "run": "47654926914",
+    "job": "146099086536",
+    "scope": "Single measured membrane shoulder, three half-radius Cartesian directions after 3.29105% spatial discrepancy; source checks independent."
+  },
+  "H8_sync310": {
+    "repair": "7d3db92186a5d214463f14a72039bfc175f85b65",
+    "run": "47654926914",
+    "job": "146099086532",
+    "scope": "Only initial new-peak constructor patched. The 3596 accepted field and three remaining directions are unchanged."
+  },
+  "H6_fixed_sync_window": {
+    "run": "47653014133",
+    "job": "146093115150",
+    "scope": "Actual saved 115-degree candidate then 120/125 only."
+  }
+}
