@@ -313,7 +313,7 @@
 
 - [R495. 两个完整正极帽的全频Robin下界](results/R495-all-frequency-robin-bounds-for-the-two-positive-polar-caps.md)：原1923外帽价保留；现用同最终27cdd全残R497付清前提，整个转点至真正极帽Λ南≥−1.720I、Λ北≥−1.399I，含均值与所有角频。完整径原函数互补价及Cayley通量界控制全部未保留输出，不需k′/k″；完整正负回返仍待。
 
-- [R496. 完整混合Jacobi的无穷维径向可逆部分](results/R496-an-invertible-infinite-dimensional-radial-part-of-the-full-mixed-jacobi-operator.md)：原N64径向闭无限Z逆<62.94；同最终27cdd场从南cut至北cut全环的所有模间零节点子空间能量>.00792222、真逆<126.228。另在细径格严格付消去Z后的复角高低衰减，首46至>4096的两向乘积<4.54e−12。剩余无限节点Schur、缓冲模、物理相位/边框及非线性零仍待。
+- [R496. 完整混合Jacobi的无穷维径向可逆部分](results/R496-an-invertible-infinite-dimensional-radial-part-of-the-full-mixed-jacobi-operator.md)：原N64径向闭无限Z逆<62.94；同最终27cdd场从南cut至北cut全环的所有模间零节点子空间能量>.01585427、真逆<63.075。另在细径格严格付消去Z后的复角高低衰减，全环首46至>4096的两向乘积<5.899e−14。剩余无限节点Schur、缓冲模、物理相位/边框及非线性零仍待。
 
 - [R497. 最终物理标量的连续全角残差](results/R497-a-continuous-complete-angular-residual-for-the-final-physical-scalar.md)：同27cdd真C⁴场、真实两参数metric及精确材料钟，11906闭径片上所有194角模式给supΣ|F_n|<1.884828e−9、径积分<1.004317e−9；完整逐模包络、权0..6和复角条带均付。两真正帽口p/通量残差仍独立，未把小残差称精确零。
 
