@@ -1,0 +1,35 @@
+{
+  "source_git_blob": "3f7145cf766161e1354a52d97e6feaf486dbb8f1",
+  "a": 0.95,
+  "b": 1.65,
+  "height": 0.88,
+  "roll_radius": 0.5,
+  "edge": 0.045,
+  "radial_functions": 9,
+  "harmonics": 7,
+  "seed": 0.52,
+  "steps": 18,
+  "nq": 42,
+  "na": 44,
+  "working_curvature": 2.16,
+  "bend_rows": 250,
+  "ridge": 0.018,
+  "max_step": 0.09,
+  "held_grid": [
+    49,
+    72
+  ],
+  "read_radius": 0.44,
+  "tilts": [
+    0.28,
+    0.67,
+    1.04
+  ],
+  "phases": [
+    0,
+    0.7853981633974483,
+    1.5707963267948966,
+    2.356194490192345,
+    3.141592653589793
+  ]
+}
