@@ -8509,6 +8509,14 @@
       "producer_script": "read_H060_actual_full_amplitude_material_fields_at_45_60_and_90_degrees_4f20805d.py"
     },
     {
+      "path": "results/runs/47668491374/extension-1-read-H010-90-three-resumed-actual-fields-and-their-material-sources/run.json",
+      "bytes": 3765,
+      "sha256": "547077550db2c218b270910be76016743cd0c8efc2d4002f86c9cd22b26a4392",
+      "git_blob": "2068fbcc2dd81584ca5951e03750dc7f080d6a5d",
+      "source_commit": "2a1cac19fa7de017b0e637894d8397c25787f461",
+      "producer_script": "read_H010_fixed90_resumed_peak_fields_and_source_cursors_4f20805d.py"
+    },
+    {
       "path": "results/runs/47668491374/extension-1-read-H060-soft-free-actual-115-and-120-degree-responses/run.json",
       "bytes": 2436,
       "sha256": "84ac4f2e0be5e300586b0a6eb0fa8f3d3ddbbfdb8a8cce2e5feeb9e58c48602d",

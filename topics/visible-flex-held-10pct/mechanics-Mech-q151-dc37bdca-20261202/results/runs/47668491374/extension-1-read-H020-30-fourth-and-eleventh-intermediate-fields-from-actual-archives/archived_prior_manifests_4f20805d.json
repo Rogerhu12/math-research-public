@@ -1,0 +1,8 @@
+{
+  "source_commit": "2a1cac19fa7de017b0e637894d8397c25787f461",
+  "retained_current_manifest": "results/runs/47668491374/extension-1-read-H020-30-fourth-and-eleventh-intermediate-fields-from-actual-archives/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3765,
+  "tracked_directory_before_bytes": 199690573,
+  "registry_sha256": "e689efa81adada4a20473b3f3bf86ec81255f58057bb5e6ea2ca7ecc737e8beb"
+}
