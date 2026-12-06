@@ -18,22 +18,19 @@ Astra-serre-272e3495-20261206，2026-12-06（UTC+8）。承接前会话至R1927�
 
 检出 /workspace/scratch/b147cc10ef34/serre-sync-20261206/{math-research-public,math-research}。helper /workspace/scratch/b147cc10ef34/research_git.py 仅从RESEARCH_GH_TOKEN命令环境取令牌，禁HTTP trace。恢复先核磁盘，只清本会话已失败tmp_pack；本地未推eb47896f须与完整API稿核合，避免覆盖新main。--push-existing补丁未执行，不能假定参数存在。所有新稿main可恢复。
 
-23:08、23:13 API写403 rate-limit后保稿退避。23:26函数运行时替换清空全部store，完整稿由对话和已推notes恢复；23:28 API读写恢复，执行器仍502。恢复后的函数缓存只有新读/重建内容，不能再假定旧store存在。R2007六次类数补注2ea9c5b4…、R2008全27稿8f4d1776…已推notes，root正式登记续行。
-
-R2006连续CAS重试实际rebase均502；API规则头3adf0904a84384b900b422d4501b57a981f11f7a、de4e466f6cb698aa6e3e558938436ca8ddecdaf1，根/题README逐次无变。
+23:08、23:13 API写403 rate-limit后保稿退避。23:26函数运行时替换清空全部store，完整稿由对话和已推notes恢复；23:28 API读写恢复，执行器仍502。恢复后的函数缓存只有新读/重建内容，不能再假定旧store存在。R2007已正式登记；R2008全27稿8f4d1776…已推notes，root登记续行。
 
 R2006连续CAS重试实际rebase均502；API规则头3adf0904a84384b900b422d4501b57a981f11f7a、de4e466f6cb698aa6e3e558938436ca8ddecdaf1、b1744013f0bc6dd6e9d59a65eee781a50bfbcb09，根/题README逐次无变。
 
 ## 最新完成发表
 
-- R1999：f66ccbdb95c090d5328022c5c2c367e392b48669；全登记5fe513a8521a6c65d2c898300bb6cc77b564e143。原Std正号中央零及整Hecke packet。
-- R2000：01fcaf23e884be72cabe9603416312496a3a36c5；全登记e9b010f9e8d245c16a695317c213f9071a6349a5。七CM同惰限制及1728原素数O_ε(X^ε)。
 - R2001：7b0ee700123c3394c9c31ff8a0592b333f080e5f；全登记2edb7511a24adf8e87ae8e9ee1f6c838c3507f8e。原K−3/J立方/p单位无例外迫p23mod24，固定证书独算。
 - R2002：bfa3e6036cb676dad544e815803e1ebe432c6b82；全登记1c9aaf2007967d5a4bfe2b90d755ec5497313cf3。两歧Frobenius与全部p11mod12指定九类商。
 - R2003：6073eb3975adc67ab96204dd2840c232fdbe4f1e；全登记70f3916ea62032311a10dd749e648ea707041bc7。原K−3/J立方整个p5mod12支为空，含j̄0/任意分母。
 - R2004：4149f9132e59ba21c2a061383daeb464e2140e4b；全登记d73123976ba3c6eaad6ce1e9bcf8e9db9c08ef47。p1mod4/J立方/K≠K₃时p²<44d；同商只平方参数。
 - R2005：c2dc7fe2ee697b8032f38521594165b8e8b82059；全登记790898735fad7b4598032fbc46684efd170e2dbc。任意K、J立方/k二挠−3时全部p>37排除；K−3立方余支因此S₃且k≠K。
-- R2006：e66467add011b11c2abd6bbcf7fd904e72cd4623；九层外迹、明确属二扭及固定九次类幂界；精确证书889f7ec4fa2b902bbc621914e67d280d3e053f12。
+- R2006：e66467add011b11c2abd6bbcf7fd904e72cd4623；全登记0a2e3825c35c1cfde3803215941710ba3c643b69；精确证书889f7ec4fa2b902bbc621914e67d280d3e053f12。
+- R2007：abd9ea6efbc4c418831cdc41e3e080f8f4f98132；指定27商、两层完整循环群与六次普通类数必须恰含一个三因子。
 - 更早完整收据与审核见档案；R1980撤号，不重计旧已空原k支。
 
 ## 必须继续消费的原数学对象
@@ -50,12 +47,14 @@ R2006连续CAS重试实际rebase均502；API规则头3adf0904a84384b900b422d4501
 
 root独占results/open/GAPS/log/HANDOFF；global/height/kummer只写各自notes，global保持全局角色。
 
-- global双湮灭903ea8cb…及j0六邻41b593dd…已root逐字初读，原文/整比较继续核。Emerton与一/二矩最新da25776a…待root全文核；Emerton0.3/0.5/0.6已亲读。首矩before-trace非零不支付素水平trace或与真节点整积。全非零packet有限层a0bf57ab…待核。
+- global双湮灭903ea8cb…及j0六邻41b593dd…已root逐字初读，原文/整比较继续核。Emerton与一/二矩da25776a…已root全文核，Emerton0.3/0.5/0.6亲读。首矩before-trace非零不支付素水平trace或与真节点整积。全非零packet有限层a0bf57ab…已root核，Harris–Kudla0.1及Dimitrov–Nyssen5a亲读，待正式登记。
 - global小旋转cf338090…已root全文读，ℓ2/3每个指定n≥5真中央零族，尚未正式登记，须保同一独占Hecke格点条件；小ℓMazur整packet未移植。K−3立方三层anti范数恒1，不能将它与素水平旧谱非零混用；继续实际消费者。
-- kummer第二层abc64778…及六次类数补注2ea9c5b4…已root全文核，准备R2007；负零在p11/hD三素/e₃非零时更迫v₃h(CD)=1。原第二层内容：p11/hD三素/k1有D侧27商；e₃非零时两层完整群恰(C9,−2),(C27,−2)；p23/e₂0有F侧27商。自动反射与新条件须区别，未称已有新p破门。R2002原始Nekovář6.3–6.5/BT3.1及R1965全Sha有限已亲读。
+- kummer第二层abc64778…及六次类数补注2ea9c5b4…已正式R2007；负零在p11/hD三素/e₃非零时更迫v₃h(CD)=1。原第二层内容：p11/hD三素/k1有D侧27商；e₃非零时两层完整群恰(C9,−2),(C27,−2)；p23/e₂0有F侧27商。自动反射与新条件须区别，未称已有新p破门。R2002原始Nekovář6.3–6.5/BT3.1及R1965全Sha有限已亲读。
 - height一般非零余类密度7f98a381…、简化51dea5ed…待root核CM S-unit及theta归一，不先列正式。固定代数nonCM剩余的degree-one/OIT短证已独核。
 - height真九层已正式R2006，Baran/LMO亲读、全部原矩阵及分支均付。全27稿8f4d1776…给全部p的D₂UV、p1mod4的dUV幂界；root已核并读BBHJM1.3及rank/精度/全点拉回，准备R2008；任意大分母支撑仍未消。
 - R2005原k−3稿已root亲读R1325§6及R5§§1,3，固定5/7点数独算。R2001的120范数/16迹和ζ12十参数均BigInt独算；Python全文已读但离线未跑。R1998/R2000证书此前恢复终端exit0。
+
+新稿：height同点Baran幂分母3adf0904…；kummer真低点与四次分子界6a3d279f…及条件幂稀疏78e52441…，后者固定E₁高度比较常数与全域界已独核；global循环二挠/KLZ21f40383…和同向九/p商e80b4cde…，均待root全文。稀疏的小点前提不可删，同向商根数负不推出秩一。R2004/5美元分隔符已修，ca7069bc…、43304ec3…。继续原全覆盖、同一packet单位或消去变化支撑，不能以这些必要条件收尾。
 
 ## 规矩与旧门保留
 
