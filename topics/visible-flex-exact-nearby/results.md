@@ -308,3 +308,5 @@
 - [R492. 两支物理特征的复启动条带及完整高Fourier尾](results/R492-a-complex-launch-strip-and-high-fourier-tail-for-the-physical-ray.md)：同R490场与全物理λ区间，真流在|Imθin|<.00032全程存在，输出|Imθ|<.01093；64阶真标签的偶缺陷在65536阶后全实尾<3.49e−24。低块小残、有效共轭和完整逆仍待。
 
 - [R493. 完整修正scalar回返的精确二次无理旋数](results/R493-an-exact-quadratic-rotation-of-the-complete-corrected-scalar-return.md)：223条有序真足的连续区间传播把同一固定848场在两物理λ端的旋数夹于−91/139与−55/84，故某λ*有ρ=−(769+√5)/1178；Yoccoz给真正两奇光学标签。次主b、有效共轭、全高低逆与非线性零未付。
+
+- [R495. 两个完整正极帽的全频Robin下界](results/R495-all-frequency-robin-bounds-for-the-two-positive-polar-caps.md)：同1923/N46实际C4场配真R484小帽，距转圈.24的完整极区DN南≥−6.7I、北≥−2.7I，含均值与全部角频；径向弱上解和真实界面flux跳全付，无须主残差假定。整个转点帽另在|F|≤1/600下成立，最终N96及负带完整作用另付。
