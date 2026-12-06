@@ -6,6 +6,8 @@ import time
 import numpy as np
 import r940_join_the_genuine_seventeen_time_positive_material_motion_to_all_six_actual_interior_spindle_maps_and_locate_the_new_middle_focal_peak as joined
 
+import r940_orient_each_real_material_layout_at_its_own_waist_before_using_both_ordered_ball_maxima_to_repair_the_exposed_middle_spindle as signs
+
 physical=joined.changed.family
 core=joined.core
 read=joined.read
@@ -38,6 +40,13 @@ def main(cfg,src,out):
     main_groups=M.active(M.middle)
     if len(main_groups)!=len(M.groups) or any(not np.all(g==1) for f,c,g in main_groups):
         raise ArithmeticError('The new exact hard-cap clearance suppresses a selected central field')
+    anchor=[read(src/f'joined-material-and-physical-interior-spindle-world-{k}.npz') for k in (0,1)]
+    anchor.extend(read(src/f'complete-interior-contact-world-{k}.npz') for k in range(3))
+    corrected=[signs.outward(d) for d in anchor];refs=[read(src/f'accepted-joint-reference-{k+2}.npz') for k in (0,1)]
+    hard=read(src/'intermediate-moving-hard-cap-and-waist.npz')
+    B,area,kmax=joined.phys.measures([g for g,_ in corrected],refs,hard,1.)
+    emit('independent_other_time_outward_audit',grids=[v for _,v in corrected],time=float(M.b),
+         corrected_orders=B.tolist(),areas=area.tolist(),curvature=kmax)
     for k in (0,1):
         d=read(src/f'current-exposed-middle-world-{k}.npz')
         ids=np.unique(np.r_[np.linspace(0,len(d['x'])-1,21,dtype=int),np.argsort(abs(d['K']).max(axis=1))[-13:]])
