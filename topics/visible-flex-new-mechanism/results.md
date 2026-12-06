@@ -264,3 +264,7 @@
 ## R940：保宏观位移的真实负腰材料平移边值
 
 [负腰主文新增材料边值节](results/R940-a-complete-common-metric-extension-of-the-negative-curvature-stadium-belt-changes-unmarked-shape-at-all-but-finitely-many-macroscopic-phases.md)：完整硬g不变，取η(τ)=.32τ/.95，原弱轴两固定材料标给δmat≥τ(A−b)−η²/2；在(.949,.95)仍>2.8607202264>.3·9.49559。新真实边界两迹打破free初g中的原固定镜条件，腰像仍有原大形变；若全g完成，有限Isom轨道仍给除有限τ外δE>0。完整free返/帽须实际另求，未把硬片相移计作完整闭合。
+
+## R940 · Curved caps on the full periodic annulus
+
+A complete embedded positive radial disk joins the entire original rim to a round core in both jets, with initial diameter at most 9.90511. For the longitudinal mirror-meridian class, true reach combined with a common near-isometric metric excludes every positive hemisphere equator within initial diameter 9.941. A radius-two disk cut before its equator instead admits ten actual length-preserving mirror geodesics at five phases. Direct full-angular interpolation of these new rails produces large interior curvature on two independent layouts. [Full sewn disk and diameter](results/R940-a-positive-single-sheeted-nonflat-disk-joins-the-entire-moving-rectifying-rim-to-a-separate-round-core-through-both-jets-inside-the-diameter-budget.md) · [Hemisphere radius exclusion](results/R940-two-material-side-meridians-exclude-every-positive-round-hemisphere-equator-within-the-longitudinal-graph-and-initial-diameter-budget.md) · [Ten exact meridians and twenty full fields](results/R940-five-true-pairs-of-equal-length-mirror-meridians-meet-the-oblique-round-core-while-the-intervening-axial-graph-develops-large-curvature.md).
