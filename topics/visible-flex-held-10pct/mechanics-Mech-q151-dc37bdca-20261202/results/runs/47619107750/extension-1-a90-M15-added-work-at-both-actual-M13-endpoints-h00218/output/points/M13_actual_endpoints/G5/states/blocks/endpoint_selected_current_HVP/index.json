@@ -1,0 +1,27 @@
+{
+  "completed": 556,
+  "contract_sha256": "dc7f2f46f97cdadaa1c939a7edcc7e6ba40e88aa373e5880a1f33af03871ef14",
+  "members": {
+    "actions": [
+      {
+        "file": "873fc1513d06a7f55c71fedbffd3a996079a4cfaf3c6b414bee71c8022c09ad8.npz",
+        "sha256": "873fc1513d06a7f55c71fedbffd3a996079a4cfaf3c6b414bee71c8022c09ad8",
+        "start": 0,
+        "stop": 12168
+      }
+    ]
+  },
+  "phase": "endpoint_selected_current_HVP",
+  "previous_members": {
+    "actions": [
+      {
+        "file": "b23d31d46db2dfb7084b9a2fec87595424b5e8e4604c7d829e2c0c124289985a.npz",
+        "sha256": "b23d31d46db2dfb7084b9a2fec87595424b5e8e4604c7d829e2c0c124289985a",
+        "start": 0,
+        "stop": 12168
+      }
+    ]
+  },
+  "schema": "q151-source-fold-blocks-v1",
+  "total": 556
+}
