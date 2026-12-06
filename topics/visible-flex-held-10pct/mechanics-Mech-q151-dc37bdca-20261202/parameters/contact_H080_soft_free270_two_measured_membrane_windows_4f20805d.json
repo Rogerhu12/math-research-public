@@ -1,0 +1,67 @@
+{
+  "plan_path": "parameters/contact_H080_soft_free270_two_measured_membrane_windows_4f20805d.json",
+  "study": "H080 compliant/free increasing 270 degrees, six additional Cartesian directions at the measured membrane compressive maximum and opposite contact",
+  "original_plan": [
+    "parameters/contact_H080_soft_270_pressure36_and_twelve_phase_4f20805d.json",
+    "b65dd125fb7627e75aa0b9133e0341da746dc86ccf82894df4ee4c9e48c81ecb"
+  ],
+  "archive": {
+    "archive_id": 15975553626,
+    "archive_name": "q151-extension-47599189664-1-contact-H080-soft-free270-from-actual-8192-source-tile-checkpoint",
+    "archive_bytes": 1419542,
+    "archive_sha256": "144cbb43b2bb20e01f5a2eb1c335e40a366f9dfe90c282b2a021d92222e0ce83",
+    "run_id": 47599189664,
+    "source_commit": "72f1637e131b1a9976cc406c09e66ca7634fcf02"
+  },
+  "members": {
+    "field/progress.json": "f923ad4cb9c4a34d5e43f564c522f17352881604b81129b5608c967aa962897b",
+    "field/reference_arrays/contact_gradient.npz": "936ab574f6521356a901f6bc5b42923555502c76d58ff51f6959b47b83959ed0",
+    "field/reference_arrays/contact_travel_gradient.npz": "e105e6dc94d410181895aadc0284ac8c81c243102614c315691485bdaca3a712",
+    "field/reference_arrays/projected_total.npz": "4d6df05e3eae493086e06863e6610d2596a28c558439b8b565b76281b3b375dd",
+    "field/reference_arrays/shell_gradient.npz": "e8c09f9d70ad2c682f108d1eb038acdb20e1d8a96012ba6f2bd77a1871225890",
+    "field/reference_arrays/spring_gradient.npz": "0f99bef13af644cc604244d4d1b72dbaff7e48cee9638908db8284c129ff9367",
+    "field/states/ec0b1178dff71c0117649dcdd1ad5483fb7400f8990645738fc943ba99e2f402.npz": "ec0b1178dff71c0117649dcdd1ad5483fb7400f8990645738fc943ba99e2f402",
+    "field/terminal.json": "b8b5fe2827b58ed572f783adb373544bb0b74652cc7bb7fc3537a6d31094a150",
+    "initial.json": "518ab7ff6322fe39c4a4c3c930ba8567e217e5afa782835b5d7e4ae145630862",
+    "phase_comparison.json": "043a3969d2d93d25830cc5b1ebd1aea52e08bb3038a192ab8c7cea08dfd8700c",
+    "reference/frame.json": "9eb8e9042f1371be9a39f6c9efcbc41000e6b261918aeb1f526f2e43fa31924d",
+    "reference/reference_arrays/cross.npz": "0410f22844f8b4ac702375ad2d84cb31f9fe71447b2ec797e968b02dc1ea745b",
+    "reference/reference_arrays/local_self.npz": "84c6433ab5ff35aaa9d8d9a0410f23ad10a812834a82732129932196aa90dc75",
+    "reference/reference_arrays/phase_modes.npz": "2a237980b96e7a4fde61128768eb884f2a0df31bc9b1b7dd13bc7637f101ccc8",
+    "screen/g5t4096.npz": "4cbc02f82e54329bcf5221ecfff3c1041316594048a6698f7b3a8a4fb1b47e5b"
+  },
+  "operators": {
+    "scripts/contact_H080_soft_pressure_material_phase_4f20805d.py": "e0f20b43485f067b3ee89a3e375c0f9c2d9b6a0938d30adcfbd2638876e263a1",
+    "scripts/contact_held_timed_four_array_cache_4f20805d.py": "38c060fe29e8baf8da8c9b122458c0a50f8aed6e1039b8eeedfd7dbc821371f9",
+    "scripts/contact_H080_pressure_512_search_4096_state_4f20805d.py": "44b43adbea19f52a2ee43414881c3406edcc28cc75fe3446900994b6a8e9bc84",
+    "scripts/contact_pressure_phase_stationary_4f20805d.py": "bba808515d8b54a0c2eb4c6045017ab58975125c514c66f498a0584981be4c69",
+    "scripts/contact_H080_soft_3011_shared_true_trial_resume_4f20805d.py": "d250eb4b7e07063b28d3971f44c5f24d9ec544970787e924ac24cd29e8186a84",
+    "scripts/contact_H080_3011_true_trials_on_shared_material_tiles_4f20805d.py": "b4579b5744e82cf60c4d1790c5ff9199602f740c562b67a5335665fd951a8f8e",
+    "scripts/contact_H080_soft_pressure_3011_4096_current_continuation_4f20805d.py": "0561f6e1130bf09c38285dac27cd1821c3cf67776b0dbe7e71f737c5a5baff8f",
+    "scripts/contact_multiple_source_tiles_4f20805d.py": "59ebee12c57568607da8feff70e896134d7105198479229c3c705a28ffeadfdd",
+    "scripts/contact_H040_soft_free_actual_4096_source_8192_partial_4f20805d.py": "800cce448e0590644166c9ee758ce953cb2e4b9105f409ce02b7cac0e4516a8f",
+    "scripts/contact_H080_soft_free_3011_actual_4096_upper_source_cursor_4f20805d.py": "b7458f82b2dcce6753cb5500037584d71c882f352feada5592f5e3085d78fecf",
+    "scripts/contact_H080_pressure36_measured_4096_4f20805d.py": "5608b5f79f49be0db576537228d806ab408e38a4c9e6deb6f48aa77327617dac",
+    "scripts/contact_H080_pressure36_measured_2048_4f20805d.py": "520fd66dbe6aa86b23b4e2d0cd8de5e75cafc91f5c2fd603bfb89509fceb420c",
+    "scripts/contact_material_phase_on_pressure_footprints_4f20805d.py": "f2de63bcf5509350f95e25f211dcaee7c44e7f6c441da32da348a106f6268622",
+    "scripts/contact_pressure_retained_phase_frame_4f20805d.py": "95288be801c8f2ebab807b1b6a1d5a2f9cfc6f94f245ff90bbf16822690e909f",
+    "scripts/contact_K24_retained_geometry_phase_columns_4f20805d.py": "1b70af37ef4fe9059e1fc19c0d4f3f3e8d46cb81f0eef9412fc05f7bf1356ff2",
+    "scripts/contact_H020_fixed90_last_G5_secants_4f20805d.py": "83573a262f4f7e0ac45306a7802c85efa84d45cf131216424f48314bf8bb4f66",
+    "scripts/contact_material_footprint_ritz_4f20805d.py": "5d30576c8f63d93b647ea86f4b7fbabb5c5021dc810534a1048d01b7ad0828d6",
+    "scripts/contact_footprint_shell_embedding_4f20805d.py": "eb3d743a3afa7c40126c38d7df7eef9365208bbb291151a9b8c07b9c32e16ae2",
+    "scripts/contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+    "scripts/contact_soft_same_field_finger_probes_4f20805d.py": "36defd5a9721d56285f399dd615fb21f6c47a356d3646d52857bba1f1ab287d8",
+    "scripts/contact_source_fixed_tile_cache_4f20805d.py": "e999347445af026206499d663fe9b42f78f64e1ad6b5d12eed2f52ecd5a2aa8b",
+    "scripts/contact_held_finger_vector_4f20805d.py": "a4e91b32945435141b21f69dc957304c4c817afbaa631c8b7e1a0101ad514fba",
+    "scripts/contact_H040_M16_pressure_footprint_correct_4f20805d.py": "1e6ede2c1bca5444bf7cfeb6721dfc4bdcd65bc0234768690ec1e96f133df324",
+    "scripts/contact_H040_strain_peak_material_windows_4f20805d.py": "c1ded65f5cfba3b6f9b5711f0cc39a274ad3abb16de72e0d963072e49b9c422b",
+    "scripts/contact_H040_soft_free270_three_measured_peaks_next_displacement_space_4f20805d.py": "343c58985ea2511c843e3e77e2fe8f77e38931a83f8726e261b44f8573de647d",
+    "scripts/contact_footprint_source_work_4f20805d.py": "f0dc9343abc18cae11d3fabafc71473f196d2015bfd7fb58f3ea0516cbeba918",
+    "scripts/contact_H080_soft_free270_two_measured_membrane_windows_4f20805d.py": "df097e8a6264d5dba89fbdab14dbe063990cbb4860428dd19d5e0fe39d663bef"
+  },
+  "retained_frame": {
+    "A": "30380265bc672a2cbdeda449d463b3f548e0b3fccdf72d9a786b69bc5267e783",
+    "W": "cfd3be78180fd3fb3145320d96fb3d60a93e317fa35b3a94e6b5818fcca72490",
+    "H0": "e2a358857c5f88461bbb4e149f85faa7c5b6373c92da24be00e7d0585aee964c"
+  }
+}
