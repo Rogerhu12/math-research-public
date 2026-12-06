@@ -1,0 +1,373 @@
+{
+  "schema": "q151-amplitude-runtime-checkpoint-v1",
+  "repo": "Rogerhu12/math-research-public",
+  "B": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/",
+  "generated_utc": "2026-12-06T00:02:00Z",
+  "helpers": {
+    "P": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/",
+    "repo": "Rogerhu12/math-research-public",
+    "sha": "function sha256Utf8(input){\n const s=unescape(encodeURIComponent(input)),w=[],H=[],K=[];let prime=2;\n const frac=x=>(x-Math.floor(x))*4294967296|0;\n while(K.length<64){let ok=true;for(let d=2;d*d<=prime;d++)if(prime%d===0){ok=false;break;}if(ok){if(H.length<8)H.push(frac(Math.sqrt(prime)));K.push(frac(Math.cbrt(prime)));}prime++;}\n for(let i=0;i<s.length;i++)w[i>>2]=(w[i>>2]||0)|(s.charCodeAt(i)<<(24-8*(i%4)));\n w[s.length>>2]=(w[s.length>>2]||0)|(0x80<<(24-8*(s.length%4)));\n const n=((s.length+9+63)>>6)*16;while(w.length<n)w.push(0);w[n-2]=Math.floor(s.length/536870912);w[n-1]=(s.length*8)|0;\n const ro=(x,n)=>(x>>>n)|(x<<(32-n));\n for(let off=0;off<n;off+=16){const W=w.slice(off,off+16);for(let i=16;i<64;i++){const x=W[i-15],y=W[i-2];W[i]=((ro(y,17)^ro(y,19)^(y>>>10))+W[i-7]+(ro(x,7)^ro(x,18)^(x>>>3))+W[i-16])|0;}\n let[a,b,c,d,e,f,g,h]=H;for(let i=0;i<64;i++){const t1=(h+(ro(e,6)^ro(e,11)^ro(e,25))+((e&f)^(~e&g))+K[i]+W[i])|0,t2=((ro(a,2)^ro(a,13)^ro(a,22))+((a&b)^(a&c)^(b&c)))|0;h=g;g=f;f=e;e=(d+t1)|0;d=c;c=b;b=a;a=(t1+t2)|0;}\n const v=[a,b,c,d,e,f,g,h];for(let i=0;i<8;i++)H[i]=(H[i]+v[i])|0;\n }return H.map(x=>(x>>>0).toString(16).padStart(8,\"0\")).join(\"\");\n}",
+    "api": "async function(path){const get=eval('('+load('q151_get_source')+')');return get('/'+path.replace(/^\\/+/,''));}",
+    "get": "async function(path,ref,declared){const a=eval('('+load('api')+')'),sha=eval('('+load('sha')+')'),P=load('P'),p=P+path,cut=p.lastIndexOf('/');let n=declared;const key=ref+':'+path;if(load(key))return load(key);if(!Number.isSafeInteger(n)){const dir=p.slice(0,cut),k='tree:'+ref+':'+dir;let e=load(k);if(!e){e=(await a('git/trees/'+ref+':'+dir)).tree;store(k,e);}n=e?.find(x=>x.path===p.slice(cut+1))?.size;}if(!(Number.isSafeInteger(n)&&n>=0&&n<100000))throw Error('Missing/big/non-text candidate '+path+' size='+n);const r=await tools.mcp__codex_apps__github_fetch_file({repository_full_name:load('repo'),path:p,ref});if(r.isError)throw Error('Cannot retrieve '+path+' '+ref);const t=r.structuredContent?.content;if(typeof t!=='string'||unescape(encodeURIComponent(t)).length!==n)throw Error('Wrong byte count for '+path);store(path,t);store(key,t);return t;}",
+    "makeCP": "async function(paths,slug,msg,parent){const P=load('P'),repo=load('repo'),sha=eval('('+load('sha')+')'),api=eval('('+load('api')+')');const call = async(n,v)=>{const res=await tools['mcp__codex_apps__github_'+n]({repository_full_name:repo,...v});if(res.isError)throw Error(n+' '+JSON.stringify(res.structuredContent));return res.structuredContent;};const pc=await api('git/commits/'+parent);const items=[],tree_elements=[];for(const path of paths){const t=load(path),n=unescape(encodeURIComponent(t)).length;if(!(n<100000))throw Error('file too large '+path);const b=await call('create_blob',{content:t,encoding:'utf-8'});tree_elements.push({path:P+path,mode:'100644',type:'blob',sha:b.sha||b.blob_sha});items.push([path,n,sha(t)]);}const tree=await call('create_tree',{base_tree_sha:pc.tree.sha,tree_elements});const c=await call('create_commit',{tree_sha:tree.sha||tree.tree_sha,parent_sha:parent,message:msg});const h=c.sha||c.commit_sha,ref='checkpoint/mech-q151-4f20805d-'+slug;await call('create_branch',{branch_name:ref,sha:h});const get=eval('('+load('get')+')');for(const [path,n,d] of items){if(sha(await get(path,h,n))!==d)throw Error('Wrong checkpoint '+path);}return [h,ref,items];}",
+    "q151_repo": "Rogerhu12/math-research-public",
+    "q151_get_source": "async function getGit(path){const x=await tools.mcp__codex_apps__github_fetch({url:\"https://api.github.com/repos/\"+load(\"q151_repo\")+path});return eval(\"(\"+load(\"q151_api_decode_source\")+\")\")(x);}",
+    "q151_api_decode_source": "function api(r){const o=eval(\"(\"+load(\"q151_raw_result\")+\")\")(r);if(typeof o===\"string\")return JSON.parse(o);if(typeof o.content===\"string\"){try{return JSON.parse(o.content);}catch{throw Error(o.content.slice(0,300));}}return o;}",
+    "q151_raw_result": "function rawResult(r){if(r.isError)throw Error(JSON.stringify(r)); if(r.structuredContent)return r.structuredContent; const t=r.content?.filter(x=>x.type===\"text\").map(x=>x.text).join(\"\\n\");if(!t)throw Error(\"Missing GitHub response\");try{return JSON.parse(t);}catch{return {content:t};}}"
+  },
+  "main": "f92aa5cd85ea4058dee74a857f81dab0d9406493",
+  "active": {
+    "run221": 47561527976,
+    "M13pair": 145803710152,
+    "M11wall99": 145803710108,
+    "M11wall101": 145803710080,
+    "run222": 47565662588,
+    "a60M11work": 145816782429,
+    "run224": 47571135896,
+    "a60M9centerG3_07": 145834018409,
+    "run225": 47574088671,
+    "zeroCommon": 145843383562,
+    "run226": 47577725236,
+    "a30M9centerG3_04": 145854844913,
+    "a45M11thin": 145854844960,
+    "a45M11thick": 145854844907,
+    "run230": 47585025169
+  },
+  "committed": {
+    "a30_M11_frame": "a7d2fefad14ae58f86d67dd1f813ddfd114973c2",
+    "D_half_midpoint_rows": "7d4ee185baeb724ee68484ef7efbc919819c0a19",
+    "a60_chord_formal": "35cbe2909c3eced4b4b8375ed2e7fa3fb8666f4a",
+    "H6_K17K57_curve": "2d1a4ee0b5d45b6610b83113e0a63086ecc3dea7",
+    "H1_H8_fine_read": "e40fd92a9af4ae083b881f8e3e5b8ecb5e0c53d9",
+    "H6_other100": "7c1a55b35168f01e5b64155edc28bec42f25366a"
+  },
+  "known_Q4": {
+    "angle_deg": 90,
+    "working_h_mm": 0.00218,
+    "known_space": "M11",
+    "G5_barrier_J": 5.428793152070239e-11,
+    "G5_membrane_difference_J": 9.2399256407952e-10,
+    "G5_bending_difference_J": -8.697046325588172e-10,
+    "G5_family_R": 0.006707432941564992,
+    "G5_dR_dlnh": -0.22832397508844662
+  },
+  "scope": "Recover helper functions and last confirmed job IDs after a transient runtime restart. No workflow request or new integration. Check current observed run outcomes before continuing any branch.",
+  "updated_utc": "2026-12-06T01:55:15.459Z",
+  "pending_batch_232": {
+    "two_actual_formal": [
+      "49b2f7f5e282083e54608f508c91fc6e691bf2fe",
+      "checkpoint/mech-q151-4f20805d-a30-first-fold-a45-M11-thicker-actual",
+      [
+        [
+          "scripts/receive_a30_K81_first_measured_fold_and_a45_M11_positive_neighbor_wall_4f20805d.mjs",
+          6646,
+          "ef0551a1841b581b4b0be22ae28d8b59e77d50e10d7cb285a6ea45c59a9c4373"
+        ],
+        [
+          "parameters/a30_K81_first_measured_fold_and_a45_M11_positive_neighbor_wall_4f20805d.json",
+          8303,
+          "d5ca476eef5663ec1c8ec00836655e3bf4b36816c6fab7ec2dd1d81c1467f973"
+        ],
+        [
+          "results/source_receipts/a30_K81_first_measured_fold_and_a45_M11_positive_neighbor_wall_4f20805d.json",
+          11707,
+          "a15fe310a12090f5b58f1597862e4786f636a12e22ed64e7a26145fac7858669"
+        ]
+      ]
+    ],
+    "M13_M11_thin_read": [
+      "b1b66a814f0ac5e9b41c2470f051a92c1a62407f",
+      "checkpoint/mech-q151-4f20805d-a90-M13-pair-and-M11-thin-original-archives",
+      [
+        [
+          "scripts/read_a90_original_M13_connected_pair_and_source_cursors_4f20805d.py",
+          13427,
+          "906ef128d9495501d4bfa20ffe83ff9ecb7f222a2e8a543b7704970f7ffe5857"
+        ],
+        [
+          "parameters/read_a90_original_M13_connected_pair_and_source_cursors_4f20805d.json",
+          1154,
+          "0aa16979e0dd992b9389d8088a17a90beba1ae368cb31811622ec1eeeff7d845"
+        ],
+        [
+          "scripts/read_a90_M11_actual_thinner_neighbor_wall_and_conditional_flanks_4f20805d.py",
+          7925,
+          "27f8ab2c9d7c081e4caae14c3575c630172dc5feab16a360e7dd1788514986d8"
+        ],
+        [
+          "parameters/read_a90_M11_actual_thinner_neighbor_wall_and_conditional_flanks_4f20805d.json",
+          2658,
+          "c288b8662e9e59c0506367699c499a85a4279b01bcb0077265adedc2476bf87e"
+        ],
+        [
+          "scripts/read_a90_original_M13_pair_and_M11_thinner_wall_4f20805d.py",
+          1521,
+          "3d58f76958871590ba4d719491ee9f52b445f6e00d2fa4315dca646ff8e6f2f5"
+        ],
+        [
+          "parameters/read_a90_original_M13_pair_and_M11_thinner_wall_4f20805d.json",
+          787,
+          "bd521843989496f55a286fa75f46920935dee96630eef37f786f1043fc98b0c4"
+        ],
+        [
+          "parameters/read_a90_original_M13_pair_and_M11_thinner_wall_4f20805d_job.json",
+          407,
+          "8ff0f673cb32adec9ea551d3f4ca6253799736a08681e0da3c11526868a3f5f2"
+        ]
+      ]
+    ],
+    "actual_30_walls": [
+      "d8ea88ce21309f4b784b8981f4b14e6be75d2f11",
+      "checkpoint/mech-q151-4f20805d-a30-original-K81-first-099-101-walls",
+      [
+        [
+          "scripts/fold_a30_K81_actual_neighbor_walls_from_first_local_center_4f20805d.py",
+          8273,
+          "77d6f34e549498277b869a8182c4c44bc580c6d7da88c6bf78df3be90ccf51cc"
+        ],
+        [
+          "parameters/fold_a30_K81_actual_099_neighbor_wall_4f20805d.json",
+          1962,
+          "7cbc42b53fecec60253c964adb22ba7d62bfee3f75c772ef3e860219fc11d1f8"
+        ],
+        [
+          "parameters/fold_a30_K81_actual_099_neighbor_wall_4f20805d_job.json",
+          457,
+          "b45c822755c23bca35cfd693db24c0588d48f9a0021ed5f427966298e5115213"
+        ],
+        [
+          "parameters/fold_a30_K81_actual_101_neighbor_wall_4f20805d.json",
+          1962,
+          "9053e198f4ccd5a21c2d47ab2e18a269f386293aef7aedec663edf2accf4e200"
+        ],
+        [
+          "parameters/fold_a30_K81_actual_101_neighbor_wall_4f20805d_job.json",
+          457,
+          "71892cbafcef91bb98e1fbd52a7e5c442aab361bb5c99b84970278931dd32dca"
+        ]
+      ]
+    ],
+    "parent_head_when_prepared": "140ad574fcb069cdbcd56d517ff09ce01c43ca7c",
+    "M13_input_archive": {
+      "id": 15961920734,
+      "bytes": 3520602185,
+      "sha256": "6f147a3790fa80d4b7a9ff17ffc27b5c222a062320c1e6d1e99199dad1ede729"
+    },
+    "next_physical": "Continue second thinner wall for 90-degree M13 only after the two actual M13 roots, acceptable measured branch interval and their source uncertainties are read."
+  },
+  "released_232": {
+    "commit": "c9370b385086e7d737774efbeed88ab73cb0da73",
+    "run": 47589855947,
+    "thin30": 145894590015,
+    "double_read": 145894590031,
+    "thick30": 145894590053
+  },
+  "full_half_amplitude_receipts": [
+    "76d0a12a291083ff2be09fd6844753ce5a219b7a",
+    "checkpoint/mech-q151-4f20805d-H010-five-and-H060-zero-actual-held-midpoint-fields",
+    [
+      [
+        "scripts/receive_H010_five_and_H060_zero_degree_full_fixed_half_material_midpoints_4f20805d.mjs",
+        6580,
+        "2dbbfa92aad15441fae09c842f4844dfde10f729f7975e2392654015cd2fd7ba"
+      ],
+      [
+        "parameters/H010_five_and_H060_zero_degree_full_fixed_half_material_midpoints_4f20805d.json",
+        8533,
+        "1d76a9223f28fda12a75f2ae253453d8a0ad6b93b769999f62677d734c9a8faa"
+      ],
+      [
+        "results/source_receipts/H010_five_and_H060_zero_degree_full_fixed_half_material_midpoints_4f20805d.json",
+        38307,
+        "ae5d62eeb2ad7bdbed2bd169cf43b9260ad6bcb19e9c3cbdb795f2834b6ebaee"
+      ]
+    ]
+  ],
+  "released_233": {
+    "commit": "92e6a5a6dbdebaf05e113211e99bacd4cbbcf8ff",
+    "personal_jobs": 0
+  },
+  "staged_234": {
+    "M13_continuations": [
+      "8a95905e9efd7607bb0ca16b62d54580012fe8e7",
+      "checkpoint/mech-q151-4f20805d-a90-M13-two-roles-from-actual-negative-middle-G3-226",
+      [
+        [
+          "scripts/fold_a90_M13_measured_interior_and_connected_root_continuation_4f20805d.py",
+          7055,
+          "7764f70293dcc29433c03168d32ddc2cd1304e36e2dde45b7eb90617e870071c"
+        ],
+        [
+          "parameters/fold_a90_M13_minimum_from_measured_common_interior_4f20805d.json",
+          1652,
+          "96b2e4226334e4d1cd479e5076b80bd92526e5a8ec60ad101295eff881278f37"
+        ],
+        [
+          "parameters/fold_a90_M13_minimum_from_measured_common_interior_4f20805d_job.json",
+          494,
+          "625edf23a38c1339ab4495b300b7eb8c77fbc20cbed2c9be56c0e34c6932d294"
+        ],
+        [
+          "parameters/fold_a90_M13_saddle_from_measured_common_interior_4f20805d.json",
+          898,
+          "c41c45d4ea3f98c731a0a6e759a3769db91aa428ca8b203e883966ba478b4a6b"
+        ],
+        [
+          "parameters/fold_a90_M13_saddle_from_measured_common_interior_4f20805d_job.json",
+          492,
+          "11ad6d8d5398337034ae9bc4df12d7053b34b4c4e22191562ab387bef7e15f99"
+        ]
+      ]
+    ],
+    "M13_and_M11_thin_formal": [
+      "7bd11287cf71b683b4dd9dbfb82d2049c99e7417",
+      "checkpoint/mech-q151-4f20805d-a90-M11-thin-wall-and-M13-actual-226-of-328",
+      [
+        [
+          "scripts/receive_a90_M11_thinner_wall_signed_flanks_and_M13_connected_sections_4f20805d.mjs",
+          6556,
+          "0a42ee8bdf98ae63bc4599ec41c44592d13deb1c9284dce1ab2ff7f5cc7519df"
+        ],
+        [
+          "parameters/a90_M11_thinner_wall_signed_flanks_and_M13_connected_sections_4f20805d.json",
+          2622,
+          "05323954f03ecdcd7f0f40d5173faae4b1c126bdbb81470af265f04f1a0e1e72"
+        ],
+        [
+          "results/source_receipts/a90_M11_thinner_wall_signed_flanks_and_M13_connected_sections_4f20805d.json",
+          20987,
+          "e812596800417933e56a73f8c27610be4fb387933d1c10a797fde03ba6c90a95"
+        ]
+      ]
+    ],
+    "H010_H080_fine_short_read": [
+      "70588b5555e03bdcbcd6e560b583c8d9d7818fdd",
+      "checkpoint/mech-q151-4f20805d-H010-H080-actual-fine-phase-small-result-tables",
+      [
+        [
+          "scripts/read_H010_H080_fine_histories_from_their_signed_short_readback_4f20805d.py",
+          5183,
+          "b08268c3385a78508c573db7c4d23902ad1121d8500eab15cfb33a3b5773f79f"
+        ],
+        [
+          "parameters/read_H010_H080_fine_histories_from_their_signed_short_readback_4f20805d.json",
+          986,
+          "a12da58986265c21c4ab70981e303ef37838e7dbd7d14df9af795b7b511fdeb7"
+        ],
+        [
+          "parameters/read_H010_H080_fine_histories_from_their_signed_short_readback_4f20805d_job.json",
+          455,
+          "0a9249dba1965bad7f180206b1885949f0e932c44f2bdb3194d792a05dd6d418"
+        ]
+      ]
+    ],
+    "source_232": {
+      "publication": "2e7390ef0d10c888409b38351c2f51bc3e8344dd",
+      "directory": "results/runs/47589855947/extension-1-a90-original-M13-pair-and-M11-thinner-wall-readback/output/",
+      "result_sha256": "f64fd856a621a3793491d58ddb4defcd1efac2a7c3a8209381d7b56c03a2e1e3",
+      "h_mm": 0.00218,
+      "original_M13_archive": 15961920734,
+      "partial_M13": {
+        "g3": 226,
+        "total": 328,
+        "C_mm": 7.896424299459699,
+        "checkpoint": "c961ed8360626f6247689e6b76f3015d9735eb25bf3b8c1a942ac753384a00d9",
+        "index": "1d7b91614d778ef4d741c83a6a032e130c22d17f4994362477ec23bedcad4e40"
+      },
+      "M11_thin_side_status": "connected_negative_minimum_and_two_measured_positive_flanks",
+      "M11_thick_job": 145803710080
+    },
+    "a60_affine_M11_new_work": [
+      "66da8ecafb77745cb33235eaa95dbf604feda192",
+      "checkpoint/mech-q151-4f20805d-a60-M11-true-affine-endpoint-frame-and-original-native-resume",
+      [
+        [
+          "scripts/fold_a60_M11_endpoint_work_with_measured_affine_frame_replay_4f20805d.py",
+          9992,
+          "e9594b6fb1b48da2780a436801b7b4f1e4129c0ea764ed2887b868103079e1cc"
+        ],
+        [
+          "parameters/fold_a60_M11_endpoint_work_with_measured_affine_frame_replay_4f20805d.json",
+          1982,
+          "b8644bd78fa8024e1bda3da2423382e1a954d3e6cf54e2d55977ad9b996a8232"
+        ],
+        [
+          "parameters/fold_a60_M11_endpoint_work_with_measured_affine_frame_replay_4f20805d_job.json",
+          510,
+          "ab9610aa22912a4887c3d0ad1f00dc9b8f40c2d89517b05ce38894d7c976d822"
+        ]
+      ]
+    ],
+    "a60_source": {
+      "manifest_publication": "0b4b8e5b80d3a345bac7e2f2f37ae06169a07afe",
+      "directory": "results/runs/47565662588/extension-1-a60-M11-added-material-work-at-both-real-affine-M9-roots/output/",
+      "archive": 15961869539,
+      "native_matrix_sha256": "d68b4e2109d607a2aed06054cf4317e5a5797eae3db98e2f941eadbee4581a27",
+      "M11_coordinates_payload": "7d22010066a945b6d5fd45be253e432f3c2cf268f9d48a2ce18f39c3eac440d4"
+    },
+    "future_Q4_scaling": "\"\"\"Exact thickness change of the saved Koiter energy and first variation at one unchanged field.\"\"\"\nimport numpy as np\n\n\ndef unchanged_field_source(source, saved, target_h, x, order, radial, rules, current_source):\n    m=saved['m']\n    old_h=m['h_mm']\n    if (m['x_sha256'] != radial.digest(x) or m['order'] != order or m['axes'] != rules[order].meta or\n        m['source_sha256'] != current_source or old_h <= 0 or target_h <= 0):\n        return None\n    e,ub,area,_=source['totals']\n    g,gb=source['force'], source['force_bend']\n    o=m['latest_observation']\n    if not(np.isfinite(source['totals']).all() and g.shape == gb.shape == x.shape and\n           np.isfinite(g).all() and np.isfinite(gb).all() and area>0 and\n           e/1000 == o['energy_J'] and ub/1000 == o['bending_J'] and area == o['min_area_ratio']):\n        raise ValueError('Saved source decomposition differs from the original field')\n    ratio=target_h/old_h\n    bending_change=ratio*(ratio-1)*(ratio+1)\n    energy=ratio*e+bending_change*ub\n    gradient=ratio*g+bending_change*gb\n    return energy,gradient,area,dict(original_state=saved['sha'],x_sha256=m['x_sha256'],order=order,\n        original_h_mm=old_h,target_h_mm=target_h,ratio=ratio,original_energy_J=e/1000,\n        original_bending_J=ub/1000,original_gradient=radial.digest(g),original_bending_gradient=radial.digest(gb),\n        target_gradient=radial.digest(gradient),unchanged_min_area_ratio=area,\n        source=m['source_block_coverage']['full_section'])\n"
+  },
+  "released_234": {
+    "commit": "f92aa5cd85ea4058dee74a857f81dab0d9406493",
+    "run": 47594197931,
+    "well": 145907312817,
+    "saddle": 145907312884,
+    "read_H010_H080": 145907312844,
+    "previous_runtime_cp": "d83ed64af1c943b1dc9e2f8e6d8613a29395840e"
+  },
+  "next_235_236": {
+    "three_fine_arc_read": [
+      "cfa67c3c44b1ce18d9b6d8854ee1b225e6e7fffd",
+      "checkpoint/mech-q151-4f20805d-three-actual-fine-ways-H020-H040-D150-own-physical-fields",
+      [
+        [
+          "scripts/read_H020_H040_D150_actual_fine_histories_from_their_own_fields_4f20805d.py",
+          7167,
+          "c0c445b88b6d2589d52cb4c2ce8e49078f3d3afe76a47a240701b04a1b47fd0a"
+        ],
+        [
+          "parameters/read_H020_H040_D150_actual_fine_histories_from_their_own_fields_4f20805d.json",
+          4890,
+          "225a9ee5f1d8d4a431d5a2b58482c7b0d5ee98cb3f3a55ae943ac20f0909bfa6"
+        ],
+        [
+          "parameters/read_H020_H040_D150_actual_fine_histories_from_their_own_fields_4f20805d_job.json",
+          455,
+          "2b4a308a394b8e889e75ad325f704935e05947e43d0feeafebdb29460c058e2b"
+        ]
+      ]
+    ],
+    "H060_original_fields": [
+      "b72b230064d9e1ad367c2d879b93dc18cbc40c47",
+      "checkpoint/mech-q151-4f20805d-H060-four-curves-one-hundred-actual-same-field-vectors",
+      [
+        [
+          "scripts/receive_H060_four_fixed_curves_100_actual_fields_and_same_field_source_arrays_4f20805d.mjs",
+          9680,
+          "2ba6f64c716d7dfc42f465261fdae8d8c9bf81a63fe330ccfb05a22ce9adb4a3"
+        ],
+        [
+          "parameters/H060_four_fixed_curves_100_actual_fields_and_same_field_source_arrays_4f20805d.json",
+          3585,
+          "94b8aebfc8e14bd540d192bc5a233a7aece34329d52f9b3053eeb7c6553fa2de"
+        ],
+        [
+          "results/source_receipts/H060_four_fixed_curves_100_actual_fields_and_same_field_source_arrays_4f20805d.json",
+          13103,
+          "50de8186f7736a424d8382e85dd2afa6d68823402c8e3ab802f2b29eff2bea74"
+        ]
+      ]
+    ],
+    "H060_source": "1e5bffb77a99a8f595845d96c3392d04070cb076",
+    "H060_artifact": 15963648560,
+    "H060_artifact_sha": "sha256:03ebdf4775ce4a24fb121056ba92d965bf33643ed1f60ceedf7fd5af6f680282",
+    "model_60_adaptive_work": "66da8ecafb77745cb33235eaa95dbf604feda192",
+    "shared_status": {
+      "H060_zero": 145843383562,
+      "H060_30_signed_fields": 145876525968,
+      "a60_fold": 145834018409,
+      "a30_M11": 145877968978,
+      "D060_positive_half": 145877968995
+    }
+  }
+}
