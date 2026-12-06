@@ -4,6 +4,10 @@
 
 本题完成标准仍是全部非CM $E/\mathbf Q$ 的绝对异常素数界，或完整真实无界反例族；尚未达到。全部量词与覆盖缺口见 [GAPS.md](GAPS.md)。本次压缩前的逐字全文保存在[至R2014开放问题档案](notes/2026-12-07-open-through-R2014.md)，提交785c145fc9f27520ab064f3d69b4598acb186f36；其中继续链接至R1989与更早的原文。归档不撤回旧结论或删除任何开放问题。旧固定域、固定层、给定小点的有限/稀疏结论不当作全体完成。
 
+- **R2019：类数一原同商的一次三p标记与两种Weil乘子**：[R2019](results/R2019-one-original-three-p-marking-and-both-weil-multiplier-classes.md)：$p\equiv1\bmod4,J\in\mathbf Q^3$、原 $K=K_3$ 且类数一时，充分大 $p$ 的同一个有理二扭 $F$ 满足 $F[3p]\simeq A_d[3p]$，$d=7,19,43,67,163$。三处好超奇模型给乘子在原二挠号域于三惰时为正、裂时为负；再扭 $K$ 可令 $p$ 乘子为平方而保持三处号。六次角色、有限坏处、全三标记与整Dieudonné配对都保持原同点；不假设分母是立方，不声称九标记相合或解决Frey–Mazur。
+
+- **R2018：固定八十一的原正号中央零与反向判别式界**：[R2018](results/R2018-fixed-level-81-positive-central-zeros-and-original-discriminant-height-alternative.md)：原非整 $J$、$p>37,p\equiv1\bmod12$、模九与模 $p$ 同商 $K$、$H_2=S_3,k\ne K$ 时，若 $p\not\equiv\pm1\bmod9$，每个阶除 $(p+1)/2$ 的非平凡原旋转均在固定非CM水平81的两个嵌入给实际点及正偶中央零；任意模九余类的真实支撑生成整个奇旋转群。一个指定角色缺失即 $\log\operatorname{den}J\le18p(p-1)\log p$，并给 $\log|\operatorname{disc}K|\le(12+\eta)p(p-1)\log p+C_\eta$。二尖首/次矩、BSV全部共轭消费者与固定有限域证书齐备，未假设存在非零中央值。
+
 - **R2017：一个次线性次数的普通类群层判原负零**：[R2017](results/R2017-one-sublinear-degree-ordinary-class-group-decides-the-original-central-value.md)：固定 $0<\varepsilon<1/16$，充分大原 $p$ 的高中央零恰在 $n=\lceil(15/16+\varepsilon)\log_7p\rceil$ 层有指定满阶普通类角色，该域次数严格小于 $12p^{15/16+\varepsilon}$。非零时完整高群长度恰 $v_7(A_p)+b$，$b$ 固定；Castella正根号主猜想与完整控制、两个原始Euler单位、固定周期比、交替配对和原亚凸界全部保留。这是有限零性判别，不断言全族判别结果或计算运行时间。
 
 - **R2016：全七层普通类群恢复原高Selmer**：[R2016](results/R2016-all-depth-ordinary-class-groups-and-the-entire-original-seven-adic-selmer-group.md)：在与原 $p$ 无关的固定七进方向取 $J_n=J_pR_{n-1}$，其次数 $12\cdot7^{n-1}$。指定原高角色的普通类群同态群 $C_n$ 精确等于完整离散Selmer的七处严格核 $[7^n]$；令 $k_n=\dim_{\mathbf F_7}7^{n-1}C_n$，则完整群相应维数恰为 $2\lceil k_n/2\rceil$，恢复原高秩和全部有限基本因子。原负中央零当且仅当每层都有指定满阶角色；非零时第一失败层恰 $1+\log_7\exp H$。尚未证明全族存在统一失败层。
