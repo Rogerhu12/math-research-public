@@ -1,0 +1,8 @@
+{
+  "source_commit": "48c9cc1d1b647cafc5d89518bb904f8ff8bd95e4",
+  "retained_current_manifest": "results/runs/47707167941/extension-1-read-H040-soft-sync-actual-110-and-115-after-measured-105/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2399,
+  "tracked_directory_before_bytes": 199881964,
+  "registry_sha256": "d25325093b28c3558bc6877e5cc87349aa989b7bd1d0c5a777ac86deb519c607"
+}
