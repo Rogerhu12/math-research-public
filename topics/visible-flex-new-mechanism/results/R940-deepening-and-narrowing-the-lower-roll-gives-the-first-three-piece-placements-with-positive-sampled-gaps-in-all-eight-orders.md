@@ -39,3 +39,18 @@ After choosing the vertical circle's opposite azimuth, maximize \(r\sqrt{s^2+y^2
 The first wide support-transition box included zero in its squared-radius enclosure. Forming the interval with lower endpoint zero and then taking its square root gave an indeterminate Arb value after outward rounding at that endpoint. The job stopped at this first mixed-support evaluation. Its six directed clouds and completed diameter/inner-order record remain available in artifact **15969591802**, 8,546,963 bytes, SHA-256 **6d871428ee89db70a6cb8402468972b431590661f8beaf05ab79759a879f35bc**. The follow-up takes the scalar lower and upper square roots separately before uniting them, and restores the saved clouds rather than rebuilding them. Run **47608131366**, trigger **11df9833d09e118289400a423a10250909cadc6d**, contains only the four outstanding outer comparisons. The initial size and the terminal hard support now give an unmarked endpoint lower bound greater than .1846 for the three-piece sets. A complete bridge must preserve its own full diameter bound.
 
 The [smooth characteristic construction](R940-a-genuine-smooth-fixed-metric-bend-leaves-a-complete-negative-minimal-annulus-unchanged-and-departs-flat-at-its-inner-handle-rim.md) gives true one-sided isometric freedom at the handle-side middle circle while leaving the original full annulus literally fixed. It also describes the protected sectors in the opposite domains of dependence. It has not matched the distant cap opening.
+
+## A usable initial region for both missing collars
+
+Let \(H\) be the union of these three actual initial pieces. It is contained in \(\overline B(0,5.457)\). For the two filled centered rolls in the support upper enclosure, the disk-plus-ball bounds give radii no greater than
+\[
+ \sqrt{3.90^2+1.035^2}+1.116,\qquad
+ \sqrt{3.53^2+1.335^2}+1.181 .
+\]
+The extra ball near \(P\) reaches at most \(\sqrt{3.6^2+2.6^2}+1.015<5.457\). For the inner shoulder the axial coordinate is at most 1.385 and its transverse radius at most 2.175, so its greatest norm is less than \(\sqrt{1.385^2+(3.04+2.175)^2}<5.40\). On the cylinder the two respective upper bounds are 2.845 and 1.065. On the nose, comparison of the exact quarter turn with its circle of radius 1.025 has meridian-coordinate error less than .040, and its starting section radius is below 1.065. Thus the greatest norm is bounded by \(\sqrt{2.885^2+3.120^2}+1.025<5.28\). The minimal piece has horizontal radius at most \(R<3.35\), height of absolute value less than .372 in its local frame, and the norm of the true pose translation is below .003. Its norm is below 3.38.
+
+Consequently the **whole convex set**
+\[
+ \operatorname{conv}\bigl(H\cup\overline B(0,4.53)\bigr)
+\]
+has diameter at most the already certified 9.990719. Indeed its diameter is bounded by the maximum of the old size, \(2(4.53)=9.06\), and \(5.457+4.53=9.987\). A subsequent physical bridge may occupy this entire region at the initial phase without adding any diameter cost. Points near the high inner opening may use the convex hull of their marked hard rim and the ball; they need not lie in the ball itself. This says nothing about the new bridge's immersion, two-sided balls or metric.
