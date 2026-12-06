@@ -120,3 +120,56 @@ The sum is \(n\int_{C_+}\ell(xy)\,d\mu\). On this cone \(4xy=(x+y)^2-(x-y)^2\) i
  I_{\rm gen}\equiv \frac{\Omega^n h_n(S)}{pn}-cJ\pmod p .
 \]
 Together with the six-cone formula \(I_{\rm gen}\equiv(1-c)J\), this recovers the original unit moment, including the sign and normalization. Neither (1) nor (5) gives nonvanishing of their sum for infinitely many primes. Such a result would require additional arithmetic information on the specific Hurwitz derivatives or their first divided differences.
+
+## 5. A coefficient formula on the coefficient-one model
+
+There is a separate computation of the last moment in Section 4. Take \(t=x^{-1/2}\) with \(t=z+\cdots\), \(u=Bt^6\), so \(y=-t^{-3}\sqrt{1+u}\) and \(dz=dt/\sqrt{1+u}\). Define
+\[
+ F(u)={}_2F_1(1/6,1/2;7/6;-u),\qquad
+ H(u)={}_2F_1(-1/6,1/2;5/6;-u).
+\]
+Integration of \(dz/dt\) gives \(z=tF(u)\); integration of \(d\zeta/dt=-x\,dz/dt\) with leading term \(t^{-1}\) gives \(\zeta(z)=t^{-1}H(u)\), where \(\zeta=\sigma'/\sigma\). Thus \(\sigma(z(t))=t\exp(g(u))\) for
+\[
+ 6u g'(u)=A(u)-1,\qquad A(u)=H(u)/\sqrt{1+u},\qquad g(0)=0.
+\]
+Put \(P(u)=(1+u)(1-8u)(1-4u/7+16u^2/7)\). Directly from the six factors, \(S(z(t))=t^6 P(u)\exp(34g(u))\). For \(p=6m+1\), changing variables in the residue \(S(z)z^{-p}dz\) gives
+\[
+ \frac{h_{p-1}(S)}{(p-1)!\,B^{m-1}}
+  =[u^{m-1}]P(u)(1+u)^{-1/2}\exp(34g(u))F(u)^{-p}.                 \tag{6}
+\]
+All series used on the right are \(p\)-integral through degree \(m-1\), including \(\log F\), so \(F^{-p}\equiv1-p\log F\bmod p^2\) to the required degree.
+
+Here is one reproducible recurrence for (6), using \(M=m-1\) and \(Q=p^2\). Compute \(a_i=[u^i]A\) modulo \(Q\) and \(f_i=[u^i]F\) modulo \(p\):
+\[
+ a_0=f_0=1,\qquad a_i=-\frac{6i-4}{6i-1}a_{i-1},\qquad
+ f_i=\frac{\binom{-1/2}{i}}{6i+1},\quad 1\le i\le M.
+\]
+The first recurrence follows from \(6u(1+u)A'+(2u-1)A=-1\). With \(L_i=[u^{i-1}]F'/F\bmod p\), let
+\[
+ \begin{split}
+ L_i&=i f_i-\sum_{r=1}^{i-1}L_r f_{i-r}\pmod p,\\
+ G_i&=\tfrac{17}{3}a_i-\tfrac{(-1)^{i-1}}2-pL_i\pmod Q,\\
+ Y_0&=1,\qquad Y_j=j^{-1}\sum_{i=1}^jG_iY_{j-i}\pmod Q.
+ \end{split}
+\]
+These are the logarithmic derivative and then the coefficients of \((1+u)^{-1/2}\exp(34g)F^{-p}\). Extract \(\sum_{i=0}^4 P_iY_{M-i}\), interpreting negative indices as zero, with \(7(P_0,\ldots,P_4)=(7,-53,-12,-80,-128)\).
+
+Executing the recurrence in integer modular arithmetic for \(B=17,\ p=13873,\ M=2311\) gives the coefficient \(91964117\bmod p^2\), and \(h_{p-1}(S)=175729291=12667p\bmod p^2\). The Hasse invariant is \(2\). Therefore \(J=603\bmod p\), and \(\pi=1+68\delta\) gives \(\bar\pi=2\bmod\mathfrak p\), \(I_{\rm gen}=7238\bmod p\).
+
+The full generating function \(P(u)(1+u)^{-1/2}\exp(34g(u))\) is not a solution of any nonzero linear ordinary differential equation over \(\mathbf C(u)\). After the finite elliptic coordinate cover we may write it as an algebraic factor times \(\sigma(z)^{34}\). Choose a period \(\gamma\) with nonzero quasi-period \(\eta_\gamma\), and if necessary take a multiple so that the algebraic factors return to the chosen germ. Successive continuation around this loop gives the original germ times nonzero constants and \(\exp(34r\eta_\gamma z)\), \(r\ge0\). These branches are linearly independent over \(\mathbf C\), while the solution germs of a fixed linear differential equation around a regular point have finite dimension. Formula (6) isolates hypergeometric terms but the remaining positive-degree theta section survives; a congruence at the moving index could still have a separate arithmetic explanation.
+
+## 6. The ordinary Wronskian of the two weight-three columns
+
+Writing \(X=x(z)^3,\ Y=x(w)^3\), their alternating tensor factors exactly:
+\[
+\begin{split}
+ U(z)V(w)-V(z)U(w)
+ ={}&108B\,\sigma(z)^{17}\sigma(w)^{17}x(z)x(w)(X-Y)\\
+    &\qquad{}\cdot\{5XY+8B(X+Y)-16B^2\}.
+\end{split}
+\]
+This is a polynomial multiplication with \(U,V\) as in the six-factor note. Since \(x'=2y\), differentiation in \(z\) on the diagonal gives
+\[
+ U'V-UV'=648B\,\sigma^{34}x^4y(5x^6+16Bx^3-16B^2).
+\]
+The generic kernel is symmetric in the two input variables: \(R(1/t)=-R(t)\) and \(\ell(-1)=0\). Therefore the entire alternating tensor pairs to zero with it, exactly. In (1) the first radial difference changes sign upon simultaneously exchanging the two columns and sending \(j\) to \(n-j\); the multiplier \(B_{n-j}=-B_j\bmod p\) changes sign too. The nonzero single-prime value thus cannot be recovered by retaining just this ordinary Wronskian.
