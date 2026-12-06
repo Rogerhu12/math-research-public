@@ -64,32 +64,45 @@ def main(cfg,src,out):
             raise ArithmeticError('Different material labels or physical time')
         states.append(d);shared.append(g);refs.append(r)
     t=float(shared[0]['times'][target])
-    pc=json.loads((Path(__file__).resolve().parents[1]/cfg['physical_config']).read_text())
-    M=family.registered(pc,src);hardset=M.hard(t);cover,fill=M.clearance(hardset[:2],1.49,.723,192,29)
-    hard=dict(X=hardset[0],N=hardset[1],cover=cover,fill=float(fill))
-    xx,uu=supplemental_points(states,shared);extra=sampled_surface(M,t,xx,uu);states.append(extra)
-    np.savez_compressed(out/'intermediate-moving-hard-cap-and-waist.npz',**hard)
-    np.savez_compressed(out/'intermediate-broad-and-hotspot-initial-registered-world.npz',**extra)
+    if cfg.get('resume_proposal'):
+        hard=read(src/'intermediate-moving-hard-cap-and-waist.npz')
+        extra=read(src/'intermediate-broad-and-hotspot-initial-registered-world.npz')
+        states.append(extra)
+    else:
+        pc=json.loads((Path(__file__).resolve().parents[1]/cfg['physical_config']).read_text())
+        M=family.registered(pc,src);hardset=M.hard(t);cover,fill=M.clearance(hardset[:2],1.49,.723,192,29)
+        hard=dict(X=hardset[0],N=hardset[1],cover=cover,fill=float(fill))
+        xx,uu=supplemental_points(states,shared);extra=sampled_surface(M,t,xx,uu);states.append(extra)
+        np.savez_compressed(out/'intermediate-moving-hard-cap-and-waist.npz',**hard)
+        np.savez_compressed(out/'intermediate-broad-and-hotspot-initial-registered-world.npz',**extra)
     low=states[0]['x']<=np.min(states[0]['x'])+1.e-10
     signs=np.sum(states[0]['W'][0,low,:2]*states[0]['N'][low,:2],axis=1)
     if signs.min()*signs.max()<=0:raise ArithmeticError('The waist does not orient the physical cloud')
-    sign=np.sign(signs[0]);balls,origarea,peak=measures(states,refs,hard,sign);areas=origarea.copy()
+    sign=np.sign(signs[0])
+    if cfg.get('resume_proposal'):
+        previous=cfg['retained_baseline'];balls=np.array(previous['rolling']);origarea=np.array(previous['areas']);peak=previous['curvature']
+    else:balls,origarea,peak=measures(states,refs,hard,sign)
+    areas=origarea.copy()
     error=np.array([float(g['actual_error'].max()) for g in shared])
     emit('baseline',time=t,points=[len(d['x']) for d in states],rolling=balls.tolist(),curvature=peak,reference_errors=error.tolist(),areas=areas.tolist())
     accepted=0
     for iteration in range(cfg['maximum_groups']):
         layouts=list(zip(states[:2],shared,strict=True))
-        fields,catalog,info=spatial.prepare(layouts,states,hard);rows=spatial.select(layouts,fields)
-        area_data=[(d,r) for d,r in zip(states[:2],refs,strict=True)]
-        offsets=[];start=0
-        for d,r in area_data:
-            n=len(np.atleast_2d(r['weights']));offsets.append((areas-origarea)[start:start+n]);start+=n
-        coeff,record,linear=spatial.model(rows,layouts,catalog,fields,area_data,area_offsets=offsets,
-             peak_drop=.013,target_drop=.016,bend_weight=.038,active_slot=target)
-        A,b,objective,solution=linear
-        sparse.save_npz(out/f'intermediate-seventeen-frame-space-cones-{iteration}.npz',A)
-        np.savez_compressed(out/f'intermediate-proposed-physical-field-{iteration}.npz',b=b,objective=objective,solution=solution,**spatial.fit.field_data(fields,coeff))
-        emit('model',iteration=iteration,**record,**info)
+        if iteration==0 and cfg.get('resume_proposal'):
+            fields,coeff,_=family.base.previous.coefficients(src,[None,cfg['resume_proposal']],False)[8]
+            emit('restored_model',physical_fields=len(fields),physical_sites=sum(len(d['x']) for d in states))
+        else:
+            fields,catalog,info=spatial.prepare(layouts,states,hard);rows=spatial.select(layouts,fields)
+            area_data=[(d,r) for d,r in zip(states[:2],refs,strict=True)]
+            offsets=[];start=0
+            for d,r in area_data:
+                n=len(np.atleast_2d(r['weights']));offsets.append((areas-origarea)[start:start+n]);start+=n
+            coeff,record,linear=spatial.model(rows,layouts,catalog,fields,area_data,area_offsets=offsets,
+                 peak_drop=.013,target_drop=.016,bend_weight=.038,active_slot=target)
+            A,b,objective,solution=linear
+            sparse.save_npz(out/f'intermediate-seventeen-frame-space-cones-{iteration}.npz',A)
+            np.savez_compressed(out/f'intermediate-proposed-physical-field-{iteration}.npz',b=b,objective=objective,solution=solution,**spatial.fit.field_data(fields,coeff))
+            emit('model',iteration=iteration,diagnostics=record,support=info)
         if not np.isfinite(coeff).all():break
         for alpha in (1.,.72,.48,.29,.15,.075):
             selected=abs(alpha*coeff)>1.e-10
