@@ -169,3 +169,28 @@ The position-only physical map has maximum relative Gram error $4.795738$ and ma
 Run 47711538201, job 146278125937, saved the exact selected scalar coefficients and analytic two-jets as well as both physical maps in artifact 16013921760, 99425767 bytes, SHA-256 `9a42af6d29c990de6d072b7e2a99fa099fa3143a2bda57ea6f3ba3e58071dad4`.
 
 [Complete width, background and physical coordinates](../scripts/r940_replace_the_entire_terminal_scalar_by_a_smooth_clamp_between_two_real_hard_distance_envelopes_and_preserve_its_prescribed_aperture.py)
+
+
+## The terminal area cancellation changes sign on individual material annuli
+
+For each terminal field we used the same original material circles at the nearest stored stations to $y=.30,.34,.46,.62,.79,.96,1.11,1.22,1.34$. The region after the last circle is the entire asymmetric upper cap, including both transitions and the regular pole. Subtracting adjacent signed tail integrals gives eight signed return contributions. The boundary integral was also evaluated on 192 and 96 of the 384 angular sites. The arithmetic below uses the 384-site rule and the stored surface quadrature.
+
+| Terminal scalar | Full area minus hard aperture | Eight return annuli combined | Upper cap | Sum of absolute values on all nine regions |
+| --- | ---: | ---: | ---: | ---: |
+| Original | 2.605689 | .997368 | 1.608277 | 28.795243 |
+| Narrow area correction | $<3\times10^{-14}$ in magnitude | −.857853 | .857808 | 8.599641 |
+| Wide clamp | $<3\times10^{-14}$ in magnitude | 2.353125 | −2.353171 | 29.508415 |
+
+For the narrow correction the eight successive contributions were $.437284,2.103996,-2.416809,.753963,.146747,-.746037,-.443228,-.693769$. Two adjacent annuli in the wide correction contributed $7.105962$ and $-9.459400$. The corrected hard boundary leaves a common numerical boundary term of about $-4.52\,10^{-5}$. Directly summing the signed area integrand $(\det_g b-K)/\sqrt\lambda$ gave $-1.961071,-1.140365,.049457$ for the three fields. Those direct sums disagree with the contour-and-area evaluation. The archive preserves the angular refinements, the surface rule and the separate positive and negative sums so that interpolation and integration error can be checked. These numbers have no certified continuum error bars.
+
+There is an explicit expression for varying each ring price. Write $A=1-a^2$ and $C=1/r-T(a)/A$, where $T(a)=\nabla_g^2r(T,T)+k_gc$. Then
+$$
+G(y)=\oint_{C_y}\frac{k_g+cC}{\sqrt{A-c^2}}\,ds_g,\qquad
+\left.\partial_c\frac{k_g+cC}{\sqrt{A-c^2}}\right|_{r,a,T(a)}
+=\frac{AC+k_gc}{(A-c^2)^{3/2}}.
+$$
+For an actual spherical development with positive Jacobian, Stokes' form of Gauss–Bonnet on the annulus gives $G(y_2)-G(y_1)=\int_{y_1}^{y_2}\int\sqrt{\lambda}\,J_g/r^2\,ds\,dy>0$. The cap side has $G=2\pi-\mathcal A_{\rm cap}$. These equalities constrain the intermediate scalar, including both its tangential and its inward derivative. The derivative displayed above holds at fixed $T(a)$; if the covariant Hessian is held fixed, its variation must also include $\delta T(a)=\delta[\nabla_g^2 r(T,T)]+k_g\delta c$.
+
+Run 47712073099, job 146279843542, saved all three angular rules on each circle in artifact 16014200333, 3934 bytes, SHA-256 `79d18d271d3e3b6581983406e62cde0125d8a3ffa6ff5bfdbd8dbaa30e537da5`.
+
+[The nine material regions and their finite evaluations](../scripts/r940_read_nine_true_material_circle_prices_from_three_retained_terminal_radial_scalars_and_compare_the_signed_gauss_volume_to_the_boundary_identity.py)
