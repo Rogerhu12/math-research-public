@@ -1,0 +1,64 @@
+{
+  "source_git_blob": "56cc9a4e95832224adc9d02b0039f8c406945557",
+  "parent": {
+    "id": 15986006914,
+    "sha256": "76ac376f85e0c2caeeb10b2e3f3571d725c2eaafa53c0e73fcab4a0f2b94ee96",
+    "members": [
+      "smaller-geometry.json",
+      "smaller-clock-5-0-work.npz"
+    ]
+  },
+  "radius": 0.4651,
+  "diameter_limit": 4.6503936,
+  "new_inputs": [
+    [
+      -0.08,
+      0.16
+    ],
+    [
+      -0.08,
+      0.08
+    ],
+    [
+      -0.08,
+      0
+    ],
+    [
+      0.08,
+      0.16
+    ],
+    [
+      0.08,
+      0.08
+    ],
+    [
+      0.08,
+      0
+    ],
+    [
+      -0.17,
+      0.16
+    ],
+    [
+      -0.17,
+      0.08
+    ],
+    [
+      -0.17,
+      0
+    ],
+    [
+      0.17,
+      0.16
+    ],
+    [
+      0.17,
+      0.08
+    ],
+    [
+      0.17,
+      0
+    ]
+  ],
+  "scope": "Four genuinely new initial upper inclinations and three actual floor lifts. The original nested chart is perturbed to the true tilted rim; no false star assumption. The marked quotient for each new movie remains to be paid."
+}
