@@ -1,0 +1,34 @@
+{
+  "body": "H020",
+  "degree": 0,
+  "h_mm": 0.2,
+  "original_curve_plan": {
+    "path": "parameters/H020_fixed0_preserved_fields_and_natural_A_own_material_space_4f20805d.json",
+    "ref": "4901d683659febf08a2efdac4aacf9f23933c60d",
+    "bytes": 4018,
+    "sha256": "60ad88a82f95a08752d8169e01b30d518e44987926c3a1de55c3d659b781625f"
+  },
+  "selected_controls": [
+    23,
+    24
+  ],
+  "priority": [
+    23,
+    24
+  ],
+  "reason_by_control": {
+    "23": "Original immediate neighbor of the zero endpoint",
+    "24": "Original zero endpoint and released-amplitude reaction"
+  },
+  "operators": {
+    "scripts/amplitude_H010_H020_selected_original_controls_in_own_material_space_4f20805d.py": "e3ed332bca51eb7ab0c3f4eced3cdc2956f33160825fd0246865eb9f0a191868",
+    "scripts/amplitude_H020_fixed30_preserved_curve_fields_4f20805d.py": "c4f2982416efd0cad046e56505cd448a53a7f375c59c5e4155f052efdf70759f",
+    "scripts/amplitude_half_fields_shared_material_midpoint_sources_4f20805d.py": "7d104adca6617f23bc204f9b18d272bfc4a2ca439d48f3b5ce1c7ac0c3afd483",
+    "scripts/amplitude_H010_own_saved_material_border_4f20805d.py": "bef9c3898c6a5b69f36a30498835f4d9a8f13e49c452d20398ace8ed33b20014",
+    "scripts/amplitude_H010_H020_registered_wall_shared_material_sources_4f20805d.py": "96860b700812c99a40cd2c0199cb0025667cc30e34d322fa2a59a2e6cfc22f72",
+    "scripts/amplitude_H010_H020_zero_angle_preserved_curves_and_natural_origin_4f20805d.py": "8ebc400133ba278fe16c802a9a3013a22abd59d7fc11b824de629236e16b73f7",
+    "scripts/amplitude_H010_H020_zero_angle_original_material_sweep_4f20805d.py": "35281fcd29f54fd258b393e6ca735cc303e6015074eccbd9ca8018264a77d8b0",
+    "scripts/amplitude_H010_H020_zero_angle_curves_from_own_saved_fields_4f20805d.py": "c7df097fb0c967170732ca449a77a510d7ee8eb3760a5f73f717000200a8950a"
+  },
+  "scope": "Own-body selected control comparison; all original source, model, feasible-space, optimizer and per-quantity 2 percent gates remain. No complete-curve convergence is claimed for unmeasured controls."
+}

@@ -1,0 +1,32 @@
+{
+  "body": "H020",
+  "degree": 45,
+  "h_mm": 0.2,
+  "original_curve_plan": {
+    "path": "parameters/H020_fixed45_preserved_fields_own_material_space_4f20805d.json",
+    "ref": "4901d683659febf08a2efdac4aacf9f23933c60d",
+    "bytes": 3035,
+    "sha256": "fb066ead596462847d74229ba9a638fac2ae925fde1ec2479f151ab09749507c"
+  },
+  "selected_controls": [
+    0,
+    24
+  ],
+  "priority": [
+    0,
+    24
+  ],
+  "reason_by_control": {
+    "0": "Original full-amplitude endpoint and sampled component maxima",
+    "24": "Original zero endpoint and released-amplitude reaction"
+  },
+  "operators": {
+    "scripts/amplitude_H010_H020_selected_original_controls_in_own_material_space_4f20805d.py": "e3ed332bca51eb7ab0c3f4eced3cdc2956f33160825fd0246865eb9f0a191868",
+    "scripts/amplitude_H020_fixed30_preserved_curve_fields_4f20805d.py": "c4f2982416efd0cad046e56505cd448a53a7f375c59c5e4155f052efdf70759f",
+    "scripts/amplitude_half_fields_shared_material_midpoint_sources_4f20805d.py": "7d104adca6617f23bc204f9b18d272bfc4a2ca439d48f3b5ce1c7ac0c3afd483",
+    "scripts/amplitude_H010_own_saved_material_border_4f20805d.py": "bef9c3898c6a5b69f36a30498835f4d9a8f13e49c452d20398ace8ed33b20014",
+    "scripts/amplitude_H010_H020_registered_wall_shared_material_sources_4f20805d.py": "96860b700812c99a40cd2c0199cb0025667cc30e34d322fa2a59a2e6cfc22f72",
+    "scripts/amplitude_H010_H020_registered_nonzero_curves_from_preserved_fields_4f20805d.py": "440c423fbd25ab60012630f81cf94c58613cd58285f1e036fe96ac6b0bf91938"
+  },
+  "scope": "Own-body selected control comparison; all original source, model, feasible-space, optimizer and per-quantity 2 percent gates remain. No complete-curve convergence is claimed for unmeasured controls."
+}

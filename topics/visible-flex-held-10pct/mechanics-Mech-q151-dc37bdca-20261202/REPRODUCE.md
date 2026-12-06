@@ -111,3 +111,7 @@ python scripts/restore_archived_run_manifests_4f20805d.py
 ### 第240批
 
 [0.1 mm的0°与30°原25控制、45°M11薄侧工件读取及15张细步原图](notes/reproduction_batch240_4f20805d.md)。原自然A、半幅和材料参考按本壳来源复用；三个稳定job保留准确argv。PNG通过已签NPZ逐字恢复，图索引给出每张SHA-256。R51/R52真实双仓pull及短Git对象预取均用原输出登记，不把作业成功当数值收敛。
+
+### 第241批
+
+[H6固定自由去80°实际终场、16握法角窗、750原定幅点及10个job](notes/reproduction_batch241_4f20805d.md)。H6正式接收器9份原件，曲线采样接收器6份原CSV，均整件验SHA后纯函数逐字复放。只对所选25控补材料轴比较；未测控制不外推通过。8192续算逐tile存游标，原已驻G3/G5×4096复用。所有稳定参数及job文件按本批收据定位。

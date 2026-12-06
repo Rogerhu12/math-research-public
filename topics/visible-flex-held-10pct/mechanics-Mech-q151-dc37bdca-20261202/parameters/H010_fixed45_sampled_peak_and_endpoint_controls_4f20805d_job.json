@@ -1,0 +1,20 @@
+{
+  "name": "H010-a45-original-peak-and-endpoint-material-comparisons",
+  "script": "amplitude_H010_H020_selected_original_controls_in_own_material_space_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H010_fixed45_sampled_peak_and_endpoint_controls_4f20805d.json",
+    "--plan-sha",
+    "e9d800a0c3377bcdc97939a629544c9d4c48d384f1586d30047f3e7334c8957a",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "268"
+  ]
+}

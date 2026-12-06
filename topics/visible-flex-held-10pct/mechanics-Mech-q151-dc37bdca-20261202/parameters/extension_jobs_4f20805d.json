@@ -1,44 +1,54 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "240: recover the actual a45 M11 thinner-wall branch without recomputation; complete H010 fixed-zero and fixed-30 preserved curves in their own material space, reusing the exact natural origin and accepted half fields. Original 2 percent gates remain unchanged.",
+  "purpose": "241: continue the actual H060 outgoing80 field on its missing independent source; check half-turn contact and original 60-degree geometry; compare the required sampled peak and endpoint controls in the own H010/H020 material spaces. Reuse accepted fields and original complete curves; preserve the original per-quantity 2 percent criterion.",
   "jobs": [
     {
-      "name": "read-a45-M11-actual-thinner-wall-minimum-and-connected-flanks",
-      "script": "read_a45_M11_original_negative_neighbor_and_connected_flank_fields_4f20805d.py",
       "args": [
-        "--registration",
-        "parameters/read_a45_M11_original_negative_neighbor_and_connected_flank_fields_4f20805d.json",
-        "--sha256",
-        "526ea2e1a57db836aea83c8f437555830600f25fb2b7b04e89d2fce528527628",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "H010-zero-angle-23-preserved-controls-with-original-natural-A-and-half",
-      "script": "amplitude_H010_H020_zero_angle_curves_from_own_saved_fields_4f20805d.py",
-      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_fixed80_two_radii_actual_12_phase_4f20805d.json",
+        "--plan-sha256",
+        "c342725400783daa0c22925e511172ed41be627b42f533f8e92ad9abaf355d37",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/H010_fixed0_preserved_fields_and_natural_A_own_material_space_4f20805d.json",
-        "--plan-sha",
-        "c7a577b8f77ec53325eafbc314d9589e8df6044715749c2a1fb6ade40931f468",
+        "--tile-rings",
+        "2",
+        "--kernel-cache-mib",
+        "14000",
         "--minutes",
-        "268",
-        "--max-steps",
-        "80"
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H060_fixed_free_out80_4197_final_4096_field_remaining_8192_source_4f20805d.json",
+        "--resume-sha256",
+        "0c1b948850db5ac624da81a218ba3ed221d5fff42ee50b2b591b4d5ae641fb32"
+      ],
+      "name": "contact-H060-fixed-free80-4197-accepted4096-remaining8192-and-face",
+      "script": "contact_H060_fixed_free_out80_4197_final_4096_field_remaining_8192_source_4f20805d.py"
+    },
+    {
+      "name": "check-actual-H080-three-fields-half-turn-contact-and-active-set",
+      "script": "check_held_halfturn_on_actual_source_fields_4f20805d.py",
+      "args": [
+        "--audit",
+        "parameters/check_held_halfturn_on_actual_source_fields_4f20805d.json",
+        "--audit-sha256",
+        "f0a5d986c06ea0896771207bb69d5a22a18070f48fb5f12c41dbdf2089ccbc97",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "60"
       ]
     },
     {
-      "name": "H010-a30-preserved-25-controls-in-own-complete-material-space",
-      "script": "amplitude_H010_H020_registered_nonzero_curves_from_preserved_fields_4f20805d.py",
+      "name": "a60-true-chord-high-precision-original-polar-and-material-probes",
+      "script": "a60_original_chord_at_polar_and_positive_weight_precision_probes_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -47,9 +57,145 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/H010_fixed30_preserved_fields_own_material_space_4f20805d.json",
+        "parameters/a60_original_chord_at_polar_and_positive_weight_precision_probes_4f20805d.json",
         "--plan-sha",
-        "a185687a32157d7428c8b967e811807c1f4ba72158d171c91944300c295c9386",
+        "947ee4b5db1f743a00aae90058de75cc2fee9c9b16ca514a9c385bc55c72d4bb"
+      ]
+    },
+    {
+      "name": "H020-a0-original-peak-and-endpoint-material-comparisons",
+      "script": "amplitude_H010_H020_selected_original_controls_in_own_material_space_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H020_fixed0_sampled_peak_and_endpoint_controls_4f20805d.json",
+        "--plan-sha",
+        "93acb14c4d58e6709cbf58c2ca0ef38102ec118f56bad0230f27fae188c99ea5",
+        "--max-steps",
+        "80",
+        "--minutes",
+        "268"
+      ]
+    },
+    {
+      "name": "H010-a45-original-peak-and-endpoint-material-comparisons",
+      "script": "amplitude_H010_H020_selected_original_controls_in_own_material_space_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H010_fixed45_sampled_peak_and_endpoint_controls_4f20805d.json",
+        "--plan-sha",
+        "e9d800a0c3377bcdc97939a629544c9d4c48d384f1586d30047f3e7334c8957a",
+        "--max-steps",
+        "80",
+        "--minutes",
+        "268"
+      ]
+    },
+    {
+      "name": "H010-a60-original-peak-and-endpoint-material-comparisons",
+      "script": "amplitude_H010_H020_selected_original_controls_in_own_material_space_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H010_fixed60_sampled_peak_and_endpoint_controls_4f20805d.json",
+        "--plan-sha",
+        "fd7ad02fc0d57e04058336adcf62717ee5ea11a1e9f0e761b07807c10a2475b3",
+        "--max-steps",
+        "80",
+        "--minutes",
+        "268"
+      ]
+    },
+    {
+      "name": "H010-a90-original-peak-and-endpoint-material-comparisons",
+      "script": "amplitude_H010_H020_selected_original_controls_in_own_material_space_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H010_fixed90_sampled_peak_and_endpoint_controls_4f20805d.json",
+        "--plan-sha",
+        "19b4c9526f5e7c3872f33dddcd4a1bb40876923178e84bd55e7bcff2b9b81a6e",
+        "--max-steps",
+        "80",
+        "--minutes",
+        "268"
+      ]
+    },
+    {
+      "name": "H020-a45-original-peak-and-endpoint-material-comparisons",
+      "script": "amplitude_H010_H020_selected_original_controls_in_own_material_space_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H020_fixed45_sampled_peak_and_endpoint_controls_4f20805d.json",
+        "--plan-sha",
+        "8fe50069c019a64a1689204aa96176c6f33d8af232437ea470bd635c636f1dc6",
+        "--max-steps",
+        "80",
+        "--minutes",
+        "268"
+      ]
+    },
+    {
+      "name": "H020-a60-original-peak-and-endpoint-material-comparisons",
+      "script": "amplitude_H010_H020_selected_original_controls_in_own_material_space_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H020_fixed60_sampled_peak_and_endpoint_controls_4f20805d.json",
+        "--plan-sha",
+        "f3a80e14eaf6a24d43c4ba870cf08e2f298aeb2fe96ada8d9aa1e7960cae248c",
+        "--max-steps",
+        "80",
+        "--minutes",
+        "268"
+      ]
+    },
+    {
+      "name": "H020-a90-original-peak-and-endpoint-material-comparisons",
+      "script": "amplitude_H010_H020_selected_original_controls_in_own_material_space_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H020_fixed90_sampled_peak_and_endpoint_controls_4f20805d.json",
+        "--plan-sha",
+        "5c5264dabd0fdb26926696bfe094bbe7e31172e7ba5d621fe10cadc212b46421",
         "--max-steps",
         "80",
         "--minutes",

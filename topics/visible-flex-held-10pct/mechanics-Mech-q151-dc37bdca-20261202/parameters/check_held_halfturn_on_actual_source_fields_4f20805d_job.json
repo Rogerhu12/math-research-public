@@ -1,0 +1,18 @@
+{
+  "name": "check-actual-H080-three-fields-half-turn-contact-and-active-set",
+  "script": "check_held_halfturn_on_actual_source_fields_4f20805d.py",
+  "args": [
+    "--audit",
+    "parameters/check_held_halfturn_on_actual_source_fields_4f20805d.json",
+    "--audit-sha256",
+    "f0a5d986c06ea0896771207bb69d5a22a18070f48fb5f12c41dbdf2089ccbc97",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "60"
+  ]
+}

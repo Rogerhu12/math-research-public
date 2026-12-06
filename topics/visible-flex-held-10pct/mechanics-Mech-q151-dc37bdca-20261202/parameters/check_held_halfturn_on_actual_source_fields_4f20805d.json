@@ -1,0 +1,299 @@
+{
+  "schema": "q151-held-half-turn-source-audit-v1",
+  "control_owners": [
+    {
+      "case_name": "contact-H060-soft-free-from-16-received-actual-states-through-first-return",
+      "source": {
+        "path": "parameters/contact_H060_soft_free_211_actual_first_return_4f20805d.json",
+        "sha256": "fdff703ba512d6c8810f6a334c5da84bb6f55e207b7915d21898a4a7b0851ef2",
+        "commit": "7292920f73fff8b9999dbd0751e2939a747d70af"
+      }
+    },
+    {
+      "case_name": "contact-H040-soft-sync-from-13-received-actual-states-through-first-return",
+      "source": {
+        "path": "parameters/contact_H040_soft_sync_211_actual_first_return_4f20805d.json",
+        "sha256": "8de40370f3ecec6f2144895257b9dd2e9d99dfb3d6ea235cfba81297514aa9a1",
+        "commit": "7292920f73fff8b9999dbd0751e2939a747d70af"
+      }
+    },
+    {
+      "case_name": "contact-H060-soft-sync-from-75-to-first-return",
+      "source": {
+        "path": "parameters/contact_H060_soft_sync_219_actual_first_return_4f20805d.json",
+        "sha256": "4dafdbca1ba7eb748ccc63c5e4a307133e7f9d62285fd166a411d986b8edf74d",
+        "commit": "ac3e4b463056e566170bf967a5deaec2b17ed9b3"
+      }
+    },
+    {
+      "case_name": "contact-H080-fixed-free-from-55-to-first-return",
+      "source": {
+        "path": "parameters/contact_H080_fixed_free_219_actual_first_return_4f20805d.json",
+        "sha256": "00a98192420af7edc569a698500e25afb936d5c279697148c8309ac860c52776",
+        "commit": "ac3e4b463056e566170bf967a5deaec2b17ed9b3"
+      }
+    },
+    {
+      "case_name": "contact-H020-soft-sync-measured-55-and-next-field-to-first-return",
+      "source": {
+        "path": "parameters/contact_H020_soft_sync_220_actual_first_return_4f20805d.json",
+        "sha256": "a4df133fdb3fcd5db7f294c144068d2fba9205f20bdc73c42c369755e3aad79c",
+        "commit": "f3f13a141a5ef6e964c795845823e866e05bbe86"
+      }
+    },
+    {
+      "case_name": "contact-H080-soft-free-measured-100-and-next-field-to-first-return",
+      "source": {
+        "path": "parameters/contact_H080_soft_free_220_actual_first_return_4f20805d.json",
+        "sha256": "c659c002b59796d739f261c891ed95d3f64456b3591cb0b9728ae20aa647aec0",
+        "commit": "f3f13a141a5ef6e964c795845823e866e05bbe86"
+      }
+    },
+    {
+      "case_name": "contact-H040-fixed-free-from-70-to-first-return",
+      "source": {
+        "path": "parameters/contact_H040_fixed_free_221_actual_first_return_4f20805d.json",
+        "sha256": "6db2c5ff6f04ea2feab7626835bc89d2302f7c857156cdd68d23419834668433",
+        "commit": "c9370b385086e7d737774efbeed88ab73cb0da73"
+      }
+    },
+    {
+      "case_name": "contact-H080-soft-sync-from-signed-221-archive-to-first-return",
+      "source": {
+        "path": "parameters/contact_H080_soft_sync_221_signed_archive_to_first_return_4f20805d.json",
+        "sha256": "bc8b8f6fddef4ae841760f16767661da2bb3d09ca5c5e784ce82db0c0f5910ca",
+        "commit": "c9370b385086e7d737774efbeed88ab73cb0da73"
+      }
+    },
+    {
+      "case_name": "contact-H020-fixed-free-from-65-to-first-return",
+      "source": {
+        "path": "parameters/contact_H020_fixed_free_222_actual_first_return_4f20805d.json",
+        "sha256": "f2976e9b1c3273b724eabb577c90d2c3b50046c1c02892213d58d3a275e2a202",
+        "commit": "92e6a5a6dbdebaf05e113211e99bacd4cbbcf8ff"
+      }
+    },
+    {
+      "case_name": "contact-H020-soft-free-from-signed-222-archive-to-first-return",
+      "source": {
+        "path": "parameters/contact_H020_soft_free_222_signed_archive_to_first_return_4f20805d.json",
+        "sha256": "899b2fde44bf2cf4c68c88ea57aa930e2fe85757f61aa08f6d019ca71943675b",
+        "commit": "92e6a5a6dbdebaf05e113211e99bacd4cbbcf8ff"
+      }
+    },
+    {
+      "case_name": "contact-H080-fixed-sync-from-signed-222-archive-to-first-return",
+      "source": {
+        "path": "parameters/contact_H080_fixed_sync_222_signed_archive_to_first_return_4f20805d.json",
+        "sha256": "0f1087ac19a93733ff17e9cc24f9671ccf771dbca51c2d3999977eb136c2eab5",
+        "commit": "f92aa5cd85ea4058dee74a857f81dab0d9406493"
+      }
+    },
+    {
+      "case_name": "contact-H040-soft-free-from-actual-223-archive-to-first-return",
+      "source": {
+        "path": "parameters/contact_H040_soft_free_223_signed_actual_archive_to_first_return_4f20805d.json",
+        "sha256": "7c85c1c28dd3723f734b6c0ad7adc0c0ea3c42f557f78666dc2a88a4449751e5",
+        "commit": "6525aad02042abbc3ec2083feb5519edaab81050"
+      }
+    },
+    {
+      "case_name": "contact-H020-fixed-sync-from-actual-223-archive-to-first-return",
+      "source": {
+        "path": "parameters/contact_H020_fixed_sync_223_signed_actual_archive_to_first_return_4f20805d.json",
+        "sha256": "c0bad382dffeffa9afd592ec079ef304719966bba336071e446634d08284da7d",
+        "commit": "6525aad02042abbc3ec2083feb5519edaab81050"
+      }
+    },
+    {
+      "case_name": "contact-H040-fixed-sync-from-actual-223-archive-to-first-return",
+      "source": {
+        "path": "parameters/contact_H040_fixed_sync_223_signed_actual_archive_to_first_return_4f20805d.json",
+        "sha256": "52a0593772814bd8810477b2f13c509dea534d6667e133f8206d201b1d8700ea",
+        "commit": "6525aad02042abbc3ec2083feb5519edaab81050"
+      }
+    },
+    {
+      "case_name": "contact-H060-fixed-sync-from-actual-223-archive-to-first-return",
+      "source": {
+        "path": "parameters/contact_H060_fixed_sync_223_signed_actual_archive_to_first_return_4f20805d.json",
+        "sha256": "cdfbc095aa843489bd0f8f156ca3d25a75fd02f16443042e8d8ce38c5cde8c24",
+        "commit": "6525aad02042abbc3ec2083feb5519edaab81050"
+      }
+    },
+    {
+      "case_name": "contact-H060-fixed-free-from-last-actual-4131-state-through-first-return",
+      "source": {
+        "path": "parameters/contact_H060_4131_continue_from_signed_latest_measured_history_4f20805d.json",
+        "sha256": "1fd8ee50b1d1ed90928ae0bd13e603efc6172e403feee971465c95fb2d76f75a",
+        "commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca"
+      }
+    }
+  ],
+  "centers": [
+    {
+      "h_mm": 0.2,
+      "centers_mm": [
+        [
+          5.3141859519400926e-15,
+          61.89361115056327,
+          0
+        ],
+        [
+          -1.59547952822478e-14,
+          -61.89361115056327,
+          0
+        ]
+      ],
+      "float64_le_sha256": "c8f92a0969a7e004107510bb964b3943068d207fd9f63cb8e59b5c4ef831b4f9",
+      "center_swap_error_mm": 1.0640609330307708e-14
+    },
+    {
+      "h_mm": 0.4,
+      "centers_mm": [
+        [
+          5.320309185935829e-15,
+          61.99361115056327,
+          0
+        ],
+        [
+          -1.597316498423501e-14,
+          -61.99361115056327,
+          0
+        ]
+      ],
+      "float64_le_sha256": "d2df85f01550b3f3ef6d4d1021d526410b5bdef333108c8922fb769138a1d0f5",
+      "center_swap_error_mm": 1.0652855798299182e-14
+    },
+    {
+      "h_mm": 0.6,
+      "centers_mm": [
+        [
+          5.326432419931566e-15,
+          62.09361115056326,
+          0
+        ],
+        [
+          -1.5991534686222224e-14,
+          -62.09361115056326,
+          0
+        ]
+      ],
+      "float64_le_sha256": "199206a9b277781fe47ce69c11b8f6d19ed13c2363f71bb82dcd522984754df1",
+      "center_swap_error_mm": 1.0665102266290658e-14
+    },
+    {
+      "h_mm": 0.8,
+      "centers_mm": [
+        [
+          5.332555653927302e-15,
+          62.193611150563264,
+          0
+        ],
+        [
+          -1.6009904388209433e-14,
+          -62.193611150563264,
+          0
+        ]
+      ],
+      "float64_le_sha256": "034f266c212f344c47fa41b5f18aa89998e647c73f2ba7cec94049841bbbf064",
+      "center_swap_error_mm": 1.067734873428213e-14
+    }
+  ],
+  "high_source": {
+    "path": "results/runs/47288469971/extension-1-contact-H060-fixed-natural-path-after-positive-5deg-to35/output/source_path_summary.json",
+    "sha256": "7d69ab548ac5488e614d0fd31a737c750e0ebe2833ca680d8860a4cb7d5b94be",
+    "commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca"
+  },
+  "raw_centers": [
+    {
+      "path": "results/runs/47553641714/extension-1-contact-H060-soft-sync-actual-40-and-next-field-to-first-return/output/soft_sync_quadrature.json",
+      "sha256": "c299ea4757454957bb2a6852dab3d99905522e44f44293938b6b38e565ee2069",
+      "commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca"
+    },
+    {
+      "path": "results/runs/47556082584/extension-1-contact-H080-soft-free-original-205-prefix-to-first-return/output/compliant_fingertip_quadrature.json",
+      "sha256": "983ee35897f90f7b70f7a2f849000f181f771689d08eff8ea1c015f129116ed9",
+      "commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca"
+    }
+  ],
+  "coarse_endpoint_closure": {
+    "path": "results/contact_16_native_endpoint_closure_received_4f20805d.json",
+    "sha256": "48bdd26e1c92e649a2eca8b282bd73f3aea699e85763649da734f05d328eeaa8",
+    "commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca"
+  },
+  "coarse_matched_contact": {
+    "path": "results/contact_H060_coarse_free_sync_halfturn_4f20805d.json",
+    "sha256": "72b8858be5c8eb61af735edbf0a56188f3376d117ec6b91c1f0c3240b9fc46f2",
+    "commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca"
+  },
+  "original_sources": {
+    "sphere": {
+      "path": "scripts/contact_waist_4f20805d.py",
+      "sha256": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+      "commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca"
+    },
+    "measured_pose": {
+      "path": "scripts/contact_cycle_4f20805d.py",
+      "sha256": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+      "commit": "8107bf2058b0a19ba98825ade2fe11a7da122696"
+    },
+    "loaded_control": {
+      "path": "scripts/contact_source_predict_correct_4f20805d.py",
+      "sha256": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+      "commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca"
+    },
+    "contact_tangent": {
+      "path": "scripts/contact_loaded_tangent_4f20805d.py",
+      "sha256": "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f",
+      "commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca"
+    },
+    "source_loader": {
+      "path": "scripts/contact_H080_soft_sync_actual70_to90_step2p5_4f20805d.py",
+      "sha256": "71c0a6b83f1aa9e4fa6f96206d8fa5fb0d33cddf6955982c673d883825d658fc",
+      "commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca"
+    }
+  },
+  "fixture": {
+    "original_job": {
+      "path": "parameters/contact_H080_refined_history_from_recorded_70_to90_coarse_angles_4f20805d_job.json",
+      "sha256": "91a0b9b48c0411f32e7d1dac71ddd846fc358ad72537cf33f6ac89e4d8086667",
+      "commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca"
+    },
+    "registration": {
+      "path": "parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
+      "sha256": "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+      "commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca"
+    },
+    "resume": {
+      "path": "parameters/contact_H080_soft_sync_206_actual_first_return_4f20805d.json",
+      "sha256": "bfb4f36bce0676c6945c9fb1c3f99634f0d7fbe98868b08a7f4e1ff6983b099a",
+      "commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca"
+    },
+    "segment": {
+      "path": "parameters/contact_H080_refined_history_from_recorded_70_to90_coarse_angles_4f20805d.json",
+      "sha256": "8f93d1f7f5b75bf5787d11cc01a6595e3062ba8f3a0aa10a8eeb3ea8c667e452",
+      "commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca"
+    },
+    "formal": {
+      "path": "results/contact_H080_soft_sync_206_accepted_first_return_prefix_4f20805d.json",
+      "sha256": "6b0c6cb70b13bea6e10c240ae41d0bdc03ef67a2241c62eba9b9d43b730bb0f3",
+      "commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca"
+    },
+    "measured_indices": [
+      14,
+      16,
+      18
+    ]
+  },
+  "source_scope": "An isolated diagnostic of an equilibrium equation and its control. No additional equilibrium or historical controls are accepted.",
+  "coarse_h020": {
+    "return_control_index": 144,
+    "case_names": [
+      "h020-compliant-free",
+      "h020-compliant-sync",
+      "h020-fixed-free",
+      "h020-fixed-sync"
+    ]
+  }
+}
