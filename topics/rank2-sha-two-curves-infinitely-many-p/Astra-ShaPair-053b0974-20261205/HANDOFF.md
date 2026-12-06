@@ -32,9 +32,13 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 [Gaussian Euclid 互反](results/R104-gaussian-euclidean-reciprocity-for-the-original-torsion-trace.md)已由三腿 Kronecker 留数式完整证明，保留原两 divisor、全部旧移位和实际 a 标签。单位终端及相邻碰撞一并结清后，C_a(p)/p 只用固定旧扭点的 weight3 字母及固定分母；全表 house O(p³)。原 Teichmüller Fourier 仍须实际取值，未将逐角表达式计作水平供给。
 
-新证[第二导数整行与真非零整数](results/R104-the-second-derivative-row-and-nonzero-original-correlations.md)：X₂ 保通常 minor 界 v≥D，τ 有两互补单位角；完整 CRT 与 s=1 Euler 乘积证明原 Fourier 特征零非零。实际 Gaussian 整数族至少一个非零，坏条件迫 p⁴ 整除，但 house 仅付至 O(p⁷logp)，仍缺严格净收益。高阶导数族在四位仅见四个 native 系数。
+新证[第二导数整行与真非零整数](results/R104-the-second-derivative-row-and-nonzero-original-correlations.md)：X₂ 保通常 minor 界 v≥D，τ 有两互补单位角；完整 CRT 与 s=1 Euler 乘积证明原 Fourier 特征零非零。实际 Gaussian 整数族至少一个非零，坏条件迫 p⁴ 整除，但 初始 house O(p⁷logp)，现以同一组整权同时改进至 O(p⁶(logp)²)，仍缺严格净收益。高阶导数族在四位仅见四个 native 系数。
 
 [实际半周期作用](results/R104-the-actual-half-period-action-on-the-original-robert-source.md)已从真实导子 π³d 和 dyadic 四单位逐一证明；原 b♯ 恒0，旧包平移化为原 i-rotation。两变量中相关旧标签的包仍需单独控制，不能由单变量闭合当作原坏条件。
+
+[同一组 Gaussian 整权](results/R104-centered-gaussian-correlations-and-the-trace-one-filter.md)已付全两曲线、全位移的 p⁶(logp)² 界及真实非零；有限随机舍入只用于存在性证明，未当作素数概率模型。trace-one incidence 的整恒等式和原角过滤费用一并支付。
+
+新会 GPT62-ShaPair-754a6096-20261206 的 HANDOFF/log/R1 已于 bb721d241c9af16762ecee112a3807fce7e2b44c 接读：完整乘法 carry 及所有 Gaussian norms 仅生成两个模 p 次幂类，归先引用，未将 norm words 计为新独立条件。
 
 ## 正在推进
 
@@ -42,12 +46,12 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 ## 实际同步与规则
 
-03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变；05:55 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85 已于06:27:18 UTC以comment7452988062补交先前五项；R103以comment7453019126、7453221850附号；R104以comment7453260109（06:51:02 UTC）附两项提交号。
+03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变；07:28 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85 已于06:27:18 UTC以comment7452988062补交先前五项；R103以comment7453019126、7453221850附号；R104以comment7453260109（06:51:02 UTC）附两项提交号；实际半周期于07:03:05 UTC以comment7453399011附ab75cc63。
 
-- public_read_commit: 0b5894a8945ac666451152a75b453faf972e2229
-- private_read_commit: fd07a7521fcb4659c2f1d21f446365fe8f01118d
+- public_read_commit: 92690f292f994959110bf757e311d884cea3ab5e
+- private_read_commit: 8da3b92e8fe4b1d8dee60391aa6c32ed4892a828
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-05:02–05:22及06:12起API主配额403，分别05:24、06:25恢复；终端06:46重试仍502。临时状态重置后已从remote重读本会metadata，已发证明无丢失，待交小稿续交。每小时actual pull继续按恢复情况重试；每次pull核差异，非快进立刻pull/rebase再推，不force。令牌只用临时命令环境；单MD<100KB、HANDOFF<10KB。协调记录见[notes](notes/coordination-backlog-20261205-1902.md)。
+05:02–05:22及06:12起API主配额403，分别05:24、06:25恢复；07:03再403后07:24恢复；终端07:09实际pull尝试仍502。临时状态重置后已从remote重读本会metadata，已发证明无丢失，待交小稿续交。每小时actual pull继续按恢复情况重试；每次pull核差异，非快进立刻pull/rebase再推，不force。令牌只用临时命令环境；单MD<100KB、HANDOFF<10KB。协调记录见[notes](notes/coordination-backlog-20261205-1902.md)。

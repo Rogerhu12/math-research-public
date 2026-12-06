@@ -79,3 +79,5 @@ The new [complete division array](results/R102-the-complete-original-division-po
 ### Exact X₂ correlations
 
 The [second-derivative theorem](results/R104-the-second-derivative-row-and-nonzero-original-correlations.md) produces a nonzero Gaussian integer among the actual correlations for each eligible p. Original badness forces p⁴ divisibility, while the proved upper bound is O(p⁷logp). The three-power gap is explicit. The derivative orders 2 through p still see only four native coefficient positions modulo p⁴; they do not create p−1 independent bad primes or ranks.
+
+The [simultaneous centered-weight bound](results/R104-centered-gaussian-correlations-and-the-trace-one-filter.md) improves the actual nonzero correlation house to O(p⁶(logp)²) without changing the bad p⁴ divisor. Two powers and logarithms remain. This finite probabilistic existence proof changes the integer representatives, not the original source or the required quantifier over primes.

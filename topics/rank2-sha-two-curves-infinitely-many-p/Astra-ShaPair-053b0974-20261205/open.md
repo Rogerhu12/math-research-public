@@ -126,3 +126,7 @@
 ### 原半周期闭合之后
 
 [原 half-period identity](results/R104-the-actual-half-period-action-on-the-original-robert-source.md)已证明真实 raw b♯=0，并把单个旧包的 T± 平移化为原 i-rotation。Fay 后的 (Q,X−Q) 是相关双旧标记；其奇旧素数支撑不等于原 diagonal precomposition 包，不能由该单变量恒等式追加独立坏条件。
+
+### 同一组权的改进之后
+
+[整相关量的改进](results/R104-centered-gaussian-correlations-and-the-trace-one-filter.md)给全两曲线及所有位移统一 p⁶(logp)² 上界，至少各一项真实非零。p⁴ 坏整除与此上界之间仍有 p²(logp)² 差额。trace-one 过滤的 p² 范数费用已经计入，没有省略中央角色。
