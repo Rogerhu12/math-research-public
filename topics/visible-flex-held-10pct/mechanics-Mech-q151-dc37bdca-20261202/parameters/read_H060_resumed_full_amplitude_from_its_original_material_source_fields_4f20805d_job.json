@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-60-full-endpoint-after-the-original-eightieth-iterate",
+  "script": "read_H060_resumed_full_amplitude_from_its_original_material_source_fields_4f20805d.py",
+  "args": [
+    "--request",
+    "parameters/read_H060_resumed_full_amplitude_from_its_original_material_source_fields_4f20805d.json",
+    "--request-sha",
+    "3e5b74ebe72284516c319e44b3182066c1a1b6de0a308864bca490f4cf12eae0",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

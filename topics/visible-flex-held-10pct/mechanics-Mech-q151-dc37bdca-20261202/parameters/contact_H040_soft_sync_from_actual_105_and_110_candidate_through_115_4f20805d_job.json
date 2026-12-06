@@ -1,0 +1,28 @@
+{
+  "name": "contact-H040-soft-sync-real-105-to-115-torque-window",
+  "script": "contact_H040_soft_sync_and_H060_soft_free_to_their_measured_peak_windows_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H040_soft_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
+    "--registration-sha256",
+    "8d64281a2c1da5a129ab0836a302bea916b4b6e9fea2979b4d52ce6cebf4730f",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H040_soft_sync_from_actual_105_and_110_candidate_through_115_4f20805d.json",
+    "--resume-sha256",
+    "0f45bf9eee730d557333000b8054dda59261c52bf1d03b3f26f7a8179aac8549"
+  ]
+}

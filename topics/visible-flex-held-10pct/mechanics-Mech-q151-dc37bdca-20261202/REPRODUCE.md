@@ -235,3 +235,25 @@ node scripts/receive_sixteen_grip_load_bounds_with_actual_572_controls_4f20805d.
 ### 第289–291批的稳定版本与普通接收
 
 复现第289批六个源任务时，使用[原主提交58d25063](https://github.com/Rogerhu12/math-research-public/commit/58d2506355eabdf61d6a492262601e5396ac098e)和上表的六份稳定参数。第290批两个原档任务见[5d5187bb的作业清单](https://github.com/Rogerhu12/math-research-public/blob/5d5187bbee108e53d94ad1af11b1c2f73f5e0ced/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json)；第291批12项入口见[bd6a67aa的作业清单](https://github.com/Rogerhu12/math-research-public/blob/bd6a67aac107e47c44a49afb82fae3656e6fe849/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json)。按选定稳定作业的脚本、原计划及源SHA恢复。数值接收取官方原档中逐成员验证的结果，保留普通小JSON；第291批尝试的编码日志中继未用于科学数表。[实际运行与两仓刷新](RUN_LOG.md#第289291批的实际启动与规则更新)
+
+### 第293批：六个新增控制与原中级续算
+
+在工程目录执行三份正式小表接收器：
+
+```sh
+node scripts/receive_contact_H020_H040_four_actual_269_271_274_held_path_extensions_4f20805d.mjs parameters/receive_contact_H020_H040_four_actual_269_271_274_held_path_extensions_4f20805d.json
+node scripts/receive_sixteen_grip_load_bounds_with_actual_578_controls_4f20805d.mjs .
+node scripts/receive_H010_fixed60_two_actual_intermediate_iterates_and_the_stationary_fine_fields_4f20805d.mjs .
+```
+
+578库存精确引用本次四案原小表和第292批已发布的572紧凑数表；旧115°／120°软指自由源文件保持其原字节，不能另行重排后代入旧签参数。中级3009场与既有3045细端分别读取，缺当前G5时相邻结果为null。
+
+| 任务 | 稳定参数 |
+|---|---|
+| H040软指同步只续实际105°后两控至115° | [105°原前驱与110°候选](parameters/contact_H040_soft_sync_from_actual_105_and_110_candidate_through_115_4f20805d_job.json) |
+| H060固定同步原115°–125°窗口纯读取 | [已成归档](parameters/read_H060_fixed_sync_actual_torque_window_from_110_through_125_4f20805d_job.json) |
+| H010低井4035与H080正幅原场纯读取 | [同案原档恢复](parameters/read_H010_4035_and_H080_positive_from_their_measured_material_source_records_4f20805d_job.json) |
+| H060固定60°满幅续场纯读取 | [各自原材料源](parameters/read_H060_resumed_full_amplitude_from_its_original_material_source_fields_4f20805d_job.json) |
+| H010固定60°两个实际80步中级场续算 | [原场和24次作用](parameters/amplitude_H010_fixed60_two_intermediate_fields_from_their_own_eightieth_iterates_4f20805d_job.json) |
+
+全部argv、生成器、参数和逐文件SHA见[第293批来源](results/source_receipts/public_batch_293_sources_4f20805d.json)。纯读取不重新做材料积分或平衡；求解保留原物理模型、接触与2%门。

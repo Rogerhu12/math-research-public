@@ -1,0 +1,41 @@
+{
+  "producer_request": {
+    "path": "parameters/amplitude_H060_fixed60_full_endpoint_from_actual_80th_material_field_4f20805d.json",
+    "ref": "58d2506355eabdf61d6a492262601e5396ac098e",
+    "bytes": 2983,
+    "sha256": "0ad21732ce9bbeb17899c1bd938cda4b7795cb3ce57cabed0d43be3fdc7f9721"
+  },
+  "physical_job": {
+    "name": "H060-60-full-amplitude-from-its-measured-80th-field-with-24-HVPs",
+    "script": "amplitude_H060_one_full_endpoint_from_its_measured_original_material_state_4f20805d.py",
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--plan",
+      "parameters/amplitude_H060_fixed60_full_endpoint_from_actual_80th_material_field_4f20805d.json",
+      "--plan-sha",
+      "0ad21732ce9bbeb17899c1bd938cda4b7795cb3ce57cabed0d43be3fdc7f9721",
+      "--max-steps",
+      "80",
+      "--minutes",
+      "268"
+    ]
+  },
+  "archive": {
+    "run_id": 47674598249,
+    "job_id": 146161384864,
+    "source_commit": "58d2506355eabdf61d6a492262601e5396ac098e",
+    "archive_id": 16000971309,
+    "archive_name": "q151-extension-47674598249-1-H060-60-full-amplitude-from-its-measured-80th-field-with-24-HVPs",
+    "archive_bytes": 217026869,
+    "archive_sha256": "4ecfc72bf45336fdd230f712d31eabed406c2ee0ba94857d01bcbd99c129f020"
+  },
+  "operators": {
+    "scripts/amplitude_H060_one_full_endpoint_from_its_measured_original_material_state_4f20805d.py": "af641adc123239f450ac80c659334ebedbe5468526d5db24af06511a4850c29d",
+    "scripts/read_H060_actual_full_amplitude_material_fields_at_45_60_and_90_degrees_4f20805d.py": "ea803b46b1bc8fab58e74028b26e2285b2e64f3fb3977f098cc9ce5b81a83c8f"
+  }
+}

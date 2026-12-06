@@ -1,0 +1,49 @@
+{
+  "low_well": {
+    "path": "parameters/read_H010_low30_4035_measured_field_after_the_120th_iterate_4f20805d.json",
+    "ref": "10b493ae10286bd7d91d09641b623a93392e09b6",
+    "bytes": 1022,
+    "sha256": "508bc0ba630331ccbec5b8b71bad71493eb368101ef1d4815439f1607d44a77c"
+  },
+  "thicker": {
+    "archive": {
+      "run_id": 47656453667,
+      "job_id": 146103913472,
+      "source_commit": "0c1339b9f419f1130b796f7d8e03ef142797256e",
+      "archive_id": 15997158722,
+      "archive_name": "q151-extension-47656453667-1-H080-unfinished-positive-controls-from-actual-source-fields-with-24-HVPs",
+      "archive_bytes": 217146974,
+      "archive_sha256": "40c607fc065dc621e27ca6fa902dd22cc2a2abd6457c729078b0d6cf2f8275a3"
+    },
+    "producer_request": {
+      "path": "parameters/H080_selected_positive_controls_from_their_saved_current_G3_fields_4f20805d.json",
+      "ref": "0c1339b9f419f1130b796f7d8e03ef142797256e",
+      "bytes": 3034,
+      "sha256": "15ce9b426bae24a7379b29968b9f84d8623ce137a3b499fe7639abb363047f02"
+    },
+    "producer_job": {
+      "path": "parameters/H080_selected_positive_controls_from_their_saved_current_G3_fields_4f20805d_job.json",
+      "ref": "0c1339b9f419f1130b796f7d8e03ef142797256e",
+      "bytes": 557,
+      "sha256": "ed5cdf7233e1758e097ebc89fac9f2031ccdc96d52acf41fdbbce331ae403bbb"
+    },
+    "producer_entry": [
+      "scripts/amplitude_H040_H080_saved_positive_controls_with_their_original_source_rows_4f20805d.py",
+      "565cc4f4deca399e8f2a0c94b5ca9f23f5e1eba32c865dd9dd9a1b130e62f518"
+    ],
+    "original_reader_request": {
+      "path": "parameters/read_H040_H080_actual_selected_positive_fields_and_source_cursors_4f20805d.json",
+      "ref": "0c1339b9f419f1130b796f7d8e03ef142797256e",
+      "bytes": 4032,
+      "sha256": "28d3ddad3affcc55000eb32a3c131e0a764b9622a446440da5f3bed517cae089"
+    }
+  },
+  "operators": {
+    "scripts/read_H040_H080_actual_selected_positive_fields_and_source_cursors_4f20805d.py": "1810a919fd055ce75acffc1c186fa0a6a739599bbb4c2dcbf2136d7a42f0234e",
+    "scripts/read_H010_low30_4035_measured_field_after_the_120th_iterate_4f20805d.py": "922eb84e9d08058c577c183c6328fee0667372972ee2e97f2e1b3c826ea52e0a"
+  },
+  "reader_operators": {
+    "scripts/read_H010_4035_well_and_H080_resumed_positive_fields_from_their_archives_4f20805d.py": "0e311808b272d97aad2a1a902d984181499b85f176e3c683f9f75988f3e0e433",
+    "scripts/read_H040_resumed_positive_controls_and_H020_resumed_60_intermediate_field_4f20805d.py": "cca50b02c85c289bd29926802add5f4cbdf174e7d294d5be9d886dfaa9cc5660"
+  }
+}

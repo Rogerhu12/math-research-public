@@ -1,15 +1,43 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "292: publish measured fields and the original failed convergence comparisons; continue H040 return105 angular source, a30 same-thickness M13 roots, and the identified intermediate material fields; receive original small scientific JSON without binary transport. Physical model and original 2 percent gate are unchanged.",
+  "purpose": "293: receive six actually completed grip controls and the original H010/60 intermediate iterates; continue the existing H040 torque window and two intermediate fields; read completed H060 and H010/H080 archives without repeating physical solves.",
   "jobs": [
     {
-      "name": "publish-original-contact-and-fold-numerical-json-members",
-      "script": "read_ordinary_contact_and_fold_results_from_three_completed_archives_4f20805d.py",
+      "name": "contact-H040-soft-sync-real-105-to-115-torque-window",
+      "script": "contact_H040_soft_sync_and_H060_soft_free_to_their_measured_peak_windows_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H040_soft_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
+        "--registration-sha256",
+        "8d64281a2c1da5a129ab0836a302bea916b4b6e9fea2979b4d52ce6cebf4730f",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H040_soft_sync_from_actual_105_and_110_candidate_through_115_4f20805d.json",
+        "--resume-sha256",
+        "0f45bf9eee730d557333000b8054dda59261c52bf1d03b3f26f7a8179aac8549"
+      ]
+    },
+    {
+      "name": "read-H060-fixed-sync-279-actual-torque-window-and-stop",
+      "script": "read_H060_fixed_sync_actual_torque_window_from_110_through_125_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_ordinary_contact_and_fold_results_from_three_completed_archives_4f20805d.json",
+        "{task}/parameters/read_H060_fixed_sync_actual_torque_window_from_110_through_125_4f20805d.json",
         "--plan-sha256",
-        "0fe283386dc16696c5ff2e6103c208b7b2023973505f087cc0660643dd734020",
+        "b94e2f23734100ba41393da83df1238b5f3c144ef7ce90e2d59b9ed3789817c3",
         "--grid-dir",
         "{grid}",
         "--out",
@@ -17,46 +45,36 @@
       ]
     },
     {
-      "name": "contact-H040-fixed-sync-return105-650-measured-field-on-1024",
-      "script": "contact_H040_fixed_sync_return105_650_from_measured_512_source_to_1024_4f20805d.py",
+      "name": "read-H010-4035-and-H080-positive-fields-with-original-material-records",
+      "script": "read_H010_4035_and_H080_positive_from_their_measured_material_source_records_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_fixed_sync_return105_650_from_measured_512_source_to_1024_4f20805d.json",
-        "--plan-sha256",
-        "ff589a41abe1e256b623a807f9b5aaa4231727373ded364ef27bf31a13bea5fa",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
         "--out",
         "{out}",
-        "--kernel-cache-mib",
-        "6500",
-        "--minutes",
-        "268"
-      ]
-    },
-    {
-      "name": "a30-K81-M13-connected-minimum-and-saddle-on-the-measured-natural-frame",
-      "script": "fold_a30_K81_M13_actual_roots_from_original_fixed_section_sources_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
         "--grid-dir",
         "{grid}",
-        "--out",
-        "{out}",
         "--request",
-        "parameters/fold_a30_K81_M13_actual_roots_from_original_fixed_section_sources_4f20805d.json",
+        "parameters/read_H010_4035_and_H080_positive_from_their_measured_material_source_records_4f20805d.json",
         "--request-sha",
-        "6947fae82cf01771cc08bc0ec10a24ea46096527fbc29ba9551bbc7f78ad4593",
-        "--minutes",
-        "265"
+        "0f0223b158624097fb621f997193e6cc5c20138c06197e067817dac38c7a3016"
       ]
     },
     {
-      "name": "H020-45-full-intermediate-field-from-its-measured-80th-source-with-24-HVPs",
-      "script": "amplitude_H020_fixed45_full_intermediate_field_after_its_eightieth_measured_iterate_4f20805d.py",
+      "name": "read-H060-60-full-endpoint-after-the-original-eightieth-iterate",
+      "script": "read_H060_resumed_full_amplitude_from_its_original_material_source_fields_4f20805d.py",
+      "args": [
+        "--request",
+        "parameters/read_H060_resumed_full_amplitude_from_its_original_material_source_fields_4f20805d.json",
+        "--request-sha",
+        "3e5b74ebe72284516c319e44b3182066c1a1b6de0a308864bca490f4cf12eae0",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
+      "name": "H010-fixed60-two-intermediate-fields-after-their-actual-80th-iterates",
+      "script": "amplitude_H010_fixed60_two_intermediate_fields_from_their_own_eightieth_iterates_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -65,71 +83,9 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H020_fixed45_full_intermediate_field_after_its_eightieth_measured_iterate_4f20805d.json",
+        "parameters/amplitude_H010_fixed60_two_intermediate_fields_from_their_own_eightieth_iterates_4f20805d.json",
         "--plan-sha",
-        "a7573671ea00b723d2793c8aefdba67ef29ee9b40c6efb992bf9275861a91c8c",
-        "--max-steps",
-        "80",
-        "--minutes",
-        "268"
-      ]
-    },
-    {
-      "name": "read-H010-60-third-and-H020-90-full-resumed-material-fields",
-      "script": "read_H010_fixed60_third_and_H020_fixed90_full_actual_resumed_fields_4f20805d.py",
-      "args": [
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}",
-        "--request",
-        "parameters/read_H010_fixed60_third_and_H020_fixed90_full_actual_resumed_fields_4f20805d.json",
-        "--request-sha",
-        "e35be9977ba9f92021b63e17ac27a38603135246b8eec1f3dced337a1390c42c"
-      ]
-    },
-    {
-      "name": "read-H010-fixed30-fourth-and-fifth-actual-intermediate-material-controls",
-      "script": "read_H010_fixed30_fourth_and_fifth_fields_in_the_measured_intermediate_material_space_4f20805d.py",
-      "args": [
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/read_H010_fixed30_fourth_and_fifth_fields_in_the_measured_intermediate_material_space_4f20805d.json",
-        "--request-sha",
-        "548aa1030ff8802e3e33b91a6d47bd8ae9fdaa9df6d93ca6da9abd62e5190c22"
-      ]
-    },
-    {
-      "name": "read-H040-resumed-positive-fields-and-H020-60-intermediate-after-step-80",
-      "script": "read_H040_resumed_positive_controls_and_H020_resumed_60_intermediate_field_4f20805d.py",
-      "args": [
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}",
-        "--request",
-        "parameters/read_H040_resumed_positive_controls_and_H020_resumed_60_intermediate_field_4f20805d.json",
-        "--request-sha",
-        "148d8fe4a95b6496a91a6e1b45eb438ce1b2f0ef940700f5f38ba97ad07e234a"
-      ]
-    },
-    {
-      "name": "H010-fixed45-two-intermediate-fields-after-their-actual-80th-iterates",
-      "script": "amplitude_H010_fixed45_two_intermediate_fields_from_their_own_eightieth_iterates_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H010_fixed45_two_intermediate_fields_from_their_own_eightieth_iterates_4f20805d.json",
-        "--plan-sha",
-        "4b1281dcff7b5806b05a315591cb255afba2abc52991fe0111edbf0463e53573",
+        "21851aeb8c1807bde493d8b3da1caa16c02664ff3b4b5c31404019a38d250370",
         "--max-steps",
         "80",
         "--minutes",

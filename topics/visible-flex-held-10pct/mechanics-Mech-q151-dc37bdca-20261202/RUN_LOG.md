@@ -102,3 +102,11 @@ H060/45实际61步满幅G5总／膜／弯能.0880868862143／.0028277904853／.0
 | 291 | [bd6a67aa](https://github.com/Rogerhu12/math-research-public/commit/bd6a67aac107e47c44a49afb82fae3656e6fe849) · [47679276088](https://github.com/Rogerhu12/math-research-public/actions/runs/47679276088) | 提交12个作业。每项分别按原场与正式结果判断。尝试从工作日志中转写ZIP的Base64内容偏离仓库README第8条，未解码或采用该来源作科学数据。后继按原档发布普通小JSON。 |
 
 规则刷新R76在UTC 16:42:49与16:44:09分别完成两库pull。R77在17:31:24与17:32:46完成，间隔分别为2914.77秒与2916.71秒，两根README与上一轮相同。17:10的请求被限流，17:25:26的重试获受理。[R76实际原件](results/source_receipts/rules_refresh_round76_original_4f20805d.json) · [R77实际原件](results/source_receipts/rules_refresh_round77_original_4f20805d.json)
+
+### 第293批：578个实际握持控制与H010/60中级场
+
+第292批已推[267dd9e8](https://github.com/Rogerhu12/math-research-public/commit/267dd9e86c1f8aaecd935b2d51797acc22fd5b1c)，[运行47681907783](https://github.com/Rogerhu12/math-research-public/actions/runs/47681907783)，接入64份小文件并启动8项原门核对。本批从实际原档接H040固定自由／软指同步各去100°、105°，以及H020软指自由去90°、95°，共增6点为578；H020固定自由仍18点到85°，未把其另一候选算成已受控制。四案各五种历史载荷极值与572表相同；2/16条高阶整圈、16条粗圈的范围保持。
+
+H010固定60°中级i0、i4均停在自己的第80步，各有当前G3 328/328块而无当前完整G5；其3045细端分别在第82、24步已驻，直接复用。两中级的空间比较仍为空，从各自原80步继续，线性子解只沿已登记24次Hessian向量作用上限。H010低井4035的纯读取修正原HVP相对误差的末位差：仍分别按原2e−8判据核两份实际作用误差，其余矩阵、力、合同和场SHA逐字匹配。H080旧前驱NPZ若未留在续档中，从同案已签原档取，不把它要求成最新档成员。
+
+其余两项纯读只接H060固定60°原续场，以及固定同步115°–125°的实际窗口与停因。H040软指同步从实际105°和未完成110°候选继续到原115°止点，核仍在增长的负矩竞争峰；不新开整圈。来源及每项稳定参数见[第293批数表和源](results/source_receipts/public_batch_293_sources_4f20805d.json)。

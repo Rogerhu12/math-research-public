@@ -1,0 +1,57 @@
+{
+  "physical_plan": [
+    "parameters/amplitude_H010_fixed60_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.json",
+    "85cab789875c652ff23c872cc14d53a661188636fe3c77a0a820830421c20383"
+  ],
+  "physical_worker": [
+    "scripts/amplitude_H010_fixed60_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.py",
+    "716488f21bf999635450ff99d96721619be3fc016412bbaccda535ef4a758775"
+  ],
+  "saved_iterate_reader": [
+    "scripts/amplitude_H010_fixed45_two_intermediate_fields_from_their_own_eightieth_iterates_4f20805d.py",
+    "3083bb5976686050eb350c077482f259020d892bae0bae3e2e5fd1c2355ef5f8"
+  ],
+  "search_worker": [
+    "scripts/amplitude_H020_fixed60_full_intermediate_field_after_its_eightieth_measured_iterate_4f20805d.py",
+    "8cb355cd81d2213ad29a499c6cebdb7c1f750061fa737fe37a7699c6913cef84"
+  ],
+  "archive": {
+    "run_id": 47662536221,
+    "job_id": 146123137328,
+    "source_commit": "d9b46938ca9fbddefa3bf2ae44dcc8a466da453e",
+    "archive_id": 15995847809,
+    "archive_name": "q151-extension-47662536221-1-H010-fixed60-full-and-fourth-controls-between-the-actual-2985-and-3045-fields",
+    "archive_bytes": 218944177,
+    "archive_sha256": "28a261d5b5110385bfd2adbb06ebe009a04981369917ffee027928bb6e05ca8e"
+  },
+  "control_results": {
+    "0": {
+      "ref": "3be66348266141dc6745ec6a0ca6a410a40617c8",
+      "path": "results/runs/47679276088/extension-1-read-H010-fixed60-full-and-fourth-actual-intermediate-material-controls/output/H010_fixed60_i00_actual_3009_and_3045.json",
+      "bytes": 13353,
+      "sha256": "ab3a975a2f026bee18d9dde839ff72d95ffa47fd94b2cb3b489df594567cb2f8"
+    },
+    "4": {
+      "ref": "3be66348266141dc6745ec6a0ca6a410a40617c8",
+      "path": "results/runs/47679276088/extension-1-read-H010-fixed60-full-and-fourth-actual-intermediate-material-controls/output/H010_fixed60_i04_actual_3009_and_3045.json",
+      "bytes": 13353,
+      "sha256": "ce4b8a414d5183b22913fb8383fc464e9502ce04cd51688eb76da1c196e22e49"
+    }
+  },
+  "previous_fields": {
+    "0": {
+      "member": "correction/e1e9fd9c66b2b354f7244e5631a833dabcf2aa0c40f996a7723a1379283bd4fc.npz",
+      "x_sha256": "e1e9fd9c66b2b354f7244e5631a833dabcf2aa0c40f996a7723a1379283bd4fc",
+      "g_sha256": "fc28056600b3e5d8225108c49344211bc1eaa072a98d7cf9f7d2c232ea8a65e7",
+      "sha256": "8f133231b96cdca38a949f3a01412dca1bd2cb7b9ec41d0c8d8e36d9b45a37cc",
+      "iteration": 80
+    },
+    "4": {
+      "member": "correction/d71443fe8f807c1075cbdea1d3f1444d7fbba92ab334765d7af99d29582912d6.npz",
+      "x_sha256": "d71443fe8f807c1075cbdea1d3f1444d7fbba92ab334765d7af99d29582912d6",
+      "g_sha256": "c2df1b3c5767550319af1cc13c7bce7b0008b3b18f3cf3d32425fc160897059d",
+      "sha256": "3726f5ceaf4dce9a9cd99d636ced06c116f14468e2bcc879b26002ffbcd57f4a",
+      "iteration": 80
+    }
+  }
+}
