@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-measured-short-history-and-H060-actual-4131-source-archive",
+  "script": "read_H080_actual_held_path_short_archive_and_H060_high_order_continuation_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_actual_held_path_short_archive_and_H060_high_order_continuation_4f20805d.json",
+    "--plan-sha256",
+    "5b7258b08836ed20d61ba34e62bdd74b5f3ec2ae4f9ee2b7061aa1545f57b915",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}
