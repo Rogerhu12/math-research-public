@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1967：原正标签 Robert 系数、固定权四周期与两个真实 Sha 槽**：[R1967](results/R1967-original-positive-Robert-class-and-fixed-weight-four-period.md)：同一原p≡11mod12、指定λ及分歧Hilbert类轨上，正Robert首项为单位恰固定权四和Σf₊/B_A²非零。本原四元数周期的二倍赋值等于实际E₄/H₃p秩零槽的Sha整数长度；原普通类群重数r₊恰两真Sha槽模p维数之和的一半，分别为2⌊r₊/2⌋、2⌈r₊/2⌉。新的伴随Cartier原点项、完整分歧余切格、同一残表示的两实际p-Kummer线均已支付；未证全部指定首项为单位。
+
 - **R1966：固定原域 −11 下的高阶 Cartan 互反与绝对异常素数界**：[R1966](results/R1966-original-Cartan-reciprocity-and-the-positive-minus11-absolute-bound.md)：对实际原异常p>37，若L_E=Q√−11、j>1728、(−11/p)=1且v_p(j−1728)=0，则p≤393194²⁴；界独立于原分母、高度、Cartan二次域判别式及导子。原射影Cartan角色12次的互反和真实有符号CM降阶给两个原范数一值的144次幂皆为1；二、三处单位根消元与残度至少二的整数范数完成绝对界。p1mod4的旧空支不重计；j≡1728、其它原L_E及全域覆盖仍开放。
 
 - **R1965：原低权曲线在全部 p≡11 mod 12 的实际 Heegner 迹与解析秩一**：[R1965](results/R1965-original-low-weight-Fricke-orbit-and-all-prime-Heegner-rank-one.md)：全部p>37、p11mod12，原E₄^(−p)的实际Hilbert类迹减指定三挠后在分歧p处约化为非零二挠，故非挠且全局不可被二除。108级Fricke固定点是判别式−432的单一轨；严格Manin常数与L/Ω=1/3控制整轨的非零二挠像，惰二通过原C₃取向的奇纤维回接。由此全部目标p解析及有理秩一、整Sha有限且二初级零；充分大p的真p-Selmer一维、Sha[p]=0。原对偶槽维数只余0或2，变化p形式首项仍未付。
