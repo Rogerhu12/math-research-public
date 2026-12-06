@@ -1,0 +1,163 @@
+{
+  "at": "2026-12-06 16:46:54 UTC",
+  "previous": "e3fde8b0f02f053703e207d9d7ec091bdd9311c0",
+  "main_endpoint_and_two_source_reader": "5d5187bbee108e53d94ad1af11b1c2f73f5e0ced",
+  "H010_fixed90": {
+    "formal": [
+      "28510a548a257e3145be29c3550995f39f7320ac",
+      "checkpoint/mech-q151-4f20805d-h010-90-two-actual-fields-and-third-control-from-445-source-blocks",
+      [
+        [
+          "scripts/receive_H010_fixed90_full_and_fourth_actual_fields_and_third_partial_source_4f20805d.mjs",
+          6337,
+          "c32af9fab570f7226439fe4a52fde21d22207b70ae1b92a65ead14328d7f7b06"
+        ],
+        [
+          "parameters/H010_fixed90_full_and_fourth_actual_fields_and_third_partial_source_4f20805d.json",
+          3500,
+          "34c51e0adeb5a9a278115edb3cfda783a1e2408d5ec7a407d245dcbed4cf6571"
+        ],
+        [
+          "results/source_receipts/H010_fixed90_full_and_fourth_actual_fields_and_third_partial_source_4f20805d.json",
+          40012,
+          "fb1ad80a954ed82bdfaff2f030eac6e0c9746660378a110d3af4313891437916"
+        ]
+      ]
+    ],
+    "third_G5_from_445_and_passive_i2_i5": [
+      "28510a548a257e3145be29c3550995f39f7320ac",
+      "checkpoint/mech-q151-4f20805d-h010-90-two-actual-fields-and-third-control-from-445-source-blocks",
+      [
+        [
+          "scripts/amplitude_H010_fixed90_third_control_from_its_445_measured_G5_source_blocks_4f20805d.py",
+          12940,
+          "c97399cd2299cf23a4a378fddb55ae306280293aefd5fe1aa6833705b3d0b2db"
+        ],
+        [
+          "parameters/amplitude_H010_fixed90_third_control_from_its_445_measured_G5_source_blocks_4f20805d.json",
+          2692,
+          "5b7459e0d60222a79f14ecd4250d22cfcb90c219fb662a7fe710ce3a2e9c0a4f"
+        ],
+        [
+          "parameters/amplitude_H010_fixed90_third_control_from_its_445_measured_G5_source_blocks_4f20805d_job.json",
+          566,
+          "65272101634ba75da7c99ed338fb0685739d7ad0cea4595845a17df765a36092"
+        ]
+      ]
+    ],
+    "middle_i0_i4": "b300a9d5a9f006280e9e7689354772bdd7c762fa"
+  },
+  "H020_fixed30_completed_middle": {
+    "cp": "3d526d4fc474364528b1067b691c4bc5b9f794c7",
+    "source": "f34c769009d068ea317b6896fb73ae6d212ae56b40da65dafe2354a4c8164f5e"
+  },
+  "combined_H010_free30_and_H080_positive": [
+    "db0af20b779faace4578e21340b0f7b75a0e56fe",
+    "checkpoint/mech-q151-4f20805d-h010-well-and-h080-two-positive-fields-after-resume",
+    [
+      [
+        "scripts/read_H010_low30_4035_measured_field_after_the_120th_iterate_4f20805d.py",
+        10360,
+        "922eb84e9d08058c577c183c6328fee0667372972ee2e97f2e1b3c826ea52e0a"
+      ],
+      [
+        "parameters/read_H010_low30_4035_measured_field_after_the_120th_iterate_4f20805d.json",
+        1022,
+        "508bc0ba630331ccbec5b8b71bad71493eb368101ef1d4815439f1607d44a77c"
+      ],
+      [
+        "scripts/read_H010_4035_well_and_H080_resumed_positive_fields_from_their_archives_4f20805d.py",
+        8285,
+        "0e311808b272d97aad2a1a902d984181499b85f176e3c683f9f75988f3e0e433"
+      ],
+      [
+        "parameters/read_H010_4035_well_and_H080_resumed_positive_fields_from_their_archives_4f20805d.json",
+        2193,
+        "fe59e6a56454c8dff33ea3ff74dd5929701682007f531dcf74e576edd4d4ca1c"
+      ],
+      [
+        "parameters/read_H010_4035_well_and_H080_resumed_positive_fields_from_their_archives_4f20805d_job.json",
+        478,
+        "244c720fbd2006111b1c125158eff3bf78f086a30547f720709086a3f0d2d954"
+      ]
+    ]
+  ],
+  "K81_M13_center": {
+    "actual_archive": {
+      "run_id": 47645286909,
+      "job_id": 146068740975,
+      "source_commit": "95e346191c18c78c14e63389117584c3a8040fa0",
+      "archive_id": 15996054168,
+      "archive_name": "q151-extension-47645286909-1-a30-K81-M13-local-fold-from-both-actual-M11-critical-fields",
+      "archive_bytes": 3393860712,
+      "archive_sha256": "5a1d8a8b5581b9501cb9498440b65080cd6ac4ea9113cd13d10a9290711be6e0"
+    },
+    "source": {
+      "case": "a30-K81-M13-local-fold-from-both-actual-M11-critical-fields",
+      "producer_entry": [
+        "scripts/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d.py",
+        "b26eaafe1c5064e18d0dbe2cbde523d414665a1581d588ff27f4f1b0201153cc"
+      ],
+      "producer_request": [
+        "parameters/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d.json",
+        "2135da29e5aaf5592df7668d78ebd1bdf85c566fa1c54cb7cd0aaa51af3f24bc"
+      ],
+      "producer_job": [
+        "parameters/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d_job.json",
+        "7958607234d8636f5c1a8791f10f0aafb09fe255f073327d17876709f8552585"
+      ],
+      "run_id": 47645286909,
+      "source_commit": "95e346191c18c78c14e63389117584c3a8040fa0",
+      "retained_fold_reader": "cc3ceb284869c64cc079851b51e67639f2abee54f4d200a3668514f5655d551a"
+    },
+    "reader": [
+      "42c30d79fda7c3957ac5af8e51049f97bb094740",
+      "checkpoint/mech-q151-4f20805d-a30-k81-m13-original-fold-and-measured-natural-frame",
+      [
+        [
+          "scripts/read_a30_K81_M13_measured_fold_and_native_frame_in_the_same_archive_4f20805d.py",
+          7095,
+          "98253e8bd8aa8f78d8e43604098c73f4fe8826311090e9edfa9501942942a559"
+        ],
+        [
+          "parameters/read_a30_K81_M13_measured_fold_and_native_frame_in_the_same_archive_4f20805d.json",
+          1135,
+          "1e646ab8de5e6cf0dc8a099166388baa68ba56524ef8d36568eaefb14929fd7d"
+        ],
+        [
+          "parameters/read_a30_K81_M13_measured_fold_and_native_frame_in_the_same_archive_4f20805d_job.json",
+          457,
+          "ed1f942f45980fb04ecdf1ebd9a4d35787ed709e926babc690f1ef64ea806a17"
+        ]
+      ]
+    ]
+  },
+  "K81_M13_actual_roots": {
+    "prepared": "ff4aefb3c554cff5aa0d748be7e83f7008a53949",
+    "script": "scripts/fold_a30_K81_M13_actual_roots_from_original_fixed_section_sources_4f20805d.py",
+    "work_archive": {
+      "run_id": 47651965168,
+      "job_id": 146089868773,
+      "source_commit": "603c9f3ff4bf1eac5f236bd6e88425f391f771ba",
+      "archive_id": 15988649909,
+      "archive_name": "q151-extension-47651965168-1-a30-K81-M13-added-work-on-actual-M11-well-and-saddle",
+      "archive_bytes": 14363319,
+      "archive_sha256": "9ce342a57fdf89b9abb4437d16918954c3508d3f7a02f38b4c14f96f7b952c4a"
+    },
+    "work_receipt": "549cace7ade1b258e70f0ea575a9206a94ff0f94",
+    "work_report": [
+      "a30_K81_M13_added_work_at_the_actual_M11_well_and_saddle.json",
+      "6021816312b609936ddf4b74d3d54f5c20f18a5a35d9096ee2a2f3bc281bd1d9"
+    ],
+    "original_work_request": [
+      "parameters/fold_a30_K81_M13_new_material_work_at_the_measured_M11_well_and_saddle_4f20805d.json",
+      "3e9efc43e2a0b492c610291fee9f17e6614f65ec5e2a2164ffd957c803c13c07"
+    ],
+    "registration_generator": "function registerA30M13Roots(native,foldArchive,workArchive){\nconst h=eval('('+load('sha')+')'), names=['fold_a30_K81_M13_actual_roots_from_original_fixed_section_sources_4f20805d','fold_a30_K81_M13_new_material_work_at_the_measured_M11_well_and_saddle_4f20805d','fold_a90_M15_actual_connected_pair_from_measured_material_work_4f20805d','fold_a90_M13_original_endpoint_and_middle_sources_4f20805d'];\nconst paths=names.map(n=>'scripts/'+n+'.py'),plan='parameters/'+names[0]+'.json',job='parameters/'+names[0]+'_job.json',old='parameters/'+names[1]+'.json',fmt=v=>JSON.stringify(v,null,2)+'\\n';\nconst original=load('272-pair-half-registered').a30,root='results/runs/47651965168/extension-1-a30-K81-M13-added-work-on-actual-M11-well-and-saddle/',rfile='a30_K81_M13_added_work_at_the_actual_M11_well_and_saddle.json',measured=load(root+'output/'+rfile),manifest=JSON.parse(load(root+'run.json')),w=JSON.parse(measured);\nconst valid=s=>typeof s==='string'&&/^[0-9a-f]{64}$/.test(s);\nif(!native.complete||!valid(native.D_sha256)||!valid(native.L_sha256)||!valid(native.coordinate_index_sha256)||!valid(native.coordinate_npz_sha256)||native.matrix?.dimension!==6600||!valid(native.matrix.matrix_sha256)||!valid(native.matrix.sha256))throw new Error('Missing actual K81/M13 native space or original matrix');\nif(foldArchive.run_id!==original.run_id||foldArchive.source_commit!==original.source_commit||!valid(foldArchive.archive_sha256)||workArchive.run_id!==47651965168||workArchive.source_commit!==manifest.source_sha||workArchive.job_id!==146089868773||!valid(workArchive.archive_sha256))throw new Error('Different actual physical archive');\nif(h(measured)!=='6021816312b609936ddf4b74d3d54f5c20f18a5a35d9096ee2a2f3bc281bd1d9'||h(load(old))!=='3e9efc43e2a0b492c610291fee9f17e6614f65ec5e2a2164ffd957c803c13c07'||h(load(paths[1]))!==manifest.script_sha256||w.degree!==30||w.h_mm!==.00365)throw new Error('Different original physical frame or endpoint work');\nconst param={added_work_request:[old,h(load(old))],native_archive:foldArchive,native_M13:{matrix:native.matrix,coordinate_index_sha256:native.coordinate_index_sha256,coordinate_npz_sha256:native.coordinate_npz_sha256,D_sha256:native.D_sha256,L_sha256:native.L_sha256},actual_work_archive:workArchive,work_report:[rfile,h(measured)],operators:Object.fromEntries(paths.map(path=>[path,h(load(path))]))};store(plan,fmt(param));store(job,fmt({name:'a30-K81-M13-connected-minimum-and-saddle-on-the-measured-natural-frame',script:names[0]+'.py',args:['--cache','{cache}','--grid-dir','{grid}','--out','{out}','--request',plan,'--request-sha',h(load(plan)),'--minutes','265']}));store('actual_30_M13_registered_root_paths',[paths[0],plan,job]);return [paths[0],plan,job].map(p=>[p,load(p).length,h(load(p))])}"
+  },
+  "Q4_90": {
+    "second_h_complete": "5bd4eb88bc04e82e8c849018d017054e0a75b026",
+    "awaiting_actual_M15": "b62ebe662cfd07d205bd52775e1487f681a42530"
+  },
+  "progress_owner": "root polls actual runs; all receipts use the signed field from that body, phase and source."
+}
