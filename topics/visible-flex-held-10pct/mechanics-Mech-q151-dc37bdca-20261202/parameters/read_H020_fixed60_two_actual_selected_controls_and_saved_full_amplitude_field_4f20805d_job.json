@@ -1,0 +1,14 @@
+{
+  "name": "read-H020-60-actual-zero-endpoint-and-saved-full-amplitude-material-field",
+  "script": "read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "{task}/parameters/read_H020_fixed60_two_actual_selected_controls_and_saved_full_amplitude_field_4f20805d.json",
+    "--request-sha",
+    "9728ce37db8ad82176cf285f1f2133adfd4c1182cca6ef28a711ad986732f14b"
+  ]
+}

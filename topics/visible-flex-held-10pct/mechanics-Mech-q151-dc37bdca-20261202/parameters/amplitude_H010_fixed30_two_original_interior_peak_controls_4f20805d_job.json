@@ -1,0 +1,20 @@
+{
+  "name": "H010-fixed30-measured-midsurface-i4-and-membrane-energy-i5",
+  "script": "amplitude_H010_fixed30_two_original_interior_peak_controls_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H010_fixed30_two_original_interior_peak_controls_4f20805d.json",
+    "--plan-sha",
+    "1389c3bac3972c6713ce25c4ef730898c0f86d5969f3ad839049fb346ea18378",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "268"
+  ]
+}

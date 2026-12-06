@@ -1,0 +1,20 @@
+{
+  "name": "H020-30-fixed-control-4-midplane-peak-from-original-curve-sources",
+  "script": "amplitude_H020_fixed30_measured_fourth_control_from_the_original_curve_sources_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H020_fixed30_measured_fourth_control_from_the_original_curve_sources_4f20805d.json",
+    "--plan-sha",
+    "f07d3e62f772ef452b937401686ac204aa5394739c788d76dc71e86d817535be",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "265"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "entry": "scripts/amplitude_H010_H020_selected_original_controls_in_own_material_space_4f20805d.py",
+  "case": "H020-a60-original-peak-and-endpoint-material-comparisons",
+  "original_window": [
+    "parameters/H020_fixed60_sampled_peak_and_endpoint_controls_4f20805d.json",
+    "f3a80e14eaf6a24d43c4ba870cf08e2f298aeb2fe96ada8d9aa1e7960cae248c"
+  ],
+  "original_job": [
+    "parameters/H020_fixed60_sampled_peak_and_endpoint_controls_4f20805d_job.json",
+    "3344c792f37ddab52bc4c0f94b410ad427f024ceb251498c741c39a1aa523430"
+  ],
+  "archive": {
+    "run_id": 47606232291,
+    "job_id": 145949295448,
+    "source_commit": "5d122a26835776d5b2b946e8cf2bcd0ab100d497",
+    "archive_id": 15985802798,
+    "archive_name": "q151-extension-47606232291-1-H020-a60-original-peak-and-endpoint-material-comparisons",
+    "archive_bytes": 217203723,
+    "archive_sha256": "b1d883639e08e1b55cd63b8c82a5f867b9ac7f2df7becea12c55a43bb78eb570"
+  },
+  "reader_source": {
+    "path": "scripts/read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py",
+    "source_commit": "de93b23f7f6e682a9d90e107b46b5ca49d917120",
+    "sha256": "0b1d8fc14e794f436eb3fbc438b4df62397ce77225ed82a322b149d472ce4437"
+  },
+  "scope": "Read only the actual H020, 60 degree selected controls 0 and 24, retaining the accepted half field and preserving the unqualified full-amplitude saved iterate."
+}
