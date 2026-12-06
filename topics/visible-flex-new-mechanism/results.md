@@ -87,6 +87,8 @@
 
 ## 历史索引
 
+- [Twelve coupled boundary components through a free flare and curved pipe](results/R940-the-averaged-meridian-tangent-and-both-first-harmonics-obey-a-coupled-rolling-curvature-budget-through-a-nonaxisymmetric-pipe.md) The signed shape inequalities control averaged tangent, both angular axes and section center by one curvature budget, including freely bending nonround sections and closing caps.
+
 - [Three complete inward-collar spheres meet the unit rolling radius and both required displacements](results/R940-three-closed-rolling-spheres-with-a-clamped-oscillatory-opening-pass-the-whole-diameter-reach-and-both-motion-tests.md) Full initial diameters below 9.905, marked margins above .00811 and unmarked gaps above .4802. Their first real two-ended operators are recorded with the remaining area defect.
 
 - [The true stationary exterior grows around the clamped inward collar](notes/2026-12-06-moving-the-real-rolled-static-shell-improves-the-rigid-invariant-marked-motion-on-the-closed-inward-collar-spheres.md) Sixty physical combinations, 48 whole rigid-motion fits and the three highlighted moving-handle comparisons in 47604080407.
