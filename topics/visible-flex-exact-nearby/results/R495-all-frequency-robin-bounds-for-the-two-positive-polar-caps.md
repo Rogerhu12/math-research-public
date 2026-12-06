@@ -54,6 +54,48 @@ $$
 $$
 Here $\widetilde Lf$ includes the integration density. Therefore the Dirichlet-to-Neumann operator on the truncated cap is bounded below by $(a\nabla f\cdot n)/f=-d_a z$. Dirichlet coercivity follows from the transformed positive form on the compact cap. In the conditional comparison, removing the boundary multiplier leaves a nonnegative far-boundary operator for the entire polar remainder. Minimizing the collar form with a free far trace gives a lower bound. Fixing that trace to zero gives an upper bound. This reasoning passes by density to the turning boundary, whose simple degeneracy has weights comparable in drift coordinates to $|Z_t|^2+t|Z_\phi|^2$. The trace space there is $H^{1/3}$ by scaling each Fourier mode on $t\sim |n|^{-2/3}$.
 
+## A full-cap error bound from a radial primitive
+
+Let $t$ increase from the turn towards the pole. On $0<t<L$ transport the material angle by the drift which diagonalizes the positive form. Denote the transported angle by $\phi$ and write the form, with its integration density included, as
+$
+ E(z)=\int (a|z_t|^2+c|z_\phi|^2+q|z|^2)\,dt\,d\phi .
+$
+Here $a>0$ and $c>0$ for $t>0$, with $c$ vanishing linearly at the turn. Suppose a complete-cap positive radial supersolution $f$ is available, as in the conditional conclusion above. Normalize $f(0)=1$. For a smooth trace $h$ take any trial $z$ with $z(0)=h$ and $z(L)=0$, extended by zero across the rest of the cap. Define
+$
+ G(t)=a(t)z_t(t)+\int_t^L
+       [q(s)z(s)-\partial_\phi(c(s)z_\phi(s))]\,ds .
+$
+For the true weak Dirichlet-to-Neumann form $\Lambda$ of the entire cap,
+$
+ 0\le E(z)-\langle h,\Lambda h\rangle
+ \le \int_0^L\!\!\int
+ \frac1{a(t)}
+ \left|G(t)+\int_t^L\frac{f'(s)}{f(t)}G(s)\,ds\right|^2d\phi\,dt. \tag{1}
+$
+The inequality allows $z_t(L)$ to be nonzero. Piecewise smooth radial trials follow by subdivision or density. A family of trial columns gives the matrix inequality by applying (1) to every linear combination. Neither the cap beyond $L$ nor the Fourier space of the actual minimizer is truncated.
+
+To prove it, put $y=z/f$, $a_f=f^2a$, $c_f=f^2c$, and $d_f=f[-(af')_t+qf]\ge0$. The boundary multiplier from the ground-state identity is the same for the trial and the true minimizer at $t=0$. All remaining terms outside the collar, including regular pole and interface terms in the transformed full-cap form, are nonnegative. Define the three dual fields
+$
+ b=c_fy_\phi,\qquad e=d_fy,\qquad
+ p(t)=\int_t^L(\partial_\phi b-e)\,ds .
+$
+They satisfy $p(L)=0$ and $p_t+\partial_\phi b=e$. For any transformed trace extension $Y$, integration by parts gives
+$\operatorname{Re}\int (p\,\overline{Y_t}+b\,\overline{Y_\phi}+e\,\overline Y)
+=-\operatorname{Re}\int p(0)\,\overline h$. Completing three squares yields a common lower bound for the energies of all extensions. At $y$ the excess above that lower bound is exactly $\int|a_f y_t-p|^2/a_f$ because $b=c_fy_\phi$ and $e=d_fy$. The dual terms at zeros of $c_f$ or $d_f$ are interpreted as zero wherever the corresponding flux vanishes. The trial energy is an upper bound for the minimizer. Integration by parts of $(af')_t$ gives
+$
+ a_fy_t-p=afz_t+\int_t^L
+ [a f' z_s+q f z-\partial_\phi(c f z_\phi)]\,ds
+ = f(t)G(t)+\int_t^L f'(s)G(s)\,ds .
+$
+The endpoint term at $L$ vanishes since $z(L)=0$. This proves (1). The formula for $G$ uses first radial derivatives of the trial and no radial derivatives of $a,c,q$.
+
+For a coarser bound, assume $|f'/f|\le S$ and $0<m\le a\le M$ on the chosen active collar. The right side of (1) is at most
+$
+ \left[1+\sqrt{M/m}\,(\exp(SL)-1)\right]^2
+ \int_0^L\!\!\int |G(t)|^2/a(t)\,d\phi\,dt
+$
+by the one-dimensional convolution bound with kernel $S\exp(Ss)$ on $[0,L]$. The actual full-cap supersolutions from the 1923-node conditional receipt give $S<2.613$ on the south and $S<7.432$ on the north. For an active length $L\le .06$ the respective exponential increments are less than $.171$ and $.563$. The oscillatory cross-mode matrix and the positive coefficients of a chosen final scalar must still be evaluated on that same scalar.
+
 ## A geometric identity for the unmodified linearization
 
 For any scalar with $v>0$ and $W>0$, set $r=\sqrt{2v}$ and $\bar g=(g-dr\otimes dr)/r^2$. For every smooth $h$ the exact identity on this scalar is
