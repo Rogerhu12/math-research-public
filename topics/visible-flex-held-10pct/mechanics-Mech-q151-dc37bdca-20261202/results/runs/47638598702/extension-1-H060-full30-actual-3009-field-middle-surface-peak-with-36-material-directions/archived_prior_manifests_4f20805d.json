@@ -1,0 +1,8 @@
+{
+  "source_commit": "67ee2b2cba35d600e56ae8677646e8305197f661",
+  "retained_current_manifest": "results/runs/47638598702/extension-1-H060-full30-actual-3009-field-middle-surface-peak-with-36-material-directions/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 98472,
+  "tracked_directory_before_bytes": 199998415,
+  "registry_sha256": "641792b4d9f8838cee35dfd743aea82b7a8cdf686828bfe9014bb045bfaf0d3a"
+}

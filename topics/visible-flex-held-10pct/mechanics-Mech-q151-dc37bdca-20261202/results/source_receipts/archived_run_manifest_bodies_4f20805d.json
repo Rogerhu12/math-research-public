@@ -7925,6 +7925,14 @@
       "producer_script": "amplitude_H010_fixed30_two_actual_intermediate_material_fields_4f20805d.py"
     },
     {
+      "path": "results/runs/47630955029/extension-1-H010-low30-4035-actual-source-with-signed-physical-midpoint-border/run.json",
+      "bytes": 98472,
+      "sha256": "057e488225a17c36498d1378659717dcd16d491d32ab71e37bd2731f8b2bfc63",
+      "git_blob": "566ea2473e555d119e67bc06c93c1df07d071371",
+      "source_commit": "67ee2b2cba35d600e56ae8677646e8305197f661",
+      "producer_script": "amplitude_H010_low30_nested_field_with_saved_physical_midpoint_border_4f20805d.py"
+    },
+    {
       "path": "results/runs/47630955029/extension-1-publish-two-signed-grip-path-counts-loads-and-returns-from-256/run.json",
       "bytes": 2315,
       "sha256": "be818776bc4f8c01ba2c29b98852af7189f67ed91c65088289badd1e643408d5",
