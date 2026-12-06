@@ -105,3 +105,20 @@ For the automorphism \(z\mapsto\zeta z\), \(f,g\) both have type \(3-17p=4\bmod6
             \deg P_p\le7,\qquad 504 I_{\rm gen}=-[X^7]P_p(X).\quad}
 \]
 Indeed \(x\sim t^{-2}, y\sim-t^{-3},\omega\sim dt\); the top monomial is the sole contributor to the \(t^{-34}\) coefficient of \(\eta/\tau\). The formula computes the full original generic integral modulo \(p\) in a fixed space on \(E_{17}\). The isogeny \(b\), divided derivatives and coefficients in its input still vary with \(p\).
+
+## 5. Regularity at the two- and three-torsion points and the original six-dimensional theta block
+
+The local construction of \(Q\) gives more than the divisor bound in §4. We use the actual symmetries of \(f,g\) and the **integral** operators \(L_j\), before and after reduction. At each nonzero two-torsion point \(T_2\), the involution \([-1]\) fixes the point. The functions \(f,g\) are even. Both \(j\) and \(k\) are odd and \(d\) is even, so \(\partial^jf,\partial^kg,L_j(f),L_k(g)\) are odd and all vanish at \(T_2\). In particular \(R_j\) and the harmonic product vanish to order at least two. The factor \(t^{-p}\) itself vanishes to order \(p\) there; \(W_j\) is regular. Thus \(Q\tau\), and hence its Cartier image \(\eta\), is regular at all three points. This proves \(P_p(-17)=0\) in the formula of §4, since \(y\) has simple zeros there and \(\omega\) is nowhere zero.
+
+Both \(x=0\) points \(T_3\) are fixed by the order-three CM automorphism. In a local parameter with type one at such a point (for example \(x\), whose weight is \(-2=1\bmod3\)), the nonzero orders of an eigenfunction are congruent to its type modulo three. Here \(f,g\) have type one modulo three and \(j=k=0\bmod3\). Thus \(\partial^jf,\partial^kg,L_j(f),L_k(g)\) vanish to order at least one at \(T_3\), while \(\partial^{j-1}f,\partial^{k-1}g\) vanish to order at least two. Consequently \(W_j\) vanishes to order at least three. Since \(t\) has a simple zero at \(T_3\), \(Q\tau\) has pole order at most \(p-2\) at that point. Cartier therefore gives at most a simple pole. The residue at a fixed point is invariant under the stabilizer, whereas \(\eta\) transforms by the nontrivial character of type two on \(\mu_3\). Its residue is zero, so \(\eta\) is regular at both points. This proves \(P_p(0)=0\). These arguments can be made over the algebraic closure of the residue field and then descended.
+
+Write \(P_p(X)=X(X+17)R_p(X)\), with \(R_p=\sum_{i=0}^5 r_iX^i\). Using \(y^2=x^3+17\) gives the actual exact differential and its polynomial primitive with zero constant term:
+\[
+ \eta=\tfrac12 xR_p(x^3)\,dx=dB_p(x),\qquad
+ B_p(x)=\sum_{i=0}^{5}\frac{r_i}{2(3i+2)}x^{3i+2}.
+\]
+The denominators \(2(3i+2)\) are units at the study primes. This is the unique primitive in the indicated span (its exponents are positive and prime to \(p\)); no uniqueness among unrestricted characteristic-\(p\) functions is asserted. In the integral ordinary formal frame, \(\sigma^{34}B_p(x)\) is in the reduction of the exact original six-dimensional R297/R300 block with basis \(\sigma^{34}x^{2+3i}\), \(0\le i\le5\). Its value at \(O\) is \(r_5/34\), since only the \(x^{17}\) basis vector has nonzero value there. The signs in §4 now read
+\[
+         504 I_{\rm gen}=-r_5=-34\,(\sigma^{34}B_p)(O).
+\]
+This block identification retains the degree-\(p\) isogeny and divided derivatives in the actual coefficients \(r_i\). It supplies no identity asserting that this vector is the reduction of one fixed characteristic-zero theta vector for all \(p\).
