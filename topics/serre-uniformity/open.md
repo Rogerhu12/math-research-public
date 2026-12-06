@@ -6,6 +6,12 @@
 
 **当前首要未排：** 非立方原点中，K≠-3且任意大的 $|D_K|A$；K=-3、p5的大A；K=-3、p11的大AB；真立方且D8同商的余输入与一般非平方分母。R2042去掉非爱森斯坦分支的B，且已包含R2037/39五域正型的全部对数排除窗。R2045把去三倍分母素的界推到所有K的总深度积。R2043换成真八级Prym，仍缺同一原MW分量的反向非零；R2044进一步迫缺旋转素因子遍布每个进程，也仍需真正的消费者。
 
+- **R2049：复周期角色与整J的变化真子层**：[R2049](results/R2049-complex-period-characters-and-nearly-full-rank-in-the-integral-j-case.md)。任意原K、整数J，$h2^{\omega(N/h)}\le c\log p$ 时精确N/h出现，h可变；若 $2^{\omega(N)}\le(\log p)^{1-\delta}$，同轨秩至少 $N(1-O_{\delta,\epsilon}((\log p)^{-\delta+\epsilon}))$。全有理J缺槽而k=o(logp)只给无穷位o(p)。真整数行、全部多频简单极点、离散Fourier均值和整周期下界已付；满阶N早由R2030支付，不新增计数，反向秩与全分母仍开。
+
+- **R2048：真十二级三椭圆商及原首三槽**：[R2048](results/R2048-the-three-elliptic-quotients-of-level-twelve-and-the-original-rotation-slots.md)。J立方、原二挠号k=K，全部分母，真三维目标为 $\operatorname{Res}_{\mathbf Q(e)/\mathbf Q} E_0^{(f'(e))}$，原轨分别有λ、λ²、λ³。真实非满四旋转S3且J̄≠0时，固定E−上λ、λθ、λθ⁻¹各非挠；轴端和全Jac额外4/5槽准确保留。原乘子p、尖交换二扭、未歧好化与形式核无挠已付；旧R1933的Artin因子本身不重计，变化域反向控制仍欠。
+
+- **R2047：原全有理高度的小于二次界与第二异常层**：[R2047](results/R2047-the-cyclotomic-determinant-and-nearly-full-rank-at-a-second-exceptional-level.md)。若真子层 $d=N/h$ 缺失、$2\le h\le\sqrt p$，则 $h(J)\ll p^2(\log(2h)/\log p+1/\log\log p)$，任意原K及分母。全部整平移行的逐列Newton差商、平滑频率集与同一圆分范数均已付。原p²异常层或另有q≥cp异常时，每个h≤p^δ出现，同轨秩≥N−O_c(p^(1−δ/2))；非最大异常素可c=1。孤立第一层仍未排，h=1已旧。
+
 - **R2046：原八级Prym的两个真Rankin中央零析取**：[R2046](results/R2046-two-true-rankin-factorizations-of-the-original-level-eight-prym.md)。原K=-2或本文指定的真实S3且二挠号域=K，原阶>6旋转非挠迫两个明确的权2×权1中央值至少一零。Loeffler–Zerbes两类在局部奇商成基，§9.3.2付无条件互反律；再以匹配CM嵌入的Fuchs–Pham对数消费实际MW。无共同导子互素或大像假设，不声称全Selmer零；两项同时非零仍是下一门。
 
 - **R2045：所有原商号的最高深度总积**：[R2045](results/R2045-all-original-cartan-depths-and-the-simultaneous-tate-prime-sieve.md)。原三射影S4（含全部非立方J），同一曲线所有原K的最高深度总积 $P^2\ll_\eta(AB)^{1+\eta}$，常数有效；多二次真实负号投影先给小合数正质量，再以统一BT/Rankin矩同时剔除各层的Tate素数。同一个合数回收全部真Hasse迹；删除R1837支撑中的全部三倍分母素，未把单K界相乘。
