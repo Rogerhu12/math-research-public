@@ -1,0 +1,8 @@
+{
+  "source_commit": "3fc51ff49fc7ec21c9bff706b1752a2668f5c162",
+  "retained_current_manifest": "results/runs/47707167941/extension-1-read-H010-fixed90-resumed-full-and-fourth-actual-3009-fields/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 9785,
+  "tracked_directory_before_bytes": 199858879,
+  "registry_sha256": "443f0e0c9a15577d06d9015441bd01d82f2fd71097e14b05807cfbce978dda2a"
+}
