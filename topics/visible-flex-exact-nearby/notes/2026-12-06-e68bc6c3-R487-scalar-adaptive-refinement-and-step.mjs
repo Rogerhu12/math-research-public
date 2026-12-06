@@ -3,11 +3,12 @@
  * of a successful certificate. Every numerical output remains diagnostic. */
 import {readFileSync,writeFileSync,mkdirSync,renameSync} from 'node:fs';
 import {resolve,dirname} from 'node:path';
+import {tmpdir} from 'node:os';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
 import {readR487SixthReplayInputs,createR487SixthReplay,decodeHarmonicCheckpoint} from './2026-12-06-e68bc6c3-R487-sixth-order-replay.mjs';
 const dir=dirname(fileURLToPath(import.meta.url)),prefix='2026-12-06-e68bc6c3-',
- out=resolve(process.argv[2]||dir),started=Date.now(),read=name=>readFileSync(resolve(dir,name),'utf8'),
+ out=resolve(process.argv[2]||resolve(tmpdir(),'r487-adaptive-'+process.pid)),started=Date.now(),read=name=>readFileSync(resolve(dir,name),'utf8'),
  rt=await readR487SixthReplayInputs(read),old=rt.state,times=rt.times,
  metricData=JSON.parse(read(prefix+'amplitude-frozen-conformal-metric-data.json')),
  trial=rt.makeTrial(),R=rt.K.mesh(old.gamma).R,e=old.degree+1;
@@ -97,3 +98,6 @@ for(const degree of [46,64]){
   splitPanels:split.length,maxInterpolation,originalNodes:times.length,refinedNodes:currentTimes.length,reports,elapsedSeconds:(Date.now()-started)/1000});
 }
 progress({phase:'completed',receipt:'2026-12-06-e68bc6c3-R487-scalar-seventh-receipt.json'});
+
+export {current,currentTimes,metricData,harmonic,checkpoint};
+export function makeCurrentRuntime(options={}){return createR487SixthReplay(metricData,currentTimes,current,harmonic,checkpoint.normalization,{angles:4*current.degree+17,...options});}
