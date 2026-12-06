@@ -28,29 +28,23 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 详细交接已归档至[接口索引](notes/handoff-interfaces-through-R103-20261206.md)，完整证明仍在[结果目录](results.md)。R102 的原 F,R 整坐标、完整二次 jet、七个保全部 Euler 因子的纯值、p⁶ 分割多项式、实际有限 Néron jet 和首位 Cartier 余项均已付；特征零非零不等于无穷 p 低估值，原两标量的坏收缩不自动是固定矩阵左核。R103 的两原 ordinary 源整张量 rank356 和 old137 完整单位投影已付；投影后的 Legendre shell 分离为秩1，不能使用被原 old type 投去的 donor。
 
-### R104：原扭点迹的完整互反式
+### R104：实际扭点表与首层整数
 
-[Gaussian Euclid 互反](results/R104-gaussian-euclidean-reciprocity-for-the-original-torsion-trace.md)已由三腿 Kronecker 留数式完整证明，保留原两 divisor、全部旧移位和实际 a 标签。单位终端及相邻碰撞一并结清后，C_a(p)/p 只用固定旧扭点的 weight3 字母及固定分母；全表 house O(p³)。原 Teichmüller Fourier 仍须实际取值，未将逐角表达式计作水平供给。
+完整接口见[交接归档](notes/handoff-interfaces-through-R104-20261206.md)，证明逐项在[结果目录](results.md)。原 Gaussian Euclid cocycle 的固定旧字母、单位终端及碰撞已付；X₂ 保通常 v≥D，原 complete Fourier 的特征零非零已由 full CRT/L(1) 证明。同一组整权给两原曲线全部相关量 O(p⁶(logp)²)，坏时p⁴整除，差额仍在。真实半周期给 b♯=0；完整 Fay 仍保留相关第二旧包，不能追加原坏条件。新会 GPT62 的 bb721d241c9af16762ecee112a3807fce7e2b44c H/log/R1已接读，全部Gaussian norm二维结论归先。
 
-新证[第二导数整行与真非零整数](results/R104-the-second-derivative-row-and-nonzero-original-correlations.md)：X₂ 保通常 minor 界 v≥D，τ 有两互补单位角；完整 CRT 与 s=1 Euler 乘积证明原 Fourier 特征零非零。实际 Gaussian 整数族至少一个非零，坏条件迫 p⁴ 整除，但 初始 house O(p⁷logp)，现以同一组整权同时改进至 O(p⁶(logp)²)，仍缺严格净收益。高阶导数族在四位仅见四个 native 系数。
+### R105：原第二层的实际群矩阵
 
-[实际半周期作用](results/R104-the-actual-half-period-action-on-the-original-robert-source.md)已从真实导子 π³d 和 dyadic 四单位逐一证明；原 b♯ 恒0，旧包平移化为原 i-rotation。两变量中相关旧标签的包仍需单独控制，不能由单变量闭合当作原坏条件。
-
-[同一组 Gaussian 整权](results/R104-centered-gaussian-correlations-and-the-trace-one-filter.md)已付全两曲线、全位移的 p⁶(logp)² 界及真实非零；有限随机舍入只用于存在性证明，未当作素数概率模型。trace-one incidence 的整恒等式和原角过滤费用一并支付。
-
-新会 GPT62-ShaPair-754a6096-20261206 的 HANDOFF/log/R1 已于 bb721d241c9af16762ecee112a3807fce7e2b44c 接读：完整乘法 carry 及所有 Gaussian norms 仅生成两个模 p 次幂类，归先引用，未将 norm words 计为新独立条件。
-
-[同一 p 的完整 Fay 关系](results/R104-exact-fay-relations-for-the-complete-original-torsion-table.md)已由留数直接证明，并保留 a=0,1、碰撞边界和原有号收缩。第二旧标记变成相关 (Q,X−Q)，该包的非消失/整除不能由原单包直接代入。
+[第二除法层群矩阵](results/R105-the-original-gaussian-group-matrix-at-the-second-division-level.md)保留全部 E[p²]非零点与下层。真 normal ideal S及其自对偶、同层τ所有wild resolvents、固定分母Euclid及完整Fourier非零已付；同一组Gaussian权给两曲线非零p²阶矩阵，实际modp corank≥rp−⌊r²/4⌋，r=min(D,p)。D2给2p−1，bad D≥4给4p−4；没有换最大整环或把单标量复制成核。det house log≤(9logp+O)p²，仍不能赢得无穷素数量词。
 
 ## 正在推进
 
-继续原两行的水平非消失；当前用真 X₂ 整行及 R104 Euclid cocycle，检验原坏条件能否给随 p 增长的整组独立关系，另保留 full-wild 常数预算。共同核、fixed旧微分与形式检验的线性独立不等于原两行取值非退化。未提交的推导保留为待续稿，所有数学结论按已发布文件的准确前件使用。
+继续原两行的水平非消失；现已取得实际第二层随p增长的corank，但仍须降低同一非零对象的全局费用。正在构造中间次数正定Gram并核全部严格Hasse jets的真实独立数，另保留full-wild常数预算。共同核、fixed旧微分与形式检验的线性独立不等于原两行取值非退化。未提交的推导保留为待续稿，所有数学结论按已发布文件的准确前件使用。
 
 ## 实际同步与规则
 
 03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变；07:28 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85 已于06:27:18 UTC以comment7452988062补交先前五项；R103以comment7453019126、7453221850附号；R104以comment7453260109（06:51:02 UTC）附两项提交号；实际半周期于07:03:05 UTC以comment7453399011附ab75cc63。
 
-- public_read_commit: 5073971c087b663c30c70f9965f1b81f7f9183c7
+- public_read_commit: 6ba3a4405679676fb2cbfedf19db735612958544
 - private_read_commit: 8da3b92e8fe4b1d8dee60391aa6c32ed4892a828
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

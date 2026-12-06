@@ -83,3 +83,7 @@ The [second-derivative theorem](results/R104-the-second-derivative-row-and-nonze
 The [simultaneous centered-weight bound](results/R104-centered-gaussian-correlations-and-the-trace-one-filter.md) improves the actual nonzero correlation house to O(p⁶(logp)²) without changing the bad p⁴ divisor. Two powers and logarithms remain. This finite probabilistic existence proof changes the integer representatives, not the original source or the required quantifier over primes.
 
 The [complete Fay relation](results/R104-exact-fay-relations-for-the-complete-original-torsion-table.md) now pays all zero-slope and coincident-mark boundaries. Its correlated second old packet is not the original packet up to a unit/exchange. No new independent bad condition follows merely from this identity.
+
+### R105: an actual growing corank is now paid
+
+The [second-layer Gaussian matrix](results/R105-the-original-gaussian-group-matrix-at-the-second-division-level.md) is globally nonzero and has genuine displayed-coordinate corank at least 4p−4 under original badness, against 2p−1 unconditionally. Thus the earlier missing whole-matrix corank is now supplied for this object. Its log house is still at most (9log p+O)p², whereas the extra local divisor has only linear size. The remaining obligation is a strict global budget on this same or another faithfully linked nonzero object.

@@ -134,3 +134,7 @@
 ### 同一 p 的完整 Fay 关系之后
 
 [原扭点表 Fay 关系](results/R104-exact-fay-relations-for-the-complete-original-torsion-table.md)保留全部旧标记、零斜率和碰撞边界。原 scalar 坏条件如何传给相关 (Q,X−Q) packet 仍待证明，不能把精确三项恒等式重复计为新增原消失条件。
+
+### R105：真正增长的原第二层矩阵之后
+
+[完整证明](results/R105-the-original-gaussian-group-matrix-at-the-second-division-level.md)给同一原E[p²]表上的非零Gaussian group matrix，D≥4迫实际modp corank≥4p−4（D2基线2p−1）。以当前(9logp+O)p²的log house，增长的局部核仍不形成净预算。要在同一正定/非零对象上保整性地降维、降高度或增加原坏整除；不得把单矩阵复制或添角度数计为新条件。
