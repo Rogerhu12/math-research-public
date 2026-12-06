@@ -1,0 +1,7 @@
+{
+  "signedConstantNumerator": "29780847425757960000",
+  "signedConstantDenominator": "39988000000000000000000000000",
+  "strictUpper": "7.44745e-10",
+  "exactAnnularMeanColumn": "-4*pi*(uSouth-uNorth)",
+  "evaluatedPhysicalSignedConstant": false
+}
