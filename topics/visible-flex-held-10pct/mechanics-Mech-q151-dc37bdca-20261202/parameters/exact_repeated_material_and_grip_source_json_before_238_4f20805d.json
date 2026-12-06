@@ -1,0 +1,259 @@
+{
+  "schema": "q151-exact-measured-hold-and-fixed-material-replay-links-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "72f1637e131b1a9976cc406c09e66ca7634fcf02",
+  "source_engineering_tree": "13288cc3f693ab9d5193caa75775c0f8b353c0ca",
+  "prior_engineering_commit": "25b8428c3a1c4d9cd474ac1c4d61c80f40e9a913",
+  "scope": "Repeated original metadata from the D150 source inventory, the angular and gripper models, and completed regular stopping summaries. Numerical fields, source arrays and accepted results keep their existing owners and signatures.",
+  "target_columns": [
+    "case_output_directory",
+    "member",
+    "bytes",
+    "sha256",
+    "git_blob"
+  ],
+  "copy_columns": [
+    "case_output_directory",
+    "member",
+    "target_index"
+  ],
+  "directories": [
+    "results/runs/47280244657/extension-1-D150-actual-canonical-F5-phase-history-step5/output/",
+    "results/runs/47339909482/extension-1-D150-actual-phase-history-saved-prefix-material-increment/output/",
+    "results/runs/47356776583/extension-1-fold-a30-original48-K81-M9-actual-center-24-measured-material-directions/output/",
+    "results/runs/47401285247/extension-1-contact-H080-soft-free270-actual-4096-pressure2999-plus-12-material-works/output/",
+    "results/runs/47491015309/extension-1-contact-H060-fixed80-two-pressure-radii-4197-shared-G5-from-real-budget/output/",
+    "results/runs/47496293428/extension-1-contact-H040-soft-free270-2435-pressure-2048-to-4096-source/output/",
+    "results/runs/47501539093/extension-1-contact-H080-sync-return310-measured3584-1024-to-2048-source/output/",
+    "results/runs/47504220341/extension-1-contact-H080-soft-sync-actual35-original-36-and-own-outer-to-first-return/output/",
+    "results/runs/47507609700/extension-1-contact-H080-soft-free270-3011-finish-registered-4096-trial-tiles/output/",
+    "results/runs/47519050884/extension-1-contact-H060-fixed80-4197-original-failure-enum-and-shared-trial-tiles/output/",
+    "results/runs/47522775808/extension-1-contact-H040-soft-free270-2435-measured-4096-remaining-8192-and-spectrum/output/",
+    "results/runs/47526690887/extension-1-a90-M11-saddle-measured-middle-original-blocks-correct-report-path/output/",
+    "results/runs/47529887235/extension-1-contact-H080-soft-sync-real-i12-from-measured-191-to-first-return/output/",
+    "results/runs/47533966593/extension-1-contact-H080-soft-free270-3011-actual4096-terminal-remaining8192-faces-spectrum/output/",
+    "results/runs/47536379766/extension-1-a90-M11-coupled-fold-from-actual-4524-column-same-branch-section/output/",
+    "results/runs/47536379766/extension-1-contact-H080-sync-return310-2048-spectrum-from-original-pressure-patches/output/",
+    "results/runs/47541350997/extension-1-contact-H080-sync-return310-3584-terminal-spectrum-original-typed-patch-frame/output/",
+    "results/runs/47546457202/extension-1-contact-H080-sync-return310-3584-actual-seven-row-source-2048-spectrum/output/",
+    "results/runs/47561527976/extension-1-a30-K81-M11-972-added-works-at-connected-well-and-saddle/output/",
+    "results/runs/47565662588/extension-1-read-D150-own-73-point-archive-with-recorded-diameter-reference-labels/output/"
+  ],
+  "targets": [
+    [
+      1,
+      "source.json",
+      26573,
+      "f878a34aa3446cac033803f994abf6ec2654cb9026df9b14161d9c17edae0156",
+      "71829328033593a5cc98d8cc722b86ed69fb8b3c"
+    ],
+    [
+      2,
+      "material_registration.json",
+      21703,
+      "907bd1f471edfff9d1fddc0ec61a69d91e420dc3826dd0192f6525929072fc34",
+      "bd8d87fe9f2b0f9f07bfc4fb3b0cd9660dbbfee1"
+    ],
+    [
+      3,
+      "phase_comparison.json",
+      10864,
+      "043a3969d2d93d25830cc5b1ebd1aea52e08bb3038a192ab8c7cea08dfd8700c",
+      "d13d83c8fa0283e12e4074fbf7d5f66a7b4e6b02"
+    ],
+    [
+      3,
+      "initial.json",
+      10844,
+      "518ab7ff6322fe39c4a4c3c930ba8567e217e5afa782835b5d7e4ae145630862",
+      "4a6bcd6559918b7940a655b410a938f1d200d1d4"
+    ],
+    [
+      6,
+      "angular_summary.json",
+      6215,
+      "706d4661ee1b642a2ddfb8d70cb9fa1330ee8f44fbd8bc03a616af1ce6bcc4a1",
+      "40ec18db7ba2d1e9b8811dcc8072c33b6281bb8a"
+    ],
+    [
+      3,
+      "reference/frame.json",
+      5941,
+      "9eb8e9042f1371be9a39f6c9efcbc41000e6b261918aeb1f526f2e43fa31924d",
+      "806a23782d5a327ac1351770ac114439d83eed99"
+    ],
+    [
+      6,
+      "initial2048.json",
+      4171,
+      "53c84392bd800b24fe7d877f8964b4862978d97e65570967078f6deeddcdf985",
+      "a9ce4ec3539fde63b3af392f0819801ca7fd7231"
+    ],
+    [
+      0,
+      "thickness_reference_cache/retained_canonical_F15_D150/reference.json",
+      2403,
+      "1e40d11f2637c05461477c6ea8d05171f8d5da792797e37d19e45af75bfa3148",
+      "2a1f0baae248bdd681292cd65e597c79015aeded"
+    ],
+    [
+      0,
+      "thickness_reference_cache/full_F5_D150/reference.json",
+      2374,
+      "90adee9dea58fee7310bbee1820e5d7345712ded8674c441dcd0597b76e605ac",
+      "8051334db25f8c8e97bb0a7c920812561d28a7b5"
+    ],
+    [
+      0,
+      "history_identity.json",
+      2152,
+      "d5adf85dc930522502cdd5d55aac667db0e8a694141d46bdcb2948686373212b",
+      "114ad57678c48aa40a490deafc1dbb41901a7696"
+    ],
+    [
+      11,
+      "points/same_middle_M11/G5/progress.json",
+      12227,
+      "c0fbbecfa854dc87f5c47dcf2646e51cdf21de2aaab373caafa5b781ce490ecd",
+      "548577198a6637814840e5c6ed77f9c145eaa3b1"
+    ],
+    [
+      7,
+      "compliant_fingertip_quadrature.json",
+      4891,
+      "e55e532eade743761321e0dd44c563443a0fb5a53594f723e5d16912eb4ac11e",
+      "c7c33602b0bb0213352c6be9db6685d6efbb2489"
+    ],
+    [
+      5,
+      "failure_small.json",
+      4397,
+      "5be9c30d798b29c919c24d8a5b736d0656cb594b7267eb95af31b37fe4783ea0",
+      "a2057643df022bbf8a41fd37b56fef5b5bebd371"
+    ],
+    [
+      15,
+      "failure_terminal_spectrum.json",
+      2578,
+      "6d787369834f9472d4ab806ece9cfb2a12d08fa54fa5a5e2d8ad2346de67a3d4",
+      "2d9e695481e3f31c79b08aeb73dec3ad72ad13ea"
+    ],
+    [
+      8,
+      "failure_small.json",
+      2361,
+      "eba3bbfbcea72bcc47b74b318b9a1f8851aecfe46d276864ac5065d2174051cc",
+      "776982928c066130aa1f09f1e0d06ba5ca79ffdc"
+    ],
+    [
+      4,
+      "failure_small.json",
+      2358,
+      "bde642cc63d0fcf58df51fbc7a9ef291482b9547fef48ab3702268a7c7e1efa3",
+      "d3ee18639b69504b10b78e5fec14e53e0d5a9ab6"
+    ]
+  ],
+  "copies": [
+    [
+      19,
+      "D060/originals/source.json",
+      0
+    ],
+    [
+      18,
+      "material_registration.json",
+      1
+    ],
+    [
+      13,
+      "phase_comparison.json",
+      2
+    ],
+    [
+      13,
+      "initial.json",
+      3
+    ],
+    [
+      17,
+      "angular_summary.json",
+      4
+    ],
+    [
+      13,
+      "reference/frame.json",
+      5
+    ],
+    [
+      17,
+      "initial2048.json",
+      6
+    ],
+    [
+      19,
+      "D060/originals/thickness_reference_cache/retained_canonical_F15_D150/reference.json",
+      7
+    ],
+    [
+      19,
+      "D060/originals/thickness_reference_cache/full_F5_D150/reference.json",
+      8
+    ],
+    [
+      19,
+      "D060/originals/history_identity.json",
+      9
+    ],
+    [
+      14,
+      "points/same_middle_M11/G5/progress.json",
+      10
+    ],
+    [
+      12,
+      "compliant_fingertip_quadrature.json",
+      11
+    ],
+    [
+      10,
+      "failure_small.json",
+      12
+    ],
+    [
+      16,
+      "failure_terminal_spectrum.json",
+      13
+    ],
+    [
+      13,
+      "failure_small.json",
+      14
+    ],
+    [
+      9,
+      "failure_small.json",
+      15
+    ]
+  ],
+  "restore": "Git restore --source=<source_commit> -- <original path> restores the ordinary path and its complete original bytes. Each replacement is a POSIX relative link without a trailing newline to a retained ordinary file.",
+  "verification": {
+    "duplicate_regular_files": 16,
+    "retained_regular_files": 16,
+    "whole_target_text_bytes": 122052,
+    "original_duplicate_bytes": 122052,
+    "relative_link_bytes": 2136,
+    "prior_engineering_tree": "988ca0ad2f48499fa1f7f855ccf6ff84fb2b8761",
+    "new_links_since_prior_tree": 1154,
+    "incoming_to_replaced_files": 0,
+    "source_scope": "All copies were new regular files after the prior engineering commit. All new or modified symbolic links since that engineering tree were resolved from their actual Git blob to check incoming edges. Both names were compared with the current ordinary blob size and Git OID, and each retained file was read whole to compute its SHA-256."
+  },
+  "retained_metadata_catalogs": [
+    "exact_archived_point_and_history_replays_after_186a_4f20805d.json",
+    "exact_completed_phase_replay_diagnostics_after_207_4f20805d.json",
+    "exact_original_soft_finger_histories_and_held_source_replays_4f20805d.json",
+    "exact_owned_measured_metadata_replays_after_185_4f20805d.json",
+    "exact_registered_replays_after_170_fine_return_4f20805d.json",
+    "exact_repeated_frames_and_original_history_inputs_for_222_4f20805d.json",
+    "exact_repeated_material_results_and_measured_history_objects_after_218_4f20805d.json"
+  ]
+}
