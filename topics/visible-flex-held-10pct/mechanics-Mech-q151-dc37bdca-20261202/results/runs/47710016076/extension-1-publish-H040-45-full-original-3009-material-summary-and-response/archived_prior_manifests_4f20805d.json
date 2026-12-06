@@ -1,0 +1,8 @@
+{
+  "source_commit": "ad0fa15b15cab9b0c5c89742549bfcf8e1e4dfb6",
+  "retained_current_manifest": "results/runs/47710016076/extension-1-publish-H040-45-full-original-3009-material-summary-and-response/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199930496,
+  "registry_sha256": "6b4dc227338ea0fd451e232c469675b1977ef136953a202a5b53db8eeafb6f37"
+}
