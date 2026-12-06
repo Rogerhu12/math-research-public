@@ -1,0 +1,44 @@
+{
+  "inputs": {
+    "manifest": {
+      "path": "results/runs/47599189664/extension-1-contact-H080-soft-free270-from-actual-8192-source-tile-checkpoint/run.json",
+      "publication": "155a9dba45cf15f4c7e93153cb9904d65db1766b",
+      "bytes": 8753,
+      "sha256": "e15ef667ebd4a43066dba7cea4ed0206cb5e1f0e06124968353ed8d0ddea9777"
+    },
+    "terminal": {
+      "path": "results/runs/47599189664/extension-1-contact-H080-soft-free270-from-actual-8192-source-tile-checkpoint/output/field/terminal.json",
+      "publication": "155a9dba45cf15f4c7e93153cb9904d65db1766b",
+      "bytes": 35524,
+      "sha256": "b8b5fe2827b58ed572f783adb373544bb0b74652cc7bb7fc3537a6d31094a150"
+    },
+    "pointer": {
+      "path": "results/runs/47599189664/extension-1-contact-H080-soft-free270-from-actual-8192-source-tile-checkpoint/output/field/progress.json",
+      "publication": "155a9dba45cf15f4c7e93153cb9904d65db1766b",
+      "bytes": 3272,
+      "sha256": "f923ad4cb9c4a34d5e43f564c522f17352881604b81129b5608c967aa962897b"
+    },
+    "stop": {
+      "path": "results/runs/47599189664/extension-1-contact-H080-soft-free270-from-actual-8192-source-tile-checkpoint/output/failure_small.json",
+      "publication": "155a9dba45cf15f4c7e93153cb9904d65db1766b",
+      "bytes": 2364,
+      "sha256": "ad0c4573f07f70a92add41cfe4517ca360b2dcfff850a675e7f506e6054942e4"
+    },
+    "previous": {
+      "path": "results/runs/47356776583/extension-1-contact-H080-soft-270-2999-G5-2048-to-4096/output/angular_summary.json",
+      "publication": "23e6c09085fd7b1f378c9043a9a885c6e2052302",
+      "bytes": 55666,
+      "sha256": "29fb393ac4a95a8d87b4ff141434455640c41064fdbcb0a429823483f7e5cd90"
+    }
+  },
+  "case": "contact-H080-soft-free270-from-actual-8192-source-tile-checkpoint",
+  "archive": {
+    "archive_id": 15975553626,
+    "archive_name": "q151-extension-47599189664-1-contact-H080-soft-free270-from-actual-8192-source-tile-checkpoint",
+    "archive_bytes": 1419542,
+    "archive_sha256": "144cbb43b2bb20e01f5a2eb1c335e40a366f9dfe90c282b2a021d92222e0ce83",
+    "run_id": 47599189664,
+    "source_commit": "72f1637e131b1a9976cc406c09e66ca7634fcf02"
+  },
+  "producer": "b7458f82b2dcce6753cb5500037584d71c882f352feada5592f5e3085d78fecf"
+}
