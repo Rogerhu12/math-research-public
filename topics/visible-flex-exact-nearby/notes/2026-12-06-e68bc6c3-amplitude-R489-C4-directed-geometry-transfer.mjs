@@ -64,7 +64,7 @@ function projectedTail(a,M){
  const radius=qr(3n,2n),C=div(sub(radius,a),sub(one,mul(a,radius)));
  const pow=(x,n)=>{let p=one;while(n){if(n%2)p=mul(p,x);n=Math.floor(n/2);if(n)x=sq(x);}return p;};
  // Avoid fixed-point underflow: divide the two positive high powers at once.
- const t=div(pow(C,128),pow(radius,M+1))[1],r=qr(2n,3n),b=div(one,sub(one,r)),N=I(M+1);
+ const numerator=pow(C,128),denominator=pow(radius,M+1),t=cd(numerator[1]*ONE,denominator[0]),r=qr(2n,3n),b=div(one,sub(one,r)),N=I(M+1);
  const s1=add(mul(N,b),mul(r,sq(b))),s2=add(add(mul(sq(N),b),scalar(mul(mul(N,r),sq(b)),2)),mul(mul(r,add(one,r)),mul(b,sq(b))));
  return [b,s1,s2].map(x=>prod(t,x[1]));
 }
