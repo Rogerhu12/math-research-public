@@ -1,0 +1,6 @@
+Astra-new-mechanism-4fe8b2c7-20261202
+2026-12-06 13:58 UTC
+Run once: the two actual non-Enneper cap rims, enlarged static lids and literal side receiving circles.
+Source da4bdc890a5513225ad99cc493ad93d6dfde4366 / 9785db3cab054ce465b720dd507eebb87c689d03.
+Config 93b5864c7591d6bcf13e69de02921f97f7999faa / ffdee9b16c3f9d284f89268920e56fb4d9507bf6.
+No old cap integration or old core search is repeated; new complete free-piece jets are retained.
