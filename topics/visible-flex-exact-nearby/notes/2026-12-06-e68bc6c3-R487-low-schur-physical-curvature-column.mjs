@@ -57,4 +57,25 @@ export function measureSlopeDerivative(data,depthLimit=5){
  return {q:128,monotoneControls:clock.length-1,leaves,depthUsed,maxSlope:String(maxSlope),absoluteDerivativeIntegral:String(integral),worst};
 }
 
+function physicalBumpFields(z,center,width,amplitude){
+ const t=div(sub(z,center),width),maxT=max(-t[0],t[1]),minT=t[0]>=0n?t[0]:t[1]<=0n?-t[1]:0n;
+ if(minT>=ONE)return [zero,zero,zero];
+ const xr=[max(t[0],-ONE),min(t[1],ONE)],m1=sub(one,sq(xr)),invMin=div(one,[m1[1],m1[1]])[0],bounded=n=>{const y=max(I(n)[1],min(invMin,I(64)[0])),ym=[y,y];let p=one;for(let i=0;i<n;i++)p=mul(p,ym);return mul(p,ex(sub(one,ym)))[1];};
+ if(m1[0]<=0n||invMin>=I(32)[0]){const ev=ex(sub(one,[invMin,invMin]))[1],d1=div([0n,2n*bounded(2)],width)[1],d2=div([0n,4n*bounded(4)+12n*bounded(3)+6n*bounded(2)],sq(width))[1];return [mul(amplitude,[0n,ev]),mul(amplitude,[-d1,d1]),mul(amplitude,[-d2,d2])];}
+ const y=div(one,m1),e=ex(sub(one,y)),d1=div(mul(mul(mul(I(-2),xr),sq(y)),e),width),d2=div(mul(mul(e,sq(y)),add(sub(mul(four,sq(y)),mul(I(12),y)),I(6))),sq(width));
+ return [mul(amplitude,e),mul(amplitude,d1),mul(amplitude,d2)];
+}
+const exactFloat=(x)=>{const r=new DataView(new ArrayBuffer(8));r.setFloat64(0,x);return hex(r.getBigUint64(0).toString(16).padStart(16,'0'));};
+export function physicalSlopeCurvature(data,eta,lambdaMetric){
+ if(!Number.isFinite(eta)||!Number.isFinite(lambdaMetric)||Math.abs(eta)>1e-5||Math.abs(lambdaMetric)>.000103)throw Error('R487 parameter rectangle');
+ const base=chartJets(data),low=chartJets(data.amplitude.minus),high=chartJets(data.amplitude.plus),ga=exactFloat(eta),lm=exactFloat(lambdaMetric),cut=[I('.015625'),I('.0625'),I(2),I('2.125')],south=[I('4.63176731631272')[0],I('4.63176731631274')[1]],m=I(16384),bumpCenter=hull(exactFloat(5.482363676240343),I("5.482363676240343")),bumpRadius=hull(exactFloat(.717374442700289),I(".717374442700289"));
+ function at(z){
+  const b=base.jet(z),repair=physicalBumpFields(z,I('.02732'),I('.001'),I('.00000000011')),phase=physicalBumpFields(add(z,south),bumpCenter,bumpRadius,lm);
+  let c=zero,dc=zero;
+  if(z[1]>cut[0][0]&&z[0]<cut[3][1]){const y=pt(z),l=low.jet(z),h=high.jet(z),d=sub(h[1],l[1]),v=add(sub(high.jet(y)[0],low.jet(y)[0]),mul(sub(z,y),d)),a=cliGate(z,cut[0],cut[1],false,false),q=cliGate(z,cut[2],cut[3],true,false),g=mul(a[0],q[0]),dg=add(mul(a[1],q[0]),mul(a[0],q[1]));c=mul(m,mul(g,v));dc=mul(m,add(mul(dg,v),mul(g,d)));}
+  return {u:add(add(b[0],repair[1]),add(mul(ga,c),phase[1])),k:neg(add(add(b[1],repair[2]),add(mul(ga,dc),phase[2]))),c,dc};
+ }
+ return {at,baseEnd:base.end,southJoin:south,pieceCuts:[...base.pieces,...low.pieces,...high.pieces].flatMap(p=>[p.l,p.h]),eta:ga,lambdaMetric:lm};
+}
+
 if(typeof process!=='undefined'&&process.argv[1]){const {pathToFileURL}=await import('node:url');if(pathToFileURL(process.argv[1]).href===import.meta.url){const {readFileSync}=await import('node:fs');console.log(JSON.stringify(measureSlopeDerivative(JSON.parse(readFileSync(new URL('./2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json',import.meta.url),'utf8')))));}}
