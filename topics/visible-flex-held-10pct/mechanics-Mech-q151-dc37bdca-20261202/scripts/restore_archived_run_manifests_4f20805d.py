@@ -86,7 +86,7 @@ def check_export_manifest_outputs(task, root, relative, records, manifests):
     original_hashes = {item["git_blob"]: item["sha256"] for _, item, member in records if member == "run.json"}
     outputs = {}
     for _, item, member in records:
-        if member not in ("completed_k17_free_export", "early_family_probe_export"):
+        if member not in ("completed_k17_free_export", "early_family_probe_export", "grip_refinement_detail_export"):
             continue
         name = item["manifest_path"]
         if name not in outputs:
@@ -146,6 +146,8 @@ def main():
                   "q151-registered-early-K17-free-path-exports-v1", "completed_k17_free_export"),)
     catalogs += (("archived_early_family_probes_and_feasible_paths_4f20805d.json",
                   "q151-early-family-probe-and-feasible-path-export-v1", "early_family_probe_export"),)
+    catalogs += (("archived_early_measured_grip_refinement_details_4f20805d.json",
+                  "q151-original-grip-refinement-detail-registry-v1", "grip_refinement_detail_export"),)
     export_manifests = []
     search_names = ("corrector_resume_cache_use.json", "material_increment_predictor.json",
                     "material_increment_preserved_source.json")
@@ -163,6 +165,10 @@ def main():
         if member == "completed_k17_free_export":
             if hashlib.sha256(body).hexdigest() != "97572ef537a657328c31e883d8622b9019b4f7ebd334b19dd8897e329de2c82e":
                 raise ValueError("Changed registered K17 path exports")
+            export_manifests.extend(data["original_manifests"])
+        if member == "grip_refinement_detail_export":
+            if hashlib.sha256(body).hexdigest() != "4f46c1123ed9e63e613fe22f117c6a933c73862d3bf7f4fa4571febde2c7b914":
+                raise ValueError("Changed registered held refinement details")
             export_manifests.extend(data["original_manifests"])
         if member == "early_family_probe_export":
             if hashlib.sha256(body).hexdigest() != "560c48d8c92b45ba3a9460fab54fa67b368ac2c7f8d9ed8cc69bbc918dbc5ddd":
@@ -221,6 +227,14 @@ def main():
                        and parts[3].startswith("extension-1-free-all-") and parts[3].endswith("-K17")
                        and parts[4] == "output" and item.get("git_mode") == "100644"
                        and name.name == item["original_member"]
+                       and item["manifest_path"] == "/".join(parts[:4]) + "/run.json")
+        if member == "grip_refinement_detail_export":
+            parts = name.parts
+            matches = (len(parts) == 6 and parts[:2] == ("results", "runs")
+                       and parts[2] in {"47049154422", "47060890303", "47094511658", "47170403207"}
+                       and parts[3].startswith("extension-1-contact-F15-") and parts[4] == "output"
+                       and name.name in {"result.json", "order20_result.json", "ritz_result.json"}
+                       and item.get("git_mode") == "100644" and name.name == item["original_member"]
                        and item["manifest_path"] == "/".join(parts[:4]) + "/run.json")
         if member == "early_family_probe_export":
             parts = name.parts
@@ -445,7 +459,7 @@ def main():
                 raise ValueError("Changed original regular file mode: " + item["path"])
             raw = path.read_bytes()
         blob = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
-        if member in ("completed_k17_free_export", "early_family_probe_export"):
+        if member in ("completed_k17_free_export", "early_family_probe_export", "grip_refinement_detail_export"):
             pointer = item["pointer"]
             if len(raw) == pointer["bytes"] and blob == pointer["git_blob"] and hashlib.sha256(raw).hexdigest() == pointer["sha256"]:
                 return False
@@ -520,7 +534,7 @@ def main():
         restored_held_spectra += sum(member in ("retired_held_spectrum", "earlier_positive_spectrum") for _, member in items)
         restored_contact_details += sum(member == "completed_contact_detail" for _, member in items)
         restored_readbacks += sum(member == "coarse_compressed_readback" for _, member in items)
-        restored_old_output_records += sum(member in ("completed_output_record", "completed_k17_free_export", "early_family_probe_export")
+        restored_old_output_records += sum(member in ("completed_output_record", "completed_k17_free_export", "early_family_probe_export", "grip_refinement_detail_export")
                                            for _, member in items)
     check_export_manifest_outputs(task, root, relative, records, export_manifests)
     record_prefetch_complete(blob_prefetch, len(records), len(sources), len(missing))

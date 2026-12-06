@@ -1,0 +1,190 @@
+{
+  "schema": "q151-original-grip-refinement-detail-registry-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "cc72dee2057b2845df6b0698b5e47f563696c5a2",
+  "original_manifests": [
+    {
+      "path": "results/runs/47049154422/extension-1-contact-F15-h060-30deg-decreasing-source/run.json",
+      "bytes": 3860,
+      "git_blob": "dd715334ed875415a9c9c7f2f9d07afab66efa76",
+      "publication": "23d208e0356a143da9392d937f9764558821ea57",
+      "sha256": "a7a56a792f163af718aac1086b1db4d76866047d3ab7e8c503f214fe0c33db76"
+    },
+    {
+      "path": "results/runs/47049154422/extension-1-contact-F15-h060-30deg-increasing-source/run.json",
+      "bytes": 3860,
+      "git_blob": "3a6182419bc904cd62357d8a5f9772abac1bb36b",
+      "publication": "c2ea2567d906049d9efc7bc7de9663ae59de078b",
+      "sha256": "47b8cb79bd73929a2335faf60c37e7a5159dff1a1c98f3257b88057dd46a68c1"
+    },
+    {
+      "path": "results/runs/47060890303/extension-1-contact-F15-30deg-decreasing-K12-to-K16/run.json",
+      "bytes": 2996,
+      "git_blob": "7096d279cd1aeebd8f01910276d163995733a539",
+      "publication": "ee6143829f1d4fca9a12759a84ea1627a2b2273a",
+      "sha256": "46191cf5f3514af4188ea82e38d1554100f356c848a1bfeb1afb722cdc05e39b"
+    },
+    {
+      "path": "results/runs/47060890303/extension-1-contact-F15-30deg-increasing-K12-to-K16/run.json",
+      "bytes": 3313,
+      "git_blob": "d9deb14ea208df1aa584c6fc0fc23a72b12acd80",
+      "publication": "d158b45bdce853fd08f474865ec0169652cb14be",
+      "sha256": "6da0742a70d0f6a21c5a8818ef8972027105eefba5d399550924595119168fc1"
+    },
+    {
+      "path": "results/runs/47094511658/extension-1-contact-F15-30deg-increasing-K16-to-K20/run.json",
+      "bytes": 7490,
+      "git_blob": "854b04def176291ad05988a5f16b81268fb8a5cf",
+      "publication": "8c941435fc16a03dc65b840dcb19a2a2edabcfdf",
+      "sha256": "8c7d6816fac0282a7bbbbb7b57e686f4edb01aa0eca2bd3a6bf9814a4fddef48"
+    },
+    {
+      "path": "results/runs/47170403207/extension-1-contact-F15-outgoing30-K24-M20-to-M24/run.json",
+      "bytes": 21675,
+      "git_blob": "2ca32db8392785e000621572d8a80fbc675b28df",
+      "publication": "5540edf1dd1e479b0b6b385169dd07487d39dbe5",
+      "sha256": "4aeda3f1564ed7cc1c2d4a3d41b104e9790bf6c36dfc375dd7ddfa6b4c3d3836"
+    }
+  ],
+  "files": [
+    {
+      "path": "results/runs/47049154422/extension-1-contact-F15-h060-30deg-decreasing-source/output/result.json",
+      "bytes": 110298,
+      "git_mode": "100644",
+      "git_blob": "02a0b54c67cc694ddc5caa4b15eb8ed6459d410b",
+      "sha256": "ddd1c61059c813886c6eafab83c30b985367591d4338a9938db1ebf910fb3351",
+      "manifest_path": "results/runs/47049154422/extension-1-contact-F15-h060-30deg-decreasing-source/run.json",
+      "original_member": "result.json",
+      "pointer": {
+        "bytes": 862,
+        "git_blob": "825109535995d3c0f809858d70d70936f29ba4d6",
+        "sha256": "42f6a16dfa944bfeff839343bcb0e97d272b0096ab1622d304a4c74c9fc3544e"
+      },
+      "retained_siblings": [
+        {
+          "path": "results/runs/47049154422/extension-1-contact-F15-h060-30deg-decreasing-source/output/summary.json",
+          "bytes": 19313,
+          "git_blob": "72efd02de5f8ea4fc87f4d21994ee1b031a07018",
+          "sha256": "4a03e3325088865cf5d26725e9f84631ab105099c29b76ef3bdcfd7297dae96e",
+          "original_digest_key": "detailed_result_sha256"
+        }
+      ]
+    },
+    {
+      "path": "results/runs/47049154422/extension-1-contact-F15-h060-30deg-increasing-source/output/result.json",
+      "bytes": 109897,
+      "git_mode": "100644",
+      "git_blob": "192cebd3320ae3b1547791e8f6388f91dfc70339",
+      "sha256": "b0f0fea5cd5ddb018e823b9ee7537209100c792a99359761040ee4f240c16b84",
+      "manifest_path": "results/runs/47049154422/extension-1-contact-F15-h060-30deg-increasing-source/run.json",
+      "original_member": "result.json",
+      "pointer": {
+        "bytes": 862,
+        "git_blob": "2f0dfe28876d91fc94ceb9fcca3bf81e218f46d7",
+        "sha256": "515e69c14c06cbfa5e8f527bfd55bed9952560353f6eaf37cbe80be42dcb4eb2"
+      },
+      "retained_siblings": [
+        {
+          "path": "results/runs/47049154422/extension-1-contact-F15-h060-30deg-increasing-source/output/summary.json",
+          "bytes": 19202,
+          "git_blob": "6c6e8670d801f5c647fe5e97de6994d38376545d",
+          "sha256": "8503e510033c01c9dac4f07851a27bf8b1dc29e8fd1034289f9b25bb829c4488",
+          "original_digest_key": "detailed_result_sha256"
+        }
+      ]
+    },
+    {
+      "path": "results/runs/47060890303/extension-1-contact-F15-30deg-decreasing-K12-to-K16/output/result.json",
+      "bytes": 131620,
+      "git_mode": "100644",
+      "git_blob": "34287911004c16c385312a73a1c77588adaebde3",
+      "sha256": "3ddf2e366f4ef087ba781af77904dc9354d2b22d105ccf538af584fc2fa6eab1",
+      "manifest_path": "results/runs/47060890303/extension-1-contact-F15-30deg-decreasing-K12-to-K16/run.json",
+      "original_member": "result.json",
+      "pointer": {
+        "bytes": 859,
+        "git_blob": "cfb3f19827a3676d42ba76f98c04c18950872b12",
+        "sha256": "388074a33aae5e96349f91b154d0dd354dba90f8cb6aa98010c468686d39bd88"
+      },
+      "retained_siblings": [
+        {
+          "path": "results/runs/47060890303/extension-1-contact-F15-30deg-decreasing-K12-to-K16/output/summary.json",
+          "bytes": 60587,
+          "git_blob": "3cb75852c7ee4599f6df09d87006e6f36473fedf",
+          "sha256": "4f7fe4619c0ef5d155c594076c19d5a8434886b2fcd3d629687a8d245a248fce",
+          "original_digest_key": "result_sha256"
+        }
+      ]
+    },
+    {
+      "path": "results/runs/47060890303/extension-1-contact-F15-30deg-increasing-K12-to-K16/output/result.json",
+      "bytes": 130793,
+      "git_mode": "100644",
+      "git_blob": "e9449d131801ea799fd3de4646cb72cbb6c8a735",
+      "sha256": "23c7913fb9b4c79cfe2d93f69387ce74ba75647ce56803595a8b6fdb242cb589",
+      "manifest_path": "results/runs/47060890303/extension-1-contact-F15-30deg-increasing-K12-to-K16/run.json",
+      "original_member": "result.json",
+      "pointer": {
+        "bytes": 859,
+        "git_blob": "11e4c3866d405a23e76ff2960adc1f32ce8073f8",
+        "sha256": "8e2e2e413a7416095c334fd148494ccc26a06bc636f6b756ca0f72184f72593e"
+      },
+      "retained_siblings": [
+        {
+          "path": "results/runs/47060890303/extension-1-contact-F15-30deg-increasing-K12-to-K16/output/summary.json",
+          "bytes": 60283,
+          "git_blob": "4b3603cd8ed82edaddbaed63aeaaaaa93d45f90e",
+          "sha256": "150da078ca46c849f40e01cf01f79c66651e55af60d93c0b439e451e0b76fcb6",
+          "original_digest_key": "result_sha256"
+        }
+      ]
+    },
+    {
+      "path": "results/runs/47094511658/extension-1-contact-F15-30deg-increasing-K16-to-K20/output/order20_result.json",
+      "bytes": 101359,
+      "git_mode": "100644",
+      "git_blob": "a2097ed2113b616ac8e1edbbbf84382828af07ab",
+      "sha256": "5fb972036be56ddb6dcf1afff024b44cde711f0fe53f87c5d4923ac40df1fe84",
+      "manifest_path": "results/runs/47094511658/extension-1-contact-F15-30deg-increasing-K16-to-K20/run.json",
+      "original_member": "order20_result.json",
+      "pointer": {
+        "bytes": 883,
+        "git_blob": "87be72ef9e5b31096dec82c280c24ab0404b91bc",
+        "sha256": "5eb9bd6a53ae99a068cea2fe77d533f64912424fae5d9ad21b2daa95668ffbab"
+      },
+      "retained_siblings": [
+        {
+          "path": "results/runs/47094511658/extension-1-contact-F15-30deg-increasing-K16-to-K20/output/order20_summary.json",
+          "bytes": 51056,
+          "git_blob": "86023f7cccf216e9a169162455e4afe1fba402c5",
+          "sha256": "7308d14180a9a6e09cbc90764af318897f5dcd7d572d6a14573ab74643e95712",
+          "original_digest_key": "detailed_sha256"
+        }
+      ]
+    },
+    {
+      "path": "results/runs/47170403207/extension-1-contact-F15-outgoing30-K24-M20-to-M24/output/ritz_result.json",
+      "bytes": 217635,
+      "git_mode": "100644",
+      "git_blob": "962c3a7022b4e1980a24b9a0d84c607905deeaa6",
+      "sha256": "118a57658448744c312109dd17e9b44ef889c79c3d237cca2f8978c4fa3846b1",
+      "manifest_path": "results/runs/47170403207/extension-1-contact-F15-outgoing30-K24-M20-to-M24/run.json",
+      "original_member": "ritz_result.json",
+      "pointer": {
+        "bytes": 868,
+        "git_blob": "2e2edcbc37bb24ab64d14138250864120ffa18a6",
+        "sha256": "abeeb1256d2ba7bcd477dc5a79f5543b365c22bf9497362d45bcdc473382d99e"
+      },
+      "retained_siblings": [
+        {
+          "path": "results/runs/47170403207/extension-1-contact-F15-outgoing30-K24-M20-to-M24/output/ritz_summary.json",
+          "bytes": 68933,
+          "git_blob": "3bb28c3ab35be854ef1c70f99ddd4d3e63b2e59e",
+          "sha256": "f454f94977ce0152ec0edd8e3f15c0b07a5a84741107c59f3f1528658e38f1a7",
+          "original_digest_key": "detailed_sha256"
+        }
+      ]
+    }
+  ],
+  "scope": "Six completed held-case detailed results retain their original producer, object, member and digest. Each current sibling summary independently records the same complete detail digest. The large result bodies were checked by object metadata and their two published digest records; restore verifies the full original bytes."
+}
