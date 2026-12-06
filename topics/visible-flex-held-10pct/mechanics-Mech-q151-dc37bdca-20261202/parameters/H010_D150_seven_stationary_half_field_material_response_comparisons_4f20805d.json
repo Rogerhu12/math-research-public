@@ -1,0 +1,97 @@
+{
+  "projections": {
+    "path": "results/runs/47565662588/extension-1-H010-five-measured-half-fields-original-source-and-material-midpoints/output/all_actual_unchanged_field_projections.json",
+    "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+    "bytes": 30344,
+    "git_blob": "ab44b75c6613668d8afb215230e4950953750ef4",
+    "sha256": "38e6718318eb979242543cebb95d44790a70b9d6aa290f89ad234b0d739d742a"
+  },
+  "diameter150_responses": {
+    "path": "results/runs/47585025169/extension-1-D150-actual-0-and-90-half-fields-with-registered-source-and-natural-matrix-rows/output/selected_half_material_responses.json",
+    "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+    "bytes": 54901,
+    "git_blob": "ff39973bd5e7f65e94877a8adec997eb722b23d6",
+    "sha256": "67c0f377d298e38d15aa83191138a5883107a4b3a55fa8dc6ce85362ca2b5326"
+  },
+  "completion_tables": [
+    {
+      "path": "results/source_receipts/H010_five_and_H060_zero_degree_full_fixed_half_material_midpoints_4f20805d.json",
+      "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+      "bytes": 38307,
+      "git_blob": "e7219a528fc9471f9b53bf5b8097f17f9d90473f",
+      "sha256": "ae5d62eeb2ad7bdbed2bd169cf43b9260ad6bcb19e9c3cbdb795f2834b6ebaee"
+    },
+    {
+      "path": "results/source_receipts/D150_zero_and_ninety_half_fields_in_the_measured_3045_material_space_4f20805d.json",
+      "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+      "bytes": 35267,
+      "git_blob": "1eda0f3a5013697c073b9cb7349a05085163386c",
+      "sha256": "9b13a6c71d576a8f50cd9c67448037dfdc519edffae3c289bcb9c05a5c75475d"
+    }
+  ],
+  "responses": [
+    {
+      "path": "results/runs/47565662588/extension-1-H010-five-measured-half-fields-original-source-and-material-midpoints/output/angles/0/material_midpoint_responses.json",
+      "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+      "bytes": 22065,
+      "git_blob": "df0391566102606265b9c177e3fbff6c9a1bd845",
+      "sha256": "43d2be775c9e96f75b21ab41b3e97499f2b1532afbacb2dccc446fcc20107705",
+      "body": "H010",
+      "degree": 0
+    },
+    {
+      "path": "results/runs/47565662588/extension-1-H010-five-measured-half-fields-original-source-and-material-midpoints/output/angles/30/material_midpoint_responses.json",
+      "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+      "bytes": 22001,
+      "git_blob": "2936f2a5c7cba33d70c25a2f6085a2a3912086ed",
+      "sha256": "50facd7ad936447bf84b2ae000d56e5476d9fa81ca4f11942c190d95a278955a",
+      "body": "H010",
+      "degree": 30
+    },
+    {
+      "path": "results/runs/47565662588/extension-1-H010-five-measured-half-fields-original-source-and-material-midpoints/output/angles/45/material_midpoint_responses.json",
+      "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+      "bytes": 21965,
+      "git_blob": "60873f144d40827de01256acaf597ca550b9798d",
+      "sha256": "b1034a8051ff278a4e1d2e05592e446b92dd324465b505f91e13d2d55dc919ba",
+      "body": "H010",
+      "degree": 45
+    },
+    {
+      "path": "results/runs/47565662588/extension-1-H010-five-measured-half-fields-original-source-and-material-midpoints/output/angles/60/material_midpoint_responses.json",
+      "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+      "bytes": 21985,
+      "git_blob": "10fff55475763342e3c51c7a49f842ee44323d49",
+      "sha256": "e78cec029fe917d97c71d61e5c4f68eede90f63ebb7c3fb6a1b5f280ebd54a9d",
+      "body": "H010",
+      "degree": 60
+    },
+    {
+      "path": "results/runs/47565662588/extension-1-H010-five-measured-half-fields-original-source-and-material-midpoints/output/angles/90/material_midpoint_responses.json",
+      "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+      "bytes": 22108,
+      "git_blob": "23310a27d1d7686ccae0b579273d561122cb26bd",
+      "sha256": "d7e2cb58e8a34d5263350ad47fd966159882f9a9c9b6609d31d0cad0dcdedb88",
+      "body": "H010",
+      "degree": 90
+    },
+    {
+      "path": "results/runs/47585025169/extension-1-D150-actual-0-and-90-half-fields-with-registered-source-and-natural-matrix-rows/output/angles/0/material_midpoint_responses.json",
+      "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+      "bytes": 21615,
+      "git_blob": "5eb8527a234655be564232f99351786cefbcb53f",
+      "sha256": "115a660b5aadafbff35beb62436003b58294da6a1bad45857e6cb0f640894a86",
+      "body": "D150",
+      "degree": 0
+    },
+    {
+      "path": "results/runs/47585025169/extension-1-D150-actual-0-and-90-half-fields-with-registered-source-and-natural-matrix-rows/output/angles/90/material_midpoint_responses.json",
+      "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+      "bytes": 21606,
+      "git_blob": "878e27b0bc2e04f4ea41efb45e5369dd6febcbba",
+      "sha256": "d80fcb0a9f5b2d990afcdfe0130913d0ea4232e3b6e14da14c8c237038139f9a",
+      "body": "D150",
+      "degree": 90
+    }
+  ]
+}
