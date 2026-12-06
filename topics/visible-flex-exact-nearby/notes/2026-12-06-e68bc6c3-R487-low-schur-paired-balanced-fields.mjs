@@ -121,3 +121,5 @@ export function balancedDifference(A,B,radii,tag='.045') {
  if(minSupportW===null||minSupportW<=0n)throw Error('missing positive bridge radius');
  return {mergedIntervals:rows.length,firstIntervals:A.times.length-1,secondIntervals:B.times.length-1,firstDegree:A.e-1,secondDegree:B.e-1,strip:tag,commonMetric:'R487-wide-control',whole:encode(prices),integral:encode(integrals),polar:encode(polar),inverseBaseRadiusOnSlopeSupports:upper(div(one,[minSupportW,minSupportW])[1]),bubbleA:upper(bubble[0][0]),bubbleB:upper(bubble[1][0])};
 }
+
+export function pairedFieldPrimitives(){return {ONE,I,qr,as,hex,floatHex,fd,cd,add,sub,mul,div,sq,abs,absTop,zero,one,two,hull,min,max,neg,ex,ep,upper,scalar,weights,originals,restrict,split,cutMatrix};}
