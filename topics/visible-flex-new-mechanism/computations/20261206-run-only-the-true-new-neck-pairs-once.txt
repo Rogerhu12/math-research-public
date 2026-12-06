@@ -1,0 +1,6 @@
+Session Astra-new-mechanism-4fe8b2c7-20261202
+Parent 47630576023, artifact 15979606790, both complete physical members SHA256 checked.
+Only the new lower inner quarter and reflected arclength collar, and their new cross pairs, are evaluated.
+Source 6c502e9ef2eb179525c8c80f10488f67ddaebb35
+Config a1e76210b6c4d313571831c78ab2ef59e47c79cd
+The four original physical fields are restored, never refitted or resolved.
