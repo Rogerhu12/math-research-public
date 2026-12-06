@@ -1,0 +1,44 @@
+name: Develop a new prescribed saddle metric on the whole annulus
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-prescribed-negative-curvature-density-on-the-complete-saddle-annulus-20261206.json'
+permissions:
+  contents: read
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    defaults:
+      run:
+        working-directory: topics/visible-flex-new-mechanism
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            topics/visible-flex-new-mechanism/scripts
+            topics/visible-flex-new-mechanism/computations
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install pinned numerical dependencies
+        run: |
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Compile and solve all four quadrants at three levels
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          g++ -O3 -std=c++17 scripts/r940_integrate_characteristic_rectangles_for_a_prescribed_radial_saddle_curvature_density.cpp -o goursat_signed_characteristics
+          python -m py_compile scripts/r940_develop_all_four_characteristic_quadrants_of_a_complete_new_radial_metric_and_export_its_changed_saddle_rim.py
+          python scripts/r940_develop_all_four_characteristic_quadrants_of_a_complete_new_radial_metric_and_export_its_changed_saddle_rim.py computations/r940-prescribed-negative-curvature-density-on-the-complete-saddle-annulus-20261206.json output/goursat-radial
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: signed-goursat-radial-density-saddle-annulus
+          path: topics/visible-flex-new-mechanism/output/goursat-radial
+          retention-days: 30
+          compression-level: 4
