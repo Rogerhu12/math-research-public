@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-fixed-sync-return310-actual-3599-source-and-three-faces",
+  "script": "read_H080_fixed_sync_return310_actual_3599_field_and_adjacent_surfaces_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_fixed_sync_return310_actual_3599_field_and_adjacent_surfaces_4f20805d.json",
+    "--plan-sha256",
+    "71b7458bd600e222fe2641c7edc0b1db006810e40d102dcea6999d89e24ca449",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

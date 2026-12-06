@@ -1,0 +1,14 @@
+{
+  "name": "read-five-completed-amplitude-archives-and-original-field-comparisons",
+  "script": "read_five_completed_amplitude_field_archives_and_their_measured_comparisons_4f20805d.py",
+  "args": [
+    "--plan",
+    "parameters/read_five_completed_amplitude_field_archives_and_their_measured_comparisons_4f20805d.json",
+    "--plan-sha256",
+    "64fa7da6b1846a8ed995220e5d822da3084d40548347de9c8c2c0ae86d0fa261",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

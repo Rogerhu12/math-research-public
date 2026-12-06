@@ -1,0 +1,22 @@
+{
+  "name": "H060-fixed-sync-finish-only-125-after-actual-120-torque",
+  "script": "contact_H060_fixed_sync_from_actual_110_through_competing_120_degree_window_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_fixed_sync_last_125_degree_candidate_from_the_measured_120_degree_field_4f20805d.json",
+    "--plan-sha256",
+    "b1498c16cc7c45308bfcfa3f725348f563fac45d557b396f9ad79489b389d4f7",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "-1",
+    "--minutes",
+    "270"
+  ]
+}

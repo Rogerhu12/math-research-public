@@ -40,10 +40,49 @@ def accepted_point_duplicate(path):
             and bool(predecessor.get('x_sha256')) and predicted_from.get('last') == predecessor['x_sha256'])
 
 
+def archived_completed_fold_index(path):
+    """Keep the signed bank in Git; the official artifact retains its full index."""
+    if tuple(path.parts[-4:]) != ('states', 'blocks', 'full_section', 'index.json'):
+        return False
+    bank_path = path.parents[3] / 'source_block_receipts.json'
+    if path.is_symlink() or bank_path.is_symlink():
+        return False
+    try:
+        raw = path.read_bytes()
+        if len(raw) >= 100000:
+            return False
+        obj = json.loads(raw)
+        bank = read_object(bank_path)
+        if not isinstance(obj, dict) or bank.get('schema') != 'q151-fold-block-bank-v1':
+            return False
+        if (obj.get('schema') != 'q151-source-fold-blocks-v1'
+                or obj.get('phase') != 'full_section'
+                or type(obj.get('total')) is not int
+                or obj['total'] not in (328, 556)
+                or obj.get('completed') != obj['total']):
+            return False
+        indexes = bank.get('indexes')
+        receipt = indexes.get('full_section') if isinstance(indexes, dict) else None
+        if not isinstance(receipt, dict):
+            return False
+        contract = obj.get('contract_sha256')
+        return (isinstance(contract, str) and len(contract) == 64
+                and receipt.get('path') == 'states/blocks/full_section/index.json'
+                and receipt.get('sha256') == hashlib.sha256(raw).hexdigest()
+                and receipt.get('contract_sha256') == contract
+                and receipt.get('completed') == obj['total']
+                and receipt.get('total') == obj['total'])
+    except (OSError, UnicodeError, ValueError, TypeError, IndexError):
+        return False
+
+
 def mirror_in_git(path, size, archive_id):
     if path.suffix == '.png':
         return size < 5_000_000
     if size >= 1_000_000 or not (path.suffix in ('.json', '.csv') or path.name.endswith('.json.gz')):
+        return False
+    if (archive_id.isdigit() and int(archive_id) > 0
+            and archived_completed_fold_index(path)):
         return False
     if (path.name == 'registered_blob_prefetch.json' and size < 100000
             and archive_id.isdigit() and int(archive_id) > 0):

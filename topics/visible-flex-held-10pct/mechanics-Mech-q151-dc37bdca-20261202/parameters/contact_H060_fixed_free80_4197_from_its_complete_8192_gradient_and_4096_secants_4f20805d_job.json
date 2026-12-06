@@ -1,0 +1,26 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_fixed80_two_radii_actual_12_phase_4f20805d.json",
+    "--plan-sha256",
+    "c342725400783daa0c22925e511172ed41be627b42f533f8e92ad9abaf355d37",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "2",
+    "--kernel-cache-mib",
+    "14000",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H060_fixed_free80_4197_from_its_complete_8192_gradient_and_4096_secants_4f20805d.json",
+    "--resume-sha256",
+    "eddb075c99cde08a0ba7a1c82d2edba9ad16d344a17a6dc151abbec8503e1e6f"
+  ],
+  "name": "H060-fixed-free80-correct-signed-8192-force-with-4096-secants",
+  "script": "contact_H060_fixed_free80_4197_from_its_complete_8192_gradient_and_4096_secants_4f20805d.py"
+}
