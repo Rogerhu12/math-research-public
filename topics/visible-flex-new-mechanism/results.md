@@ -1,3 +1,8 @@
+
+## R940：真实旋转连接控制整段回程的实际度量误差
+
+[完整证明](results/R940-the-actual-rotation-connection-controls-the-metric-error-of-developed-whole-return-shapes.md)：B_y=B[ωy]+R[ξ]、E_y=BQ，给实际相对Gram≤2|p||E|+(|p||E|)²；一致连续GC与ξ有精确平方恒等式。显式平片反例显示节点Gauss＋径中点Codazzi可全零而实际Gram任意大。曲率还须实际二阶余项；不宣称整个闭族已完成。原存档诊断首任务仅下载失败，修复后续取，旧PDE不重跑。
+
 # results：最近结论与完整历史索引
 
 - [A stronger complete closed stadium family with a certified full-time tube](results/R940-weighted-angular-derivatives-continue-the-whole-stadium-cauchy-belt-until-an-explicit-amplitude-bound.md). For $d=.18$ an integer characteristic-foot cover gives $|\kappa|\le1.046828544742768223$, positive support $>.997$, reach $\ge.95$ and a [complete initial diameter below 9.463461](results/R940-the-stronger-stadium-reference-has-an-entire-initial-diameter-between-9.4634552-and-9.4634604.md). The literal $.20$ clock is excluded by its actual tail curvature. The central negatively curved annuli share their metric, and the whole-cap matching problem remains open.
