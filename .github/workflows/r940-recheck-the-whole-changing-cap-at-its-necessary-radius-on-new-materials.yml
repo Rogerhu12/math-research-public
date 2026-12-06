@@ -1,0 +1,45 @@
+name: Recheck the actual Goursat fit at its required radius on new material points
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-recheck-the-whole-changing-cap-at-its-necessary-radius-on-new-materials.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-variable-trace-middle-saddle-constraints
+          run-id: 47651508205
+          github-token: ${{ github.token }}
+          path: solved
+      - uses: actions/download-artifact@v4
+        with:
+          name: certified-nonaxial-enneper-and-lid-data
+          run-id: 47649009790
+          github-token: ${{ github.token }}
+          path: inputs
+      - name: Restore only the original directed price formula and the new held solver
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/ad69d9e8ae1bfbdd43b4e6684157b637d21a6443/topics/visible-flex-new-mechanism/scripts/r940_enclose_every_actual_hard_label_the_unraised_nonaxial_material_prices_and_the_endpoint_tangent_losses_for_integer_pose_certification.py" -o directed.py
+          test "$(git hash-object directed.py)" = "c16c14140f60ff2c62cb7477da47fb92f60a674c"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/a7167fcf967e732d3bd0bb859b74484102b65e9b/topics/visible-flex-new-mechanism/scripts/r940_price_the_matched_goursat_disk_with_the_self_consistent_initial_radius_and_new_material_chords_in_seven_phases.py" -o check.py
+          test "$(git hash-object check.py)" = "738a344d359a0bf866004929b9e15c135596f56c"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy scipy python-flint
+          python -u check.py solved old-price inputs/certified-input.npz output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stronger-radius-held-changed-saddle-prices
+          path: output
+          retention-days: 45
