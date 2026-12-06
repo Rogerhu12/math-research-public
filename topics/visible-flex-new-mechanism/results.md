@@ -222,3 +222,7 @@
 - 2026-12-06：[双序接触与全曲率锥的真实物形](results/R940-exchanged-ordered-contacts-and-the-complete-two-signed-curvature-pencils-improve-the-true-interior-spindle-shape.md)。五个接受场使中间时刻绝对曲率从 3.01601 降至 2.91705。
 - 2026-12-06：[真实新初体余域的定向诊断](results/R940-all-ninety-two-tested-point-centers-are-positive-on-the-actual-changed-initial-spindle-and-coordinate-directed-subcells-close-more-area.md)。92 个原反解中心均为正，新增整子格严格覆盖，余域保留。
 - 2026-12-06：[十七时物形与材标的全族回放](results/R940-the-continuous-seventeen-time-material-spindle-replays-all-six-real-interior-shape-fields-and-exposes-a-separate-middle-focal-obstruction.md)。两布局各 36 点完整二阶回放，七个额外时间固定参考误差最高 .471836；另一个中段时刻新增 3717 点并定位真实双号球穿。
+
+- 2026-12-06：[33个真时的完整材图与共同度量主动时对](results/R940-refining-the-full-joined-spindle-to-thirty-three-times-identifies-two-different-active-pairs-and-tests-the-seventeen-time-metric.md)。34,895 个新物点加 833 个复用点；两布局的有限最优误差约 .4559834/.4348748。
+- 2026-12-06：[按各材图真实腰统一外法后修正时刻 .429718 的有序球](results/R940-calibrating-each-actual-spindle-chart-at-the-waist-corrects-a-signed-rolling-measurement-and-allows-three-true-middle-shape-improvements.md)。先前混法号的内侧值已在原文更正。三个实物场把同点曲率峰 3.65727 降到 3.16672，外侧穿入仍约 .000315。
+- 2026-12-06：[三场修补与 33 时完整母体](results/R940-the-three-earlier-exterior-calibrated-spindle-repairs-replay-on-the-full-movie-with-thirty-three-time-tensor-fingerprints.md)。两图各 34 个真材点全二阶复核；另时刻五图独立统一外法后，原双序统计得以复现。
