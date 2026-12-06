@@ -1,0 +1,14 @@
+{
+  "name": "read-60-M9-thinner-affine-wall-and-measured-signed-flanks",
+  "script": "read_a60_M9_original_affine_thin_wall_and_measured_signed_flanks_4f20805d.py",
+  "args": [
+    "--registration",
+    "parameters/read_a60_M9_original_affine_thin_wall_and_measured_signed_flanks_4f20805d.json",
+    "--sha256",
+    "f37a5ac60cf658250548aff66d9e4d12c8f196cd2c6656212b08256321e89781",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

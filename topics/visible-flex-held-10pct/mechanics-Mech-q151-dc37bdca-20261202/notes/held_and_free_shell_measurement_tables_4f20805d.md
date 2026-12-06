@@ -193,3 +193,24 @@ H150五厚的25个半幅场均已在同场两源驻定。.1 mm由2985增至3009�
 三条首程新增13个控制。.6 mm软指同步去至110°，在90°每指5.962824 N，合矩绝对峰仍在70°，为+.160957 N·m。.8 mm固定指距、下极自由去至65°，每指20.71916 N，合矩绝对峰在60°，为+.518117 N·m。.2 mm软指同步去至80°，开口力峰在65°，为每指.380374 N，合矩峰仍在55°，为+.007202 N·m。[三个前缀及未受理的下一控制](../results/source_receipts/contact_H020_H060_H080_three_measured_grip_paths_and_13_load_extensions_4f20805d.json)
 
 .6 mm软指同步去90°的二阶投影幅比为.340328，赤道半径的二阶幅比为.340473。最优方位为−89.999814°（模180°），最佳族和规定−90°族的位置RMS均为2.540613 mm。48×512网格的中／外／内应变绝峰为.040892%／.685261%／.668794%。[90°受持实场与双源读数](../results/source_receipts/contact_H020_H060_H080_three_measured_grip_paths_and_13_load_extensions_4f20805d.json)
+
+
+## 全圈与关键窗口的逐级比较
+
+**松手。** .2 mm固定／自由返零后松腰或松极均回自然形。 .6 mm软指在去270°或返90°松腰回A；松极时每指5.963 N的持态失稳，沿负模态脱指回A。 .8 mm软指同步从45°、90°松腰均回复自然瓣幅且632维谱正；90°松极后双指力为零并有六个刚体零模，45°松极后仍有微弱接触、局部谱未分辨。该同步支70°–90°以2.5°实步复核，开口力、幅比及三面应变极值相邻差均小于.0003%。全圈37组实控半转对照中，幅比、膜弯能与三面源点峰相同，换指后开口力、合矩最大绝差分别为5.34×10⁻¹² N、1.30×10⁻¹³ N·m。[松手终态、细步与半转原场](held_and_free_shell_measurement_tables_4f20805d.md#受持角窗的分项读数)
+
+.6 mm固定／自由从A去80°时两指为8.36691／8.36690 N，上矩+.12879 N·m；这17点的上矩峰在60°，为+.21096 N·m。去45°松腰后幅比1.000000104、4125维谱正；松极后幅比1.00001843、4131维谱未分辨。.4 mm固定／自由已从A去至95°。每指力峰仍在70°（2.88570 N），上矩峰在60°（+.0609870 N·m）。85°和95°的上矩分别为+.020357和−.020357 N·m。[三点原场](../results/source_receipts/contact_H040_fixed_free_three_actual_controls_through_95_4f20805d.json)
+
+60°井、鞍与折点固定原弦系数.1682177821。M9双源折点在厚.002537559 mm、幅7.496610 mm，增厚1%时反力谷底为+.01992至+.02088 µN。M11在厚.001908991 mm接得井幅8.49188 mm；对M9，膜能、幅刚度、外面峰分别差18.76%、19.54%、2.499%，其余五项过2%。M11双源折点的厚度见上表；其总能、弯能及内面峰的相邻差过2%，膜能、中面与外面峰差6.933%、6.917%、4.193%。M11鞍与M9薄侧待核。放开原弦后的稳定性超出此弦曲率的数值分辨率。[60°相邻折点及30°鞍侧两截面](../results/source_receipts/a60_M11_measured_affine_fold_and_a30_M11_two_saddle_sections_4f20805d.json) [实井与未完鞍](../results/source_receipts/a60_M11_measured_affine_minimum_and_current_saddle_section_4f20805d.json) · [固定弦的适用范围](held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
+
+**H150其余四种厚度。** 原五角各25点均接至双源零端。.1 mm、0°与45°曾有13个定幅场通过两积分源78/78项比较，原空间至3045坐标仅35/78项过。零角其中十个场补测3009中间级，3009→3045坐标的三能、三面峰60/60项过，最大差.1973%。0°末两控与45°零端六项也已通过。[零角十点三层比较](../results/source_receipts/H010_fixed_zero_ten_measured_material_controls_at_three_displacement_levels_4f20805d.json) 90°零端校正两步后，两源及位移空间的三能三峰各6/6过。[90°零端及五选控](../results/source_receipts/H010_fixed90_actual_zero_endpoint_and_five_saved_material_fields_4f20805d.json) 30°半幅谷两个邻点在3009→3045坐标的六主量12/12过。.2 mm零角最后两控的16个非零工程量均过。30°满幅场的三能、三面峰均过，共轭相位反力和扭矩的空间差各2.899%。第11控制只余中面峰差5.596%，第13控制非零项全过。[各控制的原值与误差](held_and_free_shell_measurement_tables_4f20805d.md#定幅端点及半幅窗)
+
+**D150、.6 mm。** 每条路径25点，原 $C_0=7.422534$ mm，五支接至.04330798 J的零端。0°减幅升能，30°半幅谷.03368850 J，45°、60°、90°减幅降能。五角半幅在同场两源60项全过，2985→3009坐标的材料加密49/60项过，0°、90°应变峰差2.145%、2.438%。在这两个半幅场各再加入36个材料方向后，同场两源与相邻位移空间分别24/24项通过。[两角逐量对照](../results/source_receipts/D150_zero_and_ninety_half_fields_in_the_measured_3045_material_space_4f20805d.json) 非零四方位满幅场已分别在3045坐标内驻定。三能三峰跨源24/24、相邻材料空间22/24项过，30°及60°中面峰仍差5.285%、2.683%。[四个满幅场](../results/source_receipts/D150_four_measured_full_amplitude_material_fields_at_30_45_60_90_degrees_4f20805d.json) 内部鞍垒尚待核。
+
+90°、.00218 mm的M13实井鞍，G5下鞍减井的膜能为+9.40020×10⁻¹⁰ J，弯能为−8.81265×10⁻¹⁰ J，净垒5.87552×10⁻¹¹ J，占同厚规定族弯垒.725938%。两积分规则的净垒相对差7.46×10⁻⁸。本厚度的局部导数 $\mathrm dR/\mathrm d\ln h=-.232285$。在M15新增780个方向上，井、鞍嵌入场的G5余力二范数为3.6323／2.2850×10⁻⁵，M15重平衡净垒待核。M13再减薄3%至.0021146 mm，已从同支中场接到井（幅8.028446 mm），鞍侧G5完成537/556块，此厚度尚无可用于跨厚比较的净垒。[第二厚度的实井与鞍侧原场](../results/source_receipts/a30_M11_measured_fold_and_a90_M13_second_thickness_minimum_and_saddle_source_4f20805d.json) [新增方向的实测功](../results/source_receipts/a90_M15_measured_780_directions_at_the_two_actual_M13_roots_4f20805d.json) [有限厚度的分能与归一化](../results/source_receipts/a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.json)
+
+在2.5°原路径的力矩峰，H150／.1、.2、.4、.8 mm依次为去20°、去160°、去160°、返20°，D150／.6 mm为返20°。五场增36方向后无需校正，两源与位移空间九量各45/45过2%。 .1 mm去5°的W2场与3010坐标加弦场九项均过，膜能、中面峰差.4682%、.00832%；从原F5至加弦场膜能曾差4.627%。去30°固定方位的3728维切线谱正，撤去方位时相位反力+.03892787 N；原3009至联合空间的膜能、内面峰仍差5.764%、4.110%。[五个峰矩、去5°及30°逐量比较](held_and_free_shell_measurement_tables_4f20805d.md#自由方位循环与空间比较)
+
+将材料相位间距从5°减至2.5°，去程5°、10°、15°、20°各点的九项同控响应在两种积分下都相差<2%，最大.03089%。[首点](../results/source_receipts/H060_first5_measured_F2p5_stationary_response_4f20805d.json) · [另三点](../results/source_receipts/H060_outgoing_10_15_20_resolved_material_responses_4f20805d.json)
+
+0.4 mm软指同步在85°、90°、95°的每指开口分别为2.24060、2.24737、2.24060 N；上下合矩依次为+.0215650、+8.90×10⁻⁹、−.0215650 N·m。0.6 mm软指、下极自由续至110°，每指5.32473 N、合矩−.1609546 N·m，幅比1.000849。该支的开力和合矩绝对峰仍在90°／70°。0.8 mm固定指距、两极同步续至125°，开力峰仍在105°，去120°上／下／合矩绝对峰为.273832／.244302／.518134 N·m。[原三条路径、前驱与终场](../results/source_receipts/contact_H040_H060_H080_three_actual_249_chronological_extensions_4f20805d.json) · [16工况539个实控及各自峰位](../results/source_receipts/sixteen_grip_load_bounds_with_actual_539_controls_4f20805d.json)

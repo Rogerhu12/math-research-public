@@ -1,0 +1,51 @@
+{
+  "schema": "sixteen_grip_load_bounds_with_actual_539_controls_4f20805d",
+  "previous_total": 528,
+  "measured_total": 539,
+  "histories": [
+    {
+      "key": "H040_soft_sync",
+      "case": "0.4/compliant/synchronous"
+    },
+    {
+      "key": "H060_soft_free",
+      "case": "0.6/compliant/free_yaw"
+    },
+    {
+      "key": "H080_fixed_sync",
+      "case": "0.8/fixed/synchronous"
+    }
+  ],
+  "sources": {
+    "prior": {
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_528_controls_4f20805d.json",
+      "ref": "42b6caeb2e493e68d88ee0a3e6ca8026e3ba5409",
+      "bytes": 37027,
+      "sha256": "4c56c76a814564dec5bd6ce55402b5ac80b6505eebb27a4b2f1beb41d0d64c7d"
+    },
+    "formal": {
+      "path": "results/source_receipts/contact_H040_H060_H080_three_actual_249_chronological_extensions_4f20805d.json",
+      "ref": "e5ece994c1f82ae97353e2fc72aa29b34c7b9a84",
+      "bytes": 42913,
+      "sha256": "4131e3a5037ca07b32f6a8dfe292ae9e2add41411843fbe468350f28680a2d9c"
+    },
+    "H040_soft_sync": {
+      "path": "results/runs/47644373007/extension-1-read-three-actual-249-held-paths-and-original-stops/output/H040_soft_sync_signed_path.json",
+      "ref": "6f8a33a1fcbbe9b7990f73a7febe7f9b6fb1093a",
+      "bytes": 15881,
+      "sha256": "3d4e4cd2e24c0f6887ab1b7a9998664b0f04a1bfb59bc2c2113aef956fdbb7f3"
+    },
+    "H060_soft_free": {
+      "path": "results/runs/47644373007/extension-1-read-three-actual-249-held-paths-and-original-stops/output/H060_soft_free_signed_path.json",
+      "ref": "6f8a33a1fcbbe9b7990f73a7febe7f9b6fb1093a",
+      "bytes": 10420,
+      "sha256": "49936ae7a68528f9fb000bae92962cda5e94c7679870919067756cde358afb9f"
+    },
+    "H080_fixed_sync": {
+      "path": "results/runs/47644373007/extension-1-read-three-actual-249-held-paths-and-original-stops/output/H080_fixed_sync_signed_path.json",
+      "ref": "6f8a33a1fcbbe9b7990f73a7febe7f9b6fb1093a",
+      "bytes": 12342,
+      "sha256": "b10563bd7f2c6168ca1a4a8d2f6a90df7575d2cd24a29c13eaa4326371ffebfb"
+    }
+  }
+}

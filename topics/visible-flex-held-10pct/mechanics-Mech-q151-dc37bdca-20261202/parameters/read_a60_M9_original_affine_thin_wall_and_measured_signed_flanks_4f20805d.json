@@ -1,0 +1,35 @@
+{
+  "run_id": 47615121425,
+  "job_id": 145973411075,
+  "source_commit": "36f9c3625126a901552da587bc98bfba64c6f2a0",
+  "case": "a60-M9-original-affine-099-wall-from-measured-two-source-fold",
+  "archive_id": 15985048748,
+  "archive_name": "q151-extension-47615121425-1-a60-M9-original-affine-099-wall-from-measured-two-source-fold",
+  "archive_bytes": 2110123323,
+  "archive_sha256": "d3c0b42949bbbd29ab8912db8031125215a673092e7ce2708bd86483f29e986c",
+  "producer_script": "fold_a60_original_affine_neighbor_walls_from_measured_local_center_4f20805d.py",
+  "producer_request": [
+    "parameters/fold_a60_M9_actual_affine_099_neighbor_wall_4f20805d.json",
+    "972f84e686dc7a29f4c800955b41e5e4b27079ab27b5bd73afb58f9eedfcb137"
+  ],
+  "producer_job": [
+    "parameters/fold_a60_M9_actual_affine_099_neighbor_wall_4f20805d_job.json",
+    "10601e6c7b60d83c7088036d4f179801e3ba7f5f94cc113033e920fa2431d1a4"
+  ],
+  "classification_source": [
+    "scripts/fold_a45_fixed_wall_reaction_minimum_and_flanks_4f20805d.py",
+    "18d95841a07b7152a84a2a8ff6fa89825eb368697812699ce60c78d733b085ae"
+  ],
+  "comparison_source": [
+    "scripts/fold_a90_joint_h00218_adaptive_sections_4f20805d.py",
+    "181eccce3a99d36a514d70cb03c75d366a936e80ec9fe777dd8c73b3ed88adca"
+  ],
+  "operators": {
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+    "scripts/receive_a90_actual_positive_neighbor_wall_archive_4f20805d.py": "a80394c1b2f99f77209658ec4c717991c34ccf1b68aa09a3455468bb3cce0fd9",
+    "scripts/fold_a45_fixed_wall_reaction_minimum_and_flanks_4f20805d.py": "18d95841a07b7152a84a2a8ff6fa89825eb368697812699ce60c78d733b085ae",
+    "scripts/fold_a90_joint_h00218_adaptive_sections_4f20805d.py": "181eccce3a99d36a514d70cb03c75d366a936e80ec9fe777dd8c73b3ed88adca",
+    "scripts/read_a60_M9_original_affine_thin_wall_and_measured_signed_flanks_4f20805d.py": "4fab7a8f2d7556493b8b4b401365318c43ed54ee927ce19cce6a41a8e1c09e03",
+    "scripts/fold_a60_original_affine_neighbor_walls_from_measured_local_center_4f20805d.py": "58115a1fadf7da1dec419d88d37695ba4742b1de8dd116336b59242a40f2e183"
+  }
+}
