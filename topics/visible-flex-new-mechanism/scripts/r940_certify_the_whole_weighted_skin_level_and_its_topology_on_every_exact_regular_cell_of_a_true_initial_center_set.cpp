@@ -39,6 +39,8 @@ int main(int argc,char** argv){
     if(argc<3||argc>4)throw std::runtime_error("expected sites.bin, result.json and optional small-radius-cells.tsv");
     std::ofstream detail;if(argc==4){detail.open(argv[3]);detail<<std::setprecision(17);}
     long small=0;const Q cutoff=Q(99)*99/10000;
+    std::array<Q,5> eps={Q(1)/400000,Q(1)/100000,Q(3)/100000,Q(1)/20000,Q(1)/10000};
+    std::array<Q,5> slabmin={Q(10000),Q(10000),Q(10000),Q(10000),Q(10000)};
     std::ifstream in(argv[1],std::ios::binary);double v[4];
     std::vector<W> input;
     while(in.read(reinterpret_cast<char*>(v),sizeof(v)))input.emplace_back(P(Q(v[0]),Q(v[1]),Q(v[2])),2*Q(v[3])*Q(v[3]));
@@ -73,6 +75,11 @@ int main(int argc,char** argv){
         }
         Q low=std::max(zmin-k,alpha),high=w[key[0]].weight();
         for(int j=1;j<n;++j)high=std::max(high,w[key[j]].weight());
+        Q cmax=k+high,dualmin=alpha-k;
+        for(size_t j=0;j<eps.size();++j){
+            Q c2=std::max(zmin,alpha+k-4*eps[j]),v2=std::max(dualmin,zmin-2*k);
+            if(c2<=cmax&&(r.infinite||v2<=r.maxco-k))slabmin[j]=std::min(slabmin[j],(c2+v2)/4);
+        }
         if(!r.infinite)high=std::min(high,r.maxco);
         if(low<=high){
             Q val=low/2;radius(n-1,key,val);
@@ -128,7 +135,8 @@ int main(int argc,char** argv){
        <<",\"zero_alpha_faces\":"<<jsonarray(active)<<",\"betti\":["<<b0<<","<<b1<<","<<b2<<"]"
        <<",\"min_radius_squared_bounds\":["<<bounds.first<<","<<bounds.second<<"],\"winner_dimension\":"<<bestdim
        <<",\"sub_99_radius_faces_written\":"<<small<<",\"winner_vertex_ids\":"<<jsonarray(winner)<<",\"pass_9855\":"<<(best>=target*target)
-       <<",\"pass_9900\":"<<p99<<",\"pass_unit\":"<<(best>=Q(1))<<"}";
+       <<",\"pass_9900\":"<<p99<<",\"pass_unit\":"<<(best>=Q(1))<<",\"positive_slabs\":[";
+    for(size_t j=0;j<eps.size();++j){auto b=CGAL::to_interval(slabmin[j]);out<<(j?",":"")<<"["<<CGAL::to_double(eps[j])<<","<<b.first<<","<<b.second<<"]";}out<<"]}";
     std::cerr<<"EXACT_LEVEL "<<input.size()<<" sites, Betti "<<b0<<" "<<b1<<" "<<b2
        <<", entire radius squared in ["<<std::setprecision(17)<<bounds.first<<","<<bounds.second<<"]\n";
 }
