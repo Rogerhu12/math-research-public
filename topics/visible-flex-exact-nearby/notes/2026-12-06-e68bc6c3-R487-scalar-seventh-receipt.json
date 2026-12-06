@@ -1,15 +1,15 @@
 {
-  "status": "floating design and full angular-polynomial observations at sampled radii; no exact solution or continuous interval certificate",
-  "parentStateCommit": "8855d553a7a9e1ab9b0d45b874c1e753728cecd7",
-  "inputReplayCommit": "a2a728c05b5b2d4edca0413458aaf2beb98c8c0e",
-  "script": "2026-12-06-e68bc6c3-R487-scalar-adaptive-refinement-and-step.mjs",
+  "status": "running; numerical only",
   "nodeVersion": "v24.22.3",
-  "runId": "47627920384",
-  "runAttempt": "1",
-  "splitPanels": 155,
-  "maxInterpolation": 0.0005162785414984935,
-  "originalNodes": 1923,
-  "refinedNodes": 2244,
+  "checkpoint": {
+    "stage": "degree 64 iteration 0",
+    "nodeCount": 2244,
+    "degree": 64,
+    "eta": -5.73927883091926e-8,
+    "lambdaKW": 1.5584771867360531e-9,
+    "stateSha256": "adf92b4025f3889efea8b102c1396910bb616c8526c89228df4b5dd71a5ebd83",
+    "timesSha256": "2a464bf00320ba650b228cb82232d7d91e8e600d0b776c716d9a8a7b341b1ea6"
+  },
   "reports": [
     {
       "degree": 46,
@@ -165,7 +165,38 @@
         "cacheHits": 12,
         "lowJacCalls": 6
       }
+    },
+    {
+      "degree": 64,
+      "iteration": 0,
+      "before": {
+        "error": 3.4610758186580275e-9,
+        "minW": 0.6514907823082051,
+        "maxD": -0.4636297007730344,
+        "lambda": 1.5562741254808414e-9,
+        "northMeanResidual": 6.776263578034403e-21,
+        "gauge": 0,
+        "amplitude": 0.11684735196900431
+      },
+      "attempts": [
+        {
+          "scale": 1,
+          "error": 5.7964754148165694e-11,
+          "minW": 0.6514907868263053,
+          "maxD": -0.4636297188317116,
+          "lambda": 1.5584771867360531e-9,
+          "northMeanResidual": 2.0328790734103208e-20,
+          "gauge": 0,
+          "amplitude": 0.11684735196900431
+        }
+      ],
+      "accepted": true,
+      "etaStep": -6.235734136297152e-12,
+      "lambdaStep": 2.2030612552115917e-12,
+      "pivot": 0.000016106961761659568,
+      "borderDet": -2716273.9304603254
     }
   ],
-  "elapsedSeconds": 61.303
+  "runId": "47627920384",
+  "runAttempt": "1"
 }
