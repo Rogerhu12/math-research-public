@@ -1,0 +1,49 @@
+name: New noncircular outer shells and wider complete throats with two exchanged straight lengths
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-change-the-whole-eccentric-shell-and-its-two-area-exchanging-sleeves.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: directed-diagonal-material-routes-to-the-original-three-hard-witnesses
+          run-id: 47608486865
+          github-token: ${{ github.token }}
+          path: previous
+      - name: Restore the original moving equations and the newly changed static exterior
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/ea7f808d6d117df6cac70e1ea7c794b946fdafd7/topics/visible-flex-new-mechanism/scripts/r940_match_the_inward_critical_slope_collar_across_a_real_nonaxisymmetric_elbow_to_the_regular_modes_of_a_complete_curved_nose.py" -o closed.py
+          test "$(git hash-object closed.py)" = "0088903a68cda17e313c760048a7acd26468bf70"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/a0488c5a3c86ffac5bce8230785924a73183bad9/topics/visible-flex-new-mechanism/scripts/r940_select_a_physically_inclined_end_of_a_closed_eccentric_elbow_against_registered_paths_and_the_joint_whole_tube_moment.py" -o inclined.py
+          test "$(git hash-object inclined.py)" = "c59095b7914081b277f834d88670938f6fa7dcf9"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/83d1f9796d9f5fe1773098f20562eee9e74bd4d1/topics/visible-flex-new-mechanism/scripts/r940_resolve_the_full_registered_hard_mark_width_only_after_every_saved_inward_collar_path_has_passed.py" -o marks.py
+          test "$(git hash-object marks.py)" = "6d8020238a2d5d4e7e6510f178224dcb5b0a373a"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/e1a3d5829ef4432e603fcfb5e7782d0f2a8164e7/topics/visible-flex-new-mechanism/scripts/r940_change_the_true_throat_width_and_the_eccentric_convex_outer_shell_while_exchanging_both_straight_pipe_lengths_at_constant_area.py" -o wide.py
+          test "$(git hash-object wide.py)" = "7cc5a980be6aed208aba53fc3aa5376c56c1b7bd"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/d5e6fcbe47f750215f1eb6004c2156bb2d69555b/topics/visible-flex-new-mechanism/computations/noncircular-shell-wider-throat-and-two-reciprocal-straight-sleeves-20261206.json" -o inputs.json
+          test "$(git hash-object inputs.json)" = "e22eaba9386d995b971a88d8d32c94a21b1459c1"
+          python -m py_compile *.py
+          python -m pip install --disable-pip-version-check numpy scipy python-flint
+      - name: Carry the actual hard markers and evaluate distinct two-ended operators
+        run: python -u wide.py inputs.json previous results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: new-closed-eccentric-elliptical-shells-wide-throats-and-area-preserving-lengths
+          path: results
+          if-no-files-found: warn
+          retention-days: 45
