@@ -1,128 +1,28 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "306: the original local grip-source checks and two repaired neighboring controls; finite physical release of the existing a60 chord at its three measured fields; receive two completed original numerical documents.",
+  "purpose": "307: read and conditionally resume the retained H060 fixed-free 80-degree material tiles; compare the actual 90-degree same-thickness pair in the next complete angular space.",
   "jobs": [
     {
-      "name": "read-completed-H010-free30-3999-and-H080-fixed-free50-originals",
-      "script": "publish_completed_3999_and_out50_original_material_documents_4f20805d.py",
+      "name": "H060-80-read-measured-8192-correction-and-resume-its-unfinished-source-tiles",
+      "script": "contact_H060_fixed_free80_actual_8192_correction_and_remaining_material_tiles_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/publish_completed_3999_and_out50_original_material_documents_4f20805d.json",
-        "--plan-sha256",
-        "ff5d820b50e5c985456f9bc71f058bcfb8f3eb665e54efe0a096f82294ca350a",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "H040-fixed-free75-actual-material-4-8-comparisons",
-      "script": "contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/H040_fixed_free75_positive_material_subdomains_at_the_measured_field_4f20805d.json",
-        "--plan-sha256",
-        "312c1f63e711209165bb462218995b6c4644a5f469335a5ccf79fe5ec7e2094d",
+        "--request",
+        "{task}/parameters/contact_H060_fixed_free80_actual_8192_correction_and_remaining_material_tiles_4f20805d.json",
+        "--request-sha",
+        "cdfdcb302bc4cb16aced61362405fd519b2ba61cf180063051d3f909805ae634",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--tile-rings",
-        "4",
         "--minutes",
         "270"
       ]
     },
     {
-      "name": "H040-fixed-sync-return105-actual-material-4-8-correction",
-      "script": "contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/H040_fixed_sync_return105_positive_material_subdomains_at_the_measured_field_4f20805d.json",
-        "--plan-sha256",
-        "53c38d45c3220c0c1606a21b10e2e65da9d6addb755a0414d886618e04164f33",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "H080-soft-sync-out90-actual-material-4-8-comparisons",
-      "script": "contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/H080_soft_sync_out90_positive_material_subdomains_at_the_measured_field_4f20805d.json",
-        "--plan-sha256",
-        "ee3e43d05e596284395d42a6461b7a1d8f04d229e8d05c968db87dd7ee109171",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "H020-fixed-sync-outgoing-275-from-measured-270",
-      "script": "contact_H020_fixed_sync_neighbour_from_the_measured_270_degree_field_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H020_fixed_sync_outgoing_275_from_actual_270_4f20805d.json",
-        "--plan-sha256",
-        "b806db0df7ae9a4ce129c8dffcd3cd54160d7dde68cb26bbfa86bdc9422360eb",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4"
-      ]
-    },
-    {
-      "name": "H020-fixed-sync-local-unloading-265-from-measured-270",
-      "script": "contact_H020_fixed_sync_neighbour_from_the_measured_270_degree_field_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H020_fixed_sync_local_unloading_265_from_actual_270_4f20805d.json",
-        "--plan-sha256",
-        "a40fd465603322aa21557555808fdde95f14cfd4d90f0b2c5c9279102cfb57b7",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4"
-      ]
-    },
-    {
-      "name": "a60-M11-actual-finite-free-chord-fold-from-its-measured-eight-row-field",
-      "script": "fold_a60_M11_equilibrium_after_a_finite_release_of_the_original_chord_4f20805d.py",
+      "name": "a90-K65-M17-connected-endpoints-from-the-measured-M15-pair-at-h00218",
+      "script": "fold_a90_M17_connected_roots_at_the_measured_M15_pair_thickness_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -131,45 +31,9 @@
         "--out",
         "{out}",
         "--request",
-        "parameters/fold_a60_M11_actual_finite_free_chord_fold_4f20805d.json",
+        "parameters/fold_a90_M17_connected_roots_at_the_measured_M15_pair_thickness_4f20805d.json",
         "--request-sha",
-        "6bcec12848ad4c71d68c4adefaf15ff0398767623f2adcd5c0ec06e7d6772766",
-        "--minutes",
-        "265"
-      ]
-    },
-    {
-      "name": "a60-M11-actual-finite-free-chord-minimum-from-its-measured-eight-row-field",
-      "script": "fold_a60_M11_equilibrium_after_a_finite_release_of_the_original_chord_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_a60_M11_actual_finite_free_chord_minimum_4f20805d.json",
-        "--request-sha",
-        "c4f9fd18b4495890c92dc95d18f36c804689962ae870e60ce51c82b2577ccff8",
-        "--minutes",
-        "265"
-      ]
-    },
-    {
-      "name": "a60-M11-actual-finite-free-chord-saddle-from-its-measured-eight-row-field",
-      "script": "fold_a60_M11_equilibrium_after_a_finite_release_of_the_original_chord_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_a60_M11_actual_finite_free_chord_saddle_4f20805d.json",
-        "--request-sha",
-        "07064e01c150fd3604ac627740526c77d58ec7acea9ad4031eced32d19353ad4",
+        "aac0fd2db21a53cf6a3527b0022596fd73b8e1f9edac9ccc18b935f677fc9941",
         "--minutes",
         "265"
       ]

@@ -1,0 +1,161 @@
+{
+  "schema": "q151-source-bound-engineering-launch-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 307,
+  "previous_execution": {
+    "run": 47717105722,
+    "source_commit": "4f10b2a19efdf7b305a74f2693211977883e549d"
+  },
+  "rule_round": 88,
+  "held_controls": 595,
+  "additional_fixed_controls_closed": 21,
+  "additional_primary_quantities_closed": 126,
+  "source_files": [
+    {
+      "path": "scripts/contact_H060_fixed_free80_actual_8192_correction_and_remaining_material_tiles_4f20805d.py",
+      "bytes": 11938,
+      "sha256": "e82798d5513bb7066bba5ead542c95dd91e9f53fa507d3846ad64d59b8790082",
+      "git_blob": "1472b228407845aca9d0857657fab9ab089a9ce9",
+      "source_commit": "a3d13ed91c8bb3e9db6bb792f804c9ce90caaf1a"
+    },
+    {
+      "path": "parameters/contact_H060_fixed_free80_actual_8192_correction_and_remaining_material_tiles_4f20805d.json",
+      "bytes": 1183,
+      "sha256": "cdfdcb302bc4cb16aced61362405fd519b2ba61cf180063051d3f909805ae634",
+      "git_blob": "b80c77f3b5dcb10d56e5c0d98bd33adde2b659cb",
+      "source_commit": "a3d13ed91c8bb3e9db6bb792f804c9ce90caaf1a"
+    },
+    {
+      "path": "parameters/contact_H060_fixed_free80_actual_8192_correction_and_remaining_material_tiles_4f20805d_job.json",
+      "bytes": 557,
+      "sha256": "d74bc9d2cb36ebf28ecc39edd67970de97fade6c49dd579dafd3ea253ba857ed",
+      "git_blob": "01a17d823438f572050de5777ec08e03a5ab6a9b",
+      "source_commit": "a3d13ed91c8bb3e9db6bb792f804c9ce90caaf1a"
+    },
+    {
+      "path": "scripts/fold_a90_M17_material_frame_and_deformed_angular_border_4f20805d.py",
+      "bytes": 7200,
+      "sha256": "4735000c0c3dff0152f9ba6bee2d2d3a6b974a43371cf133e2f1346255c45937",
+      "git_blob": "24ddbfb06a3b1c6263780eec702e1caa28f56540",
+      "source_commit": "3cb607450a493befb14630f5bc3816e4446f4254"
+    },
+    {
+      "path": "scripts/fold_a90_M17_connected_roots_at_the_measured_M15_pair_thickness_4f20805d.py",
+      "bytes": 11372,
+      "sha256": "a7945d5a7d4f670be43a6293f63fb6f35172800ca802e20ac8dd5bd67511edb9",
+      "git_blob": "8b5400b6b6d0c31aa8e2780f1e2c862ca67a4f66",
+      "source_commit": "3cb607450a493befb14630f5bc3816e4446f4254"
+    },
+    {
+      "path": "parameters/fold_a90_M17_connected_roots_at_the_measured_M15_pair_thickness_4f20805d.json",
+      "bytes": 1362,
+      "sha256": "aac0fd2db21a53cf6a3527b0022596fd73b8e1f9edac9ccc18b935f677fc9941",
+      "git_blob": "ffb4de86c27de653ff4c31a80b356f7f66a0234f",
+      "source_commit": "3cb607450a493befb14630f5bc3816e4446f4254"
+    },
+    {
+      "path": "parameters/fold_a90_M17_connected_roots_at_the_measured_M15_pair_thickness_4f20805d_job.json",
+      "bytes": 514,
+      "sha256": "2d236d4046c510ab8309d92e8fbed7b5289655c9db96ae441091894a7c6c2191",
+      "git_blob": "78641ecef37540ce8d94fd81119b9df8117ae7c8",
+      "source_commit": "3cb607450a493befb14630f5bc3816e4446f4254"
+    },
+    {
+      "path": "RUN_LOG.md",
+      "bytes": 37677,
+      "sha256": "85e1f7c74fe8cd0b6ea248d879a52bb023c5b32a5134398c6431a9a3f15aa1a3",
+      "git_blob": "055887bf312acb8a8c41dd55a01c57417b5e92ca",
+      "source_commit": "695c6ae8c6050c910c22d60b0a1905392b823a3d"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 40917,
+      "sha256": "c1ab30b850384612a71eb2113431f4c1019b73cea26b35f5b507db238030867c",
+      "git_blob": "6c89a2b554e82981244fa7dcc567754ba8b0d606",
+      "source_commit": "695c6ae8c6050c910c22d60b0a1905392b823a3d"
+    }
+  ],
+  "execution": {
+    "master": {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "bytes": 1471,
+      "sha256": "eece678c22670dd805cead750aaf0be0914008ef0e83490347dbdc2373f7b588",
+      "git_blob": "136e2114155d869b0b1b583adc5b2e3cc4f19710",
+      "source_commit": "695c6ae8c6050c910c22d60b0a1905392b823a3d"
+    },
+    "jobs": [
+      "H060-80-read-measured-8192-correction-and-resume-its-unfinished-source-tiles",
+      "a90-K65-M17-connected-endpoints-from-the-measured-M15-pair-at-h00218"
+    ],
+    "existing_case_name_limit": 80
+  },
+  "original_held_source": {
+    "archive": {
+      "run_id": 47687488868,
+      "job_id": 146202253066,
+      "source_commit": "177e2b3396a6dcb0d84cc879b0427b2c32982cec",
+      "archive_id": 16016016195,
+      "archive_name": "q151-extension-47687488868-1-H060-fixed-free80-correct-signed-8192-force-with-4096-secants",
+      "archive_bytes": 5821428,
+      "archive_sha256": "10b4417fc55e5d9b98f3aafe45f1e86e6b94c54746ac9b4b39cf452fd8165849"
+    },
+    "actual_job_step7_finished_utc": "2026-12-06T23:33:00Z",
+    "actual_archive_saved_utc": "2026-12-06T23:33:01Z",
+    "actual_small_publication_finished_utc": "2026-12-06T23:33:03Z",
+    "actual_step7_conclusion": "failure",
+    "actual_small_publication_conclusion": "failure",
+    "scope": "First read the original numerical stop and field. Continue only if the real record is a TimeoutError with saved incomplete original material tiles.",
+    "physical_shell_coordinates": 4203,
+    "allowed_section_directions": 4197,
+    "new_path_controls": 0
+  },
+  "same_thickness_space_check": {
+    "degree": 90,
+    "h_mm": 0.00218,
+    "old_physical": 6084,
+    "new_physical": 6864,
+    "old_section": 6076,
+    "new_section": 6856,
+    "added_coordinates": 780,
+    "added_complete_angular_orders": [
+      16,
+      17
+    ],
+    "actual_prior_pair": {
+      "path": "results/runs/47714984157/extension-1-read-completed-M15-pair-and-a60-saddle-original-numerical-documents/output/a90_M15/actual_M15_roles_and_net_barrier.json",
+      "bytes": 13411,
+      "sha256": "0570b5824dacb90bd8131f52411026112d6cd18a367042b2c574e5b9df8f6a46",
+      "git_blob": "35af396f2aca813ffa977114def340639cd4a952",
+      "source_commit": "a834da3ab8a1a0b9db8424df1d28037d3adea095"
+    },
+    "old_barrier_J": 6.005193617756817e-11,
+    "old_barrier_adjacent_relative": 0.02159283289920403,
+    "old_well_midstrain_adjacent_relative": 0.07486631632689052,
+    "reason": "The actual net barrier and the well membrane-strain peak fail the existing two-percent adjacent-space rule; endpoint total energies do not replace that rule.",
+    "new_actual_barrier_J": null,
+    "new_source_integrations": "Only the missing full angular-space actions and actual re-equilibration; retained original M15 matrices and material source blocks are recovered from their original archives."
+  },
+  "numerical_limits": {
+    "stationarity": 0.00002,
+    "adjacent_relative": 0.02,
+    "old_accepted_equilibria_reused": true,
+    "job_completion_is_not_numerical_acceptance": true
+  },
+  "protections": {
+    "report_original_prefix_bytes": 60820,
+    "report_original_tail_bytes": 4754,
+    "current_images": 23,
+    "ordinary_text_byte_limit": 100000,
+    "engineering_current_tree_byte_limit": 200000000,
+    "topic_readme_queue_and_research_sessions_untouched": true
+  },
+  "rule_refresh": {
+    "public_completed_utc": "2026-12-06T23:09:05.389888+00:00",
+    "private_completed_utc": "2026-12-06T23:09:08.567783+00:00",
+    "public_root_unchanged": true,
+    "public_topic_unchanged": true,
+    "private_root_unchanged": true,
+    "R89_requested_by_sole_owner_utc": "2026-12-06T23:34:00Z",
+    "R89_actual_pull_receipt_pending": true
+  }
+}
