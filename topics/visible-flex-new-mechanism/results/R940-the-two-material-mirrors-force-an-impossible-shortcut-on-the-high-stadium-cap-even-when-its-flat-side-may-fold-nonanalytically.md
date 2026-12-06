@@ -1,0 +1,67 @@
+# The two material mirrors force a shortcut on the high stadium cap
+
+Keep the original fixed metric of the complete charged stadium sphere, its prescribed moving hard belt, and the terminal phase $.95$. On each of the three coaxial references below there is no exact $C^2$ completion preserving both vertical material mirrors and their prescribed spatial mirrors throughout the movie. The flat face may contain extra nonanalytic regions. The two circular normal curvatures on the axial meridians are allowed to vanish. The first case needs the mirror assumption only at the terminal frame.
+
+| Reference | Hard saddle parameter | First edge of the flat side | Transverse cylinder radius |
+| --- | ---: | ---: | ---: |
+| Original high cap | .04 | 1.10 | 3.61 |
+| First stronger return | .18 | 1.34 | 3.72 |
+| Second stronger return | .20 | 1.34 | 3.72 |
+
+The $.18$ geometry has a true closed normal radius $.95$ and satisfies both visible-motion requirements. The result concerns filling its fixed metric with the specified symmetries. It does not reject that geometry as a geometric reference. The particular $.20$ physical return also has an independently established focal failure. [Original hard belt](R940-a-complete-periodic-belt-of-constant-negative-curvature-carries-a-large-marked-and-unmarked-motion-between-two-opposed-stadium-axes.md) · [Stronger return and directed curvature](R940-weighted-angular-derivatives-continue-the-whole-stadium-cauchy-belt-until-an-explicit-amplitude-bound.md)
+
+## A short original path for every pair of upper-edge marks
+
+In the $xz$ plane the initial stadium has horizontal and vertical semiaxes $A=1+22\prod_{k=3,5,\ldots,65}(k-1)/k$ and $b=1+22/65$. Denote its inner parallel at radial distance $R=.996$ by $\xi$, and its outward normal by $O$. The original flat material side has coordinates $(s,v)$, metric $ds^2+dv^2$ and width
+$$
+W(s)=\sqrt{B^2(1-\epsilon)-\xi_x(s)^2}-y_{\rm rim},\qquad \epsilon=10^{-5}.
+$$
+It is a genuine positive-width periodic strip and includes $0<v<\min W$. On $0<s<P/4$, $\xi_x$ increases strictly from zero to $A-R$. On the two opposite weak axes $s=0,P/2$ one has $\xi_x=0$.
+
+For $0\le l\le P/4$, the two upper edges $s=l,P/2-l$ have the same $x$ coordinate in the original cap. Take both true positive-curvature rounds into the upper roof and use its true straight $z$ generator between the resulting points. Its length is at most $2(b-R)$. On one round the core horizontal coordinates scale by $\sqrt{f_A}$, while $y=\sqrt{B^2 f_B-f_A\xi_x^2}$. Here $f_A$ decreases monotonically from 1 to $1-\epsilon$, $f_B$ increases from $1-\epsilon$ to 1, and $y>1.1$. The total variation of the core vector is at most
+$$
+D_c=(A-R+b-R)\epsilon+
+ {B^2+(A-R)^2\over 2.2}\epsilon.
+$$
+The true normal equals the normalization of $O+\lambda V$, where $V=(x,y,0)/\sqrt{x^2+y^2}$ and the positive coefficient $\lambda$ increases from zero to infinity. Indeed it is a positive constant times the ratio of the two smooth-max weights multiplied by $\sqrt{f_B/f_A}$. On this quadrant $O_x\xi_x\ge0$ and therefore $O\cdot V\ge0$. The partial derivative in $\lambda$ has norm at most $1/(1+\lambda^2)$ and the derivative arising from $V$ has norm at most $|V'|$. Integrating gives a normal turn at most $\pi/2+D_c/[B(1-\epsilon)]$. The whole cap path has length below **3.816** for every $l$ in either size. The particular pair $l=0$ admits the sharper bound 3.8141 because its normal rotates in one plane. This path applies to the actual initial material labels, so any exact common-metric realization satisfies the same upper bound on their Euclidean distance.
+
+## The first transverse ruling
+
+The hard weak-axis points correspond to $s=0,P/2$ in the supplied arclength clock. The two mirrors act on the flat side by $(s,v)\mapsto(-s,v)$ and $(s,v)\mapsto(P/2-s,v)$. Their spatial actions reflect $x$ and $z$ respectively.
+
+At a point on a weak axial line where its $v$ acceleration is nonzero, the mixed second form vanishes by $x$ reflection. The side is intrinsically flat. Its unique material ruling is horizontal, in direction $\partial_s$. This ruling is a unit-speed spatial straight line along the $x$ axis direction, from the weak axis until it leaves the material domain. The opposite weak axis simultaneously has the corresponding ruling by $z$ reflection. For $v<\min W$ an entire periodic horizontal material line would be straight, contrary to closure. This statement follows by lifting into a bounded unfolded chart containing more than one full period. For $\min W\le v<\max W$, let $l\in[0,P/4]$ be the first point where $W(l)=v$. The two rulings reach the original upper-edge labels $l$ and $P/2-l$. Along these horizontal lines the world $z$ coordinate stays constant. Hence the difference of the weak axial heights in the $z$ direction at any such bending level is less than 3.816 by the preceding initial path. [Full ruling in the connected parameter domain, Definition 1.1 and Theorem 1.3 of De Lellis and Pakzad](https://doi.org/10.1017/prm.2024.55)
+
+If the weak lines never bend, they are straight all the way to $W$. If they bend, take the infimum of the bending levels and approach it through actual bending levels. On the preceding interval both axial lines are straight. It suffices to show that along those straight segments their $z$ separation remains larger than 3.816, including the limiting height. The length and angle estimates below give this strict separation. The argument applies to arbitrary extra flat patches and does not assume analytic continuation through the side.
+
+## How much the original returns allow the hard axial labels to travel
+
+The two fixed material paths from the hard edge across the return and along the flat side are intrinsic geodesics, as follows by reflection of the original metric. In a $C^2$ isometric image of reach at least $r$ their turning speed in arclength is at most $1/r$. The two original points on the $y$ axis give the necessary radius $r=2(B+R)/10$ independently of any diameter upper bound.
+
+For the $.04$ reference either return has physical material length below $.80025$. Its terminal incoming tangent has angle less than $.0113$ to $e_y$. These are the established belt estimates and the exact return identity $|Y_v|^2=1+u(u-1)|V-e_y|^2$ with $u=j'(v)$. With $T=.0113+.80025/r$ the inward horizontal displacement along the return is at most $r(\cos(.0113)-\cos T)$, and on a subsequent straight material segment at most $W\sin T$. The hard axial $z$ separation exceeds $2(.05b+.95A)-.003348$. Subtracting the two inward travel bounds leaves strictly more than the upper-edge price at every height. [Original return and the two prescribed axial curves](R940-the-whole-variable-width-flat-side-of-the-stadium-cap-moves-on-one-metric-and-continues-through-a-positive-curvature-collar.md)
+
+For $d=.18,.20$ use the actual new clock. The first $.68$ of the return starts at material height $.30$ and ends at $.98$. After $.98$ it descends with $u=-1$ and then tapers to zero with $j''\ge0$, reaching the side at 1.34. Along the original axial meridian of the constant-negative-curvature surface write $\theta(j)$ for the angle in the outward $z$ direction of its radial tangent from $e_y$. Reflection makes the coordinate directions principal, and negative curvature keeps $\theta_j=|n|>0$. The input has $p,q\in[d,23d]$. Along the two characteristic families the upper angle $A_m$ is bounded by $\sin A_m(j)\le\sin(\arctan(23d))\cosh(dj)$. Thus $|n|=2dpq/(p+q)\le d\tan A_m<1.04$ for $j\le.46$. The directed calculation uses only the weaker bound $1.5$ for estimating lengths.
+
+The returned axial tangent has $y,z$ components $1+u(\cos\theta-1),u\sin\theta$ in the outward convention. Its signed outward angle $\beta$ satisfies
+$$
+ |Y_v|^2\beta'=j''\sin\theta+u^2\theta_j[\,u+(1-u)\cos\theta\,].
+$$
+On the open last $.36$ of the original return $u\le0$, $j''\ge0$, $j\le.30$ and $\theta<.45$. Thus the radial normal curvature is strictly outward there. The circular inward normal curvature in the original return is $(P_j/P)\sin(\theta-\beta)+k\cos(\theta-\beta)>0$: here $k>0$, $P_j\ge0$ and $u+(1-u)\cos\theta>0$. These two real principal curvatures are nonzero. At each such fixed material point, an exact $C^2$ movie respecting the two mirrors keeps the same principal material directions. Its radial curvature cannot change sign because its product with the circular curvature is the fixed nonzero Gaussian curvature. The orientation in the meridian plane agrees continuously with the orientation inherited from the hard belt. Consequently the last $.36$ of the terminal return cannot increase the inward tangent angle.
+
+On an increasing clock branch $0\le u\le1$ the return speed is at most 1. On a decreasing branch the excess over 1 is at most $1.5^2 j^2|u|$ since $|V-e_y|\le1.5j$ and $|u|\le1$. The maximum of $j^2$ is $.20464<.453^2$. The total early and late arclengths are bounded by
+$$
+ L_e=.68+1.5^2(.453^3-.30^3)/3<.730,\qquad
+ L_l=.36+1.5^2(.30)^3/3<.381 .
+$$
+The actual hard starting tangent points outward. Even allowing a vertical starting tangent, the total inward travel per end up to the end of any straight continuation on the side is at most
+$$
+ r(1-\cos(L_e/r))+(L_l+B-1.34)\sin(L_e/r).
+$$
+The total angular variation is less than $\pi/2$ after allowing the actual initial angle, so an outward turn cannot yield a larger projection through a full turn. The terminal hard $z$ separation is at least $2(.05b+.95A)$. The source verifies for all three references that the separation remaining after both inward travels exceeds the top shortcut by more than $.12$. This proves the contradiction at the first folding level and also when both lines stay straight to the end. [Unchanged stronger return](https://github.com/Rogerhu12/math-research-public/blob/dd308d5f3fafb84cd2c58bbaf84a0de3927094b7/topics/visible-flex-new-mechanism/scripts/r940_build_two_stronger_entire_negative_curvature_belts_and_their_controlled_return_closed_spheres.py) · [Rational scalar certificate](https://github.com/Rogerhu12/math-research-public/blob/18eba65e972a750acf41eb290a036a69a7b2bfb6/topics/visible-flex-new-mechanism/scripts/r940_certify_the_two_mirrored_weak_material_meridians_against_the_entire_family_of_short_roof_paths_on_three_stadium_caps.py)
+
+## Analytic and limiting cases
+
+On these three coaxial references there is a class for which the mirrors follow from the hard data alone. Suppose the proposed immersion admits a one-sided real analytic extension on each of the designated analytic clock pieces and on the original flat side. At each joining circle at least one point has nonzero circular normal curvature. In fact for the stronger returns $|V-e_y|\le1.04(.453)$, but the angle between $V$ and the return co-normal is better controlled at an axis alone; the following pointwise argument works all around the circle. The reference curvature along the circle is $-(P_j/P)V+kN$. Its *integral intrinsic* curvature bound at a new seam should be checked for that seam before using analytic uniqueness. For the $.04$ case $|V-e_y|\le.42(.0372)$, $k<1.1$, and projection onto the return co-normal gives $|\kappa_g|<.04$, so the absolute intrinsic turn is less than 1. Fenchel then guarantees a point of nonzero circular normal curvature. Alternatively on a candidate already mirror-symmetric up to each stronger seam the axial curvature sign proof above gives noncharacteristic intervals wherever its Gaussian curvature is nonzero. Without one of these checks the full two-mirror conclusion above still holds with its explicit symmetry hypothesis.
+
+At a noncharacteristic interval the immersion and its reflected partner have identical Cauchy data from the preceding piece. Gauss elimination and analytic Gauss–Codazzi uniqueness give equality across the seam; equality continues throughout the connected analytic piece. On any common flat neighborhood of both weak axial lines, the same continuation preserves the two individual axes. At a low complete latitude a horizontal ruling is impossible by periodicity. The axial $b_{vv}$ therefore vanishes for every $0<v<\min W$ and, if analytic along the whole axial ray, for all $v<W$. Thus exclusion of an analytic axis-straight proposal can also be checked with the single weak-axis cap price, even when a change at the outer roof breaks the mirrors elsewhere.
+
+For the $.04$ reference the unconditioned terminal inclination estimate only uses the terminal shape. It also excludes a fixed-parameter sequence of symmetric terminal embeddings with a uniform required reach and distance distortions tending to zero to this same initial metric and prescribed belt. The compactness and short-chord estimate give a $C^{1,1}$ flat isometric limit locally, as in the cited earlier cap obstruction. At a non-locally-affine axial point of the flat chart the unique ruling is mirror-invariant, hence horizontal or vertical. A vertical ruling spans the entire axial material segment. Where the axial line fails to be straight, the varying tangent is approached by horizontal rulings, giving the identical first-level argument. The greater precision available for the stronger returns uses the sign of a principal curvature along a continuous exact family. It does not give a finite-ppm lower bound from first-form error alone. [Fixed-metric limiting argument](R940-two-propagated-flat-wall-rulings-rule-out-the-complete-circular-and-capsule-roof-references-for-the-softened-annulus.md)
