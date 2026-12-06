@@ -8029,6 +8029,14 @@
       "producer_script": "amplitude_H060_fixed30_actual_i11_remaining_G5_source_4f20805d.py"
     },
     {
+      "path": "results/runs/47638598702/extension-1-H060-full30-actual-3009-field-middle-surface-peak-with-36-material-directions/run.json",
+      "bytes": 11351,
+      "sha256": "a4a534387c2a2acf2e0e4f16fe23e6eb1e1b5074dba45042a2934ea802683d53",
+      "git_blob": "697e1edcb52b0b2fe7f2f1fe6cfd5faebe01ba82",
+      "source_commit": "8a47a6f5305af1abd3bc901d37dc6a6dba25f9b4",
+      "producer_script": "amplitude_H060_fixed30_full_amplitude_36_material_directions_at_measured_field_4f20805d.py"
+    },
+    {
       "path": "results/runs/47638598702/extension-1-contact-H080-fixed-free50-two-windows-with-registered-K36-equator/run.json",
       "bytes": 7372,
       "sha256": "95ecaa7e9f615eaba377b65ff9799387a212ab0dd403d89c7fc1431e554fa9c3",

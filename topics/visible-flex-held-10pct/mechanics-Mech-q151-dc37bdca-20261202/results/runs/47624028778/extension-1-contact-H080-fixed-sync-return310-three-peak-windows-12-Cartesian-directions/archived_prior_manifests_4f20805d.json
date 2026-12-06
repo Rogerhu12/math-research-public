@@ -1,0 +1,8 @@
+{
+  "source_commit": "8a47a6f5305af1abd3bc901d37dc6a6dba25f9b4",
+  "retained_current_manifest": "results/runs/47624028778/extension-1-contact-H080-fixed-sync-return310-three-peak-windows-12-Cartesian-directions/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 11351,
+  "tracked_directory_before_bytes": 199995292,
+  "registry_sha256": "a0f27baac5102f5f61380b336e8cd49eb42dc1542b396322f364e4d1616336a3"
+}
