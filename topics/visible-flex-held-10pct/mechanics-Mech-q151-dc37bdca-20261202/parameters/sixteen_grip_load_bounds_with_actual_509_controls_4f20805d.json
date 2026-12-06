@@ -1,0 +1,43 @@
+{
+  "schema": "q151-by-fixture-measured-first-cycle-load-bounds-v2",
+  "previous_total": 385,
+  "measured_total": 509,
+  "reader_archive": {
+    "run_id": 47634156030,
+    "source_commit": "61f96f63686914464fbe6ba0177334e9c2bed934"
+  },
+  "script_sha256": "36bc236ee4ab714eb5959702cf17f0ae086ba7e949b75a820ae02b4edeb1aade",
+  "sources": {
+    "prior": {
+      "ref": "c19402d15808d61214b04e4561312ed516f8e82a",
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_385_controls_4f20805d.json",
+      "bytes": 36973,
+      "sha256": "4683981e3c0e65f9072ce313008d2b4af172940ddde62c403bb489710864f5eb"
+    },
+    "manifest": {
+      "ref": "4ce5e38174db232d38ea7b17d305f9f9e1d0ccf8",
+      "path": "results/runs/47634156030/extension-1-read-H080-soft-free-actual-244-first-return-and-hand-loads/run.json",
+      "bytes": 2306,
+      "sha256": "d075edf4e5622c41580955a68189c9ff4e82a1db145a218eada1bb019036819c"
+    },
+    "H080_soft_free": {
+      "ref": "4ce5e38174db232d38ea7b17d305f9f9e1d0ccf8",
+      "path": "results/runs/47634156030/extension-1-read-H080-soft-free-actual-244-first-return-and-hand-loads/output/H080_soft_free_signed_path.json",
+      "bytes": 55664,
+      "sha256": "ec207aee6dc0d7bb719e58c12fc795a06e298d81055fb2ce2a42dd055f30ca2d"
+    },
+    "end_index": {
+      "ref": "4ce5e38174db232d38ea7b17d305f9f9e1d0ccf8",
+      "path": "results/runs/47634156030/extension-1-read-H080-soft-free-actual-244-first-return-and-hand-loads/output/accepted_controls_and_first_return.json",
+      "bytes": 805,
+      "sha256": "fe80f3a3fc92c785d0daf053386c6c57fa1fcae7071e257d097ce34c747f46b1"
+    }
+  },
+  "histories": [
+    {
+      "key": "H080_soft_free",
+      "case": "0.8/compliant/free_yaw",
+      "member": "H080_soft_free_signed_path.json"
+    }
+  ]
+}
