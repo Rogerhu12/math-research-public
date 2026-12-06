@@ -30,6 +30,14 @@ def prepare(cfg,out):
 def phase(cfg,src,out,idx):
     out.mkdir(exist_ok=True,parents=True);w=recover(cfg);idx=int(idx);t=PH[idx]
     for tag,*_ in LAYOUTS:
+        retained=out/(tag+f'-phase-{idx}.npz')
+        if retained.is_file():
+            with np.load(retained) as prior:
+                r=prior['jets']
+                if not np.isclose(float(prior['t']),t) or r.ndim!=3 or r.shape[1:]!=(6,3) or not np.all(np.isfinite(r)):
+                    raise ArithmeticError('incompatible retained true phase')
+            print('REUSED_COMPLETE_PHASE_LAYOUT',idx,tag,len(r),flush=True)
+            continue
         f=np.load(next(src.rglob(tag+'-base.npz')));ac=Arc.__new__(Arc);ac.world=w;ac.x=f['x']
         ac.a=f['coefficient'];ac.offset=f['offset'];ac.n=int(f['n']);ac.du=2*np.pi/ac.n;ac.L=w.X[-1]
         ac.prefix=np.concatenate([np.zeros((len(ac.x),1,3)),np.cumsum(ac.a,axis=1)],axis=1)
