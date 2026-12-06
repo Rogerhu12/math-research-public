@@ -1,0 +1,14 @@
+{
+  "source": "9e73b908d65f89cc243a1a95be49fa398354cd3a",
+  "retained_scalar": 16010672907,
+  "actual_time": 0.025,
+  "previous_scalar_optimizations_repeated": 0,
+  "surface": "the initial regular lower-pole stereographic material chart, full return, both upper charts and all real narrow transition nodes",
+  "trial_space": "two smooth compact polynomial Galerkin layouts, each with Dirichlet and actual hard-two-jet traces",
+  "checks": [
+    "actual three Gram entries and principal curvatures for the one world map r sigma(Z)",
+    "same regular polar formula",
+    "true signed support and finite whole-surface two-sided ball centers",
+    "full six-jet mismatch along the original actual waist"
+  ]
+}
