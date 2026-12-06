@@ -12,11 +12,12 @@ high = here.parent / "2026-12-06-e68bc6c3-matching-high-strip"
 face, case = map(int, sys.argv[1:3])
 if 300 <= case < 332:
     os.execv(sys.executable,[sys.executable,str(here/"root-boost.py"),*sys.argv[1:]])
-fourth = 100 <= case < 132
-segment = case - 100 if fourth else case
+wide = 500 <= case < 531
+fourth = wide or 100 <= case < 132
+segment = case - 500 if wide else case - 100 if fourth else case
 medium = not fourth and segment in (2,13)
-width = 1/16 if fourth else 1/8
-left = -1 + segment * width
+width = 1/16 if fourth and not wide else 1/8
+left = -1 + segment * (1/16 if fourth else 1/8)
 side = (2*face - 1) if fourth else (-1 if segment < 8 else 1)
 full = here.parent / "2026-12-06-e68bc6c3-matching-full-sides"
 sys.path.insert(0,str(full))
@@ -139,11 +140,39 @@ def one_half(half):
         if "polar" not in result:
             raise ValueError("polar circles: " + " | ".join(failures))
 
-        pay(result, node=node, parallel=parallel, last_obj=last_obj, dump=dump, working=tmp,
-            shared=full, environment=env, trial=trial, ann_geo=ag, root_geo=rg, rows=rows,
-            radii=Y, weights=W, requested_end=end, root_script=here / "root-check.mjs",
-            scalar_script=here / "scalar.mjs", overlap_script=here / "overlap.mjs",
-            annular_script=here / "ann-check.mjs")
+        try:
+            pay(result, node=node, parallel=parallel, last_obj=last_obj, dump=dump, working=tmp,
+                shared=full, environment=env, trial=trial, ann_geo=ag, root_geo=rg, rows=rows,
+                radii=Y, weights=W, requested_end=end, root_script=here / "root-check.mjs",
+                scalar_script=here / "scalar.mjs", overlap_script=here / "overlap.mjs",
+                annular_script=here / "ann-check.mjs")
+        except ValueError as failure:
+            if not fourth or str(failure)!="no strictly paid pair of inner overlap crossings":
+                raise
+            attempt=next((c for c in result.get("circleAttempts",[]) if "net" in c),None)
+            if not attempt:
+                raise
+            ce=result["rootEnds"]
+            end_row=ce[0][0]
+            if ce[1][0]!=end_row or any(z[1]!=attempt["y2"] for z in ce):
+                raise ValueError("mismatched corrected end rings")
+            mu_units=int(min(z[2]["F"] for z in ce)*1000000)-1
+            if mu_units<=10 or max(z[2]["e0"] for z in ce)>=.0001 or max(z[2]["e1"] for z in ce)>=.003:
+                raise ValueError("insufficient cumulative characteristic data")
+            yr=Y.index(attempt["y1"])
+            config={"mu":f"{mu_units/1000000:.6f}","e0":".0001","e1":".003","width":".00007460000001","slope":".00070",
+                    "face":face,"knots":knots,"first":yr,"end":end_row}
+            cf=tmp/"radial-config.json"; ff=tmp/"radial-fields.json"
+            dump(cf,config)
+            node(here/"boost-fields.mjs",rows,ff,cf)
+            added=last_obj(node(here/"boost-prices.mjs",ff,cf))
+            if added["end"]!=Y[end_row] or int(added["minimumNormalizedResidual"])<=0 or int(added["minA"])<=0:
+                raise ValueError("incomplete new radial addition")
+            net=[int(q)+int(added["gainLower"]) for q in attempt["net"]]
+            result.update(correctionParameters=config,radial=added,correctedPair=attempt,correctedNet=list(map(str,net)))
+            if min(net)<=0:
+                raise ValueError("insufficient radial addition on this material half")
+            result["trueSignedFirstLower"]=rim["signedRimPrice"]
         result["trueMomentIntervals"] = [[row["frequency"],*row["conditional"]] for row in joined_rows["rows"]]
         if fourth:
             result["trueSignedFourthLower"] = result.pop("trueSignedFirstLower")
