@@ -34,3 +34,15 @@ $$
 Direct Gram bounds give the denominator. If the two positive intervals are disjoint and contained in $(0,g)$ for the previously established third-singular threshold $g$, then they contain two distinct singular values and exhaust all singular values below that threshold. This avoids a quotient by $g-s_2$. The numerical selection alone does not prove the required residual sizes. Omitted angular directions, the full physical phase row and strong nonlinear mapping estimates are separate from this material projection.
 
 [Continuous coefficients](2026-12-06-e68bc6c3-R487-low-schur-ritz-coefficients.mjs) · [Signed bulk, endpoint and radial residual test](2026-12-06-e68bc6c3-R487-low-schur-ritz-residuals.py) · [Quintic and ball arithmetic](2026-12-06-e68bc6c3-R487-low-schur-ritz-polynomial.py) · [Directed raw cap and Gram estimates](2026-12-06-e68bc6c3-R487-low-schur-selected-cap-prices.py)
+
+### The additional R501 metric normalization at zero multiplier
+
+The stream above evaluates the original physical weak metric column at auxiliary zero. R501's normalized output has the additional value source, up to overall sign, $w^2 W^{-3/2}\chi F\dot C/C$. For unit physical amplitude, $\dot C=-2g(C+1)+c_1 p/w^2$, where $|g|<1.235$ and $|c_1|<13.261$. Use the complete full-radial and full-angular bounds $|C|>.38823342$, $|C|<7.525$, $W>.63157593$, $|p|/w<1.511$ and $w<1.722$. Then
+$$
+ \|w^2W^{-3/2}\chi F\dot C/C\|_{L^2}
+ \le
+ \frac{2(2.966)(1.235)(8.525)+13.261(1.722)(1.511)}
+ {.38823342(.63157593)^{3/2}}\sqrt{\sup|F|\int\sup_\theta |F|}
+ <6.846152\,10^{-7}.
+$$
+This extra source is purely of value order. On the zero-nodal test space its derivative-dual cost is smaller by at least $h_{\max}/\pi$, $h_{\max}\le1/1450$. Exact meridional elimination and the scaled amplitude column therefore add less than $4.281217\,10^{-8}$ in the true nodal operator norm, on either angular truncation. Turning off the old stored auxiliary value also removes its tiny amplitude derivative of the frozen weight, costing less than $6.307274\,10^{-11}$ before the amplitude rescaling and radial correction. The total transfer from the previous source is less than $4.281611\,10^{-8}$. The earlier shifted inertia comparisons already included a $2\,10^{-8}$ allowance in the field block; the symmetric R501 Gauss derivative at auxiliary zero uses that same base field without the old multiplier derivative. Any numerical residual quoted from the explicit stream must pay the first amount for the R501 metric column, and any use of the earlier third threshold for this version must pay the latter operator transfer. [Directed charges](2026-12-06-e68bc6c3-R487-low-schur-ritz-metric-row-transfer.mjs) · [Receipt](2026-12-06-e68bc6c3-R487-low-schur-ritz-metric-row-transfer-receipt.json)

@@ -1,0 +1,18 @@
+{
+  "trueMetricUnscaledRawL2": [
+    6.846151032265506e-7,
+    6.846151032265508e-7
+  ],
+  "oldKwColumnCorrection": [
+    6.307272877176019e-11,
+    6.307272877176022e-11
+  ],
+  "reducedToZeroAuxiliaryR501": [
+    4.281216153129879e-8,
+    4.2812161531298804e-8
+  ],
+  "oldGaugeToNewReducedOperatorFee": [
+    4.281610576191782e-8,
+    4.281610576191783e-8
+  ]
+}
