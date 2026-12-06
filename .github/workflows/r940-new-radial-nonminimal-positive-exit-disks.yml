@@ -16,8 +16,8 @@ jobs:
     steps:
       - name: Recover the radial structure and complete spatial frame source
         run: |
-          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/74312f626bcd99237416df60bbec849e1990e3d6/topics/visible-flex-new-mechanism/scripts/r940_develop_a_radial_metric_disk_and_its_nonconstant_mean_curvature_second_harmonic_through_a_regular_positive_gaussian_curvature_circle.py' -o disk.py
-          test "$(git hash-object disk.py)" = fd5ff6ce53b8e0bc893e80ba31357385acf21f3d
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/69cf34705cd2f3399f7b660b707c171267a4a16e/topics/visible-flex-new-mechanism/scripts/r940_develop_a_radial_metric_disk_and_its_nonconstant_mean_curvature_second_harmonic_through_a_regular_positive_gaussian_curvature_circle.py' -o disk.py
+          test "$(git hash-object disk.py)" = fbe57c27e998069341d7bfbc1dd7162cb16e332b
           curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/0005d0f98921a0a88f944182faa74e6332c6f5b8/topics/visible-flex-new-mechanism/computations/r940-seven-new-finite-radial-metric-disks-through-their-first-positive-ring.json' -o input.json
           test "$(git hash-object input.json)" = 3422083c94dbb285269479cc6707db4acb0ddf93
           python -m pip install --only-binary=:all: numpy scipy
