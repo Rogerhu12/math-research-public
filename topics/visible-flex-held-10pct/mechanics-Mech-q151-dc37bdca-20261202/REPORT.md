@@ -551,6 +551,8 @@ K144 的差分诊断保留失败曲线和原阈值；扩大预设步长区间须
 
 0.4 mm固定指距、下极自由去75°的内面拉峰经局部三方向补充后为.615231%，相邻空间差.0000103%、表面采样差.314046%，均过2%；新场的独立材料规则继续单列核对。[实际场及各面比较](results/runs/47695599067/extension-1-contact-H040-fixed-free75-three-directions-at-real-inner-tensile-peak/output/out75_inner_face_adjacent_material.json)
 
+0.4 mm固定指距、两极同步返105°在1024角源下重新驻定后，每指开力2.84543／2.84551 N，合矩−.0472299 N·m。与原512角驻场相比，载荷差均<.064%；外／内峰却差44.09%／45.96%，同一新场的512角余力也未过门，因此两表面仍未收敛。[同角两源驻场与独立面网](results/runs/47704104686/extension-1-read-H040-return105-650-actual-1024-material-and-face-comparisons/output/H040_return105_measured_650_at_512_and_1024.json)
+
 **局部压痕。** .8 mm软指去270°的原层每指接触面积为3.1952 mm²。半径1.369／1.916 mm内经向凹深增量.01526／.03012 mm，横向.01743／.03406 mm。较大尺度的8.65 mm内移含整体变形。[压痕与自然外皮弦](notes/measured_subspace_and_held_refinements_4f20805d.md#受持与释放)
 
 ![原H8软指270度材料环与两种背景残差](results/runs/47149935428/extension-1-contact-F15-outgoing80-K24-M12-to-M16/output/held_h080cf_ring/outer_skin_and_local_residual.png)
@@ -573,6 +575,8 @@ K144 的差分诊断保留失败曲线和原阈值；扩大预设步长区间须
 
 $h_c(\alpha)$ 为近满幅亚稳井与邻鞍合并的厚度。严格等距 $F_\alpha$ 的膜能一阶导为零，弯能仍可沿减幅下降。折点要求幅反力、消去其余自由度后的径向切线均为零，并核定幅截面及中心两侧。0°自然A能为零，记 $h_c=+\infty$。0.6 mm四个非零角满幅端的幅反力均正，减幅可降能，较低C仍可有谷。按各角最新已验局部折点，0.6 mm在30°／45°／60°／90°分别为其141.70／194.05／234.11／263.16倍；30°取M13，其余取原M11，60°限于固定原弦。
 
+H150／.6 mm、90°定幅松弛的满幅端，总能.1568164103 J，膜／弯分别为.0047967366／.1520196737 J；中／外／内面绝对应变峰为.184176%／1.007178%／.966296%。六主量双源最大差.082170%、2985→3045空间最大差1.280717%，均过2%。接近零的相位矩仍按其绝对差单列。[该端实际分能、应变与两级比较](results/runs/47704104686/extension-1-publish-measured-H060-full90-material-response-and-source-comparison/output/a90_i00_material_midpoint_responses.json)
+
 **近零瓣幅时，壳仍与参考形B有可测的几何差。** H150从.1至.8 mm，六自由度刚体配准后的同材料点面积加权RMS依次为4.94、11.31、23.25、34.73、45.30 µm。D150/.6为34.34 µm。六场均约为各自壁厚的4.94%–5.81%。[逐场几何与分能](notes/section11_measured_comparisons_4f20805d.md#近零幅场与参考形b的距离)
 
 双零端向正幅扰动，0°、30°降能，60°、90°为单边极小。H150/.6 mm的45°实场处于局部极小邻域，极小位置与零幅的微小偏移低于分辨率。六种试件固定30°均有局部低井，$C/C_0=.481010$–$.484018$；向零端升能.047490–22.6777 mJ。撤去两谐波约束时，六个零场均可降能。
@@ -585,6 +589,10 @@ $h_c(\alpha)$ 为近满幅亚稳井与邻鞍合并的厚度。严格等距 $F_\a
 | 45° | .00304749→.00309202 | 1.4403% | 7.36955→7.22034 | 2.0665% |
 | 60°（固定原弦） | .00253756→.00256290 | .9886% | 7.49661→7.33468 | 2.2077% |
 | 90° | .00226361→.00227999 | .7183% | 7.55584→7.38644 | 2.2935% |
+
+![四个非零方位的最新局部折点厚度及各自相邻级差；60°保留固定原弦条件](results/runs/47704104686/extension-1-plot-four-measured-critical-thicknesses-after-the-K81-M13-fold/output/local_fold_thickness_at_four_nonzero_angles.png)
+
+[图中数值和原件哈希](results/runs/47704104686/extension-1-plot-four-measured-critical-thicknesses-after-the-K81-M13-fold/output/local_fold_thickness_figure_sources.json)。0°自然A持续为零能极小；60°完全放弦的独立量值仍按下文限制使用。
 
 M9四个非零角均已实测折点两侧，60°固定原弦。45°、90°的M11减薄1%时出现负反力谷与两侧正翼，增厚1%时反力谷为正。30°最新M11→M13的厚度、幅值、三能三面共八量在G3、G5均过2%，最大空间差为弯能1.76085%；同(h,C)两源六主量最大差为中面.0346713%。30°局部厚度分辨区间为.004233643–.004235026 mm；45°折点的三能三面空间差仍单列。60°的固定原弦是六刚体行与C/S之外的一维限制；放开后的独立运动未被本次数值分辨，完全放弦的折点和净垒尚无独立量值。[30°双源中心与逐量差](results/source_receipts/a30_M11_measured_fold_and_a90_M13_second_thickness_minimum_and_saddle_source_4f20805d.json) · [四角已测折点图（60°列M9）](results/runs/47619922309/extension-1-plot-actual-fold-centers-and-measured-grip-prefix-loads/output/actual_fold_centers_at_four_nonzero_angles.png) · [反力与空间比较](notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
 

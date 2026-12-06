@@ -1,0 +1,18 @@
+{
+  "name": "a60-M11-direct-chord-work-and-relaxed-coupling-at-the-measured-minimum",
+  "script": "fold_a60_M11_original_chord_direct_work_at_its_measured_affine_fields_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a60_M11_direct_chord_work_and_relaxed_coupling_at_the_measured_minimum_4f20805d.json",
+    "--request-sha",
+    "0d279593bb3abfca91e5cd9333724483e952249956233c64dea32e0c451c455f",
+    "--minutes",
+    "265"
+  ]
+}

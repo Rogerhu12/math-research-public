@@ -288,3 +288,14 @@ node scripts/receive_H010_fixed45_and_fixed60_four_measured_intermediate_control
 0.4 mm固定自由75°的新1824方向位移按原正式归档与完整H0、约束及五个梯度数组复原；原G5/512在同一x上复用，G3/512、G5/256各完整积分。0.1 mm定幅60°第三控制的中级续算使用与已受3045场相同的原八物理赤道行，保留原53数组、天然矩阵及源规则检查。当前原计划中未变的其他三个中级控制继续各自入口。四角临界厚度图仅读取原数，参数及运行argv均在第301批来源中。
 
 0.1 mm定幅90°第三控制的原第300批作业已完成，其天然投影在另实算G3/G5后即驻定，3009→3045三能三面均过；未执行备用重建。实际响应20166字节、SHA256 `e7f2eb5d11a8175a81bc5c67a1e4c06e40b418278641036b965167688dbba7d8`。[原逐量比较](results/runs/47698475120/extension-1-H010-fixed90-i03-from-its-measured-3045-field-to-the-3009-section/output/actual_projected_middle_material_response.json)
+
+已闭合读回的完整双源数可在本工程目录重建；两个程序按其参数登记从固定Git祖先读取原全文，原九份正式程序仍有效：
+
+```sh
+node scripts/receive_H010_fixed_zero_ten_controls_two_source_values_at_all_three_measured_material_levels_4f20805d.mjs
+node scripts/receive_closed_fixed_amplitude_and_free_phase_peak_measurements_by_source_rule_4f20805d.mjs
+```
+
+第301批已完成的四角临界厚度图由已签原数据生成；0.6 mm／90°原响应只接收实际小JSON，不增加3009中间求解。第302批的0.1 mm／90°满幅和第4控制只读取原第300批两续场档案，各自比对已有3045细场，绝不重算已受细场或已受第3控制。
+
+第302批七项作业的脚本、参数、实际ARGV及逐件SHA见[本批来源](results/source_receipts/public_batch_302_launch_sources_4f20805d.json)。60°三个M11角色分别从各自原正式归档读取双源全切线，只新增实际方向的直接积分及局部松弛作用；记录原弦系数、八约束作用、原场及每块源身份。尚无实际释放解时输出自由弦hc／净垒为空。

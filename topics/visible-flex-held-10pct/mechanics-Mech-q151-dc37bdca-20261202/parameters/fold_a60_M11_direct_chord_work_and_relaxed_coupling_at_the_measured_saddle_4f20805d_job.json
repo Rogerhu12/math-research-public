@@ -1,0 +1,18 @@
+{
+  "name": "a60-M11-direct-chord-work-and-relaxed-coupling-at-the-measured-saddle",
+  "script": "fold_a60_M11_original_chord_direct_work_at_its_measured_affine_fields_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a60_M11_direct_chord_work_and_relaxed_coupling_at_the_measured_saddle_4f20805d.json",
+    "--request-sha",
+    "6f6d07a4ad49e74b3178ab604d84d6effc5db9654cfa7b04719b8b4168775cb8",
+    "--minutes",
+    "265"
+  ]
+}

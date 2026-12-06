@@ -1,0 +1,251 @@
+{
+  "schema": "q151-engineering-source-publication-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 302,
+  "source_files": [
+    {
+      "source_commit": "161013dcd40c4f1cdc866bfd13c64109540d7ef4",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H040_fixed_free75_same_1824_field_on_both_original_independent_sources_4f20805d.py",
+      "bytes": 14274,
+      "sha256": "9f30efef6f939527ab8bb07b4f20a31ba8bf3d175c9e38e4bc52e5b3d444c2c3"
+    },
+    {
+      "source_commit": "c623e97a57e1106e2492ff1226902175920c581c",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H040_six_window_angular_panel_source_integrals_4f20805d.py",
+      "bytes": 11305,
+      "sha256": "5a7660aa7e91bcac7e6c5062c51d8210fe158516c95eb51d2e660c2d52659d82"
+    },
+    {
+      "source_commit": "c623e97a57e1106e2492ff1226902175920c581c",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H040_fixed_sync_return105_all_six_material_supports_positive_angular_rules_4f20805d.py",
+      "bytes": 11922,
+      "sha256": "6e3de60da487f8c53b7932a397c90aeaeaa40fde181845d535d7fd9076604eed"
+    },
+    {
+      "source_commit": "c623e97a57e1106e2492ff1226902175920c581c",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H040_fixed_sync_return105_all_six_material_supports_positive_angular_rules_4f20805d.json",
+      "bytes": 975,
+      "sha256": "1ad619fa685cf89c063d3717c19ace9c4d94f404715c553b3fc0e5b68fbe2347"
+    },
+    {
+      "source_commit": "c623e97a57e1106e2492ff1226902175920c581c",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H040_fixed_sync_return105_all_six_material_supports_positive_angular_rules_4f20805d_job.json",
+      "bytes": 513,
+      "sha256": "7f6246cb8e925b1d1881a41c1f49c426ae1abbc71fdd45c7f9bc63aacb765aeb"
+    },
+    {
+      "source_commit": "106fba9fd36edc5188647632617d0b5622acee43",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/read_H010_fixed90_resumed_full_and_fourth_controls_at_3009_material_coordinates_4f20805d.py",
+      "bytes": 6121,
+      "sha256": "7792bbb4c00e52211d7b6ea3f36f66da515c9e6c7196b7763136777ed787ac6e"
+    },
+    {
+      "source_commit": "106fba9fd36edc5188647632617d0b5622acee43",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/read_H010_fixed90_resumed_full_and_fourth_controls_at_3009_material_coordinates_4f20805d.json",
+      "bytes": 1427,
+      "sha256": "b46ab5127d0ca7414420d2edae95acd74c0a7737b745d0db8679afd5d2bb0e84"
+    },
+    {
+      "source_commit": "106fba9fd36edc5188647632617d0b5622acee43",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/read_H010_fixed90_resumed_full_and_fourth_controls_at_3009_material_coordinates_4f20805d_job.json",
+      "bytes": 480,
+      "sha256": "2644d56d0e1321437a4623d0009ad670507ca20336b89642abdd67694a2b20ee"
+    },
+    {
+      "source_commit": "d704a67fad056ebfe05d849e6e497ee5e21069ad",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/read_H040_soft_sync_actual_110_and_115_after_its_measured_105_field_4f20805d.py",
+      "bytes": 4033,
+      "sha256": "4305ebf971abf81e358c3a8b2202078e798d8682c59710d373616bb8fb3c981a"
+    },
+    {
+      "source_commit": "d704a67fad056ebfe05d849e6e497ee5e21069ad",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/read_H040_soft_sync_actual_110_and_115_after_its_measured_105_field_4f20805d.json",
+      "bytes": 3136,
+      "sha256": "85c4cde35238f21f5e2a4db37c71f3c99e6f90fb1250ba8d22ed0aaeaf3deb0e"
+    },
+    {
+      "source_commit": "d704a67fad056ebfe05d849e6e497ee5e21069ad",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/read_H040_soft_sync_actual_110_and_115_after_its_measured_105_field_4f20805d_job.json",
+      "bytes": 401,
+      "sha256": "30b3d940b193d8445a95faee126ec13fbbbd424cc3a03439dfa92a5aace0c471"
+    },
+    {
+      "source_commit": "c973c4fb7014028e4afd77462e102daaeaae5e30",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/fold_a60_M11_original_chord_direct_work_at_its_measured_affine_fields_4f20805d.py",
+      "bytes": 14958,
+      "sha256": "ca711393bca0a0e2ec0df92f6e1e55dc9b1463fbd8b5c101f32af7715a7066ff"
+    },
+    {
+      "source_commit": "c973c4fb7014028e4afd77462e102daaeaae5e30",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/fold_a60_M11_direct_chord_work_and_relaxed_coupling_at_the_measured_fold_4f20805d.json",
+      "bytes": 1716,
+      "sha256": "f90f24ddcf5fe2225fd1253db3c9edf4acc8d8e1593328ff64351111693237d2"
+    },
+    {
+      "source_commit": "c973c4fb7014028e4afd77462e102daaeaae5e30",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/fold_a60_M11_direct_chord_work_and_relaxed_coupling_at_the_measured_minimum_4f20805d.json",
+      "bytes": 2046,
+      "sha256": "0d279593bb3abfca91e5cd9333724483e952249956233c64dea32e0c451c455f"
+    },
+    {
+      "source_commit": "c973c4fb7014028e4afd77462e102daaeaae5e30",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/fold_a60_M11_direct_chord_work_and_relaxed_coupling_at_the_measured_saddle_4f20805d.json",
+      "bytes": 1830,
+      "sha256": "6f6d07a4ad49e74b3178ab604d84d6effc5db9654cfa7b04719b8b4168775cb8"
+    },
+    {
+      "source_commit": "c973c4fb7014028e4afd77462e102daaeaae5e30",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/fold_a60_M11_direct_chord_work_and_relaxed_coupling_at_the_measured_fold_4f20805d_job.json",
+      "bytes": 528,
+      "sha256": "9f5dd05aa35561df0aec8ff7d781803476753735436182142a1736ce738f04c2"
+    },
+    {
+      "source_commit": "c973c4fb7014028e4afd77462e102daaeaae5e30",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/fold_a60_M11_direct_chord_work_and_relaxed_coupling_at_the_measured_minimum_4f20805d_job.json",
+      "bytes": 534,
+      "sha256": "cebabef946a2522bfdb6c8ff5ef25faa50b06a86da9eb3f0dfa3ae72222f4fe9"
+    },
+    {
+      "source_commit": "c973c4fb7014028e4afd77462e102daaeaae5e30",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/fold_a60_M11_direct_chord_work_and_relaxed_coupling_at_the_measured_saddle_4f20805d_job.json",
+      "bytes": 532,
+      "sha256": "930b35426fd25a5dfdecc3da4b9fe171825cb4cc30b6f95046bb5c8d8a7dccdc"
+    },
+    {
+      "source_commit": "dc6d7923b7aed3e1f4f3a2d8a895284f09c04cbd",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/rules_refresh_round85_original_4f20805d.json",
+      "bytes": 1548,
+      "sha256": "d4875a9de3cd137daf60bc7580dab10501c4e65e876600d73fffd8cb94e28e42"
+    },
+    {
+      "source_commit": "dc6d7923b7aed3e1f4f3a2d8a895284f09c04cbd",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/rules_refresh_round85_artifact_4f20805d.json",
+      "bytes": 2591,
+      "sha256": "a0e5250b53e6b4ab3caae61ab4d4f8811f0abe18bbb9d66f7065863813635d1a"
+    },
+    {
+      "source_commit": "fb1921bbd34f20b32e7418992e7a83f7559262b7",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPORT.md",
+      "bytes": 95528,
+      "sha256": "c7e8061fee9f7c88b36fb718c13d3ce14777182e9a714fbd61ef2d43174b2e71"
+    },
+    {
+      "source_commit": "bc90c4856394489a77a3878021646a58c1600919",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/global_4f20805d/GAPS.md",
+      "bytes": 30420,
+      "sha256": "43f267f4861ba7fe5c7a339a72e608436e1d863648594b7f790865921b0008ec"
+    },
+    {
+      "source_commit": "c18e0015ea344d4b71f385dc3fd619f5d7e3992c",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/held_and_free_shell_measurement_tables_4f20805d.md",
+      "bytes": 69432,
+      "sha256": "fabfe0b8d02878e8b7b419955536224e17080a51d15eee1daeb090895d516b06"
+    },
+    {
+      "source_commit": "bc90c4856394489a77a3878021646a58c1600919",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/contact_sixteen_grip_cases_measured_peaks_and_engineering_convergence_4f20805d.md",
+      "bytes": 15969,
+      "sha256": "597763a7d3191e26331719272bf898d0200b08ef841616dc54fe59a970eed959"
+    },
+    {
+      "source_commit": "96a0beac9c7583c65e9d1d36b08c0eab7c8b7a52",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md",
+      "bytes": 28617,
+      "sha256": "1cc28b3378d6c5ab774e675001a5eb6f811e6548b6cd8f91a9d1c5335150b01a"
+    },
+    {
+      "source_commit": "96a0beac9c7583c65e9d1d36b08c0eab7c8b7a52",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md",
+      "bytes": 33132,
+      "sha256": "f6fdccaa36029d51b6ef3f0a1a659999c9c67bd028558340edd3d747371f5552"
+    }
+  ],
+  "master": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+    "bytes": 4639,
+    "sha256": "a75c4253f5140f42cc4d9e9a33fd99c1fd8dfe5d359af9529eb72bd0bf49335b"
+  },
+  "jobs": [
+    {
+      "name": "contact-H040-fixed-free75-1824-independent-original-G3-and-angular-sources",
+      "script": "contact_H040_fixed_free75_same_1824_field_on_both_original_independent_sources_4f20805d.py"
+    },
+    {
+      "name": "H040-return105-measured-650-six-windows-angular-Gauss-4-8",
+      "script": "contact_H040_fixed_sync_return105_all_six_material_supports_positive_angular_rules_4f20805d.py"
+    },
+    {
+      "name": "read-H040-soft-sync-actual-110-and-115-after-measured-105",
+      "script": "read_H040_soft_sync_actual_110_and_115_after_its_measured_105_field_4f20805d.py"
+    },
+    {
+      "name": "read-H010-fixed90-resumed-full-and-fourth-actual-3009-fields",
+      "script": "read_H010_fixed90_resumed_full_and_fourth_controls_at_3009_material_coordinates_4f20805d.py"
+    },
+    {
+      "name": "a60-M11-direct-chord-work-and-relaxed-coupling-at-the-measured-fold",
+      "script": "fold_a60_M11_original_chord_direct_work_at_its_measured_affine_fields_4f20805d.py"
+    },
+    {
+      "name": "a60-M11-direct-chord-work-and-relaxed-coupling-at-the-measured-minimum",
+      "script": "fold_a60_M11_original_chord_direct_work_at_its_measured_affine_fields_4f20805d.py"
+    },
+    {
+      "name": "a60-M11-direct-chord-work-and-relaxed-coupling-at-the-measured-saddle",
+      "script": "fold_a60_M11_original_chord_direct_work_at_its_measured_affine_fields_4f20805d.py"
+    }
+  ],
+  "accepted_held_controls": 593,
+  "additional_fixed_amplitude_controls_with_six_primary_observables": 15,
+  "additional_passed_primary_space_observables": 90,
+  "new_accepted_field": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47704104686/extension-1-publish-measured-H060-full90-material-response-and-source-comparison/output/a90_i00_material_midpoint_responses.json",
+    "source_commit": "9a87a5fef36e00bba72205feab560fecb0e32457",
+    "bytes": 20370,
+    "sha256": "3a6ba10a66af8e76ce38f90683073497a534381f10894a4d0e300160c38dec19",
+    "max_source_relative": 0.000821698633900682,
+    "max_space_relative": 0.012807165498186118
+  },
+  "measured_contact_limitation": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47704104686/extension-1-read-H040-return105-650-actual-1024-material-and-face-comparisons/output/H040_return105_measured_650_at_512_and_1024.json",
+    "source_commit": "9a87a5fef36e00bba72205feab560fecb0e32457",
+    "bytes": 24051,
+    "sha256": "dd388115dbd377a74d872f3eecfadc9835d3d0738cedce8f7060882c224f11c9",
+    "allowed_coordinates": 650,
+    "old_512_gradient_at_new_1024_field": 3.233482061356203,
+    "corrected_1024_gradient": 4.811504211733712e-7,
+    "exterior_common_grid_relative": 0.44087321850165123,
+    "interior_common_grid_relative": 0.4596373764785585,
+    "local_positive_rules": [
+      4,
+      8
+    ],
+    "all_six_windows": true,
+    "new_displacement_space": false
+  },
+  "new_figure": {
+    "run": 47704104686,
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47704104686/extension-1-plot-four-measured-critical-thicknesses-after-the-K81-M13-fold/output/local_fold_thickness_at_four_nonzero_angles.png",
+    "bytes": 16622,
+    "sha256": "2f3e534fd288d47495c83c0eac31ffb683f77a7fa1d734d9f957cb1db4fee84e",
+    "new_equilibria": 0
+  },
+  "a60_scope": {
+    "original_chord": 0.16821778205495375,
+    "roles": [
+      "fold",
+      "minimum",
+      "saddle"
+    ],
+    "method": "Direct source virtual work and directly contracted relaxed curvature on the actual M11 fields; original accepted fixed-chord values are retained with their condition.",
+    "unrestricted_fold_or_barrier_claimed": false,
+    "new_full_spectrum_or_whole_curve": false
+  },
+  "document_guards": {
+    "prefix_bytes": 60820,
+    "suffix_bytes": 4754,
+    "preserved_old_image_references": 22,
+    "total_image_references": 23
+  },
+  "rule_refresh_round": 85
+}

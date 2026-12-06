@@ -1,0 +1,31 @@
+{
+  "archive": {
+    "run_id": 47698475120,
+    "job_id": 146236851788,
+    "source_commit": "ff2adc052cbe8e37d9001812a128ad24a852f17c",
+    "archive_id": 16010806186,
+    "archive_name": "q151-extension-47698475120-1-H010-fixed90-continue-two-actual-80th-intermediate-fields",
+    "archive_bytes": 219225858,
+    "archive_sha256": "d716de94f3f189d40ea2cfc6df49e7c3b2e2e00c65a5734cf6cc002b9d868904"
+  },
+  "original_reader": [
+    "scripts/read_H010_90_full_and_fourth_measured_intermediate_material_fields_4f20805d.py",
+    "c618557f0958d6f6ca01ef6d7576cb5632c9fb577d83c14655976863f7b503b7"
+  ],
+  "original_request": [
+    "parameters/read_H010_90_full_and_fourth_measured_intermediate_material_fields_4f20805d.json",
+    "8c3636ddb55d1e04a96a85bc0c47153458d6dd57976f4263584d8af331d5fff2"
+  ],
+  "resumed_worker": [
+    "scripts/amplitude_H010_fixed90_two_intermediate_fields_from_their_own_eightieth_iterates_4f20805d.py",
+    "74bdc24b90eb37b9f6e5c79deb8ae9ff0e7dc1791d31fc8c43716bc67e3178ef"
+  ],
+  "resumed_request": [
+    "parameters/amplitude_H010_fixed90_two_intermediate_fields_from_their_own_eightieth_iterates_4f20805d.json",
+    "a47717d8edd0e1fe24327059e97489983472ba78bafe43de8e48d838c736c4c4"
+  ],
+  "resumed_job": [
+    "parameters/amplitude_H010_fixed90_two_intermediate_fields_from_their_own_eightieth_iterates_4f20805d_job.json",
+    "704494b79065f92af256f08faa868795398d7fa6c3cf8f546714c5189a84020c"
+  ]
+}
