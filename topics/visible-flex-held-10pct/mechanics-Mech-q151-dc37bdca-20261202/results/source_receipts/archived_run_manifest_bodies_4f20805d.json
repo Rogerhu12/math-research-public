@@ -8549,6 +8549,14 @@
       "producer_script": "read_H060_actual_full_amplitude_material_fields_at_45_60_and_90_degrees_4f20805d.py"
     },
     {
+      "path": "results/runs/47664098992/extension-2-contact-H080-fixed-free50-quarter-radius-after-source-freeze/run.json",
+      "bytes": 9203,
+      "sha256": "36380dbfa3c356d9ccc7f634156a7a4c5597508f4f09b947d408cf6324f0a291",
+      "git_blob": "d0eead84b244a92c3401d2eafe4e97e7cda1de1c",
+      "source_commit": "af095822d535a937d6a9ea6dceeb3c9cb4c8b657",
+      "producer_script": "contact_H080_fixed_free50_quarter_radius_sources_after_freezing_the_actual_shell_4f20805d.py"
+    },
+    {
       "path": "results/runs/47668491374/extension-1-contact-H040-fixed-sync-return105-surface-principal-curvature/run.json",
       "bytes": 10117,
       "sha256": "d93c458ce46e9145dbb699c7fbae47c7b81b55c2152822a264d3dc671cb7acf6",
