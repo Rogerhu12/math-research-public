@@ -8,6 +8,8 @@ from scipy.optimize import linprog
 import r940_change_the_actual_spindle_contact_tapers_against_every_recovered_shell_and_both_complete_current_material_layouts as fit
 import r940_invert_the_actual_three_generations_of_compact_spindle_graphs_on_registered_cartesian_two_jets_and_recover_their_upstream_surface as recovery
 
+import r940_compare_the_physical_area_of_the_initial_and_two_deformed_closed_spindles_by_nested_curved_material_cells_and_a_positive_height_root as bare_area
+
 full,original,core,old,area=fit.full,fit.original,fit.core,fit.old,fit.area
 
 
@@ -78,10 +80,35 @@ def adjust(weights):
     z=np.maximum(0.,z);return (z/np.maximum(1.,z.sum(axis=1,keepdims=True))).ravel()
 
 
-def run(cfg,src,out,M,emit):
-    j=3;t,H0,D,meshes,refs,_,_,_,_=original.read_start(cfg,src,j,M.parent)
+def run(j,cfg,src,out,M,emit):
+    t,H0,D,meshes,refs,_,_,_,_=original.read_start(cfg,src,j,M.parent)
     S=fit.sampled(src,j);outer,_=M.layers(t);stages,up=split_stages(M,t);strength=Strengths(stages);H=M.hard(t)
     profile=full.base.old.initial.axial.profile
+    with np.load(src/f'bare-and-complete-physical-area-nodes-{j}.npz') as az:
+        ag={k:az[k] for k in az.files}
+    with np.load(src/'bare-and-complete-physical-area-nodes-0.npz') as a0:
+        area_grid=bare_area.Sampling(None,a0['x'],a0['u'])
+        index=a0['ids']
+        if not np.array_equal(index,ag['ids']) or not np.array_equal(a0['x'],ag['x']) or not np.array_equal(a0['u'],ag['u']):
+            raise ArithmeticError('The physical area nodes no longer share their actual bare parameters')
+        area_grid.valid[index]=True;area_grid.W[0][:,index]=a0['W']
+    with np.load(src/'physical-area-adaptive-material-partition.npz') as mesh_file:partition=mesh_file['final']
+    area0=area_grid.cells(0,partition)
+    q_area=np.column_stack((ag['x'][index//len(ag['u'])],ag['u'][index%len(ag['u'])]))
+    Winc=recovery.before_contact_groups(ag['W'],outer,profile)
+    returned=fit.replay(Winc,outer)
+    er=float(np.max(abs(returned-ag['W'])/(1+abs(ag['W']))))
+    if er>2e-8:raise ArithmeticError(('Failed the full anterior contact inversion on the area mesh',er))
+    k_inc,n_inc=fit.shells.curvature(Winc,ag['N'])
+    S=fit.shells.combine([S,dict(coordinate=q_area,W=Winc,N=n_inc,K=k_inc)])
+    lookup={tuple(q):k for k,q in enumerate(S['coordinate'])}
+    area_loc=np.array([lookup[tuple(q)] for q in q_area])
+    def measured_area(W):
+        area_grid.W[j][:,index]=W[:,area_loc]
+        a=area_grid.cells(j,partition)
+        return [float((a[k]-area0[k]).sum()/(core.HARD+area0[k].sum())) for k in ('curved','direct')]
+    def log(event,**kw):emit(event,index=j,**kw)
+    log('full_area_contact_inverse',area_points=len(index),union_points=len(S['N']),contact_replay_error=er)
     with np.load(src/f'full-focal-history-at-separated-contact-shell-witnesses-{j}.npz') as hist:
         uv=hist['UV'];oldhist=hist['prefix_3_X'];oldK=hist['prefix_3_K']
     ids=[np.argmin(np.linalg.norm(S['coordinate']-q,axis=1)) for q in uv]
@@ -110,13 +137,13 @@ def run(cfg,src,out,M,emit):
                 signed.append(dict(stage=k,group=i,witness=int(row[0]),ray=int(row[1]),curvature=float(val[row]),
                                    seven_contributions=pieces[row].tolist()))
             cur=full.height(cur,b)
-    np.savez_compressed(out/'exact-seven-term-curvatures-on-the-fourteen-traced-material-rays.npz',UV=uv,**trail)
-    emit('directional_hessian_sources',terms=['preexisting','first_first','first_second','second_second','first_depth','second_depth','depth_depth'],
+    np.savez_compressed(out/f'exact-seven-term-curvatures-on-the-fourteen-traced-material-rays-{j}.npz',UV=uv,**trail)
+    log('directional_hessian_sources',terms=['preexisting','first_first','first_second','second_second','first_depth','second_depth','depth_depth'],
          closing_error=largest,field_peaks=signed)
-    np.savez_compressed(out/'true-upstream-horizontal-graph-spindle-source-3.npz',coordinate=S['coordinate'],W=uS,
+    np.savez_compressed(out/f'true-upstream-horizontal-graph-spindle-source-{j}.npz',coordinate=S['coordinate'],W=uS,
                         N=fit.shells.curvature(uS,S['N'])[1],upstream_stages=len(stages))
     d0=bare[1:1+len(D)];m0=bare[1+len(D):]
-    emit('upstream_recovered',groups=errors,same_14_position=xx,same_14_curvature=kk,
+    log('upstream_recovered',groups=errors,same_14_position=xx,same_14_curvature=kk,
          original_groups=[len(q) for q in stages],active_controls=strength.items)
     w=np.zeros(strength.size);radius=cfg['radius']
     def mapping(W,z):
@@ -131,20 +158,24 @@ def run(cfg,src,out,M,emit):
         contacts=fit.earlier.measured.all_pairs.ordered_chords(V,dict(X=hh[0],N=hh[1]),radius)
         near,far=original.experiment.ball(contacts)
         values=dict(curvature=max(float(abs(sw['K']).max()),float(K.max())),signed=[float(sw['K'].min()),float(sw['K'].max())],
-                    marked_peaks=K.tolist(),metric=G[-2:].tolist(),area=A[-2:].tolist(),polyhedral=list(pl),near=float(near),far=far.tolist())
+                    marked_peaks=K.tolist(),metric=G[-2:].tolist(),area=A[-2:].tolist(),bare_area=measured_area(sw['W']),polyhedral=list(pl),near=float(near),far=far.tolist())
         return values,V,sw,L,hh
     def spectrum(L):
         data=core.old.middle.systems(L,refs,cfg['loads'])
         return [float(max(d['ratios'])) for d in data],data
     a,v,s,L,hh=score(w)
     a['spectra'],_=spectrum(L)
-    prior=json.loads((src/'original-taper-fit-summary.json').read_text())
-    row=next(x['measure'] for x in prior if x.get('event')=='baseline' and x.get('index')==j)
-    if abs(a['curvature']-row['max_K'])>1e-7 or np.max(abs(np.asarray(a['metric'])-row['G']))>1e-8:
-        raise ArithmeticError('The unchanged original-control baseline differs from the previously measured physical shell and metric')
-    a['inverse']=row['inverse'];a['full_rolling']=row['full_rolling']
-    emit('baseline',measure=a)
+    # The enlarged cloud includes the new global area nodes, so its two ball tests
+    # are a different finite problem from the previously measured contact clouds.
+    comparison=fit.cloud_measure(v,s,hh,radius)
+    a['inverse']=comparison['maximum']['lower']
+    a['full_rolling']=[g['gap_witness']['penetration'] for g in comparison['signs']]
+    (out/f'baseline-upstream-and-global-area-rolling-cloud-{j}.json').write_text(json.dumps(comparison,allow_nan=False))
+    log('baseline',measure=a)
+    attempted=set()
     for step,mode in enumerate(('curvature','curvature','metric','curvature','metric','curvature','curvature')):
+        if mode in attempted:continue
+        attempted.add(mode)
         peak=fit.choose(s['K'],1250,260)
         last=[fit.choose(fit.wavelengths(d['W'],d['reference_G']),175,90) for d in v[-2:]]
         def small(z):
@@ -153,7 +184,7 @@ def run(cfg,src,out,M,emit):
                 for P,d,ii in zip(d0[-2:],D[-2:],last)]
         proposed=fit_step(small,w,mode)
         if proposed is None:
-            emit('no_direction',step=step,mode=mode)
+            log('no_direction',step=step,mode=mode)
             continue
         d,model=proposed;accepted=False;reasons=[]
         for alpha in (1.,.5,.22,.08):
@@ -164,7 +195,7 @@ def run(cfg,src,out,M,emit):
                 return bool(np.all((abs(p1) if absolute else p1)<=(abs(p0) if absolute else p0)+tol))
             rejected=[]
             for k,tol,absolute in [('curvature',.00012,False),('metric',.00008,False),('area',3.e-6,True),
-                                   ('polyhedral',3.e-6,True),('near',.00012,False)]:
+                                   ('polyhedral',3.e-6,True),('bare_area',1.2e-6,True),('near',.00012,False)]:
                 if not le(k,tol,absolute):rejected.append(k)
             if np.any(np.asarray(q['far'])>np.maximum(a['far'],0)+3e-8):rejected.append('far')
             gain=(a['curvature']-q['curvature'] if mode=='curvature' else min(np.asarray(a['metric'])-q['metric']))
@@ -178,17 +209,17 @@ def run(cfg,src,out,M,emit):
                 if np.any(np.asarray(q['spectra'])>np.asarray(a['spectra'])+.00007):rejected.append('spectra')
             reasons.append(dict(alpha=alpha,rejected=rejected,curvature=q['curvature'],metric=q['metric'],area=q['area'],far=q['far']))
             if rejected:continue
-            a,v,s,L,hh,w=q,V,sw,mesh,hard,z;accepted=True
-            for k,obj in enumerate(v):np.savez_compressed(out/f'real-upstream-revised-world-3-{k}.npz',**obj)
-            for k,obj in enumerate(payload):np.savez_compressed(out/f'real-upstream-revised-mesh-3-{k}.npz',**obj)
-            np.savez_compressed(out/'real-upstream-revised-bare-shells-3.npz',**s)
-            np.savez_compressed(out/'accepted-upstream-graph-coefficient-changes-3.npz',time=t,index=j,
+            a,v,s,L,hh,w=q,V,sw,mesh,hard,z;accepted=True;attempted.clear()
+            for k,obj in enumerate(v):np.savez_compressed(out/f'real-upstream-revised-world-{j}-{k}.npz',**obj)
+            for k,obj in enumerate(payload):np.savez_compressed(out/f'real-upstream-revised-mesh-{j}-{k}.npz',**obj)
+            np.savez_compressed(out/f'real-upstream-revised-bare-shells-{j}.npz',**s)
+            np.savez_compressed(out/f'accepted-upstream-graph-coefficient-changes-{j}.npz',time=t,index=j,
                                 groups=strength.items,weights=w.reshape(-1,3),reference='unchanged initial metric')
-            (out/'true-full-chord-cloud-with-changed-inherited-graphs.json').write_text(json.dumps(cp,allow_nan=False))
-            emit('accepted',step=step,mode=mode,alpha=alpha,measure=a,model=model)
+            (out/f'true-full-chord-cloud-with-changed-inherited-graphs-{j}.json').write_text(json.dumps(cp,allow_nan=False))
+            log('accepted',step=step,mode=mode,alpha=alpha,measure=a,model=model)
             break
-        if not accepted:emit('no_true_step',step=step,mode=mode,model=model,trials=reasons)
-    emit('complete',measure=a,weights=w.reshape(-1,3).tolist())
+        if not accepted:log('no_true_step',step=step,mode=mode,model=model,trials=reasons)
+    log('complete',measure=a,weights=w.reshape(-1,3).tolist())
 
 
 def main(cfg,src,out):
@@ -197,6 +228,6 @@ def main(cfg,src,out):
     def emit(event,**kw):
         v=dict(event=event,seconds=time.perf_counter()-tic,**kw);events.append(v)
         (out/'summary.json').write_text(json.dumps(events,allow_nan=False));print('REGISTERED_TRUE_UPSTREAM_CONTROL',json.dumps(v),flush=True)
-    run(cfg,src,out,M,emit)
+    for j in (3,8):run(j,cfg,src,out,M,emit)
 
 if __name__=='__main__':main(json.loads(Path(sys.argv[1]).read_text()),Path(sys.argv[2]),Path(sys.argv[3]))
