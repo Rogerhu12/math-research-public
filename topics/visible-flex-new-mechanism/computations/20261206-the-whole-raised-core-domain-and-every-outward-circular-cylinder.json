@@ -1,0 +1,28 @@
+{
+  "name": "Whole interior height and all outward planar balls of the retained raised core",
+  "source_git_blob": "97f72dfa966804e13bcdf952b1eb8b420b369536",
+  "interval_source_git_blob": "d6a57a6e652c00071fedf03590d657b82de9b85a",
+  "q": 0.865766,
+  "R": 0.4999,
+  "r": 0.4997,
+  "H": 2.15,
+  "hole": 1.04,
+  "roll": 0.5002,
+  "ramp": 0.0005,
+  "raise_start": 0.55,
+  "raise_width": 0.6,
+  "raise_amount": 0.16,
+  "whole_gap_floor": 0.05,
+  "secant_floor": 0.08,
+  "precision": 120,
+  "height_initial_depths": [
+    4,
+    5
+  ],
+  "planar_initial_depths": [
+    5,
+    5
+  ],
+  "max_depth": 19,
+  "box_limit": 500000
+}
