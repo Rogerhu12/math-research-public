@@ -1,0 +1,201 @@
+{
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "rootReceipt": "R487-final-physical-turning-circles-receipt.json",
+  "airyConstant": [
+    0.7290111329466467,
+    0.7290111329487439
+  ],
+  "prices": [
+    {
+      "side": 0,
+      "pointRatios": [
+        {
+          "distance": ".0005",
+          "curvatureRatio": [
+            1.0028136569216823,
+            1.0028136569216828
+          ]
+        },
+        {
+          "distance": ".001",
+          "curvatureRatio": [
+            1.0056272948280072,
+            1.0056272948280076
+          ]
+        },
+        {
+          "distance": ".002",
+          "curvatureRatio": [
+            1.011254526055553,
+            1.0112545260555534
+          ]
+        },
+        {
+          "distance": ".003",
+          "curvatureRatio": [
+            1.0168817153587892,
+            1.0168817153587897
+          ]
+        },
+        {
+          "distance": ".004",
+          "curvatureRatio": [
+            1.0225088783554783,
+            1.0225088783554788
+          ]
+        },
+        {
+          "distance": ".006",
+          "curvatureRatio": [
+            1.0200789747922294,
+            1.0200789747922299
+          ]
+        },
+        {
+          "distance": ".01",
+          "curvatureRatio": [
+            0.24802308411722207,
+            0.24802308411722213
+          ]
+        }
+      ],
+      "orders": [
+        {
+          "nu": 3360,
+          "linearAiry": [
+            447.8598436318151,
+            447.8598436331035
+          ],
+          "wholeR498SpectralEnvelopes": [
+            "448.2172",
+            "449.6350"
+          ],
+          "ratioToLinearAiry": [
+            1.0007979200903514,
+            1.0039636426293317
+          ]
+        },
+        {
+          "nu": 8192,
+          "linearAiry": [
+            811.2895866892826,
+            811.2895866916164
+          ],
+          "wholeR498SpectralEnvelopes": [
+            "811.2862",
+            "813.4337"
+          ],
+          "ratioToLinearAiry": [
+            0.9999958255453146,
+            1.0026428458418493
+          ]
+        }
+      ],
+      "northSubspaces": []
+    },
+    {
+      "side": 1,
+      "pointRatios": [
+        {
+          "distance": ".0005",
+          "curvatureRatio": [
+            1.0105254879163101,
+            1.0105254879163106
+          ]
+        },
+        {
+          "distance": ".001",
+          "curvatureRatio": [
+            1.0796672996820542,
+            1.0796672996820547
+          ]
+        },
+        {
+          "distance": ".002",
+          "curvatureRatio": [
+            3.5548747855293708,
+            3.5548747855293716
+          ]
+        },
+        {
+          "distance": ".003",
+          "curvatureRatio": [
+            2.721457524053619,
+            2.72145752405362
+          ]
+        },
+        {
+          "distance": ".004",
+          "curvatureRatio": [
+            2.5861393489233455,
+            2.5861393489233464
+          ]
+        },
+        {
+          "distance": ".006",
+          "curvatureRatio": [
+            2.3169817686750243,
+            2.316981768675025
+          ]
+        },
+        {
+          "distance": ".01",
+          "curvatureRatio": [
+            1.778667931789535,
+            1.7786679317895355
+          ]
+        }
+      ],
+      "orders": [
+        {
+          "nu": 3360,
+          "linearAiry": [
+            215.04336581667226,
+            215.04336581729086
+          ],
+          "wholeR498SpectralEnvelopes": [
+            "282.8950",
+            "291.1730"
+          ],
+          "ratioToLinearAiry": [
+            1.3155253542690477,
+            1.3540199154445407
+          ]
+        },
+        {
+          "nu": 8192,
+          "linearAiry": [
+            389.54696620915524,
+            389.54696621027585
+          ],
+          "wholeR498SpectralEnvelopes": [
+            "467.1958",
+            "475.7703"
+          ],
+          "ratioToLinearAiry": [
+            1.1993311218545328,
+            1.221342588365968
+          ]
+        }
+      ],
+      "northSubspaces": [
+        {
+          "interval": [
+            3360,
+            3600
+          ],
+          "minDimension": 10,
+          "minimumFactor": 1.2563878864235203
+        },
+        {
+          "interval": [
+            8192,
+            8500
+          ],
+          "minDimension": 13,
+          "minimumFactor": 1.1701811971009681
+        }
+      ]
+    }
+  ]
+}
