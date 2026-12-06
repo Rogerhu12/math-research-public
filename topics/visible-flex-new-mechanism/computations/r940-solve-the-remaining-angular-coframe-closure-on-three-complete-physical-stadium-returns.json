@@ -1,0 +1,18 @@
+{
+  "source": "fbfc83b732e4c76bfe2215c652327dfed25c60ba",
+  "primary_reference": 16005963481,
+  "independent_received_boundary": [
+    16009271909,
+    16008434463,
+    47701399345
+  ],
+  "method": "Independent angle ODE on each material meridian, physical-radius splines, signed angular curl, intrinsic Hessian transport, literal world-map reconstruction",
+  "layouts": [
+    192,
+    384
+  ],
+  "regularization": "Lower physical boundary is fixed through four radial derivatives of the radius; the full receiving edge and both of its radial derivatives are free.",
+  "angle_representation": "periodic increment to the hard material winding",
+  "earlier_two_speed_run": 47702414661,
+  "repeated_first_order_solvers": 0
+}
