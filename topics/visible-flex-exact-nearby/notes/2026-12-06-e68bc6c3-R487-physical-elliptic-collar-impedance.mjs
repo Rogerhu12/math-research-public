@@ -29,25 +29,28 @@ function genuineEllipticCollar(replay,trial,root,side,label,options={}){
  const at0=meshPointSource(replay,trial,root),ds=1e-7,kp=Math.abs(metricAt(replay,root+ds)[2].k-metricAt(replay,root-ds)[2].k)/(2*ds),Ls=X.map((x,i)=>{const v=at0(x);return .5*Math.log(v.D*Jac[i]*(Math.sqrt(kp)/(v.Q*Jac[i]))**(2/3));}),
   dLs=Y.map(()=>0),rec=Array.from({length:band+1},(_,j)=>[Y.map(t=>Math.cos(3*j*t)/angles),Y.map(t=>Math.sin(3*j*t)/angles)]);
  for(let j=1;j<angles/2;j++){let a=0,b=0;for(let z=0;z<angles;z++){a+=2*Ls[z]*Math.cos(3*j*Y[z])/angles;b+=2*Ls[z]*Math.sin(3*j*Y[z])/angles;}for(let z=0;z<angles;z++)dLs[z]+=3*j*(-a*Math.sin(3*j*Y[z])+b*Math.cos(3*j*Y[z]));}
- const output=[],stateBounds={minJ:Infinity,minD:Infinity,minW:Infinity,minK:Infinity};
+ const output=[],faces=[0],radialCoefficientRanges=[],stateBounds={minJ:Infinity,minD:Infinity,minW:Infinity,minK:Infinity};
  function bound(m){
+  let minA=Infinity,maxA=0;
   const scal=[0,1,2,3].map(()=>new Float64Array(band+1));
   for(let j=0;j<angles;j++){
    const {x,jac,v}=m[j],A=v.D*jac,C=(v.k/v.w2)/(v.W*v.W*v.D*jac),q=-v.w2*v.V*jac,l=Math.exp(-2*Ls[j]),s=dLs[j];
+   minA=Math.min(minA,A*l);maxA=Math.max(maxA,A*l);
    stateBounds.minJ=Math.min(stateBounds.minJ,jac);stateBounds.minD=Math.min(stateBounds.minD,v.D);stateBounds.minW=Math.min(stateBounds.minW,v.W);stateBounds.minK=Math.min(stateBounds.minK,v.k);
    for(let k=0;k<=band;k++){const [co,si]=rec[k];scal[0][k]+=A*l*co[j];scal[1][k]+=C*l*co[j];scal[2][k]+=(q+C*s*s)*l*co[j];scal[3][k]+=C*l*s*si[j];}
-  }return scal;
+  }radialCoefficientRanges.push([minA,maxA]);return scal;
  }
  let Rprev=at0;
  for(let k=0;k<cells;k++){
-  const x=(k+.5)*dx,Rmid=meshPointSource(replay,trial,root+sg*x),Rnext=meshPointSource(replay,trial,root+sg*(x+dx/2)),md=[];
+  const power=options.radialPower??1,left=length*(k/cells)**power,right=length*((k+1)/cells)**power,dx=right-left,x=(right+left)/2;faces.push(right);
+  const Rmid=meshPointSource(replay,trial,root+sg*x),Rnext=meshPointSource(replay,trial,root+sg*(x+dx/2)),md=[];
   for(let j=0;j<angles;j++){
    const a=X[j],b=Jac[j],dt=sg*dx,v1=Rprev(a),a2=a+dt*v1.speed/2,b2=b+dt*v1.der*b/2,v2=Rmid(a2),a3=a+dt*v2.speed/2,b3=b+dt*v2.der*b2/2,v3=Rmid(a3),a4=a+dt*v3.speed,b4=b+dt*v3.der*b3,v4=Rnext(a4);
    X[j]=a+dt*(v1.speed+2*v2.speed+2*v3.speed+v4.speed)/6;Jac[j]=b+dt*(v1.der*b+2*v2.der*b2+2*v3.der*b3+v4.der*b4)/6;md.push({x:a3,jac:b3,v:v3});
   }
   output.push(bound(md));Rprev=Rnext;
  }
- return {cells:output,step:dx,length,side,stateBounds};
+ return {cells:output,step:dx,length,side,stateBounds,faces,radialCoefficientRanges};
 }
 function solveMatrix(M,R,d){
  const a=M.slice(),b=R.slice();for(let j=0;j<d;j++){let x=j;for(let k=j+1;k<d;k++)if(Math.abs(a[k*d+j])>Math.abs(a[x*d+j]))x=k;
@@ -152,4 +155,4 @@ export function scanJoinedCollars(halves,caps,jsOld,limit=1800){
  }
  return {search:[32,limit],threshold:.003,radial:rows,selected:target,ports};
 }
-export {genuineEllipticCollar,collarImpedance,truePortAngle};
+export {genuineEllipticCollar,collarImpedance,truePortAngle,solveMatrix,localWeylBlock};
