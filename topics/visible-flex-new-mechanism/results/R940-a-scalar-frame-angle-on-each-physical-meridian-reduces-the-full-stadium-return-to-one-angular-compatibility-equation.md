@@ -82,3 +82,15 @@ Run 47702414661 integrated both velocities before introducing the scalar coframe
 Both directly imposed normalized nodal Gram components are below $1.34\times10^{-15}$ and $5.7\times10^{-17}$, respectively, at the three corrected fine solutions. The normalized angular component still has a substantial error. The same between-station reconstruction of the initial reference itself gives a spectral error below $4.14\times10^{-7}$. Every fine motion branch retained a positive discriminant and positive vertical and angular speeds. Thus the measured failures of the full fixed-metric test already occur in the remaining angular condition. The principal curvature figures here apply only at the evaluated points. The complete cap boundary and every-time reach remain separate requirements.
 
 [Two-entry physical development](../scripts/r940_develop_the_actual_return_with_both_radial_and_shear_metric_entries_enforced_and_one_free_angular_metric_entry.py) · [Independent scalar coframe](../scripts/r940_integrate_a_single_independent_coframe_angle_on_each_physical_return_ray_and_fit_its_remaining_angular_closure.py)
+
+## Three real moving coframes and their receiving circles
+
+Run 47704395690 integrated the single new frame angle on every ray and optimized the remaining angular closure. At $\tau=.025,.10$ the model used the real independently modified hard waist. At $.95$ it used the original shifted macro waist. Each case covered the entire interval $[.30,1.34]$ on both angular layouts. The following maxima use one actual physical curve or surface for each row.
+
+| Phase | Held full Gram error | Held maximum absolute curvature | Maximum angular closure defect | Difference of the two closure calculations | Receiving chords $(D_z,D_x)$ | Artifact |
+|---:|---:|---:|---:|---:|---|---:|
+| 0.025 | 0.002548274 | 1.016529655 | 0.003513737 | 2.12561e-5 | 2.84653331, 8.65901170 | 16010966131 |
+| 0.1 | 0.004821100 | 1.023088101 | 0.007258382 | 1.63564e-5 | 3.29666501, 8.19792185 | 16011090559 |
+| 0.95 | 0.011175786 | 1.039083984 | 0.014990477 | 6.19173e-5 | 8.47824547, 3.07598367 | 16011001149 |
+
+The final actual Gram calculation at $.10$ improves on the earlier two-entry evolution. At $.025$ and $.95$ the earlier two-entry construction has the smaller Gram error. Every new transformed metric $g-dr^2$ retained a positive sampled margin, with minimum relative determinant above $.26$. The maximum difference between the actual transverse form error and the independently integrated signed defect was below $3.5\times10^{-6}$ in all three cases. The largest direct six-jet discrepancy at the hard boundary was $3.227\times10^{-5}$ in the macro case. These are finite reconstructed fields. In particular the macro upper edge has two compatible chord lengths but still carries a full relative Gram error above $.011$. The required whole closed metric remains open.
