@@ -1,0 +1,20 @@
+{
+  "name": "H020-60-full-intermediate-field-from-its-measured-80th-source-with-24-HVPs",
+  "script": "amplitude_H020_fixed60_full_intermediate_field_after_its_eightieth_measured_iterate_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H020_fixed60_full_intermediate_field_after_its_eightieth_measured_iterate_4f20805d.json",
+    "--plan-sha",
+    "a4f41d46c52962ef8902e8720a84d5d46f13084b5a0fdecadd272148b6f69c1f",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "268"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "physical_plan": [
+    "parameters/amplitude_H010_fixed45_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.json",
+    "9a5322cab2b60a4863737fa99749362db59ace217c27a965d3ccdeea42228df5"
+  ],
+  "physical_job": {
+    "name": "H010-fixed45-full-and-fourth-controls-between-the-actual-2985-and-3045-fields",
+    "script": "amplitude_H010_fixed45_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.py",
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--plan",
+      "parameters/amplitude_H010_fixed45_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.json",
+      "--plan-sha",
+      "9a5322cab2b60a4863737fa99749362db59ace217c27a965d3ccdeea42228df5",
+      "--max-steps",
+      "80",
+      "--minutes",
+      "265"
+    ]
+  },
+  "worker": [
+    "scripts/amplitude_H010_fixed45_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.py",
+    "00b282b1d808810e05d8f196e8a91139c66a2aeaf7209c4ff5fc381962019cda"
+  ],
+  "archive": {
+    "run_id": 47658027162,
+    "job_id": 146108934883,
+    "source_commit": "54eb91b43150048909e56580cd024906ce1f4a91",
+    "archive_id": 15994440400,
+    "archive_name": "q151-extension-47658027162-1-H010-fixed45-full-and-fourth-controls-between-the-actual-2985-and-3045-fields",
+    "archive_bytes": 218936669,
+    "archive_sha256": "e1edb897d28ef70a62d4bd19b9591879944e620ab16c7f975136994799adb043"
+  },
+  "accepted_fine": {
+    "0": {
+      "ref": "7fa1bf31fdbc96e9c307eabfaf4a9ccb4c9755c7",
+      "path": "results/runs/47642926247/extension-1-H010-45-degree-actual-peak-and-full-controls-with-longer-source-CG/output/fields/i00/material_midpoint_responses.json",
+      "bytes": 21495,
+      "sha256": "812d5e6721b62569ba26f8fdf99da60cc62374a4d0107b9e7b05bfe88c035a8a"
+    },
+    "4": {
+      "ref": "7fa1bf31fdbc96e9c307eabfaf4a9ccb4c9755c7",
+      "path": "results/runs/47642926247/extension-1-H010-45-degree-actual-peak-and-full-controls-with-longer-source-CG/output/fields/i04/material_midpoint_responses.json",
+      "bytes": 21582,
+      "sha256": "9835200027326cc0c9d7d37aedcd905bc90c29a99dd03bc899c00ee0c16f2adf"
+    }
+  },
+  "scope": "Read the original H010/45 intermediate fields for controls 4 and 0. All source arrays, corrections and response comparisons are read from the producing archives. The reader performs no numerical integration or equilibrium search."
+}

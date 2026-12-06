@@ -1,0 +1,49 @@
+{
+  "degree": 60,
+  "original_actions": 3,
+  "maximum_actions": 24,
+  "original_plan": {
+    "bytes": 7417,
+    "path": "parameters/H060_three_full_amplitude_endpoints_recovered_material_4f20805d.json",
+    "ref": "271b0d7956b6907a0337daeff3a8bef8b59ea63f",
+    "sha256": "276aab87c502dbc5f386db9b403c81a83b7bb07b27d264174e15bb9f15c5bc7d"
+  },
+  "physical_archive": {
+    "archive_bytes": 218507511,
+    "archive_id": 15993451559,
+    "archive_name": "q151-extension-47613133039-1-H060-three-remaining-full-amplitude-peaks-own-material-space",
+    "archive_sha256": "70af2c453050061c811bcc195d4908e679303d96beafbb3f94efde34adf97925",
+    "run_id": 47613133039,
+    "source_commit": "271b0d7956b6907a0337daeff3a8bef8b59ea63f"
+  },
+  "control_index": {
+    "path": "results/runs/47664098992/extension-1-read-H060-three-full-amplitude-material-fields-and-source-cursors/output/H060/actual_full_amplitude_sources_and_saved_fields.json",
+    "ref": "18b01f17fa448aa4d69bd0d1a4b12290fbd85627",
+    "bytes": 38961,
+    "sha256": "344bd012a8dd26b471d16b1b1f0e5678915d264f50c093cc25d7d3187c5a8d80"
+  },
+  "member_index": {
+    "path": "results/runs/47664098992/extension-1-read-H060-three-full-amplitude-material-fields-and-source-cursors/output/H060/original_signed_archive_members.json",
+    "ref": "18b01f17fa448aa4d69bd0d1a4b12290fbd85627",
+    "bytes": 38162,
+    "sha256": "f85a3ab59b478e587cb732605ec820c4c370f3ea1c07607ef229045190bc5bce"
+  },
+  "source_contract": "333e5e5d6f17d8bed22dd1971b28cc0e958fb320de5133dc78448fec740a70a3",
+  "old_natural_reference": "a04fa5f313eb800648b57787c5543d32dc7731fdd5d00a98bc614d4f1518808f",
+  "original_x": "22a442af5d43fce951bd76ff9af28497cc49202726666e39dc0eb69640a03751",
+  "current": {
+    "x": "ba0a11a3b0f2aacc49090073ecd9d443257af036dbf54e89f636f656e90df1a6",
+    "g": "9f1d0fa3c6e5fee4d5c4d213094983ae49b7f8078406df7cde29de752a2a05f6",
+    "npz_sha256": "7a3347254faf7622ae9ffb42def18a5ee1e8845edef04f1ff89538bb0d872c09",
+    "progress_sha256": "86132ed588673005e82c5be5a45debdb9db8f8ae1c977f2b9aa26c2b41e7c4c2",
+    "iteration": 80,
+    "source": "G3"
+  },
+  "operators": {
+    "scripts/amplitude_H060_one_full_endpoint_from_its_measured_original_material_state_4f20805d.py": "af641adc123239f450ac80c659334ebedbe5468526d5db24af06511a4850c29d",
+    "scripts/amplitude_H060_three_measured_full_amplitude_fields_on_own_material_space_4f20805d.py": "8fc98e9c78940c88c97aece5716c1931a6d81538900efade908ed1ed57884bcc",
+    "scripts/amplitude_H040_H080_selected_fixed_curve_peak_controls_4f20805d.py": "c7586417f53ba34d7acd5a9f853c16db610b9686f12bb44a00f7ae7c72a1a2fd",
+    "scripts/amplitude_H010_fixed_peak_fields_from_measured_gradients_with_longer_krylov_search_4f20805d.py": "33b4af0c5a3c8f06e6793892ed0ddea9296d7c0d6a5467a9e52f8357dcc30ffc"
+  },
+  "scope": "Only the actual full-amplitude control at this angle. Original three-row source banks, H060 natural blocks, all original constraints, residual and line-search gates are retained."
+}

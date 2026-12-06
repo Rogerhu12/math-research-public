@@ -1,0 +1,20 @@
+{
+  "name": "H060-60-full-amplitude-from-its-measured-80th-field-with-24-HVPs",
+  "script": "amplitude_H060_one_full_endpoint_from_its_measured_original_material_state_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H060_fixed60_full_endpoint_from_actual_80th_material_field_4f20805d.json",
+    "--plan-sha",
+    "0ad21732ce9bbeb17899c1bd938cda4b7795cb3ce57cabed0d43be3fdc7f9721",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "268"
+  ]
+}

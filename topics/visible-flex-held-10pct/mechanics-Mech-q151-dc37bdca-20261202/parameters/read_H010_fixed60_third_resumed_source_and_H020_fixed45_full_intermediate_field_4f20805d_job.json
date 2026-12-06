@@ -1,0 +1,14 @@
+{
+  "name": "read-H010-60-control3-and-H020-45-full-intermediate-from-two-measured-archives",
+  "script": "read_H010_fixed60_third_resumed_source_and_H020_fixed45_full_intermediate_field_4f20805d.py",
+  "args": [
+    "--request",
+    "parameters/read_H010_fixed60_third_resumed_source_and_H020_fixed45_full_intermediate_field_4f20805d.json",
+    "--request-sha",
+    "8a18beaeef08e25ea6500da7f501c69aa73c8e510a9fed784ae4832abcf3853d",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

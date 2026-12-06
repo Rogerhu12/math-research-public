@@ -1,0 +1,14 @@
+{
+  "name": "read-H010-fixed45-full-and-fourth-actual-intermediate-material-controls",
+  "script": "read_H010_fixed45_full_and_fourth_controls_in_the_measured_intermediate_material_space_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/read_H010_fixed45_full_and_fourth_controls_in_the_measured_intermediate_material_space_4f20805d.json",
+    "--request-sha",
+    "32648eafc838274d60adb16cd0dfa6b299e055d2f468ffd5064f10b1435939c7"
+  ]
+}

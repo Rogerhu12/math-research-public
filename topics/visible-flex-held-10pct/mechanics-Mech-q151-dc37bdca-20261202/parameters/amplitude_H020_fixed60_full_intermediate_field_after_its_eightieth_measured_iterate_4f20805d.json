@@ -1,0 +1,36 @@
+{
+  "physical_plan": [
+    "parameters/amplitude_H020_fixed60_full_endpoint_at_the_intermediate_3009_material_level_4f20805d.json",
+    "4285bc6a566b33c64e9bd3643ef09182e8d14576f227c34e7448d354dcb377fe"
+  ],
+  "physical_worker": [
+    "scripts/amplitude_H020_fixed60_full_endpoint_at_the_intermediate_3009_material_level_4f20805d.py",
+    "8ca53f49428fc71dbd81c309e984aec570a4413827bd1bb020b3c6bed99c22f7"
+  ],
+  "longer_search": [
+    "scripts/amplitude_H010_fixed_peak_fields_from_measured_gradients_with_longer_krylov_search_4f20805d.py",
+    "33b4af0c5a3c8f06e6793892ed0ddea9296d7c0d6a5467a9e52f8357dcc30ffc"
+  ],
+  "actual_intermediate": {
+    "path": "results/runs/47664098992/extension-1-read-H020-60-actual-full-endpoint-at-intermediate-3009/output/H020_fixed60_actual_3009_field_and_comparisons.json",
+    "ref": "2231ea80276f7bcf062dcde976c67eaa75fbe0c1",
+    "bytes": 10723,
+    "sha256": "b58e3ee88f020e34c230e56549abb786fae682b508d9c7057cda7c098912ff3d"
+  },
+  "archive": {
+    "run_id": 47658027162,
+    "job_id": 146108934844,
+    "source_commit": "54eb91b43150048909e56580cd024906ce1f4a91",
+    "archive_id": 15993102172,
+    "archive_name": "q151-extension-47658027162-1-H020-fixed60-full-amplitude-middle-surface-at-intermediate-3009",
+    "archive_bytes": 216900247,
+    "archive_sha256": "b61739db6adb4a5be5792496beacb08fbb64432a1c099a0be131cff2cf79a669"
+  },
+  "current": {
+    "member": "correction/7ed4ace9f4279fa693af6747792ad3806bc11867c0c9901ad40ebdf4fa9529a8.npz",
+    "x_sha256": "7ed4ace9f4279fa693af6747792ad3806bc11867c0c9901ad40ebdf4fa9529a8",
+    "g_sha256": "8d3c2b0d535c6e437d5b929314496e12ca4fc67b8599a82c7d6b14e8a408b681",
+    "sha256": "0a0fea5b3a64df2b1db4b13ebf173897e13002a408cefd97d5dab8798076cee7",
+    "iteration": 80
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "read-three-266-grip-paths-and-the-4197-field-source-cursor",
+  "script": "read_three_266_held_paths_and_H060_4197_independent_source_state_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_three_266_held_paths_and_H060_4197_independent_source_state_4f20805d.json",
+    "--plan-sha256",
+    "38507768fb5bbbc1fbc70fcd766c4a041fff16ead270a8d31112e2e3a24e788f",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
