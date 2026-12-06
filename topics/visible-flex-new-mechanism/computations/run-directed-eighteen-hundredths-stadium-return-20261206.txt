@@ -1,0 +1,1 @@
+2026-12-06. Replay the complete 3,045-leaf integer proof for the d=.18 returned closed stadium sphere and the rational support bounds for d=.18 and .20. No numerical Gauss–Codazzi field is recomputed.
