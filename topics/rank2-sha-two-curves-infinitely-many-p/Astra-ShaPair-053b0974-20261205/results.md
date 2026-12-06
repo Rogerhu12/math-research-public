@@ -472,3 +472,8 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 ### R100 补充：全部固定地点平移恰生成原principal ideal
 
 完整证明：[all fixed-place translates](results/R100-supplement-all-fixed-place-translates-of-the-original-signed-toric-measure.md)。固定有限S后，对任意S-supported right translate（含任长非交换word），完整原λ₀普通toric measure均为原M137♯M219乘一个无T-pole的old Laurent multiplier；全部实际整specialization生成的ideal恰为原ideal。Tunnell–Saito局部Hom≤1与已校准正的B₀₀常数给相对functional，未除可能为0的global L；密度只用于代数系数校准，cofinal投影极限保全部imprimitive parents。固定S的Haar分母支持及原μ=0给所有word统一整性。raised parent在原remote split-unit平均中若identity为0则处处0，非零值必含额外prime-to-ℓ角色；inert首星的norm和再一次log投影也精确杀掉所有kD。任意非零raised function不直接给原混合矩单位。
+
+
+### R99 补充：保留全部原返回站点的真实旧向量变化
+
+完整证明：[exact old-test change](results/R99-supplement-a-fixed-old-change-preserving-the-original-return-sites.md)。取δ137=3+8i、δ219=11+4i，分别norm73/137，使d·Nδ|d*。两张真正fixed Jacobi截面F_d(δz)−F_d(barδz)的全对角严格为(1−[γ])(1−[γ⁻¹])X_d。旧两行所有Gaussian返回site（含已证完整零盒）逐点保留，同一个good Hecke child law、固定integer alphabet和高primitive非零也保留，但无条件已有2X̃_d∈I⁴。故这些性质合起来仍不能取代原old投影的特殊信息。另用CP¹ chordal packing逐parent找未受三个平移禁集覆盖的child，构造整数child-sum右逆，说明这些物理零约束本身不强加coarse同余；未对该一般lift虚加house界。

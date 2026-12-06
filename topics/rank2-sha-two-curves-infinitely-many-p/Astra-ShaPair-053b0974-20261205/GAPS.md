@@ -450,3 +450,8 @@ X_d=C/e_d V_d是全层全site恒等式，原P_d符号平方和ordinary parent均
 ### 全fixed-S ideal与raised evaluation不同
 
 局部rank-one相对functional只除固定正B₀₀，不除global period；uniform整性用每个实际series的μ而非声称全部word的代数Laurent系数同有界分母。任意raised向量非zero与原toric functional非zero仍是不同命题；精确missing-character及modℓ投影反项已写出。
+
+
+### 几何返回数据不能唯一识别原principal阶
+
+反检使用真实固定Jacobi截面且保同一返回集合，并非随意构造数组。所有深层非零与某些浅层偶然零须区分；附录只证parent整提升，不声称这些自由提升保固定house。新donor工作不能仅由普通函数的Bézout或共同divisor，推断完整ordinary measure的有界逆。

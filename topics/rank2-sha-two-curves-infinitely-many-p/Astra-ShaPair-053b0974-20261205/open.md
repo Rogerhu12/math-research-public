@@ -577,3 +577,8 @@ canonical相位、每个retained Euler、cyclic odd quotient和identity反射已
 ### 固定有限地点所有words的范围已闭合
 
 不再搜索仅靠同一λ₀ test vector的fixed-S right translate或任长非交换word来降低原principal阶：其整ideal已证明恰为原ideal。若使用raised parent，必须明确证明原unit-character投影本身非零，不能把额外s角色或需除q+1的非整投影算入。继续实际移动study的原对角Y/原混合矩或不同有效全局输入。
+
+
+### 原old test的信息必须保留
+
+新实际Jacobi反检保全部原Gaussian返回site、完整good Hecke law、非零有限alphabet却无条件2I⁴。所以连续零盒/同Hecke谱/整数primitive不能单独推出原Y非整。当前转向固定theta差donor的一阶精确非零与原两截面的真实系数表示；表示存在及其Amice分母的严格预算须分别证明，尚未完成。

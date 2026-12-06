@@ -17,7 +17,7 @@
 
 已核Agboola2026与Burungale–Disegni2020的非零前件/变参scope，见[高度增量](notes/literature-increment-heights-and-reciprocity-20261205.md)。BCGS2026不界最小支持，Buium–Poonen2009只检实际CL关系，见[全导子与CL增量](notes/literature-increment-kolyvagin-and-canonical-lifts-20261205.md)。R188 arbitrary-pair先例已归先。Castella–Sano2611.34704v1的finite-Sha、非CM残余像及辅助torsion前件已核，见[等变Heegner增量](notes/literature-increment-equivariant-heegner-scope-20261205.md)；未给本题供给。
 
-已核[多支容量/分行量词](notes/eight-marker-adelic-multibranch-scope.md)：BCL、CL–Noûs、Herblot、CDT均未给逐p挑一支的免费全位判据。已刊Fuchs等2026 Prop3.8/原S_sq逐项核，应用见R99全odd补充；Wei Zhang(11.1)、Voight28.5.3原文用于R100。新会8c3a7e1d R1及b3775ba7 R1已全文归先，近似/exact Laurent优化不重做。六新会交接已接读。2611.09192v1、已刊definite toric-period与global splitting增核见[增量](notes/literature-increment-derived-classes-and-definite-toric-periods-20261205.md)。
+已核[多支容量/分行量词](notes/eight-marker-adelic-multibranch-scope.md)：BCL、CL–Noûs、Herblot、CDT均未给逐p挑一支的免费全位判据。已刊Fuchs等2026 Prop3.8/原S_sq逐项核，应用见R99全odd补充；Wei Zhang(11.1)、Voight28.5.3原文用于R100。新会8c3a7e1d R1及b3775ba7 R1已全文归先，近似/exact Laurent优化不重做。六新会交接已接读。另核2604.20662v1的Conj4.8/Lem4.10及2508.08472v2前件，见[polylog增量](notes/literature-increment-polylogarithms-and-wieferich-20261206.md)。2611.09192v1、已刊definite toric-period与global splitting增核见[增量](notes/literature-increment-derived-classes-and-definite-toric-periods-20261205.md)。
 
 ## 当前已证接口
 
@@ -31,7 +31,7 @@
 
 - R99全塔：Fuchs族整个U_J有64W_J∈I⁴；任h≤3 compatible full generators的zero-augmentation primitive乘64全整，同一Haar方向全塔house≪B√|U_J|log^h(2|U_J|)Jlog²(J+2)。fixed rational rotation真span维数≥φ(q^(J−1−a))，不能借有限Brandt值构造有限维log反演。两原self表逐点为C/e_d V_d，故同一前件也各有64X_d∈I⁴；base、phase、完整parent核定。新同时零池在正密度J上有≫q^(J/2)/loglog(q^J)个两原对角strict zero sites；原Gaussian四平方返回已付。Sardari已证6+ε进一步给每c₀ modq^k中的实际共同零盒，只要q^k∏ℓ_i^H_i≤q^(J/(12+η))；同一raw二阶primitive为整数等差/加法分离片段，仍不等于wild纤维零或principal非零。
 
-- R99真composite：对α由任有限good Gaussian单轴素幂组成，完整X_α=Cα⁻¹Σ_a P₁₃₇(a/α)P₂₁₉(ca/α)仍落同一fixed Gaussian alphabet。原unary trace精确ε_d,l λ，first删除保t−ε₁[s]−ε₂[s⁻¹]、higher树与l−1根纤维。分离odd Sylow的Fuchs族cofinite双bad迫完整非cyclic群64X_α∈I⁴；不能在全群虚构一个generator逆。canonical Gaussian旋转全theta空间满足G_βG_α=G_αβ，故barX_α(c)=ε_αX_α(ρ/c)绝对相位已定。合成odd cyclic quotient保真Euler单位筛；单identity z∈Q(i)和1+(Re z)²+3(Im z)²同时读取各study的原r≤3分母，house仍随真实全modulus增长。
+- R99真composite：任有限good Gaussian单轴素幂α的同一完整X_α仍有固定alphabet；G_βG_α规范给绝对反射。first删除保两horizontal平移，higher保真实root fibre。cofinite双bad给非cyclic全群64I⁴；明确cyclic商后一个Q(i) identity/正有理读数精确跟踪各study分母，真实√modulus house尚未突破。
 
 - R99对角新接口：同一actual X¹³⁷,¹³⁷+3X²¹⁹,²¹⁹=Y为固定integer alphabet。对q=1(mod4),−1(mod3)，绝对pure相位ε_d^J、a₁₃₇²,a₁₃₇a₂₁₉,a₂₁₉²∈Q_q与−3 nonsquare给原Y的T²系数非零 iff 至少一原M′非零。真composite wild-only cyclic quotient的两个centered差逆在identity给z∈Q，各q_i分母exact J_i−1−min_d v(Ca_d²)，双bad则为0；无其它分母素数。两行真实不同Euler用common companion return保mod q_i同单位。house仍含全部tame纤维与√|G|，未证明任有限例外外出现增长。
 
@@ -43,15 +43,15 @@
 
 R64原single/double支持及R86–94给固定p的usual有限双向判据；需无穷moving p排除两原principal M′同时消失。共同AP上的1244U_q全角张量、完整负母principal及trace-zero X都是原接口，尚无独立水平非零下界。
 
-当前优先真对角有理identity分母与同study多辅助混合低阶项的强制非零；fixed old谱/相位/单genus均已付。原Hankel/Padé仍保wild、nongenerator、marker-split及arch费用，raw零池或nonprincipal非零不移作principal。
+当前优先固定theta差donor的精确一阶非零如何经完整isogeny系数表示传入原两P_d，以及原Y有理分母/原mixed矩供给。前者仍欠表示存在与严格Amice分母预算。新真实old差test可保全部原零盒、Hecke law、finite alphabet却无条件2I⁴，不能忽略原old投影。原Hankel/Padé仍保wild、nongenerator、marker-split及arch费用，raw零池或nonprincipal非零不移作principal。
 
 #85/#84/#86同步及提交号见[协调记录](notes/coordination-backlog-20261205-1902.md)。较早路线和已排除的桥均保存在结果/open/GAPS，不重做。
 
 ## 实际同步与规则
 
-最近已确认public actual pull读5beb0717，根/题面未变；00:45:09 private实际pull读16182ab3、私根未变。公库新pull先遇满盘，清除本会已核干净可再建私库副本后重试；随后执行端离线、原生receipt不可恢复。00:48确认远端尚无本结论，改用main compare-and-swap保同一已审内容；API读点不冒称actual pull，恢复后补实际同步。
+01:01:36 UTC执行端恢复，新clean分支actual pull读59c493b3、公根/题面未变；00:45:09 private实际pull读16182ab3、私根未变。离线期间五项经main CAS保存，均已进入native sparse目录；API读点未冒称actual pull。#85/84/86最新同步IDs 7448738698/7448738864/7448739007。
 
-- public_read_commit: 68b8fb04a5591b43c9eb50635006e2eaae12f9d2
+- public_read_commit: f52075d9c09500c9356de3bdd77a1251d137d53f
 - private_read_commit: 16182ab3518598b9f0031b13f83dbcc8c6daf35f
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
