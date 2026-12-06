@@ -49,3 +49,30 @@ Use any smaller \(b\) as well. When \(v_*=(1+v_0-V/b)/2>-1\), a horizontal segme
 Feasible endpoint values imply \(V\ge b(1-v_0)\), placing the intersection of the two affine bounds in the integration interval. This estimate allows multiple vertical turning points.
 
 For example, \(m\le.2,\ u_+\le.0125\) imply \(b\ge.43\sqrt{.96}>.421\). Use \(b=.421,\ V<1.3323,\ .178<v_0<.179\), giving \(v_*>-.995\). On this range \(F(v_0)<1.181\), while \(F(-.995)>-\pi/2+.1+.099\), the latter from \(\cos(.1)> .995\). Consequently \(L<2.616\). The true terminal chord of these two prescribed marks is \(\sqrt{(a-x)^2+(H+A)^2}>2.719\). Even at \(10^{-6}\) tolerance transport of the initial path can multiply its length by at most \(\sqrt{(1+10^{-6})/(1-10^{-6})}\). These two bounds exclude such an initial arc, including all exactly mirror-symmetric height-monotone profiles. A new starting shape retaining these end poses must avoid the stated section bounds or the very existence of this connecting transverse arc. Allowing substantial out-of-plane normals, vertical backtracking, or a new terminal hard pose changes the corresponding physical input.
+
+## The complete physical harmonic clock and the motion of each response bound
+
+Let \(h\) denote the primal trial for the selected input trace, \(\psi+cu\) the stream trial for its rotated trace, \(A_h\) the primal upper energy, and \(R=L(\mathrm{rotated})/A_h\). For a scalar trial \(a\), write \(g_a=\nabla_\Sigma a\), and \(P_T=I-N\otimes N\) for the tangent projector. Under an ambient displacement \(V\), the derivative of its integrated energy with the material trial held fixed is
+\[
+ \int_\Sigma M_a:DV\,dA,\qquad
+ M_a=|g_a|^2 P_T-2g_a\otimes g_a .
+\]
+Both trial fields here are at stationary points of their assembled linear variational problems. The dual optimum differentiates with a minus sign in front of its quadratic term; the material boundary pairing is fixed. For a fixed extremal trace the derivative of the quotient has the ambient tensor
+\[
+ T=-\frac{M_{\psi+cu}+R\,M_h}{A_h}.
+\]
+The density is tangential, symmetric and trace-free. If \(V=fN\), and the shape operator uses \(b_{ij}=N\cdot X_{ij}\), the signed normal density is \(-T:S\). This statement also applies to the fixed extremal trace without any simplicity assumption on the top generalized eigenvalue. The quantity differentiated here is the specific finite lower/upper quotient.
+
+The [physical-field reader](../scripts/r940_recover_conformal_response_stresses_and_the_true_physical_harmonic_clock_from_the_saved_smaller_lobe.py) uses only the retained physical and variational arrays. At all 18,639 and 54,236 actual points it recovers the constant upper-one/lower-zero harmonic trial in native six-jet form, its true Cartesian tangential gradient, and its covariant Hessian on each open radial trial cell. In particular \(\nabla^2_{ij}\sigma=\sigma_{ij}-\nabla_\Sigma\sigma\cdot X_{ij}\). Across a radial finite-element knot the two traces of the radial gradient may differ. A smooth material clock for a subsequent coordinate construction still needs its own regularization and checks.
+
+| Physical piece in the fine solution | Range of \(\lvert\nabla_\Sigma\sigma\rvert\) | Integral of the signed normal response | Integral of its absolute value |
+|---|---:|---:|---:|
+| Upper fan | .01878–2.15540 | −.73882 | 2.32746 |
+| Curtain | .01733–4.54414 | −1.21863 | 1.40408 |
+| Lower fan | .02016–6.94992 | −4.55742 | 5.33053 |
+| Floor | .10424–1.80484 | −.85503 | 1.33681 |
+| Reflected neck and exit | .23226–1.86179 | −.00143 | .19555 |
+
+The strongest integrated load is on the lower fan; on the coarse grid its absolute integral is 5.26959. Individual maxima are substantially more sensitive to the grid, 94.02 on the coarse and 47.27 on the fine grid in this piece. Independent direct integration recovered the two original fine energies as 1.707456579498 and 5.799196856960. With \(b(z)=\sin^4(\pi z/1.30)\) on \(0<z<1.30\) and zero elsewhere, the fine trial ratio derivatives are \(-.93702\) for \(b(x,y,0)\), \(-.67683\) for \(b(x,-y,0)\), and \(+.33132\) for \(b(x^2-y^2)e_z\). The azimuthal field \(b(-y,x,0)\) gives \(+.00040225\); its coarse value was \(+.00484323\). For all nine physical trial directions, the sum of absolute piecewise discrepancies against central finite differences of the same admissible energies did not exceed \(2.04\,10^{-10}\) on the fine grid. These differential measurements do not supply a finite deformation passing the terminal distance or tube constraints.
+
+Run **47647755763**, job **146076520022**, source **ba4fed54b7166c29584f6549cffd14ddd71eaf9e**. Artifact **15987136551**, 10,991,427 bytes, SHA-256 **f566da3e0fce6d8cc98d9f8931388304e468d6a189402c66c075e0b3a28b06c0**, contains ten pointwise complete physical field tables, with native and Cartesian clock data, both response covectors, the ambient tensor and signed normal density, and the actual integration weights. No new surface point or PDE solution was needed.
