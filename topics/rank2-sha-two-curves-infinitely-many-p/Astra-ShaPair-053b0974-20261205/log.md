@@ -642,3 +642,8 @@ root全文读3fc67fcd及已登记R43全autocorrelation稿（尤其(5)）；globa
 ### 2026-12-06 00:50 UTC — 原对角表在每个角圆柱中的长连续零盒
 
 root全文核19e0bc52，global独立全审通过。root亲读Sardari arXiv1510.00462v4(5Sep2018) Th1.2全statement，已刊Duke168(2019)1887–1927，使用四变量odd N的6+ε而非Conj1.3的4。CRT local vector(1,h,c₀,0)、barδ^H整除y、real ball避轴、2ε<η余量、Gaussian唯一分解判distinct与单/双方向difference telescoping逐核。其64整性现在明确引用刚提交的原self塔aa826b9e3f3564d50b636cd0d7456f372349710b，CAS一次竞争后重读main成功。零池#85已评7448679513。
+
+
+### 2026-12-06 00:52 UTC — 同一signed genus的两颗不同惰性首星
+
+root全文核7abede37，global独审通过。核selftwist+延拓不改原G样本，全部even角色逆Fourier、joint old-level mixing与old qr平方根使conjugation跨norm coset有效。raw CRT不除F_v×；Φ₂=−1/v、integral=1/v、Adj/η/ζ各L-factor给β_v=v/(v+1)²。same R28 augmented usual-Fitting在任有限abelian conductor中的已登记证明已全读；一bad得I⁶足以读T_q²T_r²，故first×first原mixed估值至少ceil(a/2)。圆柱零盒已CAS推b00bd44e406dd79bcfcf53c6ad70fb3dd065af5b，竞争两次均重读main后成功，规则未变。

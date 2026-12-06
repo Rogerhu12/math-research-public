@@ -567,3 +567,8 @@ canonical相位、每个retained Euler、cyclic odd quotient和identity反射已
 ### 指定圆柱的零盒已经有实际提升
 
 不能再把‘某个prefix是否含长实际零段’列为欠项：在定量范围q^k∏ℓ_i^H_i≤q^(J/(12+η))已对每prefix证明。正向剩余是这些同一primitive的整数等差/加法分离片段如何控制identity及完整纤维，而非另取一组随机方向借其house。
+
+
+### 真双惰星的一阶乘一阶供给
+
+原single genus、norm coset、old角色、反射相位和inert local normalization现已接好，目标可直接取同一Z表的first×first mixed矩。需对任有限S外study ℓ给真实单位/浅赋值；任意raised parent、Petersson平均或disc622的Chebotarev determinant不代替此数。

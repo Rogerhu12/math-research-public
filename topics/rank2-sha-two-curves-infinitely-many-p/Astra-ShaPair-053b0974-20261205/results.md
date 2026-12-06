@@ -462,3 +462,8 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 ### R99 补充：每个指定角圆柱中的实际共同零盒
 
 完整证明：[angular zero boxes](results/R99-supplement-diagonal-zero-boxes-in-every-angular-cylinder.md)。固定q后可用Gaussian ray classes选g_i=δ_i/barδ_i为所有U_J的full generators。若q^k∏ℓ_i^H_i≤q^(J/(12+η))，在上述同一正密度返回层上，每个c₀∈U_k有一个lift c，使两原self rows在c∏g_i^a_i、0≤a_i≤H_i全严格零，且盒子vertices不同。证明用Sardari已证四变量odd target的6+ε定理和实际local exact解，未用其4指数猜想。k,H可随J线性增长。单方向同一个raw第二primitive在−1…H+1为等差段，两方向同一个mixed primitive为加法分离；Fuchs反设下乘64后值/斜率全整。每圆柱有一lift不等于整fiber零，identity初值和斜率未控制。
+
+
+### R100 补充：原signed genus上的两颗不同惰性首星
+
+完整证明：[two inert first stars](results/R100-supplement-two-inert-first-stars-on-the-signed-genus.md)。同一disc3 F₀先取χ_K norm-selftwist的+延拓，单惰星离开支撑、两惰星返回；q,r≡−1 mod深old M的原λ₀表Z(a,b)取固定Gaussian alphabet，每行每列严格和0。以全even split Fourier和cofinal mixing把原反射延至norm-one全类，再用norm qr与old sqrt(qr)传至两惰星，得到barZ=v₀Z(δ_q/a,δ_r/b)。raw R28完整(O/v)×计数保−4N，无除v−1；local β_v=v/(v+1)²逐项算定，原z²与A137♯A219的差精确在(N_q,N_r)。若ℓ^a|q+1,r+1，则任一原usual primary无限已迫真正first×first mixed矩整除ℓ^ceil(a/2)；mixed unit会同时证两条finite。不同disc622 Kummer localization的未知Γ没有移作该scalar unit，仍缺无限study非零。

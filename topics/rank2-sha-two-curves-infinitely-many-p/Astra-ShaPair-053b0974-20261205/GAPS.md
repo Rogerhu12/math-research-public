@@ -440,3 +440,8 @@ X_d=C/e_d V_d是全层全site恒等式，原P_d符号平方和ordinary parent均
 ### Sardari零盒的准确量词
 
 四变量仅用odd目标、任modulus与逐place exact lift的已证6+ε指数；正指数slack使同一大J统一所有允许classes。一个圆柱含一段真实零轨道不表示每个lift零，也未产生principal低阶非零。
+
+
+### 两惰性首星仍须原scalar非零
+
+两个不同惰性辅助可返回原norm component且给两个独立ℓ方向；单星恒零、重复同q不是两个CRT方向。norm理想只在正确截断消去，未把disc622未知Γ当disc3已知单位。
