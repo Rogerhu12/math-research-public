@@ -4,16 +4,16 @@ Fix an oriented closed embedded surface Σ and two physical heights a<b on its u
 
 Let w²=1−N_z², let v=1+cB, and write A(c) for the area of the transformed surface. Direct application of the cofactor to the original unit normal gives
 
-$
+$$
   A(c)=\int_\Sigma \sqrt{1+(v^2-1)w^2}\,dA,\qquad
   A'(c)=\int_\Sigma\frac{Bv w^2}{\sqrt{1+(v^2-1)w^2}}\,dA.
-$
+$$
 
 The derivative is strictly positive on any connected surface crossing the open support in height. For c in a compact subinterval of (−1,∞), let m be a common positive lower bound on v. The coarea formula and Cauchy–Schwarz give the quantitative estimate
 
-$
+$$
  A'(c)\ge \min(1,m)\,\frac{\left(\int B(z)\,\mathcal H^1(\Sigma\cap\{Z=z\})\,dz\right)^2}{\int_\Sigma B\,dA}.
-$
+$$
 
 Indeed v/√(1+(v²−1)w²)≥min(1,v), and the weighted integral of |∇Σz| is the weighted integral of level lengths. The derivative lower bound turns any certified two-sided area error into an upper bound for the coefficient error in a bracket containing the true root.
 
