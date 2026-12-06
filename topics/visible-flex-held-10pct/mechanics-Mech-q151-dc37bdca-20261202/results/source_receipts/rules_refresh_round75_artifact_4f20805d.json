@@ -1,0 +1,58 @@
+{
+  "round": 75,
+  "run_id": 47601112973,
+  "run_number": 239,
+  "workflow_attempt": 24,
+  "workflow_head": "8c3bb56f5640536142b9b7def636ff35e03fa6af",
+  "case": "rules-refresh",
+  "previous_round": {
+    "source_commit": "f679f105fb5920985ad47dfc51ff5fd4fc97e66c",
+    "artifact_path": "results/source_receipts/rules_refresh_round74_artifact_4f20805d.json",
+    "artifact_sha256": "a4255a43c23d4913e21977b9cd6f677289caaf4707a11d7b49a65efe3cd28536",
+    "original_result_path": "results/source_receipts/rules_refresh_round74_original_4f20805d.json",
+    "original_result_sha256": "6133048aea63877713e02e97f1f32d5e60a0713e0e2f1d6cb21381d18958203a"
+  },
+  "completed_job_id": 146140655048,
+  "job": {
+    "name": "rules-refresh",
+    "started_utc": "2026-12-06T15:38:03Z",
+    "completed_utc": "2026-12-06T15:45:50Z",
+    "conclusion": "success"
+  },
+  "all_pulls_completed": true,
+  "completed_utc": {
+    "Rogerhu12/math-research-public": "2026-12-06T15:45:26.641728+00:00",
+    "Rogerhu12/math-research": "2026-12-06T15:45:33.672789+00:00"
+  },
+  "interval_since_previous_actual_pull_seconds": {
+    "Rogerhu12/math-research-public": 2132.210714,
+    "Rogerhu12/math-research": 2135.918138
+  },
+  "root_readmes_match_previous": true,
+  "public_topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+  "request": {
+    "mode": "single_job_rerun_on_independent_rules_anchor",
+    "requested_utc": "2026-12-06 15:37:54 UTC",
+    "previous_job_id": 146129616206
+  },
+  "artifact": {
+    "id": 15995363741,
+    "name": "q151-extension-47601112973-24-rules-refresh",
+    "bytes": 3236,
+    "sha256": "6cef08bd2489e8e1ce75d431ba4c4eec8b1362b6841e64d58db1d29528f96ad4",
+    "member": "rules.json"
+  },
+  "verbatim_result": {
+    "path": "results/source_receipts/rules_refresh_round75_original_4f20805d.json",
+    "bytes": 1548,
+    "sha256": "9305920658a340cec9735426dad3e8a27a861e1686604f7063337b386223b8ea",
+    "git_blob": "d33879b75b7e64471775f26b50a04af641f25f5f"
+  },
+  "mirrored_manifest": {
+    "path": "results/runs/47601112973/extension-24-rules-refresh/run.json",
+    "bytes": 1562,
+    "sha256": "ce9a993a254c60899b22ce4ef02df1cb6813db7feb403a5227daa8264544c468",
+    "blob": "cd7af55db52b6c47f18b2daedbcb8beb750d438a",
+    "source_commit": "17b3a7eb5349b0805a46e14c51412c8adcda5823"
+  }
+}
