@@ -259,7 +259,7 @@
 
 - [R468](results/R468-the-gripped-shoulder-excludes-every-matched-positive-polar-cap-from-its-witness-ball.md)：R464真长肩的Gauss单绕与窄轴支持平面使任何全缝匹配的正规正上帽避Y的.346球；整上下像保>.343，完整闭合/diam/reach仍待。
 
-- [R469](results/R469-a-wider-genuine-first-moment-continuum-and-a-horizontal-zero-exclusion.md) 原位扩至整个 $[4/32,27/32]\times[-1,1]$：两条s侧真实首矩严格异号，R467直接给横贯该完整频带的同一紧连通零集。两个t端首矩零限制于 $(-5/8,5/8)$；新低 $s\in[1/16,1/8]$ 的真实首矩零均有 $d_2>3.72283808\cdot10^{-6}$。仍须整二维度或实际零集连接，继而完整C。
+- [R469](results/R469-a-wider-genuine-first-moment-continuum-and-a-horizontal-zero-exclusion.md) 已扩至真矩形[4/32,27/32]×[-1,1]：两s侧d1>.00018598143与d1<−.00000795319，故同一真d1零紧连通集覆盖23/32；低t0在[-1/4,5/16]真d2>.2070464µ，高t1在[-3/16,1/8]真d2<−2.6526026µ。端条与中间共同零连接及整C仍待。
 
 - [R470](results/R470-an-all-amplitude-fourfold-directional-curvature-chart-through-an-overhanging-positive-cap.md)：整个过赤道正极帽的全幅D4方向曲率图，绕6的比较、≥12交替、mean/cos4两个输出及(a′+2)/a曲率门全付；真完整混合及两低行匹配仍待。
 
@@ -275,7 +275,7 @@
 
 - [R476. 全局自伴中心势Jacobi与固定转点](results/R476-a-globally-self-adjoint-centered-potential-jacobi-operator-with-fixed-turning-circles.md)：W^−3/2(det(Hess v−g)−KW)的精确近解自伴式、残差type修正、全局通量与真零重建星形闭嵌入；全高/低逆及非线性真零仍待。
 
-- [R477](results/R477-sixteen-genuine-frozen-rows-and-a-full-profile-gap.md) 对同一R455高盘付sup>.00191049696、L2>.00120876603的完整差；只改mean/前三非恒行保此下界，改metric会动高行，未排全族。R469真首零连通域已[4/32,27/32]，两t端首零限制于(−5/8,5/8)；新第八余弦横贯零集未与首矩零合一。
+- [R477](results/R477-sixteen-genuine-frozen-rows-and-a-full-profile-gap.md) 对同一R455高盘付sup>.00191049696、L2>.00120876603的完整差；只改mean/前三非恒行保此下界，改metric会动高行，未排全族。R469当前真首零连通域见其条目；不同高矩零尚未与首矩零合一。
 
 - [R478](results/R478-two-genuine-threefold-polar-caps-with-full-quantitative-boundary-graphs.md) 已对实际weakGerm九模输入给两个真实完整三重正极帽：全模收缩、正规C²嵌入及完整边界图均已付；南/北相对b=A误差<2.843e−9/3.410e−9，真实北时钟差单独收费。中带仍为近解，全闭匹配未付。
 
