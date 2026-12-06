@@ -60,6 +60,8 @@
 
 ## 历史索引
 
+- [One space–time polynomial moves the extended capped spindle](notes/2026-12-06-47589422162-one-spacetime-polynomial-on-the-extended-ellipsoidal-spindle-preserves-the-sampled-curvature-margin-and-misses-the-terminal-metric.md) The fixed initial tensor has a terminal sampled relative error of 17.204 ppm. Four time intervals retain positive sampled bending and support margins.
+
 - [Full angular principal-bend and material-speed budgets on seventeen directions](results/R940-the-full-angular-principal-bending-budget-selects-one-extended-positive-cap-reference-from-seventeen-closed-spindle-directions.md) The best first-order budget reaches .16764845 at the waist of the extended positive cap, about 11.6% of the target. Nonlinear realizations remain a separate question.
 
 - [Six curvature-constrained deformations of the negative-waist sphere](notes/2026-12-06-47588199987-six-finite-deformations-of-the-negative-waist-sphere-meet-two-endpoint-metric-and-bending-tests-but-the-first-time-interval-still-exceeds-one-ppm.md) Measured three-component metric, principal curvature and signed balls; at A=.009 the first interpolating interval exceeds one ppm.
