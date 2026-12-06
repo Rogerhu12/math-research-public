@@ -1,0 +1,52 @@
+{
+  "source_commit": "36f9c3625126a901552da587bc98bfba64c6f2a0",
+  "published_loads": [
+    "results/source_receipts/sixteen_grip_load_bounds_with_actual_385_controls_4f20805d.json",
+    "4683981e3c0e65f9072ce313008d2b4af172940ddde62c403bb489710864f5eb"
+  ],
+  "operators": {
+    "scripts/read_compact_H080_and_H060_completed_path_receipts_from_256_4f20805d.py": "c090418b785dfe9e538a229ff9e56c7f9e39d5c2fc6410c3026cb0aa3b60d1e1",
+    "scripts/read_H080_actual_held_path_short_archive_and_H060_high_order_continuation_4f20805d.py": "c419e717768d93e058b484346840069802e7c0fdc4ff84f221764bec561cab65",
+    "scripts/read_H080_soft_sync_actual_246_outgoing_and_returning_held_states_4f20805d.py": "45461606c0dfa513cb0382113f353f5239daf6f2fe760997557d1ca8109f926b",
+    "scripts/read_ten_actual_grip_prefixes_from_registered_fields_4f20805d.py": "e479e91f2e5114715c1bf8cfbadab2f895ab155d1a66580679cefef65ea59ef9",
+    "scripts/read_H020_H060_H080_registered_grip_paths_from_244_actual_archives_4f20805d.py": "f7403a92089da6b4aa22d68763dbb8368ba086f5acffbe76171c48e8324071de",
+    "scripts/contact_H040_fixed_free_H080_soft_sync_from_both_actual_232_sources_4f20805d.py": "29d2c663aac84880089b598d26b88f4c1d2bd697cdda09578d37347fef13b18a"
+  },
+  "cases": [
+    {
+      "key": "H040_fixed_free",
+      "job": "contact-H040-fixed-free-from-80-to-first-return",
+      "producer": [
+        "scripts/contact_H040_fixed_free_H080_soft_sync_from_both_actual_232_sources_4f20805d.py",
+        "29d2c663aac84880089b598d26b88f4c1d2bd697cdda09578d37347fef13b18a"
+      ],
+      "producer_request": [
+        "parameters/contact_H040_fixed_free_232_actual_first_return_4f20805d.json",
+        "ecae8534d9da8d9683b66995a6ae4dc51a9f50ddc0d746b43269f272ec4b1b48"
+      ],
+      "registration": [
+        "parameters/contact_H040_fixed_free_own_first_return_4f20805d.json",
+        "2f2e39e52e968c85ba9a0b894c9959c499f57bbf50ebabdfa41022c9c35be2c0"
+      ],
+      "producer_job": [
+        "parameters/contact_H040_fixed_free_232_actual_first_return_4f20805d_job.json",
+        "be0a915da7998591c1d1dbb6b41950163e573608ae26b3ee2b9b5df99fb1a55d"
+      ],
+      "archive": {
+        "run_id": 47615121425,
+        "job_id": 145973411068,
+        "source_commit": "36f9c3625126a901552da587bc98bfba64c6f2a0",
+        "archive_id": 15983336328,
+        "archive_name": "q151-extension-47615121425-1-contact-H040-fixed-free-from-80-to-first-return",
+        "archive_bytes": 3751897,
+        "archive_sha256": "c783a73a6f0c830e00693b9020dfccf2eb439c4f6d10b43f21bc533e0c7c1027"
+      }
+    }
+  ],
+  "original_batch_job_list": {
+    "publication": "271b0d7956b6907a0337daeff3a8bef8b59ea63f",
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 6962,
+    "sha256": "bf2c062f6bfa8f572b28e8dc46a35768458fb6c66663295265088ee457a6ce91"
+  }
+}
