@@ -1,0 +1,31 @@
+{
+  "schema": "sixteen_grip_load_bounds_with_actual_525_controls_4f20805d",
+  "previous_total": 522,
+  "measured_total": 525,
+  "histories": [
+    {
+      "key": "H040_fixed_free",
+      "case": "0.4/fixed/free_yaw"
+    }
+  ],
+  "sources": {
+    "prior": {
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_522_controls_4f20805d.json",
+      "ref": "b6c012bb54d4e5ee1dcaab276f30b25916a977ea",
+      "bytes": 37662,
+      "sha256": "1462f5013970165b619425989d4b080ccde74a6777f03c5f94c9901df4401e1c"
+    },
+    "formal": {
+      "path": "results/source_receipts/contact_H040_fixed_free_three_actual_controls_through_95_4f20805d.json",
+      "ref": "07a6ab863b0139c600bd668e0410a5631b4e7964",
+      "bytes": 13218,
+      "sha256": "09b2b7fcaec3f6352a7c217e808b5d0ddb36b50c2f52162437d28694d0a3a95d"
+    },
+    "H040_fixed_free": {
+      "path": "results/runs/47639919658/extension-1-read-H040-fixed-free-246-actual-held-path-and-stop/output/H040_fixed_free_signed_path.json",
+      "ref": "28fbf1dfcf2d194aa84acc140a7687ec8f8d1467",
+      "bytes": 11639,
+      "sha256": "ea60c1e5b69f22deccff3a0547ae6b2b61ee38178e225e1a0f59ae2dae294620"
+    }
+  }
+}
