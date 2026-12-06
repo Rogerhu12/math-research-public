@@ -1,0 +1,97 @@
+{
+  "archive": {
+    "label": "H020",
+    "case": "H020-own-real-phase-history-145-controls-from-original-complete-73",
+    "run_id": 47571135896,
+    "job_id": 145834018390,
+    "original_job_id": 145834018390,
+    "source_commit": "bf3ae46435997eaf1b64cb89988b46279e819738",
+    "archive_name": "q151-extension-47571135896-1-H020-own-real-phase-history-145-controls-from-original-complete-73",
+    "archive_id": 15963540848,
+    "archive_bytes": 372531290,
+    "archive_sha256": "560906588e3c3273d752d00198e406eff3d3e9ac1fd981c6fff68e198bf38f59",
+    "size": "H150",
+    "h_mm": 0.2,
+    "scale": 1,
+    "request": [
+      "parameters/H020_fine_step2p5_from_own_complete_coarse_fields_4f20805d.json",
+      "b1d7d0489214ccde818ee4e348060a021d494dd68c10081d1cfea2e06c08feb1"
+    ],
+    "job": [
+      "parameters/H020_fine_step2p5_from_own_complete_coarse_fields_4f20805d_job.json",
+      "572915bbeff8e68a0bcdb95f94d7b9114c5fb19bddb8eab218e42d2ebca250c8"
+    ],
+    "execution": [
+      "scripts/amplitude_H020_H040_fine_history_from_own_complete_inventories_4f20805d.py",
+      "8ac56d5a1c96559cc25d52e3758878c68db323082551f9952ae91c1710474dfa"
+    ],
+    "coarse_csv": {
+      "path": "results/runs/47561527976/extension-1-read-H020-H040-D150-own-73-point-originals-for-fine-controls/output/H020/originals/phase_history.csv",
+      "ref": "10a275a1acb2f4e23d5bb6179789baebc9bc2c4a",
+      "bytes": 24248,
+      "sha256": "467547ca42d2a4a5bd7a0c16cf08148fcbe7b9eba4c81116a523ad6618fdf1e6"
+    }
+  },
+  "table": {
+    "ref": "64b03542ac9baa674d6dff4a6c4adb30e81ecd6d",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/H020/original_phase_history.csv",
+    "bytes": 48430,
+    "sha256": "c4da974b91f4cf31f58232997485202623674514f4d18484076642129c1d2847"
+  },
+  "point_document": "points/cycle_064/point_result.json",
+  "point_document_sha256": "3c8f3ccaf03e23215e1cbc64e76953a410fee7d3e9e851959e971023cb55eae8",
+  "actual_parent": {
+    "index": 63,
+    "degree": 157.5,
+    "field": {
+      "member": "points/cycle_063/states/2de816a73a27f5d56e8ef6339e7aa786b0e4066314376a644d3e217d206a210b.npz",
+      "x_sha256": "2de816a73a27f5d56e8ef6339e7aa786b0e4066314376a644d3e217d206a210b",
+      "npz_sha256": "f369dfe147d29909e0d37406d72015db36fd96c455fecfd6b5a59d12a7963677",
+      "iteration": 31
+    },
+    "node_contract": "781fb0ae029d9bccb6119224cc7fe08eaef9b7a246e599ffe01f22a393fbb0ba",
+    "document_sha256": "e29457071f610a3a2abc7dd1605a82c7c78f7d91d73f54180ae46077e4b7441a"
+  },
+  "original_field": {
+    "member": "points/cycle_064/states/c20fd291ee251ee79d9a3b9ea2ef997caa9031c342cd69c1b8ff45d1a5557229.npz",
+    "x_sha256": "c20fd291ee251ee79d9a3b9ea2ef997caa9031c342cd69c1b8ff45d1a5557229",
+    "npz_sha256": "394540642dc26832f3f359e956cdd853f13970f646eae95ec4b07c34a0956421",
+    "iteration": 0
+  },
+  "original_forces": {
+    "G3": {
+      "member": "points/cycle_064/forces/G3/c20fd291ee251ee79d9a3b9ea2ef997caa9031c342cd69c1b8ff45d1a5557229/G3_force.npz",
+      "npz_sha256": "ef70d45efd4660aee65537a7075e6ec82ace41d31e6847884b659fb7d1171bdb",
+      "g_payload_sha256": "8c842ce642a35e4b88891509882feed50753498e9cc998365120110fd423d0db",
+      "x_sha256": "c20fd291ee251ee79d9a3b9ea2ef997caa9031c342cd69c1b8ff45d1a5557229",
+      "contract": "0ab00aad3feae1e314fadb511f1f2625493725e0e6a14c6b65261eebaea11f86"
+    },
+    "G5": {
+      "member": "points/cycle_064/forces/G5/c20fd291ee251ee79d9a3b9ea2ef997caa9031c342cd69c1b8ff45d1a5557229/G5_force.npz",
+      "npz_sha256": "c9689e3af7a1b3c380380de3fcc4a8a5a22070d7e3300fba569bf92c917c8da7",
+      "g_payload_sha256": "bf314492f1269f1394ecbe53d6466356f68128aa7d33f8c4771f942f51eced48",
+      "x_sha256": "c20fd291ee251ee79d9a3b9ea2ef997caa9031c342cd69c1b8ff45d1a5557229",
+      "contract": "0ab00aad3feae1e314fadb511f1f2625493725e0e6a14c6b65261eebaea11f86"
+    }
+  },
+  "own_references": {
+    "thickness_reference_cache/full_F5/reference.json": {
+      "bytes": 2372,
+      "sha256": "71733915a5bbaa5a3409ffd2805f535d49b507e12fed61a8ca95146529ebbc4b",
+      "array_sha256": "83cb0eb321414d2de4448735bcaad97914342aa4b981c219183c84c05465fcab",
+      "H_sha256": "889deb38bff6741c9baa909dd9359769d75610cfc4ad560ef89a69f15371bd0b"
+    },
+    "thickness_reference_cache/retained_canonical_F15/reference.json": {
+      "bytes": 2400,
+      "sha256": "8379451bf4ae5a9643a41de951cfcf4d65c3c9e229e856ef30d53edb09c98438",
+      "array_sha256": "2d9935c1692c41cf29f18bf114e4458d6dfeb58b2c6fe005ea5cc18a460c6582",
+      "H_sha256": "ce177fd22a4f39ced19362ee1fb1f731708968555c944ce55172be77f633f7dd"
+    }
+  },
+  "selected_degree": 160,
+  "leg": "out",
+  "original_fine_control_index": 64,
+  "new_history_points": 0,
+  "source_field_recomputed": false,
+  "accepted_natural_tensor_integrations": 0
+}

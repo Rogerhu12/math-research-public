@@ -1,0 +1,15 @@
+{
+  "original_rows_sha256": "f7b5bf8acca8567a69cc201d7c6752d1190aaf9f4665a07348ff3aef4c4e89d8",
+  "current_rows_sha256": "684b34ffb7673c6ccc93b64035576520c420232e132d5b63eda04107c3c24389",
+  "direct_rows_sha256": "5ac5ddb6a03566b2fb92464fe46b6b0734648fef0e3ba72ae7f6905eb882b0ba",
+  "original_native_members": 53,
+  "original_seed_count": 37,
+  "source_stage_sha256": "1e2109659637efd6650650183fe8d9df4b292bfe48a7d30147dc314d5ad32098",
+  "source_native_view_sha256": "b2ba4517210659f611b168e9032e623cacaa61e6f01c00637f6276ab066b22be",
+  "independent_row_error": 1.3877787807814457e-16,
+  "offset_error_mm": 2.723515857283587e-16,
+  "seed_error_mm": 7.105427357601002e-15,
+  "first_field_error_mm": 0.0,
+  "physical_gate": 1e-08,
+  "h_mm": 0.2
+}
