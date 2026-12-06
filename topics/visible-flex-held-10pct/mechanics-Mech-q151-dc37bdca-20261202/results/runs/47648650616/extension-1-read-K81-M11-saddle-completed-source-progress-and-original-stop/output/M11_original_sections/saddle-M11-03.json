@@ -1,0 +1,56 @@
+{
+  "source_cursors": {
+    "points/saddle-M11-03/G3/states/blocks/full_section/index.json": {
+      "member": "points/saddle-M11-03/G3/states/blocks/full_section/index.json",
+      "sha256": "ed10068741365e2f37f1b2b7006d86352fee96c2515383a01098dffafc52c15c",
+      "completed": 328,
+      "total": 328,
+      "contract": "49128264b0eba8a63d1dacbca6a0a571c09cea660dc9861dfbaa2f3d5054f21f"
+    },
+    "points/saddle-M11-03/G5/states/blocks/full_section/index.json": {
+      "member": "points/saddle-M11-03/G5/states/blocks/full_section/index.json",
+      "sha256": "a6b19e937b049fc4a1ca56826756bc113a089b96c3fedcd3875e58d4bdd2451d",
+      "completed": 556,
+      "total": 556,
+      "contract": "6c8faae4f53da3991b91c31be538c8d377b6d94ea923885d2f8d0dfe08bf8efb"
+    }
+  },
+  "latest_states": {
+    "points/saddle-M11-03/G3/progress.json": {
+      "member": "points/saddle-M11-03/G3/states/6e444c293ea79734fafc6b9954531d25d6324097dc740db0ef7d19ae2c855447.npz",
+      "progress_sha256": "59df1aea46c2a9c2ec967deda0efdbc3891fd9898836e260cde468bc04539db3",
+      "checkpoint_sha256": "6e444c293ea79734fafc6b9954531d25d6324097dc740db0ef7d19ae2c855447",
+      "x_sha256": "bc15b22f2f53328184122af7422b06c819fd2e14bb3c61bd5022759530315091",
+      "C_mm": 5.643119968047737,
+      "h_mm": 0.00365,
+      "order": 3,
+      "status": "solved",
+      "parent": {
+        "C_mm": 5.546031634926033,
+        "incoming_h_mm": 0.00365,
+        "predicted_C_mm": 5.643119968047737,
+        "state": "points/saddle-M11-02/G5/states/47cc794c996901a79dfb6e87d88ddef5170a72ee60a0efab51bb8f63a989cbe1.npz",
+        "state_sha256": "47cc794c996901a79dfb6e87d88ddef5170a72ee60a0efab51bb8f63a989cbe1",
+        "x_sha256": "1fe1b8e95322d2496c991a622179e253a4a6bff2af9bba4814b9f75bfbbb8587"
+      }
+    },
+    "points/saddle-M11-03/G5/progress.json": {
+      "member": "points/saddle-M11-03/G5/states/93e0895d52bb802d06c8cfd1fc1307a12948b11964584097eb1c987233580325.npz",
+      "progress_sha256": "1dddf580fca2b99d6b0684b220fd13b7a5e334ca00609ec09a5debcc7a8996c0",
+      "checkpoint_sha256": "93e0895d52bb802d06c8cfd1fc1307a12948b11964584097eb1c987233580325",
+      "x_sha256": "bc15b22f2f53328184122af7422b06c819fd2e14bb3c61bd5022759530315091",
+      "C_mm": 5.643119968047737,
+      "h_mm": 0.00365,
+      "order": 5,
+      "status": "solved",
+      "parent": {
+        "C_mm": 5.643119968047737,
+        "incoming_h_mm": 0.00365,
+        "predicted_C_mm": 5.643119968047737,
+        "state": "points/saddle-M11-03/G3/states/6e444c293ea79734fafc6b9954531d25d6324097dc740db0ef7d19ae2c855447.npz",
+        "state_sha256": "6e444c293ea79734fafc6b9954531d25d6324097dc740db0ef7d19ae2c855447",
+        "x_sha256": "bc15b22f2f53328184122af7422b06c819fd2e14bb3c61bd5022759530315091"
+      }
+    }
+  }
+}
