@@ -7843,6 +7843,14 @@
       "git_blob": "b9aad6e73e7662ae390b20d52cb1b792702b4c27",
       "source_commit": "3a6518bacd639abdd479f42b777ea19fb066ee99",
       "producer_script": "read_H010_material_windows_and_a60_affine_saddle_archive_stop_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/run.json",
+      "bytes": 2299,
+      "sha256": "019f3dbb9e91e0cfd2cb6cd5c8523e14d66da0699a5d5e800715a83c4e4ec70e",
+      "git_blob": "fc257a8ead12844448f470de4a27456891232880",
+      "source_commit": "58b6c163c5ecac07d202549e4f92d9ddb232ceac",
+      "producer_script": "plot_H080_soft_sync_actual_complete_first_held_cycle_4f20805d.py"
     }
   ]
 }

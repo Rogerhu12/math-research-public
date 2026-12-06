@@ -1,0 +1,8 @@
+{
+  "source_commit": "58b6c163c5ecac07d202549e4f92d9ddb232ceac",
+  "retained_current_manifest": "results/runs/47634156030/extension-1-contact-H080-fixed-free50-K36-two-measured-membrane-windows/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2299,
+  "tracked_directory_before_bytes": 199251146,
+  "registry_sha256": "81fc0f01ff77d626433b0c189c1103bb19f29ea1acd57f2e4bdf8881c020c124"
+}
