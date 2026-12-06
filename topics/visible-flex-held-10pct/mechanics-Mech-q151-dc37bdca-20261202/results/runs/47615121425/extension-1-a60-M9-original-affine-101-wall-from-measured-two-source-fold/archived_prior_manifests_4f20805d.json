@@ -1,0 +1,8 @@
+{
+  "source_commit": "0de8eb8f9be0187973fca1e0e064f9d1ef443e95",
+  "retained_current_manifest": "results/runs/47615121425/extension-1-a60-M9-original-affine-101-wall-from-measured-two-source-fold/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 15700,
+  "tracked_directory_before_bytes": 199396522,
+  "registry_sha256": "430697503620d93323d6ba03e91c348787b2e709b8790d3b97c6ffdb004c06a6"
+}
