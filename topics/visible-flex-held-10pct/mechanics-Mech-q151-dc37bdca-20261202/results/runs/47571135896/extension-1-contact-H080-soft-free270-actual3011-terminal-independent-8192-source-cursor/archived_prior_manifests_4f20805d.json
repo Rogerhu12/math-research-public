@@ -1,0 +1,8 @@
+{
+  "source_commit": "77178417f2083d76b60e2061e4a6de1ea5e2a9f8",
+  "retained_current_manifest": "results/runs/47571135896/extension-1-contact-H080-soft-free270-actual3011-terminal-independent-8192-source-cursor/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 254549,
+  "tracked_directory_before_bytes": 199766839,
+  "registry_sha256": "be20d8f151f9a9c06007ff71e0db89eac6fd87b505ed5c7b6f9a01b2efd2674d"
+}
