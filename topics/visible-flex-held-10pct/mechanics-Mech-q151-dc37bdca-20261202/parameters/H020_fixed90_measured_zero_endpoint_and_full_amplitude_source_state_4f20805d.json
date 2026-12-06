@@ -1,0 +1,77 @@
+{
+  "body": "H020",
+  "h_mm": 0.2,
+  "degree": 90,
+  "physical_archive": {
+    "run_id": 47606232291,
+    "job_id": 145949295395,
+    "source_commit": "5d122a26835776d5b2b946e8cf2bcd0ab100d497",
+    "archive_id": 15990815918,
+    "archive_name": "q151-extension-47606232291-1-H020-a90-original-peak-and-endpoint-material-comparisons",
+    "archive_bytes": 217227502,
+    "archive_sha256": "b267c42d9356f3e89e545c45bf073cd223c1234408681f4f629d7155f4062768"
+  },
+  "reader": {
+    "run_id": 47660587248,
+    "job_id": 146117128627,
+    "source_commit": "bf894037cf58adbc23fd1bc63273035df4fd2505",
+    "archive_id": 15992641134,
+    "archive_name": "q151-extension-47660587248-1-read-H020-90-actual-full-and-zero-fields-and-original-source-banks",
+    "archive_bytes": 12047,
+    "archive_sha256": "589644c58d42868fff4c95afb51a441345b116a3b1102f0854f434bd8e6184e0",
+    "script_sha256": "0b1d8fc14e794f436eb3fbc438b4df62397ce77225ed82a322b149d472ce4437"
+  },
+  "sources": {
+    "manifest": {
+      "path": "results/runs/47660587248/extension-1-read-H020-90-actual-full-and-zero-fields-and-original-source-banks/run.json",
+      "ref": "a299bc1f55f4637932b6a66f0badb204959e9d77",
+      "bytes": 2399,
+      "sha256": "282f4e28aaed8b80302d339a771d888449435ff1d64b1876d099d71410a5b3f3"
+    },
+    "index": {
+      "path": "results/runs/47660587248/extension-1-read-H020-90-actual-full-and-zero-fields-and-original-source-banks/output/actual_selected_fixed_amplitude_sources_and_responses.json",
+      "ref": "a299bc1f55f4637932b6a66f0badb204959e9d77",
+      "bytes": 14420,
+      "sha256": "64b42ff607fb6e23c2b137f0d496799b6d150b2e968068d0d12ec01f53d07311",
+      "member": "actual_selected_fixed_amplitude_sources_and_responses.json"
+    },
+    "summary": {
+      "path": "results/runs/47660587248/extension-1-read-H020-90-actual-full-and-zero-fields-and-original-source-banks/output/H020_90_actual_fixed_curve_material_comparison.json",
+      "ref": "a299bc1f55f4637932b6a66f0badb204959e9d77",
+      "bytes": 6429,
+      "sha256": "0d154e3c97d5a3be8451fd92f3ced785897fdcb0dcfd7c6d30e15958dda2ab0e",
+      "member": "H020_90_actual_fixed_curve_material_comparison.json"
+    },
+    "csv": {
+      "path": "results/runs/47660587248/extension-1-read-H020-90-actual-full-and-zero-fields-and-original-source-banks/output/H020_90_fixed_amplitude_material_curve.csv",
+      "ref": "a299bc1f55f4637932b6a66f0badb204959e9d77",
+      "bytes": 1819,
+      "sha256": "9c5758e69bc75269ca80f9180af4d0d10c4bfb6c580b0779282e7d50a7604570",
+      "member": "H020_90_fixed_amplitude_material_curve.csv"
+    },
+    "selected": {
+      "path": "parameters/H020_fixed90_sampled_peak_and_endpoint_controls_4f20805d.json",
+      "ref": "5d122a26835776d5b2b946e8cf2bcd0ab100d497",
+      "bytes": 1721,
+      "sha256": "5c5264dabd0fdb26926696bfe094bbe7e31172e7ba5d621fe10cadc212b46421"
+    },
+    "curve": {
+      "path": "parameters/H020_fixed90_preserved_fields_own_material_space_4f20805d.json",
+      "ref": "4901d683659febf08a2efdac4aacf9f23933c60d",
+      "bytes": 3035,
+      "sha256": "ebec8836377d92d66b6836f6e073fb9502856b453e8867b7881fbf97e29a08b3"
+    },
+    "connection": {
+      "path": "results/runs/47341293163/extension-1-H150-h020-five-terminal-connections-from-actual-a60-step30/output/points/a90/connection.json",
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "bytes": 13365,
+      "sha256": "b6801ef8f98fe7a985a6567596bfc394b560513b43b5d435b6f0eac72d66cc84"
+    },
+    "half": {
+      "path": "results/runs/47553641714/extension-1-H020-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/output/angles/90/material_midpoint_responses.json",
+      "ref": "8679860872056368851f4bd2070151145cece0ae",
+      "bytes": 21881,
+      "sha256": "e8fd9e54d8bfaf84c475b7e9f69171a31f3450dd70afea81bdd7cf5e32446d08"
+    }
+  }
+}
