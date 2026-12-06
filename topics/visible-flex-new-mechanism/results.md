@@ -95,6 +95,8 @@
 
 ## 历史索引
 
+- [Convex noncircular exterior and two area-exchanging straight sleeves](results/R940-a-noncircular-convex-shell-allows-a-wider-moving-throat-and-both-straight-pipe-lengths-can-change-without-any-material-area-loss.md) An exact offset and area construction permits changes to the actual throat width and the pose of the curved nose.
+
 - [Every rigid placement of the entire mouth and nose is excluded](results/R940-all-rigid-placements-of-the-upper-mouth-and-nose-are-excluded-when-the-two-actual-motion-witnesses-are-held-at-their-certified-endpoints.md) The proper and improper full-angle circles fail; a shorter rigid nose has two residual angular cells of connected possibilities.
 
 - [Complete free curved nose with just two prescribed material points](results/R940-the-complete-curved-nose-can-release-its-rigid-pose-and-retain-the-two-certified-motion-witnesses-while-fitting-one-closed-reference-metric.md) The endpoint motion witnesses survive on a single fixed initial geometry; the independent terminal strain and curvature exceed their limits.
