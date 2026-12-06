@@ -1,0 +1,27 @@
+name: R940 return with a whole changing generator
+on:
+  push:
+    paths: ['.github/workflows/r940-verify-the-long-exact-profile-affine-return-and-all-its-new-hard-pairs.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Enclose all new nonlocal pairs and the full long-chord comparison
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/f063b7d99562138a896d487f1fb34d3331c08a9a/topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_flat_outer_annulus_and_four_planar_open_seats_on_a_finitely_bending_mixed_curvature_translation_disk.py' -o fields.py
+          test "$(git hash-object fields.py)" = c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/07cf060802c9fc40c442c90acd57cf643beda1b1/topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_long_exact_profile_affine_return_from_the_whole_curved_generator_of_the_new_translation_disk.py' -o shoulder.py
+          test "$(git hash-object shoulder.py)" = 5fb0ee91212b5dfe9dd1e0b872e9313d8bc0ca53
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/1312c9502db1aff9e8659eb9d650379ec1f21208/topics/visible-flex-new-mechanism/scripts/r940_certify_the_nonlocal_pairs_and_intrinsic_chords_of_a_long_common_metric_profile_affine_return.py' -o certificate.py
+          test "$(git hash-object certificate.py)" = 87ee0e0c86639144cf45d4e5670c2c0fa3d61ba5
+          python -m pip install --only-binary=:all: numpy python-flint
+          python certificate.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: whole-exact-profile-affine-return-with-directed-pair-certificates
+          path: result/
+          retention-days: 28
