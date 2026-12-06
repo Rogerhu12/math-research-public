@@ -1,0 +1,37 @@
+{
+  "paid": "output/paid/all-spatial-hard-shape-budgets.npz",
+  "source_run": 47616460114,
+  "source_artifact": 15973098613,
+  "source_archive_sha256": "34260a6712cfd1eb7a5f07bb9df74e16b97711f34b06e0923f43aea202c1f4b6",
+  "roll_margin": 0.0025,
+  "ramp": 0.0035,
+  "cylinder": 0.028,
+  "support_width": 0.002,
+  "throat_margin": 0.012,
+  "planar_collar": 0.007,
+  "cross_margin": 0.012,
+  "eccentricity": [
+    0.11,
+    0.19,
+    0.27
+  ],
+  "covers": [
+    [
+      32,
+      96
+    ],
+    [
+      100,
+      300
+    ],
+    [
+      240,
+      600
+    ],
+    [
+      440,
+      1024
+    ]
+  ],
+  "source_git_blob": "434d281ca1f1fb804289a35085a2b28bacae59c3"
+}
