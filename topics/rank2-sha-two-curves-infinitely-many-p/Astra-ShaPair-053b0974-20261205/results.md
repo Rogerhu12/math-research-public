@@ -412,3 +412,8 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 ### R100 补充：精确双torus与唯一Gaussian CM lift
 
 完整证明：[exact split spectrum and old torus](results/R100-supplement-exact-split-eigenvalues-and-old-torus-characters.md)、[CM classification](results/R100-supplement-the-gaussian-cm-lift-of-the-fixed-definite-test.md)。从两原unary vector逐old地方核binary Weil scalar，得所有good split q的真实distance-two eigenvalue q−1+χ_D(q)(α²+barα²)，包含uniformizer，未留cofinal Jth歧义。actual period compact character为τ_D|K¹；每个local中心−1均+1，因此fixed B×延拓可取central-trivial。cofinal nonbacktracking多项式先排norm characters，Deligne兼容表示与Chebotarev/Zariski闭包给Gaussian诱导；精确谱进一步识别全部lift为AI_K(ψ₁τ_D)的Dirichlet twists，central-trivial时仅quadratic。此class由quartic y²=x³−30003x实现至有理quadratic twist，不能误认作合同数曲线E₃₀₀₀₃。full old torus characters是τ_D⁻¹χ_nN，原因子为E_mn、E_Dmn；此项尚未选掉完整signed sum中的其它genus，也未证明原principal非消失。
+
+
+### R99 补充：完整sifted cyclic塔上的整原函数
+
+完整证明：[full sifted cyclic tower](results/R99-supplement-integral-primitives-on-the-full-sifted-cyclic-tower.md)。对cofinite双bad前件的同一Fuchs辅助q族，完整U_J=(Z/q^J)×上的actual W_J满足64W_J∈I⁴，所有J同时成立；2-primary只用12nI⊂I⁴，未先平均丢去2或tame。三个任意compatible full-generator差分的唯一zero-augmentation原函数乘64全整并保Hecke树。一套Haar方向在全塔给house≪B√|U_J|log^h(2|U_J|)Jlog²(J+2)，单位频率的Euler-product相消使常数无q−1损失。固定rational-slope零现在保为原表site；repeated方向上得Gaussian integer-valued quadratic窗，但随机小house并非该repeated方向。任fixed nontorsion rational rotation的full translate span随J至少φ(q^(J−1−a))，来自原principal product高primitive角色全非零；与fixed Brandt值域有限不冲突。上述没有独立原低阶非零供给。

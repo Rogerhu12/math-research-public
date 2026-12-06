@@ -517,3 +517,8 @@ R100完整B× extension和原环类period**和**已付。现在精确good-split�
 ### R100 精确CM谱之后
 
 原signed vector的good谱、每个old norm-one character及central-trivial lift已定，完整period仍须选定原137/219 genus并处理其principal导数。CM分类本身不给移动study p的低阶非消失；任何signed-square或full-tame强化须保原old向量、两个CM方向与所有Haar因子。
+
+
+### 完整cyclic原函数后的非零任务
+
+全U_J的64-integrality和√|U_J| house已付，原有理斜率的实际site也保留。尚须使原非零global scalar的所有有限位、house、depth和同一个方向选择同时产生严格矛盾；不能把随机方向的小house与另一repeated方向的quadratic窗混用，也不能用fixed finite Brandt取值推全log-rotation有限维。

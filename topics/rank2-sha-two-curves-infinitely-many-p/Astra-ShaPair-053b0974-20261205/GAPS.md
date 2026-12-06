@@ -390,3 +390,8 @@ R100 B× construction使用K_B∩G在Cf上的真实type，非假定它逐点固�
 ### R100 exact torus / CM classification的范围
 
 已消除good split J次根、local中心符号和quartic/quadratic混认；Deligne表示的诱导类及finite old genus均明确。选择单genus与原signed平方另审，不把一般CM toric非消失变成trivial-character首导。主目标仍未证明。
+
+
+### R99全cyclic塔：预算和方向仍同对象
+
+原系数无p−1扩大，64为全塔统一清分母常数；仍保√|U_J|增长。有限alphabet与所有fixed rational iterates的有限维性不同，后者已被真实高primitive Fourier下界排除。原principal目标继续未解。
