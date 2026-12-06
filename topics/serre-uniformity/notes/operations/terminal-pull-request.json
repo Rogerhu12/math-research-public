@@ -1,5 +1,5 @@
 {
   "session": "Astra-serre-272e3495-20261206",
-  "requested_at_utc": "2026-12-06 21:09:09 UTC",
-  "reason": "Hourly actual public/private git pull --rebase and README diff check; executor again offline at 21:04 UTC."
+  "requested_at_utc": "2026-12-06 21:28:17 UTC",
+  "reason": "Actual git pull --rebase after main CAS409 during R2051 metadata; local execution immediately retried and still offline."
 }
