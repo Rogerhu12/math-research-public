@@ -1,0 +1,69 @@
+name: Refine the same certified waist and verify the complete original-tolerance Gram bound
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-larger-199e704e-waist-refinement.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/199e704e_normal_waist_refinement.py'
+      - 'topics/visible-flex-larger-amplitude/computations/199e704e_normal_waist_refined_gram.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  refine:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TOPIC: topics/visible-flex-larger-amplitude/computations
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0 osqp==1.1.3 clarabel==0.11.1 mpmath==1.3.0 pyyaml==6.0.2
+      - name: Authenticate the public R1358 output
+        run: |
+          set -euo pipefail
+          mkdir -p replayed
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15963757168/zip > parent.zip
+          echo 'f29ef65316295d4e0f83afd45396e1076d6faaaab7b5cb9c101dc9fe629005b8  parent.zip' | sha256sum -c -
+          unzip -j parent.zip waist.npz metric.npz -d replayed/
+          echo '44a35df529002c0a34c9662b9893a095805b4fb6cc726c55dc2dafe1dd8e5c55  replayed/waist.npz' | sha256sum -c -
+          echo '806062c05054b26a5e8a9776a671ba8a6bbf031e22f48398291f79b513548376  replayed/metric.npz' | sha256sum -c -
+      - name: Advance the Fourier resolution at fixed metric and fixed waist inputs
+        run: |
+          set -euo pipefail
+          export PYTHONPATH="$GITHUB_WORKSPACE/$TOPIC"
+          for modes in 64 96; do
+            if [ "$modes" = 64 ]; then angular=768; else angular=1024; fi
+            python -u "$TOPIC/199e704e_normal_waist_refinement.py" replayed/metric.npz "replayed/j$modes.npz" --frozen replayed/waist.npz --modes "$modes" --cartesian "$angular" --step .00055 | tee "replayed/j$modes.log"
+          done
+      - name: Certify every radial and angular point of the actual last archive
+        run: |
+          set -euo pipefail
+          export PYTHONPATH="$GITHUB_WORKSPACE/$TOPIC"
+          world=$(sha256sum replayed/j96.npz | cut -d' ' -f1)
+          python -u "$TOPIC/199e704e_normal_waist_refined_gram.py" replayed/waist.npz replayed/j96.npz "$world" | tee replayed/original-tolerance.log
+          python -u "$TOPIC/199e704e_normal_waist_sleeve_check.py" geometry replayed/j96.npz "$world" | tee replayed/refined-geometry.log
+          python -u "$TOPIC/199e704e_normal_waist_sleeve_check.py" ports replayed/j96.npz "$world" | tee replayed/refined-ports.log
+          sha256sum replayed/j64.npz replayed/j96.npz > replayed/refined.sha256
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Fixed-waist-refinement-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            replayed/j64.log
+            replayed/j96.log
+            replayed/j96.npz
+            replayed/original-tolerance.log
+            replayed/refined-geometry.log
+            replayed/refined-ports.log
+            replayed/refined.sha256
+          retention-days: 30
