@@ -1,0 +1,8 @@
+{
+  "source_commit": "0839e24a11ec2b0c2859f1d4baaca0ead0d9b600",
+  "retained_current_manifest": "results/runs/47638598702/extension-1-H060-30-upper-valley-i11-last-20-G5-blocks-at-original-G3-stationary-field/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2063,
+  "tracked_directory_before_bytes": 199850722,
+  "registry_sha256": "cc79d35baad72cd73dbb6fc10f1f4cfaff9694a7344457dfc7a049c9769e90eb"
+}
