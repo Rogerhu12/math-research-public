@@ -1,0 +1,47 @@
+name: Certify the actual stationary hemisphere and the positive upper disk
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-enclose-the-whole-stationary-hemisphere-and-the-moving-positive-disk-with-six-cross-orders-and-real-marks.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  wider:
+    strategy:
+      fail-fast: false
+      matrix:
+        slab: [0,1,2,3,4,5,6,7]
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: frozen-actual-positive-exit-normal-data-${{ matrix.slab }}
+          run-id: 47657411198
+          github-token: ${{ github.token }}
+          path: saved
+      - uses: actions/download-artifact@v4
+        with:
+          name: two-positive-ring-all-rigid-motion-and-diameter
+          run-id: 47656599635
+          github-token: ${{ github.token }}
+          path: axes
+      - name: Test both genuine changed lower bodies and both receiving annuli without redeveloping the disk
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/4852ca5f49f4f97d4ced73ef236566e72056a954/topics/visible-flex-new-mechanism/scripts/r940_certify_two_widened_true_lids_and_two_complete_one_sided_receiving_annuli_against_each_entire_positive_exit_disk.py" -o iv.py
+          test "$(git hash-object iv.py)" = "8835515a5270ea0c8b4482bedfb47d972a657507"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/bf308b50de9dbb23b7f9e42aa5c562f621a1ac6e/topics/visible-flex-new-mechanism/scripts/r940_certify_the_closed_stationary_lower_hemisphere_and_the_full_moving_positive_exit_disk_with_a_shifted_center_at_ninety_degrees.py" -o test_cap.py
+          test "$(git hash-object test_cap.py)" = "48e01e851321687d829fa0675824bd096372b1be"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy python-flint
+          python -u test_cap.py saved/source.npz axes/case-1.json output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: certified-stationary-hemisphere-and-moving-exit-${{ matrix.slab }}
+          path: output
+          retention-days: 45
