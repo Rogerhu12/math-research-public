@@ -9,11 +9,12 @@ import read_measured_a60_M11_fold_and_a30_K81_M11_saddle_with_its_well_4f20805d 
 
 radial, branch, require = previous.radial, previous.branch, previous.require
 read = previous.read
+original_recover = previous.recover
 NAMES = ['same_middle_M11','saddle-M11-01','saddle-M11-02','saddle-M11-03']
 
 
 def restore_source(a,p,proof,registration,tmp):
-    source=inspect.getsource(previous.recover)
+    source=inspect.getsource(original_recover)
     branches=("    names = ['same_middle_M11']\n"
               "    if plan['role'] == 'minimum':\n"
               "        names.extend(['minimum-M11-01', 'minimum-M11-02'])")
@@ -21,7 +22,7 @@ def restore_source(a,p,proof,registration,tmp):
     require(source.count(branches)==source.count(counts)==1,'Different K81 source-recovery interface')
     source=source.replace(branches,'    names = section_names').replace(counts,
         "expected=552 if (name,parts[2])==('saddle-M11-03','G5') else total")
-    env=dict(previous.recover.__globals__,section_names=NAMES)
+    env=dict(original_recover.__globals__,section_names=NAMES)
     exec(compile(source,str(Path(__file__))+'::recover_four_sections','exec'),env)
     env['recover'](a,dict(role='saddle',nodes=p['nodes']),proof,registration,tmp)
 
