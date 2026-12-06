@@ -130,7 +130,7 @@ def precise_sample(geo,poly,q,u,chart,side,n,norm,scale,precision,node_cache,bin
         factor=hp.exact(scale)/hp.exact(norm)
         def result(first,second):
             # All output compares actual Cartesian derivatives in the receiving coordinates.
-            return [[format(y,'.27E') for y in hp.scale(hp.rotate(hp.subtract(v,w),ud),factor)]
+            return [[format(y,'E') for y in hp.scale(hp.rotate(hp.subtract(v,w),ud),factor)]
                     for v,w in zip(first,second,strict=True)]
         return dict(separate_legacy_F60_minus_exact_F60=result(old,target),
                     position_Fourier_derivatives_minus_separate_jets=result(consistent,old),
@@ -225,6 +225,7 @@ def main(a,p):
             old_space_fix_evaluation='Reference basis at the actual node; binary64 source jets with extended summation.',
             high_precision_raw_plus_same_feasible_correction=combined.tolist(),original_feasible_sum_abs=abs1.tolist())
         local=a.out/'a60_precision_source_probes'/(label+'.json')
+        local.parent.mkdir(parents=True,exist_ok=True)
         archived.save(local,detail)
         maxima={name:np.max(abs(np.asarray(values,float)),axis=1).tolist() for name,values in
                 high['binary64_angles'].items()}
