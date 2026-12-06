@@ -15,15 +15,21 @@ sys.path.insert(0, str(full))
 from payment import signed_root_states
 
 face, encoded = map(int, sys.argv[1:3])
-low_wide = 900 <= encoded < 932
-segment = encoded - (900 if low_wide else 700)
+tight_low = 1100 <= encoded < 1132
+wide_high = 1200 <= encoded < 1232
+low_wide = tight_low or 900 <= encoded < 932
+segment = encoded - (1100 if tight_low else 1200 if wide_high else 900 if low_wide else 700)
 if face != (0 if low_wide else 1) or not 0 <= segment < 32 or sys.argv[3] != "0,1":
     raise ValueError("archived high fourth-row macro required")
 prior = json.loads((here / f"reroot-{face}-{segment}.json").read_text())
 if [(q["face"],q["segment"],q["half"]) for q in prior] != [(face,segment,0),(face,segment,1)]:
     raise ValueError("both previously checked halves required")
 width,slope = (".0000825",".00043") if low_wide else (".0000855",".00042")
-env = dict(os.environ,R422_FREQUENCY=str(face),R422_MOMENT="2",R422_HIGH_CLEARANCE="0" if low_wide else "1",R422_LOW_WIDE_CLEARANCE="1" if low_wide else "0")
+if tight_low:
+    width,slope = (".0000815",".000335")
+if wide_high:
+    width,slope = (".0000897",".00033")
+env = dict(os.environ,R422_TIGHT_LOW="1" if tight_low else "0",R422_WIDE_HIGH="1" if wide_high else "0",R422_FREQUENCY=str(face),R422_MOMENT="2",R422_HIGH_CLEARANCE="0" if low_wide else "1",R422_LOW_WIDE_CLEARANCE="1" if low_wide else "0")
 work = pathlib.Path(env["RUNNER_TEMP"]) / f"revised-fourth-{face}-{segment}"
 rows = work / "rows"
 rows.mkdir(parents=True,exist_ok=True)

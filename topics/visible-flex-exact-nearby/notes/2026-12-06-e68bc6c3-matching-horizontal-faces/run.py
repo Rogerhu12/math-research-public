@@ -10,7 +10,7 @@ import sys
 here = pathlib.Path(__file__).resolve().parent
 high = here.parent / "2026-12-06-e68bc6c3-matching-high-strip"
 face, case = map(int, sys.argv[1:3])
-if 700 <= case < 732 or 900 <= case < 932:
+if 700 <= case < 732 or 900 <= case < 932 or 1100 <= case < 1132 or 1200 <= case < 1232:
     os.execv(sys.executable,[sys.executable,str(here/"reroot-high.py"),*sys.argv[1:]])
 if 300 <= case < 332:
     os.execv(sys.executable,[sys.executable,str(here/"root-boost.py"),*sys.argv[1:]])

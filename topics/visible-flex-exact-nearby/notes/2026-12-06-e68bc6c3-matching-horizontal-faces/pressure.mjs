@@ -1,6 +1,9 @@
 const row=Number(process.env.R422_MOMENT||1);
 if(![1,2].includes(row))throw Error("unsupported moment row");
 export const fourth=row===2;
+const lowTight=process.env.R422_TIGHT_LOW==="1";
+const highWide=process.env.R422_WIDE_HIGH==="1";
+if(lowTight&&(!fourth||process.env.R422_FREQUENCY!=="0")||highWide&&(!fourth||process.env.R422_FREQUENCY!=="1"))throw Error("new pressure face");
 const medium=process.env.R422_MEDIUM==="1";
 const wing=process.env.R422_WING==="1";
 const clearance=process.env.R422_HIGH_CLEARANCE==="1";
@@ -8,5 +11,5 @@ const lowClearance=process.env.R422_LOW_WIDE_CLEARANCE==="1";
 if(lowClearance&&(!fourth||clearance||process.env.R422_FREQUENCY!=="0"))throw Error("unsupported low-pressure update");
 if(clearance && (!fourth||process.env.R422_FREQUENCY!=="1"))throw Error("unsupported revised pressure");
 if(wing&&fourth)throw Error("the medium material wings test the first moment");
-export const epsilon=wing?".00015":lowClearance?".0000825":clearance?".0000855":fourth?".0000746":medium?".00045":".000575";
-export const slope=wing?".00095":lowClearance?".00043":clearance?".00042":fourth?".00070":medium?".0014":".00165";
+export const epsilon=lowTight?".0000815":highWide?".0000897":wing?".00015":lowClearance?".0000825":clearance?".0000855":fourth?".0000746":medium?".00045":".000575";
+export const slope=lowTight?".000335":highWide?".00033":wing?".00095":lowClearance?".00043":clearance?".00042":fourth?".00070":medium?".0014":".00165";

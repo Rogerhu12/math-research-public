@@ -1,27 +1,17 @@
 [
   {
-    "face": 1,
-    "segment": 714,
-    "halves": "0,1"
-  },
-  {
-    "face": 1,
-    "segment": 716,
-    "halves": "0,1"
-  },
-  {
-    "face": 1,
-    "segment": 717,
-    "halves": "0,1"
-  },
-  {
     "face": 0,
-    "segment": 912,
+    "segment": 1112,
     "halves": "0,1"
   },
   {
-    "face": 0,
-    "segment": 919,
+    "face": 1,
+    "segment": 1211,
+    "halves": "0,1"
+  },
+  {
+    "face": 1,
+    "segment": 1218,
     "halves": "0,1"
   }
 ]
