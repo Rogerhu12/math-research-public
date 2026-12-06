@@ -1,0 +1,8 @@
+{
+  "source_commit": "f4fdfbfb833e25088e12aa112013271dc30f93a1",
+  "retained_current_manifest": "results/runs/47594197931/extension-1-H010-H080-actual-fine-history-tables-from-completed-short-read/run.json",
+  "selected_count": 2,
+  "removed_original_bytes": 4680,
+  "tracked_directory_before_bytes": 199478620,
+  "registry_sha256": "895573b0c00d3d652fe067fd44ed982c965538ada5990ed31e95bc8fe564a738"
+}

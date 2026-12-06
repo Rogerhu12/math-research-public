@@ -5277,6 +5277,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47435091859/extension-49-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "0073cd952587c92cf6d5c3000f21608451ed907da00564e13939bf9de9f9e73c",
+      "git_blob": "ae37d30bde2c31f91a3e909777d49e3832007e8e",
+      "source_commit": "f4fdfbfb833e25088e12aa112013271dc30f93a1",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47435091859/extension-5-rules-refresh/run.json",
       "bytes": 1428,
       "sha256": "8e1dba51a696f6da250624fbf24d4f4e568e0550d41850c31b0e815ed8d5532d",
@@ -7243,6 +7251,14 @@
       "git_blob": "4864dffa01db4fbabec4f9f79b4c4638bf1ec87b",
       "source_commit": "b66a8689022bfd0705eac84a7d44db01e82b17dc",
       "producer_script": "amplitude_H060_half0_measured_material_work_and_current_natural_border_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47584571911/extension-1-H060-read-four-remaining-fixed-curves-100-original-fields-and-source-banks/run.json",
+      "bytes": 3251,
+      "sha256": "9d4df81143b84a7f474d90181686dcb370c375f8c0efaa80892608966813d73a",
+      "git_blob": "78fd4b21931560b0e803f3c515495561e665b02a",
+      "source_commit": "f4fdfbfb833e25088e12aa112013271dc30f93a1",
+      "producer_script": "read_H060_four_remaining_fixed_curves_original_fields_and_source_banks_4f20805d.py"
     },
     {
       "path": "results/runs/47584571911/extension-1-H080-D060-read-ten-original-zero-endpoint-G5-vectors-at-their-own-field-hashes/run.json",
