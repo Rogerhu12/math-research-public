@@ -1,0 +1,140 @@
+{
+  "sources": {
+    "a30": {
+      "path": "results/source_receipts/a30_K81_first_measured_fold_and_a45_M11_positive_neighbor_wall_4f20805d.json",
+      "sha256": "a15fe310a12090f5b58f1597862e4786f636a12e22ed64e7a26145fac7858669",
+      "bytes": 11707
+    },
+    "a45": {
+      "path": "results/source_receipts/a45_M11_actual_fold_and_a30_three_K81_trials_before_fourth_source_4f20805d.json",
+      "sha256": "1fd0ae910da22dd3335fb0f1d13481abbb9f81594aa611f32e5accef583aa8c6",
+      "bytes": 16372
+    },
+    "a60": {
+      "path": "results/source_receipts/a60_M9_first_two_source_fold_and_a30_M11_measured_connected_sections_4f20805d.json",
+      "sha256": "4b8c36a4a82b3d3788b69889d427adf20cac2eba6ae7518a0a402c36a380b0e8",
+      "bytes": 21378
+    },
+    "a90": {
+      "path": "results/source_receipts/a90_two_source_M11_coupled_fold_and_M9_comparison_4f20805d.json",
+      "sha256": "179f398a4c0af5616254fc7a1cb7aef7c6acf1bfa0e57afe186a8f3e55e76661",
+      "bytes": 16718
+    },
+    "grip": {
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_227_controls_4f20805d.json",
+      "bytes": 36296,
+      "sha256": "bc4064b27c79f284487f4398ce0cbe4912fa750cd5aac437cfd045a6bc7d3824"
+    }
+  },
+  "measurements": [
+    {
+      "degree": 30,
+      "space": "M9",
+      "source": "a30",
+      "h_mm": [
+        "cases",
+        0,
+        "local_fold_h_mm"
+      ],
+      "C_mm": [
+        "cases",
+        0,
+        "by_rule",
+        "G5",
+        "C_mm"
+      ],
+      "scope": "K81, fixed material angle"
+    },
+    {
+      "degree": 45,
+      "space": "M9",
+      "source": "a45",
+      "h_mm": [
+        "alpha45",
+        "adjacent_M9_M11_centers",
+        "G5",
+        "h_mm",
+        "M9"
+      ],
+      "C_mm": [
+        "alpha45",
+        "adjacent_M9_M11_centers",
+        "G5",
+        "C_mm",
+        "M9"
+      ],
+      "scope": "K65, fixed material angle"
+    },
+    {
+      "degree": 45,
+      "space": "M11",
+      "source": "a45",
+      "h_mm": [
+        "alpha45",
+        "adjacent_M9_M11_centers",
+        "G5",
+        "h_mm",
+        "M11"
+      ],
+      "C_mm": [
+        "alpha45",
+        "adjacent_M9_M11_centers",
+        "G5",
+        "C_mm",
+        "M11"
+      ],
+      "scope": "K65, fixed material angle"
+    },
+    {
+      "degree": 60,
+      "space": "M9",
+      "source": "a60",
+      "h_mm": [
+        "a60",
+        "h_mm"
+      ],
+      "C_mm": [
+        "a60",
+        "C_mm"
+      ],
+      "scope": "Fixed original chord coefficient"
+    },
+    {
+      "degree": 90,
+      "space": "M9",
+      "source": "a90",
+      "h_mm": [
+        "M9_to_M11_at_each_own_local_fold",
+        "G5",
+        "h_mm",
+        "M9"
+      ],
+      "C_mm": [
+        "M9_to_M11_at_each_own_local_fold",
+        "G5",
+        "C_mm",
+        "M9"
+      ],
+      "scope": "Fixed material angle"
+    },
+    {
+      "degree": 90,
+      "space": "M11",
+      "source": "a90",
+      "h_mm": [
+        "M9_to_M11_at_each_own_local_fold",
+        "G5",
+        "h_mm",
+        "M11"
+      ],
+      "C_mm": [
+        "M9_to_M11_at_each_own_local_fold",
+        "G5",
+        "C_mm",
+        "M11"
+      ],
+      "scope": "Fixed material angle"
+    }
+  ],
+  "measured_grip_controls": 227
+}
