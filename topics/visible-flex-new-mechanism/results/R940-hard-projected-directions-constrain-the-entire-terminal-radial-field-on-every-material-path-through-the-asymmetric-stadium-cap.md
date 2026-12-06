@@ -128,3 +128,38 @@ $$
 The same material polar point is constrained for every completion of the given hard data. The four previously excluded prescribed radii are separated from this bound by more than $1.48643$, $1.61095$, $1.46915$ and $.65625$ respectively. Its value $3.0627556$ in the original radial input remains below the bound.
 
 [Full initial characteristic comparison for the stronger stadium return](R940-weighted-angular-derivatives-continue-the-whole-stadium-cauchy-belt-until-an-explicit-amplitude-bound.md)
+
+
+## Recovered endpoints and one joint matrix for unknown positions and normals
+
+Two new complete-surface intrinsic graphs include the 64 negative-belt rim labels, the corresponding 64 true waist labels, the proved polar paths above and the actual cap and return labels. Their sizes are 7,269 and 16,504 vertices, with 552,928 and 1,995,446 directed edges. All 122 free-position relaxations passed on each graph. Their outer pole-radius estimates are $3.612987$ and $3.623700$. These numbers use a $10^{-4}$ initial position allowance for the sampled coordinates. The proof of $3.796$ in the preceding section is independent of that allowance. The stellar-area necessary lower estimates are $1.08627$ and $1.05030$ against the hard solid angle $5.43110$. Some distant points in the fine graph have no finite route, and contribute zero to its lower-area estimate.
+
+For independent fixed-radius tests, let $L_{ij}$ be a true intrinsic upper on the original metric, let $\lambda=\sqrt{1000001/999999}$, and write $Y_i=r_iU_i$. The identity
+$$
+ |Y_i-Y_j|^2=(r_i-r_j)^2+4r_ir_j\sin^2(\angle(U_i,U_j)/2)
+$$
+bounds the turning of the true radial directions on each edge. For a radius uncertainty $\delta_r$ replace $|r_i-r_j|$ by $(|r_i-r_j|-2\delta_r)_+$ and each denominator radius by $r_i-\delta_r$. If the resulting squared difference exceeds $\lambda^2L_{ij}^2$, that edge fails directly. Otherwise summing the resulting angular upper bounds along a true material chain bounds the separation of its two fixed hard directions. The current test uses $\delta_r=10^{-5}$ and deducts a further $3\cdot10^{-7}$ from the excess for the measured hard directions.
+
+All five candidate fields passed the individual edge radius-difference inequalities. They each exceeded at least one chain bound. The table gives the largest measured excess in radians. Only endpoint radii, initial spatial chord-chain bounds and hard directions enter these tests.
+
+| Prescribed field | 7,269-point graph | 16,504-point graph |
+|---|---:|---:|
+| Original | .220315 | .219861 |
+| Narrow | .079549 | .082277 |
+| Wide | .137893 | .139329 |
+| Nested | .153749 | .159873 |
+| Path-adjusted | .141611 | .143307 |
+
+For the original scalar, the fine graph uses 62 vertices. Its measured hard separation is $2.816094296$, while the accumulated upper is $2.596232545$. The chains and their material labels are archived. Applying those numerical values as rigorous exclusions requires validating the initial coordinates and true hard directions to the quoted accuracy.
+
+A separate test releases both positions and normals at 14 material sites, and fixes 192 true hard samples. It introduces one Gram matrix for the three fixed spatial axes, the 14 free positions and the 14 unit normals. For $D_{ij}=|Y_j-Y_i|^2$ and $\Delta_{ij}=Y_j-Y_i$, the ordinary rolling balls and the opposite signed centers give
+$$
+ D_{ij}\ge 2r|\Delta_{ij}\cdot N_i|,\qquad
+ D_{ij}\ge 2r|\Delta_{ij}\cdot N_j|,\qquad
+ D_{ij}\ge r^2|N_i-N_j|^2+2r|\Delta_{ij}\cdot(N_i+N_j)|.
+$$
+These inequalities are affine after writing each sign separately. Intrinsic path bounds, initial chord lower bounds, and the normal turning bound $\angle(N_i,N_j)\le\lambda L_{ij}/r$ are included. The two initial controls and the four terminal tests, including an optional $.955$ radial-support bound, had feasible positive semidefinite matrices. All six had numerical rank 31. On the fine terminal graph the maximum squared length outside the three fixed world axes was $2.071$ without the support constraint and $2.080$ with it. The physical three-dimensional realization and the continuum metric are still open.
+
+Run 47717083936, job 146295784243, saved both original graphs, predecessors, all hard constraints and all 122 free sites in artifact 16015972572, 21380939 bytes, SHA-256 `6d7d62f5574260f5aa7fff41a4f4ce5317a711d611907fc26dd2c70299e8d6f1`. Run 47717372400 saved the five endpoint tests in artifact 16015319535, 1899803 bytes, SHA-256 `f2b4c638f75903046a0453ebf9587d89141f06d7a86b1ee68ad7e2dff4cbdda2`, and the joint matrices in artifact 16015911688, 40562 bytes, SHA-256 `958880bc45bb754695de0cc15a3c5fd9ef5e7840bd25e56015c41dd2b34a7c28`.
+
+[Recoverable initial graphs](../scripts/r940_bound_true_initial_material_distances_by_spatial_chains_of_short_chords_before_testing_the_unknown_terminal_stadium_cap_positions.py) · [Endpoint angular bounds and joint free-space matrices](../scripts/r940_constrain_the_direction_change_of_every_candidate_radius_and_the_joint_gram_matrix_of_free_stadium_cap_points_and_normals.py)
