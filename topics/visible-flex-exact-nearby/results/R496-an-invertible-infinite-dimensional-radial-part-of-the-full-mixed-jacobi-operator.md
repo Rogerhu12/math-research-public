@@ -140,3 +140,60 @@ They follow from the exact corrected angular numerator $B_{ss}-\chi F/B_{\theta\
 | 4096 | $.0064$ | $<2.191\,10^{-9}$ | $<.00002693$ | $<5.899\,10^{-14}$ |
 
 In both rows $P=P_{|j|\le46}$, and the products account for one angular derivative between the two feedthrough factors. The underlying complex radial coercivity ratios exceed $.83924$ and $.75692$. The uneliminated **weak** head-to-tail block at 2048 is below $6.966\,10^{-14}$; this is a different norm from the Hamiltonian generator above. The computation accounts for all annular meridional components in $Z$. The exterior small caps, the surviving nodal resonances and the full phase and PDE borders remain separate. [Integer kernel, final whole mode](../notes/2026-12-06-e68bc6c3-R487-low-schur-eliminated-angular-decay.mjs) · [Complete-annulus receipt](../notes/2026-12-06-e68bc6c3-R487-low-schur-complete-eliminated-angular-decay-receipt.json)
+
+## The final physical low modes and the surviving full angular system
+
+On $4.65\le\tau\le6.60$ with two homogeneous Dirichlet circles, both genuine turning latitudes are inside the cylinder. The complete meridional $H^1_0$ Jacobi inverse in the even physical modes $0\le j\le3$ is below $578.589$ and has Morse index 3. In $0\le j\le7$ it is below $13815.628$ with Morse index 20. Both statements retain arbitrary meridional variation. They follow by exact radial elimination and two directed Loewner envelopes on 5071 panels, followed by posterior factor residuals. The actual normalized nodal gaps are $>.00599519$ and $>.0002634192$, respectively. [Continuous elliptic-hyperbolic Dirichlet proof and run](../notes/2026-12-06-e68bc6c3-R487-low-schur-central-dirichlet.md)
+
+On the entire cut-to-cut annulus with the actual raw derivative polar interfaces, the independently paid full nonlinear polar plus reduced annular PDE source is below $7.137\,10^{-9}$ in material nodal $H^1$ dual norm. The known polar weights use the two true R484 Dirichlet traces and the trial's signed boundary multipliers. The material center, amplitude, true physical phase, and remaining angular equations are additional rows. [Reduced physical forcing](../notes/2026-12-06-e68bc6c3-R487-low-schur-actual-reduced-forcing.md) · [Actual raw polar operators](../notes/2026-12-06-e68bc6c3-R487-low-schur-complete-raw-polar-ports.md) · [Sharper signed polar forces](../notes/2026-12-06-e68bc6c3-R487-low-schur-signed-material-forcing.md) · [Bounded full physical phase derivative](../notes/2026-12-06-e68bc6c3-R487-low-schur-first-order-optical-return.md)
+
+### A wider complex strip from the exact angular derivative of the support
+
+Let $\varphi=3\theta$, $r=.017$ and $s=|\Im\varphi|$. On the whole final field the exact first-jet identity
+$$
+ W_\theta=-2(p B_{s\theta}+a B_{\theta\theta}),\qquad p=v_\tau,\quad a=v_\theta,
+$$
+extends to the strip. The complete two-jet costs already proved give
+$$
+ |W_\varphi|\le\tfrac23(1.722)(1.510108\cdot1.140087+.511009\cdot7.524385)<6.390553 .
+$$
+Since $W$ is real on the real axis, $|\Im W|\le 6.390553s$. With $W_l=.63157-.06267s/r$, this yields $|\arg W|\le\arctan(6.390553s/W_l)$. The code takes the sharper directed quotient $Y$ before rounding and upper bounds the arctangent by $Y-Y^3/3+Y^5/5$. At the outer boundary $-\Re B_{\theta\theta}>.24325552$, $|B_{\theta\theta}|<7.524385$, so the absolute argument of $-B_{\theta\theta}$ there is at most $\pi/2-.24325552/7.524385$ by $\arcsin x\ge x$. The harmonic argument of its right-half-plane logarithm vanishes on the real circle. The maximum principle on the periodic half-strip therefore multiplies this last bound by $s/r$ in its interior.
+
+For $D=-B_{\theta\theta}W^{-3/2}$ use the new sum $\alpha$ of the meridional-diagonal argument and $3/2$ of the support argument. The lower bound on $\Re D$ is $(.38823-.14498s/r)\cos\alpha/7.001^{3/2}$. All the preceding $Z$ and mixed-block estimates then apply on substantially wider strips, without changing the perturbed cap operator or excluding either true turning latitude. For the original fine meridional partition choices $h_j\le(4000+12000|j|)^{-1}$, after also attaching the true raw cap rows, the full weak head-tail block from $P_{|j|\le46}$ to $Q_{|j|>n}$ or its reverse and the one-loss product are as follows.
+
+| $n$ | Strip $s$ | Complete weak block | Complete one-loss block | Product |
+| ---: | ---: | ---: | ---: | ---: |
+| 1119 | $.01347$ | $<.000148300$ | $<.498434$ | $<.000073918$ |
+| 1574 | $.01375$ | $<3.008\,10^{-7}$ | $<.001422$ | $<4.275\,10^{-10}$ |
+| 2048 | $.01391$ | $<4.314\,10^{-10}$ | $<.000002652$ | $<1.144\,10^{-15}$ |
+| 4096 | $.01416$ | $<9.815\,10^{-21}$ | $<1.207\,10^{-16}$ | $<1.185\,10^{-36}$ |
+
+These are dimension-independent estimates of the *exact* remaining weak operator after eliminating all meridional zero-nodal degrees of freedom. The sampling of a few integers when choosing a strip is an optimization only; each displayed width separately satisfies the directed coercivity inequalities. [Broader sector calculation](../notes/2026-12-06-e68bc6c3-R487-low-schur-broader-radial-sector.mjs) · [Both sets of prices](../notes/2026-12-06-e68bc6c3-R487-low-schur-common-low-knots-receipt.json)
+
+### Common meridional nodes for the first 46 angular modes
+
+The choice of radial partitions is free. Use one base partition of maximum step $h_b=(4000+12000m)^{-1}$ for all $|j|\le m$, $m=46$, and include all its nodes in each higher-mode partition as well as that mode's own additional nodes. Include the meridional joins. This realizes the same complete physical weak problem with the following stronger bounds for its remaining nodal variables.
+
+A low piecewise affine field $x=P_mx_N$ has $x_{\tau\tau}=0$ on every common base panel. Every $y\in Z$ has *all* its angular coefficients zero on the base nodes, so the flux jump of $x_\tau$ gives zero when integrating by parts there. This also holds after angular translation. Use R476's exact identity $\operatorname{div}_g A=V_{\rm int}\nabla v$ for $A=W^{-3/2}\operatorname{cof}B$, $V_{\rm int}=2KW^{-3/2}+3FW^{-5/2}$. On each open panel the strong conformal operator on $x$ has the terms
+$$
+ A_{ss}x_{\tau\tau}+2A_{s\theta}x_{\tau\theta}
+ +\widetilde A_{\theta\theta}x_{\theta\theta}
+ +[u(A_{\theta\theta}-A_{ss})+V_{\rm int}p]x_\tau
+ +[-2uA_{s\theta}+V_{\rm int}a-\partial_\theta C]x_\theta-w^2V_{\rm int}x,
+ \quad C=\chi F/(W^{3/2}B_{\theta\theta}).
+$$
+The untilded angular coefficient in the meridional drift follows by first using the genuine R476 divergence identity and then subtracting only $\partial_\theta(Cx_\theta)$. This avoids meridional differentiation of any Hessian coefficient. On the strip $s<r$ the remaining derivative costs at most $3\sup_{|\Im\varphi|\le r}|C|/(r-s)$ by Cauchy's estimate. The conformal and intrinsic curvature prices are kept separate: $|k|<9.543$, $|K|<9.582$.
+
+For the low fields $\|x_{\tau\theta}\|\le3m\|x_\tau\|$, $\|x_{\theta\theta}\|\le3m\|x_\theta\|$. Taking the Euclidean sum of the three resulting coefficients of $\|x_\tau\|,\|x_\theta\|,\|x\|$ bounds the strong panel source by $L_m\|x\|_{H^1}$. The Poincaré bound on each high and low zero-nodal test gives $\|y\|\le h_b\|y_\tau\|/3$. Thus the low-input mixed block costs only $h_b L_m/3$ in the derivative dual. At width $.01345$ it is below $.001629$. The output mixed block and the inverse on $Z$ together cost $\sqrt{M_B/a_z}$ in the notation of the preceding weighted calculation. The real family is self-adjoint on the annulus, and the adjoint of a complex translate is the opposite translate, so the same new low-side estimate controls either direction. Multiply the resulting analytic correction by $e^{-s(n+1-m)}\sqrt{1+e^{-4sm}}$, and include the bare angular block on the whole $.017$ strip. The true raw polar pair is generally nonsymmetric and is added separately by the directed two-sided polar bounds. It acts only on nodal traces.
+
+| $n$ | Strip $s$ | Full $P_{46}$ to $Q_n$ or reverse | With one loss | Product |
+| ---: | ---: | ---: | ---: | ---: |
+| 497 | $.01213$ | $<.020911$ | $<31.262$ | $<.653694$ |
+| 781 | $.01300$ | $<.000191968$ | $<.450547$ | $<.000086491$ |
+| 978 | $.01330$ | $<.000008194$ | $<.024073$ | $<1.973\,10^{-7}$ |
+| 1119 | $.01345$ | $<9.253\,10^{-7}$ | $<.003110$ | $<2.878\,10^{-9}$ |
+| 1574 | $.01375$ | $<1.540\,10^{-9}$ | $<.000007278$ | $<1.121\,10^{-14}$ |
+| 2048 | $.01390$ | $<6.551\,10^{-12}$ | $<4.028\,10^{-8}$ | $<2.639\,10^{-19}$ |
+| 4096 | $.01417$ | $<9.683\,10^{-21}$ | $<1.191\,10^{-16}$ | $<1.153\,10^{-36}$ |
+
+At $n=1119$ the retained tail begins at the actual physical angular index $j=1120$, corresponding to frequency $3360$. Full control of the intermediate nodal modes and of their interactions with each other and with the physical parameter and gauge rows is still needed. The central Dirichlet computation above uses its stated finite meridional mesh and has its own exact meridional elimination; its numerical inverse is not transferred to a different mesh or to the global free polar problem by this angular estimate. [Common-node scalar audit](../notes/2026-12-06-e68bc6c3-R487-low-schur-common-low-knots.mjs) · [Complete directed prices](../notes/2026-12-06-e68bc6c3-R487-low-schur-common-low-knots-receipt.json)
