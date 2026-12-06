@@ -44,9 +44,11 @@ R1205–R1209 的全原导数固定E289极限、Gaussian V5严格非零与C34谱
 
 - [R1212](results/R1212-the-fixed-degree-seventeen-extension-and-its-finite-norm-zero-sha.md)：V₅+17未分歧theta系数→全部32质量；真toric平移+Waldspurger→固定C17非平凡L值全非零，norm-zero Res dim16的MW/Sha有限。原E137秩二与Sha加项仍在。
 
+- [R1213](results/R1213-the-full-original-measure-on-the-complementary-weight-cm-theta-product.md)：全Λ_k在j≥k精确投影到原𝓜，两个真实CM普通族权1±s；Pilloni付固定p局部权盘过收敛，原D是权二真微分，原一阶非零仍欠。
+
 ## 当前接续
 
-R1212固定17扩张新增范数零部分已核有限，原秩二Sha仍保留。原fullΛ二CM因子与单孔残数稿继续根审；原unary群环平方、Siegel单位整性及真实marking关系持续寻横向非零。限流/断连退避中，完整稿均保留，按条补交。
+R1210–R1212已逐条推送，API已恢复、终端仍502。R1213完整Λ与互补权真CM族已核；单孔Coleman留数在审，后接实际留数非零。原群环平方及一次完整Hecke星形边界稿已收到，继续独立审查与真正单邻输入。
 
 ## 公共计算回执
 
@@ -56,18 +58,8 @@ Gaussian原V₅公开 run47599170715/job145923166794/head87ca426a 全成功：Re
 固定f=14公开 run47593771929/head c663fca2 已全四job成功（145905933085/249/254/282）；24条严格ellrank区间均闭合，5对秩二点的独立有限域证书通过。原始输出SHA256依母17/4913/153/44217：b55c253ff40497026d6d9c2d11ee0aaec6812eaa7d93bf1e87e8268537238893 / 300a89d95d7c7a338fdc30f6ab643dc7054184f3afc01fe6701909b0201556ab / 61809711ab67ab46be725f56c439a6d9fd969429997baadfda4fc723407b6989 / 9d9cece9259865a6d21a0cd57e798d82bcb18b38168dc9812b896a790211768a。
 
 
-固定E153中心公开 run47580206482/job145862678016 成功，N280908/sign+1/B2048，严格有理区间 (5.4567202649,5.4567202842)；完整stdout SHA256 abdf8d7988704090eab457635aaf9e08df476631c63275d9e4a4299552993f53。几何扭点非零证明与此独立；完整端点、尾界和数学输入见R1182。
+R1149/R1151/R1162/R1182 及原2/17 theta-ratio异常处的全部公共脚本、参数、job、规范输出SHA256和完整费用，逐字保存在 [截至R1212的交接](notes/2026-12-06-handoff-through-r1212.md)。这些证书均已通过，不能作为有限素数样本推出横向非零；需要原数据时按归档访问，不重跑已付结论。
 
-私库API于22:59:55 UTC读到965045fcb34e52e0525adbdd1303625423d72146，根README blob同旧且QUEUE仍本会话进行中；这不冒充实际pull。
-
-原两源异常处公开计算 run47578520860/job145857362272 成功，脚本check-theta-ratio-exceptional.py，--sixth768，独立raw jets至72，110个binary及7个charge见证通过。规范估值行SHA256 4897999b0e7c26e2fca3cc6801f2fea1971d37da41b7003cd3da64be8a97d8c5；完整stdout SHA256 f8a1e211c94abaeebfc243cb90ace5df75477a6a631f6c21ea7f4443d72578ea。此前47576084596仅YAML解析失败，已修复。
-
-新数学计算只在公共Actions。R1149 run47553507568/job145778298957（max-n24,prime-bound97）成功，三源Toda对独立Abel jets；stdout SHA256 2495bbbd973f2a65e9ca8871c3d1d52d81d222f15a25704e0ffb96e9d80d3883。R1151 run47559172980/job145796195756（primes23,29）成功，stdout SHA256 757e6fec9cff4b5b14388bef80094b2a2ee6a389a41111678dd016b3f9ba5f4d。
-
-R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --source S/H3/H5 --max-m17 --precision48 --verify-witness。独立raw-jet/Smith首见证51/153/255，每源六纤维均通过。job及规范JSON行SHA256：
-- S：145822108209；ed2f724208064fc894dc865e23299ad706b7f0a1cf09db3e7ae6f288b7cab1c7。
-- H3：145822108178；42154e0efb5b2383ed870b8fe0f9fadb49ced2d1016bc385cc0e7cd63f9b904d。
-- H5：145822107897；55f19c5cf768e9d3b989d472e5aa1e8c0f6b7f7ce2307be93ce977cbb3d27d07。
 不在仓库保存可重算日志/输出；数学证明不靠有限样本。
 
 ## 规则与真实同步
@@ -76,4 +68,4 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 - 公开最后成功实际 pull：2026-12-06 02:58:17 UTC回收成功回执，读到da83fb71fcbed8f956cd0401ebc49126079b3329；根/题README diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
 - 私库最后确证实际pull：2026-12-06 03:02:54 UTC回收成功回执，读到184e69f7b30f98e84509eebe9b0e81a0c6b50227；根README diff空，blob仍 f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。
-- 本次API根/题规则核验：2026-12-06 03:23:27 UTC，读到25631e566654d8532e2f518885186dd354a5bb29，hash仍同上。
+- 本次API根/题规则核验：2026-12-06 03:25:20 UTC，读到b18b3981f7d01c4330e1f88ab6e2438134475a06，hash仍同上。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1213（已证明）**　[原完整测度的互补权CM乘积与精确群环普通投影](results/R1213-the-full-original-measure-on-the-complementary-weight-cm-theta-product.md)。保留[u/v]的完整Λ系数，真实两列范壳与父子树在每Λ_k上给j≥k后精确恒等式α^-jU^j D_MP=12α³(α^b−1)𝓜 D_Mf289,α。原有限坐标经ray字符分解成两全p剔除普通CM族；Pilloni Prop6.2给固定p的小权盘共同过收敛域，原导数成为真实权二微分。
+
 - **R1212（已证明）**　[固定17次环类扩张的全部非平凡L值与范数零Sha有限](results/R1212-the-fixed-degree-seventeen-extension-and-its-finite-norm-zero-sha.md)。原Gaussian V₅非零与137-torsion theta系数在17未分歧，给全部32个order17/34质量非零；真实移动CM邻点的toric class sum经Waldspurger推出E1/E137在C17环类扩张每非平凡角色的中心L值非零。反射固定17次域L上的范数零Res因子为GL2型秩零模阿贝尔簇，MW和Sha有限，E137(L)仍秩二。
 
 - **R1211（已证明）**　[原E24/E−3对的一次七邻与完整36对有理标签](results/R1211-the-e24-e-minus3-pair-and-all-36-rational-labels-after-one-seven-neighbor.md)。用原α=1的二处16项/四项与三处wild向量，原C₇W全消；逐处真mixer、deep稳定子及splitting标量给全部一次七邻支持于Pic(O₈₄)=C6×C6，并显式列为36对有理六次扭。旧项六对中唯E96×E−12未被正秩质量消失排除。

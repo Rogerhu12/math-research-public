@@ -156,3 +156,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1212 后的原门
 
 [固定17次环类扩张的全部非平凡L值与范数零Sha有限](results/R1212-the-fixed-degree-seventeen-extension-and-its-finite-norm-zero-sha.md) 已登记。这是固定扩张中新增范数零部分的完整有限性。原E137/Q的秩二加项通过通常Sha的prime-to有限例外比较完整保留；不把新增部分有限或E1/L有限当作原whole-primary横向有限。仍需原测度导数或等价指定CM标量非零。
+
+
+## R1213 后的原门
+
+[原完整测度的互补权CM乘积与精确群环普通投影](results/R1213-the-full-original-measure-on-the-complementary-weight-cm-theta-product.md) 已登记。完整Λ等式、互补权1±s及实际有限旧R位移均已支付，且未假定坏tame处triple-product插值。各有限商的精确非零不决定平凡角色原一阶；仍须指定普通标量D横向非零。小权盘的共同半径不被扩大为所有p/所有有限角色的统一半径。

@@ -234,3 +234,6 @@
 
 
 2026-12-06（Asia/Taipei；2026-12-06 03:23:27 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1212 原Gaussian V₅非零与137-torsion theta系数在17未分歧，给全部32个order17/34质量非零；真实移动CM邻点的toric class sum经Waldspurger推出E1/E137在C17环类扩张每非平凡角色的中心L值非零。反射固定17次域L上的范数零Res因子为GL2型秩零模阿贝尔簇，MW和Sha有限，E137(L)仍秩二。 根和arithmetic代理独立核µ137有限étale theta lifts、ζ17全分歧Galois轨、norm137非轴球的真环类位置、dyadic 1+i、D34归纳分解及KL定理；L只保证实嵌入，不误称totally real。 主目标仍未完成，继续原指定门。
+
+
+2026-12-06（Asia/Taipei；2026-12-06 03:25:20 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1213 保留[u/v]的完整Λ系数，真实两列范壳与父子树在每Λ_k上给j≥k后精确恒等式α^-jU^j D_MP=12α³(α^b−1)𝓜 D_Mf289,α。原有限坐标经ray字符分解成两全p剔除普通CM族；Pilloni Prop6.2给固定p的小权盘共同过收敛域，原导数成为真实权二微分。 根核两列方向[u/v]、p父子计数、完整旧R resolvent、O_K⊕JO_K整坐标、ray角色及模一Eis特化；直接读Pilloni Prop6.2、Castella§3.1、BDV§4.2，一律保留fixed-p小权盘范围。 主目标仍未完成，继续原指定门。
