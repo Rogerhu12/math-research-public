@@ -1,0 +1,53 @@
+{
+  "case": "read-three-266-grip-paths-and-the-4197-field-source-cursor",
+  "reader_source": "58d2506355eabdf61d6a492262601e5396ac098e",
+  "archive": {
+    "run_id": 47674598249,
+    "job_id": 146161384820,
+    "source_commit": "58d2506355eabdf61d6a492262601e5396ac098e",
+    "archive_id": 15998716538,
+    "archive_name": "q151-extension-47674598249-1-read-three-266-grip-paths-and-the-4197-field-source-cursor",
+    "archive_bytes": 28675,
+    "archive_sha256": "aca0e629ab1c443a521593f03ede410d0d1d6bddca2c5b8a9d20137aae535806"
+  },
+  "inputs": {
+    "registration": {
+      "path": "parameters/read_three_266_held_paths_and_H060_4197_independent_source_state_4f20805d.json",
+      "bytes": 7546,
+      "sha256": "ba9e38952fa086ef075f6692a209b3ab6de5e26227a0841bc2e52f6b53e468d7",
+      "publication": "58d2506355eabdf61d6a492262601e5396ac098e"
+    },
+    "job": {
+      "path": "parameters/read_three_266_held_paths_and_H060_4197_independent_source_state_4f20805d_job.json",
+      "bytes": 452,
+      "sha256": "43a20c1b0a18f595142b6ae49cd801c963a5ee9588ce79e4645a063054fbebc2",
+      "publication": "58d2506355eabdf61d6a492262601e5396ac098e"
+    },
+    "published_members": {
+      "path": "results/runs/47679276088/extension-1-read-completed-small-contact-archive-with-its-official-byte-hash/output/contact_signed_members.json",
+      "bytes": 1777,
+      "sha256": "f759c6447cea1cbc8d3a1dd737d13a8e0e6528c019b40b3c995d435bad393a71",
+      "publication": "988992ce7e6aa4179745c8545dd38907c3762be6"
+    },
+    "source": {
+      "path": "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/contact/H060_fixed80/original_stop_and_source_cursor.json",
+      "bytes": 26345,
+      "sha256": "98c679e43d45eb9338f7a54e0d44644a0d9d148501e898c0d3f1d7458e0b6612",
+      "publication": "e7f7bc86999972e57aba3feb7131d51b55460969",
+      "member": "H060_fixed80/original_stop_and_source_cursor.json"
+    },
+    "files": {
+      "path": "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/contact/H060_fixed80/original_member_signatures.json",
+      "bytes": 5658,
+      "sha256": "19c59dab68c0deef23c997cf09e9e7271853817ed99e76f1252b1730a09f3735",
+      "publication": "e7f7bc86999972e57aba3feb7131d51b55460969",
+      "member": "H060_fixed80/original_member_signatures.json"
+    },
+    "previous": {
+      "path": "results/contact_H060_fixed_free_out80_4197_stationary_on_actual_4096_sources_4f20805d.json",
+      "bytes": 18311,
+      "sha256": "fb551faa6aa98425ae04f16f264f2333a25982dc871448e5c21ad89a68cbd249",
+      "publication": "977f1104a01840269338f11ef8a3f061430946ec"
+    }
+  }
+}
