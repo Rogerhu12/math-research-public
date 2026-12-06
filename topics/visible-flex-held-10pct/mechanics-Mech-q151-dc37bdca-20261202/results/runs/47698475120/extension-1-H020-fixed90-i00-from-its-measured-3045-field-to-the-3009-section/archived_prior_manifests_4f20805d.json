@@ -1,0 +1,8 @@
+{
+  "source_commit": "d38bedc5a49ad1307a63db6721018f3f773d48c3",
+  "retained_current_manifest": "results/runs/47698475120/extension-1-H020-fixed90-i00-from-its-measured-3045-field-to-the-3009-section/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199731132,
+  "registry_sha256": "bd1d2f9fe4259079202af532b3682d9563ed1abd90f515555cabcdb366f86794"
+}
