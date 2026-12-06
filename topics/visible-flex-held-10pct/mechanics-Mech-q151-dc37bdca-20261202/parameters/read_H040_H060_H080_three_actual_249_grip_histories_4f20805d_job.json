@@ -1,0 +1,14 @@
+{
+  "name": "read-three-actual-249-held-paths-and-original-stops",
+  "script": "read_H040_H060_H080_three_actual_249_grip_histories_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_H060_H080_three_actual_249_grip_histories_4f20805d.json",
+    "--plan-sha256",
+    "c3c432f85c40c9802f5574e34c7aaefc988ea03b53cb3e180550ef6ca18b3a98",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
