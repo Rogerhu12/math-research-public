@@ -1,0 +1,386 @@
+{
+  "status": "read-only tracked-blob storage inventory",
+  "run": "47657716019",
+  "head": "2ec56080ed3bac6e389e1522ea2e7b3c9081b70d",
+  "totalBytes": 205713946,
+  "files": 16441,
+  "largest": [
+    {
+      "sha": "25ac68373fbbe50be6e1a9a49b1a3901d0bc13fb",
+      "bytes": 492481,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-scalar-sixth-first-state-024.json"
+    },
+    {
+      "sha": "b1d1bd9c9673da670a8f4ee56635bb2d91acb5bf",
+      "bytes": 492481,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-scalar-sixth-first-state-048.json"
+    },
+    {
+      "sha": "6290b65eb2e68147ae49220a3fe9054afd0bd139",
+      "bytes": 492480,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-scalar-sixth-first-state-000.json"
+    },
+    {
+      "sha": "aad4fabb876f9dbc5a107d6c81e7e669ce6dd6e7",
+      "bytes": 451457,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-scalar-sixth-first-state-072.json"
+    },
+    {
+      "sha": "cb115a60c28f3d7f5d6dcb4536a15d355982bf01",
+      "bytes": 441979,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-frozen-threefold-scalar-32-input.json"
+    },
+    {
+      "sha": "bb5460583d263d321daefb4504695827699852e9",
+      "bytes": 359713,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-mobius-scalar-first-kw-checkpoint.json"
+    },
+    {
+      "sha": "9b571b8109da1669b4becde4e0db54dbb0ff0fea",
+      "bytes": 359310,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-mobius-scalar-first-truecap-checkpoint.json"
+    },
+    {
+      "sha": "f28d551abd82d294cb3b67d08faffdb016ba6b94",
+      "bytes": 313976,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-scalar-harmonic-coordinate-checkpoint.json"
+    },
+    {
+      "sha": "40332744cef737205a50fa68739de27a98110341",
+      "bytes": 289644,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-direct-scalar-first-state-032.json"
+    },
+    {
+      "sha": "1aeb008125c4b8d7cc94e17d28b2d9d526f5cfcc",
+      "bytes": 289643,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-direct-scalar-first-state-000.json"
+    },
+    {
+      "sha": "c365a0c949fc0c2a544cc98da5bfc9cb297e4fc1",
+      "bytes": 271552,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-direct-scalar-first-state-064.json"
+    },
+    {
+      "sha": "06884e98284f039250d88d3af7ae484ebe5567e4",
+      "bytes": 242363,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-scalar-harmonic-coordinate-checkpoint.json"
+    },
+    {
+      "sha": "951f2d5a86692437453f3cf6cc652e77b278372b",
+      "bytes": 239529,
+      "path": "topics/visible-flex-exact-nearby/data/root_finite_grid/physical_columns4096/manifest.json"
+    },
+    {
+      "sha": "ab4d0ea690d413c41382ff1131f7d4dc8af66b4d",
+      "bytes": 116979,
+      "path": "topics/visible-flex-exact-nearby/data/phase_ring_continuation/r61_step2_bernstein_forward/manifest.json"
+    },
+    {
+      "sha": "a68cf3b95d7ed50c90123ac7e68587b8265e5ac1",
+      "bytes": 116726,
+      "path": "topics/visible-flex-exact-nearby/data/cap_physical4_energy/native_ci_43286203435/block_2_4/manifest.json"
+    },
+    {
+      "sha": "485c6cb8b4452f576de587e5dbae8e72958ceeb6",
+      "bytes": 100236,
+      "path": "topics/visible-flex-exact-nearby/notes/root_subtracted_first_Airy_sources_ci/run-43663147595-1/consumers/complete-process-before-summary-size-limit.json"
+    },
+    {
+      "sha": "11ce866c6eec575ed490c2ef619df99a11d5c42d",
+      "bytes": 99868,
+      "path": "topics/visible-flex-exact-nearby/data/phase_ring_continuation/step4_shared1032_reference_backward/manifest.json"
+    },
+    {
+      "sha": "d8d07995b5e70fb4a86890ac4326c3d4588fef00",
+      "bytes": 99748,
+      "path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_global_fold_free_transport_finite_jets_public_worker.py"
+    },
+    {
+      "sha": "ba4fe3f4f48eacb3cb16178b6c0f64b11693e506",
+      "bytes": 99630,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-11-28-true-root-trial-complete2677-inputs.json"
+    },
+    {
+      "sha": "cf1580508c742903076d9a7f421c31663eb83965",
+      "bytes": 99605,
+      "path": "topics/visible-flex-exact-nearby/data/phase_ring_continuation/step4_shared1032_reference_forward/manifest.json"
+    },
+    {
+      "sha": "fa1e50e3c5950236db14ae72a7f6920435a8f5a0",
+      "bytes": 99368,
+      "path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_clipped_scalar_trace_readonly.py"
+    },
+    {
+      "sha": "901dc9f9b9d556b6e72774695df6e0f487c3f9c4",
+      "bytes": 99150,
+      "path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_global_genuine_waist_error_completion_public_worker.py"
+    },
+    {
+      "sha": "1ab275dcc4f4b552e0f15feaf256f1eed74534f4",
+      "bytes": 98658,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-11-28-particular-density-Theta-inputs.json"
+    },
+    {
+      "sha": "432724d5fab7651cb3b526f62eca7810917a03db",
+      "bytes": 98405,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-11-27-true-root-trial-whole-vector-inputs.json"
+    },
+    {
+      "sha": "eb00287deeb27be451a27591b4e018950dcea9dc",
+      "bytes": 98068,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-11-16-R133-WEJ-posterior-original-actual-admission.json"
+    },
+    {
+      "sha": "5a20224a710b99952a5842fcebec5851dfcf562b",
+      "bytes": 97309,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-11-15-R133-signed-nonmean-density-H3-CI-inputs.json"
+    },
+    {
+      "sha": "33d58fcee7f132d4c6b2d07c50622629599f5745",
+      "bytes": 97179,
+      "path": "topics/visible-flex-exact-nearby/log/2026-11-28-through-GIV.md"
+    },
+    {
+      "sha": "0e62c4eb77248c00c60e01055389e7ad14d7ea84",
+      "bytes": 96698,
+      "path": "topics/visible-flex-exact-nearby/notes/logs/2026-11-30-before-R178.md"
+    },
+    {
+      "sha": "3c299f745706f07054a64b22562207e8c7ff7bef",
+      "bytes": 96504,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-11-28-full-target-nu-forward-inputs.json"
+    },
+    {
+      "sha": "faef9d11f97aed7ac12dc6bca363045e1a725e61",
+      "bytes": 96322,
+      "path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_global_genuine_waist_error_posterior_public_worker.py"
+    },
+    {
+      "sha": "037867b2e2dbde539e718a4e3a76ef44eee7537e",
+      "bytes": 95923,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-11-27-true-root-trial-verified-SkylakeX-inputs.json"
+    },
+    {
+      "sha": "c29bb62a7773e16d629a1cf1d5bf54eddefa0dbd",
+      "bytes": 95056,
+      "path": "topics/visible-flex-exact-nearby/results-before-R150.md"
+    },
+    {
+      "sha": "b6ef4530c75cc45155f76af0dd2804917783b469",
+      "bytes": 94830,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-11-28-legacy-native-metadata-whitespace-fourteenth.json"
+    },
+    {
+      "sha": "868d395722515d45a602bf987f71754648609bcd",
+      "bytes": 94814,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-11-28-legacy-native-metadata-whitespace-thirteenth.json"
+    },
+    {
+      "sha": "9a2afeb0a71c662b3c383153d8d8cf91b899ce42",
+      "bytes": 94784,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-11-28-legacy-native-metadata-whitespace-eleventh.json"
+    },
+    {
+      "sha": "03c0953d545fbee0a9e07aa105af5ab3dc91a477",
+      "bytes": 94763,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-11-28-legacy-native-metadata-whitespace-twelfth.json"
+    },
+    {
+      "sha": "393ac3fdd3d793f4f94274737313961c948e08f7",
+      "bytes": 94694,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-11-15-R133-correlated-adjacent-piece-first-Airy-sources-CI-inputs.json"
+    },
+    {
+      "sha": "52993112961cbbba22d157ad76406e11874f9657",
+      "bytes": 94523,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-04-529dca28-log-through-r376.md"
+    },
+    {
+      "sha": "8cb11562f041f7fd3f0337f6650347ce5e22b2ac",
+      "bytes": 94516,
+      "path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_global_fold_free_transport_finite_jets.py"
+    },
+    {
+      "sha": "abc40afb7c98091b2e51cc1a98f93e05f2107b4a",
+      "bytes": 94170,
+      "path": "topics/visible-flex-exact-nearby/data/phase_ring_continuation/r61_step3_shared_forward/manifest.json"
+    }
+  ],
+  "sessionLargest": [
+    {
+      "sha": "25ac68373fbbe50be6e1a9a49b1a3901d0bc13fb",
+      "bytes": 492481,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-scalar-sixth-first-state-024.json"
+    },
+    {
+      "sha": "b1d1bd9c9673da670a8f4ee56635bb2d91acb5bf",
+      "bytes": 492481,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-scalar-sixth-first-state-048.json"
+    },
+    {
+      "sha": "6290b65eb2e68147ae49220a3fe9054afd0bd139",
+      "bytes": 492480,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-scalar-sixth-first-state-000.json"
+    },
+    {
+      "sha": "aad4fabb876f9dbc5a107d6c81e7e669ce6dd6e7",
+      "bytes": 451457,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-scalar-sixth-first-state-072.json"
+    },
+    {
+      "sha": "cb115a60c28f3d7f5d6dcb4536a15d355982bf01",
+      "bytes": 441979,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-frozen-threefold-scalar-32-input.json"
+    },
+    {
+      "sha": "bb5460583d263d321daefb4504695827699852e9",
+      "bytes": 359713,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-mobius-scalar-first-kw-checkpoint.json"
+    },
+    {
+      "sha": "9b571b8109da1669b4becde4e0db54dbb0ff0fea",
+      "bytes": 359310,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-mobius-scalar-first-truecap-checkpoint.json"
+    },
+    {
+      "sha": "f28d551abd82d294cb3b67d08faffdb016ba6b94",
+      "bytes": 313976,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-scalar-harmonic-coordinate-checkpoint.json"
+    },
+    {
+      "sha": "40332744cef737205a50fa68739de27a98110341",
+      "bytes": 289644,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-direct-scalar-first-state-032.json"
+    },
+    {
+      "sha": "1aeb008125c4b8d7cc94e17d28b2d9d526f5cfcc",
+      "bytes": 289643,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-direct-scalar-first-state-000.json"
+    },
+    {
+      "sha": "c365a0c949fc0c2a544cc98da5bfc9cb297e4fc1",
+      "bytes": 271552,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-direct-scalar-first-state-064.json"
+    },
+    {
+      "sha": "06884e98284f039250d88d3af7ae484ebe5567e4",
+      "bytes": 242363,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-scalar-harmonic-coordinate-checkpoint.json"
+    },
+    {
+      "sha": "408a3ee17f7f9b82dca7afd3f74ae8a519ab3c41",
+      "bytes": 92175,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-high-order-threefold-34-scalar-vt-379.json"
+    },
+    {
+      "sha": "5a9533235b89768cd3987610eb25e99df3a84252",
+      "bytes": 92169,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-46-scalar-v-000.json"
+    },
+    {
+      "sha": "7af2548d8ebb649ee690e68b9f9bb1aa91bb93d4",
+      "bytes": 92161,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-bidirectional-threefold-34-scalar-vt-000.json"
+    },
+    {
+      "sha": "02c92e97cb7cd984442b39cee0a0c8a8cf839b6a",
+      "bytes": 92149,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-46-micro-scalar-delta-v-000.json"
+    },
+    {
+      "sha": "520e60280207a893d7f96253d2f7401694d32197",
+      "bytes": 92145,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-46-micro-scalar-delta-vt-000.json"
+    },
+    {
+      "sha": "72ce6f45c2ef1761c57b45131a55d0dbd8bf2b4e",
+      "bytes": 92131,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-high-order-threefold-34-scalar-vtt-345.json"
+    },
+    {
+      "sha": "cf02e3f9b964a43476a952f63e417908f1c8965b",
+      "bytes": 92109,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-high-order-threefold-34-scalar-vt-000.json"
+    },
+    {
+      "sha": "bb2f075b377e6b277f6786770f370a2536474bcf",
+      "bytes": 92105,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-bidirectional-threefold-34-scalar-vtt-000.json"
+    },
+    {
+      "sha": "4767f97b89dee1cc32fa6285383ff89aca8c2337",
+      "bytes": 92091,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-46-scalar-vtt-363.json"
+    },
+    {
+      "sha": "cf257aa4e1798691104b3bd6de0c0988fe0caf39",
+      "bytes": 92085,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-46-positive-scalar-delta-vt-000.json"
+    },
+    {
+      "sha": "e0a8ae99bbb2fae3749bb48db5fd9eecbb174635",
+      "bytes": 92065,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-46-positive-scalar-delta-vtt-000.json"
+    },
+    {
+      "sha": "5040d5b59f254fbf1305fe60a55745ac0ddaa0f2",
+      "bytes": 92057,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-46-positive-scalar-delta-v-000.json"
+    },
+    {
+      "sha": "91476debb0271099a3f0f69bf65a713c41ad402c",
+      "bytes": 92045,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-high-order-threefold-34-scalar-vtt-000.json"
+    },
+    {
+      "sha": "5844da038952acb61b836c95227e33f01932e649",
+      "bytes": 92041,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-46-micro-scalar-delta-vtt-000.json"
+    },
+    {
+      "sha": "884d55567b395e0d77b7bcbac29f3f97a7306cc9",
+      "bytes": 91985,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-46-scalar-vtt-000.json"
+    },
+    {
+      "sha": "a45203bbf65a431e4017ffcac81e447f04548f8c",
+      "bytes": 91865,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-high-order-threefold-34-scalar-v-000.json"
+    },
+    {
+      "sha": "319bd41027b4bf111859eaecf6439f5047af1e22",
+      "bytes": 91733,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-46-scalar-vt-000.json"
+    },
+    {
+      "sha": "0359b1c96452a73b58be49716e34ca34bb2181f4",
+      "bytes": 90850,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-focused-threefold-18-seed.json"
+    },
+    {
+      "sha": "1b6ef49cb7e65ff1aefa65faf2caf965de2fffc5",
+      "bytes": 88871,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-high-order-threefold-34-scalar-v-397.json"
+    },
+    {
+      "sha": "83b71c177cb48a4d825768b10d41053b8b3c33be",
+      "bytes": 88859,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-46-scalar-vt-395.json"
+    },
+    {
+      "sha": "ac7a629e2eff7a58f8ebfe45458c7a50c5f39c6b",
+      "bytes": 88845,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-bidirectional-threefold-34-scalar-v-000.json"
+    },
+    {
+      "sha": "575cfc6cc6c90a42bdc584b6b08f9b78182ee7a8",
+      "bytes": 74439,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-46-scalar-v-410.json"
+    },
+    {
+      "sha": "80b55107026071fa26cd9077da465437d9f55278",
+      "bytes": 70718,
+      "path": "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-horizontal-faces/dec06-new-edge-receipts.json"
+    }
+  ]
+}
