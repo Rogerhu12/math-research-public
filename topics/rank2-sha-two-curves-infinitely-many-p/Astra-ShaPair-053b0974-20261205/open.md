@@ -84,3 +84,8 @@
 ### R102 补充：同一原 mixed 值的二维整有限差分表之后
 
 原mixed全三角表有精确整Newton结构与v≥D−j−h；D<p时leading总次数≤D，但可全零。继续实际m-adic阶/原weighted limit的水平供给。 完整结果见[R102 补充：同一原 mixed 值的二维整有限差分表](results/R102-supplement-the-two-variable-integral-mixed-critical-table.md)。
+
+
+### R102 范围：有限精度 mixed 表恰检测一个局部坐标之后
+
+原mixed表在每个e<p仅检测U/m^{e+1}的一个R_e坐标，核为R_e-free秩1；这不是无界精度Λ共同核，亦不推出原值非零。 完整结果见[R102 范围：有限精度 mixed 表恰检测一个局部坐标](notes/the-single-local-coordinate-of-the-mixed-table.md)。

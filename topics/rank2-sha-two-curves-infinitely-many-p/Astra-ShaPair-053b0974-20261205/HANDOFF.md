@@ -46,6 +46,7 @@
 - 原weight2固定j_d已给全部层精确双维DFT、自返共同符号和非零cell估值；两原signed标量是这些完整chirp的确切p进极限，仍需控制真实加权抵消。
 - 真mixed universal Coleman行已保通常逐列条件并支付V₁的额外一位；general j<p给v≥dim Sel−j。usual∞的三混合项都为0，水平原signed非零仍未证明。
 - 原mixed全三角表有精确整Newton结构与v≥D−j−h；D<p时leading总次数≤D，但可全零。继续实际m-adic阶/原weighted limit的水平供给。
+- 原mixed表在每个e<p仅检测U/m^{e+1}的一个R_e坐标，核为R_e-free秩1；这不是无界精度Λ共同核，亦不推出原值非零。
 
 ## 正在推进
 
@@ -53,9 +54,9 @@
 
 ## 实际同步与规则
 
-03:34恢复后已重建部分克隆并将五份完整证明终端push。最后确认public actual pull为2026-12-06 04:03:20 UTC至ea71d7daeb99c2fe9095a0f4d9d4068bc0ba5b99；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变。终端可用，继续逐条native commit/pull/rebase/push。#85最后成功comment7451152745（2026-12-06 04:00:27 UTC）；新结论逐条附提交号。
+03:34恢复后已重建部分克隆并将五份完整证明终端push。最后确认public actual pull为2026-12-06 04:10:00 UTC至ad2ed179ca2114f6e26341becb13acf48252d9d6；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变。终端可用，继续逐条native commit/pull/rebase/push。#85最后成功comment7451435882（2026-12-06 04:22:08 UTC）；新结论逐条附提交号。
 
-- public_read_commit: ad2ed179ca2114f6e26341becb13acf48252d9d6
+- public_read_commit: 982d162a5b94fefb7cf0290799f5d39f5b44a314
 - private_read_commit: 2687407746acb5c115409cf81613b84b70dda2a9
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
