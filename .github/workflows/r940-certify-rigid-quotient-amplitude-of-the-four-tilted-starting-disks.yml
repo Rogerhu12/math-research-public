@@ -1,0 +1,36 @@
+name: Certify marked rigid-quotient amplitudes for the four tilted starting disks
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-certify-rigid-quotient-amplitude-of-the-four-tilted-starting-disks.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bounds:
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [0,1,2,3]
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Evaluate the full initial cap, the true lower opening and the swept signed pairs
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/ad69d9e8ae1bfbdd43b4e6684157b637d21a6443/topics/visible-flex-new-mechanism/scripts/r940_enclose_every_actual_hard_label_the_unraised_nonaxial_material_prices_and_the_endpoint_tangent_losses_for_integer_pose_certification.py" -o directed.py
+          test "$(git hash-object directed.py)" = "c16c14140f60ff2c62cb7477da47fb92f60a674c"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/c141c148500938fbef268d55d4b2a6b8c1cf30ad/topics/visible-flex-new-mechanism/scripts/r940_certify_the_marked_amplitude_of_the_tilted_saddle_and_fixed_lid_using_the_true_final_cap_axis.py" -o certify.py
+          test "$(git hash-object certify.py)" = "b0b11446aa330f092620b5275d366fc029baec25"
+          python -m pip install --disable-pip-version-check --only-binary=:all: python-flint numpy scipy
+          python -u certify.py output ${{ matrix.group }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: directed-tilted-initial-quotient-marked-amplitude-${{ matrix.group }}
+          path: output
+          retention-days: 45
