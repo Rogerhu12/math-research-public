@@ -1,0 +1,41 @@
+name: Check every receiving-circle order and every material reflection across the displaced hemisphere
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-check-the-whole-split-receiving-circle-and-every-material-reflection-ray.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  wider:
+    strategy:
+      fail-fast: false
+      matrix:
+        quad: [0,1,2,3]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: frozen-actual-positive-exit-normal-data-*
+          run-id: 47657411198
+          github-token: ${{ github.token }}
+          path: saved
+      - name: Enclose the whole circle and every original material upper ray
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/4852ca5f49f4f97d4ced73ef236566e72056a954/topics/visible-flex-new-mechanism/scripts/r940_certify_two_widened_true_lids_and_two_complete_one_sided_receiving_annuli_against_each_entire_positive_exit_disk.py" -o iv.py
+          test "$(git hash-object iv.py)" = "8835515a5270ea0c8b4482bedfb47d972a657507"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/dc2ca9aa278a6250ba911da0eb2d4c9ba2084f16/topics/visible-flex-new-mechanism/scripts/r940_certify_the_genuine_displaced_hemisphere_receiving_circle_and_every_upper_material_displacement_above_its_reflecting_plane.py" -o check.py
+          test "$(git hash-object check.py)" = "6f0d7185b3e8c9c116e53374e930ad6ba1c79d28"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy python-flint
+          python -u check.py saved ${{ matrix.quad }} output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: all-material-receiving-circle-quadrant-${{ matrix.quad }}
+          path: output
+          retention-days: 45
