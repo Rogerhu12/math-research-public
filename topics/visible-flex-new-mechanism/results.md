@@ -215,3 +215,8 @@
 - 2026-12-06：[两份初步硬法向数组的材料序更正](notes/2026-12-06-correct-the-material-order-of-normals-in-two-preliminary-geometric-searches.md)：撤回倾镜旧run及旧side-annulus的混序硬球/D价；free curvature与独立有向/拓扑证明不变。
 
 - 2026-12-06：[正确配对后的两个真倾镜双盘](notes/2026-12-06-two-correctly-paired-tilted-disk-doubles-have-positive-finite-hard-windows.md)：47664324653全保留盘得到有限正窗、标比.3372/.3408；新跨/硬D尚待连续付账，未接中带。此前错序负值不作结论。
+
+- 2026-12-06：[十七真时跨时同材正变换](results/R940-a-positive-material-deformation-of-the-entire-spindle-time-interval-reduces-the-true-seventeen-frame-error-and-reveals-a-middle-curvature-peak.md)。两完整布局共同度量误差降至 .433779/.431575，新坐标暴露原曲率 −3.65727。
+- 2026-12-06：[双序接触与全曲率锥的真实物形](results/R940-exchanged-ordered-contacts-and-the-complete-two-signed-curvature-pencils-improve-the-true-interior-spindle-shape.md)。五个接受场使中间时刻绝对曲率从 3.01601 降至 2.91705。
+- 2026-12-06：[真实新初体余域的定向诊断](results/R940-all-ninety-two-tested-point-centers-are-positive-on-the-actual-changed-initial-spindle-and-coordinate-directed-subcells-close-more-area.md)。92 个原反解中心均为正，新增整子格严格覆盖，余域保留。
+- 2026-12-06：[十七时物形与材标的全族回放](results/R940-the-continuous-seventeen-time-material-spindle-replays-all-six-real-interior-shape-fields-and-exposes-a-separate-middle-focal-obstruction.md)。两布局各 36 点完整二阶回放，七个额外时间固定参考误差最高 .471836；另一个中段时刻新增 3717 点并定位真实双号球穿。
