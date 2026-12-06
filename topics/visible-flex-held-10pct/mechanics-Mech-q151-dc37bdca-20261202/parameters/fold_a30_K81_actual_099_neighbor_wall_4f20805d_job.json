@@ -1,0 +1,18 @@
+{
+  "name": "a30-K81-first-local-fold-099-neighbor-wall",
+  "script": "fold_a30_K81_actual_neighbor_walls_from_first_local_center_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a30_K81_actual_099_neighbor_wall_4f20805d.json",
+    "--request-sha",
+    "7cbc42b53fecec60253c964adb22ba7d62bfee3f75c772ef3e860219fc11d1f8",
+    "--minutes",
+    "265"
+  ]
+}
