@@ -38,6 +38,7 @@
 - 原 minus 读数已由 exact parent-zero 先消除除 p 障碍，变为相同旧形式上的真 uv 双数字核；两符号实际值的水平非零仍缺。
 - 两个原 signed 检验已在同一配对与坐标中精确写出，完整 C² 和一阶矩下仍有形式单位 minor；固定两旧输入上的实际值仍待非消失。
 - 全 cusp 的统一未修正 PW 比例不能直接提升到 mod p²；第二 signed 首位已通过真父层关系消分母，后续精度需要保留修正。
+- 原 plus 检验已化为共同半周期芽的整投影及五个确切混合临界值；恢复1/p共振的 carry 全保留，尚无水平 p-adic 非消失。
 
 ## 正在推进
 
@@ -47,7 +48,7 @@
 
 03:34终端恢复，旧临时目录已丢失；重新部分克隆并于03:38:44 UTC实际public pull至9766794b7fc0，root/topic规则未变。此前失联时已用小文本API补齐18341cb9及随后五项；新的检出直接包含这些提交，旧86f6本地重复稿不再重推。private最后成功actual pull是02:58:30 UTC至184e69f7b30f，新部分克隆已完成、补pull进行中。#85最后成功comment7450754049（03:30 UTC）列出六提交，后续逐条续评。
 
-- public_read_commit: 8c1b45f007d5b1b6dc4092451fa2be2dd0d161b3
+- public_read_commit: f96feca6475938181c749a0105bef2a5dcfcfbbc
 - private_read_commit: 184e69f7b30f98e84509eebe9b0e81a0c6b50227
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

@@ -54,3 +54,8 @@
 ### R102 补充：全 cusp 未修正的第二位比例比较不成立之后
 
 全 cusp 的统一未修正 PW 比例不能直接提升到 mod p²；第二 signed 首位已通过真父层关系消分母，后续精度需要保留修正。 完整结果见[R102 补充：全 cusp 未修正的第二位比例比较不成立](results/R102-supplement-the-obstruction-to-a-second-digit-uniform-cusp-comparison.md)。
+
+
+### R102 补充：共同半周期芽与原 plus 行的五个临界值之后
+
+原 plus 检验已化为共同半周期芽的整投影及五个确切混合临界值；恢复1/p共振的 carry 全保留，尚无水平 p-adic 非消失。 完整结果见[R102 补充：共同半周期芽与原 plus 行的五个临界值](results/R102-supplement-the-common-half-period-germ-and-five-critical-values.md)。

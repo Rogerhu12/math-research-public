@@ -573,3 +573,10 @@ n=2 的真父层 Θ₀=0 使 Σu²Θ₂ 在 char0 精确零，先整除 p 后得
 已证明的中间结果；完整证明：[R102-supplement-the-obstruction-to-a-second-digit-uniform-cusp-comparison.md](results/R102-supplement-the-obstruction-to-a-second-digit-uniform-cusp-comparison.md)。
 
 对两条原曲线和所有充分大惰 p，不存在一个单位使 weight p+1 的原规范 bottom-word 在全部 cusps 上与 weight2 原符号拉回模 p² 成比例。选 Gaussian ray 中 α≡i−p modp²、old-conductor 1 的 degree-one 素元，用原 Hecke 关系得到低权 eigenvalue −2p 与高权0的冲突；固定参考 cusp 为单位支付除法。这只排除未加修正的全 cusp 比例，不排除特选矩、带误差的比较或 p 进高阶理论。
+
+
+### R102 补充：共同半周期芽与原 plus 行的五个临界值
+
+已证明的中间结果；完整证明：[R102-supplement-the-common-half-period-germ-and-five-critical-values.md](results/R102-supplement-the-common-half-period-germ-and-five-critical-values.md)。
+
+固定 T₀ 的 g=ζ(z−T₀)−ζ(−T₀) 给共同 Honda pullback Γ；完整 CM logarithmic difference 证明其非共振部分真整且正是 h 的确定部分。原第一矩精确消去两个允许共振，故原 plus 检验是同一 Γ 的整投影。恢复 Γ_p 的1/p项时保留 R₁/p 和 R₀/p²，canonical c*=(pΓ_p)⁻¹给无歧义的全标量公式。全部旧极点、T₀极点与 quasi-period residue 经完整轮廓法给 V_{a,n} 的真实 Hecke 值；原通常∞只需 Sel_p≥3，R₀的全 residual bound 足以去最后低项。所得五值组合是原检验，仍须控制实际 p-adic cancellation。
