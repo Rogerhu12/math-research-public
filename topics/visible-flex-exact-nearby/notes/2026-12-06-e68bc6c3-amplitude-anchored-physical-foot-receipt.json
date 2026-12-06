@@ -1,6 +1,6 @@
 {
   "run": "47700644878",
-  "seconds": 4468.698,
+  "seconds": 4510.217,
   "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
   "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
   "fileSha256": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb",
@@ -25,8 +25,8 @@
     "retainedWidth": 4,
     "originalWidth": 30
   },
-  "status": "complete coupled physical transport, evaluating locked angular clock",
-  "complete": false,
+  "status": "genuine locked phase and full R509 analytic labels",
+  "complete": true,
   "transport": {
     "physicalParents": 3673,
     "materialCells": 4685,
@@ -213,5 +213,261 @@
     "goal": "0.00000000035"
   },
   "endpointSha256": "827be98f07f5c773ec665a7aac07f6910dee0336f0dc4d5cfacb05b756753d8d",
-  "tangentSha256": "e36b198beab7d2bf8f406eeafc7ecb1ae9bb906d1c8a0a5973e22461c919c482"
+  "tangentSha256": "e36b198beab7d2bf8f406eeafc7ecb1ae9bb906d1c8a0a5973e22461c919c482",
+  "expanded": {
+    "bracket": true,
+    "priced": true,
+    "absoluteC": 8.959389193636075e-11,
+    "relativeToFittedCenter": 7.953556724169324e-11,
+    "physicalCcenter": -1.0058324694667465e-11,
+    "secondMultiplier": "1.000000091",
+    "clockChangeInNormalizedU": 2.301825950234491e-10,
+    "integratedDefect": 4.0046261002737406e-11,
+    "trueClockPreimageStrip": 0.0027122045822490183,
+    "finiteClockDerivativeLower": 0.6043021410324864,
+    "inputOverFiniteDerivativeLower": 0.9953963480995169,
+    "materialSlopeLower": 0.39464036627547966,
+    "outputLabelDerivativeLower": 0.8591064763301037,
+    "outputLabelDerivativeUpper": 1.1408935236698887,
+    "e0": 3.1916235512684814e-13,
+    "e1": 0.8218686959585547,
+    "e2": 0.3947488249033452,
+    "prices": {
+      "radius": "0.0027122045822490183",
+      "centeredComplex": "1.1137547511409502e-10",
+      "centeredReal": "1.099638672202084e-10",
+      "directComplex": "2.3050175737857594e-10"
+    },
+    "analyticLabels": {
+      "completeScan": true,
+      "initialRadius": "0.0027122045822490183",
+      "initialDirectComplex": "2.3050175737857594e-10",
+      "initialCenteredComplex": "1.1137547511409502e-10",
+      "initialCenteredReal": "1.099638672202084e-10",
+      "realLockRequired": true,
+      "admissible": true,
+      "best": {
+        "admittedLabelStrip": 0.00250257117209691,
+        "sumOfAllStripLosses": 0.00013784128814812405,
+        "firstStep": {
+          "sigma": 0.0000673839647763731,
+          "zeroMeanDerivative": 0.02289205087733157
+        },
+        "outputDerivativeLower": 0.9999728693501413,
+        "inputDerivativeLower": 0.9999728693490769,
+        "output": {
+          "complexDistanceFromOne": 0.028687266716750974,
+          "realFirstDerivativeUpper": 1.0000271306827588,
+          "realSecondDerivative": 0.054034176189999554,
+          "realThirdDerivative": 79.78922079424454
+        },
+        "input": {
+          "complexDistanceFromOne": 0.02868734476143958,
+          "realFirstDerivativeUpper": 1.0000271306838233,
+          "realSecondDerivative": 0.054034181213907094,
+          "realThirdDerivative": 79.78923572986734
+        },
+        "maximumInputStepDerivativeLoss": 0.022892126071949497
+      }
+    }
+  },
+  "labelJets": {
+    "applicable": true,
+    "actualLabelPrices": {
+      "completeScan": true,
+      "initialRadius": "0.0027122045822490183",
+      "initialDirectComplex": "2.3050175737857594e-10",
+      "initialCenteredComplex": "1.1137547511409502e-10",
+      "initialCenteredReal": "1.099638672202084e-10",
+      "realLockRequired": true,
+      "admissible": true,
+      "best": {
+        "admittedLabelStrip": 0.00250257117209691,
+        "sumOfAllStripLosses": 0.00013784128814812405,
+        "firstStep": {
+          "sigma": 0.0000673839647763731,
+          "zeroMeanDerivative": 0.02289205087733157
+        },
+        "outputDerivativeLower": 0.9999728693501413,
+        "inputDerivativeLower": 0.9999728693490769,
+        "output": {
+          "complexDistanceFromOne": 0.028687266716750974,
+          "realFirstDerivativeUpper": 1.0000271306827588,
+          "realSecondDerivative": 0.054034176189999554,
+          "realThirdDerivative": 79.78922079424454
+        },
+        "input": {
+          "complexDistanceFromOne": 0.02868734476143958,
+          "realFirstDerivativeUpper": 1.0000271306838233,
+          "realSecondDerivative": 0.054034181213907094,
+          "realThirdDerivative": 79.78923572986734
+        },
+        "maximumInputStepDerivativeLoss": 0.022892126071949497
+      }
+    },
+    "normalization": "physical radians, derivatives through order three",
+    "outputDerivativeLower": 0.8628810545580361,
+    "inputDerivativeLower": 0.24086912303704877,
+    "outputFirstToThirdUpper": [
+      1.1371263844612503,
+      0.7624939528006258,
+      1058.99875939536
+    ],
+    "inputFirstToThirdUpper": [
+      7.242996440435835,
+      6845.574194525296,
+      13183395.166706627
+    ]
+  },
+  "phase": {
+    "requiresTrueRotationBracket": true,
+    "completeRealRotationBracket": true,
+    "finalPhysicalC": -1.0058324694667465e-11,
+    "halfWidth": 7.953556724169292e-11,
+    "baseResidual": 4.004500684379137e-11,
+    "linearParameterResidual": 0.000013995941841227844,
+    "quadraticParameterResidual": 25.917938422250167,
+    "fullResidualAtPhysicalParameter": 4.0046261002737225e-11,
+    "uncenteredE0": 3.191623551268469e-13,
+    "nonconstantE1": 0.8218686959585514,
+    "nonconstantE2": 0.39462221915123247,
+    "realE0": 1.7302467748538694e-13,
+    "realNonconstantE1": 0.8078702424301658,
+    "realNonconstantE2": 0.3787320894307924,
+    "cDerivativeMeanRemoved": -1.4974017046609376,
+    "nonconstantStrip": 1.1137547511463975e-10,
+    "nonconstantReal": 1.0996386722019383e-10,
+    "directStrip": 2.3047216908102902e-10,
+    "lockedStripDefect": 2.213393423348336e-10,
+    "finiteMaterialStrip": ".008",
+    "uniformMaterialRealDerivativeLower": 0.3946403573474392,
+    "clockFiniteDerivativeLower": 0.604302141032507,
+    "outputLabelStripDerivativeLower": 0.8591064763164629,
+    "outputLabelStripDerivativeUpper": 1.1408935236835296,
+    "clockChangeInNormalizedU": 2.3015300672590219e-10,
+    "trueClockPreimageStrip": 0.0027122045208671335,
+    "lowerOfTrueOverFiniteClock": 0.9953969398654678,
+    "sufficientR509": true,
+    "finiteContour": {
+      "angles": 8192,
+      "cutoff": 1536,
+      "averagingOrder": 6144,
+      "strip": ".008",
+      "outer": ".04",
+      "compositionAbsoluteBound": 4.709514744265859,
+      "omittedFourierTail": 1.3045074457909865e-19,
+      "sampledBoundaryL1Upper": 1.9149720435491603e-13,
+      "sampledBoundaryInfinityLower": 1.5288005508452292e-13,
+      "samplePeak": 1700,
+      "fullEvenDefect": 3.191623551268456e-13
+    },
+    "realContour": {
+      "angles": 8192,
+      "cutoff": 1536,
+      "averagingOrder": 6144,
+      "strip": "0",
+      "outer": ".04",
+      "compositionAbsoluteBound": 4.709514744265859,
+      "omittedFourierTail": 4.788266953002995e-25,
+      "sampledBoundaryL1Upper": 1.0381480649046564e-13,
+      "sampledBoundaryInfinityLower": 1.0381480649046375e-13,
+      "samplePeak": 1693,
+      "fullEvenDefect": 1.7302467748538626e-13
+    },
+    "fitHistory": [
+      {
+        "sampledBefore": 1.6117839304594796e-11,
+        "scalarStep": -1.0058318708354633e-11,
+        "labelStep": 1.4497304255065026e-13
+      },
+      {
+        "sampledBefore": 9.981201834783291e-14,
+        "scalarStep": -4.1893093422873684e-18,
+        "labelStep": 6.30109674187971e-17
+      },
+      {
+        "sampledBefore": 9.975138423747876e-14,
+        "scalarStep": -1.7970034889719044e-18,
+        "labelStep": 1.0255103457142222e-17
+      }
+    ],
+    "physicalOutputLabel": [
+      0.03590218570468831,
+      -0.0023694005959016373,
+      -0.001485343700498306,
+      -0.00011247554374239303,
+      0.000016654147105383234,
+      0.000005036181976398443,
+      -0.000003496711695950437,
+      -0.0000013782797486835376,
+      -4.715446982450486e-8,
+      1.4282272425473612e-7,
+      5.434308701535679e-8,
+      3.6337294003444395e-9,
+      2.384159190230842e-9,
+      3.0352043571415827e-9,
+      1.6235256588863107e-9,
+      1.5971407481388066e-10,
+      -2.382818274302373e-10,
+      -8.082019949407376e-11,
+      4.3549966691833164e-12,
+      5.200072277582199e-12,
+      -2.1600810439054783e-12,
+      -8.296093157840316e-13,
+      9.633963997640615e-13,
+      9.357563388982593e-13,
+      3.4190102776406443e-13,
+      9.253819124684184e-15,
+      -4.780246180985552e-14,
+      -1.6096303144465599e-15,
+      1.5921729639968566e-14,
+      9.364473034412006e-16,
+      -1.0703757132851257e-14,
+      -1.0206273577346018e-14,
+      -4.114397734464899e-15,
+      -2.4251143998324646e-15,
+      2.502840003216898e-15,
+      2.247928412833505e-15,
+      3.092708845623897e-16,
+      -2.3704202940532134e-15,
+      2.410722577330101e-15,
+      -1.6019729683615563e-15,
+      1.0511209426552985e-16,
+      -2.005375624246198e-15,
+      3.1042929264617225e-16,
+      1.6205097245647916e-15,
+      -8.761663334935383e-15,
+      -1.002086831219547e-14,
+      -4.560358466401369e-16,
+      6.025949420227064e-15,
+      4.428779791632118e-15,
+      3.5743253219572107e-16,
+      4.935403697218239e-16,
+      8.189121607209205e-16,
+      -1.9404969343446328e-16,
+      -5.683953324350396e-16,
+      7.548244812340974e-16,
+      1.6188410820109296e-15,
+      -1.023416276518264e-15,
+      -3.4533389973576426e-15,
+      -1.873408427361472e-15,
+      -8.165819162076876e-17,
+      -2.98016374392421e-16,
+      1.4233944845648072e-15,
+      9.82482500286671e-16,
+      2.4208041549379536e-15,
+      -1.8577882506814528e-16,
+      1.1039964276780481e-15,
+      -6.947373175370612e-16,
+      -1.939638631575393e-15,
+      -2.2752397854817734e-15,
+      -1.5125688922604664e-15,
+      -2.0340402158410087e-15,
+      -1.9124240650617103e-15,
+      1.9061336006564113e-16,
+      -2.7768438467786522e-15,
+      -8.379076125790164e-16,
+      -6.963636454120574e-17
+    ]
+  }
 }
