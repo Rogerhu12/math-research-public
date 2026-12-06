@@ -1,0 +1,96 @@
+name: Exact nearby high narrow pressure overlap
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/exact-nearby-e68bc6c3-high-narrow-overlap.yml"
+      - "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/margin-narrow.mjs"
+      - "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/scalar-narrow.mjs"
+
+permissions:
+  contents: read
+
+jobs:
+  overlap:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 140
+    strategy:
+      fail-fast: false
+      matrix:
+        sign: [-1, 0, 1]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/results/R395-positive-cap-budget.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-root-moment/
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-cap/validate.cjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-exact-384-mixed-cap-input.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-center/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-parametric/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-inner/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "18.20.8"
+      - name: Build material anchors and true root geometry
+        working-directory: topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip
+        shell: bash
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/e68-high-strip"
+          mkdir -p "$work/material"
+          node select-narrow.mjs 0 "$work/surface-p"
+          node select-narrow.mjs -.03125 "$work/surface-zero"
+          node select-narrow.mjs -.0625 "$work/surface-m"
+          for tag in m zero p; do node resample.mjs "$work" "$work/material" "$tag"; done
+          node geometry.mjs "$work"
+          sha256sum "$work/parameter-geometry.json" "$work/material/material-y.json"
+          verify() {
+            actual=$(gzip -cd "$work/surface-$1/root.json.gz" | sha256sum | cut -d' ' -f1)
+            test "$actual" = "$2"
+          }
+          verify m 5c893c8e2b5b1c09dc962c8e581e660f6a2951999a7bc8ee94c7d7c8f0ecc665
+          verify zero 124c7ae51d4150b40f44dac5539ce6a74529721d690f03ebfb1857f55f6d4fed
+          verify p a86eb4937ec3743c6831c103090506f48ea78b6f871d2ee5bd5db0ca1fb6069b
+      - name: Integrate the signed scalar characteristic error along the same high fields
+        if: matrix.sign != 0
+        working-directory: topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip
+        env:
+          SG: ${{ matrix.sign }}
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/e68-high-strip"
+          node scalar-narrow.mjs "$work/material" "$work/parameter-geometry.json" "$SG" 596 4096 40 32 0 > "$work/scalar.json"
+          node scalar-aggregate.mjs "$work/scalar.json" "$SG"
+      - name: Pay the true signed root radial correction and bound the first-circle axis separation
+        if: matrix.sign == 0
+        working-directory: topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/e68-high-strip"
+          node margin-narrow-fields.mjs "$work/material" "$work/fields.json"
+          node margin-narrow.mjs "$work/fields.json" "$work/parameter-geometry.json"
+      - uses: actions/setup-node@v4
+        if: matrix.sign == 0
+        with:
+          node-version: "24.22.3"
+      - name: Evaluate the two full angular traces and radial trial costs
+        if: matrix.sign == 0
+        working-directory: topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/e68-high-strip"
+          pick=../2026-12-06-e68bc6c3-matching-pulse-center/select.mjs
+          node "$pick" inner "$work/surface-p" 1 0
+          node "$pick" inner "$work/surface-zero" 1 -.03125
+          node "$pick" inner "$work/surface-m" 1 -.0625
+          node annulus-trial.mjs "$work" "$work/ann-t.json.gz"
+          gzip -cd "$work/ann-t.json.gz" | sha256sum
+          node overlap.mjs "$work/ann-t.json.gz" "$work/material" "$work/parameter-geometry.json"
