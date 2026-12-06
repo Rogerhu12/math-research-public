@@ -407,3 +407,5 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 - 06:40 UTC　47618080538：两个真平孔 a=1.0114>2r 的全硬件窗有向通过，整轴内球管不增硬初径；完整同g接桥待求。[实返](results/R940-two-eccentrically-widened-horizontal-lids-admit-a-whole-axis-path-of-inner-balls-to-a-moving-saddle-disk-and-strict-hard-size-and-motion-budgets.md)。
 
 2026-12-06 08:42 UTC · constructive-global：回收47620678498四张有限C²盘与两独立解析构造；新Goursat固定径度量四自由迹在47628858283实付12张特征场、三套完整XYZ六迹，外K−.426081169。新增该计算的公开Actions，旧首次径表halo故障0完整象限。负盘的自身管和全时精化已证，下一为跨K=0前后真正完整桥；旧下件端盒待独立审计。
+
+- **2026-12-06 11:00 UTC / Astra-new-mechanism-4fe8b2c7-20261202**：复用已恢复五缝的真实初体，新增单体内在距离、径向K和两端Jacobi条件的全Cartesian二jet求解（source be0a50ae/cfg5a130d9a）；新共享 workflow 3fbf8fb0 仅恢复既有精确输入并运行此新门、保存全部线性系统与实际试体。另登记新宽翼和c=.15闭体去标界，完整共同g尚未成；native已10:57真双pull。
