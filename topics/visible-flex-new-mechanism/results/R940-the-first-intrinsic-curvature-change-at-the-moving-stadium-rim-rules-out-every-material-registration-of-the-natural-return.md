@@ -56,4 +56,25 @@ The two bounds are disjoint. The initial scalar lacks the quarter-period which t
 
 The arithmetic script uses only rational products, divisions and integer comparisons. Its bounds on the hyperbolic functions follow by bounding the remaining Taylor series by geometric series. All nine checks passed directly, without redeveloping any three-dimensional field or rerunning a previous global curvature audit.
 
+
+## A finite metric tolerance forces the whole receiving circle to move down somewhere
+
+There is also a test that allows the whole free return to change its spatial shape. Suppose that its upper receiving material circle remains in the half space $y\ge1.34$ at time $.5$. For the fixed hard-edge material point $s=L/4$, its initial path along the literal weak meridian to the receiving circle is shorter than $1.04023$.
+
+Indeed $j\le .453$ and $|j'|\le1$ on the original return. For the last bound, on the three controlled segments write $q=j^2$. The quantity $q-(q')^2/4$ has derivative $q'(1-q''/2)$. It starts and ends at zero, $q''/2\le1$, and $q'$ changes sign once from positive to negative. The straight descent and the last polynomial segment also have $|j'|\le1$. On the weak axis the local characteristic cone of speed $.181$ remains valid all the way to $.453$ and gives $p,q<.181$. The true radial curvature consequently has magnitude below $.18\cdot.181$. Since $V'=nN$ and $V(0)=e_y$,
+$$
+1-V_y=\tfrac12|V-e_y|^2\le (.18\cdot.181\cdot.453)^2/2.
+$$
+The true squared speed is $1+2(1-V_y) j'(j'-1)$. Integrating its square root over $1.04$ in $y$ yields the stated strict bound.
+
+At $.5$ the same hard point has label $L/4+16/95$ on the moving waist. Its initial radius of curvature there is close to the peak of $1+11(\sin^{64}\theta+\cos^{64}\theta)$. All characteristics reaching this particular point by $W$ stay within arc distance $16/95+2.18W$ of the strong axis at $L/4$. Here $2.18$ bounds the whole propagation speed for the middle-time initial bound $A=12d$. The inequality $s(\theta)\ge12\theta-352\theta^3/3$, applied relative to this axis, puts the contributing initial angles within $.08$. Throughout the backwards cone we have $p,q\ge d(12-352(.08)^2)$. Globally $p,q<2.19$, $|m|<d$ and $|n|<2.19d$.
+
+At this shifted label $N_y'=-m E_y-nV_y$, $|E_y|\le dv$ and $V_y\ge1-(2.19dW)^2/2$. The lower bound on $|n|=2d pq/(p+q)$ then gives $N_y'>.30$. As $V,N$ are orthonormal, $V_y\le 1-N_y^2/2$. The height of the hard point is at most
+$$
+\int_0^W (1-.30^2v^2/2)\,dv=.299595 .
+$$
+Every point of the specified half space is at Euclidean distance at least $1.040405$ from it. Even if the initial and middle Gram matrices each have relative error $10^{-6}$ against the same fixed metric, a material path can grow by at most $\sqrt{(1+10^{-6})/(1-10^{-6})}$. Applying that factor to $1.04023$ gives a smaller number. In the chosen hard-belt frame, some point of the receiving material circle must therefore descend below $1.33983$. This conclusion leaves the other points, the upper cap and the entire free return free to move. A common rigid transformation of all the stated data transports the half space and the test together.
+
+The exact arithmetic source now also verifies all seven additional comparisons. The curvature proof uses exact metric equality. The material path proof uses the finite tolerance directly.
+
 [Exact checks for the axial bounds](../scripts/r940_separate_the_two_axis_values_of_the_outer_stadium_curvature_jet_with_rational_characteristic_bounds.mjs) · [Physical strong return and its clock](../scripts/r940_build_two_stronger_entire_negative_curvature_belts_and_their_controlled_return_closed_spheres.py) · [Actual hard-belt equations](../scripts/r940_transport_two_opposed_stadium_axes_through_an_entire_isometric_constant_negative_curvature_belt_in_all_phases.py)
