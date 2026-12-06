@@ -1,0 +1,40 @@
+{
+  "run_id": 47606232291,
+  "source_commit": "5d122a26835776d5b2b946e8cf2bcd0ab100d497",
+  "case": "check-actual-H080-three-fields-half-turn-contact-and-active-set",
+  "job_id": 145949295427,
+  "archive_id": 15970258813,
+  "archive_sha256": "ebf53e729603b0b2435050abebb497318e5728dd70a6513c021958b4c7c8a69d",
+  "archive_bytes": 5821665,
+  "archive_name": "q151-extension-47606232291-1-check-actual-H080-three-fields-half-turn-contact-and-active-set",
+  "source_plan": [
+    "parameters/check_held_halfturn_on_actual_source_fields_4f20805d.json",
+    "f0a5d986c06ea0896771207bb69d5a22a18070f48fb5f12c41dbdf2089ccbc97"
+  ],
+  "producer_entry": [
+    "scripts/check_held_halfturn_on_actual_source_fields_4f20805d.py",
+    "3f6c018671d08ea9d0e19ca15fda9c1b1a601ef9a23a6564a170b5154d0665a0"
+  ],
+  "producer_job": {
+    "name": "check-actual-H080-three-fields-half-turn-contact-and-active-set",
+    "script": "check_held_halfturn_on_actual_source_fields_4f20805d.py",
+    "args": [
+      "--audit",
+      "parameters/check_held_halfturn_on_actual_source_fields_4f20805d.json",
+      "--audit-sha256",
+      "f0a5d986c06ea0896771207bb69d5a22a18070f48fb5f12c41dbdf2089ccbc97",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--minutes",
+      "60"
+    ]
+  },
+  "downloader": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "read-three-measured-H080-half-turn-contact-maps-from-original-archive",
+  "script": "read_three_actual_H080_half_turn_contact_fields_from_their_original_comparison_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/read_three_actual_H080_half_turn_contact_fields_from_their_original_comparison_4f20805d.json",
+    "--sha256",
+    "6c5c41093fcd99bb805d7970cc69c7024d9a04eb48558ddcade40ef84cdb9ae3",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
