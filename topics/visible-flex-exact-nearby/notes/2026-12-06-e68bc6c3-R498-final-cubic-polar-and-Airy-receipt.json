@@ -1,0 +1,64 @@
+{
+  "status": "Finite physical cap and negative-band observation on the exact R487 metric; angular and time sample errors are not interval enclosures.",
+  "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "eta": 0.000004061398403453756,
+  "lambdaMetric": 6.581255954053919e-7,
+  "lambdaKW": -4.361545677185582e-14,
+  "run": "47670505256",
+  "angles": 512,
+  "spectralHalfBandwidth": 168,
+  "negativeAngularDifferences": 32,
+  "negativeSlices": 8192,
+  "footCount": 1024,
+  "rootGradedCells": 1024,
+  "radialDegree": 3,
+  "length": 0.12,
+  "ports": [
+    {
+      "j": 1120,
+      "width": 6,
+      "rows": [
+        {
+          "stride": 1,
+          "analyticAiry": {
+            "effective": 0.001808536638859163,
+            "normalized": 0.001562190308701075,
+            "minPivot": 0.1254601085907325
+          },
+          "primitives": [
+            [
+              {
+                "incident": 1120,
+                "impedance": 163.951124512126,
+                "primitivePrice": 1.029236299209533e-8,
+                "relativeToTrial": 6.277701981442704e-11,
+                "conormalMidEntry": 163.95112451178605,
+                "outsideTrialBandPrice": 1.0292326458778153e-8,
+                "lastEightOutputBandsPrice": 5.900605288149093e-24,
+                "outerActiveStripPrice": 7.837855873332975e-177,
+                "sampledMaxOverMinRadialCoefficient": 1.4592961178241057,
+                "fieldSymbolHalfBandwidth": 168,
+                "outputModes": 349
+              }
+            ],
+            [
+              {
+                "incident": 1120,
+                "impedance": 216.33198192567275,
+                "primitivePrice": 8.591521591031805e-9,
+                "relativeToTrial": 3.9714523551047004e-11,
+                "conormalMidEntry": 216.3319819264711,
+                "outsideTrialBandPrice": 8.59145603327121e-9,
+                "lastEightOutputBandsPrice": 4.557087442120976e-22,
+                "outerActiveStripPrice": 1.1942393503536802e-48,
+                "sampledMaxOverMinRadialCoefficient": 1.2659540627809944,
+                "fieldSymbolHalfBandwidth": 168,
+                "outputModes": 349
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

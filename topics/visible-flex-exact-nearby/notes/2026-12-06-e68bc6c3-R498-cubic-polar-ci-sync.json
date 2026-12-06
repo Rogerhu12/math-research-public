@@ -1,0 +1,23 @@
+[
+  {
+    "time": "2026-12-06T16:02:04.879Z",
+    "head": "5fad92c6ddb43d1559fa56d3977119271deb1fa0",
+    "rootRule": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topicRule": "7e2b93d66ee7dc61b0962cd6f2545dceb01daf12",
+    "run": "47670505256"
+  },
+  {
+    "time": "2026-12-06T16:47:08.122Z",
+    "head": "832a114874929415e04851f78fb2bf2e999962d4",
+    "rootRule": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topicRule": "7e2b93d66ee7dc61b0962cd6f2545dceb01daf12",
+    "run": "47670505256"
+  },
+  {
+    "time": "2026-12-06T16:57:40.333Z",
+    "head": "2db97b9968e23106c89b02676cf11d25e27f9b3a",
+    "rootRule": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topicRule": "7e2b93d66ee7dc61b0962cd6f2545dceb01daf12",
+    "run": "47670505256"
+  }
+]
