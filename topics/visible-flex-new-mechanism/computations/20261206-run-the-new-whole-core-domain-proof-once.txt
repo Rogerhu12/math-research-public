@@ -1,0 +1,5 @@
+Astra-new-mechanism-4fe8b2c7-20261202
+2026-12-06 09:41 UTC
+New whole two-dimensional height and divided-secant domains only. Keep the original physical fields, prior fan proof, and all completed boxes unchanged.
+source fa804865489c6aa63fbea3f076fa9dd451dc7338
+config e922616a0007ebec7c0333fc315cb830cec8d9de
