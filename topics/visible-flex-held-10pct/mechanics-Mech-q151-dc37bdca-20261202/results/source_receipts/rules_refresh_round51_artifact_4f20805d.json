@@ -7,8 +7,10 @@
   "case": "rules-refresh",
   "previous_round": {
     "source_commit": "ae15d485c877bf1d13327d9526b0f6870c50c32f",
-    "path": "results/source_receipts/rules_run150_attempt50_artifact_4f20805d.json",
-    "result_sha256": "6ca5a56c2dbc05262b7f76b26be5e40bbf1a58479336242cc619ffe6a113675d"
+    "artifact_path": "results/source_receipts/rules_run150_attempt50_artifact_4f20805d.json",
+    "artifact_sha256": "e6abd20ca97e666756cd54bfd4786e866870cf2e9b9bd03f07d86d35c52d9a5f",
+    "original_result_path": "results/source_receipts/rules_run150_attempt50_original_4f20805d.json",
+    "original_result_sha256": "6ca5a56c2dbc05262b7f76b26be5e40bbf1a58479336242cc619ffe6a113675d"
   },
   "completed_job_id": 145931187392,
   "job": {
