@@ -1,0 +1,45 @@
+{
+  "role": "local fold at measured wall and amplitude",
+  "steps_key": "trials",
+  "measured_branch": {
+    "ref": "988657cba220d58058a7b30e6b0b3ec42ae0a84b",
+    "path": "results/runs/47536379766/extension-1-a90-M11-coupled-fold-from-actual-4524-column-same-branch-section/output/connected_fold.json",
+    "git_blob": "7a90792bf07231134020b47c71c19cb49158d175",
+    "bytes": 45372,
+    "sha256": "1e964e64b7d01fb60a8b5d9c2cac29037807047456beb81b3f1be897369b1e54"
+  },
+  "histories": [
+    {
+      "ref": "988657cba220d58058a7b30e6b0b3ec42ae0a84b",
+      "path": "results/runs/47536379766/extension-1-a90-M11-coupled-fold-from-actual-4524-column-same-branch-section/output/points/center-G3-01/G3/progress.json",
+      "git_blob": "b5c53f4d9cb6537b6fc12fb0a34bf9e4820b3697",
+      "bytes": 21260,
+      "sha256": "d1af35335f6f979109b48518050f341aad7f666ce573d1d6c707250c866d2983",
+      "section": "center-G3-01"
+    },
+    {
+      "ref": "988657cba220d58058a7b30e6b0b3ec42ae0a84b",
+      "path": "results/runs/47536379766/extension-1-a90-M11-coupled-fold-from-actual-4524-column-same-branch-section/output/points/center-G3-02/G3/progress.json",
+      "git_blob": "953771338327f59c52972542454742208a58c6ec",
+      "bytes": 21141,
+      "sha256": "941bb1efb63b327fa82d9ca36f4166a72b00b6f4ed45862b348c13fbe36f5d3d",
+      "section": "center-G3-02"
+    },
+    {
+      "ref": "988657cba220d58058a7b30e6b0b3ec42ae0a84b",
+      "path": "results/runs/47536379766/extension-1-a90-M11-coupled-fold-from-actual-4524-column-same-branch-section/output/points/center-G3-03/G3/progress.json",
+      "git_blob": "d69f9100f3a548f32c418a4f325f3d2a4bfafef8",
+      "bytes": 17114,
+      "sha256": "da5e0520d5b3c4f41d87c62d85b845669f6a844a8e1db2f7e1f1e8a0fdf53511",
+      "section": "center-G3-03"
+    },
+    {
+      "ref": "988657cba220d58058a7b30e6b0b3ec42ae0a84b",
+      "path": "results/runs/47536379766/extension-1-a90-M11-coupled-fold-from-actual-4524-column-same-branch-section/output/points/center-G5-01/G5/progress.json",
+      "git_blob": "8a6a26380612882e54323b00d8c0884b0751e406",
+      "bytes": 15903,
+      "sha256": "697c4e5a01c4e177c3fea2e345d770b2a08e7544acc3c6f9673e550b80fc9bc6",
+      "section": "center-G5-01"
+    }
+  ]
+}

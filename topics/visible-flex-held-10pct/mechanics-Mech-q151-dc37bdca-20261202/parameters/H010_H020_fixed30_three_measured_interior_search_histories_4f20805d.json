@@ -1,0 +1,61 @@
+{
+  "cases": [
+    {
+      "h_mm": 0.1,
+      "degree": 30,
+      "control": 4,
+      "history": {
+        "path": "results/runs/47647018622/extension-1-H010-fixed30-measured-midsurface-i4-and-membrane-energy-i5/output/fields/i04/correction/progress.json",
+        "bytes": 15907,
+        "git_blob": "4cd7b4607dd22c50974dec186d6f5456ef9cca1a",
+        "sha256": "80d835c81cf305514f5be3ebc3759ae6bf879a1c6b44e396c5d1340cc6af39b9",
+        "ref": "988657cba220d58058a7b30e6b0b3ec42ae0a84b"
+      },
+      "stationary": {
+        "path": "results/runs/47647018622/extension-1-H010-fixed30-measured-midsurface-i4-and-membrane-energy-i5/output/fields/i04/material_midpoint_responses.json",
+        "bytes": 21471,
+        "git_blob": "971119794b3ca2bd94133f057bfc7c543d0db2c6",
+        "sha256": "6068062cc416340f9fe796bcefa9831097dedc537f91ffddc2446ea74f9a98b3",
+        "ref": "988657cba220d58058a7b30e6b0b3ec42ae0a84b"
+      }
+    },
+    {
+      "h_mm": 0.1,
+      "degree": 30,
+      "control": 5,
+      "history": {
+        "path": "results/runs/47647018622/extension-1-H010-fixed30-measured-midsurface-i4-and-membrane-energy-i5/output/fields/i05/correction/progress.json",
+        "bytes": 27038,
+        "git_blob": "ccf2abd1fb8de4b39e1de392d8837126928596e2",
+        "sha256": "af0c05147b530aee54cdf99e776a9a228490082b727ac5bf83fcad8d2c18d335",
+        "ref": "988657cba220d58058a7b30e6b0b3ec42ae0a84b"
+      },
+      "stationary": {
+        "path": "results/runs/47647018622/extension-1-H010-fixed30-measured-midsurface-i4-and-membrane-energy-i5/output/fields/i05/material_midpoint_responses.json",
+        "bytes": 21530,
+        "git_blob": "f6f076d3dfdf7197009d585f206d71774321135b",
+        "sha256": "76b2f2fb4be5b5d196aac47ec51892886364bba56980510fa3857621699d0269",
+        "ref": "988657cba220d58058a7b30e6b0b3ec42ae0a84b"
+      }
+    },
+    {
+      "h_mm": 0.2,
+      "degree": 30,
+      "control": 4,
+      "history": {
+        "path": "results/runs/47647018622/extension-1-H020-30-fixed-control-4-midplane-peak-from-original-curve-sources/output/fields/i04/correction/progress.json",
+        "bytes": 26993,
+        "git_blob": "9554c4eac226a9f8d72eec1d050ac706c6c48bf1",
+        "sha256": "9d7807d8fe55cc9ba45ff6179841a6f8e6eaf05d40752bd52aa54cbc6aa46968",
+        "ref": "988657cba220d58058a7b30e6b0b3ec42ae0a84b"
+      },
+      "stationary": {
+        "path": "results/runs/47647018622/extension-1-H020-30-fixed-control-4-midplane-peak-from-original-curve-sources/output/fields/i04/material_midpoint_responses.json",
+        "bytes": 21345,
+        "git_blob": "30843fdccc6652d2d1c407bf245a2ad0187b103d",
+        "sha256": "c99c1ae35630f0ee2595d3652fce3a5d24177f036b71b434f6dfff266ddfe005",
+        "ref": "988657cba220d58058a7b30e6b0b3ec42ae0a84b"
+      }
+    }
+  ]
+}

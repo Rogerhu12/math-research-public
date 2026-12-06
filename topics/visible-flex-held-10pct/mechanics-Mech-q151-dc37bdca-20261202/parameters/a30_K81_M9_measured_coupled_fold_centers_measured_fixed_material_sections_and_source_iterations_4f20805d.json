@@ -1,0 +1,53 @@
+{
+  "role": "local fold at measured wall and amplitude",
+  "steps_key": "trials",
+  "measured_branch": {
+    "ref": "f134db84d0d3cb11d16c2d2489a8cf6ec00ff1c7",
+    "path": "results/runs/47577725236/extension-1-a30-K81-coupled-fold-from-three-accepted-G3-and-current-fourth-block50/output/connected_fold.json",
+    "git_blob": "f6f9748e4f6d7b91ef5ec3aa130df641634b2579",
+    "bytes": 37948,
+    "sha256": "66a26d649cbd254fe85f8d4d49b71d812cfcddd6d640a2c56b474f91b9ebe9aa"
+  },
+  "histories": [
+    {
+      "ref": "f134db84d0d3cb11d16c2d2489a8cf6ec00ff1c7",
+      "path": "results/runs/47577725236/extension-1-a30-K81-coupled-fold-from-three-accepted-G3-and-current-fourth-block50/output/points/center-G3-01/G3/progress.json",
+      "git_blob": "6a3ab0694365774789897713b4937f5e46b7e93e",
+      "bytes": 20879,
+      "sha256": "c26d725e0aa86b8eee3401270f95798e8bd3a889fdd0b71efd163c8f38dff92b",
+      "section": "center-G3-01"
+    },
+    {
+      "ref": "f134db84d0d3cb11d16c2d2489a8cf6ec00ff1c7",
+      "path": "results/runs/47577725236/extension-1-a30-K81-coupled-fold-from-three-accepted-G3-and-current-fourth-block50/output/points/center-G3-02/G3/progress.json",
+      "git_blob": "58a03a72e1ba8bc4c8a856986f00a30747ea7786",
+      "bytes": 20776,
+      "sha256": "4678a337aa54cc3f51eabfefe4abe724978e504d094e9300b8714baa1d591d98",
+      "section": "center-G3-02"
+    },
+    {
+      "ref": "f134db84d0d3cb11d16c2d2489a8cf6ec00ff1c7",
+      "path": "results/runs/47577725236/extension-1-a30-K81-coupled-fold-from-three-accepted-G3-and-current-fourth-block50/output/points/center-G3-03/G3/progress.json",
+      "git_blob": "ceac844dd1cdbc09a400a50c620efd069b914491",
+      "bytes": 20786,
+      "sha256": "4830213f285f5a670abfbd53e4739447df2145f252245cfb1e499b7a0b4d6503",
+      "section": "center-G3-03"
+    },
+    {
+      "ref": "f134db84d0d3cb11d16c2d2489a8cf6ec00ff1c7",
+      "path": "results/runs/47577725236/extension-1-a30-K81-coupled-fold-from-three-accepted-G3-and-current-fourth-block50/output/points/center-G3-04/G3/progress.json",
+      "git_blob": "daa0c8212611c84b29df1d179755de40009d4338",
+      "bytes": 16506,
+      "sha256": "d193b59b9e0afa6a66d34b4879e29667b6910489bf71977913f41f6c57be9453",
+      "section": "center-G3-04"
+    },
+    {
+      "ref": "f134db84d0d3cb11d16c2d2489a8cf6ec00ff1c7",
+      "path": "results/runs/47577725236/extension-1-a30-K81-coupled-fold-from-three-accepted-G3-and-current-fourth-block50/output/points/center-G5-01/G5/progress.json",
+      "git_blob": "d79613d01de4ecf6b44b5b8cc7feba9bc8f369d7",
+      "bytes": 16134,
+      "sha256": "571ae895020f7ab395e57acd02e621b55c166c0deade6d93d7986029e7c4484b",
+      "section": "center-G5-01"
+    }
+  ]
+}

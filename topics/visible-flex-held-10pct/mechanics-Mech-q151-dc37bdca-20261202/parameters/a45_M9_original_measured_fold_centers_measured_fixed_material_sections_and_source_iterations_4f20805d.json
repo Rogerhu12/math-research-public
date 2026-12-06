@@ -1,0 +1,45 @@
+{
+  "role": "local fold at measured wall and amplitude",
+  "steps_key": "trials",
+  "measured_branch": {
+    "ref": "988657cba220d58058a7b30e6b0b3ec42ae0a84b",
+    "path": "results/runs/47516201494/extension-1-a45-positive-fold-measured-whitening-from-own-complete-G3-328/output/connected_fold.json",
+    "git_blob": "471378fb238cf604a1ae7468c66fd3fc83e1d7a9",
+    "bytes": 34453,
+    "sha256": "eaf4c4da64e6f0a6dcbad782b5994cdad286a58df7867ddb98c702e5062e0089"
+  },
+  "histories": [
+    {
+      "ref": "988657cba220d58058a7b30e6b0b3ec42ae0a84b",
+      "path": "results/runs/47516201494/extension-1-a45-positive-fold-measured-whitening-from-own-complete-G3-328/output/points/center-G3-01/G3/progress.json",
+      "git_blob": "c37a2d5ac3e79f1c444d050502129e6fee562328",
+      "bytes": 20039,
+      "sha256": "2fc6ea39ff592071195dcdf2aec51ac02ce0e4e9e2b591aa1fa6b4ce485cc889",
+      "section": "center-G3-01"
+    },
+    {
+      "ref": "988657cba220d58058a7b30e6b0b3ec42ae0a84b",
+      "path": "results/runs/47516201494/extension-1-a45-positive-fold-measured-whitening-from-own-complete-G3-328/output/points/center-G3-02/G3/progress.json",
+      "git_blob": "0375fd29c1f9636fdf9eb887e811e860a97ad13e",
+      "bytes": 20768,
+      "sha256": "a519726eab3e3ba5b01a7dc7716b19f11281081cb4edf768e36a57a7cbabb429",
+      "section": "center-G3-02"
+    },
+    {
+      "ref": "988657cba220d58058a7b30e6b0b3ec42ae0a84b",
+      "path": "results/runs/47516201494/extension-1-a45-positive-fold-measured-whitening-from-own-complete-G3-328/output/points/center-G3-03/G3/progress.json",
+      "git_blob": "db32ba6d783d21085f75e35c313c40c05b69487a",
+      "bytes": 17330,
+      "sha256": "1727bc08463caa970210a1625cb6198c957e43caf00490b0b9b82898267add51",
+      "section": "center-G3-03"
+    },
+    {
+      "ref": "988657cba220d58058a7b30e6b0b3ec42ae0a84b",
+      "path": "results/runs/47516201494/extension-1-a45-positive-fold-measured-whitening-from-own-complete-G3-328/output/points/center-G5-01/G5/progress.json",
+      "git_blob": "4dab83f8aab3a2dfcaf69358da2eb74e24b488c3",
+      "bytes": 16103,
+      "sha256": "3d38bc36078b3d811e680ef3079ca1bf6052e5a5835904711282e48d3d4e0709",
+      "section": "center-G5-01"
+    }
+  ]
+}
