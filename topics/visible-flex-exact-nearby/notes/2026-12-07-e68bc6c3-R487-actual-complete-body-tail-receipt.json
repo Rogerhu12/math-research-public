@@ -1,0 +1,23 @@
+{
+  "status": "running new complete high-angular physical source observation",
+  "run": "47691531354",
+  "sourceHead": "648ce21d003ea44fe495cd5b474e0f7d8b560e19",
+  "sourceArtifact": {
+    "run": "47685692130",
+    "id": "16005690625",
+    "fileSha256": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb"
+  },
+  "parts": {},
+  "seconds": 29.85,
+  "identity": {
+    "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+    "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+    "fileSha256": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb"
+  },
+  "progress": {
+    "metricLeaves": 5000,
+    "last": 6.080183166233939,
+    "rejected": 1330,
+    "logWidth": 2.0221056737100473e-19
+  }
+}
