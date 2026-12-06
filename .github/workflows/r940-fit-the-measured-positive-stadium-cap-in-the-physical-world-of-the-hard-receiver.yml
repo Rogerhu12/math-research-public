@@ -1,0 +1,64 @@
+name: Fit the complete measured stadium cap in the world frame of the actual hard receiver
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/run-whole-positive-cap-in-the-hard-world-20261206.txt']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual-cap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_one_complete_measured_stadium_cap_in_the_hard_world_with_true_rim_tangents_and_both_normal_ball_signs.py
+            /topics/visible-flex-new-mechanism/scripts/r940_couple_the_complete_upper_material_metric_to_both_opposite_balls_positive_stars_and_four_marked_positions.py
+            /topics/visible-flex-new-mechanism/scripts/r940_match_the_true_material_stadium_rim_and_continue_a_whole_cap_from_equal_arcs_to_its_measured_initial_edges.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_four_complete_registered_cap_meshes_in_their_edge_length_kernel_and_restore_every_material_subface.py
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_every_upper_material_rim_subedge_and_fit_one_rigid_placement_to_the_full_hard_receiver.py
+      - name: Restore exact source metrics, true world overlays and four complete mesh branches
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = 54ea7190110fd3437ef032ea4d51363d401ac264
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_continue_four_complete_registered_cap_meshes_in_their_edge_length_kernel_and_restore_every_material_subface.py)" = c5f2f6820b9442e06d547f1507d6d7f6bb55343f
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_restore_every_upper_material_rim_subedge_and_fit_one_rigid_placement_to_the_full_hard_receiver.py)" = a01af26164d24e39f6f6d0f454f309b072919024
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_match_the_true_material_stadium_rim_and_continue_a_whole_cap_from_equal_arcs_to_its_measured_initial_edges.py)" = b4038eec145bd4f022d96007a35599fe4255f500
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16014385791/zip" > "$RUNNER_TEMP/caps.zip"
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_solve_one_complete_measured_stadium_cap_in_the_hard_world_with_true_rim_tangents_and_both_normal_ball_signs.py)" = 0c4a61aa003c75a025e3f2209e2df8b78598aaeb
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_couple_the_complete_upper_material_metric_to_both_opposite_balls_positive_stars_and_four_marked_positions.py)" = 84bb1175dc185a9dcb09758877c69611f9bf8876
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16015291909/zip" > "$RUNNER_TEMP/curved.zip"
+          echo "6b2c77ad0eaaba150dc40a66e137b642c1e4fdc0ad0928ea1370a6b5a3e530d2  $RUNNER_TEMP/caps.zip" | sha256sum -c -
+          echo "a2a6ca656f7d4accf2ff4b8f2b5ea5ddbc2d0f03a6c83fd8f3418aedf2f20fbc  $RUNNER_TEMP/curved.zip" | sha256sum -c -
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16011193323/zip" > "$RUNNER_TEMP/feet.zip"
+          echo "ab8eca674647861e1eba5e100b0598dac30532304b409dc72adc43a53517e0e1  $RUNNER_TEMP/feet.zip" | sha256sum -c -
+          mkdir -p inputs/planar inputs/curved
+          unzip -q "$RUNNER_TEMP/feet.zip" -d inputs/feet
+          unzip -q "$RUNNER_TEMP/caps.zip" -d inputs/planar
+          unzip -q "$RUNNER_TEMP/curved.zip" -d inputs/curved
+      - name: Project real deforming cap positions back to all true material lengths
+        run: |
+          python3 -m venv "$RUNNER_TEMP/flex"
+          "$RUNNER_TEMP/flex/bin/pip" install --only-binary=:all: numpy==2.5.5 scipy==1.18.1
+          "$RUNNER_TEMP/flex/bin/python" topics/visible-flex-new-mechanism/scripts/r940_solve_one_complete_measured_stadium_cap_in_the_hard_world_with_true_rim_tangents_and_both_normal_ball_signs.py --input inputs --out fields
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: physical-whole-upper-cap-in-the-hard-world-with-explicit-rim-frames
+          path: fields/
+          if-no-files-found: error
+          retention-days: 45
