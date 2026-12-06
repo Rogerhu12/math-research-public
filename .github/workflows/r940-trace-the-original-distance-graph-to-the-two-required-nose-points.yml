@@ -1,0 +1,49 @@
+name: True initial distance graph and two mandatory upper positions on the free handle
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-trace-the-original-distance-graph-to-the-two-required-nose-points.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-free-polar-nose-and-all-three-metric-entries-on-one-fixed-closed-sphere
+          run-id: 47609733297
+          github-token: ${{ github.token }}
+          path: previous
+      - name: Restore the original moving equations and the newly changed static exterior
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/ea7f808d6d117df6cac70e1ea7c794b946fdafd7/topics/visible-flex-new-mechanism/scripts/r940_match_the_inward_critical_slope_collar_across_a_real_nonaxisymmetric_elbow_to_the_regular_modes_of_a_complete_curved_nose.py" -o closed.py
+          test "$(git hash-object closed.py)" = "0088903a68cda17e313c760048a7acd26468bf70"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/a0488c5a3c86ffac5bce8230785924a73183bad9/topics/visible-flex-new-mechanism/scripts/r940_select_a_physically_inclined_end_of_a_closed_eccentric_elbow_against_registered_paths_and_the_joint_whole_tube_moment.py" -o inclined.py
+          test "$(git hash-object inclined.py)" = "c59095b7914081b277f834d88670938f6fa7dcf9"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/400b4eee726b1bbda29a9ed8ce1e329bfd6f3ea5/topics/visible-flex-new-mechanism/scripts/r940_deform_the_whole_oscillatory_entrance_elbow_and_polar_disk_on_one_fixed_metric_while_prescribing_only_two_material_points_of_the_nose.py" -o entire.py
+          test "$(git hash-object entire.py)" = "287a9dc58703edb906aac7e2efd5d4e20a6ce26f"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/2ccb53f938d1a7141eb96dc49a9dd2876bbc3a10/topics/visible-flex-new-mechanism/scripts/r940_test_the_complete_free_nose_against_original_intrinsic_paths_the_two_required_terminal_points_and_all_stationary_exterior_anchors.py" -o freepoint.py
+          test "$(git hash-object freepoint.py)" = "1949bacabb794b9f58ac8ecb84c054eea85b8094"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/6e7e02db501194b9641dafa9c2dc2c23c16531e4/topics/visible-flex-new-mechanism/computations/free-material-point-shells-and-initial-paths-to-two-required-nose-points-20261206.json" -o inputs.json
+          test "$(git hash-object inputs.json)" = "fe88b51d5845e72c80523c158ef4c93e222ce68a"
+          python -m py_compile *.py
+          python -m pip install --disable-pip-version-check numpy scipy python-flint
+      - name: Carry the actual hard markers and evaluate distinct two-ended operators
+        run: python -u freepoint.py inputs.json previous results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stationary-exterior-source-distance-graph-and-two-polar-witnesses
+          path: results
+          if-no-files-found: warn
+          retention-days: 45
