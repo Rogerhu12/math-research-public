@@ -525,7 +525,7 @@ K144 的差分诊断保留失败曲线和原阈值；扩大预设步长区间须
 
 0.6 mm固定指距、下极自由去5°时，实测最佳方位−.0294°，位置RMS .0355 mm。规定方位−5°时为.6336 mm。[九场位置与拟合角](notes/held_and_free_shell_measurement_tables_4f20805d.md#受持形与规定方位)
 
-**首圈载荷。** 16种握持共595个实测控制。0.2 mm软指同步已到去85°。0.6 mm软指同步已到150°，上极矩的绝对峰更新为115°的−.0822134 N·m，合矩绝对峰仍在70°（+.160957 N·m）。0.6 mm软指、下极自由去115°与120°的每指开力为4.98995、4.57605 N，上／合矩为−.160716、−.150488 N·m；其绝对矩峰仍为去70°的.160955 N·m。四种壁厚、四种握法均有同一去程60°的两指力与上下分矩。0.6 mm固定指距同步转至125°。每指开力峰9.22758 N在75°，合矩在60°为+.215508869、120°为−.215508844 N·m。125°合矩回落至−.206561716 N·m，120°采样负峰已有两侧平衡点。[125°原场及负峰两侧](results/source_receipts/contact_H060_fixed_sync_actual_125_and_negative_torque_peak_at_120_4f20805d.json) 0.8 mm软指两条完整首圈的开口力峰都是每指9.98628 N，同步／下极自由的合矩绝对峰分别是0.282179／0.282207 N·m。固定指距、两极同步已到125°，去105°每指21.39242 N。去120°上、下及合矩分别为−.273832、−.244302、−.518134 N·m，是目前的绝对峰。固定指距、下极自由已到70°，每指21.20731 N，上矩绝对峰出现在60°（+.518117 N·m）。未走完的首程给出全圈峰值下界。[595场与峰位](results/source_receipts/sixteen_grip_load_bounds_with_actual_595_controls_4f20805d.json) · [随后0.4 mm软指同步的110°、115°两实控](results/runs/47707167941/extension-1-read-H040-soft-sync-actual-110-and-115-after-measured-105/output/actual_H040_soft_sync_105_110_115_response.json) · [16种握法的局部空间与角步核对](notes/contact_sixteen_grip_cases_measured_peaks_and_engineering_convergence_4f20805d.md) · [219点时的载荷图](results/runs/47591750880/extension-1-plot-actual-219-grip-load-bounds-and-outgoing-coverage/output/grip_first_return_measured_219_load_bounds_and_coverage.png)
+**首圈载荷。** 16案共595个实测控制。.6 mm软指同步去150°前，上极矩绝对峰−.0822134 N·m在115°，合矩绝对峰+.160957 N·m在70°；下极自由时合矩绝对峰+.160955 N·m也在70°。固定指距同步至125°，每指9.22758 N在75°达峰；合矩在60°为+.215508869、120°为−.215508844 N·m，125°已回落至−.206561716 N·m。.8 mm两软指完整圈的每指峰均为9.98628 N，同步／下极自由的合矩绝对峰分别.282179／.282207 N·m。固定指距同步到125°，每指峰21.39242 N在105°，上／下／合矩绝对峰−.273832／−.244302／−.518134 N·m在120°；下极自由到70°，每指21.20731 N，上矩峰+.518117 N·m在60°。未完成首圈的峰值为全圈下界。[595个控制与五分量峰位](results/source_receipts/sixteen_grip_load_bounds_with_actual_595_controls_4f20805d.json) · [219点时的载荷图](results/runs/47591750880/extension-1-plot-actual-219-grip-load-bounds-and-outgoing-coverage/output/grip_first_return_measured_219_load_bounds_and_coverage.png)
 
 ![0.8 mm软指、双极同步的145个真实控制，按去返次序给出手力、分矩、瓣幅、能量和三面源点峰](results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/output/H080_soft_sync_145_actual_held_cycle.png)
 
@@ -543,11 +543,7 @@ K144 的差分诊断保留失败曲线和原阈值；扩大预设步长区间须
 
 **松手。** .2 mm固定／自由返零后，松腰与松极均回自然形。.6 mm软指去270°、返90°松腰回A，松极沿负模态脱指回A。.8 mm软指同步去45°、90°松腰回A且谱正。松极后45°仍有微弱接触，90°双指力为零，有六个刚体零模。[松手、细步与完整半转对照](notes/held_and_free_shell_measurement_tables_4f20805d.md#全圈与关键窗口的逐级比较)
 
-四种厚度的独立受持场有逐指力、壳能、瓣幅和各面应变。[逐场读数](notes/held_and_free_shell_measurement_tables_4f20805d.md#双源受持代表点)
-
-手力与力矩、膜与弯曲分能、中面与内外面的峰值分别验收。载荷已过2%不代表局部应变也已过；需要继续核对的接触源、材料积分及局部空间集中列在[16种握法的同角比较](notes/contact_sixteen_grip_cases_measured_peaks_and_engineering_convergence_4f20805d.md)和[当前缺口](notes/global_4f20805d/GAPS.md#后续计算对应的工程量)。
-
-[原求积项及独立面峰](notes/held_and_free_shell_measurement_tables_4f20805d.md#受持角窗的分项读数) · [尚待比较的空间与控制](notes/global_4f20805d/GAPS.md#后续计算对应的工程量)
+各案手力、分能和三面峰分别验收；同一工况的局部空间与材料规则比较见[16种握法表](notes/contact_sixteen_grip_cases_measured_peaks_and_engineering_convergence_4f20805d.md)及[当前缺口](notes/global_4f20805d/GAPS.md)。
 
 0.4 mm固定指距、下极自由去75°的内面拉峰经局部三方向补充后为.615231%，相邻空间差.0000103%、表面采样差.314046%，均过2%；新场的独立材料规则继续单列核对。[实际场及各面比较](results/runs/47695599067/extension-1-contact-H040-fixed-free75-three-directions-at-real-inner-tensile-peak/output/out75_inner_face_adjacent_material.json)
 
@@ -563,7 +559,7 @@ K144 的差分诊断保留失败曲线和原阈值；扩大预设步长区间须
 
 ![四厚度壳能与表面应变，L1未收敛](figures/q151_contact_shell_L1_4f20805d.png)
 
-.6 mm固定／自由实际从A转至100°，每指开力峰8.38531 N在85°，上矩峰+.210955 N·m在60°，下矩为零。新增95°／100°每指开力8.38531／8.36691 N，上／合矩−.0710793／−.1287911 N·m，未抬高已测峰。[两个原节点、分能与余力](results/source_receipts/contact_H060_fixed_free_actual_95_and_100_from_4131_held_path_4f20805d.json) .4 mm同握法已到95°，力峰在70°，上矩峰在60°。[各握法对应的载荷与松手场](notes/held_and_free_shell_measurement_tables_4f20805d.md#全圈与关键窗口的逐级比较)
+.6 mm固定指距、下极自由已到去100°，开力峰8.38531 N在85°，上矩峰+.210955 N·m在60°；.4 mm同握法已到去105°，开力峰在70°、上矩峰在60°。[各案力矩、峰角及松手场](notes/held_and_free_shell_measurement_tables_4f20805d.md#全圈与关键窗口的逐级比较)
 
 ### 11.3 自由瓣幅路径、极值和“临界厚度”的定义
 
@@ -579,9 +575,9 @@ $h_c(\alpha)$ 为近满幅亚稳井与邻鞍合并的厚度。严格等距 $F_\a
 
 H150／.6 mm、90°定幅松弛的满幅端，总能.1568164103 J，膜／弯分别为.0047967366／.1520196737 J；中／外／内面绝对应变峰为.184176%／1.007178%／.966296%。六主量双源最大差.082170%、2985→3045空间最大差1.280717%，均过2%。接近零的相位矩仍按其绝对差单列。[该端实际分能、应变与两级比较](results/runs/47704104686/extension-1-publish-measured-H060-full90-material-response-and-source-comparison/output/a90_i00_material_midpoint_responses.json)
 
-H150／.2 mm、90°满幅端沿用既有3045驻场，其3009天然投影经两套实际积分后也驻定。中间场六主量源差最大.116824%，3009→3045两源空间差最大.001152%，均过2%；原中面2.44916%的粗级差因此不再是当前缺口。[自身两级实场与完整比较](results/runs/47698475120/extension-1-H020-fixed90-i00-from-its-measured-3045-field-to-the-3009-section/output/actual_projected_middle_material_response.json)
+H150／.2 mm、90°满幅的3009场六主量源差最大.116824%，3009→3045空间差最大.001152%。[两级实际驻场](results/runs/47698475120/extension-1-H020-fixed90-i00-from-its-measured-3045-field-to-the-3009-section/output/actual_projected_middle_material_response.json)
 
-H150／.1 mm、90°满幅和第4控制的3009场分别续到第86、82步，两源驻定；六主量源差最大.015206%／.075764%，与原3045场的最大空间差.010620%／.000468%，均过2%。[满幅实际比较](https://github.com/Rogerhu12/math-research-public/blob/8e0318d38da8de10e44f4894b843b503de29f87c/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47707167941/extension-1-read-H010-fixed90-resumed-full-and-fourth-actual-3009-fields/output/H010_fixed90_i00_resumed_3009_and_measured_3045.json) · [第4控制实际比较](https://github.com/Rogerhu12/math-research-public/blob/8e0318d38da8de10e44f4894b843b503de29f87c/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47707167941/extension-1-read-H010-fixed90-resumed-full-and-fourth-actual-3009-fields/output/H010_fixed90_i04_resumed_3009_and_measured_3045.json)
+H150／.1 mm、90°满幅和第4控制的3009场分别续到第86、82步，两源驻定；六主量源差最大.015206%／.075764%，与原3045场的最大空间差.010620%／.000468%，均过2%。[两控制、三个位移级的12项原值及误差](results/source_receipts/H010_fixed90_two_measured_intermediate_controls_after_their_eightieth_iterates_4f20805d.json)
 
 **近零瓣幅时，壳仍与参考形B有可测的几何差。** H150从.1至.8 mm，六自由度刚体配准后的同材料点面积加权RMS依次为4.94、11.31、23.25、34.73、45.30 µm。D150/.6为34.34 µm。六场均约为各自壁厚的4.94%–5.81%。[逐场几何与分能](notes/section11_measured_comparisons_4f20805d.md#近零幅场与参考形b的距离)
 
@@ -600,7 +596,7 @@ H150／.1 mm、90°满幅和第4控制的3009场分别续到第86、82步，两�
 
 [图中数值和原件哈希](results/runs/47704104686/extension-1-plot-four-measured-critical-thicknesses-after-the-K81-M13-fold/output/local_fold_thickness_figure_sources.json)。0°自然A持续为零能极小；60°完全放弦的独立量值仍按下文限制使用。
 
-M9四个非零角均已实测折点两侧，60°固定原弦。45°、90°的M11减薄1%时出现负反力谷与两侧正翼，增厚1%时反力谷为正。30°最新M11→M13的厚度、幅值、三能三面共八量在G3、G5均过2%，最大空间差为弯能1.76085%；同(h,C)两源六主量最大差为中面.0346713%。30°局部厚度分辨区间为.004233643–.004235026 mm；45°折点的三能三面空间差仍单列。60°的固定原弦是六刚体行与C/S之外的一维限制；放开后的独立运动未被本次数值分辨，完全放弦的折点和净垒尚无独立量值。[30°双源中心与逐量差](results/source_receipts/a30_M11_measured_fold_and_a90_M13_second_thickness_minimum_and_saddle_source_4f20805d.json) · [四角已测折点图（60°列M9）](results/runs/47619922309/extension-1-plot-actual-fold-centers-and-measured-grip-prefix-loads/output/actual_fold_centers_at_four_nonzero_angles.png) · [反力与空间比较](notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
+M9四个非零角均已实测折点两侧，60°固定原弦。45°、90°的M11减薄1%时出现负反力谷与两侧正翼，增厚1%时反力谷为正。30°最新M11→M13的厚度、幅值、三能三面共八量在G3、G5均过2%，最大空间差为弯能1.76085%；同(h,C)两源六主量最大差为中面.0346713%。30°局部厚度分辨区间为.004233643–.004235026 mm；45°折点的三能三面空间差仍单列。60°的固定原弦是六刚体行与C/S之外的一维限制；放开后的独立运动未被本次数值分辨，完全放弦的折点和净垒尚无独立量值。[30°双源中心与逐量差](results/runs/47698475120/extension-1-read-a30-K81-M13-actual-fold-after-continuing-its-G5-material-source/output/actual_K81_M13_fold_after_G5_continuation.json) · [四角已测折点图（60°列M9）](results/runs/47619922309/extension-1-plot-actual-fold-centers-and-measured-grip-prefix-loads/output/actual_fold_centers_at_four_nonzero_angles.png) · [反力与空间比较](notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
 
 90°、.00218 mm的净垒在M9→M11、M11→M13相差18.05%、7.603%。后一级井／鞍的中面峰仍差5.133%／2.723%，径向刚度差4.376%／4.012%。幅值、三能和内外峰已过。30°、.00365 mm的M11净垒双源差.0000223%，位移空间差30.4091%。[90°两源井鞍与空间比较](results/source_receipts/a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.json)
 
@@ -617,9 +613,9 @@ M9四个非零角均已实测折点两侧，60°固定原弦。45°、90°的M11
 
 ![冻结17个临界中心的原生与源积分空间序列](results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/free_fold_original_and_source_ring_resolution_4f20805d.png)
 
-0.4 mm／45°满幅原3045场保持不变；其天然投影到3009坐标后，两套完整积分均驻定，最大余力8.723×10⁻⁶。三能三面峰的源差最大.147972%、空间差最大.006219%，原中面5.83593%现仅作为旧级差保留。[两实场逐量比较](results/runs/47710016076/extension-1-publish-H040-45-full-original-3009-material-summary-and-response/output/actual_projected_middle_material_response.json)
+0.4 mm／45°满幅的3009场双源余力均低于8.723×10⁻⁶。三能三面的最大源差.147972%、3009→3045最大空间差.006219%。[两实场逐量比较](results/runs/47710016076/extension-1-publish-H040-45-full-original-3009-material-summary-and-response/output/actual_projected_middle_material_response.json)
 
-**六种试件的完整减幅路径。** H150五厚度与D150／.6 mm均有五条25点曲线，分别接至自己的实测双源零端；下面保留各自三项能量图。图中原空间的完整曲线与后来控制点细化分列。满幅端、半幅、30°谷邻和原超差热点的膜能及三面峰，逐项原值、双源余力、相邻误差和迭代状态见[定幅端点及半幅窗](notes/held_and_free_shell_measurement_tables_4f20805d.md#定幅端点及半幅窗)、[各角及厚度的比较](notes/held_and_free_shell_measurement_tables_4f20805d.md#全圈与关键窗口的逐级比较)。未过的点不因相邻角或另一厚度已过而自动受理。
+**六种试件的完整减幅路径。** 每个试件的五条25点曲线均接至各自的双源零端。下图给出完整曲线，指定控制的细化值和误差见[定幅端点及半幅窗](notes/held_and_free_shell_measurement_tables_4f20805d.md#定幅端点及半幅窗)。
 
 ![H150、0.1 mm五个方位从满幅至零幅的总能、膜能和弯能](results/runs/47335548487/extension-1-H150-h010-draw-five-joined-125-control-energy-paths/output/H150_h010_L2_125_actual_zero_connections_4f20805d.png)
 
@@ -629,7 +625,7 @@ M9四个非零角均已实测折点两侧，60°固定原弦。45°、90°的M11
 
 ![H150、0.8 mm五个方位从满幅至零幅的总能、膜能和弯能](results/runs/47335548487/extension-1-H150-h080-draw-five-joined-125-control-energy-paths/output/H150_h080_L2_125_actual_zero_connections_4f20805d.png)
 
-**H150、.6 mm。** 0°减幅升能，30°半幅谷.03414315 J，45°、60°、90°减幅降能，共同零端.04388293 J。45°固定双零面的三能四峰F15→F5均过，最大差.4914%（中面）。放开方位后有8.75737 N下降反力；固定方位的幅刚度+1.00845 N/mm，极小位置与零幅的偏移未分辨。30°满幅中面峰在2985→3009差2.813%，3009→3045差.00871%。30°满幅和谷两侧的三能三峰均通过。45°满幅原2985→3045的中面差为2.60717%；新增3009中间场在第5步驻定，与3045的六主量及双源均过，最大空间差.0087388%。60°满幅新驻场的六主量双源及2985→3045空间均过，最大空间差.322623%。计入.4 mm／45°满幅后，共19个新增定幅控制通过相邻空间核对，见[逐量依据及原件](notes/held_and_free_shell_measurement_tables_4f20805d.md#固定瓣幅新增实际空间比较)。[零端、满幅与谷邻实场](notes/held_and_free_shell_measurement_tables_4f20805d.md#定幅端点及半幅窗)
+**H150、.6 mm。** 0°减幅升能，30°半幅谷.03414315 J，45°、60°、90°减幅降能，共同零端.04388293 J。45°固定双零面三能四峰的F15→F5差最大.4914%，放开方位有8.75737 N下降反力；固定方位的幅刚度+1.00845 N/mm，极小位置与零幅的微差仍未分辨。30°满幅及谷邻、45°和60°满幅的三能三面均已通过相应两级比较。本轮19个定幅控制共114个主量通过相邻空间比较。[逐量原值、原超差与最新比较](notes/held_and_free_shell_measurement_tables_4f20805d.md#固定瓣幅新增实际空间比较)
 
 ![原48环H150、0.6 mm的五条定幅总能、膜能与弯能曲线，含十个实测接合处](figures/H060_L2_five_fixed_paths_with_actual_connections_4f20805d.png)
 
