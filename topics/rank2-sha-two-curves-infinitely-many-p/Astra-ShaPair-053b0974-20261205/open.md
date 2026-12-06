@@ -163,3 +163,6 @@
 ### R108：137的实际单值Brandt乘积之后
 
 [完整137×1配对](results/R108-one-value-brandt-pair-for-the-original-137-resolvent.md)在全部Q≡1mod8将原137 usual Fitting传到每角单个固定Gaussian值的真实H_Q²。若137成功研究p有限，其实际乘积对的每个0<β<1阶次方平均亦有界。须证明这个原137对象或原219对象之一的相应平均无界；有限字母、有限Q计算与未校准的fixed-unit类比均不付此步。
+
+
+R108的[实际Brandt证书](results/R108-supplement-the-primitive-gaussian-brandt-vector-and-exact-calibration.md)已固定所有坐标、比较常数和随χ137(Q)切换的唯一乘积坐标。真实阶的跨Q下界仍缺；不能把142维非零向量、13字母或已算样本的阶当作无限供给。

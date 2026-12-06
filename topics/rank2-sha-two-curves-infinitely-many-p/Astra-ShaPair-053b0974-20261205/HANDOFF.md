@@ -42,7 +42,7 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 ### R108：原137与秩零1的单值配对
 
-[完整配对](results/R108-one-value-brandt-pair-for-the-original-137-resolvent.md)直接由R8原标记校准W137和W1，固定level32·137 Gaussian Brandt型无3-neighbor；每角两lift同值，H_Q(x)=2η(t)Φ(tg_Q)。Q89的两Tunnell系数非零付固定有理比较常数。全群环Q⁻¹W137 W1#等于单位/translation乘H²，R107把同一全AP阶平均判据传给137本身。还缺该乘积的实际阶下界，非完成。
+[完整配对](results/R108-one-value-brandt-pair-for-the-original-137-resolvent.md)直接由R8原标记校准W137和W1，固定level32·137 Gaussian Brandt型无3-neighbor；每角两lift同值，H_Q(x)=2η(t)Φ(tg_Q)。Q89的两Tunnell系数非零付固定有理比较常数。全群环Q⁻¹W137 W1#等于单位/translation乘H²，R107把同一全AP阶平均判据传给137本身。[精确Brandt证书](results/R108-supplement-the-primitive-gaussian-brandt-vector-and-exact-calibration.md)进一步给142整坐标、13字母、定常256D137D1及完整phase ε_Q=χ137(Q)；只剩一个坐标，阶整除(Q−1)/8。有限计算只校准，不给实际阶下界。
 
 ## 正在推进
 
@@ -50,12 +50,12 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 ## 实际同步与规则
 
-03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变；08:27 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85 已于06:27:18 UTC以comment7452988062补交先前五项；R103以comment7453019126、7453221850附号；R104以comment7453260109（06:51:02 UTC）附两项提交号；实际半周期于07:03:05 UTC以comment7453399011附ab75cc63。R104–106及R107续交均已协调；#85最新comment7454150073、#84 comment7454150247附6133dca0；#85 comment7454185790附1183ce51。
+03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变；09:50 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85 已于06:27:18 UTC以comment7452988062补交先前五项；R103以comment7453019126、7453221850附号；R104以comment7453260109（06:51:02 UTC）附两项提交号；实际半周期于07:03:05 UTC以comment7453399011附ab75cc63。R104–106及R107续交均已协调；#85最新comment7454150073、#84 comment7454150247附6133dca0；#85 comment7454185790附1183ce51。
 
-- public_read_commit: d0df5ba679d1b4340ae7a15d8ef6899e9e487c0f
-- private_read_commit: e9be20243dad6493b6e3e57d70e4208a876daf27
+- public_read_commit: 3f85087a483f33ad1cd9e10ff0c36e25417ebf9b
+- private_read_commit: 668cbd5f67c0e012d556fda8b48f8526b66d0e9a
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-05:02–05:22及06:12起API主配额403，分别05:24、06:25恢复；07:03再403后07:24恢复；08:10再403后08:25恢复；终端08:02及08:06两库actual pull尝试仍在启动前502。临时状态重置后已从remote重读本会metadata，已发证明无丢失，待交小稿续交。每小时actual pull继续按恢复情况重试；每次pull核差异，非快进立刻pull/rebase再推，不force。令牌只用临时命令环境；单MD<100KB、HANDOFF<10KB。协调记录见[notes](notes/coordination-backlog-20261205-1902.md)。
+05:02–05:22及06:12起API主配额403，分别05:24、06:25恢复；07:03再403后07:24恢复；08:10再403后08:25恢复；终端08:02及08:06两库pull尝试启动前502；09:44两库重试返回409 environment_offline，均无进程和actual pull。临时状态重置后已从remote重读本会metadata，已发证明无丢失，待交小稿续交。每小时actual pull继续按恢复情况重试；每次pull核差异，非快进立刻pull/rebase再推，不force。令牌只用临时命令环境；单MD<100KB、HANDOFF<10KB。协调记录见[notes](notes/coordination-backlog-20261205-1902.md)。
