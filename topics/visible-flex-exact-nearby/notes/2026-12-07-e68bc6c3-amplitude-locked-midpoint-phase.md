@@ -30,3 +30,14 @@ $$\|a-a_3\|_\infty\le a_0+2e_0/(3m),\qquad
 This paired calculation uses each evaluation of the finite material labels only once. All material inputs at each end and at the middle are covered by closed arcs. For an interval of prescribed optical angles, every material arc whose image could meet it is included. Periodic lifts and monotone bounds for the image endpoints give the interval lookup without rounding an inverse. The script retains a pointwise bound for the individual slow phase as well.
 
 The input clock receipt must have two sections for the same field and include the angular errors of the finite clocks through order three. The lookup checks both file hashes and the physical state and clock identities. Its angle table uses dyadic enclosures on 16384 roots of unity and a second-order remainder for the displacement to the nearest table point. The material-to-physical warp is summed with a full geometric Fourier tail. The optional diagnostic flag accepts a separately marked pair of finite comparison maps, and cannot accept that pair as a certificate. A bound for the error of the actual accumulated conservative density is still necessary to turn the last two inequalities into a true whole-operator estimate.
+
+## Complete physical clock prices
+
+The [two-section receipt](2026-12-07-e68bc6c3-amplitude-midpoint-clock-receipt.json) uses all $4239$ directed material time panels and the entire locked range $|c_*|<8.959390\,10^{-11}$. The uniform finite-clock errors are below $7.343271\,10^{-10}$ at the exact central section and $2.409056\,10^{-9}$ at the south. The [complete comparison](2026-12-07-e68bc6c3-amplitude-locked-midpoint-phase-receipt.json) hashes both finite polynomials and covers $65536$ closed cells per circle. It gives
+$$.5672941791<J<2.6553188629,\qquad |J_x|<3.1117473860.$$
+The full face bounds are $|C_S|<.796623$, $|C_N|<.302652$, $|C_S'|<34.39833$ and $|C_N'|<33.55182$. The reference errors for the individual and paired phases are $<.060653411$ and $<.030518996$. Thus for the actual complete signed return
+$$
+ \|q-q_3\|_\infty<.060653411+1.762753853\,e_0,\qquad
+ \|a-a_3\|_\infty<.030518996+1.175169236\,e_0 .
+$$
+When a derivative price is needed, its reference terms are $<33.976851$ and $<11.554275$. Add $3.107301147\,e_1+17.044307125\,e_0$ to the first and two thirds of that quantity to the second. In the [actual two-halfweight Wronskian row](2026-12-07-e68bc6c3-amplitude-locked-halfweight-cayley.md) no derivative price is needed: the single strict sufficient body condition is $e_0\le .0590$. The two clock and angle receipts establish all terms in this implication except $e_0$. They do not establish the true remaining wave and cap matching errors.
