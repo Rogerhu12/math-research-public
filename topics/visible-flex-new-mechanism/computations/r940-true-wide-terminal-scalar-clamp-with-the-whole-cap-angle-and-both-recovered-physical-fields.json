@@ -1,0 +1,16 @@
+{
+  "phase": 0.95,
+  "source": "3a66a8da224227c42b94936f3286c59a7978d3db",
+  "original_rim": 512,
+  "material_metric": 16005963481,
+  "terminal_belt": 16010181373,
+  "source_scalar_only": 16011977451,
+  "hard_reference": "The lower and upper scalar windows coincide on the original hard open patch.",
+  "backgrounds": [
+    "original reference support",
+    "linear physical height",
+    "rounded horizontal radius and height",
+    "reference and height"
+  ],
+  "new_worlds": "Position and full hard two-jet Dirichlet on all material charts"
+}
