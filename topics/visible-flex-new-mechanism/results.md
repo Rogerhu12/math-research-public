@@ -163,3 +163,5 @@
 截至 2026-12-06 13:40 UTC 的全部条目、链接及此前历史链，保存在[完整索引快照](notes/2026-12-06-results-index-before-the-new-positive-curvature-exit-disks.md)。这次只整理索引；原结论正文与证据未改。后续结论从本节后继续登记。
 
 - [A separating side collar cannot close under the required reach](results/R940-a-shortening-separating-collar-cannot-be-closed-between-two-distant-hard-pieces-under-the-required-normal-radius.md). The first actual radius .4721/tilt .8 fails a general Jacobi and injectivity-radius argument, without assuming an S1-invariant metric. The four larger certified collars are different inputs and remain open.
+
+- [The actual changed lower roll repairs the tilted core gap but fails its new circular fan](notes/2026-12-06-a-new-physical-lower-roll-opens-the-two-tilted-core-height-gaps-but-the-new-lower-normal-fans-still-exceed-the-radius-budget.md). Run47653987656: both new complete free-piece fields have height gap >.0122; the true lower fans have positive curvature 2.34417/2.35960, exceeding 1/.4651. No old quarter, full-ball pass or common metric is substituted.
