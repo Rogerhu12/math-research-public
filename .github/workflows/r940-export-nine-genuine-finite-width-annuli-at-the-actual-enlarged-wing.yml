@@ -1,0 +1,29 @@
+name: Develop nine genuine full-width spatial collars of the nonround material wing
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-export-nine-genuine-finite-width-annuli-at-the-actual-enlarged-wing.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  hard-domain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the single new hard-geometry and pair certificate
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/069ec1e0258b0115d082b8c05a15bada2b62ecd3/topics/visible-flex-new-mechanism/scripts/r940_build_a_finite_width_normal_fan_at_the_true_nonround_enneper_wing_with_one_common_radial_metric_and_nine_full_cartesian_fields.py" -o wing.py
+          test "$(git hash-object wing.py)" = "aa8782e96a26aaf29c143667a857ce22c2766a15"
+          python -m pip install --disable-pip-version-check numpy scipy
+      - name: Export true physical collars and audit both curvatures, the complete material metric and nonlocal balls
+        run: python -u wing.py result
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nine-complete-spatial-annuli-on-the-enlarged-material-wing
+          path: result
+          retention-days: 45
