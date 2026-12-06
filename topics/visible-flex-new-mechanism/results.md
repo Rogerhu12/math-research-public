@@ -1,5 +1,6 @@
 # results：最近结论与完整历史索引
 
+- [特征水平纬上的径向度量解析延拓](results/R940-a-flat-or-horizontal-circular-interface-propagates-rotational-symmetry-through-finitely-many-one-sided-analytic-material-bands.md)。有限条共同材料纬、各侧解析到缝且一端真绕轴的完整环，全部同轴；容许无限角谱。近似及非解析极限另论。
 - **R940：完整八正锚第四材料层及支持诊断（01:08 UTC）**：[早锚唯一实际返回](notes/2026-12-06-47589789022-the-last-early-material-map-completes-the-fourth-stage-on-all-eight-positive-anchors.md)，全51826原锥证明后真α1收，.10733→.10118，完整四阶段d45022a8；1322硬不动点保留4.15ppm浮点残差，需不同输入，未称全域通过。
 - **R940：有限环境二射流同时指定G和双主曲率**：[精确构造及全空间可逆常数](results/R940-compact-ambient-two-jets-prescribe-a-material-metric-and-both-principal-curvatures-at-separated-centers.md)，DV≤||S−I||+3r||H||/16、交叠图最大权团、任有限目标有限可逆分步；中心精确不替全域边缘g/reach。
 
