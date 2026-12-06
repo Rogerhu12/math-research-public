@@ -39,6 +39,8 @@ R1946/R1949 的辅助非 CM 三次商水平随原 $j$ 变化；R1953/R1955/R1956
 
 ## 4. 低权严格槽与原浅三次析取：不同角色之间仍缺桥
 
+- **R2013：原负权四的精确五进椭圆伴随与普通类块**：[R2013](results/R2013-exact-ell-five-companion-and-the-original-ordinary-class-group-block.md)：对每个 $p>37,p11\bmod12$，原高格的约化有限Selmer恰为 $E_{625}^{(-p)}$ 的完整五Selmer；五处深9的真有限线区别于另一同余实现 $E_{20}$ 的深21线。原负零迫低Selmer维至少二及实周期低中央数被25整除。真实点域 $D_p/\mathbf Q$ 次数24，在固定 $U=\mathbf Q(\sqrt[3]2,\sqrt5)$ 上循环四次；普通类群上指定 $a=2,H=1$ 块的维数 $b_p$ 精确给低Selmer维 $2\lceil b_p/2\rceil$，$b_p=0$ 等价低中央五单位并排原负零。坏素理想在真惯性块自动杀掉；尚未证明全族此块为零。
+
 - **R2012：同一低点的四次分子证书及条件幂稀疏**：[R2012](results/R2012-original-quartic-numerator-certificate-and-power-sparse-strict-failures.md)：在原秩一低曲线的真三同源像内，非平凡 $p$ 分量点若约分后 $x$ 正分子 $X\le p^4/4$，即原 $d_{\rm str}=0$。原负零且 $p11\bmod24,3\nmid h_D$ 另迫同一生成元 $72\mid b$ 与 $pc^2+16y^3=27x^6$。对实际有点 $X\le Cp^{4+\eta}$ 的严格失败，$P<p\le2P$ 数目为 $O_{\eta,C,\epsilon}(P^{\eta/2+\epsilon})$；固定CM曲线高度比较和全代数域最小高度已付。不假定这种小点存在，不把条件稀疏或低严格槽改当正Robert项。
 
 - **R2007：原负权四的二十七次层及六次普通类数排除**：[R2007](results/R2007-original-negative-weight-four-twenty-seven-layer-and-sextic-class-number-exclusion.md)：$p\equiv11\bmod24$、$3\nmid h(D)$ 时原中央零迫第二真圆分层有指定 $t=-2$ 的满二十七商；$e_3\ne0$ 时两层完整普通 $S$-三群恰为 $(C_9,-2),(C_{27},-2)$，并进一步迫 $\mathrm{Cl}(\mathbf Q(\sqrt[3]2,\sqrt{-p}))_3=C_3$。故在这些前提下，六次普通类数被九整除即原负中央非零。$p\equiv23\bmod24,e_2=0$ 给另一实际分量的二十七商。保留原整三处零、二处五位消失、普通类与倒置类的差别；没有把自动镜像三类当最高位条件，原正 Robert 项仍待。
