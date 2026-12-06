@@ -49,3 +49,34 @@ At the twelfth iterate the maximum training path deficit decreased from $1.17150
 Run 47714503897, job 146287529152, saved the complete changed field, routes and two physical realizations in artifact 16013949111, 113453364 bytes, SHA-256 `f7b7660b81e62bd061f2f7b85b6571cf64187882ca7bef29db53d4e363e24b60`.
 
 [True angular-path loads, convexity branch and both physical fields](../scripts/r940_change_one_whole_terminal_radial_field_to_restore_geodesic_angular_distances_under_the_convex_branch_of_the_actual_stadium_cap.py)
+
+## An initial material chain gives an unconditional terminal polar radius below $4.02$
+
+This estimate applies to an arbitrary terminal embedding with the prescribed hard waist and relative metric tolerance $10^{-6}$. The true spatial position of the polar material point is unknown. The derivation uses the proved initial reach $.955$ and the definition of the actual strongcut cap. It requires no selected terminal scalar, upper-cap pose or radial support.
+
+Write $R=.996$, $B=3.72$, $h=B+R=4.716$, $b=1+22/65=87/65$, $t=3.692$ and $z_*=.211$. The initial reference has the following material points, given here in world coordinates:
+$$
+p_\pm=(0,0,\pm b),\quad
+Q_\pm=(0,1.34,\pm b),\quad
+T_\pm=(0,t,\pm b),\quad
+D_\pm=(0,h,\pm z_*),\quad P=(0,h,0).
+$$
+The first two $p$ are antipodal waist labels. The segments $Q_\pm T_\pm$ and $D_\pm P$ are straight pieces of the actual initial surface. To check the first claim on the underlying core, take $x=0,\ z=\pm(b-R)$. The stadium gauge equals one, the second cylindrical gauge is at most $t^2/B^2<1-10^{-5}$, and the planar cutting functional is at most $(t+.2(b-R))/3.77<1-.002$. The $R$-offset therefore moves only the $z$ coordinate. For the second segment use core $x=0,\ y=B,\ |z|\le z_*$. The cylindrical gauge now equals one, while $z_*^2/(b-R)^2<1-10^{-5}$ and $(B+.2z_*)/3.77<1-.002$. Its offset moves only the $y$ coordinate. Both pieces lie outside the smoothing transitions with strict slack.
+
+For a submanifold of reach at least $r_0$, endpoints with Euclidean chord $d<2r_0$ have complete intrinsic distance at most $2r_0\arcsin(d/(2r_0))$. Apply this with $r_0=.955$ to $p_\pm Q_\pm$ and $T_\pm D_\pm$. Their intrinsic distances are strictly less than $1.4853$ and $1.763$, respectively. These estimates use only chains in the complete material sphere. They hold even if the shortest curve leaves the upper cap. In particular
+$$
+d_{g_0}(p_\pm,P)<1.4853+(3.692-1.34)+1.763+.211=5.8113.
+$$
+All numbers in this inequality admit rational checks. Writing $c=1.91$, the increasing sine on this interval satisfies $\sin x\ge x-x^3/6+x^5/120-x^7/5040$. Substituting $x=1.4853/c$ and $1.763/c$ gives $c\sin(1.4853/c)>1.34$ and
+$$
+[c\sin(1.763/c)]^2>(4.716-3.692)^2+(87/65-.211)^2 .
+$$
+
+At the terminal time the same material waist points are true spatial opposites $H$ and $-H$ about the original waist center. The arclength shift $.32$ preserves the half-period central inversion. Before the shift the weak initial axis has terminal axial radius $b+.95(A-b)$, with $A=1+22\prod_{j=2,4,\dots,64}j/(j+1)$. The axial derivative at the extremum vanishes and the waist curvature is at most one. The axial loss under the shift is at most $.32^2/2$, hence $|H|>4.2022$. If $Y$ is the terminal position of $P$, both distances $|Y\pm H|$ are at most $5.8113\sqrt{1000001/999999}$. Adding their squares proves
+$$
+|Y|^2<5.8113^2\frac{1000001}{999999}-4.2022^2<4.02^2.
+$$
+
+The reported polar radii of the narrow, wide, nested and path-adjusted scalar fields are $5.2824333$, $5.4069535$, $5.2651554$ and $4.4522552$. Any exact field prescribing one of these values requires a change of at least $1.26243$, $1.38695$, $1.24515$ or $.43225$, respectively, just at the pole. The original upper-placement scalar at $3.0627556$ passes this particular bound. A general completion can change the whole positive cap and its polar radius.
+
+[The original capped body and all active smoothing branches](../scripts/r940_evaluate_the_complete_asymmetric_plane_cut_stadium_caps_with_physical_six_jets_and_two_regular_material_charts.py)
