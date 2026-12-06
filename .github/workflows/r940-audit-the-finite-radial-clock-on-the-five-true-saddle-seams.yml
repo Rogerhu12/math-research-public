@@ -1,0 +1,56 @@
+name: Audit a finite radial clock on all five true transverse saddle seams
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-audit-the-finite-radial-clock-on-the-five-true-saddle-seams.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  upper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the actual finite material surface without repeating its characteristic solve
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3dde1ea2a0770d9510b067a9e36a655c42a4e5ee/topics/visible-flex-new-mechanism/scripts/r940_build_the_complete_inward_core_as_a_true_graph_and_round_its_actual_saddle_rim_before_fitting_the_whole_ball_conditions.py" -o r940_build_the_complete_inward_core_as_a_true_graph_and_round_its_actual_saddle_rim_before_fitting_the_whole_ball_conditions.py
+          test "$(git hash-object r940_build_the_complete_inward_core_as_a_true_graph_and_round_its_actual_saddle_rim_before_fitting_the_whole_ball_conditions.py)" = "43676d135239855d535a1c0d4c39c62ad83486bf"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3dde1ea2a0770d9510b067a9e36a655c42a4e5ee/topics/visible-flex-new-mechanism/scripts/r940_integrate_one_c2_material_face_from_each_of_four_actual_saddle_fields_and_bound_its_full_metric_and_normal_tube.py" -o r940_integrate_one_c2_material_face_from_each_of_four_actual_saddle_fields_and_bound_its_full_metric_and_normal_tube.py
+          test "$(git hash-object r940_integrate_one_c2_material_face_from_each_of_four_actual_saddle_fields_and_bound_its_full_metric_and_normal_tube.py)" = "f747ec515dde47e3965166caff17ac374d49e0c8"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3dde1ea2a0770d9510b067a9e36a655c42a4e5ee/topics/visible-flex-new-mechanism/scripts/r940_develop_four_smooth_characteristic_crescents_on_the_actual_widened_lid_saddle_and_export_their_nonanalytic_material_rim.py" -o r940_develop_four_smooth_characteristic_crescents_on_the_actual_widened_lid_saddle_and_export_their_nonanalytic_material_rim.py
+          test "$(git hash-object r940_develop_four_smooth_characteristic_crescents_on_the_actual_widened_lid_saddle_and_export_their_nonanalytic_material_rim.py)" = "32adae99541db4218810d1fc4ff638b5197f8aa3"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3dde1ea2a0770d9510b067a9e36a655c42a4e5ee/topics/visible-flex-new-mechanism/scripts/r940_develop_the_actual_fixed_metric_characteristic_crescent_and_export_all_six_traces_of_its_new_free_material_rim.py" -o r940_develop_the_actual_fixed_metric_characteristic_crescent_and_export_all_six_traces_of_its_new_free_material_rim.py
+          test "$(git hash-object r940_develop_the_actual_fixed_metric_characteristic_crescent_and_export_all_six_traces_of_its_new_free_material_rim.py)" = "f62b14b65d90cedde2a7745ed21a88250ba0bec2"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3dde1ea2a0770d9510b067a9e36a655c42a4e5ee/topics/visible-flex-new-mechanism/scripts/r940_develop_a_new_finite_width_upper_Enneper_ribbon_from_the_actual_nonanalytic_face_and_solve_all_three_metric_entries_with_a_moving_reference.py" -o ribbon.py
+          test "$(git hash-object ribbon.py)" = "100fa5651d2cfab36fe1f36ef26973d370bd4cd1"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/bb8e6ec834ade29c65ecda59740a97cb810c5601/topics/visible-flex-new-mechanism/scripts/r940_put_the_four_physical_core_patches_the_arclength_neck_and_the_true_saddle_in_a_single_oriented_material_collar.py" -o sewn_native.py
+          test "$(git hash-object sewn_native.py)" = "2c57e5119b5431bc30e46a638c9e079d748a4105"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/bb8e6ec834ade29c65ecda59740a97cb810c5601/topics/visible-flex-new-mechanism/scripts/r940_smooth_every_one_sided_seam_of_the_good_enneper_lobe_by_two_radial_primitives_and_compare_five_complete_rolling_spheres.py" -o sew.py
+          test "$(git hash-object sew.py)" = "1d097b08d57a34f2c234f6e876ade1ee910f892b"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/bb8e6ec834ade29c65ecda59740a97cb810c5601/topics/visible-flex-new-mechanism/computations/20261206-a-raised-radial-core-two-normal-fans-and-one-whole-vertical-curtain.json" -o core.json
+          test "$(git hash-object core.json)" = "ae0da66be45ad95c9b4bed389268fc8812b9b258"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/bb8e6ec834ade29c65ecda59740a97cb810c5601/topics/visible-flex-new-mechanism/scripts/r940_build_a_raised_radial_core_with_two_actual_normal_fans_and_a_complete_vertical_curtain.py" -o r940_build_a_raised_radial_core_with_two_actual_normal_fans_and_a_complete_vertical_curtain.py
+          test "$(git hash-object r940_build_a_raised_radial_core_with_two_actual_normal_fans_and_a_complete_vertical_curtain.py)" = "aa609acad4012273d0f9cdd6fbc66858bd0b6a35"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/c5739b9381c23c95924d5bb2dbb0dbb22f5d9bfd/topics/visible-flex-new-mechanism/scripts/r940_register_the_true_two_sided_thin_lid_surface_at_every_bearing_by_implicit_transverse_lines_before_smoothing_its_physical_normal_displacement.py" -o implicit.py
+          test "$(git hash-object implicit.py)" = "c6efb1d39031cf4c628aaf5891d5eab800f67254"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/5b69236f872f5f8497c5d1c92bd3f65e4b7215a6/topics/visible-flex-new-mechanism/scripts/r940_integrate_the_true_cartesian_acceleration_difference_of_the_two_implicitly_registered_core_patches_without_dividing_their_position_error_by_the_seam_width.py" -o acceleration.py
+          test "$(git hash-object acceleration.py)" = "41dbc95d07879d63294fc6eda70e17196b41c2ac"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/7b16700b83988aa1fcc7c2faedec1f3e25921280/topics/visible-flex-new-mechanism/scripts/r940_sew_two_actual_transverse_surface_graphs_by_a_single_closed_form_radial_clock_and_their_original_six_cartesian_jets.py" -o clock.py
+          test "$(git hash-object clock.py)" = "5f322a23193ef47243f8a780b49644603edead5f"
+          python -m py_compile *.py
+          python -m pip install --disable-pip-version-check numpy scipy python-flint
+      - name: Test the five new physical seams at their actual positive transverse roots
+        run: python -u clock.py core.json result
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: finite-radial-clock-seams-on-the-complete-thin-lid
+          path: result
+          retention-days: 45
