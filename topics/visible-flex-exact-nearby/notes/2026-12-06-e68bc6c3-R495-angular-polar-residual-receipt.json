@@ -1,0 +1,140 @@
+{
+  "status": "Directed prices on the final physical metric. The time core and angular primitive terms act on different specified norms; the full collar angular mean is charged separately.",
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "eta": 0.000004061398403453756,
+  "lambdaMetric": 6.581255954053919e-7,
+  "rows": [
+    {
+      "side": "south",
+      "core": ".001",
+      "length": ".04",
+      "leaves": 37614,
+      "minOuterK": 0.00018875593862877326,
+      "inverseCurvatureIntegralUpper": 2.309043156416266,
+      "timeCoreUpper": 0.00015112108179031136,
+      "weightedAngularPrimitiveFactor": 2.1489733159889477,
+      "unweightedAngularPrimitiveFactor": 9.617788609076205
+    },
+    {
+      "side": "south",
+      "core": ".002",
+      "length": ".04",
+      "leaves": 37614,
+      "minOuterK": 0.00018875593862877326,
+      "inverseCurvatureIntegralUpper": 2.2752882340515828,
+      "timeCoreUpper": 0.00032434699169053713,
+      "weightedAngularPrimitiveFactor": 2.133208022698013,
+      "unweightedAngularPrimitiveFactor": 9.547230609540266
+    },
+    {
+      "side": "south",
+      "core": ".004",
+      "length": ".04",
+      "leaves": 37614,
+      "minOuterK": 0.00018875593862877326,
+      "inverseCurvatureIntegralUpper": 2.2417439002420365,
+      "timeCoreUpper": 0.0007125630075584979,
+      "weightedAngularPrimitiveFactor": 2.1174248039739387,
+      "unweightedAngularPrimitiveFactor": 9.47659238424006
+    },
+    {
+      "side": "south",
+      "core": ".008",
+      "length": ".04",
+      "leaves": 37614,
+      "minOuterK": 0.00018875593862877326,
+      "inverseCurvatureIntegralUpper": 2.2068295106090767,
+      "timeCoreUpper": 0.0016131689549999633,
+      "weightedAngularPrimitiveFactor": 2.1008710148931455,
+      "unweightedAngularPrimitiveFactor": 9.402505450319692
+    },
+    {
+      "side": "south",
+      "core": ".0125",
+      "length": ".04",
+      "leaves": 37614,
+      "minOuterK": 0.00018875593862877326,
+      "inverseCurvatureIntegralUpper": 0.49260940415606147,
+      "timeCoreUpper": 0.002779635403568667,
+      "weightedAngularPrimitiveFactor": 0.9925818899779116,
+      "unweightedAngularPrimitiveFactor": 4.442327284371915
+    },
+    {
+      "side": "south",
+      "core": ".025",
+      "length": ".04",
+      "leaves": 37614,
+      "minOuterK": 0.00018875593862877326,
+      "inverseCurvatureIntegralUpper": 0.016267362692941836,
+      "timeCoreUpper": 0.006796190624291905,
+      "weightedAngularPrimitiveFactor": 0.18037384895234584,
+      "unweightedAngularPrimitiveFactor": 0.8072680739782747
+    },
+    {
+      "side": "north",
+      "core": ".001",
+      "length": ".04",
+      "leaves": 1526,
+      "minOuterK": 0.0024415871301399837,
+      "inverseCurvatureIntegralUpper": 1.4398399941399833,
+      "timeCoreUpper": 0.00015181983622048422,
+      "weightedAngularPrimitiveFactor": 1.6969619878712567,
+      "unweightedAngularPrimitiveFactor": 13.039127525658133
+    },
+    {
+      "side": "north",
+      "core": ".002",
+      "length": ".04",
+      "leaves": 1526,
+      "minOuterK": 0.0024415871301399837,
+      "inverseCurvatureIntegralUpper": 1.2765503398601559,
+      "timeCoreUpper": 0.0003273378907264578,
+      "weightedAngularPrimitiveFactor": 1.5978425077961569,
+      "unweightedAngularPrimitiveFactor": 12.277512621957525
+    },
+    {
+      "side": "north",
+      "core": ".004",
+      "length": ".04",
+      "leaves": 1526,
+      "minOuterK": 0.0024415871301399837,
+      "inverseCurvatureIntegralUpper": 1.1768610946810218,
+      "timeCoreUpper": 0.0007256320898831111,
+      "weightedAngularPrimitiveFactor": 1.5341845356286328,
+      "unweightedAngularPrimitiveFactor": 11.788377082652731
+    },
+    {
+      "side": "north",
+      "core": ".008",
+      "length": ".04",
+      "leaves": 1526,
+      "minOuterK": 0.0024415871301399837,
+      "inverseCurvatureIntegralUpper": 1.045551400580989,
+      "timeCoreUpper": 0.001671476887267839,
+      "weightedAngularPrimitiveFactor": 1.446064590937064,
+      "unweightedAngularPrimitiveFactor": 11.11128048025407
+    },
+    {
+      "side": "north",
+      "core": ".0125",
+      "length": ".04",
+      "leaves": 1526,
+      "minOuterK": 0.0024415871301399837,
+      "inverseCurvatureIntegralUpper": 0.9327333595258072,
+      "timeCoreUpper": 0.002940863257261784,
+      "weightedAngularPrimitiveFactor": 1.36582089567103,
+      "unweightedAngularPrimitiveFactor": 10.494703454261638
+    },
+    {
+      "side": "north",
+      "core": ".025",
+      "length": ".04",
+      "leaves": 1526,
+      "minOuterK": 0.0024415871301399837,
+      "inverseCurvatureIntegralUpper": 0.5534934967603937,
+      "timeCoreUpper": 0.007518526471449023,
+      "weightedAngularPrimitiveFactor": 1.0521344940266846,
+      "unweightedAngularPrimitiveFactor": 8.084397847336193
+    }
+  ]
+}
