@@ -77,7 +77,8 @@ with gzip.open(trial) as stream:
     del shape, blob
 baseline = last_obj(node(high / "baseline-weight.mjs", trial, trial_sha))
 Y = readjson(rows / "material-y.json")
-end = len(Y) - 1
+max_end = len(Y) - 1
+prior = readjson(here / "first-failed-collars.json")
 if not (.08 < Y[-1] < .083 and W[0] < Y[-1] < W[-1]):
     raise ValueError("missing common physical root overlap")
 
@@ -85,6 +86,10 @@ if not (.08 < Y[-1] < .083 and W[0] < Y[-1] < W[-1]):
 def one_half(half):
     center = (4 * segment + 2 * half + 1) / 128
     endpoints = [center - 1 / 128, center, center + 1 / 128]
+    old = next((r for r in prior if (r["side"],r["segment"],r["half"]) == (side,segment,half)), None)
+    end = old["newLastRootRow"] if old else max_end
+    if not (0 < end <= max_end and .06 < Y[end] < .083):
+        raise ValueError("second physical root ring")
     tmp = work / f"half-{half}"
     tmp.mkdir(exist_ok=True)
     result = {"side": side, "segment": segment, "half": half, "geometryKnots": endpoints,
@@ -97,7 +102,17 @@ def one_half(half):
         result["rootGeometry"] = digest(rg)
         result["annularGeometry"] = digest(ag)
         failures = []
-        for radius in ("1.31", "1.29", "1.33", "1.27"):
+        radii = ("1.31", "1.29", "1.33", "1.27")
+        if old:
+            for key in ("geometryKnots","selection","trial","rootGeometry","annularGeometry","baseline","rim"):
+                if result[key] != old[key]:
+                    raise ValueError("archived polar input changed: "+key)
+            if int(old["polar"]["upperGap"]) <= 0 or int(old["polar"]["lowerGap"]) >= 0:
+                raise ValueError("archived polar signs")
+            result["polar"] = old["polar"]
+            result["polarSourceJob"] = old["job"]
+            radii = ()
+        for radius in radii:
             try:
                 result["polar"] = last_obj(node(here / "polar.mjs", trial, ag, extra={"R422_POLAR_RADIUS": radius}))
                 break
@@ -109,13 +124,13 @@ def one_half(half):
         def root(sg):
             out = node(high / "side-wide-check.mjs", rows, rg, sg, end, 4096, 40, 32)
             last = [json.loads(l[4:]) for l in out.splitlines() if l.startswith("row ")][-1]
-            if last[0] != end or last[1] != Y[-1] or last[2]["F"] <= 0:
+            if last[0] != end or last[1] != Y[end] or last[2]["F"] <= 0:
                 raise ValueError("incomplete root collar")
             return last
 
         result["rootEnds"] = parallel(root, (-1, 1))
         cf = tmp / "circles.json"
-        result["overlap"] = last_obj(node(here / "overlap.mjs", trial, rows, ag))
+        result["overlap"] = last_obj(node(here / "overlap.mjs", trial, rows, ag, extra={"R422_LAST_ROOT_ROW": str(end)}))
         dump(cf, result["overlap"])
 
         def scalar(sg):
