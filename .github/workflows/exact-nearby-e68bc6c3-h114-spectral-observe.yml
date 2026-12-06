@@ -1,0 +1,88 @@
+name: Exact nearby new h114 complete residual observations
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/exact-nearby-e68bc6c3-h114-spectral-observe.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  metric:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-exact-annulus.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-scale86-polar-core.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-h114-spectral-certificate.mjs
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.22.3"
+      - name: Build only the trajectory for the new residual observer
+        run: node topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-h114-spectral-certificate.mjs models "$RUNNER_TEMP/h114-metric.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: h114-new-metric-models
+          path: ${{ runner.temp }}/h114-metric.json
+          if-no-files-found: ignore
+          retention-days: 1
+  observe:
+    needs: metric
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        tag: [full, half, w]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-exact-annulus.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-scale86-polar-core.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-h114-spectral-certificate.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-h114-spectral-full-trial.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-h114-spectral-half-trial.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.22.3"
+      - uses: actions/download-artifact@v4
+        with:
+          name: h114-new-metric-models
+          path: ${{ runner.temp }}/h114-model
+      - name: Enclose every angular residual coefficient on the entire disk
+        env:
+          TAG: ${{ matrix.tag }}
+        run: |
+          python - <<'PY'
+          import os,pathlib,subprocess,json,hashlib
+          root=pathlib.Path(os.environ["RUNNER_TEMP"])
+          model=root/"h114-model"/"h114-metric.json"
+          print("MODEL_SHA256 "+hashlib.sha256(model.read_bytes()).hexdigest(),flush=True)
+          tag=os.environ["TAG"]
+          script="topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-h114-spectral-certificate.mjs"
+          for first,last in [(0,256),(256,512),(512,768),(768,1014),(1014,1093)]:
+              out=root/("h114-"+tag+"-"+str(first)+".json")
+              subprocess.run(["node",script,"observe",str(model),tag,str(first),str(last),str(out)],check=True)
+              print("H114_BAND "+out.read_text(),flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: h114-new-observations-${{ matrix.tag }}
+          path: ${{ runner.temp }}/h114-${{ matrix.tag }}-*.json
+          if-no-files-found: ignore
+          retention-days: 1
