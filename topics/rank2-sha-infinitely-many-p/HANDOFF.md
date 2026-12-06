@@ -42,9 +42,11 @@ R1191–R1194 的四源Mehler、真实双log Eisenstein范壳、第一wild RMS�
 
 - [R1199](results/R1199-two-fixed-rank-one-probes-in-the-original-old-plane.md)：E289/E83521一次项逐q等价点约化，联合Kummer给每大p两独立q并张满原17平面；2处完整三线性Hom零，尚无到原二阶的合法乘法。
 
+- [R1200](results/R1200-the-two-original-convolutions-cannot-cancel.md)：M1=0⇔原X=Y=0；X+Y真转置平方∼M1M3。秩零两邻四种零模式可独立Cheb实现，三次旧右单位仍不付平凡旧M1。
+
 ## 当前接续
 
-R1198已成功推fe6e25cd；R1200原X/Y无抵消、R1201真E289全JL及反对称斜率均已根审待逐条推。arithmetic继续完整Y的变动Kummer类在指定q₂剩余，projective继续原中心的两谐和theta系数，global转Gaussian q5实际旧框及其他CM标记。根新增核HV权一文献，原q+1环类与Shimura q−1须区分。公开持久工作副本已恢复，继续按条推送。
+R1198/R1199已推；R1201完整E289树、R1202/1203真两范壳与p+1系数、R1204完整Y密度一全局赋值、R1205全原导数固定权二收敛均已根审，依次独立推送。arithmetic继续同一移动B_{3q₁q₂}表示的四真实周期及旧标记；projective继续原标量对应的真等权CM切向；global推进E24/E−3低阶旧标签有限族并核Gaussian原V₅。共享卷写满导致R1200重基中断，原完整稿及提交保留，改用可用接口发布并持续恢复实际pull。
 
 ## 公共计算回执
 
@@ -69,6 +71,6 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 根及题README完整已读；每小时至少实际pull，每次比较两README，有变只读差异并立即执行。每条结论即推，非快进立即pull/rebase再推，不force；不改根LOG；凭据仅命令行。显式Astra/ultra子代理，专职global。单md≤100KB，HANDOFF≤10KB，open尽量≤30KB。断连仍推导、保存稿和退避恢复；API不冒充实际pull。
 
-- 公开最后成功实际 pull：2026-12-06 02:17:00 UTC，读到 c5898612087f32cd429368cdc4034b734f907062；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
-- 私库最后确证实际pull：2026-12-06 02:06:00 UTC回收成功回执，6a5c33a388b1d983e8590c3c812dd379ed8dfc83；根README blob仍 f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。
-- 本次API根/题规则核验：2026-12-06 01:54:08 UTC，读到5ede273b08b93abe4e52001091b4d3f04ed0b5d0，hash仍同上。
+- 公开最后成功实际 pull：2026-12-06 02:32:27 UTC回收成功回执，读到9f25423d2b1a6d30ca2481c685d614ca9b4dfb39；根/题README diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。后续非快进已立即再次pull/rebase，因共享卷写满中断；c7a252f1297576106513a954792df5888a56d1b2所取两README仍同。
+- 私库最后确证实际pull：2026-12-06 02:20:03 UTC回收成功回执，bad2f9918ce4688b1e25e51727c85de602abd8a6；根README blob仍 f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。
+- 本次API根/题规则核验：2026-12-06 02:35:14 UTC，读到c7b2cf203ed84707f4c6d55d2f0e7b7ad30460e7，hash仍同上。

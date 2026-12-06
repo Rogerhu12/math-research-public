@@ -182,3 +182,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1199 后的原门
 
 [两条固定秩一探针在原旧二维空间张满](results/R1199-two-fixed-rank-one-probes-in-the-original-old-plane.md) 已登记。真实单惰素probe已不需小q筛或预设复非零，但仍须将同一原双惰素卷积X或Y接到这两次检测。旧2处完整Hom零排除直接三乘积；换测试向量不消除此障碍。
+
+
+## R1200 后的原门
+
+[原两完整卷积不能相消与秩零邻的独立检测](results/R1200-the-two-original-convolutions-cannot-cancel.md) 已登记。原X与Y之间的抵消已排除，各完整卷积内部非零仍缺。M3/M5的独立控制仅支付三次旧右线；四条目Waldsp关系容许原M1=0且矩阵可逆，不能把非零旧矩阵或异端j奇乘积当原entry。

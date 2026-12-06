@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1200（已证明）**　[原两完整卷积不能相消与秩零邻的独立检测](results/R1200-the-two-original-convolutions-cannot-cancel.md)。同一原双惰素上M1=0恰X=Y=0；真实三次旧右线的转置给X+Y，其Waldsp平方为固定单位乘M1M3。任一固定q1后，真实q2能独立控制M3/M5四种零模式；两者非零给原E17的三次旧二阶单位，未换成平凡旧输入。
+
 - **R1199（已证明）**　[两条固定秩一探针在原旧二维空间张满](results/R1199-two-fixed-rank-one-probes-in-the-original-old-plane.md)。固定E289与E83521的真单惰素一次项，逐q等价其固定有理点在Fq/p非零；对每个充分大p两类真实Chebotarev素数给对角检测，原17旧二维空间被张满。2处完整三线性Hom为零，禁止直接点乘冒充原二阶。
 
 - **R1198（已证明）**　[两原测度的固定幺正树值与准确中心权](results/R1198-the-fixed-unitary-tree-values-of-the-two-original-measures.md)。原双源管M_j(t)经π^j归一为同一固定有限Eisenstein数集W_j(t)，C=2⁴3⁴717同时清分母。原p²交叉谱、中心Z_g=ε/δΣ[j_g(t)]c W₂(t)、全树递推及Fermat商首位均精确，所有原相位和primitive/imprimitive层保留。
