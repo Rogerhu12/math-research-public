@@ -1,0 +1,53 @@
+name: Check the full registered hard arcs before optimizing a pose and its pole field
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-check-registered-bearing-paths-before-marked-pose-and-closed-pole-fields.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: inward-critical-collar-closed-elbow-mode-equations
+          run-id: 47600748594
+          github-token: ${{ github.token }}
+          path: first
+      - uses: actions/download-artifact@v4
+        with:
+          name: inclined-eccentric-handles-and-actual-marked-correspondences
+          run-id: 47603008761
+          github-token: ${{ github.token }}
+          path: second
+      - name: Restore the actual donor, path and marked-pose definitions
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/ea7f808d6d117df6cac70e1ea7c794b946fdafd7/topics/visible-flex-new-mechanism/scripts/r940_match_the_inward_critical_slope_collar_across_a_real_nonaxisymmetric_elbow_to_the_regular_modes_of_a_complete_curved_nose.py" -o closed.py
+          test "$(git hash-object closed.py)" = "0088903a68cda17e313c760048a7acd26468bf70"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/a0488c5a3c86ffac5bce8230785924a73183bad9/topics/visible-flex-new-mechanism/scripts/r940_select_a_physically_inclined_end_of_a_closed_eccentric_elbow_against_registered_paths_and_the_joint_whole_tube_moment.py" -o inclined.py
+          test "$(git hash-object inclined.py)" = "c59095b7914081b277f834d88670938f6fa7dcf9"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/83d1f9796d9f5fe1773098f20562eee9e74bd4d1/topics/visible-flex-new-mechanism/scripts/r940_resolve_the_full_registered_hard_mark_width_only_after_every_saved_inward_collar_path_has_passed.py" -o marks.py
+          test "$(git hash-object marks.py)" = "6d8020238a2d5d4e7e6510f178224dcb5b0a373a"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/487f5055d71c9f90c2651f72b96a12206f556040/topics/visible-flex-new-mechanism/computations/maximal-hard-mark-weights-on-the-surviving-registered-inward-collar-paths-20261206.json" -o inputs.json
+          test "$(git hash-object inputs.json)" = "d6fe071429a3228abfa74d5e78a1f39b3b8d1389"
+          python -m py_compile closed.py inclined.py marks.py
+          python -m pip install --disable-pip-version-check numpy scipy
+      - name: Read the two completed screens, then solve only passing marked cases
+        run: python -u marks.py inputs.json first second audit
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-bearing-paths-complete-hard-mark-weights-and-conditional-pole-fields
+          path: audit
+          if-no-files-found: warn
+          retention-days: 45
