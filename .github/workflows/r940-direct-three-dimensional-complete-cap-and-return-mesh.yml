@@ -1,0 +1,54 @@
+name: Deform actual Cartesian coordinates of the whole return and cap on two material meshes
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-two-three-dimensional-starts-for-an-entire-unknown-stadium-cap-and-return-on-its-true-frozen-metric.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  constraints:
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: [harmonic, physical]
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore both retained physical distance graphs and the matrix constraints
+        run: |
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16015972572/zip" > graphs.zip
+          echo '6d7d62f5574260f5aa7fff41a4f4ce5317a711d611907fc26dd2c70299e8d6f1  graphs.zip' | sha256sum -c -
+          unzip -oq graphs.zip 'true-blw-upper-paths-*.npz' -d graphs
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/29eac761ce9d3ad3de669d8eb60b34ebede053f2" -o mesh.py
+          test "$(git hash-object mesh.py)" = '29eac761ce9d3ad3de669d8eb60b34ebede053f2'
+          python -m pip -q install numpy scipy triangle matplotlib
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16005963481/zip" > initial.zip
+          echo '375ef4fad14dd9a66f86f5a0e4abb25ed7896f2ba434f9ccce0ef03645c093a4  initial.zip' | sha256sum -c -
+          unzip -oq initial.zip 'd180-phase0-whole-upper.npz' -d reference
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16006328926/zip" > cap.zip
+          echo 'f4121dfde193d07f8b7a8968ea63a148ec8083c1cf410d085402f28c5a37b5a7  cap.zip' | sha256sum -c -
+          unzip -oq cap.zip 'cut-cap-0-*.npz' -d cap
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16010181373/zip" > belt.zip
+          echo '63075a3a5043b8682c19859dd368388329a0c5b33857de10910e161cc896aef3  belt.zip' | sha256sum -c -
+          unzip -p belt.zip 'd180-phase4-negative-belt.npz' > actual-hard.npz
+      - name: Restore the actual old world field for comparison on the same material points
+        run: |
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16011977451/zip" > initial-world.zip
+          echo '465ecb0702e3ad386af58d2a6f08df0d1018868be8483aca7e6c8cb116ca5bab  initial-world.zip' | sha256sum -c -
+          unzip -p initial-world.zip 'harmonic-world-macro0p95-1.npz' > retained-world.npz
+          mkdir -p scalars
+          mv retained-world.npz scalars/original.npz
+      - name: Solve the Cartesian mesh and compare all four original material charts
+        run: python mesh.py --seed ${{ matrix.seed }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rank-three-fixed-metric-cap-return-and-pole-${{ matrix.seed }}
+          path: out/
+          if-no-files-found: warn
