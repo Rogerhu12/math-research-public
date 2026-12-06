@@ -130,3 +130,20 @@ Recover the stored true central sleeve, broaden its restoration of the nondevelo
 The original failure to save the first complete field was repaired by checkpointing both source layouts before fitting. The terminal fit used three hard-point-clamped 60-dimensional spatial subspaces constructed from the actual violating rays. Accepted amplitudes were \(1,1/2,1\). The independent binormal residual moved from 1.802949 to 1.805499 and the scalar meridian residual from 1.164350 to .726471. Maximum marker drift was \(8.30\,10^{-18}\) and the independent local direction check was below \(1.72\,10^{-8}\). The terminal common metric and tube therefore remain open, and this calculation supplies no time interpolation.
 
 Source b714b440738e8a3ded841f4455fe29727ccd9126, run 47628807360, job 146016317335, stores the coefficients, material grids, original two-jets, trial two-jets and independent full geometry in Actions artifact 15979002121 of 5354672 bytes, SHA256 2645fdd691e3671476f179f8b0f9d4089f893543c86197c999dd612b1cacdd8d. The terminal source and acceptance layouts had both been written after 0.88 process seconds.
+
+
+## Actual spatial median deformation of every terminal latitude
+
+Fit one proper terminal nose rotation about the prescribed two-point line to the original terminal positions and tangents, restricted to the [necessary free-cap window](R940-the-entire-free-quartically-flat-nose-and-its-two-motion-witnesses-obey-one-intrinsic-pole-frame-budget.md). Its angle is \(-.103540146105\) radians. On the open polar disk use that proper placement itself. Both prescribed marks are on its rotation axis. On each remaining complete latitude add a free vector field to the actual angular tangent of the restored terminal body, choose its geometric median, normalize the tangent and integrate from the prescribed moving angular origin. The correction uses 24 three-dimensional Fourier and radial directions supported on the two sides of the central sleeve. Every actual trial therefore changes the spatial sections while preserving their prescribed material angular speed in the continuously defined model.
+
+The fit differentiated the median, both radial derivatives of the median and the complete spatial two-jet. At the checked material row an independent difference along a full 24-component direction agreed to \(3.83\,10^{-10}\). It also differentiated the full two-sided principal-curvature and ordered moving ball-center residuals. All three accepted steps used their full amplitude. The true angular closure residual on the independent layout was \(1.11\,10^{-13}\). Replayed nose-mark errors were \(3.45\,10^{-13}\) and \(7.70\,10^{-16}\).
+
+| Terminal layout | Final angular relative error | Initial median metric error | After three metric and curvature steps | Final maximum absolute curvature | Final penetration \(1-d/r\) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Work, 96 angles in the primitive | \(3.30\,10^{-8}\) | 1.855147 | 1.025368 | 9.572571 | .969273 |
+| Acceptance, 128 angles | \(2.60\,10^{-10}\) | 1.831928 | 1.090925 | 14.510133 | .982076 |
+| Independent, 192 angles | \(6.00\,10^{-15}\) | 1.855488 | 1.105278 | 14.997238 | .992313 |
+
+The actual position and its two derivatives were saved on all three layouts before and after these steps. The fine metric peak still exceeds the pre-median terminal value .938466. The large principal curvature and ball penetration violate the requested tube on this terminal field. The construction establishes the prescribed angular metric, leaving the two meridian entries to be solved jointly with geometry.
+
+The true latitude and its derivative kernel is 3f0d3fc7b1cebfb47bfbe14df27c69bad168d29b. The physical solve is 5bc4b98273fbd9582f62d7ccaed593529f136f2c. Run 47629261655, job 146017757873, returned Actions artifact 15979201038 of 4203881 bytes, SHA256 184b8844d23d7125f3d97366cbfb6f63d5da0d479769288630c49148cdf847e2.
