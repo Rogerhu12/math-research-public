@@ -1,0 +1,62 @@
+name: Verify every continuous hard opening on the repaired U sphere
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-conserve-the-complete-curved-disk-openings-of-the-repaired-u-sphere.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  hard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: corrected-u-site-definition-with-the-new-two-cap-rims
+          run-id: 47677098805
+          github-token: ${{ github.token }}
+          path: input
+      - name: Recover both exact generators and bound the complete rectangles
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e" -o body.py
+          test "$(git hash-object body.py)" = 'c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/3c2036d7081c4935fb5ecb7af4033723040e4246" -o axis.py
+          test "$(git hash-object axis.py)" = '3c2036d7081c4935fb5ecb7af4033723040e4246'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/14680244d796aa3575bf9453c4b96877bd6072cb" -o pairs.cpp
+          test "$(git hash-object pairs.cpp)" = '14680244d796aa3575bf9453c4b96877bd6072cb'
+          python -m pip install --quiet numpy scipy python-flint
+          g++ -O3 -std=c++17 pairs.cpp -o verify
+          mkdir -p reports
+          python axis.py "$(find input -name new-u-weights-and-the-physical-rim-supports.npz -print -quit)" "$(find input -name true-rectangular-node-coordinate-grid.npz -print -quit)" raw
+          cp raw/*.json raw/*.npz reports/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-donor-axes-rim-errors-and-all-backing-witnesses
+          path: reports
+          retention-days: 45
+      - name: Close or retain every failing true exterior, radius and diameter pair
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p pairs
+          ./verify 0 raw/old-both-worlds.bin raw/outside.bin pairs/hard-exterior.json
+          ./verify 1 raw/old-both-worlds.bin raw/inside.bin pairs/weight-variance.json
+          ./verify 2 raw/old-both-worlds.bin raw/donor-physical.bin pairs/old-and-donor-size.json
+          ./verify 2 raw/donor-physical.bin raw/donor-mirror.bin pairs/two-donor-size.json
+          ./verify 2 raw/donor-physical.bin raw/donor-physical.bin pairs/same-donor-size.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: directed-integer-pair-checks-at-the-complete-initial-donor-disks
+          path: pairs
+          retention-days: 45
