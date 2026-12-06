@@ -1,0 +1,8 @@
+{
+  "source_commit": "b83e60ddb5b72d0e74691a6183e44fac963d6410",
+  "retained_current_manifest": "results/runs/47685393050/extension-1-a90-M15-saddle-from-the-measured-common-negative-section/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1961,
+  "tracked_directory_before_bytes": 199978397,
+  "registry_sha256": "7997b263df15c38d0681bb05d90c6e0d9ce18d9fcaf343450ccc828e2053695e"
+}

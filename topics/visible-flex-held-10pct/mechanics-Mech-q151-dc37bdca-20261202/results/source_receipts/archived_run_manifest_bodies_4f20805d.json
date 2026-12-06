@@ -8683,6 +8683,14 @@
       "git_blob": "b0aa53a11cc745db8554b6e719e404f69c206da9",
       "source_commit": "1f60b903861f142e1007c53b5ed7b9738b22b830",
       "producer_script": "read_H060_fixed_sync_actual_torque_window_from_110_through_125_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47685393050/extension-1-a30-K81-M13-coupled-fold-from-the-observed-G5-material-source/run.json",
+      "bytes": 1961,
+      "sha256": "82e632c64898a046477aa2d1f0aaf693fcf43d7997a312a2260b910ef7b4655f",
+      "git_blob": "ea84966c295098577ade36e5244b6aaab9e2869a",
+      "source_commit": "b83e60ddb5b72d0e74691a6183e44fac963d6410",
+      "producer_script": "fold_resume_two_measured_original_material_sources_at_the_saved_cursor_4f20805d.py"
     }
   ]
 }
