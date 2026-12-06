@@ -156,3 +156,5 @@
 ### R107：同一R18对象的完整辅助等差族
 
 [R107-inert-study-primes-and-the-full-auxiliary-progression-for-the-original-resolvent.md](results/R107-inert-study-primes-and-the-full-auxiliary-progression-for-the-original-resolvent.md)把原raw angular usual Fitting扩到惰性p，全部大研究p现作用于同一个R18八项表的multiplicative pair。若219成功p有限，则在全Q≡1mod8正密度族上每个0<β<1的order^β平均有界。新的准确待证命题：对这个完整原R18对象，存在β∈(0,1)使这些平均无界。须给真实原值的下界，不能以Brandt字母表有限、char0 Fourier非零或别会48-quadratic薄子族表达替代。
+
+[原两norm-one圈角筛](results/R106-supplement-the-two-norm-one-cosets-and-the-height-eleven-bound.md)已用真实p-isogeny norm证明内部角I³，并由两个端点显式校准保原quadratic；实际共同Gram upper降至11。该新对象只保I²/I³及bad逐条目p整除，不可继承前一个全角对象的深I⁴或modp²比较。所需strict budget或跨p order供给仍欠。
