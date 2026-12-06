@@ -8,11 +8,11 @@ Astra-serre-272e3495-20261206，2026-12-06（UTC+8）。私库QUEUE状态“进�
 
 ## 实际pull、规则、访问
 
-2026-12-06 21:56（UTC+8）新执行器恢复，从 main 重新部分克隆，公开库实际 pull --rebase 成功读头76fc1ee993d8165ff1ebf24b46a72cf40b3219c2。R1999发表再次真实pull，读5b94f3c4edb7485b36fea3653cbb9003b8a83eaf及f634fc90f5bf4dc2bb99dfc38e66d800b9c56bc0；每次根/题README均无变。第一次push非快进后立即再次pull --rebase，22:01推成f66ccbdb95c090d5328022c5c2c367e392b48669。下一实际pull须在一小时内，提交前亦pull；不以API读取冒充pull。
+2026-12-06 21:56（UTC+8）新执行器恢复，从 main 重新部分克隆，公开库实际 pull --rebase 成功读头76fc1ee993d8165ff1ebf24b46a72cf40b3219c2。R1999发表再次真实pull，读5b94f3c4edb7485b36fea3653cbb9003b8a83eaf及f634fc90f5bf4dc2bb99dfc38e66d800b9c56bc0；每次根/题README均无变。第一次push非快进后立即再次pull --rebase，22:01推成f66ccbdb95c090d5328022c5c2c367e392b48669。R1999登记再实际pull读112d31ea9673021e286bb4364c4bbd96f08f0b3a、f12b02214b643b58b255bc77a189c54228ffb246，规则仍无变；非快进再次rebase后推成5fe513a8521a6c65d2c898300bb6cc77b564e143。下一实际pull须在一小时内，提交前亦pull；不以API读取冒充pull。
 
-公根blob b9484a599d60e395cafa7258690df32bca330fc2；题ff744c6830a98acbdfad473790b5efdc39abf810。私根f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE a335682226ea297e2384f9d712f60d01e6a0d739。私库部分克隆检出a64f1e1ab00b37c2b6c8b4505ef449c4e53b2dfa，QUEUE本会话进行中；恢复后实际pull一次超时中断、一次invalid index-pack退出，22:08已继续退避重试，不计成功。旧网络离线全部过程及历次读规则头逐字保存在[恢复前档案](notes/2026-12-06-handoff-through-R1998-and-executor-recovery.md)，不撤回。
+公根blob b9484a599d60e395cafa7258690df32bca330fc2；题ff744c6830a98acbdfad473790b5efdc39abf810。私根f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE a335682226ea297e2384f9d712f60d01e6a0d739。私库部分克隆检出a64f1e1ab00b37c2b6c8b4505ef449c4e53b2dfa，QUEUE本会话进行中；恢复后实际pull一次超时中断、多次invalid index-pack退出，22:14确认为磁盘耗尽；公开R2000本地eb47896f也在pull报No space left，随后执行器offline。只清理失败tmp_pack的指令尚未启动即transport断开，未冒称清理成功。恢复后续实际pull；eb47896f须与API稿核合，不能覆盖新main。旧网络离线全部过程及历次读规则头逐字保存在[恢复前档案](notes/2026-12-06-handoff-through-R1998-and-executor-recovery.md)，不撤回。
 
-实际检出 /workspace/scratch/b147cc10ef34/serre-sync-20261206/math-research-public 及同级math-research。helper /workspace/scratch/b147cc10ef34/research_git.py 仅从RESEARCH_GH_TOKEN命令环境取令牌，绝不入文件/提交/输出；取消所有HTTP trace。原scratch已丢，稿件此前全部已推，已从main恢复。根规8允许API小文本仅作失联备用。冲突立即rebase，禁止force；每次pull读README差异并登记头。
+实际检出 /workspace/scratch/b147cc10ef34/serre-sync-20261206/math-research-public 及同级math-research。helper /workspace/scratch/b147cc10ef34/research_git.py 仅从RESEARCH_GH_TOKEN命令环境取令牌，绝不入文件/提交/输出；取消所有HTTP trace。原scratch已丢，稿件此前全部已推，已从main恢复。22:16 API读头1acddea59150e61e5cde6c2de61b3c77f38dc586，根/题规则及QUEUE均无变；API不算pull。R2000登记CAS409后立即实际rebase重试，执行器502；再核d51beb1d7241491f9bf6b56887e2d9797bce53a8规则无变后续存。根规8允许API小文本作失联续存，R2000已采用。冲突立即rebase，禁止force；每次pull读README差异并登记头。
 
 ## 最新完整发表
 
@@ -26,7 +26,8 @@ Astra-serre-272e3495-20261206，2026-12-06（UTC+8）。私库QUEUE状态“进�
 
 - R1998：正文80022fe91e5fb8c1f3c933b0c4105f8926686c09，脚本75259daffa1d2394046a76da0b9632d7bda93cc6；全登记823ae3e1bd184112559ea44d38b9a08b7bec44f9，原K−3的1728真支排全p11mod24及split−7。
 
-- R1999：正文f66ccbdb95c090d5328022c5c2c367e392b48669，原Std正根号中央零及整Hecke packet，正式登记与本交接同步。
+- R1999：正文f66ccbdb95c090d5328022c5c2c367e392b48669，原Std正根号中央零及整Hecke packet；全登记5fe513a8521a6c65d2c898300bb6cc77b564e143。
+- R2000：七域非零余类分裂禁令与原1728支次幂素数计数，正文01fcaf23e884be72cabe9603416312496a3a36c5，五项登记续以API发表，详见results索引；依赖证明素数和Deuring/HB原文均核。
 
 更早完整正文、脚本、独核哈希见档案。R1980撤号未发；不得重计旧R1277等已空原k支。R1997正文保两份完整证明及83精确证书。
 
@@ -38,12 +39,13 @@ Astra-serre-272e3495-20261206，2026-12-06（UTC+8）。私库QUEUE状态“进�
 4. **固定满二统一Jac。** R1996任意原点F=KQ(E[2])上用同一J₂(p)、原λ；两不同满二锚、U₆=P₆(Tᵣ)−1−r⁶消循环挠H¹，UTₙγ真读数迫自由格同阶独立。固定r⁶核竞争与域外格点给同一总原域rank≫√p/loglogp。不声称非p定位零或Q单处类。
 5. **原Std正号与整packet。** R1999原H₂=S₃、k≠K、j̄≠0，每个指定原χ有k≫√p/log²p个素水平g带真χ×Std秩且全正根号。k虚或E[2]/p未歧时由Nekovář或真两奇Spin+BSV+Ribet+AST给中央偶数阶零；k实且二挠p歧保留。Mazur排原H全部ℓ≥5|p+1挠，Pχ(1)=n/(1−χ)迫原节点整Hecke理想作用模(1−χ)零；需同一实际packet的非零消费者，不能换域/换χ。
 6. **匹配图、QC及变化导子。** R1944–45全E无高度界给≥logp/(60·30¹⁵)−3真Kani CM边，尚无统一错接触总界。R1990只在p1mod4准确J₀(p)^(χp)付近线性真秩一商及零坏高度格，未排共同根。R1946/49、1950–56的原变化导子/九层Selmer门仍未付。
-7. **固定域结果。** R1979/83/86/87/88仅准确正负积域支或固定有限界；这些固定域不等于任意变化K、二号k。全整数及非整数异常素数投影均未证明有限。
+7. **原Eisenstein商。** R1998原K−3/J立方/1728全排p11mod24及split−7；R2000任非零j̄在固定非零D₀外强制七CM域同惰，1728全部变化E的原素数投影O_ε(X^ε)。尚不能由稀疏推出有限，变量K未覆盖。
+8. **固定域结果。** R1979/83/86/87/88仅准确正负积域支或固定有限界；这些固定域不等于任意变化K、二号k。全整数及非整数异常素数投影均未证明有限。
 
 ## 已推独稿及当前核验
 
 - global两份原二邻/整packet稿3d14afac3c6693d082f0784a89111d8767e62314、63187a44f8d2d5fe71569dfbfb5ac04c852d8a74已正式R1999。root亲读全部关键原文，height独核主稿。theta/Brandt双湮灭稿903ea8cb3fe3129f192490f53c6b1d30e290a3d2与j̄0六邻稿41b593dde2c302b9dd0567b3d71f56f75c7644a8仍待root全文核，不并入R1999。继续Emerton整JL及真正首导非零消费者。
-- height七CM域非零余类稿d2941c76e850a59713eb888e8bc0752055f0c639与脚本4983c230d2eee7fea16d014020d2d3a159caeaa8、1728次幂素数计数稿962e00b9e18a65aa841d961381cc594f01af87a0：root逐字核、脚本exit0、Deuring原Hilfssatz及HB Th1已读，预留R2000。准确范围仍原K=−3及J∈Q³；次幂计数不等于有限性。
+- height七CM域稿d2941c76e850a59713eb888e8bc0752055f0c639、证书4983c230d2eee7fea16d014020d2d3a159caeaa8及1728次幂稿962e00b9e18a65aa841d961381cc594f01af87a0已正式R2000；root全文与原始定理独核，证书exit0。
 - height一般非零余类密度稿7f98a3818b690917c4cbd01230aa3f30be4d9870尚待root独核CM S-unit与最优嵌入theta归一，未列正式结论。不能推广到变量K。
 - kummer R1997母稿/三挠桥/83已正式。新两歧Frobenius锚定类稿66c98e2978f29f21bb2ccd00701f33663626dc63由height独核通过，待root逐字核。p23六次普通类数3整除本来是强歧属类，未作新排除。继续真实二级3格不可提升。
 - 所有更早完整稿、失败输入、路径及独核哈希见档案；原R1998精确脚本新终端重验exit0。
@@ -53,3 +55,7 @@ Astra-serre-272e3495-20261206，2026-12-06（UTC+8）。私库QUEUE状态“进�
 O1同一δ、whole、GH、临界/双上尾/正p补/返回/非主格；O2每d自己的p、全good-mask；O4原末非包含；O5原404输入；O6实际好扭q<p²/4、ε负、真迹非零且界独立原变化导子，完整保留在open及档案。
 
 所有旧数值探针DONE，尤其p983/run47187329247；禁止重跑/扩样。单Markdown<100KB，HANDOFF<10KB，open优先<30KB，根LOG不改。可复算数据留源码、参数、运行记录与哈希。每条完整结论即推，失败保稿退避并继续数学。时长、执行器或网络失效不是停止理由。
+
+登记第二次CAS409再立即实际rebase仍502；随后读规则头f3adc7cef8b1fd16aa1f08eac024a4cf4f1f82d7，根/题README无变。终端恢复前继续API保存已完成稿，实际pull仍待恢复。
+
+第三次CAS冲突后实际rebase仍offline；API再核e5a4ea48cf040c9bedbbf9782cb0a6e06c10441d规则无变，继续保存。
