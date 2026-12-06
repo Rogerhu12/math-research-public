@@ -1,0 +1,55 @@
+name: Entire fixed-metric upper caps with spatial auxiliary boundaries
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/run-curved-auxiliary-cap-rims-on-the-same-three-upper-metrics-20261206.txt']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual-cap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_complete_retained_convex_cap_against_room_for_bending_its_entire_auxiliary_boundary.py
+            /topics/visible-flex-new-mechanism/scripts/r940_develop_a_flat_auxiliary_stadium_disk_with_a_quality_selected_convex_upper_mesh_and_scale_invariant_lengths.py
+      - name: Pin the rules, three retained upper geometries, and the unmodified-length solver
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = 54ea7190110fd3437ef032ea4d51363d401ac264
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_solve_the_complete_retained_convex_cap_against_room_for_bending_its_entire_auxiliary_boundary.py)" = 2ac654136062387c86641ede32c893d6ec894598
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_develop_a_flat_auxiliary_stadium_disk_with_a_quality_selected_convex_upper_mesh_and_scale_invariant_lengths.py)" = c3739717f087d9c7f943fdedd71c7c79a55cfce2
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16011631217/zip" > "$RUNNER_TEMP/caps.zip"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16011480555/zip" > "$RUNNER_TEMP/bin.zip"
+          echo "6b41ee8a40fb0b424e7437cab6ab988456d8ffd5a83ee653a0d1f4a0c4c5f3b9  $RUNNER_TEMP/caps.zip" | sha256sum -c -
+          echo "63e550b522bada89604402d0a957156ef2ff33d3272e75dd8a3dfc12a3d0fdf4  $RUNNER_TEMP/bin.zip" | sha256sum -c -
+          unzip -q "$RUNNER_TEMP/caps.zip" '*-source.npz' -d original
+          unzip -jq "$RUNNER_TEMP/bin.zip" '*stadiumconvex' -d "$RUNNER_TEMP"
+          chmod +x "$RUNNER_TEMP/stadiumconvex"
+      - name: Develop new full auxiliary metrics and refine the strongest terminal candidates
+        run: |
+          python3 -m venv "$RUNNER_TEMP/bent"
+          "$RUNNER_TEMP/bent/bin/pip" install --only-binary=:all: numpy==2.5.5 scipy==1.18.1
+          "$RUNNER_TEMP/bent/bin/python" topics/visible-flex-new-mechanism/scripts/r940_solve_the_complete_retained_convex_cap_against_room_for_bending_its_entire_auxiliary_boundary.py --input original --out fields --exe "$RUNNER_TEMP/stadiumconvex"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: every-successful-and-rejected-curved-auxiliary-cap-and-its-material-geometry
+          path: fields/
+          if-no-files-found: error
+          retention-days: 45
