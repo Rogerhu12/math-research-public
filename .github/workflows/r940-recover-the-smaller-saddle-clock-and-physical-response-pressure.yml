@@ -1,0 +1,37 @@
+name: Recover the stored harmonic clock and physical boundary-response pressure
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-recover-the-smaller-saddle-clock-and-physical-response-pressure.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  pressure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: smaller-saddle-two-rim-dirichlet-response
+          run-id: 47646340389
+          github-token: ${{ github.token }}
+          path: response
+      - name: Recover the physical derivative program
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/ba4fed54b7166c29584f6549cffd14ddd71eaf9e/topics/visible-flex-new-mechanism/scripts/r940_recover_conformal_response_stresses_and_the_true_physical_harmonic_clock_from_the_saved_smaller_lobe.py" -o stress.py
+          test "$(git hash-object stress.py)" = "aa2f3c25bc9bace45ff79affcfa3d3fcfc977f5f"
+          python -m pip install --disable-pip-version-check numpy
+      - run: python -u stress.py response pressure
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: smaller-saddle-physical-clock-and-stress
+          path: pressure
+          retention-days: 45
