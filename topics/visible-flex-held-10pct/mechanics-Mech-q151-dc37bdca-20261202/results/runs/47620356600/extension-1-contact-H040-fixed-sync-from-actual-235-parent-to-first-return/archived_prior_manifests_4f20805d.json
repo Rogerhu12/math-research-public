@@ -1,0 +1,8 @@
+{
+  "source_commit": "95e589b635008bcedc9adca2b683046fae78f5ac",
+  "retained_current_manifest": "results/runs/47620356600/extension-1-contact-H040-fixed-sync-from-actual-235-parent-to-first-return/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2099,
+  "tracked_directory_before_bytes": 197410641,
+  "registry_sha256": "394c5af4639c5f96df34f921f2c2f58362843287274b1c34fa5b4e4a882402d9"
+}

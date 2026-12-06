@@ -7581,6 +7581,14 @@
       "producer_script": "read_three_223_234_grip_archives_with_their_actual_stops_4f20805d.py"
     },
     {
+      "path": "results/runs/47619922309/extension-1-plot-actual-fold-centers-and-measured-grip-prefix-loads/run.json",
+      "bytes": 2099,
+      "sha256": "c51f65007e4638eb81d4be350778e44f0cb3317d209207cd50209f9769f820e5",
+      "git_blob": "a9f09970b0d229cd9b46ea88bc7b5ec9deb840bd",
+      "source_commit": "95e589b635008bcedc9adca2b683046fae78f5ac",
+      "producer_script": "plot_four_measured_local_fold_centers_4f20805d.py"
+    },
+    {
       "path": "results/runs/47619922309/extension-1-read-seven-original-grip-archives-with-correct-signed-paths/run.json",
       "bytes": 4396,
       "sha256": "0a1f3cc9bd4178c90daa8fe038180da93fa49b19e8521177a874100e80962827",
