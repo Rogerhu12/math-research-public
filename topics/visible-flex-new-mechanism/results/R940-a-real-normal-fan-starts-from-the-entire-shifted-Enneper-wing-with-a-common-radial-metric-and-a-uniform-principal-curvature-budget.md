@@ -37,3 +37,24 @@ At the initial phase each fan point lies in \(B(C_t,R)\). Compared with the prev
 ## Actual Cartesian fields
 
 Run 47639310130, job 146049767071, source `aa8782e96a26aaf29c143667a857ce22c2766a15`, evaluated the complete first annulus at nine phases with the moving common material boundary, both true angular derivatives, the complete Gram matrices, and directed KD-tree point-to-ball tests including the actual upper disk. The realized fan angles ranged from \(4.4940\,10^{-6}\) to .21430871, the smallest sampled area factor \(1-Rk\) exceeded .75379, the sampled common radial coefficient changed relatively by at most \(1.45\,10^{-15}\), and every sampled point-to-ball gap was at least \(-3.34\,10^{-16}\). The largest relative error of the *complete* metric was .967704 and the terminal error was .908304. Tiny negative floating-point self contacts cannot certify the continuous nonlocal tube. Artifact 15983725508, 6028488 bytes, SHA256 `2042e93e12bebc79cb7dd8d9ce137ce4581a0d126900087be06ddec9b1500893`, contains all nine six-jet arrays, the true principal curvatures, normals, longitudinal Jacobians and material widths.
+
+## The actual hard first and second traces on the enlarged wing
+
+Let \(\gamma(u)\) be the smoothed material boundary, \(T=\gamma'/|\gamma'|\), \(N\) the original unit normal and \(\eta=T\times N\) the outward conormal. Along its outward Fermi ray of unit speed the Enneper normal acceleration is \(h=II(\eta,\eta)=-II(T,T)\). A spatial continuation follows the unit tangent
+\[
+  V=(\eta\cos\beta+T\sin\beta)\cos\theta+N\sin\theta,\qquad
+  Y(s,u)=\gamma(u)+\int_0^sV(\ell,u)\,d\ell .
+\]
+The initial conditions \(\theta(0)=\beta(0)=\beta_s(0)=0\), \(\theta_s(0)=h\) give \(Y_s(0)=\eta\), \(Y_{ss}(0)=hN\). Differentiating along the unchanged original boundary gives exactly the tangential and mixed derivatives. Thus in the true Fermi chart the two images have identical second traces. Pulling back by \(s=v d(u)\) gives six material derivatives on one chart. In particular \(Y_{vu}=d'Y_s+dY_{su}+v d d'Y_{ss}\). Here \(d=R\psi\) is the positive physical width previously defined on the whole circle.
+
+Run 47640065889, job 146052182953, used \(v\) to schedule the change of normal curvature and steering across each meridian. The full hard-interface checks agreed to \(6.3\,10^{-12}\). Close to \(u=-.9840007\) the changing physical width entered angular accelerations. The resulting sampled curvature rose to about 771531, and the observed two-sided rolling-ball deficit reached .164. Source `a2257ad149a2d6bf84340a707b13492e038eebe4`, artifact 15983183022, 8492058 bytes, SHA256 `a8251152c2daef534cf6ea6ad61ae138b5f6bbb5932d6fa8da1275ddeaa0598e`.
+
+The next three actual fields choose the angular derivative at fixed physical \(s\); \(d(u)\) only decides where that meridian stops. The normal turn toward \(-1.70\), when used, changes over the common physical length .11. The initial \(h\), \(m=II(T,\eta)\) and \(\nabla_\eta II(\eta,\eta)\) are computed from the Enneper conformal metric and Hopf differential. The latter two set the optional initial second derivatives of the two turning angles, including the tangential correction \(\beta_{ss}(0)=-hm\). The final candidate keeps those osculating data and omits the additional imposed turn toward \(-1.70\).
+
+| True field over nine phases | Largest full relative Gram error | Largest absolute principal curvature | Smallest area in the physical tangent basis | Smallest ordered ball gap |
+|---|---:|---:|---:|---:|
+| Fixed-distance turn | .003761197 | 9.764679 | .99850284 | \(-3.34\,10^{-16}\) |
+| Fixed-distance turn with osculating terms | .003759244 | 10.617222 | .99850287 | \(-2.78\,10^{-16}\) |
+| Osculating terms alone | .000295106 | .653365 | .99850287 | \(-2.78\,10^{-16}\) |
+
+Run 47640714526, job 146054232604, source `bce45ee5bdade9da20de1d8e2be5f413bf93b6b6`, artifact 15984056333, 21185157 bytes, SHA256 `08bbffe1d4a12fde60feb0f48a06adf868b77dc10372c714325a785cd1c1e6cf`. All 27 fields contain position, their six physical and material traces, normals, curvatures, Gram matrices and spectra. These measurements approximate the integral maps on eight complete radial levels with additional angular nodes on both sides of the corner transitions. The last terminal tensor agrees with the initial tensor to \(10^{-15}\) at points checked. Interior phases still reach 295 ppm, and the numbers bound neither the continuous full tube nor a closed annular completion.
