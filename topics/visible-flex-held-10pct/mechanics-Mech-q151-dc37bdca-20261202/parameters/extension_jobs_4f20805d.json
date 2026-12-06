@@ -1,56 +1,84 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "287: receive measured H040 return105 surface peaks and H020/90 zero endpoint; read two completed material archives, restore the original H080 material import order, and continue only H020/90 full amplitude from its saved eightieth field.",
+  "purpose": "288: receive actual 30-degree intermediate fields and thin-wall interior peaks; read four sets of completed physical archives, including the second positive-thickness 90-degree well/saddle; continue only two measured held curvature peaks and two original amplitude controls.",
   "jobs": [
     {
-      "name": "read-H060-three-full-amplitude-material-fields-and-source-cursors",
-      "script": "read_H060_actual_full_amplitude_material_fields_at_45_60_and_90_degrees_4f20805d.py",
-      "args": [
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/read_H060_actual_full_amplitude_material_fields_at_45_60_and_90_degrees_4f20805d.json",
-        "--request-sha",
-        "814e670df61d882fc3822d5dc3b0293cb20be54aed7aa03576afab939db9e7f3"
-      ]
-    },
-    {
-      "name": "read-H020-60-actual-full-endpoint-at-intermediate-3009",
-      "script": "read_H020_fixed60_actual_full_endpoint_at_3009_material_coordinates_4f20805d.py",
-      "args": [
-        "--request",
-        "{task}/parameters/read_H020_fixed60_actual_full_endpoint_at_3009_material_coordinates_4f20805d.json",
-        "--request-sha",
-        "94ae5c59e50ba04bff666a6a5bd4467cc1a7765a0cb62a590003419e606f3655",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
-      ]
-    },
-    {
-      "name": "contact-H080-fixed-free50-quarter-radius-after-source-freeze",
-      "script": "contact_H080_fixed_free50_quarter_radius_sources_after_freezing_the_actual_shell_4f20805d.py",
+      "name": "read-H060-soft-free-actual-115-and-120-degree-responses",
+      "script": "read_H060_soft_free_two_measured_controls_after_110_degrees_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_fixed_free50_quarter_radius_sources_after_freezing_the_actual_shell_4f20805d.json",
+        "{task}/parameters/read_H060_soft_free_two_measured_controls_after_110_degrees_4f20805d.json",
         "--plan-sha256",
-        "f0eca3d6e0fcd4416fc4ee90cc3b726c1acfe2df17232f5851898a3b910d9d7a",
-        "--cache",
-        "{cache}",
-        "--out",
-        "{out}",
+        "0a4010a684ff940cff791d6efe6a423d7fdea54c8a7437acbc987f303423d4b9",
         "--grid-dir",
         "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-H010-90-three-resumed-actual-fields-and-their-material-sources",
+      "script": "read_H010_fixed90_resumed_peak_fields_and_source_cursors_4f20805d.py",
+      "args": [
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/read_H010_fixed90_resumed_peak_fields_and_source_cursors_4f20805d.json",
+        "--request-sha",
+        "7aa9c3a3db8bef1a7f92769aa4a412db63f8e7dfadd63d912f22791b8492a603"
+      ]
+    },
+    {
+      "name": "read-H020-30-fourth-and-eleventh-intermediate-fields-from-actual-archives",
+      "script": "read_H020_fixed30_two_measured_3009_fields_at_fourth_and_eleventh_controls_4f20805d.py",
+      "args": [
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "{task}/parameters/read_H020_fixed30_two_measured_3009_fields_at_fourth_and_eleventh_controls_4f20805d.json",
+        "--request-sha",
+        "7ce8f7f90203cc77419688b7a31870984477416c355d8c5ce0da197986843fc5"
+      ]
+    },
+    {
+      "name": "read-a90-M13-actual-second-thickness-saddle-and-earlier-measured-well",
+      "script": "read_a90_M13_second_wall_saddle_after_its_measured_537_G5_sources_4f20805d.py",
+      "args": [
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--registration",
+        "parameters/read_a90_M13_second_wall_saddle_after_its_measured_537_G5_sources_4f20805d.json",
+        "--sha256",
+        "76f3bba12bd2b1d3b240a0a48c86bf87074eff2875a2daee917a272c36e4d325"
+      ]
+    },
+    {
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_fixed_sync_return105_curvature_directions_at_two_measured_faces_4f20805d.json",
+        "--plan-sha256",
+        "8211d1c04f5dbf79930eb28681f6ca56cedc7e3f8d14381794cc277c0caea5c1",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
         "--minutes",
         "268"
-      ]
+      ],
+      "name": "contact-H040-fixed-sync-return105-surface-principal-curvature",
+      "script": "contact_H040_fixed_sync_return105_curvature_directions_at_two_measured_faces_4f20805d.py"
     },
     {
-      "name": "H020-90-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs",
-      "script": "amplitude_H020_fixed90_full_endpoint_from_its_measured_80th_field_4f20805d.py",
+      "name": "H010-fixed30-fourth-and-fifth-controls-at-3009-material-coordinates",
+      "script": "amplitude_H010_fixed30_fourth_and_fifth_controls_on_the_intermediate_material_space_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -59,9 +87,9 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H020_fixed90_full_endpoint_from_its_measured_80th_field_4f20805d.json",
+        "parameters/amplitude_H010_fixed30_fourth_and_fifth_controls_on_the_intermediate_material_space_4f20805d.json",
         "--plan-sha",
-        "ade64cab2b657cbeb85276d45944dfc3239e26085786b7241b46aaf111c6cfb2",
+        "b2902461e55419a5eaf0cc1f583a6654d5271e2696b37d24f236fa7b984f434f",
         "--max-steps",
         "80",
         "--minutes",

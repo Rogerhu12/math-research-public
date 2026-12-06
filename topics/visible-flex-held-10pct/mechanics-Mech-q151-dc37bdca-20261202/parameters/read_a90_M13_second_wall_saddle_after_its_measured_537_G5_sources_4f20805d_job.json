@@ -1,0 +1,14 @@
+{
+  "name": "read-a90-M13-actual-second-thickness-saddle-and-earlier-measured-well",
+  "script": "read_a90_M13_second_wall_saddle_after_its_measured_537_G5_sources_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--registration",
+    "parameters/read_a90_M13_second_wall_saddle_after_its_measured_537_G5_sources_4f20805d.json",
+    "--sha256",
+    "76f3bba12bd2b1d3b240a0a48c86bf87074eff2875a2daee917a272c36e4d325"
+  ]
+}

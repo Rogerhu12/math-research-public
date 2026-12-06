@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-soft-free-actual-115-and-120-degree-responses",
+  "script": "read_H060_soft_free_two_measured_controls_after_110_degrees_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_soft_free_two_measured_controls_after_110_degrees_4f20805d.json",
+    "--plan-sha256",
+    "0a4010a684ff940cff791d6efe6a423d7fdea54c8a7437acbc987f303423d4b9",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

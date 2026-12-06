@@ -1,0 +1,22 @@
+{
+  "case": "a90-M13-second-wall-saddle-from-537-original-G5-blocks-and-measured-well",
+  "producer_entry": [
+    "scripts/fold_a90_M13_second_wall_saddle_from_its_measured_537_G5_source_blocks_4f20805d.py",
+    "7e57e344444c87c7c0229aaab632842c7f9f4c8a5535fcd6211d360a2d67e93d"
+  ],
+  "producer_request": [
+    "parameters/fold_a90_M13_second_wall_saddle_from_its_measured_537_G5_source_blocks_4f20805d.json",
+    "3e1309c9d3469e3debfdd28738167f2039ec355767587471ea61bb6c448583ce"
+  ],
+  "producer_job": [
+    "parameters/fold_a90_M13_second_wall_saddle_from_its_measured_537_G5_source_blocks_4f20805d_job.json",
+    "6cb66d1f247e1f31c0e2de7e356b9bd6d5e1eb575777f48ea359ad1f59c40983"
+  ],
+  "run_id": 47645286909,
+  "source_commit": "95e346191c18c78c14e63389117584c3a8040fa0",
+  "job_id": 146068740958,
+  "archive_id": 15993907650,
+  "archive_name": "q151-extension-47645286909-1-a90-M13-second-wall-saddle-from-537-original-G5-blocks-and-measured-well",
+  "archive_bytes": 3277785940,
+  "archive_sha256": "19f4b7a61c4b1b88b5503c8735ffa7d2865ad1f604ac97288a63a7fd04733baf"
+}

@@ -1,0 +1,42 @@
+{
+  "archive": {
+    "run_id": 47644373007,
+    "job_id": 146065861882,
+    "source_commit": "de93b23f7f6e682a9d90e107b46b5ca49d917120",
+    "archive_id": 15992984543,
+    "archive_name": "q151-extension-47644373007-1-H010-90-degree-actual-peak-and-full-controls-with-longer-source-CG",
+    "archive_bytes": 215714619,
+    "archive_sha256": "1eebf7ac40efc8314f254ce171ca2dae3ab52df5fc78b4bfb84e026949087ad7"
+  },
+  "resumed_job": {
+    "name": "H010-90-degree-actual-peak-and-full-controls-with-longer-source-CG",
+    "script": "amplitude_H010_fixed_peak_fields_from_measured_gradients_with_longer_krylov_search_4f20805d.py",
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--plan",
+      "parameters/H010_fixed90_peak_controls_from_measured_forces_with_more_krylov_actions_4f20805d.json",
+      "--plan-sha",
+      "610c40ba12369aede95de8f0628106e12e000f3b07b30999f632cc3ac701d9fd",
+      "--max-steps",
+      "80",
+      "--minutes",
+      "268"
+    ]
+  },
+  "resumed_plan": {
+    "ref": "de93b23f7f6e682a9d90e107b46b5ca49d917120",
+    "path": "parameters/H010_fixed90_peak_controls_from_measured_forces_with_more_krylov_actions_4f20805d.json",
+    "bytes": 2019,
+    "sha256": "610c40ba12369aede95de8f0628106e12e000f3b07b30999f632cc3ac701d9fd"
+  },
+  "operators": {
+    "scripts/read_H010_fixed90_resumed_peak_fields_and_source_cursors_4f20805d.py": "ba47574b488b2808dc20b4c159f238a728ac328f22a606a2baffca3167d82b34",
+    "scripts/amplitude_H010_fixed_peak_fields_from_measured_gradients_with_longer_krylov_search_4f20805d.py": "33b4af0c5a3c8f06e6793892ed0ddea9296d7c0d6a5467a9e52f8357dcc30ffc",
+    "scripts/read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py": "0b1d8fc14e794f436eb3fbc438b4df62397ce77225ed82a322b149d472ce4437"
+  }
+}

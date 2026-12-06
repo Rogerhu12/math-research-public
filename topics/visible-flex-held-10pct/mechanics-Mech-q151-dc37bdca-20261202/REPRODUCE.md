@@ -483,3 +483,28 @@ node scripts/receive_H020_fixed90_measured_zero_endpoint_and_full_amplitude_sour
 | H020/90只续原满幅第80步 | [原满幅当前场接续](parameters/amplitude_H020_fixed90_full_endpoint_from_its_measured_80th_field_4f20805d_job.json) |
 
 H020/60纯读核signature([intermediate_identity,0])、两个原源银行行0、3009当前x/g与完整源逐块计数，并把六个末级比较值绑定到已受3045第81步正式表。H060三个满幅按各自原45/60/90键读取完整或未完状态。纯读不补算材料源，不将部分游标改记为驻点。H080仍由原冻结模型的强实现检查决定身份是否一致，未放宽旧窗口或自然矩阵的恢复校验。
+
+
+### 第288批：实际中间场、薄壁分量峰与三个原档
+
+在工程目录执行以下两个正式接收器。均接显式参数文件，按不可变提交、字节数和SHA读取原件，再向标准输出写JSON；两者不新增平衡或材料积分。
+
+```sh
+node scripts/receive_H040_H080_two_measured_30_degree_intermediate_surface_peaks_4f20805d.mjs parameters/H040_H080_two_measured_30_degree_intermediate_surface_peaks_4f20805d.json
+node scripts/receive_H010_fixed30_two_measured_interior_component_peaks_at_controls_four_and_five_4f20805d.mjs parameters/H010_fixed30_two_measured_interior_component_peaks_at_controls_four_and_five_4f20805d.json
+```
+
+| 必要动作 | 稳定作业参数 |
+|---|---|
+| 只读H060软指自由110°后的原115°、120°实际状态 | [原两实控接收](parameters/read_H060_soft_free_two_measured_controls_after_110_degrees_4f20805d_job.json) |
+| 只读H010/90原续算三场及完整或部分源 | [原场与源游标](parameters/read_H010_fixed90_resumed_peak_fields_and_source_cursors_4f20805d_job.json) |
+| 只读H020/30 i4与i11两个已成3009场 | [两份原中间场](parameters/read_H020_fixed30_two_measured_3009_fields_at_fourth_and_eleventh_controls_4f20805d_job.json) |
+| H040固定同步返105°实际两面峰的六曲率方向及独立源 | [原半径的主曲率方向](parameters/contact_H040_fixed_sync_return105_curvature_directions_at_two_measured_faces_4f20805d_job.json) |
+| H010/30仅i4、i5的3009中间位移空间 | [两个原控制的中间层](parameters/amplitude_H010_fixed30_fourth_and_fifth_controls_on_the_intermediate_material_space_4f20805d_job.json) |
+
+完整argv、脚本SHA、计划SHA与原归档身份见 `results/source_receipts/public_batch_288_sources_4f20805d.json`。H020的两个纯读各自保留原工作脚本、原signature([identity,index])、本厚自然矩阵、当前3009系数/梯度和328/556块源；两例不得互换行或自然参考。H010/30的两个中间场使用原2985场加24个零，同点完整3045梯度只截取前3009项，旧3045驻点只作末级相邻比较。
+
+H040两面峰分别从外面最压及内面最拉应变张量提取主方向，经原度量白化矩阵及负肩坐标符号变换到窗口坐标。二次项系数为(nx²,2nxny,ny²)，不依赖特征向量正负号。每个原窗口半径保持.76781 mm，不缩至小于当前角向采样尺度；原模型冻结后才载入扩展窗口。六新增初系数均为零，保持原651物理/644允许坐标场，扩展后为657/650；各自源与空间轴分别核验。
+
+
+90°第二个正厚度原档的单项入口为 [原M13井与实际鞍](parameters/read_a90_M13_second_wall_saddle_after_its_measured_537_G5_sources_4f20805d_job.json)。它保留原井、原537/556块接续身份和同一母场，只有实际鞍根及其全部数值验收成立才输出两厚度净垒。外层状态字尚未来得及写入时，读取已存在的完整受理根；括区、切线正负、截面维数、源父场和分能仍按原规则检查。此项只读原3.28 GB归档，主树只接收小结果及其来源。

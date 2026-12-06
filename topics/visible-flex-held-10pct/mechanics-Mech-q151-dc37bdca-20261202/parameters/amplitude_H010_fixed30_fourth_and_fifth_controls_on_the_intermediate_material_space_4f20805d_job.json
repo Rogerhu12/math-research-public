@@ -1,0 +1,20 @@
+{
+  "name": "H010-fixed30-fourth-and-fifth-controls-at-3009-material-coordinates",
+  "script": "amplitude_H010_fixed30_fourth_and_fifth_controls_on_the_intermediate_material_space_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H010_fixed30_fourth_and_fifth_controls_on_the_intermediate_material_space_4f20805d.json",
+    "--plan-sha",
+    "b2902461e55419a5eaf0cc1f583a6654d5271e2696b37d24f236fa7b984f434f",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "268"
+  ]
+}

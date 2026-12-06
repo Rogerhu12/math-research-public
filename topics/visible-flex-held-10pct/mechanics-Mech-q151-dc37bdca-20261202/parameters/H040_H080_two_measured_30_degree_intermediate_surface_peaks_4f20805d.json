@@ -1,0 +1,85 @@
+{
+  "reader": {
+    "run_id": 47662536221,
+    "job_id": 146123137311,
+    "source_commit": "d9b46938ca9fbddefa3bf2ae44dcc8a466da453e",
+    "archive_id": 15993382570,
+    "archive_name": "q151-extension-47662536221-1-read-H040-H080-two-actual-middle-space-fields-at-30-degrees",
+    "archive_bytes": 16346,
+    "archive_sha256": "dd9928bdb4956e8f18c2d08556b1e954def69acb7d1c100af36fb7a6a5d64a52"
+  },
+  "physical_archive": {
+    "run_id": 47654926914,
+    "job_id": 146099086514,
+    "source_commit": "1b1a7bca6227ef89d97e2a303b9737a6b18a4516",
+    "archive_name": "q151-extension-47654926914-1-H040-H080-two-measured-30-degree-middle-surface-controls-at-3009",
+    "archive_id": 15991983766,
+    "archive_bytes": 416942054,
+    "archive_sha256": "236d3d767f0ac3409d65476612905282abb6ab38606075d3661e3b4d3e9fa8df"
+  },
+  "controls": {
+    "H040": 3,
+    "H080": 0
+  },
+  "main": [
+    "total_J",
+    "membrane_J",
+    "bending_J",
+    "quadrature_mid_abs",
+    "quadrature_exterior_abs",
+    "quadrature_interior_abs"
+  ],
+  "sources": {
+    "manifest": {
+      "path": "results/runs/47662536221/extension-1-read-H040-H080-two-actual-middle-space-fields-at-30-degrees/run.json",
+      "ref": "0954fa31deaef468359e083b0ff5bf5c0e0b8d9e",
+      "bytes": 2342,
+      "sha256": "d0329778dd92d904e7e62f014985db547c370b4029599798dce190775cc0a5b8"
+    },
+    "index": {
+      "path": "results/runs/47662536221/extension-1-read-H040-H080-two-actual-middle-space-fields-at-30-degrees/output/two_actual_3009_fields_and_members.json",
+      "ref": "0954fa31deaef468359e083b0ff5bf5c0e0b8d9e",
+      "bytes": 1402,
+      "sha256": "279994913bf33f195d15b16fbe3d90fa917fca1b93e88dc174bcc59833c31bdf",
+      "member": "two_actual_3009_fields_and_members.json"
+    },
+    "H040": {
+      "path": "results/runs/47662536221/extension-1-read-H040-H080-two-actual-middle-space-fields-at-30-degrees/output/H040_3009_actual_response.json",
+      "ref": "0954fa31deaef468359e083b0ff5bf5c0e0b8d9e",
+      "bytes": 26921,
+      "sha256": "d461f000aaee834d571c4c685ba32d9480a02999b84db0ea0f489fa2b56d5dc1",
+      "member": "H040_3009_actual_response.json"
+    },
+    "H040_fine": {
+      "path": "results/runs/47653014133/extension-1-read-H040-H080-original-selected-positive-fields-and-current-source-cursors/output/H040/actual_selected_positive_sources_and_saved_fields.json",
+      "ref": "a77d135d9d2eeffcb643cbe7f9c2cf3d22df5704",
+      "bytes": 67817,
+      "sha256": "a19b85a8070fa4e53fe608e65344ed257c836aac689a9b86531f9a97cea72f24"
+    },
+    "H040_old": {
+      "path": "results/runs/47191054342/extension-1-H150-h040_h080-actual-L2-positive-i3-to8/output/points/H150_h040-a30-i03/point_result.json",
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "bytes": 7831,
+      "sha256": "c7574b5403225ac385ca5a6695dd18877f25bb1cec2b4dd2286c069be425ddd3"
+    },
+    "H080": {
+      "path": "results/runs/47662536221/extension-1-read-H040-H080-two-actual-middle-space-fields-at-30-degrees/output/H080_3009_actual_response.json",
+      "ref": "0954fa31deaef468359e083b0ff5bf5c0e0b8d9e",
+      "bytes": 26788,
+      "sha256": "44a436b88cfeb61b624dabc55e91932212988486895b0e90090ec4c6bbb94457",
+      "member": "H080_3009_actual_response.json"
+    },
+    "H080_fine": {
+      "path": "results/runs/47653014133/extension-1-read-H040-H080-original-selected-positive-fields-and-current-source-cursors/output/H080/actual_selected_positive_sources_and_saved_fields.json",
+      "ref": "a77d135d9d2eeffcb643cbe7f9c2cf3d22df5704",
+      "bytes": 64791,
+      "sha256": "1efd341c550cc4f776ea32c1f9c3b541a63b0815cd904e8b8111b4dac976d125"
+    },
+    "H080_old": {
+      "path": "results/runs/47136847566/extension-1-H150-L2-actual-fixed-full-a30-45-60-90/output/points/H150_h080-a30-i00/point_result.json",
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "bytes": 10527,
+      "sha256": "4630375ebee044d7fc86fd82268c88e07395aede50ce68855ab140c4b0333481"
+    }
+  }
+}
