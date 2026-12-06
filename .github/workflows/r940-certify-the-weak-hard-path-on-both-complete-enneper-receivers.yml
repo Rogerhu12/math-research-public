@@ -1,0 +1,24 @@
+name: Certify the weak material paths on two complete marked Enneper receivers
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-certify-the-weak-hard-path-on-both-complete-enneper-receivers.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Recover the exact scalar proof
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/7b124b1e9c8f722f6cca07710f28f786d0ab1d36/topics/visible-flex-new-mechanism/scripts/r940_bound_the_two_weak_axis_material_paths_on_the_actual_smaller_and_larger_raised_cores_and_allow_their_initial_surfaces_to_change.py" -o proof.py
+          test "$(git hash-object proof.py)" = "92446ebcf00e7434a9c2bb75a4e85e024f565b1f"
+          python3 proof.py results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exact-two-weak-axis-paths
+          path: results
+          retention-days: 45
