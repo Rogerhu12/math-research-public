@@ -233,3 +233,7 @@
 - [An implicit closed skin with true hard contact and an exact weighted focal-radius price](results/R940-prescribed-interior-and-exterior-ball-centers-give-an-explicit-skin-with-exact-hard-contact-and-a-variance-price-for-every-free-normal.md).
 - [The complete U-shaped connecting core has initial diameter below 9.85](results/R940-the-whole-initial-u-shaped-core-between-two-genuinely-unfolding-disks-and-an-eccentric-cylinder-preserves-their-large-marked-diameter-budget.md).
 - [One global diffeomorphism carries both true moving translation caps and fixes the round receiver](results/R940-one_global_spatial_map_transports_both_actual_translation_caps_and_their_reflection_on_fixed_material_while_fixing_the_eccentric_cylinder.md).
+
+## 新增结论
+
+- **已证明：** [完整正reach初面可相对真实硬开片作C²平滑，厚度/直径损失任小](results/R940-a-complete-positive-reach-initial-skin-can-be-smoothed-relatively-to-its-actual-hard-open-patches-with-arbitrarily-small-geometric-loss.md)。以截断signed distance先造全局受控定义函数，free区卷积；不把有限硬点当连续片，也不补全族共同g。
