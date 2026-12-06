@@ -24,7 +24,7 @@ function metric(d,nc,tail,params) {
   const U=.626, alpha=1.176248,beta=-.568124;
   for(let i=0;i<nc;i++){
     const x=(i+.5)/nc, logk=Math.max(-7,Math.min(7,spline(nodes,vals,x)));
-    k.push((.025*(1-x)+.04*x+5*Math.sin(Math.PI*x)**12)*Math.exp(logk));
+    k.push(((d.kPositive??.025)*(1-x)+.04*x+5*Math.sin(Math.PI*x)**12)*Math.exp(logk));
   }
   const dt=(d.u0+U)/k.reduce((a,b)=>a+b,0);let w=d.w0;
   for(let i=0;i<nc;i++){un.push(un[i]-dt*k[i]);u.push((un[i]+un[i+1])/2);wt.push(w*Math.exp(dt*u[i]/2));w*=Math.exp(dt*u[i]);}
@@ -42,11 +42,11 @@ function interp(row,phi) {
   const a=row[(j+n-1)%n],b=row[j],c=row[(j+1)%n],d=row[(j+2)%n];
   return b+.5*t*(c-a+t*(2*a-5*b+4*c-d+t*(3*(b-c)+d-a)));
 }
-function matrices(n,port) {
+function matrices(n,port,mode) {
   const e=2*n-1,o=4*n,Q=mx(o,n),P=mx(o,n-1),H=mx(n-1,o);
   const qa=vec(o),pa=vec(o),cos=vec(o),sin=vec(o);
   for(let a=0;a<o;a++){
-    const phi=(a+.5)*Math.PI/o;cos[a]=Math.cos(phi);sin[a]=Math.sin(phi);
+    const phi=(a+.5)*Math.PI/o;const orient=phi+2*(port.directionShift||0)*Math.sin(phi),sign=mode==='orthogonal'?-1:1;cos[a]=sign*Math.cos(orient);sin[a]=sign*Math.sin(orient);
     qa[a]=interp(port.q,phi);pa[a]=interp(port.p,phi);
     for(let i=0;i<n;i++){
       Q[a][i]=1/n;
@@ -55,7 +55,7 @@ function matrices(n,port) {
     for(let i=0;i<n-1;i++)for(let j=1;j<n;j++)P[a][i]+=2/n*Math.sin(j*phi)*Math.sin(j*(i+1)*Math.PI/n);
     for(let j=2;j<=n;j++)H[j-2][a]=2/o*Math.cos(j*phi);
   }
-  return {n,e,o,Q,P,H,qa,pa,cos,sin};
+  return {n,e,o,Q,P,H,qa,pa,cos,sin,kl:port.kPositive??.025,qref:Math.sqrt(1-port.u0**2)};
 }
 function boundary(m,x,lam,mode,jac) {
   const {n,e,o,Q,P,H,qa,pa,cos,sin}=m;
@@ -65,15 +65,15 @@ function boundary(m,x,lam,mode,jac) {
     let q=0,p=0;for(let j=0;j<n;j++)q+=Q[a][j]*x[j];
     for(let j=0;j<n-1;j++)p+=P[a][j]*x[n+j];
     minq=Math.min(minq,q);
-    const s=(p*p+.025)/q,st=(pa[a]*pa[a]+.025)/qa[a],mu=(1-cos[a])/2;
+    const s=(p*p+m.kl)/q,st=(pa[a]*pa[a]+m.kl)/qa[a],mu=(1-cos[a])/2;
     const d=mu*s+(1-mu)*q+sin[a]*p,dt=mu*st+(1-mu)*qa[a]+sin[a]*pa[a];
     const bb=-(s-q)*sin[a]/2-p*cos[a],bt=-(st-qa[a])*sin[a]/2-pa[a]*cos[a];
-    sums[0]+=(d-dt)/o;sums[1]+=2*cos[a]*(d-dt)/o;sums[2]+=(bb-bt)**2/o;
+    sums[0]+=(d-dt)/o;sums[1]+=2*Math.cos((a+.5)*Math.PI/o)*(d-dt)/o;sums[2]+=(bb-bt)**2/o;
     sums[3]+=(q-qa[a])**2/o;sums[4]+=(p-pa[a])**2/o;sums[5]+=(q-qa[a])/o;
     max=Math.max(max,Math.abs(bb-bt));
     for(let i=0;i<n-1;i++){
       const pure=mode==="angular",phi=(a+.5)*Math.PI/o;
-      const h=pure?2/o*Math.cos((i+1)*phi):H[i][a], res=pure?q-lam*qa[a]:d-lam*dt;
+      const h=pure?2/o*Math.cos((i+1)*phi):H[i][a], res=pure?q-lam*qa[a]:d-lam*dt-(1-lam)*(mu*m.kl/m.qref+(1-mu)*m.qref);
       r[i]+=h*res;
       if(jac){
         const wq=pure?h:h*(1-mu-mu*s/q),wp=pure?0:h*(sin[a]+2*mu*p/q);
@@ -192,7 +192,7 @@ function evaluate(rad,m,x,lam,mode,jac) {
 }
 function solution(port,params,n,nc,tail,mode="direction",edge=false) {
   params=params||[2.2825243771163497,-0.012599232334899624,-2.629373543263175,-1.9122196464547287,-2.6901367093175095,0.8478493641136977,-2.2870431522177217,-2.5758819036760414,-2.8030806981879333,-2.535115213471465,-2.830313543676951,-1.6645393571159155];
-  const rad=metric(port,nc,tail,params),m=matrices(n,port);
+  const rad=metric(port,nc,tail,params),m=matrices(n,port,mode);
   let x=Array.from(rad.un,u=>Float64Array.from({length:m.e},(_,j)=>j<n?Math.sqrt(1-u*u):0));
   let lam=0,step=.20,history=[];
   function tryStep(old,to){
