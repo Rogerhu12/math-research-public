@@ -81,3 +81,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R108：原137与秩零1的实际单值Brandt配对](results/R108-one-value-brandt-pair-for-the-original-137-resolvent.md)：完整原标记、局部因子、两lift与Q89非零校准，传递全研究p/全辅助AP阶平均判据；尚缺真实阶下界。
 
 - [R108补充：实际142维Gaussian Brandt向量与精确校准](results/R108-supplement-the-primitive-gaussian-brandt-vector-and-exact-calibration.md)：两个Hecke方程唯一确定13字母原向量，定常256D137D1、完整反射相位及单坐标；附无依赖精确证书，有限数据不作阶下界。
+
+- [R109：原primitive单Gaussian射线的完整通常Fitting](results/R109-primitive-single-gaussian-rays-and-the-full-usual-fitting-ideal.md)：全部大split/inert研究p、任unramified ray degree、有限因子、原二/三次base residue与full表真实Fourier对称；无需倒除opposite Euler，仍缺horizontal非零。

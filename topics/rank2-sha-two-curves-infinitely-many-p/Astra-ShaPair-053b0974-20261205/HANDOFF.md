@@ -44,6 +44,10 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 [完整配对](results/R108-one-value-brandt-pair-for-the-original-137-resolvent.md)直接由R8原标记校准W137和W1，固定level32·137 Gaussian Brandt型无3-neighbor；每角两lift同值，H_Q(x)=2η(t)Φ(tg_Q)。Q89的两Tunnell系数非零付固定有理比较常数。全群环Q⁻¹W137 W1#等于单位/translation乘H²，R107把同一全AP阶平均判据传给137本身。[精确Brandt证书](results/R108-supplement-the-primitive-gaussian-brandt-vector-and-exact-calibration.md)进一步给142整坐标、13字母、定常256D137D1及完整phase ε_Q=χ137(Q)；只剩一个坐标，阶整除(Q−1)/8。有限计算只校准，不给实际阶下界。
 
+### R109：从原单Gaussian射线直接取全usual Fitting
+
+[primitive单射线](results/R109-primitive-single-gaussian-rays-and-the-full-usual-fitting-ideal.md)在f_dλ或f_dbarλ原导子直接建立I^s∏(I,p^t)，无需从fullQ投影后除可能非单位的另一Euler。惰p在ray域不必split：任unramified p-power degree的整normal basis及p exp*行已付。全表低阶矩下降K/(p^a)无需除Gal阶；full二次的pure项已由norm/anti决定，三次尚可添一pure项。仍缺原horizontal非零。
+
 ## 正在推进
 
 继续原两行的水平非消失；现已取得实际第二层随p增长的corank，但仍须降低同一非零对象的全局费用。中间次数正定Gram及其完整补项的必付大小已付，已去补项并证明原行真实非退化，继续实际角筛/Bockstein；全辅助等差族的同一R18乘积对现已受全部研究p约束，正在求其真实order下界，另保留full-wild常数预算。共同核、fixed旧微分与形式检验的线性独立不等于原两行取值非退化。未提交的推导保留为待续稿，所有数学结论按已发布文件的准确前件使用。
@@ -52,7 +56,7 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变；09:50 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85 已于06:27:18 UTC以comment7452988062补交先前五项；R103以comment7453019126、7453221850附号；R104以comment7453260109（06:51:02 UTC）附两项提交号；实际半周期于07:03:05 UTC以comment7453399011附ab75cc63。R104–106及R107续交均已协调；#85最新comment7454150073、#84 comment7454150247附6133dca0；#85 comment7454185790附1183ce51。
 
-- public_read_commit: 3f85087a483f33ad1cd9e10ff0c36e25417ebf9b
+- public_read_commit: 7a09759f8a68b9c6c2732c07c54839cb872e630a
 - private_read_commit: 668cbd5f67c0e012d556fda8b48f8526b66d0e9a
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

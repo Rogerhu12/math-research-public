@@ -112,3 +112,6 @@ The [two-coset physical projection](results/R106-supplement-the-two-norm-one-cos
 
 
 R108 adds a second exact full-progression object, the original 137×1 one-value Brandt pair, with the same all-study-prime order upper bound as R107. Its true order-mean lower bound remains unproved. This simplifies the fixed auxiliary source; it does not yet shorten the main infinitude gap.
+
+
+R109 removes the opposite-auxiliary Euler factor by using the primitive one-Gaussian-prime class at its own modulus from the start, including inert study primes with nontrivial unramified Frobenius. It gives exact base-field quadratic/cubic residues with usual Selmer annihilation. The full two-axis quadratic simplex has only the existing norm and ratio directions by its actual Fourier symmetry; it adds no independent third quadratic signal. A nonzero horizontal residue of the primitive one-axis class still has to be proved.

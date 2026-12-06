@@ -166,3 +166,8 @@
 
 
 R108的[实际Brandt证书](results/R108-supplement-the-primitive-gaussian-brandt-vector-and-exact-calibration.md)已固定所有坐标、比较常数和随χ137(Q)切换的唯一乘积坐标。真实阶的跨Q下界仍缺；不能把142维非零向量、13字母或已算样本的阶当作无限供给。
+
+
+### R109：primitive单射线的真实通常接口之后
+
+[完整证明](results/R109-primitive-single-gaussian-rays-and-the-full-usual-fitting-ideal.md)已在原f_dλ导子直接给B_+全usual Fitting，另一轴Euler不再是所需分母。坏研究p强迫原单轴二、三次矩在每个p^a深度消失；低阶消失时矩实际下降K/(p^a)。须证明原二/三次水平读数之一非零。full二轴的二次只保两独立方向；不能将已由norm/anti决定的pure二次计成第三信号。
