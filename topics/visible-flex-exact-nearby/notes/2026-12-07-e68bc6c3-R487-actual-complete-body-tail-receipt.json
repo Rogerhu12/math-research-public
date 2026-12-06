@@ -8,16 +8,16 @@
     "fileSha256": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb"
   },
   "parts": {},
-  "seconds": 331.157,
+  "seconds": 635.349,
   "identity": {
     "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
     "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
     "fileSha256": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb"
   },
   "progress": {
-    "cells": 3200,
+    "cells": 7100,
     "total": 11906,
-    "maxK": 0.9960040000255268,
-    "last": 6.652519112950572
+    "maxK": 2.476491222720456,
+    "last": 6.31492253024887
   }
 }
