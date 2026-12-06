@@ -1,0 +1,53 @@
+name: Move the two complete fixed-metric roofs and receive every hard wall and tongue
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-price-both-complete-isometric-roofs-against-the-entire-bending-material-ring.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        phase: ['0.98','0.75','0.50','0.21','0.02']
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: true-roof-initial-paths-and-all-material-receivers
+          run-id: 47681972221
+          github-token: ${{ github.token }}
+          path: raw
+      - name: Bend both complete roofs on their initial arclength and price all remaining material contacts
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/185ffc2f1bcd922f93a9568e0170eae667ac910f" -o ring.py
+          test "$(git hash-object ring.py)" = '185ffc2f1bcd922f93a9568e0170eae667ac910f'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/1ea9e554ec441e264cede975afbea3dc15789053" -o mild.py
+          test "$(git hash-object mild.py)" = '1ea9e554ec441e264cede975afbea3dc15789053'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/9cf2a88ed53c08c623054569683fac40e90f3a5c" -o roof.py
+          test "$(git hash-object roof.py)" = '9cf2a88ed53c08c623054569683fac40e90f3a5c'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/0542f52b0cf6db71660e9b570d8b7d3b3d8cba5c" -o graph.py
+          test "$(git hash-object graph.py)" = '0542f52b0cf6db71660e9b570d8b7d3b3d8cba5c'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/971e09968c8d574e6bb76add1f780ebe6a5b8c35" -o advance.py
+          test "$(git hash-object advance.py)" = '971e09968c8d574e6bb76add1f780ebe6a5b8c35'
+          cp ring.py cycle.py
+          python -m pip install --quiet numpy scipy
+          python -u advance.py raw/complete-receiver-materials-and-initial-path-costs.npz ${{ matrix.phase }} output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-moving-isometric-roofs-and-all-receiver-prices-${{ matrix.phase }}
+          path: output
+          retention-days: 45
