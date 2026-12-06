@@ -56,3 +56,36 @@ The verifier recovers the two existing directed axial position intervals and the
  r_*\ge \frac{|D|^2}{D\cdot n+\sqrt{(D\cdot n)^2+(64-|n|^2)|D|^2}}.
 \]
 The test radius in (1)–(3) is rounded strictly below this lower bound. Every reported chord and error bound thus applies to the specified required reach. The same formulas for the two Enneper inputs use their exact axial coordinates and normal. [Directed hard-input verifier](../scripts/r940_certify_a_forced_initial_surface_point_between_the_interior_throat_ball_and_every_exterior_true_lid_rim_ball_then_bound_both_intrinsic_chords.py)
+
+### Twenty-four frozen physical inputs
+
+Run 47661229320, job 146118998252, completed all rows. The inputs are the saved intervals from run 47656599635, the saved strong-ray normal in sector zero of 47657411198, and the changed height and scale parameters from 47660569460. The verifier runs zero new radial integrations and constructs zero proxy filling surfaces. Its complete output is artifact 15992751126, 3,559 bytes, SHA256 `7cdab471e1a04a86c7fb6d3e09e1e458391df1068e8b2a112599937d9aed93fe`. \(d\) is the exact decimal used for an inward tube guaranteed by the hard initial data.
+
+| Frozen hardware | \(d\) | Upper bound \(U\) | Lower bound \(b_1\) | Lower bound on \(\epsilon\) |
+|---|---:|---:|---:|---:|
+| Short cut, original | 0.987 | 3.61048 | 5.66968 | 0.42294 |
+| Short cut, opening 2.04, eccentricity 0.035 | 0.987 | 3.62662 | 5.64405 | 0.41553 |
+| Short cut, opening 2.1, eccentricity 0.035 | 0.988 | 3.65842 | 5.59705 | 0.40129 |
+| Short cut, opening 2.2, eccentricity 0.035 | 0.989 | 3.73359 | 5.51870 | 0.37201 |
+| Short cut, opening 2.3, eccentricity 0.035 | 0.991 | 3.83698 | 5.44043 | 0.33563 |
+| Short cut, opening 2.4, eccentricity 0.035 | 0.993 | 4.00290 | 5.35910 | 0.28376 |
+| Short cut, opening 2.04, eccentricity 0.2 | 0.983 | 3.78149 | 5.64682 | 0.38077 |
+| Short cut, opening 2.1, eccentricity 0.2 | 0.984 | 3.79788 | 5.60261 | 0.37030 |
+| Short cut, opening 2.2, eccentricity 0.2 | 0.986 | 3.85077 | 5.52700 | 0.34641 |
+| Short cut, opening 2.3, eccentricity 0.2 | 0.987 | 3.95347 | 5.44876 | 0.31021 |
+| Short cut, opening 2.4, eccentricity 0.2 | 0.989 | 4.11781 | 5.36756 | 0.25900 |
+| Full cut, original | 0.989 | 3.53055 | 5.67561 | 0.44199 |
+| Full cut, opening 2.04, eccentricity 0.035 | 0.989 | 3.54818 | 5.64922 | 0.43420 |
+| Full cut, opening 2.1, eccentricity 0.035 | 0.990 | 3.58197 | 5.60189 | 0.41957 |
+| Full cut, opening 2.2, eccentricity 0.035 | 0.991 | 3.66301 | 5.52149 | 0.38876 |
+| Full cut, opening 2.3, eccentricity 0.035 | 0.992 | 3.78154 | 5.43892 | 0.34823 |
+| Full cut, opening 2.4, eccentricity 0.035 | 0.992 | 3.96973 | 5.35388 | 0.29050 |
+| Full cut, opening 2.04, eccentricity 0.2 | 0.982 | 3.74315 | 5.63997 | 0.38842 |
+| Full cut, opening 2.1, eccentricity 0.2 | 0.983 | 3.76127 | 5.59563 | 0.37756 |
+| Full cut, opening 2.2, eccentricity 0.2 | 0.986 | 3.79958 | 5.52393 | 0.35764 |
+| Full cut, opening 2.3, eccentricity 0.2 | 0.989 | 3.88228 | 5.44917 | 0.32661 |
+| Full cut, opening 2.4, eccentricity 0.2 | 0.991 | 4.03837 | 5.37096 | 0.27767 |
+| Enneper .8352 | 0.462 | 1.86076 | 2.71902 | 0.36209 |
+| Enneper .865766 | 0.496 | 2.00413 | 2.92573 | 0.36126 |
+
+The 24 inputs fail the required common-metric accuracy for any initial connection with the requested reach and the specified hard initial and final placements. For the two Enneper inputs this conclusion applies beyond the previously studied normal-core surfaces. For the radial disks it applies to the true widened outer support as well as the original support whenever the opening, the positions used here, and the true bottom witness are preserved. Altering just the middle attachment cannot change (1)–(3). A new position or orientation of a hard component, a new material identification at the reported marks, or a lower surface whose cap cannot be filled in this way changes the hypotheses and needs a fresh evaluation.
