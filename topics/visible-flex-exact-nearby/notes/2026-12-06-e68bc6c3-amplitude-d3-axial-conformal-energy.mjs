@@ -16,7 +16,7 @@ export function exactD3AxisPrice(){
    if(co[1]>=I(1)[0])throw Error('angular inverse');
    b=div(mul(q,pinch),sub(U,co));A=div(exp(b),sqrt(k));oscillation.push({g:toFloat(b)[1],A:toFloat(A)[1]});}
  force=mul(sq(A),add(pinch,scale(b,2)));
- const dy=mul(I('.741'),force),allA=I('1.0004'),J=I('.70713804'),e=I('.00001'),moving=exp(mul(I('13.7'),e)),
+ const dy=mul(I('.741'),force),allA=I('1.0004'),J=I('.72899530'),e=I('.00001'),moving=exp(mul(I('13.7'),e)),
   capD=x=>sqrt(sub(sq(I(x)),I('.00002002'))),
   cut=mul(scale(allA,2),mul(exp(add(I('.5005'),e)),add(div(exp(I(-4)),capD('2.0901')),div(I('.0097333034'),capD('2.0967'))))),
   area=div(I(2),sub(U,mul(I('.0002'),moving))),eff=mul(scale(sub(moving,U),2),mul(mul(sqrt(scale(K,2)),allA),area)),

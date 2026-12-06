@@ -13,8 +13,8 @@ export function frozenGreenMass(data,harmonic,{innerStep=2048,cellStep=128}={}) 
   t0=4.625,t1=6.8125,h=I(1/innerStep),hc=I(1/cellStep),rangeU=I('1.001'),
   second=I('9.55'), L=fromHex(data.knots.at(-1)[0]),tt=x=>sub(x,S);
  function southW(t){const a=exp(tt(t));return div(scale(a,2),add(add(U,rho),mul(sub(U,rho),sq(a))));}
- function northY(t){const x=exp(sub(tt(t),L)),y=div(U,x);
-   return add(I('.4175'),add(mul(I('.29125'),add(x,y)),mul(I('.375'),sub(x,y))));}
+ function northY(t){const x=exp(scale(sub(tt(t),L),2)),y=div(U,x);
+   return sqrt(add(I('.4175'),add(mul(I('.29125'),add(x,y)),mul(I('.375'),sub(x,y)))));}
  const at=new Map();let lw=log(southW(I(t0)));
  for(let j=t0*innerStep;j<t1*innerStep;j++){
    if(j%(innerStep/cellStep)===0)at.set(j/innerStep,lw);
@@ -55,7 +55,7 @@ export function frozenGreenMass(data,harmonic,{innerStep=2048,cellStep=128}={}) 
   edgeN=div(mul(sq(I('.0097333034')),exp(add(I('1.001'),scale(e,2)))),den('2.0967')),
   lowerW=sub(I('.63157593'),I('.0001201')),r2=I('4.424261'),areaFactor=mul(exp(negate(scale(e,2))),div(sqrt(lowerW),mul(r2,sqrt(r2)))),
   lowerBulk=mul(I(bulk.weightedWSquaredIntegralLower),mul(k0,areaFactor));
- if(j0[1]>=I('13.7')[0]||jTime[1]>=I(9500)[0]||jAngle[1]>=I(4200)[0]||lowerBulk[0]<=I('.58955')[1])throw Error('profile-transfer budget');
+ if(j0[1]>=I('13.7')[0]||jTime[1]>=I(9500)[0]||jAngle[1]>=I(4200)[0]||lowerBulk[0]<=I('.58876')[1])throw Error('profile-transfer budget');
  return {realLogPerNorm:toFloat(j0)[1],radialLogPerNorm:toFloat(jTime)[1],angularLogPerNorm:toFloat(jAngle)[1],
    southCutoffCostPerTwoPi:toFloat(edgeS)[1],northCutoffCostPerTwoPi:toFloat(edgeN)[1],bothIncludingFactor:toFloat(scale(add(edgeS,edgeN),2))[1],
    normalizedBulkPerTwoPiOnBall:toFloat(lowerBulk)[0]};

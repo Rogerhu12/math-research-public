@@ -1,5 +1,7 @@
 # R502. A uniform threefold axial field and two energy tests for the physical border
 
+**Correction to the northern first integral.** The previous version used $Y(s)$ to propagate the physical radius. For $Y(s)=.4175+.5825\cosh s+.75\sinh s$, the actual equation gives $w\sqrt{Y(2s)}=\mathrm{constant}$. The earlier numbers $.58962774$, $1.41390130$ and $.81381$ came from the incorrect northern integrand. The recalculated values and the updated receipts below use the corrected first integral; the earlier sources and receipts remain in the Git history.
+
 Let $(S^2,\bar g)$ be a regular oriented sphere with an orientation-preserving isometry of order three fixing its two marked poles. Suppose $.999799\le K_{\bar g}\le1.000201$. Use its genuine two-pole conformal coordinate $H+i\phi$ of [R483](R483-a-scalar-border-that-vanishes-by-the-axial-kazdan-warner-identity.md), where $\phi$ has period $2\pi$. Put $X=\partial_H$ and $\bar g=e^{2f}(dH^2+d\phi^2)$. The additive constant of $H$ is free. Then
 $$
  \sup_{S^2}|X|_{\bar g}<1.000376 .
@@ -57,11 +59,11 @@ The last inequality uses $\cosh^2x\ge 1+x^2\ge2|x|$. Also $\int_0^\infty x\opera
 
 ## Flux-energy test for the actual physical equation
 
-Use $d\mu=dA_{\bar g}/(2\pi)$, $F_0=\tanh(H_0-h_0)$ for the frozen $C^9$ profile, and $Z=-a_0\chi F_0$, $1.99947<a_0<2$. The [complete area and cutoff bounds](../notes/2026-12-06-e68bc6c3-amplitude-green-closed-area-and-killing-pairing.md) give $J=\int\chi(1-F_0^2)d\mu>.70713804$. Put $E_G=\|d(H-H_0)\|_{L^2(\bar g,d\mu)}$. Since $dH(X)=1$, $0\le\chi(1-F_0^2)\le1$ and $|X|<1.0004$, the bulk contribution to $-\int dZ(X)d\mu$ is at least $a_0(J-1.0004 E_G\sqrt J)$. For either cutoff, the exact determinant and inverse of $\bar g=r^{-2}(g-dr^2)$ give $|d\tau|_{\bar g}dA_{\bar g}\le (w/r)d\tau d\theta$. The two variations of $\chi$ have mass one each, with $w\le e^{.5005+10^{-5}}w_{\rm cut}$ and the joint-ball lower radii from the previous proof. Thus the total signed cutoff loss is less than $.044244$. On the whole closed sphere the conformal Killing identity $\int|\nabla X|^2 d\mu=\int K_{\bar g}|X|^2d\mu$ used in that proof gives
+Use $d\mu=dA_{\bar g}/(2\pi)$, $F_0=\tanh(H_0-h_0)$ for the frozen $C^9$ profile, and $Z=-a_0\chi F_0$, $1.99947<a_0<2$. The [complete area and cutoff bounds](../notes/2026-12-06-e68bc6c3-amplitude-green-closed-area-and-killing-pairing.md) give $J=\int\chi(1-F_0^2)d\mu>.72899530$. Put $E_G=\|d(H-H_0)\|_{L^2(\bar g,d\mu)}$. Since $dH(X)=1$, $0\le\chi(1-F_0^2)\le1$ and $|X|<1.0004$, the bulk contribution to $-\int dZ(X)d\mu$ is at least $a_0(J-1.0004 E_G\sqrt J)$. For either cutoff, the exact determinant and inverse of $\bar g=r^{-2}(g-dr^2)$ give $|d\tau|_{\bar g}dA_{\bar g}\le (w/r)d\tau d\theta$. The two variations of $\chi$ have mass one each, with $w\le e^{.5005+10^{-5}}w_{\rm cut}$ and the joint-ball lower radii from the previous proof. Thus the total signed cutoff loss is less than $.044244$. On the whole closed sphere the conformal Killing identity $\int|\nabla X|^2 d\mu=\int K_{\bar g}|X|^2d\mu$ used in that proof gives
 $$
  \int|\operatorname{div}X|d\mu\le\sqrt{2K_+}\,(1.0004)\,\mu(\mathbb S^2).
 $$
-Accordingly, replacing $Z$ by $e^jZ$ costs at most $2(e^{13.7\epsilon}-1)\sqrt{2K_+}(1.0004)\mu(\mathbb S^2)<.000776$. At $E_G\le.81381$ the bulk lower bound increases with $J$ throughout $J\ge.70713804$, and strictly exceeds both losses combined. Hence the true effective pairing is positive, forcing $\kappa=0$ by R483.
+Accordingly, replacing $Z$ by $e^jZ$ costs at most $2(e^{13.7\epsilon}-1)\sqrt{2K_+}(1.0004)\mu(\mathbb S^2)<.000776$. At $E_G\le.82711$ the bulk lower bound increases with $J$ throughout $J\ge.72899530$, and strictly exceeds both losses combined. Hence the true effective pairing is positive, forcing $\kappa=0$ by R483.
 
 Here $E_G$ needs an energy bound on the genuine closed metric. Write $ds=d\tau/a$ and $\widetilde A$ for the determinant-one conductivity in $(s,\theta)$. A trial $H_*$ with the unit logarithmic singularities and a conjugate trial $\Phi_*=\theta+\text{periodic function}$ provide the full defect
 $$

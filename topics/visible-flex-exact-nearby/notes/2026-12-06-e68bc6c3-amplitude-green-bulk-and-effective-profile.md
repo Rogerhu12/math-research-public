@@ -1,5 +1,7 @@
 # Frozen Green bulk and transfer to the R501 effective profile
 
+**Correction to the northern first integral.** The previous version used $Y(s)$ to propagate the physical radius. For $Y(s)=.4175+.5825\cosh s+.75\sinh s$, the actual equation gives $w\sqrt{Y(2s)}=\mathrm{constant}$. The earlier numbers $.58962774$, $1.41390130$ and $.81381$ came from the incorrect northern integrand. The recalculated values and the updated receipts below use the corrected first integral; the earlier sources and receipts remain in the Git history.
+
 All bounds use the [R501 final field](../results/R501-an-exact-self-adjoint-newton-row-by-an-angular-change-of-the-residual.md) and the two independent physical metric parameters at its actual final values. The harmonic input is the frozen FE file, Git blob `06884e98284f039250d88d3af7ae484ebe5567e4`. Denote its actual positive unit-mass convolution by $H_0$, its fixed center by $h_0=5.436612632223241$, and write $Z=-a_0\chi\tanh(H_0-h_0)$, $1.99947<a_0=2A_0/\mathrm{ref}<2$.
 
 ## Complete positive bulk and thin ends
@@ -7,15 +9,15 @@ All bounds use the [R501 final field](../results/R501-an-exact-self-adjoint-newt
 On the closed interval $[.5,11.4375]$ the cutoff is exactly one. Uniformly in all material angles the certified integral is
 $$
  \int_{.5}^{11.4375}w_b^2\operatorname{sech}^2(H_0-h_0)\,d\tau
- >3.45307560.
+ >3.44848891.
 $$
-The unweighted $w_b^2$ integral on the same interval exceeds $6.00982513$. The per-$2\pi$ flux coefficient in the area density of $\bar g=(g-dr^2)/r^2$ uses $dA_{\bar g}=w^2\sqrt W\,(2v)^{-3/2}\,d\tau d\theta$. The final $r<2.103382623$, $W>.63157593$ give $\sqrt W/(2v)^{3/2}>.08539938993$. Thus the normalized per-$2\pi$ coefficient $a_0\int\chi\operatorname{sech}^2(H_0-h_0)dA_{\bar g}/(2\pi)$ exceeds $.58962774$ at the base.
+The unweighted $w_b^2$ integral on the same interval exceeds $5.94946230$. The per-$2\pi$ flux coefficient in the area density of $\bar g=(g-dr^2)/r^2$ uses $dA_{\bar g}=w^2\sqrt W\,(2v)^{-3/2}\,d\tau d\theta$. The final $r<2.103382623$, $W>.63157593$ give $\sqrt W/(2v)^{3/2}>.08539938993$. Thus the normalized per-$2\pi$ coefficient $a_0\int\chi\operatorname{sech}^2(H_0-h_0)dA_{\bar g}/(2\pi)$ exceeds $.58884454$ at the base.
 
 The directed calculation uses 1400 dyadic cells of width $1/128$ and no scalar or harmonic solve. For each time cell $[a,b]$ include both ends of every frozen affine element meeting $[a-.002001,b+.002001]$. The maximum of $|H_{i,0}-h_0|+\sum_{j>0}|H_{ij}|$ at these vertices bounds the absolute value of the true $H_0-h_0$ throughout the whole cell, since interpolation and convolution have positive weights of unit mass. At this upper bound $x$, $4/(e^x+e^{-x})^2$ is a uniform lower bound for the integrand factor. All input doubles are read at their exact dyadic values.
 
-For the south part set $t=\tau-\tau_S$ and $s=\sqrt{1-.998^2}$. Up to $\tau=4.625$ the [R487 true metric](2026-12-06-e68bc6c3-R487-directed-metric-time-model.mjs) gives exactly $w=2e^t/[1+s+(1-s)e^{2t}]$. On $[4.625,6.8125]$, accumulate $\log w$ on 4480 cells of width $1/2048$, enclosing the actual $u$ with the Q160 point evaluator and its flat-switch error. The known true $|u'|=|k|<9.55$ gives midpoint error at most $9.55\Delta^2/4$ per integral. On $\tau\ge6.8125$, all controlled layers have ended and $wY$ is exactly constant, where $Y=.4175+.5825\cosh(t-L)+.75\sinh(t-L)$ and $L$ is the final frozen knot. The bounded mid-entry $1.39104162<w(6.8125)<1.39815442$ supplies the multiplicative constant. The bound $|u|<1.001$ transfers each midpoint or left-end estimate to the full mass cell. These three formulas match the actual physical parameters, with the same true time origin used in R497.
+For the south part set $t=\tau-\tau_S$ and $s=\sqrt{1-.998^2}$. Up to $\tau=4.625$ the [R487 true metric](2026-12-06-e68bc6c3-R487-directed-metric-time-model.mjs) gives exactly $w=2e^t/[1+s+(1-s)e^{2t}]$. On $[4.625,6.8125]$, accumulate $\log w$ on 4480 cells of width $1/2048$, enclosing the actual $u$ with the Q160 point evaluator and its flat-switch error. The known true $|u'|=|k|<9.55$ gives midpoint error at most $9.55\Delta^2/4$ per integral. On $\tau\ge6.8125$, all controlled layers have ended and $w\sqrt{Y(2(t-L))}$ is exactly constant, where $Y(s)=.4175+.5825\cosh s+.75\sinh s$ and $L$ is the final frozen knot. The bounded mid-entry $1.39104162<w(6.8125)<1.39815442$ supplies the multiplicative constant. The bound $|u|<1.001$ transfers each midpoint or left-end estimate to the full mass cell. These three formulas match the actual physical parameters, with the same true time origin used in R497.
 
-On the real R501 joint ball of radius $\epsilon\le10^{-5}$ about $v_b+c$, $|c|\le10^{-8}$, use $W>.63157593-.0001201$, $2v<4.424261$ and $w^2\ge e^{-2\epsilon}w_b^2$. The same normalized bulk then exceeds $.58955$. On the two supports of $\chi_\tau$ the base has $r>2.0901,2.0967$, and $w_\mathrm{cut}=e^{-4},\,w_\mathrm{cut}<.0097333034$, respectively. Each cutoff has total variation one. For the perturbed near field bound $w^2/(2v)$ using $w^2\le w_\mathrm{cut}^2e^{1.001+2\epsilon}$ and $2v>r_{\min}^2-2(\epsilon+10^{-8})$. Since $\sqrt W\le\sqrt{2v}$ on real angles, the full normalized sum $a_0\int|\chi_\tau|dA_{\bar g}/(2\pi)$ is less than $.00053520$.
+On the real R501 joint ball of radius $\epsilon\le10^{-5}$ about $v_b+c$, $|c|\le10^{-8}$, use $W>.63157593-.0001201$, $2v<4.424261$ and $w^2\ge e^{-2\epsilon}w_b^2$. The same normalized bulk then exceeds $.58876$. On the two supports of $\chi_\tau$ the base has $r>2.0901,2.0967$, and $w_\mathrm{cut}=e^{-4},\,w_\mathrm{cut}<.0097333034$, respectively. Each cutoff has total variation one. For the perturbed near field bound $w^2/(2v)$ using $w^2\le w_\mathrm{cut}^2e^{1.001+2\epsilon}$ and $2v>r_{\min}^2-2(\epsilon+10^{-8})$. Since $\sqrt W\le\sqrt{2v}$ on real angles, the full normalized sum $a_0\int|\chi_\tau|dA_{\bar g}/(2\pi)$ is less than $.00053520$.
 
 ## The effective frozen pairing on the real joint ball
 
@@ -43,7 +45,7 @@ These terms and $2e^{2\gamma}\gamma_\tau$ give $|E_\tau|<245\epsilon$. For the f
 Let $X$ be the actual axial Green vector of this same full metric. Suppose on the support of $\chi$ and its derivative there are bounds $dH_0(X)\ge h\ge0$, $|X^\tau|\le M_\tau$, $|X^\theta|\le M_\theta$, with components in the original material time. Then the actual pairing $\Lambda=-\int d(e^jZ)(X)dA_{\bar g}$ satisfies
 $$
  {\Lambda\over2\pi}\ \ge\
- .58955 e^{-13.7\epsilon}h-.00053520 e^{13.7\epsilon}M_\tau
+ .58876 e^{-13.7\epsilon}h-.00053520 e^{13.7\epsilon}M_\tau
  -2e^{13.7\epsilon}\epsilon(9355M_\tau+4110M_\theta)
       {\mathrm{area}_{\bar g}\over2\pi}.
 $$

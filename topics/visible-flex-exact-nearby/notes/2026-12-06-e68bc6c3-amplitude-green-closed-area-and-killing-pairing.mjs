@@ -10,7 +10,7 @@ export function massAllocation(harmonic,data,prior){
   dv=new DataView(bytes.buffer,bytes.byteOffset,bytes.byteLength),h=T.map((_,i)=>{let a=abs(sub(I(dv.getFloat64(8*25*i,true)),center));
     for(let j=1;j<25;j++)a+=abs(I(dv.getFloat64(8*(25*i+j),true)));return a;});
  function southW(t){const x=exp(sub(t,sJoin));return div(scale(x,2),add(add(U,s),mul(sub(U,s),sq(x))));}
- function northY(t){const x=exp(sub(sub(t,sJoin),L)),y=div(U,x);return add(I('.4175'),add(mul(I('.29125'),add(x,y)),mul(I('.375'),sub(x,y))));}
+ function northY(t){const x=exp(scale(sub(sub(t,sJoin),L),2)),y=div(U,x);return sqrt(add(I('.4175'),add(mul(I('.29125'),add(x,y)),mul(I('.375'),sub(x,y)))));}
  const n1=mul(p(un),northY(I(t1))),a0=southW(I(t0)),growth=exp(scale(mul(ds,um),1,2)),newScale=exp(eps),
   rw=I('1.0837'),r0=I('2.1021'),cutWmin=I('.6314'),rAux=sqrt(sub(sq(r0),cutWmin)),
   metric=directedR487Metric(data,{eta:4.061398403453756e-6,lambda:6.581255954053919e-7,order:0}),lo0=t0*128,hi1=t1*128,

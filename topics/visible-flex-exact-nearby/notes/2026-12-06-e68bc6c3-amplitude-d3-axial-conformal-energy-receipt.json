@@ -1,5 +1,4 @@
 {
-  "runtime": "V8",
   "axis": {
     "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
     "Krange": [
@@ -36,7 +35,7 @@
     "axisUpper": 1.0003753327880665,
     "entireCutCost": 0.04424336769411373,
     "effectiveProfileCost": 0.0007755851954683212,
-    "greenEnergyThresholdLower": 0.8138145425840323
+    "greenEnergyThresholdLower": 0.827110885590832
   },
   "round": {
     "logConformalDistance": 0.0006543479673964897,
