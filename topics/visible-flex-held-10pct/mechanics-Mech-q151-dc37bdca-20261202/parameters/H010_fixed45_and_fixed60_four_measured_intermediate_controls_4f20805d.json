@@ -1,0 +1,44 @@
+{
+  "sources": [
+    {
+      "degree": 45,
+      "index": 0,
+      "path": "results/runs/47698475120/extension-1-publish-original-numerical-documents-of-three-completed-298-readers/output/three_amplitude_archives/H010_45/H010_fixed45_i00_resumed_3009_and_measured_3045.json",
+      "bytes": 45530,
+      "git": "04f0a91f8999f2f42c00a92e2a4a781bb7675d82",
+      "source_commit": "57456026f562f0ca5900010522bb98445b4b110d",
+      "sha256": "06846477609bccad5fd5df02bbdfc64166ae3f303596f9e3351ab54f25be36a7",
+      "iteration": 81
+    },
+    {
+      "degree": 45,
+      "index": 4,
+      "path": "results/runs/47698475120/extension-1-publish-original-numerical-documents-of-three-completed-298-readers/output/three_amplitude_archives/H010_45/H010_fixed45_i04_resumed_3009_and_measured_3045.json",
+      "bytes": 45858,
+      "git": "62180c10f33589de91b59ed783ed805f740bf92e",
+      "source_commit": "57456026f562f0ca5900010522bb98445b4b110d",
+      "sha256": "2ec57bb07fc1c7fec373dc392032576ec8b5191566eded5366f8ee4af0f982c7",
+      "iteration": 81
+    },
+    {
+      "degree": 60,
+      "index": 0,
+      "path": "results/runs/47698475120/extension-1-publish-original-numerical-documents-of-three-completed-298-readers/output/three_amplitude_archives/H010_60/H010_fixed60_i00_resumed_3009_and_measured_3045.json",
+      "bytes": 53595,
+      "git": "7b56138207410e96fe2c749e09e5115ce86d49a3",
+      "source_commit": "57456026f562f0ca5900010522bb98445b4b110d",
+      "sha256": "f902372f34010fa8952963d761709ce4e38a23789540eb3d9b59d79a262741e1",
+      "iteration": 82
+    },
+    {
+      "degree": 60,
+      "index": 4,
+      "path": "results/runs/47698475120/extension-1-publish-original-numerical-documents-of-three-completed-298-readers/output/three_amplitude_archives/H010_60/H010_fixed60_i04_resumed_3009_and_measured_3045.json",
+      "bytes": 48309,
+      "git": "2a642c985c7cb025f354590a8e0410b1dba7c94c",
+      "source_commit": "57456026f562f0ca5900010522bb98445b4b110d",
+      "sha256": "8b1f2ea658d3f0e8dabb2b09ec61ae3db782ab3ef850ca7d8b52bda93165aa52",
+      "iteration": 81
+    }
+  ]
+}
