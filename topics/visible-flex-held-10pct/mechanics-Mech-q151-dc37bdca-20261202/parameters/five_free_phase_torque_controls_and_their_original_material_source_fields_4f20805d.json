@@ -1,0 +1,159 @@
+{
+  "cases": [
+    {
+      "body": "H020",
+      "ownership": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47615756103/extension-1-H020-true-fine-history-free-amplitude-torque-peak-own-next-material-space/output/selected_original/ownership.json",
+        "sha256": "d7fb985e5c4272856076f7f6227e834d275ecf50c5bd79d3f7c0229da4525abe",
+        "bytes": 4894,
+        "git_blob": "41dfd8dccee0c86c77bd566dbdda19d51603f179"
+      },
+      "response": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47615756103/extension-1-H020-true-fine-history-free-amplitude-torque-peak-own-next-material-space/output/material_frame_response.json",
+        "sha256": "72a40bd6be0b232ebe37febf858f7c64782242ca2517f083adedb90720b3e234",
+        "bytes": 8391,
+        "git_blob": "fd1e9d2a1b475dbae4da2ba768ada4837cb39d21"
+      },
+      "source": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47615756103/extension-1-H020-true-fine-history-free-amplitude-torque-peak-own-next-material-space/output/selected_original/material_source.json",
+        "sha256": "e9107f9f241568503435c985d6eec44b2db79b1037e941dabb449e93f76f4be2",
+        "bytes": 24111,
+        "git_blob": "0bebafeb8ae2d21dcd6ed987bee7ebe6edaa7210"
+      },
+      "original_point": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47615756103/extension-1-H020-true-fine-history-free-amplitude-torque-peak-own-next-material-space/output/selected_original/point_result.json",
+        "sha256": "3c8f3ccaf03e23215e1cbc64e76953a410fee7d3e9e851959e971023cb55eae8",
+        "bytes": 10734,
+        "git_blob": "75a2ee135c26ff63b2b3c387ac2f9005e6adb484"
+      }
+    },
+    {
+      "body": "H040",
+      "ownership": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47615756103/extension-1-H040-true-fine-history-free-amplitude-torque-peak-own-next-material-space/output/selected_original/ownership.json",
+        "sha256": "a1aaf414d1c68eba5be66fe42be05884b4fa4761a0339fcc5d89d661420cee3d",
+        "bytes": 4894,
+        "git_blob": "561b00f52b287594a4644603793305d6b5689813"
+      },
+      "response": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47615756103/extension-1-H040-true-fine-history-free-amplitude-torque-peak-own-next-material-space/output/material_frame_response.json",
+        "sha256": "3aeb8e64cc8097f8e30ed0b18c1b25bd21b6e7b4242ad8fa701d752ae388d66d",
+        "bytes": 8372,
+        "git_blob": "60e097dd00d37c8481bafd1dc94971c6e85764ef"
+      },
+      "source": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47615756103/extension-1-H040-true-fine-history-free-amplitude-torque-peak-own-next-material-space/output/selected_original/material_source.json",
+        "sha256": "385da0fb93337a1983c80c572236bd7e658163677cec0028e90aedf568947e1d",
+        "bytes": 24111,
+        "git_blob": "16f2587fa7ee728dd4c578c117a551d575bffc12"
+      },
+      "original_point": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47615756103/extension-1-H040-true-fine-history-free-amplitude-torque-peak-own-next-material-space/output/selected_original/point_result.json",
+        "sha256": "44279267a441801251aff09b2d934d6730a8ca9dbee945e6319a651b7a8057de",
+        "bytes": 10699,
+        "git_blob": "4728e9cc67c7ceb8281ee094aa8c18c335807b0f"
+      }
+    },
+    {
+      "body": "H010",
+      "ownership": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47615756103/extension-1-H010-true-fine-history-free-amplitude-torque-peak-own-next-material-space/output/selected_original/ownership.json",
+        "sha256": "8a92b7ee5497830f6d9d2b49b360f70220aef52b3634dd36c103928004674a6a",
+        "bytes": 4880,
+        "git_blob": "67c1b4ae38c2ee54cd3e661d2e45da3352b0601e"
+      },
+      "response": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47615756103/extension-1-H010-true-fine-history-free-amplitude-torque-peak-own-next-material-space/output/material_frame_response.json",
+        "sha256": "fe3a117b8c89a750e782bd4033cacca09f9ac7966ba17265f8e10d2a964ac085",
+        "bytes": 8388,
+        "git_blob": "257980e5b28adf56f25e6fd7d2ae886a6f84fbbc"
+      },
+      "source": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47615756103/extension-1-H010-true-fine-history-free-amplitude-torque-peak-own-next-material-space/output/selected_original/material_source.json",
+        "sha256": "70e1f5a828291edffcdce57eba07990e463a55f736fca2206b7f4cd417460bd4",
+        "bytes": 24110,
+        "git_blob": "f208ed056ec6492857d70080cb0eedbdb67c8e62"
+      },
+      "original_point": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47615756103/extension-1-H010-true-fine-history-free-amplitude-torque-peak-own-next-material-space/output/selected_original/point_result.json",
+        "sha256": "58d3fc2a7036db8dde60f47e6f42642501230f4f9a39b7958fb9169079c5232a",
+        "bytes": 10645,
+        "git_blob": "8a0f5885f4b0e24f2b075a41ce25d149016ed959"
+      }
+    },
+    {
+      "body": "H080",
+      "ownership": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47615756103/extension-1-H080-true-fine-history-free-amplitude-torque-peak-own-next-material-space/output/selected_original/ownership.json",
+        "sha256": "f6ae8499b51a406754ef7bb56ccea6e9570de7fa9ec08a89778ed023e3cab2a4",
+        "bytes": 4898,
+        "git_blob": "f047fec332e6ab7f444410e158c75ff80a0439f4"
+      },
+      "response": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47615756103/extension-1-H080-true-fine-history-free-amplitude-torque-peak-own-next-material-space/output/material_frame_response.json",
+        "sha256": "067265d3bbc995c774baec9732737a406eb67d69fae2bc422411e8412b180ca4",
+        "bytes": 8298,
+        "git_blob": "7916611e3332b3092b5965ee8c43dc3baf08c836"
+      },
+      "source": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47615756103/extension-1-H080-true-fine-history-free-amplitude-torque-peak-own-next-material-space/output/selected_original/material_source.json",
+        "sha256": "c7d39cbd0689cf720163611de87656a638ab355a43e555db7c2779882476c275",
+        "bytes": 24105,
+        "git_blob": "0fb99b28a397687438fd3a16d47fb4acb5264c10"
+      },
+      "original_point": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47615756103/extension-1-H080-true-fine-history-free-amplitude-torque-peak-own-next-material-space/output/selected_original/point_result.json",
+        "sha256": "1a971e86b4fc3d497c859a858e01df396d9b4b60ca18dddf2beab081099b643e",
+        "bytes": 10673,
+        "git_blob": "a88712fa3624fafcc7a7868aa3c0673a7efc4da5"
+      }
+    },
+    {
+      "body": "D150",
+      "ownership": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47615756103/extension-1-D150-true-fine-history-free-amplitude-torque-peak-own-next-material-space/output/selected_original/ownership.json",
+        "sha256": "f1aa7867b90474ca5463d92763be7581e789193fe6c68f12bd07aa4a44f7c5dd",
+        "bytes": 4936,
+        "git_blob": "acd36a059cd5b74206b66c43965ae98be19c67bd"
+      },
+      "response": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47615756103/extension-1-D150-true-fine-history-free-amplitude-torque-peak-own-next-material-space/output/material_frame_response.json",
+        "sha256": "acc3e13ac1e0b80426c381d4703940c6a37bf071ab54117c7b3506e51c400cb1",
+        "bytes": 28158,
+        "git_blob": "ae068a3529107cdeeae43ca92f56bc49bf69feda"
+      },
+      "source": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47615756103/extension-1-D150-true-fine-history-free-amplitude-torque-peak-own-next-material-space/output/selected_original/material_source.json",
+        "sha256": "4a4316d54d261d4dd23a5f0ca8cd04c9ad49075ead20c3cdd312aa901da6f555",
+        "bytes": 27340,
+        "git_blob": "7da256e6ffa61eab5af9b199fe3164b9c4921c57"
+      },
+      "original_point": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47615756103/extension-1-D150-true-fine-history-free-amplitude-torque-peak-own-next-material-space/output/selected_original/point_result.json",
+        "sha256": "dd731e52a8cd64c3fd594250569b6498af7953cc3264be76282d3eb8c4d117ce",
+        "bytes": 10688,
+        "git_blob": "e02afbd14fb81311a96a8d7d53053ba31352b463"
+      }
+    }
+  ]
+}
