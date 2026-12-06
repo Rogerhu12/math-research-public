@@ -15,3 +15,17 @@ The physical effect on the incoming bending equation is different. If \(k=m^2-1\
  z_v=k\ell z-m^2 Q_d H,\qquad H_v=k\ell^2 z/Q_d-m^2\ell H .
 \]
 Even though the height cancels, the transfer contains both \(Q_d\) and its reciprocal. The two independent columns of the true subsequent flare operator and the previously stored complete elbow propagators act on the changed regular input. In an angular truncation whose reduced matrix changes determinant sign the reconstructed field may be examined at one fixed \(d\) on every other order. Comparing different roots \(d_M\) without a subsequent fixed-\(d\) test would change the reference metric at every order. No root of a truncation alone supplies an infinite periodic bending field or a nonlinear flex.
+
+## Actual periodic boundary fields after changing the physical collar
+
+Run 47608014167, job 145950977741, computed 121 real collar parameters on each of seven angular truncations ending at modes 6, 9, 12, 15, 18, 21 and 24. The first four square elbow propagators were restored unchanged from the previous run. The last three were newly integrated. The singular determinant had 4, 8 and 14 sign changes already at orders 6, 9 and 12. Its successive roots are only finite-section diagnostics. Three specific collar parameters were held fixed separately while developing a spatial velocity field at all seven truncations. The finest results were as follows.
+
+| Physical collar parameter η | Lower seam singular value | Actual normalized elbow Gram rate | Relative last-mode leakage |
+|---:|---:|---:|---:|
+| .35704264660676327 | .00004744572 | .71896911 | 3.19808 |
+| .39718218624591833 | .00002287933 | 1.07764248 | 3.19824 |
+| .7474275662501654 | .00001841561 | .72078403 | 3.19935 |
+
+The polar regular line and the entire lower flare were included. The Gram rate comes from the developed position velocity and its two material derivatives. The saved large leakage and the finite physical Gram rate prevent interpreting these small boundary residuals as nonzero isometric bending fields. The normalized directions have small terminal yaw components .02758048, .02387549 and −.00046124 respectively. For the unchanged collar parameter the computed lower projective slope agreed with the archived calculation within 3.95e−9. Reference metrics at distinct values of η have different collar coefficients.
+
+Artifact 15969768737, 6605818 bytes, SHA-256 `0b6588ad45d0c83ef56c218685f113ea16e2bc28d2d97b29fb72fcb38673e6fc`. It contains the two independent flare columns, physical changes at all 121 parameters, all seven sign scans, three new full elbow propagators and 21 developed fields with both reflection parities. Source `f1acbbf6964bc10ce6c8247021e76b15b5dee146`.
