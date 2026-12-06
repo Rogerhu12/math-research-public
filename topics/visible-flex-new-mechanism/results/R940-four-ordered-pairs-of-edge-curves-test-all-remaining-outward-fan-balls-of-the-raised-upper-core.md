@@ -1,0 +1,48 @@
+# Four ordered pairs of edge curves test all remaining exterior fan balls of the raised upper core
+
+Consider the actual compact upper core bounded by the single-valued Enneper top, the raised radial floor and the vertical curtain, with their two regular closed spatial intersections. The three smooth faces already have exterior radius-\(S=.9996\) balls against the entire upper core, including their continuous limiting face normals on each edge. The two edge cones have angle in \((0,\pi)\), both incident faces are \(C^2\) up to each edge, and on either edge the curvature in every outward cone direction obeys \(N\cdot C''(u)/|C'(u)|^2<1/S\). These facts are established for the original geometry by the [directed full-angle curvature test](R940-the-raised-core-has-a-complete-directed-curvature-cover-and-its-true-rotational-neck-adds-no-new-finite-ball-defect.md), [whole floor and curtain proof](R940-the-entire-raised-core-is-vertically-ordered-and-its-floor-and-curtain-have-global-exterior-ball-certificates.md) and [top graph proof](R940-all-opposite-half-radius-balls-on-the-complete-Enneper-hard-disk-are-separated-by-399-exact-simplex-coefficients.md). The [two complete fans against the lower solid](R940-all-exterior-normal-directions-of-the-raised-lower-fan-clear-the-entire-lower-core.md) are separate.
+
+Under these hypotheses the following test is sufficient and necessary for all upper-fan exterior balls against the upper solid:
+\[
+ |q-p|^2-2S\max_{n\in\mathcal N(p)}n\cdot(q-p)\ge0
+ \quad\text{for \(p,q\) on either of the two edges.}                    \tag{1}
+\]
+Here \(\mathcal N(p)\) is the unit minor arc of the outward normal cone. Four ordered pairs of one-dimensional curves suffice, and all fan directions are retained.
+
+To prove sufficiency, fix an edge source \(p\) and a unit cone normal \(n\) strictly between the two endpoint normals. For small positive \(s\), \(p\) is a nearest point to \(p+sn\). Locally this follows directly from the two \(C^2\) face defining functions with independent outward gradients \(n_1,n_2\): for any point \(x\) of the solid near \(p\), \(n_i\cdot(x-p)\le C|x-p|^2\), and \(n\) is a finite nonnegative combination of \(n_1,n_2\). The compact portion away from \(p\) cannot violate nearest-point minimality for sufficiently small \(s\).
+
+Suppose the nearest-point property fails at some \(s_1<S\). Since all the inequalities \(|x-p|^2-2s\,n\cdot(x-p)\ge0\) are linear in \(s\), there is a first endpoint \(s_*\in(0,s_1)\) of the interval on which they hold. Take \(s_j\downarrow s_*\) from the failing side and choose a nearest point \(q_j\) of the actual compact solid to \(p+s_j n\). After passing to a subsequence \(q_j\to q\), and \(p,q\) are both nearest at \(s_*\). The centers are outside the solid for all sufficiently large \(j\), since their distance tends to \(s_*>0\).
+
+If \(q\ne p\) and lies on either edge then the tie gives \(n\cdot(q-p)=|q-p|^2/(2s_*)\), contradicting (1) since \(s_*<S\). Otherwise \(q\ne p\) is in a smooth face, with its unit outward normal \(m=(p+s_*n-q)/s_*\). For its exterior ball at \(q+Sm\), the squared distance from \(p\) minus \(S^2\) equals \((1-S/s_*)|q-p|^2<0\), contrary to the proved face ball.
+
+Finally if \(q=p\), smooth-face nearest points \(q_j\) would have outward normals converging to \(n\), whereas the only possible limiting smooth-face normals at \(p\) are the two endpoints of its cone. The remaining subsequence belongs to one of the spatial edges; (1) already gives \(|q_j-p|^2-2s_jn\cdot(q_j-p)\ge0\) since \(s_j<S\), again impossible. This also explains the diagonal handling below: in the limit along a regular edge the divided defect is \(|C'|^2-Sn\cdot C''>0\) on this particular input. Once all radii \(s<S\) are valid the inequalities at \(S\) follow by continuity. Necessity follows by taking target points on the actual two edge curves.
+
+## Actual two-parameter check
+
+The source material angle is reduced by the two coordinate reflections to \(u\in[0,\pi/2]\); the target angle is \(u+h\) for \(-\pi\le h\le\pi\). Both material charts, including the outward cone as an unoriented set, transform by these reflections. The two edge positions are \((P(u),H+q^2\cos2u-RN_z)\) and \((P(u),f(|P(u)|))\). For source tangent \(T\), start normal \(n_0\) and final normal \(n_1\), the source normalization has \(e=T\times n_0,\ n_1=n_0\cos\psi+e\sin\psi,\ 0<\psi<\pi\). The maximum of \(d\cdot(n_0\cos\theta+e\sin\theta)\) on \(0\le\theta\le\psi\) is attained at an endpoint if the initial derivative is nonpositive or the final derivative is nonnegative. Otherwise the positive square root of \((d\cdot n_0)^2+(d\cdot e)^2\) is an upper bound. The actual three-dimensional chord is used before maximizing.
+
+For identical source and target edges the calculation can divide (1) by \(h^2\) without evaluating a singular expression near \(h=0\). Let \(D_P=\Delta P/h,\ E_P=(\Delta P-hP')/h^2\). Trigonometric divided differences with rigorously enclosed Taylor remainders give these vectors and the corresponding top height. At the lower edge set \(\rho_1=|P(u)|,\ \rho_2=|P(u+h)|\). Then
+\[
+ D_\rho=\frac{2P\cdot D_P+h|D_P|^2}{\rho_1+\rho_2},\qquad
+ E_\rho=\frac{2P\cdot E_P+|D_P|^2-\rho'_1D_\rho}{\rho_1+\rho_2}.
+\]
+The lower vertical divided remainder is \(f'(\rho_1)E_\rho+\tfrac12 f''(\xi)D_\rho^2\) for some \(\xi\) between the two radii. The tangent linear term is perpendicular to the entire source normal arc. The raw, unscaled chord test remains available away from the diagonal.
+
+The absolute raised height uses the actual initial roll and the definite integral of \(y/\sqrt{1-y^2}-y_0/\sqrt{1-y_0^2}\); its signed increment is enclosed on each radial subinterval, and the true primitive is monotone. The original quarter symmetry gives \(g=w_0+d_0+r_s(\cos\gamma_0-\sin\gamma_0)\) for the first ramp position \((w_0,d_0)\) and turn \(\gamma_0\). Its very small vertical ramp value satisfies \(0\le d_0\le\tau\sin\gamma_0\). Thus the enclosure uses the actual height and its genuine one-sided smooth extension. It never compares a stored curvature sample to an edge chord in place of the height.
+
+[Directed four-pair kernel](../scripts/r940_enclose_all_four_ordered_pairs_of_raised_core_rim_curves_and_their_entire_outward_normal_cones.py) · [Fixed cover input](../computations/r940-whole-two-rim-edge-pair-cover-of-the-raised-core-20261206.json)
+
+## Three whole ordered domains have now been proved on the fixed input
+
+The first whole two-angle run **47637036189**, job **146042510372**, was triggered by `0c4e92e1b62074d5b9b23c4491598d36f4c8d037`. Its full four-domain partition took **7.77948 seconds** for **180,000** boxes in the scientific loop. It retained **34,719** certified leaves, **55,368** unresolved fine cells and **82** pending cells. The result for each complete ordered square, normalized to area one, is:
+
+| Source edge | Target edge | Strictly certified normalized area |
+|---|---|---:|
+| Upper | Upper | 1 |
+| Upper | Lower | 1 |
+| Lower | Upper | 1 |
+| Lower | Lower | \(8498295/2147483648\) |
+
+The total four-domain certified area is \(6450949239/2147483648\), with \(2138985353/2147483648\) remaining. The latter comprises exclusively lower-edge self pairs. No negative point was certified by this pass. An uncertified interval enclosure is not a negative point.
+
+Run artifact **15982471931**, **618,370 bytes**, SHA256 `eac45f8df270f77f32f3794d0d7c88f6661c18f0e5f55600d0b9e3e1259dcda2`, retains all four complete partitions in `cover.json` (3,546,742 bytes, member SHA256 `3b15bc993ec9650fdaef3f6b4e59cfd62cfcf11a971f251665c765977365344d`). The three complete ordered tests and the first-cut argument in this note prove that **the entire upper normal fan now clears every point of the upper solid**. The independent proof against the lower solid therefore finishes both-solid exterior balls for that complete upper fan. To finish the lower fan against the upper solid it remains sufficient to prove only its self-pair inequality. [All ordinary lower-core normal balls and the complete initial diameter](R940-all-lower-core-normal-balls-clear-the-whole-core-and-the-complete-initial-parallel-body-keeps-the-strict-diameter-budget.md)
