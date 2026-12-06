@@ -73,3 +73,60 @@ For a plane unit direction making angle \(\phi\), the support of the centered co
 For the separate single-shape cap problem, a quarter-period **material shift of the initial belt alone** has four-point error exactly \(a-b>3.06840909\), by applying a quarter rotation to these same four axis labels before the covariance argument. Such a shift alone preserves the belt image. It is a different use of the input from the five genuinely different shapes in the present motion.
 
 [Reproduction source](../scripts/r940_transport_two_opposed_stadium_axes_through_an_entire_isometric_constant_negative_curvature_belt_in_all_phases.py), source commit **99eb26b836a1e8e1acc2026953bf70de6a66d34d**, blob **bd8c05633dfba6d46899bd656c6bb3448e8f753a**. Run **47682881004**, job **146187741547**, artifact **16001113985**, 13,304,084 bytes, SHA-256 **306d54df947598e037a2ae819be3d1a894490bd321927aa0cdd75af4f5091a2c**. It records 2048 material points on each of nine radial sections of five true developed states, including positions, both tangent columns, three second derivatives, normals and principal curvatures. A separate 1024-point development and doubled time discretization differed by at most \(3.62\,10^{-12}\) in the terminal recorded states. The largest independent spatial-jet check was \(1.12\,10^{-11}\). Observed outer-circle height oscillations range from \(1.64\,10^{-6}\) to \(6.08\,10^{-6}\). The analytic existence, full-radius and diameter conclusions above use the differential and directed inequalities rather than extrapolating these sampled oscillations.
+
+## An explicit closed spatial family preserving the whole negative-curvature belt
+
+The same solutions on the same material \(s\)-circles extend to \(|v|\le.42\). In the two characteristic comparisons above replace \(W\) by \(.42\); \(\tan(\arctan(.92)+.42(d^2 .42)(.93))<.93\) and \(1-(1+.93^2)(1.04+d^2 .42).42>.18\). We use this extension only to construct an explicit transition to physical caps. The retained middle \(|v|\le.30\) is the exact common metric already proved.
+
+Write \(R=.996,\ H=3.61,\ \epsilon=10^{-5}\). In the \(xz\)-plane let \(D_\tau=\Omega_\tau\ominus RB^2\), where \(\Omega_\tau\) is the convex disk of the initial-data circle at phase \(\tau\). Its positive curvature radius \(R_\tau(\theta)-R\) gives a smooth strictly convex boundary. Use the same transverse cylindrical cap principle as [the earlier nonplanar filling of a different ring](R940-a-complete-transverse-cylindrical-cap-lengthens-the-shortest-route-between-opposite-material-marks-and-carries-eight-true-common-metric-patches.md). Here the core is explicitly smoothed **before** adding the radius-\(R\) ball. Set
+\[
+ a=\mathrm{gauge}_{D_\tau}(x,z)^2,\qquad b=(x^2+y^2)/H^2,\qquad
+ K=\{\max(a,b)\le1\},\qquad K_\epsilon=\{(a+b+\chi_\epsilon(a-b))/2\le1\}.
+\]
+Take \(\chi_\epsilon(x)=\int_{-1}^1 |x-\epsilon t|\,35(1-t^2)^3\,dt/32\). It is convex, even, at least \(|x|\), at most \(|x|+\epsilon\), and exactly \(|x|\) outside the transition. The defining maximum is nondecreasing in its two entries. Both sets are convex and
+\[
+ \sqrt{1-\epsilon}\,K\ \subset K_\epsilon\subset K.
+\]
+The only possible singular point of the planar squared gauge is at \((x,z)=0\), where \(b\) alone defines the boundary. On the transition, \(a,b>1-2\epsilon\) at level one. The radial derivative is \(2(w a+(1-w)b)>0\) with \(0\le w\le1\); on each pure branch it is two. This gives a \(C^4\) convex core with smooth phase dependence at the boundary. Its parallel surface \(S=\partial(K_\epsilon+RB^3)\) is a closed \(C^2\) sphere with reach at least \(R\), by the outward support planes and the inward radius-\(R\) rolling balls. Its boundary is parametrized by the radial foot and its actual outward normal. All phases use a common smooth sphere as material domain.
+
+Since \(|x|\le A-R\) on every planar inner disk, \(((A-R)^2+1.11^2)/3.61^2<1-2\epsilon\). Thus on \(|y|<1.11\) the full core slice is exactly \(D_\tau\) and the parallel-body boundary is exactly \(\Gamma_\tau(s)+ye_y\). The opposite containment follows from projecting the entire core into \(D_\tau\). This leaves an open overlap for the following Cauchy-data insertion. The material identification on the cylindrical zone is by its original common arclength \(s\). It extends to both caps: use the planar inner foot angle \(\theta_\tau(s)\) in the core radial-ray parametrization, and continue this angular reparametrization by a smooth isotopy supported off the two cap poles. Near the overlap the cap ray parameter can be chosen as \(\arctan(y/H)\), independently of \(s\). At \(a=1\) the outward core foot is exactly the normal offset that returns to \(\Gamma_\tau\). This gives a fixed smooth material atlas including the two poles.
+
+For \(y\ge0\), let \(j=y\) up to \(y=.30\). On \([.30,.66]\) change \(j'\) from \(1\) to \(-1\) by \(1-2(3z^2-2z^3)\), with normalized segment coordinate \(z\). Continue with \(j'=-1\) up to \(.82\), then \(j'=-1+3z^2-2z^3\) up to \(1.10\), then set \(j=0\). This is \(C^2\) and satisfies
+\[
+ 0\le j\le .4125,\qquad |j'|\le1,\qquad |j''|\le25/3 .
+\]
+Use its odd extension to negative \(y\). Replace the cylindrical zone by
+\[
+ Y(s,y)=X(s,j(y))+(y-j(y))e_y .
+\]
+The formula agrees to every available spatial derivative on an open overlap with the exterior closed cap. The original four marks are preserved pointwise at every phase and the entire middle region is the exact negative-curvature annulus. The two exterior metrics in this closed **geometric** family have not been shown to be common.
+
+For completeness put \(J=.42,\ e_0=\tfrac12 d(.93)J^2<.003282\). The change in position relative to \(S\) is everywhere at most \(e_0\). With \(V=X_v,\ E=X_s/P\), the angular column of \(dY\) differs from its original unit tangent by at most \((\cosh(dJ)-1)+dJ\). The other column differs from \(e_y\) by at most \(d(.93)J\). Thus lengths increase by at most \(1+\eta<1.025\) along every original curve. To control curvature let \(N_*\) be the actual unit normal of \(Y\). Relative to \((\partial_y,P^{-1}\partial_s)\), the diagonal Gram entries are \(1-j'(1-j')|V-e_y|^2\) and \(1\); the off-diagonal is \((1-j')E\cdot e_y\). Since \(E_v=mN\) and \(|N_v|\le D_*=\sqrt{d^2+d^2(.93)^2}\), one has \(|E\cdot e_y|\le dD_*J^2/2\). The smaller metric eigenvalue is therefore at least \(g_* =1-(d(.93)J)^2/4-dD_* J^2\).
+
+The second-form entries in that frame have absolute upper bounds
+\[
+ d(.93)+(25/3)d(.93)J,\qquad d,\qquad
+ 1+(d^2J)\,2d(.93)J .
+\]
+Indeed \(Y_{yy}=j'^2 nN+j''(V-e_y)\), \(Y_{ys}/P=j'(\alpha E+mN)\) and \(Y_{ss}/P^2=kN-\alpha V\). The tangency identity \(N_*\cdot V=(1-j')N_*\cdot(V-e_y)\) gives the last bound. Row sums divided by \(g_*\) give \(|\kappa|<1.042\) throughout, while the untouched part has \(|\kappa|\le1/.996\).
+
+If the new spatial chord is shorter than \(1.90\), the old chord is at most \(1.90+2e_0<2R\). The reference reach inequality gives an old intrinsic path whose new length is at most
+\[
+ (1+\eta)\,2R\arcsin\left(\frac{1.90+2e_0}{2R}\right)<\frac{\pi}{1.042}.
+\]
+Apply the short-geodesic sine-kernel proof above, with \(B=1.042\) and \(r=.95<1/B\), to a minimizing geodesic of the actual new induced metric on the compact material sphere. Its positive chord proves embedding even before assuming global injectivity. That same proof gives both signed normal ball inequalities. Longer chords clear both balls directly. The whole closed family has reach at least \(.95\).
+
+Finally set \(b_\tau=(1-\tau)b_0+\tau A,\ b_0=1+22/65,\ A=1+22I\). The initial core \(K\) lies in \(\{x^2+y^2\le H^2,\ |z|\le b_0-R\}\). The terminal core contains the two opposite actual points \((0,\pm H,\pm(b_{.95}-R))\) before smoothing and their contracted copies after smoothing. The support radii of their radius-\(R\) balls and the geometric error \(e_0\) give
+\[
+ D_0\le 2R+2\sqrt{H^2+(b_0-R)^2}+2e_0<9.252,\qquad
+ D_1\ge 2R+2\sqrt{1-\epsilon}\sqrt{H^2+(b_{.95}-R)^2}-2e_0>11.70 .
+\]
+The entire closed geometric family now has marked distance \(>2.91498864\) and unmarked distance \(>1.22\).
+
+The weak opposite initial marks \((0,0,\pm b_0)\) also pass an independent intrinsic-distance test. At \(\tau=0\) convexity of the initial planar inner disk gives the diamond with vertices \((\pm(A-R),0)\) and \((0,\pm(b_0-R))\). Its \(|z|\le.004\) slab contains \(|x|\le3.35\). At those heights \(K+RB^3\) contains the entire horizontal disk of radius \(3.35+R\). The radial core contraction above puts the boundaries of the ideal and smoothed convex bodies within \(.0001\) by the support-function formula for Hausdorff distance. Every point of the new surface at \(z=0\) therefore has \(\sqrt{x^2+y^2}>3.35+R-e_0-.0001>4.342\). Any surface path between the weak marks must meet this plane, and has length at least \(2\sqrt{(3.35+R-e_0-.0001)^2+b_0^2}>9.08\). Their strong quarter-shift comparison chord \(2A<8.814\) lies below this true path lower bound. Other pairs, the prescribed cap metric and its fixed-metric refinement still require separate resolution.
+
+### The horizontal projection of each exposed half
+
+For \(0<v\le.42\), \(p,q\ge d\) gives \(-n\ge d^2\). Since \(V_y\ge1-(d(.93)J)^2/2\) and \(|E_y|\le dD_*J^2/2\), the equation \((N_y)_v=-mE_y-nV_y\) gives \(N_y>.00158v\). Thus the projected frame is regular for positive \(v\). Every horizontal projection of a full section is strictly convex: the signed turn of \(E_{xz}\) is given, up to its positive denominator, by \(P'N_y+PkV_y>0\). The tangent winding number is one by continuation from the base circle, since \(E_{xz}\ne0\). Moreover its outward support velocity at fixed planar normal direction is \(N_y/|E_{xz}|>0\). The sections strictly enclose each other. Consequently this whole half projects injectively to a plane annulus and is a graph there. Its near-vertical slope at the waist matters for a numerical graph-coordinate discretization.
+
+[Explicit full-cap evaluator](../scripts/r940_close_the_existing_constant_negative_curvature_belts_with_a_smooth_transverse_cylindrical_cap_and_a_controlled_radial_return.py), source commit **6318308e473fc9724d81084624c9028d2806600d**, blob **99bd17067e22087e4f8b7acc05d6142d259e991e**. It restores the original nine radial sections of each real belt, evaluates their new returning material sections, and parametrizes the complete convex core by one strictly monotone scalar equation per ray. Separate rows concentrate on both sides of the actual smooth-maximum transition. The height bounds, curvature bounds and full reach are proved on the continuous domain above.
