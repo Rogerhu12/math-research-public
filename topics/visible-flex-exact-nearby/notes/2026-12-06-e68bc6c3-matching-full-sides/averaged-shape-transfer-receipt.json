@@ -1,0 +1,26 @@
+{
+  "inputs": {
+    "notes/2026-12-06-e68bc6c3-matching-inner/scalar-overlap-receipt.json": "d8c5d3388536adc6ec28c8c1c1d66fab023b20b5be744f22fc14ccfc2ed23332",
+    "notes/2026-12-06-e68bc6c3-matching-high-strip/narrow-root-receipt.json": "0466e0198a92662ebf35c9c1e9218eacb3c5d090c7757a5ed86e948ffdddd1a6",
+    "notes/2026-12-06-e68bc6c3-matching-pulse-boundary-proxy.mjs": "48a440ce2b0a35fd083ac2f1f4cda80548f92fbe2152bda70f6d4d41d697387a",
+    "notes/2026-12-05-a95a6ced-exact-384-mixed-cap-input.json": "08c787f9be9250848e0e8878661964a0958759f44903652f7d11f6df3d1fe556",
+    "notes/2026-12-05-a95a6ced-negative-rim-circular-moments.md": "3297837346536588ece5f767f899ba217307949a7311463017d3051d0a293da3"
+  },
+  "scale": "1e12",
+  "rimMeanUpper": "1305081250100",
+  "codazziNumeratorUpper": "2729300000000",
+  "a37Lower": "1102501221400",
+  "outerCurvatureMassUpper": "290287446184",
+  "weightedMeanUpper": "3011344635131",
+  "energyLeadingUpper": "58305697713313",
+  "energyCorrectionUpper": "471930360782",
+  "radialInverseSquareUpper": "918254993335",
+  "n2GainUpper": "53606725743556",
+  "n4GainUpper": "56683461420426",
+  "fullInputPricesUpper": [
+    "5897021",
+    "6224634"
+  ],
+  "lowFourthLower": "8314263",
+  "negativeHighFourthLower": "7512667"
+}
