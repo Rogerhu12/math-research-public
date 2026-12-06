@@ -1,0 +1,71 @@
+Native first-attempt tool transcript. Source SHA256 e2cb146fa632fc21ab375d2f520fee503df668f2c4bc1cf2649fefee8bfa6dbb. Exit code 1; not a successful full certificate.
+
+stdout bytes 0 sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+stage 85 section 5.436122205416807 widths [
+  1.1022637104428263e-18,
+  2.1971768986482822e-15,
+  8.183849765354145e-16,
+  2.117153908022201e-15
+]
+stage 70 section 5.436122205416807 widths [
+  8.25040119366313e-17,
+  8.829791882846867e-14,
+  3.2695140327406066e-14,
+  6.136789935727874e-14
+]
+stage 55 section 5.436122205416807 widths [
+  1.4219382446994766e-15,
+  9.5575352246027e-13,
+  3.567279510283282e-13,
+  4.670213417050546e-13
+]
+stage 35 section 5.436122205416807 widths [
+  2.833119331712057e-14,
+  1.1195905613985458e-11,
+  4.325100579900772e-12,
+  2.977043176522131e-12
+]
+stage 20 section 5.436122205416807 widths [
+  2.626632272899136e-13,
+  7.084730967407023e-11,
+  2.8330357179784594e-11,
+  8.872204829764237e-12
+]
+stage 10 section 5.436122205416807 widths [
+  1.858797364052589e-12,
+  3.882321932379155e-10,
+  1.581825851714416e-10,
+  1.8171902044131336e-11
+]
+stage 5 section 5.436122205416807 widths [
+  9.32109781878415e-12,
+  1.719289769180692e-9,
+  7.046035949996061e-10,
+  2.8147544647028176e-11
+]
+stage 2 section 5.436122205416807 widths [
+  6.458654198712013e-11,
+  1.1152643942363947e-8,
+  4.579151743562767e-9,
+  4.154699541699044e-11
+]
+stage 1 section 5.436122205416807 widths [
+  2.6464062431993974e-10,
+  4.491910498943868e-8,
+  1.8448815030258038e-8,
+  5.1717343308146525e-11
+]
+<anonymous_script>:22
+function need(x,s){if(!x)throw Error(s)}
+                               ^
+
+Error: compact section 5.436122205416807,0.40975900911568147,0.49029043916090737,0.1807123675576266,0.46580373897049276
+    at need (eval at <anonymous> (file:///workspace/scratch/273ae71315f0/math-research-public/topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-scale86-polar-core.mjs:87:1), <anonymous>:22:32)
+    at eval (eval at <anonymous> (file:///workspace/scratch/273ae71315f0/math-research-public/topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-scale86-polar-core.mjs:87:1), <anonymous>:129:1)
+    at file:///workspace/scratch/273ae71315f0/math-research-public/topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-scale86-polar-core.mjs:87:35
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.22.3
+
