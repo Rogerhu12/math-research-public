@@ -92,7 +92,7 @@ def run(a,p,tmp):
         corr=SimpleNamespace(**vars(shared.correct));corr.krylov=SimpleNamespace(krylov=search)
         def checkpoint(directory,rec,y,force,E,iteration):
             shared.correct.checkpoint(directory,rec,y,force,E,iteration)
-            peaks.observation.observe_progress(directory,D,A,off,point['controls'],rec,y,force,E,iteration)
+            peaks.observation.observe_progress(case,D,A,off,point['controls'],rec,y,force,E,iteration)
         corr.checkpoint=checkpoint
         pending=sum(not (a.out/('fields/i%02d/material_midpoint_responses.json'%j)).is_file()
                     for j in TARGETS[TARGETS.index(i):])

@@ -11,7 +11,7 @@
     "--plan",
     "parameters/amplitude_H010_fixed30_two_original_interior_peak_controls_4f20805d.json",
     "--plan-sha",
-    "9c2e0fe78c1e981102db9633cb1f7d60a2219f1113bff62097a9a6c064ba6875",
+    "1389c3bac3972c6713ce25c4ef730898c0f86d5969f3ad839049fb346ea18378",
     "--max-steps",
     "80",
     "--minutes",
