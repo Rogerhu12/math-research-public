@@ -20,17 +20,31 @@ function advance(D,a,c,h){const rate=over(exact(c),exact(a)),x=times(rate,times(
  const den=plus(one,over(times(exact(D),b),exact(a)));
  return over(plus(exact(D),times(exact(c),b)),den);
 }
-export function capFormEnvelope(data,side,cells=4096){
+export function capFormEnvelope(data,side,cells=4096,physicalLayers=null){
  const m=makePositiveReferenceMesh(data,side,cells),oracle=positiveReferenceCurvature(data,4.061398403453756e-6),root=m.root,L=U/16n;
  if(oracle.centralBaseSlope()[1]+rat(1n,10000n)[1]>=rat(332n,1000n)[0])throw Error('central slope bound for the northern radius failed');
  const bmin=side?rat(4724n,10000n):rat(5507n,10000n),Wmin=side?rat(11246n,10000n):rat(6444n,10000n),wmin=side?one:rat(997n,1000n),wmax=side?rat(185n,100n):rat(1003n,1000n),
   F=rat(1885n,1000000000000n),grad=rat(2105n,1000n),Bmax=rat(1802n,100n),zeta=side?rat(3043n,1000n):rat(1276n,1000n),tiny=rat(1n,1000000n);
- const common=over(times(F,times(grad,wmax)),times(bmin,Wmin)),uFac=over(times(rat(2n),grad),times(wmin,bmin)),wrongSign=over(F,times(bmin,bmin));
+ const common=over(times(F,times(grad,wmax)),times(bmin,Wmin)),wrongSign=over(F,times(bmin,bmin));
  let la=zero,ld=zero,pos=0n,aa=U,amin=U,er=0n;const rows=[];
  for(const r of m.row){const h=r[0],to=pos+h,z=side?[root[0]+pos,root[1]+to]:[root[0]-to,root[1]-pos],u=oracle.u(z),k=[r[1],r[2]];
   if(u[0]<0n||u[1]>rat(side?390n:86n,1000n)[1])throw Error('meridian slope outside its geometric bound');
-  const hmax=plus(over(times(u,Bmax),bmin),common)[1],hmin=-plus(times(u,wrongSign),common)[1],rot=[hmin,hmax],
-   Wrate=times(uFac,plus(k,over(times(times(wmax,wmax),F),Wmin)))[1],g=plus(minus(u),[-Wrate,Wrate]),
+  let bFloor=bmin,hmax=plus(over(times(u,Bmax),bmin),common)[1],hmin=-plus(times(u,wrongSign),common)[1];
+  if(physicalLayers&&to<=rat(15n,1000n)[0]){
+   const cuts=[zero,rat(1n,1000n),rat(25n,10000n),rat(5n,1000n),rat(1n,100n),rat(15n,1000n)];
+   const layers=physicalLayers.filter(x=>x.side===(side?'north':'south'));
+   if(layers.length!==5)throw Error('incomplete physical turning-layer certificate');
+   let lo=null,hi=null,b=null;
+   for(let z=0;z<5;z++)if(pos<=cuts[z+1][1]&&to>=cuts[z][0]){
+    const row=layers[z],q=row.diagonalRatioQ128.map(BigInt),v=BigInt(row.minNegativeBttQ128);
+    if(lo===null||q[0]<lo)lo=q[0];if(hi===null||q[1]>hi)hi=q[1];if(b===null||v<b)b=v;
+   }
+   if(lo===null)throw Error('gap between turning-layer estimates');
+   const cross=plus(times(u,[lo,hi]),[-common[1],common[1]]);if(cross[0]>hmin)hmin=cross[0];if(cross[1]<hmax)hmax=cross[1];
+   if(b>bFloor[0])bFloor=[b,b];
+  }
+  const rot=[hmin,hmax],localFac=over(times(rat(2n),grad),times(wmin,bFloor)),
+   Wrate=times(localFac,plus(k,over(times(times(wmax,wmax),F),Wmin)))[1],g=plus(minus(u),[-Wrate,Wrate]),
    a=env(la,side?plus(g,rot):minus(plus(g,rot)),h),d=env(ld,side?plus(g,minus(rot)):minus(plus(g,minus(rot))),h);
   la=a.next;ld=d.next;aa=aa>a.range[1]?aa:a.range[1];amin=amin<a.range[0]?amin:a.range[0];
   er+=times(exact(h),times(exact(a.range[1]),over(times(rat(2n),k),bmin)))[1];
@@ -44,7 +58,7 @@ export function capFormEnvelope(data,side,cells=4096){
 }
 /** Spectral parameter is the eigenvalue of the weighted angular Sturm operator divided by q0^2. */
 export function priceWholePositiveForm(model,nu){
- const s=rat(BigInt(nu)**2n),pe=model.tiny,L=exact(model.L),correction=times(rat(2n),times(pe,times(L,L)))[1];
+ const s=Array.isArray(nu)?times(nu,nu):rat(BigInt(nu)**2n),pe=model.tiny,L=exact(model.L),correction=times(rat(2n),times(pe,times(L,L)))[1];
  let lower=-model.far,upper=null;
  for(let i=model.rows.length-1;i>=0;i--){const r=model.rows[i],alo=r.a[0]-correction,ahi=r.a[1],
    factor=plus(times(s,exact(r.d[0])),minus(over(times(rat(2n),exact(ahi)),model.bmin))),
