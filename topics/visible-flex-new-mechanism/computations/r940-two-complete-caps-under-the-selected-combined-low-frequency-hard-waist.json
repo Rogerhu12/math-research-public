@@ -1,0 +1,12 @@
+{
+  "source": "173548126900728dff012cb9d68e4b00bf29f749",
+  "selected_hard_run": 47700851319,
+  "selected_hard_member": "3-combined-low-eps0p02-complete-real-negative-belt.npz",
+  "retained_cap_run": 47698218787,
+  "phases": [
+    0.025,
+    0.1
+  ],
+  "retained_support": "complete oblique-cut transition and regular pole samples",
+  "previous_waist_solves_repeated": 0
+}
