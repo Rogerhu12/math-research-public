@@ -1,0 +1,4 @@
+Run the three new actual free-fan radii, R = .51, .52, .53.
+Original hard material disk and lower lid retained.
+Do not reuse the old full inward-core proof beyond the focal value R = .5.
+No original-R physical field or optimizer is rerun.
