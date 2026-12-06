@@ -27,6 +27,8 @@ R1990 现已在原 $p\equiv1\pmod4$ 的准确环面扭商 $J_0(p)^{\chi_p}$ 内�
 
 ## 3. 非整点、变化导子与首层异常
 
+- **R2020：全部原曲线的六层CM扭与主系数一的高度二择**：[R2020](results/R2020-original-rational-level-six-cm-neighbors-and-uniform-height-alternative.md)：对任意原 $E,p>37$，有理扭 $Y^2=X^3-1728J^{2e}/(J-1728)^3$ 的真实原旋转支撑生成整个角色群；包括整 $J$。一个指定角色缺失即 $h(J)\le p(p-1)\log p+O(p\log p)$，有限位有 $\log\operatorname{den}J\le p(p-1)\log p$。全角色的实际MW分量均迫同一中央值零；$p1\bmod12$ 时分母扭为真 $E_{sB}$，整支只余固定 $E_{\pm1}$，但这些原角色全为负根号。固定六层下降、无挠、同一范数和稀疏微分均已付；没有假设存在一个缺失角色。
+
 - **R2018：固定八十一的原正号中央零与反向判别式界**：[R2018](results/R2018-fixed-level-81-positive-central-zeros-and-original-discriminant-height-alternative.md)：原非整 $J$、$p>37,p\equiv1\bmod12$、模九与模 $p$ 同商 $K$、$H_2=S_3,k\ne K$ 时，若 $p\not\equiv\pm1\bmod9$，每个阶除 $(p+1)/2$ 的非平凡原旋转均在固定非CM水平81的两个嵌入给实际点及正偶中央零；任意模九余类的真实支撑生成整个奇旋转群。一个指定角色缺失即 $\log\operatorname{den}J\le18p(p-1)\log p$，并给 $\log|\operatorname{disc}K|\le(12+\eta)p(p-1)\log p+C_\eta$。二尖首/次矩、BSV全部共轭消费者与固定有限域证书齐备，未假设存在非零中央值。
 
 - **R2009：全部原曲线的无分母支撑判别式幂界**：[R2009](results/R2009-effective-discriminant-power-bound-for-all-original-curves-with-nontrivial-cartan-class-group.md)：任意原 $p>37,E/\mathbf Q$，只须原 Cartan 商域 $h_K>1$，即有绝对有效 $p\ll|\operatorname{disc}K|^{(1393/2)\varphi(\gcd(12,p+1))}\le C|\operatorname{disc}K|^{2786}$。取一个小非主 split 素，在五序同纤另取不同素，两个同类素只用指数一主关系；潜乘在 $q<p/4$ 自动排除，真两个虚 Frobenius 域都不同于 $K$，合成仍不含 $K$。根单位提升后取非零实迹范数降幂。覆盖任意原分子、分母和类数大小；类数一未付，变化判别式仍无上界。
@@ -92,6 +94,8 @@ $
 这把原负标签进一步接到真实射线类群、指定三次域和低点辅助三进自由坐标；尚未证明这些群或点条件对全部充分大原p不成立，原正Robert槽及全E覆盖也未改变。
 
 ## 5. 原节点的整群与有限 Selmer 非零门
+
+- **R2021：第一超奇惯性层与固定81满阶正偶中央零**：[R2021](results/R2021-first-supersingular-layer-and-all-primitive-level-81-positive-central-zeros.md)：原 $v_pJ\in3\mathbf Z,v_p(J-1728)\in2\mathbf Z$ 的超奇点（含堆栈纤维）具有真好二扭，真实惯性阶恰 $p+1$，六层每个满阶原旋转都有非挠点。另在原模九与 $p$ 同商、$p1\bmod12$、$H_2=S_3,k\ne K$ 时，每个精确阶 $p+1$ 的角色都在固定非CM水平81两嵌入给真实Std点和中央正偶阶零。此条完全不需分母及模九余类限制。KM正则局部环给 $v(Y)=1/(p+1)$，第一形式群商与RM整幂等排挠；不使用完整形式log的线性项支配，不把满阶换成任意低阶。
 
 - **R2011：完整旋转阶的真迹矩及逐环类约束**：[R2011](results/R2011-original-integral-theta-moments-and-full-cartan-order-divisibility.md)：原好超奇异二扭、$H_2=S_3,k\ne K$ 的真二邻差上，全部原 $N\mid p+1,(N,6)=1$ 角色一起给首矩与平方矩被完整 $\ell^{v_\ell(N)}$ 整除。实际系数域交的共同子群模 $\ell$ 有 $h$ 个元素时，前 $h$ 次矩同样满幂整除；$N=\ell$ 且交域全为 $\mathbf Q$ 时逐类 $T_cw=0\bmod\ell$，在有原点的每个 $g$ 上更有 $T_c(g)=0$。Emerton、共同低迹特征零消失、Katz全部分量与有理点格搬运均付；要求真迹已整，尚未找到普遍违反整除的原系数。
 
