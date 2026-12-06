@@ -1,0 +1,32 @@
+{
+  "name": "contact-H060-soft-sync-85-to-90-two-real-half-steps",
+  "script": "contact_H060_soft_sync_actual85_to90_two_half_steps_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H060_soft_sync_natural_A_first_return_4f20805d.json",
+    "--registration-sha256",
+    "5eb1d735eba0c7154b101fe17baa2d07f65046a0bdb992870668bf48f869eebd",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H060_soft_sync_244_actual_first_return_4f20805d.json",
+    "--resume-sha256",
+    "e8d8b13b2465b896679b30e7c33fac868831a474c5968d46bb8335c1315f5d27",
+    "--segment",
+    "{task}/parameters/contact_H060_soft_sync_actual85_to90_two_half_steps_4f20805d.json",
+    "--segment-sha256",
+    "d290eeef6ae1dcfbccf1a124096eae4cf22c5ecd292115649d45a036e8c4d603"
+  ]
+}

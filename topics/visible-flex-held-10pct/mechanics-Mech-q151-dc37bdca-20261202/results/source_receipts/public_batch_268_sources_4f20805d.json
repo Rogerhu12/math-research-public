@@ -1,0 +1,209 @@
+{
+  "schema": "q151.engineering.publication.sources.v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 268,
+  "files": [
+    {
+      "path": "scripts/contact_H060_soft_sync_actual85_to90_two_half_steps_4f20805d.py",
+      "source_commit": "58538cf4a1a4fbf9fad4e94fa064513253778087",
+      "bytes": 14557,
+      "sha256": "effba0a8cb331767803708a4320b1dd257f713f0870aecfc080792bddc48c09c",
+      "git_blob": "061c10a80f8c71a0fff358a218887ba86f69d829"
+    },
+    {
+      "path": "parameters/contact_H060_soft_sync_actual85_to90_two_half_steps_4f20805d.json",
+      "source_commit": "58538cf4a1a4fbf9fad4e94fa064513253778087",
+      "bytes": 1965,
+      "sha256": "d290eeef6ae1dcfbccf1a124096eae4cf22c5ecd292115649d45a036e8c4d603",
+      "git_blob": "dad997f112a582c0594ee4e61e0ff0a20e5d482b"
+    },
+    {
+      "path": "parameters/contact_H060_soft_sync_actual85_to90_two_half_steps_4f20805d_job.json",
+      "source_commit": "58538cf4a1a4fbf9fad4e94fa064513253778087",
+      "bytes": 987,
+      "sha256": "ac4ba86836e30ee00e7e39378f048ebe6394dc0eb1362fbe36f6e1a7124d9077",
+      "git_blob": "92bee4f618f096a5e45685bfc1a4a2d53463810f"
+    },
+    {
+      "path": "scripts/fold_a30_K81_M11_saddle_from_actual_stationary_G3_and_552_G5_blocks_4f20805d.py",
+      "source_commit": "717ff687f5855061d9e73a5cd29110f46303e935",
+      "bytes": 6755,
+      "sha256": "3a873eb57f6f7b3d4b36a71b1bd990d2df57841cebd8ae52a131210a2d14af90",
+      "git_blob": "e976e905d81fb8ad96b4205c7eadd87cc6af236f"
+    },
+    {
+      "path": "parameters/fold_a30_K81_M11_saddle_from_actual_stationary_G3_and_552_G5_blocks_4f20805d.json",
+      "source_commit": "717ff687f5855061d9e73a5cd29110f46303e935",
+      "bytes": 1670,
+      "sha256": "4febc91fe1d99c3da6ff1b63a21e644d86c36e1b20f2ebef72d53ba5986e7198",
+      "git_blob": "032a93c9765c58c736f17b0aaa94ebf18c7417f4"
+    },
+    {
+      "path": "parameters/fold_a30_K81_M11_saddle_from_actual_stationary_G3_and_552_G5_blocks_4f20805d_job.json",
+      "source_commit": "717ff687f5855061d9e73a5cd29110f46303e935",
+      "bytes": 516,
+      "sha256": "1d216a9897bb39e6b9f2ce071421e0d5d34be26094d9d3636113cfcf3a8aaeeb",
+      "git_blob": "06cd5c0f8295eccf24a193b3ac938bebb31e231d"
+    },
+    {
+      "path": "scripts/receive_a60_M11_measured_affine_fold_and_a30_M11_two_saddle_sections_4f20805d.mjs",
+      "source_commit": "6bdf3f533c0b202562d60abb681a48b720d8a73d",
+      "bytes": 7979,
+      "sha256": "42eebce355d9452950a5cc3263985a742bdba3ee8231894fc983dbdcc23efc0a",
+      "git_blob": "769e247d9b782629a96d478ec04af78ee3c7f3ad"
+    },
+    {
+      "path": "parameters/a60_M11_measured_affine_fold_and_a30_M11_two_saddle_sections_4f20805d.json",
+      "source_commit": "6bdf3f533c0b202562d60abb681a48b720d8a73d",
+      "bytes": 5062,
+      "sha256": "edd33e4d0101014367f3716827d41947f87e05c5052687beb9e59add37e97d07",
+      "git_blob": "9b28b0985c13dae4484609504ba16372f0701651"
+    },
+    {
+      "path": "results/source_receipts/a60_M11_measured_affine_fold_and_a30_M11_two_saddle_sections_4f20805d.json",
+      "source_commit": "6bdf3f533c0b202562d60abb681a48b720d8a73d",
+      "bytes": 27375,
+      "sha256": "b94f2dfd4c7c7d0f6fee10c4111856e9b7e93bd146271f14ee40f7b6f03fc9c5",
+      "git_blob": "bb172350becd780f1134cee0773025ce6ff1020f"
+    },
+    {
+      "path": "REPORT.md",
+      "source_commit": "4452de5514c41651b6200845982529e7160ab719",
+      "bytes": 97199,
+      "sha256": "da3eb4acad8a163206d1765dbbe478f132c89115c0df41dec2b85d100a51b009",
+      "git_blob": "0f9febb5126c5be0cb6f316a5d3da26f285ba3c0"
+    },
+    {
+      "path": "notes/global_4f20805d/GAPS.md",
+      "source_commit": "4452de5514c41651b6200845982529e7160ab719",
+      "bytes": 69559,
+      "sha256": "f26b156a6830ff1228e17a6fa77defb0dd3886bb617cc6a220d3f293e8b04983",
+      "git_blob": "ef3f0ea05ff7dc98e5ab9ac7360f1be9800a8550"
+    },
+    {
+      "path": "notes/held_and_free_shell_measurement_tables_4f20805d.md",
+      "source_commit": "4452de5514c41651b6200845982529e7160ab719",
+      "bytes": 41284,
+      "sha256": "4c069ff35ed7edfaca976dbdf719b14eb89a41660011e9c52c108ad32c783919",
+      "git_blob": "0cee4ddb767b2d764d06e431abfd308bf83e09fd"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "contact-H060-soft-sync-85-to-90-two-real-half-steps",
+      "script": "contact_H060_soft_sync_actual85_to90_two_half_steps_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H060_soft_sync_natural_A_first_return_4f20805d.json",
+        "--registration-sha256",
+        "5eb1d735eba0c7154b101fe17baa2d07f65046a0bdb992870668bf48f869eebd",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H060_soft_sync_244_actual_first_return_4f20805d.json",
+        "--resume-sha256",
+        "e8d8b13b2465b896679b30e7c33fac868831a474c5968d46bb8335c1315f5d27",
+        "--segment",
+        "{task}/parameters/contact_H060_soft_sync_actual85_to90_two_half_steps_4f20805d.json",
+        "--segment-sha256",
+        "d290eeef6ae1dcfbccf1a124096eae4cf22c5ecd292115649d45a036e8c4d603"
+      ]
+    },
+    {
+      "name": "a30-K81-M11-saddle-after-552-G5-blocks-at-original-third-field",
+      "script": "fold_a30_K81_M11_saddle_from_actual_stationary_G3_and_552_G5_blocks_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a30_K81_M11_saddle_from_actual_stationary_G3_and_552_G5_blocks_4f20805d.json",
+        "--request-sha",
+        "4febc91fe1d99c3da6ff1b63a21e644d86c36e1b20f2ebef72d53ba5986e7198",
+        "--minutes",
+        "265"
+      ]
+    }
+  ],
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 1963,
+    "sha256": "c77a47746c271f89b2f8a5236993451b28424652f7c75c7c7c817680f04b1d5b"
+  },
+  "accepted_a60_fold": {
+    "subspace": "original fixed chord",
+    "M9_h_mm": 0.002537558809979872,
+    "M11_h_mm": 0.0025628953481476808,
+    "h_relative_difference": 0.00988590430979584,
+    "M11_C_mm": 7.33467942777,
+    "amplitude_relative_difference_approx": 0.0220774,
+    "h_passes_2pct": true,
+    "amplitude_passes_2pct": false,
+    "original_M9_neighbor_walls_are_M11_walls": false,
+    "new_recomputation_of_accepted_hc": false
+  },
+  "original_a30_saddle": {
+    "h_mm": 0.00365,
+    "K": 81,
+    "M": 11,
+    "physical": 5628,
+    "fixed_C_S": 5620,
+    "source_G3_complete": 328,
+    "source_G5_completed": 552,
+    "source_G5_total": 556,
+    "third_section_C_mm": 5.64311996805,
+    "accepted_saddle": false,
+    "accepted_M11_barrier": false
+  },
+  "H060_soft_sync_angle_check": {
+    "original_accepted_deg": [
+      80,
+      85,
+      90
+    ],
+    "fine_loaded_deg": [
+      87.5,
+      90
+    ],
+    "source_archive": {
+      "run_id": 47613133039,
+      "job_id": 145967160614,
+      "source_commit": "271b0d7956b6907a0337daeff3a8bef8b59ea63f",
+      "archive_id": 15981866708,
+      "archive_name": "q151-extension-47613133039-1-contact-H060-soft-sync-from-signed-229-field-to-first-return",
+      "archive_bytes": 4129078,
+      "archive_sha256": "45e880776225babf31c72387b11093895db43c891462dcd84fe6753472c985bd"
+    },
+    "full_cycle_repeated": false,
+    "source_predecessor_required_for_same_branch_comparison": true
+  },
+  "report_protection": {
+    "protected_prefix_bytes": 60820,
+    "protected_tail_bytes": 4754,
+    "protected_image_references": 22,
+    "report_bytes": 97199,
+    "same_original_material": true
+  },
+  "rules_refresh_round": 65,
+  "rules_original_sha256": "48a2fc2ed4f49431c09dbaf8eb21cd92ee03d069af2f41e928859fd2d9bc7aba",
+  "acceptance": {
+    "stationarity_gate": 0.00002,
+    "adjacent_relative_tolerance": 0.02,
+    "new_acceptance_gates": 0
+  }
+}

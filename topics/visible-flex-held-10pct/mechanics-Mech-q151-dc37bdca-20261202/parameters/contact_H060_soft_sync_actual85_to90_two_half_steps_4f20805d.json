@@ -1,0 +1,36 @@
+{
+  "physical_archive": {
+    "run_id": 47613133039,
+    "job_id": 145967160614,
+    "source_commit": "271b0d7956b6907a0337daeff3a8bef8b59ea63f",
+    "archive_id": 15981866708,
+    "archive_name": "q151-extension-47613133039-1-contact-H060-soft-sync-from-signed-229-field-to-first-return",
+    "archive_bytes": 4129078,
+    "archive_sha256": "45e880776225babf31c72387b11093895db43c891462dcd84fe6753472c985bd"
+  },
+  "original_pointer_sha256": "fb1dc6decb3b72995abc4bf307ae5318828635dca08a46ebf8e55ed218bd8405",
+  "original_registration": "5eb1d735eba0c7154b101fe17baa2d07f65046a0bdb992870668bf48f869eebd",
+  "original_resume": "e8d8b13b2465b896679b30e7c33fac868831a474c5968d46bb8335c1315f5d27",
+  "coarse_endpoints": {
+    "16": "path_objects/ba7c9228bfdd82214279d391ea58ba1d7244659f70df2b0e9d23c4613c1df5e5.npz",
+    "17": "path_objects/9937c85ab670c9ba1117d8d727f12e578ae04234bdfafd6726b7386aa5b90393.npz",
+    "18": "path_objects/9cf4652dffadf256dcfc0c2b5d33d4ca690afd6fde7fbe201cd85e9f75fb5cec.npz"
+  },
+  "coarse90_physical_sha256": "2f0d3d86f64a14cc66220ae10f4d1d50fb0c3ba6bafd65ac19a20ef153d55172",
+  "fine_controls_deg": [
+    87.5,
+    90
+  ],
+  "coarse_step_deg": [
+    85,
+    90
+  ],
+  "shared_prior_80_deg": true,
+  "operators": {
+    "contact_H060_soft_sync_H080_fixed_free_from_244_measured_grip_fields_4f20805d.py": "622cf2d0ad3c4d613032ab85d864901e90ce09849e57d02b03170c3c6a3526c4",
+    "contact_H080_soft_sync_actual70_to90_step2p5_4f20805d.py": "71c0a6b83f1aa9e4fa6f96206d8fa5fb0d33cddf6955982c673d883825d658fc",
+    "contact_H060_soft_sync_natural_A_first_return_4f20805d.py": "135242e32a24acbe338c2261aa5db180731a3e3550abce4b27f7cf2c87ce8fb9",
+    "contact_H060_soft_sync_H080_fixed_free_chronological_resume_4f20805d.py": "ebae8ae6169a8fd562b79a898bf1406869a806dece93159ed7eba15bd5890e0c",
+    "contact_639_save_selected_materials_for_the_original_history_4f20805d.py": "831d9e4ef288bf8580a786602c89d24d5a610dc00681dfdac06de3aa7151e736"
+  }
+}

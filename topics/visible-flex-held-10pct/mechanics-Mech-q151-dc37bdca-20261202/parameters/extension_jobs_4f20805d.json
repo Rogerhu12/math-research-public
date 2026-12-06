@@ -1,38 +1,10 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "266: accept 522 measured hand controls and both 45-degree neighboring walls; continue the three actual unfinished grip states and read two completed original archives.",
+  "purpose": "268: accept the actual affine 60-degree M11 critical thickness; check two real H060 held half steps and complete the original a30 saddle section from its last four source blocks.",
   "jobs": [
     {
-      "name": "contact-H080-fixed-free-from-65-at-actual-70-candidate",
-      "script": "contact_H060_soft_sync_H080_fixed_free_from_244_measured_grip_fields_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H080_fixed_free_natural_A_phase633_4f20805d.json",
-        "--registration-sha256",
-        "8414f8dc490ee3c7989962b4d8ec180ab3e7d2dbe2efc78cc4ac45bf9529085f",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H080_fixed_free_244_actual_first_return_4f20805d.json",
-        "--resume-sha256",
-        "21923abfff635b2c46657f3f8c73ed520ac28672e1c9e0ce9322221ca1b801aa"
-      ]
-    },
-    {
-      "name": "contact-H060-soft-sync-from-110-at-actual-115-candidate",
-      "script": "contact_H060_soft_sync_H080_fixed_free_from_244_measured_grip_fields_4f20805d.py",
+      "name": "contact-H060-soft-sync-85-to-90-two-real-half-steps",
+      "script": "contact_H060_soft_sync_actual85_to90_two_half_steps_4f20805d.py",
       "args": [
         "--registration",
         "{task}/parameters/contact_H060_soft_sync_natural_A_first_return_4f20805d.json",
@@ -55,63 +27,29 @@
         "--resume",
         "{task}/parameters/contact_H060_soft_sync_244_actual_first_return_4f20805d.json",
         "--resume-sha256",
-        "e8d8b13b2465b896679b30e7c33fac868831a474c5968d46bb8335c1315f5d27"
+        "e8d8b13b2465b896679b30e7c33fac868831a474c5968d46bb8335c1315f5d27",
+        "--segment",
+        "{task}/parameters/contact_H060_soft_sync_actual85_to90_two_half_steps_4f20805d.json",
+        "--segment-sha256",
+        "d290eeef6ae1dcfbccf1a124096eae4cf22c5ecd292115649d45a036e8c4d603"
       ]
     },
     {
-      "name": "contact-H020-soft-sync-from-80-at-actual-85-candidate",
-      "script": "contact_H020_soft_sync_resume_actual_native65_with_fixed_shell_finger_search_4f20805d.py",
+      "name": "a30-K81-M11-saddle-after-552-G5-blocks-at-original-third-field",
+      "script": "fold_a30_K81_M11_saddle_from_actual_stationary_G3_and_552_G5_blocks_4f20805d.py",
       "args": [
-        "--registration",
-        "{task}/parameters/contact_H020_soft_sync_first_cycle_from_natural_A_4f20805d.json",
-        "--registration-sha256",
-        "c7e8754ab5107fe49f55c0be754f4530bf2ea198facaaa6337017b80c379cbdc",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H020_soft_sync_244_actual_first_return_4f20805d.json",
-        "--resume-sha256",
-        "72d9aadd21e89bf7f00429419c14b2edd515c3da6a81080d0a07b35b80920b39"
-      ]
-    },
-    {
-      "name": "read-H040-fixed-free-246-actual-held-path-and-stop",
-      "script": "read_H040_fixed_free_actual_246_grip_fields_and_current_candidate_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H040_fixed_free_actual_246_grip_fields_and_current_candidate_4f20805d.json",
-        "--plan-sha256",
-        "03241961132db2d6b124374e5c19ad70d25cd08415bd36a3291f02ce748ed992",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "read-H010-fixed90-six-selected-material-fields-and-source-progress",
-      "script": "read_H010_registered_fixed_windows_from_their_actual_step_budget_archive_4f20805d.py",
-      "args": [
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
         "--request",
-        "parameters/read_H010_fixed90_selected_windows_from_their_actual_source_archive_4f20805d.json",
+        "parameters/fold_a30_K81_M11_saddle_from_actual_stationary_G3_and_552_G5_blocks_4f20805d.json",
         "--request-sha",
-        "4e102a4a611cf22a5d38d37d6afec673562986cf226af0ec70b8f6e273d2d6eb"
+        "4febc91fe1d99c3da6ff1b63a21e644d86c36e1b20f2ebef72d53ba5986e7198",
+        "--minutes",
+        "265"
       ]
     }
   ]
