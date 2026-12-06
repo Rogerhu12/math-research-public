@@ -1,0 +1,20 @@
+{
+  "code": "619627bed73797c9bc723d385ba77c76d22bef86",
+  "earlier_real_height_run": 47701399345,
+  "selected_actual_hard_near": 47700851319,
+  "near_amplitude": 0.02,
+  "near_member": "3-combined-low-eps0p02-complete-real-negative-belt.npz",
+  "unchanged_terminal_waist": 0.95,
+  "unknowns": [
+    "world polar bearing rate",
+    "physical vertical rate",
+    "independent two-sided angular radial variation including the complete receiving edge"
+  ],
+  "checks": [
+    "actual three entries on the original fixed metric",
+    "all three derivatives between native cells from one quintic-Fourier physical map",
+    "both principal curvatures",
+    "positive radial discriminant and map orientation"
+  ],
+  "earlier_spatial_waist_optimizations_repeated": 0
+}
