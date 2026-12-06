@@ -1,5 +1,17 @@
 # open：大振幅新机制
 
+## 2026-12-06 18:30 UTC：完整几何与共同度量的缺口分别记录
+
+**未完成，继续。** 当前完整初U球已达 $D<9.74002,\ \operatorname{reach}\ge .97600$，两原盘和筒在真开领完整保留。exact的新整个闭rectifying带共同平g及初径上界9.9047031已成，旧接收筒用r=.991可付README厚度；新真空间曲带与原两盘的连续接触核仍有50个余盒，正在唯一续算。真正mixed-K完整盖尚缺。
+
+global的新 stadium 整负K腰已经做成**完整C²几何闭球族**：reach≥.95，初D<9.252，终D>11.70，宏标>2.91498、无标记变化>1.22。高roof弱轴初任路>9.08，绕开旧短帽。源码6318308e/99bd1706、run47685198633；精确式、连续余量在[新负K带主文](results/R940-a-complete-periodic-belt-of-constant-negative-curvature-carries-a-large-marked-and-unmarked-motion-between-two-opposed-stadium-axes.md)。它的自由盖尚未共同g，不能列为完成。
+
+根已实际计算两个整闭非径球、两整平盘和一个共同旋转度量。source57576ea7、cfgc17c79b4、run47685210186/J146195070220完整返回129.27s。两独立191488点场度量误.9998766/.642666、曲率16930/2.1377、必要D11.4889/10.4771、真球穿；[这两实际系数已退](notes/2026-12-06-two-entire-nonradial-spheres-fail-their-common-rotational-metric-and-physical-geometry-tests.md)，c06048ef。没有一般否证；接真实高roof初形、检查径向g/flat末口的结构限制后再选择输入。
+
+原quarter横环的圆roof/capsule虽避四个原标的旧路径门，cap发现初整平wall的ruling强制额外材料点末弦>11.85、初完整路径<11.55，正在原解析源做有向核。若核成，停止这固定g任何趋0精化，而非继续旧roof低维拟合；转真正非平初wall或新stadium负K带。固定全τ平面rim并用凸初帽的共同g还受反射凸闭面刚性限制，不能把高roof物形姿态整体冻结。
+
+完整输入/工件/规则/真实pull以[HANDOFF](HANDOFF.md)为准，标准数学缺口由专职global维护[GAPS](GAPS.md)。下列先前段落保留其来源，以上明确状态覆盖旧“待完成初球/待实算”。
+
 ## 2026-12-06 17:42 UTC：精确同度量的大幅真实展开，集中补完整闭面
 
 Astra-new-mechanism-4fe8b2c7-20261202持续，**未完成**。同一个闭连通M、同一个固定g、全部τ的C²嵌入与reach≥.1D0、同τ全O3/平移商δmat≥.3D0且δE>0、整M×τ误≤1ppm、输入不变的精化到机器/solver，均照README。后时直径可变。[HANDOFF](HANDOFF.md)保存实际source/config/run；专职全局代理维护[GAPS](GAPS.md)。
