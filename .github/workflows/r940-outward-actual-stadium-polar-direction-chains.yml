@@ -1,0 +1,64 @@
+name: Validate the ten saved directional chains using analytic enclosure of each material endpoint
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-validate-all-ten-endpoint-angular-chains-on-the-actual-stadium-return-and-asymmetric-cap.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  constraints:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore both retained physical distance graphs and the matrix constraints
+        run: |
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16015972572/zip" > graphs.zip
+          echo '6d7d62f5574260f5aa7fff41a4f4ce5317a711d611907fc26dd2c70299e8d6f1  graphs.zip' | sha256sum -c -
+          unzip -oq graphs.zip 'true-blw-upper-paths-*.npz' -d graphs
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/ba3e319b49cd41f00c02fa71ab8ac82ef5a33d22" -o enclose.py
+          test "$(git hash-object enclose.py)" = 'ba3e319b49cd41f00c02fa71ab8ac82ef5a33d22'
+          python -m pip -q install numpy python-flint
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/eafd4eef1029cd01235aff2aa935f889293dd991" -o cap.py
+          test "$(git hash-object cap.py)" = 'eafd4eef1029cd01235aff2aa935f889293dd991'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16005963481/zip" > initial.zip
+          echo '375ef4fad14dd9a66f86f5a0e4abb25ed7896f2ba434f9ccce0ef03645c093a4  initial.zip' | sha256sum -c -
+          unzip -oq initial.zip 'd180-phase0-whole-upper.npz' -d reference
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16006328926/zip" > cap.zip
+          echo 'f4121dfde193d07f8b7a8968ea63a148ec8083c1cf410d085402f28c5a37b5a7  cap.zip' | sha256sum -c -
+          unzip -oq cap.zip 'cut-cap-0-*.npz' -d cap
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16015319535/zip" > selected-angles.zip
+          echo 'f2b4c638f75903046a0453ebf9587d89141f06d7a86b1ee68ad7e2dff4cbdda2  selected-angles.zip' | sha256sum -c -
+          unzip -oq selected-angles.zip 'endpoint-directions-*.npz' -d angular
+      - name: Restore the original five fixed scalar values on the actual unit-normal hard rim
+        run: |
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16011977451/zip" > initial-world.zip
+          echo '465ecb0702e3ad386af58d2a6f08df0d1018868be8483aca7e6c8cb116ca5bab  initial-world.zip' | sha256sum -c -
+          unzip -p initial-world.zip 'harmonic-world-macro0p95-1.npz' > retained-world.npz
+          mkdir -p scalars
+          mv retained-world.npz scalars/original.npz
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16013855143/zip" > narrow.zip
+          echo 'da662aa09fbbf057f9d5e87b65e61bd242ad7d195fa30e4d936eede41ae8eb14  narrow.zip' | sha256sum -c -
+          unzip -p narrow.zip solid-angle-corrected-scalar.npz > scalars/narrow.npz
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16013921760/zip" > wide.zip
+          echo '9a42af6d29c990de6d072b7e2a99fa099fa3143a2bda57ea6f3ba3e58071dad4  wide.zip' | sha256sum -c -
+          unzip -p wide.zip minimum-virtual-curvature-solid-angle-scalar.npz > scalars/wide.npz
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16014700053/zip" > nested.zip
+          echo '363b66b501c114f4b93ff7af1b95a8f94155b9689a1c7cffa566579a18a3e62d  nested.zip' | sha256sum -c -
+          unzip -p nested.zip terminal-all-ring-scalar.npz > scalars/nested.npz
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16013949111/zip" > path-field.zip
+          echo 'f7b7660b81e62bd061f2f7b85b6571cf64187882ca7bef29db53d4e363e24b60  path-field.zip' | sha256sum -c -
+          unzip -p path-field.zip full-path-adjusted-radial-field.npz > scalars/pathfit.npz
+      - name: Evaluate retained endpoint and spatial constraints
+        run: python enclose.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: every-real-material-coordinate-and-ten-outward-angular-path-bounds
+          path: out/
+          if-no-files-found: warn
