@@ -229,3 +229,5 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 2026-12-06 17:29:00 UTC — R131根全文核study-prime tree全部3段、4ec5 R9 canonical blob全文、BV Lem2.4/Cor2.5及普通ramified layer Kummer条件。global已全文独核，记录split c_p非零与通常whole-primary有限的双向判据；非零比较常数和物理c_p严格区分。17:26限流恢复，e69abd5d方向修订先交且#85回执7461617885；R131随后登记。继续原half-theta全角比较与水平非零，主目标未成。
 
 2026-12-06 17:30:31 UTC — 修正本会此前部分结果的Markdown单独单$显示公式分隔符为成对$$，仅排版；所有原数学内容保持。#85 comment7461653321已登记R131，继续全原角源比较。
+
+2026-12-06 17:44:03 UTC — 原half-theta几何调查中，精确分解R43的B137于11、13并以Frobenius多项式证书证明degree31剩余cofactor在Q上不可约，记notes和自足脚本。仅固定divisor计算，未作水平非零或fixed-Miller识别。继续原142表的直接theta comparison。
