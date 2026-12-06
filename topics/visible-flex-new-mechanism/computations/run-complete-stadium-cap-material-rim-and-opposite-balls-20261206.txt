@@ -1,0 +1,1 @@
+For the three verified complete material fields, couple the spatial tangent kernel of all subedges to unit vertex directors, both signed cross-ball constraints, positive intrinsic-curvature stars and the four material endpoint prices. Save each resulting full shape, its physical tests and trial history.
