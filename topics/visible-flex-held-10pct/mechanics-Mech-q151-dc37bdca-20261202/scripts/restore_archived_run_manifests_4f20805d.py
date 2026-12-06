@@ -229,7 +229,7 @@ def main():
         if not registry.exists():
             continue
         body = registry.read_bytes()
-        if member == "closed_source_statistics" and hashlib.sha256(body).hexdigest() != "3a6a8cbf619414ce59d816a5f69b7cedb971b2e159193ecfbeaaaff46eb9a19d":
+        if member == "closed_source_statistics" and hashlib.sha256(body).hexdigest() != "d5fae20b4b0cdd1be905fb0d53e694d8372cab22df8a5261c4032266b78b7ecb":
             raise ValueError("Different registered source timing and cache reports")
         if member == "completed_publication_transaction":
             registered_digests = {
@@ -835,8 +835,8 @@ def main():
                 raise ValueError("Changed original regular file mode: " + item["path"])
             raw = path.read_bytes()
         blob = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
-        if member in ("completed_k17_free_export", "early_family_probe_export", "grip_refinement_detail_export",
-                      "completed_publication_transaction"):
+        if (member in ("completed_k17_free_export", "early_family_probe_export", "grip_refinement_detail_export")
+                or (member == "completed_publication_transaction" and "pointer" in item)):
             pointer = item["pointer"]
             if len(raw) == pointer["bytes"] and blob == pointer["git_blob"] and hashlib.sha256(raw).hexdigest() == pointer["sha256"]:
                 return False
