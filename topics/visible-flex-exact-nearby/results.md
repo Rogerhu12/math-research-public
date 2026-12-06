@@ -209,9 +209,9 @@
 
 - [R443. 同一握负盘的.1722完整法球](results/R443-radius-01722-normal-balls-on-the-gripped-disk-and-finite-negative-band.md)：新全角全时间frame核给实际Nz>.3941，结合R437旧盘、两次高度隔离与短测地，整个R436盘所有有序点对过.1722；可付D≤5.74的旧盘reach份额，新桥仍另核。
 
-- [R444. 原正四模盘的显式全谐波Dirichlet邻域](results/R444-a-quantified-all-harmonic-dirichlet-neighborhood-on-the-original-positive-fourfold-disk.md)：原极\(r^2\)解析，\(\sum j^2|h_j|\le.006\)的偶四重边界扰动经严格双障碍/Guan5.1给真实凸嵌入填盘，固定输入后可接握；所选解的数值DN和后桥另付。
+- [R444. 原正四模盘的显式全谐波Dirichlet邻域](results/R444-a-quantified-all-harmonic-dirichlet-neighborhood-on-the-original-positive-fourfold-disk.md)：原极$r^2$解析，$\sum j^2|h_j|\le.006$的偶四重边界扰动经严格双障碍/Guan5.1给真实凸嵌入填盘，固定输入后可接握；所选解的数值DN和后桥另付。
 
-- [R445. 真正正帽闭参数条的严格第四余弦号](results/R445-a-true-fourth-cosine-sign-on-a-closed-interval-of-genuine-positive-caps.md)：\(t=0,s\in[0,1/16]\)的全根/3663内环/外环/极及真交叉闭合，统一真实输入费后整条\(d_2>3.9461e-6\)；仍需对面、两矩同零和完整C。
+- [R445. 真正正帽闭参数条的严格第四余弦号](results/R445-a-true-fourth-cosine-sign-on-a-closed-interval-of-genuine-positive-caps.md)：$t=0,s\in[0,1/16]$的全根/3663内环/外环/极及真交叉闭合，统一真实输入费后整条$d_2>3.9461e-6$；仍需对面、两矩同零和完整C。
 
 - [R446. 所选正填盘的真实完整外圈响应](results/R446-the-true-rim-response-of-the-selected-minus-cosine-twenty-positive-filling.md)：全径全角残差及累积径障碍给负cos20真实径导误差<2.54e−7、C<4.07e−6、混合迹原函数<1.61e−6；七模输入另给径导<4.103e−7、C<6.57e−6、原函数<2.56e−6，强M后由R454支付。
 
@@ -234,3 +234,5 @@
 - [R455. 同一高端真帽的两个负余弦接缝矩](results/R455-two-negative-true-cosine-moments-on-the-same-high-double-pulse-disk.md)：以比较势宽度、非负二次能量和连续弱积分，真d1<−5.57e−6，与R447同盘d2<−7.90609e−6并存；run47583359374核原三输入SHA成功。两矩同零及全C仍待。
 
 - [R456. 保持正圆曲率的宏观真握负肩](results/R456-a-gripped-macroscopic-negative-shoulder-with-positive-angular-curvature.md)：R454全38项真口经完整半线性特征核至w≈1.67，Q>.164、shape<4.01、U_z>.781/Nz>.395；真物理轴积分和完整斜支持给整握盘位移>.3026，仍须实际闭桥和全闭几何。
+
+- [R457. 正第四矩条带内的真实首矩零](results/R457-a-genuine-first-moment-zero-on-a-strip-of-strictly-positive-fourth-moment-defect.md)：同完整Q*下d1(0,0)>8.6426e−6、d1(0,1/16)<−1.6439e−6，得到同一实际首矩零且d2>3.9461e−6；所有低条首矩零均保后者。高条、共同两矩零与全C仍待。
