@@ -1,0 +1,22 @@
+{
+  "source_git_blob": "9458ba864b683d93861c1a82fc8e5db97ccec59a",
+  "parent": {
+    "id": 15989847976,
+    "sha256": "e63e4bd0b00362f8cd0e231a720e884543a6f0773030a4fd1f7eac87195fd8d6",
+    "members": [
+      "d025-c040-disk-and-jets.npz"
+    ]
+  },
+  "new_holes": [
+    2.04,
+    2.1,
+    2.2,
+    2.3,
+    2.4
+  ],
+  "eccentricities": [
+    0.035,
+    0.2
+  ],
+  "scope": "Twenty changed physical hard inputs on the two retained disk cuts. The hole is prescribed before maximizing over the new actual scale and height, so the original nearly closed core throat cannot be selected again."
+}
