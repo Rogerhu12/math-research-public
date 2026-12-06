@@ -323,3 +323,8 @@
 - [R499. 每次迭代都有真正定型特征对的非线性归一化](results/R499-a-nonlinear-normalization-with-the-exact-type-fixed-principal-symbol.md)：Gχ=(-Bθθ)^(-χ)F/W^1.5与原物理方程完全同零集，其完整Fréchet主部确为真实k、W的定型两特征；明确裸D(F/W^1.5)不随常数c改变特征。全一阶/零阶、物理η/λ列和冻结KW增广已列，实际全环漂移与κ列价格已付。非零κ的有效border不能自动借原KW消除，完整全逆及实际零仍待。
 
 - [R500. 两个真正转折圈之间的全角Cauchy估计](results/R500-an-all-angle-cauchy-estimate-between-the-two-actual-turning-circles.md)：同27cdd完整负带、含均值与所有物质角，以南初H¹×H¹数据和真实源控制北L²位置/动量；两单根用不同能量只付不利logκ变化，全径向有向积分给增长因子<1.141e7，包含R499真实微分漂移。此为真正全角传播和弱存在，不是两真帽闭Jacobi逆；实际误差形状、两端口合成和非线性零继续。
+
+
+- [R501. 用角向输出变换得到精确自伴Newton行](results/R501-an-exact-self-adjoint-newton-row-by-an-angular-change-of-the-residual.md)：对同一最终场及整个物理常数c区间，显式角流与标量乘子精确消除R499的全部Gauss漂移，真实线性行等于定型自伴Ltilde；保留帽/gauge输入并列清物理两列和κ一阶项。完整解析输入球与非线性二次费已付，B2有效profile为e^jZ，乘子消除与完整逆仍另付。
+
+- [R502. 三重真轴的统一控制及两个物理边框能量门](results/R502-a-uniform-threefold-axial-field-and-two-energy-tests-for-the-physical-border.md)：任意实际闭aug根的真实曲率在[.999799,1.000201]时，三重圆柱Green核和mean ODE严格给|X|γ<1.000376、与其规范round metric的log因子<.000657。全柱Green-to-fixed-C9能量≤.82711，或完整材料量6e^(-.001314)Varγ(F0)−Eγ(F0)>.00008，任一可消κ。**北端w第一积分勘误6b637ee7已重算**：真为w√Y(2s)恒定，旧.58962774/1.41390130/.81381撤回；当前J>.72899530、a0J>1.45760。条件门尚须同一真实候选的实数输入，未宣称全闭零。root全邻域导电矩阵/两真帽/C9自然极延伸已[独立计费](notes/2026-12-07-e68bc6c3-R487-green-energy-neighborhood.md)，不依赖旧被撤回积分。
