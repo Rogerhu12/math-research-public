@@ -7605,6 +7605,14 @@
       "producer_script": "amplitude_actual_fine_phase_torque_peak_material_comparison_4f20805d.py"
     },
     {
+      "path": "results/runs/47615756103/extension-1-H020-true-fine-history-free-amplitude-torque-peak-own-next-material-space/run.json",
+      "bytes": 14572,
+      "sha256": "e3cb912e5455c0eefe2d022c41b87739c387699ac9c4716f695499fd570a3fa4",
+      "git_blob": "39da8d52fde2fe836de278132c9045a8ce3a7b41",
+      "source_commit": "e6ee85eb994c1b393bfacf3e1928adecc3ea5e45",
+      "producer_script": "amplitude_actual_fine_phase_torque_peak_material_comparison_4f20805d.py"
+    },
+    {
       "path": "results/runs/47615756103/extension-1-H080-true-fine-history-free-amplitude-torque-peak-own-next-material-space/run.json",
       "bytes": 14572,
       "sha256": "dc97f351006c5e57698e586a091f4c07c7283066ad8770a3c13ae5a7ba4cb677",

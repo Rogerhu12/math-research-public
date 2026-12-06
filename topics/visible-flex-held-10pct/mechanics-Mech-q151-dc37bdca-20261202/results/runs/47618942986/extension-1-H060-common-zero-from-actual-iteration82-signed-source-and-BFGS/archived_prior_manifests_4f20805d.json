@@ -1,0 +1,8 @@
+{
+  "source_commit": "e6ee85eb994c1b393bfacf3e1928adecc3ea5e45",
+  "retained_current_manifest": "results/runs/47618942986/extension-1-H060-common-zero-from-actual-iteration82-signed-source-and-BFGS/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 14572,
+  "tracked_directory_before_bytes": 199542552,
+  "registry_sha256": "11881c15f8e9f6715488822afb4045fb2e22c2b1154a91b3194a0839b6754c7f"
+}
