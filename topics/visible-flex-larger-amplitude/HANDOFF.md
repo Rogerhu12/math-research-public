@@ -89,6 +89,8 @@
 
 - 89a3fccd05a98a102a45e26fcdd46c243e209a74
 
+- d7025eae6da130f62da9cece9709b9307739562f
+
 继续每次真pull读根/题规则差异并记全号，至少每小时一次；API不算。隔离public-publish普通push，NFF立即pull --rebase循环。mother-publish真pull0e613927b7020b37caca317d80e6a1bd34203e98双README无变；3处旧交接冲突双方全保。
 
 [接手前完整交接](https://github.com/Rogerhu12/math-research-public/blob/44b2a225208b2d83076ce381a53a1e31195c3ff4/topics/visible-flex-larger-amplitude/HANDOFF.md)、[本页压缩前完整记录](https://github.com/Rogerhu12/math-research-public/blob/2efe295663526b0a37fb7ff8b6cebe7cab6c281b/topics/visible-flex-larger-amplitude/HANDOFF.md)、[open](open.md)保留全部旧任务、失败、未知、活父责任；没有注销。专职[全局GAPS](GAPS-Astra-larger-199e704e-20261206.md)仍在维护。
@@ -132,3 +134,7 @@ R1352非平面真平带宽.28、κ<3.215125；新R1357 Frenet带κ<2.899413、�
 真实pull/rebase读号：cb92409b595b4700e48ee2e289e72d3835fe2c75；根与本题README无差异。
 
 真实pull/rebase读号：a32753f8f21ceff67738dedd62b0c75d66269f67；根与本题README无差异。
+
+真实pull/rebase读号：fede97a4fccef7a3b31add246e954ee296fdfc0c；根与本题README无差异。
+
+真实pull/rebase读号：3efffc4968498218020e06d8fb18de9977b4aaa0；根与本题README无差异。
