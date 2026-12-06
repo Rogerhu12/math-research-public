@@ -72,3 +72,20 @@ $$
 This bound puts an integrated lower price on a change of radii needed to repair a known area discrepancy while remaining within the support and curvature window.
 
 [Physical scalar field, cone systems and solid-angle comparison](../scripts/r940_constrain_the_complete_hessian_and_support_of_the_actual_radial_scalar_before_reconstructing_the_tenth_and_terminal_stadium_worlds.py)
+
+## Two fixed-reference scalar and physical tests
+
+Run 47710055382 restored the previously admissible support fields at $.10$ and $.95$. The lower hard two-jets are fixed. Every upper radius is free, including the original polyhedral cap targets. The complete layout contains 139699 material samples. For the area diagnostic the quadrature integrates the difference from the original density and adds the original hard solid angle. The uncorrected zero-phase quadrature gives $5.35250719$ against the boundary value $5.35450115$. The estimates below use a finite area quadrature without a certified error bound.
+
+At $.95$ the prescribed spherical rim has solid angle $5.43109617$. The retained smooth scalar gives area $8.03678561$. At one part per million the two integrated area bounds are $8.03677492$ and $8.03679630$. Bisection of the same sampled bounds first admits the boundary value near relative Gram error $.234227$. The initial virtual curvature is $12.0722$. Neither the focal step nor the tighter two-sided Gauss step gave an accepted new positive-support terminal field. The previously measured terminal physical map therefore remains the reference result for this run.
+
+At $.10$ the prescribed solid angle is $5.49227795$. For the input field the corrected scalar area is $5.43799665$, and the sampled integral gate admits the prescribed area only from relative Gram error approximately $.006494$. Fourteen focal trial fields were priced. The selected field reduces the maximum virtual curvature from $4.38822$ to $4.33796$ and its support square stays above $1.66867$. Its scalar area is $5.41334673$, moving its sampled area threshold to $.009560$. The two-sided step found no accepted further change. Physical reconstruction of this changed field gives the following results.
+
+| Boundary lift | Relative Gram | Maximum absolute curvature | Minimum physical support | Opposite ball gap |
+| --- | ---: | ---: | ---: | ---: |
+| Position | .408605 | 3.002777 | 1.356956 | −.056363 |
+| Two-jet | .410500 | 8.302764 | 1.344881 | −.182983 |
+
+The actual four upper receiving marks on the $.10$ two-jet field have opposite distances $3.00573$ and $8.35053$. Their vertical width is $.05284$. The tube and isometry thresholds fail for both reconstructed fields. A repaired area target and accurate virtual curvature still require an independent physical metric and thickness check.
+
+The tenth-phase fields and histories are in artifact 16013200765, 93857468 bytes, SHA-256 `4c2d19b1fd8cc0abc77b477889d1143ce4e2fd41af08637d039621703ce7e54c`. The terminal trial and its area measurements are in artifact 16012567422, 6441461 bytes, SHA-256 `1074f7238bc153569c05c63fd8db1233d6722efdbb7745e0ad3f5cc262ef3051`.
