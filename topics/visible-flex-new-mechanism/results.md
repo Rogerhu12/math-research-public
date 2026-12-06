@@ -6,6 +6,8 @@
 
 ### 新增：实际保留桥的径长与静球同解
 
+- [A moving two-mode entrance on the complete eccentric shell](results/R940-two-clamped-entrance-harmonics-and-a-variable-spatial-turn-carry-the-complete-polar-half-above-the-same-rigid-eccentric-shell.md) Sixteen physical and material parameters reduce the held strain of three actual terminal shapes. Their measured curvature and marked displacement remain outside the target.
+
 - [The curvature distribution detects the equal-area image change](results/R940-the-equal-area-rolling-spheres-have-a-detectable-intrinsic-curvature-change-and-two-broad-physical-shape-parameters-can-be-tested-against-it.md) Any re-registration of these fixed images retains a curvature-square deficit. A whole parallel displacement and axial stretch yield explicit joint equations on new images.
 
 **d0926e21/38677243**：[完整空间径长/六静球新约束](notes/2026-12-06-the-retained-whole-Enneper-bridge-receives-true-radial-length-and-six-physical-lower-ball-constraints.md)。从47613286374全系数/六jet出发，真Gauss径长与解析dL、原独立漏峰径行、真实静帽全phase六类距离及其空间导数；src ced3bc6b/cfg2172901f/wf58dc8be8，唯一47614703590/97454919。有限约束和全参数历史完整保存，不宣称固定g或连续reach已成。
