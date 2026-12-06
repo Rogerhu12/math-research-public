@@ -332,16 +332,23 @@
 
 - [R503. 当前三重邻域的每个完整增广零均消掉物理边框](results/R503-the-physical-border-vanishes-at-every-complete-augmented-root-in-the-final-neighborhood.md)：847完整Hermite径片×24闭角扇、全129参考物理模及R494到最终27cdd/真实ε球转移，付整球Var>.59809448、能量<1.64342564，R502材料谱gap>1.94040436，实际未平方effective配对>2.2611。在R501球/真两帽迹域内，所有完整B2闭根均κ=0；真实增广零存在、全逆、握手术和同一非刚性闭族仍未证明。
 
-- [R504. 真实轴向 Jacobi 列及中心/KW 可逆块](results/R504-a-physical-axial-jacobi-direction-and-an-invertible-center-kw-block-at-the-unmatched-final-scalar.md)：同一未闭合最终场构造真实Cartan轴U，center>4.20525946、全Jacobi残<2.888503e−6，中心/KW 2×2逆<8.27281；完整原Gauss及两真帽源在该列上的有符号作用<2.105886e−16。不将U直接指认为仍未决的低头两维。
+- [R504. 真实轴向 Jacobi 列及中心/KW 可逆块](results/R504-a-physical-axial-jacobi-direction-and-an-invertible-center-kw-block-at-the-unmatched-final-scalar.md)：同场Cartan轴U、center>4.20525946、全Jacobi残<2.888503e−6，中心/KW逆<8.27281；完整源轴投影<2.105886e−16，继而给真实3×3及4×4投影横截。小投影不代全逆；m3/7全低缺陷另由R512证明。
 
-- [R505. 整邻域真实一脚 twist 与物理相位射击](results/R505-a-uniform-one-foot-twist-and-robust-physical-phase-shooting.md)：真实c列每脚 .2219977<|∂c f|<11.224，完整circle-return在irrational目标处严格单调；真实odd-label全实缺陷<5.64e−9足以用c±1e−8锁相位。实际全脚门和完整求解仍待。
+- [R505. 整邻域真实一脚 twist 与物理相位射击](results/R505-a-uniform-one-foot-twist-and-robust-physical-phase-shooting.md)：真实c列每脚 .2219977<|∂c f|<11.224，完整circle-return在irrational目标处严格单调；真实odd-label全实缺陷<5.64e−9足以用c±1e−8锁相位。实际全脚门已由R513支付；完整求解及全相位边框仍待。
 
 - [R506. 最终连续场的完整 Green、有符号源与复系数证书](results/R506-the-completed-continuous-green-signed-source-and-complex-coefficient-certificate.md)：11906闭径片、全角尾及两真帽；µ<.296645195，整个规定邻域Green能量<.230704292，正确signed KW配对>1.018574805；j0..7全径/两帽弱源<6.661697566e−11，完整j>7体源<8.558237e−13；整物理复.017的ReD>.1005324265，全环|K|<2.476491223。无点态Green梯度正下界、无闭零。
 
-- [R507. 在精确 Gauss 均值水平集上的真实相位列](results/R507-a-signed-phase-column-on-the-exact-annular-gauss-mean-level.md)：近北turn窄列沿mean=0保持逐脚∂νf>.0001700305，实缺陷门8.6028e−9；另有严格南正域列对所有c±1e−8精确消mean，整个负带/两turn/两脚逐点不变，实际metric三费<6.286e−8/2.227e−7/2.102e−6。c=0新mean零近解完整残差<4.113e−9；全Gauss、phase和两帽匹配仍待。
+- [R507. 在精确 Gauss 均值水平集上的真实相位列](results/R507-a-signed-phase-column-on-the-exact-annular-gauss-mean-level.md)：南正域列严格保整个负带、两根与每个同c的完整光足；新8192连续格证明−G′>.473974，释放同一metric球的预算。两真实弱投影由R511完成，真实同点旋数见R513；完整Gauss/相位边框仍须闭合。
 
-- [R508. 真两根间临界迹 Cauchy 图与全双端散射](results/R508-the-full-middle-scattering-on-critical-traces-and-both-polar-reflection-errors.md)：真中央H^{1/3}⊕H^{-1/3} Cauchy同构及同阻抗完整双端幺正；全角两帽反射联合误<.000893。明确保留非交换角算子、critical Galerkin极限和全角谱；同一归一化下的闭回返gap及o(1/j)高频价尚待。
+- [R508. 真两根间临界迹 Cauchy 图与全双端散射](results/R508-the-full-middle-scattering-on-critical-traces-and-both-polar-reflection-errors.md)：中央critical Cauchy同构及完整双port幺正；真实全帽反射含低出入，在同C1+KΔ补偿及规定T下全J≥8192南/北高高块≤1.417/4.651 J^-4/3。实际δ四头与两高频窗已付，全部角谱和共轭保留；完整中央有限部、稀疏共振和闭回返gap仍待。
 
-- [R509. 真实锁定回返上的有效解析奇标签](results/R509-effective-analytic-odd-labels-on-the-physically-locked-threefold-return.md)：同一真实rotation、真complex input clock及full complex defect为前提，r=.0006的完整sup门≤1.549e−9；目标α1693全部小分母以四步定向有限头加真无限尾和后续全j Rüssmann估计处理，输出真odd labels于r/9。实际物理脚的三项前提仍在验证。
+- [R509. 真实锁定回返上的有效解析奇标签](results/R509-effective-analytic-odd-labels-on-the-physically-locked-threefold-return.md)：在同一真实rotation、complex clock、全复缺陷条件下，全部小分母用定向有限头加真无限尾与Rüssmann估计；新实/复分离门示范r=.0006,E≤6e−9或r=.0012,E≤2.5e−8可收敛。真实旋数已R513支付，实际全复标签门仍待。
 
 - [R510. 自伴 Newton 方向的真实环域弱余项](results/R510-a-material-weak-remainder-for-the-annular-self-adjoint-newton-step.md)：同一material H¹dual、weighted C²方向ε，fixed/joint radial二次费43.743/777.747，旧F费91.273/248.956，δκ费556.546，真实新权重重置明确；弱积分只移一次角导，不出现Fθ或h三阶。两帽DN、phase与映到该jet范数的全逆仍另付。
+
+
+- [R511. 完整非线性弱方程的两个投影在同一实际参数同时为零](results/R511-two-projections-of-the-complete-nonlinear-weak-equation-vanish-at-the-same-physical-collar-parameter.md)：真实全body和两帽对Cartan轴及Wν^1.5两行，存在唯一实际ν(c),κ(c)连续图覆盖|c|≤1e−7，负带与光足严格保留；只是两个投影，余下无限方程和phase仍须解。
+
+- [R512. 两个有限角材料边框在所有径向模式上真可逆](results/R512-two-finite-angular-material-borders-have-genuine-inverses-on-every-radial-mode.md)：m3/7含真双帽、全连续径向、center/anchor及η/KW边框，两对实际Ritz圈排除所有低缺陷；H1全逆<4678.08/3086.18。新sharp源后实际H1修正<6.141e−8/5.206e−8；全部更高角频、phase边框及所需强jet仍另付。
+
+- [R513. 同一参数处的真实无理旋数和两个完整弱投影](results/R513-the-physical-irrational-rotation-and-two-complete-weak-projections-at-one-parameter.md)：全物理脚严格锁α1693，独立整实核和真实参数导收至|c*|<2.394898673e−8；同一点R511两真弱行同时零。两个真实open-gripped帽可保该旋数与两行，但新增全部body/通量源仍待完整纠正。真实analytic labels、无限PDE和闭族未完成。
