@@ -43,6 +43,8 @@ def read_gate(ta, xx):
     # sqrt(1-sin^2) can lose accuracy near lambda one; the exact
     # hyperbolic identity keeps the argument strictly positive.
     cosine = (1+(bb*v.sinh())**2).sqrt()/v.cosh()
+    if not all(w.is_finite() for w in (X,Z,sine,cosine)):
+        return None  # the coarse rectangle will be split without accepting a bound
     worst = arb(10)
     for j,k,t in GATES:
         dx = D-A-k-(X-j*sine)
