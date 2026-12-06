@@ -105,8 +105,9 @@ def main(config,out):
     for ci in (2,3):
         field=fields(data,ci,False);B=field[3];hist=[]
         # A positive minimum tilt keeps this run separate from the horizontal
-        # plane search already owned by the global construction.
-        bounds=[(.025,1.25),(0,np.pi/2),(.005,.80),(.30,.9995/B)]
+        # plane search already owned by the global construction. Both sides of
+        # the retained disk are allowed; its outward normal is not changed.
+        bounds=[(.025,np.pi-.025),(0,np.pi/2),(.005,.80),(.30,.9995/B)]
         best=[1e30,None,None]
         def fun(z):
             rec=read(z,field)
