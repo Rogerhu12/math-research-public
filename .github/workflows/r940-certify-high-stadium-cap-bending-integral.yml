@@ -1,0 +1,26 @@
+name: Certify the missing cap moment of the complete periodic Cauchy belt
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-certify-high-stadium-cap-bending-integral.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  moment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16001113985
+          run-id: 47682881004
+          github-token: ${{ github.token }}
+          path: /tmp/stadium-cauchy
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy python-flint
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_certify_the_required_nonzero_cap_bending_integral_from_the_complete_negative_stadium_collar.py /tmp/stadium-cauchy
