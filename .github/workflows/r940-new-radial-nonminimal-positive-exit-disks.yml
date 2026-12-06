@@ -1,0 +1,33 @@
+name: R940 develop seven actual nonminimal disks with a positive-curvature outer ring
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-new-radial-nonminimal-positive-exit-disks.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  disks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Recover the radial structure and complete spatial frame source
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/74312f626bcd99237416df60bbec849e1990e3d6/topics/visible-flex-new-mechanism/scripts/r940_develop_a_radial_metric_disk_and_its_nonconstant_mean_curvature_second_harmonic_through_a_regular_positive_gaussian_curvature_circle.py' -o disk.py
+          test "$(git hash-object disk.py)" = fd5ff6ce53b8e0bc893e80ba31357385acf21f3d
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/0005d0f98921a0a88f944182faa74e6332c6f5b8/topics/visible-flex-new-mechanism/computations/r940-seven-new-finite-radial-metric-disks-through-their-first-positive-ring.json' -o input.json
+          test "$(git hash-object input.json)" = 3422083c94dbb285269479cc6707db4acb0ddf93
+          python -m pip install --only-binary=:all: numpy scipy
+          python -m py_compile disk.py
+      - name: Develop the new fixed metrics through their first true positive circles
+        run: |
+          python -u disk.py input.json result
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: seven-real-positive-exit-radial-disks-and-four-circle-jets
+          path: result/
+          retention-days: 21
