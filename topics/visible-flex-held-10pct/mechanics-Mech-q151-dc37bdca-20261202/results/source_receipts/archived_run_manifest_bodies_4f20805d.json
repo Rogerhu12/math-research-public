@@ -7643,6 +7643,14 @@
       "git_blob": "6f19292635806696f16490f7601615fd06e202c5",
       "source_commit": "130dae7ad68d7dd6eaa29b69dfc3318130f67a6d",
       "producer_script": "contact_four_sequential_235_grips_from_their_two_actual_archives_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47620356600/extension-1-contact-H060-fixed-sync-from-actual-235-parent-to-first-return/run.json",
+      "bytes": 1916,
+      "sha256": "294fa3b31f6cca5cbe996569f3f5c5617f6c3bc0eca83a103d3dbeb441ccec38",
+      "git_blob": "64eabf0f50d8eef35f391cf11c8d055e7ff5d603",
+      "source_commit": "69949e03e110e47862bf7a313ddfed4314049ff3",
+      "producer_script": "contact_four_sequential_235_grips_from_their_two_actual_archives_4f20805d.py"
     }
   ]
 }
