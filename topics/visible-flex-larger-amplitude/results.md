@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- [R1367](results/R1367-a-thick-analytic-torus-with-a-validated-two-sided-infinitesimal-isometry.md)：**已证明**：同一精确双侧返回根上的厚闭解析环面，reach≥.430、D<4.132658及非环境m2无穷小等距场；公有完整区间核通过。原旋转g的二阶障碍明确，有限宏幅/正像差未付。
+
 - [R1366](results/R1366-an-exact-thick-image-changing-annulus-with-macroscopic-material-displacement.md): **已证明**：同一开放环带的精确共同平坦度量、全时间强C²嵌入、δmat/D₀>.20112、正像差与实际 reach≥.21 同时成立，包含边界最近点；完整有向源与小于5MB材料网格生成源公开。两边圈仍未封闭。
 
 - [R1365](results/R1365-a-larger-material-phase-on-a-certified-closed-resonant-sphere.md): **已证明**：新完整闭球在其自身 SHA 上通过整面 1 ppm 和 reach≥.2735，材料幅度 .13209929D<δmat<.155239D；严格超过 R1361 的全相位上界，仍未达 .2D，纯相移同像。附冷重生源与完整范围核回执。
