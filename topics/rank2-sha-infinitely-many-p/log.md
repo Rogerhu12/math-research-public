@@ -198,3 +198,6 @@
 
 
 2026-12-06（Asia/Taipei；2026-12-06 02:36:22 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1201 原W_j逐点乘真实ρ_p^j后是同一E289定四元数JL向量，完整旧toric η保留；全函数Tp而非单一Satake数据锁定全部谱。每个充分大split p至少cp²实际p²单位斜率反对称非零。 根逐式核split相位由双core/中心钉定、norm-image零延拓、全Tp、K上degree1 Chebotarev识别唯一包、17真实交换角色及distance2谱误差；核Yang、Gan与Borade等原文兼容splitting。 主目标仍未完成，继续原指定门。
+
+
+2026-12-06（Asia/Taipei；2026-12-06 02:37:13 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜配置Gaussian137指定CM值V₁/V₅公开区间计算。根逐式核邻题R42/R43原P137与U(βz)的实Fourier列、Weyl半相位、χ(5)=−1和Mehler双和；脚本按范数聚合完整固定数组并用显式绝对高斯尾界包围全和，Python-flint固定0.8.0，只在公共Actions运行。V₁零为已证一致性检查；V₅无先验非零断言。计算结果及原Sha标记都仍待付。将HANDOFF中R1195–R1200完整原文逐字归档保留。

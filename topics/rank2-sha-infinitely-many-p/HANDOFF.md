@@ -32,17 +32,7 @@ R1186–R1190 的原筛primitive、固定E44217秩下界、Eisenstein双log、�
 
 R1191–R1194 的四源Mehler、真实双log Eisenstein范壳、第一wild RMS高度障碍及原S3加法卷积，逐字保存在 [截至R1194的交接](notes/2026-12-06-handoff-through-r1194.md)。全局非零不代原CM值；原X/Y内部和及tame中心仍待付。
 
-- [R1195](results/R1195-the-original-centered-rational-trace-and-its-fixed-denominator.md)：原S/H3中心有理trace有固定C=2⁴3⁴717清分母，whole坏迫p|CZ；p19mod24的真实generator检测精确反对称谱，非零与小绝对值仍缺。
-
-- [R1196](results/R1196-finite-marked-cm-detection-and-the-actual-one-hecke-boundary.md)：固定有限CM标记检测每个储备p，给一标记正上密度；一次Hecke原恒等已付，q7/19原四源完整物理空间不闭合。转回Q曲线及保独立非零仍缺。
-
-- [R1197](results/R1197-certified-ranks-and-points-for-the-fixed-conductor-fourteen-family.md)：24固定六扭秩区间公开全闭；新增E47184452/E−52479/E−15166431秩二，5对点两处mod11独立证书全通过。实际源/Hecke非零转回仍待付。
-
-- [R1198](results/R1198-the-fixed-unitary-tree-values-of-the-two-original-measures.md)：W_j=π^j原双source tube质量在固定有限K数集，原center精确Σ中心log·W₂；全树递推及Fermat商首位已付。指定tame加权和非零仍缺。
-
-- [R1199](results/R1199-two-fixed-rank-one-probes-in-the-original-old-plane.md)：E289/E83521一次项逐q等价点约化，联合Kummer给每大p两独立q并张满原17平面；2处完整三线性Hom零，尚无到原二阶的合法乘法。
-
-- [R1200](results/R1200-the-two-original-convolutions-cannot-cancel.md)：M1=0⇔原X=Y=0；X+Y真转置平方∼M1M3。秩零两邻四种零模式可独立Cheb实现，三次旧右单位仍不付平凡旧M1。
+R1195–R1200 的原中心迹、有限CM标记、f=14严格秩证书、真实固定单位树、两rank1原探针及X/Y无相消，逐字保存在 [截至R1201的交接](notes/2026-12-06-handoff-through-r1201.md)。原指定中心、原完整卷积内部和、旧输入返回仍待支付。
 
 - [R1201](results/R1201-the-actual-e289-jacquet-langlands-tree-and-antisymmetric-slopes.md)：ρ_p^jW_j是全部E289 JL旧包，旧η两因子1/3不变；同norm分量A₂谱界给每split p≥cp²真反对称单位斜率，仍缺tame中心非零。
 
@@ -51,6 +41,8 @@ R1191–R1194 的四源Mehler、真实双log Eisenstein范壳、第一wild RMS�
 R1200已确推6cfb19f4；R1202/1203原两谐范壳与权p+1、R1204完整Y全局赋值及R1205全导数固定权二收敛已根审，依次独立推。arithmetic继续移动B_{3q₁q₂}同一CM点四周期的额外约束；projective继续等权真切向在E289原线的非零；global推进E24/E−3固定低阶标记族。Gaussian原V₅表达及尾界已根核，公开计算待配置。共享卷写满时用可用接口保全与发布，实际pull持续恢复。
 
 ## 公共计算回执
+
+Gaussian指定CM值 V₁/V₅ 的原有限Weyl数组及高斯尾界已根核，公开工作流 rank2-sha-gaussian-137-cm-at-five.yml 已配置；成功回执前不作数值结论，V₅即使非零仍缺通常Sha旧标记返回。
 
 固定f=14公开 run47593771929/head c663fca2 已全四job成功（145905933085/249/254/282）；24条严格ellrank区间均闭合，5对秩二点的独立有限域证书通过。原始输出SHA256依母17/4913/153/44217：b55c253ff40497026d6d9c2d11ee0aaec6812eaa7d93bf1e87e8268537238893 / 300a89d95d7c7a338fdc30f6ab643dc7054184f3afc01fe6701909b0201556ab / 61809711ab67ab46be725f56c439a6d9fd969429997baadfda4fc723407b6989 / 9d9cece9259865a6d21a0cd57e798d82bcb18b38168dc9812b896a790211768a。
 
@@ -75,4 +67,4 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 - 公开最后成功实际 pull：2026-12-06 02:32:27 UTC回收成功回执，读到9f25423d2b1a6d30ca2481c685d614ca9b4dfb39；根/题README diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。后续非快进已立即再次pull/rebase，因共享卷写满中断；c7a252f1297576106513a954792df5888a56d1b2所取两README仍同。
 - 私库最后确证实际pull：2026-12-06 02:20:03 UTC回收成功回执，bad2f9918ce4688b1e25e51727c85de602abd8a6；根README blob仍 f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。
-- 本次API根/题规则核验：2026-12-06 02:36:22 UTC，读到10b4b20e3ca97501f2f6a211176c5d2df64f5f92，hash仍同上。
+- 本次API根/题规则核验：2026-12-06 02:37:13 UTC，读到bf823fc525d2fdb6cd66a0719ff65b5b3c7bdeba，hash仍同上。
