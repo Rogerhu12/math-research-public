@@ -455,7 +455,10 @@ def main():
                                      ("47529887235", "extension-1-contact-H080-soft-sync-real-i12-from-measured-191-to-first-return"),
                                  ))
             matches = old_record or source_timing or closed_point or independent_cache
-        if name.is_absolute() or ".." in name.parts or not item["path"].startswith("results/runs/") or not matches:
+        allowed_root = (item["path"].startswith("results/runs/") or
+                        (member == "completed_publication_transaction" and matches
+                         and name.parent == Path("results/source_receipts")))
+        if name.is_absolute() or ".." in name.parts or not allowed_root or not matches:
             raise ValueError("Out-of-scope recovery path")
         if member == "index.json":
             parts = name.parts

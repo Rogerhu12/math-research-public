@@ -1,6 +1,6 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "252: continue four actual sequential held-shell archives from their last accepted state; read and preserve the original stopping diagnostics before advancing the unchanged physical controls.",
+  "purpose": "253a: restore the registered source-receipt publication snapshots through their already validated directory, then retry the four 252 grip continuations whose solver steps were skipped before any shell calculation.",
   "jobs": [
     {
       "name": "contact-H040-soft-free-from-actual-235-parent-to-first-return",

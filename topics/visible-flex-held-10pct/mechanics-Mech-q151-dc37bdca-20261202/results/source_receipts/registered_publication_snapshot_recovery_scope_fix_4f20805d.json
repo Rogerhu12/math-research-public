@@ -1,0 +1,99 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "scope": "Recovery of registered historical publication receipts; no change to shell model, solver, load path, physical data or acceptance thresholds.",
+  "failed_run_id": 47620356600,
+  "failed_source_commit": "df2eb6b48f45f7fa5990c41ea46a9ece6d82f6b3",
+  "original_example": {
+    "publication": "4d6826e67ba75f40fe4181f9ec0cb2c6bcc74cbf",
+    "manifest": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47620356600/extension-1-contact-H040-soft-free-from-actual-235-parent-to-first-return/run.json",
+      "bytes": 2172,
+      "sha256": "f2648edd3c8f2c89441ece8682bb39c3d6188ed3795d53161b025ddc91d5db19"
+    },
+    "failure": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47620356600/extension-1-contact-H040-soft-free-from-actual-235-parent-to-first-return/output/archive_restore_failure.json",
+      "bytes": 260,
+      "sha256": "1c786bb174cd5b6c0d91e1eb88e4f2b72c3952632864c96cad49350a04abe73c",
+      "record": {
+        "case": "contact-H040-soft-free-from-actual-235-parent-to-first-return",
+        "component": "archived_run_manifests",
+        "exception": "ValueError",
+        "line": 450,
+        "run_attempt": "1",
+        "run_id": "47620356600",
+        "step": "verify",
+        "validation": "Out-of-scope recovery path"
+      }
+    }
+  },
+  "original_job_observations": [
+    {
+      "job_id": 145992266860,
+      "case": "contact-H020-fixed-sync-from-actual-235-parent-to-first-return",
+      "conclusion": "failure",
+      "solver_step": "skipped"
+    },
+    {
+      "job_id": 145992266877,
+      "case": "contact-H040-soft-free-from-actual-235-parent-to-first-return",
+      "conclusion": "failure",
+      "solver_step": "skipped"
+    },
+    {
+      "job_id": 145992266928,
+      "case": "contact-H060-fixed-sync-from-actual-235-parent-to-first-return",
+      "conclusion": "failure",
+      "solver_step": "skipped"
+    },
+    {
+      "job_id": 145992266942,
+      "case": "contact-H040-fixed-sync-from-actual-235-parent-to-first-return",
+      "conclusion": "failure",
+      "solver_step": "skipped"
+    }
+  ],
+  "checked_actual_catalogs": [
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/archived_publication_transactions_206_to_225_4f20805d.json",
+      "bytes": 12745,
+      "sha256": "57c7b522eb949fb5fa64e136b99735cd46522548e958a252124dc4106fc92471",
+      "registered_files": 24,
+      "source_commit": "94f21d1e7a32a889bafa116d08eef21a8116018b"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/archived_publication_input_transactions_133_to_205_4f20805d.json",
+      "bytes": 35063,
+      "sha256": "77686e41bf3b10c713fc286300052b1623fe00c063ad16ee0f30883e44251c4b",
+      "registered_files": 68,
+      "source_commit": "df2eb6b48f45f7fa5990c41ea46a9ece6d82f6b3"
+    }
+  ],
+  "change": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/restore_archived_run_manifests_4f20805d.py",
+    "previous": {
+      "bytes": 44508,
+      "sha256": "549da76982db9455f60f0403fc04230712d9f297166e798a2f0b64256134eb8c"
+    },
+    "current": {
+      "bytes": 44709,
+      "sha256": "786ade82bf89526a7f9bc514a479358d6418c914b3dc49796533cdd6361aad54"
+    },
+    "directory_exception": "Only member completed_publication_transaction already matching the signed batch/name/mode check and parent results/source_receipts; other member classes still require results/runs.",
+    "retained_checks": [
+      "catalog exact SHA-256",
+      "schema and session ownership",
+      "original commit format",
+      "regular file mode",
+      "actual batch and original filename",
+      "no absolute path or parent traversal",
+      "original byte length, Git object and SHA-256",
+      "pointer length, Git object and SHA-256"
+    ]
+  },
+  "request": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+    "bytes": 3806,
+    "sha256": "f149f8bad11137d13c1a22ab134148d5b820265a9a655fc53f6d1a7f1861acc7"
+  },
+  "new_physical_results": 0
+}
