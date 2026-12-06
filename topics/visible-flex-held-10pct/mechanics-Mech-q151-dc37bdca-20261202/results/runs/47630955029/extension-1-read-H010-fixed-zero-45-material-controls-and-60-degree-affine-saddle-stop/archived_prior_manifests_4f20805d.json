@@ -1,0 +1,8 @@
+{
+  "source_commit": "c796de95696d4900aae8cd52fd1f811dbc69b9fd",
+  "retained_current_manifest": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 198840872,
+  "registry_sha256": "0e5d778d77e12be41cb7ac9877feb75ec683c1e5191f937b06468d7bd3a07c86"
+}
