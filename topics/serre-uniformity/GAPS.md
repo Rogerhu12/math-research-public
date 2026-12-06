@@ -27,6 +27,8 @@ R1990 现已在原 $p\equiv1\pmod4$ 的准确环面扭商 $J_0(p)^{\chi_p}$ 内�
 
 ## 3. 非整点、变化导子与首层异常
 
+- **R2018：固定八十一的原正号中央零与反向判别式界**：[R2018](results/R2018-fixed-level-81-positive-central-zeros-and-original-discriminant-height-alternative.md)：原非整 $J$、$p>37,p\equiv1\bmod12$、模九与模 $p$ 同商 $K$、$H_2=S_3,k\ne K$ 时，若 $p\not\equiv\pm1\bmod9$，每个阶除 $(p+1)/2$ 的非平凡原旋转均在固定非CM水平81的两个嵌入给实际点及正偶中央零；任意模九余类的真实支撑生成整个奇旋转群。一个指定角色缺失即 $\log\operatorname{den}J\le18p(p-1)\log p$，并给 $\log|\operatorname{disc}K|\le(12+\eta)p(p-1)\log p+C_\eta$。二尖首/次矩、BSV全部共轭消费者与固定有限域证书齐备，未假设存在非零中央值。
+
 - **R2009：全部原曲线的无分母支撑判别式幂界**：[R2009](results/R2009-effective-discriminant-power-bound-for-all-original-curves-with-nontrivial-cartan-class-group.md)：任意原 $p>37,E/\mathbf Q$，只须原 Cartan 商域 $h_K>1$，即有绝对有效 $p\ll|\operatorname{disc}K|^{(1393/2)\varphi(\gcd(12,p+1))}\le C|\operatorname{disc}K|^{2786}$。取一个小非主 split 素，在五序同纤另取不同素，两个同类素只用指数一主关系；潜乘在 $q<p/4$ 自动排除，真两个虚 Frobenius 域都不同于 $K$，合成仍不含 $K$。根单位提升后取非零实迹范数降幂。覆盖任意原分子、分母和类数大小；类数一未付，变化判别式仍无上界。
 
 - **R2008：全部原曲线的二十七级迹与支撑幂界**：[R2008](results/R2008-original-level-twenty-seven-traces-and-support-discriminant-power-bound.md)：任意原 $p>37,J$，令 $U$ 为正 $j$ 赋值不被三除的素数积，$V$ 为负赋值不被二十七除的素数积，则 $p^2\le C(6D_2UV)^A$；$p\equiv1\bmod4$ 可改用原 $d$。真实三像为 $S_4/D_8$，异商用四循环，同商用迹正交补；未给真非零迹的固定 $X_{\rm ns}^+(27)$ 余支由 Faltings 支付，采用作者八个全 CM 点的完整计算则余支全空且常数有效。$p\equiv1\bmod3$ 时 $U=1$，二十七幂分母给变化 $d$ 幂下界。全部支撑仍属原曲线且可变化，不当绝对界。
@@ -136,6 +138,8 @@ R1991、R1994、R1995 至此给三种原超奇约化的真实必要条件。原�
 原K=−3是实际Cartan商域，不与旧固定二挠号域或积域混同。这个原子支已有绝对排除；仍未排所有同时惰素数和全部变化原数据。
 
 ## 6. 新排除的实际范围与未覆盖余支
+
+- **R2019：类数一原同商的一次三p标记与两种Weil乘子**：[R2019](results/R2019-one-original-three-p-marking-and-both-weil-multiplier-classes.md)：$p\equiv1\bmod4,J\in\mathbf Q^3$、原 $K=K_3$ 且类数一时，充分大 $p$ 的同一个有理二扭 $F$ 满足 $F[3p]\simeq A_d[3p]$，$d=7,19,43,67,163$。三处好超奇模型给乘子在原二挠号域于三惰时为正、裂时为负；再扭 $K$ 可令 $p$ 乘子为平方而保持三处号。六次角色、有限坏处、全三标记与整Dieudonné配对都保持原同点；不假设分母是立方，不声称九标记相合或解决Frey–Mazur。
 
 - **R2006：原模九迹、明确属二扭与九次幂类幂界**：[R2006](results/R2006-original-level-nine-traces-genus-two-twists-and-discriminant-power-bounds.md)：p1mod4的原同商支若不进Nns9，真实外矩阵的det₃正、trace₉非零给依原9分母缺口的有效小素界。进Nns9时固定K落明确d w²=7y⁶+12y⁵−36y⁴−10y³+84y²−72y+19的属二扭；固定t立方类另落属七曲线，故给变化d正幂下界。任意分母只要求新素指数被9整除的固定K族亦有限。原一般分母缺口仍在；精确两多项式恒等式源码已实跑。
 
