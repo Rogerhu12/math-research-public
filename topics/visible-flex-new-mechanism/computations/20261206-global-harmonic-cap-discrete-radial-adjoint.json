@@ -1,0 +1,18 @@
+{
+  "source_blob": "ad4462e49d4c99439ef54f29bb4e64c9bb53a957",
+  "harmonic_blob": "6a76b5f4cb92e476e34a61dd226cdbf99791d5c3",
+  "phase": 0.025,
+  "spacing": 0.115,
+  "iterations": 14,
+  "hard_two_jet": true,
+  "hard_artifact": 16009271909,
+  "retained_scalar": 16010672907,
+  "retained_actual_harmonic_world": 16011099543,
+  "retained_actual_harmonic_world_sha256": "9226ce542f7827fb4391463c82eb1387fcbf6881606d92bacd47e28f8f77cfa4",
+  "objective": "area-weighted squared Frobenius norm of the actual three-component Gram error of Y=r*sigma(Z), on the unchanged entire initial g",
+  "new_radial_trial_space": "same global stereographic C4 compact kernels times a C2 hard mask vanishing to third order at the real boundary",
+  "adjoint": "exact discrete two-column SPD adjoint, including active-diagonal regularization; independent two-epsilon full-state directional differences before any step",
+  "previous_scalar_optimizations_repeated": 0,
+  "old_negative_belt_pde_calls": 0,
+  "continuation": "restore the retained .025 hard-jet fine whole cap, then change actual r in up to fourteen new physical steps; report actual kappa, support, all six hard traces, pole and cut regions"
+}
