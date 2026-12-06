@@ -26,7 +26,7 @@ export function directedR487Metric(data,{eta=0,lambda=0,order=9}={}){
   function step(l,r){const width=sub(r,l),box=div(sub(domain,l),width),x=J.scale(J.sub(T,J.c(l)),div(U,width));
    if(box[1]<=0n)return C(0);if(box[0]>=ONE)return C(1);
    if(box[1]<=ONE/64n)return{j:J.c(0),e0:I('1e-27'),e1:div(I('1e-23'),width)};
-   if(box[0]>=31n*ONE/64n)return{j:J.c(1),e0:I('1e-27'),e1:div(I('1e-23'),width)};
+   if(box[0]>=63n*ONE/64n)return{j:J.c(1),e0:I('1e-27'),e1:div(I('1e-23'),width)};
    if(box[0]<=0n||box[1]>=ONE)throw new MetricSplit('split flat switch gate');
    const q=J.sub(J.inv(x),J.inv(J.sub(J.c(1),x))),qm=(q[0][0]+q[0][1])>>1n;
    if(q[0][0]<-128n*ONE||q[0][1]>128n*ONE)throw new MetricSplit('wide switch exponent');
