@@ -1,0 +1,77 @@
+{
+  "contract": "6336532ae70c7a024226841777a94c23a5006deb161a44018ff78cf98d8780a6",
+  "degree": 0,
+  "h_mm": 0.6,
+  "old_x": "a9e7b84b5592555cbf517ae65b183b862ff3b8a7c5ee45b7c7f6f30db7ec0c23",
+  "joined_x": "24ba120524e9c10c44e8c921c542dee43d3020a6f361b5f6a00316d1a3b285e8",
+  "locations": {
+    "G3": {
+      "old_2985": {
+        "magnitude": 0.0032691015529929483,
+        "chart": "shoulder",
+        "side": -1,
+        "material_coordinate": 0.0003599334840320824,
+        "azimuth_radians": 3.141592653589793
+      },
+      "stationary_3009": {
+        "magnitude": 0.0033495913082105303,
+        "chart": "shoulder",
+        "side": -1,
+        "material_coordinate": 0.0003599334840320824,
+        "azimuth_radians": 3.141592653589793
+      },
+      "maximum_pointwise_difference": {
+        "magnitude": 8.048975521758204e-05,
+        "chart": "shoulder",
+        "side": -1,
+        "material_coordinate": 0.0003599334840320824,
+        "azimuth_radians": 3.141592653589793
+      }
+    },
+    "G5": {
+      "old_2985": {
+        "magnitude": 0.003269121235723821,
+        "chart": "shoulder",
+        "side": -1,
+        "material_coordinate": 0.00014981595351801376,
+        "azimuth_radians": 3.141592653589793
+      },
+      "stationary_3009": {
+        "magnitude": 0.003349610994060037,
+        "chart": "shoulder",
+        "side": -1,
+        "material_coordinate": 0.00014981595351801376,
+        "azimuth_radians": 3.141592653589793
+      },
+      "maximum_pointwise_difference": {
+        "magnitude": 8.048975833621587e-05,
+        "chart": "shoulder",
+        "side": -1,
+        "material_coordinate": 0.00014981595351801376,
+        "azimuth_radians": 3.141592653589793
+      }
+    }
+  },
+  "source": {
+    "G3": {
+      "file": "sources/G3_increment.npz",
+      "sha256": "8021934046b7e70a041f68ed7e2e40b1e2de1ed9adb92fb36dfe12bb82cab799",
+      "blocks": 328,
+      "old_force_sha256": "79a17f3d0f47f11cb4e322f3e4abe04aba2398a23c0897df2606f17f35f30bc6",
+      "witness_indices": [
+        1536,
+        2973
+      ]
+    },
+    "G5": {
+      "file": "sources/G5_increment.npz",
+      "sha256": "fea207ed10bd72e014fa2d847cbbbbbf00f908f18f5677130bc471881824703c",
+      "blocks": 556,
+      "old_force_sha256": "df37c3e31e547f50f6d014c5e7e06008d3575a925fa688d3e011155c0c8273f1",
+      "witness_indices": [
+        1536,
+        2973
+      ]
+    }
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "contract": "6336532ae70c7a024226841777a94c23a5006deb161a44018ff78cf98d8780a6",
+  "source_records": [
+    {
+      "h_mm": 0.2,
+      "archive": 15943532125,
+      "signed_member_sha256": "3d1012c005a399bc2be02ce86293b9bb2bc01b19dec38e7d4ca3bed2066fd208",
+      "measured_chart": {
+        "original_coordinate_indices": [
+          0,
+          1,
+          2,
+          2972,
+          2971,
+          2970,
+          2973,
+          2974
+        ],
+        "scaled_constraint_condition": 6.120714210994319,
+        "joint_rows_sha256": "c54fc57d2076b738ed3311d0fae5d46b8b1b1a8c0fdab5eeaa70ba6259f1f6c2",
+        "raw_extra_rows_sha256": "c8a77e8cd80693596d41c49cb74f82576475b9ab7de492576640d8d67c3ac9a9",
+        "feasible_rows_inf": 6.776263578034403e-21,
+        "native_midpoint_reconstruction_by_jet": [
+          1.975658333160405e-22,
+          1.9367209153091024e-21,
+          8.078112413492227e-21,
+          1.7710929531495386e-18,
+          3.8673648712479637e-19,
+          1.7453837764416804e-19
+        ],
+        "normalized_midpoint_replay_by_jet": [
+          1.1568135584263522e-08,
+          5.8796236532374264e-09,
+          9.65574199716843e-09,
+          2.2620054034722115e-08,
+          9.453557324652119e-09,
+          1.855542735261506e-08
+        ],
+        "canonical_centers_sha256": "9eace3040caf7f225508df46355c0ccec65b024506c7dc4a1a45d5b59f2e932d",
+        "transformation_sha256": "e8334e2d251ff6fde08fa919641a799883db139454abb410b63d7123dbdfda9a",
+        "angular_values_deg": [
+          2.5,
+          7.5,
+          12.5,
+          17.5,
+          22.5,
+          27.5,
+          32.5,
+          37.5,
+          42.5,
+          47.5,
+          52.5,
+          57.5,
+          62.5,
+          67.5,
+          72.5,
+          77.5,
+          82.5,
+          87.5,
+          92.5,
+          97.5,
+          102.5,
+          107.5,
+          112.5,
+          117.5,
+          122.5,
+          127.5,
+          132.5,
+          137.5,
+          142.5,
+          147.5,
+          152.5,
+          157.5,
+          162.5,
+          167.5,
+          172.5,
+          177.5
+        ]
+      },
+      "source_rule_equal": true,
+      "transform_equal": true,
+      "centers_equal": true,
+      "same_raw_old_rows": true,
+      "same_raw_midpoint_rows": false
+    },
+    {
+      "h_mm": 0.8,
+      "archive": 15955083839,
+      "signed_member_sha256": "29a848e0cc3cf312054ee9cb29d756a536447b447ca8825cedec15aa4d1c1ba0",
+      "measured_chart": {
+        "original_coordinate_indices": [
+          0,
+          1,
+          2,
+          2972,
+          2971,
+          2970,
+          2973,
+          2974
+        ],
+        "scaled_constraint_condition": 6.120714210994317,
+        "joint_rows_sha256": "eeca90f36db1474d3643dc0c1064516eb14d5efef6835484d806fa2dae75a2a3",
+        "raw_extra_rows_sha256": "5670ac0f33f1a6a0018921aa4a9eb110131c21ccf6166d92a79d4bd4ad8356d5",
+        "feasible_rows_inf": 1.3552527156068805e-20,
+        "native_midpoint_reconstruction_by_jet": [
+          2.0111614235314323e-22,
+          1.9230061697572063e-21,
+          8.077462664518006e-21,
+          1.7366822396673327e-18,
+          3.780916896401969e-19,
+          1.742338122765346e-19
+        ],
+        "normalized_midpoint_replay_by_jet": [
+          4.671382473762162e-09,
+          1.034071881126977e-08,
+          5.223292477949954e-09,
+          1.7312623526949758e-08,
+          1.489599510406947e-08,
+          4.1823583442270485e-09
+        ],
+        "canonical_centers_sha256": "9eace3040caf7f225508df46355c0ccec65b024506c7dc4a1a45d5b59f2e932d",
+        "transformation_sha256": "e8334e2d251ff6fde08fa919641a799883db139454abb410b63d7123dbdfda9a",
+        "angular_values_deg": [
+          2.5,
+          7.5,
+          12.5,
+          17.5,
+          22.5,
+          27.5,
+          32.5,
+          37.5,
+          42.5,
+          47.5,
+          52.5,
+          57.5,
+          62.5,
+          67.5,
+          72.5,
+          77.5,
+          82.5,
+          87.5,
+          92.5,
+          97.5,
+          102.5,
+          107.5,
+          112.5,
+          117.5,
+          122.5,
+          127.5,
+          132.5,
+          137.5,
+          142.5,
+          147.5,
+          152.5,
+          157.5,
+          162.5,
+          167.5,
+          172.5,
+          177.5
+        ]
+      },
+      "source_rule_equal": true,
+      "transform_equal": true,
+      "centers_equal": true,
+      "same_raw_old_rows": false,
+      "same_raw_midpoint_rows": true
+    }
+  ],
+  "weights": [
+    1.4,
+    0.4
+  ],
+  "physical_h_mm": 0.6,
+  "group_action_comparison": {
+    "bulk_2970": {
+      "row_range": [
+        0,
+        2970
+      ],
+      "actual_norm": 0.001859726720489041,
+      "predicted_norm": 0.001859726777770859,
+      "absolute_difference": 3.3023945139806054e-08,
+      "difference_over_full_action": 3.0443510821436254e-08,
+      "actual_sha256": "efe147279bf4ba6618bc0b5a5e5259eb442226cc51d6b866852e35d54ae36604",
+      "predicted_sha256": "39dae5520bc030c31e5d0b17398bf56fb8f6acf633f9e904cb453fdb33bbc559"
+    },
+    "legacy_15": {
+      "row_range": [
+        2970,
+        2985
+      ],
+      "actual_norm": 0.00013231027181232076,
+      "predicted_norm": 0.00013231027158997836,
+      "absolute_difference": 1.3758791264986924e-12,
+      "difference_over_full_action": 1.2683702961358903e-12,
+      "actual_sha256": "cbd838cc9aa8a57534f5f12d9cbeaa8abb8f9c3cd032dcd7850f054b4d1f3a1a",
+      "predicted_sha256": "072634f6cd002b9ce08bdc48ba537122d57619ddd8b2a6d1984d4ecd4991026e"
+    },
+    "canonical_24": {
+      "row_range": [
+        2985,
+        3009
+      ],
+      "actual_norm": 0.059905123773113494,
+      "predicted_norm": 0.0599051237731086,
+      "absolute_difference": 2.0200752493235133e-13,
+      "difference_over_full_action": 1.8622300410367352e-13,
+      "actual_sha256": "8b6e4904326f348f6a146ebfa2bde217844a38ec8e98d5f9ff808324e3907748",
+      "predicted_sha256": "f6b8a622aa22300ac2f35e3a2556ce5298613c98af4c73df02c0b89e190a86e3"
+    },
+    "midpoint_36": {
+      "row_range": [
+        3009,
+        3045
+      ],
+      "actual_norm": 1.0831044155799052,
+      "predicted_norm": 1.0831044155800194,
+      "absolute_difference": 1.1543236671139066e-12,
+      "difference_over_full_action": 1.0641267995828732e-12,
+      "actual_sha256": "e0e6a46c1ed4f67547b40c3ed8bfad35bb1fc671caac408c1ae1811c0f2e503b",
+      "predicted_sha256": "58a5f645ec25557188cb69510e57438dc96dd2b3dbdc44bf5594e05c5a9b0001"
+    }
+  },
+  "full_action_difference_relative": 3.0443510867025744e-08,
+  "difference_from_15_measured_rows_norm": 1.021424724364074e-11,
+  "difference_from_15_measured_rows_max_abs": 2.612687067968201e-12,
+  "difference_from_original_cross_norm": 1.5543778854592982e-07,
+  "difference_from_original_self_block_norm": 6.0598680295167924e-12,
+  "used_as_target_operator": false
+}

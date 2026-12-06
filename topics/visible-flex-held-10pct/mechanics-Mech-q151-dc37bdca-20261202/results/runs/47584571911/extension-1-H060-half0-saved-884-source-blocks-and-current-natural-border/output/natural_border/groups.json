@@ -1,0 +1,162 @@
+{
+  "contract": "6336532ae70c7a024226841777a94c23a5006deb161a44018ff78cf98d8780a6",
+  "source_rule": {
+    "order": 3,
+    "nt": 128,
+    "source_aligned": true,
+    "original_shoulder_knots": 856,
+    "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+    "cap_panels": 16,
+    "axes": {
+      "shoulder": {
+        "panels": 855,
+        "nodes": 2565,
+        "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "q_sha256": "0142b97180b1ecfbe26314ed598d76e5c823ddf0ef4bf7e1e4913569c0f8072d",
+        "weights_sha256": "c31a24d396f35a0fa13a472201249d98883b2749d181071e157b0e137ac53023",
+        "q_first": 0.0003599334840320824,
+        "q_last": 1.9161652940499445
+      },
+      "cap": {
+        "panels": 16,
+        "nodes": 48,
+        "edges_sha256": "6034cbe33f1ba3f41ab08ba10547c4bd936e80b637a92085213799d8c026c3db",
+        "q_sha256": "e6bd76e61dfc189a255202b5298f264098afbec1f62317a42baad9e6cffced44",
+        "weights_sha256": "135c08547a942e3b9944f02454e1043495da842193720e8f26edb0942c4a6115",
+        "q_first": 0.0020779369554300747,
+        "q_last": 0.2929220630445699
+      }
+    },
+    "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+    "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175"
+  },
+  "field": "natural configuration",
+  "physical_thickness_mm": 0.6,
+  "chart_sha256": "e8334e2d251ff6fde08fa919641a799883db139454abb410b63d7123dbdfda9a",
+  "midpoint_rows": 36,
+  "cached_HVP_sha256": "279dba5808ad8a5766bfe3b02b716b14c33c1c3787e1a4da295c96bb7d30e1b0",
+  "observed_cross15_sha256": "c64fdc78a758e0687c2f27fb5415f566a1a4a3ad89b302c8c79cd46227ad58a4",
+  "probe_sha256": "c7deadfb652c28c8c742e273d8db9c420a7bcc18325d3ce5b905a0893fda005e",
+  "original_group_work": {
+    "bulk_2970": {
+      "row_range": [
+        0,
+        2970
+      ],
+      "actual_norm": 0.001859726720489041,
+      "predicted_norm": 0.0018597268283747099,
+      "absolute_difference": 6.191979069887511e-08,
+      "difference_over_full_action": 5.708148466883455e-08,
+      "actual_sha256": "efe147279bf4ba6618bc0b5a5e5259eb442226cc51d6b866852e35d54ae36604",
+      "predicted_sha256": "c54d323fc9cfec99b1c7b0fc3ce1c067ae2a238d057077694078d126ad53752f"
+    },
+    "legacy_15": {
+      "row_range": [
+        2970,
+        2985
+      ],
+      "actual_norm": 0.00013231027181232076,
+      "predicted_norm": 0.00013231027181232255,
+      "absolute_difference": 8.585114240384164e-16,
+      "difference_over_full_action": 7.914288167992539e-16,
+      "actual_sha256": "cbd838cc9aa8a57534f5f12d9cbeaa8abb8f9c3cd032dcd7850f054b4d1f3a1a",
+      "predicted_sha256": "375208990630bc974f8971c9d7e24318a48ee7bb82987afd1ebf37151c7ec957"
+    },
+    "canonical_24": {
+      "row_range": [
+        2985,
+        3009
+      ],
+      "actual_norm": 0.059905123773113494,
+      "predicted_norm": 0.059905123773104564,
+      "absolute_difference": 3.7884850607741096e-13,
+      "difference_over_full_action": 3.492459349004464e-13,
+      "actual_sha256": "8b6e4904326f348f6a146ebfa2bde217844a38ec8e98d5f9ff808324e3907748",
+      "predicted_sha256": "041734188a9db2efdc67d884c86ac7330865b942a06529a5907550db2d4ce0d7"
+    },
+    "midpoint_36": {
+      "row_range": [
+        3009,
+        3045
+      ],
+      "actual_norm": 1.0831044155799052,
+      "predicted_norm": 1.0831044155801168,
+      "absolute_difference": 2.1500050290497697e-12,
+      "difference_over_full_action": 1.9820073310721176e-12,
+      "actual_sha256": "e0e6a46c1ed4f67547b40c3ed8bfad35bb1fc671caac408c1ae1811c0f2e503b",
+      "predicted_sha256": "b34717f19f148f6b1c268d25a5873830a2da81926157432c28e695850041372d"
+    }
+  },
+  "original_full_relative": 5.7081484704313e-08,
+  "full_relative_gate": 2e-08,
+  "measured_again": [
+    "bulk_2970"
+  ],
+  "G3_current_field_blocks_reused": 328,
+  "G5_current_field_blocks_reused": 556,
+  "final_group_work": {
+    "bulk_2970": {
+      "row_range": [
+        0,
+        2970
+      ],
+      "actual_norm": 0.001859726720489041,
+      "predicted_norm": 0.0018597267204889785,
+      "absolute_difference": 1.2079780998691091e-14,
+      "difference_over_full_action": 1.113588767172934e-14,
+      "actual_sha256": "efe147279bf4ba6618bc0b5a5e5259eb442226cc51d6b866852e35d54ae36604",
+      "predicted_sha256": "23960ca331657031e09f94b84db3113a8fe8f4ffb420ccf4322f05697b535add"
+    },
+    "legacy_15": {
+      "row_range": [
+        2970,
+        2985
+      ],
+      "actual_norm": 0.00013231027181232076,
+      "predicted_norm": 0.00013231027181232255,
+      "absolute_difference": 8.585114240384164e-16,
+      "difference_over_full_action": 7.914288167992539e-16,
+      "actual_sha256": "cbd838cc9aa8a57534f5f12d9cbeaa8abb8f9c3cd032dcd7850f054b4d1f3a1a",
+      "predicted_sha256": "375208990630bc974f8971c9d7e24318a48ee7bb82987afd1ebf37151c7ec957"
+    },
+    "canonical_24": {
+      "row_range": [
+        2985,
+        3009
+      ],
+      "actual_norm": 0.059905123773113494,
+      "predicted_norm": 0.059905123773104564,
+      "absolute_difference": 3.7884850607741096e-13,
+      "difference_over_full_action": 3.492459349004464e-13,
+      "actual_sha256": "8b6e4904326f348f6a146ebfa2bde217844a38ec8e98d5f9ff808324e3907748",
+      "predicted_sha256": "041734188a9db2efdc67d884c86ac7330865b942a06529a5907550db2d4ce0d7"
+    },
+    "midpoint_36": {
+      "row_range": [
+        3009,
+        3045
+      ],
+      "actual_norm": 1.0831044155799052,
+      "predicted_norm": 1.0831044155801168,
+      "absolute_difference": 2.1500050290497697e-12,
+      "difference_over_full_action": 1.9820073310721176e-12,
+      "actual_sha256": "e0e6a46c1ed4f67547b40c3ed8bfad35bb1fc671caac408c1ae1811c0f2e503b",
+      "predicted_sha256": "b34717f19f148f6b1c268d25a5873830a2da81926157432c28e695850041372d"
+    }
+  },
+  "final_full_relative": 2.0125730838461287e-12,
+  "updated_cross_sha256": "02a4bdad7b60f209d9769702736757d90e9faa6aeaa10308e8f0fc0a29d58ef6",
+  "updated_self_block_sha256": "e2232d401fe11b7a2580c89c38e9596edae55f930bc64d4e1528614d36b19244",
+  "actual_weight_chain": "cbfe8f2f5422502085e901b12116860e8730fab981436273bd6c35ac2334219d",
+  "maximum_relative_reference_six_jet_difference": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "maximum_absolute_weight_difference_scaled_by_max_one_and_tile_weight": 2.220446049250313e-16,
+  "completed_natural_blocks": 328,
+  "saved_original_current_work_changed": false
+}
