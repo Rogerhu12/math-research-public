@@ -531,6 +531,10 @@ K144 的差分诊断保留失败曲线和原阈值；扩大预设步长区间须
 
 阴影为返程。去90°时总势为0.190820 J，其中壳膜能0.001045 J、弯能0.089713 J；上下极矩均接近零，每指仍需9.98628 N。[145点原数表](results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/output/H080_soft_sync_145_actual_held_controls.csv)
 
+![0.8 mm软指的两种下极条件，145个实际控制并列比较](results/runs/47639361083/extension-1-plot-H080-both-measured-soft-finger-cycles/output/H080_two_soft_finger_cycles.png)
+
+去70°时，两种握法每指都约需8.448 N。下极自由时上极承担+.282207 N·m，下极矩为零。同步时上、下极分别承担+.140682、+.141497 N·m。图中三面应变取自各自首圈的积分点，局部细化差见同角比较表。[下极自由145点数表](results/runs/47639361083/extension-1-plot-H080-both-measured-soft-finger-cycles/output/H080_soft_free_145_actual_held_controls.csv) · [两条曲线的来源](results/runs/47639361083/extension-1-plot-H080-both-measured-soft-finger-cycles/output/actual_two_held_cycles_figure.json)
+
 **粗层16圈返零。** .2 mm四种握法的i0与i144在手框架内材料RMS差1.641–1.696 mm，刚体配准后1.639–1.692 mm；下极片中心偏移.1213–.1668 mm，每指多11个活动节点。.4、.6、.8 mm共十二圈，手框架RMS最大1.327×10⁻⁶ mm，下极片中心位移最大7.93×10⁻⁷ mm，活动集相同。
 
 **.2 mm第二圈。** K12/M8/F15、5°步长下，四种握法各从首圈末态再续144点。两次返零场的材料RMS差为3.04×10⁻⁶至1.01×10⁻⁵ mm，活动集相同。软指／自由的中间同角场仍可相差1.67 mm。[返零力、圈功与谱分类](notes/held_and_free_shell_measurement_tables_4f20805d.md#薄壁第二圈)
@@ -618,7 +622,7 @@ M9的30°、45°、90°折点两侧均已实测。90° M11也已测得，减薄1
 
 ![H150、0.8 mm五个方位从满幅至零幅的总能、膜能和弯能](results/runs/47335548487/extension-1-H150-h080-draw-five-joined-125-control-energy-paths/output/H150_h080_L2_125_actual_zero_connections_4f20805d.png)
 
-**H150、.6 mm。** 0°减幅升能，30°有半幅谷.03414315 J，45°、60°、90°沿正幅段减幅降能。共同零端为.04388293 J。45°固定双零面F15→F5的三能和四峰均过2%，中面差最大，为.4914%；放开方位可沿8.75737 N的面内反力降能。保持方位并放开幅值的径向刚度+1.00845 N/mm，局部极小位置与零幅的微小偏移未分辨。30°另23个嵌入场的两源三能三峰138项均过。满幅与第13控制在3009坐标内双源驻定，六主量相邻比较分别过5/6、6/6；满幅中面峰差2.813%。[零端反力与30°谷邻修正](notes/held_and_free_shell_measurement_tables_4f20805d.md#定幅端点及半幅窗)
+**H150、.6 mm。** 0°减幅升能，30°有半幅谷.03414315 J，45°、60°、90°沿正幅段减幅降能。共同零端为.04388293 J。45°固定双零面F15→F5的三能和四峰均过2%，中面差最大，为.4914%；放开方位可沿8.75737 N的面内反力降能。保持方位并放开幅值的径向刚度+1.00845 N/mm，局部极小位置与零幅的微小偏移未分辨。30°另23个嵌入场的两源三能三峰138项均过。满幅及半幅两侧的第11、13控制均在3009坐标内双源驻定。两个谷侧场的三能三峰相邻比较12/12通过；满幅六项中仅中面峰差2.813%。[零端反力与30°谷邻修正](notes/held_and_free_shell_measurement_tables_4f20805d.md#定幅端点及半幅窗)
 
 ![原48环H150、0.6 mm的五条定幅总能、膜能与弯能曲线，含十个实测接合处](figures/H060_L2_five_fixed_paths_with_actual_connections_4f20805d.png)
 
