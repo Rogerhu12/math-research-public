@@ -1,0 +1,18 @@
+# Finite groups of harmonics near four minima of the signed return
+
+This floating calculation uses the 7232-node physical scalar at $c=0$, the finite 76-coefficient polar label, and the 256-angle optical potential. It tests the opposite-direction term and the repeated propagation through a selected group of angular frequencies. In increasing intervals of orders, $355,1520,10356,48740$ are among the closest approaches of $j\alpha+.6998685/j$ to a half integer. They refer to the actual discriminant-108 rotation.
+
+In inward physical optical time at each end initialize the two radial solutions with the Bessel slow and fast solution of the inverse-square model at the chosen window edge. After factoring out the constant-coefficient sine and cosine evolution at each frequency, freeze the angular potential on each interior time cell. Integrate each sine or cosine product analytically there using its sum and difference frequencies, then exponentiate the resulting real interaction matrix through degree six. Solve again for the reference potential alone on the same cells and subtract this reference response from the perturbed response. The common additional potential is tapered from zero to one over $.005<s/S<.015$ and back to zero over $.995<s/S<.998$. Add the independently computed complete directional coefficient of the first Born term, less its already represented tapered part. The other endpoint contributions, true polar corrections and frequencies outside the packet remain unpriced. This is a finite comparison of the operators in R518.
+
+The entries below are $j$ times the scalar left after eliminating all other orders within each group. The reference matching row before multiplication by $2e^{-imS}$ has diagonal $\cos(nS)$. The time grid has about 8600 intervals at the first setting and twice that at the second. Both settings use identical physical field samples. The last column gives the smallest ordinary singular value at the second setting.
+
+| Center $j$ | 16 neighboring orders on each side | 20 on each side, finer integration | Smallest singular value |
+| ---: | ---: | ---: | ---: |
+| 355 | $-6.62476$ | $-6.60890$ | $.01856$ |
+| 1520 | $-2.57856$ | $-2.63426$ | $.001733$ |
+| 10356 | $-1.38952$ | $-1.40436$ | $.0001356$ |
+| 48740 | $+.59322$ | $+.59274$ | $.00001216$ |
+
+For the finite orders near 1000 through 10000 the opposite-direction interaction can be several times the signed model price in the one-loss norm. Its size in the four computed groups decreases enough for the 48740 group to approach the pure diagonal there. These data do not imply a uniform numerical beginning of the high inverse or certify any of these four Schur complements.
+
+To regenerate, place the physical cache in a temporary working directory and run its existing `physical-time-input.mjs` with `--jets-only`. With these `meta.json` and `jets.bin`, run `directional_clock.mjs meta.json opt-metric.json 2` and copy the published `amplitude-weighted-physical-foot-receipt.json` to `physical-label.json` in that directory. Run `python optical_potential_samples.py WORK 256 opt-metric.json` and `python optical_packet.py WORK --center J --band 16 --multiple 1`; the second setting uses `--band 20 --multiple 2`. The finite directional coefficients are read from the neighboring published observation. Intermediate optical fields are regenerated locally. [Complete angular return](../../results/R518-the-complete-negative-band-return-at-angular-order-minus-one.md) · [Directional observation](directional_observation.json)
