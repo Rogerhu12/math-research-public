@@ -1,0 +1,8 @@
+{
+  "source_commit": "a457fe6b40ba6e6c06fdc9591bf25e7fd08493be",
+  "retained_current_manifest": "results/runs/47618942986/extension-1-read-three-original-223-234-grip-archives-and-real-stops/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1561,
+  "tracked_directory_before_bytes": 199968821,
+  "registry_sha256": "09af9531906de0863ba6488abf74e859972aed304ddc5c7f3f91f401a1bb50fa"
+}
