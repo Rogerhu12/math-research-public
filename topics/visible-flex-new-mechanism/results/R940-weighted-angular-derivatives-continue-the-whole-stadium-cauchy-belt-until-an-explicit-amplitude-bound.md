@@ -129,3 +129,4 @@ The [complete integer enclosure](../scripts/r940_certify_the_eighteen_hundredths
 
 It follows that the complete literal $d=.18$ family has reach at least $.95$ at every phase. Its initial diameter is below $9.4634604$, so this is a strict whole-family 10%-of-diameter tube. Together with the established four stadium labels, every phase in $(.94,.95]$ satisfies the required material-displacement threshold. The exact common metric proved here is on the complete hard negative-curvature annulus. Extending one fixed metric across the return and both caps remains open.
 
+The [independent Node and Python replay](https://github.com/Rogerhu12/math-research-public/actions/runs/47692108717), job 146216710647, reproduced exactly 3,096 visited boxes, 3,045 accepted leaves and the stated fixed-point maximum. Its `directed-stadium-return-curvature-and-support` archive is artifact 16004558678, 424 bytes, SHA-256 `34e21b8d845bec15b99fd3da66c2ee8802103a1088f097b79c231758bdee2d8d`.
