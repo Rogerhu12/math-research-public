@@ -23,7 +23,7 @@ function meshPointSource(replay,trial,tau,withStrong=false){
   if(!withStrong)return base;
   const X=(q-u*p)/w2-1,Btt=C0/w2,Y=M/w2,Wa=2*va-2*(p*pa+va*vaa)/w2,
     Fa=((J*qy-u*pa)*Btt+X*Ca-2*Y*Ma-k*Wa)/w2,phi=F/(Btt*W**1.5),phiA=Fa/(Btt*W**1.5)-phi*(1.5*Wa/W+Ca/C0);
-  return {...base,X,Y,C:Btt,u,w,F,v,p,va,phiA};
+  return {...base,X,Y,C:Btt,u,w,F,v,p,va,phiA,Fa,Wa,Ctheta:Ca/w2};
  };
 }
 function genuineEllipticCollar(replay,trial,root,side,label,options={}){
