@@ -1,0 +1,57 @@
+name: Enforce both physical return constraints with a free receiving radius
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-integrate-two-real-gram-entries-and-release-the-entire-receiving-radius-on-the-stadium-return.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  measured:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {phase: 0.025, height: 16009740921, hsum: '64074ce1bf29530f0eb55eda70efda513814bdda3b3b41890a298e82c74a8a10', step: 1, hard: 16009271909, wsum: 'e570c15667845c039a670a7f5dfc395cc3001436568c8f3d17cda91a006c0c7c'}
+          - {phase: 0.10, height: 16008493769, hsum: 'f50c91b2e0deb15decdc7295df11cce63156ff027ca9f303e1ec263faf7886f6', step: 1, hard: 16008434463, wsum: 'd39dfa4523e5d2d1111cbe51d9a3a60e7aa4014e042888dfd5e0cc9b2eb26668'}
+          - {phase: 0.95, height: 16009552109, hsum: '6e02645287100990c5ef17ba5c7efe2e986131f3c4e68d232283fc8348c994f0', step: 3, hard: 0, wsum: 'unused'}
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore the actual moving cap and reference return
+        run: |
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/eafd4eef1029cd01235aff2aa935f889293dd991" -o cap.py
+          test "$(git hash-object cap.py)" = 'eafd4eef1029cd01235aff2aa935f889293dd991'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/bd8c05633dfba6d46899bd656c6bb3448e8f753a" -o belt.py
+          test "$(git hash-object belt.py)" = 'bd8c05633dfba6d46899bd656c6bb3448e8f753a'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/94c6e16e2033905fafb7b4ac316fff4a9652067e" -o qreturn.py
+          test "$(git hash-object qreturn.py)" = '94c6e16e2033905fafb7b4ac316fff4a9652067e'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/f1db561798d256d695ebeb610170b0cd152c425a" -o physical.py
+          test "$(git hash-object physical.py)" = 'f1db561798d256d695ebeb610170b0cd152c425a'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16005963481/zip" > reference.zip
+          echo '375ef4fad14dd9a66f86f5a0e4abb25ed7896f2ba434f9ccce0ef03645c093a4  reference.zip' | sha256sum -c -
+          unzip -oq reference.zip 'd180-phase0-whole-upper.npz' -d reference
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/619627bed73797c9bc723d385ba77c76d22bef86" -o sweep.py
+          test "$(git hash-object sweep.py)" = '619627bed73797c9bc723d385ba77c76d22bef86'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/${{ matrix.height }}/zip" > height.zip
+          echo '${{ matrix.hsum }}  height.zip' | sha256sum -c -
+          unzip -p height.zip "actual-${{ matrix.step }}.npz" > prior-height.npz
+          if [ "${{ matrix.hard }}" != "0" ]; then
+            gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/${{ matrix.hard }}/zip" > hard.zip
+            echo '${{ matrix.wsum }}  hard.zip' | sha256sum -c -
+            unzip -p hard.zip '3-combined-low-eps0p02-complete-real-negative-belt.npz' > actual-hard.npz
+          fi
+          python -m pip -q install numpy scipy python-flint
+      - name: Evolve the two physical constraints and test the actual map between all nodes
+        run: python sweep.py ${{ matrix.phase }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: two-true-return-constraints-and-free-receiver-${{ matrix.phase }}
+          path: out/
+          if-no-files-found: warn
