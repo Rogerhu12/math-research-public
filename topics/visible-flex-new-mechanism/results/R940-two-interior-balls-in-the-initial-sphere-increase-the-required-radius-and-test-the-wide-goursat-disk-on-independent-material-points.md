@@ -50,3 +50,30 @@ An independent midphase read used 448 material upper points and 1,088 lower poin
 For a definite seven-phase continuation, freeze the changed stationary Goursat disk on the tested middle subinterval and evaluate each rotated material point at \(e^{it}z\). The pole moves from \(He_z\) toward the stored middle pole with weight \(\sin(2t)\), while the rigid angle uses that same weight on the logarithm of the fitted middle rotation. The observed maximum violations in chronological order from \(t=\pi/16\) through \(7\pi/16\) were .56109, .60358, .45462, .21973, .39357, .58240 and .83629. Other pose trajectories or other physical disk deformations remain available. The strict initial radius estimate still needs revisiting if the initial upper pose or its strong-axis normal changes.
 
 Job 146090075378 stored both full midpoint observations and all active rows for the other phases in artifact 15987789579, 47,146,171 bytes, SHA256 72a215a3d42c6f6a4d4d66f6f3fb6c9646a39382ec2bf31fd303f9aaeef75304. The new-finite test uses the measured upper coordinates and normals, signed lower coordinates, exact material labels, all directed path prices, the pairwise chord thresholds, and the world tangent-test directions. [Independent radius and material checker](../scripts/r940_price_the_matched_goursat_disk_with_the_self_consistent_initial_radius_and_new_material_chords_in_seven_phases.py)
+
+
+## Maximizing the endpoint projection over the complete direction sphere
+
+For an ordered pair write \(d=X_i-X_j\), \(n=N_i\), \(m=N_j\) with oriented unit normals, and \(U\) for the available marked length price. For \(U\ge\pi r\) the preceding endpoint loss tests every \(w\in S^2\) using
+\[
+ h(w)=d\cdot w+\ell_n(w)+\ell_m(w),\qquad
+ \ell_n=r(\pi/2-\theta-\cos\theta),\quad\theta=d_{S^2}(w,\{n,-n\}).
+\]
+For \(0<\theta<\pi/2\) the two eigenvalues of its spherical Hessian are \(r\cos\theta\) and \(-r(1-\sin\theta)\cot\theta\). The equatorial derivatives match to second order. Its pole is a downward cone whose superdifferential is the tangent disk of radius \(r\). These statements also give the geodesic second derivative upper bound across the nonsmooth pole, by one-sided differentiation along any great circle.
+
+For a proposed upper bound \(T>\pi r\), the part of the sphere where \(h\) could exceed \(T\) lies in \(C=\{w:d\cdot w\ge T-(\pi-2)r\}\). Each loss is at most \(r(\pi/2-1)\). This positive-height cap is geodesically convex and its complete objective has geodesic second derivative at most \(-\lambda\), where \(\lambda=T-\pi r>0\). Consequently every \(w\in C\) and every supergradient \(g\) there give
+\[
+ \max_{S^2}h\le\max\{T,\ h(w)+|g|^2/(2\lambda)\}.
+\]
+Indeed one integrates the second derivative inequality along a minimizing geodesic to the maximizer and maximizes \(|g|s-\lambda s^2/2\). At a pole, the known superdifferential disk allows subtraction of up to \(r\) from the norm of the other gradient terms.
+
+On the previously stored middle reconstruction, the finite material labels and prices from the preceding section now have the following directed bounds for \(\max_{i,j,w}(h(w)-U_{ij})\). The physical normals in the finite records are normalized before use. Every retained Cartesian binary64 coordinate and price is read as its exact dyadic number. The input retains the original numerical characteristic reconstruction.
+
+| Material pairs | Previously sampled maximum | Directed full-direction interval | Lower-bound witness |
+|---|---:|---:|---|
+| \(73\times646\) | .13280401 | [.136371, .136484] | (68, 604) |
+| \(448\times1088\) | .21973097 | [.222185, .222298] | (434, 1003) |
+
+The maximizing witness directions are approximately \((-.733122,-.612909,.294746)\) and \((-.730187,-.584044,.354569)\). Directed evaluation at each witness gives the stated lower endpoint. An integer coordinate enclosure eliminates pairs beyond the proposed upper threshold using \(|d|+(\pi-2)r\). The remaining 973 and 3,803 pairs pass the strong concavity test with 100-bit Arb. Both unresolved lists are empty. This covers the continuous sphere of projection directions for every listed material pair. Other material points and reconstruction errors require their own estimates.
+
+Run 47653983585 returned jobs 146096089906 and 146096090162. The original-label artifact 15989816386 contains 55,889 bytes with SHA256 7f33700a8ebc51d2e8d43edc8a417efccd98c9906cc21fef322a5c4964d578d6. The new-label artifact 15989417309 contains 208,914 bytes with SHA256 597b435c4592175991ec2ca8e3f08b01183844fd59ecacd89d9e36db1b084942. Each contains the witnesses and a count of every accepted or unresolved pair. [Full-direction verifier](../scripts/r940_bound_every_spatial_tangent_projection_between_two_oriented_material_points_by_one_strongly_concave_spherical_cap.py)
