@@ -1,0 +1,1 @@
+{"case": "contact-H040-soft-free-from-actual-235-parent-to-first-return", "component": "archived_run_manifests", "exception": "ValueError", "line": 450, "run_attempt": "1", "run_id": "47620356600", "step": "verify", "validation": "Out-of-scope recovery path"}

@@ -1,0 +1,49 @@
+{
+  "attempt": "1",
+  "case": "contact-H040-soft-free-from-actual-235-parent-to-first-return",
+  "job": {
+    "args": [
+      "--registration",
+      "{task}/parameters/contact_H040_soft_free_A_original_penalty_repr_4f20805d.json",
+      "--registration-sha256",
+      "9225340cc2504990c825b47c2039ea78238e9cd7686edff73f079abb8851a19b",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--through-index",
+      "144",
+      "--kernel-cache-mib",
+      "-1",
+      "--tile-rings",
+      "4",
+      "--minutes",
+      "270",
+      "--resume",
+      "{task}/parameters/contact_H040_soft_free_235_two_actual_held_archives_to_first_return_4f20805d.json",
+      "--resume-sha256",
+      "4f92a98019de2b8de50d75e7e2d41ee3776d1d3329c085b720f6161ea4af70c2"
+    ],
+    "name": "contact-H040-soft-free-from-actual-235-parent-to-first-return",
+    "script": "contact_four_sequential_235_grips_from_their_two_actual_archives_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1440, "sha256": "886e4430244a82d1c10da95e49097c418a549074e13304a6c9414cb40ff17b3e"},
+    "archive_restore_failure.json": {"bytes": 260, "sha256": "1c786bb174cd5b6c0d91e1eb88e4f2b72c3952632864c96cad49350a04abe73c"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "6e1df2eaa15b1e5729d6345e150c01841babf573edde64d6d7b7f4a3141ef40c",
+  "run_id": "47620356600",
+  "script_sha256": "51fab416219b0e4c0b3be452fff90840164fef7ef1703fc68bc9d4cf25da82e9",
+  "solver_step": "skipped",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "df2eb6b48f45f7fa5990c41ea46a9ece6d82f6b3"
+}
