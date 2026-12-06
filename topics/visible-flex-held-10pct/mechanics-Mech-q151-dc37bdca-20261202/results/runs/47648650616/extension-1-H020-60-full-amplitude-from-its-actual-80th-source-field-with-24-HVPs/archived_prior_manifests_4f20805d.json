@@ -1,0 +1,8 @@
+{
+  "source_commit": "2b3282a68d42bc038e99872bafe1d7addb418634",
+  "retained_current_manifest": "results/runs/47648650616/extension-1-H020-60-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3709,
+  "tracked_directory_before_bytes": 198930363,
+  "registry_sha256": "6cc5e6924acf9e92585c9e30522f981fab6b190152641a5fa26c1f5a185ed261"
+}
