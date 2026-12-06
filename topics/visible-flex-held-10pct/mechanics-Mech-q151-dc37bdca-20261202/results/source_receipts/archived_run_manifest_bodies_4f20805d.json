@@ -8443,6 +8443,14 @@
       "git_blob": "bfec6c0ca742810b94bcb2db066887bf5142b5a4",
       "source_commit": "452d6b5d755c8c75b767c5aa356086ee909bc51f",
       "producer_script": "read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47661783888/extension-1-contact-H080-fixed-free50-true-membrane-quarter-radius-and-two-source-rules/run.json",
+      "bytes": 2173,
+      "sha256": "0cf6088a21d422817b929a6fa2b314c5555127c1a868a889d9efafa114c3e510",
+      "git_blob": "f0163003cf080f8259758e50eb3ef48540bf33b9",
+      "source_commit": "bf75d727a21e08fc6762ae8b1cbb31803e5354e7",
+      "producer_script": "contact_H080_fixed_free50_measured_membrane_quarter_radius_and_independent_sources_4f20805d.py"
     }
   ]
 }
