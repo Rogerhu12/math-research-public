@@ -470,3 +470,10 @@ root逐字读全部稿、R294全原惯性及R1986(4.5)–(4.7)，亲读FK Th1/2�
 至R2050逐字交接已补推503fafa5e6265fc3c470d02cb0b58cf12d29817c，链接恢复。只读CI47704976172/job146257321604：公05:36:53头1a38597ff88db48e14105ad8ed37a3a02233f2ea、私05:41:13头74cb483ccc65d1eba9a7b85403f905160ddb1b06，日志已根读。执行器05:48恢复；根公库05:55:10实际pull到23ed73c64c18bd26baa57b6bc3ecf077e54a34c3，再06:05:05到fe2ae0650c054c9124e5df7cb6e3373e3d579fd9。私库重试fetch分别invalid index-pack和signal9，未冒记成功；改用原只读CI47708283911/job146267767731补实际双库：公06:09:08头7a175521d79b4eb61772157da42ef4dd0cbd7e1d，私06:09:14头f8ccd8a15f67bf289c16fc59fb135c7b417f60d4。三README blob全仍b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714，实际成功日志已读。06:13执行器短暂再失连后恢复；根06:18:05公库实际pull到e6d62cceee67cd541c53cf54baa54dc2af855dae，两规则未变。API06:15起403，元数据改CLI保留完整文本推送。私库QUEUE06:04本地再次核为本会话进行中。
 
 后续继续任意K/支撑。global的原diagonal cubic rank-zero quotient、实际CM锚及尖三挠/整性草稿尚待root完整审；height研究同一γ的真3同源Selmer；kummer研究任意K的有符号分子乘积并查重。上述待核不计完成，也不替代原O1–O6余量词。没有新增原p样本。
+
+
+## 2026-12-07 — R2053：变化原商域的有符号分子乘积
+
+- **R2053：所有原 Cartan 域的有符号分子乘积**：[R2053](results/R2053-a-signed-numerator-product-for-every-original-cartan-field.md)，正文4b1c6f27858f8a7fa379632443862cc9a4c231c7。约分J=m/n、3∤mn、v₂J=0或正且非三倍时，对每个原异常p及其自身K，n≡χ_K(n)=χ₋₃(m)(−1)^|B_p| mod p；B_p只含v_qm≡3mod6且两号不同的q≥5。无判别式、分子或分母大小限制；B_p空时p整除n−χ₋₃(m)。平方分母、m≡2mod3且无该类指数即排全部p>37。正整数中明确满足条件的集合密度为13/42·∏_{q≥5}(1−q²/((q+1)(q⁴+q²+1)))>3/10。密度只指这个显式集合，未证明全部异常投影有界；原奇分歧与三惯性规则不重计。
+
+根完整审阅notes dc12cf4e626143b991a75f16dd66cf09c4bc26b6及正式正文，逐项核二/三/残余p的真实惯性、同一D_K的周期性、Tate分母号和CRT密度尾项；height独立复核。检索R1579/R2009及现有符号/genus结果，新的统一乘积不是四个固定CM场或判别式界的重记。R2052元数据本地遇非快进后立即连续真实pull/rebase，06:24:08 dc54bf1b735258e6e54c0b0d65b25682dc4230e7、06:27:06 a8d17e43abb268277e0abc022f0de97acf6d2f96、06:27:17 f5a22a2160042abf69a84e665d5736727d962702、06:28:10 9d71b2d5e34fb11620c821366005e94effea662f，末次推送成功。每次两README blob均同基线。global-period-sync确为同一授权公库；自动审核一度误将其视为另库，根只读核host/path后加精确远端断言重试，06:35:03真实pull到b601af8593bd3a9b93bddb5e26a8b94d5b30c546并推成功，规则仍同；两草稿0e637f67/b601af85已保全，不再列作未推。非同三商和一般K仍继续。
