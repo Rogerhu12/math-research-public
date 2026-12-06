@@ -1,0 +1,66 @@
+name: Test the area of every unrestricted baseline for the true extended-spindle displacement
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/area-of-all-unrestricted-baselines-that-carry-the-extended-spindle-displacement-20261206.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  main:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 90
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_enclose_the_global_displacement_and_certify_an_antipodal_unmarked_chord_of_each_three_mirror_finite_closed_spindle.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_pole_regular_cartesian_two_jets_of_a_spindle_movie_in_its_rotating_horizontal_frame.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_normal_tube_over_every_material_latitude_azimuth_and_time_of_the_actual_extended_capped_spindle_motion.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_area_of_every_initial_embedding_carrying_the_archived_spindle_displacement_by_temporally_combined_tangent_tensors.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_unmarked_and_entire_marked_displacements_at_the_common_metric_prefix_endpoint_of_the_extended_spindle.py
+            /topics/visible-flex-new-mechanism/computations/area-of-all-unrestricted-baselines-that-carry-the-extended-spindle-displacement-20261206.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13'
+      - name: Certify the full endpoint geometry and continuous fixed-metric spectrum
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd 'topics/visible-flex-new-mechanism'
+          python -m pip install --only-binary=:all: numpy==2.3.5 python-flint==0.8.0
+          python - 'computations/area-of-all-unrestricted-baselines-that-carry-the-extended-spindle-displacement-20261206.json' <<'PY'
+          import hashlib,json,os,subprocess,sys,zipfile,io
+          from pathlib import Path
+          cfg=json.loads(Path(sys.argv[1]).read_bytes())
+          for p,d in cfg['sources'].items():
+              assert subprocess.check_output(['git','hash-object',p],text=True).strip()==d
+          i,d,member=cfg['restore']
+          raw=subprocess.check_output(['gh','api',f'repos/{os.environ["GITHUB_REPOSITORY"]}/actions/artifacts/{i}/zip'])
+          assert hashlib.sha256(raw).hexdigest()==d
+          with zipfile.ZipFile(io.BytesIO(raw)) as z:
+              name,=[n for n in z.namelist() if n.split('/')[-1]==member]
+              b=z.read(name);Path(cfg['layer']).write_bytes(b)
+              print('Restored frozen time polynomial',len(b),hashlib.sha256(b).hexdigest(),flush=True)
+          i,d,member=cfg['baseline_artifact']
+          raw=subprocess.check_output(['gh','api',f'repos/{os.environ["GITHUB_REPOSITORY"]}/actions/artifacts/{i}/zip'])
+          assert hashlib.sha256(raw).hexdigest()==d
+          with zipfile.ZipFile(io.BytesIO(raw)) as z:
+              name,=[n for n in z.namelist() if n.split('/')[-1]==member]
+              Path('baseline.json').write_bytes(z.read(name))
+          PY
+          python 'scripts/r940_bound_the_area_of_every_initial_embedding_carrying_the_archived_spindle_displacement_by_temporally_combined_tangent_tensors.py' 'computations/area-of-all-unrestricted-baselines-that-carry-the-extended-spindle-displacement-20261206.json' output
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: all-unrestricted-spindle-baseline-areas-${{ github.run_id }}
+          path: topics/visible-flex-new-mechanism/output
+          retention-days: 7
