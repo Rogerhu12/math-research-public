@@ -1,0 +1,87 @@
+{
+  "owner": {
+    "endpoint": "2edff9d8dd26788ff29948f5096e16244a4d96acbb46921df0d21bd85c8cf78c",
+    "x": "11712443c65a030050e2f02c737c054fe086c36857787854bc8c3a12804adf39",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "operator": "32c06cd5203e265dff5d91a7b7498a8be3f3cb39a1ea9cfe1e3664d72899f1ac",
+    "source": "g5t512",
+    "material_windows": [
+      {
+        "label": "membrane_quarter_radius",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.004790525714338622,
+          "u": 0.799203990488419
+        },
+        "sigma0": -0.004790525714338622,
+        "u0": 0.799203990488419,
+        "radius_mm": 0.5891624838636311,
+        "radius_to_equivalent_active_disk": 0.625,
+        "g_sigma_sigma": 3706.4568629910927,
+        "g_sigma_u": -9.010743951135482e-11,
+        "g_u_u": 3706.465206817848,
+        "sigma_bound": 0.009677331304952526
+      }
+    ],
+    "A": "e587b951c2f751b2d7a61a3e7d57cac81ff8ab2ca95b13e9d74230fbeefba523",
+    "W": "12f700cc545e7f556a440cab6227422d468fea16e585431fbab2ef3b59293b09",
+    "H0": "83d3489fd4c5e3063b0b71830ccea0b01b2b9cdffa95f6f101ee7a1868df440b",
+    "plan": "f0eca3d6e0fcd4416fc4ee90cc3b726c1acfe2df17232f5851898a3b910d9d7a"
+  },
+  "info": {
+    "common_native_metric": false,
+    "native_schur_eigenvalues": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "native_resolution": 2.5579538487363607e-13,
+    "original_A": "e587b951c2f751b2d7a61a3e7d57cac81ff8ab2ca95b13e9d74230fbeefba523",
+    "original_W": "12f700cc545e7f556a440cab6227422d468fea16e585431fbab2ef3b59293b09",
+    "original_H0": "83d3489fd4c5e3063b0b71830ccea0b01b2b9cdffa95f6f101ee7a1868df440b",
+    "full_natural_HVP_relative": [
+      7.359723836462976e-16,
+      6.5050037162815e-16
+    ],
+    "scope": "Literal old columns and all 36 physical fields are retained. When the original native reference cannot separate them, the G5 local reference is used and common-native metric resolution remains open."
+  },
+  "arrays": {
+    "cross": {
+      "path": "reference_arrays/cross.npz",
+      "npz_sha256": "1a5d607604739ba41b52fe718abe2408a965bae83171c219cfde6c6c0020256e",
+      "raw_sha256": "e4756f6dfe8a6f094bb30f037f6b15f5b8485dbcb4cbe74213566aba7c32d0a3",
+      "shape": [
+        1872,
+        3
+      ]
+    },
+    "small": {
+      "path": "reference_arrays/small.npz",
+      "npz_sha256": "ecc8a3e78764140972c1a85732d31f141399d0368e7140c211d83d98b35160bc",
+      "raw_sha256": "834a709ba2534ebe3ee1397fd4f7bd288b2acc1d20a08d6c862dcd99b6f04400",
+      "shape": [
+        3,
+        3
+      ]
+    },
+    "local": {
+      "path": "reference_arrays/local.npz",
+      "npz_sha256": "f1b5bfff9fa276d560688288dd8ce9b5126279aa13c7bf2d19845182a1bbd88c",
+      "raw_sha256": "a388cecd9e6cf633e1d9ca6eebf6dc80bcdf3e4d6a160f0b7e92db1ce08d79b2",
+      "shape": [
+        3,
+        3
+      ]
+    },
+    "top": {
+      "path": "reference_arrays/top.npz",
+      "npz_sha256": "1a5d607604739ba41b52fe718abe2408a965bae83171c219cfde6c6c0020256e",
+      "raw_sha256": "e4756f6dfe8a6f094bb30f037f6b15f5b8485dbcb4cbe74213566aba7c32d0a3",
+      "shape": [
+        1872,
+        3
+      ]
+    }
+  }
+}
