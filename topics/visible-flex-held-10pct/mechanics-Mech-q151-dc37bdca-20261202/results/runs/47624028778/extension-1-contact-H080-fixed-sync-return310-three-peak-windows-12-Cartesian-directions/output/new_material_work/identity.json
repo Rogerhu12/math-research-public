@@ -1,0 +1,213 @@
+{
+  "owner": {
+    "accepted_field": "90314dc3194272ad07ce953d8f59e4ed2f2d616dae207f79b5a53e3402924fdb",
+    "x": "848a22c95777f35a136de062c5d57f51f2a407843af7d31d1e7c1055f5919f53",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "previous_operator": "fe816a7fb0a7efd996ee2f1c658e651a137df26d09043307bca64c5b6fd4a498",
+    "previous_H0": "1adebd24cc706f7eae8b1d3a47f8c191a973319b0227dffa734cbb75c96b2fb3",
+    "previous_W": "d499946dac780e8aa34261476f3ebe6fe63e29eeb351d04d48909d18609ec9ad",
+    "previous_A": "5d896897dcf4889a44ba5188218737de0b398f2c240136ab2700a340b3c244dd",
+    "original_windows": [
+      {
+        "label": "plus",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.01164959169458124,
+          "u": 2.382783490515696
+        },
+        "sigma0": -0.01164959169458124,
+        "u0": 2.382783490515696,
+        "radius_mm": 4.764919065995629,
+        "radius_to_equivalent_active_disk": 5.0,
+        "g_sigma_sigma": 3706.4568629180762,
+        "g_sigma_u": -1.3878043024748912e-08,
+        "g_u_u": 3706.5768545268415,
+        "sigma_bound": 0.07826652529024908
+      },
+      {
+        "label": "minus",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.01164959169458124,
+          "u": 5.524376144105489
+        },
+        "sigma0": -0.01164959169458124,
+        "u0": 5.524376144105489,
+        "radius_mm": 4.764919065995629,
+        "radius_to_equivalent_active_disk": 5.0,
+        "g_sigma_sigma": 3706.456862918076,
+        "g_sigma_u": -1.3808977630096652e-08,
+        "g_u_u": 3706.5768545268434,
+        "sigma_bound": 0.07826652529024908
+      }
+    ],
+    "added_windows": [
+      {
+        "label": "plus_surface",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.014371577143015865,
+          "u": 2.383806144374286
+        },
+        "sigma0": -0.014371577143015865,
+        "u0": 2.383806144374286,
+        "radius_mm": 2.3824595329978147,
+        "radius_to_equivalent_active_disk": 2.5,
+        "g_sigma_sigma": 3706.4568629911932,
+        "g_sigma_u": 1.1988520238717925e-10,
+        "g_u_u": 3706.68214897115,
+        "sigma_bound": 0.03913326264473855
+      },
+      {
+        "label": "plus_membrane",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.04650820966669203,
+          "u": 2.382783490515696
+        },
+        "sigma0": -0.04650820966669203,
+        "u0": 2.382783490515696,
+        "radius_mm": 2.3824595329978147,
+        "radius_to_equivalent_active_disk": 2.5,
+        "g_sigma_sigma": 3706.4568629924215,
+        "g_sigma_u": -2.0872611127841364e-10,
+        "g_u_u": 3713.8491511122083,
+        "sigma_bound": 0.03913326264473206
+      },
+      {
+        "label": "minus_surface",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.012897124432690256,
+          "u": 5.525143134499431
+        },
+        "sigma0": -0.012897124432690256,
+        "u0": 5.525143134499431,
+        "radius_mm": 2.3824595329978147,
+        "radius_to_equivalent_active_disk": 2.5,
+        "g_sigma_sigma": 3706.4568629827672,
+        "g_sigma_u": -1.8374516849501823e-09,
+        "g_u_u": 3706.619679393086,
+        "sigma_bound": 0.03913326264478303
+      },
+      {
+        "label": "minus_membrane",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.04650820966669203,
+          "u": 5.524376144105489
+        },
+        "sigma0": -0.04650820966669203,
+        "u0": 5.524376144105489,
+        "radius_mm": 2.3824595329978147,
+        "radius_to_equivalent_active_disk": 2.5,
+        "g_sigma_sigma": 3706.4568629924215,
+        "g_sigma_u": -2.0873703309741839e-10,
+        "g_u_u": 3713.8491511122083,
+        "sigma_bound": 0.03913326264473206
+      }
+    ],
+    "source": "g5t2048",
+    "material_rule": {
+      "kind": "source",
+      "order": 5,
+      "nt": 2048,
+      "source_aligned": true,
+      "original_shoulder_knots": 856,
+      "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+      "cap_panels": 32,
+      "axes": {
+        "shoulder": {
+          "panels": 855,
+          "nodes": 4275,
+          "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+          "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+          "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997",
+          "q_first": 0.00014981595351801376,
+          "q_last": 1.9161915587412588
+        },
+        "cap": {
+          "panels": 32,
+          "nodes": 160,
+          "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+          "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+          "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8",
+          "q_first": 0.00043245227262647077,
+          "q_last": 0.29456754772737354
+        }
+      },
+      "u_sha256": "51ed80a69691356f8f37a7503d70165d592d26116756aa42dc6465127a9e4407",
+      "angular_weights_sha256": "f61e28d73225f55318c03c1363d9fddf1ff12e8874b9ed12162468e3c5aa22fd",
+      "radial_node_and_weight_hashes": {
+        "shoulder": [
+          "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+          "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997"
+        ],
+        "cap": [
+          "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+          "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8"
+        ]
+      }
+    },
+    "angular": "51ed80a69691356f8f37a7503d70165d592d26116756aa42dc6465127a9e4407",
+    "plan": "8d2d9a5982a38d6d189a701fbe537f14876efda8362ba1a677d9ee3edd047728"
+  },
+  "info": {
+    "active_source_nodes": 12291,
+    "active_tiles": 37,
+    "natural_eigenvalue_range": [
+      616.8116205497097,
+      3789.4463608265983
+    ],
+    "source_action_Nmm": 2.118163874765728,
+    "central_shell_action_Nmm": [
+      2.1181638806561573,
+      2.1181638762231367
+    ],
+    "centered_difference_between_steps_Nmm": 4.433020617256034e-09,
+    "directional_energy_changes_Nmm": [
+      [
+        -2.1040259898540137e-05,
+        2.1323017714583014e-05
+      ],
+      [
+        -1.055547465410962e-05,
+        1.0626164108121748e-05
+      ]
+    ]
+  },
+  "arrays": {
+    "g": {
+      "path": "reference_arrays/g.npz",
+      "npz_sha256": "f29cbf5004d14fc1fb96d3acb882049d774c4f58a82bafa9ebd807ea537b5ba4",
+      "raw_sha256": "1c343a1fed731189dfb3ed0ecf70539e290c21b12934c3daca3edadfbf9de63b",
+      "shape": [
+        12
+      ]
+    },
+    "gram": {
+      "path": "reference_arrays/gram.npz",
+      "npz_sha256": "c2d9ad1ec279ba5a5affb178f40299c23682c75b772f6beb100be8409e4dd1a7",
+      "raw_sha256": "db94e38348e4d93f622946ad4c8358d380c55b67d9031556dd39bf12ad97eed5",
+      "shape": [
+        12,
+        12
+      ]
+    },
+    "source_map": {
+      "path": "reference_arrays/source_map.npz",
+      "npz_sha256": "4a37f918004ea03cb12ecc883ac2da6134c23921a33bb6941c0417c085028db7",
+      "raw_sha256": "b582b9564fd6d0adae9935972fc4c3a1f01bbaeac0e0810a70b6ff52e3838d46",
+      "shape": [
+        12,
+        12
+      ]
+    }
+  }
+}
