@@ -115,3 +115,6 @@ R144已以两个实际见证和完整dyadic/odd-ray条件把同一(p*,106p*)带�
 
 
 R145现在用两支真实速度恢复原U_ar残余权，并给function-norm的K₂恒等与完整Γ–Shapiro cup。研究处j(ϖ)=0是所取纤维的额外前件；在最小old+E[p]+μp底域，局部ε读取正是R144同一c_p。其他素处的真实cup边界和augmentation nullhomotopy尚未控制；θ非平凡处不能把ε单独当普通Brauer数求和。这个局部编码不是c_p非零证明。
+
+
+R146确定原positive theta的全部非挠零点为31/48不可约簇，合计Gaussian rank79；其到任何abelian old字段的点迹为零。原完整μ4四点使moving-z的mixed Poincaré线规范相消，仍保非恒截面值。单零因子的conormal norm是固定数−2³⁰⁷/17、−2⁴⁷⁷，尚未识别为原j读数。不得将这79个非挠点或其独立高度直接替代原两MW槽。

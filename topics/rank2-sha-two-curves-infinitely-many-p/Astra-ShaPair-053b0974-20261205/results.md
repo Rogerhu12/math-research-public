@@ -221,3 +221,8 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 ## R145 — Original reference velocity, norm symbol and ray cup
 
 [R145](results/R145-the-original-reference-velocity-in-a-norm-symbol-and-a-ray-cup.md) gives a two-branch deformation whose true first coefficient is $137P_{137,\rm ar}(t)$ with the original $U_{\rm ar}$ value retained. A genuine function norm gives the exact Milnor-symbol identity; the residual constant is the connected Cartan-$p^2$ Miller character. The complete $\Gamma$–Shapiro cocycle has $db_1=-\theta\smile b$. On the stated $j(\varpi)=0$ fibre its local $\epsilon$ reading is the R144 moment, still $4c_p$ times the actual Miller log. The minimal local base and all scope restrictions are explicit. No global scalar sum of the $\epsilon$ term, and no new nonzero $c_p$, is claimed.
+
+
+## R146 — Actual zero orbits and the original mixed line
+
+[R146](results/R146-the-fixed-zero-orbits-of-the-two-original-theta-sections.md) identifies every non-torsion zero of the two original positive theta sections: the 31 and 48 four-lift orbits give jointly independent Gaussian point spans of ranks31 and48. Exact Frobenius cycles and phases prove absolute irreducibility and vanishing of point traces to abelian old fields. The entire ordered137-pencil normalizes to E₁, while its signed old correspondence has zero Albanese action. The original four-point cube line has cancelling mixed Poincaré factors and a surviving nonconstant section. Its normalized conormal norms are −2³⁰⁷/17 and −2⁴⁷⁷; they are not original angular logarithms. Root/global read the full proof and separately executed the finite exact certificate.
