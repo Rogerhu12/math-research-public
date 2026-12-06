@@ -1,0 +1,8 @@
+{
+  "source_commit": "df95149779fe531d1868d8d6a355bff305c67eb4",
+  "retained_current_manifest": "results/runs/47712100813/extension-1-read-completed-302-303-contact-and-a60-original-numerical-documents/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2240,
+  "tracked_directory_before_bytes": 199865740,
+  "registry_sha256": "0743104ffb2a8604ce4ecaedf2b5126999904d953a1a33d1f68ca417e3edc1c5"
+}

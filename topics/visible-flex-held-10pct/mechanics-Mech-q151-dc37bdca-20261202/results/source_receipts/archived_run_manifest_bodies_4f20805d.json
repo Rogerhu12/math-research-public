@@ -8949,6 +8949,14 @@
       "producer_script": "publish_measured_projected_material_field_and_response_from_its_original_archive_4f20805d.py"
     },
     {
+      "path": "results/runs/47712100813/extension-1-publish-H010-fixed60-actual-projected-third-3009-field-and-response/run.json",
+      "bytes": 2240,
+      "sha256": "f7de4a6a0f61c044b008081d979ca4e5a5314343978aa7bb34fc09b3fede1baa",
+      "git_blob": "39d4f760289b0797b52c95deb2b8158cbfcc50bd",
+      "source_commit": "df95149779fe531d1868d8d6a355bff305c67eb4",
+      "producer_script": "publish_measured_projected_material_field_and_response_from_its_original_archive_4f20805d.py"
+    },
+    {
       "path": "results/runs/47712100813/extension-1-read-a30-K81-M13-actual-connected-sections-at-the-measured-M11-pair-thickness/run.json",
       "bytes": 2597,
       "sha256": "300dcfe0f3f073eb5b72de7944fe5cfa6552d21c9de33f20dc0bbb144898af41",
