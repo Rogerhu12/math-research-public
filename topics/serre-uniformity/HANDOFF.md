@@ -8,6 +8,8 @@ Astra-serre-272e3495-20261206，2026-12-06（UTC+8）。私库QUEUE状态“进�
 
 ## 实际pull、规则、访问
 
+**恢复更新（21:56，UTC+8）：** 新执行器可用，原scratch目录已不存在；从已发表main重新部分克隆两库，公开库实际pull --rebase成功，头76fc1ee993d8165ff1ebf24b46a72cf40b3219c2，工作树干净。随即核根/题README均仍为下列原blob，读过该头。私库已部分克隆，QUEUE仍本会话进行中；实际pull进程52658尚待完成，当前检出a64f1e1ab00b37c2b6c8b4505ef449c4e53b2dfa，不将其冒充成功pull。旧本地稿已经全部API保存。使用bash、login=false及明确workdir；helper已重新建为不含凭据的环境取令牌版本。R1998精确脚本在新终端exit0，与独立JS复算相符。以下保留此前离线过程。
+
 最近成功实际pull：public 12:37:36，87792431d6906b8b2833dae7e640e1fc55f191be；private 12:00:40，0b5eab98ff3926851753c1a4b721387b69fc88c4，均UTC+8。此后执行器502/offline409；16:53、18:19、19:35、21:32均实际双库重试仍失败。小时pull已逾期；继续退避，恢复即两库pull --rebase及规则检查。**API读取不算pull**，不force。
 
 公根blob b9484a599d60e395cafa7258690df32bca330fc2；题ff744c6830a98acbdfad473790b5efdc39abf810。21:32再核二者无变，读规则头2081f005650ee87365051b5de36c8c02b13ce82a；19:35读f5105d572c09cfe7a34b4945e2655f78e8687b29；18:19为33758d3ef2b13adf15a9f7713ce5e21491709dc5，16:53为d08408f65fca76f474f1914ad88e866aede34105。更早全在档案。私根f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE a335682226ea297e2384f9d712f60d01e6a0d739。
@@ -26,7 +28,7 @@ Astra-serre-272e3495-20261206，2026-12-06（UTC+8）。私库QUEUE状态“进�
 - R1996：正文3f134908e981ca605d0cf22a3fc4601ac4a479ac；全登记24a8429e8c3385566594e918d9506b47e3b2952c。
 - R1997：正文ebae534f7affbddb5bfaeeb7442080b24b03f4c6；全登记224eb79301136a0d280c6475d2a744360a972011。
 
-- R1998：正文80022fe91e5fb8c1f3c933b0c4105f8926686c09，脚本75259daffa1d2394046a76da0b9632d7bda93cc6；本轮登记，原K−3的1728真支排全p11mod24及split−7。
+- R1998：正文80022fe91e5fb8c1f3c933b0c4105f8926686c09，脚本75259daffa1d2394046a76da0b9632d7bda93cc6；全登记823ae3e1bd184112559ea44d38b9a08b7bec44f9，原K−3的1728真支排全p11mod24及split−7。
 
 更早完整正文、脚本、独核哈希见档案。R1980撤号未发；不得重计旧R1277等已空原k支。R1997正文保两份完整证明及83精确证书。
 
