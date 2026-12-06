@@ -492,3 +492,5 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 2026-12-06 23:11 UTC：根切到真正硬口新自由度：源0403df21/f8ab8592完整转置全C² lift/两调和base/球投影/负带六迹，再对现已非平面的Frenet及六弦根反传；旧平面xi,w公式不套新腰。新workflow `.github/workflows/visible-r940-complete-physical-cap-to-nonplanar-waist-adjoint-20261206.yml`（525d4ab1/d2fdc032），先全真实差分后生成六组完整新腰+帽，0旧优化；只为新伴随恢复一次已存新腰RK stages。
 
 2026-12-06 23:14 UTC：HANDOFF/open换入已严证的完整厚共同g annulus（两盖仍缺）、强cut上D全域局部凸号、301驻残及47714702695真整帽→非平腰新输入；最新原工件/未付量词保留，继续全部闭面缺口。
+
+2026-12-06 23:29 UTC：根原47714702695已过完整C² lift/全cap边界与normal方向，但binormal差分.00316685越.0008，partial art16015066953保全部已成场。新workflow `.github/workflows/visible-r940-nonplanar-entire-cap-adjoint-scale-diagnostic-20261206.yml` 只从已存cotangents分曲线/负带/整帽五尺度诊断未过的两个方向，不重原normal有限场与旧优化。
