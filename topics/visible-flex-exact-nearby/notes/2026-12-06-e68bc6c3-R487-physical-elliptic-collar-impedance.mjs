@@ -21,9 +21,9 @@ function meshPointSource(replay,trial,tau,withStrong=false){
    F=((q-u*p)/w2-1)*(C0/w2)-(M/w2)**2-k*W/w2,V=2*k/(w2*W**1.5)+3*F/W**2.5;
   const base={speed:cc,der:ccp,D,W,w2,k,V,Q:-C0/(w*Math.sqrt(W))};
   if(!withStrong)return base;
-  const X=(q-u*p)/w2-1,C=C0/w2,Y=M/w2,Wa=2*va-2*(p*pa+va*vaa)/w2,
-    Fa=((J*qy-u*pa)*C+X*Ca-2*Y*Ma-k*Wa)/w2,phi=F/(C*W**1.5),phiA=Fa/(C*W**1.5)-phi*(1.5*Wa/W+Ca/C0);
-  return {...base,X,Y,C,u,w,F,v,p,va,phiA};
+  const X=(q-u*p)/w2-1,Btt=C0/w2,Y=M/w2,Wa=2*va-2*(p*pa+va*vaa)/w2,
+    Fa=((J*qy-u*pa)*Btt+X*Ca-2*Y*Ma-k*Wa)/w2,phi=F/(Btt*W**1.5),phiA=Fa/(Btt*W**1.5)-phi*(1.5*Wa/W+Ca/C0);
+  return {...base,X,Y,C:Btt,u,w,F,v,p,va,phiA};
  };
 }
 function genuineEllipticCollar(replay,trial,root,side,label,options={}){
