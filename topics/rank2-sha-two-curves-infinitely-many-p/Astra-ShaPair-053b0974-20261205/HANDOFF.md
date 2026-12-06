@@ -4,9 +4,9 @@
 
 对固定 $E_{137},E_{219}$，证明无穷多个 $p$ 上至少一条通常 $\Sha[p^\infty]$ 有限。**主目标尚未证明，持续研究。** 达标后还须同一曲线几乎所有 $\Sha[p]=0$，并处理有限例外主部。通常 Kummer 局部条件保留。本题 README、私库 QUEUE 已存在，未修改；来源只读，文件均在本会目录。
 
-协调 [#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进 #84/#86。全部证明见[结果目录](results.md)，剩余准确命题见[open](open.md)和[GAPS](GAPS.md)。global 专职整体审查，original 做原生/逆矩，literature 做实际几何，均为规定 Astra/ultra。
+协调 [#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进 #84/#86。全部证明见[结果目录](results.md)，剩余准确命题见[open](open.md)和[GAPS](GAPS.md)。global 专职整体审查，original 做原生角表，literature 做实际几何，均为规定 Astra/ultra。
 
-**Hecke方向已校正（2026-12-06）：** 归先私957/R340（研究781d0eb6，blob03c9b4cd）的纠错，见[R118更正及完整依赖图](results/R118-supplement-positive-coset-and-dual-cm-axes.md)。保持literal Φ与原角：positive cycle为V_barΠ，Weil商为VΠ，η后为barρ⊕ρτ137。R118–130的相关实际norm、两place奇异行、CM轴与全层商已一起修正；根独立精确复算全部3312态的T5给outgoing 4i、push −4i。没有由更正产生非消失结论。
+**方向更正已提交 e69abd5d：** 归先私957/R340（研究781d0eb6，blob03c9b4cd）；[完整纠正](results/R118-supplement-positive-coset-and-dual-cm-axes.md)保literal Φ、原角与η，positive cycle为V_barΠ，Weil商VΠ，η后barρ⊕ρτ137。R118–130依赖norm、两place、CM轴与整层商均已同批修订。根独算全部3312态，T5 outgoing 4i、push −4i。#85回执7461617885。
 
 ## 首件工作：文献现状
 
@@ -22,38 +22,30 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 ## 已登记接口、归先与当前问题
 
-R1–R129完整接口与同步史见[最新归档](notes/handoff-interfaces-through-R129-20261206.md)，全部证明见[结果目录](results.md)。所有原两曲线、usual局部条件和full-old标保留。72d3定性density、6f31/ea01c4b6全深独立性、私95751727/daa9e1e的R337（E137坏137整个主部有限）均全文归先；2-primary归Evink–Top–Top。有限例外尚未全部处理。
+完整旧接口、同步史和全部 R1–R130 细节见[已纠正归档](notes/handoff-interfaces-through-R130-corrected-20261206.md)。72d3定性density、6f31/ea01c4b6全深独立性、私95751727/daa9e1e的R337（E137坏137整个主部有限）均全文归先；2-primary归Evink–Top–Top。有限例外尚未全部处理。
 
-R107–109给原Robert源的usual完整Fitting；R110–111给四矩、增长minor和能量，未给跨p非幂下界。R112对每个大研究p给正密plus Q，Frob E[p]=−I且固定J_T点的真Z_Q非p次幂。固定P、P′、Γ与全乘法式B_im⁴=Z_Q^ξ的286例精确校准仍仅notes；全乘法恒等式未证明。
+R107–109给原Robert源的usual完整Fitting；R110–111四矩、增长minor和能量未给水平非幂。R112对每个大研究p给正密plus Q，Frob E[p]=−I且固定J_T的真Z_Q非p次幂。固定P、P′、Γ的完整乘法比较B_im⁴=Z_Q^ξ仍只有286例精确校准，不是定理。R113–123给原quartic、实际marked Hecke、单份商、角格、finite反圆分height与坏位整模型；GL2或component零不替代混合中心。
 
-R113–123保原quartic、marked Hecke word、实际单份商、原angular格、dyadic相对函数、有限反圆分height及2/137整模型。R116余子式保完整Z_Q，R122真rank4群环trace保中心与全p^a；普通GL2或component零不替代混合中心或完整local类。
+R118原qν由gradient、monodromy radical、唯一Frob lift、BLR与极化得到；使用上面的更正轴。R121 D≥3使两真实母项零。R124有效稀疏筛仍缺比较集合计数下界。R125的Tw_c真正双线性对偶给b(S_M)=Ann(I_O)和逐t除法；R127对两分裂型研究p，在同一有效Q付usual首Bockstein无核及Z非幂。指定divided CM类非零未付。
 
-R118的原qν来自真实gradient、monodromy radical、唯一Frob lift、BLR与极化，η后为barρ⊕ρτ137。R121对大split p证明D≥3时两商conductor-one母项皆零。R124仅新增有效稀疏比较窗口的无GRH上界筛；实际计数下界仍缺。跨p独立归先6f31。
+R126保原双惯星系数c_(q,s)：全大p下c≠0⇒usual Sel_p维2⇒whole Sha[p∞]=0。full-old h=4的真finite row为−8νc；13/103/311仅有限校准。原母z_q非零时第二星在指定同Frob类内相对密度(1−1/p)²，母零则全s零。R128跨q真母统一为交替映射d_qz_q=A_pλ_q；D2时A_p=a_pP∧P′，D≥3为零。a_p的跨p非零未证。
 
-R125在真实Tw_c双线性对偶中求b(S_M)=Ann(I_O)，并在usual首Bockstein无核时对指定CM packet逐t除法。R127已对大split与inert研究p，在同一有效Q付Bockstein无核和Z非幂：inert使用实际p-Frobenius graph，研究处ray完全分裂，保通常supersingular Kummer。指定divided CM类非零仍缺。
+R129已覆盖**所有充分大split/inert p**及全深度a：通常Sha含阶p^a元⇒所有相应good Q原137×1两角都是p^a次幂；whole主部无限⇒全角该p-primary消失。一次真实mod p^a角非零给whole有限、指数≤p^(a−1)。保实际quotient、norm cocycle、同Frob及惯p的J=cσ，不假四独立坐标。相容c_p∈Z_p由全部原plus Q的j(B_im)=c_pη(v_Q)j(Z_Q)唯一确定，所有层共用物理表。c_p≠0给指数≤p^v_p(c_p)，不要求unit。
 
-R126原双惯星系数c_(q,s)由同一positive source与全usual Fitting满足：大研究p下c≠0⇒Sel_p(E137/Q)维2⇒whole Sha[p∞]=0。真实D_(2,q) finite row在完整old h=4时为−8νc；13/103/311两全枚举只作有限校准。固定q时，实际互反给2hνc=inv_s(F_s loc_s z_q cup loc_s e_q)；原母z_q非零才在指定同Frob共轭类内给相对密度(1−1/p)²，z_q零则全s零。无穷p首母非零未证。
+R130在原first division cover的V_barΠγ饱和Tate格取Weil商VΠγ，实际CM点的λ-primitivity等价原z_q非零及R126某第二星非零。两deck twists保active变量E137和inactive固定E137；复导数非零只给非挠，不给λ-unit。
 
-R128已对每个大split p证明**全部good plus Q≡1 modp**的原首角比较j_Q(B_im)=c_p η(v_Q)j_Q(Z_Q)，c_p可零，无额外radical splitting；Cartan=I两边都由真实下降为零。跨division真母另统一为d_q z_q=A_p λ_q，A_p交替；D=2是a_p P∧P′，D≥3为零。既未校准c_p为特定常数，也未证无穷p非零。
+[R131研究素数树的反向判据](results/R131-the-study-prime-theta-derivative-and-the-original-compatible-scalar.md)对**充分大split p**证明c_p≠0当且仅当通常Sha[p∞]有限。原Φ与barΦ各取真实unit-root regularization，BV Gauss p^j及完整local Waldspurger给ΘΘsharp=C_p Katz137·Katz1；finiteSha经已登记4ec5-R9通常反圆分order恰2给Θ′≠0。若c_p0，R129高精度先消有限Sha，使同曲线真实母项零；研究p处先于未分歧基延拓finite-flat再基变到ramified层，除t后仍usual；真q奇异行与primitive dual的PT迫Θ′ modp^N全零。C_p比较常数与c_p区分。**这仍未供无穷p非零**，inert反向未在此声称。
 
-R129将原商整升至Z/p^a，有限例外独立a。若通常Sha含阶p^a元，则所有good Q≡1 mod8且p^a|Q−1的两个原137×1角都是p^a次幂；whole无限则所有Q原角p-primary消失。一次mod p^a真实角非零即使whole主部有限且指数≤p^(a−1)。保完整norm cocycle与A/ker q的invariant lift，不要求任意Q的Hecke norm系数在原商上为零。
-
-[R129相容Z_p原角系数](results/R129-supplement-a-compatible-p-adic-scalar-for-the-original-values.md)对每个大split p构造唯一c_p∈Z_p；所有层a和原plus Q≡1 mod p^a且p∤N_Q均有j_(Q,a)(B_im)=c_p η(v_Q)j_(Q,a)(Z_Q)。无限Sha分支由R129置零；有限Sha分支选同曲线更高a+e商，先消有限Sha误差，再用原marked Kummer/PT。同一深度−I几何Q的unit Miller值校准不同division素数与层。若c_p≠0，则whole Sha指数≤p^v_p(c_p)；不再需要c_p是unit。无穷p非零仍未证明。
-
-[R130实际第一division cover上的饱和CM点](results/R130-a-saturated-cm-point-on-the-first-division-cover.md)取原D_(2,q)的真C_p étale cover、完整old/Hecke/deck分量，在全Tate格中饱和相交并以Weil对偶取真实整商，不除未知congruence degree或different。Cartan–Leray去Eisenstein误项和原graph唯一性识别两残余sign；inactive Gross–Zagier投影真实为零，active点的λ-primitivity等价原z_q非零，亦等价R126某c_(q,s)非零。实际MW坐标由整Hom和残余H⁰=0保证。单次复导数非零只给非挠，未自动给λ-unit，跨pprimitive供给仍缺。
-
-[R129惯性研究p的整层推广](results/R129-supplement-whole-primary-and-compatible-scalar-at-inert-study-primes.md)将whole-primary消失、精确指数界与唯一Z_p标量覆盖到全部充分大研究p。真实O=Z_(p²)两idempotents保J=cσ，三条rational primitive方向的strict核提供dual；同Frob的两place项是AZ Y^p+B(Z′)^pY，不能冒充四个独立坐标，固定Y=1用非零次数≤p多项式实现矛盾。研究p处ray完全分裂，仍用usual supersingular Kummer。深度−I真Z的unit值把O/p^a标量强制降回Z/p^a。现在原137×1角在Q变化时若出现无穷个大素数的非平凡主部，即完成原题；这样的原角阶供给仍未证明。
-
-只有完整证明列results，有限数证列notes。当前继续真实CM donor的整primitivity和原角阶的跨p供给；主目标未成。
+当前继续原half-theta/完整angular表的直接比较和跨p原角阶供给。若仅有限成功p为S，R129及原H=2Φ使Q≡9 mod16、Q≠1 mod每个S中odd素数的合适AP上原B恒identity；必须在每个此类AP证明一次原B非identity。这里只是准确待证接口。只有完整证明列results，有限数证列notes。
 
 ## 实际同步与规则
 
-最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28、16:59、17:19两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；17:10再403，完整修订稿留存，global单点退避probe，已审稿恢复后续交。16:03:58 API重读私根同blob，private_read_commit为只读更新，非actual pull。
+最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28、16:59、17:19两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；17:10再403，17:18 probe仍拒，17:26:22恢复后先原子续交方向修订。16:03:58 API重读私根同blob，private_read_commit为只读更新，非actual pull。
 
-- public_read_commit: 0123b893e6493e99f79443ae1ecd29b4418e2524
+- public_read_commit: 0eebf705a947f82c3a88133f1956c1444c92f374
 - private_read_commit: 6b7816f3c96e51d6bc7f595fa0cf99d7937004ec
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-每次pull核两README差异，非快进立即pull/rebase再推，不force。API每次写入亦核root/topic blob及本会H。#85 comment7461263249确认R340方向错误及修订；此前7461031219附R124–128及精确未决系数；更早回执和失联史见归档。令牌只用于临时命令环境；单MD<100KB、HANDOFF<10KB。
+每次pull核两README差异，非快进立即pull/rebase再推，不force。API每次写入亦核root/topic blob及本会H。#85最新comment7461617885附e69abd5d完整方向纠正、R129全primary及R130；更早回执和失联史见归档。令牌只用于临时命令环境；单MD<100KB、HANDOFF<10KB。

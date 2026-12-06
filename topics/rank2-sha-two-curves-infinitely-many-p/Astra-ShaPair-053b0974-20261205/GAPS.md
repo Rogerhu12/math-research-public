@@ -212,3 +212,5 @@ R110 pays a genuine global fourth-moment estimate for the same primitive one-ray
 
 **Hecke方向已校正（2026-12-06）：** 归先私957/R340（研究781d0eb6，blob03c9b4cd）的纠错，见[R118更正及完整依赖图](results/R118-supplement-positive-coset-and-dual-cm-axes.md)。保持literal Φ与原角：positive cycle为V_barΠ，Weil商为VΠ，η后为barρ⊕ρτ137。R118–130的相关实际norm、两place奇异行、CM轴与全层商已一起修正；根独立精确复算全部3312态的T5给outgoing 4i、push −4i。没有由更正产生非消失结论。
 
+
+[R131研究p的实际theta导数](results/R131-the-study-prime-theta-derivative-and-the-original-compatible-scalar.md)对每个充分大split p证明c_p≠0⇔通常Sha[p∞]有限。原Φ/barΦ的两unit-root级数与原Katz乘积精确比较，finiteSha给实际首导非零；若c_p0，R129高精度母项零，经研究p处真实finite-flat/ordinary局部与q奇异行PT迫所有mod p^N首导零。全程使用方向修订后实际商，非零C_p比较常数不作unit。该等价没有证明无穷p中任一个前件；主目标仍未成。

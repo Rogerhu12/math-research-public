@@ -153,3 +153,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R129惯性研究p的整层推广](results/R129-supplement-whole-primary-and-compatible-scalar-at-inert-study-primes.md)将whole-primary消失、精确指数界与唯一Z_p标量覆盖到全部充分大研究p。真实O=Z_(p²)两idempotents保J=cσ，三条rational primitive方向的strict核提供dual；同Frob的两place项是AZ Y^p+B(Z′)^pY，不能冒充四个独立坐标，固定Y=1用非零次数≤p多项式实现矛盾。研究p处ray完全分裂，仍用usual supersingular Kummer。深度−I真Z的unit值把O/p^a标量强制降回Z/p^a。现在原137×1角在Q变化时若出现无穷个大素数的非平凡主部，即完成原题；这样的原角阶供给仍未证明。
 
 - [R118正coset与实际dual轴更正](results/R118-supplement-positive-coset-and-dual-cm-axes.md)：归先私957/R340，独立复算全部3312 marked states，纠正literal outgoing Φ的cycle为V_barΠ、Weil商为VΠ、η后为barρ⊕ρτ137。R121–130相关norm、有限奇异行与整层CM格一并运输，原角、h=4和−8νc不改；无限p非零缺口未变。
+
+- [R131研究p的实际theta导数](results/R131-the-study-prime-theta-derivative-and-the-original-compatible-scalar.md)对每个充分大split p证明c_p≠0⇔通常Sha[p∞]有限。原Φ/barΦ的两unit-root级数与原Katz乘积精确比较，finiteSha给实际首导非零；若c_p0，R129高精度母项零，经研究p处真实finite-flat/ordinary局部与q奇异行PT迫所有mod p^N首导零。全程使用方向修订后实际商，非零C_p比较常数不作unit。该等价没有证明无穷p中任一个前件；主目标仍未成。

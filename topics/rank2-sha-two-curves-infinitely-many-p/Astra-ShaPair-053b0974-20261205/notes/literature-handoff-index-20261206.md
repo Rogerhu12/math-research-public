@@ -68,3 +68,9 @@ For the already audited Lean commit f4299ce9096c29d65393aec86c31cfbd94ba0ac7, ro
 
 
 2026-12-06 16:54:35 UTC — R130根核[Cai–Shu–Tian发表原文](https://msp.org/ant/2014/8-10/ant-v8-n10-p05-p.pdf) pp.2550–2551及式(2-4)：保central character和每处toric Hom/epsilon前件，inactive projection与polarization-adjoint conjugate配对才由零导数推出零height；若local Hom零则equivariance已杀该投影。只调用char0结论。Pan第一Drinfeld cover的char0 JL不含本稿所需整lattice，该部分在R130内单独证明。
+
+## 2026-12-06 17:28 UTC：原Hecke方向与study-prime插值
+
+- 根近读 Nekovář euler.pdf §§1.14、1.16、1.17的ES与Rosati公式，并亲跑原3312态证书，按私957/R340先行纠错统一修订R118–130；完整源标与影响见R118更正补篇。函数、covariant cycle及Weil商不能混用。
+- 根全文重读4ec5 R9 canonical blob4ca5913594ab0a801851af658afa048344f4e756，§4明确覆盖所有充分大Gaussian split p的同一usual反圆分Katz order；旧R90 restricted Mellin子列不能代此量词。
+- Bouganis–Venjakob arXiv:1006.1490，§2 Lem2.4、Cor2.5、(2.3)：原primitive Katz interpolation及ε duality逐项核，study深度p^j的两Gauss因子乘p^j。只用无条件measure插值，不用该文noncommutative torsion assumption。R131另付本原Φ的local toric integral与两实际unit roots，未套仅平方/未定相位的形式比较。
