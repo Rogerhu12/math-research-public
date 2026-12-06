@@ -1,0 +1,19 @@
+{
+  "source": {
+    "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_219_controls_4f20805d.json",
+    "ref": "a2894292ad54063b4a21956d2223bfce28eb38cb",
+    "bytes": 44072,
+    "sha256": "ab591d3baf9cf860ad53cb1a21756d123f71e5e08669c5d0fc1a55f842b1fa4a",
+    "git_blob": "c0df79d839db60c698ecdff7aeb70275ddb46a65"
+  },
+  "images": [
+    {
+      "path": "grip_first_return_measured_219_load_bounds_and_coverage.png",
+      "bytes": 112072,
+      "sha256": "2ef09d797701c18d9e21f0ef71f776e6a351453366bacd6c29f553333ad999dd"
+    }
+  ],
+  "measured_grip_case_controls": 219,
+  "complete_grip_return_paths": 0,
+  "numerical_evaluations": 0
+}
