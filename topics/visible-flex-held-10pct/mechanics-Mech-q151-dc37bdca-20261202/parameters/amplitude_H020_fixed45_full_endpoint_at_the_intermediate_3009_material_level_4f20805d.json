@@ -1,0 +1,47 @@
+{
+  "controls": [
+    0
+  ],
+  "original_source_index": {
+    "path": "results/runs/47651965168/extension-1-read-H020-45-original-source-rows-and-saved-full-amplitude-step80/output/actual_selected_fixed_amplitude_sources_and_responses.json",
+    "ref": "772dc84eebadaa2c51bf90edc491730e7e3d91b7",
+    "bytes": 14316,
+    "sha256": "c3f8daec8870f5bab2b14144aac69a6bb60f6a8698b67f86a75ee38528349b38"
+  },
+  "curve_plan": [
+    "parameters/H020_fixed45_preserved_fields_own_material_space_4f20805d.json",
+    "fb066ead596462847d74229ba9a638fac2ae925fde1ec2479f151ab09749507c"
+  ],
+  "original_resume_plan": [
+    "parameters/amplitude_H020_fixed45_full_endpoint_from_its_measured_80th_field_4f20805d.json",
+    "d1f9579d412b7f1c0fcf3da10a62b9d10208a783f10461de555b0676f5fd3c96"
+  ],
+  "producer_manifest": {
+    "path": "results/runs/47653014133/extension-1-H020-45-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs/run.json",
+    "ref": "ff44a0bf06ef179eef41314aa421603860454219",
+    "bytes": 13469,
+    "sha256": "e7e1c30757f06fb5cbb3a30ffd9f05276888026dfd2cb411c90d5c76125d5864"
+  },
+  "case": "H020-45-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs",
+  "archive": {
+    "archive_id": 15991943312,
+    "archive_bytes": 215111335,
+    "archive_sha256": "d97eb1e3aedc7b67aa12c8eef0c228637712d41bec79045ebe79133e517b15d1",
+    "run_id": 47653014133,
+    "job_id": 146093115075,
+    "source_commit": "537e4f98df5ed37526d00bce1a2a1ba19112581b",
+    "archive_name": "q151-extension-47653014133-1-H020-45-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs"
+  },
+  "fine_responses": {
+    "0": "78a99c8cec89e8572e477e825b26b98c1b21bdbe6ffdffd0d69dc951d0867a80"
+  },
+  "fine_x": "10fec544ec0b2624440669f2d6c357642aa7fd8f96527a63d1ca1540208b4fc3",
+  "fine_gradient": "96ad44891b8a30636f3af8a44d07b202aef9fdc01c74dac205d3d373f39a4434",
+  "intermediate_solver": "5ebfa0539f586e26e304d596d4bda09506ec393bbcadda1705a66554293c2dc9",
+  "endpoint_solver": "8ca53f49428fc71dbd81c309e984aec570a4413827bd1bb020b3c6bed99c22f7",
+  "operators": {
+    "scripts/amplitude_H020_fixed45_full_endpoint_from_its_measured_80th_field_4f20805d.py": "87e568956906e378bcfc81da2dbbc29b128f5d616327b91c5784478bc888ec4a",
+    "scripts/amplitude_H020_fixed60_full_endpoint_at_the_intermediate_3009_material_level_4f20805d.py": "8ca53f49428fc71dbd81c309e984aec570a4413827bd1bb020b3c6bed99c22f7",
+    "scripts/amplitude_H010_fixed30_two_actual_intermediate_material_fields_4f20805d.py": "5ebfa0539f586e26e304d596d4bda09506ec393bbcadda1705a66554293c2dc9"
+  }
+}

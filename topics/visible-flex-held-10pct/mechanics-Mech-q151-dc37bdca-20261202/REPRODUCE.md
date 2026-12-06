@@ -423,3 +423,23 @@ node scripts/receive_sixteen_grip_load_bounds_with_actual_570_controls_4f20805d.
 ```
 
 H060固定自由续算取 `parameters/contact_H060_fixed_free_4131_from_measured_95_candidate_through_120_4f20805d_job.json`。它首先核#259原19节点、实际95°候选的x及同场G5梯度与两个已签参考矩阵索引；仅i19至i24继续求解。H020/90纯读沿用第282批完全相同的参数和入口，若该批排队项稍后也完成，不重复计数。各次源、空间和角步比较分别记录；近零矩只保留实测绝差与原相对差，不改写为2%通过。
+
+
+### 第285批：两个实际场与三个局部补算
+
+从工程目录执行两个正式接收器。第一个接显式参数文件，第二个接工程根目录；它们都向标准输出写JSON，并按参数中的原件提交、字节数与SHA读取：
+
+```sh
+node scripts/receive_contact_H080_fixed_free_out50_half_radius_membrane_field_after_K36_4f20805d.mjs parameters/receive_contact_H080_fixed_free_out50_half_radius_membrane_field_after_K36_4f20805d.json
+node scripts/receive_H020_fixed45_full_amplitude_at_the_measured_eighty_first_material_field_4f20805d.mjs .
+```
+
+三个稳定单项入口如下；沿用前文单项启动器，完整argv及SHA-256见 `results/source_receipts/public_batch_285_sources_4f20805d.json`。
+
+| 具体剩余量 | 作业参数 |
+|---|---|
+| H080固定自由50°实负肩中面峰及原／新场独立源 | [三个窄方向与独立源](parameters/contact_H080_fixed_free50_measured_membrane_quarter_radius_and_independent_sources_4f20805d_job.json) |
+| H020、45°满幅i0中面空间差 | [仅i0的3009场](parameters/amplitude_H020_fixed45_full_endpoint_at_the_intermediate_3009_material_level_4f20805d_job.json) |
+| H020、30°i11原谷邻中面空间差 | [仅i11的3009场](parameters/amplitude_H020_fixed30_eleventh_control_in_its_original_intermediate_material_space_4f20805d_job.json) |
+
+两个3009任务都从同控制的原2985场加24个零开始，并使用同x的完整3045梯度前3009项；末级3045驻点只用于相邻比较，保持本厚度自然参考和本角C/S约束。H080的独立源分别改积分阶数与角向点数；保存每项全梯度、能量与峰值，不把原场源比较转移给发生位移变化的新场。新任务没有增加整圈、整曲线或全谱验收门。

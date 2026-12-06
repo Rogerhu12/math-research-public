@@ -1,0 +1,18 @@
+{
+  "name": "contact-H080-fixed-free50-true-membrane-quarter-radius-and-two-source-rules",
+  "script": "contact_H080_fixed_free50_measured_membrane_quarter_radius_and_independent_sources_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_fixed_free50_measured_membrane_quarter_radius_and_independent_sources_4f20805d.json",
+    "--plan-sha256",
+    "167e637576e9acec42c481e9dab447dde086a41051190ec56069dff7d99937f3",
+    "--cache",
+    "{cache}",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}",
+    "--minutes",
+    "268"
+  ]
+}

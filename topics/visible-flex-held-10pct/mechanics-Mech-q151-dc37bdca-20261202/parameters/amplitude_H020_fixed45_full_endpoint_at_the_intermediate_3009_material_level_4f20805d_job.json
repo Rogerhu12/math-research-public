@@ -1,0 +1,20 @@
+{
+  "name": "H020-45-full-amplitude-between-its-original-and-eighty-first-fields",
+  "script": "amplitude_H020_fixed45_full_endpoint_at_the_intermediate_3009_material_level_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H020_fixed45_full_endpoint_at_the_intermediate_3009_material_level_4f20805d.json",
+    "--plan-sha",
+    "fb1fbdf27acd5bb5192e90edb84cc52a8a42c54d18a34f9329aac9b8171555cb",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "265"
+  ]
+}
