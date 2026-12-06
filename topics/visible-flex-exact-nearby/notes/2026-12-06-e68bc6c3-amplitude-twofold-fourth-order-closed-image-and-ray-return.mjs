@@ -2,7 +2,6 @@
 /* Independent fourth-order radial collocation, full Fourier residual, meridian
  * and ray-return diagnostics. Floating computation. */
 import {readFileSync, writeFileSync} from 'node:fs';
-import {createHash} from 'node:crypto';
 const original=readFileSync(new URL('./2026-12-06-e68bc6c3-amplitude-twofold-whole-sphere-resonant-branch.mjs',import.meta.url),'utf8');
 const MOD=2;
 const head=original.slice(original.indexOf('/* Floating block-tridiagonal'),original.indexOf('function realHalfGap')).trimEnd().split('\n');
@@ -12,6 +11,11 @@ const code=head.join('\n')+'\n'+kd+'\n'+"\nfunction meanOnly(mat,row,z,eps){\n c
 
 const F=new Function('MODE',code+';return {seed,newton,mesh,fullImage4,fullDefect4,opticalReturn,mapProfile};')(MOD);
 const cfg={"donor":{"E":3.4,"a":1.5669113906699488,"f":0.01892,"b":0.10406},"port":{"radii":[1,1.2285714285714286,1.4571428571428573,1.685714285714286,1.9142857142857144,2.142857142857143,2.371428571428572,2.6],"ks":[0.12263930686530566,0.18915767302890682,0.29175495345067937,0.45,0.6940756192995785,1.0705354784579857,1.6511835004286601],"scale":1},"controls":[0.45650487542326995,-0.002519846466979925,-0.5258747086526351,-0.3824439292909458,-0.5380273418635019,0.16956987282273955,-0.45740863044354435,-0.5151763807352083,-0.5606161396375867,-0.5070230426942931,-0.5660627087353902,-0.3329078714231831],"n":18,"nr":62,"nt":115,"ma":114,"br":[0.68,0.94],"knots":48,"negknots":5,"sub":2,"tailLength":5.8,"tailCells":120};
+function decoded(d){
+ const bytes=Buffer.from(d.bytes,'base64'),Z=Array.from({length:d.N},()=>Array(2*d.n).fill(0));let at=0;
+ for(let j=0;j<2*d.n;j++){let val=0,diff=0;for(let i=0;i<d.N;i++){let w=0,pow=1,c;do{c=bytes[at++];if(c===undefined)throw Error('short coefficient stream');w+=(c%128)*pow;pow*=128;}while(c>=128);diff+=w%2?-(w+1)/2:w/2;val+=diff;Z[i][j]=val/d.scale;}}
+ if(at!==bytes.length)throw Error('long coefficient stream');return {c:d.config,v:{gamma:d.gamma,eps:d.epsilon,Z}};}
+if(process.argv[2]==='check-seed'){const dat=JSON.parse(readFileSync(new URL('./2026-12-06-e68bc6c3-amplitude-twofold-regular-18-mode-seed.json',import.meta.url),'utf8')),{c,v}=decoded(dat);const defect=F.fullDefect4(c,v,177,4),image=F.fullImage4(c,v,121,3),ray=F.opticalReturn(c,v,257,4);delete ray.off;console.log(JSON.stringify({defect,image,ray,poles:[v.Z[0][0],v.Z.at(-1)[0]]},null,2));process.exit(0);}
 const argc=process.argv.slice(2);let targetN=+(argc[0]||18),amp=+(argc[1]||.665),mix=+(argc[2]||0),out=argc[3];if(targetN<5||amp<=0)throw Error('expected harmonics >=5, amplitude >0');
 cfg.port.radii=cfg.port.radii.map((_,i)=>1+(1.6+.15*mix)*i/7);cfg.controls=cfg.controls.map(v=>v*(.2-.14*mix)/.2);
 let c={...cfg,n:5,ma:49,br:[.6,.98]},v=F.seed(c),snap;
