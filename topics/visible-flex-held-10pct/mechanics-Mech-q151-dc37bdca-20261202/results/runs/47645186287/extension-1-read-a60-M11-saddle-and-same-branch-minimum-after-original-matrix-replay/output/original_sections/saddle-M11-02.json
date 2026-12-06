@@ -1,0 +1,56 @@
+{
+  "latest_states": {
+    "points/saddle-M11-02/G3/progress.json": {
+      "member": "points/saddle-M11-02/G3/states/97b3d682246a63cbf7e0ca9a3b82bad7a8f89b3cc35a0ba5bd5a93332e6e6ddb.npz",
+      "progress_sha256": "d193fb30d19f29b0f3529c3d0c7c8a652517b775f871eb48caab5eb0c76e04f8",
+      "checkpoint_sha256": "97b3d682246a63cbf7e0ca9a3b82bad7a8f89b3cc35a0ba5bd5a93332e6e6ddb",
+      "x_sha256": "6ca87428e87365c68f8ee690b67184086a42611e7c7148f64677945316f7be07",
+      "C_mm": 5.812441994170549,
+      "h_mm": 0.0019089911941051888,
+      "order": 3,
+      "status": "solved",
+      "parent": {
+        "C_mm": 6.0368775493192715,
+        "incoming_h_mm": 0.0019089911941051888,
+        "predicted_C_mm": 5.812441994170549,
+        "state": "points/saddle-M11-01/G5/states/1178ae000937e8167380e0719ef6c63b955bd8023924ec80d0046103b1d42988.npz",
+        "state_sha256": "1178ae000937e8167380e0719ef6c63b955bd8023924ec80d0046103b1d42988",
+        "x_sha256": "be3d789c77e408e7963043ad959a5b86c18d297c9dc9c611e35096b3f635df9a"
+      }
+    },
+    "points/saddle-M11-02/G5/progress.json": {
+      "member": "points/saddle-M11-02/G5/states/aa7f0fdc61ee83885951c81e23a26c983d9eb3860222e4a910fe8859ce1853e4.npz",
+      "progress_sha256": "6c89405b4692fb06d8a52eabdbbd3e4c7bc9de24e203d35d4c8c48a33e000c9d",
+      "checkpoint_sha256": "aa7f0fdc61ee83885951c81e23a26c983d9eb3860222e4a910fe8859ce1853e4",
+      "x_sha256": "6ca87428e87365c68f8ee690b67184086a42611e7c7148f64677945316f7be07",
+      "C_mm": 5.812441994170549,
+      "h_mm": 0.0019089911941051888,
+      "order": 5,
+      "status": "solved",
+      "parent": {
+        "C_mm": 5.812441994170549,
+        "incoming_h_mm": 0.0019089911941051888,
+        "predicted_C_mm": 5.812441994170549,
+        "state": "points/saddle-M11-02/G3/states/97b3d682246a63cbf7e0ca9a3b82bad7a8f89b3cc35a0ba5bd5a93332e6e6ddb.npz",
+        "state_sha256": "97b3d682246a63cbf7e0ca9a3b82bad7a8f89b3cc35a0ba5bd5a93332e6e6ddb",
+        "x_sha256": "6ca87428e87365c68f8ee690b67184086a42611e7c7148f64677945316f7be07"
+      }
+    }
+  },
+  "source_cursors": {
+    "points/saddle-M11-02/G3/states/blocks/full_section/index.json": {
+      "member": "points/saddle-M11-02/G3/states/blocks/full_section/index.json",
+      "sha256": "b8667670fbfcbfe49d2e7bc3abb6cf259320287e8e53c8afe909cae591b15ab0",
+      "completed": 328,
+      "total": 328,
+      "contract": "4473837edf0391a81e47fda3de5bcd37937cff1f59b70ffe319610bb2750541a"
+    },
+    "points/saddle-M11-02/G5/states/blocks/full_section/index.json": {
+      "member": "points/saddle-M11-02/G5/states/blocks/full_section/index.json",
+      "sha256": "0c1f96abf1bd6ad1ca450294fe01eb4d6bfb7d3c184f84ff9958b77081394707",
+      "completed": 556,
+      "total": 556,
+      "contract": "dab54cb1be5b3ba3847952c5a34ffdd4d46a460524cb0b952ec35672d91817f4"
+    }
+  }
+}
