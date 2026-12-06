@@ -1,4 +1,4 @@
-name: Visible exact final scalar collar response e68
+name: Visible exact R495 full polar primitive and retuned cap comparison
 on:
   push:
     paths:
@@ -34,14 +34,14 @@ jobs:
           git rev-parse HEAD
           node --version
           du -sb topics/visible-flex-exact-nearby
-      - name: Reconstruct the pinned physical scalar and measure its two positive collars
+      - name: Check root-graded complete positive collar columns and both polar supersolutions
         shell: bash
         run: |
           set -euo pipefail
           task_output="$RUNNER_TEMP/r487-adaptive"
           mkdir -p "$task_output"
-          receipt="2026-12-06-e68bc6c3-R487-final-global-collar-receipt.json"
-          sync_receipt="2026-12-06-e68bc6c3-R487-global-collar-ci-sync.json"
+          receipt="2026-12-06-e68bc6c3-R495-final-polar-primitive-receipt.json"
+          sync_receipt="2026-12-06-e68bc6c3-R495-polar-primitive-ci-sync.json"
           notes="topics/visible-flex-exact-nearby/notes"
           root_rule=b9484a599d60e395cafa7258690df32bca330fc2
           topic_rule=7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
@@ -72,7 +72,7 @@ jobs:
             test "$(wc -c < "$notes/$receipt")" -lt 100000
             git add "$notes/$receipt" "$notes/$sync_receipt"
             if ! git diff --cached --quiet; then
-              git commit -m "Record finite positive-collar and negative-band response on final R487 scalar for run $GITHUB_RUN_ID"
+              git commit -m "Record R495 radial-primitive and interval polar bounds on the final scalar for run $GITHUB_RUN_ID"
               until git -c "http.https://github.com/.extraheader=$task_header" push origin main; do
                 sync_rules
                 sleep 15
@@ -81,7 +81,7 @@ jobs:
             task_last_receipt="$new_hash"
           }
           sync_rules
-          node --max-old-space-size=5600 "$notes/2026-12-06-e68bc6c3-R487-final-global-collar-prices.mjs" "$task_output" &
+          node --max-old-space-size=5600 "$notes/2026-12-06-e68bc6c3-R495-final-polar-primitive-prices.mjs" "$task_output" &
           task_pid=$!
           trap 'kill "$task_pid" 2>/dev/null || true' EXIT
           while kill -0 "$task_pid" 2>/dev/null; do
