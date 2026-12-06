@@ -7579,6 +7579,14 @@
       "git_blob": "926368e18cfa42e6ed87d4e04c0929d6290c330a",
       "source_commit": "3264e407e28141f375da8af8caa9957bb5cd5a7c",
       "producer_script": "read_three_223_234_grip_archives_with_their_actual_stops_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47619922309/extension-1-read-seven-original-grip-archives-with-correct-signed-paths/run.json",
+      "bytes": 4396,
+      "sha256": "0a1f3cc9bd4178c90daa8fe038180da93fa49b19e8521177a874100e80962827",
+      "git_blob": "f61a07c127fc578c571336238e06027598a1df4b",
+      "source_commit": "4a66c2a5a753c07aa2ec5d6be4b1c61a3e53aa07",
+      "producer_script": "read_seven_signed_grip_archives_from_their_original_requests_4f20805d.py"
     }
   ]
 }

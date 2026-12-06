@@ -1,0 +1,8 @@
+{
+  "source_commit": "4a66c2a5a753c07aa2ec5d6be4b1c61a3e53aa07",
+  "retained_current_manifest": "results/runs/47619922309/extension-1-plot-actual-fold-centers-and-measured-grip-prefix-loads/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 4396,
+  "tracked_directory_before_bytes": 197409210,
+  "registry_sha256": "30b61c6f23509dee35b619f0e91db38f6c026d29eae04af476368dc5c4572e28"
+}
