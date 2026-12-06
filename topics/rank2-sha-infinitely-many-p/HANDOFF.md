@@ -42,9 +42,11 @@ R1201–R1204 的原E289完整树、两原谐和范壳、权p+1积分扣除与�
 
 - [R1207](results/R1207-the-original-scalar-through-two-fully-depleted-cm-theta-factors.md)：(U−R)C=UB把原D化为双全p剔除CM等权切向；α^b−1≠0。原η两点log同列全零，需两Frob真比较，DL猜想不作已证输入。
 
+- [R1208](results/R1208-one-ramified-cm-evaluation-for-the-original-and-rank-one-cross-periods.md)：同一AI(λ₃χ)与B3Q的CM点全24周期；q局部1−q^-1，M₃比消移动范数；交叉rank1可同q独立，ρ原格仍需额外theta关系。
+
 ## 当前接续
 
-R1206已证Gaussian指定V₅非零并锁定32个高阶旧角色，原usual返回仍缺。本条给原D的真双全p剔除等权切向，继续Hasse除后的法向jet及两Frob比较。arithmetic移动B_{3q₁q₂}全24周期待逐条推，继续CM theta非线性关系；global E24/E−3固定36标签完整稿待审，双rank0 forcing尚须剥离。执行端离线，API发布与纸面推导继续；恢复后实际pull并核README。
+R1206原Gaussian非零值及高阶谱、R1207真等权CM切向/点log零列、R1208同一分歧CM全周期已逐条付。继续原Hasse除后微分的非零与Cartier-Bockstein，unary theta socle的真实addition，以及Gaussian固定17次扩张的严格全部非平凡秩零比较。E24/E−3的2/3深稳定子正在交叉审。执行端恢复后先重建可用实际pull副本并核两README，原usual主目标仍未完成。
 
 ## 公共计算回执
 
@@ -74,4 +76,4 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 - 公开最后成功实际 pull：2026-12-06 02:32:27 UTC回收成功回执，读到9f25423d2b1a6d30ca2481c685d614ca9b4dfb39；根/题README diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。后续非快进已立即再次pull/rebase，因共享卷写满中断；c7a252f1297576106513a954792df5888a56d1b2所取两README仍同。
 - 私库最后确证实际pull：2026-12-06 02:20:03 UTC回收成功回执，bad2f9918ce4688b1e25e51727c85de602abd8a6；根README blob仍 f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。
-- 本次API根/题规则核验：2026-12-06 02:50:24 UTC，读到579c0b7d94687058337f8e0d29059af65627aaa1，hash仍同上。
+- 本次API根/题规则核验：2026-12-06 02:56:18 UTC，读到2d6ee8d43537290385eb55e93ed608fd0cd82d81，hash仍同上。

@@ -222,3 +222,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1207 后的原门
 
 [原完整标量的双全p剔除等权CM切向及实际点对数零列](results/R1207-the-original-scalar-through-two-fully-depleted-cm-theta-factors.md) 已登记。两方向切向及全Frobenius归一仍须实际算术比较。Darmon–Lauder的对应导数命题是猜想，且此原CM分量的点log行列式已严格退化；它既不能给普通原标量非零，也不能判该单一标量为零。
+
+
+## R1208 后的原门
+
+[同一分歧CM求值的原二阶、秩零标定及秩一交叉周期](results/R1208-one-ramified-cm-evaluation-for-the-original-and-rank-one-cross-periods.md) 已登记。两交叉秩一单位与原ρ,++二阶单位已在同一模型精确并列，但旧六标签和全局j同时翻两符号只给分块关系，尚不能推出原格非零。继续同一theta-null的真实加法恒等式及整极化比较。
