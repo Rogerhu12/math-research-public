@@ -44,3 +44,37 @@ In the new negative sectors this is at least \(-.005\), so \(B_\rho\ge t-.005S>a
 These lower-core comparisons require only \(\ell\) as the minimum planar support, the stated heights, and the upper radii. They apply at every relative phase despite the static eccentricity. For the remaining upper/upper edge pairs the entire upper core rotates together, so their exact problem is static.
 
 GitHub Actions run **47644973372**, job **146067697440**. The [parameters](../computations/r940-smaller-saddle-planar-circles-and-fans-against-the-lower-core-20261206.json) produced artifact **15986011076**, 18840 bytes, SHA-256 `181e8cc1c5984c2ca78f3e90d3f5679889cb02d8122b0f7653f898dac2608a68`.
+
+## The remaining four edge domains now all close
+
+On this same diameter-4.649646387697294 construction, every edge source and every intermediate normal now has the required empty radius-\(S\) ball against the whole upper solid, in addition to the already proved lower-solid results. The actual rotating upper object and the stationary lower object determine a complete closed parallel sphere with a uniform all-time reach of at least **.4699**.
+
+The [four-curve reduction](R940-four-ordered-pairs-of-edge-curves-test-all-remaining-outward-fan-balls-of-the-raised-upper-core.md) applies with these new source parameters. The top, floor and wall are regular up to each edge; the two genuine incident normals are independent. Every endpoint face normal has its full exterior ball by the smooth proofs above. The curvature of the true edge curve along every outward cone direction is strictly below \(1/S\), since the actual two angular certificates give \(k<1.060<1/S\). Thus it remains to check for every ordered pair of edge labels
+\[
+ |\Delta C|^2-2S\max_{n\in\mathcal N(C)} n\cdot\Delta C\ge0 .
+\]
+The [new source](../scripts/r940_check_all_four_edge_pairs_for_the_smaller_raised_saddle_with_the_actual_width_and_reflected_neck.py) uses the true \(q=.8352\) upper/lower edges and the \(.55,.50,.16\) raised-floor integral. The positive-slope primitive is enclosed by an interval sum on 2,048 cells and a certified residual integral. No earlier geometry's edge partition is inherited.
+
+For the shorter same-edge comparison the implemented restrictions on the full annulus are valid directly:
+\[
+ q-2Rq/(1+q^2)-q^3/3>.1547,\quad
+ q+2Rq/(1+q^2)+q^3/3<1.58,\quad
+ 0\le y<.9 .
+\]
+On the clipped raise one uses \((a-.55)/(R+r_s)+.16<.9\); before the raise \((a-.14)/(R+r_s)<.9\). These imply the metric denominators, cosine enclosures, and normal-arc charts used in the inherited directed kernels. For a short curve \(|C'|\le(q+2Rq/(1+q^2)+q^3)/\sqrt{.19}<5S\); an arc with material length at most \(\pi/10\) therefore has true length less than \(\pi S/2\). Whenever the acceleration projects into the interior of the actual normal cone, its full unsigned normal curvature is bounded by the proved maximum over that cone. Else the code uses an independent absolute normal-plane inequality or a common endpoint-support test over the whole subarc. These are the hypotheses of the prior short-curve comparison, with the actual new fields inserted.
+
+In run **47645132034**, job **146068197693**, all four ordered domains were covered by 87,864 rectangle evaluations and 44,060 terminal leaves, normalized certified area exactly **4**, remaining area **0**. The methods used were 21,743 endpoint face balls, 1,115 divided differences, 20,183 direct nonlocal chords, 571 correlated chords, two integrated angular jets, 66 integrated endpoint tests, 365 short-curve comparisons, and 15 whole-arc endpoint tests. The full registered partition is artifact **15985653015**, 138688 bytes, SHA-256 `c851efcc60b3370f0c236736c6f9ad5393c081eadd087dad2cd675619df16631`. [Actual parameters](../computations/r940-smaller-raised-saddle-four-complete-edge-domains-20261206.json)
+
+## A second complete smooth geometric family
+
+For each phase let \(K_\tau\) be this new joined core. Every proximal outward unit normal now supports an empty open \(S\)-ball. Shrinking such a ball to any \(s<S\) gives strict nearest-point uniqueness off its tangency point; all points outside \(K_\tau\) at distance less than \(S\) therefore have a unique nearest point. The compact body is the two true vertical graph solids joined on their common disk. The actual physical surface \(\partial(K_\tau+\overline B_R)\) inserts one circular normal arc along each of the two edges and is a closed \(C^{1,1}\) sphere. The distance levels and their normal coordinates give its ordinary two-sided reach at least
+\(\min(R,S-R)=.4699\) through every phase. The upper geometry rotates as one image; all lower-solid estimates use only the rotational meridian or the all-direction lower support. There is room for the material phase transition on the genuinely rotational open collar \(p_0<\rho<.17\). These give the same fixed-material parametrization and topology proof as in the [original full construction](R940-the-complete-raised-parallel-sphere-and-its-smooth-time-family-have-a-uniform-two-sided-tube-and-strict-marked-and-unmarked-motion.md), now with the changed quarter and new true bounds.
+
+The unsmoothed family has \(D_0\le4.649646387697294,\ \delta_{\rm mat}\ge1.39511808,\ D_1>4.6727,\ \delta_E>.0115268\). The cap and both open lower neck charts ensure the four hard labels remain on the exposed surface; the complete exterior-core certificate ensures that every such physical offset is the intended boundary point. Apply the [uniform signed-distance convolution and smooth material marking](R940-one-positive-convolution-of-the-signed-distance-preserves-the-whole-time-two-sided-normal-tube-and-the-marked-endpoint-margins.md) at spatial scale \(10^{-6}\) and use a fixed material sphere. This produces a second genuinely \(C^2\)-continuous family of smooth embeddings, with
+\[
+ D_0\le4.649648387697294,\qquad
+ \inf_\tau {\rm reach}\ge.469897,\qquad
+ \delta_{\rm mat}\ge1.39511408>.3D_0,\qquad
+ \delta_E>.0115248 .
+\]
+In particular \(1-D_0/(10\cdot.469897)>.01049\) for this smooth family. Both the local curvature and the whole normal tube of this second construction have more than one percent relative room. Its still missing requirement is a *single metric* with the full relative tolerance, together with fixed-metric refinement and qualified mesh output. The earlier \(c=.15\) smooth family has its independent, larger unmarked displacement guarantee.
