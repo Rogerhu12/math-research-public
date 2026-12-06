@@ -1,0 +1,8 @@
+{
+  "source_commit": "9b7f033416ffb9971588109203d00f95211d5c30",
+  "retained_current_manifest": "results/runs/47585025169/extension-1-contact-H020-soft-sync-measured-55-and-next-field-to-first-return/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 5762,
+  "tracked_directory_before_bytes": 198702657,
+  "registry_sha256": "a4516e24d068a6540a4eba562c2fb659c425b9c9b2be60814dd8bdd14443c855"
+}
