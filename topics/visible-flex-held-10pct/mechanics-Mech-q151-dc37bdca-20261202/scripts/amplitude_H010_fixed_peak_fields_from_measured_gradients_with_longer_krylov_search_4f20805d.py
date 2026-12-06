@@ -69,10 +69,18 @@ def recover(a,tmp,idx,diagnosis,chosen,new_plan):
                             radial.digest(b['g'])==rec['field']['g_sha256']==item['g_sha256'] and
                             float(b['energy_N_mm'])/1000.==item['energy_J'] and rec['field']['sha256']==current['sha256'],
                             'Different accepted physical state')
-                require(k in (19,80) and item['measured_HVPs']==3*k and
-                        len(rec['history'][-1]['real_actions'])==3 and
-                        rec['history'][-1]['real_actions'][-1]['remaining_linear_residual_l2_ratio']>.25,
-                        'Different measured search at the former cap')
+                counts=[len(step['real_actions']) for step in rec['history']]
+                last=rec['history'][-1]['real_actions']
+                ratio=last[-1].get('remaining_linear_residual_l2_ratio') if last else None
+                require(k in (19,80) and all(n<=3 for n in counts) and
+                        (item.get('measured_HVPs') is None or
+                         (item['measured_HVPs']==sum(counts)==3*k and len(last)==3 and ratio>.25)),
+                        'Different original source search or saved step')
+                radial.save(a.out/prefix/'previous_source_search.json',dict(
+                    iteration=k,source=rec['source'],actual_actions=sum(counts),
+                    actions_last_step=len(last),last_linear_residual_ratio=ratio,
+                    original_cap=3,cap_reached_before_target=bool(len(last)==3 and ratio is not None and ratio>.25),
+                    source_x=item['x_sha256'],source_g=item['g_sha256']))
                 for name in names:
                     if (name.startswith(prefix+'sources/') and Path(name).parent.as_posix()==prefix+'sources' and
                             item['x_sha256'] in Path(name).name and name.endswith(('.npz','.json'))):
@@ -82,11 +90,35 @@ def recover(a,tmp,idx,diagnosis,chosen,new_plan):
         source.unlink(missing_ok=True)
 
 
+def measured_searches(a,p,idx):
+    doc=curve.inputs.document(a,p['measured_searches'])
+    if p['degree']!=90:
+        return doc
+    require(doc['angle_deg']==90 and doc['h_mm']==.1 and doc['original_physical_archive']==idx['archive'] and
+            doc['selected_controls']==idx['selected_controls'] and idx['recovered_stationary_controls']==[24],
+            'Different original ninety-degree material fields')
+    states={}
+    for item in doc['controls']:
+        i=item['index']
+        if i not in p['priority']:
+            continue
+        current=item['saved_corrector']
+        require(current and current['iteration']==80 and current['source']=='G3' and
+                not item['stationary_on_both_sources'] and
+                item['original_coefficient_sha256']==idx['control_files'][str(i)]['original_x'],
+                'Different original ninety-degree candidate or completed field')
+        states[str(i)]=dict(contract=item['contract'],source=current['source'],
+            original_field=item['original_coefficient_sha256'],energy_J=current['energy_J'],
+            original_progress=current['progress'],physical_field=current['member'],
+            x_sha256=current['x'],g_sha256=current['g'],source_archive_sha256=idx['archive']['archive_sha256'])
+    return dict(original_contract=idx['contract'],archive=idx['archive'],degree=90,controls=states)
+
+
 def run(a,p,tmp):
     require(all(radial.sha(a.base/k)==v for k,v in p['operators'].items()),
             'Different physical solver, frame or checkpoint reader')
     idx=curve.inputs.document(a,p['control_index'])
-    diagnosis=curve.inputs.document(a,p['measured_searches'])
+    diagnosis=measured_searches(a,p,idx)
     request=shared.document(a,idx['producer_plan'])
     native=curve.inputs.document(a,idx['curve_plan'])
     chosen=tuple(p['priority'])

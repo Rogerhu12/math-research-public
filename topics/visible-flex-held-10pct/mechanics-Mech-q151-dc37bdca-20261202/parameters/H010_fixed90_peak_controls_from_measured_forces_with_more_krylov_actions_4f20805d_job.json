@@ -1,0 +1,20 @@
+{
+  "name": "H010-90-degree-actual-peak-and-full-controls-with-longer-source-CG",
+  "script": "amplitude_H010_fixed_peak_fields_from_measured_gradients_with_longer_krylov_search_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H010_fixed90_peak_controls_from_measured_forces_with_more_krylov_actions_4f20805d.json",
+    "--plan-sha",
+    "610c40ba12369aede95de8f0628106e12e000f3b07b30999f632cc3ac701d9fd",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "268"
+  ]
+}
