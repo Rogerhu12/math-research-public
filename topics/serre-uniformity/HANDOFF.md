@@ -39,10 +39,11 @@ R1999/R2010–11真Std和正号packet仍须同一个原包的实际非零消费�
 root独写results/open/GAPS/log/HANDOFF；global持续审视全局量词，height/kummer独notes。闭合结论即推，不设额外审核/冻结门。
 
 - R2020已正式60b5a7cd30e92f7a91ccb4484e22a37f02948da3：六层有理CM扭 A:Y²=X³−1728J^(2e)/(J−1728)³，原全J支撑忠实；缺一个角色给h(J)≤p(p−1)logp+O(plogp)，logden同主系数1。最新源07d8500278842d2529f9fad0c0e7aed3f5888fc9；全χ解析接口已付。p1mod12整支的真固定E±1全原角色根负，不能当正号障碍。
-- R2021已正式51b1523e90ffe43ce91b85b32b753f726c219a40（书目修896f3c3ba1eb19663107a0d9fd1358c931935093）：原p第一惯性层满阶角色。源9ee3c0beb14b5587586f01cc141337c5cb5e4a13，扩展d807dc56da84fad8fd2988f81f06cb601e50a683；vpJ被3除、vp(J−1728)被2除的全J六层满阶p+1非挠（含stacky）；R2018同商S₃条件下固定81也满阶p+1、两个嵌入中央正偶零，完全不需分母/模9限制。KM6.6.1、13.4.6/7正则方程给v(Y)=1/(p+1)，用形式群第一商，绝不能用完整形式log线性项支配。后续二阶Wronskian检测奇N0角色，完整固定多项式/至多八值源bae5a3a9560e1d9415ead5c9fa28085ae4cb41d3已推，待正式。
-- 已推待正式R2022：原二等分塔普通类群。源ea9de649221a6bec0bd7173019d09eba1662598d；Fj=Q(A[2j])需j≥2，FjD全j≥1，指定HomCl恰C_{2^min(j,t)}；原p有限线由真实生成元和Weil互反付。八层满商、p素理想标签与CD二属群；末段ε+与t≥1及高模八整线的精确内引待补。
-- 已推待正式R2023：第二Frey于固定L=Q(√3,√d)，源0123b893e6493e99f79443ae1ecd29b4418e2524。同点两三位普通/超奇迫所有候选非CM（确有CM原seed），2同源与σ₃给乘子(2nB/p)=+；原分母两Tate单位及分子平方根w的有效radical界新增。root正核GPP/Blasius原文，height继续q|w真Frobenius。
-- kummer新入口：原K−3整立方p11mod12，原λ³δJ奇处惯性消去、二处真模型排±2扭，只余固定±1正号CM因子；须付同一χ全共轭非零，未据此称原分支排除。
+- R2021已正式51b1523e90ffe43ce91b85b32b753f726c219a40（书目修896f3c3ba1eb19663107a0d9fd1358c931935093）：原p第一惯性层满阶角色。源9ee3c0beb14b5587586f01cc141337c5cb5e4a13，扩展d807dc56da84fad8fd2988f81f06cb601e50a683；vpJ被3除、vp(J−1728)被2除的全J六层满阶p+1非挠（含stacky）；R2018同商S₃条件下固定81也满阶p+1、两个嵌入中央正偶零，完全不需分母/模9限制。KM6.6.1、13.4.6/7正则方程给v(Y)=1/(p+1)，用形式群第一商，绝不能用完整形式log线性项支配。后续二阶Wronskian检测奇N0角色，固定多项式/至多八值已正式R2024，47d16d586fca2e9a01db8b04831aad47fb330c6f。
+- R2022已正式07ba97a1ad6dfb3805a0c01f49ad3de2b4b9cdf3：原二等分塔普通类群。源ea9de649221a6bec0bd7173019d09eba1662598d；Fj=Q(A[2j])需j≥2，FjD全j≥1，指定HomCl恰C_{2^min(j,t)}；原p有限线由真实生成元和Weil互反付。八层满商、p素理想标签与CD二属群；精确内引已补b9aed918…，root完整读R1992模八并补写离散整连接。
+- R2023已正式da2eae6237e2cb6c2d3b18ae7ac322500ac248c0：第二Frey于固定L=Q(√3,√d)，源0123b893e6493e99f79443ae1ecd29b4418e2524。同点两三位普通/超奇迫所有候选非CM（确有CM原seed），2同源与σ₃给乘子(2nB/p)=+；原分母两Tate单位及分子平方根w的有效radical界新增。root已核GPP/Blasius原文；2baa7bf0的q|w两邻值、第三固定非CM及q≥dp²/4已并正式。
+- 待正式R2025：原K−3整立方p11mod12，λ³δJ消角只余固定±1正号CM因子；全本原两均值已付，所有阶M=(p+1)/3分量消失。第三邻点Tate函数模π首项二次，非stacky整个盘至多两真J；三六标记直接排p|J。源49db35bd6bdc8456a50e88f46cd256aa71336859；1728补7f42ca9de70889ba46e50be510fffa9ca381b0b2给全盘至多一J，均保充分大p。root已核R66/R1940/R1954和全第三盘，正登记。
+- 待正式R2026：global低度81的真Selmer逆控，源927861900f77e5cb64cb57f85ec613a8077058fc；只在已见pureℓ幂角色时，以度≤12原域的Selmer或同一有限n挠Sha接回，不把全N0 primitive当pureℓ幂。正在求固定三次二同源式与四维标准微分的公共例外。
 - 较早待用源：height同商3环类73aed40f…、global循环二挠KLZ21f40383…、真9方向e80b4cde…；小旋转cf338090…和j0六邻41b593dd…已读；不外推小ℓMazurpacket。
 - 新Studnia arXiv2611.37466已读ThA–D；局部SS模pn的CM近似不自行给全球p²提升，先查旧稿去重再决定是否消费。
 
@@ -51,3 +52,5 @@ root独写results/open/GAPS/log/HANDOFF；global持续审视全局量词，heigh
 O1原δ/whole/GH/临界/双尾/正p补/返回/非主格；O2每d自有p及good-mask；O4原指定末非包含；O5原404输入；O6同一好扭q≠p、q<p²/4、ε负、真aq≠0且界独立变化导子。逐字量词在open/档案。R1980是重复撤号，不重作。
 
 旧数值探针全部DONE，尤其p983/run47187329247；禁重跑、扩样或另造原p数值。只运行证明强制的固定精确证书并记完整源码/参数/真输出。单Markdown<100KB，HANDOFF<10KB，open尽量<30KB，根LOG不改。离线/满盘/限流/时长不停止数学；保存真稿，恢复补交。
+
+R2020/21全部登记67efe3c42561265ee8d6309c3e94df2e38111bb4；R2021堆栈好二扭补b634525f9588aa46379d5dac4108ff21c7f7c2f2。R2022–24源与正式全文均已推。
