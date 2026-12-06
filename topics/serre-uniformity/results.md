@@ -4,6 +4,10 @@
 
 ## 新增结论
 
+**去重更正（R2034）：** K=-3且v₃(J)=0的原输入早由R1318的奇分歧包含排空；R2034不新增原点覆盖，不再将其根基窗口作为独立进展。正文已前置更正并保留历史计算，v₃(J)>0的其他原支不因此撤回。
+
+- **R2051：偶次接触及一族全p>37满射**：[R2051](results/R2051-the-original-gaussian-coordinate-and-a-family-surjective-at-every-prime-above-thirty-seven.md)。n奇、N=n²+16，D为奇数枚3mod4素数之积且每一枚在所有q|N非剩余，v₂(w)=0且v_q(Nw)>0时，J=1728±D(Nw)²的每个非CM成员对全部p>37满射；D、其支撑与分母均可变。任意原J还付全部正偶次1728接触的指定高斯坐标与全部深度；三挠选同一3整除坐标，排一族通过指定普通C8和旧无序测试的K。R1927原ram/p1奇偶不重计；族外输入仍开。
+
 - **R2050：同一个原四次域的指定 Frobenius**：[R2050](results/R2050-prescribed-frobenius-in-the-original-quartic-field-and-unbounded-discriminant-exclusions.md)。真立方、K=K3，三分歧必全裂，大分歧q的Frob按q模4准确为1或z；p1mod4或三重合支支付普通/三环类，真实二野支另付H2/H6和e=f=2。合并任意二类秩、过三处检查、全7mod12分歧及偶判别式的无界K排除族；末素数密度1/8、1/32或1/16。指定原C4的普通C8提升亦已付。全部二次差及真实局部域均核，不代替全部变化K的绝对界。
 
 - **R2049：复周期角色与整J的变化真子层**：[R2049](results/R2049-complex-period-characters-and-nearly-full-rank-in-the-integral-j-case.md)。任意原K、整数J，$h2^{\omega(N/h)}\le c\log p$ 时精确N/h出现，h可变；若 $2^{\omega(N)}\le(\log p)^{1-\delta}$，同轨秩至少 $N(1-O_{\delta,\epsilon}((\log p)^{-\delta+\epsilon}))$。全有理J缺槽而k=o(logp)只给无穷位o(p)。真整数行、全部多频简单极点、离散Fourier均值和整周期下界已付；满阶N早由R2030支付，不新增计数，反向秩与全分母仍开。
