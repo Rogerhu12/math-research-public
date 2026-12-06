@@ -35,7 +35,7 @@ function integrate(Q,p,v,h){
 export function visitBalancedElements(packet,extraTimes,visit){
  const {e,times}=packet,L=5.05,R=6,ell=sub(as(R),as(L)),T=times.at(-1),
   clock=Array.from(new Set([...times,...extraTimes,L,R])).sort((a,b)=>a-b),li=clock.indexOf(L),ri=clock.indexOf(R),cells=clock.length-1,
-  starts=(key,off)=>Array.from({length:e},(_,j)=>as(packet[key][off*e+j]));
+  starts=(key,off)=>Array.from({length:e},(_,j)=>Array.isArray(packet[key][off*e+j])?packet[key][off*e+j]:as(packet[key][off*e+j]));
  if(clock[0]!==times[0]||clock.at(-1)!==T||!(li>0&&ri>li&&ri<cells))throw Error('invalid material partitions');
  function loc(t){let a=0,b=times.length-1;while(b-a>1){const k=(a+b)>>1;if(times[k]<=t)a=k;else b=k;}return a;}
  function walk(from,to,initial,callback,ca,cb){
@@ -43,7 +43,7 @@ export function visitBalancedElements(packet,extraTimes,visit){
   for(let pos=from;pos!==to;pos+=dir){
    const i=dir===1?pos:pos-1,l=clock[i],r=clock[i+1],idx=loc(l);
    if(r>times[idx+1])throw Error('crossed original clock');
-   if(old!==idx){coeff=originals(packet,idx);old=idx;}
+   if(old!==idx){coeff=packet.originalControls?packet.originalControls(idx):originals(packet,idx);old=idx;}
    const m=cutMatrix(times[idx],times[idx+1],l,r),h=sub(as(clock[pos+dir]),as(clock[pos])),
     bub=ca?bubbleCut(l,r,L,R):null,block=callback?{v:[],p:[],q:[]}:null;
    for(let j=0;j<e;j++){
