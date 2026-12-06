@@ -1,0 +1,62 @@
+{
+  "source_driver": [
+    "scripts/amplitude_H010_H020_registered_nonzero_curves_from_preserved_fields_4f20805d.py",
+    "440c423fbd25ab60012630f81cf94c58613cd58285f1e036fe96ac6b0bf91938"
+  ],
+  "source_plan": [
+    "parameters/H010_fixed30_preserved_fields_own_material_space_4f20805d.json",
+    "a185687a32157d7428c8b967e811807c1f4ba72158d171c91944300c295c9386"
+  ],
+  "source_case": "H010-a30-preserved-25-controls-in-own-complete-material-space",
+  "source_archive": {
+    "run_id": 47604181157,
+    "job_id": 145942388935,
+    "source_commit": "1ca31705f3e2c7e68b193dcf40070c00d2dce3c2",
+    "archive_id": 15978936145,
+    "archive_name": "q151-extension-47604181157-1-H010-a30-preserved-25-controls-in-own-complete-material-space",
+    "archive_bytes": 217421973,
+    "archive_sha256": "3e16ab704b66a3c77df6e1d3926194c100d1124631a9733ecd7af79c163f30b3"
+  },
+  "source_manifest": {
+    "ref": "01eaddd392dcf1eb1fcdc434b89184fa8056e880",
+    "path": "results/runs/47604181157/extension-1-H010-a30-preserved-25-controls-in-own-complete-material-space/run.json",
+    "bytes": 64077,
+    "sha256": "5919b11bef3d0e6074b374c86128e3978bc9bf59a567cadeb1fb6b11346f5a73"
+  },
+  "curve_contract": "4d1f18ec78d2fa0f5ee753cddb4408096ace836e4f03234500ea9610d423b4c9",
+  "endpoint_contract": "6b8513acb35d7a209885de4278b5642876dda5af99d2e7567f35d8c4c77307f6",
+  "original_2985_x": "a2a62ad9eb7d1e85cd999628b3ca5536a64328d59e00ea90f74c6f8df9912dc5",
+  "accepted_iterate": {
+    "member": "correction/a8bf2024ee129f0a08e60ba8a4beab2e786844abf6729ae6da9086628a053ffe.npz",
+    "x_sha256": "a8bf2024ee129f0a08e60ba8a4beab2e786844abf6729ae6da9086628a053ffe",
+    "g_sha256": "a906e27a813913f144bcbace8416604e826e4140550ff1965a2ce2d064eea882",
+    "sha256": "11c84fb34a41c37e407f44f19aa12db81177b1f7150052040f8281337c5a0d95",
+    "iteration": 19
+  },
+  "G3_member": "fields/i00/sources/G3-128-a8bf2024ee129f0a08e60ba8a4beab2e786844abf6729ae6da9086628a053ffe.npz",
+  "accepted_neighbor_x": {
+    "11": "f1a1bdced8d12646491ca7d9c3c248d7b31d112de27698d8775989d6612ab3ce",
+    "13": "c2ddd637165dfc827e2b57246e10dbf53d7eb1ffd3bbe9cb03d346c0d370f306"
+  },
+  "first_members": {
+    "curve_identity.json": "fe8506293b969be1e1747b76cbe160395d90a33e62d63554743af4ab1362d45c",
+    "curve_sources/G3.json": "cb39d19a7833ecc44de6cd64d6e7f4461b31bd7c7aefd522b0f2b2304afbea4e",
+    "curve_sources/G3.npz": "e52f5d771f19b91e2949380990b228e618859a89960de7f8e596b8d74f5b1bca",
+    "curve_sources/G3_complete.json": "7abbad27d29abc3b0898e85edc3f6cfdf1ecbe6e705ad0bf0e9d25930ce79727",
+    "curve_sources/G5.json": "77f604afbff52074ef2295ce022d3f7e197b254adc2574d17bc3f833f2d273e7",
+    "curve_sources/G5.npz": "3b93e8dec1869a0d5d34f42b3b41b26b68060b69035e21ce6374763ecff22a5d",
+    "curve_sources/G5_complete.json": "91bfa746863c2aaba6ac839197328519191c354b380dfaac273121490b9b6e05",
+    "fields/i00/correction/a8bf2024ee129f0a08e60ba8a4beab2e786844abf6729ae6da9086628a053ffe.npz": "11c84fb34a41c37e407f44f19aa12db81177b1f7150052040f8281337c5a0d95",
+    "fields/i00/correction/progress.json": "3b70c65197ab2912650faaf02dd57199e8b404e3f20c8e3c7a02136ea2245927",
+    "fields/i00/sources/G3-128-a8bf2024ee129f0a08e60ba8a4beab2e786844abf6729ae6da9086628a053ffe.npz": "5bc60e95cc58161260cfac3025971b852ee9ce356fdbdddb50da1ce4f1dfb467",
+    "fields/i11/material_midpoint_responses.json": "4c1ec93af3f9fd2bc35697e30b55d2bf4951892577d4b0f0691356c1640ed91e",
+    "fields/i13/material_midpoint_responses.json": "bcb9cc492dcfd997fd206fc836d3b36e9b2a3cf9fab772f53d85c032b09bc10b"
+  },
+  "operators": {
+    "scripts/amplitude_H010_fixed30_full_endpoint_from_actual_iteration_19_4f20805d.py": "b450de87195ab9246466f71022724973aaa8aab448288ce40d908de6478a4176",
+    "scripts/amplitude_H010_H020_registered_nonzero_curves_from_preserved_fields_4f20805d.py": "440c423fbd25ab60012630f81cf94c58613cd58285f1e036fe96ac6b0bf91938",
+    "scripts/amplitude_actual_fine_phase_torque_peak_material_comparison_4f20805d.py": "b8e1408c90658ede2ae63a86f8eb73e48a9dc7d191f15d985402a9744734e47b",
+    "scripts/amplitude_half_fields_shared_material_midpoint_sources_4f20805d.py": "7d104adca6617f23bc204f9b18d272bfc4a2ca439d48f3b5ce1c7ac0c3afd483",
+    "scripts/amplitude_H060_first5_F2p5_fixed_phase_correction_4f20805d.py": "f8946300c2e2f3fe0b0edaf35b21a61ee73c2026bfa7228deb39c9f6f19c8e52"
+  }
+}
