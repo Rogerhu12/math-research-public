@@ -91,6 +91,8 @@
 
 ## 历史索引
 
+- [Diagonal material routes exclude the original rigid nose placement](results/R940-diagonal-material-paths-exclude-three-rigid-stations-of-the-contracted-handle-while-its-two-motion-witnesses-remain-available.md) The original two motion witnesses remain undecided by their separate paths.
+
 - [A compact slope exchange moves the bending operator while retaining the proven geometry](results/R940-a-compact-exchange-of-two-slope-masses-changes-the-boundary-operator-without-moving-an-opening-or-changing-the-proved-diameter-and-tube-budgets.md) The two supports have exactly cancelling weighted height and keep both open rims, all-time unit normal tube and the original directed diameter and displacement witnesses.
 
 - [A moving circular pipe with fixed length has an exact two-collar area registration](results/R940-a-complete-moving-circular-pipe-can-be-registered-at-exactly-common-area-in-its-original-two-true-collar-frames.md) The closed nine-time field preserves its entire area form. The tested hard positions and full directional spectra still fail.
