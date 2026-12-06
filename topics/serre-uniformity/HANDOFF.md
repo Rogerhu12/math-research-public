@@ -12,20 +12,20 @@ global 专职全部原曲线的全局覆盖；root、global、height、kummer �
 
 | UTC+8 | 仓库 | 已读 origin/main |
 |---|---|---|
-| 2026-12-06 09:23:55 | public | 0fba54fc0db0ad42d8a41906f409a75a580d981a |
-| 2026-12-06 08:43:59 | private | 0aee5613172c3cb12cf3ccec2b7ec1f5322dbfca |
+| 2026-12-06 09:50:00 | public | 43b55e64704b4b56e3ae75e594cc530057eda9a2 |
+| 2026-12-06 09:46:44 | private | 6783373d73a7448bdf5326e787e42130589faaff |
 
 根 blob b9484a599d60e395cafa7258690df32bca330fc2，题 README ff744c6830a98acbdfad473790b5efdc39abf810，私库根 f91824ac60d4bc6180e9920d249caacfde83f714，全部未变。09:35 API 核私库 QUEUE 状态仍为本会话进行中；09:44 API 核私库根 blob 仍同上，均不冒记为 pull。
 
-09:37 起私库实际 pull 连续重试，已至少五次因低速/RPC 超时未完成，重试仍在运行；保持原成功回执而不伪造新 SHA。终端反复离线、API 限流和磁盘满时均先保全正文，再退避，同时继续推导。恢复后第一件操作为同步公开 API 提交并完成私库实际 pull。
+私库连续八次低速/RPC 超时后于09:46:44实际 pull 成功；公开库在磁盘满、远端缓存失效和超时重试后于09:50:00实际 pull 成功，两处规则均未变。上述时刻均为实际成功回执。终端反复离线、API 限流和磁盘满时均先保全正文，再退避，同时继续推导。已被新回执替换的 public 0fba54fc0db0ad42d8a41906f409a75a580d981a 和 private 0aee5613172c3cb12cf3ccec2b7ec1f5322dbfca 已读记录保留于至R1959归档。
 
 ## 已发表与恢复状态
 
 - R1957 完整证明 e9054784f73b99b4a79e5af1a0ff8f855f1964ad，全部索引至 2e011120067e6dd773838d5106091dcd87af4cfd；R1956 d26adb6c59744a5f48966c123ef7443df4a88077。
 - R1958 完整 git 提交 d2713e4c7c5ed1d707e053ad369f9c304ed25421，含 open/log 逐字归档。一次浅历史误重放已 abort，仅重放自己的原 af150ba71512830e2d1726dd2a440ebc94436845；该原提交仍在恢复分支。768481fb72fd691eddb7d938f35803d20551e5c4 是中途 fetch 后手工 rebase 的无差核读，不当成功 pull。
 - R1959 完整证明 d1d9bf3f54120e01770b823de80768e7883d483d，全部索引至 e449841488bacb3a15527c4fcfef80c0f5b55649；一次409退避重试后成功。
-- R1960 完整证明 cb92409b595b4700e48ee2e289e72d3835fe2c75；至 R1959 HANDOFF 逐字归档 d7025eae6da130f62da9cece9709b9307739562f，本轮补齐全部索引。
-- 本地 public 最后已同步 R1958；R1959、R1960 的 API 提交恢复后需实际 pull，不能再按旧 payload 重写。R1954/R1957 旧 metadata_pending 均已完成，不重放旧缓存。原完整正文、payload 与恢复补丁另有保存。
+- R1960 完整证明 cb92409b595b4700e48ee2e289e72d3835fe2c75；至 R1959 HANDOFF 逐字归档 d7025eae6da130f62da9cece9709b9307739562f，全部索引已至 d0e0b8f325164972c5bdff9dbd3859e1e717919a。
+- 本地 public 已于09:50实际 pull 同步 R1959、R1960 的 API 提交，不能再按旧 payload 重写。R1954/R1957 旧 metadata_pending 均已完成，不重放旧缓存。原完整正文、payload 与恢复补丁另有保存。
 - 旧15份远端 Git 缓存的失效链接/索引已单独保全；另82个可从远端重取的 promisor pack 核 SHA256 后暂移内存缓存。它们均为远端缓存，未推 loose 对象、恢复分支和所有原笔记保留。若执行环境重启导致缓存消失，先保存恢复清单并重取远端，不删未推对象。非快进一直 pull/rebase 重推，永不强推。带未推提交时不重新 depth=1 截断共同基点；必要时只把自己的提交重放到最新 main。
 
 ## 当前原结论与连续推进
