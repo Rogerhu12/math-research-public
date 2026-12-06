@@ -1,0 +1,62 @@
+{
+  "original_archive_registration": [
+    "parameters/read_a90_original_M13_connected_pair_and_source_cursors_4f20805d.json",
+    "0aa16979e0dd992b9389d8088a17a90beba1ae368cb31811622ec1eeeff7d845"
+  ],
+  "roles": {
+    "minimum": {
+      "archive": {
+        "run_id": 47594197931,
+        "job_id": 145907312817,
+        "source_commit": "f92aa5cd85ea4058dee74a857f81dab0d9406493",
+        "case": "a90-M13-minimum-from-actual-negative-interior-and-saved-source",
+        "archive_id": 15965854993,
+        "archive_name": "q151-extension-47594197931-1-a90-M13-minimum-from-actual-negative-interior-and-saved-source",
+        "archive_bytes": 2611548419,
+        "archive_sha256": "2c8863f1fefa26a1169db5175a43343ce2a369c57d170cc125b1abeefa106dd9"
+      },
+      "request": [
+        "parameters/fold_a90_M13_minimum_from_measured_common_interior_4f20805d.json",
+        "96b2e4226334e4d1cd479e5076b80bd92526e5a8ec60ad101295eff881278f37"
+      ],
+      "job": [
+        "parameters/fold_a90_M13_minimum_from_measured_common_interior_4f20805d_job.json",
+        "625edf23a38c1339ab4495b300b7eb8c77fbc20cbed2c9be56c0e34c6932d294"
+      ],
+      "entry": [
+        "scripts/fold_a90_M13_measured_interior_and_connected_root_continuation_4f20805d.py",
+        "7764f70293dcc29433c03168d32ddc2cd1304e36e2dde45b7eb90617e870071c"
+      ]
+    },
+    "saddle": {
+      "archive": {
+        "run_id": 47594197931,
+        "job_id": 145907312884,
+        "source_commit": "f92aa5cd85ea4058dee74a857f81dab0d9406493",
+        "case": "a90-M13-saddle-from-actual-negative-interior-and-saved-source",
+        "archive_id": 15971805248,
+        "archive_name": "q151-extension-47594197931-1-a90-M13-saddle-from-actual-negative-interior-and-saved-source",
+        "archive_bytes": 3499962374,
+        "archive_sha256": "1d781347d7441ead10df2ac4ac43af3b13fb593b09dd94b23d0e87db743f79df"
+      },
+      "request": [
+        "parameters/fold_a90_M13_saddle_from_measured_common_interior_4f20805d.json",
+        "c41c45d4ea3f98c731a0a6e759a3769db91aa428ca8b203e883966ba478b4a6b"
+      ],
+      "job": [
+        "parameters/fold_a90_M13_saddle_from_measured_common_interior_4f20805d_job.json",
+        "11ad6d8d5398337034ae9bc4df12d7053b34b4c4e22191562ab387bef7e15f99"
+      ],
+      "entry": [
+        "scripts/fold_a90_M13_measured_interior_and_connected_root_continuation_4f20805d.py",
+        "7764f70293dcc29433c03168d32ddc2cd1304e36e2dde45b7eb90617e870071c"
+      ]
+    }
+  },
+  "operators": {
+    "scripts/fold_a90_M13_measured_interior_and_connected_root_continuation_4f20805d.py": "7764f70293dcc29433c03168d32ddc2cd1304e36e2dde45b7eb90617e870071c",
+    "scripts/read_a90_original_M13_connected_pair_and_source_cursors_4f20805d.py": "906ef128d9495501d4bfa20ffe83ff9ecb7f222a2e8a543b7704970f7ffe5857",
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+    "scripts/read_a90_M13_two_actual_role_archives_and_same_middle_barrier_4f20805d.py": "5446b15503608d93a9e73df9877dd75b5c8f94904040db72e8e1754cb65aefd0"
+  }
+}
