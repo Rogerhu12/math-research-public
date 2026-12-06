@@ -1,0 +1,40 @@
+{
+  "attempt": "1",
+  "case": "a90-M15-saddle-from-the-measured-common-negative-section",
+  "job": {
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--request",
+      "parameters/fold_a90_M15_saddle_from_its_measured_source_branch_4f20805d.json",
+      "--request-sha",
+      "4f0a32427a7109229c023ce445be362e485acb78c33ab17e4b9f4ccac50a8f32",
+      "--minutes",
+      "265"
+    ],
+    "name": "a90-M15-saddle-from-the-measured-common-negative-section",
+    "script": "fold_resume_two_measured_original_material_sources_at_the_saved_cursor_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1799, "sha256": "efa6dc738afae2903d30f63d7d503d29cc6101900261a2ac438b34fa243f1099"},
+    "archive_restore_failure.json": {"bytes": 209, "sha256": "44643c9a6f65efd771b1f56ff94eeb2070ecf1a566b6c0fd3bdc1f581397b3fd"},
+    "registered_blob_prefetch.json": {"bytes": 20723, "sha256": "f23e8f3b09a08a5ce5fe9cf415fb2f047a65e8ccf4ce6b91bea7043e35b58192"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "cd8592a0206046cee60e89cd04823202200eacb39e1597742b5024efc2cafbaa",
+  "run_id": "47685393050",
+  "script_sha256": "ee71e99d410145b92a6a1c2512f3c668b698b3448c671e0d04bb86f305853e49",
+  "solver_step": "skipped",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "2d69fbbcd9e588ff7b60588a6d49762ef1786bb3"
+}
