@@ -57,3 +57,11 @@ export function priceRadialBubbles(record,m=24,hDenominator=2400){
  const energy=D*surv*surv/(ONE*ONE)-mx(d,mx(nh,nh))-mx(pot,mx(hpi,hpi)),down=x=>Number(x)/2**128*(1-4e-15)-1e-15;
  return {physicalHarmonics:3*m,numberOfEvenModes:m+1,maximumCellLength:'1/'+hDenominator,meridionalKineticLower:down(D),bubbleEnergyLower:down(energy),maxCellsNeeded:12*hDenominator+1};
 }
+
+export function priceAllAngularRadialComplement(record,{baseDensity=500,modeDensity=100}={}){
+ if(record.angularDomain!=='all real physical angles'||!Number.isSafeInteger(baseDensity)||!Number.isSafeInteger(modeDensity)||baseDensity<1||modeDensity<1)throw Error('positive radial mesh density and real chart required');
+ const n0=BigInt(baseDensity),n1=BigInt(modeDensity),top=x=>as(x.upperBefore)[1]+as(x.changeUniform)[1],V=top(record.delta.W),D=as(record.chart.newNegativeBttLower)[0]*ONE/mx(V,root(V)),b=top(record.admittance.b),d=top(record.admittance.d),vc=top(record.admittance.Vconformal),rat=cd(ONE,n1),mean=cd(ONE,3n*n0),keep=ONE-mx(b,rat);
+ if(keep<=0n)throw Error('covariant radial bound exhausted');
+ const c=D*keep*keep/(ONE*ONE)-mx(d,mx(rat,rat))-mx(vc,mx(mean,mean)),down=x=>Number(x)/2**128*(1-4e-15)-1e-15;
+ if(c<=0n)throw Error('radial complement not coercive');return {baseDensity,modeDensity,angularSlopePrice:upper(rat),meanPrice:upper(mean),trueRadialEnergyLower:down(c),trueRadialInverseUpper:upper(dv(ONE,c)),boundedProjectionH1Upper:upper(ONE+root(mx(rat,rat)+mx(mean,mean)))};
+}
