@@ -130,3 +130,7 @@
 ### 同一组权的改进之后
 
 [整相关量的改进](results/R104-centered-gaussian-correlations-and-the-trace-one-filter.md)给全两曲线及所有位移统一 p⁶(logp)² 上界，至少各一项真实非零。p⁴ 坏整除与此上界之间仍有 p²(logp)² 差额。trace-one 过滤的 p² 范数费用已经计入，没有省略中央角色。
+
+### 同一 p 的完整 Fay 关系之后
+
+[原扭点表 Fay 关系](results/R104-exact-fay-relations-for-the-complete-original-torsion-table.md)保留全部旧标记、零斜率和碰撞边界。原 scalar 坏条件如何传给相关 (Q,X−Q) packet 仍待证明，不能把精确三项恒等式重复计为新增原消失条件。
