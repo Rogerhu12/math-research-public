@@ -1,0 +1,27 @@
+{
+  "run_id": 47600992866,
+  "job_id": 145931187490,
+  "source_commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca",
+  "case": "a60-M11-connected-affine-well-and-saddle-from-original-middle-and-endpoint-work",
+  "archive_name": "q151-extension-47600992866-1-a60-M11-connected-affine-well-and-saddle-from-original-middle-and-endpoint-work",
+  "archive_id": 15976573634,
+  "archive_bytes": 3005367008,
+  "archive_sha256": "ea418265f2fb320a9cefbc7b0ac92a798de3a329fb0f1ea844e1490025d0df78",
+  "degree": 60,
+  "h_mm": 0.0019089911941051888,
+  "producer_job": [
+    "parameters/fold_a60_M11_actual_connected_pair_at_the_measured_wall_4f20805d_job.json",
+    "4c8dcb58bb3414b74049e967c4f7f1cc95d72a1eed9e40ccf4e6fa1411629f8d"
+  ],
+  "producer_entry": [
+    "scripts/fold_a60_M11_actual_connected_pair_at_the_measured_wall_4f20805d.py",
+    "95a77c8bb2f236b0132cdb0fa04ec5e0c19fc46bb6cf7ebf12f760b0b276fb76"
+  ],
+  "producer_request": [
+    "parameters/fold_a60_M11_actual_connected_pair_at_the_measured_wall_4f20805d.json",
+    "65722e5572e8d71f98213e4c2d9bf10a35bc4bdf1fc148157a963ab7f4147d33"
+  ],
+  "old_native_columns": 3745,
+  "added_columns": 780,
+  "fixed_section_dimension": 4516
+}

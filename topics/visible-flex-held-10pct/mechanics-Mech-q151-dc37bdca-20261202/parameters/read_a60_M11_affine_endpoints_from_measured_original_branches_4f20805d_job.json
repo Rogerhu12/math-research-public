@@ -1,0 +1,14 @@
+{
+  "name": "read-a60-M11-measured-affine-well-saddle-and-original-source-cursors",
+  "script": "read_a60_M11_affine_endpoints_from_measured_original_branches_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/read_a60_M11_affine_endpoints_from_measured_original_branches_4f20805d.json",
+    "--request-sha",
+    "c7b892b33f1b766703817074beeefabc829884d671c09c6e2ab6dc142c869c06"
+  ]
+}
