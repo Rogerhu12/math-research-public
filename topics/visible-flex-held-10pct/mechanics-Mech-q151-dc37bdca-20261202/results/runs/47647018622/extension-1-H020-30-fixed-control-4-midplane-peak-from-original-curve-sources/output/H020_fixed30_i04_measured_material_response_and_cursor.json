@@ -1,0 +1,198 @@
+{
+  "degree": 30,
+  "index": 4,
+  "target_C_mm": 7.481185171624082,
+  "source_curve_contract": "fc0731c685bdb83836d612f3b9fa83c84d1cc0a6227938cdfcf014eea14bef70",
+  "original_x_sha256": "0cf1136567a0cfcd220e1db4fc924bcf7f4ecaa763708655f8668f4ffec4ef40",
+  "stationary": true,
+  "stop": null,
+  "current": {
+    "member": "correction/dbb7d10d251d231cc48a5b7d80e01a49505317090a6b4ce90b3d8c6955ff3910.npz",
+    "x_sha256": "dbb7d10d251d231cc48a5b7d80e01a49505317090a6b4ce90b3d8c6955ff3910",
+    "g_sha256": "ced5b0f6ea8065a8a02e479eafcac6710147a061e9acafe9fd0cedf3213a0d53",
+    "sha256": "9b6167979f805aa1feb02d84ddf5f1c93b14a17f61134ab71ab8aed00a73c8cf",
+    "iteration": 22
+  },
+  "current_source": "G3",
+  "original_source_blocks_recomputed": 0,
+  "selected_controls": [
+    [
+      30,
+      4
+    ]
+  ],
+  "C_mm": 7.481185171624082,
+  "x": "dbb7d10d251d231cc48a5b7d80e01a49505317090a6b4ce90b3d8c6955ff3910",
+  "reused": false,
+  "iterations": 22,
+  "spaces": [
+    2985,
+    3045
+  ],
+  "G5": {
+    "total_J": 0.0015570972888556134,
+    "membrane_J": 2.063731492629381e-05,
+    "bending_J": 0.0015364599739293196,
+    "C_mm": 7.481185171624089,
+    "S_mm": -4.440892098500626e-15,
+    "C_reaction_N": 0.15420181118706436,
+    "S_constraint_reaction_N": 0.31963827523751065,
+    "torque_Nm": 0.004782546249980728,
+    "quadrature_mid_abs": 0.00031816751851023004,
+    "quadrature_exterior_abs": 0.001609503072134949,
+    "quadrature_interior_abs": 0.001568586314715762,
+    "maximum_surface_abs": 0.001609503072134949
+  },
+  "spatial_G5": {
+    "total_J": [
+      1.5854157770450825e-06,
+      0.001018186717292586,
+      true,
+      false
+    ],
+    "membrane_J": [
+      1.578980151666926e-06,
+      0.07651092970700187,
+      false,
+      false
+    ],
+    "bending_J": [
+      6.435625378095611e-09,
+      4.1886059430739605e-06,
+      true,
+      false
+    ],
+    "C_mm": [
+      8.881784197001252e-16,
+      1.1872161954618626e-16,
+      true,
+      false
+    ],
+    "S_mm": [
+      8.881784197001252e-16,
+      0.2,
+      false,
+      false
+    ],
+    "C_reaction_N": [
+      0.0001226256598634845,
+      0.0007952284017904667,
+      true,
+      false
+    ],
+    "S_constraint_reaction_N": [
+      0.0006148363567330395,
+      0.0019235379626428616,
+      true,
+      false
+    ],
+    "torque_Nm": [
+      9.199409269932714e-06,
+      0.0019235379626427625,
+      true,
+      false
+    ],
+    "quadrature_mid_abs": [
+      6.526533507056429e-05,
+      0.20512884337206727,
+      false,
+      false
+    ],
+    "quadrature_exterior_abs": [
+      1.978128384672647e-05,
+      0.012290305119136738,
+      true,
+      false
+    ],
+    "quadrature_interior_abs": [
+      9.010883125618475e-06,
+      0.005744588640792333,
+      true,
+      false
+    ],
+    "maximum_surface_abs": [
+      1.978128384672647e-05,
+      0.012290305119136738,
+      true,
+      false
+    ]
+  },
+  "quadrature": {
+    "total_J": [
+      7.161179201714551e-13,
+      4.5990570100970705e-10,
+      true,
+      false
+    ],
+    "membrane_J": [
+      1.2348145577334609e-13,
+      5.983407057282414e-09,
+      true,
+      false
+    ],
+    "bending_J": [
+      5.926364000236051e-13,
+      3.857154823942505e-10,
+      true,
+      false
+    ],
+    "C_mm": [
+      0.0,
+      0.0,
+      true,
+      false
+    ],
+    "S_mm": [
+      0.0,
+      0.0,
+      true,
+      false
+    ],
+    "C_reaction_N": [
+      4.805275621855287e-11,
+      3.1162251499276754e-10,
+      true,
+      false
+    ],
+    "S_constraint_reaction_N": [
+      2.6022112242785056e-10,
+      8.141112707309237e-10,
+      true,
+      false
+    ],
+    "torque_Nm": [
+      3.89352786123176e-12,
+      8.14111909790198e-10,
+      true,
+      false
+    ],
+    "quadrature_mid_abs": [
+      3.855565541046593e-08,
+      0.00012118036307099101,
+      true,
+      false
+    ],
+    "quadrature_exterior_abs": [
+      2.610953790151138e-08,
+      1.6222111255045946e-05,
+      true,
+      false
+    ],
+    "quadrature_interior_abs": [
+      5.023124675538823e-09,
+      3.2023259596326685e-06,
+      true,
+      false
+    ],
+    "maximum_surface_abs": [
+      2.610953790151138e-08,
+      1.6222111255045946e-05,
+      true,
+      false
+    ]
+  },
+  "file": {
+    "path": "fields/i04/material_midpoint_responses.json",
+    "sha256": "c99c1ae35630f0ee2595d3652fce3a5d24177f036b71b434f6dfff266ddfe005"
+  }
+}
