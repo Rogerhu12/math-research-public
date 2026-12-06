@@ -13,7 +13,7 @@ export function lockedControlRows(B,base,southern){
    Dshift=add(add(mul(invE,add(add(one,add(X,C)),add(mul(K,W),Fb))),em),
     add(mul(ei,sub(mul(e,add(mul(sub(X,C),P),scale(mul(M,A),2))),mul(mul(e,e),S))),
      sub(mul(h,W1),mul(K,wd)))),
-   F=mul(ei,add(Fb,Dshift)),Fc=mul(chi,mul(F,B.inverse(C1))),inverseW=mul(fac0,fac0),area=mul(area1,fac),
+   F=mul(ei,add(Fb,Dshift)),Fc=mul(chi,scale(mul(F,B.inverse(scale(C1,-1))),-1)),inverseW=mul(fac0,fac0),area=mul(area1,fac),
    d=mul(C1,fac),s=scale(mul(M1,fac),-1),g=mul(sub(X1,Fc),fac),
    V=add(scale(mul(k1,fac),2),scale(mul(area,mul(F,inverseW)),3)),
    metricG=mul(area,add(scale(add(add(X1,C1),scale(mul(K1,v1),2)),-2),
