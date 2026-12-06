@@ -127,7 +127,7 @@ def geometry(j,r,Z):
     k0=(F[:,[3,4,4,5]]@N[:,:,None]).reshape(-1,2,2);W=np.linalg.inv(np.linalg.cholesky(G))
     k=np.linalg.eigvalsh(W@k0@W.swapaxes(1,2));support=dot(F[:,0],N)
     return F,N,np.max(abs(np.linalg.eigvalsh(err)),axis=1),np.max(abs(k),axis=1),support
-def harmonic(ref,j,xi,r0,r,bound,dA,spacing,hard,tag):
+def harmonic(ref,j,xi,r0,r,bound,dA,spacing,hard,tag,phase=.025):
     mask,D=bound.lifts(xi,bound.Zdata,hard);base=np.array([xi[:,:,i]+D[i] for i in range(2)])
     B=Basis(xi,mask,spacing,bound);U,V=B.op[1:3];p,q=r[:,1:3].T
     lam=1-p*p-q*q
@@ -163,7 +163,7 @@ def harmonic(ref,j,xi,r0,r,bound,dA,spacing,hard,tag):
     belt=np.load('actual-hard.npz')['jets'];bf=belt[::max(1,len(belt)//12),::max(1,belt.shape[1]//192)]
     # The sampled belt needs the same true phase shift as the boundary.
     omega=2j*np.pi*np.fft.fftfreq(belt.shape[1],d=cap.PERIOD/belt.shape[1])
-    bf=np.fft.ifft(np.fft.fft(belt[::max(1,len(belt)//12)],axis=1)*np.exp(omega*.32*.025/.95)[None,:,None,None],axis=1).real[:,::max(1,belt.shape[1]//192)]
+    bf=np.fft.ifft(np.fft.fft(belt[::max(1,len(belt)//12)],axis=1)*np.exp(omega*.32*phase/.95)[None,:,None,None],axis=1).real[:,::max(1,belt.shape[1]//192)]
     balls=surf.pair_gates(np.vstack((F[sample,0],bf[:,:,0].reshape(-1,3))),np.vstack((N[sample],surf.unpack(bf.reshape(-1,6,3)))),.946346)
     info=dict(spacing=spacing,basis=B.dim,hard_jet=hard,parts=data,all_gram=float(max(err)),all_peak=float(max(k)),
         min_support=float(min(sup)),sphere_chart_jacobian=[float(min(plane)),float(max(plane))],edge_six=edge.tolist(),
