@@ -1,0 +1,53 @@
+{
+  "repository_directory": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
+  "manifest": {
+    "path": "results/runs/47679276088/extension-1-read-H010-fixed60-full-and-fourth-actual-intermediate-material-controls/run.json",
+    "source_commit": "3be66348266141dc6745ec6a0ca6a410a40617c8",
+    "bytes": 2265,
+    "sha256": "b87f1ded827ae599ed4dda010b71eb6441186d283d7a85efcf7f3f6eb2d966eb"
+  },
+  "workflow_head": "bd6a67aac107e47c44a49afb82fae3656e6fe849",
+  "run_id": "47679276088",
+  "controls": [
+    {
+      "index": 0,
+      "reading": {
+        "path": "results/runs/47679276088/extension-1-read-H010-fixed60-full-and-fourth-actual-intermediate-material-controls/output/H010_fixed60_i00_actual_3009_and_3045.json",
+        "source_commit": "3be66348266141dc6745ec6a0ca6a410a40617c8",
+        "bytes": 13353,
+        "sha256": "ab3a975a2f026bee18d9dde839ff72d95ffa47fd94b2cb3b489df594567cb2f8"
+      },
+      "fine": {
+        "path": "results/runs/47642926247/extension-1-H010-60-degree-actual-peak-and-full-controls-with-longer-source-CG/output/fields/i00/material_midpoint_responses.json",
+        "source_commit": "fb9b41947aa8739a5a02e926ce89ff46430b288d",
+        "bytes": 21515,
+        "sha256": "59d535b79bd3a53b117fd1330eca982a260e371eb3ade7a9eea085fe07706702"
+      },
+      "fine_iteration": 82
+    },
+    {
+      "index": 4,
+      "reading": {
+        "path": "results/runs/47679276088/extension-1-read-H010-fixed60-full-and-fourth-actual-intermediate-material-controls/output/H010_fixed60_i04_actual_3009_and_3045.json",
+        "source_commit": "3be66348266141dc6745ec6a0ca6a410a40617c8",
+        "bytes": 13353,
+        "sha256": "ce4b8a414d5183b22913fb8383fc464e9502ce04cd51688eb76da1c196e22e49"
+      },
+      "fine": {
+        "path": "results/runs/47642926247/extension-1-H010-60-degree-actual-peak-and-full-controls-with-longer-source-CG/output/fields/i04/material_midpoint_responses.json",
+        "source_commit": "fb9b41947aa8739a5a02e926ce89ff46430b288d",
+        "bytes": 21596,
+        "sha256": "e1f6c6d6632d34e50f1ef62736d8655766637fbae66096052a4c8f96f915444f"
+      },
+      "fine_iteration": 24
+    }
+  ],
+  "principal_quantities": [
+    "total_J",
+    "membrane_J",
+    "bending_J",
+    "quadrature_mid_abs",
+    "quadrature_exterior_abs",
+    "quadrature_interior_abs"
+  ]
+}
