@@ -1,0 +1,48 @@
+name: Design an actual initial U and check its full infinitesimal metric before finite continuation
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-fit-the-initial-spatial-disk-velocity-and-the-true-u-body-before-small-amplitude-continuation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  correct:
+    runs-on: ubuntu-latest
+    timeout-minutes: 32
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [0, 1]
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: full-eccentric-u-core-and-three-translation-times-3
+          run-id: 47673095463
+          github-token: ${{ github.token }}
+          path: input
+      - name: Differentiate both actual disk generators at the initial reference and measure six finite amplitudes
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/a66de7d11ff94ab48bfd6c18dae7ea8eae95b57c/topics/visible-flex-new-mechanism/scripts/r940_design_the_whole_initial_tangent_metric_and_a_single_material_velocity_on_the_certified_u_reference_before_continuing_the_true_disks.py" -o solve.py
+          test "$(git hash-object solve.py)" = "f480f51fca9c5e5061d406098d4528e2e459a9bb"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/a66de7d11ff94ab48bfd6c18dae7ea8eae95b57c/topics/visible-flex-new-mechanism/scripts/r940_correct_all_three_true_metric_components_on_one_closed_u_shaped_body_while_its_two_large_translation_disks_unfold.py" -o fitwhole.py
+          test "$(git hash-object fitwhole.py)" = "254652368fb458ebad43c2c86496ba06471827e2"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/a66de7d11ff94ab48bfd6c18dae7ea8eae95b57c/topics/visible-flex-new-mechanism/scripts/r940_transport_one_whole_u_shaped_initial_body_on_fixed_material_to_both_exact_unfolding_translation_caps_and_its_fixed_eccentric_cylinder.py" -o transport.py
+          test "$(git hash-object transport.py)" = "363aa0ff494ab1bba813443f47af3cb0ecc91cd8"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/a66de7d11ff94ab48bfd6c18dae7ea8eae95b57c/topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_flat_outer_annulus_and_four_planar_open_seats_on_a_finitely_bending_mixed_curvature_translation_disk.py" -o body.py
+          test "$(git hash-object body.py)" = "c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy scipy
+          python -u solve.py input/actual-mixed-translation-disks-with-one-whole-u-shaped-center.npz ${{ matrix.mode }} output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: initial-u-reference-and-disk-generated-material-velocity-${{ matrix.mode }}
+          path: output
+          retention-days: 45
