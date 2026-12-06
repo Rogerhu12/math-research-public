@@ -1,0 +1,62 @@
+{
+  "prior": {
+    "ref": "0753a42ffebe603ccc162423ac38524e349ef559",
+    "path": "notes/amplitude_runtime_260_checkpoint_4f20805d.json",
+    "sha256": "66c0e125e2f7214a21a4220b167386cfb0dc60bd8206a194c908c8c6673e1e9d"
+  },
+  "utc": "2026-12-06 09:50:00 UTC",
+  "main_261": "4b58f87bf22f9ea5f3430961c851a5a9ab99a277",
+  "measured_H1_a30_intermediate": [
+    "20190891a2f99b3788ca62e5493df1b1118140d6",
+    "checkpoint/mech-q151-4f20805d-am-h1a30-mid-two-258-received",
+    [
+      [
+        "scripts/receive_H010_fixed30_actual_intermediate_i11_i13_material_comparisons_4f20805d.mjs",
+        8101,
+        "632b3e0f10c623f8f8bdabf5a4506d6bdeb34aed5e59c353aa3fc547ef034cca"
+      ],
+      [
+        "parameters/H010_fixed30_actual_intermediate_i11_i13_material_comparisons_4f20805d.json",
+        4619,
+        "fd55e0f9d177f1678153a888614503be3cb581795a6b2bc463d6d9a854b50c47"
+      ],
+      [
+        "results/source_receipts/H010_fixed30_actual_intermediate_i11_i13_material_comparisons_4f20805d.json",
+        48721,
+        "2eac7f429d81f11bac01873d98c981fe560c1f129884713e203b5d44abcbd13b"
+      ]
+    ]
+  ],
+  "source_258": {
+    "ref": "214e98c16df4ef2462d0bc913dd4a8841faf5713",
+    "dir": "results/runs/47630955029/extension-1-H010-30-fixed-controls-11-and-13-between-their-2985-and-3045-fields",
+    "official": {
+      "run_id": 47630955029,
+      "job_id": 146023172637,
+      "source_commit": "d935c370b850c47eda7994f116cd0b26075f3b56",
+      "archive_id": 15981026212,
+      "archive_name": "q151-extension-47630955029-1-H010-30-fixed-controls-11-and-13-between-their-2985-and-3045-fields",
+      "archive_bytes": 216296511,
+      "archive_sha256": "428286921e3e46b797933558c146502a5a3b95b45eac212395a3d55d36b7d813"
+    }
+  },
+  "H1_a60_reader": "5a636254107fe62169609e591c6a5949591042ac",
+  "next_C_S_fold_source_only": [
+    "eec0f5698f3084c75aa7e0b4b7569f978611fb1e",
+    "checkpoint/mech-q151-4f20805d-am-local-M11-fold-original-states",
+    [
+      [
+        "scripts/read_K81_and_affine60_actual_M11_fold_source_sections_4f20805d.py",
+        11208,
+        "cc3ceb284869c64cc079851b51e67639f2abee54f4d200a3668514f5655d551a"
+      ]
+    ]
+  ],
+  "fold_witness_60": {
+    "source": "results/source_receipts/a60_actual_high_precision_polar_and_positive_weight_chord_response_4f20805d.json",
+    "ref": "460ebe63966488ed027fbacdf6db767be6af47b7",
+    "sha256": "fdac216789d5eb1ba1617239eb8dc9db65fda5f1f90adc3d91a4270152bda216",
+    "interpretation": "Additional affine coordinate is an actual coefficient constraint. The positional component is numerically close to represented, its local marker radial second derivative survives, and the four middle/saddle work signs exceed first order summation error. Schur stiffness is unresolved. State the fixed-chord and finite-source scope on reported h_c."
+  },
+  "current": "Root alone polls job statuses. Wait for actual H1a60 and the already running 30/60 M11 fold, 45 upper flank, 60 M11 saddle, 90 M15 pair, 90 M13 new wall or H6/30 three windows before formal or continuation. No physics duplicated."
+}
