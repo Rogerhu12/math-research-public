@@ -127,3 +127,19 @@ export function radialPositiveCapBounds(controls,times,radii,data,etaValue,signe
  });
  return {sides:conclusions,fixedAngleScale:21,angularHalfPeriodCells:N,endpointDefinition:'coefficient enclosures integrated from the published balanced acceleration jets',type:'outwardly rounded radial supersolution for both complete positive slices on the finite scalar domain'};
 }
+
+export function positiveReferenceCurvature(data,etaValue){
+ const base=chartJets(data),L=chartJets(data.amplitude.minus),H=chartJets(data.amplitude.plus),zg=['.015625','.0625','2','2.125'].map(I),mag=I(16384),etaValueAs=hex(floatHex(etaValue));
+ function column(z,order){if(z[1]<=zg[0][0]||z[0]>=zg[3][1])return zero;const l=L.jet(z,order===2),h=H.jet(z,order===2),d=h.map((v,i)=>sub(v,l[i])),u=cliGate(z,zg[0],zg[1],false,order===2),v=cliGate(z,zg[2],zg[3],true,order===2),g=mul(u[0],v[0]),gp=add(mul(u[1],v[0]),mul(u[0],v[1]));
+ if(order===0)return mul(mag,mul(g,d[0]));if(order===1)return mul(mag,add(mul(g,d[1]),mul(gp,d[0])));const gpp=add(add(mul(u[2],v[0]),mul(two,mul(u[1],v[1]))),mul(u[0],v[2]));return mul(mag,add(add(mul(g,d[2]),mul(two,mul(gp,d[1]))),mul(gpp,d[0])));}
+
+function repairFirst(z){
+ const s=div(sub(z,I('.02732')),I('.001'));if(s[1]<=-ONE||s[0]>=ONE)return zero;
+ if(abs(s)[0]>=I('.99')[0])return [I('-.00000000000000000000001')[0],I('.00000000000000000000001')[1]];
+ if(abs(s)[1]>=ONE)return [I('-.000001')[0],I('.000001')[1]];
+ const y=div(one,sub(one,sq(s)));
+ return neg(mul(I('.00000022'),mul(s,mul(sq(y),ex(sub(one,y))))));
+}
+function valid(z){if(!((z[0]>=I('-.023')[0]&&z[1]<=I('.040')[1])||(z[0]>=I('1.5990')[0]&&z[1]<=I('1.662')[1])))throw Error('outside the two R487 positive radial reference collars');}
+return {u(z){valid(z);return add(add(base.jet(z)[0],repairFirst(z)),mul(etaValueAs,column(z,0)));},k(z){valid(z);return neg(add(add(base.jet(z)[1],repairBox(z)),mul(etaValueAs,column(z,1)))); },rootSlope(z){valid(z);if(z[0]<=I('.02832')[1]&&z[1]>=I('.02632')[0])throw Error('repair slope is outside the two turn brackets');return neg(add(base.jet(z,true)[2],mul(etaValueAs,column(z,2))));}};
+}
