@@ -331,3 +331,10 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 第六App403从23:04:45、23:17仍限，23:30恢复；原Actions/native持续不重科学。实际公/私pull23:18:31远端88b82a8d/f6e9bb8a已重核三README同；QUEUE72f9d98c只他题日期差、本行仍本会话进行中。当前共同g全域、全τreach与同参数精化未完成，继续新正盘/真物形/高阶兼容。
 
 Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶后仍有正厚度读数；最佳者冻结原g转五阶。 [475838唯一回执](notes/2026-12-05-47583898103-four-shorter-ellipsoid-cap-spheres-close-the-computed-cubic-and-recover-the-initial-thickness-margin.md)。
+
+## 2026-12-06 00:36 UTC：完整第四材料与新闭体真实缺口
+
+- 00:18实际pull0cb04968/0348bf3b、三README同，QUEUE他题日期diff已读；前态归档a78ae97f，H854c2d7c继续。
+- 十五joined全时720项严证6139c8ae，合127组14439活步；四真第三cce7fa15与[四真第四层](notes/2026-12-06-47585232481-four-actual-fourth-material-layers-retain-the-entire-new-spatial-parent.md)41ba0452保完整父族，i5全步拒后.55接，i6新κ2.971685转下一物形。
+- [晚三新模型47585293805](notes/2026-12-06-47585293805-three-complete-late-material-models-use-all-eight-actual-angular-area-fields.md)用最新八面积场，7/8原Almost门不改；47586142316原两完整证及晚真3步已返，029919b7保全部拒绝/新曲率；新早51826点6dbd2bcd在途。第七shared403始00:10:21、00:30恢复，统一退避，原Actions/native不重。
+- 初上z≥1.035至全极帽闭；四厚初球/F5、六真闭体失败与三镜轨道商距离由agents归档。全τ549aa156保全空间义务；小幅ppm仍未完，新整帽厚余.114继续；未达到标准。
