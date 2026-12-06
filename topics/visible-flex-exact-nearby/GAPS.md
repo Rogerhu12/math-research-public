@@ -8,7 +8,7 @@ Astra-exact-e68bc6c3-20261206，台北时间 2026-12-06。首次核对公共版�
 
 | 输入 | 已取得 | 接下来的同一输入证明 |
 | --- | --- | --- |
-| 最终物理标量，$C^4$，7232 个节点，96 模；state SHA256 为 `27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203` | $\eta=4.06139840345\cdot10^{-6}$，$\lambda_m=6.58125595405\cdot10^{-7}$。[R497](results/R497-a-continuous-complete-angular-residual-for-the-final-physical-scalar.md) 在 11906 个闭径片、全部角上给 $\lVert F\rVert_\infty<1.885\cdot10^{-9}$、$\int\sup_\theta |F|\,d\tau<1.005\cdot10^{-9}$，以及 $\lVert W^{-3/2}F\rVert_{L^2}<2.565\cdot10^{-9}$。全环 $W>.63157593$。[R501](results/R501-an-exact-self-adjoint-newton-row-by-an-angular-change-of-the-residual.md) 将 Gauss 行的真实 Newton 导数化为与两个极帽配套的自伴算子。[R503](results/R503-the-physical-border-vanishes-at-every-complete-augmented-root-in-the-final-neighborhood.md) 给材料方差 $>.59809448$、能量 $<1.64342564$，故在 R501 和两端 R484 迹邻域内，每个完整增广零的物理乘子都为零。 | 须证明这个邻域确有完整增广零。要在同一物理标量、度量控制和修正球内锁定真返回相位，合并两帽的全角响应、两个转折圈与中间负带的全部侧频，得到定量的带参数全逆，并把非线性修正压进 R494 的几何邻域。有限相位平移缺陷约 $7.64\cdot10^{-15}$。实际根到根的全角 Cauchy 问题已给受迫传播估计；正帽响应亦已在四个真实角特征序上定向，其中 $j=1120$ 南帽 $[446.5221,447.3178]$、北帽 $[300.7311,301.1931]$。[R508](results/R508-the-full-middle-scattering-on-critical-traces-and-both-polar-reflection-errors.md) 已在 $H^{1/3}\oplus H^{-1/3}$ 两端迹上得到完整中央幺正散射，并在指定 $j=1120$ 谱阻抗下把两帽共同的全角 Cayley 算子误差控制在 $.000893$ 以内。还须在该阻抗计算真实中带散射与两帽对角参考的差，接入近共振及无穷尾；固定的 $.000893$ 不足以控制随 $1/j$ 缩小的间隙。物理头 $j\le46$ 与 $j\ge1120$ 的双向远反馈乘积 $<2.878\cdot10^{-9}$，其间的真实节点和余尾逆仍须合并。[R496](results/R496-an-invertible-infinite-dimensional-radial-part-of-the-full-mixed-jacobi-operator.md) · [R498](results/R498-the-actual-curvature-angle-and-a-certified-common-radial-sturm-response.md) · [R500](results/R500-an-all-angle-cauchy-estimate-between-the-two-actual-turning-circles.md) |
+| 最终物理标量，$C^4$，7232 个节点，96 模；state SHA256 为 `27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203` | $\eta=4.06139840345\cdot10^{-6}$，$\lambda_m=6.58125595405\cdot10^{-7}$。[R497](results/R497-a-continuous-complete-angular-residual-for-the-final-physical-scalar.md) 在 11906 个闭径片、全部角上给 $\lVert F\rVert_\infty<1.885\cdot10^{-9}$、$\int\sup_\theta |F|\,d\tau<1.005\cdot10^{-9}$，以及 $\lVert W^{-3/2}F\rVert_{L^2}<2.565\cdot10^{-9}$。全环 $W>.63157593$。[R501](results/R501-an-exact-self-adjoint-newton-row-by-an-angular-change-of-the-residual.md) 将 Gauss 行的真实 Newton 导数化为与两个极帽配套的自伴算子。[R503](results/R503-the-physical-border-vanishes-at-every-complete-augmented-root-in-the-final-neighborhood.md) 给材料方差 $>.59809448$、能量 $<1.64342564$，故在 R501 和两端 R484 迹邻域内，每个完整增广零的物理乘子都为零。 | 须证明这个邻域确有完整增广零。要在同一物理标量、度量控制和修正球内锁定真返回相位，合并两帽的全角响应、两个转折圈与中间负带的全部侧频，得到定量的带参数全逆，并把非线性修正压进 R494 的几何邻域。有限相位平移缺陷约 $7.64\cdot10^{-15}$。实际根到根的全角 Cauchy 问题已给受迫传播估计；正帽响应亦已在四个真实角特征序上定向，其中 $j=1120$ 南帽 $[446.5221,447.3178]$、北帽 $[300.7311,301.1931]$。[R508](results/R508-the-full-middle-scattering-on-critical-traces-and-both-polar-reflection-errors.md) 已在 $H^{1/3}\oplus H^{-1/3}$ 两端迹上得到完整中央幺正散射，并在指定 $j=1120$ 谱阻抗下把两帽共同的全角 Cayley 算子误差控制在 $.000893$ 以内。同一结果现已在带首阶补偿的真径向阻抗中给出衰减的全帽反射误差，数值与剩余的中央全角返回见下节。物理头 $j\le46$ 与 $j\ge1120$ 的双向远反馈乘积 $<2.878\cdot10^{-9}$，其间的真实节点和余尾逆仍须合并。[R496](results/R496-an-invertible-infinite-dimensional-radial-part-of-the-full-mixed-jacobi-operator.md) · [R498](results/R498-the-actual-curvature-angle-and-a-certified-common-radial-sturm-response.md) · [R500](results/R500-an-all-angle-cauchy-estimate-between-the-two-actual-turning-circles.md) |
 | R487 的固定848节点中心势，$\eta=0$，允许物理参数 $\lambda_m$ | R490 给整个 $|\lambda_m|\le .000103$ 的 $W>.62989$、$B_{\theta\theta}<-.43918$。R493 以223条有向特征严格夹住旋数，故某个 $-.000103<\lambda_m<-.000045$ 上，修正后完整 Jacobi 主特征的旋数精确为 $-(769+\sqrt5)/1178$，且有光滑奇共轭。R492 在同柱给实际复足域与高 Fourier 尾价。 | 固定所需共轭的有效范数，付同场的真实次主相位、两极与整个中带的全算子余界，再接低维核。R493 的结论不能转给另一标量或另一个物理参数。 |
 | 有限46模首个848节点直接标量解，$\eta=-1.406057714\cdot10^{-6}$，$\lambda_m=0$ | 两真极帽的全频图和低块的能量归一已有严格价格。实际波的分支角标在有限 Schur 中揭出第7个光学谐波的强回传。此场的独立复角带与跨大频率间隔费用只属于此场。 | 光学第7频及全部其余低模、度量列、轴平移规范与 KW 边框须共同可逆；把全部截去的模式反馈到低块，并支付径向连续化。 |
 | 1923节点、46模、$C^4$ 加速度积分试场，$\eta=2.490905887\cdot10^{-6}$，$\lambda_m=0$ | 中段两个积分矩保持两端值与法导。单值场在9939个径位置的全角多项式浮点检验给 $\max|F|<3.458\cdot10^{-4}$，径积分约 $1.25\cdot10^{-5}$。 | 变动极帽、度量和全阶返回均须按此场计算。现有 $\lambda_{KW}=-3.34718853\cdot10^{-7}$ 来自有限边框。只有完整方程与真实均匀化权才可用 KW 恒等式严格消掉该乘子。R495 已对这一个场、配两真极小帽，证明转点外距 $.24$ 的完整极区 Dirichlet-to-Neumann 有南 $-6.7I$、北 $-2.7I$ 的全频下界。到转点的全帽结论仍以该场 $|F|\le1/600$ 为前提。 |
@@ -24,58 +24,17 @@ Astra-exact-e68bc6c3-20261206，台北时间 2026-12-06。首次核对公共版�
 
 [完整返回证明](results/R493-an-exact-quadratic-rotation-of-the-complete-corrected-scalar-return.md) · [1923节点标量重生入口](notes/2026-12-06-e68bc6c3-R487-sixth-order-replay.mjs) · [正物理端观测](notes/2026-12-06-e68bc6c3-R487-46-positive-scalar-receipt.json)
 
-## 早先实际推进（R465、R469、R471–R473）
+## 同一物理参考上已缩小的全局缺口
 
-[R465](results/R465-the-entire-R460-single-harmonic-path-and-its-strong-endpoint.md) 已对同一R460 metric的整条 $h_\lambda=-57\lambda\cos4\theta/80000$ 证明真 $C^2$ 连续凸填盘、全盘 $H<3.416,N_z>.42$。固定端点完整38项口对精确谱试场有 $U$ 误差 $<1.373\cdot10^{-13}$、$U_\theta<1.607\cdot10^{-5}$、$C<1.648\cdot10^{-12}$、$M$ 差 $<3.83\cdot10^{-5}$、$C_\theta<1.93\cdot10^{-4}$；固定该输入后R435真握接保任意略放宽误差及shape<3.42。新全λ四次残差/径障碍与首次最大值论证已独审，新谱observer四作业全部成功；旧中断FD观察不算成功。强外口已经支付，仍须同一输入的完整后桥、上帽和全闭几何。
+最终 96 模参考给出的 Gauss 残差是完整连续上界。R503 在真实增广零上消去乘子，R506 的完整复系数和有符号低频体力都在同一场上。R507 另以南正帽内部的紧支径向度量扰动消真实环带的有符号 Gauss 均值；它逐点保两根与负带度量，控制的是这一标量条件。要在同一非线性球内同时维持真实旋数、全 Gauss 行和两端图。R509 的解析奇标号价格仍依赖其完整真实复足缺陷门。[R503](results/R503-the-physical-border-vanishes-at-every-complete-augmented-root-in-the-final-neighborhood.md) · [R507](results/R507-a-signed-phase-column-on-the-exact-annular-gauss-mean-level.md) · [R509](results/R509-effective-analytic-odd-labels-on-the-physically-locked-threefold-return.md)
 
-[R472](results/R472-a-certified-wide-positive-curvature-control-at-the-actual-gripped-shoulder.md) 已在同一R464真实握负肩的完整末口支付任意 $0<k_L\le1.60$ 的充分薄真实正转层，整个新下盘最大绝对主曲率<4.95，保持完整像见证>.343及R468上帽避球门。其全角Schur余量已证；它不产生匹配上帽。
+采用完整真 $k$ 的径向正帽阻抗 $D_0$，同时在两侧法向通量平移 $C_1+K_\Delta$。R508 已证明高频投影下的两只真实极帽反射之差为 $O(J^{-4/3})$，含帽内经任何低频的返回。全阶取 $T=D_0$ 时，对 $J\ge8192$，南北系数分别为 $11.314,55.970$。因此正帽近似本身已有低于 $J^{-1}$ 的量级。待证明的是同一 $T$ 和通量平移下，负带从两根之间产生的**完整返回算子**有可支付的逆：要把真实主相位、次主相位和全部角侧频接到有限低频与度量参数，并控制非线性余项。R500 的 Cauchy 解估计允许任给初值，不能替这个双端边值问题选初值。[R508](results/R508-the-full-middle-scattering-on-critical-traces-and-both-polar-reflection-errors.md)
 
-[R469](results/R469-a-wider-genuine-first-moment-continuum-and-a-horizontal-zero-exclusion.md) 原位扩至整个 $[11/32,9/16]\times[-1,1]$：两侧真首矩分别 $>244.6659964\cdot10^{-6}$ 和 $<-7.95318948455\cdot10^{-6}$，故同一紧连通零集横贯该完整频率带。t=0及t=1的两外四分之一均已真实排首矩零；低晚 $s\in[3/4,1]$ 有 $d_1<-.8829698266\cdot10^{-6}$。不拼未知连通分量，不假设连续选根；尚须将横贯零集接到实际d2异号区或取得相应二维边界度，再支付全部高矩。
-
-[R471](results/R471-averaged-shape-transfer-for-the-genuine-double-pulse-family.md) 从同一实际平均形及内部纬度能量把全R422矩输入费用由92/97先收为54/57、再收为43/46；后一步的实际平均能量和26纬度段节省已付。低条所有真实首矩零均有 $d_2>9.515508\cdot10^{-6}$，高条均有 $d_2<-8.713912\cdot10^{-6}$。这些仍是两条不同横边上的性质。
-
-整球m2四阶候选的完整云数值超过5%，但仍有未投影Codazzi及空间发展缺口，不能按其有限阶小残差登记存在。R473实际支付三重对称脐极的全模平握插入；它也没有保留外Cauchy不变，完整闭合逆和同一成员的所有几何仍须支付。m2有限非脐极另需自己的握接，不能借三重脐点的缩孔结论。
-
-R466的全角小幅正帽和R470的全幅D4方向图都已成立；后者仍有mean/cos4及完整混合输出要匹配。R468把全匹配正上帽的避球义务变为已证，但匹配本身、全闭diam/reach/握区和定标尚未完成。
-
-## 本会话已经缩短的缺口
-
-当前有两条实际主路，各自的完整接口与几何必须在同一成员上合并。
-
-**握宏盘与真实外桥。** R433 已给正规脐极点的宏观四模精确盘，R435 已用完整内外 Cauchy/period 接出真实平开握区并保外侧平肩。这个内孔接缝已经解决，不应再列成一个未给非线性问题。R437 将同一握盘的全部有序法球提升到 .185，完整像 $\pi/4$ 位移仍 $>.3208$。R436 给同盘有限真负带的第一剪切矩零；R440 证明该零唯一且横截。R442 给一段严格负肩上的真实反馈，可使该矩恒零或跟踪小目标，但径向斜率仍正且增长，其余剪切行仍在。
-
-R443 又核同一负带的完整材料角、时间法向，选择实际握接后 $N_z>.3941$。结合旧盘、两轮高度隔离和短测地比较，**整个同一握负盘已具有 .1722 的所有有序法球**，足付 $D\le5.74$ 的旧盘点对。R441 在同一盘给一个实际空间见证点，旧像避球距离 $>.2908$，真出口对 $t=1$ 的单位斜距 $>.2874$。在低于见证高程加 $.05D$ 的后桥区域维持 $z_s\ge1/\sqrt2$，其余片避球，即可保 $D\le5.74$ 的完整像5%门；高处可自由外伸。这些已付的见证与法球来自同一对象。仍没有实际外桥、闭面直径及涉及新桥的全点对。
-
-R444 已在原正metric支付显式边界邻域 $\sum j^2|h_j|\le.006$ 的真实凸嵌入填盘，涵盖实际测试的两组cos20输入，并可固定新输入后重接R435。原极解析性和全域上下障碍已证；R446已付弱端，R449已付七模整λ真H<5.553；[R454](results/R454-the-complete-pointwise-cauchy-port-of-the-selected-seven-harmonic-positive-filling.md) 进一步付所选七模真正强端U误差<2.501e−14、M<2.55e−5、C<4.01e−13及Cθ<1.60e−4。新负传播及其几何仍须独立认证。
-
-R439 提供同一真实握盘的完整宏观 Dirichlet 球和非均值物理 $C$ 端，外口值及一阶导与填盘相差 $O(\rho^3)$。当前正用其真实方向穿过重标平肩及负带，与满足两 Codazzi 和完整终 $M=0$ 的 $Z$ 参数化联解最后 Gauss 行。它不授任意独立负端 $C,M$，也不自动授第二正帽或完整负传播。只有实际完成整个接合，才能由反射/补帽得到闭嵌入，再核固定握区宏观直径和四个静止标记，排除含反射的全等。宏盘单独的空间旋转尚无 $\delta_E>0$。
-
-[R450](results/R450-a-genuine-sign-changing-angular-curvature-band-on-the-gripped-disk.md) 真双特征整核已跨过Q=0，全χ≤.030主曲率<4.29739，真实帧保U_z>.777/Nz>.425及中心支撑>.474；光滑接续的径向改变须付Gauss零点相容；解析jet锁不排除一般C²或光滑flat departure。[R448](results/R448-a-genuine-nonplanar-twisted-waist-and-full-spectrum-terminal-elimination.md) 的另一端是真非平错相腰和完整双侧平肩，终端整谱行已精确消元。[R453](results/R453-actual-support-and-size-of-the-twisted-waist-with-a-closed-surface-window.md) 证该实际肩的中心支撑>.8967/球半径<2.811，并复用R342给整个闭体的支持/曲率窗口。[R456](results/R456-a-gripped-macroscopic-negative-shoulder-with-positive-angular-curvature.md) 已从新七模真强口接出Q>.164至w≈1.67的真正负肩，整握盘完整像位移>.3026、全负形<4.01、原正形<5.553；这是新的可控真口，不同于旧Q变号端。真正全Gauss桥、两端完整接缝和闭体存在仍是缺口。全h、腰全函数与正/平/负复合应在同一成员上求解，不能只增加局部端。
-
-旧 R424–429/R432 二模非脐盘另有真平肩、完整像斜差 $>.405$、所有法球 .1812；其极与四模握接不能混用。
-
-**冻结负体的全 $C$ 匹配。** R412 在同一真 $Q_*$ 的实际正 metric 路径上取得一条非恒定 $C$ 矩零。R422 整个两脉冲矩形有真实帽，$L<1.658139,\mathrm{shape}<7.27$；R427 输入费用为92/97。R445 已由R438外环/极、3663内环叶及双号各436根格接通真实全盘，$t=0,s\in[0,1/16]$ 全闭条真cos4差 $>3.9461\cdot10^{-6}$。该条根环真交叉已解决。R447高端真d2<−7.906091e−6，给同纵支真d2零；R451横截t=.5又给真正首矩零。二者还不是同一点。R455又在高端同一盘真证d1<−5.57e−6，与已有负d2同存；R457又给低条同一实际盘d1=0且d2>3.9461e−6，并在整条所有d1零点保这个号。高端相应零集合、完整首矩侧面与共同零点继续。R452的全族正holonomy权严格约束mean，全部非恒定矩若零则mean自动零；目前全部 $C$ 行仍未同时为零。
-
-R428 的共同完整匹配后短柱窗口已到 $L<1.659,\mathrm{shape}<8.12,D\le4.100,\mathrm{reach}\ge.1231$，保 held $>.21061,H$ 直径 $>.8385$。这是完整匹配后的装配蕴含，不是正帽存在或零覆盖。
-
-**已闭小支。** R351 完整闭支仍可用；可在同一分支把完整支撑差作为延拓参数并用度排除边界逃逸，但目前没有覆盖宏幅的 properness、边界排除或有效非线性球。其余已证与剩余全函数义务如下，不以增加局部命题替代最终存在。
-
-
-## R458–R461 后的实际边界
-
-R458 已付真正高条 $t=1,-1/16\le s\le0$ 的首矩零，且整条 $d_2<-3.1445036\cdot10^{-6}$；R457低条所有首矩零的 $d_2>3.9461\cdot10^{-6}$。缺口现在是两条间的真实零集连接或边界度，不能假定可连续选根。全s侧/全t横边射幅已存在，新短条正做完整根环极比较。共同两矩零以后还须所有非恒定矩同时为零，R452才消mean。
-
-R460 已给新.86正规脐核与 $\sum j^2|b_j|\le.0115$ 全谐波真实填盘球；b=0的shape2.230、握接2.24/.18法球不覆盖任意b。实际12h候选具有自己的完整近像几何筛，但全Gauss误差仍非零。原生首尝试的guard失败及终版V8完整BigInt成功均保存，未重跑原R433成功证。
-
-R461的无除Q恒等式 $(wJ)'=w[q\langle S\rangle-k-(u^2+k)\langle\psi^2\rangle/2]$ 已过独立审计；正Q/k下的两个充分门使wJ单调，腰J0。真实负流到真正正尾的全部Q/P、轴高程和空间见证尚未匹配，有限谱接近不够。R462已付一般两端不同真盘的精确方向、完整接缝蕴含及加权相位必要门；它可释放腰反射约束，逆材料向后上端J变号，仍须实际解全中带。R342已有全闭support/reach工具，未给本次缺失的闭成员。
-
-R463已付新R460 metric的全盘内禀最大值门，任何真凸填盘内部曲率迹H<3.416；边界H未被此式控制。新的长温和负肩扩大完整近像窗口，但不授完整闭桥。
-
-R464现把同一真实长握负盘的整像下界提高到.3434，shape<4.78、中心支持>.37、半径<3.35同时成立。新的实际局部见证门只约束后续低处Uz≥.77，z≥1.586后自动避半径.335球。缺失的真正中桥/上帽须满足这个条件或自己的完整像见证，不能继承开盘位移。
+早期 R422–R473 各盘、支撑、两矩与平握接口的逐条判定见[之前的缺口清单](https://github.com/Rogerhu12/math-research-public/blob/f2d4a451e1ca6a89e5abfc75c249b0875d36da1f/topics/visible-flex-exact-nearby/GAPS.md#早先实际推进r465r469r471r473)。以下另保冻结腰的可替代存在命题。
 
 ## 同一候选上的存在命题
 
-设 $\xi$ 是一次完整选择，包括腰半径与材料角钟、负侧和正侧径向度量，以及需要时三个前沿的位置和系数。对这同一个选择，令 $Q_-(\xi)$ 是真负盘外圈混合二形的原函数，按 R399 的匹配法向定号并固定加法常数。令 $C_-(\xi)$ 为同一外圈的圆向二形，$C_+(\xi,Q_-)$ 为规定该完整混合行、闭至正规极点的真正正帽的圆向二形。当前宏幅路线的充分命题只有一条
+设 $\xi$ 是一次完整选择，包括腰半径与材料角钟、负侧和正侧径向度量，以及需要时三个前沿的位置和系数。对这同一个选择，令 $Q_-(\xi)$ 是真负盘外圈混合二形的原函数，按 R399 的匹配法向定号并固定加法常数。令 $C_-(\xi)$ 为同一外圈的圆向二形，$C_+(\xi,Q_-)$ 为规定该完整混合行、闭至正规极点的真正正帽的圆向二形。这条冻结腰路线的一个充分命题为
 $
  \exists\xi\in\mathcal A_{\rm geom}\quad
  Q_-(\xi)\text{ 落在该正帽真实定义域},\qquad
