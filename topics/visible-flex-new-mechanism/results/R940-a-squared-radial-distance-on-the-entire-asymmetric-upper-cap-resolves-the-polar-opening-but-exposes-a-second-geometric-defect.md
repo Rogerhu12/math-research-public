@@ -48,3 +48,13 @@ Both fine rows attain their largest Gram error on the physical cap transitions. 
 Job 146263568683 retained the four complete physical fields and their derivatives in artifact 16011099543, 173870080 bytes, SHA-256 `9226ce542f7827fb4391463c82eb1387fcbf6881606d92bacd47e28f8f77cfa4`.
 
 [Global spherical coordinate solve and physical derivatives](../scripts/r940_restore_two_global_harmonic_stereographic_coordinates_from_the_saved_radial_scalar_on_the_entire_weakly_deformed_cut_cap.py) · [Pinned four-field workflow](../../../.github/workflows/r940-recover-a-single-entire-stereographic-sphere-chart-from-the-earliest-stadium-squared-distance.yml)
+
+### The tenth phase admits a positive sampled support extension in the same coordinates
+
+With the selected nonplanar hard belt at $.10$, use $\rho=.955$ and pull the hard value, gradient and Hessian of $\psi=\sqrt{2f-\rho^2}$ into $\xi$. Extend the difference from the zero-phase scalar using its radial Taylor polynomial through degree two, its true periodic angular trace and a smooth radial cutoff. On all 139699 material samples this initial lift gives $\min\psi>1.40832$, $\max|d\psi|_g<.970660$ and $\min w^2>1.76219$. The cone exchange accepts this first field before adding any free coefficients. This resolves the large derivative of the earlier native-angular extension at the same material points.
+
+The solver then evaluates the two single-valued sphere maps with 225 scalar basis functions. The position-only and hard two-jet boundary lifts respectively yield maximum actual relative Gram errors $.370839$ and $.390187$, maximum absolute curvatures $3.06699$ and $8.62607$, and minimum actual supports $1.31768$ and $1.29407$. The maximal Gram defect is again in the sampled transition regions. Both opposite rolling-ball tests at radius $.946346$ fail, with signed gaps $-.0575581$ and $-.183361$. Thus the positive scalar support permits actual full-chart reconstruction at this phase while the reconstructed maps still violate the required geometry.
+
+Run 47707455867, job 146265165800, retained both physical fields, the actual scalar and the cone and fitting history in artifact 16011499001, 94808435 bytes, SHA-256 `b873ea52670bb2e988b05e7b5f76c239a644b0e31719e3c1af7bebfa2be2c60e`.
+
+[Positive support and the two tenth-phase fields](../scripts/r940_enforce_the_true_radial_support_on_the_conditioned_initial_stereographic_material_of_the_tenth_phase.py)
