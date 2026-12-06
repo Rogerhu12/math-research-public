@@ -616,7 +616,7 @@ M9的四个非零角均已实测折点两侧，60°沿固定原弦。90° M11也
 
 ![冻结17个临界中心的原生与源积分空间序列](results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/free_fold_original_and_source_ring_resolution_4f20805d.png)
 
-**H150其余四种厚度。** 五角各25点均接至本厚度的双源零端。.1 mm零角十个实场的三能、三面峰在3009→3045坐标均过2%，30°半幅谷两侧的六量亦全过；30°满幅续至真实第53步后，六主量的双源及2985→3045空间各6/6过，矩与相位反力仍各差4.592%。.2 mm、60°零幅六主量也均过两项比较。[两处新接收端点](notes/held_and_free_shell_measurement_tables_4f20805d.md#两处新接收的定幅端点).2 mm零角末两控的16项非零量均过；30°满幅的三能、三面峰均过，相位反力和矩各差2.899%。第11控制仅中面峰仍差5.596%。[各控制逐层比较](notes/held_and_free_shell_measurement_tables_4f20805d.md#全圈与关键窗口的逐级比较)
+**H150其余四种厚度。** 五角各25点均接至本厚度的双源零端。.1 mm零角十个实场的三能、三面峰在3009→3045坐标均过2%，30°半幅谷两侧的六量亦全过；30°满幅续至真实第53步后，六主量的双源及2985→3045空间各6/6过，矩与相位反力仍各差4.592%。.2 mm、45°与60°的零幅六主量均过两项比较，45°的近零幅反力空间绝差1.54×10⁻⁶ N。[45°零端](results/source_receipts/H020_fixed45_measured_zero_endpoint_and_full_amplitude_source_state_4f20805d.json) · [另两处端点](notes/held_and_free_shell_measurement_tables_4f20805d.md#两处新接收的定幅端点) .2 mm零角末两控的16项非零量均过；30°满幅的三能、三面峰均过，相位反力和矩各差2.899%。第11控制仅中面峰仍差5.596%。[各控制逐层比较](notes/held_and_free_shell_measurement_tables_4f20805d.md#全圈与关键窗口的逐级比较)
 
 ![H150、0.1 mm五个方位从满幅至零幅的总能、膜能和弯能](results/runs/47335548487/extension-1-H150-h010-draw-five-joined-125-control-energy-paths/output/H150_h010_L2_125_actual_zero_connections_4f20805d.png)
 
