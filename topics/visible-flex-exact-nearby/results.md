@@ -259,7 +259,7 @@
 
 - [R468](results/R468-the-gripped-shoulder-excludes-every-matched-positive-polar-cap-from-its-witness-ball.md)：R464真长肩的Gauss单绕与窄轴支持平面使任何全缝匹配的正规正上帽避Y的.346球；整上下像保>.343，完整闭合/diam/reach仍待。
 
-- [R469](results/R469-a-wider-genuine-first-moment-continuum-and-a-horizontal-zero-exclusion.md) 原位扩至整个 $[11/32,9/16]\times[-1,1]$：两侧真首矩分别 $>244.6659964\cdot10^{-6}$ 和 $<-7.95318948455\cdot10^{-6}$，故同一紧连通零集横贯该完整频率带。t=0及t=1的两外四分之一均已真实排首矩零；低晚 $s\in[3/4,1]$ 有 $d_1<-.8829698266\cdot10^{-6}$。不拼未知连通分量，不假设连续选根；尚须将横贯零集接到实际d2异号区或取得相应二维边界度，再支付全部高矩。
+- [R469](results/R469-a-wider-genuine-first-moment-continuum-and-a-horizontal-zero-exclusion.md) 原位扩至整个 $[1/4,21/32]\times[-1,1]$：两条s侧真实首矩严格异号，R467直接给横贯该完整频带的同一紧连通零集。两个t端首矩零限制于 $(-5/8,5/8)$；新低 $s\in[1/16,1/8]$ 的真实首矩零均有 $d_2>3.72283808\cdot10^{-6}$。仍须整二维度或实际零集连接，继而完整C。
 
 - [R470](results/R470-an-all-amplitude-fourfold-directional-curvature-chart-through-an-overhanging-positive-cap.md)：整个过赤道正极帽的全幅D4方向曲率图，绕6的比较、≥12交替、mean/cos4两个输出及(a′+2)/a曲率门全付；真完整混合及两低行匹配仍待。
 
@@ -271,6 +271,12 @@
 
 - [R474. 有限二重非脐幅的完整正规正极响应](results/R474-the-full-regular-polar-response-at-a-finite-twofold-anisotropy.md)：椭圆共法算子精确全谱、任意固定正二次极的真实有限小帽q→p/mean图；|d|≤.08极限预条件逆<1.205，有限截口二阶修正已付；平握及整球匹配仍另付。
 
-- [R475](results/R475-an-effective-high-frequency-arithmetic-gate-with-the-subprincipal-phase.md) 已给所选二次无理返回角的有效全高算术门：完整次主相位b/j与半整数格(2Z+1)/(4√5)有距离η，且余项R/j²受控时，显式J之后全部divisor≥2η/j；两阶平滑余项和真低Schur另行支付。此条件定理未授旧分段k输入的Maslov相位、FIO正常形、实际b或闭解。
+- [R475](results/R475-an-effective-high-frequency-arithmetic-gate-with-the-subprincipal-phase.md) 已给所选二次无理返回角的有效全高算术门：完整次主相位b/j与半整数格(2Z+1)/(4√5)有距离η，且余项R/j²受控时，显式J之后全部divisor≥2η/j；一般奇A、判别式5仍为同一格点；R/j^(1+ε)和1+ε阶平滑余项给显式门，真低Schur另付。此条件定理未授旧分段k输入的Maslov相位、FIO正常形、实际b或闭解。
 
 - [R476. 全局自伴中心势Jacobi与固定转点](results/R476-a-globally-self-adjoint-centered-potential-jacobi-operator-with-fixed-turning-circles.md)：W^−3/2(det(Hess v−g)−KW)的精确近解自伴式、残差type修正、全局通量与真零重建星形闭嵌入；全高/低逆及非线性真零仍待。
+
+- [R477](results/R477-sixteen-genuine-frozen-rows-and-a-full-profile-gap.md) 对同一R455高盘付sup>.00191049696、L2>.00120876603的完整差；只改mean/前三非恒行保此下界，改metric会动高行，未排全族。R469真首零连通域已[1/4,21/32]，两t端首零限制于(−5/8,5/8)；新第八余弦横贯零集未与首矩零合一。
+
+- [R478](results/R478-two-genuine-threefold-polar-caps-with-full-quantitative-boundary-graphs.md) 已对实际weakGerm九模输入给两个真实完整三重正极帽：全模收缩、正规C²嵌入及完整边界图均已付；南/北相对b=A误差<2.843e−9/3.410e−9，真实北时钟差单独收费。中带仍为近解，全闭匹配未付。
+
+- [R479](results/R479-the-complete-optical-rotation-row-and-both-regular-turning-derivatives.md) 给完整返回旋数微分的两支正平方权、两根正则归一PDE与全部端导数、隔正缓冲的双帽响应平滑传递；真实近解的3F项必须保入V，完整FIO余块/全低Schur和非线性零仍须支付。
