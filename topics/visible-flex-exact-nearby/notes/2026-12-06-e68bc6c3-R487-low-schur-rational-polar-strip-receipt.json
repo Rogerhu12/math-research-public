@@ -1,0 +1,198 @@
+{
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "constantRadius": "1e-8",
+  "originalPolarRun": 47668527864,
+  "commonLowKnotsAtBase": [
+    {
+      "m": 46,
+      "n": 497,
+      "completeWeak": 0.02089647080378911,
+      "oneLoss": 31.24022385166784,
+      "product": 0.6528104256202784
+    },
+    {
+      "m": 46,
+      "n": 781,
+      "completeWeak": 0.0001908675261995832,
+      "oneLoss": 0.4479660839904665,
+      "product": 0.0000855021782725836
+    },
+    {
+      "m": 46,
+      "n": 978,
+      "completeWeak": 0.00000802124352431715,
+      "oneLoss": 0.023566413474446143,
+      "product": 1.8903194147330046e-7
+    },
+    {
+      "m": 46,
+      "n": 1119,
+      "completeWeak": 8.804297087092364e-7,
+      "oneLoss": 0.002959124250972039,
+      "product": 2.60530090231801e-9
+    },
+    {
+      "m": 46,
+      "n": 1574,
+      "completeWeak": 9.898484636687896e-10,
+      "oneLoss": 0.0000046780238392991675,
+      "product": 4.630534710336717e-15
+    },
+    {
+      "m": 46,
+      "n": 2048,
+      "completeWeak": 1.167387226741786e-12,
+      "oneLoss": 7.1770966700092175e-9,
+      "product": 8.378450977660604e-21
+    },
+    {
+      "m": 46,
+      "n": 4096,
+      "completeWeak": 3.5977896066409493e-25,
+      "oneLoss": 4.422402984483496e-21,
+      "product": 1.591087549395423e-45
+    }
+  ],
+  "caps": [
+    {
+      "separated": [
+        {
+          "m": 46,
+          "n": 497,
+          "weak": 0.00000390797783211319,
+          "oneLoss": 0.005842426859009218
+        },
+        {
+          "m": 46,
+          "n": 781,
+          "weak": 1.036233287570016e-7,
+          "oneLoss": 0.00024320395259268276
+        },
+        {
+          "m": 46,
+          "n": 978,
+          "weak": 8.213920864695043e-9,
+          "oneLoss": 0.000024132499500474032
+        },
+        {
+          "m": 46,
+          "n": 1119,
+          "weak": 1.3311864877482133e-9,
+          "oneLoss": 0.000004474117785321744
+        },
+        {
+          "m": 46,
+          "n": 1574,
+          "weak": 3.673327281182422e-12,
+          "oneLoss": 1.736014473086813e-8
+        },
+        {
+          "m": 46,
+          "n": 2048,
+          "weak": 7.756704674165823e-15,
+          "oneLoss": 4.768822033677147e-11
+        },
+        {
+          "m": 46,
+          "n": 4096,
+          "weak": 1.9070214255121786e-26,
+          "oneLoss": 2.34411072394857e-22
+        }
+      ],
+      "weight": "1.01325",
+      "exteriorCircle": "1.332",
+      "cutIndex": 276,
+      "poleOrder": 98,
+      "normContinuation": 2.4450632374955203,
+      "trueScalarChartInput": 0.002888047569548772,
+      "baseTrialAngularDefect": 7.136290431772162e-11,
+      "transportedTrialAngularDefect": 1.744868138681708e-10,
+      "side": "south",
+      "completeNormalRelative": 0.000090408178035814,
+      "tangentHistoryRelative": 0.009710992291548048,
+      "actualNonlinearHarmonicInputUpper": 0.0029197177479609033,
+      "assumedHighCurvatureTail": 0.0029197177479609033,
+      "nonlinearResidual": 0.00031679758308157224,
+      "matrixAfterLinearRemainder": 0.0005482586907792406,
+      "poissonDiagonalBlock": 0.003627251316964467,
+      "zeroBlock": 0.007360476786805389,
+      "mixedBlock": 0.007393456693211046,
+      "trueDNRelativeToPrincipal": 0.0008308086890820564,
+      "fullNormalizedDerivativeGap": 0.00010621034744253133,
+      "rawConversionRelative": 0.000021502301474588662,
+      "rawConversionMixed": 0.000011431330106717907,
+      "rawConversion": 0.00013040452144127772,
+      "trueRawFromFixedCoreReference": 0.0009612162403763298
+    },
+    {
+      "separated": [
+        {
+          "m": 46,
+          "n": 497,
+          "weak": 8.242254019169698e-8,
+          "oneLoss": 0.00012322169758658698
+        },
+        {
+          "m": 46,
+          "n": 781,
+          "weak": 2.920158334942286e-10,
+          "oneLoss": 6.853611612109545e-7
+        },
+        {
+          "m": 46,
+          "n": 978,
+          "weak": 5.715001669205486e-12,
+          "oneLoss": 1.6790674904125717e-8
+        },
+        {
+          "m": 46,
+          "n": 1119,
+          "weak": 3.400810651757945e-13,
+          "oneLoss": 1.1430124600558452e-9
+        },
+        {
+          "m": 46,
+          "n": 1574,
+          "weak": 3.6910697560987776e-17,
+          "oneLoss": 1.7443995667322823e-13
+        },
+        {
+          "m": 46,
+          "n": 2048,
+          "weak": 2.6714175408657086e-21,
+          "oneLoss": 1.642387504124176e-17
+        },
+        {
+          "m": 46,
+          "n": 4096,
+          "weak": 1.000058774717541e-34,
+          "oneLoss": 1.7224588280153806e-34
+        }
+      ],
+      "weight": "1.0205",
+      "exteriorCircle": "1.297",
+      "cutIndex": 270,
+      "poleOrder": 98,
+      "normContinuation": 16.934341008757315,
+      "trueScalarChartInput": 0.002362526848472742,
+      "baseTrialAngularDefect": 3.288302903126561e-13,
+      "transportedTrialAngularDefect": 5.568524270163164e-12,
+      "side": "north",
+      "completeNormalRelative": 0.000005775285501058246,
+      "tangentHistoryRelative": 0.001593098751518555,
+      "actualNonlinearHarmonicInputUpper": 0.0023884341941769792,
+      "assumedHighCurvatureTail": 0.0023884341941769792,
+      "nonlinearResidual": 0.00031778626308157223,
+      "matrixAfterLinearRemainder": 0.00045127132961194017,
+      "poissonDiagonalBlock": 0.002868294178954667,
+      "zeroBlock": 0.0071967780377653525,
+      "mixedBlock": 0.007202697685497257,
+      "trueDNRelativeToPrincipal": 0.0004188947971111607,
+      "fullNormalizedDerivativeGap": 0.00006721550534494177,
+      "rawConversionRelative": 0.000018478429373411773,
+      "rawConversionMixed": 0.000007230664765604591,
+      "rawConversion": 0.00007911015352456023,
+      "trueRawFromFixedCoreReference": 0.0004982217052952442
+    }
+  ]
+}
