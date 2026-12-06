@@ -1,0 +1,123 @@
+name: Register five true compensated thin-lid worlds and change their complete latitude poses
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-register-and-move-the-five-compensated-thin-lid-worlds-on-three-complete-material-layouts.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check numpy scipy python-flint
+      - name: Restore the actual finite material surface without repeating its characteristic solve
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3dde1ea2a0770d9510b067a9e36a655c42a4e5ee/topics/visible-flex-new-mechanism/scripts/r940_build_the_complete_inward_core_as_a_true_graph_and_round_its_actual_saddle_rim_before_fitting_the_whole_ball_conditions.py" -o r940_build_the_complete_inward_core_as_a_true_graph_and_round_its_actual_saddle_rim_before_fitting_the_whole_ball_conditions.py
+          test "$(git hash-object r940_build_the_complete_inward_core_as_a_true_graph_and_round_its_actual_saddle_rim_before_fitting_the_whole_ball_conditions.py)" = "43676d135239855d535a1c0d4c39c62ad83486bf"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3dde1ea2a0770d9510b067a9e36a655c42a4e5ee/topics/visible-flex-new-mechanism/scripts/r940_integrate_one_c2_material_face_from_each_of_four_actual_saddle_fields_and_bound_its_full_metric_and_normal_tube.py" -o r940_integrate_one_c2_material_face_from_each_of_four_actual_saddle_fields_and_bound_its_full_metric_and_normal_tube.py
+          test "$(git hash-object r940_integrate_one_c2_material_face_from_each_of_four_actual_saddle_fields_and_bound_its_full_metric_and_normal_tube.py)" = "f747ec515dde47e3965166caff17ac374d49e0c8"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3dde1ea2a0770d9510b067a9e36a655c42a4e5ee/topics/visible-flex-new-mechanism/scripts/r940_develop_four_smooth_characteristic_crescents_on_the_actual_widened_lid_saddle_and_export_their_nonanalytic_material_rim.py" -o r940_develop_four_smooth_characteristic_crescents_on_the_actual_widened_lid_saddle_and_export_their_nonanalytic_material_rim.py
+          test "$(git hash-object r940_develop_four_smooth_characteristic_crescents_on_the_actual_widened_lid_saddle_and_export_their_nonanalytic_material_rim.py)" = "32adae99541db4218810d1fc4ff638b5197f8aa3"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3dde1ea2a0770d9510b067a9e36a655c42a4e5ee/topics/visible-flex-new-mechanism/scripts/r940_develop_the_actual_fixed_metric_characteristic_crescent_and_export_all_six_traces_of_its_new_free_material_rim.py" -o r940_develop_the_actual_fixed_metric_characteristic_crescent_and_export_all_six_traces_of_its_new_free_material_rim.py
+          test "$(git hash-object r940_develop_the_actual_fixed_metric_characteristic_crescent_and_export_all_six_traces_of_its_new_free_material_rim.py)" = "f62b14b65d90cedde2a7745ed21a88250ba0bec2"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3dde1ea2a0770d9510b067a9e36a655c42a4e5ee/topics/visible-flex-new-mechanism/scripts/r940_develop_a_new_finite_width_upper_Enneper_ribbon_from_the_actual_nonanalytic_face_and_solve_all_three_metric_entries_with_a_moving_reference.py" -o ribbon.py
+          test "$(git hash-object ribbon.py)" = "100fa5651d2cfab36fe1f36ef26973d370bd4cd1"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/bb8e6ec834ade29c65ecda59740a97cb810c5601/topics/visible-flex-new-mechanism/scripts/r940_put_the_four_physical_core_patches_the_arclength_neck_and_the_true_saddle_in_a_single_oriented_material_collar.py" -o sewn_native.py
+          test "$(git hash-object sewn_native.py)" = "2c57e5119b5431bc30e46a638c9e079d748a4105"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/bb8e6ec834ade29c65ecda59740a97cb810c5601/topics/visible-flex-new-mechanism/scripts/r940_smooth_every_one_sided_seam_of_the_good_enneper_lobe_by_two_radial_primitives_and_compare_five_complete_rolling_spheres.py" -o sew.py
+          test "$(git hash-object sew.py)" = "1d097b08d57a34f2c234f6e876ade1ee910f892b"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/bb8e6ec834ade29c65ecda59740a97cb810c5601/topics/visible-flex-new-mechanism/computations/20261206-a-raised-radial-core-two-normal-fans-and-one-whole-vertical-curtain.json" -o core.json
+          test "$(git hash-object core.json)" = "ae0da66be45ad95c9b4bed389268fc8812b9b258"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/bb8e6ec834ade29c65ecda59740a97cb810c5601/topics/visible-flex-new-mechanism/scripts/r940_build_a_raised_radial_core_with_two_actual_normal_fans_and_a_complete_vertical_curtain.py" -o r940_build_a_raised_radial_core_with_two_actual_normal_fans_and_a_complete_vertical_curtain.py
+          test "$(git hash-object r940_build_a_raised_radial_core_with_two_actual_normal_fans_and_a_complete_vertical_curtain.py)" = "aa609acad4012273d0f9cdd6fbc66858bd0b6a35"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/c5739b9381c23c95924d5bb2dbb0dbb22f5d9bfd/topics/visible-flex-new-mechanism/scripts/r940_register_the_true_two_sided_thin_lid_surface_at_every_bearing_by_implicit_transverse_lines_before_smoothing_its_physical_normal_displacement.py" -o implicit.py
+          test "$(git hash-object implicit.py)" = "c6efb1d39031cf4c628aaf5891d5eab800f67254"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/5b69236f872f5f8497c5d1c92bd3f65e4b7215a6/topics/visible-flex-new-mechanism/scripts/r940_integrate_the_true_cartesian_acceleration_difference_of_the_two_implicitly_registered_core_patches_without_dividing_their_position_error_by_the_seam_width.py" -o acceleration.py
+          test "$(git hash-object acceleration.py)" = "41dbc95d07879d63294fc6eda70e17196b41c2ac"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/b3d508009e694b5f54ca6dcfa0b422738623eba6/topics/visible-flex-new-mechanism/scripts/r940_make_the_five_saddle_seam_surgeries_exact_finite_spatial_fields_with_rational_bernstein_moment_kernels.py" -o finite_seams.py
+          test "$(git hash-object finite_seams.py)" = "7be9feb6127a317f1b725815b7678596f75be7de"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/bc18bba41aed7bba99840c0576a3c61cec556c2f/topics/visible-flex-new-mechanism/scripts/r940_register_each_latitude_of_the_exact_finite_thin_lid_lobe_by_one_strictly_positive_quintic_clock_and_retain_both_hard_collars.py" -o arc_lats.py
+          test "$(git hash-object arc_lats.py)" = "250b74dd7c84c9d32fe5fef7811a7889ee0d1b2b"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/249becdb8e9273f45aa18e63575a8f074117d0d9/topics/visible-flex-new-mechanism/scripts/r940_move_the_full_rigid_frames_of_the_finite_saddle_latitudes_and_the_actual_reference_after_registering_their_positive_angular_mass.py" -o pose_arc.py
+          test "$(git hash-object pose_arc.py)" = "1034c026c3a6964cebf9cdf870e0c19768c52266"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/f842111aebdcc673666d2e143319d65f6d9e8645/topics/visible-flex-new-mechanism/scripts/r940_fit_five_true_rigid_latitude_fields_on_the_curvature_recovered_enneper_lobe_using_one_cached_positive_angular_chart.py" -o stable.py
+          test "$(git hash-object stable.py)" = "a65d721194904c93b005e9448225b5410806a72d"
+          python -m py_compile *.py
+      - name: Form three independent initial angular measures and retain the actual initial six-jets
+        run: python -u stable.py prepare core.json atlas
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stable-atlas-pack
+          path: |
+            atlas
+            *.py
+            core.json
+          if-no-files-found: error
+          retention-days: 45
+  moving:
+    needs: prepare
+    strategy:
+      fail-fast: false
+      matrix:
+        index: [1,2,3,4]
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check numpy scipy python-flint
+      - uses: actions/download-artifact@v4
+        with:
+          name: stable-atlas-pack
+          path: .
+      - name: Recover one entire moving phase through its actual positive angular clock
+        run: python -u stable.py phase core.json atlas phaseout ${{ matrix.index }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stable-atlas-phase-${{ matrix.index }}
+          path: phaseout
+          retention-days: 45
+  fit:
+    needs: [prepare,moving]
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check numpy scipy python-flint
+      - uses: actions/download-artifact@v4
+        with:
+          name: stable-atlas-pack
+          path: .
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: stable-atlas-phase-*
+          path: cache
+          merge-multiple: true
+      - name: Fit physical latitude positions and rotations on a moving actual reference
+        run: python -u stable.py fit core.json . fitted
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: five-registered-compensated-spheres-with-actual-poses
+          path: fitted
+          retention-days: 45
