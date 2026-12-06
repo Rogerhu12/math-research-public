@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "exception": "ValueError",
+  "reason": "Different original physical state, quadrature or eight-row affine frame"
+}
