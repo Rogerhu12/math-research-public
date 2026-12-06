@@ -99,3 +99,5 @@ jobs:
           publish_receipt
           exit "$task_exit"
 # Retry after source fix 315c65caa63fd832c1c5db804c6c15f23d4ecc27.
+
+# Expanded metadata inventory for safe historical cleanup, 2026-12-06 14:50 UTC.
