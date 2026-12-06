@@ -37,7 +37,14 @@ function chartJets(data){
 function cliGate(z,l,r,rev,need2){const w=sub(r,l);if(z[1]<=l[0])return rev?[one,zero,zero]:[zero,zero,zero];if(z[0]>=r[1])return rev?[zero,zero,zero]:[one,zero,zero];let x=div(sub(z,l),w),[v,d]=stepBox(x,w),dd=zero;
  if(need2){const y=sub(one,x),h=add(div(one,sq(x)),div(one,sq(y))),hp=mul(two,sub(div(one,mul(y,sq(y))),div(one,mul(x,sq(x)))));dd=add(div(mul(mul(d,sub(one,mul(two,v))),h),w),div(mul(mul(v,sub(one,v)),hp),sq(w)));}
  return rev?[sub(one,v),neg(d),neg(dd)]:[v,d,dd];}
-function certifyMass(data){const L=chartJets(data.amplitude.minus),H=chartJets(data.amplitude.plus),m=I(16384),za=[I('0.015625'),I('.0625'),I(2),I('2.125')],target=I('.08'),bounds=[0n,0n];let leaves=0,maxDepth=0,total=zero,area=zero,pathBound=0n;
-function cell(z,depth){const y=pt(z),l=L.jet(z),h=H.jet(z),v=add(sub(H.jet(y)[0],L.jet(y)[0]),mul(sub(z,y),sub(h[1],l[1]))),gate=mul(cliGate(z,za[0],za[1],false,false)[0],cliGate(z,za[2],za[3],true,false)[0]),c=mul(m,mul(gate,v));if(c[1]-c[0]>target[1]){if(depth>34)throw Error('mass division');cell([z[0],y[0]],depth+1);cell([y[0],z[1]],depth+1);return;}const dt=[z[1]-z[0],z[1]-z[0]],dv=mul(c,dt);pathBound=max(pathBound,abs(add(total,hull(zero,dv)))[1]);total=add(total,dv);area=add(area,mul(abs(c),dt));leaves++;maxDepth=Math.max(maxDepth,depth);}
-cell([za[0][0],za[3][1]],0);if(pathBound>I('1.235')[0]||area[1]>I('2.85')[0])throw Error(JSON.stringify({path:Number(pathBound)/Number(ONE),area:Number(area[1])/Number(ONE)}));return {scalePower:128,leaves,maxDepth,primitiveBound:String(pathBound),fullIntegral:total.map(String),absoluteIntegral:area.map(String)};}
-const {readFileSync}=await import('node:fs');console.log(JSON.stringify(certifyMass(JSON.parse(readFileSync(new URL('./2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json',import.meta.url),'utf8')))));
+export function certifyMass(data){const L=chartJets(data.amplitude.minus),H=chartJets(data.amplitude.plus),m=I(16384),za=[I('0.015625'),I('.0625'),I(2),I('2.125')],target=I('.08'),bounds=[0n,0n];let leaves=0,maxDepth=0,total=zero,area=zero,pathBound=0n,peak=0n,where=null;
+function cell(z,depth){const y=pt(z),l=L.jet(z),h=H.jet(z),v=add(sub(H.jet(y)[0],L.jet(y)[0]),mul(sub(z,y),sub(h[1],l[1]))),gate=mul(cliGate(z,za[0],za[1],false,false)[0],cliGate(z,za[2],za[3],true,false)[0]),c=mul(m,mul(gate,v));if(c[1]-c[0]>target[1]){if(depth>34)throw Error('mass division');cell([z[0],y[0]],depth+1);cell([y[0],z[1]],depth+1);return;}if(abs(c)[1]>peak){peak=abs(c)[1];where=z.map(String);}const dt=[z[1]-z[0],z[1]-z[0]],dv=mul(c,dt);pathBound=max(pathBound,abs(add(total,hull(zero,dv)))[1]);total=add(total,dv);area=add(area,mul(abs(c),dt));leaves++;maxDepth=Math.max(maxDepth,depth);}
+cell([za[0][0],za[3][1]],0);if(pathBound>I('1.235')[0]||area[1]>I('2.85')[0])throw Error(JSON.stringify({path:Number(pathBound)/Number(ONE),area:Number(area[1])/Number(ONE)}));return {pointBound:String(peak),pointWhere:where,scalePower:128,leaves,maxDepth,primitiveBound:String(pathBound),fullIntegral:total.map(String),absoluteIntegral:area.map(String)};}
+
+if(typeof process!=='undefined'&&process.argv[1]){
+ const {pathToFileURL}=await import('node:url');
+ if(pathToFileURL(process.argv[1]).href===import.meta.url){
+  const {readFileSync}=await import('node:fs');
+  console.log(JSON.stringify(certifyMass(JSON.parse(readFileSync(new URL('./2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json',import.meta.url),'utf8')))));
+ }
+}
