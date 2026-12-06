@@ -1,0 +1,65 @@
+{
+  "contract": "5cbfaf3da0e7e9f96f0de1eb56d897baf0a94fc1549ca2592de15c5fa5cd45e6",
+  "records": [
+    {
+      "iteration": 0,
+      "source": "G3",
+      "x_sha256": "b59c85cb39c530f4bd2ee02ec4e9608b39e82f375c1579e5ef8fa6ab44f67257",
+      "g_sha256": "57c5fec3a588503648369a8d0769ea6376d35b5036e0dd9a3cddd6189b9a519d",
+      "projected_inf": 0.0176855349273736,
+      "projected_l2": 0.040036254228246644,
+      "energy_J": 0.0001985546956226716,
+      "target_C_mm": 7.481185171624082,
+      "C_mm": 7.481185171624082,
+      "S_mm": 8.881784197001252e-15
+    },
+    {
+      "iteration": 1,
+      "source": "G3",
+      "x_sha256": "22029943ec9a96222328c2c1c2a72b4acf4c76721a0a01bd48bf89f835d21712",
+      "g_sha256": "a3dfb39f4dbd6cd957c23412a4b631184c6cc0eb21facfccbba081c3a8cbf6fc",
+      "projected_inf": 0.0019807198957061145,
+      "projected_l2": 0.009291065609035826,
+      "energy_J": 0.00019776476948434353,
+      "target_C_mm": 7.481185171624082,
+      "C_mm": 7.481185171624082,
+      "S_mm": 5.329070518200751e-15
+    },
+    {
+      "iteration": 2,
+      "source": "G3",
+      "x_sha256": "7d5c65322522615cdbf054b2d6352213a4fe0046eeae1f0626f7a604d7dc14de",
+      "g_sha256": "378b60fe0fc1980e624d3c08c7660908f7fd33e88462d60fe6a6e409b72fb75b",
+      "projected_inf": 0.0005160277731833258,
+      "projected_l2": 0.0023052185599537383,
+      "energy_J": 0.0001977550188583694,
+      "target_C_mm": 7.481185171624082,
+      "C_mm": 7.481185171624087,
+      "S_mm": 1.1546319456101628e-14
+    },
+    {
+      "iteration": 3,
+      "source": "G3",
+      "x_sha256": "1d652fd1628a792a429d4dc0fc497659f5846664cfa8e9929ad2c5fd6163be5b",
+      "g_sha256": "16e4805c30d775df84214cf48fb8d2ce78d12c18a4622247860f1173bd2f128b",
+      "projected_inf": 8.422161073346198e-05,
+      "projected_l2": 0.0004729760229112757,
+      "energy_J": 0.00019775430372534115,
+      "target_C_mm": 7.481185171624082,
+      "C_mm": 7.481185171624082,
+      "S_mm": 7.993605777301127e-15
+    },
+    {
+      "iteration": 4,
+      "source": "G3",
+      "x_sha256": "55700d5df4875d38cddab0e2c509c0551232ff0b184f4cda9a0e66a60b56661c",
+      "g_sha256": "124705e5f80f00096e1fd5594f7060076b571d1bec58a52d19dac86c83412535",
+      "projected_inf": 1.829633670544872e-05,
+      "projected_l2": 0.00011495749938860369,
+      "energy_J": 0.00019775415823544712,
+      "target_C_mm": 7.481185171624082,
+      "C_mm": 7.481185171624082,
+      "S_mm": 8.881784197001252e-15
+    }
+  ]
+}
