@@ -32,13 +32,17 @@ R132–135逐角识别原137×1、219×3真实theta相关，完整旧type和绝�
 
 [R138原迹与同一Fr−1除法函数](results/R138-the-original-angular-trace-and-the-frobenius-minus-one-division-function.md)用Qu+Ev=1、α=barπ−1、E=N−(a_Q−1)²，在真奇核以Bπ及Bk/Bα插值U_ar，得到原H的特征零mixed trace，保任意good study p读数。共终π≡5 mod8、2 mod137上，真实α-trace及其Wα=Σα/Σ^N给全部F_Q点核；Wα modbarπ=yL_N(x²)，固定Z_Q取其两个原marked导数比。偶α核留在E1，不经[2]冒充双射；研究p|N时不逐项断言1/α整。两种读取已放到同一函数，但原角乘积到Miller或AP非identity尚未证明。
 
-当前继续R132–138单一原theta trace及结果式到固定marked Miller值的实际互反，以及跨p原角阶供给。若仅有限成功p为S，R129/R137及两原表的even系数使Q≡9 mod16、Q≠1 mod每个S中odd素数的合适AP上两曲全部原B恒identity；必须在每个此类AP证明一次原B非identity。这里只是准确待证接口。只有完整证明列results，有限数证列notes。
+[R139原219旧73两轨](results/R139-the-original-219-section-on-the-two-old-isogeny-orbits.md)精确P219/P3δ=κΘχ(R)、κ²=−4/δ；真even度3 multiplicity保原四邻，全部55系数根核，signed平方矩0、立方矩−3。单一旧L、实际代数residue给Sω=κΣr_A dlog L(Z−A)，真实reference权与old3均保。分离端逐角Trace及规范norm∞端1；R=r·[1+i]^*r使旧非挠单位在终值相消。root/global全exact脚本及全文核；未把加法迹或旧单位当原水平非零。
+
+私957/R355（c5ea8e32，canonical48e4b35a）已全文归先：原v在J_T的真half和canonical C_Q∈(F_Q×)^4、C_Q⁸=Z_Q；全角Π_Q^+/C_Q∈μ8仍未证，五例只校准。
+
+当前继续R132–139单一原theta trace及结果式到固定marked Miller值的实际互反，以及跨p原角阶供给。若仅有限成功p为S，R129/R137及两原表的even系数使Q≡9 mod16、Q≠1 mod每个S中odd素数的合适AP上两曲全部原B恒identity；必须在每个此类AP证明一次原B非identity。这里只是准确待证接口。只有完整证明列results，有限数证列notes。
 
 ## 实际同步与规则
 
 最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28、16:59、17:19、18:10:28、18:46:51、19:21:50两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；17:10再403，17:18 probe仍拒，17:26:22恢复后先原子续交方向修订。18:11:31再遇403；18:26:02单probe恢复；19:08:38再403，完整待交稿保留，global唯一probe于19:23:48恢复。18:27 API重读私根同blob，private_read_commit为只读更新，非actual pull。
 
-- public_read_commit: 4195f7d9eab46068a6acf888c286b4b71f1e1b99
+- public_read_commit: 22149e404e019a8fc87ece844c4a5c3cb925daf3
 - private_read_commit: 22b7d72cb3836e61a50850a41983f1c2762853d9
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

@@ -56,3 +56,10 @@ R136旧Legendre补篇已把原P137精确投到固定δ-kernel两17轨，并在�
 ## 同一Frobenius-minus-one函数上的两种读取
 
 R138已将原137角的特征零mixed trace和真实Z_Q导数比放到同一W_(barπ−1)。共终Gaussian ray同时保Q≡9 mod16和避开任意有限S的Q≡1条件；下一缺口是比较其混合旧扭点的加权迹乘积与两个固定marked导数读数，或直接在每个该ray找原角非identity。特征零转移可以有1/α，不能逐项冒称在p|N整。
+
+
+## 原219的单一旧对数单位
+
+R139已逐原section证明P219/P3δ=κΘR及Sω=κΣr_A dlog L(Z−A)，保真正的3旧packet和reference权。其原norm族∞端也是1；R=r·[1+i]^*r的whole-function coboundary解释固定非挠single-leg单位的相消。r_A是代数residue而非整数幂，不能对这些线性权直接作普通乘法Weil符号；完整原角的相应互反仍须保权。
+
+私957/R355的canonical C_Q⁸=Z_Q及原lift half已接读归先。待证的正纤维比较精确为Π_Q^+/C_Q∈μ8，不能从已核五例推广。

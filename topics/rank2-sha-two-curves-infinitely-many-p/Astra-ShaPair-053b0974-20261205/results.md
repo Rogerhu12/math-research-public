@@ -174,3 +174,6 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 
 
 - [R138 原角与同一Fr−1除法函数](results/R138-the-original-angular-trace-and-the-frobenius-minus-one-division-function.md)：真U_ar特征零有理插值及全部study位原迹；共终ray上的α核=E(F_Q)、同Wα的原mixed trace与原marked导数比。保偶核、相位及p|N的限制；水平非零仍未证明。
+
+
+- [R139 原219 section的旧73两轨](results/R139-the-original-219-section-on-the-two-old-isogeny-orbits.md)：完整度3 multiplicity给P/P3δ=κΘR、κ²=−4/δ，单一旧L及精确residue的对数微分恢复原source。真实分离辅助trace保八值和old3；规范norm∞端1、single-leg非挠单位被[1+i] coboundary抵消。root/global exact算术全过，未宣称水平非零。
