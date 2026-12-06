@@ -1,0 +1,43 @@
+{
+  "plan_path": "parameters/contact_H080_soft_sync_actual_90_hand_and_surface_peaks_in_a_larger_material_space_4f20805d.json",
+  "accepted_19": [
+    "results/contact_H080_soft_sync_206_accepted_first_return_prefix_4f20805d.json",
+    "6b0c6cb70b13bea6e10c240ae41d0bdc03ef67a2241c62eba9b9d43b730bb0f3"
+  ],
+  "complete_path": [
+    "results/runs/47630955029/extension-1-publish-two-signed-grip-path-counts-loads-and-returns-from-256/output/H080_soft_sync_signed_path.json",
+    "ad13f625b7c40acbedaa08047d59a33425cfcb87b20e90022b841586f8249280"
+  ],
+  "full_archive": {
+    "archive_id": 15976468939,
+    "archive_name": "q151-extension-47615121425-1-contact-H080-soft-sync-from-232-measured-fields-to-first-return",
+    "archive_bytes": 11202717,
+    "archive_sha256": "f0804ca2186991cb168a063ecad7db381b29fc918dbb6b738c1cb6775a79204a",
+    "run_id": 47615121425,
+    "source_commit": "36f9c3625126a901552da587bc98bfba64c6f2a0"
+  },
+  "whole_cycle_csv": [
+    "results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/output/H080_soft_sync_145_actual_held_controls.csv",
+    "0e2a21c19aa5a153b5c4ebac30f7b1ffbc6d5c4c219aa8f4f142a6464a8b432e"
+  ],
+  "endpoint": "path_objects/483ba0357a0445b5b51a15df7fae411260e766c99a722a7d5b2f0d9d6b643bb5.npz",
+  "gradient": "6bc504eb53b0f5ef0fcc70b4aae7d229caf2d50e6b1397866260eb14db6f4e9e",
+  "operator": "e6b4d9d6eb91c16629cc3890e6a86777e310075de8ce2107d6ce92b8a3bfe253",
+  "source_step": "269e242c277fe9722738e945a55c5f6388fe8d0320a8207f9f72e85e2e5b8544",
+  "angle_registration": "e876fc0f3e0b2f92b66602dbe8807b142e4d804898a33ec2b7c67c5424552642",
+  "grip_registration": "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+  "grip_resume": "bfb4f36bce0676c6945c9fb1c3f99634f0d7fbe98868b08a7f4e1ff6983b099a",
+  "operators": {
+    "scripts/contact_H040_fixed_sync_return105_two_actual_pressure_windows_4f20805d.py": "34dbf7a906ecfe7405fe18a51c6919e0472b9af312ddcbf9c2c8b027680e70f8",
+    "scripts/contact_H080_soft_sync_actual70_to90_step2p5_4f20805d.py": "71c0a6b83f1aa9e4fa6f96206d8fa5fb0d33cddf6955982c673d883825d658fc",
+    "scripts/contact_H080_sync_return310_M24_pressure36_4f20805d.py": "20103470ed38ca9e830c835e7a7352ac561071744903beba8d424ad0e89e9159",
+    "scripts/contact_H080_fixed_free50_phase_K36_equilibrium_4f20805d.py": "9532fb9b221582e6a1fad53532dfddb5aaad52dd2b06e7156cd53f6fcd0cd31c",
+    "scripts/contact_footprint_source_work_4f20805d.py": "f0dc9343abc18cae11d3fabafc71473f196d2015bfd7fb58f3ea0516cbeba918",
+    "scripts/contact_H040_strain_peak_material_windows_4f20805d.py": "c1ded65f5cfba3b6f9b5711f0cc39a274ad3abb16de72e0d963072e49b9c422b",
+    "scripts/contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+    "scripts/contact_material_phase_on_pressure_footprints_4f20805d.py": "f2de63bcf5509350f95e25f211dcaee7c44e7f6c441da32da348a106f6268622",
+    "scripts/contact_parent_stream_rule_4f20805d.py": "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e",
+    "scripts/contact_H040_soft_free270_three_measured_peaks_next_displacement_space_4f20805d.py": "343c58985ea2511c843e3e77e2fe8f77e38931a83f8726e261b44f8573de647d"
+  },
+  "registration_scope": "One measured 90-degree equilibrium on the compliant synchronous H080 held history."
+}
