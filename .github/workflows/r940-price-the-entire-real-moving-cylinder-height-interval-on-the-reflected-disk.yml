@@ -1,0 +1,59 @@
+name: R940 certify full cylinder height at the moving eccentric equator
+on:
+  push:
+    paths: ['.github/workflows/r940-price-the-entire-real-moving-cylinder-height-interval-on-the-reflected-disk.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  double:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Restore the pinned full-coordinate and normal boxes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/0ba9de34163cecf7fa1416f334a6ad02b3e97a2d/topics/visible-flex-new-mechanism/scripts/r940_certify_actual_vertical_width_at_the_moving_equator_with_all_hard_ball_and_diameter_constraints_throughout_the_whole_solid_height_interval.py' -o double.py
+          test "$(git hash-object double.py)" = 3e187f46fc4f98ad8c10d118eb694a89060b933d
+          mkdir -p input/0
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15991400047/zip > part.zip
+          echo 'c903ae38efea1059b11e3daa8c12e77c36474a77e9da41711264140e4dc011e8  part.zip' | sha256sum -c -
+          unzip -j part.zip '*source.npz' -d input/0
+          mkdir -p input/1
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15990981773/zip > part.zip
+          echo '67c7cf32c4806b7ac39023e8f912ab7a9b76672f7d427ceb00dc22504510be33  part.zip' | sha256sum -c -
+          unzip -j part.zip '*source.npz' -d input/1
+          mkdir -p input/2
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15990838105/zip > part.zip
+          echo '2209f3457cfc726c1e9552afc8cb215e0663bba202355948947bc45bcddf02d2  part.zip' | sha256sum -c -
+          unzip -j part.zip '*source.npz' -d input/2
+          mkdir -p input/3
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15990747597/zip > part.zip
+          echo '7506e9e51a8c95f5921d988e6d8e1e1780d92a8bbe9093907bed9aa005b3d049  part.zip' | sha256sum -c -
+          unzip -j part.zip '*source.npz' -d input/3
+          mkdir -p input/4
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15990707818/zip > part.zip
+          echo 'c19990e42f46e5e6fd98cd8e907e57471ac855e8b57cac8ea569143b0f963a8b  part.zip' | sha256sum -c -
+          unzip -j part.zip '*source.npz' -d input/4
+          mkdir -p input/5
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15990672499/zip > part.zip
+          echo '7cbd05724cfed254462b2afbb282ef782f015e74e24b19acd0585cc318184923  part.zip' | sha256sum -c -
+          unzip -j part.zip '*source.npz' -d input/5
+          mkdir -p input/6
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15990399545/zip > part.zip
+          echo 'd6bbbb8d5b5051906d9feb6fce360efe247f957bb76dc837b90426140ece81a4  part.zip' | sha256sum -c -
+          unzip -j part.zip '*source.npz' -d input/6
+          mkdir -p input/7
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15990394496/zip > part.zip
+          echo 'ed8618c1f52aee7aa74a5e1ebb85e3a2b4d4a320955f83f72a70745ad33ffe35  part.zip' | sha256sum -c -
+          unzip -j part.zip '*source.npz' -d input/7
+          python -m pip install --only-binary=:all: numpy python-flint
+      - name: Price the whole diameter and all signed ball pairs by exact integer enclosures
+        run: python -u double.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-cylinder-height-windows
+          path: result/
+          retention-days: 28
