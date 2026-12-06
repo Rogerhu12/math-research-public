@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1191（已证明）**　[四个真实来源的权一Mehler转换与CM权方向](results/R1191-the-four-real-sources-mehler-transform-and-two-cm-weight-directions.md)。原两源Hadamard乘积精确转为固定二元权一theta；两有序谐权在原CM标记一边恒零、一边恢复原主源。两普通Hida方向及双p轴给同一原Mellin导数的精确非零标量比较，实际差切向作为模形式非经典且非零。
+
 - **R1190（已证明）**　[原中央分子的固定层全纯形式与普通全深log-theta](results/R1190-genuine-fixed-level-modular-inputs-at-both-central-primes.md)。惰p原h_(p+1)/p精确为固定CM点评价的全纯C_p，含Fermat商与全部低阶修正；split p原G′_p(0)精确等于同标记的log-theta评价，Katz一致q展开与整点评价连续性已付。
 
 - **R1189（已证明）**　[原双log的固定整数Brandt源与多非零斜率](results/R1189-the-fixed-integral-brandt-source-and-many-original-nonzero-slopes.md)。固定整数Brandt向量给PP#=c_EQAA#及M_f²=c_EQM²；Fouvry同p双q的真cell均o(p)，故完整原群环模p本原。真实二阶矩给同一pair至少≫p³Q⁻¹⁻ε个非零完整Galois方向。

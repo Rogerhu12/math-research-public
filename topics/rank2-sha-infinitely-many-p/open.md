@@ -206,3 +206,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1190 后的原门
 
 [原中央分子的固定层全纯形式与普通全深log-theta](results/R1190-genuine-fixed-level-modular-inputs-at-both-central-primes.md) 已登记。现在两种研究素数都落在真实固定层、同一标记上的明确模形式评价。需在无穷惰p证明C_p的该CM值非零，或在无穷split p证明原全精度log-theta的该点评价非零；形式非零、全局q展开非零和不存在有限unit函数表达均不能替代单点门。
+
+
+## R1191 后的原门
+
+[四个真实来源的权一Mehler转换与CM权方向](results/R1191-the-four-real-sources-mehler-transform-and-two-cm-weight-directions.md) 已登记。固定有限族E17/E44217的主门现在可读成正密度射线分裂p上一个指定CM点评价的非零。此差切向具有无穷多个Qbar线性独立Fourier系数，仍可能在该点消失；需要单标记非零而非全局向量非零或错误有限阶Kronecker类型。

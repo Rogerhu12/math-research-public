@@ -162,3 +162,6 @@
 
 
 2026-12-06（Asia/Taipei；2026-12-06 00:51:19 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1190 惰p原h_(p+1)/p精确为固定CM点评价的全纯C_p，含Fermat商与全部低阶修正；split p原G′_p(0)精确等于同标记的log-theta评价，Katz一致q展开与整点评价连续性已付。 根代理已核热变换136因子、hol_Q全部修正、固定代数period单位、Katz1977 §1.2 p244及Guerzhoy–Mertens–Rolen Cor2.4/Prop3.2，未在本地运行数学计算。 主目标仍未完成，继续原指定门。
+
+
+2026-12-06（Asia/Taipei；2026-12-06 00:55:53 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1191 原两源Hadamard乘积精确转为固定二元权一theta；两有序谐权在原CM标记一边恒零、一边恢复原主源。两普通Hida方向及双p轴给同一原Mellin导数的精确非零标量比较，实际差切向作为模形式非经典且非零。 根代理逐式核Hermite与Poisson常数、两谐方向、有限ray DFT、Igusa同period、Vp=barπ⁻¹和实际p轴，并将全局代理的ShaPair逐文缺口审计并入GAPS。 主目标仍未完成，继续原指定门。
