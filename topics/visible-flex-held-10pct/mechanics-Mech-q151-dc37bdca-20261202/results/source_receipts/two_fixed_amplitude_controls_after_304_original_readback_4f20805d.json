@@ -1,0 +1,157 @@
+{
+  "schema": "q151-two-fixed-amplitude-controls-original-readback-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "readback_run": 47712100813,
+  "readback_source_commit": "f0d5325006c4ebec3f180367a1d752b131e60817",
+  "required_primary_quantities": [
+    "total_J",
+    "membrane_J",
+    "bending_J",
+    "quadrature_mid_abs",
+    "quadrature_exterior_abs",
+    "quadrature_interior_abs"
+  ],
+  "stationarity_limit": 0.00002,
+  "adjacent_relative_limit": 0.02,
+  "controls": [
+    {
+      "body": "H010",
+      "degree": 60,
+      "index": 3,
+      "C_mm": 7.8552444302052855,
+      "source_pass": true,
+      "source_max_relative": 0.00043397237297315103,
+      "space_pass": true,
+      "space_max_relative": 0.00004064975987823321,
+      "physical_spaces": [
+        3009,
+        3045
+      ],
+      "projected_source_stationarity": {
+        "G3": 0.000019530892354285138,
+        "G5": 0.00001953088412871299
+      },
+      "actual_field": {
+        "member": "correction/68bc938e1bb9957253092c011fc683485a98a5bb67b1b588f32ea68253efc718.npz",
+        "x_sha256": "68bc938e1bb9957253092c011fc683485a98a5bb67b1b588f32ea68253efc718",
+        "g_sha256": "ea230a76287c42555a669fe382e52b1b1f0bb82b57967dbbc7b0284d53edf441",
+        "sha256": "0b915ffd34fd174819486cd202f3c9182bb94cfed8471cfb5cd0a159652a01d3",
+        "iteration": 0
+      },
+      "fine_field": {
+        "member": "correction/5c8a019ab9cf2403000f3f3eb8c81629b7dd19f62478f9ed37d9f784be257a07.npz",
+        "x_sha256": "5c8a019ab9cf2403000f3f3eb8c81629b7dd19f62478f9ed37d9f784be257a07",
+        "g_sha256": "b289ac7789c381cc6431d8932c56c50a1fba17be316e979c6cf52ff90c26bfb8",
+        "sha256": "4f23886ed33ae4eb695c1fdf4f3f1bb00dc2c260d268367ed22f23d723da0d3c",
+        "iteration": 81
+      },
+      "correction_steps": 0,
+      "fine_G5": {
+        "total_J": 0.0005347211412849436,
+        "membrane_J": 0.000004251797404861646,
+        "bending_J": 0.000530469343880082,
+        "quadrature_mid_abs": 0.00022587396509548267,
+        "quadrature_exterior_abs": 0.0013462242807970731,
+        "quadrature_interior_abs": 0.0013059085001712201
+      },
+      "near_zero_S": {
+        "first": 5.329070518200751e-15,
+        "second": 6.217248937900877e-15,
+        "abs_difference": 8.881784197001252e-16,
+        "relative_to_second": 0.14285714285714285,
+        "passes_2pct": false,
+        "zero_denominator": false
+      },
+      "source_records": [
+        {
+          "ref": "a429ecb7c19f309e908cc52c945af3df85af3db6",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47712100813/extension-1-publish-H010-fixed60-actual-projected-third-3009-field-and-response/output/actual_projected_middle_material_response.json",
+          "bytes": 20206,
+          "sha256": "bf3030888090e6a9709138a6b0838f968ed2f8e43984d9b960c18bc4aaf32371"
+        },
+        {
+          "ref": "a429ecb7c19f309e908cc52c945af3df85af3db6",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47712100813/extension-1-publish-H010-fixed60-actual-projected-third-3009-field-and-response/output/fields/i03/material_midpoint_responses.json",
+          "bytes": 16166,
+          "sha256": "ff6bdd7c1430e1e7ad194b5eb4b565cd92bc59a70c3050cb562551d9f72a9548"
+        }
+      ]
+    },
+    {
+      "body": "H080",
+      "h_mm": 0.8,
+      "degree": 90,
+      "control_index": 0,
+      "C_mm": 8.977422205948898,
+      "accepted_additional_control": 21,
+      "primary_quantities": [
+        "total_J",
+        "membrane_J",
+        "bending_J",
+        "quadrature_mid_abs",
+        "quadrature_exterior_abs",
+        "quadrature_interior_abs"
+      ],
+      "all_six_source_and_both_space_comparisons_pass": true,
+      "source_max_relative": 0.0006015685661531522,
+      "space_max_relative": 0.0000251354449823331,
+      "space_argmax": "quadrature_mid_abs:G3",
+      "original_fine_x": "7a2c19926a0052356df942d5e7b7b4da61df022f1fd97079f978f8aafd73aee1",
+      "projected_x": "3c2e8a0fe5bfb6994a822855ccc8ae84b65d6dad2b13319545c2920a17037ffe",
+      "original_fine_r": {
+        "G3": {
+          "completed": 328,
+          "qualified": true,
+          "projected_inf": 0.000006893793093682588,
+          "x": "7a2c19926a0052356df942d5e7b7b4da61df022f1fd97079f978f8aafd73aee1",
+          "g": "e402edf30eedc2b2e7d603eeb0011d93e30bb32151223db66309d6d9a3337a83"
+        },
+        "G5": {
+          "completed": 556,
+          "qualified": true,
+          "projected_inf": 0.000006895911286632463,
+          "x": "7a2c19926a0052356df942d5e7b7b4da61df022f1fd97079f978f8aafd73aee1",
+          "g": "d93fa1d4e1e659218b608882219ba9e9eac725c401440434bcae5f59496bc17e"
+        }
+      },
+      "projected_r": {
+        "G3": 0.0000068971069743754835,
+        "G5": 0.000006899225152803863
+      },
+      "fine_G5": {
+        "total_J": 0.3648189256044867,
+        "membrane_J": 0.012491759977635644,
+        "bending_J": 0.35232716562685107,
+        "quadrature_mid_abs": 0.002222790537673726,
+        "quadrature_exterior_abs": 0.012930049140259536,
+        "quadrature_interior_abs": 0.013473912547602818
+      },
+      "auxiliary_S": {
+        "first": 2.981099716895066e-16,
+        "second": 5.681101191582822e-16,
+        "abs_difference": 2.7000014746877563e-16,
+        "relative_to_second": 0.47526023276756735,
+        "passes_2pct": false,
+        "zero_denominator": false
+      },
+      "projected_source_documents": [
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47712100813/extension-1-publish-H080-fixed90-actual-projected-full-3009-field-and-response/output/actual_projected_middle_material_response.json",
+          "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+          "bytes": 20138,
+          "sha256": "a6bdabcb85879fbb62dfb8a54d985dc86f61183ca734582204404d8405ddf78b"
+        },
+        {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47712100813/extension-1-publish-H080-fixed90-actual-projected-full-3009-field-and-response/output/fields/i00/material_midpoint_responses.json",
+          "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+          "bytes": 16072,
+          "sha256": "0c61c9ae870d5fb0773f706fc29c8bd5a209939f058358a865db14f48afbb87c"
+        }
+      ]
+    }
+  ],
+  "cumulative_additional_controls": 21,
+  "cumulative_additional_primary_quantities": 126,
+  "held_chronological_controls": 595,
+  "numerical_scope": "Complete material integration and adjacent 3009/3045 spaces at these two controls; no additional equilibrium or whole-path acceptance is inferred."
+}

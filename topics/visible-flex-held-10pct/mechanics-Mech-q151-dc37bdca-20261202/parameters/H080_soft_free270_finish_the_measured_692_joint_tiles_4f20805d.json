@@ -1,0 +1,37 @@
+{
+  "thickness_mm": 0.8,
+  "published_recovery": [
+    "results/runs/47712100813/extension-1-read-completed-302-303-contact-and-a60-original-numerical-documents/output/H080_soft_free270/actual_soft_free_270_curvature_field_and_remaining_sources.json",
+    "6eefd9a35e45d40f5ae62f43617aa0c5839f7d0acad477201195b1f45395b7d7"
+  ],
+  "reader": [
+    "scripts/read_H080_soft_free270_actual_3023_curvature_field_and_material_cursors_4f20805d.py",
+    "d4d99f21d4cbe7016a23eecc7ccea27e457ec212ce2d60648aff16caf53be5e4"
+  ],
+  "reader_plan": [
+    "parameters/read_H080_soft_free270_actual_3023_curvature_field_and_material_cursors_4f20805d.json",
+    "504be92d839949ea5b81c1a07008943c628b0d75e88b872d05a44c568449c7be"
+  ],
+  "archive": {
+    "archive_id": 16011986385,
+    "archive_name": "q151-extension-47679276088-1-H080-soft-free270-six-actual-surface-curvature-directions",
+    "archive_bytes": 399093,
+    "archive_sha256": "70f8028d95a2b85ef104e38029c285e5453d7ef090ffa0908bc5a68344cfa8e8",
+    "run_id": 47679276088,
+    "job_id": 146176328875,
+    "source_commit": "bd6a67aac107e47c44a49afb82fae3656e6fe849"
+  },
+  "producer": [
+    "scripts/contact_H080_soft_free270_curvature_at_two_measured_surface_extrema_4f20805d.py",
+    "aa27491419036ac108b9ab7aa0d1d89502f4e8a5003a3ca54f056ae283657657"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_soft_free270_curvature_at_two_measured_surface_extrema_4f20805d.json",
+    "9913ee9648560d7f6d0c61ad764cd5219cae8e24de03433aba053630f93fb3f4"
+  ],
+  "expected_x": "c1fc147d3060501638962e2ed9406955dec2a21e3f8949c27c232d4754698a45",
+  "expected_endpoint": "24d0fcf26e6196019a966759e1c9c7fe5f4f3eb15d64410661e749b1cde1c577",
+  "expected_material_gradient": "a099ea99ca8664446ef04f11259ce1347b93b3a92684653f2268a02d4cc6be0f",
+  "active_tiles": "peak_field/joint_trials_c1fc147d3060501638962e2ed9406955dec2a21e3f8949c27c232d4754698a45/actual_tiles.npz",
+  "active_candidates": "peak_field/joint_trials_c1fc147d3060501638962e2ed9406955dec2a21e3f8949c27c232d4754698a45/candidates.npz"
+}

@@ -1,0 +1,90 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "new_equilibria": 0,
+  "new_source_integrations": 0,
+  "cases": {
+    "a90_M15": {
+      "archive": {
+        "run_id": 47712100813,
+        "job_id": 146279983184,
+        "source_commit": "f0d5325006c4ebec3f180367a1d752b131e60817",
+        "archive_id": 16014540876,
+        "archive_name": "q151-extension-47712100813-1-read-a90-M15-actual-independent-well-and-saddle-and-signed-net-barrier",
+        "archive_bytes": 37897,
+        "archive_sha256": "d888a38f0fd8b4d386a6cc74d7dd7891faab0b2e14c2c50d64a987caba7b7461"
+      },
+      "producer_entry": [
+        "scripts/read_a90_M15_independent_connected_branches_and_their_measured_local_energy_scales_4f20805d.py",
+        "2d83d8d9f227d71f03a07a9c3e17b75e9eeec32c3c1b429d6408c35c82f641c9"
+      ],
+      "producer_request": [
+        "parameters/read_a90_M15_independent_connected_branches_and_their_measured_local_energy_scales_4f20805d.json",
+        "c95a9267343c6d5a458a1aa6c6a17cf286e5beac52bf6fbaf026953b9cca3013"
+      ],
+      "producer_job": {
+        "name": "read-a90-M15-actual-independent-well-and-saddle-and-signed-net-barrier",
+        "script": "read_a90_M15_independent_connected_branches_and_their_measured_local_energy_scales_4f20805d.py",
+        "args": [
+          "--out",
+          "{out}",
+          "--grid-dir",
+          "{grid}",
+          "--request",
+          "parameters/read_a90_M15_independent_connected_branches_and_their_measured_local_energy_scales_4f20805d.json",
+          "--request-sha",
+          "c95a9267343c6d5a458a1aa6c6a17cf286e5beac52bf6fbaf026953b9cca3013"
+        ]
+      },
+      "required": [
+        "actual_M15_roles_and_net_barrier.json",
+        "minimum/actual_independent_branch.json",
+        "saddle/actual_independent_branch.json"
+      ],
+      "optional": []
+    },
+    "a60_saddle": {
+      "archive": {
+        "run_id": 47707167941,
+        "job_id": 146264319530,
+        "source_commit": "c4482fd825f6f7bbc1c88e431dedfb2260da4f49",
+        "archive_id": 16013864773,
+        "archive_name": "q151-extension-47707167941-1-a60-M11-direct-chord-work-and-relaxed-coupling-at-the-measured-saddle",
+        "archive_bytes": 14106047,
+        "archive_sha256": "77f6981f2d75c810b853fa3218c5e7d9c67bd0e2f9150b0dd1c78b0ce5637c8c"
+      },
+      "producer_entry": [
+        "scripts/fold_a60_M11_original_chord_direct_work_at_its_measured_affine_fields_4f20805d.py",
+        "ca711393bca0a0e2ec0df92f6e1e55dc9b1463fbd8b5c101f32af7715a7066ff"
+      ],
+      "producer_request": [
+        "parameters/fold_a60_M11_direct_chord_work_and_relaxed_coupling_at_the_measured_saddle_4f20805d.json",
+        "6f6d07a4ad49e74b3178ab604d84d6effc5db9654cfa7b04719b8b4168775cb8"
+      ],
+      "producer_job": {
+        "name": "a60-M11-direct-chord-work-and-relaxed-coupling-at-the-measured-saddle",
+        "script": "fold_a60_M11_original_chord_direct_work_at_its_measured_affine_fields_4f20805d.py",
+        "args": [
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--request",
+          "parameters/fold_a60_M11_direct_chord_work_and_relaxed_coupling_at_the_measured_saddle_4f20805d.json",
+          "--request-sha",
+          "6f6d07a4ad49e74b3178ab604d84d6effc5db9654cfa7b04719b8b4168775cb8",
+          "--minutes",
+          "265"
+        ]
+      },
+      "required": [
+        "measured_original_chord_at_M11_affine_field.json"
+      ],
+      "optional": [
+        "identity.json",
+        "incomplete.json"
+      ]
+    }
+  }
+}

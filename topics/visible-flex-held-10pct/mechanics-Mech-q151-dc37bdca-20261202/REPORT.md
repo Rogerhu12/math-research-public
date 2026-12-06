@@ -615,6 +615,8 @@ M9四个非零角均已实测折点两侧，60°固定原弦。45°、90°的M11
 
 0.4 mm／45°满幅的3009场双源余力均低于8.723×10⁻⁶。三能三面的最大源差.147972%、3009→3045最大空间差.006219%。[两实场逐量比较](results/runs/47710016076/extension-1-publish-H040-45-full-original-3009-material-summary-and-response/output/actual_projected_middle_material_response.json)
 
+0.1 mm／60°第3控制（C=7.8552444302 mm）及0.8 mm／90°满幅各自3009场均完成G3／G5积分并驻定，六主量最大源差.0433972%／.0601569%，3009→3045最大空间差.00406498%／.00251354%，均过2%。两原3045场第81／5步直接沿用；近零S分别保留8.88×10⁻¹⁶／2.70×10⁻¹⁶ mm的空间绝差。[原场身份、三能三面与全部比较来源](results/source_receipts/two_fixed_amplitude_controls_after_304_original_readback_4f20805d.json)
+
 **六种试件的完整减幅路径。** 每个试件的五条25点曲线均接至各自的双源零端。下图给出完整曲线，指定控制的细化值和误差见[定幅端点及半幅窗](notes/held_and_free_shell_measurement_tables_4f20805d.md#定幅端点及半幅窗)。
 
 ![H150、0.1 mm五个方位从满幅至零幅的总能、膜能和弯能](results/runs/47335548487/extension-1-H150-h010-draw-five-joined-125-control-energy-paths/output/H150_h010_L2_125_actual_zero_connections_4f20805d.png)
@@ -625,7 +627,7 @@ M9四个非零角均已实测折点两侧，60°固定原弦。45°、90°的M11
 
 ![H150、0.8 mm五个方位从满幅至零幅的总能、膜能和弯能](results/runs/47335548487/extension-1-H150-h080-draw-five-joined-125-control-energy-paths/output/H150_h080_L2_125_actual_zero_connections_4f20805d.png)
 
-**H150、.6 mm。** 0°减幅升能，30°半幅谷.03414315 J，45°、60°、90°减幅降能，共同零端.04388293 J。45°固定双零面三能四峰的F15→F5差最大.4914%，放开方位有8.75737 N下降反力；固定方位的幅刚度+1.00845 N/mm，极小位置与零幅的微差仍未分辨。30°满幅及谷邻、45°和60°满幅的三能三面均已通过相应两级比较。本轮19个定幅控制共114个主量通过相邻空间比较。[逐量原值、原超差与最新比较](notes/held_and_free_shell_measurement_tables_4f20805d.md#固定瓣幅新增实际空间比较)
+**H150、.6 mm。** 0°减幅升能，30°半幅谷.03414315 J，45°、60°、90°减幅降能，共同零端.04388293 J。45°固定双零面三能四峰的F15→F5差最大.4914%，放开方位有8.75737 N下降反力；固定方位的幅刚度+1.00845 N/mm，极小位置与零幅的微差仍未分辨。30°满幅及谷邻、45°和60°满幅的三能三面均已通过相应两级比较。本轮21个定幅控制共126个主量通过相邻空间比较。[逐量原值、原超差与最新比较](notes/held_and_free_shell_measurement_tables_4f20805d.md#固定瓣幅新增实际空间比较)
 
 ![原48环H150、0.6 mm的五条定幅总能、膜能与弯能曲线，含十个实测接合处](figures/H060_L2_five_fixed_paths_with_actual_connections_4f20805d.png)
 

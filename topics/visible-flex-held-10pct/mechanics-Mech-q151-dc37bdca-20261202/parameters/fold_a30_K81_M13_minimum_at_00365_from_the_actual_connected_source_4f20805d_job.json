@@ -1,0 +1,18 @@
+{
+  "name": "a30-K81-M13-minimum-from-224-G3-blocks-at-second-section",
+  "script": "fold_a30_K81_M13_connected_role_from_its_measured_negative_section_and_archived_material_sources_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a30_K81_M13_minimum_at_00365_from_the_actual_connected_source_4f20805d.json",
+    "--request-sha",
+    "5148e7c5d75ecd5522246cd413669a7d66b30bbde255c41bc14edfffda51f0c2",
+    "--minutes",
+    "265"
+  ]
+}

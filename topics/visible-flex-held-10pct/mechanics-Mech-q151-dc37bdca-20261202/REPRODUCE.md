@@ -325,3 +325,8 @@ node scripts/receive_sixteen_grip_load_bounds_with_actual_595_controls_4f20805d.
 本批稳定脚本、参数及SHA逐件列于[第304批来源](results/source_receipts/public_batch_304_launch_sources_4f20805d.json)。`publish_actual_contact_and_fold_numerical_documents_from_completed_302_and_303_runs_4f20805d.py`依登记官方ZIP逐个临时读取，只原样输出每份小于100000字节的完整数值JSON，并记录长度与SHA；没有新平衡或源积分。0.4 mm／45°已发布两科学原文为19976／16065字节，SHA分别`9de23018dd323d92a14129e5c5fef2c1a43560a5cdd3f6cec8235dbeb8119efe`／`8c58e35859b8d505375a97da00e654556e9f36dfdf033609cc3c2053a1479f9b`，固定提交`e6e6398340449289cf0f4240ba36d2a2f15f261c`。
 
 .1 mm／60°与.8 mm／90°共用原投影材料读者；前者先核续算执行计划，再核其原物理投影计划，其他约束和来源判定不变。30°井鞍与90°两M15支分别核各自完整材料源及真实共同前驱，只有两支都符合原驻定与局部精度条件时才给净垒。0.2 mm固定自由90°复用已完成候选，续另一实际候选后才选；同步270°的两个5°邻点从同一已受632方向母场的原两指、五梯度及约束恢复，265°明确记局部卸载。仅收两源与面峰的原验收量，不新增全谱门槛。
+
+
+### 第305批：保存积分的接续与完整原文回读
+
+入口仍为 `parameters/extension_jobs_4f20805d.json`；本批每个case名先按原workflow的80字符限制核验。每项独立参数JSON及原脚本哈希见[305来源](results/source_receipts/public_batch_305_launch_sources_4f20805d.json)。`publish_completed_M15_and_a60_saddle_original_numerical_documents_4f20805d.py`核官方档ID、字节数、SHA、原生产脚本和参数，只复制完整原JSON；M15分截面另逐个核原branch中的SHA。两270入口 `contact_soft_free270_from_retained_4096_trial_integrals_4f20805d.py`先重放已签原读者，再恢复同位移/梯度/方向及未完材料块；0.8 mm保原CPU数值分派。30°两角色用 `fold_a30_K81_M13_connected_role_from_its_measured_negative_section_and_archived_material_sources_4f20805d.py`，原6600坐标、6592固定C/S自由方向、同h=.00365 mm与同负反力母场不变。H4软同步120°恢复修正仅处理原有界115°窗口已完成的事实，不改原势、约束或验收门。

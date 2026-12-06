@@ -1,0 +1,18 @@
+{
+  "name": "a30-K81-M13-saddle-from-original-negative-M13-section-at-00365",
+  "script": "fold_a30_K81_M13_connected_role_from_its_measured_negative_section_and_archived_material_sources_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a30_K81_M13_saddle_at_00365_from_the_actual_connected_source_4f20805d.json",
+    "--request-sha",
+    "9e5728e3de2959a5b31fe4465b08e2e8266f558a693a0243b713fae4d3f9d25b",
+    "--minutes",
+    "265"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "read-completed-M15-pair-and-a60-saddle-original-numerical-documents",
+  "script": "publish_completed_M15_and_a60_saddle_original_numerical_documents_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/publish_completed_M15_and_a60_saddle_original_numerical_documents_4f20805d.json",
+    "--plan-sha256",
+    "2d1719a885ac408ca9c628e00ba7c09ca61a65b12dab82dbb14326e90362da29",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/H040_soft_free270_finish_the_measured_1687_trial_tiles_4f20805d.json",
+    "--plan-sha256",
+    "d704f4d3e3ca6690cfeec1a1f8032f4541822e1e6c5506cc815aa715097b9f00",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "12000",
+    "--minutes",
+    "270"
+  ],
+  "name": "H040-soft-free270-continue-original-scalar-trial-at-tile-531",
+  "script": "contact_soft_free270_from_retained_4096_trial_integrals_4f20805d.py"
+}

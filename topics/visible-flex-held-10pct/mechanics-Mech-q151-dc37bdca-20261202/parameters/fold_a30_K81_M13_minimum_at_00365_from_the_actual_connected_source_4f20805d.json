@@ -1,0 +1,51 @@
+{
+  "case": "K81_M13_connected_pair",
+  "role": "minimum",
+  "physical_registration": [
+    "parameters/read_a30_K81_M13_actual_connected_sections_at_the_measured_M11_pair_thickness_4f20805d.json",
+    "d5cefbf1001e5205c701eb1a0ed574e8c1af2851c908844d32262f4eadeb7935"
+  ],
+  "measured_report": [
+    "results/runs/47712100813/extension-1-read-a30-K81-M13-actual-connected-sections-at-the-measured-M11-pair-thickness/output/a30_K81_M13_actual_connected_sections_and_signed_barrier_at_00365.json",
+    "d7de69a0d4559523430729a31bcbded038f3dfd5646de7758cdfcd1ad5fb1040"
+  ],
+  "restore_operator_sha256": "ee71e99d410145b92a6a1c2512f3c668b698b3448c671e0d04bb86f305853e49",
+  "contract": "5ffe9e370f455cd57d8533494b9fb6bca4a2c7137658ce0d168e6cb4fc20e086",
+  "numerical_report": "a30_K81_M13_actual_well_and_saddle.json",
+  "common_negative": "bdc5b88562a40210eb3455b28cbb2704b79544f774f043a2d3eed2c19c7d9652",
+  "records_key": "source_records",
+  "sections": {
+    "minimum-M13-01": [
+      "results/runs/47712100813/extension-1-read-a30-K81-M13-actual-connected-sections-at-the-measured-M11-pair-thickness/output/actual_K81_M13_source_records/minimum-M13-01.json",
+      "1ca18b8beb91d640d2d5b25113794e29cdaacf0f56d9d53f6f688e5bd04adfaa"
+    ],
+    "minimum-M13-02": [
+      "results/runs/47712100813/extension-1-read-a30-K81-M13-actual-connected-sections-at-the-measured-M11-pair-thickness/output/actual_K81_M13_source_records/minimum-M13-02.json",
+      "80366053fb6acb61c97c1679671d28dba591027f6d4697e17e9f2ec7206a3fff"
+    ],
+    "same_middle_M13": [
+      "results/runs/47712100813/extension-1-read-a30-K81-M13-actual-connected-sections-at-the-measured-M11-pair-thickness/output/actual_K81_M13_source_records/same_middle_M13.json",
+      "f196f83b97402e471167cf00e7ee33bf540fa4ad0c0ab01039c56fd285f1085c"
+    ]
+  },
+  "progress": {
+    "progress": "points/minimum-M13-02/G3/progress.json",
+    "progress_sha256": "41f57a69c8177d6cc8808832541837ff03b6f1db0f6a02433151327e2156e393",
+    "state": "3970e209f9f613544622bb36e3098240f4f8363aa897195277cb5cc55a3b7000",
+    "x": "9719da256a0f707f222e2c83d499ec6a06bc1b433e635d75afd4780be7046f8e",
+    "parent": {
+      "C_mm": 7.715631020891429,
+      "incoming_h_mm": 0.00365,
+      "predicted_C_mm": 7.940066576040151,
+      "state": "points/minimum-M13-01/G5/states/0b77abc3760591ddc3c85064bd3441a8227d599741bc195934e19e486287d252.npz",
+      "state_sha256": "0b77abc3760591ddc3c85064bd3441a8227d599741bc195934e19e486287d252",
+      "x_sha256": "fb8cf107ff9f963be07a78f57b1a317c74106c2fc6ca8b5527fd42c7a7867b45"
+    },
+    "index": "points/minimum-M13-02/G3/states/blocks/full_section/index.json",
+    "index_sha256": "2ca7bc27f2bf5d0f72a67e900dd2decfa6db2718f7f0239ee981f68144b33fa8",
+    "source_contract": "701f4cce9aaa4be624d714a1baad15a0f0e9c7d8dab0307c259081cbead3e8e1",
+    "completed": 224,
+    "total": 328,
+    "phase": "full_section"
+  }
+}
