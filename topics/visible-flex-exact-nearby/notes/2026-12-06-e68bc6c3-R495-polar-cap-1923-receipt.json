@@ -1,0 +1,349 @@
+{
+  "state": "a2a728c05b5b2d4edca0413458aaf2beb98c8c0e",
+  "mode": "1923-node degree-46 balanced acceleration",
+  "eta": 0.000002490905887275272,
+  "lambdaMetric": 0,
+  "polarTrace": {
+    "degree": 46,
+    "eta": 0.000002490905887275272,
+    "lambdaMetric": 0,
+    "ends": [
+      {
+        "degree": 46,
+        "physicalMeanEnclosure": [
+          2.2118744163458324,
+          2.21187441634585
+        ],
+        "weightedUpper": 8.316910045481616e-7,
+        "rawCos3": 1.3722207929336592e-7,
+        "weightedTail": 2.8756636027119876e-77,
+        "commonFixedPointError": 1e-110
+      },
+      {
+        "degree": 46,
+        "physicalMeanEnclosure": [
+          2.211874416345833,
+          2.2118744163458506
+        ],
+        "weightedUpper": 1.7637677204284698e-8,
+        "rawCos3": 2.9100712755574325e-9,
+        "weightedTail": 1.5344510688088643e-78,
+        "commonFixedPointError": 1e-110
+      }
+    ]
+  },
+  "sides": [
+    {
+      "entireAssumingAbsFAtMostOneOver600": {
+        "panels": 291,
+        "subdivisions": 1824,
+        "firstPanel": 0,
+        "lastPanel": 290,
+        "initialZUpper": 0.005735823871183602,
+        "maxZUpper": 2.612843959534155,
+        "minPositiveF": 0.2860419208265307,
+        "integralUpper": 1.2516169025845065,
+        "minRiccatiMargin": 0.0027571312384956593,
+        "observedIntervals": {
+          "W": [
+            0.631630241665926,
+            4.423394049076569
+          ],
+          "negativeBtt": [
+            0.3882861137380137,
+            2.9277873039255606
+          ],
+          "conormal": [
+            0.20862626151022004,
+            1.3841574066586948
+          ],
+          "K": [
+            -0.08075111241484742,
+            1.0005880846894564
+          ],
+          "F": [
+            -0.8767725809986844,
+            0.9221671460123164
+          ]
+        },
+        "sample": [
+          {
+            "i": 0,
+            "zUpper": 0.0058615501166178335
+          },
+          {
+            "i": 64,
+            "zUpper": 0.028176138530505834
+          },
+          {
+            "i": 128,
+            "zUpper": 1.0359036388327316
+          },
+          {
+            "i": 192,
+            "zUpper": 2.4789421735718444
+          },
+          {
+            "i": 256,
+            "zUpper": 2.4997361765518886
+          },
+          {
+            "i": 290,
+            "zUpper": 2.612843959534155
+          }
+        ]
+      },
+      "remainderOutsideCollarWithoutResidualAssumption": {
+        "panels": 134,
+        "subdivisions": 1608,
+        "firstPanel": 0,
+        "lastPanel": 133,
+        "initialZUpper": 0.005735823871183602,
+        "maxZUpper": 4.738407043559534,
+        "minPositiveF": 0.2521488839604452,
+        "integralUpper": 1.3777355565600446,
+        "minRiccatiMargin": 0.0027571307937643472,
+        "observedIntervals": {
+          "W": [
+            0.631630241665926,
+            4.423394049076569
+          ],
+          "negativeBtt": [
+            0.3882861137380137,
+            2.9277873039255606
+          ],
+          "conormal": [
+            0.20862626151022004,
+            1.3841574066586948
+          ],
+          "K": [
+            -0.08075111241484742,
+            1.0005880846894564
+          ],
+          "F": [
+            -0.8767725809986844,
+            0.9221671460123164
+          ]
+        },
+        "sample": [
+          {
+            "i": 0,
+            "zUpper": 0.005863563422136933
+          },
+          {
+            "i": 64,
+            "zUpper": 0.03093451108490412
+          },
+          {
+            "i": 128,
+            "zUpper": 2.1886587397450956
+          },
+          {
+            "i": 133,
+            "zUpper": 4.738407043559534
+          }
+        ]
+      },
+      "polarDetLower": 3.944285440660133,
+      "truncatedAtPhysicalTau": 4.433263002756499
+    },
+    {
+      "entireAssumingAbsFAtMostOneOver600": {
+        "panels": 1020,
+        "subdivisions": 2832,
+        "firstPanel": 1921,
+        "lastPanel": 902,
+        "initialZUpper": 0.0017380823979742087,
+        "maxZUpper": 7.431152579452042,
+        "minPositiveF": 0.08135895924257112,
+        "integralUpper": 2.5088843193161563,
+        "minRiccatiMargin": 0.0028975423970820304,
+        "observedIntervals": {
+          "W": [
+            1.1245211158046917,
+            4.423779870511543
+          ],
+          "negativeBtt": [
+            0.4720735549916758,
+            1.441084384919213
+          ],
+          "conormal": [
+            0.089264976787992,
+            0.45944113876222803
+          ],
+          "K": [
+            -0.0006749948636557769,
+            2.502253399468002
+          ],
+          "F": [
+            -0.6877192367806899,
+            0.690798117513242
+          ]
+        },
+        "sample": [
+          {
+            "i": 1921,
+            "zUpper": 0.0019560228383536716
+          },
+          {
+            "i": 1920,
+            "zUpper": 0.00217614267893517
+          },
+          {
+            "i": 1856,
+            "zUpper": 0.2762644219309889
+          },
+          {
+            "i": 1792,
+            "zUpper": 1.6448192266294601
+          },
+          {
+            "i": 1728,
+            "zUpper": 1.7997329518352234
+          },
+          {
+            "i": 1664,
+            "zUpper": 1.9767033156616045
+          },
+          {
+            "i": 1600,
+            "zUpper": 2.1926889668017404
+          },
+          {
+            "i": 1536,
+            "zUpper": 2.4880050012568273
+          },
+          {
+            "i": 1472,
+            "zUpper": 2.8507203624043043
+          },
+          {
+            "i": 1408,
+            "zUpper": 3.152545565369923
+          },
+          {
+            "i": 1344,
+            "zUpper": 3.3504354388759756
+          },
+          {
+            "i": 1280,
+            "zUpper": 3.400639110541745
+          },
+          {
+            "i": 1216,
+            "zUpper": 3.5479367734395595
+          },
+          {
+            "i": 1152,
+            "zUpper": 3.8670929596061976
+          },
+          {
+            "i": 1088,
+            "zUpper": 4.341922864683067
+          },
+          {
+            "i": 1024,
+            "zUpper": 5.024443052354635
+          },
+          {
+            "i": 960,
+            "zUpper": 6.050540018753947
+          },
+          {
+            "i": 902,
+            "zUpper": 7.431152579452042
+          }
+        ]
+      },
+      "remainderOutsideCollarWithoutResidualAssumption": {
+        "panels": 591,
+        "subdivisions": 2361,
+        "firstPanel": 1921,
+        "lastPanel": 1331,
+        "initialZUpper": 0.0017380823979742087,
+        "maxZUpper": 5.49659771816821,
+        "minPositiveF": 0.14996732888568534,
+        "integralUpper": 1.8973378160324603,
+        "minRiccatiMargin": 0.0028975423592741147,
+        "observedIntervals": {
+          "W": [
+            1.1245211158046917,
+            4.423779870511543
+          ],
+          "negativeBtt": [
+            0.4720735549916758,
+            1.441084384919213
+          ],
+          "conormal": [
+            0.089264976787992,
+            0.45944113876222803
+          ],
+          "K": [
+            -0.0006749948636557769,
+            2.502253399468002
+          ],
+          "F": [
+            -0.6877192367806899,
+            0.690798117513242
+          ]
+        },
+        "sample": [
+          {
+            "i": 1921,
+            "zUpper": 0.0019567506375201865
+          },
+          {
+            "i": 1920,
+            "zUpper": 0.002177659750820517
+          },
+          {
+            "i": 1856,
+            "zUpper": 0.3041622020854358
+          },
+          {
+            "i": 1792,
+            "zUpper": 2.21586434636882
+          },
+          {
+            "i": 1728,
+            "zUpper": 2.4785985065533835
+          },
+          {
+            "i": 1664,
+            "zUpper": 2.789255598451246
+          },
+          {
+            "i": 1600,
+            "zUpper": 3.1744499195071816
+          },
+          {
+            "i": 1536,
+            "zUpper": 3.6957153706921866
+          },
+          {
+            "i": 1472,
+            "zUpper": 4.338021872599133
+          },
+          {
+            "i": 1408,
+            "zUpper": 4.910344301544128
+          },
+          {
+            "i": 1344,
+            "zUpper": 5.364089259131961
+          },
+          {
+            "i": 1331,
+            "zUpper": 5.49659771816821
+          }
+        ]
+      },
+      "polarDetLower": 1.5430212168438633,
+      "truncatedAtPhysicalTau": 6.4698923718659405
+    }
+  ],
+  "fixedAngleScale": 21,
+  "angularHalfPeriodCells": 256,
+  "endpointDefinition": "coefficient enclosures integrated from the published balanced acceleration jets",
+  "type": "outwardly rounded radial supersolution for both complete positive slices on the finite scalar domain"
+}
