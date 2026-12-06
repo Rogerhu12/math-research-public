@@ -40,3 +40,35 @@ The old marked lower bound also survives widening if \(b\le3.90\). In the direct
  -\sqrt{(R-X)^2+(3.04-y-Z_o)^2},\qquad X=.32+x .
 \]
 It increases because \(X(3.04-Z_o)>R y\) on this range (\(X>2.76,\ R<5.1,\ Z_o\le0\)). The inequality follows directly by differentiating with respect to \(R\), and also covers \(R<X\) where the second derivative term has the favorable sign. Thus the old strict lower bound \(3.12405\) holds at the same material ends. The lower extension modifies no part of either of these witnesses. None of these hard-cap statements assumes that an actual common-metric transition to the inner cap is available.
+
+## Explicit support-radius matrix and preservation of a planar opening
+
+The smoothing above has a direct formula that also fixes its regularity and curvature interpretation. Let
+\[
+ a(n)=\frac{h_K(n)-P\cdot n}{\delta},\quad
+ J(a)=\int_0^1\max(a,t)w(t)\,dt,\quad
+ \mu=\int_0^1t\,w(t)\,dt.
+\]
+The core support is \(P\cdot n+\delta J(a)\).
+For \(0<a<1\), put \(W(a)=\int_0^a w(t)\,dt\) and
+\(Q_K=\nabla^2_{S^2}h_K+h_K I\). Direct differentiation gives the exact radius matrix
+\[
+ \boxed{\;
+ \nabla^2_{S^2}h_1+h_1I
+ =r_s I+W(a)Q_K
+   +\delta\left(\int_a^1t\,w(t)\,dt\right)I
+   +\frac{w(a)}{\delta}
+      d(h_K-P\cdot n)\otimes d(h_K-P\cdot n).
+ \;}                                                       \tag{1}
+\]
+Here \(\nabla^2_{S^2}(P\cdot n)+(P\cdot n)I=0\).
+Every term after \(r_sI\) is positive semidefinite. Thus the principal radii at every changed regular point are at least \(r_s\); this is a geometric radius statement for the actual support surface, not a finite sampled Hessian test.
+
+For \(a\ge1\), \(J(a)=a\), so the old support is literally retained. For \(a\le0\), \(J(a)=\mu\), so the core is the support of the ball \(\overline B(P,\delta\mu)\). Since \(w\) is smooth and supported inside \((0,1)\), these one-variable formulas agree with all their derivatives at both endpoints. On the transition region the original \(h_K\) is \(C^2\), and (1) is strictly positive after adding \(r_s I\). The inverse Gauss map then supplies a \(C^2\) physical surface. At a nonsmooth support direction of the old planar facets the preceding upper/lower strict branch inequalities instead retain the old \(C^2\) geometry or give an open spherical patch. This avoids incorrectly deducing \(C^2\) regularity from an arbitrary parallel convex body, which alone would only ensure \(C^{1,1}\).
+
+The construction in fact contains the larger ball
+\(\overline B(P,r_s+\delta\mu)\): each integrand contains
+\(\overline B(P,t\delta)\), and their Minkowski average contains
+\(\overline B(P,\delta\mu)\). The previously used lower bound with radius \(r_s\) is therefore conservative.
+
+Removing an open disk strictly inside the preserved top planar facet does not change the convex hull of the retained hard boundary. The removed disk lies in the convex hull of the retained surrounding rim, and every other boundary point remains. Thus every support value of the filled convex body is attained or bounded by retained outer-boundary points. This also justifies using its far support to bound terminal diameter after opening the top; it is not necessary to leave an artificial filled disk in the final material surface.
