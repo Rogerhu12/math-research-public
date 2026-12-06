@@ -191,3 +191,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1187 后的原门
 
 [原秩零截面的简单flex与固定秩至少二的E44217](results/R1187-a-fixed-rank-at-least-two-curve-from-the-simple-flex.md) 已登记。新固定曲线和原E17可组成允许的有限族，但三处简单权零与可调的空间一次切向均不付ordinary weight导数。继续两rank2/两rank0真实四源的multiplicative关系，所有Taylor卷积及非单位条带必须保留。
+
+
+## R1188 后的原门
+
+[原双离散对数的固定层权一截面](results/R1188-the-original-double-logarithm-on-a-fixed-level-eisenstein-section.md) 已登记。固定层截面在原端点的非零比例趋1已付；仍须证明同一原两log加权和M(q1,q2)在无穷研究p非零，单项非零、PGL重标或无权Hecke谱均不付此门。
