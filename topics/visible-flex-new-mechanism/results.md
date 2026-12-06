@@ -1,5 +1,8 @@
 # results：最近结论与完整历史索引
 
+- [真薄平口八个独立倾动平舌，整下管和全时同一度量](results/R940-eight-independently-bent-planar-tongues-at-the-thin-eccentric-aperture-have-one-exact-metric-and-a-complete-two-sided-lower-tube.md)。下件取代原内四分圆与颈口，.4997 整管及六序硬跨余 .00906392 已证，9 帧真全口六迹可直接接新中桥。
+- [完整竖幕的平片障碍与任意共同度量下的解析首领](results/R940-the-actual-vertical-curtain-is-incompatible-with-a-periodic-intrinsic-Killing-flow-and-a-fixed-planar-circular-collar-determines-its-first-analytic-extension.md)。[负中心 Smyth 的延伸测地短路](results/R940-two-tangent-geodesic-extensions-exclude-every-near-cylindrical-negative-centre-Smyth-disk-through-its-first-natural-positive-circle.md)严格排整个近柱区，43 个其余输入的两条真实测地线都给出数值障碍。[原 Enneper 全材对相位弦门](results/R940-all-material-pairs-on-the-rotating-Enneper-disk-and-its-prescribed-negative-curvature-extensions-pass-the-closed-surface-short-chord-test.md)涵盖圆盘及已订正的三类上件。
+
 - [全新薄偏心下体的完整有限有向窗](results/R940-a-complete-thin-eccentric-hard-window-widens-the-actual-core-with-all-finite-directed-bounds.md)：47629003330全域222过/0余，D≤4.992856228、六序全相位余≥.04013042、旧材料幅≥1.499101533512；真实core口>.0394、两整rim高差>.05027。旧kernel三原端盒确认NaN，旧两行数值严证撤回；完整自由桥仍开。
 
 - [新薄下体与三类实际鞍盘的严格相位转移](results/R940-the-certified-thin-eccentric-lid-preserves-the-four-C2-saddle-disks-and-the-new-fixed-metric-goursat-disk-at-the-actual-shifted-height.md)。全Goursat盘在真实新高度仍保硬径 <4.99291043、六序余 >.04010332 及外内心高差 >.05019742。旧下体两行的整域证撤回。
