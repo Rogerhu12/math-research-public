@@ -1,0 +1,61 @@
+{
+  "schema": "sixteen_grip_load_bounds_with_actual_568_controls_4f20805d",
+  "previous_total": 539,
+  "measured_total": 568,
+  "histories": [
+    {
+      "key": "H040_soft_free",
+      "case": "0.4/compliant/free_yaw"
+    },
+    {
+      "key": "H020_fixed_sync",
+      "case": "0.2/fixed/synchronous"
+    },
+    {
+      "key": "H040_fixed_sync",
+      "case": "0.4/fixed/synchronous"
+    },
+    {
+      "key": "H060_fixed_sync",
+      "case": "0.6/fixed/synchronous"
+    }
+  ],
+  "sources": {
+    "prior": {
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_539_controls_4f20805d.json",
+      "ref": "603c9f3ff4bf1eac5f236bd6e88425f391f771ba",
+      "bytes": 37639,
+      "sha256": "35079f398ae2fe8b791fc53d31a110acc4f663ae7e04f482480de3d4c9ed609d"
+    },
+    "formal": {
+      "path": "results/source_receipts/four_measured_253a_held_branches_and_29_additional_loads_4f20805d.json",
+      "ref": "5a013b898c29b767714d6e4b1f9477616b03674d",
+      "bytes": 63594,
+      "sha256": "b21317cb524930837d5df40e204b1a04bcf4fd853ec7247ce0282c62af860cda"
+    },
+    "H040_soft_free": {
+      "path": "results/runs/47651391913/extension-1-read-four-actual-held-paths-from-their-signed-253a-source-fields/output/H040_soft_free_signed_path.json",
+      "ref": "a485c37fd8d78511ddd8ebff2ae314e4237cef84",
+      "bytes": 9967,
+      "sha256": "83d7204272f3c78180faf1cf6ca5110e4405c55c9f1bdd68ca365e85309c3a06"
+    },
+    "H020_fixed_sync": {
+      "path": "results/runs/47651391913/extension-1-read-four-actual-held-paths-from-their-signed-253a-source-fields/output/H020_fixed_sync_signed_path.json",
+      "ref": "a485c37fd8d78511ddd8ebff2ae314e4237cef84",
+      "bytes": 16869,
+      "sha256": "f9bd7d754f5690f149ecde9e703f845de9d10cfd31932a8ada55f3b0f6dd6c76"
+    },
+    "H040_fixed_sync": {
+      "path": "results/runs/47651391913/extension-1-read-four-actual-held-paths-from-their-signed-253a-source-fields/output/H040_fixed_sync_signed_path.json",
+      "ref": "a485c37fd8d78511ddd8ebff2ae314e4237cef84",
+      "bytes": 19416,
+      "sha256": "ded4274cc1147dabdb93f90bb7e2caadd3d538448cc4e675ad9ea406232ba6cf"
+    },
+    "H060_fixed_sync": {
+      "path": "results/runs/47651391913/extension-1-read-four-actual-held-paths-from-their-signed-253a-source-fields/output/H060_fixed_sync_signed_path.json",
+      "ref": "a485c37fd8d78511ddd8ebff2ae314e4237cef84",
+      "bytes": 14230,
+      "sha256": "96308643e1005579a904abdc022d650c6567e6bc550d5b89439123393065e81c"
+    }
+  }
+}
