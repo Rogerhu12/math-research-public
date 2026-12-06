@@ -1,0 +1,8 @@
+{
+  "source_commit": "9c860f2c0c628c1803667e7682e14878177ef0ef",
+  "retained_current_manifest": "results/runs/47639361083/extension-1-plot-H080-both-measured-soft-finger-cycles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199452327,
+  "registry_sha256": "6621c2ccc7ac94d274f986383746d7054271ae880c7c836e9ce90e47a1b292d8"
+}
