@@ -1,0 +1,135 @@
+{
+  "type": {
+    "identity": "2da6e6e1f5c0fffd5bea07a13ac1ede9d738eed407da6aae7dd6b19bf3cdff2f",
+    "run": "47641048823",
+    "commit": "d28653906568b2bd8b460db3f60327ee1176f3fa",
+    "type": {
+      "schema": "R487-balanced-C4-continuous-type-and-strip-v1",
+      "degree": 64,
+      "numberOfNodes": 2244,
+      "eta": -5.739030447708013e-8,
+      "KW": 1.558317023272822e-9,
+      "compactMetricControl": 0,
+      "stripWidth": ".045",
+      "balanceMax": [
+        1.1907820333358435e-9,
+        1.950147411563963e-8
+      ],
+      "type": {
+        "panels": 2243,
+        "polarPanels": 24,
+        "minW": 0.6319375180455609,
+        "maxBtt": -0.38861751556396484,
+        "upperSS": -1.249673843383789,
+        "upperPolarBtt": -1.279675006866455,
+        "upperPolarST": 0.006073951721191406,
+        "lowDet": 1.5994373769462982,
+        "angularCells": 256,
+        "radialModel": "globally twice integrated quintic acceleration and its endpoint balancing bubble"
+      },
+      "strip": {
+        "tag": ".045",
+        "deltaW": 0.06266756145643322,
+        "deltaBtt": 0.1449778252597265,
+        "bounds": {
+          "deltaV": 0.011128943221108417,
+          "absV": 2.211881476224209,
+          "absVtW": 1.5097268074643144,
+          "absVaW": 0.5109116148988367,
+          "absBtt": 7.523152496776437,
+          "absBss": 8.14996867254951,
+          "absBst": 1.1396431980812523,
+          "radius": 1.7206114565683144
+        }
+      },
+      "complexRealWLower": 0.5692699565791276,
+      "complexNegativeRealBttLower": 0.24363969029423835
+    }
+  },
+  "head": {
+    "identity": "2da6e6e1f5c0fffd5bea07a13ac1ede9d738eed407da6aae7dd6b19bf3cdff2f",
+    "run": "47641048823",
+    "commit": "d28653906568b2bd8b460db3f60327ee1176f3fa",
+    "head": {
+      "stateDegree": 64,
+      "nodes": 2244,
+      "eta": -5.739030447708013e-8,
+      "KW": 1.558317023272822e-9,
+      "metricControl": 0,
+      "mid": 652,
+      "anchor": 548,
+      "physicalModes": 24,
+      "angles": 161,
+      "capModes": 24,
+      "steps": [
+        9879,
+        19191
+      ],
+      "cutTime": 5.44979216741113,
+      "turn": 6.230928424899917,
+      "frameSHA256": "a1d19dcd0c5e6e57826773568ca4dcc996b2d1feb234f27c83cbf8ce08c170df",
+      "pieces": 4258,
+      "capCenters": [
+        -2.103177852024965,
+        -2.1032716810290837
+      ],
+      "capDefects": [
+        7.899284870930978e-16,
+        2.7410455663379115e-15
+      ],
+      "full": {
+        "rows": 54,
+        "scaledIntegerBits": 160,
+        "identityFrobeniusUpper": "0.000000000000035",
+        "inverseMatrixNormUpper": "67.775954411672751",
+        "exactSchurInverseUpper": "67.775954411675074",
+        "additiveMatrixRadiusLower": "0.014754495287900"
+      },
+      "head": [
+        {
+          "k": 3,
+          "price": {
+            "total": 54,
+            "opticalHead": 12,
+            "complement": 42,
+            "gramError": "0.000000001",
+            "compressionError": "0.000000001",
+            "effectiveInverseUpper": "28.844682367",
+            "effectiveNormUpper": "1.001231399",
+            "complementInverseUpper": "48.864371061"
+          }
+        },
+        {
+          "k": 6,
+          "price": {
+            "total": 54,
+            "opticalHead": 18,
+            "complement": 36,
+            "gramError": "0.000000001",
+            "compressionError": "0.000000001",
+            "effectiveInverseUpper": "28.846646826",
+            "effectiveNormUpper": "1.239296776",
+            "complementInverseUpper": "142.707560290"
+          }
+        },
+        {
+          "k": 7,
+          "price": {
+            "total": 54,
+            "opticalHead": 20,
+            "complement": 34,
+            "gramError": "0.000000001",
+            "compressionError": "0.000000001",
+            "effectiveInverseUpper": "28.846899016",
+            "effectiveNormUpper": "1.001600434",
+            "complementInverseUpper": "34.761805459"
+          }
+        }
+      ],
+      "status": "exact finite dyadic elimination at a numerical physical transfer and two observed optical labels of the supplied complete balanced C4 field"
+    }
+  },
+  "job": 146055283655,
+  "comparisonBase": "5e6b4c20d83244faaccf49f94badca56aed9ed9b",
+  "readmeDiffEmpty": true
+}
