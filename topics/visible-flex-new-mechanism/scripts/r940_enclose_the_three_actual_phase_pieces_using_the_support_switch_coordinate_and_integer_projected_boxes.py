@@ -24,6 +24,13 @@ def clipped(x,low,high):
     return max(x.lower(),low).union(min(x.upper(),high))
 
 
+def safe_root(x):
+    # Taking a square root after forming [0,b] can include a negative rounding ulp.
+    lo=max(A(0),x.lower()).sqrt()
+    hi=max(A(0),x.upper()).sqrt()
+    return box(lo,hi)
+
+
 def fixed(x):
     return int((x.lower()*S).floor().unique_fmpz()),int((x.upper()*S).ceil().unique_fmpz())
 
@@ -193,7 +200,7 @@ def shellbox(O,j,l,h,aa,ab,sg,branch):
         k=SHELL_R+SW/2+sg
         delta=k*sn
         r2=PX**2+delta**2+2*PX*delta*ca
-        return point_box(max(A(0),r2.lower()).union(max(A(0),r2.upper())).sqrt(),PZ+k*cn)
+        return point_box(safe_root(r2),PZ+k*cn)
     if (v+hor).upper()<0 or (v-hor).lower()>SW.upper():return None
     arg=box(aa,ab)
     if hor.lower()<=0:ca=A(-1).union(A(1))
@@ -204,7 +211,7 @@ def shellbox(O,j,l,h,aa,ab,sg,branch):
     pc=(1-g0)*PX;m=g0*ro+k*sn
     # m can be slightly negative on a wide interval. Use the full bilinear expansion.
     r2=pc**2+m**2+2*pc*m*ca
-    return point_box(max(A(0),r2.lower()).union(max(A(0),r2.upper())).sqrt(),g0*z+(1-g0)*PZ+k*cn)
+    return point_box(safe_root(r2),g0*z+(1-g0)*PZ+k*cn)
 
 
 def test_shell(O,oracle,sg,label,cfg):
@@ -305,6 +312,25 @@ def run(cfg,out):
     assert int(src['scale'])==S
     I,O=src['inner'],src['outer']
     assert O.shape==(4,769)
+    if 'resume' in cfg:
+        receipt=json.loads(Path(cfg['resume']).read_text())
+        assert receipt['source_run']==47604353583 and not any(receipt['inner'].values())
+        assert receipt['original_artifact']==cfg['original_artifact']
+        path=out/'continuation.json'
+        path.write_text(json.dumps(receipt,indent=2))
+        for mid_sg,other_sg in ((0,-1),(-1,0),(0,1),(1,0)):
+            key=str((mid_sg,other_sg))
+            if key in receipt['outer']:continue
+            supplied=np.load(Path(cfg['resume']).parent/('middle-outer-'+str(mid_sg)+'.npz'))
+            oracle=Cloud.__new__(Cloud)
+            oracle.data=supplied['leaves'];oracle.groups=supplied['groups'];oracle.off=supplied['offsets']
+            assert oracle.off[-1]==len(oracle.data)
+            counts,addresses=test_shell(O,oracle,other_sg,key,cfg)
+            receipt['outer'][key]=counts
+            receipt['unfinished']+=addresses
+            path.write_text(json.dumps(receipt,indent=2))
+            print('RESUMED_WHOLE_OUTER_PAIR',key,json.dumps(counts),'remaining',json.dumps(addresses[:2]),flush=True)
+        return
     oracles,maxima,a=middle(cfg,out)
     receipt=dict(exact_pose_Cayley=a,diameter_upper=size(I,O,maxima),original_artifact=cfg['original_artifact'],
                  source_run=47604353583,inner={},outer={},unfinished=[])
