@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [Enneper 四个特征迹的真空间导数与中时逆求](results/R940-the-linearized-smaller-saddle-has-four-separable-characteristic-controls-and-three-independent-spatial-observables-on-each-released-sector.md)。三个真实几何观测可独立控制；同一已存初路在半径 .397 的全部中时有限门通过，但半径 .463 及新增材料点仍有穿球。
+
 - [宽特征方形保四端标的精确鞍盘](results/R940-a-wide-characteristic-square-preserves-four-endpoint-marks-and-a-complete-normal-strip-on-an-exactly-isometric-saddle-disk.md)。固定度量下释宽 .2352，整盘双法条 .4699，真实下盖全相位六序余 >.0006723，硬初径 <4.649831。
 
 - [小鞍盘整环的双边调和能及弱轴自由截面](results/R940-the-complete-smaller-saddle-annulus-has-a-large-two-rim-dirichlet-mismatch-and-a-transverse-section-length-budget.md)。现有五个真实过渡片的同一物料见证在独立网给出 3.3892 的能量比。另一严格弧长门覆盖允许弱横倾与少量返高的新初体。
