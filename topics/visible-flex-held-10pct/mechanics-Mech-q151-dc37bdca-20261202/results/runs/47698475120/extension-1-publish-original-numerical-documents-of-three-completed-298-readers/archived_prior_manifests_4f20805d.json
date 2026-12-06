@@ -1,0 +1,8 @@
+{
+  "source_commit": "8f21bae576227b93d554339078c501ed4be050bc",
+  "retained_current_manifest": "results/runs/47698475120/extension-1-publish-original-numerical-documents-of-three-completed-298-readers/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2050,
+  "tracked_directory_before_bytes": 199851281,
+  "registry_sha256": "12c4f17350c2c7062c67a9109b8a999e3e3b9c84eccfbf8469cb4c705768aad1"
+}

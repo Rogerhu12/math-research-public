@@ -8803,6 +8803,14 @@
       "git_blob": "7dd2a804a484cfb319c1b88ff4ce12701245eadd",
       "source_commit": "1c2b56ee781704c3d70120a6f3f0c77fab7e56e5",
       "producer_script": "read_amplitude_critical_fields_and_source_comparisons_from_three_completed_296_archives_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47698475120/extension-1-read-H060-fixed-sync-actual-125-and-prior-torque-window/run.json",
+      "bytes": 2050,
+      "sha256": "5ea020dfb33acf14dc30c47da465e5a43665ae95e4946b2b3ae07eaeebc16588",
+      "git_blob": "e2deed97ad89fd4c3470b5acea3817b8ed3234ad",
+      "source_commit": "8f21bae576227b93d554339078c501ed4be050bc",
+      "producer_script": "read_H060_fixed_sync_measured_125_after_120_degree_torque_4f20805d.py"
     }
   ]
 }
