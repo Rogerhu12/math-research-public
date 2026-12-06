@@ -1,0 +1,41 @@
+{
+  "original_contract": "366363c89b0a2c858bdf039376c6a401cab70979b3444d13b632ba0b3b14502d",
+  "source": {
+    "archive": {
+      "run_id": 47565662588,
+      "job_id": 145816782352,
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed",
+      "archive_name": "q151-extension-47565662588-1-H010-five-measured-half-fields-original-source-and-material-midpoints",
+      "archive_id": 15961589755,
+      "archive_bytes": 216901225,
+      "archive_sha256": "498478e389e2bab9388ae868bbb5129838b590bb818f42df14b9a607e445a8c2"
+    },
+    "manifest": {
+      "path": "results/runs/47565662588/extension-1-H010-five-measured-half-fields-original-source-and-material-midpoints/run.json",
+      "ref": "3955f26c8ee88e543f70eac9738db1ffdb1f33ed",
+      "bytes": 13974,
+      "sha256": "b74f8ecfb103b5a36b05f17312efa44c5adbd23b0f818e17e47cefc204c21070"
+    },
+    "identity": {
+      "path": "results/runs/47565662588/extension-1-H010-five-measured-half-fields-original-source-and-material-midpoints/output/identity.json",
+      "ref": "3955f26c8ee88e543f70eac9738db1ffdb1f33ed",
+      "bytes": 7711,
+      "sha256": "a128e1615fd9835bb6eaf93a44054aa186d8a5665f0455bd85bc50e245c6e06f"
+    },
+    "members": {
+      "measured_natural_border.npz": {
+        "bytes": 835906,
+        "sha256": "19dc029b3a05e62c9e97de9351a02a52ccbcda5d35750304af8b7444aab35a25"
+      },
+      "shared_sources/G3.npz": {
+        "bytes": 862465,
+        "sha256": "a06d70acaa412393c870510c3c183f8ef96a90a6cc17dda42dad9cb1043e2d82"
+      }
+    }
+  },
+  "old_matrix_sha256": "a7ae625102157474ff03cedb89e2632bd57003ceedea593a6f0efd1e3ac73ad1",
+  "action_replay_relative": 2.1443546864617172e-15,
+  "original_cross_sha256": "3e48d80fb94d7b8138c7a46232fc473a7f6545434f2a499c172efb2c55a8ad58",
+  "original_self_sha256": "3a38c50e15e10b9ec05427b97aaf8172284423131dc82db32fe72f2d787474f8",
+  "new_material_integrals": 0
+}
