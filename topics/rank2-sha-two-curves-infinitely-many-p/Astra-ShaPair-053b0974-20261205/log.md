@@ -201,3 +201,5 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 2026-12-06 16:22:19 UTC — GitHub primary403仍未恢复（16:07开始，16:22由global唯一probe），R127待推稿完整保留；R126 positive/local、R128 fixed-q统一标量和R127 inert附录继续以直接文本独立审阅，未把孤立/未推内容记为main提交。两native pull仍未恢复。主问题所需无穷p标量非零仍未证。
 
 2026-12-06 16:37:05 UTC — global唯一probe恢复，R127已审整稿开始补交；R126、R127 inert附录、R128最强全plus标量关系均按顺序逐条提交，未宣称未知c_p非零。
+
+2026-12-06 16:45:08 UTC — 登记R126正源与实际有限Frobenius行、完整old h=4及惯s下降；root/global/original交叉审核，root重跑两独立全枚举。数证单列notes，未从p13局部校准宣称全局Sha13结论。H归档至R127，继续统一标量与整p-primary，主目标未成。

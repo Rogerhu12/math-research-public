@@ -249,3 +249,6 @@ R108的[实际Brandt证书](results/R108-supplement-the-primitive-gaussian-brand
 
 
 [R127同一辅助Q的usual首Bockstein无核](results/R127-a-genuine-auxiliary-prime-with-injective-usual-first-bockstein.md)对每个充分大split研究p，使用全部通常residual Selmer类的真实cup/cochains、Poitou–Tate与commutator governing field，选择正密Q使ordinary一阶提升核为零，同时保R112原Z_Q非p次幂。全旧位与p处的反圆分角色被实际指定为零；skew矩阵可调，D even由无条件p-parity付，逐变量degree≤3保同时选择。R125此前该额外前件已可在所选Q付；指定CM divided类非零仍缺。
+
+
+[R126双惯辅助素数的原混合角](results/R126-the-original-mixed-angular-coefficient-at-two-inert-primes.md)保原两Robert源、全部old标与usual Fitting，证明对大split/inert研究p，c_{q,s}≠0⇒Sel_p(E137/Q)维2⇒whole Sha[p∞]=0。[真实finite row](results/R126-supplement-the-actual-finite-frobenius-row-and-inert-descent.md)在同一D_(2,q)商读−8νc（h=4全old trace），惯s descent保ordinary局部并独证母项零时finite坐标零。13/103/311两独立枚举仅作有限校准；无穷研究p非零仍缺。
