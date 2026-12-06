@@ -90,7 +90,10 @@ def part(side,x0,x1,tail,far):
     count=0;mass=0;worst=A(10);depth=0
     while stack:
         box=stack.pop()
-        h=check(box,side,(v(x0),v(x1)),tail,far)
+        try:
+            h=check(box,side,(v(x0),v(x1)),tail,far)
+        except ArithmeticError:
+            h=None
         lv=sum(row[1] for row in box)
         if h is not None:
             count+=1;mass+=1<<(42-lv)
