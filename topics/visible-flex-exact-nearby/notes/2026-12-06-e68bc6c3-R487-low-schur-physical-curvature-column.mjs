@@ -45,12 +45,13 @@ function cliGate(z,l,r,rev,need2){const w=sub(r,l);if(z[1]<=l[0])return rev?[one
  if(need2){const y=sub(one,x),h=add(div(one,sq(x)),div(one,sq(y))),hp=mul(two,sub(div(one,mul(y,sq(y))),div(one,mul(x,sq(x)))));dd=add(div(mul(mul(d,sub(one,mul(two,v))),h),w),div(mul(mul(v,sub(one,v)),hp),sq(w)));}
  return rev?[sub(one,v),neg(d),neg(dd)]:[v,d,dd];}
 
-export function measureSlopeDerivative(data){
+export function measureSlopeDerivative(data,depthLimit=12){
+ if(!Number.isInteger(depthLimit)||depthLimit<0||depthLimit>24)throw Error("invalid curvature refinement depth");
  const L=chartJets(data.amplitude.minus),H=chartJets(data.amplitude.plus),starts=[I('.015625'),I('.0625'),I(2),I('2.125')],m=I(16384),nodes=[...starts.map(x=>x[0])];
  for(const a of [L,H])for(const p of a.pieces)for(const x of [p.l,p.h])for(const e of x)if(e>starts[0][0]&&e<starts[3][0])nodes.push(e);
  const clock=Array.from(new Set(nodes)).sort((a,b)=>a<b?-1:1);let maxSlope=0n,integral=0n,leaves=0,depthUsed=0,worst=null;
  function cell(lo,hi,depth){if(lo>=hi)return;const z=[lo,hi],mid=pt(z),l=L.jet(z),h=H.jet(z),d=sub(h[1],l[1]),v=add(sub(H.jet(mid)[0],L.jet(mid)[0]),mul(sub(z,mid),d)),a=cliGate(z,starts[0],starts[1],false,false),b=cliGate(z,starts[2],starts[3],true,false),gate=mul(a[0],b[0]),dg=add(mul(a[1],b[0]),mul(a[0],b[1])),der=mul(m,add(mul(dg,v),mul(gate,d))),bound=abs(der)[1];
- if(depth<12&&hi-lo>ONE/1600000n&&der[1]-der[0]>max(6n*ONE,bound/5n)){cell(lo,mid[0],depth+1);cell(mid[0],hi,depth+1);return;}
+ if(depth<depthLimit&&hi-lo>ONE/1600000n&&der[1]-der[0]>max(6n*ONE,bound/5n)){cell(lo,mid[0],depth+1);cell(mid[0],hi,depth+1);return;}
  if(bound>maxSlope){maxSlope=bound;worst=z.map(String);}integral+=cd((hi-lo)*bound,ONE);depthUsed=Math.max(depth,depthUsed);leaves++;}
  for(let j=1;j<clock.length;j++)cell(clock[j-1],clock[j],0);
  return {q:128,monotoneControls:clock.length-1,leaves,depthUsed,maxSlope:String(maxSlope),absoluteDerivativeIntegral:String(integral),worst};
