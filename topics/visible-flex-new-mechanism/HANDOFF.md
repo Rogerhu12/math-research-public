@@ -1,6 +1,6 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-06 11:00 UTC。** 持续到全部标准满足；每结论即推。尚无完整合格族。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-06 11:18 UTC。** 持续到全部标准满足；每结论即推。尚无完整合格族。
 
 ## 同步与规矩
 
@@ -11,7 +11,7 @@
 
 **当前native47637481202/J146043899414**，10:17新双partial clone/pull及README/QUEUE核实成功后才退旧47613691552（已cancelled）；每20min真实双pull/NFF重基推。trigger **8a7d8e9c766b61d88ef8499f736ca74716a02648**、wf **20612856**，原授权源 **8ae463c0/2470ecfe**；320min至约15:38，**15:20 UTC前接替**。无电脑/attach，根§8小UTF8 API＋授权Actions，PAT未用/存。第15共享40308:11–08:30已恢复；原科学不重触。
 
-H<10KB/open<30KB/MD<100KB，ownlog≤5行，数组工件。[本次前态](notes/2026-12-06-handoff-before-the-shifted-wide-wing-and-the-larger-directional-lid.md)保留全父/旧源和历史链。三agent持续，global管GAPS。
+H<10KB/open<30KB/MD<100KB，ownlog≤5行，数组工件。[本次前态](notes/2026-12-06-handoff-before-the-whole-time-smooth-geometry-was-completed.md)保留全父/旧源和历史链。三agent持续，global管GAPS。
 
 ## 真正完成标准
 
@@ -32,44 +32,37 @@ H<10KB/open<30KB/MD<100KB，ownlog≤5行，数组工件。[本次前态](notes/
 ## C. cap：真实C²同切图与宽非圆硬翼
 
 原5相九次中带47633706757的κ46225/g1131/穿.997已停。root四片+原quarter的单侧积分C²与9有理径站同XYZ/6jet正式f80c8f65/17afe514有效，但实际47635152897独g≈2940、κ≈19800；art15982866133/103f9cb9，不能继续坏LP。
-47638039771真诊断：原/重标四片κ正确；第4缝512FFT端速在非节点误.01881867，收d不改tail。改真实3×3横线相交坐标后 **47638591889/J146047488550**，全5共同首迹≤7.73e−14、解残≤4.52e−15、横截>.99036，第4缝κ降至2.19602（仍不够），1/3为2.08166/2.00515。art15983651249/6161594B/118be709，累计正式note b36f535e/c39f490f。47639701218已两角网证五缝峰2.00047155/2.00040009/2.00071390/2.00045111/1.99920256；source41dbc95d，d因子[1/8192,1/128,1/128,1/128,1/128]、tail=.020W。根新16c74d3a/sourcebe0a50ae/cfg5a130d9a实际s/K+端Jacobi全二jet搜索，cap独立各时真纬形；0重旧LP，尚未固定最终g。
+47638039771真诊断：原/重标四片κ正确；第4缝512FFT端速在非节点误.01881867，收d不改tail。改真实3×3横线相交坐标后 **47638591889/J146047488550**，全5共同首迹≤7.73e−14、解残≤4.52e−15、横截>.99036，第4缝κ降至2.19602（仍不够），1/3为2.08166/2.00515。art15983651249/6161594B/118be709，累计正式note b36f535e/c39f490f。47639701218已两角网证五缝峰2.00047155/2.00040009/2.00071390/2.00045111/1.99920256；source41dbc95d，d因子[1/8192,1/128,1/128,1/128,1/128]、tail=.020W。有限闭式RadialClockGraph源5f322a23已47641724375两网≤2.0008564，因子[1/8192,1/128,1/128,1/1024,1/8192]、tail=.02W，art15983793665/3e1a2850。ebe539ed/5678678c另证足够小d整C²族reach>.49969（具体已跑d仍缺连续数界）。cap真纬多相与容量另续；根s/K见F。
 
 **新非圆上翼正式e4658257/984f3ff7**：
 results/R940-a-wide-nonround-material-Enneper-wing-retains-the-compulsory-initial-ball-diameter-and-forces-a-larger-unmarked-terminal-sphere.md
 Q(u)真C²湾[-1.024,−.850]、平台[-.984,−.963]、pmax1.4，保原4标。47638505421/J146047202001以2400新×1280旧盒证必需内r球初D≤4.992856229、六序全τ>.014478756；末实际弦>5.16542896356073，若完整D0≤4.99699则δE>.08421948178。source402865b1、art15982718926/497B/daadf2f4。旧湾任内法取向r0=.42均初D>5.0678，已排当前直径窗。
 新上对上反号球/裸BLW整域全证；新-新/新-旧强两端切门47638793952+仅10余盒47639129240亦两域各精确1/0余。真首fan47639310130九态Gvv固定、κ圈向2.00040008、g峰.967703，仍须其它主κ/C²/整桥。p>1失旧上core单图，不能迁399系数或旧平行体证；这是另一物体。
 
-## D. root/global：同一完整core只余下rim对自身全锥球
+## D. global/root：完整光滑全τ几何已经闭合
 
-新薄硬窗 **4071229f/a940e57c**：qcover.8662/原标.865766、H2.15、a1.04、ell1.041、rs.5002、ramp.0005、side.002，r.4997/R.4999。原c=.05全222叶0余，hard hull D≤4.992856227711459、六序全τ>.04013042199080609、δmat≥1.499101533512。source eab134d8/cfg811dd1b8、art15979360617/dbde19c1；旧434d281c NaN两硬窗撤。
-raised floor y=y0+.16S((rho−.55)/.6)、两fan/竖幕，真gquarter=.5004500124940106,p0=.03964998750598947。完整源aa609acad4012273d0f9cdd6fbc66858bd0b6a35，base43676d13/cfgae0da66b，art15979606790/8ef93af6。planar域非星形，Jac凹二次。完整对象/定义/数组地址见前态。
+**统一总证a687e384/ea16ca3e**：
+results/R940-the-complete-raised-parallel-sphere-and-its-smooth-time-family-have-a-uniform-two-sided-tube-and-strict-marked-and-unmarked-motion.md
+固定q=.865766/H2.15/a1.04/ell1.041/rs.5002/tau.0005/side.002，r=.4997/R=.4999/S=.9996。同raised floor、真两fan/curtain、原反射quarter与下lid。原源aa609acad4012273d0f9cdd6fbc66858bd0b6a35/base43676d13/cfgae0da66b；全定义/旧fields及各分证明见前态，不能重跑。
 
-**74554326/19d3a0e2**：1660叶0余，所有smooth |κ|≤1/R<1/r；source d6a57a6e/art15980605296/6985527e。真内颈/下quarter47632358224只添458150独点，art15980128276/900d6409；全轴余≥.0396与内r球硬凸锥已解析闭。
+上hard399精确整数、全floor/curtain、所有lower方向、两fan对下K与三个edge对已证。最后 **47641556163/J146056860924** 只498剩余父盒，以167条1D弧的完整曲线曲率/已证全扇κ清498/498，无再分、0余、四域精确4。科学.09292s；art15984655319/3738B/39809af74bda4a1fa9c7ff6de2ed2c25d7dd3f7741c395b352f53b4fb3a3f03b。
+故所有外proximal正常S球清整个Kτ，唯一core足与R正规层给全τ C1,1闭球 reach≥.4997。只有上数据/下径向包络用双反，偏心静实物不假双反。
 
-**floor/curtain全外S球清整个K**，S=R+r=.9996：
-c2423593/3465ecaa。47634455597全core628叶0余高度差>.05016009；planar全对去4sin²h后1504叶0余gap>.08020758。source fa804865/cfge922616a、art15980779467/a1f7b6d5。sine-slope、旧凸corridor Ω的S内移及球外上移补全下core；p0竖端用闭球极限。
+c=.05原完整D0<4.993657、D1>5.00801188、δE>.00717744。
+c=.15只改下支持：47639009508复用197旧叶/73新评估，246全叶0余；完整D0<4.9963、D1>5.06461⇒δE>.034155，旧δmat≥1.499101533512。
+**固定ε=1e−6签距正卷＋固定M材图平滑/投影**已06030f62/11d3cf19严证：全光滑族reach≥.499697，D0<4.996302，δmat>1.4990975335>.3D0，δE>.034153。统一全对球式给ρ−3ε，二矩式另得O(ε²/ρ)；不是把原C1,1标记直接投影叫C²。
+results/R940-one-positive-convolution-of-the-signed-distance-preserves-the-whole-time-two-sided-normal-tube-and-the-marked-endpoint-margins.md
+真正共同g、1ppm、固定问题精化与最终小mesh仍缺；不能用ε→0代参数不变精化。global已GAPS更新38e75cbc/e5e3b8c5。
 
-**上hard全外S球清整个K**：
-dbb79628/25cf1dad；|z|²≤.751异足反号.5球距>1，35+364完整整数BigInt实算，source faba6b1b/数组2ef061a7。D全外S圆⇒D∩任S开盘连通，图空球负支清全hypograph，Bz高低案清下core。只原Enneper。
-
-**lower所有smooth外S球/完整初D**：
-c8a64d88/10931fde；innerquarter旧Ω球，outertop两材弦平方单调、lowerroll支持面、外下移(a,r)球清upper。全部ordinary方向对全K已闭。
-原c=.05的hard/neck R球⊂hard r球凸包+B(2δ)，floor R球自/跨上/跨下径<4.42/4.93/4.53，curtain竖凸组，故D0<4.993657。两真内r球给D1>5.00801188、δE>.00717744，44a04ac0/e7fe9867；独立于reach。
-
-**增c=.15同上core，ed01d0a1/bdddd382**：
-results/R940-a-larger-directional-lower-lid-keeps-the-initial-diameter-budget-and-increases-the-certified-unmarked-endpoint-distance.md
-47639009508/J146048821391复用222旧叶，仅25需73真评估，246叶0余/area1，new hard D<4.995419324；完整D0<4.9963、末真r球D1>5.06461⇒δE>.034155；原δmat>.3D0、r>.1D0。art15983610139/3613B/1052abce。下心rho<1.193，floor跨下<4.61；allτ下径向包络保旧normal球，edge仍原两条曲线。旧双反射只属上数据/包络，不属c偏心静实物（5f44a85b已纠）。
-
-**两fan对整个下K**：
-b165aaf7/b06e932c；47635837489纯Fraction27盒14叶0余，负ν区.87<rho<1.21、|ν|<.08；上fan高低案亦闭。art15981469885/13a6284e。
-
-**最后edge-pair**：
-results/R940-four-ordered-pairs-of-edge-curves-test-all-remaining-outward-fan-balls-of-the-raised-upper-core.md
-44a04ac0/e7fe9867。first-cut及全角焦余把剩方向降两rim×两rim；上上/上下/下上三个完整2D域已100%，art15982471931/eac45f8d。
-只下下：Wide正分母已修，47639639370后仅余53911267/34359738368≈.001569。唯一a088f2e8/47640635137只近对余域续C′/C″积分；备用1D弧上全|κcurve|与短弧法球。不重已过域/κ/场。各完整proof路径见results.md/前态。
-此项清后才正式K reach≥S、R层全τ C1,1闭球reach≥r；真正C²接缝及共同g仍另付。
+下一global只找新的正硬窗：q .80–.84、较小r/roll的同母体5%及2%曲率余严格不容，1%尚有小窗正证中。不重复原成功体。根另测R>.5只用于真实freefans，hard F不变；其中央core会折，故不能迁本节任何全R平行体证明。
 
 ## E. 另一真同g分支
 
 原Face四C²盘.361400ppm与新径g Goursat三格已4efcb7f0；同新g全τ精化仅上盘，新硬体转移9d0e167e不沿旧NaN。原Enneper裸BLW/任双切门已过，近柱Smyth+43非近柱实坏已登记不重复。
 新非平8翼 **20e3be34/6f7ede42** 替换旧quarter（不与cap原quarter叠），真实比例曲率公式已指邻题R1199：47634689172/J146034993642，9态338670六迹，共同g误1.138e−12、真K±.0411987、整.4997下管、六跨>.00900436、新初硬D≤4.99299467；art15981935118/26797268B/d844c8b6。完整上中桥仍缺。global维护GAPS并以最后edge余集为首；定向增c若做属于同q新输入，需重新付D/跨硬。
+
+## F. root：新单初内在s/K首实算，全部数据恢复后续
+
+47641375718/J146056334748，source be0a50ae8d0e55f6b59db80a45046976f65862b6/cfg5a130d9aeede717f343c8a68956a8c9df54c45cd，trigger16c74d3a。305列真正Cartesian二jet、s与径K/端Jacobi；FD6.174e−9，16746新初点，160.867537299s。
+初native钟eikonal715.040/714.797，径K误/4≈.962，Jacobi端J31.4978/J′38.0586不是末1.04/1。1LP8实际幅0接受；最小1/128虽降eik到710.096但独κ2.00181757、self球−8.67e−7，未改原物。正式note6eed995d/32e6ce58，路径在results.md。
+art15984740090/77345942B/0fd5d8540f1c332f6f9bd405a7d0038b65184a79c8250d191f203e0ed4143bca；完整初work/held六迹、s初始化、FD、唯一LP和8真试体均存。下一必须恢复，不重旧字段/LP。native微clock不宜直接当物理距离基；cap新容量的常电位/真实流可给新坐标。另优先查实际freefan R=.51/.52/.53能否留κ余，当前仅准备新输入，旧几何证不转它。同原g精化尚未开始。
