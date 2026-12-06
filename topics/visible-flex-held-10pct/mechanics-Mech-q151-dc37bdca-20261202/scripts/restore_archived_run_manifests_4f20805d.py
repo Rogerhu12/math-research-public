@@ -182,6 +182,8 @@ def main():
                   "q151-completed-native-capture-runtime-receipts-v1", "completed_publication_transaction"),)
     catalogs += (("archived_identical_registered_source_copies_284_01_4f20805d.json",
                   "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_identical_registered_source_copies_284_02_4f20805d.json",
+                  "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
     catalogs += (("archived_completed_265_reference_copies_4f20805d.json",
                   "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
     catalogs += (("archived_completed_265_transactions_4f20805d.json",
@@ -232,6 +234,7 @@ def main():
                 "archived_identical_registered_source_copies_270_02_4f20805d.json": "0a69899fc4f9b72500caf5f52c5607cc98be4689989d725935def7272e02f0dc",
                 "archived_identical_registered_source_copies_270_03_4f20805d.json": "ff6529097caa0df7d714aedc9875a8eb863520384f105668999087573cce9d23",
                 "archived_identical_registered_source_copies_284_01_4f20805d.json": "21e1cc803da601430ef116c2d271b796a970270ac8ba62f566949d40ce748840",
+                "archived_identical_registered_source_copies_284_02_4f20805d.json": "d8212c67989d86a7918c16ffe553ebc53f103fe032c65274a5ccbf3896b21734",
                 "archived_completed_265_reference_copies_4f20805d.json": "09db3cca3647a969ed7769559cb4787dbcf892e07c076b80570315d14fcbe9c2",
                 "archived_completed_265_transactions_4f20805d.json": "9ddec72fb25f24b60b0e8ecf57d09f7e3c61a3efbed6fd6db78624b2d34906c2",
                 "archived_completed_native_capture_environments_01_4f20805d.json": "b3bd64039a1def5f54edb6b248c256bf1c4125bd4f67f9e0881549c641fd629a",
