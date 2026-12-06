@@ -7539,6 +7539,14 @@
       "git_blob": "4615e36d82b45a069eae6ee0999bcf111377d905",
       "source_commit": "74d0e76278f023247e45b8e0611fc15e63c7e03d",
       "producer_script": "read_H060_common_zero_and_a30_K81_original_neighbor_walls_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47617995786/extension-1-read-two-grips-at-45-and-90-and-two-original-thin-grip-stops/run.json",
+      "bytes": 1911,
+      "sha256": "297acd2599b8c66665057b05374f9a8b7a23a29a748fe9cfefcdc098d998aa6b",
+      "git_blob": "d1e3b49ca954045fcb12aa8c9930d6c4a896b4c0",
+      "source_commit": "a1531bca9c55bb7aaf801e84545710276771db43",
+      "producer_script": "read_H080_soft_sync_two_hand_releases_and_H020_free_actual_stops_4f20805d.py"
     }
   ]
 }
