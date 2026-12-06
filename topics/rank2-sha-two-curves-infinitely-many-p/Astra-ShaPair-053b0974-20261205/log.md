@@ -598,3 +598,8 @@ root全文核6558b5d5，original独审83e0核心通过，root另核补充fixed-r
 root全文核8ce9cc9b与全even定本2e41d56e，original独立全文通过。逐项核remote rational unary rotation从整非零section标定（不用centre=0）、E_q indicator、actual p slope和ideal/unit两个CM方向；Chebotarev在固定multiquadratic群分离，保χ_D(q)=−1 linear项。global单位ratio仅±1所以evenness足够；j>h精确保持inflated父层，不能冒称primitive interpolation。前置谱提交e45522c5、全塔64提交49267810c3545b38305df6b6d05554a41e4f1f74。HANDOFF压缩旧接口为出处索引，完整证明和log未丢。
 
 00:10:50 API primary read403，genus尚未提交；00:11:41.840 UTC新原生depth1/tree0/cone-sparse实际pull成功f48b718811d2a55342835da4779989ac6354870f，根/题面原blob不变。现在在该clean副本写入同一已审genus结果并实际pull --rebase后推。
+
+
+### 2026-12-06 00:13:18 UTC — 原signed crossed period的定向平方
+
+root全文读1ddc5bc1，global独审通过；root亲读JL ChI Prop3.5 printed pp52–54 的双Tate factorization及unitary绝对收敛范围，又全文复读R87确认|b_q|=|C₀|来自isometry而非有限取值。original逐字对照R32 plus=connected与R100 X=opposite，idealic χ_ac取逆，最终A₁₃₇♯A₂₁₉和[ρH₁₃₇/H₂₁₉]相位核准。dense校准仅固定p原高导子非零，不偷换成跨pprincipal非零。前项genus native推898f59bd9370b977c790526a8838fbf2f06dac14，actual pull读af580caa、规则未变。

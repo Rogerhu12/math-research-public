@@ -400,3 +400,8 @@ R100 B× construction使用K_B∩G在Cf上的真实type，非假定它逐点固�
 ### R100 单genus后的准确欠项
 
 原正137/219周期已在absolute square之前精确识别，旧genus求和不再是欠项。原trivial单位质量为零；所需是其低阶principal系数及至少一原M′的跨p非零，常规nontrivial-character非零不替代。
+
+
+### R99 oriented square校准已付
+
+原完整signed square、全tame、old非纯tensor Laurent因子及CM标记均明确；固定p高primitive校准不等于moving-p trivial derivative。更强整除界仍可与cofinite双bad相容。

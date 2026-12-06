@@ -422,3 +422,8 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 ### R100 补充：原signed周期的唯一完整Gaussian genus
 
 完整证明：[single original Gaussian genus](results/R100-supplement-selecting-the-single-original-full-gaussian-genus.md)。fixed central-trivial lift逐isotypic quadratic untwist得同一F₀∈JL(AI_Kψ₁τ_D)，在G及所有cofinal原W上完全一致。对任何even moving χ及j≥conductor、J|j，完整signed和精确为b_pφ(p^j)乘λ₀χ-period，λ₀=τ_D⁻¹χ₁₃₇N；含odd-primary tame，inflated角色保parent。证明先用R87整个非零section标定remote一元step，后在真正q图插入计算derived E_q；其linear项χ_n(q)逐good split q分离完整old genus，仅n=137留存。q处χ_D=−1也保非零α−barα，不丢半族。此为signed线性式，先于absolute square；two CM factors恰原137/219，原quadratic principal coefficient仍是−M′₁₃₇M′₂₁₉，尚无跨p非零供给。
+
+
+### R99 补充：跨study原相关的一个定向平方
+
+完整证明：[oriented original square](results/R99-supplement-one-oriented-square-of-the-original-cross-correlation.md)。对任何odd商P保原CM两方向、H_d标记、reflection η₁及primitive Hamilton向量，精确w²=C₀²√(k₁₃₇k₂₁₉)/(4qη₁)[ρH₁₃₇/H₂₁₉]A₁₃₇♯A₂₁₉；正sqrt为有理且fixed-old单位。由R100单genus在cofinal层的signed period，用真实两recurrence的非零homogeneous polynomial退至任primitive导子（含q层tame）；非纯tensor向量全极化，JL局部双Tate积分给old Laurent polynomial。固定一个p的高primitive原μ=0+Gaussian prime ratio独立给dense校准，B(X)B(X⁻¹)=constant和正性钉成常数，不用跨p非消失。双bad由原usual s_d得w²∈I⁸；同一Gauss半径给二/三次ordinary矩l^⌈a/3⌉、l^⌈a/6⌉。第一矩l^⌈a/2⌉由无条件I⁴已给，仍不能当成功供给。

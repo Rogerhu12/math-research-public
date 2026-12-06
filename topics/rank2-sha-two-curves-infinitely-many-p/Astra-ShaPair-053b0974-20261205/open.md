@@ -527,3 +527,8 @@ R100完整B× extension和原环类period**和**已付。现在精确good-split�
 ### 单genus已经选定
 
 R100 signed完整和现确为λ₀=τ_D⁻¹χ₁₃₇N的fixed F₀周期，适用于所有even angular角色及inflated cofinal层；无需再从有限old genus任选一个当作原对象。剩余是原principal第一导数的跨p非消失，而不是自动模糊old角色；负311的非零未传入此周期。
+
+
+### 定向平方之后
+
+原q层的平方已非四阶norm，二/三次跨study深矩界相应提升至a/3与a/6；第一阶仍无条件。目标是这些真正第二/第三张量在任有限study例外集之外非零，或同一原principal其它有效非零读数；定向平方本身并未提供这个供给。

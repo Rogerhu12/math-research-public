@@ -28,7 +28,7 @@
 - R85–98原signed cells全嵌入house、反轴整性和两轴互反全部已付；真实trace-zero原函数的Gaussian分母/house仍与bad相容。全χ μ=0、principal λ∈[4,48]和八fixed markers不等于principal非消失。其完整式、证明和审查在结果目录，旧结论不重做。
 
 
-- R99：两原principal商卷积的完整trace W_j无条件取固定有限Gaussian alphabet；保D_d、Gauss相位、LT trace及Hecke树。真实ρ=−219/137反射给product阶≥r恰全部tame和w_j∈I^r Z[i][C_(p^(j−1))]，双bad给Gaussian整third primitive。每固定有理斜率有统一深度周期零；实际residue/log标签的states均无界，不当finite-state。每p一次选三个全塔compatible方向，原h≤3原函数house≪B(p−1)√N log^h(2N) j log²(j+2)。两轴relative tensor成本：反轴恒j+O_p(1)，正轴r>h为0、r≤h为j+O_p(1)；同三global右Galois差分实现原mixed方向。centered第三原函数的一个identity z∈Q(i)在无界层分母有界恰r≥4；r≤3保j−O_p(1)下界。有限study坐标和逐p不抵消且degree≤2，但全部bad时无独立过小高度。新跨study norm保真实完整tame角色：l^a|q−1时doublebad给(ww♯)²∈I^16，二/三阶矩分别整除l^⌈a/6⌉、l^⌈a/12⌉；第一矩原已无条件，不能作成功供给。对任有限S，有无穷q=1+8(x²+y²)使M=(q−1)_odd平方自由且全部因子为S外大split；cofinite双bad迫这一整个原C_M行在I⁴ Z[i][C_M]。原二/三Kummer张量已有固定Q(i) determinant精确同q位还原，仍缺其本位无限非零。
+- R99：两原principal商卷积的完整trace W_j无条件取固定有限Gaussian alphabet；保D_d、Gauss相位、LT trace及Hecke树。真实ρ=−219/137反射给product阶≥r恰全部tame和w_j∈I^r Z[i][C_(p^(j−1))]，双bad给Gaussian整third primitive。每固定有理斜率有统一深度周期零；实际residue/log标签的states均无界，不当finite-state。每p一次选三个全塔compatible方向，原h≤3原函数house≪B(p−1)√N log^h(2N) j log²(j+2)。两轴relative tensor成本：反轴恒j+O_p(1)，正轴r>h为0、r≤h为j+O_p(1)；同三global右Galois差分实现原mixed方向。centered第三原函数的一个identity z∈Q(i)在无界层分母有界恰r≥4；r≤3保j−O_p(1)下界。有限study坐标和逐p不抵消且degree≤2，但全部bad时无独立过小高度。新oriented-square保完整odd tame角色及两CM方向：w²=C₀²√(k₁₃₇k₂₁₉)/(4qη₁)[ρH₁₃₇/H₂₁₉]A₁₃₇♯A₂₁₉。doublebad给I⁸，二/三次矩整除l^⌈a/3⌉、l^⌈a/6⌉；第一矩l^⌈a/2⌉仍无条件。对任有限S，有无穷q=1+8(x²+y²)使M=(q−1)_odd平方自由且全部因子为S外大split；cofinite双bad迫这一整个原C_M行在I⁴ Z[i][C_M]。原二/三Kummer张量已有固定Q(i) determinant精确同q位还原，仍缺其本位无限非零。
 
 - R99全塔补充：同一Fuchs族在整个U_J（含2与完整tame）有64W_J∈I⁴；任三个compatible full generators的h≤3唯一zero-augmentation primitive乘64全整。一次Haar选方向后全塔house≪B√|U_J| log^h(2|U_J|)Jlog²(J+2)，消去旧(p−1)损失。原有理斜率零保留为真实site，repeated方向给quadratic windows；fixed rational rotation的真cyclic span维数≥φ(q^(J−1−a))，不能借固定有限linear representation反演全部log标签。
 
@@ -46,7 +46,7 @@ R64原single/double支持及R86–94给固定p的usual有限双向判据；需�
 
 00:11:41 UTC新public cone-sparse副本actual pull读f48b7188，根/题面未变；23:50:46 private实际pull读12512531、私根未变。00:07原生中断后恢复，00:10 API primary限流；本项恢复原生逐结论pull/rebase/push。23:55评论secondary403全文仍待补交。
 
-- public_read_commit: af580caa45fad8f83069fd86585157cf83fd3963
+- public_read_commit: 898f59bd9370b977c790526a8838fbf2f06dac14
 - private_read_commit: 12512531c6040565f695220f9e4e03eb29c032b5
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
