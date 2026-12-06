@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1187（已证明）**　[原秩零截面的简单flex与固定秩至少二的E44217](results/R1187-a-fixed-rank-at-least-two-curve-from-the-simple-flex.md)。以两点的初等三次下降证明固定E44217秩至少二；真实9挠算子将H3送入该曲线原theta源。其每个六倍权有精确三进简单权单位式并给全高权中心非零，普通原principal与空间角分量逐项区分。
+
 - **R1186（已证明）**　[只会在当素中央权出现的大分母与全部深度](results/R1186-sieved-primitives-and-the-same-primes-central-denominators.md)。固定Fourier筛的真实两支Euler primitive把每个大分母素强制送到该素自己的原中央权；完整lcm与实际首层见证Chebyshev和之差≤(2/K+o)N。各固定深度同样保完整导数门，惰性复合标签的阶乘基线逐素支付，误差((2a+2)/K+o)N。
 
 - **R1185（已证明）**　[真正有理混合离散对数矩与完整BSD周期预算](results/R1185-the-actual-rational-mixed-logarithm-and-complete-period-budget.md)。双真实惰性导子的α/ϖ²模ϖ精确为uv·M，M∈Fp有完整prime-to-p扭点E₁*公式。BF只用于真实rank0邻；实核p与Lie因子p、判别式、两Tamagawa及唯一λ均核清，M≠0直接迫固定E17的整个通常Sha[p∞]=0。

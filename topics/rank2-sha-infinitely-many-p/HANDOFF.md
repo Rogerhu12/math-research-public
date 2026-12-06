@@ -40,9 +40,11 @@ R1173–R1178 的一侧Katz平方、指定Heegner全深极限、唯一辅助BK�
 
 - [R1186](results/R1186-sieved-primitives-and-the-same-primes-central-denominators.md)：固定筛真实Euler primitive：p>(N+1)/K的分母只能在m=p−χp，出现即原whole有限；log lcm−首层见证和≤(2/K+o)N。全深补篇保T_p≠0的所有a并支付惰baseline；真分母增长下界仍缺。
 
+- [R1187](results/R1187-a-fixed-rank-at-least-two-curve-from-the-simple-flex.md)：E44217有独立有理点的初等三次下降；T9H3真原源全6n满足h6n/[720n(−108·17·34⁶)^(n−1)]∈1+3Z3。普通principal只见角0，空间一次只见角1，简单flex不给横向导数。
+
 ## 当前接续
 
-projective：R1186已付所有大分母的当素中央识别和全深成本，当前攻真实lcm增长；转实际Gaussian heat-Borel与固定水平theta微分，须保原单系数及全部卷积。arithmetic：R1185原生Fp混合矩仍需无穷p非零；固定weight1截面与真实CM normalizer标记继续。global：E44217固定rank2简单flex完整稿待根审；其3切向不能代ordinary weight切向，继续新全局输入。两库均恢复实际pull：私库23:56、公开00:03；README无变，QUEUE仍本会话进行中。
+global：R1187新固定E44217实际源已付，转(S,H3,T9S,T9H3)四源的真实multiplicative关系；没有从空间切向推weight非零。arithmetic：固定definite B的权2整数源可能保原normalizer双log，需真正Brandt格跨度或其他水平非零；R1185仍为原门。projective：惰性首digit的fixed-level holomorphic divided Bol与ordinary全深log-theta稿正在根审和原CM点评价非零研究。公开00:03、私库23:56实际pull成功；R1186 CAS重试触发的后续pull又遇ENOSPC，未冒报成功，规则hash仍旧。
 
 ## 公共计算回执
 
@@ -64,6 +66,6 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 根及题README完整已读；每小时至少实际pull，每次比较两README，有变只读差异并立即执行。每条结论即推，非快进立即pull/rebase再推，不force；不改根LOG；凭据仅命令行。显式Astra/ultra子代理，专职global。单md≤100KB，HANDOFF≤10KB，open尽量≤30KB。断连仍推导、保存稿和退避恢复；API不冒充实际pull。
 
-- 公开最后成功实际 pull：2026-12-06 00:03:12 UTC回执，读到 cd6c584d29cec20cc70e6a3edbc492d97eaf8690；根/题README相对已读17a1fc的diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。已核并备份后跳过本会话重复R1177；原public工作树恢复并实际pull exit0。
-- 私库最后确证实际pull：2026-12-05 23:56:43 UTC回执，bf31f9a53ada7dba4541ab9cf4d693cc4e0b8355；根README blob仍 f91824ac60d4bc6180e9920d249caacfde83f714（与已读77f451相同），QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。ENOSPC后以独立depth1/blob:none稀疏检出恢复，实际ff-only pull exit0；当前私库路径 math-research-private-active，旧私库及恢复引用均保留。
+- 公开最后成功实际 pull：2026-12-06 00:27:37 UTC，读到 e758e3b10484271ddc8f854da4dfc8d9e66771f1；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
+- 私库最后确证实际pull：2026-12-05 23:56:43 UTC回执，bf31f9a53ada7dba4541ab9cf4d693cc4e0b8355；根README blob仍 f91824ac60d4bc6180e9920d249caacfde83f714（与已读77f451相同），QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。ENOSPC后以独立depth1/blob:none稀疏检出恢复，实际ff-only pull exit0；当前私库路径 math-research-private-active，旧私库无未推提交的副本已回收，其main=77f451和祖先恢复点9a3bfba均已发布并有回执，当前工作副本保持完整。
 - 本次API根/题规则核验：2026-12-06 00:04:50 UTC，读到9571d3064d3ea885fca17588b3ff385597f84f95，hash仍同上。

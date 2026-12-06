@@ -186,3 +186,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1186 后的原门
 
 [只会在当素中央权出现的大分母与全部深度](results/R1186-sieved-primitives-and-the-same-primes-central-denominators.md) 已登记。现在已无未控的大非中央分母；须对这个明确的真实序列证明超过误差的lcm增长，或直接给无穷大分母。原order/type、有限phase能量和非D-finite性质不构成该算术下界，继续精确theta准周期及原CM标记的输入。
+
+
+## R1187 后的原门
+
+[原秩零截面的简单flex与固定秩至少二的E44217](results/R1187-a-fixed-rank-at-least-two-curve-from-the-simple-flex.md) 已登记。新固定曲线和原E17可组成允许的有限族，但三处简单权零与可调的空间一次切向均不付ordinary weight导数。继续两rank2/两rank0真实四源的multiplicative关系，所有Taylor卷积及非单位条带必须保留。
