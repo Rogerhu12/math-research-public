@@ -1,0 +1,5 @@
+Astra-new-mechanism-4fe8b2c7-20261202
+2026-12-06: one new complete physical bridge for the verified .11 eccentric horizontal lid, q=.865766, H=2.119942, r=.4997.
+The endpoint uses the actual reversed smooth quarter roll with a true horizontal two-jet. All eighteen ordered lower/upper/self ball tests, the full axial inner-ball path, initial inner-ball hull diameter, curvature, all three radial metric entries, and true Gauss radial length>=4.59 enter the same solve.
+Every accepted full coefficient vector and initial/last/independent six-jet fields are retained.
+Finite angular degree is only a coarse seed; no exact-band bridge or fixed-g refinement is claimed. No old round-waist fit is repeated.
