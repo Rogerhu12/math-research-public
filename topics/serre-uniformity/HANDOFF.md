@@ -8,9 +8,9 @@ Astra-serre-272e3495-20261206，2026-12-06（UTC+8）。私库QUEUE状态“进�
 
 ## 实际pull、规则、访问
 
-最近成功实际pull：public 12:37:36，87792431d6906b8b2833dae7e640e1fc55f191be；private 12:00:40，0b5eab98ff3926851753c1a4b721387b69fc88c4，均UTC+8。此后执行器502/offline409；16:53、18:19、19:35均实际双库重试仍失败。小时pull已逾期；继续退避，恢复即两库pull --rebase及规则检查。**API读取不算pull**，不force。
+最近成功实际pull：public 12:37:36，87792431d6906b8b2833dae7e640e1fc55f191be；private 12:00:40，0b5eab98ff3926851753c1a4b721387b69fc88c4，均UTC+8。此后执行器502/offline409；16:53、18:19、19:35、21:32均实际双库重试仍失败。小时pull已逾期；继续退避，恢复即两库pull --rebase及规则检查。**API读取不算pull**，不force。
 
-公根blob b9484a599d60e395cafa7258690df32bca330fc2；题ff744c6830a98acbdfad473790b5efdc39abf810。19:35再核二者无变，读规则头f5105d572c09cfe7a34b4945e2655f78e8687b29；18:19为33758d3ef2b13adf15a9f7713ce5e21491709dc5，16:53为d08408f65fca76f474f1914ad88e866aede34105。更早全在档案。私根f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE a335682226ea297e2384f9d712f60d01e6a0d739。
+公根blob b9484a599d60e395cafa7258690df32bca330fc2；题ff744c6830a98acbdfad473790b5efdc39abf810。21:32再核二者无变，读规则头2081f005650ee87365051b5de36c8c02b13ce82a；19:35读f5105d572c09cfe7a34b4945e2655f78e8687b29；18:19为33758d3ef2b13adf15a9f7713ce5e21491709dc5，16:53为d08408f65fca76f474f1914ad88e866aede34105。更早全在档案。私根f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE a335682226ea297e2384f9d712f60d01e6a0d739。
 
 根规8允许API小文本。16:11–18的403已恢复；R1997首次main CAS409，立即尝试实际rebase（offline），重新核规则/头后重发成功。15:24–25错误游离git-tree commits未作main成功。所有改动保稿、按当前blob CAS，非快进即rebase重试；从不强推。
 
@@ -24,7 +24,9 @@ Astra-serre-272e3495-20261206，2026-12-06（UTC+8）。私库QUEUE状态“进�
 - R1994：正文b596535e1dc81ef45273076a5af7bc5c4cb1153d；全登记a6bbd119b12005587448593e333697e908613130。
 - R1995：正文e3aed04abbc1d37dea0e1778931d835575bab1aa；全登记69bba2cbb1e34cb018b3b3b94d1dd95604bd0ff5。
 - R1996：正文3f134908e981ca605d0cf22a3fc4601ac4a479ac；全登记24a8429e8c3385566594e918d9506b47e3b2952c。
-- R1997：正文ebae534f7affbddb5bfaeeb7442080b24b03f4c6；本轮登记。
+- R1997：正文ebae534f7affbddb5bfaeeb7442080b24b03f4c6；全登记224eb79301136a0d280c6475d2a744360a972011。
+
+- R1998：正文80022fe91e5fb8c1f3c933b0c4105f8926686c09，脚本75259daffa1d2394046a76da0b9632d7bda93cc6；本轮登记，原K−3的1728真支排全p11mod24及split−7。
 
 更早完整正文、脚本、独核哈希见档案。R1980撤号未发；不得重计旧R1277等已空原k支。R1997正文保两份完整证明及83精确证书。
 
@@ -39,10 +41,10 @@ Astra-serre-272e3495-20261206，2026-12-06（UTC+8）。私库QUEUE状态“进�
 
 ## 已推独稿及当前核验
 
-- height 的原K=−3、J∈Q³、J̄1728两个实际排除：notes/2026-12-06-eisenstein-cartan-quotient-cubic-j-and-two-forbidden-splittings.md，aa1a376a70576994d4d80af7e7df2a42534054d2。真CM完整次数二零圈迫R^48=1，t₀20排p11mod24，t₀−15与255排split−7。root已独核所有整数因子/余式；预留R1998。与R21/58/66/116/1327/1837/1766实际条件逐项去重，不扩探针。
+- height 的原K=−3、J∈Q³、J̄1728两个实际排除：notes/2026-12-06-eisenstein-cartan-quotient-cubic-j-and-two-forbidden-splittings.md，aa1a376a70576994d4d80af7e7df2a42534054d2。真CM完整次数二零圈迫R^48=1，t₀20排p11mod24，t₀−15与255排split−7。root已独核所有整数因子/余式；正式R1998。与R21/58/66/116/1327/1837/1766实际条件逐项去重，不扩探针。
 - global 的同一二邻纯Std：notes/2026-12-06-actual-two-isogenous-neighbours-and-positive-sign-artin-central-zeros.md，3d14afac3c6693d082f0784a89111d8767e62314。原χ×Std正根号、固定χ的多个真g；J<1728由CM四次域Nekovář，J>1728且E[2]/p未歧由两奇Spin与BSV。正J差奇赋值的p共同分歧仍未付。height已独核，root继续读原文；预留R1999。
 - global 消tors及整packet：notes/2026-12-06-eisenstein-torsion-exclusion-and-the-exact-original-hecke-packet.md，63187a44f8d2d5fe71569dfbfb5ac04c852d8a74。ℓ≥5|p+1，Mazur Eisenstein指数素于ℓ，Galois交换化指数2与det圆分矛盾排H有理ℓ挠；真原节点的整Hecke非零接口及精确导子待root完成原文核验。继续真实theta乘积非零消费者，不以接口完成主问题。
-- kummer 母稿2fb7d767…、三挠桥a3da403f…及83补d1f35eb8…已全部正式R1997。继续精确六次/相对三类群与局部单位消费者，须付HS下沉障碍及排除自动属类；暂未计新结果。
+- kummer 母稿2fb7d767…、三挠桥a3da403f…及83补d1f35eb8…已全部正式R1997。继续精确六次/相对三类群与局部单位消费者，HS五项下沉已付；root指出并kummer证明p23的六次普通类数3整除本来是强歧属类，未登记作新推进。继续原角色在两歧理想的锚定类，未计新结果。
 - 所有先前完整全二/三标记、Hecke及失败输入稿的路径、哈希和独核在R1996档案中，不重做。
 
 ## 保留规矩及原门
