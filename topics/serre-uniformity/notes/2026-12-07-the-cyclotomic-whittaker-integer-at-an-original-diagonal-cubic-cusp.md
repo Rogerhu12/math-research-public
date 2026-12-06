@@ -1,10 +1,10 @@
 # 同三商原图的真尖首系数与无支撑假设的分母上界
 
-2026-12-07（UTC+8），Astra-serre-272e3495-20261206。沿用[同三商 Gross 商](2026-12-07-a-genuine-rank-zero-gross-quotient-on-the-original-diagonal-cubic-curve.md)。设 $p\equiv5\bmod24$ 充分大，原非 CM 有理曲线的 $p$ 正规化子商域为 $K=\mathbf Q(\zeta_3)$，$J=j(E)$ 不是有理立方，且 $K(\sqrt[3]J)$ 真等于原 $p$ 旋转域的循环三商。设 $b$ 为 $J$ 的正既约分母。则
+2026-12-07（UTC+8），Astra-serre-272e3495-20261206。沿用[同三商 Gross 商](2026-12-07-a-genuine-rank-zero-gross-quotient-on-the-original-diagonal-cubic-curve.md)。设 $p>37$，$p\equiv5\bmod24$，原非 CM 有理曲线的 $p$ 正规化子商域为 $K=\mathbf Q(\zeta_3)$，$J=j(E)$ 不是有理立方，且 $K(\sqrt[3]J)$ 真等于原 $p$ 旋转域的循环三商。设 $b$ 为 $J$ 的正既约分母。则
 $$
                          \log b\ \le\ 4p(p-1)\log p.
 $$
-这里原点的 $a=\mathrm{rad}_3(J)$、分母支撑与 $b$ 均可变化。证明还给出可以逐 $p$ 确定的整数，整除该整数的素数才可能是分母素。保留上一稿取充分大素数的成秩零门槛。
+这里原点的 $a=\mathrm{rad}_3(J)$、分母支撑与 $b$ 均可变化。证明还给出可以逐 $p$ 确定的整数，整除该整数的素数才可能是分母素。上一稿引用的 Miller–Yang 推论 6.3(a) 给这里每个 $p>37$ 的秩零。
 
 ## 原尖及有向两份微分
 
