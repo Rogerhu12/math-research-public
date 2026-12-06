@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "255: receive actual H080 held history and a60 M11 branches without new integration, correct only the measured H020 4096-source residual, and compare the actual H010 low30 field in nested meridional and material spaces.",
+  "purpose": "256: receive measured hand-contact half steps, original held histories and real 60-degree M11 branch states; preserve actual free-phase H040 peak and resume only the unfinished same-source saddle section.",
   "jobs": [
     {
-      "name": "read-H080-soft-sync-actual-246-entire-accepted-prefix-and-return",
-      "script": "read_H080_soft_sync_actual_246_outgoing_and_returning_held_states_4f20805d.py",
+      "name": "read-H080-measured-short-history-and-H060-actual-4131-source-archive",
+      "script": "read_H080_actual_held_path_short_archive_and_H060_high_order_continuation_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_soft_sync_actual_246_outgoing_and_returning_held_states_4f20805d.json",
+        "{task}/parameters/read_H080_actual_held_path_short_archive_and_H060_high_order_continuation_4f20805d.json",
         "--plan-sha256",
-        "77244326279fd9dc0fc7beb30074db01269a6d4fe6df10cf337938722644776e",
+        "5b7258b08836ed20d61ba34e62bdd74b5f3ec2ae4f9ee2b7061aa1545f57b915",
         "--out",
         "{out}",
         "--grid-dir",
@@ -17,44 +17,22 @@
       ]
     },
     {
-      "name": "contact-H020-soft-free295-from-actual-4096-gradient-and-two-springs",
-      "script": "contact_H020_soft_free295_actual_4096_gradient_and_stationary_field_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H020_soft_free295_actual_4096_gradient_and_stationary_field_4f20805d.json",
-        "--plan-sha256",
-        "91041f3881676ddf5b0bb3f4b550ce40374237a009ddf8fba336ea8527e270bc",
-        "--cache",
-        "{cache}",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "14000",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "read-a60-M11-measured-affine-well-saddle-and-original-source-cursors",
-      "script": "read_a60_M11_affine_endpoints_from_measured_original_branches_4f20805d.py",
+      "name": "read-a30-K81-thin-upper-flank-after-completing-the-second-source",
+      "script": "read_a30_K81_upper_flank_from_the_completed_thin_wall_continuation_4f20805d.py",
       "args": [
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
         "--request",
-        "parameters/read_a60_M11_affine_endpoints_from_measured_original_branches_4f20805d.json",
+        "parameters/read_a30_K81_upper_flank_from_the_completed_thin_wall_continuation_4f20805d.json",
         "--request-sha",
-        "c7b892b33f1b766703817074beeefabc829884d671c09c6e2ab6dc142c869c06"
+        "38ac470e8cfd47f5f1301ae5b220098860603817577cbb4556c7ccade2a85999"
       ]
     },
     {
-      "name": "H010-low30-nested-4035-radial-and-material-free-amplitude-response",
-      "script": "amplitude_H010_actual_low30_combined_shoulder_and_phase_response_4f20805d.py",
+      "name": "a60-M11-affine-saddle-from-second-section-108-and-its-measured-minimum",
+      "script": "fold_a60_M11_saddle_from_the_second_108_block_source_and_original_minimum_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -62,14 +40,12 @@
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/H010_actual_low30_combined_shoulder_and_phase_response_4f20805d.json",
-        "--plan-sha",
-        "8197ccb89a1ee16acc0bee96faf76b6f587a11be3216f4e50b34eada0fc7746b",
+        "--request",
+        "parameters/fold_a60_M11_saddle_from_the_second_108_block_source_and_original_minimum_4f20805d.json",
+        "--request-sha",
+        "ea7374cfc897e294ae96d543086d444d065cb2c64c9c1ad9bec181f615583e4a",
         "--minutes",
-        "265",
-        "--max-steps",
-        "120"
+        "265"
       ]
     }
   ]

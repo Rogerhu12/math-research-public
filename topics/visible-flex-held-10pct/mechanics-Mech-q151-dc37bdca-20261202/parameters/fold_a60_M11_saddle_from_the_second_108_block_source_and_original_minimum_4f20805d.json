@@ -1,0 +1,33 @@
+{
+  "archive_registration": [
+    "parameters/read_a60_M11_affine_endpoints_from_measured_original_branches_4f20805d.json",
+    "c7b892b33f1b766703817074beeefabc829884d671c09c6e2ab6dc142c869c06"
+  ],
+  "actual_readback": [
+    "results/runs/47626063811/extension-1-read-a60-M11-measured-affine-well-saddle-and-original-source-cursors/output/actual_a60_M11_affine_pair_and_source_cursors.json",
+    "93604ec534d5162027669eff7bbbcc94cbdab9c0f202a86d13af42c22c37518b"
+  ],
+  "prior_minimum": [
+    "results/source_receipts/a60_M11_measured_affine_minimum_and_current_saddle_section_4f20805d.json",
+    "55d9ac22e0f22a40d0dd6fa91bdad6e78697be8ca83b4e328478ea2d76742703"
+  ],
+  "reader_sha256": "83eececf8790c642888f6f738820973384e77d82397a268bbd14a588c658d220",
+  "middle": "25f96cc91c9b0e3cd9003c86b652a3b8c5eb0f661342a850135af54108d348b1",
+  "accepted_minimum": "289e6db38f3854ba2c5ddaa91629e2a8ea8b30e0a77f5db15ee06333a212bc8b",
+  "first_saddle_section": "1178ae000937e8167380e0719ef6c63b955bd8023924ec80d0046103b1d42988",
+  "saved_G3_state": "5c4f47516702eeb7e5ba7710fd8684f5b8ba17c85833b64c917362b6eb963712",
+  "nodes": {
+    "saddle-M11-01": [
+      "results/runs/47626063811/extension-1-read-a60-M11-measured-affine-well-saddle-and-original-source-cursors/output/M11_original_sections/saddle-M11-01.json",
+      "1262410aaad1c730981b8d1a8c39142347402d1b33e6fb0e424a48fccac4e27d"
+    ],
+    "saddle-M11-02": [
+      "results/runs/47626063811/extension-1-read-a60-M11-measured-affine-well-saddle-and-original-source-cursors/output/M11_original_sections/saddle-M11-02.json",
+      "9309a3d664776ccdb52e4fd989304a175e1eb07fc1c2e4fda7d72c63b00489ba"
+    ],
+    "same_middle_M11": [
+      "results/runs/47626063811/extension-1-read-a60-M11-measured-affine-well-saddle-and-original-source-cursors/output/M11_original_sections/same_middle_M11.json",
+      "fcf11e1d9913dbb449bc7dfb83a62a95808902bb36c386c9ec2f11289a5b474b"
+    ]
+  }
+}

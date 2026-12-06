@@ -1,0 +1,18 @@
+{
+  "name": "a60-M11-affine-saddle-from-second-section-108-and-its-measured-minimum",
+  "script": "fold_a60_M11_saddle_from_the_second_108_block_source_and_original_minimum_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a60_M11_saddle_from_the_second_108_block_source_and_original_minimum_4f20805d.json",
+    "--request-sha",
+    "ea7374cfc897e294ae96d543086d444d065cb2c64c9c1ad9bec181f615583e4a",
+    "--minutes",
+    "265"
+  ]
+}

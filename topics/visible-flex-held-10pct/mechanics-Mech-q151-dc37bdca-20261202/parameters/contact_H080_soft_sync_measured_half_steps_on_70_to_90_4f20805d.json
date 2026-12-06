@@ -1,0 +1,79 @@
+{
+  "case": "read-H080-actual-70-to90-fine-steps-and-independent-8192-free270",
+  "reader_source": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d",
+  "reader_archive": {
+    "id": 15977600957,
+    "name": "q151-extension-47624028778-1-read-H080-actual-70-to90-fine-steps-and-independent-8192-free270",
+    "bytes": 27211,
+    "hash": "sha256:5b96d0eaee623e6d463201df1d6999fbf99dc44e37ff025af75b78758445cc1a",
+    "head": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d"
+  },
+  "inputs": {
+    "manifest": {
+      "publication": "996f25e9a06d87f0147e4d32d44f875bac0cb2ce",
+      "path": "results/runs/47624028778/extension-1-read-H080-actual-70-to90-fine-steps-and-independent-8192-free270/run.json",
+      "bytes": 3279,
+      "sha256": "b3f403a75b53b6eb76d09bb981fc1d0097d310304e8b7770e4a78f94e9adb657"
+    },
+    "segment": {
+      "publication": "996f25e9a06d87f0147e4d32d44f875bac0cb2ce",
+      "path": "results/runs/47624028778/extension-1-read-H080-actual-70-to90-fine-steps-and-independent-8192-free270/output/fine/angle_step_segment.json",
+      "bytes": 14334,
+      "sha256": "849801d9015b644106e0885251be4fe320c802c12261187e4c6d2f09580a41be"
+    },
+    "coarse": {
+      "publication": "36f9c3625126a901552da587bc98bfba64c6f2a0",
+      "path": "results/contact_H080_soft_sync_206_accepted_first_return_prefix_4f20805d.json",
+      "bytes": 59311,
+      "sha256": "6b0c6cb70b13bea6e10c240ae41d0bdc03ef67a2241c62eba9b9d43b730bb0f3"
+    },
+    "i15": {
+      "publication": "996f25e9a06d87f0147e4d32d44f875bac0cb2ce",
+      "path": "results/runs/47624028778/extension-1-read-H080-actual-70-to90-fine-steps-and-independent-8192-free270/output/fine/measured_control_015.json",
+      "bytes": 2068,
+      "sha256": "898b37600b27ebd66560ddfe5b1bdcc38488ac9f26880cf4b1589c5c33b86af4"
+    },
+    "i16": {
+      "publication": "996f25e9a06d87f0147e4d32d44f875bac0cb2ce",
+      "path": "results/runs/47624028778/extension-1-read-H080-actual-70-to90-fine-steps-and-independent-8192-free270/output/fine/measured_control_016.json",
+      "bytes": 8019,
+      "sha256": "3017235a26453884b790a38f740ca6e021c2d69caf4553e5c0152e23c145d8a3"
+    },
+    "i17": {
+      "publication": "996f25e9a06d87f0147e4d32d44f875bac0cb2ce",
+      "path": "results/runs/47624028778/extension-1-read-H080-actual-70-to90-fine-steps-and-independent-8192-free270/output/fine/measured_control_017.json",
+      "bytes": 2066,
+      "sha256": "2d67e6576e677142f00360c996119342c7050ffec4577e9999daf979f598b91f"
+    },
+    "i18": {
+      "publication": "996f25e9a06d87f0147e4d32d44f875bac0cb2ce",
+      "path": "results/runs/47624028778/extension-1-read-H080-actual-70-to90-fine-steps-and-independent-8192-free270/output/fine/measured_control_018.json",
+      "bytes": 9402,
+      "sha256": "e11c289d10a9da7acb87e26815cc0b9d8d6e1bb92730e41dbbbaa29e8155a227"
+    },
+    "i19": {
+      "publication": "996f25e9a06d87f0147e4d32d44f875bac0cb2ce",
+      "path": "results/runs/47624028778/extension-1-read-H080-actual-70-to90-fine-steps-and-independent-8192-free270/output/fine/measured_control_019.json",
+      "bytes": 2067,
+      "sha256": "e60f65cc025470cf30ad8cd71ecb590f104b3b82762d8f5e3faecb50f7be211f"
+    },
+    "i20": {
+      "publication": "996f25e9a06d87f0147e4d32d44f875bac0cb2ce",
+      "path": "results/runs/47624028778/extension-1-read-H080-actual-70-to90-fine-steps-and-independent-8192-free270/output/fine/measured_control_020.json",
+      "bytes": 8030,
+      "sha256": "569556d445adbf351eecde15fb9a481f92817757015c2374deb88d42fcd32e6f"
+    },
+    "i21": {
+      "publication": "996f25e9a06d87f0147e4d32d44f875bac0cb2ce",
+      "path": "results/runs/47624028778/extension-1-read-H080-actual-70-to90-fine-steps-and-independent-8192-free270/output/fine/measured_control_021.json",
+      "bytes": 2067,
+      "sha256": "2516e076b7b9a6ce6507d0194e561cd2685c4652bdd65c9779aec22bb6fe237c"
+    },
+    "i22": {
+      "publication": "996f25e9a06d87f0147e4d32d44f875bac0cb2ce",
+      "path": "results/runs/47624028778/extension-1-read-H080-actual-70-to90-fine-steps-and-independent-8192-free270/output/fine/measured_control_022.json",
+      "bytes": 8040,
+      "sha256": "6160a0d10fbe9052fc75bbfb88b279955d9185647b4608e134e1800df1126c26"
+    }
+  }
+}

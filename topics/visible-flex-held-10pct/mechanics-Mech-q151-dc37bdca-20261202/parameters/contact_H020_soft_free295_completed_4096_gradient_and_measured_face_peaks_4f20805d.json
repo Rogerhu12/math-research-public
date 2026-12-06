@@ -1,0 +1,44 @@
+{
+  "inputs": {
+    "manifest": {
+      "publication": "defd8cc361f6be02e2c8d8052f8a26e9845119c3",
+      "path": "results/runs/47600992866/extension-1-contact-H020-soft-free-295-1931-finish-independent4096-from-terminal-arrays/run.json",
+      "bytes": 6073,
+      "sha256": "56ef6387d48cb65df900be288d08139e00c9725308b50b08b51f5f577965f458"
+    },
+    "terminal": {
+      "publication": "defd8cc361f6be02e2c8d8052f8a26e9845119c3",
+      "path": "results/runs/47600992866/extension-1-contact-H020-soft-free-295-1931-finish-independent4096-from-terminal-arrays/output/field/terminal.json",
+      "bytes": 38000,
+      "sha256": "11578960a418a6deee087c2c1713d367456d199a2e846d9ef85ede361cc85a04"
+    },
+    "pointer": {
+      "publication": "defd8cc361f6be02e2c8d8052f8a26e9845119c3",
+      "path": "results/runs/47600992866/extension-1-contact-H020-soft-free-295-1931-finish-independent4096-from-terminal-arrays/output/field/progress.json",
+      "bytes": 8157,
+      "sha256": "7a7246ae53f3bd8e5b1b2659535f75713a05cd9a49ac02d5578376ff24032fec"
+    },
+    "previous": {
+      "publication": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d",
+      "path": "results/contact_H020_soft_free_1931_source2048_accepted_before_4096_4f20805d.json",
+      "bytes": 13550,
+      "sha256": "22e272def6cbffddd88f3a52cf7b0b0ab1315800c8b8efdd779949cf41407ad4"
+    },
+    "stop": {
+      "publication": "defd8cc361f6be02e2c8d8052f8a26e9845119c3",
+      "path": "results/runs/47600992866/extension-1-contact-H020-soft-free-295-1931-finish-independent4096-from-terminal-arrays/output/failure_small.json",
+      "bytes": 3484,
+      "sha256": "c087b235c51c2f2c13265231b02d8c6c6ed4f6525f203dff5690bb79ef92c300"
+    }
+  },
+  "case": "contact-H020-soft-free-295-1931-finish-independent4096-from-terminal-arrays",
+  "producer": "16d955a32ea075f2466e0a8b1dcaf73ef2181ea3e7a0acda6191d5a8449cde25",
+  "archive": {
+    "archive_id": 15976309106,
+    "archive_name": "q151-extension-47600992866-1-contact-H020-soft-free-295-1931-finish-independent4096-from-terminal-arrays",
+    "archive_bytes": 146358,
+    "archive_sha256": "e196d0263fa15e3db740f3f7dd0936d58a0affb04c98658fd5558ebccfcc3854",
+    "run_id": 47600992866,
+    "source_commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca"
+  }
+}

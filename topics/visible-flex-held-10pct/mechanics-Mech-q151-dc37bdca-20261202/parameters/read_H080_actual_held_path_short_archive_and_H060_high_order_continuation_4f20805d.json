@@ -1,0 +1,54 @@
+{
+  "held_reader": "e479e91f2e5114715c1bf8cfbadab2f895ab155d1a66580679cefef65ea59ef9",
+  "high_source_reader": "f0f967a3db418324ac89872cc7213355817376e24c70f340008c66ad679985ee",
+  "H080_soft_sync": {
+    "archive": {
+      "run_id": 47626063811,
+      "job_id": 146008298195,
+      "source_commit": "85e69e069b2a354a414ab0bf9bfed1ef4aaa8c04",
+      "archive_id": 15978575308,
+      "archive_name": "q151-extension-47626063811-1-read-H080-soft-sync-actual-246-entire-accepted-prefix-and-return",
+      "archive_bytes": 231621,
+      "archive_sha256": "93cee470165dd408ed1e3d94961c6d42ff3d612c358f0176b79a3e1ff24f971c"
+    },
+    "worker": [
+      "scripts/read_H080_soft_sync_actual_246_outgoing_and_returning_held_states_4f20805d.py",
+      "45461606c0dfa513cb0382113f353f5239daf6f2fe760997557d1ca8109f926b"
+    ],
+    "plan": [
+      "parameters/read_H080_soft_sync_actual_246_outgoing_and_returning_held_states_4f20805d.json",
+      "77244326279fd9dc0fc7beb30074db01269a6d4fe6df10cf337938722644776e"
+    ],
+    "job": [
+      "parameters/read_H080_soft_sync_actual_246_outgoing_and_returning_held_states_4f20805d_job.json",
+      "c086b38c46a3f58588394dc92aa0a60d44c0880635ad4804e99701691db690cd"
+    ]
+  },
+  "H060_fixed_free": {
+    "archive": {
+      "run_id": 47600992866,
+      "job_id": 145931187413,
+      "source_commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca",
+      "archive_id": 15977401640,
+      "archive_name": "q151-extension-47600992866-1-contact-H060-fixed-free-from-last-actual-4131-state-through-first-return",
+      "archive_bytes": 134432131,
+      "archive_sha256": "fee7fd7a1af3f9998f0e3f97ceff6ef05b6c814502154228002c1618dfdc3466"
+    },
+    "worker": [
+      "scripts/contact_H060_4131_continue_from_signed_latest_measured_history_4f20805d.py",
+      "7adca8b451e02afd7bff17489e0ff3ca7c5cac0cbd19c21d25eb5cd09cf37aaf"
+    ],
+    "registration": [
+      "parameters/contact_H060_4131_continue_from_signed_latest_measured_history_4f20805d.json",
+      "1fd8ee50b1d1ed90928ae0bd13e603efc6172e403feee971465c95fb2d76f75a"
+    ],
+    "job": [
+      "parameters/contact_H060_4131_continue_from_signed_latest_measured_history_4f20805d_job.json",
+      "8ce8083f619d977a3da872fb929444365a0efe431ffc4d17fa457223eaded7f0"
+    ],
+    "accepted14": [
+      "results/contact_H060_fixed_free_215_measured_first_return_through65_4f20805d.json",
+      "67ca571e25e76faee661211d4de9f15e9310f8d6895fcc4c15565d0befb9dde6"
+    ]
+  }
+}
