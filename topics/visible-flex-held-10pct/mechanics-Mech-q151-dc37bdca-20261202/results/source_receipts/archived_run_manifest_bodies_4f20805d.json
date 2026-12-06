@@ -7317,6 +7317,14 @@
       "producer_script": "read_ten_actual_grip_prefixes_from_151_to_200_4f20805d.py"
     },
     {
+      "path": "results/runs/47585025169/extension-1-contact-H020-soft-sync-measured-55-and-next-field-to-first-return/run.json",
+      "bytes": 30107,
+      "sha256": "93f18272827a43526f19c88401b492ded83cd91275f8d4e26ec38be173163b51",
+      "git_blob": "8a6e4122981801e7a43e0aa4b12a3ba6a764ec2b",
+      "source_commit": "dc558dda53cd395c8dec46c03f1a41356fcb92c2",
+      "producer_script": "contact_H020_soft_sync_H080_soft_free_saved_current_material_after_220_4f20805d.py"
+    },
+    {
       "path": "results/runs/47585025169/extension-1-contact-H040-soft-free270-2435-continue-measured-8192-source-tiles/run.json",
       "bytes": 5762,
       "sha256": "190f232e7fa446bba81b94f16ceeff36b21056da356acca909124f0bd1347bed",
