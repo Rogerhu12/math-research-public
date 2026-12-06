@@ -51,7 +51,7 @@ def main(root,dest):
     all_report=[]
     for which,sl,H in [(2,2.5151701,4.6157441),(3,2.5198036,4.60295096)]:
         ix=cuts[which];rr=1/sl
-        rgs=rims(g,ix,sl,H,1.)
+        rgs=[rims(g,ix,sl,H,R) for R in (1.,1.001)]
         uu=g['u'][::2];rs=np.unique(np.r_[np.round(np.linspace(0,ix,39)).astype(int),ix])
         radii=g['P'][rs];Z=np.stack([radii[:,None]*np.cos(uu),radii[:,None]*np.sin(uu)],axis=-1)
         keep=np.ones(Z.shape[:2],dtype=bool);keep[0,1:]=False
