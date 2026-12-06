@@ -80,7 +80,7 @@ def solve(data,fields,S):
         weight=np.atleast_2d(weight)
         if weight.shape[-1]!=len(x):weight=weight.T
         dA=weight@a
-        den=weight@np.linalg.norm(np.cross(fit.tangent(D[0]['W'])[:,0],fit.tangent(D[0]['W'])[:,1]),axis=1)+live.core.HARD
+        den=weight@np.linalg.norm(np.cross(fit.tangent(D[0]['W'])[:,0],fit.tangent(D[0]['W'])[:,1]),axis=1)+fit.core.HARD
         row=np.zeros((len(weight),n));row[:,slices[7]]=dA/den[:,None];lines(row,np.zeros(len(weight)),.000004,False)
     k,V,_,_=tm.field_rows(S['W'],S['N']);X=S['W'][0];amax=abs(k).max(axis=1)
     ids=np.argsort(amax)[-200:]
