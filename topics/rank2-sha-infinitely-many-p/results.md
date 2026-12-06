@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1199（已证明）**　[两条固定秩一探针在原旧二维空间张满](results/R1199-two-fixed-rank-one-probes-in-the-original-old-plane.md)。固定E289与E83521的真单惰素一次项，逐q等价其固定有理点在Fq/p非零；对每个充分大p两类真实Chebotarev素数给对角检测，原17旧二维空间被张满。2处完整三线性Hom为零，禁止直接点乘冒充原二阶。
+
 - **R1198（已证明）**　[两原测度的固定幺正树值与准确中心权](results/R1198-the-fixed-unitary-tree-values-of-the-two-original-measures.md)。原双源管M_j(t)经π^j归一为同一固定有限Eisenstein数集W_j(t)，C=2⁴3⁴717同时清分母。原p²交叉谱、中心Z_g=ε/δΣ[j_g(t)]c W₂(t)、全树递推及Fermat商首位均精确，所有原相位和primitive/imprimitive层保留。
 
 - **R1197（已证明）**　[固定conductor-14六扭族的严格秩与有理点](results/R1197-certified-ranks-and-points-for-the-fixed-conductor-fourteen-family.md)。公开四作业严格闭合24曲线ellrank区间；新增D47184452、−52479、−15166431三条精确秩二曲线。五对秩二有理点另有ℓ11的两处投影独立行与排11扭的第三处证书，独立Python逐点验算通过。

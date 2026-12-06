@@ -177,3 +177,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1198 后的原门
 
 [两原测度的固定幺正树值与准确中心权](results/R1198-the-fixed-unitary-tree-values-of-the-two-original-measures.md) 已登记。真实原中心现在是固定有限值集在p²层的一个指定带权和。有限状态、非加权Hecke递推或逐斜率反对称非零仍不支付tame平均后的中心非零及小绝对值；继续核实际全局JL谱及同一中心权，不以范围有限偷换符号分布。
+
+
+## R1199 后的原门
+
+[两条固定秩一探针在原旧二维空间张满](results/R1199-two-fixed-rank-one-probes-in-the-original-old-plane.md) 已登记。真实单惰素probe已不需小q筛或预设复非零，但仍须将同一原双惰素卷积X或Y接到这两次检测。旧2处完整Hom零排除直接三乘积；换测试向量不消除此障碍。

@@ -30,13 +30,7 @@ R1183–R1185 的唯一系数素位、同p多惰导子、rank-zero邻与原双lo
 
 R1186–R1190 的原筛primitive、固定E44217秩下界、Eisenstein双log、固定整Brandt源及真固定层模形式输入，逐字归档于 [截至R1194的交接](notes/2026-12-06-handoff-through-r1194.md)。原分母增长、指定混合二次项与指定CM值的水平非零仍未付。
 
-- [R1191](results/R1191-the-four-real-sources-mehler-transform-and-two-cm-weight-directions.md)：四源Mehler给真固定权一theta；原两Hida方向在同CM标记一侧恒零、一侧恢复J_F，双轴差导精确为非零因子×J′F。全局非经典非零仍不付单点评价。
-
-- [R1192](results/R1192-the-two-original-ring-class-logs-on-one-eisenstein-integer.md)：原B=(K,−1)的类数一极大序给M_f=1/48Σ_(Na+Nb=q1q2)W(a+bj)ℓ1(ab)ℓ2(ab)；两个角度均读同一ab，指定和仍缺横向非零。
-
-- [R1193](results/R1193-the-uniform-height-obstruction-for-the-true-first-wild-spectrum.md)：第一wild真实积分谱的非挠K^ab高度给RMS²≥(1−1/p)(1+2c_K²)>1，故该标量RMS办法不闭；真实rankzero对偶迹不属此被排范围。
-
-- [R1194](results/R1194-the-fixed-old-brandt-vector-and-one-s3-theta-convolution.md)：三旧符号−,−,+给原P#=P；W的唯一三次j正线使P(χ²)成为固定S3 theta两原环类扭的加法卷积，Mf=3ΣVδ(a12a0−a1a2)，指定横向非零仍缺。
+R1191–R1194 的四源Mehler、真实双log Eisenstein范壳、第一wild RMS高度障碍及原S3加法卷积，逐字保存在 [截至R1194的交接](notes/2026-12-06-handoff-through-r1194.md)。全局非零不代原CM值；原X/Y内部和及tame中心仍待付。
 
 - [R1195](results/R1195-the-original-centered-rational-trace-and-its-fixed-denominator.md)：原S/H3中心有理trace有固定C=2⁴3⁴717清分母，whole坏迫p|CZ；p19mod24的真实generator检测精确反对称谱，非零与小绝对值仍缺。
 
@@ -46,9 +40,11 @@ R1186–R1190 的原筛primitive、固定E44217秩下界、Eisenstein双log、�
 
 - [R1198](results/R1198-the-fixed-unitary-tree-values-of-the-two-original-measures.md)：W_j=π^j原双source tube质量在固定有限K数集，原center精确Σ中心log·W₂；全树递推及Fermat商首位已付。指定tame加权和非零仍缺。
 
+- [R1199](results/R1199-two-fixed-rank-one-probes-in-the-original-old-plane.md)：E289/E83521一次项逐q等价点约化，联合Kummer给每大p两独立q并张满原17平面；2处完整三线性Hom零，尚无到原二阶的合法乘法。
+
 ## 当前接续
 
-R1199真rank1探针、R1200原X/Y无抵消、R1201真E289全JL与反对称斜率均已根审待逐条推；arithmetic继续原完整X/Y，projective继续实际tame中心Fermat权，global转其他真实CM标记及Gaussian原门。此前R1198本地提交b02因离线未到远端，本次已实际核main无该条，恢复后重建。API限流中，native使用持久工作副本，最近实际pull及QUEUE核验见下。
+R1198已成功推fe6e25cd；R1200原X/Y无抵消、R1201真E289全JL及反对称斜率均已根审待逐条推。arithmetic继续完整Y的变动Kummer类在指定q₂剩余，projective继续原中心的两谐和theta系数，global转Gaussian q5实际旧框及其他CM标记。根新增核HV权一文献，原q+1环类与Shimura q−1须区分。公开持久工作副本已恢复，继续按条推送。
 
 ## 公共计算回执
 
@@ -73,6 +69,6 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 根及题README完整已读；每小时至少实际pull，每次比较两README，有变只读差异并立即执行。每条结论即推，非快进立即pull/rebase再推，不force；不改根LOG；凭据仅命令行。显式Astra/ultra子代理，专职global。单md≤100KB，HANDOFF≤10KB，open尽量≤30KB。断连仍推导、保存稿和退避恢复；API不冒充实际pull。
 
-- 公开最后成功实际 pull：2026-12-06 02:14:00 UTC，读到 6369ca13425dbe13e043aac1dea39aeebf699291；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
+- 公开最后成功实际 pull：2026-12-06 02:17:00 UTC，读到 c5898612087f32cd429368cdc4034b734f907062；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
 - 私库最后确证实际pull：2026-12-06 02:06:00 UTC回收成功回执，6a5c33a388b1d983e8590c3c812dd379ed8dfc83；根README blob仍 f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。
 - 本次API根/题规则核验：2026-12-06 01:54:08 UTC，读到5ede273b08b93abe4e52001091b4d3f04ed0b5d0，hash仍同上。
