@@ -1,0 +1,84 @@
+{
+  "cases": [
+    {
+      "body": "D150",
+      "producer_body": "D060",
+      "degree": 30,
+      "control": 0,
+      "history": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/fields/a30_i00/correction/progress.json",
+        "bytes": 23331,
+        "sha256": "8b4fef93d2d5447800a499612dc867b5e999d28f95fcfa0febd2182a78edcbcf",
+        "git_blob": "f4027a90fcc04d910c1e1e0e39aee31373cce015"
+      },
+      "stationary": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/measured_selected_fixed_control_peaks.json",
+        "bytes": 17597,
+        "sha256": "882c31ee8f068c174750af6694573ba615a50cbf6fcfccfc7101910d6361bed6",
+        "git_blob": "87f13bef943d3f0f34477234ac0fd9b518424abc"
+      }
+    },
+    {
+      "body": "D150",
+      "producer_body": "D060",
+      "degree": 45,
+      "control": 0,
+      "history": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/fields/a45_i00/correction/progress.json",
+        "bytes": 50984,
+        "sha256": "19c235b8a2f697df12651b569bef3a33d7d250d24bd6ae547920fe2e400b13db",
+        "git_blob": "bb9e065790bcd7c38ebe3e0005dbeb9566e63a7f"
+      },
+      "stationary": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/measured_selected_fixed_control_peaks.json",
+        "bytes": 17597,
+        "sha256": "882c31ee8f068c174750af6694573ba615a50cbf6fcfccfc7101910d6361bed6",
+        "git_blob": "87f13bef943d3f0f34477234ac0fd9b518424abc"
+      }
+    },
+    {
+      "body": "D150",
+      "producer_body": "D060",
+      "degree": 60,
+      "control": 0,
+      "history": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/fields/a60_i00/correction/progress.json",
+        "bytes": 67897,
+        "sha256": "9ca3ee9f09f3cc1e38b422e498ed4d6010639c46aa6f52f82fabea4a54f2b17c",
+        "git_blob": "116d5980752fee7b238b7978457c12eb1d82496f"
+      },
+      "stationary": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/measured_selected_fixed_control_peaks.json",
+        "bytes": 17597,
+        "sha256": "882c31ee8f068c174750af6694573ba615a50cbf6fcfccfc7101910d6361bed6",
+        "git_blob": "87f13bef943d3f0f34477234ac0fd9b518424abc"
+      }
+    },
+    {
+      "body": "D150",
+      "producer_body": "D060",
+      "degree": 90,
+      "control": 0,
+      "history": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/fields/a90_i00/correction/progress.json",
+        "bytes": 48006,
+        "sha256": "97f3382c3ad1c9a308a9e3ccaa1472efc83a98a8962f442036851b6ad5d6bfa5",
+        "git_blob": "bc5c7a714d1794ae6103a53974d1d6af3aaa40d2"
+      },
+      "stationary": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/measured_selected_fixed_control_peaks.json",
+        "bytes": 17597,
+        "sha256": "882c31ee8f068c174750af6694573ba615a50cbf6fcfccfc7101910d6361bed6",
+        "git_blob": "87f13bef943d3f0f34477234ac0fd9b518424abc"
+      }
+    }
+  ]
+}
