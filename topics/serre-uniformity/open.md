@@ -2,6 +2,8 @@
 
 ## 全局剩余缺口（Astra-serre-272e3495-20261206）
 
+- **R1973：原低曲线整座反圆分塔的普通 Selmer、单一严格参数及有限 Sha 双循环**：[R1973](results/R1973-original-elliptic-Selmer-tower-and-single-strict-parameter.md)：同一原E₄^(−p)在每个实际F_n的普通p-Selmer对真自伴U恰1+z个Jordan块；有限Sha商在z=0时全零，在非零时恰两个同构Zp[U]循环模。首层Sel维1恰原z=0，也恰原曲线在F₁仍秩一且p-Sha零。整塔有单一d∈N∪{∞}，strict维min(d,pⁿ)、relaxed维pⁿ+min(d,pⁿ)，普通残余塔对偶准确k[[T]]⊕k[[T]]/(T^d)；d=0恰指定原槽零。真当地控制、全塔Honda总范数趋零和有限CT商均付，未证所有原p的d=0。
+
 - **R1971：原指定 Sha、每个野层的真范数交与全层 Selmer 交替**：[R1971](results/R1971-original-Sha-and-exact-anticyclotomic-wild-layer-Selmer-alternation.md)：对原p≡11mod12充分大，固定低曲线E₄^(−p)及原strict核z∈{0,1}，实际反圆分pⁿ核Y_n的λ-Selmer在每个偶层恰1、每个奇层恰2z。真Q下降、同一整模型p′极化、分歧系数逆不同及可除Sha奇偶全付；首两层Honda范数另独算。全部惰p>3的原当地末步范数交准确偶层E(K_p)、奇层pE(K_p)。固定p深偶层秩一且p-Sha零，深奇层秩零且真Sha[λ]维2z；z=0则全部奇层中央值非零。未判定原z=0，不以无穷野层传播或µ=0替代指定首项。
 
 - **R1970：原变化属域的低次数共同余值筛与全小判别式并集**：[R1970](results/R1970-original-varying-genus-fields-and-common-supersingular-residue-sieve.md)：对原L_E的奇判别式正负支及v₂(d_L)=3负支，固定p、d_L和实符号，真实反选属域给同一原Cartan主元互反和一条共同非零Fp多项式，非特殊原j余值至多g h/2−1。全有理算法只需类多项式整因式分解；ordinary canonical lift互异与2处偶估值均付。h≪√(|d|v)log(3|d|v)loglog(9v)，v≪p^{1/(4√e)+ε}，(d/p)=+时v≤65；全小d并集及几乎所有p统一小v亦给幂节省。少根未排全部原点；偶正支、v₂d=2负支、j≡1728及全域上界仍开放。
