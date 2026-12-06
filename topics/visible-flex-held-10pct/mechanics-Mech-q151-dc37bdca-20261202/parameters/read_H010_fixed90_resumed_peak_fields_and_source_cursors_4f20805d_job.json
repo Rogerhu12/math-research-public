@@ -1,0 +1,14 @@
+{
+  "name": "read-H010-90-three-resumed-actual-fields-and-their-material-sources",
+  "script": "read_H010_fixed90_resumed_peak_fields_and_source_cursors_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/read_H010_fixed90_resumed_peak_fields_and_source_cursors_4f20805d.json",
+    "--request-sha",
+    "7aa9c3a3db8bef1a7f92769aa4a412db63f8e7dfadd63d912f22791b8492a603"
+  ]
+}
