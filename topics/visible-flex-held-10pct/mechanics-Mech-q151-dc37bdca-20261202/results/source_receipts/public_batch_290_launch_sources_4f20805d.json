@@ -1,0 +1,109 @@
+{
+  "schema": "q151-engineering-registered-jobs-launch-v1",
+  "batch": 290,
+  "session": "Mech-q151-4f20805d-20261202",
+  "previous_launch": {
+    "commit": "58d2506355eabdf61d6a492262601e5396ac098e",
+    "parent": "465891048113f5098621453ab9d3756ec481d8a4",
+    "root_tree": "8354000dde143422f0db910b2bf95a97f3d3fd43",
+    "current_head": "58d2506355eabdf61d6a492262601e5396ac098e",
+    "engineering_tree": "e34cabf3b6071fd3d18bfb817f7b7d76a35005a9",
+    "engineering_bytes": 199900704,
+    "files": 21,
+    "attempts": 1
+  },
+  "previous_run_id": 47674598249,
+  "jobs": [
+    {
+      "name": "read-30-degree-K81-M13-actual-fold-and-original-natural-frame",
+      "script": "read_a30_K81_M13_measured_fold_and_native_frame_in_the_same_archive_4f20805d.py",
+      "args": [
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}",
+        "--registration",
+        "parameters/read_a30_K81_M13_measured_fold_and_native_frame_in_the_same_archive_4f20805d.json",
+        "--sha256",
+        "1e646ab8de5e6cf0dc8a099166388baa68ba56524ef8d36568eaefb14929fd7d"
+      ]
+    },
+    {
+      "name": "read-a90-M15-same-wall-connected-roots-and-adjacent-measured-barrier",
+      "script": "read_a90_M15_actual_roots_and_adjacent_barrier_from_saved_sections_4f20805d.py",
+      "args": [
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}",
+        "--registration",
+        "parameters/read_a90_M15_actual_roots_and_adjacent_barrier_from_saved_sections_4f20805d.json",
+        "--sha256",
+        "23834e383d0a6a3ef52a9f33397e278d0a2976c16ddabd209ba56ee366d644d5"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "scripts/read_a90_M15_actual_roots_and_adjacent_barrier_from_saved_sections_4f20805d.py",
+      "bytes": 8483,
+      "sha256": "35162dfe106d62730465a047cfd129cc7c200498e297da1122cbc4fb4bd1b393",
+      "git_blob": "6e764e2fd98e35bce740122b03e9b73b995183c2",
+      "source_checkpoint": "b62ebe662cfd07d205bd52775e1487f681a42530"
+    },
+    {
+      "path": "parameters/read_a90_M15_actual_roots_and_adjacent_barrier_from_saved_sections_4f20805d.json",
+      "bytes": 1050,
+      "sha256": "23834e383d0a6a3ef52a9f33397e278d0a2976c16ddabd209ba56ee366d644d5",
+      "git_blob": "3af722eaeecfe365e512e228c431508410e01359",
+      "source_checkpoint": "b62ebe662cfd07d205bd52775e1487f681a42530"
+    },
+    {
+      "path": "parameters/read_a90_M15_actual_roots_and_adjacent_barrier_from_saved_sections_4f20805d_job.json",
+      "bytes": 462,
+      "sha256": "13a515c415598b306e15623ea3196658d589c0eb6fd60c89c67ead03f2027b5f",
+      "git_blob": "55026f96e4e81a8c4aede31d4977fb714c38463f",
+      "source_checkpoint": "b62ebe662cfd07d205bd52775e1487f681a42530"
+    },
+    {
+      "path": "scripts/read_a30_K81_M13_measured_fold_and_native_frame_in_the_same_archive_4f20805d.py",
+      "bytes": 7095,
+      "sha256": "98253e8bd8aa8f78d8e43604098c73f4fe8826311090e9edfa9501942942a559",
+      "git_blob": "127a75f9c1155e7aa4313067a064259cde1bbbf1",
+      "source_checkpoint": "42c30d79fda7c3957ac5af8e51049f97bb094740"
+    },
+    {
+      "path": "parameters/read_a30_K81_M13_measured_fold_and_native_frame_in_the_same_archive_4f20805d.json",
+      "bytes": 1135,
+      "sha256": "1e646ab8de5e6cf0dc8a099166388baa68ba56524ef8d36568eaefb14929fd7d",
+      "git_blob": "cf3b42d3d2aef38d9d1e106cc7d890134bfdbfb3",
+      "source_checkpoint": "42c30d79fda7c3957ac5af8e51049f97bb094740"
+    },
+    {
+      "path": "parameters/read_a30_K81_M13_measured_fold_and_native_frame_in_the_same_archive_4f20805d_job.json",
+      "bytes": 457,
+      "sha256": "ed1f942f45980fb04ecdf1ebd9a4d35787ed709e926babc690f1ef64ea806a17",
+      "git_blob": "9f7b3bc160950a7013b0650add91af194265cd68",
+      "source_checkpoint": "42c30d79fda7c3957ac5af8e51049f97bb094740"
+    },
+    {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "bytes": 1327,
+      "sha256": "f2d8a3db4b64144e6cb6729309c14ca8b54fafa9f281cf650eb0fd4690effc09",
+      "git_blob": "ef5616793c417aba86260dec287d5e81f2a2a2a0",
+      "source_checkpoint": null
+    },
+    {
+      "path": "notes/batch290_two_completed_thin_shell_archives_4f20805d.md",
+      "bytes": 1326,
+      "sha256": "596fb2dae26a6f6acc50fe1bedf940109e2abfc0d4b940b197773c2edd5758b7",
+      "git_blob": "08b0661300a13752b4acb402a41938f248c01530",
+      "source_checkpoint": null
+    }
+  ],
+  "scope": "Only completed original archives, no new quadrature, no new equilibrium, no replacement of accepted numerical results.",
+  "ordinary_main_report_still_at_batch": 288,
+  "formal_289_and_290_data": "Staged and peer-reviewed; waiting for capacity-preserving publication.",
+  "natural_frame_30_requires": "Actual complete6600 frame, originalD6600x6592 andL6600x2 and all registered block digests before reuse.",
+  "adjacent_barrier_90": "Use only measured M15 connected well and saddle at sameh=.00218, retain all original failed source/spatial quantities."
+}

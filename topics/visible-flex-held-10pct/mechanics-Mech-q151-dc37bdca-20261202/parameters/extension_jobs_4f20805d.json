@@ -1,107 +1,33 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "289: receive measured held controls, actual amplitude endpoints and two connected positive-thickness barriers; read six existing original fields across three pure archive jobs; continue only the measured H020/60 intermediate and H060/60 and /90 full endpoints.",
+  "purpose": "290 launch: read only the two completed official thin-shell archives: original 30-degree M13 fold/native reference and 90-degree M15 same-thickness connected well/saddle. No new physical integrations or equilibria.",
   "jobs": [
     {
-      "name": "read-three-266-grip-paths-and-the-4197-field-source-cursor",
-      "script": "read_three_266_held_paths_and_H060_4197_independent_source_state_4f20805d.py",
+      "name": "read-30-degree-K81-M13-actual-fold-and-original-natural-frame",
+      "script": "read_a30_K81_M13_measured_fold_and_native_frame_in_the_same_archive_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/read_three_266_held_paths_and_H060_4197_independent_source_state_4f20805d.json",
-        "--plan-sha256",
-        "38507768fb5bbbc1fbc70fcd766c4a041fff16ead270a8d31112e2e3a24e788f",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "read-H010-fixed45-full-and-fourth-actual-intermediate-material-controls",
-      "script": "read_H010_fixed45_full_and_fourth_controls_in_the_measured_intermediate_material_space_4f20805d.py",
-      "args": [
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/read_H010_fixed45_full_and_fourth_controls_in_the_measured_intermediate_material_space_4f20805d.json",
-        "--request-sha",
-        "32648eafc838274d60adb16cd0dfa6b299e055d2f468ffd5064f10b1435939c7"
-      ]
-    },
-    {
-      "name": "read-H010-60-control3-and-H020-45-full-intermediate-from-two-measured-archives",
-      "script": "read_H010_fixed60_third_resumed_source_and_H020_fixed45_full_intermediate_field_4f20805d.py",
-      "args": [
-        "--request",
-        "parameters/read_H010_fixed60_third_resumed_source_and_H020_fixed45_full_intermediate_field_4f20805d.json",
-        "--request-sha",
-        "8a18beaeef08e25ea6500da7f501c69aa73c8e510a9fed784ae4832abcf3853d",
         "--out",
         "{out}",
         "--grid-dir",
-        "{grid}"
+        "{grid}",
+        "--registration",
+        "parameters/read_a30_K81_M13_measured_fold_and_native_frame_in_the_same_archive_4f20805d.json",
+        "--sha256",
+        "1e646ab8de5e6cf0dc8a099166388baa68ba56524ef8d36568eaefb14929fd7d"
       ]
     },
     {
-      "name": "H020-60-full-intermediate-field-from-its-measured-80th-source-with-24-HVPs",
-      "script": "amplitude_H020_fixed60_full_intermediate_field_after_its_eightieth_measured_iterate_4f20805d.py",
+      "name": "read-a90-M15-same-wall-connected-roots-and-adjacent-measured-barrier",
+      "script": "read_a90_M15_actual_roots_and_adjacent_barrier_from_saved_sections_4f20805d.py",
       "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/amplitude_H020_fixed60_full_intermediate_field_after_its_eightieth_measured_iterate_4f20805d.json",
-        "--plan-sha",
-        "a4f41d46c52962ef8902e8720a84d5d46f13084b5a0fdecadd272148b6f69c1f",
-        "--max-steps",
-        "80",
-        "--minutes",
-        "268"
-      ]
-    },
-    {
-      "name": "H060-60-full-amplitude-from-its-measured-80th-field-with-24-HVPs",
-      "script": "amplitude_H060_one_full_endpoint_from_its_measured_original_material_state_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
         "--grid-dir",
         "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H060_fixed60_full_endpoint_from_actual_80th_material_field_4f20805d.json",
-        "--plan-sha",
-        "0ad21732ce9bbeb17899c1bd938cda4b7795cb3ce57cabed0d43be3fdc7f9721",
-        "--max-steps",
-        "80",
-        "--minutes",
-        "268"
-      ]
-    },
-    {
-      "name": "H060-90-full-amplitude-from-its-original-complete-material-sources",
-      "script": "amplitude_H060_one_full_endpoint_from_its_measured_original_material_state_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H060_fixed90_full_endpoint_from_original_complete_material_sources_4f20805d.json",
-        "--plan-sha",
-        "d497f94d7fd7a10936ed9e299b9f8803726cf3b85e8e9abf387d2529c2436b8f",
-        "--max-steps",
-        "80",
-        "--minutes",
-        "268"
+        "--registration",
+        "parameters/read_a90_M15_actual_roots_and_adjacent_barrier_from_saved_sections_4f20805d.json",
+        "--sha256",
+        "23834e383d0a6a3ef52a9f33397e278d0a2976c16ddabd209ba56ee366d644d5"
       ]
     }
   ]

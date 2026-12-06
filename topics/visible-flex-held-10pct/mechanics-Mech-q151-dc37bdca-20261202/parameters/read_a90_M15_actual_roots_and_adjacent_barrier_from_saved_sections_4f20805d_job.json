@@ -1,0 +1,14 @@
+{
+  "name": "read-a90-M15-same-wall-connected-roots-and-adjacent-measured-barrier",
+  "script": "read_a90_M15_actual_roots_and_adjacent_barrier_from_saved_sections_4f20805d.py",
+  "args": [
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}",
+    "--registration",
+    "parameters/read_a90_M15_actual_roots_and_adjacent_barrier_from_saved_sections_4f20805d.json",
+    "--sha256",
+    "23834e383d0a6a3ef52a9f33397e278d0a2976c16ddabd209ba56ee366d644d5"
+  ]
+}
