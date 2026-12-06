@@ -8363,6 +8363,14 @@
       "git_blob": "b419f44a0afa97fe198d8a2970aeb02f307121e7",
       "source_commit": "7ac248bd9bc09009e58569179337ea9a2835a357",
       "producer_script": "contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47658027162/extension-1-read-H060-soft-sync-actual-85-to-90-half-steps-and-dual-source-response/run.json",
+      "bytes": 2242,
+      "sha256": "0b5e98d4a3a470397a7a11e6d99bb41dd9d0fc45d55f95aaeacc86758eaa7e45",
+      "git_blob": "f04226bbe80c29c735bdbd9a417caeee8286c185",
+      "source_commit": "331e7e7b6ded5ac4577292c1096dcc7aad6c4206",
+      "producer_script": "read_H060_compliant_sync_85_to_90_measured_half_step_response_4f20805d.py"
     }
   ]
 }

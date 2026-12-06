@@ -1,0 +1,8 @@
+{
+  "source_commit": "331e7e7b6ded5ac4577292c1096dcc7aad6c4206",
+  "retained_current_manifest": "results/runs/47647018622/extension-1-H020-30-fixed-control-4-midplane-peak-from-original-curve-sources/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2242,
+  "tracked_directory_before_bytes": 199350962,
+  "registry_sha256": "273afaedec2be251d933b98f4cdd1372da42653a5f475237dd2a2d435f6ac716"
+}
