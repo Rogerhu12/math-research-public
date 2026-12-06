@@ -59,7 +59,7 @@ $$
 I'-2u(A+kB)
 =2q\left\langle R_G\left(\frac uQ+\frac{v_\tau}{wp}\right)\right\rangle.       \tag{4}
 $$
-For inward normal and negative support the second summand in parentheses is negative. This accounts for the sign in that implementation. In particular, making $\langle R_G\rangle=0$ does **not** by itself eliminate the budget defect; its angular weight is not constant.
+For inward normal and negative support the second summand in parentheses is $-v_\tau/(w|p|)$. This accounts for the sign in that implementation. In particular, making $\langle R_G\rangle=0$ does **not** by itself eliminate the budget defect; its angular weight is not constant.
 
 ## Eliminating the radial mean equation
 
