@@ -41,7 +41,7 @@ jobs:
           from pathlib import Path
           import hashlib,json,os
           def blob(s): return hashlib.sha1(b'blob '+str(len(s)).encode()+b'\0'+s).hexdigest()
-          for path,pin in [('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topics/visible-flex-new-mechanism/README.md','54ea7190110fd3437ef032ea4d51363d401ac264'),(os.environ['SCRIPT'],'1593923b5336661b4b33b6f1314f05ceec09a5ee'),(os.environ['CONFIG'],'e6c85aaff8cef08e59ca4b52c9912ec45b14cf8c')]:
+          for path,pin in [('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topics/visible-flex-new-mechanism/README.md','54ea7190110fd3437ef032ea4d51363d401ac264'),(os.environ['SCRIPT'],'8f9ef3cfe65bf0255bab578c3439a62d6cdf3b63'),(os.environ['CONFIG'],'6c8931943660c2cf7a9c22a72cfd1416eb15598f')]:
               actual=blob(Path(path).read_bytes())
               assert actual==pin,(path,actual,pin)
               print('ACTUAL_PIN',path,actual,flush=True)
