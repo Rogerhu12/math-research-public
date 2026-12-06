@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [宽特征方形保四端标的精确鞍盘](results/R940-a-wide-characteristic-square-preserves-four-endpoint-marks-and-a-complete-normal-strip-on-an-exactly-isometric-saddle-disk.md)。固定度量下释宽 .2352，整盘双法条 .4699，真实下盖全相位六序余 >.0006723，硬初径 <4.649831。
+
 - [小鞍盘整环的双边调和能及弱轴自由截面](results/R940-the-complete-smaller-saddle-annulus-has-a-large-two-rim-dirichlet-mismatch-and-a-transverse-section-length-budget.md)。现有五个真实过渡片的同一物料见证在独立网给出 3.3892 的能量比。另一严格弧长门覆盖允许弱横倾与少量返高的新初体。
 
 - [较小球全时平滑管与大于 1% 的余量](results/R940-all-smooth-core-balls-and-both-edge-fans-against-the-lower-solid-close-for-the-smaller-saddle.md)：87,864 个区域检测，四域归一面积 4、剩余 0。第二个光滑闭球族全时 reach≥.469897、初径≤4.64964839、材标位移≥1.39511408、未标位移>.0115248。共同度量与固定度量精化仍是主缺口。
