@@ -1,0 +1,63 @@
+{
+  "target": "(-1114+3 sqrt(3))/1693",
+  "normalizedStrip": ".0006",
+  "requiredComplexEvenDefectUpper": 1.5499999999999998e-9,
+  "head": [
+    {
+      "sigma": [
+        0.00019999999999999998,
+        0.00020000000000000004
+      ],
+      "finiteTerms": 100000,
+      "valueConstant": 2.451151846835906,
+      "derivativeConstant": 3.458445404010175,
+      "newOutputDerivativeFee": 0.13401475940539428,
+      "newInputDerivativeFee": 0.13403137723556055
+    },
+    {
+      "sigma": [
+        0.00009999999999999999,
+        0.00010000000000000002
+      ],
+      "finiteTerms": 200000,
+      "valueConstant": 2.5095572996963877,
+      "derivativeConstant": 2.0355748828675853,
+      "newOutputDerivativeFee": 0.08456709423554053,
+      "newInputDerivativeFee": 0.08457271552197917
+    },
+    {
+      "sigma": [
+        0.000049999999999999996,
+        0.00005000000000000001
+      ],
+      "finiteTerms": 400000,
+      "valueConstant": 1.911619839209369,
+      "derivativeConstant": 1.4939303928627368,
+      "newOutputDerivativeFee": 0.04198905328838909,
+      "newInputDerivativeFee": 0.04198999741837237
+    },
+    {
+      "sigma": [
+        0.000024999999999999998,
+        0.000025000000000000005
+      ],
+      "finiteTerms": 800000,
+      "valueConstant": 1.567706974242997,
+      "derivativeConstant": 1.9607515365195485,
+      "newOutputDerivativeFee": 0.018512043154024622,
+      "newInputDerivativeFee": 0.018512113065124593
+    }
+  ],
+  "maximumInputShiftOverSigma": 0.1042584924971873,
+  "tailInitialNewtonScalar": 0.2584352226846979,
+  "outputRealDerivative": [
+    0.6797039718369706,
+    1.3775354932849386
+  ],
+  "inputRealDerivative": [
+    0.6778969051003436,
+    1.3800270423731062
+  ],
+  "physicalChangesNormalizedStrip": ".00006666666666666",
+  "requiresAlreadyLockedRotation": true
+}
