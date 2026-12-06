@@ -1,0 +1,150 @@
+{
+  "archive": {
+    "run_id": 47681907783,
+    "job_id": 146184716663,
+    "source_commit": "267dd9e86c1f8aaecd935b2d51797acc22fd5b1c",
+    "archive_id": 16013036620,
+    "archive_name": "q151-extension-47681907783-1-a30-K81-M13-connected-minimum-and-saddle-on-the-measured-natural-frame",
+    "archive_bytes": 2972088200,
+    "archive_sha256": "e9ae14e4f96117a44ef93bdd14498d450c4cc861eb3be858ef3208c53520fc5f"
+  },
+  "contract": "5ffe9e370f455cd57d8533494b9fb6bca4a2c7137658ce0d168e6cb4fc20e086",
+  "identity": {
+    "contract": "5ffe9e370f455cd57d8533494b9fb6bca4a2c7137658ce0d168e6cb4fc20e086",
+    "request_sha256": "6947fae82cf01771cc08bc0ec10a24ea46096527fbc29ba9551bbc7f78ad4593"
+  },
+  "degree": 30,
+  "h_mm": 0.00365,
+  "K": 81,
+  "M": 13,
+  "physical": 6600,
+  "fixed_C_S": 6592,
+  "original_pair": [
+    "results/source_receipts/a30_K81_M11_connected_well_saddle_and_signed_barrier_4f20805d.json",
+    "b9a78b6d319a5687d6d89c232fa8150b855033ba639479b4eb5bc962c8d5dbeb"
+  ],
+  "original_middle": "20d24e9cc52211846deb51ab62cef3f2c6b4a08f22997d714be1d5c0ee2ba028",
+  "interior": [
+    {
+      "parent": "20d24e9cc52211846deb51ab62cef3f2c6b4a08f22997d714be1d5c0ee2ba028",
+      "C_mm": 6.76198212952455,
+      "G5_state": "bdc5b88562a40210eb3455b28cbb2704b79544f774f043a2d3eed2c19c7d9652",
+      "by_rule": {
+        "G3": {
+          "state": "points/same_middle_M13/G3/states/531b3aa3fb9563b849ef5498a5102dedfea5285aceda87e3fea0ed55428ff975.npz",
+          "state_sha256": "531b3aa3fb9563b849ef5498a5102dedfea5285aceda87e3fea0ed55428ff975",
+          "x_sha256": "7370ff50978c9f770e3703322ed089c54dfd66109777ba2e743e66dc597a4993",
+          "index": "192c19b398be3b8b2d60ea375de44384bacfabe9afee04f8f289bd3afbdc1974",
+          "C_mm": 6.76198212952455,
+          "force_N": -2.370499893892957e-07,
+          "relaxed_force_N": -2.370500135291001e-07,
+          "k_N_per_mm": -2.523743491943054e-08,
+          "fixed_section_positive": true,
+          "section_g_inf": 2.1857803716545123e-14,
+          "fixed_lambda_min": 4.190868267671797e-05,
+          "source_observables": {
+            "energy_J": 1.0937268727427443e-08,
+            "membrane_J": 1.848834849051745e-09,
+            "bending_J": 9.088433878375698e-09,
+            "mid_abs": 1.3609396974293039e-05,
+            "exterior_abs": 3.496193979655546e-05,
+            "interior_abs": 3.143679177940589e-05
+          }
+        },
+        "G5": {
+          "state": "points/same_middle_M13/G5/states/bdc5b88562a40210eb3455b28cbb2704b79544f774f043a2d3eed2c19c7d9652.npz",
+          "state_sha256": "bdc5b88562a40210eb3455b28cbb2704b79544f774f043a2d3eed2c19c7d9652",
+          "x_sha256": "7370ff50978c9f770e3703322ed089c54dfd66109777ba2e743e66dc597a4993",
+          "index": "2fa59089899dee56e2b550d5bb3583c177b622014a7290735e8edcff308bbc8b",
+          "C_mm": 6.76198212952455,
+          "force_N": -2.3704993109197442e-07,
+          "relaxed_force_N": -2.3704997912345352e-07,
+          "k_N_per_mm": -2.5237470037387102e-08,
+          "fixed_section_positive": true,
+          "section_g_inf": 1.4254470547474333e-11,
+          "fixed_lambda_min": 4.190868264801287e-05,
+          "source_observables": {
+            "energy_J": 1.0937268674988997e-08,
+            "membrane_J": 1.8488347922291173e-09,
+            "bending_J": 9.08843388275988e-09,
+            "mid_abs": 1.3614085312018689e-05,
+            "exterior_abs": 3.4961951205266726e-05,
+            "interior_abs": 3.143689848347533e-05
+          }
+        }
+      },
+      "force_interval_N": [
+        -2.3732993813561626e-07,
+        -2.3676997207981168e-07
+      ],
+      "slope_interval_N_per_mm": [
+        -2.523751570269898e-08,
+        -2.523738925411866e-08
+      ],
+      "force_sign": -1
+    }
+  ],
+  "branches": {
+    "minimum": {
+      "common_middle": "bdc5b88562a40210eb3455b28cbb2704b79544f774f043a2d3eed2c19c7d9652",
+      "status": null,
+      "steps": [
+        {
+          "parent": "bdc5b88562a40210eb3455b28cbb2704b79544f774f043a2d3eed2c19c7d9652",
+          "state": "0b77abc3760591ddc3c85064bd3441a8227d599741bc195934e19e486287d252",
+          "C_mm": 7.715631020891429,
+          "accepted": true,
+          "force_interval_N": [
+            -4.1178509053669937e-10,
+            1.0365709124313665e-10
+          ],
+          "slope_interval_N_per_mm": [
+            5.807098796726866e-07,
+            5.807100151023554e-07
+          ]
+        }
+      ],
+      "root": null
+    }
+  },
+  "accepted_pair": null,
+  "status": null,
+  "incomplete": {
+    "status": "time_budget",
+    "reason": "Time budget ended; continue from the last stored field"
+  },
+  "report": {
+    "member": "a30_K81_M13_actual_well_and_saddle.json",
+    "bytes": 32627,
+    "sha256": "bb717fdbbe33a479344a096a2d96c276d76c94f66eae48481101095f9554537b"
+  },
+  "native_frame": {
+    "matrix": {
+      "member": "reference_matrices/9b1c61a31929abdbbff37a9726275e574ea2423140b1da00e2c0d8a8d4836732/index.json",
+      "sha256": "8e51c92173b69b79722b59db033d6df19db379690849ee98d2dddb9452230b9d",
+      "dimension": 6600,
+      "matrix_sha256": "2c2b764ce8e68eb148cb9771c4a36e34025143549a53b74a1387a291c749e596"
+    },
+    "coordinate_index_sha256": "4765777fcc38a34967326bb415f854aeb7700da4463bee214365a6a42c89af31",
+    "coordinate_npz_sha256": "873bda5bcd1e1ff094076a3ca644c437b8c2e280e24e1d6a59391e248a2788aa",
+    "D_sha256": "9903e623be83325ae6f8c5dd36a34f43b41837153477580215882c88f7fe01e3",
+    "L_sha256": "c1423e4f5931ece5fafd6da2923122d61e5add8b39710fe0b0594c2357d9976e"
+  },
+  "source_records": {
+    "minimum-M13-01": {
+      "member": "actual_K81_M13_source_records/minimum-M13-01.json",
+      "bytes": 2780,
+      "sha256": "1ca18b8beb91d640d2d5b25113794e29cdaacf0f56d9d53f6f688e5bd04adfaa"
+    },
+    "minimum-M13-02": {
+      "member": "actual_K81_M13_source_records/minimum-M13-02.json",
+      "bytes": 1436,
+      "sha256": "80366053fb6acb61c97c1679671d28dba591027f6d4697e17e9f2ec7206a3fff"
+    },
+    "same_middle_M13": {
+      "member": "actual_K81_M13_source_records/same_middle_M13.json",
+      "bytes": 2888,
+      "sha256": "f196f83b97402e471167cf00e7ee33bf540fa4ad0c0ab01039c56fd285f1085c"
+    }
+  }
+}
