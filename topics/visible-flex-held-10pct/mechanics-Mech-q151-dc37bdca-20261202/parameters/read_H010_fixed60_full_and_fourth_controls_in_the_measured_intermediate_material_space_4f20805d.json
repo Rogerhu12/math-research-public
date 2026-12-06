@@ -1,0 +1,54 @@
+{
+  "physical_plan": [
+    "parameters/amplitude_H010_fixed60_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.json",
+    "85cab789875c652ff23c872cc14d53a661188636fe3c77a0a820830421c20383"
+  ],
+  "physical_job": {
+    "name": "H010-fixed60-full-and-fourth-controls-between-the-actual-2985-and-3045-fields",
+    "script": "amplitude_H010_fixed60_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.py",
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--plan",
+      "parameters/amplitude_H010_fixed60_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.json",
+      "--plan-sha",
+      "85cab789875c652ff23c872cc14d53a661188636fe3c77a0a820830421c20383",
+      "--max-steps",
+      "80",
+      "--minutes",
+      "265"
+    ]
+  },
+  "worker": [
+    "scripts/amplitude_H010_fixed60_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.py",
+    "716488f21bf999635450ff99d96721619be3fc016412bbaccda535ef4a758775"
+  ],
+  "archive": {
+    "run_id": 47662536221,
+    "job_id": 146123137328,
+    "source_commit": "d9b46938ca9fbddefa3bf2ae44dcc8a466da453e",
+    "archive_id": 15995847809,
+    "archive_name": "q151-extension-47662536221-1-H010-fixed60-full-and-fourth-controls-between-the-actual-2985-and-3045-fields",
+    "archive_bytes": 218944177,
+    "archive_sha256": "28a261d5b5110385bfd2adbb06ebe009a04981369917ffee027928bb6e05ca8e"
+  },
+  "accepted_fine": {
+    "0": {
+      "path": "results/runs/47642926247/extension-1-H010-60-degree-actual-peak-and-full-controls-with-longer-source-CG/output/fields/i00/material_midpoint_responses.json",
+      "ref": "fb9b41947aa8739a5a02e926ce89ff46430b288d",
+      "bytes": 21515,
+      "sha256": "59d535b79bd3a53b117fd1330eca982a260e371eb3ade7a9eea085fe07706702"
+    },
+    "4": {
+      "path": "results/runs/47642926247/extension-1-H010-60-degree-actual-peak-and-full-controls-with-longer-source-CG/output/fields/i04/material_midpoint_responses.json",
+      "ref": "fb9b41947aa8739a5a02e926ce89ff46430b288d",
+      "bytes": 21596,
+      "sha256": "e1f6c6d6632d34e50f1ef62736d8655766637fbae66096052a4c8f96f915444f"
+    }
+  },
+  "scope": "Read the existing H010/60 intermediate fields at fixed controls 0 and 4. Each response and its source progress are taken from the producing archive."
+}
