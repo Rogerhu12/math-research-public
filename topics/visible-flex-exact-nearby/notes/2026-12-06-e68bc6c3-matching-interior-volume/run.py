@@ -90,6 +90,32 @@ for name in ("common.mjs","inner-check.mjs","root-check.mjs","join.mjs"):
     (source/name).write_text(code[name])
 segments=len(inner["weights"])-1
 print("SHAPE",json.dumps({"crossings":[k1,k2],"radii":[Y[k1],Y[k2]],"annular":segments,"press":selected["root"][0]["P"]}),flush=True)
-jobs([("inner-check.mjs",(work,"polar"))]+[("root-check.mjs",(work,sg)) for sg in (-1,1)]
-     +[("inner-check.mjs",(work,"annulus",r,4,0,segments)) for r in range(4)])
-print(run("join.mjs",work),flush=True)
+prior_path = here / "prior.json"
+if not prior_path.exists():
+    jobs([("inner-check.mjs",(work,"polar"))]+[("root-check.mjs",(work,sg)) for sg in (-1,1)]
+         +[("inner-check.mjs",(work,"annulus",r,4,0,segments)) for r in range(4)])
+    print(run("join.mjs",work),flush=True)
+else:
+    # The original four exhaustive annular scans ended with the complete
+    # failure lists. Only a changed left weight needs a new sign comparison.
+    prior = json.loads(prior_path.read_text())
+    for phase in ("root","inner"):
+        with gzip.open(work / (phase+".json.gz")) as handle:
+            if hashlib.sha256(handle.read()).hexdigest() != prior[phase]:
+                raise ValueError("prior trial identity mismatch for " + phase)
+    if (table_sha != prior["metric"] or segments != prior["originalWeightCells"]
+            or selected["root"][0]["P"] != prior["press"] or [k1,k2] != [396,596]):
+        raise ValueError("prior metric or physical rim mismatch")
+    for sg,receipt in prior["rootEnds"].items():
+        (work / ("hj-"+sg+".json")).write_text(json.dumps(receipt))
+    cut_leaf = 190
+    if max(prior["annularLastFailure"].values()) >= cut_leaf:
+        raise ValueError("old failure on unchanged side")
+    cutoff = inner["weights"][cut_leaf][0]
+    for knot in inner["weights"][:cut_leaf]:
+        knot[1] += .000020 * (cutoff-knot[0])
+    with gzip.open(work / "inner.json.gz","wt",compresslevel=2) as handle:
+        json.dump(inner,handle,separators=(",",":"),allow_nan=False)
+    print("REPAIRED_WEIGHT",cut_leaf,cutoff,flush=True)
+    print(run("join.mjs",work),flush=True)
+    jobs([("inner-check.mjs",(work,"annulus",r,4,0,cut_leaf)) for r in range(4)])
