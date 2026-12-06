@@ -1,0 +1,8 @@
+{
+  "source_commit": "94671c8cc64483ad9f945ea788d937de60df8e67",
+  "retained_current_manifest": "results/runs/47599189664/extension-1-contact-H080-soft-free270-from-actual-8192-source-tile-checkpoint/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 14572,
+  "tracked_directory_before_bytes": 199239010,
+  "registry_sha256": "978f7e1f8dc0bc15577a0177c3aa0591dedeaeddb6c66a4148cac371a3f90f28"
+}

@@ -7573,6 +7573,14 @@
       "producer_script": "fold_a30_K81_M11_from_measured_common_section_and_G5_partial_4f20805d.py"
     },
     {
+      "path": "results/runs/47615756103/extension-1-H010-true-fine-history-free-amplitude-torque-peak-own-next-material-space/run.json",
+      "bytes": 14572,
+      "sha256": "efc6dc81b43895e149dff8e2ebed04f1810e17e316db3bb06e21d858cf44b40b",
+      "git_blob": "32430f600aecc2abf81364338108a1bd5d9959fb",
+      "source_commit": "94671c8cc64483ad9f945ea788d937de60df8e67",
+      "producer_script": "amplitude_actual_fine_phase_torque_peak_material_comparison_4f20805d.py"
+    },
+    {
       "path": "results/runs/47615756103/extension-1-H080-true-fine-history-free-amplitude-torque-peak-own-next-material-space/run.json",
       "bytes": 14572,
       "sha256": "dc97f351006c5e57698e586a091f4c07c7283066ad8770a3c13ae5a7ba4cb677",
