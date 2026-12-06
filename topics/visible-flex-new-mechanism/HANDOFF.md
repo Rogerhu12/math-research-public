@@ -4,8 +4,8 @@
 
 ## 同步与规矩
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-06 02:07:42 UTC / 865354d3b3171c2b8288d246fbd3c86bdfe69ecc**。
-私库最近实际终端 pull 为 **2026-12-06 02:07:42 UTC / 019b4588c9a8dbe222b5e2960f64a60ffd77b0a8**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-06 02:27:43 UTC / f1ac595494ceecc452832d1505614a4bde02a581**。
+私库最近实际终端 pull 为 **2026-12-06 02:27:43 UTC / f4bda4c0583775f102a08b0d477ff21891954a53**；QUEUE本会话/2026-12-02进行中。
 
 01:47两持久SHA于02:02逐项重核：根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私 **f91824ac60d4bc6180e9920d249caacfde83f714** 未变；QUEUE **d9b186a51c250300f6eb4ed840813cc817864eda**仅另一题日期变，本题本会话/2026-12-02进行中。每pull含NFF查两README，变更只读diff即遵守并记SHA；禁止force。QUEUE旧.03不覆盖本题.1。
 **native 47593144738/J145904009663**，trigger **924424251e5e7780f9721d902035dc637f5575f9**，wf638bde16，源8ae463c0/2470ecfe；01:27起每20min有限320min，真实partial clone/pull、NFF即rebase推，**06:40 UTC前接替**。旧47566553512已按身份接替。第八共享403于01:26:28恢复；再限额则中央退避、原Actions/native不断。无电脑/attach；根§8小UTF8 API＋授权Actions，PAT未用/存档。
