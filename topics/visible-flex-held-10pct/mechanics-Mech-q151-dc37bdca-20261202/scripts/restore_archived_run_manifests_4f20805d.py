@@ -166,6 +166,8 @@ def main():
                   "q151-completed-early-publication-and-applied-copy-registrations-v1", "completed_publication_transaction"),)
     catalogs += (("archived_workflow_censuses_and_completed_transport_statistics_4f20805d.json",
                   "q151-completed-publication-censuses-and-transport-records-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_completed_runtime_and_coordinate_transport_checks_4f20805d.json",
+                  "q151-completed-runtime-and-coordinate-transport-checks-v1", "completed_publication_transaction"),)
     for filename, schema, member in catalogs:
         registry = receipts / filename
         if not registry.exists():
@@ -175,6 +177,7 @@ def main():
             raise ValueError("Different registered source timing and cache reports")
         if member == "completed_publication_transaction":
             registered_digests = {
+                "archived_completed_runtime_and_coordinate_transport_checks_4f20805d.json": "39a76714bfdda8d7288e5527025a3c797f790ce9c6d37ac1a139d34e91e7f220",
                 "archived_workflow_censuses_and_completed_transport_statistics_4f20805d.json": "4ac46f5750968a50c427291b1e4eec0dfa2ed60c1aa2b9a8f923033a8a63af65",
                 "archived_early_publication_progress_and_applied_copy_registrations_4f20805d.json": "16c925cb546fde41518c4bbca34d0831f8f3a71332ca7767e26b43484438b46a",
                 "archived_extension_publication_progress_58_to_99_4f20805d.json": "06a32b70da64644cca4f8e95c639a6dc40059d53bc35d73cfc40a4098d7ea687",
@@ -320,6 +323,18 @@ def main():
                                                                            "registered_blob_prefetch.json"))
                                           or (len(parts) == 9 and parts[5] == "points" and parts[6] in ("saddle-M11-02", "saddle-M11-03")
                                               and parts[7:] == ("G3", "source_phase_times.json"))))
+            transport_members = {
+                "signed_frame_transport_audit": ("archived_frame_replay.json",),
+                "runtime_capture_without_new_fields": ("W1_native_material_capture", "capture.json"),
+                "completed_corrector_timing": ("material_tangent_refreshes.json",),
+                "completed_blob_transport": ("registered_blob_prefetch.json",),
+            }
+            suffix = transport_members.get(item.get("record_type"))
+            if suffix:
+                parts = name.parts
+                source_statistics = (len(parts) == 5 + len(suffix) and parts[:2] == ("results", "runs")
+                                     and parts[2].isdigit() and re.fullmatch(r"extension-1-[A-Za-z0-9._-]+", parts[3]) is not None
+                                     and parts[4] == "output" and parts[5:] == suffix)
             current_receipt = name.parent == Path("results/source_receipts") and (original_sources or prior_inputs)
             matches = ((current_receipt or old_progress or applied_copy_registration or workflow_census or source_statistics)
                        and item.get("git_mode") == "100644")
