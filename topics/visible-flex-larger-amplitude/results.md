@@ -6,6 +6,55 @@
 
 ## 新增结论
 
+- **[R1361](results/R1361-a-complete-resonant-sphere-with-certified-metric-and-tube.md)**：同一完整C²闭球的1484肩片/280极盘连续Gram<1ppm，D<2.725、κ<3.64、reach≥.2735；同时证所有相位δmat<.12251D且纯相移同像，宏幅/像差未付。
+
+- **[R1360](results/R1360-fixed-waist-refinement-to-original-tolerance.md)** 固定 R1358 度量和腰参数，新物面 1ea46a 的整条双肩环带 Gram 误差严格小于 10⁻¹¹。公开回放也在该物面核过全部 897 个几何格、±0.255 法管及 0.52 腰见证。两外圈仍自由。
+
+- **[R1359](results/R1359-a-nonplanar-shoulder-with-a-four-point-material-displacement-at-its-open-end.md)** 固定 b2cac1 的非平面双肩数值延伸到 |s|≤0.54。五档公开回代的末阶四标签、八标签刚体位移下界读数为 0.806086、1.017485。环端开放，连续误差及闭体厚度另需证明。
+
+- **[R1358](results/R1358-a-reflected-macro-waist-and-its-complete-inner-shoulders.md)** 44a35d 的真腰与两内肩组成 C² 嵌入环带。连续 Gram 小于 1 ppm，主曲率绝对值小于 3.84，±0.255 法管嵌入；四分相移的材料位移大于 0.5199 和 0.2D。该相移保持世界像，两外圈待接。
+
+- **[R1357](results/R1357-an-embedded-frenet-belt-with-a-larger-material-witness.md)** 由 Frenet 数据闭合的非平面腰在 |s|≤0.07 给出精确嵌入带，主曲率绝对值小于 2.899413。若闭延拓保两极轴向间距 2a、a≥0.8，材料见证大于 0.6866。闭面及其直径另需证明。
+
+- **[R1356](results/R1356-a-thick-normal-collar-for-the-entire-polar-disk-and-cone.md)** a3fb 标记极盘和公共锥的全部 0≤r≤R+1 上，主曲率绝对值小于 0.914，±0.8 有符号法管嵌入。证明覆盖极点、接缝和全锥；与肩接合后的闭体法管待证。
+
+- **[R1355](results/R1355-regular-polar-cap-with-a-common-developable-cone.md)** a3fb 标记极盘经实际换图及锥口校正延至 r=R+1，整盘嵌入，连续 Gram 至多 5.719255×10⁻⁷；r≥R+1/8192 的锥段精确等距。外侧接肩仍待付。
+
+- **[R1354](results/R1354-public-source-regenerated-thick-shoulder.md)** 公开源在同一 61e 度量再生独立实物 7e5792。全角 v∈[.169,.44] 上 Gram 小于 1 ppm、主曲率绝对值小于 3.85，±0.2581 法管嵌入。两物理边界仍自由。
+
+- **[R1352](results/R1352-certified-nonplanar-rectifying-belt-and-material-orbit.md)** 显式非平面闭腰的 |s|≤0.14 带精确实现平柱度量，整带嵌入，主曲率绝对值小于 3.215125。若闭延拓保持指定两极且轴向半距 a=1.3，材料位移大于 0.6578。
+
+- **[R1351](results/R1351-embedded-two-sided-normal-collar-of-the-extended-shoulder.md)** 对 R1348 同一 435b 实物，全角 v∈[.169,.440] 的双侧法映射在 |h|≤0.2581 上嵌入，主曲率绝对值小于 3.85。结论覆盖有两条边界的肩带。
+
+- **[R1350](results/R1350-embedded-regular-polar-disks-through-the-full-physical-cap.md)** 两份 bf5e 实物分别从标记极点接到物理锥口，整盘水平投影单射，连续 Gram 均小于 3.16×10⁻⁹；其中一份直接使用 R1347 的公开 a240 帽场。
+
+- **[R1349](results/R1349-a-cylindrical-negative-cap-with-a-full-angle-fixed-metric-shoulder.md)** 保留 8bb/255 未标极盘的固定度量，以曲率 14/5 的单柱卷得到全帽及向肩延伸 0.00006 的全角嵌入。四档同输入物面的连续 Gram 均小于 2.3×10⁻⁷，外边自由。
+
+- **[R1348](results/R1348-continuous-one-ppm-extended-middle-shoulder.md)** 61e 度量上，435b 的整条 v∈[.169,.440] 肩带在每个材料角的连续 Gram 均小于 1 ppm，包含 .224 的 C² 接缝。
+
+- **[R1347](results/R1347-a-727-cell-cap-return-to-the-physical-cone-circle-on-the-R1338-mother.md)** R1338 的共同空间曲线 a240 上，727 格同一帽场覆盖 r∈[.018,.295] 至物理锥口，连续 Gram 至多 1.884217×10⁻⁹。两端实测位置与导数差仍需配接。
+
+- **[R1346](results/R1346-closed-mirror-parallels-and-extended-middle-shoulder.md)** 新 61e 度量上逐纬镜射闭合，经同一物理两阶数据接出 435b 的 v∈[.169,.440] C² 肩带。原文给出有限网误差与两端差值，右侧 .449 扩展未纳入。
+
+- **[R1345](results/R1345-a-cartesian-corner-extension-with-improved-gram-order.md)** R1324 真平帽角点含两种横卷符号均有局部 C² 空间延拓，在 |t|≤M s^(5/8) 内相对 Gram 为 O_M(s^(21/4))；未覆盖全周固定宽带。
+
+- **[R1344](results/R1344-an-exact-nonlinear-leading-model-through-the-two-roll-flat-corners.md)** 双卷角点的主阶 Darboux 方程有跨特征线的 C² 精确模型。放回真帽的两阶数据，在 |t|≤M s^(5/8) 内实际 Darboux 残差为 O_M(s^(13/4))。
+
+- **[R1343](results/R1343-two-critical-directions-on-the-rim-of-any-flat-polar-disk.md)** 任意 C² 等距浸入欧氏圆盘，边界 Gauss 映射的切向导数至少在两个不同材料点为零。该结论同样约束自由选择的可展帽。
+
+- **[R1342](results/R1342-both-inherited-physical-boundary-curves-must-move.md)** R1328/R1330 的两条实际空间纬圈 v=.224、.440 均不能成为 8bb 或 255 度量同纬的精确等距边界；任意重参数、切平面选择和刚体配准均保留此障碍。
+
+- **[R1341](results/R1341-exact-noncircular-isometric-annuli-across-the-whole-retuned-middle-shoulder.md)** 固定 R1339 度量，v∈[.151,.514] 全环有强 C² 连续的精确等距嵌入小族。非零成员的边界非圆且无连续轴对称，主曲率绝对值小于 3.892038，±0.257 法管嵌入。两端自由。
+
+- **[R1340](results/R1340-mirror-distances-along-the-entire-quarter-latitude.md)** 固定 8bb、整闭面 reach≥0.256926 且度量有 1 ppm 下侧界时，v=.3 上若两材料反射由正交镜面实现，则整个四分之一真材料相位均有到两镜面的逐点距离下界。
+
+- **[R1339](results/R1339-a-compact-metric-correction-yields-an-exact-thick-middle-shoulder.md)** 在 8bb 内部紧支改度量得到固定 255，改变量小于 90 ppm。v∈[.151,.514] 有精确旋转嵌入，主曲率绝对值小于 3.805，±0.26 法管嵌入；原腰帽度量保持。
+
+- **[R1338](results/R1338-a-larger-free-waist-on-a-fixed-interior-redesign-of-the-bf5e-mother.md)** 固定 e704 与同一空间曲线 a240 实回 K48 肩和 626 格帽环。腰差 G=0.3475152，帽环连续 Gram 至多 1.878573×10⁻⁷。肩帽端的真实接缝仍待解。
+
+- **[R1337](results/R1337-actual-cartesian-area-correction-on-the-fixed-material-shoulder.md)** 固定 8bb 及 68c 材料图，真实 Cartesian 面积导数给两个已接受空间步。肩面积求积超额由 87.24 降至 23.72 ppm，末步偏移网 Gram 峰 0.003694；连续 Gram 和法管另待核验。
+
+
 - **[R1336](results/R1336-antipodal-distance-aperture-and-cap-filling-winding.md)**：固定8bb的105/81片精确距离下界，结合reach给真实半转纬的全角口径屏障；完整指定带在自身reach≥.256926且Gram≤1ppm时离轴半径≥.256926。纬圈处于嵌入球即为unknot，Murasugi同余进一步强制半转轴绕数±1，无需两帽等变。
 
 - **[R1335](results/R1335-a-two-boundary-gauss-codazzi-solve-with-certified-physical-annulus.md)**：真61列双边Gauss–Codazzi与单标量全SE(3)周期产生同8bb的完整C²嵌入肩环带；139精确交片Gram≤5.298473e−7、139264有向几何盒通过。两物理边界仍自由，宽区曲率曾超限；完整生成/重建源独立提供。
