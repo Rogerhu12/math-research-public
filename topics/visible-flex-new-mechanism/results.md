@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [已恢复初体的首个内在距离与径向曲率实算](notes/2026-12-06-the-first-intrinsic-distance-and-radial-curvature-system-on-the-restored-smooth-lobe-passes-its-physical-jacobian-but-accepts-no-shape-step.md)：305列真二jet导误6.174e−9；原native钟eikonal约715，1LP/8真幅0取，独曲率和自球拒绝；完整16746初点、线性系统与全部试体保留。
+
 - [整闭球全时双号管、正则性与双位移](results/R940-the-complete-raised-parallel-sphere-and-its-smooth-time-family-have-a-uniform-two-sided-tube-and-strict-marked-and-unmarked-motion.md)。498 个最后矩形已由 167 个真一维弧盒全部关闭，四域总面积恰为 4。新光滑族整时 reach ≥.499697，初径 <4.996302，材料位移 >1.4990975335，去标位移 >.034153；整物共同度量及固定参考精化仍待求解。
 
 - [端点静壳定向放宽至 .15](results/R940-a-larger-directional-lower-lid-keeps-the-initial-diameter-budget-and-increases-the-certified-unmarked-endpoint-distance.md)。保持真实上盘与两条接圈，完整初体直径 <4.9963、末体 >5.06461，故全刚体商下去标距离 >.034155，旧四材料标位移仍 ≥1.499101533512。
