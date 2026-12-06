@@ -1,0 +1,43 @@
+name: Exact nearby new R460 h114 spectral inputs
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/exact-nearby-e68bc6c3-h114-spectral.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  design:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-h114-spectral-design.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install fixed numerical design dependencies
+        run: python -m pip install numpy==2.2.6 scipy==1.15.3
+      - name: Define two new exact dyadic trials for the genuine R460 path
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        run: |
+          python topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-h114-spectral-design.py --scale 1 --nr 97 --nm 38 --rmin 0.0001220703125 --tag "$RUNNER_TEMP/h114-full"
+          python topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-h114-spectral-design.py --scale .5 --nr 97 --nm 38 --rmin 0.0001220703125 --tag "$RUNNER_TEMP/h114-half"
+      - name: Preserve the small exact input definitions in the receipt
+        run: |
+          python - <<'PY'
+          import os,pathlib,hashlib,json
+          for tag in ["full","half"]:
+              raw=(pathlib.Path(os.environ["RUNNER_TEMP"])/("h114-"+tag+".json")).read_bytes()
+              print("H114_INPUT "+json.dumps({"tag":tag,"sha256":hashlib.sha256(raw).hexdigest(),"text":raw.decode()},separators=(",",":")))
+          PY
