@@ -1,0 +1,8 @@
+{
+  "source_commit": "995bd5564278f80d8c4eba37158ca0f06ed055eb",
+  "retained_current_manifest": "results/runs/47636993792/extension-1-read-three-244-grip-paths-counts-loads-and-actual-stops/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199678836,
+  "registry_sha256": "01cbb7c9cdda470edaa6ee86d48128af2b63587d45057f79989f7d0dc2ac09e1"
+}
