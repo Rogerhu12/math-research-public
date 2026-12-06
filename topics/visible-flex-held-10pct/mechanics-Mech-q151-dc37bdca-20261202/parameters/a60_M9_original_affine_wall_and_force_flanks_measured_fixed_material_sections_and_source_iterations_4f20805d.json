@@ -1,0 +1,61 @@
+{
+  "role": "measured fixed control sections",
+  "steps_key": "measured",
+  "measured_branch": {
+    "path": "results/runs/47473411933/extension-1-fold-a60-own-3745-wall-derivative-and-relaxed-force-flanks/output/wall_and_sections.json",
+    "ref": "f134db84d0d3cb11d16c2d2489a8cf6ec00ff1c7",
+    "git_blob": "890b2c41d535d305a647948073df8dacc61a54dc",
+    "sha256": "d26779fef12201833198455a89f3c220336202afe7aa455399d3c7b67d598199",
+    "bytes": 42998
+  },
+  "histories": [
+    {
+      "path": "results/runs/47473411933/extension-1-fold-a60-own-3745-wall-derivative-and-relaxed-force-flanks/output/points/adaptive_flank/G3/progress.json",
+      "ref": "f134db84d0d3cb11d16c2d2489a8cf6ec00ff1c7",
+      "git_blob": "1708b3534d2b9b74bf3fc3909dd3e4f0b8ab629b",
+      "bytes": 18419,
+      "sha256": "8d4d333b036133bbbfe26d8d0c6d798d938e7d9c710cfae45b041067ec3ae6c8",
+      "section": "adaptive_flank"
+    },
+    {
+      "path": "results/runs/47473411933/extension-1-fold-a60-own-3745-wall-derivative-and-relaxed-force-flanks/output/points/adaptive_flank/G5/progress.json",
+      "ref": "f134db84d0d3cb11d16c2d2489a8cf6ec00ff1c7",
+      "git_blob": "ca17b114634dccb772c14373026d227476cf7877",
+      "bytes": 16161,
+      "sha256": "4928085cf11fd414e20ff1d970e515c47691d424c6f1d2de44766b68d88ab6b3",
+      "section": "adaptive_flank"
+    },
+    {
+      "path": "results/runs/47473411933/extension-1-fold-a60-own-3745-wall-derivative-and-relaxed-force-flanks/output/points/force_flank/G3/progress.json",
+      "ref": "f134db84d0d3cb11d16c2d2489a8cf6ec00ff1c7",
+      "git_blob": "698975c37c65b100f353d09f2b0522e0598ac09a",
+      "bytes": 18408,
+      "sha256": "d5c1115100f21b1615430075f04d494db261bd948611977188e7123178227e90",
+      "section": "force_flank"
+    },
+    {
+      "path": "results/runs/47473411933/extension-1-fold-a60-own-3745-wall-derivative-and-relaxed-force-flanks/output/points/force_flank/G5/progress.json",
+      "ref": "f134db84d0d3cb11d16c2d2489a8cf6ec00ff1c7",
+      "git_blob": "f6b7eadcc48313ccb4f3bf54f255eeb557697827",
+      "bytes": 16151,
+      "sha256": "a30ef8920fe08e52b190e49220dc98931a645909139fe0d9448fed43edc5e15c",
+      "section": "force_flank"
+    },
+    {
+      "path": "results/runs/47473411933/extension-1-fold-a60-own-3745-wall-derivative-and-relaxed-force-flanks/output/points/same_amplitude/G3/progress.json",
+      "ref": "f134db84d0d3cb11d16c2d2489a8cf6ec00ff1c7",
+      "git_blob": "570f84b14c1a77a56f8f8a3130ce09d5ff9eb83b",
+      "bytes": 18008,
+      "sha256": "ba096dd6d8aa064ad656b46c8b2a43f1b30f06c15b603c159466151f83df15e3",
+      "section": "same_amplitude"
+    },
+    {
+      "path": "results/runs/47473411933/extension-1-fold-a60-own-3745-wall-derivative-and-relaxed-force-flanks/output/points/same_amplitude/G5/progress.json",
+      "ref": "f134db84d0d3cb11d16c2d2489a8cf6ec00ff1c7",
+      "git_blob": "43e80ce5394ca63b68f508ee3689119666faa493",
+      "bytes": 16122,
+      "sha256": "ca9a8540e77c18d51b4a3458b506857484bb9e77cae816cdfe5f23b0a6ff36ed",
+      "section": "same_amplitude"
+    }
+  ]
+}
