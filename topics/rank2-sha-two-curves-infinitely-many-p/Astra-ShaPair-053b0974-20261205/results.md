@@ -608,3 +608,10 @@ n=2 的真父层 Θ₀=0 使 Σu²Θ₂ 在 char0 精确零，先整除 p 后得
 已证明的中间结果；完整证明：[R102-supplement-the-integral-mixed-coleman-row-and-critical-carry.md](results/R102-supplement-the-integral-mixed-coleman-row-and-critical-carry.md)。
 
 Tsuji 的真范数相容 universal Coleman lift 上取零截面的 D_p^j∂^{(j+1)p−j}/((j+1)p−1)!。j<p 时只损j个p；Jacobson恒等与supersingular Hasse零点给 p^j倍整行的首位为同一个实际weight-p finite Kummer行的标量倍，逐列作用而不Frobenius整个标量扩张。原primitive p层trace的(ϖ^r−σ⁻¹)整自同构严格确认角色γ^{(j+1)p}/barγ^j；完整Robert旧mark/fullEuler归一给 V_{d,j}≥dim Sel_p−j。于是通常∞时V_{1,2p−1}真被p²整除，原R₁/p carry及另两个混合首位都消。该定理是完整残余下界，未给无穷p的反向非零。
+
+
+### R102 补充：同一原 mixed 值的二维整有限差分表
+
+已证明的中间结果；完整证明：[R102-supplement-the-two-variable-integral-mixed-critical-table.md](results/R102-supplement-the-two-variable-integral-mixed-critical-table.md)。
+
+对h,j≥0、h+j<p，k=(j+1)p+h(p²−1)，真实complete critical V_{d,j,h}满足 v≥dim Sel_p−j−h。GM水平CM frame的s^p截断给Hasse=λs，B=(δ^p−λsδ)/p与C=(B^p−uδ)/p为真整operator，u=(p²)!/p^{p+1}单位。所有原local inputs共享一个精确Newton表；normalize后的S_{j,h}同余到p^{b+1}为总次数≤b多项式。原dim Sel_p=D<p时p^{-D}S的全部leading读数由次数≤D的一个多项式给出；D2时仅需六点。表允许全零，既没有新成功p，也不以参数增多替代原无限量词。

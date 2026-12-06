@@ -79,3 +79,8 @@
 ### R102 补充：真混合 Coleman 整行与原临界进位的额外一位之后
 
 真mixed universal Coleman行已保通常逐列条件并支付V₁的额外一位；general j<p给v≥dim Sel−j。usual∞的三混合项都为0，水平原signed非零仍未证明。 完整结果见[R102 补充：真混合 Coleman 整行与原临界进位的额外一位](results/R102-supplement-the-integral-mixed-coleman-row-and-critical-carry.md)。
+
+
+### R102 补充：同一原 mixed 值的二维整有限差分表之后
+
+原mixed全三角表有精确整Newton结构与v≥D−j−h；D<p时leading总次数≤D，但可全零。继续实际m-adic阶/原weighted limit的水平供给。 完整结果见[R102 补充：同一原 mixed 值的二维整有限差分表](results/R102-supplement-the-two-variable-integral-mixed-critical-table.md)。

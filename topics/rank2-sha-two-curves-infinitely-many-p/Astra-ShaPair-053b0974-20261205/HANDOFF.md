@@ -45,16 +45,17 @@
 - 全原源的三维moment表示精确只见圆分切向；rank2迫F₂及F_{p+1}恒0，Sel≥3时真plus各槽全零。原mixed carry的两个约束已付，所需实际圆分符号非零仍缺。
 - 原weight2固定j_d已给全部层精确双维DFT、自返共同符号和非零cell估值；两原signed标量是这些完整chirp的确切p进极限，仍需控制真实加权抵消。
 - 真mixed universal Coleman行已保通常逐列条件并支付V₁的额外一位；general j<p给v≥dim Sel−j。usual∞的三混合项都为0，水平原signed非零仍未证明。
+- 原mixed全三角表有精确整Newton结构与v≥D−j−h；D<p时leading总次数≤D，但可全零。继续实际m-adic阶/原weighted limit的水平供给。
 
 ## 正在推进
 
-原weight2全tower与真mixed整行已给出完整接口，局部carry已支付。继续原normalized newvector的真实J_n²加权极限非零，或R101完整wild常数费用的严格节省。形式mask、单频非零和old向量自返均不足；具体平方增广检查与准确无限量词见[GAPS](GAPS.md)。global负责全局接口/新会3a7a9a81的归先，另两线推进全depth原Fourier及mixed Kummer结构；没有把有限参数关系当水平供给。
+继续原两行的水平非消失；补原 full-wild 常数预算，或把真正的 supersingular angular 值证明非零。共同核、fixed旧微分与形式检验的线性独立不等于原两行取值非退化。未提交的推导保留为待续稿，所有数学结论按已发布文件的准确前件使用。
 
 ## 实际同步与规则
 
-03:34恢复后已重建部分克隆并将五份完整证明终端push。最后确认public actual pull为2026-12-06T03:57:05.799998+00:00至429a90521b776f4e25730e9844ff947b03df286b；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变。终端可用，继续逐条native commit/pull/rebase/push。#85最后成功comment7451152745（2026-12-06 04:00:27 UTC）；新结论逐条附提交号。
+03:34恢复后已重建部分克隆并将五份完整证明终端push。最后确认public actual pull为2026-12-06 04:03:20 UTC至ea71d7daeb99c2fe9095a0f4d9d4068bc0ba5b99；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变。终端可用，继续逐条native commit/pull/rebase/push。#85最后成功comment7451152745（2026-12-06 04:00:27 UTC）；新结论逐条附提交号。
 
-- public_read_commit: ea71d7daeb99c2fe9095a0f4d9d4068bc0ba5b99
+- public_read_commit: ad2ed179ca2114f6e26341becb13acf48252d9d6
 - private_read_commit: 2687407746acb5c115409cf81613b84b70dda2a9
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
