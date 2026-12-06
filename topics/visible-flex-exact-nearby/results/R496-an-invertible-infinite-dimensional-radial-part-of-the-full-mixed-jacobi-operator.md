@@ -80,3 +80,30 @@ $$
 Indeed use the opposite translates on the positive and negative output tails, which are orthogonal. The sum of the squared norms of the two translated low inputs is at most $(e^{2sm}+e^{-2sm})\|u\|^2$. For one derivative $(1+3k)e^{-sk}$ is decreasing at $k\ge n+1$ in every case in the table. These arguments preserve the meridional $H^1$ norm and its dual because the angular Fourier components are orthogonal there. On the bare block use the wider strip $.0145$ and the bound $D^*+2E+G+V/[3(n+1)]$, where the last saving follows by the high-frequency Poincaré inequality on the test field. Add the two estimates and restrict to even fields.
 
 This statement concerns the two-turn bridge and the indicated meridional elimination. The remaining nodal system must incorporate both cap interfaces, the controlled metric column for the actual phase equation with moving roots, the physical amplitude column, the KW border, the center gauge and the amplitude anchor. The estimates above supply no inverse for this remaining system. [Directed Schur calculation](../notes/2026-12-06-e68bc6c3-R487-low-schur-eliminated-angular-decay.mjs) · [Two angular cuts](../notes/2026-12-06-e68bc6c3-R487-low-schur-eliminated-angular-decay-receipt.json)
+
+## The complete physical annulus of the final field
+
+For the final state `27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203` the original real-axis meridional grids $h_j\le(500+100|j|)^{-1}$ give a genuine inverse on their entire infinite zero-nodal subspace, over the closed material annulus **from the southern small cap cut through both turns to the northern cut**. Include the two physical metric bridge joins in every partition. Then
+$$
+ \mathcal E(y)>.00792222\|y_\tau\|^2,\qquad \|L_{ZZ}^{-1}\|<126.228 .
+$$
+This statement uses the true whole-domain residual $|F|<1.885\,10^{-9}$ of the same physical scalar, established on all 11906 closed cells and all angles in run 47661161077. It extends the earlier bridge conclusion. The two genuine small disks outside these annular cuts have their own complete Dirichlet graphs. [Whole-field residual receipt](../notes/2026-12-06-e68bc6c3-R487-continuous-physical-residual-receipt.json) · [Final cap energy](../notes/2026-12-06-e68bc6c3-R487-low-schur-final-cap-energy.md)
+
+To establish the real type globally, use $\det B=KW+F$. Both exterior regions are strictly positive, with $K>.019$ and $W>.63100457$. The diagonal $B_{\theta\theta}$ is strictly negative at the joins by the bridge proof and cannot reach zero while $\det B>0$. Also $|B_{ss}|<8.152$ on the complete annulus by the two common-field comparisons and the fixed-scalar metric bound. On the subset $w\ge.47$ of either exterior region repeat the preceding **real-angle** Hessian transfer. Its numerator of the common-metric field price is less than $.036660127\cdot.9987$ and now the radius denominator is greater than $.4699$: the logarithmic difference between the actual comparison metrics is below $.000006$. Here $|u|<1.001$ on bridge and exterior regions alike, and on a slope support $w_A>.9988$. The fixed-scalar metric price remains below $.000185489$ because the slope-change term vanishes outside its support. Thus
+$$
+ -B_{\theta\theta}>.3886175-.000185489-.036660127\cdot.9987/.4699>.3105165.
+$$
+These field estimates follow directly from the same angular first-derivative histories after losing their strip to the real axis. They use the actual radius denominator at the latitudes under consideration.
+
+On $w<.47$ in the northern exterior the [signed meridian certificate](../notes/2026-12-06-e68bc6c3-R487-low-schur-physical-radius.md) gives $1.440<W_N<1.441$ and $K=(.835-.795(w/W_N)^2)/W_N^2>.3613367$. The southern curvature $.998^2$ is larger. At each such point $|B_{ss}B_{\theta\theta}|=KW+F+B_{s\theta}^2$ by the exact determinant formula. Consequently
+$$
+ -B_{\theta\theta}>.0279692,\quad D={-B_{\theta\theta}\over W^{3/2}}
+ \ge {K\over 8.152\sqrt{W_{\max}}}-{1.885\,10^{-9}\over 8.152 W_{\min}^{3/2}}>.01675212.
+$$
+On the remaining exterior $D>.3105165/(7.000933)^{3/2}>.01675212$. Its corrected positive-sign real principal matrix is positive definite. Indeed its determinant has numerator $KW+(1-\chi)F>0$, since $0\le\chi\le1$. Its angular diagonal $G$ satisfies
+$$
+ 0<G\le (8.152+1.885\,10^{-9}/.0279692)W_{\min}^{-3/2}<16.264.
+$$
+On the complete annulus the genuine potential simplifies to $V_c=2kW^{-3/2}+3w^2FW^{-5/2}$ and $|V_c|<38.078$, using $|k|<9.543$, $w<1.722$ and the true residual.
+
+On either exterior region positivity bounds the integrated principal energy below by $(x-y)^2$ for $x^2=\int D|z_\tau|^2$, $y^2=\int G|z_\theta|^2$, by pointwise determinant Cauchy--Schwarz and its integral version. The meridional nodal partitions include both joins, so the modal Poincaré bounds apply on each exterior region separately. There $x-y\ge(\sqrt{D_{\min}}-.01\sqrt{G_{\max}})\|z_\tau\|>0$. Subtract $\sup|V_c|\|z_\tau\|^2/1500^2$. Using the directed unrounded prices gives the exterior coefficient $>.0079222283$. The earlier real bridge coefficient $>.0134844$ applies on the same joined partitions. Adding the three energies proves the complete-annulus statement. It establishes the full scalar radial block, with all angular indices present; the nodal variables, cap matching and physical borders remain in the remaining system. [Integer audit](../notes/2026-12-06-e68bc6c3-R487-low-schur-final-complete-radial.mjs) · [Short receipt](../notes/2026-12-06-e68bc6c3-R487-low-schur-final-complete-radial-receipt.json)
