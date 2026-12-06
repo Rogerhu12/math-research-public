@@ -1,0 +1,14 @@
+{
+  "name": "publish-original-contact-and-fold-numerical-json-members",
+  "script": "read_ordinary_contact_and_fold_results_from_three_completed_archives_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_ordinary_contact_and_fold_results_from_three_completed_archives_4f20805d.json",
+    "--plan-sha256",
+    "0fe283386dc16696c5ff2e6103c208b7b2023973505f087cc0660643dd734020",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

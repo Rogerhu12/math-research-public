@@ -1,0 +1,127 @@
+{
+  "cases": {
+    "contact": {
+      "archive": {
+        "run_id": 47674598249,
+        "job_id": 146161384820,
+        "source_commit": "58d2506355eabdf61d6a492262601e5396ac098e",
+        "archive_id": 15998716538,
+        "archive_name": "q151-extension-47674598249-1-read-three-266-grip-paths-and-the-4197-field-source-cursor",
+        "archive_bytes": 28675,
+        "archive_sha256": "aca0e629ab1c443a521593f03ede410d0d1d6bddca2c5b8a9d20137aae535806"
+      },
+      "members": {
+        "H020_soft_sync_signed_path.json": [
+          14705,
+          "1ab8fc3f8567c6a3e440b9cad1f8e84dfe6bc064eddcda92cd5ff3fe6713954a"
+        ],
+        "H060_fixed80/original_member_signatures.json": [
+          5658,
+          "19c59dab68c0deef23c997cf09e9e7271853817ed99e76f1252b1730a09f3735"
+        ],
+        "H060_fixed80/original_stop_and_source_cursor.json": [
+          26345,
+          "98c679e43d45eb9338f7a54e0d44644a0d9d148501e898c0d3f1d7458e0b6612"
+        ],
+        "H060_soft_sync_signed_path.json": [
+          24393,
+          "d909801d93a421a1ec23b42963dff9956e35b136a26fabc1fafe25ab12f322ee"
+        ],
+        "H080_fixed_free_signed_path.json": [
+          10509,
+          "91094695014e4a3cd7ab8cb667cea62410750af21861e69027029b5884cbe069"
+        ],
+        "measured_grip_counts_and_stops.json": [
+          3709,
+          "b602d2497e9ee495f0c7af04409b737e2c0c48566feb5c4476a7edb769464b2d"
+        ]
+      }
+    },
+    "K81_M13": {
+      "archive": {
+        "run_id": 47674805680,
+        "job_id": 146162049343,
+        "source_commit": "5d5187bbee108e53d94ad1af11b1c2f73f5e0ced",
+        "archive_id": 15998707636,
+        "archive_name": "q151-extension-47674805680-1-read-30-degree-K81-M13-actual-fold-and-original-natural-frame",
+        "archive_bytes": 16670,
+        "archive_sha256": "d590cc3a54a33c8e0b826fc6dfd3b98f4add719b8fbdd5934566fd047c57c466"
+      },
+      "members": {
+        "actual_30_K81_M13_fold_and_measured_source_progress.json": [
+          2993,
+          "87bca2e613cee3e443878f6cb0adb74164f6cd8858d255f2b53296d0473184d6"
+        ],
+        "actual_30_K81_M13_native_frame.json": [
+          6480,
+          "25ab1ee6a4f9779a1cfb92c787d139639ce23a1fcf90e6f47ed4cbae4f32ec01"
+        ],
+        "initial_sections/G3.json": [
+          1516,
+          "9e310e1768a96ec3a3f09026dd36a4bc8e917b55411b472868cca4a17fd41498"
+        ],
+        "initial_sections/G5.json": [
+          1514,
+          "4b8526e95098caf23de51231c66c479b8465de3b1e85e8535f065c478279abf0"
+        ],
+        "measured_centers/G3.json": [
+          3736,
+          "0878a732616c18b95a76aefd9d61b1284e1f982e88e182b6904dc77253e9917f"
+        ],
+        "source_cursors/points_center-G3-01_G3.json": [
+          2383,
+          "82a5d4cd7c519fd15ce585e334f9c4257c5347352451799e402554498d602cb1"
+        ],
+        "source_cursors/points_center-G5-01_G5.json": [
+          1495,
+          "bbf061cba8763dcca4a3821e4603f4aff556238e080ebd75da00514672c38ce5"
+        ],
+        "source_cursors/points_embedded_M11_fold_in_M13_G3.json": [
+          2152,
+          "842b422a3ec6780599618652e0b5c806952ed286ced34f7abe82a018cdf5a24f"
+        ],
+        "source_cursors/points_embedded_M11_fold_in_M13_G5.json": [
+          2070,
+          "950e33952116b228cc002cce1430a2163de30e967adacea68ed6aef42bdadc35"
+        ],
+        "source_cursors/points_original_interior_G5.json": [
+          345,
+          "114fb6c2fe565e5dd8b15de2fe4f68aad4a30779519c17e40b6ccfad9ea9dd0b"
+        ],
+        "trials/01.json": [
+          2392,
+          "bd566b95fdd4b1ebeff6c58fc0ed8ae6d2c33e16ccc1351a9245cde03ce777e3"
+        ]
+      }
+    },
+    "M15": {
+      "archive": {
+        "run_id": 47674805680,
+        "job_id": 146162049319,
+        "source_commit": "5d5187bbee108e53d94ad1af11b1c2f73f5e0ced",
+        "archive_id": 15998581229,
+        "archive_name": "q151-extension-47674805680-1-read-a90-M15-same-wall-connected-roots-and-adjacent-measured-barrier",
+        "archive_bytes": 9974,
+        "archive_sha256": "7f567a91761eec949080b507047fb0c257adf0373514e48b9f1e01579a676850"
+      },
+      "members": {
+        "actual_M15_connected_endpoints_and_adjacent_barrier.json": [
+          10361,
+          "8155cf04f49156b552b530ca7c0b78f88fe8f347bfff184da671332a2af10ef1"
+        ],
+        "actual_M15_source_records/minimum-M15-01.json": [
+          2781,
+          "daa8c2b373391bd131e74ba9828cd933f43a019fdc883c679316dc0da23587d1"
+        ],
+        "actual_M15_source_records/minimum-M15-02.json": [
+          1436,
+          "35461891a50dd3cd69ce830350106ee0cc6eb842d0456f087f994e9d9fea94be"
+        ],
+        "actual_M15_source_records/same_middle_M15.json": [
+          2894,
+          "e97ad80c4763c3b761b201b7d3e8bc5396225788e4e397cc09cdc10bb34cd4af"
+        ]
+      }
+    }
+  }
+}
