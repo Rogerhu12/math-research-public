@@ -1,0 +1,36 @@
+{
+  "earlier_complete_runs": [
+    47698218787,
+    47695674616
+  ],
+  "phases": [
+    0.025,
+    0.1
+  ],
+  "source": "5f044ffe7547a6a48166e68e8f472c9ac12a7686",
+  "range": [
+    -0.004,
+    -0.002,
+    0.002,
+    0.004
+  ],
+  "accepted_caps": [
+    [
+      "strongcut-complete-physical-upper-6-90",
+      16008440849,
+      "sha256:c20bed3fed092066a21988b4fdeeabce0efde08915ef652386ffe691288de477"
+    ],
+    [
+      "strongcut-complete-physical-upper-5-90",
+      16006814752,
+      "sha256:1b663421bfc12337a032792bea291b2ad1ac8c469ed68315928abbe1281e3be3"
+    ]
+  ],
+  "original_scientific_solves_repeated": 0,
+  "checks": [
+    "regularized Gram-only discrete projection",
+    "Gram and active focal rows",
+    "independent Fourier virtual work",
+    "true moving boundary controls and whole nonlinear fields"
+  ]
+}
