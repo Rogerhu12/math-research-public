@@ -1,0 +1,50 @@
+name: Compare true elliptical lower openings with the full positive exit disk and forced cross-material points
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-compare-genuine-weak-axis-elliptical-openings-and-forced-initial-surface-points.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  lids:
+    strategy:
+      fail-fast: false
+      matrix:
+        cut: [0,1]
+    runs-on: ubuntu-latest
+    timeout-minutes: 32
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: seven-real-positive-exit-radial-disks-and-four-circle-jets
+          run-id: 47655265447
+          github-token: ${{ github.token }}
+          path: saved
+      - name: Evaluate the new exact ellipses and the complete upper-phase sample on both real cuts
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/4cb563cb13100834239db892ed37e500df888cc4/topics/visible-flex-new-mechanism/scripts/r940_place_a_one_sided_full_receiving_ring_beyond_the_short_weak_routes_of_the_two_new_disks_with_a_true_positive_curvature_exit.py" -o evaluate.py
+          test "$(git hash-object evaluate.py)" = "dff9f26363491007affc89617fa4035a4e7792ea"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/9976811bf96b6162689a30ee2ffa81760ec00e6e/topics/visible-flex-new-mechanism/scripts/r940_fit_a_true_static_rounded_lid_and_the_full_rotation_quotient_to_seven_new_radial_metric_disks_past_their_first_zero_of_gaussian_curvature.py" -o lid.py
+          test "$(git hash-object lid.py)" = "a33c85efd2271803aae28ee0e28ce30e46986e44"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/9976811bf96b6162689a30ee2ffa81760ec00e6e/topics/visible-flex-new-mechanism/scripts/r940_open_the_stationary_lid_primarily_along_the_true_weak_axis_and_compare_all_hard_motion_chords_through_compulsory_free_points_at_multiple_heights.py" -o elliptic.py
+          test "$(git hash-object elliptic.py)" = "286bb3d77e5a2e6922904d47d569a987e12added"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy scipy
+          python -u - <<'PY'
+          from pathlib import Path
+          import elliptic
+          src=next(Path('saved').rglob('d025-c040-disk-and-jets.npz'))
+          elliptic.run(src,${{ matrix.cut }},Path('output'))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: weak-axis-ellipses-true-signed-fields-and-multiple-forced-heights-${{ matrix.cut }}
+          path: output
+          retention-days: 45
