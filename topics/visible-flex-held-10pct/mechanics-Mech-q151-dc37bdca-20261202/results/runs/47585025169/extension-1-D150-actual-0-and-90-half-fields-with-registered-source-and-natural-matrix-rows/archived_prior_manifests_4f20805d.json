@@ -1,0 +1,8 @@
+{
+  "source_commit": "261f647d21a9ea97fb79b138b1d9a36b76c3c5f3",
+  "retained_current_manifest": "results/runs/47585025169/extension-1-D150-actual-0-and-90-half-fields-with-registered-source-and-natural-matrix-rows/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1561,
+  "tracked_directory_before_bytes": 199284448,
+  "registry_sha256": "929f827844f7232cf6ffe924e69090e2d709afed5f3b0ea13320ec11acdd662e"
+}
