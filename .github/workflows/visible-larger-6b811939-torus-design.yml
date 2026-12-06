@@ -1,0 +1,67 @@
+name: Larger protected closed torus design
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-torus-design.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_torus_*.py'
+permissions:
+  contents: read
+jobs:
+  design:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      max-parallel: 2
+      fail-fast: false
+      matrix:
+        include:
+          - label: balanced-030-030
+            height: .30
+            minor: .30
+            mark: .60
+          - label: wider-030-032
+            height: .30
+            minor: .32
+            mark: .60
+          - label: wider-029-0325
+            height: .29
+            minor: .325
+            mark: .56
+          - label: wider-028-0333
+            height: .28
+            minor: .333
+            mark: .56
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Runtime and packages
+        run: python -m pip install numpy==2.3.5 scipy==1.17.0
+      - name: Independent derivative check and two actual design solves
+        working-directory: topics/visible-flex-larger-amplitude
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p runtime
+          python --version | tee runtime/python-version.log
+          python -c 'import numpy,scipy; print(numpy.__version__,scipy.__version__)' | tee runtime/packages.log
+          python computations/larger_torus_s4_protected.py --ns 3 --nq 3 --check-jac --out runtime/unused.npz | tee runtime/jacobian.log
+          python computations/larger_torus_s4_protected.py --ns 5 --nq 5 --height ${{ matrix.height }} --minor ${{ matrix.minor }} --mark-floor ${{ matrix.mark }} --oversample 2 --max 300 --out runtime/coarse.npz | tee runtime/coarse.log
+          python computations/larger_torus_s4_protected.py --ns 6 --nq 7 --height ${{ matrix.height }} --minor ${{ matrix.minor }} --mark-floor ${{ matrix.mark }} --oversample 2 --geometry-weight 60 --max 400 --load runtime/coarse.npz --out runtime/fine.npz | tee runtime/fine.log
+          sha256sum runtime/*.npz runtime/*.log > runtime/hashes.sha256
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-torus-${{ matrix.label }}
+          path: topics/visible-flex-larger-amplitude/runtime/
+          retention-days: 30
+          if-no-files-found: error

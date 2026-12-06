@@ -46,3 +46,15 @@ This is a fixed-design convergence experiment on the same regular polar chart an
 The interrupted R1365 refinement resumed with the same width and radial metric. A condensed order-28 solve had collocation defect 2.44e-15, but the physical reconstruction's sampled Gram error was 5.843e-11 near s=.9591, above the order-24 value 3.111e-11. This does not prove convergence to the original 1e-11 target. The uniform material upper bound in R1365 already excludes that fixed body from the macro objective; further design work is therefore concentrated on the new bodies.
 
 The public replay workflow is `.github/workflows/visible-larger-6b811939-s4-probes.yml`. It retains complete stdout as an Actions artifact only. Actual run identities are added only after reading their completed logs.
+
+## Actual completed public replay
+
+The push of 48c9cc1d1b647cafc5d89518bb904f8ff8bd95e4 triggered run **47707783638**. All three complete job logs were read. The actual outputs agree with the preceding native figures; this is a numerical replay, not a stronger mathematical certification.
+
+| Branch | Job | Artifact | ZIP bytes | ZIP SHA256 |
+|---|---:|---:|---:|---|
+| Over-equator fixed | 146266196937 | 16011966886 | 2565 | 133d58df206aa31c5be1d9634a221c993bccb2e408448a5ab4decd03fb7d296c |
+| Independent Cauchy | 146266197151 | 16011288985 | 1315 | 27da103c658822a18ad1cbdc36c9c9329a1bdd31127ef0f1fb8926a7f809973f |
+| Balanced fixed | 146266197261 | 16012116105 | 2535 | c755fd9b6c335426c98487db91674790b0c00d1c9b33e9bab6ddceaa1c593547 |
+
+The over-equator run gave retained residual 5.27499e−15, cap Gram 6.162372675e−11, shoulder Gram 3.5268823541938935e−8, raw position seam 1.422397428e−9 and frame mismatch 1.314631158e−8. The balanced run gave retained residual 1.79363e−16, cap Gram 4.465754535e−12, shoulder Gram 7.653078119732033e−8, position seam 3.312403326600848e−8 and frame mismatch 2.644874604632301e−9. Derived stdout is retained only as an Actions runtime artifact.
