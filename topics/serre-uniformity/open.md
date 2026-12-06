@@ -4,6 +4,8 @@
 
 - **R1973：原低曲线整座反圆分塔的普通 Selmer、单一严格参数及有限 Sha 双循环**：[R1973](results/R1973-original-elliptic-Selmer-tower-and-single-strict-parameter.md)：同一原E₄^(−p)在每个实际F_n的普通p-Selmer对真自伴U恰1+z个Jordan块；有限Sha商在z=0时全零，在非零时恰两个同构Zp[U]循环模。首层Sel维1恰原z=0，也恰原曲线在F₁仍秩一且p-Sha零。整塔有单一d∈N∪{∞}，strict维min(d,pⁿ)、relaxed维pⁿ+min(d,pⁿ)，普通残余塔对偶准确k[[T]]⊕k[[T]]/(T^d)；d=0恰指定原槽零。真当地控制、全塔Honda总范数趋零和有限CT商均付，未证所有原p的d=0。
 
+- **R1972：原 Gaussian 四标记真轨、单椭圆投影及绝对主化判据**：[R1972](results/R1972-original-gaussian-four-marked-traces-and-principal-divisor-test.md)：在同一实际Δ与中央二扭c=Δ/c₆上，属五四标记曲线有三个E1728、两个E54000真商；固定挠消子24、同源核消子8，故原反轨类挠性等价192倍主化。匹配Gaussian完整CM轨的五投影准确缩成一个真椭圆点；可构造无限匹配导子使完整反轨已主化。但完整原A₄纤维函数在每条完整CM轨的范数严格为1，且这种抵消在全CM标记复合域后仍在。原2进型、实际四次域、非最大序最佳嵌入及准典范细参数均付；不将完整轨主化误作异常素数排除。
+
 - **R1971：原指定 Sha、每个野层的真范数交与全层 Selmer 交替**：[R1971](results/R1971-original-Sha-and-exact-anticyclotomic-wild-layer-Selmer-alternation.md)：对原p≡11mod12充分大，固定低曲线E₄^(−p)及原strict核z∈{0,1}，实际反圆分pⁿ核Y_n的λ-Selmer在每个偶层恰1、每个奇层恰2z。真Q下降、同一整模型p′极化、分歧系数逆不同及可除Sha奇偶全付；首两层Honda范数另独算。全部惰p>3的原当地末步范数交准确偶层E(K_p)、奇层pE(K_p)。固定p深偶层秩一且p-Sha零，深奇层秩零且真Sha[λ]维2z；z=0则全部奇层中央值非零。未判定原z=0，不以无穷野层传播或µ=0替代指定首项。
 
 - **R1970：原变化属域的低次数共同余值筛与全小判别式并集**：[R1970](results/R1970-original-varying-genus-fields-and-common-supersingular-residue-sieve.md)：对原L_E的奇判别式正负支及v₂(d_L)=3负支，固定p、d_L和实符号，真实反选属域给同一原Cartan主元互反和一条共同非零Fp多项式，非特殊原j余值至多g h/2−1。全有理算法只需类多项式整因式分解；ordinary canonical lift互异与2处偶估值均付。h≪√(|d|v)log(3|d|v)loglog(9v)，v≪p^{1/(4√e)+ε}，(d/p)=+时v≤65；全小d并集及几乎所有p统一小v亦给幂节省。少根未排全部原点；偶正支、v₂d=2负支、j≡1728及全域上界仍开放。
