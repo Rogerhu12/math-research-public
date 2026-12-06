@@ -1,0 +1,8 @@
+{
+  "source_commit": "1ab4a34e9fcf4611598b60b489b37a1ef710c0ae",
+  "retained_current_manifest": "results/runs/47712100813/extension-1-read-a30-K81-M13-actual-connected-sections-at-the-measured-M11-pair-thickness/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199646910,
+  "registry_sha256": "c3af851e50a4c03b3496fc0a5dc2376520b7d24b71bc62cca0f27caeec897cb1"
+}
