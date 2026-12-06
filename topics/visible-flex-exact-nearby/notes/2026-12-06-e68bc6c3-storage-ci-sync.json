@@ -1,23 +1,16 @@
 [
   {
-    "time": "2026-12-06T14:49:52.034Z",
-    "head": "021851821b4bb6aa33095b1af12e4239663b57a4",
+    "time": "2026-12-06T18:37:22.789Z",
+    "head": "735c9c52cc73eb4d16189aafc3e13042b415cbcc",
     "rootRule": "b9484a599d60e395cafa7258690df32bca330fc2",
     "topicRule": "7e2b93d66ee7dc61b0962cd6f2545dceb01daf12",
-    "run": "47663156211"
+    "run": "47686382398"
   },
   {
-    "time": "2026-12-06T14:50:23.310Z",
-    "head": "e3b0c0c06a7a605e6e1ade3a185b16a19b127257",
+    "time": "2026-12-06T18:37:54.025Z",
+    "head": "5fadcaff34b816ca320a834bde34683cdf940034",
     "rootRule": "b9484a599d60e395cafa7258690df32bca330fc2",
     "topicRule": "7e2b93d66ee7dc61b0962cd6f2545dceb01daf12",
-    "run": "47663156211"
-  },
-  {
-    "time": "2026-12-06T14:50:27.715Z",
-    "head": "9aab12bc9dd40b9c011365529b77651146202854",
-    "rootRule": "b9484a599d60e395cafa7258690df32bca330fc2",
-    "topicRule": "7e2b93d66ee7dc61b0962cd6f2545dceb01daf12",
-    "run": "47663156211"
+    "run": "47686382398"
   }
 ]
