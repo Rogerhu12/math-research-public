@@ -1,0 +1,52 @@
+name: Certify near-diagonal normal-cone defects by integrating actual spatial edge jets
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-near-diagonal-space-curve-jet-certificate-20261206.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  cover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            topics/visible-flex-new-mechanism/scripts/r940_prove_the_actual_near_diagonal_edge_defect_by_integrating_the_space_curve_velocity_and_acceleration.py
+            topics/visible-flex-new-mechanism/scripts/r940_bound_the_remaining_lower_edge_normal_contacts_by_the_monotone_true_floor_height.py
+            topics/visible-flex-new-mechanism/scripts/r940_close_the_final_lower_rim_cells_with_positive_endpoint_bounds_on_the_true_radial_curvature_denominator.py
+            topics/visible-flex-new-mechanism/scripts/r940_resolve_the_remaining_lower_core_contacts_directly_from_the_chord_and_the_radial_slope.py
+            topics/visible-flex-new-mechanism/scripts/r940_finish_the_lower_edge_self_pairs_with_a_correlated_bound_on_the_actual_raised_sine_slope.py
+            topics/visible-flex-new-mechanism/scripts/r940_resume_only_the_remaining_lower_edge_self_pairs_using_integrated_radial_divided_differences.py
+            topics/visible-flex-new-mechanism/scripts/r940_enclose_all_four_ordered_pairs_of_raised_core_rim_curves_and_their_entire_outward_normal_cones.py
+            topics/visible-flex-new-mechanism/scripts/r940_enclose_every_angle_and_both_complete_normal_fans_of_the_actual_raised_radial_core.py
+            topics/visible-flex-new-mechanism/computations/r940-near-diagonal-space-curve-jet-certificate-20261206.json
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Restore the completed first certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: final-monotone-floor-height-ordered-edge-cover
+          path: parent-edge-cover
+          github-token: ${{ github.token }}
+          run-id: 47639639370
+      - name: Install arithmetic dependencies
+        run: |
+          python -m pip install --only-binary=:all: python-flint==0.8.0 numpy==2.3.5
+      - name: Diagnose and refine only cells left open by the original cover
+        run: |
+          python -m py_compile topics/visible-flex-new-mechanism/scripts/r940_prove_the_actual_near_diagonal_edge_defect_by_integrating_the_space_curve_velocity_and_acceleration.py
+          python topics/visible-flex-new-mechanism/scripts/r940_prove_the_actual_near_diagonal_edge_defect_by_integrating_the_space_curve_velocity_and_acceleration.py topics/visible-flex-new-mechanism/computations/r940-near-diagonal-space-curve-jet-certificate-20261206.json parent-edge-cover/monotone-final.json lower-edge-refinement
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: directed-angular-velocity-acceleration-normal-cone-intervals
+          path: lower-edge-refinement
+          retention-days: 30
