@@ -12,8 +12,8 @@ jobs:
     steps:
       - name: Run the directed scalar certificate for every phase and both complete caps
         run: |
-          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/2627434781ee5601647b6a77d8db66a9ae8f135b/topics/visible-flex-new-mechanism/scripts/r940_certify_a_single_exact_nonrotational_positive_disk_metric_from_an_orthogonal_pair_of_large_finite_translation_bendings.py' -o certificate.py
-          test "$(git hash-object certificate.py)" = eec7db53213aecdfef1ace702f43854e21edce5f
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/3b5dd7878dc4f387312f74d91f988e96139f75c5/topics/visible-flex-new-mechanism/scripts/r940_certify_a_single_exact_nonrotational_positive_disk_metric_from_an_orthogonal_pair_of_large_finite_translation_bendings.py' -o certificate.py
+          test "$(git hash-object certificate.py)" = a6de15188d0a1dd43600b81411ceab0126200f89
           python -m pip install --only-binary=:all: python-flint
           python certificate.py
       - uses: actions/upload-artifact@v4
