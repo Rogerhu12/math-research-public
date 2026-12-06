@@ -1,0 +1,49 @@
+name: Joint principal curvature, signed contacts and marked strain on the whole free handle
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-repair-the-actual-whole-nose-from-signed-focal-and-contact-directions.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-free-polar-nose-and-all-three-metric-entries-on-one-fixed-closed-sphere
+          run-id: 47609733297
+          github-token: ${{ github.token }}
+          path: previous
+      - name: Restore the original moving equations and the newly changed static exterior
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/ea7f808d6d117df6cac70e1ea7c794b946fdafd7/topics/visible-flex-new-mechanism/scripts/r940_match_the_inward_critical_slope_collar_across_a_real_nonaxisymmetric_elbow_to_the_regular_modes_of_a_complete_curved_nose.py" -o closed.py
+          test "$(git hash-object closed.py)" = "0088903a68cda17e313c760048a7acd26468bf70"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/a0488c5a3c86ffac5bce8230785924a73183bad9/topics/visible-flex-new-mechanism/scripts/r940_select_a_physically_inclined_end_of_a_closed_eccentric_elbow_against_registered_paths_and_the_joint_whole_tube_moment.py" -o inclined.py
+          test "$(git hash-object inclined.py)" = "c59095b7914081b277f834d88670938f6fa7dcf9"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/400b4eee726b1bbda29a9ed8ce1e329bfd6f3ea5/topics/visible-flex-new-mechanism/scripts/r940_deform_the_whole_oscillatory_entrance_elbow_and_polar_disk_on_one_fixed_metric_while_prescribing_only_two_material_points_of_the_nose.py" -o entire.py
+          test "$(git hash-object entire.py)" = "287a9dc58703edb906aac7e2efd5d4e20a6ce26f"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/5684fe6ad7f78a2f639f96d812bf6b745e1ebc75/topics/visible-flex-new-mechanism/scripts/r940_repair_both_principal_bends_ordered_rolling_balls_and_the_full_metric_of_the_whole_two_witness_spindle_without_releasing_its_actual_motion.py" -o joint.py
+          test "$(git hash-object joint.py)" = "d558dde384fdc095522eb3e70ea060418c814c2e"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/4122599e6c41831c28daac0a96c5a619c658cf95/topics/visible-flex-new-mechanism/computations/joint-bending-contact-and-strain-moves-of-the-whole-free-quartic-cap-20261206.json" -o inputs.json
+          test "$(git hash-object inputs.json)" = "fcbb10d7bf75cce915042284db6d8fe1aed5eb1f"
+          python -m py_compile *.py
+          python -m pip install --disable-pip-version-check numpy scipy python-flint
+      - name: Carry the actual hard markers and evaluate distinct two-ended operators
+        run: python -u joint.py inputs.json previous results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: joint-actual-principal-bends-ordered-balls-and-two-motion-witnesses
+          path: results
+          if-no-files-found: warn
+          retention-days: 45
