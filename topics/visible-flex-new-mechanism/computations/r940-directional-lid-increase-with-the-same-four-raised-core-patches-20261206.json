@@ -1,0 +1,20 @@
+{
+  "source_module_sha": "eab134d8f93188b88bfc747ff91c229c1d7b4fe2",
+  "member_sha256": "aef9ed3eab0cd56e97e846735694c69fc0202794251cf96b0fff6bb6aed6f58a",
+  "geometry": {
+    "q": 0.8662,
+    "marked_radius": 0.865766,
+    "r": 0.4997,
+    "R": 0.4999,
+    "H": 2.15,
+    "top_radius": 1.041,
+    "roll": 0.5002,
+    "ramp": 0.0005,
+    "cylinder": 0.002,
+    "eccentricity": 0.15,
+    "old_eccentricity": 0.05,
+    "smoothing": 0.0002,
+    "diameter_cap": 4.9955
+  },
+  "terminal_diameter_lower": 5.06461
+}
