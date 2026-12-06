@@ -29,3 +29,17 @@ For dyadic nominal vertices and rational $r,e_j$, cross products and the determi
 ## Why opposed points near a physical curvature peak are informative
 
 Suppose the two chords at parameters $\pm h$ on one regular curve through $P$ have expansions $D_\pm=\pm hT+h^2C/2+o(h^2)$, where $|T|=1$ and $\kappa_n=\langle C,n\rangle\ne0$. Take the third chord on a transverse curve with $D_3=hU+o(h)$ and $U$ unit tangent orthogonal to $T$. The rows $(D_+-D_-)/(2h),D_3/h,(D_++D_-)/h^2$ converge to the independent vectors $T,U,C$. Consequently the signed circumcenters are bounded. Their tangent components tend to zero and their normal components tend to $(s_++s_-)/(2\kappa_n)$. It follows that $R_4\to1/|\kappa_n|$. In particular, when a true principal curvature strictly exceeds $1/r$ in absolute value, four sufficiently close actual positions can witness failure of reach $r$.
+
+## Finite numerical spindle positions
+
+Run 47618088763, job 145982735719, screened 24 distinct center candidates on each of five retained point sets. Four exact rational comparisons at each selected stencil give the following bounds. The radius column uses the best nominal-position stencil. The last column uses the most robust retained stencil, which may be different. The test radius is $1779/5000$, strictly below the proven necessary lower radius for this initial diameter.
+
+| Numerical point set | Nominal $R_4$ upper bound | Sufficient Euclidean error bound for each one of four positions |
+|---|---:|---:|
+| Anchor 3, before local clearance repair | .31263182 | $4.1552\,10^{-6}$ |
+| Anchor 8, before the small contact tilt | .30453902 | $4.8959\,10^{-6}$ |
+| Anchor 8, after the small contact tilt | .30430680 | $4.8955\,10^{-6}$ |
+| Anchor 3, after two clearance repairs | .33048760 | $1.4446\,10^{-6}$ |
+| Anchor 8, after five clearance repairs | .31539398 | $3.5040\,10^{-6}$ |
+
+For the last row the three chord lengths are approximately $.008107,.008324,.008140$. The four world positions, material addresses, normal-free rational comparisons and point-error thresholds are retained in artifact 15974931222, 15517 bytes, SHA-256 `351c7173174a04458d71d92da8b4e6a2c53e5d0c73bf69b1adc19a16ef89dbaa`. These results apply exactly to the stored dyadic point clouds. To transfer the resulting upper radius to a mathematical candidate, the four actual surface positions must be enclosed inside the stated errors. The two subsequent source-line averages define different shapes.
