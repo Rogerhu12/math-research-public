@@ -7,7 +7,7 @@ import {readScalarNodes} from './2026-12-06-e68bc6c3-R487-46-scalar-nodes.mjs';
  * The local time and angular boxes are verified before taking one signed
  * time step, so the only state passed to the next step is one dyadic bound
  * per named foot. See R493 for floating arithmetic error bounds. */
-function kernel(accuracy){
+function kernel(accuracy,components=false){
 const ONE=1n<<128n;
 function fd(n,d){if(d<0n)return fd(-n,-d);const q=n/d;return n<0n&&n%d?q-1n:q;}
 function cd(n,d){return -fd(-n,d);}
@@ -224,8 +224,10 @@ function boundedStep(x,h,{whole,first,mid,last},dir){
    const L=div(mul(two,pi),I(3));if(L[0]<=hex(floatHex(2.094395102393193))[1]||L[1]>=hex(floatHex(2.094395102393197))[0])throw Error('sector endpoints');
  }
  checkPi();
+ if(components)return {radialField,makePolynomials,trigonometry,makeStage,logBump,floatHex,hex,I,ONE,min,f128,sqrt};
  return enclosedRays;
 }
+export function orderedRayComponents(){return kernel(null,true);}
 export async function runOrderedRayProof(side,options={}){
  if(side!=='high'&&side!=='low')throw Error('Select high or low.');
  const load=async n=>JSON.parse(await readFile(new URL('./'+n,import.meta.url),'utf8'));
