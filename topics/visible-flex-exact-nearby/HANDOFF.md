@@ -15,7 +15,7 @@
 
 根/题blob为 b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。私根全文读e365820fba4a031eb35c729a3511f74bef5005f8，成功pull核未变96c2c6c92f00efe259b1eea4a2cb382a25c60cd4、a98428af82dcce23dafd170ee49d9f6a81da0281；私根blob f91824ac60d4bc6180e9920d249caacfde83f714。
 
-执行器、共享盘与/tmp检出曾反复失效；已保研究树并多次重建partial，失败pull/API读不算实际同步。00:18 UTC原生pull27d53c81核两规则不变，正常push bbbb1b552520117658faffdd2bbff60793671eae；此前ab35535a非快进后立即rebase再推成功。root独占public-sync链接可重建；原生助手e68_publish_v5.py用mktree --missing保promisor旧blob、核入口base及源hash。旧payload已发不可重推。凭据只在命令行；原生失效才用API小文本。每次成功pull仍核两规则、仅读差异记号，至少每小时同步。
+执行器、共享盘与/tmp检出曾反复失效；已保研究树并多次重建partial，失败pull/API读不算实际同步。00:44 UTC原生pull fd841a96核两规则不变，正常push 4987576c7cd38fc5375b62c5b41204975fbc8d2f，R459/全残差/入口已发；此前十次非快进均立即rebase，全部实读号见本页。root独占public-sync链接可重建；原生助手e68_publish_v5.py用mktree --missing保promisor旧blob、核入口base及源hash。旧payload已发不可重推。凭据只在命令行；原生失效才用API小文本。每次成功pull仍核两规则、仅读差异记号，至少每小时同步。
 
 ## 两个真实输入不可混用
 
@@ -30,6 +30,8 @@
 - R448有真非平扭腰与双侧K0肩，完整Z参数化精确消终Q奇/P偶，两Codazzi自动，只余全Gauss。R453真证该肩support>.8967、球半径<2.811；空间缩放可改腰w。R342已有全闭support/reach引理；若完整静态旋转metric球有support>.175、k*<5.553、D≤5.74、held>.2874和两平极盘，则新四峰后reach≥4/23并过全部比例。该完整成员仍缺。
 
 **实际求零状态。** 完整中心平方径v的Gauss BVP复用邻题R1107；R1241单模正规极障碍不再重做。当前全W,v多项式残差保所有二次角模并独立径向复检，公式/次数/支撑形界见[笔记](notes/2026-12-06-e68bc6c3-polynomial-radial-potential-residual.md)。全部真实h、新κ=.9短负和弱正端、较小宏幅均在同一端上筛选；残差仍非零。全近似闭像曾把旧开盘斜support差压到.03175，故继续局部见证球与桥高，不能继承开盘最佳值。**R459**真全角I=〈Q〉²+u²满足I′=2u(A+kB)、A/B≥0；全正增径至普通闭嵌腰必须I≤1。R448 μ=.1真扭腰目标1.075554<I<1.075557；新入口的过门数值仍仅浮点。普通终腰需完整极角period，中心平移不能修补；全函数实际闭桥仍缺。
+
+[全Gauss残差的连接/预算恒等式](notes/2026-12-06-e68bc6c3-radial-potential-curvature-defect.md)已保存：完整period漂移和R459预算差都由同一残差加权产生；精确消Gauss均值仍不消带权误差。实际.86扭候选已数值通过完整像局部球与shape筛，仍有全域误差；新真μ=.04整腰、均值metric ODE和全标架终行正在同一候选上求解。原生再次断线后只补API小文本，未把API记为pull。
 
 ## 并行：冻结负体整C匹配
 
