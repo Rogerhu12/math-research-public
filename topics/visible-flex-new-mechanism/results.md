@@ -385,3 +385,5 @@
 - [Directed focal determinants at all eighteen selected initial locations after recovery of the true Cartesian bearing](results/R940-the-actual-angular-control-bearing-certifies-all-eighteen-ambiguous-initial-spindle-focal-test-locations.md).
 
 - [Eight oblique physical changes and the third-anchor rolling-ball penetration on the enlarged material cloud](results/R940-eight-oblique-physical-graph-changes-expose-a-positive-third-anchor-rolling-ball-penetration-on-an-independent-material-cloud.md).
+
+- [A measured critical radius of 0.35318850 and twelve new physical contact and metric-strain corrections](results/R940-a-third-anchor-spindle-chord-limits-the-previous-rolling-radius-to-0p35319-and-twelve-oriented-depth-fields-reduce-the-actual-contact-and-material-residuals.md).
