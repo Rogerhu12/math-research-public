@@ -1,0 +1,51 @@
+{
+  "archive": {
+    "run_id": 47642926247,
+    "job_id": 146061223361,
+    "source_commit": "446141b7d4e48e8c0490759f169bfd91c89cc766",
+    "archive_id": 15984608701,
+    "archive_name": "q151-extension-47642926247-1-read-H020-two-free-yaw-248-actual-paths-and-numerical-stops",
+    "archive_bytes": 11272,
+    "archive_sha256": "605e47a3f480ea2738be8f624d9ed9db99314431aee8289a2ddeba46f61bf723"
+  },
+  "case": "read-H020-two-free-yaw-248-actual-paths-and-numerical-stops",
+  "reader_source": "446141b7d4e48e8c0490759f169bfd91c89cc766",
+  "inputs": {
+    "manifest": {
+      "publication": "053cc71426e3f45856137cf3940952c11e8f0fb7",
+      "path": "results/runs/47642926247/extension-1-read-H020-two-free-yaw-248-actual-paths-and-numerical-stops/run.json",
+      "bytes": 2571,
+      "sha256": "001d73913c6deb539f50eec8ab5a72f99b5b24c98982ba33f93107c07b634d06"
+    },
+    "counts": {
+      "publication": "053cc71426e3f45856137cf3940952c11e8f0fb7",
+      "path": "results/runs/47642926247/extension-1-read-H020-two-free-yaw-248-actual-paths-and-numerical-stops/output/measured_grip_counts_and_stops.json",
+      "bytes": 1795,
+      "sha256": "a64084a968691e06155290de49d747cd7b2cf9eafc31ce48751c9cbe63d43ca2"
+    },
+    "H020_fixed_free": {
+      "publication": "053cc71426e3f45856137cf3940952c11e8f0fb7",
+      "path": "results/runs/47642926247/extension-1-read-H020-two-free-yaw-248-actual-paths-and-numerical-stops/output/H020_fixed_free_signed_path.json",
+      "bytes": 11067,
+      "sha256": "55d3727db22d5fba0baabf99c617e01d583b92b033e6b7d0c8d2e9a6aa02aa78"
+    },
+    "H020_soft_free": {
+      "publication": "053cc71426e3f45856137cf3940952c11e8f0fb7",
+      "path": "results/runs/47642926247/extension-1-read-H020-two-free-yaw-248-actual-paths-and-numerical-stops/output/H020_soft_free_signed_path.json",
+      "bytes": 10336,
+      "sha256": "2d4b20668864fcfcac87e361b658029bc85da2301a293875964d8fec267eb430"
+    },
+    "prior": {
+      "publication": "446141b7d4e48e8c0490759f169bfd91c89cc766",
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_525_controls_4f20805d.json",
+      "bytes": 36370,
+      "sha256": "9bb635c37e6dfb5b5e2348b19f598e5cf9fb1fffdf4c1f32c8796bc52468c6f6"
+    },
+    "registration": {
+      "publication": "446141b7d4e48e8c0490759f169bfd91c89cc766",
+      "path": "parameters/read_H020_fixed_and_soft_free_actual_248_held_fields_4f20805d.json",
+      "bytes": 4250,
+      "sha256": "dfc7f625954e51bfa91d8f41200d4036aced91308aded10fc99b11e5a5b15709"
+    }
+  }
+}

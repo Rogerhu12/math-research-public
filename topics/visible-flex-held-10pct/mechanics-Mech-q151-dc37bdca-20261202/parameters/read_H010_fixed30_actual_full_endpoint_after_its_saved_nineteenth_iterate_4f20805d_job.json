@@ -1,0 +1,14 @@
+{
+  "name": "read-H010-30-degree-full-endpoint-after-actual-nineteenth-iterate-continuation",
+  "script": "read_H010_fixed30_actual_full_endpoint_after_its_saved_nineteenth_iterate_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "{task}/parameters/read_H010_fixed30_actual_full_endpoint_after_its_saved_nineteenth_iterate_4f20805d.json",
+    "--request-sha",
+    "2d49278dd4f5a6d20fbc8475d44a68414aa12b25dfe0870057c49dfa8110d68a"
+  ]
+}

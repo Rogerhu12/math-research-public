@@ -91,3 +91,26 @@ H6固定自由独立80°的4197允许方向场在G5/G3×4096已驻；4185→4197
 | 261 | .1 mm30°的第11、13控制实际校正26、24步，3009至3045六主量12/12；近零S的4.44×10⁻¹⁵ mm绝差单列。H6/80连续与独立场的同控桥接只分列各自源与方向，不新增混合误差门。H1/60原数值步骤已结束，发布步骤失败，改只读原ZIP。[261来源](results/source_receipts/public_batch_261_sources_4f20805d.json) |
 
 第260批已推送提交 `61f96f63686914464fbe6ba0177334e9c2bed934`，实际运行 [47634156030](https://github.com/Rogerhu12/math-research-public/actions/runs/47634156030)。第261批两点正式接收器由11份完整原件、247155字节独立回放，与48721字节正式JSON逐字一致。原2%门和驻点门不变；未完成的角段、材料比较及井鞍仍保留实际状态。[稳定启动参数和回放命令](REPRODUCE.md)
+
+
+### 第262–270批：真实完整握持圈与逐量材料核对
+
+| 批次 | 已推提交 | 实际Actions运行 | 来源与计算范围 |
+|---:|---|---|---|
+| 262 | `1db73c17bc2b78b441fd975585283c2a70fb0de8` | 未新增数值作业 | [本批来源](results/source_receipts/public_batch_262_sources_4f20805d.json) · [说明](notes/batch262_actual_complete_held_cycle_figure_4f20805d.md) |
+| 263 | `767b009a8606767e206e6f43d052a18762ad4a1c` | [47636993792](https://github.com/Rogerhu12/math-research-public/actions/runs/47636993792) | [本批来源](results/source_receipts/public_batch_263_sources_4f20805d.json) · [说明](notes/batch263_actual_saved_hand_paths_and_45_degree_upper_flank_4f20805d.md) |
+| 264 | `706ec2d8d022daa48318eee110c58008cb04d1f0` | [47638598702](https://github.com/Rogerhu12/math-research-public/actions/runs/47638598702) | [本批来源](results/source_receipts/public_batch_264_sources_4f20805d.json) · [说明](notes/batch264_two_actual_soft_grip_cycles_and_H060_fixed30_controls_4f20805d.md) |
+| 265 | `5fcdab47ba1ad5f4f531f59317a45a0123989978` | [47639361083](https://github.com/Rogerhu12/math-research-public/actions/runs/47639361083) | [本批来源](results/source_receipts/public_batch_265_sources_4f20805d.json) · [说明](notes/batch265_actual_small_wall_fields_and_saved_fold_archives_4f20805d.md) |
+| 266 | `16509b364ca97ad3262cab9875e2bd76852d5133` | [47639919658](https://github.com/Rogerhu12/math-research-public/actions/runs/47639919658) | [本批来源](results/source_receipts/public_batch_266_sources_4f20805d.json) · [说明](notes/batch266_measured_522_hand_controls_and_three_original_continuations_4f20805d.md) |
+| 267 | `d28a28a0fb0905c4ce1177004703d7bd742618c8` | 未新增数值作业 | [本批来源](results/source_receipts/public_batch_267_sources_4f20805d.json) · [说明](notes/batch267_actual_H060_valley_and_both_soft_grip_cycle_figure_4f20805d.md) |
+| 268 | `4472084f429e94ec09963f132da18626b1efafa7` | [47641268183](https://github.com/Rogerhu12/math-research-public/actions/runs/47641268183) | [本批来源](results/source_receipts/public_batch_268_sources_4f20805d.json) · [说明](notes/batch268_actual_60_degree_critical_thickness_and_two_minimal_continuations_4f20805d.md) |
+| 269 | `446141b7d4e48e8c0490759f169bfd91c89cc766` | [47642926247](https://github.com/Rogerhu12/math-research-public/actions/runs/47642926247) | [本批来源](results/source_receipts/public_batch_269_sources_4f20805d.json) · [说明](notes/batch269_actual_525_hand_controls_and_original_peak_searches_4f20805d.md) |
+| 270 | `de93b23f7f6e682a9d90e107b46b5ca49d917120` | [47644373007](https://github.com/Rogerhu12/math-research-public/actions/runs/47644373007) | [本批来源](results/source_receipts/public_batch_270_sources_4f20805d.json) · [说明](notes/batch270_ten_zero_angle_controls_and_three_actual_grip_archives_4f20805d.md) |
+
+0.8 mm软指的两种下极条件各已有145个实际控制，两条完整首返分别保留自己的材料场、分矩和三面峰。16种握法的较细实际库存已按前驱由509、522增至525；新增的0.2 mm固定／软指自由转动三点在第271批正式表中合至528。原16条F15完整首圈与0.2 mm四条第二圈继续复用，不把新的16条最高阶整圈作为验收条件。[528个实控](results/source_receipts/sixteen_grip_load_bounds_with_actual_528_controls_4f20805d.json)
+
+0.1 mm、0°的十个实控完成3009中间层：独立源六主量60/60、3009→3045六主量60/60通过2%；2985→3009的17/60保持原标。0.1 mm、90°零端和0.6 mm、30°第11控制的三能三面峰也已逐量接收。60°固定原弦M9→M11临界厚度差0.98859%通过，而折点幅值及部分响应仍未通过。[十点三层](results/source_receipts/H010_fixed_zero_ten_measured_material_controls_at_three_displacement_levels_4f20805d.json) · [60°折点](results/source_receipts/a60_M11_measured_affine_fold_and_a30_M11_two_saddle_sections_4f20805d.json)
+
+第271批新增正式读数：30°K81/M11临界厚度0.004209207349 mm，M9→M11差3.69249%仍超2%；90°M13、厚0.0021146 mm已得到本厚实井，鞍侧G5保存537/556块，尚无第二厚度的净垒。D150/.6 mm四个实际满幅，独立源六主量24/24、位移空间22/24通过；仅30°与60°中面峰差5.28495%和2.68251%。[折点和第二厚度原件](results/source_receipts/a30_M11_measured_fold_and_a90_M13_second_thickness_minimum_and_saddle_source_4f20805d.json) · [D150四个满幅](results/source_receipts/D150_four_measured_full_amplitude_material_fields_at_30_45_60_90_degrees_4f20805d.json)
+
+第271批启动项及各原输入以[本批来源表](results/source_receipts/public_batch_271_sources_4f20805d.json)为准；脚本提交和作业启动本身不计新增平衡或收敛结果。每个续算恢复自己的原前驱与完成的积分块。

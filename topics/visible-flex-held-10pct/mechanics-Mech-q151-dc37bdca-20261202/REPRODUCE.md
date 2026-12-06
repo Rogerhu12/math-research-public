@@ -225,3 +225,20 @@ cmp "$Q151_OUT/receive-261/$stem.json" "results/source_receipts/$stem.json"
 ```
 
 完整145点手持曲线与独立局部场分别引用自己的网格和控制。后者的面峰不能替换前者某个未计算控制的应变。接收器保留源积分、位移空间、角步及近零辅助量的原分项；不重算已通过量，也不把一项通过外推成整条曲线全部通过。
+
+
+### 第262–271批：按原场和稳定作业文件复现
+
+第262–270批的准确提交与真实运行见[运行记录](RUN_LOG.md)。第270批已推提交为 `de93b23f7f6e682a9d90e107b46b5ca49d917120`，运行号为[47644373007](https://github.com/Rogerhu12/math-research-public/actions/runs/47644373007)。第271批每个源文件的原提交、SHA-256、字节数及全部作业argv列在[来源表](results/source_receipts/public_batch_271_sources_4f20805d.json)。当前总入口会随下一批更新；复现单项应使用下表所指的稳定job文件，以及来源表对应的提交。
+
+| 物理问题 | 稳定单项入口 |
+|---|---|
+| 0.2 mm固定指距、下极自由，从85°实场及90°保存候选继续 | [原候选续算](parameters/contact_H020_fixed_free_from_actual_85_and_saved_90_4f20805d_job.json) |
+| 0.2 mm软指、下极自由，从85°实场及90°保存候选继续 | [软指原候选续算](parameters/contact_H020_soft_free_from_actual_85_and_saved_90_4f20805d_job.json) |
+| 0.4 mm固定指距、两极同步，在返程105°补两个实际压力峰窗口 | [六个局部材料方向](parameters/contact_H040_fixed_sync_return105_two_actual_pressure_windows_4f20805d_job.json) |
+| 60° M11真实鞍侧原档与已接受同支井配对 | [只读原数](parameters/read_a60_M11_saddle_after_restoring_the_original_affine_natural_matrix_4f20805d_job.json) |
+| 0.1 mm、30°满幅从真实第19步后的原结果读取 | [只读实际满幅](parameters/read_H010_fixed30_actual_full_endpoint_after_its_saved_nineteenth_iterate_4f20805d_job.json) |
+
+沿用上面的通用Python启动器，只改 `job_path` 即可。纯读作业不新增积分或平衡；需要原大数组时按计划里的官方档案ID、整档SHA及成员签名读取。若原数组不可用，应按该原运行的源提交和稳定生成脚本重建，并核生成身份。新文件只保存小数表、脚本、参数和大数组签名。
+
+十个零角幅值场、四个D150满幅场和两个临界/邻厚读数均有对应的 `receive_*.mjs` 与同名参数；其命令行是否取输出参数，以脚本末尾实际入口为准。可直接检查已发布JSON中的各级响应及相对差，不要求为了接受这些已核数值而再做一次全部读回。来源链接同时保留旧级未过项与新级通过项；驻定、源积分、位移空间和角步的核对各自使用原2%标准。

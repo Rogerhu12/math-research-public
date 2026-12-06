@@ -1,39 +1,111 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "270: accept ten H010 zero-angle amplitude controls at three displacement levels; read the three actual 249 grip archives and continue the three original H010 90-degree peak states.",
+  "purpose": "271: accept 528 actual grip controls and measured material/fold comparisons; continue two saved H020 90-degree candidates, resolve the H040 return105 hand load, and read two completed source archives.",
   "jobs": [
     {
-      "name": "read-three-actual-249-held-paths-and-original-stops",
-      "script": "read_H040_H060_H080_three_actual_249_grip_histories_4f20805d.py",
+      "name": "contact-H020-fixed-free-from-actual-85-and-saved-90-to-first-return",
+      "script": "contact_H020_two_free_yaw_from_measured_85_and_saved_90_trials_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/read_H040_H060_H080_three_actual_249_grip_histories_4f20805d.json",
-        "--plan-sha256",
-        "c3c432f85c40c9802f5574e34c7aaefc988ea03b53cb3e180550ef6ca18b3a98",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "H010-90-degree-actual-peak-and-full-controls-with-longer-source-CG",
-      "script": "amplitude_H010_fixed_peak_fields_from_measured_gradients_with_longer_krylov_search_4f20805d.py",
-      "args": [
+        "--registration",
+        "{task}/parameters/contact_H020_fixed_free_27phase_own_first_return_4f20805d.json",
+        "--registration-sha256",
+        "6ffcb8c01643dbd29eae7c0a5f1dd02bc2dd27c3715960172257483909cb8395",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H020_fixed_free_from_actual_85_and_saved_90_4f20805d.json",
+        "--resume-sha256",
+        "08e1d93e6eb08723d7c4cb1991ac1c854a5b0bb1a04728485f947d385644e972"
+      ]
+    },
+    {
+      "name": "contact-H020-soft-free-from-actual-85-and-saved-90-to-first-return",
+      "script": "contact_H020_two_free_yaw_from_measured_85_and_saved_90_trials_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H020_compliant_free_27phase_own_first_return_4f20805d.json",
+        "--registration-sha256",
+        "b94aa9dbfc41fe23748b7e8a32bfa814f627a81dbb6d101bff2e04d9cc648d51",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H020_soft_free_from_actual_85_and_saved_90_4f20805d.json",
+        "--resume-sha256",
+        "036662be0a5c22c8931585bf6fcc07fcc06de640597e545f55d68804301c299c"
+      ]
+    },
+    {
+      "name": "contact-H040-fixed-sync-return105-two-measured-pad-peaks",
+      "script": "contact_H040_fixed_sync_return105_two_actual_pressure_windows_4f20805d.py",
+      "args": [
         "--plan",
-        "parameters/H010_fixed90_peak_controls_from_measured_forces_with_more_krylov_actions_4f20805d.json",
-        "--plan-sha",
-        "610c40ba12369aede95de8f0628106e12e000f3b07b30999f632cc3ac701d9fd",
-        "--max-steps",
-        "80",
+        "{task}/parameters/contact_H040_fixed_sync_return105_two_actual_pressure_windows_4f20805d.json",
+        "--plan-sha256",
+        "b7196cdc98e5e2b9213890ed786fef0c424269c5d3a34c92a4c6f7c38204aea8",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4",
         "--minutes",
         "268"
+      ]
+    },
+    {
+      "name": "read-a60-M11-saddle-and-same-branch-minimum-after-original-matrix-replay",
+      "script": "read_a60_M11_saddle_after_restoring_the_original_affine_natural_matrix_4f20805d.py",
+      "args": [
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/read_a60_M11_saddle_after_restoring_the_original_affine_natural_matrix_4f20805d.json",
+        "--request-sha",
+        "4acb8c3e524bfdd74b35280248e2fb22303182afc6de63c64ef2cc0f53f741b1"
+      ]
+    },
+    {
+      "name": "read-H010-30-degree-full-endpoint-after-actual-nineteenth-iterate-continuation",
+      "script": "read_H010_fixed30_actual_full_endpoint_after_its_saved_nineteenth_iterate_4f20805d.py",
+      "args": [
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "{task}/parameters/read_H010_fixed30_actual_full_endpoint_after_its_saved_nineteenth_iterate_4f20805d.json",
+        "--request-sha",
+        "2d49278dd4f5a6d20fbc8475d44a68414aa12b25dfe0870057c49dfa8110d68a"
       ]
     }
   ]

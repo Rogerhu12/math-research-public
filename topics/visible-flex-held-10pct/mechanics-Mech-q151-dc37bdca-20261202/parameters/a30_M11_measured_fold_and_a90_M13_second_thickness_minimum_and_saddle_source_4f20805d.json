@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "sources": {
+    "output/a30/initial_sections/G3.json": {
+      "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a30/initial_sections/G3.json",
+      "source_commit": "5c71c56fd8e09c17c5c872aaa9ced85e62496648",
+      "bytes": 1598,
+      "sha256": "095a90c99508afbed1055057e04ca7eb6aeaa1f8fad571bbf542e3e59a0d5d92"
+    },
+    "output/a30/initial_sections/G5.json": {
+      "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a30/initial_sections/G5.json",
+      "source_commit": "5c71c56fd8e09c17c5c872aaa9ced85e62496648",
+      "bytes": 1599,
+      "sha256": "bb29f7824133d6f9d42954a54edbd4c3490f286a1e8eab95aa978b77612e8c23"
+    },
+    "output/a30/measured_centers/G3.json": {
+      "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a30/measured_centers/G3.json",
+      "source_commit": "5c71c56fd8e09c17c5c872aaa9ced85e62496648",
+      "bytes": 3720,
+      "sha256": "bfb98b8decc3416b17fbea5dba787952977bf08ef770da28f6898e5a056197ee"
+    },
+    "output/a30/measured_centers/G5.json": {
+      "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a30/measured_centers/G5.json",
+      "source_commit": "5c71c56fd8e09c17c5c872aaa9ced85e62496648",
+      "bytes": 3739,
+      "sha256": "2f11de24fa3587518e7bba75acb3074774dd71f960f4b6195effa1f50e7bafc2"
+    },
+    "output/a30/source_cursors/points_center-G3-01_G3.json": {
+      "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a30/source_cursors/points_center-G3-01_G3.json",
+      "source_commit": "5c71c56fd8e09c17c5c872aaa9ced85e62496648",
+      "bytes": 2383,
+      "sha256": "fb760ac51a044f7bbfee21cd9425acb6edd9b70d354e2feb2abaef5a7d009779"
+    },
+    "output/a30/source_cursors/points_center-G3-02_G3.json": {
+      "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a30/source_cursors/points_center-G3-02_G3.json",
+      "source_commit": "5c71c56fd8e09c17c5c872aaa9ced85e62496648",
+      "bytes": 2371,
+      "sha256": "a8df479de5934cfd4f31da6d50b5cb5a5e0055d9085beaca5e5b44b34104e815"
+    },
+    "output/a30/source_cursors/points_center-G5-01_G5.json": {
+      "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a30/source_cursors/points_center-G5-01_G5.json",
+      "source_commit": "5c71c56fd8e09c17c5c872aaa9ced85e62496648",
+      "bytes": 2098,
+      "sha256": "a3916df06f6f46dc4ad9d8aaf15e99bfe273c8e8a938c89ea5986a58fe269250"
+    },
+    "output/a30/source_cursors/points_embedded_M9_fold_in_M11_G3.json": {
+      "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a30/source_cursors/points_embedded_M9_fold_in_M11_G3.json",
+      "source_commit": "5c71c56fd8e09c17c5c872aaa9ced85e62496648",
+      "bytes": 2170,
+      "sha256": "48b78245317be4a74ab850b7d06603cb88766a4a7fa01459069c209b82321e0e"
+    },
+    "output/a30/source_cursors/points_embedded_M9_fold_in_M11_G5.json": {
+      "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a30/source_cursors/points_embedded_M9_fold_in_M11_G5.json",
+      "source_commit": "5c71c56fd8e09c17c5c872aaa9ced85e62496648",
+      "bytes": 2069,
+      "sha256": "2cf0c2f1f19f6494c5fc3bf3466cdebe6c66debab5c8be03ccd52cad8f2246b2"
+    },
+    "output/a30/source_cursors/points_original_interior_G5.json": {
+      "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a30/source_cursors/points_original_interior_G5.json",
+      "source_commit": "5c71c56fd8e09c17c5c872aaa9ced85e62496648",
+      "bytes": 345,
+      "sha256": "7e950b1379b635ecc7499c93fd5ee1c5f49d2eaffb041953f5fdebbe2a87640d"
+    },
+    "output/a30/trials/01.json": {
+      "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a30/trials/01.json",
+      "source_commit": "5c71c56fd8e09c17c5c872aaa9ced85e62496648",
+      "bytes": 2411,
+      "sha256": "9c50820a0c7f6c87a7ea1c1aaac5fb76c1b258bb515e2d45931579626b7a993e"
+    },
+    "output/a30/trials/02.json": {
+      "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a30/trials/02.json",
+      "source_commit": "5c71c56fd8e09c17c5c872aaa9ced85e62496648",
+      "bytes": 2378,
+      "sha256": "fa482604f72916841b0906ec5e7855f559a1edeb184ab94f1fc0ffdfcebbf219"
+    },
+    "output/a30/trials/03.json": {
+      "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a30/trials/03.json",
+      "source_commit": "5c71c56fd8e09c17c5c872aaa9ced85e62496648",
+      "bytes": 2394,
+      "sha256": "b2f78a45c8e47756109d884ce0c35211014a33d13664db664ff4a05adfb082a0"
+    },
+    "output/a90/source_records/minimum-M13-thinner-01.json": {
+      "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a90/source_records/minimum-M13-thinner-01.json",
+      "source_commit": "5c71c56fd8e09c17c5c872aaa9ced85e62496648",
+      "bytes": 2869,
+      "sha256": "a98a5a0270725d1103313e3a9a7b08a598ba7f9dec96b129e1cddb25c1d6deb0"
+    },
+    "output/a90/source_records/minimum-M13-thinner-02.json": {
+      "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a90/source_records/minimum-M13-thinner-02.json",
+      "source_commit": "5c71c56fd8e09c17c5c872aaa9ced85e62496648",
+      "bytes": 2868,
+      "sha256": "8d1256a01c10baa0485b1feeb140ce26edbc816a1e51231a8baf0fa3a69d9f99"
+    },
+    "output/a90/source_records/saddle-M13-thinner-01.json": {
+      "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a90/source_records/saddle-M13-thinner-01.json",
+      "source_commit": "5c71c56fd8e09c17c5c872aaa9ced85e62496648",
+      "bytes": 2879,
+      "sha256": "7803079521696d9ed36132c6dad2ebeac5955611f6f9b1166d83bb3ce578b046"
+    },
+    "output/a90/source_records/same_middle_M13_thinner.json": {
+      "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a90/source_records/same_middle_M13_thinner.json",
+      "source_commit": "5c71c56fd8e09c17c5c872aaa9ced85e62496648",
+      "bytes": 2972,
+      "sha256": "20f2cb76f8c571f46c87258b338418c0308016b8a200809626985f97adc039ce"
+    },
+    "output/measured_fold_and_two_thickness_sources.json": {
+      "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/measured_fold_and_two_thickness_sources.json",
+      "source_commit": "5c71c56fd8e09c17c5c872aaa9ced85e62496648",
+      "bytes": 1147,
+      "sha256": "6be55ad6ce9bf001b694acd3cab24f4fe133d52aff907cf5f9e47abf1842d095"
+    },
+    "reader_registration": {
+      "path": "parameters/read_a30_K81_M11_fold_and_a90_M13_second_positive_wall_from_own_sources_4f20805d.json",
+      "source_commit": "446141b7d4e48e8c0490759f169bfd91c89cc766",
+      "bytes": 2300,
+      "sha256": "57d7df3b0997fafc8e8efbd7b83959e6c4676ca0635507f558fb222c7443fe93"
+    },
+    "prior_30": {
+      "path": "results/source_receipts/a30_K81_first_measured_fold_and_a45_M11_positive_neighbor_wall_4f20805d.json",
+      "source_commit": "49b2f7f5e282083e54608f508c91fc6e691bf2fe",
+      "bytes": 11707,
+      "sha256": "a15fe310a12090f5b58f1597862e4786f636a12e22ed64e7a26145fac7858669"
+    },
+    "prior_90": {
+      "path": "results/source_receipts/a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.json",
+      "source_commit": "446141b7d4e48e8c0490759f169bfd91c89cc766",
+      "bytes": 28577,
+      "sha256": "580658d467b9989a9206cb806af21994335c0f80bb89585abcd72e760b9a95ac"
+    },
+    "run.json": {
+      "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/run.json",
+      "source_commit": "5c71c56fd8e09c17c5c872aaa9ced85e62496648",
+      "bytes": 4827,
+      "sha256": "efca048aee21e88f39dfa88337c0134fe724fc048554fb04b939862f07d614be"
+    },
+    "output/a30/actual_M11_fold_and_retained_material_sections.json": {
+      "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a30/actual_M11_fold_and_retained_material_sections.json",
+      "source_commit": "5c71c56fd8e09c17c5c872aaa9ced85e62496648",
+      "bytes": 7788,
+      "sha256": "94b3a84a7666eebdf50b86d0c79162c86c641eb3bca71a5d593a5998a7ea73a3"
+    },
+    "output/a90/actual_M13_second_positive_wall_and_connected_sources.json": {
+      "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a90/actual_M13_second_positive_wall_and_connected_sources.json",
+      "source_commit": "5c71c56fd8e09c17c5c872aaa9ced85e62496648",
+      "bytes": 15401,
+      "sha256": "d5d1680ddf75af020f58f32c24fbb43dcc16519d2d670027f59c8302eb5ae0d7"
+    }
+  },
+  "official_archives": [
+    {
+      "id": 15985415787,
+      "name": "q151-extension-47642926247-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives",
+      "bytes": 30347,
+      "sha256": "805f448266d822aec41c7233fa6109b9f69a0a0714d63060fbd6733d53f067ee",
+      "run_id": 47642926247,
+      "head": "446141b7d4e48e8c0490759f169bfd91c89cc766"
+    },
+    {
+      "id": 15984256536,
+      "name": "q151-extension-47619107750-1-a30-M11-coupled-fold-from-its-two-measured-M9-fields",
+      "bytes": 2712499924,
+      "sha256": "f43b61e2e39583bf7eb9b1fa4e506a433ce1206d5c60de0ffe7c67fee8ab5b5d",
+      "run_id": 47619107750,
+      "head": "e6c5022cff4f51d9b2103a9f0f436c67f5d9fb71"
+    },
+    {
+      "id": 15983239117,
+      "name": "q151-extension-47617995786-1-a90-M13-second-positive-wall-from-actual-minimum-and-saddle",
+      "bytes": 3951810609,
+      "sha256": "b4c5bc7aeb1178b281180d4e2a4813488c5c0cda8afdc4c0c6ae76d14fbe43d6",
+      "run_id": 47617995786,
+      "head": "cc72dee2057b2845df6b0698b5e47f563696c5a2"
+    }
+  ]
+}

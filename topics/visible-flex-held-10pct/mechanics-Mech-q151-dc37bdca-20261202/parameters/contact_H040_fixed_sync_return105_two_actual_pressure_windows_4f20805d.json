@@ -1,0 +1,51 @@
+{
+  "plan_path": "parameters/contact_H040_fixed_sync_return105_two_actual_pressure_windows_4f20805d.json",
+  "archive": {
+    "archive_id": 15923469630,
+    "archive_name": "q151-extension-47494052375-1-contact-H040-fixed-sync-return105-632-penalty256-registered-38-weights",
+    "archive_bytes": 5313180,
+    "archive_sha256": "651b632308ea4ae8d991909c1be14ebec8d647992b8372f99e3e336131c25827",
+    "run_id": 47494052375,
+    "source_commit": "742f67f0c388e9f28975c021c4f5cfa6ee6efbfe"
+  },
+  "formal": [
+    "results/contact_H040_fixed_sync_return105_actual632_penalty256_received_4f20805d.json",
+    "25085fc7516fd44c6b7f87c3dc83bc581950dfee2c77793e148736d30077a6ec"
+  ],
+  "original_registration": [
+    "parameters/contact_H040_fixed_sync_return105_actual632_penalty256_exact_weights_4f20805d.json",
+    "92d2d7459aaa26aff8621d767e47838b31f70050d57806c59a0a5ea7b16d5d69"
+  ],
+  "weight_source": [
+    "parameters/contact_H020_soft_sync65_actual_38_quadrature_weights_4f20805d.json",
+    "b8fbba6b72717219a13316a697a147dad7e2dd1b6540aa133085919251dcc7ea"
+  ],
+  "original_frame": {
+    "H0": "68763836544a4b93832c8e8397d3168e0b4aa170121770aabfc9c132fe47753c",
+    "A_sync": "47d06edaada032384968fa6abcdb53437d3df6e08c29db3b6a7769bb7261f6c1",
+    "W_sync": "d3519064ad5c1d03b294b2321e12cc0cd2e25d2dc368aa15626a685bd88212d8"
+  },
+  "members": {
+    "penalty_summary.json": "db7c5960fb2ca588c7b237ee1dbef9075fb542d531623447279eca5bb5f4799f",
+    "field/terminal.json": "e430b181dfdf7ee9213677ad6f897d3f7f8b3e18618b6d5e336e1e8a3f67685f",
+    "field/progress.json": "16eb45bf3e290458550c2b483e30dcc5d23f678da607a0fbad7c8b769e2ede19",
+    "field/states/4a3c77266324dc5d4f3eea47cfa7762286628206ceed432c919b7436ccf0ff0f.npz": "4a3c77266324dc5d4f3eea47cfa7762286628206ceed432c919b7436ccf0ff0f",
+    "field/reference_arrays/shell_gradient.npz": "0f1bb6e4a6389514c1148136c9748e8b47abcb64a2f015062d7d647ca5577ba6",
+    "field/reference_arrays/contact_gradient.npz": "bd8d694f9f94d178011d737d384521d00ed8ca58c51d72c8bd8172ec57f44e05",
+    "field/reference_arrays/contact_travel_gradient.npz": "0463e38670b50a42f8d7b5e67148e26524ebe6d562a6c140a46a687d221fe0ee",
+    "field/reference_arrays/fixed_gap_travel.npz": "265fda8cbd5367c1a5c00c73cb307ec68cd7b67a92c51757ada4825b6108db3a",
+    "field/reference_arrays/projected_total.npz": "185eae1e26a346eac0d3bea73dd76ca5bb9b9428ef9d8027901840db1c1af491"
+  },
+  "operators": {
+    "scripts/contact_original_synchronous_pad_quadrature_4f20805d.py": "010bc1f18499f2a1a3d5c0ef8f97fcc111d55abe1a99f1b9650879bcce374dee",
+    "scripts/contact_measured_synchronous_pad_penalty_exact_weights_4f20805d.py": "753cf0d6cf23683f01a883bea6b09695e7a262974ebe62fd4a078289f1a77197",
+    "scripts/contact_H040_fixed_sync_return105_actual632_finer_pads_4f20805d.py": "822a71c27383520efa37fe955759c90cb61494378b7a0f17c26c575b38276077",
+    "scripts/contact_H080_fixed_free50_phase_K36_equilibrium_4f20805d.py": "9532fb9b221582e6a1fad53532dfddb5aaad52dd2b06e7156cd53f6fcd0cd31c",
+    "scripts/contact_H040_soft_free270_three_measured_peaks_next_displacement_space_4f20805d.py": "343c58985ea2511c843e3e77e2fe8f77e38931a83f8726e261b44f8573de647d",
+    "scripts/contact_H040_strain_peak_material_windows_4f20805d.py": "c1ded65f5cfba3b6f9b5711f0cc39a274ad3abb16de72e0d963072e49b9c422b",
+    "scripts/contact_footprint_shell_embedding_4f20805d.py": "eb3d743a3afa7c40126c38d7df7eef9365208bbb291151a9b8c07b9c32e16ae2",
+    "scripts/contact_H080_sync_return310_M24_pressure36_4f20805d.py": "20103470ed38ca9e830c835e7a7352ac561071744903beba8d424ad0e89e9159",
+    "scripts/contact_material_phase_on_pressure_footprints_4f20805d.py": "f2de63bcf5509350f95e25f211dcaee7c44e7f6c441da32da348a106f6268622",
+    "scripts/contact_H040_fixed_sync_return105_two_actual_pressure_windows_4f20805d.py": "34dbf7a906ecfe7405fe18a51c6919e0472b9af312ddcbf9c2c8b027680e70f8"
+  }
+}

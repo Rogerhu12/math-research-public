@@ -1,0 +1,35 @@
+{
+  "case": "H010-30-full-amplitude-endpoint-from-its-actual-19th-accepted-iterate",
+  "archive": {
+    "run_id": 47632287468,
+    "job_id": 146027390581,
+    "source_commit": "c19402d15808d61214b04e4561312ed516f8e82a",
+    "archive_id": 15985665477,
+    "archive_name": "q151-extension-47632287468-1-H010-30-full-amplitude-endpoint-from-its-actual-19th-accepted-iterate",
+    "archive_bytes": 218295793,
+    "archive_sha256": "3585550a700901682cb6de3f382c5ea2678f2e1420da1347758f66c1ee428a9c"
+  },
+  "producer_entry": [
+    "scripts/amplitude_H010_fixed30_full_endpoint_from_actual_iteration_19_4f20805d.py",
+    "b450de87195ab9246466f71022724973aaa8aab448288ce40d908de6478a4176"
+  ],
+  "producer_request": [
+    "parameters/H010_fixed30_full_endpoint_from_actual_iteration_19_4f20805d.json",
+    "5a705d1dfbc66add154de397948e0a2d676fb47ea56602d166e64e18f0af970b"
+  ],
+  "producer_job": [
+    "parameters/H010_fixed30_full_endpoint_from_actual_iteration_19_4f20805d_job.json",
+    "8ac6cc759eca8a8830ff55e4461c9ff27747e2b018446897e9d7e0ab978a3972"
+  ],
+  "original_window": [
+    "parameters/H010_fixed30_preserved_fields_own_material_space_4f20805d.json",
+    "a185687a32157d7428c8b967e811807c1f4ba72158d171c91944300c295c9386"
+  ],
+  "curve_contract": "4d1f18ec78d2fa0f5ee753cddb4408096ace836e4f03234500ea9610d423b4c9",
+  "operators": {
+    "scripts/amplitude_H010_fixed30_full_endpoint_from_actual_iteration_19_4f20805d.py": "b450de87195ab9246466f71022724973aaa8aab448288ce40d908de6478a4176",
+    "scripts/amplitude_H010_H020_registered_nonzero_curves_from_preserved_fields_4f20805d.py": "440c423fbd25ab60012630f81cf94c58613cd58285f1e036fe96ac6b0bf91938",
+    "scripts/read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py": "0b1d8fc14e794f436eb3fbc438b4df62397ce77225ed82a322b149d472ce4437",
+    "scripts/read_H010_material_windows_and_a60_affine_saddle_archive_stop_4f20805d.py": "226d6843b91257fa1b37433b857f5154bda7694118122aca578b8c12e8ac16c5"
+  }
+}

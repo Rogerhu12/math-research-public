@@ -1,0 +1,14 @@
+{
+  "name": "read-a60-M11-saddle-and-same-branch-minimum-after-original-matrix-replay",
+  "script": "read_a60_M11_saddle_after_restoring_the_original_affine_natural_matrix_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/read_a60_M11_saddle_after_restoring_the_original_affine_natural_matrix_4f20805d.json",
+    "--request-sha",
+    "4acb8c3e524bfdd74b35280248e2fb22303182afc6de63c64ef2cc0f53f741b1"
+  ]
+}
