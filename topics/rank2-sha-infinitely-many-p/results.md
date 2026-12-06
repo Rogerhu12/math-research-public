@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1207（已证明）**　[原完整标量的双全p剔除等权CM切向及实际点对数零列](results/R1207-the-original-scalar-through-two-fully-depleted-cm-theta-factors.md)。精确(U−R)C=UB及固定有限旧右移给(U^b−1)Q的两个全p剔除weight1 theta等权切向；其普通极限仍为12α³(α^b−1)D原E289线。真实η的两点CM分解在同一log位有共同严格零列，朴素2×2点对数行列式为零。
+
 - **R1206（已证明）**　[原Gaussian范五CM值严格非零及其完整高阶旧谱](results/R1206-the-nonzero-original-gaussian-cm-value-at-five-and-its-exact-old-spectrum.md)。从原P137与真U(βz)逐式重建完整Weyl数组，C₅W=0；公共区间证实指定V₅实部在(−9.378,−9.376)。完整逆Wigner/Mellin给34个可存活旧标签，其中原有理quartic的1/χ两项均零，非零全在其余32个17/34阶标签。
 
 - **R1205（已证明）**　[全原Mellin导数在固定E289权二线上的精确收敛](results/R1205-the-full-original-mellin-derivative-on-the-fixed-e289-line.md)。对所有(n,Mp)=1及t≥0，原log theta组合Q的a_(np^t)等于12α^(t+3)a_n(E289)G_H(0)G′_S(0)模p^(t+2)；归一U迭代在全部系数sup范数按p^(−j−2)收敛到该原标量乘固定E289普通线。

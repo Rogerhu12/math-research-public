@@ -216,4 +216,9 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 
 ## R1206 后的原门
 
-[原Gaussian范五CM值严格非零及其完整高阶旧谱](results/R1206-the-nonzero-original-gaussian-cm-value-at-five-and-its-exact-old-spectrum.md) 已登记。固定经典指定CM值已非零，但其非零全来自旧137的高阶角色。保持同一split torus的重标、正规化子或Galois共轭均不能返回原有理quartic部分；继续真正非交换标记或其它有原usually局部条件比较的源。
+[原Gaussian范五CM值严格非零及其完整高阶旧谱](results/R1206-the-nonzero-original-gaussian-cm-value-at-five-and-its-exact-old-spectrum.md) 已登记。固定经典指定CM值已非零，但其非零全来自旧137的高阶角色。保持同一split torus的重标、正规化子或Galois共轭均不能返回原有理quartic部分；继续真正非交换标记或其它有通常局部条件比较的原源。
+
+
+## R1207 后的原门
+
+[原完整标量的双全p剔除等权CM切向及实际点对数零列](results/R1207-the-original-scalar-through-two-fully-depleted-cm-theta-factors.md) 已登记。两方向切向及全Frobenius归一仍须实际算术比较。Darmon–Lauder的对应导数命题是猜想，且此原CM分量的点log行列式已严格退化；它既不能给普通原标量非零，也不能判该单一标量为零。

@@ -40,9 +40,11 @@ R1201–R1204 的原E289完整树、两原谐和范壳、权p+1积分扣除与�
 
 - [R1206](results/R1206-the-nonzero-original-gaussian-cm-value-at-five-and-its-exact-old-spectrum.md)：原V₅区间严格非零，C₅W=0；逆Wigner给C34完整谱，1/χ原有理两项零，其余32高阶标签承载全部非零，原Sha返回仍缺。
 
+- [R1207](results/R1207-the-original-scalar-through-two-fully-depleted-cm-theta-factors.md)：(U−R)C=UB把原D化为双全p剔除CM等权切向；α^b−1≠0。原η两点log同列全零，需两Frob真比较，DL猜想不作已证输入。
+
 ## 当前接续
 
-R1200–R1206已依次确推。原Gaussian指定V₅已严格非零，但完整137谱显示仅高阶角色贡献，继续非交换原标记返回。projective的原双全p-depletion及CM点regulator零列待登记，继续两Frob真切向；arithmetic同一移动B_{3q₁q₂}全24周期待登记，继续实际CM theta额外关系；global E24/E−3有限36标签稿待根审，其中唯一双rank0 forcing必须剥离。执行端再离线，API可用，稿件与发布不中断；下次恢复先实际pull并核两README。
+R1206已证Gaussian指定V₅非零并锁定32个高阶旧角色，原usual返回仍缺。本条给原D的真双全p剔除等权切向，继续Hasse除后的法向jet及两Frob比较。arithmetic移动B_{3q₁q₂}全24周期待逐条推，继续CM theta非线性关系；global E24/E−3固定36标签完整稿待审，双rank0 forcing尚须剥离。执行端离线，API发布与纸面推导继续；恢复后实际pull并核README。
 
 ## 公共计算回执
 
@@ -72,4 +74,4 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 - 公开最后成功实际 pull：2026-12-06 02:32:27 UTC回收成功回执，读到9f25423d2b1a6d30ca2481c685d614ca9b4dfb39；根/题README diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。后续非快进已立即再次pull/rebase，因共享卷写满中断；c7a252f1297576106513a954792df5888a56d1b2所取两README仍同。
 - 私库最后确证实际pull：2026-12-06 02:20:03 UTC回收成功回执，bad2f9918ce4688b1e25e51727c85de602abd8a6；根README blob仍 f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。
-- 本次API根/题规则核验：2026-12-06 02:48:10 UTC，读到34903565806d4b5190c5d79f2b535ee6dba16a30，hash仍同上。
+- 本次API根/题规则核验：2026-12-06 02:50:24 UTC，读到579c0b7d94687058337f8e0d29059af65627aaa1，hash仍同上。

@@ -216,3 +216,6 @@
 
 
 2026-12-06（Asia/Taipei；2026-12-06 02:48:10 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1206 从原P137与真U(βz)逐式重建完整Weyl数组，C₅W=0；公共区间证实指定V₅实部在(−9.378,−9.376)。完整逆Wigner/Mellin给34个可存活旧标签，其中原有理quartic的1/χ两项均零，非零全在其余32个17/34阶标签。 根核邻题R40/R42/R43原源、β轴Fourier recurrence、Weyl半相位、Mehler双Poisson、全高斯尾、Actions实际输出与SHA256；核137^-1逆变换、136项Mellin、原dyadic/∞单位选择和两个轴差的真实零项。 主目标仍未完成，继续原指定门。
+
+
+2026-12-06（Asia/Taipei；2026-12-06 02:50:24 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1207 精确(U−R)C=UB及固定有限旧右移给(U^b−1)Q的两个全p剔除weight1 theta等权切向；其普通极限仍为12α³(α^b−1)D原E289线。真实η的两点CM分解在同一log位有共同严格零列，朴素2×2点对数行列式为零。 根核左右barπ去共同因子、R有限阶与全部U系数、双unit等权log微分和范数log消失；核六次实伸缩下降、E_i(K)=KE_i(Q)、两个CM幂等投影的逐点log以及DL原Definition2.1/Conjecture3.2的准确范围。 主目标仍未完成，继续原指定门。
