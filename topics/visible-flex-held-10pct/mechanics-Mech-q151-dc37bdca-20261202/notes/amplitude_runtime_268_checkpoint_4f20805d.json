@@ -1,0 +1,75 @@
+{
+  "utc": "2026-12-06 10:58:30 UTC",
+  "prior": "6a2232400e06d01f8d923ef324e3121556722be7",
+  "prior_file": "notes/amplitude_runtime_265_checkpoint_4f20805d.json",
+  "actual_main_267": "d28a28a0fb0905c4ce1177004703d7bd742618c8",
+  "M11_60_center_and_30_saddle_source": {
+    "first_pub": "440795c4c226dc224785bf7a2d3855207c5ce0e9",
+    "path": "results/runs/47639361083/extension-1-read-actual-60-M11-fold-and-30-K81-M11-saddle-from-completed-archives/output/",
+    "formal": "6bdf3f533c0b202562d60abb681a48b720d8a73d",
+    "remaining_K81_G5": 4,
+    "actual_60_hc_mm": 0.0025628953481476808,
+    "relative_to_M11": 0.00988590430979584,
+    "scope": "Original affine chord retained. No double-source saddle or barrier from a partial 552/556 third field."
+  },
+  "a30_K81_saddle_resume": {
+    "plan_and_job": "5c89e8fba80c7266235228ba16a63b89e73cff96",
+    "final_script": [
+      "717ff687f5855061d9e73a5cd29110f46303e935",
+      "checkpoint/mech-q151-4f20805d-a30-K81-saddle-552-frozen-original-recovery",
+      [
+        [
+          "scripts/fold_a30_K81_M11_saddle_from_actual_stationary_G3_and_552_G5_blocks_4f20805d.py",
+          6755,
+          "3a873eb57f6f7b3d4b36a71b1bd990d2df57841cebd8ae52a131210a2d14af90"
+        ]
+      ]
+    ]
+  },
+  "H060_transaction": [
+    "e56b3a5d4293ba9f0ea09d1eb3a89ae8a1d7f9ca",
+    "checkpoint/mech-q151-4f20805d-am-h6-valley-high-i11-complete-g5",
+    [
+      [
+        "scripts/receive_H060_fixed30_completed_upper_valley_neighbor_and_three_measured_energy_samples_4f20805d.mjs",
+        7587,
+        "22e9d2c440f9ef3e83d45f72e99a8e941612e0c595e0ee1580f5b570487c11d6"
+      ],
+      [
+        "parameters/H060_fixed30_completed_upper_valley_neighbor_and_three_measured_energy_samples_4f20805d.json",
+        3151,
+        "82703dbda33032a662d086cea52157c92c62e650b237a77feb52e82b59c40a56"
+      ],
+      [
+        "results/source_receipts/H060_fixed30_completed_upper_valley_neighbor_and_three_measured_energy_samples_4f20805d.json",
+        19556,
+        "e0649c50063fe4f3f6fd82da388e17d7306a60c8f3e05bba17ce2d7b01287a89"
+      ]
+    ]
+  ],
+  "H010_90_archive": [
+    "d8074f6809e197b34860b191065404bb710bbf53",
+    "checkpoint/mech-q151-4f20805d-am-h1-fixed90-signed-original-archive",
+    [
+      [
+        "parameters/read_H010_fixed90_selected_windows_from_their_actual_source_archive_4f20805d.json",
+        1189,
+        "4e102a4a611cf22a5d38d37d6afec673562986cf226af0ec70b8f6e273d2d6eb"
+      ],
+      [
+        "parameters/read_H010_fixed90_selected_windows_from_their_actual_source_archive_4f20805d_job.json",
+        467,
+        "6a3e19e885ce5214eb43a1398b5c41e309298438de22f9974dd0dc7c3bd8e072"
+      ]
+    ]
+  ],
+  "open_source_receipts": {
+    "H010_45_60_diagnostic_f82": "root owns statuses, await signed projected gradients",
+    "H010_low30_4035": "258",
+    "M11_30hc": "250",
+    "M13_second_wall": "248",
+    "M15_full_pair": "254",
+    "M11_60_saddle": "259"
+  },
+  "non_duplicate": "H060/30 upper and lower valley flanks and midpoint were fully received in 3009. The 3045 full endpoint job tests the still-outside middle strain. 60 degree M11 hc passed at fixed original chord."
+}
