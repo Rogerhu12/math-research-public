@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [The centered shell excludes a whole neighborhood of the former minimal pose](results/R940-removing-the-remote-support-still-leaves-a-whole-neighborhood-of-the-original-five-wave-placement-incompatible-with-a-closed-unit-scale-tube.md). Both possible global normal orientations conflict with true opposite-side balls. Forty changed-hardware tests and 26 further held placements document which actual designs still fail.
+
 - [Interior rolling balls exclude the old distant lower support point from every thick closed completion](results/R940-interior-rolling-balls-exclude-the-distant-lower-support-point-from-every-thick-closed-completion.md). Exact rational bounds rule out the former P-extension even though all three-piece surface tests pass; the next body removes that extension.
 
 - [A real fixed-metric annular continuation leaves the minimal surface at a full circular interface](results/R940-a-genuine-smooth-fixed-metric-bend-leaves-a-complete-negative-minimal-annulus-unchanged-and-departs-flat-at-its-inner-handle-rim.md). Smooth finite-amplitude characteristic data change the mean curvature in a true material sector, retain unit normal balls for small amplitudes, and preserve the complete original angular period.
