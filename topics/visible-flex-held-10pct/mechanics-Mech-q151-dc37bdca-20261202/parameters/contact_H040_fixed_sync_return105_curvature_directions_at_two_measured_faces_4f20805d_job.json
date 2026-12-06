@@ -1,0 +1,18 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_fixed_sync_return105_curvature_directions_at_two_measured_faces_4f20805d.json",
+    "--plan-sha256",
+    "8211d1c04f5dbf79930eb28681f6ca56cedc7e3f8d14381794cc277c0caea5c1",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "268"
+  ],
+  "name": "contact-H040-fixed-sync-return105-surface-principal-curvature",
+  "script": "contact_H040_fixed_sync_return105_curvature_directions_at_two_measured_faces_4f20805d.py"
+}
