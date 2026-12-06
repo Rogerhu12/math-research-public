@@ -1,0 +1,12 @@
+{
+  "entireAdmissibleScalarMagnitude": 1e-8,
+  "slopeResponseMagnitude": 20.111793212633817,
+  "meanZeroPhysicalMetricAtCenter": 2.4636946685476424e-11,
+  "maxPhysicalMetricAtPhase": 2.0114256907302365e-7,
+  "centerFullRawGaussResidual": 4.112306651015973e-9,
+  "phaseRangeLogRadiusSlopeCurvatureFees": [
+    6.285360467699293e-8,
+    2.2266199920319975e-7,
+    0.0000021017742202581875
+  ]
+}

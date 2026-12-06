@@ -10,6 +10,8 @@ $$
 $$
 in physical radians per unit parameter. The complete return attains an irrational rotation at a unique parameter whenever the endpoint feet bracket the target. For the odd-label comparison below, a true base defect $<8.6028\cdot10^{-9}$ suffices for this bracket. This threshold concerns the full continuum of input angles. It gives a test for the actual final field.
 
+A second construction below moves the metric only inside the southern positive annulus. It puts the signed mean exactly at zero for **every** R505 phase parameter and leaves the complete central optical field fixed at each such parameter. At the test center it also preserves both polar traces and keeps the full residual below $4.113\cdot10^{-9}$.
+
 ## Support and both turning circles
 
 Write $g=w^2(d\tau^2+d\theta^2)$, $u=(\log w)_\tau$, $k=Kw^2=-u_\tau$. Let $R$ be the true northern zero of $k_b$ in the [160-bit root enclosure](../notes/2026-12-06-e68bc6c3-R487-final-physical-turning-circles-receipt.json). Set $h=1/3072$, $a=1/1024$, $x=(R-\tau)/h-a$ and
@@ -79,3 +81,52 @@ The [directed checker](../notes/2026-12-06-e68bc6c3-amplitude-signed-mean-compen
 In normalized material angles $z=3\theta$ each endpoint foot differs pointwise in its prescribed direction from the compensated central foot by at least $1.02018\cdot10^{-8}$. For an odd lift $H$ with $.848\le H'\le1.17$ define $E=[H(f(z))+H(f(-z))]/2-\pi\alpha$. The use of the uncompensated center $C=0$ in the test adds at most $1.17\cdot3\cdot11.224\cdot1.225\cdot10^{-12}$ to the absolute even defect. Consequently $\|E_0\|_\infty<8.6028\cdot10^{-9}$ at that center implies opposite signs of the two complete endpoint defects. The monotonicity, irrational strict comparison and continuity in R505 then give a unique $\nu$ with the prescribed full-return rotation. Its scalar $C_F(\nu)$ obeys the signed mean equation at the very same point.
 
 This is an elimination of the existing raw Gauss-mean row, with an independent radial control for the phase row. A complete Newton system must count that mean only once. At nonzero auxiliary Kazdan–Warner coefficient the raw Gauss mean acquires its actual border source; dividing by the same affine denominator while dropping this source would change the augmented system. One may instead project to the physical zero-border iteration or retain the entire bordered mean row until the border is eliminated at a complete root. The new control leaves the two cap metrics fixed; actual cap scalar means change by $C_F$. A uniform inverse of the full mixed operator, the complete annular and cap matching equations, and their reclosure with a fixed open grip still require separate proof.
+
+## A second control supported entirely in the southern positive annulus
+
+There is a triangular alternative in which the entire negative-band metric and both turning germs remain **exactly fixed**. Use the R487 southern join at local time $t=0$, $t=\tau-T_S$, and let $x=(t+2.5)/2.45$. Put
+$$
+ b(x)=e^{4-1/(x(1-x))}\ \ (0<x<1),\qquad b=0\ \text{elsewhere},\qquad
+ d(t)=w_b(t)^2b(x),\qquad g_\nu=e^{2\nu d}g_b .
+$$
+This $d$ is compactly supported in $[-2.5,-.05]$, inside the southern spherical metric and a positive distance from its cut, the first turn, and both small polar disks. At any fixed scalar constant $C$, the negative-band scalar, metric, full two characteristic maps, and all their angular derivatives are identical to their values at $\nu=0$. In particular the entire function used in the R505 phase test is unchanged at this $C$. At the polar cuts the scalar Dirichlet data change only by $C$, within the R484 and R494 mean-shooting domain. The chosen constant $C=0$ preserves the full data of both actual Dirichlet caps.
+
+For $|\nu|\le3.5\cdot10^{-7}$, **including the two endpoints**, the [continuous mean-column computation](../notes/2026-12-06-e68bc6c3-amplitude-positive-only-mean-column.mjs) gives
+$$
+ -.842174 <\partial_\nu G(v_b+C,g_\nu)<-.198888282,\qquad
+ K_\nu>.9913054\quad\text{on the entire support.}
+$$
+The derivative is independent of $C$ because $\int d''\,dt=0$. For this full parameter range $|\gamma|<1.094\cdot10^{-7}$, $|\gamma'|/w_\nu<3.875\cdot10^{-7}$, $|\gamma''|/w_\nu^2<3.658\cdot10^{-6}$, with $\gamma=\nu d$. Write the local southern formula using $U_*=\sqrt{1-.998^2}$,
+$$
+ z=(1-U_*)e^{2t},\qquad
+ u_b=\frac{1+U_*-z}{1+U_*+z},\qquad
+ w_b^2=(1-u_b^2)/(.998)^2,\qquad k_b=(.998)^2w_b^2 .
+$$
+Both original R487 controls vanish here. Thus the calculation uses the exact metric on the indicated time interval. It differentiates $d=w_b^2 b$ twice using $u_b'=-k_b$ and $b(t)=b((t+2.5)/2.45)$, giving
+$$
+ d''=w_b^2[(4u_b^2-2k_b)b+4u_b b_t+b_{tt}].
+$$
+Use the exact first-variation integrand in the signed-mean section above, subtracting $4.42d''$ pointwise. Its integral is zero. No angular differentiation of measured boundary data enters. If $V_j(t)$ are the 129 real physical cosine coefficients of the R489 reference, Parseval gives exactly
+$$
+ \left\langle|\nabla\bar v|^2\right\rangle
+ =\frac{(V_0')^2+
+       \tfrac12\sum_{j=1}^{128}[(V_j')^2+(3jV_j)^2]}{w_b^2}.
+$$
+For passage to the final field use the R494/R503 bounds $.0000401$ in the scalar and $.0001301,.0000401$ in its radial and angular orthonormal jets, including the clock fees. With $|p|<1.512$, $|b_{\rm ang}|<.513$, the difference in the squared first derivative costs at most $3.024(.0001301)+1.026(.0000401)+(.0001301)^2+(.0000401)^2$. Divide the base gradient-square enclosure by $e^{2\nu d}$ at every integration point. For the signed integral the exact angular mean of the scalar is its zeroth coefficient.
+
+The [same-field receipt](../notes/2026-12-06-e68bc6c3-amplitude-positive-only-mean-column-receipt.json) covers 1024 closed weight cells and 85 active intersections with the 848-node partition. On each common interval the observer evaluates the frozen quintic Bernstein polynomial (and its quartic first derivative) at a directed midpoint by de Casteljau. It adds the full interval half-width times the Bernstein derivative bound, then forms the complete sums of squares above. At the two profile ends it uses the exponential tail proof from the preceding shell, without the factor $1/32$. The intervals together cover $2.45$ units of physical time. The result belongs to run 47691314519.
+
+Now fix **any** $|C|\le10^{-8}$. At $\nu=0$, $|G(v_b+C,g_b)|\le4(|C|+1.225\cdot10^{-12})$; here both outward polar slopes are at most one. The attainable mean excursion in either direction is greater than $6.96108\cdot10^{-8}$. Strict monotonicity and the intermediate value theorem give a unique $\nu(C)$ with $G(v_b+C,g_{\nu(C)})=0$. Implicit differentiation gives
+$$
+ |\nu(C)|\le\frac{4(|C|+1.225\cdot10^{-12})}{.198888282},\qquad
+ |\nu'(C)|<20.112 .
+$$
+In particular $|\nu(C)|<2.012\cdot10^{-7}$ everywhere. The full costs for this smaller interval are $|\gamma|<6.286\cdot10^{-8}$, $|\gamma'|/w_b<2.227\cdot10^{-7}$, $|\gamma''|/w_b^2<2.102\cdot10^{-6}$. These are actual fees against the common R501/R503 neighborhood budget when another perturbation is composed with this one. The remaining normalized curvature allowance alone exceeds $7.898\cdot10^{-6}$ at the reference. In particular this whole signed-mean-zero family retains the **original R505** physical foot as a function of $C$ and its lower derivative $.2219977$. Either the R505 real bracket or any other genuine bracket for that same foot immediately gives both physical equations. No Airy or negative-band phase estimate needs transfer through a new negative metric for this alternative.
+
+At the uncompensated phase-test center $C=0$ the unique $|\nu(0)|<2.464\cdot10^{-11}$ produces an unconditional improvement: the integrated annular Gauss residual vanishes exactly, both polar Dirichlet data and the entire central optical field stay fixed, and the whole-annulus residual still satisfies $|F_{\rm new}|<4.113\cdot10^{-9}$. For the last assertion take the base orthonormal frame, $q=\gamma''/w_b^2$, $D=e^{2\gamma}-1$. The conformal Hessian correction has diagonal components $T_{ss}=-\gamma'v_\tau/w_b^2-D$, $T_{\theta\theta}=\gamma'v_\tau/w_b^2-D$ and mixed component $T_{s\theta}=-\gamma'v_\theta/w_b^2$. Direct expansion gives the exact identity
+$$
+ e^{4\gamma}F_{\rm new}=F_b+\operatorname{cof}B:T+\det T+qW_b-2v_b(K_b-q)D .
+$$
+Use $|B_{ss}|+|B_{\theta\theta}|<15.677$, $|B_{s\theta}|<1.141$, $W_b<4.42428$, $2v_b<4.42428$, $|K_b|<2.477$ and the R497 bound $|F_b|<1.884828\cdot10^{-9}$. The [directed pricing source](../notes/2026-12-06-e68bc6c3-amplitude-positive-only-mean-gauge-prices.mjs) gives the complete upper bound $4.112307\cdot10^{-9}$ in the [short receipt](../notes/2026-12-06-e68bc6c3-amplitude-positive-only-mean-gauge-prices-receipt.json). For $C\ne0$ the metric fees and mean conclusion above still apply; this last residual bound refers specifically to $C=0$.
+
+The positive-annulus source enters the other nonlinear Gauss rows and the southern elliptic response. Exact elimination of the raw mean does not supply those equations, a genuine full phase bracket, or a global inverse. The fixed-cut metrics and full positive Dirichlet data at $C=0$ likewise do not identify an annular derivative with its cap output.
