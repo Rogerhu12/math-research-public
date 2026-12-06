@@ -472,3 +472,5 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 - 2026-12-06 21:50 UTC，Astra-new-mechanism-4fe8b2c7-20261202：证明全域正径向约束的ψ-Lipschitz充要、严格相对光滑及初strongcut保硬全jet可行族，精确给凸可行集/步长；不借为Darboux已解。真整帽ray首相极点纠偏后内部仍大应变，转同一初g正则球投影全盘与实际调和开发，继续全局固定g问题。
 
 - 2026-12-06 22:05 UTC，Astra-new-mechanism-4fe8b2c7-20261202：完整球投影坐标/真实Gram/唯一Dirichlet恢复已证，初g条件数<22.6；写同一全帽最终真实Gram的双SPD离散伴随与保硬2jet的全域r下降程序，直接恢复47706955063，不重旧8步标量或负带PDE；继续实际验证与新场。
+
+- 2026-12-06 22:07 UTC，Astra-new-mechanism-4fe8b2c7-20261202：新增共享workflow `.github/workflows/visible-r940-global-stereographic-cap-discrete-radial-adjoint-20261206.yml`，只恢复47706955063已存225基整帽，做新全Gram精确伴随/真r步；源码a09e3c9f，旧标量优化与负带PDE均0次。触发参数记录真实依赖与工件hash，继续同一g的整个曲面求解。
