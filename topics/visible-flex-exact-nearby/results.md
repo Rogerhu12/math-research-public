@@ -269,4 +269,8 @@
 
 - [R473. 三重对称正极的全模真平握](results/R473-a-threefold-gripped-polar-disk-with-all-angular-matching-rows.md)：重新选含奇频的Hu径向profile，真C3全模/mean孔接及外环光滑收敛；固定外Cauchy、第二握和同一完整闭合仍另付。
 
+- [R474. 有限二重非脐幅的完整正规正极响应](results/R474-the-full-regular-polar-response-at-a-finite-twofold-anisotropy.md)：椭圆共法算子精确全谱、任意固定正二次极的真实有限小帽q→p/mean图；|d|≤.08极限预条件逆<1.205，有限截口二阶修正已付；平握及整球匹配仍另付。
+
 - [R475](results/R475-an-effective-high-frequency-arithmetic-gate-with-the-subprincipal-phase.md) 已给所选二次无理返回角的有效全高算术门：完整次主相位b/j与半整数格(2Z+1)/(4√5)有距离η，且余项R/j²受控时，显式J之后全部divisor≥2η/j；两阶平滑余项和真低Schur另行支付。此条件定理未授旧分段k输入的Maslov相位、FIO正常形、实际b或闭解。
+
+- [R476. 全局自伴中心势Jacobi与固定转点](results/R476-a-globally-self-adjoint-centered-potential-jacobi-operator-with-fixed-turning-circles.md)：W^−3/2(det(Hess v−g)−KW)的精确近解自伴式、残差type修正、全局通量与真零重建星形闭嵌入；全高/低逆及非线性真零仍待。

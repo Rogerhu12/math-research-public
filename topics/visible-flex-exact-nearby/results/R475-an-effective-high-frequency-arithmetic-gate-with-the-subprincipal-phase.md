@@ -77,6 +77,19 @@ $$
 $$
 is sufficient. This numerical interval is an example of the gate, **not** a computed subprincipal interval for the present geometric candidate.
 
+
+### A slower remainder supplied by a turning-point estimate
+
+For any fixed $\varepsilon>0$, the same conclusion (4) holds if the hypothesis on the phase remainder is instead
+$$
+ |e_j|\le R/j^{1+\varepsilon},
+$$
+provided the first condition in (3) is replaced by
+$$
+ J\ge(4R/\eta)^{1/\varepsilon}.                     \tag{3a}
+$$
+The other condition is unchanged: the proof uses the phase remainder only through $j|e_j|\le\eta/4$. In particular an independently proved $O(j^{-4/3})$ phase remainder corresponds to $\varepsilon=1/3$. This variant does not assert that such a turning-point estimate has already been proved for the present geometric input.
+
 ## 3. Divisors and a genuinely smaller operator remainder
 
 Define the diagonal return divisors
@@ -114,6 +127,14 @@ $$
  (D+\Pi_J\mathcal R\Pi_J)v=f
 $$
 satisfies $\|v\|_s\le\eta^{-1}\|f\|_{s+1}$. Its domain is the graph domain where the displayed left-hand side lies in the required data space; no false assertion that the diagonal itself gains a derivative is being made.
+
+
+More generally, if $\|\mathcal Rv\|_{s+1+\varepsilon}\le K_s\|v\|_s$ with $\varepsilon>0$, then the same argument gives
+$$
+ \|D^{-1}\Pi_J\mathcal R\Pi_J\|_{s\to s}
+ \le K_s/(2\eta J^\varepsilon).
+$$
+It is enough to impose $J^\varepsilon\ge K_s/\eta$. In the possible Airy remainder case $\varepsilon=1/3$, this is $J\ge(K_s/\eta)^3$. The positive excess of smoothing over the one-derivative small-divisor loss is what is used; an unbounded same-order term cannot be absorbed by this statement.
 
 After this high block is established, finite-low to high couplings must be included in the actual finite Schur complement. If they are denoted by $A,B_{\rm lh},C_{\rm hl}$ and the established high block by $T_{\rm h}$, that complement is
 $$
