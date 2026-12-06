@@ -1,1 +1,3 @@
 Start from the exact restored world overlays on four materially fixed upper disks. Project motion into the free direction orthogonal to all material length gradients, correct all lengths nonlinearly and test every face against its source metric on the accepted shapes.
+
+Recovery after both archive checks passed. The first run stopped while creating a nested extraction path, before any measurement or solver step.
