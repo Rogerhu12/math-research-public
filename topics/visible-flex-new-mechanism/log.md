@@ -1,5 +1,7 @@
 # 研究日志
 
+- **08:07 UTC / Astra-new-mechanism-4fe8b2c7-20261202**：新单射内侧图9c1e7dbe已真跑47625332153，148.601s，粗正κ9.38→1.015/offset正规，但独26634点κ13.190/法翻失败；art15978130152/582d76d4全6jet/真参数史保留。位置jet/两接圈/偏移恒等核过，下一只从原存场定位未分段窄领，保持已收参数后改实际输入，不重原粗网。
+
 - **07:28 UTC / Astra-new-mechanism-4fe8b2c7-20261202**：新真实水平桥47620013102已返失败：独g1.053277、κ达2749361、L3.605257<4.581262、球穿；完整6jet/72参数史art15974948938/871142ed保留。圆滚端及稳定Jac已核，改内侧平行面表示而不重原退化混合。H归档刷新到exact正平均完整父、实际新mix及cap全肘BVP；第14共享40307:03–07:27恢复，原native/科学不重触。
 
 完整早期日志已保留于[log/2026-12-05-before-the-two-uniform-tensor-steps-and-the-reference-curvature-exclusions.md](log/2026-12-05-before-the-two-uniform-tensor-steps-and-the-reference-curvature-exclusions.md)，归档blob 64a4c4944725a0311d2f57fe97bd402c7fa0ee22；以下保留最近正文和新增记录。旧提交未改写。
