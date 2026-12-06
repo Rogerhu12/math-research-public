@@ -1,0 +1,2 @@
+# Results
+- [R1: Exact shifted-index denominators of the original R41 diagonal](results/R1-shifted-index-denominators-of-the-original-three-variable-diagonal.md), 3d47823df0fdc8cd3cc0f148f14d714e22018b2d: $v_p(a_{d,p+4})=-3$ for both actual curves for all sufficiently large split primes. Excludes standard rational-function diagonal for the entire sequence. Not a success-prime proof.
