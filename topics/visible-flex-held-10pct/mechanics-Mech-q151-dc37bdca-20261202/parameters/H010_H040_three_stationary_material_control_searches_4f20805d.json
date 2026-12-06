@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "body": "H040",
+      "producer_body": "H040",
+      "degree": 30,
+      "control": 0,
+      "history": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47624028778/extension-1-H040-actual-selected-positive-amplitudes-with-matching-source-gradients/output/fields/a30_i00/correction/progress.json",
+        "bytes": 41425,
+        "sha256": "29bcdc71d29d5ad57041546aa407217e4a58ba9fc63df49a6d23f6e81476173f",
+        "git_blob": "6a1205ab2df942dd5e1094fd5e718469d5b68427"
+      },
+      "stationary": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47624028778/extension-1-H040-actual-selected-positive-amplitudes-with-matching-source-gradients/output/fields/a30_i00/material_midpoint_responses.json",
+        "bytes": 21990,
+        "sha256": "e06d12cec039440cc763875fe43298f80a56aa19ca1a861ef73ac437d97cfbcf",
+        "git_blob": "4df86de0c82e8dc8ceac01a343366487ef76c1d7"
+      }
+    },
+    {
+      "body": "H040",
+      "producer_body": "H040",
+      "degree": 30,
+      "control": 3,
+      "history": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47624028778/extension-1-H040-actual-selected-positive-amplitudes-with-matching-source-gradients/output/fields/a30_i03/correction/progress.json",
+        "bytes": 23355,
+        "sha256": "9641f09766c7dfc1639738a0406f8109891fb53d8255fd0299da84c4fa3b8351",
+        "git_blob": "69655073143e9170f37b8746c5e1b9d2db627422"
+      },
+      "stationary": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47624028778/extension-1-H040-actual-selected-positive-amplitudes-with-matching-source-gradients/output/fields/a30_i03/material_midpoint_responses.json",
+        "bytes": 21494,
+        "sha256": "849e8e9e35b6ff35e84048cf4f19c2a4f3435102fa63eb418085aa83205ca3ed",
+        "git_blob": "13204d7af3a8b011caa4882de0242835d4d96cb1"
+      }
+    },
+    {
+      "body": "H010",
+      "producer_body": "H010",
+      "degree": 60,
+      "control": 4,
+      "history": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47642926247/extension-1-H010-60-degree-actual-peak-and-full-controls-with-longer-source-CG/output/fields/i04/correction/progress.json",
+        "bytes": 56521,
+        "sha256": "911525b9754bc52ccebdd05a6e0b049d67abd26ff23b34017e2bd98290017beb",
+        "git_blob": "f220d57ec11a464b77f7b7aa66ea85043ab1414e"
+      },
+      "stationary": {
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "path": "results/runs/47642926247/extension-1-H010-60-degree-actual-peak-and-full-controls-with-longer-source-CG/output/fields/i04/material_midpoint_responses.json",
+        "bytes": 21596,
+        "sha256": "e1f6c6d6632d34e50f1ef62736d8655766637fbae66096052a4c8f96f915444f",
+        "git_blob": "466707e8af7ff40dcb7af51ef9b030115e2028d3"
+      }
+    }
+  ]
+}
