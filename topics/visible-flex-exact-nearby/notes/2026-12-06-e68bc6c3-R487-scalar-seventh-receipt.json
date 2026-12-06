@@ -1,0 +1,47 @@
+{
+  "status": "running; numerical only",
+  "nodeVersion": "v24.22.3",
+  "checkpoint": {
+    "stage": "degree 46 iteration 0",
+    "nodeCount": 2244,
+    "degree": 46,
+    "eta": -6.212585552084531e-8,
+    "lambdaKW": 3.395675843435782e-9,
+    "stateSha256": "7991e49ca5d64cfc14d25edaa6d5155a080b792dc8afc6bac9de8e5c47d03f55",
+    "timesSha256": "2a464bf00320ba650b228cb82232d7d91e8e600d0b776c716d9a8a7b341b1ea6"
+  },
+  "reports": [
+    {
+      "degree": 46,
+      "iteration": 0,
+      "before": {
+        "error": 4.0741379808772443e-7,
+        "minW": 0.6515058551120414,
+        "maxD": -0.4636403283888069,
+        "lambda": -3.347188525411773e-7,
+        "northMeanResidual": 1.6303419118207652e-15,
+        "gauge": 0,
+        "amplitude": 0.11684735251183229
+      },
+      "attempts": [
+        {
+          "scale": 1,
+          "error": 2.8916650734599376e-9,
+          "minW": 0.6515065303034009,
+          "maxD": -0.4636397414987876,
+          "lambda": 3.395675843435782e-9,
+          "northMeanResidual": 7.247959285701377e-16,
+          "gauge": 0,
+          "amplitude": 0.11684735196900431
+        }
+      ],
+      "accepted": true,
+      "etaStep": -0.0000025530317427961175,
+      "lambdaStep": 3.3811452838461306e-7,
+      "pivot": 0.000042632374735040654,
+      "borderDet": -2778808.3602670254
+    }
+  ],
+  "runId": "47627920384",
+  "runAttempt": "1"
+}
