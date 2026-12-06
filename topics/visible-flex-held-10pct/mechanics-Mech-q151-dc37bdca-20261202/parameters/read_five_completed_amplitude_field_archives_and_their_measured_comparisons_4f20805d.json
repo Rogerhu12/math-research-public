@@ -1,0 +1,126 @@
+{
+  "cases": {
+    "thin_resumed": {
+      "archive": {
+        "run_id": 47681907783,
+        "job_id": 146184716733,
+        "source_commit": "267dd9e86c1f8aaecd935b2d51797acc22fd5b1c",
+        "archive_id": 16002385218,
+        "archive_name": "q151-extension-47681907783-1-read-H010-60-third-and-H020-90-full-resumed-material-fields",
+        "archive_bytes": 21694,
+        "archive_sha256": "097c412301993a3464522d508d9ac9b9e0aa6e85d895bdfc9b93fd9c8d9f9057"
+      },
+      "required": {
+        "H010_60_i03": {
+          "document": "H010_60_i03/actual_i03_source_and_field.json",
+          "kind": "fine",
+          "response": "H010_60_i03/actual_i03_material_response.json"
+        },
+        "H020_90_i00": {
+          "document": "H020_90_i00/actual_i00_source_and_field.json",
+          "kind": "fine",
+          "response": "H020_90_i00/actual_i00_material_response.json"
+        }
+      }
+    },
+    "H010_30_middle": {
+      "archive": {
+        "run_id": 47681907783,
+        "job_id": 146184716903,
+        "source_commit": "267dd9e86c1f8aaecd935b2d51797acc22fd5b1c",
+        "archive_id": 16001948314,
+        "archive_name": "q151-extension-47681907783-1-read-H010-fixed30-fourth-and-fifth-actual-intermediate-material-controls",
+        "archive_bytes": 18266,
+        "archive_sha256": "63f730d57e8bdf3d2b338989f1a821deb9cef6bad268c424d1362a78a6ae004a"
+      },
+      "required": {
+        "H010_30_i04_middle": {
+          "document": "H010_fixed30_i04_actual_3009_and_3045.json",
+          "kind": "middle"
+        },
+        "H010_30_i05_middle": {
+          "document": "H010_fixed30_i05_actual_3009_and_3045.json",
+          "kind": "middle"
+        }
+      }
+    },
+    "H040_and_H020_middle": {
+      "archive": {
+        "run_id": 47681907783,
+        "job_id": 146184716742,
+        "source_commit": "267dd9e86c1f8aaecd935b2d51797acc22fd5b1c",
+        "archive_id": 16001759419,
+        "archive_name": "q151-extension-47681907783-1-read-H040-resumed-positive-fields-and-H020-60-intermediate-after-step-80",
+        "archive_bytes": 92793,
+        "archive_sha256": "c4a67d7a88be564ea7252b14939d0eab78964d254a9a0c479d1102ff6df25da2"
+      },
+      "required": {
+        "H020_60_i00_middle": {
+          "document": "H020_60/actual_60_intermediate_after_80.json",
+          "kind": "middle"
+        },
+        "H040_4500": {
+          "document": "H040/H040/actual_selected_4500.json",
+          "kind": "fine",
+          "response": "H040/H040/a45_i00_material_midpoint_responses.json"
+        },
+        "H040_6000": {
+          "document": "H040/H040/actual_selected_6000.json",
+          "kind": "fine",
+          "response": "H040/H040/a60_i00_material_midpoint_responses.json"
+        },
+        "H040_9000": {
+          "document": "H040/H040/actual_selected_9000.json",
+          "kind": "fine",
+          "response": "H040/H040/a90_i00_material_midpoint_responses.json"
+        }
+      }
+    },
+    "free_well_and_H080": {
+      "archive": {
+        "run_id": 47682467608,
+        "job_id": 146186523916,
+        "source_commit": "1de2440febab84926602c35d08e22725c56a817d",
+        "archive_id": 16001867498,
+        "archive_name": "q151-extension-47682467608-1-read-H010-4035-and-H080-positive-fields-with-original-material-records",
+        "archive_bytes": 85986,
+        "archive_sha256": "764bf2d95b52b3361fa4bd6f8969f90990555f7da3eafd31c1efa26e3f13e5c7"
+      },
+      "required": {
+        "H010_free30_low": {
+          "document": "H010/H010_low30_4035_field_after_longer_source_search.json",
+          "kind": "free"
+        },
+        "H080_6000": {
+          "document": "H080/H080/actual_selected_6000.json",
+          "kind": "fine",
+          "response": "H080/H080/a60_i00_material_midpoint_responses.json"
+        },
+        "H080_9000": {
+          "document": "H080/H080/actual_selected_9000.json",
+          "kind": "fine",
+          "response": "H080/H080/a90_i00_material_midpoint_responses.json"
+        }
+      }
+    },
+    "H060_60": {
+      "archive": {
+        "run_id": 47682467608,
+        "job_id": 146186523974,
+        "source_commit": "1de2440febab84926602c35d08e22725c56a817d",
+        "archive_id": 16001428024,
+        "archive_name": "q151-extension-47682467608-1-read-H060-60-full-endpoint-after-the-original-eightieth-iterate",
+        "archive_bytes": 29451,
+        "archive_sha256": "65bb03bc45319d5f4b24c99b8f511a06beb712e78edccfd04cde882ce6438183"
+      },
+      "required": {
+        "H060_60_i00": {
+          "document": "H060/actual_full_amplitude_sources_and_saved_fields.json",
+          "kind": "fine",
+          "response": "H060/a60_i00_material_midpoint_responses.json",
+          "control_key": "60"
+        }
+      }
+    }
+  }
+}
