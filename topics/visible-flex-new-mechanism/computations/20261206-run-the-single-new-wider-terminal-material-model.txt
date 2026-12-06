@@ -1,0 +1,5 @@
+One new full terminal material model.
+Session: Astra-new-mechanism-4fe8b2c7-20261202
+Configuration blob: 56adbf2121965743d9b41bcfabad57cc35947937
+New source blob: 3f79f79b86963bfcb9113b018f9e229146b2d7d8
+Retain the complete original four-stage parent and both returned actual layouts. New wider support .004..996, 24 angular functions. No old model or old geometry is recomputed. An actual new pullback remains separate from this finite model.
