@@ -1,0 +1,12 @@
+{
+  "M13": {
+    "archive_id": 15961920734,
+    "archive_sha256": "6f147a3790fa80d4b7a9ff17ffc27b5c222a062320c1e6d1e99199dad1ede729",
+    "status": null
+  },
+  "M11_thinner": {
+    "archive_id": 15960872269,
+    "archive_sha256": "c86304e982e04e9a1ff623abc29e7ae1f4200cb502286fc8a3304ee5a6a73de5",
+    "status": "connected_negative_minimum_and_two_measured_positive_flanks"
+  }
+}
