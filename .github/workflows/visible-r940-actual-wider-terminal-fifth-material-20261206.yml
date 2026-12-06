@@ -1,0 +1,137 @@
+name: Actual wider terminal fifth material layer on the full four-stage parent
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261206-run-the-single-actual-wider-terminal-fifth-layer.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r940-actual-wider-terminal-fifth-material-astra-4fe8b2c7
+  cancel-in-progress: false
+jobs:
+  new-actual-terminal-pullback:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 40
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261206-actual-independent-fifth-layer-after-the-complete-wider-terminal-solved-model.json
+      EXPECTED_CONFIG: 3cdaab5e3b7394ebe04daaee357238e991c01af6
+      MOVIE_CONFIG: topics/visible-flex-new-mechanism/computations/registered-continuous-physical-spindle-after-the-first-two-middle-frames-pass-every-retained-ordered-ball-layout-20261206.json
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/
+            /topics/visible-flex-new-mechanism/computations/20261206-actual-independent-fifth-layer-after-the-complete-wider-terminal-solved-model.json
+            /topics/visible-flex-new-mechanism/computations/registered-continuous-physical-spindle-after-the-first-two-middle-frames-pass-every-retained-ordered-ball-layout-20261206.json
+      - name: Restore the complete physical parent and the original solved direction by byte pins
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import base64,hashlib,json,os,subprocess,time,zipfile
+          from pathlib import Path
+          repo=os.environ['GITHUB_REPOSITORY'];project=Path(os.environ['PROJECT'])
+          def gitsha(raw):return hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()
+          raw=Path(os.environ['CONFIG']).read_bytes();assert gitsha(raw)==os.environ['EXPECTED_CONFIG']
+          cfg=json.loads(raw);movie_path=Path(os.environ['MOVIE_CONFIG']);raw=movie_path.read_bytes()
+          if gitsha(raw)!=cfg['movie_config_git_blob']:
+              for attempt in range(6):
+                  res=subprocess.run(['gh','api','repos/'+repo+'/git/blobs/'+cfg['movie_config_git_blob']],capture_output=True)
+                  if res.returncode==0:
+                      raw=base64.b64decode(json.loads(res.stdout)['content']);break
+                  if attempt==5:raise RuntimeError('Frozen complete physical configuration retrieval failed')
+                  time.sleep(min(32,2**attempt))
+              assert gitsha(raw)==cfg['movie_config_git_blob'];movie_path.write_bytes(raw)
+          assert gitsha(raw)==cfg['movie_config_git_blob'];movie=json.loads(raw)
+          pins={movie['source_script']:movie['source_git_blob'],**movie['dependency_blobs'],
+                cfg['source_script']:cfg['source_git_blob'],**cfg['dependency_blobs']}
+          counts=dict(checkout_sources=0,retrieved_pinned_blobs=0,definition_members=0,model_members=0)
+          for name,expected in pins.items():
+              path=project/name;data=path.read_bytes() if path.exists() else b''
+              if gitsha(data)!=expected:
+                  for attempt in range(6):
+                      res=subprocess.run(['gh','api','repos/'+repo+'/git/blobs/'+expected],capture_output=True)
+                      if res.returncode==0:
+                          data=base64.b64decode(json.loads(res.stdout)['content']);break
+                      if attempt==5:raise RuntimeError('Pinned source retrieval failed: '+name)
+                      time.sleep(min(32,2**attempt))
+                  path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(data)
+                  counts['retrieved_pinned_blobs']+=1
+              else:counts['checkout_sources']+=1
+              assert gitsha(data)==expected,name
+              compile(data,name,'exec')
+          inp=Path(os.environ['RUNNER_TEMP'])/'actual-wider-terminal-input';inp.mkdir(exist_ok=True)
+          original=Path(os.environ['RUNNER_TEMP'])/'wider-terminal-original';original.mkdir(exist_ok=True)
+          actual_out=Path('actual-wider-terminal-fifth-material');actual_out.mkdir(exist_ok=True);manifest=[]
+          def archive(meta):
+              path=inp.parent/(str(meta['id'])+'-actual-material.zip')
+              for attempt in range(6):
+                  with path.open('wb') as stream:
+                      res=subprocess.run(['gh','api','repos/'+repo+'/actions/artifacts/'+str(meta['id'])+'/zip'],stdout=stream)
+                  if res.returncode==0:break
+                  if attempt==5:raise RuntimeError('Pinned artifact retrieval failed')
+                  time.sleep(min(32,2**attempt))
+              assert path.stat().st_size==meta['bytes']
+              with path.open('rb') as stream:assert hashlib.file_digest(stream,'sha256').hexdigest()==meta['sha256']
+              return path
+          def members(z):
+              result={}
+              for item in z.infolist():
+                  if not item.is_dir():result.setdefault(Path(item.filename).name,[]).append(item)
+              return result
+          def take(z,lookup,rec,folder,origin):
+              matches=lookup.get(rec['name'],[]);assert len(matches)==1,rec['name']
+              data=z.read(matches[0]);digest=hashlib.sha256(data).hexdigest()
+              assert ('bytes' not in rec or len(data)==rec['bytes']) and ('sha256' not in rec or digest==rec['sha256']),rec['name']
+              target=folder/rec.get('destination',rec['name']);target.write_bytes(data)
+              manifest.append(dict(name=target.name,bytes=len(data),sha256=digest,source_archive=origin))
+              return data
+          for meta in movie['restore']+cfg['additional_restore']:
+              path=archive(meta)
+              with zipfile.ZipFile(path) as z:
+                  lookup=members(z)
+                  for rec in meta['files']:
+                      take(z,lookup,rec,inp,meta['id']);counts['definition_members']+=1
+              path.unlink()
+          for key,folder in (('original_artifact',original),):
+              meta=cfg[key];path=archive(meta)
+              with zipfile.ZipFile(path) as z:
+                  lookup=members(z);report=json.loads(take(z,lookup,meta['summary'],folder,meta['id']))
+                  by_name={r['name']:r for r in report['files']}
+                  counts['model_members']+=1
+                  for name in meta['files']:
+                      take(z,lookup,by_name[name],folder,meta['id']);counts['model_members']+=1
+              path.unlink()
+          for folder in (actual_out,):
+              (folder/'restored-inputs.json').write_text(json.dumps(manifest,indent=2)+'\n')
+          print('WIDER_TERMINAL_ACTUAL_RESTORED',json.dumps(counts),flush=True)
+          PY
+      - name: Install the unchanged actual geometry runtime
+        run: |
+          python3 -m venv "$RUNNER_TEMP/actual-wider-terminal-runtime"
+          "$RUNNER_TEMP/actual-wider-terminal-runtime/bin/pip" install --only-binary=:all: numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1 python-flint==0.8.0
+      - name: Evaluate only genuinely new terminal points and keep both material bases separate
+        run: |
+          "$RUNNER_TEMP/actual-wider-terminal-runtime/bin/python" topics/visible-flex-new-mechanism/scripts/r940_apply_the_qualified_wider_terminal_layer_with_its_independent_basis_to_the_complete_four_stage_physical_parent.py --config "$CONFIG" --movie-config "$MOVIE_CONFIG" --input "$RUNNER_TEMP/actual-wider-terminal-input" --models "$RUNNER_TEMP/wider-terminal-original" --out actual-wider-terminal-fifth-material
+      - name: Retain every new physical field and the full actual decision
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: actual-wider-terminal-independent-fifth-material-layer
+          path: actual-wider-terminal-fifth-material/
+          if-no-files-found: error
+          retention-days: 30
