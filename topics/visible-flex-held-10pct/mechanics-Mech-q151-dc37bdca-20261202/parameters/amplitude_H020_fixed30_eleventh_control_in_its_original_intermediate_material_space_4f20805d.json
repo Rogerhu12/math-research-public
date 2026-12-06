@@ -1,0 +1,45 @@
+{
+  "controls": [
+    11
+  ],
+  "curve_plan": [
+    "parameters/H020_fixed30_preserved_fields_own_material_space_4f20805d.json",
+    "ed931c2fac8f2feb1037231764dd700bd42ba898f549c8a1ec639548d374d49b"
+  ],
+  "producer_manifest": {
+    "path": "results/runs/47614250459/extension-1-H020-30-same-source-fixed-curve-after-two-accepted-valley-neighbors/run.json",
+    "bytes": 72248,
+    "sha256": "b4474872ea9ffe3307c79cf3f7440ce33f7f87ca57357372995268bf74a01f06",
+    "ref": "a30c8719a65dfa5ef0b194258480911f4054a77b"
+  },
+  "archive": {
+    "run_id": 47614250459,
+    "job_id": 145971426584,
+    "source_commit": "460ebe63966488ed027fbacdf6db767be6af47b7",
+    "archive_id": 15982293890,
+    "archive_name": "q151-extension-47614250459-1-H020-30-same-source-fixed-curve-after-two-accepted-valley-neighbors",
+    "archive_bytes": 217708375,
+    "archive_sha256": "1a919a36aac824f9a56a459595d42d876b36b85db747358f8918abf0d5cd9355"
+  },
+  "case": "H020-30-same-source-fixed-curve-after-two-accepted-valley-neighbors",
+  "fine_responses": {
+    "11": "a2118fdc9d44078fef4fdc754b2de7a278b1132156f188b6c8a85a1ffc392cf5"
+  },
+  "accepted_fine_field": {
+    "member": "correction/20b65d7d0f932a3d1a168af8a5ec9bed62a39f0d7d0095adeaf1b6093ad8b2a6.npz",
+    "x_sha256": "20b65d7d0f932a3d1a168af8a5ec9bed62a39f0d7d0095adeaf1b6093ad8b2a6",
+    "g_sha256": "4c1355318361528d574164eaa4ca1dcd5b2979a43631e02922358cc17e88b5a9",
+    "sha256": "0e25586f40336dc1551b77cce9de3a095f5383bf18038fe0363681e80620747f",
+    "iteration": 13
+  },
+  "original_x": "715919acbca36a3640ed9fc3bd2cbdba180cc542035bf9088d9b4d7b8cf05e3a",
+  "original_full_gradient": {
+    "G3": "b33ccbcd0fdfbfd10be834c835f387fd6b79ea187f225ef68072c958e7d6705c",
+    "G5": "4047ac69a0bba042f4e19db61d11cd23f0976cdc8d40c1cfefb990c85a548c50"
+  },
+  "natural_reference": "f5bb2c17ca2ebbfe74537ec76cadedf75c86baa5a29f4935104dd84ca4642440",
+  "operators": {
+    "scripts/amplitude_H010_fixed30_two_actual_intermediate_material_fields_4f20805d.py": "5ebfa0539f586e26e304d596d4bda09506ec393bbcadda1705a66554293c2dc9",
+    "scripts/amplitude_H020_fixed30_from_preserved_fields_in_own_material_space_4f20805d.py": "a97d82e1c8a75a3dba0b1115f66c5f8710859c664bb67052a2a5174d8580c60f"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "H020-30-eleventh-control-intermediate-material-response",
+  "script": "amplitude_H020_fixed30_eleventh_control_in_its_original_intermediate_material_space_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H020_fixed30_eleventh_control_in_its_original_intermediate_material_space_4f20805d.json",
+    "--plan-sha",
+    "6f064637f9c01323d5e5163ee1935e161694da9abe2c4d83ff9f83297e144416",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "265"
+  ]
+}
