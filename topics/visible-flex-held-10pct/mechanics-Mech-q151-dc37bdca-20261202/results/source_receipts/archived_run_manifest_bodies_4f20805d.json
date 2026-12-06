@@ -8477,6 +8477,14 @@
       "producer_script": "read_H040_H080_actual_3009_intermediate_responses_on_30_degree_peak_fields_4f20805d.py"
     },
     {
+      "path": "results/runs/47664098992/extension-1-read-H020-60-actual-full-endpoint-at-intermediate-3009/run.json",
+      "bytes": 2063,
+      "sha256": "83b6252b089aa49b83d918f17e4f9c7d6220d7a524387cd179c3be1cce78da78",
+      "git_blob": "182b8fece3660334476368656a547a46d799df5f",
+      "source_commit": "d415fa635d9679257d1260c0db1a2b9f950889fe",
+      "producer_script": "read_H020_fixed60_actual_full_endpoint_at_3009_material_coordinates_4f20805d.py"
+    },
+    {
       "path": "results/runs/47664098992/extension-1-read-H060-three-full-amplitude-material-fields-and-source-cursors/run.json",
       "bytes": 2684,
       "sha256": "cf46c4382fd00ae7c632686896a1de316b86db4be2e7fd954d3708f3b4c96c6c",
