@@ -1,0 +1,45 @@
+{
+  "producer": [
+    "scripts/contact_H080_fixed_sync_return310_half_radius_from_signed_four_peak_windows_4f20805d.py",
+    "88a7a548bff2ef153940d1ec65086e211cb5380d78d7873e48cb992861be0f71"
+  ],
+  "producer_request": [
+    "parameters/contact_H080_fixed_sync_return310_half_radius_from_signed_four_peak_windows_4f20805d.json",
+    "47dfa46ea4aefb6d6fc0a4894b7b5e452afe8675cd120b5b8d733ce41ff5ca37"
+  ],
+  "old_result": [
+    "results/contact_H080_fixed_sync_return310_four_actual_peak_windows_and_face_response_4f20805d.json",
+    "09be632c870d5054076a06624ec7b103cbb54f69523ed8a765476b6cba46076f"
+  ],
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/contact_H080_fixed_sync_return310_half_radius_from_signed_four_peak_windows_4f20805d.json",
+      "--plan-sha256",
+      "47dfa46ea4aefb6d6fc0a4894b7b5e452afe8675cd120b5b8d733ce41ff5ca37",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--minutes",
+      "270",
+      "--tile-rings",
+      "4",
+      "--kernel-cache-mib",
+      "12000"
+    ],
+    "name": "contact-H080-return310-half-radius-after-recovering-the-four-measured-windows",
+    "script": "contact_H080_fixed_sync_return310_half_radius_from_signed_four_peak_windows_4f20805d.py"
+  },
+  "archive": {
+    "run_id": 47660587248,
+    "job_id": 146117128637,
+    "source_commit": "bf894037cf58adbc23fd1bc63273035df4fd2505",
+    "archive_id": 16001217240,
+    "archive_name": "q151-extension-47660587248-1-contact-H080-return310-half-radius-after-recovering-the-four-measured-windows",
+    "archive_bytes": 174389,
+    "archive_sha256": "3482e427e404188c705c8f66c78ff985bd5631768be79e4062ee54cd6fe7f05f"
+  }
+}
