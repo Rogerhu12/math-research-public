@@ -33,8 +33,8 @@ jobs:
           import hashlib
           from pathlib import Path
           pairs=[
-              ('topics/visible-flex-new-mechanism/scripts/r940_certify_all_phases_of_rigid_inner_and_fixed_outer_ball_pairs_with_two_quartic_charts.py','78a74b912812cfce67093fbefe8697d3671f2421'),
-              ('topics/visible-flex-new-mechanism/scripts/r940_verify_the_two_phase_charts_against_exact_direct_rotations_and_a_narrow_negative_gap.py','b74c1152e4ff73be4adc914c7a5c3a6dd0ee2e1b')]
+              ('topics/visible-flex-new-mechanism/scripts/r940_certify_all_phases_of_rigid_inner_and_fixed_outer_ball_pairs_with_two_quartic_charts.py','07af7ac73c1c702a1717caa1e9c08a878ed7c5f5'),
+              ('topics/visible-flex-new-mechanism/scripts/r940_verify_the_two_phase_charts_against_exact_direct_rotations_and_a_narrow_negative_gap.py','e5c4aa8d0a3d6f4f9c333be4d34c2ec19921adc3')]
           for name,want in pairs:
               data=Path(name).read_bytes()
               got=hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
@@ -58,3 +58,5 @@ jobs:
           retention-days: 30
 
 # Include the exact real squared-norm range at an input box crossing the rotation axis.
+
+# Multiply integer Bernstein numerators before division to preserve exact tangent zeros.
