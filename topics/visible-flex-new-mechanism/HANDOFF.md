@@ -8,7 +8,7 @@
 私库最近实际终端 pull 为 **2026-12-06 05:38:09 UTC / 46c2a55269e050a7b6afd6add272e1f3b360286c**；QUEUE本会话/2026-12-02进行中。
 
 公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714** 已读。私库04:52 QUEUE **a335682226ea297e2384f9d712f60d01e6a0d739**，本会话/2026-12-02进行中。每pull/NFF查两README，变只读diff即遵守/记SHA；不force。原QUEUE旧比例不覆盖题.1。
-**native47593144738/J145904009663** 每20min实际双库partial clone/pull/NFF重基推，trigger924424251e5e7780f9721d902035dc637f5575f9，wf638bde16、源8ae463c0/2470ecfe，**06:40 UTC前接替**。无电脑/attach，根§8小UTF8 API＋授权Actions。PAT未用/存。第12共享403始05:02:45，05:07:49探仍拒；05:28:07恢复，缓存全文补交，原科学未重触。
+**新native47613691552/J145968896822** 已实际完成双pull/规矩bootstrap后才退旧47593144738；每20min真实双partial clone/pull/NFF重基推。trigger **c909ad362db5bfc815e91c8a97c8f36a95c1eaea**，wf **d90f5670**，原源8ae463c0/2470ecfe未改，有限320min，**10:45 UTC前接替**。无电脑/attach；根§8小UTF8 API＋授权Actions，PAT未用/存。第12共享40305:02:45–05:28:07已恢复，缓存全文补交。
 H<10KB/open<30KB/MD<100KB，ownlog≤5行，数组工件。[此前完整状态](notes/2026-12-06-handoff-before-the-full-Enneper-disk-focal-strip-and-the-actual-curvature-layer-diagnosis.md)保原61场、旧面积根、全部历史链。三agent持续，global管GAPS。
 
 ## 真正完成标准
