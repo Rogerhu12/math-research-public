@@ -5,7 +5,6 @@ Source dbbb85f3b50d56dc34f5a656088782e8f5efcf36
 Config 9287975d7f86aefd9b557ab8dd21d47129dfcd1b
 The complete topic standard is not yet met.
 
-Endpoint-root repair after original run 47628358711 stopped on its first nonfinite box; zero original certified boxes.
-Source 85861fdbc46ce6249f6782ec2fce6fb4151e8146
-Config 0c2eea408d8525e0b86c9649573e880591ef6610
-Four actual original endpoint boxes are diagnosed, without repeating the old search or cover.
+Second run 47628763136 stopped before any probe or cover: equal non-dyadic Arb radii cannot prove <=. Compare their rational inputs exactly.
+Source eab134d8f93188b88bfc747ff91c229c1d7b4fe2
+Config 811dd1b8f721e841679a9f1539d0713e8e37e786
