@@ -1,0 +1,37 @@
+{
+  "source_git_blob": "18b87f52d435a0d8d74b0e4d8c906b75c4879e8a",
+  "input_dir": "output/prior",
+  "restore_id": 15967568677,
+  "restore_sha256": "1431a54d6f850357c592a3bc4f2493553ff3b397c7e337349187b51c9ab1a283",
+  "old_kernel": "e8fab1e4e0a97d78202638f2859f0c27f81f1574",
+  "donor_kernel": "fc73536e7ac767c05d87626118d7627f23050e01",
+  "b": [
+    3.78,
+    3.83,
+    3.87,
+    3.9
+  ],
+  "depths": [
+    0.3,
+    0.45,
+    0.6
+  ],
+  "shrink": 0.37,
+  "delta_deep": 0.065,
+  "returns": [
+    [
+      3.34,
+      0.16
+    ],
+    [
+      3.34,
+      0.42
+    ],
+    [
+      3.34,
+      0.8
+    ]
+  ],
+  "max_hard_D": 10.04,
+  "work_diameter": 9.992
+}
