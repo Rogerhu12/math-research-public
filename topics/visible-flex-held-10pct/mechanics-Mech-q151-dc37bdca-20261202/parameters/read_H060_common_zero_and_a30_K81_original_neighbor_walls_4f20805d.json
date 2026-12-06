@@ -1,0 +1,32 @@
+{
+  "H060_zero": {
+    "entry": [
+      "scripts/read_H060_common_zero_original_measured_field_4f20805d.py",
+      "2b5d1b8382b13daba4d3479771c605c828404bf19702e71d1cb391c8b30afe45"
+    ],
+    "registration": [
+      "parameters/read_H060_common_zero_original_measured_field_4f20805d.json",
+      "9f458319424ba23adee50b5d5491a3a62872fa8bfa77f5bd46d1a0432ad255d1"
+    ]
+  },
+  "a30_thicker": {
+    "entry": [
+      "scripts/read_a30_K81_two_measured_neighbor_walls_and_conditional_flanks_4f20805d.py",
+      "4e06e19fcd734d19948455c0034e515dc972356db8133c56007bfabae48e9d35"
+    ],
+    "registration": [
+      "parameters/read_a30_K81_actual_101_neighbor_wall_and_flanks_4f20805d.json",
+      "c5bc51e92268db315bf37d0e730c4f5690216ecde0e24e3d337fccddf89ea008"
+    ]
+  },
+  "a30_thinner": {
+    "entry": [
+      "scripts/read_a30_K81_two_measured_neighbor_walls_and_conditional_flanks_4f20805d.py",
+      "4e06e19fcd734d19948455c0034e515dc972356db8133c56007bfabae48e9d35"
+    ],
+    "registration": [
+      "parameters/read_a30_K81_actual_099_neighbor_wall_and_flanks_4f20805d.json",
+      "b09166d900dfdd190ee21d6d3773eb49d43340006289f630740a76bf36b31c42"
+    ]
+  }
+}

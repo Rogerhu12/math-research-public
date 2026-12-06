@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-common-zero-and-a30-K81-two-actual-neighbor-walls",
+  "script": "read_H060_common_zero_and_a30_K81_original_neighbor_walls_4f20805d.py",
+  "args": [
+    "--registration",
+    "parameters/read_H060_common_zero_and_a30_K81_original_neighbor_walls_4f20805d.json",
+    "--sha256",
+    "64bc9cfa3ad8379b8e038bc4cb06541fd42ff909d3db7f620e9b893dcec914fa",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
