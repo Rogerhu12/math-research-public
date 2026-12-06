@@ -1,0 +1,27 @@
+{
+  "source_git_blob": "c93988ddf2471e5050c345e5d1b7027f1d8f176c",
+  "first": "3f9ce0a24420ea8c50965828303bddbd7136cbe7",
+  "second": "0e20c4c3fc3207d0188f29197c2d6ecc0f539cce",
+  "third": "150723a092b9efb1c89a0c0a356331af51f591f5",
+  "width": 0.018,
+  "tau": 1.8639196667260056,
+  "aspect": 0.62,
+  "seam": 0.4230105482865555,
+  "amplitudes": [
+    0.05,
+    0.1,
+    0.2,
+    0.35,
+    0.55,
+    0.8
+  ],
+  "finite": "d21c65f1eef4f88de370758c907eda6130873f69",
+  "solver_cells": [
+    20,
+    15,
+    42
+  ],
+  "steps": 9,
+  "layer": "frozen-layer.npz",
+  "radius": 0.51036
+}
