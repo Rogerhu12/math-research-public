@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [A real fixed-metric annular continuation leaves the minimal surface at a full circular interface](results/R940-a-genuine-smooth-fixed-metric-bend-leaves-a-complete-negative-minimal-annulus-unchanged-and-departs-flat-at-its-inner-handle-rim.md). Smooth finite-amplitude characteristic data change the mean curvature in a true material sector, retain unit normal balls for small amplitudes, and preserve the complete original angular period.
+
 - [Two real three-piece placements pass all eight sampled signed comparisons](results/R940-deepening-and-narrowing-the-lower-roll-gives-the-first-three-piece-placements-with-positive-sampled-gaps-in-all-eight-orders.md). The deep shell changes the complete outer surface. Two connecting bands with one metric are still needed.
 - [A whole material circle with asymptotic directions determines the radial jets of an unknown metric](results/R940-one-asymptotic-direction-on-a-full-material-circle-fixes-every-radial-jet-of-an-unknown-metric-continuation.md). Analytic continuation from either fixed five-wave rim reproduces the minimal germ.
 
