@@ -1,0 +1,55 @@
+name: All one-sided cap rim frames versus a single physical placement
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/run-entire-polyhedral-cap-rim-placement-20261206.txt']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual-cap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_every_upper_material_rim_subedge_and_fit_one_rigid_placement_to_the_full_hard_receiver.py
+      - name: Check rules and restore exactly the three existing fields
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = 54ea7190110fd3437ef032ea4d51363d401ac264
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_restore_every_upper_material_rim_subedge_and_fit_one_rigid_placement_to_the_full_hard_receiver.py)" = a01af26164d24e39f6f6d0f454f309b072919024
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16011631217/zip" > "$RUNNER_TEMP/cap.zip"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16011193323/zip" > "$RUNNER_TEMP/feet.zip"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16011001149/zip" > "$RUNNER_TEMP/coframe.zip"
+          echo "6b41ee8a40fb0b424e7437cab6ab988456d8ffd5a83ee653a0d1f4a0c4c5f3b9  $RUNNER_TEMP/cap.zip" | sha256sum -c -
+          echo "ab8eca674647861e1eba5e100b0598dac30532304b409dc72adc43a53517e0e1  $RUNNER_TEMP/feet.zip" | sha256sum -c -
+          echo "0847c4a1b7fe94d2a9885adf2e42c8c01653fca2b3cb54cc86b11057e5dfc734  $RUNNER_TEMP/coframe.zip" | sha256sum -c -
+          unzip -qo "$RUNNER_TEMP/cap.zip" -d cap
+          unzip -jq "$RUNNER_TEMP/feet.zip" '*entire-initial-cap-normal-foot-map-and-terminal-rays.npz' -d "$RUNNER_TEMP"
+          unzip -jq "$RUNNER_TEMP/coframe.zip" '*coframe-2-384.npz' -d "$RUNNER_TEMP"
+      - name: Read true upper traces and optimize one rigid placement per complete cap
+        run: |
+          python3 -m venv "$RUNNER_TEMP/reg-venv"
+          "$RUNNER_TEMP/reg-venv/bin/pip" install --only-binary=:all: numpy==2.5.5 scipy==1.18.1
+          "$RUNNER_TEMP/reg-venv/bin/python" topics/visible-flex-new-mechanism/scripts/r940_restore_every_upper_material_rim_subedge_and_fit_one_rigid_placement_to_the_full_hard_receiver.py --cap cap --feet "$RUNNER_TEMP/entire-initial-cap-normal-foot-map-and-terminal-rays.npz" --coframe "$RUNNER_TEMP/coframe-2-384.npz" --out fields
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: complete-upper-cap-material-rim-frames-and-common-poses
+          path: fields/
+          if-no-files-found: error
+          retention-days: 45
