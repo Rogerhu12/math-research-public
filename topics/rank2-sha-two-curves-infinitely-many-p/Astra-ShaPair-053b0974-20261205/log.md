@@ -313,3 +313,6 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 
 
 2026-12-06 21:52:03 UTC — 21:48 native恢复，两个partial/sparse检出完好且clean；21:49:58分别确认actual pull公库672ea54057dd90486ebc40ce8414d6c2d0c15d09、私库3d1fb6e23044ae60040dc819b46eff6ec451ad83成功。公根/题面/私根三个blob全未变，私QUEUE改动仅别题会话名。API已交的third/来源/R143补篇全部进入native检出；R143补篇30a17e94/#85 7465543623。root已native独跑负aux与正study共同标记两witness，终稿符号和完整原source还在审，未提前宣称结论。
+
+
+2026-12-06 21:56:25 UTC — R144最终cad788d8经root/global全文核，根修正文中P_ar记号及display分隔。两人native独跑468c6db5，Q15641与p51093433的106关系、实际P/T、prime/CM/twist均通过。新增原𝒟逐项写出U_ar、χ、b_v、j与全部shift；先共轭Π、两frame、i=37标和Gaussian分母，再用R364虚矩零，得到精确M=4c_p jMiller。c_p仍未证非零。两库native同步记录已推d38bedc5，public最新actual rebase读b105fc4b、private3d1fb6e2，三个规则blob未变。

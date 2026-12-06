@@ -109,3 +109,6 @@ R142 第二补篇把first effective singular cofactor校准到fixed mixed theta 
 
 
 R143补篇已构造真实negative辅助族，使两原signed j读数同零、两个原reference旋转log同非零，且两old半迹分别相等而非零。故参考质量或任一half trace非零不够；待证的是带原Legendre差的读数在其他有效辅助族中非零，仍须对无穷不同p实现。
+
+
+R144已以两个实际见证和完整dyadic/odd-ray条件把同一(p*,106p*)带到positive study与negative auxiliary，保原U和每个j标签，得到全深M=4c_p jM_[i]S。这个Miller读数的单位性属于已有几何供给；当前必须证明原加法M在这族或其他有效族的非零，不能把右侧c_p删掉。通过Hilbert/log恢复U的principal单位不恢复原U的Teichmüller残余权，后者也须保留。
