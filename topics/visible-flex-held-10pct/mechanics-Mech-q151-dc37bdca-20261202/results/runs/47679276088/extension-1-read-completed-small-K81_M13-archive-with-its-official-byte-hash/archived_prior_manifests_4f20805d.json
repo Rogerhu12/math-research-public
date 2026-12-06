@@ -1,0 +1,8 @@
+{
+  "source_commit": "d0fe8b1c51713ae661a991c7b583ba2e7613a505",
+  "retained_current_manifest": "results/runs/47679276088/extension-1-read-completed-small-K81_M13-archive-with-its-official-byte-hash/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199892027,
+  "registry_sha256": "5dc37030f275e6425f8c1e809ce7ceca5f4e97b57c2652c50b0ec54bad501867"
+}
