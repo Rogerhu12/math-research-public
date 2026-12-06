@@ -88,7 +88,14 @@ class Cloud:
             gap=max(d['gap'] for d in current)
             upper=min(upper,K*(1+max(0.,gap+roundoff_allowance)/self.delta**2))
             records.append(dict(K=K,largest_gap=gap,lower=lower,upper=upper,signs=current))
-            if gap<=roundoff_allowance or lower<=K*(1+2e-14):
+            if gap<=roundoff_allowance:
+                if 0<lower<K*(1-2e-10) and len(records)==1:
+                    # The supplied first trial can already exceed every pair.
+                    # Restart from a witnessed positive lower endpoint.
+                    K=lower
+                    continue
+                break
+            if lower<=K*(1+2e-14):
                 break
             K=lower
         return dict(lower=float(lower),upper=float(upper),witness=witness,coordinates=len(self.P),
