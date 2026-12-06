@@ -1,0 +1,36 @@
+{
+  "r": 0.984,
+  "spatial_bin": 0.0175,
+  "static_layers": [
+    0,
+    2,
+    5,
+    8,
+    12,
+    19,
+    25,
+    33,
+    41,
+    45,
+    52,
+    59
+  ],
+  "static_step": 2,
+  "edges": [
+    [
+      1,
+      0.46
+    ],
+    [
+      3,
+      0.95
+    ],
+    [
+      11,
+      1.54
+    ]
+  ],
+  "working_coordinate_allowance": 1e-8,
+  "weight_scale": 1073741824,
+  "dual_steps": 125
+}
