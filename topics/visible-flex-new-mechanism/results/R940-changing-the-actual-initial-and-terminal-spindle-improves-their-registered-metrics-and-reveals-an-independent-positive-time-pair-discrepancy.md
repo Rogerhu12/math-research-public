@@ -1,0 +1,26 @@
+# Changing the initial and terminal physical spindle in the same motion
+
+Run 47655578561 (job 146101093940, 33.803715173 seconds through acceptance) changed **both physical endpoint images** of the complete spindle with the revised middle shoulder. The common reference used to measure the new candidate was the metric induced by its changed initial embedding. A separate diagnostic lets the common metric range over all positive definite forms at a given fixed material point.
+
+The candidate model contained 75 compact initial fields, 24 terminal fields and 29,750 constraints. It used the full variation of the generalized eigenvalues, including the term from the changing initial metric. The full step increased a middle-frame material error beyond its chosen window. The accepted amplitude .62 gave a measured nonzero normal displacement of the initial image of (4.69469\times10^{-5}). The source coefficients for the initial and terminal maps are independent. Every initial support is strictly inside the sphere of radius 1.780275 and the waist and both closed hard pieces retain their original coordinates. The measured maximum absolute initial principal curvature on the retained 76,365-point field was 2.8037428468 before and after this change. This finite comparison does not certify continuous focal reach.
+
+| Same retained physical and material quantities | Before | After |
+|---|---:|---:|
+| Terminal relative metric peak, 3,519-point material table | .6123697640 | .6116259410 |
+| Terminal relative metric peak, 6,208-point material table | .6123358537 | .6123321407 |
+| Terminal peak on new 817-point / 1,416-point quadratures | .6135640 / .6664904 | .6128278 / .6657514 |
+| Penultimate peak on the same quadratures | .6935696 / .7627007 | .6928307 / .7627016 |
+| Initial ordered inverse radii, both orientations | 2.73139849 / 2.80370913 | 2.73139849 / 2.80370913 |
+| Terminal ordered inverse radii, both orientations | 3.35342778 / 3.21648476 | 3.35342778 / 3.21648476 |
+
+The largest absolute measured terminal bare curvature remained 3.36169845. Its extreme signed penetrations remained approximately (8.6522\times10^{-5}) and (2.7864\times10^{-5}) at radius .356055. The latest two terminal material tables included their two independent area rules. All twenty tabulated time/layout comparisons used the new initial metric at the same material labels.
+
+## A positive-time discrepancy that survives changing the initial metric
+
+If ((1-\epsilon)g\preceq A,B\preceq(1+\epsilon)g) at one material point, every relative squared length between (A) and (B) is at most ((1+\epsilon)/(1-\epsilon)). With (k=\max\{\lambda_{\max}(A^{-1}B),\lambda_{\max}(B^{-1}A)\}), this requires (ε\ge(k-1)/(k+1)). The two original material maps remain part of the hypothesis.
+
+All 36 positive-or-initial time pairs on both complete new quadratures were evaluated. The largest numerical lower bound was **.5028156362403365**, both before and after the endpoint change. The controlling pair is (t=.8202819176051764) and (t=1) at new quadrature zero, point 669, with material coordinates approximately (x=.91135732827,u=3.57064698732). Its two positive-time tensors carry this discrepancy regardless of the choice of reference tensor there. The arithmetic mean of the nine actual induced tensors defines one positive tensor field over the whole material domain. Optimizing a single additional constant scale over the two finite quadratures gave maximum relative error .5670509090 before and .5670349183 after. Neither measurement includes an interval enclosure of the input jets. A different material registration or a different positive-time physical pair can change this obstruction.
+
+The nine-time data come from run 47654832988, job 146098744560. Two new full-domain product rules supplied 20,097 true registered surface two-jets. Four old material tables matched their initial reference Gram matrices exactly. At 64 audit points the absolute component errors scaled by (1+|W|) were at most (1.196\times10^{-12}). After the forty-source middle revision only the two affected middle quadratures were recomputed for this experiment. The complete physical terminal and registered material layers kept their original order.
+
+The [joint physical source](../scripts/r940_change_the_actual_initial_and_terminal_spindle_simultaneously_on_nine_common_material_meshes_with_one_new_induced_reference.py) has blob `4de8cad985ea90c7516d40bdb93f0cb0d6a50883`, with [registered inputs](../computations/registered-simultaneous-initial-and-terminal-spatial-changes-with-the-current-middle-shoulder-and-nine-paired-material-times-20261206.json). The [paired source](../scripts/r940_join_the_actual_initial_spindle_and_all_eight_registered_immersions_on_common_material_quadratures_before_varying_the_reference.py) has blob `c824cc3b7cb580890a93d126e2ca08507c861494`. The nine-time intermediate artifact is 15990296456, 6,003,607 bytes, SHA-256 `a624ba7ce499c1be4501814ee5976cf249ea226d1752714b80964bd70b9eda69`. The joint endpoint artifact is 15990525648, 39,385,314 bytes, SHA-256 `a46bb7aadd81ddb843220ea643d574cee49019a1cea76ca5cb6bc01460a93ca2`. The two compact physical coefficient files and the new initial reference fields are saved separately.
