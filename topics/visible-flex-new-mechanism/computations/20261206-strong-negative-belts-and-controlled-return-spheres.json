@@ -1,0 +1,27 @@
+{
+  "belt_source": "topics/visible-flex-new-mechanism/scripts/r940_transport_two_opposed_stadium_axes_through_an_entire_isometric_constant_negative_curvature_belt_in_all_phases.py",
+  "cap_source": "topics/visible-flex-new-mechanism/scripts/r940_close_the_existing_constant_negative_curvature_belts_with_a_smooth_transverse_cylindrical_cap_and_a_controlled_radial_return.py",
+  "negative_curvature_roots": [
+    0.18,
+    0.2
+  ],
+  "width": 0.3,
+  "transition_length": 0.04,
+  "tail_height": 0.06,
+  "extension_bound": 0.46,
+  "cap_radius": 3.72,
+  "offset_radius": 0.996,
+  "normal_radius": 0.95,
+  "phases": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    0.95
+  ],
+  "coarse_angular": 1024,
+  "fine_angular": 2048,
+  "coarse_steps": 384,
+  "fine_steps": 768,
+  "scope": "True new constant negative curvatures, same material waist, stronger fixed initial-metric candidates; one entire controlled return and both actual convex caps. Common metric on the closed caps is still a missing equation."
+}
