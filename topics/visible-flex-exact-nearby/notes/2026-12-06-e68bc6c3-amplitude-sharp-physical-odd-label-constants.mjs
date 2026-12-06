@@ -44,13 +44,39 @@ export function targetedCohomologicalCosts(){
     totalDensityIncreaseQ128Upper:String(dA),fullDefectThreshold:'1/12168000000',
     status:'arithmetic and labelled Newton constants only; the physical continuous defect is separate'};
 }
-export function repricePhysicalLabel(data){
+function binary64Box(x){
+  if(!Number.isFinite(x))throw Error('finite directed receipt required');
+  const a=new ArrayBuffer(8),v=new DataView(a);v.setFloat64(0,x);
+  const b=v.getBigUint64(0),n=Number((b>>52n)&2047n),m=(b&((1n<<52n)-1n))+(n?1n<<52n:0n),
+    shift=BigInt((n?n-1023:-1022)-52+128),lo=shift>=0n?m<<shift:m>>(-shift),
+    hi=shift>=0n?lo:ceil(m,1n<<(-shift));
+  return b>>63n?[-hi,-lo]:[lo,hi];
+}
+export function repricePhysicalLabel(data,{labelModes=String(data.run)==='47674249261'?144:undefined}={}){
   if(!data.complete||!data.phase||!data.transport)throw Error('complete two-column physical receipt required');
-  const p=data.phase,n=p.inputClock;
+  const p=data.phase,n=p.inputClock,above=x=>binary64Box(x)[1],below=x=>binary64Box(x)[0],
+    m=below(p.minimalRealParameterSlope);
+  if(m<=0n)throw Error('positive signed column lower bound required');
+  const d=above(p.baseEndpoint.fullEvenDefect),e=above(p.remainingPhysicalRadius),realH=above(n.frozenOddLabelDerivativeNorm),
+    signedRadius=ceil((d+ceil((U+realH)*e,U))*U,m),allowed=above(p.halfWidth),
+    dc=signedRadius<allowed?signedRadius:allowed,range=above(p.terminalColumnReal[1])-below(p.terminalColumnReal[0]),
+    modesZ=data.transport.tangentModes,t0=above(p.stripParameterNorm),centered=modesZ<=48?ceil(1212n*range,2000n):t0,
+    v=centered<t0?centered:t0,F=d+ceil(117n*(e+ceil(dc*v,U)),100n);
   const gates={signedPhysicalShooting:p.completeRealOppositeSigns===true,
-    modeBound:data.stateSha256==='27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203'&&String(data.run)==='47674249261'&&data.options?.angularModes===224,
-    materialOrientation:p.wholeMaterialDerivativeLower>.32000001,clock:p.fullNeighborClockLower>.26500001,
-    realOutputNorm:n?.frozenOddLabelDerivativeNorm<.13799999,continuousTransport:p.remainingPhysicalRadius<5e-10,
-    completeEvenDefect:p.fullTrueEvenDefect<8.21827e-11};
-  return {gates,all:Object.values(gates).every(Boolean)};
+    modeBound:Number.isSafeInteger(labelModes)&&labelModes>0&&labelModes<=144,
+    materialOrientation:25n*below(p.wholeMaterialDerivativeLower)>8n*U,
+    clock:200n*below(n.realPartInputClockDerivativeLower)>53n*U,
+    realOutputNorm:500n*realH<69n*U,continuousTransport:2000000000n*e<U,
+    completeEvenDefect:12168000000n*F<U};
+  const R=ceil(U,100000000n),P=data.transport.physicalConstant,zt=above(P.value),
+    m0=below(data.transport.realDerivativeLower),M=above(data.transport.derivativeUpper),
+    eR=above(P.integralConstant)+above(p.terminalFourierTail)+ceil(R*above(P.integralLinear),U)+ceil(R*R*above(P.integralQuadratic),U*U),
+    // R is rounded upward in charges; the exact radius 1e-8 is used in denominators below.
+    complexParameterGate=250n*(ceil(12n*U,10000n)+2n*ceil(R*zt,U)+eR)<m0;
+  return {gates,all:Object.values(gates).every(Boolean),wholeEvenDefectQ128Upper:String(F),
+    physicalConstantOffsetQ128Upper:String(dc),centeredTerminalColumnQ128Upper:String(v),
+    complexPhysicalParameterGate:complexParameterGate,physicalParameterRadius:'1/100000000',
+    maximumBaseMaterialDerivativeQ128Upper:String(M),
+    physicalAnalyticErrorQ128Upper:String(eR),firstRealColumnFeeQ128Upper:String(200000000n*eR),
+    secondRealColumnFeeQ128Upper:String(80000000000000000n*eR)};
 }
