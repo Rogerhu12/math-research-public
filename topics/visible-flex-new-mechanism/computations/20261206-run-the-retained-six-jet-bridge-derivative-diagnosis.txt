@@ -1,0 +1,4 @@
+Unique component diagnosis of the failed analytic derivative in run 47608037655.
+Use its one retained 276363-byte field artifact; do not replay the minimal primitive or solve the eliminated pose.
+Source 17bde5aaeea615c670f383b35d091ee4425a785c
+Configuration 7b2d99dba61417c0881ee3bf64a3f94713c791f4
