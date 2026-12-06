@@ -1,0 +1,26 @@
+{
+  "runtime": "V8",
+  "bulk": {
+    "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+    "innerMidpoints": 4480,
+    "areaCells": 1400,
+    "wAtOuterJoin": [
+      1.3910416246852007,
+      1.3981544081404242
+    ],
+    "densityLower": 0.08539938993002279,
+    "wSquaredIntegralLower": 6.009825135030075,
+    "weightedWSquaredIntegralLower": 3.453075607552429,
+    "perTwoPiBulkAreaLower": 0.2948905502672202,
+    "perTwoPiNormalizedBulkLower": 0.5896277445528453
+  },
+  "transfer": {
+    "realLogPerNorm": 13.620854187931792,
+    "radialLogPerNorm": 9354.13837062246,
+    "angularLogPerNorm": 4109.662258369332,
+    "southCutoffCostPerTwoPi": 0.0002089534118525952,
+    "northCutoffCostPerTwoPi": 0.00005863911023831282,
+    "bothIncludingFactor": 0.0005351850441818161,
+    "normalizedBulkPerTwoPiOnBall": 0.5895527557750064
+  }
+}
