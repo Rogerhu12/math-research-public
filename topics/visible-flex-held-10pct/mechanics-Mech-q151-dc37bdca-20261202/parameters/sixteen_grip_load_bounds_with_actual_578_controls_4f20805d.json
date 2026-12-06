@@ -1,0 +1,61 @@
+{
+  "schema": "sixteen_grip_load_bounds_with_actual_578_controls_4f20805d",
+  "previous_total": 572,
+  "measured_total": 578,
+  "histories": [
+    {
+      "key": "H040_fixed_free",
+      "case": "0.4/fixed/free_yaw"
+    },
+    {
+      "key": "H040_soft_sync",
+      "case": "0.4/compliant/synchronous"
+    },
+    {
+      "key": "H020_fixed_free",
+      "case": "0.2/fixed/free_yaw"
+    },
+    {
+      "key": "H020_soft_free",
+      "case": "0.2/compliant/free_yaw"
+    }
+  ],
+  "sources": {
+    "prior": {
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_572_controls_4f20805d.json",
+      "ref": "05da45e75377794aea8a9266ebd4cbfdd070b278",
+      "bytes": 27170,
+      "sha256": "332e960443984438b20030d028dc5d4ef94b6b6c578b51b0334defe0d6793029"
+    },
+    "H040_fixed_free": {
+      "path": "results/runs/47679276088/extension-1-read-H040-fixed-free-269-and-soft-sync-274-actual-held-controls/output/fixed_free/H040_fixed_free_signed_path.json",
+      "ref": "6008c9dcb06b8ccfd92b49cfd185c68f2dd03e57",
+      "bytes": 13008,
+      "sha256": "9398ad80567fbf64a5a582cfb5c8007b2a5e22958529f569124f97ab331f2628"
+    },
+    "H040_soft_sync": {
+      "path": "results/runs/47679276088/extension-1-read-H040-fixed-free-269-and-soft-sync-274-actual-held-controls/output/soft_sync/H040_soft_sync_signed_path.json",
+      "ref": "6008c9dcb06b8ccfd92b49cfd185c68f2dd03e57",
+      "bytes": 17673,
+      "sha256": "f3c20f232212f005cb6480a43abc294ed3e9910962813b96af6123d126a997dc"
+    },
+    "H020_fixed_free": {
+      "path": "results/runs/47679276088/extension-1-read-H020-two-free-yaw-271-actual-grip-paths-and-stops/output/H020_fixed_free_signed_path.json",
+      "ref": "9ee47d7bbc3c62dc84430812f8a7f251a020c313",
+      "bytes": 11923,
+      "sha256": "88706be6aba1cb54cdcf20d99767bd680aaa175ebac92125d05a36dec243a78b"
+    },
+    "H020_soft_free": {
+      "path": "results/runs/47679276088/extension-1-read-H020-two-free-yaw-271-actual-grip-paths-and-stops/output/H020_soft_free_signed_path.json",
+      "ref": "9ee47d7bbc3c62dc84430812f8a7f251a020c313",
+      "bytes": 10940,
+      "sha256": "b4a8f12df3cb828ced2e5ee3ada045121cdffaa5a5aaab474bdbde3e845760a3"
+    },
+    "formal": {
+      "path": "results/source_receipts/contact_H020_H040_four_actual_269_271_274_held_path_extensions_4f20805d.json",
+      "ref": "64a05e5a6dc3ac6fa71ecb6a822a6700d7b8aac9",
+      "bytes": 23073,
+      "sha256": "c1d46fc42f88e0dad8b517946f267b5fe88967c77d2be741f598c24693b23eb2"
+    }
+  }
+}
