@@ -201,3 +201,6 @@ R108的[实际Brandt证书](results/R108-supplement-the-primitive-gaussian-brand
 
 
 [R113固定quartic真角表](results/R113-a-fixed-quartic-character-table-for-the-generalized-jacobian.md)把同一个Z_Q精确写成C∏x^{χ_Q(F(x/c))}，F的四根已在Qi，C固定；所有碰撞leading常数和总质量N−Q−3已付。此几何表与原H_Q共享F_Q×标签，仍须证明相同乘法一阶矩，尚未把quartic表置入原Brandt模块。
+
+
+[R114固定marked Hecke互反](results/R114-a-fixed-marked-hecke-correspondence-for-the-original-miller-value.md)在原Π的特征零模商及一个固定扩域的全split Q子列，构造两真实principal divisors，dlog与sigma互反给c^N v_Q(x)/v_Q(x0) modQ=Z_Q；保持ES逐cycle的1,Q重数。原Hamilton逐角标签尚未恢复；固定old-torsion广义Jacobian不能经非零elliptic map映到非挠Miller extension。

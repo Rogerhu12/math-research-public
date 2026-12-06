@@ -34,16 +34,16 @@ R1–R110的详细接口归档至[最近交接](notes/handoff-interfaces-through
 
 [原137固定广义Jacobian候选](notes/the-original-137-angular-product-and-a-fixed-generalized-jacobian.md)用两明确有理点、固定Γ=1073+840i和原142维Brandt表，286个Q的完整F_Q×等式通过；其中χ137(Q)=+时B_im^4=Z_Q^ξ。全Q恒等仍未证明，Hecke唯一线只能在实际几何值已进入同一整模块后使用，不能由Fitting包含或有限样本补足。
 
-继续证明同一原角乘积与该固定几何点的全Q比较；[R112](results/R112-auxiliary-primes-detecting-the-fixed-generalized-jacobian-point.md)已完整付无条件几何Kummer：每大p有正密plus辅助Q使Z_Q非p次幂；若待证plus等式成立，则同一137几乎所有Sha[p∞]=0。有限例外仍需处理。[R113](results/R113-a-fixed-quartic-character-table-for-the-generalized-jacobian.md)已将Z_Q改为同一F_Q×上的固定split quartic角表及固定常数，继续同一一阶矩的真正比较。R109–111的实际C表同时保留，但fullwide坏核尚未给共同小minor额外局部收益。只把完整已发证明列入results，数证留notes；主目标未完成。
+继续证明同一原角乘积与该固定几何点的全Q比较；[R112](results/R112-auxiliary-primes-detecting-the-fixed-generalized-jacobian-point.md)已完整付无条件几何Kummer：每大p有正密plus辅助Q使Z_Q非p次幂；若待证plus等式成立，则同一137几乎所有Sha[p∞]=0。有限例外仍需处理。[R113](results/R113-a-fixed-quartic-character-table-for-the-generalized-jacobian.md)已将Z_Q改为同一F_Q×上的固定split quartic角表及固定常数，[R114](results/R114-a-fixed-marked-hecke-correspondence-for-the-original-miller-value.md)给原Π模商的真实marked Hecke主除子及互反值Z_Q，仍欠其逐Q方向与原Hamilton角权的比较。继续同一一阶矩的真正比较。R109–111的实际C表同时保留，但fullwide坏核尚未给共同小minor额外局部收益。只把完整已发证明列入results，数证留notes；主目标未完成。
 
 ## 实际同步与规则
 
-03:34恢复后已重建部分克隆，随后完整结果逐条native push。14:03终端恢复但旧scratch丢失，重建partial/sparse公库后最后确认public actual pull为2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private为2026-12-06 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。根与题面规则未变；13:53 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端04:41至14:03失联时仅按根8/17用API小文本续交，API读不记为actual pull；现公库已与这些远端提交衔接，改回native git。私库首次重建index-pack失败，depth1 partial重试已成功并actual pull，私根规则仍同blob。#85 已于06:27:18 UTC以comment7452988062补交先前五项；R103以comment7453019126、7453221850附号；R104以comment7453260109（06:51:02 UTC）附两项提交号；实际半周期于07:03:05 UTC以comment7453399011附ab75cc63。R104–106及R107续交均已协调；#85 comment7456279262补交R108/R109；最新comment7458616018附R108续项至R112提交号及待证Miller等式，旧回执见归档。
+03:34恢复后已重建部分克隆，随后完整结果逐条native push。14:03终端恢复但旧scratch丢失，重建partial/sparse公库后最后确认public actual pull为2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private为2026-12-06 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。根与题面规则未变；13:53 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端04:41至14:03失联时仅按根8/17用API小文本续交，API读不记为actual pull；公库已衔接远端提交，R113用native commit/pull/rebase/push完成；14:15终端再断，API小文本续交。私库首次重建index-pack失败，depth1 partial重试已成功并actual pull，私根规则仍同blob。#85 已于06:27:18 UTC以comment7452988062补交先前五项；R103以comment7453019126、7453221850附号；R104以comment7453260109（06:51:02 UTC）附两项提交号；实际半周期于07:03:05 UTC以comment7453399011附ab75cc63。R104–106及R107续交均已协调；#85 comment7456279262补交R108/R109；最新comment7458616018附R108续项至R112提交号及待证Miller等式，旧回执见归档。
 
-- public_read_commit: 10a87a3aa841e09b1c8021a57e1ff2644a519b80
+- public_read_commit: fe2c239799ff8c8451b8f34ec2166634a6a4bb29
 - private_read_commit: 6338b25805ef59625f384caeb42757d6953c1f03
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-05:02–05:22及06:12起API主配额403，分别05:24、06:25恢复；07:03再403后07:24恢复；08:10再403后08:25恢复；终端08:02及08:06两库pull尝试启动前502；09:44、11:05及13:13两库重试返回409 environment_offline；13:53两库重试启动前os error 2，均无actual pull。临时状态重置后已从remote重读本会metadata，已发证明无丢失，待交小稿续交。每小时actual pull继续按恢复情况重试；每次pull核差异，非快进立刻pull/rebase再推，不force。令牌只用临时命令环境；单MD<100KB、HANDOFF<10KB。协调记录见[notes](notes/coordination-backlog-20261205-1902.md)。
+05:02–05:22及06:12起API主配额403，分别05:24、06:25恢复；07:03再403后07:24恢复；08:10再403后08:25恢复；终端08:02及08:06两库pull尝试启动前502；09:44、11:05及13:13两库重试返回409 environment_offline；13:53两库重试启动前os error 2，均无actual pull。临时状态重置后已从remote重读本会metadata，已发证明无丢失，待交小稿续交。14:15终端尝试transport disconnected/recovery timed out；每小时actual pull继续按恢复情况重试；每次pull核差异，非快进立刻pull/rebase再推，不force。令牌只用临时命令环境；单MD<100KB、HANDOFF<10KB。协调记录见[notes](notes/coordination-backlog-20261205-1902.md)。
