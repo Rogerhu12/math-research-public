@@ -1,0 +1,37 @@
+name: Larger exact strong cap and embedding
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-larger-amplitude/computations/larger_strong_cap_enclosure.js'
+      - '.github/workflows/visible-larger-6b811939-strong-cap.yml'
+permissions:
+  contents: read
+jobs:
+  certify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Complete intrinsic and whole-cap embedding enclosures
+        working-directory: topics/visible-flex-larger-amplitude
+        run: |
+          set -euo pipefail
+          mkdir -p runtime
+          node --version | tee runtime/version.log
+          node computations/larger_strong_cap_enclosure.js 50000 | tee runtime/cap.log
+          node computations/larger_strong_cap_enclosure.js embedded | tee runtime/embedding.log
+          sha256sum computations/larger_strong_cap_enclosure.js runtime/*.log > runtime/hashes.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: larger-strong-embedded-cap
+          path: topics/visible-flex-larger-amplitude/runtime/
+          retention-days: 30
+          if-no-files-found: error
