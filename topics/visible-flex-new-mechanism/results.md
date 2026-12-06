@@ -1,5 +1,9 @@
 # results：最近结论与完整历史索引
 
+- [An accepted actual independent fifth material layer lowers the terminal error and exposes a genuinely new curvature hotspot.](results/R940-an-actual-independent-fifth-material-layer-lowers-the-terminal-error-and-exposes-a-new-curvature-hotspot.md)
+- [Tangent material chords bound every finite pose of the actual nearly flat annular collar.](results/R940-tangent-material-chords-bound-every-finite-tilt-of-a-nearly-flat-annular-collar.md)
+- [Every simple essential minimal-annulus boundary has unavoidable asymptotic directions; a three-harmonic taper and an old-donor continuation do not evade them.](results/R940-every-simple-essential-boundary-of-a-nonaxisymmetric-radial-minimal-annulus-meets-asymptotic-directions.md)
+- [Confined comparison geodesics certify complete unit normal strips on two explicit nonaxisymmetric radial minimal annuli.](results/R940-near-pair-normal-ball-certificates-on-one-sided-radial-minimal-annuli-only-use-curvature-up-to-the-actual-outer-cut.md)
 - [The genuinely new wider terminal material model passes the complete original gate; actual pullback is next.](results/R940-the-new-wider-terminal-material-model-passes-its-complete-original-numerical-gate.md)
 - [Any positive physical radius pays the two-mode spectral cost; the monotone tail length bound is sharp, including equality.](results/R940-two-angular-resonances-force-a-physical-radius-cost-and-the-sharp-monotone-tail-length-budget.md)
 - [Every adjacent angular pair has an explicit quadratic relative tilt and an automatically vanishing endpoint first-harmonic flux.](results/R940-adjacent-angular-modes-have-an-explicit-quadratic-relative-tilt-and-zero-first-harmonic-endpoint-flux.md)
