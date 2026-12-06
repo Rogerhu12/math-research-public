@@ -131,3 +131,5 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 2026-12-06 07:49:50 UTC — R105完整正补项lower8登记：原Hecke全角色统一L(1)下界、CM torsion实际Galois norm、middle Fourier minor exactπ阶、Cauchy–Binet均完整支付。它决定现有完成Gram不可能仅靠上界改善赢1；继续真实去补项/短行非退化和共同多p对象，没有停止研究或改变目标。
 
 2026-12-06 07:55:41 UTC — 完整strict Hasse最低nontrivial-line trace范围记入notes：全部j<p²、n≥q端double carry、Honda invariant coordinate、固定r的(r+4)(r+1)源系数上界均付；未把它扩大为整族高层上界。继续真实去补项与多p原对象。
+
+2026-12-06 07:59:49 UTC — R106原single convolution完整登记：有限independent wild差分与tame五值调整保两曲所有Fourier非零，去完整positive correction、共同Radon高度12及同列bad modp²保留。附实际norm baseline (p−1)^s/bad p^{4s/(p−1)}；原8障碍不再继承，strict budget未付。继续原Bockstein及inert auxiliary全局接口核查。

@@ -148,3 +148,7 @@
 [完整物理正补项的下界](results/R105-supplement-the-unavoidable-size-of-the-full-physical-positive-correction.md)已证：对任何原middle整输入，logdet至少(8−o(1))(p−2)logp。因此现有K的leading12→1并非待付估计；要去掉完整p²ΣBδ*Bδ项且单独证明短原行所有wild Fourier非零，或改用真正共同的多p几何。此下界不适用于已去该补项的新对象。
 
 [严格Hasse最低trace范围](notes/the-bounded-source-of-the-first-strict-hasse-trace-tests.md)已核全部1≤j<p²与n≥p²端点。固定r的这些检验至多读O(r²)源系数；要取得新独立条件必须用尚未覆盖的整群环高层或真实二位Bockstein，不能按导数行数计核维数。
+
+### R106：已真实移除完整正补项
+
+[原单行卷积](results/R106-one-original-convolution-without-the-full-positive-correction.md)已用共同有限整权保证两原曲线全部Fourier非零，保持bad时同列Gram modp²；新positiveGram没有旧leading8强制费用，当前upper仍12。须控制同一物理单行的大小或真实二位Bockstein，或建立共同多p高秩关系。不能把去掉旧障碍等同已经得到strict预算。
