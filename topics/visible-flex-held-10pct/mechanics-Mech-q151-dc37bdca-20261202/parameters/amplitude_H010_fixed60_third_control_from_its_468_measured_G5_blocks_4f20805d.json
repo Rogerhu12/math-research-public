@@ -1,0 +1,27 @@
+{
+  "archive": {
+    "run_id": 47642926247,
+    "job_id": 146061223357,
+    "source_commit": "446141b7d4e48e8c0490759f169bfd91c89cc766",
+    "archive_id": 15992581586,
+    "archive_name": "q151-extension-47642926247-1-H010-60-degree-actual-peak-and-full-controls-with-longer-source-CG",
+    "archive_bytes": 215623590,
+    "archive_sha256": "477a2590d405c898a402df61630a05dfd73d6f33083619b2c7eb380f586d0d37"
+  },
+  "receipt": [
+    "results/source_receipts/H010_fixed60_two_measured_peak_fields_and_third_control_partial_source_4f20805d.json",
+    "5e1f2176870b91b1d5ec562f14282b00284adc9d487553d4fa3a7211ea9082ac"
+  ],
+  "original_plan": [
+    "parameters/H010_fixed60_peak_controls_from_measured_forces_with_more_krylov_actions_4f20805d.json",
+    "94af4bb2ede1ec04860ceee830ce6f8eb255eb9b85e0cdee9acfe4df27bcac40"
+  ],
+  "source_manifest": {
+    "path": "results/runs/47642926247/extension-1-H010-60-degree-actual-peak-and-full-controls-with-longer-source-CG/run.json",
+    "ref": "fb9b41947aa8739a5a02e926ce89ff46430b288d",
+    "bytes": 23938,
+    "sha256": "28b44f4a8642ccad79655b303732918027c5935a1c0ad158a5c74107cb9d1641"
+  },
+  "original_producer": "1bb2c3f176ff808f7836c4124a696f8aa053c2b76530e67fe6526d5256875735",
+  "current_solver": "33b4af0c5a3c8f06e6793892ed0ddea9296d7c0d6a5467a9e52f8357dcc30ffc"
+}
