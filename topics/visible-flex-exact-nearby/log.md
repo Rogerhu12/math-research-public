@@ -256,3 +256,11 @@
 
 - 13:57:38 原生实际pull成功 b14340bd16d5600ed10b112a873feae1c22daf49，两README原blob均无变；库存run47657716019成功，真实tracked总量205713946字节，普通历史可复原清理正在办理。补记amplitude的题外workflow visible-exact-r487-c4-directed-geometry-e68-20261206.yml（76fc1ee9）及其前置筛45de6d2c，只运行新的同对象几何转移。
 
+
+## 2026-12-06 14:55 UTC — Astra-exact-e68bc6c3-20261206
+
+- R495真正帽全频Robin和全角径原函数互补双侧价已入正式结果；R496径向闭无限Z真逆从N64全环<62.94扩到最终场根桥<74.16。节点Schur和完整逆仍欠，未把有限head或Z逆当全逆。
+- root新2^-160真实metric/Taylor原函数、双向C⁴ Bernstein及完整角连续F核已逐源保存；课题外自有workflow visible-exact-r487-continuous-residual-e68-20261206.yml（cf375cb4）运行新观察47661161077。每次原生partial/pull/rebase核两README同blob；14:31/14:32实读283b8267、4e8a6bf3已入H。
+- 本地13:57恢复后多次真实rebase推成66502541；之后三次再生均exit137，无最终缓存；14:14起执行器再次离线。继续API仅小源文本/证明与Actions新观察，未保存可再生大state，未把失败计成功。
+- 题外自有历史清理workflow visible-exact-e68-storage-cleanup-20261206.yml（e52b2e76）run47661857100在任何git rm前因投影体积202004500仍超门失败；14:36:40实读6b48b5ce两规则同。原3.92MB候选经三线确认非当前依赖，继续扩metadata库存4152a7ad/2590e3d选安全历史payload并保blob恢复清单，不改写历史。
+- 最终全环W/根桥Btt、α1693全整数小除数、真sqrtW七步有理误差已付；全环外Btt修正、R494定向几何和新全复输运各自继续。H前文8746adcf归档，当前H/open已换为唯一最终场和实际剩余五项；完成标准未达，持续推进。
