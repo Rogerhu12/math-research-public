@@ -174,3 +174,6 @@ R108的[实际Brandt证书](results/R108-supplement-the-primitive-gaussian-brand
 
 
 [固定h的原moment lift](results/R109-supplement-a-fixed-trace-one-function-and-integral-moment-lifts.md)已把primitive单轴β_e下降后的读数整化为Z=Σw_e C_u，C_u∈Z[i]且house O(√QlogQ)，bad给完整M整除。目前|Z|≪M Q^(3/2)logQ，未证Z非零或相应residue对无限p非零。full两轴h-trace为1−Q，不可把这个可变非单位除掉。
+
+
+[原219 38维精确证书](results/R108-supplement-the-explicit-original-219-hamilton-vector.md)固定full R18表与相位。固定ordered Gaussian常数在满AP若匹配必为torsion，但有限非零样本只排每个good Q的完全恒等，不排未知有限例外后的全零，也不排active ray分片或Poincaré height解释。

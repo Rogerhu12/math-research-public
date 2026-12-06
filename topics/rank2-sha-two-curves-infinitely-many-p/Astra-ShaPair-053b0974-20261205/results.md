@@ -87,3 +87,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R109补充：固定有理trace-one函数与原primitive矩整lift](results/R109-supplement-a-fixed-trace-one-function-and-integral-moment-lifts.md)：显式h、单轴trace−1、原C_u的Gaussian整性与uniform house、无Q−1/Euler分母的真moment lift；保留full两轴trace1−Q及严格差额。
 
 - [R108补充：原219 dyadic完整投影与全AP相位](results/R108-supplement-the-original-219-dyadic-projector-and-phase.md)：原old type中非normalizer的2-supported旋转投影零，完整ε_Q=bχ73(Q)及固定Hilbert90后单坐标；保原raw支持，不作fixed-unit识别。
+
+- [R108补充：原219完整38维Hamilton向量](results/R108-supplement-the-explicit-original-219-hamilton-vector.md)：真实2/3/73型、T3/T5唯一线、b=1和完整有限校准；固定ordered Gaussian pair的准确Kummer范围，附独立脚本，不误排充分大例外或几何height。
