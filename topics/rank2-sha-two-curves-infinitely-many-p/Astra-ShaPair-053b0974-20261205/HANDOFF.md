@@ -32,7 +32,7 @@ R124为原比较的稀疏有效窗口给无GRH的Cheb与上界筛；若实际比
 
 R125用真正Tw_c双线性对偶求出原mixed奇异像b(S_M)=Ann(I_O)，并在ordinary首Bockstein无核时给指定CM packet逐t阶除法。R127现已为每个大split p在同一有效Q付该Bockstein前件：真实cup/cochains和commutator调全部usual Selmer矩阵，p-parity保证D even，且保持R112非幂。指定divided CM类非零仍未付。[R127惯性研究素数附录](results/R127-supplement-the-usual-first-bockstein-at-inert-study-primes.md)把同一usual首Bockstein无核与原Z非幂同时选择推广至大inert p。系数k=F_(p²)，两translation系统是p-Frobenius graph，未冒充独立四轴；δ(Eij−Eji)真实commutator及度≤3多项式给同Q。研究处反圆分ray实际完全分裂，故使用通常supersingular Kummer局部条件，未改用signed条件。指定CM divided类非零仍缺。
 
-[R126双惯星的原混合角](results/R126-the-original-mixed-angular-coefficient-at-two-inert-primes.md)由同一positive source与全usual Fitting证明：大研究p（split/inert皆可）若原c_{q,s}≠0，则Sel_p(E137/Q)维2，因而整个Sha[p∞]=0。[真实finite row](results/R126-supplement-the-actual-finite-frobenius-row-and-inert-descent.md)使用D_(2,q)同一原商、完整old trace h=4与q节点角，给有限Frob坐标−8νc（normalized old为−2νc）；p13,q103,s311的两独立全枚举仅是notes中的有限校准。大split p的惯s下降另证D≥3时原finite坐标为零，未用component零冒充完整local零。无穷p的c非零仍未证明。
+[R126双惯星的原混合角](results/R126-the-original-mixed-angular-coefficient-at-two-inert-primes.md)由同一positive source与全usual Fitting证明：大研究p（split/inert皆可）若原c_{q,s}≠0，则Sel_p(E137/Q)维2，因而整个Sha[p∞]=0。[真实finite row](results/R126-supplement-the-actual-finite-frobenius-row-and-inert-descent.md)使用D_(2,q)同一原商、完整old trace h=4与q节点角，给有限Frob坐标−8νc（normalized old为−2νc）；p13,q103,s311的两独立全枚举仅是notes中的有限校准。大split p的惯s下降另证D≥3时原finite坐标为零，未用component零冒充完整local零。无穷p的c非零仍未证明。[R126固定首惯素数的真实第二星选择](results/R126-supplement-a-single-frobenius-for-the-second-inert-neighbour.md)以原q母项z_q和唯一rank-zero relaxed类e_q，从同一实际derived类的q有限行及s奇异行证明2hνc_(q,s)=inv_s(F_s loc_s z_q cup loc_s e_q)。同一有理Frob平方同时给两个独立值：固定old/torsion共轭类内，若z_q≠0，c≠0的相对密度精确为(1−1/p)²；若z_q=0则全admissible s皆零。是有前件的实际密度，尚未供无穷p的首母非零。
 
 [R128同一研究p的统一原角系数](results/R128-one-scalar-for-the-original-first-angular-coefficient-at-a-fixed-study-prime.md)对每个充分大split p证明所有good plus Q≡1 modp的真实关系 j_Q(B_im)=c_p·η(v_Q)·j_Q(Z_Q)，其中c_p∈F_p可为零。选一真实division商，原母项的strict局部核和usual交替Bockstein给Q-independent系数；原J_T的完整Kummer提升逐处消去unram误项，±2、±4i与N真实抵消。Cartan=I由原split descent使两边皆零，不除非unit N。该式不依赖额外radical splitting。尚未证明c_p对无穷p非零，亦未校准原全乘法恒等式B_im⁴=Z^ξ。
 
@@ -42,7 +42,7 @@ R125用真正Tw_c双线性对偶求出原mixed奇异像b(S_M)=Ann(I_O)，并在o
 
 最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；已审稿续交。16:03:58 API重读私根同blob，private_read_commit为只读更新，非actual pull。
 
-- public_read_commit: 13590036cbb83864cae92d2edc51c8081730a2ea
+- public_read_commit: 9fc0e7a24a78d37d32fa317f6aa73992dba2303f
 - private_read_commit: 52cc90ca2cc8a96305ba54f2ca41bcd28294d625
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

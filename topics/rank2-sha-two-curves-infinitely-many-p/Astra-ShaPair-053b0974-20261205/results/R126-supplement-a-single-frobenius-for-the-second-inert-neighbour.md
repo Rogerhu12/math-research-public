@@ -1,0 +1,47 @@
+# Choosing the second inert neighbour by a single Frobenius
+
+Use the two genuine R126 angular logarithms $J_q,J_s$ and mixed coefficient $c_{q,s}$ for the $137\times1$ Hamilton vector, in one of its two Gaussian coefficient embeddings. Let $p$ be a sufficiently large **split** study prime and $q$ a fixed admissible inert division prime on the full-old progression in the conductor-one theorem, in particular $q\equiv-1\bmod 8p$. Use the R118 quotient of sign $\nu$ and the old trace on the R126 neat cover, of degree $h=4$. All one-dimensional residual CM spaces below are over $k=\mathbf F_p$; the construction and both split coefficient embeddings are defined over $k$. Write
+$$
+       U=\rho_p,\qquad D=\bar\rho_p\,\tau,\qquad
+       U^\dag=U^\vee(1)=\bar\rho_p,\qquad W=U\oplus D
+$$
+over $K=\mathbf Q(i)$ after the same full $\eta$-weighted trace as in R118. Here $\tau=\chi_{137}\circ N$, and $D$ denotes a CM coefficient line. Let $z_q=q_{\nu,*}\kappa(P_0)$ be the **actual** conductor-one, degree-corrected old mother on the discriminant-$2q$ Jacobian.
+
+There is a fixed finite Galois extension $B/\mathbf Q$ for this study prime, containing $K,E_1[p],E_{137}[p]$, all old character fields and the roots of unity of the specified fixed-old progression. It can be taken abelian over $K$. In the set of rational primes $s\ne q$ whose Frobenius in $\mathrm{Gal}(B/\mathbf Q)$ is conjugate to complex conjugation, the relative density of $c_{q,s}\ne0$ is
+$$
+                 \begin{cases}
+                 0,& z_q=0,\$$2pt]
+                 (1-1/p)^2,&z_q\ne0 .
+                 \end{cases}                                          \tag{1}
+$$
+In the first case it vanishes at *every* admissible second prime on the full-old progression, including outside this Chebotarev set. Thus a single nonzero coefficient on that progression and a nonzero conductor-one mother there are equivalent for fixed $p,q,\nu$. The same $s$ supplies both local values in the proof.
+
+**The two original local rows.** The usual Selmer groups of $U$ and $U^\dag$ over $K$ vanish for these $p$: the rank-zero CM curve $E_1$ has finite Tate–Shafarevich group over $K$, and these are its actual two summands. The R121 local argument puts $z_q$ in the usual group. To recall its $q$-place, the conductor-one toric trace has zero specialization, as follows either from its central factor $L(E_{137},1)=0$ or directly from the R108 certificate $\Phi(1)=0$. Its local Kummer class lands in the toric image line $L_\nu\subset W$ of R118 and has zero singular value upon evaluating on $j_\nu$. On that line evaluation is an isomorphism, hence the class is finite at $q$. The other local conditions are the conductor-one ones. The $U$-projection therefore vanishes. Hence $z_q\in\mathrm{Sel}(K,D)$. Over $K_q$ the full residual coefficients are trivial and the two projections of $L_\nu$ to $U,D$ are nonzero: rational $q$-Frobenius exchanges the two Gaussian axes before the old twisting identifications. In particular $\operatorname{loc}_q z_q=0$, even if $z_q$ is nonzero globally.
+
+For a good inert $v=q,s$ on this progression, the finite and singular local groups on each axis have dimension one, as $F_v^2=-v=1\bmod p$ and $Nv=v^2=1\bmod p$. Local Tate duality pairs the finite line for one coefficient perfectly with the singular quotient for its dual. Define a nonzero functional $b_q:H^1_f(K_q,U)\to k$ by inverting the projection $H^1_f(K_q,L_\nu)\to H^1_f(K_q,U)$, then evaluating at arithmetic $\mathrm{Fr}_q^2$ on $j_\nu$, with R126's $\mu_p$-basis. Prescribe the unique singular value at $q$ for $U^\dag$ such that its local pairing against each finite $v\in H^1_f(K_q,U)$ equals $b_q(v)$. There is a unique global $e_q\in H^1(K,U^\dag)$ usual away from $q$ with that prescribed singular value. Indeed the kernel of this relaxed-to-singular map is the zero usual group of $U^\dag$, and its cokernel injects into the dual of the zero usual group of $U$, by Poitou–Tate. In particular $e_q$ is genuinely ramified at $q$, with a unit singular coordinate.
+
+For a second admissible inert $s$, let $z_{q;s}$ be the descended class of the true full $\eta$-trace over the $s$-circle in R126, with the entire prime-to-$p$ cofactor and physical generator specified by $J_s$. Its construction uses $N_\Gamma P_s=T_sP_0$, $a_s(\Pi)=0$, and $p\mid|\Gamma|$. It does not need a vanishing mother. At all places outside $s,q$ it is usual. At $q$, the $s$-extension splits and the original single-neighbour values $\Phi(bg_s)$ vanish individually. Its local class is finite in $H^1_f(K_q,L_\nu)$ and R126 gives
+$$
+ b_q(\operatorname{loc}_q z_{q;s}^U)=-2h\nu\,c_{q,s}.               \tag{2}
+$$
+Here $z_{q;s}^U$ is its projection to $U$. At $s$ the R126 calculation *before setting the mother to zero* gives
+$$
+ \partial_s z_{q;s}^U(\tau_s)
+        = -s F_s^{-1}\bigl(\operatorname{loc}_s z_q(\mathrm{Fr}_s^2)\bigr),
+                                                                        \tag{3}
+$$
+where $\tau_s$ is a tame lift of the specified physical generator. Indeed the raw $s+1$ neighbours reduce to the same Frobenius neighbour, and $T_s-(s+1)F_s=-sF_s^{-1}(F_s^2-1)$ on the old block. The maternal old character of $(s)$ is 1. The inverse on the right is the actual untwisted rational Frobenius on the indicated quotient, which carries the $D$ axis isomorphically to the $U$ axis at this inert place. Formula (3) defines an isomorphism $\mathcal F_s:H^1_f(K_s,D)\to H^1_s(K_s,U)$ with this choice of tame generator. At finite places other than $q,s$ the usual conditions pair to zero. Applying global reciprocity to $z_{q;s}^U$ and $e_q$, with the order of the two coefficients as in (2), gives the actual identity
+$$
+       2h\nu\, c_{q,s}
+       =\operatorname{inv}_{K_s}\bigl(
+              \mathcal F_s(\operatorname{loc}_s z_q)
+                      \mathbin{\cup} \operatorname{loc}_s e_q\bigr).
+                                                                        \tag{4}
+$$
+The right uses the singular/finite order; two lifts of its first factor differ by a finite class, which has zero additional pairing. In particular it is nonzero exactly when both displayed localizations are nonzero. This explains why the vanishing of the rank-zero usual group alone does not force every double-star coefficient to vanish: $e_q$ is ramified at the first star and (3) need not vanish at the second one.
+
+**One rational Frobenius.** Enlarge $B$ by the conjugates of the fixed old ray fields and the required cyclotomic congruence fields. All these fields and the CM action fields are abelian over $K$. Each of $D,U^\dag,D^c,(U^\dag)^c$ is nontrivial, and restriction from $G_K$ to $G_B$ detects a nonzero class on any of them. Indeed a central element of $\mathrm{Gal}(B/K)$ acts by a scalar different from 1, annihilating $H^1(\mathrm{Gal}(B/K),-)$ by Sah's lemma. On $G_B$ the four nonzero restrictions of $z_q,e_q$ and their conjugates are additive homomorphisms. Their joint translation image is the full sum of the four $k$-lines. For clarity, in the first pair the characters differ by the nontrivial old $\tau$ on $G_K$; even over a fixed prime-to-$p$ old extension killing it, the two restrictions are independent by the unramified condition for $z_q$ at $q$ and the unit singular value of $e_q$ there (the action field at $q\ne p,2,137$ is unramified, and the fixed old field is unramified there). The conjugate pair similarly has independent restrictions. The two pairs have opposite study-prime tame inertia characters, so no diagonal identification between them is possible. Equivalently, over $K$ all four distinct characters occur with nonzero projection in the semisimple diagonal module; the image is a Galois submodule. This proves the claim.
+
+Take the joint splitting field of these four translations over $B$, Galois over $\mathbf Q$. Fix an actual complex conjugation $\iota$ of order two. In the coset above its image in $\mathrm{Gal}(B/\mathbf Q)$ write arithmetic Frobenius as $\iota u$. For the unique place of $K$ over this rational prime its Frobenius is $(\iota u)^2=(\iota u\iota^{-1})u$. On an additive class this is the sum of its $u$-coordinate and the conjugate coordinate transported back by $\iota$. Thus the two evaluations needed in (4) are two independent uniform $k$-valued linear forms on the joint four-dimensional translation group: each uses its own pair with two nonzero coefficients. Their simultaneous nonzero proportion is $(1-1/p)^2$. Nonvanishing is invariant under conjugation in the joint Galois group (at an inert prime there is one $K$-place and conjugating its squared Frobenius only changes coefficient bases). The same proportion therefore holds above the entire conjugacy class in $\mathrm{Gal}(B/\mathbf Q)$. Chebotarev gives (1); the field contains the congruence data, so its primes are inert and obey the full-old and $p$ conditions. Changing a physical generator rescales a nonzero local line and does not affect the density.
+
+By symmetry of the *actual* coefficients, every such successful $s$ is itself a first prime with a nonzero mother when the two roles are interchanged and the old normalization is retained. The remaining horizontal requirement is to produce a nonzero conductor-one mother for some admissible first $q$ at unboundedly many split study primes. The rank-zero relaxed class exists for every eligible $q$ and does not by itself satisfy that requirement.

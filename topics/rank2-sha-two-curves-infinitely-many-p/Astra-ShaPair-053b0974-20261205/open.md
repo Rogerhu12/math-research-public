@@ -258,3 +258,6 @@ R108的[实际Brandt证书](results/R108-supplement-the-primitive-gaussian-brand
 
 
 [R127惯性研究素数附录](results/R127-supplement-the-usual-first-bockstein-at-inert-study-primes.md)把同一usual首Bockstein无核与原Z非幂同时选择推广至大inert p。系数k=F_(p²)，两translation系统是p-Frobenius graph，未冒充独立四轴；δ(Eij−Eji)真实commutator及度≤3多项式给同Q。研究处反圆分ray实际完全分裂，故使用通常supersingular Kummer局部条件，未改用signed条件。指定CM divided类非零仍缺。
+
+
+[R126固定首惯素数的真实第二星选择](results/R126-supplement-a-single-frobenius-for-the-second-inert-neighbour.md)以原q母项z_q和唯一rank-zero relaxed类e_q，从同一实际derived类的q有限行及s奇异行证明2hνc_(q,s)=inv_s(F_s loc_s z_q cup loc_s e_q)。同一有理Frob平方同时给两个独立值：固定old/torsion共轭类内，若z_q≠0，c≠0的相对密度精确为(1−1/p)²；若z_q=0则全admissible s皆零。是有前件的实际密度，尚未供无穷p的首母非零。

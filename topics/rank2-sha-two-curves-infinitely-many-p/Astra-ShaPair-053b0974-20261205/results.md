@@ -139,3 +139,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R128同一研究p的统一原角系数](results/R128-one-scalar-for-the-original-first-angular-coefficient-at-a-fixed-study-prime.md)对每个充分大split p证明所有good plus Q≡1 modp的真实关系 j_Q(B_im)=c_p·η(v_Q)·j_Q(Z_Q)，其中c_p∈F_p可为零。选一真实division商，原母项的strict局部核和usual交替Bockstein给Q-independent系数；原J_T的完整Kummer提升逐处消去unram误项，±2、±4i与N真实抵消。Cartan=I由原split descent使两边皆零，不除非unit N。该式不依赖额外radical splitting。尚未证明c_p对无穷p非零，亦未校准原全乘法恒等式B_im⁴=Z^ξ。
 
 - [R127惯性研究素数附录](results/R127-supplement-the-usual-first-bockstein-at-inert-study-primes.md)把同一usual首Bockstein无核与原Z非幂同时选择推广至大inert p。系数k=F_(p²)，两translation系统是p-Frobenius graph，未冒充独立四轴；δ(Eij−Eji)真实commutator及度≤3多项式给同Q。研究处反圆分ray实际完全分裂，故使用通常supersingular Kummer局部条件，未改用signed条件。指定CM divided类非零仍缺。
+
+- [R126固定首惯素数的真实第二星选择](results/R126-supplement-a-single-frobenius-for-the-second-inert-neighbour.md)以原q母项z_q和唯一rank-zero relaxed类e_q，从同一实际derived类的q有限行及s奇异行证明2hνc_(q,s)=inv_s(F_s loc_s z_q cup loc_s e_q)。同一有理Frob平方同时给两个独立值：固定old/torsion共轭类内，若z_q≠0，c≠0的相对密度精确为(1−1/p)²；若z_q=0则全admissible s皆零。是有前件的实际密度，尚未供无穷p的首母非零。
