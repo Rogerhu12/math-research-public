@@ -4,6 +4,8 @@
 
 ## 当前实际接续
 
+完整接触修正三阶环面公有run47717662010两组末态已实际读取：μ=.01/.04的独立细格Gram为5.649e−6/5.578e−5，材料比仅.00577/.02302，未成功。解析Jv/伴随检查通过，实际线性子步仍未达到优化停点；继续改善求解和新输入，不能据正常程序退出宣称有限等距族。[完整数值及工件身份](notes/2026-12-07-cubic-torus-and-matrix-free-continuation.md)。
+
 [R1368](results/R1368-an-exact-embedded-strong-polar-cap-with-a-certified-material-witness.md)已经证明同一强极帽的精确g、全盘嵌入、全角曲率<2.812814与全E3材料位移>.62031306451990，实际公有run47717286273两个完整有向核通过。它仍是有边帽且相移同像；必须实际构造闭延拓及全闭体D/reach，不得与另一环带直接拼证。
 
 [R1367](results/R1367-a-thick-analytic-torus-with-a-validated-two-sided-infinitesimal-isometry.md)给同一精确参数根上的真实闭解析环面：reach≥.430、D<4.132658、全局非环境m2无穷小等距场；公有run47714103190完整区间检查成功。原旋转g的二阶障碍明确保留，后续自由g高阶设计不是旧g精化，有限宏幅、正像差和全域族仍开放。
