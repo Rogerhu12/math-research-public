@@ -1,0 +1,16 @@
+{
+  "source_git_blob": "fc73536e7ac767c05d87626118d7627f23050e01",
+  "n": 384,
+  "azimuths": 512,
+  "quadrature": 16,
+  "outer_openings": [
+    3.4,
+    3.65
+  ],
+  "height": 3.04,
+  "length": 3.55,
+  "offset": 0.32,
+  "shoulder": 1.025,
+  "nose": 1.025,
+  "roll": 1.035
+}
