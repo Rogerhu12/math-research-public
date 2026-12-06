@@ -1,0 +1,6 @@
+Session Astra-new-mechanism-4fe8b2c7-20261202
+One complete new geometry on the certified thin eccentric lid.
+Source aa609acad4012273d0f9cdd6fbc66858bd0b6a35
+Config ae0da66be45ad95c9b4bed389268fc8812b9b258
+No repetition of the original 42-coefficient core fit.
+Preserve all four real physical patches before the independent layout; outer fan seams are C1, common metric still open.
