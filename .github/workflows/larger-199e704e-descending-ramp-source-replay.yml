@@ -1,0 +1,119 @@
+name: Replay the descending-ramp source preparation
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/larger-199e704e-descending-ramp-source-replay.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 60321451c058c6a51da58c37ae5ec6f2d1145f74
+          path: historical
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-larger-amplitude/computations/
+            /topics/visible-flex-larger-amplitude/notes/2026-11-14-strong-resume-descending-ramp-entry-preparation-r1/
+      - uses: actions/checkout@v4
+        with:
+          ref: 86772071d5a84aae70b57cd5b04b8e6c1ed30106
+          path: census
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flex-larger-amplitude
+            .github/workflows
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Replay the archived source-only command at its actual runtime path
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m pip install 'numpy==2.1.3' 'scipy==1.14.1'
+          sudo install -d -o "$(id -u)" -g "$(id -g)" /workspace/scratch
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json,os,subprocess,sys
+          ws=Path(os.environ['GITHUB_WORKSPACE'])
+          t='topics/visible-flex-larger-amplitude'
+          hist=ws/'historical'/t
+          folder='2026-11-14-strong-resume-descending-ramp-entry-preparation-r1'
+          name='actual-source.json'
+          path='notes/'+folder+'/'+name
+          ref=hist/path
+          sha=lambda b:hashlib.sha256(b).hexdigest()
+          saved=ref.read_bytes()
+          target='5aedf0b11445ab30be5d444935e11760177ca3d04ed94b2a3322bbd939d0a263'
+          assert len(saved)==34680 and sha(saved)==target
+          report=json.loads(saved)
+          pins={}
+          def collect(value):
+              if isinstance(value,dict):
+                  for k,v in value.items():
+                      if k.startswith('/') and isinstance(v,str) and len(v)==64:
+                          assert k not in pins or pins[k]==v
+                          pins[k]=v
+                      collect(v)
+              if isinstance(value,list):
+                  for v in value: collect(v)
+          collect(report)
+          core=Path('/workspace/scratch/ffc1334c1988/strong-work/runtime')/t/'computations'
+          core.mkdir(parents=True)
+          assert len(pins)==31
+          for file,h in pins.items():
+              f=Path(file)
+              assert f.parent==core and f.suffix in ('.py','.mjs')
+              b=(hist/'computations'/f.name).read_bytes()
+              assert sha(b)==h
+              f.write_bytes(b)
+          out=ws/'out'
+          out.mkdir()
+          generated=out/name
+          subprocess.run([sys.executable,str(core/'strong_20261114_ramp_actual_bvp.py'),
+                          '--prepare-source-record',str(generated)],check=True)
+          assert generated.read_bytes()==saved
+          assert report['prepared'] is True and report['production_executed'] is False
+          assert report['source_bytes']==45385
+          assert report['transformed_source_sha256']=='1c7135d0acc9f815c91e6a792395ee954593841a85cd64a60d29a91756be7ebf'
+          census=ws/'census'
+          def matches(keys,paths):
+              args=['git','-C',str(census),'grep','--threads=1','-Il','-F']
+              for k in keys: args+=['-e',k]
+              cp=subprocess.run(args+['--',*paths],stdout=subprocess.PIPE,check=False)
+              assert cp.returncode in (0,1)
+              return set(cp.stdout.decode().splitlines())
+          broad=matches([folder,target],[t,'.github/workflows'])
+          assert broad=={t+'/notes/'+folder+'/archive.json',
+                         t+'/notes/2026-11-14-strong-resume-descending-ramp-entry-preparation.md',
+                         t+'/notes/2026-11-14-public-execution-validation/local-review-snapshot.json',
+                         t+'/computations/historical-source-receipts-json-lexical-format-map.json'},sorted(broad)
+          exts=['py','js','cjs','mjs','c','cpp','sh','yml','yaml']
+          program_hits=matches([name],[':(glob)'+t+'/**/*.'+ext for ext in exts]+['.github/workflows'])
+          assert not program_hits,sorted(program_hits)
+          archive=json.loads((census/t/'notes'/folder/'archive.json').read_bytes())
+          assert any(r['file']==name and r['bytes']==len(saved) and r['sha256']==target for r in archive['files'])
+          cat=json.loads((census/t/'computations/historical-source-receipts-json-lexical-format-map.json').read_bytes())['complete_file_map']
+          assert cat['source_directories'][1]=='notes/'+folder
+          assert [r[0][1] for r in cat['rows'] if r[0][0]==1]==[3]
+          names=sorted(f.name for f in (hist/'notes'/folder).iterdir())
+          assert names==['actual-source.json','archive.json','augmented-source.json','response-source.json']
+          assert names[3]=='response-source.json'
+          receipt={'file':path,'bytes':len(saved),'sha256':target,'source_pins':len(pins),
+                   'worker_bytes':report['source_bytes'],'worker_sha256':report['transformed_source_sha256'],
+                   'production_executed':False,'exact_replay_exit':0,'report_or_directory_refs':sorted(broad),
+                   'program_refs':sorted(program_hits),'retained_format_row':names[3]}
+          body=json.dumps(receipt,indent=2)+'\n'
+          (out/'receipt.json').write_text(body)
+          print(body)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: descending-ramp-source-replay
+          path: out/
