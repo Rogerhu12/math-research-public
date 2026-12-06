@@ -47,7 +47,7 @@ def angular(ids,n,point):
     return tr,mid,I(0) if point else I(-half.h,half.h)
 
 
-def main(cfg,src,out):
+def main(cfg,src,out,continuation=None):
     joint.counts.update(original_remaining_rechecked=0,new_strict_determinants=0,narrower_determinants=0)
     phys.lower_field_terms=joint.prior.lower_field_terms;core.signed.live.components=joint.prior.components
     import json,time
@@ -164,11 +164,13 @@ def main(cfg,src,out):
             state,gram,factor,q=compact_rank_one(state,gram,factor,C,e,v,rad,co);hits+=q
 
         robust=two_sided(state,gram,factor,H,r,theta)[3]
-        raw=joint.original_margins(state,gram,factor,H,r,theta)[3]
         small=two_sided(state,gram,factor,H,necessary,theta)[3] if np.any(robust.h<0) else None
         neg=np.zeros(len(ids),bool) if small is None else small.h<0
+        if continuation is not None:return dict(low=robust.l,high=robust.h,excluded_at_required=neg)
+        raw=joint.original_margins(state,gram,factor,H,r,theta)[3]
         return dict(low=robust.l,high=robust.h,excluded_at_required=neg,raw=raw.l,
                 widths=np.stack([(a.h-a.l) for a in H],axis=1),compact=any_local)
+    if continuation is not None:return continuation(cfg,src,out,test,n,archive)
     rows=[i for i,a in enumerate(archive) if len(a['failed'])]
     extrema={}
     lookup={tuple(a['z']):i for i,a in enumerate(archive)}
