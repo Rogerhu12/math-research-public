@@ -1,0 +1,43 @@
+{
+  "status": "Evaluation of the full finite angular numerator of an explicit original-angle trial, with radial sampling and floating arithmetic.",
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "timeIdentity": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+  "rows": [
+    {
+      "side": 0,
+      "harmonic": 1120,
+      "cells": 384,
+      "length": 0.04,
+      "width": 18,
+      "phaseModes": 96,
+      "envelopeModes": 96,
+      "residualAngles": 2048,
+      "numeratorDegreeUpper": 778,
+      "peakRms": 0.210238394602679,
+      "peakRmsAt": 0.011406250000000001,
+      "peakFullNumerator": 1.202560926652428,
+      "peakFullNumeratorAt": 0.011406250000000001,
+      "minPhaseSlope": 0.7590148536041392,
+      "minW": 0.6514641262511693,
+      "maxC": -0.5684052301957689
+    },
+    {
+      "side": 1,
+      "harmonic": 1120,
+      "cells": 384,
+      "length": 0.04,
+      "width": 18,
+      "phaseModes": 96,
+      "envelopeModes": 96,
+      "residualAngles": 2048,
+      "numeratorDegreeUpper": 778,
+      "peakRms": 62.918866871900185,
+      "peakRmsAt": 0.0028645833333333336,
+      "peakFullNumerator": 94.36514867533553,
+      "peakFullNumeratorAt": 0.0028645833333333336,
+      "minPhaseSlope": 0.41877760087997584,
+      "minW": 1.1534484876757882,
+      "maxC": -0.5001246443279092
+    }
+  ]
+}
