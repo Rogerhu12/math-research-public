@@ -1,0 +1,8 @@
+{
+  "source_commit": "c56f5fbf7d7df0f985d2273718c5ee987579eac3",
+  "retained_current_manifest": "results/runs/47685393050/extension-1-a30-K81-M13-coupled-fold-from-the-observed-G5-material-source/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199953765,
+  "registry_sha256": "927c65f4b59d1c7a84fcac9e0ba89f07bf406c020aed154f840fff57d4f56bc8"
+}
