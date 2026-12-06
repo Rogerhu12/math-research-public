@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [新raised core的全角全fan严格曲率，以及直接接回保存四片的真实颈口](results/R940-the-raised-core-has-a-complete-directed-curvature-cover-and-its-true-rotational-neck-adds-no-new-finite-ball-defect.md)：1660区间全过/0余，全smooth |κ|≤1/R<1/r、rim高差≥.0538010863；新增458150颈点全部6序仅roundoff，颈全轴/负心凸锥继承连续证明。仍C¹缝、全nonlocal tube和共同g未闭。
+
 - [真薄平口八个独立倾动平舌，整下管和全时同一度量](results/R940-eight-independently-bent-planar-tongues-at-the-thin-eccentric-aperture-have-one-exact-metric-and-a-complete-two-sided-lower-tube.md)。下件取代原内四分圆与颈口，.4997 整管及六序硬跨余 .00906392 已证，9 帧真全口六迹可直接接新中桥。
 - [完整竖幕的平片障碍与任意共同度量下的解析首领](results/R940-the-actual-vertical-curtain-is-incompatible-with-a-periodic-intrinsic-Killing-flow-and-a-fixed-planar-circular-collar-determines-its-first-analytic-extension.md)。[负中心 Smyth 的延伸测地短路](results/R940-two-tangent-geodesic-extensions-exclude-every-near-cylindrical-negative-centre-Smyth-disk-through-its-first-natural-positive-circle.md)严格排整个近柱区，43 个其余输入的两条真实测地线都给出数值障碍。[原 Enneper 全材对相位弦门](results/R940-all-material-pairs-on-the-rotating-Enneper-disk-and-its-prescribed-negative-curvature-extensions-pass-the-closed-surface-short-chord-test.md)涵盖圆盘及已订正的三类上件。
 
