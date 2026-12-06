@@ -246,3 +246,5 @@
 - [R461. 正返回至两种反射腰的完整相位条件](results/R461-a-full-circle-phase-condition-for-positive-return-to-either-reflecting-waist.md)：完整J的无除Q精确导数可过Q零；正Q/k下给无u符号限制的两种wJ单调充分门，普通/合法扭腰J0，必须由真实完整场满足。
 
 - [R462. 两个独立极盘之间的一般正中带](results/R462-the-positive-central-band-between-two-independent-polar-caps.md)：上端逆材料向/任意相移的全曲率迹与空间接缝转换已证；完整J两端同号累积，新的加权Poincare给一般或对称正中带的必要积分预算。全中带本身及闭体几何仍待。
+
+- [R463. 每个凸R460填盘的内禀最大值门](results/R463-an-intrinsic-maximum-gate-for-every-convex-R460-filling.md)：新metric的92640闭子格与极框给0<K<.9744、4K−ΔK/K<11.666，任何真实凸填盘内部曲率迹最大值<3.416；任意非零h仍须自己的边界形界。
