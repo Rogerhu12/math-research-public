@@ -1,6 +1,6 @@
 {
   "name": "Whole interior height and all outward planar balls of the retained raised core",
-  "source_git_blob": "97f72dfa966804e13bcdf952b1eb8b420b369536",
+  "source_git_blob": "fa804865489c6aa63fbea3f076fa9dd451dc7338",
   "interval_source_git_blob": "d6a57a6e652c00071fedf03590d657b82de9b85a",
   "q": 0.865766,
   "R": 0.4999,
@@ -24,5 +24,6 @@
     5
   ],
   "max_depth": 19,
-  "box_limit": 500000
+  "box_limit": 500000,
+  "planar_exact_symmetry_reduction": "u in [0,pi/2], h in [0,pi]; central symmetry and reflection cover all ordered pairs"
 }
