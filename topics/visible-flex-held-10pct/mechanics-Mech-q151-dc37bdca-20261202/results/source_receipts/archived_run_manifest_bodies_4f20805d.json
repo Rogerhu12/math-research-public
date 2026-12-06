@@ -7909,6 +7909,14 @@
       "producer_script": "read_H080_actual_half_steps_through90_and_free270_completed_8192_source_4f20805d.py"
     },
     {
+      "path": "results/runs/47625167471/extension-1-contact-H080-soft-free270-two-membrane-windows-six-Cartesian-directions/run.json",
+      "bytes": 7024,
+      "sha256": "4f32560c4d5ee53493f00fb507a6bf5081e9dfaec6ec58a8a49d6fa44f566b91",
+      "git_blob": "654123acf4f84c86d28aa406802b783d92c2e0eb",
+      "source_commit": "c81a934cf54e16e04327611a025ecc9e49420fb8",
+      "producer_script": "contact_H080_soft_free270_two_measured_membrane_windows_4f20805d.py"
+    },
+    {
       "path": "results/runs/47626063811/extension-1-H010-low30-nested-4035-radial-and-material-free-amplitude-response/run.json",
       "bytes": 7926,
       "sha256": "86f6c6e0ce7f4f034e33863e6d59e9cc3aac9ad0b3e9b8baae17c8b0fde0632a",
