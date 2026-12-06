@@ -1,0 +1,38 @@
+{
+  "plan_path": "parameters/contact_H080_fixed_free50_1869_directions_at_the_measured_512_and_1024_sources_4f20805d.json",
+  "archive": {
+    "run_id": 47664098992,
+    "job_id": 146168722343,
+    "attempt": 2,
+    "source_commit": "3cdea549dddc8c406576bbc490f79d13f5bcf98c",
+    "archive_id": 16003424285,
+    "archive_name": "q151-extension-47664098992-2-contact-H080-fixed-free50-quarter-radius-after-source-freeze",
+    "archive_bytes": 170536,
+    "archive_sha256": "b2cded15c420c6ec344ca1101ffcf19a956b5ee3242b14a6d042c420df3fc82b"
+  },
+  "manifest": [
+    "results/runs/47664098992/extension-2-contact-H080-fixed-free50-quarter-radius-after-source-freeze/run.json",
+    "36380dbfa3c356d9ccc7f634156a7a4c5597508f4f09b947d408cf6324f0a291"
+  ],
+  "original_plan": [
+    "parameters/contact_H080_fixed_free50_quarter_radius_sources_after_freezing_the_actual_shell_4f20805d.json",
+    "f0eca3d6e0fcd4416fc4ee90cc3b726c1acfe2df17232f5851898a3b910d9d7a"
+  ],
+  "report_sha256": "3797cd7483c12431503624ff6f2e0d8ec583705829f2b3b6266e2eb678b0a121",
+  "terminal_sha256": "ffc973858a43e7d5b48e5aec3fce22bcf0f47f8e40b0e46615d34468d50e4f30",
+  "accepted": {
+    "endpoint": "598d1c649d2d2cffaca3acde4b0f335a697359d264dbbadd34e9180bc73708e5",
+    "x": "7813127c757db4205b12ca35cc3cf2c10fbaaad5b743f3a16a53c5c77655dbb3",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "operator": "5a7a1b3d6da5ccba85e92c181edf7c3c656bbca207f5206d55d98556b3b4268a",
+    "shell_gradient": "c1c8f4b21aaa9a7d95805cce94c66ed5b44212c40a4588d759aee50666b00368"
+  },
+  "operators": {
+    "scripts/contact_H080_fixed_free50_quarter_radius_sources_after_freezing_the_actual_shell_4f20805d.py": "6be741abc5a33c16e1105fee5a06473c5775f97031a12c71ff0abf01adc8a3f3",
+    "scripts/contact_H080_fixed_free50_measured_membrane_quarter_radius_and_independent_sources_4f20805d.py": "436c677b12f752e82c64f72f1be4f1d028f66923c8607cbcce353ef505732097",
+    "scripts/contact_H080_fixed_free50_half_radius_at_measured_membrane_peak_4f20805d.py": "c4959a26438a245d6bac7cf4ce9bdb28ba4e690e496964fc5d84e778a5b974fc",
+    "scripts/contact_H040_fixed_sync_return105_650_from_measured_512_source_to_1024_4f20805d.py": "24ecf4fa753afd30404259ef4dfb82c9e53afcea8f21896b00aa3ae0b075e194",
+    "scripts/contact_H080_fixed_free50_phase_K36_equilibrium_4f20805d.py": "9532fb9b221582e6a1fad53532dfddb5aaad52dd2b06e7156cd53f6fcd0cd31c",
+    "scripts/contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63"
+  }
+}
