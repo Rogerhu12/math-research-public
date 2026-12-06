@@ -1,5 +1,8 @@
 # results：最近结论与完整历史索引
 
+- [倾内平开领的精确一谐积分与刚帽相对转动](results/R940-a-relative-tilt-between-two-flat-open-material-collars-is-an-exact-first-angular-quadratic-period-and-drives-a-rigid-inner-cap.md)。在一个真实径向度量环上固定后，整个相位族同g。
+- [三个实改整帽的有向初管](results/R940-three-closed-spheres-with-different-intermediate-cap-curvatures-have-whole-initial-tube-margins-above-eight-hundredths.md)及[六体五阶检验](notes/2026-12-06-47586282881-six-genuinely-changed-intermediate-cap-spheres-close-the-cubic-and-retain-different-fifth-periods.md)。最佳初管>.59579770、D<4.82378586，F5仍+.00298367。
+- [正帽紧支初形对闭模的精确调节和全κ响应](results/R940-a-positive-cap-variation-is-transverse-to-the-closed-standing-mode-and-its-whole-curvature-response-is-explicit.md)及[十一真腰形五阶实返](notes/2026-12-06-47585752274-changing-the-true-waist-curvature-improves-one-initial-tube-margin-but-retains-the-fifth-order-period.md)。
 - [十五更早joined映射的完整全时正线速](results/R939-the-fifteen-earlier-joined-spindle-maps-have-uniform-positive-line-speeds-with-the-true-signed-cap-gate.md)：720活项Arb全过，真有符号门/实际非单位方向保留；合127组14439活步。
 - [四个真实第三材料层](notes/2026-12-05-47583763413-four-actual-third-material-layers-compose-with-the-new-spatial-area-movie.md)：新实际面积物上α1全接，完整三层87d6eeb7。
 - [四个真实第四材料层与完整父族](notes/2026-12-06-47585232481-four-actual-fourth-material-layers-retain-the-entire-new-spatial-parent.md)：α1/1/.55/1，两图峰.192297/.299561/.424650/.509715，i5拒绝步保留，i6新κ2.971685。
