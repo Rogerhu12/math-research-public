@@ -2,6 +2,8 @@
 
 ## 全局剩余缺口（Astra-serre-272e3495-20261206）
 
+- **R1967：原正标签 Robert 系数、固定权四周期与两个真实 Sha 槽。** [R1967](results/R1967-original-positive-Robert-class-and-fixed-weight-four-period.md)：同一原p≡11mod12、指定λ及分歧Hilbert类轨上，正Robert首项为单位恰固定权四和Σf₊/B_A²非零。本原四元数周期的二倍赋值等于实际E₄/H₃p秩零槽的Sha整数长度；原普通类群重数r₊恰两真Sha槽模p维数之和的一半，分别为2⌊r₊/2⌋、2⌈r₊/2⌉。新的伴随Cartier原点项、完整分歧余切格、同一残表示的两实际p-Kummer线均已支付；未证全部指定首项为单位。
+
 - **R1966：固定原域 −11 下的高阶 Cartan 互反与绝对异常素数界。** [R1966](results/R1966-original-Cartan-reciprocity-and-the-positive-minus11-absolute-bound.md)：对实际原异常p>37，若L_E=Q√−11、j>1728、(−11/p)=1且v_p(j−1728)=0，则p≤393194²⁴；界独立于原分母、高度、Cartan二次域判别式及导子。原射影Cartan角色12次的互反和真实有符号CM降阶给两个原范数一值的144次幂皆为1；二、三处单位根消元与残度至少二的整数范数完成绝对界。p1mod4的旧空支不重计；j≡1728、其它原L_E及全域覆盖仍开放。
 
 - **R1965：原低权曲线在全部 p≡11 mod 12 的实际 Heegner 迹与解析秩一。** [R1965](results/R1965-original-low-weight-Fricke-orbit-and-all-prime-Heegner-rank-one.md)：全部p>37、p11mod12，原E₄^(−p)的实际Hilbert类迹减指定三挠后在分歧p处约化为非零二挠，故非挠且全局不可被二除。108级Fricke固定点是判别式−432的单一轨；严格Manin常数与L/Ω=1/3控制整轨的非零二挠像，惰二通过原C₃取向的奇纤维回接。由此全部目标p解析及有理秩一、整Sha有限且二初级零；充分大p的真p-Selmer一维、Sha[p]=0。原对偶槽维数只余0或2，变化p形式首项仍未付。
@@ -28,7 +30,7 @@
 
 - **R1957 原固定曲线与半指标。** [完整证明](results/R1957-original-integral-Sha-descent-and-Weber-half-index-Euler-criterion.md)把 p≡11 mod12 的指定 Sha、点格及全部局部 Kummer 整下降到固定 \(E_0:y^2=x^3+1\) 和真实 \(H_{3p}\)。实际 Weber 点当地非 p 倍恰由整数 \(B_{(p+1)/2}(0,1)\bmod p\) 检出。真正两素数 Euler 下降给全局 Kummer 非零 ⇒ 正向 Selmer 一维、对偶槽零；所以半指标非零 ⇒ 原 \(v^*(J)=1\)。若另有一个有限的非零全局见证，则为双向判据。模七只证明这些系数在特征零不为零，不能替变化 p 的原位本原。最大 raw 格另迫次数 p+1 的真实域上 Sha[p] 含 Fp²。
 
-- **R1959、R1961 原低权比较与切向。** 两条不同真 Kummer 线、共同严格核及 p∞ 奇偶已登记。R1961 已付同一分歧 p 的条件 Heegner 下降和原切向有限和；仍须证明该和在所有变化 p 非零，不能预设 L′≠0。固定 CM 因子、整数本原周期及实际 Sha 消费者继续审查。
+- **R1959、R1961 原低权比较与切向。** 两条不同真 Kummer 线、共同严格核及 p∞ 奇偶已登记。R1965 已对全部目标 p 支付 L′≠0，充分大 p 的真 p-Selmer 一维及低曲线 Sha[p] 零；R1963 原高 CM 对偶槽仍可能维二，仍须证明原切向和在所有变化 p 非零。R1967 另把正 Robert 槽准确化为固定权四和及同一 H₃p 上 E₄ 的真实 Sha；这些零性不因低曲线秩一自动得到。
 
 - **R1944–45 全原包的真实分解素。** 任意原有理 j、任意 p>37 异常、无 D/R/高度/分母界，至少有 \(\log p/(60\cdot30^{15})-3\) 个互异奇数迹 Kani 分解素数，与互异完整 CM 整序匹配。每边是同一原满二/定向 Cartan 点的真实特化，p 在这些 CM 域惰。缺独立的 \(o(\log p)\) 顶点覆盖上界；没有用单位方程计数本身支付这个上界。
 
