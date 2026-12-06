@@ -42,3 +42,35 @@ $B_0=\log(\kappa_e^{1/4}/\sqrt{w_eW_e})-\tfrac16\log A_e$. The primitive has ter
 The material primitive has precisely the two subtractions of R515. If its local coordinate is the starting material angle $\theta_0$ at that end, the coefficient of $t^{-5/2}$ is $d_0=Q_e/(32\sqrt{\kappa_e})$. The coefficient of $t^{-3/2}$ is the fixed-angle first coefficient from R515 plus $\partial_{\theta_0}(d_0 v_0)$, where $v_0=-\epsilon_e M_e/C_e^{\rm mat}$ and $C_e^{\rm mat}=B_{\theta\theta}$ here. Dividing by $H'_e$ converts both coefficients to optical endpoint angle. The candidate $t^{-1}$ term is proportional to $\partial_\theta(d_0\sqrt{\kappa_e}/Q_e)=0$. The remaining term is $O(t^{-1/2})$. This gives an integrable formula at each foot, with no angular averaging in the cancellation.
 
 For a two-reflection cycle choose $U_+(\xi)$ and $U_-(\xi+2S)$, where $U_\sigma$ denotes the directional integral in the displayed identity. The northern terms cancel at the common point $\xi+S$; the remaining southern contribution is $C_S(\xi+2S)-C_S(\xi)$. Inverting the rotation on this part requires only its known primitive $C_S$. In the signed phase convention of R515 the full mean of $-(U_++U_-)/4$ is its material $I$, since changing variables in each finite material interval preserves the normalized angular integral. The spatial Fourier coefficients of the two weighted material primitives, the opposite-direction interactions, and the fully coupled inverse still require their own prices.
+
+## A regular conservative problem for the entire material primitive
+
+Each half of $B_\sigma$ can be evaluated without a separate angular-Jacobian estimate along every ray. Use inward material time $t$ and speed $v(t,\theta)$ for the selected characteristic. In the next equations $D(t,\theta)=t^{5/2}d$ and $v_0=v(0,\theta)$. Define
+$$
+ f_0=-2D(0,\theta)/3,\qquad
+ f_1=2\{\partial_\theta(v_0 f_0)-D_t(0,\theta)\},\qquad
+ K_e=f_0 t^{-3/2}+f_1t^{-1/2}.
+$$
+The material density $\mathcal A_e$ solves $\partial_t\mathcal A_e+\partial_\theta(v\mathcal A_e)=d$. Its normalized solution is $K_e+B_e$ with $B_e(0)=0$. Indeed, in $y=\sqrt t$ the true equation for $B_e$ is
+$$
+ \partial_y B_e+2y\partial_\theta(v B_e)=
+ 2\frac{D-D(0)-tD_t(0)}{t^2}
+ -2\partial_\theta\left(\frac{v-v_0}{t}f_0\right)
+ -2\partial_\theta(vf_1).
+$$
+All three expressions extend continuously to the root, with the middle one evaluated **after** its angular derivative. Write $v=v_c(t,\theta)\pm\sqrt{t}\,g(t,\theta)$ with $g(0)=\sqrt{\kappa_e}/Q_e$. The term $\partial_\theta(g(0)f_0)$ vanishes identically. The first quotient then involves two ordinary time derivatives of the smooth material integrand, and $(v_c-v_0)/t$ and $(g-g(0))/t$ only first divided differences. Compatibility with the material finite part follows from $\operatorname{FP}_{t=0}[K_e(t,\theta(t))\partial_{\theta_0}\theta(t)]=0$, by the same cancellation.
+
+At one common latitude $\tau_m$ let $A=\mathcal A_S+\mathcal A_N$ for the two inward problems belonging to the same characteristic family. If $\xi_\sigma(\theta)$ is its southern optical label there, then every Fourier coefficient of $B_\sigma$ is
+$$
+ \widehat B_\sigma(j)=\left\langle A(\theta)\exp(-3ij\xi_\sigma(\theta))\right\rangle_\theta .
+$$
+In particular the physical angular projection removes every ray Jacobian. For a smooth trial $\widetilde B_e$ the error in the material $L^1$ norm on this joining circle is bounded by its initial $L^1$ error plus the integral in $y$ of the full $L^1$ PDE residual. This follows by integrating the error times the positive angular ray Jacobian. For an $L^\infty$ error instead, multiply the pointwise residual at each time by the supremum of the inverse segment Jacobian to the joining circle. These error estimates apply to unprojected forcing and retain every output mode.
+
+A floating threefold computation at $c=0$ used this full physical equation on each half and 256 uniform material angles for the output. It gave material joining density between $3.76983$ and $17.89764$ and mean $6.5989742$. For the first three nonzero modes of the slower-leg primitive $-U_-/2$, including both endpoint derivatives, it gave $-.241468+.147945i$, $-.056081-.018053i$, and $.029982+.006256i$. Under reversal symmetry the complete positive-exponent first-phase symbol has coefficients
+$$
+ a_j=\big[z_j+e^{2\pi i j\alpha}\overline{z_j}\big]/3,\qquad
+ z_j=\widehat{(-U_-/2)}(j).
+$$
+For the same three modes $a_j$ was $.005556+.010498i$, $-.006229+.009158i$, and $.020202+.002243i$. A separate 384-angle finite-part quadrature of individual rays produced the corresponding coefficients $.005534+.010458i$, $-.006282+.009236i$, and $.020110+.002233i$. Its projected nonconstant Wiener sum through 64 was $.087715$. The conservative computation's scalar mean divided by $3\pi$ was $.700173$. The directed R515 interval supplies the true mean. These angular spectra and radial solutions are numerical observations. Neither their full PDE residual nor their Fourier remainder is certified here.
+
+For reproduction, first run the R515 physical-time input with the verified cache, a temporary working directory, and the final argument `--jets-only`. Use the directional clock with that directory's `meta.json`, a temporary clock output path, and subdivision count 6. Then run the Python observer with the working directory, angular count 256, the clock filename relative to that directory, and the public weighted physical foot receipt. The observer uses its 76-term northern label. The finite label in the R516 receipt differs from these coefficients by less than $5.031\cdot10^{-15}$ termwise. All transported amplitudes and radial fields are regenerated locally. [Physical clock](r508_physical_material_integral/directional_clock.mjs) · [Conservative computation](r508_physical_material_integral/directional_probe.py) · [Short physical spectra](r508_physical_material_integral/directional_observation.json)

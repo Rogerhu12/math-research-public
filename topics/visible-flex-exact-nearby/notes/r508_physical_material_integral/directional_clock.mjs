@@ -1,0 +1,17 @@
+import fs from 'node:fs';
+import {createFrozenMetric} from '../2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric.mjs';
+import {makeR487TimeJets} from '../2026-12-06-e68bc6c3-R487-metric-time-jets.mjs';
+import {logBump,logBumpJet} from '../2026-12-06-e68bc6c3-R487-physical-log-bump-time-jets.mjs';
+const z=JSON.parse(fs.readFileSync(process.argv[2],'utf8'));
+const root=[4.671418214845624,6.230920331077978];
+const d=JSON.parse(fs.readFileSync(new URL('../2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json',import.meta.url)));
+const opt={eta:z.eta,lambda:z.lambdaMetric,logBump,logBumpJet};
+const g=createFrozenMetric(d,opt),j=makeR487TimeJets(d,opt);
+const base=[root[0],...z.times.filter(t=>t>root[0]&&t<root[1]),root[1]];
+const time=[...base];
+const per=Number(process.argv[4]??1);
+for(let i=1;i<base.length;i++)for(let k=1;k<per;k++)time.push(base[i-1]+(base[i]-base[i-1])*k/per);
+for(const x of g.pieceBreaks ?? []) if (x+g.southJoin>root[0]&&x+g.southJoin<root[1]) time.push(x+g.southJoin);
+for(const T of root)for(const h of [1e-7,3e-7,1e-6,3e-6,1e-5,3e-5,1e-4,3e-4,1e-3,3e-3])time.push(T===root[0]?T+h:T-h);
+const rows=[...new Set(time)].sort((a,b)=>a-b).map(t=>{const r=j.at(t),w=g.at(t).w;return [t,w,r.u,r.k,r.kp,r.kpp]});
+fs.writeFileSync(process.argv[3],JSON.stringify(rows));
