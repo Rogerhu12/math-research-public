@@ -184,6 +184,8 @@ def main():
                   "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
     catalogs += (("archived_completed_265_transactions_4f20805d.json",
                   "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_copied_chronological_node_receipts_4f20805d.json",
+                  "q151-copied-signed-chronological-node-receipts-v1", "completed_publication_transaction"),)
     for filename, schema, member in catalogs:
         registry = receipts / filename
         if not registry.exists():
@@ -193,6 +195,7 @@ def main():
             raise ValueError("Different registered source timing and cache reports")
         if member == "completed_publication_transaction":
             registered_digests = {
+                "archived_copied_chronological_node_receipts_4f20805d.json": "1f89b2d37787cbffcdc0a808ea2a42b934608c7510e20cfd813b884ddd9149f4",
                 "archived_completed_265_reference_copies_4f20805d.json": "09db3cca3647a969ed7769559cb4787dbcf892e07c076b80570315d14fcbe9c2",
                 "archived_completed_265_transactions_4f20805d.json": "9ddec72fb25f24b60b0e8ecf57d09f7e3c61a3efbed6fd6db78624b2d34906c2",
                 "archived_completed_native_capture_environments_01_4f20805d.json": "b3bd64039a1def5f54edb6b248c256bf1c4125bd4f67f9e0881549c641fd629a",
@@ -405,6 +408,15 @@ def main():
                                      and parts[4] == "output" and "/".join(parts[5:]) in approved_members
                                      and retained.parts[:2] == ("results", "runs") and ".." not in retained.parts
                                      and retained != name and item["git_blob"] == item["retained_regular_git_blob"])
+            if item.get("record_type") == "copied_chronological_node_receipt":
+                retained = Path(item["retained_regular_path"])
+                def signed_node(p):
+                    parts = p.parts
+                    return (len(parts) == 7 and parts[:2] == ("results", "runs") and parts[2].isdigit()
+                            and re.fullmatch(r"extension-1-[A-Za-z0-9._-]+", parts[3]) is not None
+                            and parts[4:6] == ("output", "path_objects") and p.name == item["sha256"] + ".json")
+                source_statistics = (signed_node(name) and signed_node(retained) and retained != name
+                                     and item["retained_regular_git_blob"] == item["git_blob"])
             current_receipt = name.parent == Path("results/source_receipts") and (original_sources or prior_inputs)
             matches = ((current_receipt or old_progress or applied_copy_registration or workflow_census or source_statistics)
                        and item.get("git_mode") == "100644")
