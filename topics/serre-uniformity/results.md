@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R2009：全部原曲线的无分母支撑判别式幂界**：[R2009](results/R2009-effective-discriminant-power-bound-for-all-original-curves-with-nontrivial-cartan-class-group.md)：任意原 $p>37,E/\mathbf Q$，只须原 Cartan 商域 $h_K>1$，即有绝对有效 $p\ll|\operatorname{disc}K|^{(1393/2)\varphi(\gcd(12,p+1))}\le C|\operatorname{disc}K|^{2786}$。取一个小非主 split 素，在五序同纤另取不同素，两个同类素只用指数一主关系；潜乘在 $q<p/4$ 自动排除，真两个虚 Frobenius 域都不同于 $K$，合成仍不含 $K$。根单位提升后取非零实迹范数降幂。覆盖任意原分子、分母和类数大小；类数一未付，变化判别式仍无上界。
+
 - **R2008：全部原曲线的二十七级迹与支撑幂界**：[R2008](results/R2008-original-level-twenty-seven-traces-and-support-discriminant-power-bound.md)：任意原 $p>37,J$，令 $U$ 为正 $j$ 赋值不被三除的素数积，$V$ 为负赋值不被二十七除的素数积，则 $p^2\le C(6D_2UV)^A$；$p\equiv1\bmod4$ 可改用原 $d$。真实三像为 $S_4/D_8$，异商用四循环，同商用迹正交补；未给真非零迹的固定 $X_{\rm ns}^+(27)$ 余支由 Faltings 支付，采用作者八个全 CM 点的完整计算则余支全空且常数有效。$p\equiv1\bmod3$ 时 $U=1$，二十七幂分母给变化 $d$ 幂下界。全部支撑仍属原曲线且可变化，不当绝对界。
 
 - **R2007：原负权四的二十七次层及六次普通类数排除**：[R2007](results/R2007-original-negative-weight-four-twenty-seven-layer-and-sextic-class-number-exclusion.md)：$p\equiv11\bmod24$、$3\nmid h(D)$ 时原中央零迫第二真圆分层有指定 $t=-2$ 的满二十七商；$e_3\ne0$ 时两层完整普通 $S$-三群恰为 $(C_9,-2),(C_{27},-2)$，并进一步迫 $\mathrm{Cl}(\mathbf Q(\sqrt[3]2,\sqrt{-p}))_3=C_3$。故在这些前提下，六次普通类数被九整除即原负中央非零。$p\equiv23\bmod24,e_2=0$ 给另一实际分量的二十七商。保留原整三处零、二处五位消失、普通类与倒置类的差别；没有把自动镜像三类当最高位条件，原正 Robert 项仍待。
