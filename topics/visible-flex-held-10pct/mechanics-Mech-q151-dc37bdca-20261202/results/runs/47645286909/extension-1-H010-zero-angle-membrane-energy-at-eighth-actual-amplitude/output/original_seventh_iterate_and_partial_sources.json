@@ -1,0 +1,55 @@
+{
+  "archive": {
+    "run_id": 47604181157,
+    "job_id": 145942389013,
+    "source_commit": "1ca31705f3e2c7e68b193dcf40070c00d2dce3c2",
+    "archive_id": 15978588128,
+    "archive_name": "q151-extension-47604181157-1-H010-zero-angle-23-preserved-controls-with-original-natural-A-and-half",
+    "archive_bytes": 218211666,
+    "archive_sha256": "d641917208afda84c237f3b42b4d00fdc5c958eedcea20fa82e12238314757da"
+  },
+  "field": {
+    "member": {
+      "member": "fields/i08/correction/e6d9cab803b3dccec21f4d8af9153bbc47b8ce633af3e2de68a334e6a0d9b414.npz",
+      "bytes": 48199,
+      "sha256": "8217098fcad57bbc6d0373418fb93757afc77b5ab5f6b71227cdbded75bd70ef"
+    },
+    "source": "G3",
+    "x": "e6d9cab803b3dccec21f4d8af9153bbc47b8ce633af3e2de68a334e6a0d9b414",
+    "g": "66c77a21437489082cf688886a0f1e70e3686685b3f1a30956e8db97fc5f0b19",
+    "iteration": 7,
+    "energy_J": 3.0469229414593567e-05,
+    "stop": null,
+    "progress": {
+      "member": "fields/i08/correction/progress.json",
+      "bytes": 8317,
+      "sha256": "69bdd4230f30957f11e2ce63f3ef5b12d39de0fce8a9d34a7f6fe5eb109d4f3a"
+    }
+  },
+  "control_contract": "f6648b63a1b5f932b989cac99dd69b24a74613aacb5b4b65c4c8e2d7a3f94be9",
+  "source_cursors": {
+    "G3": {
+      "completed_blocks": 328,
+      "member": {
+        "member": "fields/i08/sources/G3-128-e6d9cab803b3dccec21f4d8af9153bbc47b8ce633af3e2de68a334e6a0d9b414.npz",
+        "bytes": 24795,
+        "sha256": "b060844997756cfe3487ecfaa8f801617e7fa25baa5a195f163ff7190c0d150b"
+      },
+      "source_contract": "2694ddebb30ba18913b0acd9660e7066455d7f00be68a9eb5eb05c855bb6de0a"
+    },
+    "G5": {
+      "completed_blocks": 318,
+      "member": {
+        "member": "fields/i08/sources/G5-128-e6d9cab803b3dccec21f4d8af9153bbc47b8ce633af3e2de68a334e6a0d9b414.npz",
+        "bytes": 24909,
+        "sha256": "5d2027fb7c4339fefeef2e0f773924540cf061a47ec3463078a684ade9624d4f"
+      },
+      "source_contract": "790f5736dfb0cd824c4a244b4007430f7e8258ef16b3294bd66460b7ad354df7"
+    }
+  },
+  "original_stop": {
+    "plan_sha256": "c7a577b8f77ec53325eafbc314d9589e8df6044715749c2a1fb6ade40931f468",
+    "kind": "TimeoutError",
+    "reason": "Reached physical read budget at G5-128-e6d9cab803b3dccec21f4d8af9153bbc47b8ce633af3e2de68a334e6a0d9b414.npz"
+  }
+}
