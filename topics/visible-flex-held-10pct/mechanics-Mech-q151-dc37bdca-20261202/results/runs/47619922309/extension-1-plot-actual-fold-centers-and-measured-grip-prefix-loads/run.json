@@ -1,0 +1,36 @@
+{
+  "attempt": "1",
+  "case": "plot-actual-fold-centers-and-measured-grip-prefix-loads",
+  "job": {
+    "args": [
+      "--plan",
+      "parameters/plot_four_measured_local_fold_centers_4f20805d.json",
+      "--sha256",
+      "26f65d0fac4d300f811cf00a23648796991ae395b36f580f60389dff4fa1ab34",
+      "--out",
+      "{out}"
+    ],
+    "name": "plot-actual-fold-centers-and-measured-grip-prefix-loads",
+    "script": "plot_four_measured_local_fold_centers_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1761, "sha256": "1145f23cbd7142a2549e176fc034e480bbf7309256755a829e4f15c7229d8af6"},
+    "actual_fold_centers_at_four_nonzero_angles.csv": {"bytes": 1070, "sha256": "19a840edb98b7b989fc2e8a3178234e0ea3b739373c53bf54fa5ce0285728a82"},
+    "actual_fold_centers_at_four_nonzero_angles.png": {"bytes": 113591, "sha256": "3e4b4fe87af43211df150c7ac0f0aba41fb554ca37d8414d17da751149b71a5c"},
+    "registered_blob_prefetch.json": {"bytes": 13641, "sha256": "4187d15787d699cdaf7439d0c6703ef98140158401cf9e3cb7bfb18f2b77ec6a"},
+    "registered_blob_prefetch_summary.json": {"bytes": 801, "sha256": "063647afd5f49fc560e615a49f5df819b71c1b71fe8f7267fcd654338f81efd4"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "5fc02b69d698604241e065e038427d8f12d8e3f847bad3324f48fbaffa497255",
+  "run_id": "47619922309",
+  "script_sha256": "a2f6834fd96e6a28b1de49545135ec1a702057705b114c78c6d2a39f53cf71b4",
+  "solver_step": "failure",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "94f21d1e7a32a889bafa116d08eef21a8116018b"
+}

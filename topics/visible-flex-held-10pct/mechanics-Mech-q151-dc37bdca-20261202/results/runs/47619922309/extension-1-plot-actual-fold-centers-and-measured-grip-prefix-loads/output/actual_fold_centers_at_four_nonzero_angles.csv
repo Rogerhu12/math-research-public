@@ -1,0 +1,7 @@
+degree,space,scope,h_mm,C_mm,source
+30,M9,"K81, fixed material angle",0.0040537828926264525,6.609392475220471,results/source_receipts/a30_K81_first_measured_fold_and_a45_M11_positive_neighbor_wall_4f20805d.json
+45,M9,"K65, fixed material angle",0.0030474897231595626,7.369551150431488,results/source_receipts/a45_M11_actual_fold_and_a30_three_K81_trials_before_fourth_source_4f20805d.json
+45,M11,"K65, fixed material angle",0.0030920244490692593,7.220344693853844,results/source_receipts/a45_M11_actual_fold_and_a30_three_K81_trials_before_fourth_source_4f20805d.json
+60,M9,Fixed original chord coefficient,0.002537558809979872,7.496610359322628,results/source_receipts/a60_M9_first_two_source_fold_and_a30_M11_measured_connected_sections_4f20805d.json
+90,M9,Fixed material angle,0.0022636133749746315,7.555844063556434,results/source_receipts/a90_two_source_M11_coupled_fold_and_M9_comparison_4f20805d.json
+90,M11,Fixed material angle,0.002279990444963678,7.386437435991555,results/source_receipts/a90_two_source_M11_coupled_fold_and_M9_comparison_4f20805d.json
