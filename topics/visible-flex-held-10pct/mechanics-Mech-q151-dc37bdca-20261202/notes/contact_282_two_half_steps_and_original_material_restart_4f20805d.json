@@ -1,0 +1,111 @@
+{
+  "utc": "2026-12-06 13:56:24 UTC",
+  "role": "contact refinement",
+  "repository": "Rogerhu12/math-research-public",
+  "directory": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
+  "prior": {
+    "commit": "e3ca2d6a87bdcd78c0d497dc2cf66a5d57c1b896",
+    "parent": "0a8eb85a2efbb4db0deb180768525f824479c7fe",
+    "files": [
+      [
+        "notes/contact_281_actual_material_trial_restart_and_grip_table_checkpoint_4f20805d.json",
+        16221,
+        "7f19542f400591b4f31fb24bf37b878fa81e9b9239d03be9279660a8ec2532c8"
+      ]
+    ]
+  },
+  "H2_257_ZIP_SHA": {
+    "archive_id": 15989447311,
+    "archive_name": "q151-extension-47629205235-1-contact-H020-soft-free295-replay-four-signed-windows-for-4096-correction",
+    "archive_bytes": 47914,
+    "archive_sha256": "f76a0e59e81b31d07d1166067ff83bd8154180f91cb554cae5ff48a6e9b70c2c",
+    "run_id": 47629205235,
+    "source_commit": "750e74b4e5dbf36703d163022539a9afca8475a7"
+  },
+  "observed_281_stop": {
+    "job": 146103913497,
+    "run": 47656453667,
+    "source": "0c1339b9f419f1130b796f7d8e03ef142797256e",
+    "reason": "Exact registered diagnostic peak_field/fine_trials.jsonl is absent in the archive. Numerical kernel was not reached.",
+    "actual_257_peak_git_tree": [
+      [
+        "progress.json",
+        "807a88cb6dd703bb62b89ad6ff5db4d9dceb585b",
+        8766
+      ]
+    ],
+    "actual_257_git_history": [],
+    "final_diagnostic_behavior": "member_present_in_zip=false and events=null when the registered 532-byte diagnostic is absent from that unique ZIP. Both real candidate scales are evaluated."
+  },
+  "H2_295_current": {
+    "commit": "f275ad9c482b6e37fc0ec1bf1a4318e460639c3c",
+    "parent": "86cd773245b15a39b0ddc1a2ebebe6f1e5e9b993",
+    "files": [
+      [
+        "scripts/contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.py",
+        14641,
+        "2cf49d23e24fe5c0d64658bc743b2829e68998618f9d503880ae840d96c9fae3"
+      ],
+      [
+        "parameters/contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.json",
+        2290,
+        "e2beef4dc8a6142802fcb207fc0445297d867f71629705d4375f986047247f1c"
+      ],
+      [
+        "parameters/contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d_job.json",
+        860,
+        "8095c10b056d5038c57afb7d00067bce89a2d346d311c57bdbf2c9e3ed23a053"
+      ]
+    ]
+  },
+  "H6_85_to90_current": {
+    "commit": "f81277187dcac891802867b0734d2c6e0373bfc8",
+    "parent": "5f2116429404432e50d5ffe72f467fe2b463bc3b",
+    "files": [
+      [
+        "scripts/read_H060_compliant_sync_85_to_90_measured_half_step_response_4f20805d.py",
+        8883,
+        "38eb6070661bb2e4a43d8eebb566322998a0ed43daef64cbfa584e06d3cd226a"
+      ],
+      [
+        "parameters/read_H060_compliant_sync_85_to_90_measured_half_step_response_4f20805d.json",
+        2022,
+        "cd40963a2a339c31e4d9c328dce4ff8683359adcc31caa58181a6714ce762923"
+      ],
+      [
+        "parameters/read_H060_compliant_sync_85_to_90_measured_half_step_response_4f20805d_job.json",
+        457,
+        "53356b1f53cb810362eff76ff65b16e76cf572053825cd826ea90c1c5757342a"
+      ]
+    ]
+  },
+  "H6_85_to90_archive": {
+    "run_id": 47641268183,
+    "job_id": 146056657064,
+    "source_commit": "4472084f429e94ec09963f132da18626b1efafa7",
+    "archive_id": 15990193983,
+    "archive_name": "q151-extension-47641268183-1-contact-H060-soft-sync-85-to-90-two-real-half-steps",
+    "archive_bytes": 4474440,
+    "archive_sha256": "86b79a05e1d5784d8254a3665d3f3dd295ca123aed60ba769e131c02c7284985"
+  },
+  "H4_105_644_source": "a12192b32482aed78e439ab6b38002edc3375e80",
+  "matrix_568": {
+    "commit": "10355c42d4d5960c4f9479cedfe7e802c929feac",
+    "parent": "2081f005650ee87365051b5de36c8c02b13ce82a",
+    "files": [
+      [
+        "notes/contact_sixteen_grip_cases_measured_peaks_and_engineering_convergence_4f20805d.md",
+        9134,
+        "84b9c6dcc133758e017bcdd148dc40e37a157537af5b41f99185e3514ef10410"
+      ]
+    ]
+  },
+  "scope": "Root monitors all jobs. Only registered actual return archive fields close a local response. No additional complete fine-grip-cycle requirement.",
+  "helpers": {
+    "api": "async p=>{const r=await tools.mcp__codex_apps__github_fetch({url:'https://api.github.com/repos/'+load('repo')+p});if(r.isError)throw Error(JSON.stringify(r.content).slice(0,280));const v=r.structuredContent;return typeof v.content==='string'?JSON.parse(v.content):v.structuredContent}",
+    "fs": "async(k,p,ref)=>{const result=await tools.mcp__codex_apps__github_fetch_file({repository_full_name:load('repo'),path:load('br')+'/'+p,ref});if(result.isError||typeof result.structuredContent?.content!=='string')throw Error(JSON.stringify(result.content).slice(0,220));const b=result.structuredContent.content;if(unescape(encodeURIComponent(b)).length>=100000)throw Error('Material above limit');store(k,b);return b.length}",
+    "sha": "function(input){const s=unescape(encodeURIComponent(input));const len=s.length;const words=[];for(let i=0;i<len;i++)words[i>>>2]=(words[i>>>2]||0)|(s.charCodeAt(i)<<(24-(i%4)*8));words[len>>>2]=(words[len>>>2]||0)|0x80<<(24-(len%4)*8);words[(((len+8)>>>6)<<4)+15]=(len*8)>>>0;let P=[],N=2;while(P.length<64){let ok=true;for(let j=2;j*j<=N;j++)if(N%j===0){ok=false;break}if(ok)P.push(N);N++}const K=P.map(n=>(Math.cbrt(n)%1*4294967296)|0);let h=P.slice(0,8).map(n=>(Math.sqrt(n)%1*4294967296)|0);const rot=(v,k)=>(v>>>k)|(v<<(32-k));for(let i=0;i<words.length;i+=16){let w=[],[a,b,c,d,e,f,g,j]=h;for(let t=0;t<64;t++){if(t<16){w[t]=words[i+t]|0}else{let v=w[t-15],u=w[t-2];w[t]=((rot(v,7)^rot(v,18)^v>>>3)+w[t-16]+(rot(u,17)^rot(u,19)^u>>>10)+w[t-7])|0}let T1=(j+(rot(e,6)^rot(e,11)^rot(e,25))+((e&f)^(~e&g))+K[t]+w[t])|0,T2=((rot(a,2)^rot(a,13)^rot(a,22))+((a&b)^(a&c)^(b&c)))|0;j=g;g=f;f=e;e=(d+T1)|0;d=c;c=b;b=a;a=(T1+T2)|0}h=[a,b,c,d,e,f,g,j].map((x,n)=>(x+h[n])|0)}return h.map(x=>(x>>>0).toString(16).padStart(8,'0')).join('')}",
+    "read_whole_h4hot": "async(k,p,ref,expected)=>{const f=eval(load('fs')),sg=eval('('+load('sha')+')');if(!load(k))await f(k,p,ref);const s=load(k);if(expected&&sg(s)!==expected)throw Error('Unexpected digest for '+p);return [k,unescape(encodeURIComponent(s)).length,sg(s)]}",
+    "cp": "async(files,branch,message)=>{const repo=load('repo'),api=eval(load('api')),sg=eval('('+load('sha')+')');const A=async(name,args)=>{let r=await tools[name](args);if(r.isError)throw Error(JSON.stringify(r.content).slice(0,255));return r.structuredContent};const parent=(await api('/git/ref/heads/main')).object.sha,base=(await api('/git/commits/'+parent)).tree.sha;const elements=Object.entries(files).map(([file,content])=>{if(unescape(encodeURIComponent(content)).length>=100000)throw Error('file too large');return {path:load('br')+'/'+file,mode:'100644',type:'blob',content}});const tree=await A('mcp__codex_apps__github_create_tree',{repository_full_name:repo,base_tree_sha:base,tree_elements:elements});const c=await A('mcp__codex_apps__github_create_commit',{repository_full_name:repo,parent_sha:parent,tree_sha:tree.sha,message});await A('mcp__codex_apps__github_create_branch',{repository_full_name:repo,branch_name:branch,sha:c.sha});return {commit:c.sha,parent,files:Object.entries(files).map(([p,s])=>[p,unescape(encodeURIComponent(s)).length,sg(s)])}}"
+  }
+}
