@@ -24,5 +24,5 @@ export function physicalGalerkinWeights(maxMode,halfNodes=512,strip='.045'){
   for(let j=odd?1:0;j<=maxMode;j++){const err=cd(complexSup*tail[j],ONE);out[j]=[out[j][0]-err,out[j][1]+err];}
   return out;
  }
- return {halfNodes,fullNodes:nodeCount,maxMode,strip,tailQ128:tail,project};
+ return {halfNodes,fullNodes:nodeCount,maxMode,strip,tailQ128:tail,physicalCosine:(node,j)=>div(cosRows[node][j],cosRows[node][0]),project};
 }

@@ -10,7 +10,7 @@ function cutoff(z){
  return [val(z[0])[0],val(z[1])[1]];
 }
 export function trueAngularWeakRows(maxMode,halfNodes=512){
- const project=physicalGalerkinWeights(maxMode,halfNodes),tab=Array(halfNodes+1),full=2*halfNodes,a=as(.43),A=div(mul(I(3),add(one,sq(a))),sub(one,sq(a))),B=div(mul(I(3),a),sub(one,sq(a)));
+ const project=physicalGalerkinWeights(Math.max(24,maxMode),halfNodes),tab=Array(halfNodes+1),full=2*halfNodes,a=as(.43),A=div(mul(I(3),add(one,sq(a))),sub(one,sq(a))),B=div(mul(I(3),a),sub(one,sq(a)));
  tab[0]=one;tab[halfNodes]=neg(one);tab[halfNodes/2]=zero;
  function cos(k){k=((k%full)+full)%full;if(k>halfNodes)k=full-k;if(k>halfNodes/2)return neg(cos(halfNodes-k));if(tab[k])return tab[k];return tab[k]=rt(div(add(one,cos(2*k)),two));}
  const trig=Array.from({length:full},(_,i)=>{const k=qt(cos(i));return k.map(v=>{const h=Math.floor(v/limb);return {v,h,l:v-h*limb};});});
@@ -24,18 +24,28 @@ export function trueAngularWeakRows(maxMode,halfNodes=512){
    H+=x*lo.h;L+=x*lo.l;U+=y*hi.h;V+=y*hi.l;}
   return [(BigInt(H)*limbBig+BigInt(L))<<68n,(BigInt(U)*limbBig+BigInt(V))<<68n];
  }
- function rows({l,r,endTime,coeff,metric,complexBounds,type}){
+ function rows({l,r,endTime,coeff,metric,complexBounds,type,border}){
   const w=metric.w,u=metric.u,k=metric.k,w2=sq(w),K=div(k,w2),v=coeff.v.map(b=>b.reduce(hull)),p=coeff.p.map(b=>b.reduce(hull)),q=coeff.q.map(b=>b.reduce(hull)),
    ss=oneshift(q.map((z,j)=>div(sub(z,mul(u,p[j])),w2))),tt=oneshift(plus(daa(v),p.map(z=>mul(u,z))).map(z=>div(z,w2))),
    st=da(p.map((z,j)=>sub(z,mul(u,v[j])))).map(z=>div(z,w2)),arrays=[v,p.map(z=>div(z,w)),da(v).map(z=>div(z,w)),ss,st,tt].map(prep),
-   t=[as(l)[0],as(r)[1]],tS=mul(I(4),sub(t,I('.25'))),tN=mul(I(4),sub(sub(as(endTime),I('.25')),t)),chi=mul(cutoff(tS),cutoff(tN)),points=[[],[],[],[]];
+   t=[as(l)[0],as(r)[1]],tS=mul(I(4),sub(t,I('.25'))),tN=mul(I(4),sub(sub(as(endTime),I('.25')),t)),chi=mul(cutoff(tS),cutoff(tN)),points=Array.from({length:border?6:4},()=>[]),hc=border?.harmonic(l,r);
   for(let j=0;j<=halfNodes;j++){
    const [h,P,Q,X,Y,Z0]=arrays.map((a,k)=>dots(a,j,k===2||k===4)),W0=sub(mul(two,h),add(sq(P),sq(Q))),W=type?[max(W0[0],as(type.Wlower)[0]),W0[1]]:W0,Z=type?[Z0[0],min(Z0[1],-as(type.minusBttLower)[0])]:Z0;
    if(W[0]<=0n||Z[1]>=0n||W[0]>W[1]||Z[0]>Z[1])throw Error('loss of genuine scalar type on angular node '+j+' at '+l);
    const fac=div(one,mul(W,rt(W))),F=sub(sub(mul(X,Z),sq(Y)),mul(K,W)),V=mul(fac,add(mul(two,k),div(mul(I(3),mul(w2,F)),W)));
+   if(border){
+    const g=metric.amplitudeLogDerivative,c1=metric.c,dk=neg(metric.dc),dw=mul(mul(two,g),add(sq(P),sq(Q))),
+     ds=sub(neg(mul(mul(two,g),add(X,one))),div(mul(c1,P),w)),dt=add(neg(mul(mul(two,g),add(Z,one))),div(mul(c1,P),w)),db=sub(neg(mul(mul(two,g),Y)),div(mul(c1,Q),w)),
+     df=sub(sub(add(mul(ds,Z),mul(dt,X)),mul(two,mul(Y,db))),add(div(mul(sub(dk,mul(two,mul(g,k))),W),w2),mul(K,dw)));
+    let arg=neg(as(border.normalization.center));for(let i=0;i<hc.length;i++)arg=add(arg,mul(hc[i],project.physicalCosine(j,i)));
+    function tanhPoint(v){const t=ep(-2n*abs(v)),u=div(sub(one,t),add(one,t));return v<0n?neg(u):u;}
+    const th=[tanhPoint(arg[0])[0],tanhPoint(arg[1])[1]],facKW=div(mul(I(-2),as(border.normalization.A)),as(border.normalization.reference)),zeta=mul(mul(facKW,chi),th),
+     kw=neg(div(mul(w2,mul(rt(W),zeta)),mul(I(4),sq(h)))),eta=add(neg(mul(mul(w2,fac),add(df,mul(F,sub(mul(two,g),div(mul(I('1.5'),dw),W)))))),mul(mul(as(border.lambdaKW),kw),add(mul(two,g),div(dw,mul(two,W)))));
+    points[4].push(eta);points[5].push(kw);
+   }
    points[0].push(mul(Z,fac));points[1].push(neg(mul(Y,fac)));points[2].push(mul(sub(X,div(mul(chi,F),Z)),fac));points[3].push(V);
   }
-  return points.map((xs,k)=>project.project(xs,as(complexBounds[k])[1],k===1));
+  return points.map((xs,k)=>project.project(xs,as(complexBounds[k])[1],k===1).slice(0,maxMode+1));
  }
  return {rows,halfNodes,maxMode};
 }
