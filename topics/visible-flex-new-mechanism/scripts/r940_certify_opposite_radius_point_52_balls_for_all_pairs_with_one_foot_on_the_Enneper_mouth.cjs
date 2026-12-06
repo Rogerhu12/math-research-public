@@ -1,36 +1,90 @@
-// The earlier 399-coefficient proof supplies chord identities only.
-// Prove the new radius on the annular slab of pair midpoints in squared coordinates.
+// Exact comparison on the pair shell of the scale-one Enneper disk.
 "use strict";
 
-function run() {
- const D=1000n*(1n<<22n),loShell=37n*D/100n,hiShell=751n*D/1000n;
- const D4=D**4n,coeff=2304n*169n*625n;
- const todo=[[[0n,hiShell],[0n,hiShell],[0n,hiShell],0]];
- let passed=0,discarded=0,seen=0,maxd=0,worst=null;
- while(todo.length){
-  const [xx,yy,zz,depth]=todo.pop(),[x,X]=xx,[y,Y]=yy,[z,Z]=zz;
-  seen++; let sl=x+y+z,su=X+Y+Z;
-  if(sl>hiShell||su<loShell){discarded++;continue}
-  if(sl<loShell)sl=loShell;if(su>hiShell)su=hiShell;
-  const U=D+x+y,Uhi=D+X+Y;
-  const L=(D+sl)**2n-4n*X*Z;
-  const Lq=(3n*U-Z)**2n+12n*x*z;
-  const M=625n*L*Lq-6084n*D4;
-  const T=X*(Uhi-z)**2n+Y*(D+su)**2n;
-  const gap=M*M-coeff*Z*T*D4;
-  if(L>0n&&M>0n&&gap>0n){
-    passed++;if(worst===null||gap<worst)worst=gap;maxd=Math.max(depth,maxd);continue
-  }
-  if(depth>=60)throw Error('depth '+depth);
-  const row=[xx,yy,zz],width=row.map(([a,b])=>b-a);
-  const dir=width[0]>=width[1]&&width[0]>=width[2]?0:width[1]>=width[2]?1:2;
-  const [l,h]=row[dir],mid=(l+h)/2n;
-  if(!(l<mid&&mid<h))throw Error('subdivision limit');
-  const lower=row.slice(),upper=row.slice();lower[dir]=[l,mid];upper[dir]=[mid,h];
-  todo.push([...lower,depth+1],[...upper,depth+1]);
- }
- if(seen!==2*(passed+discarded)-1)throw Error('bad tree');
- return {seen,passed,discarded,maxd,min_positive_squared_numerator:String(worst),denominator:String(D**8n),lower_radius_squared_mean:"37/100",upper:"751/1000",simultaneous_radius:"13/25"};
+const unit = 1000n * (1n << 22n);
+const shellLower = 37n * unit / 100n;
+const shellUpper = 751n * unit / 1000n;
+const unitFourth = unit ** 4n;
+
+function lowerBounds(intervals) {
+    const [[x0, x1], [y0, y1], [z0, z1]] = intervals;
+    const sumLower = x0 + y0 + z0;
+    const sumUpper = x1 + y1 + z1;
+    if (sumLower > shellUpper || sumUpper < shellLower) {
+        return null;
+    }
+    const clippedLower = sumLower < shellLower ? shellLower : sumLower;
+    const clippedUpper = sumUpper > shellUpper ? shellUpper : sumUpper;
+    const uLower = unit + x0 + y0;
+    const uUpper = unit + x1 + y1;
+
+    // P and Q are represented at scale unit^2. M is 625 times the
+    // degree-four distance expression, still multiplied by unit^4.
+    const pLower = (unit + clippedLower) ** 2n - 4n * x1 * z1;
+    const qLower = (3n * uLower - z1) ** 2n + 12n * x0 * z0;
+    const mLower = 625n * pLower * qLower - 6084n * unitFourth;
+    const angularUpper = x1 * (uUpper - z0) ** 2n
+        + y1 * (unit + clippedUpper) ** 2n;
+    const squaredGap = mLower ** 2n
+        - 2304n * 169n * 625n * z1 * angularUpper * unitFourth;
+    return {pLower, mLower, squaredGap};
 }
 
-console.log(JSON.stringify(run(),null,2));
+function prove() {
+    const initialIntervals = [[0n, shellUpper], [0n, shellUpper], [0n, shellUpper]];
+    const pending = [{intervals: initialIntervals, depth: 0}];
+    let visited = 0;
+    let certified = 0;
+    let outside = 0;
+    let maximumDepth = 0;
+    let minimumGap = null;
+
+    while (pending.length > 0) {
+        const {intervals, depth} = pending.pop();
+        visited += 1;
+        const bound = lowerBounds(intervals);
+        if (bound === null) {
+            outside += 1;
+            continue;
+        }
+        if (bound.pLower > 0n && bound.mLower > 0n && bound.squaredGap > 0n) {
+            certified += 1;
+            maximumDepth = Math.max(depth, maximumDepth);
+            if (minimumGap === null || bound.squaredGap < minimumGap) {
+                minimumGap = bound.squaredGap;
+            }
+            continue;
+        }
+        if (depth >= 60) {
+            throw Error("Incomplete cover at the depth limit");
+        }
+        const widths = intervals.map(([left, right]) => right - left);
+        let axis = 0;
+        for (let i = 1; i < widths.length; i += 1) {
+            if (widths[i] > widths[axis]) axis = i;
+        }
+        const [left, right] = intervals[axis];
+        const middle = (left + right) / 2n;
+        if (middle <= left || middle >= right) {
+            throw Error("Integer grid exhausted before proving the inequality");
+        }
+        const low = intervals.slice();
+        const high = intervals.slice();
+        low[axis] = [left, middle];
+        high[axis] = [middle, right];
+        pending.push({intervals: low, depth: depth + 1}, {intervals: high, depth: depth + 1});
+    }
+
+    if (visited !== 2 * (certified + outside) - 1) {
+        throw Error("The leaves do not form the complete binary tree");
+    }
+    return {
+        visited, certified, outside, maximumDepth,
+        minimumPositiveSquaredNumerator: String(minimumGap),
+        polynomialScale: String(unit ** 8n),
+        meanSquaredRadius: ["37/100", "751/1000"],
+        simultaneousBallRadius: "13/25"
+    };
+}
+
+console.log(JSON.stringify(prove(), null, 2));
