@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R2000：七个 CM 分裂禁令及原 1728 支次幂计数**：[R2000](results/R2000-seven-CM-exclusion-fields-and-subpower-count-for-original-1728-primes.md)：真实 K=Q(ζ₃)、J∈Q³、v_p(J)=0 时，固定可算非零 D₀ 之外的原 p 必同时惰于 d=2,7,11,19,43,67,163 的七个虚二次域；完整二同源标记范数及固定证明素数给 322 个因子非零。在 J̄=1728 支，对任意 ε>0，所有变化原 E 的素数投影数为 O_ε(X^ε)，由分歧 q 的同侧三标记碰撞、例外整数高度和二次大筛得到。仍未给有限性、绝对界或变化 K 的覆盖。
+
 - **R1999：同一原Std的正根号中央零及整Hecke检验**：[R1999](results/R1999-original-standard-Artin-positive-central-zeros-and-integral-Hecke-packets.md)：原H₂=S₃、k≠K、j̄≠0、ℓ≥5|p+1时，每个指定原χ至少c√p/log²p个素水平g有真χ×Std秩且全正根号。k虚或E[2]/p未歧时中央偶数阶零；Mazur与真实域交换化排全部ℓ挠，完整整Hecke理想迫节点差模(1−χ)为零，给整packet拒绝条件及更强可算系统数。k实且二挠p歧的BSV共同水平边界仍保留；没有同一原变化域上的统一非零消费者。
 
 - **R1998：原Eisenstein商域、有理立方1728支的两个完整排除**：[R1998](results/R1998-eisenstein-quotient-cubic-1728-and-two-forbidden-splittings.md)：真正K=Q√−3、J∈Q³、J̄1728且p>37的异常原点，必p23mod24且(−7/p)=−1。原三标记上实际KM/K次数二水平p线给R(t₀)^48=1；20的固定整数排全p11mod24，−15与255的同一CM域两阶排全split−7。任意其它分母允许；精确脚本独核全部因子及最后余式。未排剩余同时惰性或一般变化K/立方类。
