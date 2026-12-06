@@ -239,3 +239,6 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 2026-12-06 18:10 UTC — R134原219×3全表及真实P3参考经root/global全文审核登记。核四norm3矩阵与两个旧符号、σ重复公式及ε3中心质量；two-step只定projective packet、derived restriction后保两73轴，再由det-one remote E_l分开，完整四邻投影与原2/4重数保留。固定A219仅知非零，未借用R133的−2；不把两行比较本身计为水平供给。H至R133归档，继续有限域实际比较与主目标。
 
 2026-12-06 18:28 UTC — R135绝对A219=−1与完整结果式经root/global逐源审核登记。根直接重跑原38-state全部7554角，global另用s''及U((1+i)z)生成系数并逐项核，无差；norm积256bits配2^242先验界。18:10:28两库literal pull仍启动前502；18:11:31 GitHub primary403、18:26:02单probe恢复，未把API读当pull。18:27全prefix issues增量无他会新结论，私根22b7d72c同hash。open/GAPS归档并更新137 whole与219 half-depth的准确区别；继续主目标。
+
+
+2026-12-06 18:33 UTC — Astra-ShaPair-053b0974-20261205：登记 irregular CM elliptic Stark、Asai 与 Kumar thesis 的原文/可读范围；不把 conjectural period、p∥N 情形或摘要当作 good varying p 供给。R135 已推 d3156efc，#85 回执7462585142；继续 R137 整主部旧3模型及原角互反。

@@ -74,3 +74,8 @@ For the already audited Lean commit f4299ce9096c29d65393aec86c31cfbd94ba0ac7, ro
 - 根近读 Nekovář euler.pdf §§1.14、1.16、1.17的ES与Rosati公式，并亲跑原3312态证书，按私957/R340先行纠错统一修订R118–130；完整源标与影响见R118更正补篇。函数、covariant cycle及Weil商不能混用。
 - 根全文重读4ec5 R9 canonical blob4ca5913594ab0a801851af658afa048344f4e756，§4明确覆盖所有充分大Gaussian split p的同一usual反圆分Katz order；旧R90 restricted Mellin子列不能代此量词。
 - Bouganis–Venjakob arXiv:1006.1490，§2 Lem2.4、Cor2.5、(2.3)：原primitive Katz interpolation及ε duality逐项核，study深度p^j的两Gauss因子乘p^j。只用无条件measure插值，不用该文noncommutative torsion assumption。R131另付本原Φ的local toric integral与两实际unit roots，未套仅平方/未定相位的形式比较。
+
+
+## 2026-12-06 18:33 UTC：irregular elliptic Stark 与 Asai
+
+[新增原文范围核查](literature-increment-irregular-stark-and-asai-20261206.md)：Lauder–Rotger 的 irregular CM period 比较仍在 Conjecture 2.1；Darmon–Lauder–Rotger 的 Asai 定理有运行素数 p∥N 的 conductor 前件，不能套本两曲线的 good varying p；Kumar 2026 Duke thesis 尚未取得全文，未从摘要推断非零比例常数。主问题未由这些输入解决。
