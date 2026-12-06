@@ -1,0 +1,62 @@
+{
+  "archive": {
+    "run_id": 47638598702,
+    "source_commit": "706ec2d8d022daa48318eee110c58008cb04d1f0",
+    "archive_id": 15983610792,
+    "archive_name": "q151-extension-47638598702-1-H060-30-upper-valley-i11-last-20-G5-blocks-at-original-G3-stationary-field",
+    "archive_bytes": 215657191,
+    "archive_sha256": "823fa626d72b602978f016232801e3474c9a64ffa4f8bcdf868861d3785b8e72",
+    "job_id": 146047556805
+  },
+  "publication": "416a85e3c1b0704520794a42f84d9cb2f06b23cb",
+  "sources": {
+    "summary": {
+      "ref": "416a85e3c1b0704520794a42f84d9cb2f06b23cb",
+      "path": "results/runs/47638598702/extension-1-H060-30-upper-valley-i11-last-20-G5-blocks-at-original-G3-stationary-field/output/H060_30_full_fixed_curve_adjacent_material.json",
+      "bytes": 8226,
+      "sha256": "84884095da6ec2f47f6a217db04dc23ad580a94c20e0e89eb1b6651dd06f3445"
+    },
+    "identity": {
+      "ref": "416a85e3c1b0704520794a42f84d9cb2f06b23cb",
+      "path": "results/runs/47638598702/extension-1-H060-30-upper-valley-i11-last-20-G5-blocks-at-original-G3-stationary-field/output/curve_identity.json",
+      "bytes": 8403,
+      "sha256": "db92bbd7b322f0b155ff581d43462778427e60ba2a714a0f36f0a63471723ea2"
+    },
+    "embedded": {
+      "ref": "416a85e3c1b0704520794a42f84d9cb2f06b23cb",
+      "path": "results/runs/47638598702/extension-1-H060-30-upper-valley-i11-last-20-G5-blocks-at-original-G3-stationary-field/output/embedded_sources/i11.json",
+      "bytes": 7702,
+      "sha256": "740d4b6d24ac0bbde03aa5ff360b62256561d2e51b73db4e08c8b7dcf7d0b3b4"
+    },
+    "progress": {
+      "ref": "416a85e3c1b0704520794a42f84d9cb2f06b23cb",
+      "path": "results/runs/47638598702/extension-1-H060-30-upper-valley-i11-last-20-G5-blocks-at-original-G3-stationary-field/output/fields/i11/progress.json",
+      "bytes": 36359,
+      "sha256": "a76171b0e6fd0128b5745a88f25b110865c120f3a42a801963e253444c671609"
+    },
+    "response": {
+      "ref": "416a85e3c1b0704520794a42f84d9cb2f06b23cb",
+      "path": "results/runs/47638598702/extension-1-H060-30-upper-valley-i11-last-20-G5-blocks-at-original-G3-stationary-field/output/fields/i11/result.json",
+      "bytes": 12623,
+      "sha256": "e9fb3de486f5237f7d142efa01dbe0d35a7bda44ca7d1d0f3f8b08906ffdc9f5"
+    },
+    "manifest": {
+      "ref": "416a85e3c1b0704520794a42f84d9cb2f06b23cb",
+      "path": "results/runs/47638598702/extension-1-H060-30-upper-valley-i11-last-20-G5-blocks-at-original-G3-stationary-field/run.json",
+      "bytes": 17372,
+      "sha256": "f25fbd8ed29f661650b700afc72a508752eca5cbd0df9bfe72107c9e9b4c7454"
+    },
+    "previous": {
+      "ref": "c87df5ab3e7b4e891774e5e9b01fd200ae4ffe68",
+      "path": "results/source_receipts/H060_fixed30_full_amplitude_and_two_measured_valley_flanks_4f20805d.json",
+      "bytes": 37720,
+      "sha256": "a140aedc759d3a76dbc42b15ba0f7334ca5da0be048784610d35ba5bb0ba0a00"
+    },
+    "job": {
+      "ref": "8587118fc943023598d87c1b459496f03cf6c575",
+      "path": "parameters/H060_fixed30_actual_i11_remaining_G5_source_4f20805d_job.json",
+      "bytes": 514,
+      "sha256": "9ee0780e53d8443dbc8275dd2c6f5a52e2f19a93ebe14c1b60e14a696c335d9b"
+    }
+  }
+}
