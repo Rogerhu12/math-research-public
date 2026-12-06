@@ -47,7 +47,10 @@ def mirror_in_git(path, size, archive_id):
         return False
     if (path.name == 'registered_blob_prefetch.json' and size < 100000
             and archive_id.isdigit() and int(archive_id) > 0):
-        from prefetch_registered_short_git_blobs_4f20805d import SUMMARY_FILENAME, transport_summary
+        try:
+            from prefetch_registered_short_git_blobs_4f20805d import SUMMARY_FILENAME, transport_summary
+        except ImportError:
+            return True
         summary_path = path.with_name(SUMMARY_FILENAME)
         if summary_path.is_file() and not summary_path.is_symlink():
             try:
