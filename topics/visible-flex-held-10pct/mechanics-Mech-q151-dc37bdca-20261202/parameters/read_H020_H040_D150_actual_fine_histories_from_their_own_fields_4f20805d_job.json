@@ -1,0 +1,14 @@
+{
+  "name": "H020-H040-D150-actual-fine-history-tables-from-own-material-fields",
+  "script": "read_H020_H040_D150_actual_fine_histories_from_their_own_fields_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H020_H040_D150_actual_fine_histories_from_their_own_fields_4f20805d.json",
+    "--plan-sha",
+    "225a9ee5f1d8d4a431d5a2b58482c7b0d5ee98cb3f3a55ae943ac20f0909bfa6",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

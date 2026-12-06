@@ -1,0 +1,107 @@
+{
+  "previous_reader": [
+    "scripts/read_H010_H080_actual_fine_free_phase_prefixes_4f20805d.py",
+    "190db2e93b30c464e20430ef3c41be2913aa65e7fe5337cdfe0a4e7bb3f58a54"
+  ],
+  "cases": [
+    {
+      "label": "H020",
+      "case": "H020-own-real-phase-history-145-controls-from-original-complete-73",
+      "run_id": 47571135896,
+      "job_id": 145834018390,
+      "original_job_id": 145834018390,
+      "source_commit": "bf3ae46435997eaf1b64cb89988b46279e819738",
+      "archive_name": "q151-extension-47571135896-1-H020-own-real-phase-history-145-controls-from-original-complete-73",
+      "archive_id": 15963540848,
+      "archive_bytes": 372531290,
+      "archive_sha256": "560906588e3c3273d752d00198e406eff3d3e9ac1fd981c6fff68e198bf38f59",
+      "size": "H150",
+      "h_mm": 0.2,
+      "scale": 1,
+      "request": [
+        "parameters/H020_fine_step2p5_from_own_complete_coarse_fields_4f20805d.json",
+        "b1d7d0489214ccde818ee4e348060a021d494dd68c10081d1cfea2e06c08feb1"
+      ],
+      "job": [
+        "parameters/H020_fine_step2p5_from_own_complete_coarse_fields_4f20805d_job.json",
+        "572915bbeff8e68a0bcdb95f94d7b9114c5fb19bddb8eab218e42d2ebca250c8"
+      ],
+      "execution": [
+        "scripts/amplitude_H020_H040_fine_history_from_own_complete_inventories_4f20805d.py",
+        "8ac56d5a1c96559cc25d52e3758878c68db323082551f9952ae91c1710474dfa"
+      ],
+      "coarse_csv": {
+        "path": "results/runs/47561527976/extension-1-read-H020-H040-D150-own-73-point-originals-for-fine-controls/output/H020/originals/phase_history.csv",
+        "ref": "10a275a1acb2f4e23d5bb6179789baebc9bc2c4a",
+        "bytes": 24248,
+        "sha256": "467547ca42d2a4a5bd7a0c16cf08148fcbe7b9eba4c81116a523ad6618fdf1e6"
+      }
+    },
+    {
+      "label": "H040",
+      "case": "H040-own-real-phase-history-145-controls-from-original-complete-73",
+      "run_id": 47571135896,
+      "job_id": 145834018428,
+      "original_job_id": 145834018428,
+      "source_commit": "bf3ae46435997eaf1b64cb89988b46279e819738",
+      "archive_name": "q151-extension-47571135896-1-H040-own-real-phase-history-145-controls-from-original-complete-73",
+      "archive_id": 15960373966,
+      "archive_bytes": 372253145,
+      "archive_sha256": "f8ef213d78c4c835129eda6cdc3921bc1a6ba0b58c5707b830921569bb678c61",
+      "size": "H150",
+      "h_mm": 0.4,
+      "scale": 1,
+      "request": [
+        "parameters/H040_fine_step2p5_from_own_complete_coarse_fields_4f20805d.json",
+        "b93c81926c1cd3a5ebcbfcc70f22cd84cf6218595aa1f48ea6ffc5a891f6bf60"
+      ],
+      "job": [
+        "parameters/H040_fine_step2p5_from_own_complete_coarse_fields_4f20805d_job.json",
+        "aecf299752961ca98138ea4570196b092fd3960185172d78d34e1ba1c1981e43"
+      ],
+      "execution": [
+        "scripts/amplitude_H020_H040_fine_history_from_own_complete_inventories_4f20805d.py",
+        "8ac56d5a1c96559cc25d52e3758878c68db323082551f9952ae91c1710474dfa"
+      ],
+      "coarse_csv": {
+        "path": "results/runs/47561527976/extension-1-read-H020-H040-D150-own-73-point-originals-for-fine-controls/output/H040/originals/phase_history.csv",
+        "ref": "10a275a1acb2f4e23d5bb6179789baebc9bc2c4a",
+        "bytes": 24176,
+        "sha256": "581f34f133c6d5a6777aad6be948643a630f00cc309bf27c53f185ae6db9fcb0"
+      }
+    },
+    {
+      "label": "D150",
+      "case": "D150-own-h060-fine-step2p5-actual-parents-and-scaled-native-references",
+      "run_id": 47571135896,
+      "job_id": 145834018403,
+      "original_job_id": 145834018403,
+      "source_commit": "bf3ae46435997eaf1b64cb89988b46279e819738",
+      "archive_name": "q151-extension-47571135896-1-D150-own-h060-fine-step2p5-actual-parents-and-scaled-native-references",
+      "archive_id": 15963621804,
+      "archive_bytes": 429734835,
+      "archive_sha256": "e5fc44b7055fc234efac33342ff8fc0159244273cca8a537237630e30b36af95",
+      "size": "D150",
+      "h_mm": 0.6,
+      "scale": 0.8268001397202,
+      "request": [
+        "parameters/D150_fine_step2p5_from_own_complete_coarse_fields_4f20805d.json",
+        "9e3ba9756184db77943cea83ebc1fae4297aec9355cf77891c22f703661eb8d3"
+      ],
+      "job": [
+        "parameters/D150_fine_step2p5_from_own_complete_coarse_fields_4f20805d_job.json",
+        "e67a332ef2b00b61d17125f69ff7aecd56e7a006d0224d234f0230b58b38fbfd"
+      ],
+      "execution": [
+        "scripts/amplitude_D150_fine_history_from_own_complete_coarse_fields_4f20805d.py",
+        "eb499017dc4624631614ca4219980bb9f5fdd1ec844ba363c8380f406b5330c9"
+      ],
+      "coarse_csv": {
+        "path": "results/runs/47565662588/extension-1-read-D150-own-73-point-archive-with-recorded-diameter-reference-labels/output/D060/originals/phase_history.csv",
+        "ref": "3ce7416fa131facf6d77cd252d140296d3283c45",
+        "bytes": 23939,
+        "sha256": "3b401b384825f3fbce1e706fc9df041762974bdb02ca6948c8804362ce20eb0b"
+      }
+    }
+  ]
+}
