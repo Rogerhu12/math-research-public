@@ -80,6 +80,8 @@
 
 ## 历史索引
 
+- [Inward clamped collar, curved pipe and regular polar boundary data](results/R940-the-critical-inward-collar-and-the-flat-nose-supply-two-regular-boundary-conditions-for-the-bending-field-of-a-real-elbow.md) Every fixed harmonic of order at least two has a genuine C² clamped input. A nonzero bend forces an infinite angular cascade and the quartic nose selects one regular solution at each order.
+
 - [Critical slope contrast for two clamped physical bending fields](results/R940-a-finite-width-rolling-collar-carries-two-clamped-infinitesimal-bends-with-certified-outer-displacement-directions.md) Both explicit profiles have width above 0.568 and a 16/15 tangent-ball radius. Their dyadic contrast exponent two meets a necessary power threshold for nonzero clamped angular bending.
 
 - [Rigidity of the eccentric handle’s monotone entrance flare](results/R940-the-monotone-round-flare-does-not-release-an-infinitesimal-handle-rotation-from-a-stationary-planar-base.md) A finite-tolerance chord bound fixes every material point of the original plate to stated accuracy. Exact zero Cauchy velocity propagates across its first asymptotic circle and the whole analytic elbow.
