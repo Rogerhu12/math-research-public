@@ -1,5 +1,7 @@
 # 当前的全局缺口
 
+[R116真实中心局部目标](results/R116-the-canonical-central-local-target-and-a-weaker-sufficient-comparison.md)给canonical χ_Q=F_J+V_J−[a_Q]、Z_Q=χ_Q(v)，且任何有用Q都迫H¹(Q_Q,E[p])=0、H¹(μp)≅H¹(J[p])；必须保混合中心。更弱的充分比较只需原Brandt一阶值对该Heisenberg中心有非零线性响应，允许固定单位/abelian误差；该响应与全Q恒等均未证。
+
 最新已付几何供给：[R112固定广义Jacobian的真实Kummer供给](results/R112-auxiliary-primes-detecting-the-fixed-generalized-jacobian-point.md)无条件证明：每个充分大研究p（两分裂型）都有正密Q≡1mod8p、χ137(Q)=+、Frob_E[p]=−1，使实际Z_Q非p次幂。若原Brandt的plus等式在这些Q成立，则同一E137的Sha[p∞]=0对所有充分大p；这最后一句仍为条件结论，有限例外也未处理。
 
 最新具体候选：[原137固定广义Jacobian候选](notes/the-original-137-angular-product-and-a-fixed-generalized-jacobian.md)用两明确有理点、固定Γ=1073+840i和原142维Brandt表，286个Q的完整F_Q×等式通过；其中χ137(Q)=+时B_im^4=Z_Q^ξ。全Q恒等仍未证明，Hecke唯一线只能在实际几何值已进入同一整模块后使用，不能由Fitting包含或有限样本补足。

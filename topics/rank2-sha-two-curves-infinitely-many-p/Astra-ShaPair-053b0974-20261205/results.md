@@ -105,3 +105,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R114固定marked Hecke互反](results/R114-a-fixed-marked-hecke-correspondence-for-the-original-miller-value.md)在原Π的特征零模商及一个固定扩域的全split Q子列，构造两真实principal divisors，dlog与sigma互反给c^N v_Q(x)/v_Q(x0) modQ=Z_Q；保持ES逐cycle的1,Q重数。原Hamilton逐角标签尚未恢复；固定old-torsion广义Jacobian不能经非零elliptic map映到非挠Miller extension。
 
 - [R115原全角的真实component表示](results/R115-the-full-original-angular-product-on-a-second-prime-component-group.md)在另一个惯ℓ≡−1modp^a的D_(2,ℓ) Shimura曲线上，用原Hamilton Φ的Δf=(ℓ+1)f和固定p-unit degree修正，逐原Q标签精确实现Brandt一阶矩。它在ℓ-new Jacobian，仍欠与R114指定P,T的global compatibility；没有characteristic-zero oldΠ quotient。
+
+- [R116真实中心局部目标](results/R116-the-canonical-central-local-target-and-a-weaker-sufficient-comparison.md)给canonical χ_Q=F_J+V_J−[a_Q]、Z_Q=χ_Q(v)，且任何有用Q都迫H¹(Q_Q,E[p])=0、H¹(μp)≅H¹(J[p])；必须保混合中心。更弱的充分比较只需原Brandt一阶值对该Heisenberg中心有非零线性响应，允许固定单位/abelian误差；该响应与全Q恒等均未证。
