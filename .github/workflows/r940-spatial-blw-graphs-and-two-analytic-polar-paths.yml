@@ -1,0 +1,68 @@
+name: Measure complete initial chord-chain bounds with exact waist and polar anchors
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-two-initial-spatial-graphs-with-the-complete-polar-construction-and-both-true-sets-of-hard-labels.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {phase: .95, hard: 16010181373, sum: '63075a3a5043b8682c19859dd368388329a0c5b33857de10910e161cc896aef3', file: 'd180-phase4-negative-belt.npz', world: 16011977451, digest: '465ecb0702e3ad386af58d2a6f08df0d1018868be8483aca7e6c8cb116ca5bab', member: 'harmonic-world-macro0p95-1.npz'}
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore the single scalar solver and the actual hard and reference charts
+        run: |
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/eafd4eef1029cd01235aff2aa935f889293dd991" -o cap.py
+          test "$(git hash-object cap.py)" = 'eafd4eef1029cd01235aff2aa935f889293dd991'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/dfa4405b97782476fce340cc33dfc51b200d7281" -o squared.py
+          test "$(git hash-object squared.py)" = 'dfa4405b97782476fce340cc33dfc51b200d7281'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16005963481/zip" > initial.zip
+          echo '375ef4fad14dd9a66f86f5a0e4abb25ed7896f2ba434f9ccce0ef03645c093a4  initial.zip' | sha256sum -c -
+          unzip -oq initial.zip 'd180-phase0-whole-upper.npz' -d reference
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16006328926/zip" > cap.zip
+          echo 'f4121dfde193d07f8b7a8968ea63a148ec8083c1cf410d085402f28c5a37b5a7  cap.zip' | sha256sum -c -
+          unzip -oq cap.zip 'cut-cap-0-*.npz' -d cap
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/${{ matrix.hard }}/zip" > belt.zip
+          echo '${{ matrix.sum }}  belt.zip' | sha256sum -c -
+          unzip -p belt.zip '${{ matrix.file }}' > actual-hard.npz
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/68bda84470552becb6a2e11370de10113de32348" -o harmonic.py
+          test "$(git hash-object harmonic.py)" = '68bda84470552becb6a2e11370de10113de32348'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/97919cb9fce58618397dc50eb84a1c0cc0b9a61a" -o focus.py
+          test "$(git hash-object focus.py)" = '97919cb9fce58618397dc50eb84a1c0cc0b9a61a'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/931236dfc953ed0de351ffdd5a506639762be502" -o measure.py
+          test "$(git hash-object measure.py)" = '931236dfc953ed0de351ffdd5a506639762be502'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/85673b684a2fefe51866cd78efb7bdfbedc4911f" -o nested.py
+          test "$(git hash-object nested.py)" = '85673b684a2fefe51866cd78efb7bdfbedc4911f'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/f8edafd2160cff4e135147b96c14e446900c3aad" -o regional.py
+          test "$(git hash-object regional.py)" = 'f8edafd2160cff4e135147b96c14e446900c3aad'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/5bdf6c9e25ece57624a53aefd3b96b9d35933011" -o freewindow.py
+          test "$(git hash-object freewindow.py)" = '5bdf6c9e25ece57624a53aefd3b96b9d35933011'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/f6c185539e09bb8b31b799cb00baba6dfa7b61e6" -o audit.py
+          test "$(git hash-object audit.py)" = 'f6c185539e09bb8b31b799cb00baba6dfa7b61e6'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/0609e60242f3f36a2515a5f88f6f140b8fcd4dee" -o blw.py
+          test "$(git hash-object blw.py)" = '0609e60242f3f36a2515a5f88f6f140b8fcd4dee'
+          mkdir -p prev
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16014852409/zip" > windows.zip
+          echo '9dd6fcecc3d78bcfa184c976f06d02c500402027da32a9e3e15825e1dd247305  windows.zip' | sha256sum -c -
+          unzip -oq windows.zip 'initial-material-paths-and-free-polar-duals-*.npz' 'all-free-spatial-radius-windows.json' -d prev
+          python -m pip -q install numpy scipy cvxpy clarabel
+      - name: Compute the two physical graphs and save each before the full cap estimates
+        run: |
+          python blw.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: two-initial-blw-graphs-all-free-positions-and-analytic-polar-window-${{ matrix.phase }}
+          path: out/
+          if-no-files-found: warn
