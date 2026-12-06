@@ -1,0 +1,205 @@
+{
+  "status": "Numerical observation of an explicit complete material trial with a factored carrier; its continuous strong residual remains to be enclosed.",
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "harmonic": 1120,
+  "rows": [
+    {
+      "side": 0,
+      "harmonic": 1120,
+      "width": 18,
+      "cells": 384,
+      "length": 0.04,
+      "mapModes": 70,
+      "sampleAngles": 128,
+      "peak": 0.21023744184318902,
+      "peakAt": 0.011406250000000001,
+      "innerPeak": 0.007926940239877672,
+      "outerPeak": 0.21023744184318902,
+      "minJ": 0.4041076818857939,
+      "peakDriftMismatch": 1.69151103875653e-8,
+      "farWindowPeak": 6.917411844414217e-17,
+      "angularDerivatives": "trigonometric interpolation of the complete sampled factored residual",
+      "angularFlux": [
+        {
+          "delta": 0.001,
+          "root": 0.007926940239877672,
+          "primitive": 0.00006639829738689215,
+          "remainder": 1.6424378834995698e-7,
+          "total": 0.0001438887503621285,
+          "coreFactor": 0.000151122,
+          "primitiveFactor": 2.14898
+        },
+        {
+          "delta": 0.002,
+          "root": 0.007926940239877672,
+          "primitive": 0.00006639829738689215,
+          "remainder": 1.6424378834995698e-7,
+          "total": 0.00014421480136233027,
+          "coreFactor": 0.000324348,
+          "primitiveFactor": 2.13321
+        },
+        {
+          "delta": 0.004,
+          "root": 0.007926940239877672,
+          "primitive": 0.00006639829738689215,
+          "remainder": 1.6424378834995698e-7,
+          "total": 0.00014624440126172946,
+          "coreFactor": 0.000712564,
+          "primitiveFactor": 2.11743
+        },
+        {
+          "delta": 0.008,
+          "root": 0.007926940239877672,
+          "primitive": 0.00006639829738689215,
+          "remainder": 1.6424378834995698e-7,
+          "total": 0.00015228455938165168,
+          "coreFactor": 0.00161317,
+          "primitiveFactor": 2.10088
+        },
+        {
+          "delta": 0.0125,
+          "root": 0.21023744184318902,
+          "primitive": 0.00006483794789139377,
+          "remainder": 1.6424378834995698e-7,
+          "total": 0.0006487441037232346,
+          "coreFactor": 0.00277964,
+          "primitiveFactor": 0.99259
+        }
+      ],
+      "bestAngularPrice": 0.0001438887503621285,
+      "radialCoefficientDegree": 3
+    },
+    {
+      "side": 1,
+      "harmonic": 1120,
+      "width": 18,
+      "cells": 384,
+      "length": 0.04,
+      "mapModes": 70,
+      "sampleAngles": 128,
+      "peak": 62.91887715573672,
+      "peakAt": 0.0028645833333333336,
+      "innerPeak": 62.91887715573672,
+      "outerPeak": 0.0044442776933490994,
+      "minJ": 0.9193386094489696,
+      "peakDriftMismatch": 1.0297186001159292e-10,
+      "farWindowPeak": 0.00023483821996749796,
+      "angularDerivatives": "trigonometric interpolation of the complete sampled factored residual",
+      "angularFlux": [
+        {
+          "delta": 0.001,
+          "root": 49.670432105390525,
+          "primitive": 0.017163843784697097,
+          "remainder": 0.000003910952398064895,
+          "total": 0.036667552037117135,
+          "coreFactor": 0.00015182,
+          "primitiveFactor": 1.69697
+        },
+        {
+          "delta": 0.002,
+          "root": 49.670432105390525,
+          "primitive": 0.017163843784697097,
+          "remainder": 0.000003910952398064895,
+          "total": 0.043684376413883994,
+          "coreFactor": 0.000327339,
+          "primitiveFactor": 1.59785
+        },
+        {
+          "delta": 0.004,
+          "root": 62.91887715573672,
+          "primitive": 0.0000013094196737413883,
+          "remainder": 7.284058820449581e-9,
+          "total": 0.04565808551456983,
+          "coreFactor": 0.000725634,
+          "primitiveFactor": 1.53419
+        },
+        {
+          "delta": 0.008,
+          "root": 62.91887715573672,
+          "primitive": 0.0000013094196737413883,
+          "remainder": 3.977395695663088e-9,
+          "total": 0.10516953836082914,
+          "coreFactor": 0.00167148,
+          "primitiveFactor": 1.44607
+        },
+        {
+          "delta": 0.0125,
+          "root": 62.91887715573672,
+          "primitive": 0.0000013094196737413883,
+          "remainder": 3.977395695663088e-9,
+          "total": 0.18503802676571515,
+          "coreFactor": 0.00294087,
+          "primitiveFactor": 1.36583
+        }
+      ],
+      "bestAngularPrice": 0.036667552037117135,
+      "radialCoefficientDegree": 3
+    },
+    {
+      "side": 0,
+      "harmonic": 1120,
+      "width": 24,
+      "cells": 768,
+      "length": 0.04,
+      "mapModes": 70,
+      "sampleAngles": 128,
+      "peak": 0.20928954752459594,
+      "peakAt": 0.011380208333333334,
+      "innerPeak": 0.000678576045970221,
+      "outerPeak": 0.20928954752459594,
+      "minJ": 0.4040995391816767,
+      "peakDriftMismatch": 2.6870649741996336e-9,
+      "farWindowPeak": 6.911065526445992e-17,
+      "angularDerivatives": "trigonometric interpolation of the complete sampled factored residual",
+      "angularFlux": [
+        {
+          "delta": 0.001,
+          "root": 0.0005256428404060057,
+          "primitive": 0.00006610111904485446,
+          "remainder": 1.6096882881537837e-7,
+          "total": 0.00014213157727239594,
+          "coreFactor": 0.000151122,
+          "primitiveFactor": 2.14898
+        },
+        {
+          "delta": 0.002,
+          "root": 0.000678576045970221,
+          "primitive": 0.00006610111904485446,
+          "remainder": 1.6096882881537837e-7,
+          "total": 0.00014122982121108908,
+          "coreFactor": 0.000324348,
+          "primitiveFactor": 2.13321
+        },
+        {
+          "delta": 0.004,
+          "root": 0.000678576045970221,
+          "primitive": 0.00006610111904485446,
+          "remainder": 1.6096882881537837e-7,
+          "total": 0.00014045017963082367,
+          "coreFactor": 0.000712564,
+          "primitiveFactor": 2.11743
+        },
+        {
+          "delta": 0.008,
+          "root": 0.000678576045970221,
+          "primitive": 0.00006610111904485446,
+          "remainder": 1.6096882881537837e-7,
+          "total": 0.00013996733576908838,
+          "coreFactor": 0.00161317,
+          "primitiveFactor": 2.10088
+        },
+        {
+          "delta": 0.0125,
+          "root": 0.20928954752459594,
+          "primitive": 0.00001635346707790953,
+          "remainder": 4.155025418653523e-8,
+          "total": 0.0005979824428739382,
+          "coreFactor": 0.00277964,
+          "primitiveFactor": 0.99259
+        }
+      ],
+      "bestAngularPrice": 0.00013996733576908838,
+      "radialCoefficientDegree": 3
+    }
+  ]
+}
