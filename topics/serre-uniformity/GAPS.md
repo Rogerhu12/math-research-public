@@ -67,6 +67,10 @@ $
 \]
 其中 \(P\) 是真低曲线有理自由部分生成元。因而在同一个 R1912 浅分支，必要析取可加强为 \(v_*(J_{p,1})\ge2\) 或这个二处八可除条件。目前既未排全部八可除素数，也未排正 Robert 分支；这里辅助系数二的局部深度与上文变化 \(p\) 的 \(d\) 不同。详见 [完整 R1992](results/R1992-original-negative-weight-four-two-selmer-half-density-and-local-eight-divisibility.md)。
 
+- **R1997：原负权四的真三 Selmer、射线类群及低点交线**：[R1997](results/R1997-original-negative-weight-four-ternary-Selmer-ray-classes-and-low-local-points.md)：同一f₋χ−p的实际π有限群维数准确2k_p+2·1_{p23mod24}，k_p来自指定导子二/最大阶类群商。p11mod24且k_p=0迫负中央非零；中央零必有判别式−p或−4p且3全裂的三次域。高低模π³保留真三挠Bockstein交线，中央零进一步迫低曲线Sha[3]非零或生成元三处自由坐标三可除；p23的指定类群条件已支付前项。83精确例在ε=+仍非零，不推联合密度或全族单位。
+
+这把原负标签进一步接到真实射线类群、指定三次域和低点辅助三进自由坐标；尚未证明这些群或点条件对全部充分大原p不成立，原正Robert槽及全E覆盖也未改变。
+
 ## 5. 原节点的整群与有限 Selmer 非零门
 
 R1974 对每个固定的实际 $p,d,M,S$，把全允许导子的共同根化为同一个整 Brandt/Hecke 模的有限判据，并保留二、三部和真 CM 轨。有限逐例判定尚不证明所有节点都被检出。
