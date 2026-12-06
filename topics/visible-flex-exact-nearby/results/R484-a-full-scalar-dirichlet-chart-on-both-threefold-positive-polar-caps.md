@@ -89,3 +89,42 @@ $$
  =\big\langle (1+D)^2+(1+D)\dot D+h(h+\dot h)\big\rangle .
 $$
 Both $D$ and $\dot D$ are mean-free. The difference from one is at most $\|D\|^2+\|D\|\|\dot D\|+\|h\|\|h+\dot h\|<.00080284$. This proves strict monotonicity on the fixed-sign interval. A global closure still has to produce consistent traces at the cuts.
+
+## An explicit price for the principal part on all uncomputed frequencies
+
+A partial numerical Jacobian may use exact columns at the retained input frequencies and a diagonal expression on the remaining ones. The bounds here apply simultaneously to **every** remaining input direction. They do not remove any angular mode from the nonlinear Dirichlet-to-Neumann map.
+
+Write $n=3j$, $t_0=\delta\langle v\rangle/d_0^2$ and
+$$
+ U_j=\frac{(u^2-n^2)\,\delta v_j}{w\rho d_0(1+u/n)} .
+$$
+For the outward derivative $p=v_\tau$ the true differential satisfies
+$$
+ \left\|\frac{|D|(\delta p^\circ-|D|\delta v^\circ)}{w\rho d_0}\right\|
+     < .0431\|U\|+.00027|t_0|,\qquad
+ \left|\frac{u\,\delta\langle p\rangle}{w\rho d_0}-t_0\right|
+     <.0141\|U\|+.0010|t_0|
+$$
+for nonzero input variations. Both left sides vanish at zero. In the northern bridge clock replace $p$ by minus its bridge-clock value. In particular these bounds also hold on any subset of high input modes. The actual nonlinear residual must still include those modes. [Finite nonlinear graph and tangent evaluator](../notes/2026-12-06-e68bc6c3-amplitude-full-threefold-scalar-polar-boundary.mjs)
+
+To prove the estimates, identify sine and cosine coefficients by their positive frequencies. For the datum $T$ used in the theorem put $E=B(1+D)-T$, with the product understood in the sine basis. The exact angular output satisfies
+$$
+ p^\circ-|D|v^\circ=w\rho d_0 I E .
+$$
+The identity follows by substituting $T_j=(u-n)n\phi_j$ and $p^\circ/(w\rho d_0)=u\phi+I[B(1+D)]$. In the notation above let $e=.010847$, $x=.003$, $d=.0000012$, and abbreviate the rigorous bounds on $\|D_A D\|,\|\partial_\xi D|_A\|,\|\dot A\|,\|\dot D\|$ by $d_A,d_*,x_1,d_1$ respectively. We may use
+$$
+ E_0=(.0315+e)x+\beta d,\qquad
+ E_A=.0315+e+1.0315d+\beta d_A,\qquad
+ E_X=E_0+E_A x_1+(\beta+L_d)d_* .
+$$
+They bound $\|E\|$, $\|D_AE\|$ at fixed $d_0$, and $\|E+\dot E\|$ at fixed physical $v^\circ$. With fixed $d_0$ the map $U\mapsto\delta A$ has norm at most $(1-e)^{-1}$.
+
+At fixed $d_0$ the response of $\langle v\rangle/d_0^2$ to $U$ has norm
+$$
+ m_T\le \frac{\|h\|(h_A+h_d d_A)+\rho^2(9/64)\|L\|(L_A+L_d d_A)+d\,d_A}{1-e}<.000426 .
+$$
+This uses $\langle\delta D\rangle=0$. Put $i_v=1/(1-.00080284)$. For a total variation, $|\delta\xi|\le i_v(|t_0|+m_T\|U\|)$ and $|\delta\xi-t_0|\le i_v(.00080284|t_0|+m_T\|U\|)$. The first claimed row follows with coefficients $E_A/(1-e)+E_X i_v m_T$ and $E_X i_v$. For the mean row use
+$$
+ p_0=\frac wu\big[w+d_0\rho(1+a_0+\langle AD\rangle)\big].
+$$
+At fixed $d_0$ its normalized response has norm at most $m_A=(.013+d+x d_A)/(1-e)$. At fixed physical $v^\circ$ its normalized $\xi$ derivative differs from one by at most $m_X=.013x+xd+.013x_1+x_1d+xd_1$. Hence the second pair of coefficients is at most $m_A+(1+m_X)i_vm_T$ and $(.00080284+m_X)i_v$. The rational budget above checks all four strict inequalities.
