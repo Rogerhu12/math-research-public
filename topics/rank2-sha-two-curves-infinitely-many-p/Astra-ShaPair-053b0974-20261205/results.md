@@ -111,3 +111,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R117固定两地参数](results/R117-one-fixed-parameter-for-the-old-colour-and-split-angular-direction.md)用同一fixed Shimura曲线、canonical Π-eigenvertical divisor与固定G，在ℓ0精确读原整数权、在Q的ordinary ST切向精确读原角，给原B_im⁴的全字面式。两地值尚未连接成同一Kummer类；固定ℓ0也不保几乎所有p的component character。
 
 - [R116全模数余子式](results/R116-supplement-the-full-torus-value-as-an-oriented-frobenius-cofactor.md)对每个m|Q−1无除N地给det(F−1:V_m/μ_m→J[m])=Z_Q^((Q−1)/m)，m=Q−1恢复完整Z_Q。该fixed one-motive的标记余子式有真中心响应；任何特征p普通Frobenius特征多项式沿该中心皆不变，不能替代它。
+
+- [R118实际单份残余商](results/R118-a-normalized-single-residual-quotient-at-the-auxiliary-division-prime.md)从原图gradient、monodromy radical、唯一Frob lift及BLR取得真实ℓ-new Jacobian中的一份VΠ与极化商，原角奇异行的标量完全归一；η后为ρ⊕barρτ137。component零不等于完整local零，同一纯Π copy的Weil自配恒零，mixed中心仍欠。

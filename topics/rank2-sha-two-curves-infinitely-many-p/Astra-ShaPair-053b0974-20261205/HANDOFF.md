@@ -41,13 +41,15 @@ R1–R110的详细接口归档至[最近交接](notes/handoff-interfaces-through
 - [R116全模数余子式](results/R116-supplement-the-full-torus-value-as-an-oriented-frobenius-cofactor.md)对每个m|Q−1无除N地给det(F−1:V_m/μ_m→J[m])=Z_Q^((Q−1)/m)，m=Q−1恢复完整Z_Q。该fixed one-motive的标记余子式有真中心响应；任何特征p普通Frobenius特征多项式沿该中心皆不变，不能替代它。
 - R117用fixed G在ℓ0与Q两处精确读原权和角；canonical eigenvertical的generic restriction为零。固定ℓ0不保所有研究p的component character，两个局部读数没有自动成同一Kummer类。
 
+- [R118实际单份残余商](results/R118-a-normalized-single-residual-quotient-at-the-auxiliary-division-prime.md)从原图gradient、monodromy radical、唯一Frob lift及BLR取得真实ℓ-new Jacobian中的一份VΠ与极化商，原角奇异行的标量完全归一；η后为ρ⊕barρτ137。component零不等于完整local零，同一纯Π copy的Weil自配恒零，mixed中心仍欠。
+
 原C表与完整wild预算作为备线保留。普通Hecke唯一线、固定或变模数非零minor、prime-to-p扩域的新角色均不自动给原bad条件。只将完整证明列results，数证留notes；主目标未完成。
 
 ## 实际同步与规则
 
 03:34恢复后已重建部分克隆，随后完整结果逐条native push。14:03终端恢复但旧scratch丢失，重建partial/sparse公库后最后确认public actual pull为2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private为2026-12-06 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。根与题面规则未变；13:53 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端04:41至14:03失联时仅按根8/17用API小文本续交，API读不记为actual pull；公库已衔接远端提交，R113用native commit/pull/rebase/push完成；14:15终端再断，API小文本续交。私库首次重建index-pack失败，depth1 partial重试已成功并actual pull，私根规则仍同blob。#85 已于06:27:18 UTC以comment7452988062补交先前五项；R103以comment7453019126、7453221850附号；R104以comment7453260109（06:51:02 UTC）附两项提交号；实际半周期于07:03:05 UTC以comment7453399011附ab75cc63。R104–106及R107续交均已协调；#85 comment7456279262补交R108/R109；最新comment7458616018附R108续项至R112提交号及待证Miller等式，旧回执见归档。
 
-- public_read_commit: 5cac60194d2f487ccf4950c13f5842f0447eaccf
+- public_read_commit: aaea05fe3df844f2b29b5400f129b21bc1e5c30b
 - private_read_commit: 6338b25805ef59625f384caeb42757d6953c1f03
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
