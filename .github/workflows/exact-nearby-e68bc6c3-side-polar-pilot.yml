@@ -1,0 +1,53 @@
+name: Exact nearby positive material side polar crossings
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/exact-nearby-e68bc6c3-side-polar-pilot.yml"
+      - "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/side-ann-polar.mjs"
+
+permissions:
+  contents: read
+
+jobs:
+  polar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 140
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/results/R395-positive-cap-budget.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-root-moment/
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-cap/validate.cjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-exact-384-mixed-cap-input.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-center/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-parametric/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-inner/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-first-faces/receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.22.3"
+      - name: Certify the two full polar circles across the closed subinterval
+        working-directory: topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip
+        env:
+          R422_MATERIAL: "1"
+          R422_EIGHTH: "3"
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/side-ann"
+          node side-ann-anchor.mjs 1 .4375 "$work/surface-m"
+          node side-ann-anchor.mjs 1 .453125 "$work/surface-zero"
+          node side-ann-anchor.mjs 1 .46875 "$work/surface-p"
+          node side-ann-trial.mjs "$work" "$work/trial.gz"
+          node side-ann-geometry.mjs .4453125 .0078125 "$work/geo.json"
+          gzip -cd "$work/trial.gz" | sha256sum
+          sha256sum "$work/geo.json"
+          node side-ann-polar.mjs "$work/trial.gz" "$work/geo.json"
