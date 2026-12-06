@@ -39,7 +39,7 @@ class Fixture:
         x=data['upper'][::sa];n=data['normal'][::sa];y=data['lower'][::st];m=data['lower_normal'][::st]
         self.xx=[x+(s*R*n)//U for s in (-1,0,1)]
         self.yy=[y+(s*R*m)//U for s in (-1,0,1)]
-        self.n=n;self.m=m;self.loss=data['loss']
+        self.n=n;self.m=m;self.loss=data['loss'];self.pole_radius=1614004
         self.norms=[normup(p) for p in self.xx]
         self.dist=ceildiv(data['distance'][::sa,::st]*1000002,1000000)
     def test(self,A,den,dq,depth):
@@ -54,7 +54,7 @@ class Fixture:
         upper=pack(C,self.dist+err[1][:,None])
         # At pi/4 the two opposite short initial labels have terminal midpoint equal to the true pole.
         # Their fixed lid partners are opposite, so |pole| <= 1.000002 * 1.614.
-        upper=np.vstack((np.array([[0,0,0,1614004]],dtype=np.int64),upper))
+        upper=np.vstack((np.array([[0,0,0,self.pole_radius]],dtype=np.int64),upper))
         v=self.dist-loss(abs(n[:,None,2])-dq-8)-loss(abs(self.m[None,:,2])-2)+err[1][:,None]
         lo=int(np.max(C[:,:,2]-v));hi=int(np.min(C[:,:,2]+v))
         if lo>hi:return True,1
