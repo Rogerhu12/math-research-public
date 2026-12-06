@@ -1,0 +1,54 @@
+{
+  "plan_path": "parameters/contact_H040_fixed_free75_curvature_at_measured_inner_tensile_maximum_4f20805d.json",
+  "face_registration": [
+    "parameters/contact_H040_out75_two_measured_phase_fields_radial96_4f20805d.json",
+    "fc906ac426931a04141e2f95b9b20e50459e1bb8da7521c8812d5b4ffc7d8402"
+  ],
+  "matched_faces": [
+    "results/contact_H040_soft270_2048_and_separate_fixed75_faces_4f20805d.json",
+    "864175713241d00dc95b4b8fd7ecfab0bdf466e8447826a55d2f22012b354be3"
+  ],
+  "physical_plan": [
+    "parameters/contact_H040_fixed_free_out75_K24_M12_actual_G3_material_G5_4f20805d.json",
+    "ae4f9258936fd59cba7ff266feab97c4cb2818a4c4bbb7aabf039e79d275394f"
+  ],
+  "archive_id": 15908582130,
+  "archive_sha256": "4e9492cf2330ca19a299b4a16b9656c0fd637f384fdee126c1b11b86871a2e02",
+  "x_sha256": "855bd7c767c3bd48b8183d94b820e912d3c14527c87554dd19c0f56812e6744b",
+  "operator": "4f732cb4ddf87ce1ee2274338712163ba1228ecebdb1d622cd94ca591618cb8f",
+  "inner_tensile_maximum": {
+    "strain": 0.006152309251961542,
+    "chart": "shoulder",
+    "side": -1,
+    "q": 0.03208635283417598,
+    "u_rad": 3.3870295796514958,
+    "sample": "hotspot zoom 2"
+  },
+  "force_members": {
+    "field/reference_arrays/contact_gradient.npz": "f9b02f3c0dfadb3f755784629840b0421e81f8013e107f7e07d097af55fb2aca",
+    "field/reference_arrays/contact_travel_gradient.npz": "fcbd5cb0ed481a5d96907e33bde91e82434f8e0c914d30ac8d4a9605a79ac209",
+    "field/reference_arrays/fixed_gap_travel.npz": "265fda8cbd5367c1a5c00c73cb307ec68cd7b67a92c51757ada4825b6108db3a",
+    "field/reference_arrays/projected_total.npz": "c0dc0ba4705beb406a3253034524082209f9d091c245e2b2d6f65fdefc1b7a33",
+    "field/reference_arrays/shell_gradient.npz": "591c91773e91dc99c2da7a6bcce1b4ba1639ab329a1a3dabbffa784c5b5e4574"
+  },
+  "implementations": {
+    "scripts/contact_H040_out75_two_measured_phase_fields_radial96_4f20805d.py": "6f079321886560450b58e88bc3c631475b819b1c5f8f81ba57a5b6a25d5ee989",
+    "scripts/contact_H040_from_actual_G3_to_enriched_G5_4f20805d.py": "13df5f19f6b57e65ec0c6b1c199fd8769c0af775045c9e3469bff4699adaf680",
+    "scripts/contact_H040_free_K24_material_peak_chart_4f20805d.py": "4ef0dde8ec7b6b582e642769c8b9f86a1b90a03870fcc0a994bf22da30174e4d",
+    "scripts/contact_H020_fixed90_last_G5_secants_4f20805d.py": "83573a262f4f7e0ac45306a7802c85efa84d45cf131216424f48314bf8bb4f66",
+    "scripts/contact_K24_retained_geometry_phase_columns_4f20805d.py": "1b70af37ef4fe9059e1fc19c0d4f3f3e8d46cb81f0eef9412fc05f7bf1356ff2",
+    "scripts/contact_readback_4f20805d.py": "89a0b6c094aa5b1f5274bd3e0e1cf82f343c55f05f69b52c187b59004c6b7fc3",
+    "scripts/contact_H040_soft_free270_three_measured_peaks_next_displacement_space_4f20805d.py": "343c58985ea2511c843e3e77e2fe8f77e38931a83f8726e261b44f8573de647d",
+    "scripts/contact_H080_fixed_free50_phase_K36_equilibrium_4f20805d.py": "9532fb9b221582e6a1fad53532dfddb5aaad52dd2b06e7156cd53f6fcd0cd31c",
+    "scripts/contact_H080_fixed_free50_half_radius_at_measured_membrane_peak_4f20805d.py": "c4959a26438a245d6bac7cf4ce9bdb28ba4e690e496964fc5d84e778a5b974fc",
+    "scripts/contact_H080_fixed_free50_six_windows_with_original_K36_equator_rows_4f20805d.py": "fbb58b141e0f819038775b99d2595cd3c84bb1e62bcb3fbf73ca05419bdff770",
+    "scripts/contact_footprint_shell_embedding_4f20805d.py": "eb3d743a3afa7c40126c38d7df7eef9365208bbb291151a9b8c07b9c32e16ae2",
+    "scripts/contact_H040_strain_peak_material_windows_4f20805d.py": "c1ded65f5cfba3b6f9b5711f0cc39a274ad3abb16de72e0d963072e49b9c422b",
+    "scripts/contact_material_footprint_ritz_4f20805d.py": "5d30576c8f63d93b647ea86f4b7fbabb5c5021dc810534a1048d01b7ad0828d6",
+    "scripts/contact_footprint_source_work_4f20805d.py": "f0dc9343abc18cae11d3fabafc71473f196d2015bfd7fb58f3ea0516cbeba918",
+    "scripts/contact_material_phase_on_pressure_footprints_4f20805d.py": "f2de63bcf5509350f95e25f211dcaee7c44e7f6c441da32da348a106f6268622",
+    "scripts/contact_H040_M16_pressure_footprint_correct_4f20805d.py": "1e6ede2c1bca5444bf7cfeb6721dfc4bdcd65bc0234768690ec1e96f133df324",
+    "scripts/contact_pressure_retained_phase_frame_4f20805d.py": "95288be801c8f2ebab807b1b6a1d5a2f9cfc6f94f245ff90bbf16822690e909f",
+    "scripts/contact_F15_held_face_peaks_4f20805d.py": "5aa0ed89f1d89fc341b12ded058c06cfc4ac077dcced4364560c5091dd9d2091"
+  }
+}
