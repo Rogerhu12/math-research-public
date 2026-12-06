@@ -168,6 +168,10 @@ def main():
                   "q151-completed-publication-censuses-and-transport-records-v1", "completed_publication_transaction"),)
     catalogs += (("archived_completed_runtime_and_coordinate_transport_checks_4f20805d.json",
                   "q151-completed-runtime-and-coordinate-transport-checks-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_completed_corrector_cache_read_receipts_4f20805d.json",
+                  "q151-finished-execution-and-publication-receipts-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_completed_run_operations_and_merge_receipts_4f20805d.json",
+                  "q151-finished-execution-and-publication-receipts-v1", "completed_publication_transaction"),)
     for filename, schema, member in catalogs:
         registry = receipts / filename
         if not registry.exists():
@@ -177,6 +181,8 @@ def main():
             raise ValueError("Different registered source timing and cache reports")
         if member == "completed_publication_transaction":
             registered_digests = {
+                "archived_completed_corrector_cache_read_receipts_4f20805d.json": "16682358556e21cea1f2a51e532146e7554b9b43324a2c64c717c102b21d150b",
+                "archived_completed_run_operations_and_merge_receipts_4f20805d.json": "6e284ed15cc31d21b6d59dd9a75c8d5d874bd42d1c8622f03eb011c18826f180",
                 "archived_completed_runtime_and_coordinate_transport_checks_4f20805d.json": "39a76714bfdda8d7288e5527025a3c797f790ce9c6d37ac1a139d34e91e7f220",
                 "archived_workflow_censuses_and_completed_transport_statistics_4f20805d.json": "4ac46f5750968a50c427291b1e4eec0dfa2ed60c1aa2b9a8f923033a8a63af65",
                 "archived_early_publication_progress_and_applied_copy_registrations_4f20805d.json": "16c925cb546fde41518c4bbca34d0831f8f3a71332ca7767e26b43484438b46a",
@@ -335,6 +341,23 @@ def main():
                 source_statistics = (len(parts) == 5 + len(suffix) and parts[:2] == ("results", "runs")
                                      and parts[2].isdigit() and re.fullmatch(r"extension-1-[A-Za-z0-9._-]+", parts[3]) is not None
                                      and parts[4] == "output" and parts[5:] == suffix)
+            completed_operation_names = {
+                "cache_use_receipt": ("corrector_resume_cache_use.json",),
+                "closed_error_trace": ("failure_small.json", "failure_execute.json", "failure_chronological_archive.json", "failure_select.json"),
+                "completed_cache_execution": ("cache_driver.json",),
+                "completed_corrector_timing_summary": ("predecessor_material_tangent_refreshes.json",),
+                "native_runtime_environment": ("native_runtime_probe.json", "native_runtime_attempts.json"),
+                "publication_merge_receipt": ("source_manifest_merge_4f20805d.json",),
+            }
+            allowed_names = completed_operation_names.get(item.get("record_type"))
+            if allowed_names:
+                parts = name.parts
+                in_case = (len(parts) >= 5 and parts[:2] == ("results", "runs") and parts[2].isdigit()
+                           and re.fullmatch(r"extension-[0-9]+-[A-Za-z0-9._-]+", parts[3]) is not None)
+                case_document = (len(parts) == 5 and item["record_type"] == "publication_merge_receipt")
+                output_document = (len(parts) >= 6 and parts[4] == "output"
+                                   and item["record_type"] != "publication_merge_receipt")
+                source_statistics = in_case and name.name in allowed_names and (case_document or output_document)
             current_receipt = name.parent == Path("results/source_receipts") and (original_sources or prior_inputs)
             matches = ((current_receipt or old_progress or applied_copy_registration or workflow_census or source_statistics)
                        and item.get("git_mode") == "100644")
