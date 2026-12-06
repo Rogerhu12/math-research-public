@@ -580,3 +580,10 @@ n=2 的真父层 Θ₀=0 使 Σu²Θ₂ 在 char0 精确零，先整除 p 后得
 已证明的中间结果；完整证明：[R102-supplement-the-common-half-period-germ-and-five-critical-values.md](results/R102-supplement-the-common-half-period-germ-and-five-critical-values.md)。
 
 固定 T₀ 的 g=ζ(z−T₀)−ζ(−T₀) 给共同 Honda pullback Γ；完整 CM logarithmic difference 证明其非共振部分真整且正是 h 的确定部分。原第一矩精确消去两个允许共振，故原 plus 检验是同一 Γ 的整投影。恢复 Γ_p 的1/p项时保留 R₁/p 和 R₀/p²，canonical c*=(pΓ_p)⁻¹给无歧义的全标量公式。全部旧极点、T₀极点与 quasi-period residue 经完整轮廓法给 V_{a,n} 的真实 Hecke 值；原通常∞只需 Sel_p≥3，R₀的全 residual bound 足以去最后低项。所得五值组合是原检验，仍须控制实际 p-adic cancellation。
+
+
+### R102 补充：三个高权纯临界值的完整 residual 估值界
+
+已证明的中间结果；完整证明：[R102-supplement-higher-pure-critical-values-and-the-remaining-mixed-carry.md](results/R102-supplement-higher-pure-critical-values-and-the-remaining-mixed-carry.md)。
+
+在原ω^p local unit module 上，p^s l_{p+s(p²−1)}（s=0,1,2）都真整且首位分别l_p、−l_p、l_p。原极小复形的signed minors和逐列通常有限行给 v_p V_{0,p+s(p²−1)−1}≥dim Sel_p−s，两曲线均保完整旧条件与Euler因子。原通常∞时五值公式的三个纯项连同所带分母全部消失，剩三混合项；R₁/p 的真实carry不能仅由首位消失删除。

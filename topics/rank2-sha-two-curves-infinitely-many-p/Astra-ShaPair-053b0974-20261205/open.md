@@ -59,3 +59,8 @@
 ### R102 补充：共同半周期芽与原 plus 行的五个临界值之后
 
 原 plus 检验已化为共同半周期芽的整投影及五个确切混合临界值；恢复1/p共振的 carry 全保留，尚无水平 p-adic 非消失。 完整结果见[R102 补充：共同半周期芽与原 plus 行的五个临界值](results/R102-supplement-the-common-half-period-germ-and-five-critical-values.md)。
+
+
+### R102 补充：三个高权纯临界值的完整 residual 估值界之后
+
+原高权纯值保持 residual Selmer 界；usual∞时原plus精确减至三混合项，真正 R₁/p carry 仍保留，未推出水平非零。 完整结果见[R102 补充：三个高权纯临界值的完整 residual 估值界](results/R102-supplement-higher-pure-critical-values-and-the-remaining-mixed-carry.md)。
