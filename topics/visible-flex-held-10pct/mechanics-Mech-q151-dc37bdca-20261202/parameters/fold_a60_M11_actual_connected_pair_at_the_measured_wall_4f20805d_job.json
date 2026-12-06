@@ -1,0 +1,18 @@
+{
+  "name": "a60-M11-connected-affine-well-and-saddle-from-original-middle-and-endpoint-work",
+  "script": "fold_a60_M11_actual_connected_pair_at_the_measured_wall_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a60_M11_actual_connected_pair_at_the_measured_wall_4f20805d.json",
+    "--request-sha",
+    "65722e5572e8d71f98213e4c2d9bf10a35bc4bdf1fc148157a963ab7f4147d33",
+    "--minutes",
+    "265"
+  ]
+}

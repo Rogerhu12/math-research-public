@@ -1,0 +1,35 @@
+{
+  "h_mm": 0.0019089911941051888,
+  "angle_deg": 60,
+  "K": 65,
+  "work_request": [
+    "parameters/fold_a60_M11_actual_well_and_saddle_material_work_4f20805d.json",
+    "c8f37c808191c161cf34526d368521909ea2adb8ff137045668b880f219801f6"
+  ],
+  "added_work": [
+    "results/source_receipts/a60_M11_measured_virtual_work_at_the_two_affine_M9_roots_4f20805d.json",
+    "dbaa49546dc3eeafca3dede2b9aacfc9febd17a48c216283374b21a0597d2b82"
+  ],
+  "middle_archive": {
+    "run_id": 47473411933,
+    "archive_id": 15919805973,
+    "archive_name": "q151-extension-47473411933-1-fold-a60-own-3745-wall-derivative-and-relaxed-force-flanks",
+    "archive_bytes": 1687744943,
+    "archive_sha256": "e59094cbe01912a30b994fe6cab0eec11f2c27838e4a08ce650ece75ae1827ce",
+    "source_commit": "52553fd7bbf4b7357bdf04de90d0fc969d2a1b3b"
+  },
+  "middle_receipt": [
+    "results/source_receipts/a60_actual_3745_wall_reaction_and_three_positive_thickness_sections_4f20805d.json",
+    "6102c366f2fe65229e4e1d32bbff5128496ee0598c628deeed0805cc2d954552"
+  ],
+  "operators": {
+    "scripts/fold_a60_M11_endpoint_work_with_measured_affine_frame_replay_4f20805d.py": "e9594b6fb1b48da2780a436801b7b4f1e4129c0ea764ed2887b868103079e1cc",
+    "scripts/fold_a90_M13_connected_pair_from_measured_added_work_4f20805d.py": "93ba19069bc488a978dc3ac21e1d81c92f25bee701d7ac8dc53d2dcd1e05fcef",
+    "scripts/fold_a90_M13_retained_source_at_an_embedded_M11_field_4f20805d.py": "87258af13f23eedcb0c0376c54862cc8e027b4145f8865a849a82a8068e4f2e1",
+    "scripts/fold_a90_M13_original_endpoint_and_middle_sources_4f20805d.py": "69e4b22b2f7b9e6c618850f956332a44495ba1c0b1b947d2614b6fea7d62d1ff",
+    "scripts/fold_K65_angular_deformed_border_4f20805d.py": "615afec2250a25612461b218d5375d51fc5d75b0ecbeaaed4af5542641e9d680",
+    "scripts/fold_a60_M11_actual_connected_pair_source_archives_4f20805d.py": "bf3411f0d166b1e21c11791c3bb6ff960db51187e3262d0ab292abd523bbb9e0",
+    "scripts/fold_a60_M11_connected_affine_material_section_4f20805d.py": "00ac3114ee4cef00ff878addc1645e2130baf9115261c882314ffea7eece55d5",
+    "scripts/fold_a60_M11_actual_connected_pair_at_the_measured_wall_4f20805d.py": "95a77c8bb2f236b0132cdb0fa04ec5e0c19fc46bb6cf7ebf12f760b0b276fb76"
+  }
+}
