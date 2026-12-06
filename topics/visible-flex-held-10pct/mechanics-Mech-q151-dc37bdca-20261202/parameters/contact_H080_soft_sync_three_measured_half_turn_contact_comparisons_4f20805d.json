@@ -1,0 +1,39 @@
+{
+  "reader_archive": {
+    "id": 15971944659,
+    "bytes": 43776,
+    "sha256": "0916ddc1f02579e2de4b6b8149b80e8cdac5bd683d2c6ecc6fdcfb44f63a8c16"
+  },
+  "sources": {
+    "manifest": {
+      "path": "results/runs/47613133039/extension-1-read-H080-half-turn-a60-fold-and-a30-K81-M11-original-archives/run.json",
+      "ref": "c6d3c068b29d936077938553a80c6fe930367fff",
+      "bytes": 5026,
+      "sha256": "1eec5fcd41830aa27f1ca8b997a129309975363f3030419d7c1d460e904ab3e2"
+    },
+    "actual": {
+      "path": "results/runs/47613133039/extension-1-read-H080-half-turn-a60-fold-and-a30-K81-M11-original-archives/output/H080_halfturn/actual_half_turn_contact_replay.json",
+      "ref": "c6d3c068b29d936077938553a80c6fe930367fff",
+      "bytes": 12039,
+      "sha256": "d8b9f868ae2871bcf974239c33141e0791ecfa1ffa945486b3c0e1d421b03f99"
+    },
+    "binding": {
+      "path": "results/runs/47613133039/extension-1-read-H080-half-turn-a60-fold-and-a30-K81-M11-original-archives/output/H080_halfturn/held_half_turn_registered_sources.json",
+      "ref": "c6d3c068b29d936077938553a80c6fe930367fff",
+      "bytes": 9053,
+      "sha256": "33eeb81cc22b0a60fbd76936df35639e2c9eb27837c07ba7c06ea66486b0b6e4"
+    },
+    "readback": {
+      "path": "results/runs/47613133039/extension-1-read-H080-half-turn-a60-fold-and-a30-K81-M11-original-archives/output/H080_halfturn/original_half_turn_comparison_receipt.json",
+      "ref": "c6d3c068b29d936077938553a80c6fe930367fff",
+      "bytes": 1022,
+      "sha256": "d53afc3a6a6d5e92b56a39f69a41c4c8aa399469b8cadfb59529f7f4ca5b07e9"
+    },
+    "formal": {
+      "path": "results/contact_H080_soft_sync_206_accepted_first_return_prefix_4f20805d.json",
+      "ref": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca",
+      "bytes": 59311,
+      "sha256": "6b0c6cb70b13bea6e10c240ae41d0bdc03ef67a2241c62eba9b9d43b730bb0f3"
+    }
+  }
+}
