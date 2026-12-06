@@ -1,0 +1,93 @@
+name: Saved exact cap metrics with simultaneous rim chords
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/run-unmollified-convex-stadium-cap-realizations-20261206.txt']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual-dynamic-convex-cap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      SOURCE_DIR: topics/visible-flex-new-mechanism/scripts
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_realize_the_unmodified_intrinsic_stadium_metrics_and_export_final_edge_lengths.cpp
+            /topics/visible-flex-new-mechanism/scripts/r940_check_two_rim_chords_and_every_flipped_edge_on_the_saved_upper_cap_metrics.py
+            /topics/visible-flex-new-mechanism/scripts/r940_recover_the_complete_asymmetric_stadium_cap_at_nonzero_auxiliary_convex_seam_shifts.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_asymmetric_plane_cut_stadium_caps_with_physical_six_jets_and_two_regular_material_charts.py
+      - name: Check project rules and four scientific file identities
+        run: |
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = 54ea7190110fd3437ef032ea4d51363d401ac264
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_realize_the_unmodified_intrinsic_stadium_metrics_and_export_final_edge_lengths.cpp)" = 1cc4d72afeb1fb02edb1ca325e7b0348936e6c74
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_check_two_rim_chords_and_every_flipped_edge_on_the_saved_upper_cap_metrics.py)" = 14b74e7ac913cbd1b5c97d8673f4a6766d630f2b
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_recover_the_complete_asymmetric_stadium_cap_at_nonzero_auxiliary_convex_seam_shifts.py)" = 4e3b85352f7b99f0eb431a58800d6c9941d70d8d
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_asymmetric_plane_cut_stadium_caps_with_physical_six_jets_and_two_regular_material_charts.py)" = eafd4eef1029cd01235aff2aa935f889293dd991
+      - name: Build the pinned weighted convex embedder with full material trace
+        run: |
+          mkdir -p "$RUNNER_TEMP/cap-build"
+          cd "$RUNNER_TEMP/cap-build"
+          git init -q geometry-central
+          git -C geometry-central remote add origin https://github.com/nmwsharp/geometry-central.git
+          git -C geometry-central fetch -q --depth=1 origin d30963c14a74365a5de5501fcf1d231e9152e235
+          git -C geometry-central checkout -q FETCH_HEAD
+          git -C geometry-central submodule update -q --init --recursive --depth 1
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path('geometry-central/src/surface/embed_convex.cpp')
+          s=p.read_text();old='flipToDelaunay(*currentMesh, intrinsicTriangulation->edgeLengths);'
+          assert s.count(old)==1
+          constructor='new IntegerCoordinatesIntrinsicTriangulation(originalMesh, *originalMetric);'
+          assert s.count(constructor)==3
+          p.write_text(s.replace(old,'intrinsicTriangulation->flipToDelaunay();').replace(constructor,constructor[:-2]+', 0.);'))
+          PY
+          if ! test -e /usr/include/eigen3/Eigen/Core; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq libeigen3-dev
+          fi
+          cp "$GITHUB_WORKSPACE/topics/visible-flex-new-mechanism/scripts/r940_realize_the_unmodified_intrinsic_stadium_metrics_and_export_final_edge_lengths.cpp" driver.cpp
+          cat > CMakeLists.txt <<'CMAKE'
+          cmake_minimum_required(VERSION 3.16)
+          project(stadiumconvex LANGUAGES CXX C)
+          add_subdirectory(geometry-central)
+          add_executable(stadiumconvex driver.cpp)
+          target_link_libraries(stadiumconvex PRIVATE geometry-central)
+          CMAKE
+          cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_FLAGS_RELEASE="-O1 -DNDEBUG" -DGC_EIGEN_LOCATION=/usr/include/eigen3
+          cmake --build build --target stadiumconvex --parallel 2
+      - name: Restore the exact original metric input and retain the portable solver
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p old-inputs exact-input-cap-fields
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16009072539/zip" > "$RUNNER_TEMP/saved-inputs.zip"
+          echo "8eb4496ce7c3e7a845f8a58279979e0f03d9033f0197944f718971d6f9d5e10f  $RUNNER_TEMP/saved-inputs.zip" | sha256sum -c -
+          unzip -qo "$RUNNER_TEMP/saved-inputs.zip" -d old-inputs
+          cp "$RUNNER_TEMP/cap-build/build/stadiumconvex" exact-input-cap-fields/
+      - name: Audit unmodified cone metrics and the simultaneous chord constraints
+        run: |
+          python3 -m venv "$RUNNER_TEMP/polycap-venv"
+          "$RUNNER_TEMP/polycap-venv/bin/pip" install --only-binary=:all: numpy==2.5.5 scipy==1.18.1
+          "$RUNNER_TEMP/polycap-venv/bin/python" "topics/visible-flex-new-mechanism/scripts/r940_check_two_rim_chords_and_every_flipped_edge_on_the_saved_upper_cap_metrics.py" --archive old-inputs --exe "$RUNNER_TEMP/cap-build/build/stadiumconvex" --out exact-input-cap-fields
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: unmodified-cap-metric-fields-and-solver
+          path: exact-input-cap-fields/
+          if-no-files-found: warn
+          retention-days: 45
