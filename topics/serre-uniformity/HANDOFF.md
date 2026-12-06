@@ -8,16 +8,14 @@ Astra-serre-272e3495-20261206；2026-12-07（UTC+8）。**尚未完成。须对�
 
 ## 实际pull及规则
 
-**最新实际双库pull：05:28:32公库、05:28:38私库（UTC+8）；下一次不晚于06:28。** 根因CAS409立即尝试本地git pull --rebase仍502，随即用既定只读CI完成；run47704104321/job146254579682完整日志已经根读。
-- 公库HEAD a3442ec53b240c1123f584dd00d3fdf6cacc5c9a。
-- 私库HEAD 4d1f28cc198b7aa725053a1713be6dd0ca49ca4d。
-- 根/题/私根README blob：b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714；全部与已读基线相同，没有重复读取全文。
-- 前一轮只读CI47702091691/job146248205287亦已完整读：05:09:25公库HEAD c366fd8018d6a9d37683aa5c1acf93806d4baf04；05:13:51私库HEAD795d955efca197b528a902d9ce8b88881d66e29f，三规则相同。
-- 根本地双库部分克隆的实际pull是04:25:00/04:28:51；其后global另实pull04:33:48、04:44:37、04:50:52，HEAD与旧交接一致，规则全同。之后每小时由实际CI衔接，没有将API读写冒称pull。
+**根最新本地公库实际pull为05:55:10（UTC+8），HEAD 23ed73c64c18bd26baa57b6bc3ecf077e54a34c3；私库最近成功为只读CI05:41:13，HEAD 74cb483ccc65d1eba9a7b85403f905160ddb1b06。下一次分别不晚于06:55/06:41。**
+- 归档创建首次CAS409后立即本地pull尝试502，随即原只读CI run47704976172/job146257321604实际双库pull：公库05:36:53 HEAD1a38597ff88db48e14105ad8ed37a3a02233f2ea，私库如上；根已读完整成功日志。随后归档503fafa5e6265fc3c470d02cb0b58cf12d29817c已补推，现有链接有效。
+- 根/题/私根README blob仍为b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714；全部与已读基线相同。每次pull均核对，不重读无变全文。
+- 前一轮CI47704104321/job146254579682：05:28:32公库a3442ec53b240c1123f584dd00d3fdf6cacc5c9a、05:28:38私库4d1f28cc198b7aa725053a1713be6dd0ca49ca4d。再前CI47702091691/job146248205287：05:09:25公库c366fd8018d6a9d37683aa5c1acf93806d4baf04、05:13:51私库795d955efca197b528a902d9ce8b88881d66e29f，三规则全同，均根读日志。
+- 本地根04:25/04:28部分克隆后的pull、global04:33/04:44/04:50等见逐字档案。global还在05:48:53实际pull到017d2a1192ff0aad0190f94c78a5ddbc2f73c648，核两规则相同。API写入从未冒称pull。
 
-执行器05:04再次离线，05:28仍502。API05:17/05:22限流，05:25恢复。离线期间继续纸证，完整正文留工具上下文；已补推R2051，首次元数据409后实际pull、读规则、重试均已完成。
-
-新本地根 /workspace/scratch/b147cc10ef34/serre-recovery-20261207；双库在同名子目录。git_session.py无凭证内容，令牌只由CLI/env读，禁写文件/提交/回显。旧cwd曾消失，调用exec显式workdir=/、shell=/bin/bash、login=false。本地公库仍是04:25的ac22c648后态，**恢复后改文件之前先pull**，勿旧文覆盖main。禁止force；每次冲突立即真实pull --rebase、核README差异、再重试。只读CI触发文件notes/operations/terminal-pull-request.json最新blob87879f8e61c2933d2e6bf0c713271d4a48bda523，触发提交4c3b406129c10048a8a09d91ea4d5a74bb97f5c0；每次先读当前值。成功日志未读前不记规则已核。
+执行器05:04离线，05:48恢复；API05:17/05:22限流，05:25恢复。根本地公库已恢复实际pull；私库这一轮fetch报invalid index-pack output，已立即退避重试，仍以最近成功CI为准。工作根 /workspace/scratch/b147cc10ef34/serre-recovery-20261207，双库同名子目录。git_session.py无凭证内容，令牌只CLI/env读，禁止写文件/提交/回显。exec显式workdir=/、shell=/bin/bash、login=false。每次冲突立即真实pull --rebase、核规则、重试，禁止force。
+只读CI触发文件notes/operations/terminal-pull-request.json最新已知blob7ed332516eb4bc2af6bde8a37e06807d6733d9dd，触发087cc6e2aabc8eb313a378020c4dc17593df61c9；变更前先读当前值。
 
 ## 准确剩余量词与去重
 
@@ -45,7 +43,9 @@ R2051及R2034更正的results/open/GAPS/log已同步，末提交5b0316eaeaa63dbc
 ## 正在推进
 
 root独写results/open/GAPS/log/HANDOFF；global保全题责任，height/kummer写独占notes。
-- **辛型新消费者待根终审**：8e5327708296bcd306c9a0fec0ae49bad2625860，notes/2026-12-07-a-simultaneous-symplectic-restriction-on-the-actual-eisenstein-numerator.md。K=-3、p11mod24对所有实际S={ℓ|m,ℓ2mod3,3∤vℓm,(ℓ/p)=+}强迫(n/ℓ)=η(-1/ℓ)^i(2/ℓ)^j；p5mod12以w=∏_{s∤6p}s^(v_sX/2)替n。根已读全文、R21§6、FK原Th1/2并核同一T、μ4修正及true e3。004215ed33d2f506f27635062e09811c977d5462的原p处校准及3-Hilbert表尚待根全读，预定合并而不拆中间号。
+- **辛型方向拟统一R2052，尚未登记**：root已完整亲审8e532770、004215ed、c46403c的全局同一T、p11mod24残余校准、p5mod12四次分母及a=c=0。已亲读FK Th1/2、Fukuda–Yoshikawa Cor6.1 p21、R294全部原惯性证明。p5单素测试给分母无界且全部p>37满射的显式族。62f8d73新增二处正整数v模8限制待root终审。
+- 017d2a119修正8d85辛型消惰素稿的原p角色引用：真χ_p阶N/3，所选ξ_p阶N；固定s后的惯性半阶不得混用。root已审此与ee8d594b的split Frobenius方向：一次消去任意多枚大惯性素，余导子只剩可能反向素；候选q≥p/2。R_rev=1可取绝对阈值，单大惰素已属旧R2036不另算新增。
+- 23ed73c64的同一全局γ三进类稿root已逐段审：a=7c、c素皆±1mod9、[J−1728]_3=[3]，排全部p11mod12的原K=-3，无A/分母界；固定π7^12证书与2/3/p标记均付，含p|c。kummer正在合并13偶支，尚未root审，不提前登记。奇w的J=1728(1+w⁴)在2已空，明确不算新覆盖。
 - global新ee75d5136e37a1c5284d6c474da22bf516ad446a是原Gross目标真秩1/CM锚及同点积分比较候选，根尚未全核。ad0995d8319f248a44e08dc603a4bb831695880d记原四阶正中央非零却被DL型剔除的路线边界，不编排点号。新变母Q√−3p需另核MR非零的判别式量词和偶类数轨，不能从−p直接迁移。
 - 0/1728端主元相乘与跨处真实标架继续研究。任选固定CM碰撞再CRT剔有限候选的d6c973补注不新增编号。
 
