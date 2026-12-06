@@ -1,0 +1,9 @@
+{
+  "status": "floating complete scalar BVP refits with physical metric control; no certified exact zero or rotation",
+  "run": "47646497972",
+  "nodeVersion": "v24.22.3",
+  "bumpCenter": 0.8505963599276036,
+  "bumpRadius": 0.717374442700289,
+  "reports": [],
+  "seconds": 0
+}
