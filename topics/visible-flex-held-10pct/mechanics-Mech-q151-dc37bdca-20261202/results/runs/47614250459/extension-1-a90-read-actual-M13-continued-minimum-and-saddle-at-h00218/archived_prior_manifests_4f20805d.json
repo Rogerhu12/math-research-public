@@ -1,0 +1,8 @@
+{
+  "source_commit": "4bc0d7b08f1905d3193bc73c42ef88ba444f98e2",
+  "retained_current_manifest": "results/runs/47614250459/extension-1-a90-read-actual-M13-continued-minimum-and-saddle-at-h00218/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 34703,
+  "tracked_directory_before_bytes": 198739348,
+  "registry_sha256": "ae605c48815066339b39fc8085adfb855045e7699b52d90cab996b8678022fd5"
+}

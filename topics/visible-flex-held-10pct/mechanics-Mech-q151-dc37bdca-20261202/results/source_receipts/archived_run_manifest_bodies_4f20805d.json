@@ -7365,6 +7365,14 @@
       "producer_script": "read_a90_original_M13_pair_and_M11_thinner_wall_4f20805d.py"
     },
     {
+      "path": "results/runs/47589855947/extension-1-contact-H040-fixed-free-from-70-to-first-return/run.json",
+      "bytes": 34703,
+      "sha256": "1521880beaeeef3c5ccd293e8d3dd9ad4d3312d905ef4a8bed01133b659db582",
+      "git_blob": "05dbb555a0809ee9cb64a16ee37e350d6e400bcf",
+      "source_commit": "4bc0d7b08f1905d3193bc73c42ef88ba444f98e2",
+      "producer_script": "contact_H040_fixed_free_H080_soft_sync_selected_material_from_221_4f20805d.py"
+    },
+    {
       "path": "results/runs/47591750880/extension-1-plot-actual-219-grip-load-bounds-and-outgoing-coverage/run.json",
       "bytes": 1821,
       "sha256": "a4e0f81a623d55dcc3cd249aa06f9b5b73dd66fac611b719a9ff17782a6494a4",
