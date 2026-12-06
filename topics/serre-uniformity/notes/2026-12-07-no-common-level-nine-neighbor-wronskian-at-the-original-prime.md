@@ -7,7 +7,7 @@ $$
  (A(\overline{\mathbf Q})\otimes\overline{\mathbf Q})[g,D_\chi\otimes B]\ne0,\qquad
  \operatorname{ord}_{s=1}L(g\otimes D_\chi\otimes B,s)\ge2.
 $$
-这里 $D_\chi$ 是原旋转的二面体诱导。$J=j(E)$ 可整也可非整。精确阶 $p+1$ 已由[第一层定理](2026-12-07-the-first-supersingular-neighbor-layer-and-primitive-level-81-central-zeros.md)支付。本篇把[第二层定理](2026-12-07-a-fixed-wronskian-and-eight-original-supersingular-residues-at-level-81.md)的至多八个剩余值全部消去。两个阶都是在上述同商假设下所得，没有对任意 $K$ 给出绝对异常素数上界。
+这里 $D_\chi$ 是原旋转的二面体诱导。$J=j(E)$ 可整也可非整。[R1953](../results/R1953-original-two-nine-disjointness-and-small-prime-classes.md) 已排尽此处全部原整点：Baran 唯一非 CM 整点的奇根 $1117947\equiv3\bmod8$，与 R1940 的 $\pm1\bmod8$ 不合。R2018 对 $p\not\equiv\pm1\bmod9$ 的原非整点已给所有奇旋转。故下文真正新付的是原非整 $J$、$p\equiv1\bmod36$ 的同商分支的本原条件。精确阶 $p+1$ 已由[第一层定理](2026-12-07-the-first-supersingular-neighbor-layer-and-primitive-level-81-central-zeros.md)支付。本篇把[第二层定理](2026-12-07-a-fixed-wronskian-and-eight-original-supersingular-residues-at-level-81.md)的至多八个剩余值全部消去。两个阶都是在上述同商假设下所得，没有对任意 $K$ 给出绝对异常素数上界。
 
 ## 固定二同源的三次对应
 
