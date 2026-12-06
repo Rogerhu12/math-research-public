@@ -54,6 +54,36 @@ def save_field(folder,label,base,w,z,wz,C,h,identity):
     return dict(member=str(path.relative_to(folder.parent.parent.parent)),sha256=radial.sha(path))
 
 
+def original_material_markers(section,base,z):
+    observations=[]
+    for chart,side,q,u,label in direct.rank.phase.single.probe_sets(section.marker_parent):
+        if label not in ('fixed_polar_markers','off_grid'):
+            continue
+        view=section.model.sample(chart,q,u,side)
+        phi=section.direction(view)
+        original=view.jets(section.x)
+        actual=view.jets(base)+z*phi
+        require(np.isfinite(actual).all(),'Nonfinite Cartesian jets on the original material markers')
+        initial_normal=np.cross(original[1],original[2])
+        current_normal=np.cross(actual[1],actual[2])
+        initial_area=np.linalg.norm(initial_normal,axis=-1)
+        current_area=np.linalg.norm(current_normal,axis=-1)
+        valid=(initial_area>0)&(current_area>0)
+        ratio=current_area[initial_area>0]/initial_area[initial_area>0]
+        alignment=np.sum(current_normal[valid]*initial_normal[valid],axis=-1)/(current_area[valid]*initial_area[valid])
+        observations.append(dict(chart=chart,side=int(side),set=label,material_q=q.tolist(),u_count=len(u),
+            actual_chord_displacement_max_mm=float(np.max(np.linalg.norm(z*phi[0],axis=-1))),
+            actual_field_displacement_relative_to_original_max_mm=float(np.max(np.linalg.norm(actual[0]-original[0],axis=-1))),
+            maximum_absolute_six_jet_changes=np.max(abs(actual-original),axis=(1,2,3)).tolist(),
+            material_points=int(initial_area.size),regular_before=int(np.count_nonzero(initial_area>0)),
+            regular_after=int(np.count_nonzero(current_area>0)),
+            minimum_area_relative_to_original=float(np.min(ratio)) if ratio.size else None,
+            minimum_normal_dot_with_original=float(np.min(alignment)) if alignment.size else None))
+    require(sum(s['set']=='fixed_polar_markers' for s in observations)==2,
+            'The original two polar marker sets were not recovered')
+    return observations
+
+
 def equilibrate(a,role,tag,record,old,section,save):
     data=section.source
     row=data['relaxed_unit_coefficient']
@@ -87,6 +117,10 @@ def equilibrate(a,role,tag,record,old,section,save):
     for n in range(24):
         name='release_%02d'%n
         dat,diag=section.evaluate(name,x,z,C,h,w,wz,derivative_step=dC_test)
+        if z and 'first_finite_material_markers' not in record:
+            record['first_finite_material_markers']=dict(h_mm=h,C_mm=C,normalized_chord_mm=z,
+                observations=original_material_markers(section,x,z))
+            save()
         if pending is not None:
             old_x,old_z,dx,dz,start_energy,predicted,step=pending
             tolerance=32*np.finfo(float).eps*abs(start_energy)
@@ -167,6 +201,7 @@ def equilibrate(a,role,tag,record,old,section,save):
         record['iterations'].append(diag)
         save()
         if adjusted and section_ok and tangent_ok and located:
+            diag['original_material_marker_measurements']=original_material_markers(section,x,z)
             record.update(stage='finite free-chord local fold' if role=='fold' else 'finite free-chord local root',
                           accepted=diag,signed_energy_change_J=diag['energy_J']-section.spec['observed']['energy_J'],
                           relative_h_change=abs(h-section.spec['h'])/abs(h),
@@ -262,6 +297,7 @@ def run(a,p,tmp):
                 rec={};result['by_rule'][tag]=rec
                 with direct.native.frame.own.traced.wall.sampled_wall(a,model,spec['h'],ident,'finite_original_chord_'+tag):
                     section=finite.MaterialRelease(a,setup,x,H,spec,original,actions[tag],direction,order,ident)
+                    section.marker_parent=old[0].common.phase_parent
                     equilibrate(a,role,tag,rec,proof,section,save)
                 del H,mat,section
     finally:
