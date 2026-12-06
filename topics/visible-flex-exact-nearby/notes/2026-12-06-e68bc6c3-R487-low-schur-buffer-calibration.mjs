@@ -1,0 +1,12 @@
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {multiply,transpose,squareInverse} from './2026-12-06-e68bc6c3-R487-low-schur-optical-sector.mjs';
+import {spectralBufferColumns,evaluateColumnResidual} from './2026-12-06-e68bc6c3-R487-low-schur-buffer-columns.mjs';
+import {bufferedInertia} from './2026-12-06-e68bc6c3-R487-low-schur-buffer-inertia.mjs';
+import {calibratedBufferResidual} from './2026-12-06-e68bc6c3-R487-low-schur-buffer-calibration-audit.mjs';
+import {certifyDyadicSchur} from './2026-12-06-e68bc6c3-R487-low-schur-frames.mjs';
+const get=n=>JSON.parse(readFileSync(new URL('./2026-12-06-e68bc6c3-R487-low-schur-'+n,import.meta.url))),ref=get('24-matrix.json'),buf=Buffer.from(ref.payload,'base64'),n=54;
+if(createHash('sha256').update(buf).digest('hex')!==get('24-receipt.json').matrixSHA256)throw Error('anchor hash');
+const H=Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>buf.readDoubleLE(8*(i*n+j)))),s=H.map(r=>r.slice(0,27)),t=H.map(r=>r.slice(27)),ss=multiply(s,transpose(s)),tt=multiply(t,transpose(t)),L=ss.map((r,i)=>r.map((v,j)=>v-tt[i][j]));
+const low=[0,1,2,3,25,26,27,28,50,51,52,53],high=Array.from({length:21},(_,j)=>[4+j,29+j]).flat(),getBlock=(a,b)=>a.map(i=>b.map(j=>L[i][j])),A=getBlock(low,low),B=getBlock(high,low),D=getBlock(high,high),apply=x=>multiply(D,x),X=spectralBufferColumns(apply,B,1.000001,50.001,191),{head}=evaluateColumnResidual({A,B,apply},X);
+const headCertificate=certifyDyadicSchur(head,squareInverse(head));const widths=[38,39,40,41].map(width=>{const errors=calibratedBufferResidual(H,L,low,high,X,head,width),eps=errors.dropRowSum+errors.frameError+1e-12,band=D.map((r,i)=>Array.from({length:Math.min(i,width)+1},(_,j)=>r[i-j]));return{width,errors,inertia:eps<.02?bufferedInertia(band,width,.02,eps):null};});console.log(JSON.stringify({headCertificate,widths},null,2));
