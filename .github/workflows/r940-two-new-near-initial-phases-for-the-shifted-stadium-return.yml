@@ -1,0 +1,33 @@
+name: Develop two new near-initial shifted stadium rims
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-two-new-near-initial-phases-for-the-shifted-stadium-return.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rims:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Restore the two exact source blobs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/bd8c05633dfba6d46899bd656c6bb3448e8f753a" -o belt.py
+          test "$(git hash-object belt.py)" = 'bd8c05633dfba6d46899bd656c6bb3448e8f753a'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/dbdab18512d1aadd1b59049dc4dfb39f88cfb904" -o near.py
+          test "$(git hash-object near.py)" = 'dbdab18512d1aadd1b59049dc4dfb39f88cfb904'
+      - name: Develop four independent near-phase boundaries
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          python -m pip -q install numpy scipy
+          python near.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: two-new-strong-negative-boundaries-for-the-shifted-return
+          path: out/
+          if-no-files-found: error
