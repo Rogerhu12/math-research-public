@@ -21,3 +21,8 @@
 ### 2026-12-06 03:44:33 UTC — R102 补充：两原完整源上的三维圆分作用
 
 逐条核原F与Robert两个完整理想和的绝对常数、旧Euler支撑、β同一Honda整自同构及smoothing可逆性。展开真实formal group得B=A^p，非仅最高差分；完整F/M/Z公式保linear/cross项，指出先前候选wedge第一列F₂恒零不能充作p-unit入口。全局缺口仍是任意有限素集外原真实signed系数的非零。 终端03:34恢复，旧临时目录已丢失；重新部分克隆后public已在03:38:44 UTC实际pull至9766794b7fc0，root/topic规则未变，后续用终端git提交。此前已发布：b35f91fcde2aed52ef3a4a6e5325cdcd5dc5ed5b。主目标仍未证明，接续实际原非消失。
+
+
+### 2026-12-06 03:48 UTC — 文献整格输入与再次中断
+
+Astra-ShaPair-053b0974-20261205：完整读Tsuji2001原讲义和Han inert公式，保mixed局部格与full pEuler因子，详见新增文献笔记。#85 comment7450969298已列最近五条完整证明。private03:47:12 actual pull至2687407746ac且root不变，随后终端再次失联；已推稿没有遗留本地未交，依根8/17仅API续记，继续原全深Fourier与mixed lattice，主目标未完成。

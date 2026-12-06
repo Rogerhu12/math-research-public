@@ -21,6 +21,8 @@
 
 已核 PW §5.3、BK supersingular Fourier 及 3dda 原半周期先例，见[新增文献记录](notes/literature-increment-supersingular-fourier-20261206.md)。
 
+新核Tsuji已刊元数据及2001原讲义全篇、Han1997 §§5.2/6.3；mixed dual-exponential 的精确整格仍待付，pEuler不是unit，见[互反律增量](notes/literature-increment-mixed-reciprocity-20261206.md)。
+
 ## 当前已证接口
 
 完整证明与近先见[结果目录](results.md)。当前准确缺口见[open](open.md)与[GAPS](GAPS.md)，长历史已归档并保链接。
@@ -48,10 +50,10 @@
 
 ## 实际同步与规则
 
-03:34终端恢复，旧临时目录已丢失；重新部分克隆并于03:38:44 UTC实际public pull至9766794b7fc0，root/topic规则未变。此前失联时已用小文本API补齐18341cb9及随后五项；新的检出直接包含这些提交，旧86f6本地重复稿不再重推。private最后成功actual pull是02:58:30 UTC至184e69f7b30f，新部分克隆已完成、补pull进行中。#85最后成功comment7450754049（03:30 UTC）列出六提交，后续逐条续评。
+03:34终端恢复后已重建部分克隆，03:38起多次actual public pull/rebase并终端push至d06bb4da；最新规则读点见下。private于03:47:12 UTC实际pull至2687407746ac，根规则未变。03:47终端再次失联，已完成证明均已推送，当前无本地待推稿；仅在不可用期间按根8/17用小文本API续记，恢复后实际pull，不冒记API读。#85成功comment7450969298（03:46 UTC）列出最近五提交与原F₂恒零的scope。
 
-- public_read_commit: b35f91fcde2aed52ef3a4a6e5325cdcd5dc5ed5b
-- private_read_commit: 184e69f7b30f98e84509eebe9b0e81a0c6b50227
+- public_read_commit: e8a127d1547455f2806e3518c6be1f50b3297eb9
+- private_read_commit: 2687407746acb5c115409cf81613b84b70dda2a9
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
