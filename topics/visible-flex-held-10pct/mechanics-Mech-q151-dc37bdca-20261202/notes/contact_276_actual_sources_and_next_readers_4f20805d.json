@@ -1,0 +1,208 @@
+{
+  "role": "contact refinement",
+  "utc": "2026-12-06 12:35 UTC",
+  "repository": "Rogerhu12/math-research-public",
+  "directory": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
+  "head_273": "7b585555ff8131bebbbbb4e108908d596849a37f",
+  "head_274": "1a687f576b2cd92b7d747ed0930294979ddc75f4",
+  "acceptance": {
+    "complete_coarse_cycles": 16,
+    "accepted_coarse_states": 2320,
+    "complete_high_cycles": [
+      "H080 soft free",
+      "H080 soft sync"
+    ],
+    "actual_high_count": 539,
+    "inventory": "results/source_receipts/sixteen_grip_load_bounds_with_actual_539_controls_4f20805d.json",
+    "matrix": "notes/contact_sixteen_grip_cases_measured_peaks_and_engineering_convergence_4f20805d.md",
+    "last_formal": {
+      "commit": "e5ece994c1f82ae97353e2fc72aa29b34c7b9a84",
+      "stem": "contact_H040_H060_H080_three_actual_249_chronological_extensions_4f20805d",
+      "bytes": 42913,
+      "sha256": "4131e3a5037ca07b32f6a8dfe292ae9e2add41411843fbe468350f28680a2d9c"
+    }
+  },
+  "current": {
+    "capped_windows": {
+      "commit": "2d3213f9168e16ec1553c0e56070a40415717c21",
+      "stem": "contact_H040_soft_sync_and_H060_soft_free_to_their_measured_peak_windows_4f20805d",
+      "H040_soft_sync": [
+        95,
+        100,
+        105,
+        110,
+        115
+      ],
+      "H060_soft_free": [
+        110,
+        115,
+        120
+      ]
+    },
+    "four_archives": {
+      "commit": "0f215238ff1fb132a432f76722af8787fe655152",
+      "stem": "read_four_held_paths_from_their_253a_archived_equilibria_4f20805d",
+      "run": 47623333369,
+      "old_counts": {
+        "H040_soft_free": 20,
+        "H020_fixed_sync": 8,
+        "H040_fixed_sync": 11,
+        "H060_fixed_sync": 14
+      },
+      "count_SOURCE": "measured_grip_counts_and_stops.json",
+      "archive_probe": "Read only completed cases as assigned by root. Use their actual counts/candidates, then choose only peak windows that affect a reported response."
+    },
+    "local_spaces": [
+      {
+        "batch": 253,
+        "run": 47624028778,
+        "job": 146001967700,
+        "fixture": "H080 fixed sync return310",
+        "allowed": [
+          3584,
+          3596
+        ],
+        "rule": "g5t2048",
+        "face_grid": [
+          96,
+          512
+        ],
+        "output": "measured_return310_displacement_space_comparison.json"
+      },
+      {
+        "batch": 254,
+        "run": 47625167471,
+        "job": 146005297997,
+        "fixture": "H080 soft free out270",
+        "allowed": [
+          3011,
+          3017
+        ],
+        "rule": "g5t4096",
+        "face_grid": [
+          48,
+          512
+        ],
+        "output": "measured_free270_six_membrane_directions.json"
+      },
+      {
+        "batch": 273,
+        "fixture": "H040 soft free out270",
+        "allowed": [
+          2435,
+          2447
+        ],
+        "request_checkpoint": "55021d9cbc1e6031a0d356b14d501014dd3f707f",
+        "last_actual_residual": 0.01808856518323059,
+        "prior_accepted_drive": 0.517092287
+      },
+      {
+        "batch": 271,
+        "run": 47645186287,
+        "fixture": "H040 fixed sync return105",
+        "allowed": [
+          632,
+          638
+        ],
+        "request_checkpoint": "3bcbfa3220519a99080308a136d8adf154f82a40"
+      },
+      {
+        "batch": 265,
+        "run": 47639361083,
+        "job": 146049965754,
+        "fixture": "H060 fixed free out80",
+        "goal": "Original independent 8192 cursor and first actual face coordinates; earlier accepted source G5/4096, 4197 allowed."
+      },
+      {
+        "batch": 257,
+        "run": 47629205235,
+        "job": 146017615480,
+        "fixture": "H020 soft free out295",
+        "goal": "True stationary G5/4096 from prior 2.0588997e-5 residual, source and faces."
+      }
+    ],
+    "angle": {
+      "batch": 268,
+      "run": 47641268183,
+      "job": 146056657064,
+      "fixture": "H060 soft sync",
+      "controls": [
+        85,
+        87.5,
+        90
+      ],
+      "commit": "58538cf4"
+    },
+    "latest_src_equator": {
+      "commit": "7b585555ff8131bebbbbb4e108908d596849a37f",
+      "stem": "contact_H080_fixed_free_out50_two_actual_membrane_windows_after_K36_4f20805d"
+    },
+    "latest": {
+      "h8_fixed_sync_310": {
+        "receipt": "4c1d5f48e86f415072491e4b5736d259fdf2e472",
+        "stem": "contact_H080_fixed_sync_return310_four_actual_peak_windows_and_face_response_4f20805d",
+        "result_bytes": 29583,
+        "result_sha256": "09be632c870d5054076a06624ec7b103cbb54f69523ed8a765476b6cba46076f",
+        "physical3584to3596": {
+          "open_N": [
+            13.2707446166,
+            13.2655818567
+          ],
+          "drive_Nm": [
+            -0.1989196979,
+            -0.2054451459,
+            -0.4043648438
+          ],
+          "middle_outer_inner_percent": [
+            0.26581035,
+            1.46443729,
+            1.9263191514
+          ],
+          "relative_percent": [
+            3.75527,
+            19.82055,
+            15.38944
+          ],
+          "upper_lower_common": {
+            "side": -1,
+            "q": 0.01337336176254074,
+            "u": 5.52539879796408
+          },
+          "source": "G5/2048",
+          "grid": [
+            96,
+            512
+          ]
+        },
+        "narrow_3_next": "77402507a7b24df72ba4131a7e9388be0a1cdb1f",
+        "narrow_stem": "contact_H080_fixed_sync_return310_half_radius_at_common_surface_extremum_4f20805d"
+      },
+      "h4_fixed_sync_105": {
+        "reader": "037473ca84ab6d9d8c064c822cb701ee29f841d6",
+        "reader_stem": "read_H040_fixed_sync_return105_actual_638_coordinate_forces_and_peaks_4f20805d",
+        "physical_source": "5d0a46424376f3ad32a89e14a79b618a554ccdb7",
+        "run": 47645186287,
+        "job": 146068401837,
+        "archive": 15986889742,
+        "stage7": "success",
+        "stage12": "failed",
+        "source_data": "Await short reader; no new measured values asserted."
+      },
+      "four_253a_read": {
+        "old_read_run": 47648650616,
+        "old_read_job": 146079444891,
+        "successful_physics_read": true,
+        "publish": "200050662B exceeded after compression",
+        "rerun_on": "276, same pure read",
+        "state": "Do not repeat numerical tasks. Prior acceptance table 539 held controls."
+      }
+    }
+  },
+  "helpers": {
+    "api": "async p=>{const r=await tools.mcp__codex_apps__github_fetch({url:'https://api.github.com/repos/'+load('repo')+p});if(r.isError)throw Error(JSON.stringify(r.content).slice(0,280));const v=r.structuredContent;return typeof v.content==='string'?JSON.parse(v.content):v.structuredContent}",
+    "fs": "async(k,p,ref)=>{const result=await tools.mcp__codex_apps__github_fetch_file({repository_full_name:load('repo'),path:load('br')+'/'+p,ref});if(result.isError||typeof result.structuredContent?.content!=='string')throw Error(JSON.stringify(result.content).slice(0,220));const b=result.structuredContent.content;if(unescape(encodeURIComponent(b)).length>=100000)throw Error('Material above limit');store(k,b);return b.length}",
+    "sha": "function(input){const s=unescape(encodeURIComponent(input));const len=s.length;const words=[];for(let i=0;i<len;i++)words[i>>>2]=(words[i>>>2]||0)|(s.charCodeAt(i)<<(24-(i%4)*8));words[len>>>2]=(words[len>>>2]||0)|0x80<<(24-(len%4)*8);words[(((len+8)>>>6)<<4)+15]=(len*8)>>>0;let P=[],N=2;while(P.length<64){let ok=true;for(let j=2;j*j<=N;j++)if(N%j===0){ok=false;break}if(ok)P.push(N);N++}const K=P.map(n=>(Math.cbrt(n)%1*4294967296)|0);let h=P.slice(0,8).map(n=>(Math.sqrt(n)%1*4294967296)|0);const rot=(v,k)=>(v>>>k)|(v<<(32-k));for(let i=0;i<words.length;i+=16){let w=[],[a,b,c,d,e,f,g,j]=h;for(let t=0;t<64;t++){if(t<16){w[t]=words[i+t]|0}else{let v=w[t-15],u=w[t-2];w[t]=((rot(v,7)^rot(v,18)^v>>>3)+w[t-16]+(rot(u,17)^rot(u,19)^u>>>10)+w[t-7])|0}let T1=(j+(rot(e,6)^rot(e,11)^rot(e,25))+((e&f)^(~e&g))+K[t]+w[t])|0,T2=((rot(a,2)^rot(a,13)^rot(a,22))+((a&b)^(a&c)^(b&c)))|0;j=g;g=f;f=e;e=(d+T1)|0;d=c;c=b;b=a;a=(T1+T2)|0}h=[a,b,c,d,e,f,g,j].map((x,n)=>(x+h[n])|0)}return h.map(x=>(x>>>0).toString(16).padStart(8,'0')).join('')}",
+    "read_whole_h4hot": "async(k,p,ref,expected)=>{const f=eval(load('fs')),sg=eval('('+load('sha')+')');if(!load(k))await f(k,p,ref);const s=load(k);if(expected&&sg(s)!==expected)throw Error('Unexpected digest for '+p);return [k,unescape(encodeURIComponent(s)).length,sg(s)]}",
+    "cp": "async(files,branch,message)=>{const repo=load('repo'),api=eval(load('api')),sg=eval('('+load('sha')+')');const A=async(name,args)=>{let r=await tools[name](args);if(r.isError)throw Error(JSON.stringify(r.content).slice(0,255));return r.structuredContent};const parent=(await api('/git/ref/heads/main')).object.sha,base=(await api('/git/commits/'+parent)).tree.sha;const elements=Object.entries(files).map(([file,content])=>{if(unescape(encodeURIComponent(content)).length>=100000)throw Error('file too large');return {path:load('br')+'/'+file,mode:'100644',type:'blob',content}});const tree=await A('mcp__codex_apps__github_create_tree',{repository_full_name:repo,base_tree_sha:base,tree_elements:elements});const c=await A('mcp__codex_apps__github_create_commit',{repository_full_name:repo,parent_sha:parent,tree_sha:tree.sha,message});await A('mcp__codex_apps__github_create_branch',{repository_full_name:repo,branch_name:branch,sha:c.sha});return {commit:c.sha,parent,files:Object.entries(files).map(([p,s])=>[p,unescape(encodeURIComponent(s)).length,sg(s)])}}"
+  }
+}
