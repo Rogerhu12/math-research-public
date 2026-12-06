@@ -36,5 +36,6 @@
     15963031315,
     "141af6e7951c178b2bbc5b07d5676afa770eff30937196c571f0dff0e2f139a4",
     "prefix_endpoint_geometry.json"
-  ]
+  ],
+  "checkpoint_transport": "raw log bytes redirected to a file"
 }
