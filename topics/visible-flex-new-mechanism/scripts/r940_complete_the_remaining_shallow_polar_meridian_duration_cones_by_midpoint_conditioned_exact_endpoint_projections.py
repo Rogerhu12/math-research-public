@@ -46,6 +46,7 @@ def constants(lo,hi,k,p,cfg):
     B=[Q(cfg['lengths'][p])-sum(q[0] for q in turns),c+old.dx-x-sum(q[1] for q in turns),old.R-y-sum(q[2] for q in turns)]
     V=[[Q(1) for _ in heads],[q.cos() for q in heads],[q.sin() for q in heads]]
     Y=[];terms=[];ht=y
+    if not y-old.r*g.cos()>0:raise ArithmeticError("entry normal reaches the symmetry axis")
     for j,z in enumerate(heads):
         Y.append([V[2][i] if i<=j else Q(0) for i in range(5)])
         terms.append(ht+turns[j][3]);ht+=turns[j][2]
