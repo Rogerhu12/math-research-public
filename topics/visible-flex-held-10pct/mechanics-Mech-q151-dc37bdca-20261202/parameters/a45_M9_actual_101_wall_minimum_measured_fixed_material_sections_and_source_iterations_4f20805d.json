@@ -1,0 +1,29 @@
+{
+  "role": "measured wall minimum",
+  "steps_key": "local_minimum_steps",
+  "measured_branch": {
+    "ref": "f134db84d0d3cb11d16c2d2489a8cf6ec00ff1c7",
+    "path": "results/runs/47526690887/extension-1-a45-measured-fold-101-wall-minimum-and-conditional-flanks/output/measured_wall_side.json",
+    "git_blob": "bde888a10e4e513d7cf5e72291c6ccdf277ef6ab",
+    "bytes": 20794,
+    "sha256": "2f3d4b9f49a90eabcf48d5043516ef3e50772cc4f99bf4bd8dad276bd252d8c3"
+  },
+  "histories": [
+    {
+      "ref": "f134db84d0d3cb11d16c2d2489a8cf6ec00ff1c7",
+      "path": "results/runs/47526690887/extension-1-a45-measured-fold-101-wall-minimum-and-conditional-flanks/output/points/force-minimum-1/G3/progress.json",
+      "git_blob": "0becda8ca216b20c6a5a1c04039147f8892a5bde",
+      "bytes": 17374,
+      "sha256": "3ca5f0354cda9e45e5d76ecbd46246c30c624a841f151a1a434b019d46f63cd0",
+      "section": "force-minimum-1"
+    },
+    {
+      "ref": "f134db84d0d3cb11d16c2d2489a8cf6ec00ff1c7",
+      "path": "results/runs/47526690887/extension-1-a45-measured-fold-101-wall-minimum-and-conditional-flanks/output/points/force-minimum-1/G5/progress.json",
+      "git_blob": "33c29d042ba144fc71594e0538b0ef9c832eff00",
+      "bytes": 16085,
+      "sha256": "8a4462255c89986543dabe64a91a07d6c0a9731101c15f18d8ef037f9eb89164",
+      "section": "force-minimum-1"
+    }
+  ]
+}

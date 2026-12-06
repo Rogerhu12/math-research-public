@@ -1,0 +1,61 @@
+{
+  "role": "saddle",
+  "steps_key": "branch.steps",
+  "measured_branch": {
+    "ref": "f134db84d0d3cb11d16c2d2489a8cf6ec00ff1c7",
+    "path": "results/runs/47526690887/extension-1-a90-M11-saddle-measured-middle-original-blocks-correct-report-path/output/M11_connected_saddle.json",
+    "git_blob": "2dc8f8342cc3e00e28e8263fd571b88bca95fd6b",
+    "bytes": 45567,
+    "sha256": "f00dfdc95f84669d480ee116acf99f85672d79a8677a362215b436921649c1a7"
+  },
+  "histories": [
+    {
+      "ref": "f134db84d0d3cb11d16c2d2489a8cf6ec00ff1c7",
+      "path": "results/runs/47526690887/extension-1-a90-M11-saddle-measured-middle-original-blocks-correct-report-path/output/points/saddle-M11-01/G3/progress.json",
+      "git_blob": "68c6c41da4dc07e93cfc33409385ac37a4454ed8",
+      "bytes": 16269,
+      "sha256": "ebea472cc494f019843bd84c385b84bcb1dee6eb2cbd8627620b00f62b436977",
+      "section": "saddle-M11-01"
+    },
+    {
+      "ref": "f134db84d0d3cb11d16c2d2489a8cf6ec00ff1c7",
+      "path": "results/runs/47526690887/extension-1-a90-M11-saddle-measured-middle-original-blocks-correct-report-path/output/points/saddle-M11-01/G5/progress.json",
+      "git_blob": "05393c46df47f67b26fc47f34ab9a21279b38d4c",
+      "bytes": 12241,
+      "sha256": "0f9a66a4c363f0c15a22f25ed65d3279e51a52e29ffa24190735dbcb0cadeb77",
+      "section": "saddle-M11-01"
+    },
+    {
+      "ref": "f134db84d0d3cb11d16c2d2489a8cf6ec00ff1c7",
+      "path": "results/runs/47526690887/extension-1-a90-M11-saddle-measured-middle-original-blocks-correct-report-path/output/points/saddle-M11-02/G3/progress.json",
+      "git_blob": "6c082f484b24d82bc17dc6429296d545b03844a5",
+      "bytes": 19692,
+      "sha256": "d19d0dc99d19aeb30c0070a03dd7dc20ef258ca0df10a49f6ddce5a9f577333f",
+      "section": "saddle-M11-02"
+    },
+    {
+      "ref": "f134db84d0d3cb11d16c2d2489a8cf6ec00ff1c7",
+      "path": "results/runs/47526690887/extension-1-a90-M11-saddle-measured-middle-original-blocks-correct-report-path/output/points/saddle-M11-02/G5/progress.json",
+      "git_blob": "8bb8ee20312a00cf391ff804d1dd0a7fcc9c5fc9",
+      "bytes": 12227,
+      "sha256": "dabcab45854a86a4f8c68638cec115a84b2cbf74c0a8b528e45e13418a74667b",
+      "section": "saddle-M11-02"
+    },
+    {
+      "ref": "f134db84d0d3cb11d16c2d2489a8cf6ec00ff1c7",
+      "path": "results/runs/47526690887/extension-1-a90-M11-saddle-measured-middle-original-blocks-correct-report-path/output/points/saddle-M11-03/G3/progress.json",
+      "git_blob": "59c976fd0fd19ae2b8f279bd5ac4af7f113ca1b5",
+      "bytes": 19692,
+      "sha256": "9126fe3c4b94634bcfef6837e0b99ee047bf9caedc67d3cea048533a5929305b",
+      "section": "saddle-M11-03"
+    },
+    {
+      "ref": "f134db84d0d3cb11d16c2d2489a8cf6ec00ff1c7",
+      "path": "results/runs/47526690887/extension-1-a90-M11-saddle-measured-middle-original-blocks-correct-report-path/output/points/saddle-M11-03/G5/progress.json",
+      "git_blob": "0c011aa06c37b4aa40d2b491ba7ecfbc42f490ff",
+      "bytes": 12225,
+      "sha256": "b67fb399642d160ece89db7e615ee87b0680a420e04ad108fea8b55bad2ded16",
+      "section": "saddle-M11-03"
+    }
+  ]
+}
