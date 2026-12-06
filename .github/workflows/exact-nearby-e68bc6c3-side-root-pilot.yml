@@ -1,0 +1,69 @@
+name: Exact nearby side collar on a refined frequency interval
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/exact-nearby-e68bc6c3-side-root-pilot.yml"
+      - "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/side-root-check.mjs"
+
+permissions:
+  contents: read
+
+jobs:
+  collar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 140
+    strategy:
+      fail-fast: false
+      matrix:
+        center: [".4453125", ".4609375"]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/results/R395-positive-cap-budget.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-root-moment/
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-cap/validate.cjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-exact-384-mixed-cap-input.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-center/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-parametric/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-first-faces/receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.22.3"
+      - name: Select the refined physical pressure and both angular trials
+        working-directory: topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/e68-side-pilot"
+          mkdir -p "$work/rows"
+          node side-root-anchor.mjs 1 .4375 "$work/surface-m"
+          node side-root-anchor.mjs 1 .453125 "$work/surface-zero"
+          node side-root-anchor.mjs 1 .46875 "$work/surface-p"
+          node side-root-prices.mjs "$work" 1
+          for tag in zero m p; do node side-root-resample.mjs "$work" "$work/rows" "$tag"; done
+      - name: Certify both actual root inequalities throughout the closed subinterval
+        working-directory: topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip
+        env:
+          R422_MATERIAL: "1"
+          R422_EIGHTH: "3"
+          CENTER: ${{ matrix.center }}
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/e68-side-pilot"
+          node side-root-geometry.mjs "$CENTER" .0078125 "$work/geom.json"
+          end=$(node -e 'console.log(require(process.argv[1]).length-1)' "$work/rows/material-y.json")
+          for sign in -1 1; do
+            node side-root-check.mjs "$work/rows" "$work/geom.json" "$sign" "$end" 4096 40 32 > "$work/$sign.log" &
+          done
+          status=0
+          for pid in $(jobs -p); do wait "$pid" || status=1; done
+          tail -n 2 "$work/-1.log" "$work/1.log"
+          exit "$status"
