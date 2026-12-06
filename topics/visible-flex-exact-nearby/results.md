@@ -328,3 +328,6 @@
 - [R501. 用角向输出变换得到精确自伴Newton行](results/R501-an-exact-self-adjoint-newton-row-by-an-angular-change-of-the-residual.md)：对同一最终场及整个物理常数c区间，显式角流与标量乘子精确消除R499的全部Gauss漂移，真实线性行等于定型自伴Ltilde；保留帽/gauge输入并列清物理两列和κ一阶项。完整解析输入球与非线性二次费已付，B2有效profile为e^jZ，乘子消除与完整逆仍另付。
 
 - [R502. 三重真轴的统一控制及两个物理边框能量门](results/R502-a-uniform-threefold-axial-field-and-two-energy-tests-for-the-physical-border.md)：任意实际闭aug根的真实曲率在[.999799,1.000201]时，三重圆柱Green核和mean ODE严格给|X|γ<1.000376、与其规范round metric的log因子<.000657。全柱Green-to-fixed-C9能量≤.82711，或完整材料量6e^(-.001314)Varγ(F0)−Eγ(F0)>.00008，任一可消κ。**北端w第一积分勘误6b637ee7已重算**：真为w√Y(2s)恒定，旧.58962774/1.41390130/.81381撤回；当前J>.72899530、a0J>1.45760。条件门尚须同一真实候选的实数输入，未宣称全闭零。root全邻域导电矩阵/两真帽/C9自然极延伸已[独立计费](notes/2026-12-07-e68bc6c3-R487-green-energy-neighborhood.md)，不依赖旧被撤回积分。
+
+
+- [R503. 当前三重邻域的每个完整增广零均消掉物理边框](results/R503-the-physical-border-vanishes-at-every-complete-augmented-root-in-the-final-neighborhood.md)：847完整Hermite径片×24闭角扇、全129参考物理模及R494到最终27cdd/真实ε球转移，付整球Var>.59809448、能量<1.64342564，R502材料谱gap>1.94040436，实际未平方effective配对>2.2611。在R501球/真两帽迹域内，所有完整B2闭根均κ=0；真实增广零存在、全逆、握手术和同一非刚性闭族仍未证明。
