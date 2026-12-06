@@ -295,3 +295,5 @@
 
 - [6/7 的全长自然线](results/R940-two-adjacent-angular-modes-on-one-long-physical-meridian-between-two-genuine-flat-end-collars.md)。47600309842 恢复四条旧边线后实测长 8.302508、母线高 7.601057、两返回绝对值均小于 8e−15；旋转回坡实主曲率约 31。
 - [整周三波负曲率件及单位双球](results/R940-an-embedded-three-wave-minimal-annulus-replaces-the-steep-negative-curvature-return-with-a-whole-unit-normal-ball-budget.md)。完整正枝的末圈离任平面 >.70，至 b=3.65 的任何单调厚径钟剩长 <.063，故不能整片保到该末口。转用负枝和新壳。
+- [Both signed focal pencils on the complete middle height belt](results/R940-the-last-730336-directed-cells-close-the-entire-middle-spindle-focal-belt-and-the-lower-donors-leave-one-signed-determinant.md). All 730,336 remaining children on this belt passed. The adjoining lower donor calculation resolved 57,655 more cells.
+- [Fifteen new spatial corrections and five axial area equations](results/R940-fifteen-actual-focal-contact-and-area-corrections-and-five-monotone-axial-area-roots-on-the-same-nine-time-spindle.md). The three changed frames passed the finite ordered-ball comparisons. The five scalar area roots retain measurable differences between the independent quadratures.
