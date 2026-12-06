@@ -356,3 +356,5 @@
 - [Fifteen new spatial corrections and five axial area equations](results/R940-fifteen-actual-focal-contact-and-area-corrections-and-five-monotone-axial-area-roots-on-the-same-nine-time-spindle.md). The three changed frames passed the finite ordered-ball comparisons. The five scalar area roots retain measurable differences between the independent quadratures.
 
 - [Six true lower-shell collisions of the first complete saddle bridge](results/R940-the-actual-first-saddle-bridge-violates-six-ordered-lower-shell-tests-during-the-physical-quarter-turn.md).
+
+- [Whole-profile exclusion at the single saddle’s spherical waist and angularly analytic noncharacteristic uniqueness](results/R940-no-rotational-waist-shoulder-can-reach-its-first-horizontal-tangent-between-the-single-saddle-disk-and-the-oblique-spherical-bowl.md).
