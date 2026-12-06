@@ -34,4 +34,42 @@ Here chord discrepancy of unit vectors is 1-Lipschitz as a function of the total
 
 The radius .9669 gives a necessary consequence of the original diameter condition. The stationary roll reaches horizontal radius at least \(3.8+1.035\) with the two parameters read as their exact binary values: the integral of its horizontal unit tangent over its first quarter-turn is at least 1 in roll units because the angular derivative is at most 1. Opposite points of that circle give \(D_0/10>.9669\). The stronger radius .9854 is the working design target for the same initial body. A unit-radius run is conditional on that extra thickness. These pose budgets concern exact first forms on the specified cap and do not convert \(C^0\) first-form tolerances into second-form estimates.
 
-The directed source is `ec7e2ad08cfdf0265d86fceaefeb8e356cba8b56`.
+The corrected directed source is `d76896cf3dce48adcfbb66441fc9bbfbf96f8ecc`. The first run stopped at the outward hull of zero speed and contributed no numerical result. The corrected evaluator intersects the speed hull with its analytically proved nonnegative range.
+
+
+Run [47620920781](https://github.com/Rogerhu12/math-research-public/actions/runs/47620920781), job 145991565949, verified every meridian slab and bearing. The bounds below are rounded upwards. Every column refers to the same proper pole placement within each row.
+
+| assumed reach | angle at 45/52 | position at 45/52 | angle at 34/52 | position at 34/52 | angle at rim | position at rim |
+| --- | --- | --- | --- | --- | --- | --- |
+| .9669 | .069942 | .010332 | .107209 | .041697 | .209558 | .203734 |
+| .9854 | .066821 | .010002 | .098286 | .039277 | .182018 | .181771 |
+| 1 | .064371 | .009744 | .091258 | .037374 | .160316 | .164450 |
+
+The three complete directed radial tables and the marked summary occupy 332310 bytes in Actions artifact 15975133576, SHA256 `3ef8e1bc91d29508534712093d6c16f9e2ecfccad5766d53b462c05296fcbaeb`. They give a necessary same-metric pose budget for every realization under the stated focal and orientation assumptions.
+
+## Allowing the nose to bend while fixing its two motion witnesses
+
+Let \(P_1,P_2\) be the two original nose points and prescribe \(T_i=A_*P_i\) for a known proper placement \(A_*\). Write \(d=|P_1-P_2|>0\). Let \(e_i\) bound the actual positional error at \(P_i\) about the common proper pole placement \(A\) of the first section. Put \(\rho=(e_1+e_2)/d\). The chord unit vectors of \(A(P_2-P_1)\) and \(T_2-T_1\) differ in norm by at most \(\rho\). Match them by their shortest rotation. The operator norm of this rotation minus identity is at most \(\min(2,\rho)\), and its angle is at most \(2\arcsin(\min(1,\rho/2))\). After translating the image of \(P_1\) to \(T_1\), the resulting proper motion \(A_\beta\) carries \(P_2\) to \(T_2\) as well. Matching at \(P_2\) would give the same motion. These motions are parametrized by one world rotation about the line \(T_1T_2\) after \(A_*\).
+
+For every true cap point with original position \(P\), original normal \(N_0\), and individual directional and positional bounds \(V(P),e(P)\), this single value of \(\beta\) must satisfy
+\[
+ |Y(P)-A_\beta P|\le
+ e(P)+\min_i\big(e_i+\min(2,\rho)|P-P_i|\big),
+ \qquad \angle(N_Y,R_\beta N_0)\le
+ V(P)+2\arcsin(\min(1,\rho/2)).
+\]
+Here \(R_\beta\) is the entire linear part of \(A_\beta\). Neither the cap interior nor either tangent plane at the prescribed points is fixed by this hypothesis.
+
+Recover directed upper bounds \(U\) for actual initial paths from the fixed planar entrance circle to the selected cap points, using the original induced metric on each piece. A graph edge follows a straight material interpolation through one native meridian slab. Its length is bounded by Euclidean combination of the upper radial and angular speeds on that slab. The nonaxisymmetric elbow uses its full \(1-a\kappa(s)\cos u\) in the radial speed, with the complete angular interpolation interval. Round each upper length upwards to units \(2^{-22}\). The shortest-path predecessor chain gives a concrete upper bound; this does not assert attainment of a minimizing smooth geodesic by the graph.
+
+For a unit direction \(w\) and a candidate periodic interval of twists, let \(E\) denote the full point discrepancy above. Let \(\alpha_0=\arcsin|w_z|\), since the entrance sits in the flat plane. At the actual terminal cap use the lower inclination
+\[
+ \alpha_1=\left(\arcsin|w\cdot R_\beta N_0|
+         -V(P)-2\arcsin(\min(1,\rho/2))\right)_+ .
+\]
+A minimizing geodesic on the closed terminal surface has unit tangent turning speed at most \(1/r\). The projection of a half of length \(L/2\) onto \(w\) loses at least \(r[f(\alpha)-f((\alpha-L/(2r))_+)]\), where \(f(z)=z-\sin z\). The resulting upper bound for the full projected displacement is nondecreasing in \(L\). Thus one may substitute the actual initial path upper bound \(U\). For \(U\ge\pi r\), a cell is impossible if any pair and any unit direction has
+\[
+ w\cdot(A_\beta P-P_{\rm base})-E+
+ r[f(\alpha_0)+f(\alpha_1)]>U
+\]
+over the entire cell. The same necessary inequality holds when \(w\) is shorter than a unit vector and both inclinations are computed from its unrescaled scalar products: for positive projection use the unit direction and monotonicity of the angle losses, while nonpositive projection cannot violate the test since \(U\ge\pi r\). This test concerns the fixed exact metric and its continuously oriented positive cap. Only a separating cell inequality rules a twist out.
