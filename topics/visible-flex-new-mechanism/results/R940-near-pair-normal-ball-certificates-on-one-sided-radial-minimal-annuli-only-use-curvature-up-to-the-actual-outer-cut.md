@@ -217,3 +217,88 @@ For \(k=1\) the explicit latitude has horizontal modes 1 and \(2m-1\), and verti
 Reducing this amplitude by changing \(m\) changes the real input and the normal-ball constants; it is not a material relabeling. It can lower the necessary length of a later transition to a planar opening, but never supplies that transition by itself. The topological
 [essential-interface obstruction](R940-every-simple-essential-boundary-of-a-nonaxisymmetric-radial-minimal-annulus-meets-asymptotic-directions.md)
 still applies: this family has at least \(2|m-k|\) asymptotic tangencies on every simple essential boundary. The whole initial diameter, fixed-metric matching, actual finite end pose and clearance from all other pieces remain separate requirements.
+
+
+## A genuinely tilted one-wave return with radius-1.1 normal strip
+
+**Proved, new input.** Set \(m=2,k=1,R_0=2\) and retain the whole angular annulus
+\[
+             .01\le q=-R_s\le .20,\qquad u\in\mathbb R/2\pi\mathbb Z .
+\]
+It has the explicit single-valued minimal immersion
+\[
+ \rho^4=\frac{1-q}{3+q},\quad c=3^{3/4},\qquad
+ X_h=-\frac c2\left(\rho^{-1}e^{iu}+\frac{\rho^3e^{3iu}}3\right),
+ \quad X_z=c\rho\cos u ,
+\]
+with unit normal
+\[
+ N_h=\frac{2\rho^2}{1+\rho^4}e^{2iu},\qquad
+ N_z=\frac{\rho^4-1}{1+\rho^4}.
+\]
+Every two ordered surface points satisfy both signed normal-ball inequalities of radius \(11/10\). The open normal map
+\((p,t)\mapsto X(p)+tN(p)\), \(|t|<11/10\), is one-to-one and regular on the entire retained annulus. This statement does not assert that any prescribed hard pieces can be joined to it or that a closed completion exists.
+
+The complete comparison metric has
+\[
+ \frac{R(q)^4}{2^4}
+     =\frac1{1-q}\left(\frac3{3+q}\right)^3,\qquad
+ D(q)=(1-q)(3+q),\quad
+ \kappa_\pm=\pm\frac{\sqrt{D(q)}}{R(q)} .
+\]
+On \(0\le q\le1/5\), \(R\) increases, \(D\) decreases, and
+\[
+ R<101/50=2.02,\qquad
+ |\kappa_\pm|\le\sqrt3/2<87/100,\qquad
+ \Delta s\le\frac{(101/50)(1/5)}{64/25}=\frac{101}{640}.
+\]
+The radius bound follows by taking fourth powers:
+\(R(1/5)^4/2^4=16875/16384<(101/100)^4\).
+The confined-geodesic argument proved above allows this entire waist-to-cut comparison region and uses no more remote curvature.
+
+For the shorter angular difference \(\alpha\le21/10\), the straight path in the comparison rectangle gives
+\[
+ d_g(p,q)^2\le(101/640)^2+(2121/500)^2<(17/4)^2.
+\]
+Put \(B=87/100\) and \(r=11/10\). Since
+\[
+ Br=.957<1-(.29)^2/2=.95795\le\cos(.29),
+\]
+we have
+\[
+ L_*(B,r)
+ =\frac{\pi+2\arccos(Br)}B
+ >\frac{3.14+.58}{.87}
+ =\frac{124}{29}>\frac{17}{4}.
+\]
+The near-pair normal-ball lemma therefore proves both ordered signs for every such pair, including distinct radially separated points at the same angle.
+
+For \(\alpha\ge21/10\), write \(A=c/(2\rho)\) and \(B_3=c\rho^3/6\). On the retained branch \(A\ge3/2\) and \(B_3/A\le1/9\). For unequal radial points the first harmonic obeys
+\[
+ |A_1e^{iu_1}-A_2e^{iu_2}|\ge(A_1+A_2)\sin(\alpha/2),
+\]
+whereas the third-harmonic difference is at most \(B_{3,1}+B_{3,2}\).
+Consequently the actual spatial chord satisfies
+\[
+ |X(p)-X(q)|
+ \ge3\{\sin(21/20)-1/9\}
+ >3\{21/20-(21/20)^3/6-1/9\}
+ =\frac{107417}{48000}>\frac{11}{5}=2r .
+\]
+This proves both radius-\(r\) ball inequalities for every remaining pair. The strict curvature bound gives normal-map regularity. If two normal fibers met at distances \(|s|,|t|<r\), writing their nonzero point difference as \(d=sN_p-tN_q\) and applying the two ball inequalities would give
+\[
+ |d|^2\le\frac{|s|+|t|}{2r}|d|^2<|d|^2 .
+\]
+Thus distinct fibers cannot meet; the near/far inequalities also exclude a coincident pair of distinct surface points.
+
+At the comparison waist the actual material circle is
+\[
+ X(u)=\left(-\frac32\cos u-\frac16\cos3u,\
+            -\frac32\sin u-\frac16\sin3u,\
+             \sqrt3\cos u\right).
+\]
+Its first harmonic lies in the plane spanned by
+\((-3/2,0,\sqrt3)\) and \((0,-3/2,0)\), which makes an angle
+\(\arctan(2/\sqrt3)\) with the horizontal plane. The third harmonic remains part of the actual nonplanar curve. This supplies a smaller true patch with a large first-harmonic inclination, distinct from the previous nearly horizontal five-wave input. It has two asymptotic zeros on each material circle; no condition on the missing bridges has been discarded.
+
+The six rational comparisons in this argument were executed at 2026-12-06 04:51:04 UTC. The new physical placement search must still test the global interior/exterior ball orientations and the full closed diameter. The earlier [interior-ball exclusion](R940-interior-rolling-balls-exclude-the-distant-lower-support-point-from-every-thick-closed-completion.md) is not bypassed by a large normal strip on this smaller open piece.
