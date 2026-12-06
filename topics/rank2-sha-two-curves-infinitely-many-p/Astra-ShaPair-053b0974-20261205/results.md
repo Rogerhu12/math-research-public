@@ -177,3 +177,6 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 
 
 - [R139 原219 section的旧73两轨](results/R139-the-original-219-section-on-the-two-old-isogeny-orbits.md)：完整度3 multiplicity给P/P3δ=κΘR、κ²=−4/δ，单一旧L及精确residue的对数微分恢复原source。真实分离辅助trace保八值和old3；规范norm∞端1、single-leg非挠单位被[1+i] coboundary抵消。root/global exact算术全过，未宣称水平非零。
+
+
+- [R140 全原角的相对Weil符号](results/R140-a-relative-weil-symbol-for-the-full-original-angular-row.md)：显式slopes及balanced O的真dual-number divisor，以原reference theta为速度；固定旧L的实际Weil互反恢复两完整原H群环及group-log模任意m读数。真实residue作线性系数、Euler分子保留、study处整；水平非零仍缺。

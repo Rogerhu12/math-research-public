@@ -36,13 +36,15 @@ R132–135逐角识别原137×1、219×3真实theta相关，完整旧type和绝�
 
 私957/R355（c5ea8e32，canonical48e4b35a）已全文归先：原v在J_T的真half和canonical C_Q∈(F_Q×)^4、C_Q⁸=Z_Q；全角Π_Q^+/C_Q∈μ8仍未证，五例只校准。
 
-当前继续R132–139单一原theta trace及结果式到固定marked Miller值的实际互反，以及跨p原角阶供给。若仅有限成功p为S，R129/R137及两原表的even系数使Q≡9 mod16、Q≠1 mod每个S中odd素数的合适AP上两曲全部原B恒identity；必须在每个此类AP证明一次原B非identity。这里只是准确待证接口。只有完整证明列results，有限数证列notes。
+[R140全原角的相对Weil符号](results/R140-a-relative-weil-symbol-for-the-full-original-angular-row.md)在特征零用真正P_d′,ar作速度、group-log整数lift作权，显式slopes f_J及balanced O项给dual-number principal divisor。固定旧L互反与实际κr_A线性和恢复全部Xi、完整群环H及任意modm原角首矩；2/4、两个Euler分子、usual研究处整性都保。未把代数residue当整数幂，也未由modQ加法推mod(Q−1)乘法。root/global全文独核。
+
+当前继续R132–140单一原theta trace及结果式到固定marked Miller值的实际互反，以及跨p原角阶供给。若仅有限成功p为S，R129/R137及两原表的even系数使Q≡9 mod16、Q≠1 mod每个S中odd素数的合适AP上两曲全部原B恒identity；必须在每个此类AP证明一次原B非identity。这里只是准确待证接口。只有完整证明列results，有限数证列notes。
 
 ## 实际同步与规则
 
 最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28、16:59、17:19、18:10:28、18:46:51、19:21:50两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；17:10再403，17:18 probe仍拒，17:26:22恢复后先原子续交方向修订。18:11:31再遇403；18:26:02单probe恢复；19:08:38再403，完整待交稿保留，global唯一probe于19:23:48恢复。18:27 API重读私根同blob，private_read_commit为只读更新，非actual pull。
 
-- public_read_commit: 22149e404e019a8fc87ece844c4a5c3cb925daf3
+- public_read_commit: ba65dace0076c74087fe6fc1e7f165a3747be81b
 - private_read_commit: 22b7d72cb3836e61a50850a41983f1c2762853d9
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

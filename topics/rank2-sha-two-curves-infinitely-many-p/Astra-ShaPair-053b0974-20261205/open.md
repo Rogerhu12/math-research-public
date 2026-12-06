@@ -60,6 +60,11 @@ R138已将原137角的特征零mixed trace和真实Z_Q导数比放到同一W_(ba
 
 ## 原219的单一旧对数单位
 
-R139已逐原section证明P219/P3δ=κΘR及Sω=κΣr_A dlog L(Z−A)，保真正的3旧packet和reference权。其原norm族∞端也是1；R=r·[1+i]^*r的whole-function coboundary解释固定非挠single-leg单位的相消。r_A是代数residue而非整数幂，不能对这些线性权直接作普通乘法Weil符号；完整原角的相应互反仍须保权。
+R139已逐原section证明P219/P3δ=κΘR及Sω=κΣr_A dlog L(Z−A)，保真正的3旧packet和reference权。其原norm族∞端也是1；R=r·[1+i]^*r的whole-function coboundary解释固定非挠single-leg单位的相消。r_A是代数residue而非整数幂，不能对这些线性权直接作普通乘法Weil符号；R140已经以真实theta作dual-number速度、保完整群环和study处整性，完成这一相对Weil互反。所得到的带权旧L评估仍随辅助division变化，尚未证明其水平非零。
 
 私957/R355的canonical C_Q⁸=Z_Q及原lift half已接读归先。待证的正纤维比较精确为Π_Q^+/C_Q∈μ8，不能从已核五例推广。
+
+
+## 全原角的特征零相对Weil读数
+
+R140在同一旧L上完整读出两原H群环和模m首角：f_J的速度含真实P_d′,ar，residues在线性层结合，O项平衡。现在待证该具体读数在任何有限S外能给非平凡primary；不得仅证明f_J或L作为函数非零，须证明其原加权评估。
