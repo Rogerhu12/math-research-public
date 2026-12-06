@@ -15,7 +15,7 @@ function build(plan, inputs) {
   const evidence = inputs.formal, extensions = [];
   check(evidence.new_equilibria === 0 && evidence.new_source_integrations === 0 &&
     evidence.previous_accepted_controls === plan.previous_total && evidence.combined_accepted_controls === plan.measured_total &&
-    evidence.newly_received_controls === plan.measured_total-plan.previous_total && evidence.cases.length === plan.histories.length, 'Different source receipt');
+    evidence[plan.added_count_field] === plan.measured_total-plan.previous_total && evidence.cases.length === plan.histories.length, 'Different source receipt');
   for (const item of plan.histories) {
     const d = inputs[item.key], c = byKey.get(item.case), source = plan.sources[item.key];
     const bounded = evidence.cases.find(x => keyOf(x) === item.case);
@@ -80,12 +80,26 @@ function build(plan, inputs) {
     units:prior.units,extensions,observed_maxima_across_cases:maxima,cases};
 }
 
-const [base='.'] = process.argv.slice(2);
-const plan=JSON.parse(fs.readFileSync(path.join(base,'parameters/sixteen_grip_load_bounds_with_actual_590_controls_4f20805d.json'),'utf8'));
-const data={};
-for(const [key,src] of Object.entries(plan.sources)){
-  const body=fs.readFileSync(path.join(base,src.path));
-  if(body.length!==src.bytes || createHash('sha256').update(body).digest('hex')!==src.sha256) throw Error('Changed original source '+src.path);
-  data[key]=JSON.parse(body);
+
+function replay(plan, read, until) {
+  let previous;
+  for (const stage of plan.stages) {
+    const inputs = {};
+    for (const [key, source] of Object.entries(stage.sources)) {
+      const raw = key === 'prior' && previous !== undefined ? previous : read(source.path);
+      const body = Buffer.isBuffer(raw) ? raw : Buffer.from(raw, 'utf8');
+      if (body.length !== source.bytes || createHash('sha256').update(body).digest('hex') !== source.sha256) {
+        throw Error('Changed measured source ' + source.path);
+      }
+      inputs[key] = JSON.parse(body);
+    }
+    const result = build(stage, inputs);
+    previous = JSON.stringify(result) + '\n';
+    if (result.accepted_case_control_pairs === until) return previous;
+  }
+  throw Error('Unknown registered control count: ' + until);
 }
-process.stdout.write(JSON.stringify(build(plan,data))+'\n');
+
+const [base = '.', wanted = '590'] = process.argv.slice(2);
+const plan = JSON.parse(fs.readFileSync(path.join(base, 'parameters/sixteen_grip_load_bounds_with_actual_590_controls_4f20805d.json'), 'utf8'));
+process.stdout.write(replay(plan, name => fs.readFileSync(path.join(base, name)), Number(wanted)));
