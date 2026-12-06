@@ -1,0 +1,8 @@
+{
+  "source_commit": "939f60d02ba63039bef32ed69314d270a87305bc",
+  "retained_current_manifest": "results/runs/47636993792/extension-1-read-a45-M11-thin-wall-minimum-and-continued-upper-positive-flank/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3015,
+  "tracked_directory_before_bytes": 199716504,
+  "registry_sha256": "887f5c230458ce94f986d6c7337a528da2851b9bb4e08bb420fb50937b87d138"
+}

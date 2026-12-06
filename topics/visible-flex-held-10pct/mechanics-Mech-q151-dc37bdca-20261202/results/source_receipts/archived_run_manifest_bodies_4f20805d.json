@@ -7931,6 +7931,14 @@
       "git_blob": "e5abf3d2afd79634dca665bf0600c06020465fb8",
       "source_commit": "0fa35f59def2c781f985c1ae304c368b6b63f25d",
       "producer_script": "read_H010_registered_fixed_windows_from_their_actual_step_budget_archive_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47636993792/extension-1-read-three-244-grip-paths-counts-loads-and-actual-stops/run.json",
+      "bytes": 3015,
+      "sha256": "ac9bcb1cec4fb4802340922233cc93e798689ce9eb360f29679defce6b507145",
+      "git_blob": "598f02acef6a2c1e2fda22becc956bda30c43a4b",
+      "source_commit": "939f60d02ba63039bef32ed69314d270a87305bc",
+      "producer_script": "read_H020_H060_H080_registered_grip_paths_from_244_actual_archives_4f20805d.py"
     }
   ]
 }
