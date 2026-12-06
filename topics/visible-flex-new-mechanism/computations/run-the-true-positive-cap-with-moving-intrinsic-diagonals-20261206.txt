@@ -1,0 +1,1 @@
+Use only the two actual measured upper caps at 16 and 32 boundary marks and the original five true negative-belt fields. Carry source edge lengths and event atlas forward. Compare the first mesh with and without intrinsic diagonal changes.
