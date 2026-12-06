@@ -1,0 +1,90 @@
+[
+  {
+    "index": 19,
+    "theta_deg": 95.0,
+    "endpoint": "path_objects/dabf2f797a531f2ede78a662fd2fd6ac188a6194761996f56ab611fb0f8464ff.npz",
+    "source_predecessor": "path_objects/9b91d2b032c8ddf6f29b6ab71ffa35b6ebaa67c1e7389d6355195128cd1d4aeb.npz",
+    "x": "f86bc6d29625b63d096685d41b4bbe4bc462b91f4e8a9ed20b2f3af235fc3b28",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "operator": "84f9321ad461407c046718fec7bc7f21abf531eb1d8dae5374390ac7befd6499",
+    "selected": "source_predecessor",
+    "source_step_sha256": "394b0c5e31d12314e236cad9aa53d873b32f99c7cd4a40601414281b2c578c7a",
+    "material_gradient": "9c09a7765d707fc0b6646125867520c733cb11fbd2fbc81440b40eb5a799cd52",
+    "material_member": "path_objects/198ee270817257639db2c44c8d80397560fa88809e3515803db5748c385d4768.npz",
+    "spectrum_classification": "not_assessed_on_this_ordinary_stationary_field",
+    "amplitude_ratio": 1.0058719140559256,
+    "projected_inf": 1.1011046111030799e-08,
+    "membrane_J": 0.00597128518429535,
+    "bending_J": 0.14885361834226288,
+    "contact_J": 0.00016537389449262655,
+    "total_potential_J": 0.15499027742105084,
+    "C_mm": -7.7435888170008695,
+    "S_mm": 4.645173760348812,
+    "min_area_ratio": 0.9983269165639895,
+    "source_quadrature_peaks": {
+      "exterior_max": 0.009390076784304029,
+      "exterior_min": -0.010909172572623374,
+      "interior_max": 0.012669430812930664,
+      "interior_min": -0.008507571080069307,
+      "middle_max": 0.00233531837590962,
+      "middle_min": -0.0017841498206343249
+    },
+    "observed": {
+      "finger_N": [
+        8.38530892424503,
+        8.385308932444032
+      ],
+      "finger_area_mm2": [
+        2.222491733575727,
+        2.222491733575727
+      ],
+      "upper_drive_torque_Nm": -0.07107929460882371,
+      "lower_drive_torque_Nm": 0.0,
+      "drive_torque_Nm": -0.07107929460882371
+    }
+  },
+  {
+    "index": 20,
+    "theta_deg": 100.0,
+    "endpoint": "path_objects/bc7a91bb742c6e1bcbfa7fb9c5e2f2df26d3d97fdb68edc4c344a856798b0333.npz",
+    "source_predecessor": "path_objects/dabf2f797a531f2ede78a662fd2fd6ac188a6194761996f56ab611fb0f8464ff.npz",
+    "x": "43c314dac70c348362fbe756f574989920081400046bd23de5f0c12c1d850271",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "operator": "3457c904b9111b9eacd1b7f6144ff4161831087e6752ad59b187025a70341d96",
+    "selected": "source_predecessor",
+    "source_step_sha256": "ce12201d50e15fccee59559653072b8fd5ce2c2d9e5775bc3d95758c843b9f4a",
+    "material_gradient": "059395df42d5fa566b7554a9c81f63982d08cbe9b6cebf03aea2bec1275c3a29",
+    "material_member": "path_objects/a3d3c83cde4f3ef805811f2073f93411e732d8ac92d03bb4b6cf5caffa527faa.npz",
+    "spectrum_classification": "not_assessed_on_this_ordinary_stationary_field",
+    "amplitude_ratio": 1.0924336966374542,
+    "projected_inf": 7.84005034070584e-10,
+    "membrane_J": 0.006100045300318436,
+    "bending_J": 0.13986316744090338,
+    "contact_J": 0.0001665570886813408,
+    "total_potential_J": 0.14612976982990317,
+    "C_mm": -5.392265704325538,
+    "S_mm": 8.191603814748733,
+    "min_area_ratio": 0.998273454972373,
+    "source_quadrature_peaks": {
+      "exterior_max": 0.008972082584604073,
+      "exterior_min": -0.010368681594195475,
+      "interior_max": 0.012224398863338926,
+      "interior_min": -0.008267172298047593,
+      "middle_max": 0.0024234373573227413,
+      "middle_min": -0.0017948738125645235
+    },
+    "observed": {
+      "finger_N": [
+        8.36690778425429,
+        8.366907784255865
+      ],
+      "finger_area_mm2": [
+        2.213037573111573,
+        2.213037573111573
+      ],
+      "upper_drive_torque_Nm": -0.12879113520197072,
+      "lower_drive_torque_Nm": 0.0,
+      "drive_torque_Nm": -0.12879113520197072
+    }
+  }
+]

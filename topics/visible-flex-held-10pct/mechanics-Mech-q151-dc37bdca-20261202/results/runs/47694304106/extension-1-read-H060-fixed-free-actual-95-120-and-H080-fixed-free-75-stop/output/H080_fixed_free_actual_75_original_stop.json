@@ -1,0 +1,41 @@
+{
+  "archive": {
+    "run_id": 47687488868,
+    "job_id": 146202253095,
+    "source_commit": "177e2b3396a6dcb0d84cc879b0427b2c32982cec",
+    "archive_id": 16003572793,
+    "archive_bytes": 8687,
+    "archive_sha256": "2f1da351d83311b62061d75d30881266269b7617d6d86f0257fd0e5bee55bea4",
+    "archive_name": "q151-extension-47687488868-1-contact-H080-fixed-free-real-75-candidate-and-80-degree-window"
+  },
+  "registration": [
+    "parameters/contact_H080_fixed_free_actual_75_candidate_and_80_degree_window_4f20805d.json",
+    "c51e065d6850da2620b1fe25a37b0eb759d3f831aa8389b3ec8b1313d71b2906"
+  ],
+  "source_archive": 15995255437,
+  "original_count": 15,
+  "actual_source_pointer": null,
+  "original_stops": {
+    "failure_execute.json": {
+      "bytes": 4861,
+      "sha256": "d77e4308c7858339733d27e1c616e948de1aa9568e223b2cfa6b7092141c3ca8",
+      "details": {
+        "type": "ValueError",
+        "error": "Different original grip archive adapter",
+        "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H080_fixed_free_actual_75_candidate_and_80_degree_window_4f20805d.py\", line 97, in <module>\n    raise SystemExit(run(args))\n                     ^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H080_fixed_free_actual_75_candidate_and_80_degree_window_4f20805d.py\", line 78, in run\n    return bind(parent.run, HERE=HERE, BATCH244=PARENT, archive_reader=archive_reader)(a)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H060_soft_sync_H080_fixed_free_from_244_measured_grip_fields_4f20805d.py\", line 91, in run\n    return worker.run(a)\n           ^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H080_fixed_free_from_measured_G5_candidate_second_search_block_4f20805d.py\", line 79, in run\n    return archive.run(a)\n           ^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H060_soft_sync_H080_fixed_free_archive_early_G5_4f20805d.py\", line 102, in run\n    return FunctionType(parent.__code__,scope,parent.__name__,parent.__defaults__,parent.__closure__)(a)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H060_soft_sync_H080_fixed_free_chronological_resume_4f20805d.py\", line 230, in run\n    return execute(a,reg,owner,physical,profile,measured_owner(owner,reg))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H080_fixed_free_actual_75_candidate_and_80_degree_window_4f20805d.py::own_physical\", line 49, in execute\n    pointer['physical_model']['W']==reg['allowed_frame_sha256'] and pointer['physical_model']==reg['physical_model'],'Different real path length or allowed space')\n     ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H060_soft_sync_H080_fixed_free_chronological_resume_4f20805d.py::contact_H080_fixed_free_natural_A_phase633_4f20805d\", line 15, in execute\n    BASE=Path(__file__).resolve().parents[1]\n        ^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H080_fixed_free_actual_75_candidate_and_80_degree_window_4f20805d.py::own_readback\", line 39, in <lambda>\n    pointer=json.loads(member(z,run,'source_path_progress.json'))\n                                    ^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H080_fixed_free_actual_75_candidate_and_80_degree_window_4f20805d.py::own_physical\", line 9, in restore\n    import os\n              \n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H080_fixed_free_actual_75_candidate_and_80_degree_window_4f20805d.py\", line 58, in restore\n    original = bind(parent.archive_reader, HERE=HERE, BATCH244=PARENT,\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H060_soft_sync_H080_fixed_free_from_244_measured_grip_fields_4f20805d.py\", line 72, in archive_reader\n    require(source.count(before) == 1, 'Different original grip archive adapter')\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H060_soft_sync_H080_fixed_free_chronological_resume_4f20805d.py\", line 28, in check\n    raise ValueError(reason)\nValueError: Different original grip archive adapter\n"
+      }
+    }
+  },
+  "archived_member_names": [
+    "W1_native_material_capture/capture.json",
+    "failure_execute.json",
+    "numeric_profiles/haswell_only.json",
+    "numeric_profiles/native.json",
+    "numeric_profiles/native_avx2.json",
+    "numeric_profiles/source_avx2.json",
+    "registered_blob_prefetch.json",
+    "registered_blob_prefetch_summary.json"
+  ],
+  "new_equilibria": 0,
+  "new_source_integrations": 0
+}
