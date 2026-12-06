@@ -134,3 +134,11 @@ $$
 Specifically $V_*$ always equals the left side minus the last term. To see this, use $H(u)=(x-u)_+^2/2$, $J(u)=-(x-u)_+^3/6$ in (3) and integrate from the waist toward the root. The initial term vanishes by the axial estimate. The final term is exactly $V_*$ by the common radius, slope, primitive and positive-orientation donor row at the seam. Strict bands exhaust the endpoints, where all fields used in the boundary expression have their established continuous traces. Identity (1) and injectivity of the threshold transform prove the assertion for an actual positive cap.
 
 A trial for the negative primitive, clamped below by $m$ and within $\epsilon_-$ in supremum norm, prices its whole contribution by less than $.669\epsilon_-$. In fact $\int a^2|K|\le a_*v_*<1.15(.568)$ and $\int|K|\le v_*<.568$ since $a\ge1$. Also $b'=|K|-b^2$ and $b(0)=0$ on the negative side, whence $\int(|K|+b^2)<2(.568)-.567/1.15$. Both positive parts are bounded by $M-m<.216149$, giving a gain below $1.15(.568)+(.216149)^2[2(.568)-.567/1.15]/2<.669$. Combined with the positive collar price this controls the entire defect in (5) by $.669\epsilon_-+.220644\epsilon_+$ when comparing trial fields on the true two intrinsic metrics. All terms of (5) use only the genuine primitives and intrinsic scalar weights; searching for a positive metric attaining every equality remains open.
+
+## The complete frozen target has a small-input enclosure
+
+The [target calculation](../notes/2026-12-06-e68bc6c3-matching-threshold/target.md) encloses the genuine right side of (1) with $C_*$ at all thresholds from $0$ through $M$. It uses the true donor mean and sixteen certified cosine rows, R407's uniform curvature bound, and a paid whole-tail estimate for the threshold kernels. Its 432 knots have maximum radius $<1.115411\cdot10^{-6}$. Linear interpolation of the upper endpoints remains an upper bound; interpolation of the lower endpoints with $3.0\cdot10^{-8}$ subtracted remains a lower bound. For example
+$$
+ .005602279499\le V_*(.2)\le .005604264094 .
+$$
+The [integer source](../notes/2026-12-06-e68bc6c3-matching-threshold/target.mjs) and [complete short target table](../notes/2026-12-06-e68bc6c3-matching-threshold/target.json) use the archived small inputs and include all unresolved donor frequencies in the enclosure.
