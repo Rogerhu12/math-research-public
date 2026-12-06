@@ -1,0 +1,83 @@
+{
+  "source_commit": "5d0a46424376f3ad32a89e14a79b618a554ccdb7",
+  "published_loads": [
+    "results/source_receipts/sixteen_grip_load_bounds_with_actual_528_controls_4f20805d.json",
+    "4c56c76a814564dec5bd6ce55402b5ac80b6505eebb27a4b2f1beb41d0d64c7d"
+  ],
+  "operators": {
+    "scripts/read_compact_H080_and_H060_completed_path_receipts_from_256_4f20805d.py": "c090418b785dfe9e538a229ff9e56c7f9e39d5c2fc6410c3026cb0aa3b60d1e1",
+    "scripts/read_H080_actual_held_path_short_archive_and_H060_high_order_continuation_4f20805d.py": "c419e717768d93e058b484346840069802e7c0fdc4ff84f221764bec561cab65",
+    "scripts/read_H080_soft_sync_actual_246_outgoing_and_returning_held_states_4f20805d.py": "45461606c0dfa513cb0382113f353f5239daf6f2fe760997557d1ca8109f926b",
+    "scripts/read_ten_actual_grip_prefixes_from_registered_fields_4f20805d.py": "e479e91f2e5114715c1bf8cfbadab2f895ab155d1a66580679cefef65ea59ef9",
+    "scripts/read_H020_H060_H080_registered_grip_paths_from_244_actual_archives_4f20805d.py": "f7403a92089da6b4aa22d68763dbb8368ba086f5acffbe76171c48e8324071de",
+    "scripts/contact_H020_free_H080_fixed_sync_from_signed_sequential_material_fields_4f20805d.py": "9d17b7a4f91e60976af4fad44c01ddf5c67c9bdbfa42051f92650b23f733332e",
+    "scripts/read_H020_fixed_and_soft_free_actual_248_held_fields_4f20805d.py": "035a144ad3971b61efe6eb91ae3fe3adc98ec361b5887d96fd57340767075537",
+    "scripts/contact_H020_two_free_yaw_from_measured_85_and_saved_90_trials_4f20805d.py": "4a217235e248f73b87400fa3483d1a0710ef952e82bf07a98197c37416783444"
+  },
+  "cases": [
+    {
+      "key": "H020_fixed_free",
+      "job": "contact-H020-fixed-free-from-actual-85-and-saved-90-to-first-return",
+      "producer": [
+        "scripts/contact_H020_two_free_yaw_from_measured_85_and_saved_90_trials_4f20805d.py",
+        "4a217235e248f73b87400fa3483d1a0710ef952e82bf07a98197c37416783444"
+      ],
+      "producer_request": [
+        "parameters/contact_H020_fixed_free_from_actual_85_and_saved_90_4f20805d.json",
+        "08e1d93e6eb08723d7c4cb1991ac1c854a5b0bb1a04728485f947d385644e972"
+      ],
+      "registration": [
+        "parameters/contact_H020_fixed_free_27phase_own_first_return_4f20805d.json",
+        "6ffcb8c01643dbd29eae7c0a5f1dd02bc2dd27c3715960172257483909cb8395"
+      ],
+      "producer_job": [
+        "parameters/contact_H020_fixed_free_from_actual_85_and_saved_90_4f20805d_job.json",
+        "d42897b7ca718f2605990da518c46c9047874404e63d3ab3b38243f7752bee03"
+      ],
+      "archive": {
+        "run_id": 47645186287,
+        "job_id": 146068401796,
+        "archive_id": 15996552992,
+        "archive_name": "q151-extension-47645186287-1-contact-H020-fixed-free-from-actual-85-and-saved-90-to-first-return",
+        "archive_bytes": 3707319,
+        "archive_sha256": "e2f1677663c8dce26f81f895fb206a15be30df84011f10d68c303aa68a10fc48",
+        "source_commit": "5d0a46424376f3ad32a89e14a79b618a554ccdb7"
+      }
+    },
+    {
+      "key": "H020_soft_free",
+      "job": "contact-H020-soft-free-from-actual-85-and-saved-90-to-first-return",
+      "producer": [
+        "scripts/contact_H020_two_free_yaw_from_measured_85_and_saved_90_trials_4f20805d.py",
+        "4a217235e248f73b87400fa3483d1a0710ef952e82bf07a98197c37416783444"
+      ],
+      "producer_request": [
+        "parameters/contact_H020_soft_free_from_actual_85_and_saved_90_4f20805d.json",
+        "036662be0a5c22c8931585bf6fcc07fcc06de640597e545f55d68804301c299c"
+      ],
+      "registration": [
+        "parameters/contact_H020_compliant_free_27phase_own_first_return_4f20805d.json",
+        "b94aa9dbfc41fe23748b7e8a32bfa814f627a81dbb6d101bff2e04d9cc648d51"
+      ],
+      "producer_job": [
+        "parameters/contact_H020_soft_free_from_actual_85_and_saved_90_4f20805d_job.json",
+        "45ca6764912df9a8126eeaa392743e894369dfa2c0594825fa15d34085026dbc"
+      ],
+      "archive": {
+        "run_id": 47645186287,
+        "job_id": 146068401824,
+        "archive_id": 15996629231,
+        "archive_name": "q151-extension-47645186287-1-contact-H020-soft-free-from-actual-85-and-saved-90-to-first-return",
+        "archive_bytes": 3838274,
+        "archive_sha256": "2e7db4576727523ec9c3d3a593ad6f75ef036c105f65a3d26cc370742eff8d6d",
+        "source_commit": "5d0a46424376f3ad32a89e14a79b618a554ccdb7"
+      }
+    }
+  ],
+  "original_batch_job_list": {
+    "publication": "5d0a46424376f3ad32a89e14a79b618a554ccdb7",
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 3884,
+    "sha256": "8316c984256197730dfee5dd284d340bf5c3098bd0fec6801f0fd67186a715ac"
+  }
+}
