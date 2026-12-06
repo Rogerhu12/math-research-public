@@ -603,3 +603,8 @@ root全文核8ce9cc9b与全even定本2e41d56e，original独立全文通过。逐
 ### 2026-12-06 00:13:18 UTC — 原signed crossed period的定向平方
 
 root全文读1ddc5bc1，global独审通过；root亲读JL ChI Prop3.5 printed pp52–54 的双Tate factorization及unitary绝对收敛范围，又全文复读R87确认|b_q|=|C₀|来自isometry而非有限取值。original逐字对照R32 plus=connected与R100 X=opposite，idealic χ_ac取逆，最终A₁₃₇♯A₂₁₉和[ρH₁₃₇/H₂₁₉]相位核准。dense校准仅固定p原高导子非零，不偷换成跨pprincipal非零。前项genus native推898f59bd9370b977c790526a8838fbf2f06dac14，actual pull读af580caa、规则未变。
+
+
+### 2026-12-06 00:15 UTC — 一份原始合成导子的完整signed迹
+
+root全文读f9cf7852，global独审通过。核gcd(A,B)=1与全部inverse、arithmetic lifts嵌套、λ-inertia在η除法域unram base change、有限norm ratio的逐子层valuation锁定，再逐项计算first/higher真Euler删除；明确D_d Im(bar z w)为偶数。多cyclic2-part统一64来自每个元素order≤16，而非假定全群cyclic。前项定向平方native已推09ab50dae8fc16da2ecda6349b8e8c1d1e55dca6。native /rate_limit读取core余0，reset=2026-12-06T00:21:41Z，故在此之前不反复调用API，原生git推送继续。

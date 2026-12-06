@@ -32,6 +32,8 @@
 
 - R99全塔补充：同一Fuchs族在整个U_J（含2与完整tame）有64W_J∈I⁴；任三个compatible full generators的h≤3唯一zero-augmentation primitive乘64全整。一次Haar选方向后全塔house≪B√|U_J| log^h(2|U_J|)Jlog²(J+2)，消去旧(p−1)损失。原有理斜率零保留为真实site，repeated方向给quadratic windows；fixed rational rotation的真cyclic span维数≥φ(q^(J−1−a))，不能借固定有限linear representation反演全部log标签。
 
+- R99真composite：对α由任有限good Gaussian单轴素幂组成，完整X_α=Cα⁻¹Σ_a P₁₃₇(a/α)P₂₁₉(ca/α)仍落同一fixed Gaussian alphabet。原unary trace精确ε_d,l λ，first删除保t−ε₁[s]−ε₂[s⁻¹]、higher树与l−1根纤维。分离odd Sylow的Fuchs族cofinite双bad迫完整非cyclic群64X_α∈I⁴；不能在全群虚构一个generator逆。
+
 - R100：同一signed W在fixed cofinal J|j成为disc3有限Brandt函数，保Gauss phases、全部tame与b_p；actual good谱为q−1+χ_D(q)(α²+barα²)。old period character=τ_D|K¹，每local中心−1均+1，fixed central-trivial lift的谱为AI_K(ψ₁τ_D)的rational quadratic twists。新remote unary传输与derived E_q逐term分离old genus，完整signed平均只留λ₀=τ_D⁻¹χ₁₃₇N，精确等b_pφ(p^j)乘单一fixed F₀环类period。含所有even tame与inflated character，parent不丢。两个Hecke因子恰原137/219；−311 donor未混入，原principal跨p非消失仍缺。
 
 ## 当前路线与未付处
@@ -46,7 +48,7 @@ R64原single/double支持及R86–94给固定p的usual有限双向判据；需�
 
 00:11:41 UTC新public cone-sparse副本actual pull读f48b7188，根/题面未变；23:50:46 private实际pull读12512531、私根未变。00:07原生中断后恢复，00:10 API primary限流；本项恢复原生逐结论pull/rebase/push。23:55评论secondary403全文仍待补交。
 
-- public_read_commit: 898f59bd9370b977c790526a8838fbf2f06dac14
+- public_read_commit: 0bac1e99768a0697030eb33873ad9aea104c2409
 - private_read_commit: 12512531c6040565f695220f9e4e03eb29c032b5
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

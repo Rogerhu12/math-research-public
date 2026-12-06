@@ -427,3 +427,8 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 ### R99 补充：跨study原相关的一个定向平方
 
 完整证明：[oriented original square](results/R99-supplement-one-oriented-square-of-the-original-cross-correlation.md)。对任何odd商P保原CM两方向、H_d标记、reflection η₁及primitive Hamilton向量，精确w²=C₀²√(k₁₃₇k₂₁₉)/(4qη₁)[ρH₁₃₇/H₂₁₉]A₁₃₇♯A₂₁₉；正sqrt为有理且fixed-old单位。由R100单genus在cofinal层的signed period，用真实两recurrence的非零homogeneous polynomial退至任primitive导子（含q层tame）；非纯tensor向量全极化，JL局部双Tate积分给old Laurent polynomial。固定一个p的高primitive原μ=0+Gaussian prime ratio独立给dense校准，B(X)B(X⁻¹)=constant和正性钉成常数，不用跨p非消失。双bad由原usual s_d得w²∈I⁸；同一Gauss半径给二/三次ordinary矩l^⌈a/3⌉、l^⌈a/6⌉。第一矩l^⌈a/2⌉由无条件I⁴已给，仍不能当成功供给。
+
+
+### R99 补充：原配对截面的真实合成除法导子
+
+完整证明：[original composite trace](results/R99-supplement-the-original-paired-trace-at-composite-division-ideals.md)。将同一两原Jacobi截面直接放在E′[α]上，α为任有限Gaussian单轴good素幂积；四β Bézout、完整原Weyl相位与fixed divisor intersection逐点给arithmetic规范。全CRT correlation经Hermitian整lattice有限型和connected trace锁值证明α整除，故X_α无条件落一个与素数数目无关的固定Gaussian alphabet。原unary fibre精确ε_d,l λ，first-prime删除为t−ε₁[s]−ε₂[s⁻¹]，higher递推根纤维为l−1；全部作用于同一retained source，非独立纯p输出相加。递归Fuchs分离odd Sylow的族在cofinite双bad前件给64X_α∈I⁴，完整2-part可非cyclic且不取平均。全群没有单generator primitive；后续须明确cyclic quotient。未证明所需异常低阶非零。
