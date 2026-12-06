@@ -14,8 +14,8 @@ MAPPED='1058c357336a7624dbde3932ab1dbc07bbfa6f883f5831df8f2ade1fdab0358a'
 
 
 def run(a,p,tmp):
-    require(digest(original.__file__)==ORIGINAL and a.plan_sha==PHYSICS and a.resume and
-            digest(curve.transport.mapped.__file__)==MAPPED,'Different common-zero solver or material transport')
+    require(digest(Path(original.__file__))==ORIGINAL and a.plan_sha==PHYSICS and a.resume and
+            digest(Path(curve.transport.mapped.__file__))==MAPPED,'Different common-zero solver or material transport')
     resume=curve.resume
     point=original.zero_point
 
