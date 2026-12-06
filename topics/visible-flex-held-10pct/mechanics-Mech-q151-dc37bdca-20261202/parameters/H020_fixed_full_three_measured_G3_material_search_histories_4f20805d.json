@@ -1,0 +1,52 @@
+{
+  "cases": [
+    {
+      "degree": 45,
+      "history": {
+        "path": "results/runs/47606232291/extension-1-H020-a45-original-peak-and-endpoint-material-comparisons/output/fields/i00/correction/progress.json",
+        "ref": "ad0fa15b15cab9b0c5c89742549bfcf8e1e4dfb6",
+        "bytes": 96988,
+        "git_blob": "059e656e1f64f19ab5b77dff34f8f1e82240488e",
+        "sha256": "13995bc6509cd56871164291c2b54e0a83d23cc2323447f06d2f7238b2b93556"
+      },
+      "stationary": {
+        "ref": "ad0fa15b15cab9b0c5c89742549bfcf8e1e4dfb6",
+        "path": "results/source_receipts/H020_fixed45_full_amplitude_at_the_measured_eighty_first_material_field_4f20805d.json",
+        "bytes": 12935,
+        "sha256": "64ac9cb8994742a5ddbe0587f9e265cc4d265f6647f3e5993c02671da5bd4ac9"
+      }
+    },
+    {
+      "degree": 60,
+      "history": {
+        "path": "results/runs/47606232291/extension-1-H020-a60-original-peak-and-endpoint-material-comparisons/output/fields/i00/correction/progress.json",
+        "ref": "ad0fa15b15cab9b0c5c89742549bfcf8e1e4dfb6",
+        "bytes": 96937,
+        "git_blob": "494eb3f300400dbf152b8070dcd11cf6288ad509",
+        "sha256": "039c453b6f6410cc636c91e1b7239b6a1219393ba682a86f3fc97f664f16cc11"
+      },
+      "stationary": {
+        "ref": "ad0fa15b15cab9b0c5c89742549bfcf8e1e4dfb6",
+        "path": "results/source_receipts/H020_fixed60_full_amplitude_at_the_measured_eighty_first_material_field_4f20805d.json",
+        "bytes": 12914,
+        "sha256": "33256811d3f9453db53a45c86638d683285bc0f50b98941d558f6da32bd26c40"
+      }
+    },
+    {
+      "degree": 30,
+      "history": {
+        "path": "results/runs/47614250459/extension-1-H020-30-same-source-fixed-curve-after-two-accepted-valley-neighbors/output/fields/i00/correction/progress.json",
+        "ref": "ad0fa15b15cab9b0c5c89742549bfcf8e1e4dfb6",
+        "bytes": 53548,
+        "git_blob": "b0bbf2545904e8b31b6f0299582eda40d6fd9dde",
+        "sha256": "270d6658ec89481915e36c184f07ce9bf206d676b12e4de285e21d792c862134"
+      },
+      "stationary": {
+        "ref": "ad0fa15b15cab9b0c5c89742549bfcf8e1e4dfb6",
+        "path": "results/source_receipts/H020_fixed30_full_amplitude_at_the_stationary_3045_field_4f20805d.json",
+        "bytes": 17145,
+        "sha256": "a0f387f7d1912e343528825f78b5f1e24a41146c8920af4d215f21b86f1e9e3d"
+      }
+    }
+  ]
+}
