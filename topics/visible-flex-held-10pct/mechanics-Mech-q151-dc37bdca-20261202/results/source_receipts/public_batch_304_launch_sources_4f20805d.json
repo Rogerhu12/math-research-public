@@ -24,10 +24,10 @@
     },
     {
       "path": "parameters/publish_actual_contact_and_fold_numerical_documents_from_completed_302_and_303_runs_4f20805d_job.json",
-      "bytes": 518,
-      "sha256": "6629c54d7d6c78924a8b9e06bda8404d01554cc27abb841cbec1b32f98945274",
-      "git_blob": "e028efb1f400d7ccf8ca0e24464c96684c3f772c",
-      "source_commit": "e033878309105ca12baf4d96cefb19f6dab70902"
+      "bytes": 499,
+      "sha256": "bc12e6b9ca4bb461b89222ad7d9ee4a99344f46a7689a28716d6b2bb7b2b2d0f",
+      "git_blob": "0a34fc3ee12e9c33d81039111d057c03237d971d",
+      "source_commit": "739a688bceaa5302d733a854ffb9f1f0162de1d9"
     },
     {
       "path": "scripts/read_a90_M15_independent_connected_branches_and_their_measured_local_energy_scales_4f20805d.py",
@@ -236,11 +236,11 @@
   "execution": {
     "master": {
       "path": "parameters/extension_jobs_4f20805d.json",
-      "bytes": 5811,
-      "sha256": "dc4748d02d72a53a8da90e073cb34abe853df1bd5df9cbca296d5b67b32507c9"
+      "bytes": 5792,
+      "sha256": "38cc7a3b2276bdb497a45baa0d74267fe7cf0e34d432cff422be8d6f0243d43f"
     },
     "jobs": [
-      "publish-original-contact-and-a60-ordinary-measurements-from-completed-302-and-303-jobs",
+      "read-completed-302-303-contact-and-a60-original-numerical-documents",
       "read-a30-K81-M13-actual-connected-sections-at-the-measured-M11-pair-thickness",
       "read-a90-M15-actual-independent-well-and-saddle-and-signed-net-barrier",
       "publish-H010-fixed60-actual-projected-third-3009-field-and-response",
@@ -255,7 +255,17 @@
       "H020 fixed synchronous outgoing 275 degrees from its measured 270-degree equilibrium.",
       "H020 fixed synchronous local unloading to 265 degrees from the same actual 270-degree equilibrium."
     ],
-    "ordinary_receivers": "The other six jobs receive original numerical fields and source records, with no new material integration or equilibrium."
+    "ordinary_receivers": "The other six jobs receive original numerical fields and source records, with no new material integration or equilibrium.",
+    "preflight_repair": {
+      "run": 47711820104,
+      "plan_job": 146279030165,
+      "all_scientific_jobs_skipped": true,
+      "invalid_name": "publish-original-contact-and-a60-ordinary-measurements-from-completed-302-and-303-jobs",
+      "invalid_name_characters": 86,
+      "existing_name_limit": 80,
+      "corrected_name": "read-completed-302-303-contact-and-a60-original-numerical-documents",
+      "scope": "Only the case directory name changes; scientific scripts and requests are identical."
+    }
   },
   "accepted_fixed_point": {
     "body": "H040",

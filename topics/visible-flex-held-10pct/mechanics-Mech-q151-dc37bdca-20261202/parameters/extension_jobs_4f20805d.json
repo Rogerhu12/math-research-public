@@ -3,7 +3,7 @@
   "purpose": "304: receive completed original contact and amplitude measurements, close the H040 fixed45 comparison, and continue only the three registered H020 neighboring grip controls.",
   "jobs": [
     {
-      "name": "publish-original-contact-and-a60-ordinary-measurements-from-completed-302-and-303-jobs",
+      "name": "read-completed-302-303-contact-and-a60-original-numerical-documents",
       "script": "publish_actual_contact_and_fold_numerical_documents_from_completed_302_and_303_runs_4f20805d.py",
       "args": [
         "--plan",
