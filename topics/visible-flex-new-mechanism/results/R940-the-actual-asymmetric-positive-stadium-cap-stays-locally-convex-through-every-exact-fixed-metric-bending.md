@@ -46,3 +46,21 @@ Every point of its upper boundary is a limit of points with $K>0$. Write $a$ for
 Any proposed interior flat geodesic with both ends on the rim must stay in that component. Lift its $s$ coordinate to the real line. The $y$ coordinate along a product-metric geodesic is affine in arclength. Both end values would equal $1.34$ while interior values are strictly greater, which is impossible. The criterion now proves the claimed sign on all the upper cap, including its other flat components separated from the rim.
 
 The sign is a necessary condition on a continuous exact fixed-metric bending from the specified initial geometry. Single-tolerance data with no control of convergence of the shape operator do not inherit a pointwise second-fundamental-form sign solely from a small Gram error. For a smooth physical trial the largest eigenvalue of $B_t$ in its orthonormal material frame gives a direct test against the exact target. It tests a different quantity from global convex-hull support error and from a directional ball inequality on isolated sampled vertices.
+
+## A necessary relation between nearby positions and their oriented normals
+
+Fix one immersion of this cap in an exact family with normal radius at least $r$. Suppose a unit-speed material geodesic from $p$ to $q$ lies in the cap and has length $\ell\le U<\pi r/2$. Write $\Delta=Y(q)-Y(p)$ and $d_N=\arccos(N_p\cdot N_q)$. Then
+$$
+ \Delta\cdot N_p\le0\le\Delta\cdot N_q,\qquad
+ (N_q-N_p)\cdot\Delta\ \ge\ r\cos(U/r)\,d_N^2 .
+$$
+In particular this holds on each subarc of the true material rim of length $U<\pi r/2$. Its initial material curve is a geodesic of the flat cylindrical collar, so it remains a unit-speed geodesic for each exact fixed-metric realization.
+
+Indeed, along the geodesic let $T$ be its unit tangent and $k=-B(T,T)\ge0$. With the outward convention the symmetric derivative $S=dN$ has spectrum in $[0,1/r]$, whence $|N'|^2=|ST|^2\le k/r$. The normal path from either endpoint to each intermediate point has spherical length at most $U/r$. Its dot product with either endpoint normal is therefore at least $\cos(U/r)>0$. Integrating $Y''=-kN$ forward and backward gives
+$$
+ -\Delta\cdot N_p=\int_0^\ell(\ell-s)k(s)N(s)\cdot N_p\,ds,\quad
+ \Delta\cdot N_q=\int_0^\ell s\,k(s)N(s)\cdot N_q\,ds.
+$$
+Add these and use $\ell\int k\ge r\ell\int |N'|^2\ge r d_N^2$.
+
+For an arbitrary pair where only a short connecting path is known, apply this assertion if there exists a cap geodesic of length at most that path length. In this particular disk minimizers in its interior and along the product boundary are legitimate smooth geodesics: unfold the flat collar across its geodesic rim. The inequality uses the normals determined by the true immersed surface. Unconstrained directors passing the ordinary and opposite ball tests need not obey it. Finite material Gram residuals alone give no geodesic acceleration estimate.
