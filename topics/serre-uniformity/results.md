@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R2017：一个次线性次数的普通类群层判原负零**：[R2017](results/R2017-one-sublinear-degree-ordinary-class-group-decides-the-original-central-value.md)：固定 $0<\varepsilon<1/16$，充分大原 $p$ 的高中央零恰在 $n=\lceil(15/16+\varepsilon)\log_7p\rceil$ 层有指定满阶普通类角色，该域次数严格小于 $12p^{15/16+\varepsilon}$。非零时完整高群长度恰 $v_7(A_p)+b$，$b$ 固定；Castella正根号主猜想与完整控制、两个原始Euler单位、固定周期比、交替配对和原亚凸界全部保留。这是有限零性判别，不断言全族判别结果或计算运行时间。
+
 - **R2016：全七层普通类群恢复原高Selmer**：[R2016](results/R2016-all-depth-ordinary-class-groups-and-the-entire-original-seven-adic-selmer-group.md)：在与原 $p$ 无关的固定七进方向取 $J_n=J_pR_{n-1}$，其次数 $12\cdot7^{n-1}$。指定原高角色的普通类群同态群 $C_n$ 精确等于完整离散Selmer的七处严格核 $[7^n]$；令 $k_n=\dim_{\mathbf F_7}7^{n-1}C_n$，则完整群相应维数恰为 $2\lceil k_n/2\rceil$，恢复原高秩和全部有限基本因子。原负中央零当且仅当每层都有指定满阶角色；非零时第一失败层恰 $1+\log_7\exp H$。尚未证明全族存在统一失败层。
 
 - **R2015：两真伴随的精确二下降及同时有限Sha**：[R2015](results/R2015-exact-two-descent-for-the-five-and-seven-companions-and-simultaneous-finite-sha.md)：原两低曲线的二Selmer维数分别为 $1+\eta_{5,p},1+\eta_{14,p}$，两符号来自固定正单位 $1-4\sqrt[3]5+2\sqrt[3]{25}$、$1+2\sqrt[3]{14}-\sqrt[3]{196}$。各自负号给实际解析秩零及全Sha有限。在每个11/23模24进程内，旧 $\epsilon_p=+$ 且两新号都负的相对密度准确1/8；若原负高中央零，两条不同曲线的有限Sha分别含 $(\mathbf Z/5)^2,(\mathbf Z/7)^2$。精确二处Kummer和三个S4域的交已付；没有声称两个Sha独立或必有一者消失。
