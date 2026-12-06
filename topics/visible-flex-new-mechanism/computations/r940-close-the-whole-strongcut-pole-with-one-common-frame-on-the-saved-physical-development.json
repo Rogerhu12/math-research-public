@@ -1,0 +1,13 @@
+{
+  "source": "87a206eac1e89b2ce721f68ffaf12a1efb5d3103",
+  "retained": 16010672907,
+  "phase": 0.025,
+  "old_full_scalar_optimizations": 0,
+  "old_long_rays_reintegrated": 0,
+  "geometry": "one common Cartesian polar frame and two broad physical-height rotation transitions, with a compact three-dimensional world join to the true regular Cartesian center chart",
+  "new_worlds": 2,
+  "independent_layouts": [
+    192,
+    384
+  ]
+}
