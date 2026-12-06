@@ -1,0 +1,14 @@
+{
+  "name": "read-three-244-grip-paths-counts-loads-and-actual-stops",
+  "script": "read_H020_H060_H080_registered_grip_paths_from_244_actual_archives_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H020_H060_H080_registered_grip_paths_from_244_actual_archives_4f20805d.json",
+    "--plan-sha256",
+    "7693e97c907ebd55edfe7413876453ae2ab9a64c216c88cbc35bf79b49e6b519",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

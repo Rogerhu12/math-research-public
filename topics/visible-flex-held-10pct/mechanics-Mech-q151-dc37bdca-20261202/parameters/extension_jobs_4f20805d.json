@@ -1,19 +1,33 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "261: read the actual original 60-degree selected-control archive; receive measured 30-degree material convergence and same-control hand loads without repeating accepted physics.",
+  "purpose": "263: recover the actually preserved three hand-control paths and the completed 45-degree thinner-wall upper continuation from their official archives; no new physics.",
   "jobs": [
     {
-      "name": "read-H010-fixed60-six-selected-material-fields-and-source-progress",
-      "script": "read_H010_registered_fixed_windows_from_their_actual_step_budget_archive_4f20805d.py",
+      "name": "read-three-244-grip-paths-counts-loads-and-actual-stops",
+      "script": "read_H020_H060_H080_registered_grip_paths_from_244_actual_archives_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H020_H060_H080_registered_grip_paths_from_244_actual_archives_4f20805d.json",
+        "--plan-sha256",
+        "7693e97c907ebd55edfe7413876453ae2ab9a64c216c88cbc35bf79b49e6b519",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-a45-M11-thin-wall-minimum-and-continued-upper-positive-flank",
+      "script": "read_a45_M11_thin_upper_flank_with_original_230_block_prefix_4f20805d.py",
       "args": [
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
         "--request",
-        "parameters/read_H010_fixed60_selected_windows_from_their_actual_source_archive_4f20805d.json",
+        "parameters/read_a45_M11_thin_upper_flank_with_original_230_block_prefix_4f20805d.json",
         "--request-sha",
-        "b3042d51d8e8696832e91c45097eb20819b0faca265e600a6e0b584d2ab12654"
+        "7b157e2a2bb15dbd0e31a97b0490ac831c071f49bfac29844def12aa874f3225"
       ]
     }
   ]

@@ -1,0 +1,110 @@
+{
+  "source_commit": "271b0d7956b6907a0337daeff3a8bef8b59ea63f",
+  "published_loads": [
+    "results/source_receipts/sixteen_grip_load_bounds_with_actual_385_controls_4f20805d.json",
+    "4683981e3c0e65f9072ce313008d2b4af172940ddde62c403bb489710864f5eb"
+  ],
+  "operators": {
+    "scripts/read_compact_H080_and_H060_completed_path_receipts_from_256_4f20805d.py": "c090418b785dfe9e538a229ff9e56c7f9e39d5c2fc6410c3026cb0aa3b60d1e1",
+    "scripts/read_H080_actual_held_path_short_archive_and_H060_high_order_continuation_4f20805d.py": "c419e717768d93e058b484346840069802e7c0fdc4ff84f221764bec561cab65",
+    "scripts/read_H080_soft_sync_actual_246_outgoing_and_returning_held_states_4f20805d.py": "45461606c0dfa513cb0382113f353f5239daf6f2fe760997557d1ca8109f926b",
+    "scripts/read_ten_actual_grip_prefixes_from_registered_fields_4f20805d.py": "e479e91f2e5114715c1bf8cfbadab2f895ab155d1a66580679cefef65ea59ef9",
+    "scripts/contact_H060_soft_sync_H080_fixed_free_from_signed_229_fields_4f20805d.py": "841639793200889098e5d607aa151df17f71ccfce973c18e911c7498f615f9ac",
+    "scripts/contact_H020_soft_sync_resume_actual_native65_with_fixed_shell_finger_search_4f20805d.py": "c994261d579a5debab7c8afcfd110ec563e7425ba58e94550f96447ed1a45c78"
+  },
+  "cases": [
+    {
+      "key": "H060_soft_sync",
+      "job": "contact-H060-soft-sync-from-signed-229-field-to-first-return",
+      "producer": [
+        "scripts/contact_H060_soft_sync_H080_fixed_free_from_signed_229_fields_4f20805d.py",
+        "841639793200889098e5d607aa151df17f71ccfce973c18e911c7498f615f9ac"
+      ],
+      "producer_request": [
+        "parameters/contact_H060_soft_sync_229_signed_first_return_4f20805d.json",
+        "3a7321c1c1ef71bb3429f058f11f11f3da62b9b47f2dcb43065ab80083367d9b"
+      ],
+      "registration": [
+        "parameters/contact_H060_soft_sync_natural_A_first_return_4f20805d.json",
+        "5eb1d735eba0c7154b101fe17baa2d07f65046a0bdb992870668bf48f869eebd"
+      ],
+      "producer_job": [
+        "parameters/contact_H060_soft_sync_229_signed_first_return_4f20805d_job.json",
+        "a132eea199550baef1cbbfdc6fadd05671158e46ab507354d0d6b90ad175e331"
+      ],
+      "archive": {
+        "run_id": 47613133039,
+        "job_id": 145967160614,
+        "source_commit": "271b0d7956b6907a0337daeff3a8bef8b59ea63f",
+        "archive_id": 15981866708,
+        "archive_name": "q151-extension-47613133039-1-contact-H060-soft-sync-from-signed-229-field-to-first-return",
+        "archive_bytes": 4129078,
+        "archive_sha256": "45e880776225babf31c72387b11093895db43c891462dcd84fe6753472c985bd"
+      }
+    },
+    {
+      "key": "H080_fixed_free",
+      "job": "contact-H080-fixed-free-from-signed-229-field-to-first-return",
+      "producer": [
+        "scripts/contact_H060_soft_sync_H080_fixed_free_from_signed_229_fields_4f20805d.py",
+        "841639793200889098e5d607aa151df17f71ccfce973c18e911c7498f615f9ac"
+      ],
+      "producer_request": [
+        "parameters/contact_H080_fixed_free_229_signed_first_return_4f20805d.json",
+        "66fdfafa76be309fb7517bb1f1207d934dc08f0aa63cb140ec3f93cd6c27113d"
+      ],
+      "registration": [
+        "parameters/contact_H080_fixed_free_natural_A_phase633_4f20805d.json",
+        "8414f8dc490ee3c7989962b4d8ec180ab3e7d2dbe2efc78cc4ac45bf9529085f"
+      ],
+      "producer_job": [
+        "parameters/contact_H080_fixed_free_229_signed_first_return_4f20805d_job.json",
+        "69f3b84131db22ad06ff3fa06f07c9fda5f7fd5192b836d029df38c75be7e54f"
+      ],
+      "archive": {
+        "run_id": 47613133039,
+        "job_id": 145967160608,
+        "source_commit": "271b0d7956b6907a0337daeff3a8bef8b59ea63f",
+        "archive_id": 15982620083,
+        "archive_name": "q151-extension-47613133039-1-contact-H080-fixed-free-from-signed-229-field-to-first-return",
+        "archive_bytes": 423220,
+        "archive_sha256": "debdf6ee9fdd9b998ec8c527c4b241804c1c2fd4f3edfbf4ac2cf65fc00fbd7b"
+      }
+    },
+    {
+      "key": "H020_soft_sync",
+      "job": "contact-H020-soft-sync-from-13-measured-states-to-first-return",
+      "producer": [
+        "scripts/contact_H020_soft_sync_resume_actual_native65_with_fixed_shell_finger_search_4f20805d.py",
+        "c994261d579a5debab7c8afcfd110ec563e7425ba58e94550f96447ed1a45c78"
+      ],
+      "producer_request": [
+        "parameters/contact_H020_soft_sync_230_actual_first_return_4f20805d.json",
+        "93f7b33eb37197a0cace4c930dd583608fd21dd4f0d1491352f1eef17a9dc2dd"
+      ],
+      "registration": [
+        "parameters/contact_H020_soft_sync_first_cycle_from_natural_A_4f20805d.json",
+        "c7e8754ab5107fe49f55c0be754f4530bf2ea198facaaa6337017b80c379cbdc"
+      ],
+      "producer_job": [
+        "parameters/contact_H020_soft_sync_230_actual_native_travel_first_return_4f20805d_job.json",
+        "5e58d7afc332e778b52f4627278a6220cf899e291030a1cf44755bafa88c9dc8"
+      ],
+      "archive": {
+        "run_id": 47613133039,
+        "job_id": 145967160581,
+        "source_commit": "271b0d7956b6907a0337daeff3a8bef8b59ea63f",
+        "archive_id": 15981014772,
+        "archive_name": "q151-extension-47613133039-1-contact-H020-soft-sync-from-13-measured-states-to-first-return",
+        "archive_bytes": 3938361,
+        "archive_sha256": "49bc66aace804debad9442aeb8a7a6e6e67c4c38640d0d04e5bff6624460c5fc"
+      }
+    }
+  ],
+  "original_batch_job_list": {
+    "publication": "271b0d7956b6907a0337daeff3a8bef8b59ea63f",
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 6962,
+    "sha256": "bf2c062f6bfa8f572b28e8dc46a35768458fb6c66663295265088ee457a6ce91"
+  }
+}

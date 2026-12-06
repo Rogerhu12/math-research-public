@@ -1,0 +1,29 @@
+{
+  "run_id": 47613133039,
+  "job_id": 145967160631,
+  "case": "a45-M11-thin-upper-flank-from-actual-G3-block-230",
+  "source_commit": "271b0d7956b6907a0337daeff3a8bef8b59ea63f",
+  "archive_id": 15981644250,
+  "archive_name": "q151-extension-47613133039-1-a45-M11-thin-upper-flank-from-actual-G3-block-230",
+  "archive_bytes": 1714624461,
+  "archive_sha256": "cafb27c700210aceb5b74532aeb91aabeb19e8a36b896ed49d0ff3c5f31f2c83",
+  "producer_entry": [
+    "scripts/fold_a45_M11_original_thin_upper_flank_from_source_block_230_4f20805d.py",
+    "76c1cc0467576b8c33a44e8b3adf42384c08c447bd159f01199f5dbcb4f40d17"
+  ],
+  "producer_job": [
+    "parameters/fold_a45_M11_original_thin_upper_flank_from_source_block_230_4f20805d_job.json",
+    "1af1187fce473336cdfbbdc95c442537db041cc4e45e4394edbf04ed81a1ac88"
+  ],
+  "producer_request": [
+    "parameters/fold_a45_M11_original_thin_upper_flank_from_source_block_230_4f20805d.json",
+    "1348e12324b3ab0ada1a86844ff5619745853822e1a633e683eedbd5bbce00a7"
+  ],
+  "operators": {
+    "scripts/fold_a45_M11_original_thin_upper_flank_from_source_block_230_4f20805d.py": "76c1cc0467576b8c33a44e8b3adf42384c08c447bd159f01199f5dbcb4f40d17",
+    "scripts/read_a45_M11_original_negative_neighbor_and_connected_flank_fields_4f20805d.py": "74f12ad5feee514c5fa85b8ab14c2c4a6c3fdabc1834d20319b5632247800458",
+    "scripts/read_a90_M11_actual_thinner_neighbor_wall_and_conditional_flanks_4f20805d.py": "27f8ab2c9d7c081e4caae14c3575c630172dc5feab16a360e7dd1788514986d8",
+    "scripts/receive_a90_actual_positive_neighbor_wall_archive_4f20805d.py": "a80394c1b2f99f77209658ec4c717991c34ccf1b68aa09a3455468bb3cce0fd9",
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  }
+}
