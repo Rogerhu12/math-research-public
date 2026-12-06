@@ -1,0 +1,39 @@
+{
+  "case": "contact-H080-soft-free-from-signed-230-field-to-first-return",
+  "archive": {
+    "archive_id": 15980361006,
+    "archive_name": "q151-extension-47613133039-1-contact-H080-soft-free-from-signed-230-field-to-first-return",
+    "archive_bytes": 6139913,
+    "archive_sha256": "3efc47cd310d7463623a1ae77b04ffe66cb60207a7cb75ecb5b027769c7ad811",
+    "run_id": 47613133039,
+    "job_id": 145967160583,
+    "source_commit": "271b0d7956b6907a0337daeff3a8bef8b59ea63f"
+  },
+  "worker": [
+    "scripts/contact_H020_soft_sync_H080_soft_free_from_signed_230_fields_4f20805d.py",
+    "a1bcfd29a047a963da1e1da100c5479a3943213c63201d41d119d97b4ab76fc9"
+  ],
+  "producer_job": [
+    "parameters/contact_H080_soft_free_230_signed_first_return_4f20805d_job.json",
+    "f7b0d9b13b18eba5c4a35720b04d0bec5aa66b9cdf0ed60cb4c9dbcefe418ad8"
+  ],
+  "incoming": [
+    "parameters/contact_H080_soft_free_230_signed_first_return_4f20805d.json",
+    "ae69cb3f6f91551bedcc17e38225d4d1af58ab0483dde7f6afaee756e5c905d1"
+  ],
+  "registration": [
+    "parameters/contact_H080_compliant_free_first_return_phase_4f20805d.json",
+    "8251e6f4918b9396ff64dcd36eb159d5ec02aa811af873627b4d980f21fd3fe8"
+  ],
+  "published_loads": [
+    "results/source_receipts/sixteen_grip_load_bounds_with_actual_256_controls_4f20805d.json",
+    "de8d9baef49ecb6347113dbf62e2daeefc7f7a83a85fc2aa80d630f655d4a432"
+  ],
+  "operators": {
+    "scripts/contact_H020_soft_sync_H080_soft_free_from_signed_230_fields_4f20805d.py": "a1bcfd29a047a963da1e1da100c5479a3943213c63201d41d119d97b4ab76fc9",
+    "scripts/read_compact_H080_and_H060_completed_path_receipts_from_256_4f20805d.py": "c090418b785dfe9e538a229ff9e56c7f9e39d5c2fc6410c3026cb0aa3b60d1e1",
+    "scripts/read_H080_actual_held_path_short_archive_and_H060_high_order_continuation_4f20805d.py": "c419e717768d93e058b484346840069802e7c0fdc4ff84f221764bec561cab65",
+    "scripts/read_H080_soft_sync_actual_246_outgoing_and_returning_held_states_4f20805d.py": "45461606c0dfa513cb0382113f353f5239daf6f2fe760997557d1ca8109f926b",
+    "scripts/read_ten_actual_grip_prefixes_from_registered_fields_4f20805d.py": "e479e91f2e5114715c1bf8cfbadab2f895ab155d1a66580679cefef65ea59ef9"
+  }
+}

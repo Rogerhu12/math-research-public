@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-free-actual-244-first-return-and-hand-loads",
+  "script": "read_H080_soft_free_measured_244_full_chronological_grip_path_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_free_measured_244_full_chronological_grip_path_4f20805d.json",
+    "--plan-sha256",
+    "ed4a9dd171fec14ea2c11469803f3801178156980a58bb06783ee3ae44690403",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}
