@@ -172,6 +172,14 @@ def main():
                   "q151-finished-execution-and-publication-receipts-v1", "completed_publication_transaction"),)
     catalogs += (("archived_completed_run_operations_and_merge_receipts_4f20805d.json",
                   "q151-finished-execution-and-publication-receipts-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_completed_native_capture_environments_01_4f20805d.json",
+                  "q151-completed-native-capture-runtime-receipts-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_completed_native_capture_environments_02_4f20805d.json",
+                  "q151-completed-native-capture-runtime-receipts-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_completed_native_capture_environments_03_4f20805d.json",
+                  "q151-completed-native-capture-runtime-receipts-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_completed_native_capture_environments_04_4f20805d.json",
+                  "q151-completed-native-capture-runtime-receipts-v1", "completed_publication_transaction"),)
     for filename, schema, member in catalogs:
         registry = receipts / filename
         if not registry.exists():
@@ -181,6 +189,10 @@ def main():
             raise ValueError("Different registered source timing and cache reports")
         if member == "completed_publication_transaction":
             registered_digests = {
+                "archived_completed_native_capture_environments_01_4f20805d.json": "b3bd64039a1def5f54edb6b248c256bf1c4125bd4f67f9e0881549c641fd629a",
+                "archived_completed_native_capture_environments_02_4f20805d.json": "bee8b87513cb1aa271b2b687bb0ae871e97e1db82b65574e040b2ca2ec84b9bc",
+                "archived_completed_native_capture_environments_03_4f20805d.json": "ca12779c92bb4b397eb15c9044ffb260fc29140237f395843efc252ca1abced7",
+                "archived_completed_native_capture_environments_04_4f20805d.json": "9e644ede3a186c7de3bd350487c47bdea391a3b375ff5cd00134a12802534dc4",
                 "archived_completed_corrector_cache_read_receipts_4f20805d.json": "16682358556e21cea1f2a51e532146e7554b9b43324a2c64c717c102b21d150b",
                 "archived_completed_run_operations_and_merge_receipts_4f20805d.json": "6e284ed15cc31d21b6d59dd9a75c8d5d874bd42d1c8622f03eb011c18826f180",
                 "archived_completed_runtime_and_coordinate_transport_checks_4f20805d.json": "39a76714bfdda8d7288e5527025a3c797f790ce9c6d37ac1a139d34e91e7f220",
