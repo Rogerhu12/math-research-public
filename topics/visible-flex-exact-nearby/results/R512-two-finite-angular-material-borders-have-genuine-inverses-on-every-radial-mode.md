@@ -74,3 +74,7 @@ Using the already certified R497 terminal log-radius in the nonlinear northern c
 ## Using the forcing on the isolated left singular directions
 
 For these same two inverses the actual signed forcing gives whole radial $H^1$ bounds $2.585952\cdot10^{-8}$ and $3.398475\cdot10^{-8}$. The bounds include the entire meridional complement and both cap graphs. [Actual directional source, isolated singular vectors and continuous reconstruction](../notes/2026-12-07-e68bc6c3-R487-signed-source-on-the-two-actual-left-directions.md)
+
+## Physical jets of the same corrections
+
+The three actual metric jets of the $m=3,7$ particular corrections now have maxima $<3.095\cdot10^{-6}$ and $<3.884\cdot10^{-6}$. On the entire material bridge the raw tangential second derivatives divided by $w^2$ are $<1.13501\cdot10^{-6}$ and $<6.98572\cdot10^{-6}$. [Directed metric column, complete angular trace estimates, and the other scalar jets still required](../notes/2026-12-07-e68bc6c3-R487-particular-metric-and-tangential-jets.md)

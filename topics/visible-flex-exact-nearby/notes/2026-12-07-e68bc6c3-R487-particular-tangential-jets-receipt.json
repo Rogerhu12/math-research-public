@@ -1,0 +1,30 @@
+[
+  {
+    "m": 3,
+    "absoluteEtaUpper": 1.2382568750000003e-9,
+    "metricLogSlopeCurvatureUpper": [
+      1.5280089837500001e-9,
+      1.6420524419375004e-8,
+      0.0000030945178502575005
+    ],
+    "scalarAndTwoAngularDerivativeUpper": [
+      3.819976178371926e-8,
+      1.5389941777120198e-7,
+      0.0000011350042214937714
+    ]
+  },
+  {
+    "m": 7,
+    "absoluteEtaUpper": 1.5540656250000003e-9,
+    "metricLogSlopeCurvatureUpper": [
+      1.9177169812500002e-9,
+      2.0608464253125004e-8,
+      0.000003883752970912501
+    ],
+    "scalarAndTwoAngularDerivativeUpper": [
+      5.5711446092381164e-8,
+      4.393985327561819e-7,
+      0.000006985715834629597
+    ]
+  }
+]
