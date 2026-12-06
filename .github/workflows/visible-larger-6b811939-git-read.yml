@@ -1,0 +1,38 @@
+name: Larger active-session git rule read
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-git-read.yml'
+permissions:
+  contents: read
+jobs:
+  actual-pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          fetch-depth: 20
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          persist-credentials: false
+      - name: Actual partial-fetch pull and immediate README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p runtime
+          git fetch --filter=blob:none --depth=1 origin 89edf9e221b74ee42202546d87e1c5bcaa20bd24
+          git pull --rebase origin main
+          git rev-parse HEAD | tee runtime/read-commit.log
+          git diff 89edf9e221b74ee42202546d87e1c5bcaa20bd24 HEAD -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee runtime/rules.diff
+          git rev-parse HEAD:README.md HEAD:topics/visible-flex-larger-amplitude/README.md HEAD:topics/visible-flexible-closed-surface/README.md | tee runtime/rule-blobs.log
+          date -u '+%Y-%m-%d %H:%M:%S UTC' | tee runtime/time.log
+          sha256sum runtime/*.log runtime/rules.diff > runtime/hashes.sha256
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-actual-git-rule-read
+          path: runtime/
+          retention-days: 7
+          if-no-files-found: error
