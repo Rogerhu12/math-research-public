@@ -1,0 +1,45 @@
+name: Price full high-cap stadium paths against the prescribed saddle belt
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-check-shortcuts-through-the-whole-high-stadium-caps-before-changing-the-free-receivers.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  paths:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: five-complete-nonplanar-negative-curvature-belts
+          run-id: 47682881004
+          github-token: ${{ github.token }}
+          path: belt
+      - uses: actions/download-artifact@v4
+        with:
+          name: five-complete-smooth-transverse-roof-spheres
+          run-id: 47685198633
+          github-token: ${{ github.token }}
+          path: closed
+      - name: Recover the complete changed initial surface and test the actual five belt phases
+        run: |
+          set -euo pipefail
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/4ffebc3a22f65b9b196c54102a864a7ebc145994" -o paths.py
+          test "$(git hash-object paths.py)" = '4ffebc3a22f65b9b196c54102a864a7ebc145994'
+          python -m pip install --quiet numpy scipy
+          python -u paths.py belt closed result
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-stadium-cap-shortcuts-and-the-prescribed-belt
+          path: result
+          retention-days: 45
