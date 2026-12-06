@@ -8357,6 +8357,14 @@
       "producer_script": "contact_H040_fixed_sync_return105_half_radius_at_both_measured_surface_extrema_4f20805d.py"
     },
     {
+      "path": "results/runs/47654926914/extension-1-contact-H080-fixed-free50-three-half-radius-membrane-directions/run.json",
+      "bytes": 7107,
+      "sha256": "5990a2317e3a8a567071164e5f58517f5e3ab5ce1b816ea6cbd7f24ca5bd8c69",
+      "git_blob": "6d0c7de11cdcc227cd3d43d47928ca808fc92793",
+      "source_commit": "e52b73a93f28d54d49adf809be83d0efc47f5a6c",
+      "producer_script": "contact_H080_fixed_free50_half_radius_at_measured_membrane_peak_4f20805d.py"
+    },
+    {
       "path": "results/runs/47654926914/extension-1-contact-H080-fixed-sync-return310-narrow-peak-original-material-constructor/run.json",
       "bytes": 2248,
       "sha256": "af7d8eae081da8dedeb9d2b2a651d4387e396e3004e23a91420dbf5a382e02c9",
