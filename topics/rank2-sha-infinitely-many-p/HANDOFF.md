@@ -40,9 +40,11 @@ R1183–R1185 的唯一系数素位、同p多惰导子、rank-zero邻与原双lo
 
 - [R1191](results/R1191-the-four-real-sources-mehler-transform-and-two-cm-weight-directions.md)：四源Mehler给真固定权一theta；原两Hida方向在同CM标记一侧恒零、一侧恢复J_F，双轴差导精确为非零因子×J′F。全局非经典非零仍不付单点评价。
 
+- [R1192](results/R1192-the-two-original-ring-class-logs-on-one-eisenstein-integer.md)：原B=(K,−1)的类数一极大序给M_f=1/48Σ_(Na+Nb=q1q2)W(a+bj)ℓ1(ab)ℓ2(ab)；两个角度均读同一ab，指定和仍缺横向非零。
+
 ## 当前接续
 
-固定原E17/E44217仍缺无穷研究p的whole门。global持续维护GAPS并核邻题与文献；arithmetic从原B=(K,−1)范数壳继续指定双log；projective已排第一wild层标量谱RMS的小高度办法，转真实rankzero对偶迹，需同整数非零及全处界。执行端掉线时已按规则17继续小文本提交；private实际pull失败保持明示，继续退避重建。
+global继续整体完成门、同题进展与文献；原权一切向有固定有限CM检测，但邻点归还固定秩二Q曲线仍缺，现核真实四源和一次Hecke。arithmetic从原Eisenstein范数壳落实固定S3 theta卷积的二次项；projective转同一rankzero源的有理迹，固定全处分母已核，真实大小与非零仍待付。R1193第一wild层实际谱高度障碍根已复核。执行端重连/tmp副本失去，已再次tree:0恢复；main无R1192，使用保留核稿补交，每条即推。
 
 ## 公共计算回执
 
@@ -64,6 +66,6 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 根及题README完整已读；每小时至少实际pull，每次比较两README，有变只读差异并立即执行。每条结论即推，非快进立即pull/rebase再推，不force；不改根LOG；凭据仅命令行。显式Astra/ultra子代理，专职global。单md≤100KB，HANDOFF≤10KB，open尽量≤30KB。断连仍推导、保存稿和退避恢复；API不冒充实际pull。
 
-- 公开最后成功实际 pull：2026-12-06 00:44:50 UTC，读到 7c0e50f853ab29f8a2817ea82a6b02dcce678ea5；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
-- 私库最后确证实际pull：2026-12-05 23:56:43 UTC回执，bf31f9a53ada7dba4541ab9cf4d693cc4e0b8355；根README blob仍 f91824ac60d4bc6180e9920d249caacfde83f714（与已读77f451相同），QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。ENOSPC后以独立depth1/blob:none稀疏检出恢复，实际ff-only pull exit0；当前私库路径 math-research-private-active，旧私库无未推提交的副本已回收，其main=77f451和祖先恢复点9a3bfba均已发布并有回执，当前工作副本保持完整。
-- 本次API根/题规则核验：2026-12-06 00:55:53 UTC，读到37d8ea772ea973bd5f5f20420a5ff25463e8e530，hash仍同上。
+- 公开最后成功实际 pull：2026-12-06 01:25 UTC前回收成功回执，读到 aabe128976d2a2fc03463cb725f6b3ed6e953e8c；根/题README与上一读点内容相同，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。R1192推送非快进后已立即重试pull/rebase，01:26执行端再断连，未取得最终成功回执，须先核main。
+- 私库最后确证实际pull：2026-12-06 01:22:02 UTC回收成功回执，f1a0bc79bef19c8c2b682a3dda59a9dac943a46d；根README blob仍 f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。
+- 本次API根/题规则核验：2026-12-06 01:31:31 UTC，读到20d39ce46fb561087a4ffce93f31e98665ec8361，hash仍同上。
