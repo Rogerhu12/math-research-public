@@ -1,0 +1,44 @@
+{
+  "coefficientPrices": {
+    "gauss": 0.0022392101833558636,
+    "diagonalHessian": 0.014956162932627894,
+    "kFee": 0.000029652840000000005,
+    "uFee": 0.00007897700000000001,
+    "actionLossUpper": 0.008564187182681147
+  },
+  "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "coveredParents": 369,
+  "angularSectors": 32,
+  "turnWindows": [
+    [
+      4.671217,
+      4.67162
+    ],
+    [
+      6.230719,
+      6.231123
+    ]
+  ],
+  "newActionLower": 0.6383799194599792,
+  "BssAndBttAbsoluteTransfer": 0.0151,
+  "physicalResidualBound": 0.0023,
+  "positiveFootFluxExponent": [
+    -0.3850358815907377,
+    0.01565647335802025
+  ],
+  "weightedReciprocalW": [
+    0.4015463855935106,
+    1.6057502696778592
+  ],
+  "unionQ": [
+    0.3115492231719291,
+    5.2807149415534465
+  ],
+  "terminalQ": [
+    0.6902328977109781,
+    1.1546924530292677
+  ],
+  "uniformPhysicalFootSlopeLower": 0.2219977697283194,
+  "uniformNormalizedFootSlopeLower": 0.6659933091849523,
+  "uniformPhysicalFootSlopeUpper": 11.223018389509045
+}
