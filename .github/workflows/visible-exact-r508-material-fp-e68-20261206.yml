@@ -67,7 +67,7 @@ jobs:
               ids[$j]=$!
             done
             failed=0
-            for j in 0 1 2 3; do wait "${ids[$j]}" || failed=1; tail -6 "$task_dir/part-$j.log"; done
+            for j in 0 1 2 3; do wait "${ids[$j]}" || failed=1; tail -16 "$task_dir/part-$j.log"; done
             test "$failed" = 0
             python "$task_src/combine.py" "$task_dir" 4
           ) &
@@ -91,3 +91,15 @@ jobs:
             git add "$notes/$sync"
             git commit --amend --no-edit
           done
+      - name: Retain knot-level diagnostics for the next observer
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r508-material-prices-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/fp/roots.json
+            ${{ runner.temp }}/fp/metric.ndjson
+            ${{ runner.temp }}/fp/inner.log
+            ${{ runner.temp }}/fp/part-*.log
+            ${{ runner.temp }}/fp/exterior-*.json
+          retention-days: 1
