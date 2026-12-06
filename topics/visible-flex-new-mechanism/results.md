@@ -370,3 +370,5 @@
 - [Whole-profile exclusion at the single saddle’s spherical waist and angularly analytic noncharacteristic uniqueness](results/R940-no-rotational-waist-shoulder-can-reach-its-first-horizontal-tangent-between-the-single-saddle-disk-and-the-oblique-spherical-bowl.md).
 
 - [A flat opening must pass a connected normal core and have radius at least twice the required rolling radius](results/R940-the-connected-normal-core-forces-a-horizontal-opening-of-at-least-two-rolling-radii-between-a-closed-lower-lid-and-a-genuine-upper-lobe.md).
+
+- [A full third-anchor source repaired at its distant rolling ball and a terminal similarity tested on eight material layouts](results/R940-a-compact-similarity-removes-the-far-rolling-ball-penetration-of-the-full-third-spindle-source-and-lowers-the-terminal-focal-peak.md).
