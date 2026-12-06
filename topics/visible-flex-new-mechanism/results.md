@@ -84,6 +84,8 @@
 
 ## 历史索引
 
+- [The true stationary exterior grows around the clamped inward collar](notes/2026-12-06-moving-the-real-rolled-static-shell-improves-the-rigid-invariant-marked-motion-on-the-closed-inward-collar-spheres.md) Sixty physical combinations, 48 whole rigid-motion fits and the three highlighted moving-handle comparisons in 47604080407.
+
 - [Full registered hard arcs and optimized hard marks on eight poses](notes/2026-12-06-47603724825-eight-registered-inward-collar-poses-pass-the-cross-bearing-paths-while-their-hard-mark-certificates-remain-short.md) All eight enumerated arc systems pass. The two strongest complete-hard mark intervals still straddle the sufficient displacement targets. The separate 120 inclined initial bodies stopped at the diameter upper screen.
 
 - [Two round handles already exceed ten reaches on parallel face arrangements](results/R940-two-round-handles-on-one-plane-or-opposite-parallel-faces-exceed-ten-reaches-before-their-terminal-poles-are-chosen.md) One planar face gives a diameter bound from the two inward rolling circles. Opposite parallel faces give a separate lower bound from the two first horizontal pipe sections.
