@@ -8099,6 +8099,14 @@
       "git_blob": "5a684cf339ad1d8139c02829d54dbb697d02078b",
       "source_commit": "7955298fdc7b24550382bb99cd0dca86f96ba72c",
       "producer_script": "read_a60_M11_saddle_after_restoring_the_original_affine_natural_matrix_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47645925731/extension-1-read-60-M9-thinner-affine-wall-and-measured-signed-flanks/run.json",
+      "bytes": 2065,
+      "sha256": "642c511dc661c86509d0268459e331551767ccea7c3f5740a5e219eaebd10a29",
+      "git_blob": "3209cbc3ae20996164604531ffac684d8df0d5fc",
+      "source_commit": "6b0d64b1f55a56540ff3238c7a634ec04368ed9c",
+      "producer_script": "read_a60_M9_original_affine_thin_wall_and_measured_signed_flanks_4f20805d.py"
     }
   ]
 }

@@ -1,0 +1,8 @@
+{
+  "source_commit": "6b0d64b1f55a56540ff3238c7a634ec04368ed9c",
+  "retained_current_manifest": "results/runs/47647018622/extension-1-read-H020-60-actual-zero-endpoint-and-saved-full-amplitude-material-field/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2065,
+  "tracked_directory_before_bytes": 198990357,
+  "registry_sha256": "388abdc8c2ba70f177df21370905629754986becf49b2d86372f520646cf0018"
+}
