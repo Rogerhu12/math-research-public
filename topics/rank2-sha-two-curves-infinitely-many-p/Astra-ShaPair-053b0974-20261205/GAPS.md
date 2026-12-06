@@ -477,3 +477,6 @@ R102的positive trace已给p-unit⇒至少一原Sha[p∞]=0，固定B、完整si
 
 
 R101 outer-base上界现为同一finite Gaussian directions的统一p^{k+4/φ(p^k)}；深扭点a≥k全部同时覆盖。原点及小导子confluent glue仍未付，不能把闭点的integral saturation隐入解析外环域。
+
+
+R102的first-layer Fermat公式现只余真实L₂/b²−2q_p L₁/b，全fibre质量与rank2首矩精确消去其余项。共Fricke和共同level32母符号保原old权，却没有迫两二阶和之一非零；不使用经验独立性替代此缺口。

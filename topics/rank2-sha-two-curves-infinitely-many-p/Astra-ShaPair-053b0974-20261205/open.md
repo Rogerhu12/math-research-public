@@ -614,3 +614,8 @@ canonical相位、每个retained Euler、cyclic odd quotient和identity反射已
 ### O101 外base已经有同一解析解
 
 外环域0<v(Y)≤1/φ(p^k)的O(k)预算已真实付清，且Gaussian方向同时保degree与old条件；不是仅逐扭点存在一组解。还须处理Y=0、低导子和同一coefficients的兼容，才可用quadratic gap。一般(p^D,Y^s)子模在深扭点也有小代价而闭点D任意，不能仅用边界密度、char0 Smith或outer最大模估计断言global上界。
+
+
+### O102 真Fermat权与共同反射已经精确化
+
+原二阶digit已写成仅线性的Fermat-quotient权与原L₂高digit；两行来自同一个level32有理符号，且共用C=−1/32的Fricke involution。下一供给应作用于这些完整old-weighted二阶矩；不再寻找被L₀=0消掉的q_p²项，也不能把odd first-moment空间非零自动传给Σv_d。固定p的有限表、相同反射或两条独立非主tame值尚不证明无限study p成功。

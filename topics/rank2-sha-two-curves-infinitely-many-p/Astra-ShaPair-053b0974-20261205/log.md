@@ -697,3 +697,8 @@ private普通clone/sparse转换先后因ENOSPC和SIGKILL失败；对自己只读
 ### 2026-12-06 02:19 UTC：外环稿的实际恢复
 
 02:16观察到public实际pull/rebase至fc0a57f4b39478523508d93a6bce310f50278d44成功，root/topic规则未变；其后push非快进，立即再次pull时ENOSPC。未把27bca454336e596eb4a4d9d7e8236d354a20c3a3算作已发布。先核working tree clean并保存完整补丁及SHA256，再仅移除本会旧clone的可再生.git，保留全部工作文件；新的tree:0、depth1 clone至c5898612087f32cd429368cdc4034b734f907062，以255个原blob逐项SHA核对重建稀疏索引，write-tree与HEAD完全相等且status clean。随后重施同一完整稿并实际pull/rebase/push；新clone本身不替代actual pull。并行核稿继续，新增unit-coordinate、constant-only与supersingular all-depth稿均保存在本会staging，逐稿审后提交。
+
+
+### 2026-12-06 02:21 UTC — 原supersingular线性Fermat权及同一Fricke母符号
+
+root全文重读已审稿ddd7be18，独核Hecke各p² child fibre、Teich lift b^p及rank2消一次项，所有sign-pair公式明确模p。亲算Γ₀(N)与W_N的有向端点，N_d=32d²后x=da恰共同C=−1/32；正even discriminants137/876的Gauss sum、CM χ₋₄ selftwist和Néron periods给1、1/2原有理prefactors。未将原有理rank2直接称为精确analytic rank2或将Fricke配对作非零证。外环完整稿已native推176135e7dd7810b1daf2a86ca33eae9dbfb10903，actual pull read f5de0950aeec8d72288df6b637cfdb1f3484409f，规则未变。

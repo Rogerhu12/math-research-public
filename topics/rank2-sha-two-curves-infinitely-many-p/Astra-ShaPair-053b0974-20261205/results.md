@@ -509,3 +509,8 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 ### R101 补充：同一真实ordinary外环域上的线性成本表示
 
 完整证明：[outer-base solutions](results/R101-supplement-the-outer-base-of-the-actual-ordinary-dilation-module.md)。对每个q=p^k与任一原P_d，在0<v(Y)≤1/φ(q)的整个base annulus有同一有限组Gaussian unit dilations，使每个integral target都有一组相容analytic coefficients，supnorm≤p^{k+4/φ(q)}。方向可同时保dNα≡C modp^k及任prime-to-p old congruence。实际cardinal polynomials节点(1+Y)^{Bj}分母价kφ(q)v(Y)，在每个actual additive cell误差≥φ(q)v(Y)；真cone及unit第四矩选每shell一个unit mass bin，center为Y⁴unit，故整矩阵Neumann倒数统一收敛。涵盖全部a≥k的p^a-扭base，但不把点值拼成原点界；内区/Hermite glue和闭点p成本仍欠。
+
+
+### R102 补充：真正first-layer系数的线性Fermat权与共同Fricke结构
+
+完整证明：[linear Fermat and common Fricke](results/R102-supplement-linear-fermat-weights-and-the-common-fricke-involution.md)。对两原曲线的actual p² cusps，每个b fibre的L₀(b)=0 exact，原rank2的一阶系数再消ΣL₁/b；故−2a_d≡Σ_b(L₂(b)/b²−2q_p(b)L₁(b)/b)，没有q_p²项。把x=da，两个原old-weighted word同时保x→−x及x→−1/(32x)，first-moment rows落同一(p−3)/4维odd subspace；unique fixed class为0。两word又是同一level32 rational symbol在D p² cusps的精确有理old twists，Δ137=137、Δ219=876，原Néron prefactors1和1/2均付。符号分量和child均真实，不另换曲线；共同反射及线性化仍未提供无限p非零。
