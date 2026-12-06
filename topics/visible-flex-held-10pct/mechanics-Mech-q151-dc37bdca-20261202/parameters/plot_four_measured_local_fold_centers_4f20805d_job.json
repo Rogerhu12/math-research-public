@@ -1,0 +1,12 @@
+{
+  "name": "plot-actual-fold-centers-and-measured-grip-prefix-loads",
+  "script": "plot_four_measured_local_fold_centers_4f20805d.py",
+  "args": [
+    "--plan",
+    "parameters/plot_four_measured_local_fold_centers_4f20805d.json",
+    "--sha256",
+    "26f65d0fac4d300f811cf00a23648796991ae395b36f580f60389dff4fa1ab34",
+    "--out",
+    "{out}"
+  ]
+}
