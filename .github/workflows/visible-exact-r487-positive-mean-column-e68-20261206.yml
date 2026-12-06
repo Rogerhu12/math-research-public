@@ -1,0 +1,59 @@
+name: Visible exact R507 positive-only signed-mean column
+on:
+  push:
+    paths:
+      - '.github/workflows/visible-exact-r487-positive-mean-column-e68-20261206.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: visible-exact-r487-positive-mean-column-e68-20261206
+  cancel-in-progress: false
+jobs:
+  scalar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Partial clone and read the current rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c protocol.version=2 fetch --filter=blob:none --depth=1 origin main
+          git sparse-checkout init --cone
+          git sparse-checkout set topics/visible-flex-exact-nearby
+          git checkout -B main FETCH_HEAD
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase --no-stat origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          git rev-parse HEAD
+          node --version
+          du -sb topics/visible-flex-exact-nearby
+      - name: Compute the new continuous annular mean response
+        shell: bash
+        run: |
+          set -euo pipefail
+          file="topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-positive-only-mean-column-receipt.json"
+          node "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-positive-only-mean-column.mjs" > "$RUNNER_TEMP/mean-column.json"
+          cat "$RUNNER_TEMP/mean-column.json"
+          task_auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          git config --local http.https://github.com/.extraheader "$task_auth"
+          cp "$RUNNER_TEMP/mean-column.json" "$file"
+          git add "$file"
+          git commit -m "Record the R507 positive-only signed-mean response"
+          for attempt in 1 2 3 4 5; do
+            if git push origin HEAD:main; then
+              node -e 'const q=require(process.argv[1]); if (!(q.scalarMeanDerivative[1]<-0.13 && q.logRadiusAndSlopeAndCurvatureFee[2]<0.000009 && q.positiveKLower>.98 && q.signedMeanHalfExcursionLower>.00000004001)) throw Error(JSON.stringify(q))' "$RUNNER_TEMP/mean-column.json"
+              exit 0
+            fi
+            git pull --rebase --no-stat origin main
+            test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          done
+          exit 1
