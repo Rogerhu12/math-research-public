@@ -1,0 +1,18 @@
+{
+  "phase": 0.1,
+  "initial_reference": 16005963481,
+  "asymmetric_cap": 16006328926,
+  "hard_belt": 16008434463,
+  "source": "1ec5fb51747e55c6745bf11ee020acda17f45100",
+  "stereographic_solver": "68bda84470552becb6a2e11370de10113de32348",
+  "support": 0.955,
+  "physical_candidates": [
+    "Dirichlet",
+    "full hard two-jet"
+  ],
+  "coordinate": "(X0_x,X0_z)/(|X0|+X0_y)",
+  "condition_number_bound": 22.6,
+  "positive_scalar_floor": 0.052,
+  "maximum_cone_exchanges": 22,
+  "scalar_steps": 5
+}
