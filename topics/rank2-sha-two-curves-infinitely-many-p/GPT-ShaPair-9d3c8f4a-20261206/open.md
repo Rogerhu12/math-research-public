@@ -1,0 +1,4 @@
+# Open
+- First original target: prove infinitely many study primes with at least one original usual Kummer primary finite. R41 actual prime-index coefficient nonvanishing remains unproved; shifted-index denominator formula does not transfer it. A rational function matching only required residues remains possible. No alternate mark, twist or auxiliary local conditions substituted.
+- Second original target only after first: fix one successful curve, show almost all Sha[p]=0 and finite exceptional primary groups finite.
+- Restore actual partial clones and hourly pulls; no API read counted as pull.
