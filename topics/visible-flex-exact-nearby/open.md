@@ -9,21 +9,33 @@
 单独两块、开盘、有限矩零、局部满秩、训练网格零和条件预算均不能代替闭族。当前两条主路均保留明确的整函数缺口。
 
 
-## 当前优先：R487同一精确metric上的完整scalar零与全局逆
+## 当前优先：同一R487场的完整scalar零与全局逆
 
-[R487](results/R487-an-exact-smooth-threefold-metric-with-exactly-two-simple-turning-circles.md) 已付全域恰两简单根及真实C∞两极。旧smoothMesh只是浮点设计，其首平滑窗还漏过薄负岛；旧相位观察只适用指定主负带。新输入以精确dyadic Hermite/C∞拼定义u，k=−u′、w=exp∫u，并在T∈[.02632,.02832]加紧支δlogw，外部完整metric精确不变。η=0及指定中央|λmetric|≤.000103有真双根证，非零η需另付。
+[R487](results/R487-an-exact-smooth-threefold-metric-with-exactly-two-simple-turning-circles.md) 的精确dyadic Hermite/C∞度量已覆盖整个|η|≤1e−5、|λmetric|≤.000103：全域恰两移动简单根，|log(w/w*)|≤1.234|η|+|λmetric|。首窗薄负岛由紧支δlogw修复，外部metric精确不变。全独立极帽/均值用R478/R484，北mean兼容用R482，必消增广用R483的真实全Green坐标。
 
-主档已统一为同一R487 metric的847段/848节点/46模，输入与材料时钟全保7ec1490a90ab066971c31d3157945d885777a135。入口[完整scalar档](notes/2026-12-06-e68bc6c3-R487-46-scalar-observation.md)。独立sixjet样点F峰.0001717053，不能直接授新quintic。root另外对该全848×129×3物理cos3jθ节点的C² quintic保留完整256次F角多项式，4832径样/513角加二导角插值费，峰.00055103785、Wmin .65145698、Bθθmax−.46360668；峰在北正桥，薄repair窗另有.00048633。全部为浮点与径选点：[全残差回执](notes/2026-12-06-e68bc6c3-R487-46-scalar-quintic-full-receipt.json)。正在提升径精度并做真正两帽scalar BVP。
+当前三套输入必须区分，不能混用各自最优数字：
 
-旧539有限保留方程虽曾2.75e−11，完整C²试场F实达.02163135；把旧γ族按序号转到新η族更坏.1084462。两族材料时间不同，必须按实际τ重采样或重新求解，不移植不同候选的最佳数字。所有失败已[登记](notes/2026-12-06-e68bc6c3-direct-scalar-full-residual-receipt.json)。
+| 固定输入 | 已付或已观察 | 当前用途 |
+|---|---|---|
+| 7ec1490a：848×129×3物理scalar、η0 | R489完整像/曲率条件球，R490连续光学图，R492复流，R493精确旋数 | 公共几何与相位参考 |
+| 4bb2a665：848节点N46首标量步、η=−1.4060577e−6 | 有限残1.923e−11；全F峰.00119986；真连续型别、极口和远尾耦合 | 实际低Schur和缓冲 |
+| 8855d553：1923节点N46六阶场 | q积分/两矩平衡给C⁴；全角多项式9939径样F峰.000345726、径积分.0000124916，仍浮点 | root加密及扩角的续步起点 |
 
-[R478](results/R478-two-genuine-threefold-polar-caps-with-full-quantitative-boundary-graphs.md)/[R484](results/R484-a-full-scalar-dirichlet-chart-on-both-threefold-positive-polar-caps.md) 已给真实全极图、v→p/mean及全高预条件费用；新848未量化真口独立代入p差约7.1e−13/1.3e−12，数值一致性非全方程证。[R482](results/R482-the-northern-scalar-mean-row-follows-from-threefold-spherical-holonomy.md) 给真北mean兼容；[R483](results/R483-a-scalar-border-that-vanishes-by-the-axial-kazdan-warner-identity.md) 用真实全Green H与面积平衡中心、中央紧支χ、平方相关系数A给必消KW border，不在真帽丢forcing。完整全模解/正W/全逆/有效修正球仍待。
+[六阶replay](notes/2026-12-06-e68bc6c3-R487-sixth-order-replay.mjs) 包含全部公开依赖。C⁴构造在[5.05,6.0]给加速度两矩bubble，使末v,p在精确积分定义中匹配存档；真帽边界与全残另付。最大F已拆分为时间插值，局部角尾<2e−8；只加密155片到2244。08:19 V8替换中断该新Newton，没有完成回执。现在[可重启程序](notes/2026-12-06-e68bc6c3-R487-scalar-adaptive-refinement-and-step.mjs) 在自有Actions run47627920384/#1重建并先N46后N64继续，输出只保源码/参数/run/hash/短回执，不提交可再生大state。
 
-[R479](results/R479-the-complete-optical-rotation-row-and-both-regular-turning-derivatives.md)/[R480](results/R480-effective-two-derivative-control-of-the-full-angular-airy-interaction.md)/[R485](results/R485-the-full-elliptic-side-schur-remainder-at-a-scalar-turning-circle.md)/[R488](results/R488-the-complete-central-scalar-jacobi-transport-through-angular-order-minus-one.md) 现已覆盖根端首作用、全正侧Schur与物理中央全传输的证明框架。根窗口仍须高jet补片，实际全norm/face接合/有限Schur未齐。同848固定v的223个有序真实材料足浮点夹−91/139与−55/84，正付单足连续ODE界；amplitude另沿metric λ重新求整个46模支，不能用固定v调相代替沿解支相位横截。
+旧539有限2.75e−11却全F .02163135、错误按节点序号转旧γ族到新η族得.1084462，均已[保留](notes/2026-12-06-e68bc6c3-direct-scalar-full-residual-receipt.json)。不同族物理时间不同，禁止按序号移植。
 
-amplitude正在对同848核真全像条件球及reach。831旧档已得到覆盖全部近/远/离轴点的条件C¹避球，不能移给新中心。真解得到后仍须R473两真实平极握surgery及同一全闭修正、宏观握径、四非共面静止标记与全时reach；单纯rotational metric的材料相位全像刚转不能满足δE>0。
+[R489](results/R489-a-full-image-displacement-and-reach-tube-on-the-actual-threefold-scalar-reference.md) 已付完整像dist>.21080102、D<4.212，并在独立Hess差球内reach≥1/7.5；充分scalar门为|δv|和两导/w≤5.5e−5。该条件球尚无真解。[R490](results/R490-a-uniform-optical-chart-on-the-entire-848-node-R487-scalar-annulus.md) 付固定参考全847片/全角的W/Bθθ符号；首N46另有同场|η|≤1.5e−6连续证及24正端χ过渡detB>1.61126，不能授给新1923/2244场。
 
-原完整C线继续：R469真首零连通域已[4/32,27/32]×[-1,1]；R481完整阈值目标与R486真实紧无限维控制族已付，基盘完整体积差≤.000002582773不等于曲线相等。真实状态变化使固定内支撑响应平滑，不能拿冻结状态Volterra项冒充全逆。正推控制可逼近转折圈的全jet紧族及真实全head/tail响应。下列旧路线的未付义务均保留。
+[R493](results/R493-an-exact-quadratic-rotation-of-the-complete-corrected-scalar-return.md) 用223有序真实足锁定固定848场某λ*的α589，并得真正两奇标签；[R492](results/R492-a-complex-launch-strip-and-high-fourier-tail-for-the-physical-ray.md) 付复条带与无限Fourier尾。有效共轭、实际b和全高低逆尚待。实际保幅微支两端的完整同钟scalar已公开，旋数斜率约−4.79仍为数值。接下来应在同一新scalar用微物理λ调α1693或邻近算术靶，不把固定v的−8e−5调相移给重求后的场。新通用物理流/奇标签入口aaf4c87接受实际nodes/times/metric；256脚硬升96/116标签发生混叠，需真增加脚点。
+
+真实低Schur保两极mean、中心gauge、幅度、物理η与KW列。完整极口邻域、共法相对误<.024、首N46全连续型别均已付；M24/34/46实际有限补空间已作真正消元，但高近核随截断移动，不能由某一有限谱授完整逆。同场全解析远尾证明head≤46↔tail>2048的完整Hamilton范数<3e−15，η/KW源远尾亦已付。**47..2048缓冲、连续径误和最终全高逆仍待**；可换输入的带状惯性/列Schur接口正在推进。
+
+R479/480/485/488提供全相位、根、正侧与中央框架；global继续实算双Bessel、角依赖主符号和全强肩传播。C⁴1923数值b截止趋.70575而非旧848的.699；右侧高频首Born依然大，单把第27普通拼半宽扩.012没有改善，因此未改本run metric。这些有限、截断首项观察既不是完整正帽余，也不是不可行证明。R483真实Green列和冻结FE/C9列的差同样须付。准确命题和对象映射见[GAPS](GAPS.md)最新顶表。
+
+取得真闭面后仍须R473的两真实平极握surgery及同一全闭修正。H可两真极盘之并；再用四个非共面静止标记排除含反射全部欧氏运动，核宏观握径和全时reach/全像位移。单纯rotational metric的材料相位使全像刚转，不能满足δE>0。
+
+原完整C路线的全部来源和未付义务保留：R469真首零域[4/32,27/32]×[-1,1]，R481全阈值恒等式和R486紧无限控制族；基盘整阈值差≤.000002582773仍非相等。新的同外metric近根r⁴全族有d10<−.0001440，已排除此类单独补全。R491已付真负靶全部Gevrey2尾，不授正控制全增益；该组现主攻scalar低Schur。
 
 ## 2. 原宏观四模盘：保留的完整闭桥路线
 
