@@ -1,0 +1,8 @@
+{
+  "source_commit": "491da5097165d2b9867f337e01d6937645f9b327",
+  "retained_current_manifest": "results/runs/47651965168/extension-1-read-H040-fixed-sync-return105-measured-loads-strain-and-native-displacement/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2402,
+  "tracked_directory_before_bytes": 198851450,
+  "registry_sha256": "64ae395468e1d7d8d9346b8cba570d7a825d4154a9935047088d78a6ab2e34ef"
+}

@@ -8243,6 +8243,14 @@
       "git_blob": "4e6fcd5ba0069d986acde056234533cb2d58eae5",
       "source_commit": "8b3c4744676530a8d1153d943c97a6e96b581c45",
       "producer_script": "read_four_held_paths_from_their_253a_archived_equilibria_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47651965168/extension-1-read-H020-45-original-source-rows-and-saved-full-amplitude-step80/run.json",
+      "bytes": 2402,
+      "sha256": "163b682993c9532df6a18b66fffc928dc668a0eb95b34e285848d1fdcd2ec4b3",
+      "git_blob": "93728bc5ff093026ca76fa5b6439f05b358724e7",
+      "source_commit": "491da5097165d2b9867f337e01d6937645f9b327",
+      "producer_script": "read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py"
     }
   ]
 }
