@@ -34,13 +34,13 @@ R1–R110的详细接口归档至[最近交接](notes/handoff-interfaces-through
 
 [原137固定广义Jacobian候选](notes/the-original-137-angular-product-and-a-fixed-generalized-jacobian.md)用两明确有理点、固定Γ=1073+840i和原142维Brandt表，286个Q的完整F_Q×等式通过；其中χ137(Q)=+时B_im^4=Z_Q^ξ。全Q恒等仍未证明，Hecke唯一线只能在实际几何值已进入同一整模块后使用，不能由Fitting包含或有限样本补足。
 
-继续证明同一原角乘积与该固定几何点的全Q比较；几何Kummer供给完整稿正在核读。R109–111的实际C表同时保留，但fullwide坏核尚未给共同小minor额外局部收益。只把完整已发证明列入results，数证留notes；主目标未完成。
+继续证明同一原角乘积与该固定几何点的全Q比较；[R112](results/R112-auxiliary-primes-detecting-the-fixed-generalized-jacobian-point.md)已完整付无条件几何Kummer：每大p有正密plus辅助Q使Z_Q非p次幂；若待证plus等式成立，则同一137几乎所有Sha[p∞]=0。有限例外仍需处理。R109–111的实际C表同时保留，但fullwide坏核尚未给共同小minor额外局部收益。只把完整已发证明列入results，数证留notes；主目标未完成。
 
 ## 实际同步与规则
 
 03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变；13:53 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85 已于06:27:18 UTC以comment7452988062补交先前五项；R103以comment7453019126、7453221850附号；R104以comment7453260109（06:51:02 UTC）附两项提交号；实际半周期于07:03:05 UTC以comment7453399011附ab75cc63。R104–106及R107续交均已协调；#85最新comment7454150073、#84 comment7454150247附6133dca0；#85 comment7454185790附1183ce51。
 
-- public_read_commit: 76fc1ee993d8165ff1ebf24b46a72cf40b3219c2
+- public_read_commit: 54eb91b43150048909e56580cd024906ce1f4a91
 - private_read_commit: d6799456ba4158219881271d2cb48fecbc2e2596
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
