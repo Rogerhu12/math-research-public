@@ -242,3 +242,44 @@ cmp "$Q151_OUT/receive-261/$stem.json" "results/source_receipts/$stem.json"
 沿用上面的通用Python启动器，只改 `job_path` 即可。纯读作业不新增积分或平衡；需要原大数组时按计划里的官方档案ID、整档SHA及成员签名读取。若原数组不可用，应按该原运行的源提交和稳定生成脚本重建，并核生成身份。新文件只保存小数表、脚本、参数和大数组签名。
 
 十个零角幅值场、四个D150满幅场和两个临界/邻厚读数均有对应的 `receive_*.mjs` 与同名参数；其命令行是否取输出参数，以脚本末尾实际入口为准。可直接检查已发布JSON中的各级响应及相对差，不要求为了接受这些已核数值而再做一次全部读回。来源链接同时保留旧级未过项与新级通过项；驻定、源积分、位移空间和角步的核对各自使用原2%标准。
+
+
+### 第272–276批：按实际端点和局部峰复现
+
+准确的提交与运行见[运行记录](RUN_LOG.md)。第275、276批的脚本、参数、正式数表的逐文件字节数和SHA分别见[275来源](results/source_receipts/public_batch_275_sources_4f20805d.json)、[276来源](results/source_receipts/public_batch_276_sources_4f20805d.json)。原2%相邻门、驻点残差门及已受理的旧场保持原值。以下均从本工程目录运行；沿用上文检出、原小文件恢复及Q151_OUT设置。
+
+两个根接收器使用显式输出参数：
+
+```sh
+mkdir -p "$Q151_OUT/receive-276"
+for Q151_CASE in \
+  H010_fixed30_full_amplitude_at_its_measured_fifty_third_iterate_4f20805d \
+  H060_fixed30_full_amplitude_three_measured_material_spaces_4f20805d
+do
+  node "scripts/receive_$Q151_CASE.mjs" "parameters/$Q151_CASE.json" "$Q151_OUT/receive-276/$Q151_CASE.json"
+  cmp "$Q151_OUT/receive-276/$Q151_CASE.json" "results/source_receipts/$Q151_CASE.json"
+done
+```
+
+下列两个接收器将JSON写到标准输出：
+
+```sh
+for Q151_CASE in \
+  H020_fixed60_measured_zero_endpoint_and_full_amplitude_source_state_4f20805d \
+  a60_M9_measured_neighbor_walls_and_connected_thinner_flanks_4f20805d
+do
+  node "scripts/receive_$Q151_CASE.mjs" "parameters/$Q151_CASE.json" > "$Q151_OUT/receive-276/$Q151_CASE.json"
+  cmp "$Q151_OUT/receive-276/$Q151_CASE.json" "results/source_receipts/$Q151_CASE.json"
+done
+```
+
+上述接收只重算原数表的比较和来源核验，不作物理积分。原源文件若已移入Git历史，按计划内的不可变提交及SHA读取。0.1 mm满幅的矩/S反力4.59186%与0.6 mm旧层中面2.81317%均保留，未用新主量的通过覆盖辅助量或旧层差。
+
+| 本批必要作业 | 稳定作业参数 |
+|---|---|
+| 从四个#253a握持档读取真实控制和未成候选 | [四原档纯读](parameters/read_four_held_paths_from_their_253a_archived_equilibria_4f20805d_job.json) |
+| 读取0.1 mm低幅30°的4035坐标真实末场、328块源和原PCG记录 | [4035原场纯读](parameters/read_H010_low30_4035_saved_material_state_and_radial_residual_4f20805d_job.json) |
+| 0.8 mm固定同步返310°，保留3596方向再补同面峰的3个窄方向 | [半径减半的局部窗口](parameters/contact_H080_fixed_sync_return310_half_radius_at_common_surface_extremum_4f20805d_job.json) |
+| 第275批0.2 mm、60°满幅，从原G3第80步继续 | [真实第80步接续](parameters/amplitude_H020_fixed60_full_endpoint_from_its_measured_80th_field_4f20805d_job.json) |
+
+沿用前面的单项Python启动器，设置相应job_path。最后一项直接复用本厚度已受理的i12和i24；局部窗口任务直接复用自己的原参考矩阵与已存材料场。当前根入口可能已改为后一批，不能据其内容反推早期运行。原始大数组只在签名工件中，生产脚本与参数继续保留；任务成功结束、或纯读成功，并不自动代表每一个物理量通过2%。

@@ -1,0 +1,22 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_fixed_sync_return310_half_radius_at_common_surface_extremum_4f20805d.json",
+    "--plan-sha256",
+    "b7b44b3e47d1d81e9c2e6f36f86dc8f00c66df566e258bafdc24cd539d29e375",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "12000"
+  ],
+  "name": "contact-H080-fixed-sync-return310-refine-common-face-peak-at-half-radius",
+  "script": "contact_H080_fixed_sync_return310_half_radius_at_common_surface_extremum_4f20805d.py"
+}

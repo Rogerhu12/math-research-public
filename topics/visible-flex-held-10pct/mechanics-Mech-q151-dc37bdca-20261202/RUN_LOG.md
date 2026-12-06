@@ -114,3 +114,20 @@ H6固定自由独立80°的4197允许方向场在G5/G3×4096已驻；4185→4197
 第271批新增正式读数：30°K81/M11临界厚度0.004209207349 mm，M9→M11差3.69249%仍超2%；90°M13、厚0.0021146 mm已得到本厚实井，鞍侧G5保存537/556块，尚无第二厚度的净垒。D150/.6 mm四个实际满幅，独立源六主量24/24、位移空间22/24通过；仅30°与60°中面峰差5.28495%和2.68251%。[折点和第二厚度原件](results/source_receipts/a30_M11_measured_fold_and_a90_M13_second_thickness_minimum_and_saddle_source_4f20805d.json) · [D150四个满幅](results/source_receipts/D150_four_measured_full_amplitude_material_fields_at_30_45_60_90_degrees_4f20805d.json)
 
 第271批启动项及各原输入以[本批来源表](results/source_receipts/public_batch_271_sources_4f20805d.json)为准；脚本提交和作业启动本身不计新增平衡或收敛结果。每个续算恢复自己的原前驱与完成的积分块。
+
+
+### 第271–276批：实际端点、井鞍与局部握持峰
+
+| 批次 | 已推提交 | 实际运行 | 本批计算范围 |
+|---:|---|---|---|
+| 271 | `5d0a46424376f3ad32a89e14a79b618a554ccdb7` | [47645186287](https://github.com/Rogerhu12/math-research-public/actions/runs/47645186287) | 两条.2 mm原握持前驱、.4 mm返105°窗口与两个纯读 |
+| 272 | `95e346191c18c78c14e63389117584c3a8040fa0` | [47645286909](https://github.com/Rogerhu12/math-research-public/actions/runs/47645286909) | 30°M13临界厚度、90°第二厚度鞍、.1 mm零角第8控、D150两个满幅中间层 |
+| 273 | `7b585555ff8131bebbbbb4e108908d596849a37f` | [47645925731](https://github.com/Rogerhu12/math-research-public/actions/runs/47645925731) | .4 mm软指自由270°保存场续算及60°M9薄侧纯读；接收539实控 |
+| 274 | `1a687f576b2cd92b7d747ed0930294979ddc75f4` | [47647018622](https://github.com/Rogerhu12/math-research-public/actions/runs/47647018622) | 两段软指峰值窗口、.1/.2 mm的30°实际内峰和.2 mm的60°端点纯读 |
+| 275 | `ee5fb8ce035df8828e28c8995085a4cb79cca7d6` | [47648650616](https://github.com/Rogerhu12/math-research-public/actions/runs/47648650616) | 两个原档纯读和.2 mm、60°满幅从真实第80步继续；[逐文件来源](results/source_receipts/public_batch_275_sources_4f20805d.json) |
+
+60°固定原弦、厚.001908991194 mm的M11同厚井鞍净垒5.626901394×10⁻¹⁰ J，相邻M9差.270905%，已通过2%。60°M9临界厚度的±1%侧亦均实读；薄侧相连低翼、谷、高翼为正／负／正反力。第275批再接收H150/.1 mm、30°满幅真实第53步和H150/.2 mm、60°零幅第6步，两场三能三峰的双源及相邻空间各6/6通过；前一场矩与相位反力空间仍各差4.59186%。[60°净垒](results/source_receipts/a60_M11_connected_affine_well_saddle_and_measured_barrier_4f20805d.json) · [两个端点数表](notes/held_and_free_shell_measurement_tables_4f20805d.md#两处新接收的定幅端点)
+
+第276批接收.6 mm、30°满幅的第三材料层：原3009坐标第31步保留，3045坐标仅实际校正1次，主六量源及两种积分下的相邻空间各6/6通过。旧中面2.81317%差保留，新相邻差为.00871154%。30°M11真实井鞍也已从#268原档接收；原结束错误是写外层状态时的KeyError，不否定先保存的实际accepted_root。净垒3.077807656×10⁻¹⁰ J，相邻M9差30.4091%，仍需其本量材料核对。H150/.8 mm固定同步返310°的3596允许方向场已接收，指力及三个矩相邻差均<.11%，中／外／内峰仍差3.75527%／19.82055%／15.38944%。[第276批来源](results/source_receipts/public_batch_276_sources_4f20805d.json)
+
+第275批四握持纯读的数值步骤成功，发布因原目录容量界限而中止，输出完整存于官方工件15987159080（25086字节，SHA-256 `7314187df2a286b20d3ceef3723c6153434423b6cfd117b25cdbfe6b1c6537a5`）。释放已归档副本后，第276批只重发原纯读请求，不重新运行四条物理路径。另两项仅读取.1 mm低幅4035坐标原保存场，以及在.8 mm返310°实际共同面峰补一个半径减半的三方向窗口。

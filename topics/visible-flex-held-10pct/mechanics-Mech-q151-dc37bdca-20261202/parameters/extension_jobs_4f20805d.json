@@ -1,7 +1,29 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "275: receive the measured H010 fixed30 full endpoint and H020 fixed60 zero endpoint, and the actual a60 M9 neighbor walls; read four held-path archives and the a30 M11 saddle archive; continue only the original H020 fixed60 full endpoint.",
+  "purpose": "276: receive the measured H060 full-amplitude third material level, the actual H080 return310 comparison and the a30 M11 well-saddle barrier; repeat only the capacity-blocked four-archive read, inspect the saved H010 low field, and add three local curvature directions at the measured H080 surface maximum.",
   "jobs": [
+    {
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_fixed_sync_return310_half_radius_at_common_surface_extremum_4f20805d.json",
+        "--plan-sha256",
+        "b7b44b3e47d1d81e9c2e6f36f86dc8f00c66df566e258bafdc24cd539d29e375",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "12000"
+      ],
+      "name": "contact-H080-fixed-sync-return310-refine-common-face-peak-at-half-radius",
+      "script": "contact_H080_fixed_sync_return310_half_radius_at_common_surface_extremum_4f20805d.py"
+    },
     {
       "name": "read-four-actual-held-paths-from-their-signed-253a-source-fields",
       "script": "read_four_held_paths_from_their_253a_archived_equilibria_4f20805d.py",
@@ -17,37 +39,17 @@
       ]
     },
     {
-      "name": "read-K81-M11-saddle-completed-source-progress-and-original-stop",
-      "script": "read_a30_K81_M11_resumed_saddle_from_its_measured_third_material_section_4f20805d.py",
+      "name": "read-H010-low30-original-4035-well-iterate-and-measured-radial-work",
+      "script": "read_H010_low30_4035_saved_material_state_and_radial_residual_4f20805d.py",
       "args": [
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
         "--request",
-        "parameters/read_a30_K81_M11_resumed_saddle_from_its_measured_third_material_section_4f20805d.json",
+        "parameters/read_H010_low30_4035_saved_material_state_and_radial_residual_4f20805d.json",
         "--request-sha",
-        "5afdda7276107cd1993272b31285f5f78e89729310eca314f1669c9a65595cdd"
-      ]
-    },
-    {
-      "name": "H020-60-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs",
-      "script": "amplitude_H020_fixed60_full_endpoint_from_its_measured_80th_field_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H020_fixed60_full_endpoint_from_its_measured_80th_field_4f20805d.json",
-        "--plan-sha",
-        "653a9f1d32ef75c9b38c19dc98dfddc3e6ebee66a7f59aacddb4841cafec2cad",
-        "--max-steps",
-        "80",
-        "--minutes",
-        "268"
+        "84789902d812891812938c95a9d1c7fca9cc5508f92987fcfc49c2984a5ff31e"
       ]
     }
   ]

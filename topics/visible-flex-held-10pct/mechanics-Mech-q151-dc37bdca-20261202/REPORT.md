@@ -553,7 +553,7 @@ K144 的差分诊断保留失败曲线和原阈值；扩大预设步长区间须
 | .4 mm软指／自由，去270° | 每指2.20133 N，两积分源及两轴面网已过 | 位移空间加密后三面差36.83%–45.25% |
 | .8 mm固定／自由，去50° | K36加6个局部方向后每指13.06289 N、上／合矩+.407003 N·m，相邻差.03249%、.84493% | 同网中／外／内峰差3.29105%／.11071%／.03513%，中面峰仍超2% [两局部窗口](results/contact_H080_fixed_free_out50_two_actual_membrane_windows_after_K36_4f20805d.json) |
 | .6 mm固定／自由，去80° | 保持4096角点增12方向，开口和上矩差.0283%、.5610%，外／内峰差1.738%／1.166% | 中面峰差2.049%。首圈与局部独立场的力／矩另差.3975%／.1645%，该对照含两轴变化 |
-| .8 mm固定／同步，返310° | 2048角点场两源、面网均过，3584维最低曲率+.00622868 | 位移空间增36方向后三面绝峰差23.58%–41.10% |
+| .8 mm固定／同步，返310° | 3584维场两源、面网均过，最低曲率+.00622868。3596维场在G5×2048驻定 | 增12方向后各指力及各力矩差均<.11%，同网中／外／内峰差3.755%／19.821%／15.389%。[两级位移空间](results/contact_H080_fixed_sync_return310_four_actual_peak_windows_and_face_response_4f20805d.json) |
 | .8 mm软指／自由，去270° | 首圈每指9.98628 N，局部细场9.64993 N，相差3.485%。局部外／内峰相邻差1.936%／.543% | 2999→3011维的中面峰差3.868%，全圈采样力峰的空间精度仍待核 |
 
 [原求积项及独立面峰](notes/held_and_free_shell_measurement_tables_4f20805d.md#受持角窗的分项读数) · [尚待比较的空间与控制](notes/global_4f20805d/GAPS.md#后续计算对应的工程量)
@@ -597,13 +597,14 @@ $h_c(\alpha)$ 为近满幅亚稳井与邻鞍合并的厚度。严格等距 $F_\a
 
 M9的四个非零角均已实测折点两侧，60°沿固定原弦。90° M11也已测得，减薄1%时反力呈正／负／正，增厚1%时反力谷底为正。45° M11增厚1%的实测反力谷底为正，减薄1%的低幅翼、谷底、高幅翼也实测为正／负／正。30°与45°在折点的总能、膜能、弯能和三面峰相邻差均超2%。[30°双源中心与逐量差](results/source_receipts/a30_M11_measured_fold_and_a90_M13_second_thickness_minimum_and_saddle_source_4f20805d.json) [四角已测折点图（60°列M9）](results/runs/47619922309/extension-1-plot-actual-fold-centers-and-measured-grip-prefix-loads/output/actual_fold_centers_at_four_nonzero_angles.png) · [反力与空间比较](notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
 
-**90°、.00218 mm的鞍减井能垒在M9→M11、M11→M13分别相差18.05%、7.603%。** M13的井、鞍及分能见下表。到M13，井／鞍的幅值、三项能量及内外面峰均过2%，中面峰仍差5.133%／2.723%，径向刚度差4.376%／4.012%。30° M11已从同支负反力中场接得井幅7.715631 mm，幅刚度+.551903 µN/mm；鞍侧两个相连截面的反力已变号；第三截面尚缺4个G5源块，净垒待核。[30°实井](results/runs/47615121425/extension-1-a30-K81-M11-minimum-from-actual-negative-middle-and-saved-source/output/a30_K81_connected_M11_pair.json) · [90°两源井鞍与空间比较](results/source_receipts/a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.json)
+**90°、.00218 mm的鞍减井能垒在M9→M11、M11→M13分别相差18.05%、7.603%。** M13的井、鞍及分能见下表。到M13，井／鞍的幅值、三项能量及内外面峰均过2%，中面峰仍差5.133%／2.723%，径向刚度差4.376%／4.012%。30°、.00365 mm的M11同支井鞍均已驻定。净垒在两积分源之间仅差.0000223%，由M9至M11相差30.4091%，仍超2%。[90°两源井鞍与空间比较](results/source_receipts/a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.json)
 
 表中每组井鞍均从本角、本厚度的同一中间场向两个幅值方向连续接得。下表分别用同厚规定族峰值弯能（90°）和本角规定弯能作分母，列出垒比 $R$ 及对应的 $\mathrm dR/\mathrm d\ln h$。[规定族各角弯能](results/runs/46709564962/phase-fine/direct_q151_n512_g4.json)
 
 | 方位、壁厚/mm | 幅值/mm | 径向刚度/µN·mm⁻¹ | 鞍减井/J | 全族峰值归一 | 本角弯能归一 |
 |---|---:|---:|---:|---:|---:|
-| [30°，.00365](results/source_receipts/a30_connected_pair_and_a90_both_neighbor_walls_4f20805d.json) | 5.77047／7.75054 | −.26743／+.40009 | 2.14187×10⁻¹⁰ | .56382%，−.08616 | 1.85106%，−.28288 |
+| [30° M9，.00365](results/source_receipts/a30_connected_pair_and_a90_both_neighbor_walls_4f20805d.json) | 5.77047／7.75054 | −.26743／+.40009 | 2.14187×10⁻¹⁰ | .56382%，−.08616 | 1.85106%，−.28288 |
+| [30° M11，.00365](results/source_receipts/a30_K81_M11_connected_well_saddle_and_signed_barrier_4f20805d.json) | 5.64312／7.71563 | −.31638／+.55190 | 3.07781×10⁻¹⁰ | .81019%，−.09168 | 2.65992%，−.30098 |
 | [90° M9，.00218](results/source_receipts/a90_h00218_connected_internal_well_saddle_and_barrier_4f20805d.json) | 6.99249／8.05287 | −.20474／+.29751 | 4.44863×10⁻¹¹ | .54964%，−.22287 | .54964%，−.22287 |
 | [45°，.00285](results/source_receipts/a45_h00285_connected_well_saddle_and_barrier_4f20805d.json) | 6.60627／8.07642 | −.31214／+.49876 | 1.35542×10⁻¹⁰ | .74948%，−.17149 | 1.33434%，−.30531 |
 | [90° M11，.00218](results/source_receipts/a90_M11_and_a60_affine_connected_wells_saddles_and_barriers_4f20805d.json) | 6.81810／7.90849 | −.24172／+.31382 | 5.42879×10⁻¹¹ | .67074%，−.22832 | .67074%，−.22832 |
@@ -625,7 +626,7 @@ M9的四个非零角均已实测折点两侧，60°沿固定原弦。90° M11也
 
 ![H150、0.8 mm五个方位从满幅至零幅的总能、膜能和弯能](results/runs/47335548487/extension-1-H150-h080-draw-five-joined-125-control-energy-paths/output/H150_h080_L2_125_actual_zero_connections_4f20805d.png)
 
-**H150、.6 mm。** 0°减幅升能，30°有半幅谷.03414315 J，45°、60°、90°沿正幅段减幅降能。共同零端为.04388293 J。45°固定双零面F15→F5的三能和四峰均过2%，中面差最大，为.4914%；放开方位可沿8.75737 N的面内反力降能。保持方位并放开幅值的径向刚度+1.00845 N/mm，局部极小位置与零幅的微小偏移未分辨。30°另23个嵌入场的两源三能三峰138项均过。满幅及半幅两侧的第11、13控制均在3009坐标内双源驻定。两个谷侧场的三能三峰相邻比较12/12通过；满幅六项中仅中面峰差2.813%。[零端反力与30°谷邻修正](notes/held_and_free_shell_measurement_tables_4f20805d.md#定幅端点及半幅窗)
+**H150、.6 mm。** 0°减幅升能，30°有半幅谷.03414315 J，45°、60°、90°沿正幅段减幅降能。共同零端为.04388293 J。45°固定双零面F15→F5的三能和四峰均过2%，中面差最大，为.4914%；放开方位可沿8.75737 N的面内反力降能。保持方位并放开幅值的径向刚度+1.00845 N/mm，局部极小位置与零幅的微小偏移未分辨。30°另23个嵌入场的两源三能三峰138项均过。满幅及半幅两侧的第11、13控制均在3009坐标内双源驻定。两个谷侧场的三能三峰相邻比较12/12通过。满幅中面峰在2985→3009时相差2.813%，在3009→3045时相差.00871%。后一级的三能三峰在两积分源及位移空间比较中均通过。[满幅三层实场](results/source_receipts/H060_fixed30_full_amplitude_three_measured_material_spaces_4f20805d.json) [零端反力与30°谷邻修正](notes/held_and_free_shell_measurement_tables_4f20805d.md#定幅端点及半幅窗)
 
 ![原48环H150、0.6 mm的五条定幅总能、膜能与弯能曲线，含十个实测接合处](figures/H060_L2_five_fixed_paths_with_actual_connections_4f20805d.png)
 

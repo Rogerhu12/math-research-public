@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "run_id": 47638598702,
+    "job_id": 146047556844,
+    "source_commit": "706ec2d8d022daa48318eee110c58008cb04d1f0",
+    "archive_id": 15986898785,
+    "archive_name": "q151-extension-47638598702-1-H060-full30-actual-3009-field-middle-surface-peak-with-36-material-directions",
+    "archive_bytes": 215019953,
+    "archive_sha256": "75e367529c9d553f7a1bf5eb4e35d188ccbc70150235f7304134fb268509ade2"
+  },
+  "producer": {
+    "script": "scripts/amplitude_H060_fixed30_full_amplitude_36_material_directions_at_measured_field_4f20805d.py",
+    "script_sha256": "198e600433cbc87337862cc6e3d6aa73a7e03b8bd29fb2c7bb82d14924755f31",
+    "publication_commit": "d86f6500ac3ba28408042440973a8078af87a489"
+  },
+  "sources": {
+    "response": {
+      "ref": "5b725beaa69422a05d6610387409a2743dd3dd87",
+      "path": "results/runs/47638598702/extension-1-H060-full30-actual-3009-field-middle-surface-peak-with-36-material-directions/output/angles/30/material_midpoint_responses.json",
+      "bytes": 19396,
+      "sha256": "5d4fa4afa57ff35b5d07c8467b63af05646068ac63d6e4946c1f1d5255f9456a"
+    },
+    "coarse": {
+      "ref": "84bca787fa85fc2d918730b35e4ee4f98fc911a1",
+      "path": "results/runs/47614250459/extension-1-H060-30-full-amplitude-and-two-energy-valley-flanks-from-real-sources/output/fields/i00/result.json",
+      "bytes": 12242,
+      "sha256": "d0d68243c0ee2390b1139da991c628637160073959eabe64fdb56f04ace61ab7"
+    },
+    "identity": {
+      "ref": "5b725beaa69422a05d6610387409a2743dd3dd87",
+      "path": "results/runs/47638598702/extension-1-H060-full30-actual-3009-field-middle-surface-peak-with-36-material-directions/output/identity.json",
+      "bytes": 7349,
+      "sha256": "90f439535bc581f85bc0859ef9c27064bd41a69b1edd9c5601493b58b1d560bb"
+    },
+    "work": {
+      "ref": "5b725beaa69422a05d6610387409a2743dd3dd87",
+      "path": "results/runs/47638598702/extension-1-H060-full30-actual-3009-field-middle-surface-peak-with-36-material-directions/output/measured_work_at_original_full_field.json",
+      "bytes": 8336,
+      "sha256": "06e3ef197b436b9ecc1a2099a2d37eab15e74865396e93996a2b9cbdaf0e6c14"
+    },
+    "progress": {
+      "ref": "5b725beaa69422a05d6610387409a2743dd3dd87",
+      "path": "results/runs/47638598702/extension-1-H060-full30-actual-3009-field-middle-surface-peak-with-36-material-directions/output/angles/30/correction/progress.json",
+      "bytes": 1089,
+      "sha256": "33c2e6aac1daebcd5add4a50d2608cff098f4478da15342ef713dae1f8ebd263"
+    },
+    "manifest": {
+      "ref": "d86f6500ac3ba28408042440973a8078af87a489",
+      "path": "results/runs/47638598702/extension-1-H060-full30-actual-3009-field-middle-surface-peak-with-36-material-directions/run.json",
+      "bytes": 11351,
+      "sha256": "a4a534387c2a2acf2e0e4f16fe23e6eb1e1b5074dba45042a2934ea802683d53"
+    },
+    "old_manifest": {
+      "ref": "84bca787fa85fc2d918730b35e4ee4f98fc911a1",
+      "path": "results/runs/47614250459/extension-1-H060-30-full-amplitude-and-two-energy-valley-flanks-from-real-sources/run.json",
+      "bytes": 24386,
+      "sha256": "ece697fd9e992437e1b254ff513f2f023885988beef21c884cf36f0c1954ee9d"
+    },
+    "producer_plan": {
+      "ref": "706ec2d8d022daa48318eee110c58008cb04d1f0",
+      "path": "parameters/H060_fixed30_full_amplitude_36_material_directions_at_measured_field_4f20805d.json",
+      "bytes": 1799,
+      "sha256": "1aa00cc76257fb05fdb630a62af735e597bb97907edd684797da4e2d762966cd"
+    }
+  }
+}

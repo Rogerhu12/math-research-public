@@ -1,0 +1,72 @@
+{
+  "sources": {
+    "readback": {
+      "path": "results/runs/47648650616/extension-1-read-K81-M11-saddle-completed-source-progress-and-original-stop/output/actual_K81_M11_30_degree_saddle_after_552_G5_blocks.json",
+      "ref": "c4d5558cdadd9dbb8c1c2873cb946b008ecf2ec7",
+      "bytes": 28697,
+      "sha256": "ebaa3b0a2390016228f9f729ca1335178714b68c93372d1e5f5c53d099ccf0de"
+    },
+    "reader_registration": {
+      "path": "parameters/read_a30_K81_M11_resumed_saddle_from_its_measured_third_material_section_4f20805d.json",
+      "ref": "ee5fb8ce035df8828e28c8995085a4cb79cca7d6",
+      "bytes": 1840,
+      "sha256": "5afdda7276107cd1993272b31285f5f78e89729310eca314f1669c9a65595cdd"
+    },
+    "reader_run": {
+      "path": "results/runs/47648650616/extension-1-read-K81-M11-saddle-completed-source-progress-and-original-stop/run.json",
+      "ref": "c4d5558cdadd9dbb8c1c2873cb946b008ecf2ec7",
+      "bytes": 2803,
+      "sha256": "2da6307ab20f2c3b71d8fbc305b2847a1a9c0ba59c714c4bfb89430f603394f1"
+    },
+    "execution": {
+      "path": "results/runs/47648650616/extension-1-read-K81-M11-saddle-completed-source-progress-and-original-stop/output/actual_saddle_execution_and_stop.json",
+      "ref": "c4d5558cdadd9dbb8c1c2873cb946b008ecf2ec7",
+      "bytes": 5477,
+      "sha256": "3de575e9acfa446cf8be50d14c1fe3f97493870c12f485a65a86e84c2309fd95"
+    },
+    "well": {
+      "path": "results/runs/47615121425/extension-1-a30-K81-M11-minimum-from-actual-negative-middle-and-saved-source/output/a30_K81_connected_M11_pair.json",
+      "ref": "1f090ea5a8eb3708f92dae7984a7de97d0dcaef0",
+      "bytes": 61115,
+      "sha256": "c5e40a68a0402747b6eb0949339523f1cb8e550b12840926ff7ceb8556e23666"
+    },
+    "M9": {
+      "path": "results/source_receipts/a30_connected_pair_and_a90_both_neighbor_walls_4f20805d.json",
+      "ref": "ee5fb8ce035df8828e28c8995085a4cb79cca7d6",
+      "bytes": 12680,
+      "sha256": "aa63e8500b12380352b4330e66eea647c989b828e863f3ba660dca7650a7ad8a"
+    },
+    "source_saddle-M11-01": {
+      "path": "results/runs/47648650616/extension-1-read-K81-M11-saddle-completed-source-progress-and-original-stop/output/M11_original_sections/saddle-M11-01.json",
+      "ref": "c4d5558cdadd9dbb8c1c2873cb946b008ecf2ec7",
+      "bytes": 2771,
+      "sha256": "34304353b50d7662158c413cd71b64dffa9486703a432941d415450e90b5eea0"
+    },
+    "source_saddle-M11-03": {
+      "path": "results/runs/47648650616/extension-1-read-K81-M11-saddle-completed-source-progress-and-original-stop/output/M11_original_sections/saddle-M11-03.json",
+      "ref": "c4d5558cdadd9dbb8c1c2873cb946b008ecf2ec7",
+      "bytes": 2770,
+      "sha256": "896f200905abba2e567dcd435df0049332df922cece14de1a7f5df68860b5ba9"
+    },
+    "source_saddle-M11-02": {
+      "path": "results/runs/47648650616/extension-1-read-K81-M11-saddle-completed-source-progress-and-original-stop/output/M11_original_sections/saddle-M11-02.json",
+      "ref": "c4d5558cdadd9dbb8c1c2873cb946b008ecf2ec7",
+      "bytes": 2770,
+      "sha256": "93b488f4b5013b0a9d2fa9c41341adec4739401db13d18360f329127177b151b"
+    },
+    "source_same_middle_M11": {
+      "path": "results/runs/47648650616/extension-1-read-K81-M11-saddle-completed-source-progress-and-original-stop/output/M11_original_sections/same_middle_M11.json",
+      "ref": "c4d5558cdadd9dbb8c1c2873cb946b008ecf2ec7",
+      "bytes": 2936,
+      "sha256": "048e2b962aae9607a30fa6db0bd6832584a9f532e93b000b79077e42e92c07dc"
+    }
+  },
+  "reader": {
+    "run_id": 47648650616,
+    "job_id": 146079444805,
+    "source_commit": "ee5fb8ce035df8828e28c8995085a4cb79cca7d6",
+    "publication": "c4d5558cdadd9dbb8c1c2873cb946b008ecf2ec7"
+  },
+  "physical_h_mm": 0.00365,
+  "degree": 30
+}
