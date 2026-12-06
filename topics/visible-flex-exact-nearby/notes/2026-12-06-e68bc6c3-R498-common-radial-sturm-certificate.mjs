@@ -93,3 +93,5 @@ export function referenceChebyshevOctave(mesh,power){
  return {parameter:'s=(materialFrequency/meanTurnQ)^2',power,side:mesh.side,cells:mesh.row.length,nodesQ128:nodes,
   fitErrorQ128:err.toString(),floatError:display(err)+1e-12,relativeUpper:display(up(err*P,BigInt(left.dirichletQ128[0])))+1e-12};
 }
+
+export {tanhc as positiveTanhcInterval};
