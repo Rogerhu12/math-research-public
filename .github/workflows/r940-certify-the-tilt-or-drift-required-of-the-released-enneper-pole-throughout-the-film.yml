@@ -1,0 +1,26 @@
+name: Certify tilt or horizontal travel for every compatible released cap
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-certify-the-tilt-or-drift-required-of-the-released-enneper-pole-throughout-the-film.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Recover the exact scalar proof
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/7b124b1e9c8f722f6cca07710f28f786d0ab1d36/topics/visible-flex-new-mechanism/scripts/r940_bound_the_two_weak_axis_material_paths_on_the_actual_smaller_and_larger_raised_cores_and_allow_their_initial_surfaces_to_change.py" -o weak.py
+          test "$(git hash-object weak.py)" = "92446ebcf00e7434a9c2bb75a4e85e024f565b1f"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/4f0f14f846380b23b05d7c15f9e39b515fcd9e49/topics/visible-flex-new-mechanism/scripts/r940_certify_the_minimum_axis_tilt_or_horizontal_pole_travel_of_a_released_enneper_disk_on_two_actual_raised_metrics.py" -o bound.py
+          test "$(git hash-object bound.py)" = "4cd7f5024dd85d81b2cc446ef092af8033708f01"
+          python3 bound.py results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exact-through-time-tilt-or-drift
+          path: results
+          retention-days: 45
