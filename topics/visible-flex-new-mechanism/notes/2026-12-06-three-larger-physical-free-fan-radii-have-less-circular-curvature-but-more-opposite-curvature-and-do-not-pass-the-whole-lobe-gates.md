@@ -34,3 +34,7 @@ $.51$ 的全部有限自球间隔在 $7\cdot10^{-16}$ 舍入范围内非负；$.
 - 工件 `15985435230`，5749713 B，ZIP SHA-256 `16a8cf9a95edf199ee7d9a04b81566ed8f5123d97c138834120807bcaa30fe3c`。三个 `new-R-*.npz/.json`、`new-radius-history.json` 和 `summary.json` 全留。
 
 此有限失败只限制这里同步改整条自由半径的具体三件新物。上下半径分离、改变 floor、改变硬盘或真正联立初度量仍是不同输入，不能从本记录外推排除。
+
+## 零新点的责任片定位（2026-12-06 12:00 UTC）
+
+47645171509 恢复本次全部原字段，确认三件最大正曲率都来自第 3 片的下正常扇，同足 $(.6113293430233138,1.8542069065355544)$。上扇和幕墙均因半径增加而减弯，floor 本片及内 quarter 均约1.99920032。详细位置和分片峰见[恢复记录](2026-12-06-a-restored-harmonic-clock-and-a-positive-jacobi-profile-pass-physical-derivatives-but-only-one-microscopic-step-fits-the-old-thin-seams.md)；没有重算本记录的44409点。
