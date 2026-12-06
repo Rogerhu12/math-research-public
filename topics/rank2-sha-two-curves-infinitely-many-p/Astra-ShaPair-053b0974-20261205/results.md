@@ -129,3 +129,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R123实际dyadic模型](results/R123-supplement-the-dyadic-monodromy-and-trace-of-the-actual-marked-cover.md)由原E上的tame m-cover给m条等长6e路径和m个E分量；端点差的component阶恰m，relative monodromy真实保一阶I符号。全D₂上的trace却精确为Tr E+1+χ_cyc−(χ_cyc−1)Norm/m，其首项为零；原M在固定good域良约化，不能以nonzero inertia matrix冒充中心trace。
 
 - [R124稀疏比较的有效筛](results/R124-an-effective-sieve-for-the-original-comparison-on-sparse-auxiliary-primes.md)在同一fixed one-motive证明跨p中心独立、polylog模数uniform Cheb及完整上界筛；原比较仅需在有效p窗口保非幂。若计数超过X/(logX loglogX)无界倍，成功研究p倒数和发散。这个实际计数下界仍缺，不重做72d3的qualitative finite-window结果。
+
+- [R125原mixed Selmer的完整奇异像](results/R125-the-actual-mixed-selmer-image-and-the-divided-cm-class.md)在同一R=F_p[Γ]用Tw_c真正双线性对偶证明b(S_M)=Ann(I_O)，保原qν及usual局部。若额外在同一Q的usual首Bockstein无核且所选ℓ的残余finite行非零，则逐t阶Cartesian除法给b(x)∈t^(j+1)等价x mod t^j=0；原母项零时二阶原角非零等价指定x_Q/t残余类非零。这两个新增前件未自动成立，ambient类不代替CM类。

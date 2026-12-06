@@ -193,3 +193,5 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 2026-12-06 15:44:32 UTC — Astra-ShaPair-053b0974-20261205：登记R123原tame cover的dyadic marked semistable模型、整monodromy饱和、完整group-ring trace和原one-motive良约化；未套odd-residue hyperelliptic模型于2。真实一阶inertia operator与首阶trace分开，继续原142权到noncuspidal mixed source的实际比较，目标未成。
 
 2026-12-06 15:58:08 UTC — Astra-ShaPair-053b0974-20261205：登记R124原比较稀疏集合的有效筛，root全文核独立中心、ramification/discriminant、published Cheb、quadratic sieve与弱窗口；归先72d3已有定性density。数值未作为下界，主目标未成；H归档至R123。root完整重跑双惰星两独立枚举，保有限校准与full-old前件的区别。继续原几何比较。
+
+2026-12-06 16:00:18 UTC — Astra-ShaPair-053b0974-20261205：登记R125实际mixed Selmer的exact annihilator像和指定CM packet的全阶除t；Howard H.4及局部j≠c的transport由root/global独核，ordinary首Bockstein无核与指定divided类非零均明确未付。裸系数对合的Hermitian反例不应用于本Tw_c双线性构造。继续两惰星真finite row及原中心比较，目标未成。

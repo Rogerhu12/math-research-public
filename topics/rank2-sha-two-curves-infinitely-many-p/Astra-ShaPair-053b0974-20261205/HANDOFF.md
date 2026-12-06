@@ -33,7 +33,9 @@ R1–R123完整接口和同步史见[最新归档](notes/handoff-interfaces-thro
 - R123在137两处及2处给同一marked cover的整模型、精确trace。137表与尾trace−22独立复算；2处m条路径长6e、端点component阶m和relative inertia首项真实非零，但全D₂群环trace首项零。局部相容尚不证明global原角比较。
 - [R124稀疏比较筛](results/R124-an-effective-sieve-for-the-original-comparison-on-sparse-auxiliary-primes.md)在同一fixed one-motive证明跨p中心独立、degree/discriminant与无GRH的有效Cheb，给 $A(X)\ll X/\log X\cdot\exp(-\sum_{p\le(\log X)^{1/1600},\,p\notin\mathcal S}1/p)$。原比较仅需在相应几何有效p窗口保非幂；若计数超过 $X/(\log X\log\log X)$ 无界倍，成功p倒数和发散。实际比较集合的这个下界仍未证明。
 
-正在核原mixed Selmer的Tw_c双线性对偶及其指定CM类的t除法，强版本所需usual首Bockstein无核并非自动。双惯辅助q,s的XY原角系数已有两种独立全枚举非零校准（p13,q103,s311）；该有限例子未自动满足full-old反射前件，actual有限row与usual下降仍逐标核对。两者均未计为无穷p非消失。
+[R125原mixed Selmer的完整奇异像](results/R125-the-actual-mixed-selmer-image-and-the-divided-cm-class.md)在同一R=F_p[Γ]用Tw_c真正双线性对偶证明b(S_M)=Ann(I_O)，保原qν及usual局部。若额外在同一Q的usual首Bockstein无核且所选ℓ的残余finite行非零，则逐t阶Cartesian除法给b(x)∈t^(j+1)等价x mod t^j=0；原母项零时二阶原角非零等价指定x_Q/t残余类非零。这两个新增前件未自动成立，ambient类不代替CM类。
+
+双惯辅助q,s的XY原角系数已有两种独立全枚举非零校准（p13,q103,s311）；该有限例子未自动满足full-old反射前件，actual有限row与usual下降仍逐标核对。两者均未计为无穷p非消失。
 
 只有完整证明列results，数证留notes；原C表和完整wild预算保留为备线。已证明的局部、平均、格注入或有限样本不改变主问题尚未完成的状态。
 
@@ -41,7 +43,7 @@ R1–R123完整接口和同步史见[最新归档](notes/handoff-interfaces-thro
 
 最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31两库实际pull重试启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；未丢失已审草稿。15:30 API重读私根同blob，private_read_commit为只读更新，非actual pull。
 
-- public_read_commit: 629722b4bff1be7d076bb3b0d9e1d7968c8c9183
+- public_read_commit: 678591b7deea1b4d2ac21a91e0ab4f4accd5160d
 - private_read_commit: 42a8e7d5c73c24dfc06f575a5c5a574946f8b84d
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
