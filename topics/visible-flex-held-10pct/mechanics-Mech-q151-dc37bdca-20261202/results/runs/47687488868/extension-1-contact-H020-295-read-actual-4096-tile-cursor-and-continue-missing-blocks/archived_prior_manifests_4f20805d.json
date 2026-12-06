@@ -1,0 +1,8 @@
+{
+  "source_commit": "2d2825bcf68fb0b7395d16fb65bf30f070374f45",
+  "retained_current_manifest": "results/runs/47687488868/extension-1-contact-H020-295-read-actual-4096-tile-cursor-and-continue-missing-blocks/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1980,
+  "tracked_directory_before_bytes": 199997403,
+  "registry_sha256": "8a17987697846ad572f70c64c3cd982852552e832ae9eba49d05fea92d184cf1"
+}
