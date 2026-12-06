@@ -1,0 +1,14 @@
+{
+  "two_sided": "Six sufficient moving-cone corrections on the true Gauss equation of each sign, followed by the actual stereographic world",
+  "source": "97919cb9fce58618397dc50eb84a1c0cc0b9a61a",
+  "supports": 0.955,
+  "curvature_bound": 1.0471204188481675,
+  "phases": [
+    0.1,
+    0.95
+  ],
+  "terminal_polyhedral_point_targets": 0,
+  "hard_boundary": "Retain all original zero-, first- and second-order data, release every upper point.",
+  "original_positive_cap_keep_orientation": true,
+  "physical_metric_check": "Complete true spherical stereographic map on all four material sets at each accepted scalar, including the terminal four receiver marks."
+}
