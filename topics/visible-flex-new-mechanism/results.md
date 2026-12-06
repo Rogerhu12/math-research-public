@@ -61,6 +61,8 @@
 
 ## 历史索引
 
+- [A complete continuous extended-cap motion has a certified normal tube and unmarked endpoint separation](results/R940-one-continuous-motion-of-an-extended-ellipsoid-capped-sphere-has-a-certified-whole-normal-tube-and-a-positive-unmarked-endpoint-distance.md) All 6,190 directed accepted leaves cover the closed space–time domain. Reach is at least .4824, and the terminal unmarked Hausdorff displacement exceeds .00337919611004.
+
 - [One space–time polynomial moves the extended capped spindle](notes/2026-12-06-47589422162-one-spacetime-polynomial-on-the-extended-ellipsoidal-spindle-preserves-the-sampled-curvature-margin-and-misses-the-terminal-metric.md) The fixed initial tensor has a terminal sampled relative error of 17.204 ppm. Four time intervals retain positive sampled bending and support margins.
 
 - [Full angular principal-bend and material-speed budgets on seventeen directions](results/R940-the-full-angular-principal-bending-budget-selects-one-extended-positive-cap-reference-from-seventeen-closed-spindle-directions.md) The best first-order budget reaches .16764845 at the waist of the extended positive cap, about 11.6% of the target. Nonlinear realizations remain a separate question.
