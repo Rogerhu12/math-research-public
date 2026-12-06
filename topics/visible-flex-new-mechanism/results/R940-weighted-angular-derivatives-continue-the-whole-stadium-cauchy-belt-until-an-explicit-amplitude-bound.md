@@ -41,3 +41,91 @@ The entries for radii up to .46 can be checked rationally by the power series fo
 On the complete compact belt $|v|\le.30$, the principal curvatures are $d\cot[(A+B)/2]$ and $-d\tan[(A+B)/2]$. Their absolute values are at most one for all three parameters. Moreover $|X_{vv}|=|n|\le d z(.30)$, so the distance to the vertical extrusion is at most $\eta=.30^2 d z(.30)/2<.04316$. Labels with waist-arclength separation at least $\pi$ have full chord at least $2-2\eta>1.9136$. Other labels have an intrinsic minimizing geodesic staying inside the belt with length at most $\sqrt{.60^2+\pi^2\cosh^2(.06)}<3.21$. The unit-curvature short-geodesic and initial conormal estimate of the original proof applies since $3.21<\pi+2\arccos(.95)$. Thus all three new compact belts are embedded and have reach at least $.95$, including the full proximal cones at their edges. Their four original material witnesses are unchanged at the central waist.
 
 The exact negative curvature integral of the full belt is $2Ld\sinh(.30d)$, where $L$ is the fixed waist perimeter. On the $.18$ and $.20$ inputs this increases the available integrated saddle curvature while retaining the strict compact-belt tube. Beyond the proven belt, a spatial return, a closed-surface tube and a fixed metric for both full caps require their own verification.
+
+## Entire radial support after the stronger return
+
+This part uses the actual controlled return on the $d=.18$ and $.20$ inputs with waist half-width $W=.30$, transition width $\delta=.04$ and tail parameter $.06$. It proves the entire closed surface is an embedded radial graph at every phase. The same estimates reduce its positive-reach verification to a principal-curvature bound. They do not assume that the rounded closing pieces share a metric.
+
+Write $j=j(y)$, $Q=j^2$, and $c_0=Q''/2$. Start with $j=y$ through $W$. From $y=W$ change $c_0$ on three consecutive intervals of lengths $\delta,2W,\delta$ from $1$ to $-1$, then constantly $-1$, then from $-1$ to $1$. Each change uses $S(t)=3t^2-2t^3$. At the end $j=W,\ j'=-1$. Descend linearly to $.06$, then set $j=.06(1-z)^3(1+z)$ with $z$ running across a final interval of length $.12$; afterwards $j=0$. This is the clock in source commit dd308d5f ([repository record](https://github.com/Rogerhu12/math-research-public/commit/dd308d5f)). Its maximum squared is $2W^2+2W\delta+.4\delta^2=.20464$, so $J=\max j<.453$. It has $|j'|\le1$: on the rising part $(Q'^2-4Q)'=4Q'(c_0-1)\le0$, and the middle transitions reflect in the maximum. The last polynomial also has $|j'|\le1$. The sign changes at $y=.64$.
+
+Develop the actual saddle to $v=j$ and set $Y=\Gamma+y e_y+\int_0^j(j-t)n(t)N(t)\,dt$. Here $N=E\times V$ is the original inward normal, $E=X_s/P,\ V=X_v$. Set $(a,b,c)=e_y\cdot(E,V,N)$. The true frame equations read $a_v=mc,\ b_v=nc,\ c_v=-ma-nb$. From the preceding comparison, $z(J)<5.10,\ |n|<1.02,\ |N_v|<1.04$ for both $d$ (use the same rational hyperbolic-function bounds given above). Hence
+$$
+ b\ge1-\tfrac12(1.02j)^2>.893,\qquad |c|\le1.04j,\qquad |a|\le d(1.04)j^2/2<.0214 .
+$$
+In fact $c\ge0$: the harmonic-mean formula and $p,q\ge d$ give $-n\ge d^2$, so $c_v\ge d^2 b-d|a|>0$.
+
+Put $A=(1-j')a,\ B=j'+(1-j')b,\ C=(1-j')c,\ D=(B^2+C^2)^{1/2}$. The outward normal is $N_Y=(-BN+CV)/D$ and its vertical component is exactly $w=-j'c/D$. Since $B\ge2b-1>.786$, the immersion is regular and $|w|\le1.04(.453)/.786<.600$. At any $0\le t\le j$, the angle from $-N(t)$ to $-N(j)$ is less than $1.04J<.472$. The angle of $N_Y$ from $-N(j)$ is at most $\arctan(|C|/B)<\arctan(1.2)<1$. Their sum is below $\pi/2$. Since $n<0$, the entire displacement integral in $Y$ has nonnegative dot product with $N_Y$.
+
+Let $n_h$ be the unit horizontal projection of $N_Y$. Its angle from the original outward waist normal at the same material station is below $.107$. Indeed the horizontal projection of $E$ turns by at most $dj/\sqrt{1-a_{\max}^2}$ from the original tangent. Its dot product with $n_h$ has magnitude $|aw|/\sqrt{1-w^2}$, since $E\cdot N_Y=0$. Thus the extra angle from its horizontal outward perpendicular is at most $\arcsin(|aw|/(\sqrt{1-a^2}\sqrt{1-w^2}))$, less than $.0162$. Continuity from the waist selects the outward sign.
+
+Each waist support in every horizontal direction is at least $b_* =1+22/65$. To see this for the first curve, write its support $h(\theta)$ in the outward-normal angle (shifted so the curvature radius is $1+22\cos^{64}\theta$). On $[0,\pi/2]$, $u=h'$ vanishes at both endpoints and $-u''-u=-R'(\theta)\ge0$. The Dirichlet Green function is positive on an interval of length $\pi/2$; hence $h$ increases from the short-axis value $b_*$. Rotating the curve and taking the prescribed support mixture preserves the bound throughout the phases. For any one waist point and horizontal direction deflection $\beta$, the difference between its true support and the point's projection on that direction is at most $23(1-\cos\beta)$. This follows by integrating the positive curvature radius against the sine of the remaining angle along the curve to its supporting point. Therefore $\Gamma\cdot n_h>b_*-23(.107)^2/2>1.206$. All these bounds use only the actual curvature radius and the actual tangent of the waist.
+
+On the rising part, $jj'\le.3125$ and $yjj'\le.10625$. On $[0,.30]$ this follows from $j=y$. On $[.30,.34]$ use $jj'=W+\delta(t-2t^3+t^4)$ with maximum first-segment increment $\delta(.3125)$. From $.34$ to $.64$ the product $yjj'=y(.64-y)$ decreases. Since $B\ge b$ on the rising part, $|w|<.365,\ y|w|<.124$. Together these give
+$$
+Y\cdot N_Y\ge (\Gamma\cdot n_h)\sqrt{1-w^2}+y w>1.206(.93)-.124>.997 .
+$$
+After the maximum $y\ge.64,\ 0\le w<.600$. The concave function $1.206\sqrt{1-w^2}+.64w$ at either endpoint of $[0,.600]$ is at least $1.206$. Reflection gives the same outward support estimate below the waist. On the retained convex cap the contracted core contains the centered ball of radius $\sqrt{1-\epsilon}(b_*-.996)$, hence the complete parallel surface has support greater than $1.337$ there.
+
+The radial projection and normal-offset argument was used in the [earlier whole moving closed surface](https://github.com/Rogerhu12/math-research-public/commit/8eb4271081b70b2c8dfff5a9b2e8c9aca9f9d984). A compact connected immersed surface with positive outward radial support projects to the unit sphere by a local diffeomorphism, hence by a degree-one covering. This gives global embeddedness of the complete shape. If in addition $|\kappa|\le1/r$ with $r=.95$, every offset with $|t|<r$ has the same regularity and positive support. At fixed unit radial direction $\omega$, its radius increases with derivative $1/(N\cdot\omega)>0$. All offset layers are disjoint, giving reach at least $.95$. The support estimate applies to the whole controlled return continuously. The full closed-surface curvature bound, which is an additional hypothesis of the last implication, is separate from the bounds on the hard saddle collar.
+
+
+[Exact rational support checks](../scripts/r940_check_the_rational_constants_for_the_global_radial_support_of_the_two_stronger_stadium_returns.py).
+
+
+## The last polynomial tail crosses the curvature target on the stronger input
+
+The $d=.20$ clock above has a strictly negative normal curvature below $-1/.95$ at phase $\tau=0$. Take $y=1.2344$ in the terminal clock, and choose the characteristic from waist angle $\theta_a=0$ in the $D_+$ family. Its intersection with the level $v=j(y)$ is a genuine point of the complete Cauchy field. Here
+$$
+ j=.0457949184,\qquad j'=-.960256,\qquad j''=5.28.
+$$
+The calculation uses inequalities only at this single material point and along its past characteristic triangle.
+
+Let $x,y_1$ denote the two waist-angle feet (so the first is $x=0$ here), and put $\epsilon=B-\arctan(dR(y_1))$ for the minus-family angle at their intersection. The invariant equations give $0\le\epsilon\le d^2 z(j)j^2/2<.000215$ since $dB/dv=\alpha p$, $\alpha\le d^2v$, $p\le z(j)<5.10$. If $\eta=\int^{y_1}\sqrt{1+d^2R(\theta)^2}\,d\theta/(2d)$, the characteristic identity is $v_\eta=\cos B$. To verify it, in any initial feet $x,y_1$ the integrability of $s_{y_1}=qv_{y_1}/P$ and $s_x=-pv_x/P$ gives $v_{xy_1}=-\alpha pqv_xv_{y_1}$. Thus $v_{y_1}/\cos B$ is constant along $y_1=$ constant. Its diagonal value is the stated angle density, using $ds/d\theta=R$ and $p=q=dR$ there. Consequently,
+$$
+ 2d\,v_{y_1}=\cos\epsilon-dR(y_1)\sin\epsilon,\qquad
+ 2dj\le y_1\le\frac{2dj}{1-\epsilon_{\max}^2/2-4.6\epsilon_{\max}}<.01834 .
+$$
+On this interval $R(\theta)\ge1+22(1-64(.0184)^2/2)>22.75$ by Bernoulli's inequality. Thus $p\ge4.6,\ q\ge4.55,\ -n=2d/(1/p+1/q)>.9149$.
+
+For the actual vertical frame components $a=e_y\cdot E$, $b=e_y\cdot V$, $c=e_y\cdot N$, the preceding frame bounds give $|a|<.000219,\ b>.99890$ on this ray. The actual angle-coordinate frame equation is
+$$
+2c_{y_1}=-a(\cos\epsilon-dR\sin\epsilon)+b(dR\cos\epsilon+\sin\epsilon).
+$$
+The upper bound from the same equation gives $c\le .01834(4.6+.000215+.000219)/2<.04219$, hence $b>.99910$. For $w=2dj$ integrate $R(\theta)\ge23-704\theta^2$ to obtain
+$$
+ c\ge\frac{.99910(.99999)(.20)(23w-704w^3/3)-.000219(.01834)}{2}>.04194 .
+$$
+
+Use the actual immersion $Y$, and let $A=(1-j')a,\ B=j'+(1-j')b,\ C=(1-j')c,\ D^2=B^2+C^2$, and $H=k B+\alpha C$. Resolve its second derivative against the inward normal $(BN-CV)/D$, in the unit tangent direction $(Y_y-AE)/D$. Using $Y_{sy}/P=j'mN+\text{tangential terms}$ and the full orthonormal-frame equations gives the exact value
+$$
+ S_{22}=\frac{n(j')^2B-j''c-2A j'm B+A^2 H}{D^3}.
+$$
+In particular $B>.99823$, $B\le1$, $|A|<.000430$, $|m|\le.20$, and $H<1.02$. Also $D^2=1+2j'(1-j')(b-1)-(1-j')^2a^2$, hence $D^3<1.0051$. The numerator is below
+$$
+ -.9149(.960256)^2(.99823)-5.28(.04194)+2(.000430)(.960256)(.20)+(.000430)^2(1.02)<-1.06339.
+$$
+It follows that $S_{22}<-1.05798<-1/.95$. This excludes the proposed $.95$ tube for this particular $d=.20$ clock. The stronger negative-curvature collar itself, its phase-dependent spatial bending and the whole-closed-surface radial support bound remain valid. The [full initial diameter estimate](R940-the-stronger-stadium-reference-has-an-entire-initial-diameter-between-9.4634552-and-9.4634604.md) gives $D_0>9.4634552$. Since $9.4634552(1.05798)>10$, the same actual point excludes reach $.1D_0$ for this literal $.20$ initial closed surface. The curvature at that point depends on the chosen terminal clock.
+
+## A directed whole-return curvature certificate for $d=.18$
+
+Use $y$ for the actual clock coordinate, $x=\theta_a$ and $x+\ell=\theta_b$ for the two waist feet. The preceding pointwise characteristic identities hold at every pair of feet, with the waist tangent-angle parameter extended periodically. At a point with $j=v$, put $z_*=z(j)$ and $\epsilon_*=d^2 j^2 z_*/2$. The two field angles differ from their respective waist values by quantities in $[0,\epsilon_*]$, by integration of $dA/dv=\alpha q$ or $dB/dv=\alpha p$. Consequently $\ell\ge w_0=2dj$ and $\ell\le w_1=w_0/(\cos\epsilon_*-23d\sin\epsilon_*)$. Three substitutions of the following valid upper bound improve $w_1$:
+$$
+ w_1\ \leftarrow\frac{2dj}{1-23d z_* w_1^2/24-z_*^2w_1^4/640}.
+$$
+Indeed, along the outgoing ray $v(x+u)\le u/(2d)$ from the exact $v_{\theta_b}$ formula. Hence the angle correction is at most $z_*u^2/8$. Integrating $\cos e-dR\sin e\ge1-z_*^2u^4/128-23d z_*u^2/8$ proves the bound. The range of $p$ and $q$ now follows from the corresponding waist angles and $[0,\epsilon_*]$ at $x$ and $x+[w_0,w_1]$. These foot coordinates cover every material station at each depth by periodic smooth characteristics without crossing within one family.
+
+For the vertical components write $M_c=d\sqrt{1+z_*^2}$, $A_*=d M_cj^2/2$, and $C_*=\sqrt{1-M_c^2 j^2}$. Along the complete ray, $0\le c\le M_cj$, $|a|\le A_*$, $b>0$ and $a^2+b^2+c^2=1$. Dividing the exact $c_{\theta_b}$ equation by $\sqrt{1-c^2}$ gives the enclosure
+$$
+ \frac{ \sqrt{1-(A_*/C_*)^2}\cos\epsilon_*\, dI_- -(A_*/C_*)w_1}{2}
+ \ \le\arcsin c\le\
+ \frac{dI_++(\epsilon_*+A_*/C_*)w_1}{2},
+ \qquad I_\pm=\int_0^{w_{0,1}}R_\tau(x+u)\,du,
+$$
+where $I_-$ uses $w_0$ and $I_+$ uses $w_1$. This follows from $b/\sqrt{1-c^2}\in[\sqrt{1-(A_*/C_*)^2},1]$ and $0<\cos e-dR\sin e\le1$. Six interval panels per integral suffice. Small-angle sine and cosine inequalities and $v-v^3/3\le\tanh v\le v$ are used with their displayed monotonic branches.
+
+With the symbols of the preceding section, the other orthonormal components are $S_{11}=H/D,\ S_{12}=(j'mB-AH)/D^2$ and $H=kB+\alpha C$. The principal-curvature bound follows from the exact eigenvalues of this symmetric $2\times2$ matrix. Enclosing its diagonal entries separately and bounding $|S_{12}|$ gives rigorous bounds on both extreme eigenvalues by monotonicity in the diagonal entries. The source uses $B/D\le1$ to tighten the first component. For $0\le y\le.30$ the true saddle itself has $|\kappa|\le1$: its trace ranges from $d(1/z_*-z_*)$ to $1-d^2$, its determinant is $-d^2$, and $z_*<1/d$. The cap is a convex parallel body of radius $.996$, so $|\kappa|\le1/.996$ there.
+
+The [complete integer enclosure](../scripts/r940_certify_the_eighteen_hundredths_stadium_return_curvature_by_two_initial_characteristic_angles.js) uses fixed-point endpoints in units of $10^{-18}$, exact integer multiplication and directed division and square roots. Machin's formula encloses $\pi$; a Taylor series bounds cosine on bins of width $1/8192$ before taking its 64th power. The cover is over $x/\pi\in[0,1]$, $\tau\in[0,.95]$ and $y\in[.30,1.34]$. The subdivisions in $y$ include all clock interfaces and stationary points needed for the endpoint ranges of $j,j'$. In a first monotone transition $Z=(j')^2-c_0$ solves $Z'=-2j'Z/j-c_0'$ with zero initial value and $c_0'\le0$. This proves monotonicity of $j'$; reflection and the explicit tail give the other pieces. No samples of a numerical solution of Gauss–Codazzi are used. The run visited 3,096 boxes and accepted 3,045 leaves, with 2,656, 237 and 152 leaves at subdivision depths 0, 1 and 2. Its largest upper bound is exactly $1.046828544742768223$ in the stated fixed-point representation.
+
+It follows that the complete literal $d=.18$ family has reach at least $.95$ at every phase. Its initial diameter is below $9.4634604$, so this is a strict whole-family 10%-of-diameter tube. Together with the established four stadium labels, every phase in $(.94,.95]$ satisfies the required material-displacement threshold. The exact common metric proved here is on the complete hard negative-curvature annulus. Extending one fixed metric across the return and both caps remains open.
+
