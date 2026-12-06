@@ -1,5 +1,5 @@
 {
-  "source": "9e73b908d65f89cc243a1a95be49fa398354cd3a",
+  "source": "6a76b5f4cb92e476e34a61dd226cdbf99791d5c3",
   "retained_scalar": 16010672907,
   "actual_time": 0.025,
   "previous_scalar_optimizations_repeated": 0,
@@ -10,5 +10,6 @@
     "same regular polar formula",
     "true signed support and finite whole-surface two-sided ball centers",
     "full six-jet mismatch along the original actual waist"
-  ]
+  ],
+  "corrected_before_linear_solve": 47706803730
 }
