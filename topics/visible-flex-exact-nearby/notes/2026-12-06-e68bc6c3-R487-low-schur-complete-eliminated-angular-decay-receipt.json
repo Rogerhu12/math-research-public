@@ -1,0 +1,40 @@
+{
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "bidirectionalHessianRun": "47662135381",
+  "trueResidualBlob": "b41f7a62f9d789ecb7581208cd2df6ce656cb2d3",
+  "bounds": [
+    {
+      "m": 46,
+      "n": 2048,
+      "physicalMaterialStrip": ".0062",
+      "baseDensity": 4000,
+      "modeDensity": 12000,
+      "complexAbsArgDUpper": 1.4321966509012354,
+      "realToComplexCoercivityRatioLower": 0.839245873617128,
+      "complexUniformDerivativeCoercivityLower": 0.0020925383869900027,
+      "skeletonCorrectionAnalyticUpper": 208.43525258349095,
+      "rawFar": 6.965490127135078e-14,
+      "rawFarOneLoss": 4.282383330162646e-10,
+      "eliminatedRadialFar": 0.0009679587031821763,
+      "eliminatedRadialFarOneLoss": 5.95101010716402,
+      "symmetricTwoSidedProductWithOneLoss": 0.005760332025954486
+    },
+    {
+      "m": 46,
+      "n": 4096,
+      "physicalMaterialStrip": ".0064",
+      "baseDensity": 4000,
+      "modeDensity": 12000,
+      "complexAbsArgDUpper": 1.4783965428657915,
+      "realToComplexCoercivityRatioLower": 0.7569245006490735,
+      "complexUniformDerivativeCoercivityLower": 0.001250395064746872,
+      "skeletonCorrectionAnalyticUpper": 348.2831156713302,
+      "rawFar": 5.278594411978479e-29,
+      "rawFarOneLoss": 6.488435960034617e-25,
+      "eliminatedRadialFar": 2.19051723725589e-9,
+      "eliminatedRadialFarOneLoss": 0.000026925837880349403,
+      "symmetricTwoSidedProductWithOneLoss": 5.898151200446273e-14
+    }
+  ],
+  "scope": "Entire material annulus between the two small cap cuts, true all-angular meridional zero-node complement eliminated."
+}

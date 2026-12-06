@@ -124,3 +124,19 @@ The complex strip is Möbius $|\Im y|\le.045$, containing physical $|\Im(3\theta
 The normalized Hamiltonian generator on the full annulus has a direct block from $|j|\le46$ to $|j|>2048$ (or its reverse) of norm less than $1.562\,10^{-8}$ instantaneously. This is a generator bound before solving the meridional equations. The integrated change of the low generator only has the coarse bound $152.659$ and does not transfer a low inverse on its own. The corresponding normalized far-tail annular forcing bounds are $3.104\,10^{-15}$ for the frozen KW border and $9.855\,10^{-12}$ for the physical amplitude column. Port and unfrozen Green corrections are accounted for separately.
 
 [True field elements](../notes/2026-12-06-e68bc6c3-R487-low-schur-bidirectional-elements.mjs) · [Signed derivative comparison](../notes/2026-12-06-e68bc6c3-R487-low-schur-bidirectional-hessian.mjs) · [Two short run receipts](../notes/2026-12-06-e68bc6c3-R487-low-schur-bidirectional-hessian-receipt.json) · [Combining the operator budgets](../notes/2026-12-06-e68bc6c3-R487-low-schur-bidirectional-operator.mjs) · [Resulting full bounds](../notes/2026-12-06-e68bc6c3-R487-low-schur-bidirectional-operator-receipt.json)
+
+### Angular feedback through exact meridional elimination on the full final annulus
+
+The complex strip in the preceding section also extends the earlier two-turn weighted Schur analysis to the **complete** final annulus. Use the finer grids $h_j\le(4000+12000|j|)^{-1}$, the same $X_b$ norms on their nodal extensions, and the same original, unscaled material angular basis. On $|\Im(3\theta)|\le.017$ use the uniform bounds $|W|<7.001$, $|B_{ss}|<8.152$, $|B_{s\theta}|<1.141$, $|B_{\theta\theta}|<7.525$. At width $s$ the harmonic real-part lower bounds are now $T=.38823-.14498s/.017$, $W_l=.63157-.06267s/.017$. Thus $|\arg D|\le2.5\pi s/(2\cdot.017)$. The [full residual receipt](../notes/2026-12-06-e68bc6c3-R487-continuous-physical-residual-receipt.json) covers all 195 Fourier coefficients of the degree-194 physical residual in the Möbius angle. Summing their directed bounds with $e^{.045j}$ gives $|F|<2.7927\,10^{-8}$ throughout this same physical strip and on the entire clock. Write this last number as $F_*$. In the translated weak form use
+$$
+ G=(8.152+F_*/T)W_l^{-3/2},\qquad
+ V=2(9.543)W_l^{-3/2}+3(2.968)F_* W_l^{-5/2}.
+$$
+They follow from the exact corrected angular numerator $B_{ss}-\chi F/B_{\theta\theta}$ and the off-shell determinant identity above. All other steps of the exponential-weight argument apply on the **whole annulus**, since its two meridional positive real parts and its coefficient bounds are now uniform there.
+
+| Tail begins beyond | Strip for meridional inversion | $\|Q_nSP\|_{X_0\to X_0^*}$ | $\|Q_nSP\|_{X_0\to X_{-1}^*}$ | Two-factor product |
+| ---: | ---: | ---: | ---: | ---: |
+| 2048 | $.0062$ | $<.0009680$ | $<5.952$ | $<.005761$ |
+| 4096 | $.0064$ | $<2.191\,10^{-9}$ | $<.00002693$ | $<5.899\,10^{-14}$ |
+
+In both rows $P=P_{|j|\le46}$, and the products account for one angular derivative between the two feedthrough factors. The underlying complex radial coercivity ratios exceed $.83924$ and $.75692$. The uneliminated **weak** head-to-tail block at 2048 is below $6.966\,10^{-14}$; this is a different norm from the Hamiltonian generator above. The computation accounts for all annular meridional components in $Z$. The exterior small caps, the surviving nodal resonances and the full phase and PDE borders remain separate. [Integer kernel, final whole mode](../notes/2026-12-06-e68bc6c3-R487-low-schur-eliminated-angular-decay.mjs) · [Complete-annulus receipt](../notes/2026-12-06-e68bc6c3-R487-low-schur-complete-eliminated-angular-decay-receipt.json)
