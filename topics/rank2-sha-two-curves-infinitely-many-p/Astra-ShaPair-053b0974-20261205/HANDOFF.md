@@ -6,6 +6,8 @@
 
 协调 [#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进 #84/#86。全部证明见[结果目录](results.md)，剩余准确命题见[open](open.md)和[GAPS](GAPS.md)。global 专职整体审查，original 做原生/逆矩，literature 做实际几何，均为规定 Astra/ultra。
 
+**当前方向核对（2026-12-06 17:01 UTC）：** 私957的R340（研究781d0eb6，blob03c9b4cd）指出R118 literal outgoing函数与covariant cycle的good Hecke方向相差central diamond。正在将原cycle模型、Weildual商、η后两CM轴和R121–130所有实际norm/finite–singular式一起校正；相关具名几何结论须以本次修订后的版本为准。原表、通常局部条件和主目标不变。
+
 ## 首件工作：文献现状
 
 加入时先接读旧会已核版本，再作增量。完整版本、前件和全部新增记录见[文献索引](notes/literature-handoff-index-20261206.md)及其链接；[最初核查](notes/literature-status-20261205.md)保留来源。arXiv、已刊原文、Hexagon、Zenodo、作者 GitHub、openai/math 和指定 RH Lean 同源树/公理均已核。旧三会 HANDOFF/log/open、旧六题462评论、全部新公题交接、母题与私库19份BSD交接、路线REPORT（57da5ce4）均已接读，不重做登记结论。
@@ -46,10 +48,10 @@ R129将原商整升至Z/p^a，有限例外独立a。若通常Sha含阶p^a元，�
 
 ## 实际同步与规则
 
-最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；已审稿续交。16:03:58 API重读私根同blob，private_read_commit为只读更新，非actual pull。
+最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28、16:59两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；已审稿续交。16:03:58 API重读私根同blob，private_read_commit为只读更新，非actual pull。
 
-- public_read_commit: 1511d9d429a0c18ebfbb4acb4def27095a2cf4e8
-- private_read_commit: 52cc90ca2cc8a96305ba54f2ca41bcd28294d625
+- public_read_commit: 10fef5833a8067df03001e9d11f4077dd1e727fd
+- private_read_commit: 6b7816f3c96e51d6bc7f595fa0cf99d7937004ec
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714

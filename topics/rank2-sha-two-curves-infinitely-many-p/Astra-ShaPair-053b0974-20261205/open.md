@@ -276,3 +276,7 @@ R108的[实际Brandt证书](results/R108-supplement-the-primitive-gaussian-brand
 
 
 [R129惯性研究p的整层推广](results/R129-supplement-whole-primary-and-compatible-scalar-at-inert-study-primes.md)将whole-primary消失、精确指数界与唯一Z_p标量覆盖到全部充分大研究p。真实O=Z_(p²)两idempotents保J=cσ，三条rational primitive方向的strict核提供dual；同Frob的两place项是AZ Y^p+B(Z′)^pY，不能冒充四个独立坐标，固定Y=1用非零次数≤p多项式实现矛盾。研究p处ray完全分裂，仍用usual supersingular Kummer。深度−I真Z的unit值把O/p^a标量强制降回Z/p^a。现在原137×1角在Q变化时若出现无穷个大素数的非平凡主部，即完成原题；这样的原角阶供给仍未证明。
+
+
+**当前方向核对（2026-12-06 17:01 UTC）：** 私957的R340（研究781d0eb6，blob03c9b4cd）指出R118 literal outgoing函数与covariant cycle的good Hecke方向相差central diamond。正在将原cycle模型、Weildual商、η后两CM轴和R121–130所有实际norm/finite–singular式一起校正；相关具名几何结论须以本次修订后的版本为准。原表、通常局部条件和主目标不变。
+
