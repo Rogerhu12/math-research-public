@@ -257,6 +257,8 @@
 
 ## 新增结论
 
+- **R940（2026-12-06，已证明）** [全域径向支撑的Lipschitz延拓及保硬二阶迹的严格可行初族](results/R940-the-complete-radial-support-constraint-is-a-lipschitz-extension-problem-with-exact-hard-jets-and-a-strictly-feasible-initial-family.md)：ψ=√(2f−ρ²)精确把w≥ρ化为|dψ|≤1，完整初g距离给硬输入必要门；严格余量可全域相对平滑，现初场|dψ0|<.9981。仅支付SOC可行性，尚未解Darboux/曲率。
+
 - **R940（2026-12-06，已证明）** [一个完整径向标量的共同度量开发、硬二阶迹与全局法管](results/R940-one-squared-radial-distance-controls-the-whole-common-metric-development-and-the-global-normal-tube.md)：Darboux残差精确控制全部Gauss/Codazzi及真实旋架，F=RV避免位移积分；完整正支撑与曲率界同时支付嵌入/reach，另给非零残差的真实Gram/法向/二次型误差。尚无所需完整标量族的存在性结论。
 
 - **R940 / 2026-12-06** — [负K腰的内在等距轨道有限，任完整同g闭补在宏动开窗除有限时刻外必有真实δE>0](results/R940-a-complete-common-metric-extension-of-the-negative-curvature-stadium-belt-changes-unmarked-shape-at-all-but-finitely-many-macroscopic-phases.md)：紧等距群＋整负领唯一闭geodesic；不借未同g的帽终径，不用微标记；完整共同g和reach仍待构造。
