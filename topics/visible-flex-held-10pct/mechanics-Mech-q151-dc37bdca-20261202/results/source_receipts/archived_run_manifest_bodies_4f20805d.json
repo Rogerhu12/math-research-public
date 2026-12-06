@@ -7411,6 +7411,14 @@
       "git_blob": "b550fa967b7695c0cee44d6cf59da70a166dc398",
       "source_commit": "a96f82a25f56ecfa31243b253774bde3779773f0",
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47604181157/extension-1-read-a45-M11-actual-thinner-wall-minimum-and-connected-flanks/run.json",
+      "bytes": 1926,
+      "sha256": "d8accf30747fcf27784f17387cacc3ac28c135b28305e18ab869aed7ba8b5515",
+      "git_blob": "d649cfa96099015bbd023993a3d3ce9f8d03e7ae",
+      "source_commit": "836251c60f44ef6d09a10f319aebe8dfe671c7ad",
+      "producer_script": "read_a45_M11_original_negative_neighbor_and_connected_flank_fields_4f20805d.py"
     }
   ]
 }
