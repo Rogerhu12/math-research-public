@@ -4,6 +4,20 @@
 
 本题完成标准仍是全部非CM $E/\mathbf Q$ 的绝对异常素数界，或完整真实无界反例族；尚未达到。全部量词与覆盖缺口见 [GAPS.md](GAPS.md)。本次压缩前的逐字全文保存在[至R2014开放问题档案](notes/2026-12-07-open-through-R2014.md)，提交785c145fc9f27520ab064f3d69b4598acb186f36；其中继续链接至R1989与更早的原文。归档不撤回旧结论或删除任何开放问题。旧固定域、固定层、给定小点的有限/稀疏结论不当作全体完成。
 
+- **R2034：单CM嵌入与去根号的原变化立方窗口**：[R2034](results/R2034-one-cm-embedding-and-a-root-number-free-original-cubic-window.md)。原 $K=-3$、平方分母、$a$ 奇、$a\equiv\pm1\bmod9,v_3J=0$，若 $\operatorname{rad}_{\ge5,\ne p}(a)\le p^{1-\varepsilon}$，则全部大 $p$ 原点排除；不要求 $D=\operatorname{sf}(J-1728)$ 小或某个母根号正。真实 $K[C]$ 单嵌入幂等下降给一个实际CM因子足以消同向对数；由二处补单位得到全 $p$ 的本原提升及同一三次角 $m$，$a,a/m,am$ 三号积正，分别用旧3/9/27、首槽或新5/11/17排除。两小处及 $p\mid a$ 均付。
+
+- **R2033：半阶缺失的有效算术筛与全素数零密度**：[R2033](results/R2033-effective-arithmetic-restrictions-and-zero-prime-density-for-missing-half-order.md)。任给有理 $B$，可计算 $p_0(B)$ 以上、$\sum_{r\mid p+1}1/r\le B$ 的所有原 $K,J$ 都实现半阶。缺失见证沿无界素数列迫 $\varphi(p+1)/(p+1)\to0$，且其素数投影自然密度零。证明用同点拉梅递推、非同心模圆唯一奇点、Fabry–Pólya 支撑密度及有限理想证书；算法只证终止，未扫描阈值。半阶存在并未排除原异常曲线。
+
+- **R2032：三个真实偶槽与第二根号窗口**：[R2032](results/R2032-even-six-twelve-eighteen-neighbors-and-the-second-root-number-window.md)。原 $K=-3$、平方分母，$D=\operatorname{sf}(J-1728)$，$R=\operatorname{rad}_{\ge5,\ne p}(aD)\le p^{1-\varepsilon}$，实际偶母根号正则全部大 $p$ 排除。$6,12,18$ 同参数结式及两个堆栈盘真 deck 因子的整商单位已付。$p5\bmod12,a\equiv\pm1\bmod9$ 时 $D|_K=d$，原奇偶号相反，故不需根号假设且只付 $a$ 根基；允许 $p\mid a$。完整固定101代码和实跑输出在正文，不是原素数探针。
+
+- **R2031：非平方分母的单素数窗口越过 $p$**：[R2031](results/R2031-a-nonsquare-denominator-prime-beyond-the-ring-class-length-barrier.md)。原 $K=-3$、有理立方 $J$，分母平方自由部分为素数 $q1\bmod4$ 且 $q\le p^{1+1/10000}$，则 $p$ 有绝对界；分子及分母其余偶赋值不设界。原条件已强迫 $q\ge3p-1$。模 $p$ 射线格上的真二次角、可见点 Möbius 大尾、薄行 Weil 界及 Heath–Brown 二元型 $r=4$ 界给长壳幂节省，原三个系数轨全部非零后用同一三槽排点。多素分母、大 $q$ 及负号未覆盖。
+
+- **R2030：任意原商域和有理点的精确半阶与普通对数**：[R2030](results/R2030-all-original-half-order-rotations-and-the-ordinary-logarithm.md)。在同一全局 $C_{p+1}$ 上从真同源微分及 $E[p]$ 线性坐标标定全部邻线，普通对数第 $p$ 项为纯反频率并精确相消。所有原 $p\not\equiv11\bmod12$ 或剩余 $J=0,1728$ 都实现精确半阶；其余缺失半阶必同时实现 $N/3,N/4,N/6,N/(N,8)$。各非堆栈有理余盘跨所有 $K$ 至多一个缺半阶的原 $J$。同点秩与中央零是必要条件，不是统一异常界。
+
+- **R2029：变化立方类、平方分母及全部局部型的原奇槽窗口**：[R2029](results/R2029-varying-cubic-twists-square-denominators-and-uniform-three-slot-exclusion.md)。原 $K=-3$、平方分母、$J=a u^3$，令 $R=\prod_{q\mid a,q\ge5,q\ne p}q$。实际二惯性定 $d\in\{\pm1,\pm2\}$，完整 $\alpha=d^3a^4$ 给 $W_{\rm odd}=-w_2(\alpha)w_3(-\alpha)\prod_{q\mid R}(-3/q)$。对固定 $\varepsilon>0$，$R\le p^{1-\varepsilon}$ 且此号正时全部原点的大 $p$ 排除；涵盖所有 $p2\bmod3$、$2,3,p\mid a$ 以及深堆栈盘。真导子长 $pR$ 与全部系数轨已付。$a=1$ 结合R2003给所有有理立方平方分母，不限分母大小。
+
+- **R2028：固定81的三个 Wronskian 排尽全部剩余值**：[R2028](results/R2028-no-common-level-nine-neighbor-wronskian-and-all-original-half-order-packets.md)。原九/p同商、$p1\bmod12$、$H_2=S_3,k\ne K$ 时，精确 $(p+1)/2$ 的每个原包在固定81两个嵌入均非挠且中央正偶零。真实三次二同源对应与三整结式只余 $2,3,31,43,211$，后面三素均不符原进程。去重后真正新增的是**非整 $J,p\equiv1\bmod36$**；整支早由R1953排，其他非整进程已有R2018。没有推出各真因数的角色非零或异常素数有界。
+
 - **R2027：原爱森斯坦整立方分支的绝对异常素数界**：[R2027](results/R2027-three-original-neighbor-coefficients-and-uniform-eisenstein-integral-cube-exclusion.md)：对所有非CM原 $E/\mathbf Q$，若原正规化子商是 $\mathbf Q(\sqrt{-3})$ 且 $j(E)\in\mathbf Z^3$，其异常素数有绝对上界。真实 $3,9,27$ 三槽分别由固定 CM 母形式的本原轨均值消失；canonical Frobenius 的 KS 导数给同一参数的拉梅方程，第三槽定 $X=12g^2$，第九/二十七槽的固定整数多项式互素，排全部剩余盘（含1728）。实际BigInt/101证书及高尾、积分截断都已保存；与R2003合并覆盖此原分支的全部p进程。其余原K、非立方及一般分母尚不由本条覆盖。
 
 - **R2026：固定81的十二次域下降与同一Sha四次下界**：[R2026](results/R2026-low-degree-selmer-descent-and-tate-shafarevich-growth-for-level-81.md)：在原九/p同商、$p1\bmod12$、$H_2=S_3,k\ne K$ 的范围，每个已见纯 $\ell$ 幂非挠角色迫 $\ell\mid a_p$ 或原 $F=KH_2$ 上标准部 $\ell$-Selmer 维数至少四。低域标准部秩零时，同一个有限 $\Sha(A/F)[n]$ 被全部对应 $\ell^4$ 的乘积整除。固定 $a_p\equiv2\bmod3$ 与 $|a_p|\le2\sqrt p$ 给 radical 下界及低Selmer全零子族的 $O(X^{3/4})$ 素数投影；不把混合阶角色冒充纯素幂，不假设全Sha有限或低包正号非零。全局下降、三处不歧及固定7/13与Sturm证书已付。
