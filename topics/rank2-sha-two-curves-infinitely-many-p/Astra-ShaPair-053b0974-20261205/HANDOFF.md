@@ -44,18 +44,22 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 [137 原单位投影](results/R103-supplement-the-exact-old-unit-projection-at-137.md)已逐相位支付：具体 old-only GU 旋转经原完整 λ₀-Haar 后只留 Legendre 型单矩形，固定幂可同时保其它 old vectors。其物理 Jacobi representative 分离为秩1；纯 dyadic degree4 donor 的第一轴类型被投去。该秩1不与未经投影的 R103 rank356 混淆。
 
+### R104：原扭点迹的完整互反式
+
+[Gaussian Euclid 互反](results/R104-gaussian-euclidean-reciprocity-for-the-original-torsion-trace.md)已由三腿 Kronecker 留数式完整证明，保留原两 divisor、全部旧移位和实际 a 标签。单位终端及相邻碰撞一并结清后，C_a(p)/p 只用固定旧扭点的 weight3 字母及固定分母；全表 house O(p³)。原 Teichmüller Fourier 仍须实际取值，未将逐角表达式计作水平供给。
+
 ## 正在推进
 
-继续原两行的水平非消失；核固定 Néron 参数有限 jet 的真实 tame 费用及能否由原坏条件推出随 p 增长的矩阵秩亏，另保留 full-wild 常数预算。共同核、fixed旧微分与形式检验的线性独立不等于原两行取值非退化。未提交的推导保留为待续稿，所有数学结论按已发布文件的准确前件使用。
+继续原两行的水平非消失；当前用真 X₂ 整行及 R104 Euclid cocycle，检验原坏条件能否给随 p 增长的整组独立关系，另保留 full-wild 常数预算。共同核、fixed旧微分与形式检验的线性独立不等于原两行取值非退化。未提交的推导保留为待续稿，所有数学结论按已发布文件的准确前件使用。
 
 ## 实际同步与规则
 
-03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变；05:55 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85 已于06:27:18 UTC以comment7452988062补交先前五项；R103另以comment7453019126（2026-12-06T06:30:04Z）附提交号。
+03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变；05:55 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85 已于06:27:18 UTC以comment7452988062补交先前五项；R103另以comment7453019126（06:30:04 UTC）及comment7453221850（06:47:43 UTC）附提交号。
 
-- public_read_commit: 9e08358fde088509885267cbca4f4399ba27c9ac
+- public_read_commit: 3648a11258eb1b221a5d86745cd09d11c53003c9
 - private_read_commit: fd07a7521fcb4659c2f1d21f446365fe8f01118d
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-05:02–05:22及06:12起API主配额403，分别05:24、06:25恢复；终端06:26重试仍502。临时状态重置后已从remote重读本会metadata，已发证明无丢失，待交小稿续交。每小时actual pull继续按恢复情况重试；每次pull核差异，非快进立刻pull/rebase再推，不force。令牌只用临时命令环境；单MD<100KB、HANDOFF<10KB。协调记录见[notes](notes/coordination-backlog-20261205-1902.md)。
+05:02–05:22及06:12起API主配额403，分别05:24、06:25恢复；终端06:46重试仍502。临时状态重置后已从remote重读本会metadata，已发证明无丢失，待交小稿续交。每小时actual pull继续按恢复情况重试；每次pull核差异，非快进立刻pull/rebase再推，不force。令牌只用临时命令环境；单MD<100KB、HANDOFF<10KB。协调记录见[notes](notes/coordination-backlog-20261205-1902.md)。

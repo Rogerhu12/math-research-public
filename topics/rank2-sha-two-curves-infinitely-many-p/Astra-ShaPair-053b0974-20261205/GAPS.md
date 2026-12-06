@@ -71,3 +71,7 @@ $s=1,2$ 是实际允许的符号种数。
 ### Complete p^6 mother, still a horizontal obligation
 
 The new [complete division array](results/R102-the-complete-original-division-polynomial-array-through-six-digits.md) pays all native ψ_p coefficients modulo p^6 and the actual R modulo p^3. Keep the degree cutoff before old-point evaluation. The common polynomial's exp(O(p²)) denominator/house does not itself price a varying tame trace; direct complex evaluation can have near-pole growth. Even after paying a finite-jet evaluation, two scalar bad congruences per prime do not establish a growing matrix corank or a net product-formula contradiction.
+
+### The original Euclidean table
+
+[R104](results/R104-gaussian-euclidean-reciprocity-for-the-original-torsion-trace.md) removes all moving Euclidean denominators from the complete original torsion trace. The fixed weight-three alphabet and actual angle labels are paid. A bad original scalar still constrains only its specified multiplicative Fourier projection; a growing whole-matrix corank or a strictly positive global budget has not been deduced.

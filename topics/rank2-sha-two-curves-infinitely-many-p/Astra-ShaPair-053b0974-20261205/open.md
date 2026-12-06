@@ -114,3 +114,7 @@
 ### 原Frobenius余项的实际值
 
 [除法多项式与p次幂余项](results/R102-the-exact-frobenius-correction-and-its-original-pth-power-remainder.md)已经完整固定原旧标记、两种局部参数和实际H；尚须控制该余项及更高p位在原两角上的取值。不能由DS或完整曲率非零倒推局部p³读数，也不把O(p)极阶本身当水平供给。
+
+### R104：完整 Euclid cocycle 之后
+
+[全表互反式](results/R104-gaussian-euclidean-reciprocity-for-the-original-torsion-trace.md)已固定全部旧字母，逐角 C_a(p)/p 的公共分母独立于 p，且原角 a_i/A_i 保留。下一待证命题是这些真实 cocycle 关系在指定 Teichmüller 投影下给出的全组独立关系与净预算；单角可计算或固定字母表非零均未替代它。
