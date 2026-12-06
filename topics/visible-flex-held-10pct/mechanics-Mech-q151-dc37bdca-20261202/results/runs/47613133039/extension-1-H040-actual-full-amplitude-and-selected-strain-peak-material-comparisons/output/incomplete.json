@@ -1,0 +1,5 @@
+{
+  "plan_sha256": "58c2290e311f16f37722bf11bb5f4975e61f3590bcb6fdcbda3b7829dca0bca9",
+  "kind": "ValueError",
+  "reason": "Different preserved source fields"
+}
