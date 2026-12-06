@@ -1,0 +1,102 @@
+name: Saved complete Enneper bridge with true length and physical lower balls
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261206-run-retained-Enneper-with-true-length-and-physical-lower-balls.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r940-Enneper-true-length-lower-balls-astra-4fe8b2c7
+  cancel-in-progress: false
+jobs:
+  whole-retained-spatial-continuation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      PROJECT: topics/visible-flex-new-mechanism/scripts
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261206-complete-Enneper-bridge-with-new-true-length-and-static-phase-balls.json
+      SCRIPT: topics/visible-flex-new-mechanism/scripts/r940_continue_the_complete_Enneper_bridge_with_true_radial_length_and_all_phase_lower_normal_ball_constraints.py
+      INPUT: restored-complete-Enneper-bridge
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_complete_Enneper_bridge_with_true_radial_length_and_all_phase_lower_normal_ball_constraints.py
+            /topics/visible-flex-new-mechanism/computations/20261206-complete-Enneper-bridge-with-new-true-length-and-static-phase-balls.json
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_a_complete_nonanalytic_Enneper_cap_to_a_true_vertical_circular_waist.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_both_physical_two_jets_of_the_saddle_cap_and_broad_oblique_elliptic_cut_at_the_actual_static_spherical_waist.py
+            /topics/visible-flex-new-mechanism/scripts/r940_collapse_every_phase_and_azimuth_of_the_broad_static_oblique_bowl_to_one_true_normal_angle.py
+      - name: Recover only the exact retained whole bridge and its complete source definitions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import base64,hashlib,json,os,subprocess,time,zipfile
+          from pathlib import Path
+          def blob(raw):return hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()
+          raw=Path(os.environ['CONFIG']).read_bytes()
+          assert blob(raw)=='2172901f9b9aa000da61ef0174380b3cd3d2f3f8'
+          cfg=json.loads(raw);project=Path(os.environ['PROJECT']);repo=os.environ['GITHUB_REPOSITORY']
+          for path,want in [('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),
+                            ('topics/visible-flex-new-mechanism/README.md','54ea7190110fd3437ef032ea4d51363d401ac264')]:
+              observed=blob(Path(path).read_bytes());print('ACTUAL_RULE_PIN',path,observed,flush=True)
+              assert observed==want,'README changed: inspect the actual diff'
+          for name,want in {cfg['source_script']:cfg['source_git_blob'],**cfg['dependency_blobs']}.items():
+              assert '/' not in name and name.startswith('r940_') and name.endswith('.py')
+              path=project/name;data=path.read_bytes() if path.exists() else b''
+              if blob(data)!=want:
+                  for attempt in range(6):
+                      reply=subprocess.run(['gh','api','repos/'+repo+'/git/blobs/'+want],capture_output=True)
+                      if reply.returncode==0:break
+                      if attempt==5:raise RuntimeError('Pinned source retrieval failed')
+                      time.sleep(min(16,2**attempt))
+                  data=base64.b64decode(json.loads(reply.stdout)['content']);assert blob(data)==want
+                  path.write_bytes(data)
+              assert blob(data)==want
+              compile(data,str(path),'exec')
+          inp=Path(os.environ['INPUT']);inp.mkdir()
+          meta=cfg['saved_actual_artifact'];archive=Path(os.environ['RUNNER_TEMP'])/'retained-complete-Enneper.zip'
+          for attempt in range(6):
+              with archive.open('wb') as handle:
+                  reply=subprocess.run(['gh','api','repos/'+repo+'/actions/artifacts/'+str(meta['id'])+'/zip'],stdout=handle)
+              if reply.returncode==0:break
+              if attempt==5:raise RuntimeError('Complete retained bridge retrieval failed')
+              time.sleep(min(16,2**attempt))
+          data=archive.read_bytes();assert len(data)==meta['bytes'] and hashlib.sha256(data).hexdigest()==meta['sha256']
+          with zipfile.ZipFile(archive) as zipped:
+              for rec in (cfg['accepted_field'],cfg['independent_field']):
+                  names=[name for name in zipped.namelist() if Path(name).name==rec['name']]
+                  assert len(names)==1
+                  raw=zipped.read(names[0])
+                  assert len(raw)==rec['bytes'] and hashlib.sha256(raw).hexdigest()==rec['sha256']
+                  (inp/rec['name']).write_bytes(raw)
+          print('COMPLETE_SAVED_BRIDGE_AND_SOURCES_VERIFIED',meta['id'],cfg['source_git_blob'],flush=True)
+          PY
+      - name: Install the pinned numerical runtime
+        run: |
+          python3 -m venv "$RUNNER_TEMP/Enneper-length-ball-runtime"
+          "$RUNNER_TEMP/Enneper-length-ball-runtime/bin/pip" install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Enforce the actual new length and physical lower-cap constraints
+        run: |
+          "$RUNNER_TEMP/Enneper-length-ball-runtime/bin/python" "$SCRIPT" --config "$CONFIG" --input "$INPUT" --out complete-Enneper-true-length-and-balls
+      - name: Preserve the current full fields and every accepted complete parameter vector
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: complete-retained-Enneper-true-length-and-lower-balls
+          path: complete-Enneper-true-length-and-balls/
+          if-no-files-found: error
+          retention-days: 30
