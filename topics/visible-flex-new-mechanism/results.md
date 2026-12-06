@@ -74,6 +74,8 @@
 
 ## 历史索引
 
+- [A whole unit tube with large marked and unmarked handle motion](results/R940-an-eccentric-stationary-shell-and-a-rotating-closed-handle-have-a-whole-unit-normal-tube-and-a-large-unmarked-diameter-change.md) The real closed sphere has initial diameter below 9.800418, marked motion above 4.24223 and Hausdorff motion above 1.14052. One initial path excludes its fixed terminal mouths at 1 ppm.
+
 - [Tilted planar handle sleeves and the sign of their curvature](results/R940-an-improper-endpoint-isometry-cannot-be-continued-across-the-tilted-planar-opening-of-the-long-solid-handle.md) A positive-curvature point rules out exact continuous continuation to the inverted endpoint. Two independent whole Cartesian annuli fail their diameter, rolling-ball and metric budgets.
 
 - [The unrestricted baseline area test leaves a diameter gap](notes/2026-12-06-47593437244-an-intrinsic-area-test-on-unrestricted-baselines-of-the-extended-spindle-displacement.md) A temporal tensor comparison forces positive normalized area on 58 radial spans. Its diameter lower bound .05293 is below the allowed .48632.
