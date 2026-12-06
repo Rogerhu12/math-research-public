@@ -1,0 +1,14 @@
+{
+  "name": "read-a45-M11-thin-wall-minimum-and-continued-upper-positive-flank",
+  "script": "read_a45_M11_thin_upper_flank_with_original_230_block_prefix_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/read_a45_M11_thin_upper_flank_with_original_230_block_prefix_4f20805d.json",
+    "--request-sha",
+    "7b157e2a2bb15dbd0e31a97b0490ac831c071f49bfac29844def12aa874f3225"
+  ]
+}
