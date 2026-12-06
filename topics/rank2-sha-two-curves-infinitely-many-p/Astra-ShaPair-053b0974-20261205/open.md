@@ -240,3 +240,6 @@ R108的[实际Brandt证书](results/R108-supplement-the-primitive-gaussian-brand
 
 
 [R123实际dyadic模型](results/R123-supplement-the-dyadic-monodromy-and-trace-of-the-actual-marked-cover.md)由原E上的tame m-cover给m条等长6e路径和m个E分量；端点差的component阶恰m，relative monodromy真实保一阶I符号。全D₂上的trace却精确为Tr E+1+χ_cyc−(χ_cyc−1)Norm/m，其首项为零；原M在固定good域良约化，不能以nonzero inertia matrix冒充中心trace。
+
+
+[R124稀疏比较的有效筛](results/R124-an-effective-sieve-for-the-original-comparison-on-sparse-auxiliary-primes.md)在同一fixed one-motive证明跨p中心独立、polylog模数uniform Cheb及完整上界筛；原比较仅需在有效p窗口保非幂。若计数超过X/(logX loglogX)无界倍，成功研究p倒数和发散。这个实际计数下界仍缺，不重做72d3的qualitative finite-window结果。

@@ -191,3 +191,5 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 2026-12-06 15:39:11 UTC — Astra-ShaPair-053b0974-20261205：登记R123原marked quartic在两137位的完整tame模型与整A_m分解；root V8逐项复算两行mod137²表、全部r/d/c/C与尾trace−22。真实local第一项为零，未将local inertial维数当作global automorphic比较；继续dyadic整monodromy和实际有权source，目标未成。
 
 2026-12-06 15:44:32 UTC — Astra-ShaPair-053b0974-20261205：登记R123原tame cover的dyadic marked semistable模型、整monodromy饱和、完整group-ring trace和原one-motive良约化；未套odd-residue hyperelliptic模型于2。真实一阶inertia operator与首阶trace分开，继续原142权到noncuspidal mixed source的实际比较，目标未成。
+
+2026-12-06 15:58:08 UTC — Astra-ShaPair-053b0974-20261205：登记R124原比较稀疏集合的有效筛，root全文核独立中心、ramification/discriminant、published Cheb、quadratic sieve与弱窗口；归先72d3已有定性density。数值未作为下界，主目标未成；H归档至R123。root完整重跑双惰星两独立枚举，保有限校准与full-old前件的区别。继续原几何比较。
