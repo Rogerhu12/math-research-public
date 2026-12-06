@@ -26,10 +26,10 @@ jobs:
           path: .
       - name: Restore the two new tensor-product energy modules
         run: |
-          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3203624939cdb85e11e0f5f54c5f799395138d3a/topics/visible-flex-new-mechanism/scripts/r940_recover_both_boundary_energy_operators_and_their_physical_stresses_from_the_saved_registered_enneper_core_jets.py" -o energies.py
-          test "$(git hash-object energies.py)" = "9e425e4c46734bbce4129bcf5d022d1347fc1f1e"
-          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/f59e7122aa530610fffe8e63cedd2d45b2448ed3/topics/visible-flex-new-mechanism/scripts/r940_export_the_radial_harmonic_potential_its_complete_periodic_stream_and_the_actual_two_material_jets_of_the_compensated_lobe.py" -o harmonic.py
-          test "$(git hash-object harmonic.py)" = "f30754d6135c5a9fd91b28cf7850bacf5f95cb76"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/9504eeb70655a0ff0d3d4b67221c2c8be1861d18/topics/visible-flex-new-mechanism/scripts/r940_recover_both_boundary_energy_operators_and_their_physical_stresses_from_the_saved_registered_enneper_core_jets.py" -o energies.py
+          test "$(git hash-object energies.py)" = "d39b619e20e7959c36250f05194b4182d4f2b907"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/4a8659fdf242f57e4dd1c5e2a9018d6267c60b52/topics/visible-flex-new-mechanism/scripts/r940_export_the_radial_harmonic_potential_its_complete_periodic_stream_and_the_actual_two_material_jets_of_the_compensated_lobe.py" -o harmonic.py
+          test "$(git hash-object harmonic.py)" = "ba479959b01e4e0c31145677e39d9e9ba334e594"
           python -m pip install --disable-pip-version-check numpy scipy python-flint
       - name: Solve each complete initial material annulus and compare the actual flux discrepancy to the duality gap
         run: python -u harmonic.py core.json atlas output
