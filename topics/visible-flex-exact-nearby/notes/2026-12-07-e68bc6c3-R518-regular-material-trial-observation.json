@@ -1,0 +1,31 @@
+{
+  "readCommit": "0df2278b0425c9e8e122eaf8520ef976e64aeb57",
+  "rules": [
+    "b9484a599d60e395cafa7258690df32bca330fc2",
+    "7e2b93d66ee7dc61b0962cd6f2545dceb01daf12"
+  ],
+  "run": "47717170979",
+  "physicalCache": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb",
+  "clockArtifact": 16009714893,
+  "bounds": {
+    "sides": [
+      {
+        "side": 0,
+        "cells": 1651,
+        "weightedSampledResidual": 1.0403215174878407e-05,
+        "sampledNegativeMassIntegral": 0.17552383577822153,
+        "sampledResidualMax": 0.00014947487517247282,
+        "indicatedCells": 0
+      },
+      {
+        "side": 1,
+        "cells": 2983,
+        "weightedSampledResidual": 4.854729229100212e-05,
+        "sampledNegativeMassIntegral": 0.002841806811673424,
+        "sampledResidualMax": 0.7996042157168688,
+        "indicatedCells": 12
+      }
+    ],
+    "sampledReferenceError": 0.008318215340988644
+  }
+}
