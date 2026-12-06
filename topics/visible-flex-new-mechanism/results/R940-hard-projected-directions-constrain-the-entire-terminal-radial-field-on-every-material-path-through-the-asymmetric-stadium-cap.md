@@ -91,3 +91,40 @@ A separate graph used the initial reach to replace each length by $2r_0\arcsin((
 Run 47716449832, job 146293734697, archived the initial control and the signed dual rows in artifact 16016080860, 39523 bytes, SHA-256 `bfe0d117b18ae1d885f3f8c3ac18a0fcd4a8ecbfd2e0b9b4dc3b17e2e8a56bab`.
 
 [Original points, hard terminal controls and the path audit](../scripts/r940_check_the_initial_and_prescribed_hard_controls_then_extract_weighted_obstructions_for_free_terminal_stadium_positions.py)
+
+
+## A shorter initial route and the terminal polar radius
+
+The prescribed initial return gives a stronger upper bound on the same two paths, without evaluating the narrow cap-transition charts. Write its original embedding as $Y(s,y)=X(s,j(y))+(y-j(y))e_y$, with $V=X_v$ and $u=j'$. At the waist $V(s,0)=e_y$. With the original clock, $j^2\le .20464$, and its rising and falling branches satisfy $0\le u\le1$ and $-1\le u\le0$, respectively. For the polynomial part this follows by differentiating $q'^2-4q$, where $q=j^2$, using $q''\le2$ and symmetry about the maximum. The final taper has $u=-(1-z)^2(1+2z)$ for $0\le z\le1$.
+
+On the whole interval $0\le j\le\sqrt{.20464}$ the original characteristic comparison gives $|V_j|=|n|<.795$. Indeed $|n|=2d pq/(p+q)\le dM(j)$ with $d=.18$, $M_0=4.14$ and
+$$
+ M(j)=\frac{M_0\cosh(dj)}{\sqrt{1-M_0^2\sinh^2(dj)}}.
+$$
+The maximum of $dM$ on this interval is below $.795$. Thus $|V-e_y|\le .795j$. Since both vectors are unit, the exact speed satisfies
+$$
+ |Y_y|^2=1+(u^2-u)|V-e_y|^2.
+$$
+The rising branch has speed at most one. On the falling branch $u^2-u\le-2u$ and $\sqrt{1+x}\le1+x/2$. Integrating the excess speed by changing variable to $j$ gives
+$$
+ L(p_\pm,Q_\pm)
+ \le 1.34+.795^2\int_{\rm falling}(-j')j^2\,dy
+ =1.34+\frac{.795^2}{3}(\sqrt{.20464})^3<1.35959 .
+$$
+
+The actual shifted terminal length of the weak radius improves as well. At terminal phase $.95$, the angular radius of curvature from the unshifted extremum is
+$$
+ \rho(\theta)=1+1.1\cos^{64}\theta+20.9\sin^{64}\theta
+ \ge 2.1-35.2\theta^2 \qquad(0\le\theta\le .2).
+$$
+This follows from $\cos\theta\ge1-\theta^2/2$ and Bernoulli's inequality. Integration gives $s(.2)>.32$ and $s(\theta)\ge1.63\theta$ throughout the arc. The axial loss over the material shift is at most $\int_0^{.32}s/1.63\,ds=.32^2/(2\cdot1.63)$. The gain in the orthogonal coordinate is at least $.32(1-.2^2/2)$. Consequently both opposite shifted labels have radius
+$$
+ |H|\ge\sqrt{\left[b+.95(A-b)-\frac{.32^2}{2(1.63)}\right]^2+(.32\cdot.98)^2}>4.2336 .
+$$
+Keeping the previously certified $Q_\pm T_\pm D_\pm P$ pieces gives $L(p_\pm,P)<1.35959+2.352+1.763+.211=5.68559$. Their two common-metric ball inequalities yield the strictly geometric bound
+$$
+ |Y(P)|^2<5.68559^2\,\frac{1000001}{999999}-4.2336^2<3.796^2 .
+$$
+The same material polar point is constrained for every completion of the given hard data. The four previously excluded prescribed radii are separated from this bound by more than $1.48643$, $1.61095$, $1.46915$ and $.65625$ respectively. Its value $3.0627556$ in the original radial input remains below the bound.
+
+[Full initial characteristic comparison for the stronger stadium return](R940-weighted-angular-derivatives-continue-the-whole-stadium-cauchy-belt-until-an-explicit-amplitude-bound.md)
