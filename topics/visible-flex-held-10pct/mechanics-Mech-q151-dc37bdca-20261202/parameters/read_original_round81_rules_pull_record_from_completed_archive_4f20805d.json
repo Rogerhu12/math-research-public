@@ -1,0 +1,13 @@
+{
+  "archive": {
+    "run_id": 47601112973,
+    "job_id": 146217143563,
+    "source_commit": "8c3bb56f5640536142b9b7def636ff35e03fa6af",
+    "archive_id": 16005374918,
+    "archive_name": "q151-extension-47601112973-30-rules-refresh",
+    "archive_bytes": 3091,
+    "archive_sha256": "ec5e05c7bcb7e82daf646179fd6b869b141eab9bc8d3c7aa4f82a354e42b280f"
+  },
+  "attempt": 30,
+  "round": 81
+}
