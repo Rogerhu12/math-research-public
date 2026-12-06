@@ -1,15 +1,15 @@
 {
-  "status": "running; numerical only",
+  "status": "floating design and full angular-polynomial observations at sampled radii; no exact solution or continuous interval certificate",
+  "parentStateCommit": "8855d553a7a9e1ab9b0d45b874c1e753728cecd7",
+  "inputReplayCommit": "a2a728c05b5b2d4edca0413458aaf2beb98c8c0e",
+  "script": "2026-12-06-e68bc6c3-R487-scalar-adaptive-refinement-and-step.mjs",
   "nodeVersion": "v24.22.3",
-  "checkpoint": {
-    "stage": "degree 64 iteration 0",
-    "nodeCount": 2244,
-    "degree": 64,
-    "eta": -5.73927883091926e-8,
-    "lambdaKW": 1.5584771867360531e-9,
-    "stateSha256": "adf92b4025f3889efea8b102c1396910bb616c8526c89228df4b5dd71a5ebd83",
-    "timesSha256": "2a464bf00320ba650b228cb82232d7d91e8e600d0b776c716d9a8a7b341b1ea6"
-  },
+  "runId": "47627920384",
+  "runAttempt": "1",
+  "splitPanels": 155,
+  "maxInterpolation": 0.0005162785414984935,
+  "originalNodes": 1923,
+  "refinedNodes": 2244,
   "reports": [
     {
       "degree": 46,
@@ -195,8 +195,92 @@
       "lambdaStep": 2.2030612552115917e-12,
       "pivot": 0.000016106961761659568,
       "borderDet": -2716273.9304603254
+    },
+    {
+      "degree": 64,
+      "iteration": 1,
+      "before": {
+        "error": 5.7964754148165694e-11,
+        "minW": 0.6514907868263053,
+        "maxD": -0.4636297188317116,
+        "lambda": 1.5584771867360531e-9,
+        "northMeanResidual": 2.0328790734103208e-20,
+        "gauge": 0,
+        "amplitude": 0.11684735196900431
+      },
+      "attempts": [
+        {
+          "scale": 1,
+          "error": 4.272166954868546e-12,
+          "minW": 0.6514907868546473,
+          "maxD": -0.46362975395558226,
+          "lambda": 1.558317023272822e-9,
+          "northMeanResidual": -2.710505431213761e-20,
+          "gauge": 0,
+          "amplitude": 0.11684735196900431
+        }
+      ],
+      "accepted": true,
+      "etaStep": 2.4838321124675618e-12,
+      "lambdaStep": -1.6016346323107113e-13,
+      "pivot": 0.000016140095170174467,
+      "borderDet": -2716273.7313646865
+    },
+    {
+      "stage": "degree 64 full observation",
+      "nodeCount": 2244,
+      "degree": 64,
+      "eta": -5.739030447708013e-8,
+      "lambdaKW": 1.558317023272822e-9,
+      "stateSha256": "2da6e6e1f5c0fffd5bea07a13ac1ede9d738eed407da6aae7dd6b19bf3cdff2f",
+      "timesSha256": "2a464bf00320ba650b228cb82232d7d91e8e600d0b776c716d9a8a7b341b1ea6",
+      "finite": {
+        "error": 4.272166954868546e-12,
+        "minW": 0.6514907868546473,
+        "maxD": -0.46362975395558226,
+        "lambda": 1.558317023272822e-9,
+        "northMeanResidual": -2.710505431213761e-20,
+        "gauge": 0,
+        "amplitude": 0.11684735196900431
+      },
+      "fullObservation": {
+        "status": "floating complete angular-polynomial formula at sampled radial positions",
+        "count": 11527,
+        "angles": 273,
+        "radial": 4,
+        "maxF": 2.993014470679212e-7,
+        "minW": 0.651472170281085,
+        "maxBtt": -0.4636148688616945,
+        "maxShape": 4.910051102739673,
+        "integral": 1.4428675472586373e-7,
+        "peak": {
+          "i": 412,
+          "t": 0.5,
+          "w": 1.0398036472550558,
+          "k": -0.3829570788821643,
+          "sampledF": 2.757829941080203e-7,
+          "angularInterpolationFee": 2.351845295990087e-8
+        }
+      },
+      "balance": {
+        "interval": [
+          5.05,
+          6
+        ],
+        "accelerationCosineNormBound": 4.507554056093827e-9,
+        "endpointValueError": 5.169878828456423e-26,
+        "endpointDerivativeError": 2.481541837659083e-24
+      },
+      "drift": {
+        "maxV": 5.18853523232152e-11,
+        "maxP": 9.335171550681816e-12
+      },
+      "capStats": {
+        "fullCalls": 6,
+        "cacheHits": 10,
+        "lowJacCalls": 4
+      }
     }
   ],
-  "runId": "47627920384",
-  "runAttempt": "1"
+  "elapsedSeconds": 134.907
 }
