@@ -8725,6 +8725,14 @@
       "producer_script": "read_H080_fixed_sync_return310_actual_3599_field_and_adjacent_surfaces_4f20805d.py"
     },
     {
+      "path": "results/runs/47687488868/extension-1-contact-H020-295-read-actual-4096-tile-cursor-and-continue-missing-blocks/run.json",
+      "bytes": 2706,
+      "sha256": "dbc4d97b1487cebbc0c0e640362c4d08edea3f38e4b8b5936be3e2916742b3cc",
+      "git_blob": "f4297da3f4032122378aa6e68c4e73c4b2111a5a",
+      "source_commit": "9592d11820b3b30bcb073c2cda41b7ba38297382",
+      "producer_script": "contact_H020_soft_free295_from_actual_4096_trial_tile_cursor_4f20805d.py"
+    },
+    {
       "path": "results/runs/47687488868/extension-1-read-original-round79-two-repository-pull-record/run.json",
       "bytes": 1980,
       "sha256": "2bf619634d96c2c7f1c5525b2296d8d073ebcbb9a27a4736fe8122d4a09fc58d",
