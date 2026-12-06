@@ -1,0 +1,53 @@
+name: Cover all remaining opposite rulings of the terminal rectifying sleeve
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-close-the-remaining-terminal-normal-balls-on-the-nonplanar-rectifying-sleeve.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: directed-every-time-and-every-generator-of-the-new-exact-flat-sleeve
+          run-id: 47613747418
+          github-token: ${{ github.token }}
+          path: previous
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-closed-rectifying-strips-and-both-nondevelopable-sleeves
+          run-id: 47613297672
+          github-token: ${{ github.token }}
+          path: curves
+      - name: Restore the original moving equations and the newly changed static exterior
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/a42e2f742dc442dffd0e73d401757b138906da66/topics/visible-flex-new-mechanism/scripts/r940_certify_the_whole_hard_diameter_marked_chord_and_every_signed_cross_pair_of_two_long_tilted_polar_handles.py" -o r940_certify_the_whole_hard_diameter_marked_chord_and_every_signed_cross_pair_of_two_long_tilted_polar_handles.py
+          test "$(git hash-object r940_certify_the_whole_hard_diameter_marked_chord_and_every_signed_cross_pair_of_two_long_tilted_polar_handles.py)" = "fc73536e7ac767c05d87626118d7627f23050e01"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/1fa1bd232ba5719fc49fbe0d3b34cfee69d6404b/topics/visible-flex-new-mechanism/scripts/r940_enclose_every_curvature_and_all_ordered_normal_ball_pairs_of_the_true_nonplanar_rectifying_sleeves_from_the_deformed_complete_handle.py" -o proof.py
+          test "$(git hash-object proof.py)" = "9a78c36d06b8935cb454a3fe68553b717f8c9b39"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/dea4a7d6584a22a00587c51377562413ce966b8a/topics/visible-flex-new-mechanism/scripts/r940_close_the_remaining_opposite_generator_comparisons_by_the_actual_first_harmonic_and_its_normal_plane_on_the_periodic_material_cylinder.py" -o finish.py
+          test "$(git hash-object finish.py)" = "2195fcff5a3d02850418b5c4efc200be2d8346b4"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/1a4ada9fbe0097ff6ecc179d772ebc29f695ccb7/topics/visible-flex-new-mechanism/computations/all-generating-line-pairs-on-the-five-true-nonplanar-flat-sleeves-20261206.json" -o inputs.json
+          test "$(git hash-object inputs.json)" = "ba9ba406544e8874b8a3112b6c6d2a5e493530f2"
+          python -m py_compile *.py
+          python -m pip install --disable-pip-version-check numpy scipy python-flint
+      - name: Carry the actual hard markers and evaluate distinct two-ended operators
+        run: python -u finish.py inputs.json previous curves results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-antipodal-direction-and-normal-bounds-on-the-periodic-closed-curve
+          path: results
+          if-no-files-found: warn
+          retention-days: 45
