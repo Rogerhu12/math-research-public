@@ -1,0 +1,52 @@
+{
+  "status": "directed whole-time angular bounds of the actual frozen KW profile",
+  "degree": 24,
+  "knots": 848,
+  "inputGitBlob": "06884e98284f039250d88d3af7ae484ebe5567e4",
+  "factorUpper": 1.9994799562703651,
+  "rows": [
+    {
+      "physicalStripThreeTheta": "0",
+      "imaginaryHUpper": 5e-324,
+      "physicalHThetaUpper": 0.18052558412300457,
+      "frozenZModulusUpper": 1.9994799562703651,
+      "physicalZThetaUpper": 0.3609572870479473
+    },
+    {
+      "physicalStripThreeTheta": ".001",
+      "imaginaryHUpper": 0.000060175350880552524,
+      "physicalHThetaUpper": 0.1805269896872071,
+      "frozenZModulusUpper": 1.9994799562703651,
+      "physicalZThetaUpper": 0.36096009875246027
+    },
+    {
+      "physicalStripThreeTheta": ".004",
+      "imaginaryHUpper": 0.00024071077521438925,
+      "physicalHThetaUpper": 0.18054807809720355,
+      "frozenZModulusUpper": 1.9994799562703651,
+      "physicalZThetaUpper": 0.3610022842155725
+    },
+    {
+      "physicalStripThreeTheta": ".017",
+      "imaginaryHUpper": 0.0010237475357918612,
+      "physicalHThetaUpper": 0.1809335128881575,
+      "frozenZModulusUpper": 1.9994799562703651,
+      "physicalZThetaUpper": 0.36177331159713866
+    },
+    {
+      "physicalStripThreeTheta": ".045",
+      "imaginaryHUpper": 0.002722372449077664,
+      "physicalHThetaUpper": 0.18345820683577396,
+      "frozenZModulusUpper": 1.9994799562703651,
+      "physicalZThetaUpper": 0.3668237260213871
+    },
+    {
+      "physicalStripThreeTheta": ".1",
+      "imaginaryHUpper": 0.006188560132890261,
+      "physicalHThetaUpper": 0.19688311307362258,
+      "frozenZModulusUpper": 1.9994799562703651,
+      "physicalZThetaUpper": 0.39367891539842365
+    }
+  ],
+  "proof": "nonmean P1 coefficients are convex combinations of frozen nodal values; positive unit-mass C9 convolution preserves their bounds; |Im H|<.1 excludes every tanh pole and implies |tanh H|<=1; |sech^2 H|<=1/(1-Im(H)^2/2)^2"
+}
