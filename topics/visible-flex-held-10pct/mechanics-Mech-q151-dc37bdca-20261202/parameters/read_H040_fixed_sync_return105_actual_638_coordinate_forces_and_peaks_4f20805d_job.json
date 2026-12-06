@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-fixed-sync-return105-measured-loads-strain-and-native-displacement",
+  "script": "read_H040_fixed_sync_return105_actual_638_coordinate_forces_and_peaks_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_fixed_sync_return105_actual_638_coordinate_forces_and_peaks_4f20805d.json",
+    "--plan-sha256",
+    "fe642afa26e904c0562b8b6cd11b7ed63620d3cb09902e28c0e9f17fa4439ce6",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
