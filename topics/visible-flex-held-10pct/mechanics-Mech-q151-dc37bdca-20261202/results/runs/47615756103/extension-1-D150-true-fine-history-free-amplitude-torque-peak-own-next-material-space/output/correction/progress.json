@@ -1,0 +1,36 @@
+{
+  "contract": "e5a847839a8d235009df7cd887209e7191ae704a1ff4f7e2918fac85b19e8726",
+  "history": [
+    {
+      "iteration": 0,
+      "energy_J": 0.01970390808347182,
+      "x_sha256": "63273631f7d05ad0100ab789a895d8b0491ddb4a38188a0e808b26d9e4d53ef0",
+      "C_mm": 5.528085835242126,
+      "S_mm": 9.769962616701378e-15,
+      "torque_Nm": 0.08599814795950284,
+      "projected_inf": 8.814543853882045e-06,
+      "projected_l2": 2.4689215851094777e-05,
+      "retained_F5_projected_inf": 1.6895800772766815e-06,
+      "new_36_projected_inf": 8.814543853882045e-06,
+      "pose_inf": 4.2366110619695974e-13,
+      "positive_amplitude": true,
+      "constraint_pose_pass": true
+    }
+  ],
+  "original_material_field": "820c928dcb5c59ae48fee090d8b40c7769385e4c2770c7a007068aaa759e0b6a",
+  "source_preconditioner": {
+    "kind": "unchanged_own_natural_metric_in_measured_free_S_coordinates",
+    "current_natural_reference_sha256": "5f525db1f3c35f87be43931c7db2fe98312f1cb052d92a01f9c6c9c190e98edf",
+    "old_deformed_tangent_reused": false
+  },
+  "accepted_old_equilibrium_recomputed": false,
+  "old_source_natural_entries_reassembled": 0,
+  "new_spectra": 0,
+  "field": {
+    "member": "correction/63273631f7d05ad0100ab789a895d8b0491ddb4a38188a0e808b26d9e4d53ef0.npz",
+    "x_sha256": "63273631f7d05ad0100ab789a895d8b0491ddb4a38188a0e808b26d9e4d53ef0",
+    "g_sha256": "20737fac60a9c28066854a94457986c7fba50ffa50305eb4f42e3b80c3720337",
+    "sha256": "0fbf23bf9ebea195946100b588500810d91edd78919e62c1982eaf0566072e49",
+    "iteration": 0
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "archive": {
+    "label": "D150",
+    "case": "D150-own-h060-fine-step2p5-actual-parents-and-scaled-native-references",
+    "run_id": 47571135896,
+    "job_id": 145834018403,
+    "original_job_id": 145834018403,
+    "source_commit": "bf3ae46435997eaf1b64cb89988b46279e819738",
+    "archive_name": "q151-extension-47571135896-1-D150-own-h060-fine-step2p5-actual-parents-and-scaled-native-references",
+    "archive_id": 15963621804,
+    "archive_bytes": 429734835,
+    "archive_sha256": "e5fc44b7055fc234efac33342ff8fc0159244273cca8a537237630e30b36af95",
+    "size": "D150",
+    "h_mm": 0.6,
+    "scale": 0.8268001397202,
+    "request": [
+      "parameters/D150_fine_step2p5_from_own_complete_coarse_fields_4f20805d.json",
+      "9e3ba9756184db77943cea83ebc1fae4297aec9355cf77891c22f703661eb8d3"
+    ],
+    "job": [
+      "parameters/D150_fine_step2p5_from_own_complete_coarse_fields_4f20805d_job.json",
+      "e67a332ef2b00b61d17125f69ff7aecd56e7a006d0224d234f0230b58b38fbfd"
+    ],
+    "execution": [
+      "scripts/amplitude_D150_fine_history_from_own_complete_coarse_fields_4f20805d.py",
+      "eb499017dc4624631614ca4219980bb9f5fdd1ec844ba363c8380f406b5330c9"
+    ],
+    "coarse_csv": {
+      "path": "results/runs/47565662588/extension-1-read-D150-own-73-point-archive-with-recorded-diameter-reference-labels/output/D060/originals/phase_history.csv",
+      "ref": "3ce7416fa131facf6d77cd252d140296d3283c45",
+      "bytes": 23939,
+      "sha256": "3b401b384825f3fbce1e706fc9df041762974bdb02ca6948c8804362ce20eb0b"
+    }
+  },
+  "table": {
+    "ref": "64b03542ac9baa674d6dff4a6c4adb30e81ecd6d",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/D150/original_phase_history.csv",
+    "bytes": 47692,
+    "sha256": "6e2b43e7915818d3321a6caa23b91d1a2ebc28c4d592efed937a472cf4f51005"
+  },
+  "point_document": "points/cycle_136/point_result.json",
+  "point_document_sha256": "dd731e52a8cd64c3fd594250569b6498af7953cc3264be76282d3eb8c4d117ce",
+  "actual_parent": {
+    "index": 135,
+    "degree": 22.5,
+    "field": {
+      "member": "points/cycle_135/states/8a4f77cde319e45fb3bbceeaa2a57311b388aea8debb7cb6e80b67d42edd88a0.npz",
+      "x_sha256": "8a4f77cde319e45fb3bbceeaa2a57311b388aea8debb7cb6e80b67d42edd88a0",
+      "npz_sha256": "a85c19143901f40994d17d941235d66c2296be768a20293028f74835012f7f70",
+      "iteration": 21
+    },
+    "node_contract": "bd02b5fcfc1b193627859ca13a67c23312ecc956e1d5ee65ea09fbd477082b8a",
+    "document_sha256": "c89790bc0b3a38000b75c1847c35ed0d37808e29ab3e6875c179bc90750bfcaf"
+  },
+  "original_field": {
+    "member": "points/cycle_136/states/820c928dcb5c59ae48fee090d8b40c7769385e4c2770c7a007068aaa759e0b6a.npz",
+    "x_sha256": "820c928dcb5c59ae48fee090d8b40c7769385e4c2770c7a007068aaa759e0b6a",
+    "npz_sha256": "2653b456d27dff3adeb5a733890a8e7b0d04e032328fa7134038c19aa26998fd",
+    "iteration": 0
+  },
+  "original_forces": {
+    "G3": {
+      "member": "points/cycle_136/forces/G3/820c928dcb5c59ae48fee090d8b40c7769385e4c2770c7a007068aaa759e0b6a/G3_force.npz",
+      "npz_sha256": "a82f303b6f2034cdc421e168ba68ee9de97c5cae45cca3e827b4db517be3fc80",
+      "g_payload_sha256": "e9ae3b91ee708d86ea1a993115b3aab076e91a16ce4092ee4967b12ef6818f0f",
+      "x_sha256": "820c928dcb5c59ae48fee090d8b40c7769385e4c2770c7a007068aaa759e0b6a",
+      "contract": "3164d730ffe6f303097ca8c17586f5d905b466e2fc58b1dba8c0b62f8afc9ec2"
+    },
+    "G5": {
+      "member": "points/cycle_136/forces/G5/820c928dcb5c59ae48fee090d8b40c7769385e4c2770c7a007068aaa759e0b6a/G5_force.npz",
+      "npz_sha256": "ab7a1c0572c6b7f3bceb4253a7220a13741df20414422fdbb3f1bb597571f666",
+      "g_payload_sha256": "29b74e4f376fe91ee725d9fc7742619798e3a1987047ba9a10cad350e2434e91",
+      "x_sha256": "820c928dcb5c59ae48fee090d8b40c7769385e4c2770c7a007068aaa759e0b6a",
+      "contract": "3164d730ffe6f303097ca8c17586f5d905b466e2fc58b1dba8c0b62f8afc9ec2"
+    }
+  },
+  "own_references": {
+    "thickness_reference_cache/full_F5_D150/reference.json": {
+      "bytes": 2374,
+      "sha256": "90adee9dea58fee7310bbee1820e5d7345712ded8674c441dcd0597b76e605ac",
+      "array_sha256": "78d7edd9ce36e809ae91561b9313e5d63882a7548a30df323a00a3a92f98abe8",
+      "H_sha256": "706ef61b1cbbf1ad24fffe2f5383228f73e1676bab13f7e9c89b3228ef3a66a7"
+    },
+    "thickness_reference_cache/retained_canonical_F15_D150/reference.json": {
+      "bytes": 2403,
+      "sha256": "1e40d11f2637c05461477c6ea8d05171f8d5da792797e37d19e45af75bfa3148",
+      "array_sha256": "11effede5f82ce82851ca5c3be69872bf4b3c42e6210edd54f67beaa44537ea1",
+      "H_sha256": "3054a047db25ec36b283cd70c784c495b6dfd50fdd14808efc440c41ff1d67c6"
+    }
+  },
+  "selected_degree": 20,
+  "leg": "return",
+  "original_fine_control_index": 136,
+  "new_history_points": 0,
+  "source_field_recomputed": false,
+  "accepted_natural_tensor_integrations": 0
+}
