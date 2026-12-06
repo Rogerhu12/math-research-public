@@ -231,3 +231,7 @@ node scripts/receive_sixteen_grip_load_bounds_with_actual_572_controls_4f20805d.
 完整argv、每一脚本与参数SHA、原归档和小表见 `results/source_receipts/public_batch_289_sources_4f20805d.json`。三纯读不新增材料积分、平衡或主路径点。三续项保留各自原位移场、梯度、自然矩阵、原8条约束、完整源与历史；每次线性求解最多24次Hessian向量作用，原.25线性残差阈值、非线性余力门和线搜索不改。H060两个任务都保存45/60/90原银行三行，只进入自己的选定角；已受45°第61步不重算。不得用未登记的后续档案覆盖参数指定的原当前场，也不以第二次调用静默从早期场重新开始。
 
 两个正厚度的接收器直接用各自受理井、鞍的G3/G5膜能与弯能计算差，验证各自连到同一原M13截面及括区，按h³计算相应等距族弯曲垒，并报告实际割线与局部包络导数。原M13→M15未通过状态继续保留到真实相邻根被读取；没有增加M11的60°或全部厚度全曲线求解。
+
+### 第289–291批的稳定版本与普通接收
+
+复现第289批六个源任务时，使用[原主提交58d25063](https://github.com/Rogerhu12/math-research-public/commit/58d2506355eabdf61d6a492262601e5396ac098e)和上表的六份稳定参数。第290批两个原档任务见[5d5187bb的作业清单](https://github.com/Rogerhu12/math-research-public/blob/5d5187bbee108e53d94ad1af11b1c2f73f5e0ced/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json)；第291批12项入口见[bd6a67aa的作业清单](https://github.com/Rogerhu12/math-research-public/blob/bd6a67aac107e47c44a49afb82fae3656e6fe849/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json)。按选定稳定作业的脚本、原计划及源SHA恢复。数值接收取官方原档中逐成员验证的结果，保留普通小JSON；第291批尝试的编码日志中继未用于科学数表。[实际运行与两仓刷新](RUN_LOG.md#第289291批的实际启动与规则更新)
