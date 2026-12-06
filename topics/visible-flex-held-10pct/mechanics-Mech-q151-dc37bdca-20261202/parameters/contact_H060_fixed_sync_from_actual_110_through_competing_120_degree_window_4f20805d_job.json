@@ -1,0 +1,22 @@
+{
+  "name": "contact-H060-fixed-sync-actual-115-120-125-torque-window",
+  "script": "contact_H060_fixed_sync_from_actual_110_through_competing_120_degree_window_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_fixed_sync_from_actual_110_through_competing_120_degree_window_4f20805d.json",
+    "--plan-sha256",
+    "e80b352bf649cd5f9ba9a69f996bb3e55b6ea90e61800d0421a72c161fc1a8a4",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "-1",
+    "--minutes",
+    "270"
+  ]
+}
