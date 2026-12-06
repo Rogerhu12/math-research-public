@@ -85,3 +85,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R109：原primitive单Gaussian射线的完整通常Fitting](results/R109-primitive-single-gaussian-rays-and-the-full-usual-fitting-ideal.md)：全部大split/inert研究p、任unramified ray degree、有限因子、原二/三次base residue与full表真实Fourier对称；无需倒除opposite Euler，仍缺horizontal非零。
 
 - [R109补充：固定有理trace-one函数与原primitive矩整lift](results/R109-supplement-a-fixed-trace-one-function-and-integral-moment-lifts.md)：显式h、单轴trace−1、原C_u的Gaussian整性与uniform house、无Q−1/Euler分母的真moment lift；保留full两轴trace1−Q及严格差额。
+
+- [R108补充：原219 dyadic完整投影与全AP相位](results/R108-supplement-the-original-219-dyadic-projector-and-phase.md)：原old type中非normalizer的2-supported旋转投影零，完整ε_Q=bχ73(Q)及固定Hilbert90后单坐标；保原raw支持，不作fixed-unit识别。
