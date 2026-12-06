@@ -1,0 +1,1 @@
+Continue all 58 retained material vertices from the registered auxiliary mesh to the actual sampled initial positions. Price every rim turn and both full orientations at the original receiver.
