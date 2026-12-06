@@ -7621,6 +7621,14 @@
       "producer_script": "read_a60_original_high_precision_chord_and_position_derivative_probes_4f20805d.py"
     },
     {
+      "path": "results/runs/47613133039/extension-1-H040-actual-full-amplitude-and-selected-strain-peak-material-comparisons/run.json",
+      "bytes": 2130,
+      "sha256": "5bd9a1c7259f65faeb0b1264a31cb6a45efa3a770352f5f3a6908bcb07f8eb30",
+      "git_blob": "5bdd2230af15a96a2d9ab7c099bef74b5075de4c",
+      "source_commit": "23e5dc4b27851e9a46aaa08af8b137e4bd29aa1e",
+      "producer_script": "amplitude_H040_H080_selected_fixed_curve_peak_controls_4f20805d.py"
+    },
+    {
       "path": "results/runs/47613133039/extension-1-H080-actual-full-amplitude-and-selected-strain-peak-material-comparisons/run.json",
       "bytes": 2130,
       "sha256": "573ef681adf8c8ef2f04596f9f8a5b11d0767a6dbe026e334309d2c95ce75e74",

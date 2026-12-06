@@ -1,0 +1,8 @@
+{
+  "source_commit": "23e5dc4b27851e9a46aaa08af8b137e4bd29aa1e",
+  "retained_current_manifest": "results/runs/47614250459/extension-1-H020-30-same-source-fixed-curve-after-two-accepted-valley-neighbors/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2130,
+  "tracked_directory_before_bytes": 199628669,
+  "registry_sha256": "1ad1552d4536a7cbf2a7b6a262a3c4cc532d59fd0246c5d96959ae4e6ffb8580"
+}
