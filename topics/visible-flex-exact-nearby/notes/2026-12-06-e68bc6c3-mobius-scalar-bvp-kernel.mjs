@@ -1,0 +1,105 @@
+/* Floating scalar BVP in a real Mobius angular basis. Both physical mean
+ * rows and the axial center gauge are retained. The default polar rows and
+ * localized lambda forcing are diagnostic approximations, not a global zero.
+ * Supply options.boundary for a numerical evaluation of the R484 full chart.
+ * Supply options.kwWeight(row,physicalTheta) for a frozen KW-compatible weight;
+ * its actual compatibility and the whole infinite-dimensional solve remain
+ * separate proof obligations. This executable is not an existence proof. */
+export function makeScalarBVP(K,cfg,mode=3,degree=12,angles=4*degree+17,options={}) {
+ const e=degree+1,d=2*e,vec=n=>new Float64Array(n),mat=(r,c)=>Array.from({length:r},()=>vec(c));
+ const warp=options.warp===undefined?.43:options.warp,AA=(1+warp*warp)/(1-warp*warp),BB=2*warp/(1-warp*warp);
+ const weights0=Float64Array.from({length:e},(_,j)=>(-warp)**j),C=[],CT=[],CTT=[],theta=[];
+ function mean(Y){let x=0;for(let j=0;j<e;j++)x+=weights0[j]*Y[j];return x;}
+ for(let l=0;l<angles;l++){
+  const y=(l+.5)*Math.PI/angles,J=mode*(AA+BB*Math.cos(y)),JT=-mode*BB*Math.sin(y)*J;
+  theta.push(Math.atan2((1-warp*warp)*Math.sin(y),(1+warp*warp)*Math.cos(y)+2*warp)/mode);
+  C.push(Float64Array.from({length:e},(_,j)=>Math.cos(j*y)));
+  CT.push(Float64Array.from({length:e},(_,j)=>-j*Math.sin(j*y)*J));
+  CTT.push(Float64Array.from({length:e},(_,j)=>-j*j*Math.cos(j*y)*J*J-j*Math.sin(j*y)*JT));
+ }
+ function force(row){return row.k<0?row.w**2*row.u*Math.exp(-.03/(row.k*row.k)):0;}
+ function fields(row,Y,jac=false,lambda=0){
+  const {u,w,k}=row,w2=w*w,out=vec(d),J=jac?mat(d,d):null;
+  for(let j=0;j<e;j++){out[j]=Y[e+j];if(jac)J[j][e+j]=1;}
+  let minW=Infinity,maxD=-Infinity;
+  for(let l=0;l<angles;l++){
+   let v=0,p=0,va=0,vaa=0,pa=0;
+   for(let j=0;j<e;j++){v+=Y[j]*C[l][j];p+=Y[e+j]*C[l][j];va+=Y[j]*CT[l][j];vaa+=Y[j]*CTT[l][j];pa+=Y[e+j]*CT[l][j];}
+   const D=vaa+u*p-w2,A=pa-u*va,T=2*w2*v-p*p-va*va,eta=options.kwWeight?options.kwWeight(row,theta[l]):0,R=A*A+k*T-lambda*eta*T*T/(4*v*v);
+   minW=Math.min(minW,T/w2);maxD=Math.max(maxD,D/w2);
+   if(!(D<0&&T>0))throw Error('scalar type/center left admissible component');
+   const q=u*p+w2+R/D,der=jac?vec(d):null;
+   if(jac)for(let j=0;j<e;j++){const co=C[l][j],ct=CT[l][j],ctt=CTT[l][j],Tv=2*w2*co-2*va*ct,Tp=-2*p*co;
+    const Rv=-2*A*u*ct+k*Tv-lambda*eta*(T*Tv/(2*v*v)-T*T*co/(2*v*v*v));
+    const Rp=2*A*ct+k*Tp-lambda*eta*T*Tp/(2*v*v);
+    der[j]=Rv/D-R*ctt/(D*D);der[e+j]=u*co+Rp/D-R*u*co/(D*D);
+   }
+   for(let j=0;j<e;j++){const weight=C[l][j]*(j?2:1)/angles;out[e+j]+=weight*q;if(jac)for(let h=0;h<d;h++)J[e+j][h]+=weight*der[h];}
+  }
+  if(!options.kwWeight)out[e]+=lambda*force(row);return {out,J,minW,maxD};
+ }
+ function elim(B,Y){const n=B.length,m=Y[0].length;let pivot=Infinity;
+  for(let i=0;i<n;i++){let p=i;for(let k=i+1;k<n;k++)if(Math.abs(B[k][i])>Math.abs(B[p][i]))p=k;
+   const v=Math.abs(B[p][i]);pivot=Math.min(pivot,v);if(!(v>1e-15))throw Error('scalar block rank '+i+' '+v);
+   if(i!==p){[B[i],B[p]]=[B[p],B[i]];[Y[i],Y[p]]=[Y[p],Y[i]];}
+   for(let k=i+1;k<n;k++){const q=B[k][i]/B[i][i];if(q===0)continue;for(let j=i+1;j<n;j++)B[k][j]-=q*B[i][j];for(let j=0;j<m;j++)Y[k][j]-=q*Y[i][j];}
+  }
+  for(let i=n-1;i>=0;i--){for(let k=i+1;k<n;k++)for(let j=0;j<m;j++)Y[i][j]-=B[i][k]*Y[k][j];for(let j=0;j<m;j++)Y[i][j]/=B[i][i];}
+  return {X:Y,pivot};
+ }
+ const DT=mat(e,e);
+ for(let j=1;j<e;j++){DT[j][j]=mode*AA*j;DT[j-1][j]+=mode*BB*j/2;if(j+1<e)DT[j+1][j]+=mode*BB*j/2;}
+ for(let j=0;j<e;j++){let q=0;for(let i=0;i<e;i++)q+=weights0[i]*DT[i][j];DT[0][j]-=q;}
+ function boundary(row,Y,sign,jac=false){
+  if(options.boundary)return options.boundary(row,Y,sign,jac);
+  const w=row.w,rho=Math.sqrt(1-row.u**2),bar=mean(Y),h=Math.sqrt(2*bar-w*w);
+  if(!(h>0))throw Error('polar center');
+  const values=vec(e),J=DT.map(r=>r.map(v=>sign*v)),f=sign*(Math.abs(row.u)*w*w-w*rho*h),fp=-sign*w*rho/h;
+  for(let j=0;j<e;j++){for(let l=0;l<e;l++)values[j]+=J[j][l]*Y[l];J[0][j]+=fp*weights0[j];}values[0]+=f;
+  return {values,J};
+ }
+ function rowCalc(R,Z,i,jac=false,lambda=0){const row=R[i],L=R[i].at(0),H=R[i].at(1),fl=fields(L,Z[i],jac,lambda),fr=fields(H,Z[i+1],jac,lambda);
+  const yl=fl.out.map(x=>L.dt*x),yr=fr.out.map(x=>H.dt*x),mid=Z[i].map((x,j)=>(x+Z[i+1][j])/2+(yl[j]-yr[j])/8),fm=fields(row,mid,jac,lambda),res=Z[i].map((x,j)=>Z[i+1][j]-x-(yl[j]+4*row.dt*fm.out[j]+yr[j])/6);
+  let jl=null,jr=null;
+  if(jac){jl=mat(d,d);jr=mat(d,d);for(let a=0;a<d;a++)for(let b=0;b<d;b++){let vl=0,vr=0;for(let q=0;q<d;q++){vl+=fm.J[a][q]*fl.J[q][b];vr+=fm.J[a][q]*fr.J[q][b];}
+   jl[a][b]=-(a===b?1:0)-(L.dt*fl.J[a][b]+2*row.dt*fm.J[a][b]+row.dt*L.dt*vl/2)/6;
+   jr[a][b]=(a===b?1:0)-(H.dt*fr.J[a][b]+2*row.dt*fm.J[a][b]-row.dt*H.dt*vr/2)/6;
+  }}
+  return {res,jl,jr,mid,minW:Math.min(fl.minW,fr.minW,fm.minW),maxD:Math.max(fl.maxD,fr.maxD,fm.maxD)};
+ }
+ function inspect(Z,g,anchor,target,lambda=0){const {R}=K.mesh(g,cfg),m=R.length;let error=0,minW=Infinity,maxD=-Infinity;
+  for(let i=0;i<m;i++){const q=rowCalc(R,Z,i,false,lambda);error=Math.max(error,...q.res.map(Math.abs));minW=Math.min(minW,q.minW);maxD=Math.max(maxD,q.maxD);}
+  const lo=boundary(R[0].at(0),Z[0],1),hi=boundary(R.at(-1).at(1),Z[m],-1);
+  for(let j=0;j<e;j++)error=Math.max(error,Math.abs(Z[0][e+j]-lo.values[j]),Math.abs(Z[m][e+j]-hi.values[j]));
+  error=Math.max(error,Math.abs(mean(Z[0])-mean(Z[m])),Math.abs(Z[anchor][1]-target));
+  return {error,minW,maxD,lambda,northMeanResidual:Z[m][e]-hi.values[0],gauge:mean(Z[0])-mean(Z[m]),amplitude:Z[anchor][1]};
+ }
+ function correction(Z,g,anchor,target,lambda=0){
+  const {R}=K.mesh(g,cfg),N=R.length,dh=2e-6,Rm=K.mesh(g-dh,cfg).R,Rp=K.mesh(g+dh,cfg).R;
+  const lo=boundary(R[0].at(0),Z[0],1,true),lm=boundary(Rm[0].at(0),Z[0],1),lp=boundary(Rp[0].at(0),Z[0],1);
+  let Srel=mat(e,e+3),gaugeRow=vec(e),gaugeConst=0,gaugeGamma=0,pivot=Infinity;gaugeRow[0]=1;
+  for(let j=0;j<e;j++){for(let h=0;h<e;h++)Srel[j][h]=lo.J[j][h];Srel[j][e]=lo.values[j]-Z[0][e+j];Srel[j][e+1]=(lp.values[j]-lm.values[j])/(2*dh);}
+  const saved=[];
+  for(let i=0;i<N;i++){
+   const f=rowCalc(R,Z,i,true,lambda),fm=rowCalc(Rm,Z,i,false,lambda).res,fp=rowCalc(Rp,Z,i,false,lambda).res,flm=rowCalc(R,Z,i,false,lambda-dh).res,flp=rowCalc(R,Z,i,false,lambda+dh).res,B=mat(d,d),Y=mat(d,e+3);
+   for(let a=0;a<d;a++){for(let j=0;j<e;j++){B[a][j]=f.jl[a][j];B[a][e+j]=f.jr[a][e+j];Y[a][j]=-f.jr[a][j];}
+    Y[a][e]=-f.res[a];Y[a][e+1]=(fm[a]-fp[a])/(2*dh);Y[a][e+2]=(flm[a]-flp[a])/(2*dh);
+    for(let j=0;j<e;j++){const q=f.jl[a][e+j];for(let h=0;h<e;h++)B[a][h]+=q*Srel[j][h];Y[a][e]-=q*Srel[j][e];Y[a][e+1]-=q*Srel[j][e+1];Y[a][e+2]-=q*Srel[j][e+2];}
+   }
+   const step=elim(B,Y),A=step.X.slice(0,e);pivot=Math.min(pivot,step.pivot);saved.push({A,S:Srel});Srel=step.X.slice(e);
+   const gn=vec(e);for(let j=0;j<e;j++){gaugeConst+=gaugeRow[j]*A[j][e];gaugeGamma+=gaugeRow[j]*A[j][e+1];for(let h=0;h<e;h++)gn[h]+=gaugeRow[j]*A[j][h];}gaugeRow=gn;
+  }
+  const hi=boundary(R.at(-1).at(1),Z[N],-1,true),hm=boundary(Rm.at(-1).at(1),Z[N],-1),hp=boundary(Rp.at(-1).at(1),Z[N],-1),B=mat(e,e),Y=mat(e,3);
+  for(let j=0;j<e;j++){for(let h=0;h<e;h++)B[j][h]=Srel[j][h]-hi.J[j][h];Y[j][0]=hi.values[j]-Z[N][e+j]-Srel[j][e];Y[j][1]=(hp.values[j]-hm.values[j])/(2*dh)-Srel[j][e+1];Y[j][2]=-Srel[j][e+2];}
+  let E=elim(B,Y).X;const responses=[Array(N+1),Array(N+1),Array(N+1)];
+  for(let i=N;i>=0;i--){const b=i===N?Srel:saved[i].S;
+   for(let t=0;t<3;t++){const a=vec(d);for(let j=0;j<e;j++){a[j]=E[j][t];a[e+j]=b[j][e+t];for(let h=0;h<e;h++)a[e+j]+=b[j][h]*E[h][t];}responses[t][i]=a;}
+   if(i){const A=saved[i-1].A,F=mat(e,3);for(let j=0;j<e;j++)for(let t=0;t<3;t++){F[j][t]=A[j][e+t];for(let h=0;h<e;h++)F[j][t]+=A[j][h]*E[h][t];}E=F;}
+  }
+  const [zz,dd,ll]=responses,A=dd[anchor][1],B0=ll[anchor][1],C=mean(dd[0])-mean(dd[N]),D=mean(ll[0])-mean(ll[N]);
+  const rhs=target-Z[anchor][1]-zz[anchor][1],rg=mean(Z[N])-mean(Z[0])-mean(zz[0])+mean(zz[N]),det=A*D-B0*C;
+  const dg=(rhs*D-B0*rg)/det,dl=(A*rg-rhs*C)/det;
+  return {dg,dl,pivot,borderDet:det,dZ:zz.map((a,i)=>a.map((x,j)=>x+dg*dd[i][j]+dl*ll[i][j]))};
+ }
+ return {fields,boundary,rowCalc,inspect,correction,mean,degree,e,dim:d};
+}
