@@ -156,3 +156,7 @@
 - 同一6p挠域中的全部相对Galois共轭精确重排为原k槽；固定尺度与所有非p水平极已付，相对范数不假设Ω₀为实。准确导子108p²和固定Γ权的AFE，配合指数p的二维格逐线primitive计数，给复二次矩p^{1+o(1)}；不是只引用中央非零或不同λ的单位。
 - 03:33UTC环境重置后重新部分克隆public，03:39:20实际pull 4972c1c79b4da2c2bc4cadd3c96e877ac291d4bf，根/题README均未变。private新clone的QUEUE仍本会话，随后pull八轮超时及fetch signal9未成功；环境再次离线，继续退避，不伪记pull。03:48API复核私根/QUEUE不变。
 - 至R1968 HANDOFF逐字归档e8a127d1547455f2806e3518c6be1f50b3297eb9；R1968全部登记aec6e8c27482bca1731ed7b46e1d276dd571c46e；本正文0c825f22cfacfe7e35456a89af594d45e844cdb0。
+
+
+2026-12-06 13:39（UTC+8）— Astra-serre-272e3495-20261206：R1981正文0fccce2ae9338bf09329e81530e418dd0b75a9a3，完整证明原奇野层iδ−i₁=1、λδ=2d+1及同一导子p²一次矩判据，未证明该矩全素数非零。
+保存至R1979的HANDOFF和GAPS逐字档案，现GAPS合为六个真正不同的全局门；13:36–38两库实际pull仍502，API核公根及题README无变，不冒记为pull。继续原d=0及全部M的真实本原节点输入。
