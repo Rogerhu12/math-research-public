@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "248: read the four original hand-release or stopped-history archives; continue the two actual H020 free-yaw histories only after their signed original timeout check; publish the measured M13 well/saddle comparison and solve the same two branches at a second positive thickness.",
+  "purpose": "249: receive the actual 30-degree neighboring-wall reactions and R56 pulls; recover three signed hand histories and their original stops; continue the actual H060 zero-amplitude iterate82 with its saved source gradient and BFGS inverse.",
   "jobs": [
     {
-      "name": "read-two-grips-at-45-and-90-and-two-original-thin-grip-stops",
-      "script": "read_H080_soft_sync_two_hand_releases_and_H020_free_actual_stops_4f20805d.py",
+      "name": "read-three-original-223-234-grip-archives-and-real-stops",
+      "script": "read_three_223_234_grip_archives_with_their_actual_stops_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_soft_sync_two_hand_releases_and_H020_free_actual_stops_4f20805d.json",
+        "{task}/parameters/read_three_223_234_grip_archives_with_their_actual_stops_4f20805d.json",
         "--plan-sha256",
-        "664e3218b1468be9e108e8794f1669b11f61420d7cda26a70fb7136988f135ae",
+        "07bf7dd96dd0ce43d3452575c36dce3753ff922fda5e66c85e1fe8ceca07cd71",
         "--grid-dir",
         "{grid}",
         "--out",
@@ -17,13 +17,13 @@
       ]
     },
     {
-      "name": "contact-H020-fixed-free-from-signed-233-controls-to-first-return",
-      "script": "contact_H020_free_H080_fixed_sync_from_signed_sequential_material_fields_4f20805d.py",
+      "name": "contact-H040-soft-sync-from-original-223-fields-to-first-return",
+      "script": "contact_H040_soft_sync_from_own_223_held_source_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H020_fixed_free_27phase_own_first_return_4f20805d.json",
+        "{task}/parameters/contact_H040_soft_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
         "--registration-sha256",
-        "6ffcb8c01643dbd29eae7c0a5f1dd02bc2dd27c3715960172257483909cb8395",
+        "8d64281a2c1da5a129ab0836a302bea916b4b6e9fea2979b4d52ce6cebf4730f",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -39,19 +39,41 @@
         "--minutes",
         "270",
         "--resume",
-        "{task}/parameters/contact_H020_fixed_free_233_actual_first_return_4f20805d.json",
+        "{task}/parameters/contact_H040_soft_sync_223_actual_held_archive_to_first_return_4f20805d.json",
         "--resume-sha256",
-        "561a5abd0c5161cdb34080be8eb9c8a85fd2fa4db5503d0cd8d8a9a955d5e6fb"
+        "0c5e5445f80d8cbcf0df0b605cabae878affa4b4bdb024ab09c779e4780e815c"
       ]
     },
     {
-      "name": "contact-H020-soft-free-from-signed-233-controls-to-first-return",
+      "name": "contact-H060-soft-free-from-original-223-fields-to-first-return",
+      "script": "contact_four_actual_223_archives_to_first_return_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_soft_free_223_actual_held_archive_to_first_return_4f20805d.json",
+        "--plan-sha256",
+        "e80c2d3ccc207767288a7db016480663b7a904a877a6f7ba07caa0bf47bc02e3",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "-1",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "contact-H080-fixed-sync-from-signed-234-fields-to-first-return",
       "script": "contact_H020_free_H080_fixed_sync_from_signed_sequential_material_fields_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H020_compliant_free_27phase_own_first_return_4f20805d.json",
+        "{task}/parameters/contact_H080_fixed_sync_27phase_own_first_return_4f20805d.json",
         "--registration-sha256",
-        "b94aa9dbfc41fe23748b7e8a32bfa814f627a81dbb6d101bff2e04d9cc648d51",
+        "667f3182d7040f37fd9d30531ec90f7f6ea4687f4d143278c320c1382c2e8f23",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -67,14 +89,14 @@
         "--minutes",
         "270",
         "--resume",
-        "{task}/parameters/contact_H020_soft_free_233_signed_actual_first_return_4f20805d.json",
+        "{task}/parameters/contact_H080_fixed_sync_from_its_two_original_234_material_archives_4f20805d.json",
         "--resume-sha256",
-        "a7f5322618fc4cf53bde98072c841c03d806e66f0221b91d0a622e427fc6b065"
+        "fcdac4089dfb9cc91c22caddcfb4235450dfd36fb7fb8004ad423a1dbc061d56"
       ]
     },
     {
-      "name": "a90-M13-second-positive-wall-from-actual-minimum-and-saddle",
-      "script": "fold_a90_M13_second_thickness_from_two_measured_roots_4f20805d.py",
+      "name": "H060-common-zero-from-actual-iteration82-signed-source-and-BFGS",
+      "script": "amplitude_H060_zero_82_direct_signed_resume_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -82,12 +104,20 @@
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a90_M13_second_thickness_from_two_measured_roots_4f20805d.json",
-        "--request-sha",
-        "6df52ade0d78d1f7c4d2b932e4769fc1600077afa11301832385dad0d213d45d",
+        "--plan",
+        "parameters/H060_common_zero_field_fixed_CS_joint_24_material_directions_4f20805d.json",
+        "--plan-sha",
+        "0771b673d4d82871a5b752da52efc5a13fd0074619dd6f20d1467226711c2a1b",
         "--minutes",
-        "265"
+        "268",
+        "--max-steps",
+        "80",
+        "--resume",
+        "47600992866/1/H060-common-zero-joined-field-from-iteration-two-and-saved-real-inverse/15970508466/cfb144b704c99fc2dddc4b8d7070abe99d72798acceb164363c7f9ae9aa24ef5",
+        "--recovery-plan",
+        "parameters/H060_common_zero_actual82_signed_archive_resume_4f20805d.json",
+        "--recovery-sha256",
+        "6a6891d74c613a347b0283682bd46488a39756892090c257a3f60ef6e99016f5"
       ]
     }
   ]

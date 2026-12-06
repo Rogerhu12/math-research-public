@@ -1,0 +1,47 @@
+{
+  "schema": "q151.signed.original.archive.resume.v1",
+  "source_readback": {
+    "path": "results/runs/47615756103/extension-1-read-H060-common-zero-and-a30-K81-two-actual-neighbor-walls/output/H060_zero/H060_common_zero_original_measured_state_and_source_progress.json",
+    "ref": "cc72dee2057b2845df6b0698b5e47f563696c5a2",
+    "bytes": 22161,
+    "sha256": "62c83229235f9ca53308a5582e796eeb791b811f25ef50c328e80fc3475f3eb9"
+  },
+  "producer": {
+    "run_id": 47600992866,
+    "source_commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca",
+    "archive_id": 15970508466,
+    "archive_name": "q151-extension-47600992866-1-H060-common-zero-joined-field-from-iteration-two-and-saved-real-inverse",
+    "archive_bytes": 284506456,
+    "archive_sha256": "cfb144b704c99fc2dddc4b8d7070abe99d72798acceb164363c7f9ae9aa24ef5"
+  },
+  "producer_job_id": 145931187475,
+  "physical_parameter": [
+    "parameters/H060_common_zero_field_fixed_CS_joint_24_material_directions_4f20805d.json",
+    "0771b673d4d82871a5b752da52efc5a13fd0074619dd6f20d1467226711c2a1b"
+  ],
+  "original_entry": [
+    "scripts/amplitude_H060_zero_from_its_saved_joint_iterate_with_mapped_samples_4f20805d.py",
+    "e489d277d04433b5c840fa5d86b52a87e5faf05768159a11da53eeba15d68e4c"
+  ],
+  "original_engine": [
+    "scripts/amplitude_H060_common_zero_field_fixed_CS_joint_24_material_directions_4f20805d.py",
+    "71e021063efd534d1280b177056bb311b6d3da81e7e397fe50282c26e9547c0b"
+  ],
+  "original_curve": [
+    "scripts/amplitude_H060_fixed30_full_curve_material_corrections_4f20805d.py",
+    "51ca5bcb4ced2f18a02f3c2c19a2cb08bd42da88cfadb7b445af147eae365c14"
+  ],
+  "archive_transport": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "expected_iteration": 82,
+  "expected_x": "043a8c10267b81753dcd7b6d96637a6fe39865673ea10bca0811ff6771dc297f",
+  "expected_node": "eb220f331e503e133a9f5cb368dfa191d471dbb06a23a0a42181c8e9ca9a2954",
+  "expected_curve_contract": "e4c1bed7a609e8692da1eb8cc24e0428edd2744a9d9a41da4f41eb061a0a07d2",
+  "restore_prefixes": [
+    "embedded_sources/",
+    "fields/"
+  ],
+  "reason": "The original #238 archive is complete and SHA-bound, but its post-upload run.json was not published. Recover the original archive bytes directly without inventing that missing document; keep the original nonlinear solver, cached gradient, BFGS inverse, physical identities and acceptance thresholds."
+}

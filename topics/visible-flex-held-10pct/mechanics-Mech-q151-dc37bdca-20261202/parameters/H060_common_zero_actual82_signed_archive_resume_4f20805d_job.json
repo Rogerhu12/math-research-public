@@ -1,0 +1,26 @@
+{
+  "name": "H060-common-zero-from-actual-iteration82-signed-source-and-BFGS",
+  "script": "amplitude_H060_zero_82_direct_signed_resume_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H060_common_zero_field_fixed_CS_joint_24_material_directions_4f20805d.json",
+    "--plan-sha",
+    "0771b673d4d82871a5b752da52efc5a13fd0074619dd6f20d1467226711c2a1b",
+    "--minutes",
+    "268",
+    "--max-steps",
+    "80",
+    "--resume",
+    "47600992866/1/H060-common-zero-joined-field-from-iteration-two-and-saved-real-inverse/15970508466/cfb144b704c99fc2dddc4b8d7070abe99d72798acceb164363c7f9ae9aa24ef5",
+    "--recovery-plan",
+    "parameters/H060_common_zero_actual82_signed_archive_resume_4f20805d.json",
+    "--recovery-sha256",
+    "6a6891d74c613a347b0283682bd46488a39756892090c257a3f60ef6e99016f5"
+  ]
+}

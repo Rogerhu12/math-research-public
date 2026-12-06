@@ -1,0 +1,22 @@
+{
+  "name": "contact-H060-soft-free-from-original-223-fields-to-first-return",
+  "script": "contact_four_actual_223_archives_to_first_return_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_soft_free_223_actual_held_archive_to_first_return_4f20805d.json",
+    "--plan-sha256",
+    "e80c2d3ccc207767288a7db016480663b7a904a877a6f7ba07caa0bf47bc02e3",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "-1",
+    "--minutes",
+    "270"
+  ]
+}
