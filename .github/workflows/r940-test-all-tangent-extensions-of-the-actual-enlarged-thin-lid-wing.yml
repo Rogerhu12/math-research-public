@@ -1,0 +1,31 @@
+name: Test the two genuine endpoint tangent planes over the whole shifted Enneper wing
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-test-all-tangent-extensions-of-the-actual-enlarged-thin-lid-wing.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  hard-domain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the single new hard-geometry and pair certificate
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/0c0aae5ff04ddec952337bba58ae1bf86d5964f4/topics/visible-flex-new-mechanism/scripts/r940_certify_a_nonround_material_bay_of_the_enneper_disk_whose_actual_terminal_diameter_exceeds_the_complete_initial_size_budget.py" -o bay.py
+          test "$(git hash-object bay.py)" = "42ca3034764a6c7c0092f28ff73ac1625d97424a"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/4963bc182d23abe729234e29cce336742bf92cb3/topics/visible-flex-new-mechanism/scripts/r940_test_all_terminal_tangent_extensions_of_the_shifted_wing_by_a_convex_distance_dual_and_one_actual_intrinsic_comparison_path.py" -o second.py
+          test "$(git hash-object second.py)" = "1c6718f4da6773989c571566e449473270754ac5"
+          python -m pip install --disable-pip-version-check python-flint
+      - name: Certify the entire new bay and all old-new and new-new ordered conditions
+        run: python -u second.py result
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-two-tangent-dual-for-the-shifted-enlarged-enneper-wing
+          path: result
+          retention-days: 45
