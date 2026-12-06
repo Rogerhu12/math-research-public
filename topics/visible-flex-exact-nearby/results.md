@@ -340,15 +340,23 @@
 
 - [R507. 在精确 Gauss 均值水平集上的真实相位列](results/R507-a-signed-phase-column-on-the-exact-annular-gauss-mean-level.md)：南正域列严格保整个负带、两根与每个同c的完整光足；新8192连续格证明−G′>.473974，释放同一metric球的预算。两真实弱投影由R511完成，真实同点旋数见R513；完整Gauss/相位边框仍须闭合。
 
-- [R508. 真两根间临界迹 Cauchy 图与全双端散射](results/R508-the-full-middle-scattering-on-critical-traces-and-both-polar-reflection-errors.md)：中央critical Cauchy同构及完整双port幺正；真实全帽反射含低出入，在同C1+KΔ补偿及规定T下全J≥8192南/北高高块≤1.417/4.651 J^-4/3。实际δ四头与两高频窗已付，全部角谱和共轭保留；完整中央有限部、稀疏共振和闭回返gap仍待。
+- [R508. 真两根间临界迹 Cauchy 图与全双端散射](results/R508-the-full-middle-scattering-on-critical-traces-and-both-polar-reflection-errors.md)：中央critical同构和完整双port幺正；真帽保C1+KΔ且包含全部中间低阶回传，原Sturm半权J65536南/北<.108099/.188695。真实有限频率δ已付；首相位由R515、真标签由R516支付，同一阻抗下完整余项和全逆仍待。
 
-- [R509. 真实锁定回返上的有效解析奇标签](results/R509-effective-analytic-odd-labels-on-the-physically-locked-threefold-return.md)：在同一真实rotation、complex clock、全复缺陷条件下，全部小分母用定向有限头加真无限尾与Rüssmann估计；新实/复分离门示范r=.0006,E≤6e−9或r=.0012,E≤2.5e−8可收敛。真实旋数已R513支付，实际全复标签门仍待。
+- [R509. 真实锁定回返上的有效解析奇标签](results/R509-effective-analytic-odd-labels-on-the-physically-locked-threefold-return.md)：全小分母/实复分离KAM定价；同一真实旋数由R513、完整真复脚门与实际双端标签由R516落实，不再将通过的标签列为缺口。
 
 - [R510. 自伴 Newton 方向的真实环域弱余项](results/R510-a-material-weak-remainder-for-the-annular-self-adjoint-newton-step.md)：同一material H¹dual、weighted C²方向ε，fixed/joint radial二次费43.743/777.747，旧F费91.273/248.956，δκ费556.546，真实新权重重置明确；弱积分只移一次角导，不出现Fθ或h三阶。两帽DN、phase与映到该jet范数的全逆仍另付。
 
 
 - [R511. 完整非线性弱方程的两个投影在同一实际参数同时为零](results/R511-two-projections-of-the-complete-nonlinear-weak-equation-vanish-at-the-same-physical-collar-parameter.md)：真实全body和两帽对Cartan轴及Wν^1.5两行，存在唯一实际ν(c),κ(c)连续图覆盖|c|≤1e−7，负带与光足严格保留；只是两个投影，余下无限方程和phase仍须解。
 
-- [R512. 两个有限角材料边框在所有径向模式上真可逆](results/R512-two-finite-angular-material-borders-have-genuine-inverses-on-every-radial-mode.md)：m3/7含真双帽、全连续径向、center/anchor及η/KW边框，两对实际Ritz圈排除所有低缺陷；H1全逆<4678.08/3086.18。新sharp源后实际H1修正<6.141e−8/5.206e−8；全部更高角频、phase边框及所需强jet仍另付。
+- [R512. 两个有限角材料边框在所有径向模式上真可逆](results/R512-two-finite-angular-material-borders-have-genuine-inverses-on-every-radial-mode.md)：原点m3/7全连续径向、两真raw帽及η/KW/gauge，真H1全逆<4678.08/3086.18。特定真Newton H1<5.833365e−9/3.889043e−9；C²试场六jet小不等于真解强jet，全部更高角频及phase仍另付。
 
-- [R513. 同一参数处的真实无理旋数和两个完整弱投影](results/R513-the-physical-irrational-rotation-and-two-complete-weak-projections-at-one-parameter.md)：全物理脚严格锁α1693，独立整实核和真实参数导收至|c*|<2.394898673e−8；同一点R511两真弱行同时零。两个真实open-gripped帽可保该旋数与两行，但新增全部body/通量源仍待完整纠正。真实analytic labels、无限PDE和闭族未完成。
+- [R513. 同一参数处的真实无理旋数和两个完整弱投影](results/R513-the-physical-irrational-rotation-and-two-complete-weak-projections-at-one-parameter.md)：全物理脚严格锁α1693，R516继收|c*|<8.959390e−11，同点两真弱行同时零。两个真实open-gripped帽可保旋数和这两行；其余body/通量源、无限PDE和同一闭族仍须解。
+
+- [R514. 物理锁定点上的两个全径向边框](results/R514-two-complete-radial-borders-at-the-physically-locked-point.md)：真实(c*,ν*,κ*)处完整体算子、raw双帽、η/KW和gauge统一转移，R516窄窗后m3/m7全H1逆<4690.594/3091.622。完整低块消去含所有高低双向和真实forcing；更高中频与phase继续。
+
+- [R515. 真三重回返的有符号首相位](results/R515-the-signed-first-phase-on-the-locked-threefold-physical-return.md)：整个物理有限部和同锁c参数转移严格有向计算，两个真实Ai反射选择正半转；全整数主对角弦有严格一损导数下界。整带双转参考和真换角主阻抗均另有显式费；非恒首相位、完整余及回传不能由平均代替。
+
+- [R516. 实际物理锁定点的双端解析角与微分](results/R516-two-analytic-angular-labels-and-the-differential-at-the-actual-physical-lock.md)：3673父/4685闭cell真实复脚，|c*|<8.959390e−11；真H_N∘f_±=H_S±πα和共同解析带>.00250257117，实际材料/曲率label及逆前三阶全付。真射击微分有不变测度公式；完整Jacobi边框仍需接入。
+
+- [R517. 同物理锁点的冻结整profile与精确环域算子](results/R517-one-frozen-auxiliary-profile-gives-the-exact-annular-operator-at-the-physical-phase-root.md)：冻结本点整KW profile保基点值/两投影/κ列，使环域全角Jac恰自伴；完整球每个闭零依严格配对>2.11865仍κ=0。窄锁窗m3/m7全径逆<4690.576/3091.614；raw帽和标量边框保其实际约定。尚无完整非线性零。
