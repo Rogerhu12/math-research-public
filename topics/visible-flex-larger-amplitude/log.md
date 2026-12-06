@@ -373,3 +373,8 @@ Actual push runs47587724620/47587724673 reproduced the cached-pulse20524B, pulse
 ## 2026-12-06 · R1355: one actual polar disk and its outward cone
 
 [R1355](results/R1355-regular-polar-cap-with-a-common-developable-cone.md) joins the public a3fb regular pole, all 727 annular cells and a common-circle developable cone through all six spatial jets. The complete material disk through R+1 is embedded and has continuous relative Gram≤5.71925449688e−7; after R+1/8192 it is exactly isometric. Full angular ruling J>.476059 for every outward radius and pure cone curvature<.366573. The true initial frame and finite turn errors are included. Source and a push workflow reproduce the local proof from public artifact15959756718. Actual compact shoulder closure, full-body curvature/reach and macro material motion are still required.
+
+
+## 2026-12-06 · Public source reconstruction of an independent 61e shoulder
+
+Published the exact 93-coefficient fixed 61e radius, actual zero-start boundary solver, Cartesian reconstruction and whole-domain Gram/normal-tube checker. The workflow authenticates public 0280 physical and 3675 material parents, genuinely reproduces the opposite donor and solves the center and wide boundary problems. It checks the newly computed world under its own SHA; it does not relabel this independent solution as the old435b field or import the private GC iterate. Local full continuous results await the actual public run before its separate R1354 record. The original5a0b/da28 regeneration remains a different successful public input chain.
