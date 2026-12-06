@@ -1,0 +1,51 @@
+name: Fit material and true normal-inclusive initial velocities on the finite five-seam Enneper lobe
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-fit-the-two-complete-initial-velocity-problems-on-the-finite-five-seam-enneper-lobe.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  velocity:
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [material,space]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: stable-atlas-pack
+          run-id: 47641520435
+          github-token: ${{ github.token }}
+          path: .
+      - uses: actions/download-artifact@v4
+        with:
+          name: finite-radial-clock-seams-on-the-complete-thin-lid
+          run-id: 47641724375
+          github-token: ${{ github.token }}
+          path: native
+      - name: Restore the finite formula and the initial rate solver
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/7b16700b83988aa1fcc7c2faedec1f3e25921280/topics/visible-flex-new-mechanism/scripts/r940_sew_two_actual_transverse_surface_graphs_by_a_single_closed_form_radial_clock_and_their_original_six_cartesian_jets.py" -o clock.py
+          test "$(git hash-object clock.py)" = "5f322a23193ef47243f8a780b49644603edead5f"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/f8035b3b15090b46a8a404f2f61165cc54ea712b/topics/visible-flex-new-mechanism/scripts/r940_fit_the_actual_full_spatial_infinitesimal_bend_of_the_finite_closed_enneper_lobe_with_two_material_velocities_and_two_free_physical_patch_interiors.py" -o first.py
+          test "$(git hash-object first.py)" = "a8ba9e9e1065871c6d180853529f83d5f0456caf"
+          python -m pip install --disable-pip-version-check numpy scipy python-flint
+      - name: Compare actual infinitesimal Gram rays at all retained spatial junctions
+        run: python -u first.py core.json native results ${{ matrix.mode }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: finite-five-seam-initial-bending-${{ matrix.mode }}
+          path: results
+          retention-days: 45
