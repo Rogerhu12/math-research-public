@@ -1,0 +1,18 @@
+{
+  "name": "a30-K81-thin-upper-flank-from-original-second-G3-95-blocks",
+  "script": "fold_a30_K81_thin_upper_flank_from_measured_section022_G3_95_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a30_K81_thin_upper_flank_from_measured_section022_G3_95_4f20805d.json",
+    "--request-sha",
+    "4918dba6c116e2d63ac227bcd5567d7d56bf3241edf419c379a284ed1661269a",
+    "--minutes",
+    "265"
+  ]
+}

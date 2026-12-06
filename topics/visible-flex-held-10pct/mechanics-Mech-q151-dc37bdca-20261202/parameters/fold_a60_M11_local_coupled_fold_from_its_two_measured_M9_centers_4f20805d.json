@@ -1,0 +1,66 @@
+{
+  "degree": 60,
+  "physical_frame": [
+    60,
+    65,
+    3745,
+    3736,
+    4525,
+    4516,
+    0.028
+  ],
+  "old_h_mm": 0.002537558809979872,
+  "old_C_mm": 7.496610359322628,
+  "original_affine_chord": 0.16821778205495375,
+  "old_relation_sha256": "200e0732a514bd0a1dcfe6b382925a8f39ee3929c9460c0883a7192dbe7ef316",
+  "old_centers": {
+    "G3": {
+      "state": "3240c5ed73c2b9457a4de7da99155d6d0ec159e8207b030a85414f1adb88be91",
+      "x": "6bc810f1253a1e3dada30a4ef6e15994ec34d245ef95ec813759c6fe7f90800e",
+      "index": "5752f1da68bc0010c216d7381f62bd87b9dfe179a7a4a4475ff630dd1bd46284"
+    },
+    "G5": {
+      "state": "d48f2b1476e2042cea82a36f526da10182d2e96e632ce9a1066a17be70c7b3c8",
+      "x": "84844e6db32fb918a042b128d53c57db376604ef46119674addb8fa1c1b7e63f",
+      "index": "53d26e5bcdba10d35ce700b844a6f00abb50baf0b006451e387d970be14e0938"
+    }
+  },
+  "measured_M9": [
+    "results/source_receipts/a60_M9_first_two_source_fold_and_a30_M11_measured_connected_sections_4f20805d.json",
+    "4b8c36a4a82b3d3788b69889d427adf20cac2eba6ae7518a0a402c36a380b0e8"
+  ],
+  "M9_registration": [
+    "parameters/a60_M9_first_two_source_fold_and_a30_M11_measured_connected_sections_4f20805d.json",
+    "c5b6c67e583ad5633d98095d717819bc18e4f9ee20d888f1a5ed07dad3b9d9e8"
+  ],
+  "fold_archive": {
+    "run_id": 47571135896,
+    "job_id": 145834018409,
+    "source_commit": "bf3ae46435997eaf1b64cb89988b46279e819738",
+    "archive_id": 15966524030,
+    "archive_sha256": "930da522ee57c0239f63edd71580bdc9d746372a145e8028c68080cc3c9be051",
+    "archive_bytes": 2529091108,
+    "archive_name": "q151-extension-47571135896-1-a60-coupled-affine-fold-from-six-accepted-centers-and-G3-section7-block192",
+    "case": "a60-coupled-affine-fold-from-six-accepted-centers-and-G3-section7-block192"
+  },
+  "frame_registration": [
+    "parameters/fold_a60_M11_actual_connected_pair_at_the_measured_wall_4f20805d.json",
+    "65722e5572e8d71f98213e4c2d9bf10a35bc4bdf1fc148157a963ab7f4147d33"
+  ],
+  "operators": {
+    "scripts/fold_a60_M11_endpoint_work_with_measured_affine_frame_replay_4f20805d.py": "e9594b6fb1b48da2780a436801b7b4f1e4129c0ea764ed2887b868103079e1cc",
+    "scripts/fold_a90_M13_connected_pair_from_measured_added_work_4f20805d.py": "93ba19069bc488a978dc3ac21e1d81c92f25bee701d7ac8dc53d2dcd1e05fcef",
+    "scripts/fold_a90_M13_retained_source_at_an_embedded_M11_field_4f20805d.py": "87258af13f23eedcb0c0376c54862cc8e027b4145f8865a849a82a8068e4f2e1",
+    "scripts/fold_a90_M13_original_endpoint_and_middle_sources_4f20805d.py": "69e4b22b2f7b9e6c618850f956332a44495ba1c0b1b947d2614b6fea7d62d1ff",
+    "scripts/fold_K65_angular_deformed_border_4f20805d.py": "615afec2250a25612461b218d5375d51fc5d75b0ecbeaaed4af5542641e9d680",
+    "scripts/fold_a60_M11_actual_connected_pair_source_archives_4f20805d.py": "bf3411f0d166b1e21c11791c3bb6ff960db51187e3262d0ab292abd523bbb9e0",
+    "scripts/fold_a60_M11_connected_affine_material_section_4f20805d.py": "00ac3114ee4cef00ff878addc1645e2130baf9115261c882314ffea7eece55d5",
+    "scripts/fold_a60_M11_actual_connected_pair_at_the_measured_wall_4f20805d.py": "95a77c8bb2f236b0132cdb0fa04ec5e0c19fc46bb6cf7ebf12f760b0b276fb76",
+    "scripts/fold_original_K81_and_affine60_M9_centers_at_own_M11_control_4f20805d.py": "8f843018faf2c5514a682e007f565f273b7a7bd07c515be58cade70ad8c23933",
+    "scripts/fold_K81_and_affine60_measured_M11_frames_4f20805d.py": "fedc232b10af9aefd415dfbac64358e45fd5aa8a40178c8902cdb61cb768b73d",
+    "scripts/fold_K81_and_affine60_coupled_M11_centers_from_actual_M9_fields_4f20805d.py": "f7cbd15d5851be5496084e2a80e15c6378b273f46a3407bc523fb869d26c0c29",
+    "scripts/fold_a90_connected_pair_actual_center_4f20805d.py": "8de2c293f4703475dda7f252a8987bc07794e4f79477a9bd1a0a453f7b5e9dc2",
+    "scripts/fold_a90_M13_actual_well_and_saddle_virtual_work_4f20805d.py": "6b4e37cffeb2864a1700c939ea818d789f8bd0d18b96b1cdb72e3efa22ec5994",
+    "scripts/read_a90_M11_actual_thinner_neighbor_wall_and_conditional_flanks_4f20805d.py": "27f8ab2c9d7c081e4caae14c3575c630172dc5feab16a360e7dd1788514986d8"
+  }
+}
