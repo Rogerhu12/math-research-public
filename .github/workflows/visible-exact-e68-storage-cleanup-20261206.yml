@@ -1,0 +1,66 @@
+name: Visible exact archived payload cleanup e68
+on:
+  push:
+    paths:
+      - '.github/workflows/visible-exact-e68-storage-cleanup-20261206.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: visible-exact-e68-storage-cleanup-20261206
+  cancel-in-progress: false
+jobs:
+  scalar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Partial clone and read the current rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c protocol.version=2 fetch --filter=blob:none --depth=1 origin main
+          git sparse-checkout init --cone
+          git sparse-checkout set topics/visible-flex-exact-nearby
+          git checkout -B main FETCH_HEAD
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          git rev-parse HEAD
+          node --version
+          du -sb topics/visible-flex-exact-nearby
+      - name: Remove only enumerated archived payloads and publish provenance
+        shell: bash
+        run: |
+          set -euo pipefail
+          notes="topics/visible-flex-exact-nearby/notes"
+          sync="$notes/2026-12-06-e68bc6c3-storage-cleanup-sync.json"
+          task_header="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          check_rules() {
+            current_root=$(git rev-parse HEAD:README.md)
+            current_topic=$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)
+            if [ "$current_root" != b9484a599d60e395cafa7258690df32bca330fc2 ] || [ "$current_topic" != 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 ]; then
+              git diff b9484a599d60e395cafa7258690df32bca330fc2 "$current_root" || true
+              git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "$current_topic" || true
+              return 78
+            fi
+          }
+          git pull --rebase origin main
+          check_rules
+          node "$notes/2026-12-06-e68bc6c3-archive-historical-payloads.mjs"
+          git add "$notes/2026-12-06-e68bc6c3-archived-payload-deletions.json"
+          git commit -m "Remove archived numerical payloads with exact history recovery manifest"
+          until git -c "http.https://github.com/.extraheader=$task_header" push origin main; do
+            git pull --rebase origin main
+            check_rules
+            node -e 'const fs=require("fs"),cp=require("child_process"),p=process.argv[1],a=fs.existsSync(p)?JSON.parse(fs.readFileSync(p)):[];a.push({time:new Date().toISOString(),head:cp.execSync("git rev-parse HEAD",{encoding:"utf8"}).trim(),rootRule:cp.execSync("git rev-parse HEAD:README.md",{encoding:"utf8"}).trim(),topicRule:cp.execSync("git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md",{encoding:"utf8"}).trim(),run:process.env.GITHUB_RUN_ID});fs.writeFileSync(p,JSON.stringify(a,null,2)+"\n")' "$sync"
+            git add "$sync"
+            git commit -m "Record native rebase rule hashes during archived payload cleanup"
+            sleep 2
+          done
+          du -sb topics/visible-flex-exact-nearby
