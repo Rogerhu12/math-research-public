@@ -1,0 +1,194 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "repository": "Rogerhu12/math-research-public",
+  "project": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/",
+  "as_of_utc": "2026-12-06 04:53:07 UTC",
+  "last_published_storage": {
+    "commit": "db2515ed9d565ffaae0d13b48dc844b5fc56eddb",
+    "parent": "1e63db1396ba490c1f63d46486f47549bf141653",
+    "B": "8be32826c88de96c802c594bde0f7ba25e5b6406",
+    "root": "f63a6059a5bfdd7b9b52bf792b16b4974fdfea0a",
+    "previousB": "d0545d329ff79df7a6ade73c885f76a64e32f757",
+    "previous": 199960923,
+    "net": 2481986,
+    "bytes": 197478937,
+    "files": 14
+  },
+  "earlier_storage": {
+    "commit": "e28fdbb4a8c495009cd0ded8bd125e7c170d7067",
+    "root": "360f01a82d391d80fc0f6d6184e96f8e0c7509a3",
+    "B": "8bb81f15d882b750c95a1fa21046496b4f1d7d7b",
+    "parent": "1324ebb7455690ca348bc3fb9ad8f61a50f1a7a6",
+    "net": 117513,
+    "bytes": 199847706
+  },
+  "last_completed_rules": {
+    "cp": {
+      "c": "34c7ec5c66a47ff52517108f5a8d0bc636bc239a",
+      "tree": "e9b526480f8458c55d743a251242031d559d3a12",
+      "inputs": [
+        [
+          "results/source_receipts/rules_refresh_round53_original_4f20805d.json",
+          1548,
+          "72128cdaaa11e57f20ebc3354d546e9ff0dd8dfcfd78497923b8e1249b2da240"
+        ],
+        [
+          "results/source_receipts/rules_refresh_round53_artifact_4f20805d.json",
+          2413,
+          "a04c85e0bc01116635bb1e7dc08bc42f6333a0e00be35990e68e121cfaec0af8"
+        ]
+      ]
+    },
+    "info": {
+      "round": 53,
+      "run_id": 47601112973,
+      "run_number": 239,
+      "workflow_attempt": 2,
+      "workflow_head": "8c3bb56f5640536142b9b7def636ff35e03fa6af",
+      "case": "rules-refresh",
+      "previous_round": {
+        "source_commit": "e5d884007f55b4a5e73c51d263e8e9f6cd7f7a4e",
+        "artifact_path": "results/source_receipts/rules_refresh_round52_artifact_4f20805d.json",
+        "artifact_sha256": "ab0e3231f36c117edd34a3feb330bc24d3c2b55eebbb521e70f439663e4f8608",
+        "original_result_path": "results/source_receipts/rules_refresh_round52_original_4f20805d.json",
+        "original_result_sha256": "2f3b5aa1d887616b3368b5575fd08acce443484fac51f64b2d6019dd7033604f"
+      },
+      "completed_job_id": 145943194265,
+      "job": {
+        "name": "rules-refresh",
+        "started_utc": "2026-12-06T04:14:56Z",
+        "completed_utc": "2026-12-06T04:20:06Z",
+        "conclusion": "success"
+      },
+      "all_pulls_completed": true,
+      "completed_utc": {
+        "Rogerhu12/math-research-public": "2026-12-06T04:19:50.717461+00:00",
+        "Rogerhu12/math-research": "2026-12-06T04:19:54.126301+00:00"
+      },
+      "interval_since_previous_actual_pull_seconds": {
+        "Rogerhu12/math-research-public": 3217.738569,
+        "Rogerhu12/math-research": 3146.352218
+      },
+      "root_readmes_match_previous": true,
+      "public_topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+      "request": {
+        "mode": "single_job_rerun_on_independent_rules_anchor",
+        "requested_utc": "2026-12-06 03:54:00 UTC",
+        "operation": "POST /repos/Rogerhu12/math-research-public/actions/jobs/145931860798/rerun",
+        "previous_job_id": 145931860798,
+        "accepted": true
+      },
+      "artifact": {
+        "id": 15969083966,
+        "name": "q151-extension-47601112973-2-rules-refresh",
+        "bytes": 3208,
+        "sha256": "dd7107047f7f0407ea28fcb5fe5d19cc894fc224805d95eb77c74d894b122c40",
+        "member": "rules.json"
+      },
+      "verbatim_result": {
+        "path": "results/source_receipts/rules_refresh_round53_original_4f20805d.json",
+        "bytes": 1548,
+        "sha256": "72128cdaaa11e57f20ebc3354d546e9ff0dd8dfcfd78497923b8e1249b2da240",
+        "git_blob": "090ebdcd295fc3b6389763e01589cb7f01cd925b"
+      },
+      "mirrored_manifest": {
+        "path": "results/runs/47601112973/extension-2-rules-refresh/run.json",
+        "bytes": 1561,
+        "sha256": "81c6c1f22d3ec6dd84a4ebfd49ce08283708d046733fe5a77364063c9edb6f2e",
+        "blob": "6d2458cd6ebfa18e43bd758a5c2a19c43da204e7",
+        "source_commit": "a77b925e27d007ff3f56b539f7730a7231e480fa"
+      }
+    },
+    "target": "results/source_receipts/rules_refresh_round53_artifact_4f20805d.json"
+  },
+  "pending_rules": {
+    "round": 54,
+    "run": 47601112973,
+    "attempt": 3,
+    "job": 145953880560,
+    "requested_utc": "2026-12-06 04:35:00 UTC",
+    "previous_job": 145943194265,
+    "deadline_previous_public": "2026-12-06T05:19:50.717461Z"
+  },
+  "pending_link_read": {
+    "run": 47608989236,
+    "plan": 145954061553,
+    "payload": "output/checked_one_hop_history_payload_candidates.json",
+    "registered_cp": "e5a3c6e0d8cac6430d12ac85c9099b31f4d6b2d5",
+    "semantics": "Read actual outputs and original donor member identities, preserve latest reverse-link closure, apply single-hop locations when original retained entries still match."
+  },
+  "current_document_checkpoint": {
+    "c": "7b738f1c04eabd02c406433f78008560321109ed",
+    "tree": "cb7fd1b82b15a88d54266c68b5dc239cd5115447",
+    "inputs": [
+      [
+        "REPORT.md",
+        91934,
+        "08e164d46d39779d7f6b45d3cce71fc583251f81643b5a006c53d2f1f394ed3c"
+      ],
+      [
+        "notes/global_4f20805d/GAPS.md",
+        56179,
+        "a2e7ed93116c5e27760ab884a5c28d58bae090d706ba698bbde1f4dbe45c452a"
+      ]
+    ]
+  },
+  "prior_document_checkpoint": {
+    "cp": {
+      "c": "e894fd3839bf37b4422452907caa69b2a41271a3",
+      "tree": "c586a2b5d2c59ee38a809db7a2b8920960329b7a",
+      "inputs": [
+        [
+          "REPORT.md",
+          91612,
+          "a7bec2820480cdf1baa52c268f11d1495f29c0bfca7e7b560e866a49c5aa847e"
+        ],
+        [
+          "notes/global_4f20805d/GAPS.md",
+          55837,
+          "b7a08a886f6f02149d6b59c09390a7cb2ca85b5cf8950ee511c6dfd7868b0a31"
+        ],
+        [
+          "notes/held_and_free_shell_measurement_tables_4f20805d.md",
+          12727,
+          "3211ab29a6a4388c437307043f943f4253738199143e701cb04cb250c5d4a7e1"
+        ]
+      ]
+    },
+    "guards": {
+      "sec10": true,
+      "end": true,
+      "images": [
+        20,
+        true
+      ],
+      "seven": true,
+      "length": 91612,
+      "N": 12727,
+      "G": 55837
+    },
+    "note": "notes/held_and_free_shell_measurement_tables_4f20805d.md"
+  },
+  "requested_topic_note_update": "In the historical tables use the root checked 12753-byte document with SHA-256 31d12025c25c4606f957e1803d328ae9a877da3023a5f5309311198fe33454be.",
+  "transport_summary": {
+    "c": "f4d3097fae4e8e066291a7c1809de520ce368912",
+    "tree": "ba6c5ae39d3c25827a5d9e7eee7eb25ef1f099bf",
+    "inputs": [
+      [
+        "scripts/extension_output_mirror_4f20805d.py",
+        4408,
+        "021a1ea6ede3737640dbd0c76b8257875c2da9740135d965164d56a2868233ac"
+      ]
+    ]
+  },
+  "helpers": {
+    "getFn": "async(path)=>{const a=await tools.mcp__codex_apps__github_fetch({url:'https://api.github.com/repos/'+load('r')+path});if(a.isError)throw Error(a.content[0].text.slice(0,400));const d=a.structuredContent||JSON.parse(a.content[0].text);return typeof d.content==='string'?JSON.parse(d.content):d}",
+    "filefn": "async(p,ref)=>{const r=await tools.mcp__codex_apps__github_fetch_file({repository_full_name:load('r'),path:load('b')+p,ref});if(r.isError)throw Error(r.content[0].text.slice(0,300));return r.structuredContent||JSON.parse(r.content[0].text)}",
+    "H": "()=>{const sha=function sha256Utf8(input){\n const s=unescape(encodeURIComponent(input)),w=[],H=[],K=[];let prime=2;\n const frac=x=>(x-Math.floor(x))*4294967296|0;\n while(K.length<64){let ok=true;for(let d=2;d*d<=prime;d++)if(prime%d===0){ok=false;break;}if(ok){if(H.length<8)H.push(frac(Math.sqrt(prime)));K.push(frac(Math.cbrt(prime)));}prime++;}\n for(let i=0;i<s.length;i++)w[i>>2]=(w[i>>2]||0)|(s.charCodeAt(i)<<(24-8*(i%4)));\n w[s.length>>2]=(w[s.length>>2]||0)|(0x80<<(24-8*(s.length%4)));\n const n=((s.length+9+63)>>6)*16;while(w.length<n)w.push(0);w[n-2]=Math.floor(s.length/536870912);w[n-1]=(s.length*8)|0;\n const ro=(x,n)=>(x>>>n)|(x<<(32-n));\n for(let off=0;off<n;off+=16){const W=w.slice(off,off+16);for(let i=16;i<64;i++){const x=W[i-15],y=W[i-2];W[i]=((ro(y,17)^ro(y,19)^(y>>>10))+W[i-7]+(ro(x,7)^ro(x,18)^(x>>>3))+W[i-16])|0;}\n let[a,b,c,d,e,f,g,h]=H;for(let i=0;i<64;i++){const t1=(h+(ro(e,6)^ro(e,11)^ro(e,25))+((e&f)^(~e&g))+K[i]+W[i])|0,t2=((ro(a,2)^ro(a,13)^ro(a,22))+((a&b)^(a&c)^(b&c)))|0;h=g;g=f;f=e;e=(d+t1)|0;d=c;c=b;b=a;a=(t1+t2)|0;}\n const v=[a,b,c,d,e,f,g,h];for(let i=0;i<8;i++)H[i]=(H[i]+v[i])|0;\n }return H.map(x=>(x>>>0).toString(16).padStart(8,\"0\")).join(\"\");\n},sha1=function sha1Utf8(input){\n const s=unescape(encodeURIComponent(input)),w=[],H=[0x67452301,0xefcdab89,0x98badcfe,0x10325476,0xc3d2e1f0],rot=(x,n)=>(x<<n)|(x>>>(32-n));\n for(let i=0;i<s.length;i++)w[i>>2]=(w[i>>2]||0)|(s.charCodeAt(i)<<(24-8*(i%4)));\n w[s.length>>2]=(w[s.length>>2]||0)|(0x80<<(24-8*(s.length%4)));const n=((s.length+72)>>6)*16;while(w.length<n)w.push(0);w[n-2]=Math.floor(s.length/536870912);w[n-1]=(s.length*8)|0;\n for(let p=0;p<n;p+=16){const W=w.slice(p,p+16);for(let t=16;t<80;t++)W[t]=rot(W[t-3]^W[t-8]^W[t-14]^W[t-16],1);let[a,b,c,d,e]=H;for(let t=0;t<80;t++){const f=t<20?(b&c)|(~b&d):t<40?b^c^d:t<60?(b&c)|(b&d)|(c&d):b^c^d;const k=t<20?0x5a827999:t<40?0x6ed9eba1:t<60?0x8f1bbcdc:0xca62c1d6;const tmp=(rot(a,5)+f+e+k+W[t])|0;e=d;d=c;c=rot(b,30);b=a;a=tmp;}for(let i=0,v=[a,b,c,d,e];i<5;i++)H[i]=(H[i]+v[i])|0;}return H.map(x=>(x>>>0).toString(16).padStart(8,\"0\")).join(\"\");\n},bytes=s=>unescape(encodeURIComponent(s)).length,git=s=>sha1('blob '+bytes(s)+'\\0'+s);return {sha,sha1,git,bytes}}",
+    "treeFn": "async function(sha){let x=load('tree:'+sha);if(x)return x;const g=eval('('+load('getFn')+')');x=(await g('/git/trees/'+sha)).tree;store('tree:'+sha,x);return x}",
+    "subtreeFn": "async function(root,path){let sha=root;const tree=eval('('+load('treeFn')+')');for(const p of path.split('/').filter(Boolean)){const item=(await tree(sha)).find(v=>v.path===p);if(!item)return null;sha=item.sha;}return sha}",
+    "Bdelta3": "async function delta(start,end){const raw=eval('('+load('getFn')+')'); let active=0;const queue=[];const limit=async(fun)=>{if(active>=3)await new Promise(y=>queue.push(y));active++;try{return await fun()}finally{active--;queue.shift()?.()}};const g=(p)=>limit(()=>raw(p));const tree=async(s)=>{const old=load('tree:'+s);if(old)return old;const t=(await g('/git/trees/'+s)).tree;store('tree:'+s,t);return t};let rows=[];\n const enumerate=async(t,prefix,sign)=>{let z=load('rtd:'+t);if(!z){const j=await g('/git/trees/'+t+'?recursive=1');if(j.truncated)throw Error('truncated new change');z=j.tree.filter(v=>v.type==='blob');store('rtd:'+t,z);}return z.map(x=>({path:prefix+'/'+x.path,pre:sign<0?x:null,post:sign>0?x:null}));};\n const walk=async(a,b,prefix)=>{if(a===b)return [];if(!a)return enumerate(b,prefix,1);if(!b)return enumerate(a,prefix,-1);\n const [aa,bb]=await Promise.all([tree(a),tree(b)]),om=new Map(aa.map(v=>[v.path,v])),nm=new Map(bb.map(v=>[v.path,v]));const sub=[];\n for(const key of new Set([...om.keys(),...nm.keys()])){const x=om.get(key),y=nm.get(key),p=prefix?prefix+'/'+key:key;\n if(x?.sha===y?.sha&&x?.mode===y?.mode)continue;\n if(x?.type==='tree'&&y?.type==='tree'){sub.push(walk(x.sha,y.sha,p));continue;}\n if(x?.type==='tree')sub.push(enumerate(x.sha,p,-1));if(y?.type==='tree')sub.push(enumerate(y.sha,p,1));\n if((x&&x.type!=='tree')||(y&&y.type!=='tree'))sub.push([{path:p,pre:x?.type==='blob'?x:null,post:y?.type==='blob'?y:null}]);}return (await Promise.all(sub)).flat();};\n return await walk(start,end,'');\n}",
+    "checkpointFn": "async(ref,files,branch,message)=>{const r=load('r'),b=load('b'),get=eval('('+load('getFn')+')'),h=eval('('+load('H')+')')(),ok=a=>{if(a.isError)throw Error(a.content[0].text.slice(0,500));return a.structuredContent||JSON.parse(a.content[0].text)},parent=await get('/git/commits/'+ref),entries=[];for(const [path,content]of Object.entries(files)){if(h.bytes(content)>=100000)throw Error(path+' exceeds text limit');const obj=ok(await tools.mcp__codex_apps__github_create_blob({repository_full_name:r,encoding:'utf-8',content}));if(obj.sha!==h.git(content))throw Error('Git blob mismatch at '+path);entries.push({path:b+path,mode:'100644',type:'blob',sha:obj.sha})}const t=ok(await tools.mcp__codex_apps__github_create_tree({repository_full_name:r,base_tree_sha:parent.tree.sha,tree_elements:entries})),c=ok(await tools.mcp__codex_apps__github_create_commit({repository_full_name:r,parent_sha:ref,tree_sha:t.sha,message}));ok(await tools.mcp__codex_apps__github_create_branch({repository_full_name:r,branch_name:'checkpoint/mech-q151-4f20805d-'+branch,sha:c.sha}));return {c:c.sha,tree:t.sha,inputs:Object.entries(files).map(([k,v])=>[k,h.bytes(v),h.sha(v)])}}",
+    "receiveRulesStream": "async function receiveRulesStream(round,run,attempt,previousRef,parentPath,request,extra={}) {\nconst g=eval('('+load('getFn')+')'),read=eval('('+load('filefn')+')'),h=eval('('+load('H')+')')(),r=load('r'),path='results/runs/'+run+'/extension-'+attempt+'-rules-refresh/',base='results/source_receipts/rules_refresh_round'+round+'_',name='q151-extension-'+run+'-'+attempt+'-rules-refresh';\nconst tasks=[read(parentPath,previousRef),g('/actions/runs/'+run+'/attempts/'+attempt+'/jobs'),g('/actions/runs/'+run+'/artifacts?name='+name),g('/commits?path='+encodeURIComponent(load('b')+path+'output/rules.json')+'&per_page=1')];\nconst got=await Promise.allSettled(tasks);for(const x of got)if(x.status==='rejected')throw x.reason;\nconst [prior,js,arts,listing]=got.map(x=>x.value),old=JSON.parse(prior.content),rules=js.jobs.find(z=>z.name==='rules-refresh'),art=arts.artifacts?.find(z=>z.name===name),ref=listing[0]?.sha;if(!art||art.expired||!ref||!rules||rules.conclusion!=='success')return {pending:true,job:rules&&[rules.id,rules.status,rules.conclusion],archive:art?.id,source:ref};\nconst [mf,rf,rw]=await Promise.all([read(path+'run.json',ref),read(path+'output/rules.json',ref),g('/actions/runs/'+run)]);const m=JSON.parse(mf.content),v=JSON.parse(rf.content),repos=v.repositories,expect=[r,'Rogerhu12/math-research'];if(m.attempt!==String(attempt)||!v.all_pulls_completed||rw.head_sha!==rules.head_sha||m.source_sha!==rules.head_sha||v.source_sha!==m.source_sha||m.job?.script!=='rules_pull_private_sparse_index_4f20805d.py'||m.job?.name!=='rules-refresh'||JSON.stringify(m.job?.args)!==JSON.stringify(['--work','{grid}/rules-checkout','--out','{out}/rules.json'])||m.script_sha256!=='b815923d1b64a96b2d15e56ee15005c1ae2629fed1610de4f973d5d34cbd52f0'||String(m.run_id)!==String(run)||repos.length!==2||expect.some(n=>repos.filter(x=>x.repository===n&&x.status==='actual_pull_completed').length!==1)||m.outputs['rules.json'].bytes!==h.bytes(rf.content)||m.outputs['rules.json'].sha256!==h.sha(rf.content)||!Number.isInteger(art.size_in_bytes)||!/^sha256:[0-9a-f]{64}$/.test(art.digest))throw Error('Changed rules or original provenance');\nconst us=s=>BigInt(Date.parse(s))*1000n+BigInt((s.match(/\\.(\\d+)/)?.[1]||'').padEnd(6,'0').slice(3,6)||0),all=Object.fromEntries(repos.map(row=>[row.repository,row.completed_utc]));const n=Object.fromEntries(repos.map(row=>[row.repository,Number(us(row.completed_utc)-us(old.completed_utc[row.repository]))/1e6]));if(Object.values(n).some(s=>s<=0))throw Error('Non-increasing real pull time');\nconst info={round,run_id:run,run_number:rw.run_number,workflow_attempt:attempt,workflow_head:m.source_sha,case:'rules-refresh',previous_round:{source_commit:previousRef,artifact_path:parentPath,artifact_sha256:h.sha(prior.content),original_result_path:old.verbatim_result.path,original_result_sha256:old.verbatim_result.sha256},completed_job_id:rules.id,job:{name:rules.name,started_utc:rules.started_at,completed_utc:rules.completed_at,conclusion:rules.conclusion},all_pulls_completed:true,completed_utc:all,interval_since_previous_actual_pull_seconds:n,root_readmes_match_previous:repos.every(z=>z.root_matches_last_read),public_topic_readme:repos.find(z=>z.repository===r).topic_readme_blob,request,artifact:{id:art.id,name:art.name,bytes:art.size_in_bytes,sha256:art.digest.slice(7),member:'rules.json'},verbatim_result:{path:base+'original_4f20805d.json',bytes:h.bytes(rf.content),sha256:h.sha(rf.content),git_blob:rf.sha},mirrored_manifest:{path:path+'run.json',bytes:h.bytes(mf.content),sha256:h.sha(mf.content),blob:mf.sha,source_commit:ref},...extra};\nconst target=base+'artifact_4f20805d.json';const cp=await eval('('+load('checkpointFn')+')')(ref,{[info.verbatim_result.path]:rf.content,[target]:JSON.stringify(info,null,2)+'\\n'},'real-two-repository-pulls-round-'+round,'Record both actual repository pulls at refresh '+round);return{cp,info,target};\n}"
+  }
+}
