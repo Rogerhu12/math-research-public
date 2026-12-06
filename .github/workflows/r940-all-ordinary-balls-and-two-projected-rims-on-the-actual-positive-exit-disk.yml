@@ -1,0 +1,32 @@
+name: R940 certify both complete positive-exit disks and their projected core rims
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-all-ordinary-balls-and-two-projected-rims-on-the-actual-positive-exit-disk.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  full-disk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Recover the two true components and the directed spatial and radial enclosures
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/1cc45d521427789af871bd9c0554bf66c3643408/topics/visible-flex-new-mechanism/scripts/r940_certify_all_ordinary_self_balls_material_phase_chords_and_both_true_star_shaped_core_rims_on_the_selected_positive_exit_disk.py' -o whole.py
+          test "$(git hash-object whole.py)" = e499432a9eb9af9ddada4ce74022acf019a278e4
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/0a8eb85a2efbb4db0deb180768525f824479c7fe/topics/visible-flex-new-mechanism/scripts/r940_certify_the_entire_two_physical_positive_rim_disks_against_their_static_lids_from_an_enclosed_radial_rotation_transport.py' -o cap.py
+          test "$(git hash-object cap.py)" = ac52db7fb5c285524107e919a120bff14a48ddc7
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/3bd5c4a12091b83892ea017dc84a0cf98e3d4e30/topics/visible-flex-new-mechanism/scripts/r940_enclose_the_first_positive_curvature_exit_and_both_actual_principal_meridians_of_the_seven_variable_mean_disks.py' -o radial.py
+          test "$(git hash-object radial.py)" = 68ca2b2bb6ca1da083009bdbbb6b317f50a696f0
+          python -m pip install --only-binary=:all: python-flint numpy
+          python -m py_compile cap.py radial.py whole.py
+      - name: Verify every distant interval and the first radial charts for the new core
+        run: |
+          python -u whole.py result
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: two-complete-positive-rim-self-tubes-and-projected-core-circles
+          path: result/
+          retention-days: 21
