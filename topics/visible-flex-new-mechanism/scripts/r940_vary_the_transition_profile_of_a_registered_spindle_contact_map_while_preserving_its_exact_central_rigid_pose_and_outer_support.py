@@ -25,6 +25,21 @@ class Profiled(contact.Plateau):
             raise ValueError('A modified radial cutoff is no longer a positive normalized transition')
         return G
 
+    def apply(self,W,amplitude):
+        if amplitude == 0:
+            return W
+        new=W.copy()
+        selected=np.flatnonzero(self.active(W[0]))
+        for start in range(0,len(selected),400):
+            ids=selected[start:start+400]
+            points,J,H=self.geometry(W[0,ids],amplitude)
+            new[0,ids]=points
+            for k in (1,2):
+                new[k,ids]=np.einsum('nij,nj->ni',J,W[k,ids])
+            for ix,iy,j in ((1,1,3),(1,2,4),(2,2,5)):
+                new[j,ids]=np.einsum('nij,nj->ni',J,W[j,ids])+np.einsum('nijk,nj,nk->ni',H,W[ix,ids],W[iy,ids])
+        return new
+
     def bound(self,coefficient):
         if self.kind=='rotation':return 1.
         D=(15/(8*(1-self.flat)))*(1+abs(self.b)+(6/7)*abs(self.c))
@@ -63,7 +78,7 @@ def modified(ops,keys,controls):
         group=[]
         for f,co in fields:
             b,c=controls[indices[j,f.kind]]
-            F=Profiled.original_geometry(f,b,c) if b or c else f
+            F=Profiled.original_geometry(f,b,c)
             if F.bound(co)<=.50:
                 raise ArithmeticError('A modified moving contact reverses a source line or ray')
             group.append((F,co))
