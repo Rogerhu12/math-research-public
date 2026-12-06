@@ -70,3 +70,16 @@ At \(\lambda=.02\) the two right/left midline stations \(u_{\rm mat}=\pi/2,3\pi/
 ## Reproducible physical fields
 
 The [arbitrary-parameter evaluator](../scripts/r940_evaluate_the_closed_plane_section_and_both_complete_rounded_caps_of_a_macroscopically_bending_euclidean_cylinder.py) exposes \(\texttt{curve}(u,\lambda)\), \(\texttt{cylinder}(y,u,\lambda)\), and \(\texttt{rounded}(u,\phi,\lambda,\texttt{side})\). The [directed high-precision checks](../scripts/r940_certify_the_diameter_tube_and_rigid_quotient_for_a_whole_closed_four_mark_annulus_and_its_rounded_fillings.py) evaluate the analytic bounds above. Run 47679845980, job 146178097635, completed successfully. Artifact 16001005159 contains nine physical fields, the rounded cap rims, the true marked clock and all directed scalar outputs. The 19,560,370-byte ZIP has SHA-256 06a07b8cdbf42a5f13d5fdf72441a162c8e870029cbd6a9806c211aed0c9d73d.
+
+## A common-metric cap with parallel plane coordinate circles
+
+There is a restriction for an arbitrary cap metric \(E\,du^2+2F\,du\,dv+G\,dv^2\) when its complete material circles lie in parallel planes. Suppose in an ambient orthonormal frame for each phase the immersion is \((C_t(u,v),h_t(v))\), where \(u\) runs around an embedded regular plane curve. At a fixed latitude write \(a=\sqrt E\), \(T=C_u/a\), take its continuous oriented plane normal \(n\), and set \(C_v=(F/a)T+w_t n\). Let \(\kappa_t\) be its signed planar curvature. The equations
+\[
+ w_t^2=G-F^2/E-h_t'(v)^2,\qquad
+ a\kappa_t w_t=\partial_u(F/a)-a_v
+\]
+follow from the metric and the \(u,v\) mixed derivatives. Assume the motion is continuous including the first spatial derivative. At this latitude \(c_t=h_t'(v)^2\) is constant through the connected family. Indeed, if it varied, take its values on an open interval strictly below a larger attained value. There \(G-F^2/E-c\) is uniformly positive on the whole circle, so \(w_t\) has a single nonzero sign around each loop. The turning theorem gives
+\[
+ \left|\int {\partial_u(F/a)-a_v\over\sqrt{G-F^2/E-c}}\,du\right|=2\pi .
+\]
+The integral is real analytic for all \(c<\min_u(G-F^2/E)\). Its square would be constant there by analytic continuation, but the integral tends to zero at \(c\to-\infty\). This proves the claim. Where \(w_t\ne0\) its sign is now continuous and fixed across phases, so the signed curvature is fixed there as well. At a latitude where \(w_t\) is nonzero everywhere the entire plane curve is congruent through the motion by its fixed arclength and curvature. This allows free regions with zero in-plane normal speed, as in the original cylinder, and it does not constrain a general cap whose coordinate circles leave the parallel-plane ansatz.
