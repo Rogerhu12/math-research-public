@@ -1,0 +1,63 @@
+{
+  "inputRun": 47657522008,
+  "prices": [
+    {
+      "tag": "0",
+      "physicalRealAngularWidth": 0,
+      "baseNegativeLower": 0.38861749999999745,
+      "fieldUpper": 0.03666012607029499,
+      "metricUpper": 0.00018548840960222343,
+      "newNegativeBttLower": 0.3517718855201005,
+      "bridgeTargetRadiusLower": 0.9987
+    },
+    {
+      "tag": ".025",
+      "baseNegativeLower": 0.34387125740740504,
+      "fieldUpper": 0.08013676433137848,
+      "metricUpper": 0.00018548840960222343,
+      "newNegativeBttLower": 0.263549004666425,
+      "bridgeTargetRadiusLower": 0.9987
+    },
+    {
+      "tag": ".035",
+      "baseNegativeLower": 0.3009148645185163,
+      "fieldUpper": 0.15840576261931885,
+      "metricUpper": 0.00018548840960222343,
+      "newNegativeBttLower": 0.14232361348959652,
+      "bridgeTargetRadiusLower": 0.9987
+    },
+    {
+      "tag": ".0375",
+      "baseNegativeLower": 0.2879384541666645,
+      "fieldUpper": 0.2105862708597727,
+      "metricUpper": 0.00018548840960222343,
+      "newNegativeBttLower": 0.07716669489729129,
+      "bridgeTargetRadiusLower": 0.9987
+    },
+    {
+      "tag": ".038",
+      "baseNegativeLower": 0.2852357811140719,
+      "fieldUpper": 0.22549504550002453,
+      "metricUpper": 0.00018548840960222343,
+      "newNegativeBttLower": 0.05955524720444699,
+      "bridgeTargetRadiusLower": 0.9987
+    }
+  ],
+  "physical": [
+    [
+      ".0135",
+      ".035",
+      true
+    ],
+    [
+      ".0145",
+      ".0375",
+      true
+    ],
+    [
+      ".0149",
+      ".038",
+      true
+    ]
+  ]
+}

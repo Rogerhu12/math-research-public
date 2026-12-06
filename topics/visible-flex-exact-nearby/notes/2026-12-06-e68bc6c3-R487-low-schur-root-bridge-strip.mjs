@@ -1,0 +1,7 @@
+import {pairedFieldPrimitives} from './2026-12-06-e68bc6c3-R487-low-schur-paired-balanced-fields.mjs';
+export function bridgePrice(a,b,tag='.0375'){
+ const {I,as,mul,div,sub,add,sq,ONE,one,two,ep,absTop,upper,cd}=pairedFieldPrimitives(),r=I('.045'),g=I(tag),rho=sub(r,g),warp=as(.43),bot=sub(one,sq(warp)),aa=div(mul(I(3),add(one,sq(warp))),bot),bb=div(mul(I(6),warp),bot),E=ep(g[1]),Ei=ep(-g[0]),ch=div(add(E,Ei),two),J=add(aa,mul(bb,ch)),Jy=mul(bb,ch),mw=I('.9987'),U=I('1.001');
+ const AW=add(as(a.price.whole.aW),as(b.price.whole.aW)),PW=add(as(a.price.whole.pW),as(b.price.whole.pW)),de=sub(as(b.states[2].eta),as(a.states[0].eta)),dl=as(b.states[2].lambda),dEta=[0n,absTop(de)],L=add(mul(I('1.235'),dEta),dl),uc=add(mul(I('13.261'),dEta),mul(I(5),dl)),scale=ep(2n*L[1]),s2=sub(scale,one);
+ const factor=add(div(J,mul(ep(ONE),rho)),Jy),field=div(add(mul(factor,AW),mul(U,PW)),mw),metric=add(mul(I('8.524'),s2),div(mul(scale,mul(uc,I('1.510'))),I('.9988'))),base=sub(I('.3886175'),mul(I('.144977826'),sq(div(g,r)))),bound=sub(base,add(field,metric)),lo=x=>Number(x)/2**128*(1-4e-15)-1e-15;
+ return {tag,physicalRealAngularWidth:tag==='0'?0:undefined,baseNegativeLower:lo(base[0]),fieldUpper:upper(field[1]),metricUpper:upper(metric[1]),newNegativeBttLower:lo(bound[0]),bridgeTargetRadiusLower:.9987};}
+export function physicalWidthFits(physical,mobius){const {I,as,ep,mul,sub,div,one}=pairedFieldPrimitives(),x=ep(I(physical)[1]),a=as(.43),rad=div(sub(x,a),sub(one,mul(a,x)));return rad[1]<ep(I(mobius)[0])[0];}
