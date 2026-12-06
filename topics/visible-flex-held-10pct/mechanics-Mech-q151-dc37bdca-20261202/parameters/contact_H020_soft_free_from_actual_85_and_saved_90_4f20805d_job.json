@@ -1,0 +1,28 @@
+{
+  "name": "contact-H020-soft-free-from-actual-85-and-saved-90-to-first-return",
+  "script": "contact_H020_two_free_yaw_from_measured_85_and_saved_90_trials_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H020_compliant_free_27phase_own_first_return_4f20805d.json",
+    "--registration-sha256",
+    "b94aa9dbfc41fe23748b7e8a32bfa814f627a81dbb6d101bff2e04d9cc648d51",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H020_soft_free_from_actual_85_and_saved_90_4f20805d.json",
+    "--resume-sha256",
+    "036662be0a5c22c8931585bf6fcc07fcc06de640597e545f55d68804301c299c"
+  ]
+}
