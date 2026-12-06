@@ -1,0 +1,22 @@
+{
+  "name": "contact-H040-soft-free270-twelve-local-displacements-at-three-strain-peaks",
+  "script": "contact_H040_soft_free270_three_measured_peaks_next_displacement_space_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_soft_free270_three_measured_peaks_next_displacement_space_4f20805d.json",
+    "--plan-sha256",
+    "8c410c2b3072f66864cb7dcce10c31c75b8f2c07987e66aa05558683cd8e91ad",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "12000",
+    "--minutes",
+    "270"
+  ]
+}
