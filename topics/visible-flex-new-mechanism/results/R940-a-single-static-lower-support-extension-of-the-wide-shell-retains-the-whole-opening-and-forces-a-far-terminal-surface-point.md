@@ -1,0 +1,42 @@
+# A static lower extension of the wide shell retains the opening and forces a far terminal surface point
+
+Use the same horizontal moving cap with center \((.32,0,3.04)\), axial tip length 3.55 and flat opening radius \(a<2.175\) as in the [two full hard pieces](R940-a-long-axisymmetric-insert-can-be-certified-on-its-whole-meridian-before-filling-the-remaining-rotational-metric-annulus.md). The fixed hard part is the convex outer roll of turn radius \(r_o=1.035\) around a centered upper flat circle of radius \(b\in[3.78,3.90]\), with its bottom disk. Complete the missing top by a disk temporarily. The upper opening remains centered on the original rotation axis in the construction below.
+
+## A smooth physical cap with an exposed lower spherical part
+
+Write \(K_o=K+r_s\overline B\), \(r_s=1.01\), using the actual inward parallel convex meridian of \(K_o\). The old roll has absolute meridian curvature \(\le1/r_o<1/r_s\), and its azimuthal curvature is smaller. Its planar faces have their actual inset faces in \(K\). Set \(P=(3.6,0,-2.6)\), \(0<\delta\le.005\), and choose a nonnegative \(C^\infty\) density of unit mass supported in \((0,1)\). On a unit direction \(n\) take
+\[
+ h_1(n)=r_s+\int_0^1\max\{h_K(n),P\cdot n+t\delta\}\,w(t)\,dt.
+\]
+The homogeneous extension is a convex support function. Each integrand is the support of \(\operatorname{conv}(K\cup \overline B(P,t\delta))\). Averaging the supports and adding \(r_s\overline B\) gives an actual convex body. On directions exposing the interior of the original rounded meridian, \(h_K\) is smooth enough for a \(C^2\) physical surface; the averaged maximum is a smooth function of its two arguments there. The added radius gives \(D^2_{S^2}h_1+h_1I\ge r_s I\). At the upper axial normal the old body remains literally unchanged in a neighborhood; at the lower axial normal the new sphere wins on an open set. Consequently the old top flat face and its \(C^2\) junction are preserved, and the lower face is replaced by a regular spherical part. Convexity gives the exterior normal-ball tests, and the representation as a convex body plus \(r_s\overline B\) gives an internal \(r_s\)-ball at every exposed boundary point. Removing the temporary upper disk leaves the full claimed hard outer surface and its ordered radius-one tests.
+
+Indeed the old eroded top face contains the disk of radius \(b\) at height \(-r_s\). With \(h=|n_{xy}|\), every upper direction obeys
+\(h_K-P\cdot n\ge(b-3.6)h+(2.6-r_s)n_z>\delta\).
+Both the open upper normal hemisphere and a full collar of its equator are preserved. For a changed direction write \(v=-n_z>0\). One must have \((b-3.6)\sqrt{1-v^2}\le(2.6-r_s)v+\delta\); for \(b\ge3.78\) this forces \(v>.1\). An old support point in such a direction has height
+\[
+ z_o\le-r_o(1+v),
+\]
+because its meridian traverses angle \(\gamma\) with \(\cos\gamma=-v\) and arc density \(ds/d\gamma\ge r_o\). A new support point is an average of these old points and points \(P+(r_s+t\delta)n\); this follows by differentiating the support average, or directly by the equality case in supporting halfspaces. Each altered point has \(z\le-1.1385\). The moving horizontal cap has \(z\ge3.04-a>.865\) on the entire phase and hence has distance greater than two from all these altered points. Its four ordered ball interactions with the unchanged pieces of the widened shell must still be paid for the chosen \(b\).
+
+## Size and a terminal point on the retained boundary
+
+The new body is contained in \(\operatorname{conv}(K_o\cup \overline B(P,r_s+\delta))\) and contains \(\overline B(P,r_s)\). Adding it to any original compact set \(U\) containing \(K_o\) increases the diameter to at most the largest of
+\[
+ \operatorname{diam} U,\quad 2(r_s+\delta),\quad \sup_{x\in U}|x-P|+r_s+\delta.
+\]
+This is the exact diameter of the indicated convex-hull upper enclosure. In particular it applies to a future initial bridge only if the bridge or a proven containing set is included in \(U\).
+
+The old outer roll, with both faces filled, is contained in the planar disk of radius \(b\) centered at height \(-r_o\), plus a ball of radius \(r_o[1+\pi/(1-.024)-\pi]<1.116\). Compare the true meridian \((b+r_o\int\cos\gamma\,ds,-r_o\int\sin\gamma\,ds)\) with the unit circular meridian \((b+r_o\sin\gamma,r_o(\cos\gamma-1))\). Their distance is bounded by \(r_o\int(1-\gamma')\,ds=r_o[\pi/(1-.024)-\pi]\); convexity includes the disks and the filled body. Thus its greatest distance to \(P\), plus \(r_s+\delta\), is less than \(9.80\) for \(b\le3.90\). For the initial inner cap this same sum is at most
+\[
+ \sqrt{3.28^2+(3.04+2.6+2.175)^2}+1.015<9.50
+\]
+by revolving about its actual horizontal axis. The old inner-to-outer and outer-to-outer diameter are still needed for the particular wider shell.
+
+The moving material tip at phase \(\pi\) is \(T=(-3.87,0,3.04)\). The boundary support in the direction \((P-T)/|P-T|\) lies on the retained lower part since its vertical component is negative. Its distance from \(T\) is at least \(|P-T|+r_s>10.36\). A completed motion with initial diameter at most ten then has unmarked endpoint Hausdorff distance greater than .18 after **every** rigid alignment. The witnesses are a genuine far part of the lower surface and the original terminal tip.
+
+The old marked lower bound also survives widening if \(b\le3.90\). In the directed \(b=3.65\) cap table the preserved outer witness uses meridian index 106 of 384, on the upper roll where \(n_z>0\). The retained inner witness is in the final nose beyond \(x=3.55-c_{\rm nose}\), with \(c_{\rm nose}<1.11\), \(0\le y\le1.11\). On shifting that exterior point radially outwards, its half chord difference is half of
+\[
+ \sqrt{(R+X)^2+(3.04+y-Z_o)^2}
+ -\sqrt{(R-X)^2+(3.04-y-Z_o)^2},\qquad X=.32+x .
+\]
+It increases because \(X(3.04-Z_o)>R y\) on this range (\(X>2.76,\ R<5.1,\ Z_o\le0\)). The inequality follows directly by differentiating with respect to \(R\), and also covers \(R<X\) where the second derivative term has the favorable sign. Thus the old strict lower bound \(3.12405\) holds at the same material ends. The lower extension modifies no part of either of these witnesses. None of these hard-cap statements assumes that an actual common-metric transition to the inner cap is available.
