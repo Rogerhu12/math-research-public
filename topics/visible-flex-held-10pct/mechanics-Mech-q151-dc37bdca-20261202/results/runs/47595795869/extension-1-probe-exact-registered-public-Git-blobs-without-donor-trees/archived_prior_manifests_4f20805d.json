@@ -1,0 +1,8 @@
+{
+  "source_commit": "176135e7dd7810b1daf2a86ca33eae9dbfb10903",
+  "retained_current_manifest": "results/runs/47595795869/extension-1-probe-exact-registered-public-Git-blobs-without-donor-trees/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2010,
+  "tracked_directory_before_bytes": 199722249,
+  "registry_sha256": "d014260fd0726e196429c8a3c6979bf7fcacf1ecba862787f12426872651030e"
+}

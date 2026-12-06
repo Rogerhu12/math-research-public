@@ -7339,6 +7339,14 @@
       "git_blob": "a52d922178695ebd8b9fb908d702512addf53e9c",
       "source_commit": "17a4aff99d4b39f9ed8234419499733fb47eea7e",
       "producer_script": "read_H020_H040_D150_actual_fine_histories_from_their_own_fields_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47595795869/extension-1-read-H080-fine-angle-stop-and-H060-actual-polar-spectrum/run.json",
+      "bytes": 2010,
+      "sha256": "b619eefff6defaf2245f3bc1098b14bc221e6d65c94c9b0df06506b25010ddfa",
+      "git_blob": "603f8d8c353d6189e6546681a7eeecc1d2f6cf48",
+      "source_commit": "176135e7dd7810b1daf2a86ca33eae9dbfb10903",
+      "producer_script": "read_H080_original_refined_angle_stop_and_H060_completed_polar_spectrum_4f20805d.py"
     }
   ]
 }
