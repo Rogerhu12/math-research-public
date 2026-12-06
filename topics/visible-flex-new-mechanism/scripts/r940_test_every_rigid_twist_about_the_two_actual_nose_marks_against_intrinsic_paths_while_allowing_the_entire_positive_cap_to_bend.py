@@ -15,7 +15,13 @@ def I(v):
     v=F(v);return arb(v.numerator)/v.denominator
 
 
-def norm(v):return sum(x*x for x in v).sqrt()
+def norm(v):
+    # A difference of the same true point has components straddling zero. Its norm is real.
+    # Independent interval multiplication can give a negative lower bound for its square.
+    q=sum(abs(x).upper()**2 for x in v)
+    lo_sq=sum(max(arb(0),abs(x).lower())**2 for x in v)
+    if not q.is_finite() or q<0:raise ArithmeticError(('nonfinite norm square',v))
+    return max(arb(0),lo_sq.lower()).sqrt().union(q.upper().sqrt())
 def dot(a,b):return sum(x*y for x,y in zip(a,b))
 def plus(a,b):return [x+y for x,y in zip(a,b)]
 def minus(a,b):return [x-y for x,y in zip(a,b)]
@@ -124,10 +130,12 @@ def graph(o,N,shells):
 
 def main(root,out):
     out.mkdir(exist_ok=True,parents=True);ctx.prec=144;o=Body();N=72;rad=I(F('0.9669'))
-    src=np.arange(0,N,2);U,levels,units,pred=graph(o,N,src);E=cap_bounds(root)
+    cache=np.load(next(root.rglob('actual-true-path-integer-predecessors-and-upper-weights.npz')))
+    src=cache['source'];U=cache['U'];units=int(cache['units'])
+    nbase=U.shape[1]//N-1-o.n//12
+    if nbase!=12+o.n//12+6+o.n//12+4 or units!=2**22 or len(src)!=36:raise ValueError('wrong path fields')
+    levels={i:nbase+i//12 for i in range(0,o.n+1,12)};E=cap_bounds(root)
     im=[34*12,45*12];P=[o.point(im[0],72,144),o.point(im[1],123,144)]
-    np.savez_compressed(out/'actual-true-path-integer-predecessors-and-upper-weights.npz',
-                        U=U,pred=pred,source=src,units=units)
     T=[o.target(p) for p in P];dir=minus(T[1],T[0]);d=norm(minus(P[1],P[0]));axis=mul(1/norm(dir),dir)
     e1=E[F(34,52)][1];e2=E[F(45,52)][1];slope=(e1+e2)/d;vad=2*min(arb(1),(slope/2).upper()).asin()
     # Select a worst row numerically, then prove that row on its entire beta interval by outward arithmetic.
@@ -145,7 +153,9 @@ def main(root,out):
     P0=[o.source(int(j),N) for j in src];S=np.array([middle(v) for v in P0])
     err=np.array([float(p[8].mid()) for p in gc]);angle=np.array([float(p[9].mid()) for p in gc])
     upper=U[:,[levels[i]*N+j for i,j,*rest in gc]]/units;rr=float(rad.mid())
-    if upper.min()<=math.pi*rr:raise ArithmeticError('complete endpoint turn losses need two long enough halves')
+    if not I(F(int(U[:,[levels[i]*N+j for i,j,*rest in gc]].min()),units))>arb.pi()*rad:raise ArithmeticError('complete endpoint turn losses need two long enough halves')
+    for name,val in [('pose positions',A),('cos XYZ',B),('sin XYZ',C),('axes',G),('cos normals',H),('sin normals',I0),('point errors',err),('angles',angle),('path uppers',upper)]:
+        if not np.isfinite(val).all():raise ArithmeticError((name,np.argwhere(~np.isfinite(val))[:12].tolist()))
     def score(a):
         c=np.cos(a);s=np.sin(a);V=A+c*B+s*C;N0=G+c*H+s*I0
         dif=V[None,:,:]-S[:,None,:];d=np.linalg.norm(dif,axis=2);w=dif/np.maximum(d[:,:,None],1e-20)
@@ -165,7 +175,9 @@ def main(root,out):
         return (dot(w,delta)-err+rad*(z-z.sin()+v-v.sin())-I(F(int(U[row,levels[i]*N+j]),units))).lower()
     n=256;ans=[];passed=[];best=(-1e20,None);safe=(1e20,None)
     for i in range(n):
-        a=2*np.pi*(i+.5)/n;f=score(a);val=f.max()
+        a=2*np.pi*(i+.5)/n;f=score(a)
+        if not np.isfinite(f).all():raise ArithmeticError(('invalid finite selector',i))
+        val=f.max()
         if val>best[0]:best=(val,a)
         if val<safe[0]:safe=(val,a)
         g=2*arb.pi()*I(F(i,n)).union(I(F(i+1,n)));ci=g.cos();si=g.sin()
@@ -180,6 +192,7 @@ def main(root,out):
              endpoint_slack=[hi(e1),hi(e2)],two_mark_distance_lower=lo(d),witnesses=ans)
     (out/'all-cap-twists-with-two-free-nose-marks-and-initial-material-paths.json').write_text(json.dumps(row,indent=1)+'\n')
     print('FULL_TRUE_CAP_WINDOW',json.dumps({k:v for k,v in row.items() if k not in ['witnesses','remaining']}),flush=True)
+    print('REMAINING_TWIST_INTERVALS',json.dumps(passed),flush=True)
 
 
 if __name__=='__main__':main(Path(sys.argv[1]),Path(sys.argv[2]))
