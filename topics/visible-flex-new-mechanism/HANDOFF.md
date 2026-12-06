@@ -4,8 +4,8 @@
 
 ## 同步与规则
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-06 00:18:29 UTC / 0cb0496898f936f55f75d7fb281d7bad0de39b5b**。
-私库最近实际终端 pull 为 **2026-12-06 00:18:28 UTC / 0348bf3be3782bde72a22aa3905f18487d84af0c**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-06 00:38:30 UTC / 3d47823df0fdc8cd3cc0f148f14d714e22018b2d**。
+私库最近实际终端 pull 为 **2026-12-06 00:38:30 UTC / 9b3a54ef3852b7326189dfad93eeca0390c641f7**；QUEUE本会话/2026-12-02进行中。
 00:18实际pull的持久SHA于00:32重核：根b9484a599d60e395cafa7258690df32bca330fc2／题54ea7190110fd3437ef032ea4d51363d401ac264／私f91824ac60d4bc6180e9920d249caacfde83f714未变。QUEUE **8ec911825a025a35ebbc4a8741a096427432e0f7**仅motivic/p-vs-bpp他题日期5→6，diff已读；本题仍本会话/2026-12-02进行中。QUEUE描述旧.03不能覆盖本题新.1规则。每pull含NFF都比README，变更只读diff；禁force。
 native47566553512/J145819509814（47b0f87b/8ae463c0/2470ecfe）20:38起每20min有限320min，真实partial clone/pull、NFF即rebase推、两同步句记FETCH_HEAD；**01:58前接替**。无电脑/attach；根§8小UTF8 API＋授权Actions，数组仅工件，PAT未使用/存档。H<10KB/open<30KB/MD<100KB，ownlog≤5行。第七shared403始00:10:21，中央00:20仍403，**00:30:36已恢复**；原Actions/native不停，不重科学。
 [00:31前态](notes/2026-12-06-handoff-before-the-seven-positive-fourth-material-anchors-and-the-new-cap-designs.md)保完整旧科学；再前a78ae97f及results/archive-20261205-2005/INDEX.md保历史。三agent exact_jet_extension/cap_metric_completion/constructive_global_route持续，global维护GAPS。
