@@ -1,0 +1,8 @@
+{
+  "source_commit": "c8a64d8816843b7fbcfe31b9a0a713ec465602ea",
+  "retained_current_manifest": "results/runs/47613133039/extension-1-H080-actual-full-amplitude-and-selected-strain-peak-material-comparisons/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 11449,
+  "tracked_directory_before_bytes": 199021866,
+  "registry_sha256": "af18cbfab59ac4f779186e7f2fdc3443468a1f5b44eee7dbc4e13eb6dc5467fc"
+}

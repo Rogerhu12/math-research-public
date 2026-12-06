@@ -7853,6 +7853,14 @@
       "producer_script": "read_H010_material_windows_and_a60_affine_saddle_archive_stop_4f20805d.py"
     },
     {
+      "path": "results/runs/47634156030/extension-1-H060-fixed-free80-4197-face-and-signed-8192-source-tiles/run.json",
+      "bytes": 11449,
+      "sha256": "6f7db7fcc23e3345cdb30975d2d4163d6424ecfbf7fe6b809cc706970de2ef64",
+      "git_blob": "4db9151384a5eae83ffd5ca8d8cd0593c97a8617",
+      "source_commit": "c8a64d8816843b7fbcfe31b9a0a713ec465602ea",
+      "producer_script": "contact_H060_fixed_free80_4197_measured_face_and_existing_8192_tiles_4f20805d.py"
+    },
+    {
       "path": "results/runs/47634156030/extension-1-contact-H080-fixed-free50-K36-two-measured-membrane-windows/run.json",
       "bytes": 2122,
       "sha256": "7c4eff7e44a04a3650458ede708b5e5948a7fc529dec13f9e16d4a9bb7a77da9",
