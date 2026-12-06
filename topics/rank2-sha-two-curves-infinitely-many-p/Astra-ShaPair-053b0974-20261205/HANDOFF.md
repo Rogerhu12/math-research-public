@@ -43,15 +43,17 @@
 - 原 first Frobenius correction 已由同一 ψ_p、DS=V^p、S=c⁻¹V^{p+1}−J^p 固定，J 极阶≤p+1，全部旧移位保留，见[证明](results/R102-the-exact-frobenius-correction-and-its-original-pth-power-remainder.md)。
 - 新证[全分割多项式 p⁶ 数组](results/R102-the-complete-original-division-polynomial-array-through-six-digits.md)：固定半周期 A,B 经一次 degree≤(p²−1)/4 截断给全部 ψ_p mod p⁶；保原 projector 后给 R mod p³，并完整识别首位中微分看不见的 p 次幂。共同母多项式的分母和 house 为 exp(O(p²))；此处不包含变动 tame 评价的全局费用。
 
+- 新付[固定物理矩阵与原行收缩](results/R102-the-fixed-physical-matrix-and-original-coordinate-contraction.md)：先在原 τ 截断，再以真实完整 projector 取 Gaussian 代表；得到全部 p²≤H 的有理 R 代表共同费用 exp(O(H))，并指定非零固定 minor。原坏条件仅是 ℓ_pᵗ C b_p 的双线性合同，不是 C 全列的左核。
+
 ## 正在推进
 
 继续原两行的水平非消失；核固定 Néron 参数有限 jet 的真实 tame 费用及能否由原坏条件推出随 p 增长的矩阵秩亏，另保留 full-wild 常数预算。共同核、fixed旧微分与形式检验的线性独立不等于原两行取值非退化。未提交的推导保留为待续稿，所有数学结论按已发布文件的准确前件使用。
 
 ## 实际同步与规则
 
-03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85最后成功comment7451863066（2026-12-06 04:55:20 UTC）；新结论逐条附提交号。
+03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85最后成功comment7451863066（2026-12-06 04:55:20 UTC）；新结论逐条附提交号。05:29 及随后重试的 #85 新评论因 secondary content-creation 403 未成功，三个新提交的评论待退避后补交；main 提交已有成功收据。
 
-- public_read_commit: 60ab134a3462ad83193842a8e1b47439af687e17
+- public_read_commit: 1447d1ddcb2701d72162e0a48025e238fce7f20a
 - private_read_commit: 2687407746acb5c115409cf81613b84b70dda2a9
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
