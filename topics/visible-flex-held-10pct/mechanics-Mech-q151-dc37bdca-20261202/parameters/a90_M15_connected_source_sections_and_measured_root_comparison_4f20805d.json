@@ -1,0 +1,66 @@
+{
+  "original_short_archive": {
+    "run_id": 47674805680,
+    "job_id": 146162049319,
+    "source_commit": "5d5187bbee108e53d94ad1af11b1c2f73f5e0ced",
+    "archive_id": 15998581229,
+    "archive_name": "q151-extension-47674805680-1-read-a90-M15-same-wall-connected-roots-and-adjacent-measured-barrier",
+    "archive_bytes": 9974,
+    "archive_sha256": "7f567a91761eec949080b507047fb0c257adf0373514e48b9f1e01579a676850"
+  },
+  "signed_members": {
+    "actual_M15_connected_endpoints_and_adjacent_barrier.json": [
+      10361,
+      "8155cf04f49156b552b530ca7c0b78f88fe8f347bfff184da671332a2af10ef1"
+    ],
+    "actual_M15_source_records/minimum-M15-01.json": [
+      2781,
+      "daa8c2b373391bd131e74ba9828cd933f43a019fdc883c679316dc0da23587d1"
+    ],
+    "actual_M15_source_records/minimum-M15-02.json": [
+      1436,
+      "35461891a50dd3cd69ce830350106ee0cc6eb842d0456f087f994e9d9fea94be"
+    ],
+    "actual_M15_source_records/same_middle_M15.json": [
+      2894,
+      "e97ad80c4763c3b761b201b7d3e8bc5396225788e4e397cc09cdc10bb34cd4af"
+    ]
+  },
+  "prior": {
+    "path": "results/source_receipts/a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.json",
+    "ref": "c9d75165fe969bb751b8cad0d659ad7f5b84319d",
+    "sha256": "580658d467b9989a9206cb806af21994335c0f80bb89585abcd72e760b9a95ac"
+  },
+  "sources": {
+    "actual_M15_connected_endpoints_and_adjacent_barrier.json": {
+      "path": "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/M15/actual_M15_connected_endpoints_and_adjacent_barrier.json",
+      "ref": "e7f7bc86999972e57aba3feb7131d51b55460969",
+      "bytes": 10361,
+      "sha256": "8155cf04f49156b552b530ca7c0b78f88fe8f347bfff184da671332a2af10ef1"
+    },
+    "actual_M15_source_records/minimum-M15-01.json": {
+      "path": "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/M15/actual_M15_source_records/minimum-M15-01.json",
+      "ref": "e7f7bc86999972e57aba3feb7131d51b55460969",
+      "bytes": 2781,
+      "sha256": "daa8c2b373391bd131e74ba9828cd933f43a019fdc883c679316dc0da23587d1"
+    },
+    "actual_M15_source_records/minimum-M15-02.json": {
+      "path": "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/M15/actual_M15_source_records/minimum-M15-02.json",
+      "ref": "e7f7bc86999972e57aba3feb7131d51b55460969",
+      "bytes": 1436,
+      "sha256": "35461891a50dd3cd69ce830350106ee0cc6eb842d0456f087f994e9d9fea94be"
+    },
+    "actual_M15_source_records/same_middle_M15.json": {
+      "path": "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/M15/actual_M15_source_records/same_middle_M15.json",
+      "ref": "e7f7bc86999972e57aba3feb7131d51b55460969",
+      "bytes": 2894,
+      "sha256": "e97ad80c4763c3b761b201b7d3e8bc5396225788e4e397cc09cdc10bb34cd4af"
+    },
+    "previous": {
+      "path": "results/source_receipts/a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.json",
+      "ref": "c9d75165fe969bb751b8cad0d659ad7f5b84319d",
+      "bytes": 28577,
+      "sha256": "580658d467b9989a9206cb806af21994335c0f80bb89585abcd72e760b9a95ac"
+    }
+  }
+}

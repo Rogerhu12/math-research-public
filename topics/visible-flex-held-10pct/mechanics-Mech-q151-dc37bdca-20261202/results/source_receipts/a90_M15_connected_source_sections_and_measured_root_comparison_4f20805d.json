@@ -1,0 +1,239 @@
+{
+  "degree": 90,
+  "h_mm": 0.00218,
+  "K": 65,
+  "M": 15,
+  "physical_coefficients": 6084,
+  "fixed_C_S_dimensions": 6076,
+  "status": null,
+  "original_M13_middle": "61e6eee1e5400f6d01f096f96e935ab7fdff07cebe1fdd7530535618a0733ee6",
+  "measured_interior": [
+    {
+      "parent": "61e6eee1e5400f6d01f096f96e935ab7fdff07cebe1fdd7530535618a0733ee6",
+      "C_mm": 7.571154714225928,
+      "G5_state": "e7f00c0e3cc6fb70b453e737f5dac2838fb84608e71db70640d559b6f02f19af",
+      "by_rule": {
+        "G3": {
+          "state": "points/same_middle_M15/G3/states/3c56df31f2371350e673104b8886927a391fff519cbda90fa717b629beb5b132.npz",
+          "state_sha256": "3c56df31f2371350e673104b8886927a391fff519cbda90fa717b629beb5b132",
+          "x_sha256": "c5ef391f187755ea33f24e76ffb918b1fe21273a320a899f8177b5347cde931b",
+          "index": "53ebd66ad794c39a9fe40802531064901db9438df3a6dbc6f45167d6734f0c6c",
+          "C_mm": 7.571154714225928,
+          "force_N": -7.067267414906426e-8,
+          "relaxed_force_N": -7.067267585965838e-8,
+          "k_N_per_mm": 1.1167664226066683e-7,
+          "fixed_section_positive": true,
+          "section_g_inf": 1.415471606681309e-14,
+          "fixed_lambda_min": 0.00002118405656244777,
+          "source_observables": {
+            "energy_J": 7.7214048649416e-9,
+            "membrane_J": 8.439684882492046e-10,
+            "bending_J": 6.877436376692396e-9,
+            "mid_abs": 0.00001321380371905766,
+            "exterior_abs": 0.0000350255565329602,
+            "interior_abs": 0.000043001983023267364
+          }
+        },
+        "G5": {
+          "state": "points/same_middle_M15/G5/states/e7f00c0e3cc6fb70b453e737f5dac2838fb84608e71db70640d559b6f02f19af.npz",
+          "state_sha256": "e7f00c0e3cc6fb70b453e737f5dac2838fb84608e71db70640d559b6f02f19af",
+          "x_sha256": "c5ef391f187755ea33f24e76ffb918b1fe21273a320a899f8177b5347cde931b",
+          "index": "8d26c44ddc696a760285d168557888c279ad9b97b5c2afd96e7b2992c9e34a6e",
+          "C_mm": 7.571154714225928,
+          "force_N": -7.067288863082309e-8,
+          "relaxed_force_N": -7.067267480297312e-8,
+          "k_N_per_mm": 1.116766343542347e-7,
+          "fixed_section_positive": true,
+          "section_g_inf": 2.1190292031950414e-11,
+          "fixed_lambda_min": 0.00002118405656547809,
+          "source_observables": {
+            "energy_J": 7.721404825152397e-9,
+            "membrane_J": 8.439684456337031e-10,
+            "bending_J": 6.877436379518694e-9,
+            "mid_abs": 0.000013218178575540708,
+            "exterior_abs": 0.00003502646207136953,
+            "interior_abs": 0.000043001983023267364
+          }
+        }
+      },
+      "force_interval_N": [
+        -7.117967986731696e-8,
+        -7.016588356647926e-8
+      ],
+      "slope_interval_N_per_mm": [
+        1.1167659072888085e-7,
+        1.1167668588602068e-7
+      ],
+      "force_sign": -1
+    }
+  ],
+  "branches": {
+    "minimum": {
+      "common_middle": "e7f00c0e3cc6fb70b453e737f5dac2838fb84608e71db70640d559b6f02f19af",
+      "status": null,
+      "measured_steps": [
+        {
+          "parent": "e7f00c0e3cc6fb70b453e737f5dac2838fb84608e71db70640d559b6f02f19af",
+          "state": "54447230c9fad18fe84fa89d3b3058be4a7d7758c001fb32b5bd77843652d277",
+          "C_mm": 7.896424299459699,
+          "accepted": true,
+          "force_interval_N": [
+            -5.235444548675705e-11,
+            9.807286235468428e-10
+          ],
+          "slope_interval_N_per_mm": [
+            3.3352381630420845e-7,
+            3.335238748215605e-7
+          ]
+        }
+      ],
+      "root": null
+    }
+  },
+  "measured_sections": {
+    "minimum-M15-01": {
+      "G3": {
+        "state": "64768a011f49ec7cef3aa41b66bb099434fb7e334eb92e4885c8f5ceae3e689f",
+        "x_sha256": "a69d13b80c021b817fe31483a686fdde81534559d82fcbdd550c34876156a129",
+        "parent": {
+          "C_mm": 7.571154714225928,
+          "incoming_h_mm": 0.00218,
+          "predicted_C_mm": 7.896424299459699,
+          "state": "points/same_middle_M15/G5/states/e7f00c0e3cc6fb70b453e737f5dac2838fb84608e71db70640d559b6f02f19af.npz",
+          "state_sha256": "e7f00c0e3cc6fb70b453e737f5dac2838fb84608e71db70640d559b6f02f19af",
+          "x_sha256": "c5ef391f187755ea33f24e76ffb918b1fe21273a320a899f8177b5347cde931b"
+        },
+        "C_mm": 7.896424299459699,
+        "h_mm": 0.00218,
+        "status": "solved",
+        "source": {
+          "member": "points/minimum-M15-01/G3/states/blocks/full_section/index.json",
+          "sha256": "8c01d21f41400eb9a6dba69a418a92ac63992bce2d0edcbd8abb6db7cb4722c4",
+          "completed": 328,
+          "total": 328,
+          "contract": "ee38eb9f1d7e0ddae4965af261159dfdb0bf170b5795b6feae8e2b2bf8da36d6"
+        }
+      },
+      "G5": {
+        "state": "54447230c9fad18fe84fa89d3b3058be4a7d7758c001fb32b5bd77843652d277",
+        "x_sha256": "a69d13b80c021b817fe31483a686fdde81534559d82fcbdd550c34876156a129",
+        "parent": {
+          "C_mm": 7.896424299459699,
+          "incoming_h_mm": 0.00218,
+          "predicted_C_mm": 7.896424299459699,
+          "state": "points/minimum-M15-01/G3/states/64768a011f49ec7cef3aa41b66bb099434fb7e334eb92e4885c8f5ceae3e689f.npz",
+          "state_sha256": "64768a011f49ec7cef3aa41b66bb099434fb7e334eb92e4885c8f5ceae3e689f",
+          "x_sha256": "a69d13b80c021b817fe31483a686fdde81534559d82fcbdd550c34876156a129"
+        },
+        "C_mm": 7.896424299459699,
+        "h_mm": 0.00218,
+        "status": "solved",
+        "source": {
+          "member": "points/minimum-M15-01/G5/states/blocks/full_section/index.json",
+          "sha256": "d82a06f3bcb6d48d8091446d736d8e649a892205368a9a0197b9e418307f6fe2",
+          "completed": 556,
+          "total": 556,
+          "contract": "5235eecc1ae1294e05ab19130b9c7dc674f1b4e5a21d8695a2c761c30a41a53f"
+        }
+      }
+    },
+    "minimum-M15-02": {
+      "G3": {
+        "state": "331d328e9032401d4ed24a120e8d893edb3ce131fb3df196b7f1026e97266495",
+        "x_sha256": "08c2ecd84ca0070ff394975b808e860db2235b1abebd281b0408836774ed4b9a",
+        "parent": {
+          "C_mm": 7.896424299459699,
+          "incoming_h_mm": 0.00218,
+          "predicted_C_mm": 8.120859933087063,
+          "state": "points/minimum-M15-01/G5/states/54447230c9fad18fe84fa89d3b3058be4a7d7758c001fb32b5bd77843652d277.npz",
+          "state_sha256": "54447230c9fad18fe84fa89d3b3058be4a7d7758c001fb32b5bd77843652d277",
+          "x_sha256": "a69d13b80c021b817fe31483a686fdde81534559d82fcbdd550c34876156a129"
+        },
+        "C_mm": 8.120859933087063,
+        "h_mm": 0.00218,
+        "status": "assembling_source_section",
+        "source": {
+          "member": "points/minimum-M15-02/G3/states/blocks/full_section/index.json",
+          "sha256": "fd6b4842c21aa7c794127f29f9912415e3b99f898a4387f56aad8caa1e5d7b33",
+          "completed": 194,
+          "total": 328,
+          "contract": "1fd8a61e0bda6716938b0d68b8c13253f5b44f8ac8115d9eb053064e48be9051"
+        }
+      }
+    },
+    "same_middle_M15": {
+      "G3": {
+        "state": "3c56df31f2371350e673104b8886927a391fff519cbda90fa717b629beb5b132",
+        "x_sha256": "c5ef391f187755ea33f24e76ffb918b1fe21273a320a899f8177b5347cde931b",
+        "parent": {
+          "C_mm": 7.571154714225928,
+          "incoming_h_mm": 0.00218,
+          "predicted_C_mm": 7.571154714225928,
+          "state": "47594197931/q151-extension-47594197931-1-a90-M13-minimum-from-actual-negative-interior-and-saved-source/points/same_middle_M13/G5/states/61e6eee1e5400f6d01f096f96e935ab7fdff07cebe1fdd7530535618a0733ee6.npz",
+          "state_sha256": "61e6eee1e5400f6d01f096f96e935ab7fdff07cebe1fdd7530535618a0733ee6",
+          "x_sha256": "f6a65e6612e80b8f88734d2d7aac3b1bea4147e33d117e08dfa57fa6ef881109"
+        },
+        "C_mm": 7.571154714225928,
+        "h_mm": 0.00218,
+        "status": "solved",
+        "source": {
+          "member": "points/same_middle_M15/G3/states/blocks/full_section/index.json",
+          "sha256": "53ebd66ad794c39a9fe40802531064901db9438df3a6dbc6f45167d6734f0c6c",
+          "completed": 328,
+          "total": 328,
+          "contract": "aaec7f393865de3d770c47d492283ce3c7b42801d8b7d08b2ca1731f86acc143"
+        }
+      },
+      "G5": {
+        "state": "e7f00c0e3cc6fb70b453e737f5dac2838fb84608e71db70640d559b6f02f19af",
+        "x_sha256": "c5ef391f187755ea33f24e76ffb918b1fe21273a320a899f8177b5347cde931b",
+        "parent": {
+          "C_mm": 7.571154714225928,
+          "incoming_h_mm": 0.00218,
+          "predicted_C_mm": 7.571154714225928,
+          "state": "points/same_middle_M15/G3/states/3c56df31f2371350e673104b8886927a391fff519cbda90fa717b629beb5b132.npz",
+          "state_sha256": "3c56df31f2371350e673104b8886927a391fff519cbda90fa717b629beb5b132",
+          "x_sha256": "c5ef391f187755ea33f24e76ffb918b1fe21273a320a899f8177b5347cde931b"
+        },
+        "C_mm": 7.571154714225928,
+        "h_mm": 0.00218,
+        "status": "solved",
+        "source": {
+          "member": "points/same_middle_M15/G5/states/blocks/full_section/index.json",
+          "sha256": "8d26c44ddc696a760285d168557888c279ad9b97b5c2afd96e7b2992c9e34a6e",
+          "completed": 556,
+          "total": 556,
+          "contract": "ce9f020ed69fc6618328784e3b61dbce0feec589bf72ce211abe9bfeabee1ee9"
+        }
+      }
+    }
+  },
+  "accepted_pair": null,
+  "original_stops": {
+    "status": "time_budget",
+    "reason": "Time budget ended; continue from the last stored field"
+  },
+  "original_physical_archive": {
+    "archive_id": 15995058884,
+    "archive_bytes": 3686529608,
+    "archive_sha256": "f492bc5ab983c0d4d8be76c1127ce9dda833555f5c8b6645f20ab78a83ee909f",
+    "job_id": 146001967711,
+    "run_id": 47624028778
+  },
+  "checked_short_archive": {
+    "run_id": 47674805680,
+    "job_id": 146162049319,
+    "source_commit": "5d5187bbee108e53d94ad1af11b1c2f73f5e0ced",
+    "archive_id": 15998581229,
+    "archive_name": "q151-extension-47674805680-1-read-a90-M15-same-wall-connected-roots-and-adjacent-measured-barrier",
+    "archive_bytes": 9974,
+    "archive_sha256": "7f567a91761eec949080b507047fb0c257adf0373514e48b9f1e01579a676850"
+  },
+  "short_report_sha256": "8155cf04f49156b552b530ca7c0b78f88fe8f347bfff184da671332a2af10ef1",
+  "previous_M13": {
+    "path": "results/source_receipts/a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.json",
+    "ref": "c9d75165fe969bb751b8cad0d659ad7f5b84319d",
+    "sha256": "580658d467b9989a9206cb806af21994335c0f80bb89585abcd72e760b9a95ac"
+  },
+  "new_physical_evaluations": 0
+}

@@ -1,0 +1,136 @@
+{
+  "original_short_archive": {
+    "run_id": 47674805680,
+    "job_id": 146162049343,
+    "source_commit": "5d5187bbee108e53d94ad1af11b1c2f73f5e0ced",
+    "archive_id": 15998707636,
+    "archive_name": "q151-extension-47674805680-1-read-30-degree-K81-M13-actual-fold-and-original-natural-frame",
+    "archive_bytes": 16670,
+    "archive_sha256": "d590cc3a54a33c8e0b826fc6dfd3b98f4add719b8fbdd5934566fd047c57c466"
+  },
+  "signed_members": {
+    "actual_30_K81_M13_fold_and_measured_source_progress.json": [
+      2993,
+      "87bca2e613cee3e443878f6cb0adb74164f6cd8858d255f2b53296d0473184d6"
+    ],
+    "actual_30_K81_M13_native_frame.json": [
+      6480,
+      "25ab1ee6a4f9779a1cfb92c787d139639ce23a1fcf90e6f47ed4cbae4f32ec01"
+    ],
+    "initial_sections/G3.json": [
+      1516,
+      "9e310e1768a96ec3a3f09026dd36a4bc8e917b55411b472868cca4a17fd41498"
+    ],
+    "initial_sections/G5.json": [
+      1514,
+      "4b8526e95098caf23de51231c66c479b8465de3b1e85e8535f065c478279abf0"
+    ],
+    "measured_centers/G3.json": [
+      3736,
+      "0878a732616c18b95a76aefd9d61b1284e1f982e88e182b6904dc77253e9917f"
+    ],
+    "source_cursors/points_center-G3-01_G3.json": [
+      2383,
+      "82a5d4cd7c519fd15ce585e334f9c4257c5347352451799e402554498d602cb1"
+    ],
+    "source_cursors/points_center-G5-01_G5.json": [
+      1495,
+      "bbf061cba8763dcca4a3821e4603f4aff556238e080ebd75da00514672c38ce5"
+    ],
+    "source_cursors/points_embedded_M11_fold_in_M13_G3.json": [
+      2152,
+      "842b422a3ec6780599618652e0b5c806952ed286ced34f7abe82a018cdf5a24f"
+    ],
+    "source_cursors/points_embedded_M11_fold_in_M13_G5.json": [
+      2070,
+      "950e33952116b228cc002cce1430a2163de30e967adacea68ed6aef42bdadc35"
+    ],
+    "source_cursors/points_original_interior_G5.json": [
+      345,
+      "114fb6c2fe565e5dd8b15de2fe4f68aad4a30779519c17e40b6ccfad9ea9dd0b"
+    ],
+    "trials/01.json": [
+      2392,
+      "bd566b95fdd4b1ebeff6c58fc0ed8ae6d2c33e16ccc1351a9245cde03ce777e3"
+    ]
+  },
+  "prior": {
+    "path": "parameters/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d.json",
+    "ref": "95e346191c18c78c14e63389117584c3a8040fa0",
+    "sha256": "2135da29e5aaf5592df7668d78ebd1bdf85c566fa1c54cb7cd0aaa51af3f24bc"
+  },
+  "sources": {
+    "actual_30_K81_M13_fold_and_measured_source_progress.json": {
+      "path": "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/K81_M13/actual_30_K81_M13_fold_and_measured_source_progress.json",
+      "ref": "e7f7bc86999972e57aba3feb7131d51b55460969",
+      "bytes": 2993,
+      "sha256": "87bca2e613cee3e443878f6cb0adb74164f6cd8858d255f2b53296d0473184d6"
+    },
+    "actual_30_K81_M13_native_frame.json": {
+      "path": "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/K81_M13/actual_30_K81_M13_native_frame.json",
+      "ref": "e7f7bc86999972e57aba3feb7131d51b55460969",
+      "bytes": 6480,
+      "sha256": "25ab1ee6a4f9779a1cfb92c787d139639ce23a1fcf90e6f47ed4cbae4f32ec01"
+    },
+    "initial_sections/G3.json": {
+      "path": "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/K81_M13/initial_sections/G3.json",
+      "ref": "e7f7bc86999972e57aba3feb7131d51b55460969",
+      "bytes": 1516,
+      "sha256": "9e310e1768a96ec3a3f09026dd36a4bc8e917b55411b472868cca4a17fd41498"
+    },
+    "initial_sections/G5.json": {
+      "path": "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/K81_M13/initial_sections/G5.json",
+      "ref": "e7f7bc86999972e57aba3feb7131d51b55460969",
+      "bytes": 1514,
+      "sha256": "4b8526e95098caf23de51231c66c479b8465de3b1e85e8535f065c478279abf0"
+    },
+    "measured_centers/G3.json": {
+      "path": "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/K81_M13/measured_centers/G3.json",
+      "ref": "e7f7bc86999972e57aba3feb7131d51b55460969",
+      "bytes": 3736,
+      "sha256": "0878a732616c18b95a76aefd9d61b1284e1f982e88e182b6904dc77253e9917f"
+    },
+    "source_cursors/points_center-G3-01_G3.json": {
+      "path": "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/K81_M13/source_cursors/points_center-G3-01_G3.json",
+      "ref": "e7f7bc86999972e57aba3feb7131d51b55460969",
+      "bytes": 2383,
+      "sha256": "82a5d4cd7c519fd15ce585e334f9c4257c5347352451799e402554498d602cb1"
+    },
+    "source_cursors/points_center-G5-01_G5.json": {
+      "path": "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/K81_M13/source_cursors/points_center-G5-01_G5.json",
+      "ref": "e7f7bc86999972e57aba3feb7131d51b55460969",
+      "bytes": 1495,
+      "sha256": "bbf061cba8763dcca4a3821e4603f4aff556238e080ebd75da00514672c38ce5"
+    },
+    "source_cursors/points_embedded_M11_fold_in_M13_G3.json": {
+      "path": "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/K81_M13/source_cursors/points_embedded_M11_fold_in_M13_G3.json",
+      "ref": "e7f7bc86999972e57aba3feb7131d51b55460969",
+      "bytes": 2152,
+      "sha256": "842b422a3ec6780599618652e0b5c806952ed286ced34f7abe82a018cdf5a24f"
+    },
+    "source_cursors/points_embedded_M11_fold_in_M13_G5.json": {
+      "path": "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/K81_M13/source_cursors/points_embedded_M11_fold_in_M13_G5.json",
+      "ref": "e7f7bc86999972e57aba3feb7131d51b55460969",
+      "bytes": 2070,
+      "sha256": "950e33952116b228cc002cce1430a2163de30e967adacea68ed6aef42bdadc35"
+    },
+    "source_cursors/points_original_interior_G5.json": {
+      "path": "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/K81_M13/source_cursors/points_original_interior_G5.json",
+      "ref": "e7f7bc86999972e57aba3feb7131d51b55460969",
+      "bytes": 345,
+      "sha256": "114fb6c2fe565e5dd8b15de2fe4f68aad4a30779519c17e40b6ccfad9ea9dd0b"
+    },
+    "trials/01.json": {
+      "path": "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/K81_M13/trials/01.json",
+      "ref": "e7f7bc86999972e57aba3feb7131d51b55460969",
+      "bytes": 2392,
+      "sha256": "bd566b95fdd4b1ebeff6c58fc0ed8ae6d2c33e16ccc1351a9245cde03ce777e3"
+    },
+    "previous": {
+      "path": "parameters/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d.json",
+      "ref": "95e346191c18c78c14e63389117584c3a8040fa0",
+      "bytes": 7131,
+      "sha256": "2135da29e5aaf5592df7668d78ebd1bdf85c566fa1c54cb7cd0aaa51af3f24bc"
+    }
+  }
+}
