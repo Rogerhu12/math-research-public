@@ -1,0 +1,21 @@
+# Inverting both contact neighborhoods locates larger spindle curvatures
+
+The full parameter movie after twelve oriented depth changes is the reference for this calculation. For each of the third and final material anchors we inverted six three-dimensional positions: the two endpoints of the most restrictive distant rolling-ball inequality, and the curvature and material-metric extremizers of each of the two current registered layouts. All twelve material inverses reached a spatial mismatch below (2.91\times10^{-13}). Around each inverse we sampled six rings in its actual material tangent plane. This added 776 bare material points at the third anchor and 784 at the final anchor. The resulting principal-curvature peaks were 3.580553949 and 3.132222691 on the unchanged incoming shapes. Both exceed the corresponding earlier finite-layout readings of 2.872494052 and 2.814719810.
+
+We then fitted both ends of the ordered contacts. Each field is a translation, a rigid rotation, or an isotropic dilation on an open ellipsoidal neighborhood, joined to the identity by a quintic taper. Each axial correction follows the entire group of fields which generated it. The rotations preserve their spheroidal cutoff radius. The translations have positive line speed and the dilations have positive radial speed. The existing true polar-disk and waist guards are applied in the inherited physical order. The twelve new groups contain 37 rotations, 43 translations and 64 dilations. The smallest reported speed bound is 0.9701297745. A central difference check of both signed endpoint variations and the two spectral variations had maximum scaled error (1.12\times10^{-9}).
+
+| Actual finite measurement | Third anchor, before | Third anchor, after | Final anchor, before | Final anchor, after |
+|---|---:|---:|---:|---:|
+| Principal-curvature peak including the new rings | 3.580553949 | 3.525803574 | 3.132222691 | 3.003598752 |
+| Short-chord inverse-radius maximum | 3.190875937 | 3.139684990 | 3.056729236 | 2.970202329 |
+| Largest distant-ball penetration on the enlarged cloud | +0.000905045 | +0.000813753 | +0.000103634 | −0.000017613 |
+| Relative metric error on the current first layout | 0.250742318 | 0.249577293 | 0.615781917 | 0.615529284 |
+| Relative metric error on the current second layout | 0.251892847 | 0.250727457 | 0.617251423 | 0.616998816 |
+
+The final anchor now passes both signs of the finite distant-ball test. Its local curvature and short-chord tests still fail. The third anchor also retains a positive penetration. The shapes and all material data use the same initial reference metric. Geometry between sampled points, the full tube and one-part-per-million metric agreement remain open.
+
+The fit ran in [47633057455](https://github.com/Rogerhu12/math-research-public/actions/runs/47633057455), job `146029787050`, in 448.732994164 seconds. Artifact `15981291346` has 267810624 bytes and SHA-256 `584f99f619b76d6ce4d005304840f17dfe65594398fec600e13e23e4c70abba8`. It contains the source material coordinates of the new rings, all new full six-jets, both ordered-contact inventories, the twelve accepted parameter records, and both sets of physical spectral measurements.
+
+The complete family uses [the frozen configuration](../computations/registered-complete-spindle-after-jointly-moving-both-true-contact-neighborhoods-at-the-third-and-final-material-anchors-20261206.json) at blob `3a153db089c398311cd9c44112db3901dfd3af3c` and [the reconstruction source](../scripts/r940_replay_the_joint_endpoint_rotations_translations_and_dilations_on_the_complete_material_spindle_movie.py) at blob `63645934e2fdf9b36d811b51d84c7716604af238`. The parent initial embedding, hard disk geometry, and full registrations enter through the preceding movie.
+
+Replay [47634133374](https://github.com/Rogerhu12/math-research-public/actions/runs/47634133374), job `146033199880`, recovered 108 retained bare points and 35 independently selected bare points at the two anchors. It also evaluated 28 intermediate-time points. The maximum absolute component difference in the six-jets was (1.284\times10^{-9}); the maximum principal-curvature difference was (4.756\times10^{-10}). Wall time including imports was 36.048101790 seconds. Artifact `15980863153` has 826 bytes and SHA-256 `1c09d3da7b57f5653f94fcde1e92b99aae6916bb304bdc311cdfd710743bde67`.
