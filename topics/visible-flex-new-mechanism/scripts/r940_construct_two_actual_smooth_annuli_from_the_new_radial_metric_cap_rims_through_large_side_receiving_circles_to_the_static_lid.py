@@ -124,7 +124,7 @@ def hard_disk(data,spec,stride_s=24,stride_u=4):
     ids=np.unique(np.r_[ids[::stride_s],ids[-1]])
     js=np.arange(0,len(data["u"]),stride_u)
     X=data["six"][ids,0][:,js].reshape(-1,3)*spec["scale"]*np.array([1,1,-1]);X[:,2]+=spec["height"]
-    N=data["frame"][ids][:,js,...,2].reshape(-1,3)*np.array([-1,-1,1])
+    N=data["frame"][ids][...,2][:,js].reshape(-1,3)*np.array([-1,-1,1])
     return X,N
 def assessment(surf,hard,full=False):
     X=surf["j"][0];N=surf["N"];K=surf["K"];area=surf["area"]
