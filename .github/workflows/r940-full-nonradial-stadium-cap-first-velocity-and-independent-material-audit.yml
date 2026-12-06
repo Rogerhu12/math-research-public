@@ -43,8 +43,8 @@ jobs:
           test "$(git hash-object shell.py)" = '99bd17067e22087e4f8b7acc05d6142d259e991e'
           curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/1df842a50df8642d187b1c86910a08ffd3a171f3" -o geometry.py
           test "$(git hash-object geometry.py)" = '1df842a50df8642d187b1c86910a08ffd3a171f3'
-          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/69197b4f93f6cb67a3410977debf43604d84a87d" -o solve.py
-          test "$(git hash-object solve.py)" = '69197b4f93f6cb67a3410977debf43604d84a87d'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/c07c5a26bdc92f0b254f3141ace110c3cfebf236" -o solve.py
+          test "$(git hash-object solve.py)" = 'c07c5a26bdc92f0b254f3141ace110c3cfebf236'
           python -m pip install --quiet scipy numpy python-flint
           python -u solve.py original closed ${{ matrix.n }} output
       - uses: actions/upload-artifact@v4
