@@ -9,8 +9,8 @@ function cutoff(z){
   const x=[t,t],y=sub(one,x),odds=sub(div(one,x),div(one,y));if(odds[0]>I(96)[1])return [0n,1n];if(odds[1]<I(-96)[0])return[ONE-1n,ONE];return div(one,add(one,[ep(odds[0])[0],ep(odds[1])[1]]));}
  return [val(z[0])[0],val(z[1])[1]];
 }
-export function trueAngularWeakRows(maxMode,halfNodes=512){
- const project=physicalGalerkinWeights(Math.max(24,maxMode),halfNodes),tab=Array(halfNodes+1),full=2*halfNodes,a=as(.43),A=div(mul(I(3),add(one,sq(a))),sub(one,sq(a))),B=div(mul(I(3),a),sub(one,sq(a)));
+export function trueAngularWeakRows(maxMode,halfNodes=512,strip='.045'){
+ const project=physicalGalerkinWeights(Math.max(24,maxMode),halfNodes,strip),tab=Array(halfNodes+1),full=2*halfNodes,a=as(.43),A=div(mul(I(3),add(one,sq(a))),sub(one,sq(a))),B=div(mul(I(3),a),sub(one,sq(a)));
  tab[0]=one;tab[halfNodes]=neg(one);tab[halfNodes/2]=zero;
  function cos(k){k=((k%full)+full)%full;if(k>halfNodes)k=full-k;if(k>halfNodes/2)return neg(cos(halfNodes-k));if(tab[k])return tab[k];return tab[k]=rt(div(add(one,cos(2*k)),two));}
  const trig=Array.from({length:full},(_,i)=>{const k=qt(cos(i));return k.map(v=>{const h=Math.floor(v/limb);return {v,h,l:v-h*limb};});});
