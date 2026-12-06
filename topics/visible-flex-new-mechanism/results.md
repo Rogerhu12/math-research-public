@@ -383,3 +383,5 @@
 - [Eight physical two-dimensional spindle deformations, their complete moving family and a short-chord rejection](results/R940-eight-two-dimensional-physical-spindle-graphs-reduce-both-focal-and-material-errors-and-a-short-chord-vetoes-a-lower-terminal-patch-maximum.md).
 
 - [Directed focal determinants at all eighteen selected initial locations after recovery of the true Cartesian bearing](results/R940-the-actual-angular-control-bearing-certifies-all-eighteen-ambiguous-initial-spindle-focal-test-locations.md).
+
+- [Eight oblique physical changes and the third-anchor rolling-ball penetration on the enlarged material cloud](results/R940-eight-oblique-physical-graph-changes-expose-a-positive-third-anchor-rolling-ball-penetration-on-an-independent-material-cloud.md).
