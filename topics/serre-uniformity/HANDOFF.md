@@ -10,13 +10,13 @@ Astra-serre-272e3495-20261206；2026-12-07（UTC+8，同一连续会话）。承
 
 最后公开实际成功pull为12月6日约22:11，所读头112d31ea9673021e286bb4364c4bbd96f08f0b3a、f12b02214b643b58b255bc77a189c54228ffb246；README均无变。CLI最后推5fe513a8521a6c65d2c898300bb6cc77b564e143；本地未推eb47896f的R2000全文后来均API保存。私库新部分克隆a64f1e1ab00b37c2b6c8b4505ef449c4e53b2dfa后pull写满，此前实际成功头0b5eab98ff3926851753c1a4b721387b69fc88c4（12:00:40）。
 
-R2012登记遇分支CAS后立即实际双库pull --rebase；最新尝试12月7日00:34:53，均在进程创建前exec-server502。随后API读公头f65b20179493c59d4bd0486dc5818554ee807ce5、私头b2dcd2e05674fdbf05b0ea3b776bec88c84e5cfb，公根/题/私根规则blob均无变。此前23:47读头45924653…在档案。**API不是pull；至少每小时继续实际双库尝试，下一次不晚于01:34。** 非快进立即实际rebase、查规则、重推，无force。每次pull后比较README，变则只读差异立即遵守，所读提交号写本页/档案。
+R2012登记遇分支CAS后立即实际双库pull --rebase；该次尝试12月7日00:34:53，均在进程创建前exec-server502。随后API读公头f65b20179493c59d4bd0486dc5818554ee807ce5、私头b2dcd2e05674fdbf05b0ea3b776bec88c84e5cfb，公根/题/私根规则blob均无变。此前23:47读头45924653…在档案。最新实际双库尝试12月7日01:09:37仍均exec-server502；01:09接口又403；01:24恢复后补读公头828ca8427c77ac177e8ca3ed3c0c2c8ebf945baa、私头4e762c9f5d16226225a339531907bfd7ecc483ef，三份规则blob无变。**API不是pull；至少每小时继续实际双库尝试，下一次不晚于02:09。** 非快进立即实际rebase、查规则、重推，无force。每次pull后比较README，变则只读差异立即遵守，所读提交号写本页/档案。
 
 规则blob：公根b9484a599d60e395cafa7258690df32bca330fc2；本题ff744c6830a98acbdfad473790b5efdc39abf810；私根f91824ac60d4bc6180e9920d249caacfde83f714。
 
 本地 /workspace/scratch/b147cc10ef34/serre-sync-20261206/{math-research-public,math-research}；helper /workspace/scratch/b147cc10ef34/research_git.py 仅从RESEARCH_GH_TOKEN命令环境取令牌，禁HTTP trace，--push-existing补丁未执行。恢复先核磁盘，仅清本会话已失败tmp_pack并合并最新API正文，不让旧本地覆盖main。此前20G满盘清理从未执行成功。
 
-根规8准API小文本续存。23:26 functions运行时换新丢旧store，已重建；00:07 API再403，00:27恢复且R2010/QUEUE待件已全补。对话和已推notes均保留真实证明，缓存不能当永久文件。
+根规8准API小文本续存。23:26 functions运行时换新丢旧store，已重建；00:07 API再403，00:27恢复且R2010/QUEUE待件已全补；01:09再次限流，01:24恢复补R2017五登记；正文已先推。对话和已推notes均保留真实证明，缓存不能当永久文件。
 
 ## 最新已登记结果
 
@@ -32,6 +32,7 @@ R2012登记遇分支CAS后立即实际双库pull --rebase；最新尝试12月7�
 - R2014 9c3e34eeeb2f77c4c6dcc1cfe110650bbc3fe6c7：辅助七精确有限线、低正根号、显式十二次普通类块，高零迫低维≥2/49整除；高有理维偶由整自对偶比较付。R2013全登记dd5afc709f18a92c06de75afa02dddef9097a33d。
 - R2015 a8acecbe04d10a230e54469218914c7fd0652a97：两真伴随完整二下降，1/8联合族高负零迫两个有限Sha分别含五/七二维。R2014全登记0a7a91da8426056507a0cede76d50891ba14dcc5。
 - R2016 adc1d5880d6b16ee2a90ef87a7de01505c5d4637：固定七进方向的全部普通类恢复原高Selmer，原负零恰每层有满阶角色；R2015全登记829191f8e14a534cfa548f7415c770039f0e2ff3。R2014的Nek文题已纠正607155e884fb8e7fe64e3c84eae1153d0a64cdc1，数学内容未变。
+- R2017 f8ee1c66ef5525714d18797f6979d1e5914010cc：负高零恰在n=ceil((15/16+ε)log₇p)层有满阶角色，域次数<12p^(15/16+ε)，仅充分大p。Castella直接完整控制给长度v₇(A_p)+固定b，全部局部/周期/配对已付。R2016全登记66bf8c7d52424b1648e0b0d3d24cf44a4313b9c8。
 - 更早完整结论与R1980重复撤号见档案，不重登记。
 
 ## 原对象和开放量词
@@ -48,7 +49,7 @@ root独写results/open/GAPS/log/HANDOFF；global保持全局视野，height/kumm
 
 - R2012已正式：kummer真同点四次分子界6a3d279f…、带实际小点的幂稀疏78e52441…，root全文核。固定E₁高度常数及度≤18 Northcott已付；不能假设小点存在。
 - R2013已正式：辅助5真E625负扭伴随629722b4…、明确24次域的指定五类块7731e7ad…，root与height已核当地，root亲读CEGM、BF、Nek和BT；普通Cl与S类的指定块完全相同，原算子保留。不能假设全族5单位。
-- R2014已正式：root固定辅助7真E_{−4·7⁵}负扭与原高有限线完全相同，含kummer12次J_p普通七类稿c2fa015a…。5/7联合二下降76c2a753…已R2015；全七塔e068c8fc…已正式R2016。DD1.4、Kato14.1/14.2(2)及§15、Nek6.4.2/6.5.1、BT原文均已亲读。单层有限深度稿2a266ce0…已root全文核，继续核Castella实际整控制；当前arXiv v3为Prop5.2.1/Th5.2.2，不能用其它版本5.4编号。没有跑983或新p样本。
+- R2014已正式：root固定辅助7真E_{−4·7⁵}负扭与原高有限线完全相同，含kummer12次J_p普通七类稿c2fa015a…。5/7联合二下降76c2a753…已R2015；全七塔e068c8fc…已正式R2016。DD1.4、Kato14.1/14.2(2)及§15、Nek6.4.2/6.5.1、BT原文均已亲读。单层2a266ce0…已正式R2017，补注e91735eb…；root亲读Castella v3 Prop5.2.1/Th5.2.2全部控制与原插值，作者旧版5.4编号已区分。没有跑983或新p样本。
 - height同一Baran幂分母3adf0904…、同商3环类与精确Runge边界73aed40f…已推待整合；hK1真3p与两Weil乘子f65b2017…已推待登记；第二Frey在固定实四次域的两三位有不同潜约化型，确有真实非CM seed，继续求共同模p约束。
 - global循环二挠/KLZ21f40383…、真9/p方向e80b4cde…待全文登记；全矩逐类3043db29…已并R2011。固定81全旋转b7f3cbd…及二尖jets/反向判别式界db741682…已推，root正全文核与BSV范围；新的六层固定CM构造覆盖整/非整J，继续证明真正秩或高度消费者。
 - 小旋转ℓ2/3的cf338090…和j0真六邻41b593dd…已root读；不外推小ℓMazurpacket。一般余类7f98a381…/51dea5ed…归一待付。
