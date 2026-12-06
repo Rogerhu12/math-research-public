@@ -1,0 +1,56 @@
+{
+  "controls": [
+    4
+  ],
+  "measured_control_plan": [
+    "parameters/H020_fixed30_measured_fourth_control_from_the_original_curve_sources_4f20805d.json",
+    "f07d3e62f772ef452b937401686ac204aa5394739c788d76dc71e86d817535be"
+  ],
+  "fine_manifest": {
+    "path": "results/runs/47647018622/extension-1-H020-30-fixed-control-4-midplane-peak-from-original-curve-sources/run.json",
+    "ref": "cf160c30e353d98b733bd0b7f43ab1e6aafabf58",
+    "bytes": 24873,
+    "sha256": "92d47985d9683f99bedbb7b8f6cd4ffa2352a2a6e5e728f7d76dd5ec35e8febf"
+  },
+  "fine_case": "H020-30-fixed-control-4-midplane-peak-from-original-curve-sources",
+  "fine_archive": {
+    "run_id": 47647018622,
+    "job_id": 146074206550,
+    "source_commit": "1a687f576b2cd92b7d747ed0930294979ddc75f4",
+    "archive_name": "q151-extension-47647018622-1-H020-30-fixed-control-4-midplane-peak-from-original-curve-sources",
+    "archive_id": 15991458331,
+    "archive_bytes": 215532215,
+    "archive_sha256": "5e359144d4580c998ba6c6eae0154da0adede0a82547599a7765455bde52bb5e"
+  },
+  "fine_members": {
+    "curve_identity.json": {
+      "path": "results/runs/47647018622/extension-1-H020-30-fixed-control-4-midplane-peak-from-original-curve-sources/output/curve_identity.json",
+      "ref": "cf160c30e353d98b733bd0b7f43ab1e6aafabf58",
+      "bytes": 9340,
+      "sha256": "6e659eceafa1866ff3378008d7807112d2de2cdeac4995971a554c6fe3fb86ce"
+    },
+    "H020_fixed30_i04_measured_material_response_and_cursor.json": {
+      "path": "results/runs/47647018622/extension-1-H020-30-fixed-control-4-midplane-peak-from-original-curve-sources/output/H020_fixed30_i04_measured_material_response_and_cursor.json",
+      "ref": "cf160c30e353d98b733bd0b7f43ab1e6aafabf58",
+      "bytes": 4339,
+      "sha256": "f435b0be2934b287b3cd3847771ac8ed7fd380190712fa0dc9a601f382c46cab"
+    },
+    "fields/i04/material_midpoint_responses.json": {
+      "path": "results/runs/47647018622/extension-1-H020-30-fixed-control-4-midplane-peak-from-original-curve-sources/output/fields/i04/material_midpoint_responses.json",
+      "ref": "cf160c30e353d98b733bd0b7f43ab1e6aafabf58",
+      "bytes": 21345,
+      "sha256": "c99c1ae35630f0ee2595d3652fce3a5d24177f036b71b434f6dfff266ddfe005"
+    }
+  },
+  "accepted_fine_field": {
+    "member": "correction/dbb7d10d251d231cc48a5b7d80e01a49505317090a6b4ce90b3d8c6955ff3910.npz",
+    "x_sha256": "dbb7d10d251d231cc48a5b7d80e01a49505317090a6b4ce90b3d8c6955ff3910",
+    "g_sha256": "ced5b0f6ea8065a8a02e479eafcac6710147a061e9acafe9fd0cedf3213a0d53",
+    "sha256": "9b6167979f805aa1feb02d84ddf5f1c93b14a17f61134ab71ab8aed00a73c8cf",
+    "iteration": 22
+  },
+  "operators": {
+    "scripts/amplitude_H010_fixed30_two_actual_intermediate_material_fields_4f20805d.py": "5ebfa0539f586e26e304d596d4bda09506ec393bbcadda1705a66554293c2dc9",
+    "scripts/amplitude_H020_fixed30_measured_fourth_control_from_the_original_curve_sources_4f20805d.py": "e6a50e155d7a8c471fedffa26c83f182929cd297d030b20232f2262e0a79a478"
+  }
+}

@@ -402,3 +402,24 @@ node scripts/receive_H010_fixed45_full_amplitude_and_fourth_control_at_the_measu
 ### 第283批：0.6 mm固定指距自由端的原档接收
 
 入口 `scripts/read_H060_fixed_free_4131_measured_259_archive_after_80_degrees_4f20805d.py` 使用同名参数文件，完整命令见 `results/source_receipts/public_batch_283_sources_4f20805d.json` 的 `jobs`。它只下载、逐签核对并读取#259已保存数值档；同原17个已发布控制重合的历史不重新输出为新增计算，且仅在实际有145节点并返0°时才标记完成首圈。
+
+
+### 第284批：同角步长与单个定幅场的正式接收
+
+在本工程目录执行；两个接收器均输出JSON到标准输出，但第一个接收参数文件、第二个接收工程目录：
+
+```sh
+node scripts/receive_contact_H060_soft_sync_90_two_actual_half_steps_and_common_control_response_4f20805d.mjs parameters/receive_contact_H060_soft_sync_90_two_actual_half_steps_and_common_control_response_4f20805d.json
+node scripts/receive_H020_fixed30_fourth_control_measured_membrane_energy_and_middle_surface_peak_4f20805d.mjs .
+```
+
+四项任务的完整入口与SHA-256列于 `results/source_receipts/public_batch_284_sources_4f20805d.json`。H080返310°恢复原四峰窗定义后，旧块owner与数组仍逐项相等才可续；H020/30只取原i4、本厚自然矩阵、原24行完整源和同一C/S约束。两个接收器不新增平衡或源积分。
+
+两个新增接收器的入口如下。原小文件先按参数中的不可变提交与哈希恢复；两者只读原输出，均向标准输出写正式JSON：
+
+```sh
+node scripts/receive_contact_H060_fixed_free_actual_85_and_90_from_4131_held_path_4f20805d.mjs parameters/receive_contact_H060_fixed_free_actual_85_and_90_from_4131_held_path_4f20805d.json
+node scripts/receive_sixteen_grip_load_bounds_with_actual_570_controls_4f20805d.mjs .
+```
+
+H060固定自由续算取 `parameters/contact_H060_fixed_free_4131_from_measured_95_candidate_through_120_4f20805d_job.json`。它首先核#259原19节点、实际95°候选的x及同场G5梯度与两个已签参考矩阵索引；仅i19至i24继续求解。H020/90纯读沿用第282批完全相同的参数和入口，若该批排队项稍后也完成，不重复计数。各次源、空间和角步比较分别记录；近零矩只保留实测绝差与原相对差，不改写为2%通过。

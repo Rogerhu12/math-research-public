@@ -1,0 +1,49 @@
+{
+  "schema": "contact_H060_fixed_free_actual_85_and_90_from_4131_held_path",
+  "reader_archive": {
+    "id": 15992180184,
+    "name": "q151-extension-47658602810-1-read-H060-fixed-free-actual-4131-archive-from-80-degrees",
+    "bytes": 8012,
+    "sha256": "f5acfd1f5b0c4bb8b837868dff8e91a2d36e35a4b3cbccfb2f4fdd19bce1530c",
+    "source": "70d2e6af8aeed19522df8b31e6cae2dd5df28bf7",
+    "run": 47658602810
+  },
+  "inputs": {
+    "manifest": {
+      "path": "results/runs/47658602810/extension-1-read-H060-fixed-free-actual-4131-archive-from-80-degrees/run.json",
+      "publication": "0596704b1a860a71453704c4f135c867df0149a4",
+      "bytes": 2191,
+      "sha256": "0d72d514e54afc6c52009614e7b45485f185f07ea1a9aee24f986327ec04cd88"
+    },
+    "header": {
+      "path": "results/runs/47658602810/extension-1-read-H060-fixed-free-actual-4131-archive-from-80-degrees/output/H060_fixed_free_4131_from_80_actual_prefix_and_stop.json",
+      "publication": "0596704b1a860a71453704c4f135c867df0149a4",
+      "bytes": 7561,
+      "sha256": "10d1d4c2d013082e701aef321572e539bc9fd1fb048577da1f45979e3a3c1da8"
+    },
+    "rows": {
+      "path": "results/runs/47658602810/extension-1-read-H060-fixed-free-actual-4131-archive-from-80-degrees/output/new_controls_017_to_018.json",
+      "publication": "0596704b1a860a71453704c4f135c867df0149a4",
+      "bytes": 3812,
+      "sha256": "4ce4cd8e1d9250b5598adde485e98b6b88a646adcf732f67c3ca178cd6b0407a"
+    },
+    "reader": {
+      "path": "parameters/read_H060_fixed_free_4131_measured_259_archive_after_80_degrees_4f20805d.json",
+      "publication": "70d2e6af8aeed19522df8b31e6cae2dd5df28bf7",
+      "bytes": 1907,
+      "sha256": "ce81e613e9edac0e5d2f8f7f0cf5f1b52fea66315796447789fb0f4ab2047281"
+    },
+    "previous": {
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_568_controls_4f20805d.json",
+      "publication": "70d2e6af8aeed19522df8b31e6cae2dd5df28bf7",
+      "bytes": 38442,
+      "sha256": "b4f71d128f58f1621d687af0d3115455524a061b5479b4177dfef4c8e6763bc2"
+    },
+    "bridge": {
+      "path": "results/source_receipts/contact_H060_fixed_free_out80_chronological_and_local_source_responses_4f20805d.json",
+      "publication": "70d2e6af8aeed19522df8b31e6cae2dd5df28bf7",
+      "bytes": 9968,
+      "sha256": "331ca2de7d224dfdde31bd11433841798e0eda8a24e9fcdebf4f028fe5029cb6"
+    }
+  }
+}

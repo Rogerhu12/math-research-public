@@ -1,0 +1,50 @@
+{
+  "schema": "H020_fixed30_fourth_control_measured_membrane_energy_and_middle_surface_peak_4f20805d",
+  "archive": {
+    "run_id": 47647018622,
+    "job_id": 146074206550,
+    "source_commit": "1a687f576b2cd92b7d747ed0930294979ddc75f4",
+    "archive_id": 15991458331,
+    "archive_name": "q151-extension-47647018622-1-H020-30-fixed-control-4-midplane-peak-from-original-curve-sources",
+    "archive_bytes": 215532215,
+    "archive_sha256": "5e359144d4580c998ba6c6eae0154da0adede0a82547599a7765455bde52bb5e"
+  },
+  "sources": {
+    "manifest": {
+      "path": "results/runs/47647018622/extension-1-H020-30-fixed-control-4-midplane-peak-from-original-curve-sources/run.json",
+      "ref": "cf160c30e353d98b733bd0b7f43ab1e6aafabf58",
+      "bytes": 24873,
+      "sha256": "92d47985d9683f99bedbb7b8f6cd4ffa2352a2a6e5e728f7d76dd5ec35e8febf"
+    },
+    "summary": {
+      "path": "results/runs/47647018622/extension-1-H020-30-fixed-control-4-midplane-peak-from-original-curve-sources/output/H020_fixed30_i04_measured_material_response_and_cursor.json",
+      "ref": "cf160c30e353d98b733bd0b7f43ab1e6aafabf58",
+      "bytes": 4339,
+      "sha256": "f435b0be2934b287b3cd3847771ac8ed7fd380190712fa0dc9a601f382c46cab"
+    },
+    "request": {
+      "path": "parameters/H020_fixed30_measured_fourth_control_from_the_original_curve_sources_4f20805d.json",
+      "ref": "1a687f576b2cd92b7d747ed0930294979ddc75f4",
+      "bytes": 2918,
+      "sha256": "f07d3e62f772ef452b937401686ac204aa5394739c788d76dc71e86d817535be"
+    },
+    "coarse": {
+      "path": "results/runs/47191054342/extension-1-H150-h020-actual-L2-positive-i3-to12/output/points/H150_h020-a30-i04/point_result.json",
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "bytes": 7831,
+      "sha256": "d5a518bd3c0c525af33b88428738a2dc10acea7576e98c6f26c48056099c78bc"
+    },
+    "response": {
+      "path": "results/runs/47647018622/extension-1-H020-30-fixed-control-4-midplane-peak-from-original-curve-sources/output/fields/i04/material_midpoint_responses.json",
+      "ref": "cf160c30e353d98b733bd0b7f43ab1e6aafabf58",
+      "bytes": 21345,
+      "sha256": "c99c1ae35630f0ee2595d3652fce3a5d24177f036b71b434f6dfff266ddfe005"
+    },
+    "identity": {
+      "path": "results/runs/47647018622/extension-1-H020-30-fixed-control-4-midplane-peak-from-original-curve-sources/output/curve_identity.json",
+      "ref": "cf160c30e353d98b733bd0b7f43ab1e6aafabf58",
+      "bytes": 9340,
+      "sha256": "6e659eceafa1866ff3378008d7807112d2de2cdeac4995971a554c6fe3fb86ce"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "H020-30-fourth-fixed-control-between-its-two-actual-material-responses",
+  "script": "amplitude_H020_fixed30_fourth_control_in_its_original_intermediate_material_space_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H020_fixed30_fourth_control_in_its_original_intermediate_material_space_4f20805d.json",
+    "--plan-sha",
+    "f2b1f2bd3e03e17d40d44e87e70aa5bf1a6def95d0861d594e5816b579f69c54",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "265"
+  ]
+}

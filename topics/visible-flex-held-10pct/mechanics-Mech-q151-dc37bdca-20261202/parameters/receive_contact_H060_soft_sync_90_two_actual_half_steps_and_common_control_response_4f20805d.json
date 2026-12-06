@@ -1,0 +1,44 @@
+{
+  "reader_job": "read-H060-soft-sync-actual-85-to-90-half-steps-and-dual-source-response",
+  "reader_archive": {
+    "run_id": 47658027162,
+    "source_commit": "54eb91b43150048909e56580cd024906ce1f4a91",
+    "job_id": 146108934834,
+    "archive_id": 15991666378,
+    "archive_bytes": 10852,
+    "archive_sha256": "b7deb728b69e1f9f4084b574a8917281aa7c3c4be0ee7070f773bd084da28ba2",
+    "archive_name": "q151-extension-47658027162-1-read-H060-soft-sync-actual-85-to-90-half-steps-and-dual-source-response"
+  },
+  "inputs": {
+    "manifest": {
+      "path": "results/runs/47658027162/extension-1-read-H060-soft-sync-actual-85-to-90-half-steps-and-dual-source-response/run.json",
+      "publication": "01407d73c1dbb027c451377ee0989c218c2cd872",
+      "bytes": 2242,
+      "sha256": "0b5e98d4a3a470397a7a11e6d99bb41dd9d0fc45d55f95aaeacc86758eaa7e45"
+    },
+    "comparison": {
+      "path": "results/runs/47658027162/extension-1-read-H060-soft-sync-actual-85-to-90-half-steps-and-dual-source-response/output/H060_soft_sync_same_parent_two_half_steps_and_90_degree_response.json",
+      "publication": "01407d73c1dbb027c451377ee0989c218c2cd872",
+      "bytes": 28622,
+      "sha256": "f79973669fcad40b3545c1ee1d4ac919d1438f74bb78457a188fa689e1c4b6de"
+    },
+    "members": {
+      "path": "results/runs/47658027162/extension-1-read-H060-soft-sync-actual-85-to-90-half-steps-and-dual-source-response/output/original_half_step_member_signatures.json",
+      "publication": "01407d73c1dbb027c451377ee0989c218c2cd872",
+      "bytes": 4083,
+      "sha256": "d60e6864548951289bdccbed309359d7ac06884325d669a655e11cdf7aba4d3b"
+    },
+    "reader_plan": {
+      "path": "parameters/read_H060_compliant_sync_85_to_90_measured_half_step_response_4f20805d.json",
+      "publication": "54eb91b43150048909e56580cd024906ce1f4a91",
+      "bytes": 2022,
+      "sha256": "cd40963a2a339c31e4d9c328dce4ff8683359adcc31caa58181a6714ce762923"
+    },
+    "segment": {
+      "path": "parameters/contact_H060_soft_sync_actual85_to90_two_half_steps_4f20805d.json",
+      "publication": "4472084f429e94ec09963f132da18626b1efafa7",
+      "bytes": 1965,
+      "sha256": "d290eeef6ae1dcfbccf1a124096eae4cf22c5ecd292115649d45a036e8c4d603"
+    }
+  }
+}

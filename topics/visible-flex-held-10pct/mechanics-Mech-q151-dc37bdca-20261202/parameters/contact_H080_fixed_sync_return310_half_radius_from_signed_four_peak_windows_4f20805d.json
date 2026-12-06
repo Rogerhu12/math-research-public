@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "plan_path": "parameters/contact_H080_fixed_sync_return310_half_radius_from_signed_four_peak_windows_4f20805d.json",
+  "parent_plan": [
+    "parameters/contact_H080_fixed_sync_return310_three_measured_strain_peaks_12_displacements_4f20805d.json",
+    "8d2d9a5982a38d6d189a701fbe537f14876efda8362ba1a677d9ee3edd047728"
+  ],
+  "accepted": [
+    "results/contact_H080_fixed_sync_return310_four_actual_peak_windows_and_face_response_4f20805d.json",
+    "09be632c870d5054076a06624ec7b103cbb54f69523ed8a765476b6cba46076f"
+  ],
+  "archive": {
+    "archive_id": 15987570927,
+    "archive_bytes": 799267,
+    "archive_sha256": "f1b781f39f7ce27dc7ecdce41a0211c94d725c696382e0155bb015f4910ddf69",
+    "run_id": 47624028778,
+    "job_id": 146001967700,
+    "source_commit": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d",
+    "archive_name": "q151-extension-47624028778-1-contact-H080-fixed-sync-return310-three-peak-windows-12-Cartesian-directions"
+  },
+  "members": {
+    "measured_return310_displacement_space_comparison.json": {
+      "bytes": 28708,
+      "sha256": "993bac6bfe58a4ca129384130c8a90a442b9b771d4483e6a807c40f8b8ce4c90"
+    },
+    "new_material_work/identity.json": {
+      "bytes": 7362,
+      "sha256": "cb710538876cc1074cff69bae30a74f9180aaf73fcc831dc17828d1d9afb88ff"
+    },
+    "new_material_work/reference_arrays/g.npz": {
+      "bytes": 299,
+      "sha256": "f29cbf5004d14fc1fb96d3acb882049d774c4f58a82bafa9ebd807ea537b5ba4"
+    },
+    "new_material_work/reference_arrays/gram.npz": {
+      "bytes": 653,
+      "sha256": "c2d9ad1ec279ba5a5affb178f40299c23682c75b772f6beb100be8409e4dd1a7"
+    },
+    "new_material_work/reference_arrays/source_map.npz": {
+      "bytes": 861,
+      "sha256": "4a37f918004ea03cb12ecc883ac2da6134c23921a33bb6941c0417c085028db7"
+    },
+    "new_natural_frame/identity.json": {
+      "bytes": 8101,
+      "sha256": "94b2d9c86fae6bcdd88b5e5d7f3c70e4061e8d4ce0c5cd9b65078d90e4896b97"
+    },
+    "new_natural_frame/reference_arrays/cross.npz": {
+      "bytes": 287646,
+      "sha256": "df97cbc4f1c79aac2e4ab68b80c0ae722285e7bc154f34d2c4a0b87f9b8d2f69"
+    },
+    "new_natural_frame/reference_arrays/local.npz": {
+      "bytes": 1371,
+      "sha256": "96b5531a26b678c9e995e1cfa71f68c3825fc90eb235d3c320bc09bb9d52516e"
+    },
+    "new_natural_frame/reference_arrays/small.npz": {
+      "bytes": 629,
+      "sha256": "be0987729977d784f92c3fb9cd17d95f5c5ce17cb522f16a0cfa87aa24921931"
+    },
+    "new_natural_frame/reference_arrays/top.npz": {
+      "bytes": 334351,
+      "sha256": "f1b4a39051848a532df1916979e81d0ebb6767cbce879a2a0eb97eb3b10bcb94"
+    },
+    "peak_field/progress.json": {
+      "bytes": 11332,
+      "sha256": "a4685467e65d4043a0bf53c2fe95f540e1e00b891be0988fcafe9bd41465d41f"
+    },
+    "peak_field/reference_arrays/contact_gradient.npz": {
+      "bytes": 27643,
+      "sha256": "bd2d9c302cd5fecbdd13991ba1313fe7358707f44170b0eaa7eb7f0161545ab6"
+    },
+    "peak_field/reference_arrays/contact_travel_gradient.npz": {
+      "bytes": 223,
+      "sha256": "367041ddedadd2913a627137a00a3c3598374d7e07c562cff43f2e0173e963f2"
+    },
+    "peak_field/reference_arrays/fixed_gap_travel.npz": {
+      "bytes": 209,
+      "sha256": "265fda8cbd5367c1a5c00c73cb307ec68cd7b67a92c51757ada4825b6108db3a"
+    },
+    "peak_field/reference_arrays/projected_total.npz": {
+      "bytes": 27547,
+      "sha256": "0afa30e1c35428e05780c8f96a2ffbb0dcf4b706337141383c4f42fa14c3c111"
+    },
+    "peak_field/reference_arrays/shell_gradient.npz": {
+      "bytes": 28065,
+      "sha256": "3593ac3d2cf8edf372a467e19c49c67275d30aaf6c45937290844865bbd3bf5b"
+    },
+    "peak_field/states/76d7dbcf844415f3d33f435e0bb862020ce58f4f0994cac2ae33213fc124847f.npz": {
+      "bytes": 33657,
+      "sha256": "76d7dbcf844415f3d33f435e0bb862020ce58f4f0994cac2ae33213fc124847f"
+    },
+    "peak_field/terminal.json": {
+      "bytes": 16177,
+      "sha256": "67703531dae2783f12e8c63f87fcadd98603c938313cfacd911f288d618d7b4a"
+    }
+  },
+  "operators": {
+    "scripts/contact_H080_fixed_sync_return310_half_radius_at_common_surface_extremum_4f20805d.py": "7145548a7c390f7c5a6bfcd3d3d1d7b8d2a4605aca539ea181e36646522acfd6",
+    "scripts/contact_H080_sync_return310_M24_pressure36_4f20805d.py": "20103470ed38ca9e830c835e7a7352ac561071744903beba8d424ad0e89e9159",
+    "scripts/contact_footprint_shell_embedding_4f20805d.py": "eb3d743a3afa7c40126c38d7df7eef9365208bbb291151a9b8c07b9c32e16ae2",
+    "scripts/contact_H040_strain_peak_material_windows_4f20805d.py": "c1ded65f5cfba3b6f9b5711f0cc39a274ad3abb16de72e0d963072e49b9c422b",
+    "scripts/contact_H080_fixed_sync_return310_three_measured_strain_peaks_12_displacements_4f20805d.py": "dc19a81487ca450769cd680a4ec0c2d32faa523bee242bdb0b65a7c672943fb6",
+    "scripts/contact_H080_return310_use_physical_constructor_at_the_new_half_radius_peak_4f20805d.py": "8e7a36726f3131075f62d5f844d3b2f4677ffdb577d026c2871c36d11e694422",
+    "scripts/contact_H080_fixed_sync_return310_half_radius_from_signed_four_peak_windows_4f20805d.py": "88a7a548bff2ef153940d1ec65086e211cb5380d78d7873e48cb992861be0f71"
+  },
+  "study": {
+    "retained_allowed": 3596,
+    "appended_Cartesian_directions": 3,
+    "new_allowed": 3599,
+    "control_deg": 310,
+    "principal_surfaces": [
+      "exterior_min",
+      "interior_max"
+    ],
+    "radius_fraction_of_previous_surface_window": 0.5,
+    "source": "g5t2048",
+    "face_grid": [
+      96,
+      512
+    ]
+  },
+  "original_plan": [
+    "parameters/contact_H080_fixed_sync_return310_half_radius_at_common_surface_extremum_4f20805d.json",
+    "b7b44b3e47d1d81e9c2e6f36f86dc8f00c66df566e258bafdc24cd539d29e375"
+  ],
+  "startup_stop": [
+    "results/runs/47651391913/extension-1-contact-H080-fixed-sync-return310-refine-common-face-peak-at-half-radius/output/failure_return310_narrow_shoulder.json",
+    "77fbc1ff140ff131252bb08efc8a90613ec05987a45fbedc3791eb6a06aa77e0"
+  ],
+  "constructor_plan": [
+    "parameters/contact_H080_return310_use_physical_constructor_at_the_new_half_radius_peak_4f20805d.json",
+    "e5c9d174ae629d7965545d63268cbfe3789d7af12374d395f38070aff18b6834"
+  ],
+  "retained_owner_stop": [
+    "results/runs/47654926914/extension-1-contact-H080-fixed-sync-return310-narrow-peak-original-material-constructor/output/failure_narrow_shoulder_constructor.json",
+    "a0b6cba629a13b639d03e861b6d3108b7e74caeab3ff72ea3d183597a7ff900e"
+  ],
+  "scope": "Use the original four measured windows to restore the two completed material blocks. The added half-radius shoulder window uses the registered physical constructor."
+}
