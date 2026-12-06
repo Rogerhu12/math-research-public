@@ -1,0 +1,57 @@
+name: Couple fixed cap metrics to true vertex balls and positive stars
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/run-complete-stadium-cap-material-rim-and-opposite-balls-20261206.txt']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual-cap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_couple_the_complete_upper_material_metric_to_both_opposite_balls_positive_stars_and_four_marked_positions.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_four_complete_registered_cap_meshes_in_their_edge_length_kernel_and_restore_every_material_subface.py
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_every_upper_material_rim_subedge_and_fit_one_rigid_placement_to_the_full_hard_receiver.py
+      - name: Restore exact source metrics, true world overlays and four complete mesh branches
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = 54ea7190110fd3437ef032ea4d51363d401ac264
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_continue_four_complete_registered_cap_meshes_in_their_edge_length_kernel_and_restore_every_material_subface.py)" = c5f2f6820b9442e06d547f1507d6d7f6bb55343f
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_restore_every_upper_material_rim_subedge_and_fit_one_rigid_placement_to_the_full_hard_receiver.py)" = a01af26164d24e39f6f6d0f454f309b072919024
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_couple_the_complete_upper_material_metric_to_both_opposite_balls_positive_stars_and_four_marked_positions.py)" = 84bb1175dc185a9dcb09758877c69611f9bf8876
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16013771497/zip" > "$RUNNER_TEMP/caps.zip"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16013697097/zip" > "$RUNNER_TEMP/curved.zip"
+          echo "a13d308afedbe207abfff2dbcde5788f70ad0ada46b96fbb66d863d40858930a  $RUNNER_TEMP/caps.zip" | sha256sum -c -
+          echo "79d8441609b071625d3dff261347cfb57859cea5fcef117d0d448794ba590a6e  $RUNNER_TEMP/curved.zip" | sha256sum -c -
+          mkdir -p inputs/planar inputs/curved
+          unzip -q "$RUNNER_TEMP/caps.zip" -d inputs/planar
+          unzip -q "$RUNNER_TEMP/curved.zip" -d inputs/curved
+      - name: Project real deforming cap positions back to all true material lengths
+        run: |
+          python3 -m venv "$RUNNER_TEMP/flex"
+          "$RUNNER_TEMP/flex/bin/pip" install --only-binary=:all: numpy==2.5.5 scipy==1.18.1
+          "$RUNNER_TEMP/flex/bin/python" topics/visible-flex-new-mechanism/scripts/r940_couple_the_complete_upper_material_metric_to_both_opposite_balls_positive_stars_and_four_marked_positions.py --input inputs --out fields
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: coupled-whole-caps-vertex-directors-true-material-edge-lengths-and-all-ball-prices
+          path: fields/
+          if-no-files-found: error
+          retention-days: 45
