@@ -7877,6 +7877,14 @@
       "producer_script": "amplitude_selected_positive_peak_fields_from_verified_source_shards_4f20805d.py"
     },
     {
+      "path": "results/runs/47624028778/extension-1-H040-actual-selected-positive-amplitudes-with-matching-source-gradients/run.json",
+      "bytes": 66755,
+      "sha256": "65adb6978a276ff49e0efb77b1aaa07c46dca4fad5d5ab025252f12b2857a28f",
+      "git_blob": "464aa654f899e67132a4ad6fb7dacd4db5067791",
+      "source_commit": "5a63c3d9a97c535b84cc07530e8a3c457d38a0f7",
+      "producer_script": "amplitude_selected_positive_peak_fields_from_verified_source_shards_4f20805d.py"
+    },
+    {
       "path": "results/runs/47624028778/extension-1-contact-H080-fixed-sync-return310-three-peak-windows-12-Cartesian-directions/run.json",
       "bytes": 7122,
       "sha256": "630b142dd7c06d20170f77138639530afe096611cc8c3dbd114b6d21b7619067",

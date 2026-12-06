@@ -1,0 +1,8 @@
+{
+  "source_commit": "5a63c3d9a97c535b84cc07530e8a3c457d38a0f7",
+  "retained_current_manifest": "results/runs/47648650616/extension-1-read-K81-M11-saddle-completed-source-progress-and-original-stop/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 66755,
+  "tracked_directory_before_bytes": 199172362,
+  "registry_sha256": "daf878daa6cd616dffc4b180f4abb94a3d25ca961b81a564c3e795bf2e22004d"
+}
