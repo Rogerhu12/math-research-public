@@ -2,5 +2,12 @@
   "status": "running new Green and cap-interface observations; no whole inverse",
   "run": "47668527864",
   "parts": {},
-  "seconds": 0.001
+  "seconds": 2920.978,
+  "identity": {
+    "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+    "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+    "eta": 0.000004061398403453756,
+    "lambdaMetric": 6.581255954053919e-7,
+    "lambdaKW": -4.361545677185582e-14
+  }
 }
