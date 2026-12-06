@@ -106,3 +106,5 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
  if(!process.argv[2])throw Error('Supply an output directory.');
  console.log(JSON.stringify(await regenerate(process.argv[2])));
 }
+
+export {collector as scalarNodeCollector,writeParts as encodeIntegerScalarColumns};
