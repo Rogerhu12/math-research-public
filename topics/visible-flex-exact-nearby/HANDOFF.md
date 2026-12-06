@@ -36,8 +36,8 @@ q,qτ,qττ五次Hermite积两次，中央[5.05,6]双矩bubble补末v,p，v degr
 旧Green矩阵采样ρ=1.28317、直接C9二径导flux残1.249失败保留。新Beltrami全圆柱判据c9f36093是另一条充分路，不因当前能量路线弃其输入。冻结Z角实/strip.017严格界c5ad3fd1/fdb0b8d1，|Z|<1.999479957、|Zθ|<.361773312。
 
 1. root联合run **47682212711**（9f6e6a497d762c72b96d8bbbda305e5a01a6b841，17:57）在再生唯一场后用2048角/1023留模、Green时间4阶、真F时间6阶，同时付连续Green、signed j0..7 F/两真cap、相关复ReD及Gauss area constant。H*为FE C1 cubic加**逐片精确均值flux修正**，Φ*由真Pt有限多项式积分并线性消总通量，两cut连续；全部角尾/别名/弃时间幂收费。旧run47680244956在未完再生时取消替换，job146179370414已确认cancelled，没有成功证重跑。新报告尚无全价。
-2. 固定C9与未改mean cubic全径梯度差已真证797aad71：δτ<.014723707，δθ<.001245899；另加本run meanδ。固定KW实际闭根分层面积727bcec6给a0∫χsech²dμ>1.41390。共形Killing Bochner能量把e^j有效profile差变为C0费，未假定真Green Hessian。
-3. **新D3真轴/能量路线由amplitude准备R502**：在实际闭aug根Kγ=1+κe^jZ、|κ|≤1e−4，真实共形柱f的三重Fourier逆与mean ODE逐步控|X|γ，纯L²梯度误差可证配对。kernel/2π归一已root独核；最终正式编号/严格门须读完成稿，不能借推导中值当已过实场门。
+2. 固定C9与未改mean cubic全径梯度差已真证797aad71：δτ<.014723707，δθ<.001245899；另加本run meanδ。**18:34勘误**：amplitude查出bulk/分层north公式误用y(s1)/y(s)，真为√[y(2s1)/y(2s)]；727bcec6的1.41390及旧.58962、R502依赖的E_G .81381门暂停，待纠正重算。共形Killing Bochner能量把e^j有效profile差变为C0费，未假定真Green Hessian。
+3. **R502 218a5831三重真轴/能量路线**：在实际闭aug根Kγ=1+κe^jZ、|κ|≤1e−4，真实共形柱f的三重Fourier逆与mean ODE逐步控|X|γ，纯L²梯度误差可证配对。kernel/2π归一已root独核；真轴界与独立纯material Var/E判据不受north积分勘误影响，第一能量门暂撤。root通用energy转移/两帽费亦不受影响。
 4. full_matching **27ef0888**已正式完整Lax–Prager变分/极点有限能去奇/全局CK闭链；整个R484容许迹双真帽绝对Green能量<.000288542858，无需m<1/3。
 5. root **f7c2472b/229a4e04/c85ed1cd** 已付真实joint球导电矩阵ΔÃ<87e，e=ε+|c|≤2e−5；实际C9外极卷积薄片追加能量<.000001063，不能截断成常值。令Q=√[(Lbase+87e)T/a_min]，则完整E_G≤Q{hypot(Rs,Rθ)+87e Hmax+hypot[a_max(.014723707+meanδ),.001245899]}+.000290063。待联合run实际Rs/Rθ等代入；不需点态Green下界。详notes/2026-12-07-e68bc6c3-R487-green-energy-neighborhood.md。
 
