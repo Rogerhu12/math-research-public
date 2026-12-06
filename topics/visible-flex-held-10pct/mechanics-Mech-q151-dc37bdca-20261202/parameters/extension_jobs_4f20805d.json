@@ -1,111 +1,81 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "271: accept 528 actual grip controls and measured material/fold comparisons; continue two saved H020 90-degree candidates, resolve the H040 return105 hand load, and read two completed source archives.",
+  "purpose": "272: independently continue four specific unresolved amplitude quantities using accepted material fields and saved source cursors.",
   "jobs": [
     {
-      "name": "contact-H020-fixed-free-from-actual-85-and-saved-90-to-first-return",
-      "script": "contact_H020_two_free_yaw_from_measured_85_and_saved_90_trials_4f20805d.py",
+      "name": "H010-zero-angle-membrane-energy-at-eighth-actual-amplitude",
+      "script": "amplitude_H010_fixed_zero_membrane_candidate_i8_at_its_saved_G5_cursor_4f20805d.py",
       "args": [
-        "--registration",
-        "{task}/parameters/contact_H020_fixed_free_27phase_own_first_return_4f20805d.json",
-        "--registration-sha256",
-        "6ffcb8c01643dbd29eae7c0a5f1dd02bc2dd27c3715960172257483909cb8395",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H020_fixed_free_from_actual_85_and_saved_90_4f20805d.json",
-        "--resume-sha256",
-        "08e1d93e6eb08723d7c4cb1991ac1c854a5b0bb1a04728485f947d385644e972"
-      ]
-    },
-    {
-      "name": "contact-H020-soft-free-from-actual-85-and-saved-90-to-first-return",
-      "script": "contact_H020_two_free_yaw_from_measured_85_and_saved_90_trials_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H020_compliant_free_27phase_own_first_return_4f20805d.json",
-        "--registration-sha256",
-        "b94aa9dbfc41fe23748b7e8a32bfa814f627a81dbb6d101bff2e04d9cc648d51",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H020_soft_free_from_actual_85_and_saved_90_4f20805d.json",
-        "--resume-sha256",
-        "036662be0a5c22c8931585bf6fcc07fcc06de640597e545f55d68804301c299c"
-      ]
-    },
-    {
-      "name": "contact-H040-fixed-sync-return105-two-measured-pad-peaks",
-      "script": "contact_H040_fixed_sync_return105_two_actual_pressure_windows_4f20805d.py",
-      "args": [
         "--plan",
-        "{task}/parameters/contact_H040_fixed_sync_return105_two_actual_pressure_windows_4f20805d.json",
-        "--plan-sha256",
-        "b7196cdc98e5e2b9213890ed786fef0c424269c5d3a34c92a4c6f7c38204aea8",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4",
+        "parameters/H010_zero_angle_membrane_energy_i8_from_seventh_actual_iterate_4f20805d.json",
+        "--plan-sha",
+        "2892433459809e257e9b3cd9da7ff687b0fa205de0b30ee36fc3d0d7b9267c05",
+        "--max-steps",
+        "80",
         "--minutes",
         "268"
       ]
     },
     {
-      "name": "read-a60-M11-saddle-and-same-branch-minimum-after-original-matrix-replay",
-      "script": "read_a60_M11_saddle_after_restoring_the_original_affine_natural_matrix_4f20805d.py",
+      "name": "a90-M13-second-wall-saddle-from-537-original-G5-blocks-and-measured-well",
+      "script": "fold_a90_M13_second_wall_saddle_from_its_measured_537_G5_source_blocks_4f20805d.py",
       "args": [
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
         "--request",
-        "parameters/read_a60_M11_saddle_after_restoring_the_original_affine_natural_matrix_4f20805d.json",
+        "parameters/fold_a90_M13_second_wall_saddle_from_its_measured_537_G5_source_blocks_4f20805d.json",
         "--request-sha",
-        "4acb8c3e524bfdd74b35280248e2fb22303182afc6de63c64ef2cc0f53f741b1"
+        "3e1309c9d3469e3debfdd28738167f2039ec355767587471ea61bb6c448583ce",
+        "--minutes",
+        "265"
       ]
     },
     {
-      "name": "read-H010-30-degree-full-endpoint-after-actual-nineteenth-iterate-continuation",
-      "script": "read_H010_fixed30_actual_full_endpoint_after_its_saved_nineteenth_iterate_4f20805d.py",
+      "name": "a30-K81-M13-local-fold-from-both-actual-M11-critical-fields",
+      "script": "fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d.py",
       "args": [
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
         "--request",
-        "{task}/parameters/read_H010_fixed30_actual_full_endpoint_after_its_saved_nineteenth_iterate_4f20805d.json",
+        "parameters/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d.json",
         "--request-sha",
-        "2d49278dd4f5a6d20fbc8475d44a68414aa12b25dfe0870057c49dfa8110d68a"
+        "2135da29e5aaf5592df7668d78ebd1bdf85c566fa1c54cb7cd0aaa51af3f24bc",
+        "--minutes",
+        "265"
+      ]
+    },
+    {
+      "name": "D150-30-and-60-full-amplitude-in-the-actual-intermediate-material-space",
+      "script": "amplitude_D150_two_measured_full_fields_at_the_intermediate_3009_material_level_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_two_measured_full_fields_at_the_intermediate_3009_material_level_4f20805d.json",
+        "--plan-sha",
+        "ead8a17245ca8b1cb645358943baf40908ca3b55ba86418703c78236088e16ce",
+        "--max-steps",
+        "80",
+        "--minutes",
+        "265"
       ]
     }
   ]

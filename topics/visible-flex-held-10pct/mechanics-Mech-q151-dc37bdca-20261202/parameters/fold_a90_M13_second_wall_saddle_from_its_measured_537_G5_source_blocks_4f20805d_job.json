@@ -1,0 +1,18 @@
+{
+  "name": "a90-M13-second-wall-saddle-from-537-original-G5-blocks-and-measured-well",
+  "script": "fold_a90_M13_second_wall_saddle_from_its_measured_537_G5_source_blocks_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a90_M13_second_wall_saddle_from_its_measured_537_G5_source_blocks_4f20805d.json",
+    "--request-sha",
+    "3e1309c9d3469e3debfdd28738167f2039ec355767587471ea61bb6c448583ce",
+    "--minutes",
+    "265"
+  ]
+}

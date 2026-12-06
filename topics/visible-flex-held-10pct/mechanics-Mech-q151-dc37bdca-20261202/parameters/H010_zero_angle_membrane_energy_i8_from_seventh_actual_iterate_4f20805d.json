@@ -1,0 +1,38 @@
+{
+  "index": [
+    "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/original_material_control_index.json",
+    "0cd520ab1db8cb9318104aa725ab96019b8f02c5af7fffeebdaac362fab13698"
+  ],
+  "control": [
+    "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/control_08.json",
+    "b17774dd5cd204c83bf108741237e1afa48a63aa9a0a689250269a9b09758ead"
+  ],
+  "previous_fine_comparisons": {
+    "ref": "81b75b87c3bafa9de1e1df7162ef84b134407ffc",
+    "path": "results/source_receipts/H010_fixed0_actual_material_controls_4f20805d.json",
+    "bytes": 86496,
+    "sha256": "9c086cb18bbc338610b4040aedfec931a6eac930b130fadaca3c7aedd61ada42"
+  },
+  "previous_intermediate_comparisons": {
+    "ref": "9420d9cba2ef818a80f70356d1cbde7c4d61951b",
+    "path": "results/source_receipts/H010_fixed_zero_ten_measured_material_controls_at_three_displacement_levels_4f20805d.json",
+    "bytes": 61992,
+    "sha256": "b0b4515ba96c7c7769753e0c67d5c78ec15b339f1d4bffd4257b48e77bff73a7"
+  },
+  "row_replay": {
+    "path": "parameters/read_H010_fixed45_iteration80_with_original_natural_blocks_and_physical_rows_4f20805d.json",
+    "ref": "57cd53918315d82b79f53687597f9f5443a942a6",
+    "bytes": 1097,
+    "sha256": "84ec41be327195e0b34ab567837f0d6c3de31e2c08a150021d32fb5cdd781a26"
+  },
+  "operators": {
+    "scripts/amplitude_H010_H020_zero_angle_curves_from_own_saved_fields_4f20805d.py": "c7df097fb0c967170732ca449a77a510d7ee8eb3760a5f73f717000200a8950a",
+    "scripts/amplitude_H010_H020_zero_angle_original_material_sweep_4f20805d.py": "35281fcd29f54fd258b393e6ca735cc303e6015074eccbd9ca8018264a77d8b0",
+    "scripts/amplitude_H010_H020_zero_angle_preserved_curves_and_natural_origin_4f20805d.py": "8ebc400133ba278fe16c802a9a3013a22abd59d7fc11b824de629236e16b73f7",
+    "scripts/amplitude_H010_measured_chord_column_4f20805d.py": "de4bacd433b5f96cf0ee1a5b9fc090bbf6c69a52ce9fbe2d39bb5fe26fd00f72",
+    "scripts/amplitude_H010_common_field_chord_work_4f20805d.py": "667e67409fb6fad40900f2fd3533c88059a1b2875df9d144fc0832ca5b3fcd8b",
+    "scripts/read_H010_fixed45_iteration80_with_original_natural_blocks_and_physical_rows_4f20805d.py": "53781acd6a0d3aadd9209cbd0de624e1e422584449ff72c3055c73eb480c55c0",
+    "scripts/read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py": "0b1d8fc14e794f436eb3fbc438b4df62397ce77225ed82a322b149d472ce4437",
+    "scripts/amplitude_half_fields_shared_material_midpoint_sources_4f20805d.py": "7d104adca6617f23bc204f9b18d272bfc4a2ca439d48f3b5ce1c7ac0c3afd483"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "H010-zero-angle-membrane-energy-at-eighth-actual-amplitude",
+  "script": "amplitude_H010_fixed_zero_membrane_candidate_i8_at_its_saved_G5_cursor_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H010_zero_angle_membrane_energy_i8_from_seventh_actual_iterate_4f20805d.json",
+    "--plan-sha",
+    "2892433459809e257e9b3cd9da7ff687b0fa205de0b30ee36fc3d0d7b9267c05",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "268"
+  ]
+}

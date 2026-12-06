@@ -1,0 +1,20 @@
+{
+  "name": "D150-30-and-60-full-amplitude-in-the-actual-intermediate-material-space",
+  "script": "amplitude_D150_two_measured_full_fields_at_the_intermediate_3009_material_level_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_D150_two_measured_full_fields_at_the_intermediate_3009_material_level_4f20805d.json",
+    "--plan-sha",
+    "ead8a17245ca8b1cb645358943baf40908ca3b55ba86418703c78236088e16ce",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "265"
+  ]
+}
