@@ -114,9 +114,11 @@ R411 已严格排除**原 R395 正 metric 与冻结 p0**这一个组合，不能
 
 [R455](results/R455-two-negative-true-cosine-moments-on-the-same-high-double-pulse-disk.md) 以原R447完整字节输入的新弱能量观测，真证高端同一盘d1<−5.57e−6且d2<−7.90609e−6。原先首矩信号被点态压力宽度淹没的问题已通过内部势能法解决；run47583359374成功。[R457](results/R457-a-genuine-first-moment-zero-on-a-strip-of-strictly-positive-fourth-moment-defect.md) 已在t=0的闭低条真证d1(0,0)>8.6426e−6、d1(0,1/16)<−1.6439e−6。因此同一实际盘有d1=0且d2>3.9461e−6，而且该条任何首矩零都保d2正。[R458](results/R458-a-genuine-first-moment-zero-on-a-strip-of-strictly-negative-fourth-moment-defect.md) 已完成高条 $t=1,-1/16\le s\le0$：左端 $d_1>.00001231578687$，右端 $d_1<-.00000558008$，整条 $d_2<-3.1445036\cdot10^{-6}$。故该同一真实高条有第一矩零且第四矩负，所有首矩零都保后者。下一步仍须贯穿 $t$ 的整侧面或真实零集连接。两条完整 $s$ 侧的实际射幅与 $t=0,1$ 两横边整段射幅现已付；$s=+1$ 的新短条根及两极交叉通过，根环比较继续。不得用未证明连续的选根拼成路径；两个矩共同零之后仍须全C零。
 
-[R469](results/R469-a-wider-genuine-first-moment-continuum-and-a-horizontal-zero-exclusion.md) 原位扩至整个 $[11/32,9/16]\times[-1,1]$：两侧真首矩分别 $>244.6659964\cdot10^{-6}$ 和 $<-7.95318948455\cdot10^{-6}$，故同一紧连通零集横贯该完整频率带。t=0及t=1的两外四分之一均已真实排首矩零；低晚 $s\in[3/4,1]$ 有 $d_1<-.8829698266\cdot10^{-6}$。不拼未知连通分量，不假设连续选根；尚须将横贯零集接到实际d2异号区或取得相应二维边界度，再支付全部高矩。
+[R469](results/R469-a-wider-genuine-first-moment-continuum-and-a-horizontal-zero-exclusion.md) 原位扩至整个 $[1/4,21/32]\times[-1,1]$：两条s侧真实首矩严格异号，R467直接给横贯该完整频带的同一紧连通零集。两个t端首矩零限制于 $(-5/8,5/8)$；新低 $s\in[1/16,1/8]$ 的真实首矩零均有 $d_2>3.72283808\cdot10^{-6}$。仍须整二维度或实际零集连接，继而完整C。
 
 [R471](results/R471-averaged-shape-transfer-for-the-genuine-double-pulse-family.md) 从同一实际平均形及内部纬度能量把全R422矩输入费用由92/97先收为54/57、再收为43/46；后一步的实际平均能量和26纬度段节省已付。低条所有真实首矩零均有 $d_2>9.515508\cdot10^{-6}$，高条均有 $d_2<-8.713912\cdot10^{-6}$。这些仍是两条不同横边上的性质。
+
+[R477](results/R477-sixteen-genuine-frozen-rows-and-a-full-profile-gap.md) 对同一R455高盘付sup>.00191049696、L2>.00120876603的完整差；只改mean/前三非恒行保此下界，改metric会动高行，未排全族。R469真首零连通域已[1/4,21/32]，两t端首零限制于(−5/8,5/8)；新第八余弦横贯零集未与首矩零合一。
 
 R415–418 的有限真实开像及保已配头降整个加权尾、R420/421 的真实正 Airy 与跨轴算子都已存在。尚无包含当前完整残差的非线性球、同一几何紧类下的逐 $N$ 零列，或排除坏边界的真实极小化论证。R417 的局部可行方向不能替代这些全局费用。守端三前沿路线使用自身输入；完整负传播、全函数硬端约束和有限边框仍须在一个自洽成员上支付。
 
@@ -130,7 +132,7 @@ R415–418 的有限真实开像及保已配头降整个加权尾、R420/421 的
 
 [R473](results/R473-a-threefold-gripped-polar-disk-with-all-angular-matching-rows.md) 已另构造C3的真Hu模型及全模正极孔接：径向profile重新为 $2\mathbb N\cup3\mathbb N$ 选择，新增奇频中央谱隙>.16，辅助j2保留用于connector；完整3,6,9…及mean全部匹配。任意固定C3正规正极的非径向部分为 $O(r^3)$，故可插入真平开握并在固定外环光滑收敛。该外Cauchy没有被原封保持，后续闭合仍是额外问题。宏观m3候选继续求解；两个极若都插握，必须在同一个完整闭合修正中同时完成，并同时证明固定区直径和全时几何。
 
-[R475](results/R475-an-effective-high-frequency-arithmetic-gate-with-the-subprincipal-phase.md) 已给所选二次无理返回角的有效全高算术门：完整次主相位b/j与半整数格(2Z+1)/(4√5)有距离η，且余项R/j²受控时，显式J之后全部divisor≥2η/j；两阶平滑余项和真低Schur另行支付。此条件定理未授旧分段k输入的Maslov相位、FIO正常形、实际b或闭解。
+[R475](results/R475-an-effective-high-frequency-arithmetic-gate-with-the-subprincipal-phase.md) 已给所选二次无理返回角的有效全高算术门：完整次主相位b/j与半整数格(2Z+1)/(4√5)有距离η，且余项R/j²受控时，显式J之后全部divisor≥2η/j；一般奇A、判别式5仍为同一格点；R/j^(1+ε)和1+ε阶平滑余项给显式门，真低Schur另付。此条件定理未授旧分段k输入的Maslov相位、FIO正常形、实际b或闭解。
 
 **R474** 2b34e0d0已给任意固定非脐正二次极的真实小极帽全角q→p/mean图。椭圆共法全谱精确，|d|≤.08时极限预条件逆<1.205；真实有限R及非线性半径仍未量化，实际两极二阶修正已存。平握尚非此正极图。
 
@@ -149,3 +151,9 @@ R351 已给精确闭 $C^2$ 小支、固定有内点 $H$、$D<4.7,H$ 直径 $>1.5
 ## 工作与存储
 
 每个新结论或有意义的排除立即保存推送；原生非快进立即 pull --rebase 再推，环境失败时退避并用可用通道继续。每次成功 pull 比较根/题 README，仅读变动并将读号记 H，至少每小时原生同步；API读取不冒称 pull。H 小于10KB，主入口保持精简；源码/输入/哈希/回执留存，可再生大叶按配方清理，不重跑已成功证明。始终保留全局核对，达到完整标准以前继续。
+
+[R478](results/R478-two-genuine-threefold-polar-caps-with-full-quantitative-boundary-graphs.md) 已对实际weakGerm九模输入给两个真实完整三重正极帽：全模收缩、正规C²嵌入及完整边界图均已付；南/北相对b=A误差<2.843e−9/3.410e−9，真实北时钟差单独收费。中带仍为近解，全闭匹配未付。
+
+[R479](results/R479-the-complete-optical-rotation-row-and-both-regular-turning-derivatives.md) 给完整返回旋数微分的两支正平方权、两根正则归一PDE与全部端导数、隔正缓冲的双帽响应平滑传递；真实近解的3F项必须保入V，完整FIO余块/全低Schur和非线性零仍须支付。
+
+完整单值标量路线已有[固定Fourier/quintic输入](notes/2026-12-06-e68bc6c3-frozen-threefold-scalar-32-input.json)及[全角观察器](notes/2026-12-06-e68bc6c3-frozen-scalar-fourier-quintic-evaluator.mjs)。408段2040个径向选点上的全角多项式观察给F峰约.37961、W下界约.64741、Bθθ上界约−.34614；这些是浮点和径向选点，不是连续区间证。该试场跨段仅C²，光学高阶正规化另须平滑/高阶jet。新的单值v,p边值系统与同度量族18/25模交叉推进，不借伪径框闭合。
