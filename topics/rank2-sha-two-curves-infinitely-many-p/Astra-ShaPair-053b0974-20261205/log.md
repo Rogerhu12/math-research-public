@@ -286,3 +286,6 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 
 
 2026-12-06 20:31:17 UTC — R141 第一补篇经 root/global 全文独审：sigma addition 的符号、四 annihilator 的 gcd=1 算术刚化、旧变量分离和 rank2/4 的逐多项式基均核。20:19 native 恢复后已重建检出，公库 actual pull 成功且 README 无变；私库 signal9 后转 sparse-index 重试。旧 H 归档至 R142，原 first-moment 非零继续。
+
+
+2026-12-06 20:41:51 UTC — R141 第二补篇经 root/global 全文核：degree219原characteristic、even旧不变线、ordered Weyl lifts与both73-axis相位限制保留。root 269ms exact regular-trace复跑两γ均6+16i，另从原142-state算法重跑Q73,x2/x4均[2,0]。两原有限首矩反例也由两完整原脚本再算，严格限于其范围。Fay已native推adda0487，#85回执7464563472；继续实际角互反。

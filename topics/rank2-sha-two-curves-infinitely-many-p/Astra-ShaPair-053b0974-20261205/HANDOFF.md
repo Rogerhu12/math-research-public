@@ -40,13 +40,15 @@ R112对每个大研究p已供正密plus Q使真Z_Q非p次幂，但原c_p非零�
 
 [R141 第一补篇](results/R141-supplement-exact-ranks-at-two-related-auxiliary-labels.md)严格证明同 primitive 网在 c=−i(22−9i) 两辅助标号的 entrywise products，U_ar 矩阵秩恰2、P3_ar 恰4。保算术 addition 的 Bézout 相位，非原矩阵本身的秩；此二次关系尚不推出原线性 first moment 非零。
 
+[R141 第二补篇](results/R141-second-supplement-the-degree-82-reference-leg.md)给两 γ=9±i 的 exact S73∨(P137·Uγ)=2barδ73·P3(barδ73 z)，真 ordered 旧投影恢复 P219 及完整原群环。both73-axis 处只作固定 rational ratio，不独立造 arithmetic phase；root exact regular trace 两支均6+16i，Q73两标定均+2。额外 reference 锁同输入，未把原137 quotient首矩当此reading；[两有限反例](notes/original-first-moments-do-not-imply-each-other-at-every-prime.md)仅限相应断言范围。
+
 当前继续两个真实原约束的共同primitive73·137·Q网及原Bα到fixed marked范数的完整互反；主目标和后续整体目标均未完成。
 
 ## 实际同步与规则
 
 20:19:14 UTC native 恢复，但旧临时检出已清空；已重建本会 partial/sparse clones。public 2026-12-06 20:29:08 UTC actual pull 成功至8fe6c5df91f25e144e1a6cfb253850dfd99f0a95，公根/题面 blob 均未变。private 重建 clone 后首 pull 的 merge 被 signal9 中止，正改为 cone sparse-index 重试；最后先前成功为14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。旧 literal pull 502 与 API 退避历史均见归档；20:08:37 API403、20:23:42 唯一 probe 恢复。API读取不计 actual pull。
 
-- public_read_commit: 4e007485d85471a377700157497f98b557100362
+- public_read_commit: daf4a64a90991f05c24c8b9dd1a1ca9cc696ee50
 - private_read_commit: e09585c244d9bddb2a2ffe569155323d176bc19d
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

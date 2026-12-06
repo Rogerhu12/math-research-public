@@ -87,3 +87,6 @@ R142已在可避任何有限S的正密ray把原P,T投到同一fixed137-kernel非
 
 
 R141 第一补篇已给相关 b,cb 的 entrywise products 确切 rank2/4；它是二次 relation，不证明任一原线性 J-reading 非零。当前保实际 arithmetic gauge，继续原两旧字符的读取。
+
+
+R141 第二补篇已把原219全角写成原P137乘degree82参考腿后的真实ordered旧投影；额外参考取γZ，与137原measure的两独立ray labels不同。需要证明该固定stabilized reading受原137单首矩约束，或直接为两行提供非零；现有逐有限素数互相随零的说法已有两个实际反例，未排除充分大p的新定理。

@@ -195,3 +195,6 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 
 
 - [R141 第一补篇：相关两辅助标号的确切秩](results/R141-supplement-exact-ranks-at-two-related-auxiliary-labels.md)：真算术 addition 在共同 primitive 网给 U_ar/P3_ar 的 entrywise products 秩恰2/4；保原相位并逐旧变量证独立。二次矩阵关系不替代原线性角首矩非零。
+
+
+- [R141 第二补篇：degree82 参考腿的真实旧投影](results/R141-second-supplement-the-degree-82-reference-leg.md)：两 γ=9±i 严格给 S73∨(P137·Uγ)=2barδ73 C0，经原Θ恢复 P219 与完整原角；保两73轴上的 rational evaluation 和 Euler 分子。root/global 全 exact trace、原Q73两角均核；同输入参考腿尚不由原137首矩控制。
