@@ -1,0 +1,58 @@
+name: Repair all continuum cap clearances and verify the entire new U-shaped implicit reference
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-reprice-the-entire-finite-u-sphere-and-verify-all-five-exact-slabs-under-both-true-cap-rims.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 44
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: full-eccentric-u-core-and-three-translation-times-3
+          run-id: 47673095463
+          github-token: ${{ github.token }}
+          path: data
+      - name: Reprice against both true disks and retain all changed sites before the exact solve
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/243efd59ac99fcd23827f5ec9f58923604395645/topics/visible-flex-new-mechanism/scripts/r940_reprice_every_retained_u_site_against_the_continuous_translation_disks_and_add_the_complete_curved_hard_rim_sampling.py" -o repair.py
+          test "$(git hash-object repair.py)" = "5ff20669b781e8c498084491c8b89b3710e2362e"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/243efd59ac99fcd23827f5ec9f58923604395645/topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_flat_outer_annulus_and_four_planar_open_seats_on_a_finitely_bending_mixed_curvature_translation_disk.py" -o body.py
+          test "$(git hash-object body.py)" = "c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/243efd59ac99fcd23827f5ec9f58923604395645/topics/visible-flex-new-mechanism/scripts/r940_certify_the_whole_weighted_skin_level_and_its_topology_on_every_exact_regular_cell_of_a_true_initial_center_set.cpp" -o exact.cpp
+          test "$(git hash-object exact.cpp)" = "5940990cc3a810c7e52252a79eaff6262b5d626f"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/243efd59ac99fcd23827f5ec9f58923604395645/topics/visible-flex-new-mechanism/scripts/r940_bound_the_entire_weighted_site_diameter_and_the_radius_variance_on_every_pair_of_the_new_u_shaped_core.py" -o pair.py
+          test "$(git hash-object pair.py)" = "846beebdc66934c663a45a4e59bf0b123f4b7172"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy scipy
+          python -u repair.py data/actual-mixed-translation-disks-with-one-whole-u-shaped-center.npz output
+      - uses: actions/upload-artifact@v4
+        with:
+          name: corrected-u-site-definition-with-the-new-two-cap-rims
+          path: |
+            output/new-u-weights-and-the-physical-rim-supports.npz
+            output/true-rectangular-node-coordinate-grid.npz
+            output/repaired-weights.json
+          retention-days: 45
+      - name: Bound every real mixed cell, all pair variances, the whole size and five entire positive slabs
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libcgal-dev libgmp-dev libmpfr-dev
+          clang++ -std=c++17 -O1 -DCGAL_USE_GMPXX=1 exact.cpp -lgmpxx -lgmp -lmpfr -o exact
+          mkdir -p cert
+          python -u pair.py output/new-u-weights-and-the-physical-rim-supports.npz cert/directed-pair-budget.json 100000 9740
+          ./exact output/sites.bin cert/all-zero-and-slab-cells.json cert/small-radius-actual-power-sites.tsv
+          cat cert/all-zero-and-slab-cells.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: all-exact-level-and-slab-cells-of-the-true-rim-u-shaped-sphere
+          path: cert
+          retention-days: 45
