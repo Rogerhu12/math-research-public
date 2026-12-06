@@ -1,0 +1,36 @@
+{
+  "sources": [
+    {
+      "index": 0,
+      "middle": {
+        "ref": "8e0318d38da8de10e44f4894b843b503de29f87c",
+        "path": "results/runs/47707167941/extension-1-read-H010-fixed90-resumed-full-and-fourth-actual-3009-fields/output/H010_fixed90_i00_resumed_3009_and_measured_3045.json",
+        "bytes": 53543,
+        "sha256": "25255b5d3f65083e56851885ea47a05f5273fd2d13db91c6c8034010fd701a9f",
+        "git_blob": "85544097d5492b5ea66680cbc6ecbffb68f1490b"
+      },
+      "fine": {
+        "ref": "f62f45dc958520f0ed2a847c09365d73a0c9e37c",
+        "path": "results/runs/47668491374/extension-1-read-H010-90-three-resumed-actual-fields-and-their-material-sources/output/i00_material_midpoint_responses.json",
+        "bytes": 21535,
+        "sha256": "4e1c591ae7cb2b42e66e2dd2ca9dcee8230a825c69c9450051475cc5c7c485ca"
+      }
+    },
+    {
+      "index": 4,
+      "middle": {
+        "ref": "8e0318d38da8de10e44f4894b843b503de29f87c",
+        "path": "results/runs/47707167941/extension-1-read-H010-fixed90-resumed-full-and-fourth-actual-3009-fields/output/H010_fixed90_i04_resumed_3009_and_measured_3045.json",
+        "bytes": 49014,
+        "sha256": "8157c9c4c4022650dd9afd2fe01e3240bd2c18926d2376eccb2170b19cb85ced",
+        "git_blob": "61a6ab9813e635ab986ad9a2050a655cb290bfca"
+      },
+      "fine": {
+        "ref": "f62f45dc958520f0ed2a847c09365d73a0c9e37c",
+        "path": "results/runs/47668491374/extension-1-read-H010-90-three-resumed-actual-fields-and-their-material-sources/output/i04_material_midpoint_responses.json",
+        "bytes": 21595,
+        "sha256": "278d86316de5e1ff60879a4d979621112ebe52d7d1769fe598768dfdb9393cca"
+      }
+    }
+  ]
+}
