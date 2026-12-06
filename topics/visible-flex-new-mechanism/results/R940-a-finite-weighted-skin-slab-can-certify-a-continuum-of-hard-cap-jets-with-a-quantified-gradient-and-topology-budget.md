@@ -8,7 +8,7 @@ Let \(A_f\subset A_c\) be compact weighted-site sets. The original subset is fin
 \]
 Retained sites of any weight use their original atom. Write \(D_A=\operatorname{diam}\{a:(a,w)\in A_c\}\), \(w_*=\max_{A_c}w\), and
 \[
-  \epsilon=(D_A+2w_*)e+(d^2+e^2)/2.
+  \epsilon=\min\{D_A+2w_*,\sqrt{2R^2+2w_*^2}\}\,e+(d^2+e^2)/2.
 \]
 Use the unnormalized objective
 \[
@@ -21,7 +21,9 @@ At an arbitrary \(x\) with \(F_c(x)\le0\) take an optimal continuous distributio
  \mathbb E[(a+c_c-2x)\cdot \delta]+\tfrac12\mathbb E|\delta|^2
      +\tfrac12|\mathbb E\delta|^2.
 \]
-The linear term uses the conditional mean at each \(a\). Since \(|x-c_c|\le w_*\), this gives
+If retained squared weights differ from the hard squared weight by at most \\(\\zeta\\), add \\(\\zeta\\) to this upper bound. If the available bound is instead for the conditional *variance* \\(v^2\\) of the two interpolation endpoints, then \\(d^2\\le v^2+e^2\\), so the quadratic increment is bounded by \\(v^2/2+e^2\\).
+
+The linear term uses the conditional mean at each \(a\). At an active new site the power identity below gives \(|a+c_c-2x|^2=2R^2+2|x-c_c|^2+2F_c(x)\le2R^2+2w_*^2\). Since \(|x-c_c|\le w_*\), this gives
 \[
  0\le F_f(x)-F_c(x)\le\epsilon.
 \]
@@ -65,3 +67,16 @@ For the inward choice \(v=a-sN\), any available site \((q,w)\) with
 has strictly lower power than the supposedly active hard site. To exclude every \(\rho\le r<R\) at this \(p\), one fixed \(q\) can be checked at just \(s=\sqrt2R\) and \(s=\sqrt{2(R^2+r^2)}\). The expression is affine in \(s\). In an implementation the selected \(q\) may vary between parameter boxes. A negative interval upper bound guarantees that its single choice works throughout that box. Alternatively a negative second variation on the hard site sheet already rules out that stationarity.
 
 The argument does not supply a full normal line at the boundary of a material patch. One may first add each complete boundary curve to the old set using the slab comparison or include the boundary tangent cones explicitly. Then add the open patch interiors. All newly active interior sites above \(\rho\le r\) are covered by the outward contradiction and the inward comparison. For a topology transfer using this second option, one may first deform through nested hard subpatches with the same tests on every intermediate boundary, or compute the final compact body's topology separately. A positive radius estimate by itself does not count boundary components. Independently, true contact and \(\operatorname{Lip}\nabla F_c\le2\) give \(|x-c_c(x)|\ge R-\operatorname{dist}(x,\text{hard})\) at every zero, so a collar of the actual hard patches needs no slab estimate.
+
+
+## Keeping the topology while adding an open hard sheet
+
+Suppose the base already contains each entire boundary curve with hard weight \(R\), has a compact regular zero surface, and the full opposing-ball inequalities hold. Keep the boundary weight fixed. Add the entire closed hard patch with weights \(\sqrt t\,R\), \(0\le t\le1\). Limiting boundary points with the smaller weight may be included as duplicate sites. For a direct regular-level homotopy, first allow the additive squared-weight parameter \(tR^2\) to range from \(-TR^2\) to zero. This is a temporary penalty in the same strongly convex minimization problem. All possible zeros for \(-T\le t\le1\) and their \(v=2x-c\) lie in a common compact set independent of \(T\), because \(|x-c|\le\max w_*\) and all means are in the same fixed compact convex hull. For \(T\) large, at every such \(v\) the new sites have higher power than a single fixed old site. The starting zero level consequently agrees with the old one and is regular. At a critical zero the minimum power must be zero. A new site at \(t<0\) has strictly positive power, so is impossible; at \(t=0\) an active new center would have \(v=a\) and is excluded by the strict backing test below.
+
+It is enough to exclude a critical zero of the skin for every \(t\). A putative critical zero has \(v=c=x\) and minimum power zero. If an active distribution uses only base sites, the base function itself has a critical zero there. Otherwise an active new interior center \(a=p-RN\) gives \(v=a\pm sN\) with \(s=\sqrt{2t}\,R\). For the inward ray check one backing site \(q,w\) with \(|a-sN-q|^2<2w^2\) at \(s=0,\sqrt2R\). Convexity in \(s\) gives the same strict inequality throughout. For the outward ray at \(s>(2-\sqrt2)R\), subtract the common active power at \(v\) from the opposing-ball bound at \(b=p+RN\). Every active site then satisfies
+\[
+ (v-q)\cdot N\ge\frac{2R^2-(2R-s)^2}{2(2R-s)}>0,
+\]
+contradicting \(v=c\). The opposing-ball bound remains valid throughout this homotopy because the new weights only decrease from their full allowed values. For the remaining short outward range it suffices to have some base site within \(\delta\) of \(a\), with \(\delta+(2-\sqrt2)R<\sqrt2\,w\).
+
+The functions are continuous in \(t,x\) and their gradients in space are continuous in \(t,x\) by uniqueness of the optimal barycentric mean and compactness of the lifted sets. All zero levels stay compact and have a uniform positive gradient lower bound once critical zeros have been excluded. For nearby parameters they are normal graphs over one another by continuity of the space gradients and the implicit-function theorem along normal fibers, with compactness excluding additional remote components. Hence the final boundary has the topology of the initial regular boundary. The inward critical-zero and final-radius tests can share one witness per parameter box: at \(s=0,\sqrt2R\), check \(|a-sN-q|^2<2w^2\); at \(s=\sqrt{2(R^2+r^2)}\), check \(|a-sN-q|^2<2w^2+2r^2\).
