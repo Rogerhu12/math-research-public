@@ -1,0 +1,14 @@
+{
+  "name": "read-H020-30-fourth-and-eleventh-intermediate-fields-from-actual-archives",
+  "script": "read_H020_fixed30_two_measured_3009_fields_at_fourth_and_eleventh_controls_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "{task}/parameters/read_H020_fixed30_two_measured_3009_fields_at_fourth_and_eleventh_controls_4f20805d.json",
+    "--request-sha",
+    "7ce8f7f90203cc77419688b7a31870984477416c355d8c5ce0da197986843fc5"
+  ]
+}

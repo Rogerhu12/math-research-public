@@ -1,0 +1,108 @@
+{
+  "cases": [
+    {
+      "index": 4,
+      "archive": {
+        "run_id": 47660587248,
+        "job_id": 146117128562,
+        "source_commit": "bf894037cf58adbc23fd1bc63273035df4fd2505",
+        "archive_id": 15993708022,
+        "archive_name": "q151-extension-47660587248-1-H020-30-fourth-fixed-control-between-its-two-actual-material-responses",
+        "archive_bytes": 215523985,
+        "archive_sha256": "4870c379c82606293e8547b04e9c792772e743f2e34fc2b5ae0d5928c63591fd"
+      },
+      "physical_plan": [
+        "parameters/amplitude_H020_fixed30_fourth_control_in_its_original_intermediate_material_space_4f20805d.json",
+        "f2b1f2bd3e03e17d40d44e87e70aa5bf1a6def95d0861d594e5816b579f69c54"
+      ],
+      "worker": [
+        "scripts/amplitude_H020_fixed30_fourth_control_in_its_original_intermediate_material_space_4f20805d.py",
+        "9d60bebeb2339c37f2425158457ea3edd50b949c0562ee9d95f99ad8fa366fd1"
+      ],
+      "physical_job": {
+        "name": "H020-30-fourth-fixed-control-between-its-two-actual-material-responses",
+        "script": "amplitude_H020_fixed30_fourth_control_in_its_original_intermediate_material_space_4f20805d.py",
+        "args": [
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--plan",
+          "parameters/amplitude_H020_fixed30_fourth_control_in_its_original_intermediate_material_space_4f20805d.json",
+          "--plan-sha",
+          "f2b1f2bd3e03e17d40d44e87e70aa5bf1a6def95d0861d594e5816b579f69c54",
+          "--max-steps",
+          "80",
+          "--minutes",
+          "265"
+        ]
+      },
+      "accepted_fine": {
+        "path": "results/runs/47647018622/extension-1-H020-30-fixed-control-4-midplane-peak-from-original-curve-sources/output/fields/i04/material_midpoint_responses.json",
+        "ref": "cf160c30e353d98b733bd0b7f43ab1e6aafabf58",
+        "bytes": 21345,
+        "sha256": "c99c1ae35630f0ee2595d3652fce3a5d24177f036b71b434f6dfff266ddfe005"
+      },
+      "original_x": "0cf1136567a0cfcd220e1db4fc924bcf7f4ecaa763708655f8668f4ffec4ef40",
+      "original_full_gradients": {
+        "G3": "6c707be4c35a71742c39dbf308059c9a2ee1faf784660ec6fc75b207d35d36b0",
+        "G5": "da82113cef162f08b2dd0f050bf69454e4aed955292eeffde7bd661cfad4f316"
+      },
+      "natural_H0": "f5bb2c17ca2ebbfe74537ec76cadedf75c86baa5a29f4935104dd84ca4642440"
+    },
+    {
+      "index": 11,
+      "archive": {
+        "run_id": 47661783888,
+        "job_id": 146120755521,
+        "source_commit": "d89876dd16248d0887261e279956403197d0520c",
+        "archive_id": 15993134177,
+        "archive_name": "q151-extension-47661783888-1-H020-30-eleventh-control-intermediate-material-response",
+        "archive_bytes": 215307912,
+        "archive_sha256": "0194e1af954053f500d1d1cbb180930423cf06ab19f9eb430faa1db46c451312"
+      },
+      "physical_plan": [
+        "parameters/amplitude_H020_fixed30_eleventh_control_in_its_original_intermediate_material_space_4f20805d.json",
+        "6f064637f9c01323d5e5163ee1935e161694da9abe2c4d83ff9f83297e144416"
+      ],
+      "worker": [
+        "scripts/amplitude_H020_fixed30_eleventh_control_in_its_original_intermediate_material_space_4f20805d.py",
+        "c4180c0d0339bae096485b3104cc3813bd315298e87e0cacff290e8ddf831850"
+      ],
+      "physical_job": {
+        "name": "H020-30-eleventh-control-intermediate-material-response",
+        "script": "amplitude_H020_fixed30_eleventh_control_in_its_original_intermediate_material_space_4f20805d.py",
+        "args": [
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--plan",
+          "parameters/amplitude_H020_fixed30_eleventh_control_in_its_original_intermediate_material_space_4f20805d.json",
+          "--plan-sha",
+          "6f064637f9c01323d5e5163ee1935e161694da9abe2c4d83ff9f83297e144416",
+          "--max-steps",
+          "80",
+          "--minutes",
+          "265"
+        ]
+      },
+      "accepted_fine": {
+        "path": "results/runs/47614250459/extension-1-H020-30-same-source-fixed-curve-after-two-accepted-valley-neighbors/output/fields/i11/material_midpoint_responses.json",
+        "ref": "a30c8719a65dfa5ef0b194258480911f4054a77b",
+        "bytes": 21626,
+        "sha256": "a2118fdc9d44078fef4fdc754b2de7a278b1132156f188b6c8a85a1ffc392cf5"
+      },
+      "original_x": "715919acbca36a3640ed9fc3bd2cbdba180cc542035bf9088d9b4d7b8cf05e3a",
+      "original_full_gradients": {
+        "G3": "b33ccbcd0fdfbfd10be834c835f387fd6b79ea187f225ef68072c958e7d6705c",
+        "G5": "4047ac69a0bba042f4e19db61d11cd23f0976cdc8d40c1cfefb990c85a548c50"
+      },
+      "natural_H0": "f5bb2c17ca2ebbfe74537ec76cadedf75c86baa5a29f4935104dd84ca4642440"
+    }
+  ]
+}
