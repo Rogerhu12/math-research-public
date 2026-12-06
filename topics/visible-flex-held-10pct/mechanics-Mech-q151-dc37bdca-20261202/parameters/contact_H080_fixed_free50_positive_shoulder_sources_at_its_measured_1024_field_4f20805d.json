@@ -1,0 +1,74 @@
+{
+  "case": "fixed_free50",
+  "x": "9cc0bb3e6d5fccc0bfbe19ae2b86cb4e0da9685c21c442d9282c15ea6e38f7bf",
+  "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+  "operator": "5a7a1b3d6da5ccba85e92c181edf7c3c656bbca207f5206d55d98556b3b4268a",
+  "endpoint": "1834954b30f8f0316e4fc18ba9ade53d7ddf7dd2d692ee611df01c6bb0e66f8d",
+  "W_shape": [
+    1875,
+    1869
+  ],
+  "A_shape": [
+    6,
+    1875
+  ],
+  "fixture": [
+    0.8,
+    "fixed",
+    "free",
+    10
+  ],
+  "correct": true,
+  "angular_background": 1024,
+  "face_grids": [
+    [
+      48,
+      512
+    ],
+    [
+      48,
+      1024
+    ]
+  ],
+  "reported_source": [
+    "results/runs/47717105722/extension-1-read-completed-H010-free30-3999-and-H080-fixed-free50-originals/output/H080_fixed_free50/actual_H080_fixed_free50_1869_source_and_faces.json",
+    "c8d8fac86e29f5efe30e6a913776f54eb82cd2e8723ec175be1a0d0406663c96"
+  ],
+  "reported_terminal": [
+    "results/runs/47717105722/extension-1-read-completed-H010-free30-3999-and-H080-fixed-free50-originals/output/H080_fixed_free50/peak_field/terminal.json",
+    "d689a7f9a1a34c953a7a2fd09f40d5c65382fc10bcb801d4c3a5a3b74599bd9f"
+  ],
+  "previous_space": [
+    "results/runs/47664098992/extension-2-contact-H080-fixed-free50-quarter-radius-after-source-freeze/output/out50_quarter_radius_membrane_comparison.json",
+    "3797cd7483c12431503624ff6f2e0d8ec583705829f2b3b6266e2eb678b0a121"
+  ],
+  "first_windows": [
+    "results/contact_H080_fixed_free_out50_two_actual_membrane_windows_after_K36_4f20805d.json",
+    "deacf8435b47981d731e2ed5615453590d3df9e9016168d2c4410c1a7980fb65"
+  ],
+  "actual_archive": {
+    "run_id": 47692785762,
+    "job_id": 146218903548,
+    "source_commit": "aba3b701357c741c4a7971230ce1223379cbe109",
+    "archive_id": 16013903720,
+    "archive_name": "q151-extension-47692785762-1-contact-H080-fixed-free50-retained-1869-directions-and-the-1024-source",
+    "archive_bytes": 114586,
+    "archive_sha256": "318b720d273b831962feba30db2d763233a97add53a35cd1bfb1065565d56f1f"
+  },
+  "producer": [
+    "scripts/contact_H080_fixed_free50_1869_directions_at_the_measured_512_and_1024_sources_4f20805d.py",
+    "192abb099275ac2992d1bcbe522ce0e670835901e1cbecacdb74475a92625229"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_fixed_free50_1869_directions_at_the_measured_512_and_1024_sources_4f20805d.json",
+    "450cfb2c612aaad96ed6defb5a7e78244b8108f3a501118693ce53c1bdc7f1c4"
+  ],
+  "positive_kernel": [
+    "scripts/contact_positive_two_dimensional_material_quadrature_on_local_shoulder_windows_4f20805d.py",
+    "ddbf3d11708d1198ed9873b40fd5e3705af23bb41cf28c72e5937fb3f20d632b"
+  ],
+  "positive_worker": [
+    "scripts/contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+    "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed"
+  ]
+}
