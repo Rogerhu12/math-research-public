@@ -1,0 +1,83 @@
+name: Complete the four moving lobe atlases from the retained true reference
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-resume-the-four-moving-lobe-atlases-from-the-retained-true-reference.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  moving:
+    strategy:
+      fail-fast: false
+      matrix:
+        index: [1,2,3,4]
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check numpy scipy python-flint
+      - uses: actions/download-artifact@v4
+        with:
+          name: stable-atlas-pack
+          github-token: ${{ github.token }}
+          run-id: 47641520435
+          path: .
+      - uses: actions/download-artifact@v4
+        if: matrix.index == 3
+        with:
+          name: stable-atlas-phase-3
+          github-token: ${{ github.token }}
+          run-id: 47641520435
+          path: phaseout
+      - name: Restore the positive angular inverse and resume driver
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/52e0b3aca5d33573f5845b9d3c001a2c605a3ae1/topics/visible-flex-new-mechanism/scripts/r940_register_each_latitude_of_the_exact_finite_thin_lid_lobe_by_one_strictly_positive_quintic_clock_and_retain_both_hard_collars.py" -o arc_lats.py
+          test "$(git hash-object arc_lats.py)" = "76ddda510c755e6e30d0f2d6297105e3fac4fd26"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/43cd6cb2c264f7fca89812295098834458f42763/topics/visible-flex-new-mechanism/scripts/r940_fit_five_true_rigid_latitude_fields_on_the_curvature_recovered_enneper_lobe_using_one_cached_positive_angular_chart.py" -o stable.py
+          test "$(git hash-object stable.py)" = "7850da9bdf7bb42c15ab64e2dc7a256e2ec67e38"
+      - name: Recover one entire moving phase through its actual positive angular clock
+        run: python -u stable.py phase core.json atlas phaseout ${{ matrix.index }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stable-atlas-phase-${{ matrix.index }}
+          path: phaseout
+          retention-days: 45
+  fit:
+    needs: moving
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check numpy scipy python-flint
+      - uses: actions/download-artifact@v4
+        with:
+          name: stable-atlas-pack
+          github-token: ${{ github.token }}
+          run-id: 47641520435
+          path: .
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: stable-atlas-phase-*
+          path: cache
+          merge-multiple: true
+      - name: Fit physical latitude positions and rotations on a moving actual reference
+        run: python -u stable.py fit core.json . fitted
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: five-registered-compensated-spheres-with-actual-poses
+          path: fitted
+          retention-days: 45
