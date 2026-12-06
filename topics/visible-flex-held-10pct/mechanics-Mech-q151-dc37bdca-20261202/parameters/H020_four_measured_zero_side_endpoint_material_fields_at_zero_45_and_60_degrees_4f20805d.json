@@ -1,0 +1,76 @@
+{
+  "cases": [
+    {
+      "control": 23,
+      "degree": 0,
+      "response": {
+        "path": "results/runs/47606232291/extension-1-H020-a0-original-peak-and-endpoint-material-comparisons/output/fields/i23/material_midpoint_responses.json",
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "bytes": 21682,
+        "git_blob": "efd943330e2c77e4fa1857c12e25486c662018cf",
+        "sha256": "7676390285934c167ca3d456b7c89c468d502cf2d2e019e698c85b7dbebe82c0"
+      },
+      "accepted": {
+        "path": "results/source_receipts/H020_fixed0_two_actual_terminal_material_comparisons_4f20805d.json",
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "bytes": 22221,
+        "git_blob": "89d5b7d1cfbc8e35edd516e8ed7aaea45af26232",
+        "sha256": "ee06a2f817c931e879081a845502b7e4fcebc23d4fada79b7396b1031989f1af"
+      }
+    },
+    {
+      "control": 24,
+      "degree": 0,
+      "response": {
+        "path": "results/runs/47606232291/extension-1-H020-a0-original-peak-and-endpoint-material-comparisons/output/fields/i24/material_midpoint_responses.json",
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "bytes": 22117,
+        "git_blob": "8ba34fe6f4761d09cebec43f1bf31230ee782750",
+        "sha256": "735d0ba7e713813bb64f2cb56efd861a2b9750bac194ff0bb2078e42f703010d"
+      },
+      "accepted": {
+        "path": "results/source_receipts/H020_fixed0_two_actual_terminal_material_comparisons_4f20805d.json",
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "bytes": 22221,
+        "git_blob": "89d5b7d1cfbc8e35edd516e8ed7aaea45af26232",
+        "sha256": "ee06a2f817c931e879081a845502b7e4fcebc23d4fada79b7396b1031989f1af"
+      }
+    },
+    {
+      "control": 24,
+      "degree": 45,
+      "response": {
+        "path": "results/runs/47606232291/extension-1-H020-a45-original-peak-and-endpoint-material-comparisons/output/fields/i24/material_midpoint_responses.json",
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "bytes": 21878,
+        "git_blob": "a8260b53db4c64517f651323286762e275220da3",
+        "sha256": "5e49870c8648eaae658878f4397a628424f7f1aa949af9e9432c3e47a2ed4d5c"
+      },
+      "accepted": {
+        "path": "results/source_receipts/H020_fixed45_measured_zero_endpoint_and_full_amplitude_source_state_4f20805d.json",
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "bytes": 16708,
+        "git_blob": "1e77e8981304cae222db9e368ac711f6746426d7",
+        "sha256": "97baca5a563ce0a929a98469464a881707c6adf45f844126b11fde6839b47b4f"
+      }
+    },
+    {
+      "control": 24,
+      "degree": 60,
+      "response": {
+        "path": "results/runs/47606232291/extension-1-H020-a60-original-peak-and-endpoint-material-comparisons/output/fields/i24/material_midpoint_responses.json",
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "bytes": 21829,
+        "git_blob": "a267571eea1ec022dbc7071c1fe79353c0dea6ac",
+        "sha256": "de5bad0fcaac31e774f521f3ade2faede30ea870ce9ac674af218e1f170d72e1"
+      },
+      "accepted": {
+        "path": "results/source_receipts/H020_fixed60_measured_zero_endpoint_and_full_amplitude_source_state_4f20805d.json",
+        "ref": "407adbb4ae200070cd49fa5eb1c26c9b65f3da0b",
+        "bytes": 10536,
+        "git_blob": "1cab0931a5c102301ee3205391345079d0eb6ce1",
+        "sha256": "12c333d466eaba5a72b399ba441444cbd5f80be027be70b7e0f889212b77be89"
+      }
+    }
+  ]
+}
