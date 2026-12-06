@@ -50,6 +50,9 @@ R1353空号不复用，R1362前会话预留不占用。旧 p12/H=.19/K14→16 �
 ## 本次重连时的规则读取
 
 原生 push 在 b601af8593bd3a9b93bddb5e26a8b94d5b30c546 实际 pull/read 后遇非快进，立即继续rebase时连接中断。另 API 核读 e6e6398340449289cf0f4240ba36d2a2f15f261c，根/课题/定义 README 三blob均无变；此API核读不算pull。执行器恢复后继续真实rebase/push。
+## 新的完整子午线环面输入
+
+上一批cap-return公有run47711677283五路全成功，实际J26/nq160肩Gram8.344e−6而非1ppm，全部真实工件/哈希补原notes。新的40项非圆子午线同时解两侧m2返回，原始静态输入样点CD≈9.382、法弦半径/D≈.10658；线性Jacobi不是有限flex。源及实际μ=.005初值见 notes/2026-12-07-full-meridian-resonance-and-normal-chord-continuation.md。新Cartesian全周期求解改用实际全局法弦交换，原生N48初值Gram1.3477e−4、见证.0075969，尚小；非线性迭代本机exit137，公开任务继续完整校正与增幅。所有新设计仍须冻结同一g后精化。
 ## 后续每次实际 pull 的规则读取
 
-最近读取完整提交 `52fd797b52f1128e16e13bacd51f6b0b69497616`；与上次读取相比，根、课题及定义 README 均无变化。当前会话逐次读取序列（提交前缀唯一）：`c895e967ff0d`, `54dbcbb773b6`, `38b4a28d92de`, `2a32ad748d31`, `9eecf417fe34`, `77ca6b799508`, `0ac6610d61fc`, `82df7715f174`, `1019b970601b`, `a066a2c63130`, `6092a3addebd`, `672ea54057dd`, `6efcf1f2e38d`, `727369d3b134`, `3fc51ff49fc7`, `8e0318d38da8`, `ab85af8c0b97`, `b9da120ce740`, `e8e481236b9b`, `b601af8593bd`, `52fd797b52f1`。每次 push 前均重新 pull --rebase；非快进即重复。
+最近读取完整提交 `fcda976ecf8ee8aff1dca087f52d837990435f64`；与上次读取相比，根、课题及定义 README 均无变化。当前会话逐次读取序列（提交前缀唯一）：`c895e967ff0d`, `54dbcbb773b6`, `38b4a28d92de`, `2a32ad748d31`, `9eecf417fe34`, `77ca6b799508`, `0ac6610d61fc`, `82df7715f174`, `1019b970601b`, `a066a2c63130`, `6092a3addebd`, `672ea54057dd`, `6efcf1f2e38d`, `727369d3b134`, `3fc51ff49fc7`, `8e0318d38da8`, `ab85af8c0b97`, `b9da120ce740`, `e8e481236b9b`, `b601af8593bd`, `52fd797b52f1`, `a7da3b47f06c`, `6bb232d9a278`, `fcda976ecf8e`。每次 push 前均重新 pull --rebase；非快进即重复。
