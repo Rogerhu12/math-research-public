@@ -111,6 +111,39 @@ def run(j,cfg,src,out,M,emit):
     log('full_area_contact_inverse',area_points=len(index),union_points=len(S['N']),contact_replay_error=er)
     with np.load(src/f'full-focal-history-at-separated-contact-shell-witnesses-{j}.npz') as hist:
         uv=hist['UV'];oldhist=hist['prefix_3_X'];oldK=hist['prefix_3_K']
+    # Locate the most extreme newly found global points on the true older movie.
+    # All area nodes are already measured on the complete shape. Only these new
+    # separated historical coordinates require a fresh upstream movie call.
+    top=[]
+    for k in np.argsort(np.max(abs(ag['K']),axis=1))[::-1]:
+        if min(np.linalg.norm(q_area[k]-q) for q in uv)<1e-9:continue
+        if all(np.linalg.norm(ag['W'][0,k]-ag['W'][0,i])>.027 for i in top):top.append(int(k))
+        if len(top)==12:break
+    qq=q_area[top];stack=[];node=M.parent
+    while node is not None and all(node is not x for x in stack) and hasattr(node,'eval'):
+        stack.append(node);node=getattr(node,'parent',None)
+    traced={};owns=[]
+    for d,node in enumerate(stack):
+        own=node.__dict__.get('eval');owners_call=node.eval;owns.append(own)
+        def watch(*args,_call=owners_call,_d=d,**kwargs):
+            f=_call(*args,**kwargs)
+            if np.shape(f.get('K'))==(len(qq),2):
+                for key in ('X','K','N'):traced[f'prefix_{_d}_{key}']=f[key].copy()
+                if 'acc' in f and 'T' in f:traced[f'prefix_{_d}_W']=full.base.core.pack(f).copy()
+            return f
+        node.eval=watch
+    try:oldglobal=fit.shells.fresh_jets(M.parent,t,qq)
+    finally:
+        for node,own in zip(stack,owns):
+            if own is None:del node.eval
+            else:node.eval=own
+    target=fit.replay(oldglobal['W'],outer)
+    tr_err=float(np.max(abs(target-ag['W'][:,top])/(1+abs(ag['W'][:,top]))))
+    if tr_err>1e-7:raise ArithmeticError(('Same bare material point missed its archived global area jet',tr_err))
+    np.savez_compressed(out/f'earliest-measured-physical-ancestors-of-global-area-curvature-peaks-{j}.npz',
+                        UV=qq,world=target,final_K=ag['K'][top],**traced)
+    log('global_area_ancestry',top_coordinate=qq[0].tolist(),final=ag['K'][top[0]].tolist(),trace_error=tr_err,
+        names=[type(n).__module__ for n in stack],same_worst_point={k:v[0].tolist() for k,v in traced.items() if k.endswith('_K')})
     ids=[np.argmin(np.linalg.norm(S['coordinate']-q,axis=1)) for q in uv]
     if np.max(abs(S['coordinate'][ids]-uv))>1e-11:raise ArithmeticError('A traced material point is missing')
     groups=[S['W']]+[d['W'] for d in D]+[w for w,*_ in meshes]
@@ -126,6 +159,10 @@ def run(j,cfg,src,out,M,emit):
     sk,sn=fit.shells.curvature(uS[:,ids],S['N'][ids])
     xx=float(np.max(abs(uS[0,ids]-oldhist)));kk=float(np.max(abs(sk-oldK)))
     if xx>3e-10 or kk>2e-7:raise ArithmeticError(('The inverted historical source missed same-material earlier jets',xx,kk))
+    if np.max(abs(uS[0,area_loc[top]]-traced['prefix_3_X']))>3e-9:
+        raise ArithmeticError('The whole-area historical source disagrees with the physical chart inverse')
+    ids=ids+area_loc[top].tolist()
+    uv=np.vstack((uv,qq))
     trail={};cur=uS[:,ids];hint=S['N'][ids];signed=[];largest=0.
     for k,stage in enumerate(stages):
         for i,(field,c,b) in enumerate(stage):
@@ -137,7 +174,7 @@ def run(j,cfg,src,out,M,emit):
                 signed.append(dict(stage=k,group=i,witness=int(row[0]),ray=int(row[1]),curvature=float(val[row]),
                                    seven_contributions=pieces[row].tolist()))
             cur=full.height(cur,b)
-    np.savez_compressed(out/f'exact-seven-term-curvatures-on-the-fourteen-traced-material-rays-{j}.npz',UV=uv,**trail)
+    np.savez_compressed(out/f'exact-seven-term-curvatures-on-all-separated-shell-and-area-material-rays-{j}.npz',UV=uv,**trail)
     log('directional_hessian_sources',terms=['preexisting','first_first','first_second','second_second','first_depth','second_depth','depth_depth'],
          closing_error=largest,field_peaks=signed)
     np.savez_compressed(out/f'true-upstream-horizontal-graph-spindle-source-{j}.npz',coordinate=S['coordinate'],W=uS,
