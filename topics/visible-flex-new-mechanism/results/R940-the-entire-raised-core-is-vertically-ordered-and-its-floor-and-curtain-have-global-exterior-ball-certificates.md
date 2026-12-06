@@ -1,8 +1,8 @@
 # The entire raised core is vertically ordered, and its floor and curtain have global exterior-ball certificates
 
-The actual [raised core and true neck](R940-the-raised-core-has-a-complete-directed-curvature-cover-and-its-true-rotational-neck-adds-no-new-finite-ball-defect.md) now has a full interior height-order proof. Its raised radial floor has a global exterior ball of core radius \(S=R+r=.9996\) against both the upper core and the complete lower core. The vertical curtain has such exterior balls against the entire upper core, proved by an exact divided-secant identity.
+The actual [raised core and true neck](R940-the-raised-core-has-a-complete-directed-curvature-cover-and-its-true-rotational-neck-adds-no-new-finite-ball-defect.md) now has a full interior height-order proof. Its raised radial floor has a global exterior ball of core radius \(S=R+r=.9996\) against both the upper core and the complete lower core. The vertical curtain has such exterior balls against the entire upper and lower core, using an exact divided-secant identity and the original convex corridor.
 
-These are continuous geometric statements for the same actual initial input. The upper hard face, both normal-fan directions, and curtain versus the lower core still require the remaining nonlocal checks. The existing \(C^1\) seams and the moving common metric are separate issues.
+These are continuous geometric statements for the same actual initial input. The upper hard face and both normal-fan directions still require the remaining nonlocal checks. The existing \(C^1\) seams and the moving common metric are separate issues.
 
 ## Full interior height order
 
@@ -92,7 +92,7 @@ on that entire domain. The auxiliary 323-point algebra identity check had roundo
 
 For every distinct pair, the original outward-ball inequality is strictly positive. Thus the open disk of radius \(S\), centered at \(P(u)+S n(u)\), misses the whole boundary \(P\). It lies on the exterior side near its tangency point. Since the open disk is connected and does not cross the Jordan boundary, it misses the entire closed planar domain \(D\).
 
-Each curtain core point has horizontal coordinate \(P(u)\) and horizontal normal \(n(u)\), independent of its vertical position. The corresponding open three-dimensional radius-\(S\) ball therefore misses \(D\times\mathbb R\), and in particular the complete upper core. This is a global statement over every pair, not a deduction from the local planar curvature bound. The lower core can extend outside \(D\), so that remaining cross condition is not included here.
+Each curtain core point has horizontal coordinate \(P(u)\) and horizontal normal \(n(u)\), independent of its vertical position. The corresponding open three-dimensional radius-\(S\) ball therefore misses \(D\times\mathbb R\), and in particular the complete upper core. This is a global statement over every pair, not a deduction from the local planar curvature bound. The lower core can extend outside \(D\); the additional argument below handles that cross condition.
 
 ## Global exterior balls for the raised radial floor
 
@@ -161,6 +161,30 @@ The raised-floor center \(B\) differs from \(B_0\) by
 Every point of the old ball has positive coordinate along that radial ray. Translating the ball by \((\Delta b,\Delta z)\) can only increase each point's actual radius and height. Since \(f_l\) is nonincreasing, every translated point remains above \(f_l\). The outer stationary core lies at or below the flat continuation \(z=-R=f_l(\rho)\) for \(\rho\ge a\); its rounded exterior does not invalidate this containment. The central lower core is protected by the already established \(\rho\ge p_0\).
 
 Thus each raised-floor exterior core ball of radius \(S\) misses both full core pieces. The argument keeps the actual curvature ramp and the actual raised height integral.
+
+## The curtain balls also clear the full lower core
+
+The same divided-secant certificate supplies this consequence without a new computation. The elementary estimate
+\[
+|P(u)|\ge q-A_q-B=:m>.1547
+\]
+follows by subtracting the third-harmonic vector from the ellipse. The Jordan domain \(D\) contains the origin. It therefore contains the entire closed disk of radius \(m\), irrespective of the failure of star shapedness farther out.
+
+Each already certified exterior planar disk of radius \(S\) misses \(D\), so its center has radius
+\[
+\rho_c\ge S+m>1.154>a.
+\]
+At a curtain point whose boundary radius is \(t=|P(u)|\), its height \(z_c\) is at least the raised floor \(f(t)\). Put \(t'=\min(t,a)\) and take the original, unraised upper-floor exterior ball \(B_0\) there. Its radial center is
+\[
+b_0=t'+S y_0(t')=a-w+r\sin\gamma\le a
+\]
+on the curved part, using \(w\ge r_s\sin\gamma\); on the flat endpoint it is exactly \(a\). Its height satisfies
+\[
+z_0=f_0(t')-S\sqrt{1-y_0(t')^2}\le f_0(t')\le f(t)\le z_c.
+\]
+The corridor proof above puts that whole old ball above the complete lower core, with positive coordinate at least \(p_0\) along its radial ray. Rotate this ball to the actual curtain-center ray, then translate it outward by \(\rho_c-b_0\ge0\) and upward by \(z_c-z_0\ge0\). Every point's radius and height increase, and the lower core graph is nonincreasing in radius. The resulting ball is exactly the curtain's proposed radius-\(S\) exterior ball, and still misses the full lower core.
+
+Together with the upper-core proof, this closes every curtain exterior core ball against the entire assembled core. It does not prove the other normal directions at either fan.
 
 ## Actual receipt, complete covers and remaining work
 
