@@ -1,0 +1,29 @@
+{
+  "schema": "q151-sixteen-grip-chronologies-signed-load-continuation-v1",
+  "prior": "results/source_receipts/sixteen_grip_load_bounds_with_actual_227_controls_4f20805d.json",
+  "previous_count": 227,
+  "accepted_count": 234,
+  "sources": [
+    {
+      "path": "results/source_receipts/contact_H040_soft_free_235_measured_first_return_through95_4f20805d.json",
+      "cases": {
+        "0.4/compliant/free_yaw": [
+          13,
+          20
+        ]
+      }
+    }
+  ],
+  "inputs": {
+    "results/source_receipts/sixteen_grip_load_bounds_with_actual_227_controls_4f20805d.json": {
+      "ref": "5eee27df25f641cf8b3e15412f1473c780144176",
+      "bytes": 36296,
+      "sha256": "bc4064b27c79f284487f4398ce0cbe4912fa750cd5aac437cfd045a6bc7d3824"
+    },
+    "results/source_receipts/contact_H040_soft_free_235_measured_first_return_through95_4f20805d.json": {
+      "ref": "62d66e9a4ffe5859b47e58a961cca089e6ac4670",
+      "bytes": 13768,
+      "sha256": "018e5622dc23ce87e03168f5df8ee46fbdf8072fb02938de09b8330dc3b2e54d"
+    }
+  }
+}

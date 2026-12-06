@@ -1,0 +1,899 @@
+{
+  "schema": "q151-sixteen-grip-chronologies-signed-load-continuation-v1",
+  "scope": "Maximum absolute signed opening load or drive moment recorded along each own natural-A trajectory, with the first measured maximizing node. A sampled magnitude bounds the entire-cycle maximum from below. Published independent held points and release branches do not enter this chronological load table.",
+  "previous_receipt": "results/source_receipts/sixteen_grip_load_bounds_with_actual_227_controls_4f20805d.json",
+  "previous_accepted_case_control_pairs": 227,
+  "accepted_case_control_pairs": 234,
+  "complete_first_return_paths": 0,
+  "units": {
+    "opening": "N per finger, along its opening direction",
+    "torque": "N m in the drive convention"
+  },
+  "extensions": [
+    {
+      "case": "0.4/compliant/free_yaw",
+      "previous_controls": 13,
+      "additional_controls": 7,
+      "current_controls": 20,
+      "previous_terminal": "path_objects/58f7beed913579a24f5b4f4d77e9aaee8de8ae4435990304a97de20591a88820.npz",
+      "current_terminal": "path_objects/4464ec57e12427fda4722b04e57d97890b8087cae5499de8c78a326ef7efaa22.npz",
+      "source": "results/source_receipts/contact_H040_soft_free_235_measured_first_return_through95_4f20805d.json",
+      "archive_id": 15975011508,
+      "archive_sha256": "c6789f7dcd3c3595072c228f411a94864507f01ffb5cc623614ffe774b90de3f"
+    }
+  ],
+  "observed_maxima_across_cases": {
+    "plus_open_N": {
+      "absolute_load": 21.39242159875926,
+      "attained_on": [
+        {
+          "case": "0.8/fixed/synchronous",
+          "absolute_load": 21.39242159875926,
+          "signed_first_value": 21.39242159875926,
+          "first_index": 15,
+          "first_angle_deg": 75,
+          "first_endpoint": "path_objects/e058e3ce4f1cfebf73c6b8742c0e5a0ae86856420c5f1acad472babd279c15b3.npz",
+          "sampled_ties": 1
+        }
+      ]
+    },
+    "minus_open_N": {
+      "absolute_load": 21.392421598758954,
+      "attained_on": [
+        {
+          "case": "0.8/fixed/synchronous",
+          "absolute_load": 21.392421598758954,
+          "signed_first_value": 21.392421598758954,
+          "first_index": 15,
+          "first_angle_deg": 75,
+          "first_endpoint": "path_objects/e058e3ce4f1cfebf73c6b8742c0e5a0ae86856420c5f1acad472babd279c15b3.npz",
+          "sampled_ties": 1
+        }
+      ]
+    },
+    "upper_torque_Nm": {
+      "absolute_load": 0.49637078706804344,
+      "attained_on": [
+        {
+          "case": "0.8/fixed/free_yaw",
+          "absolute_load": 0.49637078706804344,
+          "signed_first_value": 0.49637078706804344,
+          "first_index": 11,
+          "first_angle_deg": 55,
+          "first_endpoint": "path_objects/da9882316f02788e043caf2e3cc1b2a83d4d7001a4b4f79df9337cfdd50d0c29.npz",
+          "sampled_ties": 1
+        }
+      ]
+    },
+    "lower_torque_Nm": {
+      "absolute_load": 0.24430206202503957,
+      "attained_on": [
+        {
+          "case": "0.8/fixed/synchronous",
+          "absolute_load": 0.24430206202503957,
+          "signed_first_value": 0.24430206202503957,
+          "first_index": 12,
+          "first_angle_deg": 59.99999999999999,
+          "first_endpoint": "path_objects/c1f1c022e5580b6d1e784c606169c87626512675586e0f22e44f4b7dd8c85d04.npz",
+          "sampled_ties": 1
+        }
+      ]
+    },
+    "total_torque_Nm": {
+      "absolute_load": 0.5181335195210793,
+      "attained_on": [
+        {
+          "case": "0.8/fixed/synchronous",
+          "absolute_load": 0.5181335195210793,
+          "signed_first_value": 0.5181335195210793,
+          "first_index": 12,
+          "first_angle_deg": 59.99999999999999,
+          "first_endpoint": "path_objects/c1f1c022e5580b6d1e784c606169c87626512675586e0f22e44f4b7dd8c85d04.npz",
+          "sampled_ties": 1
+        }
+      ]
+    }
+  },
+  "cases": [
+    {
+      "thickness_mm": 0.2,
+      "waist": "fixed",
+      "lower_pole": "free_yaw",
+      "accepted_controls": 14,
+      "through_outgoing_deg": 65,
+      "absolute_load_bounds": {
+        "plus_open_N": {
+          "absolute_load": 0.4145569466577068,
+          "signed_first_value": 0.4145569466577068,
+          "first_index": 12,
+          "first_angle_deg": 59.99999999999999,
+          "first_endpoint": "path_objects/975b1e80c9f1db294ce56e5a3db611a3ee24536dd68778e584318439ca46593c.npz",
+          "sampled_ties": 1
+        },
+        "minus_open_N": {
+          "absolute_load": 0.41455694665776455,
+          "signed_first_value": 0.41455694665776455,
+          "first_index": 12,
+          "first_angle_deg": 59.99999999999999,
+          "first_endpoint": "path_objects/975b1e80c9f1db294ce56e5a3db611a3ee24536dd68778e584318439ca46593c.npz",
+          "sampled_ties": 1
+        },
+        "upper_torque_Nm": {
+          "absolute_load": 0.0073146182886073925,
+          "signed_first_value": 0.0073146182886073925,
+          "first_index": 12,
+          "first_angle_deg": 59.99999999999999,
+          "first_endpoint": "path_objects/975b1e80c9f1db294ce56e5a3db611a3ee24536dd68778e584318439ca46593c.npz",
+          "sampled_ties": 1
+        },
+        "lower_torque_Nm": {
+          "absolute_load": 0,
+          "signed_first_value": 0,
+          "first_index": 0,
+          "first_angle_deg": 0,
+          "first_endpoint": "path_objects/506ca4da7ff6cc5e18c633236bb648d92e5b8b98e967c77291381721da3bbf29.npz",
+          "sampled_ties": 14
+        },
+        "total_torque_Nm": {
+          "absolute_load": 0.0073146182886073925,
+          "signed_first_value": 0.0073146182886073925,
+          "first_index": 12,
+          "first_angle_deg": 59.99999999999999,
+          "first_endpoint": "path_objects/975b1e80c9f1db294ce56e5a3db611a3ee24536dd68778e584318439ca46593c.npz",
+          "sampled_ties": 1
+        }
+      },
+      "current_endpoint": "path_objects/e4087912790702f7a16464edbd48c64eb95c6f1097f373e98bef7979297b08e7.npz"
+    },
+    {
+      "thickness_mm": 0.2,
+      "waist": "fixed",
+      "lower_pole": "synchronous",
+      "accepted_controls": 8,
+      "through_outgoing_deg": 35,
+      "absolute_load_bounds": {
+        "plus_open_N": {
+          "absolute_load": 0.2616552574854224,
+          "signed_first_value": 0.2616552574854224,
+          "first_index": 7,
+          "first_angle_deg": 35,
+          "first_endpoint": "path_objects/c5fe8ff757980ca5a1da020c2690020d1419a428522907326a362ec00e04c3b2.npz",
+          "sampled_ties": 1
+        },
+        "minus_open_N": {
+          "absolute_load": 0.2616552574852887,
+          "signed_first_value": 0.2616552574852887,
+          "first_index": 7,
+          "first_angle_deg": 35,
+          "first_endpoint": "path_objects/c5fe8ff757980ca5a1da020c2690020d1419a428522907326a362ec00e04c3b2.npz",
+          "sampled_ties": 1
+        },
+        "upper_torque_Nm": {
+          "absolute_load": 0.003159606594999587,
+          "signed_first_value": 0.003159606594999587,
+          "first_index": 7,
+          "first_angle_deg": 35,
+          "first_endpoint": "path_objects/c5fe8ff757980ca5a1da020c2690020d1419a428522907326a362ec00e04c3b2.npz",
+          "sampled_ties": 1
+        },
+        "lower_torque_Nm": {
+          "absolute_load": 0.0014460761971574585,
+          "signed_first_value": 0.0014460761971574585,
+          "first_index": 7,
+          "first_angle_deg": 35,
+          "first_endpoint": "path_objects/c5fe8ff757980ca5a1da020c2690020d1419a428522907326a362ec00e04c3b2.npz",
+          "sampled_ties": 1
+        },
+        "total_torque_Nm": {
+          "absolute_load": 0.0046056827921570455,
+          "signed_first_value": 0.0046056827921570455,
+          "first_index": 7,
+          "first_angle_deg": 35,
+          "first_endpoint": "path_objects/c5fe8ff757980ca5a1da020c2690020d1419a428522907326a362ec00e04c3b2.npz",
+          "sampled_ties": 1
+        }
+      },
+      "current_endpoint": "path_objects/c5fe8ff757980ca5a1da020c2690020d1419a428522907326a362ec00e04c3b2.npz"
+    },
+    {
+      "thickness_mm": 0.2,
+      "waist": "compliant",
+      "lower_pole": "free_yaw",
+      "accepted_controls": 10,
+      "through_outgoing_deg": 45,
+      "absolute_load_bounds": {
+        "plus_open_N": {
+          "absolute_load": 0.31863643729916663,
+          "signed_first_value": 0.31863643729916663,
+          "first_index": 9,
+          "first_angle_deg": 45,
+          "first_endpoint": "path_objects/91dd92035fe346b2e88215fa7a519cd287defee4bf605695a705122fda7fb79d.npz",
+          "sampled_ties": 1
+        },
+        "minus_open_N": {
+          "absolute_load": 0.3186364372990676,
+          "signed_first_value": 0.3186364372990676,
+          "first_index": 9,
+          "first_angle_deg": 45,
+          "first_endpoint": "path_objects/91dd92035fe346b2e88215fa7a519cd287defee4bf605695a705122fda7fb79d.npz",
+          "sampled_ties": 1
+        },
+        "upper_torque_Nm": {
+          "absolute_load": 0.006210855898489417,
+          "signed_first_value": 0.006210855898489417,
+          "first_index": 9,
+          "first_angle_deg": 45,
+          "first_endpoint": "path_objects/91dd92035fe346b2e88215fa7a519cd287defee4bf605695a705122fda7fb79d.npz",
+          "sampled_ties": 1
+        },
+        "lower_torque_Nm": {
+          "absolute_load": 0,
+          "signed_first_value": 0,
+          "first_index": 0,
+          "first_angle_deg": 0,
+          "first_endpoint": "path_objects/506ca4da7ff6cc5e18c633236bb648d92e5b8b98e967c77291381721da3bbf29.npz",
+          "sampled_ties": 10
+        },
+        "total_torque_Nm": {
+          "absolute_load": 0.006210855898489417,
+          "signed_first_value": 0.006210855898489417,
+          "first_index": 9,
+          "first_angle_deg": 45,
+          "first_endpoint": "path_objects/91dd92035fe346b2e88215fa7a519cd287defee4bf605695a705122fda7fb79d.npz",
+          "sampled_ties": 1
+        }
+      },
+      "current_endpoint": "path_objects/91dd92035fe346b2e88215fa7a519cd287defee4bf605695a705122fda7fb79d.npz"
+    },
+    {
+      "thickness_mm": 0.2,
+      "waist": "compliant",
+      "lower_pole": "synchronous",
+      "accepted_controls": 13,
+      "through_outgoing_deg": 59.99999999999999,
+      "absolute_load_bounds": {
+        "plus_open_N": {
+          "absolute_load": 0.37930600372732265,
+          "signed_first_value": 0.37930600372732265,
+          "first_index": 12,
+          "first_angle_deg": 59.99999999999999,
+          "first_endpoint": "path_objects/66a71b180ff3855badff70153a9c846e9a51e57d5008375c48b0fc66951e2895.npz",
+          "sampled_ties": 1
+        },
+        "minus_open_N": {
+          "absolute_load": 0.379306003727082,
+          "signed_first_value": 0.379306003727082,
+          "first_index": 12,
+          "first_angle_deg": 59.99999999999999,
+          "first_endpoint": "path_objects/66a71b180ff3855badff70153a9c846e9a51e57d5008375c48b0fc66951e2895.npz",
+          "sampled_ties": 1
+        },
+        "upper_torque_Nm": {
+          "absolute_load": 0.005100553113107089,
+          "signed_first_value": 0.005100553113107089,
+          "first_index": 11,
+          "first_angle_deg": 55,
+          "first_endpoint": "path_objects/d490d55c17efb99f25dbf8e17be181eb1b56bdc14fe9dc24892ae38279696e4c.npz",
+          "sampled_ties": 1
+        },
+        "lower_torque_Nm": {
+          "absolute_load": 0.0021016477111822046,
+          "signed_first_value": 0.0021016477111822046,
+          "first_index": 11,
+          "first_angle_deg": 55,
+          "first_endpoint": "path_objects/d490d55c17efb99f25dbf8e17be181eb1b56bdc14fe9dc24892ae38279696e4c.npz",
+          "sampled_ties": 1
+        },
+        "total_torque_Nm": {
+          "absolute_load": 0.007202200824289294,
+          "signed_first_value": 0.007202200824289294,
+          "first_index": 11,
+          "first_angle_deg": 55,
+          "first_endpoint": "path_objects/d490d55c17efb99f25dbf8e17be181eb1b56bdc14fe9dc24892ae38279696e4c.npz",
+          "sampled_ties": 1
+        }
+      },
+      "current_endpoint": "path_objects/66a71b180ff3855badff70153a9c846e9a51e57d5008375c48b0fc66951e2895.npz"
+    },
+    {
+      "thickness_mm": 0.4,
+      "waist": "fixed",
+      "lower_pole": "free_yaw",
+      "accepted_controls": 17,
+      "through_outgoing_deg": 80,
+      "absolute_load_bounds": {
+        "plus_open_N": {
+          "absolute_load": 2.8857015629573333,
+          "signed_first_value": 2.8857015629573333,
+          "first_index": 14,
+          "first_angle_deg": 70,
+          "first_endpoint": "path_objects/bbb75ea48804f8335561750ca8fb3a925b358457a6535a8169314fd552ec7d79.npz",
+          "sampled_ties": 1
+        },
+        "minus_open_N": {
+          "absolute_load": 2.885701562957668,
+          "signed_first_value": 2.885701562957668,
+          "first_index": 14,
+          "first_angle_deg": 70,
+          "first_endpoint": "path_objects/bbb75ea48804f8335561750ca8fb3a925b358457a6535a8169314fd552ec7d79.npz",
+          "sampled_ties": 1
+        },
+        "upper_torque_Nm": {
+          "absolute_load": 0.06098699631697172,
+          "signed_first_value": 0.06098699631697172,
+          "first_index": 12,
+          "first_angle_deg": 59.99999999999999,
+          "first_endpoint": "path_objects/3b8bbe1460a47aa620e27d4db8509989715cd6350219304e5d0fae3bd31da204.npz",
+          "sampled_ties": 1
+        },
+        "lower_torque_Nm": {
+          "absolute_load": 0,
+          "signed_first_value": 0,
+          "first_index": 0,
+          "first_angle_deg": 0,
+          "first_endpoint": "path_objects/506ca4da7ff6cc5e18c633236bb648d92e5b8b98e967c77291381721da3bbf29.npz",
+          "sampled_ties": 17
+        },
+        "total_torque_Nm": {
+          "absolute_load": 0.06098699631697172,
+          "signed_first_value": 0.06098699631697172,
+          "first_index": 12,
+          "first_angle_deg": 59.99999999999999,
+          "first_endpoint": "path_objects/3b8bbe1460a47aa620e27d4db8509989715cd6350219304e5d0fae3bd31da204.npz",
+          "sampled_ties": 1
+        }
+      },
+      "current_endpoint": "path_objects/33aa80fce67a1d5d5c56489fc5473a2f41a032f179155e3d454cff43d7d01a9f.npz"
+    },
+    {
+      "thickness_mm": 0.4,
+      "waist": "fixed",
+      "lower_pole": "synchronous",
+      "accepted_controls": 11,
+      "through_outgoing_deg": 50,
+      "absolute_load_bounds": {
+        "plus_open_N": {
+          "absolute_load": 2.4818939141387473,
+          "signed_first_value": 2.4818939141387473,
+          "first_index": 10,
+          "first_angle_deg": 50,
+          "first_endpoint": "path_objects/a9be0434ba2c40cc6fca887dab46986c139b8f3ece3fd9bfb48f127a12b52e1d.npz",
+          "sampled_ties": 1
+        },
+        "minus_open_N": {
+          "absolute_load": 2.481893914138703,
+          "signed_first_value": 2.481893914138703,
+          "first_index": 10,
+          "first_angle_deg": 50,
+          "first_endpoint": "path_objects/a9be0434ba2c40cc6fca887dab46986c139b8f3ece3fd9bfb48f127a12b52e1d.npz",
+          "sampled_ties": 1
+        },
+        "upper_torque_Nm": {
+          "absolute_load": 0.033665648557694494,
+          "signed_first_value": 0.033665648557694494,
+          "first_index": 10,
+          "first_angle_deg": 50,
+          "first_endpoint": "path_objects/a9be0434ba2c40cc6fca887dab46986c139b8f3ece3fd9bfb48f127a12b52e1d.npz",
+          "sampled_ties": 1
+        },
+        "lower_torque_Nm": {
+          "absolute_load": 0.02411371070963746,
+          "signed_first_value": 0.02411371070963746,
+          "first_index": 10,
+          "first_angle_deg": 50,
+          "first_endpoint": "path_objects/a9be0434ba2c40cc6fca887dab46986c139b8f3ece3fd9bfb48f127a12b52e1d.npz",
+          "sampled_ties": 1
+        },
+        "total_torque_Nm": {
+          "absolute_load": 0.05777935926733196,
+          "signed_first_value": 0.05777935926733196,
+          "first_index": 10,
+          "first_angle_deg": 50,
+          "first_endpoint": "path_objects/a9be0434ba2c40cc6fca887dab46986c139b8f3ece3fd9bfb48f127a12b52e1d.npz",
+          "sampled_ties": 1
+        }
+      },
+      "current_endpoint": "path_objects/a9be0434ba2c40cc6fca887dab46986c139b8f3ece3fd9bfb48f127a12b52e1d.npz"
+    },
+    {
+      "thickness_mm": 0.4,
+      "waist": "compliant",
+      "lower_pole": "free_yaw",
+      "accepted_controls": 20,
+      "through_outgoing_deg": 95,
+      "absolute_load_bounds": {
+        "plus_open_N": {
+          "absolute_load": 2.247365580040223,
+          "signed_first_value": 2.247365580040223,
+          "first_index": 18,
+          "first_angle_deg": 90,
+          "first_endpoint": "path_objects/45ca374fc38ef1beaa61d01ba23cc3ff3b2844bd6c74f2d197b77891616e5e0b.npz",
+          "sampled_ties": 1
+        },
+        "minus_open_N": {
+          "absolute_load": 2.2473655800429344,
+          "signed_first_value": 2.2473655800429344,
+          "first_index": 18,
+          "first_angle_deg": 90,
+          "first_endpoint": "path_objects/45ca374fc38ef1beaa61d01ba23cc3ff3b2844bd6c74f2d197b77891616e5e0b.npz",
+          "sampled_ties": 1
+        },
+        "upper_torque_Nm": {
+          "absolute_load": 0.05634170669939381,
+          "signed_first_value": 0.05634170669939381,
+          "first_index": 13,
+          "first_angle_deg": 65,
+          "first_endpoint": "path_objects/353bb025a137ede078373c6a95ef04add3d9fb5924d30dbbe4b78d5fd31edb9a.npz",
+          "sampled_ties": 1
+        },
+        "lower_torque_Nm": {
+          "absolute_load": 0,
+          "signed_first_value": 0,
+          "first_index": 0,
+          "first_angle_deg": 0,
+          "first_endpoint": "path_objects/506ca4da7ff6cc5e18c633236bb648d92e5b8b98e967c77291381721da3bbf29.npz",
+          "sampled_ties": 20
+        },
+        "total_torque_Nm": {
+          "absolute_load": 0.05634170669939381,
+          "signed_first_value": 0.05634170669939381,
+          "first_index": 13,
+          "first_angle_deg": 65,
+          "first_endpoint": "path_objects/353bb025a137ede078373c6a95ef04add3d9fb5924d30dbbe4b78d5fd31edb9a.npz",
+          "sampled_ties": 1
+        }
+      },
+      "current_endpoint": "path_objects/4464ec57e12427fda4722b04e57d97890b8087cae5499de8c78a326ef7efaa22.npz"
+    },
+    {
+      "thickness_mm": 0.4,
+      "waist": "compliant",
+      "lower_pole": "synchronous",
+      "accepted_controls": 13,
+      "through_outgoing_deg": 59.99999999999999,
+      "absolute_load_bounds": {
+        "plus_open_N": {
+          "absolute_load": 2.050726309255521,
+          "signed_first_value": 2.050726309255521,
+          "first_index": 12,
+          "first_angle_deg": 59.99999999999999,
+          "first_endpoint": "path_objects/99012d70d1c668d78624c03216c7447394f58a91cd06de0fced62dd0cbc9e98a.npz",
+          "sampled_ties": 1
+        },
+        "minus_open_N": {
+          "absolute_load": 2.050726309255654,
+          "signed_first_value": 2.050726309255654,
+          "first_index": 12,
+          "first_angle_deg": 59.99999999999999,
+          "first_endpoint": "path_objects/99012d70d1c668d78624c03216c7447394f58a91cd06de0fced62dd0cbc9e98a.npz",
+          "sampled_ties": 1
+        },
+        "upper_torque_Nm": {
+          "absolute_load": 0.030800007281716578,
+          "signed_first_value": 0.030800007281716578,
+          "first_index": 12,
+          "first_angle_deg": 59.99999999999999,
+          "first_endpoint": "path_objects/99012d70d1c668d78624c03216c7447394f58a91cd06de0fced62dd0cbc9e98a.npz",
+          "sampled_ties": 1
+        },
+        "lower_torque_Nm": {
+          "absolute_load": 0.024606048475234094,
+          "signed_first_value": 0.024606048475234094,
+          "first_index": 12,
+          "first_angle_deg": 59.99999999999999,
+          "first_endpoint": "path_objects/99012d70d1c668d78624c03216c7447394f58a91cd06de0fced62dd0cbc9e98a.npz",
+          "sampled_ties": 1
+        },
+        "total_torque_Nm": {
+          "absolute_load": 0.05540605575695067,
+          "signed_first_value": 0.05540605575695067,
+          "first_index": 12,
+          "first_angle_deg": 59.99999999999999,
+          "first_endpoint": "path_objects/99012d70d1c668d78624c03216c7447394f58a91cd06de0fced62dd0cbc9e98a.npz",
+          "sampled_ties": 1
+        }
+      },
+      "current_endpoint": "path_objects/99012d70d1c668d78624c03216c7447394f58a91cd06de0fced62dd0cbc9e98a.npz"
+    },
+    {
+      "thickness_mm": 0.6,
+      "waist": "fixed",
+      "lower_pole": "free_yaw",
+      "accepted_controls": 14,
+      "through_outgoing_deg": 65,
+      "absolute_load_bounds": {
+        "plus_open_N": {
+          "absolute_load": 7.806343953637244,
+          "signed_first_value": 7.806343953637244,
+          "first_index": 13,
+          "first_angle_deg": 65,
+          "first_endpoint": "path_objects/2cf588c2f3e054b3d6797f4af9ecad8ffaedcbf5a4416ea61366f3876ee03fe8.npz",
+          "sampled_ties": 1
+        },
+        "minus_open_N": {
+          "absolute_load": 7.806343949384287,
+          "signed_first_value": 7.806343949384287,
+          "first_index": 13,
+          "first_angle_deg": 65,
+          "first_endpoint": "path_objects/2cf588c2f3e054b3d6797f4af9ecad8ffaedcbf5a4416ea61366f3876ee03fe8.npz",
+          "sampled_ties": 1
+        },
+        "upper_torque_Nm": {
+          "absolute_load": 0.21095515441021864,
+          "signed_first_value": 0.21095515441021864,
+          "first_index": 12,
+          "first_angle_deg": 59.99999999999999,
+          "first_endpoint": "path_objects/4c5639b4c7ecef73aab64302b5c36b9f37d0dfe704dc6004a61a33791a292bf0.npz",
+          "sampled_ties": 1
+        },
+        "lower_torque_Nm": {
+          "absolute_load": 0,
+          "signed_first_value": 0,
+          "first_index": 0,
+          "first_angle_deg": 0,
+          "first_endpoint": "path_objects/1e687acf29606b0537e39482cf100d7e614fe2cb28144c5d51f24a2dfc129f41.npz",
+          "sampled_ties": 14
+        },
+        "total_torque_Nm": {
+          "absolute_load": 0.21095515441021864,
+          "signed_first_value": 0.21095515441021864,
+          "first_index": 12,
+          "first_angle_deg": 59.99999999999999,
+          "first_endpoint": "path_objects/4c5639b4c7ecef73aab64302b5c36b9f37d0dfe704dc6004a61a33791a292bf0.npz",
+          "sampled_ties": 1
+        }
+      },
+      "current_endpoint": "path_objects/2cf588c2f3e054b3d6797f4af9ecad8ffaedcbf5a4416ea61366f3876ee03fe8.npz"
+    },
+    {
+      "thickness_mm": 0.6,
+      "waist": "fixed",
+      "lower_pole": "synchronous",
+      "accepted_controls": 14,
+      "through_outgoing_deg": 65,
+      "absolute_load_bounds": {
+        "plus_open_N": {
+          "absolute_load": 9.090872772984556,
+          "signed_first_value": 9.090872772984556,
+          "first_index": 13,
+          "first_angle_deg": 65,
+          "first_endpoint": "path_objects/1023331d69f2df7f3c6e89c610538c6ae34f656e3abde445baba683cddcdc015.npz",
+          "sampled_ties": 1
+        },
+        "minus_open_N": {
+          "absolute_load": 9.090872772984774,
+          "signed_first_value": 9.090872772984774,
+          "first_index": 13,
+          "first_angle_deg": 65,
+          "first_endpoint": "path_objects/1023331d69f2df7f3c6e89c610538c6ae34f656e3abde445baba683cddcdc015.npz",
+          "sampled_ties": 1
+        },
+        "upper_torque_Nm": {
+          "absolute_load": 0.11777913644181959,
+          "signed_first_value": 0.11777913644181959,
+          "first_index": 12,
+          "first_angle_deg": 59.99999999999999,
+          "first_endpoint": "path_objects/111b0143b5238524d6b09bc2d928f246d9ed2ee2bf592afffb8fb5ff02ddc359.npz",
+          "sampled_ties": 1
+        },
+        "lower_torque_Nm": {
+          "absolute_load": 0.09772973260033577,
+          "signed_first_value": 0.09772973260033577,
+          "first_index": 12,
+          "first_angle_deg": 59.99999999999999,
+          "first_endpoint": "path_objects/111b0143b5238524d6b09bc2d928f246d9ed2ee2bf592afffb8fb5ff02ddc359.npz",
+          "sampled_ties": 1
+        },
+        "total_torque_Nm": {
+          "absolute_load": 0.21550886904215535,
+          "signed_first_value": 0.21550886904215535,
+          "first_index": 12,
+          "first_angle_deg": 59.99999999999999,
+          "first_endpoint": "path_objects/111b0143b5238524d6b09bc2d928f246d9ed2ee2bf592afffb8fb5ff02ddc359.npz",
+          "sampled_ties": 1
+        }
+      },
+      "current_endpoint": "path_objects/1023331d69f2df7f3c6e89c610538c6ae34f656e3abde445baba683cddcdc015.npz"
+    },
+    {
+      "thickness_mm": 0.6,
+      "waist": "compliant",
+      "lower_pole": "free_yaw",
+      "accepted_controls": 16,
+      "through_outgoing_deg": 75,
+      "absolute_load_bounds": {
+        "plus_open_N": {
+          "absolute_load": 5.584468229894243,
+          "signed_first_value": 5.584468229894243,
+          "first_index": 15,
+          "first_angle_deg": 75,
+          "first_endpoint": "path_objects/78133af93d6e6201886794610f533509e52e0ac6f1523a858f7acf6e66c4a09e.npz",
+          "sampled_ties": 1
+        },
+        "minus_open_N": {
+          "absolute_load": 5.584468229897327,
+          "signed_first_value": 5.584468229897327,
+          "first_index": 15,
+          "first_angle_deg": 75,
+          "first_endpoint": "path_objects/78133af93d6e6201886794610f533509e52e0ac6f1523a858f7acf6e66c4a09e.npz",
+          "sampled_ties": 1
+        },
+        "upper_torque_Nm": {
+          "absolute_load": 0.16095462886937617,
+          "signed_first_value": 0.16095462886937617,
+          "first_index": 14,
+          "first_angle_deg": 70,
+          "first_endpoint": "path_objects/07c54bc2c0e8595d4e207c3212bc3b60d6a7ca32f11d953fe99b8abc6e1fcce1.npz",
+          "sampled_ties": 1
+        },
+        "lower_torque_Nm": {
+          "absolute_load": 0,
+          "signed_first_value": 0,
+          "first_index": 0,
+          "first_angle_deg": 0,
+          "first_endpoint": "path_objects/506ca4da7ff6cc5e18c633236bb648d92e5b8b98e967c77291381721da3bbf29.npz",
+          "sampled_ties": 16
+        },
+        "total_torque_Nm": {
+          "absolute_load": 0.16095462886937617,
+          "signed_first_value": 0.16095462886937617,
+          "first_index": 14,
+          "first_angle_deg": 70,
+          "first_endpoint": "path_objects/07c54bc2c0e8595d4e207c3212bc3b60d6a7ca32f11d953fe99b8abc6e1fcce1.npz",
+          "sampled_ties": 1
+        }
+      },
+      "current_endpoint": "path_objects/78133af93d6e6201886794610f533509e52e0ac6f1523a858f7acf6e66c4a09e.npz"
+    },
+    {
+      "thickness_mm": 0.6,
+      "waist": "compliant",
+      "lower_pole": "synchronous",
+      "accepted_controls": 16,
+      "through_outgoing_deg": 75,
+      "absolute_load_bounds": {
+        "plus_open_N": {
+          "absolute_load": 5.584632149509295,
+          "signed_first_value": 5.584632149509295,
+          "first_index": 15,
+          "first_angle_deg": 75,
+          "first_endpoint": "path_objects/0686c379bd3610b2e430af51765aff5a3264c989a280673f5d848c89dc19c095.npz",
+          "sampled_ties": 1
+        },
+        "minus_open_N": {
+          "absolute_load": 5.584632149508952,
+          "signed_first_value": 5.584632149508952,
+          "first_index": 15,
+          "first_angle_deg": 75,
+          "first_endpoint": "path_objects/0686c379bd3610b2e430af51765aff5a3264c989a280673f5d848c89dc19c095.npz",
+          "sampled_ties": 1
+        },
+        "upper_torque_Nm": {
+          "absolute_load": 0.08221336436578267,
+          "signed_first_value": 0.08221336436578267,
+          "first_index": 13,
+          "first_angle_deg": 65,
+          "first_endpoint": "path_objects/19001a3452905fcd4a1625ed1fdc77a65da45ad46865e286c3d2b66fef9d9f27.npz",
+          "sampled_ties": 1
+        },
+        "lower_torque_Nm": {
+          "absolute_load": 0.07990036161589534,
+          "signed_first_value": 0.07990036161589534,
+          "first_index": 14,
+          "first_angle_deg": 70,
+          "first_endpoint": "path_objects/e98403a35900840ccf25d4bc9cddfc3c42143f322ee2319f1899ad32703f7bf1.npz",
+          "sampled_ties": 1
+        },
+        "total_torque_Nm": {
+          "absolute_load": 0.16095690083799005,
+          "signed_first_value": 0.16095690083799005,
+          "first_index": 14,
+          "first_angle_deg": 70,
+          "first_endpoint": "path_objects/e98403a35900840ccf25d4bc9cddfc3c42143f322ee2319f1899ad32703f7bf1.npz",
+          "sampled_ties": 1
+        }
+      },
+      "current_endpoint": "path_objects/0686c379bd3610b2e430af51765aff5a3264c989a280673f5d848c89dc19c095.npz"
+    },
+    {
+      "thickness_mm": 0.8,
+      "waist": "fixed",
+      "lower_pole": "free_yaw",
+      "accepted_controls": 12,
+      "through_outgoing_deg": 55,
+      "absolute_load_bounds": {
+        "plus_open_N": {
+          "absolute_load": 18.49338035146602,
+          "signed_first_value": 18.49338035146602,
+          "first_index": 11,
+          "first_angle_deg": 55,
+          "first_endpoint": "path_objects/da9882316f02788e043caf2e3cc1b2a83d4d7001a4b4f79df9337cfdd50d0c29.npz",
+          "sampled_ties": 1
+        },
+        "minus_open_N": {
+          "absolute_load": 18.493380336751628,
+          "signed_first_value": 18.493380336751628,
+          "first_index": 11,
+          "first_angle_deg": 55,
+          "first_endpoint": "path_objects/da9882316f02788e043caf2e3cc1b2a83d4d7001a4b4f79df9337cfdd50d0c29.npz",
+          "sampled_ties": 1
+        },
+        "upper_torque_Nm": {
+          "absolute_load": 0.49637078706804344,
+          "signed_first_value": 0.49637078706804344,
+          "first_index": 11,
+          "first_angle_deg": 55,
+          "first_endpoint": "path_objects/da9882316f02788e043caf2e3cc1b2a83d4d7001a4b4f79df9337cfdd50d0c29.npz",
+          "sampled_ties": 1
+        },
+        "lower_torque_Nm": {
+          "absolute_load": 0,
+          "signed_first_value": 0,
+          "first_index": 0,
+          "first_angle_deg": 0,
+          "first_endpoint": "path_objects/506ca4da7ff6cc5e18c633236bb648d92e5b8b98e967c77291381721da3bbf29.npz",
+          "sampled_ties": 12
+        },
+        "total_torque_Nm": {
+          "absolute_load": 0.49637078706804344,
+          "signed_first_value": 0.49637078706804344,
+          "first_index": 11,
+          "first_angle_deg": 55,
+          "first_endpoint": "path_objects/da9882316f02788e043caf2e3cc1b2a83d4d7001a4b4f79df9337cfdd50d0c29.npz",
+          "sampled_ties": 1
+        }
+      },
+      "current_endpoint": "path_objects/da9882316f02788e043caf2e3cc1b2a83d4d7001a4b4f79df9337cfdd50d0c29.npz"
+    },
+    {
+      "thickness_mm": 0.8,
+      "waist": "fixed",
+      "lower_pole": "synchronous",
+      "accepted_controls": 16,
+      "through_outgoing_deg": 75,
+      "absolute_load_bounds": {
+        "plus_open_N": {
+          "absolute_load": 21.39242159875926,
+          "signed_first_value": 21.39242159875926,
+          "first_index": 15,
+          "first_angle_deg": 75,
+          "first_endpoint": "path_objects/e058e3ce4f1cfebf73c6b8742c0e5a0ae86856420c5f1acad472babd279c15b3.npz",
+          "sampled_ties": 1
+        },
+        "minus_open_N": {
+          "absolute_load": 21.392421598758954,
+          "signed_first_value": 21.392421598758954,
+          "first_index": 15,
+          "first_angle_deg": 75,
+          "first_endpoint": "path_objects/e058e3ce4f1cfebf73c6b8742c0e5a0ae86856420c5f1acad472babd279c15b3.npz",
+          "sampled_ties": 1
+        },
+        "upper_torque_Nm": {
+          "absolute_load": 0.27383145749603977,
+          "signed_first_value": 0.27383145749603977,
+          "first_index": 12,
+          "first_angle_deg": 59.99999999999999,
+          "first_endpoint": "path_objects/c1f1c022e5580b6d1e784c606169c87626512675586e0f22e44f4b7dd8c85d04.npz",
+          "sampled_ties": 1
+        },
+        "lower_torque_Nm": {
+          "absolute_load": 0.24430206202503957,
+          "signed_first_value": 0.24430206202503957,
+          "first_index": 12,
+          "first_angle_deg": 59.99999999999999,
+          "first_endpoint": "path_objects/c1f1c022e5580b6d1e784c606169c87626512675586e0f22e44f4b7dd8c85d04.npz",
+          "sampled_ties": 1
+        },
+        "total_torque_Nm": {
+          "absolute_load": 0.5181335195210793,
+          "signed_first_value": 0.5181335195210793,
+          "first_index": 12,
+          "first_angle_deg": 59.99999999999999,
+          "first_endpoint": "path_objects/c1f1c022e5580b6d1e784c606169c87626512675586e0f22e44f4b7dd8c85d04.npz",
+          "sampled_ties": 1
+        }
+      },
+      "current_endpoint": "path_objects/e058e3ce4f1cfebf73c6b8742c0e5a0ae86856420c5f1acad472babd279c15b3.npz"
+    },
+    {
+      "thickness_mm": 0.8,
+      "waist": "compliant",
+      "lower_pole": "free_yaw",
+      "accepted_controls": 21,
+      "through_outgoing_deg": 100,
+      "absolute_load_bounds": {
+        "plus_open_N": {
+          "absolute_load": 9.986279447459738,
+          "signed_first_value": 9.986279447459738,
+          "first_index": 18,
+          "first_angle_deg": 90,
+          "first_endpoint": "path_objects/60a46535e679f0f9fa9224005078e9b0809d1e6fa96eed64bcb3936057736c52.npz",
+          "sampled_ties": 1
+        },
+        "minus_open_N": {
+          "absolute_load": 9.986279447461149,
+          "signed_first_value": 9.986279447461149,
+          "first_index": 18,
+          "first_angle_deg": 90,
+          "first_endpoint": "path_objects/60a46535e679f0f9fa9224005078e9b0809d1e6fa96eed64bcb3936057736c52.npz",
+          "sampled_ties": 1
+        },
+        "upper_torque_Nm": {
+          "absolute_load": 0.2822065536495545,
+          "signed_first_value": 0.2822065536495545,
+          "first_index": 14,
+          "first_angle_deg": 70,
+          "first_endpoint": "path_objects/e4f96d30a84e86c45bd68584f81b7cfceadcc7f6109def1bced4f89369297272.npz",
+          "sampled_ties": 1
+        },
+        "lower_torque_Nm": {
+          "absolute_load": 0,
+          "signed_first_value": 0,
+          "first_index": 0,
+          "first_angle_deg": 0,
+          "first_endpoint": "path_objects/506ca4da7ff6cc5e18c633236bb648d92e5b8b98e967c77291381721da3bbf29.npz",
+          "sampled_ties": 21
+        },
+        "total_torque_Nm": {
+          "absolute_load": 0.2822065536495545,
+          "signed_first_value": 0.2822065536495545,
+          "first_index": 14,
+          "first_angle_deg": 70,
+          "first_endpoint": "path_objects/e4f96d30a84e86c45bd68584f81b7cfceadcc7f6109def1bced4f89369297272.npz",
+          "sampled_ties": 1
+        }
+      },
+      "current_endpoint": "path_objects/7ba30a2a5c1551107e65995cf21ccde3714e2ed4f36822a97099fe6555551d62.npz"
+    },
+    {
+      "thickness_mm": 0.8,
+      "waist": "compliant",
+      "lower_pole": "synchronous",
+      "accepted_controls": 19,
+      "through_outgoing_deg": 90,
+      "absolute_load_bounds": {
+        "plus_open_N": {
+          "absolute_load": 9.986279440504232,
+          "signed_first_value": 9.986279440504232,
+          "first_index": 18,
+          "first_angle_deg": 90,
+          "first_endpoint": "path_objects/483ba0357a0445b5b51a15df7fae411260e766c99a722a7d5b2f0d9d6b643bb5.npz",
+          "sampled_ties": 1
+        },
+        "minus_open_N": {
+          "absolute_load": 9.986279440502146,
+          "signed_first_value": 9.986279440502146,
+          "first_index": 18,
+          "first_angle_deg": 90,
+          "first_endpoint": "path_objects/483ba0357a0445b5b51a15df7fae411260e766c99a722a7d5b2f0d9d6b643bb5.npz",
+          "sampled_ties": 1
+        },
+        "upper_torque_Nm": {
+          "absolute_load": 0.14068159337054909,
+          "signed_first_value": 0.14068159337054909,
+          "first_index": 14,
+          "first_angle_deg": 70,
+          "first_endpoint": "path_objects/ca730aaf4509723d6f727d0f9495103fd2acf49a71f058beeb2f292907b68727.npz",
+          "sampled_ties": 1
+        },
+        "lower_torque_Nm": {
+          "absolute_load": 0.1414968481853261,
+          "signed_first_value": 0.1414968481853261,
+          "first_index": 14,
+          "first_angle_deg": 70,
+          "first_endpoint": "path_objects/ca730aaf4509723d6f727d0f9495103fd2acf49a71f058beeb2f292907b68727.npz",
+          "sampled_ties": 1
+        },
+        "total_torque_Nm": {
+          "absolute_load": 0.2821784415558752,
+          "signed_first_value": 0.2821784415558752,
+          "first_index": 14,
+          "first_angle_deg": 70,
+          "first_endpoint": "path_objects/ca730aaf4509723d6f727d0f9495103fd2acf49a71f058beeb2f292907b68727.npz",
+          "sampled_ties": 1
+        }
+      },
+      "current_endpoint": "path_objects/483ba0357a0445b5b51a15df7fae411260e766c99a722a7d5b2f0d9d6b643bb5.npz"
+    }
+  ]
+}
