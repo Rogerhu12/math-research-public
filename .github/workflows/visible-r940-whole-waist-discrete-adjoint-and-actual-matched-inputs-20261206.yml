@@ -1,0 +1,116 @@
+name: Exact discrete whole-waist adjoint and actual matched hard boundaries
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/run-whole-waist-discrete-adjoint-and-actual-inputs-20261206.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r940-whole-waist-discrete-adjoint-20261206
+  cancel-in-progress: false
+jobs:
+  actual-whole-waist-control:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        case: ['025','10']
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      GH_TOKEN: ${{ github.token }}
+      SCIENCE_CASE: ${{ matrix.case }}
+      SCRIPT: topics/visible-flex-new-mechanism/scripts/r940_reverse_the_actual_negative_belt_rk4_to_price_all_planar_and_nonplanar_four_mark_preserving_waist_controls.py
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261206-whole-waist-discrete-adjoint-and-actual-matched-inputs.json
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_reverse_the_actual_negative_belt_rk4_to_price_all_planar_and_nonplanar_four_mark_preserving_waist_controls.py
+            /topics/visible-flex-new-mechanism/computations/20261206-whole-waist-discrete-adjoint-and-actual-matched-inputs.json
+      - name: Verify actual rules and pinned new adjoint inputs
+        run: |
+          python3 - <<'PY'
+          import hashlib,os
+          from pathlib import Path
+          for name,want in [('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),
+             ('topics/visible-flex-new-mechanism/README.md','54ea7190110fd3437ef032ea4d51363d401ac264'),
+             (os.environ['SCRIPT'],'9200877cd5d98b6ef010043d4e805c58c9a316d9'),(os.environ['CONFIG'],'bbde6bca67be212a0dccc105164054d77b1e54a2')]:
+              data=Path(name).read_bytes()
+              actual=hashlib.sha1(b'blob '+str(len(data)).encode()+bytes([0])+data).hexdigest()
+              if actual!=want:raise ValueError((name,actual,want))
+              print('TRUE_WAIST_ADJOINT_INPUT',name,actual,flush=True)
+              if name.endswith('.py'):compile(data,name,'exec')
+          PY
+      - name: Restore the exact old mother state and actual whole-cap three-trace loads
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,os,shutil,time,urllib.request,zipfile
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          base='https://api.github.com/repos/'+os.environ['GITHUB_REPOSITORY']
+          headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github.raw+json','X-GitHub-Api-Version':'2022-11-28'}
+          class SameOriginAuthorization(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,req,fp,code,msg,headers,newurl):
+                  if urlsplit(newurl).scheme!='https':raise ValueError('non-HTTPS artifact redirect')
+                  new=super().redirect_request(req,fp,code,msg,headers,newurl)
+                  if new is not None and urlsplit(req.full_url).netloc!=urlsplit(newurl).netloc:
+                      for key in ('Authorization','Accept','X-GitHub-Api-Version'):new.remove_header(key)
+                  return new
+          opener=urllib.request.build_opener(SameOriginAuthorization())
+          def download(url,path):
+              for attempt in range(4):
+                  try:
+                      with opener.open(urllib.request.Request(url,headers=headers),timeout=120) as r,path.open('wb') as f:shutil.copyfileobj(r,f)
+                      return
+                  except Exception:
+                      if attempt==3:raise
+                      time.sleep([5,15,40][attempt])
+          want='bd8c05633dfba6d46899bd656c6bb3448e8f753a'
+          path=Path('belt.py');download(base+'/git/blobs/'+want,path)
+          data=path.read_bytes();actual=hashlib.sha1(b'blob '+str(len(data)).encode()+bytes([0])+data).hexdigest()
+          if actual!=want:raise ValueError(('literal belt',actual,want))
+          compile(data,'belt.py','exec')
+          cfg=json.loads(Path(os.environ['CONFIG']).read_text())['cases'][os.environ['SCIENCE_CASE']]
+          packages=[dict(artifact=16005642940,sha256='8ff5b3fec466785c7281bb0862b3f514fb3e52407877a54fd86c7698875e21f2',
+                         folder='retained',members=[Path(cfg['hard']).name]),
+                    dict(artifact=cfg['artifact'],sha256=cfg['sha256'],folder=cfg['loads'],
+                         members=['membrane-full-material-rim-loads.npz','membrane-and-focal-full-material-rim-loads.npz'])]
+          for r in packages:
+              path=Path(str(r['artifact'])+'.zip');download(base+'/actions/artifacts/'+str(r['artifact'])+'/zip',path)
+              digest=hashlib.sha256(path.read_bytes()).hexdigest()
+              if digest!=r['sha256']:raise ValueError(('saved artifact digest',r['artifact'],digest,r['sha256']))
+              with zipfile.ZipFile(path) as z:
+                  for member in r['members']:
+                      if member not in z.namelist():raise ValueError(('missing retained member',member))
+                      z.extract(member,r['folder'])
+              print('RESTORED_ACTUAL_OLD_MOTHER_OR_CAP_LOAD',r['artifact'],path.stat().st_size,digest,flush=True)
+          shutil.copy2(os.environ['SCRIPT'],'adjoint.py')
+          PY
+      - name: Prepare explicit matching numerical versions
+        run: |
+          python3 -m venv "$RUNNER_TEMP/whole-waist-adjoint-runtime"
+          "$RUNNER_TEMP/whole-waist-adjoint-runtime/bin/pip" install --only-binary=:all: numpy==2.5.5 scipy==1.18.1
+      - name: Price every waist control and develop only genuinely new corrected boundaries
+        run: |
+          "$RUNNER_TEMP/whole-waist-adjoint-runtime/bin/python" adjoint.py --config "$CONFIG" --case "$SCIENCE_CASE" --out actual-matched-waist-control
+      - name: Preserve exact adjoints, independent checks and every actual new field
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: whole-waist-actual-adjoint-${{ matrix.case }}
+          path: actual-matched-waist-control/
+          if-no-files-found: warn
+          retention-days: 45
