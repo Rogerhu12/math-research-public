@@ -20,7 +20,7 @@ def main():
     x=(phi.cos()*int(X[0])-phi.sin()*int(X[1]))/S
     err=E+P*phi
     lower,upper=arb(41)/100,arb(56)/100
-    d2=max((x-lower).abs_upper(),(x-upper).abs_upper())**2+(z-h)**2
+    d2=max(abs(x-lower).upper(),abs(x-upper).upper())**2+(z-h)**2
     first=d2.sqrt()+err
     assert first<2*r
     # Rim observations and tangent angle from 47655433487, same true circle and orientation.
@@ -29,7 +29,7 @@ def main():
     angle=arb('-.541634 +/- .000003')
     center_x=xr+r*angle.sin()
     center_z=zr-r*angle.cos()
-    dx=max((center_x-(upper-r)).abs_upper(),(center_x-4*r).abs_upper())
+    dx=max(abs(center_x-(upper-r)).upper(),abs(center_x-4*r).upper())
     second=(dx**2+(center_z-h)**2).sqrt()
     assert second<2*r
     row=dict(index=j,meridian_x=[float((x-err).lower()),float((x+err).upper())],
