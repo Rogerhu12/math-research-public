@@ -1,0 +1,6 @@
+{
+  "parameter_sha256": "75b5946daf89fd2c1adc55057ae5353131e3223405a4ba4b26f5d1aca4cb7256",
+  "reason": "Saved actual G3 field and its current gradient",
+  "retained_current_field_and_stage": true,
+  "status": "time_or_iteration_budget"
+}

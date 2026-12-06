@@ -1,0 +1,31 @@
+{
+  "request": "75b5946daf89fd2c1adc55057ae5353131e3223405a4ba4b26f5d1aca4cb7256",
+  "entry": "d9a93a8668b60b649ae59137f2df9fbb6bed72ab91100b9824c2ae5734e7ec8d",
+  "parent": {
+    "iteration": 160,
+    "member": "point/states/d144e9d6a014aa1eaf3b5057e1e6f1765f07acc220a871d16a4631c49219e0dd.npz",
+    "npz_sha256": "e57b55c3aa372376fb2d90c491a0ef8442710a1cd3c32c5ca4d7a76c6930ee6a",
+    "x_sha256": "d144e9d6a014aa1eaf3b5057e1e6f1765f07acc220a871d16a4631c49219e0dd"
+  },
+  "source": "b1f78f74135840c44c75069c6d114db203bf1a0d781835312f5a5caca9a069fa",
+  "wide_parent_index": "0663321728605fea6605065eac0e23efb4628ad0146f1c745a31a910e4b67f48",
+  "retained_indices": "89ec30938df5d76617e4aff55e8b9fea569dc43e793c35c8fd0d4765e8fc0b9a",
+  "shoulder_matrix": [
+    "reference_matrices/49f62a7141aa04a74bbda1c556f4493e6f31fe60e5fb1fde31e0258fac066337/index.json",
+    "8f1ecb105c0a4987c0bcffecd332878ad2b65782bb724950d6487164967a524a"
+  ],
+  "midpoint_plan": [
+    "parameters/H010_preserved_curves_own_completed_material_reference_4f20805d.json",
+    "03f5c6f45c938ad49f124cd74483f488e2cd85fc9d73fb828d5665de614d9b7f"
+  ],
+  "h_mm": 0.1,
+  "degree": 30,
+  "control": {
+    "degree": 30.0,
+    "target_mm": null
+  },
+  "added_radial": 264,
+  "added_material": 36,
+  "old_physical": 3735,
+  "new_physical": 4035
+}
