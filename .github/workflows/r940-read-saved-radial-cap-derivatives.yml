@@ -1,0 +1,26 @@
+name: Inspect the two saved radial cap targets
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-read-saved-radial-cap-derivatives.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  trace:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: one-complete-radial-metric-sphere
+          run-id: 47685210186
+          github-token: ${{ github.token }}
+          path: /tmp/radial-saved-targets
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy python-flint
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_read_the_one_sided_gauss_derivative_of_the_two_saved_radial_cap_targets.py /tmp/radial-saved-targets
