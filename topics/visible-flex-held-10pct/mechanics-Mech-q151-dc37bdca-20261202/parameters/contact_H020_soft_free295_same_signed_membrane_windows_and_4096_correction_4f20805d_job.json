@@ -1,0 +1,22 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H020_soft_free295_same_signed_membrane_windows_and_4096_correction_4f20805d.json",
+    "--plan-sha256",
+    "f05ed15e70c1c6bfe688a2d5ec0c4a4427e91f4b747e12410c2726f2fa514fde",
+    "--cache",
+    "{cache}",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "14000",
+    "--minutes",
+    "270"
+  ],
+  "name": "contact-H020-soft-free295-replay-four-signed-windows-for-4096-correction",
+  "script": "contact_H020_soft_free295_same_signed_membrane_windows_and_4096_correction_4f20805d.py"
+}
