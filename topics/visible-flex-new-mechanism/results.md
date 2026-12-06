@@ -80,6 +80,8 @@
 
 ## 历史索引
 
+- [Initial hard screen for inward collars with a horizontal polar end](notes/2026-12-06-47600748594-the-first-hard-screen-of-the-inward-collar-keeps-the-expensive-polar-pencil-inactive.md) Both physical collar profiles and all nine horizontal lengths had zero survivors among their eighteen vertical lengths under the combined tests. No expensive polar pencil was repeated.
+
 - [Finite angular-frame transport for a thick marked curved pipe](results/R940-a-thick-isometry-of-a-marked-bent-round-pipe-transports-the-entire-first-angular-frame-and-the-section-center.md) The actual first angular moments obey a coupled bound even when intermediate material geodesics become nonplanar. A revolving flare has a matching variable-radius estimate.
 
 - [Inward clamped collar, curved pipe and regular polar boundary data](results/R940-the-critical-inward-collar-and-the-flat-nose-supply-two-regular-boundary-conditions-for-the-bending-field-of-a-real-elbow.md) Every fixed harmonic of order at least two has a genuine C² clamped input. A nonzero bend forces an infinite angular cascade and the quartic nose selects one regular solution at each order.
