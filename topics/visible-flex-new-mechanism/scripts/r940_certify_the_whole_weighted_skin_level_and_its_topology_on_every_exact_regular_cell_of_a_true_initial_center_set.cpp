@@ -36,7 +36,9 @@ Key subface(Key key,int k,int drop){
     return z;
 }
 int main(int argc,char** argv){
-    if(argc!=3)throw std::runtime_error("expected sites.bin and result.json");
+    if(argc<3||argc>4)throw std::runtime_error("expected sites.bin, result.json and optional small-radius-cells.tsv");
+    std::ofstream detail;if(argc==4){detail.open(argv[3]);detail<<std::setprecision(17);}
+    long small=0;const Q cutoff=Q(99)*99/10000;
     std::ifstream in(argv[1],std::ios::binary);double v[4];
     std::vector<W> input;
     while(in.read(reinterpret_cast<char*>(v),sizeof(v)))input.emplace_back(P(Q(v[0]),Q(v[1]),Q(v[2])),2*Q(v[3])*Q(v[3]));
@@ -72,7 +74,15 @@ int main(int argc,char** argv){
         Q low=std::max(zmin-k,alpha),high=w[key[0]].weight();
         for(int j=1;j<n;++j)high=std::max(high,w[key[j]].weight());
         if(!r.infinite)high=std::min(high,r.maxco);
-        if(low<=high)radius(n-1,key,low/2);else ++empty;
+        if(low<=high){
+            Q val=low/2;radius(n-1,key,val);
+            if(argc==4&&val<cutoff){
+                ++small;auto bound=CGAL::to_interval(val);
+                detail<<n<<'\t'<<bound.first<<'\t'<<bound.second<<'\t'<<CGAL::to_double(o.x())<<'\t'<<CGAL::to_double(o.y())<<'\t'<<CGAL::to_double(o.z());
+                for(int j=0;j<n;++j){const W& site=w[key[j]];const P& center=site.point();detail<<'\t'<<CGAL::to_double(center.x())<<'\t'<<CGAL::to_double(center.y())<<'\t'<<CGAL::to_double(center.z())<<'\t'<<CGAL::to_double(site.weight());}
+                detail<<'\n';
+            }
+        }else ++empty;
     };
     for(auto it=tr.finite_cells_begin();it!=tr.finite_cells_end();++it){
         Key key;for(int j=0;j<4;++j)key[j]=vid.at(it->vertex(j));std::sort(key.begin(),key.end());
@@ -117,7 +127,7 @@ int main(int argc,char** argv){
        <<",\"intersecting_zero_faces\":"<<jsonarray(eligible)<<",\"empty\":"<<empty
        <<",\"zero_alpha_faces\":"<<jsonarray(active)<<",\"betti\":["<<b0<<","<<b1<<","<<b2<<"]"
        <<",\"min_radius_squared_bounds\":["<<bounds.first<<","<<bounds.second<<"],\"winner_dimension\":"<<bestdim
-       <<",\"winner_vertex_ids\":"<<jsonarray(winner)<<",\"pass_9855\":"<<(best>=target*target)
+       <<",\"sub_99_radius_faces_written\":"<<small<<",\"winner_vertex_ids\":"<<jsonarray(winner)<<",\"pass_9855\":"<<(best>=target*target)
        <<",\"pass_9900\":"<<p99<<",\"pass_unit\":"<<(best>=Q(1))<<"}";
     std::cerr<<"EXACT_LEVEL "<<input.size()<<" sites, Betti "<<b0<<" "<<b1<<" "<<b2
        <<", entire radius squared in ["<<std::setprecision(17)<<bounds.first<<","<<bounds.second<<"]\n";
