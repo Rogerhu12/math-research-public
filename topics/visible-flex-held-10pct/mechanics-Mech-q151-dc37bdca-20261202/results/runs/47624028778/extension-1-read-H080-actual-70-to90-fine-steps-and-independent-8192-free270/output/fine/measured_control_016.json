@@ -1,0 +1,238 @@
+{
+  "index": 16,
+  "degree": 75.0,
+  "actual_parent": "path_objects/63be57e38218d72226a6a5af7f0e9fb7877ab6a546c5ad06ab3e40f8e2dc99a3.npz",
+  "fine_field": "path_objects/a8e030874510c75adea170712b0805fa6d1c3ae0238c2e83d166209d6a6f248d.npz",
+  "status": "not_assessed_on_this_ordinary_stationary_field",
+  "source": {
+    "C_over_C0": 0.5384980422749778,
+    "amplitude_ratio": 0.7929990681359513,
+    "bending_J": 0.06576756820472435,
+    "constraint_residual": 3.200381854060602e-15,
+    "contact_J": 0.00030302443068890906,
+    "d_sha256": "84aa4e719e54b5213f3c8658ba2e67a3935d99144c4fd771b513711fd025384a",
+    "drive_torque_Nm": 0.2648224899144767,
+    "finger_J": 0.08251946870702005,
+    "finger_N": [
+      9.0840227154861,
+      9.084022715484322
+    ],
+    "finger_area_mm2": [
+      2.9255118362946235,
+      2.9255118362946235
+    ],
+    "finger_travel_mm": [
+      9.084022716121975,
+      9.084022716121973
+    ],
+    "lower_drive_torque_Nm": 0.1347297736215326,
+    "lower_yaw_correlation": 1.0000315996836322,
+    "membrane_J": 0.0013752919055152264,
+    "min_area_ratio": 0.9995351042316143,
+    "operator_identity": "754593ede355342ac06932b32586bb9a9d0c8e60a29cd3099ba2aae4771f95b9",
+    "projected_C_mm": 4.834248259354581,
+    "projected_S_mm": -5.225883256035757,
+    "projected_inf": 4.270435094902176e-06,
+    "projected_l2": 9.617742715490536e-06,
+    "proper_pose": true,
+    "quadrature_strain_extrema": {
+      "exterior_max": 0.0051401376489147955,
+      "exterior_min": -0.0053237916418579865,
+      "interior_max": 0.005123890285423577,
+      "interior_min": -0.0051887486603185,
+      "middle_max": 0.0006267070889844505,
+      "middle_min": -0.0005402609993090102
+    },
+    "shell_J": 0.06714286011023957,
+    "source_rule": "g5t512",
+    "total_potential_J": 0.14996535324794855,
+    "upper_drive_torque_Nm": 0.1300927162929441,
+    "upper_pose_min_correlation": 0.9997879459921463,
+    "x_sha256": "9e3f4677e580c0772b8896355e95e504fea179cc4a381daeca3e32f9d0570ceb"
+  },
+  "selected_seed": "source_predecessor",
+  "connected": true,
+  "coarse_field": "path_objects/af2ca4e96d2069a318aa78ceb3ae12b334d59976aa154f17b910e5671fcf250a.npz",
+  "coarse_classification": "not_assessed_on_this_ordinary_stationary_field",
+  "quantities": {
+    "finger_N": [
+      {
+        "fine": 9.0840227154861,
+        "coarse": 9.084024281596097,
+        "fine_minus_coarse": -1.5661099972419379e-06,
+        "relative_to_fine": 1.7240269496157167e-07
+      },
+      {
+        "fine": 9.084022715484322,
+        "coarse": 9.084024281599397,
+        "fine_minus_coarse": -1.5661150758461417e-06,
+        "relative_to_fine": 1.7240325403156405e-07
+      }
+    ],
+    "finger_travel_mm": [
+      {
+        "fine": 9.084022716121975,
+        "coarse": 9.084024285388843,
+        "fine_minus_coarse": -1.5692668675626464e-06,
+        "relative_to_fine": 1.7275021393083615e-07
+      },
+      {
+        "fine": 9.084022716121973,
+        "coarse": 9.08402428538885,
+        "fine_minus_coarse": -1.5692668764444306e-06,
+        "relative_to_fine": 1.7275021490857308e-07
+      }
+    ],
+    "finger_area_mm2": [
+      {
+        "fine": 2.9255118362946235,
+        "coarse": 2.9255118362946235,
+        "fine_minus_coarse": 0.0,
+        "relative_to_fine": 0.0
+      },
+      {
+        "fine": 2.9255118362946235,
+        "coarse": 2.9255118362946235,
+        "fine_minus_coarse": 0.0,
+        "relative_to_fine": 0.0
+      }
+    ],
+    "drive_torque_Nm": {
+      "fine": 0.2648224899144767,
+      "coarse": 0.2648226908844262,
+      "fine_minus_coarse": -2.0096994951535052e-07,
+      "relative_to_fine": 7.588855069682824e-07
+    },
+    "upper_drive_torque_Nm": {
+      "fine": 0.1300927162929441,
+      "coarse": 0.13009270517348726,
+      "fine_minus_coarse": 1.1119456855279708e-08,
+      "relative_to_fine": 8.547332373505679e-08
+    },
+    "lower_drive_torque_Nm": {
+      "fine": 0.1347297736215326,
+      "coarse": 0.13472998571093897,
+      "fine_minus_coarse": -2.1208940637063023e-07,
+      "relative_to_fine": 1.5741836467892198e-06
+    },
+    "amplitude_ratio": {
+      "fine": 0.7929990681359513,
+      "coarse": 0.792999479054134,
+      "fine_minus_coarse": -4.109181827027797e-07,
+      "relative_to_fine": 5.181824282198678e-07
+    },
+    "C_over_C0": {
+      "fine": 0.5384980422749778,
+      "coarse": 0.5384985112430017,
+      "fine_minus_coarse": -4.689680239700067e-07,
+      "relative_to_fine": 8.708815764469086e-07
+    },
+    "projected_C_mm": {
+      "fine": 4.834248259354581,
+      "coarse": 4.834252469412326,
+      "fine_minus_coarse": -4.210057745090978e-06,
+      "relative_to_fine": 8.708815764569488e-07
+    },
+    "projected_S_mm": {
+      "fine": -5.225883256035757,
+      "coarse": -5.225884386738597,
+      "fine_minus_coarse": 1.1307028406903896e-06,
+      "relative_to_fine": 2.1636588214718687e-07
+    },
+    "membrane_J": {
+      "fine": 0.0013752919055152264,
+      "coarse": 0.0013752907999153609,
+      "fine_minus_coarse": 1.105599865564716e-09,
+      "relative_to_fine": 8.039019651980896e-07
+    },
+    "bending_J": {
+      "fine": 0.06576756820472435,
+      "coarse": 0.06576754070057629,
+      "fine_minus_coarse": 2.750414805630097e-08,
+      "relative_to_fine": 4.182022964675351e-07
+    },
+    "shell_J": {
+      "fine": 0.06714286011023957,
+      "coarse": 0.06714283150049165,
+      "fine_minus_coarse": 2.8609747917962558e-08,
+      "relative_to_fine": 4.2610260973377053e-07
+    },
+    "finger_J": {
+      "fine": 0.08251946870702005,
+      "coarse": 0.08251949721753433,
+      "fine_minus_coarse": -2.8510514282764632e-08,
+      "relative_to_fine": 3.455004586128558e-07
+    },
+    "contact_J": {
+      "fine": 0.00030302443068890906,
+      "coarse": 0.0003030245299381358,
+      "fine_minus_coarse": -9.924922672989792e-11,
+      "relative_to_fine": 3.275287952996409e-07
+    },
+    "total_potential_J": {
+      "fine": 0.14996535324794855,
+      "coarse": 0.14996535324796412,
+      "fine_minus_coarse": -1.557087792036782e-14,
+      "relative_to_fine": 1.0382983524616759e-13
+    },
+    "min_area_ratio": {
+      "fine": 0.9995351042316143,
+      "coarse": 0.9995351045538614,
+      "fine_minus_coarse": -3.2224711787876004e-10,
+      "relative_to_fine": 3.2239699887927927e-10
+    },
+    "projected_inf": {
+      "fine": 4.270435094902176e-06,
+      "coarse": 5.27860060890625e-06,
+      "fine_minus_coarse": -1.0081655140040742e-06,
+      "relative_to_fine": 0.23608028025237288
+    },
+    "projected_l2": {
+      "fine": 9.617742715490536e-06,
+      "coarse": 1.0563468483504317e-05,
+      "fine_minus_coarse": -9.457257680137808e-07,
+      "relative_to_fine": 0.09833136485243832
+    },
+    "exterior_max": {
+      "fine": 0.0051401376489147955,
+      "coarse": 0.005140137247647126,
+      "fine_minus_coarse": 4.012676692657924e-10,
+      "relative_to_fine": 7.806554934389928e-08
+    },
+    "exterior_min": {
+      "fine": -0.0053237916418579865,
+      "coarse": -0.00532379095859903,
+      "fine_minus_coarse": -6.832589563576796e-10,
+      "relative_to_fine": 1.283406643839323e-07
+    },
+    "interior_max": {
+      "fine": 0.005123890285423577,
+      "coarse": 0.005123889230871119,
+      "fine_minus_coarse": 1.0545524583779886e-09,
+      "relative_to_fine": 2.058108975084762e-07
+    },
+    "interior_min": {
+      "fine": -0.0051887486603185,
+      "coarse": -0.005188746483218992,
+      "fine_minus_coarse": -2.1770995084838263e-09,
+      "relative_to_fine": 4.195808375020018e-07
+    },
+    "middle_max": {
+      "fine": 0.0006267070889844505,
+      "coarse": 0.0006267069823311013,
+      "fine_minus_coarse": 1.0665334912972335e-10,
+      "relative_to_fine": 1.7018053729462376e-07
+    },
+    "middle_min": {
+      "fine": -0.0005402609993090102,
+      "coarse": -0.0005402595222600182,
+      "fine_minus_coarse": -1.4770489920132995e-09,
+      "relative_to_fine": 2.7339545032908802e-06
+    }
+  },
+  "coefficient_l2_mm": 1.4232974114953013e-05,
+  "travel_difference_mm": [
+    -1.5692668675626464e-06,
+    -1.5692668764444306e-06
+  ]
+}

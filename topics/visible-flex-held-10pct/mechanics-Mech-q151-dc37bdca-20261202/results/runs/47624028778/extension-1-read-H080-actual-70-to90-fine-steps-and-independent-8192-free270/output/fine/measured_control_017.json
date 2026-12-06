@@ -1,0 +1,55 @@
+{
+  "index": 17,
+  "degree": 77.5,
+  "actual_parent": "path_objects/a8e030874510c75adea170712b0805fa6d1c3ae0238c2e83d166209d6a6f248d.npz",
+  "fine_field": "path_objects/ac968e1fd04e8e4f2176ac88f6600ad243dfc29c65442a90ae3b55c1f3a77098.npz",
+  "status": "not_assessed_on_this_ordinary_stationary_field",
+  "source": {
+    "C_over_C0": 0.4412075432431429,
+    "amplitude_ratio": 0.7033020652661871,
+    "bending_J": 0.07186960835190447,
+    "constraint_residual": 4.344152677352949e-15,
+    "contact_J": 0.0003144319246658179,
+    "d_sha256": "43a23b26a29ed5514898fa976cc4dca94a734990e3e48bd76e9da25fe37efcf9",
+    "drive_torque_Nm": 0.24307553363342943,
+    "finger_J": 0.08742072828906758,
+    "finger_N": [
+      9.34990525558798,
+      9.349905255588094
+    ],
+    "finger_area_mm2": [
+      3.0248274075455566,
+      3.0248274075455575
+    ],
+    "finger_travel_mm": [
+      9.349905255619838,
+      9.34990525561985
+    ],
+    "lower_drive_torque_Nm": 0.12484537201195162,
+    "lower_yaw_correlation": 1.0000413844489406,
+    "membrane_J": 0.0014775765851715466,
+    "min_area_ratio": 0.9994864920278808,
+    "operator_identity": "e2110b144f2cf6f9094cea4e56e1b9aabe6dd97c49d8cbdf979f6b7c66bc9602",
+    "projected_C_mm": 3.9608441080425143,
+    "projected_S_mm": -4.916810997279375,
+    "projected_inf": 1.5266323203775483e-06,
+    "projected_l2": 2.9790448469794467e-06,
+    "proper_pose": true,
+    "quadrature_strain_extrema": {
+      "exterior_max": 0.005466347041414665,
+      "exterior_min": -0.0055275905223773,
+      "interior_max": 0.00536459524760112,
+      "interior_min": -0.005518032440776777,
+      "middle_max": 0.000612317605266035,
+      "middle_min": -0.0005304827831482666
+    },
+    "shell_J": 0.07334718493707601,
+    "source_rule": "g5t512",
+    "total_potential_J": 0.1610823451508094,
+    "upper_drive_torque_Nm": 0.11823016162147781,
+    "upper_pose_min_correlation": 0.9997804718835881,
+    "x_sha256": "fcc5d0c1dc86ec4891bc59935d58fbbcf50c49a95458004b09a19c0f6b017f31"
+  },
+  "selected_seed": "source_predecessor",
+  "connected": true
+}
