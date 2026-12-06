@@ -4,8 +4,8 @@
 
 ## 同步与规矩
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-06 02:47:50 UTC / 9e6b97f914b824a9b0bf69606585ef74fdcb220f**。
-私库最近实际终端 pull 为 **2026-12-06 02:47:44 UTC / 39b1d4d8c942a7f8585b07129afc23da18be0ed3**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-06 03:07:42 UTC / 9c927acc294bc2ead6dcce47b1f3fd5ce480df35**。
+私库最近实际终端 pull 为 **2026-12-06 03:07:42 UTC / 6481f9fc27601b9d2ecb9710faa992d3478823d9**；QUEUE本会话/2026-12-02进行中。
 
 02:50逐项复核：根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私 **f91824ac60d4bc6180e9920d249caacfde83f714** 未变；QUEUE **d9b186a51c250300f6eb4ed840813cc817864eda**，本会话/2026-12-02进行中。每pull含NFF查两README，变则只读diff即遵守/记SHA；不force；QUEUE旧.03不覆盖本题.1。
 **native47593144738/J145904009663**，trigger924424251e5e7780f9721d902035dc637f5575f9，wf638bde16、源8ae463c0/2470ecfe，01:27起每20min实际双库partial clone/pull/NFF即rebase推，有限320min，**06:40 UTC前接替**。第九403 02:05:04–02:35:27恢复；原作业持续。再限额中央退避。无电脑/attach；根§8小UTF8 API＋授权Actions；PAT未用/存。
