@@ -81,7 +81,7 @@ def actual_field(a,p,previous):
     checked(manifest['source_sha']==spec['source_commit'] and int(manifest['run_id'])==spec['run_id']
             and manifest['solver_step']=='success' and manifest['script_sha256']==digest(Path(original.__file__))
             and manifest['job']['args'][:4]==['--plan','{task}/'+p['original_plan'][0],'--plan-sha256',p['original_plan'][1]]
-            and manifest['case']=='extension-1-'+manifest['job']['name'] and spec['archive_name']==
+            and manifest['case']==manifest['job']['name'] and spec['archive_name']==
             'q151-extension-'+str(spec['run_id'])+'-1-'+manifest['job']['name'], 'Different original 75 degree solver or archive')
     checked(set(old_rules['source_axes'])=={'g3t512','g5t256'} and old_rules['full_allowed']==1821 and
             old_rules['origin']['index']==15 and old_rules['origin']['theta_deg']==75 and
