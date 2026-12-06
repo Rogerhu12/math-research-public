@@ -260,7 +260,7 @@ def main():
                 "archived_completed_native_capture_environments_03_4f20805d.json": "739aac65d0c1cff9953d3d3c9b32414c14b54668fef722011ea6f2c4d2464b5d",
                 "archived_completed_native_capture_environments_04_4f20805d.json": "8a6164af6a0319f9292a70c7210012a00b12a27e7a4e861707b64dae1e894679",
                 "archived_completed_corrector_cache_read_receipts_4f20805d.json": "9e09a8c2fcd08b7b25a6b94091fb7e3306b0a5e262238f7f8dbf28e58f900ca4",
-                "archived_completed_run_operations_and_merge_receipts_4f20805d.json": "2d1c0f269191a20635885ee7eddd817212019f9406a0025f20a6b6e96f9c1c42",
+                "archived_completed_run_operations_and_merge_receipts_4f20805d.json": "73079e332a121626045735b224f3dc5fbd452ea123296d444a3630a2c7464b95",
                 "archived_completed_runtime_and_coordinate_transport_checks_4f20805d.json": "013e8e7aa586fe6ea70ba85053df4fef20ca3bab0313f1cc552ff195fa1b03a2",
                 "archived_workflow_censuses_and_completed_transport_statistics_4f20805d.json": "f38f9a0e7f87ed00c02b31ac5391d6d192c1c6782c93a7fc02e05136f11ef554",
                 "archived_early_publication_progress_and_applied_copy_registrations_4f20805d.json": "6c97715acff59d2046ca9b704d7cfd0b7e3537ea0a881c37e9d0d6d376c9d294",
