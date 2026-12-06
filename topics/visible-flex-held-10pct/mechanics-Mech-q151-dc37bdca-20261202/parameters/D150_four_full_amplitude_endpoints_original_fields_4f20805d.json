@@ -1,0 +1,121 @@
+{
+  "body": "D060",
+  "size": "D150",
+  "scale": 0.8268001397202,
+  "h_mm": 0.6,
+  "C0_mm": 7.422533934205774,
+  "controls": [
+    {
+      "degree": 30,
+      "i": 0,
+      "index": {
+        "body": "D060",
+        "degree": 30,
+        "fields": 1,
+        "path": "numerical/original_15747771504_D060_a30.json",
+        "bytes": 1354,
+        "sha256": "510385eacb958fe1a6f84170e9df2ad83ae4bada4b9ce6b02b657221dc7d2635"
+      },
+      "archive": 15747771504,
+      "x": "41bf5a272d0128114e7ef6573cfb5fde2abce78fe6b3a68090a9f283a5027793",
+      "ancestor": null,
+      "doc": {
+        "path": "results/runs/47136847566/extension-1-D150-L2-actual-fixed-full-a30-45-60-90/output/points/D150_h060-a30-i00/point_result.json",
+        "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+        "sha256": "b5f46afff70c79bf99f477083fed4610c31135ba84cf3821c9ddffa5de08e56c",
+        "bytes": 10561
+      }
+    },
+    {
+      "degree": 45,
+      "i": 0,
+      "index": {
+        "body": "D060",
+        "degree": 45,
+        "fields": 1,
+        "path": "numerical/original_15747771504_D060_a45.json",
+        "bytes": 1353,
+        "sha256": "4c3509ebd98fc8a270bc2d009bd1095c47e28292008b70d9a29d889d6dbe3b08"
+      },
+      "archive": 15747771504,
+      "x": "ff9efea8f9973c3cbec9fd2533e9da979217ce4d2aa6d70d748ba5d83f132cf6",
+      "ancestor": null,
+      "doc": {
+        "path": "results/runs/47136847566/extension-1-D150-L2-actual-fixed-full-a30-45-60-90/output/points/D150_h060-a45-i00/point_result.json",
+        "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+        "sha256": "e0d18deebba90d951d8bd61acb8febcb2dc5a3396374a58f8b97c8c83bd55c63",
+        "bytes": 10557
+      }
+    },
+    {
+      "degree": 60,
+      "i": 0,
+      "index": {
+        "body": "D060",
+        "degree": 60,
+        "fields": 1,
+        "path": "numerical/original_15747771504_D060_a60.json",
+        "bytes": 1353,
+        "sha256": "e5267a5dc9cacefe1520eea92f83c3ac801fb258321b1d3ae46acd54bd20ece4"
+      },
+      "archive": 15747771504,
+      "x": "657e84e1cc0fcf5c6638d778e1862753adef98b67bb5a7d512685825ff773024",
+      "ancestor": null,
+      "doc": {
+        "path": "results/runs/47136847566/extension-1-D150-L2-actual-fixed-full-a30-45-60-90/output/points/D150_h060-a60-i00/point_result.json",
+        "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+        "sha256": "3f2906e681acc6ce2a3cc8f801c800aadd62519caec0cd6f3d83c9350d740c9e",
+        "bytes": 10558
+      }
+    },
+    {
+      "degree": 90,
+      "i": 0,
+      "index": {
+        "body": "D060",
+        "degree": 90,
+        "fields": 1,
+        "path": "numerical/original_15747771504_D060_a90.json",
+        "bytes": 1353,
+        "sha256": "e0f53da05836a9aa6503023467291d2d0bb1ec0a7da2ea6f95b7933d8c706f7a"
+      },
+      "archive": 15747771504,
+      "x": "a819e8d8cd744789b4f8f27cd5c5a2477cd5f1d43b5eecbfc5a2d4a9be7b91df",
+      "ancestor": null,
+      "doc": {
+        "path": "results/runs/47136847566/extension-1-D150-L2-actual-fixed-full-a30-45-60-90/output/points/D150_h060-a90-i00/point_result.json",
+        "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+        "sha256": "bbd8fbd2f626cf93ffc95aedb23e6de754288f80c03e79745c4da57201bb6f3e",
+        "bytes": 10625
+      }
+    }
+  ],
+  "preservation_summary": {
+    "path": "results/runs/47577725236/extension-1-five-shells-625-original-amplitude-fields-and-same-state-source-gradients/output/preservation_summary.json",
+    "ref": "fa9e31ec7f4c7fad50831b67059586370ef7b664",
+    "bytes": 54429,
+    "sha256": "58fe6fd94af355a519f8da16d02329c4c13bd15cc52c856406fe67af698a92aa"
+  },
+  "preserved_archive": {
+    "run_id": 47577725236,
+    "source_commit": "8b59e5ab6b625f4a11c24f0ffa8aa427e4202ca8",
+    "archive_id": 15957288169,
+    "archive_name": "q151-extension-47577725236-1-five-shells-625-original-amplitude-fields-and-same-state-source-gradients",
+    "archive_bytes": 29019861,
+    "archive_sha256": "5fb601366b978bf7f53482aa72b2058924594223c5f7718f16cdfd4c93a85c56"
+  },
+  "physical_source_registration": {
+    "path": "parameters/D150_actual_half_material_native_axes_and_two_original_source_rules_4f20805d.json",
+    "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+    "bytes": 1632,
+    "sha256": "c1d3dafea38a3089539fa4ebe05c2238d96e937d5fdb1ab4fd5e3a9a93faa218"
+  },
+  "physical_operators": {
+    "scripts/amplitude_D150_actual_half_material_native_axes_and_two_original_source_rules_4f20805d.py": "dc3023075e27b69dbc205c20c180e7e4a422054513af44fb36170a7fcfebccaa",
+    "scripts/amplitude_D150_actual_half_fields_at_zero_and_ninety_native_phase_midpoints_4f20805d.py": "63525138e4e9e1341a9343267616ea15267867dff3acfb351597a996e154cbc3",
+    "scripts/amplitude_H040_H080_selected_fixed_curve_peak_controls_4f20805d.py": "c7586417f53ba34d7acd5a9f853c16db610b9686f12bb44a00f7ae7c72a1a2fd",
+    "scripts/amplitude_saved_positive_peak_fields_and_same_source_work_4f20805d.py": "14e938bd04daf38c356dfbc120a320550f27a742eaae77a754ca8a35e4b628ae",
+    "scripts/amplitude_multithickness_fixed_path_inputs_4f20805d.py": "57cb2e69727e11ddaf151e58d3eb8b4da220b660eacdb87dbb827a007b205e8f"
+  },
+  "scope": "The four original full-amplitude fields at 30, 45, 60 and 90 degrees carry the relevant sampled peaks. The D150 0.6 mm common zero-amplitude and the existing half-amplitude fields retain their own source evidence. Compare twelve quantitative responses separately on the four registered controls."
+}
