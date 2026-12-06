@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2050：同一个原四次域的指定 Frobenius**：[R2050](results/R2050-prescribed-frobenius-in-the-original-quartic-field-and-unbounded-discriminant-exclusions.md)。真立方、K=K3，三分歧必全裂，大分歧q的Frob按q模4准确为1或z；p1mod4或三重合支支付普通/三环类，真实二野支另付H2/H6和e=f=2。合并任意二类秩、过三处检查、全7mod12分歧及偶判别式的无界K排除族；末素数密度1/8、1/32或1/16。指定原C4的普通C8提升亦已付。全部二次差及真实局部域均核，不代替全部变化K的绝对界。
+
 - **R2049：复周期角色与整J的变化真子层**：[R2049](results/R2049-complex-period-characters-and-nearly-full-rank-in-the-integral-j-case.md)。任意原K、整数J，$h2^{\omega(N/h)}\le c\log p$ 时精确N/h出现，h可变；若 $2^{\omega(N)}\le(\log p)^{1-\delta}$，同轨秩至少 $N(1-O_{\delta,\epsilon}((\log p)^{-\delta+\epsilon}))$。全有理J缺槽而k=o(logp)只给无穷位o(p)。真整数行、全部多频简单极点、离散Fourier均值和整周期下界已付；满阶N早由R2030支付，不新增计数，反向秩与全分母仍开。
 
 - **R2048：真十二级三椭圆商及原首三槽**：[R2048](results/R2048-the-three-elliptic-quotients-of-level-twelve-and-the-original-rotation-slots.md)。J立方、原二挠号k=K，全部分母，真三维目标为 $\operatorname{Res}_{\mathbf Q(e)/\mathbf Q} E_0^{(f'(e))}$，原轨分别有λ、λ²、λ³。真实非满四旋转S3且J̄≠0时，固定E−上λ、λθ、λθ⁻¹各非挠；轴端和全Jac额外4/5槽准确保留。原乘子p、尖交换二扭、未歧好化与形式核无挠已付；旧R1933的Artin因子本身不重计，变化域反向控制仍欠。
