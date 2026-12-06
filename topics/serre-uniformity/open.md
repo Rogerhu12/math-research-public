@@ -2,7 +2,13 @@
 
 ## 全局剩余缺口（Astra-serre-272e3495-20261206）
 
-当前六个独立全局门及历史档案见[GAPS](GAPS.md)。
+当前六个全局门及历史档案见[GAPS](GAPS.md)。
+
+- **原浅三次与低权严格参数的桥接审计**：[完整审计](notes/2026-12-06-scope-of-the-original-shallow-cubic-disjunction-and-its-two-distinct-sha-labels.md)保留R1912活跃非CM块及原格条件，其必要析取仍为 Robert 端点 $v_*(J_{p,1})\ge2$ 或权四扭 $L(f_-\chi_{-p},2)=0$。$J_{p,1}$ 不是 $j(E)$。R1963低权 $d$ 对应 $e_{\alpha^{-1}}\Sha(E_0)$，R1967正槽对应 $e_{\chi^{-a-1}}\Sha(E_4)$、另有 $e_\alpha\Sha(E_0)$；无已证桥将原正槽改成 $d>0$。低权非零门与原覆盖必须分别支付。
+
+- **已归档失败输入**：[固定108差分恒盲](notes/2026-12-06-ordinary-cm-half-derivatives-and-the-blind-holomorphic-difference.md)中54两包由相反27号与自扭杀对角，其余CM包被真实 $T_p$ 杀；不代表未差分迹为零。[跨CM模8路线](notes/2026-12-06-cross-cm-parity-and-the-lost-supersingular-branch.md)在边界恰丢原SS分支，有限Frobenius层筛不能修复；均不再重作潜在非零输入。
+
+
 
 - **R1988：五个原负类数一积域的绝对素数有限性**：[R1988](results/R1988-five-original-negative-class-number-one-fields-finite-primes.md)：D11/19/43/67/163的真实f2三次轨由X₀(2)显式构造，R1986全p六次及真实f6/水平总重数给degree16/70整式。固定1009下五个gcd均1，故各原异常p除固定非零resultant；无p枚举、无高度/分母限制、全部p余类，充分大p只留j̄1728。BigInt直接还原β并核3×3乘法矩阵。固定五域有限界，不称C37或任意变化域完成。
 
@@ -17,7 +23,7 @@ R1987已完成负−8支；R1988现已完整给五负h1域的非零resultant绝�
 
 - **R1984：分歧CM角首项、原互反及同一Jacobian的真实半类**：[R1984](results/R1984-ramified-CM-angular-components-and-actual-Heegner-half-class.md)：原三类已付二进型中取p分歧的真实CM域，完整签名根范数在碰撞处保留深度1/2、Hasse导数和全部真实重数，得原角比z=Λ(S)/Λ(S^p)及ord(z)|g₀=gcd(6,(p+1)/2)。同一Fricke商上的实际Q_ram=2P与整本原节点准确读z；真半类另有(-e)^(m/2)首项符号，不能把平方条件直接套半类。固定d可取两真CM输入，使充分大p时任何指定非堆栈节点至少一项无碰撞；这不推出该项非平凡。
 
-R1985已支付分歧族与全部分裂族的整格比较，后续直接攻同一有限节点商的非零实际值。固定108的普通CM导数差分迹出现恒盲机制，完整推导正在归档，继续未差分原输入。
+R1985已支付分歧族与全部分裂族的整格比较，后续直接攻同一有限节点商的非零实际值。固定108的普通CM导数差分迹恒盲，完整证明已存上述失败档案；未差分原输入仍开放。
 
 - **R1983：原Eisenstein正支的两CM锚点与剩余七模十二支排除**：[R1983](results/R1983-original-minus3-positive-branch-two-CM-anchors.md)：对任意原有理J>1728、L_E=Q√−3、p>37且p1mod3的非堆栈超奇支，用真实CM j=0、−12288000及a=72、6072，原K主元Y_a=(s−a)²/(−3)在二处自动偶值，原λ⁶互反给R_a¹²=1。因3∤p+1且R_a≠±1，只可S²=−a²，两锚迫p|2¹⁵3²5³，矛盾。新增全支为p7mod12；p1mod12已由旧原分母律排空，不重计。任意分母/高度均覆盖，j̄1728仍留；与原虚二号k不同。
 
