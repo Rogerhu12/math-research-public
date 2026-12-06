@@ -172,3 +172,35 @@ $$
 It satisfies $p(L)=0$, $\partial_t p+\partial_\theta b_*=d_fy$, and $p(0)=p_0(0)$. Completing the dual square gives exactly (4), since $\sigma_t-p=P$ and $\sigma_\theta-b_*-d(\sigma_t-p)=E_\perp$. The boundary multiplier $-af'h$ at the turn cancels in $-p(0)-af'h=-s(0)+B(0)$. Pairing against the true extension of an arbitrary trace now proves (2) and the unitary output estimate (3) in the original material measure. The integral of $\chi$ being zero is what permits matching the transverse error at the turning circle without disturbing either endpoint radial dual flux.
 
 A material carrier $z=e^{in\Phi_0(\theta)}b_0(t,\theta)$ can be treated by using $\partial_\theta+in\Phi'_0$ on its amplitudes. Both radial integrals in (4) keep the same carrier. Thus interval calculations need resolve the actual complex amplitudes, all radial primitives, and their angular derivatives; they need not tile the physical circle on the carrier wavelength solely to bound its modulus. This estimate supplies the full outgoing error for such a trial once those quantities have been bounded on the chosen scalar.
+
+### A direct strong-residual price on the actual two caps
+
+For a material trial with $z(L)=z_t(L)=0$, define the inward-clock strong residual $\mathcal R=\operatorname{div}(A\nabla z)-qz$ and $R_*=\sup_{0<t<L}\|\mathcal R(t)/\sqrt{a_{\rm mat}(t)}\|_2$, with $a_{\rm mat}$ the material $tt$ coefficient. A piecewise trial with continuous full radial flux also qualifies. Take any positive trace normalization of form domain $H^{1/3}$ satisfying $T\ge T_0 a_{\rm mat}(0)$ in the material measure. Build the incoming and outgoing pair in (3) using the **material trial flux** $-s(0)$ in place of $\widehat\lambda(h)$, still subtracting $B_fh$ in that formula. Then
+$$
+ \|o_z-\mathcal R_{\rm cap} i_z\|_2
+ \le M_L\left(\frac{2L}{\sqrt{T_0}}+\sqrt{\frac23}\,L^{3/2}\right)R_*,
+ \quad
+ M_L=\sup_{0\le t\le s\le L,\phi}
+       \frac{f(s)}{f(t)}\sqrt{\frac{a(s,\phi)}{a(t,\phi)}} . \tag{5}
+$$
+Here $a$ under the supremum is the transported positive coefficient $a_{\rm mat}J$ in (1), and $\mathcal R_{\rm cap}$ is the unitary Cayley reflection. This estimate avoids both computing a numerical characteristic map and differentiating an equilibrated trial flux at the entrance.
+
+Indeed, in the true diagonalizing angle the strong residual density transforms to $J\mathcal R$ and its weighted norm to $\|\mathcal R/\sqrt{a_{\rm mat}}\|_2$. The higher endpoint flux being zero, $G(t)=-\int_t^L J\mathcal R\,ds$, hence $B(t)=-\int_t^L f(s)J\mathcal R\,ds$ by interchanging the two integrals. Formula (1) gives $\delta\le M_L L^{3/2} R_*/\sqrt3$. At the entrance $\|B(0)/\sqrt{a(0)}\|_2\le M_L L R_*$, also in material measure when the flux density and coefficient are correctly converted. Omitting $B(0)$ changes the Cayley discrepancy by $(I-\mathcal R_{\rm cap})T^{-1/2}B(0)$; unitarity bounds its norm by $2M_L L R_*/\sqrt{T_0}$. This proves (5). A test with nonzero far flux requires its additional boundary term.
+
+For the final phase-corrected scalar, $a_{\rm mat}=b/W^{3/2}$, $b=-B_{22}$, and the [true transported-coefficient bounds](../notes/2026-12-06-e68bc6c3-R498-whole-positive-cap-form-in-the-curvature-angle.md) give the following directed prices. The last two columns multiply the entire material residual $R_*$, including every angular mode. Here $T_0=256$; for example $T=a_{\rm mat}^{1/2}(256I+\langle D_\theta\rangle^{2/3})a_{\rm mat}^{1/2}$ qualifies.
+
+| $L$ | $M_L$, south | $M_L$, north | Full south output error per $R_*$ | Full north output error per $R_*$ |
+|---:|---:|---:|---:|---:|
+| $.0125$ | $1.02813$ | $1.08777$ | $.002780$ | $.002941$ |
+| $.025$ | $1.06985$ | $1.18356$ | $.006797$ | $.007519$ |
+| $.04$ | $1.16260$ | $1.30917$ | $.013408$ | $.015098$ |
+| $.0625$ | $1.32371$ | $1.52423$ | $.027229$ | $.031354$ |
+
+To obtain these values use $|(\log f)'|\le1.276$ south, $3.043$ north. By (8) of R498 the oscillation of $\log a$ on a ray over any part of the indicated collar is bounded by
+$$
+ L u^*(1+8.152/b_*)+
+ \frac{4.21}{w_* b_*}\int_0^L k(t)\,dt+
+ L F_*\left[\frac{4.21(w^*)^2}{w_*b_*W_*}+
+               \frac{2.105w^*}{W_* b_*}\right].
+$$
+The full positive-side coefficient bounds give $(u^*,b_*,W_*,w_*,w^*)=(.086,.5507,.6444,.997,1.003)$ in the south and $(.390,.4724,1.1246,1,1.722)$ in the north. The curvature integral is the signed endpoint difference of the *true* $u$ since $u_\tau=-k$ and $t$ increases poleward. The verifier evaluates these endpoints with the Q160 metric and both genuine turning brackets. This pays the multiplier in (5), while $R_*$ depends on the chosen complete material trial. [Directed source](../notes/2026-12-06-e68bc6c3-R495-strong-polar-residual-cost.mjs) · [Eight integer prices](../notes/2026-12-06-e68bc6c3-R495-strong-polar-residual-receipt.json)
