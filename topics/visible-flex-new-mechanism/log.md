@@ -388,3 +388,5 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 - 新native47613691552/J145968896822先实双pull/规矩成功再退旧，每20min持续，10:45前再接。
 - 首真桥47613286374独g.47444/κ10.18；global真四分审计亦碰真实腰球，0重物，不是2π假象。
 - 新ced3bc6b/2172901f唯一47614703590，把真径长与六物理静球接完整保留场；每步全系数历史。H/open已收当前4cc3dab4母、278487余胞及cap真面积/K²障碍。
+
+2026-12-06 05:54 UTC. Original full bridge 47613286374 failed all six true signed-ball orders against the actual static waist in read-only 47614498536; 47613930886 retained eight failing horizontal shoulder fields. [Results](results/R940-the-actual-first-saddle-bridge-violates-six-ordered-lower-shell-tests-during-the-physical-quarter-turn.md).
