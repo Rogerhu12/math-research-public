@@ -1,0 +1,169 @@
+{
+  "owner": "pair_finish",
+  "timestamp": "2026-12-06 12:17:46 UTC",
+  "previous_checkpoint": {
+    "commit": "343a6db3c56ae8bc573aeb934894f2bc7b68deea",
+    "path": "notes/batch274_pair_current_sources_and_capacity_4f20805d.json"
+  },
+  "full_helper_checkpoint": {
+    "c": "b9693257b4564ab30e11271a4dc18ecb0d94bed9",
+    "tree": "b26f6d0050668979027987c49e2889aaaf090c38",
+    "inputs": [
+      [
+        "notes/batch266_pair_grip_sources_and_current_restore_4f20805d.json",
+        25121,
+        "f4d78020c5c70941e008b18f83f65f20082d5ae18e323b6b90e4ecb91c39407c"
+      ]
+    ]
+  },
+  "latest_publication": {
+    "commit": "1a687f576b2cd92b7d747ed0930294979ddc75f4",
+    "parent": "89f121150e56be57a1835762bc0e52e66bcd96fb",
+    "root": "5e3e8ce66162957b2a4b533822f352d02805223b",
+    "B": "93d663a7b357180116b94779805740df23af09ec",
+    "bytes": 198962614,
+    "report_bytes": 97476,
+    "formal_60_degree_M11_barrier": "712199f5ac31ff130f70fef748f212839982f584"
+  },
+  "next": {
+    "M9_walls": {
+      "commit": "4cb207c2685dfa60c8425f79df895837e695602e",
+      "receiver": "scripts/receive_a60_M9_measured_neighbor_walls_and_connected_thinner_flanks_4f20805d.mjs",
+      "result_sha256": "0e025b9b2eab657168021c7fc7072f259213dffa17de59a714802c7f490084f1"
+    },
+    "docs": "d1bb0ee39a1fc7e0157a6a1029f2f6ecb149b993",
+    "zero_H020_60": {
+      "c": "44959bf4481d85463f754b506f39954f9606ceae",
+      "tree": "6853b2297cdbca9642478178ea668620e388ad17",
+      "inputs": [
+        [
+          "scripts/receive_H020_fixed60_measured_zero_endpoint_and_full_amplitude_source_state_4f20805d.mjs",
+          6395,
+          "e20de3ba57d29ac9e58274fdd440e7caaef50a44ac54db76bb217fd3b899d918"
+        ],
+        [
+          "parameters/H020_fixed60_measured_zero_endpoint_and_full_amplitude_source_state_4f20805d.json",
+          2732,
+          "d48e08e037d286c0c0f99d43d3f181cb94943ad7e46897f9768f5e1fe5dd7dc4"
+        ],
+        [
+          "results/source_receipts/H020_fixed60_measured_zero_endpoint_and_full_amplitude_source_state_4f20805d.json",
+          10536,
+          "12c333d466eaba5a72b399ba441444cbd5f80be027be70b7e0f889212b77be89"
+        ]
+      ]
+    },
+    "root_edits": "Root will add H1/30 and H2/60 measurements from original fields to 275. Do not resend the previous three documents once root accepts its own version."
+  },
+  "current_grip": {
+    "latest_aggregate": {
+      "checks": 539,
+      "complete_cycles": 2,
+      "cases": 16,
+      "commit": "4c77515954cf7f6f794ad2975876ad2e72f8c852",
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_539_controls_4f20805d.json",
+      "sha256": "35079f398ae2fe8b791fc53d31a110acc4f663ae7e04f482480de3d4c9ed609d"
+    },
+    "sampled_60deg_H080_fixed_free": {
+      "original": "1a1eaa9d24ad003edf798dbc415f043b1808524b",
+      "member": "results/runs/47636993792/extension-1-read-three-244-grip-paths-counts-loads-and-actual-stops/output/H080_fixed_free_signed_path.json",
+      "member_sha256": "742753fe490129786edc09ed465e9fe2b1f6e030b7f6ff650e4f90903a38e56a",
+      "index": 12,
+      "finger_N": [
+        19.86318487460998,
+        19.863184895440785
+      ],
+      "torques_Nm": [
+        0.5181173021603239,
+        0,
+        0.5181173021603239
+      ]
+    }
+  },
+  "rules": {
+    "round68": {
+      "cp": {
+        "c": "c9309a26c0368a7dc070ccdb2fa3ad28708171c4"
+      },
+      "info": {
+        "round": 68,
+        "run_id": 47601112973,
+        "run_number": 239,
+        "workflow_attempt": 17,
+        "workflow_head": "8c3bb56f5640536142b9b7def636ff35e03fa6af",
+        "case": "rules-refresh",
+        "previous_round": {
+          "source_commit": "967277c699c8b26b7080ea138e20945e13ee65be",
+          "artifact_path": "results/source_receipts/rules_refresh_round67_artifact_4f20805d.json",
+          "artifact_sha256": "643d07cf4bede4e60fde32de55ecb7430cb861af986a77a01c709bb1c4155695",
+          "original_result_path": "results/source_receipts/rules_refresh_round67_original_4f20805d.json",
+          "original_result_sha256": "1e74ca4b8ae14a5c9569eb9bf4bcd70d865732a9a8dbc85afc6f4e89d3de2fd4"
+        },
+        "completed_job_id": 146074641865,
+        "job": {
+          "name": "rules-refresh",
+          "started_utc": "2026-12-06T12:06:20Z",
+          "completed_utc": "2026-12-06T12:12:01Z",
+          "conclusion": "success"
+        },
+        "all_pulls_completed": true,
+        "completed_utc": {
+          "Rogerhu12/math-research-public": "2026-12-06T12:11:41.796616+00:00",
+          "Rogerhu12/math-research": "2026-12-06T12:11:46.082798+00:00"
+        },
+        "interval_since_previous_actual_pull_seconds": {
+          "Rogerhu12/math-research-public": 1953.10305,
+          "Rogerhu12/math-research": 1953.230335
+        },
+        "root_readmes_match_previous": true,
+        "public_topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+        "request": {
+          "mode": "single_job_rerun_on_independent_rules_anchor",
+          "requested_utc": "2026-12-06 12:04:00 UTC",
+          "previous_job_id": 146066213509
+        },
+        "artifact": {
+          "id": 15987186418,
+          "name": "q151-extension-47601112973-17-rules-refresh",
+          "bytes": 3124,
+          "sha256": "e67f04ee8359775fe9813be1849f0169879d09a7257b615196bcb0f9be6c4180",
+          "member": "rules.json"
+        },
+        "verbatim_result": {
+          "path": "results/source_receipts/rules_refresh_round68_original_4f20805d.json",
+          "bytes": 1548,
+          "sha256": "a54884251094d17b68bc7b3fabeecff23ecca798ea8d5d38e7c4a61a297e168a",
+          "git_blob": "9941b57dbe546fddfd0318df4dc6c8f4b4c5baca"
+        },
+        "mirrored_manifest": {
+          "path": "results/runs/47601112973/extension-17-rules-refresh/run.json",
+          "bytes": 1562,
+          "sha256": "f574f8f490cdfbeb2babd0f20a7f86fe506fed6d4dda80d88496b1f5f4987b6e",
+          "blob": "9b8603b48760008a83486ac49971999c7877598b",
+          "source_commit": "7d0b973c795c6d7ae4d8b0fdad318d52715bb671"
+        }
+      },
+      "target": "results/source_receipts/rules_refresh_round68_artifact_4f20805d.json"
+    },
+    "next_unique": {
+      "utc": "2026-12-06T12:34:00Z",
+      "cell": "g17:4",
+      "guard": "q275R69Request",
+      "round": 69,
+      "run": 47601112973,
+      "attempt": 18,
+      "preceding_job": 146074641865
+    }
+  },
+  "capacity": {
+    "commit": "2536764f76278c5ae67807da7900a6be81addf34",
+    "parent": "6370e2919a0427a52fbf73f2a7ede0f5665262fb",
+    "root": "f9e0dcbc9482f8e8ebd57c791111c218680431ad",
+    "B": "43cdbc2710e82aea2913b7f78ffbf62e2e6a6c3b",
+    "priorB": "7e4c3a7e0242b1d0574760df88a95e0c1b33d794",
+    "before": 199663195,
+    "bytes": 198838415,
+    "net": 824780,
+    "files": 131
+  }
+}
