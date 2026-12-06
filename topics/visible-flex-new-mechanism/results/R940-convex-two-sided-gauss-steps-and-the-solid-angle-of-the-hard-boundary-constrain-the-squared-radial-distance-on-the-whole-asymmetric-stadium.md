@@ -151,3 +151,21 @@ $$
 Consequently the boundary geodesic-curvature density is
 $k_\gamma\,ds_\gamma=(\sqrt\lambda k_g-c\,b(T,T))\,ds_g/(1-a^2)$.
 On the true cylindrical receiver at $y=1.34$, $k_g=0$ and the inward conormal to the cap is $+e_y$. The signed integral on the entire upper cap is its spherical area minus $2\pi$ plus this boundary integral. Subtracting it from the complete-disk deficit yields the separate signed return integral. Their sum of absolute values is a lower bound for the integral of the absolute Gauss defect, even when the total solid-angle mismatch is zero.
+
+## A wide smooth replacement of the terminal interior preserves the area root
+
+A second terminal family changes the scalar throughout the interior. Construct lower and upper fields $L\le U$ by applying a one-sided smooth positive part to the hard-rim envelopes. The positive-part derivative increases smoothly from zero to one over widths between $.21$ and $.89$ and vanishes identically on the negative half-line. Thus $L=U=\psi_H$ on the same protected hard collar. For a smooth background $B$ put
+
+$$
+T(L,B,U)=L+P(B-L)-P(B-U).
+$$
+
+Here $P'$ increases from zero to one. The derivatives of $T$ with respect to $L,B,U$ are $1-P'(B-L)$, $P'(B-L)-P'(B-U)$ and $P'(B-U)$. They are nonnegative and have sum one. The measured gradient budget of the full field is consequently inherited from the three inputs, and $T$ equals their common hard value wherever $L=U$. A constant translation of $B$ varies the entire free field without changing its hard two-jet.
+
+All twenty tested backgrounds and envelope widths crossed the terminal boundary solid-angle target. The least sampled virtual curvature at a root was $6.239676$, compared with $19.89441$ for the earlier narrow join. It uses the original reference $\psi_0$ plus $.0140588005$, a one-sided width of $.89$ and an interior smoothing width of $.9175$. Its corrected area is $5.4310961663982384$. The differences of all six radial-scalar data at the original hard ring stayed below $4.45\times10^{-16}$ on the sampled labels.
+
+The position-only physical map has maximum relative Gram error $4.795738$ and maximum curvature $13.438633$. The hard two-jet version yields $5.609267$ and $12.327340$, with minimum support $.662849$ and opposite rolling gap $-.888256$. Its marked opposed diameters on the upper receiving ring are $6.701797$ and $4.033220$, with vertical width $.509074$. The worst actual Gram defect lies in the return near initial physical point $(.41827,.52281,-1.40339)$, while its curvature peak is in a cap transition near $(2.73766,3.54094,-.83436)$. The reduction from the preceding hard two-jet curvature $146.536675$ is accompanied by a larger actual metric defect.
+
+Run 47711538201, job 146278125937, saved the exact selected scalar coefficients and analytic two-jets as well as both physical maps in artifact 16013921760, 99425767 bytes, SHA-256 `9a42af6d29c990de6d072b7e2a99fa099fa3143a2bda57ea6f3ba3e58071dad4`.
+
+[Complete width, background and physical coordinates](../scripts/r940_replace_the_entire_terminal_scalar_by_a_smooth_clamp_between_two_real_hard_distance_envelopes_and_preserve_its_prescribed_aperture.py)
