@@ -1,0 +1,14 @@
+{
+  "name": "ten-actual-first-return-loads-from-registered-fields",
+  "script": "read_ten_actual_grip_prefixes_from_registered_fields_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_ten_actual_grip_prefixes_from_registered_fields_4f20805d.json",
+    "--plan-sha256",
+    "3c6171383819d651e9ca61ee2a2dcb9147faf0fed416a1e8579f476c0b562071",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

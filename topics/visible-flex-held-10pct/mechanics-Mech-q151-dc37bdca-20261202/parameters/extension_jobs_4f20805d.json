@@ -1,108 +1,24 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "230: receive8 actual220 compliant grip controls and the actual60-degree constrained chord response; continue trueH020 synchronized55-degree/H080 free100-degree histories, actualH0408192 quadrature cursor, measured30-degreeM11 coordinate frame and D150 original material axes; keep159 aggregate pending the separate49-control reader.",
+  "purpose": "231: read the 49 already measured chronological grip controls using the producer's original JSON-number ownership; extend the preserved H150/.2 mm 30-degree fixed-amplitude curve in its own material space while reusing its accepted i12 and all available same-field sources.",
   "jobs": [
     {
-      "name": "contact-H020-soft-sync-measured-55-and-next-field-to-first-return",
-      "script": "contact_H020_soft_sync_H080_soft_free_saved_current_material_after_220_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H020_soft_sync_first_cycle_from_natural_A_4f20805d.json",
-        "--registration-sha256",
-        "c7e8754ab5107fe49f55c0be754f4530bf2ea198facaaa6337017b80c379cbdc",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H020_soft_sync_220_actual_first_return_4f20805d.json",
-        "--resume-sha256",
-        "a4df133fdb3fcd5db7f294c144068d2fba9205f20bdc73c42c369755e3aad79c"
-      ]
-    },
-    {
-      "name": "contact-H080-soft-free-measured-100-and-next-field-to-first-return",
-      "script": "contact_H020_soft_sync_H080_soft_free_saved_current_material_after_220_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H080_compliant_free_first_return_phase_4f20805d.json",
-        "--registration-sha256",
-        "8251e6f4918b9396ff64dcd36eb159d5ec02aa811af873627b4d980f21fd3fe8",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H080_soft_free_220_actual_first_return_4f20805d.json",
-        "--resume-sha256",
-        "c659c002b59796d739f261c891ed95d3f64456b3591cb0b9728ae20aa647aec0"
-      ]
-    },
-    {
+      "name": "ten-actual-first-return-loads-from-registered-fields",
+      "script": "read_ten_actual_grip_prefixes_from_registered_fields_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H040_pressure_2435_source4096_4f20805d.json",
+        "{task}/parameters/read_ten_actual_grip_prefixes_from_registered_fields_4f20805d.json",
         "--plan-sha256",
-        "573d0ae295f467b786cf436acd09eecddedcccbf899aab6fafbcc786f17da6ac",
-        "--cache",
-        "{cache}",
+        "3c6171383819d651e9ca61ee2a2dcb9147faf0fed416a1e8579f476c0b562071",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "14000",
-        "--resume",
-        "{task}/parameters/contact_H040_soft_free_measured_8192_partial_from_219_4f20805d.json",
-        "--resume-sha256",
-        "62d1291dfa5fc4457faf92a75ffb28872b88b37e34994fd3562557c838487871"
-      ],
-      "name": "contact-H040-soft-free270-2435-continue-measured-8192-source-tiles",
-      "script": "contact_H040_soft_free_actual_4096_source_8192_partial_4f20805d.py"
-    },
-    {
-      "name": "a30-K81-M11-connected-well-and-saddle-from-measured-coordinate-frame",
-      "script": "fold_a30_K81_M11_connected_roots_with_the_measured_retained_coordinates_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_a30_K81_M11_connected_roots_with_the_measured_retained_coordinates_4f20805d.json",
-        "--request-sha",
-        "04523c93edbaa866d2c8f26e9439b353d04a237cc1512f561b31ecb75124f48e",
-        "--minutes",
-        "265"
+        "{out}"
       ]
     },
     {
+      "name": "H020-30-fixed-curve-actual-fields-own-3045-material-space",
+      "script": "amplitude_H020_fixed30_from_preserved_fields_in_own_material_space_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -111,16 +27,14 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/D150_actual_half_material_native_axes_and_two_original_source_rules_4f20805d.json",
+        "parameters/H020_fixed30_preserved_fields_own_material_space_4f20805d.json",
         "--plan-sha",
-        "c1d3dafea38a3089539fa4ebe05c2238d96e937d5fdb1ab4fd5e3a9a93faa218",
-        "--max-steps",
-        "80",
+        "ed931c2fac8f2feb1037231764dd700bd42ba898f549c8a1ec639548d374d49b",
         "--minutes",
-        "265"
-      ],
-      "name": "D150-actual-0-and-90-half-fields-with-registered-source-and-natural-matrix-rows",
-      "script": "amplitude_D150_actual_half_material_native_axes_and_two_original_source_rules_4f20805d.py"
+        "268",
+        "--max-steps",
+        "80"
+      ]
     }
   ]
 }

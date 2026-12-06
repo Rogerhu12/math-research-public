@@ -1,0 +1,56 @@
+{
+  "scope": "H150, h = 0.2 mm, azimuth = 30 degrees. Same-field ownership of the retained 2985-coordinate G3 physical face peaks used for 24 original fixed C/S states. The previously measured half-amplitude state is reused separately.",
+  "reviewed_worker": "7558a047b8bad4dc96edf0deabc14fd4c540c7ea",
+  "sources": {
+    "amplitude_multithickness_source_corrector": {
+      "path": "scripts/amplitude_multithickness_source_corrector_4f20805d.py",
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "bytes": 7161,
+      "sha256": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8"
+    },
+    "amplitude_stepwise_positive_fixed_curves": {
+      "path": "scripts/amplitude_stepwise_positive_fixed_curves_4f20805d.py",
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "bytes": 13234,
+      "sha256": "e42dcc7cb53729926296887ca17d23bda0b1e71ffdb2602bc222196d88d25bff"
+    },
+    "amplitude_multithickness_fixed_paths": {
+      "path": "scripts/amplitude_multithickness_fixed_paths_4f20805d.py",
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "bytes": 13847,
+      "sha256": "90f5027ee98070d5e2f275d511aa50eb9ab38bb17d1e1209225496872147468d"
+    },
+    "amplitude_original48_actual_i23_to_zero": {
+      "path": "scripts/amplitude_original48_actual_i23_to_zero_4f20805d.py",
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "bytes": 12034,
+      "sha256": "fa17f7a256527c5cb86231c9b89f5ba4fa2c498b6a24a7048325b4f49fa8ba75"
+    }
+  },
+  "state_ownership": [
+    {
+      "route": "full and positive amplitude",
+      "code": "amplitude_multithickness_source_corrector.correct, lines 53–67 and 136–157",
+      "checked": "On an existing state the stored field, contract, source, previous equilibrium and physical witness are restored. At acceptance the predictor observation may supply the three face peaks only when its identity equals the SHA of final x. Otherwise q.evaluate(x) reads the final field. The same x goes to local.assess, the field writer and the caller."
+    },
+    {
+      "route": "positive amplitude",
+      "code": "amplitude_stepwise_positive_fixed_curves.work, lines 160–194",
+      "checked": "The returned x and G3 row are attached to the same candidate. G5_corrected uses that x at its actual thickness. The result records this field, its G3 row, the G5 row and its actual previous equilibrium."
+    },
+    {
+      "route": "full amplitude",
+      "code": "amplitude_multithickness_fixed_paths.work, lines 128–147 and 157–196",
+      "checked": "The final z returned by the corrector is the stored field and the G5 input. Existing results are reused only on identical field, identical G3 row and the same G5 layout. The embedded K17 starting row is recorded separately from the G3 result."
+    },
+    {
+      "route": "zero amplitude",
+      "code": "amplitude_original48_actual_i23_to_zero.run, lines 82–119 and 123–151",
+      "checked": "A byte-identical projected common zero uses its signed common source. All other fields take the corrected x, its saved G3 gradient and corrected G3 observation. G5 is read by the digest of that same x. The connection keeps actual_corrected_state and source_G3/source_G5 separate from accepted_common and its source rows."
+    }
+  ],
+  "required_input_binding": "The point document and archive field must have their registered SHA. For positive C, point.field.x_sha256 equals the original numerical row. At C = 0, use actual_corrected_state.x_sha256 and the recorded i23 parent. Read the observation for the selected rule.",
+  "interpretation": "At zero added coordinates these original quadrature face peaks belong to the identical original physical displacement. The new source sweep reads the two component energies and minimum area at the same displacement. A moved field is read at its actual new coordinates. The source peak ownership itself supplies no full numeric gradient and no qualification of other displacements.",
+  "new_source_integrations": 0,
+  "new_equilibrium_solves": 0
+}
