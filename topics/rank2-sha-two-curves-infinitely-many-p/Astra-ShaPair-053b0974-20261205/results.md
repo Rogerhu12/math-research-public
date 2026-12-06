@@ -189,3 +189,6 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 
 
 - [R141 两原角的同一primitive division网](results/R141-both-original-angular-rows-on-one-primitive-division-group.md)：实际补旧trace和四个精确常数把两个完整原群环搬到73·137·Q同一exact torsion网，所有primary商算子在固定排2/5/29后是unit。单一σ_ar gauge读一次/两次λ，真实原Euler分子仍保；root/global全文与两套exact trace核过，水平非零未证。
+
+
+- [R142 原旧核上的真实marked Frobenius范数](results/R142-the-original-old-kernel-in-a-marked-frobenius-norm.md)：可避任有限S的正密ray使原P,T投至fixed137-kernel非零p*,9p*；真Nmτ h=λ_Qg_*与C_Q=λ_Q^137c_*保标量，原old residue由g_*平移恢复。全P_ar表可恢复同Bτ，未从其单一角首矩推出C_Q。原α-ray差别完整保留。

@@ -44,13 +44,15 @@ R136旧Legendre投影及R139分别严格P137/Uδ=κΘR、κ²=−1/δ，P219/P3�
 
 [R141共同primitive网](results/R141-both-original-angular-rows-on-one-primitive-division-group.md)现在已证：以补旧非零fiber真trace把两原全群环保权搬到exact ann(73·137·barπ)点网。四reference旧常数分别(−δ137,+δ137)、(−δ73,−δ73)，交叉ρ在对方均65且Leg+；全primary商Euler算子augmentation为−δ73−1及δ137−1，norm80/116，固定排5/29后可逆。同σ_ar gauge分别读λ=1+i及λ²的ratio，原varying Euler分子保持。根/global exact cross-trace和全文审核；共同网尚未供非零。
 
+[R142 marked旧核](results/R142-the-original-old-kernel-in-a-marked-frobenius-norm.md)在可避任有限S的真ray上取γ=(Fr−1)/δ、τ=γ/2，2E(F_Q)=I⊕E[τ]；原P,T推到固定old p*,9p*。同R356 h的Nmτ h=λ_Q g_*，C_Q=λ_Q^137 c_*，全部leading scalar保留；原R的residue用g_* translates准确恢复。例Q24534089付Frob非空；fixed field仅2/137分歧。完整原P_ar表可插值恢复Bτ及λ_Q，但原单first moment尚未。此ray α杀I，与R138后半α|I=1不同，未套该附加trace。
+
 当前继续两个真实原约束的共同primitive73·137·Q网及原Bα到fixed marked范数的完整互反；主目标和后续整体目标均未完成。
 
 ## 实际同步与规则
 
 最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28、16:59、17:19、18:10:28、18:46:51、19:21:50两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；17:10再403，17:18 probe仍拒，17:26:22恢复后先原子续交方向修订。18:11:31再遇403；18:26:02单probe恢复；19:08:38再403，完整待交稿保留，global唯一probe于19:23:48恢复。19:44 API重读私根同blob；19:54:17两库literal pull仍启动前502。private_read_commit为只读更新，非actual pull。
 
-- public_read_commit: 87be464e3d2a3cafea2c6f289ac974b88208d860
+- public_read_commit: f771d0d244136cedbc913a241755b81b75c9284a
 - private_read_commit: e09585c244d9bddb2a2ffe569155323d176bc19d
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

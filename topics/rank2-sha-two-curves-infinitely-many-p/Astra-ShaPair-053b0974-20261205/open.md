@@ -79,3 +79,8 @@ R138第二补篇直接把私R355的canonical C_Q也放到原插值分母Bα的�
 ## 两原约束已经在同一真正primitive网
 
 R141现已证明两完整原群环可以保权搬到exact annihilator (barπδ137δ73)的同一扭点网。补旧fiber给真实可逆primary Euler算子，四cross reference常数已exact付清；不是将两张独立表拼在ambient集合。两原式仍分别是χ137加权的一次σ比与χ73加权的两步σ比，其共同非零尚须证明。原varying Euler分子未反演。
+
+
+## 原旧核与真实marked范数的标量
+
+R142已在可避任何有限S的正密ray把原P,T投到同一fixed137-kernel非零点p*,9p*，原old residue真由Nmτ h的对数微分平移恢复。确切Nmτ h=λ_Qg_*、C_Q=λ_Q^137c_*；微分杀λ_Q而Miller保它，不能遗漏。完整原P_ar表可非线性插值出该scalar，但原第一加权矩仍未给这读取。当前要把这种全表读取降到已受usual Sha控制的单一角首矩，或直接证明其非零。
