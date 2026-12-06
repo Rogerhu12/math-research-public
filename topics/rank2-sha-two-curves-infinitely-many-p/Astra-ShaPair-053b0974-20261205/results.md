@@ -256,3 +256,7 @@ R148 [geometric CM-factor exclusion](results/R148-supplement-no-geometric-cm-ell
 
 [R149](results/R149-all-thirty-two-fixed-order17-critical-values-are-nonzero.md) proves all $L(\rho r^k,1)$ and $L(\rho\tau r^k,1)$, $1\le k\le16$, are nonzero. The actual values $548L(\bar\rho\tau^e r^k,1)/\Omega$ are finite algebraic torsion sums, including the Eisenstein–Kronecker correction and exact Néron period. An exact good reduction at7806809 evaluates36992 terms and certifies all32 residues nonzero; a different global-review algorithm agrees. These fixed values are units outside one finite set of rational primes. This pays the fixed companion factors, without establishing any original varying scalar or generalized Kato class nonzero.
 
+
+
+R147 [full untwisted period](results/R147-fourth-supplement-the-full-untwisted-original-modular-period.md) removes the determinant progression and both single-leg χ8 modifications from the actual original theta identity. At old level4384 only the true137-depletion remains, a simultaneous unipotent operator. All64 dyadic residue quadruples ×138 old lines ×2 coordinates are checked. The fixed-level period uses exactly the original two weight-one representations and Π dual; the original Q89 angle proves a nonzero finite-ray period. This finite-ray statement does not determine the varying study-prime derivative.
+

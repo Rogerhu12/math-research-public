@@ -142,3 +142,7 @@ R148补篇已对actual D及其good73特化证明几何Hom(E1,JacD)=0，完整HW/
 
 R149现已完全支付实际tensor的全部32个固定order17 critical值：精确归一548L/Ω、原torsion Eisenstein sum、good7806809处36992项证书均核，故除一个固定有限集合外全unit。剩余不是这些固定L值，而是原varying角/其generalized Kato special class的非零及真实比较；Castella的κ≠0↔rankSel=2不能反当非零输入。
 
+
+
+R147第四补篇已把137原completed period写在未改的两weight1表示和原Π对偶上：除137真depletion外无determinant progression，4384旧级与全部2相位原表17664项核过。Q89存在真order11非零period，但未因此证明任何一般study-p的special Kato类或导数非零。当前继续primitive p幂完整trace/ordinary归一与其真实互反比较。
+
