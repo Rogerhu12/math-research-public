@@ -125,3 +125,54 @@ gh workflow run mechanics-q151-extension-4f20805d.yml --repo Rogerhu12/math-rese
 ### 第241批
 
 [H6固定自由去80°实际终场、16握法角窗、750原定幅点及10个job](notes/reproduction_batch241_4f20805d.md)。H6正式接收器9份原件，曲线采样接收器6份原CSV，均整件验SHA后纯函数逐字复放。只对所选25控补材料轴比较；未测控制不外推通过。8192续算逐tile存游标，原已驻G3/G5×4096复用。所有稳定参数及job文件按本批收据定位。
+
+### 第242–256批的稳定入口与原数复放
+
+逐批说明记录了运行、原工件和脚本参数。第242–247批涵盖出处整理、折点与自由方位来源。[242](notes/reproduction_batch242_4f20805d.md) · [243](notes/reproduction_batch243_4f20805d.md) · [244](notes/reproduction_batch244_4f20805d.md) · [245](notes/reproduction_batch245_4f20805d.md) · [246](notes/reproduction_batch246_4f20805d.md) · [247](notes/reproduction_batch247_4f20805d.md)
+
+第248–256批涵盖同支井鞍、定幅窗口、首圈实场、两种松手和材料空间对照。[248](notes/batch248_measured_M13_barrier_thinner_wall_and_actual_hand_archives_4f20805d.md) · [249](notes/batch249_original_grip_stops_H060_zero82_and_thirty_degree_walls_4f20805d.md) · [250](notes/batch250_actual_fold_centers_M15_endpoint_work_and_retained_upper_source_4f20805d.md) · [251](notes/batch251_measured_grip_archives_local_strain_directions_and_figures_4f20805d.md) · [252](notes/batch252_four_actual_235_held_parents_and_unchanged_first_returns_4f20805d.md) · [253](notes/batch253_selected_material_fields_and_original_grip_outputs_4f20805d.md) · [254](notes/batch254_six_local_membrane_directions_and_accepted_phase5_4f20805d.md) · [255](notes/batch255_actual_archives_and_two_remaining_field_corrections_4f20805d.md) · [256](notes/batch256_measured_hand_windows_and_original_branch_recovery_4f20805d.md) · [第253a批的源文件恢复修正](notes/batch253a_registered_publication_snapshot_restore_4f20805d.md)
+
+复现第256批时检出 `619a39a7a85f8d5353211b3bf17d5f34f06b9ed8`，进入本工程目录，并按本页“检出和恢复”设置缓存、输出目录及原文件。Actions 实际运行号为 47628505251（工作流编号257）。三份稳定作业文件分别给出原 Python 文件、参数数组及计划的 SHA-256。[H8短历史与H6原4131档](parameters/read_H080_actual_held_path_short_archive_and_H060_high_order_continuation_4f20805d_job.json) · [30°薄侧上翼原档](parameters/read_a30_K81_upper_flank_from_the_completed_thin_wall_continuation_4f20805d_job.json) · [60°鞍侧第108块后续算](parameters/fold_a60_M11_saddle_from_the_second_108_block_source_and_original_minimum_4f20805d_job.json)
+
+要在相同数值环境中单独执行其中一项，将下面的 `job_path` 换为所选稳定文件。每项使用独立输出目录，原数组从登记的工件按整档及成员签名恢复。
+
+```sh
+job_path=parameters/read_a30_K81_upper_flank_from_the_completed_thin_wall_continuation_4f20805d_job.json
+python - "$job_path" <<'PY'
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+
+job = json.loads(Path(sys.argv[1]).read_text())
+task = Path.cwd()
+out = Path(os.environ["Q151_OUT"]).resolve() / job["name"]
+grid = out / "grid"
+grid.mkdir(parents=True, exist_ok=True)
+paths = dict(task=str(task), cache=str(Path(os.environ["Q151_CACHE"]).resolve()),
+             out=str(out), grid=str(grid))
+args = [value.format(**paths) for value in job["args"]]
+subprocess.run([sys.executable, str(task / "scripts" / job["script"]), *args], check=True)
+PY
+```
+
+四项正式读数可从已发布的小原件直接复放，命令在同一工程目录执行。两项手持接收器以标准输出写JSON，60°接收器的第二个参数指定输出文件，H150/.4 mm可同时产JSON与CSV。原数分别来自H8细步 `996f25e9a06d87f0147e4d32d44f875bac0cb2ce`、H2的4096积分 `defd8cc361f6be02e2c8d8052f8a26e9845119c3`、60°井及鞍侧截面 `c37b955f6958298fdb333b86093ec96639ffc1e6`、H4自由方位峰 `8a1ed1c5da7239ea63918a4c1864132afbfa8e07`。[固定版本的来源、运行号与整档SHA](https://github.com/Rogerhu12/math-research-public/blob/619a39a7a85f8d5353211b3bf17d5f34f06b9ed8/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/public_batch_256_sources_4f20805d.json)
+
+```sh
+mkdir -p "$Q151_OUT/receive-256"
+for stem in contact_H080_soft_sync_measured_half_steps_on_70_to_90_4f20805d \
+            contact_H020_soft_free295_completed_4096_gradient_and_measured_face_peaks_4f20805d
+do
+  node "scripts/receive_$stem.mjs" "parameters/$stem.json" > "$Q151_OUT/receive-256/$stem.json"
+  cmp "$Q151_OUT/receive-256/$stem.json" "results/$stem.json"
+done
+stem=a60_M11_measured_affine_minimum_and_current_saddle_section_4f20805d
+node "scripts/receive_$stem.mjs" "parameters/$stem.json" "$Q151_OUT/receive-256/$stem.json"
+cmp "$Q151_OUT/receive-256/$stem.json" "results/source_receipts/$stem.json"
+stem=H040_actual_free_phase_torque_peak_material_comparison_4f20805d
+node "scripts/receive_$stem.mjs" "parameters/$stem.json" > "$Q151_OUT/receive-256/$stem.json"
+node "scripts/receive_$stem.mjs" "parameters/$stem.json" --csv > "$Q151_OUT/receive-256/$stem.csv"
+cmp "$Q151_OUT/receive-256/$stem.json" "results/source_receipts/$stem.json"
+cmp "$Q151_OUT/receive-256/$stem.csv" "results/$stem.csv"
+```
