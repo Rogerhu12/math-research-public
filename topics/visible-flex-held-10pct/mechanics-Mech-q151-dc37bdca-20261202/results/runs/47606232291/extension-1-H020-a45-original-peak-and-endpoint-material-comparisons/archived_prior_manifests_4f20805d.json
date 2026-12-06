@@ -1,0 +1,8 @@
+{
+  "source_commit": "994e5e773f6f6e8d12634d9eb6ea07aa24a05ebe",
+  "retained_current_manifest": "results/runs/47606232291/extension-1-H020-a45-original-peak-and-endpoint-material-comparisons/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2803,
+  "tracked_directory_before_bytes": 199532578,
+  "registry_sha256": "11b0c6510ba55fd303b753a3851eea3a3deec0b60cc0c58fd0969e42511b7b1e"
+}

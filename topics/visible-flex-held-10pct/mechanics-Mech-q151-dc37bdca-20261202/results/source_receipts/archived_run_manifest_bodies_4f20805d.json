@@ -8155,6 +8155,14 @@
       "git_blob": "8cc5d92ffce2d8cfc6245f84719967e0201b0f2c",
       "source_commit": "9d5967e31f83f2fb60da61b574240adf45986b37",
       "producer_script": "read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47648650616/extension-1-read-K81-M11-saddle-completed-source-progress-and-original-stop/run.json",
+      "bytes": 2803,
+      "sha256": "2da6307ab20f2c3b71d8fbc305b2847a1a9c0ba59c714c4bfb89430f603394f1",
+      "git_blob": "0c8f70661aef0e74704b03afb7805ca5f0dc9050",
+      "source_commit": "994e5e773f6f6e8d12634d9eb6ea07aa24a05ebe",
+      "producer_script": "read_a30_K81_M11_resumed_saddle_from_its_measured_third_material_section_4f20805d.py"
     }
   ]
 }
