@@ -84,3 +84,8 @@ The three actual metric jets of the $m=3,7$ particular corrections now have maxi
 Both complete R484 fillings exist on the physical projected Newton paths up to step $.45$ for $m=3$ and $.069$ for $m=7$. The $m=3$ southern filling persists up to step one. [Full Dirichlet-chart continuation and actual endpoint prices](../notes/2026-12-07-e68bc6c3-R487-actual-two-cap-step-allowances.md)
 
 The subsequent weighted polar Hamilton estimates prove that all four genuine caps persist throughout the full step $0\le s\le1$. For $m=7$ the actual south and north full R484 traces stay below $.001365$ and $.000239$, respectively. [Both complete caps on the unit steps and the true polar Green bounds](../notes/2026-12-07-e68bc6c3-R487-complete-polar-collars-on-the-two-full-projected-steps.md)
+
+
+## The signed weak residual of two complete smooth physical trials
+
+At this same base, the two actual whole radial particular responses now have material $H^1$ product norms $<5.833365\cdot10^{-9}$ and $<3.889043\cdot10^{-9}$. All three actual metric jets cost $<8.938545\cdot10^{-7}$ and $<5.917428\cdot10^{-7}$, respectively. The complete true pure angular second derivatives on the bridge cost $<2.507\cdot10^{-7}$ and $<7.764\cdot10^{-7}$ after division by $w^2$. The separate six-jet bound $1.006\cdot10^{-9}$ belongs to the explicitly validated smooth trials; a global true radial or mixed Hessian estimate is still required. [Common 31503-cell true weak residual, frame identities and all true-response prices](../notes/2026-12-07-e68bc6c3-R487-specific-material-newton.md)
