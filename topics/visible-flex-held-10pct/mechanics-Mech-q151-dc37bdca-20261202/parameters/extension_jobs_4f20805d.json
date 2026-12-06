@@ -1,111 +1,65 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "235: continue four actual signed #223 grip histories from their own archived terminal fields. Publish the completed H060 out45 polar-release classification and ten original matching G5 vectors. Accepted equilibria and physical/source gates remain unchanged.",
+  "purpose": "236: replay the original affine 60-degree endpoint frame, read the original H080 refined-angle stop and H060 released spectrum, read the three completed own-material fine phase archives, and probe immutable original public Git blobs. Run independently of batch235's four real grip continuations.",
   "jobs": [
     {
-      "name": "contact-H040-soft-free-from-actual-223-archive-to-first-return",
-      "script": "contact_four_actual_223_archives_to_first_return_4f20805d.py",
       "args": [
-        "--registration",
-        "{task}/parameters/contact_H040_soft_free_A_original_penalty_repr_4f20805d.json",
-        "--registration-sha256",
-        "9225340cc2504990c825b47c2039ea78238e9cd7686edff73f079abb8851a19b",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
+        "--request",
+        "parameters/fold_a60_M11_endpoint_work_with_measured_affine_frame_replay_4f20805d.json",
+        "--request-sha",
+        "b8644bd78fa8024e1bda3da2423382e1a954d3e6cf54e2d55977ad9b996a8232",
         "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H040_soft_free_223_signed_actual_archive_to_first_return_4f20805d.json",
-        "--resume-sha256",
-        "7c85c1c28dd3723f734b6c0ad7adc0c0ea3c42f557f78666dc2a88a4449751e5"
-      ]
+        "265"
+      ],
+      "name": "a60-M11-endpoint-work-with-original-affine-rows-and-true-source-replay",
+      "script": "fold_a60_M11_endpoint_work_with_measured_affine_frame_replay_4f20805d.py"
     },
     {
-      "name": "contact-H020-fixed-sync-from-actual-223-archive-to-first-return",
-      "script": "contact_four_actual_223_archives_to_first_return_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H020_fixed_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
-        "--registration-sha256",
-        "aaee482ef195f088456030b246ff502fb77de4164729d3bbb916ed9d8569d69e",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H020_fixed_sync_223_signed_actual_archive_to_first_return_4f20805d.json",
-        "--resume-sha256",
-        "c0bad382dffeffa9afd592ec079ef304719966bba336071e446634d08284da7d"
-      ]
-    },
-    {
-      "name": "contact-H040-fixed-sync-from-actual-223-archive-to-first-return",
-      "script": "contact_four_actual_223_archives_to_first_return_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H040_fixed_sync_first_cycle_from_natural_A_4f20805d.json",
-        "--registration-sha256",
-        "4568b1b5e70fedf39c7a9480ec95dc98a4a5c176f4bfe7808188cec95dbf6692",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H040_fixed_sync_223_signed_actual_archive_to_first_return_4f20805d.json",
-        "--resume-sha256",
-        "52a0593772814bd8810477b2f13c509dea534d6667e133f8206d201b1d8700ea"
-      ]
-    },
-    {
-      "name": "contact-H060-fixed-sync-from-actual-223-archive-to-first-return",
-      "script": "contact_four_actual_223_archives_to_first_return_4f20805d.py",
+      "name": "read-H080-fine-angle-stop-and-H060-actual-polar-spectrum",
+      "script": "read_H080_original_refined_angle_stop_and_H060_completed_polar_spectrum_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H060_fixed_sync_223_signed_actual_archive_to_first_return_4f20805d.json",
+        "{task}/parameters/read_H080_original_refined_angle_stop_and_H060_completed_polar_spectrum_4f20805d.json",
         "--plan-sha256",
-        "cdfbc095aa843489bd0f8f156ca3d25a75fd02f16443042e8d8ce38c5cde8c24",
-        "--cache",
-        "{cache}",
+        "09ff83b817bbe057a566a70522a722aa43f91c0b86cd4be63e011f765e744367",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "-1",
-        "--minutes",
-        "270"
+        "{out}"
+      ]
+    },
+    {
+      "name": "H020-H040-D150-actual-fine-history-tables-from-own-material-fields",
+      "script": "read_H020_H040_D150_actual_fine_histories_from_their_own_fields_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H020_H040_D150_actual_fine_histories_from_their_own_fields_4f20805d.json",
+        "--plan-sha",
+        "225a9ee5f1d8d4a431d5a2b58482c7b0d5ee98cb3f3a55ae943ac20f0909bfa6",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "probe-exact-registered-public-Git-blobs-without-donor-trees",
+      "script": "probe_registered_git_blob_transport_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/probe_registered_git_blob_transport_4f20805d.json",
+        "--sha256",
+        "b3715efcbea94b79c3da28069df6898c8cd37f351b592708a045f0de42f5886d",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
       ]
     }
   ]

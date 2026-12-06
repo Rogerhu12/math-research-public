@@ -1,0 +1,71 @@
+{
+  "schema": "q151-H060-four-original-fixed-amplitude-curves-source-inventory-v1",
+  "producer": {
+    "run_id": 47584571911,
+    "job_id": 145876525765,
+    "source_commit": "ac3e4b463056e566170bf967a5deaec2b17ed9b3",
+    "publication": "1e5bffb77a99a8f595845d96c3392d04070cb076",
+    "case": "H060-read-four-remaining-fixed-curves-100-original-fields-and-source-banks",
+    "archive_id": 15963648560,
+    "archive_name": "q151-extension-47584571911-1-H060-read-four-remaining-fixed-curves-100-original-fields-and-source-banks",
+    "archive_bytes": 4425301,
+    "archive_sha256": "03ebdf4775ce4a24fb121056ba92d965bf33643ed1f60ceedf7fd5af6f680282"
+  },
+  "sources": {
+    "manifest": {
+      "path": "results/runs/47584571911/extension-1-H060-read-four-remaining-fixed-curves-100-original-fields-and-source-banks/run.json",
+      "ref": "1e5bffb77a99a8f595845d96c3392d04070cb076",
+      "bytes": 3251,
+      "sha256": "9d4df81143b84a7f474d90181686dcb370c375f8c0efaa80892608966813d73a"
+    },
+    "inventory": {
+      "path": "results/runs/47584571911/extension-1-H060-read-four-remaining-fixed-curves-100-original-fields-and-source-banks/output/original_four_curve_inventory.json",
+      "ref": "1e5bffb77a99a8f595845d96c3392d04070cb076",
+      "bytes": 3460,
+      "sha256": "566260636306b1ac1cc83cb50282dfd1da407dcc8c0c68403f97b76f9ca17f28"
+    },
+    "registration": {
+      "path": "parameters/H060_four_remaining_fixed_curves_original_fields_and_source_banks_4f20805d.json",
+      "ref": "ac3e4b463056e566170bf967a5deaec2b17ed9b3",
+      "bytes": 6122,
+      "sha256": "491d451ceb2106061c45c19d56b2799398fd261849c82d43c1e159a949ca8e81"
+    },
+    "fixed_table": {
+      "path": "results/H060_L2_fixed_125_4f20805d.csv",
+      "ref": "ac3e4b463056e566170bf967a5deaec2b17ed9b3",
+      "bytes": 60340,
+      "sha256": "71145a5fe2f4c970f1969811c3fd37a90df58f8d53adef4250d1eb7ab801e98c",
+      "format": "csv"
+    },
+    "zero": {
+      "path": "results/free_shell_H060_L2_five_actual_terminal_zero_connections_4f20805d.json",
+      "ref": "ac3e4b463056e566170bf967a5deaec2b17ed9b3",
+      "bytes": 17686,
+      "sha256": "30b2d32e21859509ad66bc34a910169c184ddd359dbae16e4448609fe0d8ada8"
+    },
+    "curve_0": {
+      "path": "results/runs/47584571911/extension-1-H060-read-four-remaining-fixed-curves-100-original-fields-and-source-banks/output/original_curve_0.json",
+      "ref": "1e5bffb77a99a8f595845d96c3392d04070cb076",
+      "bytes": 74426,
+      "sha256": "3698d6d933a4da8588d1f4e96ba74398d9fd367b5bdb5cd7030b48922788d6ad"
+    },
+    "curve_45": {
+      "path": "results/runs/47584571911/extension-1-H060-read-four-remaining-fixed-curves-100-original-fields-and-source-banks/output/original_curve_45.json",
+      "ref": "1e5bffb77a99a8f595845d96c3392d04070cb076",
+      "bytes": 76221,
+      "sha256": "e2deabe8f5e188353bf25000c5a5201676467dff1a952fcd414b784a7e3f0318"
+    },
+    "curve_60": {
+      "path": "results/runs/47584571911/extension-1-H060-read-four-remaining-fixed-curves-100-original-fields-and-source-banks/output/original_curve_60.json",
+      "ref": "1e5bffb77a99a8f595845d96c3392d04070cb076",
+      "bytes": 76214,
+      "sha256": "0bc3b7b50d242023986c9d5effd4ab538f73b98c9632f845d09e713eb50f2e0d"
+    },
+    "curve_90": {
+      "path": "results/runs/47584571911/extension-1-H060-read-four-remaining-fixed-curves-100-original-fields-and-source-banks/output/original_curve_90.json",
+      "ref": "1e5bffb77a99a8f595845d96c3392d04070cb076",
+      "bytes": 75630,
+      "sha256": "fb5e67a482a104827463aa7d07aa4c0dfb6234aad11c59a2374f5586ebeac32e"
+    }
+  }
+}
