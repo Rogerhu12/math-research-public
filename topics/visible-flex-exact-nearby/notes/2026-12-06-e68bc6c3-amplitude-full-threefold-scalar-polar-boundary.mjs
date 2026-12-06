@@ -1,27 +1,27 @@
 const vec=n=>new Float64Array(n),mx=(r,c)=>Array.from({length:r},()=>vec(c));
 
-function curvatureFactory(jn,north,N,T,iters){
+function curvatureFactory(jn,north,N,T,iters,grading=2){
  const dt=T/N,alpha=.835,beta=-.3975,S=Math.acosh(Math.exp(4)/.998);
  function cap(t){if(!north){const s=S-t,u=Math.tanh(s),q=1/Math.cosh(s);return {u,e:0,T:q*q/.998};}
  const v=5.2-t,X=1/(alpha/2+(1-alpha/2)*Math.cosh(2*v)+.75*Math.sinh(2*v)),h=alpha+beta*X;return {u:Math.sqrt(1-X*h),e:beta*X/h,T:X*Math.sqrt(h)};}
- const tab=Array.from({length:N+1},(_,i)=>cap((i-N)*dt)),m=2**Math.ceil(Math.log2(4*jn+12));
+ const times=Float64Array.from({length:N+1},(_,i)=>-T*((N-i)/N)**grading),tab=Array.from(times,cap),m=2**Math.ceil(Math.log2(4*jn+12));
  const xr=vec(m),xi=vec(m),rev=new Uint32Array(m),cs=vec(m),sn=vec(m);for(let i=0,j=0;i<m;i++){rev[i]=j;let h=m>>1;while(h&&j&h){j^=h;h>>=1;}j^=h;cs[i]=Math.cos(2*Math.PI*i/m);sn[i]=Math.sin(2*Math.PI*i/m);}
  function transform(sg){for(let i=0;i<m;i++){const j=rev[i];if(i<j){let x=xr[i],y=xi[i];xr[i]=xr[j];xi[i]=xi[j];xr[j]=x;xi[j]=y;}}
  for(let span=2;span<=m;span*=2){const half=span/2,ste=m/span;for(let i=0;i<m;i+=span)for(let j=0;j<half;j++){let k=i+j,l=k+half,qr=cs[j*ste]*xr[l]-sg*sn[j*ste]*xi[l],qi=sg*sn[j*ste]*xr[l]+cs[j*ste]*xi[l];xr[l]=xr[k]-qr;xi[l]=xi[k]-qi;xr[k]+=qr;xi[k]+=qi;}}}
  function toAngular(q,p,h){xr.fill(0);xi.fill(0);xr[0]=h;for(let j=1;j<=jn;j++){xr[j]=q[j-1]/2;xr[m-j]=p[j-1]/2;}transform(1);}
  const ga=[.0694318442029737,.330009478207572,.669990521792428,.930568155797026],wg=[.173927422568727,.326072577431273,.326072577431273,.173927422568727];
- const integ=Array.from({length:N},(_,i)=>ga.map((x,h)=>{const z=cap((i+x-N)*dt),ix=Math.max(0,Math.min(i-1,N-3)),p=i+x-ix,ww=[];
-  for(let q=0;q<=3;q++){let w=1;for(let k=0;k<=3;k++)if(k!==q)w*=(p-k)/(q-k);ww.push(w);}
+ const integ=Array.from({length:N},(_,i)=>ga.map((x,h)=>{const dt=times[i+1]-times[i],t=times[i]+x*dt,z=cap(t),ix=Math.max(0,Math.min(i-1,N-3)),ww=[];
+  for(let q=0;q<=3;q++){let w=1;for(let k=0;k<=3;k++)if(k!==q)w*=(t-times[ix+k])/(times[ix+q]-times[ix+k]);ww.push(w);}
   return {u:z.u,wt:z.T*wg[h]*dt,ix,ww,forwardN:Array.from({length:jn},(_,j)=>Math.exp(-3*(j+1)*(1-x)*dt)),backN:Array.from({length:jn},(_,j)=>Math.exp(-3*(j+1)*x*dt))};
  }));
  function run(A,linear=null,weights=false){
  const Q=mx(N+1,jn),M=mx(N+1,jn),H=vec(N+1),G=mx(N+1,jn+1);
-  for(let i=0;i<=N;i++)for(let j=0;j<jn;j++)Q[i][j]=2*A[j]*Math.exp(3*(j+1)*(i-N)*dt)*tab[N].T/tab[i].T;
+  for(let i=0;i<=N;i++)for(let j=0;j<jn;j++)Q[i][j]=2*A[j]*Math.exp(3*(j+1)*times[i])*tab[N].T/tab[i].T;
  let drift=0;for(let iter=0;iter<iters;iter++){for(let i=0;i<=N;i++){const g=G[i],e=tab[i].e;toAngular(Q[i],M[i],H[i]);for(let k=0;k<m;k++){const a=xr[k],b=xi[k];xr[k]=linear?linear.ga[i][k]*a+linear.gb[i][k]*b:(b*b+(1+e)*a*a)/(1+a)-e*a;xi[k]=0;}transform(-1);g[0]=xr[0]/m;for(let j=1;j<=jn;j++)g[j]=2*xr[j]/m;}
   const old=M[N].slice();
-  for(let i=0;i<N;i++){H[i+1]=H[i]*tab[i].T/tab[i+1].T;for(let j=0;j<jn;j++)M[i+1][j]=M[i][j]*Math.exp(-3*(j+1)*dt)*tab[i].T/tab[i+1].T;
+  for(let i=0;i<N;i++){const dt=times[i+1]-times[i];H[i+1]=H[i]*tab[i].T/tab[i+1].T;for(let j=0;j<jn;j++)M[i+1][j]=M[i][j]*Math.exp(-3*(j+1)*dt)*tab[i].T/tab[i+1].T;
    for(const x of integ[i]){for(let j=0;j<=jn;j++){let g=0;for(let k=0;k<4;k++)g+=x.ww[k]*G[x.ix+k][j];const v=x.wt/tab[i+1].T*g;if(!j)H[i+1]+=x.u*v;else M[i+1][j-1]+=x.forwardN[j-1]*(x.u+3*j)*v;}}}
-  for(let j=0;j<jn;j++)Q[N][j]=2*A[j]-M[N][j];for(let i=N-1;i>=0;i--){for(let j=0;j<jn;j++)Q[i][j]=Q[i+1][j]*Math.exp(-3*(j+1)*dt)*tab[i+1].T/tab[i].T;
+  for(let j=0;j<jn;j++)Q[N][j]=2*A[j]-M[N][j];for(let i=N-1;i>=0;i--){const dt=times[i+1]-times[i];for(let j=0;j<jn;j++)Q[i][j]=Q[i+1][j]*Math.exp(-3*(j+1)*dt)*tab[i+1].T/tab[i].T;
    for(const x of integ[i])for(let j=1;j<=jn;j++){let g=0;for(let k=0;k<4;k++)g+=x.ww[k]*G[x.ix+k][j];Q[i][j-1]+=x.backN[j-1]*(3*j-x.u)*x.wt/tab[i].T*g;}}
   drift=Math.max(...old.map((v,j)=>Math.abs(v-M[N][j])));
  }const out={mean:H[N],db:Array.from(M[N],v=>-v),drift};if(weights){const ga=mx(N+1,m),gb=mx(N+1,m);for(let i=0;i<=N;i++){toAngular(Q[i],M[i],H[i]);for(let l=0;l<m;l++){let a=xr[l],b=xi[l],e=tab[i].e;ga[i][l]=((1+e)*(2*a+a*a)-b*b)/(1+a)**2-e;gb[i][l]=2*b/(1+a);}}out.tangent=dir=>run(dir,{ga,gb},false);}return out;}
@@ -61,6 +61,9 @@ function invert(mat){const n=mat.length,m=mat.map((row,i)=>{const r=vec(2*n);r.s
  * The input includes its mean at index zero. w is the actual metric cut radius.
  * On the north p is already negated to the common bridge material clock.
  * The returned J uses the same in/out coefficient convention, including mean.
+ * jacobianLowBlock=k evaluates the nonlinear residual at full resolution and attaches
+ * a cheaper lower-square response from the separate first k modes to a full
+ * signed diagonal. Its error bounds follow the R484 principal remainder estimate.
  * Pad extends the solved angular chart with exactly zero requested v coefficients.
  * directions holds physical Dirichlet coefficient vectors for requested JVPs.
  * jacobianHarmonics=k calculates just the first k+1 tangent columns at the full
@@ -71,10 +74,13 @@ export function scalarPolarPort(v,opts={}){
  if(v.length<2||!(opts.w>0))throw Error('supply the scalar cosine trace and positive cut radius w');
  const north=!!opts.north,w=opts.w,pad=opts.pad??5,n=v.length-1+pad,e=opts.volterraSteps??120,tm=opts.volterraTime??14,it=opts.volterraIterations??5,sig=opts.sign??-1;
  const y=.835/2+(1-.835/2)*Math.cosh(10.4)+.75*Math.sinh(10.4),r=north?Math.sqrt(.835/y-.3975/(y*y)):.998*Math.exp(-4),u=Math.sqrt(1-r*r);
- const curve=curvatureFactory(n,north,e,tm,it),V=vec(n+1);V.set(v);let d=-w*r+sig*u*Math.sqrt(2*v[0]-w*w),A=vec(n),acc=Infinity,g,cap;
+ const curve=curvatureFactory(n,north,e,tm,it,opts.volterraGrading??2),V=vec(n+1);V.set(v);let d=-w*r+sig*u*Math.sqrt(2*v[0]-w*w),A=vec(n),acc=Infinity,g,cap;
  for(let pass=0;pass<10;pass++){cap=curve(A);g=geometry(w,u,r,A,d,cap);let dm=(V[0]-g.v[0])/d;acc=Math.abs(dm/d);const next=A.map((a,j)=>{let f=3*(j+1),da=((u*u-f*f)*V[j+1]/(w*r*d)-g.L[j+1])/(1+u/f);acc=Math.max(acc,Math.abs(da));return a+da;});if(acc<3e-15)break;A=next;d+=dm;}
  cap=curve(A,null,!!(opts.jacobian||opts.directions||opts.jacobianHarmonics!==undefined));g=geometry(w,u,r,A,d,cap);
  const sg=north?-1:1,out={p:Array.from(g.p.slice(0,v.length),x=>sg*x),pFull:Array.from(g.p,x=>sg*x),vCheck:Array.from(g.v),d0:d,A:Array.from(A),a0:cap.mean,B:Array.from(A,(a,i)=>a+cap.db[i]),u,rho:r,w,north,normalizedDefect:acc,volterraChange:cap.drift};
+ if(opts.jacobianLowBlock!==undefined){const K=Math.max(1,Math.min(v.length-1,opts.jacobianLowBlock)),low=scalarPolarPort(v.slice(0,K+1),{...opts,jacobianLowBlock:undefined,jacobianHarmonics:undefined,directions:undefined,pad:opts.lowPad??5,jacobian:true});
+ const diag=(i,d0)=>sg*(i?3*i:w*r/(u*d0));out.J=Array.from({length:v.length},(_,i)=>Array.from({length:v.length},(_,j)=>(i===j?diag(i,d):0)+(i<=K&&j<=K?low.J[i][j]-(i===j?diag(i,low.d0):0):0)));
+ out.lowerReferenceD0=low.d0;out.lowerPhysicalBlockThrough=K;out.leadingHigherColumns=true;return out;}
  if(opts.directions||opts.jacobianHarmonics!==undefined){
  const S=Float64Array.from({length:n+1},(_,j)=>j?(u*u-9*j*j)/(w*r*d*(1+u/(3*j))):1/(d*d));
  function applied(dv){const target=vec(n+1);target.set(dv);let xi=S[0]*target[0],da=vec(n),k,dnorm=Math.abs(xi);
