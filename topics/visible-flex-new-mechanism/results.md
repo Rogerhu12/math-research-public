@@ -200,3 +200,9 @@
 - [固定九时度量在八个新增中间时刻的真张量检验](results/R940-eight-new-spindle-times-expose-a-larger-common-metric-error-between-the-intermediate-surface-and-the-terminal-surface.md)。
 - [十六个空间点经八个原始环境层后的有向位置包络](results/R940-sixteen-actual-spindle-points-remain-enclosed-through-eight-more-of-their-original-height-and-curvature-maps.md)。
 - [新初体下带有向证明新增5591个子格](results/R940-the-complete-changed-initial-spindle-gains-5591-covered-focal-children-from-the-joint-live-and-stopped-section-inverses.md)。
+
+### Directed spindle witnesses and the seventeen-time common metric
+
+- Five directed original material points at each of two times exclude the required reach for the earlier spindle. The terminal critical upper bracket is .349744884174 and the middle bracket is .353593842189. Each is below the radius forced by the hard initial poles. All sixteen original labels were matched to their stored physical points. [Directed normal polars](results/R940-the-directed-original-spindle-witness-positions-strictly-exclude-the-required-reach-at-both-middle-and-terminal-time.md)
+- One accepted physical change away from the nine original knots lowers the registered seventeen-time common-metric maxima to .468878238 and .468845909. The independent 3,717-point curvature test falls from 3.15901 to 3.01601. Two signed rolling penetrations persist. [Actual intermediate change](results/R940-a-true-intermediate-physical-field-reduces-the-seventeen-frame-spindle-error-and-exposes-a-second-ordered-contact.md)
+- For material dimension two the exact local common-metric optimum has either one matching Rayleigh direction or two crossing chords of rank-one projectors. Four distinct times can be necessary even for a smooth positive family. [Sharp common-metric dual](results/R940-two-crossing-chords-of-material-projectors-or-one-shared-ray-attain-the-exact-two-dimensional-common-metric-dual.md)
