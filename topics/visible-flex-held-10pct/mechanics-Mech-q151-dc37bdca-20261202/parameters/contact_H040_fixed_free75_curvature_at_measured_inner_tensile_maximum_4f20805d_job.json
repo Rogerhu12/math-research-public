@@ -1,0 +1,22 @@
+{
+  "name": "contact-H040-fixed-free75-three-directions-at-real-inner-tensile-peak",
+  "script": "contact_H040_fixed_free75_curvature_at_measured_inner_tensile_maximum_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_fixed_free75_curvature_at_measured_inner_tensile_maximum_4f20805d.json",
+    "--plan-sha256",
+    "59a971cd9c008ae3fd77451f69127cf1f302e3f2b452800e2d844da60d99fd8d",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "268",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "10000"
+  ]
+}
