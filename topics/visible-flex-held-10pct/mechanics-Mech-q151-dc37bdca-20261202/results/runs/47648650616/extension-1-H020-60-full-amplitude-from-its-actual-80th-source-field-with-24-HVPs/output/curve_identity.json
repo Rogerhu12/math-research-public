@@ -1,0 +1,262 @@
+{
+  "contract": "31775ce275a23cbc4b05d442eb09aaf975274f98d46929bcc6abc7ecd3b77556",
+  "inputs": {
+    "plan": "f3a80e14eaf6a24d43c4ba870cf08e2f298aeb2fe96ada8d9aa1e7960cae248c",
+    "body": "H020",
+    "degree": 60,
+    "h_mm": 0.2,
+    "old_reference": "f5bb2c17ca2ebbfe74537ec76cadedf75c86baa5a29f4935104dd84ca4642440",
+    "midpoint_transform": "e8334e2d251ff6fde08fa919641a799883db139454abb410b63d7123dbdfda9a",
+    "source_rules": [
+      {
+        "order": 3,
+        "nt": 128,
+        "source_aligned": true,
+        "original_shoulder_knots": 856,
+        "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "cap_panels": 16,
+        "axes": {
+          "shoulder": {
+            "panels": 855,
+            "nodes": 2565,
+            "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+            "q_sha256": "0142b97180b1ecfbe26314ed598d76e5c823ddf0ef4bf7e1e4913569c0f8072d",
+            "weights_sha256": "c31a24d396f35a0fa13a472201249d98883b2749d181071e157b0e137ac53023",
+            "q_first": 0.0003599334840320824,
+            "q_last": 1.9161652940499445
+          },
+          "cap": {
+            "panels": 16,
+            "nodes": 48,
+            "edges_sha256": "6034cbe33f1ba3f41ab08ba10547c4bd936e80b637a92085213799d8c026c3db",
+            "q_sha256": "e6bd76e61dfc189a255202b5298f264098afbec1f62317a42baad9e6cffced44",
+            "weights_sha256": "135c08547a942e3b9944f02454e1043495da842193720e8f26edb0942c4a6115",
+            "q_first": 0.0020779369554300747,
+            "q_last": 0.2929220630445699
+          }
+        },
+        "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+        "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175"
+      },
+      {
+        "order": 5,
+        "nt": 128,
+        "source_aligned": true,
+        "original_shoulder_knots": 856,
+        "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "cap_panels": 32,
+        "axes": {
+          "shoulder": {
+            "panels": 855,
+            "nodes": 4275,
+            "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+            "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+            "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997",
+            "q_first": 0.00014981595351801376,
+            "q_last": 1.9161915587412588
+          },
+          "cap": {
+            "panels": 32,
+            "nodes": 160,
+            "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+            "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+            "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8",
+            "q_first": 0.00043245227262647077,
+            "q_last": 0.29456754772737354
+          }
+        },
+        "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+        "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175"
+      }
+    ],
+    "original_fields": {
+      "0": "6ad783d419638961ca54f62024b9b816b6cedcd7633d776d4f0cb16c1fba730a",
+      "1": "19aef9ebe20687f264e90c83f3177d9e2ba272304d5ee6642f957e6560409dc9",
+      "2": "d2545373fe0f1ae3ce9976fe9843bbd2071d006010c06df9c6affb4b56e7e81f",
+      "3": "6a248161de60467b3d795f4c576521fa05b5b3e6768a4b9cc5bbd403fe3af7ee",
+      "4": "87710da412cb9bf7b84c3666246cbf3399c81b01d105946871f94d3d2fc34472",
+      "5": "fc34190fafa1d6ad5eeef42f38ce90f229a3d73e4e02b47b64af7059f882cb77",
+      "6": "52ca33607c9c2bf9ef9e59d769c87ddb7460e0fb0143b0a8e5585dd4a9ddea8c",
+      "7": "447e54e1cac2779c6e7c335fcecafa844a9a8499c45bcf6480eff5d27742a057",
+      "8": "ef935a8a537354553b8cbe604bf56ae321bef085c82d729c538b91359f525113",
+      "9": "d458c6557a494bdfa954913d977ff79ff2c38c56981c84a2ed8d2736d5d7065f",
+      "10": "a7538708d507b680614ab7748c413d8eed2fc084e1cc59c800fc1dd64b859530",
+      "11": "f175a9b22c884743d6a0c72a3bbe74ab3084b3b22a17ab02bbf9c0e25d156e5c",
+      "12": "6c169e0fec92ef4831bd13190cb41a522f00627c982d6a79cd87e21639d899bc",
+      "13": "dfef91379ded4765af3669ef67f3696b72e394e1ea8729b785fbb3e7a024689d",
+      "14": "bfc85d883c45ada51a7f221a0c91b94db556597a0204f661e0813d327fb4be2b",
+      "15": "195cdefd9b28d3536127b31916d6b032ca642644e3d8a81f5c9bf35acf7dffbf",
+      "16": "20d9207354bf2a9a07a95cf99c80a15868825d3aeb996c06b76eb664736d2f46",
+      "17": "fb0fcbccf652737b6eb2ffd38f7bff85cafbc199ae196ca2dd334558d591349f",
+      "18": "af96f35a15e7f7b13e8f7258f47140123a1a1537d17f110a0f198e06676e541a",
+      "19": "90289fee72d3c3bf76f581ceff8e6efdf3137cae8a7ffd5da868420a8fc2a6b2",
+      "20": "0ad39b314f8c639d3ee7bc0d69ca6b636cd7314e9d7690e5317357adaf50c7f1",
+      "21": "ec4aa1d4a457d7ee4ab042e8a729d73af1065a0ec44d9bce138eb098323bb463",
+      "22": "0ccdae8b23628129e86550b07eeacc61d90d9168c1a36b07b1fbf5a5bb3174da",
+      "23": "ef03581bdcc1a2bb9ea4c0ecd2ee22546a5c1586a0829376e1060fab440c5f80",
+      "24": "63f15b2be16e74931bf0411e2bec2efc9009ae07433c168968334726d80c9194"
+    },
+    "coarse_coefficients": 2985,
+    "fine_coefficients": 3045,
+    "fine_fixed_directions": 3037
+  },
+  "reference": {
+    "original_natural_reference": {
+      "old_matrix_sha256": "f5bb2c17ca2ebbfe74537ec76cadedf75c86baa5a29f4935104dd84ca4642440",
+      "membrane_actions": {
+        "shared_bulk_relative": 0.0,
+        "cross_skew": 2.3581609251997703e-16,
+        "HVP_relative": [
+          7.771926564967261e-16,
+          3.69370318826836e-15,
+          7.774134329617116e-12
+        ]
+      },
+      "bending_actions": {
+        "shared_bulk_relative": 0.0,
+        "cross_skew": 3.673111190237972e-17,
+        "HVP_relative": [
+          4.3232826236797775e-16,
+          5.415558005841792e-15,
+          5.045402656311507e-14
+        ]
+      },
+      "old_frame": {
+        "whitened_gram_inf": [
+          5.989003691452317e-09
+        ],
+        "gauge_inf": 3.553157768010351e-12,
+        "tangent_directions": 3003,
+        "eliminated_material_directions": 0,
+        "old_dimension": 2985,
+        "added_dimension": 24,
+        "physical_complement_eigenvalues": [
+          0.38831364906456456,
+          0.6231746975392292,
+          0.6756255533985548,
+          0.711289098763065,
+          0.7996458798363127,
+          0.8016940185907607,
+          0.9126320003829514,
+          0.9171772842414605,
+          1.014192446429305,
+          1.03778618154362,
+          1.1790843292834263,
+          1.2035139100934171,
+          1.216688936142889,
+          1.2337309225439637,
+          1.4375820357130342,
+          1.4530382248603753,
+          1.6578793649702217,
+          1.700992772533179,
+          2.412079770724588,
+          2.5683007494754824,
+          3.0162528840666285,
+          3.382460109818918,
+          4.183545210907677,
+          4.905538493389658
+        ]
+      }
+    },
+    "material_chart": {
+      "original_coordinate_indices": [
+        0,
+        1,
+        2,
+        2972,
+        2971,
+        2970,
+        2973,
+        2974
+      ],
+      "scaled_constraint_condition": 6.120714210994319,
+      "joint_rows_sha256": "c54fc57d2076b738ed3311d0fae5d46b8b1b1a8c0fdab5eeaa70ba6259f1f6c2",
+      "raw_extra_rows_sha256": "c8a77e8cd80693596d41c49cb74f82576475b9ab7de492576640d8d67c3ac9a9",
+      "feasible_rows_inf": 6.776263578034403e-21,
+      "native_midpoint_reconstruction_by_jet": [
+        1.975658333160405e-22,
+        1.9367209153091024e-21,
+        8.078112413492227e-21,
+        1.7710929531495386e-18,
+        3.8673648712479637e-19,
+        1.7453837764416804e-19
+      ],
+      "normalized_midpoint_replay_by_jet": [
+        1.1568135584263522e-08,
+        5.8796236532374264e-09,
+        9.65574199716843e-09,
+        2.2620054034722115e-08,
+        9.453557324652119e-09,
+        1.855542735261506e-08
+      ],
+      "canonical_centers_sha256": "9eace3040caf7f225508df46355c0ccec65b024506c7dc4a1a45d5b59f2e932d",
+      "transformation_sha256": "e8334e2d251ff6fde08fa919641a799883db139454abb410b63d7123dbdfda9a",
+      "angular_values_deg": [
+        2.5,
+        7.5,
+        12.5,
+        17.5,
+        22.5,
+        27.5,
+        32.5,
+        37.5,
+        42.5,
+        47.5,
+        52.5,
+        57.5,
+        62.5,
+        67.5,
+        72.5,
+        77.5,
+        82.5,
+        87.5,
+        92.5,
+        97.5,
+        102.5,
+        107.5,
+        112.5,
+        117.5,
+        122.5,
+        127.5,
+        132.5,
+        137.5,
+        142.5,
+        147.5,
+        152.5,
+        157.5,
+        162.5,
+        167.5,
+        172.5,
+        177.5
+      ]
+    },
+    "fixed_C_S": {
+      "retained_cross": 2.0257190022632265e-13,
+      "whitening_error": 1.4765966227514582e-14,
+      "constraint_error": 1.339206523454095e-15
+    },
+    "six_pose": {
+      "retained_cross": 3.089456424412547e-13,
+      "whitening_error": 1.4727634464022008e-14,
+      "constraint_error": 7.511447992187912e-16
+    },
+    "old_natural_entries_reused": true,
+    "measured_natural_border": {
+      "case": "H020-fixed-half0-complete-natural-midpoint-complement-and-source-response",
+      "run_id": 47543295868,
+      "job_id": 145746229055,
+      "source_commit": "fa57aeba72e509e129053ecd2c0a9d32c04363b8",
+      "archive_id": 15943532125,
+      "archive_name": "q151-extension-47543295868-1-H020-fixed-half0-complete-natural-midpoint-complement-and-source-response",
+      "archive_bytes": 218354997,
+      "archive_sha256": "e200402167658bed324cbbdbe6d7e57cb2e9fcffee219e2d61461f6754b400f8"
+    }
+  },
+  "existing_midpoint": {
+    "path": "results/runs/47553641714/extension-1-H020-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/output/angles/60/material_midpoint_responses.json",
+    "ref": "8679860872056368851f4bd2070151145cece0ae",
+    "bytes": 21781,
+    "sha256": "676ce123375d5a49f47d1f37f431965244b4ff0cc884b68a9bd5f9259a867e59"
+  },
+  "existing_midpoint_recomputed": false
+}
