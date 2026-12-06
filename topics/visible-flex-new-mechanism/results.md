@@ -1,5 +1,8 @@
 # results：最近结论与完整历史索引
 
+- [端点静壳定向放宽至 .15](results/R940-a-larger-directional-lower-lid-keeps-the-initial-diameter-budget-and-increases-the-certified-unmarked-endpoint-distance.md)。保持真实上盘与两条接圈，完整初体直径 <4.9963、末体 >5.06461，故全刚体商下去标距离 >.034155，旧四材料标位移仍 ≥1.499101533512。
+- [真实两条边的四序法锥检查](results/R940-four-ordered-pairs-of-edge-curves-test-all-remaining-outward-fan-balls-of-the-raised-upper-core.md)。三域已严过，唯一剩余下缘自身域只续旧证未过盒；原 .05 静壳的完整未标距离也已 >.00717744。
+
 - [下法扇所有方向对整个下实心核的有理证明](results/R940-all-exterior-normal-directions-of-the-raised-lower-fan-clear-the-entire-lower-core.md)：27 个二分格、14 叶、0 余。另[上 Enneper 硬面对上下两个实心核全部外球](results/R940-all-opposite-half-radius-balls-on-the-complete-Enneper-hard-disk-are-separated-by-399-exact-simplex-coefficients.md)由 399 个整数系数和有界平面域的开球截集连通性得证。其余未付的边法扇、闭合与共度量另计。
 
 - [整raised core的内部高度次序与floor/curtain对全core的外球](results/R940-the-entire-raised-core-is-vertically-ordered-and-its-floor-and-curtain-have-global-exterior-ball-certificates.md)：628/1504个严叶分别全过，内部高差>.05016009；原凸corridor与径向外移把下体跨球也解析闭。剩余法向/共同g另付。
