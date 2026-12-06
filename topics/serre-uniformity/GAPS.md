@@ -115,6 +115,8 @@ R1991、R1994、R1995 至此给三种原超奇约化的真实必要条件。原�
 
 ## 6. 新排除的实际范围与未覆盖余支
 
+- **R2002：原负权四的两歧 Frobenius 与全 p 指定九类门**：[R2002](results/R2002-original-negative-weight-four-ramified-Frobenius-and-specified-nine-class-obstructions.md)：p23mod24且h(−p)三素时，六次普通三类循环及两指定歧素Frobenius精确判低点Q₃自由坐标三可除；给两个独立于标记比例的负中央非零条件。进一步对全部p11mod12，负中央零迫C·D·R或C·F·R去2、3类群剥除基域类后具有t倍率7的九商；两商都被三杀即原负值非零。真整局部挠、Flach有限商及常系数corestr均已核。应用仍限R1912原浅析取；不将自动三属类或通过九门当中央零。
+
 - **R2001：全部原非零立方剩余只允许 p≡23 mod24**：[R2001](results/R2001-two-CM-mark-pairs-force-the-original-nonzero-cubic-prime-to-23-mod-24.md)：真实 K=Q(ζ₃)、J∈Q³、v_p(J)=0、p>37 时，无有限例外地 p≡23 mod24。Gaussian 真三标记12与66的完整p线零圈排5mod12；−8锚20及其真实二下行标记把11mod24压到120个固定二次数范数，九个候选素数上全部16个剩余j的实际迹非零，故全被原超奇性排除。允许任意原分母；仍留j̄0、23mod24、非立方J与变化K。
 
 - **R2000：七个 CM 分裂禁令及原 1728 支次幂计数**：[R2000](results/R2000-seven-CM-exclusion-fields-and-subpower-count-for-original-1728-primes.md)：真实 K=Q(ζ₃)、J∈Q³、v_p(J)=0 时，固定可算非零 D₀ 之外的原 p 必同时惰于 d=2,7,11,19,43,67,163 的七个虚二次域；完整二同源标记范数及固定证明素数给 322 个因子非零。在 J̄=1728 支，对任意 ε>0，所有变化原 E 的素数投影数为 O_ε(X^ε)，由分歧 q 的同侧三标记碰撞、例外整数高度和二次大筛得到。仍未给有限性、绝对界或变化 K 的覆盖。
