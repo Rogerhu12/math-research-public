@@ -1,0 +1,14 @@
+{
+  "source": "85673b684a2fefe51866cd78efb7bdfbedc4911f",
+  "parent_scalar": 16013855143,
+  "phase": 0.95,
+  "material_rows": 273,
+  "angular_stations": 384,
+  "fit_every": 4,
+  "support": 0.955,
+  "maximum_steps": 14,
+  "complete_gram_outputs": [
+    "Dirichlet",
+    "hard material two-jet"
+  ]
+}
