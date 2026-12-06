@@ -1,0 +1,8 @@
+{
+  "source_commit": "69203aca51b62d73b0c9c54f74bb5f2bca7b6bd0",
+  "retained_current_manifest": "results/runs/47609378700/extension-1-a60-read-signed-high-precision-material-and-polar-probes/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1676,
+  "tracked_directory_before_bytes": 199840946,
+  "registry_sha256": "5c0e2903ddc7c60807cd46f4f3f7956bfcd9efd34c84c7dda803cfd852a4aef4"
+}
