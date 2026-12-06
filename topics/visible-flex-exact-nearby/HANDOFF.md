@@ -8,7 +8,7 @@
 
 根/题全部规矩和授权已读；私QUEUE已179150e986a73acc6a56b5fbb5b49dd3d3820a5e登记“进行中（Astra-exact-e68bc6c3-20261206 / 2026-12-06）”。每结论即推；非快进立即pull --rebase循环，不force；旧成功证不重跑。始终保global专做整体/几何/缺口，另有amplitude与full_matching。
 
-最新root成功原生pull为02:59 UTC的`da83fb71fcbed8f956cd0401ebc49126079b3329`；随后H原生push89835d9b。所有更早成功pull/rebase逐次核两README的读号递归保在上述归档。根/题blob仍b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；私根f91824ac60d4bc6180e9920d249caacfde83f714。03:49执行器从/仍502，API小文本仍可用；03:51再次核两README无变，此非pull。代理新浅检出8c1b45f007d5b1b6dc4092451fa2be2dd0d161b3及native fetch8814f92e6e5cbc119a53593b7d55f7dab97f3ebc，逐tree核同两blob无变；fetch也不冒称pull。至少每小时重试实际pull，成功后立即核差异、记SHA。恢复时root独占public-sync，可新partial；研究树无.git，勿把不存在cwd误判执行器坏。
+最新root成功原生pull为03:55 UTC的`d49ef2e5b498d50708ee975eed57267d32188200`，两README无变；此前02:59实读`da83fb71fcbed8f956cd0401ebc49126079b3329`及H原生push89835d9b已归档。所有更早成功pull/rebase逐次核两README的读号递归保在上述归档。根/题blob仍b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；私根f91824ac60d4bc6180e9920d249caacfde83f714。03:49执行器从/曾502，03:54恢复后已重建partial并实际pull；离线期03:51 API核两README无变，此非pull。代理新浅检出8c1b45f007d5b1b6dc4092451fa2be2dd0d161b3及native fetch8814f92e6e5cbc119a53593b7d55f7dab97f3ebc，逐tree核同两blob无变；fetch也不冒称pull。至少每小时重试实际pull，成功后立即核差异、记SHA。恢复时root独占public-sync，可新partial；研究树无.git，勿把不存在cwd误判执行器坏。
 
 ## 当前完整正核路线
 
@@ -45,3 +45,5 @@ R457低t0条真首矩零且d2>3.9461µ；R458高t1条真首矩零且d2<−3.1445
 ## 持续约束
 
 真正全C后才授R428 D≤4.100/reach≥.1231/held>.21061/Hdiam≥.838529；R351精确闭小支没有有效5%幅度。邻题R1107/R1241及已登记排除不重做。题≤200MB、H<10KB；保源/精确输入/hash/短回执/配方，清可再生大叶只按既有授权和核对。公式用$...$/$$...$$。完成同一个闭族之前继续，不停在本页的阶段结果。
+
+本批成功原生pull/rebase并核两README无变：`22e641ed83af936624213c8849b8ab44545695e6`、`d48fc6f8c1f187dfeaad81e8612fb611d142f952`。

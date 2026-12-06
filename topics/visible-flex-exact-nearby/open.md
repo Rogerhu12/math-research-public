@@ -89,6 +89,10 @@ $
 
 [R470](results/R470-an-all-amplitude-fourfold-directional-curvature-chart-through-an-overhanging-positive-cap.md) 把R371过赤道正帽图严格放到D4空间：额外角旋转2θ，极正则q的边乘子绕6，比较函数至少12次交替；删mean/cos4后的≥8全方向曲率均可全幅实现，完整混合行及两低系数为输出。外边界最大值的有效系数(a′+2)/a>0，付全部延拓。给定真实正转口后，可用单调u和正k(u)选整个正上帽metric、极点尺度由积分自动决定；真实全形接缝和数值几何仍须求得。
 
+[R465](results/R465-the-entire-R460-single-harmonic-path-and-its-strong-endpoint.md) 已对同一R460 metric的整条 $h_\lambda=-57\lambda\cos4\theta/80000$ 证明真 $C^2$ 连续凸填盘、全盘 $H<3.416,N_z>.42$。固定端点完整38项口对精确谱试场有 $U$ 误差 $<1.373\cdot10^{-13}$、$U_\theta<1.607\cdot10^{-5}$、$C<1.648\cdot10^{-12}$、$M$ 差 $<3.83\cdot10^{-5}$、$C_\theta<1.93\cdot10^{-4}$；固定该输入后R435真握接保任意略放宽误差及shape<3.42。新全λ四次残差/径障碍与首次最大值论证已独审，新谱observer四作业全部成功；旧中断FD观察不算成功。强外口已经支付，仍须同一输入的完整后桥、上帽和全闭几何。
+
+[R472](results/R472-a-certified-wide-positive-curvature-control-at-the-actual-gripped-shoulder.md) 已在同一R464真实握负肩的完整末口支付任意 $0<k_L\le1.60$ 的充分薄真实正转层，整个新下盘最大绝对主曲率<4.95，保持完整像见证>.343及R468上帽避球门。其全角Schur余量已证；它不产生匹配上帽。
+
 ### 该路线最后必须完成的项
 
 1. 求得上述同一实际边界的完整外桥或真实补帽；给无遗漏的非线性存在证明。只配有限矩或有限节点不算。
@@ -110,13 +114,23 @@ R411 已严格排除**原 R395 正 metric 与冻结 p0**这一个组合，不能
 
 [R455](results/R455-two-negative-true-cosine-moments-on-the-same-high-double-pulse-disk.md) 以原R447完整字节输入的新弱能量观测，真证高端同一盘d1<−5.57e−6且d2<−7.90609e−6。原先首矩信号被点态压力宽度淹没的问题已通过内部势能法解决；run47583359374成功。[R457](results/R457-a-genuine-first-moment-zero-on-a-strip-of-strictly-positive-fourth-moment-defect.md) 已在t=0的闭低条真证d1(0,0)>8.6426e−6、d1(0,1/16)<−1.6439e−6。因此同一实际盘有d1=0且d2>3.9461e−6，而且该条任何首矩零都保d2正。[R458](results/R458-a-genuine-first-moment-zero-on-a-strip-of-strictly-negative-fourth-moment-defect.md) 已完成高条 $t=1,-1/16\le s\le0$：左端 $d_1>.00001231578687$，右端 $d_1<-.00000558008$，整条 $d_2<-3.1445036\cdot10^{-6}$。故该同一真实高条有第一矩零且第四矩负，所有首矩零都保后者。下一步仍须贯穿 $t$ 的整侧面或真实零集连接。两条完整 $s$ 侧的实际射幅与 $t=0,1$ 两横边整段射幅现已付；$s=+1$ 的新短条根及两极交叉通过，根环比较继续。不得用未证明连续的选根拼成路径；两个矩共同零之后仍须全C零。
 
-[R467](results/R467-a-continuum-of-genuine-first-moment-zeros-crosses-a-frequency-band.md) 已对[15/32,1/2]给真正首矩零的横贯连通集；[R469](results/R469-a-wider-genuine-first-moment-continuum-and-a-horizontal-zero-exclusion.md) 将整个真符号矩形扩到[7/16,1/2]，侧号分别为d1>.00025102806572和d1<−.00000795318948455。直接对扩大后的整矩形取多边形零弧的Hausdorff极限，得到跨两频率端的真实紧连通零集，无须连续选根。另t=0,s∈[7/8,1]的全部真帽d1<−.0000533077108582。尚须将真实零连通集接到两端d2异号区或给等价二行边界度；完成两矩后仍须所有高矩。
+[R469](results/R469-a-wider-genuine-first-moment-continuum-and-a-horizontal-zero-exclusion.md) 原位扩至整个 $[11/32,9/16]\times[-1,1]$：两侧真首矩分别 $>244.6659964\cdot10^{-6}$ 和 $<-7.95318948455\cdot10^{-6}$，故同一紧连通零集横贯该完整频率带。t=0及t=1的两外四分之一均已真实排首矩零；低晚 $s\in[3/4,1]$ 有 $d_1<-.8829698266\cdot10^{-6}$。不拼未知连通分量，不假设连续选根；尚须将横贯零集接到实际d2异号区或取得相应二维边界度，再支付全部高矩。
+
+[R471](results/R471-averaged-shape-transfer-for-the-genuine-double-pulse-family.md) 从同一实际平均形及内部纬度能量把全R422矩输入费用由92/97先收为54/57、再收为43/46；后一步的实际平均能量和26纬度段节省已付。低条所有真实首矩零均有 $d_2>9.515508\cdot10^{-6}$，高条均有 $d_2<-8.713912\cdot10^{-6}$。这些仍是两条不同横边上的性质。
 
 R415–418 的有限真实开像及保已配头降整个加权尾、R420/421 的真实正 Airy 与跨轴算子都已存在。尚无包含当前完整残差的非线性球、同一几何紧类下的逐 $N$ 零列，或排除坏边界的真实极小化论证。R417 的局部可行方向不能替代这些全局费用。守端三前沿路线使用自身输入；完整负传播、全函数硬端约束和有限边框仍须在一个自洽成员上支付。
 
 真正完整匹配后才可用 R428 的短柱预算：$L<1.659,\mathrm{shape}<8.12$ 时 $D\le4.100$、reach $\ge.1231$、held $>.21061$、握区直径 $\ge.838529$，并有固定标记的余量。
 
-## 4. 保留但不重复的其他路线
+## 4. 新整球有限幅支与完整极端
+
+新的全非线性Gauss–Codazzi BVP同时保两个正规极、完整mean period与全部保留模。最新四阶Hermite–Simpson m2、ε=.665、N18候选在同一完整云上得到 .4754995/8.9399409=.0531882，数值shape1.5637、support2.49745；独立完整发展仍有 $X_\theta-wV=.006950$、北极圆点差.000225。全未投影Codazzi两行最大余项.01026/.02217、全径积分.00270、连接传播费.01553都已保留。它尚未是一件精确闭嵌入。完整源、349×36种子、参数和独立诊断见[四阶整球候选](notes/2026-12-06-e68bc6c3-amplitude-twofold-fourth-order-closed-image-and-ray-return.md)；check-seed只观察已存种子，不重新Newton。
+
+下一项是该同一候选的完整无限维存在：真实负带返回、正负转点/Airy、全Jacobi及有限幅残差邻域必须一起支付。调某个Diophantine旋数只给返回行，不授整个闭合逆。m2极的非脐二次项在缩孔归一化后不消，不能直接用R435。
+
+[R473](results/R473-a-threefold-gripped-polar-disk-with-all-angular-matching-rows.md) 已另构造C3的真Hu模型及全模正极孔接：径向profile重新为 $2\mathbb N\cup3\mathbb N$ 选择，新增奇频中央谱隙>.16，辅助j2保留用于connector；完整3,6,9…及mean全部匹配。任意固定C3正规正极的非径向部分为 $O(r^3)$，故可插入真平开握并在固定外环光滑收敛。该外Cauchy没有被原封保持，后续闭合仍是额外问题。宏观m3候选继续求解；两个极若都插握，必须在同一个完整闭合修正中同时完成，并同时证明固定区直径和全时几何。
+
+## 5. 保留但不重复的其他路线
 
 R424–429/R432 的旧二模非脐盘已有真平肩、完整像斜差 $>.405$ 和全盘 $.1812$ 法球。它不能与新四模脐盘混用极点和孔接合。其真实补帽仍是一条可行替代问题。
 

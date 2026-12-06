@@ -251,12 +251,20 @@
 
 - [R464. 位移超过.3434的更长真实握负肩](results/R464-a-longer-gripped-negative-shoulder-with-oblique-displacement-above-03434.md)：R460未扰动核的新整负肩至w≈1.88给全盘shape<4.78、中心支持>.37/球半径<3.35和真实整像差>.3434；新低处Uz≥.77或z≥1.586门可保Y的.335避球。第二负段及闭桥仍另付。
 
+- [R465. 新正metric整条单谐波路径与完整强口](results/R465-the-entire-R460-single-harmonic-path-and-its-strong-endpoint.md)：同一真凸盘路径H<3.416/Nz>.42；固定h4=−.0007125端点完整谱比较给U误差<1.373e−13、Uθ<1.607e−5、C<1.648e−12、M差<3.83e−5和Cθ<1.93e−4，固定输入后可真握接；完整闭桥仍待。
+
 - [R466](results/R466-quantitative-full-angular-curvature-data-on-a-regular-positive-polar-disk.md)：U=.626/kR=.04正规正极帽的完整Q非均值加权输入A≤.017，真嵌入与全P/mean定量输出；两有理整角输入和物理缝mean消去已付，全P匹配仍待。
 
 - [R467](results/R467-a-continuum-of-genuine-first-moment-zeros-crosses-a-frequency-band.md)：整个[15/32,1/2]真实首矩零集存在跨频率两端的紧连通分支，不假定连续选根，第二矩及全C仍待。
 
 - [R468](results/R468-the-gripped-shoulder-excludes-every-matched-positive-polar-cap-from-its-witness-ball.md)：R464真长肩的Gauss单绕与窄轴支持平面使任何全缝匹配的正规正上帽避Y的.346球；整上下像保>.343，完整闭合/diam/reach仍待。
 
-- [R469](results/R469-a-wider-genuine-first-moment-continuum-and-a-horizontal-zero-exclusion.md)：同真符号矩形扩大到[7/16,1/2]并取得横贯首矩零集；t=0,s∈[7/8,1]真实d1<−.0000533077108582，排除首个水平外段。
+- [R469](results/R469-a-wider-genuine-first-moment-continuum-and-a-horizontal-zero-exclusion.md) 原位扩至整个 $[11/32,9/16]\times[-1,1]$：两侧真首矩分别 $>244.6659964\cdot10^{-6}$ 和 $<-7.95318948455\cdot10^{-6}$，故同一紧连通零集横贯该完整频率带。t=0及t=1的两外四分之一均已真实排首矩零；低晚 $s\in[3/4,1]$ 有 $d_1<-.8829698266\cdot10^{-6}$。不拼未知连通分量，不假设连续选根；尚须将横贯零集接到实际d2异号区或取得相应二维边界度，再支付全部高矩。
 
 - [R470](results/R470-an-all-amplitude-fourfold-directional-curvature-chart-through-an-overhanging-positive-cap.md)：整个过赤道正极帽的全幅D4方向曲率图，绕6的比较、≥12交替、mean/cos4两个输出及(a′+2)/a曲率门全付；真完整混合及两低行匹配仍待。
+
+- [R471. 同一两脉冲真实平均形与输入费](results/R471-averaged-shape-transfer-for-the-genuine-double-pulse-family.md)：全族两矩输入费降为43/46，低/高真首矩零条的d2分别>9.515508µ/<−8.713912µ；同一个两矩零及完整C仍未得。
+
+- [R472. 同一握负肩的宽正曲率转向控制](results/R472-a-certified-wide-positive-curvature-control-at-the-actual-gripped-shoulder.md)：全实际末口可接任意0<k≤1.60的充分薄正层，全下盘shape<4.95并保>.343见证；未产生上帽匹配。
+
+- [R473. 三重对称正极的全模真平握](results/R473-a-threefold-gripped-polar-disk-with-all-angular-matching-rows.md)：重新选含奇频的Hu径向profile，真C3全模/mean孔接及外环光滑收敛；固定外Cauchy、第二握和同一完整闭合仍另付。

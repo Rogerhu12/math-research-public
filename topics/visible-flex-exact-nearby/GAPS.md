@@ -2,13 +2,19 @@
 
 Astra-exact-e68bc6c3-20261206，台北时间 2026-12-06。首次核对公共版本 `92ca463d040f66ade579e66035405397ab3764d5`。题目仍开放。定义沿用[本题的验收标准](README.md)和[原始握持指标](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)。$D$ 是整个初始像的直径，闭握区有非空内部且全时逐点固定。以下 $d_H$ 均比较完整像集。R340–R421 各路线逐项的历史核对见[归档](notes/2026-12-06-e68bc6c3-gaps-through-r421.md)及[原提交](https://github.com/Rogerhu12/math-research-public/blob/92070a13ea/topics/visible-flex-exact-nearby/GAPS.md)。
 
-## 最新实际推进（R466–R469）
+## 最新实际推进（R465、R469、R471–R473）
 
-[R466](results/R466-quantitative-full-angular-curvature-data-on-a-regular-positive-polar-disk.md) 付特定正极帽的全角Q输入、真实C²嵌入与完整P/mean定量输出；在同一物理缝的全P和非均值Q已合时，正quarter-holonomy变分消mean。它没有给目前宏下口的全函数相合。[R468](results/R468-the-gripped-shoulder-excludes-every-matched-positive-polar-cap-from-its-witness-ball.md) 支付R464终端Gauss单绕和切平面支持，任何实际匹配的全正上帽都避见证球，因此该候选剩余的是上帽存在/全缝、全闭diam/reach/握区和定标，而非另假设上帽避球。
+[R465](results/R465-the-entire-R460-single-harmonic-path-and-its-strong-endpoint.md) 已对同一R460 metric的整条 $h_\lambda=-57\lambda\cos4\theta/80000$ 证明真 $C^2$ 连续凸填盘、全盘 $H<3.416,N_z>.42$。固定端点完整38项口对精确谱试场有 $U$ 误差 $<1.373\cdot10^{-13}$、$U_\theta<1.607\cdot10^{-5}$、$C<1.648\cdot10^{-12}$、$M$ 差 $<3.83\cdot10^{-5}$、$C_\theta<1.93\cdot10^{-4}$；固定该输入后R435真握接保任意略放宽误差及shape<3.42。新全λ四次残差/径障碍与首次最大值论证已独审，新谱observer四作业全部成功；旧中断FD观察不算成功。强外口已经支付，仍须同一输入的完整后桥、上帽和全闭几何。
 
-[R467](results/R467-a-continuum-of-genuine-first-moment-zeros-crosses-a-frequency-band.md)/[R469](results/R469-a-wider-genuine-first-moment-continuum-and-a-horizontal-zero-exclusion.md) 付[7/16,1/2]整频带的真实首矩横贯零连通集及t=0的外侧[7/8,1]无零区。仍未得到同一帽的两个矩共同零，更未完整C零。零集拓扑结论不提供连续选根，不能将端点各自的d2号直接搬到未知分量。
+[R472](results/R472-a-certified-wide-positive-curvature-control-at-the-actual-gripped-shoulder.md) 已在同一R464真实握负肩的完整末口支付任意 $0<k_L\le1.60$ 的充分薄真实正转层，整个新下盘最大绝对主曲率<4.95，保持完整像见证>.343及R468上帽避球门。其全角Schur余量已证；它不产生匹配上帽。
 
-[R470](results/R470-an-all-amplitude-fourfold-directional-curvature-chart-through-an-overhanging-positive-cap.md) 已提供过赤道的全幅D4正帽方向图，删除的mean/cos4与完整混合输出必须同真实下口相合；定理的有限shape上界不自动通过reach比例。
+[R469](results/R469-a-wider-genuine-first-moment-continuum-and-a-horizontal-zero-exclusion.md) 原位扩至整个 $[11/32,9/16]\times[-1,1]$：两侧真首矩分别 $>244.6659964\cdot10^{-6}$ 和 $<-7.95318948455\cdot10^{-6}$，故同一紧连通零集横贯该完整频率带。t=0及t=1的两外四分之一均已真实排首矩零；低晚 $s\in[3/4,1]$ 有 $d_1<-.8829698266\cdot10^{-6}$。不拼未知连通分量，不假设连续选根；尚须将横贯零集接到实际d2异号区或取得相应二维边界度，再支付全部高矩。
+
+[R471](results/R471-averaged-shape-transfer-for-the-genuine-double-pulse-family.md) 从同一实际平均形及内部纬度能量把全R422矩输入费用由92/97先收为54/57、再收为43/46；后一步的实际平均能量和26纬度段节省已付。低条所有真实首矩零均有 $d_2>9.515508\cdot10^{-6}$，高条均有 $d_2<-8.713912\cdot10^{-6}$。这些仍是两条不同横边上的性质。
+
+整球m2四阶候选的完整云数值超过5%，但仍有未投影Codazzi及空间发展缺口，不能按其有限阶小残差登记存在。R473实际支付三重对称脐极的全模平握插入；它也没有保留外Cauchy不变，完整闭合逆和同一成员的所有几何仍须支付。m2有限非脐极另需自己的握接，不能借三重脐点的缩孔结论。
+
+R466的全角小幅正帽和R470的全幅D4方向图都已成立；后者仍有mean/cos4及完整混合输出要匹配。R468把全匹配正上帽的避球义务变为已证，但匹配本身、全闭diam/reach/握区和定标尚未完成。
 
 ## 本会话已经缩短的缺口
 
