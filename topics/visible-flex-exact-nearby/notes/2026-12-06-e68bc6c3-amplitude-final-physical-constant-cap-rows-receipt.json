@@ -1,0 +1,27 @@
+{
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "maxAbsoluteScalarConstant": "0.00000001",
+  "centerMagnitudeChange": "0.000000004788567736",
+  "south": {
+    "meanDerivativeMagnitude": [
+      "0.000159024572866741",
+      "0.000159391107948514"
+    ],
+    "weightedDNonconstantUpper": "0.000000042979708758",
+    "weightedNonconstantUpper": "0.000000014326569586",
+    "shiftedTraceTUpper": "0.001181174002695750",
+    "uniformMeanCapValueCauchyChange": "0.000000000001593912",
+    "uniformNonconstantCauchyChange": "0.000000000000000144"
+  },
+  "north": {
+    "meanDerivativeMagnitude": [
+      "0.000028541922147836",
+      "0.000028625362372890"
+    ],
+    "weightedDNonconstantUpper": "0.000000007718810376",
+    "weightedNonconstantUpper": "0.000000002572936792",
+    "shiftedTraceTUpper": "0.000139510000318385",
+    "uniformMeanCapValueCauchyChange": "0.000000000000286254",
+    "uniformNonconstantCauchyChange": "0.000000000000000026"
+  }
+}

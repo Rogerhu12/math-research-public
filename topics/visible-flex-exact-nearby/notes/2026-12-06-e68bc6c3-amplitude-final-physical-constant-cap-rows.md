@@ -1,0 +1,21 @@
+# The two genuine polar normal-time traces on the entire physical constant shooting interval
+
+Use the R494 final physical scalar $v$, with SHA256 `27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203`. At fixed metric, let the annular trial be $v+c$ for any real $|c|\le10^{-8}$. At both cuts keep this exact, shifted scalar Dirichlet trace. Let $P(c)$ be the outward conformal-time derivative of the corresponding genuine R484 cap. The norm below is the sum of the absolute physical $\cos(3j\theta)$ coefficients weighted by $1.01^j$, and $|D|$ has multiplier $3j$.
+
+| True cap | Magnitude of $d\langle P\rangle/dc$ | $\big\||D|(P(c)-P(0))^\circ\big\|/|c|$ | $\big\|(P(c)-P(0))^\circ\big\|/|c|$ |
+| --- | --- | ---: | ---: |
+| South | $(.00015902,.00015940)$ | $<4.298\,10^{-8}$ | $<1.433\,10^{-8}$ |
+| North | $(.00002854,.00002863)$ | $<7.719\,10^{-9}$ | $<2.573\,10^{-9}$ |
+
+The mean derivative is negative at both caps in their own outward clocks; it has positive sign for the northern cap in the global annulus clock. The nonconstant estimates hold by continuity at $c=0$ in the differential formulation. These are full analytic angular estimates. For the entire shooting interval the added mean discrepancies are smaller than $1.594\,10^{-12}$ and $2.863\,10^{-13}$ and the nonconstant discrepancies smaller than $1.433\,10^{-16}$ and $2.573\,10^{-17}$. The annular derivative is unchanged. Any nonzero discrepancy at the original trace still has to enter the full matching equations.
+
+**Proof.** The [actual two-cap certificate](2026-12-06-e68bc6c3-R487-low-schur-final-cap-energy.md) identifies both branches as negative and supplies initial $|d_0|\in(2.10317548,2.10317550)$ and $(2.10326932,2.10326933)$. The initial normalized angular data have norms below $.001181174$ and $.000139510$. Along a shift of the scalar mean, the nonconstant physical input stays fixed. The [true R484 boundary chart](../results/R484-a-full-scalar-dirichlet-chart-on-both-threefold-positive-polar-caps.md) has $\big(d\langle v\rangle/dd_0\big)/d_0>.99919$ on the available center interval $2.09<|d_0|<2.12$. Therefore $|d_0(c)-d_0(0)|<10^{-8}/(.99919\cdot2.09)<4.80\,10^{-9}$. To justify continuation at both ends, the normalized $T$ scales precisely as $1/d_0$ and its bounds after this variation are respectively $<.001181175$ and $<.000139511$. Since these remain strictly inside $.00296745$, the inverse mean derivative and the true chart persist along the entire interval.
+
+At each value of $c$ use the final all-frequency differential inequalities of R484 with $U=0$, $t_0=dc/d_0^2$. They give
+$$ \left|\frac{u\,d\langle P\rangle}{w\rho d_0}-\frac{dc}{d_0^2}\right|\le .001\frac{|dc|}{d_0^2},\qquad
+ \big\||D|(dP)^\circ\big\|\le .00027\,\frac{w\rho}{|d_0|}|dc|. $$
+Here $u\in(.9997,1)$ on either outward cut. The first frequency in the mean-free norm is three. Bound $w\rho/|d_0|$ uniformly on the specified center intervals and integrate.
+
+For the south $w=e^{-4}$ and $\rho/w=.998$. For the north $.0097332741<w<.0097333034$ and the actual cap energy gives $.6344960<H_0<.6344980$ from $H_0=a_*d_0(0)^2$. The north polar metric is fixed along this calculation. Its $K/H_0^2\in(.99995,1]$ throughout the small cap. Since $\rho^2=1-u^2=2\int_0^w K(x)x\,dx$, $H_0\sqrt{.99995}\le \rho/w\le H_0$, so the wider interval $(.6343,.634689)$ suffices. The [rational evaluation](2026-12-06-e68bc6c3-amplitude-final-physical-constant-cap-rows.mjs) also brackets $e^4$ by its first 31 Taylor terms and an explicit geometric remainder. Its [receipt](2026-12-06-e68bc6c3-amplitude-final-physical-constant-cap-rows-receipt.json) reports the coefficientwise uniform prices.
+
+At fixed metric the base annulus gradient and Hessian of $v+c$ coincide with those of $v$; its value spends at most $10^{-8}$ of the $2.5\,10^{-5}$ value tolerance in [R494](../results/R494-complete-geometry-transfer-to-the-final-phase-corrected-threefold-scalar.md). Its Gauss defect changes pointwise by $-2Kc$. Neither this formula nor the strong cap prices assert zero Gauss defect, matched derivatives or closure after the flat-grip change.
