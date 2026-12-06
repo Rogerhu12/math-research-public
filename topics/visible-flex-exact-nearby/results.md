@@ -331,3 +331,13 @@
 
 
 - [R503. 当前三重邻域的每个完整增广零均消掉物理边框](results/R503-the-physical-border-vanishes-at-every-complete-augmented-root-in-the-final-neighborhood.md)：847完整Hermite径片×24闭角扇、全129参考物理模及R494到最终27cdd/真实ε球转移，付整球Var>.59809448、能量<1.64342564，R502材料谱gap>1.94040436，实际未平方effective配对>2.2611。在R501球/真两帽迹域内，所有完整B2闭根均κ=0；真实增广零存在、全逆、握手术和同一非刚性闭族仍未证明。
+
+- [R504. 真实轴向 Jacobi 列及中心/KW 可逆块](results/R504-a-physical-axial-jacobi-direction-and-an-invertible-center-kw-block-at-the-unmatched-final-scalar.md)：同一未闭合最终场构造真实Cartan轴U，center>4.20525946、全Jacobi残<2.888503e−6，中心/KW 2×2逆<8.27281；完整原Gauss及两真帽源在该列上的有符号作用<2.105886e−16。不将U直接指认为仍未决的低头两维。
+
+- [R505. 整邻域真实一脚 twist 与物理相位射击](results/R505-a-uniform-one-foot-twist-and-robust-physical-phase-shooting.md)：真实c列每脚 .2219977<|∂c f|<11.224，完整circle-return在irrational目标处严格单调；真实odd-label全实缺陷<5.64e−9足以用c±1e−8锁相位。实际全脚门和完整求解仍待。
+
+- [R506. 最终连续场的完整 Green、有符号源与复系数证书](results/R506-the-completed-continuous-green-signed-source-and-complex-coefficient-certificate.md)：11906闭径片、全角尾及两真帽；µ<.296645195，整个规定邻域Green能量<.230704292，正确signed KW配对>1.018574805；j0..7全径/两帽弱源<6.661697566e−11；整物理复.017的ReD>.1005324265，全环|K|<2.476491223。无点态Green梯度正下界、无闭零。
+
+- [R507. 在精确 Gauss 均值水平集上的真实相位列](results/R507-a-signed-phase-column-on-the-exact-annular-gauss-mean-level.md)：近北turn窄列沿mean=0保持逐脚∂νf>.0001700305，实缺陷门8.6028e−9；另有严格南正域列对所有c±1e−8精确消mean，整个负带/两turn/两脚逐点不变，实际metric三费<6.286e−8/2.227e−7/2.102e−6。c=0新mean零近解完整残差<4.113e−9；全Gauss、phase和两帽匹配仍待。
+
+- [R508. 真两根间临界迹 Cauchy 图与全双端散射](results/R508-the-full-middle-scattering-on-critical-traces-and-both-polar-reflection-errors.md)：真中央H^{1/3}⊕H^{-1/3} Cauchy同构及同阻抗完整双端幺正；全角两帽反射联合误<.000893。明确保留非交换角算子、critical Galerkin极限和全角谱；同一归一化下的闭回返gap及o(1/j)高频价尚待。
