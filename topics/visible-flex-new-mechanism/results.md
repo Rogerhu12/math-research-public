@@ -310,3 +310,5 @@ A complete embedded positive radial disk joins the entire original rim to a roun
 - [完整实际cap Jacobian与301维驻残差](results/R940-the-complete-physical-cap-jacobian-resolves-a-finite-space-stationary-residual.md)：47712277640两隐式调和/全2jet正反导数吻合，8新步真g.25102/κ1.24390；后段线性可消比例仅.000286，限定当前有限空间，不是一般否证；保全场改新自由度。
 
 - [整条闭经线、两片真实非平耳和两条镜边构成的等距环带，全时具有双侧单位法管](results/R940-a-complete-mixed-curvature-isometric-annulus-closes-every-central-longitude-and-has-a-two-sided-unit-normal-tube-throughout-its-visible-motion.md)。整宽 .92、初径 ≤9.832992、固定四标位移 >3.223722、末弦 >12.637103；余下整镜盖仍须共同度量与交叉管。19个完整两阶场及两光滑边口已保存。
+
+- [整物理cap的全两jet硬口反向与非平腰接口](results/R940-the-entire-physical-cap-has-an-exact-two-jet-hard-boundary-cotangent-and-a-checked-nonplanar-continuation-interface.md)：47714702695全C² lift transpose≤2.54e−13、完整cap差分≤3.61e−7，normal新两完整场已存但焦罚变坏；binormal .00316685越门原样保留，分层诊断和实际局部凸分支继续。
