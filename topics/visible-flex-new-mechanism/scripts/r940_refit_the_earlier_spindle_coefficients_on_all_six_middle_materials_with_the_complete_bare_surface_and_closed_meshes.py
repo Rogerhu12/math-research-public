@@ -95,8 +95,8 @@ def main(cfg,src,out):
                 if ik=='source' and max(abs(normal-r['normal']))>1.e-8:raise ArithmeticError('An oriented source normal changed')
                 slot=int(np.searchsorted(offsets,k,side='right')-1);idx=int(k-offsets[slot])
                 cls=slot+1 if slot<6 else (0 if slot==6 else -1)
-                direction=(np.sign(classes[cls]['N'][idx]@N[k]) if cls>=0 else 1.)
-                cc.append((cls,idx,mirror,float(direction),P[k]*mirror,normal))
+                orientation=(np.sign(classes[cls]['N'][idx]@N[k]) if cls>=0 else 1.)
+                cc.append((cls,idx,mirror,float(orientation),P[k]*mirror,normal))
             pairs.append((int(report['sign']),kind,*cc))
     qa,_,_,_,_,area=measured.input_mesh(src,j);q=shell['coordinate'];lookup={tuple(v):i for i,v in enumerate(q)}
     ai=np.array([lookup[tuple(v)] for v in qa]);cases,sites,_,masks=repair.history.read_site(src,j)
