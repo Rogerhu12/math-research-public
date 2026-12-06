@@ -1,82 +1,46 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "278: receive actual H020 zero45, D150 30/60 third material levels and H010 zero i8; read two saved source archives, resume the original H080 soft-free270 tile group, measure a30 M13 work at the two accepted M11 roots, and compute only the missing H010 i8 intermediate level.",
+  "purpose": "279: receive 29 actual held equilibria and the 568-control load inventory; read two original selected-positive archives, continue only the H060 competing torque window, the H020 45-degree saved full field and the H010 4035-coordinate saved low well.",
   "jobs": [
     {
-      "name": "read-H040-fixed-sync-return105-measured-loads-strain-and-native-displacement",
-      "script": "read_H040_fixed_sync_return105_actual_638_coordinate_forces_and_peaks_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H040_fixed_sync_return105_actual_638_coordinate_forces_and_peaks_4f20805d.json",
-        "--plan-sha256",
-        "fe642afa26e904c0562b8b6cd11b7ed63620d3cb09902e28c0e9f17fa4439ce6",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "read-H020-45-original-source-rows-and-saved-full-amplitude-step80",
-      "script": "read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py",
+      "name": "read-H040-H080-original-selected-positive-fields-and-current-source-cursors",
+      "script": "read_H040_H080_actual_selected_positive_fields_and_source_cursors_4f20805d.py",
       "args": [
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
         "--request",
-        "{task}/parameters/read_H020_fixed45_two_actual_selected_controls_and_saved_full_amplitude_field_4f20805d.json",
+        "{task}/parameters/read_H040_H080_actual_selected_positive_fields_and_source_cursors_4f20805d.json",
         "--request-sha",
-        "45e7f0edc0330e4297cf3d5b1a9c85f3849ef301a275d51ceef41dbd946079c3"
+        "28d3ddad3affcc55000eb32a3c131e0a764b9622a446440da5f3bed517cae089"
       ]
     },
     {
-      "name": "H080-soft-free270-original-3017-trial-directions-and-saved-material-tiles",
-      "script": "contact_H080_soft_free270_two_measured_membrane_windows_4f20805d.py",
+      "name": "contact-H060-fixed-sync-actual-115-120-125-torque-window",
+      "script": "contact_H060_fixed_sync_from_actual_110_through_competing_120_degree_window_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_soft_free270_two_measured_membrane_windows_4f20805d.json",
+        "{task}/parameters/contact_H060_fixed_sync_from_actual_110_through_competing_120_degree_window_4f20805d.json",
         "--plan-sha256",
-        "2e4ea63739355f5d75cfa7a40a2de54fdda22cf619a7abb42f02098f1c1ca89d",
+        "e80b352bf649cd5f9ba9a69f996bb3e55b6ea90e61800d0421a72c161fc1a8a4",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--minutes",
-        "270",
         "--tile-rings",
-        "2",
+        "4",
         "--kernel-cache-mib",
-        "14000",
-        "--resume",
-        "{task}/parameters/contact_H080_soft_free270_continue_original_3017_material_trial_group_4f20805d.json",
-        "--resume-sha256",
-        "afc864bebaf2fb31c85f4578d34314450746685a86303a423c0ba7653de04121"
-      ]
-    },
-    {
-      "name": "a30-K81-M13-added-work-on-actual-M11-well-and-saddle",
-      "script": "fold_a30_K81_M13_new_material_work_at_the_measured_M11_well_and_saddle_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_a30_K81_M13_new_material_work_at_the_measured_M11_well_and_saddle_4f20805d.json",
-        "--request-sha",
-        "3e9efc43e2a0b492c610291fee9f17e6614f65ec5e2a2164ffd957c803c13c07",
+        "-1",
         "--minutes",
-        "265"
+        "270"
       ]
     },
     {
-      "name": "H010-zero-eighth-actual-control-in-the-intermediate-material-space",
-      "script": "amplitude_H010_fixed_zero_eighth_control_between_measured_material_fields_4f20805d.py",
+      "name": "H020-45-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs",
+      "script": "amplitude_H020_fixed45_full_endpoint_from_its_measured_80th_field_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -85,13 +49,33 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/H010_fixed0_eighth_control_between_measured_material_fields_4f20805d.json",
+        "parameters/amplitude_H020_fixed45_full_endpoint_from_its_measured_80th_field_4f20805d.json",
         "--plan-sha",
-        "18c25c322b710145e185e16eabb3af4ab1290bcf9bc82c82bfb9a30c6fe00b03",
-        "--minutes",
-        "268",
+        "d1f9579d412b7f1c0fcf3da10a62b9d10208a783f10461de555b0676f5fd3c96",
         "--max-steps",
-        "80"
+        "80",
+        "--minutes",
+        "268"
+      ]
+    },
+    {
+      "name": "H010-low30-4035-current-G3-after-120-original-steps-with-longer-Krylov",
+      "script": "amplitude_H010_low30_4035_continue_from_its_measured_G3_field_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H010_low30_4035_from_its_120th_measured_G3_iterate_4f20805d.json",
+        "--plan-sha",
+        "91073a7b385f587d1d6174380f4360b2929d7b9f5cf4e5e685dfdbe4e2b1554a",
+        "--minutes",
+        "265",
+        "--max-steps",
+        "120"
       ]
     }
   ]

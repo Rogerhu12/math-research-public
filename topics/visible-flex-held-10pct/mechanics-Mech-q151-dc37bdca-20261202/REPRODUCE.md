@@ -314,3 +314,30 @@ cmp "$Q151_OUT/receive-278/$Q151_CASE.json" "results/source_receipts/$Q151_CASE.
 ```
 
 这三个接收器仅读原小文件并核已有数值、完整源与数组身份，不作新的物理积分。D150原四个3045满幅场保持不变；.1 mm零角只新增第8控3009空间，尚不能用已通过的源积分代替未通过的空间比较。原17条恢复路径复核记录明确区分离线路径核对与第277批实际第6步。
+
+
+### 第279批：真实568点表与未完成源游标
+
+从本工程目录运行以下两个只读正式接收器；输出仍按各原文件SHA读取，不重新计算物理场：
+
+```sh
+mkdir -p "$Q151_OUT/receive-279"
+for Q151_CASE in \
+  four_measured_253a_held_branches_and_29_additional_loads_4f20805d \
+  sixteen_grip_load_bounds_with_actual_568_controls_4f20805d
+do
+  node "scripts/receive_$Q151_CASE.mjs" "parameters/$Q151_CASE.json" > "$Q151_OUT/receive-279/$Q151_CASE.json"
+  cmp "$Q151_OUT/receive-279/$Q151_CASE.json" "results/source_receipts/$Q151_CASE.json"
+done
+```
+
+稳定单项作业入口如下，完整脚本与参数签名见[279来源](results/source_receipts/public_batch_279_sources_4f20805d.json)：
+
+| 原物理问题 | 单项作业文件 |
+|---|---|
+| H4/H8选定正瓣幅的原源、驻点及未完游标 | [两个原档纯读](parameters/read_H040_H080_actual_selected_positive_fields_and_source_cursors_4f20805d_job.json) |
+| .6 mm固定指距同步的115°、120°、125°三控 | [真实负矩竞争窗](parameters/contact_H060_fixed_sync_from_actual_110_through_competing_120_degree_window_4f20805d_job.json) |
+| .2 mm、45°满幅的第80步原场 | [只续满幅](parameters/amplitude_H020_fixed45_full_endpoint_from_its_measured_80th_field_4f20805d_job.json) |
+| .1 mm、30°低井4035坐标的第120步 | [原低井24方向校正](parameters/H010_low30_4035_from_its_120th_measured_G3_iterate_4f20805d_job.json) |
+
+厚壳纯读先核原29 MB的625场保存档，再核两个自己的实际档案。每个当前场的G3/G5游标均先读实际done和数组签名，再判断是否已有驻点响应；缺测或未满块不算通过。其curve_sources银行能量为N·mm，当前独立source银行能量已为J，保存的energy_N_mm仍为N·mm，三者按各自产生程序分别转换。原小文件读入可复现全部状态和来源，不提交大数组。

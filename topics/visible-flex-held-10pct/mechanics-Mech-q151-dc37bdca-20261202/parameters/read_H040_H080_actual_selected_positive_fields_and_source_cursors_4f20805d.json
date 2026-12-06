@@ -1,0 +1,88 @@
+{
+  "cases": [
+    {
+      "body": "H040",
+      "archive": {
+        "run_id": 47624028778,
+        "job_id": 146001967780,
+        "source_commit": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d",
+        "archive_id": 15987129445,
+        "archive_name": "q151-extension-47624028778-1-H040-actual-selected-positive-amplitudes-with-matching-source-gradients",
+        "archive_bytes": 217029835,
+        "archive_sha256": "55e8ed7484ff2d55d54a4fdad99ebe3d42fc96a426f375dc85c9f7a2756a92a5"
+      },
+      "producer_plan": {
+        "ref": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d",
+        "path": "parameters/H040_selected_positive_amplitudes_with_their_own_source_gradients_4f20805d.json",
+        "bytes": 1678,
+        "sha256": "55329a1885f3ca312896d3630b183489cd19e86001fa90feeb93dcda083d8ed2"
+      },
+      "original_job": {
+        "name": "H040-actual-selected-positive-amplitudes-with-matching-source-gradients",
+        "script": "amplitude_selected_positive_peak_fields_from_verified_source_shards_4f20805d.py",
+        "args": [
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--plan",
+          "parameters/H040_selected_positive_amplitudes_with_their_own_source_gradients_4f20805d.json",
+          "--plan-sha",
+          "55329a1885f3ca312896d3630b183489cd19e86001fa90feeb93dcda083d8ed2",
+          "--max-steps",
+          "80",
+          "--minutes",
+          "265"
+        ]
+      }
+    },
+    {
+      "body": "H080",
+      "archive": {
+        "run_id": 47624028778,
+        "job_id": 146001967693,
+        "source_commit": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d",
+        "archive_id": 15987780303,
+        "archive_name": "q151-extension-47624028778-1-H080-actual-selected-positive-amplitudes-with-matching-source-gradients",
+        "archive_bytes": 216795484,
+        "archive_sha256": "e65010089f88d8cb90c50b8225637395eaa23ff97ccc5af0a7427c6795dc4cc6"
+      },
+      "producer_plan": {
+        "ref": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d",
+        "path": "parameters/H080_selected_positive_amplitudes_with_their_own_source_gradients_4f20805d.json",
+        "bytes": 1678,
+        "sha256": "eb0192dcca5e853b17a51f40da5f8321fe2df66e81b0b2db278e3fe12f991260"
+      },
+      "original_job": {
+        "name": "H080-actual-selected-positive-amplitudes-with-matching-source-gradients",
+        "script": "amplitude_selected_positive_peak_fields_from_verified_source_shards_4f20805d.py",
+        "args": [
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--plan",
+          "parameters/H080_selected_positive_amplitudes_with_their_own_source_gradients_4f20805d.json",
+          "--plan-sha",
+          "eb0192dcca5e853b17a51f40da5f8321fe2df66e81b0b2db278e3fe12f991260",
+          "--max-steps",
+          "80",
+          "--minutes",
+          "265"
+        ]
+      }
+    }
+  ],
+  "operators": {
+    "scripts/amplitude_selected_positive_peak_fields_from_verified_source_shards_4f20805d.py": "05d4b42b8c26a577f76806568767bba408181d22197154df6acdf4c7dc093d6e",
+    "scripts/amplitude_saved_positive_peak_fields_and_same_source_work_4f20805d.py": "14e938bd04daf38c356dfbc120a320550f27a742eaae77a754ca8a35e4b628ae",
+    "scripts/amplitude_H040_H080_selected_fixed_curve_peak_controls_4f20805d.py": "c7586417f53ba34d7acd5a9f853c16db610b9686f12bb44a00f7ae7c72a1a2fd",
+    "scripts/read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py": "0b1d8fc14e794f436eb3fbc438b4df62397ce77225ed82a322b149d472ce4437",
+    "scripts/amplitude_H010_H020_registered_wall_shared_material_sources_4f20805d.py": "96860b700812c99a40cd2c0199cb0025667cc30e34d322fa2a59a2e6cfc22f72"
+  },
+  "scope": "Read only the two completed original output archives, the selected original 2985 fields and their actual material forces; retain stopped fields and per-quantity convergence failures. No shell integration or equilibrium calculation."
+}

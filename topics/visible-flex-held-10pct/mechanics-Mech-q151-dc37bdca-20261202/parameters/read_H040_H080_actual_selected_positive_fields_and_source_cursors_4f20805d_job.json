@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-H080-original-selected-positive-fields-and-current-source-cursors",
+  "script": "read_H040_H080_actual_selected_positive_fields_and_source_cursors_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "{task}/parameters/read_H040_H080_actual_selected_positive_fields_and_source_cursors_4f20805d.json",
+    "--request-sha",
+    "28d3ddad3affcc55000eb32a3c131e0a764b9622a446440da5f3bed517cae089"
+  ]
+}
