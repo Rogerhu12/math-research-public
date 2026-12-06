@@ -1,0 +1,117 @@
+{
+  "schema": "q151-current-report-source-and-rule-cursor-v1",
+  "recorded_utc": "2026-12-06T08:28:00Z",
+  "owner": "Mech-q151-4f20805d-20261202",
+  "previous_runtime_checkpoint": {
+    "ref": "a2ed52964e45ca482150e6bc152a8d04952e0d55",
+    "path": "notes/batch254_measured_windows_and_source_recovery_4f20805d.json"
+  },
+  "baseline_255": {
+    "head": "85e69e069b2a354a414ab0bf9bfed1ef4aaa8c04",
+    "root": "00f7c455273053abc8461c1c62baf328c1028a0e",
+    "B": "18a14211af1e1795db975507eccd88ab9d642684",
+    "bytes": 199700448
+  },
+  "actual_capacity_commit": {
+    "commit": "33335a53e1daa30ad7d1aba5d66a0f96642a4b3f",
+    "parent": "0fc1fe34bd18d066cb4d4aaa6b19479078ad583f",
+    "root": "b862ff0293a9f448367d72710ea745de3bbd9bb7",
+    "B": "819d257920d3e154c5ae9f4c128f06d71f7d109a",
+    "priorB": "3b622b8a3cfd7247ab359e4238eb14a1870bd286",
+    "before": 199960940,
+    "bytes": 198963766,
+    "net": 997174,
+    "files": 44
+  },
+  "source_progress_catalog": "results/source_receipts/archived_extension_publication_progress_58_to_99_4f20805d.json",
+  "registered_records": 42,
+  "original_bytes": 1049829,
+  "source_mode": "100644",
+  "source_publication_input_count": 996,
+  "prepared_document_count": 234,
+  "rules": {
+    "round": 60,
+    "ref": "003a2e5a1dddcbbb346d77bb081fccba2e0a9138",
+    "target": "results/source_receipts/rules_refresh_round60_artifact_4f20805d.json",
+    "actual": {
+      "Rogerhu12/math-research-public": "2026-12-06T08:11:53.377129+00:00",
+      "Rogerhu12/math-research": "2026-12-06T08:11:56.844030+00:00"
+    },
+    "run": 47601112973,
+    "attempt": 9,
+    "job": 146007310651,
+    "original": {
+      "path": "results/source_receipts/rules_refresh_round60_original_4f20805d.json",
+      "bytes": 1548,
+      "sha256": "2cd7c5fc8f2117e00f49434a79be3324e171e202011049ee9b95a8adc045b6d6",
+      "git_blob": "6f17abaf76e73ae52ab98216b739012a9d4cd889"
+    },
+    "manifest": {
+      "path": "results/runs/47601112973/extension-9-rules-refresh/run.json",
+      "bytes": 1561,
+      "sha256": "3db36b58863745059131ce962c55ee435d9f7d10ccd2f31813a87c7eb5e6d588",
+      "blob": "f12ab52f6da9b229bf5c6a824c835b2b3797eb2f",
+      "source_commit": "1e567d1259c17d472978ed54668faa6ee7479acf"
+    },
+    "archive": {
+      "id": 15977781749,
+      "name": "q151-extension-47601112973-9-rules-refresh",
+      "bytes": 3121,
+      "sha256": "6808795f85e296b73b5255d385f0366e60b71850f8f4f4f1a2636feb6f59e46d",
+      "member": "rules.json"
+    },
+    "next_single_job_request_utc": "2026-12-06T08:34:00Z",
+    "next_round": 61
+  },
+  "documents": {
+    "held_angle_and_zero_face": {
+      "c": "918cf3b05d80461c3f517f0c4011eca1ec3538e0",
+      "tree": "42f81292893303451e34fa3e9bf5d37c408df193",
+      "inputs": [
+        [
+          "REPORT.md",
+          96483,
+          "c0150d6c45386d2791dae11cc0ada33a1348650bf5adbcfc8b0cfa36de129a96"
+        ],
+        [
+          "notes/global_4f20805d/GAPS.md",
+          64783,
+          "d103fcdef5f75e6b893a5d9c9e1745da5b44b87377f5b23de4f86d0e18103cc0"
+        ],
+        [
+          "notes/held_and_free_shell_measurement_tables_4f20805d.md",
+          24573,
+          "be45f26cc5e1598555e7f5054026d152ea5f5ea637ae0112bdbf6dfc15e8a03f"
+        ]
+      ]
+    },
+    "also_60_M11_actual_minimum": {
+      "c": "42bed901e5b851370bc6ea27272d493246ea7cf1",
+      "tree": "322b0a7ff4e209a10e439a573a00fcdd649442a7",
+      "inputs": [
+        [
+          "REPORT.md",
+          96774,
+          "105214fb47c3bf43158202eb6ac41abe2af1ac94ea62d76156fbbab3acb67145"
+        ],
+        [
+          "notes/global_4f20805d/GAPS.md",
+          65248,
+          "7ff0646dc82815bcf95154655d7e06b8134da52c0374e07ce811327c5a19b1f6"
+        ],
+        [
+          "notes/held_and_free_shell_measurement_tables_4f20805d.md",
+          24978,
+          "65a5e6a8a6e5974a7305fc0116d41a5b822a7d8f937a9348e1d9a209329cc263"
+        ]
+      ]
+    }
+  },
+  "formal_refs": {
+    "H080_grip_fine": "72dcee4bca17252582a1ead154663b779187fce0",
+    "H060_zero_face": "36f9c3625126a901552da587bc98bfba64c6f2a0",
+    "H060_zero_iteration_162": "85e69e069b2a354a414ab0bf9bfed1ef4aaa8c04",
+    "a60_M11_measured_affine_minimum": "b1262f3040ec4ff0bbc05948811f39a48e8b6e00"
+  },
+  "final_report_introduction_working_text": "**怎样握持。** H150、0.6 mm样件在模型中可以靠腰指支撑并扭转极片。下极自由、从自然形去60°，固定指距时每指开口力7.365 N、上极矩+.21096 N·m；改用每指1 N/mm软指，各为4.576 N和+.15049 N·m，下极驱动矩均为零。下极同步时，两手分别承担矩：软指去75°每指5.585 N，上／下矩+.07242／+.07527 N·m。极片转角与瓣的实际转角有差别，固定指距去45°的实形最接近规定族的−14.29°。松手后是否回到自然形取决于释放哪一端及从哪个场释放；.2 mm四握法两圈返零的形状差只有3.04×10⁻⁶至1.01×10⁻⁵ mm，软指／自由的两圈在中途同角仍可相差1.67 mm。这些力和矩是已测路径点的读数。[握持与回程](notes/held_and_free_shell_measurement_tables_4f20805d.md)\n\n**只推方位会不会保瓣。** 对0.6 mm的自由H150壳，只约束瓣方位时，瓣会缩小。细步返程135°至45°连续37点的幅值近零，42.5°回升到.75678 mm，返0°恢复到自然瓣幅的.9999999963。近满瓣井消失的临界厚度在45°、90°分别约.0030920、.0022800 mm，两级位移空间的厚度差1.4403%、.7183%；30°与60°目前的中心约.0040538、.0025376 mm，较细空间待比。0.6 mm远在这些已追踪近满瓣支的厚侧，规定等距族在该厚度的角向弯能垒为.168745 J。实际逃逸垒取已松弛井与同支鞍的能差：例如90°、.00218 mm，M13实值为5.876×10⁻¹¹ J，相比M11仍差7.60%。[完整方位回线](notes/actual_phase_history_figures_4f20805d.md#完整往返曲线) · [折点与井鞍逐角读数](notes/held_and_free_shell_measurement_tables_4f20805d.md)"
+}
