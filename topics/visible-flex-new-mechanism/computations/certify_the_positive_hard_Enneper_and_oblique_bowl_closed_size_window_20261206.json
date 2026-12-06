@@ -1,0 +1,11 @@
+{
+  "data_sources": [
+    "scripts/r940_evaluate_both_physical_two_jets_of_the_saddle_cap_and_broad_oblique_elliptic_cut_at_the_actual_static_spherical_waist.py",
+    "d4a449484ddb218e179be1edf78e258f9b50c53a"
+  ],
+  "source_git_blob": "81066ef0c4202884b9593a458780ae9c0809251c",
+  "q": 0.86,
+  "H": 1.71,
+  "r": 0.45,
+  "b": 1.3
+}
