@@ -16,6 +16,7 @@ const meta={e:p.e,times:p.times,eta:p.eta,lambdaMetric:p.lambdaMetric,start:Arra
 const roots=read('2026-12-06-e68bc6c3-R487-final-physical-turning-circles-receipt.json').roots,
  counter=read('2026-12-07-e68bc6c3-R508-material-transport-root-counterterms-receipt.json');
 writeFileSync(base+'/meta.json',JSON.stringify(meta));writeFileSync(base+'/jets.bin',Buffer.from(p.jets.buffer,p.jets.byteOffset,p.jets.byteLength));
+if(a[2]==="--jets-only")process.exit(0);
 const M=directedR487Metric(q.metricData,{eta:p.eta,lambda:p.lambdaMetric,order:N});
 const s=4.671418214845624,n=6.230920331077977,grid=[s,...q.currentTimes.filter(x=>s<x&&x<n),n];
 const endModels=[];

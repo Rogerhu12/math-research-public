@@ -38,12 +38,13 @@ def main():
         nonlocal dim,cnt,maxdepth
         tm=min(abs(l-root[side].c),abs(r-root[side].c));len0=r-l
         p=None;fault=None
-        if tm>0 and len0<=.2*tm:
+        local=tm<.002
+        if tm>0 and len0<=(.009 if local else .2)*tm:
             try:p=price(A,i,row,l,r,root[side],1-2*side,regime,d0[side],d1[side])
             except ArithmeticError as e:
                 fault=str(e)
                 if depth>=35:raise
-        if p is not None and (p.r<=(.009+.000015*tm**(-1.5))*len0 or depth>=6 or len0<=3e-9):
+        if p is not None and (p.r<=(.009+.000015*tm**(-1.5))*len0 or depth>=(15 if local else 6) or len0<=3e-9):
             value[side]=value[side]+p;accepted[side]+=1;maxdepth=max(maxdepth,depth)
             if p.r>1e-5:
                 bad.append((float(p.r),float(l),float(r),i));bad.sort(reverse=True);del bad[8:]

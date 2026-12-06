@@ -29,7 +29,7 @@ def pol(a,x):
     for b in reversed(a[:-1]):p=p*x+b
     return p
 
-def innerD2(AF,side,row,cwidth=0.,radialCuts=4):
+def innerD2(AF,side,row,cwidth=0.,radialCuts=4,sensitivity=False):
     # Include all true root positions, all 2e-5 of physical radius, and
     # the caller's whole real angular cells in y, with positive Jacobian.
     eps=1-2*side;Z=AF.Z
@@ -62,6 +62,13 @@ def innerD2(AF,side,row,cwidth=0.,radialCuts=4):
         WV=k*2/(w2*rt)+F*3/(W*rt)
         T=R+t*G
         D=Q*T*T/(zk*8)-t*t*w*w*w*WV/(zk*2)-t*t*t*zk*H*H/(Q*8)
+        if sensitivity:
+            # Derivative with respect to the scalar DC shift. C, M, S are fixed,
+            # W'=2, F'=-2K; the t-dependent optical variable R is unchanged.
+            Db=-Q*(T*T+4*t*T*(G+u))/(W*zk*8)
+            Db=Db+t*t*w*w*w*(k*8/(w2*W*rt)+F*9/(W*W*rt))/(zk*2)
+            Db=Db+t*t*t*zk*H*H*3/(Q*W*8)
+            D=Db
         avg=(D/AF.jac).a[2].sum()*2/AF.N
         lo,hi=avg.hull();lower=min(lower,np.nextafter(lo,-np.inf));upper=max(upper,np.nextafter(hi,np.inf))
     return Ball.endpoints(lower,upper)
