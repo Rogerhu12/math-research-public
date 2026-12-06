@@ -1,0 +1,55 @@
+{
+  "schema": "H020_fixed45_full_amplitude_at_the_measured_eighty_first_material_field_4f20805d",
+  "sources": {
+    "manifest": {
+      "path": "results/runs/47653014133/extension-1-H020-45-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs/run.json",
+      "ref": "ff44a0bf06ef179eef41314aa421603860454219",
+      "bytes": 13469,
+      "sha256": "e7e1c30757f06fb5cbb3a30ffd9f05276888026dfd2cb411c90d5c76125d5864"
+    },
+    "summary": {
+      "path": "results/runs/47653014133/extension-1-H020-45-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs/output/H020_45_actual_fixed_curve_material_comparison.json",
+      "ref": "ff44a0bf06ef179eef41314aa421603860454219",
+      "bytes": 8426,
+      "sha256": "6ac6ea5f982f9814c1c1e18b829277245b8d421d66b67179be62e521648d2c05"
+    },
+    "response": {
+      "path": "results/runs/47653014133/extension-1-H020-45-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs/output/fields/i00/material_midpoint_responses.json",
+      "ref": "ff44a0bf06ef179eef41314aa421603860454219",
+      "bytes": 21320,
+      "sha256": "78a99c8cec89e8572e477e825b26b98c1b21bdbe6ffdffd0d69dc951d0867a80"
+    },
+    "previous_search": {
+      "path": "results/runs/47653014133/extension-1-H020-45-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs/output/fields/i00/previous_source_search.json",
+      "ref": "ff44a0bf06ef179eef41314aa421603860454219",
+      "bytes": 365,
+      "sha256": "fd376ad56b5d6d91387299e53c7267616b981913600a208ad9b2652faa550277"
+    },
+    "coarse": {
+      "path": "results/runs/47136847566/extension-1-H150-L2-actual-fixed-full-a30-45-60-90/output/points/H150_h020-a45-i00/point_result.json",
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "bytes": 10609,
+      "sha256": "e5a50ddd78bbc36d027f4b3d17b8db1f49a39a48b4bcf40c5d4ea7bdfa7a56f8"
+    },
+    "previous_index": {
+      "path": "results/runs/47651965168/extension-1-read-H020-45-original-source-rows-and-saved-full-amplitude-step80/output/actual_selected_fixed_amplitude_sources_and_responses.json",
+      "ref": "772dc84eebadaa2c51bf90edc491730e7e3d91b7",
+      "bytes": 14316,
+      "sha256": "c3f8daec8870f5bab2b14144aac69a6bb60f6a8698b67f86a75ee38528349b38"
+    },
+    "request": {
+      "path": "parameters/amplitude_H020_fixed45_full_endpoint_from_its_measured_80th_field_4f20805d.json",
+      "ref": "537e4f98df5ed37526d00bce1a2a1ba19112581b",
+      "bytes": 4216,
+      "sha256": "d1f9579d412b7f1c0fcf3da10a62b9d10208a783f10461de555b0676f5fd3c96"
+    }
+  },
+  "result_archive": {
+    "archive_id": 15991943312,
+    "archive_bytes": 215111335,
+    "archive_sha256": "d97eb1e3aedc7b67aa12c8eef0c228637712d41bec79045ebe79133e517b15d1",
+    "run_id": 47653014133,
+    "job_id": 146093115075,
+    "source_commit": "537e4f98df5ed37526d00bce1a2a1ba19112581b"
+  }
+}
