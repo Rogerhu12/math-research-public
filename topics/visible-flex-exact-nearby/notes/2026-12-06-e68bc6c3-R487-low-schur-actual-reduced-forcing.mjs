@@ -1,0 +1,7 @@
+import {pairedFieldPrimitives} from './2026-12-06-e68bc6c3-R487-low-schur-paired-balanced-fields.mjs';
+export function actualRadialForcing(){
+const {I,as,ONE,one,two,upper,cd,mul,div,add,sub,sq,ep}=pairedFieldPrimitives();function isq(n){if(!n)return 0n;let x=1n<<BigInt(Math.ceil(n.toString(2).length/2));for(;;){const y=(x+n/x)>>1n;if(y>=x)return x;x=y;}}const rt=a=>[isq(a[0]*ONE),isq(a[1]*ONE)+1n],hi=a=>upper(a[1]),lo=a=>Number(a[0])/2**128*(1-1e-14)-1e-16;
+const W=I('.63157593'),Wmax=I('7.000362'),B=I('.38823342'),D=I('14.992'),S=I('2.272'),G=I('37.721'),V=div(add(I('19.086'),div(mul(I('8.898'),I('.000000001885')),W)),mul(W,rt(W))),h=div(one,I(12000)),Dlo=div(B,mul(Wmax,rt(Wmax))),aa=sub(Dlo,add(mul(mul(two,S),h),mul(add(G,V),sq(h)))),cod=rt(add(sq(add(D,mul(h,S))),add(sq(add(S,mul(h,G))),sq(mul(h,V))))),F2=mul(I('2.966'),I('.000000002565')),raw1=mul(I('1.000009'),div(mul(I('2.966'),I('.000000001004317')),mul(W,rt(W)))),fz=mul(h,F2),rad=div(fz,aa),feedback=mul(cod,rad);
+const kwRaw=mul(mul(I('.00000000000004362'),I('42.218')),rt(I(12))),kwRad=div(mul(h,kwRaw),aa),kwRed=add(kwRaw,mul(cod,kwRad));return {frozenKWContribution:hi(kwRed),both:hi(add(add(raw1,feedback),kwRed)),source2:hi(F2),dualBare:hi(raw1),Dlo:lo(Dlo),ground:lo(aa),inverse:hi(div(one,aa)),crossY:hi(cod),Z:hi(fz),rad:hi(rad),H1:hi(mul(rt(add(one,mul(two,sq(h)))),rad)),feedback:hi(feedback),reduced:hi(add(raw1,feedback)),V:hi(V)};
+}
+if(process.argv[1]?.endsWith('R487-low-schur-actual-reduced-forcing.mjs'))console.log(JSON.stringify(actualRadialForcing(),null,2));
