@@ -37,7 +37,7 @@ try{
    if(active.direct)try{direct.observe(l,r,F);}catch(error){active.direct=false;report.parts.correlatedComplex=failure(error);write();}
   }});
  if(P.harmonic.time.at(-1)!==T)throw Error('Green trial end clock differs');
- report.configuration={greenAngleNodes:2048,greenKeptModes:1023,greenTimeOrder:4,actualFieldTimeOrder:6,signedAngleNodes:1024,physicalAnalyticWeight:.001};
+ report.configuration={greenAngleNodes:2048,greenKeptModes:1023,meanFluxCorrection:true,greenTimeOrder:4,actualFieldTimeOrder:6,signedAngleNodes:1024,physicalAnalyticWeight:.001};
  write();
  report.parts.fieldModels=visitFinalPhysicalTimeModels(P.makePhysicalRuntime(),P.metricData,{timeOrder:6,extraTimes:green.extraTimes,primitiveTolerance:'1e-18',withResidual:true,
   visit:(l,r,F)=>green.observe(l,r,F),onProgress:p=>{report.progress=p;write();console.log(JSON.stringify({stage:'continuous joint observer',...p,seconds:(Date.now()-start)/1000}));}});
