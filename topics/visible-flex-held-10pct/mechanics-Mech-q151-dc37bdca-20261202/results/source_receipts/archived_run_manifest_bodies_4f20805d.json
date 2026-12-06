@@ -8149,6 +8149,14 @@
       "producer_script": "read_a60_M11_saddle_after_restoring_the_original_affine_natural_matrix_4f20805d.py"
     },
     {
+      "path": "results/runs/47645286909/extension-1-H010-zero-angle-membrane-energy-at-eighth-actual-amplitude/run.json",
+      "bytes": 13000,
+      "sha256": "b879646bf33fd88d3b75d8de4205462455930c27dae07392a575c0c62448f6e3",
+      "git_blob": "5209ac3092b11d82d661febeba7f5eae1fd5322d",
+      "source_commit": "59fd1b568a472833d998fafdf6155a3b265e50df",
+      "producer_script": "amplitude_H010_fixed_zero_membrane_candidate_i8_at_its_saved_G5_cursor_4f20805d.py"
+    },
+    {
       "path": "results/runs/47645925731/extension-1-read-60-M9-thinner-affine-wall-and-measured-signed-flanks/run.json",
       "bytes": 2065,
       "sha256": "642c511dc661c86509d0268459e331551767ccea7c3f5740a5e219eaebd10a29",

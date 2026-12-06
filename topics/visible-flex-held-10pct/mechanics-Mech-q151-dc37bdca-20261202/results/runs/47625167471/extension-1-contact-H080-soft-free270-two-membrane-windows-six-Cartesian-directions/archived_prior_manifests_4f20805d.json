@@ -1,0 +1,8 @@
+{
+  "source_commit": "59fd1b568a472833d998fafdf6155a3b265e50df",
+  "retained_current_manifest": "results/runs/47625167471/extension-1-contact-H080-soft-free270-two-membrane-windows-six-Cartesian-directions/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 13000,
+  "tracked_directory_before_bytes": 199917622,
+  "registry_sha256": "9b74096163ab799fc5f957be878d488754213a67329226cf52c5a7f9233824e9"
+}
