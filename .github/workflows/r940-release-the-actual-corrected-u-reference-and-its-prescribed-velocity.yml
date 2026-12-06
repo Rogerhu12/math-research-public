@@ -1,0 +1,107 @@
+name: Release the true corrected reference together with the prescribed disk velocities
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-release-the-actual-corrected-u-reference-and-its-prescribed-velocity.yml'
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  feet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 28
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: corrected-u-site-definition-with-the-new-two-cap-rims
+          run-id: 47677098805
+          github-token: ${{ github.token }}
+          path: corrected
+      - uses: actions/download-artifact@v4
+        with:
+          name: full-eccentric-u-core-and-three-translation-times-3
+          run-id: 47673095463
+          github-token: ${{ github.token }}
+          path: original
+      - name: Evaluate the exact-site power field and recover actual mixed-cell tangents
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/af0179ba1b2cad7e4b28d0859ff0ff7c4027a97a" -o prox.cpp
+          test "$(git hash-object prox.cpp)" = 'af0179ba1b2cad7e4b28d0859ff0ff7c4027a97a'
+          test -e /usr/include/eigen3/Eigen/Dense || (sudo apt-get update -qq && sudo apt-get install -y -qq libeigen3-dev)
+          g++ -O2 -I/usr/include/eigen3 -std=c++17 prox.cpp -o project
+          python -m pip install --quiet numpy
+          python - <<'PY'
+          import numpy as np
+          from pathlib import Path
+          z=np.load(next(Path('corrected').rglob('new-u-weights-and-the-physical-rim-supports.npz')))
+          x=np.load(next(Path('original').rglob('actual-mixed-translation-disks-with-one-whole-u-shaped-center.npz')))['X']
+          np.column_stack((z['true_centers'],z['weights'])).astype('<f8').tofile('sites.bin')
+          x.astype('<f8').tofile('vertices.bin')
+          PY
+          mkdir -p output
+          ./project sites.bin vertices.bin output/true-corrected-feet.bin | tee output/recovery.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-corrected-mixed-cell-feet-normals-and-second-forms
+          path: output
+          retention-days: 45
+  change:
+    needs: feet
+    runs-on: ubuntu-latest
+    timeout-minutes: 32
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1]
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: true-corrected-mixed-cell-feet-normals-and-second-forms
+          path: feet
+      - uses: actions/download-artifact@v4
+        with:
+          name: full-eccentric-u-core-and-three-translation-times-3
+          run-id: 47673095463
+          github-token: ${{ github.token }}
+          path: old
+      - uses: actions/download-artifact@v4
+        with:
+          name: initial-u-reference-and-disk-generated-material-velocity-1
+          run-id: 47676410757
+          github-token: ${{ github.token }}
+          path: warm
+      - name: Read the transferred velocity or solve with the actual initial body released
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e" -o body.py
+          test "$(git hash-object body.py)" = 'c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/363aa0ff494ab1bba813443f47af3cb0ecc91cd8" -o transport.py
+          test "$(git hash-object transport.py)" = '363aa0ff494ab1bba813443f47af3cb0ecc91cd8'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/254652368fb458ebad43c2c86496ba06471827e2" -o fitwhole.py
+          test "$(git hash-object fitwhole.py)" = '254652368fb458ebad43c2c86496ba06471827e2'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/f480f51fca9c5e5061d406098d4528e2e459a9bb" -o vel.py
+          test "$(git hash-object vel.py)" = 'f480f51fca9c5e5061d406098d4528e2e459a9bb'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/2a0d6c83e09464a34ab5a5db4ce338a821909f4a" -o fit.py
+          test "$(git hash-object fit.py)" = '2a0d6c83e09464a34ab5a5db4ce338a821909f4a'
+          python -m pip install --quiet numpy scipy
+          python -u fit.py feet/true-corrected-feet.bin "$(find old -name actual-mixed-translation-disks-with-one-whole-u-shaped-center.npz -print -quit)" "$(find warm -name whole-original-material-speed-and-new-reference.npz -print -quit)" ${{ matrix.part }} output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: released-true-initial-u-and-prescribed-speed-${{ matrix.part }}
+          path: output
+          retention-days: 45
