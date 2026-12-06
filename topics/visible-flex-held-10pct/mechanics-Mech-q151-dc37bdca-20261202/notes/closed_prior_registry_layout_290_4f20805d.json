@@ -1,0 +1,441 @@
+{
+  "source_ref": "92200d6f8fbc5932c069ef7f4dfa67f096cfc5b7",
+  "old_total_bytes": 834609,
+  "new_total_bytes": 722721,
+  "net_saved_bytes": 111888,
+  "registries": [
+    {
+      "path": "results/source_receipts/archived_completed_progress_bodies_4f20805d.json",
+      "old_bytes": 98283,
+      "old_git": "2f9df452943c80bf0c9486f55eb7d41c32ac7e83",
+      "old_sha256": "743cf47e0277a8202d24084c6525bef9947f72463cb8b7f1c9dc2ab9cb74aa57",
+      "new_bytes": 97922,
+      "new_git": "836862c67c64ea644d19c52772c9a1f5db61527d",
+      "new_sha256": "bc143c570630d448f7e438a405c425046a387cec27c494fdc0318c4f6ac15c61",
+      "explicit_hash": false,
+      "loader_checks_digest": false
+    },
+    {
+      "path": "results/source_receipts/archived_completed_fold_block_indexes_4f20805d.json",
+      "old_bytes": 39247,
+      "old_git": "c2f011e0be0d5cb3f4741eef98cf624e9773a32a",
+      "old_sha256": "4c4842844f004b944719bcfc3529f2fc8a9c3a7653653001d7d6b3a9dea7157c",
+      "new_bytes": 34577,
+      "new_git": "ce9e6854a94352dd56b9b2e9d76065352d5afad1",
+      "new_sha256": "3ca7c9595572cdfcddb62d322fccc54c7557ce9e6a9c8b4208f01066fccf6637",
+      "explicit_hash": false,
+      "loader_checks_digest": false
+    },
+    {
+      "path": "results/source_receipts/archived_old_held_ritz_summaries_4f20805d.json",
+      "old_bytes": 18177,
+      "old_git": "3f100ad6bef7483c2b442f98663490978587ecae",
+      "old_sha256": "90c2c9a32283619c0e1f73eecad2e6ff046e66c0d2d9a555ac3cac2a9ab39b02",
+      "new_bytes": 15707,
+      "new_git": "360c059a8ceca8420302111cd6253173e721d3c8",
+      "new_sha256": "7c757b45552465aa3a638641dcb6c47fc23f4e98c3977821f01c6fd19147b11d",
+      "explicit_hash": false,
+      "loader_checks_digest": false
+    },
+    {
+      "path": "results/source_receipts/archived_prior_joint_half_iteration_histories_4f20805d.json",
+      "old_bytes": 31213,
+      "old_git": "c0d1ef415009cec162e9647bd32a00ac5a66584a",
+      "old_sha256": "07a06c44e1e739748e2e3272a0cbb258a3998937e2e0e0ba3ae8999c4775ff5a",
+      "new_bytes": 27046,
+      "new_git": "e066c2034e61486e65070b18061b6ddc61d3f83b",
+      "new_sha256": "3c42753d8566ca96925f106cf02979f98c4335aaa7c5355edb335694a45a349f",
+      "explicit_hash": false,
+      "loader_checks_digest": false
+    },
+    {
+      "path": "results/source_receipts/archived_prior_history_restorations_4f20805d.json",
+      "old_bytes": 6015,
+      "old_git": "87c409dd6706103a0abb2ba3d540408f277922fa",
+      "old_sha256": "f032835e640951e8255de642e4439002a9c288238722b2587f250c0871b78546",
+      "new_bytes": 5235,
+      "new_git": "1ee7455919260d319b1c3ef7e5a361088daf8c90",
+      "new_sha256": "a89514727cb23740037bcaf1dc914b340490d281e03357c86dde388ddb4b84ab",
+      "explicit_hash": false,
+      "loader_checks_digest": false
+    },
+    {
+      "path": "results/source_receipts/archived_prior_boundary_replay_receipts_4f20805d.json",
+      "old_bytes": 2650,
+      "old_git": "ddb5a0bf8d78cf01e3bd6ecb09ce26abec8e1e06",
+      "old_sha256": "9c11d701c758a45e75269c5e632dbb38528e4bab0d595f59d034441c81b74ac6",
+      "new_bytes": 2332,
+      "new_git": "0082ce649ed03ede1b2f8f1cafe9e5bae1107300",
+      "new_sha256": "6640a6039903b6de6ad53e1276924d141d879cc1b0b8858df0f54748a5522b67",
+      "explicit_hash": false,
+      "loader_checks_digest": false
+    },
+    {
+      "path": "results/source_receipts/archived_prior_cache_and_closed_point_diagnostics_4f20805d.json",
+      "old_bytes": 95611,
+      "old_git": "ae26ea36a7dadc128f8dc21dc1492f18d671341b",
+      "old_sha256": "2c14221d6b8bdcb367d7db79ded02dabb4cc8b3b4ea7946018357bf3f8b96988",
+      "new_bytes": 83603,
+      "new_git": "603360aa53635f55e3fc41e6abb4003b9fafe1e5",
+      "new_sha256": "c46c7dbc16438a8e6bb674ac4783417d19f6662cd80bf9c04142407ed53e0781",
+      "explicit_hash": false,
+      "loader_checks_digest": false
+    },
+    {
+      "path": "results/source_receipts/archived_completed_contact_details_with_retained_summaries_4f20805d.json",
+      "old_bytes": 18190,
+      "old_git": "30d5955e0bd7247311257fa2a858a6dbdf6913f2",
+      "old_sha256": "d7a77e1bd125dd7d85d49d0f4d8c497d7384f69f92786534f481e2230dfe6acf",
+      "new_bytes": 15644,
+      "new_git": "ab8f036d5d9636c248ef6bd8a403786583ae7c25",
+      "new_sha256": "23b7fc6d0b1bb3869f080709a693dac2420ba94be9987a57c8cdc5921502e2a0",
+      "explicit_hash": false,
+      "loader_checks_digest": false
+    },
+    {
+      "path": "results/source_receipts/archived_superseded_positive_contact_spectra_4f20805d.json",
+      "old_bytes": 51605,
+      "old_git": "4e9bcaa7ac6cb79c9c36b571b6b2b18ef349fcf8",
+      "old_sha256": "40c7f43bca9e0adcf388b760e3b93a30e7e123fd822d15f2ff4c827f0eb58fcb",
+      "new_bytes": 35230,
+      "new_git": "a7e2d04ab8101308c68b0ca61f5e162045adf8fc",
+      "new_sha256": "e2815c0fbc801b06cf76a982962179dafc0c215d2dcbf924e8f52f946818e2c8",
+      "explicit_hash": false,
+      "loader_checks_digest": false
+    },
+    {
+      "path": "results/source_receipts/archived_completed_L2_amplitude_path_summaries_4f20805d.json",
+      "old_bytes": 24057,
+      "old_git": "6cc5e714ad77d250c04a3fa5db63937b78ba169c",
+      "old_sha256": "b8975daf9fdde753de4a370079127281156470a747eaecf115de41c676c95b20",
+      "new_bytes": 17312,
+      "new_git": "5023762ecceb6eb676eeb1c3284b0478d297a7b6",
+      "new_sha256": "b48f368abdc7e0b5062c7edefd01678a9ce075ab7b67c520dcadaa8ffe04f61a",
+      "explicit_hash": false,
+      "loader_checks_digest": false
+    },
+    {
+      "path": "results/source_receipts/archived_retired_work_diagnostics_4f20805d.json",
+      "old_bytes": 64809,
+      "old_git": "3a7f2fb3da7cf6e0f7e20c68a67a067457c89e96",
+      "old_sha256": "3ff7cfc2b8961736756974adb4166e21a54039c6c20d77b60ba2622aa7821e38",
+      "new_bytes": 54517,
+      "new_git": "14fbf0f417f72a31dc892f61bfae66088a5d6bac",
+      "new_sha256": "cd6c926bf9d9713bcdd4772ea91957c6f251e2b24fe4091dcbce6be692135998",
+      "explicit_hash": false,
+      "loader_checks_digest": false
+    },
+    {
+      "path": "results/source_receipts/archived_retired_held_point_spectra_4f20805d.json",
+      "old_bytes": 96656,
+      "old_git": "1ef927c14ce9b8a27615d110878941a18eb465de",
+      "old_sha256": "f502b57e4d75f3791568fad1dbc8ee631611e2a495a3b2df052c923beecefbdc",
+      "new_bytes": 78530,
+      "new_git": "13d7ebd3ec133d837e1c8aff7196a3a08d72f2ad",
+      "new_sha256": "0cba8c1cd5f9dfbe718c45928d5ea612e05f3eaebf9372fb566f1ea6a7c96f20",
+      "explicit_hash": false,
+      "loader_checks_digest": false
+    },
+    {
+      "path": "results/source_receipts/archived_superseded_partial_sweep_plots_4f20805d.json",
+      "old_bytes": 37617,
+      "old_git": "db05489b2a2ee872040dec543e12bc7c0438d58c",
+      "old_sha256": "7bc562bc2b97f1c6437571a1a96c65b8077dd960a6e2b9d429439b8e83bbb078",
+      "new_bytes": 34398,
+      "new_git": "dd7999a4238b611c023965e5dcb9735290269db2",
+      "new_sha256": "a54a13564a694bb55918d14879159bd1663cd12ee69c9e5f24463c585f0640c8",
+      "explicit_hash": false,
+      "loader_checks_digest": false
+    },
+    {
+      "path": "results/source_receipts/archived_positive_amplitude_plots_and_first_33_controls_after_complete_curves_4f20805d.json",
+      "old_bytes": 10828,
+      "old_git": "a56e6317e6307af535ddce673e2ebe8f1790cd31",
+      "old_sha256": "709a04c6d08923c74a24ecb579c613d769a6925cd516a37388a2ee84fc1a53e5",
+      "new_bytes": 9524,
+      "new_git": "6f86e331dba1f49f5d54ba04035b7233b1057114",
+      "new_sha256": "18189449421a99c1714397e00bdfd80214eb667ef6b6e92089dd0773c323b632",
+      "explicit_hash": false,
+      "loader_checks_digest": false
+    },
+    {
+      "path": "results/source_receipts/archived_provisional_H060_K17_render_figures_4f20805d.json",
+      "old_bytes": 5453,
+      "old_git": "8990c63de6b401cf88801c06ae142c30a19540bd",
+      "old_sha256": "a6d83dd5048bb68b42587d020effeb55a99077d44b3b493886c7fa50f510deb7",
+      "new_bytes": 4947,
+      "new_git": "d7a0e1232236a125a921da28a63b4f83054244fd",
+      "new_sha256": "2ca7e6ed98f7aa88c280fc40bb72799ce6501072b71917011233dd4f6b5cfd78",
+      "explicit_hash": false,
+      "loader_checks_digest": false
+    },
+    {
+      "path": "results/source_receipts/archived_free_orientation_prefix_plots_after_complete_returns_4f20805d.json",
+      "old_bytes": 23320,
+      "old_git": "7dfdf4289cd7792dd9111c4c1eb54bf88d2e5b1f",
+      "old_sha256": "5ccd0a561b2ded00b734cd7dabbd581966a60decb706db7355ec520b935d35f5",
+      "new_bytes": 21333,
+      "new_git": "91a872f98d1b7b71e4c2b368bfdde7d1a2020db5",
+      "new_sha256": "132c05197a3957afcd168adee79d265de1878dafe9cdb83b5732ee0324661873",
+      "explicit_hash": false,
+      "loader_checks_digest": false
+    },
+    {
+      "path": "results/source_receipts/archived_completed_grip_replays_and_phase_plot_records_4f20805d.json",
+      "old_bytes": 56162,
+      "old_git": "74a351a4431b05328f4b9efa5dcb2f0eea4bee0e",
+      "old_sha256": "0d7f9bac676633e663c2a7d9394b9ca7b0625a23dd2ef405b4bf1e1d977fb1e5",
+      "new_bytes": 46862,
+      "new_git": "7564a8fa556a7e64f183b8ccfa13db5860ff6a43",
+      "new_sha256": "435e0d9d18cec00b726e439bd8091dc9682331b1cb400766e46ecea3d49816c2",
+      "explicit_hash": false,
+      "loader_checks_digest": false
+    },
+    {
+      "path": "results/source_receipts/archived_prior_phase_summaries_4f20805d.json",
+      "old_bytes": 24890,
+      "old_git": "eb23cff42bbb25f99a9587de350fae0e9fd118f0",
+      "old_sha256": "7582df4f80e9ad196da387a44d0e15d18e302cf3dee7afd4a67401f104a8235f",
+      "new_bytes": 22294,
+      "new_git": "b7c6fb0a1b2d6fb8694b88a8dc8fe45a78225b5c",
+      "new_sha256": "8572ce2773be2aa043c431477f198500d8902116766e9b6e5869f9276e38f8a4",
+      "explicit_hash": false,
+      "loader_checks_digest": false
+    },
+    {
+      "path": "results/source_receipts/archived_completed_source_timing_and_cache_reports_4f20805d.json",
+      "old_bytes": 37279,
+      "old_git": "ea14b8b495fd27116d11b4ff9ad5c358851d29ae",
+      "old_sha256": "c8eb84efa6446b452f2822990bde211387a7deafea2f66a382b106d7fb81b144",
+      "new_bytes": 31892,
+      "new_git": "5ef0bc51790dcb7e8305c7dd9928d9bb65da33c9",
+      "new_sha256": "3a6a8cbf619414ce59d816a5f69b7cedb971b2e159193ecfbeaaaff46eb9a19d",
+      "explicit_hash": true,
+      "loader_checks_digest": true
+    },
+    {
+      "path": "results/source_receipts/archived_original_K17_fixed_amplitude_and_angle_paths_4f20805d.json",
+      "old_bytes": 16757,
+      "old_git": "f7bef630ce4b3115f3f9f49dece5d8229572f018",
+      "old_sha256": "97572ef537a657328c31e883d8622b9019b4f7ebd334b19dd8897e329de2c82e",
+      "new_bytes": 13330,
+      "new_git": "8dbe3e568079eae1ee59ba5c0913af88592bf310",
+      "new_sha256": "92d27b878963b93ab0bde161627f0e8c60cef3929c71e0f1a7e42ce292166d76",
+      "explicit_hash": true,
+      "loader_checks_digest": true
+    },
+    {
+      "path": "results/source_receipts/archived_early_family_probes_and_feasible_paths_4f20805d.json",
+      "old_bytes": 10335,
+      "old_git": "7eb91b76ca938f1b3794f8e0487bacc8db33484f",
+      "old_sha256": "560c48d8c92b45ba3a9460fab54fa67b368ac2c7f8d9ed8cc69bbc918dbc5ddd",
+      "new_bytes": 8661,
+      "new_git": "ae96f351ecefa35fb5f15551323b15333a163f0b",
+      "new_sha256": "e4d03263c32a7783745fa4aca4b0b2188077c854c6de75dcfed4beb567d106fb",
+      "explicit_hash": true,
+      "loader_checks_digest": true
+    },
+    {
+      "path": "results/source_receipts/archived_accepted_phase_search_diagnostics_4f20805d.json",
+      "old_bytes": 65455,
+      "old_git": "3e9c8ed1110ae78678cba4a7889af8690e391db6",
+      "old_sha256": "66e2df22f08177281c909c7a83205c2451a71fb80be2c808bf7de18f1e109be1",
+      "new_bytes": 61825,
+      "new_git": "42987aba357654efe5e8609f3dab67062a55c65a",
+      "new_sha256": "c03fc61530781839e65cc8b40ad86bd658e5ba389491e4a2a5e9f614077ba40d",
+      "explicit_hash": false,
+      "loader_checks_digest": false
+    }
+  ],
+  "loader": {
+    "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+    "bytes": 73073,
+    "old_git": "052fbb730e2437c0edca2712399a52bae6235965",
+    "old_sha256": "2a27f05de511758909b54206fc19e0c05ae285abeada0f72eb40b43e32eff4bc",
+    "new_git": "c603e7401f8c08ea4f7cd93b16c871887eaa09a0",
+    "new_sha256": "662c2a00a476e9949de4812370183a0cceb7fc0472b6ee2ffc3695f0c611ff9a"
+  },
+  "consumer_search": [
+    {
+      "registry": "results/source_receipts/archived_completed_progress_bodies_4f20805d.json",
+      "name_hits": [
+        "scripts/restore_archived_run_manifests_4f20805d.py"
+      ],
+      "full_digest_hits": []
+    },
+    {
+      "registry": "results/source_receipts/archived_completed_fold_block_indexes_4f20805d.json",
+      "name_hits": [
+        "scripts/restore_archived_run_manifests_4f20805d.py"
+      ],
+      "full_digest_hits": []
+    },
+    {
+      "registry": "results/source_receipts/archived_old_held_ritz_summaries_4f20805d.json",
+      "name_hits": [
+        "scripts/restore_archived_run_manifests_4f20805d.py"
+      ],
+      "full_digest_hits": []
+    },
+    {
+      "registry": "results/source_receipts/archived_prior_joint_half_iteration_histories_4f20805d.json",
+      "name_hits": [
+        "notes/reproduction_batch226_4f20805d.md",
+        "scripts/restore_archived_run_manifests_4f20805d.py"
+      ],
+      "full_digest_hits": []
+    },
+    {
+      "registry": "results/source_receipts/archived_prior_history_restorations_4f20805d.json",
+      "name_hits": [
+        "scripts/restore_archived_run_manifests_4f20805d.py"
+      ],
+      "full_digest_hits": []
+    },
+    {
+      "registry": "results/source_receipts/archived_prior_boundary_replay_receipts_4f20805d.json",
+      "name_hits": [
+        "scripts/restore_archived_run_manifests_4f20805d.py"
+      ],
+      "full_digest_hits": []
+    },
+    {
+      "registry": "results/source_receipts/archived_prior_cache_and_closed_point_diagnostics_4f20805d.json",
+      "name_hits": [
+        "notes/reproduction_batch_197_4f20805d.md",
+        "scripts/restore_archived_run_manifests_4f20805d.py"
+      ],
+      "full_digest_hits": []
+    },
+    {
+      "registry": "results/source_receipts/archived_completed_contact_details_with_retained_summaries_4f20805d.json",
+      "name_hits": [
+        "notes/reproduction_batch_204_4f20805d.md",
+        "scripts/restore_archived_run_manifests_4f20805d.py"
+      ],
+      "full_digest_hits": []
+    },
+    {
+      "registry": "results/source_receipts/archived_superseded_positive_contact_spectra_4f20805d.json",
+      "name_hits": [
+        "notes/REPRODUCE_through_227_4f20805d.md",
+        "scripts/restore_archived_run_manifests_4f20805d.py"
+      ],
+      "full_digest_hits": []
+    },
+    {
+      "registry": "results/source_receipts/archived_completed_L2_amplitude_path_summaries_4f20805d.json",
+      "name_hits": [
+        "notes/REPRODUCE_through_227_4f20805d.md",
+        "scripts/restore_archived_run_manifests_4f20805d.py"
+      ],
+      "full_digest_hits": []
+    },
+    {
+      "registry": "results/source_receipts/archived_retired_work_diagnostics_4f20805d.json",
+      "name_hits": [
+        "notes/REPRODUCE_through_227_4f20805d.md",
+        "scripts/restore_archived_run_manifests_4f20805d.py"
+      ],
+      "full_digest_hits": []
+    },
+    {
+      "registry": "results/source_receipts/archived_retired_held_point_spectra_4f20805d.json",
+      "name_hits": [
+        "scripts/restore_archived_run_manifests_4f20805d.py"
+      ],
+      "full_digest_hits": []
+    },
+    {
+      "registry": "results/source_receipts/archived_superseded_partial_sweep_plots_4f20805d.json",
+      "name_hits": [
+        "notes/reproduction_batch213a_capacity_4f20805d.md",
+        "scripts/restore_archived_run_manifests_4f20805d.py"
+      ],
+      "full_digest_hits": []
+    },
+    {
+      "registry": "results/source_receipts/archived_positive_amplitude_plots_and_first_33_controls_after_complete_curves_4f20805d.json",
+      "name_hits": [
+        "notes/reproduction_batch220_4f20805d.md",
+        "scripts/restore_archived_run_manifests_4f20805d.py"
+      ],
+      "full_digest_hits": []
+    },
+    {
+      "registry": "results/source_receipts/archived_provisional_H060_K17_render_figures_4f20805d.json",
+      "name_hits": [
+        "notes/reproduction_batch225_4f20805d.md",
+        "scripts/restore_archived_run_manifests_4f20805d.py"
+      ],
+      "full_digest_hits": []
+    },
+    {
+      "registry": "results/source_receipts/archived_free_orientation_prefix_plots_after_complete_returns_4f20805d.json",
+      "name_hits": [
+        "scripts/restore_archived_run_manifests_4f20805d.py",
+        "notes/reproduction_batch217_4f20805d.md"
+      ],
+      "full_digest_hits": []
+    },
+    {
+      "registry": "results/source_receipts/archived_completed_grip_replays_and_phase_plot_records_4f20805d.json",
+      "name_hits": [
+        "notes/reproduction_batch212a_capacity_4f20805d.md",
+        "scripts/restore_archived_run_manifests_4f20805d.py"
+      ],
+      "full_digest_hits": []
+    },
+    {
+      "registry": "results/source_receipts/archived_prior_phase_summaries_4f20805d.json",
+      "name_hits": [
+        "scripts/archive_prior_phase_summaries_4f20805d.py",
+        "scripts/restore_archived_run_manifests_4f20805d.py",
+        "results/runs/47494052375/extension-1-contact-H040-fixed-sync-return105-632-penalty256-registered-38-weights/archived_prior_manifests_4f20805d.json",
+        "results/runs/47544353611/extension-1-contact-H060-fixed-free-actual55-current-contact-and-prior-shell-first-return/archived_prior_manifests_4f20805d.json"
+      ],
+      "full_digest_hits": [
+        "results/runs/47544353611/extension-1-contact-H060-fixed-free-actual55-current-contact-and-prior-shell-first-return/archived_prior_manifests_4f20805d.json"
+      ]
+    },
+    {
+      "registry": "results/source_receipts/archived_completed_source_timing_and_cache_reports_4f20805d.json",
+      "name_hits": [
+        "scripts/restore_archived_run_manifests_4f20805d.py"
+      ],
+      "full_digest_hits": [
+        "scripts/restore_archived_run_manifests_4f20805d.py"
+      ]
+    },
+    {
+      "registry": "results/source_receipts/archived_original_K17_fixed_amplitude_and_angle_paths_4f20805d.json",
+      "name_hits": [
+        "scripts/restore_archived_run_manifests_4f20805d.py"
+      ],
+      "full_digest_hits": [
+        "scripts/restore_archived_run_manifests_4f20805d.py"
+      ]
+    },
+    {
+      "registry": "results/source_receipts/archived_early_family_probes_and_feasible_paths_4f20805d.json",
+      "name_hits": [
+        "scripts/restore_archived_run_manifests_4f20805d.py"
+      ],
+      "full_digest_hits": [
+        "scripts/restore_archived_run_manifests_4f20805d.py"
+      ]
+    },
+    {
+      "registry": "results/source_receipts/archived_accepted_phase_search_diagnostics_4f20805d.json",
+      "name_hits": [
+        "scripts/restore_archived_run_manifests_4f20805d.py"
+      ],
+      "full_digest_hits": []
+    }
+  ],
+  "additional_executable": {
+    "path": "scripts/archive_prior_phase_summaries_4f20805d.py",
+    "sha256": "0dcd2a403958aef8cea7ef5433e17d4735f3e97b492304674ffd14678d6ff7c2",
+    "reads": "json.loads(old), checks schema and owner, verifies per-record original Git/hash/bytes. No fixed digest for the whole catalog. Writes on additional actual retirements only."
+  }
+}
