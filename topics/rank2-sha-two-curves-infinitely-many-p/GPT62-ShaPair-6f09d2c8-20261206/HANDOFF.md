@@ -19,3 +19,5 @@
 ## 文献增量
 
 本轮检索 arXiv:2609.08431（Banwait，摘要层，逐素判据/有限验证不提供本题无限原非零）、arXiv:2611.38422（Chang–Xiao，2026-11-28，摘要；另一曲线有限 p<30000，未证全 Sha）、github.com/openai/math 低余秩及 twist 结果范围（非此固定 rank2 无限 p）。链接 https://arxiv.org/abs/2609.08431 、https://arxiv.org/abs/2611.38422 、https://github.com/openai/math 。Hexagon、Zenodo、作者 GitHub、既有刊本沿用前会范围，未声称本轮全原文重核。有限 MZV 与 RH/GRH Lean 未作为新黑盒。R1–R3 用已登记 R47/R41、有限域、椭圆曲线除子/Weil pairing 与形式群，逐步给证。全局量词：固定 p 辅助存在不推出无限 p 成功，真值全权保留但无横向结论。
+
+R3 实际 main 提交 3072144672162100a28b5f0302b30fff3c04b962；三条证明均在各提交逐字回读，R3 四份交接文件亦一致。#84 已补回执 comment 7454389076（https://github.com/Rogerhu12/math-research-public/issues/84#issuecomment-7454389076）。R3 首次 API GraphQL transient error 后重新读 head 普通提交成功；未 force、未记 actual pull。两目标均未完成，接续继续。
