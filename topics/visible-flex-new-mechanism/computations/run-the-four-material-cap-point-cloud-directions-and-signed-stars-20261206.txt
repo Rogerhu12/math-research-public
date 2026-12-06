@@ -1,0 +1,1 @@
+Restore the four complete realized upper meshes. Price their true signed edge-dihedral angles and both orders of opposite balls. For the most obstructed source vertex, test every possible smooth normal with an exact directional box cover.
