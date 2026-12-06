@@ -1,0 +1,52 @@
+# A one-sided cut changes the intrinsic high-cap metric while keeping the stronger stadium tube
+
+Use the complete $d=.18$ [stadium collar and controlled return](R940-weighted-angular-derivatives-continue-the-whole-stadium-cauchy-belt-until-an-explicit-amplitude-bound.md) with $W=.30$, last return height $1.34$, ball radius $R=.996$, transverse cylinder radius $B=3.72$ and original smoothing width $\epsilon=10^{-5}$. The upper cap below breaks the half-turn symmetry on the **intrinsic** initial metric. Its lower cap is prescribed by central inversion. The resulting complete geometric family has reach at least $.955$, $9.4634552<D_0<9.4634604$, and at phase $.95$ both $\delta_{\rm mat}>2.91498$ and $\delta_E>1.20889$. These statements are for one and the same material sphere and geometric family. The exact common metric currently extends through the central negative-curvature belt. The initial metric of the two new closing disks is a specific target for the whole-surface isometry problem.
+
+## Actual surface and preserved open seam
+
+Let $D_\tau=\Omega_\tau\ominus RB^2$ be the planar core of the convex waist. With the same even regularization $\chi_\eta$ of absolute value as the original construction, define
+$$
+ M_\eta(a,b)=\frac{a+b+\chi_\eta(a-b)}2,\qquad
+ F=M_\epsilon\!\left(\operatorname{gauge}_{D_\tau}(x,z)^2,\frac{x^2+y^2}{B^2}\right).
+$$
+The actual new upper core uses the level $G=1$ of
+$$
+ G=M_{.002}(F,\ell),\qquad \ell=(.4x+y+.2z)/3.77 .
+$$
+Take the positive-$y$ upper cap of $\partial(\{G\le1\}+RB^3)$ and retain the original return down to the waist. Form the lower half by central inversion with the material registration $s\mapsto s+L/2$. The origin remains interior. The convex defining functions and the nonnegative increasing partial derivatives of $M_\eta$ give a convex sublevel. Its boundary is smooth to at least order three: where the squared gauge could be nonsmooth at the horizontal origin, the pure transverse cylinder or the linear function determines the level; they have smooth transitions. At an active boundary point the gradient is nonzero by convexity and the strictly smaller value at the origin. The radius-$R$ parallel of this regular convex core has principal curvatures of absolute value at most $1/R$.
+
+At every phase $D_\tau$ lies inside the horizontal ball of radius $3.430$. Indeed its support function is the prescribed convex mixture of those of $D_0$ and its quarter-turn, since subtracting $R$ from the support commutes with this mixture. The original core has $|x|<3.411$ and $|z|<.343$. Thus at $|y|\le1.34$ the new linear argument is below $(1.34+\sqrt{.2}\,3.430)/3.77<.765$. The original transverse constraint strictly retains the cylindrical opening there. On the outer surface there is consequently an **open** seam where the exact field is $\Gamma_\tau(s)+y e_y$. Both cap jets and all jets available from the controlled return agree there. This is a new physical cap; the sole numerical reuse below is the already certified central annulus and its return.
+
+The ball of radius $.34$ about the origin lies strictly inside every new core, by $b_*-R>.3424$ for the planar gauge, and the bounds on the other two arguments. The outward support on the upper parallel is therefore at least $R+.34=1.336$. The true lower and upper returns have support $>.997$, and all their principal curvatures have absolute value at most $1.046828544742768223$. The negative collar is included in those estimates. Reflection gives the same bounds for the new lower half. Since $.955(1.046828544742768223)<1$, every normal offset with $|t|<.955$ is regular and has positive radial support. Radial projection is a covering of the sphere and a diffeomorphism on every layer; their radial speeds $1/(N\cdot\omega)>0$ make them strictly nested. This proves embedding and reach on the whole closed family, including between the two distinct closing pieces.
+
+The old initial diameter upper bound remains valid because the new cap is contained in the old convex parallel body, with the same complete radial enclosing bound for the unmodified return. To get sharp opposite lower bounds at either phase, take the actual upper core point
+$$
+ P_\tau=\sqrt{q}\,(0,B,-(b_\tau-R)),\qquad
+ q=1-35\epsilon/256,\qquad b_\tau=(1-\tau)b_*+\tau A .
+$$
+Here $A=1+22(64!!/65!!)>4.40687063$ and $b_*=1+22/65$. Both old quadratic arguments equal $q$ and $F(P_\tau)=1$. The new linear argument is strictly below $1-.002$ at phases $0$ and $.95$. The entire radius-$R$ ball centered at $P_\tau$ lies in the retained upper solid: it is inside the upper convex parallel body and lies above $y=2.7$, above the replaced return. Its opposite ball is in the centrally inverted lower solid. The original [tight diameter comparisons](R940-the-stronger-stadium-reference-has-an-entire-initial-diameter-between-9.4634552-and-9.4634604.md) thus give the same strict initial interval. At $.95$ the two opposite balls give $D_{.95}>11.88125$ and hence the stated full-$O(3)$ Hausdorff lower bound. All four original material labels survive, with the same full-rigid-motion quotient.
+
+The weak waist marks still have intrinsic initial distance exactly $L/2$. The whole rotated inner planar core $\operatorname{Rot}_z D_0$ lies on the retained side of the new cut, since $\sqrt{1+.4^2}(3.411)+.2(.343)<3.744<3.77(1-.002)$. Adding $RB^3$ gives the original solid of revolution inside the convex piece. The [radial retraction proof](R940-weighted-angular-derivatives-continue-the-whole-stadium-cauchy-belt-until-an-explicit-amplitude-bound.md) for the return applies without change. No terminal cap position is assumed in that intrinsic-distance result.
+
+## An intrinsic obstruction to the upper half-turn
+
+At phase zero choose an upper-cylinder station with $x$-coordinate of its inner foot exactly $1.4$. Its half-turn counterpart has inner-foot $x=-1.4$ and opposite $z$. On the common open cylindrical side the two vertical material lines are unit-speed geodesics. For either line the old cap first leaves the pure vertical cylindrical core at height $\sqrt{B^2(1-\epsilon)-1.4^2}>3.44$. The new cut first touches that pure cylindrical side at
+$$
+ y_*(s)=3.77(1-.002)-.4 x_{\rm foot}-.2 z_{\rm foot}.
+$$
+The positive-side height is less than $3.272$ and the negative-side height is greater than $4.25$, since $|z_{\rm foot}|<.343$. Up to first contact the physical parallel surface has the same height as the core and remains the true vertical cylinder. Immediately after the first contact the positive-side geodesic enters a region of strictly positive intrinsic curvature. In the open smoothing zone the Hessian of $G$ is a positive multiple of the squared-gauge Hessian plus a positive multiple of $d(F-\ell)\otimes d(F-\ell)$. The squared gauge of the smooth strictly convex planar core with positive curvature has positive definite horizontal Hessian. Its only three-dimensional kernel is the vertical line, on which $d(F-\ell)$ is nonzero. The actual outer parallel retains positive Gaussian curvature there. The geodesic crosses the transition because the vertical first-contact direction is transverse; the opposite geodesic remains in $K=0$ at that same intrinsic distance.
+
+An intrinsic isometry agreeing with the registered half-turn on the collar would map these initial geodesics to each other, preserving both their arclength and their Gaussian curvature. The measured open flat interval on one and positive curvature on the other exclude such an extension. The property is extrinsically substantial as well: the old core point $(-1.4,3.43,0)$ remains, while at $(+1.4,\cdot,0)$ the admissible core height is at most $3.21$.
+
+## Material fields for the boundary-value problem
+
+The [arbitrary-point evaluator](../scripts/r940_evaluate_the_complete_asymmetric_plane_cut_stadium_caps_with_physical_six_jets_and_two_regular_material_charts.py) evaluates the whole cap without re-solving Gauss–Codazzi. The first chart uses $(\alpha,s)$, with true waist arclength $s$ of period $L$. If $f(s)$ is the horizontal inner foot, the ray is $(\cos\alpha\, f_x,B\sin\alpha,\cos\alpha\, f_z)$. A scalar level solve gives its core point, and adding $R$ times its unit gradient gives the real surface. The source differentiates the defining functions through second order, including the actual change of both smoothing weights. The six-jet order is $X,X_\alpha,X_s,X_{\alpha\alpha},X_{\alpha s},X_{ss}$. The second chart uses the physical $(x,z)$ in a small neighborhood of the upper pole, where the exact surface is $(x,\sqrt{(B+R)^2-x^2},z)$. Both charts have a genuine overlap; the transition is simply the pair of horizontal components of the first chart. The lower chart is the negative of the upper with a half-period material shift and reversal of the outward radial parameter from the waist. Positions, outward normals, both fundamental forms and the defining weights are provided.
+
+At $\alpha_0=\arctan(1.34/B)$, the matching jets in this chart are
+$$
+ \Gamma+1.34e_y,\quad B\sec^2\alpha_0 e_y,\quad T,\quad
+ 2B\sec^2\alpha_0\tan\alpha_0 e_y,\quad 0,\quad-\kappa N_{\rm out}.
+$$
+For the fixed initial metric use the two phase-zero charts. The other phases are physical spatial cap fields in their indicated native charts. A common smooth material parametrization of the complete geometric motion is obtained by retaining the native cap motion away from the pole and turning off its tangential phase velocity inside a smaller concentric Cartesian pole patch. There the actual cylinder is phase-independent, so this smooth cutoff alters no normal velocity. Integrating the resulting smooth time-dependent field on the compact cap gives the same physical caps and fixes the shared initial Cartesian chart near the pole. The seam and waist labels, far from this cutoff, retain their registered velocities. A common phase parametrization in itself does not imply equality of the cap metrics.
+
+For a future fixed-metric solution the remaining equation is explicit. Fit a single upper-disk map to $G_{\rm upper,0}$, retaining the whole transported lower edge and the regular pole chart. The centrally inverted copy then closes the lower disk without an independent boundary solve. This cap removes the half-turn symmetry restriction on the linearized boundary operator. It does not supply its inverse, large-amplitude continuation bounds, or equality of the actual exterior metrics at later phases.
