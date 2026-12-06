@@ -1,0 +1,33 @@
+{
+  "northernRatio": {
+    "finiteH1OverQ": [
+      0.9580501287933851,
+      1.201728332991863
+    ],
+    "DxLogFiniteH1OverQ": [
+      -0.11573154834663552,
+      0.1780656004258245
+    ],
+    "DxxLogFiniteH1OverQ": [
+      -1.5119388205963487,
+      2.0307040180218445
+    ],
+    "Q": [
+      0.7407314832069037,
+      1.1258439058508207
+    ]
+  },
+  "middleSection": {
+    "time": 5.44979216741113,
+    "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+    "absC": 2.3949e-8,
+    "closedAngularCells": 2048,
+    "Q": [
+      0.501362831542662,
+      2.7466600141267072
+    ]
+  },
+  "smallInputBlob": "07b92ab831c1de58b331421d6ef62026980dda0e",
+  "wideInputBlob": "d0db2a1c37be000451ba94a42602060570dc381b",
+  "regeneration": "Use the R515 scalar metadata and jets. Write the smallInputBlob phase.physicalOutputLabel to an ephemeral JSON vector. Pass the scalar directory, notes directory, vector and 8192 to north-clock-density-correlation.py. Pass the same scalar directory, density-gradient-metric.mjs output and negative-band-density-jets.py path to return-base-physical-density.py. The directed coefficient differences in genuine-locked-label-prices.mjs transfer from that frozen finite polynomial to the complete wide input."
+}

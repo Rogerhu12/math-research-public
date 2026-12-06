@@ -1,0 +1,228 @@
+{
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "clock": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+  "sourceRun": "47700644878",
+  "lock": 8.959389193636075e-11,
+  "kernel": {
+    "completeScan": true,
+    "initialRadius": "0.0027122045822490183",
+    "initialDirectComplex": "2.3050175737857594e-10",
+    "initialCenteredComplex": "1.1137547511409502e-10",
+    "initialCenteredReal": "1.099638672202084e-10",
+    "realLockRequired": true,
+    "admissible": true,
+    "best": {
+      "admittedLabelStrip": 0.00250257117209691,
+      "sumOfAllStripLosses": 0.00013784128814812405,
+      "firstStep": {
+        "sigma": 0.0000673839647763731,
+        "zeroMeanDerivative": 0.02289205087733157
+      },
+      "outputDerivativeLower": 0.9999728693501413,
+      "inputDerivativeLower": 0.9999728693490769,
+      "output": {
+        "complexDistanceFromOne": 0.028687266716750974,
+        "realFirstDerivativeUpper": 1.0000271306827588,
+        "realSecondDerivative": 0.054034176189999554,
+        "realThirdDerivative": 79.78922079424454
+      },
+      "input": {
+        "complexDistanceFromOne": 0.02868734476143958,
+        "realFirstDerivativeUpper": 1.0000271306838233,
+        "realSecondDerivative": 0.054034181213907094,
+        "realThirdDerivative": 79.78923572986734
+      },
+      "maximumInputStepDerivativeLoss": 0.022892126071949497
+    }
+  },
+  "raw": {
+    "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+    "clock": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+    "cost": "outward Q160, entire real torus, normalized x=3theta",
+    "finitePhysicalOutputSlope": [
+      0.8896977859828583,
+      1.0880301658104998
+    ],
+    "finiteOutputDerivatives": [
+      1.0880301658104998,
+      0.150884315289465,
+      0.22021509515274595
+    ],
+    "northMaterial": {
+      "minFirst": 0.8896736479037467,
+      "upper": [
+        1.0880596848117603,
+        0.21485458763973053,
+        103.01699300645473
+      ],
+      "coordinate": "x_N",
+      "physicalUpper": [
+        1.0880596848117603,
+        0.6445637629191917,
+        927.1529370580924
+      ],
+      "physicalMinFirst": 0.8896736479037467,
+      "inverseMinFirst": 0.9190672294535065,
+      "inverseUpper": [
+        1.1240076654582327,
+        0.3051071958011494,
+        164.68031707334117
+      ],
+      "inversePhysicalUpper": [
+        1.1240076654582327,
+        0.9153215874034482,
+        1482.1228536600706
+      ]
+    },
+    "southMaterial": {
+      "minFirst": 0.38303515780941977,
+      "upper": [
+        3.3068012125971724,
+        17.592805709964768,
+        4408.011643422082
+      ],
+      "coordinate": "x_S",
+      "physicalUpper": [
+        3.3068012125971724,
+        52.7784171298943,
+        39672.10479079874
+      ],
+      "physicalMinFirst": 0.38303515780941977,
+      "inverseMinFirst": 0.30240705010949137,
+      "inverseUpper": [
+        2.6107264035996214,
+        313.05395206456205,
+        317395.829155636
+      ],
+      "inversePhysicalUpper": [
+        2.6107264035996214,
+        939.1618561936862,
+        2856562.462400724
+      ]
+    },
+    "northCurvature": {
+      "minFirst": 0.7339096691743268,
+      "upper": [
+        1.349055997300764,
+        0.6934269520532635,
+        197.31461781218317
+      ],
+      "coordinate": "phi_N",
+      "physicalUpper": [
+        1.349055997300764,
+        2.0802808561597907,
+        1775.8315603096485
+      ],
+      "physicalMinFirst": 0.7339096691743268,
+      "inverseMinFirst": 0.7412590744941894,
+      "inverseUpper": [
+        1.3625655063586146,
+        1.754174886661904,
+        686.9001363364122
+      ],
+      "inversePhysicalUpper": [
+        1.3625655063586146,
+        5.262524659985712,
+        6182.10122702771
+      ]
+    },
+    "southCurvature": {
+      "minFirst": 0.5468777141281053,
+      "upper": [
+        1.5007085503956143,
+        2.9282093115955234,
+        405.0089541006364
+      ],
+      "coordinate": "phi_S",
+      "physicalUpper": [
+        1.5007085503956143,
+        8.78462793478657,
+        3645.0805869057276
+      ],
+      "physicalMinFirst": 0.5468777141281053,
+      "inverseMinFirst": 0.6663519040631718,
+      "inverseUpper": [
+        1.82856235345833,
+        17.90323202244942,
+        5053.837002010591
+      ],
+      "inversePhysicalUpper": [
+        1.82856235345833,
+        53.709696067348254,
+        45484.53301809532
+      ]
+    }
+  },
+  "shiftedCorrelation": {
+    "finiteH1OverQ": [
+      0.9580501287854762,
+      1.201728332999772
+    ],
+    "DxLogFiniteH1OverQ": [
+      -0.11573154878170615,
+      0.17806560086089515
+    ],
+    "DxxLogFiniteH1OverQ": [
+      -1.5119388503989906,
+      2.0307040478244867
+    ],
+    "northernDifferenceJets": [
+      5.865373243602859e-12,
+      3.858286692821218e-10,
+      2.6347810728682276e-8
+    ]
+  },
+  "angles": {
+    "normalization": "x=3theta, full period 2pi; Phi is the normalized true curvature parameter",
+    "northCurvature": {
+      "first": [
+        0.8809293952538495,
+        1.1050521576248906
+      ],
+      "second": 0.32452518437888567,
+      "third": 164.11542273962866,
+      "inverseFirst": [
+        0.9049346613189,
+        1.1351647537108682
+      ],
+      "inverseSecond": 0.4747064136828899,
+      "inverseThird": 273.10713864405375
+    },
+    "southCurvature": {
+      "first": [
+        0.656430449440292,
+        1.2292753042860336
+      ],
+      "second": 2.0972838114084125,
+      "third": 333.93423690340643,
+      "inverseFirst": [
+        0.8134874234545879,
+        1.523390636209295
+      ],
+      "inverseSecond": 7.41465673572041,
+      "inverseThird": 1906.7479099846157
+    },
+    "fullReturnBaseHarmonicDerivative": [
+      0.32682071446217825,
+      3.3529164916534016
+    ],
+    "logRatioFirst": 0.23685800961659045,
+    "logRatioSecond": 96.50012530888452,
+    "opticalDensityRatio": [
+      0.958024136262885,
+      1.2017609367099373
+    ]
+  },
+  "materialStrips": {
+    "coordinate": "normalized physical material x=3theta",
+    "certifiedOutputCoordinateWidth": 0.0025025711720969095,
+    "southYPreKAMInner": 0.0012463982183177492,
+    "southTrueT0ComplexDerivativeAtHalfInner": 2.8869903095446987,
+    "physicalWarpComplexDerivative": 2.51636703632675,
+    "northH0ComplexDerivative": 1.1374647687918282,
+    "northMaterialHalfStrip": 0.0019999999999999996,
+    "southMaterialHalfStrip": 0.0002476582708969934,
+    "northThetaHalfStrip": 0.0006666666666666665,
+    "southThetaHalfStrip": 0.00008255275696566447
+  }
+}

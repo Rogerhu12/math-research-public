@@ -1,0 +1,10 @@
+import {readFileSync} from 'node:fs';
+import {physicalCurvatureLabelPrices} from './2026-12-07-e68bc6c3-amplitude-true-curvature-label-jets.mjs';
+import {correlatedLabelPrices} from './2026-12-07-e68bc6c3-amplitude-correlated-curvature-labels.mjs';
+import {shiftedFiniteCorrelation} from './2026-12-07-e68bc6c3-amplitude-finite-clock-correlation-shift.mjs';
+import {materialLabelStrips} from './2026-12-07-e68bc6c3-amplitude-actual-material-label-strips.mjs';
+const read=n=>JSON.parse(readFileSync(new URL(n,import.meta.url),'utf8'));
+const small=read('./2026-12-06-e68bc6c3-amplitude-weighted-physical-foot-receipt.json'),wide=read('./2026-12-06-e68bc6c3-amplitude-anchored-physical-foot-receipt.json'),input=read('./2026-12-07-e68bc6c3-amplitude-north-clock-density-input.json');
+if(small.run!=='47694706878'||wide.run!=='47700644878'||wide.sourceArtifactId!==small.sourceArtifactId||!wide.expanded.analyticLabels.admissible)throw Error('certified common signed return required');
+const raw=physicalCurvatureLabelPrices(wide,wide.expanded),corr=shiftedFiniteCorrelation(small,wide,input.northernRatio,raw),angles=correlatedLabelPrices(wide,wide.expanded,raw,corr,input.middleSection);
+console.log(JSON.stringify({state:wide.stateSha256,clock:wide.timesSha256,sourceRun:wide.run,lock:wide.expanded.absoluteC,kernel:wide.expanded.analyticLabels,raw,shiftedCorrelation:corr,angles,materialStrips:materialLabelStrips(wide,wide.expanded)},null,2));

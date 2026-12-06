@@ -16,6 +16,10 @@ Here each supremum applies to the full quotient. There are 2950 scalar/bubble ti
 
 R497 gives $|F_0|<1.885\,10^{-9}$ and R506 gives $|K|<2.4765$. Thus $F=F_0-2Kc$ obeys $|F|<1.21\,10^{-7}$. The exact angular degree of $F_0$ is at most 196 in $y$. Bernstein's real trigonometric inequality, $|J|<2.51$ and $|J J_y|<2.7$ give $|F_x|<9.29\,10^{-7}$ and $|F_{xx}|<.000459$ for every $c$ in this range. The numerical checker propagates all derivatives through $A C=uS+Fv_\tau/W$ and intersects strict $W,C$ denominators with R505. The true cut positions lie strictly inside the first and last included intervals. All integrands used for upper estimates are nonnegative.
 
+For clarity the angular Bernstein estimate follows here directly from finite Fourier interpolation. Put $t_j=(2j+1)\pi/(2n)$ for $0\le j<2n$. For every trigonometric polynomial of degree $n$,
+$ T'(x)=\sum_{j=0}^{2n-1} \frac{(-1)^j T(x+t_j)}{4n\sin^2(t_j/2)}.$
+Indeed the discrete Fourier weights on modes $-n+1,\ldots,n$ are $(2n)^{-1}\sum ik e^{-ikt_j}$. Differentiating the finite geometric sum at $t_j$ gives the displayed real weights; the omitted mode $-n$ follows from $e^{-int_j}=-e^{int_j}$. Substitution $T=\sin(nt)$ at $x=0$ gives the sum of absolute weights exactly $n$. Apply this identity twice to obtain both real derivative bounds used above.
+
 ## Transfer in the actual curvature angle
 
 Let $Y_t=\partial_\phi f_t=q_S e^{I_t}/Q(t,f_t)$ and $L_t=\partial_\phi\log Y_t$. Then
