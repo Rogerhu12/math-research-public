@@ -290,3 +290,9 @@ R108的[实际Brandt证书](results/R108-supplement-the-primitive-gaussian-brand
 
 [R133原角的有限域结果式与绝对校准](results/R133-a-finite-field-resultant-and-the-absolute-original-hamilton-normalization.md)在实际 opposite formal disk用逐权Teich参数证明除barπ的真torsion trace等于第Q−1 Taylor系数；Wilson给原H逐角的显式T_Q(x⁴)。以gcd(C^n−1,T_Q−g)的常数项精确恢复两角B⁴，不取log也不丢符号。固定A的全有限位界2^69 A∈Z[i]和arch |A|<2^11，结合18个明确Q的精确同余（norm积175bits>2^162）严格证明A=−2。root/global各自全跑证书；这不是Miller恒等或水平非零的数证替代。
 仍须证明这个原结果式与R113固定quartic的乘法第一矩一致，或直接在每个有限S所需AP上证明它非identity；固定标量A=−2本身不提供后一个无限量词。
+
+
+### R134：第二条原全表的单一theta迹之后
+
+[R134原219×3全表的线性theta比较](results/R134-the-original-219-by-3-table-as-a-signed-jacobi-correlation.md)及[完整2、3旧因子](results/R134-supplement-the-degree-three-reference-and-the-complete-old-factors.md)用实际P3=σ(2z)/(2σ(z))=U³t、P3(0)=1，恢复R18原八值及全部四邻。3处odd⊗odd选St的唯一C4二次线，2处h+、j−选原toric线；全split two-step只先定projective packet，逐finite norm twist后仅在B¹上合并，再保73两线用remote det-one E_l定Φ*。真c219/c3在cofinal→depth1下降中相消；首角前因子(ε3 barπ−1)/(2A e s_Q barπ)。A219∈Qi×固定非零、尚未绝对校准；本式未提供两行中任一的水平非零。
+须对这些真实两行至少一行证明所需无限量词；参考源非零、两个旧多项式独立、原角表逐点可算均不足。219的reference质量可能非unit，应用时保该前件。

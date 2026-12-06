@@ -24,15 +24,9 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 完整旧接口、同步史和全部 R1–R130 细节见[已纠正归档](notes/handoff-interfaces-through-R130-corrected-20261206.md)。72d3定性density、6f31/ea01c4b6全深独立性、私95751727/daa9e1e的R337（E137坏137整个主部有限）均全文归先；2-primary归Evink–Top–Top。有限例外尚未全部处理。
 
-R107–109给原Robert源的usual完整Fitting；R110–111四矩、增长minor和能量未给水平非幂。R112对每个大研究p给正密plus Q，Frob E[p]=−I且固定J_T的真Z_Q非p次幂。固定P、P′、Γ的完整乘法比较B_im⁴=Z_Q^ξ仍只有286例精确校准，不是定理。R113–123给原quartic、实际marked Hecke、单份商、角格、finite反圆分height与坏位整模型；GL2或component零不替代混合中心。
+R107–130完整接口、全位前件与未决项已归档至[本轮R133交接](notes/handoff-interfaces-through-R133-20261206.md)，不重做。R112为每个大研究p供正密plus Q，Frob E[p]=−I且固定J_T真Z_Q非p次幂；固定P、P′、Γ的完整B_im⁴=Z_Q^ξ仍仅286例校准。R113–123付quartic、实际Hecke、marked height及整模型；R125/127付usual首Bockstein，R126双惯星保原母非零前件，R128跨q交替母映射仍可为零，R130实际CM点的λ-primitivity未供水平非零。
 
-R118原qν由gradient、monodromy radical、唯一Frob lift、BLR与极化得到；使用上面的更正轴。R121 D≥3使两真实母项零。R124有效稀疏筛仍缺比较集合计数下界。R125的Tw_c真正双线性对偶给b(S_M)=Ann(I_O)和逐t除法；R127对两分裂型研究p，在同一有效Q付usual首Bockstein无核及Z非幂。指定divided CM类非零未付。
-
-R126保原双惯星系数c_(q,s)：全大p下c≠0⇒usual Sel_p维2⇒whole Sha[p∞]=0。full-old h=4的真finite row为−8νc；13/103/311仅有限校准。原母z_q非零时第二星在指定同Frob类内相对密度(1−1/p)²，母零则全s零。R128跨q真母统一为交替映射d_qz_q=A_pλ_q；D2时A_p=a_pP∧P′，D≥3为零。a_p的跨p非零未证。
-
-R129已覆盖**所有充分大split/inert p**及全深度a：通常Sha含阶p^a元⇒所有相应good Q原137×1两角都是p^a次幂；whole主部无限⇒全角该p-primary消失。一次真实mod p^a角非零给whole有限、指数≤p^(a−1)。保实际quotient、norm cocycle、同Frob及惯p的J=cσ，不假四独立坐标。相容c_p∈Z_p由全部原plus Q的j(B_im)=c_pη(v_Q)j(Z_Q)唯一确定，所有层共用物理表。c_p≠0给指数≤p^v_p(c_p)，不要求unit。
-
-R130在原first division cover的V_barΠγ饱和Tate格取Weil商VΠγ，实际CM点的λ-primitivity等价原z_q非零及R126某第二星非零。两deck twists保active变量E137和inactive固定E137；复导数非零只给非挠，不给λ-unit。
+R129对**所有充分大split/inert p及全深度a**：通常Sha含阶p^a元⇒所有相应good Q原137×1两角均p^a次幂；whole无限⇒原角的整个p-primary为零。一次真实modp^a角非零界whole指数≤p^(a−1)。唯一相容c_p∈Z_p由原plus Q的j(B_im)=c_pη(v_Q)j(Z_Q)定，c_p≠0给whole指数≤p^v_p(c_p)，无需unit。actual quotient、usual局部、A/kerq norm cocycle、inert J=cσ与同Frob两place全部保留，见已归档完整证明。
 
 [R131研究素数树的反向判据](results/R131-the-study-prime-theta-derivative-and-the-original-compatible-scalar.md)对**充分大split p**证明c_p≠0当且仅当通常Sha[p∞]有限。原Φ与barΦ各取真实unit-root regularization，BV Gauss p^j及完整local Waldspurger给ΘΘsharp=C_p Katz137·Katz1；finiteSha经已登记4ec5-R9通常反圆分order恰2给Θ′≠0。若c_p0，R129高精度先消有限Sha，使同曲线真实母项零；研究p处先于未分歧基延拓finite-flat再基变到ramified层，除t后仍usual；真q奇异行与primitive dual的PT迫Θ′ modp^N全零。C_p比较常数与c_p区分。**这仍未供无穷p非零**，inert反向未在此声称。
 
@@ -40,13 +34,15 @@ R130在原first division cover的V_barΠγ饱和Tate格取Weil商VΠγ，实际C
 
 [R133原角的有限域结果式与绝对校准](results/R133-a-finite-field-resultant-and-the-absolute-original-hamilton-normalization.md)在实际 opposite formal disk用逐权Teich参数证明除barπ的真torsion trace等于第Q−1 Taylor系数；Wilson给原H逐角的显式T_Q(x⁴)。以gcd(C^n−1,T_Q−g)的常数项精确恢复两角B⁴，不取log也不丢符号。固定A的全有限位界2^69 A∈Z[i]和arch |A|<2^11，结合18个明确Q的精确同余（norm积175bits>2^162）严格证明A=−2。root/global各自全跑证书；这不是Miller恒等或水平非零的数证替代。
 
-当前继续R132–133单一原theta trace及结果式到固定marked Miller值的实际互反，以及跨p原角阶供给。若仅有限成功p为S，R129及原H=2Φ使Q≡9 mod16、Q≠1 mod每个S中odd素数的合适AP上原B恒identity；必须在每个此类AP证明一次原B非identity。这里只是准确待证接口。只有完整证明列results，有限数证列notes。
+[R134原219×3全表的线性theta比较](results/R134-the-original-219-by-3-table-as-a-signed-jacobi-correlation.md)及[完整2、3旧因子](results/R134-supplement-the-degree-three-reference-and-the-complete-old-factors.md)用实际P3=σ(2z)/(2σ(z))=U³t、P3(0)=1，恢复R18原八值及全部四邻。3处odd⊗odd选St的唯一C4二次线，2处h+、j−选原toric线；全split two-step只先定projective packet，逐finite norm twist后仅在B¹上合并，再保73两线用remote det-one E_l定Φ*。真c219/c3在cofinal→depth1下降中相消；首角前因子(ε3 barπ−1)/(2A e s_Q barπ)。A219∈Qi×固定非零、尚未绝对校准；本式未提供两行中任一的水平非零。
+
+当前继续R132–134单一原theta trace及结果式到固定marked Miller值的实际互反，以及跨p原角阶供给。若仅有限成功p为S，R129及原H=2Φ使Q≡9 mod16、Q≠1 mod每个S中odd素数的合适AP上原B恒identity；必须在每个此类AP证明一次原B非identity。这里只是准确待证接口。只有完整证明列results，有限数证列notes。
 
 ## 实际同步与规则
 
 最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28、16:59、17:19两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；17:10再403，17:18 probe仍拒，17:26:22恢复后先原子续交方向修订。16:03:58 API重读私根同blob，private_read_commit为只读更新，非actual pull。
 
-- public_read_commit: 2ed9fb7f49bbf93555101ed71b08b2444dde3c1b
+- public_read_commit: 093ae9b4b1c1c04be9abeeb082534594015d6ffc
 - private_read_commit: 6b7816f3c96e51d6bc7f595fa0cf99d7937004ec
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
