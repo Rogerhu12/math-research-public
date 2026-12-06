@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "run": 47619922309,
+    "job": 145988590803,
+    "source": "94f21d1e7a32a889bafa116d08eef21a8116018b",
+    "artifact_id": 15974984748,
+    "bytes": 45356,
+    "sha256": "35d1c2e28a0afcb743b7e83ac07b3b59f8bc0c9529ef20526b822288073d7c17"
+  },
+  "manifest": {
+    "path": "results/runs/47619922309/extension-1-read-seven-original-grip-archives-with-correct-signed-paths/run.json",
+    "publication": "3db3e50cbe2b759d5b2f501af2891f9f18e17ec4",
+    "bytes": 4396,
+    "sha256": "0a1f3cc9bd4178c90daa8fe038180da93fa49b19e8521177a874100e80962827"
+  },
+  "held_prefix": {
+    "path": "results/contact_H080_soft_sync_206_accepted_first_return_prefix_4f20805d.json",
+    "publication": "5169df97363f9875a4853b62ca0e5cf986c7cc61",
+    "bytes": 59311,
+    "sha256": "6b0c6cb70b13bea6e10c240ae41d0bdc03ef67a2241c62eba9b9d43b730bb0f3"
+  },
+  "cases": [
+    {
+      "degree": 45,
+      "result": {
+        "path": "results/runs/47619922309/extension-1-read-seven-original-grip-archives-with-correct-signed-paths/output/two_releases_two_histories/H080_out45/result.json",
+        "publication": "3db3e50cbe2b759d5b2f501af2891f9f18e17ec4",
+        "member": "two_releases_two_histories/H080_out45/result.json",
+        "bytes": 3824,
+        "sha256": "4dbb7fbef4be673b30db2f98c53c08d896bd017ba038767f1b257d001aa373c4"
+      },
+      "waist": {
+        "path": "results/runs/47619922309/extension-1-read-seven-original-grip-archives-with-correct-signed-paths/output/two_releases_two_histories/H080_out45/waist.json",
+        "publication": "3db3e50cbe2b759d5b2f501af2891f9f18e17ec4",
+        "member": "two_releases_two_histories/H080_out45/waist.json",
+        "bytes": 18145,
+        "sha256": "6b6e12907d310187b2b12efd567cf3b9b3e96eb2990a2a5b4e6ddffa983e1a9c"
+      },
+      "polar": {
+        "path": "results/runs/47619922309/extension-1-read-seven-original-grip-archives-with-correct-signed-paths/output/two_releases_two_histories/H080_out45/polar.json",
+        "publication": "3db3e50cbe2b759d5b2f501af2891f9f18e17ec4",
+        "member": "two_releases_two_histories/H080_out45/polar.json",
+        "bytes": 25422,
+        "sha256": "67ab5ae26f102ac603ffb731e9fc2fdcd1ac56c5c37c6c7c8c767664ed9e5cad"
+      }
+    },
+    {
+      "degree": 90,
+      "result": {
+        "path": "results/runs/47619922309/extension-1-read-seven-original-grip-archives-with-correct-signed-paths/output/two_releases_two_histories/H080_out90/result.json",
+        "publication": "3db3e50cbe2b759d5b2f501af2891f9f18e17ec4",
+        "member": "two_releases_two_histories/H080_out90/result.json",
+        "bytes": 3874,
+        "sha256": "7db398e7b7ff325c392920293a388197d40cd4648e924b00db7d4dd05340bee3"
+      },
+      "waist": {
+        "path": "results/runs/47619922309/extension-1-read-seven-original-grip-archives-with-correct-signed-paths/output/two_releases_two_histories/H080_out90/waist.json",
+        "publication": "3db3e50cbe2b759d5b2f501af2891f9f18e17ec4",
+        "member": "two_releases_two_histories/H080_out90/waist.json",
+        "bytes": 18188,
+        "sha256": "ea29b05d24b0bf8fa3c850a9d8c0b55a9d3c4f85d3444a1e6cb5e8ff9e7ff5bd"
+      },
+      "polar": {
+        "path": "results/runs/47619922309/extension-1-read-seven-original-grip-archives-with-correct-signed-paths/output/two_releases_two_histories/H080_out90/polar.json",
+        "publication": "3db3e50cbe2b759d5b2f501af2891f9f18e17ec4",
+        "member": "two_releases_two_histories/H080_out90/polar.json",
+        "bytes": 23535,
+        "sha256": "fda57edfb3856eb1aa1375f400ba0866b9bdcec77522f70fd15f7276f82ffd0b"
+      }
+    }
+  ]
+}
