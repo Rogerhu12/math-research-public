@@ -1,0 +1,50 @@
+name: Exact nearby fixed-side first-cosine trial prices
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/exact-nearby-e68bc6c3-side-prices.yml"
+      - "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/side-rim-anchor.mjs"
+
+permissions:
+  contents: read
+
+jobs:
+  rim:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 140
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [-1, 1]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/results/R395-positive-cap-budget.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-root-moment/
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-cap/validate.cjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-exact-384-mixed-cap-input.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-center/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-parametric/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-first-faces/receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.22.3"
+      - name: Price the quadratic material rim interpolants on eight complete frequency intervals
+        working-directory: topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip
+        env:
+          SIDE: ${{ matrix.side }}
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/e68-side-price"
+          mkdir -p "$work"
+          for j in $(seq 0 16); do node side-rim-anchor.mjs "$SIDE" "$j" "$work/anchor-$j" >> "$work/data"; done
+          node side-rim-price.mjs "$work/data" "$SIDE"
