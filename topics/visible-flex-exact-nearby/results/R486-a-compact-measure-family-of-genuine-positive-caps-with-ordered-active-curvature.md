@@ -83,3 +83,7 @@ The [two-resolution sampling](../notes/2026-12-06-e68bc6c3-matching-ordered-cont
 ## A joined full-threshold estimate at the genuine base
 
 At the zero measure both signed physical characteristics and the complete annular and polar comparisons now join with surpluses exceeding $2.08749\cdot10^{-6}$. The [full observation and 432 threshold boxes](../notes/2026-12-06-e68bc6c3-matching-interior-volume/joined.md) give $\sup_{0\le x\le M}|V_g(x)-V_*(x)|\le .000002582773$ for the true frozen input on this fixed disk. This is the two-sided scalar threshold difference in R481, with the entire high tail and interpolation charged. The mass ball still has to attain zero for exact matching.
+
+## Signed controls on every root scale
+
+The [near-root construction](../notes/2026-12-06-e68bc6c3-matching-ordered-controls/root-scales.md) adds a full independent signed compact cube on dyadic physical rings of radii $r_j=2^{-j}/1024$ to this measure family. It retains every root jet, the original polar geometry, physical length and true shape bound $7.27$. Both actual primitive gains lose less than $.000020$. On a single chosen ring $[r,2r]$, any positive radial metric agreeing through three derivatives at the endpoints and using the same R367 sufficient intrinsic budget has $\|a-a_0\|_\infty<.81r^4$. The explicit allowable two-sided displacements reach $10^{-6}r^4$ on each individually selected scale. The simultaneous cube includes its stated rapid factor for uniform smoothness. A true inverse still requires angular response estimates for those coefficients.
