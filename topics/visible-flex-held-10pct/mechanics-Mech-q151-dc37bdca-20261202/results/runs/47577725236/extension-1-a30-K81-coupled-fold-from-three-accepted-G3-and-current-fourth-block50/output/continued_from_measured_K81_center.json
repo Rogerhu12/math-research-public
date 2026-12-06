@@ -1,0 +1,37 @@
+{
+  "state": "4fd4cdeca6a4f29d839edbd6a740133a055d8c297f538b5ad424480d77939ec2",
+  "witness": {
+    "row_projector_difference": 9.009680103950518e-16,
+    "physical_witness": {
+      "x_sha256": "d4ff1857a09da2c42bd5dead73367d9e410782b8485841de5a99aba7b42cba19",
+      "reference_actions_relative": 0.0,
+      "six_jet_relative": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "original_grid_raw_equal": true,
+      "changed_native_keys": [],
+      "control_error_mm": 1.7763568394002505e-15,
+      "pose_inf": 4.2654768606098514e-13
+    }
+  },
+  "source_index": "4e5c7f951a40c1f4571437d380976ad6c20b5d3bde266ad2e6d78f10d1fb5fad",
+  "actual_sensitivity": {
+    "replay": {
+      "k_N_per_mm": -4.267378258725305e-09,
+      "force_N": -2.8343461232205833e-08,
+      "relaxed_radial_force_N": -2.8343461314079614e-08,
+      "dr_dh_N_per_mm": 0.00043202176044024136,
+      "projected_inf": 7.2070471807586885e-16,
+      "energy_J": 1.398968637579894e-08
+    },
+    "H_sha256": "aefddee9928055748e49707959e23f7d1e373e2d2576bd8c9904a0e65f195086",
+    "radial_tangent_sha256": "53ed3c1eed98073ea484530378651f828d3ca640142b9794352a2e4bdbd9b821",
+    "wall_tangent_sha256": "80e88c634e12463f561744696fcecc6cd93b76891909dce600e401414760f6ce",
+    "original_full_tangent_reassembled": false
+  }
+}
