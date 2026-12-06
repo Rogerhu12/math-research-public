@@ -4,6 +4,11 @@ from pathlib import Path
 import numpy as np
 from scipy.optimize import differential_evolution
 R=1.;G=1.002;TAU=.0003;SIDE=.001;C=.035;SM=.0001
+# Integrate the first true C2 roll ramp; the last ramp reflects it in pi/4.
+from scipy.integrate import quad
+ramp=lambda t:TAU/G*(t**3-t**4/2)
+g0=TAU*(quad(lambda t:np.cos(ramp(t)),0,1)[0]+quad(lambda t:np.sin(ramp(t)),0,1)[0])
+GSPAN=g0+G*(np.cos(TAU/(2*G))-np.sin(TAU/(2*G)))
 PAIRS=((-1,0,1),(1,0,1),(0,-1,1),(0,1,1),(-1,1,2),(1,-1,2))
 def norm(v):return np.linalg.norm(v,axis=-1)
 def lid_outline(rh,z,a,ell,t):
@@ -39,12 +44,12 @@ def metrics(v,W,N,point,rays,curv):
     h1,h2=hi[2],lo[2];M=float(h1-h2)
     rr=min(norm(hi[:2]),norm(lo[:2]));ss=(M*M-rr*rr)/(M*M+rr*rr)
     # Below the axial cone threshold the independent fixed rim supplies both vertical supports.
-    def low(c):return (H+G)*(1-c)+h1-c*h2+(ell+G)*np.sqrt(max(0,1-c*c))
+    def low(c):return (H+GSPAN)*(1-c)+h1-c*h2+(ell+GSPAN)*np.sqrt(max(0,1-c*c))
     half=float(min(M,.5*low(-1.),.5*low(ss)))
     # One real pair of distinct inward balls yields a necessary radius for every eventual completion.
     P=X[rays];n=N[rays]
     dirs=np.arange(24)*np.pi/12
-    bot=np.stack([ell*np.cos(dirs),ell*np.sin(dirs),np.full_like(dirs,-2*G-SIDE)],axis=-1)
+    bot=np.stack([ell*np.cos(dirs),ell*np.sin(dirs),np.full_like(dirs,-2*GSPAN-SIDE)],axis=-1)
     d=P[:,None,:]-bot[None,:,:];nn=n.copy();nn[:,2]+=1
     bb=np.sum(d*nn[:,None,:],axis=-1);dd=np.sum(d*d,axis=-1)
     r0=float(np.max(dd/(np.sqrt(bb*bb+(64-np.sum(nn*nn,axis=1))[:,None]*dd)+bb)))
@@ -57,7 +62,7 @@ def checksphere(w,normals,a,H,l,require):
     # Eccentric outer arcs are not used for a path witness until explicitly evaluated.
     u=np.arange(48)*2*np.pi/48
     Y=np.concatenate([np.c_[rad*np.cos(u),rad*np.sin(u),np.full(len(u),z)] for rad,z in
-                      [(a,0.),(a+.003,0.),(0.,-2*G-SIDE),(.5*a,-2*G-SIDE),(a,-2*G-SIDE)]])
+                      [(a,0.),(a+.003,0.),(0.,-2*GSPAN-SIDE),(.5*a,-2*GSPAN-SIDE),(a,-2*GSPAN-SIDE)]])
     nu=w.shape[1];angles=np.arange(0,nu//4+1,max(1,nu//32))
     minimum=np.full((w.shape[0]*24,len(Y)),np.inf);maximum=np.zeros_like(minimum)
     base=np.arange(24)*nu//24
