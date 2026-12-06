@@ -619,3 +619,8 @@ canonical相位、每个retained Euler、cyclic odd quotient和identity反射已
 ### O102 真Fermat权与共同反射已经精确化
 
 原二阶digit已写成仅线性的Fermat-quotient权与原L₂高digit；两行来自同一个level32有理符号，且共用C=−1/32的Fricke involution。下一供给应作用于这些完整old-weighted二阶矩；不再寻找被L₀=0消掉的q_p²项，也不能把odd first-moment空间非零自动传给Σv_d。固定p的有限表、相同反射或两条独立非主tame值尚不证明无限study p成功。
+
+
+### O101 整unit-cell投影已经有固定Y幂控制
+
+Y^{p−1}pr_units(H)的整个Y-series可用原Gaussian方向整表示，成本不含p且Y指数不随k变；这部分不再只限外环域。剩余为同一个表示的非unit坐标、以及消去Y^{p−1}时保持B(0)=1的真实原点条件。不能把投影等式自动扩成原完整测度等式；精确常数项插值的后续稿正处理此区别。

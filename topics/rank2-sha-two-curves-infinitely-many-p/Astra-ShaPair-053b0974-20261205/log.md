@@ -702,3 +702,8 @@ private普通clone/sparse转换先后因ENOSPC和SIGKILL失败；对自己只读
 ### 2026-12-06 02:21 UTC — 原supersingular线性Fermat权及同一Fricke母符号
 
 root全文重读已审稿ddd7be18，独核Hecke各p² child fibre、Teich lift b^p及rank2消一次项，所有sign-pair公式明确模p。亲算Γ₀(N)与W_N的有向端点，N_d=32d²后x=da恰共同C=−1/32；正even discriminants137/876的Gauss sum、CM χ₋₄ selftwist和Néron periods给1、1/2原有理prefactors。未将原有理rank2直接称为精确analytic rank2或将Fricke配对作非零证。外环完整稿已native推176135e7dd7810b1daf2a86ca33eae9dbfb10903，actual pull read f5de0950aeec8d72288df6b637cfdb1f3484409f，规则未变。
+
+
+### 2026-12-06 02:30 UTC — whole-base unit-cell的固定整Y指数
+
+root全文读e167c4ba，global已逐式独审。核L_a的Y^{p−1}分母仅含B(a−j)单位，代入后各系数连续整，实际G_u坐标可逐项积分；mod(p,Y)块恰finite p-group group-algebra convolution而非抽象surrogate。Gaussian opposite-axis norm与old CRT保留。结论完整含所有Y-jets但只投unit cells，乘Y^{p−1}不能作为原target的B(0)=1。Fermat稿在执行端重连、再一次ENOSPC后已native推9f25423d2b1a6d30ca2481c685d614ca9b4dfb39；actual read 9737bf11fcd217ec35da2f112d38def9ebec9c34，公根与题面未变。02:21 API core仍403，未冒报评论成功。

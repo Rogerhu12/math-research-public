@@ -480,3 +480,6 @@ R101 outer-base上界现为同一finite Gaussian directions的统一p^{k+4/φ(p^
 
 
 R102的first-layer Fermat公式现只余真实L₂/b²−2q_p L₁/b，全fibre质量与rank2首矩精确消去其余项。共Fricke和共同level32母符号保原old权，却没有迫两二阶和之一非零；不使用经验独立性替代此缺口。
+
+
+原unit-cell补充只给Y^{p−1}R^{φ(q)}⊂pr_units(V_k)，未倒Y后冒称B(0)=1，未控制所遗漏pZp的坐标。该整投影在非约化原点也成立；它不取消all-annuli下界。
