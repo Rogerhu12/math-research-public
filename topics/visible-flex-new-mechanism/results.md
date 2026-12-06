@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [小鞍盘整环的双边调和能及弱轴自由截面](results/R940-the-complete-smaller-saddle-annulus-has-a-large-two-rim-dirichlet-mismatch-and-a-transverse-section-length-budget.md)。现有五个真实过渡片的同一物料见证在独立网给出 3.3892 的能量比。另一严格弧长门覆盖允许弱横倾与少量返高的新初体。
+
 - [较小球全时平滑管与大于 1% 的余量](results/R940-all-smooth-core-balls-and-both-edge-fans-against-the-lower-solid-close-for-the-smaller-saddle.md)：87,864 个区域检测，四域归一面积 4、剩余 0。第二个光滑闭球族全时 reach≥.469897、初径≤4.64964839、材标位移≥1.39511408、未标位移>.0115248。共同度量与固定度量精化仍是主缺口。
 
 - [正的较小鞍盘与薄盖曲率窗](results/R940-a-smaller-saddle-disk-and-a-new-reflected-lid-keep-one-percent-curvature-room-in-the-hard-geometry-and-a-strict-complete-initial-diameter.md)：固定 Enneper 尺度，真实新 q=.8352、R=.47 的六跨球余>.001681，整初径≤4.64964639，已知硬片曲率余>1.071%，末初未标距离>.0115268。新全域管与共同 g 待证。[两真实圈点的连续设计上界](results/R940-two-points-of-one-saddle-rim-limit-the-curvature-room-of-a-continuum-of-smaller-reflected-lid-completions.md)覆盖 q=.80–.84，原四标及反射 quarter 下可用余<2%。
