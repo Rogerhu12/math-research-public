@@ -2,6 +2,8 @@
 
 设 $p>37$ 为原非 CM 有理椭圆曲线 $E$ 的异常素数，$p\equiv2\bmod3$，其实际 Cartan 二次商为 $K=\mathbf Q(\sqrt{-d})$，$d\in\{7,19,43,67,163\}$。既约的 $J=j(E)$ 分母为平方；写 $J=a u^3$，$u\in\mathbf Q^\times$，$a>0$ 为无立方因子整数。
 
+§5 进一步允许 $a$ 随原点变化，对所有 $R(a)\le(\log p)^{\gamma_0}$、$\gamma_0<1-1/\sqrt2$ 的代表同时证明零密度。
+
 **定理。** 对于每个固定的 $a$，若 $3\mid a$ 或 $a\not\equiv\pm1\bmod9$，则允许任一上述原点的有理素数，在全体素数中自然密度零。特别包括全部 $J=9u^3$、任意平方分母，没有 $u$ 的界。
 
 还有逐素的有限性。固定该 $a$、$0<\alpha<1/2$、$B$、$0<\gamma<1-1/\sqrt2$。所有兼有
@@ -58,3 +60,19 @@ $$
 先设(1)。取 $0<\epsilon<1/2-\alpha$。第一项由 $s(r)\ge r,\ s(r)>T$ 得至多 $B T^{-(1/2-\epsilon-\alpha)}$。先取 $T$ 使(6)此部分小于 $c/3$，再令 $p$ 充分大使第二项小于 $c/3$。于是存在奇 $e$ 满足 $V_e>0$ 且 $(e,m)$ 整除上述固定最小公倍数。有限多个 $h=3(e,m)$ 中相应那一个旋转层被 (2) 排空。另一方面，(1) 也给 $\sum_{r\mid N}1/r\le B$，故由[有界素因子倒数和下每个固定指数的有效同时出现](2026-12-07-the-integral-jet-period-and-every-fixed-index-under-bounded-prime-reciprocals.md)，充分大时全部这些满足 $h\mid N$ 的层都在同一点的 $W_E$ 出现，矛盾。
 
 最后对全部有理素数取密度。固定任意 $0<\alpha<1/2$。平均地，$\sum_{r\mid p+1}r^{-\alpha}$ 有有界一阶矩。$r\le\sqrt X$ 部分由 Brun–Titchmarsh 在 $-1\bmod r$ 的界，被收敛级数 $\sum_r r^{-\alpha}/(r-1)$ 的绝对常数倍所控制；$r>\sqrt X$ 在每个 $p\le X$ 贡献 $O(X^{-\alpha/2}\log X)$。同理 $\omega(p+1)$ 的素平均为 $O(\log\log X)$，其中 $r>\sqrt X$ 每个 $p$ 只有至多两项。因而任给 $B$，违反(1)第一条的素数上密度 $\ll_\alpha1/B$，违反第二条的素数自然密度零（可先去掉 $p\le\sqrt X$）。其余满足(1)的原反例素数有限。令 $B\to\infty$ 即得自然密度零。亦可用[原固定指数的零密度缺失定理](2026-12-07-density-one-near-full-rank-of-the-original-six-level-neighbor-orbit.md)及直接对 (6) 的大素幂尾作素数平均，独立推出同一密度结论。
+
+## 5. 对数范围内的变化立方类同时排除
+
+**加强。** 固定 $0<\gamma_0<\Delta$，令 $a$ 也随 $p,E$ 变化，仅要求前述三处真正号及 $R=\prod_{q\ge5,\ q\mid a}q\le(\log p)^{\gamma_0}$。允许这些选择中**任一**原点的素数仍有自然密度零。逐素地，给 $\alpha,B$ 如(1)，取 $0<\gamma_1<\Delta-\gamma_0$；兼满足 $\sum_{r\mid N}r^{-\alpha}\le B$ 和 $\omega(N)\le(\log p)^{\gamma_1}$ 的该类原点只有有界的 $p$。此处同一上界不依赖立方代表、平方分母或原点高度。
+
+为得到一致性须保留 Mellin 留数的**相对**归一。令 $C=C_{f,K}>0$ 为实轴未乘奇号的主项常数；在前引变化母稿 §2–3 中已经证明 $C\gg_\epsilon(2R)^{-\epsilon}$，并说明删掉 $p$ 因子仅有 $1+O(1/p)$。对一般轴令 $A=N\beta\ll_K p$。若它与坏素不互素且坏素处系数恒零，此轴直接消失。其余逐 $q^j\Vert A$ 用前引指定阶稿(6)留数处的真实因子，得到
+$$
+ \frac{\mathrm{轴留数}}{C}=\frac1{\sqrt A}
+      \prod_{q^j\Vert A}\frac{\lambda_f(q^j)-q^{-1}\lambda_f(q^{j-2})}{1+q^{-1}}
+ \ll_\epsilon A^{-1/2+\epsilon},\qquad \lambda_f(q^{-1})=0 .
+$$
+$2$ 若为好素则按好素保留。普通除数界及 Deligne 给隐常数与 $a$ 无关；未使用 $C$ 自身的绝对上界。$A\ll_K p$，同稿挪到固定小负实部的余项除以 $C$ 后仍为 $O(p^{-c})$（缩小固定的 $c>0$），因为代价 $(2R)^{O(1)}$ 仅为对数幂。这说明 §3 的重排在除以 $C$ 后逐个格线一致，并无随 $a$ 增长的前因子。两个真轴的相对总量
+$$2(1-a_d(f)/(d+1))+o(1)\ge 2\min_{d}\big(1-2\sqrt d/(d+1)\big)+o(1)>0$$
+亦一致。另四条轴如前。这些单位权的轴外部分由变化母稿 §3 的逐线 Henriot 估计付 $R(\log p)^{-\Delta+o(1)}/C\le(\log p)^{-\Delta+\gamma_0+o(1)}$，其中 $1/C\ll_\epsilon R^\epsilon$ 对任意 $\epsilon>0$ 成立。故将 (5) 全式除以 $C$ 后，第一项的常数仅依 $\epsilon$ 及五个 $K$，第二项统一为 $(\log p)^{-\Delta+\gamma_0+o(1)}$。有限四种 $b$ 也不会改变一致性。$p$ 足够大即不整除 $a$；前引母稿 §1 确保每个此分支均可用(2)。
+
+现在 (6) 相对归一后，对**任意**选择的 $a$ 施用同一个 $T=T(\epsilon,\alpha,B)$，且 $\omega(N)$ 乘误差在 $\gamma_1<\Delta-\gamma_0$ 时趋零。同一有效 $p_0(h,B)$ 完全不依母曲线或 $a$，从而逐素排除照常。再用 §4 的 Brun–Titchmarsh 平均并令 $B\to\infty$，得到允许变化 $a$ 的同步密度零。
