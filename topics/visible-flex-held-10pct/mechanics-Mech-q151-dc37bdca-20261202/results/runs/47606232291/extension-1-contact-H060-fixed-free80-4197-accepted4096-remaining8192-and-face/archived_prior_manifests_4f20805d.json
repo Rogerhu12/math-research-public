@@ -1,0 +1,8 @@
+{
+  "source_commit": "f7ff43ccfc10f46239b50f5e27419897cc5f00aa",
+  "retained_current_manifest": "results/runs/47606232291/extension-1-contact-H060-fixed-free80-4197-accepted4096-remaining8192-and-face/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2315,
+  "tracked_directory_before_bytes": 199006328,
+  "registry_sha256": "9b608ac4c115370e838ba7c86147d51097022807c86f050859ba0124f36bead0"
+}
