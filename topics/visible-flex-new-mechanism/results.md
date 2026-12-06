@@ -80,6 +80,8 @@
 
 ## 历史索引
 
+- [Finite angular-frame transport for a thick marked curved pipe](results/R940-a-thick-isometry-of-a-marked-bent-round-pipe-transports-the-entire-first-angular-frame-and-the-section-center.md) The actual first angular moments obey a coupled bound even when intermediate material geodesics become nonplanar. A revolving flare has a matching variable-radius estimate.
+
 - [Inward clamped collar, curved pipe and regular polar boundary data](results/R940-the-critical-inward-collar-and-the-flat-nose-supply-two-regular-boundary-conditions-for-the-bending-field-of-a-real-elbow.md) Every fixed harmonic of order at least two has a genuine C² clamped input. A nonzero bend forces an infinite angular cascade and the quartic nose selects one regular solution at each order.
 
 - [Critical slope contrast for two clamped physical bending fields](results/R940-a-finite-width-rolling-collar-carries-two-clamped-infinitesimal-bends-with-certified-outer-displacement-directions.md) Both explicit profiles have width above 0.568 and a 16/15 tangent-ball radius. Their dyadic contrast exponent two meets a necessary power threshold for nonzero clamped angular bending.
