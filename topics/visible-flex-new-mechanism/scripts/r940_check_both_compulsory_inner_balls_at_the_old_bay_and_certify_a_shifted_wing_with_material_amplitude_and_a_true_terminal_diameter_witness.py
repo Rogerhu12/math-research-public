@@ -9,7 +9,9 @@ def outer(t):return q+(P-q)*step((t-ua)/(ub-ua))*step((ud-t)/(ud-uc))
 def center(p,u,j):
     co=u.cos();si=u.sin();z=H+p*p*(2*u).cos();a=2*j*p/(1+p*p)
     return [(p-a)*co-p**3*(3*u).cos()/3,(p+a)*si+p**3*(3*u).sin()/3,z+j*(1-p*p)/(1+p*p)]
-def distances(x,y):return root(sum((a-b)**2 for a,b in zip(x,y)))
+def distances(x,y):
+    sq=sum(abs(a-b).upper()*abs(a-b).upper() for a,b in zip(x,y))
+    return root(sq)
 def roll_witness(x,j=arb(0)):
     h=root(x[0]*x[0]+x[1]*x[1]);s=rs/root(arb(2))
     return root((h+ell+s)**2+(x[2]+rs+side+s)**2)+j
@@ -40,6 +42,7 @@ def boxes():
             hi=r+rs+root((hmax+ell+ar('.0007'))**2+(C[2]+rs+side+ar('.001'))**2)
             static.append(up(hi))
     # Store full integer-indexed groups. Pairwise AABB bounds, then narrow hulls only if needed.
+    if not all(math.isfinite(v) for v in signed+static+zmins):raise ArithmeticError("Invalid directed bay bound")
     def pack(a):return [v[0].union(v[-1]) for v in zip(*a)] if len(a)==2 else [hull(v) for v in zip(*a)]
     def hull(a):
         lo=min(x.lower() for x in a);hi=max(x.upper() for x in a)
@@ -66,5 +69,5 @@ def boxes():
     return data
 if __name__=='__main__':
     out=Path(sys.argv[1]);out.mkdir(exist_ok=True,parents=True)
-    old=old_gate();(out/'former-bay-two-sign-certificate.json').write_text(json.dumps(old))
+    # The previous job has already published the two compulsory ball orientations.
     new=boxes();(out/'shifted-bay-real-extent-and-tubes.json').write_text(json.dumps(new))
