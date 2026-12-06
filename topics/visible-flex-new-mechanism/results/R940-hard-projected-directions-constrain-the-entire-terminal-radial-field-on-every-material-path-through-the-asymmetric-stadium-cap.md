@@ -163,3 +163,35 @@ These inequalities are affine after writing each sign separately. Intrinsic path
 Run 47717083936, job 146295784243, saved both original graphs, predecessors, all hard constraints and all 122 free sites in artifact 16015972572, 21380939 bytes, SHA-256 `6d7d62f5574260f5aa7fff41a4f4ce5317a711d611907fc26dd2c70299e8d6f1`. Run 47717372400 saved the five endpoint tests in artifact 16015319535, 1899803 bytes, SHA-256 `f2b4c638f75903046a0453ebf9587d89141f06d7a86b1ee68ad7e2dff4cbdda2`, and the joint matrices in artifact 16015911688, 40562 bytes, SHA-256 `958880bc45bb754695de0cc15a3c5fd9ef5e7840bd25e56015c41dd2b34a7c28`.
 
 [Recoverable initial graphs](../scripts/r940_bound_true_initial_material_distances_by_spatial_chains_of_short_chords_before_testing_the_unknown_terminal_stadium_cap_positions.py) · [Endpoint angular bounds and joint free-space matrices](../scripts/r940_constrain_the_direction_change_of_every_candidate_radius_and_the_joint_gram_matrix_of_free_stadium_cap_points_and_normals.py)
+
+
+## Outward validation of all ten endpoint chains
+
+The two graphs selected ten chains. A separate check reconstructs their actual material parameters, enclosures of both true hard directions and intrinsic length uppers for every edge. The hypotheses on the five candidate inputs are explicit. At each listed material station the terminal radius must agree with its archived prescription to within $10^{-5}$. This is enough to exclude each of the five prescriptions. A new radial function may change those values.
+
+On the positive cap the original stadium angle is enclosed by the residual of the exact Fourier arclength primitive, since the derivative of that primitive is at least one. The original convex scaling is bracketed on either side of its level one. The analytic convex normal then encloses the true offset point on the regular cap, both transition families and the Cartesian polar chart. On the controlled return, put $P(j)=\cosh(.18j)$. In the orthonormal Fermi frame,
+$$
+ Y_s=P(j)E,\qquad Y_y=uV+(1-u)e_y,\qquad
+ |V_j|\le .795,\qquad E_j=mN,\qquad |m|\le .18 .
+$$
+At the waist $V=e_y$ and $N\cdot e_y=E\cdot e_y=0$. The resulting bounds include $|N\cdot e_y|\le .795j$ and $|E\cdot e_y|\le .18\cdot .795j^2/2$. Hence $|g_{sy}|\le P(j)\,.18\cdot .795j^2$, using $|1-u|\le2$. The previous speed estimate controls $g_{yy}$. Every straight material segment in $(s,y)$ is bounded on twelve subintervals. Independent spatial enclosures also give
+$$
+ |Y(s,y)-\Gamma_0(s)-y e_y|\le .795j^2/2 .
+$$
+The code takes the smaller valid upper among this spatial short-chord estimate, the direct return path where applicable, and routes through actual points on the common cap interface. Thus the result does not require a $10^{-4}$ accuracy assertion for a stored return position.
+
+At a terminal hard endpoint of height parameter $.30$, the true position differs from $\Gamma_{.95}(s+.32)+.30e_y$ by at most $.795\cdot.30^2/2$. An outward arcsine bound transfers that spatial error to the two radial directions. At the waist the true Fourier primitive gives the directions directly. The two independent 144-bit calculations give the following lower margins, rounded down.
+
+| Archived radii | Coarser route | Finer route |
+|---|---:|---:|
+| Original | $.1732964$ | $.1693320$ |
+| Narrow | $.0490876$ | $.0500746$ |
+| Wide | $.0936279$ | $.0901114$ |
+| Nested | $.1278876$ | $.1304158$ |
+| Path-adjusted | $.1105525$ | $.1091484$ |
+
+In particular the 62-station original route has true endpoint angle greater than $2.79918821$, whereas all admissible turns on that route sum to less than $2.62985613$. For this input the obstruction occurs despite its polar radius satisfying the bound $3.796$. The constraints involve values at multiple interior material points.
+
+Run 47718821331, job 146301367974, saved all ten station lists, prescribed radii, edge uppers and endpoint comparisons in artifact 16016492383, 39385 bytes, SHA-256 `15bad2640196d4d8aa65fdd9073e26a3c46ebfdfb263d97b8e3999a51fefd941`.
+
+[Outward reconstruction of the actual cap points, return paths and true hard directions](../scripts/r940_validate_the_material_coordinates_of_spatial_stadium_chains_and_their_prescribed_terminal_radii.py)
