@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1201（已证明）**　[原树的完整E289谱与真实反对称斜率](results/R1201-the-actual-e289-jacquet-langlands-tree-and-antisymmetric-slopes.md)。原W_j逐点乘真实ρ_p^j后是同一E289定四元数JL向量，完整旧toric η保留；全函数Tp而非单一Satake数据锁定全部谱。每个充分大split p至少cp²实际p²单位斜率反对称非零。
+
 - **R1200（已证明）**　[原两完整卷积不能相消与秩零邻的独立检测](results/R1200-the-two-original-convolutions-cannot-cancel.md)。同一原双惰素上M1=0恰X=Y=0；真实三次旧右线的转置给X+Y，其Waldsp平方为固定单位乘M1M3。任一固定q1后，真实q2能独立控制M3/M5四种零模式；两者非零给原E17的三次旧二阶单位，未换成平凡旧输入。
 
 - **R1199（已证明）**　[两条固定秩一探针在原旧二维空间张满](results/R1199-two-fixed-rank-one-probes-in-the-original-old-plane.md)。固定E289与E83521的真单惰素一次项，逐q等价其固定有理点在Fq/p非零；对每个充分大p两类真实Chebotarev素数给对角检测，原17旧二维空间被张满。2处完整三线性Hom为零，禁止直接点乘冒充原二阶。

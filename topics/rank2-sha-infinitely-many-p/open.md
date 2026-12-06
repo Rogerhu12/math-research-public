@@ -187,3 +187,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1200 后的原门
 
 [原两完整卷积不能相消与秩零邻的独立检测](results/R1200-the-two-original-convolutions-cannot-cancel.md) 已登记。原X与Y之间的抵消已排除，各完整卷积内部非零仍缺。M3/M5的独立控制仅支付三次旧右线；四条目Waldsp关系容许原M1=0且矩阵可逆，不能把非零旧矩阵或异端j奇乘积当原entry。
+
+
+## R1201 后的原门
+
+[原树的完整E289谱与真实反对称斜率](results/R1201-the-actual-e289-jacquet-langlands-tree-and-antisymmetric-slopes.md) 已登记。原η的两个Hecke因子仍是E17与E4913，E289有理rank1点不在该η分量。逐斜率正密度非零不推出先tame求和再中心wild加权的原Z非零；继续精确Fermat权或新同对象算术。

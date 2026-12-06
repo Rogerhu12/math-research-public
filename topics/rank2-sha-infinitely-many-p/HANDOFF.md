@@ -44,9 +44,11 @@ R1191–R1194 的四源Mehler、真实双log Eisenstein范壳、第一wild RMS�
 
 - [R1200](results/R1200-the-two-original-convolutions-cannot-cancel.md)：M1=0⇔原X=Y=0；X+Y真转置平方∼M1M3。秩零两邻四种零模式可独立Cheb实现，三次旧右单位仍不付平凡旧M1。
 
+- [R1201](results/R1201-the-actual-e289-jacquet-langlands-tree-and-antisymmetric-slopes.md)：ρ_p^jW_j是全部E289 JL旧包，旧η两因子1/3不变；同norm分量A₂谱界给每split p≥cp²真反对称单位斜率，仍缺tame中心非零。
+
 ## 当前接续
 
-R1198/R1199已推；R1201完整E289树、R1202/1203真两范壳与p+1系数、R1204完整Y密度一全局赋值、R1205全原导数固定权二收敛均已根审，依次独立推送。arithmetic继续同一移动B_{3q₁q₂}表示的四真实周期及旧标记；projective继续原标量对应的真等权CM切向；global推进E24/E−3低阶旧标签有限族并核Gaussian原V₅。共享卷写满导致R1200重基中断，原完整稿及提交保留，改用可用接口发布并持续恢复实际pull。
+R1200已确推6cfb19f4；R1202/1203原两谐范壳与权p+1、R1204完整Y全局赋值及R1205全导数固定权二收敛已根审，依次独立推。arithmetic继续移动B_{3q₁q₂}同一CM点四周期的额外约束；projective继续等权真切向在E289原线的非零；global推进E24/E−3固定低阶标记族。Gaussian原V₅表达及尾界已根核，公开计算待配置。共享卷写满时用可用接口保全与发布，实际pull持续恢复。
 
 ## 公共计算回执
 
@@ -73,4 +75,4 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 - 公开最后成功实际 pull：2026-12-06 02:32:27 UTC回收成功回执，读到9f25423d2b1a6d30ca2481c685d614ca9b4dfb39；根/题README diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。后续非快进已立即再次pull/rebase，因共享卷写满中断；c7a252f1297576106513a954792df5888a56d1b2所取两README仍同。
 - 私库最后确证实际pull：2026-12-06 02:20:03 UTC回收成功回执，bad2f9918ce4688b1e25e51727c85de602abd8a6；根README blob仍 f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。
-- 本次API根/题规则核验：2026-12-06 02:35:14 UTC，读到c7b2cf203ed84707f4c6d55d2f0e7b7ad30460e7，hash仍同上。
+- 本次API根/题规则核验：2026-12-06 02:36:22 UTC，读到10b4b20e3ca97501f2f6a211176c5d2df64f5f92，hash仍同上。
