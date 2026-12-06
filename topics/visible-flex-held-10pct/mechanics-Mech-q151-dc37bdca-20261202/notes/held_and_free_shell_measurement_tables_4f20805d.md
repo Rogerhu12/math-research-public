@@ -202,6 +202,7 @@ H150/.6 mm的45°固定双零面，规范F5实场 $C=4.86×10^{-18}$、$S=5.33×
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [.1 mm，30°满幅](../results/source_receipts/H010_fixed30_full_amplitude_at_its_measured_fifty_third_iterate_4f20805d.json) | 8.97742221 | .0002351128574 | .000001511370421 | .0002336014870 | .0152399988 | .0860283408 | .0836970128 |
 | [.2 mm，60°零幅](../results/source_receipts/H020_fixed60_measured_zero_endpoint_and_full_amplitude_source_state_4f20805d.json) | 0 | .001702985420 | .00002117129976 | .001681814120 | .0267587922 | .1818334676 | .1674484766 |
+| [.2 mm，90°零幅](../results/source_receipts/H020_fixed90_measured_zero_endpoint_and_full_amplitude_source_state_4f20805d.json) | 0 | .001702985420 | .00002117135769 | .001681814062 | .0267587191 | .1818334998 | .1674482620 |
 | [.2 mm，60°满幅](../results/source_receipts/H020_fixed60_full_amplitude_at_the_measured_eighty_first_material_field_4f20805d.json) | 8.97742221 | .004815172742 | .00006217861116 | .004752994131 | .0490253805 | .296700364 | .279793061 |
 | [.2 mm，30°第4控制](../results/source_receipts/H020_fixed30_fourth_control_measured_membrane_energy_and_middle_surface_peak_4f20805d.json) | 7.48118517 | .001557097289 | .00002063731493 | .001536459974 | .0318167519 | .160950307 | .156858631 |
 
