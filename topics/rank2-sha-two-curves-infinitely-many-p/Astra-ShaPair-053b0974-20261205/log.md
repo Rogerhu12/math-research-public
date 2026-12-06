@@ -209,3 +209,5 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 2026-12-06 16:48:59 UTC — R127 inert附录root/global/original全文审核后登记；区分Frobenius graph与独立translation，保研究处真实usual条件及同Q的Z非幂。主目标未成，继续整p^a母项与原系数非消失。
 
 2026-12-06 16:49:20 UTC — 登记R126固定q的原互反与第二惯星条件密度，root/global全文核Sah restriction、四真实characters、唯一同Frob平方和h=4常数。保母项非零前件，不把relaxed rank-zero类当作原源供给。继续跨division真母的统一结构，主目标未成。
+
+2026-12-06 16:50:38 UTC — 登记R128跨q真实母家族：root/global全文核两star行、local j≠c transport、可分单位和同Frob realization，得到统一交替A_p。未用原angular对称性直接冒充MW交替；原系数非零仍缺，主目标未成。

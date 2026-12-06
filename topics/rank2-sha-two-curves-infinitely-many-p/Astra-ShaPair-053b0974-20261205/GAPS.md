@@ -193,3 +193,6 @@ R110 pays a genuine global fourth-moment estimate for the same primitive one-ray
 
 
 [R126固定首惯素数的真实第二星选择](results/R126-supplement-a-single-frobenius-for-the-second-inert-neighbour.md)以原q母项z_q和唯一rank-zero relaxed类e_q，从同一实际derived类的q有限行及s奇异行证明2hνc_(q,s)=inv_s(F_s loc_s z_q cup loc_s e_q)。同一有理Frob平方同时给两个独立值：固定old/torsion共轭类内，若z_q≠0，c≠0的相对密度精确为(1−1/p)²；若z_q=0则全admissible s皆零。是有前件的实际密度，尚未供无穷p的首母非零。
+
+
+[R128跨division素数的同一交替母映射](results/R128-supplement-a-fixed-alternating-map-for-all-division-mothers.md)用两个原finite/singular行和rank-zero Green互反，将同一Hamilton对称系数的全部真实母类统一为d_q z_q=A_p λ_q，其中A_p:S∨→S交替、d_q为逐q显式单位。对任意有限q列表，同一新惯Frob可实现指定projective λ_s并使全部Green行非零；未把两place任意独立。D=2时A_p=a_p P∧P′，D≥3时A_p=0；a_p非零的跨p供给仍缺。
