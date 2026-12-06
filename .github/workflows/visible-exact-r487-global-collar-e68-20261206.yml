@@ -1,4 +1,4 @@
-name: Visible exact R500 full negative-band energy and forcing
+name: Visible exact R495 full material polar carrier residual
 on:
   push:
     paths:
@@ -7,7 +7,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: visible-exact-r487-global-collar-e68-20261206
+  group: visible-exact-r495-material-cap-e68-20261206
   cancel-in-progress: false
 jobs:
   scalar:
@@ -34,14 +34,14 @@ jobs:
           git rev-parse HEAD
           node --version
           du -sb topics/visible-flex-exact-nearby
-      - name: Price the final full-angle negative Jacobi dynamics in the physical kinetic gradient and mass components
+      - name: Evaluate the full material residual of the polar carrier on both final caps
         shell: bash
         run: |
           set -euo pipefail
           task_output="$RUNNER_TEMP/r487-adaptive"
           mkdir -p "$task_output"
-          receipt="2026-12-06-e68bc6c3-R500-negative-arrow-receipt.json"
-          sync_receipt="2026-12-06-e68bc6c3-R500-negative-arrow-ci-sync.json"
+          receipt="2026-12-06-e68bc6c3-R495-material-polar-carrier-observation.json"
+          sync_receipt="2026-12-06-e68bc6c3-R495-material-polar-carrier-ci-sync.json"
           notes="topics/visible-flex-exact-nearby/notes"
           root_rule=b9484a599d60e395cafa7258690df32bca330fc2
           topic_rule=7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
@@ -72,7 +72,7 @@ jobs:
             test "$(wc -c < "$notes/$receipt")" -lt 100000
             git add "$notes/$receipt" "$notes/$sync_receipt"
             if ! git diff --cached --quiet; then
-              git commit -m "Record R500 continuous angular energy and forcing on the final scalar for run $GITHUB_RUN_ID"
+              git commit -m "Record the R495 full material polar trial observation on the final scalar for run $GITHUB_RUN_ID"
               until git -c "http.https://github.com/.extraheader=$task_header" push origin main; do
                 sync_rules
                 sleep 15
@@ -81,7 +81,7 @@ jobs:
             task_last_receipt="$new_hash"
           }
           sync_rules
-          node --max-old-space-size=5600 "$notes/2026-12-06-e68bc6c3-R500-negative-arrow-prices.mjs" "$task_output" &
+          node --max-old-space-size=5600 "$notes/2026-12-06-e68bc6c3-R495-material-polar-carrier-observer.mjs" "$task_output" &
           task_pid=$!
           trap 'kill "$task_pid" 2>/dev/null || true' EXIT
           while kill -0 "$task_pid" 2>/dev/null; do
