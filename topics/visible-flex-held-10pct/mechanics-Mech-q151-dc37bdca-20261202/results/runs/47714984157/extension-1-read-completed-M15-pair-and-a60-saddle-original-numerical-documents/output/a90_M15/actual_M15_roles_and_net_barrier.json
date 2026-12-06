@@ -1,0 +1,341 @@
+{
+  "physical_archives": {
+    "minimum": {
+      "run_id": 47687488868,
+      "job_id": 146202253105,
+      "source_commit": "177e2b3396a6dcb0d84cc879b0427b2c32982cec",
+      "archive_id": 16009050718,
+      "archive_name": "q151-extension-47687488868-1-a90-M15-minimum-from-the-measured-common-negative-section",
+      "archive_bytes": 3077237368,
+      "archive_sha256": "67845bb8170979c9c3b06a27245366f1c21a9ea825a7ad91971969151c6707d1"
+    },
+    "saddle": {
+      "run_id": 47687488868,
+      "job_id": 146202253149,
+      "source_commit": "177e2b3396a6dcb0d84cc879b0427b2c32982cec",
+      "archive_id": 16012187137,
+      "archive_name": "q151-extension-47687488868-1-a90-M15-saddle-from-the-measured-common-negative-section",
+      "archive_bytes": 3661775159,
+      "archive_sha256": "e6293d70f7a05f6f10339b40094054496f3ee5314ba468cdceb2ced67269b135"
+    }
+  },
+  "branches": {
+    "minimum": {
+      "member": "minimum/actual_independent_branch.json",
+      "sha256": "b17c5b2ac60fa169fb253a402f7168ee34b2e32b755293914c8218007bc200af"
+    },
+    "saddle": {
+      "member": "saddle/actual_independent_branch.json",
+      "sha256": "fe5d99495cda52401bbca6be4389dca32b5154090ed97fefc9c52ca9e07c2c1b"
+    }
+  },
+  "accepted_roles": [
+    "minimum",
+    "saddle"
+  ],
+  "accepted_pair": {
+    "common_M15_middle": "e7f00c0e3cc6fb70b453e737f5dac2838fb84608e71db70640d559b6f02f19af",
+    "by_rule": {
+      "G3": {
+        "M13_barrier_J": 5.87552491359367e-11,
+        "M15_saddle_minus_well_J": {
+          "energy_J": 6.005194063544136e-11,
+          "membrane_J": 9.413090025791376e-10,
+          "bending_J": -8.812570619436962e-10
+        },
+        "endpoint_comparisons": {
+          "well": {
+            "energy_J": {
+              "M13": 7.710872953856482e-09,
+              "M15": 7.70803161880211e-09,
+              "absolute_difference": 2.8413350543716302e-12,
+              "relative_to_M15": 0.0003686200569599112,
+              "within_2pct": true
+            },
+            "membrane_J": {
+              "M13": 5.656840700841972e-10,
+              "M15": 5.628558016687531e-10,
+              "absolute_difference": 2.828268415444057e-12,
+              "relative_to_M15": 0.00502485433579758,
+              "within_2pct": true
+            },
+            "bending_J": {
+              "M13": 7.145188883772284e-09,
+              "M15": 7.145175817133357e-09,
+              "absolute_difference": 1.3066638927469927e-14,
+              "relative_to_M15": 1.8287358158685954e-06,
+              "within_2pct": true
+            },
+            "mid_abs": {
+              "M13": 1.0663506612557236e-05,
+              "M15": 1.1526558368547799e-05,
+              "absolute_difference": 8.630517559905625e-07,
+              "relative_to_M15": 0.07487506056843021,
+              "within_2pct": false
+            },
+            "exterior_abs": {
+              "M13": 3.500791808113875e-05,
+              "M15": 3.481445565146393e-05,
+              "absolute_difference": 1.9346242967482343e-07,
+              "relative_to_M15": 0.005556956903523736,
+              "within_2pct": true
+            },
+            "interior_abs": {
+              "M13": 4.15825335747848e-05,
+              "M15": 4.1507996040001035e-05,
+              "absolute_difference": 7.453753478376708e-08,
+              "relative_to_M15": 0.0017957391802759077,
+              "within_2pct": true
+            },
+            "C_mm": {
+              "M13": 7.896424299459699,
+              "M15": 7.896424299459699,
+              "absolute_difference": 0.0,
+              "relative_to_M15": 0.0,
+              "within_2pct": true
+            },
+            "k_N_per_mm": {
+              "M13": 3.28187097981886e-07,
+              "M15": 3.33523848357669e-07,
+              "absolute_difference": 5.336750375782974e-09,
+              "relative_to_M15": 0.016001105774181026,
+              "within_2pct": true
+            }
+          },
+          "saddle": {
+            "energy_J": {
+              "M13": 7.769628202992419e-09,
+              "M15": 7.768083559437552e-09,
+              "absolute_difference": 1.544643554866965e-12,
+              "relative_to_M15": 0.0001988448686279071,
+              "within_2pct": true
+            },
+            "membrane_J": {
+              "M13": 1.505704509089849e-09,
+              "M15": 1.5041648042478907e-09,
+              "absolute_difference": 1.5397048419582579e-12,
+              "relative_to_M15": 0.001023627755156881,
+              "within_2pct": true
+            },
+            "bending_J": {
+              "M13": 6.26392369390257e-09,
+              "M15": 6.2639187551896605e-09,
+              "absolute_difference": 4.938712909534214e-15,
+              "relative_to_M15": 7.884382129705127e-07,
+              "within_2pct": true
+            },
+            "mid_abs": {
+              "M13": 1.585426945137782e-05,
+              "M15": 1.595250071462168e-05,
+              "absolute_difference": 9.823126324386055e-08,
+              "relative_to_M15": 0.006157734451867106,
+              "within_2pct": true
+            },
+            "exterior_abs": {
+              "M13": 3.489632773613172e-05,
+              "M15": 3.4773043121301045e-05,
+              "absolute_difference": 1.2328461483067127e-07,
+              "relative_to_M15": 0.0035454076998843505,
+              "within_2pct": true
+            },
+            "interior_abs": {
+              "M13": 4.505409659953512e-05,
+              "M15": 4.502673627107869e-05,
+              "absolute_difference": 2.7360328456428812e-08,
+              "relative_to_M15": 0.0006076462724659602,
+              "within_2pct": true
+            },
+            "C_mm": {
+              "M13": 6.789621076298568,
+              "M15": 6.789621076298568,
+              "absolute_difference": 0.0,
+              "relative_to_M15": 0.0,
+              "within_2pct": true
+            },
+            "k_N_per_mm": {
+              "M13": -2.5181812276804406e-07,
+              "M15": -2.524486121490441e-07,
+              "absolute_difference": 6.304893810000255e-10,
+              "relative_to_M15": 0.002497495928509159,
+              "within_2pct": true
+            }
+          }
+        },
+        "absolute_barrier_difference_J": 1.2966914995046653e-12,
+        "relative_to_M15": 0.021592832567668696,
+        "adjacent_barrier_within_2pct": false,
+        "two_percent_of_actual_M15_barrier_J": 1.2010388127088272e-12,
+        "endpoint_local_correction_scales_J": {
+          "minimum": {
+            "fixed_face_residual_J": 1.509329574314779e-26,
+            "radial_residual_J": 1.4419189665406037e-15
+          },
+          "saddle": {
+            "fixed_face_residual_J": 5.5625093049604394e-27,
+            "radial_residual_J": 7.645575813956668e-15
+          }
+        },
+        "combined_local_quadratic_scale_J": 9.087494780517927e-15,
+        "local_scale_over_2pct": 0.007566362289343472,
+        "scope": "The two-rule measurements use the connected M15 equilibria. The local residual-energy scales use the measured tangent at each final field.",
+        "same_angle_reference_J": 8.093697245079847e-09,
+        "same_angle_ratio": 0.0074195931497125,
+        "same_angle_local_dR_dlnh": -0.23260296847682527,
+        "whole_family_reference_J": 8.093697245079847e-09,
+        "whole_family_ratio": 0.0074195931497125,
+        "whole_family_local_dR_dlnh": -0.23260296847682527
+      },
+      "G5": {
+        "M13_barrier_J": 5.875524475441227e-11,
+        "M15_saddle_minus_well_J": {
+          "energy_J": 6.005193617756817e-11,
+          "membrane_J": 9.41308998426927e-10,
+          "bending_J": -8.812570622493601e-10
+        },
+        "endpoint_comparisons": {
+          "well": {
+            "energy_J": {
+              "M13": 7.710872913392618e-09,
+              "M15": 7.708031578468787e-09,
+              "absolute_difference": 2.841334923830949e-12,
+              "relative_to_M15": 0.00036862004195309546,
+              "within_2pct": true
+            },
+            "membrane_J": {
+              "M13": 5.65684026684239e-10,
+              "M15": 5.628557583993862e-10,
+              "absolute_difference": 2.8282682848528143e-12,
+              "relative_to_M15": 0.005024854490066275,
+              "within_2pct": true
+            },
+            "bending_J": {
+              "M13": 7.145188886708379e-09,
+              "M15": 7.145175820069401e-09,
+              "absolute_difference": 1.3066638977927944e-14,
+              "relative_to_M15": 1.8287358221789743e-06,
+              "within_2pct": true
+            },
+            "mid_abs": {
+              "M13": 1.0667117454673228e-05,
+              "M15": 1.1530352470057064e-05,
+              "absolute_difference": 8.632350153838356e-07,
+              "relative_to_M15": 0.07486631632689052,
+              "within_2pct": false
+            },
+            "exterior_abs": {
+              "M13": 3.500855502860512e-05,
+              "M15": 3.481456692671223e-05,
+              "absolute_difference": 1.9398810189289226e-07,
+              "relative_to_M15": 0.005572038345364299,
+              "within_2pct": true
+            },
+            "interior_abs": {
+              "M13": 4.1589251467025776e-05,
+              "M15": 4.150993962578004e-05,
+              "absolute_difference": 7.931184124573473e-08,
+              "relative_to_M15": 0.001910671081691421,
+              "within_2pct": true
+            },
+            "C_mm": {
+              "M13": 7.896424299459699,
+              "M15": 7.896424299459699,
+              "absolute_difference": 0.0,
+              "relative_to_M15": 0.0,
+              "within_2pct": true
+            },
+            "k_N_per_mm": {
+              "M13": 3.281870893456927e-07,
+              "M15": 3.3352384276809996e-07,
+              "absolute_difference": 5.336753422407278e-09,
+              "relative_to_M15": 0.01600111517699782,
+              "within_2pct": true
+            }
+          },
+          "saddle": {
+            "energy_J": {
+              "M13": 7.76962815814703e-09,
+              "M15": 7.768083514646355e-09,
+              "absolute_difference": 1.5446435006750543e-12,
+              "relative_to_M15": 0.00019884486279823097,
+              "within_2pct": true
+            },
+            "membrane_J": {
+              "M13": 1.5057044616140514e-09,
+              "M15": 1.5041647568263131e-09,
+              "absolute_difference": 1.539704787738223e-12,
+              "relative_to_M15": 0.0010236277513820341,
+              "within_2pct": true
+            },
+            "bending_J": {
+              "M13": 6.2639236965329795e-09,
+              "M15": 6.263918757820041e-09,
+              "absolute_difference": 4.938712938485536e-15,
+              "relative_to_M15": 7.884382172613456e-07,
+              "within_2pct": true
+            },
+            "mid_abs": {
+              "M13": 1.585426945137782e-05,
+              "M15": 1.595250071462168e-05,
+              "absolute_difference": 9.823126324386055e-08,
+              "relative_to_M15": 0.006157734451867106,
+              "within_2pct": true
+            },
+            "exterior_abs": {
+              "M13": 3.489632773613172e-05,
+              "M15": 3.4773043121301045e-05,
+              "absolute_difference": 1.2328461483067127e-07,
+              "relative_to_M15": 0.0035454076998843505,
+              "within_2pct": true
+            },
+            "interior_abs": {
+              "M13": 4.506327269209655e-05,
+              "M15": 4.5037684931195876e-05,
+              "absolute_difference": 2.5587760900673724e-08,
+              "relative_to_M15": 0.0005681411231452988,
+              "within_2pct": true
+            },
+            "C_mm": {
+              "M13": 6.789621076298568,
+              "M15": 6.789621076298568,
+              "absolute_difference": 0.0,
+              "relative_to_M15": 0.0,
+              "within_2pct": true
+            },
+            "k_N_per_mm": {
+              "M13": -2.5181812975926395e-07,
+              "M15": -2.5244862081041856e-07,
+              "absolute_difference": 6.304910511546034e-10,
+              "relative_to_M15": 0.002497502458641212,
+              "within_2pct": true
+            }
+          }
+        },
+        "absolute_barrier_difference_J": 1.2966914231558947e-12,
+        "relative_to_M15": 0.02159283289920403,
+        "adjacent_barrier_within_2pct": false,
+        "two_percent_of_actual_M15_barrier_J": 1.2010387235513634e-12,
+        "endpoint_local_correction_scales_J": {
+          "minimum": {
+            "fixed_face_residual_J": 9.676205423707039e-20,
+            "radial_residual_J": 1.4419189665406037e-15
+          },
+          "saddle": {
+            "fixed_face_residual_J": 1.1834627708080448e-19,
+            "radial_residual_J": 7.645575813956668e-15
+          }
+        },
+        "combined_local_quadratic_scale_J": 9.08770988882859e-15,
+        "local_scale_over_2pct": 0.00756654195291643,
+        "scope": "The two-rule measurements use the connected M15 equilibria. The local residual-energy scales use the measured tangent at each final field.",
+        "same_angle_reference_J": 8.093697245079847e-09,
+        "same_angle_ratio": 0.00741959259892921,
+        "same_angle_local_dR_dlnh": -0.23260296745078973,
+        "whole_family_reference_J": 8.093697245079847e-09,
+        "whole_family_ratio": 0.00741959259892921,
+        "whole_family_local_dR_dlnh": -0.23260296745078973
+      }
+    }
+  },
+  "new_source_integrations": 0,
+  "new_equilibria": 0
+}

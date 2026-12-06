@@ -1,0 +1,78 @@
+{
+  "common_negative": "e7f00c0e3cc6fb70b453e737f5dac2838fb84608e71db70640d559b6f02f19af",
+  "role": "minimum",
+  "accepted": true,
+  "parent": "54447230c9fad18fe84fa89d3b3058be4a7d7758c001fb32b5bd77843652d277",
+  "C_mm": 8.120859933087063,
+  "G5_state": "2be8a82a167c8cb3c02aa54db495d5677b77d36d27ae2e0d35d4a7f5ceb7cd41",
+  "by_rule": {
+    "G3": {
+      "state": "points/minimum-M15-02/G3/states/d6b6e2010da6a7582d2a561805c541950412687582404d12c09fa0cb85586c9d.npz",
+      "state_sha256": "d6b6e2010da6a7582d2a561805c541950412687582404d12c09fa0cb85586c9d",
+      "x_sha256": "08c2ecd84ca0070ff394975b808e860db2235b1abebd281b0408836774ed4b9a",
+      "index": "89b145d9ab440388a413285d4bb43b515c6251d2c3f3e0a2ee6d85120d085bbc",
+      "C_mm": 8.120859933087063,
+      "force_N": 9.530229946370544e-08,
+      "relaxed_force_N": 9.528384417069957e-08,
+      "k_N_per_mm": 5.157055241432427e-07,
+      "fixed_section_positive": true,
+      "section_g_inf": 5.220689324710098e-12,
+      "fixed_lambda_min": 2.409669148746609e-05,
+      "source_observables": {
+        "energy_J": 7.71801176852573e-09,
+        "membrane_J": 3.8355735151149865e-10,
+        "bending_J": 7.3344544170142315e-09,
+        "mid_abs": 9.933651963537391e-06,
+        "exterior_abs": 3.454072810310819e-05,
+        "interior_abs": 4.0239707117670365e-05
+      },
+      "fixed_gradient_l2": 2.3651441985283913e-11
+    },
+    "G5": {
+      "state": "points/minimum-M15-02/G5/states/2be8a82a167c8cb3c02aa54db495d5677b77d36d27ae2e0d35d4a7f5ceb7cd41.npz",
+      "state_sha256": "2be8a82a167c8cb3c02aa54db495d5677b77d36d27ae2e0d35d4a7f5ceb7cd41",
+      "x_sha256": "08c2ecd84ca0070ff394975b808e860db2235b1abebd281b0408836774ed4b9a",
+      "index": "3baeee94a8c3b6c132ea1398076307632a5dee0fa7bb3bb241bd6dc6bd680238",
+      "C_mm": 8.120859933087063,
+      "force_N": 9.530212070180323e-08,
+      "relaxed_force_N": 9.528383518038717e-08,
+      "k_N_per_mm": 5.157055133221676e-07,
+      "fixed_section_positive": true,
+      "section_g_inf": 2.263511555599086e-11,
+      "fixed_lambda_min": 2.409669148989289e-05,
+      "source_observables": {
+        "energy_J": 7.718011726680435e-09,
+        "membrane_J": 3.835573066424109e-10,
+        "bending_J": 7.334454420038023e-09,
+        "mid_abs": 9.936910736283214e-06,
+        "exterior_abs": 3.454068374302889e-05,
+        "interior_abs": 4.024304258207719e-05
+      },
+      "fixed_gradient_l2": 7.063258401266239e-11
+    }
+  },
+  "force_interval_N": [
+    9.472434308704e-08,
+    9.58616127951504e-08
+  ],
+  "slope_interval_N_per_mm": [
+    5.157054664489502e-07,
+    5.1570557101646e-07
+  ],
+  "local_position_and_energy_resolution": {
+    "maximum_linearized_force_N": 9.58616127951504e-08,
+    "minimum_measured_abs_k_N_per_mm": 5.157054664489502e-07,
+    "linearized_distance_mm": 0.18588442246935102,
+    "local_energy_correction_scales": {
+      "G3": {
+        "fixed_face_residual_J": 1.1607209817045175e-20,
+        "radial_residual_J": 8.909590265703543e-12
+      },
+      "G5": {
+        "fixed_face_residual_J": 1.0351964555794681e-19,
+        "radial_residual_J": 8.909590265703543e-12
+      }
+    },
+    "scale_scope": "Local linear/quadratic estimates at this solved field, not a bound on the continuum."
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "contract": "19ffc3da7e782976aec453ecc28335ab7d29b93a555d835a812e1bde14df37df",
+  "role": "saddle",
+  "affine_coefficient": 0.16821778205495375,
+  "source_archive": {
+    "run_id": 47632287468,
+    "job_id": 146027390557,
+    "source_commit": "c19402d15808d61214b04e4561312ed516f8e82a",
+    "archive_id": 15984163754,
+    "archive_name": "q151-extension-47632287468-1-a60-M11-measured-saddle-source-108-with-original-full-natural-reference",
+    "archive_bytes": 2034294762,
+    "archive_sha256": "596836045994d3441e36c7c2ea663f0f8d6141a09d322069a890035c97951505"
+  },
+  "direction": {
+    "M9_recipe": {
+      "chord_norm": 0.703445970847181,
+      "raw_coefficient_norm": 3.042840228507857,
+      "raw_rows": [
+        -5.623509088025929e-15,
+        -3.902838572565872e-15,
+        6.3142542466577666e-18,
+        2.7995130167994752e-15,
+        -1.5670229072551199e-15,
+        -4.344059834071601e-13,
+        2.6367796834847468e-15,
+        1.1620058507666293e-14
+      ],
+      "feasible_rows": [
+        0.0,
+        7.888609052210118e-31,
+        1.4328918786241035e-31,
+        -3.1107331572250975e-29,
+        1.1064301419046967e-28,
+        -1.599491033297968e-16,
+        1.1102230246251565e-16,
+        4.139542888028874e-17
+      ],
+      "correction_coefficient_l2": 2.902046003253755e-14,
+      "field_units": "One unit of the original final chord coefficient",
+      "formula": "(F55/2+F65/2-F60)/norm minus its representation using actual 55/65 and the legacy 60 seed"
+    },
+    "M11": "ba176adb81195f762dd4383c9731e9d202e6de5fa024f4b1eeae116fadf14dea",
+    "retained_map": "16c3669649fdb14ac176f77b2a91740d8b4fa31b67d8a5bd6dfcdf2983353407",
+    "eight_constraint_actions": [
+      0.0,
+      7.888609052210118e-31,
+      1.4328918786241035e-31,
+      -3.1107331572250975e-29,
+      1.1064301419046967e-28,
+      -1.599491033297968e-16,
+      1.1102230246251565e-16,
+      4.139542888028874e-17
+    ]
+  },
+  "sources": {
+    "G3": {
+      "role": "saddle",
+      "order": 3,
+      "state": {
+        "member": "points/saddle-M11-03/G3/states/b014ee3e36aae896c486c0a2f53e0bfd4995fe57bab3569de8a3569f60fa875d.npz",
+        "sha": "b014ee3e36aae896c486c0a2f53e0bfd4995fe57bab3569de8a3569f60fa875d",
+        "x": "1fb5b9bbf3b211103917d6a49df0e7c952ecd086f1d9d0c7ef5657c0de75a140",
+        "index": "94430727625d5d8e6b02d079ff139d8b4f7f5fa5e9dd5b7c6726c21489ac6d95",
+        "h": 0.0019089911941051888,
+        "C": 5.962733221715059,
+        "observed": {
+          "energy_J": 4.7492506617186484e-09,
+          "membrane_J": 1.7449364129755075e-09,
+          "bending_J": 3.004314248743141e-09,
+          "mid_abs": 1.8186178453175765e-05,
+          "exterior_abs": 3.081952075610282e-05,
+          "interior_abs": 3.552378980316501e-05
+        },
+        "k": -3.7568909019551715e-07,
+        "reaction": 2.6742233594745516e-10
+      },
+      "original_source": {
+        "completed_blocks": 328,
+        "contract_sha256": "bf53677b8b916a01b0ee5443603d8a814e2414da6bbac8152ce62bcae1385a45",
+        "index_sha256": "94430727625d5d8e6b02d079ff139d8b4f7f5fa5e9dd5b7c6726c21489ac6d95",
+        "resumed_blocks": 0
+      },
+      "source_coverage": {
+        "direct_original_chord": {
+          "contract_sha256": "7b3288071ab7b0dde3695de215a0683efb88cba426d901e56f12f74a77b2b0ed",
+          "resumed_blocks": 0,
+          "completed_blocks": 328,
+          "index_sha256": "624aa4210047f5386a82863cd608cc2b4ca35925d14a4f5e90ec3c4aaa40dce7"
+        },
+        "direct_section_relaxed_chord": {
+          "contract_sha256": "82b5e03c7d3d522dbdc7da2afb24f9d74cf2b951d109d64705681eb5c795b816",
+          "resumed_blocks": 0,
+          "completed_blocks": 328,
+          "index_sha256": "4b70eb3ad89bd89584bc032ba8813f78bbf6df9879211fe50eede0351a6a3779"
+        }
+      },
+      "original_section": {
+        "radial_slope": -3.7568909019551715e-07,
+        "reaction_N": 2.6742233594745516e-10,
+        "H_sha256": "ab1762ebcd7b906d4993ae63eec182abcf700afab8ff3eacd2dc97be6720354b",
+        "g_sha256": "eca4ab1feaaca45e7be6b04d5482c628ec9f86813f14097e4d2437d98d1d9e59",
+        "fixed_section_force_inf": 4.46701616933904e-16,
+        "tangent_sha256": "aa7d9b51021186a53af3ad294a24f2785b96e3d31d76346b0dd2b697251af60f",
+        "measured_delta": "ba176adb81195f762dd4383c9731e9d202e6de5fa024f4b1eeae116fadf14dea",
+        "fixed_response": "34e0ac2c32123ac7930145be3a37f3c9d582bf4ccaee0e7e8dc1dd9a2be1bcbc"
+      },
+      "unit_original_coefficient": {
+        "work_Nmm": -2.090887073487221e-17,
+        "abs_work_sum_Nmm": 5.753996593379255e-16,
+        "quadratic_Nmm": 7.66715458786584e-25,
+        "abs_quadratic_sum_Nmm": 8.327616158278342e-25,
+        "six_jet_rms": [
+          6.08367837450696e-14,
+          2.2613206656885468e-13,
+          1.575143202587263e-13,
+          2.7551330172893715e-11,
+          2.2264993262673067e-11,
+          1.4304625355720301e-11
+        ],
+        "six_jet_max": [
+          2.3148974057085603e-13,
+          6.285945630581718e-12,
+          2.936927282446334e-12,
+          4.885983904929581e-10,
+          5.094077205001634e-10,
+          1.8536434064729134e-10
+        ]
+      },
+      "relaxed_unit_coefficient": {
+        "work_Nmm": -2.0908870734880248e-17,
+        "quadratic_Nmm": 7.278248949029715e-25,
+        "amplitude_coupling_N": 1.1414645702788853e-18,
+        "reciprocal_coupling_N": 1.1414645702788514e-18,
+        "absolute_sums": [
+          1.2729050232594223e-15,
+          9.636228778593423e-25,
+          1.0481436987820928e-12
+        ],
+        "other_assembly": [
+          -2.090887991835504e-17,
+          7.278248950097827e-25,
+          1.1414638563485084e-18
+        ],
+        "work_arithmetic_or_assembly_spread_Nmm": 9.183474791819852e-24,
+        "local_quadratic_spread_Nmm": 1.06811202351971e-34,
+        "coupling_spread_N": 7.139303768633196e-25,
+        "fixed_section_correction_l2": 9.303708636803191e-11,
+        "six_jet_rms": [
+          6.337178100574096e-14,
+          3.674564062513997e-13,
+          2.0154718452745877e-13,
+          2.944605972131453e-11,
+          2.2333690955270725e-11,
+          1.4342128805325069e-11
+        ],
+        "other_assembly_six_jet_rms_difference": [
+          6.587609188703347e-18,
+          1.0188902643001253e-17,
+          1.0696983862205504e-17,
+          4.03622944905488e-17,
+          2.5740737794262833e-17,
+          4.963789039554997e-17
+        ],
+        "six_jet_max": [
+          2.6755593043095326e-13,
+          5.497673960358743e-12,
+          3.0454681249390024e-12,
+          4.479619890076496e-10,
+          5.090659072995509e-10,
+          1.8623351801843764e-10
+        ],
+        "positive_weight_area": 85842.5235607425,
+        "work_N_per_rms_displacement_mm": -0.00032993976819092516,
+        "quadratic_N_per_mm_of_rms_displacement": 181.23208249396907
+      }
+    },
+    "G5": {
+      "role": "saddle",
+      "order": 5,
+      "state": {
+        "member": "points/saddle-M11-03/G5/states/0f54c18ef7f010636ca6fabbccc900eb4835e1ffd5f1bc1ca3a1bd5de171f9fa.npz",
+        "sha": "0f54c18ef7f010636ca6fabbccc900eb4835e1ffd5f1bc1ca3a1bd5de171f9fa",
+        "x": "1fb5b9bbf3b211103917d6a49df0e7c952ecd086f1d9d0c7ef5657c0de75a140",
+        "index": "3e7ffef0258e65f319337257d37bfd12199deb2fdd43d632f945e2ae435d034f",
+        "h": 0.0019089911941051888,
+        "C": 5.962733221715059,
+        "observed": {
+          "energy_J": 4.749250615036158e-09,
+          "membrane_J": 1.7449363649341027e-09,
+          "bending_J": 3.004314250102055e-09,
+          "mid_abs": 1.8187251976555202e-05,
+          "exterior_abs": 3.0819728738039935e-05,
+          "interior_abs": 3.5521634248686666e-05
+        },
+        "k": -3.7568910111103725e-07,
+        "reaction": 2.6743828838466086e-10
+      },
+      "original_source": {
+        "completed_blocks": 556,
+        "contract_sha256": "c15c532371848257e89abb3e55ee49bb7e3fdfcce22ebe694f0a7094f84880ea",
+        "index_sha256": "3e7ffef0258e65f319337257d37bfd12199deb2fdd43d632f945e2ae435d034f",
+        "resumed_blocks": 0
+      },
+      "source_coverage": {
+        "direct_original_chord": {
+          "contract_sha256": "88767c3e2e14637e2db00d3d09930dd4d0b0f5e2c01e666e8c56cb85b0c383e0",
+          "resumed_blocks": 0,
+          "completed_blocks": 556,
+          "index_sha256": "4fee19d905292bfc8eb5cfea657cb7965cf24c9981731e966db0df6132ba5cc1"
+        },
+        "direct_section_relaxed_chord": {
+          "contract_sha256": "c99882ecf1b14f2bdfc1867c3efc1f0f647328a69dd9537daad20f8bf1399a8f",
+          "resumed_blocks": 0,
+          "completed_blocks": 556,
+          "index_sha256": "c6146865997cbde1aeeb20208959a8b0d7b132abdc687cb30edbe6037de4cebf"
+        }
+      },
+      "original_section": {
+        "radial_slope": -3.7568910111103725e-07,
+        "reaction_N": 2.6743828838466086e-10,
+        "H_sha256": "f668b0e2173bcd7a07cce1117d1d8ea81f083f75ee9516db11d79b143889f917",
+        "g_sha256": "1989a95dafb976d51c4b3c73c3d53473a0252833d4208f61866db93534a63d21",
+        "fixed_section_force_inf": 1.3175673347195384e-11,
+        "tangent_sha256": "07f1a5bfc738bda14ba6ba8df8aa281ecab76d882cc6d360963c71af84f8cea5",
+        "measured_delta": "ba176adb81195f762dd4383c9731e9d202e6de5fa024f4b1eeae116fadf14dea",
+        "fixed_response": "fb03530ff7a029451741e5eef8081c9f5896be9bdcf138cd00ab00a22071a780"
+      },
+      "unit_original_coefficient": {
+        "work_Nmm": -2.0686729396177813e-17,
+        "abs_work_sum_Nmm": 5.735632566304411e-16,
+        "quadratic_Nmm": 7.66066444755009e-25,
+        "abs_quadratic_sum_Nmm": 8.324021582604451e-25,
+        "six_jet_rms": [
+          6.087288159558636e-14,
+          2.2613039190683262e-13,
+          1.5745082961034988e-13,
+          2.755134417828159e-11,
+          2.226497496657468e-11,
+          1.4304600858677961e-11
+        ],
+        "six_jet_max": [
+          2.3952002626290506e-13,
+          6.285945630581718e-12,
+          2.9350972989451916e-12,
+          4.886771405419746e-10,
+          5.09767529844729e-10,
+          1.85340596287677e-10
+        ]
+      },
+      "relaxed_unit_coefficient": {
+        "work_Nmm": -2.0686729818486397e-17,
+        "quadratic_Nmm": 7.27773176100631e-25,
+        "amplitude_coupling_N": 1.1039606642493173e-18,
+        "reciprocal_coupling_N": 1.1039606642494583e-18,
+        "absolute_sums": [
+          1.2542482930911997e-15,
+          9.476373009052937e-25,
+          1.046299565485983e-12
+        ],
+        "other_assembly": [
+          -2.0686737491672327e-17,
+          7.27773177385203e-25,
+          1.1039661130747258e-18
+        ],
+        "work_arithmetic_or_assembly_spread_Nmm": 7.673185930136233e-24,
+        "local_quadratic_spread_Nmm": 1.2845719613839416e-33,
+        "coupling_spread_N": 5.448825408450061e-24,
+        "fixed_section_correction_l2": 9.379333358568942e-11,
+        "six_jet_rms": [
+          6.328851313133253e-14,
+          3.5955097047760874e-13,
+          2.0173267745018215e-13,
+          2.93311600630861e-11,
+          2.2335085608033333e-11,
+          1.4343728235679676e-11
+        ],
+        "other_assembly_six_jet_rms_difference": [
+          5.61311650489782e-18,
+          1.1076014673071434e-17,
+          1.5028923725872375e-17,
+          5.130675987193451e-17,
+          4.363445921808113e-17,
+          8.743499855654495e-17
+        ],
+        "six_jet_max": [
+          2.6662744763120483e-13,
+          5.518964825327414e-12,
+          3.0150792239386046e-12,
+          4.4787864400586024e-10,
+          5.098509845431353e-10,
+          1.8597210961610545e-10
+        ],
+        "positive_weight_area": 85842.52356074261,
+        "work_N_per_rms_displacement_mm": -0.00032686389354034175,
+        "quadratic_N_per_mm_of_rms_displacement": 181.69637345156377
+      }
+    }
+  },
+  "unrestricted_hc_mm": null,
+  "unrestricted_barrier_J": null,
+  "local_release_evidence": {
+    "cross_source_quadratic_difference_Nmm": 5.171880234052494e-29,
+    "empirical_curvature_spread_Nmm": 5.172008691248633e-29,
+    "positive_above_measured_spread": true,
+    "negative_below_measured_spread": false,
+    "interpretation": "Local direct actions at the original physical state. A finite released field is required for an unrestricted fold or barrier."
+  }
+}
