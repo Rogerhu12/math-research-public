@@ -1,0 +1,32 @@
+{
+  "H080_halfturn": {
+    "entry": [
+      "scripts/read_three_actual_H080_half_turn_contact_fields_from_their_original_comparison_4f20805d.py",
+      "910359a2075f67283a744d846ed41123ee4037a2738f81427367ee13019bf92b"
+    ],
+    "registration": [
+      "parameters/read_three_actual_H080_half_turn_contact_fields_from_their_original_comparison_4f20805d.json",
+      "6c5c41093fcd99bb805d7970cc69c7024d9a04eb48558ddcade40ef84cdb9ae3"
+    ]
+  },
+  "a60": {
+    "entry": [
+      "scripts/read_a60_coupled_fold_after_the_six_measured_G3_sections_4f20805d.py",
+      "4c6ef553ef55d321f7b671f74eed4509535ed5f02cbb39c108dbc312aabc584a"
+    ],
+    "registration": [
+      "parameters/read_a60_coupled_fold_after_the_six_measured_G3_sections_4f20805d.json",
+      "a5d63c543381f83a615310b1142734d846662c20dad6c6a2b5e438d89132eef0"
+    ]
+  },
+  "a30": {
+    "entry": [
+      "scripts/read_a30_K81_M11_actual_connected_pair_and_material_cursors_4f20805d.py",
+      "b51834a1af055bfc5bc09d6db17a0b6e174f18bdfa3e4aaf584fd95cee0c05cf"
+    ],
+    "registration": [
+      "parameters/read_a30_K81_M11_actual_connected_pair_and_material_cursors_4f20805d.json",
+      "f2027a00b8c753bd2c4fec4f59d550573d925396ac84144e88d73ad2677286ca"
+    ]
+  }
+}
