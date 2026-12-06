@@ -135,7 +135,12 @@ def harmonic(ref,j,xi,r0,r,bound,dA,spacing,hard,tag):
     L=np.sqrt(lam);xx=(L+p*p/L)*dA;xy=p*q/L*dA;yy=(L+q*q/L)*dA
     def weighted(A,w):return A.multiply(w[:,None]).tocsr()
     A=U.T@(weighted(U,xx)+weighted(V,xy))+V.T@(weighted(U,xy)+weighted(V,yy))
-    b=-U.T@(xx[:,None]*base[:,1].T+xy[:,None]*base[:,2].T)-V.T@(xy[:,None]*base[:,1].T+yy[:,None]*base[:,2].T)
+    b=-U.T@(xx[:,None]*base[:,:,1].T+xy[:,None]*base[:,:,2].T)-V.T@(xy[:,None]*base[:,:,1].T+yy[:,None]*base[:,:,2].T)
+    # Integrate the analytically zero initial-coordinate equation by
+    # subtraction. This leaves the zero-phase position exactly represented.
+    p0,q0=r0[:,1:3].T;l0=np.sqrt(1-p0*p0-q0*q0)
+    x0=(l0+p0*p0/l0)*dA;h0=p0*q0/l0*dA;y0=(l0+q0*q0/l0)*dA
+    b+=U.T@(x0[:,None]*xi[:,1]+h0[:,None]*xi[:,2])+V.T@(h0[:,None]*xi[:,1]+y0[:,None]*xi[:,2])
     reg=1.e-11*max(A.diagonal());coeff=spsolve(A.tocsc()+reg*sp.eye(B.dim,format='csc'),b)
     Z=base.transpose(1,2,0)+B.apply(coeff);F,N,err,k,sup=geometry(j,r,Z.transpose(2,0,1))
     data={}
