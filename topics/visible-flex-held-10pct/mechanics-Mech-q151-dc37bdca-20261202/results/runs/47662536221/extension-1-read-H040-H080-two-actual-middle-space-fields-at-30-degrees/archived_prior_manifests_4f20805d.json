@@ -1,0 +1,8 @@
+{
+  "source_commit": "942fff5de12a60ccb880cec6bd78504e83c09231",
+  "retained_current_manifest": "results/runs/47662536221/extension-1-read-H040-H080-two-actual-middle-space-fields-at-30-degrees/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 20908,
+  "tracked_directory_before_bytes": 199718905,
+  "registry_sha256": "85c73c9ef583e30fdf830c0a9379879140dfe01c111e45a7e492c5d95b062649"
+}
