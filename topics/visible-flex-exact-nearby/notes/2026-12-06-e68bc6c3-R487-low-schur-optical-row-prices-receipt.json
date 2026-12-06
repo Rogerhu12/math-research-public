@@ -1,0 +1,41 @@
+{
+  "job": 146146398948,
+  "run": "47669919167",
+  "head": "c9226aea1bfc70b3267cb194c48dc8effb8c6ae8",
+  "identity": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "timeIdentity": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+  "rootDerivativeQ160": [
+    [
+      "-30681763022586286175235726210966353002725073319268",
+      "-29350812548207305457601030819859517223013719109562"
+    ],
+    [
+      "3259337250418384622517334926739998277520906009686",
+      "3386143617898543881668041752434365635383999326758"
+    ]
+  ],
+  "neighborRadius": ".0004",
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "halfNodes": 128,
+  "meridianIntervals": 2952,
+  "actualBase": 5.44979216741113,
+  "q0": [
+    [
+      1.0070039984646841,
+      1.0070044865708732
+    ],
+    [
+      0.9195240767172519,
+      0.9195308914698667
+    ]
+  ],
+  "baseOmegaLower": 0.6323442582887387,
+  "scalarPrefactor": 8.5468116565958,
+  "scalarExponent": 1.05648980139092,
+  "actualCompleteScalarH1ToL2": 24.582826985302706,
+  "metricExponent": 0.8292363521692314,
+  "etaPrefactor": 1170.1240552775305,
+  "lambdaPrefactor": 135.15348343167136,
+  "actualEtaColumnLInfinity": 2681.41898256792,
+  "actualPhysicalLambdaColumnLInfinity": 309.713414060108
+}
