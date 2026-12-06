@@ -259,6 +259,8 @@
 
 ## 新增结论
 
+- **R940（2026-12-06）** [完整真实球图的双符号焦距伴随与同g局部加密](results/R940-the-actual-two-sided-focal-adjoint-controls-the-whole-harmonic-cap-and-refines-its-physical-cut-region.md)：真实六迹反向已证，4全world差分误≤2.7e−6；225→301同g加密后20步把实际κ由前场2.641降1.248，maxg仍.254，内球仍负。完整物形逐步保存，继续耦合Jacobian而不重本轮。
+
 - **R940（2026-12-06）** [完整实际球图的精确离散径向伴随与十四步空间响应](results/R940-the-exact-global-radial-adjoint-moves-an-entire-harmonic-cap-and-separates-average-strain-from-actual-focal-failure.md)：两SPD伴随恒等式已证，6真全world差分误≤3.8e−7；47708030843实际平均Gram目标减49%，max误.30615→.26992，真κ却2.353→2.641。已保完整场；转实际II焦约束及同g局部加密，不称完成。
 
 - **R940（2026-12-06，已证明）** [同一初g的正则球投影全盘与全域调和恢复](results/R940-a-single-regular-sphere-chart-restores-the-entire-upper-cap-through-one-elliptic-dirichlet-operator.md)：全初g坐标条件比<22.6，真实gY=dr²+4r²dZᵀdZ/(1+|Z|²)²；任精确上帽由同一SPD算子的两Dirichlet解唯一恢复，初相Z=ξ字面成立。仅此椭圆子问题不是完整等距解。
