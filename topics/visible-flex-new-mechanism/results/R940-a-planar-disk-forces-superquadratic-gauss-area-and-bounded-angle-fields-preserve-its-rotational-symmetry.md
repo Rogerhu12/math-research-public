@@ -67,3 +67,22 @@ The earlier fit archived the two frozen polynomials in run [47685210186](https:/
 | 1 | 6.4 | $+0.051711574978\pm7.86\,10^{-13}$ |
 
 The [scalar replay](https://github.com/Rogerhu12/math-research-public/actions/runs/47686474800) completed in job 146199012914. Both targets have a simple zero. The area test excludes an exact $C^2$ solution for either frozen metric regardless of angular resolution. No new fit or surface evaluation was involved.
+
+## Fixed angular degree also excludes a uniformly thick sequence with vanishing metric error
+
+Here the radial resolution may grow without bound. Suppose closed embeddings on one smooth marked material surface have reach at least a fixed $r>0$, and their complete metrics converge in pointwise relative quadratic-form error to a smooth fixed metric $g$. Suppose their three Cartesian coordinates on the radial annulus have a common finite angular-degree bound. The flat disk and adjoining noncircular hard data are retained in the limit. Then the proposed sequence cannot exist. This is a qualitative exclusion of error tending to zero at fixed angular degree; it does not supply a numerical cutoff for one positive tolerance.
+
+After a translation, equicontinuity gives a uniformly convergent subsequence $F_j\to F$. For small $g$-distances $d$, metric comparison and the [short-chord estimate for reach](https://doi.org/10.1007/s41468-019-00029-8) give
+$$
+2r\sin(d/(2r))\ \le |F(x)-F(y)|\le d .
+$$
+Indeed the lower bound holds along the sequence with the corresponding intrinsic distances, which converge uniformly to $d$ locally. If a chord along the sequence is at least $2r$, that chord already satisfies the lower estimate. Thus $F$ preserves infinitesimal lengths. For a unit-speed $g$-geodesic take three equally spaced points at $-h,0,h$. The parallelogram identity bounds their mapped second difference squared by
+$$
+ 4h^2-4r^2\sin^2(h/r)=O(h^4).
+$$
+In a smooth chart the Euclidean-coordinate endpoints of the geodesic differ from the straight-coordinate endpoints by $O(h^2)$. The Lipschitz bound for $F$ preserves this error. Each component and its negative are locally semiconvex by the uniform second-difference bound, so $F$ is $C^{1,1}$ in the original material coordinates and $dF^\top dF=g$. The same reasoning applies on a compact subcollar away from the charts' edges. Consult the [flat-wall length obstruction](https://github.com/Rogerhu12/math-research-public/commit/b8af8722990d5f80b99c7468245f94b3e6306a48) for an earlier application of this compactness step.
+
+A fixed finite angular space is closed under uniform convergence. The height-mode proof above also applies to $C^{1,1}$ exact isometries. Weak Gauss–Codazzi follows by the distributional compatibility of the Lipschitz oriented frame; products of its first derivatives are bounded. The Gauss equation, hence Darboux, holds almost everywhere. The top coefficient belongs to $W^{2,\infty}$ on compact radial intervals. At almost every active point of the running maximum with nonzero derivative, the differential inequality and the equality between the two first derivatives give the same Grönwall conclusion.
+
+There is extra tangential regularity from finite angular degree: $k=N\cdot F_{uu}/R^2$ and $m=N\cdot F_{su}/R$ are continuous (indeed Lipschitz on compact subcollars). Angular derivatives of $F$ and $F_s$ are derivatives in a fixed finite-dimensional space. Only $N\cdot F_{ss}$ need initially be just bounded. Wherever $k\ne0$, Gauss recovers this latter entry almost everywhere from the continuous quotient $(K+m^2)/k$, and the projected weak Codazzi equations again have the unique radial coefficient solution. At $k=0$ on the attained rotational side, the position and first-derivative circle data give $|R'|=1$ and zero vertical radial derivative, independently of the one-sided value of $F_{ss}$. The local height proof and the planar development apply there; the flatness relation $(R'/\sqrt{1-h'^2})'=0$ is valid distributionally for the Lipschitz projected metric. At the original planar disk its matching first jet also suffices. Thus the finite-angular limit continues the original spatial rotation throughout, contradicting a retained noncircular waist. This last result leaves open sequences of growing angular degree.
+
