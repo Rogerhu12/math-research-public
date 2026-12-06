@@ -1,0 +1,17 @@
+{
+  "q": "0.865766",
+  "w": "0.0004",
+  "H": "2.119942",
+  "r": "0.4997",
+  "levels": [
+    32,
+    64
+  ],
+  "amplitudes": [
+    0.006,
+    -0.006
+  ],
+  "source_archive": 15975372049,
+  "source_archive_sha256": "0e240db3bd6ae305bfae2c9b2ea4bab1c652d45020bdadc2bf6f64739acc77bf",
+  "source_git_blob": "f747ec515dde47e3965166caff17ac374d49e0c8"
+}
