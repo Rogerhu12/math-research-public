@@ -1,0 +1,43 @@
+{
+  "body": "H010",
+  "h_mm": 0.1,
+  "control": 24,
+  "angles": [
+    60,
+    90
+  ],
+  "main": [
+    "total_J",
+    "membrane_J",
+    "bending_J",
+    "quadrature_mid_abs",
+    "quadrature_exterior_abs",
+    "quadrature_interior_abs"
+  ],
+  "sources": {
+    "a60": {
+      "path": "results/runs/47294168700/extension-1-H150-h010-five-terminal-connections-from-actual-a60-step8/output/points/a60/connection.json",
+      "ref": "a528e8cc9364d9942ed94789268d27678b69ca00",
+      "bytes": 13382,
+      "sha256": "2d7103080cffb850b29e0580fea592db4a670c3409f7d7fa0420e0ef00f6e328"
+    },
+    "a90": {
+      "path": "results/runs/47294168700/extension-1-H150-h010-five-terminal-connections-from-actual-a60-step8/output/points/a90/connection.json",
+      "ref": "a528e8cc9364d9942ed94789268d27678b69ca00",
+      "bytes": 13401,
+      "sha256": "34d291b26df2ce3c34946dcc9aa7d990f715cdb0b87ee6af5ba364fb08d249f4"
+    },
+    "r60": {
+      "path": "results/source_receipts/H010_fixed60_six_measured_material_inputs_and_saved_corrector_fields_4f20805d.json",
+      "ref": "fae9afbd4071f1b490e801617f7f947cd289281a",
+      "bytes": 20755,
+      "sha256": "df88d8286bb682e60b383e2286b9c28e9a981ff7f17c45cbb8138324926c5025"
+    },
+    "r90": {
+      "path": "results/source_receipts/H010_fixed90_actual_zero_endpoint_and_five_saved_material_fields_4f20805d.json",
+      "ref": "e68016be9e85b4a5dc1b5ba328561fa61bad9e7b",
+      "bytes": 27114,
+      "sha256": "f8366eb7580c1be660d4303510c25dd284ddaf8db431dd525cdc73994eaa18a0"
+    }
+  }
+}
