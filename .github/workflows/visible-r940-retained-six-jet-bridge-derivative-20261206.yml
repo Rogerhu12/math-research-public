@@ -1,0 +1,81 @@
+name: Locate the bridge derivative defect on retained six jets only
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261206-run-the-retained-six-jet-bridge-derivative-diagnosis.txt'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r940-retained-bridge-derivative-astra-4fe8b2c7
+  cancel-in-progress: false
+jobs:
+  retained-field-only:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261206-retained-six-jet-bridge-derivative-diagnosis.json
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_locate_the_true_bridge_derivative_defect_without_repeating_its_eliminated_physical_input.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_two_actual_spatial_bridges_with_free_radial_metric_and_flat_nonanalytic_seam_fields.py
+            /topics/visible-flex-new-mechanism/computations/20261206-retained-six-jet-bridge-derivative-diagnosis.json
+            /topics/visible-flex-new-mechanism/computations/20261206-two-true-spatial-bridges-on-the-positive-three-piece-input.json
+      - name: Restore one small initial field and verify all frozen sources
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,os,subprocess,time,zipfile,base64
+          from pathlib import Path
+          def sha(d):return hashlib.sha1(b'blob '+str(len(d)).encode()+b'\0'+d).hexdigest()
+          raw=Path(os.environ['CONFIG']).read_bytes()
+          assert sha(raw)=='7b2d99dba61417c0881ee3bf64a3f94713c791f4'
+          cfg=json.loads(raw);repo=os.environ['GITHUB_REPOSITORY']
+          for p,k in [(cfg['source_script'],'source_git_blob'),(cfg['model_source'],'model_source_git_blob'),(cfg['model_configuration'],'model_configuration_git_blob')]:
+              path=Path(p);data=path.read_bytes()
+              if sha(data)!=cfg[k]:
+                  raw=subprocess.check_output(['gh','api','repos/'+repo+'/git/blobs/'+cfg[k]])
+                  data=base64.b64decode(json.loads(raw)['content']);path.write_bytes(data)
+              assert sha(data)==cfg[k]
+              if p.endswith('.py'):compile(data,p,'exec')
+          meta=cfg['artifact'];archive=Path(os.environ['RUNNER_TEMP'])/'original-bridge-initial.zip'
+          for attempt in range(6):
+              with archive.open('wb') as f:r=subprocess.run(['gh','api','repos/'+repo+'/actions/artifacts/'+str(meta['id'])+'/zip'],stdout=f)
+              if r.returncode==0:break
+              if attempt==5:raise RuntimeError('The one retained initial field could not be restored')
+              time.sleep(min(32,2**attempt))
+          assert archive.stat().st_size==meta['bytes']
+          assert hashlib.sha256(archive.read_bytes()).hexdigest()==meta['sha256']
+          with zipfile.ZipFile(archive) as z:
+              names=[v for v in z.namelist() if Path(v).name=='inner-initial-complete-field.npz']
+              assert len(names)==1
+              dst=Path(cfg['retained_field']);dst.parent.mkdir(exist_ok=True);dst.write_bytes(z.read(names[0]))
+          print('RESTORED_ONE_INITIAL_FIELD_NO_PHYSICAL_REPLAY',meta['id'],flush=True)
+          PY
+      - name: Install the same numerical runtime
+        run: |
+          python3 -m venv "$RUNNER_TEMP/bridge-derivative-runtime"
+          "$RUNNER_TEMP/bridge-derivative-runtime/bin/pip" install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Differentiate the retained field and separate every residual block
+        run: |
+          "$RUNNER_TEMP/bridge-derivative-runtime/bin/python" topics/visible-flex-new-mechanism/scripts/r940_locate_the_true_bridge_derivative_defect_without_repeating_its_eliminated_physical_input.py --config "$CONFIG" --out retained-bridge-derivative-diagnosis
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: retained-six-jet-bridge-derivative-diagnosis
+          path: retained-bridge-derivative-diagnosis/
+          if-no-files-found: error
+          retention-days: 30
