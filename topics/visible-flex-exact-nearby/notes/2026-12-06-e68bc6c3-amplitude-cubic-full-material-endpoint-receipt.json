@@ -1,0 +1,139 @@
+{
+  "status": "directed whole-time orientation and full analytic endpoint for a finite cubic-clock transport trial, with separate sampled genuine optical PDE residual",
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "times": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+  "node": "v24.22.3",
+  "run": "47668317462",
+  "seconds": 179.253,
+  "h": {
+    "target": -0.654934345881449,
+    "beta": 7.635998938138989e-15,
+    "modes": 96,
+    "sha256": "40ad80b6d1f23b772aa57db0069883835de86c2bc529285447dd2a722de2f81c"
+  },
+  "numericHash": "c620c99f18d50f754cc93f0479daed68df47bf18078b9ccc3ab09ded1119c06c",
+  "exactEndpointBoxHash": "3e00f0db77cecf482b853a2a2f18081deb7b072e61f54266b9ad1a0dcbafbabb",
+  "scalarKnotClock": {
+    "interiorScalarKnots": 2949,
+    "totalPhysicalAmbiguity": 4.882989133510002e-32,
+    "largestPhysicalAmbiguity": 1.6565654138963146e-35,
+    "largestCubicAmbiguity": 2.658821284766171e-34
+  },
+  "completeTimeOrientation": {
+    "cells": 1038,
+    "strip": ".035",
+    "radialOrder": 8,
+    "explicitModes": 40,
+    "realGrid": 192,
+    "worst": 11,
+    "lowerRealMaterialDerivative": 0.36927586230657117,
+    "upperMaterialDerivative": 2.615926898253325,
+    "largestWithinCellDerivativeChange": 0.03538814856246958,
+    "normalizedTimeDerivativeUpper": 35216530.88687425,
+    "integratedAbsoluteCardinalSum": 1.0926058402806007
+  },
+  "originalCompleteEndpoint": {
+    "angles": 16384,
+    "cutoff": 2048,
+    "averagingOrder": 12288,
+    "strip": ".004",
+    "outer": ".04",
+    "compositionAbsoluteBound": 4.709514744538348,
+    "omittedFourierTail": 2.455936438313495e-30,
+    "sampledBoundaryL1Upper": 1.646200062127401e-11,
+    "sampledBoundaryInfinityLower": 1.6449805449015184e-11,
+    "samplePeak": 370,
+    "fullEvenDefect": 2.3046800869783618e-11
+  },
+  "refined": {
+    "beta": 4.951255579088309e-12,
+    "modes": 96,
+    "sha256": "e9a684601605ad0417dd05ff187ff3516c8ac177cced2b50b6f781c28dfd1b18",
+    "history": [
+      {
+        "beforeSampled": 1.6433833847222915e-11,
+        "translationStep": 4.943546338004603e-12,
+        "maxHarmonicStep": 7.422362524708233e-13
+      },
+      {
+        "beforeSampled": 6.642842609788608e-14,
+        "translationStep": 7.324214556812588e-17,
+        "maxHarmonicStep": 6.716513514972283e-17
+      }
+    ],
+    "completeEndpoint": {
+      "angles": 16384,
+      "cutoff": 2048,
+      "averagingOrder": 12288,
+      "strip": ".004",
+      "outer": ".04",
+      "compositionAbsoluteBound": 4.7095147445437835,
+      "omittedFourierTail": 2.455936438313495e-30,
+      "sampledBoundaryL1Upper": 8.623397103807038e-14,
+      "sampledBoundaryInfinityLower": 7.540580560075172e-14,
+      "samplePeak": 370,
+      "fullEvenDefect": 1.2072755945329853e-13
+    },
+    "completeInputClock": {
+      "strip": ".004",
+      "N": 1024,
+      "frozenOddLabelDerivativeNorm": 0.13709553429170376,
+      "materialDerivativeLower": 0.700521636018879,
+      "realOddLabelDerivativeLower": 0.6044832480459728,
+      "complexDerivativeLoss": 0.00004656779266688893,
+      "realPartInputClockDerivativeLower": 0.6044366802533059,
+      "clockImaginaryBoundaryLower": 0.002417746721013223
+    }
+  },
+  "floatingResidual": {
+    "basis": "cubic time and directly transported Eulerian Fourier coefficients",
+    "modes": 192,
+    "gridPoints": 1024,
+    "radialOrder": 8,
+    "stride": 4,
+    "substeps": 2,
+    "extrapolate": true,
+    "widths": [
+      0,
+      0.004,
+      0.035
+    ],
+    "checks": [
+      0.173,
+      0.389,
+      0.625,
+      0.812
+    ],
+    "elements": 1038,
+    "steps": 13492,
+    "roots": [
+      4.671418214845623,
+      6.230920331077979
+    ],
+    "realDefect": 1.107703928582282e-9,
+    "realDefectIntegral": 2.6878282537394515e-11,
+    "peak": {
+      "i": 12,
+      "t": 6.204457199744663,
+      "hi": 0.9305906983321195,
+      "lo": 0.9149641984440025
+    },
+    "weightedFinitePolynomialDefects": [
+      1.893353137325735e-9,
+      1.895124379180421e-9,
+      2.2114854947748744e-8
+    ],
+    "weightedFinitePolynomialIntegrals": [
+      4.887154864745621e-11,
+      5.236316760894072e-11,
+      5.129874852507548e-9
+    ],
+    "squareRootSurrogateDefect": [
+      2.776650792632542e-14,
+      6.885027317986666e-14,
+      1.8063793936961973e-9
+    ],
+    "minimumYDerivative": 0.39860182243544906,
+    "localEndDifference": 1.7052331768852014e-14
+  }
+}
