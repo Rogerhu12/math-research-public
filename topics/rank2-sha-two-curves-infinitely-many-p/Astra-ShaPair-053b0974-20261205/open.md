@@ -38,3 +38,8 @@ R126 双惯星非零、R128 统一交替母映射非零和 R130 实际 CM 点的
 ## R136 对原比较的进一步精确化
 
 在plus子列，令G_+=monic gcd(Y^n−1,J_Q(Y)−1)，原B_im⁴=G_+(0)^(8s)。因此原完整Miller比较等价于G_+(0)^8=Z_Q；这是待证恒等式。固定旧Legendre period V∈Q(i,√(11−4i))非挠已证，但V的Kummer非零尚未识别为此G_+。规范transport下δ与barδ两marked值同为Z_Q^137，不可用遗漏torus修正的裸比制造第二非零源。
+
+
+## 同一原迹的Cartier坐标
+
+R135补篇已把两真实迹放入固定RR空间并给全部角的共同高度界。高坐标的Gaussian dilation权会变化；尚无保持原Π有限type和usual局部条件的对应把它们变成额外独立Selmer行。因此此高度界还没有可用于跨p乘积矛盾的共同整除量。

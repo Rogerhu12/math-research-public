@@ -165,3 +165,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R135原219×3的绝对校准及有限域结果式](results/R135-the-absolute-219-by-3-comparison-and-its-finite-field-resultant.md)严格确定A219=−1。Q881、929两个真实H=−4节点给2^112 A∈Z[i]，实际288项源和881一层迹给|A|<256；25个prime ideals、7554个真八值全格同余的norm积256bits超过2^242，root/global不同生成法逐项复算。原T_Q的系数为2e s_Q，并由各字母gcd常数项恢复B_L⁴；未宣称角阶的水平非零。
 
 - [R136 原虚角正纤维与固定 Gaussian 同源 pencil](results/R136-the-original-imaginary-angular-factor-and-the-fixed-isogeny-pencil.md)：plus原B_im⁴=G_+(0)^(8s)；固定旧Legendre两轨period非挠；完整marked transport两方向均Z_Q^137，原角到Z比较仍未证明。
+
+- [R135补篇：原两行的固定Cartier空间和共同系数高度](results/R135-supplement-fixed-cartier-space-and-common-coefficient-height.md)：真实norm-Q表示产生同源原迹，Cartier坐标界34/54，共同denominator 2^O(H)和house exp(O(H))；高坐标未识别为same usual约束。
