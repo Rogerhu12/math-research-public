@@ -84,6 +84,8 @@
 
 ## 历史索引
 
+- [Two round handles already exceed ten reaches on parallel face arrangements](results/R940-two-round-handles-on-one-plane-or-opposite-parallel-faces-exceed-ten-reaches-before-their-terminal-poles-are-chosen.md) One planar face gives a diameter bound from the two inward rolling circles. Opposite parallel faces give a separate lower bound from the two first horizontal pipe sections.
+
 - [Initial hard screen for inward collars with a horizontal polar end](notes/2026-12-06-47600748594-the-first-hard-screen-of-the-inward-collar-keeps-the-expensive-polar-pencil-inactive.md) Both physical collar profiles and all nine horizontal lengths had zero survivors among their eighteen vertical lengths under the combined tests. No expensive polar pencil was repeated.
 
 - [Finite angular-frame transport for a thick marked curved pipe](results/R940-a-thick-isometry-of-a-marked-bent-round-pipe-transports-the-entire-first-angular-frame-and-the-section-center.md) The actual first angular moments obey a coupled bound even when intermediate material geodesics become nonplanar. A revolving flare has a matching variable-radius estimate.
