@@ -34,3 +34,5 @@ Using upper bounds for $a,b$ is legitimate by entrywise positivity of this two-b
 ## The actual locked Newton load
 
 The complete weak source after subtracting $c_*D_*1$, $\kappa_*b_{\kappa,*}$ and $\nu_*b_{\nu,*}$ has material product-dual norm $<2.277057\,10^{-11}$, on the whole angular space. The annular second-order cost is $<7.038894\,10^{-14}$ pointwise on the full Möbius strip of width $.045$, by complex continuation of the single reverse parameter segment. On the original $m=3,7$ borders the true Newton response is within $1.068071\,10^{-7}$ and $7.039781\,10^{-8}$ of the explicitly directed vector $-c_*\,1-\kappa_*e_\kappa+\nu_*h_\nu$, where $h_\nu$ is the true positive-metric response. [Complete source identity, both genuine polar costs and directed numbers](../notes/2026-12-07-e68bc6c3-R487-reversed-locked-source.md)
+
+The [transported signed particular and material trace estimates](../notes/2026-12-07-e68bc6c3-R487-transported-particular-traces.md) identify the change from the genuine base particular up to $1.356360\,10^{-9}$ and $8.775209\,10^{-10}$ after the three explicit physical directions, on the two respective full radial sectors.
