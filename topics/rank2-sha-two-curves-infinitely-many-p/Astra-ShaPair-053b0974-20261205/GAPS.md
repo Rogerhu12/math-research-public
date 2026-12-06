@@ -75,3 +75,7 @@ The new [complete division array](results/R102-the-complete-original-division-po
 ### The original Euclidean table
 
 [R104](results/R104-gaussian-euclidean-reciprocity-for-the-original-torsion-trace.md) removes all moving Euclidean denominators from the complete original torsion trace. The fixed weight-three alphabet and actual angle labels are paid. A bad original scalar still constrains only its specified multiplicative Fourier projection; a growing whole-matrix corank or a strictly positive global budget has not been deduced.
+
+### Exact X₂ correlations
+
+The [second-derivative theorem](results/R104-the-second-derivative-row-and-nonzero-original-correlations.md) produces a nonzero Gaussian integer among the actual correlations for each eligible p. Original badness forces p⁴ divisibility, while the proved upper bound is O(p⁷logp). The three-power gap is explicit. The derivative orders 2 through p still see only four native coefficient positions modulo p⁴; they do not create p−1 independent bad primes or ranks.

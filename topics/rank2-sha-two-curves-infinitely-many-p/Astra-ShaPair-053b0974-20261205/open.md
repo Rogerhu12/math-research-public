@@ -118,3 +118,7 @@
 ### R104：完整 Euclid cocycle 之后
 
 [全表互反式](results/R104-gaussian-euclidean-reciprocity-for-the-original-torsion-trace.md)已固定全部旧字母，逐角 C_a(p)/p 的公共分母独立于 p，且原角 a_i/A_i 保留。下一待证命题是这些真实 cocycle 关系在指定 Teichmüller 投影下给出的全组独立关系与净预算；单角可计算或固定字母表非零均未替代它。
+
+### X₂ 与非零整数的实际差额
+
+[第二导数整行](results/R104-the-second-derivative-row-and-nonzero-original-correlations.md)已证明 v(X₂)≥D，v(X₂)≤3 足以原 primary 为零。真实整数组 Z_s 至少一个非零且坏时全部 p⁴ 整除，统一 house O(p⁷logp)。须严格补足该差额或从 R104 cocycle 获得真实多行预算；不能把 char0 非零或高阶导数的数量视为已补足。

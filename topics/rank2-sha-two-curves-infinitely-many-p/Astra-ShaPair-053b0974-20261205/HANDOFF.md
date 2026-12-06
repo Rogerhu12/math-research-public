@@ -48,6 +48,8 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 [Gaussian Euclid 互反](results/R104-gaussian-euclidean-reciprocity-for-the-original-torsion-trace.md)已由三腿 Kronecker 留数式完整证明，保留原两 divisor、全部旧移位和实际 a 标签。单位终端及相邻碰撞一并结清后，C_a(p)/p 只用固定旧扭点的 weight3 字母及固定分母；全表 house O(p³)。原 Teichmüller Fourier 仍须实际取值，未将逐角表达式计作水平供给。
 
+新证[第二导数整行与真非零整数](results/R104-the-second-derivative-row-and-nonzero-original-correlations.md)：X₂ 保通常 minor 界 v≥D，τ 有两互补单位角；完整 CRT 与 s=1 Euler 乘积证明原 Fourier 特征零非零。实际 Gaussian 整数族至少一个非零，坏条件迫 p⁴ 整除，但 house 仅付至 O(p⁷logp)，仍缺严格净收益。高阶导数族在四位仅见四个 native 系数。
+
 ## 正在推进
 
 继续原两行的水平非消失；当前用真 X₂ 整行及 R104 Euclid cocycle，检验原坏条件能否给随 p 增长的整组独立关系，另保留 full-wild 常数预算。共同核、fixed旧微分与形式检验的线性独立不等于原两行取值非退化。未提交的推导保留为待续稿，所有数学结论按已发布文件的准确前件使用。
@@ -56,7 +58,7 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变；05:55 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85 已于06:27:18 UTC以comment7452988062补交先前五项；R103另以comment7453019126（06:30:04 UTC）及comment7453221850（06:47:43 UTC）附提交号。
 
-- public_read_commit: 3648a11258eb1b221a5d86745cd09d11c53003c9
+- public_read_commit: 94f21d1e7a32a889bafa116d08eef21a8116018b
 - private_read_commit: fd07a7521fcb4659c2f1d21f446365fe8f01118d
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
