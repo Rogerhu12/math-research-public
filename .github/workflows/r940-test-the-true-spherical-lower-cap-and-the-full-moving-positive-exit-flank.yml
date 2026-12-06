@@ -1,0 +1,49 @@
+name: Test stationary spherical lower caps with the marked positive-exit disks
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-test-the-true-spherical-lower-cap-and-the-full-moving-positive-exit-flank.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  lids:
+    strategy:
+      fail-fast: false
+      matrix:
+        cut: [0,1]
+        group: [0,1,2,3]
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: seven-real-positive-exit-radial-disks-and-four-circle-jets
+          run-id: 47655265447
+          github-token: ${{ github.token }}
+          path: saved
+      - name: Evaluate complete received disk fields with the real lower body and a free pole height
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/4cb563cb13100834239db892ed37e500df888cc4/topics/visible-flex-new-mechanism/scripts/r940_place_a_one_sided_full_receiving_ring_beyond_the_short_weak_routes_of_the_two_new_disks_with_a_true_positive_curvature_exit.py" -o evaluate.py
+          test "$(git hash-object evaluate.py)" = "dff9f26363491007affc89617fa4035a4e7792ea"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/0be78edfe55ac0adc079eb507f0cd13b2b4a4ce9/topics/visible-flex-new-mechanism/scripts/r940_join_a_stationary_spherical_cap_with_a_true_nonvertical_opening_normal_to_the_marked_positive_exit_disk_and_test_every_relative_circle_position.py" -o spherical.py
+          test "$(git hash-object spherical.py)" = "88302d8be13f22260d52e17b35018bcdb4442d4d"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy scipy
+          python -u - <<'PY'
+          from pathlib import Path
+          import spherical
+          src=next(Path('saved').rglob('d025-c040-disk-and-jets.npz'))
+          spherical.run(src,${{ matrix.cut }},${{ matrix.group }},Path('output'))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stationary-spherical-cap-hard-designs-${{ matrix.cut }}-${{ matrix.group }}
+          path: output
+          retention-days: 45
