@@ -1,0 +1,14 @@
+{
+  "name": "H010-H080-actual-fine-history-tables-from-completed-short-read",
+  "script": "read_H010_H080_fine_histories_from_their_signed_short_readback_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/read_H010_H080_fine_histories_from_their_signed_short_readback_4f20805d.json",
+    "--sha256",
+    "a12da58986265c21c4ab70981e303ef37838e7dbd7d14df9af795b7b511fdeb7",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
