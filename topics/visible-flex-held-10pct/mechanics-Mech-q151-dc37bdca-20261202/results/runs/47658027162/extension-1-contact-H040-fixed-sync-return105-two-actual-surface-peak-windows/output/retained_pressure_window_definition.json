@@ -1,0 +1,51 @@
+{
+  "parent": {
+    "endpoint": "4a3c77266324dc5d4f3eea47cfa7762286628206ceed432c919b7436ccf0ff0f",
+    "x": "81340a76ad09c3487a47bf07180f53faddc3b3530114ddefabfa06f31c8fc10b",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "operator": "a29e576a17862aa2330461cadff6716cce5cd48052aaab3f49a55718ae2efa9a",
+    "source": "g5t512",
+    "material_windows": [
+      {
+        "label": "plus_pad",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.003320801162726951,
+          "u": 5.988660995905543
+        },
+        "sigma0": -0.003320801162726951,
+        "u0": 5.988660995905543,
+        "radius_mm": 1.5356207718315227,
+        "radius_to_equivalent_active_disk": 2.5,
+        "g_sigma_sigma": 3706.456863007605,
+        "g_sigma_u": -5.965004353864883e-10,
+        "g_u_u": 3706.4596423472904,
+        "sigma_bound": 0.025223450872657982
+      },
+      {
+        "label": "minus_pad",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.003320801162726951,
+          "u": 2.8470683423157497
+        },
+        "sigma0": -0.003320801162726951,
+        "u0": 2.8470683423157497,
+        "radius_mm": 1.5356207718315227,
+        "radius_to_equivalent_active_disk": 2.5,
+        "g_sigma_sigma": 3706.456863007605,
+        "g_sigma_u": -5.845510089855495e-10,
+        "g_u_u": 3706.45964234729,
+        "sigma_bound": 0.025223450872657982
+      }
+    ],
+    "A": "47d06edaada032384968fa6abcdb53437d3df6e08c29db3b6a7769bb7261f6c1",
+    "W": "d3519064ad5c1d03b294b2321e12cc0cd2e25d2dc368aa15626a685bd88212d8",
+    "H0": "68763836544a4b93832c8e8397d3168e0b4aa170121770aabfc9c132fe47753c",
+    "plan": "b7196cdc98e5e2b9213890ed786fef0c424269c5d3a34c92a4c6f7c38204aea8"
+  },
+  "method": "Exact window parameters from the signed accepted 638-coordinate archive",
+  "old_work_and_frame_recomputed": false
+}

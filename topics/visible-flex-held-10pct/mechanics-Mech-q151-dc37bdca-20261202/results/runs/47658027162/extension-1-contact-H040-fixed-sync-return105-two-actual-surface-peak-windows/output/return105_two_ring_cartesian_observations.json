@@ -1,0 +1,102 @@
+{
+  "original_endpoint": "22cb8655558d8f37a1b8b7653b889efdfc9241baab0b89404da06ea83a872bce",
+  "operator": "5dc7916a8e21f521ef5f6e6e9f9529945cfd256de382acccf24452ae1a4f3f4e",
+  "x": "636e57cf2f8d44e5e0c3c46df22fdd8577b5fb8ba79c8e8752979c19758b5d20",
+  "original_rows": "c9cea3103ca9cc7d20edf67c1194e31ceb7a206b0d6c66bd377da2906256f3b6",
+  "rebuilt_original_rows": "c9cea3103ca9cc7d20edf67c1194e31ceb7a206b0d6c66bd377da2906256f3b6",
+  "retained_639_columns": {
+    "columns": 639,
+    "exact": true,
+    "unequal_values": 0,
+    "max_abs_by_CS": [
+      0.0,
+      0.0
+    ]
+  },
+  "first_six_window_columns": {
+    "columns": 6,
+    "exact": true,
+    "unequal_values": 0,
+    "max_abs_by_CS": [
+      0.0,
+      0.0
+    ]
+  },
+  "rings": [
+    0,
+    84
+  ],
+  "sides": [
+    1.0,
+    -1.0
+  ],
+  "native_q": [
+    0.00831537587620746,
+    0.00831537587620746
+  ],
+  "native_u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+  "independent_ring_positions_sha256": "c6f759952f0105d3136a51632e886ea3031ce009530c253d12b46320659695c1",
+  "native_ring_positions_sha256": "c6f759952f0105d3136a51632e886ea3031ce009530c253d12b46320659695c1",
+  "independent_new_rows": [
+    [
+      -0.002650217024874895,
+      0.000803934545335517,
+      0.0,
+      0.002650217024874895,
+      -0.0008039345453355173,
+      0.0
+    ],
+    [
+      0.0017708184018714436,
+      -0.0005371718894785566,
+      0.0,
+      -0.0017708184018714447,
+      0.000537171889478557,
+      0.0
+    ]
+  ],
+  "rebuilt_new_rows": [
+    [
+      -0.002650217024874895,
+      0.000803934545335517,
+      0.0,
+      0.002650217024874895,
+      -0.0008039345453355173,
+      0.0
+    ],
+    [
+      0.0017708184018714436,
+      -0.0005371718894785566,
+      0.0,
+      -0.0017708184018714447,
+      0.000537171889478557,
+      0.0
+    ]
+  ],
+  "native_minus_direct_max": 0.0,
+  "original_CS": [
+    -3.572207012429308,
+    9.663036610772199
+  ],
+  "signed_return105_CS": [
+    -3.572207012429308,
+    9.663036610772199
+  ],
+  "rebuilt_original_CS": [
+    -3.572207012429308,
+    9.663036610772199
+  ],
+  "embedded_CS": [
+    -3.572207012429308,
+    9.663036610772199
+  ],
+  "joined_rows_sha256": "16620c3341a01f18ae21a887d077149100baf0c9179873dfc1377d0577cdd8b9",
+  "checks": {
+    "original_return105_row_replay": true,
+    "direct_ring_positions": true,
+    "direct_new_rows": true,
+    "unchanged_old_rows": true,
+    "actual_old_CS": true,
+    "embedded_actual_CS": true
+  }
+}
