@@ -8165,6 +8165,14 @@
       "producer_script": "read_a60_M11_saddle_after_restoring_the_original_affine_natural_matrix_4f20805d.py"
     },
     {
+      "path": "results/runs/47645286909/extension-1-D150-30-and-60-full-amplitude-in-the-actual-intermediate-material-space/run.json",
+      "bytes": 65570,
+      "sha256": "2b56b996375fa19bc28e405b461e8ceee532872ee03a590aa87e5d4677210b62",
+      "git_blob": "307aac110d9a2d0add02224435ecdab7d4ae6710",
+      "source_commit": "62826e2934e58b8dc4c220a6062ed39d7e10f3c4",
+      "producer_script": "amplitude_D150_two_measured_full_fields_at_the_intermediate_3009_material_level_4f20805d.py"
+    },
+    {
       "path": "results/runs/47645286909/extension-1-H010-zero-angle-membrane-energy-at-eighth-actual-amplitude/run.json",
       "bytes": 13000,
       "sha256": "b879646bf33fd88d3b75d8de4205462455930c27dae07392a575c0c62448f6e3",
