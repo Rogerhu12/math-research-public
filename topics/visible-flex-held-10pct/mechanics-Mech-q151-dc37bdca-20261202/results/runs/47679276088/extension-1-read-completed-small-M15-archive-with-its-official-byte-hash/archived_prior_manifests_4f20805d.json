@@ -1,0 +1,8 @@
+{
+  "source_commit": "d1c48cd09a97b640f9e5aee394f1e41e4b28c348",
+  "retained_current_manifest": "results/runs/47679276088/extension-1-read-completed-small-M15-archive-with-its-official-byte-hash/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 10117,
+  "tracked_directory_before_bytes": 199859839,
+  "registry_sha256": "a32aa0d127eaeb4ca7fd269e49dd6bb57ffc001e46f4ffce513a8304be282757"
+}

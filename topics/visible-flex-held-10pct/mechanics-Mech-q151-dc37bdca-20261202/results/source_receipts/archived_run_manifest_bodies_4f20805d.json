@@ -8533,6 +8533,14 @@
       "producer_script": "read_H060_actual_full_amplitude_material_fields_at_45_60_and_90_degrees_4f20805d.py"
     },
     {
+      "path": "results/runs/47668491374/extension-1-contact-H040-fixed-sync-return105-surface-principal-curvature/run.json",
+      "bytes": 10117,
+      "sha256": "d93c458ce46e9145dbb699c7fbae47c7b81b55c2152822a264d3dc671cb7acf6",
+      "git_blob": "db8a69a22c6f59ccc6ee879125681aefd47abd06",
+      "source_commit": "d1c48cd09a97b640f9e5aee394f1e41e4b28c348",
+      "producer_script": "contact_H040_fixed_sync_return105_curvature_directions_at_two_measured_faces_4f20805d.py"
+    },
+    {
       "path": "results/runs/47668491374/extension-1-read-H010-90-three-resumed-actual-fields-and-their-material-sources/run.json",
       "bytes": 3765,
       "sha256": "547077550db2c218b270910be76016743cd0c8efc2d4002f86c9cd22b26a4392",
