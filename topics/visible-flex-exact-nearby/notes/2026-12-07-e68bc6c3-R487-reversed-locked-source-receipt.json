@@ -1,0 +1,15 @@
+{
+  "complexRadius": 20000000,
+  "minReW": 0.5401446991585002,
+  "minReNegativeBtt": 0.13236231978835536,
+  "strongAnalyticCeiling": 28.155570563528837,
+  "normalizedStrongSecondRemainder": 7.03889299282686e-14,
+  "realVolumeRemainderL2": 2.435294221108962e-13,
+  "oldStrongToSignedFactorCost": 1.723540188826257e-16,
+  "actualCapMove": 4.803350552448681e-15,
+  "constantCapColumn": 4.6919202962949245e-15,
+  "allAngularResidualAfterThreeExplicitDirections": 2.2770567046978524e-11,
+  "barePartNorm": 3.100243709552028e-10,
+  "responseErrorM3": 1.0680707529694834e-7,
+  "responseErrorM7": 7.039780387037747e-8
+}
