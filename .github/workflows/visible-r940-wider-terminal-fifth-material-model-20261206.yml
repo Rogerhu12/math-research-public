@@ -1,0 +1,115 @@
+name: One new complete terminal material model with wider support and twenty-four angles
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261206-run-the-single-new-wider-terminal-material-model.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r940-wider-terminal-fifth-material-astra-4fe8b2c7
+  cancel-in-progress: false
+jobs:
+  new-complete-terminal-model:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 20
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261206-one-new-wider-support-terminal-material-model-on-the-complete-four-stage-parent.json
+      EXPECTED_CONFIG: 56adbf2121965743d9b41bcfabad57cc35947937
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/computations/20261206-one-new-wider-support-terminal-material-model-on-the-complete-four-stage-parent.json
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_a_new_wider_support_terminal_material_model_on_both_complete_retained_fourth_stage_layouts.py
+            /topics/visible-flex-new-mechanism/scripts/r939_positive_cylindrical_material_maps_and_exact_spectral_chain_rules_on_any_retained_true_two_jet.py
+            /topics/visible-flex-new-mechanism/scripts/r939_exact_finite_two_by_two_spectral_epigraph_and_complete_conic_dual_loads.py
+            /topics/visible-flex-new-mechanism/scripts/r939_solve_new_complete_material_spectra_from_all_retained_layouts_of_later_physical_spindle_inputs.py
+      - name: Restore the byte-pinned parent and two original complete terminal layouts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import base64,hashlib,json,os,subprocess,time,zipfile
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);repo=os.environ['GITHUB_REPOSITORY']
+          def gitsha(data):
+              return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          raw=Path(os.environ['CONFIG']).read_bytes()
+          assert gitsha(raw)==os.environ['EXPECTED_CONFIG']
+          cfg=json.loads(raw)
+          pins={cfg['source_script']:cfg['source_git_blob'],**cfg['dependency_blobs']}
+          for name,expected in pins.items():
+              path=project/name;data=path.read_bytes() if path.exists() else b''
+              if gitsha(data)!=expected:
+                  for attempt in range(6):
+                      got=subprocess.run(['gh','api','repos/'+repo+'/git/blobs/'+expected],capture_output=True)
+                      if got.returncode==0:
+                          data=base64.b64decode(json.loads(got.stdout)['content']);break
+                      if attempt==5:raise RuntimeError('Pinned source retrieval failed: '+name)
+                      time.sleep(min(32,2**attempt))
+                  assert gitsha(data)==expected,name
+                  path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(data)
+              assert gitsha(data)==expected,name
+              compile(data,name,'exec')
+          inp=Path(os.environ['RUNNER_TEMP'])/'wider-terminal-model-input';inp.mkdir(exist_ok=True)
+          out=Path('wider-terminal-material-model');out.mkdir(exist_ok=True)
+          manifest=[]
+          for meta in cfg['restore']:
+              archive=inp.parent/(str(meta['id'])+'-wider-terminal-input.zip')
+              for attempt in range(6):
+                  with archive.open('wb') as stream:
+                      answer=subprocess.run(['gh','api','repos/'+repo+'/actions/artifacts/'+str(meta['id'])+'/zip'],stdout=stream)
+                  if answer.returncode==0:break
+                  if attempt==5:raise RuntimeError('Original input artifact retrieval failed')
+                  time.sleep(min(32,2**attempt))
+              assert archive.stat().st_size==meta['bytes']
+              with archive.open('rb') as stream:
+                  assert hashlib.file_digest(stream,'sha256').hexdigest()==meta['sha256']
+              with zipfile.ZipFile(archive) as z:
+                  members={}
+                  for item in z.infolist():
+                      if not item.is_dir():members.setdefault(Path(item.filename).name,[]).append(item)
+                  for spec in meta['files']:
+                      matches=members.get(spec['name'],[])
+                      assert len(matches)==1,spec['name']
+                      data=z.read(matches[0]);digest=hashlib.sha256(data).hexdigest()
+                      assert 'bytes' not in spec or len(data)==spec['bytes']
+                      assert 'sha256' not in spec or digest==spec['sha256']
+                      target=inp/spec.get('destination',spec['name']);target.write_bytes(data)
+                      manifest.append(dict(name=target.name,bytes=len(data),sha256=digest,source_archive=meta['id']))
+              archive.unlink()
+          encoded=json.dumps(manifest,indent=2)+'\n'
+          (inp/'input-manifest.json').write_text(encoded)
+          (out/'restored-inputs.json').write_text(encoded)
+          print('WIDER_TERMINAL_ORIGINAL_INPUTS_RESTORED',json.dumps(dict(source_blobs=len(pins),files=manifest,
+              new_geometry_points=0,new_solvers=0)),flush=True)
+          PY
+      - name: Install the same complete-cone runtime
+        run: |
+          python3 -m venv "$RUNNER_TEMP/wider-terminal-runtime"
+          "$RUNNER_TEMP/wider-terminal-runtime/bin/pip" install --only-binary=:all: numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1
+      - name: Solve only the new full wider-support material model
+        run: |
+          "$RUNNER_TEMP/wider-terminal-runtime/bin/python" topics/visible-flex-new-mechanism/scripts/r940_solve_a_new_wider_support_terminal_material_model_on_both_complete_retained_fourth_stage_layouts.py --config "$CONFIG" --input "$RUNNER_TEMP/wider-terminal-model-input" --out wider-terminal-material-model
+      - name: Preserve the entire original finite model and unchanged solver status
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: complete-wider-terminal-fifth-material-model
+          path: wider-terminal-material-model/
+          if-no-files-found: error
+          retention-days: 30
