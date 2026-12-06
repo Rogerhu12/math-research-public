@@ -1,0 +1,30 @@
+{
+  "readCommit": "7acf4f0b55692b379db8bde684dac9a6bc3a5c5e",
+  "rules": [
+    "b9484a599d60e395cafa7258690df32bca330fc2",
+    "7e2b93d66ee7dc61b0962cd6f2545dceb01daf12"
+  ],
+  "run": "47716255398",
+  "physicalCache": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb",
+  "clockArtifact": 16009714893,
+  "bounds": [
+    {
+      "N": 8192,
+      "T0": 2e-05,
+      "side": 0,
+      "maxSpeed": 0.46233479015238177,
+      "maxMass": 0.011363163678839881,
+      "maxSource": 5.644716476497778,
+      "errorInBMinusSqrtT0G0": 0.0005994151795884635
+    },
+    {
+      "N": 8192,
+      "T0": 2e-05,
+      "side": 1,
+      "maxSpeed": 0.24802266693171132,
+      "maxMass": 0.023128840020278745,
+      "maxSource": 31.842840076719277,
+      "errorInBMinusSqrtT0G0": 0.0006533420741383424
+    }
+  ]
+}
