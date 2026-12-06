@@ -29,6 +29,34 @@ def spectrum(d,r):
     return lam-1,v@T,v@T0
 
 
+def other_common_metrics(rows,references,final):
+    """A pairwise necessary error and the error for one convex mean of the actual metrics."""
+    lo=float('inf');hi=0.;lower=0.;witness=None
+    for k in (0,1):
+        by_index={}
+        for d,r,j,name in rows:
+            if name!=f'new_{j}_{k}':continue
+            initial=references.get(id(r),r)
+            moving=final.get(id(d),d)
+            by_index[0]=initial['G']
+            by_index[j]=moving['G']
+        mats=[by_index[j] for j in range(9)]
+        mean=sum(mats)/9
+        L=np.linalg.inv(np.linalg.cholesky(mean))
+        for A in mats:
+            vals=np.linalg.eigvalsh(L@A@L.transpose(0,2,1))
+            lo=min(lo,float(vals.min()));hi=max(hi,float(vals.max()))
+        for i,A in enumerate(mats):
+            L=np.linalg.inv(np.linalg.cholesky(A))
+            for j,B in enumerate(mats[:i]):
+                vals=np.linalg.eigvalsh(L@B@L.transpose(0,2,1))
+                distortion=np.maximum(vals[:,1],1/vals[:,0]);p=int(np.argmax(distortion))
+                eps=(distortion[p]-1)/(distortion[p]+1)
+                if eps>lower:lower=float(eps);witness=[k,i,j,p]
+    return dict(any_reference_pairwise_lower=lower,active_layout_times_point=witness,
+                global_arithmetic_mean_scale=(hi+lo)/2,arithmetic_mean_finite_error=(hi-lo)/(hi+lo))
+
+
 def area(d,r):
     T=tangent(d['W']);V=tangent(r['W'])
     a=np.linalg.norm(np.cross(T[:,0],T[:,1]),axis=1)
@@ -158,6 +186,25 @@ def linear_fit(pairs,F0,S0,S8,hard0,hard8):
     info=dict(success=bool(result.success),message=result.message,rows=len(rhs),initial_fields=n0,terminal_fields=n8)
     if not result.success:return f0,f8,None,info
     co=result.x[:n]-result.x[n:2*n]
+    if np.linalg.norm(co[:n0])<1.e-8 or np.linalg.norm(co[n0:])<1.e-8:
+        # Retain the complete constraints and ask each endpoint to help one movable
+        # terminal extremum. The two required signed changes are finite model rows.
+        extra=[]
+        for d,r,j,name in pairs[:2]:
+            lam,U,U0=spectrum(d,r)
+            J0=-(lam+1)[:,:,None]*response(r,U0,f0);J8=response(d,U,f8)
+            need=(np.max(abs(J0),axis=2)>.02)&(np.max(abs(J8),axis=2)>.02)
+            if not need.any():continue
+            pos=np.unravel_index(np.argmax(np.where(need,abs(lam),-1)),lam.shape)
+            sign=np.sign(lam[pos])
+            for v in (np.r_[sign*J0[pos],np.zeros(n8)],np.r_[np.zeros(n0),sign*J8[pos]]):
+                extra.append(np.r_[v,-v,0.])
+        if extra:
+            both=linprog(obj,A_ub=np.vstack([upper,np.asarray(extra)]),b_ub=np.r_[rhs,np.full(len(extra),-1.e-5)],
+                         bounds=[(0.,.082)]*(2*n)+[(-.22,0.)],method='highs')
+            info['both_shapes_selected']=bool(both.success)
+            if both.success:
+                result=both;co=result.x[:n]-result.x[n:2*n]
     info.update(prediction=-float(result.x[-1]),initial_DV=float(lip0@abs(co)),terminal_DV=float(lip8@abs(co)))
     return f0,f8,co,info
 
@@ -202,7 +249,7 @@ def main(cfg,src,out):
     def rolling_values(rows):
         return [(a['maximum_inverse_radius'],a['maximum_penetration']) for a in rows['signs']]
     cap0=float(abs(S0['K']).max());cap8=float(abs(S8['K']).max())
-    emit('baseline',same_point=baseline,initial_k=cap0,terminal_k=cap8,initial_balls=rolling_values(b0),terminal_balls=rolling_values(b8))
+    emit('baseline',same_point=baseline,unrestricted_reference=other_common_metrics(pairs,{},{}),initial_k=cap0,terminal_k=cap8,initial_balls=rolling_values(b0),terminal_balls=rolling_values(b8))
     for j,rr in [(0,b0),(8,b8)]:(out/f'baseline-joint-reference-ordered-balls-{j}.json').write_text(json.dumps(rr))
     f0,f8,co,info=linear_fit(pairs,R[0],S0,S8,*H)
     emit('model',**info)
@@ -245,7 +292,7 @@ def main(cfg,src,out):
             if j==8:np.savez_compressed(out/f'accepted-joint-actual-{name}.npz',**dict(final[id(d)],reference_G=changed[id(r)]['G']))
         for k,body in ((0,S),(8,Y)):np.savez_compressed(out/f'accepted-joint-physical-shell-{k}.npz',**body)
         for k,rr in ((0,n0roll),(8,n8roll)):(out/f'accepted-joint-ordered-balls-{k}.json').write_text(json.dumps(rr))
-        emit('accepted',initial_balls=rolling_values(n0roll),terminal_balls=rolling_values(n8roll),continuous_reach_and_common_metric_certified=False)
+        emit('accepted',unrestricted_reference=other_common_metrics(pairs,changed,final),initial_balls=rolling_values(n0roll),terminal_balls=rolling_values(n8roll),continuous_reach_and_common_metric_certified=False)
         return
     emit('complete_without_acceptance')
 
