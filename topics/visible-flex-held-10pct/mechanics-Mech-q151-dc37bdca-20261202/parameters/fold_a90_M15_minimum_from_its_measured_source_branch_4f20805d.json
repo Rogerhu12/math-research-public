@@ -1,0 +1,56 @@
+{
+  "case": "M15",
+  "physical_registration": [
+    "parameters/read_a90_M15_actual_roots_and_adjacent_barrier_from_saved_sections_4f20805d.json",
+    "23834e383d0a6a3ef52a9f33397e278d0a2976c16ddabd209ba56ee366d644d5"
+  ],
+  "measured_report": [
+    "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/M15/actual_M15_connected_endpoints_and_adjacent_barrier.json",
+    "8155cf04f49156b552b530ca7c0b78f88fe8f347bfff184da671332a2af10ef1"
+  ],
+  "contract": "13895d89ba3762a79ed9184c1a68e7ba7a91c8e50603d2637cb4a042b769aeeb",
+  "records_key": "source_records",
+  "sections": {
+    "minimum-M15-01": [
+      "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/M15/actual_M15_source_records/minimum-M15-01.json",
+      "daa8c2b373391bd131e74ba9828cd933f43a019fdc883c679316dc0da23587d1"
+    ],
+    "minimum-M15-02": [
+      "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/M15/actual_M15_source_records/minimum-M15-02.json",
+      "35461891a50dd3cd69ce830350106ee0cc6eb842d0456f087f994e9d9fea94be"
+    ],
+    "same_middle_M15": [
+      "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/M15/actual_M15_source_records/same_middle_M15.json",
+      "e97ad80c4763c3b761b201b7d3e8bc5396225788e4e397cc09cdc10bb34cd4af"
+    ]
+  },
+  "progress": {
+    "index": "points/minimum-M15-02/G3/states/blocks/full_section/index.json",
+    "index_sha256": "fd6b4842c21aa7c794127f29f9912415e3b99f898a4387f56aad8caa1e5d7b33",
+    "progress": "points/minimum-M15-02/G3/progress.json",
+    "progress_sha256": "34a6f2cb6502fa2675f76638c35a880acf31be2709ccdc927b1a6516b2f1e7c0",
+    "state": "331d328e9032401d4ed24a120e8d893edb3ce131fb3df196b7f1026e97266495",
+    "x": "08c2ecd84ca0070ff394975b808e860db2235b1abebd281b0408836774ed4b9a",
+    "parent": {
+      "C_mm": 7.896424299459699,
+      "incoming_h_mm": 0.00218,
+      "predicted_C_mm": 8.120859933087063,
+      "state": "points/minimum-M15-01/G5/states/54447230c9fad18fe84fa89d3b3058be4a7d7758c001fb32b5bd77843652d277.npz",
+      "state_sha256": "54447230c9fad18fe84fa89d3b3058be4a7d7758c001fb32b5bd77843652d277",
+      "x_sha256": "a69d13b80c021b817fe31483a686fdde81534559d82fcbdd550c34876156a129"
+    },
+    "phase": "full_section",
+    "source_contract": "1fd8a61e0bda6716938b0d68b8c13253f5b44f8ac8115d9eb053064e48be9051",
+    "completed": 194,
+    "total": 328
+  },
+  "numerical_report": "connected_M15_pair.json",
+  "operators": {
+    "scripts/fold_resume_two_measured_original_material_sources_at_the_saved_cursor_4f20805d.py": "ee71e99d410145b92a6a1c2512f3c668b698b3448c671e0d04bb86f305853e49",
+    "scripts/fold_a90_M15_actual_connected_pair_from_measured_material_work_4f20805d.py": "9119165ff45a447ce0f581e80c435f31b3ac4c0eb410ee7e5829786755393d86",
+    "scripts/fold_a90_M13_original_endpoint_and_middle_sources_4f20805d.py": "69e4b22b2f7b9e6c618850f956332a44495ba1c0b1b947d2614b6fea7d62d1ff",
+    "scripts/read_K81_and_affine60_actual_M11_fold_source_sections_4f20805d.py": "cc3ceb284869c64cc079851b51e67639f2abee54f4d200a3668514f5655d551a"
+  },
+  "role": "minimum",
+  "common_negative": "e7f00c0e3cc6fb70b453e737f5dac2838fb84608e71db70640d559b6f02f19af"
+}

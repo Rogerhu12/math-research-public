@@ -1,80 +1,28 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "293: receive six actually completed grip controls and the original H010/60 intermediate iterates; continue the existing H040 torque window and two intermediate fields; read completed H060 and H010/H080 archives without repeating physical solves.",
+  "purpose": "294: continue only the original a30 M13 coupled-fold G5 cursor and the independent a90 M15 minimum/saddle source branches. Reuse all completed material blocks and the measured shared negative section; retain the original engineering gates.",
   "jobs": [
     {
-      "name": "contact-H040-soft-sync-real-105-to-115-torque-window",
-      "script": "contact_H040_soft_sync_and_H060_soft_free_to_their_measured_peak_windows_4f20805d.py",
+      "name": "a30-K81-M13-coupled-fold-from-the-observed-G5-material-source",
+      "script": "fold_resume_two_measured_original_material_sources_at_the_saved_cursor_4f20805d.py",
       "args": [
-        "--registration",
-        "{task}/parameters/contact_H040_soft_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
-        "--registration-sha256",
-        "8d64281a2c1da5a129ab0836a302bea916b4b6e9fea2979b4d52ce6cebf4730f",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
+        "--request",
+        "parameters/fold_a30_K81_M13_center_from_its_measured_G5_coverage_4f20805d.json",
+        "--request-sha",
+        "9cd0712432db5d8906e755a8682cd4dbf53194ef635579017f9576ee55a8800a",
         "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H040_soft_sync_from_actual_105_and_110_candidate_through_115_4f20805d.json",
-        "--resume-sha256",
-        "0f45bf9eee730d557333000b8054dda59261c52bf1d03b3f26f7a8179aac8549"
+        "265"
       ]
     },
     {
-      "name": "read-H060-fixed-sync-279-actual-torque-window-and-stop",
-      "script": "read_H060_fixed_sync_actual_torque_window_from_110_through_125_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H060_fixed_sync_actual_torque_window_from_110_through_125_4f20805d.json",
-        "--plan-sha256",
-        "b94e2f23734100ba41393da83df1238b5f3c144ef7ce90e2d59b9ed3789817c3",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "read-H010-4035-and-H080-positive-fields-with-original-material-records",
-      "script": "read_H010_4035_and_H080_positive_from_their_measured_material_source_records_4f20805d.py",
-      "args": [
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}",
-        "--request",
-        "parameters/read_H010_4035_and_H080_positive_from_their_measured_material_source_records_4f20805d.json",
-        "--request-sha",
-        "0f0223b158624097fb621f997193e6cc5c20138c06197e067817dac38c7a3016"
-      ]
-    },
-    {
-      "name": "read-H060-60-full-endpoint-after-the-original-eightieth-iterate",
-      "script": "read_H060_resumed_full_amplitude_from_its_original_material_source_fields_4f20805d.py",
-      "args": [
-        "--request",
-        "parameters/read_H060_resumed_full_amplitude_from_its_original_material_source_fields_4f20805d.json",
-        "--request-sha",
-        "3e5b74ebe72284516c319e44b3182066c1a1b6de0a308864bca490f4cf12eae0",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
-      ]
-    },
-    {
-      "name": "H010-fixed60-two-intermediate-fields-after-their-actual-80th-iterates",
-      "script": "amplitude_H010_fixed60_two_intermediate_fields_from_their_own_eightieth_iterates_4f20805d.py",
+      "name": "a90-M15-minimum-from-the-measured-common-negative-section",
+      "script": "fold_resume_two_measured_original_material_sources_at_the_saved_cursor_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -82,12 +30,28 @@
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/amplitude_H010_fixed60_two_intermediate_fields_from_their_own_eightieth_iterates_4f20805d.json",
-        "--plan-sha",
-        "21851aeb8c1807bde493d8b3da1caa16c02664ff3b4b5c31404019a38d250370",
-        "--max-steps",
-        "80",
+        "--request",
+        "parameters/fold_a90_M15_minimum_from_its_measured_source_branch_4f20805d.json",
+        "--request-sha",
+        "3ad2a433e81f5a1fd49b33a91404a8c029d3351e8e2499ab0e6fdd9041d4c61d",
+        "--minutes",
+        "265"
+      ]
+    },
+    {
+      "name": "a90-M15-saddle-from-the-measured-common-negative-section",
+      "script": "fold_resume_two_measured_original_material_sources_at_the_saved_cursor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a90_M15_saddle_from_its_measured_source_branch_4f20805d.json",
+        "--request-sha",
+        "4f0a32427a7109229c023ce445be362e485acb78c33ab17e4b9f4ccac50a8f32",
         "--minutes",
         "265"
       ]
