@@ -1,0 +1,74 @@
+name: Retained complete core after its actual collar audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261206-run-the-retained-core-real-collar-without-the-artificial-cutoff-once.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r940-real-collar-continuation-astra-4fe8b2c7
+  cancel-in-progress: false
+jobs:
+  true-collar-continuation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    env:
+      SCRIPT: topics/visible-flex-new-mechanism/scripts/r940_continue_the_saved_complete_inward_graph_after_locating_its_true_bad_layer_and_removing_the_artificial_height_cutoff.py
+      BASE: topics/visible-flex-new-mechanism/scripts/r940_build_the_complete_inward_core_as_a_true_graph_and_round_its_actual_saddle_rim_before_fitting_the_whole_ball_conditions.py
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261206-continue-the-actual-inward-graph-on-the-real-collar-without-a-redundant-height-cutoff.json
+      EXPECTED_CONFIG: 8160213d6038267ee0b258a62f7393eeec98023e
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_saved_complete_inward_graph_after_locating_its_true_bad_layer_and_removing_the_artificial_height_cutoff.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_the_complete_inward_core_as_a_true_graph_and_round_its_actual_saddle_rim_before_fitting_the_whole_ball_conditions.py
+            /topics/visible-flex-new-mechanism/computations/20261206-continue-the-actual-inward-graph-on-the-real-collar-without-a-redundant-height-cutoff.json
+      - name: Verify actual complete sources and current rules
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          def blob(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          raw=Path(os.environ['CONFIG']).read_bytes()
+          assert blob(raw)==os.environ['EXPECTED_CONFIG']
+          cfg=json.loads(raw)
+          for key,pin in [('SCRIPT','source_git_blob'),('BASE','base_source_git_blob')]:
+              src=Path(os.environ[key]).read_bytes()
+              assert blob(src)==cfg[pin]
+              compile(src,os.environ[key],'exec')
+              print('ACTUAL_SOURCE_PIN',key,blob(src),flush=True)
+          for path,wanted in [('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topics/visible-flex-new-mechanism/README.md','54ea7190110fd3437ef032ea4d51363d401ac264')]:
+              actual=blob(Path(path).read_bytes())
+              print('ACTUAL_README_PIN',path,actual,flush=True)
+              assert actual==wanted,'Read changed instructions before continuing'
+          PY
+      - name: Prepare the pinned numerical runtime
+        run: |
+          python3 -m venv "$RUNNER_TEMP/actual-collar-runtime"
+          "$RUNNER_TEMP/actual-collar-runtime/bin/pip" install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Audit the saved physical field and continue one new collar input
+        run: |
+          "$RUNNER_TEMP/actual-collar-runtime/bin/python" "$SCRIPT" --config "$CONFIG" --out actual-core-collar-continuation
+      - name: Save retained audit, new full fields and every true accepted parameter
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: actual-retained-core-with-the-real-collar
+          path: actual-core-collar-continuation/
+          if-no-files-found: error
+          retention-days: 30
