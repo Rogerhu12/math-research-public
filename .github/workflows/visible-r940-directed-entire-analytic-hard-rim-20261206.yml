@@ -1,0 +1,64 @@
+name: Directed whole analytic hard rim for the complete U reference
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/run-directed-entire-analytic-hard-rim-20261206.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r940-directed-entire-analytic-hard-rim-20261206
+  cancel-in-progress: false
+jobs:
+  directed-entire-hard-rim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SCRIPT: topics/visible-flex-new-mechanism/scripts/r940_certify_every_curved_hard_rim_segment_of_the_u_reference_with_exact_integer_interval_arithmetic.mjs
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261206-directed-entire-rim-for-the-corrected-u-skin.json
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_every_curved_hard_rim_segment_of_the_u_reference_with_exact_integer_interval_arithmetic.mjs
+            /topics/visible-flex-new-mechanism/computations/20261206-directed-entire-rim-for-the-corrected-u-skin.json
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_flat_outer_annulus_and_four_planar_open_seats_on_a_finitely_bending_mixed_curvature_translation_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r940_reprice_every_retained_u_site_against_the_continuous_translation_disks_and_add_the_complete_curved_hard_rim_sampling.py
+      - name: Verify rules and literal scientific inputs
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib,os
+          def blob(data):
+              return hashlib.sha1(b'blob '+str(len(data)).encode()+bytes([0])+data).hexdigest()
+          pairs=[('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),
+                 ('topics/visible-flex-new-mechanism/README.md','54ea7190110fd3437ef032ea4d51363d401ac264'),
+                 (os.environ['SCRIPT'],'fb8c5cc4661bc8b84258a22dedf7f6cf16c7812f'),
+                 (os.environ['CONFIG'],'21e38502169ec6093b66453e312294eea82fb8c3'),
+                 ('topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_flat_outer_annulus_and_four_planar_open_seats_on_a_finitely_bending_mixed_curvature_translation_disk.py','c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e'),
+                 ('topics/visible-flex-new-mechanism/scripts/r940_reprice_every_retained_u_site_against_the_continuous_translation_disks_and_add_the_complete_curved_hard_rim_sampling.py','5ff20669b781e8c498084491c8b89b3710e2362e')]
+          for path,want in pairs:
+              actual=blob(Path(path).read_bytes())
+              assert actual==want,(path,actual,want)
+              print('ACTUAL_INPUT_PIN',path,actual,flush=True)
+          PY
+      - name: Certify every continuum segment with integer arithmetic
+        run: |
+          node --check "$SCRIPT"
+          node "$SCRIPT" --config "$CONFIG" --out directed-entire-hard-rim
+      - name: Preserve all exact interval endpoints and the coverage result
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: directed-entire-hard-rim
+          path: directed-entire-hard-rim/
+          if-no-files-found: error
+          retention-days: 45
