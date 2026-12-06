@@ -1,0 +1,29 @@
+{
+  "run": 47594078849,
+  "job": 145906896896,
+  "anchors": [
+    "inner 550 2746 050874adfe05c306c638adc43703956470920527f686fb58549d27b04de69323",
+    "inner 550 2746 14574ef433d4d5de0e699114c2632824b8beec8f8553db568b189be77f3d8ac4",
+    "inner 566 2826 a86d1935723aeae578de2316fea22a409b50bfc3da4951b646e2847ae54209f1"
+  ],
+  "trial": "1b5fdad8d81ad6308ef1c3421416eb5f4e1a59d9578d66fb455ba7817e56dd5f",
+  "geometry": "544524763fbe56c572803e27e60ef96bb9c4e841ae6ca3cd5372133449d0fb15",
+  "positiveMaterial": 1,
+  "frequencies": [
+    0.4375,
+    0.453125
+  ],
+  "start": 988,
+  "end": 1094,
+  "rings": [
+    1.3114215809576317,
+    1.4870013927953116
+  ],
+  "pieces": 106,
+  "paramCells": 1024,
+  "upperGap": "766428746717538014710257",
+  "lowerGap": "-637064366691377711629299",
+  "meanGeometryError": "6597734568702383762031",
+  "weightGeometryError": "1390389864775191025",
+  "scale": "1e30"
+}
