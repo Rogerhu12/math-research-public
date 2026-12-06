@@ -1,0 +1,40 @@
+{
+  "request": "8973f1e96dfe698d42db5e6749a26643e9fa455a79083343ff9a250c5be56a6b",
+  "natural_H0": "a7ae625102157474ff03cedb89e2632bd57003ceedea593a6f0efd1e3ac73ad1",
+  "degree": 30,
+  "h_mm": 0.1,
+  "dimensions": [
+    2985,
+    3009,
+    3045
+  ],
+  "fixed_C_S": 3001,
+  "controls": {
+    "11": {
+      "target": {
+        "degree": 30,
+        "target_mm": 4.862770361555653
+      },
+      "legacy_x": "4856c9b845acef05b570f38f7a718a580d91c36f9cec8b67573dcd2c5c132e33",
+      "embedded_x": "8968e2d50d807b1530fdcd2af8b2b38345cd15aa13ebeb7f8dc63f16be8d0f41",
+      "gradient": {
+        "G3": "46a40e380330a1653a090d5c4112a312dab3845f058f3bd8eff7129ca15cd049",
+        "G5": "9cda73e75c85e6d969befb9a55986fac171d10e2b818f24d9aeb2c1b91fb2e86"
+      },
+      "fine_x": "f1a1bdced8d12646491ca7d9c3c248d7b31d112de27698d8775989d6612ab3ce"
+    },
+    "13": {
+      "target": {
+        "degree": 30,
+        "target_mm": 4.114651844393245
+      },
+      "legacy_x": "61f2935d29eb3b583d5c34b0a8e84b1b457d5e5049d1c203bc8dc8d40dc15408",
+      "embedded_x": "e4f07f28d22572a3959b2bc51bed9192c3250a44dc633599e9ee57b64bd246c3",
+      "gradient": {
+        "G3": "ea0d3a5cdf66fa72344e1719175c01082a4503fbb3307efea30aa66739cf3a79",
+        "G5": "fb6b3e655516c2b5bc3c275782ae03acfe20ba706921035d431162fcd47206a8"
+      },
+      "fine_x": "c2ddd637165dfc827e2b57246e10dbf53d7eb1ffd3bbe9cb03d346c0d370f306"
+    }
+  }
+}
