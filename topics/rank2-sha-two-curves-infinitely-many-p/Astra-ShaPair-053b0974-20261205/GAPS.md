@@ -37,3 +37,6 @@ R139把219原source写成单一旧L的实际residue线性组合，保nonconstant
 
 
 R140现给完整特征零相对Weil互反，原theta权作为dual-number速度而非integer exponent，group ring与modm读数都真。它本身没有证明相应固定旧mark评估的非消失；原母/角的跨p非零缺口仍在。
+
+
+R138二同源补篇精确化了Miller侧为同一原Bα的二字符coset乘积，包含所有相位及原c。它尚未证明此乘积等于原J_Q正纤维积；全积互反仍是缺口。

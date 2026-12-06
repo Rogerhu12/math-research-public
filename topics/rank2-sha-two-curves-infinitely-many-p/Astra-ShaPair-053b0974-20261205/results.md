@@ -180,3 +180,6 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 
 
 - [R140 全原角的相对Weil符号](results/R140-a-relative-weil-symbol-for-the-full-original-angular-row.md)：显式slopes及balanced O的真dual-number divisor，以原reference theta为速度；固定旧L的实际Weil互反恢复两完整原H群环及group-log模任意m读数。真实residue作线性系数、Euler分子保留、study处整；水平非零仍缺。
+
+
+- [R138补篇：共享原U分母的二同源coset](results/R138-supplement-the-shared-unary-polynomial-on-the-two-isogeny-coset.md)：所有good plus Q的B_(Fr−1)精确二字符乘积、N/8与原Z_Q Möbius全积；保原刚化和未平方sign。真集合来自固定degree2 isogeny的非平凡coset，原marks在平凡coset；尚未等同原J正纤维积。
