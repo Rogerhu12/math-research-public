@@ -392,3 +392,8 @@ ramp源准备34680B已实际run47589857533/job145893429880逐字重生（31原�
 ## 2026-12-06 · One actual macro waist and its nonflat shoulder
 
 公开44a35df5的完整自零生成源及整域有向核，实际物面从自己的.52轴差真凸腰走到中央径向站；独立整段数值Gram约2.07e−7、κ约3.703705。端口和首片有向核已真过，全部897片继续，结果预留R1358，尚不声称已完成全域证或接上旧中央/极帽。输入仅用已公开0280/3675恢复与61e半径源，不依赖旧435b/5dc3/45e7。push workflow在同一实际44a SHA上跑全部片和两端；新派生数据只留artifact。
+
+
+## 2026-12-06 · Two completed source-only outputs retired
+
+Pulse8154B/M4012304B均在原绝对路径按原resource argv实际rc0，原报告与现格式逐字相同。17741真实Git文字对象及之后变动路径消费者全核；只退休两派生回执，保原源、独立输入、失败及后续R2。公开回放workflow已a235d4af发布，API限流尚未读到run，不称CI成功。详[永久恢复](notes/2026-12-06-pulse-m40-source-preparations-recovery.md)。

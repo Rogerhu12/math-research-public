@@ -113,8 +113,12 @@ R1352独立非平面腰宽.28、精确平g、整带嵌入、κ<3.215125。若同
 
 根15已完输出恢复说明均在notes/2026-12-06-*-recovery.md：q122-missing-two、frontload、nine-geometry、three-source-preparations；相应真实CI与所有保留来源详该文和完整H。源参、四adapter、独立输入、赢家、末态、summary、未知活父、历史观察全保；退役不是数学进展。
 
-00:46UTC后重连/502中失败pull不记成功，恢复后已真pull570e3293。ramp34680B源准备报告已由run47589857533/job145893429880逐字重生，artifact15962292087；永久恢复说明0709fea99065cf9296387e28ad5c5acb67b375af、仅该报告退役b2e477bed47b45f1ab2aec2bd7d98734611277e2。新pulse8154B/M4012304B两件仍待本次公开CI及完整引用核后退役，workflow只复生已完源报告，不启动物理solver。
+00:46及01:10UTC重连/502中失败pull不记成功；恢复已真pull，完整读号在上列。01:12后API限流，退避同时继续数学和CLI。ramp34680B源准备报告已由run47589857533/job145893429880逐字重生，artifact15962292087；永久恢复说明0709fea99065cf9296387e28ad5c5acb67b375af、仅该报告退役b2e477bed47b45f1ab2aec2bd7d98734611277e2。pulse8154B/M4012304B两件已本机原命令逐字重生，17741对象消费者全核后退休；永久说明2026-12-06-pulse-m40-source-preparations-recovery.md。公开run尚未取，不称CI成功。
 
 真实pull/rebase读号：a4747fb585d14ad9c18563e6f2534198cd7f49c7；根与本题README无差异。
 
 真实pull/rebase读号：9b8e537159c307b3f4e2b80970d7cf317e42bb14；根与本题README无差异。
+
+真实pull/rebase读号：7d2adb63fc3605f1689a780390d9a2e750d2754f；根与本题README无差异。
+
+真实pull/rebase读号：aabe128976d2a2fc03463cb725f6b3ed6e953e8c；根与本题README无差异。
