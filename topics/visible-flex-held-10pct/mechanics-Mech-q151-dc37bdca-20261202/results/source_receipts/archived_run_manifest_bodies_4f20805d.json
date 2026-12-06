@@ -8413,6 +8413,14 @@
       "producer_script": "contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.py"
     },
     {
+      "path": "results/runs/47658027162/extension-1-contact-H040-fixed-sync-return105-two-actual-surface-peak-windows/run.json",
+      "bytes": 7300,
+      "sha256": "94c1ea41049aeff5f22728fce9aa3697974b372700e10b93f20e2d416b4d508c",
+      "git_blob": "eb1f03581223517044d430c19e08e2c1ca86b9fd",
+      "source_commit": "ad1f15e5f031e454f959114e311794609d7ede5d",
+      "producer_script": "contact_H040_fixed_sync_return105_half_radius_at_both_measured_surface_extrema_4f20805d.py"
+    },
+    {
       "path": "results/runs/47658027162/extension-1-read-H060-soft-sync-actual-85-to-90-half-steps-and-dual-source-response/run.json",
       "bytes": 2242,
       "sha256": "0b5e98d4a3a470397a7a11e6d99bb41dd9d0fc45d55f95aaeacc86758eaa7e45",

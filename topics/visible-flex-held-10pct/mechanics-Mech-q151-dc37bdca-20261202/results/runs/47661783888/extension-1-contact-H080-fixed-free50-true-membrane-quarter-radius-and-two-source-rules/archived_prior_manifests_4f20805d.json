@@ -1,0 +1,8 @@
+{
+  "source_commit": "ad1f15e5f031e454f959114e311794609d7ede5d",
+  "retained_current_manifest": "results/runs/47661783888/extension-1-contact-H080-fixed-free50-true-membrane-quarter-radius-and-two-source-rules/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 7300,
+  "tracked_directory_before_bytes": 199874602,
+  "registry_sha256": "e9104a56413020ca26dc6285d23f725e36e0f04ade264c7a4c4a0ad39cd9095d"
+}
