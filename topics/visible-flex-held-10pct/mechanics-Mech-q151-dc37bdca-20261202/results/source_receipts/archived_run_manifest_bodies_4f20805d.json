@@ -8237,6 +8237,14 @@
       "producer_script": "read_four_held_paths_from_their_253a_archived_equilibria_4f20805d.py"
     },
     {
+      "path": "results/runs/47651391913/extension-1-contact-H080-fixed-sync-return310-refine-common-face-peak-at-half-radius/run.json",
+      "bytes": 2234,
+      "sha256": "7b00757b2f73a8f6452e743c5437f687c6f3ae8ca8b78a264384468a0f1b0ee4",
+      "git_blob": "0cef0aef74add498377264eebd62e1f742f0ec99",
+      "source_commit": "9200a0f94a3d92833f5a598bb523d17a972e3fb6",
+      "producer_script": "contact_H080_fixed_sync_return310_half_radius_at_common_surface_extremum_4f20805d.py"
+    },
+    {
       "path": "results/runs/47651391913/extension-1-read-H010-low30-original-4035-well-iterate-and-measured-radial-work/run.json",
       "bytes": 2224,
       "sha256": "d5471ecf0d2d31fb35c0a8fdb3483fa2b91ca70c8357b1bb1d63407ee87f5276",

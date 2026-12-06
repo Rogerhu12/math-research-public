@@ -1,0 +1,8 @@
+{
+  "source_commit": "9200a0f94a3d92833f5a598bb523d17a972e3fb6",
+  "retained_current_manifest": "results/runs/47653014133/extension-1-read-H040-H080-original-selected-positive-fields-and-current-source-cursors/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2234,
+  "tracked_directory_before_bytes": 199363049,
+  "registry_sha256": "16057a98a658d39e50f30ff4fc98f6e66fb1cd0bb6e396b831a5dcbe27f54335"
+}
