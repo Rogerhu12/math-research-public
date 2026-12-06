@@ -257,6 +257,8 @@
 
 ## 新增结论
 
+- **R940（2026-12-06）** [完整实际球图的精确离散径向伴随与十四步空间响应](results/R940-the-exact-global-radial-adjoint-moves-an-entire-harmonic-cap-and-separates-average-strain-from-actual-focal-failure.md)：两SPD伴随恒等式已证，6真全world差分误≤3.8e−7；47708030843实际平均Gram目标减49%，max误.30615→.26992，真κ却2.353→2.641。已保完整场；转实际II焦约束及同g局部加密，不称完成。
+
 - **R940（2026-12-06，已证明）** [同一初g的正则球投影全盘与全域调和恢复](results/R940-a-single-regular-sphere-chart-restores-the-entire-upper-cap-through-one-elliptic-dirichlet-operator.md)：全初g坐标条件比<22.6，真实gY=dr²+4r²dZᵀdZ/(1+|Z|²)²；任精确上帽由同一SPD算子的两Dirichlet解唯一恢复，初相Z=ξ字面成立。仅此椭圆子问题不是完整等距解。
 
 - **R940（2026-12-06，已证明）** [全域径向支撑的Lipschitz延拓及保硬二阶迹的严格可行初族](results/R940-the-complete-radial-support-constraint-is-a-lipschitz-extension-problem-with-exact-hard-jets-and-a-strictly-feasible-initial-family.md)：ψ=√(2f−ρ²)精确把w≥ρ化为|dψ|≤1，完整初g距离给硬输入必要门；严格余量可全域相对平滑，现初场|dψ0|<.9981。仅支付SOC可行性，尚未解Darboux/曲率。
