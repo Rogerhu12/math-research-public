@@ -8963,6 +8963,14 @@
       "git_blob": "917edbf4d8c101cc8429328b1da1373455b19202",
       "source_commit": "1c875e169c3550a224a0b596896d2fb1b6234340",
       "producer_script": "read_a30_K81_M13_actual_connected_sections_at_the_measured_M11_pair_thickness_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47712100813/extension-1-read-completed-302-303-contact-and-a60-original-numerical-documents/run.json",
+      "bytes": 3783,
+      "sha256": "7f45eab8b0ed451d363d4548522bc41112ae0498847180338d5bf3d9a71d4dfb",
+      "git_blob": "819df546c56b194aad83e21f3896e0d84272f36d",
+      "source_commit": "4c6f8c4970eaa4a8bdc98701960c4ef00a107cce",
+      "producer_script": "publish_actual_contact_and_fold_numerical_documents_from_completed_302_and_303_runs_4f20805d.py"
     }
   ]
 }

@@ -1,0 +1,8 @@
+{
+  "source_commit": "4c6f8c4970eaa4a8bdc98701960c4ef00a107cce",
+  "retained_current_manifest": "results/runs/47712100813/extension-1-read-H080-soft-sync-90-measured-springs-peaks-and-source-rules/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3783,
+  "tracked_directory_before_bytes": 199897962,
+  "registry_sha256": "3982e4017d38d8730a4497c5a80f828616f2f068bbce51bf17a8ee7c10aa9499"
+}
