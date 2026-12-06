@@ -231,40 +231,40 @@ def main():
             raise ValueError("Different registered source timing and cache reports")
         if member == "completed_publication_transaction":
             registered_digests = {
-                "archived_completed_numerical_block_member_indexes_286_4f20805d.json": "4db39d58b333b4f1724f149d37e6ea9e9b9c14e2deaa8d3726cdb642e786753e",
-                "archived_completed_numerical_block_member_indexes_281_4f20805d.json": "9f08cf44031e93d95867a6b5fbb7aac75fe5770a154c36e30cfaa9c6f7a71044",
-                "archived_completed_numerical_block_member_indexes_279_4f20805d.json": "bff8068574e33cac321ee8b6ee4e2c27e03e38d2290d3243dbedc3805a73ba54",
-                "archived_completed_numerical_block_member_indexes_276_4f20805d.json": "5a027bcd142395a07c1383d70556efa21f0e5999869d305d3e25436b32036c8b",
-                "archived_saved_field_index_members_and_completed_runtime_reports_276_01_4f20805d.json": "5c71172416c34f41a6995975312fda0f4f7c37c364624816b3a99ddcf0e0f39e",
-                "archived_saved_field_index_members_and_completed_runtime_reports_276_02_4f20805d.json": "9f67e29c6bd608f09ca6936cb149fb569d6f796edc759587585ef31d22bdc1fb",
-                "archived_retained_sources_and_completed_operations_274_01_4f20805d.json": "3cb2657afc10358f6d06ea2e31543a26210dfcb5e2e1dab90592b4ef44b7f4cd",
-                "archived_retained_sources_and_completed_operations_274_02_4f20805d.json": "18d8316f666f7e9ec5e43d8a3427dc0beafd5f623fc2f24ca52a4558d92826b5",
-                "archived_copied_chronological_node_receipts_4f20805d.json": "1f89b2d37787cbffcdc0a808ea2a42b934608c7510e20cfd813b884ddd9149f4",
-                "archived_copied_chronological_node_receipts_second_set_4f20805d.json": "93098747dcdc50c18212228e293311d074c0c74d9e1c06d82b3c664bebb25d1a",
-                "archived_identical_registered_source_copies_270_01_4f20805d.json": "fdfe8bccf636a8789cc72988cc5e4e557bbad9f04375bc6c35ed3b132d7e6661",
-                "archived_identical_registered_source_copies_270_02_4f20805d.json": "0a69899fc4f9b72500caf5f52c5607cc98be4689989d725935def7272e02f0dc",
-                "archived_identical_registered_source_copies_270_03_4f20805d.json": "ff6529097caa0df7d714aedc9875a8eb863520384f105668999087573cce9d23",
-                "archived_identical_registered_source_copies_284_01_4f20805d.json": "21e1cc803da601430ef116c2d271b796a970270ac8ba62f566949d40ce748840",
-                "archived_identical_registered_source_copies_284_02_4f20805d.json": "d8212c67989d86a7918c16ffe553ebc53f103fe032c65274a5ccbf3896b21734",
-                "archived_identical_registered_source_copies_287_4f20805d.json": "aa345056b1efc851ef8f9342d576c37f6d7b5cf0f2811fcbb2f0db7b6cb54d27",
-                "archived_completed_transport_and_publication_reports_288_02_4f20805d.json": "ad69f3613e0c63d1edb1753fe589a3dc719256bb9a2e64121e6ff859ce48d7f3",
-                "archived_completed_transport_and_publication_reports_288_01_4f20805d.json": "54da2b5b30943b7fc13abc0ef15b33fc65753192559d61e7d0ee62ee1a615401",
-                "archived_identical_registered_source_copies_284_03_4f20805d.json": "f3b674d3734b6b504b98ca8e43e65f5240baf52a4a2dad523f878fe532c79247",
-                "archived_completed_265_reference_copies_4f20805d.json": "09db3cca3647a969ed7769559cb4787dbcf892e07c076b80570315d14fcbe9c2",
-                "archived_completed_265_transactions_4f20805d.json": "9ddec72fb25f24b60b0e8ecf57d09f7e3c61a3efbed6fd6db78624b2d34906c2",
-                "archived_completed_native_capture_environments_01_4f20805d.json": "b3bd64039a1def5f54edb6b248c256bf1c4125bd4f67f9e0881549c641fd629a",
-                "archived_completed_native_capture_environments_02_4f20805d.json": "bee8b87513cb1aa271b2b687bb0ae871e97e1db82b65574e040b2ca2ec84b9bc",
-                "archived_completed_native_capture_environments_03_4f20805d.json": "ca12779c92bb4b397eb15c9044ffb260fc29140237f395843efc252ca1abced7",
-                "archived_completed_native_capture_environments_04_4f20805d.json": "9e644ede3a186c7de3bd350487c47bdea391a3b375ff5cd00134a12802534dc4",
-                "archived_completed_corrector_cache_read_receipts_4f20805d.json": "16682358556e21cea1f2a51e532146e7554b9b43324a2c64c717c102b21d150b",
-                "archived_completed_run_operations_and_merge_receipts_4f20805d.json": "6e284ed15cc31d21b6d59dd9a75c8d5d874bd42d1c8622f03eb011c18826f180",
-                "archived_completed_runtime_and_coordinate_transport_checks_4f20805d.json": "39a76714bfdda8d7288e5527025a3c797f790ce9c6d37ac1a139d34e91e7f220",
-                "archived_workflow_censuses_and_completed_transport_statistics_4f20805d.json": "4ac46f5750968a50c427291b1e4eec0dfa2ed60c1aa2b9a8f923033a8a63af65",
-                "archived_early_publication_progress_and_applied_copy_registrations_4f20805d.json": "16c925cb546fde41518c4bbca34d0831f8f3a71332ca7767e26b43484438b46a",
-                "archived_extension_publication_progress_58_to_99_4f20805d.json": "06a32b70da64644cca4f8e95c639a6dc40059d53bc35d73cfc40a4098d7ea687",
-                "archived_publication_transactions_226_to_245_4f20805d.json": "b15931d11fbce346317d79b2e275d1e5ed1b0aa6f425b9ed152221a4ac4c26ea",
-                "archived_publication_transactions_206_to_225_4f20805d.json": "57c7b522eb949fb5fa64e136b99735cd46522548e958a252124dc4106fc92471",
-                "archived_publication_input_transactions_133_to_205_4f20805d.json": "77686e41bf3b10c713fc286300052b1623fe00c063ad16ee0f30883e44251c4b",
+                "archived_completed_numerical_block_member_indexes_286_4f20805d.json": "bcb7a3344f73245e7fb56371c56c271df6881b2c9d294f7dc0e6a20009c797c0",
+                "archived_completed_numerical_block_member_indexes_281_4f20805d.json": "6e1d0fda3787229a33107223c4e80fbe7f8ca89d72b07bc3035f16c1dfbdd4e0",
+                "archived_completed_numerical_block_member_indexes_279_4f20805d.json": "954ecaedb3bcb23ce0d4a0bad3b05315cd6b3865ab45c0897bb3a6862b16751f",
+                "archived_completed_numerical_block_member_indexes_276_4f20805d.json": "48d4d94001a2124fc6cb2951db8a3e54c01ba57c21da786265b856028902d321",
+                "archived_saved_field_index_members_and_completed_runtime_reports_276_01_4f20805d.json": "6379802bdd3cb4cff6222c48dbf9bc87c5a6f6acffef3ebdc54bd9531465e474",
+                "archived_saved_field_index_members_and_completed_runtime_reports_276_02_4f20805d.json": "765ab383fb51a2d180d557d00dc665d9e9edfabe1e927728b9f1aa20d5563101",
+                "archived_retained_sources_and_completed_operations_274_01_4f20805d.json": "3a23314410cea392d5b9639af3b3a08fcf0516b7156f1b8b481b9286df71e793",
+                "archived_retained_sources_and_completed_operations_274_02_4f20805d.json": "95ac25c7b68387dc2231dc018404815ce52587671157d45048cda24603659b39",
+                "archived_copied_chronological_node_receipts_4f20805d.json": "0895cc40346d8b256bdc02cc8e7466936f6c5d7c57358843c6c078665b161c54",
+                "archived_copied_chronological_node_receipts_second_set_4f20805d.json": "98c499c4db57b2ceef8c86306850f5c115201ec75b5e86887c3726ae5e793957",
+                "archived_identical_registered_source_copies_270_01_4f20805d.json": "f950d3f936de4de8a8ab2e52152d86704bbeb64530ad5d8a160f43cc4b45ffa6",
+                "archived_identical_registered_source_copies_270_02_4f20805d.json": "bff812cfddf9e4d66b737dae7cb08611810079b622d26ab9cc786d87f20bcfdf",
+                "archived_identical_registered_source_copies_270_03_4f20805d.json": "56c9db9886767d2125938e34f40b40ff461f26b377fac3db4dad643d237fdd59",
+                "archived_identical_registered_source_copies_284_01_4f20805d.json": "c0e074268536daf89c985dbdbadb1cd74bf17018ede1590aa7a14f5b615f6ffa",
+                "archived_identical_registered_source_copies_284_02_4f20805d.json": "fb21021375a14dbfef2a01a3b61fdbd861659797216f57aa48618a17dedb3c39",
+                "archived_identical_registered_source_copies_287_4f20805d.json": "a393dddcbff1425e502c7e1ca23f561d13052bae9471eb7a38cf76f607a7c616",
+                "archived_completed_transport_and_publication_reports_288_02_4f20805d.json": "5d19f2b062ae7135b00ba09a3438aa1f670b49c8e576bc275ce66c9c4c5d3763",
+                "archived_completed_transport_and_publication_reports_288_01_4f20805d.json": "56796d20c835e14a4ba15853ab6d8c299651cab595f8b104429943255a59a593",
+                "archived_identical_registered_source_copies_284_03_4f20805d.json": "52c7f78d47f9a2260c27ba414e20e036457c9086d2cc5b29d023cdfb12bc2be1",
+                "archived_completed_265_reference_copies_4f20805d.json": "1d77efaa64f25698aef960e3d7df4b40ee19d3fa8dede086cf66e415bf587aaf",
+                "archived_completed_265_transactions_4f20805d.json": "a60f552f64ba726ae40b3b921cb737938ada8e03ac75936c432e6897c583f216",
+                "archived_completed_native_capture_environments_01_4f20805d.json": "20f541f9dfd15027721cb43c579a741a709a8dcc2543ab58ddac85c3e416ba98",
+                "archived_completed_native_capture_environments_02_4f20805d.json": "b763b4cdf2db9144e5ded88c6a19f66d20aad4d75f76d6b47e5d8811a0a3d88f",
+                "archived_completed_native_capture_environments_03_4f20805d.json": "739aac65d0c1cff9953d3d3c9b32414c14b54668fef722011ea6f2c4d2464b5d",
+                "archived_completed_native_capture_environments_04_4f20805d.json": "8a6164af6a0319f9292a70c7210012a00b12a27e7a4e861707b64dae1e894679",
+                "archived_completed_corrector_cache_read_receipts_4f20805d.json": "9e09a8c2fcd08b7b25a6b94091fb7e3306b0a5e262238f7f8dbf28e58f900ca4",
+                "archived_completed_run_operations_and_merge_receipts_4f20805d.json": "2d1c0f269191a20635885ee7eddd817212019f9406a0025f20a6b6e96f9c1c42",
+                "archived_completed_runtime_and_coordinate_transport_checks_4f20805d.json": "013e8e7aa586fe6ea70ba85053df4fef20ca3bab0313f1cc552ff195fa1b03a2",
+                "archived_workflow_censuses_and_completed_transport_statistics_4f20805d.json": "f38f9a0e7f87ed00c02b31ac5391d6d192c1c6782c93a7fc02e05136f11ef554",
+                "archived_early_publication_progress_and_applied_copy_registrations_4f20805d.json": "6c97715acff59d2046ca9b704d7cfd0b7e3537ea0a881c37e9d0d6d376c9d294",
+                "archived_extension_publication_progress_58_to_99_4f20805d.json": "75f2686d08436b7cc6b260458f4252a840d3932d1537cc7fa45c48e415886ba1",
+                "archived_publication_transactions_226_to_245_4f20805d.json": "c54b5bbe5286798fcfb90f260e1c6cab9eb5039a243e418cc789689ce5f315fe",
+                "archived_publication_transactions_206_to_225_4f20805d.json": "87cd81f1ee621328162157351ffb21032ede5bf53a325a4301bb48cb4a5ed53a",
+                "archived_publication_input_transactions_133_to_205_4f20805d.json": "100ca8dc2d7a85485c6e042f9d539839643db8d31258e7b5f1b557911fac3f93",
             }
             if hashlib.sha256(body).hexdigest() != registered_digests[filename]:
                 raise ValueError("Changed publication transaction catalog")
@@ -277,9 +277,9 @@ def main():
             export_manifests.extend(data["original_manifests"])
         if member == "grip_refinement_detail_export":
             digests = {"archived_early_measured_grip_refinement_details_4f20805d.json":
-                       "4f46c1123ed9e63e613fe22f117c6a933c73862d3bf7f4fa4571febde2c7b914",
+                       "e9f07a538fb93abd2eda4a6265a4b9d2e2c65dce0c334d52698b68612d6474d0",
                        "archived_measured_H060_grip_refinement_spectra_4f20805d.json":
-                       "671993390b4bc79d6265636761c63c2557df7646b41239d3a5858d5fb061f441"}
+                       "98d28ae116115e321ecb06ae684b2453006854f1b34b60cdd43ac99db84947a0"}
             if hashlib.sha256(body).hexdigest() != digests[filename]:
                 raise ValueError("Changed registered held refinement details")
             export_manifests.extend(data["original_manifests"])
