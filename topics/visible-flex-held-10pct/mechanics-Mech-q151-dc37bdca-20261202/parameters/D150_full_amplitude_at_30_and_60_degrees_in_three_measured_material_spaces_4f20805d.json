@@ -1,0 +1,98 @@
+{
+  "body": "D150",
+  "h_mm": 0.6,
+  "manufacturing_scale": 0.8268001397202,
+  "degrees": [
+    30,
+    60
+  ],
+  "archive": {
+    "run_id": 47645286909,
+    "job_id": 146068740984,
+    "source_commit": "95e346191c18c78c14e63389117584c3a8040fa0",
+    "archive_id": 15988176775,
+    "archive_name": "q151-extension-47645286909-1-D150-30-and-60-full-amplitude-in-the-actual-intermediate-material-space",
+    "archive_bytes": 216862138,
+    "archive_sha256": "85964776a4ec797cab4e1974c3b7381c6b689ed62f7dd51dab017ffd8b576a89"
+  },
+  "sources": {
+    "manifest": {
+      "ref": "503f4e309e55d84209b0bf7031c01a58aaa01124",
+      "path": "results/runs/47645286909/extension-1-D150-30-and-60-full-amplitude-in-the-actual-intermediate-material-space/run.json",
+      "bytes": 65570,
+      "sha256": "2b56b996375fa19bc28e405b461e8ceee532872ee03a590aa87e5d4677210b62"
+    },
+    "identity": {
+      "ref": "503f4e309e55d84209b0bf7031c01a58aaa01124",
+      "path": "results/runs/47645286909/extension-1-D150-30-and-60-full-amplitude-in-the-actual-intermediate-material-space/output/intermediate_identity.json",
+      "bytes": 1250,
+      "sha256": "d1c9b714a1c859323818f71f55c2eeaf54a9ce26bef77ed6207725499aea7bf5",
+      "member": "intermediate_identity.json"
+    },
+    "summary": {
+      "ref": "503f4e309e55d84209b0bf7031c01a58aaa01124",
+      "path": "results/runs/47645286909/extension-1-D150-30-and-60-full-amplitude-in-the-actual-intermediate-material-space/output/D150_full30_full60_intermediate_material_comparison.json",
+      "bytes": 36843,
+      "sha256": "92331a13f8976d1961d0be3317c379cfb33a884e1129059afe319c78f8844469",
+      "member": "D150_full30_full60_intermediate_material_comparison.json"
+    },
+    "registered": {
+      "ref": "95e346191c18c78c14e63389117584c3a8040fa0",
+      "path": "parameters/amplitude_D150_two_measured_full_fields_at_the_intermediate_3009_material_level_4f20805d.json",
+      "bytes": 3291,
+      "sha256": "ead8a17245ca8b1cb645358943baf40908ca3b55ba86418703c78236088e16ce"
+    },
+    "physicalIdentity": {
+      "ref": "95e346191c18c78c14e63389117584c3a8040fa0",
+      "path": "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/curve_identity.json",
+      "bytes": 9322,
+      "sha256": "02105055b1dffcd2f5dcf65adc26b07e60f5cea1f86e84981759f2a4d078a696"
+    },
+    "fine_receipt": {
+      "ref": "95e346191c18c78c14e63389117584c3a8040fa0",
+      "path": "results/source_receipts/D150_four_measured_full_amplitude_material_fields_at_30_45_60_90_degrees_4f20805d.json",
+      "bytes": 43145,
+      "sha256": "e3eef769949b130f6562f7c1b5961fefd1cd72c8be6cfda87c4ffc31519c7c51"
+    },
+    "mid30": {
+      "ref": "503f4e309e55d84209b0bf7031c01a58aaa01124",
+      "path": "results/runs/47645286909/extension-1-D150-30-and-60-full-amplitude-in-the-actual-intermediate-material-space/output/fields/a30_i00/material_midpoint_responses.json",
+      "bytes": 16857,
+      "sha256": "8e193addd4c230c4969064c1e873fb1177c37e62251318734918d3b260bc8233",
+      "member": "fields/a30_i00/material_midpoint_responses.json"
+    },
+    "start30": {
+      "ref": "503f4e309e55d84209b0bf7031c01a58aaa01124",
+      "path": "results/runs/47645286909/extension-1-D150-30-and-60-full-amplitude-in-the-actual-intermediate-material-space/output/fields/a30_i00/original_embedded_state.json",
+      "bytes": 9775,
+      "sha256": "958dc2a6a04b1fa2a1c9d08c63f296e995435a63d7170ad4e7f97412ac796848",
+      "member": "fields/a30_i00/original_embedded_state.json"
+    },
+    "fine30": {
+      "ref": "95e346191c18c78c14e63389117584c3a8040fa0",
+      "path": "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/fields/a30_i00/material_midpoint_responses.json",
+      "bytes": 21918,
+      "sha256": "5fc5e61f745ecb9eed3498969aa4f87316657d13ff252f01ec51da02f15e6a05"
+    },
+    "mid60": {
+      "ref": "503f4e309e55d84209b0bf7031c01a58aaa01124",
+      "path": "results/runs/47645286909/extension-1-D150-30-and-60-full-amplitude-in-the-actual-intermediate-material-space/output/fields/a60_i00/material_midpoint_responses.json",
+      "bytes": 16775,
+      "sha256": "f2fc35472ac614e679541b05a085fdec6c99140959bd27500e4c8e78d9f8ab28",
+      "member": "fields/a60_i00/material_midpoint_responses.json"
+    },
+    "start60": {
+      "ref": "503f4e309e55d84209b0bf7031c01a58aaa01124",
+      "path": "results/runs/47645286909/extension-1-D150-30-and-60-full-amplitude-in-the-actual-intermediate-material-space/output/fields/a60_i00/original_embedded_state.json",
+      "bytes": 9766,
+      "sha256": "241a188f9c5572e984ebfc3bc3b4c203142323cc4397fd23d8776e13d8a3e83e",
+      "member": "fields/a60_i00/original_embedded_state.json"
+    },
+    "fine60": {
+      "ref": "95e346191c18c78c14e63389117584c3a8040fa0",
+      "path": "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/fields/a60_i00/material_midpoint_responses.json",
+      "bytes": 21904,
+      "sha256": "8e3981d7edee5df1b5f02fc9e9cb1e1020c2582800c4321192a67cfe0c282587"
+    }
+  }
+}
