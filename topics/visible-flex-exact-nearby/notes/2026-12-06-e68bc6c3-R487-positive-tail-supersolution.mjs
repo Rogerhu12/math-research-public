@@ -18,14 +18,32 @@ function stepBox(x,width){x=[max(0n,x[0]),min(ONE,x[1])];if(x[1]<=ONE/32n)return
  const xm=sub(one,x);if(x[0]<=0n||xm[0]<=0n)return [[0n,ONE],[0n,div(I(8),width)[1]]];const q=sub(div(one,x),div(one,xm));if(q[0]<=-96n*ONE||q[1]>=96n*ONE)return [[0n,ONE],[0n,div(I(8),width)[1]]];const h=div(one,add(one,ex(q))),hd=div(mul(mul(h,sub(one,h)),add(div(one,sq(x)),div(one,sq(xm)))),width);return [h,hd];}
 function repairBox(t){const s=div(sub(t,I('.02732')),I('.001'));if(s[1]<=-ONE||s[0]>=ONE)return zero;let a=abs(s);if(a[0]>=I('.99')[0])return mul(I('.00011'),[I('-.000000000001')[0],I('.000000000001')[1]]);if(a[1]>=ONE)return [I('-.03')[0],I('.03')[1]];
  const y=div(one,sub(one,sq(s))),v=ex(sub(one,y)),yp=sq(y);return mul(I('.00011'),mul(v,add(mul(mul(four,sq(s)),sq(yp)),sub(neg(mul(two,yp)),mul(mul(I(8),sq(s)),mul(y,yp))))));}
-function chartJets(data){
+function chartJets(data,collarBlends=false){
  const P=data.knots.map(row=>row.map(hex)),n=P.length-1,ss=data.seam,d=P.map(p=>p[3]),bb=data.bump.map(hex),gmin=I('.015'),SU=sqrt(sub(one,sq(I('.998'))));
  const pc=P.slice(0,-1).map((p,i)=>{const H=sub(P[i+1][0],p[0]),b=mul(p[2],H),dd=mul(P[i+1][2],H),dif=sub(P[i+1][1],p[1]),c=sub(sub(mul(I(3),dif),mul(two,b)),dd),v=add(add(mul(I(-2),dif),b),dd);return t=>{const x=div(sub(t,p[0]),H);return [add(p[1],mul(x,add(b,mul(x,add(c,mul(x,v)))))),div(add(b,mul(x,add(mul(two,c),mul(I(3),mul(x,v))))),H),div(add(mul(two,c),mul(I(6),mul(x,v))),sq(H))];};});
  function low(t){const q=ex(mul(two,t)),a=add(one,SU),b=mul(sub(one,SU),q),v=div(sub(a,b),add(a,b)),der=sub(sq(v),one);return [v,der,mul(two,mul(v,der))];}
- function high(t){const s=sub(t,P[n][0]),q=ex(mul(two,s)),inv=div(one,q),co=div(add(q,inv),two),si=div(sub(q,inv),two),al=I('.835'),be=I('-.3975'),c=div(al,two),v=add(c,add(mul(sub(one,c),co),mul(I('.75'),si))),up=neg(div(add(mul(sub(one,c),si),mul(I('.75'),co)),v)),x=div(one,v),k=add(mul(al,x),mul(mul(two,be),sq(x)));return [up,neg(k),zero];}
+ function high(t){const s=sub(t,P[n][0]),q=ex(mul(two,s)),inv=div(one,q),co=div(add(q,inv),two),si=div(sub(q,inv),two),al=I('.835'),be=I('-.3975'),c=div(al,two),v=add(c,add(mul(sub(one,c),co),mul(I('.75'),si))),up=neg(div(add(mul(sub(one,c),si),mul(I('.75'),co)),v)),x=div(one,v),k=add(mul(al,x),mul(mul(two,be),sq(x)));const kt=mul(up,add(mul(al,x),mul(mul(four,be),sq(x))));return [up,neg(k),collarBlends?neg(kt):zero];}
 
  const pieces=[],last=P[n][0];const push=(l,h,F,label)=>{if(l[0]>=h[1])return;pieces.push({l,h,F,label});};
- const blend=(a,b,L,R)=>(z,s)=>{if(s)throw Error('turn jet entered blend');const [v,vp]=stepBox(div(sub(z,a),sub(b,a)),sub(b,a)),l=L(z),r=R(z),m=pt(z),dif=add(sub(R(m)[0],L(m)[0]),mul(sub(z,m),sub(r[1],l[1])));return [add(l[0],mul(v,dif)),add(add(mul(sub(one,v),l[1]),mul(v,r[1])),mul(vp,dif)),zero];};
+ // On x<=1/32 or 1-x<=1/32 the normalized logistic second derivative is bounded by 1e-7.
+ // Differentiate exp(32/31-1/x) twice using (x^-2+(32/31)^2)^2+2*x^-3+2*(32/31)^3.
+ function blendSecond(x,width){
+  const edge=qr(1n,32n),far=sub(one,edge),near=div(I('.0000001'),sq(width))[1];
+  let answer=null;
+  if(x[0]<=edge[1]||x[1]>=far[0])answer=[-near,near];
+  const z=[max(x[0],edge[0]),min(x[1],far[1])];
+  if(z[0]<=z[1]){
+   const v=cliGate(z,zero,one,false,true)[2],m=div(v,sq(width));answer=answer?hull(answer,m):m;
+  }
+  return answer;
+ }
+ const blend=(a,b,L,R)=>(z,s)=>{
+  if(s&&!collarBlends)throw Error('turn jet entered blend');
+  const width=sub(b,a),x=div(sub(z,a),width),[v,vp]=stepBox(x,width),l=L(z),r=R(z),m=pt(z),
+   dif=add(sub(R(m)[0],L(m)[0]),mul(sub(z,m),sub(r[1],l[1])));
+  const second=s?add(add(mul(sub(one,v),l[2]),mul(v,r[2])),add(mul(mul(two,vp),sub(r[1],l[1])),mul(blendSecond(x,width),dif))):zero;
+  return [add(l[0],mul(v,dif)),add(add(mul(sub(one,v),l[1]),mul(v,r[1])),mul(vp,dif)),second];
+ };
  for(let i=0;i<n;i++){
  const a=P[i][0],b=P[i+1][0],A=add(a,d[i]),B=sub(b,d[i+1]);if(i===ss){const c=add(a,div(d[i],I(5)));push(a,c,pc[i-1],'turn');push(c,A,blend(c,A,pc[i-1],pc[i]),'blend');}
  else push(a,A,i?blend(sub(a,d[i]),A,pc[i-1],pc[i]):blend(a,A,low,pc[i]),'blend');
@@ -128,8 +146,8 @@ export function radialPositiveCapBounds(controls,times,radii,data,etaValue,signe
  return {sides:conclusions,fixedAngleScale:21,angularHalfPeriodCells:N,endpointDefinition:'coefficient enclosures integrated from the published balanced acceleration jets',type:'outwardly rounded radial supersolution for both complete positive slices on the finite scalar domain'};
 }
 
-export function positiveReferenceCurvature(data,etaValue){
- const base=chartJets(data),L=chartJets(data.amplitude.minus),H=chartJets(data.amplitude.plus),zg=['.015625','.0625','2','2.125'].map(I),mag=I(16384),etaValueAs=hex(floatHex(etaValue));
+export function positiveReferenceCurvature(data,etaValue,collarBlends=false){
+ const base=chartJets(data,collarBlends),L=chartJets(data.amplitude.minus,collarBlends),H=chartJets(data.amplitude.plus,collarBlends),zg=['.015625','.0625','2','2.125'].map(I),mag=I(16384),etaValueAs=hex(floatHex(etaValue));
  function column(z,order){if(z[1]<=zg[0][0]||z[0]>=zg[3][1])return zero;const l=L.jet(z,order===2),h=H.jet(z,order===2),d=h.map((v,i)=>sub(v,l[i])),u=cliGate(z,zg[0],zg[1],false,order===2),v=cliGate(z,zg[2],zg[3],true,order===2),g=mul(u[0],v[0]),gp=add(mul(u[1],v[0]),mul(u[0],v[1]));
  if(order===0)return mul(mag,mul(g,d[0]));if(order===1)return mul(mag,add(mul(g,d[1]),mul(gp,d[0])));const gpp=add(add(mul(u[2],v[0]),mul(two,mul(u[1],v[1]))),mul(u[0],v[2]));return mul(mag,add(add(mul(g,d[2]),mul(two,mul(gp,d[1]))),mul(gpp,d[0])));}
 

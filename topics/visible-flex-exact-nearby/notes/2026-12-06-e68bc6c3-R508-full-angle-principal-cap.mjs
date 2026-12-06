@@ -78,7 +78,7 @@ function closeCollar(c,g,kdot,out,half,tab){
 }
 
 export function pricePrincipalCapTransfer(runtime,data,rr,mean,rootHalf=1024,collarHalf=256){
- const packet=packBalancedJets(runtime),rad=physicalRadiusOracle(data,rr.eta,rr.lambdaMetric),oracle=positiveReferenceCurvature(data,rr.eta),
+ const packet=packBalancedJets(runtime),rad=physicalRadiusOracle(data,rr.eta,rr.lambdaMetric),oracle=positiveReferenceCurvature(data,rr.eta,true),
   S=rr.southJoinQ160.map(BigInt),den=1n<<32n,offset=[S[0]/den,(S[1]+den-1n)/den],radii=[.001,.003,.006],tabs=[table(rootHalf),table(collarHalf)];
  if(rr.stateSha256!==mean.identity||rr.eta!==runtime.state.gamma||rr.lambdaMetric!==runtime.state.lambda_metric)throw Error('physical identities disagree');
  const ranges=rr.roots.map((r,s)=>{const l=Number(BigInt(r.lowerQ160))/2**160-4e-15,h=Number(BigInt(r.upperQ160))/2**160+4e-15;

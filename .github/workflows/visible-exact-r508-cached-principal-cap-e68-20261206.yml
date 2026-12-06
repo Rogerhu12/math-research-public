@@ -58,7 +58,7 @@ jobs:
           gh run download "$task_run" -n "$task_name" -D "$RUNNER_TEMP/physical-cache"
           cd "$RUNNER_TEMP/physical-cache"
           sha256sum -c physical-input.sha256
-      - name: Certify root angular derivatives and radial Taylor bounds for the first coupled cap correction
+      - name: Certify the true first correction including both adjacent smooth blend derivatives
         shell: bash
         run: |
           set -euo pipefail
