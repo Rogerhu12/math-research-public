@@ -124,3 +124,31 @@ The following strict necessary movements were certified by rational boxes coveri
 | Alternative planar polygon, 32 stations | 85 | 41 | $>.0571050$ | 102 |
 
 All four matched starting meshes had zero mixed positive stars under this definition. The archive also records ordinary and opposite-ball excesses for oriented area normals and for the local minimizers of the ordinary-ball tests. These estimated normals are candidate directors. The directional exclusion remains valid under an arbitrary choice of normal on a proposed thick completion. [World positions, signed dihedrals and complete interval cover](https://github.com/Rogerhu12/math-research-public/actions/runs/47712606176/artifacts/16013697097) · [Sphere direction kernel](../scripts/r940_bound_the_true_spatial_displacement_needed_to_round_three_large_terminal_positive_stadium_caps_to_the_required_normal_radius.py).
+
+## One spatial material mesh passes the rim prices and all vertex-ball inequalities
+
+Run `47713113995`, job `146283164632`, retained all nine nonlinear searches. The archive `16014385791` has 171970 bytes and SHA-256 `6b2c77ad0eaaba150dc40a66e137b642c1e4fdc0ad0928ea1370a6b5a3e530d2`. The [joint position and director source](../scripts/r940_couple_the_complete_upper_material_metric_to_both_opposite_balls_positive_stars_and_four_marked_positions.py) was committed at `3bdb4c3e`, workflow `19c36feb`, trigger `c18c41a1`.
+
+One 58-vertex field, `bent-auxiliary-n16-case35-post-w3-world-material-and-directors.npz`, accepted 30 spatial steps. Each step corrected the positions against the whole source mesh. Its two marked chords measure 6.7754029453 and 3.07979168; its minimal four-point slab width is .36851380. The largest relative subtriangle Gram error is $4.44\cdot10^{-15}$ and the smallest triangle area is .131522759. The 35 positive material stars have maximum incident oriented support residual $-.05532372$. For $\Delta=X_j-X_i$ the maxima of
+$$
+ [r^2|N_i-N_j|^2\mathbin{\pm}2r\Delta\cdot(N_i+N_j)-|\Delta|^2]/(4r)
+$$
+over distinct vertices are $-.03764757$ and $-.03762024$, with $r=.94634$. These are finite measurements. They also imply both ordinary tangent ball inequalities at the tested feet, by inclusion of a point in the radius-$r$ ball with the other signed center. The other eight solves missed at least one prescribed test.
+
+The recorded $N_i$ are independently optimized unit directors. Their angles with the *actual* incident face normals reach 1.57508 radians, and the RMS angle is .54070. The maximum face support violation is 3.43557. Neither the sampled opposite balls nor the local star signs provide an interpolating smooth normal field on the triangles. The [complete positive-cap sign and short geodesic relation](R940-the-actual-asymmetric-positive-stadium-cap-stays-locally-convex-through-every-exact-fixed-metric-bending.md) give additional material tests. A single pose joining this cap to the whole physical belt, continuous surface-ball inequalities and continuum fixed-metric refinement remain open.
+
+### A finite arc-length price when replacing the source polygons by the smooth rim
+
+For the displayed mesh models the adjacent *reference polygon chords* have been prescribed equal to the smooth rim arc length $b=L/n$. When an immersed smooth unit-speed rim has chord length equal to $b$ on a whole such arc, its tangent is constant throughout that arc, by equality in the triangle inequality. Equality on every consecutive arc of a closed $C^1$ rim is impossible. Thus one must allow genuine vertex movement or change the discrete metric consistently with a sequence of smooth material samples.
+
+There is a quantitative diagnostic. Work in the exact fixed smooth metric. The material rim remains geodesic, so its space curvature is at most $1/r$. Let $\beta$ be the angle between successive directed edges of the saved polygon at a vertex, both of length $b$. Suppose every corresponding smooth vertex is within $\delta$, with $2\delta<b$ and $b/r<\pi/2$. The angle between each old directed chord and its new directed chord is at most $\arcsin(2\delta/b)$ by the tangent cone to the displacement ball. At the common vertex the true unit tangent must make angle at least
+$$
+ \alpha=\max\{0,\ \beta/2-\arcsin(2\delta/b)\}
+$$
+with one of its two new directed chords. Let $E$ denote the direction of that chord and measure $s$ from the common vertex into the arc. The angle between the forward tangent and $E$ is at least $(\alpha-s/r)_+$. Also $\alpha\le b/r$ whenever such an arc exists: all tangents make an angle at most $b/r<\pi/2$ with its endpoint tangent, and the integrated chord lies in the same convex cone. Consequently
+$$
+  2\delta\ \ge\ b-|\Delta_{\rm true}|
+    =\int_0^b(1-T(s)\cdot E)\,ds
+    \ \ge\ r(\alpha-\sin\alpha).
+$$
+This tests the saved mesh against the actual geodesic and an actual radius, independently of all director choices and of the common spatial pose. The smooth fixed-metric limit permits discrete chord lengths different from the exact arc lengths at any finite resolution.
