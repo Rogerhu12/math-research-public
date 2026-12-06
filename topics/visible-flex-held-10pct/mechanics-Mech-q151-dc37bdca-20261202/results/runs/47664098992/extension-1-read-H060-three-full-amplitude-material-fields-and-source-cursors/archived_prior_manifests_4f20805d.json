@@ -1,0 +1,8 @@
+{
+  "source_commit": "e9f4245c5dc789a6788aba69a6a1b87b42ee2638",
+  "retained_current_manifest": "results/runs/47664098992/extension-1-read-H060-three-full-amplitude-material-fields-and-source-cursors/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2342,
+  "tracked_directory_before_bytes": 199955949,
+  "registry_sha256": "6a82e87373ebb8359ffff33edc05ed8862d024a8b57973daea18930288dfcf86"
+}
