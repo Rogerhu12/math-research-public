@@ -1,0 +1,46 @@
+{
+  "controls": [
+    0
+  ],
+  "original_source_index": {
+    "path": "results/runs/47647018622/extension-1-read-H020-60-actual-zero-endpoint-and-saved-full-amplitude-material-field/output/actual_selected_fixed_amplitude_sources_and_responses.json",
+    "ref": "dbb2dc1b967d90d99ec0614cb73538423d67582d",
+    "bytes": 14278,
+    "sha256": "ef84943231f658729717674a56b35d9e975cd172c6ad90f833723e7a98fa507e"
+  },
+  "curve_plan": [
+    "parameters/H020_fixed60_preserved_fields_own_material_space_4f20805d.json",
+    "6e4bc26b00c1b8f0f0d46533051da78f389e5a3e7352e6fb87dbccee346ea539"
+  ],
+  "original_resume_plan": [
+    "parameters/amplitude_H020_fixed60_full_endpoint_from_its_measured_80th_field_4f20805d.json",
+    "653a9f1d32ef75c9b38c19dc98dfddc3e6ebee66a7f59aacddb4841cafec2cad"
+  ],
+  "producer_manifest": {
+    "path": "results/runs/47648650616/extension-1-H020-60-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs/run.json",
+    "ref": "e03514f2a3970498dc3d680fb545b0453ea07527",
+    "sha256": "2c5285b82e3dea360ea5833614923a0d3825156e0ae887c42f93b717b3e2443f",
+    "bytes": 13469
+  },
+  "case": "H020-60-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs",
+  "archive": {
+    "run_id": 47648650616,
+    "job_id": 146079444801,
+    "source_commit": "ee5fb8ce035df8828e28c8995085a4cb79cca7d6",
+    "archive_id": 15990380801,
+    "archive_name": "q151-extension-47648650616-1-H020-60-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs",
+    "archive_bytes": 215111099,
+    "archive_sha256": "def81a438d46a64b28f3fbeeaeef4d144487bf6dedbd53a09707e11145bba773"
+  },
+  "fine_responses": {
+    "0": "9cc991979e6419a0a2587e5bcab6041ebbc3498b984c7c7969f7bcece6d55fe6"
+  },
+  "fine_x": "39b4a62721eaf726aeee66476ed38529f6c4ea3306bcf9288e45f786d517d45b",
+  "fine_gradient": "0bd872509274ffdbfea854a76fe55a73ef22e7813bcd6221e135cfe5d85073f6",
+  "intermediate_solver": "5ebfa0539f586e26e304d596d4bda09506ec393bbcadda1705a66554293c2dc9",
+  "operators": {
+    "scripts/amplitude_H010_fixed30_two_actual_intermediate_material_fields_4f20805d.py": "5ebfa0539f586e26e304d596d4bda09506ec393bbcadda1705a66554293c2dc9",
+    "scripts/amplitude_H020_fixed60_full_endpoint_from_its_measured_80th_field_4f20805d.py": "1738516e258fd4f1f1c6cbcff7a2403572bb984b9eaa2a560efb01c4b98223e4"
+  },
+  "scope": "Only the full-amplitude field is relaxed in the original H.2 intermediate material space. The eightieth iterate is the predecessor of the accepted 3045 response; the 3009 initial field instead comes from the original 2985 coefficients and source bank."
+}

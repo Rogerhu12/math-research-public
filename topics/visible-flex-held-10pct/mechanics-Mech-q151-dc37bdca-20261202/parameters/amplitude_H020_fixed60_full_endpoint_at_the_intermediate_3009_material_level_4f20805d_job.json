@@ -1,0 +1,20 @@
+{
+  "name": "H020-fixed60-full-amplitude-middle-surface-at-intermediate-3009",
+  "script": "amplitude_H020_fixed60_full_endpoint_at_the_intermediate_3009_material_level_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H020_fixed60_full_endpoint_at_the_intermediate_3009_material_level_4f20805d.json",
+    "--plan-sha",
+    "4285bc6a566b33c64e9bd3643ef09182e8d14576f227c34e7448d354dcb377fe",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "265"
+  ]
+}
