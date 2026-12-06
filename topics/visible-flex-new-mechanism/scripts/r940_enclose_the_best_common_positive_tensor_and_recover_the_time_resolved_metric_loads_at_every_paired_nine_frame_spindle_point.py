@@ -43,7 +43,7 @@ def center(original):
     denom=(q*a).sum();numer=(p*a).sum()
     if denom<=0:raise ArithmeticError('Zero positive normalization')
     l=numer/denom;cot=li.T@(p-l*q)@li/denom
-    g=L@(2*Y/(1+t))@L.T
+    g=L@(((1+t)/(2*t))*Y)@L.T
     # dt/dI_j for an exact saddle point, a measured stress for these repaired finite arrays.
     score=(p+q)*a
     if l>t+2.e-7:raise ArithmeticError(('Primal and dual disagree',l,t))
