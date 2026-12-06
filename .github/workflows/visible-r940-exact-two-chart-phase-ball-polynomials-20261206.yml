@@ -1,0 +1,58 @@
+name: Exact finite charts for every phase of the new inner and outer ball pairs
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r940-exact-two-chart-phase-ball-polynomials-20261206.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: visible-r940-two-chart-phase-kernel-astra-4fe8b2c7
+  cancel-in-progress: false
+jobs:
+  exact-phase-kernel:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_all_phases_of_rigid_inner_and_fixed_outer_ball_pairs_with_two_quartic_charts.py
+            /topics/visible-flex-new-mechanism/scripts/r940_verify_the_two_phase_charts_against_exact_direct_rotations_and_a_narrow_negative_gap.py
+      - name: Verify the two exact new source blobs before executing
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          from pathlib import Path
+          pairs=[
+              ('topics/visible-flex-new-mechanism/scripts/r940_certify_all_phases_of_rigid_inner_and_fixed_outer_ball_pairs_with_two_quartic_charts.py','1154f9622301ef29c74cd3f883d8cc7deb4d3633'),
+              ('topics/visible-flex-new-mechanism/scripts/r940_verify_the_two_phase_charts_against_exact_direct_rotations_and_a_narrow_negative_gap.py','fae9d7196904285cb9cedfd3394580fd8a44f211')]
+          for name,want in pairs:
+              data=Path(name).read_bytes()
+              got=hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+              if got!=want:raise ValueError('Pinned new phase source changed: '+name)
+              compile(data,name,'exec')
+          PY
+      - name: Install the directed arithmetic runtime
+        run: |
+          python3 -m venv "$RUNNER_TEMP/phase-interval-runtime"
+          "$RUNNER_TEMP/phase-interval-runtime/bin/pip" install --only-binary=:all: python-flint==0.8.0
+      - name: Check exact direct rotations, both charts and the missed narrow negative gap
+        run: |
+          "$RUNNER_TEMP/phase-interval-runtime/bin/python" topics/visible-flex-new-mechanism/scripts/r940_verify_the_two_phase_charts_against_exact_direct_rotations_and_a_narrow_negative_gap.py phase-kernel-checks
+      - name: Preserve the complete interval covers and rational counterexample
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: exact-all-phase-pair-kernel
+          path: phase-kernel-checks/
+          if-no-files-found: error
+          retention-days: 30
