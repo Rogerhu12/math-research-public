@@ -463,3 +463,8 @@ H的principal首导对每个大split p在char0非零，未声称modp单位；H�
 
 
 R101四权补充已精确证明真实mod X_k⁴所需分母下界4k−1−v(M′H)；仅reduced纤维的k−1不是可用的全层预算。剩余须付实际全support表示的严格上界或独立原首导非零。
+
+
+R101完整比较已双向闭合：strict saving等价全θ的真实ε=+ Mellin ideal包含，后者给B=1和D_k统一常数；反向失败给4k−O下界。保持cone的unit旋转barπ^{-2}，无同号源时无解。未付前件为原principal common zero及其它真实共同根，而非whole-base闭性。
+
+同一R101稿的全annuli Vandermonde与异深节点乘积把失败下界提升为(2/s)k²−O_p(k)，s按出现符号为1或2；待付真正subquadratic上界。该分离只用精确等式，不为Vandermonde inverse增加分母。

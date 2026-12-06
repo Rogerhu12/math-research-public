@@ -487,3 +487,10 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 ### R101 补充：真实isogeny厚化中的四权精确下界
 
 完整证明：[four-weight thickening](results/R101-supplement-four-weight-thickening-of-the-original-isogeny-fiber.md)。原全support表示在第四无穷小邻域给H≡Σc_a[α_a]P_d mod X_k⁴。逐actual residue cell的0至3阶矩与真实χ=ω^{-m}ψ_ζ给同一Mellin差在κ^mζ−1的全部4p^(k−1)个零；不把p-adic单位指数截成有限代表。积分Weierstrass除法及F'_k(0)估值4k−1给双原M′=0时e≥4k−1−v_p(M′H)。只测reduced fibre只见k−1；四阶μ4对称带来的3k不能漏记。尚无strict upper estimate。
+
+
+### R101 补充：完整相对Amice表示与真正同号角向ideal的等价
+
+完整证明：[whole-base ideal](results/R101-supplement-the-exact-whole-base-relative-amice-ideal.md)。保原cone μ|pZp=(ε/barπ)[ρ]_*μ、ρ=π/barπ=p·barπ^{-2}，第一annulus的unit旋转不可丢。单位层及p·units的同四矩剔除所有ε=−源；四权polynomial在每个固定开盘的每个有限jet给4k−D_k−O估值。因此strict saving iff 对每个tame θ，M_H,θ属于所有ε=+的原M_d,θ在W[[T]][1/p]中的ideal，含全部共同根及重数。反向把该ideal表示做tame Fourier及真实multiplicative convolution，利用完整cone还原所有annuli与原点；A有限自由于A_k，Noether子模V_k闭，把有界积分提升为有限真实全base表示，B_k=1且D_k≤C_p。无同号源时大k根本无解；ideal失败时D_k≥4k−O。此桥未证明主分支ideal前件。
+
+全annuli强化：l=0…L<k的精确χ(x/p^l)(x/p^l)^r测试，在去掉共同χ(v)^l v^{lr}/barπ^l后，第h阶只有(ερ^{-h})^l。Vandermonde精确分离h=0,+无需逆矩阵分母。逐r取最小L_r=s(floor(r/4)+1)−1，全部异深κ^rζ节点属于同一C_d；乘积导数估值Σ(n_r+1)−1+v((b−1)!)。因此ideal失败时D_k≥(2/s)k²−O_p(k)，s=1全+、s=2混号；o(k²)表示已足够，完整base比较与旧线性预算相比已实质加强。

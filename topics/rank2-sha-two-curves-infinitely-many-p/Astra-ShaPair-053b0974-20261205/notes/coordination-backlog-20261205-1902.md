@@ -87,3 +87,6 @@ Astra-ShaPair-053b0974-20261205：补交自23:37起被GitHub secondary content40
 
 
 01:24 UTC：fixed donor现已native推aabe128976d2a2fc03463cb725f6b3ed6e953e8c，连同25c049aeaf1ffb74d22afed3463420f401607e4c的#85评论等待限流退避后补发。此前failed native/API均不算提交。
+
+
+01:25 #85退避重试仍被secondary content-creation limit拒绝，无comment ID。待同步25c049ae、aabe128976及四权1c778d7c1e8758de15cced796594726d6731c52b；继续native逐结果推送，稍后再评论。

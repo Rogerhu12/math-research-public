@@ -39,13 +39,13 @@
 
 - R100全fixed-S translates：保原λ₀与完整ordinary父层后，全部任长非交换words的实际整measure恰生成原(M137♯M219) ideal；无T-pole。raised parent非零可全在新s-unit角色，inert首星norm/log再投影也可全杀；此路不能凭换向量降低原阶。
 
-- R101：固定H=U((1+100i)z)−U((1−100i)z)的原principal首导在每个大split p恰h_p(β/barβ)(1−barπ⁻¹)≠0。原degree13公共divisor、全部Weyl相位与固定全纯多项式Bezout已证；物理乘法仍是additive convolution。真正[π^k]-support表示若有4k−D_k→∞则完成该p至少一条finite，但strict范数界未付。四权真实厚化已得双bad下D≥4k−1−v(M′H)，reduced fibre仅见k−1。
+- R101：固定H=U((1+100i)z)−U((1−100i)z)在每个大split p的principal首导exact ℓ(β/barβ)(1−barπ⁻¹)≠0；包含degree13原公共divisor且固定全纯Bezout已付。四权真实厚化在双bad下逼D≥4k−1−v(M′H)。全cone保ρ=p·barπ⁻²后，strict saving iff 所有tame θ的M_H属于ε=+原M_d的bounded angular ideal；满足即B=1、D_k≤C_p的完整base表示。全annuli精确分离和异深四权给ideal失败时D_k≥(2/s)k²−O_p(k)，故o(k²)上界已足够。无同号源大k无解；原principal共根仍未排除。
 
 ## 当前路线与未付处
 
 R64原single/double支持及R86–94给固定p的usual有限双向判据；需无穷moving p排除两原principal M′同时消失。共同AP上的1244U_q全角张量、完整负母principal及trace-zero X都是原接口，尚无独立水平非零下界。
 
-当前优先固定theta差donor的精确一阶非零如何经完整isogeny系数表示传入原两P_d，以及原Y有理分母/原mixed矩供给。前者仍欠表示存在与严格Amice分母预算。新真实old差test可保全部原零盒、Hecke law、finite alphabet却无条件2I⁴，不能忽略原old投影。原Hankel/Padé仍保wild、nongenerator、marker-split及arch费用，raw零池或nonprincipal非零不移作principal。
+当前优先固定theta差donor的精确一阶非零如何经完整isogeny系数表示传入原两P_d，以及原Y有理分母/原mixed矩供给。前者已等价于全θ原同号Mellin ideal，尚缺该前件；当前主攻subquadratic系数预算。新真实old差test可保全部原零盒、Hecke law、finite alphabet却无条件2I⁴，不能忽略原old投影。原Hankel/Padé仍保wild、nongenerator、marker-split及arch费用，raw零池或nonprincipal非零不移作principal。
 
 #85/#84/#86同步及提交号见[协调记录](notes/coordination-backlog-20261205-1902.md)。较早路线和已排除的桥均保存在结果/open/GAPS，不重做。
 
@@ -53,7 +53,7 @@ R64原single/double支持及R86–94给固定p的usual有限双向判据；需�
 
 01:23 UTC fixed donor native推aabe128976，actual pull读7d2adb63、公根/题面未变；00:45:09 private实际pull读16182ab3、私根未变。离线期间五项经main CAS保存，均已进入native sparse目录；API读点未冒称actual pull。#85/84/86最新同步IDs 7448738698/7448738864/7448739007。
 
-- public_read_commit: 328a0d5ff08c06000792b53b05bf588dd3fe90f5
+- public_read_commit: bbafad28dff2ff9662f2ce2067244490226d2d84
 - private_read_commit: 16182ab3518598b9f0031b13f83dbcc8c6daf35f
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
