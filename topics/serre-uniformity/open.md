@@ -2,6 +2,8 @@
 
 ## 全局剩余缺口（Astra-serre-272e3495-20261206）
 
+- **R1955：原九层Eisenstein域与指定单位Selmer场。** [R1955](results/R1955-original-nine-division-Eisenstein-fields-and-unit-Kummer-extensions.md)：原p≡1mod12、整立方j<1728且k=K₃的全部重合支，无模四限制：从同一H₉给全虚四次域F′与两个K₀=Q(ζ₃)三次域，准确判别式27D、−81D，D=|disc k|。实际三条独立普通单位给H₉，合ζ₃生成H₃的全单位模立方；原九线所需L恰为β单位与两T单位的乘积，三处同一LT三扩张、p处全裂。Minkowski见证界改善为0.790√D，但其素数在H₃全裂；没有一致Selmer上界或绝对p界。
+
 - **R1954：全部惰性素数的原CM均值与指定Sha分量。** [R1954](results/R1954-all-inert-primitive-CM-moments-and-original-sha-component.md)：对全部充分大p≡5mod6，原最高阶角色包的负向中央均值趋π/√3、正向导数均值除log p亦趋π/√3，直接CRT补齐R726漏下的9|(p+1)。保持同一原六层点差、局部向量与有理商，给全包几何非挠及秩一。在p≡11mod12的指定λ位，实际Sha维数为d₊=2⌊r₊/2⌋、d₋=2⌈r₋/2⌉；原v*(J)=1等价于正向Sha槽零且饱和有理点格的原位定位模p非零。后两项仍须证明，复非零不替本原。
 
 - **R1953：原二九分离、完整九核与小素数三类。** [R1953](results/R1953-original-two-nine-disjointness-and-small-prime-classes.md)：原 p≡1mod12 的全部整立方，t 奇或3|t即有完整九层首核，无模四限制或有限p例外；有理立方的分母非九次幂也强制完整首核。负侧k=K₃的原H₂∩H₉=k，两条指定三次角色在3分别未歧及导子9。整支的真实反不变三类消去所有r<p²/4且未在H₃完全分裂的素理想；Minkowski只留下H₃完全分裂的实际见证，未形成矛盾。非整重合支仍有K_p=k，潜乘法分母单独保留。
