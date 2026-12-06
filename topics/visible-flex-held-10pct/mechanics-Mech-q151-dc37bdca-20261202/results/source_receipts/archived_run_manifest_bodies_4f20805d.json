@@ -8691,6 +8691,14 @@
       "git_blob": "ea84966c295098577ade36e5244b6aaab9e2869a",
       "source_commit": "b83e60ddb5b72d0e74691a6183e44fac963d6410",
       "producer_script": "fold_resume_two_measured_original_material_sources_at_the_saved_cursor_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47685393050/extension-1-a90-M15-saddle-from-the-measured-common-negative-section/run.json",
+      "bytes": 1949,
+      "sha256": "d8cecbe077b615b26257786688adb3447e2bdc84beefa99608462e0c42189ebb",
+      "git_blob": "05c3c2366c0fb0593b6fd0fdad319b07c3bbadb7",
+      "source_commit": "6e1769eaa1a2df24e77cfcece9ed905355912627",
+      "producer_script": "fold_resume_two_measured_original_material_sources_at_the_saved_cursor_4f20805d.py"
     }
   ]
 }

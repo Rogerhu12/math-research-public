@@ -1,0 +1,8 @@
+{
+  "source_commit": "6e1769eaa1a2df24e77cfcece9ed905355912627",
+  "retained_current_manifest": "results/runs/47686146545/extension-1-read-H080-fixed-sync-return310-actual-3599-source-and-three-faces/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1949,
+  "tracked_directory_before_bytes": 199959449,
+  "registry_sha256": "f5f14a1c7f8ac6da34309dbef6a8ad2364a30e1713c6e3c0ad6217641a4305b0"
+}
