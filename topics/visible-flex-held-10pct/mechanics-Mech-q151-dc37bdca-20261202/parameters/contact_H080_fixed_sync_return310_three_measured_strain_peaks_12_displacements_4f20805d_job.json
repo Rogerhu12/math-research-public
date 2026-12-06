@@ -1,0 +1,22 @@
+{
+  "name": "contact-H080-fixed-sync-return310-three-peak-windows-12-Cartesian-directions",
+  "script": "contact_H080_fixed_sync_return310_three_measured_strain_peaks_12_displacements_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_fixed_sync_return310_three_measured_strain_peaks_12_displacements_4f20805d.json",
+    "--plan-sha256",
+    "8d2d9a5982a38d6d189a701fbe537f14876efda8362ba1a677d9ee3edd047728",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "12000"
+  ]
+}
