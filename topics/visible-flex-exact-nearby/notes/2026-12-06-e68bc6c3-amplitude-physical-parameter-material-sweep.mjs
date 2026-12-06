@@ -13,17 +13,19 @@ import {completeOpticalSquareRootSeed,opticalReciprocalSeed,opticalInverseSquare
 import {priceTransportResidualCell,fullOpticalPolynomials} from './2026-12-06-e68bc6c3-amplitude-optical-polynomial-residual-cell.mjs';
 import {buildMaterialCell,outgoingMaterialClock,opticalSpeedDesign} from './2026-12-06-e68bc6c3-amplitude-integrated-physical-material-flow.mjs';
 import {anchoredVelocityDesign} from './2026-12-06-e68bc6c3-amplitude-anchored-material-velocity.mjs';
+import {anchoredScalarPowers,angularOpticalPackets} from './2026-12-06-e68bc6c3-amplitude-anchored-scalar-optical-jets.mjs';
 import {materialOrientationObserver} from './2026-12-06-e68bc6c3-amplitude-material-first-derivative-bounds.mjs';
 const {ONE,I,fd,cd,max,min,upper}=pairedFieldPrimitives(),float=x=>Number(x)/Number(ONE),product=(x,y)=>cd(x*y,ONE),
  reportLow=v=>float(v)-Math.abs(float(v))*2**-48-1e-32;
 export function directedMaterialFlow(runtime,metricData,T,dir,{strip='.004',angularModes=192,timeDegree=8,rootModes=128,
-  tangentModes=48,tangentDegree=5,primitiveTolerance='1e-18',goal='0.00000000000009',iterations=3,refine=4,nominalCFL=.6,onProgress=()=>{}}={}){
+  tangentModes=48,tangentDegree=5,primitiveTolerance='1e-18',goal='0.00000000000009',iterations=3,refine=4,nominalCFL=.6,anchoredScalar=false,onProgress=()=>{}}={}){
  if(typeof nominalCFL!=='number'||!(nominalCFL>0))throw Error('invalid material subdivision hint');
  mkdirSync(dir,{recursive:true});const W=materialPhysicalWorkspace(runtime,metricData,T,{primitiveTolerance,onProgress}),rows=[],K=angularModes,
   eps=I(goal)[1],orient=materialOrientationObserver(T,K,{strip}),J=W.J,peaks=[],bins=Array(12).fill(0n),start=outgoingMaterialClock(T,K,runtime.state.warp);
  let carry=start,tangentCarry=Array.from({length:2*(tangentModes+1)},()=>[0n,0n]),first=0n,second=0n,tangentSize=0n,tangentY=0n,marker=ONE,coverage=0n,previousGap=0n,lower=1n<<390n,upperY=0n,maxR=0n,sum=0n,highest=0,layers=0,guard=0,splits=0,unmet=0,work=0,largestSquare=0n;
  const balanced=W.visit(({lo,hi,parent,block})=>{const i=rows.length,file=join(dir,i+'.bin');
-  writeFileSync(file,serialize({v:block.v,p:block.p}));rows.push({lo,hi,parent,file});});
+  const stored=anchoredScalar?anchoredScalarPowers(block,parent.a,parent.b):{v:block.v,p:block.p};
+  writeFileSync(file,serialize(stored));rows.push({lo,hi,parent,file});});
  rows.sort((l,r)=>l.hi>r.hi?-1:l.hi<r.hi?1:0);
  function step(lo,hi,parent,field,depth=0){
   const middle=(lo+hi)>>1n,split=()=>{if(depth>45||middle===lo||middle===hi)throw Error('material partition did not resolve a physical turn');
@@ -51,14 +53,14 @@ export function directedMaterialFlow(runtime,metricData,T,dir,{strip='.004',angu
    bound:upper(r.integrandBound),sq:upper(r.squareRootResidual),lastStep:upper(f.change),cfl});peaks.sort((a,b)=>a.raw>b.raw?-1:1);peaks.length=Math.min(8,peaks.length);}
  }
  for(let i=0;i<rows.length;i++){const r=rows[i];if(r.hi>marker||r.hi<r.lo)throw Error('physical subinterval overlap');previousGap+=marker-r.hi;
-  const field=physicalElementPowers(deserialize(readFileSync(r.file)));unlinkSync(r.file);if(r.hi>r.lo)step(r.lo,r.hi,r.parent,field);marker=r.lo;
+  const stored=deserialize(readFileSync(r.file)),field=anchoredScalar?{...stored,angularBuilder:angularOpticalPackets}:physicalElementPowers(stored);unlinkSync(r.file);if(r.hi>r.lo)step(r.lo,r.hi,r.parent,field);marker=r.lo;
   if(i%30===0)onProgress({parents:i+1,total:rows.length,layers,unmet,guard,highest,lower:reportLow(lower),sum:upper(sum),s:float(marker),peak:upper(maxR)});}
  previousGap+=marker;if(previousGap!==W.gap||coverage+previousGap!==ONE)throw Error('unclosed physical material partition');
  const gapFee=product(previousGap,product(W.gapVelocityBound(),upperY));
  const gapB=W.gapVelocityBound(),firstGap=product(previousGap,product(gapB,tangentY+upperY)),extent=I('0.00000001')[1],
   secondGap=product(previousGap,product(gapB,tangentY+upperY+product(extent,tangentY)));
  return{endpoint:carry,tangentEndpoint:tangentCarry,prices:{base:sum+gapFee,first:first+firstGap,second:second+secondGap,lower,upperY,tangentY,tangentSize},summary:{physicalParents:rows.length,materialCells:layers,radialRefinements:splits,maximumDepth:highest,rootSplits:guard,aboveTarget:unmet,
-  exactFullCubicTime:true,gapWidth:upper(previousGap),gapCost:upper(gapFee),totalDefect:upper(sum+gapFee),peakIntegrand:upper(maxR),squareRootSquare:upper(largestSquare),
+  exactFullCubicTime:true,anchoredScalar,gapWidth:upper(previousGap),gapCost:upper(gapFee),totalDefect:upper(sum+gapFee),peakIntegrand:upper(maxR),squareRootSquare:upper(largestSquare),
   radius:strip,tangentModes,tangentDegree,physicalConstant:{allowed:'0.00000001',integralConstant:upper(sum+gapFee),integralLinear:upper(first+firstGap),
   integralQuadratic:upper(second+secondGap),value:upper(tangentSize),angularDerivative:upper(tangentY)},realDerivativeLower:reportLow(lower),derivativeUpper:upper(upperY),iterations:work,bins:bins.map(upper),peaks:peaks.map(({raw,...v})=>v),metric:W.metricSummary,
   balancedCells:balanced.cells,degree:timeDegree,angularModes:K,rootModes,goal}};

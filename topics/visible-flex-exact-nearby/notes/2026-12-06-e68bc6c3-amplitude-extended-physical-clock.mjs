@@ -54,7 +54,7 @@ export function extendedPhysicalClock(weighted,real=null){
  if(rTrue<=0n)return{bracket:true,priced:false,trueClockPreimageStrip:lo(rTrue)};
  const prices={radius:String(lo(rTrue)),centeredComplex:String(upper(nc)),centeredReal:String(upper(nr)),directComplex:String(upper(direct))};
  return {bracket:true,priced:true,absoluteC:upper(range),relativeToFittedCenter:upper(delta),physicalCcenter:Q.finalPhysicalC,
-  secondMultiplier:'1.000000091',integratedDefect:upper(wide),trueClockPreimageStrip:lo(rTrue),finiteClockDerivativeLower:lo(baseClockLower),
+  secondMultiplier:'1.000000091',clockChangeInNormalizedU:upper(change),integratedDefect:upper(wide),trueClockPreimageStrip:lo(rTrue),finiteClockDerivativeLower:lo(baseClockLower),
   inputOverFiniteDerivativeLower:lo(ONE-cd(2n*change*ONE,margin)),materialSlopeLower:lo(m),
   outputLabelDerivativeLower:lo(H.min),outputLabelDerivativeUpper:upper(H.max),e0:upper(e0),e1:upper(e1),e2:upper(e2),
   prices,analyticLabels:optimizeLockedLabelPrices(prices)};

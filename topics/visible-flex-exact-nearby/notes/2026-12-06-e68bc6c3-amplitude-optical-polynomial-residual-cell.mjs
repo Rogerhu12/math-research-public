@@ -1,9 +1,9 @@
 /** Full Taylor--Laurent optical residual on one common material-time subcell. */
 import {pairedFieldPrimitives} from './2026-12-06-e68bc6c3-R487-low-schur-paired-balanced-fields.mjs';
 const {ONE,cd,I,upper}=pairedFieldPrimitives(),p=(a,b)=>cd(a*b,ONE);
-export function fullOpticalPolynomials(T,{v,vt,u,invW2,J}){
+export function fullOpticalPolynomials(T,{v,vt,u,invW2,J,vY,vYY,pY}){
  const one=T.constant(1),two=T.constant(2),A=T.multiply,D=T.derivative,add=T.add,sub=T.subtract,
-  va=A(J,D(v)),vaa=A(J,D(va)),pa=A(J,D(vt)),
+  va=A(J,vY??D(v)),vaa=vYY?A(J,add(A(D(J),vY),A(J,vYY))):A(J,D(va)),pa=A(J,pY??D(vt)),
   C=sub(A(add(vaa,A(u,vt)),invW2),one),M=A(sub(pa,A(u,va)),invW2),
   W=sub(A(two,v),A(invW2,add(A(vt,vt),A(va,va))));return{C,M,W};
 }

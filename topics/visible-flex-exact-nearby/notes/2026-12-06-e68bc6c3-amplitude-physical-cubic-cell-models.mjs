@@ -36,10 +36,10 @@ export function physicalElementPowers(block){return {v:block.v.map(p=>bernsteinT
 export function cubicPhysicalElement(T,parent,field,clock,localMetric=null){
  const x=clock.scaled(as(parent.a),as(parent.b)),r=composition(x),m=parent.model,
  qMetric=(p,fee)=>cosinePacket(T,[r(p.map(t128))],t128(fee)[1]),
- v=cosinePacket(T,field.v.map(r)),vt=cosinePacket(T,field.p.map(r)),
+ vr=field.v.map(r),pr=field.p.map(r),v=cosinePacket(T,vr),vt=cosinePacket(T,pr),
  rc=localMetric?composition(clock.scaled(localMetric.a,localMetric.b)):r,mm=localMetric?.model??m,
  layer=(p,fee)=>cosinePacket(T,[rc(p.map(t128))],t128(fee)[1]),u=layer(mm.u,mm.uRemainder),k=layer(mm.k,mm.kRemainder),invW2=qMetric(parent.reciprocal,parent.reciprocalRemainder);
- return{v,vt,u,k,invW2,clockDerivative:cosinePacket(T,[clock.tauS])};
+ return{v,vt,u,k,invW2,clockDerivative:cosinePacket(T,[clock.tauS]),...field.angularBuilder?.(T,vr,pr)};
 }
 function interpolationWeights(n){const x=Array.from({length:n+1},(_,j)=>as(j===0?0:j===n?1:(1-Math.cos(Math.PI*j/n))/2));return x.map((v,j)=>{
  let p=[one],den=one;for(let k=0;k<=n;k++)if(k!==j){p=times(p,[neg(x[k]),one]);den=mul(den,sub(v,x[k]));}
