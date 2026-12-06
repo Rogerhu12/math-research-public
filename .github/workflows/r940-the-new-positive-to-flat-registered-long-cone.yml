@@ -1,0 +1,40 @@
+name: R940 develop an entire positive exit into a long flat cone with true material labels
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-the-new-positive-to-flat-registered-long-cone.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  full-disk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Recover the two true components and the directed spatial and radial enclosures
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/b91d24705965cc9a7c7243f0fa63ff34c32960e4/topics/visible-flex-new-mechanism/scripts/r940_run_the_complete_positive_exit_to_a_flat_cone_and_develop_its_entire_ruled_annulus_in_the_original_material_labels.py' -o whole.py
+          test "$(git hash-object whole.py)" = ee88eaff27c864d78f6e990cce9493f48cfb89a8
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/0a8eb85a2efbb4db0deb180768525f824479c7fe/topics/visible-flex-new-mechanism/scripts/r940_certify_the_entire_two_physical_positive_rim_disks_against_their_static_lids_from_an_enclosed_radial_rotation_transport.py' -o cap.py
+          test "$(git hash-object cap.py)" = ac52db7fb5c285524107e919a120bff14a48ddc7
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/3bd5c4a12091b83892ea017dc84a0cf98e3d4e30/topics/visible-flex-new-mechanism/scripts/r940_enclose_the_first_positive_curvature_exit_and_both_actual_principal_meridians_of_the_seven_variable_mean_disks.py' -o radial.py
+          test "$(git hash-object radial.py)" = 68ca2b2bb6ca1da083009bdbbb6b317f50a696f0
+          python -m pip install --only-binary=:all: python-flint numpy scipy
+          python -m py_compile cap.py radial.py whole.py
+      - name: Restore the true variable-mean field at the positive outlet
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15989847976/zip > original.zip
+          echo "e63e4bd0b00362f8cd0e231a720e884543a6f0773030a4fd1f7eac87195fd8d6  original.zip" | sha256sum -c -
+          unzip -j original.zip "*d025-c040-circle-3.npz" "*d025-c040-disk-and-jets.npz" -d original
+      - name: Solve the transition and develop the true ruled continuations
+        run: |
+          OPENBLAS_NUM_THREADS=1 python -u whole.py original result
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-positive-to-flat-long-annulus-fields-and-radius-bounds
+          path: result/
+          retention-days: 21
