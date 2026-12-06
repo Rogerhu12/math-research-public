@@ -1,0 +1,39 @@
+{
+  "target": "(-1114+3sqrt(3))/1693",
+  "strip": "1/1000",
+  "head": [
+    {
+      "j": 0,
+      "lossDenominator": 13000,
+      "terms": 260000,
+      "cSquaredQ128Upper": "1823460739021313088370363969469469359353",
+      "tailSquaredQ128Upper": "362454708129585312664839946840",
+      "certifiedConstant": "234/100"
+    },
+    {
+      "j": 1,
+      "lossDenominator": 26000,
+      "terms": 520000,
+      "cSquaredQ128Upper": "993528395279026503187676026995653759788",
+      "tailSquaredQ128Upper": "723736612598282873506441661328",
+      "certifiedConstant": "173/100"
+    },
+    {
+      "j": 2,
+      "lossDenominator": 52000,
+      "terms": 1040000,
+      "cSquaredQ128Upper": "823475064193988435084539757783871909197",
+      "tailSquaredQ128Upper": "1446301756227790026377970406018",
+      "certifiedConstant": "158/100"
+    }
+  ],
+  "normalizedDefectQ128Upper": [
+    "4726143985013034214769091769885669604",
+    "2184555031650385887238906690812542205",
+    "345069963496350475063207065983670709"
+  ],
+  "firstGenericB_Q128Upper": "7863341707042826468777695228797414",
+  "totalDensityIncreaseQ128Upper": "25738244178781403188138497614502132115",
+  "fullDefectThreshold": "1/12168000000",
+  "status": "arithmetic and labelled Newton constants only; the physical continuous defect is separate"
+}
