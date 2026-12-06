@@ -1,0 +1,265 @@
+{
+  "shells": [
+    {
+      "key": "H010",
+      "body": "H150",
+      "h_mm": 0.1,
+      "physical_producer": {
+        "run_id": 47546457202,
+        "job_id": 145756078246,
+        "archive_id": 15950838890,
+        "archive_name": "q151-extension-47546457202-1-H010-own-2p5deg-history-from-natural-A-and-complete-step5-candidates",
+        "archive_bytes": 372259796,
+        "archive_sha256": "dbcfb692b8eae59630e76a3098fc494abaf0fb498de8955b9b44dba4f2acd4b7",
+        "source_commit": "53e5c95ba355985caaa9d2fdabb09c7e46a70b81",
+        "history_contract": "4d7dfcc722d7f854ab371ef44243bc85a6288fb4467af4a8883ff1d37e0e2f21"
+      },
+      "accepted_csv": "results/runs/47594197931/extension-1-H010-H080-actual-fine-history-tables-from-completed-short-read/output/H010/original_phase_history.csv",
+      "accepted_csv_sha256": "c0e2ac3aa35e0b23d218e3f3def5a0ec314ac8e7d008291ae192469176a1d5f4",
+      "accepted_controls": 145,
+      "copied": {
+        "amplitude_vs_orientation.png": {
+          "original_member": "phase_history_figures/amplitude_vs_orientation.png",
+          "array_key": "H010__amplitude_vs_orientation",
+          "bytes": 94285,
+          "sha256": "a40bbab6d418dc665f1ab432a6c6a4de1b11904de99dcce10606c2300ae6d21d"
+        },
+        "energies_vs_orientation.png": {
+          "original_member": "phase_history_figures/energies_vs_orientation.png",
+          "array_key": "H010__energies_vs_orientation",
+          "bytes": 109957,
+          "sha256": "754795bdce22088e0cd2aeb8cd68af100e51cd4b4524bb189e222b70b988b6e1"
+        },
+        "torque_and_strains_vs_orientation.png": {
+          "original_member": "phase_history_figures/torque_and_strains_vs_orientation.png",
+          "array_key": "H010__torque_and_strains_vs_orientation",
+          "bytes": 184567,
+          "sha256": "e952d50af4477e8fc8863d472d119ee98089eb08b441ff421e876c60677b0895"
+        }
+      },
+      "entries": {
+        "figures.json": true,
+        "amplitude_vs_orientation.png": true,
+        "energies_vs_orientation.png": true,
+        "torque_and_strains_vs_orientation.png": true
+      },
+      "original_index": {
+        "bytes": 60813,
+        "sha256": "40f6032b2e3e3ff9e11f9db9a9b0798b2493298c04bc89a622659e710915e699",
+        "actual_controls": 145
+      },
+      "status": "all_three_originals_copied"
+    },
+    {
+      "key": "H020",
+      "body": "H150",
+      "h_mm": 0.2,
+      "physical_producer": {
+        "run_id": 47571135896,
+        "job_id": 145834018390,
+        "archive_id": 15963540848,
+        "archive_name": "q151-extension-47571135896-1-H020-own-real-phase-history-145-controls-from-original-complete-73",
+        "archive_bytes": 372531290,
+        "archive_sha256": "560906588e3c3273d752d00198e406eff3d3e9ac1fd981c6fff68e198bf38f59",
+        "source_commit": "bf3ae46435997eaf1b64cb89988b46279e819738",
+        "history_contract": "c5707f22a1e2eb2f07927de25d28639a681200e1221118aac8631bd576fadd16"
+      },
+      "accepted_csv": "results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/H020/original_phase_history.csv",
+      "accepted_csv_sha256": "c4da974b91f4cf31f58232997485202623674514f4d18484076642129c1d2847",
+      "accepted_controls": 145,
+      "copied": {
+        "amplitude_vs_orientation.png": {
+          "original_member": "phase_history_figures/amplitude_vs_orientation.png",
+          "array_key": "H020__amplitude_vs_orientation",
+          "bytes": 94303,
+          "sha256": "dbc59b30f9ffc9c87e74ca69d7cd0e63cd87da37dd0494f0a549ef6af055a972"
+        },
+        "energies_vs_orientation.png": {
+          "original_member": "phase_history_figures/energies_vs_orientation.png",
+          "array_key": "H020__energies_vs_orientation",
+          "bytes": 117362,
+          "sha256": "4debe756c7d90322f98214c58ffa638b8f4266796204bdaf53159c3349a3bb86"
+        },
+        "torque_and_strains_vs_orientation.png": {
+          "original_member": "phase_history_figures/torque_and_strains_vs_orientation.png",
+          "array_key": "H020__torque_and_strains_vs_orientation",
+          "bytes": 186997,
+          "sha256": "6d83f492b07a63efd393d127f9eaabe817823700b156a8e3264cfc0e21ba40d5"
+        }
+      },
+      "entries": {
+        "figures.json": true,
+        "amplitude_vs_orientation.png": true,
+        "energies_vs_orientation.png": true,
+        "torque_and_strains_vs_orientation.png": true
+      },
+      "original_index": {
+        "bytes": 60804,
+        "sha256": "277377ed7d79da13fc4bf5e46c8b8ab1abd664e9ffe5b2cb1186b6fc417c5e43",
+        "actual_controls": 145
+      },
+      "status": "all_three_originals_copied"
+    },
+    {
+      "key": "H040",
+      "body": "H150",
+      "h_mm": 0.4,
+      "physical_producer": {
+        "run_id": 47571135896,
+        "job_id": 145834018428,
+        "archive_id": 15960373966,
+        "archive_name": "q151-extension-47571135896-1-H040-own-real-phase-history-145-controls-from-original-complete-73",
+        "archive_bytes": 372253145,
+        "archive_sha256": "f8ef213d78c4c835129eda6cdc3921bc1a6ba0b58c5707b830921569bb678c61",
+        "source_commit": "bf3ae46435997eaf1b64cb89988b46279e819738",
+        "history_contract": "055b0ed3f815dddfb4c2a0dd4eb864a8bdf79bb9702f64f3fefa8cd7c4119267"
+      },
+      "accepted_csv": "results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/H040/original_phase_history.csv",
+      "accepted_csv_sha256": "f0480ac76756ea5bcf6f9ce1ebab2a4d1ba4c7f4ce4d90cb710eb22e88f5af87",
+      "accepted_controls": 145,
+      "copied": {
+        "amplitude_vs_orientation.png": {
+          "original_member": "phase_history_figures/amplitude_vs_orientation.png",
+          "array_key": "H040__amplitude_vs_orientation",
+          "bytes": 94203,
+          "sha256": "0f97d0f283bd0a73964e72a3e60f7ab208cece46bd98037efdfca9f05938b857"
+        },
+        "energies_vs_orientation.png": {
+          "original_member": "phase_history_figures/energies_vs_orientation.png",
+          "array_key": "H040__energies_vs_orientation",
+          "bytes": 122897,
+          "sha256": "e39f12e5fe69ec2d56b3c02c3f714d65d2a8190f4d8e40d1431a4a73a5d97226"
+        },
+        "torque_and_strains_vs_orientation.png": {
+          "original_member": "phase_history_figures/torque_and_strains_vs_orientation.png",
+          "array_key": "H040__torque_and_strains_vs_orientation",
+          "bytes": 186028,
+          "sha256": "4f7becd31793938f7153671fe6aac067d4a3b29eac66211beadfe8344c380989"
+        }
+      },
+      "entries": {
+        "figures.json": true,
+        "amplitude_vs_orientation.png": true,
+        "energies_vs_orientation.png": true,
+        "torque_and_strains_vs_orientation.png": true
+      },
+      "original_index": {
+        "bytes": 60801,
+        "sha256": "9b63a4bed4326e8072fcfaf3e94616cde517273bc1e039dfc6caf5a4a3e14b2c",
+        "actual_controls": 145
+      },
+      "status": "all_three_originals_copied"
+    },
+    {
+      "key": "H080",
+      "body": "H150",
+      "h_mm": 0.8,
+      "physical_producer": {
+        "run_id": 47544353611,
+        "job_id": 145749536690,
+        "archive_id": 15951937194,
+        "archive_name": "q151-extension-47544353611-1-H080-own-2p5deg-history-from-natural-A-and-complete-step5-candidates",
+        "archive_bytes": 372054917,
+        "archive_sha256": "f9ce47ba96fb115fbebbc097860df49d0411b3ea9c68dd228c81a6d7a796ba88",
+        "source_commit": "63343a0f242c6dd29360be8352c9ce5834635694",
+        "history_contract": "aa6fcf2bfa5516e9246fd05ae1e0d6a7b1060be0ca0fbc3e4c1694697c6d0496"
+      },
+      "accepted_csv": "results/runs/47594197931/extension-1-H010-H080-actual-fine-history-tables-from-completed-short-read/output/H080/original_phase_history.csv",
+      "accepted_csv_sha256": "92cc100a572f8ffa4b4d2f69f676ccef7a9fcf1da6150dd5d089b3216739ae4b",
+      "accepted_controls": 145,
+      "copied": {
+        "amplitude_vs_orientation.png": {
+          "original_member": "phase_history_figures/amplitude_vs_orientation.png",
+          "array_key": "H080__amplitude_vs_orientation",
+          "bytes": 94740,
+          "sha256": "282236a857a8d6fa27b01966a604ab870c3e2c362add58c481616aad99250766"
+        },
+        "energies_vs_orientation.png": {
+          "original_member": "phase_history_figures/energies_vs_orientation.png",
+          "array_key": "H080__energies_vs_orientation",
+          "bytes": 122507,
+          "sha256": "c03110172070b4aefe4b31b5141941a05084c2d83f4321768469a4ceeb516d34"
+        },
+        "torque_and_strains_vs_orientation.png": {
+          "original_member": "phase_history_figures/torque_and_strains_vs_orientation.png",
+          "array_key": "H080__torque_and_strains_vs_orientation",
+          "bytes": 180768,
+          "sha256": "0a1207e0277df554cb314af806c4ff4efa1850578f493e00be04cf22e5895bf4"
+        }
+      },
+      "entries": {
+        "figures.json": true,
+        "amplitude_vs_orientation.png": true,
+        "energies_vs_orientation.png": true,
+        "torque_and_strains_vs_orientation.png": true
+      },
+      "original_index": {
+        "bytes": 60813,
+        "sha256": "c8c46a73f42c6b3445bcaf262057d823bba3dae715c3076c2166a173fda50397",
+        "actual_controls": 145
+      },
+      "status": "all_three_originals_copied"
+    },
+    {
+      "key": "D150",
+      "body": "D150",
+      "h_mm": 0.6,
+      "physical_producer": {
+        "run_id": 47571135896,
+        "job_id": 145834018403,
+        "archive_id": 15963621804,
+        "archive_name": "q151-extension-47571135896-1-D150-own-h060-fine-step2p5-actual-parents-and-scaled-native-references",
+        "archive_bytes": 429734835,
+        "archive_sha256": "e5fc44b7055fc234efac33342ff8fc0159244273cca8a537237630e30b36af95",
+        "source_commit": "bf3ae46435997eaf1b64cb89988b46279e819738",
+        "history_contract": "adf9a975d64a5fc128dd8cead4e65491b1195a55290757c1ced3511ca344cc23"
+      },
+      "accepted_csv": "results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/D150/original_phase_history.csv",
+      "accepted_csv_sha256": "6e2b43e7915818d3321a6caa23b91d1a2ebc28c4d592efed937a472cf4f51005",
+      "accepted_controls": 145,
+      "copied": {
+        "amplitude_vs_orientation.png": {
+          "original_member": "phase_history_figures/amplitude_vs_orientation.png",
+          "array_key": "D150__amplitude_vs_orientation",
+          "bytes": 96144,
+          "sha256": "fc1763d5ff9531b5504bbd155fe1218149ec3d63b8c5c33dfdfd0dc384b29469"
+        },
+        "energies_vs_orientation.png": {
+          "original_member": "phase_history_figures/energies_vs_orientation.png",
+          "array_key": "D150__energies_vs_orientation",
+          "bytes": 120478,
+          "sha256": "669f882a6a62d554af6be93e16be155a747b053ab24d92c6ac3a82f68140e902"
+        },
+        "torque_and_strains_vs_orientation.png": {
+          "original_member": "phase_history_figures/torque_and_strains_vs_orientation.png",
+          "array_key": "D150__torque_and_strains_vs_orientation",
+          "bytes": 187521,
+          "sha256": "96233404e484937205b03e4757ffef9417deaaa0cc2fe83e13e3ced13627bda0"
+        }
+      },
+      "entries": {
+        "figures.json": true,
+        "amplitude_vs_orientation.png": true,
+        "energies_vs_orientation.png": true,
+        "torque_and_strains_vs_orientation.png": true
+      },
+      "original_index": {
+        "bytes": 60804,
+        "sha256": "8eecb452aef6fe419988b80c34d3d3043ccb3a2a00b19c049d7cf959ba068b3f",
+        "actual_controls": 145
+      },
+      "status": "all_three_originals_copied"
+    }
+  ],
+  "copied_pngs": 15,
+  "arrays": {
+    "name": "original_five_fine_phase_plot_members.npz",
+    "bytes": 1771542,
+    "sha256": "3fc9318a40e0b6fea94d8fadce4d202c079b7d7a20ddb8263491121e1d3207b5",
+    "layout": "One one-dimensional uint8 array per complete original PNG file."
+  },
+  "restore": "Pass --extract-from <downloaded-output-directory> --out <PNG-destination> to this script.",
+  "rendered_pngs": 0,
+  "new_equilibria": 0,
+  "new_source_integrals": 0
+}

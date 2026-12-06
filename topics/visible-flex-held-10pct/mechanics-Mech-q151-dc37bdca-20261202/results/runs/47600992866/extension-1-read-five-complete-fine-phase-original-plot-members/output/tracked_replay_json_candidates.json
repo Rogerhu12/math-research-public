@@ -1,0 +1,30 @@
+{
+  "schema": "q151-tracked-contact-and-frame-exact-duplicate-candidates-v1",
+  "checkout": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca",
+  "exact_ordinary_candidates": 3,
+  "selected": [
+    {
+      "source": "results/runs/47574088671/extension-1-H060-common-zero-joined-material-field-five-rotated-actual-controls/output/archived_frame_replay.json",
+      "ordinary_target": "results/runs/47373033905/extension-1-D150-outgoing45-own-zero-face-and-one-sided-KKT/output/archived_frame_replay.json",
+      "bytes": 35393,
+      "git_blob": "87acbb154ff4667f03292c8af6ca829c34dd1194",
+      "sha256": "1e2109659637efd6650650183fe8d9df4b292bfe48a7d30147dc314d5ad32098"
+    },
+    {
+      "source": "results/runs/47574088671/extension-1-H060-common-zero-joined-material-field-five-rotated-actual-controls/output/explicit_native_coordinate_frame.json",
+      "ordinary_target": "results/runs/47329819390/extension-1-H010-archived-material-frame-cached-actual-step5-prefix-resume/output/explicit_native_coordinate_frame.json",
+      "bytes": 19891,
+      "git_blob": "6c7fffdaa2341d81b5c9530b0e99eaf211c9f7ab",
+      "sha256": "b2ba4517210659f611b168e9032e623cacaa61e6f01c00637f6276ab066b22be"
+    },
+    {
+      "source": "results/runs/47574088671/extension-1-H060-common-zero-joined-material-field-five-rotated-actual-controls/output/natural_references.json",
+      "ordinary_target": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "bytes": 3556,
+      "git_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff"
+    }
+  ],
+  "selected_original_bytes": 58840,
+  "changed_repository_paths": 0
+}
