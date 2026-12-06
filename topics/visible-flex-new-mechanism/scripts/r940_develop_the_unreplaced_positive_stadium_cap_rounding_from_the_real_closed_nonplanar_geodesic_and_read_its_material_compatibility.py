@@ -94,7 +94,10 @@ def initial(A,phase):
     X1=Y[:,1]+Ws[:,None]*Y[:,2]
     X2=Y[:,3]+2*Ws[:,None]*Y[:,4]+Ws[:,None]**2*Y[:,5]+Wss[:,None]*Y[:,2]
     L=per(X2,N1);M=alpha*per(Y[:,4]+Ws[:,None]*Y[:,5],N1)
-    return np.column_stack((L-D[0],M-D[1],R.reshape(-1,9),np.zeros_like(X))),[Y[:,0],X1,X2]
+    alpha_s=-alpha*Ws/(W+1.10)
+    v0=alpha[:,None]*B
+    vs0=alpha_s[:,None]*B+alpha[:,None]*(Y[:,4]+Ws[:,None]*Y[:,5])
+    return np.column_stack((L-D[0],M-D[1],R.reshape(-1,9),np.zeros_like(X))),[Y[:,0],X1,X2,v0,vs0]
 
 def rhs(A,t,state,just=False):
     X,P,Q,N,p,q,D,conn,PP,PQ,QQ,area=A.at(float(t))
@@ -113,7 +116,10 @@ def snapshot(A,t,state,cut):
     rs,V,VV,dl,dm,dn=rhs(A,t,state,True)
     X0,P,Q,N,p,q,D,conn,PP,PQ,QQ,area=A.at(float(t))
     U=state[:,11:14];Y=cut[0]+U
-    Ys=cut[1]+A.ds(U);Yss=cut[2]+A.ds(U,2);Yst=A.ds(V)
+    xb,pb,qb,_,_,_,_,_,ppb,pqb,_,_=A.at(0.)
+    inc=U-(X0-xb)
+    Ys=cut[1]+P-pb+A.ds(inc);Yss=cut[2]+PP-ppb+A.ds(inc,2)
+    Yst=cut[4]+PQ-pqb+A.ds(V-cut[3]-(Q-qb))
     C=np.cross(Ys,V);a=np.linalg.norm(C,axis=1);n=C/np.maximum(a[:,None],1e-25)
     g11=per(Ys,Ys);g12=per(Ys,V);g22=per(V,V)
     # True-strain whitening in the reference orthonormal frame.
