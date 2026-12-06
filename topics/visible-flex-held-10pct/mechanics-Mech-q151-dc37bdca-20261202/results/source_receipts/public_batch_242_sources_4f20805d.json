@@ -1,95 +1,10 @@
 {
-  "schema": "q151-public-batch-source-receipt-v1",
-  "session": "Mech-q151-4f20805d-20261202",
-  "batch": 242,
-  "prepared_utc": "2026-12-06 04:26:21 UTC",
-  "baseline": {
-    "head": "5d122a26835776d5b2b946e8cf2bcd0ab100d497",
-    "root_tree": "a24f1c1a6245563620c455137369222f1f19914b",
-    "engineering_tree": "86e476c7e4b547df6f09fbe8d9e622206c07eabd",
-    "engineering_bytes": 199917569,
-    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
-    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8"
-  },
-  "source_commit": "e5a3c6e0d8cac6430d12ac85c9099b31f4d6b2d5",
-  "scope": "Read-only tracked-link audit under the engineering directory. No shell solve, no modified source field, no replacement of accepted results, and no current convergence claim changed.",
-  "root_review": {
-    "all_three_originals_read_whole": true,
-    "each_original_below_100000_bytes": true,
-    "original_manifest_registrations": 16,
-    "original_field_members_registered": 132,
-    "registered_identical_blob_groups": 58,
-    "potential_extra_regular_files": 74,
-    "report_max_bytes": 27000,
-    "mutation_commands": 0,
-    "tracked_link_graph": "Every tracked mode120000 in this project's HEAD, direct edges plus directory and file-chain resolution; complete reverse closure for every changed ordinary member.",
-    "retained": "One unchanged ordinary file per group; proposed replacements and all its changed incoming aliases each point directly to it.",
-    "source_validation": "Original manifest full bytes/SHA256/Git blob and run/case identity; each member's original output bytes/SHA256; HEAD ordinary mode/OID and local size. Payloads of at least100000 bytes are not opened.",
-    "whole_group_budget": "One complete object group is included or skipped. Output is one complete compact JSON; 6000 bytes reserved for skipped reasons.",
-    "application_status": "applied_bytes is zero. A later reviewed CAS must recheck changed paths, new incoming links and actual project byte count."
-  },
-  "jobs": [
-    {
-      "name": "inspect-registered-relative-links-to-original-history-payloads",
-      "script": "inspect_existing_path_object_aliases_4f20805d.py",
-      "args": [
-        "--base",
-        "{task}",
-        "--out",
-        "{out}"
-      ]
-    }
-  ],
-  "request_sha256": "f72ea69f1119672c74816704e3fa868368d965ef9b1398414b261ec9176057d7",
-  "files": [
-    {
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/inspect_existing_path_object_aliases_4f20805d.json",
-      "bytes": 21830,
-      "sha256": "0e42cc3b80393daa8899507c79460336b0d339a61953a5312066c27a9546a530",
-      "git_blob": "480e794ba4360aee1e485219b1bf5c185b343065",
-      "ref": "e5a3c6e0d8cac6430d12ac85c9099b31f4d6b2d5"
-    },
-    {
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/inspect_existing_path_object_aliases_4f20805d.py",
-      "bytes": 12393,
-      "sha256": "07ed677b4b60b92e8910d8cd0ee2aad8d0e93f05a42901754a936708ceb641e0",
-      "git_blob": "c8f5d428d9f0ea7aae347d2094310ea784508115",
-      "ref": "e5a3c6e0d8cac6430d12ac85c9099b31f4d6b2d5"
-    },
-    {
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/inspect_existing_path_object_aliases_4f20805d_job.json",
-      "bytes": 273,
-      "sha256": "241a6de84ba691c8cd75cc6dfc03584f81880e7c3d297e9b08103ee96d975875",
-      "git_blob": "6748198d829692101759418890f125fdbe36fcf2",
-      "ref": "e5a3c6e0d8cac6430d12ac85c9099b31f4d6b2d5"
-    },
-    {
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/reproduction_batch242_4f20805d.md",
-      "bytes": 1444,
-      "sha256": "8bc0c413154bdea6013d6f87054f6a18c83c8cc30f638067f718c3a7de9d94cd",
-      "git_blob": "4984c327cc216ca5714bd1b54291442361a9d0a0"
-    },
-    {
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
-      "bytes": 539,
-      "sha256": "f72ea69f1119672c74816704e3fa868368d965ef9b1398414b261ec9176057d7",
-      "git_blob": "867f04fecbfe56ef6e4d5be45570a74ed2cb1f2c"
-    }
-  ],
-  "constraints": {
-    "scope_prefix": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/",
-    "maximum_single_artifact_bytes": 5000000,
-    "original_text_read_limit_exclusive": 100000,
-    "engineering_tree_limit_exclusive": 200000000,
-    "no_pdf": true,
-    "no_arrays_submitted": true,
-    "accepted_results_recomputed": false,
-    "topic_README_QUEUE_and_research_sessions_changed": false
-  },
-  "running_science": {
-    "batch241_run": 47606232291,
-    "physical_jobs_reissued": false,
-    "prior_accepted_control_count": 224,
-    "new_control_count": 0
-  }
+  "schema": "q151-original-publication-transaction-location-v1",
+  "batch": "242",
+  "source_commit": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d",
+  "original_path": "results/source_receipts/public_batch_242_sources_4f20805d.json",
+  "original_url": "https://github.com/Rogerhu12/math-research-public/blob/6dd20860b8e5f536912d8dbaaedd588a25d10f2d/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/public_batch_242_sources_4f20805d.json",
+  "bytes": 4728,
+  "git_blob": "8b94b2c84dc7a3034aba7eadb2273153c699f7d6",
+  "sha256": "30f1d51824bfa208df77e8735c4fb29f478e587997009453dd9d650bf99ef03e"
 }
