@@ -20,3 +20,23 @@ The two usual-Sha goals remain open. None of the statements in this increment re
 ## Subsequent singular-Cartan comparison
 
 Private 957's R363, research `73d911ee1f86d059496e4a923e2c9adf6c1bc079`, canonical `c6213d7e822947aaef58aa9cfe0d02ca891a5c02`, is in the same private session's results as R359/R361. Root and global read its whole proof. Its actual point-level Shapiro augmentation specifies the Frobenius-invariant component of the singular local primitive; the two-place alternating pairing then reads the full marked cofactor without an inverse of $N_Q$. It proves $j_{Q,a}(B_Q)=c_p s_Qj_{Q,a}(Z_Q)$ with the same compatible scalar at every Cartan and depth in the stated study-prime range. The fixed-29 depth conditions are also paid there. Our R142 second supplement now explicitly records the resulting exact $M_{Q,j_1}$ reading. This removes the singular comparison gap, while the horizontal assertion $c_p\ne0$ remains open.
+
+
+
+## 21:35 UTC: the negative original real row and its unpowered marked root
+
+Root read private 957 **R364**, research `f4e4f6a0284619bd72c5648eaa7a5a1e50644552`, canonical `f8464483fa08b5928331ef6fe7cc4bde2734e58c`, in full. During the API quota backoff global forwarded its complete text; after recovery root fetched the canonical blob and checked the actual text again. The permanent source is `topics/bsd-rank-two-sha-finite/Astra-Sha2-95751727-20261202/results/R364-original-negative-real-angular-row-and-unpowered-root.md`. The new comparison and root are credited there, with the older geometric marking and powered numerical comparison credited to this session's R113/R121/R129.
+
+For the true negative old coset, $F=-\bar\pi$ on $E_{137}$, with $\bar\pi=a+bi$, the integer identity $(1-F)(-i)(1+F^\dagger)=2b+(Q-1)i$ yields a genuine toric value
+$$
+ V_Q=[2b]\bar v_0+[Q-1]w_i,\qquad w_i\mapsto[i]\bar P.
+$$
+It is independent of the lift $w_i$ in the fixed generalized Jacobian. Its fourth-root class is canonical modulo $\mu_4$, and $V_Q^N=Z_Q^{2b}$. No endomorphism $[i]$ of that generalized Jacobian is presumed. The same integral scalar as in the positive comparison gives, at every allowed $p^a\mid Q-1$,
+$$
+ j(\mathcal B_{\Re,Q})=\xi_Q c_p j(V_Q),\qquad j(\mathcal B_{\Im,Q})=0.
+$$
+Root checked both horizontal old weights, the actual Shapiro primitive before any division by $1-F$, the two-place cancellation $L+A(1-e/u)+B(1-eu)=0$, and the unchanged mixed line and factor eight. At the singular Cartan $C=I$, the unpowered value is $j(V_Q)=-2r[i]s$; multiplying by $N$ can lose this entire digit. At $C=-I$ this value instead vanishes. Thus a scalar comparison on the negative real row is no longer a missing input.
+
+Global independently ran the complete original checker `25ceea6c604b4ef7d46548b438ae458032f4b27b`: all 133 negative primes in its range passed, including 28 cases with nonunit $N$, and the separate $Q=16937$ witness. In that witness the original real product has $j_{29}=23$, $j_{29}(Z_Q)=0$, and the actual $V_Q=9984$ has logarithm 5; the independent torsion-column Miller calculation gives the same sign. Root did not rerun that checker during the current native outage. These finite computations check normalization and do not prove a whole-field identity for arbitrary $Q$.
+
+Together with the already registered unit $c_{29}$, R364 gives relative density $27/29-1/29^3$ for full actual 29-primary order on its negative progression. It supplies one fixed study prime only. The general assertion $\mathcal B_{\Re,Q}^4=V_Q^{\xi_Q}$, and the nonzero support of $c_p$ for infinitely many different study primes, remain unproved. The R142 positive marked ray is not transplanted to this negative coset without checking its old Frobenius conditions.

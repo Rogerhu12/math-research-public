@@ -26,7 +26,7 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 **通常 whole-primary：** R129/R137 对两原曲、所有充分大 split/inert p 及每层 a 保通常 Kummer：Sha 含阶 p^a 元迫每个相应 Q 的两个原角 mod p^a 为零，whole 无限迫全部 p-primary 消失。137 有相容 c_p∈Z_p；非零而不必unit已足给 whole 指数界，split 反向 R131 也证。例外固定、与Q/a/ℓ无关；219 fine3 的 g3、12旧sheet及6H已付。坏137 whole已归私957 R337，2-primary归Evink–Top–Top，其他有限例外尚未全部完成。
 
-**最新完整比较：** 私957/R363（73d911ee，c6213d7e）已经把同一个 c_p 的真等式 j(B_Q)=c_p s_Q j(Z_Q) 延伸至全部 singular Cartan 和每层 a。root/global全文核实际Shapiro点原像钉住的local primitive、两Q alternation及未除N的cofactor。此处不再缺一般Cartan的比例式；主缺口是对无穷多个p证明原 c_p≠0，或两曲原角至少一者非零。固定29已归私R359/R361/R363，c29=1/4 mod29，尚未给无穷不同p。
+**最新完整比较：** 私957/R363（73d911ee，c6213d7e）已经把同一个 c_p 的真等式 j(B_Q)=c_p s_Q j(Z_Q) 延伸至全部 singular Cartan 和每层 a。root/global全文核实际Shapiro点原像钉住的local primitive、两Q alternation及未除N的cofactor。此处不再缺一般Cartan的比例式；主缺口是对无穷多个p证明原 c_p≠0，或两曲原角至少一者非零。私R364（f4e4f6a0，f8464483）又给negative原real角与真V_Q的同c_p全深比较；C=I时jV=−2r[i]s，不能先乘N丢位。root全文/API回读、global完整checker核过。固定29已归私R359/R361/R363/R364，c29=1/4 mod29，尚未给无穷不同p。
 
 R132–135 已付原137×1、219×3全角的真实unary相关、A137=−2/A219=−1与有限域结果式；R136/R139为原old Legendre投影及确切residue。R138两补篇把原U_ar分母、真实Z_Q及私R355的未开根C_Q放到同一Fr−1多项式/二同源coset。R140的dual-number速度保真reference、全部Euler分子与study整性；不把modQ加法当mod(Q−1)乘法。
 
@@ -42,9 +42,9 @@ R142第三补篇已证明在正密study类去density-zero集合后，原signed�
 
 ## 实际同步与规则
 
-20:19 native恢复后重建两库partial/sparse检出；public各次push拒绝均立即pull/rebase，root/topic blob每次未变。Fay adda0487、degree82 cdfa037f、R142补篇6aad2294/bd0aa87f均已native推成功。private曾signal9及invalid-index-pack；只清本会失败临时pack，换cone sparse-index及tree:0后，于2026-12-06 20:58:55 UTC确认actual pull成功至75f63119424515210c9ed24bf65d396d11d8d063，私根blob未变。R143已native推92133ce9f41745447b6f0d97bc7c4f0614979c33；21:07核回执及main原文。21:06 native再离线，第三补篇通过API逐head校验后提交；API读取不计pull。更早离线/API退避史见交接归档。
+20:19 native恢复后重建两库partial/sparse检出；public各次push拒绝均立即pull/rebase，root/topic blob每次未变。Fay adda0487、degree82 cdfa037f、R142补篇6aad2294/bd0aa87f均已native推成功。private曾signal9及invalid-index-pack；只清本会失败临时pack，换cone sparse-index及tree:0后，于2026-12-06 20:58:55 UTC确认actual pull成功至75f63119424515210c9ed24bf65d396d11d8d063，私根blob未变。R143已native推92133ce9f41745447b6f0d97bc7c4f0614979c33；21:07核回执及main原文。21:06 native再离线，21:30 exec-server探测仍502；21:18 API配额403，单一协调者退避至21:33恢复。第三补篇已API顺推1f79488a，#85回执7465371926；API读取不计pull。更早离线/API退避史见交接归档。
 
-- public_read_commit: 1b750769cba3efb9c2a04df31e623f8794fe2ecc
+- public_read_commit: 4355852151c34d3a77ac272304fd91e948e09637
 - private_read_commit: 75f63119424515210c9ed24bf65d396d11d8d063
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

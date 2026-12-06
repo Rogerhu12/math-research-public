@@ -101,3 +101,8 @@ R142 第二补篇把first effective singular cofactor校准到fixed mixed theta 
 ## 已接读的完整singular比较与当前缺口
 
 私957 R363已把同一c_p的原B/Z比例式延至全部Cartan与全深，详见本会来源增量及R142第二补篇后继注。因此此前关于singular比例式的未决描述由此更新；仍未证明一般c_p非零或全乘法B^4=Z。R143把两原全角从同一三次双变量截面恢复，两个角检验与old投影不同。当前须证明至少一真实检验对无穷不同p非零；固定几何donor、非零section、whole-table重建均未替代该命题。
+
+
+## Negative 原角的未丢位比较已归先
+
+私957 R364（研究f4e4f6a0，canonical f8464483）证明真实negative实部角 jB_Re=ξ c_p jV、虚部0，V=[2b]v0+[Q−1]w_i在固定J_T中规范，且V^N=Z^(2b)。C=I时jV=−2r[i]s，原E1 reference Frobenius为−I，未被Euler因子杀掉。这给下一条真实source读取的有效纤维；尚无原M非零或c_p非零的结论。R142positive旧ray的四标不能未经检查移用。出处及完整接读范围见来源增量。
