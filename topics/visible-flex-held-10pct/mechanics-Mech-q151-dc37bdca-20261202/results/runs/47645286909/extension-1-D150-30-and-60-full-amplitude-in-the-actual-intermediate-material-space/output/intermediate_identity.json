@@ -1,0 +1,33 @@
+{
+  "body": "D150",
+  "h_mm": 0.6,
+  "scale": 0.8268001397202,
+  "request": "ead8a17245ca8b1cb645358943baf40908ca3b55ba86418703c78236088e16ce",
+  "fixed_C_S": 3001,
+  "dimensions": [
+    2985,
+    3009,
+    3045
+  ],
+  "natural_H0": "337ec97bea067625798c09a0bb05ec334cf8c79c981b968b24cafc4810906ad0",
+  "controls": {
+    "30": {
+      "original_x": "41bf5a272d0128114e7ef6573cfb5fde2abce78fe6b3a68090a9f283a5027793",
+      "embedded": "3da8864ff527fe16d5b989f6993caf64ead9040618277134663212fd151e1a8e",
+      "fine": "240c9a2f5c3ec0ad7d81d30a45b0a52309d9ba99acfa6b9729ea95c70501ff67",
+      "source": {
+        "G3": "26c8e92adc42b7495d4a751445400aec9573f9f49d8e006940f2ed4103de3a50",
+        "G5": "c1161aacba268b3bce68926beed4a5bedaf561e02cd86bb440ed7b9f2945ab33"
+      }
+    },
+    "60": {
+      "original_x": "657e84e1cc0fcf5c6638d778e1862753adef98b67bb5a7d512685825ff773024",
+      "embedded": "98a63f432d970f70d1ff7bf1d55877e85893124a33584b0e8882d109b5bffb92",
+      "fine": "d20327953aab48efd2a60ff042f8221126dcca2dadded5811f40590f96c4a54c",
+      "source": {
+        "G3": "7296b3bcfd13632bb5c5c2df0b5ed1e9ab871dd52b31b573c2f897e2a77d4993",
+        "G5": "8cf2fc8d8a06cc19c649787963cdf8b228c2d3a249a11139beebbe41755ed94f"
+      }
+    }
+  }
+}
