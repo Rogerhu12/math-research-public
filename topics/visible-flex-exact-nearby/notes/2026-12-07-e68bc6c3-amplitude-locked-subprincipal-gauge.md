@@ -74,3 +74,18 @@ $$
  <.6123940 .
 $$
 Here the additional original error bound is $H^{-1}\to H^\sigma$, or equivalently its adjoint $H^{-\sigma}\to H^1$. Use that orientation for this test. No derivative or Wiener second moment of the remaining $r$ enters it. In particular one can take $a_L=\bar a$ and $g_L=0$ if the entire angular oscillation is bounded in the uniform norm. This form preserves the physical early and late endpoint contributions when the input enclosure is already the complete directional phase.
+
+## The half-order norm of the complete caps
+
+On the Hilbert space $H^{-1/2}$, the signed model inverse is bounded by $1/.6123940$ from $H^{1/2}$ for $J\ge200$. In this norm the forward raw multiplier $T_rD^{-1}$ has price
+$$
+ \|D^{1/2}T_rD^{-1/2}\|\le\sqrt{d(d+L/J)},\qquad L=\|r'\|_\infty .
+$$
+Indeed $T_r$ on $L^2$ has norm at most $d$ and on $H^1$ at most $d+L/J$ by the exact commutator. Interpolate at one half, on the same compressed Hardy space. Conjugation multiplies the bound by at most $m_g=1+g_d/J^2$, by separately interpolating the two bounds for $U^{\pm1}$. An independently priced cap error already in $H^{-1/2}\to H^{1/2}$ may be used directly, with the same factor. If a wave remainder is presented in the explicitly symmetric form $D^{-1/2}iT_rD^{-1/2}$, its half-order price before conjugation is at most $d$. The raw multiplier requires the displayed interpolation estimate.
+
+For a concrete finite choice let $g_L(u)=-2\sum_{j=1}^3 d_j\sin(ju)$, where $d_j$ are exactly $.006693124823,\ .006754694398,\ .091678005965$. Set $a_L=\bar a+g_L-g_L\circ R$. These three rational constants were selected from the [directional sample](r508_physical_material_integral/directional_observation.json); the reference so defined exists for every possible actual $a$. Its costs do not assume the sample encloses any coefficient. The [integer-rational computation](2026-12-07-e68bc6c3-amplitude-locked-subprincipal-gauge-three-mode.py) uses the true angle and the R515 mean. At $J=200$ it gives
+$$
+ \|g_L\|_\infty<.210252,\ \|g'_L\|_\infty<.590474,\quad
+ \|a_L-\bar a\|_\infty<.086471,\ \|a'_L\|_\infty<.189744 .
+$$
+By the full two-exponential estimate above, its physical second-order error becomes $<1.000029524 B_2+11.762916198$. The known additive part contributes less than $.058814581$ to the half-order test. For example, if the true $r=a-a_L$ is enclosed with $d\le .1$ and $L\le100$, a positive budget greater than $.3086$ remains for the $(1.000029524/200)B_2$ term and all cap and opposite-wave errors in the same norm. The [short receipt](2026-12-07-e68bc6c3-amplitude-locked-subprincipal-gauge-three-mode-receipt.json) prices only the exact chosen reference. The material enclosure and the remaining wave and cap bounds are separate inputs.
