@@ -78,6 +78,8 @@ def draw(histories, destination):
              color="#40535b", fontsize=11)
     styles = [("-", 1.7), ("--", 1.45)]
     fixtures = ["Synchronous poles", "Lower pole free"]
+    fig.text(.09, .852, "Measured path space. The report gives separate convergence checks for the extrema.",
+             ha="left", va="center", fontsize=8, color="#455762")
     fig.legend([Line2D([0],[0], color="#283943", linestyle=ls, lw=lw) for ls,lw in styles], fixtures,
                loc="upper left", bbox_to_anchor=(.082,.913), ncol=2, frameon=False, fontsize=10)
     panels = [
