@@ -52,3 +52,12 @@ If the horizontally developed disk is a single graph over the outer disk, its pr
 If one constructs this realization using a Darboux height, a tilted inner disk has affine height in Euclidean material coordinates. When \(|dz|_g<1\) and the remainder metric is flat on the filled disk, simple connectivity supplies a single-valued development. A local solution only on the open annulus still needs its actual period or a compatible disk fill.
 
 None of these identities enforces global embedding or reach of the annulus and the two assembled pieces. The material displacement and the unmarked image gap must be verified on one actual choice of inserts and poses. For example, two hard point distances measured at the two endpoints can lower-bound the registered material displacement by half their difference, while the diameter difference can lower-bound the rigidly registered Hausdorff distance by the same factor. An annulus and two caps realizing those inequalities together with their full two-sided normal tube have yet to be produced.
+
+## Horizontal center of the inner rigid opening
+
+Use the same two first-harmonic channels and denote their right-hand integrand by \(J=(C-B'+2B/r+rA)/(r^2w)\). If the outer opening is anchored in the comparison plane, then \(c/r=0\) and \(a=0\) there. Throughout the annulus \(c/r=-\int_r^{r_+}J(s)\,ds\). At the inner planar opening the radial cosine and sine coefficients \(a\) are exactly the two horizontal components of its center translation. Indeed the horizontal linear part of a tilted planar isometry contributes only modes zero and two to its radial displacement. Integrating \(a'=A-wc'\) now gives, in either channel,
+\[
+ d_h=-\int_{r_-}^{r_+} A(r)\,dr+
+ \int_{r_-}^{r_+}[r\,w(r)-h(r)+h(r_-)]\,J(r)\,dr .
+\]
+For an actual \(C^2\) field \(J=(c/r)'\) is bounded up to the opening, which also justifies the interchange of the two ordinary integrals. The inner center travels a horizontal distance \(2|d_h||\sin(t/2)|\) during the prescribed material phase. A candidate can exploit a horizontal center offset as well as tilt; its two real opening circles and all intervening material paths must still be compatible with the same metric and thickness.
