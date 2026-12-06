@@ -20,13 +20,13 @@ function differentiate(rows,h){
   return q.map((w,d)=>Float64Array.from(row,(_,j)=>{let s=0;for(let z=0;z<11;z++)s+=w[z]*(rows[start+z][j]-row[j]);return s/h**(d+1);}));
  });
 }
-function quintic(a,A,B,c,C,D,h,t){
+export function quintic(a,A,B,c,C,D,h,t){
  const b=h*A,d=h*h*B/2,E=c-a-b-d,F=h*C-b-2*d,G=h*h*D-2*d,
    k=10*E-4*F+G/2,l=-15*E+7*F-G,m=6*E-3*F+G/2;
  return [a+t*(b+t*(d+t*(k+t*(l+t*m)))),(b+t*(2*d+t*(3*k+t*(4*l+5*m*t))))/h,(2*d+t*(6*k+t*(12*l+20*m*t)))/(h*h)];
 }
 function tracesAt(rows,d1,d2,i,h,t){return Array.from(rows[i],(a,j)=>quintic(a,d1[i][j],d2[i][j],rows[i+1][j],d1[i+1][j],d2[i+1][j],h,t));}
-function carrierWindow(t,L){
+export function carrierWindow(t,L){
  const q=t/L;if(q<=.75)return [1,0,0];if(q>=1)return [0,0,0];
  const x=4*q-3,d=4/L;return [1-10*x**3+15*x**4-6*x**5,d*(-30*x*x+60*x**3-30*x**4),d*d*(-60*x+180*x*x-120*x**3)];
 }
@@ -37,7 +37,7 @@ function sineDot(x,s){
 // DFT differentiation of the sampled demodulated envelope. This computes
 // the derivatives of its trigonometric interpolant. A continuous use of
 // the bound also requires the interpolation and radial errors.
-function carrierDft(re,im,inverse){
+export function carrierDft(re,im,inverse){
  const n=re.length,sign=inverse?1:-1;
  if(n<4||(n&(n-1)))throw Error('the angular sample count must be a power of two');
  for(let i=1,j=0;i<n;i++){
@@ -98,6 +98,7 @@ export function materialPolarStrongTrial(runtime,trial,root,side,label,options={
     coreFactor:costCore[i],primitiveFactor:costPrimitive[i]}));
 
  if(mapModes<width)throw Error('envelope angular table too short');
+ if(options.representationOnly)return {X,Xt,Xtt,U,Ut,Utt,norm,side,cells,angles,L,width,n,root,h,mapModes};
  const sample=options.fractions??[.1,.5,.9];
  for(let i=0;i<cells;i++)for(const tau of sample){
   const t=h*(i+tau),wm=carrierWindow(t,L),map=tracesAt(X,Xt,Xtt,i,h,tau),col=tracesAt(U,Ut,Utt,i,h,tau);
