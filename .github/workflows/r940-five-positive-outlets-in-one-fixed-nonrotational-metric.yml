@@ -1,0 +1,42 @@
+name: R940 develop five full phase circles into one nonrotational material metric
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-five-positive-outlets-in-one-fixed-nonrotational-metric.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  full-disk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Recover the two true components and the directed spatial and radial enclosures
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/58f69f752dade7bb7090cb5645f38ea845262427/topics/visible-flex-new-mechanism/scripts/r940_run_the_complete_positive_exit_to_a_flat_cone_and_develop_its_entire_ruled_annulus_in_the_original_material_labels.py' -o flat.py
+          test "$(git hash-object flat.py)" = dfbab28f8c1dee939a29213f8d57fa3a9b3fdc0a
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/0a8eb85a2efbb4db0deb180768525f824479c7fe/topics/visible-flex-new-mechanism/scripts/r940_certify_the_entire_two_physical_positive_rim_disks_against_their_static_lids_from_an_enclosed_radial_rotation_transport.py' -o cap.py
+          test "$(git hash-object cap.py)" = ac52db7fb5c285524107e919a120bff14a48ddc7
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/3bd5c4a12091b83892ea017dc84a0cf98e3d4e30/topics/visible-flex-new-mechanism/scripts/r940_enclose_the_first_positive_curvature_exit_and_both_actual_principal_meridians_of_the_seven_variable_mean_disks.py' -o radial.py
+          test "$(git hash-object radial.py)" = 68ca2b2bb6ca1da083009bdbbb6b317f50a696f0
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/934a0b5fc04cd6b4c45fa797d3dc330017c7f1bf/topics/visible-flex-new-mechanism/scripts/r940_develop_the_same_nonradial_gauss_curvature_transition_and_flat_metric_in_five_genuinely_distinct_upper_images.py' -o nonradial.py
+          test "$(git hash-object nonradial.py)" = dc29ef90868dddb4f3dabbd89d360d97d75d70ce
+          python -m pip install --only-binary=:all: python-flint numpy scipy
+          python -m py_compile cap.py radial.py flat.py
+      - name: Restore the true variable-mean field at the positive outlet
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15989847976/zip > original.zip
+          echo "e63e4bd0b00362f8cd0e231a720e884543a6f0773030a4fd1f7eac87195fd8d6  original.zip" | sha256sum -c -
+          unzip -j original.zip "*d025-c040-circle-3.npz" -d original
+      - name: Solve the transition and develop the true ruled continuations
+        run: |
+          OPENBLAS_NUM_THREADS=1 python -u nonradial.py original result
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: five-phases-on-the-fixed-nonradial-metric
+          path: result/
+          retention-days: 21
