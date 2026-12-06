@@ -161,12 +161,43 @@ def run(a):
     args.resume=None;args.resume_sha256=None;args.kernel_cache_mib=0.
     state=archived(a,p,args.out)
     capture={}
+    def retained_pressure_windows(sh,terminal):
+        # The accepted work and frame use these exact measured window parameters.
+        # Reconstruct their functions from the signed definition, rather than recalculating its metric.
+        from contact_H040_strain_peak_material_windows_4f20805d import PeakWindows
+        parent=state[1]['model_contract']['parent']
+        pressure=[finger['peak_material'] for finger in terminal['hand']['fingers']]
+        patches=json.loads(json.dumps(parent['material_windows']))
+        check(sh.size==639 and parent['endpoint']==terminal['endpoint_sha256'] and
+              parent['operator']==terminal['operator'] and parent['plan']==args.plan_sha256 and
+              parent['source']=='g5t512' and len(patches)==2 and
+              [v['source_peak'] for v in patches]==pressure and
+              [v['label'] for v in patches]==['plus_pad','minus_pad'] and
+              [v['radius_to_equivalent_active_disk'] for v in patches]==[2.5,2.5] and
+              [v['active_nodes'] for v in terminal['hand']['fingers']]==[124,124] and
+              all(v['chart']=='shoulder' and v['side']==-1 for v in pressure),
+              'Different signed pressure-window parent')
+        added=PeakWindows(patches)
+        samples=added.scalar_jets('shoulder',np.array([v['q'] for v in pressure]),
+                                 np.array([v['u'] for v in pressure]),-1)[0]
+        check(added.size==6 and samples.shape==(2,2) and np.linalg.matrix_rank(samples)==2 and
+              added.patches==parent['material_windows'],'Different retained pressure-window functions')
+        save(a.out/'retained_pressure_window_definition.json',
+             dict(parent=parent,method='Exact window parameters from the signed accepted 638-coordinate archive',
+                  old_work_and_frame_recomputed=False))
+        return added,dict(pressure_anchors=pressure,values=samples.tolist(),old_fingers=terminal['hand']['fingers'])
     def remember(child,config,old,ctrl,co,sp,guard):
         capture['bare']=ctrl.cp
         import contact_H080_sync_return310_M24_pressure36_4f20805d as blocks
         original=blocks.saved
         def saved(folder,identity,compute):
             if folder in (args.out/'new_material_work',args.out/'new_natural_frame'):
+                index=folder/'identity.json'
+                if index.is_file():
+                    expected=json.loads(index.read_bytes())['owner']
+                    if expected!=identity:
+                        save(a.out/'retained_pressure_identity_mismatch.json',
+                             dict(folder=folder.name,expected=expected,observed=identity))
                 def missing():raise ValueError('The previously measured source block is absent')
                 return original(folder,identity,missing)
             return original(folder,identity,compute)
@@ -178,7 +209,7 @@ def run(a):
         capture['result']=refine(a,p,state,ctrl,rule,co,guard,capture['bare'])
         raise Measured()
     try:
-        with patch.object(prior,'measure',remember),patch.object(prior,'correct',from_parent):
+        with patch.object(prior,'peak_windows',retained_pressure_windows),patch.object(prior,'measure',remember),patch.object(prior,'correct',from_parent):
             prior.run(args)
     except Measured:
         pass

@@ -1,7 +1,21 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "281: receive the actual H020/60 full-amplitude field and the four original M13 virtual-work arrays; continue only unfinished saved material fields, original H020 grip trials, and the one unresolved intermediate amplitude field.",
+  "purpose": "282: receive the H010 zero and 45-degree measured fields; read the completed H060 grip half-steps and H020/90 archive without recalculation; repair three exact source-restoration entries and compute only the two unresolved H010/45 intermediate controls.",
   "jobs": [
+    {
+      "name": "read-H060-soft-sync-actual-85-to-90-half-steps-and-dual-source-response",
+      "script": "read_H060_compliant_sync_85_to_90_measured_half_step_response_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H060_compliant_sync_85_to_90_measured_half_step_response_4f20805d.json",
+        "--plan-sha256",
+        "cd40963a2a339c31e4d9c328dce4ff8683359adcc31caa58181a6714ce762923",
+        "--cache",
+        "{cache}",
+        "--out",
+        "{out}"
+      ]
+    },
     {
       "args": [
         "--plan",
@@ -23,49 +37,27 @@
         "--trial-registration",
         "{task}/parameters/contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.json",
         "--trial-registration-sha256",
-        "866759d8a45de411348fa6aad2551576a1aad5f7e38a4c5b089b25eb33c45cfd"
+        "e2beef4dc8a6142802fcb207fc0445297d867f71629705d4375f986047247f1c"
       ],
-      "name": "contact-H020-soft-free295-actual-4096-trials-with-saved-material-sums",
+      "name": "contact-H020-soft-free295-resume-signed-4096-trials-and-small-material-sums",
       "script": "contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.py"
     },
     {
-      "name": "H040-unfinished-positive-controls-from-actual-source-fields-with-24-HVPs",
-      "script": "amplitude_H040_H080_saved_positive_controls_with_their_original_source_rows_4f20805d.py",
+      "name": "contact-H040-fixed-sync-return105-two-actual-surface-peak-windows",
+      "script": "contact_H040_fixed_sync_return105_half_radius_at_both_measured_surface_extrema_4f20805d.py",
       "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_fixed_sync_return105_half_radius_at_both_measured_surface_extrema_4f20805d.json",
+        "--plan-sha256",
+        "b212862eed8886d87b567accb14168201d0f3a442da1b3ed5541accfbd5e4bdb",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/H040_selected_positive_controls_from_their_saved_current_G3_fields_4f20805d.json",
-        "--plan-sha",
-        "dd2524ae9d7bc042a4ad645b87b4a7be6e9af78d8a835c11e478e5c53f80c128",
         "--minutes",
-        "268",
-        "--max-steps",
-        "120"
-      ]
-    },
-    {
-      "name": "H080-unfinished-positive-controls-from-actual-source-fields-with-24-HVPs",
-      "script": "amplitude_H040_H080_saved_positive_controls_with_their_original_source_rows_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/H080_selected_positive_controls_from_their_saved_current_G3_fields_4f20805d.json",
-        "--plan-sha",
-        "15ce9b426bae24a7379b29968b9f84d8623ce137a3b499fe7639abb363047f02",
-        "--minutes",
-        "268",
-        "--max-steps",
-        "120"
+        "268"
       ]
     },
     {
@@ -86,6 +78,40 @@
         "80",
         "--minutes",
         "265"
+      ]
+    },
+    {
+      "name": "H010-fixed45-full-and-fourth-controls-between-the-actual-2985-and-3045-fields",
+      "script": "amplitude_H010_fixed45_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_fixed45_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.json",
+        "--plan-sha",
+        "9a5322cab2b60a4863737fa99749362db59ace217c27a965d3ccdeea42228df5",
+        "--max-steps",
+        "80",
+        "--minutes",
+        "265"
+      ]
+    },
+    {
+      "name": "read-H020-90-actual-full-and-zero-fields-and-original-source-banks",
+      "script": "read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py",
+      "args": [
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "{task}/parameters/read_H020_fixed90_two_actual_selected_controls_and_saved_material_fields_4f20805d.json",
+        "--request-sha",
+        "d0e58f14ec86a637d8a6ef3553642a2493c0c8920218d2a8d5b058147270d748"
       ]
     }
   ]

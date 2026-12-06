@@ -1,0 +1,74 @@
+{
+  "archive": {
+    "run_id": 47651965168,
+    "job_id": 146089868811,
+    "source_commit": "603c9f3ff4bf1eac5f236bd6e88425f391f771ba",
+    "archive_id": 15989739331,
+    "archive_name": "q151-extension-47651965168-1-H010-zero-eighth-actual-control-in-the-intermediate-material-space",
+    "archive_bytes": 215167593,
+    "archive_sha256": "d4822c901733e19879860a015edd72c955a9f5c12c9c5ba83ae8fc6f8274e160"
+  },
+  "producer_script": "0a5b912718894feedf8eb11c616d7f3b6f3a38fff625405d25d4aca41386fb16",
+  "sources": {
+    "manifest": {
+      "ref": "6286db6d584bcf26067d0ef3f88a34c5e7166700",
+      "path": "results/runs/47651965168/extension-1-H010-zero-eighth-actual-control-in-the-intermediate-material-space/run.json",
+      "bytes": 14499,
+      "sha256": "f34792cd85a63fc8e5d7721612359f1743febeda957cadd17f7dd602c31bb3ac"
+    },
+    "registration": {
+      "ref": "603c9f3ff4bf1eac5f236bd6e88425f391f771ba",
+      "path": "parameters/H010_fixed0_eighth_control_between_measured_material_fields_4f20805d.json",
+      "bytes": 3230,
+      "sha256": "18c25c322b710145e185e16eabb3af4ab1290bcf9bc82c82bfb9a30c6fe00b03"
+    },
+    "index": {
+      "ref": "6286db6d584bcf26067d0ef3f88a34c5e7166700",
+      "path": "results/runs/47651965168/extension-1-H010-zero-eighth-actual-control-in-the-intermediate-material-space/output/H010_fixed0_actual_intermediate_material_responses.json",
+      "bytes": 794,
+      "sha256": "90141047df73be263277955967ca449b2becc87b1ef7db4531ba5c44d55ef5e0"
+    },
+    "identity": {
+      "ref": "6286db6d584bcf26067d0ef3f88a34c5e7166700",
+      "path": "results/runs/47651965168/extension-1-H010-zero-eighth-actual-control-in-the-intermediate-material-space/output/intermediate_identity.json",
+      "bytes": 846,
+      "sha256": "2b3295e40b8610da8e04bc3bfd0e4449007952136a6d97b192dff919a40eb5f2"
+    },
+    "middle": {
+      "ref": "6286db6d584bcf26067d0ef3f88a34c5e7166700",
+      "path": "results/runs/47651965168/extension-1-H010-zero-eighth-actual-control-in-the-intermediate-material-space/output/fields/i08/material_midpoint_responses.json",
+      "bytes": 17008,
+      "sha256": "4cf2bafbb6137d46203c89fb425d824908e0c5d428c60f5be5384830972f7b52"
+    },
+    "comparison": {
+      "ref": "6286db6d584bcf26067d0ef3f88a34c5e7166700",
+      "path": "results/runs/47651965168/extension-1-H010-zero-eighth-actual-control-in-the-intermediate-material-space/output/fields/i08/actual_intermediate_comparisons.json",
+      "bytes": 13163,
+      "sha256": "72b100c99bd49d7811fa052dfdf239c06d6942b0d5693f3578965e620781321f"
+    },
+    "embedded": {
+      "ref": "6286db6d584bcf26067d0ef3f88a34c5e7166700",
+      "path": "results/runs/47651965168/extension-1-H010-zero-eighth-actual-control-in-the-intermediate-material-space/output/fields/i08/original_embedded_state.json",
+      "bytes": 8622,
+      "sha256": "a7feb8a6130fac6e22490de971688298c5a77f627df6c8f1aad007ab693af9fc"
+    },
+    "progress": {
+      "ref": "6286db6d584bcf26067d0ef3f88a34c5e7166700",
+      "path": "results/runs/47651965168/extension-1-H010-zero-eighth-actual-control-in-the-intermediate-material-space/output/fields/i08/correction/progress.json",
+      "bytes": 8321,
+      "sha256": "481f25aede5d4cd8b0d0648d59c4c127dbc6f0f9aa4d5b3c8bcd5687b43fefb6"
+    },
+    "fine": {
+      "ref": "6a5ebd6a72b9d36f7b257d461c3633c8eceb0f3c",
+      "path": "results/source_receipts/H010_fixed0_eighth_actual_membrane_control_and_remaining_spatial_errors_4f20805d.json",
+      "bytes": 34854,
+      "sha256": "6343cd2ea451d5969095fe85cc5a1dcd9c1b499627f0b6822af5292ab7a65d91"
+    },
+    "coarse": {
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "path": "results/runs/47191054342/extension-1-H150-h010-actual-L2-positive-i3-to12/output/points/H150_h010-a0-i08/point_result.json",
+      "bytes": 7854,
+      "sha256": "09a92422ab896f3a5033df6b1093e458b6ea7d29b5146d001f1d18095fd0d03d"
+    }
+  }
+}

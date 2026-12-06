@@ -1,0 +1,14 @@
+{
+  "name": "read-H020-90-actual-full-and-zero-fields-and-original-source-banks",
+  "script": "read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "{task}/parameters/read_H020_fixed90_two_actual_selected_controls_and_saved_material_fields_4f20805d.json",
+    "--request-sha",
+    "d0e58f14ec86a637d8a6ef3553642a2493c0c8920218d2a8d5b058147270d748"
+  ]
+}

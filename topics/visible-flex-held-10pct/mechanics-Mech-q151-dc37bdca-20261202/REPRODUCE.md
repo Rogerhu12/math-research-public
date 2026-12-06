@@ -378,3 +378,22 @@ node scripts/receive_a30_K81_M13_measured_added_work_at_the_two_connected_M11_en
 ```
 
 本批四个计算入口和逐项参数、计划SHA-256列于 `results/source_receipts/public_batch_281_sources_4f20805d.json` 的 `jobs`；工作流入口为 `parameters/extension_jobs_4f20805d.json`。H4/H8两个任务共用 `amplitude_H040_H080_saved_positive_controls_with_their_original_source_rows_4f20805d.py`，分别使用各自厚度参数文件。只能从原有完整材料源与已保存的x/g继续；恢复文件必须与原归档逐项相符。H2/60中间离散只计算i0，原3045第81步仅作比较。H2返295°调用原物理计划与独立试探注册；完成的积分块保留完整梯度和N·mm分项能量，在整源完成后才转换为J。不要将部分积分和、未完成控制或M13同场虚功当作新的收敛平衡场。
+
+
+### 第282批：H010零方位i8三层原数据接收
+
+在本工程目录中，按实际参数文件读取原件并指定输出文件：
+
+```sh
+node scripts/receive_H010_fixed0_eighth_control_at_the_three_measured_material_levels_4f20805d.mjs parameters/H010_fixed0_eighth_control_at_the_three_measured_material_levels_4f20805d.json /tmp/q151-H010-zero-i8-three-levels.json
+```
+
+接收器核对10份整原件及其字节、SHA-256，并分别给出双源、2985→3009、3009→3045的原比较。膜能的i8−i24列保持膜能含义。H020/60 i0入口修复只改动态模块绑定，原参数文件及计划SHA-256继续使用；修复前的不可执行入口与对应运行记录保留在原提交中。
+
+H010/45两个实际3045场的接收器以工程目录为参数，输出标准JSON：
+
+```sh
+node scripts/receive_H010_fixed45_full_amplitude_and_fourth_control_at_the_measured_3045_fields_4f20805d.mjs .
+```
+
+六个作业的入口、参数与计划SHA-256见 `results/source_receipts/public_batch_282_sources_4f20805d.json`。两个纯读入口不调用新平衡求解或材料积分；H4返105°入口直接恢复原有压力窗定义并继续原两表面峰细化；H2返295°缺失的诊断日志不用于跳过候选计算。此前#281对诊断日志保存状态的描述以本批实际归档检查为准。

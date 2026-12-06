@@ -22,7 +22,7 @@ def inputs(a,p,tmp):
     # The signed endpoint archive contains the original source rows and the subsequently relaxed 3045 field.
     # Use the first row only after checking the old displacement and the full force identities on both rules.
     fixed=previous.translation.translated(previous.inputs,[
-        ('radial.sha(Path(curve.__file__))','radial.sha(Path(owner.__file__))'),
+        ('radial.sha(Path(curve.__file__))','radial.sha(Path(producer.__file__))'),
         ("p['curve_plan'][1] in manifest['job']['args']","p['original_resume_plan'][1] in manifest['job']['args']"),
         ("('H010',.1,30)","('H020',.2,60)"),
         ("base['plan']==p['curve_plan'][1]","base['plan']==evidence['producer_plan'][1] and contract==evidence['contract']"),
@@ -32,7 +32,7 @@ def inputs(a,p,tmp):
         ('controls=dict(degree=30,target_mm=', 'controls=dict(degree=60,target_mm='),
         ('(24,60) and bank[\'missing_old_g\'].shape==(24,2985)',
          '(2,60) and bank[\'missing_old_g\'].shape==(2,2985)'),
-    ],owner=owner,IDS=IDS,evidence=evidence)
+    ],producer=owner,IDS=IDS,evidence=evidence)
     fields,base,plan=fixed(a,p,tmp)
     v=fields[0];f=v['fine']['actual_field']
     require(f['iteration']==81 and f['x_sha256']==p['fine_x'] and f['g_sha256']==p['fine_gradient']

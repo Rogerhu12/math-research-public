@@ -39,5 +39,15 @@
       "bytes": 19710,
       "sha256": "7b03539922e2d253e4254216e62f246bd9e0c29998b9ab76e0014dc7b85e47a5"
     }
+  },
+  "actual_archive_diagnostic": {
+    "source_run": 47656453667,
+    "job_id": 146103913497,
+    "failure_sha256": "4a9c1b45c4d371ae9504b4d76720efc8ecd93a854b413d1765e1b5ef26790dad",
+    "archive_id": 15991205848,
+    "archive_bytes": 4123,
+    "archive_sha256": "2b049341c81df1061183d5f0ce58c6dcc5a3a02738a7040c468104061a3cd4a7",
+    "type": "KeyError",
+    "missing_member": "peak_field/fine_trials.jsonl"
   }
 }
