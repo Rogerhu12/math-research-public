@@ -9,7 +9,7 @@
 
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**（06:59再读未变）。私QUEUE08:00实读blob **a335682226ea297e2384f9d712f60d01e6a0d739**，本会话/2026-12-02进行中，每次native还核本行。每pull/NFF查两README，变只读diff即遵守/记SHA；不force，QUEUE旧比例不覆盖题.1。
 
-**当前native47613691552/J145968896822**，成功真实双pull bootstrap后才退旧47593144738；每20min实际双partial clone/pull/NFF重基推。trigger **c909ad362db5bfc815e91c8a97c8f36a95c1eaea**、wf **d90f5670**，源 **8ae463c0/2470ecfe**；320min，**10:45 UTC前接替**。无电脑/attach，根§8小UTF8 API＋授权Actions，PAT未用/存。第13/14共享403已恢复；第15 **08:11:20–08:30:49** 恢复，中央退避探测；原科学/native不重触。
+**当前native47637481202/J146043899414**，10:17新双partial clone/pull及README/QUEUE核实成功后才退旧47613691552（已cancelled）；每20min真实双pull/NFF重基推。trigger **8a7d8e9c766b61d88ef8499f736ca74716a02648**、wf **20612856**，原授权源 **8ae463c0/2470ecfe**；320min至约15:38，**15:20 UTC前接替**。无电脑/attach，根§8小UTF8 API＋授权Actions，PAT未用/存。第15共享40308:11–08:30已恢复；原科学不重触。
 
 H<10KB/open<30KB/MD<100KB，ownlog≤5行，数组工件。[本次前态](notes/2026-12-06-handoff-before-the-global-floor-curtain-balls-and-the-exact-opposite-Enneper-balls.md)保留全父/旧源和历史链。三agent持续，global管GAPS。
 
