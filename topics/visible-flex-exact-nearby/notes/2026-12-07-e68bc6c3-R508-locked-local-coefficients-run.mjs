@@ -30,7 +30,7 @@ const liouville=priceTurningLiouville(runtime,cache.metricData,roots,mean,2048);
 liouville.clock=cache.timesSha256;
 save('locked-turning-liouville-receipt',liouville);
 const Q=1n<<128n,ceil=(a,b)=>(a+b-1n)/b;
-const q=x=>{const v=I(x);return ceil(v[1],1n<<32n);};
+const q=x=>I(x)[0]/(1n<<32n);
 const abs=r=>BigInt(r[1])>-BigInt(r[0])?BigInt(r[1]):-BigInt(r[0]);
 const tests=[];
 function gate(name,value,bound){tests.push({name,valueQ128:String(value),strictBound:bound,pass:value<q(bound)});}
