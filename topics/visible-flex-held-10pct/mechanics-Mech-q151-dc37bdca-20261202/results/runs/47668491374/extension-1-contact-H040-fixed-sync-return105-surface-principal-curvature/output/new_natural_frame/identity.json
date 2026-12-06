@@ -1,0 +1,117 @@
+{
+  "owner": {
+    "endpoint": "3e32c3b026a4d2061c74c138cbc74a88116b006bf0856325dd50207768b96ba5",
+    "x": "2daca992ecbf8a620c3417dd9081462f7becca6aaab01b1c1cfad20179fd506e",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "operator": "5b8ca6960ec060097e175fbb2401f770aac36d2aa387e1bed728a48579236d1a",
+    "source": "g5t512",
+    "material_windows": [
+      {
+        "label": "exterior_principal_curvature",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.003320801162726951,
+          "u": 5.995166210728244
+        },
+        "sigma0": -0.003320801162726951,
+        "u0": 5.995166210728244,
+        "radius_mm": 0.7678103859157613,
+        "radius_to_equivalent_active_disk": 1.0,
+        "g_sigma_sigma": 3706.4568630079266,
+        "g_sigma_u": -5.882048915648172e-10,
+        "g_u_u": 3706.459642347286,
+        "sigma_bound": 0.012611725436328443,
+        "principal_quadratic_coefficients": [
+          0.010035762684280582,
+          -0.19934940332617387,
+          0.9899642373157197
+        ]
+      },
+      {
+        "label": "interior_principal_curvature",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.009581051428677243,
+          "u": 2.8486023231036355
+        },
+        "sigma0": -0.009581051428677243,
+        "u0": 2.8486023231036355,
+        "radius_mm": 0.7678103859157613,
+        "radius_to_equivalent_active_disk": 1.0,
+        "g_sigma_sigma": 3706.4568629910855,
+        "g_sigma_u": -3.050198046853322e-10,
+        "g_u_u": 3706.5236138326622,
+        "sigma_bound": 0.012611725436357095,
+        "principal_quadratic_coefficients": [
+          0.9456795359299591,
+          -0.4532979208125997,
+          0.05432046407004108
+        ]
+      }
+    ],
+    "A": "984ccee5ed648d764ea8d6689a3c833697f564fb4c1d67d7aaa21d784a2885a4",
+    "W": "17325af1a79b759c286a988bfcb5937a8d4cb04d02733181a97ea69fe17c0c67",
+    "H0": "1784e40e2ebb2608f56d658dfdb08c35dee0e305b6a4560f35075f60f5bd5b4c",
+    "plan": "8211d1c04f5dbf79930eb28681f6ca56cedc7e3f8d14381794cc277c0caea5c1"
+  },
+  "info": {
+    "common_native_metric": true,
+    "native_schur_eigenvalues": [
+      6.769524734691566e-06,
+      2.3271148278649326e-05,
+      4.9313990250264155,
+      10.9866020532636,
+      17.641941927007135,
+      26.80944939220136
+    ],
+    "native_resolution": 4.54371727174089e-11,
+    "original_A": "984ccee5ed648d764ea8d6689a3c833697f564fb4c1d67d7aaa21d784a2885a4",
+    "original_W": "17325af1a79b759c286a988bfcb5937a8d4cb04d02733181a97ea69fe17c0c67",
+    "original_H0": "1784e40e2ebb2608f56d658dfdb08c35dee0e305b6a4560f35075f60f5bd5b4c",
+    "full_natural_HVP_relative": [
+      6.077240768175682e-16,
+      5.414012418875692e-16
+    ],
+    "scope": "Literal old columns and all 36 physical fields are retained. When the original native reference cannot separate them, the G5 local reference is used and common-native metric resolution remains open."
+  },
+  "arrays": {
+    "cross": {
+      "path": "reference_arrays/cross.npz",
+      "npz_sha256": "bde0056e5c06a37f374a8fa5f242d69ddc390427ca26b1936ab1a20b883225e0",
+      "raw_sha256": "6a56a089767921e0ff84ae265458600b5702692de50831df442bd9d46cc60f7e",
+      "shape": [
+        651,
+        6
+      ]
+    },
+    "small": {
+      "path": "reference_arrays/small.npz",
+      "npz_sha256": "f766d22fded3f5f55aa65630782155cde376ce1759a6423bf5e920e49aeafc3e",
+      "raw_sha256": "5a6e7ce0023e2f28f534b0b49804b499f104b59f69ff2536093a3829f3ff8923",
+      "shape": [
+        6,
+        6
+      ]
+    },
+    "local": {
+      "path": "reference_arrays/local.npz",
+      "npz_sha256": "7408b00d9aecd93cfc3c70312b312075aeab0604c5e3638199a7cf42e075f03f",
+      "raw_sha256": "1d9ec80052aa8fb6d64dc9a4513a3d7ffd894cf70741f27e6980effe1cb81b13",
+      "shape": [
+        6,
+        6
+      ]
+    },
+    "top": {
+      "path": "reference_arrays/top.npz",
+      "npz_sha256": "9c07ec9060c0102c9190507841d4646d3c0399fb33701c31f3822f38bd7ad7ae",
+      "raw_sha256": "37967844b16390281220236c445a445f56378ff4f8f8f77afab141151b02b0e8",
+      "shape": [
+        651,
+        6
+      ]
+    }
+  }
+}

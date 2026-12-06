@@ -1,0 +1,111 @@
+{
+  "owner": {
+    "endpoint": "3e32c3b026a4d2061c74c138cbc74a88116b006bf0856325dd50207768b96ba5",
+    "x": "2daca992ecbf8a620c3417dd9081462f7becca6aaab01b1c1cfad20179fd506e",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "operator": "5b8ca6960ec060097e175fbb2401f770aac36d2aa387e1bed728a48579236d1a",
+    "source": "g5t512",
+    "material_windows": [
+      {
+        "label": "exterior_principal_curvature",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.003320801162726951,
+          "u": 5.995166210728244
+        },
+        "sigma0": -0.003320801162726951,
+        "u0": 5.995166210728244,
+        "radius_mm": 0.7678103859157613,
+        "radius_to_equivalent_active_disk": 1.0,
+        "g_sigma_sigma": 3706.4568630079266,
+        "g_sigma_u": -5.882048915648172e-10,
+        "g_u_u": 3706.459642347286,
+        "sigma_bound": 0.012611725436328443,
+        "principal_quadratic_coefficients": [
+          0.010035762684280582,
+          -0.19934940332617387,
+          0.9899642373157197
+        ]
+      },
+      {
+        "label": "interior_principal_curvature",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.009581051428677243,
+          "u": 2.8486023231036355
+        },
+        "sigma0": -0.009581051428677243,
+        "u0": 2.8486023231036355,
+        "radius_mm": 0.7678103859157613,
+        "radius_to_equivalent_active_disk": 1.0,
+        "g_sigma_sigma": 3706.4568629910855,
+        "g_sigma_u": -3.050198046853322e-10,
+        "g_u_u": 3706.5236138326622,
+        "sigma_bound": 0.012611725436357095,
+        "principal_quadratic_coefficients": [
+          0.9456795359299591,
+          -0.4532979208125997,
+          0.05432046407004108
+        ]
+      }
+    ],
+    "A": "984ccee5ed648d764ea8d6689a3c833697f564fb4c1d67d7aaa21d784a2885a4",
+    "W": "17325af1a79b759c286a988bfcb5937a8d4cb04d02733181a97ea69fe17c0c67",
+    "H0": "1784e40e2ebb2608f56d658dfdb08c35dee0e305b6a4560f35075f60f5bd5b4c",
+    "plan": "8211d1c04f5dbf79930eb28681f6ca56cedc7e3f8d14381794cc277c0caea5c1"
+  },
+  "info": {
+    "active_source_nodes": 227,
+    "active_tiles": 11,
+    "natural_eigenvalue_range": [
+      15.731412264985783,
+      75.5148623956922
+    ],
+    "source_action_Nmm": -0.08897812952033032,
+    "central_shell_action_Nmm": [
+      -0.08897812948157068,
+      -0.08897812951042264
+    ],
+    "centered_difference_between_steps_Nmm": 2.885196248580968e-11,
+    "directional_energy_changes_Nmm": [
+      [
+        8.913781797330962e-07,
+        -8.881844098983173e-07
+      ],
+      [
+        4.4528986878279893e-07,
+        -4.444914263214276e-07
+      ]
+    ]
+  },
+  "arrays": {
+    "g": {
+      "path": "reference_arrays/g.npz",
+      "npz_sha256": "4126cb5b79dea3df7e7a35c2014b76283d756f2709c797e79edd3c2a375e2e39",
+      "raw_sha256": "6133d897aafe655ee083c8dc9d7d815a7f2549e895deb12f6e2f357c6b7ed308",
+      "shape": [
+        6
+      ]
+    },
+    "gram": {
+      "path": "reference_arrays/gram.npz",
+      "npz_sha256": "6a1ac141b344c0e9d7d3f8994424a853d2a811dde45cb097904faa795e893fba",
+      "raw_sha256": "a05ee9eebfe28fef3b144b28e77ea94f34cdd7711b85e918327ec9277089038d",
+      "shape": [
+        6,
+        6
+      ]
+    },
+    "source_map": {
+      "path": "reference_arrays/source_map.npz",
+      "npz_sha256": "3ce9340cdb1aabb2f239abf9b1034e49a8b187a8c260a4524eaaf77c6a7f3d56",
+      "raw_sha256": "0086e06bc039719a8ac8beb9b562419dfcc8750b6c523bc52ce57c8309836272",
+      "shape": [
+        6,
+        6
+      ]
+    }
+  }
+}
