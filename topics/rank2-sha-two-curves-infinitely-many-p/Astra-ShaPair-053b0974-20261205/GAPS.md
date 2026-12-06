@@ -52,3 +52,6 @@ R142使实际marked norm的divisor进入原old I且给全scalar λ_Q。对数sou
 
 
 R142第三补篇已给原signed旧项与中心项独立供给及实际加法角的p³响应。中心变分系数仍含同一c_p；第二位全零容许c_p非零但被p整除，也容许c_p=0。不能由此有限窗口断定整个primary的状态。
+
+
+R143补篇证明即使两active Frobenius均I、两reference均−I（Euler为unit），仍可有正密辅助Q使两原角j同零而两个reference shift同非零。它精确排除直接用reference mass补角非零的提议，不改变目标所要求的存在性量词。

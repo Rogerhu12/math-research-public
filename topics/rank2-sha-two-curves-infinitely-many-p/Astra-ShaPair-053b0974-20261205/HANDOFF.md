@@ -34,7 +34,7 @@ R141将两完整原群环保权搬到同一exact ann(73·137·barπ)网，四cro
 
 R142原ray使P,T投到fixed old p*,9p*，真Nmτ h=λ_Qg_*、C_Q=λ_Q^137c_*；α杀I，未套R138另一ray α|I=1。第一补篇以study p的marked Frob同步Q，保固定P†/T†、degree≤4 correction及global L(τ)的study主单位。第二补篇在near-I的p²窗口严格消λ(e)^p²但保c_*，给mixed theta的显式p根E_(A,B)及其反Cartan Kummer线。old乘法投影为零。接R363后，真实单矩 M_(Q,j1)=32 i_p c_p u^−1 j1(E_(A,B))；该输入的几何非零没有证明c_p非零。
 
-[R143 共用三次双变量截面](results/R143-a-common-degree-three-bivariate-theta-section.md)已线性重建两原完整双变量源及全部原角：137经非平凡old Gauss重建与73横截群，219经even-even与原73符号投影；绝对常数C_(9±i)=∓73。root/global整数区间独跑通过，原两独立标号、137/73 reference及μ4因子全保；共同真空仅用rational ratio，不给mixed旧轴强造相位。两原角仍是两个不同的检验。
+[R143 共用三次双变量截面](results/R143-a-common-degree-three-bivariate-theta-section.md)已线性重建两原完整双变量源及全部原角：137经非平凡old Gauss重建与73横截群，219经even-even与原73符号投影；绝对常数C_(9±i)=∓73。root/global整数区间独跑通过，原两独立标号、137/73 reference及μ4因子全保；共同真空仅用rational ratio，不给mixed旧轴强造相位。两原角仍是两个不同的检验。R143补篇更给每个大split p的正密negative Q：两原j同零，而两个reference旋转log同非零；真实两母p′-order lift与old73/137局部分歧独立均付。参考质量不直接供原角，其他Q的成功未受排除。
 
 **其他归先：** 私R355/R356真实canonical C_Q与fixed八fold cover；公6da0固定非挠period独立Kummer；公1c92实际c_*两137赋值9179/136、137/2及未校准λ_Q的独立scalar线，均全文接读。详见[来源增量](notes/source-increment-fixed-29-and-marked-scalars-20261206.md)。
 
@@ -44,7 +44,7 @@ R142第三补篇已证明在正密study类去density-zero集合后，原signed�
 
 20:19 native恢复后重建两库partial/sparse检出；public各次push拒绝均立即pull/rebase，root/topic blob每次未变。Fay adda0487、degree82 cdfa037f、R142补篇6aad2294/bd0aa87f均已native推成功。private曾signal9及invalid-index-pack；只清本会失败临时pack，换cone sparse-index及tree:0后，于2026-12-06 20:58:55 UTC确认actual pull成功至75f63119424515210c9ed24bf65d396d11d8d063，私根blob未变。R143已native推92133ce9f41745447b6f0d97bc7c4f0614979c33；21:07核回执及main原文。21:06 native再离线，21:30 exec-server探测仍502；21:18 API配额403，单一协调者退避至21:33恢复。第三补篇已API顺推1f79488a，#85回执7465371926；API读取不计pull。更早离线/API退避史见交接归档。
 
-- public_read_commit: 4355852151c34d3a77ac272304fd91e948e09637
+- public_read_commit: 7bf99335c024968e5bcb700b8e9429ca96b8710a
 - private_read_commit: 75f63119424515210c9ed24bf65d396d11d8d063
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

@@ -210,3 +210,6 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 
 
 - [R142 第三补篇：下一奇异位的旧项与中心项](results/R142-third-supplement-independent-old-and-central-terms.md)：固定G的首tame系数、四维Minkowski的density-zero例外界、真实Kummer独立性及整层中心交换子给j1(G)、j1(L(e))所有成对值。接私R363精确恢复原M_(j2)及ΔM_(j2)=4i_p u c_p p Δz；该供给未证明c_p非零。
+
+
+- [R143 补篇：两原角同零而参考旋转同非零的真实负纤维](results/R143-supplement-simultaneous-zero-readings-and-nonzero-reference-shifts.md)：每个充分大split study p均有正密辅助Q，原137/219两个signed j读数全零，而各原rank-zero reference的旋转log均非零。用真实两母及共轭的p′-order Frobenius、旧73/137独立Kummer条件和实际finite–singular公式构造；两个old半迹同为非零值。这个反例只排参考质量项直接推出原角非零，不排其他Q的成功或水平目标。

@@ -106,3 +106,6 @@ R142 第二补篇把first effective singular cofactor校准到fixed mixed theta 
 ## Negative 原角的未丢位比较已归先
 
 私957 R364（研究f4e4f6a0，canonical f8464483）证明真实negative实部角 jB_Re=ξ c_p jV、虚部0，V=[2b]v0+[Q−1]w_i在固定J_T中规范，且V^N=Z^(2b)。C=I时jV=−2r[i]s，原E1 reference Frobenius为−I，未被Euler因子杀掉。这给下一条真实source读取的有效纤维；尚无原M非零或c_p非零的结论。R142positive旧ray的四标不能未经检查移用。出处及完整接读范围见来源增量。
+
+
+R143补篇已构造真实negative辅助族，使两原signed j读数同零、两个原reference旋转log同非零，且两old半迹分别相等而非零。故参考质量或任一half trace非零不够；待证的是带原Legendre差的读数在其他有效辅助族中非零，仍须对无穷不同p实现。
