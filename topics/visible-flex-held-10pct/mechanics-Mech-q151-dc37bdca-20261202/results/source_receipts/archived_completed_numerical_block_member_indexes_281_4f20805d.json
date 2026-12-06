@@ -1,0 +1,306 @@
+{
+  "schema": "q151-completed-fold-block-member-locations-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "0c1339b9f419f1130b796f7d8e03ef142797256e",
+  "original_archives": {
+    "extension-1-a90-h00218-connected-minimum-from-actual-middle-negative-reaction": {
+      "id": 15915001513,
+      "name": "q151-extension-47466863228-1-a90-h00218-connected-minimum-from-actual-middle-negative-reaction",
+      "bytes": 860096038,
+      "sha256": "7de61c077d6dd3a845f643dc59b883513f811fc583dfcae67372f3734cd9294a",
+      "head": "151fd715efa147fbc8f3c538fac0ae7d0bffd122",
+      "expired": false
+    },
+    "extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction": {
+      "id": 15919972817,
+      "name": "q151-extension-47466863228-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction",
+      "bytes": 2149544365,
+      "sha256": "0ffa2dbc183cf24929ad1a90d9f199fc9c50cde9ccff9e4d7956dcc1537cd8e8",
+      "head": "151fd715efa147fbc8f3c538fac0ae7d0bffd122",
+      "expired": false
+    },
+    "extension-1-a60-M9-original-affine-101-wall-from-measured-two-source-fold": {
+      "id": 15978973200,
+      "name": "q151-extension-47615121425-1-a60-M9-original-affine-101-wall-from-measured-two-source-fold",
+      "bytes": 432844780,
+      "sha256": "779ea6e3ed91d1837a25d4a7e36299033046a52c674061b695e668831da5b2af",
+      "head": "36f9c3625126a901552da587bc98bfba64c6f2a0",
+      "expired": false
+    }
+  },
+  "scope": "Full source-block member indexes from the finished 90-degree connected well and saddle and the 60-degree positive wall. Each original Git document, block count and numerical archive is independently identified.",
+  "files": [
+    {
+      "path": "results/runs/47466863228/extension-1-a90-h00218-connected-minimum-from-actual-middle-negative-reaction/output/points/section-001/G3/states/blocks/full_section/index.json",
+      "bytes": 48198,
+      "git_blob": "7737ee302575a23aadb95ce6deacc14bd1a2d132",
+      "sha256": "9203ff0a274cb1dc5180e3830d2124d6980434bdda42971634fe54c4aa39454b",
+      "git_mode": "100644",
+      "record_type": "completed_fold_chunk_manifest",
+      "index_schema": "q151-source-fold-blocks-v1",
+      "blocks": 328,
+      "source_contract": "6cb60fd85dc8b13f258e504d9edd9485458c7013d5b69bc6a40256f30294ab0a",
+      "archive_id": 15915001513,
+      "pointer": {
+        "bytes": 491,
+        "git_blob": "7e389354d655e27de27ac7bebe5780b009c32550",
+        "sha256": "2cbf61a95b993c90e75d2b5bfed01797511b76b9278cc140717b80ed141e235d"
+      }
+    },
+    {
+      "path": "results/runs/47466863228/extension-1-a90-h00218-connected-minimum-from-actual-middle-negative-reaction/output/points/section-001/G5/states/blocks/full_section/index.json",
+      "bytes": 48198,
+      "git_blob": "2a27771776aa12056a5ffa70fd115ff1efb0983e",
+      "sha256": "9b08ff63aa3ff2196d46446ed70b8d9546251ea63dcecfe43019e44228b91fc8",
+      "git_mode": "100644",
+      "record_type": "completed_fold_chunk_manifest",
+      "index_schema": "q151-source-fold-blocks-v1",
+      "blocks": 556,
+      "source_contract": "c17fdd3940644d404eb4b65588bef9098f0dd3b5a2bc924a701d66c05036d8a6",
+      "archive_id": 15915001513,
+      "pointer": {
+        "bytes": 491,
+        "git_blob": "9f1ec622d47e83dada79f6896de593edd88f21f1",
+        "sha256": "fa74ebbc6901e422ed2d152c9b38dce0bc0484e7ed4939b381bfc65aa5abb233"
+      }
+    },
+    {
+      "path": "results/runs/47466863228/extension-1-a90-h00218-connected-minimum-from-actual-middle-negative-reaction/output/points/section-002/G3/states/blocks/full_section/index.json",
+      "bytes": 48198,
+      "git_blob": "f6ebf2ade4f4663b825a81b12ed454528aa8afb8",
+      "sha256": "87687e214007b88ecb0870a6d7d7cc47dae136baee2dca0604c10d210f744bca",
+      "git_mode": "100644",
+      "record_type": "completed_fold_chunk_manifest",
+      "index_schema": "q151-source-fold-blocks-v1",
+      "blocks": 328,
+      "source_contract": "62d69face3057b0d39a50c908d427a051696b5a4152b5c8898044680e7a43f98",
+      "archive_id": 15915001513,
+      "pointer": {
+        "bytes": 491,
+        "git_blob": "1cf90062837d96dfe8235a6154aa66aeddf68d49",
+        "sha256": "5ab21863e7a154876373ec5d86576bb6ea8e7430ed11722869ebfe11e245ff0a"
+      }
+    },
+    {
+      "path": "results/runs/47466863228/extension-1-a90-h00218-connected-minimum-from-actual-middle-negative-reaction/output/points/section-002/G5/states/blocks/full_section/index.json",
+      "bytes": 48198,
+      "git_blob": "b5af0a5c2ebd82da77481c8e4534638aaad002a7",
+      "sha256": "81590f6847cf6a079d4dc1960f3ca5c4c28379e6f4276dcc4a7a8a683f2bad4d",
+      "git_mode": "100644",
+      "record_type": "completed_fold_chunk_manifest",
+      "index_schema": "q151-source-fold-blocks-v1",
+      "blocks": 556,
+      "source_contract": "3c3809011ba4451e95b8a8f5de9241b20a2225c06f755b1a2646cda70a8dad5d",
+      "archive_id": 15915001513,
+      "pointer": {
+        "bytes": 491,
+        "git_blob": "50a38812377231fa182c82f11bf012bb28608338",
+        "sha256": "d78e36a25eacd4f58b0f8d832c9baf2da10495873f5a36d9edd02953adf22663"
+      }
+    },
+    {
+      "path": "results/runs/47466863228/extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction/output/points/section-001/G3/states/blocks/full_section/index.json",
+      "bytes": 48198,
+      "git_blob": "dd0c12028f337d5f46ad8af000f50eb1307dfeb4",
+      "sha256": "822068364888816066e5e093934c3a54a6ecb88066ba48516424a9344338e42f",
+      "git_mode": "100644",
+      "record_type": "completed_fold_chunk_manifest",
+      "index_schema": "q151-source-fold-blocks-v1",
+      "blocks": 328,
+      "source_contract": "79a11bf49908113fd20d191857809b931cf4ca0fcd201b917f05f4c9cfffd1ca",
+      "archive_id": 15919972817,
+      "pointer": {
+        "bytes": 490,
+        "git_blob": "1c3d464ec180df7b095fb807f66513675572ec12",
+        "sha256": "35e8f271f4269e0a399f48e36ec1137f4201dab452597a22a02f69f2162ca749"
+      }
+    },
+    {
+      "path": "results/runs/47466863228/extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction/output/points/section-001/G5/states/blocks/full_section/index.json",
+      "bytes": 48198,
+      "git_blob": "24596c03e8db243469f8539e4815e7044b7de7bf",
+      "sha256": "9ab6abd04dd0cf7ff1d7bc76e574853217311989dcd044c33103adfb6d00221e",
+      "git_mode": "100644",
+      "record_type": "completed_fold_chunk_manifest",
+      "index_schema": "q151-source-fold-blocks-v1",
+      "blocks": 556,
+      "source_contract": "e428afec03bb37f2747327f6ac5e618c0b157b833496abae91fe54089791c3c2",
+      "archive_id": 15919972817,
+      "pointer": {
+        "bytes": 490,
+        "git_blob": "2d3f2e68eca37973b2a622f77a2db13fdad4ccdd",
+        "sha256": "434271eba3c9bbbb51d28647de4e6ed6c0c0b15896185522077191166c4d4ce6"
+      }
+    },
+    {
+      "path": "results/runs/47466863228/extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction/output/points/section-002/G3/states/blocks/full_section/index.json",
+      "bytes": 48198,
+      "git_blob": "dd751670cbb83c25efab4e432c6c26fc9e88820c",
+      "sha256": "c5506bfd5b5090b215272a2ebb82a5f6c2dc0900598bd4697da0b9e24fb806ff",
+      "git_mode": "100644",
+      "record_type": "completed_fold_chunk_manifest",
+      "index_schema": "q151-source-fold-blocks-v1",
+      "blocks": 328,
+      "source_contract": "34dd5d70ae5f9096f646e844bf048d63000553ed12e368e013ed696a07ae8624",
+      "archive_id": 15919972817,
+      "pointer": {
+        "bytes": 490,
+        "git_blob": "93be06c707f9ea599247f2e2d165dec192a4d4fd",
+        "sha256": "d5d17f909678c4b3c98fa9d2676fc9e196da422ba7d669e8b640a92d58dd32e2"
+      }
+    },
+    {
+      "path": "results/runs/47466863228/extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction/output/points/section-002/G5/states/blocks/full_section/index.json",
+      "bytes": 48198,
+      "git_blob": "0f360d026d776b9bfc2db261b7eacc5fc66c47d4",
+      "sha256": "5ad32fb7f2dad41c9a4ccb7e0ab1ed075c6ebfaa25c0fc593efaa75376415ff7",
+      "git_mode": "100644",
+      "record_type": "completed_fold_chunk_manifest",
+      "index_schema": "q151-source-fold-blocks-v1",
+      "blocks": 556,
+      "source_contract": "a54e1d316f61e6f60861fc9ae97cfb68f064631996a2cfbe74f50b766a01f0a4",
+      "archive_id": 15919972817,
+      "pointer": {
+        "bytes": 490,
+        "git_blob": "1df1af8660ab21c1fa591d35e75a721c831139a9",
+        "sha256": "37896bcb40008c45c17ac98da782763d7fb383c2be35fc483dc84248feb24ca1"
+      }
+    },
+    {
+      "path": "results/runs/47466863228/extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction/output/points/section-003/G3/states/blocks/full_section/index.json",
+      "bytes": 48198,
+      "git_blob": "53291fedfbc2a3ee7dbf211ebf11f9d3b2fc3881",
+      "sha256": "facc5e36b580bd7f0cebc064652fd5628cf5038a84a782a46535265905d5f56c",
+      "git_mode": "100644",
+      "record_type": "completed_fold_chunk_manifest",
+      "index_schema": "q151-source-fold-blocks-v1",
+      "blocks": 328,
+      "source_contract": "ca3b9013e343aac54c00d5f4ae35d78032119230914fbc1a5787662b864a60fa",
+      "archive_id": 15919972817,
+      "pointer": {
+        "bytes": 490,
+        "git_blob": "6c10c1f2ef6730ab748ace9359a052baa9f2f2a3",
+        "sha256": "81a70df90d374ee2c84beb5343a57b77f53a418f35f756b7b46ef54abb9cf55a"
+      }
+    },
+    {
+      "path": "results/runs/47466863228/extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction/output/points/section-003/G5/states/blocks/full_section/index.json",
+      "bytes": 48198,
+      "git_blob": "1eb796c0aa057d92096588e778df3badd6a7152f",
+      "sha256": "11ada509590baf2293db635d22f6463c87ba09af84cfee5a35430ece0f3976aa",
+      "git_mode": "100644",
+      "record_type": "completed_fold_chunk_manifest",
+      "index_schema": "q151-source-fold-blocks-v1",
+      "blocks": 556,
+      "source_contract": "e72a86cf213cb1ec58901574428b855d26b1951a25699654bb3b3231546487d8",
+      "archive_id": 15919972817,
+      "pointer": {
+        "bytes": 490,
+        "git_blob": "8fd8d65bbb62fb6a68a2ea28a4b68466f4e8568c",
+        "sha256": "0b1c97e67c4070caa4fde83e4da3f39598356e42950e21b80458ca8fc94bb71a"
+      }
+    },
+    {
+      "path": "results/runs/47466863228/extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction/output/points/section-004/G3/states/blocks/full_section/index.json",
+      "bytes": 48198,
+      "git_blob": "f8014f9599a1e96fda6bccc6d6c137e624bc625b",
+      "sha256": "592a58a6f74cd1219d7e08373016a50b1523e08bab4331a77bcd4f6f4d9a49fc",
+      "git_mode": "100644",
+      "record_type": "completed_fold_chunk_manifest",
+      "index_schema": "q151-source-fold-blocks-v1",
+      "blocks": 328,
+      "source_contract": "0a208d58a4f192a93b27e795acb56fab1224d63764bf7fe4022178518a2a168a",
+      "archive_id": 15919972817,
+      "pointer": {
+        "bytes": 490,
+        "git_blob": "9d02ce414f1d3d8fcd3d6637a1bf77101d9127b2",
+        "sha256": "662f2a3226c5c2dc8ec326112f0e3863d0c7cbe72c695c999d66939ddd8e3eeb"
+      }
+    },
+    {
+      "path": "results/runs/47466863228/extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction/output/points/section-004/G5/states/blocks/full_section/index.json",
+      "bytes": 48198,
+      "git_blob": "b63a6fae7b4221cfef842c1cbe2ff47319d03e62",
+      "sha256": "ecba3a05b795eafbe2f39a3c1641872dc8024656d73808e5286459c4be77663b",
+      "git_mode": "100644",
+      "record_type": "completed_fold_chunk_manifest",
+      "index_schema": "q151-source-fold-blocks-v1",
+      "blocks": 556,
+      "source_contract": "dc972ad743fc14d733818adf81250a3a4a3e5fefa120c5b405b3629d962e740c",
+      "archive_id": 15919972817,
+      "pointer": {
+        "bytes": 490,
+        "git_blob": "42c58fe773ce83f7735cff4fc387097eb660411a",
+        "sha256": "695b0b8debb87210acb871f302344b92747240bfd6a2ba887f4940f2af082904"
+      }
+    },
+    {
+      "path": "results/runs/47466863228/extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction/output/points/section-005/G3/states/blocks/full_section/index.json",
+      "bytes": 48198,
+      "git_blob": "7118ef3c63dcb4bbdb89f5a6e93c9f6ce3c76ff0",
+      "sha256": "e1219740afab3d804e979d938dcfc502fda1c8e9040e46fdec55b345c8bdd155",
+      "git_mode": "100644",
+      "record_type": "completed_fold_chunk_manifest",
+      "index_schema": "q151-source-fold-blocks-v1",
+      "blocks": 328,
+      "source_contract": "8e14097bc8eac5a63d65958e4be69c7230436a011241232d8d21a330481ad53e",
+      "archive_id": 15919972817,
+      "pointer": {
+        "bytes": 490,
+        "git_blob": "91313319ec50354f4e93c2fe61c4db590aca04d2",
+        "sha256": "38f295058142b5a3bca6920a993dc63c0f8f076ec9dd32bc32c9715e4e9fa696"
+      }
+    },
+    {
+      "path": "results/runs/47466863228/extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction/output/points/section-005/G5/states/blocks/full_section/index.json",
+      "bytes": 48198,
+      "git_blob": "834611371e228a8a4a3a446a65aa15e7887aed84",
+      "sha256": "e142b89ef2dbeb0fda6f27ddc43dc7f4a98d9c3e5981ff9d686eace2afd6cce9",
+      "git_mode": "100644",
+      "record_type": "completed_fold_chunk_manifest",
+      "index_schema": "q151-source-fold-blocks-v1",
+      "blocks": 556,
+      "source_contract": "229b1d7ee00f1b539110982d3f29d588389d1f5972e2953ca4c0023b8f14f197",
+      "archive_id": 15919972817,
+      "pointer": {
+        "bytes": 490,
+        "git_blob": "88d5abf8ebf7592213dc21b82d51775d22fb6916",
+        "sha256": "cfa5907c6214c4bc96433997589d0d86ea442f6933871d7641852c2ad38b71a3"
+      }
+    },
+    {
+      "path": "results/runs/47615121425/extension-1-a60-M9-original-affine-101-wall-from-measured-two-source-fold/output/points/force-minimum-1/G3/states/blocks/full_section/index.json",
+      "bytes": 48198,
+      "git_blob": "e3416dc454106ba2f9b33fe36e8dd07b5e1ae5f7",
+      "sha256": "3a7a86d1b69c63db1f457598d20002e3bac24eb8312bcdf8f9a2f35fbce3e5aa",
+      "git_mode": "100644",
+      "record_type": "completed_fold_chunk_manifest",
+      "index_schema": "q151-source-fold-blocks-v1",
+      "blocks": 328,
+      "source_contract": "d5d57ab99b6e1c85e0c1dedb173b11ce48090e93451ec5c7f9151b87d69f988f",
+      "archive_id": 15978973200,
+      "pointer": {
+        "bytes": 491,
+        "git_blob": "4cbcd0f5ac37f9e144cb27c27ac33372f137dbcd",
+        "sha256": "99e31b252128f5f6312dde17edd4a69c9cb98add331b94972fd549db8afeaf47"
+      }
+    },
+    {
+      "path": "results/runs/47615121425/extension-1-a60-M9-original-affine-101-wall-from-measured-two-source-fold/output/points/force-minimum-1/G5/states/blocks/full_section/index.json",
+      "bytes": 48198,
+      "git_blob": "73b5bcce5680b56c3d636d4bb7fb49d26e2481c6",
+      "sha256": "0f9259f511e8717373ab5173600b1702d2c08dc3a05565a5e49bf275172db8a2",
+      "git_mode": "100644",
+      "record_type": "completed_fold_chunk_manifest",
+      "index_schema": "q151-source-fold-blocks-v1",
+      "blocks": 556,
+      "source_contract": "5c7106c10051806d6f92d9d6ecfbfcac3d2d71a5a93726789d7d1a3dfe18fbe7",
+      "archive_id": 15978973200,
+      "pointer": {
+        "bytes": 491,
+        "git_blob": "9fd333b5626403f6ca8f7f52215c097d55166a3e",
+        "sha256": "5daf0c56dbf16adbe7e98e6dba3cf0dce2889c1499c196456659e810e7f7c4c9"
+      }
+    }
+  ]
+}
