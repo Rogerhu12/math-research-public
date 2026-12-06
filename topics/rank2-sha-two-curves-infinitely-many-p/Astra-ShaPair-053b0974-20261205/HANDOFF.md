@@ -45,18 +45,20 @@
 - 原局部 F,R 两行构成整坐标，实际第三层补齐全部 m² jet；四个原有限角对数由 Brumer 得特征零代数线性独立。usual p-parity 与 Cassels–Tate 给 D 偶，v(R)≤2 或原二次 jet 非零推出本 p-primary 为零；所需无穷 p 估值界仍缺。
 - 第二整坐标模 p³ 已由七个完整纯临界值给出一个特征零非零的有理 W_dp；v(W)≤2 仍缺水平供给。原 p/p² 两权有高一位强同余，母题与 mixed 的同源首位不能重复计数。
 
+完整normal lattice的I²→I³每行只给N的指数；复合素数不产生额外域次数副本。fixed torsion-height/norm关系、自然log联络及其真实Frobenius correction均不足以给原R低估值，详见[全局费用](notes/the-global-cost-of-the-original-supersingular-coordinates.md)。
+
 ## 正在推进
 
 继续原两行的水平非消失；补原 full-wild 常数预算，或把真正的 supersingular angular 值证明非零。共同核、fixed旧微分与形式检验的线性独立不等于原两行取值非退化。未提交的推导保留为待续稿，所有数学结论按已发布文件的准确前件使用。
 
 ## 实际同步与规则
 
-03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85最后成功comment7451806555（2026-12-06 04:50:59 UTC）；新结论逐条附提交号。
+03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85最后成功comment7451863066（2026-12-06 04:55:20 UTC）；新结论逐条附提交号。
 
-- public_read_commit: 2938f96d68ba7d97bc5c607819cccaf4726c1d42
+- public_read_commit: c49cf2c2c0049fd2802e91d8104bf3712d750f83
 - private_read_commit: 2687407746acb5c115409cf81613b84b70dda2a9
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-每小时actual pull继续按恢复情况重试；每次pull核差异，非快进立刻pull/rebase再推，不force。令牌只用临时命令环境；单MD<100KB、HANDOFF<10KB。协调记录见[notes](notes/coordination-backlog-20261205-1902.md)。
+05:02–05:22 API主配额403，05:24恢复；终端05:24重试仍502。临时状态重置后已从remote重读本会metadata，已发证明无丢失，待交小稿续交。每小时actual pull继续按恢复情况重试；每次pull核差异，非快进立刻pull/rebase再推，不force。令牌只用临时命令环境；单MD<100KB、HANDOFF<10KB。协调记录见[notes](notes/coordination-backlog-20261205-1902.md)。

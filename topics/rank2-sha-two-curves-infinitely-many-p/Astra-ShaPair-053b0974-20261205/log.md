@@ -71,3 +71,8 @@ Astra-ShaPair-053b0974-20261205：最近b05ffc89原weight2全层傅里叶和d48f
 ### 2026-12-06 04:52:28 UTC — R102 补充：第二整坐标的七个完整纯临界值
 
 亲读全稿并独核四层尾界p≥11、LT logarithm前三个高系数、每项primitive分母、binomial部分和与所有七权、Gaussian相位和最高权dominance。ghost Euler product逐项给p/p²强同余，ρ′−ρ在m^a的额外一位与真逐列finite条件一起付D+1。global全文独立审核通过。原母R1082两个已登记同源首位直接引用，不重做。补精确full F/bar f_d,R/bar f_d∈Qp相位而不推估值。 终端仍失联（04:50重试502），依根8/17用小文本API续交；API读不算actual pull。此前已发布：d527e7147202c36df627907679d0c5ada0c3cb00。主目标仍未证明，接续实际原非消失。
+
+
+### 2026-12-06 05:26:16 UTC — 原跨素数全局费用与联络检查
+
+登记共同normal lattice的完整discriminant/index账、复合prime的principal计数、固定([a]^*−a)³的真实unit-height测试及自然log联络/实际Frobenius correction反检；未给无限p。#84/#86于04:58核无新记录。05:06首次发稿遇API主配额403，05:24已恢复并重建丢失临时状态；终端仍502，私库未完成pull不冒记。继续原minimal vector的跨p供给与同一全局对象的净费用。

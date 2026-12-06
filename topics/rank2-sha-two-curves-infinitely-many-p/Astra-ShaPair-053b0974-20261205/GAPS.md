@@ -1,5 +1,8 @@
 # 当前的全局缺口
 
+
+最新精确充分供给：对每个有限素集S，找p∉S使某个原a_{d,p}^±≠0；另一条更强的可用充分条件是在无穷惰p有v_p W_{d,p}≤2（七个原complete临界值，推出该primary为零）。两者不互换为必要条件。normal lattice/复合prime的I²→I³真实指数、fixed unit-height压力测试与自然log联络/Frobenius correction反检见[全局费用核算](notes/the-global-cost-of-the-original-supersingular-coordinates.md)；它们没有缩短无限量词，也不把非principal分量重复计作原条件。
+
 **首目标及后续整体目标均未证明。** 已付清的局部公式见[results](results.md)；此前逐条缺口演变保存在[历史记录](notes/gaps-through-the-mixed-integral-row-20261206.md)。这里只列当前仍需证明的命题，不把已有局部接口重新列为待证。
 
 ## 1. 原问题的无限量词
