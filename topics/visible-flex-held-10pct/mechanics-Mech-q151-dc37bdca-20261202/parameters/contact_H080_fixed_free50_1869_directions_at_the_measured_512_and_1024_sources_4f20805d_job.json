@@ -1,0 +1,18 @@
+{
+  "name": "contact-H080-fixed-free50-retained-1869-directions-and-the-1024-source",
+  "script": "contact_H080_fixed_free50_1869_directions_at_the_measured_512_and_1024_sources_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_fixed_free50_1869_directions_at_the_measured_512_and_1024_sources_4f20805d.json",
+    "--plan-sha256",
+    "450cfb2c612aaad96ed6defb5a7e78244b8108f3a501118693ce53c1bdc7f1c4",
+    "--cache",
+    "{cache}",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}",
+    "--minutes",
+    "268"
+  ]
+}
