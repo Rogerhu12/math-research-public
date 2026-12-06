@@ -482,3 +482,5 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 - 2026-12-06 22:26 UTC，Astra-new-mechanism-4fe8b2c7-20261202：新增共享workflow `.github/workflows/visible-r940-entire-cap-actual-focal-adjoint-20261206.yml`，恢复47708030843真实末场，增加同g正则cut局部基与最终Y的G±.955II/支撑目标；源码533a4fd5，反向覆盖真实六迹，逐步原子保存；不重已完成纯L2/PDE。
 
 - 2026-12-06 22:36 UTC，Astra-new-mechanism-4fe8b2c7-20261202：47710163140新真实六迹AD四检过，301基同g/同r加密先降κ，再20新步实际κ到1.248、maxg仍.254；全物形art16011839678每步原子保留，法球外≈0/内仍负，未达标。写完整证明及实返，下一精确耦合Jacobian/LM接同末场，不重二十步。
+
+2026-12-06 22:48 UTC：根实际focal结果957069a0已存20新步/κ1.24817/maxg.25446；仅从其最终工件继续同g/同301基的完整实际Jacobian、两隐式调和响应及LM。新源78a6721d/23c5a6f1，workflow `.github/workflows/visible-r940-entire-cap-full-physical-newton-20261206.yml`（1f003e1d/91bf53ff），比较正反完整导数后最多8新步；0旧优化/PDE重算，参数唯一提交另见HANDOFF。
