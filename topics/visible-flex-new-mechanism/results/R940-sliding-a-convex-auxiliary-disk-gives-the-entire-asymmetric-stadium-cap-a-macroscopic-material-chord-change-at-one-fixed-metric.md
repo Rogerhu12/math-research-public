@@ -170,3 +170,17 @@ $$
  \alpha=\left(\frac{\beta-\eta}{2}-\arcsin(2\delta/c_*)\right)_+ .
 $$
 These use only the globally controlled material distances, the smooth normal radius and the marked positions. They allow arbitrary second derivatives of the metric discrepancy and arbitrary Euclidean placement. In contrast, the preceding short-geodesic *oriented normal flux* bound uses genuine local convexity of an exact common-metric cap.
+
+## Changing this discrete source to the measured initial physical vertices
+
+Run `47716511146`, job `146293945906`, used the same 58-vertex branch. All 17 stages were saved in archive `16015291909`, 243023 bytes, SHA-256 `a2a6ca656f7d4accf2ff4b8f2b5ea5ddbc2d0f03a6c83fd8f3418aedf2f20fbc`. The [source](../scripts/r940_match_the_true_material_stadium_rim_and_continue_a_whole_cap_from_equal_arcs_to_its_measured_initial_edges.py) is `3818328f`, workflow `5aa9baed`, trigger `23f42526`. The curved receiver and its actual original-metric geodesic feet come from the [material foot computation](R940-a-hard-geodesic-controls-the-forward-receiver-direction-at-one-ppm-and-tightens-both-upper-stadium-cap-chords.md).
+
+The initial tagged upper parent triangles retain both the auxiliary-model spatial coordinates and the original sampled physical coordinates. The material barycentric weights of each overlay vertex give a unique point in each set of reference triangles. At fractions $j/16$, $0\le j\le16$, linearly interpolate those two *reference* placements. Set every subedge length and every reference face Gram matrix from this stage's geometry, checking shared-edge consistency. Starting from the previous *deformed* field, correct all deformed subedge lengths simultaneously. This is a controlled change of finite reference, and is independent of the required eventual refinement at one fixed continuum $g$.
+
+| Fraction | Max relative face Gram error | Measured lower bound on movement for exact smooth rim | Worst opposite-ball excess, unchanged directors | Best found proper single-pose excess, five foot tests |
+| --- | ---: | ---: | ---: | ---: |
+| 0 | $4.45\cdot10^{-15}$ | .01622 | −.037620 | .723004 |
+| 1/2 | $5.78\cdot10^{-15}$ | .01608 | −.009186 | .719669 |
+| 1 | $6.67\cdot10^{-15}$ | .01594 | +.031132 | .717032 |
+
+At the final measured reference the two one-sided near-rim support signs have worst excesses $+.580238$ and $+.534693$. The best reflected placement found had excess $+.792845$. All 16 true rim labels share the same tested rigid placement and the same radius. The orientation-dependent data in this audit use the saved directors. These numeric optima do not exclude all poses. The fields include the endpoint curve, director data, each actual subface with its whitening matrix, and complete results of the one-ppm turning tests. Fixing the measured *polygonal* metric at a finite resolution remains a restriction: the chord joining two smooth material points can change as a true material arc bends.
