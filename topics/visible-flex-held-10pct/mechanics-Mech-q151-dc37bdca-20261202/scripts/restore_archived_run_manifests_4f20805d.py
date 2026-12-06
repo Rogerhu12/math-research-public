@@ -148,6 +148,8 @@ def main():
                   "q151-early-family-probe-and-feasible-path-export-v1", "early_family_probe_export"),)
     catalogs += (("archived_early_measured_grip_refinement_details_4f20805d.json",
                   "q151-original-grip-refinement-detail-registry-v1", "grip_refinement_detail_export"),)
+    catalogs += (("archived_measured_H060_grip_refinement_spectra_4f20805d.json",
+                  "q151-held-refinement-spectral-export-v1", "grip_refinement_detail_export"),)
     export_manifests = []
     search_names = ("corrector_resume_cache_use.json", "material_increment_predictor.json",
                     "material_increment_preserved_source.json")
@@ -167,7 +169,11 @@ def main():
                 raise ValueError("Changed registered K17 path exports")
             export_manifests.extend(data["original_manifests"])
         if member == "grip_refinement_detail_export":
-            if hashlib.sha256(body).hexdigest() != "4f46c1123ed9e63e613fe22f117c6a933c73862d3bf7f4fa4571febde2c7b914":
+            digests = {"archived_early_measured_grip_refinement_details_4f20805d.json":
+                       "4f46c1123ed9e63e613fe22f117c6a933c73862d3bf7f4fa4571febde2c7b914",
+                       "archived_measured_H060_grip_refinement_spectra_4f20805d.json":
+                       "671993390b4bc79d6265636761c63c2557df7646b41239d3a5858d5fb061f441"}
+            if hashlib.sha256(body).hexdigest() != digests[filename]:
                 raise ValueError("Changed registered held refinement details")
             export_manifests.extend(data["original_manifests"])
         if member == "early_family_probe_export":
@@ -236,6 +242,18 @@ def main():
                        and name.name in {"result.json", "order20_result.json", "ritz_result.json"}
                        and item.get("git_mode") == "100644" and name.name == item["original_member"]
                        and item["manifest_path"] == "/".join(parts[:4]) + "/run.json")
+            if not matches:
+                spectra = {
+                    ("47224326225", "extension-1-contact-H060-out30-M28-finer-pads-source-roles", "current_fixed_spectrum.json"),
+                    ("47235743285", "extension-1-contact-H060-fixed-out30-M28-kp128-to-256-same-fine-pads", "current_fixed_spectrum.json"),
+                    ("47238973475", "extension-1-contact-H060-fixed-out80-M28-local-trials-at-actual-pressure-peaks", "local_loaded_spectrum.json"),
+                    ("47256585748", "extension-1-contact-H060-fixed-out80-36-pressure-directions-G5-512-to-1024", "angular_spectrum.json"),
+                    ("47284809603", "extension-1-contact-H060-fixed-out80-pressure36-actual-G5-2048-to-4096", "angular_spectrum.json")
+                }
+                matches = (len(parts) == 6 and parts[:2] == ("results", "runs")
+                           and (parts[2], parts[3], name.name) in spectra and parts[4] == "output"
+                           and item.get("git_mode") == "100644" and name.name == item["original_member"]
+                           and item["manifest_path"] == "/".join(parts[:4]) + "/run.json")
         if member == "early_family_probe_export":
             parts = name.parts
             matches = (len(parts) == 6 and parts[:2] == ("results", "runs")

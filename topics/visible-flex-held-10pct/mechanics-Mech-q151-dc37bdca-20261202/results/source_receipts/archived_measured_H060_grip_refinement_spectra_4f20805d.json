@@ -1,0 +1,195 @@
+{
+  "schema": "q151-held-refinement-spectral-export-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "9e08358fde088509885267cbca4f4399ba27c9ac",
+  "original_manifests": [
+    {
+      "path": "results/runs/47224326225/extension-1-contact-H060-out30-M28-finer-pads-source-roles/run.json",
+      "bytes": 5701,
+      "git_blob": "eb155e0ebe9fe0fa70eb7dad7cb338034d0c75fa",
+      "publication": "203c7faebe545b158f6eda7dd529995be60d8d36",
+      "sha256": "f99fb0a034bbe53dde8f1fdaff17f0d8e9bb857d5d1217a6210fc98f755a6c85"
+    },
+    {
+      "path": "results/runs/47235743285/extension-1-contact-H060-fixed-out30-M28-kp128-to-256-same-fine-pads/run.json",
+      "bytes": 5256,
+      "git_blob": "70f56da7f4722acccf8a1a89913a8847299856e5",
+      "publication": "3d2c31acd381c8bdb542d95bfbedebe3679dbcd1",
+      "sha256": "64dc4cf759d3deef6b356a594c0df95c878c5a3ddfa44d75d6644858e7caf4cf"
+    },
+    {
+      "path": "results/runs/47238973475/extension-1-contact-H060-fixed-out80-M28-local-trials-at-actual-pressure-peaks/run.json",
+      "bytes": 4986,
+      "git_blob": "a27de34a22b47413200cfbfc0a05956786844a9d",
+      "publication": "dde5310d130377d9d2f9420b3e6432ba2a7cf943",
+      "sha256": "e06ceaff059d9c39585e59f7659c1ee9d7f81014cf9b1788ccb9990f7e0604d6"
+    },
+    {
+      "path": "results/runs/47256585748/extension-1-contact-H060-fixed-out80-36-pressure-directions-G5-512-to-1024/run.json",
+      "bytes": 4581,
+      "git_blob": "32a07f5ba5981cbdd7da21ee947b8e7a1dc4d57a",
+      "publication": "0c5d7137bb54c8c3e9281a83284dd5bfb43108bb",
+      "sha256": "0beaccf8b937b62c1d5ccc0c62312d87d0c54b34b18e885ffa198e71b5da641c"
+    },
+    {
+      "path": "results/runs/47284809603/extension-1-contact-H060-fixed-out80-pressure36-actual-G5-2048-to-4096/run.json",
+      "bytes": 4292,
+      "git_blob": "0d16ae52132f9b33d4ce0a9b2c7e167fd60fe775",
+      "publication": "c13742af6ae1df9e9d90149307ea3f52335a0ef8",
+      "sha256": "c0c371b25efd49f906bb30610ef8035180ee6b5b9a04ee775581b33c15f66101"
+    }
+  ],
+  "files": [
+    {
+      "path": "results/runs/47224326225/extension-1-contact-H060-out30-M28-finer-pads-source-roles/output/current_fixed_spectrum.json",
+      "bytes": 118727,
+      "git_mode": "100644",
+      "git_blob": "6f33bff037961a0ffcc98680800635bf6cc11db0",
+      "sha256": "bb61076abbfa8a18f18f1d328d859dc39f0bb2701d22b258595c39b27f85e1ff",
+      "manifest_path": "results/runs/47224326225/extension-1-contact-H060-out30-M28-finer-pads-source-roles/run.json",
+      "original_member": "current_fixed_spectrum.json",
+      "pointer": {
+        "bytes": 1131,
+        "git_blob": "13593aa2ab5c8674a2886779be1a74a087256f8c",
+        "sha256": "97f8ab765b5bf95d0b58b9e5ddda0f0c6178cd5a7b835ecf7626914351962530"
+      },
+      "retained_siblings": [
+        {
+          "path": "results/runs/47224326225/extension-1-contact-H060-out30-M28-finer-pads-source-roles/output/fine_pad_summary.json",
+          "bytes": 44967,
+          "sha256": "b6e9b16c2b9f02d2aa0236f8f701393b160804d67ab522187b9af0ec190a99bc",
+          "git_blob": "d70df1e99560496d18c7d2b0d37d7ebec08aa9ab",
+          "spectrum_head": {
+            "dimension": 4113,
+            "classification": "resolved_positive",
+            "active_side_lowest": 0.03903302587125956,
+            "projected_inf": 0.0000022084913036124476,
+            "tolerance": 0.0002
+          },
+          "full_spectrum_sha256": "bb61076abbfa8a18f18f1d328d859dc39f0bb2701d22b258595c39b27f85e1ff"
+        }
+      ]
+    },
+    {
+      "path": "results/runs/47235743285/extension-1-contact-H060-fixed-out30-M28-kp128-to-256-same-fine-pads/output/current_fixed_spectrum.json",
+      "bytes": 118730,
+      "git_mode": "100644",
+      "git_blob": "85d8ad189ea18279969176401b6624a1cb1c5996",
+      "sha256": "4a24ba9dfe57f9e140a83137335f1f250ff7aaf1a331b7287691388852066815",
+      "manifest_path": "results/runs/47235743285/extension-1-contact-H060-fixed-out30-M28-kp128-to-256-same-fine-pads/run.json",
+      "original_member": "current_fixed_spectrum.json",
+      "pointer": {
+        "bytes": 1157,
+        "git_blob": "c0bad3c611c74f6c1851a57c5eacb4072508385e",
+        "sha256": "958c143c5e5f04f69a3f92cb7fed843477baae5dbad02597e219cffcb880965e"
+      },
+      "retained_siblings": [
+        {
+          "path": "results/runs/47235743285/extension-1-contact-H060-fixed-out30-M28-kp128-to-256-same-fine-pads/output/penalty_summary.json",
+          "bytes": 46411,
+          "sha256": "3d7080ad7d7490b413f20613993662b3a6420d697cfb207b7f5868fde177e249",
+          "git_blob": "9653de7f151d15ee56a7b4a2138c4e87006cfa3b",
+          "spectrum_head": {
+            "dimension": 4113,
+            "classification": "resolved_positive",
+            "active_side_lowest": 0.03387270223690705,
+            "projected_inf": 2.8089541359577197e-8,
+            "tolerance": 0.0002
+          },
+          "full_spectrum_sha256": "4a24ba9dfe57f9e140a83137335f1f250ff7aaf1a331b7287691388852066815"
+        }
+      ]
+    },
+    {
+      "path": "results/runs/47238973475/extension-1-contact-H060-fixed-out80-M28-local-trials-at-actual-pressure-peaks/output/local_loaded_spectrum.json",
+      "bytes": 119898,
+      "git_mode": "100644",
+      "git_blob": "49e272b56d513f608721f6fdaa33deb85f4e5308",
+      "sha256": "548f382cc82156a3815038ee4a513d5f8aa305f8fe8945204e8441b363ef31e5",
+      "manifest_path": "results/runs/47238973475/extension-1-contact-H060-fixed-out80-M28-local-trials-at-actual-pressure-peaks/run.json",
+      "original_member": "local_loaded_spectrum.json",
+      "pointer": {
+        "bytes": 1191,
+        "git_blob": "c83c6dbd0c54dbd6d9edb19817a9eed5c13481bd",
+        "sha256": "83d2175e1425288120b1bd7998a945218a87b9dbc80e9e2bb49ff2814865c695"
+      },
+      "retained_siblings": [
+        {
+          "path": "results/runs/47238973475/extension-1-contact-H060-fixed-out80-M28-local-trials-at-actual-pressure-peaks/output/footprint_summary.json",
+          "bytes": 63906,
+          "sha256": "e142ff35248a1749c7b4b97a49ee9716ea09c664d39d26e21f13eb4ef1312824",
+          "git_blob": "c3271b8dd1ec63c81be9f821edb0931e027b032d",
+          "spectrum_head": {
+            "dimension": 4149,
+            "classification": "resolved_positive",
+            "active_side_lowest": 0.0011406615885652545,
+            "projected_inf": 0.000008017037596785848,
+            "tolerance": 0.0002
+          },
+          "full_spectrum_sha256": "548f382cc82156a3815038ee4a513d5f8aa305f8fe8945204e8441b363ef31e5"
+        }
+      ]
+    },
+    {
+      "path": "results/runs/47256585748/extension-1-contact-H060-fixed-out80-36-pressure-directions-G5-512-to-1024/output/angular_spectrum.json",
+      "bytes": 119949,
+      "git_mode": "100644",
+      "git_blob": "4a1525b9527832011a1bc8c88641851bc162ccf8",
+      "sha256": "22900c287c6626fde96533c7b70bda8e2e0bcb6c800a97b92c136e8d6a2556ab",
+      "manifest_path": "results/runs/47256585748/extension-1-contact-H060-fixed-out80-36-pressure-directions-G5-512-to-1024/run.json",
+      "original_member": "angular_spectrum.json",
+      "pointer": {
+        "bytes": 1174,
+        "git_blob": "f7e5f0a3ae4503c18c02d4098a4831f49489dc4e",
+        "sha256": "c2c191034a3c4658161ad7e91fccf9d4aa203fc51f9011689b0a2e39db08c760"
+      },
+      "retained_siblings": [
+        {
+          "path": "results/runs/47256585748/extension-1-contact-H060-fixed-out80-36-pressure-directions-G5-512-to-1024/output/footprint_angular_summary.json",
+          "bytes": 62870,
+          "sha256": "15bb3b8700f50bef5015d0dc2c9e0e24e90eb14d592548e158b17cfda449a055",
+          "git_blob": "cdf41317807dad3df0cf16a6ef8b3891e6b9932e",
+          "spectrum_head": {
+            "dimension": 4149,
+            "classification": "resolved_positive",
+            "active_side_lowest": 0.0011397895295777044,
+            "projected_inf": 5.111813250469055e-8,
+            "tolerance": 0.0002
+          },
+          "full_spectrum_sha256": "22900c287c6626fde96533c7b70bda8e2e0bcb6c800a97b92c136e8d6a2556ab"
+        }
+      ]
+    },
+    {
+      "path": "results/runs/47284809603/extension-1-contact-H060-fixed-out80-pressure36-actual-G5-2048-to-4096/output/angular_spectrum.json",
+      "bytes": 119889,
+      "git_mode": "100644",
+      "git_blob": "05559f1b6a4371106005791a0cc8f9e695309c95",
+      "sha256": "f91af6d1278d176ce5546696365587391231f6f1ec720cecad87370d2450d672",
+      "manifest_path": "results/runs/47284809603/extension-1-contact-H060-fixed-out80-pressure36-actual-G5-2048-to-4096/run.json",
+      "original_member": "angular_spectrum.json",
+      "pointer": {
+        "bytes": 1164,
+        "git_blob": "738b9b1ef72907c7d9ea5561c3b2e989e0aa5ca6",
+        "sha256": "796035d61ff40a552c08171b172d429d87e040fa44f9608afb709148fae0c73c"
+      },
+      "retained_siblings": [
+        {
+          "path": "results/runs/47284809603/extension-1-contact-H060-fixed-out80-pressure36-actual-G5-2048-to-4096/output/footprint_angular_summary.json",
+          "bytes": 43875,
+          "sha256": "eec666c7707c8f48f136465e10acb1a17f18e0fdb6e76d054588b34ddda9aef0",
+          "git_blob": "9acdf053ec16c4d1c2369bc764a956484110230c",
+          "spectrum_head": {
+            "dimension": 4149,
+            "classification": "resolved_positive",
+            "active_side_lowest": 0.0011398216808428594,
+            "projected_inf": 0.00001735647359879522,
+            "tolerance": 0.0002
+          },
+          "full_spectrum_sha256": "f91af6d1278d176ce5546696365587391231f6f1ec720cecad87370d2450d672"
+        }
+      ]
+    }
+  ],
+  "scope": "Five completed independent H060 out30 or out80 held refinements. Each original spectrum stays at its producer commit, with its digest in the original signed run and in the preserved sibling summary. Dimension, classification, active-side lowest value, projected gradient and resolution tolerance stay in the current tree. All five records are larger than 100000 bytes. Restore checks the original body against its full size, Git object and SHA-256."
+}
