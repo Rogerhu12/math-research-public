@@ -1,0 +1,8 @@
+{
+  "source_commit": "216902a70e7a474c2a91610384eba1117aecba31",
+  "retained_current_manifest": "results/runs/47619107750/extension-1-a90-M15-added-work-at-both-actual-M13-endpoints-h00218/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1561,
+  "tracked_directory_before_bytes": 197776447,
+  "registry_sha256": "29a79966574a19e5eeb7a7dd8097093be917e148241fc1cac2be8f656dad43a2"
+}
