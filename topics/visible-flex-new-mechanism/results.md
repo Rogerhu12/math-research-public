@@ -422,3 +422,5 @@ The [four exact position-only witnesses on the two bare spindle layouts](results
 - **数值证据，2026-12-06 11:28：** [三件整自由R=.51/.52/.53](notes/2026-12-06-three-larger-physical-free-fan-radii-have-less-circular-curvature-but-more-opposite-curvature-and-do-not-pass-the-whole-lobe-gates.md)，47643274091各14803点；负κ降而正κ升至2.01868/2.05777/2.09524，后两自球穿，均不合。完整新fields已存，后续恢复不重算；不迁旧整R核证。
 
 The [complete rational normal polars and exact spatial support tests](results/R940-three-position-only-rolling-obstructions-are-outside-every-late-physical-graph-and-contact-support-of-the-two-spindle-frames.md) put three of these obstructions on the earlier spindle before all 28 physical graph groups and 12 terminal contact groups. Five terminal points tolerate coordinate errors of 0.0000089111328125. Only the earlier surface coordinates are needed to certify that terminal obstruction.
+
+[逐层恢复原物形的十六个材料点](results/R940-the-three-unmoved-spindle-point-obstructions-first-appear-in-two-specific-older-physical-curvature-repairs.md)在末时第六层、第三锚第七层首次发现三个位置极集越界。两条独立坐标管线的最大差为 6.76×10⁻¹⁶、2.22×10⁻¹⁴。精确判据已针对保存坐标值求出，解析坐标的有向包围尚缺。
