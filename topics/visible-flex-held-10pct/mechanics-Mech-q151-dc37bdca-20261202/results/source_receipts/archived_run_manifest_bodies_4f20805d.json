@@ -7285,6 +7285,14 @@
       "producer_script": "plot_measured_fold_spaces_and_grip_prefix_bounds_4f20805d.py"
     },
     {
+      "path": "results/runs/47584571911/extension-1-H060-30-fixed-amplitudes-actual-K57-plus-local-correction/run.json",
+      "bytes": 28294,
+      "sha256": "944888778ac6ccdcfea546890d261df6b99b14a84054ad6199a1ad121f0c5ac2",
+      "git_blob": "92fc85e6470860467f462a5ad3d5e0246252f9b1",
+      "source_commit": "300514e590013345cdc45a16155c3bea12c1890b",
+      "producer_script": "amplitude_H060_fixed30_from_original_K17_to_K57_transfer_and_measured_reference_4f20805d.py"
+    },
+    {
       "path": "results/runs/47584571911/extension-1-H060-half0-saved-884-source-blocks-and-current-natural-border/run.json",
       "bytes": 10805,
       "sha256": "aeed2095a62479dab1a6f161ef8a47ac2ed18515d84c35a76d472224c7bb090e",
