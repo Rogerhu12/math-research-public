@@ -1,5 +1,7 @@
 # The actual two-piece side annuli fail their geometry and their circular inputs are then strictly excluded
 
+**2026-12-06 材料序更正：** 本文原混入 sampled hard normals 的 ordinary/opposite 和 inside-ball D 数值撤回，原因及正确索引见[完整更正](2026-12-06-correct-the-material-order-of-normals-in-two-preliminary-geometric-searches.md)。四个真实自由环带的曲率超限及独立的闭体拓扑排除不依赖该数组，仍成立。下文保留原计算记录以说明错误，不可引用其中这些旧硬球/D价。
+
 Four complete two-grid free-surface computations returned before the new closed-core diameter theorem excluded both circular receiving inputs. Their actual curvatures, opposite-ball intersections and initial inside-ball diameters all fail. The remaining iterations were canceled once that independent theorem made further optimization of these circles unnecessary. All completed new fields were retained. The search continues with different geometry.
 
 ## The actual surfaces that were computed
