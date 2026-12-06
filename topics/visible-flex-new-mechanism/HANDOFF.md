@@ -1,13 +1,13 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-06 22:09 UTC。** 只有全部完成才收尾，每一实际结论即推。旧5.89双螺旋母输入已严格排除；现有整帽全球标量与新的3.10直桥双盘两线并行。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-06 22:28 UTC。** 只有全部完成才收尾，每一实际结论即推。旧5.89双螺旋母输入已严格排除；现有整帽全球标量与新的3.10直桥双盘两线并行。
 
 ## 同步、授权与运行
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-06 22:12:36 UTC / 892489a86db5adb31361a00335edea0abd7a7b14**。
 私库最近实际终端 pull 为 **2026-12-06 22:12:35 UTC / 1aea45093c640b7ab1f0d7f1e7b288fdec8e50e0**；QUEUE本会话/2026-12-02进行中。
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查两README，变只读diff立刻执行/记SHA；无force。
-native **47692002272/J146216380956** 每20min真实双partial clone/pull、QUEUE/README检查与NFF重基。wf16cb8a66/90fe010b，源8ae463c0/2470ecfe；预计12-07 00:52 UTC止，**00:35前接替，新双pull成功才退旧**。无电脑/attach，根§8小UTF8 GitHub＋授权Actions；PAT未用/存。403第21轮20:10→20:31、第22轮21:14:37/50→21:29:43恢复；native持续，当前无新实403。H<10KB/open<30KB/MD<100KB，ownlog≤5行。global始终全局/GAPS，cap/exact各构造。
+native **47692002272/J146216380956** 每20min真实双partial clone/pull、QUEUE/README检查与NFF重基。wf16cb8a66/90fe010b，源8ae463c0/2470ecfe；预计12-07 00:52 UTC止，**00:35前接替，新双pull成功才退旧**。无电脑/attach，根§8小UTF8 GitHub＋授权Actions；PAT未用/存。403第21轮20:10→20:31、第22轮21:14→21:29、第23轮22:15:05/18→22:25:28实读恢复；native持续。H<10KB/open<30KB/MD<100KB，ownlog≤5行。global始终全局/GAPS，cap/exact各构造。
 前史：[20:34](notes/2026-12-06-handoff-before-the-actual-complete-waist-adjoint-and-wide-common-metric-strips.md)，[21:05](notes/2026-12-06-handoff-before-the-free-radius-return-and-entire-width-strip-pair-certificates.md)，[21:33](notes/2026-12-06-handoff-before-the-global-sphere-chart-and-the-retirement-of-the-original-double-helix.md)。
 
 ## 真正完成标准
@@ -20,14 +20,12 @@ native **47692002272/J146216380956** 每20min真实双partial clone/pull、QUEUE
 原q=j²五段clock jmax²=.20464、末y1.34/j0；B3.72/R.996凸平行帽。c78492b0严格 **9.4634552<D0<9.4634604**。
 现**未倾轴strongcut** fB=(x²+y²)/B²，原smoothmax后与ℓ=(.4x+y+.2z)/3.77作δ=.002 smoothmax，外平行.996，下帽中央反像。4b10365d/ee24d50c保原D/reach、末D>11.88125；47694685021/art16006328926五相六迹≤3.34e−15。两个半转材s首K高度3.26182976/3.44648540，同高K .03547/0，真正初g破H。旧倾轴.12帽是另一g，不混。
 根54be32bc硬相移η=.32τ/.95：δmat≥τ(A−b)−η²/2，A−b>3.06840909，(.949,.95)有>2.8607202。若整个精确共同g含此负领，唯一闭腰测地线及κmin严格变化给除有限τ外δE>0；不套仅硬重标/1ppm。
-原长run **47689169043/J146207457819** 已收：140min终止但d=.18五相0/.25/.5/.75/.95全部场保存；fine2048/768 vs1024/384差≤1.85e−11。art **16010181373/569069950B/63075a3a5043b8682c19859dd368388329a0c5b33857de10910e161cc896aef3**；d180-phase4-negative-belt.npz是真宏.95全保留带多层6jet/state。源dd308d5f/94c6e16e，不重PDE/KD。d=.20同clock初曲率已排，只前3相已存，不续。
-初高密reference47693762588/art16005963481全g/Γ/II/K，初Gram1.46e−12；原小相hard47693538203/art16005642940。
-根完整腰伴随b6612416/47700851319母state复现0差、8真差分过、16新带；best3-combined-low-eps.02两带art16009271909(.025)/16008434463(.10)，源/哈希/真六迹见原文。接旧90基整帽仅微降g.02479/.08980，已停盲换；数值根非连续管证。
+原长run **47689169043/J146207457819** 已收：140min终止但d=.18五相0/.25/.5/.75/.95全部场保存；fine2048/768 vs1024/384差≤1.85e−11。art **16010181373/569069950B**（SHA在4c44d3b6）；d180-phase4-negative-belt.npz是真宏.95全保留带多层6jet/state。源dd308d5f/94c6e16e，不重PDE/KD。d=.20同clock初曲率已排，只前3相已存，不续。
+根腰伴随b6612416已得best两完整硬带：art16009271909(.025)/16008434463(.10)，所有源/哈希在正文；原16场采样非连续证。
 
 ## 整帽全球单标量：三个新完整定理
 
 **3feb6d37/a4c7007b**：
-results/R940-one-squared-radial-distance-controls-the-whole-common-metric-development-and-the-global-normal-tube.md。
 f=|F|²/2，w²=2f−|df|²>0，b=(Hess f−g)/w；
 D(f)=det_g(Hess f−g)−K w²=0同时支付Gauss/Codazzi（C=(K−det b)(f2,−f1)/w）。V=dX0∇f+wN0，ω_i=(b−b0)_i^#×N0，V_i+[ω_i]V=X0_i；完整S² flat R给**F=RV**，真g/全硬2jet/极点。|ξ|=√detg·√(2f)|D|/w³；实际径线开发E=BV，ζ=√g^{ss}|E|控真Gram≤2ζ+ζ²，II另含E_s/B不能冒虚b。任整个closedC²物w≥r且|κ|≤1/r，所有平行面均正支撑径向图且嵌套⇒embedding/reach≥r。
 
@@ -38,13 +36,13 @@ D(f)=det_g(Hess f−g)−K w²=0同时支付Gauss/Codazzi（C=(K−det b)(f2,−
 
 ## cap实际整域结果与正在继续的输入
 
-旧虚3形BVP、真实连接审计、free-r/coframe与自然return的正确失败范围均已归档；f70dd52c实审5旧场/0重PDE，虚GC小不是真g。不要重原网。
 
-**全球f真实化的失败范围已3fc51ff4/b603e80c正式**：.025原8步Darboux后逐ray在pole裂.2837；宽回框47705587215把真Cartesian开邻缝压1e−12，却在真实cut过渡仍g2874/κ9.69e6。旧.10/.95把native角变化硬携正帽令|dψ|>143/592，16轮不行；不再该标签携带。
+**旧ray/旧native已退3fc51ff4**：.025逐ray极裂.2837，宽回框虽接极至1e−12仍cut g2874/κ9.69e6；.10/.95旧native角携带使|dψ|>143/592，16轮无解，非一般SOC否证。
 **整个单值C²球图47706955063**，225基细/139699点：.025 Dirichlet全真g .09295741、κ1.19612、min支持1.34554，但硬正常迹欠；保硬2jet真g .30614715、κ2.353081，边六迹最大5.34e−4（离散来源误），有限双球−.01216。极区已g~.02/κ.218，最坏在3402真cut点。两细/粗场art **16011099543/173870080B**（SHA在源参数）；source7d33b9be/6a76b5f4，原2acfc173，不重4旧solve。
-**根全径向真实Gram离散伴随正在跑47708030843**：sourcea09e3c9f/ad4462e49，wf fcbab988/18d1af24，唯一 **cc9e0a4e**，参数3747e080。恢复上述fine hard225场，C4 ξ核×hard三阶mask保硬jet；两列SPD adjoint含reg活动对角导数，先3方向×2eps全world差分，再最多14新r步/真六迹/Gram/κ/支撑；旧scalar/PDE0次。路径scripts/r940_reverse_the_entire_stereographic_harmonic_cap_solve_to_move_its_true_radial_field.py。只收原，不重触。
+**根真实整域AD已成4377ebb8/ac60349d**：47708030843/J146266961912，6真world差分误≤3.8e−7；14步J .00055252→.00028159，maxg .306147→.269918，κ2.353→2.641变坏，hard迹原样。art16012331518/47879644B，SHA在正文。**停纯平均目标**。
+**根新实际六jet focal 47710163140／唯一1b5d4a6e**：source533a4fd5/462b7839、wf4e35fea0/e00af76a、cfg5a2f5182；同ξ225+cut局部最多76核，真实Y的G±.955II负谱/支撑/全Gram目标，Jet2精确反向+两SPD；先4真差分再20新步，每步原子存。0旧14步/0PDE重做。
 **.10正则ξ初值47707455867**：0 SOCP步，139699点ψmin1.408324、max|dψ|.9706594、w²min1.7621983，首次合法全域种子；Dirichlet/保硬全真g .37084/.39019、κ3.06699/8.62607，远未达标。art16011499001/94808435B。
-宏cap/原poly径值与U窗口新唯一 **8c4e6b82**、sourcebbc45b4b/c7328864：用global已存真全帽pose，全部支持面+真实1024级U；窗口过才插入同g的.95整域，不重9门SE3。
+宏.95真poly→smooth g的47708066110首得完整支持正f（139699点max|dψ|.999959148、w²min.912473），但两真Y g5.25008/4.37702、κ15.756/44.050。formal f542f568/f03ff7b7；后者另证3PL云要付r管必须移>.00869/.00866/.01071。**新.10/.95全f SOC/双侧Gauss唯一cd246a84**、source40b8cd1d/97919cb9、formal e77af5e6/10aad273，包含固定硬球圈的固角必要式，已释放旧poly位置目标。
 
 ## global：真实整个上帽及整圈接口
 
@@ -52,7 +50,7 @@ D(f)=det_g(Hess f−g)−K w²=0同时支付Gauss/Codazzi（C=(K−det b)(f2,−
 旧原GC BI47701665332十细支没成、粗低λ真边长错5.83/3.56已退；不能拿库converged当物体。
 **47706333211新完整凸poly可靠**：平辅助n16/32/64 (Dz,Dx)=(7.2903,2.7704)/(7.3177,2.6932)/(7.33452428,2.67885500)；fine全部物边max3.25e−10/rel6.64e−10、支持违8.9e−16、1626overlay。新.23锥辅助及低曲辅助也过两弦。art16011631217/1010816B。这是离散上D，未给smooth原g C²/管/腰接。
 **真实整圈Fermi足** formal955db2fd/e65decb6，47706224136/art16011193323/ab8eca67：原帽口到硬口全圈微分同胚已证明，实U[1.040022902,1.051239338]、脚角<.001523、J[.999022,1.001838]，两网U差1.02e−10。0旧PDE。
-新47707164596把所有true材子三角映回，三种n64 Gram≤3.37e−9；但同一全圈proper SE3的9门尝试最小超量仍1.08248/1.07697/.97848，**不是所有SE3否证**。art16011901221/02ed505f。继续同姿厚度/半径窗与新辅助，不将不同局部pose混成一帽。
+新47707164596全true子面三种n64 Gram≤3.37e−9。**471c871e/47708415694全O3四标板门**：原.95四上口必须在宽<.486板，3原凸帽四标min宽2.25285/2.25696/2.05549，任何姿至少一标须移>.88342/.88548/.78474；不再微调这3旧帽。这只排所存物形，global新空间辅助源1f5479ff/2ac65413、唯一7b000ce1，原g/脚场复用。
 
 ## exact：旧母输入退役，新全口直桥双盘
 
