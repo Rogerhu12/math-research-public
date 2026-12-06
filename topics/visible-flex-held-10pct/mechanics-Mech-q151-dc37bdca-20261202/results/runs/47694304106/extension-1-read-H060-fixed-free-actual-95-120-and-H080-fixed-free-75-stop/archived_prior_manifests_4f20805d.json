@@ -1,0 +1,8 @@
+{
+  "source_commit": "1c2b56ee781704c3d70120a6f3f0c77fab7e56e5",
+  "retained_current_manifest": "results/runs/47694304106/extension-1-read-H060-fixed-free-actual-95-120-and-H080-fixed-free-75-stop/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2134,
+  "tracked_directory_before_bytes": 199996924,
+  "registry_sha256": "9b7b0a92979fa21b72b3ea4ca9d9b59d362a902a29a633ec17025122f61129f3"
+}

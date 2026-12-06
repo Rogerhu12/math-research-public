@@ -8771,6 +8771,14 @@
       "git_blob": "e239f833588cd1abc1a6d819d7517ac2bdfef5e4",
       "source_commit": "d72942a9bc941caaf2d32ed94b34796bd39ff6e1",
       "producer_script": "read_original_rules_pull_record_from_completed_archive_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47694304106/extension-1-receive-measured-source-and-space-comparisons-for-sixteen-material-fields/run.json",
+      "bytes": 2134,
+      "sha256": "e232a5c76cc0d6048a6c3d4e8a7ab9c4df389d0f429b40f8d9773525972d2081",
+      "git_blob": "7dd2a804a484cfb319c1b88ff4ce12701245eadd",
+      "source_commit": "1c2b56ee781704c3d70120a6f3f0c77fab7e56e5",
+      "producer_script": "read_amplitude_critical_fields_and_source_comparisons_from_three_completed_296_archives_4f20805d.py"
     }
   ]
 }
