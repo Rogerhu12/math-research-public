@@ -8,14 +8,14 @@ export function directedR487Metric(data,{eta=0,lambda=0,order=9}={}){
  const charts=[data,data.amplitude.minus,data.amplitude.plus].map(spec=>{
   const P=spec.knots.map(r=>r.map(fromHex)),n=P.length-1,B=spec.bump.map(fromHex),pieces=[],polys=[];
   for(let i=0;i<n;i++){const h=sub(P[i+1][0],P[i][0]),b=mul(P[i][2],h),d=mul(P[i+1][2],h),delta=sub(P[i+1][1],P[i][1]);polys.push({t:P[i][0],h,c:[P[i][1],b,sub(sub(scale(delta,3),scale(b,2)),d),sub(add(b,d),scale(delta,2))]});}
-  const tr=[];for(let i=0;i<=n;i++){const c=P[i][0],d=P[i][3];let l=i?sub(c,d):c,r=i<n?add(c,d):c;if(i===spec.seam){if(spec.weakLeft){l=add(c,div(d,I(5)));r=add(c,d);}else{l=sub(c,d);r=sub(c,div(d,I(5)));}}tr.push({l,r,i});cuts.push(l,r,add(l,div(sub(r,l),I(32))),sub(r,div(sub(r,l),I(32))));}
+  const tr=[];for(let i=0;i<=n;i++){const c=P[i][0],d=P[i][3];let l=i?sub(c,d):c,r=i<n?add(c,d):c;if(i===spec.seam){if(spec.weakLeft){l=add(c,div(d,I(5)));r=add(c,d);}else{l=sub(c,d);r=sub(c,div(d,I(5)));}}tr.push({l,r,i});cuts.push(l,r,add(l,div(sub(r,l),I(64))),sub(r,div(sub(r,l),I(64))));}
   pieces.push({l:null,r:tr[0].l,kind:'south'});for(let i=0;i<=n;i++){pieces.push({kind:'blend',...tr[i]});if(i<n)pieces.push({l:tr[i].r,r:tr[i+1].l,kind:'poly',i});}pieces.push({l:tr[n].r,r:null,kind:'north'});
   const bc=div(add(B[0],B[1]),I(2)),br=div(sub(B[1],B[0]),I(2));for(const z of [-1,-.995,.995,1])cuts.push(add(bc,mul(fromFloat(z),br)));
   return{P,n,B,polys,pieces,bc,br};
  });
  const repairC=I('.02732'),repairR=I('.001'),physicalC=fromFloat(.8505963599276036),physicalR=fromFloat(.717374442700289);
  for(const [c,r] of [[repairC,repairR],[physicalC,physicalR]])for(const z of [-1,-.995,.995,1])cuts.push(add(c,mul(fromFloat(z),r)));
- for(const [l,r] of [[I(1/64),I(1/16)],[I(2),I(17/8)]])cuts.push(l,r,add(l,div(sub(r,l),I(32))),sub(r,div(sub(r,l),I(32))));
+ for(const [l,r] of [[I(1/64),I(1/16)],[I(2),I(17/8)]])cuts.push(l,r,add(l,div(sub(r,l),I(64))),sub(r,div(sub(r,l),I(64))));
  function evaluate(center,h,domain){
   const JH=I(h),T=J.variable(center,JH),empty=j=>({j,e0:Z,e1:Z}),C=x=>empty(J.c(x)),
    val=x=>norm(x.j[0]),der=x=>norm(div(x.j[1],JH)),
@@ -25,8 +25,8 @@ export function directedR487Metric(data,{eta=0,lambda=0,order=9}={}){
    SC=(x,c)=>({j:J.scale(x.j,c),e0:mul(x.e0,norm(c)),e1:mul(x.e1,norm(c))});
   function step(l,r){const width=sub(r,l),box=div(sub(domain,l),width),x=J.scale(J.sub(T,J.c(l)),div(U,width));
    if(box[1]<=0n)return C(0);if(box[0]>=ONE)return C(1);
-   if(box[1]<=ONE/32n)return{j:J.c(0),e0:I('5e-14'),e1:div(I('5e-11'),width)};
-   if(box[0]>=31n*ONE/32n)return{j:J.c(1),e0:I('5e-14'),e1:div(I('5e-11'),width)};
+   if(box[1]<=ONE/64n)return{j:J.c(0),e0:I('1e-27'),e1:div(I('1e-23'),width)};
+   if(box[0]>=31n*ONE/64n)return{j:J.c(1),e0:I('1e-27'),e1:div(I('1e-23'),width)};
    if(box[0]<=0n||box[1]>=ONE)throw new MetricSplit('split flat switch gate');
    const q=J.sub(J.inv(x),J.inv(J.sub(J.c(1),x))),qm=(q[0][0]+q[0][1])>>1n;
    if(q[0][0]<-128n*ONE||q[0][1]>128n*ONE)throw new MetricSplit('wide switch exponent');
