@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1209（已证明）**　[原物理框中任意有限有理六次扭族的完整tensor障碍](results/R1209-the-full-original-frame-obstruction-to-any-finite-rational-sextic-family.md)。完整C₇W的真实binary像为v_-⊗v_-，而ternary母向量保持。逐slot在所有新增旧处及3投影后，任何存活有理六次扭的2处三次角色必平凡，仍在原ω特征1；故任意有限有理六次扭族都不能在该同一物理框表示C₇W。
+
 - **R1208（已证明）**　[同一分歧CM求值的原二阶、秩零标定及秩一交叉周期](results/R1208-one-ramified-cm-evaluation-for-the-original-and-rank-one-cross-periods.md)。同一个AI(λ₃χ₁χ₂)和B_(3q₁q₂)的同一CM点给真实六旧标签×四新符号全表；β_q=1−q^-1，两种新符号共用。以M₃非零周期比精确消掉移动JL/Petersson及体积，三个残余Kummer类在同一q₂可独立检出。
 
 - **R1207（已证明）**　[原完整标量的双全p剔除等权CM切向及实际点对数零列](results/R1207-the-original-scalar-through-two-fully-depleted-cm-theta-factors.md)。精确(U−R)C=UB及固定有限旧右移给(U^b−1)Q的两个全p剔除weight1 theta等权切向；其普通极限仍为12α³(α^b−1)D原E289线。真实η的两点CM分解在同一log位有共同严格零列，朴素2×2点对数行列式为零。

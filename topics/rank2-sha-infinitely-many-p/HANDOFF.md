@@ -44,9 +44,11 @@ R1201–R1204 的原E289完整树、两原谐和范壳、权p+1积分扣除与�
 
 - [R1208](results/R1208-one-ramified-cm-evaluation-for-the-original-and-rank-one-cross-periods.md)：同一AI(λ₃χ)与B3Q的CM点全24周期；q局部1−q^-1，M₃比消移动范数；交叉rank1可同q独立，ρ原格仍需额外theta关系。
 
+- [R1209](results/R1209-the-full-original-frame-obstruction-to-any-finite-rational-sextic-family.md)：原C₇W binary为v_-，3保持；独立母角色投影迫任何有理六次扭在2无三次部分，故任意有限族同frame完整tensor表达不可能。其它frame/求和值仍开。
+
 ## 当前接续
 
-R1206原Gaussian非零值及高阶谱、R1207真等权CM切向/点log零列、R1208同一分歧CM全周期已逐条付。继续原Hasse除后微分的非零与Cartier-Bockstein，unary theta socle的真实addition，以及Gaussian固定17次扩张的严格全部非平凡秩零比较。E24/E−3的2/3深稳定子正在交叉审。执行端恢复后先重建可用实际pull副本并核两README，原usual主目标仍未完成。
+两库已真实pull：公开da83fb71、私库184e69f7，README均未变、QUEUE本会话进行中；随后执行端再次离线。R1209排原E17同frame任意有限Q六次扭表达，继续换frame/原源。E24/E−3的36标签已跨代理核2/3稳定子，待根核全稿与秩数据；原unary socle与全p幂Swan格在审。Gaussian固定17次扩张秩零比较及原Hasse除后微分继续推进。
 
 ## 公共计算回执
 
@@ -74,6 +76,6 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 根及题README完整已读；每小时至少实际pull，每次比较两README，有变只读差异并立即执行。每条结论即推，非快进立即pull/rebase再推，不force；不改根LOG；凭据仅命令行。显式Astra/ultra子代理，专职global。单md≤100KB，HANDOFF≤10KB，open尽量≤30KB。断连仍推导、保存稿和退避恢复；API不冒充实际pull。
 
-- 公开最后成功实际 pull：2026-12-06 02:32:27 UTC回收成功回执，读到9f25423d2b1a6d30ca2481c685d614ca9b4dfb39；根/题README diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。后续非快进已立即再次pull/rebase，因共享卷写满中断；c7a252f1297576106513a954792df5888a56d1b2所取两README仍同。
-- 私库最后确证实际pull：2026-12-06 02:20:03 UTC回收成功回执，bad2f9918ce4688b1e25e51727c85de602abd8a6；根README blob仍 f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。
-- 本次API根/题规则核验：2026-12-06 02:56:18 UTC，读到2d6ee8d43537290385eb55e93ed608fd0cd82d81，hash仍同上。
+- 公开最后成功实际 pull：2026-12-06 02:58:17 UTC回收成功回执，读到da83fb71fcbed8f956cd0401ebc49126079b3329；根/题README diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
+- 私库最后确证实际pull：2026-12-06 03:02:54 UTC回收成功回执，读到184e69f7b30f98e84509eebe9b0e81a0c6b50227；根README diff空，blob仍 f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。
+- 本次API根/题规则核验：2026-12-06 03:04:15 UTC，读到9245fbe5cae75ae94a49d54a8f2331a93bf52a68，hash仍同上。

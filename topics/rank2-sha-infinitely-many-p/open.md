@@ -227,3 +227,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1208 后的原门
 
 [同一分歧CM求值的原二阶、秩零标定及秩一交叉周期](results/R1208-one-ramified-cm-evaluation-for-the-original-and-rank-one-cross-periods.md) 已登记。两交叉秩一单位与原ρ,++二阶单位已在同一模型精确并列，但旧六标签和全局j同时翻两符号只给分块关系，尚不能推出原格非零。继续同一theta-null的真实加法恒等式及整极化比较。
+
+
+## R1209 后的原门
+
+[原物理框中任意有限有理六次扭族的完整tensor障碍](results/R1209-the-full-original-frame-obstruction-to-any-finite-rational-sextic-family.md) 已登记。此结论排除的是完整test function在同一Hermitian线和同一紧环面中的有限族线性表示。不同真实CM标记、非单射theta求和后的恒等式及更换原源仍开放；不把完整tensor障碍升级为所有算术比较不可能。
