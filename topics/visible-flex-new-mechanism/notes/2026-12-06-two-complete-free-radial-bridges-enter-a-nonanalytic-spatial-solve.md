@@ -23,3 +23,8 @@ The code checks this combined derivative on one actual direction before launchin
 Only these new spatial fields are evaluated. No original hard-profile, support scan, pose fit, minimal-patch rolling proof, natural-tail equation or old material solver is repeated. Every accepted complete field and the final independent field are retained in the workflow artifact, with source/parameter and output hashes. If the radial metric becomes accurate enough, the next experiment must freeze those same continuum functions and refine the spatial representation against them. Successive different angular means would not satisfy the fixed-metric refinement criterion.
 
 Source and exact configuration hashes, original-run provenance and the unique trigger are in the adjacent committed script/configuration. The new workflow is under .github/workflows because the task explicitly authorizes this repository's scientific Actions. Neither the source nor the workflow contains an authentication token.
+
+
+## Closed-body update, 2026-12-06 04:35 UTC
+
+[The interior-ball convex-hull theorem](../results/R940-interior-rolling-balls-exclude-the-distant-lower-support-point-from-every-thick-closed-completion.md) now excludes the old distant P-extension from any complete body with the required reach/diameter ratio. The numerical bridge input never uses that extension: it specifies only the two true hard circles, minimal rims, and their pose. Run 47608037655 therefore continues for the changed static shell with that distant extension removed. It does not certify the already excluded closed candidate. Global interior/exterior balls and the complete initial diameter remain actual constraints on the new input.
