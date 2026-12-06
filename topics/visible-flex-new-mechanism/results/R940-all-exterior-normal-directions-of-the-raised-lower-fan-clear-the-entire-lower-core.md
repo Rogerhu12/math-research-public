@@ -95,7 +95,7 @@ On the upper core edge the wall normal has zero vertical component, while the En
 \[
  B_z=H+q^2v-R\frac{1-q^2}{1+q^2}+S N_z.
 \]
-If \(B_z\ge g+S\) the open ball misses the whole lower core by height. Otherwise \(v<-.77\), using \(g+S\le1.5008\) and the exact values of \(H,q,R\). Both coordinate reflections preserve the two core pieces, so put \(u\) in the first quadrant. Then \(\sin u>.94,\ \cos^2u<.115\) and
+If \(B_z\ge g+S\) the open ball misses the whole lower core by height. Otherwise \(v<-.77\), using \(g+S\le1.5008\) and the exact values of \(H,q,R\). The two coordinate reflections preserve the upper rim data and its two normal endpoints. They preserve the radial corridor used to bound the entire lower core as well. Thus the radius and height estimate can be proved with \(u\) in the first quadrant; it then applies to the actual eccentric lower solid in every quadrant. Then \(\sin u>.94,\ \cos^2u<.115\) and
 \[
  P_y\ge(q-j)\sin u-B>.13,\qquad
  (N_{\rm hard})_y=\frac{2q\sin u}{1+q^2}>.92 .
