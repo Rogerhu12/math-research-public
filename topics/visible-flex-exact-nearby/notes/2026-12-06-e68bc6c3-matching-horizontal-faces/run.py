@@ -14,23 +14,25 @@ if 700 <= case < 732:
     os.execv(sys.executable,[sys.executable,str(here/"reroot-high.py"),*sys.argv[1:]])
 if 300 <= case < 332:
     os.execv(sys.executable,[sys.executable,str(here/"root-boost.py"),*sys.argv[1:]])
+wing = case in (800,801)
 wide = 500 <= case < 531
 fourth = wide or 100 <= case < 132
-segment = case - 500 if wide else case - 100 if fourth else case
+segment = case - 800 if wing else case - 500 if wide else case - 100 if fourth else case
 medium = not fourth and segment in (2,13)
-width = 1/16 if fourth and not wide else 1/8
-left = -1 + segment * (1/16 if fourth else 1/8)
-side = (2*face - 1) if fourth else (-1 if segment < 8 else 1)
+width = 3/8 if wing else 1/16 if fourth and not wide else 1/8
+pieces = 6 if wing else 2
+left = (-5/8 if segment == 0 else 1/4) if wing else -1 + segment * (1/16 if fourth else 1/8)
+side = (-1 if segment == 0 else 1) if wing else (2*face - 1) if fourth else (-1 if segment < 8 else 1)
 full = here.parent / "2026-12-06-e68bc6c3-matching-full-sides"
 sys.path.insert(0,str(full))
 from payment import pay
 halves = list(map(int, sys.argv[3].split(",")))
-if face not in (0, 1) or not 0 <= segment < (32 if fourth else 16) or not halves or any(i not in (0, 1) for i in halves):
+if face not in (0, 1) or not 0 <= segment < (32 if fourth else 16) or not halves or any(not 0 <= i < pieces for i in halves):
     raise ValueError("material side, frequency segment, requested halves")
 work = pathlib.Path(os.environ["RUNNER_TEMP"]) / f"horizontal-{face}-{case}"
 rows = work / "rows"
 rows.mkdir(parents=True, exist_ok=True)
-env = dict(os.environ, R422_FREQUENCY=str(face), R422_MOMENT="2" if fourth else "1", R422_MEDIUM="1" if medium else "0")
+env = dict(os.environ, R422_FREQUENCY=str(face), R422_MOMENT="2" if fourth else "1", R422_MEDIUM="1" if medium else "0", R422_WING="1" if wing else "0")
 tags = ("m", "zero", "p")
 knots = [left + i * width/2 for i in range(3)]
 
@@ -81,7 +83,7 @@ print("SELECTED", json.dumps(selection), flush=True)
 rim = last_obj(node(here / "prices.mjs", work, side))
 rim_file = work / "rim-budget.json"
 dump(rim_file,rim)
-sigmas = [".0000746",".00070"] if fourth else [".00045",".0014"] if medium else [".000575",".00165"]
+sigmas = [".00015",".00095"] if wing else [".0000746",".00070"] if fourth else [".00045",".0014"] if medium else [".000575",".00165"]
 joined_rows = last_obj(node(full/"joined-moments.mjs",work,sigmas[0],rim_file))
 for tag in ("zero", "m", "p"):
     node(high / "side-root-resample.mjs", work, rows, tag)
@@ -102,16 +104,16 @@ if not (.08 < Y[-1] < .083 and W[0] < Y[-1] < W[-1]):
 
 
 def one_half(half):
-    center = left + width*(2*half+1)/4
-    radius = width/4
+    center = left + width*(2*half+1)/(2*pieces)
+    radius = width/(2*pieces)
     endpoints = [center-radius,center,center+radius]
-    old = None if fourth else next((r for r in prior if (r["face"],r["segment"],r["half"]) == (face,segment,half)),None)
+    old = None if fourth or wing else next((r for r in prior if (r["face"],r["segment"],r["half"]) == (face,segment,half)),None)
     end = old["newLastRootRow"] if old else max_end
     if not (0 < end <= max_end and .06 < Y[end] < .083):
         raise ValueError("second physical root ring")
     tmp = work / f"half-{half}"
     tmp.mkdir(exist_ok=True)
-    result = {"face": face, "moment": 2 if fourth else 1, "senseSide": side, "segment": segment, "half": half, "geometryKnots": endpoints,
+    result = {"face": face, "case":case, "moment": 2 if fourth else 1, "senseSide": side, "segment": segment, "half": half, "geometryKnots": endpoints,
               "trialKnots": knots, "selection": selection, "trial": trial_sha, "rim": rim,
               "baseline": baseline, "sigma": sigmas}
     try:
@@ -149,7 +151,7 @@ def one_half(half):
                 scalar_script=here / "scalar.mjs", overlap_script=here / "overlap.mjs",
                 annular_script=here / "ann-check.mjs")
         except ValueError as failure:
-            if not fourth or str(failure)!="no strictly paid pair of inner overlap crossings":
+            if not (fourth or wing) or str(failure)!="no strictly paid pair of inner overlap crossings":
                 raise
             attempt=next((c for c in result.get("circleAttempts",[]) if "net" in c),None)
             if not attempt:
@@ -162,7 +164,7 @@ def one_half(half):
             if mu_units<=10 or max(z[2]["e0"] for z in ce)>=.0001 or max(z[2]["e1"] for z in ce)>=.003:
                 raise ValueError("insufficient cumulative characteristic data")
             yr=Y.index(attempt["y1"])
-            config={"mu":f"{mu_units/1000000:.6f}","e0":".0001","e1":".003","width":".00007460000001","slope":".00070",
+            config={"mu":f"{mu_units/1000000:.6f}","e0":".0001","e1":".003","width":".00015000000001" if wing else ".00007460000001","slope":sigmas[1],
                     "face":face,"knots":knots,"first":yr,"end":end_row}
             cf=tmp/"radial-config.json"; ff=tmp/"radial-fields.json"
             dump(cf,config)
