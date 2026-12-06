@@ -8421,6 +8421,14 @@
       "producer_script": "contact_H040_fixed_sync_return105_half_radius_at_both_measured_surface_extrema_4f20805d.py"
     },
     {
+      "path": "results/runs/47658027162/extension-1-read-H020-90-actual-full-and-zero-fields-and-original-source-banks/run.json",
+      "bytes": 2399,
+      "sha256": "4103dbb8f28c230a7f549332c6e65d9ae1ac8623a5145fb885abdadfb05e5303",
+      "git_blob": "efb9fea14b889b3d3d2e5be440c5ef7e8266e7d7",
+      "source_commit": "167613d021946dac9ba548639ca732e650e87931",
+      "producer_script": "read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py"
+    },
+    {
       "path": "results/runs/47658027162/extension-1-read-H060-soft-sync-actual-85-to-90-half-steps-and-dual-source-response/run.json",
       "bytes": 2242,
       "sha256": "0b5e98d4a3a470397a7a11e6d99bb41dd9d0fc45d55f95aaeacc86758eaa7e45",
