@@ -1,0 +1,44 @@
+name: Certify every proper placement of the smaller Enneper disk at its middle phase
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-certify-all-proper-placements-of-the-smaller-ennerper-disk-at-the-middle-phase.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  exact:
+    strategy:
+      fail-fast: false
+      matrix:
+        face: [0,1,2,3]
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: certified-nonaxial-enneper-and-lid-data
+          run-id: 47649009790
+          github-token: ${{ github.token }}
+          path: inputs
+      - name: Restore the exact integer pose and translation checks
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/028e07e0a6a0c3fb3803774ad91dd960d20df9d5/topics/visible-flex-new-mechanism/scripts/r940_cover_all_translations_of_an_uncertain_cap_rotation_by_spherical_shells_with_integer_endpoints.cpp" -o shell.cpp
+          test "$(git hash-object shell.cpp)" = "1c82bb78b6c1ff791ceccab028c0bbf5b7b01bf0"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/e4b222f7934d21cab44bc9205e0b00024f429327/topics/visible-flex-new-mechanism/scripts/r940_certify_full_rotation_and_translation_boxes_of_the_smaller_ennneper_middle_disk_by_exact_integer_shells.py" -o strict.py
+          test "$(git hash-object strict.py)" = "dfd63b7636e8428b25c290d0625adab1d103623e"
+          g++ -O3 -std=c++17 -shared -fPIC shell.cpp -o shell.so
+          python -m pip install --disable-pip-version-check numpy
+      - run: python -u strict.py inputs/certified-input.npz ${{ matrix.face }} output 6
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: certified-proper-rotation-chart-${{ matrix.face }}
+          path: output
+          retention-days: 45
