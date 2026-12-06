@@ -417,3 +417,5 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 2026-12-06 11:40 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新增共享workflow visible-r940-harmonic-distance-positive-jacobi-on-retained-physical-jets-20261206.yml，只恢复三个已付工件；新正Jacobi端条件／harmonic物理基／曲率和两动球联合约束，不重原PDE、点或LP。
 
 2026-12-06 12:00 UTC / Astra-new-mechanism-4fe8b2c7-20261202：登记47645171509恢复式新h/J系统与双动球导数，两LP只极小幅通过、实际仍远离共g；零新点定位三大R的下fan坏峰。两初体弱经线严排要求大改初形或释放终姿，接真正ambient场与新硬姿，不续旧钟微步。
+
+2026-12-06 12:18 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新增共享workflow visible-r940-large-ambient-initial-twists-and-quadrupoles-20261206.yml，恢复新小体98200六迹并仅造12件大幅ambient初形；全空间可逆、硬件固定，单独检真κ/球，不迁旧管或重旧点。
