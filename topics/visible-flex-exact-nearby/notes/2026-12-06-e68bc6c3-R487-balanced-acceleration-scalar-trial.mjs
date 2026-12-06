@@ -53,12 +53,13 @@ export function makeBalancedAccelerationTrial(metric,bvp,state,options={}){
  const last=coefficients(N-1,1);for(let j=0;j<e;j++){balance.endpointValueError=Math.max(balance.endpointValueError,Math.abs(last[j][0]-Z[N][j]));balance.endpointDerivativeError=Math.max(balance.endpointDerivativeError,Math.abs(last[j][1]-Z[N][e+j]));}
  function evaluate(r,cf,y){
   const J=mode*(A+B*Math.cos(y)),JJ=-mode*B*Math.sin(y)*J,w2=r.w*r.w;
-  let v=0,p=0,q=0,vy=0,vyy=0,py=0;
-  for(let j=0;j<e;j++){const c=Math.cos(j*y),s=Math.sin(j*y);v+=cf[j][0]*c;p+=cf[j][1]*c;q+=cf[j][2]*c;vy-=j*cf[j][0]*s;vyy-=j*j*cf[j][0]*c;py-=j*cf[j][1]*s;}
+  let v=0,p=0,q=0,vy=0,vyy=0,py=0,vyyy=0,pyy=0,qy=0;
+  for(let j=0;j<e;j++){const c=Math.cos(j*y),s=Math.sin(j*y);v+=cf[j][0]*c;p+=cf[j][1]*c;q+=cf[j][2]*c;vy-=j*cf[j][0]*s;vyy-=j*j*cf[j][0]*c;py-=j*cf[j][1]*s;vyyy+=j*j*j*cf[j][0]*s;pyy-=j*j*cf[j][1]*c;qy-=j*cf[j][2]*s;}
   const va=J*vy,vaa=J*J*vyy+JJ*vy,pa=J*py,W=2*v-(p*p+va*va)/w2,
    Bss=(q-r.u*p)/w2-1,Btt=(vaa+r.u*p)/w2-1,Bst=(pa-r.u*va)/w2,
    F=Bss*Btt-Bst*Bst-r.k/w2*W,shape=(Math.abs(Bss+Btt)+Math.hypot(Bss-Btt,2*Bst))/(2*Math.sqrt(W));
-  return {v,p,q,va,vaa,pa,W,Bss,Btt,Bst,F,shape};
+  const Jy=-mode*B*Math.sin(y),Jyy=-mode*B*Math.cos(y),vaaa=J**3*vyyy+3*J*JJ*vyy+J*(Jy*Jy+J*Jyy)*vy,paa=J*J*pyy+JJ*py,qa=J*qy;
+  return {v,p,q,va,vaa,pa,vaaa,paa,qa,W,Bss,Btt,Bst,F,shape};
  }
  function observe(options={}){
   const radial=options.radial??4,angles=options.angles??137,degreeF=2*(e-1)+2,
