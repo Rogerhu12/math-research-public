@@ -8,6 +8,8 @@ from scipy.optimize import linprog
 from scipy.spatial import cKDTree
 import r940_join_the_actual_initial_spindle_and_all_eight_registered_immersions_on_common_material_quadratures_before_varying_the_reference as study
 
+import r940_restore_both_the_forty_middle_spindle_source_controls_and_the_terminal_spatial_metric_change_as_one_moving_surface as middle
+
 phys=study.physical
 tm=phys.terminal
 fit=tm.fit
@@ -150,7 +152,7 @@ def linear_fit(pairs,F0,S0,S8,hard0,hard8):
         jac8=response(D,U[ids],f8) if j==8 else np.zeros((len(ids),2,n8))
         J=np.concatenate([jac0,jac8],axis=2)
         lines(val,J,float(deviation.max())+.00004,False)
-        if j==8:
+        if j in (7,8):
             active=np.max(abs(J),axis=(1,2))>.002
             if active.any():
                 lines(val[active],J[active],float(abs(val[active]).max()),True)
@@ -215,7 +217,13 @@ def main(cfg,src,out):
         row=dict(event=event,seconds=time.perf_counter()-start,**kw);events.append(row)
         (out/'summary.json').write_text(json.dumps(events,allow_nan=False))
         print('REGISTERED_ACTUAL_CHANGED_REFERENCE',json.dumps(row,allow_nan=False),flush=True)
-    pairs=[];refs=[];loaded={}
+    pairs=[];refs=[]
+    pc=json.loads((Path(__file__).resolve().parents[1]/cfg['physical_config']).read_text())
+    truebare=middle.Movie(pc,src)
+    marked=study.material.MaterialMovie(study.material.MaterialMovie(truebare,src/'accepted-four-stage-parent.npz'),
+                                        src/'accepted-independent-fifth-material-family.npz')
+    checks=json.loads((src/'paired-nine-world-summary.json').read_text())
+    orientation=next(row['material_orientation'] for row in checks if row['event']=='complete')
     R=[read(src/f'new-initial-certified-size-reference-{i}.npz') for i in (0,1)]
     for k,r in enumerate(R):
         r['weights']=tm.combined.legacy.area.weights(r['x'],r['u'])
@@ -226,13 +234,21 @@ def main(cfg,src,out):
         for j in (8,7,6,5,4,3,2,1):
             d=read(src/f'paired-nine-time-world-{j}-{k}.npz')
             if not np.array_equal(d['x'],r['x']) or not np.array_equal(d['u'],r['u']):raise RuntimeError('Unpaired material meshes')
+            if j==3:
+                revised=study.evaluated(marked,truebare.ts[j],d['x'],d['u'],orientation)
+                d=dict(d,**revised)
+                np.savez_compressed(out/f'actual-forty-source-middle-material-layout-{k}.npz',**d)
             pairs.append((d,r,j,f'new_{j}_{k}'))
     checks=json.loads((src/'paired-nine-world-summary.json').read_text())
     for row in checks:
         if row['event']!='retained_registration':continue
         if row['time_index']==8 and not row['use_full_pair']:raise ArithmeticError('Retained terminal registration did not match the chosen uniform family')
         if row['time_index']==3 and row['use_full_pair']:
-            k=row['layout'];d=read(src/f'real-upstream-revised-world-3-{k+4}.npz')
+            k=row['layout'];d=read(src/f'accepted-six-layout-original-material-{k+4}.npz')
+            ids=np.unique(np.r_[np.argmax(abs(d['K']).max(axis=1)),np.linspace(0,len(d['x'])-1,8,dtype=int)])
+            test=study.evaluated(marked,truebare.ts[3],d['x'][ids],d['u'][ids],orientation)
+            if np.max(abs(test['W']-d['W'][:,ids])/(1+abs(d['W'][:,ids])))>2.e-7:
+                raise ArithmeticError('The revised middle map and its retained material layout differ')
             d['weights']=R[k]['weights'];pairs.append((d,R[k],3,f'original_middle_{k}'))
     H=[read(src/f'paired-physical-hard-points-{j}.npz') for j in (0,8)]
     S0=read(src/'new-initial-complete-curvature-working-field.npz')
