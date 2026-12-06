@@ -122,3 +122,7 @@
 ### X₂ 与非零整数的实际差额
 
 [第二导数整行](results/R104-the-second-derivative-row-and-nonzero-original-correlations.md)已证明 v(X₂)≥D，v(X₂)≤3 足以原 primary 为零。真实整数组 Z_s 至少一个非零且坏时全部 p⁴ 整除，统一 house O(p⁷logp)。须严格补足该差额或从 R104 cocycle 获得真实多行预算；不能把 char0 非零或高阶导数的数量视为已补足。
+
+### 原半周期闭合之后
+
+[原 half-period identity](results/R104-the-actual-half-period-action-on-the-original-robert-source.md)已证明真实 raw b♯=0，并把单个旧包的 T± 平移化为原 i-rotation。Fay 后的 (Q,X−Q) 是相关双旧标记；其奇旧素数支撑不等于原 diagonal precomposition 包，不能由该单变量恒等式追加独立坏条件。
