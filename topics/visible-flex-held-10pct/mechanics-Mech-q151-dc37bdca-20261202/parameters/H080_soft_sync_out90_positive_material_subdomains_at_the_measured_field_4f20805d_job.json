@@ -1,0 +1,20 @@
+{
+  "name": "H080-soft-sync-out90-actual-material-4-8-comparisons",
+  "script": "contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H080_soft_sync_out90_positive_material_subdomains_at_the_measured_field_4f20805d.json",
+    "--plan-sha256",
+    "ee3e43d05e596284395d42a6461b7a1d8f04d229e8d05c968db87dd7ee109171",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

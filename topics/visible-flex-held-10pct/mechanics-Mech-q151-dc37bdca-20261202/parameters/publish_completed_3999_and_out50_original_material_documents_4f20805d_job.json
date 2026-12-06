@@ -1,0 +1,14 @@
+{
+  "name": "read-completed-H010-free30-3999-and-H080-fixed-free50-originals",
+  "script": "publish_completed_3999_and_out50_original_material_documents_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/publish_completed_3999_and_out50_original_material_documents_4f20805d.json",
+    "--plan-sha256",
+    "ff5d820b50e5c985456f9bc71f058bcfb8f3eb665e54efe0a096f82294ca350a",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

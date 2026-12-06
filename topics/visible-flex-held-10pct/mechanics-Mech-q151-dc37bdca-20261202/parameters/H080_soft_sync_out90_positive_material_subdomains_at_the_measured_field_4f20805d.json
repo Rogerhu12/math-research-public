@@ -1,0 +1,137 @@
+{
+  "case": "soft_sync90",
+  "received": [
+    "results/runs/47712100813/extension-1-read-H080-soft-sync-90-measured-springs-peaks-and-source-rules/output/measured_H080_soft_sync_90_spring_loads_surface_strains_and_material_sources.json",
+    "a48bd380a08f55c500fedb192bdcade6c4e5076bd9c496469081efb594293e05"
+  ],
+  "source_archive": {
+    "run_id": 47695599067,
+    "job_id": 146227767764,
+    "source_commit": "46d11aa96df7ae473eb0017d47298b978f3469cb",
+    "archive_id": 16011149436,
+    "archive_name": "q151-extension-47695599067-1-contact-H080-soft-sync-90-two-springs-and-surface-peak-space",
+    "archive_bytes": 163539,
+    "archive_sha256": "44f1cbcf4869c7fd8a28bbf3029a3d116f96583b94e1369d2210191f6697290c"
+  },
+  "producer": [
+    "scripts/contact_H080_soft_sync_actual_90_hand_and_surface_peaks_in_a_larger_material_space_4f20805d.py",
+    "128bf5bfc34313674d98a274d569430e822dcf00883eedc4d81b5d46b0a49014"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_soft_sync_actual_90_hand_and_surface_peaks_in_a_larger_material_space_4f20805d.json",
+    "ddace2984433af27e2edbef3243011836792b8cd7305a38edd434d8b687b7b84"
+  ],
+  "endpoint": "7226ad800276fd87065f4759a1fc5304d6a41754e6a941cb3dccdcf01ca776d1",
+  "operator": "2e92b2b0bef158b20636eac0e11bc59df3cab4d84ddcd9765c826fdce424d44f",
+  "x": "64f71f8ebe546c4e29a03abcc3830ea86144f82e48afc248023d9532aad5a2a0",
+  "d": "887fbdf258e1c3d93fa009a2078ec2db22b34600bf3661394cdc6d92acf8f83f",
+  "angular_background": 512,
+  "W_shape": [
+    651,
+    644
+  ],
+  "A_shape": [
+    7,
+    651
+  ],
+  "sites": [
+    {
+      "label": "plus_pad",
+      "source_peak": {
+        "chart": "shoulder",
+        "side": 1,
+        "q": 0.010805997591381046,
+        "u": 0
+      },
+      "sigma0": 0.010805997591381046,
+      "u0": 0,
+      "radius_mm": 2.4855151575071956,
+      "radius_to_equivalent_active_disk": 2.5,
+      "g_sigma_sigma": 3706.456863140715,
+      "g_sigma_u": 0,
+      "g_u_u": 3706.552629250995,
+      "sigma_bound": 0.04082601031290427
+    },
+    {
+      "label": "minus_pad",
+      "source_peak": {
+        "chart": "shoulder",
+        "side": 1,
+        "q": 0.010805997591381046,
+        "u": 3.141592653589793
+      },
+      "sigma0": 0.010805997591381046,
+      "u0": 3.141592653589793,
+      "radius_mm": 2.4855151575071956,
+      "radius_to_equivalent_active_disk": 2.5,
+      "g_sigma_sigma": 3706.456863140715,
+      "g_sigma_u": -2.653167481787118e-13,
+      "g_u_u": 3706.552629250995,
+      "sigma_bound": 0.04082601031290427
+    },
+    {
+      "label": "exterior_peak",
+      "source_peak": {
+        "chart": "shoulder",
+        "side": 1,
+        "q": 0.28471419077137344,
+        "u": 4.71238898038469
+      },
+      "sigma0": 0.28471419077137344,
+      "u0": 4.71238898038469,
+      "radius_mm": 2.4855151575071956,
+      "radius_to_equivalent_active_disk": 2.5,
+      "g_sigma_sigma": 3706.45686297746,
+      "g_sigma_u": -3.7634159619345894e-14,
+      "g_u_u": 4235.21375599657,
+      "sigma_bound": 0.04082601031380338
+    },
+    {
+      "label": "interior_peak",
+      "source_peak": {
+        "chart": "shoulder",
+        "side": 1,
+        "q": 0.28471419077137344,
+        "u": 1.5707963267948966
+      },
+      "sigma0": 0.28471419077137344,
+      "u0": 1.5707963267948966,
+      "radius_mm": 2.4855151575071956,
+      "radius_to_equivalent_active_disk": 2.5,
+      "g_sigma_sigma": 3706.45686297746,
+      "g_sigma_u": 1.7543445445880423e-16,
+      "g_u_u": 4235.21375599657,
+      "sigma_bound": 0.04082601031380338
+    }
+  ],
+  "fixture": [
+    0.8,
+    "compliant",
+    "sync",
+    18
+  ],
+  "face_grids": [
+    [
+      24,
+      512
+    ],
+    [
+      48,
+      256
+    ],
+    [
+      48,
+      512
+    ]
+  ],
+  "correct": false,
+  "panel_kernel_sha256": "ddbf3d11708d1198ed9873b40fd5e3705af23bb41cf28c72e5937fb3f20d632b",
+  "reader": [
+    "scripts/read_H080_soft_sync_actual_90_local_space_including_its_two_springs_and_material_peaks_4f20805d.py",
+    "3092e68c9b0dc9d730fc30f415668238ba7d4543ed9d8694b21c5ab9a343be2e"
+  ],
+  "reader_plan": [
+    "parameters/read_H080_soft_sync_actual_90_local_space_including_its_two_springs_and_material_peaks_4f20805d.json",
+    "3b61d50ae9327d654cd9ffbef93fd8a87a4b8cd2b027c9ded7c1fabaed8b8de5"
+  ]
+}

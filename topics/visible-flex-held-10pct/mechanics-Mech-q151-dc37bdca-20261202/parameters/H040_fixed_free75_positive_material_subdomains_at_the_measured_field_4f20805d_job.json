@@ -1,0 +1,20 @@
+{
+  "name": "H040-fixed-free75-actual-material-4-8-comparisons",
+  "script": "contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H040_fixed_free75_positive_material_subdomains_at_the_measured_field_4f20805d.json",
+    "--plan-sha256",
+    "312c1f63e711209165bb462218995b6c4644a5f469335a5ccf79fe5ec7e2094d",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

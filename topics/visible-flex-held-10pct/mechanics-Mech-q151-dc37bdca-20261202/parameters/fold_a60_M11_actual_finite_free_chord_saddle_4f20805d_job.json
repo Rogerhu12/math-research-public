@@ -1,0 +1,18 @@
+{
+  "name": "a60-M11-actual-finite-free-chord-saddle-from-its-measured-eight-row-field",
+  "script": "fold_a60_M11_equilibrium_after_a_finite_release_of_the_original_chord_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a60_M11_actual_finite_free_chord_saddle_4f20805d.json",
+    "--request-sha",
+    "07064e01c150fd3604ac627740526c77d58ec7acea9ad4031eced32d19353ad4",
+    "--minutes",
+    "265"
+  ]
+}

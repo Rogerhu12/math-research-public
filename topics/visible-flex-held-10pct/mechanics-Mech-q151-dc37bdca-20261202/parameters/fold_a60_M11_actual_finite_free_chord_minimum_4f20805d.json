@@ -1,0 +1,25 @@
+{
+  "role": "minimum",
+  "finite_operator_sha256": "4ae453ea446c57d0dc6b474e1364c06eb9552ab5861b6151d915b2f700cbaf90",
+  "direct_worker": [
+    "scripts/fold_a60_M11_original_chord_direct_work_at_its_measured_affine_fields_4f20805d.py",
+    "ca711393bca0a0e2ec0df92f6e1e55dc9b1463fbd8b5c101f32af7715a7066ff"
+  ],
+  "direct_request": [
+    "parameters/fold_a60_M11_direct_chord_work_and_relaxed_coupling_at_the_measured_minimum_4f20805d.json",
+    "0d279593bb3abfca91e5cd9333724483e952249956233c64dea32e0c451c455f"
+  ],
+  "direct_archive": {
+    "run_id": 47707167941,
+    "job_id": 146264319518,
+    "source_commit": "c4482fd825f6f7bbc1c88e431dedfb2260da4f49",
+    "archive_id": 16012783974,
+    "archive_name": "q151-extension-47707167941-1-a60-M11-direct-chord-work-and-relaxed-coupling-at-the-measured-minimum",
+    "archive_bytes": 14106063,
+    "archive_sha256": "34fec3cc6679ac1460e1961b208e966305ca9d437653538bb3d5c8f6ec6b9318"
+  },
+  "measured_chord": [
+    "results/runs/47712100813/extension-1-read-completed-302-303-contact-and-a60-original-numerical-documents/output/a60_minimum/measured_original_chord_at_M11_affine_field.json",
+    "c4842877e1f7b67361e55e0004d2184b7ccce3f2074d4f6a3a41c8d8f485f05a"
+  ]
+}

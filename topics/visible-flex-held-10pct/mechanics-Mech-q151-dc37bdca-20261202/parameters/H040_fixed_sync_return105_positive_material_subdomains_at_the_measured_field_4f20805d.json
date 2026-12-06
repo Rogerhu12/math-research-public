@@ -1,0 +1,170 @@
+{
+  "case": "fixed_sync105",
+  "received": [
+    "results/runs/47712100813/extension-1-read-completed-302-303-contact-and-a60-original-numerical-documents/output/H040_fixed_sync_return105/return105_six_window_positive_quadratures_at_actual_650_field.json",
+    "cecf91f261603c333b1152c2756bbfc7e5ce94a4f2de9c398980dfbf1c2a0c09"
+  ],
+  "source_archive": {
+    "run_id": 47707167941,
+    "job_id": 146264319551,
+    "source_commit": "c4482fd825f6f7bbc1c88e431dedfb2260da4f49",
+    "archive_id": 16013230234,
+    "archive_name": "q151-extension-47707167941-1-H040-return105-measured-650-six-windows-angular-Gauss-4-8",
+    "archive_bytes": 102700,
+    "archive_sha256": "074b51fa4c6cd3eef25819e285ec75082d0355fe10d0f245e693b992076641e9"
+  },
+  "producer": [
+    "scripts/contact_H040_fixed_sync_return105_all_six_material_supports_positive_angular_rules_4f20805d.py",
+    "6e3de60da487f8c53b7932a397c90aeaeaa40fde181845d535d7fd9076604eed"
+  ],
+  "physical_plan": [
+    "parameters/contact_H040_fixed_sync_return105_all_six_material_supports_positive_angular_rules_4f20805d.json",
+    "1ad619fa685cf89c063d3717c19ace9c4d94f404715c553b3fc0e5b68fbe2347"
+  ],
+  "endpoint": "c5563c0dad2de5f1d71dc3f1df5d7e824af9530943104941dc95bbc675494fc8",
+  "operator": "2f601c3f551a3710f8c5f17ba6aaf8022473efe9513a031b14d73aa533f87fa5",
+  "x": "a44888b642cdfae7260abea1f587314e2c1e38be4f6c2d7c9480906776963662",
+  "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+  "angular_background": 1024,
+  "W_shape": [
+    657,
+    650
+  ],
+  "A_shape": [
+    7,
+    657
+  ],
+  "sites": [
+    {
+      "label": "plus_pad",
+      "source_peak": {
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.003320801162726951,
+        "u": 5.988660995905543
+      },
+      "sigma0": -0.003320801162726951,
+      "u0": 5.988660995905543,
+      "radius_mm": 1.5356207718315227,
+      "radius_to_equivalent_active_disk": 2.5,
+      "g_sigma_sigma": 3706.456863007605,
+      "g_sigma_u": -5.965004353864883e-10,
+      "g_u_u": 3706.4596423472904,
+      "sigma_bound": 0.025223450872657982
+    },
+    {
+      "label": "minus_pad",
+      "source_peak": {
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.003320801162726951,
+        "u": 2.8470683423157497
+      },
+      "sigma0": -0.003320801162726951,
+      "u0": 2.8470683423157497,
+      "radius_mm": 1.5356207718315227,
+      "radius_to_equivalent_active_disk": 2.5,
+      "g_sigma_sigma": 3706.456863007605,
+      "g_sigma_u": -5.845510089855495e-10,
+      "g_u_u": 3706.45964234729,
+      "sigma_bound": 0.025223450872657982
+    },
+    {
+      "label": "exterior_surface",
+      "source_peak": {
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.0027717919587358208,
+        "u": 2.84706834231575
+      },
+      "sigma0": -0.0027717919587358208,
+      "u0": 2.84706834231575,
+      "radius_mm": 0.7678103859157613,
+      "radius_to_equivalent_active_disk": 1.25,
+      "g_sigma_sigma": 3706.456863638143,
+      "g_sigma_u": -8.561119343281046e-9,
+      "g_u_u": 3706.4584791998036,
+      "sigma_bound": 0.012611725435256245
+    },
+    {
+      "label": "interior_surface",
+      "source_peak": {
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.0027717919587358208,
+        "u": 5.988660995905543
+      },
+      "sigma0": -0.0027717919587358208,
+      "u0": 5.988660995905543,
+      "radius_mm": 0.7678103859157613,
+      "radius_to_equivalent_active_disk": 1.25,
+      "g_sigma_sigma": 3706.456863638143,
+      "g_sigma_u": -8.567493102080182e-9,
+      "g_u_u": 3706.4584791998045,
+      "sigma_bound": 0.012611725435256245
+    },
+    {
+      "label": "exterior_principal_curvature",
+      "source_peak": {
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.003320801162726951,
+        "u": 5.995166210728244
+      },
+      "sigma0": -0.003320801162726951,
+      "u0": 5.995166210728244,
+      "radius_mm": 0.7678103859157613,
+      "radius_to_equivalent_active_disk": 1,
+      "g_sigma_sigma": 3706.4568630079266,
+      "g_sigma_u": -5.882048915648172e-10,
+      "g_u_u": 3706.459642347286,
+      "sigma_bound": 0.012611725436328443,
+      "principal_quadratic_coefficients": [
+        0.010035762684280582,
+        -0.19934940332617387,
+        0.9899642373157197
+      ]
+    },
+    {
+      "label": "interior_principal_curvature",
+      "source_peak": {
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.009581051428677243,
+        "u": 2.8486023231036355
+      },
+      "sigma0": -0.009581051428677243,
+      "u0": 2.8486023231036355,
+      "radius_mm": 0.7678103859157613,
+      "radius_to_equivalent_active_disk": 1,
+      "g_sigma_sigma": 3706.4568629910855,
+      "g_sigma_u": -3.050198046853322e-10,
+      "g_u_u": 3706.5236138326622,
+      "sigma_bound": 0.012611725436357095,
+      "principal_quadratic_coefficients": [
+        0.9456795359299591,
+        -0.4532979208125997,
+        0.05432046407004108
+      ]
+    }
+  ],
+  "fixture": [
+    0.4,
+    "fixed",
+    "sync",
+    123
+  ],
+  "face_grids": [
+    [
+      48,
+      512
+    ],
+    [
+      48,
+      1024
+    ]
+  ],
+  "correct": true,
+  "panel_kernel_sha256": "ddbf3d11708d1198ed9873b40fd5e3705af23bb41cf28c72e5937fb3f20d632b",
+  "report_member": "return105_six_window_positive_quadratures_at_actual_650_field.json"
+}
