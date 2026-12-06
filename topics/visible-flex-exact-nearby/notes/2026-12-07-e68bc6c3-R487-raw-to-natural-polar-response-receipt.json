@@ -1,0 +1,41 @@
+{
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "constantAbs": 8.959391000000002e-11,
+  "nuAbs": 8.000000000000001e-10,
+  "shiftedF": 7.886198716601766e-8,
+  "northTurningRadiusLower": 1.5473103521576708,
+  "caps": [
+    {
+      "side": "south",
+      "p0": 0.0000687642895757313,
+      "p1": 0.00010635237701147894,
+      "angularMultiplier": 0.00003287038842364965,
+      "derivativeMultiplier": 0.000011442366585256767,
+      "capD": 0.22591166687550382,
+      "fullRaw": 0.00015254637359634788,
+      "constantRaw": 1.1837795828194069e-9,
+      "Qbridge": 0.018256179513565507,
+      "logJacobianLoss": 0.00000783646867914139,
+      "zeroTurnL2Squared": 12076.49541420553,
+      "nonmeanTraceSquared": 8.108404256842,
+      "relativeRaw": 0.047765665951204184,
+      "rawVersusNaturalPoissonExcess": 0.05016167160042405
+    },
+    {
+      "side": "north",
+      "p0": 0.000007193767078272806,
+      "p1": 0.00000797332600729998,
+      "angularMultiplier": 0.0000053972192761133955,
+      "derivativeMultiplier": 8.572691868448242e-7,
+      "capD": 0.14351709468780896,
+      "fullRaw": 0.000013248461117676854,
+      "constantRaw": 2.217859720044141e-11,
+      "Qbridge": 0.0061728943819192115,
+      "logJacobianLoss": 1.9133736891796567,
+      "zeroTurnL2Squared": 894267.3003948643,
+      "nonmeanTraceSquared": 8.108404256842,
+      "relativeRaw": 0.035695227523407015,
+      "rawVersusNaturalPoissonExcess": 0.037016541390469435
+    }
+  ]
+}
