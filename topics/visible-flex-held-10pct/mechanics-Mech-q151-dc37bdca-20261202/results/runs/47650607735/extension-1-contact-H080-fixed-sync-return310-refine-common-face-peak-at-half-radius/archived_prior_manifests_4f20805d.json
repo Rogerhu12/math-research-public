@@ -1,0 +1,8 @@
+{
+  "source_commit": "7f4276418a666e2156bcbebbb306ebaf8b0f1aed",
+  "retained_current_manifest": "results/runs/47650607735/extension-1-contact-H080-fixed-sync-return310-refine-common-face-peak-at-half-radius/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1761,
+  "tracked_directory_before_bytes": 198122309,
+  "registry_sha256": "85503ffd249a773a4425317c79317233e42ee83270753661573ba10771a629be"
+}

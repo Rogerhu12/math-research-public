@@ -8195,6 +8195,14 @@
       "git_blob": "0c8f70661aef0e74704b03afb7805ca5f0dc9050",
       "source_commit": "994e5e773f6f6e8d12634d9eb6ea07aa24a05ebe",
       "producer_script": "read_a30_K81_M11_resumed_saddle_from_its_measured_third_material_section_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47650607735/extension-1-read-four-actual-held-paths-from-their-signed-253a-source-fields/run.json",
+      "bytes": 1761,
+      "sha256": "c7394881d39a3a607a9f3714fb09f4ad86a08f979a91d3318e9d5a72a6b53dd0",
+      "git_blob": "0025a2de71719519262392178a3377a7ea8d7741",
+      "source_commit": "7f4276418a666e2156bcbebbb306ebaf8b0f1aed",
+      "producer_script": "read_four_held_paths_from_their_253a_archived_equilibria_4f20805d.py"
     }
   ]
 }
