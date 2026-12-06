@@ -1,0 +1,31 @@
+name: Certify the two flat return rulings and their actual initial shortcuts
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-certify-the-flat-wall-shortcut-for-both-initial-transverse-roofs.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify every arc, roof segment and the actual two material stations
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/79c6f4e6e655f36f918e50d8aa212c81ddf70446" -o verify.py
+          test "$(git hash-object verify.py)" = '79c6f4e6e655f36f918e50d8aa212c81ddf70446'
+          python -m pip install --quiet python-flint
+          python -u verify.py result
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: initial-path-and-terminal-ruling-certificates-on-both-actual-roofs
+          path: result
+          retention-days: 45
