@@ -1,0 +1,84 @@
+{
+  "published_loads": [
+    "results/source_receipts/sixteen_grip_load_bounds_with_actual_227_controls_4f20805d.json",
+    "bc4064b27c79f284487f4398ce0cbe4912fa750cd5aac437cfd045a6bc7d3824"
+  ],
+  "operators": {
+    "scripts/read_H080_soft_sync_two_hand_releases_and_H020_free_actual_stops_4f20805d.py": "cb93bafff710cd19184e76e3f4036d19c3c667c6ff18169c832162e7e7a4d962",
+    "scripts/read_ten_actual_grip_prefixes_from_registered_fields_4f20805d.py": "e479e91f2e5114715c1bf8cfbadab2f895ab155d1a66580679cefef65ea59ef9",
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+    "scripts/read_three_223_234_grip_archives_with_their_actual_stops_4f20805d.py": "f6846e28cf08ded4bdf15ff42c8d3693a2cdf523bcd51e804125c24b8d389682"
+  },
+  "cases": [
+    {
+      "label": "H060_soft_free",
+      "case": "contact-H060-soft-free-from-16-received-actual-states-through-first-return",
+      "run_id": 47567689222,
+      "source_commit": "7292920f73fff8b9999dbd0751e2939a747d70af",
+      "job_id": 145823123165,
+      "archive_name": "q151-extension-47567689222-1-contact-H060-soft-free-from-16-received-actual-states-through-first-return",
+      "archive_id": 15973443836,
+      "archive_bytes": 631969,
+      "archive_sha256": "d1518b388afa0e7b478f861c1ded82527032b88c07ce2c7afbe4a8c889c33f9e",
+      "original_request": [
+        "parameters/contact_H060_soft_free_211_actual_first_return_4f20805d.json",
+        "fdff703ba512d6c8810f6a334c5da84bb6f55e207b7915d21898a4a7b0851ef2"
+      ],
+      "original_job": [
+        "parameters/contact_H060_soft_free_211_actual_first_return_4f20805d_job.json",
+        "bed0ee2b7b101b4e12abf66f657b18c7a1ff5dc30ed966f5ee02b4ec401ad6bf"
+      ],
+      "entry": [
+        "scripts/contact_H060_639_measured_prefix_retained_cartesian_source_4f20805d.py",
+        "80ced79179cb4fbee30612baa38eec6e65909c2dcc3cd2ed295a80e025a0aad3"
+      ]
+    },
+    {
+      "label": "H040_soft_sync",
+      "case": "contact-H040-soft-sync-from-13-received-actual-states-through-first-return",
+      "run_id": 47567689222,
+      "source_commit": "7292920f73fff8b9999dbd0751e2939a747d70af",
+      "job_id": 145823123142,
+      "archive_name": "q151-extension-47567689222-1-contact-H040-soft-sync-from-13-received-actual-states-through-first-return",
+      "archive_id": 15974070708,
+      "archive_bytes": 663793,
+      "archive_sha256": "58483a2d3adbeaf7dd799d43b81a9b4d0f8228f81d96a56bd84257a7f2296559",
+      "original_request": [
+        "parameters/contact_H040_soft_sync_211_actual_first_return_4f20805d.json",
+        "8de40370f3ecec6f2144895257b9dd2e9d99dfb3d6ea235cfba81297514aa9a1"
+      ],
+      "original_job": [
+        "parameters/contact_H040_soft_sync_211_actual_first_return_4f20805d_job.json",
+        "ff371e9fe9eccff4902b7de415643a82c3ab8b8f795366944fb9f69960164b18"
+      ],
+      "entry": [
+        "scripts/contact_H040_soft_sync_639_current_G5_from_registered_quadratures_4f20805d.py",
+        "e96c8538548e50391d73ca732b2f89646a7de962a71e6f63c24a93124b523ba1"
+      ]
+    },
+    {
+      "label": "H080_fixed_sync",
+      "case": "contact-H080-fixed-sync-from-signed-222-archive-to-first-return",
+      "run_id": 47594197931,
+      "source_commit": "f92aa5cd85ea4058dee74a857f81dab0d9406493",
+      "job_id": 145907312781,
+      "archive_name": "q151-extension-47594197931-1-contact-H080-fixed-sync-from-signed-222-archive-to-first-return",
+      "archive_id": 15974565773,
+      "archive_bytes": 3779965,
+      "archive_sha256": "b985eeb0646928e2f85b904d907590ee97b8b264588aa8b46b418aa429705257",
+      "original_request": [
+        "parameters/contact_H080_fixed_sync_222_signed_archive_to_first_return_4f20805d.json",
+        "0f1087ac19a93733ff17e9cc24f9671ccf771dbca51c2d3999977eb136c2eab5"
+      ],
+      "original_job": [
+        "parameters/contact_H080_fixed_sync_222_signed_archive_to_first_return_4f20805d_job.json",
+        "6d39860707736d4b2d3857dc8239116db3d8a8b0d7fb8b61407d0dd40c54e477"
+      ],
+      "entry": [
+        "scripts/contact_H020_free_H080_fixed_sync_signed_222_archive_to_first_return_4f20805d.py",
+        "a8a043bcabe7beb20ba5a2f53119769e9086cbbe35b9ff12efd5af83822ffce9"
+      ]
+    }
+  ],
+  "scope": "Read the actual accepted parents, original engineering loads and stopping diagnostics of three completed source archives."
+}

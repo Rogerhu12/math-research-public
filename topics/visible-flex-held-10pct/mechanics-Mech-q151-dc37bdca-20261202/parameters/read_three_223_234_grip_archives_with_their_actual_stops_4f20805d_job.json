@@ -1,0 +1,14 @@
+{
+  "name": "read-three-original-223-234-grip-archives-and-real-stops",
+  "script": "read_three_223_234_grip_archives_with_their_actual_stops_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_three_223_234_grip_archives_with_their_actual_stops_4f20805d.json",
+    "--plan-sha256",
+    "07bf7dd96dd0ce43d3452575c36dce3753ff922fda5e66c85e1fe8ceca07cd71",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
