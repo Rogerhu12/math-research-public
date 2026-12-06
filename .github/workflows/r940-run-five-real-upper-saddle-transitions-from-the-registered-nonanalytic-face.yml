@@ -1,0 +1,47 @@
+name: Read five real C2 upper saddle ribbons and jointly improve their actual physical metrics
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-run-five-real-upper-saddle-transitions-from-the-registered-nonanalytic-face.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  upper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47620678498
+          github-token: ${{ github.token }}
+          path: face
+      - name: Restore the actual finite material surface without repeating its characteristic solve
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3dde1ea2a0770d9510b067a9e36a655c42a4e5ee/topics/visible-flex-new-mechanism/scripts/r940_build_the_complete_inward_core_as_a_true_graph_and_round_its_actual_saddle_rim_before_fitting_the_whole_ball_conditions.py" -o r940_build_the_complete_inward_core_as_a_true_graph_and_round_its_actual_saddle_rim_before_fitting_the_whole_ball_conditions.py
+          test "$(git hash-object r940_build_the_complete_inward_core_as_a_true_graph_and_round_its_actual_saddle_rim_before_fitting_the_whole_ball_conditions.py)" = "43676d135239855d535a1c0d4c39c62ad83486bf"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3dde1ea2a0770d9510b067a9e36a655c42a4e5ee/topics/visible-flex-new-mechanism/scripts/r940_integrate_one_c2_material_face_from_each_of_four_actual_saddle_fields_and_bound_its_full_metric_and_normal_tube.py" -o r940_integrate_one_c2_material_face_from_each_of_four_actual_saddle_fields_and_bound_its_full_metric_and_normal_tube.py
+          test "$(git hash-object r940_integrate_one_c2_material_face_from_each_of_four_actual_saddle_fields_and_bound_its_full_metric_and_normal_tube.py)" = "f747ec515dde47e3965166caff17ac374d49e0c8"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3dde1ea2a0770d9510b067a9e36a655c42a4e5ee/topics/visible-flex-new-mechanism/scripts/r940_develop_four_smooth_characteristic_crescents_on_the_actual_widened_lid_saddle_and_export_their_nonanalytic_material_rim.py" -o r940_develop_four_smooth_characteristic_crescents_on_the_actual_widened_lid_saddle_and_export_their_nonanalytic_material_rim.py
+          test "$(git hash-object r940_develop_four_smooth_characteristic_crescents_on_the_actual_widened_lid_saddle_and_export_their_nonanalytic_material_rim.py)" = "32adae99541db4218810d1fc4ff638b5197f8aa3"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3dde1ea2a0770d9510b067a9e36a655c42a4e5ee/topics/visible-flex-new-mechanism/scripts/r940_develop_the_actual_fixed_metric_characteristic_crescent_and_export_all_six_traces_of_its_new_free_material_rim.py" -o r940_develop_the_actual_fixed_metric_characteristic_crescent_and_export_all_six_traces_of_its_new_free_material_rim.py
+          test "$(git hash-object r940_develop_the_actual_fixed_metric_characteristic_crescent_and_export_all_six_traces_of_its_new_free_material_rim.py)" = "f62b14b65d90cedde2a7745ed21a88250ba0bec2"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3dde1ea2a0770d9510b067a9e36a655c42a4e5ee/topics/visible-flex-new-mechanism/scripts/r940_develop_a_new_finite_width_upper_Enneper_ribbon_from_the_actual_nonanalytic_face_and_solve_all_three_metric_entries_with_a_moving_reference.py" -o r940_develop_a_new_finite_width_upper_Enneper_ribbon_from_the_actual_nonanalytic_face_and_solve_all_three_metric_entries_with_a_moving_reference.py
+          test "$(git hash-object r940_develop_a_new_finite_width_upper_Enneper_ribbon_from_the_actual_nonanalytic_face_and_solve_all_three_metric_entries_with_a_moving_reference.py)" = "100fa5651d2cfab36fe1f36ef26973d370bd4cd1"
+          python -m py_compile *.py
+          python -m pip install --disable-pip-version-check numpy scipy python-flint
+      - name: Fit the independent reference and four moving images
+        run: python -u r940_develop_a_new_finite_width_upper_Enneper_ribbon_from_the_actual_nonanalytic_face_and_solve_all_three_metric_entries_with_a_moving_reference.py face result
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: five-real-nonanalytic-saddle-ribbons-and-their-jointly-released-material-reference
+          path: result
+          retention-days: 45
