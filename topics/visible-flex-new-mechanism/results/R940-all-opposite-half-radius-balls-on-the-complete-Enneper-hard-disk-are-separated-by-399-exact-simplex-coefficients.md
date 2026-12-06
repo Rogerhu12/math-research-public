@@ -173,3 +173,40 @@ Thus \(p>.848,\ -v>.96\), and \(j=2rp/(1+p^2)>.492,\ x=p-p^3/3>.643\). The horiz
 Also \(B_z\ge H-q^2>1.40>g\). Since \(a>p_0+S\) by \(g\ge r_s>r\), the outward and upward translate of the known ball clears the whole lower core in this case too.
 
 This proves all exterior radius-\(S\) balls with source on the original Enneper top-face normal against the two entire solid core pieces. The conditions for normals strictly between the adjoining face normals and for the other source pieces remain distinct. An altered nonanalytic disk requires its own estimate for (2) and its corresponding projected domain.
+
+## Larger physical balls for any pair with a foot on the actual outer rim
+
+Let both signed balls have radius \(b=13/25=.52\). For the original scale-one Enneper map, all phases and either ordered choice of the inward and outward foot satisfy
+\[
+ |F(\zeta)-bN(\zeta)-F(z)-bN(z)|\ge 2b
+ \quad\text{if}\quad
+ \frac{37}{100}\le \frac{|z|^2+|\zeta|^2}{2}\le\frac{751}{1000}.
+\]
+The inequality is strict at different feet. In particular it includes **every** pair between the whole current hard disk and the complete material rim \(q=.865766\), since \(q^2/2>.37\). The on-rim support balls themselves can use .51 or .52 even though the complete disk has a central focal radius of .5.
+
+With the same \(P,Q,X,Y,Z,U\) as above, formula (4) now has
+\[
+ \mathcal M_b=PQ/9-4b^2,\qquad
+ \mathcal C_b=2b\,\mathcal C,\qquad \mathcal E_b=2b\,\mathcal E .
+\]
+The nonnegative \(\mu_-\mu_+K\sin^2\theta\) term is unchanged. The two required signs follow from the integer polynomials
+\[
+ M=625PQ-6084,\qquad
+ H=M^2-2304(169)(625)\,Z\{X(U-Z)^2+Y(U+Z)^2\}.
+\]
+These are \(625\cdot9\mathcal M_b\) and \((625\cdot9)^2(\mathcal M_b^2-\mathcal C_b^2-\mathcal E_b^2)\). The restriction \(s=X+Y+Z\in[.37,.751]\) follows directly from the two original material radii.
+
+The [exact integer program](../scripts/r940_certify_opposite_radius_point_52_balls_for_all_pairs_with_one_foot_on_the_Enneper_mouth.cjs) starts with \([0,.751]^3\). On each rational box, clip the range of \(s\) to the true shell, then take
+\[
+ \begin{aligned}
+ P_{\rm lo}&=(1+s_{\rm lo})^2-4X_{\rm hi}Z_{\rm hi},\\
+ Q_{\rm lo}&=(3U_{\rm lo}-Z_{\rm hi})^2+12X_{\rm lo}Z_{\rm lo},\\
+ T_{\rm hi}&=X_{\rm hi}(U_{\rm hi}-Z_{\rm lo})^2+
+              Y_{\rm hi}(1+s_{\rm hi})^2 .
+ \end{aligned}
+\]
+All the squared quantities have nonnegative unsquared endpoints. A box passes only when \(P_{\rm lo}>0,\ M_{\rm lo}=625P_{\rm lo}Q_{\rm lo}-6084>0\) and \(M_{\rm lo}^2-2304(169)(625) Z_{\rm hi}T_{\rm hi}>0\). Failing boxes are bisected on the longest axis. All endpoints use one common integer scale \(1000\cdot2^{22}\); adjacent children share the same exact integer endpoint.
+
+The complete binary tree contained 3,867 nodes, 1,790 strict passing leaves, 144 leaves outside the closed shell, and no unresolved leaves. Maximum depth was 24. GitHub Actions replay **47643763930**, job **146063858945**; artifact **15985226140**, 441 bytes, SHA-256 `8aa0386061d2507c5b511e482c067dde1b9c6de88495e0d3e7d9cbdff9b68b7e`. [Exact new input](../computations/r940-point-52-rolling-balls-at-the-outer-saddle-rim-20261206.json)
+
+Combining this shell with the whole-disk half-radius proof gives a spatially varying radius. Both inward and outward radii may be chosen independently at each material point, up to .5 everywhere and up to .52 where \(|z|\ge.861\). If either selected radius exceeds .5, that foot alone guarantees the mean squared radius exceeds .37; shrinking the other ball by tangency proves the claim. The test concerns the actual prescribed hard normals on the original disk. An added intermediate fan normal, a new free piece, or a changed nonanalytic hard surface requires its own comparison.
