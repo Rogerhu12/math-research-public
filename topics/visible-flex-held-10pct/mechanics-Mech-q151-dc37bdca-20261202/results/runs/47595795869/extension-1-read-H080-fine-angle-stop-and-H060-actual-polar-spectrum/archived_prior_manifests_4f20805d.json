@@ -1,0 +1,8 @@
+{
+  "source_commit": "17a4aff99d4b39f9ed8234419499733fb47eea7e",
+  "retained_current_manifest": "results/runs/47595795869/extension-1-read-H080-fine-angle-stop-and-H060-actual-polar-spectrum/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 4002,
+  "tracked_directory_before_bytes": 199714756,
+  "registry_sha256": "a4e6c7384ef0b1a5d96368ee90fb9896f269c130361b24660c6c97450496d4dc"
+}

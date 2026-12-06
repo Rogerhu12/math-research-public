@@ -7331,6 +7331,14 @@
       "git_blob": "dbbffc9001e3e32751c283e5196fdb8b5e0fd054",
       "source_commit": "b6eb002e3e9e287aa7031f68bac0ae601a997f4e",
       "producer_script": "read_H010_H080_fine_histories_from_their_signed_short_readback_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/run.json",
+      "bytes": 4002,
+      "sha256": "f06a4a88df8829f505e0b63a44def3cda0594b750037eeb5ce8e11b4ac239aad",
+      "git_blob": "a52d922178695ebd8b9fb908d702512addf53e9c",
+      "source_commit": "17a4aff99d4b39f9ed8234419499733fb47eea7e",
+      "producer_script": "read_H020_H040_D150_actual_fine_histories_from_their_own_fields_4f20805d.py"
     }
   ]
 }
