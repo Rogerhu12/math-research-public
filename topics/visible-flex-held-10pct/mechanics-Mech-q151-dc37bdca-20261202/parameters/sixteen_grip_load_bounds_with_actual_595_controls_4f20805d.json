@@ -1,0 +1,27 @@
+{
+  "stem": "sixteen_grip_load_bounds_with_actual_595_controls_4f20805d",
+  "previous": {
+    "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_593_controls_4f20805d.json",
+    "source_commit": "eda957b463aaff3155c62493f1f2705788ab1ff6",
+    "bytes": 27688,
+    "sha256": "501c3e4be2e11e1a47ff2eed08cdb28aa5d86a267aab4d95b26286a0eefa0cfa"
+  },
+  "response": {
+    "path": "results/runs/47707167941/extension-1-read-H040-soft-sync-actual-110-and-115-after-measured-105/output/actual_H040_soft_sync_105_110_115_response.json",
+    "source_commit": "bbc45b4b122294b3c0d7e400eeb124a19e337edc",
+    "bytes": 7460,
+    "sha256": "07b7e7e1de5c0362a7a1e280b40e5f511931f1e7fb613c9524ca58260f6fc693"
+  },
+  "signed_path": {
+    "path": "results/runs/47707167941/extension-1-read-H040-soft-sync-actual-110-and-115-after-measured-105/output/H040_soft_sync_signed_path.json",
+    "source_commit": "bbc45b4b122294b3c0d7e400eeb124a19e337edc",
+    "bytes": 17449,
+    "sha256": "930e4b9036bf9d25580c982ab87ff9960920a05ca75284cc9ae93191cd6ef859"
+  },
+  "counts": {
+    "path": "results/runs/47707167941/extension-1-read-H040-soft-sync-actual-110-and-115-after-measured-105/output/measured_grip_counts_and_stops.json",
+    "source_commit": "bbc45b4b122294b3c0d7e400eeb124a19e337edc",
+    "bytes": 1300,
+    "sha256": "87e9e415689a7dd904c09cf33c98efeb3f28e839602b138e91bdefaacac552e1"
+  }
+}

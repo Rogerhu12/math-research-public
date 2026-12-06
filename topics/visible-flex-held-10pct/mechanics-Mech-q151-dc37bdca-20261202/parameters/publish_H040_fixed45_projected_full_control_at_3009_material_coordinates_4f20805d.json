@@ -1,0 +1,30 @@
+{
+  "archive": {
+    "run_id": 47698475120,
+    "job_id": 146236851665,
+    "source_commit": "ff2adc052cbe8e37d9001812a128ad24a852f17c",
+    "archive_id": 16012236377,
+    "archive_name": "q151-extension-47698475120-1-H040-fixed45-i00-from-its-measured-3045-field-to-the-3009-section",
+    "archive_bytes": 215014074,
+    "archive_sha256": "6877e1a3fbe6d0cf50e51471b3f4239f9c6eb105003b20164a361fb22d83e9d6"
+  },
+  "selected_field": "H040_4500",
+  "control": {
+    "body": "H040",
+    "degree": 45,
+    "control_index": 0,
+    "displacement_coordinates": 3045
+  },
+  "physical_worker": [
+    "scripts/amplitude_five_measured_fixed_sections_projected_onto_their_own_intermediate_material_spaces_4f20805d.py",
+    "f1beef14d1415891c797a50fcd5b297dac55cfa0f72d6f0c5d8d535f898859df"
+  ],
+  "physical_job": [
+    "parameters/H040_fixed45_i00_from_its_measured_fine_field_in_the_3009_material_space_4f20805d_job.json",
+    "21e63b25d22a9d2b97624c125f42baef556ced5d7feb79550b1b16826e5f47c4"
+  ],
+  "physical_plan": [
+    "parameters/H040_fixed45_i00_from_its_measured_fine_field_in_the_3009_material_space_4f20805d.json",
+    "9ee7d48b0032120123678d0b6cf3a946fa7811f905c53f2509dc56f664180f08"
+  ]
+}

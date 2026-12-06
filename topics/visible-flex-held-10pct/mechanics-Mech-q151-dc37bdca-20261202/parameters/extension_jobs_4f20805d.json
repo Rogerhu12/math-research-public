@@ -1,59 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "302: measure positive angular and radial rules at the actual H040 return105 field; repair only the original H040/75 manifest case check; receive two completed held controls and two completed H010 intermediate controls; measure the original chord directly at the three M11 a60 affine states.",
+  "purpose": "303: receive the actual saved H040 and H080 270-degree material cursors; measure only the next H040 compliant synchronous control at 120 degrees; copy the two completed H040/45 material response originals.",
   "jobs": [
     {
-      "name": "contact-H040-fixed-free75-1824-independent-original-G3-and-angular-sources",
-      "script": "contact_H040_fixed_free75_same_1824_field_on_both_original_independent_sources_4f20805d.py",
+      "name": "read-H040-soft-free270-2447-current-field-and-4096-trial-tiles",
+      "script": "read_H040_soft_free270_actual_2447_field_and_its_4096_trial_integrals_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H040_fixed_free75_same_1824_field_on_both_original_independent_sources_4f20805d.json",
+        "{task}/parameters/read_H040_soft_free270_actual_2447_field_and_its_4096_trial_integrals_4f20805d.json",
         "--plan-sha256",
-        "ebc83dd2e5786b6eaead98ad364da10fbc870132aa2c3ceebe3b38194b883a79",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "268",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "0"
-      ]
-    },
-    {
-      "name": "H040-return105-measured-650-six-windows-angular-Gauss-4-8",
-      "script": "contact_H040_fixed_sync_return105_all_six_material_supports_positive_angular_rules_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_fixed_sync_return105_all_six_material_supports_positive_angular_rules_4f20805d.json",
-        "--plan-sha256",
-        "1ad619fa685cf89c063d3717c19ace9c4d94f404715c553b3fc0e5b68fbe2347",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "268",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "0"
-      ]
-    },
-    {
-      "name": "read-H040-soft-sync-actual-110-and-115-after-measured-105",
-      "script": "read_H040_soft_sync_actual_110_and_115_after_its_measured_105_field_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H040_soft_sync_actual_110_and_115_after_its_measured_105_field_4f20805d.json",
-        "--plan-sha256",
-        "85c4cde35238f21f5e2a4db37c71f3c99e6f90fb1250ba8d22ed0aaeaf3deb0e",
+        "52972b52d85e9cc3b8b43b9d963631f8b23fee283b668b5085bab2e3f0967cda",
         "--grid-dir",
         "{grid}",
         "--out",
@@ -61,71 +17,59 @@
       ]
     },
     {
-      "name": "read-H010-fixed90-resumed-full-and-fourth-actual-3009-fields",
-      "script": "read_H010_fixed90_resumed_full_and_fourth_controls_at_3009_material_coordinates_4f20805d.py",
+      "name": "read-H080-soft-free-270-actual-3023-source-and-cursors",
+      "script": "read_H080_soft_free270_actual_3023_curvature_field_and_material_cursors_4f20805d.py",
       "args": [
-        "--out",
-        "{out}",
+        "--plan",
+        "{task}/parameters/read_H080_soft_free270_actual_3023_curvature_field_and_material_cursors_4f20805d.json",
+        "--plan-sha256",
+        "504be92d839949ea5b81c1a07008943c628b0d75e88b872d05a44c568449c7be",
         "--grid-dir",
         "{grid}",
-        "--request",
-        "parameters/read_H010_fixed90_resumed_full_and_fourth_controls_at_3009_material_coordinates_4f20805d.json",
-        "--request-sha",
-        "b46ab5127d0ca7414420d2edae95acd74c0a7737b745d0db8679afd5d2bb0e84"
+        "--out",
+        "{out}"
       ]
     },
     {
-      "name": "a60-M11-direct-chord-work-and-relaxed-coupling-at-the-measured-fold",
-      "script": "fold_a60_M11_original_chord_direct_work_at_its_measured_affine_fields_4f20805d.py",
+      "name": "H040-soft-sync-measure-only-120-after-the-actual-115-torque",
+      "script": "contact_H040_soft_sync_120_from_its_actual_115_degree_torque_4f20805d.py",
       "args": [
+        "--registration",
+        "{task}/parameters/contact_H040_soft_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
+        "--registration-sha256",
+        "8d64281a2c1da5a129ab0836a302bea916b4b6e9fea2979b4d52ce6cebf4730f",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a60_M11_direct_chord_work_and_relaxed_coupling_at_the_measured_fold_4f20805d.json",
-        "--request-sha",
-        "f90f24ddcf5fe2225fd1253db3c9edf4acc8d8e1593328ff64351111693237d2",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
         "--minutes",
-        "265"
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H040_soft_sync_120_from_its_actual_115_degree_torque_4f20805d.json",
+        "--resume-sha256",
+        "64a53b75208f441cf1c925a93c315f8cce3ae043f3986e8af55e9a23918786fd"
       ]
     },
     {
-      "name": "a60-M11-direct-chord-work-and-relaxed-coupling-at-the-measured-minimum",
-      "script": "fold_a60_M11_original_chord_direct_work_at_its_measured_affine_fields_4f20805d.py",
+      "name": "publish-H040-45-full-original-3009-material-summary-and-response",
+      "script": "publish_measured_projected_material_field_and_response_from_its_original_archive_4f20805d.py",
       "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a60_M11_direct_chord_work_and_relaxed_coupling_at_the_measured_minimum_4f20805d.json",
-        "--request-sha",
-        "0d279593bb3abfca91e5cd9333724483e952249956233c64dea32e0c451c455f",
-        "--minutes",
-        "265"
-      ]
-    },
-    {
-      "name": "a60-M11-direct-chord-work-and-relaxed-coupling-at-the-measured-saddle",
-      "script": "fold_a60_M11_original_chord_direct_work_at_its_measured_affine_fields_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
         "--grid-dir",
         "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_a60_M11_direct_chord_work_and_relaxed_coupling_at_the_measured_saddle_4f20805d.json",
-        "--request-sha",
-        "6f6d07a4ad49e74b3178ab604d84d6effc5db9654cfa7b04719b8b4168775cb8",
-        "--minutes",
-        "265"
+        "--plan",
+        "{task}/parameters/publish_H040_fixed45_projected_full_control_at_3009_material_coordinates_4f20805d.json",
+        "--plan-sha256",
+        "4a06e8f46fa1ad35835eb2edd6ba6aa70b62b5599fdbf3d74020b9676f8ded7a"
       ]
     }
   ]

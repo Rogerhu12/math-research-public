@@ -304,3 +304,17 @@ node scripts/receive_closed_fixed_amplitude_and_free_phase_peak_measurements_by_
 ### 303：H150／.2 mm、90°满幅原场的中间空间
 
 第300批 `H020-fixed90-i00-from-its-measured-3045-field-to-the-3009-section` 的实际结果已在运行47698475120／作业146236851680发布。入口脚本及参数仍用该批登记；3045原场第82步复用，3009场在两套新积分后未再迭代。数值原件位于 `results/runs/47698475120/extension-1-H020-fixed90-i00-from-its-measured-3045-field-to-the-3009-section/output/`，`actual_projected_middle_material_response.json` 为20204字节／SHA256 `c38cb7e3d026191d480e8d72363d67b0452bcaeb798f53a313277e45775e1bbe`，`fields/i00/material_midpoint_responses.json` 为16165字节／`258a00e69d3b73bd0cea812379de7e00ee2267b737e8586db9e89491e6caf6e2`，二者固定Git提交 `c4482fd825f6f7bbc1c88e431dedfb2260da4f49`。前者含原细场官方归档、各场x/g、分项相邻比较；后者含3009场的328／556块真实材料覆盖。按文件中的源值计算三能三面，不以零次校正替代积分。
+
+第302批纯读 `read-H010-fixed90-resumed-full-and-fourth-actual-3009-fields`（运行47707167941／作业146264319522）已发布实际3009第86／82步与原3045第87／82步比较。输出目录 `results/runs/47707167941/extension-1-read-H010-fixed90-resumed-full-and-fourth-actual-3009-fields/output/` 中两科学JSON分别53543／49014字节，SHA256为 `25255b5d3f65083e56851885ea47a05f5273fd2d13db91c6c8034010fd701a9f`／`8157c9c4c4022650dd9afd2fe01e3240bd2c18926d2376eccb2170b19cb85ced`，固定原文提交 `8e0318d38da8de10e44f4894b843b503de29f87c`。读者完整保留原物理参数哈希a7ffbfbc…与接续参数a47717d8…、官方ZIP身份和每个梯度块；其入口及完整哈希用第302批登记。两场实际六主量源、空间均过，不重复求解。
+
+
+### 303：握持原场、下一峰侧及四个执行作业
+
+新增两份0.4 mm软指同步实测控制及595点载荷汇总均可在本目录直接重放：
+
+```sh
+node scripts/receive_contact_H040_soft_sync_110_and_115_from_the_measured_105_torque_window_4f20805d.mjs
+node scripts/receive_sixteen_grip_load_bounds_with_actual_595_controls_4f20805d.mjs
+```
+
+两读者分别核原三份／四份已发布JSON的完整长度和SHA256，仅接105°→110°→115°真实前驱，不新增平衡或积分。第303批执行注册含四个作业：H4软自由270°原2447场及4096材料试探游标；H8软自由270°原3023场及逐组材料游标；H4软同步从原115°仅接120°；H4固定45°满幅原3009计算的两份科学JSON。H4／H8两270°只读档为16011109440（573495字节／`29ad4ea7e1e5618bb374fd5b02145343612433a57f9e041d8eca209b64ba1251`）及16011986385（399093字节／`70f8028d95a2b85ef104e38029c285e5453d7ef090ffa0908bc5a68344cfa8e8`）。H4／45°原档16012236377（215014074字节／`6877e1a3fbe6d0cf50e51471b3f4239f9c6eb105003b20164a361fb22d83e9d6`）。120°继承原档16010467497的完整24节点、115°两指簧和G5状态，步号仅23→24；保存的原窗口登记不改其旧物理含义。全参数、入口与接收数值身份见第303批来源登记。

@@ -1,0 +1,14 @@
+{
+  "name": "publish-H040-45-full-original-3009-material-summary-and-response",
+  "script": "publish_measured_projected_material_field_and_response_from_its_original_archive_4f20805d.py",
+  "args": [
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}",
+    "--plan",
+    "{task}/parameters/publish_H040_fixed45_projected_full_control_at_3009_material_coordinates_4f20805d.json",
+    "--plan-sha256",
+    "4a06e8f46fa1ad35835eb2edd6ba6aa70b62b5599fdbf3d74020b9676f8ded7a"
+  ]
+}
