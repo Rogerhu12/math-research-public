@@ -260,3 +260,7 @@
 ## R940：新强负K整初体的直径夹界宽度小于0.0000052
 
 [完整初径的整数证明](results/R940-the-stronger-stadium-reference-has-an-entire-initial-diameter-between-9.4634552-and-9.4634604.md)（c78492b03f4dbea7b7d5b8033a99a092527152c5）。对实际新d=.18/.20、B3.72/R.996、end1.34的整个初体，9.4634552<D0<9.4634604；下界来自真实smoothcore和两个完整凸盖的支持，上界包含全部回程。故本题必要r>.94634552，可严格区分chosen r.95失效与题阈本身失效。尚无整盖共同g。
+
+## R940：保宏观位移的真实负腰材料平移边值
+
+[负腰主文新增材料边值节](results/R940-a-complete-common-metric-extension-of-the-negative-curvature-stadium-belt-changes-unmarked-shape-at-all-but-finitely-many-macroscopic-phases.md)：完整硬g不变，取η(τ)=.32τ/.95，原弱轴两固定材料标给δmat≥τ(A−b)−η²/2；在(.949,.95)仍>2.8607202264>.3·9.49559。新真实边界两迹打破free初g中的原固定镜条件，腰像仍有原大形变；若全g完成，有限Isom轨道仍给除有限τ外δE>0。完整free返/帽须实际另求，未把硬片相移计作完整闭合。
