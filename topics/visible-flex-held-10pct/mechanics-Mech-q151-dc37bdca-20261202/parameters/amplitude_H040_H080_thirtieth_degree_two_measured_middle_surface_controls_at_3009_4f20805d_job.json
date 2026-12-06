@@ -1,0 +1,20 @@
+{
+  "name": "H040-H080-two-measured-30-degree-middle-surface-controls-at-3009",
+  "script": "amplitude_H040_H080_thirtieth_degree_two_measured_middle_surface_controls_at_3009_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H040_H080_thirtieth_degree_two_measured_middle_surface_controls_at_3009_4f20805d.json",
+    "--plan-sha",
+    "4f51df47ae98718cf0641d615ede759cbaa7803e4b43d56f18982123a3df6b9a",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "265"
+  ]
+}

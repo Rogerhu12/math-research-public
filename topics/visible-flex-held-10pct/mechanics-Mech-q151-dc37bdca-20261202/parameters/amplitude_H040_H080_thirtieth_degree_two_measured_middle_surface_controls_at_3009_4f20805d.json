@@ -1,0 +1,30 @@
+{
+  "cases": [
+    {
+      "body": "H040",
+      "index": 3,
+      "source_receipt": {
+        "ref": "a77d135d9d2eeffcb643cbe7f9c2cf3d22df5704",
+        "path": "results/runs/47653014133/extension-1-read-H040-H080-original-selected-positive-fields-and-current-source-cursors/output/H040/actual_selected_positive_sources_and_saved_fields.json",
+        "bytes": 67817,
+        "sha256": "a19b85a8070fa4e53fe608e65344ed257c836aac689a9b86531f9a97cea72f24"
+      }
+    },
+    {
+      "body": "H080",
+      "index": 0,
+      "source_receipt": {
+        "ref": "a77d135d9d2eeffcb643cbe7f9c2cf3d22df5704",
+        "path": "results/runs/47653014133/extension-1-read-H040-H080-original-selected-positive-fields-and-current-source-cursors/output/H080/actual_selected_positive_sources_and_saved_fields.json",
+        "bytes": 64791,
+        "sha256": "1efd341c550cc4f776ea32c1f9c3b541a63b0815cd904e8b8111b4dac976d125"
+      }
+    }
+  ],
+  "operators": {
+    "scripts/amplitude_H010_fixed30_two_actual_intermediate_material_fields_4f20805d.py": "5ebfa0539f586e26e304d596d4bda09506ec393bbcadda1705a66554293c2dc9",
+    "scripts/amplitude_selected_positive_peak_fields_from_verified_source_shards_4f20805d.py": "05d4b42b8c26a577f76806568767bba408181d22197154df6acdf4c7dc093d6e",
+    "scripts/amplitude_H040_H080_selected_fixed_curve_peak_controls_4f20805d.py": "c7586417f53ba34d7acd5a9f853c16db610b9686f12bb44a00f7ae7c72a1a2fd"
+  },
+  "scope": "Resolve the intermediate 3009-coordinate field at two measured membrane-strain controls and compare against the earlier 2985 and 3045 results at the same angle and amplitude."
+}
