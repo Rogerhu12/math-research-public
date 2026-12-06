@@ -1,0 +1,31 @@
+{
+  "original_archive": 15955443541,
+  "raw_members": {
+    "W1_native_material_capture/ritzgrid6_48_128_0.05000_2.npz": "5a6eccc3d5ec227e686a99b563a9b1d22106544215416e78431881f0fd811e40",
+    "archived_frame_replay.json": "bd6d9dae709dedac55cdcc1fb25102e9a7d7a620978fa95baacd639a2c127f58",
+    "canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/border_000041.npz": "3dd9423f30d21fc908523e170d826c83f9e673684935ae7e736c680059c2e040",
+    "W1_native_material_capture/capture.json": "fff2ad18b9b5fbe68d1c0663a0089385ee600ae2a1cbb997fd72c5f781746c4d",
+    "canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09",
+    "canonical_natural_components.json": "f0088c2bd3d527c9920bd5cf5089c08f2f2746177b6360deb108eca030871ae1",
+    "explicit_native_coordinate_frame.json": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f",
+    "initial/finished.json": "d15a2ecb448357656052786acc5cc10e434840cf809eb97acb94fd3be218251b",
+    "initial/point_result.json": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65",
+    "initial/source.json": "7b936c0b65d25a55616eb492a2a68172467bd901678d0bdf1208279db8e3443f",
+    "native_runtime_selection.json": "06ad7a25705bd2c48e8333a7108a4a6069cdc893d3342a3bf195985faa724c73",
+    "natural_references.json": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff",
+    "points/H150_h060_first5_canonical_F5/states/a23f5d9d7abdf13fb1455d3fd3d3fa1660e22f226572dc4e83c8f37594472542.npz": "fa2ac8828b0e6002efa64a45e16ee8efc596551df138cda2e9d282bfa5518034",
+    "reference_cache/full_F5/reference.json": "a820a781746b81a7c82c8f2838eb451b480980e2093aa68257e5c532c03c751e",
+    "reference_cache/full_F5/whitening.npz": "23642cd338076fe0d1fb1607db4239c8b9a2727f8ea56d89657d79afbffa80ae",
+    "reference_cache/native_preconditioner/natural_native.npz": "65f0913d6cb2de6177db10c35636be844159229f09a5c9f71c443c24d920cfec",
+    "reference_cache/native_preconditioner/reference.json": "5f3f93cd8a2a4fe287a470985215ce43b400b7482aebad9def01cbb299f80e24",
+    "reference_cache/retained_canonical_F15/reference.json": "1c739eb850fcfdff2e666fdc29459e43dae3407fc35e6507710625b944c959e4",
+    "retained_material_reference_replay.json": "17381110cb0b06ffaab38b612be7cf63c6bb84cbe67ed6a688ab868fc0dea4e8",
+    "reference_cache/retained_canonical_F15/whitening.npz": "e7ac1f1d4fb51623ef2b9f0bbe07a708a6577dba6d2a56f83c985561fdeec5a4",
+    "survey_native_grid.json": "06ad7a25705bd2c48e8333a7108a4a6069cdc893d3342a3bf195985faa724c73"
+  },
+  "old_source_fields": 0,
+  "old_deformed_source_blocks": 0,
+  "old_K": 17,
+  "global_K": 57,
+  "physical_radial_basis_size": 90
+}
