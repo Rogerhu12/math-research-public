@@ -67,7 +67,7 @@ def recovered(md,field,check):
         strain.append(row(gu[:3],gv[:3]));rigid.append(row(gu[3:],gv[3:]));value.append(coef[0,:3])
         condition.append(float(sv[-1]/sv[0]) if len(sv) else 0.)
     strain=np.array(strain);costs=envelope(strain)
-    return sample,strain,np.array(value),np.array(condition),stats(check['reg'][sample],costs,np.ones(len(costs))),float(np.max(abs(rigid)))
+    return sample,strain,np.array(value),np.array(condition),stats(check['reg'][sample],costs,np.ones(len(costs))),float(np.max(np.abs(rigid)))
 def run(belt_dir,closed_dir,n,out):
     out=Path(out);out.mkdir(exist_ok=True,parents=True);n=int(n);level={96:1,128:2,192:3}[n]
     with np.load(Path(belt_dir)/'negative-whole-circle-0.npz') as f:hard={k:f[k] for k in ('jets','N')}
