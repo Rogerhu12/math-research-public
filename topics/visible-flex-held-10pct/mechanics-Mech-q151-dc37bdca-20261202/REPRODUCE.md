@@ -322,13 +322,12 @@ cmp "$Q151_OUT/receive-278/$Q151_CASE.json" "results/source_receipts/$Q151_CASE.
 
 ```sh
 mkdir -p "$Q151_OUT/receive-279"
-for Q151_CASE in \
-  four_measured_253a_held_branches_and_29_additional_loads_4f20805d \
-  sixteen_grip_load_bounds_with_actual_568_controls_4f20805d
-do
-  node "scripts/receive_$Q151_CASE.mjs" "parameters/$Q151_CASE.json" > "$Q151_OUT/receive-279/$Q151_CASE.json"
-  cmp "$Q151_OUT/receive-279/$Q151_CASE.json" "results/source_receipts/$Q151_CASE.json"
-done
+Q151_CASE=four_measured_253a_held_branches_and_29_additional_loads_4f20805d
+node "scripts/receive_$Q151_CASE.mjs" "parameters/$Q151_CASE.json" > "$Q151_OUT/receive-279/$Q151_CASE.json"
+cmp "$Q151_OUT/receive-279/$Q151_CASE.json" "results/source_receipts/$Q151_CASE.json"
+Q151_CASE=sixteen_grip_load_bounds_with_actual_568_controls_4f20805d
+node "scripts/receive_$Q151_CASE.mjs" . > "$Q151_OUT/receive-279/$Q151_CASE.json"
+cmp "$Q151_OUT/receive-279/$Q151_CASE.json" "results/source_receipts/$Q151_CASE.json"
 ```
 
 稳定单项作业入口如下，完整脚本与参数签名见[279来源](results/source_receipts/public_batch_279_sources_4f20805d.json)：
@@ -341,3 +340,29 @@ done
 | .1 mm、30°低井4035坐标的第120步 | [原低井24方向校正](parameters/H010_low30_4035_from_its_120th_measured_G3_iterate_4f20805d_job.json) |
 
 厚壳纯读先核原29 MB的625场保存档，再核两个自己的实际档案。每个当前场的G3/G5游标均先读实际done和数组签名，再判断是否已有驻点响应；缺测或未满块不算通过。其curve_sources银行能量为N·mm，当前独立source银行能量已为J，保存的energy_N_mm仍为N·mm，三者按各自产生程序分别转换。原小文件读入可复现全部状态和来源，不提交大数组。
+
+
+### 第280批：四个原定幅场与局部握持场
+
+两个接收器的实际入口不同，从本工程目录执行：
+
+```sh
+mkdir -p "$Q151_OUT/receive-280"
+Q151_CASE=contact_H040_fixed_sync_return105_two_pad_windows_measured_638_forces_and_peaks_4f20805d
+node "scripts/receive_$Q151_CASE.mjs" "parameters/$Q151_CASE.json" > "$Q151_OUT/receive-280/$Q151_CASE.json"
+cmp "$Q151_OUT/receive-280/$Q151_CASE.json" "results/$Q151_CASE.json"
+Q151_CASE=H040_H080_four_measured_fixed_amplitude_fields_and_their_spatial_comparisons_4f20805d
+node "scripts/receive_$Q151_CASE.mjs" . > "$Q151_OUT/receive-280/$Q151_CASE.json"
+cmp "$Q151_OUT/receive-280/$Q151_CASE.json" "results/source_receipts/$Q151_CASE.json"
+```
+
+第279批568点表接收器也取工程根目录参数 `.`，前节示例已按实际接口修正。四个正瓣幅响应逐量核原签名档案，未成的45°/60°当前G3场不计为平衡。旧差与近零分母均保留。
+
+| 本批必要作业 | 稳定单项入口 |
+|---|---|
+| H8固定自由50°中面实峰的3个窄方向 | [单个中面窗口](parameters/contact_H080_fixed_free50_half_radius_at_measured_membrane_peak_4f20805d_job.json) |
+| H4固定同步返105°两表面实峰的6个方向 | [两个表面窗口](parameters/contact_H040_fixed_sync_return105_half_radius_at_both_measured_surface_extrema_4f20805d_job.json) |
+| H8固定同步返310°同一新窗口的构造器作用域修正 | [原3599目标](parameters/contact_H080_return310_use_physical_constructor_at_the_new_half_radius_peak_4f20805d_job.json) |
+| H4/30°第3控、H8/30°满幅各自3009中间空间 | [两个中间场](parameters/amplitude_H040_H080_thirtieth_degree_two_measured_middle_surface_controls_at_3009_4f20805d_job.json) |
+
+沿用前文单项Python启动器。两个中间场从各自原2985场加24个零及同x的真实3045梯度前3009项开始，已受3045终场只供比较。局部接触任务保留自己的积分、应变网、约束和已受原框。完整argv及SHA见[280来源](results/source_receipts/public_batch_280_sources_4f20805d.json)。

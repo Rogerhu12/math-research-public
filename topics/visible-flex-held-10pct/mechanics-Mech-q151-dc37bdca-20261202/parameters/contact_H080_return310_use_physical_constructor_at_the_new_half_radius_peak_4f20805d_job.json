@@ -1,0 +1,22 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_return310_use_physical_constructor_at_the_new_half_radius_peak_4f20805d.json",
+    "--plan-sha256",
+    "e5c9d174ae629d7965545d63268cbfe3789d7af12374d395f38070aff18b6834",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "12000"
+  ],
+  "name": "contact-H080-fixed-sync-return310-narrow-peak-original-material-constructor",
+  "script": "contact_H080_return310_use_physical_constructor_at_the_new_half_radius_peak_4f20805d.py"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "contact-H040-fixed-sync-return105-two-actual-surface-peak-windows",
+  "script": "contact_H040_fixed_sync_return105_half_radius_at_both_measured_surface_extrema_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_fixed_sync_return105_half_radius_at_both_measured_surface_extrema_4f20805d.json",
+    "--plan-sha256",
+    "b212862eed8886d87b567accb14168201d0f3a442da1b3ed5541accfbd5e4bdb",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "268"
+  ]
+}

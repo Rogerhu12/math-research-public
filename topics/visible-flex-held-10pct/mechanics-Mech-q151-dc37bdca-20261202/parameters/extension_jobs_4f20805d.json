@@ -1,66 +1,68 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "279: receive 29 actual held equilibria and the 568-control load inventory; read two original selected-positive archives, continue only the H060 competing torque window, the H020 45-degree saved full field and the H010 4035-coordinate saved low well.",
+  "purpose": "280: receive four actual positive-amplitude fields and the H040 return105 force comparison; refine only the observed local strain peaks and the two needed intermediate amplitude fields, and repair the new return310 window constructor.",
   "jobs": [
     {
-      "name": "read-H040-H080-original-selected-positive-fields-and-current-source-cursors",
-      "script": "read_H040_H080_actual_selected_positive_fields_and_source_cursors_4f20805d.py",
-      "args": [
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "{task}/parameters/read_H040_H080_actual_selected_positive_fields_and_source_cursors_4f20805d.json",
-        "--request-sha",
-        "28d3ddad3affcc55000eb32a3c131e0a764b9622a446440da5f3bed517cae089"
-      ]
-    },
-    {
-      "name": "contact-H060-fixed-sync-actual-115-120-125-torque-window",
-      "script": "contact_H060_fixed_sync_from_actual_110_through_competing_120_degree_window_4f20805d.py",
+      "name": "contact-H080-fixed-free50-three-half-radius-membrane-directions",
+      "script": "contact_H080_fixed_free50_half_radius_at_measured_membrane_peak_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H060_fixed_sync_from_actual_110_through_competing_120_degree_window_4f20805d.json",
+        "{task}/parameters/contact_H080_fixed_free50_half_radius_at_measured_membrane_peak_4f20805d.json",
         "--plan-sha256",
-        "e80b352bf649cd5f9ba9a69f996bb3e55b6ea90e61800d0421a72c161fc1a8a4",
+        "8f7659bca6594519c037310f30eabd8fb27a575d4a79b05fcaefffaff95b0129",
         "--cache",
         "{cache}",
-        "--grid-dir",
-        "{grid}",
         "--out",
         "{out}",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "-1",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "H020-45-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs",
-      "script": "amplitude_H020_fixed45_full_endpoint_from_its_measured_80th_field_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
         "--grid-dir",
         "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H020_fixed45_full_endpoint_from_its_measured_80th_field_4f20805d.json",
-        "--plan-sha",
-        "d1f9579d412b7f1c0fcf3da10a62b9d10208a783f10461de555b0676f5fd3c96",
-        "--max-steps",
-        "80",
         "--minutes",
         "268"
       ]
     },
     {
-      "name": "H010-low30-4035-current-G3-after-120-original-steps-with-longer-Krylov",
-      "script": "amplitude_H010_low30_4035_continue_from_its_measured_G3_field_4f20805d.py",
+      "name": "contact-H040-fixed-sync-return105-two-actual-surface-peak-windows",
+      "script": "contact_H040_fixed_sync_return105_half_radius_at_both_measured_surface_extrema_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_fixed_sync_return105_half_radius_at_both_measured_surface_extrema_4f20805d.json",
+        "--plan-sha256",
+        "b212862eed8886d87b567accb14168201d0f3a442da1b3ed5541accfbd5e4bdb",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "268"
+      ]
+    },
+    {
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_return310_use_physical_constructor_at_the_new_half_radius_peak_4f20805d.json",
+        "--plan-sha256",
+        "e5c9d174ae629d7965545d63268cbfe3789d7af12374d395f38070aff18b6834",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "12000"
+      ],
+      "name": "contact-H080-fixed-sync-return310-narrow-peak-original-material-constructor",
+      "script": "contact_H080_return310_use_physical_constructor_at_the_new_half_radius_peak_4f20805d.py"
+    },
+    {
+      "name": "H040-H080-two-measured-30-degree-middle-surface-controls-at-3009",
+      "script": "amplitude_H040_H080_thirtieth_degree_two_measured_middle_surface_controls_at_3009_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -69,13 +71,13 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/H010_low30_4035_from_its_120th_measured_G3_iterate_4f20805d.json",
+        "parameters/amplitude_H040_H080_thirtieth_degree_two_measured_middle_surface_controls_at_3009_4f20805d.json",
         "--plan-sha",
-        "91073a7b385f587d1d6174380f4360b2929d7b9f5cf4e5e685dfdbe4e2b1554a",
-        "--minutes",
-        "265",
+        "4f51df47ae98718cf0641d615ede759cbaa7803e4b43d56f18982123a3df6b9a",
         "--max-steps",
-        "120"
+        "80",
+        "--minutes",
+        "265"
       ]
     }
   ]

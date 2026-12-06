@@ -149,3 +149,14 @@ H6固定自由独立80°的4197允许方向场在G5/G3×4096已驻；4185→4197
 第277批四原档已正式接收29个新增握持平衡，累计539→568：H4软指自由到105°，H2/H4/H6固定同步到80°/95°/110°。其余旧行逐一按原x签保留。四条原停因均为Timeout；H2另留历史prior_launch错误，不替换本次停因。H6固定同步已过的实际指力峰为每指9.22758204 N（75°），已测合矩绝对峰.215508869 N·m（60°）。16种工况的60°分矩读数均齐。[四档29个新增控制](results/source_receipts/four_measured_253a_held_branches_and_29_additional_loads_4f20805d.json) · [568个控制及实际覆盖](results/source_receipts/sixteen_grip_load_bounds_with_actual_568_controls_4f20805d.json)
 
 第279批仅接续四个已明确的原源问题：读取H4/H8正瓣幅原档中的驻点及未完源游标；H6固定同步从真实110°和已有115°候选走至125°；H2/45满幅从真实第80步继续，原半幅和零幅保持；H1低井从4035坐标第120步继续。最后一场G3余力3.329095735×10⁻⁴，仍未驻；原3次物理HVP后的余比约.88446，因此只把每步上限调至24，保留原完整源、方向判定和能量线搜。[279全部来源与argv](results/source_receipts/public_batch_279_sources_4f20805d.json)
+
+
+### 第279–280批：实际正瓣幅与局部手持峰
+
+第279批已推`537e4f98df5ed37526d00bce1a2a1ba19112581b`，运行[47653014133](https://github.com/Rogerhu12/math-research-public/actions/runs/47653014133)。双厚正瓣幅原档纯读于13:13:20 UTC成功，发布于13:13:29成功。H4/.4 mm的30°满幅与第3控分别实际34、19步，H8/.8 mm的30°、45°满幅分别19、41步。四场主六量的双源核对24/24通过，相邻空间22/24；H4/30°第3控中面差8.1947646%、H8/30°满幅中面差5.1249194%仍超2%。[四实际场](results/source_receipts/H040_H080_four_measured_fixed_amplitude_fields_and_their_spatial_comparisons_4f20805d.json)
+
+H4固定同步返105°的632→638方向实场，每侧开力2.84567056 N，上下及合矩−.0265484224、−.0207082072、−.0472566297 N·m。力和三个矩空间差均<1.17%，中面差.4261%；外/内峰仍差33.81075%/25.98649%，罚能15.9214%，总势.05705%。该独立局部场不增加568条路径控制。[原两窗场](results/contact_H040_fixed_sync_return105_two_pad_windows_measured_638_forces_and_peaks_4f20805d.json)
+
+第280批仅增加H8固定自由50°实际中面峰3个窄方向、H4固定同步返105°两个实际表面峰各3个方向，以及上述两个定幅场的3009中间空间。第277批H8返310°任务在新单窗构造时误用了旧窗口的恢复守卫；尚未开始新3方向的材料功。本批只在新窗口内恢复真正的物理构造器，原36/12方向恢复守卫及3596数值保留，再执行同一个3599目标。
+
+R70实际pull于2026-12-06 13:09:25.628692 UTC（公）、13:09:29.664094 UTC（私）完成，两根README均未变。回收提交`29d5b2d8e4b16cd6d1d6091175ab327fa6d3ed46`仅归档52个已完源块索引，原件可由不可变Git及5个有效官方档案恢复，净释放1064753字节；两个不满块索引和缺原档的一案保留。13:20:45终端重试仍不可用，已有计算继续运行。[R70原检查](results/source_receipts/rules_refresh_round70_original_4f20805d.json) · [R70工件](results/source_receipts/rules_refresh_round70_artifact_4f20805d.json) · [280来源](results/source_receipts/public_batch_280_sources_4f20805d.json)

@@ -1,0 +1,32 @@
+{
+  "plan_path": "parameters/contact_H040_fixed_sync_return105_half_radius_at_both_measured_surface_extrema_4f20805d.json",
+  "archive": {
+    "archive_id": 15986889742,
+    "archive_bytes": 107599,
+    "archive_sha256": "89f59449407c02c1be708f5bf1e71e4a0df2e9de2182567d18c4f6a8acc229fe",
+    "run_id": 47645186287,
+    "job_id": 146068401837,
+    "source_commit": "5d0a46424376f3ad32a89e14a79b618a554ccdb7",
+    "archive_name": "q151-extension-47645186287-1-contact-H040-fixed-sync-return105-two-measured-pad-peaks"
+  },
+  "receipt": [
+    "results/contact_H040_fixed_sync_return105_two_pad_windows_measured_638_forces_and_peaks_4f20805d.json",
+    "01de39fdda7ee83b749129d81b0c56e39f7526cbc737ae01a4db43a6c56f0088"
+  ],
+  "reader_plan": [
+    "parameters/read_H040_fixed_sync_return105_actual_638_coordinate_forces_and_peaks_4f20805d.json",
+    "fe642afa26e904c0562b8b6cd11b7ed63620d3cb09902e28c0e9f17fa4439ce6"
+  ],
+  "physical_plan": [
+    "parameters/contact_H040_fixed_sync_return105_two_actual_pressure_windows_4f20805d.json",
+    "b7196cdc98e5e2b9213890ed786fef0c424269c5d3a34c92a4c6f7c38204aea8"
+  ],
+  "operators": {
+    "scripts/contact_H040_fixed_sync_return105_two_actual_pressure_windows_4f20805d.py": "34dbf7a906ecfe7405fe18a51c6919e0472b9af312ddcbf9c2c8b027680e70f8",
+    "scripts/read_H040_fixed_sync_return105_actual_638_coordinate_forces_and_peaks_4f20805d.py": "d8fea4443d0c8813a541dd03444b815579eb04bb0a125d041bbcf1260c56def3",
+    "scripts/contact_H080_fixed_free50_phase_K36_equilibrium_4f20805d.py": "9532fb9b221582e6a1fad53532dfddb5aaad52dd2b06e7156cd53f6fcd0cd31c",
+    "scripts/contact_H040_strain_peak_material_windows_4f20805d.py": "c1ded65f5cfba3b6f9b5711f0cc39a274ad3abb16de72e0d963072e49b9c422b",
+    "scripts/contact_footprint_shell_embedding_4f20805d.py": "eb3d743a3afa7c40126c38d7df7eef9365208bbb291151a9b8c07b9c32e16ae2",
+    "scripts/contact_H080_sync_return310_M24_pressure36_4f20805d.py": "20103470ed38ca9e830c835e7a7352ac561071744903beba8d424ad0e89e9159"
+  }
+}

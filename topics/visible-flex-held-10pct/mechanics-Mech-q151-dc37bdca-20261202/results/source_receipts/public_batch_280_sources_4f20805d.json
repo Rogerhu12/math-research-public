@@ -1,0 +1,306 @@
+{
+  "schema": "q151-public-batch-sources-v1",
+  "batch": 280,
+  "session": "Mech-q151-4f20805d-20261202",
+  "base": "29d5b2d8e4b16cd6d1d6091175ab327fa6d3ed46",
+  "previous_publication": {
+    "commit": "537e4f98df5ed37526d00bce1a2a1ba19112581b",
+    "parent": "bab097dc7c76a272b2f1464b9ab9fe124141f23d",
+    "root_tree": "77db1de785d801c233711c198335714e2da92dac",
+    "current_head": "537e4f98df5ed37526d00bce1a2a1ba19112581b",
+    "engineering_tree": "ba14cd170e928a2f2f5ebad01f548364c179e2f3",
+    "engineering_bytes": 199034870,
+    "files": 26,
+    "attempts": 1
+  },
+  "previous_run_id": 47653014133,
+  "jobs": [
+    {
+      "name": "contact-H080-fixed-free50-three-half-radius-membrane-directions",
+      "script": "contact_H080_fixed_free50_half_radius_at_measured_membrane_peak_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_fixed_free50_half_radius_at_measured_membrane_peak_4f20805d.json",
+        "--plan-sha256",
+        "8f7659bca6594519c037310f30eabd8fb27a575d4a79b05fcaefffaff95b0129",
+        "--cache",
+        "{cache}",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}",
+        "--minutes",
+        "268"
+      ]
+    },
+    {
+      "name": "contact-H040-fixed-sync-return105-two-actual-surface-peak-windows",
+      "script": "contact_H040_fixed_sync_return105_half_radius_at_both_measured_surface_extrema_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_fixed_sync_return105_half_radius_at_both_measured_surface_extrema_4f20805d.json",
+        "--plan-sha256",
+        "b212862eed8886d87b567accb14168201d0f3a442da1b3ed5541accfbd5e4bdb",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "268"
+      ]
+    },
+    {
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_return310_use_physical_constructor_at_the_new_half_radius_peak_4f20805d.json",
+        "--plan-sha256",
+        "e5c9d174ae629d7965545d63268cbfe3789d7af12374d395f38070aff18b6834",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "12000"
+      ],
+      "name": "contact-H080-fixed-sync-return310-narrow-peak-original-material-constructor",
+      "script": "contact_H080_return310_use_physical_constructor_at_the_new_half_radius_peak_4f20805d.py"
+    },
+    {
+      "name": "H040-H080-two-measured-30-degree-middle-surface-controls-at-3009",
+      "script": "amplitude_H040_H080_thirtieth_degree_two_measured_middle_surface_controls_at_3009_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H040_H080_thirtieth_degree_two_measured_middle_surface_controls_at_3009_4f20805d.json",
+        "--plan-sha",
+        "4f51df47ae98718cf0641d615ede759cbaa7803e4b43d56f18982123a3df6b9a",
+        "--max-steps",
+        "80",
+        "--minutes",
+        "265"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "scripts/receive_contact_H040_fixed_sync_return105_two_pad_windows_measured_638_forces_and_peaks_4f20805d.mjs",
+      "bytes": 6324,
+      "sha256": "79b3b875f514d06e9ac64fd7563471552171f7e2a1052df1ad786aaf93136cf2",
+      "git_blob": "80e064377d6f7e0d0d167e85f02536c8c0c0c4fe",
+      "source_commit": "0062297b9d7f01f34a798e3cf73429e3c5436d39"
+    },
+    {
+      "path": "parameters/contact_H040_fixed_sync_return105_two_pad_windows_measured_638_forces_and_peaks_4f20805d.json",
+      "bytes": 2153,
+      "sha256": "4ff83964370e2f8295ea3f5a9ca10c8f4004923f0485646236c1d580a240880d",
+      "git_blob": "a0fd9ccdcbf94ffb923053c15f47ca0d655e4d51",
+      "source_commit": "0062297b9d7f01f34a798e3cf73429e3c5436d39"
+    },
+    {
+      "path": "results/contact_H040_fixed_sync_return105_two_pad_windows_measured_638_forces_and_peaks_4f20805d.json",
+      "bytes": 28350,
+      "sha256": "01de39fdda7ee83b749129d81b0c56e39f7526cbc737ae01a4db43a6c56f0088",
+      "git_blob": "97dd22821691763f126fbca7b50d483af077ec5e",
+      "source_commit": "0062297b9d7f01f34a798e3cf73429e3c5436d39"
+    },
+    {
+      "path": "scripts/receive_H040_H080_four_measured_fixed_amplitude_fields_and_their_spatial_comparisons_4f20805d.mjs",
+      "bytes": 6849,
+      "sha256": "d9825bdd56186bdc9d54159c0bb5358cb9e7ecf51f77ba2d02a217c7b8a63102",
+      "git_blob": "05fba94972bdf51d09c0427d3589474a621419f5",
+      "source_commit": "385e1c039acf1aa61a0e43bff12b410b8a2babba"
+    },
+    {
+      "path": "parameters/H040_H080_four_measured_fixed_amplitude_fields_and_their_spatial_comparisons_4f20805d.json",
+      "bytes": 5183,
+      "sha256": "d7fd44fa801569692024ec4cc639e0a1472d0fd1252f096afd0d9d33f4812709",
+      "git_blob": "180a28980d5cb7ef6fbdcf7cb56c76b32324c1e9",
+      "source_commit": "385e1c039acf1aa61a0e43bff12b410b8a2babba"
+    },
+    {
+      "path": "results/source_receipts/H040_H080_four_measured_fixed_amplitude_fields_and_their_spatial_comparisons_4f20805d.json",
+      "bytes": 52917,
+      "sha256": "0c65f7a5ac5d81803655cd7a73cdf17388d1fcba2795d6d150fc5299b0047efc",
+      "git_blob": "e065315ee035b66b29a6562f83b6ed24bfbe1a6d",
+      "source_commit": "385e1c039acf1aa61a0e43bff12b410b8a2babba"
+    },
+    {
+      "path": "scripts/contact_H080_fixed_free50_half_radius_at_measured_membrane_peak_4f20805d.py",
+      "bytes": 14320,
+      "sha256": "c4959a26438a245d6bac7cf4ce9bdb28ba4e690e496964fc5d84e778a5b974fc",
+      "git_blob": "cde3bed2cf4363ca50e6589d5170d2944be436c3",
+      "source_commit": "d4fc075427e9a41961c5c5c51cb371c10bce71d2"
+    },
+    {
+      "path": "parameters/contact_H080_fixed_free50_half_radius_at_measured_membrane_peak_4f20805d.json",
+      "bytes": 4979,
+      "sha256": "8f7659bca6594519c037310f30eabd8fb27a575d4a79b05fcaefffaff95b0129",
+      "git_blob": "33041319efff32a7db753cbd6ac1397ccbfc072f",
+      "source_commit": "d4fc075427e9a41961c5c5c51cb371c10bce71d2"
+    },
+    {
+      "path": "parameters/contact_H080_fixed_free50_half_radius_at_measured_membrane_peak_4f20805d_job.json",
+      "bytes": 513,
+      "sha256": "b9e77c9d8ee843d308337eea6c7c86c6b713c9a75b0cf99bbcba48eb45a939b4",
+      "git_blob": "94626e01a8041857d9ba8524d3492afd17982fb1",
+      "source_commit": "d4fc075427e9a41961c5c5c51cb371c10bce71d2"
+    },
+    {
+      "path": "scripts/contact_H040_fixed_sync_return105_half_radius_at_both_measured_surface_extrema_4f20805d.py",
+      "bytes": 11354,
+      "sha256": "5f72b3d64787c73e3eb4b23af4661e62518c757b6aa26c91126bf092ddbe446b",
+      "git_blob": "c032e08339d66c1aad2a5a2039d9d0dd148dc79e",
+      "source_commit": "0c2a5ed44d6bdb5c542be7a336719d1227f3be76"
+    },
+    {
+      "path": "parameters/contact_H040_fixed_sync_return105_half_radius_at_both_measured_surface_extrema_4f20805d.json",
+      "bytes": 2001,
+      "sha256": "b212862eed8886d87b567accb14168201d0f3a442da1b3ed5541accfbd5e4bdb",
+      "git_blob": "58e32e5279a36177462a911d4991526abb649b1d",
+      "source_commit": "0c2a5ed44d6bdb5c542be7a336719d1227f3be76"
+    },
+    {
+      "path": "parameters/contact_H040_fixed_sync_return105_half_radius_at_both_measured_surface_extrema_4f20805d_job.json",
+      "bytes": 545,
+      "sha256": "70a505f53ab29fe42fc37f2fe6b5c2970a522b8f36a843d45614ed3acb6f996c",
+      "git_blob": "8c47c74d9f650bf852c5efab5b4550af8f9759e9",
+      "source_commit": "0c2a5ed44d6bdb5c542be7a336719d1227f3be76"
+    },
+    {
+      "path": "scripts/amplitude_H040_H080_thirtieth_degree_two_measured_middle_surface_controls_at_3009_4f20805d.py",
+      "bytes": 12440,
+      "sha256": "95f5d01652c5cbb3214c6f2a69eb774cffa27689238069e07af855b8507a6633",
+      "git_blob": "390a86e3f5aa06f9525ac61be22560fc4bde7471",
+      "source_commit": "b77b2af55577ba0de0beb2019d225a7b4e54d6b2"
+    },
+    {
+      "path": "parameters/amplitude_H040_H080_thirtieth_degree_two_measured_middle_surface_controls_at_3009_4f20805d.json",
+      "bytes": 1609,
+      "sha256": "4f51df47ae98718cf0641d615ede759cbaa7803e4b43d56f18982123a3df6b9a",
+      "git_blob": "ea63110652c024afe5d734629451a18a8f7fbbbd",
+      "source_commit": "b77b2af55577ba0de0beb2019d225a7b4e54d6b2"
+    },
+    {
+      "path": "parameters/amplitude_H040_H080_thirtieth_degree_two_measured_middle_surface_controls_at_3009_4f20805d_job.json",
+      "bytes": 569,
+      "sha256": "1b9a28e2f306c52e6a120236bca2e38e1ed68e09b6a405d0cac8fff6c0d58a03",
+      "git_blob": "588e1337ca909b9af61f572d8bf879f8f60239c2",
+      "source_commit": "b77b2af55577ba0de0beb2019d225a7b4e54d6b2"
+    },
+    {
+      "path": "results/source_receipts/rules_refresh_round70_original_4f20805d.json",
+      "bytes": 1548,
+      "sha256": "11c679d5e4a4a45d809f030e299b8ea07aba86ffe08a7149e5ed6f175bbf3825",
+      "git_blob": "b6de63cc69328bd693684b75b25006f2107de873",
+      "source_commit": "fa3b3f9c8d860ec48592767b78eafa3c73ea5a55"
+    },
+    {
+      "path": "results/source_receipts/rules_refresh_round70_artifact_4f20805d.json",
+      "bytes": 2299,
+      "sha256": "64f1dbd90bf020aeab1bd696cde7b98925a3c587d843fe13c3972b1b5b75686f",
+      "git_blob": "7a98f167b0d6856198cdcefee4c43260d2d07f8c",
+      "source_commit": "fa3b3f9c8d860ec48592767b78eafa3c73ea5a55"
+    },
+    {
+      "path": "scripts/contact_H080_return310_use_physical_constructor_at_the_new_half_radius_peak_4f20805d.py",
+      "bytes": 2894,
+      "sha256": "8e7a36726f3131075f62d5f844d3b2f4677ffdb577d026c2871c36d11e694422",
+      "git_blob": "748b0ad827e82ce5aa825019090af990bc763638",
+      "source_commit": "7d3db92186a5d214463f14a72039bfc175f85b65"
+    },
+    {
+      "path": "parameters/contact_H080_return310_use_physical_constructor_at_the_new_half_radius_peak_4f20805d.json",
+      "bytes": 5699,
+      "sha256": "e5c9d174ae629d7965545d63268cbfe3789d7af12374d395f38070aff18b6834",
+      "git_blob": "c7a9066bcad8ced2d15d7f429194f9f248d353d7",
+      "source_commit": "7d3db92186a5d214463f14a72039bfc175f85b65"
+    },
+    {
+      "path": "parameters/contact_H080_return310_use_physical_constructor_at_the_new_half_radius_peak_4f20805d_job.json",
+      "bytes": 617,
+      "sha256": "7f87074b896ef8630684dd58763eb1ab9de5b0d0987f13572b1619b6503018b9",
+      "git_blob": "650bfa7f3a6e264fcc14b3c041c78017b5c587b8",
+      "source_commit": "7d3db92186a5d214463f14a72039bfc175f85b65"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 98114,
+      "sha256": "4bd11854bc1f084d8ad30ffcbc05e137159fd0fc2e8fd1529bd3491584852b2d",
+      "git_blob": "3e41651ddf44a4c4abe19b324f501cb4ab2c5596",
+      "source_commit": "8ea0c5817195940fc07cee15f436eb7ed92c14f9"
+    },
+    {
+      "path": "notes/global_4f20805d/GAPS.md",
+      "bytes": 76306,
+      "sha256": "0d073179744d23496037e5b162f87cb14ef418217e1ed0df4dd436741e208eaa",
+      "git_blob": "77f78ecf63c98e5f6be0ef309f534f299b5dffd2",
+      "source_commit": "8ea0c5817195940fc07cee15f436eb7ed92c14f9"
+    },
+    {
+      "path": "notes/held_and_free_shell_measurement_tables_4f20805d.md",
+      "bytes": 60408,
+      "sha256": "29fafecaa7e274321e79920601af5e3aef90203accb23d486f97033a2aeb60de",
+      "git_blob": "36e8b33e33421588d4a14271a0cc98e36b2894b9",
+      "source_commit": "8ea0c5817195940fc07cee15f436eb7ed92c14f9"
+    },
+    {
+      "path": "RUN_LOG.md",
+      "bytes": 27277,
+      "sha256": "052b52d3c6a35cb0e9ecf11c954d889574bf67c3517978040a092af04dfa7729",
+      "git_blob": "fa1ca9ea622c795431226e4bf7e56db4fb1e0475",
+      "source_commit": null
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 33316,
+      "sha256": "21f724c41a7dd7aa9e30040b6dab16dbb21698bfd95c46034aa56cd513d85748",
+      "git_blob": "f346633610a6f701b8f5af71ba9179b07e0cff23",
+      "source_commit": null
+    },
+    {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "bytes": 2874,
+      "sha256": "e85c646254dc6c254f4068ef5cc94ab3eafe0a5e6e35da042b2210e28d53421a",
+      "git_blob": "5f10e9f07fe61831cde73dc829f5da32820fe271",
+      "source_commit": null
+    },
+    {
+      "path": "notes/batch280_measured_positive_controls_and_local_grip_peak_comparisons_4f20805d.md",
+      "bytes": 605,
+      "sha256": "c695391d111f31c3f14c1a594f3041b09ba87b6681a8c0a05f5494f6e272ceee",
+      "git_blob": "5ca6bb81b2dbd351340084cf881e278bf7e1b591",
+      "source_commit": null
+    }
+  ],
+  "capacity_recovery": {
+    "commit": "29d5b2d8e4b16cd6d1d6091175ab327fa6d3ed46",
+    "parent": "efd628238c07f8f4811458c1a1cd8059f6ea0841",
+    "before": 199361725,
+    "after": 198296972,
+    "delta": -1064753,
+    "closed_indexes": 52,
+    "incomplete_indexes_retained": 2,
+    "missing_archive_case_retained": true
+  },
+  "rules_refresh": 70,
+  "scope": {
+    "relative_adjacent_gate": 0.02,
+    "accepted_states_recomputed": false,
+    "protected_report_prefix_bytes": 60820,
+    "protected_report_tail_bytes": 4754,
+    "image_references": 22
+  }
+}
