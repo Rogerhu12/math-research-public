@@ -1,0 +1,62 @@
+{
+  "attempt": "1",
+  "case": "H010-45-and-60-eight-original-accepted-search-histories-and-current-forces",
+  "job": {
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--plan",
+      "parameters/read_H010_fixed45_and_60_saved_physical_forces_in_one_material_frame_4f20805d.json",
+      "--plan-sha",
+      "f358e8a4eb9a3a0a1a717e235841da80a3728c63b4acd799f44b92d0bc7f10d0",
+      "--minutes",
+      "268",
+      "--max-steps",
+      "80"
+    ],
+    "name": "H010-45-and-60-eight-original-accepted-search-histories-and-current-forces",
+    "script": "read_H010_fixed45_and_60_saved_physical_forces_in_one_material_frame_4f20805d.py"
+  },
+  "outputs": {
+    "45/four_saved_residuals_and_accepted_searches.json": {"bytes": 12923, "sha256": "973d7875ee343515cfe27a339f5feb1601072a66372293a1b25a950366f8c3d1"},
+    "45/i00/accepted_search.csv": {"bytes": 13350, "sha256": "21b928c8d31ead8df1dd9f7fd205956de16dd84ce56f7c5b5d19797cc237da3a"},
+    "45/i00/original_residual_and_search.json": {"bytes": 2500, "sha256": "b140f0b56839568a12e7d849d7bc3396d67e401243b049dac7fa5bad589e916f"},
+    "45/i03/accepted_search.csv": {"bytes": 13371, "sha256": "4cf5b0fe43fbb7b09475277cb3a6276caefa049ba6d8d6b072b54322731b0e8d"},
+    "45/i03/original_residual_and_search.json": {"bytes": 2503, "sha256": "477bd9f9c76ea2c5471952c2c9f73a3741bf51b21bd11b6d6a1b38cae6887b9e"},
+    "45/i04/accepted_search.csv": {"bytes": 13387, "sha256": "c97bdb2bb3286e63ce8a0e40e37a972d4f7438557bf4dcc744ae5a3e78c5e85e"},
+    "45/i04/original_residual_and_search.json": {"bytes": 2507, "sha256": "aeb01ed9cb7e9f4d1310a3ec3885c922b008d30fc8aaca1b7a236304ccecf705"},
+    "45/i05/accepted_search.csv": {"bytes": 13411, "sha256": "89d1557d3df4966837d5029cfdccc4c03c23339d1897278525879662f6982c0a"},
+    "45/i05/original_residual_and_search.json": {"bytes": 2501, "sha256": "e37b8e509f73b7d5e6e4ec340367fdfa8fa954e5bba71c729b65957ab9d1db42"},
+    "60/four_saved_residuals_and_accepted_searches.json": {"bytes": 10529, "sha256": "73369587f2dcc5c7ddb8ffb41aa1cf8a12a49b62bafa20bc5f13fc218ead5487"},
+    "60/i00/accepted_search.csv": {"bytes": 13298, "sha256": "36753a8274ca0bfd5004fb3ae17a7fcbbaa21c9ee52048f08623f1bfe01f143c"},
+    "60/i00/original_residual_and_search.json": {"bytes": 2497, "sha256": "c4e246ada162788246e4476d58e9aa7e77430d67d171ffab9a98053425055a8c"},
+    "60/i02/accepted_search.csv": {"bytes": 13271, "sha256": "3352f6c9bf45d7a12a40fe524f1a1fefd6dace0e8c3cc38d1e4c036b29b343ff"},
+    "60/i02/original_residual_and_search.json": {"bytes": 2500, "sha256": "33672e57e28f25ea2eefc932692899f0ae45a255cf97b94f90b38c03a50b85f7"},
+    "60/i03/accepted_search.csv": {"bytes": 13286, "sha256": "fe52a8308e7bf2f6a2c63077188fc1eb13fc42bc844ddf7489c4575be5d2ffd5"},
+    "60/i03/original_residual_and_search.json": {"bytes": 2499, "sha256": "e26498811369c819b07dfcfb7167fb0bf2f0718c90899c88bbc0f875226783cb"},
+    "60/i04/accepted_search.csv": {"bytes": 3271, "sha256": "eb005a521af220e2bfe767467c36af114da374ea12a8114bb27bec5a3c9600b4"},
+    "60/i04/original_residual_and_search.json": {"bytes": 2337, "sha256": "a65c938678e5a6f511b6e69a7d364ca5ce2c9695c77f3eae18cad0a8c75c9102"},
+    "W1_native_material_capture/capture.json": {"bytes": 4308, "sha256": "ed4db2d64a7e8421a49bedfeeae075abeccde5d23c66ffcf8bc642553e7865f0"},
+    "W1_native_material_capture/ritzgrid6_48_128_0.05000_2.npz": {"bytes": 14557000, "npy_raw_payload_sha256": {"d.npy": "fab90de4486500c52dbe0b79fffd7059faef94ef9694dcfed3a950464775a44c", "dq.npy": "b7a93903f95d991f33cfcce997a0f7c92c11555db6a285e80c9aea2e6f840489", "dqq.npy": "01229014efef4979b4533f6319f436e107764f2b42a069b9ea0d89f2b44e3c76", "polar.npy": "6f66fe01bac009c8ad4716527ed411e8dd75adcb2c699e89ec81012329dde101", "polq.npy": "88af9d837d41baf5bf3c5808278bcea5ee2bb308badd7b795a9c0c38985fbe6d", "polqq.npy": "3f80081f3ce384d1885715dee059e172368e58a7be8ddd3a11cc563532fd6c0e", "q.npy": "e127bb9b8e60a4cd5b39f0a863e324cdde91d121071761859a3efa2b9c2b208b", "samples.npy": "03ffa90370489d965775556e57e1cbf27560077f31cfedd550ade542a840e43a", "side.npy": "4e7277b61fb7f956060d4d14439fc32f3181d4f1ad6ccc4d64f213d9ee947be1", "w.npy": "fc2cc36fbe0216ba43d6761df238990e1d84251f84be72b09c43ac1d4da6e6c4", "y0.npy": "a88ac7cef218aad20b0b667200296952991e70e6f64a8a37714c0e0b87ee17b8", "yr.npy": "9697611b41c2a5e28178acf40e52dcd9037bfc5fee40b96e9b575e7313c234f9"}, "sha256": "5a6eccc3d5ec227e686a99b563a9b1d22106544215416e78431881f0fd811e40"},
+    "actual_45_material_row_replay.json": {"bytes": 5384, "sha256": "9c0ab4a2ea04527c4b78f55cfac121905fd48c5c2d6c54bbfb5e2aeba4226049"},
+    "registered_blob_prefetch.json": {"bytes": 18072, "sha256": "50541cd91e70f882ab4a94b855c0f8c1a2716e8ff393cb072da9e434846e7802"},
+    "registered_blob_prefetch_summary.json": {"bytes": 801, "sha256": "4b91b02784d1d302aadf9cd2dd2a36580f57250328553255898db611dc8e1f68"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "4546a049db633e0b52d077404263514067be4b48f5a8af7d2c5cdc335d43ad31",
+  "run_id": "47639361083",
+  "script_sha256": "30c7a6b91a8b24c92bd9c449c9194d5f75f0f054b89f8f099ba9175fafd21d6c",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "5fcdab47ba1ad5f4f531f59317a45a0123989978"
+}
