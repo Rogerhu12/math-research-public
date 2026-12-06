@@ -201,3 +201,6 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 
 
 - [R142 第一补篇：study 与 auxiliary 两纤维同步](results/R142-supplement-simultaneous-study-and-auxiliary-specialization.md)：在原marked正密study类中以prime-to-p ray同步Q；同一Nmτ h两纤维四标一致，原首角有真norm的modp互反。全precision保固定P†/T†、degree≤4 correction及L(τ)主单位；真实scalar全sigma估计核过，未混同两种residue readings。
+
+
+- [R142 第二补篇：原mixed division theta的单一p根](results/R142-second-supplement-a-single-mixed-division-theta-unit.md)：singular p²时真norm tower保c_*而消λ(e)^p²，fixed D等于唯一mixed B_(δp)^−1 Kummer类；显式p-root忠实给反Cartan步，原Hamilton Euler首位亦精确。old平移的乘法类相同，非平凡旧投影消失；该几何非零尚不推出原加法角。

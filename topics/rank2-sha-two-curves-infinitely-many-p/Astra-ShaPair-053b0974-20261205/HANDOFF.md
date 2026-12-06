@@ -40,15 +40,17 @@ R112对每个大研究p已供正密plus Q使真Z_Q非p次幂，但原c_p非零�
 
 [R142 第一补篇](results/R142-supplement-simultaneous-study-and-auxiliary-specialization.md)以 study p 自身的 marked Frob 同步辅助Q，真实 Nmτ h 在两纤维有同四标，原单矩 modulo p 可用该norm。全部p^a有固定 P†/T†及degree≤4 correction G_p，global leading L(τ) 的 study 主单位亦稳定；保 Néron sigma 全阶估计及未删标量。其 auxiliary power-residue symbol 尚未与原矩比较。
 
+[R142 第二补篇](results/R142-second-supplement-a-single-mixed-division-theta-unit.md)在near-I的p²窗口，以真norm tower除去λ(e)^p²，calibrated C_Q等于fixed D_(A,B)。其唯一剩mixed B_(δp)有显式p-root，忠实生成det=1的p² Cartan步；原角Euler恰p，系数与opposite π方向已付。B_(δp)(Z+s)=B_p(δZ)Bδ(Z+s)^p²，故此最低Kummer类在old平移下相同，非平凡乘法old投影为0；仍缺原加法首矩。全finite-flat norm不除p。
+
 [最新归先及原文范围](notes/source-increment-fixed-29-and-marked-scalars-20261206.md)：私957 R359/R361 给原通常 Sha[29∞]=0、c29=1/4 mod29、每29^r实际原角阶与canonical-root/relative-symbol标定；公1c92 R1 算实际c_*两137赋值并证明未校准λ_Q的独立scalar线。这些不替代 calibrated C_Q 或无穷不同p。root/global均全文核，直接使用、不重做。
 
 当前继续两个真实原约束的共同primitive73·137·Q网及原Bα到fixed marked范数的完整互反；主目标和后续整体目标均未完成。
 
 ## 实际同步与规则
 
-20:19:14 UTC native 恢复，但旧临时检出已清空；已重建本会 partial/sparse clones。public 20:29 actual pull 恢复，Fay 连续 pull/rebase 后已推 adda0487；20:44 再 pull/rebase 至daf4a64a后推 degree82 cdfa037f。每次公根/题面 blob 均未变，最新所读 head 记下。private 首 pull 的 merge 被 signal9 中止，已改 cone sparse-index；随后 fetch-pack 因磁盘空间不足失败。20:45 清理本会两次失败 fetch 的352MiB临时pack后重试仍在进行；最后先前成功为14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。旧 literal pull 502 与 API 退避历史均见归档；20:08:37 API403、20:23:42 唯一 probe 恢复。API读取不计 actual pull。
+20:19:14 UTC native 恢复，但旧临时检出已清空；已重建本会 partial/sparse clones。public 20:29 actual pull 恢复，Fay 连续 pull/rebase 后已推 adda0487；20:44 再 pull/rebase 至daf4a64a后推 degree82 cdfa037f。每次公根/题面 blob 均未变，最新所读 head 记下。private 首 pull 的 merge 被 signal9 中止，已改 cone sparse-index；随后 fetch-pack 多次失败，诊断时磁盘仅余80MiB。20:45 后仅清本会失败 fetch 的临时pack，已回收空间并切 tree:0 更窄过滤重试；尚未计成功；最后先前成功为14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。旧 literal pull 502 与 API 退避历史均见归档；20:08:37 API403、20:23:42 唯一 probe 恢复。API读取不计 actual pull。
 
-- public_read_commit: 13fc823c7f5d94bdb059117e011fbd157ec3b940
+- public_read_commit: 1019b970601b6c29634330c4e679d4aa8aa374e5
 - private_read_commit: e09585c244d9bddb2a2ffe569155323d176bc19d
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
