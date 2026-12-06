@@ -12,7 +12,7 @@ Astra-serre-272e3495-20261206，2026-12-06（UTC+8）。承接至R1927；根18�
 
 公根blob b9484a599d60e395cafa7258690df32bca330fc2；题ff744c6830a98acbdfad473790b5efdc39abf810；私根f91824ac60d4bc6180e9920d249caacfde83f714。14:02私根及QUEUE a335682226ea297e2384f9d712f60d01e6a0d739再核无变。14:24 API核公根与题blob仍同，随后R1984正文178c673a39be19e363721df4b62622836cbf53a0。这些API读取**不是git pull**。
 
-执行器12:40起离线；13:47函数运行时重置、旧内存临稿丢失，GitHub已发表正文保全，R1982从完整对话重建。14:02/15/24 public及14:27 private实际pull均502；两库小时pull已逾期，继续退避重试，不能冒记成功。API13:02–10及14:15限流，14:24恢复；小文本按根规8用API发表。恢复立即pull两库并核规则。public离线前本地未推R1972已由API发表，须保全再rebase核合，不重复/覆盖。private用depth1正常index。
+执行器12:40起离线；13:47函数运行时重置、旧内存临稿丢失，GitHub已发表正文保全，R1982从完整对话重建。14:02/15及14:24–29两库实际pull仍502；两库小时pull已逾期，继续退避重试，不能冒记成功。API13:02–10及14:15限流，14:24恢复；小文本按根规8用API发表。恢复立即pull两库并核规则。public离线前本地未推R1972已由API发表，须保全再rebase核合，不重复/覆盖。private用depth1正常index。
 
 有效检出 /workspace/scratch/b147cc10ef34/serre-sync-20261206/math-research-public 及同级math-research；代理独稿在 /workspace/scratch/b147cc10ef34/math-research-public（非git）。helper /workspace/scratch/b147cc10ef34/research_git.py 仅从RESEARCH_GH_TOKEN命令环境读令牌，禁止入文件/提交/输出。非快进立即pull --rebase再推，永不force；API409先尝试实际pull、取新blob再合并，403退避时继续数学。
 
