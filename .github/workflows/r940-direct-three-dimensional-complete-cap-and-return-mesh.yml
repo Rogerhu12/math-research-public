@@ -25,9 +25,9 @@ jobs:
           gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16015972572/zip" > graphs.zip
           echo '6d7d62f5574260f5aa7fff41a4f4ce5317a711d611907fc26dd2c70299e8d6f1  graphs.zip' | sha256sum -c -
           unzip -oq graphs.zip 'true-blw-upper-paths-*.npz' -d graphs
-          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/29eac761ce9d3ad3de669d8eb60b34ebede053f2" -o mesh.py
-          test "$(git hash-object mesh.py)" = '29eac761ce9d3ad3de669d8eb60b34ebede053f2'
-          python -m pip -q install numpy scipy triangle matplotlib
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/cef3fb7c41599f7847c9ae4ff9906e26d091317f" -o mesh.py
+          test "$(git hash-object mesh.py)" = 'cef3fb7c41599f7847c9ae4ff9906e26d091317f'
+          python -m pip -q install numpy scipy matplotlib
           gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16005963481/zip" > initial.zip
           echo '375ef4fad14dd9a66f86f5a0e4abb25ed7896f2ba434f9ccce0ef03645c093a4  initial.zip' | sha256sum -c -
           unzip -oq initial.zip 'd180-phase0-whole-upper.npz' -d reference
