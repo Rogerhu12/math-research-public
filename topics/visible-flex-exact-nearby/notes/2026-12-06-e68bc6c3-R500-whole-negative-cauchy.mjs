@@ -4,7 +4,7 @@ import {resolve} from 'node:path';
 import {ONE,I,Z,abs,add,sub,neg,mul,div,scale,sq,sqrt,exp,min,max,hull} from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
 import {directedR487Metric,MetricSplit} from './2026-12-06-e68bc6c3-R487-directed-metric-time-model.mjs';
 
-export function priceTwoTurningHalves(data,rootReceipt){
+export function priceTwoTurningHalves(data,rootReceipt,inspect=null){
  const M=directedR487Metric(data,{eta:rootReceipt.eta,lambda:rootReceipt.lambdaMetric,order:4}),at=x=>[x,x];
  const L=BigInt(rootReceipt.roots[0].lowerQ160)-M.southJoin[1],R=BigInt(rootReceipt.roots[1].upperQ160)-M.southJoin[0],cuts=[];
  for(const ch of M.charts){
@@ -27,6 +27,7 @@ export function priceTwoTurningHalves(data,rootReceipt){
   if(!m)return split();const e=abs(m.kRemainder),m0=neg(m.k[0]);let spread=e;for(const x of m.k.slice(1))spread+=abs(x);const klo=m0[0]-spread,khi=m0[1]+spread;if(klo<=0n)return split();
   const kder=div(m.range.k[1],m.h),guard=I('1e-7')[1],len=r-l,which=r<=t?s0:n0;const bad=which===s0?max(0n,kder[1]+guard):max(0n,-kder[0]+guard);
   const tCost=div(mul(at(len),at(bad)),at(klo))[1];if(tCost>I('.025')[1]&&len>I('2e-8')[1])return split();
+  if(inspect)inspect({l,r,kappa:[klo,khi],kPrime:[kder[0]-guard,kder[1]+guard],south:which===s0});
   which.tv+=tCost;which.ks+=mul(at(len),sqrt(at(khi)))[1];which.ki+=div(at(len),sqrt(at(klo)))[1];which.kmin=min(which.kmin,klo);which.leaves++;deepest=Math.max(deepest,depth);
  }
  for(let i=1;i<pts.length;i++)check(pts[i-1],pts[i],0);
