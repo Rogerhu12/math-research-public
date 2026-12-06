@@ -527,13 +527,17 @@ K144 的差分诊断保留失败曲线和原阈值；扩大预设步长区间须
 
 **首圈载荷。** 16种握持共385个实控。0.8 mm软指同步整圈的开口力峰为每指9.98628 N（90°、270°），合矩绝对峰为0.282179 N·m（去110°，负向）。同厚固定指距、两极同步在去105°测得每指21.39242 N，在去60°测得下极矩0.244302、合矩0.518134 N·m；下极自由时去55°上极矩达0.496371 N·m。这些未走完的首程只给全圈峰值下界。.4 mm软指、下极自由的合矩在去90°近零，至95°为−.021570 N·m。[16种握法的385个实控与峰位](results/source_receipts/sixteen_grip_load_bounds_with_actual_385_controls_4f20805d.json) · [219点时的截止角与载荷图](results/runs/47591750880/extension-1-plot-actual-219-grip-load-bounds-and-outgoing-coverage/output/grip_first_return_measured_219_load_bounds_and_coverage.png)
 
+![0.8 mm软指、双极同步的145个真实控制，按去返次序给出手力、分矩、瓣幅、能量和三面源点峰](results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/output/H080_soft_sync_145_actual_held_cycle.png)
+
+阴影为返程。去90°时总势为0.190820 J，其中壳膜能0.001045 J、弯能0.089713 J；上下极矩均接近零，每指仍需9.98628 N。[145点原数表](results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/output/H080_soft_sync_145_actual_held_controls.csv)
+
 **粗层16圈返零。** .2 mm四种握法的i0与i144在手框架内材料RMS差1.641–1.696 mm，刚体配准后1.639–1.692 mm；下极片中心偏移.1213–.1668 mm，每指多11个活动节点。.4、.6、.8 mm共十二圈，手框架RMS最大1.327×10⁻⁶ mm，下极片中心位移最大7.93×10⁻⁷ mm，活动集相同。
 
 **.2 mm第二圈。** K12/M8/F15、5°步长下，四种握法各从首圈末态再续144点。两次返零场的材料RMS差为3.04×10⁻⁶至1.01×10⁻⁵ mm，活动集相同。软指／自由的中间同角场仍可相差1.67 mm。[返零力、圈功与谱分类](notes/held_and_free_shell_measurement_tables_4f20805d.md#薄壁第二圈)
 
 ![厚0.2毫米四种握法的首、次圈平均手力、总驱动矩、二维瓣幅比及同角材料场差](figures/contact_H020_two_native_turns_four_fixtures_4f20805d.png)
 
-**松手。** .2 mm固定／自由返零后，松腰或允许材料滑移和刚体位姿的松极均回到A。.6 mm软指去270°或返90°松腰也回A，松极先在每指5.963 N处失稳，沿负模态下降后脱指回A。.8 mm软指／同步去45°独立场松腰谱正，松极后有四个弱模态。自然A出发的同厚软指／同步支去70°合矩达.28218 N·m，去90°降至1.10×10⁻⁷ N·m，每指仍承9.98628 N，二维幅比.11041。同一同步支从70°按2.5°推进到90°。与5°步长的四个共同角比较，每指开口力、幅比及三层应变极值的相对差都小于.0003%。两级的区间峰位置相同。90°合矩接近零，绝差为1.10×10⁻⁷ N·m；87.5°实场的最低曲率为+.00869。[两步长的逐角对照](results/contact_H080_soft_sync_measured_half_steps_on_70_to_90_4f20805d.json) 该支45°和90°分别松腰，末态幅比都回到1附近，632个允许方向的曲率均为正。90°松极后双指力为零，六个刚体方向为零模，另635向为正；45°松极后两指仍各承约.00030 N，639向在谱分辨带内。[四个实测释放终态](results/source_receipts/contact_H080_soft_sync_out45_and_out90_measured_destinations_after_two_releases_4f20805d.json) 将该支70°、80°、90°的三个原场分别半转180°并互换两指后，接触活动集逐节点相同，每指力最大差2.74×10⁻¹² N，分矩与合矩最大差6.20×10⁻¹⁴ N·m。三个对照复用了原壳场，第二半圈与前驱的连续接合仍待实测。[半转及换指的原场核对](results/source_receipts/contact_H080_soft_sync_three_measured_half_turn_contact_comparisons_4f20805d.json) 软指／自由跨过90°时上矩由正转负，是否跳变仍待细角步核对。[各次卸载的母场与谱](notes/held_and_free_shell_measurement_tables_4f20805d.md#各握法的松手去向)
+**松手。** .2 mm固定／自由返零后，松腰或允许材料滑移和刚体位姿的松极均回到A。.6 mm软指去270°或返90°松腰也回A，松极先在每指5.963 N处失稳，沿负模态下降后脱指回A。.8 mm软指／同步去45°独立场松腰谱正，松极后有四个弱模态。自然A出发的同厚软指／同步支去70°合矩达.28218 N·m，去90°降至1.10×10⁻⁷ N·m，每指仍承9.98628 N，二维幅比.11041。同一同步支从70°按2.5°推进到90°。与5°步长的四个共同角比较，每指开口力、幅比及三层应变极值的相对差都小于.0003%。两级的区间峰位置相同。90°合矩接近零，绝差为1.10×10⁻⁷ N·m；87.5°实场的最低曲率为+.00869。[两步长的逐角对照](results/contact_H080_soft_sync_measured_half_steps_on_70_to_90_4f20805d.json) 该支45°和90°分别松腰，末态幅比都回到1附近，632个允许方向的曲率均为正。90°松极后双指力为零，六个刚体方向为零模，另635向为正；45°松极后两指仍各承约.00030 N，639向在谱分辨带内。[四个实测释放终态](results/source_receipts/contact_H080_soft_sync_out45_and_out90_measured_destinations_after_two_releases_4f20805d.json) 将该支70°、80°、90°的三个原场分别半转180°并互换两指后，接触活动集逐节点相同，每指力最大差2.74×10⁻¹² N，分矩与合矩最大差6.20×10⁻¹⁴ N·m。这三个半转对照复用了原场。现已沿实际前驱走完145点；去程相差180°的37组实测中，幅比、膜弯能与三面源点峰逐组相同，换指后开口力差最大5.34×10⁻¹² N、合矩差最大1.30×10⁻¹³ N·m。[半转及换指的原场核对](results/source_receipts/contact_H080_soft_sync_three_measured_half_turn_contact_comparisons_4f20805d.json) 软指／自由跨过90°时上矩由正转负，是否跳变仍待细角步核对。[各次卸载的母场与谱](notes/held_and_free_shell_measurement_tables_4f20805d.md#各握法的松手去向)
 
 各代表点按本场的壳积分独立核对，逐场表列出允许维数、每指开口力、合矩、势能、二维幅比及三面峰值。连续首圈的实测载荷统计另见上面的385点表。[各厚度与握法的双源读数](notes/held_and_free_shell_measurement_tables_4f20805d.md#双源受持代表点)
 
