@@ -1,0 +1,8 @@
+{
+  "source_commit": "2984555aea527c91caf9daf617ca2ed6de632cd7",
+  "retained_current_manifest": "results/runs/47565662588/extension-1-a60-M11-added-material-work-at-both-real-affine-M9-roots/run.json",
+  "selected_count": 2,
+  "removed_original_bytes": 4401,
+  "tracked_directory_before_bytes": 198864519,
+  "registry_sha256": "3fd2f8afeed466a2e7a777f20055157c983babb169aa56bed7be5c4f0aca1a52"
+}
