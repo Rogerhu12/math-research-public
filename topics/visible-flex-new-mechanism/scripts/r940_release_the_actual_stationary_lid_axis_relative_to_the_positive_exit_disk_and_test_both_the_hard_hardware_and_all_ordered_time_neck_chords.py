@@ -152,6 +152,8 @@ def run(src,k,group,out):
                 r=price(p,n,opt,Q,M)
                 opt['hard_motion']=r
             results.append(opt)
+        (out/'actual-tilted-static-lid-and-disk-phases.json').write_text(json.dumps(results,separators=(',',':')))
+        print('TILTED_STATION',k,group,tilt,az,len(options),flush=True)
     (out/'actual-tilted-static-lid-and-disk-phases.json').write_text(json.dumps(results,separators=(',',':')))
     rows=sorted([r for r in results if 'hard_motion' in r],key=lambda r:-min(r['score'],r['held_gap'],-max(r['hard_motion']['direct'],r['hard_motion']['forced'])))
     print('WHOLE_TILTED_LID_REAL_DISK',k,group,len(results),
