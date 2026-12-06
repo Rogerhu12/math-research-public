@@ -1,0 +1,8 @@
+{
+  "source_commit": "e4586d63f87ff4eaad913aaf16f0c43676076dfc",
+  "retained_current_manifest": "results/runs/47574088671/extension-1-H060-common-zero-joined-material-field-five-rotated-actual-controls/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 59017,
+  "tracked_directory_before_bytes": 199780116,
+  "registry_sha256": "54ca25ccb7cdd6903a99dfd10331062ac9abe45364381a1cf798a1c9f07f554e"
+}

@@ -7349,6 +7349,14 @@
       "producer_script": "read_H020_H040_D150_actual_fine_histories_from_their_own_fields_4f20805d.py"
     },
     {
+      "path": "results/runs/47595795869/extension-1-a60-M11-endpoint-work-with-original-affine-rows-and-true-source-replay/run.json",
+      "bytes": 59017,
+      "sha256": "ecc2507c569948c9075c700b4764e700a668987a52b101ff2babd872c91ca0ed",
+      "git_blob": "9c74b67b7c306d8d9ac6d4307cc76c5c0a572c19",
+      "source_commit": "e4586d63f87ff4eaad913aaf16f0c43676076dfc",
+      "producer_script": "fold_a60_M11_endpoint_work_with_measured_affine_frame_replay_4f20805d.py"
+    },
+    {
       "path": "results/runs/47595795869/extension-1-probe-exact-registered-public-Git-blobs-without-donor-trees/run.json",
       "bytes": 1725,
       "sha256": "f645f3bb0eff753253dba52e9232dbe0694652054a4a2475a6682a6a5795990f",
