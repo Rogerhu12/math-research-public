@@ -1,0 +1,20 @@
+{
+  "run": 47645925731,
+  "case": "contact-H040-soft-free270-resume-real-2447-field-and-twelve-windows",
+  "source_sha": "7b585555ff8131bebbbbb4e108908d596849a37f",
+  "artifact_id": 15997198770,
+  "zip_bytes": 485050,
+  "zip_sha256": "ab1c61de5dba0e560544a0d760176c5abea836e4c1d52ce6ce274ccbd2a2d84f",
+  "receipt_path": "results/source_receipts/contact_H040_soft_free270_measured_2447_second_partial_archive_manifest_4f20805d.json",
+  "receipt_sha256": "87e026c6db44a6cf41268c99ba024f5a013911fbe59efefaf64b7613c7ae2927",
+  "producer_solver_step": "failure",
+  "first_publication": "8d5be8b0d352a6e8c282e5c95328a6f2380d0b5b",
+  "original_receipt_path": "results/runs/47645925731/extension-1-contact-H040-soft-free270-resume-real-2447-field-and-twelve-windows/run.json",
+  "original_checkpoint": "states/34311314fe0c02b63ea5f670f7cbe6bce28825fcf3db8f7cde78dc5d1ca95f3f.npz",
+  "checkpoint": "34311314fe0c02b63ea5f670f7cbe6bce28825fcf3db8f7cde78dc5d1ca95f3f",
+  "x_sha256": "565b7ca0a07c128e5e693d21ea8134189efbe71e68df1c68eba74a5f1a064ecb",
+  "d_sha256": "60e4b42bd18da16d438de8e84f3f8ea1eee8220bdf0ff0435b40ad5e123f7bdc",
+  "original_projected_inf": 0.0004054811981323824,
+  "gradient": "fe4b254b822b796207cabf0d5a65ba59eeec8db59de71ca84f41ef7f972645b8",
+  "observed_stop": "a73033dbfc79e88bef289fee3836ffbff3aa87d307467e7501d672332de0a65e"
+}
