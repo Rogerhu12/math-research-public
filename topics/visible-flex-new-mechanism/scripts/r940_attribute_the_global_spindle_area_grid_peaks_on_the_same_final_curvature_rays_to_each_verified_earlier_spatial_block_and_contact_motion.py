@@ -24,9 +24,18 @@ def source_report(j,M,src,out):
     # The evaluation also checks that all three material input planes give
     # identical spatial first jets, and checks both physical Hessian diagonals.
     stream=rays.CurvatureHistory(W[end],N[end])
+    boundaries=[]
     for i in range(end-1,-1,-1):
-        block=ambient.AmbientBlock(nodes[i],t,registered.full.base.core)
-        stream.step(str(i)+':'+block.name,block.apply,W[i],N[i])
+        try:
+            block=ambient.AmbientBlock(nodes[i],t,registered.full.base.core)
+            stream.step(str(i)+':'+block.name,block.apply,W[i],N[i])
+        except (ValueError,ArithmeticError) as err:
+            if i<=2:raise
+            # A failed spatial comparison at an earlier optional stage closes
+            # off that portion of the decomposition. Start anew from its actual
+            # measured output, retaining all remaining later verified blocks.
+            boundaries.append(dict(index=i,module=type(nodes[i]).__module__,reason=str(err)))
+            end=i;stream=rays.CurvatureHistory(W[i],N[i])
     ops,_=M.layers(t)
     for group,(fields,height) in enumerate(ops):
         for i,(field,c) in enumerate(fields):
@@ -60,7 +69,7 @@ def source_report(j,M,src,out):
     np.savez_compressed(out/f'final-principal-ray-curvature-contributions-on-global-area-points-{j}.npz',
                         coordinates=uv,recorded_final_curvature=target_K,normal_agrees=align,names=np.array(names),
                         principal_values=vals['principal_values'],rays=vals['rays'],contributions=parts)
-    report=dict(index=j,points=len(uv),blocks=len(names)-1,oldest_complete_prefix=end,maximum_relative_jet_error=relative,
+    report=dict(index=j,points=len(uv),blocks=len(names)-1,oldest_complete_prefix=end,omitted_earlier_boundaries=boundaries,maximum_relative_jet_error=relative,
                 signed_spectrum_error=target_error,scalar_closing_error=vals['closing_error'],witnesses=rows,audits=vals['audits'])
     (out/f'final-principal-ray-physical-ancestry-{j}.json').write_text(json.dumps(report,allow_nan=False))
     return report
