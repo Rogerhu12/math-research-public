@@ -1,0 +1,1 @@
+Two whole-cap grids and six nonzero shifts of the fixed arclength receiver.
