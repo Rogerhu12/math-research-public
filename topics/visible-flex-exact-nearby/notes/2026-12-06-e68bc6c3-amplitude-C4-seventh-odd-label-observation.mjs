@@ -40,6 +40,17 @@ function labels(r,n){
  return {fit,summary:{modes:n,rho:free.rho,rhoSample:free.sampledBounds,beta:fit.beta,translatedSample:fit.sampledDefect,
   translatedDerivative:fit.sampledAngularDerivative,labelDerivativeLower:fit.oneMinusAbsoluteDerivativeSum,translatedLabel:shortH(fit.coefficients),freeLabel:shortH(free.coefficients)}};
 }
+/** One physical integration and target-label fit, for full-BVP parameter shooting. */
+export function scalarPhaseAtTarget(state,times,runtime,{angles=512,substeps=8,modes=96,target=alpha,keepLabel=false}={}){
+ const trial=runtime.makeTrial(state),metric=runtime.K.mesh(state.gamma).metric,checks={};
+ const brackets=[[.0395512,.0397515],[1.599059,1.599263]].map(pair=>pair.map(t=>t+metric.southJoin));
+ const rays=materialRaysFromScalar({times,metric:t=>metric.at(t),prepareStage:sameScalarStage(trial,state.warp,checks),brackets,angles,substeps,derivativeStep:0});
+ const fit=translatedOddLabel(rays,target,{harmonics:modes});
+ return {target,angles,substeps,modes,beta:fit.beta,sampledDefect:fit.sampledDefect,sampledAngularDerivative:fit.sampledAngularDerivative,
+  oneMinusAbsoluteDerivativeSum:fit.oneMinusAbsoluteDerivativeSum,label:keepLabel?fit.coefficients:shortH(fit.coefficients),roots:rays.roots,
+  stageChecks:checks,eta:state.gamma,lambdaMetric:state.lambda_metric??0,lambdaKW:state.lambda,
+  stateSha256:stateHash(state),timesSha256:sha(JSON.stringify(times)),speedCalls:rays.speedCalls};
+}
 export function observeScalarPhase(state,times,runtime,{angles=1024,substeps=8,modes=128}={}){
  const trial=runtime.makeTrial(state),metric=runtime.K.mesh(state.gamma).metric,check={};
  const roots=[[.0395512,.0397515],[1.599059,1.599263]].map(pair=>pair.map(t=>t+metric.southJoin));
