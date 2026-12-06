@@ -1,0 +1,59 @@
+name: Exact nearby extension of the checked side annular transfers
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/exact-nearby-e68bc6c3-side-ann-extend.yml"
+      - "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/side-ann-extend.mjs"
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  prices:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 140
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/results/R395-positive-cap-budget.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-root-moment/
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-cap/validate.cjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-exact-384-mixed-cap-input.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-center/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-parametric/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-inner/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-first-faces/receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.22.3"
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47593917862
+          pattern: side-transfer-*
+          path: ${{ runner.temp }}/prior-side
+          merge-multiple: true
+      - name: Certify the larger weight using the retained six transfer summaries
+        working-directory: topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip
+        env:
+          R422_MATERIAL: "1"
+          R422_EIGHTH: "3"
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/side-ann"
+          node side-ann-anchor.mjs 1 .4375 "$work/surface-m"
+          node side-ann-anchor.mjs 1 .453125 "$work/surface-zero"
+          node side-ann-anchor.mjs 1 .46875 "$work/surface-p"
+          node side-ann-trial.mjs "$work" "$work/trial.gz"
+          node side-ann-coefficients.mjs "$work/trial.gz" | tee "$work/bounds.json"
+          node side-ann-extend.mjs "$RUNNER_TEMP/prior-side" "$work/bounds.json"
