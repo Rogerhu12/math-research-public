@@ -266,3 +266,8 @@ R147 [full untwisted period](results/R147-fourth-supplement-the-full-untwisted-o
 
 [R150](results/R150-the-primitive-prime-power-trace-and-the-ordinary-angular-distribution.md) extends the actual one-sided trace through every primitive split prime-power ray. The two Bruhat cells, lattice volumes, primitive Gauss products and swapped angular ratio yield the complete linear identity, including every Fourier index divisible by the ray prime. The literal forward recurrence gives the integral ordinary measure; its squared-angle first moment equals the original physical first moment. Root/global checked the proof, and both depth1/depth2 finite Fourier cells passed exact native verification. Primitive conductor, ordinary and old17 residual restrictions are retained; generalized Kato reciprocity and nonvanishing remain separate.
 
+
+## R151 — The actual highest angular coefficient on one marked fibre
+
+[R151](results/R151-the-highest-original-angle-as-a-single-marked-residue.md) gives, for each original137 angular label, an actual odd Gaussian two-leg lift and an integral elliptic function $\Phi$ retaining the full theta frame. The fixed function $\rho$ transfers the original highest coefficient to exactly $4iJ=\operatorname{Res}_{T_+}\Phi\rho^Q\omega$. Only one mixed inverse branch vanishes there; all other branch units remain. The flat-to-integral parameter calculation pays the possible top denominator explicitly. An equivalent exact Hasse coefficient on the quotient line and the full degree5000 marked calculation atQ73 independently fix the sign and factors. The low quadratic contact is annihilated by the original Cartier reading and is not new angular nonvanishing.
+

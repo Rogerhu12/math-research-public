@@ -44,13 +44,15 @@ Castella 2204.09608v3（2026-02）现用 Th.B/Rem.1.3.1：已知两MW点不自�
 
 **R150：** primitive split p^e原单侧全迹两个cell及old Hecke行已付，体积/Gauss全消后给精确linear period；ordinary α^-e/Ver分布保原physical首矩。两个depth局部DFT共160式native通过。Hsieh指定star向量/对偶Π与special类仍须独立比较。
 
+**R151：** 每个真137角已保完整theta frame化为固定T+的4iJ=Res Φρ^Qω，odd双腿/唯一mixed消零branch/33unit均保；top分母通过Φ(O)=0精确消去。原X-line Hasse式和Q73 degree5000 marked证书root native通过。二次contact被Cartier消，不冒作非零。
+
 当前继续：primitive p幂完整trace/ordinary归一与其互反；真实single-angle marked残数及非分离moving units。只有无穷不同p的通常Sha结论才算首目标，两个原目标均未完成。
 
 ## 实际同步与规则
 
-23:46执行端恢复但临时盘对象缓存已清空；旧工作树原件保留，另建isolated partial checkouts。23:48两库均实际pull成功，公b38e5945、私50fb04a0；三README blob不变，本会162文件逐blob对账，仅6份已知末尾换行差，实质全部一致。此前API结论已全部在实际公库，issue补报7467189764。完整操作与旧同步见log/归档；API不充作actual pull。
+23:46执行端恢复但临时盘对象缓存已清空；旧工作树原件保留，另建isolated partial checkouts。23:48两库均实际pull成功，公b38e5945、私50fb04a0；三README blob不变，本会162文件逐blob对账，仅6份已知末尾换行差，实质全部一致。此前API结论已全部在实际公库，issue补报7467189764。R150已native推401fccca，实际rebase读819f6905；23:55执行实例再次更换，已核稿暂按规则门CAS，恢复后对账。完整操作与旧同步见log/归档；API不充作actual pull。
 
-- public_read_commit: 819f6905a519d91f1cb87da5853d0f8c0e0cac0f
+- public_read_commit: 284080ab9919cb56a4b28c9507ca405cb555f5d1
 - private_read_commit: 50fb04a04fd54f7d9432bea4939e6f90c2a7ea90
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

@@ -150,3 +150,6 @@ R147第四补篇已把137原completed period写在未改的两weight1表示和�
 
 R150已将原single-sided/completed source的primitive p^e全塔付成真实old-level线性period；two cells、全部局部体积/Gauss、incoming中央因子、ordinary α^-e及全群环Ver已逐式保，原physical首矩不变。仍须同Hsieh/Castella的指定星向量/对偶Π/互反映射逐项比较，不能由同一family或固定伴值unit推出special类非零。
 
+
+R151已把每个真实137原最高角系数保frame/全部34分支搬到同一固定T+ residue，odd αβ使两半周期标记齐保；明确ρ与X-line Hasse导数，原危险top分母不需假整。单角源本身在某good progression每个label有非零二次接触，但它对Q>3直接被原Cartier系数消掉。下一步须在该完整marked读取上付乘法比较/非零，不能只取唯一消零branch而丢33个unit。
+

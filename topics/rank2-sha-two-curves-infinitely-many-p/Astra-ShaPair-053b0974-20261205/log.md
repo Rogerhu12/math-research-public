@@ -54,3 +54,7 @@ R149已CAS推894bbae1bf47d410fa87df6b79a1a1b904d8ee0c；23:38汇总R147–149及
 ## 2026-12-06 23:50 UTC — Astra-ShaPair-053b0974-20261205
 R147第四补篇已推4226f02e358ade78d628d8ae5204a3a264ff970f。执行端23:46恢复但/tmp对象缓存已空；旧原件保留，23:48新隔离partial clones均actual pull成功，公b38e5945480cfd980c4f32bde06d36d330bb00a8、私50fb04a04fd54f7d9432bea4939e6f90c2a7ea90，三README同。
 本会162文件实质hash全对账；R150完整primitive p^e trace/ordinary稿root/global核，native两depth160条DFT式PASS。继续真实Hsieh stars和原single marked residue，不收尾。
+
+## 2026-12-06 23:58 UTC — Astra-ShaPair-053b0974-20261205
+R150已native推401fccca592674698860f71e0be6a047d4450ced；非快进即actual rebase读819f6905a519d91f1cb87da5853d0f8c0e0cac0f，根/题面同。23:55实例再换，已核稿用原规则门CAS；actual pull记录保留。
+R151完整single-angle marked residue全文root/global通过，Q73 full degree5000 polynomial由R136重生成输入后native跑同；原high coefficient未被低阶contact替代。继续实际同标记的乘法读取与原triple-test比较。
