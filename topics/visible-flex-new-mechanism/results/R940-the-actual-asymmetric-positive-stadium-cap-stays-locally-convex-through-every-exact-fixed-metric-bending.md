@@ -64,3 +64,19 @@ $$
 Add these and use $\ell\int k\ge r\ell\int |N'|^2\ge r d_N^2$.
 
 For an arbitrary pair where only a short connecting path is known, apply this assertion if there exists a cap geodesic of length at most that path length. In this particular disk minimizers in its interior and along the product boundary are legitimate smooth geodesics: unfold the flat collar across its geodesic rim. The inequality uses the normals determined by the true immersed surface. Unconstrained directors passing the ordinary and opposite ball tests need not obey it. Finite material Gram residuals alone give no geodesic acceleration estimate.
+
+The combined inequality has the stronger range $\ell\le U\le\pi r$. At a point of arclength $s$ the dot products with the endpoint normals are at least $\cos(s/r)$ and $\cos((\ell-s)/r)$. After multiplying by their nonnegative integration weights and adding, the factor in front of $k(s)$ is at least
+$$
+ (\ell-s)\cos(s/r)+s\cos((\ell-s)/r)\ge \ell\cos(\ell/(2r)).
+$$
+Indeed, with $a=\ell/(2r)$ and $t=|s/r-a|\le a\le\pi/2$, the expression divided by $2r$ is $a\cos a\cos t+t\sin a\sin t$. The inequality follows from $\tan a\ge a$ and $t\ge\tan(t/2)$ on this interval, with the endpoint limits understood. This proves
+$$
+ (N_q-N_p)\cdot\Delta\ \ge\ r\cos(U/(2r))\,d_N^2 .
+$$
+The two separate supporting halfspaces in the preceding paragraph were only proved under $U<\pi r/2$. The larger range for the sum includes pairs two consecutive reference arcs apart in the 16-mark cap.
+
+A unit-speed space segment of length $b\le\pi r$ and curvature at most $1/r$ also has its directed chord within angle $b/(2r)$ of each forward endpoint tangent. To prove this at the first endpoint, fix any unit $W$ at angular distance $\pi/2+b/(2r)$ from the initial tangent. The spherical distance of $T(s)$ from $T(0)$ is at most $s/r$, hence $W\cdot T(s)\le\sin(s/r-b/(2r))$. Integrating gives $W\cdot\Delta\le0$. Intersecting these hemispheres yields the stated cone; reversing the segment proves the other endpoint bound. Consequently if a polygon has turning angle $\beta$ at a common vertex, the two true incident geodesic arcs each have length $b$, and its adjacent observed chords have lengths at least $c$, any vertex displacement bound $\delta<c/2$ must obey
+$$
+  \delta\ \ge\ \frac{c}{2}\sin\!\left(\frac{(\beta-b/r)_+}{2}\right).
+$$
+This last price only uses the intrinsic arclength and the normal radius. It applies together with the length-deficit inequality proved in the [whole upper mesh](R940-sliding-a-convex-auxiliary-disk-gives-the-entire-asymmetric-stadium-cap-a-macroscopic-material-chord-change-at-one-fixed-metric.md).
