@@ -1,0 +1,52 @@
+name: Fit the three actual released Goursat rims in the surviving square pose windows
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-compare-three-actual-goursat-rims-at-the-admitted-rigid-placements.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    strategy:
+      fail-fast: false
+      matrix:
+        index: [0,1,2]
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: certified-nonaxial-enneper-and-lid-data
+          run-id: 47649009790
+          github-token: ${{ github.token }}
+          path: inputs
+      - uses: actions/download-artifact@v4
+        with:
+          name: wide-square-smaller-saddle-physical-fields
+          run-id: 47649619673
+          github-token: ${{ github.token }}
+          path: wide
+      - name: Read the actual inverse characteristic tables and midpoint frames
+        run: |
+          curl -fsSL --retry 4 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/0c96214b67e9aca44e8f9384582a339be505a9f5/topics/visible-flex-new-mechanism/scripts/r940_develop_true_wide_characteristic_saddle_disks_preserving_the_four_actual_endpoint_marks.py' -o develop.py
+          test "$(git hash-object develop.py)" = '554019659707709fa5ff9374718c3f54a05d1c3e'
+          curl -fsSL --retry 4 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/0c96214b67e9aca44e8f9384582a339be505a9f5/topics/visible-flex-new-mechanism/scripts/r940_develop_all_four_characteristic_quadrants_of_a_complete_new_radial_metric_and_export_its_changed_saddle_rim.py' -o previous_development.py
+          test "$(git hash-object previous_development.py)" = 'c6b876da274ab32de6031aee1d34be6061be481c'
+          curl -fsSL --retry 4 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/23c297a42cd1a36f03705673effe02ed70b524eb/topics/visible-flex-new-mechanism/scripts/r940_fit_the_actual_three_changed_goursat_rims_to_the_fixed_subdisk_pose_windows_and_record_all_endpoint_stresses.py' -o physical.py
+          test "$(git hash-object physical.py)" = '297d2806376f1b995cccf661e5f91f3a9f05db32'
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy scipy
+          python -u physical.py inputs/certified-input.npz wide output ${{ matrix.index }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-goursat-middle-phase-pose-stresses-${{ matrix.index }}
+          path: output
+          retention-days: 45
