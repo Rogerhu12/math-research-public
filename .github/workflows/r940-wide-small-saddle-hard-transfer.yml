@@ -1,0 +1,32 @@
+name: R940 directed complete wide saddle against the thin lid
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940-wide-small-saddle-hard-transfer.request'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  certify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Recover the new transfer and directed physical kernel
+        run: |
+          curl --fail --silent --show-error --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/5e0a1aaac8a99259ca0cb3a127fcc9499f16eb3a/topics/visible-flex-new-mechanism/scripts/r940_bound_the_complete_wide_saddle_by_characteristic_envelopes_and_price_all_six_true_lower_ball_orders.py' -o price.py
+          test "$(git hash-object price.py)" = cfb99d762d202845b878541211a864e9370efb76
+          curl --fail --silent --show-error --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/5e0a1aaac8a99259ca0cb3a127fcc9499f16eb3a/topics/visible-flex-new-mechanism/scripts/r940_certify_a_thinner_eccentric_lid_with_a_wider_actual_core_and_keep_the_original_motion_witnesses.py' -o thin.py
+          test "$(git hash-object thin.py)" = eab134d8f93188b88bfc747ff91c229c1d7b4fe2
+          curl --fail --silent --show-error --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/5e0a1aaac8a99259ca0cb3a127fcc9499f16eb3a/topics/visible-flex-new-mechanism/computations/r940-positive-curvature-headroom-smaller-rim-and-reflected-floor-20261206.json' -o geometry.json
+          test "$(git hash-object geometry.json)" = 2a9ae82bd0a1f42d5547a0d7aed3e295e34fe0a8
+      - name: Bound all physical hard comparisons on the complete parameter domain
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: python-flint numpy
+          python -u price.py geometry.json
+      - name: Save exact partition and result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: complete-wide-saddle-directed-transfer
+          path: wide-directed/
+          retention-days: 7
