@@ -1,0 +1,21 @@
+{
+  "request_45": {
+    "ref": "57cd53918315d82b79f53687597f9f5443a942a6",
+    "path": "parameters/read_H010_fixed45_iteration80_with_original_natural_blocks_and_physical_rows_4f20805d.json",
+    "bytes": 1097,
+    "sha256": "84ec41be327195e0b34ab567837f0d6c3de31e2c08a150021d32fb5cdd781a26"
+  },
+  "row_reader_sha256": "53781acd6a0d3aadd9209cbd0de624e1e422584449ff72c3055c73eb480c55c0",
+  "index_60": {
+    "ref": "7a132739065b39907d8049cef0a03a0db392fd6d",
+    "path": "results/runs/47635150214/extension-1-read-H010-fixed60-six-selected-material-fields-and-source-progress/output/original_material_control_index.json",
+    "bytes": 6711,
+    "sha256": "c35357ae75c81d099915b495c86aeed36684e298198cb9f7dfb818371d0a1021"
+  },
+  "formal_60": {
+    "ref": "fae9afbd4071f1b490e801617f7f947cd289281a",
+    "path": "results/source_receipts/H010_fixed60_six_measured_material_inputs_and_saved_corrector_fields_4f20805d.json",
+    "bytes": 20755,
+    "sha256": "df88d8286bb682e60b383e2286b9c28e9a981ff7f17c45cbb8138324926c5025"
+  }
+}

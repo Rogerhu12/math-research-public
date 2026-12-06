@@ -1,0 +1,20 @@
+{
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/read_H010_fixed45_and_60_saved_physical_forces_in_one_material_frame_4f20805d.json",
+    "--plan-sha",
+    "f358e8a4eb9a3a0a1a717e235841da80a3728c63b4acd799f44b92d0bc7f10d0",
+    "--minutes",
+    "268",
+    "--max-steps",
+    "80"
+  ],
+  "name": "H010-45-and-60-eight-original-accepted-search-histories-and-current-forces",
+  "script": "read_H010_fixed45_and_60_saved_physical_forces_in_one_material_frame_4f20805d.py"
+}
