@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-soft-sync-actual-85-to-90-half-steps-and-dual-source-response",
+  "script": "read_H060_compliant_sync_85_to_90_measured_half_step_response_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_compliant_sync_85_to_90_measured_half_step_response_4f20805d.json",
+    "--plan-sha256",
+    "cd40963a2a339c31e4d9c328dce4ff8683359adcc31caa58181a6714ce762923",
+    "--cache",
+    "{cache}",
+    "--out",
+    "{out}"
+  ]
+}
