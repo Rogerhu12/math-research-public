@@ -127,3 +127,5 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 2026-12-06 07:33:55 UTC — 登记R105正定(p−2)维原middle Gram及两曲线正定和。local actual I²/I⁴、全部physical角补正、真实列独立、rank≥p−4的准确前件及height leading13均给完整证明；尚缺strict budget，不把个别quadratic非零当已获usual有限。
 
 2026-12-06 07:45:30 UTC — R105四线Radon输入：真实整数line sums、private-direction整左逆、饱和基、Θ(p²)最优输入范数、共同GL₂平均完整登记；同一两曲Gram高度leading13→12。仍未达到bad divisor系数1，继续处理真实physical bulk和去除补正。
+
+2026-12-06 07:49:50 UTC — R105完整正补项lower8登记：原Hecke全角色统一L(1)下界、CM torsion实际Galois norm、middle Fourier minor exactπ阶、Cauchy–Binet均完整支付。它决定现有完成Gram不可能仅靠上界改善赢1；继续真实去补项/短行非退化和共同多p对象，没有停止研究或改变目标。
