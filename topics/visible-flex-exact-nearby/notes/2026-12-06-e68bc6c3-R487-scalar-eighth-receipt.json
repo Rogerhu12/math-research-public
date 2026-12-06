@@ -10,5 +10,41 @@
   "maxInterpolation": 1.801216484206278e-7,
   "threshold": 3e-11,
   "target": 5e-13,
-  "reports": []
+  "reports": [
+    {
+      "degree": 96,
+      "iteration": 0,
+      "before": {
+        "error": 8.917706832923119e-10,
+        "minW": 0.6514759722374849,
+        "maxD": -0.4636221569108342,
+        "lambda": 1.558317023272822e-9,
+        "northMeanResidual": -2.710505431213761e-20,
+        "gauge": 0,
+        "amplitude": 0.11684735196900452
+      },
+      "attempts": [
+        {
+          "scale": 1,
+          "error": 1.6023517445011635e-12,
+          "minW": 0.6514759705429636,
+          "maxD": -0.4636221593243903,
+          "lambda": -1.1723116115358713e-12,
+          "northMeanResidual": -6.776263578034403e-21,
+          "gauge": 0,
+          "amplitude": 0.11684735196900431
+        }
+      ],
+      "accepted": true,
+      "pivot": 0.00000484049630741952,
+      "borderDet": 3694786.824740664,
+      "etaStep": 4.183647847746148e-9,
+      "lambdaStep": -1.5594893348843579e-9
+    }
+  ],
+  "stateSha256": "64d6878261a82bac53c02bafe9199950c05171fb6db0750c429128eb0d687fc5",
+  "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+  "eta": -5.320665662933398e-8,
+  "lambdaKW": -1.1723116115358713e-12,
+  "seconds": 268.32
 }
