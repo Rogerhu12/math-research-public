@@ -83,3 +83,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R108补充：实际142维Gaussian Brandt向量与精确校准](results/R108-supplement-the-primitive-gaussian-brandt-vector-and-exact-calibration.md)：两个Hecke方程唯一确定13字母原向量，定常256D137D1、完整反射相位及单坐标；附无依赖精确证书，有限数据不作阶下界。
 
 - [R109：原primitive单Gaussian射线的完整通常Fitting](results/R109-primitive-single-gaussian-rays-and-the-full-usual-fitting-ideal.md)：全部大split/inert研究p、任unramified ray degree、有限因子、原二/三次base residue与full表真实Fourier对称；无需倒除opposite Euler，仍缺horizontal非零。
+
+- [R109补充：固定有理trace-one函数与原primitive矩整lift](results/R109-supplement-a-fixed-trace-one-function-and-integral-moment-lifts.md)：显式h、单轴trace−1、原C_u的Gaussian整性与uniform house、无Q−1/Euler分母的真moment lift；保留full两轴trace1−Q及严格差额。

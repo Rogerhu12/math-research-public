@@ -171,3 +171,6 @@ R108的[实际Brandt证书](results/R108-supplement-the-primitive-gaussian-brand
 ### R109：primitive单射线的真实通常接口之后
 
 [完整证明](results/R109-primitive-single-gaussian-rays-and-the-full-usual-fitting-ideal.md)已在原f_dλ导子直接给B_+全usual Fitting，另一轴Euler不再是所需分母。坏研究p强迫原单轴二、三次矩在每个p^a深度消失；低阶消失时矩实际下降K/(p^a)。须证明原二/三次水平读数之一非零。full二轴的二次只保两独立方向；不能将已由norm/anti决定的pure二次计成第三信号。
+
+
+[固定h的原moment lift](results/R109-supplement-a-fixed-trace-one-function-and-integral-moment-lifts.md)已把primitive单轴β_e下降后的读数整化为Z=Σw_e C_u，C_u∈Z[i]且house O(√QlogQ)，bad给完整M整除。目前|Z|≪M Q^(3/2)logQ，未证Z非零或相应residue对无限p非零。full两轴h-trace为1−Q，不可把这个可变非单位除掉。

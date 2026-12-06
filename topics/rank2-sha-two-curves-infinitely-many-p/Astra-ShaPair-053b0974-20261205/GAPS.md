@@ -115,3 +115,6 @@ R108 adds a second exact full-progression object, the original 137×1 one-value 
 
 
 R109 removes the opposite-auxiliary Euler factor by using the primitive one-Gaussian-prime class at its own modulus from the start, including inert study primes with nontrivial unramified Frobenius. It gives exact base-field quadratic/cubic residues with usual Selmer annihilation. The full two-axis quadratic simplex has only the existing norm and ratio directions by its actual Fourier symmetry; it adds no independent third quadratic signal. A nonzero horizontal residue of the primitive one-axis class still has to be proved.
+
+
+The fixed trace-one function of the R109 supplement now gives an actual Gaussian integer representing a unit multiple of each descended primitive quadratic/cubic residue. The correlation height is O(sqrt(Q) log Q), and centered labels give O(M Q^(3/2) log Q), against bad divisibility M. This is a concrete cost bound; nonzero residues and a strict global inequality are still missing. The full two-axis trace is 1-Q, so the one-axis trace-one result cannot be imported there by division.
