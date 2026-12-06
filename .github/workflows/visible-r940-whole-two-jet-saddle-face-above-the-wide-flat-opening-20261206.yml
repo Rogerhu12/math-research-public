@@ -1,0 +1,64 @@
+name: Reconstruct and certify two actual smooth-wing saddle faces
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r940-whole-two-jet-saddle-face-above-the-wide-flat-opening-20261206.yml'
+      - 'topics/visible-flex-new-mechanism/computations/recover_four_saddle_cauchy_fields_and_certify_their_integrated_actual_c2_disk_20261206.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  band:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      SP: scripts/r940_integrate_one_c2_material_face_from_each_of_four_actual_saddle_fields_and_bound_its_full_metric_and_normal_tube.py
+      CFG: computations/recover_four_saddle_cauchy_fields_and_certify_their_integrated_actual_c2_disk_20261206.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_integrate_one_c2_material_face_from_each_of_four_actual_saddle_fields_and_bound_its_full_metric_and_normal_tube.py
+            /topics/visible-flex-new-mechanism/scripts/r940_develop_four_smooth_characteristic_crescents_on_the_actual_widened_lid_saddle_and_export_their_nonanalytic_material_rim.py
+            /topics/visible-flex-new-mechanism/scripts/r940_develop_the_actual_fixed_metric_characteristic_crescent_and_export_all_six_traces_of_its_new_free_material_rim.py
+            /topics/visible-flex-new-mechanism/computations/recover_four_saddle_cauchy_fields_and_certify_their_integrated_actual_c2_disk_20261206.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13'
+      - name: Install the directed arithmetic and numerical libraries
+        run: |
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - name: Restore the actual emitted two-dimensional Cauchy and position fields
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$PROJECT"
+          mkdir -p "$RUNNER_TEMP/paid"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15975372049/zip" > "$RUNNER_TEMP/hardware.zip"
+          echo "0e240db3bd6ae305bfae2c9b2ea4bab1c652d45020bdadc2bf6f64739acc77bf  $RUNNER_TEMP/hardware.zip" | sha256sum -c -
+          unzip -j "$RUNNER_TEMP/hardware.zip" '*four-exterior-rim-32-*.npz' '*four-exterior-rim-64-*.npz' -d "$RUNNER_TEMP/paid"
+      - name: Integrate actual Cartesian second derivatives and certify the entire closed material disk
+        run: |
+          cd "$PROJECT"
+          mkdir -p output
+          test "$(git hash-object "$SP")" = "$(python -c 'import json,os; print(json.load(open(os.environ["CFG"]))["source_git_blob"])')"
+          mkdir -p output
+          python -m py_compile "$SP"
+          python "$SP" "$CFG" output "$RUNNER_TEMP/paid"
+          sha256sum output/continuation.json > output/summary.sha256
+          cat output/summary.sha256
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: c2-whole-saddle-rim-and-aperture-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ env.PROJECT }}/output
+          retention-days: 7
