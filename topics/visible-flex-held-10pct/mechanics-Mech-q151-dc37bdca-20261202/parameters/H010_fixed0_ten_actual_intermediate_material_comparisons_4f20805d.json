@@ -1,0 +1,40 @@
+{
+  "controls": [
+    1,
+    7,
+    11,
+    13,
+    18,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "index": [
+    "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/original_material_control_index.json",
+    "0cd520ab1db8cb9318104aa725ab96019b8f02c5af7fffeebdaac362fab13698"
+  ],
+  "archive": {
+    "run_id": 47604181157,
+    "job_id": 145942389013,
+    "source_commit": "1ca31705f3e2c7e68b193dcf40070c00d2dce3c2",
+    "archive_id": 15978588128,
+    "archive_name": "q151-extension-47604181157-1-H010-zero-angle-23-preserved-controls-with-original-natural-A-and-half",
+    "archive_bytes": 218211666,
+    "archive_sha256": "d641917208afda84c237f3b42b4d00fdc5c958eedcea20fa82e12238314757da"
+  },
+  "intermediate_solver": "5ebfa0539f586e26e304d596d4bda09506ec393bbcadda1705a66554293c2dc9",
+  "operators": {
+    "scripts/amplitude_H010_fixed30_two_actual_intermediate_material_fields_4f20805d.py": "5ebfa0539f586e26e304d596d4bda09506ec393bbcadda1705a66554293c2dc9",
+    "scripts/read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py": "0b1d8fc14e794f436eb3fbc438b4df62397ce77225ed82a322b149d472ce4437",
+    "scripts/amplitude_H010_H020_registered_nonzero_curves_from_preserved_fields_4f20805d.py": "440c423fbd25ab60012630f81cf94c58613cd58285f1e036fe96ac6b0bf91938",
+    "scripts/amplitude_actual_fine_phase_torque_peak_material_comparison_4f20805d.py": "b8e1408c90658ede2ae63a86f8eb73e48a9dc7d191f15d985402a9744734e47b",
+    "scripts/amplitude_H010_own_saved_material_border_4f20805d.py": "bef9c3898c6a5b69f36a30498835f4d9a8f13e49c452d20398ace8ed33b20014",
+    "scripts/amplitude_H010_five_half_fields_shared_material_midpoints_4f20805d.py": "d1596624c64b1bdaf09982c1f4bdfcc7161f2b0a0e8bfb14ea909e0af685cef1",
+    "scripts/amplitude_half_fields_shared_material_midpoint_sources_4f20805d.py": "7d104adca6617f23bc204f9b18d272bfc4a2ca439d48f3b5ce1c7ac0c3afd483",
+    "scripts/amplitude_H010_measured_chord_column_4f20805d.py": "de4bacd433b5f96cf0ee1a5b9fc090bbf6c69a52ce9fbe2d39bb5fe26fd00f72",
+    "scripts/amplitude_H060_first5_F2p5_fixed_phase_correction_4f20805d.py": "f8946300c2e2f3fe0b0edaf35b21a61ee73c2026bfa7228deb39c9f6f19c8e52",
+    "scripts/amplitude_actual_source_short_krylov_search_4f20805d.py": "16750f91b382b8fdcd244b91505131a24d020ffe1f1fb4be4bf0042403313995"
+  }
+}

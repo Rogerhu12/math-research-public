@@ -1,0 +1,20 @@
+{
+  "name": "read-H010-fixed45-four-measured-iteration80-forces-and-accepted-line-searches",
+  "script": "read_H010_fixed45_four_actual_iteration80_residuals_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/read_H010_fixed45_four_actual_iteration80_residuals_4f20805d.json",
+    "--plan-sha",
+    "9eaaf51ed757fe482b15793fcf7ee38ba1598e7777b833f2671f93974387e51e",
+    "--minutes",
+    "268",
+    "--max-steps",
+    "80"
+  ]
+}

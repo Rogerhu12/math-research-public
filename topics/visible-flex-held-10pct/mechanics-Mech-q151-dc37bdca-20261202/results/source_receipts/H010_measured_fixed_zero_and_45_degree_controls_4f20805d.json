@@ -1,0 +1,92 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "reader": {
+    "run_id": 47630955029,
+    "source_commit": "d935c370b850c47eda7994f116cd0b26075f3b56",
+    "case": "read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop",
+    "manifest": {
+      "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+      "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/run.json",
+      "bytes": 6474,
+      "sha256": "a29aefb5e5020b01d0d1e2eedbf046f8b69cc0ce4b440d0f1d1455d368f6c6d5"
+    },
+    "script_sha256": "226d6843b91257fa1b37433b857f5154bda7694118122aca578b8c12e8ac16c5",
+    "request_sha256": "d5e011242ac780b7ffb83dc62df465309d292e8bea637366789a74bcdd0dc359",
+    "archive": {
+      "id": 15978884967,
+      "name": "q151-extension-47630955029-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop",
+      "bytes": 79575,
+      "sha256": "d0e803b8e6c97b6b7ae857c76079c599ff52db3fa5a754411bbbe371fc7febbd"
+    }
+  },
+  "primary_engineering_quantities": [
+    "total_J",
+    "membrane_J",
+    "bending_J",
+    "quadrature_mid_abs",
+    "quadrature_exterior_abs",
+    "quadrature_interior_abs"
+  ],
+  "primary_quantity_scope": "Energy and membrane/exterior/interior strain quantities requested for E(C). Auxiliary reactions are retained with their original comparisons; near-zero symmetry reactions are not turned into additional relative acceptance gates.",
+  "source_passes": 78,
+  "space_passes": 35,
+  "comparison_count": 78,
+  "cases": [
+    {
+      "degree": 0,
+      "h_mm": 0.1,
+      "completed_new_controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11,
+        13,
+        18,
+        23,
+        24
+      ],
+      "selected_remaining_controls": [
+        8,
+        9,
+        10,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22
+      ],
+      "source_passes": 72,
+      "space_passes": 29,
+      "comparison_count": 72,
+      "result": "results/source_receipts/H010_fixed0_actual_material_controls_4f20805d.json"
+    },
+    {
+      "degree": 45,
+      "h_mm": 0.1,
+      "completed_new_controls": [
+        24
+      ],
+      "selected_remaining_controls": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "source_passes": 6,
+      "space_passes": 6,
+      "comparison_count": 6,
+      "result": "results/source_receipts/H010_fixed45_actual_material_controls_4f20805d.json"
+    }
+  ],
+  "zero_degree_sampled_energy_increases_when_C_decreases": true,
+  "monotonicity_scope": "Only the received relaxed controls and the original accepted natural/midpoint controls. This is not a proof about unsampled states.",
+  "new_equilibria": 0,
+  "new_source_integrations": 0
+}

@@ -1,0 +1,183 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "reader": {
+    "run_id": 47630955029,
+    "source_commit": "d935c370b850c47eda7994f116cd0b26075f3b56",
+    "case": "read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop",
+    "manifest": {
+      "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+      "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/run.json",
+      "bytes": 6474,
+      "sha256": "a29aefb5e5020b01d0d1e2eedbf046f8b69cc0ce4b440d0f1d1455d368f6c6d5"
+    },
+    "script_sha256": "226d6843b91257fa1b37433b857f5154bda7694118122aca578b8c12e8ac16c5",
+    "request_sha256": "d5e011242ac780b7ffb83dc62df465309d292e8bea637366789a74bcdd0dc359",
+    "archive": {
+      "id": 15978884967,
+      "name": "q151-extension-47630955029-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop",
+      "bytes": 79575,
+      "sha256": "d0e803b8e6c97b6b7ae857c76079c599ff52db3fa5a754411bbbe371fc7febbd"
+    }
+  },
+  "cases": [
+    {
+      "degree": 0,
+      "index": {
+        "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+        "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/original_material_control_index.json",
+        "bytes": 12886,
+        "sha256": "0cd520ab1db8cb9318104aa725ab96019b8f02c5af7fffeebdaac362fab13698"
+      },
+      "summary": {
+        "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+        "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/H010_0_actual_fixed_curve_material_comparison.json",
+        "bytes": 34783,
+        "sha256": "8c8b88051868358f5699787b42f6f07caf08d11a1e0470158fe233ac29ddf89c"
+      },
+      "completed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11,
+        13,
+        18,
+        23,
+        24
+      ],
+      "controls": {
+        "1": {
+          "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+          "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/control_01.json",
+          "bytes": 6407,
+          "sha256": "95a7c7dffa73f8e68fb9e22b56a5cd02e0e44e91a216637f6303e237b2de0503"
+        },
+        "2": {
+          "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+          "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/control_02.json",
+          "bytes": 6372,
+          "sha256": "54993a66bd1a396e06db259afebc55381ced88fe170f01bb0237964706cbcb86"
+        },
+        "3": {
+          "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+          "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/control_03.json",
+          "bytes": 6406,
+          "sha256": "3d77dc53a77191649739d3cfcd6ea7bc469ffa8eea2e341a9e3c4bc77e1e5db5"
+        },
+        "4": {
+          "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+          "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/control_04.json",
+          "bytes": 6407,
+          "sha256": "f2e49edf230945b3ce4406be88f968de3be0d9c9371a7eb690bcf3f935d0be1f"
+        },
+        "5": {
+          "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+          "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/control_05.json",
+          "bytes": 6404,
+          "sha256": "f7d440ea3b72b500b9b169864c7673873eac2ed8a1a9bddb4500f3616b676dff"
+        },
+        "6": {
+          "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+          "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/control_06.json",
+          "bytes": 6403,
+          "sha256": "9f0b313dadcdf5da6d67e87c01693048d268f42da08b7a077bad36471d05e7b4"
+        },
+        "7": {
+          "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+          "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/control_07.json",
+          "bytes": 6388,
+          "sha256": "84b9909f1832ac6d26ba011a7120879ed132b0b38ec8825f933b294ae91798e1"
+        },
+        "8": {
+          "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+          "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/control_08.json",
+          "bytes": 3116,
+          "sha256": "b17774dd5cd204c83bf108741237e1afa48a63aa9a0a689250269a9b09758ead"
+        },
+        "11": {
+          "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+          "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/control_11.json",
+          "bytes": 6449,
+          "sha256": "c5e14b9945482baec5d53f54beba740b0b2e2a4a6a6143d1c92aaca5df2edaef"
+        },
+        "13": {
+          "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+          "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/control_13.json",
+          "bytes": 6453,
+          "sha256": "af31ed246dcf5baba37a6526fe1efe6fed4ba4f39e5ec3ef9f4dd31f14cbe858"
+        },
+        "18": {
+          "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+          "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/control_18.json",
+          "bytes": 6426,
+          "sha256": "9e273a454d9417aba2f9d15ff54db142d25ad5ba03e00f52834296cd12854859"
+        },
+        "23": {
+          "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+          "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/control_23.json",
+          "bytes": 6478,
+          "sha256": "69df32599e9d4b761339530be0f1f4f46963d787df5a08ad094373a7d110bbe1"
+        },
+        "24": {
+          "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+          "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/control_24.json",
+          "bytes": 6450,
+          "sha256": "b7f0996a2e756bf5f07008d94ef533702feef02baafac0ca1c5dcfd308a8caf9"
+        }
+      }
+    },
+    {
+      "degree": 45,
+      "index": {
+        "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+        "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/45/original_material_control_index.json",
+        "bytes": 6230,
+        "sha256": "1b6c68814c5745da45f23f483295c409ca5234a1cd77f9bcdee8eb5fe44147b9"
+      },
+      "summary": {
+        "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+        "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/45/H010_45_actual_fixed_curve_material_comparison.json",
+        "bytes": 6720,
+        "sha256": "124e81f0c23097d5904ac28b15ae407e7d636a9846a6ca1fdd1276094f2ced68"
+      },
+      "completed": [
+        24
+      ],
+      "controls": {
+        "0": {
+          "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+          "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/45/control_00.json",
+          "bytes": 3058,
+          "sha256": "939bab0283ec443b43a1c78fa56e216bb7cbdffd3e7cd29d6d611a75374b3549"
+        },
+        "3": {
+          "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+          "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/45/control_03.json",
+          "bytes": 3120,
+          "sha256": "c21af33df59d85601769f6f35cfe2909a0775af174facb34af4239a2f3428626"
+        },
+        "4": {
+          "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+          "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/45/control_04.json",
+          "bytes": 3118,
+          "sha256": "ffb4cc9e043c5bbdf100bff4150416e023bef4f5f375a1ecfee80a2effe3b3b1"
+        },
+        "5": {
+          "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+          "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/45/control_05.json",
+          "bytes": 3121,
+          "sha256": "4342a73106bae8c9be7f2a73a1fb7951985ca290b5c11d2c473be93107c6d691"
+        },
+        "24": {
+          "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+          "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/45/control_24.json",
+          "bytes": 6452,
+          "sha256": "36e50e331bbc6980b322a6b49eb8866738d0c10a115b66a807fb93805747afc7"
+        }
+      }
+    }
+  ]
+}

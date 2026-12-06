@@ -1,0 +1,20 @@
+{
+  "name": "H010-fixed-zero-ten-actual-intermediate-material-responses",
+  "script": "amplitude_H010_zero_ten_measured_material_fields_at_the_intermediate_level_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H010_fixed0_ten_actual_intermediate_material_comparisons_4f20805d.json",
+    "--plan-sha",
+    "72faea3c564e65a07f869fb7cd7f1dd789701b8c15f93d886f558584e223d634",
+    "--minutes",
+    "268",
+    "--max-steps",
+    "80"
+  ]
+}
