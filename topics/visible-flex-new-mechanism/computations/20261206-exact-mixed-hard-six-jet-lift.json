@@ -1,0 +1,7 @@
+{
+  "aligned_nodes": 6144,
+  "hard_jet_gate": 3e-8,
+  "transpose_gate": 2e-8,
+  "new_work": "Use the known mixed native jet to set u_theta in the C2 radial lift, align384/2048 material grids by6144 nodes, and derive its exact transpose; no prior PDE or optimization.",
+  "old_belt_pde_calls": 0
+}
