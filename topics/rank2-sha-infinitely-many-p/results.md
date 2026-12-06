@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1195（已证明）**　[原两源中心有理迹及其固定全分母](results/R1195-the-original-centered-rational-trace-and-its-fixed-denominator.md)。同一S/H3小球构造真正rankzero对偶迹，交叉谱D_k在所有复嵌入实；中心Z_g∈Q且2⁴3⁴·7·17 Z_g∈Z，whole无限迫p整除。p≡19 mod24时改变真实生成元检测全部反对称D分量，所有中心迹的模p首位只差生成元单位。
+
 - **R1194（已证明）**　[固定旧向量与单一S3 theta的原双对数卷积](results/R1194-the-fixed-old-brandt-vector-and-one-s3-theta-convolution.md)。旧正规化子在2、3、17的符号为−、−、+；原整数群环反演不变。旧左泛函唯一支持于17处两三次线的j正组合，原P(χ²)=6ΣVδ(n)aρχ(n)aρχ⁻¹(Q−n)，Mf=3ΣVδ(a12a0−a1a2)。固定g为K(∛17)的S3 Artin theta，全部角度不变。
 
 - **R1193（已证明）**　[原第一wild射线谱的统一高度下界](results/R1193-the-uniform-height-obstruction-for-the-true-first-wild-spectrum.md)。原p²小球的tame对数B经任何允许的非零积分标量滤波及真实全共轭清分母后，RMS²至少(1−1/p)(1+2c_K²)。证明用原互补Gauss谱的全处整性、非挠性与K^ab上的统一高度下界。

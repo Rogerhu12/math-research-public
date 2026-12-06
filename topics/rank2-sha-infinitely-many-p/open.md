@@ -110,78 +110,9 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 
 这一段的逐条原公式、全部限制与未闭缺口逐字保存在 [截至R1181的完整open](notes/2026-12-06-open-through-r1181.md)，各结果证明仍在 results 中。实际 split/inert 中央分子、2/3/17 内容及 Smith 原层已付；有限阶深除、新分母、复忠实投影与相邻 Selmer 条件均不得替代原指定标量。剩余问题继续为：同一个非零原数的净高度上界，或无穷不同p上指定原Heegner/混合导数非零。所有旧分支仍开启。
 
-## R1173 后的原门
+## R1173–R1185 的完整接续
 
-[原四次谐 toric 测度、固定权十标定与单侧 Katz 完整平方](results/R1173-the-original-fourth-harmonic-toric-measure-and-one-sided-katz-square.md) 已登记。原门仍需无穷多个不同 p 满足真实 conductor-one 四次整数 X₁(ω⁻²) 的具名赋值恰一，或直接原 M′ 非零。对侧整个单位分支、任意深野角色与其 Galois 轨的非零均不是原 rank-two 主支的中央非零。
-
-
-## R1174 后的原门
-
-[两个惰性辅助素数的真实 CM Heegner 下降及指定通常 Sha 判据](results/R1174-two-inert-primes-and-the-prescribed-cm-heegner-descent.md) 已登记。须对无穷多个不同 p 选中原生 χ̄p 与指定 CM 槽，等价地证明 R1172 的实际 Miller 范数非 p 次幂。邻系数域至少半数素位的好性质不推出原标记 λ₁ 的好性质。
-
-
-## R1175 后的原门
-
-[真实 Heegner 逆极限及固定原曲线的特征零通常 Sha 判据](results/R1175-the-actual-heegner-limit-and-the-characteristic-zero-usual-sha-test.md) 已登记。须在无穷多个不同 p 证明这个原生几何字符特化 Zp 非零。其他 tame/野字符的 Heegner 点非挠、整 Iwasawa 对象非零以及固定原曲线的秩二都未保证该指定特化填满双严格线。
-
-
-## 原比值的新素数与原指定门
-
-[原比值阶数短注](notes/2026-12-06-projective-budget-prescribed-orders-of-the-original-ratio.md) 用R1171实际样本得到任意固定阶的新素数、任意固定Galois域的完全分裂新素数，以及两两互素的Φ₁₅范数。旧素数在后续样本满足p−1整除权；新素数首次样本必不满足。故这里只排除了原比值的有限素数支撑，没有证明任何一个新素数的principal导数非零。继续同一固定权窗的2/17相对估值与真正中央权。
-
-
-[二进制首层短注](notes/2026-12-06-exact-first-binary-digit-of-the-original-coefficients.md) 精确筛出交替奇偶bit串，在含bit1时原比值v₂=−1；不含则≥0。首层全支撑是零密度，尚不能与R1171正密度角结论相交。公开新脚本同时观察同一权的2/17窗口，只用于检验候选固定窗界。
-
-
-## R1176 后的原门
-
-[固定临界中心、唯一辅助 Selmer 直线与同一邻簇的另一指定素位](results/R1176-fixed-critical-centers-and-the-unique-auxiliary-selmer-line.md) 已登记。原 λ₁ 与 λ₅ 相差非平凡反圆分角色，后者的本原生成元不能选择前者。辅助 Y₊≠0 也不能替代 Y₊∉(σ−1)L；须证明无穷 p 的真实原标记非零，或其完整 Zp 特化非零。
-
-
-## R1177 后的原门
-
-[双导子整轨首矩、小辅助素数与固定有理点检测](results/R1177-two-conductor-moments-and-fixed-mordell-weil-detection.md) 已登记。高度排除全点 p 整除，固定有理点也被大量 q 检测；两者仍未支付原指定字符的 σ−1 指数，不能替代 R1174/R1175 所需原 z 或 Zp 非零。继续指定指数及纯 q 唯一素位输入。
-
-
-## R1178 后的原门
-
-[四个原混合中心值、固定非零轴修正及全部深度的对数阶](results/R1178-four-mixed-central-values-and-the-fixed-axis-correction.md) 已登记。仍须在无穷不同p上破坏原带符号、指定素位的全深精确4j阶律。四混合值在变动分圆域，不能用单复嵌入O(p³)与一个素位p⁵直接比较；球面投影恢复轴也不提供矛盾。
-
-
-## R1179 后的原门
-
-[原系数比在固定二进制同余窗的解析插值](results/R1179-analytic-interpolation-of-the-original-binary-ratio.md) 已登记。原H3在17处的实际角色与S不同，2处统一窗不能自动移到17。继续同一S的真实第6导数校准及固定E153共同局部参考，并保留新素数必须读原中央样本的要求。
-
-
-## R1180 后的原门
-
-[原十七处临界覆盖上的主投影对数原函数](results/R1180-the-original-charge-prime-logarithmic-primitive.md) 已登记。这是原系数的统一下界，尚非与H3的相对估值界；H3属于另一实际17角色。继续同半径D−s、有限jet商的块间比较及同S第6导数参考，不能把个体下界替代分母控制。
-
-
-## R1181 后的原门
-
-[原联合相位在每个平方根长度窗口的局部分布](results/R1181-the-original-joint-phase-law-in-every-square-root-window.md) 已登记。已付局部digit窗口所需的arch分布，但没有给全非中央分母上界，也不把新分母素送入自己的中央权。继续原全高度预算和混合log的实际算术非零。
-
-
-## R1182 后的原门
-
-[同一真实2/17向量的E153参考与全权三进单位](results/R1182-the-original-e153-reference-and-the-full-ternary-unit.md) 已登记。该参考给全权3m/4·log3的新分母质量，但同归一高度成本恰抵消，不作为净主门突破。继续指定原中央大素的分母增长下界，以及双导子混合log的真正水平非零。
-
-
-## R1183 后的原门
-
-[纯环类唯一素位邻与原通常剩余Sha的精确秩](results/R1183-pure-ring-class-neighbours-with-a-unique-coefficient-prime.md) 已登记。唯一λ消除了在别的系数素位藏入剩余群的可能，但邻曲面的有限λ群仍可有无界秩；仍须该真实群的横向秩或估值上界。继续同p多q秩零邻和其混合log系数。
-
-
-## R1184 后的原门
-
-[同一p的任意多惰性导子与真实秩零唯一素位邻](results/R1184-many-inert-conductors-at-one-prime-and-the-rank-zero-neighbour.md) 已登记。双q中心非零与rank0 BSD提供了可读的实际有限群，但原r是否零仍需混合log系数的横向非零；固定MW读数满秩只排r+2项，不能支付r本身。继续该原生剩余矩及固定水平Eisenstein表示。
-
-
-## R1185 后的原门
-
-[真正有理混合离散对数矩与完整BSD周期预算](results/R1185-the-actual-rational-mixed-logarithm-and-complete-period-budget.md) 已登记。原生混合矩M的非零仍需在无穷不同p支付。对已证至少一非零中心的q对，M≠0等价原Sha[p]=0且固定两个MW点读数矩阵满秩；后者单独不是原群的控制。继续真正固定水平加权总和，不能用PGL重标记或非零分项替代。
-
+这一段全部原对象、精确费用和未闭门逐字保存于 [截至R1194的open](notes/2026-12-06-open-through-r1194.md)。原λ₁不能用辅助λ₅替代；原Heegner全深非零、真实双log二次项以及同一数的净高度仍待支付。已证复首矩、固定窗比值、完整群环本原与多条辅助斜率均不作横向指定系数非零。各旧分支仍开启。
 
 ## R1186 后的原门
 
@@ -226,3 +157,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1194 后的原门
 
 [固定旧向量与单一S3 theta的原双对数卷积](results/R1194-the-fixed-old-brandt-vector-and-one-s3-theta-convolution.md) 已登记。固定原W已完全归为至多八个有理旧常数及唯一S3 theta的两扭；仍须原二阶加法卷积在无穷研究p非零。Galois张量分解、完整卷积复非零及反演实性不能替代指定二阶系数。继续核同一旧左线的真rank1 companion E17⁴与跨辅助素位右线传递。
+
+
+## R1195 后的原门
+
+[原两源中心有理迹及其固定全分母](results/R1195-the-original-centered-rational-trace-and-its-fixed-denominator.md) 已登记。非p费用现为同一明确固定常数，第一wild真实中心整数在whole坏时被p整除。仍需证明其精确反对称谱非零并有某个非零中心迹绝对值<p/C；改生成元的检测不是这两个命题的证明。进一步核真实U(2)有限状态及其Fermat-quotient带权和，保持同一trace。

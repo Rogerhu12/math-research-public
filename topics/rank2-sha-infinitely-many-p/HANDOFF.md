@@ -28,15 +28,7 @@ R1179–R1182 的原2/17固定窗、联合平方根窗口、E153真实全三进�
 
 R1183–R1185 的唯一系数素位、同p多惰导子、rank-zero邻与原双log的完整周期/局部费用，逐字归档于 [截至R1190的交接](notes/2026-12-06-handoff-through-r1190.md)。原M横向非零仍是通常Sha门。
 
-- [R1186](results/R1186-sieved-primitives-and-the-same-primes-central-denominators.md)：固定筛真实Euler primitive：p>(N+1)/K的分母只能在m=p−χp，出现即原whole有限；log lcm−首层见证和≤(2/K+o)N。全深补篇保T_p≠0的所有a并支付惰baseline；真分母增长下界仍缺。
-
-- [R1187](results/R1187-a-fixed-rank-at-least-two-curve-from-the-simple-flex.md)：E44217有独立有理点的初等三次下降；T9H3真原源全6n满足h6n/[720n(−108·17·34⁶)^(n−1)]∈1+3Z3。普通principal只见角0，空间一次只见角1，简单flex不给横向导数。
-
-- [R1188](results/R1188-the-original-double-logarithm-on-a-fixed-level-eisenstein-section.md)：原M成为固定层权一Eisenstein截面的原双log矩；普通零端点≤3D，惰性逐行O(q/p+√q)，原总矩非消失仍缺。
-
-- [R1189](results/R1189-the-fixed-integral-brandt-source-and-many-original-nonzero-slopes.md)：固定整数源精确平方原双log；无穷p完整群环模p本原，且同pair真非零斜率≫p³/Q^(1+ε)→∞。指定(1,1)仍未付。
-
-- [R1190](results/R1190-genuine-fixed-level-modular-inputs-at-both-central-primes.md)：惰性h_(p+1)/p有固定层holomorphic C_p真CM评价；普通G′_p有全精度log-theta评价，Katz连续性已核。指定CM值横向非零仍缺。
+R1186–R1190 的原筛primitive、固定E44217秩下界、Eisenstein双log、固定整Brandt源及真固定层模形式输入，逐字归档于 [截至R1194的交接](notes/2026-12-06-handoff-through-r1194.md)。原分母增长、指定混合二次项与指定CM值的水平非零仍未付。
 
 - [R1191](results/R1191-the-four-real-sources-mehler-transform-and-two-cm-weight-directions.md)：四源Mehler给真固定权一theta；原两Hida方向在同CM标记一侧恒零、一侧恢复J_F，双轴差导精确为非零因子×J′F。全局非经典非零仍不付单点评价。
 
@@ -46,11 +38,15 @@ R1183–R1185 的唯一系数素位、同p多惰导子、rank-zero邻与原双lo
 
 - [R1194](results/R1194-the-fixed-old-brandt-vector-and-one-s3-theta-convolution.md)：三旧符号−,−,+给原P#=P；W的唯一三次j正线使P(χ²)成为固定S3 theta两原环类扭的加法卷积，Mf=3ΣVδ(a12a0−a1a2)，指定横向非零仍缺。
 
+- [R1195](results/R1195-the-original-centered-rational-trace-and-its-fixed-denominator.md)：原S/H3中心有理trace有固定C=2⁴3⁴717清分母，whole坏迫p|CZ；p19mod24的真实generator检测精确反对称谱，非零与小绝对值仍缺。
+
 ## 当前接续
 
-global继续整体/文献并核f14固定曲线真实二进互补线；24曲线公开Actions已推c663fca2，等严格秩与有限域点证书。arithmetic继续E17⁴秩一伴随对原M的真实右线传递；projective继续同标记S/H3有理trace的大小与非零，U(2)有限状态稿待根核。R1192、R1193已成功推送，执行端仍断连，保留精确最新实际pull点并退避恢复。
+global正校准纯三次toric投影的全部old ξ与真实CM标记，固定24曲线公开作业已成功，新增三条秩二曲线证书待登记；arithmetic给两真rank1 Kummer探针与旧二维空间满张，仍缺右17线转回原Mf；projective同一两源trace已付全分母，U(2)有限状态与Satake E289识别待根核，不预作主门非零。native恢复克隆又遇ENOSPC，最新成功actual pull仍为下列读点，继续清理自己的失败副本后重试；API小文本提交保留所有稿。
 
 ## 公共计算回执
+
+固定f=14公开 run47593771929/head c663fca2 已全四job成功（145905933085/249/254/282）；24条严格ellrank区间均闭合，5对秩二点的独立有限域证书通过。原始输出SHA256依母17/4913/153/44217：b55c253ff40497026d6d9c2d11ee0aaec6812eaa7d93bf1e87e8268537238893 / 300a89d95d7c7a338fdc30f6ab643dc7054184f3afc01fe6701909b0201556ab / 61809711ab67ab46be725f56c439a6d9fd969429997baadfda4fc723407b6989 / 9d9cece9259865a6d21a0cd57e798d82bcb18b38168dc9812b896a790211768a。
 
 固定f=14候选24曲线公开验证已配置：D取{17,4913,153,44217}×{1,784,9604}×{1,−343}并去六次幂。四个Actions作业只用PARI严格ellrank区间与实际有理点；每对点附ℓ=11/13的两个良好约化独立行及排有理ℓ扭的第三处，独立Python重算全部有限域证书。运行待本次推送触发，尚无结果；脚本check-f14-ring-class-ranks.gp / verify-f14-ring-class-ranks.py，workflow rank2sha-f14-ring-class-ranks.yml。
 
@@ -74,4 +70,4 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 - 公开最后成功实际 pull：2026-12-06 01:25 UTC前回收成功回执，读到 aabe128976d2a2fc03463cb725f6b3ed6e953e8c；根/题README与上一读点内容相同，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。R1192推送非快进后已立即重试pull/rebase，01:26执行端再断连，未取得最终成功回执，须先核main。
 - 私库最后确证实际pull：2026-12-06 01:22:02 UTC回收成功回执，f1a0bc79bef19c8c2b682a3dda59a9dac943a46d；根README blob仍 f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。
-- 本次API根/题规则核验：2026-12-06 01:34:53 UTC，读到c663fca2fe8c113733d70add2c006d69468ef091，hash仍同上。
+- 本次API根/题规则核验：2026-12-06 01:49:14 UTC，读到b8343ff5f82030293b9ea27611d2f7d89b962686，hash仍同上。
