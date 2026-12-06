@@ -61,6 +61,8 @@ H150的.1、.2、.4、.8 mm与D150的.6 mm共有625个定幅控制。5个自然A
 
 H150五厚（.1–.8 mm）均有73个F5、5°步场。同角同程的归一瓣幅最多差1.1167个百分点，.8/.1 mm峰壳能和峰矩比分别为472.56和472.70；.2–.8 mm子集的相应值为.3330个百分点、59.84和59.85。角步和位移空间误差仍按各厚度、各角的实际相邻级给出。[五厚度逐角数值](../../results/source_receipts/H150_five_completed_thickness_cycles_4f20805d.json)
 
+.1与.8 mm的2.5°自由方位圈均有145个双源驻点，角步对照73个同程控制。三能和四项应变峰各有72个非零参考，全部达2%；瓣幅和矩的相对超差只出现在近零量。细步同角去返中，.1 mm的幅、矩超差限于45°–135°的零幅区，.8 mm所有非零参考均达2%。[逐项计数、绝对差与圈功](../free_phase_loading_step_and_return_comparisons_4f20805d.md)
+
 **位移空间。** .6 mm去程首5°在增36个半步材料方向后，经3038维校正达到双源门。两种积分下，固定控制的九项响应相邻差均<2%，最大0.03089%。去程10°、15°、20°也已各自核对相邻空间九项响应，两种积分下均相差<2%。整圈角步对照沿用原F5空间。[三处实际控制](../../results/runs/47498768423/extension-1-H060-outgoing-10-15-20-measured-F2p5-material-responses/output/material_near_A_summary.json) [新增方向的原场测量](../../results/source_receipts/H060_first5_F2p5_actual_material_work_4f20805d.json) · [独立双源与九量](../../results/source_receipts/H060_first5_measured_F2p5_stationary_response_4f20805d.json)
 
 H150/0.6 mm的5°步已完成73点。末场59,392个材料点相对自然A刚体配准RMS差4.62×10⁻⁹ mm、最大差1.07×10⁻⁸ mm。2.5°步已完成145点。零参考取绝对差，73个同程控制的657项中有562项相对差≤2%、81项相对超2%、14项细级分母为零。超差项的幅、矩、总能及应变最大绝对差分别为1.07×10⁻¹⁴ mm、1.42×10⁻¹⁶ N·m、2.13×10⁻¹⁷ J及1.82×10⁻¹⁰。细步72对同角去返中，71个去程非零参考的三项能量、四项应变峰均通过2%。粗、细闭圈功分别为+2.866×10⁻⁸／−1.370×10⁻⁸ J，九个全圈峰值的角步差均<.000042%。[材料位置](../../results/runs/47466863228/extension-1-H060-actual-canonical-step5-closed-cycle-natural-A-material-distance/output/closed_cycle_geometric_distance_to_A.json) · [5°完整圈](../../results/source_receipts/H060_actual_step5_complete_return_to_zero_4f20805d.json) · [2.5°完整圈](../../results/source_receipts/H060_actual_fine_return_to_zero_and_full_angle_step_comparison_4f20805d.json) · [F15完整圈](../../results/free_shell_H060_complete_5deg_actual_phase_cycle_received_4f20805d.json)
