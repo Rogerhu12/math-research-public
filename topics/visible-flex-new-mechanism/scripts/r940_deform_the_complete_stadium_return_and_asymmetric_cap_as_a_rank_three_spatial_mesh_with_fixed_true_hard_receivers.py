@@ -5,9 +5,8 @@ import json
 import numpy as np
 from scipy import sparse
 from scipy.sparse.csgraph import dijkstra
-from scipy.spatial import cKDTree
+from scipy.spatial import cKDTree,Delaunay
 from scipy.optimize import minimize
-import triangle
 
 R=.94634
 R0=.955
@@ -60,9 +59,24 @@ class MaterialMesh:
         material=np.r_[np.arange(128)*3,ids[selected]];self.mat=material
         self.u=np.vstack((edge,uv[selected]));self.X0=np.vstack((self.H0,pts[selected]))
         self.index=np.r_[np.full(128,-1),selected]
-        tr=triangle.triangulate(dict(vertices=self.u,segments=np.c_[np.arange(128),np.roll(np.arange(128),-1)]),'pzQS0')
-        if len(tr['vertices'])!=len(self.u):raise ValueError('unregistered Steiner points')
-        F=tr['triangles'].copy()
+        # Straighten the star-shaped material polygon to a convex unit disk.
+        # Its boundary chords are then constrained convex-hull edges in SciPy.
+        theta=np.arctan2(edge[:,1],edge[:,0])%(2*np.pi)
+        order=np.argsort(theta);angles=theta[order]
+        if not (np.all(np.diff(np.r_[order,order[0]])%128==1) or np.all(np.diff(np.r_[order,order[0]])%128==127)):
+            raise ValueError('initial material boundary not star-shaped')
+        ang=np.arctan2(self.u[:,1],self.u[:,0])%(2*np.pi)
+        slot=np.searchsorted(angles,ang,side='right')%128
+        L=edge[order[(slot-1)%128]];D=edge[order[slot]]-L
+        ray=np.column_stack((np.cos(ang),np.sin(ang)))
+        radius=(L[:,0]*D[:,1]-L[:,1]*D[:,0])/(ray[:,0]*D[:,1]-ray[:,1]*D[:,0])
+        desk=self.u/radius[:,None];desk[:128]=ray[:128]
+        raw=Delaunay(desk);F=raw.simplices.copy()
+        border={tuple(sorted(v)) for v in raw.convex_hull}
+        if border!={tuple(sorted((k,(k+1)%128))) for k in range(128)}:raise ValueError('lost a true rim edge')
+        u0,u1,u2=self.u[F].transpose(1,0,2)
+        if np.min((u1-u0)[:,0]*(u2-u0)[:,1]-(u1-u0)[:,1]*(u2-u0)[:,0])<=0:
+            raise ValueError('recovered material triangles folded')
         A,B,C=self.X0[F].transpose(1,0,2)
         bad=dot(np.cross(B-A,C-A),A)<0
         F[bad]=F[bad][:,[0,2,1]]
