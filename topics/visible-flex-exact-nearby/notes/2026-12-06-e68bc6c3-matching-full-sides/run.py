@@ -113,6 +113,9 @@ def one_half(half):
                 raise ValueError("archived polar signs")
             result["polar"] = old["polar"]
             result["polarSourceJob"] = old["job"]
+            if "rootEnds" in old:
+                result["archivedRootEnds"] = old["rootEnds"]
+                result["rootSourceJobs"] = old["rootSourceJobs"]
             radii = ()
         for radius in radii:
             try:

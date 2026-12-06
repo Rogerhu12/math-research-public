@@ -41,16 +41,24 @@ def pay(result, *, node, parallel, last_obj, dump, working, shared, environment,
         root_geo, rows, radii, weights, requested_end, root_script, scalar_script,
         overlap_script, annular_script):
     tmp = pathlib.Path(working)
-    proofs = parallel(lambda sg: signed_root_states(root_script, tmp, environment, rows,
-                       root_geo, sg, requested_end, radii), (-1, 1))
-    common = set(proofs[0][0]) & set(proofs[1][0])
-    if not common:
-        raise ValueError("no common verified signed-root ring")
-    end = max(common)
-    if radii[end] <= .061:
-        raise ValueError("root ellipticity stops before the overlap")
-    result["rootEnds"] = [proof[0][end] for proof in proofs]
-    result["rootRejections"] = [proof[1] for proof in proofs]
+    if "archivedRootEnds" in result:
+        saved = result.pop("archivedRootEnds")
+        if len(saved) != 2 or any(row[0] != requested_end or row[1] != radii[requested_end]
+                                  or row[2]["F"] <= 0 for row in saved):
+            raise ValueError("archived signed root prefix")
+        end = requested_end
+        result["rootEnds"] = saved
+    else:
+        proofs = parallel(lambda sg: signed_root_states(root_script, tmp, environment, rows,
+                           root_geo, sg, requested_end, radii), (-1, 1))
+        common = set(proofs[0][0]) & set(proofs[1][0])
+        if not common:
+            raise ValueError("no common verified signed-root ring")
+        end = max(common)
+        if radii[end] <= .061:
+            raise ValueError("root ellipticity stops before the overlap")
+        result["rootEnds"] = [proof[0][end] for proof in proofs]
+        result["rootRejections"] = [proof[1] for proof in proofs]
 
     def scalar_file(sg):
         path = tmp / f"scalar-{sg}.json"
