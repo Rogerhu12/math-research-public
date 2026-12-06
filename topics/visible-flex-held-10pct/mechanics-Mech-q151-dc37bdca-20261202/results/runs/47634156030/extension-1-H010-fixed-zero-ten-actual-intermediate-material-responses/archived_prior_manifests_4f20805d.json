@@ -1,0 +1,8 @@
+{
+  "source_commit": "aa1a376a70576994d4d80af7e7df2a42534054d2",
+  "retained_current_manifest": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199779257,
+  "registry_sha256": "15ca16d6e1fdaf964080571d427a2f6c289a81f3c9002467e47a53d45d5f9c63"
+}
