@@ -1,0 +1,133 @@
+{
+  "sources": {
+    "manifest": {
+      "path": "results/runs/47614250459/extension-1-a90-read-actual-M13-continued-minimum-and-saddle-at-h00218/run.json",
+      "ref": "4b9ec95b3b4ff023d5f395d702023d53e0a48ce9",
+      "bytes": 3343,
+      "sha256": "ac4f437fb1feaf2967aaba164d130b20881513e6648a72abe87a25f90a6f66f5",
+      "git_blob": "3bbaeab7a1f97c8b3592911428b137e42e32f2f2"
+    },
+    "previous": {
+      "path": "results/source_receipts/a90_M11_and_a60_affine_connected_wells_saddles_and_barriers_4f20805d.json",
+      "ref": "e4712c22ca38298aa3470b74c694146747fa1ec1",
+      "bytes": 25041,
+      "sha256": "28bb8c92794c6b92c4d2256dbbf3aa2a96d9084ac63e0765eb8b325fbe632c4e",
+      "git_blob": "42f015e40da611778f8aca7c70291211bad613dd"
+    },
+    "pair": {
+      "path": "results/runs/47614250459/extension-1-a90-read-actual-M13-continued-minimum-and-saddle-at-h00218/output/a90_M13_actual_role_sources_and_paired_energies.json",
+      "ref": "4b9ec95b3b4ff023d5f395d702023d53e0a48ce9",
+      "bytes": 15233,
+      "sha256": "425ca91441c847ce2c32da9e1e7a12015272d22cec1c7648e9d267a0c0afd16f",
+      "git_blob": "f3e268feaac8c42d7eec5be9948612e979e1d30d",
+      "member": "a90_M13_actual_role_sources_and_paired_energies.json"
+    },
+    "minimum/minimum-M13-01": {
+      "path": "results/runs/47614250459/extension-1-a90-read-actual-M13-continued-minimum-and-saddle-at-h00218/output/minimum/minimum-M13-01.json",
+      "ref": "4b9ec95b3b4ff023d5f395d702023d53e0a48ce9",
+      "bytes": 2781,
+      "sha256": "98fdde47ef0d81d9f387131f1e3c9651ee2c23cbb65a4958e22dd7b7a8faf0c3",
+      "git_blob": "70e0dbd6fc8965e811cac2baae961e18f6220b39",
+      "member": "minimum/minimum-M13-01.json"
+    },
+    "minimum/minimum-M13-02": {
+      "path": "results/runs/47614250459/extension-1-a90-read-actual-M13-continued-minimum-and-saddle-at-h00218/output/minimum/minimum-M13-02.json",
+      "ref": "4b9ec95b3b4ff023d5f395d702023d53e0a48ce9",
+      "bytes": 2780,
+      "sha256": "eb4ba1e3387afa8888f95c1e20bf6f43bea3bd953f204f70b90c15fc08744610",
+      "git_blob": "10161b22c7272bec4b1af1edceb5e54a929ec3db",
+      "member": "minimum/minimum-M13-02.json"
+    },
+    "minimum/minimum-M13-03": {
+      "path": "results/runs/47614250459/extension-1-a90-read-actual-M13-continued-minimum-and-saddle-at-h00218/output/minimum/minimum-M13-03.json",
+      "ref": "4b9ec95b3b4ff023d5f395d702023d53e0a48ce9",
+      "bytes": 2780,
+      "sha256": "af3ff3a28515fae2b85ca47870af3e67e4bc8db8812fd580258918bdc55ddda3",
+      "git_blob": "11efba97aff13c174cae9b0034be79ef8d00e6bc",
+      "member": "minimum/minimum-M13-03.json"
+    },
+    "minimum/role_source": {
+      "path": "results/runs/47614250459/extension-1-a90-read-actual-M13-continued-minimum-and-saddle-at-h00218/output/minimum/role_source.json",
+      "ref": "4b9ec95b3b4ff023d5f395d702023d53e0a48ce9",
+      "bytes": 10959,
+      "sha256": "d7337f27346f2428028d48596914389781ab8960830432bbe7fb681e025c56a5",
+      "git_blob": "182169b211950e736d1114b267a993f77328265c",
+      "member": "minimum/role_source.json"
+    },
+    "minimum/same_middle_M13": {
+      "path": "results/runs/47614250459/extension-1-a90-read-actual-M13-continued-minimum-and-saddle-at-h00218/output/minimum/same_middle_M13.json",
+      "ref": "4b9ec95b3b4ff023d5f395d702023d53e0a48ce9",
+      "bytes": 2899,
+      "sha256": "d706b56c261f8631b62523bf6dc6a8093ed159b0c3f7186ebd114957bf10d845",
+      "git_blob": "585612da8c7e32c12bc065e881dfd40998e3718c",
+      "member": "minimum/same_middle_M13.json"
+    },
+    "saddle/role_source": {
+      "path": "results/runs/47614250459/extension-1-a90-read-actual-M13-continued-minimum-and-saddle-at-h00218/output/saddle/role_source.json",
+      "ref": "4b9ec95b3b4ff023d5f395d702023d53e0a48ce9",
+      "bytes": 10959,
+      "sha256": "213c1f4e64f532f250c8df0785a75381f27a813f74a43c4e891e31bcc7097220",
+      "git_blob": "171c1a6c2b95d2b420693879ec63facfadff2e89",
+      "member": "saddle/role_source.json"
+    },
+    "saddle/saddle-M13-01": {
+      "path": "results/runs/47614250459/extension-1-a90-read-actual-M13-continued-minimum-and-saddle-at-h00218/output/saddle/saddle-M13-01.json",
+      "ref": "4b9ec95b3b4ff023d5f395d702023d53e0a48ce9",
+      "bytes": 2772,
+      "sha256": "b55f61395f202e3dd1dcb6e7d4828223071ddae4b596d5a5a64170031c25cdf9",
+      "git_blob": "480bfb7d5983e1870cc9edbbf7444080f03c6d1a",
+      "member": "saddle/saddle-M13-01.json"
+    },
+    "saddle/saddle-M13-02": {
+      "path": "results/runs/47614250459/extension-1-a90-read-actual-M13-continued-minimum-and-saddle-at-h00218/output/saddle/saddle-M13-02.json",
+      "ref": "4b9ec95b3b4ff023d5f395d702023d53e0a48ce9",
+      "bytes": 2770,
+      "sha256": "ade0a516b23da9f9c2eb4d9b167d6813431cfd5b019f2c63058f4e086396b286",
+      "git_blob": "d775732387bc2c54cf6f7c5cfa10f03fd8016053",
+      "member": "saddle/saddle-M13-02.json"
+    },
+    "saddle/saddle-M13-03": {
+      "path": "results/runs/47614250459/extension-1-a90-read-actual-M13-continued-minimum-and-saddle-at-h00218/output/saddle/saddle-M13-03.json",
+      "ref": "4b9ec95b3b4ff023d5f395d702023d53e0a48ce9",
+      "bytes": 2770,
+      "sha256": "8535f3f34d308b2df4cde02078383137a0388b7300c589d86e59fdf1093c9ba2",
+      "git_blob": "96a81865d4941b7e3ec6060fb39f07aaf4fea832",
+      "member": "saddle/saddle-M13-03.json"
+    },
+    "saddle/same_middle_M13": {
+      "path": "results/runs/47614250459/extension-1-a90-read-actual-M13-continued-minimum-and-saddle-at-h00218/output/saddle/same_middle_M13.json",
+      "ref": "4b9ec95b3b4ff023d5f395d702023d53e0a48ce9",
+      "bytes": 2899,
+      "sha256": "d706b56c261f8631b62523bf6dc6a8093ed159b0c3f7186ebd114957bf10d845",
+      "git_blob": "585612da8c7e32c12bc065e881dfd40998e3718c",
+      "member": "saddle/same_middle_M13.json"
+    }
+  },
+  "artifacts": {
+    "reader": {
+      "archive_id": 15973470055,
+      "archive_name": "q151-extension-47614250459-1-a90-read-actual-M13-continued-minimum-and-saddle-at-h00218",
+      "archive_bytes": 21118,
+      "archive_sha256": "c06d1db8e10c62bd51a240fa3400dc3b335e88979e05b84eeef7cf143a467118",
+      "run_id": 47614250459,
+      "source_commit": "460ebe63966488ed027fbacdf6db767be6af47b7",
+      "job_id": 145971426567
+    },
+    "minimum": {
+      "archive_id": 15965854993,
+      "archive_name": "q151-extension-47594197931-1-a90-M13-minimum-from-actual-negative-interior-and-saved-source",
+      "archive_bytes": 2611548419,
+      "archive_sha256": "2c8863f1fefa26a1169db5175a43343ce2a369c57d170cc125b1abeefa106dd9",
+      "run_id": 47594197931,
+      "source_commit": "f92aa5cd85ea4058dee74a857f81dab0d9406493"
+    },
+    "saddle": {
+      "archive_id": 15971805248,
+      "archive_name": "q151-extension-47594197931-1-a90-M13-saddle-from-actual-negative-interior-and-saved-source",
+      "archive_bytes": 3499962374,
+      "archive_sha256": "1d781347d7441ead10df2ac4ac43af3b13fb593b09dd94b23d0e87db743f79df",
+      "run_id": 47594197931,
+      "source_commit": "f92aa5cd85ea4058dee74a857f81dab0d9406493"
+    }
+  }
+}
