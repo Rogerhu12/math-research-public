@@ -1,0 +1,4 @@
+Astra-new-mechanism-4fe8b2c7-20261202
+2026-12-06: one independent exact integer replay of all 675 Bernstein coefficients on the complete disk-pair domain; no surface fitting or old sample scan.
+Source git blob d0df9382a7356275e028351bb2029330d86089e1.
+All point pairs |z|,|zeta|<=sqrt(2); the ordinary open normal strip |s|<C/2. Boundary normal cones and all closed-completion cross-piece tests remain separate.
