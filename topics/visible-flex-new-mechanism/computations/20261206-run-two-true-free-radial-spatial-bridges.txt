@@ -1,5 +1,2 @@
-Unique new computation: both full spatial bridges on the actual b=3.9, depth=.30, R0=3.34, q=.01..16 positive three-piece input.
-Source c1e01019e3ba8776514991a5cb9050c02df755a4
-Configuration e9a0e8634c587d667bbaee4efc4505426e1f0b3a
-All three radial metric coefficients are free; the actual relative matrix and its full derivative are used.
-No original pose, old meridian, hard-cap scan, solver or physical model is repeated.
+Retire queued run 47608037655 through its existing concurrency group.
+The actual fixed-pose closed interior/exterior ball test 47609049356 excludes both orientations. The earlier free-metric bridge run had not begun computing. Keep its complete source and definition for a genuinely changed physical pose; perform no repeated solve on this eliminated input.
