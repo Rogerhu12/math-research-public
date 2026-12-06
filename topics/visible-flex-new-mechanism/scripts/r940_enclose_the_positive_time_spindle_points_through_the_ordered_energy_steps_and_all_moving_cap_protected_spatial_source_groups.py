@@ -72,6 +72,9 @@ def stage_groups(stage,t,pose):
         a=activation(t,left,center,right)
         if a==0:continue
         rad=ex(op['S'])*ex(op['cut'])
+        extent=pose.S*ex(.732)
+        if ex(op['S'])!=pose.S or not ex(op['cut'])<=ex(.732):raise ArithmeticError('The hard-disk extent changed')
+        roundoff=ex(1.e-13)
         cover=rad/(2*29)+ex(op['S'])*abs(ex(op['cut']).sin())*pre.hull(ex(np.pi),prior.arb.pi())/192
         pad=ex(op['pad']);old_pole=list(pole);batch=[]
         for f,v in zip(fields,coeff,strict=True):
@@ -80,15 +83,15 @@ def stage_groups(stage,t,pose):
             if mode<=2:
                 # Distance to the entire true cap is bounded by both its height
                 # separation and its intrinsic-radius ball around the pole.
-                low=max(ex(0),(base_z-C[2]).lower(),(prior.norm(sub(old_pole,C))-rad).lower())
+                low=max(ex(0),(base_z-C[2]).lower(),(prior.norm(sub(old_pole,C))-extent).lower())
                 high=prior.norm(sub(old_pole,C))
-                if low>=r+cover+2*pad:gate=ex(1)
-                elif high<=r+cover+pad:gate=ex(0)
+                if low>=r+cover+2*pad+roundoff:gate=ex(1)
+                elif high<=r+cover+pad-roundoff:gate=ex(0)
                 else:gate=pre.hull(ex(0),ex(1))
             else:
                 lo,hi=map(ex,f.interval)
-                if base_z>=hi+cover+2*pad:gate=ex(1)
-                elif old_pole[2]<=hi+cover+pad:gate=ex(0)
+                if base_z>=hi+cover+2*pad+roundoff:gate=ex(1)
+                elif old_pole[2]<=hi+cover+pad-roundoff:gate=ex(0)
                 else:gate=pre.hull(ex(0),ex(1))
             if gate==0:continue
             strength=ex(v)*a*gate
