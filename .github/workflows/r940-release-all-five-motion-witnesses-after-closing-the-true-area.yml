@@ -1,0 +1,45 @@
+name: Free five motion witnesses on the whole area-matched rolling sphere
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-release-all-five-motion-witnesses-after-closing-the-true-area.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: fresh-directional-changed-shell-and-the-complete-clamped-mode-pencil
+          run-id: 47605497468
+          github-token: ${{ github.token }}
+          path: previous
+      - name: Restore the original moving equations and the newly changed static exterior
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/a42e2f742dc442dffd0e73d401757b138906da66/topics/visible-flex-new-mechanism/scripts/r940_certify_the_whole_hard_diameter_marked_chord_and_every_signed_cross_pair_of_two_long_tilted_polar_handles.py" -o r940_certify_the_whole_hard_diameter_marked_chord_and_every_signed_cross_pair_of_two_long_tilted_polar_handles.py
+          test "$(git hash-object r940_certify_the_whole_hard_diameter_marked_chord_and_every_signed_cross_pair_of_two_long_tilted_polar_handles.py)" = "fc73536e7ac767c05d87626118d7627f23050e01"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/825b44b3c125275d3b335743273ac5d5032b252b/topics/visible-flex-new-mechanism/scripts/r940_replace_the_five_fixed_motion_witnesses_with_one_rigid_invariant_quadratic_and_one_diameter_halfspace_on_the_actual_closed_spheres.py" -o release.py
+          test "$(git hash-object release.py)" = "0c6cd4b7375b47ed08dc356c20de6b41d77e05d3"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/5da2dbe40f33cf0ce9dbeeb2896f604243d67dc5/topics/visible-flex-new-mechanism/computations/three-outward-weighted-triangle-and-diameter-constraints-on-free-closed-surface-witnesses-20261206.json" -o inputs.json
+          test "$(git hash-object inputs.json)" = "e41ba57750d3c4cbdc02786568152208503b8886"
+          python -m py_compile *.py
+          python -m pip install --disable-pip-version-check numpy scipy python-flint
+      - name: Carry the actual hard markers and evaluate distinct two-ended operators
+        run: python -u release.py inputs.json previous results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: outward-free-position-budgets-for-both-actual-motion-witnesses
+          path: results
+          if-no-files-found: warn
+          retention-days: 45
