@@ -40,13 +40,14 @@ def label_jets(x,u,fields,c):
     return Q,J,H
 
 
-def pull(d,M,t,fields,co):
+def pull(d,M,t,fields,co,sink=None):
     x,u=d['x'],d['u'];Q,J,H=label_jets(x,u,fields,co)
     use=np.any(Q!=np.column_stack((x,u)),axis=1)
     ids=np.flatnonzero(use);W=d['W'].copy();N=d['N'].copy()
     if len(ids):
         F=pair.pa.evaluated(M,t,Q[ids,0],Q[ids,1]%(twopi),-1.)
         W[:,ids]=F['W'];N[ids]=F['N']
+        if sink is not None:np.savez_compressed(sink,ids=ids,source=Q[ids],W=F['W'],N=F['N'])
     T=fit.tangent(W);A=np.stack([W[3:5],W[4:6]],axis=1).transpose(2,1,0,3)
     tangent=J@T
     acc=np.einsum('nia,njb,nabd->nijd',J,J,A)+np.einsum('nija,nad->nijd',H,T)
@@ -206,12 +207,34 @@ def world_cloud(D,local,S,H):
     return np.vstack([p,p*mirror]),np.vstack([n,n*mirror])
 
 
-def serialized(out,side,parts):
+def serialized(out,side,parts,tag='accepted'):
     (space,c),(mat,a)=parts
-    if space:np.savez_compressed(out/f'accepted-positive-time-spatial-{side}.npz',**fit.field_data(space,c))
+    if space:np.savez_compressed(out/f'{tag}-positive-time-spatial-{side}.npz',**fit.field_data(space,c))
     if mat:
-        np.savez_compressed(out/f'accepted-positive-time-material-{side}.npz',center=[q.center for q in mat],
+        np.savez_compressed(out/f'{tag}-positive-time-material-{side}.npz',center=[q.center for q in mat],
                     axis=[q.e for q in mat],direction=[q.v for q in mat],radius=[q.r for q in mat],co=a)
+
+
+def audit(table,fs,co,M,times,out):
+    d,e,_=table[-1];eps,lam,v=pair.compare(d['G'],e['G'])
+    inds=np.argsort(eps)[-11:]; ds=[subset(q,inds) for q in (d,e)]
+    predictions=[]
+    for q,side,weights in zip(ds,fs,co,strict=True):
+        dg=gradG(q,side)@weights
+        predictions.append(np.einsum('nki,nij,nkj->nk',v[inds],dg,v[inds]))
+    pred=predictions[1]/lam[inds]-predictions[0];step=3.e-6;results=[]
+    for sign in (-1,1):
+        worlds=[]
+        for i in (0,1):
+            (sp,a),(ls,b)=split_fields(fs[i],co[i])
+            w,_=pull(ds[i],M,times[i],ls,sign*step*b,out/f'derivative-audit-{i}-{sign}.npz')
+            if len(a):w=fit.moved(w,sp,sign*step*a)
+            worlds.append(w)
+        results.append(np.log(pair.compare(worlds[0]['G'],worlds[1]['G'])[1]))
+    actual=(results[1]-results[0])/(2*step)
+    err=float(np.abs(actual-pred).max())
+    np.savez_compressed(out/'two-positive-time-spectral-derivative-check.npz',ids=inds,model=pred,actual=actual)
+    return err
 
 
 def main(cfg,src,out):
@@ -260,10 +283,14 @@ def main(cfg,src,out):
     for i in (0,1):
         np.savez_compressed(out/f'proposed-two-positive-time-directions-{i}.npz',
             labels=[label for label,f in fs[i]],coeff=co[i])
+    for side in (0,1):serialized(out,side+7,split_fields(fs[side],co[side]),'proposed')
+    error=audit(table,fs,co,M,bare.ts[7:9],out)
+    emit('pair_log_spectrum_directional_derivative',max_absolute_error=error)
+    if error>2.e-5:raise ArithmeticError('Two moving surface derivatives disagree')
     combinations=[(1.,1.),(.60,.60),(.32,.32),(.15,.15),(.06,.06)]
     if any(any(not flag and a!=0 for (flag,f),a in zip(ff,yy,strict=True)) for ff,yy in zip(fs,co,strict=True)):
         combinations += [(0.,.8),(0.,.36),(.20,0.)]
-    for sigma,alpha in combinations:
+    for trial,(sigma,alpha) in enumerate(combinations):
         parts=[]
         for side in (0,1):
             both=split_fields(fs[side],co[side])
@@ -275,7 +302,7 @@ def main(cfg,src,out):
             key=(id(d),side)
             if key in evaluated:return evaluated[key]
             (s,c),(labels,a)=parts[side]
-            if len(a) and np.any(a):q,count=pull(d,M,bare.ts[side+7],labels,a)
+            if len(a) and np.any(a):q,count=pull(d,M,bare.ts[side+7],labels,a,out/f'visited-physical-source-{trial}-{side}-{len(evaluated)}.npz')
             else:q,count=d,0
             fresh+=count
             result=fit.moved(q,s,c) if len(c) and np.any(c) else q
