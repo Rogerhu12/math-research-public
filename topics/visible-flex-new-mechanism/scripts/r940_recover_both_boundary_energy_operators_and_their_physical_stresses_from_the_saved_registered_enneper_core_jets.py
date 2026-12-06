@@ -2,6 +2,7 @@
 import numpy as np
 from scipy.interpolate import BSpline
 from scipy.linalg import cho_factor,cho_solve,eigh
+from scipy.optimize import linprog
 
 def azimuth(u,m,nu=0):
     j=np.arange(1,m+1)
@@ -26,14 +27,42 @@ def radial_weights(model,x,order):
     if abs(w.sum()-model.X[-1])>2e-13:raise ArithmeticError('missing material quadrature mass')
     return w
 
+def split_rule(x,breaks,original):
+    # True stored surface samples only. Positive weights integrate each piece's
+    # polynomial Green pairing exactly, including radial basis products of degree five.
+    result=np.zeros_like(x)
+    for lo,hi in zip(breaks[:-1],breaks[1:]):
+        ids=np.flatnonzero((x>=lo-4e-15)&(x<=hi+4e-15))
+        z=np.clip((x[ids]-lo)/(hi-lo),0,1)
+        if z[0]>3e-13 or z[-1]<1-3e-13:raise ArithmeticError('missing exact radial interval ends')
+        raw=original[ids]/(hi-lo)
+        trapezoid=np.empty_like(z);dz=np.diff(z)
+        trapezoid[0]=dz[0]/2;trapezoid[-1]=dz[-1]/2;trapezoid[1:-1]=(dz[:-1]+dz[1:])/2
+        prior=.65*raw+.35*trapezoid;prior=np.maximum(prior,2.e-15);prior/=prior.sum()
+        E=np.polynomial.legendre.legvander(2*z-1,5).T;want=np.zeros(6);want[0]=1
+        # Optimize relative correction to a positive quadrature already concentrated on the true cells.
+        n=len(ids);eye=np.eye(n);cons=np.r_[eye,-eye];a=np.column_stack([cons,-np.r_[prior,prior]])
+        sol=linprog(np.r_[np.zeros(n),1.],A_ub=a,b_ub=np.r_[prior,-prior],
+                    A_eq=np.column_stack([E,np.zeros(6)]),b_eq=want,bounds=[(0.,None)]*(n+1),method='highs',
+                    options={'primal_feasibility_tolerance':1.e-10,'dual_feasibility_tolerance':1.e-10})
+        if not sol.success:return None
+        weights=sol.x[:-1]
+        if np.max(abs(E@weights-want))>2e-9:return None
+        result[ids]+=(hi-lo)*weights
+    return result
+
 class Space:
     def __init__(self,m,x,u,order,angular=6,trace=3):
         self.x=x;self.u=u;self.shape=(len(x),len(u));self.angular=angular
-        self.weight=np.repeat(radial_weights(m,x,order),len(u))*2*np.pi/len(u)
+        base=radial_weights(m,x,order)
+        for br in [np.unique(np.r_[m.X,m.X[:-1]+.28*m.W[1:]]),m.X]:
+            positive=split_rule(x,br,base)
+            if positive is not None:break
+        if positive is None:raise ArithmeticError('no positive Green-exact material quadrature')
+        self.weight=np.repeat(positive,len(u))*2*np.pi/len(u)
         self.active=self.weight>0;self.w=self.weight[self.active]
         xx,uu=np.meshgrid(x,u,indexing='ij')
-        br=np.unique(np.r_[m.X,m.X[:-1]+.25*m.W[1:],m.X[:-1]+.5*m.W[1:],m.X[:-1]+.75*m.W[1:]])
-        knot=np.r_[[0.]*3,br,[br[-1]]*3];nr=len(knot)-4
+        knot=np.r_[[0.]*3,br,[br[-1]]*3];self.knots=knot;nr=len(knot)-4
         rb=BSpline(knot,np.eye(nr),3)
         xx=xx.ravel()[self.active];uu=uu.ravel()[self.active]
         def cross(l,r):return (l[:,:,None]*r[:,None,:]).reshape(len(l),-1)
