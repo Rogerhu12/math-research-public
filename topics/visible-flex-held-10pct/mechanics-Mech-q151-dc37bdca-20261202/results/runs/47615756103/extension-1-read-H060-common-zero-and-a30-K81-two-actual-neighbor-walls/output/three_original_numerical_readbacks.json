@@ -1,0 +1,26 @@
+{
+  "H060_zero": {
+    "member": "H060_zero/H060_common_zero_original_measured_state_and_source_progress.json",
+    "bytes": 22161,
+    "sha256": "62c83229235f9ca53308a5582e796eeb791b811f25ef50c328e80fc3475f3eb9",
+    "archive_id": 15970508466,
+    "archive_sha256": "cfb144b704c99fc2dddc4b8d7070abe99d72798acceb164363c7f9ae9aa24ef5",
+    "status": null
+  },
+  "a30_thicker": {
+    "member": "a30_thicker/actual_a30_K81_neighbor_wall_and_flank_fields.json",
+    "bytes": 11432,
+    "sha256": "3afc9e0d4016a2449b4bba236387bf836c3ee15695f18d01e4636d33cf51ff81",
+    "archive_id": 15967174854,
+    "archive_sha256": "00eaf6270e998b01e73488fceba2e56a4edcbab8abfb88284a88c7ca5887bcae",
+    "status": "positive_measured_local_minimum"
+  },
+  "a30_thinner": {
+    "member": "a30_thinner/actual_a30_K81_neighbor_wall_and_flank_fields.json",
+    "bytes": 25379,
+    "sha256": "d89edfcaf1049ab68df1ebd3ee4d342cf0c7dc0dc96ecb97306e8d1e5b802d13",
+    "archive_id": 15971844877,
+    "archive_sha256": "b27ca905bc03cf813d765ac9caf19bf4fd3ebb8911d3a2d784641e9fbd6a04b3",
+    "status": "negative_measured_local_minimum"
+  }
+}
