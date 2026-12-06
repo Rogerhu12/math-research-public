@@ -1,0 +1,45 @@
+{
+  "original_reader": "842267fa521659da0d7cdd489a16a29356f0814c07154949a4391b4034cd5c89",
+  "H010_60_i03": {
+    "archive": {
+      "run_id": 47662536221,
+      "job_id": 146123137284,
+      "source_commit": "d9b46938ca9fbddefa3bf2ae44dcc8a466da453e",
+      "archive_id": 15994306796,
+      "archive_name": "q151-extension-47662536221-1-H010-60-third-fixed-control-last-88-G5-blocks-at-the-measured-81st-field",
+      "archive_bytes": 215630613,
+      "archive_sha256": "ab79de85a080fb58bc52bb1820c56d329fb31aee12514fdf812bf3fd8f4adf9e"
+    },
+    "worker": [
+      "scripts/amplitude_H010_fixed60_third_control_from_its_468_measured_G5_blocks_4f20805d.py",
+      "f9d08b5ae531ccd436b8661611eed655e8f917f80b0bad3ee6fa207549b32be0"
+    ],
+    "physical_plan": [
+      "parameters/amplitude_H010_fixed60_third_control_from_its_468_measured_G5_blocks_4f20805d.json",
+      "e48663a57b2962554da039a4155b13264fd3e0e377ee3a9780e9434f80d30a01"
+    ]
+  },
+  "H020_90_i00": {
+    "worker": [
+      "scripts/amplitude_H020_fixed90_full_endpoint_from_its_measured_80th_field_4f20805d.py",
+      "8827773f711a872a417bb84466df1d6a7df70476602cd6c9c9555b958a4cf479"
+    ],
+    "physical_plan": [
+      "parameters/amplitude_H020_fixed90_full_endpoint_from_its_measured_80th_field_4f20805d.json",
+      "ade64cab2b657cbeb85276d45944dfc3239e26085786b7241b46aaf111c6cfb2"
+    ],
+    "job": [
+      "parameters/amplitude_H020_fixed90_full_endpoint_from_its_measured_80th_field_4f20805d_job.json",
+      "d62befcb2a23e02380fb7c065901799bce883368fbcc0ff7d65f24091069608f"
+    ],
+    "archive": {
+      "run_id": 47664098992,
+      "job_id": 146128593673,
+      "source_commit": "3cdea549dddc8c406576bbc490f79d13f5bcf98c",
+      "archive_id": 15998124242,
+      "archive_name": "q151-extension-47664098992-1-H020-90-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs",
+      "archive_bytes": 215140891,
+      "archive_sha256": "5d047f6c0be1de7fba71f09613759d80726213fc87d7156b949f0310c99bfb0f"
+    }
+  }
+}
