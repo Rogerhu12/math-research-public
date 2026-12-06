@@ -204,3 +204,41 @@ $$
                \frac{2.105w^*}{W_* b_*}\right].
 $$
 The full positive-side coefficient bounds give $(u^*,b_*,W_*,w_*,w^*)=(.086,.5507,.6444,.997,1.003)$ in the south and $(.390,.4724,1.1246,1,1.722)$ in the north. The curvature integral is the signed endpoint difference of the *true* $u$ since $u_\tau=-k$ and $t$ increases poleward. The verifier evaluates these endpoints with the Q160 metric and both genuine turning brackets. This pays the multiplier in (5), while $R_*$ depends on the chosen complete material trial. [Directed source](../notes/2026-12-06-e68bc6c3-R495-strong-polar-residual-cost.mjs) · [Eight integer prices](../notes/2026-12-06-e68bc6c3-R495-strong-polar-residual-receipt.json)
+
+### Paying an oscillatory source with the material angular flux
+
+On the same two caps and with the normalization in (5), write $C_\delta=M_\delta(2\delta/\sqrt{T_0}+\sqrt{2/3}\,\delta^{3/2})$. Let $\mathcal R_0$ be the material source restricted to $0<t<\delta$. On $\delta<t<L$ choose any periodic function $\Pi$ and put $\mathcal R_1=\mathcal R-\partial_\theta\Pi$. With $a_{\rm mat}=a,\ e=1/(w^2 b\sqrt W)$ in the material coordinates of (4), the complete outgoing error is at most
+$$
+ C_\delta\sup_{t<\delta}\|\mathcal R_0/\sqrt a\|_2
+ +C_L\sup_{\delta<t<L}\|\mathcal R_1/\sqrt a\|_2
+ +\left(2\int_\delta^L\|\Pi/\sqrt e\|_2^2\,\frac{dt}{k(t)}\right)^{1/2}. \tag{6}
+$$
+The value of $\Pi$ at either end of its interval is unrestricted. The statement uses one trial $z$ with the same true outer conditions $z(L)=z_t(L)=0$ as in (5).
+
+Indeed the transformed flux $\sigma=f^2 A\nabla(z/f)$ has excess divergence $f\mathcal R$ over its reaction term. For the angular component use the material flux correction $(0,f\Pi)\mathbf 1_{\{\delta<t<L\}}$. Its divergence is $f\partial_\theta\Pi$ there, with zero radial boundary or interface flux. Its squared dual energy is exactly $\int_\delta^L\|\Pi/\sqrt e\|_2^2\,dt/k$ by the inverse of the two-by-two matrix in (4). For each of the other two source components choose the radial primitive in the exact transported angle as in (5). For $\mathcal R_0$ that primitive is zero for $t\ge\delta$ and integrates only up to $\delta$; no condition on $z(\delta)$ is used. For $\mathcal R_1$ the primitive is taken over $[0,L]$ with the source zero on $[0,\delta]$. Subtract the sum of these three corrections from $\sigma$. This produces a balanced test flux including the far endpoint, and the normal correction at the turning circle comes only from the two radial primitives. The triangle inequality and (3) give (6).
+
+For any $C^1$ increasing degree-one map $\theta=X(t,\phi)$ and a factored angular residual $\mathcal R(t,X)=e^{i\omega\phi}r(t,\phi)$, write $J=X_\phi$, $B=Jr$. One can make an entirely finite choice for the angular flux, using as many angular derivatives as exist:
+$$
+ \Pi(t,X(t,\phi))=e^{i\omega\phi}
+       \sum_{m=0}^{p-1}\frac{(-1)^m\partial_\phi^mB(t,\phi)}{(i\omega)^{m+1}},\qquad
+ \mathcal R_1(t,X(t,\phi))
+ =\frac{(-1)^p e^{i\omega\phi}\partial_\phi^pB(t,\phi)}{J(i\omega)^p}.
+$$
+This follows by one differentiation in $\phi$, since $\partial_\theta=J^{-1}\partial_\phi$. The expression keeps the entire source mean and its angular tail inside the bound for $\mathcal R_1$. The map need not equal a characteristic flow. Alternatively the exact periodic primitive of $\mathcal R-\langle\mathcal R\rangle_\theta$ leaves exactly its material mean for the second term of (6).
+
+For $\delta=.001,\ L=.04,\ T_0=256$, the final physical metric satisfies
+$$
+ \begin{array}{c|ccc}
+ & C_\delta &\int_\delta^Ldt/k & (2\int_\delta^Ldt/k)^{1/2}\\
+ \mathrm{south}&<.000151122&<2.309044&<2.14898\\
+ \mathrm{north}&<.000151820&<1.439841&<1.69697.
+ \end{array}
+$$
+The last column multiplies $\sup\|\Pi/\sqrt e\|_2$. With the southern cutoff moved to $.0125$ it drops below $.99259$, while $C_\delta<.002780$. The interval computation uses both true turning brackets, all collar cells in their material clock, and the same signed physical metric. It includes the small-curvature region from the repaired southern transition. The program enclosed $k$ on 37,614 southern and 1,526 northern cells and rounded each contribution to the upper sum separately. These prices are independent of the choice of the angular trial. [Directed calculation](../notes/2026-12-06-e68bc6c3-R495-angular-polar-residual-cost.mjs) · [Full set of prices](../notes/2026-12-06-e68bc6c3-R495-angular-polar-residual-receipt.json)
+
+A narrow small-curvature interval can also be assigned separately to the radial flux. For source supported on $[a_1,b_1]\subset[0,L]$, with $d=b_1-a_1$, its contribution to the full outgoing discrepancy is bounded by
+$$
+ M_{b_1}d\left(2/\sqrt{T_0}+\sqrt{2(a_1+d/3)}\right)
+ \sup_{a_1<t<b_1}\|\mathcal R/\sqrt{a_{\rm mat}}\|_2 .
+$$
+The length of its radial primitive is $d$ for $t<a_1$, $b_1-t$ on the interval, and zero after $b_1$. Its squared integral is $d^2(a_1+d/3)$. Complementary angular fluxes may start or stop at either interior face because they have zero radial component.
