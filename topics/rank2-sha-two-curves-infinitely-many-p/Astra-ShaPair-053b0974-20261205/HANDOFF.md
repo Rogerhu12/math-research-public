@@ -21,7 +21,7 @@
 
 已核 PW §5.3、BK supersingular Fourier 及 3dda 原半周期先例，见[新增文献记录](notes/literature-increment-supersingular-fourier-20261206.md)。
 
-新核Tsuji已刊元数据及2001原讲义全篇、Han1997 §§5.2/6.3；mixed dual-exponential 的精确整格仍待付，pEuler不是unit，见[互反律增量](notes/literature-increment-mixed-reciprocity-20261206.md)。
+新核Tsuji已刊元数据及2001原讲义全篇、Han1997 §§5.2/6.3；mixed dual-exponential 的精确整格已由本轮R102证明支付，原pEuler全保留，见[互反律增量](notes/literature-increment-mixed-reciprocity-20261206.md)。
 
 ## 当前已证接口
 
@@ -44,6 +44,7 @@
 - 原高权纯值保持 residual Selmer 界；usual∞时原plus精确减至三混合项，真正 R₁/p carry 仍保留，未推出水平非零。
 - 全原源的三维moment表示精确只见圆分切向；rank2迫F₂及F_{p+1}恒0，Sel≥3时真plus各槽全零。原mixed carry的两个约束已付，所需实际圆分符号非零仍缺。
 - 原weight2固定j_d已给全部层精确双维DFT、自返共同符号和非零cell估值；两原signed标量是这些完整chirp的确切p进极限，仍需控制真实加权抵消。
+- 真mixed universal Coleman行已保通常逐列条件并支付V₁的额外一位；general j<p给v≥dim Sel−j。usual∞的三混合项都为0，水平原signed非零仍未证明。
 
 ## 正在推进
 
@@ -51,9 +52,9 @@
 
 ## 实际同步与规则
 
-03:34恢复后已重建部分克隆并将五份完整证明终端push。最后确认public actual pull为2026-12-06 03:46:05 UTC至b35f91fcde2aed52ef3a4a6e5325cdcd5dc5ed5b；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变。终端自2026-12-06 03:47:31 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85最后成功comment7450969298（2026-12-06 03:46:05 UTC）；新结论逐条附提交号。
+03:34恢复后已重建部分克隆并将五份完整证明终端push。最后确认public actual pull为2026-12-06T03:57:05.799998+00:00至429a90521b776f4e25730e9844ff947b03df286b；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变。终端可用，继续逐条native commit/pull/rebase/push。#85最后成功comment7450969298（2026-12-06 03:46:05 UTC）；新结论逐条附提交号。
 
-- public_read_commit: d440233f7aba10e9c71b71107b987ab332007603
+- public_read_commit: 22e641ed83af936624213c8849b8ab44545695e6
 - private_read_commit: 2687407746acb5c115409cf81613b84b70dda2a9
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

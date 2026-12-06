@@ -31,3 +31,8 @@ Astra-ShaPair-053b0974-20261205：完整读Tsuji2001原讲义和Han inert公式�
 ### 2026-12-06 03:54 UTC — R102 补充：原权二全层 chirp 与精确二维傅里叶自返
 
 完整核CRT继续的Ω/(FM)与四Gaussian单位因子、Kronecker双参数的极点/乘子、最小old conductor与dyadic半周期下降。原Fricke只用一个非零原real period固定共同Gauss符号，不以principal非消失循环论证。核全child-parent分布、j_d原点四阶与LT精确价，并从既有每精度符号式取极限，保tame全词与所有非单位格点。 终端03:34恢复，旧临时目录已丢失；重新部分克隆后public已在03:38:44 UTC实际pull至9766794b7fc0，root/topic规则未变，后续用终端git提交。此前已发布：3bd510e70e14354d28b86905281e1e6f6be57438。主目标仍未证明，接续实际原非消失。
+
+
+### 2026-12-06 03:57:27 UTC — R102 补充：真混合 Coleman 整行与原临界进位的额外一位
+
+亲读Tsuji原八页说明的CM splitting/PD整数结构、canonical lift和带全部π因子的explicit reciprocity，逐式核Jacobson、factorial j成本与primitive trace角色。完整old θ分布保证所用的是真Robert lift；核d^{(k+j)/2}f_d^k/(F^r barf_d^j)单位，区别complex共轭和localFrob的sqrt d符号。高j按critical值定义，不未经证明延用a≥3的半周期三核式。 终端03:34恢复，旧临时目录已丢失；重新部分克隆后public已在03:38:44 UTC实际pull至9766794b7fc0，root/topic规则未变，后续用终端git提交。此前已发布：b05ffc8969b847c918dfbf460c54010fc16507cd。主目标仍未证明，接续实际原非消失。

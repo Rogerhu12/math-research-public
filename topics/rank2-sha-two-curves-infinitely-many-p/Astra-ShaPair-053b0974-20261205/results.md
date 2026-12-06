@@ -601,3 +601,10 @@ n=2 的真父层 Θ₀=0 使 Σu²Θ₂ 在 char0 精确零，先整除 p 后得
 已证明的中间结果；完整证明：[R102-supplement-the-original-weight-two-chirps-and-exact-tower-fourier-relation.md](results/R102-supplement-the-original-weight-two-chirps-and-exact-tower-fourier-relation.md)。
 
 从原weight2 Eichler积分和完整Gaussian CRT/Eisenstein继续，得到每个奇M的真实符号与固定old j_d在E1[M]上norm-chirp迹的char0等式。Kronecker双参数、最小old conductor、T₀ descent和原Fricke关系完全确定归一DFT：F_M j_d(S)=(-1/M)j_d([F(1+i)]⁻¹S)，两曲线同号。每个非零additive cylinder的原inverse-DFT cell均非零且价精确为−h+4/(p^{2l−2}(p²−1))；完整分布仍不有界。原两signed二阶系数因此有同一fixed weight2 integrand的任层精确和及p^{ceil(n/2)}误差，不经高权PW，也不改usual条件。单频非零仍不能排除真J_n²加权极限的抵消。
+
+
+### R102 补充：真混合 Coleman 整行与原临界进位的额外一位
+
+已证明的中间结果；完整证明：[R102-supplement-the-integral-mixed-coleman-row-and-critical-carry.md](results/R102-supplement-the-integral-mixed-coleman-row-and-critical-carry.md)。
+
+Tsuji 的真范数相容 universal Coleman lift 上取零截面的 D_p^j∂^{(j+1)p−j}/((j+1)p−1)!。j<p 时只损j个p；Jacobson恒等与supersingular Hasse零点给 p^j倍整行的首位为同一个实际weight-p finite Kummer行的标量倍，逐列作用而不Frobenius整个标量扩张。原primitive p层trace的(ϖ^r−σ⁻¹)整自同构严格确认角色γ^{(j+1)p}/barγ^j；完整Robert旧mark/fullEuler归一给 V_{d,j}≥dim Sel_p−j。于是通常∞时V_{1,2p−1}真被p²整除，原R₁/p carry及另两个混合首位都消。该定理是完整残余下界，未给无穷p的反向非零。

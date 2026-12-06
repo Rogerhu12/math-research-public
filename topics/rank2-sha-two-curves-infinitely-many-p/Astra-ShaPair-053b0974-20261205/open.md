@@ -74,3 +74,8 @@
 ### R102 补充：原权二全层 chirp 与精确二维傅里叶自返之后
 
 原weight2固定j_d已给全部层精确双维DFT、自返共同符号和非零cell估值；两原signed标量是这些完整chirp的确切p进极限，仍需控制真实加权抵消。 完整结果见[R102 补充：原权二全层 chirp 与精确二维傅里叶自返](results/R102-supplement-the-original-weight-two-chirps-and-exact-tower-fourier-relation.md)。
+
+
+### R102 补充：真混合 Coleman 整行与原临界进位的额外一位之后
+
+真mixed universal Coleman行已保通常逐列条件并支付V₁的额外一位；general j<p给v≥dim Sel−j。usual∞的三混合项都为0，水平原signed非零仍未证明。 完整结果见[R102 补充：真混合 Coleman 整行与原临界进位的额外一位](results/R102-supplement-the-integral-mixed-coleman-row-and-critical-carry.md)。

@@ -31,3 +31,8 @@ The next local task is to construct the normalized mixed functional on the origi
 ## Current research scope
 
 The five complete results most recently pushed are 94d61a507d8e111fc94fe504f5b7fa11b7c57207, c893a10db4677336e25e38ce69806b1cd69ffb5e, e7fb424e1726e0e5a2ef0bd077421f9261aa8cf4, b35f91fcde2aed52ef3a4a6e5325cdcd5dc5ed5b and d06bb4daf265d42ae35b7f9712d2be303337b95f. The last gives the exact three-dimensional cyclotomic action and the additional global constraints on the original two inputs. The complete weight-two finite-layer Fourier formula is being developed separately, with prior-result checks. Neither direction has yet proved the required infinitude.
+
+
+### Integral comparison now proved
+
+The complete local lattice step identified above is proved in [the mixed Coleman row](../results/R102-supplement-the-integral-mixed-coleman-row-and-critical-carry.md). Its zero-section construction proves integrality, and the true primitive-layer trace is used only to establish the exact character. The bound retains the full original Euler factor. The horizontal nonvanishing conclusion is still open.
