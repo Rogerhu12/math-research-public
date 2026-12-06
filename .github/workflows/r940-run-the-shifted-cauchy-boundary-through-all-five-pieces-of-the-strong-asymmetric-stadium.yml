@@ -13,8 +13,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {angles: 1536, level: 1, n: 192, modes: 18, steps: 240}
-          - {angles: 3072, level: 2, n: 384, modes: 36, steps: 480}
+          - {angles: 1536, level: 1, n: 128, modes: 18, steps: 240}
+          - {angles: 3072, level: 2, n: 256, modes: 36, steps: 480}
     runs-on: ubuntu-latest
     timeout-minutes: 35
     env:
