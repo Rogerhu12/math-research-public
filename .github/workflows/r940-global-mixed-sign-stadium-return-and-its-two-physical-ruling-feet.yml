@@ -1,0 +1,74 @@
+name: All three free forms on the complete nonmirror stadium return
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-global-mixed-sign-stadium-return-and-its-two-physical-ruling-feet.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {phase: 0, index: 0, angles: 64, radial: 1, case: 0}
+          - {phase: 0.025, index: 5, angles: 64, radial: 1, case: 0}
+          - {phase: 0.025, index: 5, angles: 128, radial: 2, case: 0}
+          - {phase: 0.1, index: 6, angles: 64, radial: 1, case: 0}
+          - {phase: 0.1, index: 6, angles: 128, radial: 2, case: 0}
+    runs-on: ubuntu-latest
+    timeout-minutes: 28
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore exact source and retained numerical inputs
+        run: |
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/bd8c05633dfba6d46899bd656c6bb3448e8f753a" -o belt.py
+          test "$(git hash-object belt.py)" = 'bd8c05633dfba6d46899bd656c6bb3448e8f753a'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/514bd40bdb6d3cd941ee34f10bf7f36706aecc0d" -o curved.py
+          test "$(git hash-object curved.py)" = '514bd40bdb6d3cd941ee34f10bf7f36706aecc0d'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/5cfcf63fb955efc4833826eb13ec51af52ff3a30" -o rounding.py
+          test "$(git hash-object rounding.py)" = '5cfcf63fb955efc4833826eb13ec51af52ff3a30'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/e5b353c5ba379e33a8f23ccdfe0d58d4b00902c5" -o side.py
+          test "$(git hash-object side.py)" = 'e5b353c5ba379e33a8f23ccdfe0d58d4b00902c5'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/5cb3397492dab18697360fc1ac014908c0939933" -o signed.py
+          test "$(git hash-object signed.py)" = '5cb3397492dab18697360fc1ac014908c0939933'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/eeba8cd9bf124bf3d5a227da24ee626f0733c5be" -o tilted.py
+          test "$(git hash-object tilted.py)" = 'eeba8cd9bf124bf3d5a227da24ee626f0733c5be'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/c3ef80c410d198a2bbf01864d82700618562ee79" -o solve.py
+          test "$(git hash-object solve.py)" = 'c3ef80c410d198a2bbf01864d82700618562ee79'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/9f065ada1d151ab64467ccd8a8a2bbead6415987" -o read_rulings.py
+          test "$(git hash-object read_rulings.py)" = '9f065ada1d151ab64467ccd8a8a2bbead6415987'
+          python -m pip -q install numpy scipy
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16005963481/zip" > reference.zip
+          echo '375ef4fad14dd9a66f86f5a0e4abb25ed7896f2ba434f9ccce0ef03645c093a4  reference.zip' | sha256sum -c -
+          unzip -oq reference.zip 'd180-phase0-whole-upper.npz' 'd180-phase0-negative-belt.npz' -d retained
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16005642940/zip" > near.zip
+          echo '8ff5b3fec466785c7281bb0862b3f514fb3e52407877a54fd86c7698875e21f2  near.zip' | sha256sum -c -
+          unzip -oq near.zip 'd180-phase5-negative-belt.npz' 'd180-phase6-negative-belt.npz' -d retained
+      - name: Solve the simultaneous boundary problem and read the physical surface
+        run: python solve.py ${{ matrix.phase }} ${{ matrix.angles }} ${{ matrix.radial }} ${{ matrix.index }} ${{ matrix.case }}
+      - name: Read the actual ruling data of each full return
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          import numpy as np
+          p=Path('out')
+          z=np.load(p/'independent-twelve-substep-physical-shape.npz')
+          report=json.loads((p/'full-boundary-value-result.json').read_text())
+          j=len(z['y'])-1
+          np.savez_compressed(p/'one-frozen-return-with-actual-edge-and-shape.npz',s=z['s'],**{'six_'+str(j):z['actual_six'][-1],'state_'+str(j):z['states'][-1]})
+          (p/'return-and-natural-side-status.json').write_text(json.dumps(dict(phase=report['phase'],n=report['n'],stop='full return',last=j,material_shift=.32*report['phase']/.95)))
+          PY
+          python read_rulings.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: whole-strong-return-${{ matrix.index }}-${{ matrix.angles }}-${{ matrix.radial }}
+          path: out/
+          if-no-files-found: warn
