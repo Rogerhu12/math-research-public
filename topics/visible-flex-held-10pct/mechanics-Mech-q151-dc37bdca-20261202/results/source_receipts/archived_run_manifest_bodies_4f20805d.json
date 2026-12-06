@@ -7501,6 +7501,14 @@
       "producer_script": "read_a45_M11_original_negative_neighbor_and_connected_flank_fields_4f20805d.py"
     },
     {
+      "path": "results/runs/47606232291/extension-1-H020-a0-original-peak-and-endpoint-material-comparisons/run.json",
+      "bytes": 21921,
+      "sha256": "22761fdfe33836d8b1eda42fba139278c935b41ad1fa525fd6858629ce06c871",
+      "git_blob": "266dcabac8639117ba339b0f922baf3eac241f85",
+      "source_commit": "3530e46134572d8acd57a02e2623d63581b3fd6a",
+      "producer_script": "amplitude_H010_H020_selected_original_controls_in_own_material_space_4f20805d.py"
+    },
+    {
       "path": "results/runs/47608989236/extension-1-inspect-registered-relative-links-to-original-history-payloads/run.json",
       "bytes": 1676,
       "sha256": "1a25742a7948d1c3c5e4313d3db7fb7e61ba4f3102aec320ce5e5ff84c536ccb",

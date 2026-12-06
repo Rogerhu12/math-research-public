@@ -1,0 +1,8 @@
+{
+  "source_commit": "3530e46134572d8acd57a02e2623d63581b3fd6a",
+  "retained_current_manifest": "results/runs/47595560239/extension-1-contact-H040-soft-free-from-actual-223-archive-to-first-return/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 21921,
+  "tracked_directory_before_bytes": 200006406,
+  "registry_sha256": "bb7fd0532f56bf2b0154eadda41f2ee28d77546aa68e12d1fcef6146c35dc701"
+}
