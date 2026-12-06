@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-45-full-amplitude-intermediate-field-on-its-two-material-sources",
+  "script": "read_H060_fixed45_actual_full_intermediate_material_field_after_its_two_source_correction_4f20805d.py",
+  "args": [
+    "--request",
+    "parameters/read_H060_fixed45_actual_full_intermediate_material_field_after_its_two_source_correction_4f20805d.json",
+    "--request-sha",
+    "1b057e98638fb3e24a7a7d7cdbed36d2b2fa10c1b51ec7b5b02128cb307a35c9",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

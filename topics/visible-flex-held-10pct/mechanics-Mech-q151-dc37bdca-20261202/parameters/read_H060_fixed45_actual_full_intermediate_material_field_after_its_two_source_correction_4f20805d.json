@@ -1,0 +1,30 @@
+{
+  "physical_plan": [
+    "parameters/amplitude_H060_fixed45_full_amplitude_between_the_measured_2985_and_3045_fields_4f20805d.json",
+    "916f84dd16cc26b2aa0aa983afe0b6cc209a21e6cd426aa71538138d5177d5fa"
+  ],
+  "job": [
+    "parameters/amplitude_H060_fixed45_full_amplitude_between_the_measured_2985_and_3045_fields_4f20805d_job.json",
+    "c7953c4c0126eee975cd0883454fecdbd9d59d2c74168d99db47465542815bce"
+  ],
+  "worker": [
+    "scripts/amplitude_H060_fixed45_full_amplitude_between_the_measured_2985_and_3045_fields_4f20805d.py",
+    "216bd185d11d34588571eb53daafafbe734ac15ef2992fbdf1d5ffd3d3b3bf9a"
+  ],
+  "reader": "070247a4179ce61d12733af3e0febe916d2cfe649b0760d60a38193f2f9cd368",
+  "fine": {
+    "path": "results/runs/47664098992/extension-1-read-H060-three-full-amplitude-material-fields-and-source-cursors/output/H060/a45_i00_material_midpoint_responses.json",
+    "ref": "18b01f17fa448aa4d69bd0d1a4b12290fbd85627",
+    "bytes": 20530,
+    "sha256": "0197dc115cbfccd1c1df958bc781d43b29270d671fa275648c60cd89ce155c42"
+  },
+  "archive": {
+    "run_id": 47687488868,
+    "job_id": 146202253094,
+    "archive_id": 16005666737,
+    "archive_name": "q151-extension-47687488868-1-H060-45-full-endpoint-middle-surface-between-the-2985-and-3045-fields",
+    "archive_bytes": 215115724,
+    "archive_sha256": "02d4ac886c8f5cb8383c3a1f34f25b48af4624b569469d473bb1ab0a2991568a",
+    "source_commit": "177e2b3396a6dcb0d84cc879b0427b2c32982cec"
+  }
+}
