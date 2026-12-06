@@ -1,0 +1,52 @@
+name: Close the physical pole holonomy of the saved squared-distance development
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-close-the-whole-strongcut-pole-with-one-common-frame-on-the-saved-physical-development.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {phase: .025, hard: 16009271909, sum: 'e570c15667845c039a670a7f5dfc395cc3001436568c8f3d17cda91a006c0c7c', file: '3-combined-low-eps0p02-complete-real-negative-belt.npz'}
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore the single scalar solver and the actual hard and reference charts
+        run: |
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/eafd4eef1029cd01235aff2aa935f889293dd991" -o cap.py
+          test "$(git hash-object cap.py)" = 'eafd4eef1029cd01235aff2aa935f889293dd991'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/dfa4405b97782476fce340cc33dfc51b200d7281" -o squared.py
+          test "$(git hash-object squared.py)" = 'dfa4405b97782476fce340cc33dfc51b200d7281'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16005963481/zip" > initial.zip
+          echo '375ef4fad14dd9a66f86f5a0e4abb25ed7896f2ba434f9ccce0ef03645c093a4  initial.zip' | sha256sum -c -
+          unzip -oq initial.zip 'd180-phase0-whole-upper.npz' -d reference
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16006328926/zip" > cap.zip
+          echo 'f4121dfde193d07f8b7a8968ea63a148ec8083c1cf410d085402f28c5a37b5a7  cap.zip' | sha256sum -c -
+          unzip -oq cap.zip 'cut-cap-0-*.npz' -d cap
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/${{ matrix.hard }}/zip" > belt.zip
+          echo '${{ matrix.sum }}  belt.zip' | sha256sum -c -
+          unzip -p belt.zip '${{ matrix.file }}' > actual-hard.npz
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/87a206eac1e89b2ce721f68ffaf12a1efb5d3103" -o pole.py
+          test "$(git hash-object pole.py)" = '87a206eac1e89b2ce721f68ffaf12a1efb5d3103'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16010672907/zip" > retained.zip
+          echo '56e1bd8f09a8f8f7b99cc6f1f1a3592d19e38bab17d084cb4fed112d9973bca6  retained.zip' | sha256sum -c -
+          unzip -oq retained.zip 'full-developed-sphere-*.npz' -d stored
+          python -m pip -q install numpy scipy
+      - name: Transport a single polar frame through both saved material layouts and differentiate the resulting whole position
+        run: python pole.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-physical-poled-stadium-cap-${{ matrix.phase }}
+          path: out/
+          if-no-files-found: warn
