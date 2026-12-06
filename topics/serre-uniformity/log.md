@@ -369,3 +369,10 @@ root从七分裂时的primary六次互反得到准确负号−7，原高剩余�
 固定纯三次域Q(∛5)、Q(∛14)分别有类数一、类群二部零；实际正单位与两种不同二进局部代数上的真点Kummer精确给Sel₂=1+η。利用DD Theorem1.4的二Selmer奇偶、BT辅助二秩零逆定理及BF，负号支的整个Sha确有限。三个由原正单位构造的S4正规域仅共同K，和模24圆分域也仅交K，故旧ε+、两新η−的联合相对密度正为1/8；这里高负零会迫两个真低曲线分别有五、七二维Sha，而不是未知rank。
 
 正文a8acecbe04d10a230e54469218914c7fd0652a97；原稿76c2a753…。root核Minkowski全部小素、二处两个真Kummer基、C14深7的单位恒等、S4纤维积及模24交；亲读DD Theorem1.4、BT1.1、BF Cor2。旧open逐字归档785c145fc9f27520ab064f3d69b4598acb186f36，现页压缩保所有O门。R2014五登记已成功0a7a91da8426056507a0cede76d50891ba14dcc5。
+
+
+## 2026-12-07 — R2016：原高群的全部七层普通类证书
+
+沿同一个高七进格，角六次与固定主单位方向分离，两个七位主单位幂为2、−1，给每层真实循环域。普通类群的指定角色自动杀坏素理想；全局及局部Teich单位差使通胀核消失，精确得到七处严格核。完整当地有限线一维，而高自对偶群的所有基本因子成对，故每层用向上取偶从严格核恢复完整群。Kato在CM情形的全系数素定理与BT秩零逆定理付中央零两向，未把初层椭圆伴随推广成虚假的全七幂椭圆同构。
+
+正文adc1d5880d6b16ee2a90ef87a7de01505c5d4637；源e068c8fc6894ba2a2b12a92452ffef085ac9f290。root全文核，height独核；亲读Kato14.1、14.2(2)、§15与Nek6.3–6.5及BT3.1。R2015全登记829191f8e14a534cfa548f7415c770039f0e2ff3。另R2014的Nek论文标题已纠正为Compatibility of arithmetic and algebraic local constants II. The tame abelian potentially Barsotti–Tate case，提交607155e884fb8e7fe64e3c84eae1153d0a64cdc1；原公式与定理编号不变。单层有限深度稿的Castella引用正在与当前v3正文匹配，主问题继续。
