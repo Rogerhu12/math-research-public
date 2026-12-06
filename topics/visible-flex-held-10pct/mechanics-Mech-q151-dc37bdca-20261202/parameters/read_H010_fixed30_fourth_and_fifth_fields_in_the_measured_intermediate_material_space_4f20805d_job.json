@@ -1,0 +1,14 @@
+{
+  "name": "read-H010-fixed30-fourth-and-fifth-actual-intermediate-material-controls",
+  "script": "read_H010_fixed30_fourth_and_fifth_fields_in_the_measured_intermediate_material_space_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/read_H010_fixed30_fourth_and_fifth_fields_in_the_measured_intermediate_material_space_4f20805d.json",
+    "--request-sha",
+    "548aa1030ff8802e3e33b91a6d47bd8ae9fdaa9df6d93ca6da9abd62e5190c22"
+  ]
+}
