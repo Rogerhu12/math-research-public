@@ -126,6 +126,8 @@ def main(root,out):
     out.mkdir(exist_ok=True,parents=True);ctx.prec=144;o=Body();N=72;rad=I(F('0.9669'))
     src=np.arange(0,N,2);U,levels,units,pred=graph(o,N,src);E=cap_bounds(root)
     im=[34*12,45*12];P=[o.point(im[0],72,144),o.point(im[1],123,144)]
+    np.savez_compressed(out/'actual-true-path-integer-predecessors-and-upper-weights.npz',
+                        U=U,pred=pred,source=src,units=units)
     T=[o.target(p) for p in P];dir=minus(T[1],T[0]);d=norm(minus(P[1],P[0]));axis=mul(1/norm(dir),dir)
     e1=E[F(34,52)][1];e2=E[F(45,52)][1];slope=(e1+e2)/d;vad=2*min(arb(1),(slope/2).upper()).asin()
     # Select a worst row numerically, then prove that row on its entire beta interval by outward arithmetic.
@@ -153,8 +155,8 @@ def main(root,out):
         if not (q.lower()>0 or q.upper()<0):return arb(0)
         return min(arb(1),abs(q).lower())
     def verified(c,s,row,k):
-        i,j,A,B,C,G,H,F,err,ang=gc[k]
-        delta=minus(plus(A,plus(mul(c,B),mul(s,C))),P0[row]);N0=plus(G,plus(mul(c,H),mul(s,F)))
+        i,j,A,B,C,G,H,Jsin,err,ang=gc[k]
+        delta=minus(plus(A,plus(mul(c,B),mul(s,C))),P0[row]);N0=plus(G,plus(mul(c,H),mul(s,Jsin)))
         # Freeze a unit-or-shorter direction chosen from the midpoint and certify its norm.
         vv=middle(delta);vv/=max(np.linalg.norm(vv),1.e-60);w=[I(F.from_float(float(z))) for z in vv]
         length=norm(w)
@@ -173,8 +175,6 @@ def main(root,out):
             if v>0:found=dict(source=int(src[j]),nose=[gc[k][0],gc[k][1]],strict_gap=lo(v));break
         if found is None:passed.append(i)
         ans.append(found)
-    np.savez_compressed(out/'actual-true-path-integer-predecessors-and-upper-weights.npz',
-                        U=U,pred=pred,source=src,units=units)
     row=dict(angles=n,excluded=n-len(passed),remaining=passed,nose_sites=len(gc),base_sources=len(src),units=units,
              larger_raw_value=list(best),smallest_raw_value=list(safe),normal_uncertainty=hi(vad),
              endpoint_slack=[hi(e1),hi(e2)],two_mark_distance_lower=lo(d),witnesses=ans)
