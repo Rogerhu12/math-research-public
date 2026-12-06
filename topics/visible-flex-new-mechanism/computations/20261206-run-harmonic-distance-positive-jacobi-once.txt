@@ -1,0 +1,6 @@
+One new intrinsic system only.
+Session: Astra-new-mechanism-4fe8b2c7-20261202
+Actual trigger time: 2026-12-06 11:41 UTC
+Source blob: 91409bca7138d396a14f50d3a7cff192fab3ea8f
+Config blob: 20c676d1fc4c29182a0883b9f12b6ab9c79a9366
+Restore already saved physical fields, harmonic coefficients and the three new-radius fields. Do not rerun old PDEs, old surface nodes or old minimax directions.
