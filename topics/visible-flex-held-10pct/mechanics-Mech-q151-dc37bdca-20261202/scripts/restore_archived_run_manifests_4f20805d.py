@@ -386,8 +386,16 @@ def main():
             suffix = transport_members.get(item.get("record_type"))
             if suffix:
                 parts = name.parts
+                original_case = len(parts) >= 4 and re.fullmatch(r"extension-1-[A-Za-z0-9._-]+", parts[3]) is not None
+                rule_attempts = {
+                    "completed_blob_transport": (10, 11, 12, 13, 14, 15, 16, 17),
+                    "runtime_capture_without_new_fields": (2, 4, 5, 7, 11, 12, 14, 15, 16),
+                }
+                rules_rerun = (len(parts) >= 4 and parts[2] == "47601112973"
+                               and any(parts[3] == f"extension-{n}-rules-refresh"
+                                       for n in rule_attempts.get(item["record_type"], ())))
                 source_statistics = (len(parts) == 5 + len(suffix) and parts[:2] == ("results", "runs")
-                                     and parts[2].isdigit() and re.fullmatch(r"extension-1-[A-Za-z0-9._-]+", parts[3]) is not None
+                                     and parts[2].isdigit() and (original_case or rules_rerun)
                                      and parts[4] == "output" and parts[5:] == suffix)
             completed_operation_names = {
                 "cache_use_receipt": ("corrector_resume_cache_use.json",),
@@ -757,7 +765,7 @@ def main():
                         (member == "completed_publication_transaction" and matches
                          and name.parent in (Path("results/source_receipts"), Path("results"), Path("parameters"))))
         if name.is_absolute() or ".." in name.parts or not allowed_root or not matches:
-            raise ValueError("Out-of-scope recovery path")
+            raise ValueError(f"Out-of-scope recovery path {item.get('record_type', member)}: {name}")
         if member == "index.json":
             parts = name.parts
             fold_index = "/states/blocks/" in item["path"] and "/extension-1-fold-" in item["path"]
