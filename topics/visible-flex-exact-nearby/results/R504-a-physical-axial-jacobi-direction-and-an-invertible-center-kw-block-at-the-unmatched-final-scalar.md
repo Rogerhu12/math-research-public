@@ -124,3 +124,7 @@ The unnormalized block has the form $\left(\begin{smallmatrix}\langle U,\mathcal
 ## Adjoint and physical control feedback
 
 For the same tested row, the [full adjoint and physical metric variation](../notes/2026-12-06-e68bc6c3-R487-low-schur-axial-border-feedback.md) gives $\|\mathcal L_{\rm raw}^*U\|<.000050441$, $|\langle U,b_\eta\rangle|<.000512027$ and $|\langle U,b_\lambda\rangle|<.000044018$. These are unscaled amplitude and compact metric parameters at the actual unmatched reference. Thus the KW entry of the invertible two-by-two block gives explicit small feedback on the remaining scalar and physical control directions.
+
+## Signed nonlinear forcing on this direction
+
+With the actual nonlinear polar raw fluxes and zero auxiliary parameter, the full source on this axial test is below $2.105886\,10^{-16}$ including every angular mode. Relative to the unscaled R504 KW column the direct forcing is below $1.851537\,10^{-16}$. The exact cut-spin derivative and the quadratic northern holonomy error give this sharper source price. [Complete signed identity and polar convention](../notes/2026-12-06-e68bc6c3-R487-low-schur-signed-axial-compatibility.md)

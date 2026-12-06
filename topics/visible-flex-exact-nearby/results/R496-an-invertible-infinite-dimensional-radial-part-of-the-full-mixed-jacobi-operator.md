@@ -197,3 +197,7 @@ For the low fields $\|x_{\tau\theta}\|\le3m\|x_\tau\|$, $\|x_{\theta\theta}\|\le
 | 4096 | $.01417$ | $<9.683\,10^{-21}$ | $<1.191\,10^{-16}$ | $<1.153\,10^{-36}$ |
 
 At $n=1119$ the retained tail begins at the actual physical angular index $j=1120$, corresponding to frequency $3360$. Full control of the intermediate nodal modes and of their interactions with each other and with the physical parameter and gauge rows is still needed. The central Dirichlet computation above uses its stated finite meridional mesh and has its own exact meridional elimination; its numerical inverse is not transferred to a different mesh or to the global free polar problem by this angular estimate. [Common-node scalar audit](../notes/2026-12-06-e68bc6c3-R487-low-schur-common-low-knots.mjs) · [Complete directed prices](../notes/2026-12-06-e68bc6c3-R487-low-schur-common-low-knots-receipt.json)
+
+## Direct correlated complex-strip meridional response
+
+On the final physical scalar the exact zero-nodal inverse costs less than $9.95989$ in the meridional derivative norm on the entire $|\Im(3\theta)|\le .017$ strip, by the direct correlated coefficient certificate. In the common $m=46$ grid the full reduced two-cap coupling to all $|j|>1119$ is below $2.379757\,10^{-7}$ before an angular loss, and below $.000799837$ after one loss. The corresponding product is below $1.903415\,10^{-10}$. [Full space, input, intermediate rows and directed prices](../notes/2026-12-06-e68bc6c3-R487-low-schur-correlated-radial-feedback.md)
