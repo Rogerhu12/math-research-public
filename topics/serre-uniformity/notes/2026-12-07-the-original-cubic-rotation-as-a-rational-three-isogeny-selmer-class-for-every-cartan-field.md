@@ -35,3 +35,11 @@ $$ v_p(\Gamma)\equiv\pm e B_\delta\equiv\pm(e-\delta)\equiv\pm(e+v_pJ)\pmod3 . $
 当 $B_{w'}/L_w$ 为真二次时，原与二挠的两个 $C_3$ 角色在惯性上相同或取逆。两者对这个二次均反圆分；消掉惯性后的未歧商必平，因为当地二次共轭固定剩余 Frobenius。二次限制单射给所要的有理类。若 $B=M=L_w$ 的当地写法不适用而 $B/L$ 在 $w$ 裂，即 $K$ 在 $\mathbf Q_3$ 裂且 $L_w=M_3$（$K=M$ 情形回到前稿），须同时验证 Frobenius。此时 $G_{\mathbf Q_3}$ 全入 Cartan，故所有 Frobenius 提升在 $E[p]$ 上中央化真野三阶 $\zeta$。在势好曲线的特殊纤维上取该提升所给的真正 Frobenius 准同源 $\pi$：可在全歧好模型上将三次幂 Frobenius 与其 Galois 下降同构复合，次数三。它与 $\zeta$ 的共轭是同一有限惯性中的元，模 $p$ 忠实故实际相等。于是 $\pi$ 落 $\operatorname{End}^0$ 中 $\mathbf Q(\zeta)$ 的中央化子，即这个二次域本身。$\pi$ 整且范数为 3，必为 $u\sqrt{-3}$，$u\in\mu_6$。同一 $\sqrt{-3}=1+2\zeta$ 在二挠恒等，在 $p$ 处其 $h$ 次亦为 1，因为其 $(p-1)$ 次为 $-1$ 而 $h/(p-1)$ 偶。$\mu_6\to\mu_3$ 的 $u\mapsto u^h=u^4$ 在二挠上恰是 $u$ 的作用（取相同的 $\zeta$ 标记）。故惯性与 Frobenius 由**同一**取向识别，消除了这个分裂地方可能出现的未歧误差。得到所需的全部 Kummer 线。
 
 最后若无三惯性，$\Gamma$ 未歧。若 $B_{w'}/L_w$ 为真二次则未歧反圆分使之平凡。余下的裂处 $L_w=M_3$ 中，因好化分歧指数素三，$3\mid\delta_{\min}$，故 $3\mid v_3J$，可重缩 $D$ 为 $M_3$ 单位。$\mu_3\subset M_3$，该同源在目标与其源的 CM 同构下就是 $[1-\zeta]$ 的单位倍，其 Kummer 像是三次 Hilbert 配对下的自正交空间（局部 Tate 对偶，复共轭的 $1-\bar\zeta$ 与 $1-\zeta$ 相伴）。所有下降值均为单位立方类：对负赋值的点 $v(y)\in3\mathbf Z$，对整点两个因子 $y\pm D/2$ 相差单位且乘积为立方，挠点本身给单位 $D$。自正交空间包含单位子群的正交补，即未歧三次线（局部互反的单位范数判据）。故这最后一行也给真实 Selmer。这完成 (1)。
+
+## 四、一个不随原 $p$ 重选的半数消失集
+
+固定任何虚二次 $K\ne M$，$d>0$ 如上，取 $d_0=-432d^3$。记 $\mathcal T_K$ 为所有正整数 $u$ 使曲线 $E_{d_0,u}:y^2=x^3+d_0u^2$ 的正向三同源 $E_{d_0,u}\to E_{-27d_0,u}$ 的 Selmer 群为零。则 $\mathcal T_K$ 具有自然密度 $1/2$。对每个 $u\in\mathcal T_K$，同时对**所有** $p>37$、$3\parallel p+1$ 及所有
+$$ J\in p^{-e}u\,\mathbf Q^{\times3}, $$
+没有以 $K$ 为 Cartan 商的原例。因此消失集由 $K$ 决定，不因检验另一个 $p$ 而重选；$J$ 的分子分母任大。
+
+确实，$d_0$ 和 $-27d_0$ 均非平方，前者为负，后者的平方类是 $d\ne1$。用 Koymans–Smith, *Sums of rational cubes and the 3-Selmer group*, [Proposition 1.3 (1.2)–(1.3)](https://arxiv.org/html/2405.09311v1#S1.SS1.Thmprop1) 于固定的这个整数 $d_0$ 即得恰半数的正整数参数使指定**正向**三同源 Selmer 消失。若 $D=p^eJ=u z^3$，则本稿原同源源的 Mordell 系数 $-27d^3(D/2)^2$ 与 $d_0u^2$ 差有理六次幂。其同源是相同的 CM 三同源（差单位和有理同构不改 Selmer），与 (1) 矛盾。所计参数是无条件定义的全部正整数 $u$，没有对因原曲线存在才入选的稀疏子序列套用密度公式。
