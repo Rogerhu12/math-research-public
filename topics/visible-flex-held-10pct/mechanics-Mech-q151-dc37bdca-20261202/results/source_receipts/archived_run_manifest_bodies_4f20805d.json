@@ -5269,6 +5269,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47435091859/extension-48-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "0e7ce26d6aa0df972f675b7f05c3982b4a79bd2eda713a92e14d3a80218b407c",
+      "git_blob": "a9cdd5d880985bb73c3d31fad72bcd6d5aa3b747",
+      "source_commit": "6286a8273e8c297f08b57c183eaed06df3982c55",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47435091859/extension-5-rules-refresh/run.json",
       "bytes": 1428,
       "sha256": "8e1dba51a696f6da250624fbf24d4f4e568e0550d41850c31b0e815ed8d5532d",
@@ -7251,6 +7259,14 @@
       "git_blob": "5825336ca46de0d4b6b32a645828da5c6864b4fc",
       "source_commit": "2984555aea527c91caf9daf617ca2ed6de632cd7",
       "producer_script": "read_ten_actual_grip_prefixes_from_registered_fields_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47589855947/extension-1-a90-original-M13-pair-and-M11-thinner-wall-readback/run.json",
+      "bytes": 2597,
+      "sha256": "017556b33871690628e452628d7d7653421252c87803f58d604785d351f69f01",
+      "git_blob": "f2962d5243d3879d949edf1ce0f3d9ab2a39c105",
+      "source_commit": "6286a8273e8c297f08b57c183eaed06df3982c55",
+      "producer_script": "read_a90_original_M13_pair_and_M11_thinner_wall_4f20805d.py"
     }
   ]
 }
