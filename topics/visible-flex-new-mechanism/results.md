@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [七个径向共度量的真盘跨入正曲率区](results/R940-seven-radial-metric-disks-with-angular-mean-curvature-cross-from-negative-to-positive-curvature-and-two-scaled-cuts-have-complete-normal-strips.md)。d025-c040 两个出口整盘的普通法管半径均超过物理 1，所有材料点对全相短弦界成立，内偏移边圈投影严格星形。
+
 - [完整非极小等距鞍盘的严格空间弦变](results/R940-a-finite-nonminimal-isometric-Enneper-disk-has-a-certified-large-rigid-invariant-chord-change-and-bounded-curvature.md)。四大扇有向解出同一精确度量，整盘 |κ|<2.121756；两真材料点的半弦差 >.07047518，保极架位移 >.18700805。必要半径 .463 的独立硬件匹配仍差 .15763114。
 
 - [Enneper 四个特征迹的真空间导数与中时逆求](results/R940-the-linearized-smaller-saddle-has-four-separable-characteristic-controls-and-three-independent-spatial-observables-on-each-released-sector.md)。三个真实几何观测可独立控制；同一已存初路在半径 .397 的全部中时有限门通过，但半径 .463 及新增材料点仍有穿球。
