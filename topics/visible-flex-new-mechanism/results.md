@@ -308,3 +308,5 @@ A complete embedded positive radial disk joins the entire original rim to a roun
 - [双斜镜盘唯一余盖在每个中央正则截面上均须反向转过 1.01399 弧度](results/R940-every-central-return-of-the-obliquely-reflected-disk-pair-forces-over-one-radian-of-negative-turn-on-the-missing-cap.md)。初径向截线两端弦约 3.548，末态同材弦约 16.235，迫使余弧既满足整条长度又出现负法曲率，另一真缝已带正法曲率。
 
 - [完整实际cap Jacobian与301维驻残差](results/R940-the-complete-physical-cap-jacobian-resolves-a-finite-space-stationary-residual.md)：47712277640两隐式调和/全2jet正反导数吻合，8新步真g.25102/κ1.24390；后段线性可消比例仅.000286，限定当前有限空间，不是一般否证；保全场改新自由度。
+
+- [整条闭经线、两片真实非平耳和两条镜边构成的等距环带，全时具有双侧单位法管](results/R940-a-complete-mixed-curvature-isometric-annulus-closes-every-central-longitude-and-has-a-two-sided-unit-normal-tube-throughout-its-visible-motion.md)。整宽 .92、初径 ≤9.832992、固定四标位移 >3.223722、末弦 >12.637103；余下整镜盖仍须共同度量与交叉管。19个完整两阶场及两光滑边口已保存。
