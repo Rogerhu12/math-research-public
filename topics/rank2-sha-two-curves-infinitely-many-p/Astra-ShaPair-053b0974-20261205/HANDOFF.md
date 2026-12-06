@@ -41,14 +41,16 @@ R1–R120完整交接见[归档](notes/handoff-interfaces-through-R120-20261206.
 
 - [R121导子一母项消灭](results/R121-vanishing-of-the-conductor-one-class-in-the-original-residual-quotients.md)对所有充分大split研究p，若usual Sel_p(E137/Q)维数D≥3，则R118两个真实残余商中的原η母项皆零。split辅助s的两horizontal、2A/2B finite–sing符号、p处flat与unramified下降和同一Frob四坐标Cheb均保；仍未给R112有效Q的mixed中心响应。
 
+- [R122真四维群环trace](results/R122-a-four-dimensional-group-ring-trace-with-the-exact-original-central-response.md)用固定quartic的Kummer覆盖，构造自由秩4的Z_p[μ_(p^a)]表示；原cofactor=[κ_C]+Tr V0−Tr V_(p^a) mod I²，保完整p^a。其残余relative homology含指定P±2T的真Kummer列，沿R112中心响应4z。原142态角Fourier与该trace的比较仍未证，普通GL2或全split残余升阶不能替代。
+
 原C表与完整wild预算作为备线保留。普通Hecke唯一线、固定或变模数非零minor、prime-to-p扩域的新角色均不自动给原bad条件。只将完整证明列results，数证留notes；主目标未完成。
 
 ## 实际同步与规则
 
-最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31两库实际pull重试启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；未丢失已审草稿。
+最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31两库实际pull重试启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；未丢失已审草稿。15:30 API重读私根同blob，private_read_commit为只读更新，非actual pull。
 
-- public_read_commit: c84063f129839ab02d462339d68679a45294e659
-- private_read_commit: 6338b25805ef59625f384caeb42757d6953c1f03
+- public_read_commit: 43304ec35b9495d552869cb56c9a0868d9d56757
+- private_read_commit: 42a8e7d5c73c24dfc06f575a5c5a574946f8b84d
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714

@@ -53,3 +53,5 @@ For the already audited Lean commit f4299ce9096c29d65393aec86c31cfbd94ba0ac7, ro
 - [Castella arXiv:2204.09608v3](https://arxiv.org/pdf/2204.09608)，Th.B/Remark 1.3.1为当前编号。dim Sel=2前件下κ_p的规范线为log(R)P−log(P)R；已知P,R独立不支付反向识别。
 - [Darmon综述§§6、8](https://math.mcgill.ca/darmon/pub/Articles/Tributes/4.Tate/tate.pdf)公式65、79确给finite MT biextension height；[BD §4.4 Conj4.8](https://math.mcgill.ca/darmon/pub/Articles/Research/29.Millenium/paper.pdf)的determinant与原137×1平方根不能混同。[Tan AIF45(1995)](https://www.numdam.org/article/AIF_1995__45_2_317_0.pdf)数域结果假设中间域BSD，未补原leading系数。
 - [DHRV dihedral weight-one](https://web.mat.upc.edu/victor.rotger/docs/DHRV.pdf)Th1.2是finite Artin adjoint/Stark units并有discriminant条件；其derived-Hecke方法不直接成为当前weight-two marked comparison。原source若要套新表示仍须支付。
+
+- DHRV明确旧归先：371d49f5会notes/literature-increment-derived-hecke-20261204.md（blob ebcc2eb550d743b274d4477d904648b4f9e0cf97）及本会R21（首次b714e83a596198ac22813b989865430447a2c5d2，#85 comment7430074791）。R21已用Th4.9核原T7=0与Shimura functional T7=8，保T7的该转移对p>7为零，不重做。
