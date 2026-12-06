@@ -1,6 +1,6 @@
 {
   "name": "One genuinely new thin eccentric lid, a larger hard cover and the original material witnesses",
-  "source_git_blob": "dbbb85f3b50d56dc34f5a656088782e8f5efcf36",
+  "source_git_blob": "85861fdbc46ce6249f6782ec2fce6fb4151e8146",
   "q": 0.8662,
   "marked_radius": 0.865766,
   "r": 0.4997,
@@ -27,5 +27,6 @@
   ],
   "initial_core_depth": 5,
   "maximum_depth": 24,
-  "maximum_evaluations": 500000
+  "maximum_evaluations": 500000,
+  "root_evaluation": "exact directed endpoints of sqrt(max(0,t)); all finite guard"
 }
