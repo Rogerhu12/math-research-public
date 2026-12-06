@@ -1,0 +1,16 @@
+{
+  "index": [
+    "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/45/original_material_control_index.json",
+    "1b6c68814c5745da45f23f483295c409ca5234a1cd77f9bcdee8eb5fe44147b9"
+  ],
+  "original_reader_plan": [
+    "parameters/read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.json",
+    "817b866b20448c979b893d10c3ef06bbeb6dbeb0a6e177bb0d372b108a358d5c"
+  ],
+  "operators": {
+    "scripts/amplitude_actual_source_short_krylov_search_4f20805d.py": "16750f91b382b8fdcd244b91505131a24d020ffe1f1fb4be4bf0042403313995",
+    "scripts/H020_fixed_half_zero_complete_phase_midpoint_section_4f20805d.py": "817141a5c46b9512f65c5b41e9f40bc0f82c771635202d723a1b342be20d92f9",
+    "scripts/amplitude_H010_H020_registered_nonzero_curves_from_preserved_fields_4f20805d.py": "440c423fbd25ab60012630f81cf94c58613cd58285f1e036fe96ac6b0bf91938",
+    "scripts/read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py": "0b1d8fc14e794f436eb3fbc438b4df62397ce77225ed82a322b149d472ce4437"
+  }
+}
