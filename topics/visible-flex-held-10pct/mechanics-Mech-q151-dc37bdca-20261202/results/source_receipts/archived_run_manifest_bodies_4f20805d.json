@@ -7645,6 +7645,14 @@
       "producer_script": "read_actual_halfturn_and_a60_fold_and_a30_material_pair_archives_4f20805d.py"
     },
     {
+      "path": "results/runs/47614250459/extension-1-H020-30-same-source-fixed-curve-after-two-accepted-valley-neighbors/run.json",
+      "bytes": 72248,
+      "sha256": "b4474872ea9ffe3307c79cf3f7440ce33f7f87ca57357372995268bf74a01f06",
+      "git_blob": "50f7cc55404372ff472deb5319bbfbafa6e743b5",
+      "source_commit": "95f8fc287179781cc50f3b486f6355e8c8534d42",
+      "producer_script": "amplitude_H020_fixed30_from_preserved_fields_in_own_material_space_4f20805d.py"
+    },
+    {
       "path": "results/runs/47614250459/extension-1-H060-30-full-amplitude-and-two-energy-valley-flanks-from-real-sources/run.json",
       "bytes": 24386,
       "sha256": "ece697fd9e992437e1b254ff513f2f023885988beef21c884cf36f0c1954ee9d",

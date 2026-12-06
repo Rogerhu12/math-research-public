@@ -1,0 +1,8 @@
+{
+  "source_commit": "95f8fc287179781cc50f3b486f6355e8c8534d42",
+  "retained_current_manifest": "results/runs/47635150214/extension-1-read-H010-fixed60-six-selected-material-fields-and-source-progress/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 72248,
+  "tracked_directory_before_bytes": 199663427,
+  "registry_sha256": "612e620cd325f182c732a95cc14eb02844528586ffb9c358885474df8ba5d08e"
+}
