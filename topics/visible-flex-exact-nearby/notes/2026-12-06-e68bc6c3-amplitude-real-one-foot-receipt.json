@@ -4,13 +4,26 @@
   "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
   "fileSha256": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb",
   "sourceArtifactId": "16005690625",
-  "seconds": 0,
+  "seconds": 110.155,
   "arithmeticTest": {
     "productError": 0.004844177801014337,
     "derivativeError": 0.0053549280221516365,
     "retainedWidth": 4,
     "originalWidth": 30
   },
-  "status": "verified physical cache; starting new real one-foot calculation",
-  "complete": false
+  "status": "incomplete new real physical one-foot certificate",
+  "complete": false,
+  "progress": {
+    "stage": "real inward transport",
+    "parents": 1,
+    "total": 3673,
+    "seconds": 110.124,
+    "coverage": 0.0033375012553216233,
+    "sum": 1.0078568605332283e-14,
+    "peak": 5.2640311728109235e-12,
+    "above": 0,
+    "cells": 4,
+    "splits": 3,
+    "deepest": 3
+  }
 }
