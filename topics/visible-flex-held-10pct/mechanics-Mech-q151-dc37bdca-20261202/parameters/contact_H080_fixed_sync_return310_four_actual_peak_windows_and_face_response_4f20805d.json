@@ -1,0 +1,50 @@
+{
+  "case": "contact-H080-fixed-sync-return310-three-peak-windows-12-Cartesian-directions",
+  "archive": {
+    "archive_id": 15987570927,
+    "archive_bytes": 799267,
+    "archive_sha256": "f1b781f39f7ce27dc7ecdce41a0211c94d725c696382e0155bb015f4910ddf69",
+    "run_id": 47624028778,
+    "job_id": 146001967700,
+    "source_commit": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d",
+    "archive_name": "q151-extension-47624028778-1-contact-H080-fixed-sync-return310-three-peak-windows-12-Cartesian-directions"
+  },
+  "inputs": {
+    "manifest": {
+      "publication": "3dbaae4374672a9a34e785db13d56677519bdc93",
+      "path": "results/runs/47624028778/extension-1-contact-H080-fixed-sync-return310-three-peak-windows-12-Cartesian-directions/run.json",
+      "bytes": 7122,
+      "sha256": "630b142dd7c06d20170f77138639530afe096611cc8c3dbd114b6d21b7619067"
+    },
+    "field": {
+      "publication": "3dbaae4374672a9a34e785db13d56677519bdc93",
+      "path": "results/runs/47624028778/extension-1-contact-H080-fixed-sync-return310-three-peak-windows-12-Cartesian-directions/output/measured_return310_displacement_space_comparison.json",
+      "bytes": 28708,
+      "sha256": "993bac6bfe58a4ca129384130c8a90a442b9b771d4483e6a807c40f8b8ce4c90"
+    },
+    "terminal": {
+      "publication": "3dbaae4374672a9a34e785db13d56677519bdc93",
+      "path": "results/runs/47624028778/extension-1-contact-H080-fixed-sync-return310-three-peak-windows-12-Cartesian-directions/output/peak_field/terminal.json",
+      "bytes": 16177,
+      "sha256": "67703531dae2783f12e8c63f87fcadd98603c938313cfacd911f288d618d7b4a"
+    },
+    "progress": {
+      "publication": "3dbaae4374672a9a34e785db13d56677519bdc93",
+      "path": "results/runs/47624028778/extension-1-contact-H080-fixed-sync-return310-three-peak-windows-12-Cartesian-directions/output/peak_field/progress.json",
+      "bytes": 11332,
+      "sha256": "a4685467e65d4043a0bf53c2fe95f540e1e00b891be0988fcafe9bd41465d41f"
+    },
+    "request": {
+      "publication": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d",
+      "path": "parameters/contact_H080_fixed_sync_return310_three_measured_strain_peaks_12_displacements_4f20805d.json",
+      "bytes": 5803,
+      "sha256": "8d2d9a5982a38d6d189a701fbe537f14876efda8362ba1a677d9ee3edd047728"
+    },
+    "prior": {
+      "publication": "7b585555ff8131bebbbbb4e108908d596849a37f",
+      "path": "results/contact_H080_fixed_sync_return310_measured_seven_row_3584_spectrum_4f20805d.json",
+      "bytes": 6056,
+      "sha256": "045a2ddd52a1d44239127a1ce5e652635105a2a90ba97a6deeb5fa78e473e453"
+    }
+  }
+}
