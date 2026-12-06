@@ -1,0 +1,55 @@
+name: Solve the nonradial full stadium cap first velocity on three complete layouts
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-full-nonradial-stadium-cap-first-velocity-and-independent-material-audit.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        n: [96,128,192]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: five-complete-nonplanar-negative-curvature-belts
+          run-id: 47682881004
+          github-token: ${{ github.token }}
+          path: original
+      - uses: actions/download-artifact@v4
+        with:
+          name: five-complete-smooth-transverse-roof-spheres
+          run-id: 47685198633
+          github-token: ${{ github.token }}
+          path: closed
+      - name: Solve all free velocity components with the true phase derivative at the common belt
+        run: |
+          set -euo pipefail
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/bd8c05633dfba6d46899bd656c6bb3448e8f753a" -o belt.py
+          test "$(git hash-object belt.py)" = 'bd8c05633dfba6d46899bd656c6bb3448e8f753a'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/99bd17067e22087e4f8b7acc05d6142d259e991e" -o shell.py
+          test "$(git hash-object shell.py)" = '99bd17067e22087e4f8b7acc05d6142d259e991e'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/1df842a50df8642d187b1c86910a08ffd3a171f3" -o geometry.py
+          test "$(git hash-object geometry.py)" = '1df842a50df8642d187b1c86910a08ffd3a171f3'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/69197b4f93f6cb67a3410977debf43604d84a87d" -o solve.py
+          test "$(git hash-object solve.py)" = '69197b4f93f6cb67a3410977debf43604d84a87d'
+          python -m pip install --quiet scipy numpy python-flint
+          python -u solve.py original closed ${{ matrix.n }} output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: entire-nonradial-cap-speed-and-stress-${{ matrix.n }}
+          path: output
+          retention-days: 45
