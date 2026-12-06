@@ -1,0 +1,18 @@
+{
+  "readCommit": "480d0d81955e588080ffb789b576b6b5e3bd56f4",
+  "rules": [
+    "b9484a599d60e395cafa7258690df32bca330fc2",
+    "7e2b93d66ee7dc61b0962cd6f2545dceb01daf12"
+  ],
+  "run": "47718005550",
+  "physicalCache": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb",
+  "clockArtifact": 16009714893,
+  "bounds": {
+    "initial": [
+      1.2512536436164091e-05,
+      2.836033727931616e-06
+    ],
+    "reference": 0.012990470128862465,
+    "qmid": 2.651250141515934
+  }
+}
