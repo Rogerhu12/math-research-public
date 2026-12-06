@@ -58,7 +58,7 @@ def score(states,B):
     return (pk+1.2*rm+.12*max(0.,bk-B),pk,float(rm),bk)
 
 
-def correct(D,motion,c,times,Amax,B,cfg):
+def correct(D,motion,c,times,Amax,B,cfg,checkpoint):
     exact=lambda a:np.stack([old.constraint(v,D.ang,Amax*t) for v,t in zip(a,motion.nodes)])
     c=exact(c);rec=[]
     for iteration in range(cfg['iterations']):
@@ -102,7 +102,9 @@ def correct(D,motion,c,times,Amax,B,cfg):
                 if s[0]<sc[0]*(1-2e-8) and (best is None or s[0]<best[0]):
                     best=(s[0],cc,alpha)
             if best is not None:
-                _,c,hist['gain']=best;break
+                _,c,hist['gain']=best
+                checkpoint(c,rec)
+                break
         else:break
     return c,rec
 
@@ -173,7 +175,14 @@ def run(cfg,out):
     validation=float(abs(pred-actual).max()/(1+abs(pred).max()))
     if validation>1e-6:raise ValueError(('joint time-space tangent derivative',validation))
     initial_scores=score([state(D,motion,c,t,Bmax,False) for t in times],Bmax)
-    c,iterations=correct(D,motion,c,times,A,Bmax-cfg['curvature_guard'],cfg)
+    def checkpoint(values,iterations):
+        k=len(iterations)
+        np.savez_compressed(out/f'accepted-complete-time-polynomial-{k}.npz',coef=values,knots=B.knots,
+                            modes=old.MODES,t=motion.nodes)
+        (out/'accepted-progress.json').write_text(json.dumps(iterations,allow_nan=False)+'\n')
+        print('RETAINED_WHOLE_SPACETIME_POLYNOMIAL',k,iterations[-1] if k else initial_scores,flush=True)
+    checkpoint(c,[])
+    c,iterations=correct(D,motion,c,times,A,Bmax-cfg['curvature_guard'],cfg,checkpoint)
     held=[]
     XX=V.world(np.zeros_like(D.ang))[0].reshape(-1,3)
     for timeslot in np.linspace(0,1,17)[1:]:
