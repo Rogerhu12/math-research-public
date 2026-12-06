@@ -1,0 +1,60 @@
+{
+  "schema": "direct-mobius-full-scalar-residual-observation-v1",
+  "status": "Floating full angular polynomial calculation at sampled radial positions; no continuous or exact-zero certificate.",
+  "input": "e47da4b53c863bc2fb1ed6a0c028c6d75780f16f",
+  "observer": "7d5867dc8b01b525d98dd34fe134f10349832bad",
+  "frozenH": "6559f1686519fe6917115c7b551842f7a96cff7f",
+  "kw": "60f01ae2ba10418eabc421f5887977bb13f8a8f1",
+  "quadrature": {
+    "radial": 4,
+    "angles": 137,
+    "extraTimes": "All exact-metric piece boundaries, both main roots and 41 evenly spaced points over T=[.02632,.02832]."
+  },
+  "results": [
+    {
+      "metric": "old-design-observer",
+      "count": 3288,
+      "maxF": 0.02163135314646759,
+      "minW": 0.647073030130447,
+      "maxBtt": -0.46054555789967694,
+      "maxShape": 5.158429132544612,
+      "integral": 0.0009997532955400828,
+      "peak": {
+        "i": 145,
+        "t": 0.25,
+        "w": 1.0016385059833566,
+        "k": 0.13270756885912924,
+        "sampledF": 0.021630122521306444,
+        "angularInterpolationFee": 0.0000012306251611479517
+      }
+    },
+    {
+      "metric": "R487-floating-evaluator-with-unresampled-ordinal-transfer",
+      "eta": 0.0000064319107820898225,
+      "count": 3281,
+      "maxF": 0.10844621563550763,
+      "minW": 0.6470742618971953,
+      "maxBtt": -0.46055034059539346,
+      "maxShape": 5.15841299532445,
+      "integral": 0.004515206344540093,
+      "peak": {
+        "i": 149,
+        "t": 0.75,
+        "w": 1.0160645963549877,
+        "k": -0.42075009977099775,
+        "sampledF": 0.10835019038607463,
+        "angularInterpolationFee": 0.00009602524943299562
+      }
+    }
+  ],
+  "transferFinding": {
+    "maxNodeTimeChange": 0.000012641528980950056,
+    "atNode": 285,
+    "maxUChange": 0.00008694968473031695,
+    "maxKChange": 0.001059243516624342,
+    "maxWChange": 0.000013204652751896973,
+    "interpretation": "The second calculation deliberately observes the direct ordinal transfer. The old varying-gamma mesh and the frozen fixed-time amplitude column are different material clocks. It does not contradict the tiny baseline eta=0 metric comparison and cannot inherit the old finite BVP residual. Resampling by actual conformal time or a fresh same-metric solve is necessary."
+  },
+  "nextInput": "A separate 847-panel/46-mode R487 solve and its own bidirectional physical scalar, with independently frozen times and coefficients.",
+  "failureRecord": "06:42 UTC V8 replacement occurred after both observations completed but before this short receipt was saved. All source, scalar input and harmonic input commits were already durable; these exact displayed results are recorded without rerunning the observation."
+}
