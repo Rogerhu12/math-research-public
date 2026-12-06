@@ -130,6 +130,8 @@ R415–418 的有限真实开像及保已配头降整个加权尾、R420/421 的
 
 [R473](results/R473-a-threefold-gripped-polar-disk-with-all-angular-matching-rows.md) 已另构造C3的真Hu模型及全模正极孔接：径向profile重新为 $2\mathbb N\cup3\mathbb N$ 选择，新增奇频中央谱隙>.16，辅助j2保留用于connector；完整3,6,9…及mean全部匹配。任意固定C3正规正极的非径向部分为 $O(r^3)$，故可插入真平开握并在固定外环光滑收敛。该外Cauchy没有被原封保持，后续闭合仍是额外问题。宏观m3候选继续求解；两个极若都插握，必须在同一个完整闭合修正中同时完成，并同时证明固定区直径和全时几何。
 
+[R475](results/R475-an-effective-high-frequency-arithmetic-gate-with-the-subprincipal-phase.md) 已给所选二次无理返回角的有效全高算术门：完整次主相位b/j与半整数格(2Z+1)/(4√5)有距离η，且余项R/j²受控时，显式J之后全部divisor≥2η/j；两阶平滑余项和真低Schur另行支付。此条件定理未授旧分段k输入的Maslov相位、FIO正常形、实际b或闭解。
+
 ## 5. 保留但不重复的其他路线
 
 R424–429/R432 的旧二模非脐盘已有真平肩、完整像斜差 $>.405$ 和全盘 $.1812$ 法球。它不能与新四模脐盘混用极点和孔接合。其真实补帽仍是一条可行替代问题。

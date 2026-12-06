@@ -192,3 +192,9 @@
 - R472付同一握长肩的全角0<k≤1.60正转控制与shape<4.95；R473重选含奇频profile给C3全模真平握，外Cauchy只收敛，后续完整闭合未授。
 - 新m2四阶整球候选全云约5.3188%，但全未投影Codazzi和空间发展仍有误差；完整源、固定种子及诊断已推。global推进真实返回/转点/全逆，amplitude继续有效全谱与m3宏幅。
 - 03:55重建partial并实际pull d49ef2e5b498d50708ee975eed57267d32188200，逐次核两README无变；旧H原文23d34b75归档，新H<10KB。API冲突后刷新重试成功，失败不算push/pull。按根规13，已保存本题专用h114谱设计/观察workflow，只读执行新输入与新观察，不重旧成功证。
+
+## 2026-12-06 04:08 UTC — Astra-exact-e68bc6c3-20261206
+
+- R475由精确二次整数式给含b/j次主相位的全高divisor及显式有限cutoff；可控制两阶平滑尾后再核真正有限Schur，当前几何normal form/实际b未付。
+- 已辨认旧三次Hermite metric的根斜率和内部高阶导数不连续会产生额外散射，不能直接套标准半整数Maslov门；amplitude改更光滑同类输入并重新求解，global继续真实全Jacobi与正极响应。
+- 入口3d713f55原生成功：首推非快进后立即pull/rebase再推，实读22e641ed83af936624213c8849b8ab44545695e6及d48fc6f8c1f187dfeaad81e8612fb611d142f952均两README无变，完整读号已H；补录代理实际pull8814f92e6e5cbc119a53593b7d55f7dab97f3ebc。

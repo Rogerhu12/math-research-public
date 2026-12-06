@@ -268,3 +268,5 @@
 - [R472. 同一握负肩的宽正曲率转向控制](results/R472-a-certified-wide-positive-curvature-control-at-the-actual-gripped-shoulder.md)：全实际末口可接任意0<k≤1.60的充分薄正层，全下盘shape<4.95并保>.343见证；未产生上帽匹配。
 
 - [R473. 三重对称正极的全模真平握](results/R473-a-threefold-gripped-polar-disk-with-all-angular-matching-rows.md)：重新选含奇频的Hu径向profile，真C3全模/mean孔接及外环光滑收敛；固定外Cauchy、第二握和同一完整闭合仍另付。
+
+- [R475](results/R475-an-effective-high-frequency-arithmetic-gate-with-the-subprincipal-phase.md) 已给所选二次无理返回角的有效全高算术门：完整次主相位b/j与半整数格(2Z+1)/(4√5)有距离η，且余项R/j²受控时，显式J之后全部divisor≥2η/j；两阶平滑余项和真低Schur另行支付。此条件定理未授旧分段k输入的Maslov相位、FIO正常形、实际b或闭解。
