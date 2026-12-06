@@ -84,3 +84,23 @@ t²=d_*(j−1728) 是有理二号直线，w:t↦−t。令 X 为此直线与 X�
 该约束的对象是指定原 E 的节点上的**全部**全球有理点。一般尚无在这个同一节点具有大阶坐标的全球有理点；仅知别处的秩或某一类群 Fourier 分量不决定 (1)。没有证明所有 E 不存在。
 
 一手出处：Jordan–Ribet–Scholl, *Modular curves and Néron models of generalized Jacobians*, Cor. 1.18(a), https://arxiv.org/abs/2207.13203 。Lichtenbaum, *Duality theorems for curves over p-adic fields*, Invent. Math. 7 (1969), 120–136，https://doi.org/10.1007/BF01389795 。R1982 的图模型与 R1986 的 Newton 分组按上文的实际完整 p 线域使用。
+
+## 4. 有限 Selmer 的节点商
+
+令 m=ℓᵃ，M=A[m]，用 Jacobian 的主极化识别 M 和 Cartier 对偶。令 Sel_m 为全部地方 Kummer 线定义的原 Selmer，Sel_rel 保留 p 外的同一条件、在 p 取 H¹(Q_p,M) 全部，Sel_str 在 p 换为零。写 F_p=A(Q_p)/m，在 H¹(Q_p,M) 中用当地 Kummer 映射识别。§3 的 WC 类 γ∈H¹(Q,A)[m] 由乘 m 的 Kummer 长正合列提升为 \tilde γ∈H¹(Q,M)，它在每个 q≠p 真属当地 Kummer 像，故 \tilde γ∈Sel_rel。奇异局部化把它送到 H¹(Q_p,A)[m] 中式 (8) 的确切阶 m 字符。全球提升的歧义来自 A(Q)/m；它不会改变这一奇异局部化。
+
+对每个 s₀∈Sel_m，将其与 \tilde γ 用 Weil 配对作杯积。q≠p 时两项都属自正交 Kummer 像；p 项恰为当地 Selmer 点 s_{0,p}=δ_p⁻¹(loc_p s₀) 与 γ_p 的 Tate 配对。全球 Brauer 互反使此 p 项为零。这里用的是 Dogra–Le Fourn, *Quadratic Chabauty for modular curves and modular forms of rank one*, 附录 Prop.12 证明 (53) 后的互反等式；上面的 Kummer 杯积论证直接适用于每个 m，并不要求当地有限空间维数为1。
+
+于是原有限群的局部化余核
+\[
+        (A(\mathbf Q_p)/m)\big/\delta_p^{-1}\operatorname{loc}_p
+                   \operatorname{Sel}_m(A/\mathbf Q)
+             \ \twoheadrightarrow\ \mathbf Z/m
+\]
+有一个满的循环商。商映射为 \(\tfrac{4}{3}\iota_\ell(e_S([3]P))\)，其中除3在 m 初部解释；对恒等分量正是 (8)。正交关系亦可写为标准有限 Poitou–Tate 嵌套条件正合列
+\[
+ 0\to\operatorname{Sel}_m\to\operatorname{Sel}_{rel}
+ \to H^1(\mathbf Q_p,A)[m]\to \operatorname{Sel}_m^\vee
+ \to \operatorname{Sel}_{str}^\vee\to0 .
+\]
+因此该奇异局部的原循环子群确实提升到 Sel_rel/Sel_m。所用 H¹、Selmer 结构与 m 的幂数完全相同，无需 Sha 有限或 BSD。这里的单一 p 障碍可由全局 WC 类实现；它不能自行给出具有相反局部像的第二个 Selmer 类。论文原文 https://doi.org/10.1007/s00208-020-02112-3 。
