@@ -1,0 +1,20 @@
+{
+  "body": "H040",
+  "original_selection": {
+    "path": "parameters/H040_selected_full_amplitude_and_component_peak_material_fields_4f20805d.json",
+    "ref": "271b0d7956b6907a0337daeff3a8bef8b59ea63f",
+    "bytes": 8571,
+    "sha256": "58c2290e311f16f37722bf11bb5f4975e61f3590bcb6fdcbda3b7829dca0bca9"
+  },
+  "signed_original_inventory_sha256": "58fe6fd94af355a519f8da16d02329c4c13bd15cc52c856406fe67af698a92aa",
+  "operators": {
+    "scripts/amplitude_selected_positive_peak_fields_from_verified_source_shards_4f20805d.py": "05d4b42b8c26a577f76806568767bba408181d22197154df6acdf4c7dc093d6e",
+    "scripts/amplitude_saved_positive_peak_fields_and_same_source_work_4f20805d.py": "14e938bd04daf38c356dfbc120a320550f27a742eaae77a754ca8a35e4b628ae",
+    "scripts/amplitude_H040_H080_selected_fixed_curve_peak_controls_4f20805d.py": "c7586417f53ba34d7acd5a9f853c16db610b9686f12bb44a00f7ae7c72a1a2fd",
+    "scripts/amplitude_H010_H020_registered_wall_shared_material_sources_4f20805d.py": "96860b700812c99a40cd2c0199cb0025667cc30e34d322fa2a59a2e6cfc22f72",
+    "scripts/amplitude_H010_H020_registered_nonzero_curves_from_preserved_fields_4f20805d.py": "440c423fbd25ab60012630f81cf94c58613cd58285f1e036fe96ac6b0bf91938",
+    "scripts/amplitude_H020_fixed30_preserved_curve_fields_4f20805d.py": "c4f2982416efd0cad046e56505cd448a53a7f375c59c5e4155f052efdf70759f",
+    "scripts/amplitude_half_fields_shared_material_midpoint_sources_4f20805d.py": "7d104adca6617f23bc204f9b18d272bfc4a2ca439d48f3b5ce1c7ac0c3afd483",
+    "scripts/amplitude_H040_fixed_half0_two_surface_peaks_and_full_midpoint_border_4f20805d.py": "2f9a016895b88eda27c82ca5c851cb7d6bff5694d7b580b6b1d9b9e6c80a5c50"
+  }
+}
