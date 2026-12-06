@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1958：原CM碰撞理想与不依赖素数的分子支撑判据**：[R1958](results/R1958-original-CM-collision-ideals-and-prime-uniform-numerator-tests.md)：对任意原有理j=a/b及p>37异常，p分裂的CM序碰撞整数A=b^hH(a/b)满足p∤A；A上每个分裂素的真实次数一Frobenius主化其理想，迫所有支撑在A的范数一比的w_M次幂为1。两Eisenstein范数的分裂素支撑在a即迫p|n，合rad(n)|a或两个互素参数排全部p≡1mod3；另给Gaussian、−7及齐次版本。任意分母与高度，无全局CM表示假设；未证所有原分子满足支撑条件。
+
 - **R1957：原Sha整下降与Weber半指标的两素数判据**：[R1957](results/R1957-original-integral-Sha-descent-and-Weber-half-index-Euler-criterion.md)：原p≡11mod12的指定Sha与点格整下降到固定E₀及真实H₃p；实际Weber点当地非p倍恰由固定递推B_(p+1)/2(0,1) mod p检测。完整两辅助素数Euler下降证明全局Kummer非零即正向Selmer一维、共轭槽零，故半指标非零直接给原v*(J)=1；一个有限非零见证时为双向判据。模7证明全部半指标特征零非零，未证变化p的本原。原最大raw格另迫次数p+1实际域上Sha[p]含Fp²。
 
 - **R1956：原有理j的完整三进表与三整除九层单位**：[R1956](results/R1956-original-three-adic-normalizer-table-and-nine-level-units.md)：全部有理j在3处的非裂正规化子包含给必要充分表：p≡1mod3时排j≡270mod2187，另完整识别p≡7mod12的C₄行；p≡2mod3的正估值均当地可行。原p≡1mod12、整立方3|t时，九核全V上的三指定普通单位生成H₉，三处投射群恒D₂₄，四条幂零三商局部相同；正整支还迫t≡12mod243。无模四、二次域重合或分母全局假设替换，未付A_g[3]一致Selmer界。
