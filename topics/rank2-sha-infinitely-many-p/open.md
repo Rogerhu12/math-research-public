@@ -216,3 +216,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1192 后的原门
 
 [同一个Eisenstein整数上的原两环类对数](results/R1192-the-two-original-ring-class-logs-on-one-eisenstein-integer.md) 已登记。原标记已由同一个全局Eisenstein整数ab在两个惰素处读取，旧向量只在固定模数上变化。仍须证明这一个真实带权范数壳和在无穷研究p非零；固定整数W、普通Brandt邻接和复非零不直接给其模p混合二次项。
+
+
+## R1193 后的原门
+
+[原第一wild射线谱的统一高度下界](results/R1193-the-uniform-height-obstruction-for-the-true-first-wild-spectrum.md) 已登记。此实际下界排除用同一第一wild标量的RMS<1获得大p非零矛盾；它不排几何均值、较深层或真实rankzero源系数的迹。当前正在对原S/H3的同标记交叉谱证明有理中心迹的非零与小绝对值，尚未完成。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1193（已证明）**　[原第一wild射线谱的统一高度下界](results/R1193-the-uniform-height-obstruction-for-the-true-first-wild-spectrum.md)。原p²小球的tame对数B经任何允许的非零积分标量滤波及真实全共轭清分母后，RMS²至少(1−1/p)(1+2c_K²)。证明用原互补Gauss谱的全处整性、非挠性与K^ab上的统一高度下界。
+
 - **R1192（已证明）**　[同一个Eisenstein整数上的原两环类对数](results/R1192-the-two-original-ring-class-logs-on-one-eisenstein-integer.md)。原固定B可取判别式3的(K,−1)，极大序O_K+O_Kj范欧氏且类数一。原混合矩精确为1/48倍N(a)+N(b)=q1q2壳上固定整W与ℓ1(ab)ℓ2(ab)之和；全部右单位和原角度均保留。
 
 - **R1191（已证明）**　[四个真实来源的权一Mehler转换与CM权方向](results/R1191-the-four-real-sources-mehler-transform-and-two-cm-weight-directions.md)。原两源Hadamard乘积精确转为固定二元权一theta；两有序谐权在原CM标记一边恒零、一边恢复原主源。两普通Hida方向及双p轴给同一原Mellin导数的精确非零标量比较，实际差切向作为模形式非经典且非零。

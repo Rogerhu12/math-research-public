@@ -42,9 +42,11 @@ R1183–R1185 的唯一系数素位、同p多惰导子、rank-zero邻与原双lo
 
 - [R1192](results/R1192-the-two-original-ring-class-logs-on-one-eisenstein-integer.md)：原B=(K,−1)的类数一极大序给M_f=1/48Σ_(Na+Nb=q1q2)W(a+bj)ℓ1(ab)ℓ2(ab)；两个角度均读同一ab，指定和仍缺横向非零。
 
+- [R1193](results/R1193-the-uniform-height-obstruction-for-the-true-first-wild-spectrum.md)：第一wild真实积分谱的非挠K^ab高度给RMS²≥(1−1/p)(1+2c_K²)>1，故该标量RMS办法不闭；真实rankzero对偶迹不属此被排范围。
+
 ## 当前接续
 
-global继续整体完成门、同题进展与文献；原权一切向有固定有限CM检测，但邻点归还固定秩二Q曲线仍缺，现核真实四源和一次Hecke。arithmetic从原Eisenstein范数壳落实固定S3 theta卷积的二次项；projective转同一rankzero源的有理迹，固定全处分母已核，真实大小与非零仍待付。R1193第一wild层实际谱高度障碍根已复核。执行端重连/tmp副本失去，已再次tree:0恢复；main无R1192，使用保留核稿补交，每条即推。
+global继续整体完成门、邻题与文献，并准备固定24曲线的公开秩下界证书以核一次Hecke有限CM检测的真实族；arithmetic原范壳已化为唯一S3权一theta两扭的加法卷积，根核局部三符号与混合系数；projective原S/H3中心有理迹有固定全处分母，正核双源交叉量的U(2)有限状态及其有符号分布。R1192已于API恢复后补交ca0fd29e；执行端仍断连，继续保存稿并退避恢复实际pull。
 
 ## 公共计算回执
 
@@ -68,4 +70,4 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 - 公开最后成功实际 pull：2026-12-06 01:25 UTC前回收成功回执，读到 aabe128976d2a2fc03463cb725f6b3ed6e953e8c；根/题README与上一读点内容相同，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。R1192推送非快进后已立即重试pull/rebase，01:26执行端再断连，未取得最终成功回执，须先核main。
 - 私库最后确证实际pull：2026-12-06 01:22:02 UTC回收成功回执，f1a0bc79bef19c8c2b682a3dda59a9dac943a46d；根README blob仍 f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。
-- 本次API根/题规则核验：2026-12-06 01:31:31 UTC，读到20d39ce46fb561087a4ffce93f31e98665ec8361，hash仍同上。
+- 本次API根/题规则核验：2026-12-06 01:31:42 UTC，读到ca0fd29ee5474c6c272ea3a0ad0a34721b8e097f，hash仍同上。
