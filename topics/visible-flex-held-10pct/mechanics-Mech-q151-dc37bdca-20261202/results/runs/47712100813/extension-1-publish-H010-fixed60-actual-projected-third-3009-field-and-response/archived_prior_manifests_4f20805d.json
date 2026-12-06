@@ -1,0 +1,8 @@
+{
+  "source_commit": "1c875e169c3550a224a0b596896d2fb1b6234340",
+  "retained_current_manifest": "results/runs/47712100813/extension-1-publish-H010-fixed60-actual-projected-third-3009-field-and-response/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2597,
+  "tracked_directory_before_bytes": 199688064,
+  "registry_sha256": "72a128acb5b5765152a2355577391dd682e8890c032a70976fe9666705eb2a92"
+}
