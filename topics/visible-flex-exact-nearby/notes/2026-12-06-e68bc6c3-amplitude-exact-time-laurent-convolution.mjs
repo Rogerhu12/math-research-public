@@ -24,7 +24,10 @@ export function signedTimeLaurentConvolution(A,B){
  function encode(P,d){const z=Array((P.length-1)*n+d).fill(0n);for(let i=0;i<P.length;i++)for(let j=0;j<d;j++)z[i*n+j]=P[i][j];return pack(z,h);}
  const product=unpack(encode(A,na)*encode(B,nb),degree*n,h);return Array.from({length:degree},(_,i)=>product.slice(i*n,(i+1)*n));
 }
-export function complexTimeLaurentConvolution(Ar,Ai,Br,Bi){const add=(a,b)=>a.map((r,j)=>r.map((v,k)=>v+b[j][k])),
- X=signedTimeLaurentConvolution(Ar,Br),Y=signedTimeLaurentConvolution(Ai,Bi),Z=signedTimeLaurentConvolution(add(Ar,Ai),add(Br,Bi));
+export function complexTimeLaurentConvolution(Ar,Ai,Br,Bi){
+ const plus=(a,b)=>a.map((r,j)=>r.map((v,k)=>v+b[j][k])),z=a=>a.every(row=>row.every(x=>x===0n)),
+  X=signedTimeLaurentConvolution(Ar,Br),za=z(Ai),zb=z(Bi);
+ if(za||zb)return {re:X,im:za&&zb?X.map(row=>row.map(()=>0n)):signedTimeLaurentConvolution(za?Ar:Ai,za?Bi:Br)};
+ const Y=signedTimeLaurentConvolution(Ai,Bi),Z=signedTimeLaurentConvolution(plus(Ar,Ai),plus(Br,Bi));
  return {re:X.map((r,j)=>r.map((v,k)=>v-Y[j][k])),im:Z.map((r,j)=>r.map((v,k)=>v-X[j][k]-Y[j][k]))};
 }
