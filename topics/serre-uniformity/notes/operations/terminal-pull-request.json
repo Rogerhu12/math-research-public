@@ -1,5 +1,5 @@
 {
   "session": "Astra-serre-272e3495-20261206",
-  "requested_at_utc": "2026-12-06 22:09 UTC",
-  "reason": "Read-only partial clones and actual git pull --rebase after private local fetch invalid-index-pack/signal-9 failures; maintain hourly three-README checks during continued proof work."
+  "requested_at_utc": "2026-12-06 22:55 UTC",
+  "reason": "Read-only actual partial-clone git pull --rebase in both authorized repositories and verify all three README blobs before the hourly deadline; local runtime reconnecting and disk pressure do not suspend ongoing proofs."
 }
