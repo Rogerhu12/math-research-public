@@ -1,0 +1,68 @@
+name: Exact nearby full material two-cap Jacobi border
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68bc6c3-complete-material-border.yml'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-complete-material-ci.mjs'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  balanced:
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-scalar-sixth*.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-final-physical-turning-circles-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-scalar-harmonic-coordinate-checkpoint.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-46-scalar-one-odd-label.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.22.3'
+      - name: Check both repository rules and keep a read-only native main current
+        shell: bash
+        run: |
+          set -euo pipefail
+          check="$RUNNER_TEMP/material-rule-check"
+          git clone --filter=blob:none --depth=1 --branch main --no-checkout "$(git remote get-url origin)" "$check"
+          git -C "$check" sparse-checkout init --no-cone
+          printf '%s\n' '/README.md' '/topics/visible-flex-exact-nearby/README.md' | git -C "$check" sparse-checkout set --no-cone --stdin
+          git -C "$check" checkout main
+          cmp README.md "$check/README.md"
+          cmp topics/visible-flex-exact-nearby/README.md "$check/topics/visible-flex-exact-nearby/README.md"
+          git -C "$check" pull --ff-only --no-stat
+          cmp README.md "$check/README.md"
+          cmp topics/visible-flex-exact-nearby/README.md "$check/topics/visible-flex-exact-nearby/README.md"
+          echo "native main pull $(git -C "$check" rev-parse HEAD)"
+      - name: Price the continuous two-cap bordered problem
+        shell: bash
+        run: |
+          set -euo pipefail
+          check="$RUNNER_TEMP/material-rule-check"
+          pull_rules() {
+            local old now
+            old=$(git -C "$check" rev-parse HEAD)
+            git -C "$check" pull --ff-only --no-stat || return 1
+            now=$(git -C "$check" rev-parse HEAD)
+            git -C "$check" diff --exit-code "$old" "$now" -- README.md topics/visible-flex-exact-nearby/README.md || return 1
+            cmp README.md "$check/README.md" && cmp topics/visible-flex-exact-nearby/README.md "$check/topics/visible-flex-exact-nearby/README.md" || return 1
+            echo "native main pull $now; both README files checked"
+          }
+          node --expose-gc --max-old-space-size=12500 topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-complete-material-ci.mjs "$RUNNER_TEMP/balanced-scalar" &
+          calc=$!
+          (while sleep 2400; do if ! pull_rules; then kill "$calc" 2>/dev/null || true; exit 1; fi; done) &
+          watcher=$!
+          status=0
+          wait "$calc" || status=$?
+          kill "$watcher" 2>/dev/null || true
+          pull_rules
+          exit "$status"

@@ -9,8 +9,8 @@ function bandMatrix(n,w){
  }
  return {n,w,a,error,put};
 }
-export function centralElementAssembly(grid,m,projector,complexBounds=[25,5,200,3000]){
- const ne=grid.length-1,e=m+1,n=(ne-1)*e,band=2*e-1,lo=bandMatrix(n,band),hi=bandMatrix(n,band),mass=bandMatrix(n,band),seen=new Uint8Array(ne),
+export function centralElementAssembly(grid,m,projector,complexBounds=[25,5,200,3000],options={}){
+ const ne=grid.length-1,e=m+1,free=options.freeBoundary===true,n=(free?ne+1:ne-1)*e,band=2*e-1,lo=bandMatrix(n,band),hi=bandMatrix(n,band),mass=bandMatrix(n,band),seen=new Uint8Array(ne),
   tail=projector.tailQ128[2*m],eg=BigInt(2*e)*tail,gram=ONE+eg,nu=[3,3,3,3],c0=I('.01348')[0],maxima={d:0n,st:0n,tt:0n,V:0n,bd:0n,bt:0n,bv:0n},integrated={d:0n,st:0n,tt:0n,V:0n};
  let minH=1,hmax=0;
  function element(idx,samples){
@@ -25,7 +25,7 @@ export function centralElementAssembly(grid,m,projector,complexBounds=[25,5,200,
   const [de,se,ge,ve]=eps,[ds,ss,gs,vs]=sz,M=BigInt(m),kd=de+cd(5n*M*hU*ss,2n*ONE)+cd(h2[1]*(9n*M*M*gs+vs),6n*ONE),kt=se+mx(M*hU,gs),kv=cd(hU*vs,3n*ONE),
    bD=cd(3n*kd*kd,c0),bT=cd(3n*kt*kt,c0),bV=cd(3n*kv*kv,c0),scale=(x,j)=>mul(I(j),x),hal=x=>div(x,two),H=ints;
   for(const [key,val] of [['d',de],['st',se],['tt',ge],['V',ve],['bd',bD],['bt',bT],['bv',bV]]){maxima[key]=max(maxima[key],val);if(key in integrated)integrated[key]+=mx(hU,val);}
-  const left=idx*e-e,right=idx*e;for(let i=0;i<e;i++)for(let j=0;j<e;j++){
+  const left=(free?idx:idx-1)*e,right=left+e;for(let i=0;i<e;i++)for(let j=0;j<e;j++){
    const dif=Math.abs(i-j),sum=i+j,D=hal(add(H[0][dif],H[0][sum])),A=hal(add(H[3][dif],H[3][sum])),
     C=add(A,hal(scale(sub(H[2][dif],H[2][sum]),9*i*j))),
     B=(k,l)=>hal(scale(add(H[1][k+l],scale(H[1][Math.abs(k-l)],Math.sign(l-k))),-3*l)),bij=B(i,j),bji=B(j,i),
@@ -39,6 +39,7 @@ export function centralElementAssembly(grid,m,projector,complexBounds=[25,5,200,
    apply(lo,de+se+bD,ge+se+bT,ve+bV,-1);apply(hi,de+se,ge+se,ve,1);
    if(i===j){const d=mul(inner,invh),v=mul(mul(h,inner),I(1+9*i*i)),diag=div(v,I(3)),cross=div(v,I(6));mass.put(left+i,left+i,add(d,diag));mass.put(right+i,right+i,add(d,diag));mass.put(right+i,left+i,sub(cross,d));}
   }
+  return {bubble:max(bD,bT,bV),c0};
  }
  function finish(){if(seen.some(x=>x!==1))throw Error('incomplete cell coverage');return {lo,hi,mass,minH,hmax,n,e,ne,maxima:Object.fromEntries(Object.entries(maxima).map(([k,v])=>[k,upper(v)])),integrated:Object.fromEntries(Object.entries(integrated).map(([k,v])=>[k,upper(v)]))};}
  return {element,finish};

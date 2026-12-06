@@ -1,3 +1,4 @@
+import {physicalPhaseControl} from './2026-12-06-e68bc6c3-R487-low-schur-physical-curvature-column.mjs';
 import {pairedFieldPrimitives} from './2026-12-06-e68bc6c3-R487-low-schur-paired-balanced-fields.mjs';
 import {physicalGalerkinWeights} from './2026-12-06-e68bc6c3-R487-low-schur-true-physical-projection.mjs';
 const {ONE,I,as,fd,cd,add,sub,mul,neg,div,sq,zero,one,two,hull,ep,min,max}=pairedFieldPrimitives();
@@ -36,22 +37,38 @@ export function trueAngularWeakRows(maxMode,halfNodes=512,strip='.045'){
    widths=closedAngularCells?fields.map(row=>mul(distance,[0n,row.reduce((s,v,j)=>s+BigInt(j)*intervalMax(v),0n)])[1]):null;
   for(let i=0;i<=halfNodes;i++)inspect(i,prepared.map((v,k)=>dots(v,i,k===2||k===4)),widths);
  }
- function rows({l,r,endTime,coeff,metric,complexBounds,type,border,pointsOnly=false}){
-  const w=metric.w,u=metric.u,k=metric.k,w2=sq(w),K=div(k,w2),arrays=normalizedFields(coeff,metric).map(prep),
-   t=[as(l)[0],as(r)[1]],tS=mul(I(4),sub(t,I('.25'))),tN=mul(I(4),sub(sub(as(endTime),I('.25')),t)),chi=mul(cutoff(tS),cutoff(tN)),points=Array.from({length:border?6:4},()=>[]),hc=border?.harmonic(l,r);
+ let harmonicCos=null;const tanhCache=new Map(),tanhStep=ONE/1024n;
+ function tabulatedTanh(v){const idx=fd(v,tanhStep),rem=v-idx*tanhStep;function exact(j){if(tanhCache.has(j))return tanhCache.get(j);const x=j*tanhStep,t=ep(-2n*abs(x)),u=div(sub(one,t),add(one,t)),z=x<0n?neg(u):u;tanhCache.set(j,z);return z;}
+  const u=exact(idx),w=exact(idx+1n),f=div([rem,rem],[tanhStep,tanhStep]),z=add(u,mul(f,sub(w,u))),eps=ONE/(8n*1024n*1024n)+1n;return [z[0]-eps,z[1]+eps];}
+ function rows({l,r,endTime,coeff,metric,complexBounds,type,border,pointsOnly=false,cellObserver=null}){
+  const w=metric.w,u=metric.u,k=metric.k,w2=sq(w),K=div(k,w2),fields=normalizedFields(coeff,metric),arrays=fields.map(prep),
+   cellWidths=cellObserver?fields.map(row=>mul(div(I('3.141592653589794'),I(2*halfNodes)),[0n,row.reduce((s,v,k)=>s+BigInt(k)*intervalMax(v),0n)])[1]):null,
+   t=[as(l)[0],as(r)[1]],tS=mul(I(4),sub(t,I('.25'))),tN=mul(I(4),sub(sub(as(endTime),I('.25')),t)),chi=mul(cutoff(tS),cutoff(tN)),points=Array.from({length:border?.materialWeak?9:border?6:4},()=>[]),hc=border?.harmonic(l,r),ph=border?.materialWeak?physicalPhaseControl(t):null;
   for(let j=0;j<=halfNodes;j++){
-   const [h,P,Q,X,Y,Z0]=arrays.map((a,k)=>dots(a,j,k===2||k===4)),W0=sub(mul(two,h),add(sq(P),sq(Q))),W=type?[max(W0[0],as(type.Wlower)[0]),W0[1]]:W0,Z=type?[Z0[0],min(Z0[1],-as(type.minusBttLower)[0])]:Z0;
+   const raw=arrays.map((a,k)=>dots(a,j,k===2||k===4)),clip=(q,t)=>{const z=[max(q[0],t[0]),min(q[1],t[1])];if(z[0]>z[1])throw Error('disjoint genuine field prices');return z;},
+    [h,P,Q,X,Y,Z0]=type?.jetBounds?raw.map((v,k)=>clip(v,type.jetBounds[k])):raw,W0=sub(mul(two,h),add(sq(P),sq(Q))),W=type?[max(W0[0],as(type.Wlower)[0]),W0[1]]:W0,Z=type?[Z0[0],min(Z0[1],-as(type.minusBttLower)[0])]:Z0;
+   if(cellObserver)cellObserver(raw.map((v,k)=>[v[0]-cellWidths[k],v[1]+cellWidths[k]]));
    if(W[0]<=0n||Z[1]>=0n||W[0]>W[1]||Z[0]>Z[1])throw Error('loss of genuine scalar type on angular node '+j+' at '+l);
-   const fac=div(one,mul(W,rt(W))),F=sub(sub(mul(X,Z),sq(Y)),mul(K,W)),V=mul(fac,add(mul(two,k),div(mul(I(3),mul(w2,F)),W)));
+   const fac=div(one,mul(W,rt(W))),F0=sub(sub(mul(X,Z),sq(Y)),mul(K,W)),F=type?.residualUpper?[max(F0[0],-type.residualUpper),min(F0[1],type.residualUpper)]:F0;
+   if(F[0]>F[1])throw Error('incompatible continuous residual and angular enclosure');
+   const V=mul(fac,add(mul(two,k),div(mul(I(3),mul(w2,F)),W)));
    if(border){
     const g=metric.amplitudeLogDerivative,c1=metric.c,dk=neg(metric.dc),dw=mul(mul(two,g),add(sq(P),sq(Q))),
      ds=sub(neg(mul(mul(two,g),add(X,one))),div(mul(c1,P),w)),dt=add(neg(mul(mul(two,g),add(Z,one))),div(mul(c1,P),w)),db=sub(neg(mul(mul(two,g),Y)),div(mul(c1,Q),w)),
      df=sub(sub(add(mul(ds,Z),mul(dt,X)),mul(two,mul(Y,db))),add(div(mul(sub(dk,mul(two,mul(g,k))),W),w2),mul(K,dw)));
-    let arg=neg(as(border.normalization.center));for(let i=0;i<hc.length;i++)arg=add(arg,mul(hc[i],project.physicalCosine(j,i)));
+    if(!harmonicCos||harmonicCos[0].length!==hc.length)harmonicCos=Array.from({length:halfNodes+1},(_,q)=>Array.from({length:hc.length},(_,i)=>project.physicalCosine(q,i)));
+    let arg=neg(as(border.normalization.center));for(let i=0;i<hc.length;i++)arg=add(arg,mul(hc[i],harmonicCos[j][i]));
     function tanhPoint(v){const t=ep(-2n*abs(v)),u=div(sub(one,t),add(one,t));return v<0n?neg(u):u;}
-    const th=[tanhPoint(arg[0])[0],tanhPoint(arg[1])[1]],facKW=div(mul(I(-2),as(border.normalization.A)),as(border.normalization.reference)),zeta=mul(mul(facKW,chi),th),
+    const th=border.materialWeak?[tabulatedTanh(arg[0])[0],tabulatedTanh(arg[1])[1]]:[tanhPoint(arg[0])[0],tanhPoint(arg[1])[1]],facKW=div(mul(I(-2),as(border.normalization.A)),as(border.normalization.reference)),zeta=mul(mul(facKW,chi),th),
      kw=neg(div(mul(w2,mul(rt(W),zeta)),mul(I(4),sq(h)))),eta=add(neg(mul(mul(w2,fac),add(df,mul(F,sub(mul(two,g),div(mul(I('1.5'),dw),W)))))),mul(mul(as(border.lambdaKW),kw),add(mul(two,g),div(dw,mul(two,W)))));
-    points[4].push(eta);points[5].push(kw);
+    if(border.materialWeak){
+      const gd=div(c1,rt(W)),det=add(mul(K,W),F),
+       f0=add(mul(mul(w2,fac),add(add(mul(mul(two,g),add(det,add(X,Z))),mul(add(K,div(mul(I('1.5'),F),W)),dw)),div(mul(c1,sub(mul(P,Z),mul(Q,Y))),w))),mul(mul(as(border.lambdaKW),kw),add(mul(two,g),div(dw,mul(two,W)))));
+      points[4].push(neg(gd));points[5].push(neg(f0));points[6].push(neg(kw));
+      const [hg,hd]=ph,dwh=mul(mul(two,hg),add(sq(P),sq(Q))),gdh=div(hd,rt(W)),
+       fh=add(mul(mul(w2,fac),add(add(mul(mul(two,hg),add(det,add(X,Z))),mul(add(K,div(mul(I('1.5'),F),W)),dwh)),div(mul(hd,sub(mul(P,Z),mul(Q,Y))),w))),mul(mul(as(border.lambdaKW),kw),add(mul(two,hg),div(dwh,mul(two,W)))));
+      points[7].push(neg(gdh));points[8].push(neg(fh));
+    }else{points[4].push(eta);points[5].push(kw);}
    }
    points[0].push(mul(Z,fac));points[1].push(neg(mul(Y,fac)));points[2].push(mul(sub(X,div(mul(chi,F),Z)),fac));points[3].push(V);
   }
