@@ -7637,6 +7637,14 @@
       "producer_script": "read_H080_soft_sync_two_hand_releases_and_H020_free_actual_stops_4f20805d.py"
     },
     {
+      "path": "results/runs/47618942986/extension-1-H060-common-zero-from-actual-iteration82-signed-source-and-BFGS/run.json",
+      "bytes": 14187,
+      "sha256": "7795bc58032a47bb945b95614a47530983f58f46c6d8540e380b2342c4198c23",
+      "git_blob": "cfb99e90dad5d76d7871e770bb2c656c09af6e45",
+      "source_commit": "6b5646b03f3c0257bbf8cde0d197c00316ccafbe",
+      "producer_script": "amplitude_H060_zero_82_direct_signed_resume_4f20805d.py"
+    },
+    {
       "path": "results/runs/47618942986/extension-1-read-three-original-223-234-grip-archives-and-real-stops/run.json",
       "bytes": 1887,
       "sha256": "c8455e9f91ae66c7c3a2fa0ae5fc8c5adf563a0beb1e8de9b8b08eb6e9591ac0",

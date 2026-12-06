@@ -1,0 +1,8 @@
+{
+  "source_commit": "6b5646b03f3c0257bbf8cde0d197c00316ccafbe",
+  "retained_current_manifest": "results/runs/47624028778/extension-1-read-H080-actual-70-to90-fine-steps-and-independent-8192-free270/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 14187,
+  "tracked_directory_before_bytes": 199619786,
+  "registry_sha256": "57fa292ac7cabf6aeeb68872f6778c4afdefe4828b2ed06902a1519af27c33e6"
+}
