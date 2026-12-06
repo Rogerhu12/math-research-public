@@ -1,0 +1,22 @@
+name: Smaller saddle curtain and upper fan external balls
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-smaller-saddle-planar-circles-and-fans-against-the-lower-core-20261206.json'
+jobs:
+  directed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install interval arithmetic
+        run: |
+          python -m pip install --only-binary=:all: python-flint numpy
+      - name: Exhaust the new angular domains
+        run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_all_curtain_circles_and_upper_fan_balls_of_the_smaller_saddle_window.py' 'topics/visible-flex-new-mechanism/computations/r940-smaller-saddle-planar-circles-and-fans-against-the-lower-core-20261206.json' smaller-saddle-exterior
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: smaller-saddle-exterior
+          path: smaller-saddle-exterior
