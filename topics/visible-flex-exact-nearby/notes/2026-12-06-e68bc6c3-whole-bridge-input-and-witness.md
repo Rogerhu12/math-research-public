@@ -59,3 +59,24 @@ Y' = -V Y_theta - V_theta - u (V²+k exp(-2Y)),
 V' = -V V_theta + k exp(-2Y)Y_theta + u V(1+V²+k exp(-2Y)).
 ```
 Prescribing the measured full `Q` by its projected logarithm at the lower end and `V=0` at the planar waist gives one condition per boundary degree. The predicted `P` must still match the actual lower `P`. With the 1.50/1.80354447 input and twelve harmonics, constant positive turns at `k=1.5,4,7` reached the complete prescribed boundary interpolation in the finite solver. They gave `(P4,P8)` near `(.639,-1.395), (.822,-1.955), (.874,-2.313)`, compared with the measured `(.438,.0455)`. To replay, produce the port JSON above with `1.50 1.8035444716250992 .55` and run the collocation script with that filename and the desired positive `k`. The waist mean curvature was about 1.12 to 1.15. These finite equations do not certify a periodic spatial surface. They show that a small linear phase defect should be checked against the full finite-amplitude field before attempting an enclosure.
+
+## Physical cost of switching the radial curvature at the actual port
+
+Let `L` be a proposed bound on the physical absolute principal curvature. At material radius `w` with `Q>0`, a positive value of `k` makes the matrix with rows `(S,P),(P,Q)` positive definite, where `S=(P²+k)/Q`. Put `M=wL`. When `M>Q`, its largest eigenvalue is at most `M` exactly when
+```text
+k <= M (Q - P²/(M-Q)).
+```
+This follows from the determinant of `M I - [[S,P],[P,Q]]`. If `Q>M`, the bound is impossible. If `Q=M`, it requires `P=0` and `k<=M²`. Thus a point with small `Q`, or a point where `Q` is close to `M`, can limit a proposed turn even when the incoming negative stage was thin. For a smooth change of `k` the traces evolve and the bound must be checked on the continuing surface.
+
+The following are minima over 1024 angular samples on each actual numerical endpoint, using 1024 characteristic labels and 48 radial cuts in each piece. They are diagnostic samples of the complete angular field; they do not enclose its continuum minimum. In these rows `0<Q<M` at all retained angles. The last two rows use stronger, shorter second negative pieces. At the first of those two ends the independent 512-label, 512-angle, 32-cut evaluation gave .83722 at `L=5.553`. The script optionally accepts the label/angle count and radial cut count after the output filename.
+
+| first cut | terminal cut | second parameter | maximum sampled `k` allowed at all nodes for `L=5.553` | for `L=1/(.03·5.74)` | for `L=1/(.03·5.4)` |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 1.50 | 1.8035444716250992 | .55 | .61034 | .64515 | .69521 |
+| 1.58 | 1.76491 | .55 | .67614 | .71526 | .77152 |
+| 1.67 | 1.79 | .48 | 1.01910 | 1.06575 | 1.13286 |
+| 1.67 | 1.701165713 | .90 | .83772 | .87607 | .93124 |
+| 1.71 | 1.744224630 | .90 | .79747 | .83399 | .88653 |
+
+On the 1.67 to 1.701165713 endpoint a 512-label full physical angular solve gives `(P4,P8,P12)=(.30649,-.14625,-.07860)`, `(Q4,Q8)=(-1.32245,1.15965)` and a second-stage peak physical curvature of about 4.7584. The first stage ends at the established R456 radius. The short second stage, the full physical collar that follows, and all of the actual closed geometry still need certification. At 1.71 to 1.744224630 the corresponding low mixed pair is about `(.33398,-.18442)` with a peak about 4.9494 on the second shoulder. The latter choice also extends the original first shoulder beyond 1.67.
+
