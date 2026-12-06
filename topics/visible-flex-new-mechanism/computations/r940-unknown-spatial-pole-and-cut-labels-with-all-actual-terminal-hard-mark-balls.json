@@ -1,0 +1,20 @@
+{
+  "source": "5bdf6c9e25ece57624a53aefd3b96b9d35933011",
+  "phase": 0.95,
+  "initial_metric": "strongcut d=.18",
+  "physical_radius": 0.94634,
+  "relative_metric_error": 0.000001,
+  "terminal_variable": "three real Cartesian coordinates and independent squared radius over a second-order-cone epigraph",
+  "free_sites": 122,
+  "reference_path_stations": [
+    32,
+    64
+  ],
+  "input_scalar_worlds_as_comparisons_only": [
+    16011977451,
+    16013855143,
+    16013921760,
+    16014700053,
+    16013949111
+  ]
+}
