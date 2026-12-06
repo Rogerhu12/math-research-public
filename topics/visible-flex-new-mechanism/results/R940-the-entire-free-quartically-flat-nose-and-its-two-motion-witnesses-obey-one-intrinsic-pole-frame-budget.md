@@ -73,3 +73,21 @@ A minimizing geodesic on the closed terminal surface has unit tangent turning sp
  r[f(\alpha_0)+f(\alpha_1)]>U
 \]
 over the entire cell. The same necessary inequality holds when \(w\) is shorter than a unit vector and both inclinations are computed from its unrescaled scalar products: for positive projection use the unit direction and monotonicity of the angle losses, while nonpositive projection cannot violate the test since \(U\ge\pi r\). This test concerns the fixed exact metric and its continuously oriented positive cap. Only a separating cell inequality rules a twist out.
+
+
+## Terminal window for the actual prescribed pair
+
+For the prescribed terminal yaw \(2.38\) and vertical shift \(-0.96\), with the original binary parameters and necessary radius \(r=.9669\), there are **226 excluded complete twist cells out of 256**. Numbering the cells by \(j=0,\ldots,255\) and the angle intervals by \(2\pi[j,j+1]/256\), the remaining cells are \(0,\ldots,13\) and \(240,\ldots,255\). Any exact family in this class must have a pole comparison pose in
+\[
+ \boxed{-\pi/8\ \le\ \beta\ \le\ 7\pi/64\pmod{2\pi}.}
+\]
+This interval includes the prescribed rigid orientation. Its necessity places no existence guarantee on any angle within it. The comparison allowed the full positive cap to bend and used 36 planar entrance marks and 972 true cap sites. The marked chord length exceeds .708075185957 and the shared extra normal angle is below .073494467. The proof of each removed cell uses outward arithmetic on the whole cell after selecting a candidate source, target and projection direction.
+
+Run 47623048526 stopped at a name collision during the first scalar direction conversion and wrote no artifact. Run 47628336959, job 146014837346, persisted the original directed integer graph and all predecessor checks in Actions artifact 15977589911, 1673114 bytes, SHA256 9db7eca2b09cd9dcd1108cfae2679c4d931b71646ac96ae342200621d22717b2. Its finite angle selector encountered a nonfinite norm at a coincident anchor and returned no usable separation. Run 47628567899, job 146015568578, reused the saved graph. Source af8a4981548b51a34b6237fda8a5ffde09d5108a encloses each componentwise norm between two separately evaluated nonnegative square roots and checks the complete numerical selector is finite before verifying the selected inequalities. Its 256 cell results occupy artifact 15978961704, 3235 bytes, SHA256 5d85508183e5044607bd6b6b83abd149d1f5d5d3dd3f9218a6f588423bea611c. The earlier 630 rigid-pose trials and the polar meridian integrations were not repeated.
+
+For two freely chosen terminal mark positions \(T_1,T_2\), even their separation \(d'=|T_2-T_1|>0\) may change. Write \(d=|P_2-P_1|\) and \(E=e(P_1)+e(P_2)\). Necessarily \(|d'-d|\le E\). In the initial polar proper frame the difference of the two chord vectors has norm at most \(E\). With \(\lambda=d'/d\), choose the shortest proper rotation \(Q\) carrying the initial chord direction to the terminal chord direction. If its angle is \(\theta\), then \(2dd'\cos\theta\ge d^2+d'^2-E^2\). On the rotation plane the norm of \(\lambda Q-I\) equals \(\sqrt{1+\lambda^2-2\lambda\cos\theta}\), while on its axis the norm is \(|1-\lambda|\). Thus \(\|\lambda Q-I\|\le E/d\). After choosing a translation to match either marked point, the resulting single orientation-preserving similarity \(S_\beta\) matches both marks. Every cap point then satisfies
+\[
+  |Y(P)-S_\beta(P)|
+   \le e(P)+\min_i \{e(P_i)+(E/d)|P-P_i|\}.
+\]
+The discrepancy between the target normal and the proper-rotation part of \(S_\beta\) is at most \(V(P)+\arccos(\max(-1,(d^2+d'^2-E^2)/(2dd')))\). The similarity is a comparison of positions. Its scale is determined by the marks and describes none of the unknown material metric. Once the two terminal positions have been chosen the remaining rotation freedom is again a single twist about their line.
