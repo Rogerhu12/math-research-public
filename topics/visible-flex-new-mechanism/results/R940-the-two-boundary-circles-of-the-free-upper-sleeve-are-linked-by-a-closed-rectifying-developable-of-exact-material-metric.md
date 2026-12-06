@@ -74,3 +74,44 @@ On the far part project onto the plane of the first harmonic, with the two real 
 Here arclength normalization multiplies the first two terms consistently and leaves the unit binormal unchanged. This bound exceeds \(2r\) on the far part. Absolute complex coefficient norms use outward upper endpoints of the two Cartesian squares. The first-harmonic Gram uses a positive lower bound on its smaller eigenvalue. Any nonfinite value rejects the comparison before the two strict inequalities are evaluated.
 
 Run 47616641312, job 145978160648, certified the seven intervals \([j/8,(j+1)/8]\), \(0\le j\le6\), and both intervals of length \(1/16\) covering the last eighth. The near squared margin exceeded .05162, the far chord margin exceeded .00844, and the entire material Jacobian exceeded .96857 from the preceding focal enclosure. Thus all five actual flat-sleeve shape paths now have their own continuous-material, all-amplitude two-sided rolling inequalities at radius .9854. No evaluation of the first four sleeves was repeated here. Their joins to the complete moving surface still require separate control. The preceding exploratory run 47615396461 returned a nonfinite far comparison; its printed status did not certify any additional pair. The finite directed result is artifact 15973517116, 1273 bytes, SHA-256 `9a77d3cff37a0392be819c3128cefe7718c0b103e74f300f5bed42c5f0a85ed0`, source `6c5904b3fa818f5230db9ed01bee404c52a7e42b`.
+
+
+## Closing an entire free latitude with a smooth spatial tangent field and one shared point
+
+Let \(X(x,u)\) be a \(C^2\) material annulus, periodic in \(u\), with target angular speed \(p(x)>0\). Let \(W(x,u)\) be a smooth spatial vector field, put \(D=X_u+W\), and take a geometric median \(c(x)\) of the distribution \(D(x,\cdot)\) with uniform angular measure. On any compact band require \(|D-c|\ge\eta>0\) and that the directions of \(D-c\) do not all lie in a single pair of antipodes. The strictly convex distance functional then has one minimizer. Its Euler equation is \(\int T\,du=0\), with \(T=(D-c)/|D-c|\). Write \(H=(I-TT^{\mathsf T})/|D-c|\) and \(J=\int H\,du\). The latter is positive definite by the direction hypothesis.
+
+Choose an angular origin \(b(x)\) and a genuine anchor world point \(A(x)\). Set
+\[
+ Y(x,u)=A(x)+p(x)\int_{b(x)}^u T(x,v)\,dv.
+\]
+The result is a closed real spatial curve for every \(x\). It has the prescribed speed and fixes the anchor for all \(x\). Where the original tangent already has length \(p\) and \(W=0\), zero is the geometric median and choosing \(A=X(x,b)\) gives exactly the original image and labels there. This permits both original marked points on different latitudes, a whole exact central sleeve, and a proper regular open polar disk to survive in one construction.
+
+Only two derivatives of the original surface are required. If \(V=D_x-c_x\), first compute \(Jc_x=\int H D_x\) and \(T_x=HV\). Write \(B(V,V)=-2(T\cdot V)T_x/|D-c|-T|T_x|^2\). Then
+\[
+ Jc_{xx}=\int[H W_{xx}-H_u X_{xx}+B(V,V)]du.
+\]
+On a subarc \([b,u]\) the integral of \(T_{xx}\) is
+\[
+ [H X_{xx}]_{b}^{u}+\int_b^u[H(W_{xx}-c_{xx})-H_vX_{xx}+B(V,V)]\,dv .
+\]
+In the ordinary twice-differentiated integral, moving \(b\) also contributes \(-2b'T_x(b)-(b')^2T_u(b)-b''T(b)\). The boundary term above is the integral by parts of \(H\,\partial_u X_{xx}\); smooth approximation gives the formula on the stated \(C^2\) class. The source direction guard, median invertibility, actual immersion, curvature, pairs and complete radial matching have independent quantitative tests. No estimate on \(J\) alone establishes a normal tube.
+
+For a general reference \(X^0\) replace \(p(x)\) by \(p(x,u)=|X^0_u|\). Use the geometric median with weight \(p\,du\) and set \(Y=A+\int_b^u pT\,dv\). The first-form identity now reads \(|Y_u(x,u)|^2=g_{uu}(x,u)\), with no radial or rotational symmetry. The anchored curve still closes. Let \(U=X^0_u/p\), and set \(L=(|X^0_{xu}|^2-(U\cdot X^0_{xu})^2)/p-U_u\cdot X^0_{xx}\). Then \(p_{xx}=\partial_u(U\cdot X^0_{xx})+L\) distributionally. With \(J=\int pH\),
+\[
+ Jc_x=\int (p_xT+pH D_x)\,du ,
+\]
+and let
+\[
+ M=LT-T_u(U\cdot X^0_{xx})+2p_xT_x+
+   pHW_{xx}-(p_uH+pH_u)X_{xx}+pB(V,V).
+\]
+One has \(Jc_{xx}=\int M\,du\). On each fixed subarc,
+\[
+ \int_b^u (pT)_{xx}\,dv
+ =\left[T(U\cdot X^0_{xx})+pH X_{xx}\right]_b^u+
+ \int_b^u(M-pH c_{xx})\,dv .
+\]
+This weighted primitive preserves an arbitrary common material reference angular coefficient and uses only the two spatial derivatives of both surfaces. When \(X=X^0\) and \(W=0\), its median is zero because \(\int X^0_u\,du=0\). The equality extends over a pole whenever the map agrees with the original pole patch in an open neighborhood. Trial changes of \(X,W\) must maintain the source and median guards on the actual changed bands.
+
+
+The first whole-elbow Frenet fit used source `8bdf469bb1f6e95cef3b6498d81677e2ce0a286f` and parameter blob `e0b9fa53e6ccc0be79ce98004247a4db882cac71`. Run `47620402786`, job `145989961796`, reached its 45-minute limit before writing its first complete physical field. The run returned no artifact. No additional metric or curvature bound follows from it. The five previously certified central sleeves remain available in their original artifacts.
