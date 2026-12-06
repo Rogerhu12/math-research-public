@@ -1,0 +1,14 @@
+{
+  "source_script": "topics/visible-flex-new-mechanism/scripts/r940_locate_the_true_bridge_derivative_defect_without_repeating_its_eliminated_physical_input.py",
+  "source_git_blob": "17bde5aaeea615c670f383b35d091ee4425a785c",
+  "model_source": "topics/visible-flex-new-mechanism/scripts/r940_solve_two_actual_spatial_bridges_with_free_radial_metric_and_flat_nonanalytic_seam_fields.py",
+  "model_source_git_blob": "c1e01019e3ba8776514991a5cb9050c02df755a4",
+  "model_configuration": "topics/visible-flex-new-mechanism/computations/20261206-two-true-spatial-bridges-on-the-positive-three-piece-input.json",
+  "model_configuration_git_blob": "e9a0e8634c587d667bbaee4efc4505426e1f0b3a",
+  "retained_field": "retained-bridge-input/inner-initial-complete-field.npz",
+  "artifact": {
+    "id": 15970856022,
+    "bytes": 276363,
+    "sha256": "d5dab5ca7e733f3a6447d0549a88dc76c01c4e3dfc6970178e938f93dc57369e"
+  }
+}
