@@ -29,3 +29,7 @@ Astra-larger-6b811939-20261207。题目仍开。原输入、已排除的特例�
 Berlanga 与 Sandoval-Romero 的定理给出了**如何找全局周期的线性种子**。对正半平面一条光滑闭子午线，可把支集限制在给定的周围邻域内扰动该子午线，使其旋转环面有非平凡无穷小弯曲。在高度单调段，其第 $m$ 角模满足 $\Psi''+(m^2-1)(R''/R)\Psi=0$，$R(z)$ 是该段在真实高度 $z$ 的半径。他们的 Sturm 射击可作为改变子午线的设计依据。定理没有定量 $C^2$ 扰动界，证明使用充分大角模，不能推出低模、大振幅、厚度或非线性延拓。明确的试验问题是在有法管余量的子午线上同时调出低角模返回，并用两周期完整坐标继续，最后固定同一度量作真精化。在这里简单改用环面拓扑不能自动闭合旧 R1301 的北焊口。[R. Berlanga、M. Á. Sandoval-Romero, *Small perturbations and infinitesimal deformations on surfaces of revolution*, 2014, §3, pp. 170–179](https://www.ijpam.eu/contents/2014-95-2/5/5.pdf)
 
 Hu 的旋片定理给出定性非全等闭球族，未给本题的直径比例；Ghomi、Qiu、Raffaelli、Zhang 的多个等距嵌入未给所需连续轨迹。[B. Hu, *Smooth isometric bending of a closed sphere*, 2026](https://hexagonmath.org/2611.00534v1)；[M. Ghomi et al., *Nonrigidity of smooth tight surfaces*, 2026](https://arxiv.org/abs/2611.17269)。
+
+## 完整圆管支路的范围已收紧
+
+[R1363](results/R1363-intrinsic-radius-and-spine-energy-exclude-every-reregistration-of-the-equal-area-tube.md) 给出管径和中心线弯曲能的内禀恢复，故 R1262 固定两端不可能靠任何材料图精化为同度量。保子午类的正则圆管等距必为空间刚体运动，连改变中心线与管径的圆截面族也不够；若重返环面方向，需从可变截面或一般两周期物面出发。此处未给数值 ppm 障碍，不外推到非圆截面。

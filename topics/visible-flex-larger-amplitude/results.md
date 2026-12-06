@@ -6,6 +6,9 @@
 
 ## 新增结论
 
+- [R1363](results/R1363-intrinsic-radius-and-spine-energy-exclude-every-reregistration-of-the-equal-area-tube.md): **已证明**：由完整圆管曲面的内禀 Gauss 曲率恢复管径与中心线弯曲能；R1262 两端在任意材料重参数下均不等距，并证明保子午同伦类的正则圆管等距必为空间刚体运动。
+
+
 - **[R1361](results/R1361-a-complete-resonant-sphere-with-certified-metric-and-tube.md)**：同一完整C²闭球的1484肩片/280极盘连续Gram<1ppm，D<2.725、κ<3.64、reach≥.2735；同时证所有相位δmat<.12251D且纯相移同像，宏幅/像差未付。
 
 - **[R1360](results/R1360-fixed-waist-refinement-to-original-tolerance.md)** 固定 R1358 度量和腰参数，新物面 1ea46a 的整条双肩环带 Gram 误差严格小于 10⁻¹¹。公开回放也在该物面核过全部 897 个几何格、±0.255 法管及 0.52 腰见证。两外圈仍自由。

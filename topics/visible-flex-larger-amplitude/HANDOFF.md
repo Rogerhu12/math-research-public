@@ -7,8 +7,8 @@
 ## 最新读取与发布
 
 本会话已真实浅层 `blob:none` 部分克隆两仓库并实际 `git pull --rebase origin main`。
-公开库读取提交 `30c6fa6a53dccc75fb4d5cca9ba3818968ea6acf`；相对初始 `8fe6c5df91f25e144e1a6cfb253850dfd99f0a95`，根、课题、定义 README 无差异。
-私库读取提交 `910512a773fb679f9f0f0eb390511acf730f9a00`；相对初始 `ce05a706701b1a32a8107a3feadcb5bf44fb9f17` 根 README 无差异。QUEUE 改为本会话进行中，实际推送号随后更新。
+公开库最近实际 pull/read `c895e967ff0d66984eeadc4aee67dea3ef9ea017`，三份 README 无变化；首轮接手提交 `4e007485d85471a377700157497f98b557100362` 已普通推送。初读 `30c6fa6a53dccc75fb4d5cca9ba3818968ea6acf`；相对初始 `8fe6c5df91f25e144e1a6cfb253850dfd99f0a95`，根、课题、定义 README 无差异。
+私库读取提交 `910512a773fb679f9f0f0eb390511acf730f9a00`；相对初始 `ce05a706701b1a32a8107a3feadcb5bf44fb9f17` 根 README 无差异。QUEUE 已以普通 CLI push `4b44e0c870ee12afb3033e6bdf1956871055b5c0` 登记本会话进行中。私库后续历史拉取两次超时，稀疏 rebase 被终止；用新远端父提交和原根树各条目，仅替换 QUEUE blob，普通快进推送成功，未强推或改写他人提交。最近该次 fetch/read `685310cf5db8b52e30fa3da746464166e5207971`，未把 fetch 称为 pull。
 已读根与两份题意 README、前 HANDOFF/open/GAPS、最近 log 及活动构造笔记；后续每次 pull 立即检查规则差异，至少每小时一次。
 专职全局子代理维护准确缺口、路线判断及邻题可用结果；另两子代理分别研究闭球增幅和空间腰的真实双帽闭合，均用根 README 指定的模型与推理强度。
 
@@ -30,3 +30,7 @@
 ## 完整旧交接与未决责任
 
 [前会话完整 HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/30c6fa6a53dccc75fb4d5cca9ba3818968ea6acf/topics/visible-flex-larger-amplitude/HANDOFF.md)、[原 open](https://github.com/Rogerhu12/math-research-public/blob/30c6fa6a53dccc75fb4d5cca9ba3818968ea6acf/topics/visible-flex-larger-amplitude/open.md)、[前全局 GAPS](GAPS-Astra-larger-199e704e-20261206.md)保留全部独立输入、失败、未知状态、尚未接合的证明和恢复链。本次只压缩交接入口，不撤回旧科学责任。R1353 空号不复用；未证结论不放进 results。
+
+## 本会话新结论
+
+R1363 给完整圆管曲面的管径、中心线弯曲能内禀公式，并排除 R1262 任意重注册及保子午类圆管族。它把该支路的剩余任务明确为实际改变横截面，不构成本题完成；双侧空间腰与闭球设计继续。
