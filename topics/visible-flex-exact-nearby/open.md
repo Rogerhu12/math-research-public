@@ -29,19 +29,19 @@
 
 ## 正在实际完成的五项
 
-### 1. 全频Green与必消KW border
+### 1. 当前球内KW必消已付，继续使用真实signed源
 
-旧矩阵收缩判据的同场采样谱半径1.28317，原冻结C9试场微分通量残约1.249，均未通过。[完整失败诊断与真两口](notes/2026-12-06-e68bc6c3-R487-true-green-and-cap-interface-receipt.json)已保留。
+[R501](results/R501-an-exact-self-adjoint-newton-row-by-an-angular-change-of-the-residual.md)的精确角向输出变换使整个物理c区间Gauss微分等于自伴定型Jacobi，并保完整物理/κ列。[R502](results/R502-a-uniform-threefold-axial-field-and-two-energy-tests-for-the-physical-border.md)用真实三重轴与规范round比较给两个充分门；[R503](results/R503-the-physical-border-vanishes-at-every-complete-augmented-root-in-the-final-neighborhood.md)已实际支付纯材料门：Var>.59809448、E<1.64342564、gap>1.94040436，未平方effective配对>2.2611。所以在规定真实ε球和全两帽迹域内，**每个完整闭B2增广零都κ=0**。该结论不产生零；后续握手术改变极germ须转移帽条件。
 
-[新Beltrami判据](notes/2026-12-06-e68bc6c3-R487-true-green-beltrami-and-angular-tail.md)使用完整圆柱Beurling范数≤3：全Wiener m<1/3时给真Green；连续试对残r给梯度后验误差≤4\|r\|/(1−3m)。annulus m可由导电矩阵B的三个Wiener界严格定价，真正帽的完整尾已经支付。[4096角全尾与别名](notes/2026-12-06-e68bc6c3-R487-true-green-angular-tails.mjs)已独立成功。
+north显式积分旧.58962774/1.41390130/.81381已撤回，6b637ee7用正确w√Y(2s)常数重算；R503复用的原supportMetricLadder始终正确。旧Green矩阵ρ=1.28317/C9微分flux残1.249失败保历史，未借样值当真Green。
 
-root正做真实全径时间多项式/精确角DFT证书；试H改为冻结FE值的C¹ Hermite，试Φ由Pt多项式积分并线性消总通量，连续过两个cut，不再借高阶H导数。仍要实际证明全径m、试对残、KW配对及所用非线性球的一致价。冻结FE/C9本身绝不是实际Green。
+root联合run47682212711已核最终双hash，继续全径Green、signed j0..7 F/真两cap源、相关复ReD与Gauss面积constant；这些有符号源与系数仍供全逆。新的完整能量[实邻域转移](notes/2026-12-07-e68bc6c3-R487-green-energy-neighborhood.md)含ΔÃ<87e、Lax–Prager两真帽和C9自然外极薄片，不再使KW依赖点态收缩。
 
 ### 2. 真两帽、低头、缓冲和高尾合成的全逆
 
-full_matching新run47676467939/source4308ea9b使用全cut-to-cut、真实帽DN、center/实际连续anchor、η/KW以及真实λ列；只中央低头的先前逆不能替代它。真实缩后forcing >2048弱/一损<3.234e−15/1.989e−11；>4096为7.272e−21/8.939e−17。参数列在>2048仍大，所以须保中缓冲。
+full_matching run47676467939已成功，ecd9de26付全cut-to-cut、真帽DN、全部径模、center/实际anchor及η/KW边框；m3/7第三小奇异值≥.00295925/.00167385，最小两维未付，且未含高角消除/phase。真实center/anchor残<4.418090e−16/8.746879e−17。R504另付实际Cartan近轴和中心/KW可逆块，但不将它指认为未定二维；接着直接检测剩余两向与完整η/λ相位Schur。真实缩后forcing >2048弱/一损<3.234e−15/1.989e−11；>4096为7.272e−21/8.939e−17。参数列在>2048仍大，所以须保中缓冲。
 
-同点Wθ恒等式扩大消Z的复带，46↔≥1120一损双向乘积<.000073872，>2048乘积<1.116e−15。新的相关Re[-Btt/W^1.5]观察器随root同场run定.017/.012两完整复带，进一步压耦合。
+共同低节点与真帽费用后，46↔≥1120双向乘积<2.878e−9，>2048<2.639e−19；47..1119及全部节点头仍未付。新的相关Re[-Btt/W^1.5]观察器随root同场run定.017/.012两完整复带，进一步压耦合。
 
 global继续j1120近核：同场全数值角宽6/9/12给约.00180854/.00182417/.00183440，但必须支付真实径向离散费和全部侧带。真帽在有限高频明显异于线性根Airy；只可用实际q0及真实排序角谱。共漂移角新能量利用log a′=g+h、log d′=g−h和u′=−k，避免伪巨大增长；同一坐标接口仍须闭合。
 
