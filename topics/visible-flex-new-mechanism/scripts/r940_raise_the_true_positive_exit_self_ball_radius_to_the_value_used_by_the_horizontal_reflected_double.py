@@ -65,7 +65,7 @@ def main():
     pos=np.asarray(signrows[1])[idx];neg=np.asarray(signrows[-1])[idx]
     ep=np.asarray(covers,dtype=np.int64)[idx]
     least=10**18
-    min_s=10**12
+    min_s=10**18
     witness=None
     total=0
     for i in range(1536):
