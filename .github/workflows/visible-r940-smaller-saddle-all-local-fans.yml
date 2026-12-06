@@ -1,0 +1,32 @@
+name: Full local curvature on the new smaller moving body
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-new-raised-floor-and-local-fans-on-the-smaller-saddle-20261206.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  two-fans-and-floor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore the certified hard partition
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/15984404411/zip > previous.zip
+          echo 'ab1053af276da8c402e19f47f062c2d631db705b1aa11aa84ea89d73cf3ff6ab  previous.zip' | sha256sum -c -
+          unzip -q previous.zip -d previous
+      - name: Install interval arithmetic
+        run: |
+          python -m pip install --only-binary=:all: python-flint numpy
+      - name: Check the new floor and every fan direction
+        run: python 'topics/visible-flex-new-mechanism/scripts/r940_enclose_the_entire_changed_floor_and_both_real_normal_fans_of_the_smaller_saddle_body.py' 'topics/visible-flex-new-mechanism/computations/r940-new-raised-floor-and-local-fans-on-the-smaller-saddle-20261206.json' previous raised-small-saddle
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: raised-small-saddle-local-curvature-certificate
+          path: raised-small-saddle
