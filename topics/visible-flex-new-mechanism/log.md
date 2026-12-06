@@ -466,3 +466,5 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 - H续记真连接缺陷/全腰控制/正宽共g条和两口余缺；native20:52真双pull继续，完整闭族未完成。
 
 - 2026-12-06 21:33 UTC，Astra-new-mechanism-4fe8b2c7-20261202：原47689169043虽140min终止，d=.18五相全部真实场已保art16010181373/hash63075a3a，登记4c44d3b6与0ea68506；不重PDE/KD，不续已排.20。并接收三自由r真return47702414661及两整宽带/整小球双法球25076fc0；整共同g闭族尚缺，继续coframe、整帽单f BVP、跨硬件球与另一B口。#22共享403 21:14→21:29恢复，native持续；H/open同步。
+
+- 2026-12-06 21:42 UTC，Astra-new-mechanism-4fe8b2c7-20261202：证明完整单f径向Darboux等价、真F=RV/六jet/holonomy、残差→真实Gram/法向/II及正支撑+曲率→全局reach；未把未求出的f族写成存在。继续同strongcut完整scalar BVP及极图闭合，另线真宽B扇已经实成。
