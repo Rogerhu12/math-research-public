@@ -195,3 +195,8 @@
 - [The static lid forces a short initial material path for every joining annulus](results/R940-the-complete-static-lid-forces-a-free-surface-point-in-a-narrow-radial-window-and-two-short-intrinsic-chords-regardless-of-the-joining-annulus.md). All 24 frozen hard configurations fail with any choice of common metric. The two original radial-disk cuts need relative errors over .42294 and .44199; the 20 independently changed round holes need at least .25900. The two coaxial Enneper inputs at .8352 and .865766 each need more than .3612. Run 47661229320 uses only earlier directed hard axes, the stored true normal, and the new physical placements.
 
 - 2026-12-06：[二十个真正加宽圆孔](notes/2026-12-06-twenty-actual-widened-apertures-have-retained-hard-fields-but-every-specified-static-lid-completion-is-intrinsically-excluded.md)：完整新硬字段有8正数值窗，但同实际硬姿/静lid的任意初连接均由真自由点两短弦严格排除，共同g误差下界>.25900；原字段完整保留，不再为这些输入重解桥。
+- [第七时刻的四组环境变形以及两侧滚动球实测](results/R940-four-seventh-frame-physical-groups-reduce-the-focal-and-rolling-peaks-while-all-nine-tensors-share-one-regular-reference.md)。
+- [由整个时间区间确定统一材料度量的充分条件](results/R940-a-single-material-metric-can-be-selected-from-the-whole-time-continuum-with-a-quadrature-independent-gap.md)。
+- [固定九时度量在八个新增中间时刻的真张量检验](results/R940-eight-new-spindle-times-expose-a-larger-common-metric-error-between-the-intermediate-surface-and-the-terminal-surface.md)。
+- [十六个空间点经八个原始环境层后的有向位置包络](results/R940-sixteen-actual-spindle-points-remain-enclosed-through-eight-more-of-their-original-height-and-curvature-maps.md)。
+- [新初体下带有向证明新增5591个子格](results/R940-the-complete-changed-initial-spindle-gains-5591-covered-focal-children-from-the-joint-live-and-stopped-section-inverses.md)。
