@@ -1,0 +1,109 @@
+{
+  "plan_path": "parameters/contact_H080_fixed_free50_half_radius_at_measured_membrane_peak_4f20805d.json",
+  "archive": {
+    "run_id": 47638598702,
+    "job_id": 146047556773,
+    "source_commit": "706ec2d8d022daa48318eee110c58008cb04d1f0",
+    "archive_id": 15984747002,
+    "archive_name": "q151-extension-47638598702-1-contact-H080-fixed-free50-two-windows-with-registered-K36-equator",
+    "archive_sha256": "a2c4bc6d3aeca23b5a5cc447510f2ddcd780ffe49276d0bcb082e3a410d2d568",
+    "archive_bytes": 247296
+  },
+  "accepted": [
+    "results/contact_H080_fixed_free_out50_two_actual_membrane_windows_after_K36_4f20805d.json",
+    "deacf8435b47981d731e2ed5615453590d3df9e9016168d2c4410c1a7980fb65"
+  ],
+  "old_plan": [
+    "parameters/contact_H080_fixed_free50_from_measured_K36_membrane_peak_and_opposite_pad_4f20805d.json",
+    "75624b408126bce2120b809deee4b94c8f92c69101cd4c9eab6e348f7be61a07"
+  ],
+  "old_equator": [
+    "parameters/contact_H080_fixed_free50_six_windows_with_original_K36_equator_rows_4f20805d.json",
+    "41294253cd0b02e7f0cdf82618f309e9cfa69f652af0326ffcebc816aa005dd2"
+  ],
+  "operators": {
+    "scripts/contact_H080_fixed_free50_six_windows_with_original_K36_equator_rows_4f20805d.py": "fbb58b141e0f819038775b99d2595cd3c84bb1e62bcb3fbf73ca05419bdff770",
+    "scripts/contact_H080_fixed_free50_from_measured_K36_membrane_peak_and_opposite_pad_4f20805d.py": "f4a0a2def12affe4dfb6267284024dc0a0bdf227b9cc6cd3e59c4146d3d53749",
+    "scripts/contact_H040_strain_peak_material_windows_4f20805d.py": "c1ded65f5cfba3b6f9b5711f0cc39a274ad3abb16de72e0d963072e49b9c422b",
+    "scripts/contact_footprint_shell_embedding_4f20805d.py": "eb3d743a3afa7c40126c38d7df7eef9365208bbb291151a9b8c07b9c32e16ae2"
+  },
+  "members": {
+    "actual_50_membrane_displacement_comparison.json": {
+      "bytes": 23124,
+      "sha256": "8ccfb4dde1a9d0ce6f808aeed3874eca6b545824826b93f8cdf9450d33ee6b79"
+    },
+    "new_material_work/identity.json": {
+      "bytes": 3248,
+      "sha256": "ba8d3fab3ac972371b347d431b39dd895136762b66235494d9373ae77f9cfb10"
+    },
+    "new_material_work/reference_arrays/g.npz": {
+      "bytes": 248,
+      "sha256": "d09430b914b7b54ec6e4d3dc399c3ca1ddfdb170264f258a122cd9db0d1f8657"
+    },
+    "new_material_work/reference_arrays/gram.npz": {
+      "bytes": 314,
+      "sha256": "231a78db8de4a9e8440a80c4b6901984a9dc838ade87e013242b4a28d9a2f1c5"
+    },
+    "new_material_work/reference_arrays/source_map.npz": {
+      "bytes": 348,
+      "sha256": "81e45725ba03802e54e874e82dc7223aed8658766029a4022dfa5c16a7004e44"
+    },
+    "new_natural_frame/identity.json": {
+      "bytes": 3840,
+      "sha256": "dc4e8e190e86cce94e06ce9d8e007e2526d2ac48c88ebb928637d2f12daabb7a"
+    },
+    "new_natural_frame/reference_arrays/cross.npz": {
+      "bytes": 60301,
+      "sha256": "ada7a55071e77b4518281b82fd14872eaef9a9e2728d3f9b3a964a7f4f726d8e"
+    },
+    "new_natural_frame/reference_arrays/local.npz": {
+      "bytes": 449,
+      "sha256": "e9fe5eb84b0a8c5b35a90eedabe6aa80da7c79857253e0fdd08fe5d40828343e"
+    },
+    "new_natural_frame/reference_arrays/small.npz": {
+      "bytes": 305,
+      "sha256": "aa1582825d3975d8aec6782400c2e9bbdb383245d3c580c01a352c116cfc306e"
+    },
+    "new_natural_frame/reference_arrays/top.npz": {
+      "bytes": 87750,
+      "sha256": "dc5340b12b06c3d03464076a09eef0d0c2f16f739b7d2e0ed85bba8b158baadc"
+    },
+    "peak_field/progress.json": {
+      "bytes": 5913,
+      "sha256": "802a4b4f01839f1085298d95ea612692eb034282c95076b46e3807ca3b022abe"
+    },
+    "peak_field/reference_arrays/contact_gradient.npz": {
+      "bytes": 10696,
+      "sha256": "7c10a7c4a1bc6b6b118caedfcc040c680d3f29497422a02c2ca55e5c5d46cb64"
+    },
+    "peak_field/reference_arrays/contact_travel_gradient.npz": {
+      "bytes": 218,
+      "sha256": "0615a250e3780a0ff5e65a83dc4c3b45547b4b95096f9d82c841ba05d79a775f"
+    },
+    "peak_field/reference_arrays/fixed_gap_travel.npz": {
+      "bytes": 209,
+      "sha256": "265fda8cbd5367c1a5c00c73cb307ec68cd7b67a92c51757ada4825b6108db3a"
+    },
+    "peak_field/reference_arrays/projected_total.npz": {
+      "bytes": 14731,
+      "sha256": "4e5296c07a6c0d0853385783bef2d7f7f44103ad241e796361ce6eda51da6bc0"
+    },
+    "peak_field/reference_arrays/shell_gradient.npz": {
+      "bytes": 14799,
+      "sha256": "a7fd8d0d03953ab7de3bbbcfb5958372c9824215486744b6d0586f91fe555231"
+    },
+    "peak_field/states/e7e743b0423445251dabca64530f5c12e3c57b61bbb6a3d90db04b69cdff43cc.npz": {
+      "bytes": 18104,
+      "sha256": "e7e743b0423445251dabca64530f5c12e3c57b61bbb6a3d90db04b69cdff43cc"
+    },
+    "peak_field/terminal.json": {
+      "bytes": 15116,
+      "sha256": "b19d9e13a9b8ec96f9efd9e221665b28ab0a0e071e3950db118e12bfb3f8f3b5"
+    }
+  },
+  "source_manifest": [
+    "dbd8b70e21c7eba46dcf5029a850f794c72635a5",
+    "results/runs/47638598702/extension-1-contact-H080-fixed-free50-two-windows-with-registered-K36-equator/run.json",
+    "95ecaa7e9f615eaba377b65ff9799387a212ab0dd403d89c7fc1431e554fa9c3"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "contact-H080-fixed-free50-three-half-radius-membrane-directions",
+  "script": "contact_H080_fixed_free50_half_radius_at_measured_membrane_peak_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_fixed_free50_half_radius_at_measured_membrane_peak_4f20805d.json",
+    "--plan-sha256",
+    "8f7659bca6594519c037310f30eabd8fb27a575d4a79b05fcaefffaff95b0129",
+    "--cache",
+    "{cache}",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}",
+    "--minutes",
+    "268"
+  ]
+}
