@@ -1,0 +1,24 @@
+{
+  "original_audit": 16016080860,
+  "source": "0609e60242f3f36a2515a5f88f6f140b8fcd4dee",
+  "phase": 0.95,
+  "initial_reach": 0.955,
+  "voxel_width": [
+    0.095,
+    0.055
+  ],
+  "edge_cutoffs": [
+    0.48,
+    0.38
+  ],
+  "point_position_allowance": 0.0001,
+  "polar_chain_upper": [
+    1.4853,
+    2.352,
+    1.763,
+    0.211
+  ],
+  "upper_and_waist_labels": 128,
+  "free_sites": 122,
+  "output": "Sparse adjacency, all material indices, hard intervals, polar bounds, predecessors, all-site radius uppers and angular area."
+}
