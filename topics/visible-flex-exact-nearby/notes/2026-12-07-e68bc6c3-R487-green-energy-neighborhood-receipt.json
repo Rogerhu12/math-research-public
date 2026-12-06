@@ -1,0 +1,69 @@
+{
+  "status": "directed neighborhood conductivity and actual exterior C9 comparison",
+  "maxTotalRadius": [
+    0.000019999999999999998,
+    0.000020000000000000005
+  ],
+  "gradientBase": [
+    1.5953886673785793,
+    1.5953886673785798
+  ],
+  "gradientIncrementPerRadius": [
+    3.0096464682988,
+    3.0096464682988007
+  ],
+  "numeratorAndWIncrementPerRadius": [
+    11.603292896117024,
+    11.603292896117027
+  ],
+  "newVLower": [
+    1.1747799999999997,
+    1.1747800000000002
+  ],
+  "newWLower": [
+    0.6313438641420775,
+    0.6313438641420778
+  ],
+  "inverseSqrtIncrementPerRadius": [
+    10.039888730261774,
+    10.039888730261778
+  ],
+  "physicalConductivityIncrementPerRadius": [
+    40.045862423227945,
+    40.04586242322796
+  ],
+  "scaledConductivityIncrementPerRadius": [
+    86.09860420994008,
+    86.0986042099401
+  ],
+  "declaredScaledConductivityIncrementPerRadius": 87,
+  "frozenHarmonicBlob": "06884e98284f039250d88d3af7ae484ebe5567e4",
+  "smoothing": 0.002,
+  "capComparisonConductivityUpper": 1.001,
+  "capC9Comparison": [
+    {
+      "side": "south",
+      "tauDerivativeDifference": [
+        0.000023728402744262924,
+        0.00002372840274426293
+      ],
+      "thetaDerivativeDifference": [
+        5.956864025100824e-11,
+        5.956864025100826e-11
+      ]
+    },
+    {
+      "side": "north",
+      "tauDerivativeDifference": [
+        6.403640355811168e-7,
+        6.40364035581117e-7
+      ],
+      "thetaDerivativeDifference": [
+        1.9641992152869082e-14,
+        1.964199215286909e-14
+      ]
+    }
+  ],
+  "fullC9ExteriorEnergyUpper": 0.0000010620834336891376,
+  "scope": "matrix transfer and C9 endpoint comparison only; actual Green trial fluxes must come from their completed receipt"
+}
