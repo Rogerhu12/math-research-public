@@ -1,0 +1,24 @@
+{
+  "K": 81,
+  "angle_deg": 30,
+  "reference_h_mm": 0.05,
+  "material_h_mm": 0.00365,
+  "measured_M11_D": "5612cc2922c5c639b14330b41358d17c47b5ff6be6ad1004beb74dcc063d2ac7",
+  "measured_M11_L": "1bb1f20b2ff371ca102d8d8448b248da1b62336acfe41acc49a44b88a00f544d",
+  "recomputed_M9_D": "55fb8fb01c2fe791cbb83823a6c91d7bda606913c9e9e213665d82c83c372e42",
+  "measured_M9_D": "bb5aadb98a0b0e6b5b7d3a77b4b4835f5f9ddcc618907d3b28ded73417a906d0",
+  "retained_M9_shape": [
+    4656,
+    4648
+  ],
+  "recomputed_M9_lift": "d2ee1733d45bb0f7d1c490af95fdd08e0c6eb2f997775d28f2a3670cb22d4f50",
+  "recomputed_M9_lift_used_for_original_row_witness": true,
+  "natural_M11": "a4ef924195259ee656949300ce2318115037743c08a5a1b3f353b3c299cfb38c",
+  "natural_M9": "47511cc68ce57a88b6ddebe1f85c114429d3ffc3a54a873f7e0a402e60bcb93d",
+  "current_full_whitening_inf": 4.775933852326997e-07,
+  "rank": 8,
+  "current_retained_row_max": 1.901412360894028e-11,
+  "current_lift_constraint_max": 2.9887203822909214e-13,
+  "extra_rows_exact_zero": true,
+  "retained_natural_matrix_exact": true
+}

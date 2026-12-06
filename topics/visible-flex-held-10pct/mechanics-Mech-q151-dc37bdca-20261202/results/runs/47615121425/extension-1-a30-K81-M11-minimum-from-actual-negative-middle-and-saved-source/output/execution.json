@@ -1,0 +1,13 @@
+{
+  "request_sha256": "53a13a12e8c79f2fbf53ac5c70a446ecf9cc514552048217581cf5f5ceaf37f1",
+  "physical_contract": "df6a5b154aef558bfcf808a6314f9f8903ad53bc437a7872759d712fe7d3bd95",
+  "original_request": [
+    "parameters/fold_a30_K81_M11_connected_roots_with_the_measured_retained_coordinates_4f20805d.json",
+    "04523c93edbaa866d2c8f26e9439b353d04a237cc1512f561b31ecb75124f48e"
+  ],
+  "role": "minimum",
+  "original_readback": [
+    "results/runs/47613133039/extension-1-read-H080-half-turn-a60-fold-and-a30-K81-M11-original-archives/output/a30/actual_a30_K81_M11_pair_and_source_cursors.json",
+    "96cace2319a9953b9e41b7e44c2af4180dfc6420763af469f47689e87f97ea52"
+  ]
+}

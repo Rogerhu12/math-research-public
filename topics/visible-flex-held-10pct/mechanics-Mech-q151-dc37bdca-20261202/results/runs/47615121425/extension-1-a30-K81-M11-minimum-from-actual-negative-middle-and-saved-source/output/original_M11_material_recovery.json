@@ -1,0 +1,12 @@
+{
+  "role": "minimum",
+  "contract": "df6a5b154aef558bfcf808a6314f9f8903ad53bc437a7872759d712fe7d3bd95",
+  "source": "eaee6e3bd747bce54ed0f77bb3cfa1adf4c92dfd4c6f3121e094afdd02b02b0e",
+  "nodes": [
+    "same_middle_M11",
+    "minimum-M11-01",
+    "minimum-M11-02"
+  ],
+  "member_count": 1320,
+  "member_digest": "f9188cb1fc552beab7d29c2f58d802c88a5a1f4efd3c666e574bada94e7846c8"
+}
