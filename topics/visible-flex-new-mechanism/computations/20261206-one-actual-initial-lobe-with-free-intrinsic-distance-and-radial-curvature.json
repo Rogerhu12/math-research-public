@@ -1,0 +1,24 @@
+{
+  "scope": "One new initial rotational-metric search using the actual restored C2 splice; no completed common metric is asserted.",
+  "source_git_blob": "be0a50ae8d0e55f6b59db80a45046976f65862b6",
+  "core_git_blob": "ae0da66be45ad95c9b4bed389268fc8812b9b258",
+  "acceleration_git_blob": "41dbc95d07879d63294fc6eda70e17196b41c2ac",
+  "seam_width_factors": [
+    0.0001220703125,
+    0.0078125,
+    0.0078125,
+    0.0078125,
+    0.0078125
+  ],
+  "tail_fraction": 0.02,
+  "radial_columns": 8,
+  "angular_degree": 4,
+  "curvature_columns": 16,
+  "work_radial_per_piece": 13,
+  "work_angles": 64,
+  "held_radial_per_piece": 17,
+  "held_angles": 97,
+  "curvature_limit": 2.0008,
+  "steps": 4,
+  "interpretation": "The source six derivatives use numerical quadrature for the same continuous C2 surgery. This run checks new physical columns and finite candidates. It neither upgrades quadrature to an exact finite C2 certificate nor freezes a target metric for final refinement."
+}
