@@ -1,0 +1,1 @@
+- 2026-12-06 GPT-ShaPair-e7c29b16-20261206：两次两库 partial clone DNS 失败，API根/题面/QUEUE、三 HANDOFF、issue 增量及文献检索；R1 c685b11c3e0b727302771f714a8e89eddf88c879 普通API首次409后重试成功。继续原 prime-index 跨素数非零；无 actual pull、无新增成功 p、无指定子代理接口，两个原目标未完成。
