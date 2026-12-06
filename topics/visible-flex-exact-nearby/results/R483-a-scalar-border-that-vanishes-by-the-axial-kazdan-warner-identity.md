@@ -6,7 +6,7 @@ $$
 $$
 Then $K_{\bar g}-1=-F/s^2$ by [R482](R482-the-northern-scalar-mean-row-follows-from-threefold-spherical-holonomy.md). This identity holds off the solution set.
 
-**Proved.** There is a canonical threefold-invariant real vector field $X$ on $\bar g$ determined by its conformal structure and the two ordered poles. For $\mu=\operatorname{div}_{\bar g}X$, any solution of the augmented whole-sphere equation $F=-\lambda s^2\mu$ has $\lambda=0$. There is a second choice of the border using the values of one harmonic coordinate, without differentiating $\mu$. It has the same vanishing property. At a genuine threefold star-shaped sphere either normalized border has absolute pairing exactly $8\pi/3$ with the axial-center Jacobi vector in the self-adjoint equation of [R476](R476-a-globally-self-adjoint-centered-potential-jacobi-operator-with-fixed-turning-circles.md).
+**Proved.** There is a canonical threefold-invariant real vector field $X$ on $\bar g$ determined by its conformal structure and the two ordered poles. For $\mu=\operatorname{div}_{\bar g}X$, any solution of the augmented whole-sphere equation $F=-\lambda s^2\mu$ has $\lambda=0$. There is a second choice of the border using the values of one harmonic coordinate, without differentiating $\mu$. It has the same vanishing property. Either construction also has a compactly supported central version, with the positive pairings given below, for gluing to unforced true polar caps. At a genuine threefold star-shaped sphere either normalized border has absolute pairing exactly $8\pi/3$ with the axial-center Jacobi vector in the self-adjoint equation of [R476](R476-a-globally-self-adjoint-centered-potential-jacobi-operator-with-fixed-turning-circles.md).
 
 ## A conformal identity on the punctured sphere
 
@@ -49,6 +49,25 @@ $$
 $$
 Indeed the integrand after integration by parts is $2\operatorname{sech}^2(H_*-c)\langle\nabla H_*,\nabla H\rangle/|\nabla H|^2$. In contrast, closeness of metric tensors in $C^0$ alone does not bound $\mu$ in $L^2$. Multiplying a round metric by $e^{2f}$ with small-amplitude $f$ supported in a finite cylinder preserves $X$ and changes its divergence by $2Xf$, which can have arbitrarily large $L^2$ norm.
 
+## A central border compatible with unforced polar caps
+
+Let $\chi\ge0$ be smooth, invariant under the material symmetry, compactly supported in the central annulus, and strictly positive on some open set. The polar zones then retain $F=0$ for every value of the auxiliary parameter, so their exact regular Dirichlet graphs can be used. There are two moving weights with an exact vanishing theorem for this problem.
+
+First take $\eta=\chi\mu$. For any true solution of the augmented equation the conformal identity gives $\lambda\int\chi\mu^2\,dA_{\bar g}=0$. If $\lambda\ne0$, this implies $\chi\mu=0$ everywhere, hence $F=0$ everywhere. The resulting metric $\bar g$ is the unit round sphere; its two marked poles are the distinct fixed points of the same order-three isometry. With the orientation used below its axial coordinate $y$ satisfies $\mu=-2y$. The zero set of $y$ is a circle and cannot contain the open set where $\chi>0$. This contradicts $\chi\mu=0$. Thus $\lambda=0$. The axial pairing at a genuine sphere is $2\int\chi y^2\,dA_{\bar g}>0$.
+
+There is also a compactly supported border requiring only the value and the first derivative of the single harmonic coordinate $H$. Use the area-normalized $H_0$ defined above and set
+$
+ e=-2\chi\tanh(H-H_0),\qquad
+ A=\int e\mu\,dA_{\bar g}=-\int de(X)\,dA_{\bar g},
+ \qquad \eta=Ae .
+$
+The integral can be evaluated without differentiating $X$:
+$
+ A=2\int\left[\tanh(H-H_0)X\chi+
+                 \chi\operatorname{sech}^2(H-H_0)\right]\,dA_{\bar g}.
+$
+The equation $F=-\lambda s^2 A e$ now gives $\lambda A^2=0$. If $\lambda\ne0$, then $A=0$, so the entire forcing vanishes and $F=0$. On that round metric $\tanh(H-H_0)=y$, $\mu=-2y$, and therefore $A=4\int\chi y^2\,dA_{\bar g}>0$, again a contradiction. The cutoff window need not contain either marked pole or any prescribed complete latitude. At a true zero the pairing with axial center translation is $8(\int\chi y^2\,dA_{\bar g})^2>0$. A fixed positive normalizing factor may be used to rescale this column. All terms from variation of the moving weight are multiplied by $\lambda$, hence they vanish in the Jacobian at a genuine solution. Nonzero errors obey the exact relation $\lambda A^2=-\int E\mu\,dA_{\bar g}$ for $K_{\bar g}=1+\lambda Ae+E$.
+
 ## Exact pairing with the physical axial gauge
 
 At a genuine centered solution the radial development $Y=(X_{\rm surf}-O)/r$ is the degree-one spherical development of $\bar g$. Choose the sign of the vertical coordinate $y=Y_z$ so that it increases from the southern to the northern pole. The two poles go to the two different fixed points of the threefold target rotation. In the round metric $H=\operatorname{arctanh}y+\mathrm{constant}$. The above area normalization therefore gives $\tanh(H-H_0)=y$, $X=\nabla_{\bar g}y$ and $\mu=\Delta_{\bar g}y=-2y$. Both choices of $\eta$ coincide.
@@ -60,4 +79,4 @@ $$
  =2\int_{\mathbb S^2}y^2\,dA_{\rm round}
  ={8\pi\over3}.
 $$
-This removes the axial cokernel direction provided the underlying linearized sphere has only that obstruction in the symmetry class. It does not establish this last kernel count. In the conformal direct-scalar evolution with $T=2w^2v-p^2-v_\theta^2$, the added term in the numerator of $p_\tau$ is $-\lambda T^2\eta/(4v^2)$. Any border confined to a smaller band or chosen as an unrelated fixed radial function needs its own nonzero pairing. The lemma supplies a continuum scalar equation in which an auxiliary Newton parameter cannot persist at a true solution. A complete regular solution, all-frequency invertibility and the geometric bounds of the topic remain to be proved.
+This removes the axial cokernel direction provided the underlying linearized sphere has only that obstruction in the symmetry class. It does not establish this last kernel count. In the conformal direct-scalar evolution with $T=2w^2v-p^2-v_\theta^2$, the added term in the numerator of $p_\tau$ is $-\lambda T^2\eta/(4v^2)$. The two central choices above both retain unforced polar equations. An unrelated fixed radial weight needs its own nonzero pairing. The lemma supplies a continuum scalar equation in which an auxiliary Newton parameter cannot persist at a true solution. A complete regular solution, all-frequency invertibility and the geometric bounds of the topic remain to be proved.
