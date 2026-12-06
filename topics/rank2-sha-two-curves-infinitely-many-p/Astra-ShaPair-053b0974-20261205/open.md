@@ -152,3 +152,7 @@
 ### R106：已真实移除完整正补项
 
 [原单行卷积](results/R106-one-original-convolution-without-the-full-positive-correction.md)已用共同有限整权保证两原曲线全部Fourier非零，保持bad时同列Gram modp²；新positiveGram没有旧leading8强制费用，当前upper仍12。须控制同一物理单行的大小或真实二位Bockstein，或建立共同多p高秩关系。不能把去掉旧障碍等同已经得到strict预算。
+
+### R107：同一R18对象的完整辅助等差族
+
+[R107-inert-study-primes-and-the-full-auxiliary-progression-for-the-original-resolvent.md](results/R107-inert-study-primes-and-the-full-auxiliary-progression-for-the-original-resolvent.md)把原raw angular usual Fitting扩到惰性p，全部大研究p现作用于同一个R18八项表的multiplicative pair。若219成功p有限，则在全Q≡1mod8正密度族上每个0<β<1的order^β平均有界。新的准确待证命题：对这个完整原R18对象，存在β∈(0,1)使这些平均无界。须给真实原值的下界，不能以Brandt字母表有限、char0 Fourier非零或别会48-quadratic薄子族表达替代。

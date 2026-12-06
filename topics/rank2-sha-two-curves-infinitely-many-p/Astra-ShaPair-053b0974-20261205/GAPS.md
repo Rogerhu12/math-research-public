@@ -103,3 +103,7 @@ The [strict Hasse scope note](notes/the-bounded-source-of-the-first-strict-hasse
 ### R106: the completed positive term is actually removed
 
 The [single physical convolution](results/R106-one-original-convolution-without-the-full-positive-correction.md) pays simultaneous Fourier nonvanishing and omits the full angular-energy correction. It preserves the bad same-column Gram modulo p². The former leading-8 obstruction no longer applies; the actual norm baseline is (p−1)^{p−2}, with the stated extra factor under badness. The current upper constant is still 12, so no infinitude has been obtained. The live gap is a strict estimate or genuinely shared original arithmetic information, not positivity/nonvanishing of this new matrix.
+
+### R107: one original object on an unrestricted positive-density progression
+
+The [inert auxiliary extension](results/R107-inert-study-primes-and-the-full-auxiliary-progression-for-the-original-resolvent.md) pays the ordinary-versus-inert Fitting interface without an unpublished µ-zero hypothesis. For the same R18 eight-term Gaussian product pair, cofinite badness now implies bounded β-moments of its order on every prime Q≡1 mod8, for each 0<β<1. Proving unboundedness for any such β on this exact object would prove infinitely many finite usual primaries for E219. This supplies the full auxiliary family; the horizontal lower bound has not been proved. The different forty-eight-quadratic object is not silently substituted.
