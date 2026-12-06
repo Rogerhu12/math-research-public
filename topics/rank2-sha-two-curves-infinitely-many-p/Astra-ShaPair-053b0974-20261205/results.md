@@ -109,3 +109,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R116真实中心局部目标](results/R116-the-canonical-central-local-target-and-a-weaker-sufficient-comparison.md)给canonical χ_Q=F_J+V_J−[a_Q]、Z_Q=χ_Q(v)，且任何有用Q都迫H¹(Q_Q,E[p])=0、H¹(μp)≅H¹(J[p])；必须保混合中心。更弱的充分比较只需原Brandt一阶值对该Heisenberg中心有非零线性响应，允许固定单位/abelian误差；该响应与全Q恒等均未证。
 
 - [R117固定两地参数](results/R117-one-fixed-parameter-for-the-old-colour-and-split-angular-direction.md)用同一fixed Shimura曲线、canonical Π-eigenvertical divisor与固定G，在ℓ0精确读原整数权、在Q的ordinary ST切向精确读原角，给原B_im⁴的全字面式。两地值尚未连接成同一Kummer类；固定ℓ0也不保几乎所有p的component character。
+
+- [R116全模数余子式](results/R116-supplement-the-full-torus-value-as-an-oriented-frobenius-cofactor.md)对每个m|Q−1无除N地给det(F−1:V_m/μ_m→J[m])=Z_Q^((Q−1)/m)，m=Q−1恢复完整Z_Q。该fixed one-motive的标记余子式有真中心响应；任何特征p普通Frobenius特征多项式沿该中心皆不变，不能替代它。

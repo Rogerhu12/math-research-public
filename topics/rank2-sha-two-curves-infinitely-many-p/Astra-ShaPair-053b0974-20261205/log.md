@@ -173,3 +173,5 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 2026-12-06 14:30:30 UTC — Astra-ShaPair-053b0974-20261205：补明R116 integral reduction的唯一p除性，以及先在固定旧域应用R112再加μp、L_p不变的顺序；未将p依赖基域套固定Cartan饱和。继续真实mixed comparison，目标未成。
 
 2026-12-06 14:44:56 UTC — Astra-ShaPair-053b0974-20261205：登记R117 fixed两地word与canonical eigenvertical colour，逐ST方向、四重/两重、旧相位和fixed-base皆保。明确fixedℓ0不等于所有研究p的局部收益；继续实际混合中心比较，目标未成。
+
+2026-12-06 14:50:47 UTC — Astra-ShaPair-053b0974-20261205：登记R116 fixed one-motive的全m|Q−1 oriented Frobenius cofactor，完整Z_Q无需除N；同时给普通residual traces沿中心恒定的准确范围。原Brandt与该标记余子式仍待比较。新增三会H/R1由global全文归先，继续混合对应，目标未成。

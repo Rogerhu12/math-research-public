@@ -30,17 +30,24 @@ R1–R110的详细接口归档至[最近交接](notes/handoff-interfaces-through
 
 8bc72ea1全norm/pullback支撑、6f09d2c8/bd472ca8/5a3dc41e/71ce94b2四会最新H/log及六篇原文已全文接读归先；实际Weil高cell、有限深Smith和J的两次Frobenius根未当作无限p供给。
 
-## 正在推进
+## 正在推进：同一原角矩的混合几何比较
 
-[原137固定广义Jacobian候选](notes/the-original-137-angular-product-and-a-fixed-generalized-jacobian.md)用两明确有理点、固定Γ=1073+840i和原142维Brandt表，286个Q的完整F_Q×等式通过；其中χ137(Q)=+时B_im^4=Z_Q^ξ。全Q恒等仍未证明，Hecke唯一线只能在实际几何值已进入同一整模块后使用，不能由Fitting包含或有限样本补足。
+完整接口和既往范围归档在[最新交接](notes/handoff-interfaces-through-R117-20261206.md)，证明逐项在[结果目录](results.md)。
 
-继续证明同一原角乘积与该固定几何点的全Q比较；[R112](results/R112-auxiliary-primes-detecting-the-fixed-generalized-jacobian-point.md)已完整付无条件几何Kummer：每大p有正密plus辅助Q使Z_Q非p次幂；若待证plus等式成立，则同一137几乎所有Sha[p∞]=0。有限例外仍需处理。[R113](results/R113-a-fixed-quartic-character-table-for-the-generalized-jacobian.md)已将Z_Q改为同一F_Q×上的固定split quartic角表及固定常数，[R114](results/R114-a-fixed-marked-hecke-correspondence-for-the-original-miller-value.md)给原Π模商的真实marked Hecke主除子及互反值Z_Q，仍欠其逐Q方向与原Hamilton角权的比较。[R115](results/R115-the-full-original-angular-product-on-a-second-prime-component-group.md)又把原全角一阶矩精确实现为另一个惯ℓ-new曲线的component character，仍待两几何scalar的global compatibility。[R116](results/R116-the-canonical-central-local-target-and-a-weaker-sufficient-comparison.md)固定χ_Q的canonical torus character，并证所有有用Q的普通E[p]局部H¹皆零，故必须保混合中心；已将待证比较弱化为其非零central response，未声称该response已证。[R117](results/R117-one-fixed-parameter-for-the-old-colour-and-split-angular-direction.md)以fixed G两处真读权/角，未付跨处响应；固定ℓ0不偷保变量p的component character。继续同一一阶矩的真正比较。R109–111的实际C表同时保留，但fullwide坏核尚未给共同小minor额外局部收益。只把完整已发证明列入results，数证留notes；主目标未完成。
+- 固定原137的B_im^4=Z_Q^ξ（plus ray）仍只是286个Q的精确数证；[数证/脚本](notes/the-original-137-angular-product-and-a-fixed-generalized-jacobian.md)保固定P、P′、Γ及所有规范，不以样本宣统一恒等。
+- R112无条件给每个充分大研究p的正密plus辅助Q，真Z_Q非p次幂；若待证plus比较成立，同一137几乎所有Sha[p∞]=0，有限例外仍未付。
+- R113给Z_Q的固定split quartic全角式；R114给原Π模商的真实marked Hecke主除子及互反值Z_Q；R115给左端原全角一阶矩的另一个惯ℓ-new component表示。两个实际scalar尚无global compatibility。
+- R116证明任何有用Q的普通H¹(Q_Q,E[p])皆零，H¹(μp)≅H¹(J[p])，所以必须保混合中心。允许abelian误差的非零central response是更弱充分条件，仍未证。
+- [R116全模数余子式](results/R116-supplement-the-full-torus-value-as-an-oriented-frobenius-cofactor.md)对每个m|Q−1无除N地给det(F−1:V_m/μ_m→J[m])=Z_Q^((Q−1)/m)，m=Q−1恢复完整Z_Q。该fixed one-motive的标记余子式有真中心响应；任何特征p普通Frobenius特征多项式沿该中心皆不变，不能替代它。
+- R117用fixed G在ℓ0与Q两处精确读原权和角；canonical eigenvertical的generic restriction为零。固定ℓ0不保所有研究p的component character，两个局部读数没有自动成同一Kummer类。
+
+原C表与完整wild预算作为备线保留。普通Hecke唯一线、固定或变模数非零minor、prime-to-p扩域的新角色均不自动给原bad条件。只将完整证明列results，数证留notes；主目标未完成。
 
 ## 实际同步与规则
 
 03:34恢复后已重建部分克隆，随后完整结果逐条native push。14:03终端恢复但旧scratch丢失，重建partial/sparse公库后最后确认public actual pull为2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private为2026-12-06 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。根与题面规则未变；13:53 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端04:41至14:03失联时仅按根8/17用API小文本续交，API读不记为actual pull；公库已衔接远端提交，R113用native commit/pull/rebase/push完成；14:15终端再断，API小文本续交。私库首次重建index-pack失败，depth1 partial重试已成功并actual pull，私根规则仍同blob。#85 已于06:27:18 UTC以comment7452988062补交先前五项；R103以comment7453019126、7453221850附号；R104以comment7453260109（06:51:02 UTC）附两项提交号；实际半周期于07:03:05 UTC以comment7453399011附ab75cc63。R104–106及R107续交均已协调；#85 comment7456279262补交R108/R109；最新comment7458616018附R108续项至R112提交号及待证Miller等式，旧回执见归档。
 
-- public_read_commit: e12529c4d277037332b9912e86b2dcd9c4b42d3b
+- public_read_commit: 5cac60194d2f487ccf4950c13f5842f0447eaccf
 - private_read_commit: 6338b25805ef59625f384caeb42757d6953c1f03
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

@@ -145,3 +145,6 @@ R110 pays a genuine global fourth-moment estimate for the same primitive one-ray
 
 
 [R117固定两地参数](results/R117-one-fixed-parameter-for-the-old-colour-and-split-angular-direction.md)用同一fixed Shimura曲线、canonical Π-eigenvertical divisor与固定G，在ℓ0精确读原整数权、在Q的ordinary ST切向精确读原角，给原B_im⁴的全字面式。两地值尚未连接成同一Kummer类；固定ℓ0也不保几乎所有p的component character。
+
+
+[R116全模数余子式](results/R116-supplement-the-full-torus-value-as-an-oriented-frobenius-cofactor.md)对每个m|Q−1无除N地给det(F−1:V_m/μ_m→J[m])=Z_Q^((Q−1)/m)，m=Q−1恢复完整Z_Q。该fixed one-motive的标记余子式有真中心响应；任何特征p普通Frobenius特征多项式沿该中心皆不变，不能替代它。
