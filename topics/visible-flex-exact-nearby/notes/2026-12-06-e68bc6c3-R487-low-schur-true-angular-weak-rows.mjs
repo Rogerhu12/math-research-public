@@ -24,7 +24,7 @@ export function trueAngularWeakRows(maxMode,halfNodes=512){
    H+=x*lo.h;L+=x*lo.l;U+=y*hi.h;V+=y*hi.l;}
   return [(BigInt(H)*limbBig+BigInt(L))<<68n,(BigInt(U)*limbBig+BigInt(V))<<68n];
  }
- function rows({l,r,endTime,coeff,metric,complexBounds,type,border}){
+ function rows({l,r,endTime,coeff,metric,complexBounds,type,border,pointsOnly=false}){
   const w=metric.w,u=metric.u,k=metric.k,w2=sq(w),K=div(k,w2),v=coeff.v.map(b=>b.reduce(hull)),p=coeff.p.map(b=>b.reduce(hull)),q=coeff.q.map(b=>b.reduce(hull)),
    ss=oneshift(q.map((z,j)=>div(sub(z,mul(u,p[j])),w2))),tt=oneshift(plus(daa(v),p.map(z=>mul(u,z))).map(z=>div(z,w2))),
    st=da(p.map((z,j)=>sub(z,mul(u,v[j])))).map(z=>div(z,w2)),arrays=[v,p.map(z=>div(z,w)),da(v).map(z=>div(z,w)),ss,st,tt].map(prep),
@@ -45,7 +45,8 @@ export function trueAngularWeakRows(maxMode,halfNodes=512){
    }
    points[0].push(mul(Z,fac));points[1].push(neg(mul(Y,fac)));points[2].push(mul(sub(X,div(mul(chi,F),Z)),fac));points[3].push(V);
   }
+  if(pointsOnly)return points;
   return points.map((xs,k)=>project.project(xs,as(complexBounds[k])[1],k===1).slice(0,maxMode+1));
  }
- return {rows,halfNodes,maxMode};
+ return {rows,halfNodes,maxMode,project};
 }
