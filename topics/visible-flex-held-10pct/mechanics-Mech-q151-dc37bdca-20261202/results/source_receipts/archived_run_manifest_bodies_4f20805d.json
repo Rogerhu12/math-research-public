@@ -7629,6 +7629,14 @@
       "producer_script": "read_actual_halfturn_and_a60_fold_and_a30_material_pair_archives_4f20805d.py"
     },
     {
+      "path": "results/runs/47614250459/extension-1-H060-30-full-amplitude-and-two-energy-valley-flanks-from-real-sources/run.json",
+      "bytes": 24386,
+      "sha256": "ece697fd9e992437e1b254ff513f2f023885988beef21c884cf36f0c1954ee9d",
+      "git_blob": "c6fcd141fefeb358ace422684073bee1388a0d6c",
+      "source_commit": "476c0c110732ca62830a6f1f89d311c0cc1e6359",
+      "producer_script": "amplitude_H060_fixed30_peak_and_two_valley_controls_from_23_measured_gradients_4f20805d.py"
+    },
+    {
       "path": "results/runs/47614250459/extension-1-a90-read-actual-M13-continued-minimum-and-saddle-at-h00218/run.json",
       "bytes": 3343,
       "sha256": "ac4f437fb1feaf2967aaba164d130b20881513e6648a72abe87a25f90a6f66f5",

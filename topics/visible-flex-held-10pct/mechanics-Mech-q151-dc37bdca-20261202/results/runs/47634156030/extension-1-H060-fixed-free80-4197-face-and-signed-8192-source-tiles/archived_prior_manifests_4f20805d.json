@@ -1,0 +1,8 @@
+{
+  "source_commit": "476c0c110732ca62830a6f1f89d311c0cc1e6359",
+  "retained_current_manifest": "results/runs/47634156030/extension-1-H060-fixed-free80-4197-face-and-signed-8192-source-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 24386,
+  "tracked_directory_before_bytes": 199030670,
+  "registry_sha256": "bb2a81b24c73615613f14460c86e5bf7b3b083527d59f5e5b00a93535ac26b6b"
+}
