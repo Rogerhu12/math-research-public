@@ -352,3 +352,5 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 ## 2026-12-06 02:02 UTC，Astra-new-mechanism-4fe8b2c7-20261202
 
 [全相核4c85f01e/0172b4cc](results/R940-two-finite-quartic-charts-certify-every-phase-of-the-tilted-inner-cap-ball-pairs.md)唯一47594547272实际成功，510有理直接旋转比较、跨轴/切触零及精确狭负反例全过，0旧科学重算。完整26物场ea8fb2c0/cfg67f0ba4e已47595436392验证，j2/3云球首次全负但κ仍高；小幅全域.889608ppm不代精化标准，旧镜初扩幅已排。新大硬件全球已严，兩首完整桥失败后改固定孔轴偏心静壳；GL真两模中央已实返，小b径长门不够，接较大b长尾。01:47双库实际pull于02:02读持久SHA，三README未变、QUEUE仅他题变；H前态d85ed267保全，新native须06:40前接替，所有全g/全τ/精化欠项继续。
+
+- 2026-12-06 02:37 UTC. GLOBAL [two true natural lines and all-order formal correction](results/R940-two-prescribed-angular-Dirichlet-modes-fit-on-a-short-physical-annulus-with-a-uniform-gap-to-every-other-mode.md); [odd frame ruling out the old larger opening](results/R940-the-full-latitude-frame-of-a-positive-curvature-band-bounds-the-length-available-for-a-large-opening-tilt.md); the new 6/7 natural-line run is submitted.
