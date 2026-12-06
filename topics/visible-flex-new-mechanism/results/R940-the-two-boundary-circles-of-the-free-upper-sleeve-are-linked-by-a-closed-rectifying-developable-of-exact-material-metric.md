@@ -115,3 +115,18 @@ This weighted primitive preserves an arbitrary common material reference angular
 
 
 The first whole-elbow Frenet fit used source `8bdf469bb1f6e95cef3b6498d81677e2ce0a286f` and parameter blob `e0b9fa53e6ccc0be79ce98004247a4db882cac71`. Run `47620402786`, job `145989961796`, reached its 45-minute limit before writing its first complete physical field. The run returned no artifact. No additional metric or curvature bound follows from it. The five previously certified central sleeves remain available in their original artifacts.
+
+
+## A complete terminal state before imposing the exact angular speed
+
+Recover the stored true central sleeve, broaden its restoration of the nondevelopable original elbow and upper cap, and make actual Cartesian perturbations with two disjoint clamped fifth-degree splines. The upper disk has additional polynomial directions in the original regular Cartesian pole coordinates. Both prescribed nose-point evaluations annihilate the perturbation coefficients. The central sleeve and the lower exterior keep their full two-jets. At each trial read the complete first form, both principal curvatures, both signs of rolling ball against the entire cloud, the unit-binormal spatial equation on positively curved geodesic latitudes, and the mixed radial scalar equation on the nonflat meridians. The last two equations are numerical residuals, in addition to the direct geometric measurements. Curvature and ball rows in the table are respectively \(\max(0,r|\kappa|-1)\) and \(\max(0,1-d^2/r^2)\); positive values violate the sampled condition.
+
+| Complete terminal layout | Points | Original metric error | Final metric error | Original curvature excess | Final curvature excess | Final ball excess |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Work | 1547 | 1.015725 | .764833 | 12.612865 | 7.564744 | .999125 |
+| Acceptance | 4550 | 1.022737 | .903625 | 12.480006 | 8.609050 | .999777 |
+| Independent | 9009 | 1.023231 | .938466 | 12.619921 | 8.835388 | .999901 |
+
+The original failure to save the first complete field was repaired by checkpointing both source layouts before fitting. The terminal fit used three hard-point-clamped 60-dimensional spatial subspaces constructed from the actual violating rays. Accepted amplitudes were \(1,1/2,1\). The independent binormal residual moved from 1.802949 to 1.805499 and the scalar meridian residual from 1.164350 to .726471. Maximum marker drift was \(8.30\,10^{-18}\) and the independent local direction check was below \(1.72\,10^{-8}\). The terminal common metric and tube therefore remain open, and this calculation supplies no time interpolation.
+
+Source b714b440738e8a3ded841f4455fe29727ccd9126, run 47628807360, job 146016317335, stores the coefficients, material grids, original two-jets, trial two-jets and independent full geometry in Actions artifact 15979002121 of 5354672 bytes, SHA256 2645fdd691e3671476f179f8b0f9d4089f893543c86197c999dd612b1cacdd8d. The terminal source and acceptance layouts had both been written after 0.88 process seconds.
