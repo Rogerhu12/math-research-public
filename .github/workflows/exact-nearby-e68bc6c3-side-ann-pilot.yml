@@ -1,0 +1,93 @@
+name: Exact nearby positive material side annular comparison
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/exact-nearby-e68bc6c3-side-ann-pilot.yml"
+      - "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/side-ann-check.mjs"
+
+permissions:
+  contents: read
+
+jobs:
+  annulus:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 140
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        part: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/results/R395-positive-cap-budget.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-root-moment/
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-cap/validate.cjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-exact-384-mixed-cap-input.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-center/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-parametric/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-inner/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-first-faces/receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.22.3"
+      - name: Build actual fixed-coordinate trial and two strong annular bounds
+        working-directory: topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip
+        env:
+          PART: ${{ matrix.part }}
+          R422_MATERIAL: "1"
+          R422_EIGHTH: "3"
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/side-ann"
+          node side-ann-anchor.mjs 1 .4375 "$work/surface-m"
+          node side-ann-anchor.mjs 1 .453125 "$work/surface-zero"
+          node side-ann-anchor.mjs 1 .46875 "$work/surface-p"
+          node side-ann-trial.mjs "$work" "$work/trial.gz"
+          node side-ann-geometry.mjs .4453125 .0078125 "$work/geo.json"
+          geometry=$(sha256sum "$work/geo.json" | cut -d' ' -f1)
+          trial=$(gzip -cd "$work/trial.gz" | sha256sum | cut -d' ' -f1)
+          total=$(python -c 'import gzip,json,sys; print(len(json.load(gzip.open(sys.argv[1]))["W"])-1)' "$work/trial.gz")
+          first=$((total * PART / 6))
+          end=$((total * (PART + 1) / 6))
+          ids=$(seq -s, "$first" "$(( end - 1 ))")
+          node side-ann-check.mjs "$work/trial.gz" "$work/geo.json" "$ids" > "$work/rows"
+          node side-ann-transfer.mjs "$work/rows" "$first" "$end" > "$work/part-$PART.json"
+          python -c 'import gzip,json,sys; f,p,t,g,n=sys.argv[1:]; a=json.load(gzip.open(f)); r=json.load(open(p)); r.update(trial=t,geometry=g,total=int(n),leftBoundary=a["W"][0],rightBoundary=a["W"][-1],knots=[.4375,.4453125,.453125]); open(p,"w").write(json.dumps(r,separators=(",",":")))' "$work/trial.gz" "$work/part-$PART.json" "$trial" "$geometry" "$total"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: side-transfer-${{ matrix.part }}
+          path: ${{ runner.temp }}/side-ann/part-*.json
+          retention-days: 1
+  join:
+    needs: annulus
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/results/R395-positive-cap-budget.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-metric-jets.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/side-ann-join.mjs
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.22.3"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: side-transfer-*
+          path: ${{ runner.temp }}/e68-transfer
+          merge-multiple: true
+      - name: Continue both admissible comparisons to the root overlap
+        run: node topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/side-ann-join.mjs "$RUNNER_TEMP/e68-transfer"
