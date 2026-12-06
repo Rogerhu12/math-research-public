@@ -68,6 +68,8 @@
 
 ## 历史索引
 
+- [Tilted planar handle sleeves and the sign of their curvature](results/R940-an-improper-endpoint-isometry-cannot-be-continued-across-the-tilted-planar-opening-of-the-long-solid-handle.md) A positive-curvature point rules out exact continuous continuation to the inverted endpoint. Two independent whole Cartesian annuli fail their diameter, rolling-ball and metric budgets.
+
 - [The unrestricted baseline area test leaves a diameter gap](notes/2026-12-06-47593437244-an-intrinsic-area-test-on-unrestricted-baselines-of-the-extended-spindle-displacement.md) A temporal tensor comparison forces positive normalized area on 58 radial spans. Its diameter lower bound .05293 is below the allowed .48632.
 
 - [Every common mirror baseline of the stored moving spindle fails the macroscopic marked gate](results/R940-three-time-tangent-differences-bound-the-initial-diameter-of-every-thick-mirror-spindle-carrying-a-prescribed-physical-motion.md) Arbitrary scalar multiplication and arbitrary truncation preserve a strict upper bound .142807 on the marked ratio.
