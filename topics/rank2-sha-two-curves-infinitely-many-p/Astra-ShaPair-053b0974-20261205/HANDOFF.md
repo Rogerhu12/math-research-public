@@ -30,21 +30,19 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 ### R104：实际扭点表与首层整数
 
-完整接口见[交接归档](notes/handoff-interfaces-through-R104-20261206.md)，证明逐项在[结果目录](results.md)。原 Gaussian Euclid cocycle 的固定旧字母、单位终端及碰撞已付；X₂ 保通常 v≥D，原 complete Fourier 的特征零非零已由 full CRT/L(1) 证明。同一组整权给两原曲线全部相关量 O(p⁶(logp)²)，坏时p⁴整除，差额仍在。真实半周期给 b♯=0；完整 Fay 仍保留相关第二旧包，不能追加原坏条件。新会 GPT62 的 bb721d241c9af16762ecee112a3807fce7e2b44c H/log/R1已接读，全部Gaussian norm二维结论归先。
+完整接口见[交接归档](notes/handoff-interfaces-through-R104-20261206.md)，证明逐项在[结果目录](results.md)。原 Gaussian Euclid cocycle 的固定旧字母、单位终端及碰撞已付；X₂ 保通常 v≥D，原 complete Fourier 的特征零非零已由 full CRT/L(1) 证明。同一组整权给两原曲线全部相关量 O(p⁶(logp)²)，坏时p⁴整除，差额仍在。真实半周期给 b♯=0；完整 Fay 仍保留相关第二旧包，不能追加原坏条件。新会GPT62的bb721d24及8bc72ea1的ef9a9f93 H/log/R1已全文接读，norm-only二维与全norm/pullback有限深支撑直接和均归先。
 
 ### R105：实际矩阵及必须换掉的正补项
 
 完整接口见[交接归档](notes/handoff-interfaces-through-R105-20261206.md)。原E[p²] Gaussian群矩阵真非奇，modp corank≥rp−⌊r²/4⌋；middle正定Gram真降至p−2维。四线Radon整左逆及Θ(p²)最优输入把upper13→12，但full positive correction强制lower8，不能靠改upper赢bad系数1。strict-Hasse全部j<p²的lowest nontrivial-line tests只读O(r²)源系数；高层未排除。这些原对象的完整证明均已登记。
 
-### R106：去掉完整正补项的原单行
+### R106–107：原单行与全辅助等差族
 
-[真实单行卷积](results/R106-one-original-convolution-without-the-full-positive-correction.md)以O(logp)个原wild平移差分、有限五值角调整同时保证两曲每个Fourier非零；共同能量O(p¹⁰(logp)⁴)。无Σ角正补项的(p−2)维Gram严格正定，logdet≤(12logp+4loglogp+O)(p−2)。逐δ augB∈p，故bad时同列Gram modp²完全保持；未宣二位自动零。其实际Norm下界降为(p−1)^{p−2}（bad再乘p^{4(p−2)/(p−1)}），原leading8障碍已确实移除，strict预算仍缺。
+详细接口已归档至[交接索引](notes/handoff-interfaces-through-R107-20261206.md)。R106真实去掉full positive correction并保原单行Fourier非退化；两norm-one圈只保quadratic，把upper12→11，bad系数仍1，不继承旧modp²。R107补齐惰性研究p的通常raw Fitting，保所有有限因子；若219成功p有限，同一R18八值乘积对在全Q≡1mod8的每个0<β<1阶次方平均有界。缺此原对象的真实平均下界。
 
-[两norm-one圈的实际角筛](results/R106-supplement-the-two-norm-one-cosets-and-the-height-eleven-bound.md)从degree-p quotient isogeny的两次微分因子证明内部角均落I³；两圈端点修正只留原quadratic。共同原wild I³微扰保augmentation空间非退化，Gram upper降至(11logp+3loglogp+O)(p−2)。bad仍p^{p−2}；此次仅保quadratic，不沿用上一对象的modp²比较。
+### R108：原137与秩零1的单值配对
 
-### R107：惰性研究素数与同一完整辅助等差族
-
-[原raw angular Fitting](results/R107-inert-study-primes-and-the-full-auxiliary-progression-for-the-original-resolvent.md)已从已登记K上rank1 Euler基本性和已刊JLK补齐惰性p；唯一惰位只施通常p exp*一行，保全部有限因子，无BKHO前件。R18真实八项Gaussian表在全部大Q≡1 mod8上，若219成功p有限，则其实际乘积对的ord整除 N_S·∏_{ℓ∉S}ℓ^{⌊vℓ(N)/2⌋}，N=(Q−1)/4；每个0<β<1的ord^β平均有界。须证这个同一R18对象平均无界；未把别会48-quadratic在薄子族的比较扩大到全Q。
+[完整配对](results/R108-one-value-brandt-pair-for-the-original-137-resolvent.md)直接由R8原标记校准W137和W1，固定level32·137 Gaussian Brandt型无3-neighbor；每角两lift同值，H_Q(x)=2η(t)Φ(tg_Q)。Q89的两Tunnell系数非零付固定有理比较常数。全群环Q⁻¹W137 W1#等于单位/translation乘H²，R107把同一全AP阶平均判据传给137本身。还缺该乘积的实际阶下界，非完成。
 
 ## 正在推进
 
@@ -52,12 +50,12 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 ## 实际同步与规则
 
-03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变；07:28 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85 已于06:27:18 UTC以comment7452988062补交先前五项；R103以comment7453019126、7453221850附号；R104以comment7453260109（06:51:02 UTC）附两项提交号；实际半周期于07:03:05 UTC以comment7453399011附ab75cc63。R104–106及R107续交均已协调；#85最新comment7454150073、#84 comment7454150247附6133dca0等准确提交号。
+03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变；08:27 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85 已于06:27:18 UTC以comment7452988062补交先前五项；R103以comment7453019126、7453221850附号；R104以comment7453260109（06:51:02 UTC）附两项提交号；实际半周期于07:03:05 UTC以comment7453399011附ab75cc63。R104–106及R107续交均已协调；#85最新comment7454150073、#84 comment7454150247附6133dca0；#85 comment7454185790附1183ce51。
 
-- public_read_commit: a2a728c05b5b2d4edca0413458aaf2beb98c8c0e
-- private_read_commit: 8da3b92e8fe4b1d8dee60391aa6c32ed4892a828
+- public_read_commit: d0df5ba679d1b4340ae7a15d8ef6899e9e487c0f
+- private_read_commit: e9be20243dad6493b6e3e57d70e4208a876daf27
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-05:02–05:22及06:12起API主配额403，分别05:24、06:25恢复；07:03再403后07:24恢复；终端08:02及08:06两库actual pull尝试仍在启动前502。临时状态重置后已从remote重读本会metadata，已发证明无丢失，待交小稿续交。每小时actual pull继续按恢复情况重试；每次pull核差异，非快进立刻pull/rebase再推，不force。令牌只用临时命令环境；单MD<100KB、HANDOFF<10KB。协调记录见[notes](notes/coordination-backlog-20261205-1902.md)。
+05:02–05:22及06:12起API主配额403，分别05:24、06:25恢复；07:03再403后07:24恢复；08:10再403后08:25恢复；终端08:02及08:06两库actual pull尝试仍在启动前502。临时状态重置后已从remote重读本会metadata，已发证明无丢失，待交小稿续交。每小时actual pull继续按恢复情况重试；每次pull核差异，非快进立刻pull/rebase再推，不force。令牌只用临时命令环境；单MD<100KB、HANDOFF<10KB。协调记录见[notes](notes/coordination-backlog-20261205-1902.md)。
