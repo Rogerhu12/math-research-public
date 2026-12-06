@@ -7915,6 +7915,14 @@
       "git_blob": "e2e129dbbc9d25f464c701bbf8589242e8e73c3e",
       "source_commit": "b165aaf7a6e8e3f4a09cbe981129045e80307389",
       "producer_script": "read_H080_soft_free_measured_244_full_chronological_grip_path_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47635150214/extension-1-read-H010-fixed60-six-selected-material-fields-and-source-progress/run.json",
+      "bytes": 3076,
+      "sha256": "719df3853525aee7ebfab35fdeb126094ceb80719c9360ab8a7570a8bea0684a",
+      "git_blob": "e5abf3d2afd79634dca665bf0600c06020465fb8",
+      "source_commit": "0fa35f59def2c781f985c1ae304c368b6b63f25d",
+      "producer_script": "read_H010_registered_fixed_windows_from_their_actual_step_budget_archive_4f20805d.py"
     }
   ]
 }
