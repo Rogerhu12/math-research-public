@@ -1,0 +1,72 @@
+{
+  "H040": {
+    "archive": {
+      "run_id": 47656453667,
+      "job_id": 146103913479,
+      "source_commit": "0c1339b9f419f1130b796f7d8e03ef142797256e",
+      "archive_id": 16000051744,
+      "archive_name": "q151-extension-47656453667-1-H040-unfinished-positive-controls-from-actual-source-fields-with-24-HVPs",
+      "archive_bytes": 217597553,
+      "archive_sha256": "c8f137d0b4470b864abc343497636edddfa2fc96c3b20e4ac5985770daac2bfb"
+    },
+    "producer_request": {
+      "path": "parameters/H040_selected_positive_controls_from_their_saved_current_G3_fields_4f20805d.json",
+      "ref": "0c1339b9f419f1130b796f7d8e03ef142797256e",
+      "bytes": 3045,
+      "sha256": "dd2524ae9d7bc042a4ad645b87b4a7be6e9af78d8a835c11e478e5c53f80c128"
+    },
+    "producer_job": {
+      "path": "parameters/H040_selected_positive_controls_from_their_saved_current_G3_fields_4f20805d_job.json",
+      "ref": "0c1339b9f419f1130b796f7d8e03ef142797256e",
+      "bytes": 557,
+      "sha256": "07613abfbed1f849c4f610e89a1ba2014c6aa7d9c8337b1f72dd9be15b114b4d"
+    },
+    "producer_entry": [
+      "scripts/amplitude_H040_H080_saved_positive_controls_with_their_original_source_rows_4f20805d.py",
+      "565cc4f4deca399e8f2a0c94b5ca9f23f5e1eba32c865dd9dd9a1b130e62f518"
+    ],
+    "original_reader_request": {
+      "path": "parameters/read_H040_H080_actual_selected_positive_fields_and_source_cursors_4f20805d.json",
+      "ref": "0c1339b9f419f1130b796f7d8e03ef142797256e",
+      "bytes": 4032,
+      "sha256": "28d3ddad3affcc55000eb32a3c131e0a764b9622a446440da5f3bed517cae089"
+    },
+    "incoming_archive": {
+      "archive_bytes": 217029835,
+      "archive_id": 15987129445,
+      "archive_name": "q151-extension-47624028778-1-H040-actual-selected-positive-amplitudes-with-matching-source-gradients",
+      "archive_sha256": "55e8ed7484ff2d55d54a4fdad99ebe3d42fc96a426f375dc85c9f7a2756a92a5",
+      "job_id": 146001967780,
+      "run_id": 47624028778,
+      "source_commit": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d"
+    }
+  },
+  "H020_60": {
+    "resumed_worker": [
+      "scripts/amplitude_H020_fixed60_full_intermediate_field_after_its_eightieth_measured_iterate_4f20805d.py",
+      "8cb355cd81d2213ad29a499c6cebdb7c1f750061fa737fe37a7699c6913cef84"
+    ],
+    "resumed_request": [
+      "parameters/amplitude_H020_fixed60_full_intermediate_field_after_its_eightieth_measured_iterate_4f20805d.json",
+      "a4f41d46c52962ef8902e8720a84d5d46f13084b5a0fdecadd272148b6f69c1f"
+    ],
+    "resumed_job": [
+      "parameters/amplitude_H020_fixed60_full_intermediate_field_after_its_eightieth_measured_iterate_4f20805d_job.json",
+      "efafb78d289249af733ffb5457f55cec865a2a65a19416d46d15167af0bdf1a2"
+    ],
+    "archive": {
+      "run_id": 47674598249,
+      "job_id": 146161384860,
+      "source_commit": "58d2506355eabdf61d6a492262601e5396ac098e",
+      "archive_id": 15999396775,
+      "archive_name": "q151-extension-47674598249-1-H020-60-full-intermediate-field-from-its-measured-80th-source-with-24-HVPs",
+      "archive_bytes": 216957340,
+      "archive_sha256": "510231c9d482160a8d7079d1c6534f0339e14fb1e3a675e4548fbb82cbf9a4ed"
+    }
+  },
+  "operators": {
+    "scripts/read_H010_4035_well_and_H080_resumed_positive_fields_from_their_archives_4f20805d.py": "0e311808b272d97aad2a1a902d984181499b85f176e3c683f9f75988f3e0e433",
+    "scripts/read_H020_fixed60_actual_full_endpoint_at_3009_material_coordinates_4f20805d.py": "f1109bef26c6a8e703ad8c7cf08b85a56d5525ed7256171425a3a543aedda427",
+    "scripts/amplitude_H010_fixed_peak_fields_from_measured_gradients_with_longer_krylov_search_4f20805d.py": "33b4af0c5a3c8f06e6793892ed0ddea9296d7c0d6a5467a9e52f8357dcc30ffc"
+  }
+}
