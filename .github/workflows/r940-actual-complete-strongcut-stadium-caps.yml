@@ -1,0 +1,49 @@
+name: Whole strong-cut stadium cap six-jets
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/run-actual-asymmetric-strongcut-complete-caps-20261206.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  actual-complete-cap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      SCRIPT: topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_asymmetric_plane_cut_stadium_caps_with_physical_six_jets_and_two_regular_material_charts.py
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_asymmetric_plane_cut_stadium_caps_with_physical_six_jets_and_two_regular_material_charts.py
+      - name: Verify literal source and both current rules
+        run: |
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = 54ea7190110fd3437ef032ea4d51363d401ac264
+          test "$(git hash-object "$SCRIPT")" = eafd4eef1029cd01235aff2aa935f889293dd991
+          python3 -m py_compile "$SCRIPT"
+      - name: Prepare numerical runtime
+        run: |
+          python3 -m venv "$RUNNER_TEMP/strong-cut-env"
+          "$RUNNER_TEMP/strong-cut-env/bin/pip" install --only-binary=:all: numpy==2.5.5
+      - name: Evaluate the new two-chart cap, true contact transitions and paired intrinsic curvature
+        run: |
+          "$RUNNER_TEMP/strong-cut-env/bin/python" "$SCRIPT" --out strongcut-complete-caps --angular 384
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: strongcut-complete-caps-and-regular-pole
+          path: strongcut-complete-caps/
+          if-no-files-found: warn
+          retention-days: 45
