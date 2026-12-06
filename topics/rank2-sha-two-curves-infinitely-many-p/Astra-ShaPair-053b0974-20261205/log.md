@@ -324,3 +324,17 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 - Root fetched and read canonical b2a9f1ddfd09a3dc96fc14dece163ac5093ff407, public9d2/R1 (research e224b2910ac317b7397f04f993b3a74de97c8283), and checked the singular-fibre averages. Full all-depth negative angular distribution is credited to that session, with original c_p unchanged.
 - Archived the detailed H through R144 to preserve its complete prior interfaces while keeping the live HANDOFF below10KB. R144 native commit 964fdc0d41e66afbe4164af3a13ae6d28f3fb004 remains published. Its #85 notice is pending the stated 22:13 retry after a secondary content-creation limit.
 - Continued the original weighted source. A K2/Hilbert encoding retaining full Γ–Shapiro does not yet bypass the same arithmetic scalar; the next calculation tests genuine common constraints on both original angular values under finite successful-prime support.
+
+
+## 2026-12-06 22:25 UTC — R145 true reference and ray cup
+
+Root and global read the complete two-branch proof. The actual unshifted reference residue is retained in the first coefficient; no principal-unit reconstruction is substituted. The global reviewer required the minimal base $k_{\rm old}(E[p],\mu_p)$ (up to degree prime to p): an arbitrary unramified p-extension would erase the local Hilbert reading. The exact norm symbol leaves the connected Cartan-p² character; Shapiro retains $db_1=-\theta\smile b$. The study reading is still the same R144 scalar. No ordinary global Brauer sum of its epsilon term is available at nontrivial ray character places.
+
+The previous audit/credit commit ec98bedb1de528a92c433b3e45073c4b519b2369 was natively pushed at 22:10. Actual non-fast-forward rebases read these origin heads, checking the root/topic blobs unchanged after each:
+81ee9c5c472e81d8182e1ba661a6b11cf474f07d,
+af4b5974baa9d3b6ecf0ceb59a4b650a1e97381e,
+7a175521d79b4eb61772157da42ef4dd0cbd7e1d,
+062a34ed090e2cc442dcff282c2ee02abf3f687d,
+d5162678015543dc127fedb001339846e4ba192c.
+
+At 22:12 the native server briefly disconnected; its existing clean checkout was available again at 22:13. The single issue-comment retry at 22:13 again received a secondary content-creation limit. The next retry is held until at least22:43:15. A read of openai/math via GitHub API at22:16:32 separately hit the account's primary quota; root asked all agents to pause API reads until a coordinated probe after22:33. Native proof work and public primary-source web access continue. No incomplete proof or claimed main-goal solution has been posted.

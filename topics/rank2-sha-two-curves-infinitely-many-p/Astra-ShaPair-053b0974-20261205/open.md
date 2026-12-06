@@ -112,3 +112,6 @@ R143补篇已构造真实negative辅助族，使两原signed j读数同零、两
 
 
 R144已以两个实际见证和完整dyadic/odd-ray条件把同一(p*,106p*)带到positive study与negative auxiliary，保原U和每个j标签，得到全深M=4c_p jM_[i]S。这个Miller读数的单位性属于已有几何供给；当前必须证明原加法M在这族或其他有效族的非零，不能把右侧c_p删掉。通过Hilbert/log恢复U的principal单位不恢复原U的Teichmüller残余权，后者也须保留。
+
+
+R145现在用两支真实速度恢复原U_ar残余权，并给function-norm的K₂恒等与完整Γ–Shapiro cup。研究处j(ϖ)=0是所取纤维的额外前件；在最小old+E[p]+μp底域，局部ε读取正是R144同一c_p。其他素处的真实cup边界和augmentation nullhomotopy尚未控制；θ非平凡处不能把ε单独当普通Brauer数求和。这个局部编码不是c_p非零证明。

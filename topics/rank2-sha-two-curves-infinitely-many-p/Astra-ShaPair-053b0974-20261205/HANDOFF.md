@@ -43,13 +43,13 @@ D_p^-(j)=p^{-j}\left[1+\frac{j(p-1)+(1-p^{-2j})/(p+1)}{m_p}\right],
 $$
 实际角的同一概率是$D_p^-(\max(0,j-v_p(c_p)))$。C=±I两真实不同律与有限集独立均保；几何非零仍不消$c_p$。详细归先在[来源增量](notes/source-increment-fixed-29-and-marked-scalars-20261206.md)。
 
-当前原source的Miller/Hilbert计算保留全Γ–Shapiro与原U速度，未把普通transfer杀掉的j权误读为非零；已发现该编码仍回同$c_p$。继续有限成功p支持假设下的原完整两角共同约束，及same multiplicative J下两个旧投影损量。只有无穷不同p的通常Sha结论才算首目标。
+**R145：** 两支真实速度给137P_ar首系数，保U_ar的Teich余值；function-norm K₂恒等及完整Γ–Shapiro cup已逐式核。底域须为fixed old+E[p]+μp（可加p′扩张），j(ϖ)=0是额外纤维前件。局部ε读取仍为R144同$c_p$；θ非平凡处不能把ε单独当普通Brauer数全局求和。其他素处贡献仍待算。继续有限成功p支持假设下的原完整两角共同约束，及same multiplicative J下两个旧投影损量。只有无穷不同p的通常Sha结论才算首目标。
 
 ## 实际同步与规则
 
-21:48 native恢复、原partial/sparse检出完好。21:49:58确认两库actual pull成功，public至672ea54057dd90486ebc40ce8414d6c2d0c15d09、private至3d1fb6e23044ae60040dc819b46eff6ec451ad83。public在21:57:43再次actual pull/rebase至2acfc173后，R144推964fdc0d成功。三个README blob逐次未变。21:58 issue评论遇secondary content-creation limit，原提交已成功；单一协调者退避至22:13后重试，草稿继续原生。更早离线/API退避史完整保于归档；API读取不充作actual pull。
+21:48 native恢复、原partial/sparse检出完好。21:49:58确认两库actual pull成功，public至672ea54057dd90486ebc40ce8414d6c2d0c15d09、private至3d1fb6e23044ae60040dc819b46eff6ec451ad83。public在21:57:43再次actual pull/rebase至2acfc173后，R144推964fdc0d成功。三个README blob逐次未变。21:58、22:13 issue评论均遇secondary content limit，下次单一重试不早于22:43:15；22:16 API读取另遇primary quota，退避至22:33后根统一探测。native在22:12短暂断开、22:13恢复；两份提交此前均成功。22:10文献/归先ec98bedb推成功，非快进均立即rebase且根/题面未变；读点依次81ee9c5c、af4b5974、7a175521、062a34ed、d5162678（完整SHA见log）。更早离线/API退避史完整保于归档；API读取不充作actual pull。
 
-- public_read_commit: d5162678015543dc127fedb001339846e4ba192c
+- public_read_commit: cd246a84bec8d68af2d20026c49d3f944f8c11bb
 - private_read_commit: 3d1fb6e23044ae60040dc819b46eff6ec451ad83
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

@@ -216,3 +216,8 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 
 
 - [R144 正study与负auxiliary的同一旧divisor](results/R144-the-same-old-divisor-at-positive-study-and-negative-auxiliary-fibres.md)：两个完整数证固定(p*,106p*)，不同真dyadic因子移除后以degree prime-to-p ray同步所有precision。原完整U/j加法算子与整个共轭chart保真，R364给M_(Q,j)=2c_p jV=4c_p jM_[i]S，不除p且Miller读取为unit。尚须证明原c_p在无穷不同study p非零。
+
+
+## R145 — Original reference velocity, norm symbol and ray cup
+
+[R145](results/R145-the-original-reference-velocity-in-a-norm-symbol-and-a-ray-cup.md) gives a two-branch deformation whose true first coefficient is $137P_{137,\rm ar}(t)$ with the original $U_{\rm ar}$ value retained. A genuine function norm gives the exact Milnor-symbol identity; the residual constant is the connected Cartan-$p^2$ Miller character. The complete $\Gamma$–Shapiro cocycle has $db_1=-\theta\smile b$. On the stated $j(\varpi)=0$ fibre its local $\epsilon$ reading is the R144 moment, still $4c_p$ times the actual Miller log. The minimal local base and all scope restrictions are explicit. No global scalar sum of the $\epsilon$ term, and no new nonzero $c_p$, is claimed.
