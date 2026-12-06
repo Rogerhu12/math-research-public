@@ -1,0 +1,8 @@
+{
+  "source_commit": "fb5c1f29b4b5bf32c2b7950e9f009be3db849bb9",
+  "retained_current_manifest": "results/runs/47704104686/extension-1-read-H040-return105-650-actual-1024-material-and-face-comparisons/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 10049,
+  "tracked_directory_before_bytes": 199934401,
+  "registry_sha256": "c5a4a83a16a3599390f3b1199a7dc20767630fc55c1640e8ed79b738ba02c056"
+}
