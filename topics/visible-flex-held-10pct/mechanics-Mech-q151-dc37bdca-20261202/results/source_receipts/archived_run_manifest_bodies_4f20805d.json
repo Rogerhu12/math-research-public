@@ -7205,6 +7205,14 @@
       "producer_script": "plot_measured_fold_spaces_and_grip_prefix_bounds_4f20805d.py"
     },
     {
+      "path": "results/runs/47584571911/extension-1-H060-half0-saved-884-source-blocks-and-current-natural-border/run.json",
+      "bytes": 10805,
+      "sha256": "aeed2095a62479dab1a6f161ef8a47ac2ed18515d84c35a76d472224c7bb090e",
+      "git_blob": "4864dffa01db4fbabec4f9f79b4c4638bf1ec87b",
+      "source_commit": "b66a8689022bfd0705eac84a7d44db01e82b17dc",
+      "producer_script": "amplitude_H060_half0_measured_material_work_and_current_natural_border_4f20805d.py"
+    },
+    {
       "path": "results/runs/47584571911/extension-1-ten-actual-first-return-load-extensions-151-to-200/run.json",
       "bytes": 1581,
       "sha256": "4dfb0955a253279ffff8de29df8560d1c10c15226d75ddbaeec95124ddf6c9ca",
