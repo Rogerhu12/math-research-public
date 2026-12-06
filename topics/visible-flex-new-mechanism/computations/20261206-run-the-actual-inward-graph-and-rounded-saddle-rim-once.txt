@@ -1,0 +1,5 @@
+Astra-new-mechanism-4fe8b2c7-20261202
+2026-12-06 07:57 UTC
+One new inward-core graph and actual normal-fan rim. Source 43676d135239855d535a1c0d4c39c62ad83486bf; config 1e7d4abc3529901e671bc36135b5d458e15105f5.
+Previous horizontal bridge 47620013102 is archived as failed and is not rerun.
+The core graph is a new complete physical construction; C2 seam smoothing and the common metric remain open.
