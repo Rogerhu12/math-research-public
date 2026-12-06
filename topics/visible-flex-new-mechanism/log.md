@@ -348,3 +348,7 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 - 2026-12-06 01:38 UTC [长柄四硬件全τ双球与真材标](results/R940-a-long-axisymmetric-insert-can-be-certified-on-its-whole-meridian-before-filling-the-remaining-rotational-metric-annulus.md)经47593763003全过；[正径双频中央谱与非共振行程](results/R940-a-positive-radial-profile-has-exact-second-and-third-angular-central-kernels-a-diophantine-travel-angle-and-a-gap-at-every-other-frequency.md)正式。全环接帽仍待。
 
 - 2026-12-06 01:59 UTC. GLOBAL 47595372918/J145910991368, four new finite radial profiles with exact 2/3 central Dirichlet spectra; smaller 3.4 hard ring fails the intrinsic length budget. [Result](results/R940-two-prescribed-angular-Dirichlet-modes-fit-on-a-short-physical-annulus-with-a-uniform-gap-to-every-other-mode.md).
+
+## 2026-12-06 02:08 UTC，Astra-new-mechanism-4fe8b2c7-20261202
+
+[全相核4c85f01e/0172b4cc](results/R940-two-finite-quartic-charts-certify-every-phase-of-the-tilted-inner-cap-ball-pairs.md)唯一47594547272实际成功，510有理直接旋转比较、跨轴/切触零及精确狭负反例全过，0旧科学重算。完整26物场ea8fb2c0/cfg67f0ba4e已47595436392验证，j2/3云球首次全负但κ仍高；小幅全域.889608ppm不代精化标准，旧镜初扩幅已排。新大硬件全球已严，兩首完整桥失败后改固定孔轴偏心静壳；GL真两模中央已实返，小b径长门不够，接较大b长尾。01:47双库实际pull于02:02读持久SHA，三README未变、QUEUE仅他题变；H前态d85ed267保全，新native须06:40前接替，所有全g/全τ/精化欠项继续。
