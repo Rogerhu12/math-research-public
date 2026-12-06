@@ -57,6 +57,7 @@ export function cubicPolarPort(collar,j,width,options={}){
    const bubble=rowProduct(it.H,end,2*d,2*d),b=[l,r,bubble.slice(0,d).map(v=>-v),bubble.slice(d).map(v=>-v)];
    it.pol=Array.from({length:4},(_,k)=>Float64Array.from(l,(_,m)=>shape.reduce((s,row,q)=>s+row[k]*b[q][m],0)));l=r;
   }
+  options.onColumn?.({incident:first+offset,first,count:d,elements:el.map(it=>({l:collar.faces[it.left],r:collar.faces[it.stop],pol:it.pol}))});
   const suffix=new Float64Array(all);let price=0,outside=0,lastEight=0,tail=0,minA=Infinity,maxA=0;
   for(let t=el.length-1;t>=0;t--){
    const it=el[t],L=source[it.left],R=source[it.stop],p=it.pol,aFloor=Math.min(...collar.radialCoefficientRanges.slice(it.left,it.stop).map(q=>q[0]));
