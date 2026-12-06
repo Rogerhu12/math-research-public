@@ -1,0 +1,413 @@
+{
+  "schema": "q151-identical-reference-copy-and-publication-sources-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "e8ceab7a04854197e1848d98aa95c21d44322b42",
+  "scope": "Byte-identical copies of completed source registration and reference records. Each retained ordinary file was checked against the original Git object, length and SHA-256. The first-stage restore returns the original file at its registered path.",
+  "files": [
+    {
+      "path": "results/runs/47481123765/extension-1-H080-return165-actual-iteration2-mapped-current-source/output/history_identity.json",
+      "bytes": 2106,
+      "git_blob": "5b520c7025f7553cd4bd60a29630c0597d141501",
+      "sha256": "e8103d4da68d6930d6ce72e855a4ec74983d5b9ea392227b0c2b2390c476b807",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47329819390/extension-1-H080-archived-material-frame-cached-actual-step5-start-from-A-manifest-path/output/history_identity.json",
+      "retained_regular_git_blob": "5b520c7025f7553cd4bd60a29630c0597d141501",
+      "pointer": {
+        "bytes": 441,
+        "git_blob": "d28543f4f84216166093b01ebf5360cb7b05a953",
+        "sha256": "34c4ca97a77d4f6d50a8bb6e75aa5862336e9afa2c462efcaa47de377a5fcb94"
+      }
+    },
+    {
+      "path": "results/runs/47606232291/extension-1-contact-H060-fixed-free80-4197-accepted4096-remaining8192-and-face/output/initial.json",
+      "bytes": 11022,
+      "git_blob": "270494e970ff6fa6c2e103dd9ffeb8c34be68eb6",
+      "sha256": "278b8d173fcf53fba71634032c3f21ae5d5a4760fbcf6be9e0f20a68b0199827",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47417867513/extension-1-contact-H060-fixed-out80-two-actual-pressure-radii-and-12-real-material-phases/output/initial.json",
+      "retained_regular_git_blob": "270494e970ff6fa6c2e103dd9ffeb8c34be68eb6",
+      "pointer": {
+        "bytes": 445,
+        "git_blob": "e2a1f0f814ff6d2082b6eae09e44f78634f50fd9",
+        "sha256": "9de4745f2597859011cb1aff0ae61a1b2b4006ae4ee058bb5a7b5c8dc2a20b42"
+      }
+    },
+    {
+      "path": "results/runs/47606232291/extension-1-contact-H060-fixed-free80-4197-accepted4096-remaining8192-and-face/output/phase_comparison.json",
+      "bytes": 10179,
+      "git_blob": "372acae9358fccb6c3176b29229f99f42798124d",
+      "sha256": "e090bb125149e93ee1f10dc74d6e3cc49b742c04d7169fa924d7d226c3ec9302",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47417867513/extension-1-contact-H060-fixed-out80-two-actual-pressure-radii-and-12-real-material-phases/output/phase_comparison.json",
+      "retained_regular_git_blob": "372acae9358fccb6c3176b29229f99f42798124d",
+      "pointer": {
+        "bytes": 454,
+        "git_blob": "9e5c2dd90fa99b93853f0903bf21002f224d3360",
+        "sha256": "29d951188f0554964bc49cea2c5bb99eb76d088819abf9ef2bf2aaca19ab822e"
+      }
+    },
+    {
+      "path": "results/runs/47630955029/extension-1-H010-low30-4035-actual-source-with-signed-physical-midpoint-border/output/signed_source_coordinate_replay.json",
+      "bytes": 2319,
+      "git_blob": "d064b05fbddf1b707b1c47df22e86a6e507870b8",
+      "sha256": "10425df4af4e11dcfe8686128e42e1fa94becbfbaf21ae8eafd0ba95f166833f",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47504220341/extension-1-H010-five-half-fields-short-G3-search-from-measured-force-and-inverse/output/signed_source_coordinate_replay.json",
+      "retained_regular_git_blob": "d064b05fbddf1b707b1c47df22e86a6e507870b8",
+      "pointer": {
+        "bytes": 468,
+        "git_blob": "ef52f4cd20ab772c73a823d3a0798c962e35ead8",
+        "sha256": "9c8941ea4236a2e5133b42d52a99de4cb2163e428c3f9a38060d217bf00c5db9"
+      }
+    },
+    {
+      "path": "results/runs/47638598702/extension-1-H060-30-upper-valley-i11-last-20-G5-blocks-at-original-G3-stationary-field/output/curve_identity.json",
+      "bytes": 8403,
+      "git_blob": "ea4013c4b5c2ac6b4867dd357726685dd60147a3",
+      "sha256": "db92bbd7b322f0b155ff581d43462778427e60ba2a714a0f36f0a63471723ea2",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47584571911/extension-1-H060-30-fixed-amplitudes-actual-K57-plus-local-correction/output/curve_identity.json",
+      "retained_regular_git_blob": "ea4013c4b5c2ac6b4867dd357726685dd60147a3",
+      "pointer": {
+        "bytes": 459,
+        "git_blob": "084ff821f376964c14417405ae9be86b1eb4fe6f",
+        "sha256": "bf0defa45a527ba8e240a0cdbf8fe0d691e0ff27d9d546ecc24fb3ffe1e01320"
+      }
+    },
+    {
+      "path": "results/runs/47642926247/extension-1-H010-60-degree-actual-peak-and-full-controls-with-longer-source-CG/output/archived_frame_replay.json",
+      "bytes": 31513,
+      "git_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "sha256": "bd6d9dae709dedac55cdcc1fb25102e9a7d7a620978fa95baacd639a2c127f58",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/archived_frame_replay.json",
+      "retained_regular_git_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "pointer": {
+        "bytes": 459,
+        "git_blob": "f64b43343cc573c4ae426f77d08fdaa72be0c62b",
+        "sha256": "7f83aa812531323be0372f5417d8e573ad7c203149da82d74662571a40fe65f9"
+      }
+    },
+    {
+      "path": "results/runs/47645286909/extension-1-D150-30-and-60-full-amplitude-in-the-actual-intermediate-material-space/output/D150_original_reference_recovery.json",
+      "bytes": 3078,
+      "git_blob": "f6f329e2dc4cf273837632a7d67c908fc618671e",
+      "sha256": "9d35d36646806a429626fceda2df8eca905325092359f7c6c68120bf7a510254",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47585025169/extension-1-D150-actual-0-and-90-half-fields-with-registered-source-and-natural-matrix-rows/output/D150_original_reference_recovery.json",
+      "retained_regular_git_blob": "f6f329e2dc4cf273837632a7d67c908fc618671e",
+      "pointer": {
+        "bytes": 474,
+        "git_blob": "8d04ea1e88b10d1ebea99ae60d0d70a171e44e84",
+        "sha256": "2cd59b7a8a5e394b2fd275a695ad21a6a67446a8b0702913da5f4a1cbe750219"
+      }
+    },
+    {
+      "path": "results/runs/47647018622/extension-1-H010-fixed30-measured-midsurface-i4-and-membrane-energy-i5/output/archived_frame_replay.json",
+      "bytes": 31513,
+      "git_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "sha256": "bd6d9dae709dedac55cdcc1fb25102e9a7d7a620978fa95baacd639a2c127f58",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/archived_frame_replay.json",
+      "retained_regular_git_blob": "c2aace06d49e9b3e9eb9eb8be551ecd02c6fa0f9",
+      "pointer": {
+        "bytes": 451,
+        "git_blob": "a0fe859a305a310d4718aee75a83f8aab05aad28",
+        "sha256": "a764e05e4f36592e57795ba2e7f6450fa06e63c532812fd9d09724e0b8eba47c"
+      }
+    },
+    {
+      "path": "results/runs/47647018622/extension-1-H010-fixed30-measured-midsurface-i4-and-membrane-energy-i5/output/curve_identity.json",
+      "bytes": 15999,
+      "git_blob": "058d2f8665c375b4dfe772f19afe06b84e81e3e5",
+      "sha256": "fe8506293b969be1e1747b76cbe160395d90a33e62d63554743af4ab1362d45c",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47604181157/extension-1-H010-a30-preserved-25-controls-in-own-complete-material-space/output/curve_identity.json",
+      "retained_regular_git_blob": "058d2f8665c375b4dfe772f19afe06b84e81e3e5",
+      "pointer": {
+        "bytes": 444,
+        "git_blob": "4a3cc6889d5473a2ec1e9bb28ee781bf1ef5717e",
+        "sha256": "77adfdcdd3f69320b83495d799a3823ed010455b54fbe3cae62fd78362125bb5"
+      }
+    },
+    {
+      "path": "results/runs/47647018622/extension-1-H010-fixed30-measured-midsurface-i4-and-membrane-energy-i5/output/curve_sources/G3_complete.json",
+      "bytes": 60076,
+      "git_blob": "5cadf288ec0c20f5b8f085916d128a3f1655a291",
+      "sha256": "7abbad27d29abc3b0898e85edc3f6cfdf1ecbe6e705ad0bf0e9d25930ce79727",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47604181157/extension-1-H010-a30-preserved-25-controls-in-own-complete-material-space/output/curve_sources/G3_complete.json",
+      "retained_regular_git_blob": "5cadf288ec0c20f5b8f085916d128a3f1655a291",
+      "pointer": {
+        "bytes": 455,
+        "git_blob": "f967912d139e6913a2edbd3124099ac9f26da525",
+        "sha256": "46c27c10eefebfbb3d276006cfc1d16a17ad5d8cd04c432e0c29b0902925eeba"
+      }
+    },
+    {
+      "path": "results/runs/47647018622/extension-1-H010-fixed30-measured-midsurface-i4-and-membrane-energy-i5/output/curve_sources/G5_complete.json",
+      "bytes": 75285,
+      "git_blob": "5f73aabaafbe8f92e6f8243c891000168f24a281",
+      "sha256": "91bfa746863c2aaba6ac839197328519191c354b380dfaac273121490b9b6e05",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47604181157/extension-1-H010-a30-preserved-25-controls-in-own-complete-material-space/output/curve_sources/G5_complete.json",
+      "retained_regular_git_blob": "5f73aabaafbe8f92e6f8243c891000168f24a281",
+      "pointer": {
+        "bytes": 455,
+        "git_blob": "c6f0c09e4849327de3974375ff7d849f1f076b65",
+        "sha256": "be76f838cbe768abd735ee552b78cdd2cf4b0d4ce6d60541bad4c3e7d6f5b9e6"
+      }
+    },
+    {
+      "path": "results/runs/47647018622/extension-1-H010-fixed30-measured-midsurface-i4-and-membrane-energy-i5/output/explicit_native_coordinate_frame.json",
+      "bytes": 19943,
+      "git_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/explicit_native_coordinate_frame.json",
+      "retained_regular_git_blob": "f3cbc1160166aaf7bf4302d22bd8793de0ce154a",
+      "pointer": {
+        "bytes": 462,
+        "git_blob": "0d0d23b37f996038f876073adf55a63e6b4b1eb7",
+        "sha256": "0bf9cd732d364fa16426b7c43513820f901e1ba8ff152b2cac9de84bb230e7b1"
+      }
+    },
+    {
+      "path": "results/runs/47647018622/extension-1-H010-fixed30-measured-midsurface-i4-and-membrane-energy-i5/output/natural_references.json",
+      "bytes": 3556,
+      "git_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "retained_regular_git_blob": "0a25228b410098fae481c84dee831ebbc1fa3212",
+      "pointer": {
+        "bytes": 447,
+        "git_blob": "aaa4fcb87aa19c01f8d1d0212421564cb48ae937",
+        "sha256": "2de4c7e430aedd7b1f064620d398ed989560fac8eca9ada8ed41f7c86b401bc9"
+      }
+    },
+    {
+      "path": "results/runs/47647018622/extension-1-H010-fixed30-measured-midsurface-i4-and-membrane-energy-i5/output/original_fields_in_the_full_material_space.json",
+      "bytes": 21113,
+      "git_blob": "88bec2babede65979e6b9887f18cd0cf36936f03",
+      "sha256": "3a00d4dec2fde44fbaf8a2aea7e05f712204282950606b76f1ac2f090e018523",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47604181157/extension-1-H010-a30-preserved-25-controls-in-own-complete-material-space/output/original_fields_in_the_full_material_space.json",
+      "retained_regular_git_blob": "88bec2babede65979e6b9887f18cd0cf36936f03",
+      "pointer": {
+        "bytes": 472,
+        "git_blob": "2b0aba2b0aa47e31061b671905d166bf6e4ffc09",
+        "sha256": "d1d196433a2b10c735ba957b7a9526a278c45a8c25289cdbc93cb14542a4deab"
+      }
+    },
+    {
+      "path": "results/runs/47647018622/extension-1-H010-fixed30-measured-midsurface-i4-and-membrane-energy-i5/output/original_fixed_curve_fields.json",
+      "bytes": 57674,
+      "git_blob": "296b2f3c69990849bdb05eb1f9fc15d2942f2a14",
+      "sha256": "cf0e7ec19bf3b9e2af9a1c42928eb03dee7eaf33c33291b01d4b3a137f2340bb",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47604181157/extension-1-H010-a30-preserved-25-controls-in-own-complete-material-space/output/original_fixed_curve_fields.json",
+      "retained_regular_git_blob": "296b2f3c69990849bdb05eb1f9fc15d2942f2a14",
+      "pointer": {
+        "bytes": 457,
+        "git_blob": "cc0eb39856b029010719fbd73f0a2e88961f62ab",
+        "sha256": "d336d08fd5dedeb1174f9e04be109aa56849bd175ea2102fc200e48c1b9a33df"
+      }
+    },
+    {
+      "path": "results/runs/47647018622/extension-1-H010-fixed30-measured-midsurface-i4-and-membrane-energy-i5/output/reference_cache/full_F5/reference.json",
+      "bytes": 1567,
+      "git_blob": "dad952c85930b02cab7dbd93b4b39bcbed0323f9",
+      "sha256": "a820a781746b81a7c82c8f2838eb451b480980e2093aa68257e5c532c03c751e",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/reference_cache/full_F5/reference.json",
+      "retained_regular_git_blob": "dad952c85930b02cab7dbd93b4b39bcbed0323f9",
+      "pointer": {
+        "bytes": 462,
+        "git_blob": "b2cb59dfc8a7163dca7680babe894241eaae387d",
+        "sha256": "18b82ca5a5d974277d357a9d73909c4a495a587b1ba60e1cb4689949473e2a54"
+      }
+    },
+    {
+      "path": "results/runs/47647018622/extension-1-H010-fixed30-measured-midsurface-i4-and-membrane-energy-i5/output/reference_cache/retained_canonical_F15/reference.json",
+      "bytes": 1583,
+      "git_blob": "446495ddd8cd700e856a0b96fd477b8cd52ad1be",
+      "sha256": "1c739eb850fcfdff2e666fdc29459e43dae3407fc35e6507710625b944c959e4",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/reference_cache/retained_canonical_F15/reference.json",
+      "retained_regular_git_blob": "446495ddd8cd700e856a0b96fd477b8cd52ad1be",
+      "pointer": {
+        "bytes": 477,
+        "git_blob": "1c7f338c77ec1cc12d239fc3d6b923b12187f1b8",
+        "sha256": "95fab0247715467cd5596f216817989b00902e75863a04b26951054da61c6bcb"
+      }
+    },
+    {
+      "path": "results/runs/47648650616/extension-1-H020-60-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs/output/curve_identity.json",
+      "bytes": 10147,
+      "git_blob": "733154c489ec4b5f28fa49341e17b1d3be613e7d",
+      "sha256": "bb7fef004c037aafb00a6e47a6e0426ab54d42ba8080d8b7aff768a5bbcd8f50",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47606232291/extension-1-H020-a60-original-peak-and-endpoint-material-comparisons/output/curve_identity.json",
+      "retained_regular_git_blob": "733154c489ec4b5f28fa49341e17b1d3be613e7d",
+      "pointer": {
+        "bytes": 455,
+        "git_blob": "777ebb4b32711d55d85df5b4b825b734b04d55dd",
+        "sha256": "ca9f780f00963ebd8cfc7ecabcd3ad5df5921be7536927bf82ac7dda882ffa3f"
+      }
+    },
+    {
+      "path": "results/runs/47648650616/extension-1-H020-60-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs/output/curve_sources/G3_complete.json",
+      "bytes": 5570,
+      "git_blob": "bb025e3e11529ef31403f217d492c2c506779f22",
+      "sha256": "775eeac944ec2c9d797d764f753be270b6c547ff15f8fe1f2108d2827fd70ed0",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47606232291/extension-1-H020-a60-original-peak-and-endpoint-material-comparisons/output/curve_sources/G3_complete.json",
+      "retained_regular_git_blob": "bb025e3e11529ef31403f217d492c2c506779f22",
+      "pointer": {
+        "bytes": 465,
+        "git_blob": "ebed6d2196485f6bda3fa656a0368e2ae2dea077",
+        "sha256": "e18825480915716ef2ed31929bcfde146089142da3e18a6fed30a0cda30629bc"
+      }
+    },
+    {
+      "path": "results/runs/47648650616/extension-1-H020-60-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs/output/curve_sources/G5_complete.json",
+      "bytes": 6344,
+      "git_blob": "4f099948cabf7cedf0599a247beeb96dffae6e98",
+      "sha256": "3a26a2c97defb0122b989e861eeaceefb39a8fe94c3fa178e8ceb933c6466679",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47606232291/extension-1-H020-a60-original-peak-and-endpoint-material-comparisons/output/curve_sources/G5_complete.json",
+      "retained_regular_git_blob": "4f099948cabf7cedf0599a247beeb96dffae6e98",
+      "pointer": {
+        "bytes": 465,
+        "git_blob": "15e18b3a1e5a55039c71ff242ba95fe803bea557",
+        "sha256": "76586f0f99ce199a7ccebf2988c8c3246b2213fbe14ef24be8bd2d7be77b03ae"
+      }
+    },
+    {
+      "path": "results/runs/47648650616/extension-1-H020-60-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs/output/original_fields_in_the_full_material_space.json",
+      "bytes": 1882,
+      "git_blob": "4643649b96ce15202cf1cbadd199e2190fc7a3e7",
+      "sha256": "66cc029d4fa0de6c4a6e77ec41609bbee5b6faf244102b4959bf473de96400b6",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47606232291/extension-1-H020-a60-original-peak-and-endpoint-material-comparisons/output/original_fields_in_the_full_material_space.json",
+      "retained_regular_git_blob": "4643649b96ce15202cf1cbadd199e2190fc7a3e7",
+      "pointer": {
+        "bytes": 482,
+        "git_blob": "820dd319ab1e5ce3cadd222dfd30f2e5b1aa2329",
+        "sha256": "e4f40e9f1dc0dc1923b913c93554732768f14623e7380cd3d7b4d8f5d35d07d9"
+      }
+    },
+    {
+      "path": "results/runs/47648650616/extension-1-H020-60-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs/output/original_fixed_curve_fields.json",
+      "bytes": 57734,
+      "git_blob": "e8295de7b6e197962beba9141ba0d206895b58e9",
+      "sha256": "9397fa3368426db5fdefe26bc2d5278e59ae412681d1313b04c2f420733ffabf",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47606232291/extension-1-H020-a60-original-peak-and-endpoint-material-comparisons/output/original_fixed_curve_fields.json",
+      "retained_regular_git_blob": "e8295de7b6e197962beba9141ba0d206895b58e9",
+      "pointer": {
+        "bytes": 468,
+        "git_blob": "6fc88fca58af89ea1981bce57a7e14e9a915c830",
+        "sha256": "66e99487f93097a8f32ff835765be890cb712f6cb82ef5e54660be379dbb7535"
+      }
+    },
+    {
+      "path": "results/runs/47653014133/extension-1-H020-45-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs/output/curve_identity.json",
+      "bytes": 10147,
+      "git_blob": "04f20c4b13f02b2fb7e5bbea3d35fde370c17e32",
+      "sha256": "83f8eaa0a7ff3d9b35ced13aaec2228a6d9a1c46973adb13f840a8b71353d20f",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47606232291/extension-1-H020-a45-original-peak-and-endpoint-material-comparisons/output/curve_identity.json",
+      "retained_regular_git_blob": "04f20c4b13f02b2fb7e5bbea3d35fde370c17e32",
+      "pointer": {
+        "bytes": 455,
+        "git_blob": "3296f7bc17882735a6d02b8bcfd6d67e37b6fb50",
+        "sha256": "30b27b11a6a12fb22c85e08252cc3134fc36e11c90422ece8898c595362c8a78"
+      }
+    },
+    {
+      "path": "results/runs/47653014133/extension-1-H020-45-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs/output/curve_sources/G3_complete.json",
+      "bytes": 5571,
+      "git_blob": "f9d9a501130672368b327c0a90241f5a7e65eba5",
+      "sha256": "a11fe48ea16188342c1b9f38c1d482f3fc6556e09941c704473b4a619e39c401",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47606232291/extension-1-H020-a45-original-peak-and-endpoint-material-comparisons/output/curve_sources/G3_complete.json",
+      "retained_regular_git_blob": "f9d9a501130672368b327c0a90241f5a7e65eba5",
+      "pointer": {
+        "bytes": 465,
+        "git_blob": "2dbf1136650a6901ccb75414e843056d99f652c1",
+        "sha256": "2e3c2d1cb345266087993e50d05576072240b7352ce9194ccc91b7cf0ac810ae"
+      }
+    },
+    {
+      "path": "results/runs/47653014133/extension-1-H020-45-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs/output/curve_sources/G5_complete.json",
+      "bytes": 6347,
+      "git_blob": "15e2a56e989b06c24cc8a2a21e8a2103d060c1b1",
+      "sha256": "ec11466c76c3b21809ad3a91efcc4cf0083ba073a465bfe2e1c42572689772b4",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47606232291/extension-1-H020-a45-original-peak-and-endpoint-material-comparisons/output/curve_sources/G5_complete.json",
+      "retained_regular_git_blob": "15e2a56e989b06c24cc8a2a21e8a2103d060c1b1",
+      "pointer": {
+        "bytes": 465,
+        "git_blob": "796f99be8e1b9d836557675a7fbad7cd357f86ad",
+        "sha256": "2086abb64b47489be15497c759977b0e2cf756594b540a682849d17435d98dc2"
+      }
+    },
+    {
+      "path": "results/runs/47653014133/extension-1-H020-45-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs/output/original_fields_in_the_full_material_space.json",
+      "bytes": 1888,
+      "git_blob": "66804d010792747a6e00e6ac20216ab46433bf27",
+      "sha256": "525d7d6e58075044169140c54a0d854a01fc9158e6faaedf4e4f2361ceeab625",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47606232291/extension-1-H020-a45-original-peak-and-endpoint-material-comparisons/output/original_fields_in_the_full_material_space.json",
+      "retained_regular_git_blob": "66804d010792747a6e00e6ac20216ab46433bf27",
+      "pointer": {
+        "bytes": 482,
+        "git_blob": "f08e4c5f9f53b2878417b98e0eac71af151e8a7c",
+        "sha256": "8fc75cba112b4e164f0892cece792ac341062ee53f461167feffc9008aac57c6"
+      }
+    },
+    {
+      "path": "results/runs/47653014133/extension-1-H020-45-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs/output/original_fixed_curve_fields.json",
+      "bytes": 57723,
+      "git_blob": "007126918d382a82b3b6535bff838cb6c99d7d36",
+      "sha256": "611342ee276944f0b2e6b342045583cba2d023e16468cd255247af8755e0cf02",
+      "git_mode": "100644",
+      "record_type": "completed_identical_reference_copy",
+      "retained_regular_path": "results/runs/47606232291/extension-1-H020-a45-original-peak-and-endpoint-material-comparisons/output/original_fixed_curve_fields.json",
+      "retained_regular_git_blob": "007126918d382a82b3b6535bff838cb6c99d7d36",
+      "pointer": {
+        "bytes": 468,
+        "git_blob": "7a06e747f4ba6da09df201588681c951b3a71f8d",
+        "sha256": "7c29d5045499d61d443f17bec0099566c7837084ba337ad3b1a85e9cf2518927"
+      }
+    }
+  ]
+}
