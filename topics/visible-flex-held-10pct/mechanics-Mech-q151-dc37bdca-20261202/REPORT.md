@@ -507,7 +507,7 @@ K144 的差分诊断保留失败曲线和原阈值；扩大预设步长区间须
 
 **手持0.6 mm样件。** 从自然形夹住腰部、转上极片到60°，下极自由时，固定指距需每指抵住7.365 N、上极施加0.2110 N·m；改用每指1 N/mm的软支撑，相应为4.576 N、0.1505 N·m。两极同步、仍用软指时，每指4.576 N，上、下极各负担0.07768、0.07284 N·m。这种软指同步握法转至90°时，每指5.963 N。瓣的最佳方位与规定方位相差仅0.00019°，但瓣幅只剩自然形的34.0%，到规定形的材料点RMS距离仍为2.541 mm。固定指距、下极自由的45°实场最接近方位−14.29°的规定形。同一45°场松腰后回到近自然瓣形，松极后也接近自然瓣形；后者谱在误差带内，稳定性未分辨。四厚度的同角读数见[60°手力与分矩](notes/held_and_free_shell_measurement_tables_4f20805d.md#四种壁厚在去程60的手力与分矩)。0.8 mm软指的两种握法都走完145个5°控制。返零恢复自然形，指力和矩均为零。72对去返同角的幅比各自一致，合矩最大绝差为5.95×10⁻¹⁴ N·m（同步）和1.20×10⁻¹³ N·m（下极自由）。.2 mm在F15粗层的四种握法两圈返零的形状差为3.04×10⁻⁶至1.01×10⁻⁵ mm，软指、下极自由的两圈在中途同角可差1.67 mm。
 
-**只规定瓣方位。** 六种试件都完成各自F5空间的5°与2.5°完整往返。H150／0.6 mm不靠腰指托住时会缩瓣。细步返程135°至45°的37个实测控制上瓣幅近零，42.5°回升至0.7568 mm，返0°恢复到自然幅的0.999999996倍。非零方位的严格规定形沿减幅方向可以降低弯能。松弛后的近满瓣亚稳井消失时，折点厚度在45°、90°分别为0.0030920、0.0022800 mm，相邻两级差1.4403%、0.7183%；30°、60°在M9的实值为0.0040538、0.0025376 mm，M11比较待收。0.6 mm处规定等距族的角向弯垒为0.168745 J，该厚度位于以上各已测折点的厚侧。沿松弛支的实际逃逸垒按同厚井、鞍能差取值；90°、厚0.00218 mm时M13给出5.876×10⁻¹¹ J，相邻M11仍差7.60%。[完整自由方位曲线](notes/actual_phase_history_figures_4f20805d.md#完整往返曲线) · [各角井、鞍与折点](notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
+**只规定瓣方位。** 六种试件都完成各自F5空间的5°与2.5°完整往返。H150／0.6 mm不靠腰指托住时会缩瓣。细步返程135°至45°的37个实测控制上瓣幅近零，42.5°回升至0.7568 mm，返0°恢复到自然幅的0.999999996倍。非零方位的严格规定形沿减幅方向可以降低弯能。松弛后的近满瓣亚稳井消失时，45°、60°、90°的折点厚度分别为0.0030920、0.0025629、0.0022800 mm，相邻两级差1.4403%、0.9886%、0.7183%。60°结果固定原弦系数。30°在M9的实值为0.0040538 mm，M11比较待收。0.6 mm处规定等距族的角向弯垒为0.168745 J，该厚度位于以上各已测折点的厚侧。沿松弛支的实际逃逸垒按同厚井、鞍能差取值；90°、厚0.00218 mm时M13给出5.876×10⁻¹¹ J，相邻M11仍差7.60%。[完整自由方位曲线](notes/actual_phase_history_figures_4f20805d.md#完整往返曲线) · [各角井、鞍与折点](notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
 
 ### 11.1 手持的边界条件与输出量
 
@@ -586,16 +586,17 @@ $h_c(\alpha)$ 为近满幅亚稳井与邻鞍合并的厚度。严格等距 $F_\a
 
 旧F15的四个非零角从M7到M9，折点厚度仍差34.7%–36.0%；30°、45°的折点幅值已接近，新增24个材料方向仍可降能。
 
-**H150近满瓣折点。** 两角在相邻角向空间的厚度差均小于2%，折点幅值差均大于2%。差值按M11作分母。[折点及八项响应图](results/runs/47579033572/extension-1-plot-measured-45-and-90-degree-fold-spaces-and-151-accepted-grip-load-bounds/output/measured_fold_centers_M9_M11_and_adjacent_responses.png)
+**H150近满瓣折点。** 表中三角度的相邻厚度差均小于2%，折点幅值差均大于2%。差值按M11作分母。[45°、90°折点及八项响应图](results/runs/47579033572/extension-1-plot-measured-45-and-90-degree-fold-spaces-and-151-accepted-grip-load-bounds/output/measured_fold_centers_M9_M11_and_adjacent_responses.png)
 
 | 方位 | M9→M11厚度/mm | 厚度差 | M9→M11幅值/mm | 幅值差 |
 |---|---:|---:|---:|---:|
 | 45° | .00304749→.00309202 | 1.4403% | 7.36955→7.22034 | 2.0665% |
+| 60°（固定原弦） | .00253756→.00256290 | .9886% | 7.49661→7.33468 | 2.2077% |
 | 90° | .00226361→.00227999 | .7183% | 7.55584→7.38644 | 2.2935% |
 
-M9的30°、45°、90°折点两侧均已实测。90° M11也已测得，减薄1%时反力呈正／负／正，增厚1%时反力谷底为正。45° M11增厚1%的实测反力谷底为正，减薄1%的低幅翼、谷底、高幅翼也实测为正／负／正。本角能量与三个面峰仍超2%。[四角折点图](results/runs/47619922309/extension-1-plot-actual-fold-centers-and-measured-grip-prefix-loads/output/actual_fold_centers_at_four_nonzero_angles.png) · [反力与空间比较](notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
+M9的30°、45°、90°折点两侧均已实测。90° M11也已测得，减薄1%时反力呈正／负／正，增厚1%时反力谷底为正。45° M11增厚1%的实测反力谷底为正，减薄1%的低幅翼、谷底、高幅翼也实测为正／负／正。本角能量与三个面峰仍超2%。[四角已测折点图（60°列M9）](results/runs/47619922309/extension-1-plot-actual-fold-centers-and-measured-grip-prefix-loads/output/actual_fold_centers_at_four_nonzero_angles.png) · [反力与空间比较](notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
 
-**90°、.00218 mm的鞍减井能垒在M9→M11、M11→M13分别相差18.05%、7.603%。** M13的井、鞍及分能见下表。到M13，井／鞍的幅值、三项能量及内外面峰均过2%，中面峰仍差5.133%／2.723%，径向刚度差4.376%／4.012%。30° M11已从同支负反力中场接得井幅7.715631 mm，幅刚度+.551903 µN/mm；该支鞍及能垒待核。[30°实井](results/runs/47615121425/extension-1-a30-K81-M11-minimum-from-actual-negative-middle-and-saved-source/output/a30_K81_connected_M11_pair.json) · [90°两源井鞍与空间比较](results/source_receipts/a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.json)
+**90°、.00218 mm的鞍减井能垒在M9→M11、M11→M13分别相差18.05%、7.603%。** M13的井、鞍及分能见下表。到M13，井／鞍的幅值、三项能量及内外面峰均过2%，中面峰仍差5.133%／2.723%，径向刚度差4.376%／4.012%。30° M11已从同支负反力中场接得井幅7.715631 mm，幅刚度+.551903 µN/mm；鞍侧两个相连截面的反力已变号；第三截面尚缺4个G5源块，净垒待核。[30°实井](results/runs/47615121425/extension-1-a30-K81-M11-minimum-from-actual-negative-middle-and-saved-source/output/a30_K81_connected_M11_pair.json) · [90°两源井鞍与空间比较](results/source_receipts/a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.json)
 
 表中每组井鞍均从本角、本厚度的同一中间场向两个幅值方向连续接得。下表分别用同厚规定族峰值弯能（90°）和本角规定弯能作分母，列出垒比 $R$ 及对应的 $\mathrm dR/\mathrm d\ln h$。[规定族各角弯能](results/runs/46709564962/phase-fine/direct_q151_n512_g4.json)
 
@@ -608,7 +609,7 @@ M9的30°、45°、90°折点两侧均已实测。90° M11也已测得，减薄1
 | [90° M13，.00218](results/source_receipts/a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.json) | 6.78962／7.89642 | −.25182／+.32819 | 5.87552×10⁻¹¹ | .72594%，−.23228 | .72594%，−.23228 |
 | [60°固定弦，.00190899](results/source_receipts/a90_M11_and_a60_affine_connected_wells_saddles_and_barriers_4f20805d.json) | 6.03688／8.59432 | −.35022／+.88497 | 5.61166×10⁻¹⁰ | 10.3253%，−.60230 | 13.0579%，−.76170 |
 
-60°井、鞍与折点固定原弦系数.1682177821。M9双源折点在厚.002537559 mm、幅7.496610 mm，增厚1%时反力谷底为+.01992至+.02088 µN。M11在厚.001908991 mm接得井幅8.49188 mm；对M9，膜能、幅刚度、外面峰分别差18.76%、19.54%、2.499%，其余五项过2%。M11鞍、折点与M9薄侧待核。放开原弦后的稳定性超出此弦曲率的数值分辨率。[实井与未完鞍](results/source_receipts/a60_M11_measured_affine_minimum_and_current_saddle_section_4f20805d.json) · [固定弦的适用范围](notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
+60°井、鞍与折点固定原弦系数.1682177821。M9双源折点在厚.002537559 mm、幅7.496610 mm，增厚1%时反力谷底为+.01992至+.02088 µN。M11在厚.001908991 mm接得井幅8.49188 mm；对M9，膜能、幅刚度、外面峰分别差18.76%、19.54%、2.499%，其余五项过2%。M11双源折点的厚度见上表；其总能、弯能及内面峰的相邻差过2%，膜能、中面与外面峰差6.933%、6.917%、4.193%。M11鞍与M9薄侧待核。放开原弦后的稳定性超出此弦曲率的数值分辨率。[60°相邻折点及30°鞍侧两截面](results/source_receipts/a60_M11_measured_affine_fold_and_a30_M11_two_saddle_sections_4f20805d.json) [实井与未完鞍](results/source_receipts/a60_M11_measured_affine_minimum_and_current_saddle_section_4f20805d.json) · [固定弦的适用范围](notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
 
 ![冻结17个临界中心的原生与源积分空间序列](results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/free_fold_original_and_source_ring_resolution_4f20805d.png)
 
