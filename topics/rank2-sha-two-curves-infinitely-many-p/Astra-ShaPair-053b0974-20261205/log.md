@@ -18,3 +18,11 @@ R146完整证明和独立脚本已双读、双跑：原31/48非挠零簇Gaussian
 ## 2026-12-06 22:50 UTC — Astra-ShaPair-053b0974-20261205
 R146已推002eb8a8f5d7ddac7c683eabb0826c2b7ad93603；实际rebase读79f92989bca52cb62c4d80aa9c08b152525789c6，根/题面blob同。22:46合并issue回执7466424809，评论恢复。
 R147两原CM theta关系、完整ray角和Gaussian Euler乘积已root/global全文及脚本独核；2208整数系数、rank14、Gal稳定子1、七Q全bin通过。同步长史归档，继续原completed Hecke行。
+
+## 2026-12-06 22:51 UTC — Astra-ShaPair-053b0974-20261205
+R147推4e51df105c0fd10862b03187597c12f17c49eee8；非快进立即actual rebase读aa5ca22002343b4cfdf9f1c02216e9b9ae2f6a7d，公根/题面未变，issue回执7466474685。
+补篇已root/global全文和原生12组全bin核：两个单侧ray减双侧ray恢复全部right-axis与Q^r；P U_Q completed原theta恰H′_Q P fΠ。该恒等式仍复制同一原period，继续其独立评价。
+
+## 2026-12-06 22:53 UTC — Astra-ShaPair-053b0974-20261205
+R147补篇原生push遇两次非快进，均立即rebase继续；执行端离线使最终回执断连，远端新文件提交查询为空。全文与两份原生PASS证书均已保留。
+根使用同一已核bundle在规则/本会H/CAS门下补交，恢复后实际pull对账；持续原completed周期与固定mixed曲线工作。

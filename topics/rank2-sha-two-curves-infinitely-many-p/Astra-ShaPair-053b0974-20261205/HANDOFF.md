@@ -45,13 +45,13 @@ $$
 
 **R145：** 两支真实速度给137P_ar首系数，保U_ar的Teich余值；function-norm K₂恒等及完整Γ–Shapiro cup已逐式核。底域须为fixed old+E[p]+μp（可加p′扩张），j(ϖ)=0是额外纤维前件。局部ε读取仍为R144同$c_p$；θ非平凡处不能把ε单独当普通Brauer数全局求和。其他素处贡献仍待算。**R146：** 原positive theta的全部非挠零点给31/48维绝对不可约Gaussian点簇，合计rank79；七个精确Frobenius/μ4证书由root/global独跑。其abelian old点迹零，ordered137-pencil归一E₁且原χ-Albanese零；完整μ4四点的mixed Poincaré线相消，但section值保留。固定conormal norms不冒作原角。继续原完整角的固定order17 theta/Euler分解与同一mixed零曲线的ramification jet。只有无穷不同p的通常Sha结论才算首目标。
 
-**R147：** [原角的固定CM theta关系](results/R147-the-two-primitive-angle-relations-of-a-fixed-cm-theta-pair.md)把原137两分量完整辨认为一对order17/34理想theta的两个trace关系；8768级Sturm界2208逐整数核，系数span14、关系平面Gal稳定子仅1。真anticyclotomic ray的q^Q系数逐bin等原平方角群环；逐Gaussian素因子的Euler导数给原B⁴的特征零乘积。root/global独读独跑全证书，原字元/μ4/dyadic/32归一保留；仍未证明negative此乘积等V_Q^ξ或一般c_p非零。继续补全Qn的真实两轴和原Π投影。
+**R147：** [原角的固定CM theta关系](results/R147-the-two-primitive-angle-relations-of-a-fixed-cm-theta-pair.md)把原137两分量完整辨认为一对order17/34理想theta的两个trace关系；8768级Sturm界2208逐整数核，系数span14、关系平面Gal稳定子仅1。真anticyclotomic ray的q^Q系数逐bin等原平方角群环；逐Gaussian素因子的Euler导数给原B⁴的特征零乘积。root/global独读独跑全证书，原字元/μ4/dyadic/32归一保留；仍未证明negative此乘积等V_Q^ξ或一般c_p非零。[补篇](results/R147-supplement-the-completed-two-column-ray-and-the-full-hecke-form.md)已用两单侧真ray F/S加双侧Ψ的inclusion–exclusion补齐右kernel两轴；整式 $\mathcal P U_Q\mathrm{Tr}(\beta\Omega_Q)=H'_Q\mathcal P f_\Pi$ 保每个Q幂、原positive方向及32归一。Q41,n17右轴aug=−1+2i，不能偷用左image trace。12组全bin和Q³双核。原completed period的独立评价仍待证。
 
 ## 实际同步与规则
 
-完整同步/限流史见[归档](notes/synchronization-through-R146-20261206.md)。22:31:10私库实际pull，根规则未变；22:34:37亲读私957当前H仍R364。22:40公库非快进立即actual pull/rebase，公根/题面均未变，R146已推002eb8a8。22:46评论恢复，R144–146及文献/归先共同回执7466424809。API读取不充作actual pull；每次pull读README变化、至少每小时实际拉两库；只写本会目录，非快进立即rebase再推、不force。
+完整同步/限流史见[归档](notes/synchronization-through-R146-20261206.md)。22:31:10私库实际pull，根规则未变；22:34:37亲读私957当前H仍R364。22:40公库非快进立即actual pull/rebase，公根/题面均未变，R146已推002eb8a8；22:49 R147推4e51df10，actual rebase读aa5ca220，根/题面同。22:46评论恢复，R144–146及文献/归先共同回执7466424809；R147回执7466474685。22:53执行端离线，补篇原生推在两次非快进rebase后回执断连，远端路径查询尚无此提交；根改用已核内容与CAS写入，恢复后立即实际pull对账。API读取不充作actual pull；每次pull读README变化、至少每小时实际拉两库；只写本会目录，非快进立即rebase再推、不force。
 
-- public_read_commit: aa5ca22002343b4cfdf9f1c02216e9b9ae2f6a7d
+- public_read_commit: 71df01792a6533da895427d0108e73bdae7dd07e
 - private_read_commit: 18c547e11caa46730cbd681addcc2acd43142156
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

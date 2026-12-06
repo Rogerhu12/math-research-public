@@ -121,3 +121,6 @@ R146确定原positive theta的全部非挠零点为31/48不可约簇，合计Gau
 
 
 R147把原137两分量的固定order17/34 CM theta关系、全部ray平方角群环及Gaussian Euler乘积完整固定；trace关系平面恰二维、系数span14。未变形theta的恒零不能推出其原ray首导数非零；该原Euler乘积与negative标记V_Q仍须完整比较。下一项核Qn处right-axis补项和真正同Π模块的completed形式，不能以单个depleted piece代替usual Sha控制的原整行。
+
+
+R147补篇现已完成两单侧ray F/S与双侧Ψ的真正inclusion–exclusion，得到整个P U_Q Tr(βΩ_Q)=H′_Q P fΠ。Qn的右kernel边界连augmentation都可非零，且在a_n=0时会单独留下depleted部分；故通常Sha约束只直接作用于completed行。原非回溯Q递推已全付；下一缺口是该completed投影period与真实J_T标记的独立评价，而非再证明它属于同一Hecke模块。
