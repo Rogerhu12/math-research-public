@@ -1,0 +1,53 @@
+name: Restore both actual nonplanar reference sleeves around one flat cylinder
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-preserve-the-true-source-bends-at-both-free-cylinder-seams.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-closed-rectifying-strips-and-both-nondevelopable-sleeves
+          run-id: 47613297672
+          github-token: ${{ github.token }}
+          path: previous
+      - name: Restore the original moving equations and the newly changed static exterior
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/ea7f808d6d117df6cac70e1ea7c794b946fdafd7/topics/visible-flex-new-mechanism/scripts/r940_match_the_inward_critical_slope_collar_across_a_real_nonaxisymmetric_elbow_to_the_regular_modes_of_a_complete_curved_nose.py" -o closed.py
+          test "$(git hash-object closed.py)" = "0088903a68cda17e313c760048a7acd26468bf70"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/a0488c5a3c86ffac5bce8230785924a73183bad9/topics/visible-flex-new-mechanism/scripts/r940_select_a_physically_inclined_end_of_a_closed_eccentric_elbow_against_registered_paths_and_the_joint_whole_tube_moment.py" -o inclined.py
+          test "$(git hash-object inclined.py)" = "c59095b7914081b277f834d88670938f6fa7dcf9"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/400b4eee726b1bbda29a9ed8ce1e329bfd6f3ea5/topics/visible-flex-new-mechanism/scripts/r940_deform_the_whole_oscillatory_entrance_elbow_and_polar_disk_on_one_fixed_metric_while_prescribing_only_two_material_points_of_the_nose.py" -o entire.py
+          test "$(git hash-object entire.py)" = "287a9dc58703edb906aac7e2efd5d4e20a6ce26f"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/5684fe6ad7f78a2f639f96d812bf6b745e1ebc75/topics/visible-flex-new-mechanism/scripts/r940_repair_both_principal_bends_ordered_rolling_balls_and_the_full_metric_of_the_whole_two_witness_spindle_without_releasing_its_actual_motion.py" -o joint.py
+          test "$(git hash-object joint.py)" = "d558dde384fdc095522eb3e70ea060418c814c2e"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/cd1338951f14da5ee0e71b8082b3036607cc4260/topics/visible-flex-new-mechanism/scripts/r940_insert_a_closed_rectifying_developable_of_exact_flat_material_metric_between_the_actual_free_nose_and_nonaxisymmetric_elbow.py" -o rect.py
+          test "$(git hash-object rect.py)" = "d1fc193d330a749bfa2c39718e9c766028e5240d"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/eef4de30d0632d22f674d7b71b4d313a7a4dddf1/topics/visible-flex-new-mechanism/scripts/r940_restore_the_full_initial_nonround_bend_of_both_non_developable_material_sleeves_outside_an_exact_rectifying_cylinder.py" -o repair.py
+          test "$(git hash-object repair.py)" = "1fc6e73d3d7af4f297a2d3ebc3d095b629af9d6d"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/cfc6ee50bbbdcf8aac1a9b5ab4b38220aebb979c/topics/visible-flex-new-mechanism/computations/rectifying-developables-on-the-actual-two-witness-elbow-and-free-upper-cap-20261206.json" -o inputs.json
+          test "$(git hash-object inputs.json)" = "abca8a059a145c60c0518cc431dc05aafa3bef40"
+          python -m py_compile *.py
+          python -m pip install --disable-pip-version-check numpy scipy python-flint
+      - name: Carry the actual hard markers and evaluate distinct two-ended operators
+        run: python -u repair.py inputs.json previous results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: original-elbow-and-nose-curvatures-around-the-exact-periodic-sleeve
+          path: results
+          if-no-files-found: warn
+          retention-days: 45
