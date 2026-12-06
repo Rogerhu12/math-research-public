@@ -48,3 +48,13 @@ $$
 These are normalized projections on $\cos8\theta$. In particular $d_4$ is positive at $(0,5/8)$ and negative at $(1,0)$ by the high-center enclosure above. Its continuity on the same R422 family therefore gives an actual $0<t_8<1$ satisfying
 $$d_4\big(t_8,(1-t_8)5/8\big)=0.$$
 The entire straight path uses the one prescribed $Q_*$ and the R422 shape and length budgets. This crossing does not assert that $d_1$ or $d_2$ vanishes there.
+
+On the high face a third [sixteen-row comparison](../notes/2026-12-06-e68bc6c3-matching-horizontal-faces/edge-job-145938136395.json) gives
+$$
+ d_4(1,s)<-.00020453239923,\qquad 5/8\le s\le3/4 .
+$$
+Both signed root-to-annulus surpluses exceed $1.81522\cdot10^{-6}$ on the two closed halves. Apply the planar level-set lemma of [R467](R467-a-continuum-of-genuine-first-moment-zeros-crosses-a-frequency-band.md) on the entire rectangle $[0,1]\times[5/8,3/4]$, with the roles of its two coordinates exchanged. For each fixed
+$$
+ -.0002045323992\le\xi\le.0001685892002
+$$
+the genuine function $d_4-\xi$ is strictly positive on the entire $t=0$ edge and strictly negative on the entire $t=1$ edge. Consequently a compact connected subset of $d_4^{-1}(\xi)$ meets both $s=5/8$ and $s=3/4$. This includes the zero level. It does not require a continuous selection of a frequency root as the material parameter varies.
