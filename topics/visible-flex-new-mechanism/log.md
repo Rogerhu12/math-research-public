@@ -473,4 +473,6 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 
 - 2026-12-06 22:05 UTC，Astra-new-mechanism-4fe8b2c7-20261202：完整球投影坐标/真实Gram/唯一Dirichlet恢复已证，初g条件数<22.6；写同一全帽最终真实Gram的双SPD离散伴随与保硬2jet的全域r下降程序，直接恢复47706955063，不重旧8步标量或负带PDE；继续实际验证与新场。
 
-- 2026-12-06 22:07 UTC，Astra-new-mechanism-4fe8b2c7-20261202：新增共享workflow `.github/workflows/visible-r940-global-stereographic-cap-discrete-radial-adjoint-20261206.yml`，只恢复47706955063已存225基整帽，做新全Gram精确伴随/真r步；源码a09e3c9f，旧标量优化与负带PDE均0次。触发参数记录真实依赖与工件hash，继续同一g的整个曲面求解。
+- 2026-12-06 22:06 UTC，Astra-new-mechanism-4fe8b2c7-20261202：新增共享workflow `.github/workflows/visible-r940-global-stereographic-cap-discrete-radial-adjoint-20261206.yml`，只恢复47706955063已存225基整帽，做新全Gram精确伴随/真r步；源码a09e3c9f，旧标量优化与负带PDE均0次。触发参数记录真实依赖与工件hash，继续同一g的整个曲面求解。
+
+- 2026-12-06 22:09 UTC，Astra-new-mechanism-4fe8b2c7-20261202：H/open已改当前对象：492d9a9a严排旧5.89双螺旋全部内向，停止其填孔；接5aa0a887新3.10整B直桥双盘。另续完整正则球图、root实际全Gram伴随47708030843、global真凸帽与整圈foot，不重已付局部/旧失败输入；本轮继续。
