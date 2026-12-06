@@ -1,0 +1,91 @@
+{
+  "round": 79,
+  "run_id": 47601112973,
+  "run_number": 239,
+  "workflow_attempt": 28,
+  "workflow_head": "8c3bb56f5640536142b9b7def636ff35e03fa6af",
+  "case": "rules-refresh",
+  "previous_round": {
+    "source_commit": "44cb5bf11c22167d6ca1c78d856b3a2d8f9b7094",
+    "artifact_path": "results/source_receipts/rules_refresh_round78_artifact_4f20805d.json",
+    "artifact_sha256": "dcc318d7f347d6923611b41825697fe536807d5150ee58d0e774cab039cf02c4",
+    "original_result_path": "results/source_receipts/rules_refresh_round78_original_4f20805d.json",
+    "original_result_sha256": "d824f4ba9ed3bc648a7423b82fc9c62e81cfdbedb1327d53c283a2bfd70395e9"
+  },
+  "completed_job_id": 146197751956,
+  "job": {
+    "name": "rules-refresh",
+    "started_utc": "2026-12-06T18:34:12Z",
+    "completed_utc": "2026-12-06T18:38:06Z",
+    "conclusion": "failure",
+    "pull_step": "success",
+    "archive_step": "success",
+    "publication_step": "failure"
+  },
+  "all_pulls_completed": true,
+  "completed_utc": {
+    "Rogerhu12/math-research-public": "2026-12-06T18:37:52.636594+00:00",
+    "Rogerhu12/math-research": "2026-12-06T18:37:55.520581+00:00"
+  },
+  "interval_since_previous_actual_pull_seconds": {
+    "Rogerhu12/math-research-public": 1804.874276,
+    "Rogerhu12/math-research": 1802.802706
+  },
+  "root_readmes_match_previous": true,
+  "public_topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+  "request": {
+    "mode": "single_job_rerun_on_independent_rules_anchor",
+    "requested_utc": "2026-12-06 18:34:03 UTC",
+    "previous_job_id": 146187907388,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "success": true
+      },
+      "isError": false
+    },
+    "ok": true
+  },
+  "artifact": {
+    "id": 16002922730,
+    "name": "q151-extension-47601112973-28-rules-refresh",
+    "bytes": 3207,
+    "sha256": "c2f0887c8c7d2eb2335c09c77875a8ce9156d99b9c29afff1ccbbccf9ef1731c",
+    "member": "rules.json"
+  },
+  "verbatim_result": {
+    "path": "results/source_receipts/rules_refresh_round79_original_4f20805d.json",
+    "bytes": 1548,
+    "sha256": "5926ea1f547d111533745869d78167e1756685e0cbbdb79011f2b286f25e9245",
+    "git_blob": "b46899a5961fa39c465e15c8238da3441a9a850c"
+  },
+  "archive_readback": {
+    "run_id": 47687488868,
+    "attempt": 1,
+    "job_id": 146202253069,
+    "source_commit": "177e2b3396a6dcb0d84cc879b0427b2c32982cec",
+    "official_artifact": {
+      "id": 16004286381,
+      "bytes": 4190,
+      "sha256": "80327c3cc000bd30eb433c2a2ae3e1529a753709f861c412c8c1b80a71fecb53"
+    },
+    "published_commit": "16060ed1e4ddf6b0f3ebdc92769beec0010338f9",
+    "manifest": {
+      "path": "results/runs/47687488868/extension-1-read-original-round79-two-repository-pull-record/run.json",
+      "bytes": 1980,
+      "sha256": "2bf619634d96c2c7f1c5525b2296d8d073ebcbb9a27a4736fe8122d4a09fc58d",
+      "git_blob": "4dbb6ed2c00b7388ad502cb7a79c8011ad5d1085"
+    },
+    "output": {
+      "path": "results/runs/47687488868/extension-1-read-original-round79-two-repository-pull-record/output/rules.json",
+      "bytes": 1548,
+      "sha256": "5926ea1f547d111533745869d78167e1756685e0cbbdb79011f2b286f25e9245",
+      "git_blob": "b46899a5961fa39c465e15c8238da3441a9a850c"
+    }
+  }
+}
