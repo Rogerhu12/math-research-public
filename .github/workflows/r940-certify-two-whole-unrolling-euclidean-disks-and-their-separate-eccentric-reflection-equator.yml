@@ -1,0 +1,23 @@
+name: R940 certify the whole unrolling metric disks and eccentric receiver
+on:
+  push:
+    paths: ['.github/workflows/r940-certify-two-whole-unrolling-euclidean-disks-and-their-separate-eccentric-reflection-equator.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Run the directed scalar certificate for every phase and both complete caps
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/8c8c47db57b7b5dfab21f99f8afd19565fdd9219/topics/visible-flex-new-mechanism/scripts/r940_verify_a_finite_family_of_genuinely_unrolling_euclidean_disks_and_a_whole_eccentric_equator_by_scalar_directed_bounds.py' -o certificate.py
+          test "$(git hash-object certificate.py)" = 1902273c25c62e2c871ed6c5d08fecdff6582360
+          python -m pip install --only-binary=:all: python-flint
+          python certificate.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: entire-unrolling-disk-family-and-eccentric-receiver
+          path: result/
+          retention-days: 28
