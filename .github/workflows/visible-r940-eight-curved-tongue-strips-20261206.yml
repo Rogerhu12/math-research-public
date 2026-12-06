@@ -1,0 +1,44 @@
+name: Develop the eight signed-curvature continuations of a moving eccentric mouth
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-eight-signed-curvature-normal-offset-strips-of-the-thin-receiving-lid-20261206.json'
+permissions:
+  contents: read
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: topics/visible-flex-new-mechanism
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            topics/visible-flex-new-mechanism/scripts/r940_continue_the_eight_moving_lower_tongues_into_true_positive_and_negative_curvature_bands_on_one_common_metric.py
+            topics/visible-flex-new-mechanism/scripts/r940_move_eight_independent_rectangular_bends_at_a_nonconvex_inner_edge_of_the_actual_thin_planar_lid.py
+            topics/visible-flex-new-mechanism/computations/r940-eight-signed-curvature-normal-offset-strips-of-the-thin-receiving-lid-20261206.json
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install pinned numerical dependencies
+        run: |
+          python -m pip install --only-binary=:all: numpy==2.3.5
+      - name: Certify the nonflat receiving bands and export nine full physical fields
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          python -m py_compile scripts/r940_continue_the_eight_moving_lower_tongues_into_true_positive_and_negative_curvature_bands_on_one_common_metric.py
+          python scripts/r940_continue_the_eight_moving_lower_tongues_into_true_positive_and_negative_curvature_bands_on_one_common_metric.py computations/r940-eight-signed-curvature-normal-offset-strips-of-the-thin-receiving-lid-20261206.json output/thin-planar-lid-eight-changing-signed-curvature-bands
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: thin-planar-lid-eight-changing-signed-curvature-bands
+          path: topics/visible-flex-new-mechanism/output/thin-planar-lid-eight-changing-signed-curvature-bands
+          retention-days: 30
+          compression-level: 1
