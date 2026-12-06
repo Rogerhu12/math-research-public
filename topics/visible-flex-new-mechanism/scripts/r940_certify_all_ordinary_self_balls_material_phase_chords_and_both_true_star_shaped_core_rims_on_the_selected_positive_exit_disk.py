@@ -80,7 +80,8 @@ def compute(which):
                     cen=[scale*W[k]+R*Nw[k] for k in [0,1]]
                     tangent=[P*((scale-R*ki)*tw[k]-R*mi*ew[k]) for k in [0,1]]
                     det=cen[0]*tangent[1]-cen[1]*tangent[0]
-                    merit.append((float(R),det.lower(),cap.norm(*cen).lower(),cap.norm(*tangent).lower()))
+                    axis_dot=cen[0]*theta.cos()+cen[1]*theta.sin()
+                    merit.append((float(R),det.lower(),cap.norm(*cen).lower(),cap.norm(*tangent).lower(),axis_dot.lower()))
             z1=dp*gx/4;z2=dp*gy/4;rr=z1**2+z2**2
             inc=(2*z1/(1+rr),2*z2/(1+rr),zero,(1-rr)/(1+rr))
             err+=dp*(abs(V-vm)+V.upper()*(rot+dp*(omega+ed))).upper()
@@ -88,22 +89,14 @@ def compute(which):
             X=[x+dp*vm*y for x,y in zip(X,et)]
             q=cap.qmul(q,inc)
     high=domain[-1][1]
-    # The winding equals one: both axis points have positive radial
-    # coordinate and the unwrapped spatial angle stays within pi/2 of u.
-    # Check the half plane on the interior, including reflection axes.
-    mindot=None
-    for k,j,ph,x in net:
-        if j==len(domain)-1:
-            u=2*pi*k/NANGLE
-            # The signed projected core point is certified below by its determinant
-            # and a finite angular sweep; a separate dot flag is added at each rim.
     marks={}
     for R in (1.,1.001):
         cs=[v for v in merit if v[0]==R]
         marks[str(R)]=dict(determinant=min(enc(z[1])[0] for z in cs),
                             radial=min(enc(z[2])[0] for z in cs),
-                            speed=min(enc(z[3])[0] for z in cs))
-    if min(t['determinant'] for t in marks.values())<=0:raise ArithmeticError(('angle sign',marks))
+                            speed=min(enc(z[3])[0] for z in cs),
+                            dot_material_ray=min(enc(z[4])[0] for z in cs))
+    if min(min(t['determinant'],t['dot_material_ray']) for t in marks.values())<=0:raise ArithmeticError(('angle sign',marks))
     return net,marks,float(vmax),enc(high)[1]
 
 def integer_far(net):
