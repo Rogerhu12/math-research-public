@@ -15,7 +15,7 @@ export function physicalGalerkinWeights(maxMode,halfNodes=512,strip='.045'){
   for(let j=0;j<=maxMode;j++){rowsC.push(mul(weight,x));rowsS.push(mul(weight,t));const xx=sub(mul(x,c),mul(t,s)),tt=add(mul(t,c),mul(x,s));x=xx;t=tt;}
   cosRows.push(rowsC);sinRows.push(rowsS);
  }
- let rk=one;const alias=div(mul(two,density),sub(ep(r[0]*BigInt(nodeCount)),one));
+ let rk=one;const decay=ep(-r[0]*BigInt(nodeCount)),alias=div(mul(mul(two,density),decay),sub(one,decay));
  for(let j=0;j<=maxMode;j++){tail.push(mul(alias,rk)[1]);rk=mul(rk,rho);}
  function project(samples,complexSup,odd=false){
   if(samples.length!==halfNodes+1||complexSup<0n)throw Error('closed y-grid and nonnegative Q128 supremum required');
