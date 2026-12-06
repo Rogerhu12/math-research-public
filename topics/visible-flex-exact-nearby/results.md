@@ -313,8 +313,13 @@
 
 - [R495. 两个完整正极帽的全频Robin下界](results/R495-all-frequency-robin-bounds-for-the-two-positive-polar-caps.md)：原1923外帽价保留；现用同最终27cdd全残R497付清前提，整个转点至真正极帽Λ南≥−1.720I、Λ北≥−1.399I，含均值与所有角频。完整径原函数互补价及Cayley通量界控制全部未保留输出，不需k′/k″；完整正负回返仍待。
 
-- [R496. 完整混合Jacobi的无穷维径向可逆部分](results/R496-an-invertible-infinite-dimensional-radial-part-of-the-full-mixed-jacobi-operator.md)：原N64径向闭无限Z逆<62.94；同最终27cdd场从南cut至北cut全环的所有模间零节点子空间能量>.01585427、真逆<63.075。另在细径格严格付消去Z后的复角高低衰减，全环首46至>4096的两向乘积<5.899e−14。剩余无限节点Schur、缓冲模、物理相位/边框及非线性零仍待。
+- [R496. 完整混合Jacobi的无穷维径向可逆部分](results/R496-an-invertible-infinite-dimensional-radial-part-of-the-full-mixed-jacobi-operator.md)：原N64径向闭无限Z逆<62.94；同最终27cdd场从南cut至北cut全环的所有模间零节点子空间能量>.01585427、真逆<63.075。另在细径格严格付消去Z后的复角高低衰减，全环首46至>4096的两向乘积<5.899e−14；新细Z逆<48.587。真连续中央j≤3/7 Dirichlet逆及全物理c区间亦已付。选择共同低节点后包含两帽的46↔≥1120双向乘积<2.878e−9、>2048<2.639e−19；完整无限节点Schur、47..1119缓冲、物理相位/边框及非线性零仍待。
 
-- [R497. 最终物理标量的连续全角残差](results/R497-a-continuous-complete-angular-residual-for-the-final-physical-scalar.md)：同27cdd真C⁴场、真实两参数metric及精确材料钟，11906闭径片上所有194角模式给supΣ|F_n|<1.884828e−9、径积分<1.004317e−9；完整逐模包络、权0..6和复角条带均付。两真正帽口p/通量残差仍独立，未把小残差称精确零。
+- [R497. 最终物理标量的连续全角残差](results/R497-a-continuous-complete-angular-residual-for-the-final-physical-scalar.md)：同27cdd真C⁴场、真实两参数metric及精确材料钟，11906闭径片上所有194角模式给supΣ|F_n|<1.884828e−9、径积分<1.004317e−9；完整逐模包络、权0..6和复角条带均付。[全物理forcing补节](notes/2026-12-06-e68bc6c3-R497-complete-physical-forcing-norms.md)另付F的物理L²/H¹/H²与真实非线性恒等式，w²FW^-3/2全环L²<7.608e−9。两真帽口残差已另定价并进入完整低头，仍未把小残差称精确零。
 
 - [R498. 真曲率角与完整径向Sturm响应](results/R498-the-actual-curvature-angle-and-a-certified-common-radial-sturm-response.md)：保留off-shell F的精确Codazzi给同一材料曲率角，两特征分离为±√−k/q；真实k的正侧共同Sturm全连续频率区间已定向核。全两维真正帽另有weighted L0谱函数Loewner夹，包含所有角耦合与远极；仍须与全负带传输闭合，不能把径模型或宽夹当全逆。
+
+
+- [R499. 每次迭代都有真正定型特征对的非线性归一化](results/R499-a-nonlinear-normalization-with-the-exact-type-fixed-principal-symbol.md)：Gχ=(-Bθθ)^(-χ)F/W^1.5与原物理方程完全同零集，其完整Fréchet主部确为真实k、W的定型两特征；明确裸D(F/W^1.5)不随常数c改变特征。全一阶/零阶、物理η/λ列和冻结KW增广已列，实际全环漂移与κ列价格已付。非零κ的有效border不能自动借原KW消除，完整全逆及实际零仍待。
+
+- [R500. 两个真正转折圈之间的全角Cauchy估计](results/R500-an-all-angle-cauchy-estimate-between-the-two-actual-turning-circles.md)：同27cdd完整负带、含均值与所有物质角，以南初H¹×H¹数据和真实源控制北L²位置/动量；两单根用不同能量只付不利logκ变化，全径向有向积分给增长因子<1.141e7，包含R499真实微分漂移。此为真正全角传播和弱存在，不是两真帽闭Jacobi逆；实际误差形状、两端口合成和非线性零继续。
