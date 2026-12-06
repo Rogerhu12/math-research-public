@@ -385,3 +385,8 @@ R99全odd补充的S_sq原文仅outside {2,3}平方自由，3需另由primitive s
 
 
 R100 B× construction使用K_B∩G在Cf上的真实type，非假定它逐点固定。延拓well-defined用Nrd(b)∈Q_>0∩Zhat×=1，未删norm components。全torus character先由old units×p ratio units和μ4兼容延伸，central averaging才筛restriction=ω^−1；old finite Fourier没有漏|A|或varying class number。b_p只对同p cofinal层固定。
+
+
+### R100 exact torus / CM classification的范围
+
+已消除good split J次根、local中心符号和quartic/quadratic混认；Deligne表示的诱导类及finite old genus均明确。选择单genus与原signed平方另审，不把一般CM toric非消失变成trivial-character首导。主目标仍未证明。

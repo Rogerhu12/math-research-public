@@ -34,7 +34,7 @@
 
 - R99：两原principal商卷积的完整trace W_j无条件取固定有限Gaussian alphabet；保D_d、Gauss相位、LT trace及Hecke树。真实ρ=−219/137反射给product阶≥r恰全部tame和w_j∈I^r Z[i][C_(p^(j−1))]，双bad给Gaussian整third primitive。每固定有理斜率有统一深度周期零；实际residue/log标签的states均无界，不当finite-state。每p一次选三个全塔compatible方向，原h≤3原函数house≪B(p−1)√N log^h(2N) j log²(j+2)。两轴relative tensor成本：反轴恒j+O_p(1)，正轴r>h为0、r≤h为j+O_p(1)；同三global右Galois差分实现原mixed方向。centered第三原函数的一个identity z∈Q(i)在无界层分母有界恰r≥4；r≤3保j−O_p(1)下界。有限study坐标和逐p不抵消且degree≤2，但全部bad时无独立过小高度。新跨study norm保真实完整tame角色：l^a|q−1时doublebad给(ww♯)²∈I^16，二/三阶矩分别整除l^⌈a/6⌉、l^⌈a/12⌉；第一矩原已无条件，不能作成功供给。对任有限S，有无穷q=1+8(x²+y²)使M=(q−1)_odd平方自由且全部因子为S外大split；cofinite双bad迫这一整个原C_M行在I⁴ Z[i][C_M]。原二/三Kummer张量已有固定Q(i) determinant精确同q位还原，仍缺其本位无限非零。
 
-- R100：同一signed W在固定cofinal J|j精确成为disc3定四元数SU有限集的函数，含两原Gauss标量和完整tame和；fixed old vector、global Weil splitting、两元arch scalar和整个有限集Gaussian归一已付。cofinal augmentation条件恰真实Mellin product阶，非替代measure。B×延拓保fixed old中心character与norm components，原完整单位和恰有限old characters的环类period之和，保φ(p^j) Haar与b_p。尚未取得其principal导数的跨p非消失。
+- R100：同一signed W在fixed cofinal J|j成为disc3定四元数SU有限集函数；完整phases、tame和、global Gaussian归一及cofinal阶等价已付。精确distance-two谱为q−1+χ_D(q)(α²+barα²)，无J次根歧义。actual old period torus character为quartic τ_D的norm-one限制，每个local中心−1均+1；fixed central-trivial B×延拓的全部成分是AI_K(ψ₁τ_D)的有理quadratic twists，来自quartic曲线y²=x³−30003x的类（非E₃₀₀₀₃）。完整环类period保φ(p^j)、b_p及有限old genus；因子为E_mn和E_Dmn。尚未据此取得原principal跨p非消失。
 
 ## 当前路线与未付处
 
@@ -46,10 +46,10 @@ R64原single/double支持及R86–94给固定p的usual有限双向判据；需�
 
 ## 实际同步与规则
 
-23:44:58公库新depth1/tree0副本实际pull读6919be5d，公根/题面两规则未变。私库fresh clone成功，pull merge被signal9中断；已核clean/behind1，正改sparse index减内存重试。23:37评论secondary content403，全文待退避补交；全部已推结论可在main读取。
+23:55:34 UTC公库新depth1/tree0/cone-sparse-index副本实际pull读13d4f896；23:50:46私库root-only sparse实际pull读12512531，两库根和题面规则均未变。00:07终端再次offline；新native pull/rebase未返回完成，API确认本项尚未发布，现按main重新核规则保存。最近已完成actual pulls仍为前述两次。23:55评论仍secondary content403，保留全文退避补交。
 
-- public_read_commit: 14a0e0bd245cec8a5cf55e44cb8ac49a406a2bda
-- private_read_commit: 99491433ae3fa2b0fdcfa5d2a5e7a21e24ef5159
+- public_read_commit: 122dab6accb8e3c1c078ba606c75b301fed19138
+- private_read_commit: 12512531c6040565f695220f9e4e03eb29c032b5
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714

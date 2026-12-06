@@ -407,3 +407,8 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 ### R100 补充：同一fixed Brandt函数的完整Gaussian环类periods
 
 完整证明：[full Gaussian ring-class periods](results/R100-supplement-the-full-gaussian-ring-class-periods.md)。在fixed old finite level将实际SU函数延拓为B×函数，identity norm component外取零；old局部中心−1保其真实特征，以even Dirichlet中心角色和右type完整构造，未预设它平凡。J按fixed角色阶放大后仍精确W_j(c)=b_p f^B(g_c)。全K×/Q× torus把两个squareclass合成一个轨；K类数1与固定old有限Fourier给原Σχ(c)W_j(c)=b_p φ(p^j)乘固定old角色的真实period和，probability Haar、μ4兼容和central inverse条件均保。faithful wild χ杀parent，因此是原principal measure的真实值；某单character值非零仍不提供trivial-character阶。
+
+
+### R100 补充：精确双torus与唯一Gaussian CM lift
+
+完整证明：[exact split spectrum and old torus](results/R100-supplement-exact-split-eigenvalues-and-old-torus-characters.md)、[CM classification](results/R100-supplement-the-gaussian-cm-lift-of-the-fixed-definite-test.md)。从两原unary vector逐old地方核binary Weil scalar，得所有good split q的真实distance-two eigenvalue q−1+χ_D(q)(α²+barα²)，包含uniformizer，未留cofinal Jth歧义。actual period compact character为τ_D|K¹；每个local中心−1均+1，因此fixed B×延拓可取central-trivial。cofinal nonbacktracking多项式先排norm characters，Deligne兼容表示与Chebotarev/Zariski闭包给Gaussian诱导；精确谱进一步识别全部lift为AI_K(ψ₁τ_D)的Dirichlet twists，central-trivial时仅quadratic。此class由quartic y²=x³−30003x实现至有理quadratic twist，不能误认作合同数曲线E₃₀₀₀₃。full old torus characters是τ_D⁻¹χ_nN，原因子为E_mn、E_Dmn；此项尚未选掉完整signed sum中的其它genus，也未证明原principal非消失。

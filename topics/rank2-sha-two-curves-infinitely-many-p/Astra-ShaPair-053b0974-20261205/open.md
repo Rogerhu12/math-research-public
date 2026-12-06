@@ -512,3 +512,8 @@ cofinite双bad现在迫无穷shifted-norm辅助q上的**整个**奇阶原群环�
 
 
 R100完整B× extension和原环类period**和**已付。现在精确good-split谱及原old compact torus相位的稿件进入全文审查；必须保有限genus分量和局部中心，不得将一个候选CM packet或一个非零period自动认作两原曲线的principal导数。−311 donor在原311球vector上局部orthogonality尚需单独比较，不能直接搬入。
+
+
+### R100 精确CM谱之后
+
+原signed vector的good谱、每个old norm-one character及central-trivial lift已定，完整period仍须选定原137/219 genus并处理其principal导数。CM分类本身不给移动study p的低阶非消失；任何signed-square或full-tame强化须保原old向量、两个CM方向与所有Haar因子。
