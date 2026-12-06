@@ -146,3 +146,5 @@
 [四线Radon饱和输入](results/R105-supplement-saturated-four-line-radon-inputs-and-the-height-twelve-bound.md)进一步把同一Gram高度系数13降至12，并证明primitive整输入的平方范数至少cp²，不能靠此输入格的隐含分母再降。接着处理原physical kernel的大小或更换保持完整原接口的对象。
 
 [完整物理正补项的下界](results/R105-supplement-the-unavoidable-size-of-the-full-physical-positive-correction.md)已证：对任何原middle整输入，logdet至少(8−o(1))(p−2)logp。因此现有K的leading12→1并非待付估计；要去掉完整p²ΣBδ*Bδ项且单独证明短原行所有wild Fourier非零，或改用真正共同的多p几何。此下界不适用于已去该补项的新对象。
+
+[严格Hasse最低trace范围](notes/the-bounded-source-of-the-first-strict-hasse-trace-tests.md)已核全部1≤j<p²与n≥p²端点。固定r的这些检验至多读O(r²)源系数；要取得新独立条件必须用尚未覆盖的整群环高层或真实二位Bockstein，不能按导数行数计核维数。

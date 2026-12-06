@@ -40,6 +40,8 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 [完整正补项的必付大小](results/R105-supplement-the-unavoidable-size-of-the-full-physical-positive-correction.md)现证对任一原middle初始基，logdet≥(8logp−16loglogp−O)(p−2)，包括两曲线正定和。因此现有完整正补项不能靠改进上界赢系数1；须真实去补项并单独证明短原行非退化，或换一个完整原对象。
 
+[严格Hasse族的首trace范围](notes/the-bounded-source-of-the-first-strict-hasse-trace-tests.md)覆盖1≤j<p²及右端两次进位。固定r时所有非trivial-line最低估值检验只读至多(r+4)(r+1)个同一原源系数；不能按j数增加独立坏条件。trivial line及完整群环高层未被此范围命题排除。
+
 ## 正在推进
 
 继续原两行的水平非消失；现已取得实际第二层随p增长的corank，但仍须降低同一非零对象的全局费用。中间次数正定Gram及其完整补项的必付大小已付，正在去补项而保持原行真实非退化，并核严格Hasse/Bockstein信息与多p共同对象，另保留full-wild常数预算。共同核、fixed旧微分与形式检验的线性独立不等于原两行取值非退化。未提交的推导保留为待续稿，所有数学结论按已发布文件的准确前件使用。
@@ -48,7 +50,7 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变；07:28 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85 已于06:27:18 UTC以comment7452988062补交先前五项；R103以comment7453019126、7453221850附号；R104以comment7453260109（06:51:02 UTC）附两项提交号；实际半周期于07:03:05 UTC以comment7453399011附ab75cc63。
 
-- public_read_commit: 29e98c4dfdcbb2883d7fcaf0272075d26c1a0d2b
+- public_read_commit: bd18fabadf2ff53668885c3e66b65473c82d53e7
 - private_read_commit: 8da3b92e8fe4b1d8dee60391aa6c32ed4892a828
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

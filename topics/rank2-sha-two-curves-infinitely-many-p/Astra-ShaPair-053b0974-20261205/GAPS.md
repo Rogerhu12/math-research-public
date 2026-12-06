@@ -97,3 +97,5 @@ The [saturated four-line inputs](results/R105-supplement-saturated-four-line-rad
 ### A precise change of object is now required
 
 The [full physical correction lower bound](results/R105-supplement-the-unavoidable-size-of-the-full-physical-positive-correction.md) proves (8−o(1))(p−2)log p for the same Gram with any integral middle basis, including the coupled pair. Thus the old completion cannot close the coefficient-1 budget by better archimedean estimation. The active obligation is to remove the complete correction while proving actual row nondegeneracy, or to obtain genuinely shared information across primes. This narrows the viable objects; it is not a claim that the original problem is impossible.
+
+The [strict Hasse scope note](notes/the-bounded-source-of-the-first-strict-hasse-trace-tests.md) pays the lowest trace tests for the full j<p² range and both carry cases. For fixed r these read only O(r²) coefficients, not p² independent source data. The possible new information must therefore come from higher group-ring constraints, the actual second Gram digit, or a different faithful object.
