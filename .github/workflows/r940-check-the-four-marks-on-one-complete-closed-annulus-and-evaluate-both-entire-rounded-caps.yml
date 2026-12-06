@@ -1,0 +1,26 @@
+name: R940 four macroscopic marks on one complete bending annulus
+on:
+  push:
+    paths: ['.github/workflows/r940-check-the-four-marks-on-one-complete-closed-annulus-and-evaluate-both-entire-rounded-caps.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  full:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Verify rigorous continuous bounds and export physical ring and closed reference fields
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/a55f684f9eca509559ab3c76f66a04dc7585b554/topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_closed_plane_section_and_both_complete_rounded_caps_of_a_macroscopically_bending_euclidean_cylinder.py' -o ring.py
+          test "$(git hash-object ring.py)" = 185ffc2f1bcd922f93a9568e0170eae667ac910f
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/d6f5821ed6e44b6d573c1202fb6822ec432e6a92/topics/visible-flex-new-mechanism/scripts/r940_certify_the_diameter_tube_and_rigid_quotient_for_a_whole_closed_four_mark_annulus_and_its_rounded_fillings.py' -o certificate.py
+          test "$(git hash-object certificate.py)" = 917f448c432919be3920d9737a7af53223ccb9e8
+          python -m pip install --only-binary=:all: numpy scipy python-flint
+          python certificate.py
+          python ring.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: four-true-marks-entire-closed-euclidean-annulus-and-both-round-caps
+          path: result/
+          retention-days: 28
