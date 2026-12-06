@@ -539,7 +539,7 @@ K144 的差分诊断保留失败曲线和原阈值；扩大预设步长区间须
 
 前五场用标准几何复核FFT，十个RMS之差均≤6.10×10⁻¹⁴ mm，最优角差≤1.42×10⁻¹⁰°。[逐场位置与角度](notes/section11_measured_comparisons_4f20805d.md#受持位置与反力)
 
-**首圈载荷。** 16种工况共219个已核去程节点。最大每指开口力21.39242 N，见.8 mm固定指距、两极同步去75°；同支去60°给出最大下极矩.244302 N·m及最大合矩.518134 N·m。最大上极矩.496371 N·m在同厚固定指距、下极自由去55°。各值均为整圈相应峰值的下界。[219点数表](results/source_receipts/sixteen_grip_load_bounds_with_actual_219_controls_4f20805d.json) · [此前151点的截止角与载荷图](results/runs/47579033572/extension-1-plot-measured-45-and-90-degree-fold-spaces-and-151-accepted-grip-load-bounds/output/grip_first_return_measured_151_load_bounds_and_coverage.png)
+**首圈载荷。** 16种工况共224个已核去程节点。最大每指开口力21.39242 N，见.8 mm固定指距、两极同步去75°；同支去60°给出最大下极矩.244302 N·m及最大合矩.518134 N·m。最大上极矩.496371 N·m在同厚固定指距、下极自由去55°。各值均为整圈相应峰值的下界。[224点数表](results/source_receipts/sixteen_grip_load_bounds_with_actual_224_controls_4f20805d.json) · [219点时的截止角与载荷图](results/runs/47591750880/extension-1-plot-actual-219-grip-load-bounds-and-outgoing-coverage/output/grip_first_return_measured_219_load_bounds_and_coverage.png)
 
 **首圈返零。** .2 mm四种握法的i0与i144在手框架内材料RMS差1.641–1.696 mm，刚体配准后1.639–1.692 mm；下极片中心偏移.1213–.1668 mm，每指多11个活动节点。.4、.6、.8 mm共十二圈，手框架RMS最大1.327×10⁻⁶ mm，下极片中心位移最大7.93×10⁻⁷ mm，活动集相同。
 

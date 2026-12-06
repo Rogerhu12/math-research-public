@@ -105,3 +105,9 @@ K36的1857个允许方向最低曲率+.00680645，开口13.06713 N，上矩+.403
 | 0.8 | 固定／同步 | 16 | 75° | 21.39242 @ 75° | 0.273831 @ 60° | 0.244302 @ 60° | 0.518134 @ 60° |
 | 0.8 | 软指／自由 | 21 | 100° | 9.98628 @ 90° | 0.282207 @ 70° | 0 | 0.282207 @ 70° |
 | 0.8 | 软指／同步 | 19 | 90° | 9.98628 @ 90° | 0.140682 @ 70° | 0.141497 @ 70° | 0.282178 @ 70° |
+
+## 固定指距、下极自由的0.2 mm去程至65°
+
+在原9个节点后，从40°连续走出45°、50°、55°、60°、65°。每指开口力依次为.354264、.376736、.401077、.414557、.412045 N；上极矩为+.006592、+.006909、+.007241、+.007315、+.006864 N·m，下极驱动矩为零。此支已测最大开口及合矩均在60°，65°的二维幅比为1.15003。60°独立面读中，最佳材料方位−39.262°，面积加权RMS .72680 mm，规定−60°的RMS为2.88143 mm；中／外／内绝峰为.05378%／.24756%／.26977%。五个点均为普通驻点，尚无此五点的完整谱。[五场的前驱与独立读数](../results/source_receipts/contact_H020_fixed_free_222_original_measured_load_extension_4f20805d.json) · [最新224点下界](../results/source_receipts/sixteen_grip_load_bounds_with_actual_224_controls_4f20805d.json)
+
+[先前219点的截止角与开口、合矩图](../results/runs/47591750880/extension-1-plot-actual-219-grip-load-bounds-and-outgoing-coverage/output/grip_first_return_measured_219_load_bounds_and_coverage.png) · [该图的绘图输入和原图登记](../results/runs/47591750880/extension-1-plot-actual-219-grip-load-bounds-and-outgoing-coverage/output/measured_grip_figure_source.json) · [此前151点快照](../results/runs/47579033572/extension-1-plot-measured-45-and-90-degree-fold-spaces-and-151-accepted-grip-load-bounds/output/grip_first_return_measured_151_load_bounds_and_coverage.png)
