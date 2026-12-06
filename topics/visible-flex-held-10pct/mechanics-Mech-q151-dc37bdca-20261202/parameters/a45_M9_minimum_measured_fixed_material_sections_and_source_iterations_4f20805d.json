@@ -1,0 +1,76 @@
+{
+  "role": "minimum",
+  "measured_branch": {
+    "ref": "af35cdccc28841cbcbc9f987d4009b65fa5b0f36",
+    "path": "results/runs/47470335805/extension-1-a45-h00285-connected-minimum-from-actual-middle-negative-reaction/output/connected_root.json",
+    "sha256": "71ddd931f2fa76fa337afa7bc0755cf4390d07df2b2a39777c4213e4aef7fc25",
+    "bytes": 41841,
+    "git_blob": "fd9eded755d06081ca6a9c33b82ea420d703884e"
+  },
+  "histories": [
+    {
+      "ref": "af35cdccc28841cbcbc9f987d4009b65fa5b0f36",
+      "path": "results/runs/47470335805/extension-1-a45-h00285-connected-minimum-from-actual-middle-negative-reaction/output/points/section-001/G3/progress.json",
+      "sha256": "fb1f6cbab2fdbfade7e24c9c275bc089a2071d480dec5f15718c1fc8573cb87d",
+      "bytes": 21391,
+      "git_blob": "0f567890cd330f27358e05a5ae182660c0dbf83e",
+      "section": "section-001"
+    },
+    {
+      "ref": "af35cdccc28841cbcbc9f987d4009b65fa5b0f36",
+      "path": "results/runs/47470335805/extension-1-a45-h00285-connected-minimum-from-actual-middle-negative-reaction/output/points/section-001/G5/progress.json",
+      "sha256": "2e02fd1e85f65e1934660b3c9dfccbba2f8dc97ef20630098502f69ef46e219b",
+      "bytes": 16051,
+      "git_blob": "42f9b23c6eccca131eb3fdfa8eb50a500df163fa",
+      "section": "section-001"
+    },
+    {
+      "ref": "af35cdccc28841cbcbc9f987d4009b65fa5b0f36",
+      "path": "results/runs/47470335805/extension-1-a45-h00285-connected-minimum-from-actual-middle-negative-reaction/output/points/section-002/G3/progress.json",
+      "sha256": "45f198055e63c85d5d34a8eae7c1ee83bc1e5f8d124c4af1e591cdec4a6a301c",
+      "bytes": 21219,
+      "git_blob": "59298a53e141f88df7079ea49e6916e4aa39d093",
+      "section": "section-002"
+    },
+    {
+      "ref": "af35cdccc28841cbcbc9f987d4009b65fa5b0f36",
+      "path": "results/runs/47470335805/extension-1-a45-h00285-connected-minimum-from-actual-middle-negative-reaction/output/points/section-002/G5/progress.json",
+      "sha256": "26bc0d2b47a5f629a6ccae369135b7c776b86ff456536029e2a2082fc5addc43",
+      "bytes": 16037,
+      "git_blob": "133e9777e9fbe5e666c53a1495d5e0377e6f6c69",
+      "section": "section-002"
+    },
+    {
+      "ref": "af35cdccc28841cbcbc9f987d4009b65fa5b0f36",
+      "path": "results/runs/47470335805/extension-1-a45-h00285-connected-minimum-from-actual-middle-negative-reaction/output/points/section-003/G3/progress.json",
+      "sha256": "88b8e3e8fd40d3541dba2e6c5ebfdda7a7f37d83f8ee3c7c32a13abc0862ce8d",
+      "bytes": 17740,
+      "git_blob": "5fc5ab630fced6a28195a9c3851dc40a3fe4701e",
+      "section": "section-003"
+    },
+    {
+      "ref": "af35cdccc28841cbcbc9f987d4009b65fa5b0f36",
+      "path": "results/runs/47470335805/extension-1-a45-h00285-connected-minimum-from-actual-middle-negative-reaction/output/points/section-003/G5/progress.json",
+      "sha256": "1ddf67a4a0d398ea936e5214a580eab3c44c37932902e69f7b8f77ea6ecd2dc2",
+      "bytes": 16007,
+      "git_blob": "1964f82c07f7bf1e00cdc77838de0ee0e1005db4",
+      "section": "section-003"
+    },
+    {
+      "ref": "af35cdccc28841cbcbc9f987d4009b65fa5b0f36",
+      "path": "results/runs/47470335805/extension-1-a45-h00285-connected-minimum-from-actual-middle-negative-reaction/output/points/section-004/G3/progress.json",
+      "sha256": "178db8e16a734bdc2a63a7130d1ac9c538f7d3ec71a9b8119281e8939e9dcf72",
+      "bytes": 20720,
+      "git_blob": "f6c498d0321f76a11413d36b128bd1b6ee532e22",
+      "section": "section-004"
+    },
+    {
+      "ref": "af35cdccc28841cbcbc9f987d4009b65fa5b0f36",
+      "path": "results/runs/47470335805/extension-1-a45-h00285-connected-minimum-from-actual-middle-negative-reaction/output/points/section-004/G5/progress.json",
+      "sha256": "794322cd9e1de8c41c6b69e078e3c825702818c51cbb09dea33c9cb59ef130c6",
+      "bytes": 16059,
+      "git_blob": "c22112af390bf51fd7a5e9a9c83ba9566bdaab08",
+      "section": "section-004"
+    }
+  ]
+}
