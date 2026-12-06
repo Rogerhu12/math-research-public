@@ -46,3 +46,28 @@ The first whole two-angle run **47637036189**, job **146042510372**, was trigger
 The total four-domain certified area is \(6450949239/2147483648\), with \(2138985353/2147483648\) remaining. The latter comprises exclusively lower-edge self pairs. No negative point was certified by this pass. An uncertified interval enclosure is not a negative point.
 
 Run artifact **15982471931**, **618,370 bytes**, SHA256 `eac45f8df270f77f32f3794d0d7c88f6661c18f0e5f55600d0b9e3e1259dcda2`, retains all four complete partitions in `cover.json` (3,546,742 bytes, member SHA256 `3b15bc993ec9650fdaef3f6b4e59cfd62cfcf11a971f251665c765977365344d`). The three complete ordered tests and the first-cut argument in this note prove that **the entire upper normal fan now clears every point of the upper solid**. The independent proof against the lower solid therefore finishes both-solid exterior balls for that complete upper fan. To finish the lower fan against the upper solid it remains sufficient to prove only its self-pair inequality. [All ordinary lower-core normal balls and the complete initial diameter](R940-all-lower-core-normal-balls-clear-the-whole-core-and-the-complete-initial-parallel-body-keeps-the-strict-diameter-budget.md)
+
+
+## The unmarked endpoint distance on this same lower lid
+
+Keep the original positive \(y\) protrusion \(c=.05\), the aperture \(a=1.04\), \(\ell=1.041\), \(q=.865766\), \(r=.4997\) and \(H=2.15\). The planar footprint contains the closed disk of radius \(\ell\) about \(ce_y\). Consequently \((0,\ell+c,0)\) belongs to the actual retained horizontal top, beyond the removed centered disk, and its true outward normal is \(e_z\). See [the stationary lid definition](R940-the-connected-normal-core-forces-a-horizontal-opening-of-at-least-two-rolling-radii-between-a-closed-lower-lid-and-a-genuine-upper-lobe.md).
+
+At terminal phase \(\pi/2\) the upper image is the initial hard disk rotated by \(-\pi/2\) about the \(z\)-axis. The inward radius-\(r\) center at its original positive real rim position becomes \((0,-X,Z)\), where
+\[
+ X=q-q^3/3+2rq/(1+q^2),\qquad
+ Z=H+q^2-r(1-q^2)/(1+q^2).
+\]
+The stationary top center is \((0,\ell+c,-r)\). The complete parallel body at this phase contains both closed radius-\(r\) balls. Indeed, for each hard point \(p\), \(p-RN\) is in its core and \(B_r(p-rN)\subset B_R(p-RN)\). Its diameter equals that of its boundary. Hence
+\[
+ D_1\ge 2r+\sqrt{(X+\ell+c)^2+(Z+r)^2}>5.00801188.
+\]
+In exact rational arithmetic the difference between the radicand and \((5.00801188-2r)^2\) is
+\[
+ \frac{1612143363508241834883983609527351543841}
+ {61507644143765625000000000000000000000000000000}>0.
+\]
+The [complete initial-body diameter bound](R940-all-lower-core-normal-balls-clear-the-whole-core-and-the-complete-initial-parallel-body-keeps-the-strict-diameter-budget.md) gives \(D_0<4.993657\). Diameters are invariant under all Euclidean isometries and are \(2\)-Lipschitz under Hausdorff displacement. It follows that these two complete boundary images have full unmarked rigid-quotient Hausdorff distance \(>.00717744\). A subsequent modification with endpoint Hausdorff errors \(\epsilon_0,\epsilon_1\) retains the lower bound \( .00717744-\epsilon_0-\epsilon_1\).
+
+## Directed continuation on the remaining lower-edge square
+
+Two continuations recovered the exact uncovered cells. No previously proved rectangle was evaluated again. Run **47637894166**, job **146045225184**, covered a further \(1957068021/8589934592\) of the lower-edge square and retained \(6598873391/8589934592\). Its artifact **15982817447** has SHA-256 `52c760f68363da42daf4385a0cafd6420a1b57a4a8c21523bd0a01b11928eac6`. Run **47638217997**, job **146046264435**, certified a further \(108690938157/274877906944\) of the square using the correlated physical sine slope and integrated radial divided differences. It retained exactly \(102473010355/274877906944\) for further evaluation, with no certified negative point. The other three ordered squares were already complete. Artifact **15983275057**, 958499 bytes, has SHA-256 `a1e5f81787f4a2a9b39b0a23d92a2b53147f3f97ace913be2a9db5b41fd5c328`; its member `correlated.json` has SHA-256 `0d492aff5e94d321ffa1370b989ff46ca206709875f4ffa0e2130cf58167217d`.
