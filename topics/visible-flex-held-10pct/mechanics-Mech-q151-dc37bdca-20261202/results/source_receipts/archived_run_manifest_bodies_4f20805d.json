@@ -5293,6 +5293,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47435091859/extension-50-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "dd258b02e37212d339d161da863d8e9ce34bce2ff02673a61e0d7cf13ffcbd8e",
+      "git_blob": "a6cd6c599b077c9c33f354d7e2a5c7fbe90e31b0",
+      "source_commit": "7de62d72c1788b4ebc1d44d6cca9de5ed066f1c8",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47435091859/extension-6-rules-refresh/run.json",
       "bytes": 1428,
       "sha256": "ff8ae4ae25060e2d6fd2ef238dbd71ab925255004f3e963abc01a88fdc32e5c2",
@@ -7339,6 +7347,14 @@
       "git_blob": "a52d922178695ebd8b9fb908d702512addf53e9c",
       "source_commit": "17a4aff99d4b39f9ed8234419499733fb47eea7e",
       "producer_script": "read_H020_H040_D150_actual_fine_histories_from_their_own_fields_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47595795869/extension-1-probe-exact-registered-public-Git-blobs-without-donor-trees/run.json",
+      "bytes": 1725,
+      "sha256": "f645f3bb0eff753253dba52e9232dbe0694652054a4a2475a6682a6a5795990f",
+      "git_blob": "4cc25cba22b7f41d99d2868d37080a3e8f6c11ad",
+      "source_commit": "7de62d72c1788b4ebc1d44d6cca9de5ed066f1c8",
+      "producer_script": "probe_registered_git_blob_transport_4f20805d.py"
     },
     {
       "path": "results/runs/47595795869/extension-1-read-H080-fine-angle-stop-and-H060-actual-polar-spectrum/run.json",

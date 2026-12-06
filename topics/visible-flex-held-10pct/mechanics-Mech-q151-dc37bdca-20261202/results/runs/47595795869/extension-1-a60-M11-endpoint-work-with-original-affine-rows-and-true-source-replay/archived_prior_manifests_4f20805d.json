@@ -1,0 +1,8 @@
+{
+  "source_commit": "7de62d72c1788b4ebc1d44d6cca9de5ed066f1c8",
+  "retained_current_manifest": "results/runs/47595795869/extension-1-a60-M11-endpoint-work-with-original-affine-rows-and-true-source-replay/run.json",
+  "selected_count": 2,
+  "removed_original_bytes": 3154,
+  "tracked_directory_before_bytes": 199653933,
+  "registry_sha256": "40295994a9c549cd127be244c8f617c09fdb4908eb73269ac92aa16c8110098e"
+}
