@@ -1,0 +1,33 @@
+name: Check the true minimum rounding displacement of three complete positive terminal caps
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-three-oriented-terminal-caps-and-a-pure-coordinate-lower-bound-on-reach-repair.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - name: Load only the saved 64-sector cap overlays and pure-coordinate auditor
+        run: |
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16011901221/zip" > registered.zip
+          echo '02ed505fd86719b85f1200668be9f63a9eb4821602d9dc4520682c9ab0e15922  registered.zip' | sha256sum -c -
+          unzip -oq registered.zip -d register
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/21ea6fa84be5ca30d21daaf998922c9ee84becfc" -o verify.py
+          test "$(git hash-object verify.py)" = '21ea6fa84be5ca30d21daaf998922c9ee84becfc'
+          python -m pip -q install numpy scipy
+      - name: Verify the active physical chords on all three exact rational direction squares
+        run: python verify.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rounded-positive-caps-necessary-coordinate-changes
+          path: out/
+          if-no-files-found: warn
