@@ -1,0 +1,25 @@
+{
+  "role": "saddle",
+  "finite_operator_sha256": "4ae453ea446c57d0dc6b474e1364c06eb9552ab5861b6151d915b2f700cbaf90",
+  "direct_worker": [
+    "scripts/fold_a60_M11_original_chord_direct_work_at_its_measured_affine_fields_4f20805d.py",
+    "ca711393bca0a0e2ec0df92f6e1e55dc9b1463fbd8b5c101f32af7715a7066ff"
+  ],
+  "direct_request": [
+    "parameters/fold_a60_M11_direct_chord_work_and_relaxed_coupling_at_the_measured_saddle_4f20805d.json",
+    "6f6d07a4ad49e74b3178ab604d84d6effc5db9654cfa7b04719b8b4168775cb8"
+  ],
+  "direct_archive": {
+    "run_id": 47707167941,
+    "job_id": 146264319530,
+    "source_commit": "c4482fd825f6f7bbc1c88e431dedfb2260da4f49",
+    "archive_id": 16013864773,
+    "archive_name": "q151-extension-47707167941-1-a60-M11-direct-chord-work-and-relaxed-coupling-at-the-measured-saddle",
+    "archive_bytes": 14106047,
+    "archive_sha256": "77f6981f2d75c810b853fa3218c5e7d9c67bd0e2f9150b0dd1c78b0ce5637c8c"
+  },
+  "measured_chord": [
+    "results/runs/47714984157/extension-1-read-completed-M15-pair-and-a60-saddle-original-numerical-documents/output/a60_saddle/measured_original_chord_at_M11_affine_field.json",
+    "f0716e7c5e36128f4e70a5ea517bcb8a1279300a54f8717435fd1b73ede22eb3"
+  ]
+}
