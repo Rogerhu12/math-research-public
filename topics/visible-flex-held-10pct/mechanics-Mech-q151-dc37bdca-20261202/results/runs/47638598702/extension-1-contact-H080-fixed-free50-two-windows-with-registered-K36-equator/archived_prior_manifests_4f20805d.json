@@ -1,0 +1,8 @@
+{
+  "source_commit": "1db953cfe66700c1f4ce28719200f61e19a99f2c",
+  "retained_current_manifest": "results/runs/47638598702/extension-1-contact-H080-fixed-free50-two-windows-with-registered-K36-equator/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 131366,
+  "tracked_directory_before_bytes": 199949508,
+  "registry_sha256": "8becaa177e4353719f82fac1413b3a2c0a7d89837767871676e6267f8669041c"
+}

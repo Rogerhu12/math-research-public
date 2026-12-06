@@ -7837,6 +7837,14 @@
       "producer_script": "contact_four_sequential_235_grips_from_their_two_actual_archives_4f20805d.py"
     },
     {
+      "path": "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/run.json",
+      "bytes": 131366,
+      "sha256": "b2a6240600e28e19f9c6279b88f9ce328771e455f83fcb2069d7369eacf62002",
+      "git_blob": "46a2088aafc57f3bc11b87e4c1e3f262d3151e9b",
+      "source_commit": "1db953cfe66700c1f4ce28719200f61e19a99f2c",
+      "producer_script": "amplitude_selected_positive_peak_fields_from_verified_source_shards_4f20805d.py"
+    },
+    {
       "path": "results/runs/47624028778/extension-1-read-H080-actual-70-to90-fine-steps-and-independent-8192-free270/run.json",
       "bytes": 3279,
       "sha256": "b3f403a75b53b6eb76d09bb981fc1d0097d310304e8b7770e4a78f94e9adb657",
