@@ -1,0 +1,8 @@
+{
+  "source_commit": "4767c2a36ce9821858dd002636a93c605a549fb0",
+  "retained_current_manifest": "results/runs/47630955029/extension-1-H010-low30-4035-actual-source-with-signed-physical-midpoint-border/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199709898,
+  "registry_sha256": "fca7aa68f6087bdedf24924df06e0295eb5a49b59464d1ca0173b5e6ad76d581"
+}
