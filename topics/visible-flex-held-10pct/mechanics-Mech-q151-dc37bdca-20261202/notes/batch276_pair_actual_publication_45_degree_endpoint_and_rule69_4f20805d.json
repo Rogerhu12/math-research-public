@@ -1,0 +1,186 @@
+{
+  "owner": "pair_finish",
+  "saved_utc": "2026-12-06 12:41:29 UTC",
+  "previous_checkpoint": {
+    "commit": "36113cee853872849dba93f5b228cecde0407337",
+    "path": "notes/batch276_pair_measured_30_degree_roots_45_degree_endpoint_and_rules_4f20805d.json"
+  },
+  "full_helper_checkpoint": {
+    "c": "b9693257b4564ab30e11271a4dc18ecb0d94bed9",
+    "tree": "b26f6d0050668979027987c49e2889aaaf090c38",
+    "inputs": [
+      [
+        "notes/batch266_pair_grip_sources_and_current_restore_4f20805d.json",
+        25121,
+        "f4d78020c5c70941e008b18f83f65f20082d5ae18e323b6b90e4ecb91c39407c"
+      ]
+    ]
+  },
+  "latest_publication": {
+    "commit": "16af5ea4c3f9c78c086da55f15ec5052901f2c2d",
+    "parent": "f714e417a3b4e36fd13d0f772e760934d0e7a82e",
+    "root": "08a903dfd45f036190bd39d038f976c6e10a97c3",
+    "B": "58e58b002e88941ddd7792b3b7df1d7c04c513b5",
+    "bytes": 198095970,
+    "docs": {
+      "c": "03a0e3ddde756dee723a502523b085ed2a34292f",
+      "tree": "f935ba85447dd39c6316841f3dbd4ad685cfdf65",
+      "inputs": [
+        [
+          "notes/held_and_free_shell_measurement_tables_4f20805d.md",
+          56432,
+          "ef0f1b3d5ac99b3439eaeb327170994fd32b8520e33635ace4599707b710caf2"
+        ],
+        [
+          "REPORT.md",
+          98441,
+          "59a0efd19b21268fe5b0c487e201296df25fbdcdf9a856804e6b59d2a3e2e5e8"
+        ],
+        [
+          "notes/global_4f20805d/GAPS.md",
+          74600,
+          "ef5f77e512c65fb7b4154560925575fad0fbb4683cd0ef098232352cc503bfc5"
+        ]
+      ]
+    }
+  },
+  "capacity_before_publication": {
+    "commit": "c3b81426535c380fd854add465029eed5eba0087",
+    "parent": "ab184221f46ab4e7186479f321d6a53100a2932f",
+    "root": "651b24a87deec7b6351132641fe564e476f4038a",
+    "B": "7ebc9455d51ac6fadc1a8e3527ab8494cce819f1",
+    "priorB": "7d32952b2733a83b90ef3909e30a46ccee53f88c",
+    "before": 199905514,
+    "bytes": 197890703,
+    "net": 2014811,
+    "files": 73
+  },
+  "next_batch": {
+    "measured_45_zero": {
+      "c": "4c68bab96210bed0ac3c2d701e4224dbe92c56ca",
+      "tree": "2105cac837900ba9a59279e9dc082a8428710f1c",
+      "inputs": [
+        [
+          "scripts/receive_H020_fixed45_measured_zero_endpoint_and_full_amplitude_source_state_4f20805d.mjs",
+          7396,
+          "01679299f758b2304569e2b752bb2941f3d87df57e696afb610ff0ea50c79f66"
+        ],
+        [
+          "parameters/H020_fixed45_measured_zero_endpoint_and_full_amplitude_source_state_4f20805d.json",
+          3513,
+          "89764ac93b8cf3c5a25e39f25a38015843b4ea05fdb95ec1a7522e38d1360e03"
+        ],
+        [
+          "results/source_receipts/H020_fixed45_measured_zero_endpoint_and_full_amplitude_source_state_4f20805d.json",
+          16708,
+          "97baca5a563ce0a929a98469464a881707c6adf45f844126b11fde6839b47b4f"
+        ]
+      ]
+    },
+    "saved_45_bank_reader": {
+      "c": "7ceadc14b25a188e8e755e6c29727bda5c0fbaa3",
+      "tree": "68778f55d4edc7e9472500c759ed106310d2f751",
+      "inputs": [
+        [
+          "parameters/read_H020_fixed45_two_actual_selected_controls_and_saved_full_amplitude_field_4f20805d.json",
+          1387,
+          "45e7f0edc0330e4297cf3d5b1a9c85f3849ef301a275d51ceef41dbd946079c3"
+        ],
+        [
+          "parameters/read_H020_fixed45_two_actual_selected_controls_and_saved_full_amplitude_field_4f20805d_job.json",
+          479,
+          "a9e84f65c2bf29938cd91deda6dfdde0ab12c50df3eb7d7ca72b824db332df52"
+        ]
+      ]
+    },
+    "measured_45_source_publication": "824bdba88085373b508725371f26fa9902c59f35"
+  },
+  "rules": {
+    "round69": {
+      "cp": {
+        "c": "3f110e8729336b2ce19f77c997ce4b09aaf264dc",
+        "tree": "664354b567c2c966da113c14912aef8226fcb0f0",
+        "inputs": [
+          [
+            "results/source_receipts/rules_refresh_round69_original_4f20805d.json",
+            1548,
+            "6364501d56ee227e23a7888b70c644ddc01888e1c62470c88dfdb7f86c28188e"
+          ],
+          [
+            "results/source_receipts/rules_refresh_round69_artifact_4f20805d.json",
+            2299,
+            "6952ddc82045061f2611735c56be37dbe297cf0b422c5da59b44090b6d4bc050"
+          ]
+        ]
+      },
+      "info": {
+        "round": 69,
+        "run_id": 47601112973,
+        "run_number": 239,
+        "workflow_attempt": 18,
+        "workflow_head": "8c3bb56f5640536142b9b7def636ff35e03fa6af",
+        "case": "rules-refresh",
+        "previous_round": {
+          "source_commit": "c9309a26c0368a7dc070ccdb2fa3ad28708171c4",
+          "artifact_path": "results/source_receipts/rules_refresh_round68_artifact_4f20805d.json",
+          "artifact_sha256": "59b02bdd101c8281366cbcf285096c28b634619041efa0770bb673b1e43ab6e3",
+          "original_result_path": "results/source_receipts/rules_refresh_round68_original_4f20805d.json",
+          "original_result_sha256": "a54884251094d17b68bc7b3fabeecff23ecca798ea8d5d38e7c4a61a297e168a"
+        },
+        "completed_job_id": 146083611602,
+        "job": {
+          "name": "rules-refresh",
+          "started_utc": "2026-12-06T12:34:09Z",
+          "completed_utc": "2026-12-06T12:39:56Z",
+          "conclusion": "success"
+        },
+        "all_pulls_completed": true,
+        "completed_utc": {
+          "Rogerhu12/math-research-public": "2026-12-06T12:39:03.694127+00:00",
+          "Rogerhu12/math-research": "2026-12-06T12:39:06.698061+00:00"
+        },
+        "interval_since_previous_actual_pull_seconds": {
+          "Rogerhu12/math-research-public": 1641.897511,
+          "Rogerhu12/math-research": 1640.615263
+        },
+        "root_readmes_match_previous": true,
+        "public_topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+        "request": {
+          "mode": "single_job_rerun_on_independent_rules_anchor",
+          "requested_utc": "2026-12-06 12:34:00 UTC",
+          "previous_job_id": 146074641865
+        },
+        "artifact": {
+          "id": 15987519692,
+          "name": "q151-extension-47601112973-18-rules-refresh",
+          "bytes": 3209,
+          "sha256": "ffb13ee357133d9ae4fd8e52620d7398278baaac63734457fbac28a67824fd8e",
+          "member": "rules.json"
+        },
+        "verbatim_result": {
+          "path": "results/source_receipts/rules_refresh_round69_original_4f20805d.json",
+          "bytes": 1548,
+          "sha256": "6364501d56ee227e23a7888b70c644ddc01888e1c62470c88dfdb7f86c28188e",
+          "git_blob": "57d0f2f244a68baef36c3703074af1f135dfd16e"
+        },
+        "mirrored_manifest": {
+          "path": "results/runs/47601112973/extension-18-rules-refresh/run.json",
+          "bytes": 1562,
+          "sha256": "c8cd4e0e49d9e6d64840b1ff9c2b42dd2c66472e15346dcdc394d24b164d5d99",
+          "blob": "4206fdaa6fd74a41c5b17e306d93624a2311414f",
+          "source_commit": "bf64541a57c1272d5d46b446261a1d5c897a3bfe"
+        }
+      },
+      "target": "results/source_receipts/rules_refresh_round69_artifact_4f20805d.json"
+    },
+    "next_unique": {
+      "scheduled_utc": "2026-12-06T13:04:00Z",
+      "prior_job_id": 146083611602,
+      "anchor_run": 47601112973,
+      "round": 70,
+      "expected_attempt": 19,
+      "cell": "g17:106",
+      "prior_approved": true
+    }
+  }
+}
