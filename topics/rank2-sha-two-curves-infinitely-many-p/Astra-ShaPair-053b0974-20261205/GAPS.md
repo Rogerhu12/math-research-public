@@ -1,5 +1,7 @@
 # 当前的全局缺口
 
+最新具体候选：[原137固定广义Jacobian候选](notes/the-original-137-angular-product-and-a-fixed-generalized-jacobian.md)用两明确有理点、固定Γ=1073+840i和原142维Brandt表，286个Q的完整F_Q×等式通过；其中χ137(Q)=+时B_im^4=Z_Q^ξ。全Q恒等仍未证明，Hecke唯一线只能在实际几何值已进入同一整模块后使用，不能由Fitting包含或有限样本补足。
+
 
 最新精确充分供给：对每个有限素集S，找p∉S使某个原a_{d,p}^±≠0；另一条更强的可用充分条件是在无穷惰p有v_p W_{d,p}≤2（七个原complete临界值，推出该primary为零）。两者不互换为必要条件。normal lattice/复合prime的I²→I³真实指数、fixed unit-height压力测试与自然log联络/Frobenius correction反检见[全局费用核算](notes/the-global-cost-of-the-original-supersingular-coordinates.md)；它们没有缩短无限量词，也不把非principal分量重复计作原条件。
 

@@ -190,3 +190,8 @@ R108的[实际Brandt证书](results/R108-supplement-the-primitive-gaussian-brand
 
 
 [R111完整Euclid表达](results/R111-supplement-the-finite-gaussian-euclidean-expression-for-the-original-trace-table.md)保同一primitive C表和真旧标记，全部碰撞成对取常数，无新增Gaussian quotient分母；非零parabolic系数c_d说明不能删成bounded endpoints，uniform house改善为O(√Q)且diagonal达到此阶。原低阶moment的水平非零仍缺。
+
+
+### 原137：固定Miller恒等的准确缺口
+
+[原137固定广义Jacobian候选](notes/the-original-137-angular-product-and-a-fixed-generalized-jacobian.md)用两明确有理点、固定Γ=1073+840i和原142维Brandt表，286个Q的完整F_Q×等式通过；其中χ137(Q)=+时B_im^4=Z_Q^ξ。全Q恒等仍未证明，Hecke唯一线只能在实际几何值已进入同一整模块后使用，不能由Fitting包含或有限样本补足。

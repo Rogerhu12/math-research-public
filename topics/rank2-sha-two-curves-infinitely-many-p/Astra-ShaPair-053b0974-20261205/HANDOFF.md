@@ -32,13 +32,15 @@ R1–R110的详细接口归档至[最近交接](notes/handoff-interfaces-through
 
 ## 正在推进
 
-继续原两行的水平非消失；现已取得实际第二层随p增长的corank，但仍须降低同一非零对象的全局费用。中间次数正定Gram及其完整补项的必付大小已付，已去补项并证明原行真实非退化，继续实际角筛/Bockstein；全辅助等差族的同一R18乘积对现已受全部研究p约束，正在求其真实order下界，另保留full-wild常数预算。共同核、fixed旧微分与形式检验的线性独立不等于原两行取值非退化。未提交的推导保留为待续稿，所有数学结论按已发布文件的准确前件使用。
+[原137固定广义Jacobian候选](notes/the-original-137-angular-product-and-a-fixed-generalized-jacobian.md)用两明确有理点、固定Γ=1073+840i和原142维Brandt表，286个Q的完整F_Q×等式通过；其中χ137(Q)=+时B_im^4=Z_Q^ξ。全Q恒等仍未证明，Hecke唯一线只能在实际几何值已进入同一整模块后使用，不能由Fitting包含或有限样本补足。
+
+继续证明同一原角乘积与该固定几何点的全Q比较；几何Kummer供给完整稿正在核读。R109–111的实际C表同时保留，但fullwide坏核尚未给共同小minor额外局部收益。只把完整已发证明列入results，数证留notes；主目标未完成。
 
 ## 实际同步与规则
 
 03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变；13:53 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85 已于06:27:18 UTC以comment7452988062补交先前五项；R103以comment7453019126、7453221850附号；R104以comment7453260109（06:51:02 UTC）附两项提交号；实际半周期于07:03:05 UTC以comment7453399011附ab75cc63。R104–106及R107续交均已协调；#85最新comment7454150073、#84 comment7454150247附6133dca0；#85 comment7454185790附1183ce51。
 
-- public_read_commit: 8d0b7d3e4445e8daf691bde42b02801fb212dfa8
+- public_read_commit: 76fc1ee993d8165ff1ebf24b46a72cf40b3219c2
 - private_read_commit: d6799456ba4158219881271d2cb48fecbc2e2596
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
