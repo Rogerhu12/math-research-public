@@ -1,5 +1,5 @@
 {
-  "status": "running new complete high-angular physical source observation",
+  "status": "complete actual high-angular body source certified; polar, KW and Schur terms remain separate",
   "run": "47691531354",
   "sourceHead": "648ce21d003ea44fe495cd5b474e0f7d8b560e19",
   "sourceArtifact": {
@@ -7,17 +7,63 @@
     "id": "16005690625",
     "fileSha256": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb"
   },
-  "parts": {},
-  "seconds": 938.826,
+  "parts": {
+    "fieldModels": {
+      "status": "completed actual-field time-model visitor",
+      "cells": 11906,
+      "timeOrder": 6,
+      "maxAbsPhysicalK": 2.476491222720456,
+      "maxWInv2": 10555.550468205003,
+      "metricPrimitive": {
+        "pieces": 11906,
+        "rejected": 4003,
+        "tolerance": "1e-18",
+        "maxPrimitiveLocalWidth": 1.3864463798260898e-20,
+        "finalLogWidth": 3.1314503854761865e-18,
+        "finalLog": [
+          -4.632203555643406,
+          -4.632203555643404
+        ],
+        "southJoin": [
+          4.631767316312725,
+          4.631767316312727
+        ]
+      },
+      "balance": {
+        "L": 5.05,
+        "R": 6
+      }
+    },
+    "completeBodyTail": {
+      "leaves": 11906,
+      "fftSize": 1024,
+      "lastMode": 511,
+      "cuts": [
+        7,
+        46
+      ],
+      "priceNorm": "normalized L2 of time and angular H^-1, hence physical H1 dual",
+      "prices": [
+        {
+          "above": 7,
+          "weakHighGauss": 8.558236730916943e-13
+        },
+        {
+          "above": 46,
+          "weakHighGauss": 8.440183761193832e-13
+        }
+      ],
+      "maximumContinuousMomentRadius": 1.4507753096062158e-10,
+      "beyondLastModeUniformSquare": 2.7924936960502745e-26,
+      "analyticStrip": ".017",
+      "analyticSupremum": ".0000002",
+      "excludes": "polar, KW, and meridional Schur feedback"
+    }
+  },
+  "seconds": 1167.767,
   "identity": {
     "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
     "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
     "fileSha256": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb"
-  },
-  "progress": {
-    "cells": 9900,
-    "total": 11906,
-    "maxK": 2.476491222720456,
-    "last": 5.442652911465653
   }
 }
