@@ -1,0 +1,45 @@
+# A closed rectifying developable on the upper straight sleeve
+
+Use the horizontal material cylinder of length \(L=.7\) and radius \(a\) between the nonaxisymmetric elbow and the curved nose of [the two-witness eccentric sphere](R940-the-complete-curved-nose-can-release-its-rigid-pose-and-retain-the-two-certified-motion-witnesses-while-fitting-one-closed-reference-metric.md). Its original material metric is \(ds^2+a^2du^2\). Use \(x=au\) modulo \(2\pi a\). Allow the entire two bounding curves to change, and keep the two known material witnesses further along the nose. The classical rectifying developable gives a way to remove all three metric residuals on this complete finite sleeve before fitting either neighboring piece.
+
+Choose a smooth closed space curve \(b(v)\) parametrized by arclength with period \(2\pi a\), positive Frenet curvature \(\kappa\), torsion \(\tau\), and periodic Frenet frame \(T,N,B\). Let \(q=\tau/\kappa,\ D=B+qT\), so \(D'=q'T\). Set
+\[
+ x=v+sq(v),\qquad Y(s,x)=b(v)+sD(v).
+\]
+If \(1+s q'(v)>0\) on the required interval, the degree-one lift has a unique inverse \(v(s,x)\). For fixed material \(x\), the derivatives are \(Y_s=B\) and \(Y_x=T\); in particular \(I_Y=ds^2+dx^2\) everywhere, including the full original angular seam. For the convention \(II=N\cdot D^2Y\),
+\[
+ Y_{xx}=\frac{\kappa N}{1+sq'},\qquad
+ Y_{sx}=-\frac{\kappa qN}{1+sq'},\qquad
+ Y_{ss}=\frac{\kappa q^2N}{1+sq'} .
+\]
+Thus one principal curvature vanishes and the magnitude of the other is \(\kappa(1+q^2)/(1+sq')\). A whole-sleeve bound of \(1/r\) follows from the two inequalities
+\[
+ r\kappa(1+q^2)\le 1,\qquad r\kappa(1+q^2)\le 1+Lq'
+\]
+at every \(v\). For an extension in \(s\) replace \(0,L\) with the two actual bounds of the extended interval. These are exact local curvature and regularity tests. They alone do not establish global injectivity or any cross-contact with the adjoining nose and elbow.
+
+The average with respect to original material arclength \(x\) has a simple finite expression. With \(\langle\cdot\rangle\) the arclength average in \(v\),
+\[
+ c(s)=\langle b\rangle+s\langle B\rangle+\tfrac12 s^2\langle\kappa q^2 N\rangle .
+\]
+Indeed \(dx=(1+s q')\,dv\), \(\langle bq'+D\rangle=\langle B\rangle\), and periodic integration by parts gives \(\langle Dq'\rangle=\langle\kappa q^2N\rangle/2\). At \(s=0\) the curvature bound above and the total curvature lower bound \(2\pi\) imply
+\[
+ |c'(L)-c'(0)|\le L(1/r-1/a),\qquad
+ |c(L)-c(0)-L\langle B\rangle|\le\tfrac12L^2(1/r-1/a).
+\]
+These are necessary budgets for this exact finite-band construction, independent of how many directions are sampled.
+
+## Whole signed-ball comparisons across the strip
+
+For fixed generating labels \(v,w\), all possible ordered comparisons with source sign \(\sigma\) reduce to a distance between two straight segments:
+\[
+ \min_{0\le s,t\le L}
+ \left|b(w)-b(v)+tD(w)-sD(v)-\sigma rN(v)\right|^2-r^2 .
+\]
+The normal is independent of \(s\). This is a convex quadratic on an ordinary square. A numerical center \((s_*,t_*)\) can yield a rigorous lower bound by enclosing its value and both first derivatives and then minimizing the affine tangent on the whole square. Near coincident generating labels one can instead join the material points by the straight geodesic in the developed cylinder, with length \(d_g=\operatorname{hypot}(\Delta s,\operatorname{dist}_{2\pi a}(\Delta x,0))\). For \(d_g\le\pi r\) the already established curvature bound suffices for both rolling signs. In detail, along this unit-speed geodesic let \(F=|Y-Y_0-\sigma rN_0|^2/2-r^2/2\). The curvature bound gives \(F''+F/r^2\ge0,\ F(0)=F'(0)=0\), using the elementary square \((|Y-Y_0-\sigma rN_0|/r-1)^2\ge0\). The sine kernel up to \(\pi r\) is nonnegative. The same short curve has a positive endpoint chord for distinct material endpoints by bounded-curvature chord comparison. Strict positive far-pair margins and the short-pair argument therefore suffice for this strip's own injectivity and ordered normal balls. The end rims have boundary, so a full closed-body reach result additionally needs the adjacent pieces and their cross pairs.
+
+## Replacing the finite sleeve in an actual surface
+
+On a neighborhood where the inverse material coordinate remains regular, extend the true strip a short distance beyond each end. Let \(Y_o\) be the stored whole Cartesian shape. On each adjoining part take \(Y_o+\chi(Y-Y_o)\), with a quintic cutoff whose endpoint values are one at the material seam and zero at the far end, both with vanishing first and second derivatives. The cutoff is strictly between zero and one inside the transition. The resulting complete position map has the exact two boundary jets of the strip and the original far jets, in the same original material coordinate. At the upper end use a transition shorter than the distance to either required nose witness. Then both marked and unmarked motion lower bounds of the reference case persist under the two-point correction already given there. This construction transfers the fit residual to two explicit neighboring bands. Their true metric, curvature, immersion and ordered balls must be checked independently.
+
+The physical inputs here are the fitted whole images in run 47610258865. The fitting source recovers the two original rim curves and their two material tangent columns from the saved coefficients. A periodic trigonometric curve is scaled to period \(2\pi a\) in true arclength; the numerical implementation uses a sampled Fourier primitive of its speed and rechecks the derivatives and the mean formula on a separate layout. The analytic definition uses the exact integral. The two coordinate conventions are kept separate in all reported finite numerical values.
