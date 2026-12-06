@@ -1,0 +1,51 @@
+{
+  "archive": {
+    "run_id": 47674598249,
+    "job_id": 146161384820,
+    "source_commit": "58d2506355eabdf61d6a492262601e5396ac098e",
+    "archive_id": 15998716538,
+    "archive_name": "q151-extension-47674598249-1-read-three-266-grip-paths-and-the-4197-field-source-cursor",
+    "archive_bytes": 28675,
+    "archive_sha256": "aca0e629ab1c443a521593f03ede410d0d1d6bddca2c5b8a9d20137aae535806"
+  },
+  "members": {
+    "H020_soft_sync_signed_path.json": [
+      14705,
+      "1ab8fc3f8567c6a3e440b9cad1f8e84dfe6bc064eddcda92cd5ff3fe6713954a"
+    ],
+    "H060_fixed80/original_member_signatures.json": [
+      5658,
+      "19c59dab68c0deef23c997cf09e9e7271853817ed99e76f1252b1730a09f3735"
+    ],
+    "H060_fixed80/original_stop_and_source_cursor.json": [
+      26345,
+      "98c679e43d45eb9338f7a54e0d44644a0d9d148501e898c0d3f1d7458e0b6612"
+    ],
+    "H060_soft_sync_signed_path.json": [
+      24393,
+      "d909801d93a421a1ec23b42963dff9956e35b136a26fabc1fafe25ab12f322ee"
+    ],
+    "H080_fixed_free_signed_path.json": [
+      10509,
+      "91094695014e4a3cd7ab8cb667cea62410750af21861e69027029b5884cbe069"
+    ],
+    "W1_native_material_capture/capture.json": [
+      1437,
+      "f2d554c796c25ba87625e927935051f01fef20d97f42b560db3888a9e62f9c6c"
+    ],
+    "measured_grip_counts_and_stops.json": [
+      3709,
+      "b602d2497e9ee495f0c7af04409b737e2c0c48566feb5c4476a7edb769464b2d"
+    ],
+    "registered_blob_prefetch.json": [
+      20297,
+      "c06e8957c9a8b18321f8b61f24c659b9d16b7269c62cf8c9b99cb4b01bf90157"
+    ],
+    "registered_blob_prefetch_summary.json": [
+      801,
+      "c299f34d5d9ac94e922927f7319aa4f7f7afd7bcc8db85680ac3f35d100da34b"
+    ]
+  },
+  "original_bytes": 28675,
+  "sha256": "aca0e629ab1c443a521593f03ede410d0d1d6bddca2c5b8a9d20137aae535806"
+}
