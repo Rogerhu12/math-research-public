@@ -1,0 +1,101 @@
+name: Solve for the entire physical cap shape and material perimeter coordinates
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/registered-two-coordinate-four-rail-full-physical-cap.yml'
+      - 'topics/visible-flex-new-mechanism/computations/registered-receiver-free-full-cap-with-positive-finite-material-chords-and-two-physical-coordinate-fields-20261206.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  entire:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 240
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/registered-receiver-free-full-cap-with-positive-finite-material-chords-and-two-physical-coordinate-fields-20261206.json
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_join_the_shallow_positive_spherical_cap_to_every_point_of_the_original_helical_rim_by_a_single_positive_radial_graph_guided_by_both_actual_mirror_rails.py
+            /topics/visible-flex-new-mechanism/scripts/r940_construct_complete_spatial_caps_by_normalized_true_meridian_arclength_and_exact_scalar_transverse_circumference_matching_before_material_relaxation.py
+            /topics/visible-flex-new-mechanism/scripts/r940_match_two_dimensional_cap_latitudes_by_positive_finite_chords_and_solve_for_the_actual_axial_and_transverse_surface_on_the_four_fixed_meridians.py
+            /topics/visible-flex-new-mechanism/scripts/r940_preserve_all_four_certified_mirror_rails_during_a_whole_latitude_shape_change_and_invert_the_true_positive_material_arclength_in_the_original_rim_chart.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_flat_outer_annulus_and_four_planar_open_seats_on_a_finitely_bending_mixed_curvature_translation_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r940_join_both_complete_spatial_rims_of_the_disk_and_its_reflection_by_a_closed_isometric_rectifying_strip_with_two_independent_soft_space_curves.py
+            /topics/visible-flex-new-mechanism/scripts/r940_develop_the_explicit_helical_return_of_both_true_translation_rims_and_certify_the_fixed_material_domain_over_the_whole_bending_parameter.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_a_complete_nonflat_polar_disk_to_the_actual_closed_rectifying_rim_with_exact_two_jet_sewing_and_joint_full_triangle_metric_updates.py
+            /topics/visible-flex-new-mechanism/computations/registered-receiver-free-full-cap-with-positive-finite-material-chords-and-two-physical-coordinate-fields-20261206.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the exact array and interpolation dependencies
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1 python-flint==0.8.0
+      - name: Restore the required pinned scientific source members
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/registered"
+          python - <<'PY'
+          import hashlib,json,os,subprocess,time,zipfile
+          from pathlib import Path
+          cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_bytes())
+          root=Path(os.environ['RUNNER_TEMP'])
+          for meta in cfg['restore']:
+              out=root/(str(meta['id'])+'.zip')
+              for delay in (0,2,5,9,18):
+                  time.sleep(delay)
+                  with out.open('wb') as dest:
+                      code=subprocess.run(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(meta['id'])+'/zip'],stdout=dest)
+                  if code.returncode==0:break
+              with out.open('rb') as stream:
+                  assert out.stat().st_size==meta['bytes'] and hashlib.file_digest(stream,'sha256').hexdigest()==meta['sha256']
+              with zipfile.ZipFile(out) as handle:
+                  look={Path(a).name:a for a in handle.namelist()}
+                  for rec in meta['files']:
+                      data=handle.read(look[rec['name']]);assert ('bytes' not in rec or len(data)==rec['bytes']) and ('sha256' not in rec or hashlib.sha256(data).hexdigest()==rec['sha256'])
+                      (root/'registered'/rec.get('destination',rec['name'])).write_bytes(data)
+              out.unlink()
+          PY
+      - name: Intersect genuine center intervals and solve the ten physical positive dwell systems
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,runpy,sys,time,traceback
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);cfg=project/os.environ['CFG'];raw=cfg.read_bytes();c=json.loads(raw)
+          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()=='91e4500f8eba8199b48a85f6da1a8613f5582bb8'
+          for path,sha in {c['source_script']:c['source_git_blob'],**c['dependency_blobs']}.items():
+              data=(project/path).read_bytes()
+              assert hashlib.sha1(b'blob '+str(len(data)).encode()+bytes([0])+data).hexdigest()==sha,path
+              if path.endswith('.py'):compile(data,path,'exec')
+          s=project/c['source_script'];out=Path('result');out.mkdir()
+          sys.path.insert(0,str(s.parent));sys.argv=[str(s),str(cfg),str(Path(os.environ['RUNNER_TEMP'])/'registered'),str(out)]
+          start=time.perf_counter_ns();rec=dict(source_blob=c['source_git_blob'],config_sha256=hashlib.sha256(raw).hexdigest(),trigger=os.environ['GITHUB_SHA'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],run=os.environ['GITHUB_RUN_ID'])
+          try:
+              runpy.run_path(str(s),run_name='__main__');rec['status']='completed'
+          except BaseException as error:
+              rec.update(status='partial',error=repr(error));traceback.print_exc();raise
+          finally:
+              rec['outer_wall_ns_including_import']=time.perf_counter_ns()-start
+              p=out/'summary.json'
+              if p.exists():rec['summary_sha256']=hashlib.sha256(p.read_bytes()).hexdigest()
+              (out/'receipt.json').write_text(json.dumps(rec)+'\n');print('REGISTERED_ACTUAL_LOCAL_SIMILARITY receipt',json.dumps(rec),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: whole-receiver-free-positive-chord-material-and-physical-shape-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          retention-days: 7
+          if-no-files-found: warn
