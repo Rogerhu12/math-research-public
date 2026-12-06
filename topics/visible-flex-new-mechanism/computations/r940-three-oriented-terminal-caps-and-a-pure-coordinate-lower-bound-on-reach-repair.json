@@ -1,0 +1,9 @@
+{
+  "source": "21ea6fa84be5ca30d21daaf998922c9ee84becfc",
+  "registered_artifact": 16011901221,
+  "complete_triangulated_upper_pieces": 3,
+  "inner_normal_radius": 0.94634,
+  "meaning": "Every original upper vertex of the selected material overlay is given one independent Euclidean error ball of radius delta. Does every complete smooth closed surface of the required reach miss at least one of those balls?",
+  "coordinate_source": "exact stored binary64 values",
+  "proof": "Exact dyadic directional rectangles in each of the three projective charts. No polyhedral normals enter this certificate."
+}
