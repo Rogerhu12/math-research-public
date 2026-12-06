@@ -1,0 +1,51 @@
+{
+  "status": "Floating six-component bidirectional development on the physical constant-amplitude branch. The 848 nodal coefficient triples are frozen dyadic-reader values after decimal quantization; delta files encode differences of the quantized integers.",
+  "eta": -0.000006360627795704733,
+  "lambda": -0.000001,
+  "eps": 0.20480886269962315,
+  "panels": 847,
+  "materialNodes": 848,
+  "radialRings": 2542,
+  "angularSamplesPerRing": 171,
+  "witness": {
+    "peak": 0.0001703064280903499,
+    "minW": 0.6514950931838093,
+    "maxRadius": 2.1032821023112005,
+    "maxShape": 4.911450557139011,
+    "peakRing": [
+      289.3333333333333,
+      18,
+      1.0330450795036128,
+      4.924276710458908,
+      -0.0001703064280903499
+    ],
+    "maxShapeRing": [
+      317,
+      0,
+      1.0471750641875637,
+      4.992008884174185
+    ],
+    "minWRing": [
+      226.33333333333334,
+      170,
+      1.0019429665180188,
+      4.67079282045349
+    ],
+    "integratedMax": 0.00004774396797940112,
+    "period": [
+      9.325873406851315e-15,
+      9.992007221626409e-15
+    ],
+    "na": 170,
+    "ns": 3
+  },
+  "maxJetErrorAfterAngularEncoding": [
+    3.097504475135793e-10,
+    2.490412209787962e-9,
+    1.2104248761635183e-7,
+    3.649535695871009e-8,
+    9.738292354732891e-7,
+    0.00004936924340670501
+  ],
+  "sameTimesAsBase": true
+}

@@ -1,0 +1,5 @@
+import {decodeScalarNodes,readScalarNodes as originalNodes} from './2026-12-06-e68bc6c3-R487-46-scalar-nodes.mjs';
+import {readFile} from 'node:fs/promises';
+export const deltaParts=["2026-12-06-e68bc6c3-R487-46-micro-scalar-delta-v-000.json","2026-12-06-e68bc6c3-R487-46-micro-scalar-delta-v-596.json","2026-12-06-e68bc6c3-R487-46-micro-scalar-delta-vt-000.json","2026-12-06-e68bc6c3-R487-46-micro-scalar-delta-vt-582.json","2026-12-06-e68bc6c3-R487-46-micro-scalar-delta-vtt-000.json","2026-12-06-e68bc6c3-R487-46-micro-scalar-delta-vtt-525.json"];
+export function addMicroDelta(base,delta){const scales=[1e14,1e13,1e12];return base.map((row,i)=>row.map((c,j)=>c.map((v,q)=>(Math.round(v*scales[q])+Math.round(delta[i][j][q]*scales[q]))/scales[q])));}
+export async function readMicroScalarNodes(){const [base,parts]=await Promise.all([originalNodes(),Promise.all(deltaParts.map(async n=>JSON.parse(await readFile(new URL('./'+n,import.meta.url),'utf8'))))]);return addMicroDelta(base,decodeScalarNodes(parts,848));}
