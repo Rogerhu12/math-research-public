@@ -61,8 +61,16 @@ def system(header, raw, m):
         d = .5*(np.asarray(p["radial"])[diff]+np.asarray(p["radial"])[summ])
         bs = -1.5*q[None, :]*(np.asarray(p["mixed"])[summ]+np.sign(q[None, :]-di)*np.asarray(p["mixed"])[diff])
         ix = -1 if side else 0
-        diagonal[ix] -= d@jac[:, :e] + (-1 if side else 1)*bs[:, :e]
-        sources[0, ix] -= d@(2*p["mass"]*(normal-jac@v))
+        # scalarPolarPort returns p and J in increasing bridge time at BOTH mouths.
+        # Integration by parts contributes +flux at the north and -flux at the south.
+        orientation = 1 if side else -1
+        cap = orientation*(d@jac[:, :e] + bs[:, :e])
+        reference = .143429934 if side else .225620999
+        rates = np.diag(cap)[1:]/(1.5*j[1:])
+        if np.max(np.abs(rates-reference)) > .002:
+            raise ValueError("polar principal sign or normalization mismatch "+str((side,rates,reference)))
+        diagonal[ix] += cap
+        sources[0, ix] += orientation*(d@(2*p["mass"]*(normal-jac@v)))
     indices = np.empty(3*ne+1, dtype=np.int32)
     blocks = np.empty((3*ne+1, e, e))
     pointers = [0]
