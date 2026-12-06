@@ -1,0 +1,50 @@
+name: Test unknown oriented surface points between the stationary hemisphere and high positive disk
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-spatial-center-and-unknown-normal-comparisons-to-the-actual-hemisphere-caps.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  lids:
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [0,1]
+    runs-on: ubuntu-latest
+    timeout-minutes: 38
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: seven-real-positive-exit-radial-disks-and-four-circle-jets
+          run-id: 47655265447
+          github-token: ${{ github.token }}
+          path: saved
+      - name: Evaluate complete received disk fields with the real lower body and a free pole height
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/4cb563cb13100834239db892ed37e500df888cc4/topics/visible-flex-new-mechanism/scripts/r940_place_a_one_sided_full_receiving_ring_beyond_the_short_weak_routes_of_the_two_new_disks_with_a_true_positive_curvature_exit.py" -o evaluate.py
+          test "$(git hash-object evaluate.py)" = "dff9f26363491007affc89617fa4035a4e7792ea"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/0be78edfe55ac0adc079eb507f0cd13b2b4a4ce9/topics/visible-flex-new-mechanism/scripts/r940_join_a_stationary_spherical_cap_with_a_true_nonvertical_opening_normal_to_the_marked_positive_exit_disk_and_test_every_relative_circle_position.py" -o spherical.py
+          test "$(git hash-object spherical.py)" = "88302d8be13f22260d52e17b35018bcdb4442d4d"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/e082a20eb7ed04173cd855c7147795da89a080fd/topics/visible-flex-new-mechanism/scripts/r940_test_both_actual_endpoint_normal_fields_and_unknown_material_positions_between_a_displaced_hemisphere_and_the_high_positive_disk.py" -o tube.py
+          test "$(git hash-object tube.py)" = "e3c01983bc7ad8e2d286d64142c574b593a88a88"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy scipy
+          python -u - <<'PY'
+          from pathlib import Path
+          import tube
+          src=next(Path('saved').rglob('d025-c040-disk-and-jets.npz'))
+          tube.run(src,${{ matrix.group }},Path('output'))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: both-unknown-normal-center-grids-high-disk-and-stationary-hemisphere-${{ matrix.group }}
+          path: output
+          retention-days: 45
