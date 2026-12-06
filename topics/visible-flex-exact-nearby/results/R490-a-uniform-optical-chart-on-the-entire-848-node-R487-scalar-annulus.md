@@ -32,4 +32,34 @@ $$
 $$
 using $\pi^2<10$. Consequently each closed cell has an enclosure for $2v-(v_\tau/w_\lambda)^2-(v_\theta/w_\lambda)^2$. Reflection and rotation cover the full circle. All remaining comparisons are directed on the integer scale $2^{128}$. Each individual panel must pass the displayed strict bounds. The largest angular Hessian upper bound occurs on panel 517 and the smallest support lower bound on panel 226, indexing the southern interval by zero.
 
-On the complete negative annulus the corrected principal rays of R476 therefore have positive discriminant and a nonvanishing angular denominator. Their limiting speeds at both simple roots are well-defined. This pays the global chart for the [ordered-ray test](../notes/2026-12-06-e68bc6c3-R487-46-scalar-ordered-rays.md). Certification of its endpoint signs, of the subprincipal phase, and of a true scalar zero still requires additional estimates.
+On the complete negative annulus the corrected principal rays of R476 therefore have positive discriminant and a nonvanishing angular denominator. Their limiting speeds at both simple roots are well-defined. This pays the global chart for the [ordered-ray test](../notes/2026-12-06-e68bc6c3-R487-46-scalar-ordered-rays.md). The two ordered endpoint signs were subsequently certified in [R493](R493-an-exact-quadratic-rotation-of-the-complete-corrected-scalar-return.md). The effective subprincipal phase and a true scalar zero require additional estimates.
+
+## A common real domain for two physical scalar inputs and both controls
+
+Let $v_0$ be the 848-node scalar above. Let $v_+$ be the positive constant-amplitude trial read by [the positive scalar decoder](../notes/2026-12-06-e68bc6c3-R487-46-positive-scalar-nodes.mjs). Both use the same 848 material times, the same physical angle and the same quintic Hermite prescription. Define $v_s=(1-s)v_0+s v_+$ in these coordinates. For the entire rectangular set
+$$
+0\le s\le1,\qquad |\eta|\le10^{-5},\qquad |\lambda_m|\le0.000103,
+$$
+the exact R487 two-control metric and the whole scalar annulus satisfy
+$$
+W_s>.62827,\qquad (\nabla^2v_s-g)_{\theta\theta}<-.43721
+$$
+in the orthonormal frame used above. In particular the corrected return is a continuous family on this compact three-parameter set. R487 supplies the two simple moving roots throughout the rectangle. The coefficient segment connects the stated trial fields. Its intermediate members have no assumed nonlinear field equation.
+
+Here are the prices for this conclusion. Keep the unperturbed R487 radius $w_0$ for the comparison and write $p=v_\tau$ and $\delta v=v_+-v_0$. On every panel evaluate the translated Bernstein coefficients above once for the baseline and once for the differences of corresponding endpoint jets. Taking the differential of this same Hermite polynomial bounds the derivative; taking independent parameter intervals before forming the endpoint differences would lose this cancellation. Summing the absolute values over all 129 cosine coefficients, with angular weights $3j$ or $(3j)^2$ for the derivatives, gives the following common upper bounds:
+$$
+ \begin{array}{c|rrrrrrr}
+ & |v_0|&|p_0|/w_0^2&|\delta v|&|\delta p|/w_0&|\delta v_\theta|/w_0
+ &|\delta v_{\theta\theta}|/w_0^2&|\delta p|/w_0^2\\ \hline
+ &2.21189&1.33640&.000017230&.000126164&.000042800&.000899333&.000073739
+ \end{array}
+$$
+The derivative entries here are coordinate derivatives, before division by the displayed powers of $w_0$. The joint metric bounds are $|\log(w/w_0)|\le E=.00011534$, $|u-u_0|<.000648$ and $|u|\le1.001$. Indeed the pointwise secant control on the 8359 R487 leaves satisfies $\sup|c_1|<13.261$, and its primitive satisfies $\sup|\int c_1|<1.234$. The independent logarithmic radius control has $|h|\le1$ and $|h'|\le5$. The baseline slope is enclosed on each complete panel by the original R487 metric ladder. These estimates leave a strict margin in the slope bound.
+
+Set $G=\sqrt{2\sup|v_0|}$ and $d=\sqrt{\|\delta p/w_0\|_\infty^2+\|\delta v_\theta/w_0\|_\infty^2}$. Since $W_0>.62989$, the baseline gradient has norm at most $G$. Therefore
+$$
+ W_s\ge .62989-2\|\delta v\|_\infty-(e^{2E}-1)G^2-e^{2E}(2Gd+d^2).
+$$
+For the angular Hessian use the one-sided estimate $1+B_{\theta\theta,0}<.56082$. The change in its numerator $v_{\theta\theta}+up$ is bounded after division by $w_0^2$ by the sum of the sixth table entry, $1.001$ times the seventh, and $.000648$ times the second. Multiplication by $e^{2E}$ bounds the changed numerator, after adding $.56082$, and subtracting one gives the claimed upper bound. The directed computation uses the unrounded integer prices in the [complete chord receipt](../notes/2026-12-06-e68bc6c3-R487-scalar-physical-chord-chart.json). The [checker](../notes/2026-12-06-e68bc6c3-R487-scalar-physical-chord-chart.mjs) includes the secant supremum and all 847 complete panels.
+
+The exact arithmetic rotation in [R493](R493-an-exact-quadratic-rotation-of-the-complete-corrected-scalar-return.md) remains a result on $s=0,\eta=0$ with its stated interval in $\lambda_m$. The common domain allows a new ordered or conjugacy test elsewhere on the segment. It does not transfer that rotation or pay a full scalar zero.
