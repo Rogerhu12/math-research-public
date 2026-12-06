@@ -1,0 +1,69 @@
+name: Whole angles of both actual raised-core normal fans
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261206-run-the-whole-raised-core-normal-fan-proof-once.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: visible-r940-whole-raised-core-fans-astra-4fe8b2c7
+  cancel-in-progress: false
+jobs:
+  whole-normal-fan-proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      SCRIPT: topics/visible-flex-new-mechanism/scripts/r940_enclose_every_angle_and_both_complete_normal_fans_of_the_actual_raised_radial_core.py
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261206-all-angles-and-complete-normal-fans-of-the-raised-core.json
+      EXPECTED_CONFIG: 2e87c67d645fa724eb4d52db935c97d3400f4fef
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_every_angle_and_both_complete_normal_fans_of_the_actual_raised_radial_core.py
+            /topics/visible-flex-new-mechanism/computations/20261206-all-angles-and-complete-normal-fans-of-the-raised-core.json
+      - name: Verify the actual unchanged raised-core input and current rules
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          def blob(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          raw=Path(os.environ['CONFIG']).read_bytes()
+          assert blob(raw)==os.environ['EXPECTED_CONFIG']
+          cfg=json.loads(raw)
+          src=Path(os.environ['SCRIPT']).read_bytes()
+          assert blob(src)==cfg['source_git_blob']
+          compile(src,os.environ['SCRIPT'],'exec')
+          for path,wanted in [('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topics/visible-flex-new-mechanism/README.md','54ea7190110fd3437ef032ea4d51363d401ac264')]:
+              actual=blob(Path(path).read_bytes())
+              print('ACTUAL_README_PIN',path,actual,flush=True)
+              assert actual==wanted,'Read changed instructions before continuing'
+          print('ACTUAL_WHOLE_RAISED_CORE_GEOMETRY',cfg,flush=True)
+          PY
+      - name: Prepare directed arithmetic
+        run: |
+          python3 -m venv "$RUNNER_TEMP/whole-raised-core-fan-runtime"
+          "$RUNNER_TEMP/whole-raised-core-fan-runtime/bin/pip" install --only-binary=:all: numpy==2.3.5 python-flint==0.8.0
+      - name: Enclose all material angles and both complete normal arcs
+        run: |
+          "$RUNNER_TEMP/whole-raised-core-fan-runtime/bin/python" "$SCRIPT" --config "$CONFIG" --out actual-whole-raised-core-normal-fans
+      - name: Save every certified and unresolved angle with exact cover accounting
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: whole-actual-raised-core-normal-fans
+          path: actual-whole-raised-core-normal-fans/
+          if-no-files-found: error
+          retention-days: 30
