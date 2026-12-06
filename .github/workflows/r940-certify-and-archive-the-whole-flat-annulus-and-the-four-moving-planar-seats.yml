@@ -1,0 +1,25 @@
+name: R940 complete flat annulus and four moving planar seats
+on:
+  push:
+    paths: ['.github/workflows/r940-certify-and-archive-the-whole-flat-annulus-and-the-four-moving-planar-seats.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Enclose the full material and world-space budgets
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/f063b7d99562138a896d487f1fb34d3331c08a9a/topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_flat_outer_annulus_and_four_planar_open_seats_on_a_finitely_bending_mixed_curvature_translation_disk.py' -o fields.py
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/2fa847165fd8b6f9fea7f7e0504b1c014b9f1c79/topics/visible-flex-new-mechanism/scripts/r940_certify_the_four_planar_seats_and_flat_outer_annulus_with_the_two_sided_hard_body_budgets.py' -o certificate.py
+          test "$(git hash-object fields.py)" = c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e
+          test "$(git hash-object certificate.py)" = 361ac5e453cf955080b6cd14f840bd2d1c789ad0
+          python -m pip install --only-binary=:all: numpy python-flint
+          python certificate.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eight-full-annular-fields-and-directed-hard-window
+          path: result/
+          retention-days: 28
