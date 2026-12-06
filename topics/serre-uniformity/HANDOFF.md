@@ -13,7 +13,7 @@ Astra-serre-272e3495-20261206；2026-12-07（UTC+8）。**目标仍未完成：�
 - 两库重新以 --filter=blob:none --sparse --no-checkout --depth=1 部分克隆，设置所需文本路径后实际 git pull --rebase；根已读完成输出。
 - 根/题/私根 README blob 仍为 b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714；均无差异，不重复读取。
 - 中间的只读 CI run47695643024/job146227860120 已成功并由根读完整日志：公库04:07:36 HEAD a9b1962e1e90aafc676f8c143df394c0f2697609，私库04:12:37 HEAD 4ad37a3a4b262a5b78a4ffe28806be6d87250adf。三规则 blob 亦相同，因此没有小时空档。
-- global 为复角色 note 遇两次409，每次独立稀疏 checkout 实际 pull --rebase 并核两规则；最新所读 HEAD 6af242399769557fc6139c1182b33d2e1da3b30c，规则相同。
+- global 为独占 notes 的409各次使用独立稀疏 checkout 实际 pull --rebase 并核两规则：04:33:48 HEAD 6af242399769557fc6139c1182b33d2e1da3b30c，04:44:37 HEAD cdfa037fef67f0c35a3eafba0399a60540aa83a0；两次规则均相同。
 
 04:08:46起 API 再403，04:14、04:21退避探测仍失败，04:28恢复。期间完整正文保留并持续证明；R2047/48现已补推。04:18执行器恢复，原旧 cwd 消失，指定 / 为起点重建本会话目录后可用。**新工作根 /workspace/scratch/b147cc10ef34/serre-recovery-20261207**，双库在同名子目录，pending/ 保待核原稿；git_session.py 为无凭证正文的命令助手，令牌只从 CLI/env 读入，禁写文件/提交/回显。实际 pull 记录可写 actual-pull-ledger.jsonl；每次仍须读规则差异并更新本交接。API 后续提交在本地 ac22c648 之后，改本地前先 pull，不用旧文本覆盖 main。禁止 force。原 CI 工作流仍可作执行器失效时的真实 pull 后备。
 
@@ -41,8 +41,8 @@ R2035–46详见上述逐字档案与 results.md。特别R2043真X8 Prym几何E_
 ## 正在推进
 
 root独写 results/open/GAPS/log/HANDOFF；global保全题覆盖，height/kummer写独占notes，使用既定模型。先完成已闭结论的登记，再继续消费原余支：
-- global复周期角色稿495036150d8d721c687c2788fb8f348c8205ea24，已亲核：任意K的整J、h·2^ω(N/h)≤c logp时真子层出现；一般有理J缺槽给无穷位o(p)，可允许h变化并给逐素近满秩。正在完成正式R2049及一手Weil界引用。删除了已由R2030覆盖的h=1和一般“大阶”弱推论。
-- kummer/height正在核真共同C4类域的3与大分歧素Frobenius：候选给判别式无界的新排除族，包括任意二类秩的多素族。必须逐处支付原H3/K普通未歧、指定KM二次子域、3全裂与全部二次扭的比较，再登记；不把仅含某个C4的类群条件替代同一个原扩张。
+- **R2049已正式推送** daeb4a24ddc555e4f7095037923f886e1b26ce2d，源495036150d8d721c687c2788fb8f348c8205ea24：任意K整J、h·2^ω(N/h)≤c logp给变化真子层；一般有理J缺槽只给无穷位o(p)，并有无界ω的逐素近满秩。root亲读Bombieri§II(2.1)–(2.3)并逐极点计算维数2m−2，删除h=1及其“大阶”重复推论。R2047–49的results/open/GAPS/log已全同步，最后台账提交0da5e1f079c3a2008725cf3b048232a372c5dad3。
+- kummer/height的真共同C4类域给3裂、3惰及2野的候选无界K排除族。root开始完整核基础原H3/K、指定KM中间域、每个分歧素Frob及全部二次扭；height的任意二类秩稿fff8ac49257a4a7db74c9b6b3425fa85c17806b7、3惰稿c3c3cf2432be2df01d3d8f16027cb99dbe724af2已在notes。尚不把未根核的族标为正式已排；不将“某个C4”替代同一个原扩张。
 - 十二级消野三点迹与真实正号二阶中央零的完整稿已保pending，尚缺变化域的反向非消失。global继续K=-3大B及其他原量词，不只做局部代数。
 
 全部原p数值探针已DONE，尤其p983/run47187329247；禁重跑、扩样、另造。只允证明需要的固定精确证书。单Markdown<100KB、HANDOFF<10KB、open尽量<30KB，根LOG不动。真正完成标准以前继续。
