@@ -1,0 +1,8 @@
+{
+  "source_commit": "a8c5c8d50545aeb587d162a67c546a1959020f36",
+  "retained_current_manifest": "results/runs/47588027423/extension-1-H020-30-fixed-curve-actual-fields-own-3045-material-space/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1561,
+  "tracked_directory_before_bytes": 199798778,
+  "registry_sha256": "eb281032850eabf34f7833964132673104b13822aceb417a50e0d8053e9ce33b"
+}
