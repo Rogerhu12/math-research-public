@@ -229,6 +229,10 @@ def main(cfg):
     if max(match.values())>2.e-9:raise ArithmeticError(("Saved Newton field changed",match))
     lift=LiftTranspose(problem.bound,problem.xi);moving=MovingHardCap(problem,lift,c)
     qJ,loads=full_boundary_cotangent(problem,current,lift)
+    baseline_diag,baseline_fields=problem.diagnostics(current)
+    baseline_F,baseline_N=baseline_fields[:2]
+    baseline_B=np.einsum("nka,na->nk",baseline_F[:,3:],baseline_N)[:,[0,1,1,2]].reshape(-1,2,2)
+    baseline_diag["upper_positive_B_max"]=float(max(np.linalg.eigvalsh(baseline_B[problem.ref.labels>0])[:,-1]))
     fc.dump("out/hard-lift-restoration.json",match)
     baseline=np.load("actual-hard.npz");initial=baseline["initial_state"]
     s=baseline["s"];n=len(s);eta=.32*.025/.95
@@ -288,7 +292,7 @@ def main(cfg):
         corrected_raw_unit_tangent_cotangent=qraw,initial_state=initial,s=s,
         baseline_radial_coefficients=c,phase=.025,material_shift=eta)
     print("ACTUAL_HARD_BOUNDARY_ADJOINT_VALIDATED",json.dumps(dict(restored=match,
-        retained_waist_replay=replay,checks=checks)),flush=True)
+        retained_waist_replay=replay,checks=checks,baseline=baseline_diag)),flush=True)
     fc.dump("out/hard-boundary-adjoint-checks.json",dict(checks=checks,replay=replay))
     rows=[];best=dict(objective=current["objective"],tag="baseline")
     for index,(kind,degree) in enumerate((("normal",8),("binormal",8),("combined",12))):
@@ -322,6 +326,11 @@ def main(cfg):
                 physical,fields=problem.diagnostics(candidate)
                 row.update(admissible=True,physical=physical)
                 F,N,err,k,support,edge=fields
+                B=np.einsum("nka,na->nk",F[:,3:],N)[:,[0,1,1,2]].reshape(-1,2,2)
+                physical["upper_positive_B_max"]=float(max(np.linalg.eigvalsh(B[problem.ref.labels>0])[:,-1]))
+                samples=np.r_[np.flatnonzero(problem.ref.labels==0)[::6],np.flatnonzero(problem.ref.labels==1)[::3],np.flatnonzero(problem.ref.labels==2)[::2],np.flatnonzero(problem.ref.labels==3)]
+                bj=np.asarray([wa.shift(a["jets"],eta)[::max(1,n//192)] for a in snaps]).reshape(-1,6,3)
+                physical["sample_balls"]=h.surf.pair_gates(np.vstack((F[samples,0],bj[:,0])),np.vstack((N[samples],h.surf.unpack(bj))),.946346)
                 np.savez_compressed("out/"+tag+"-entire-cap-and-hard-belt.npz",
                     s=s,initial_state=y0,state=end,hard_six=hard,
                     belt_v=np.array([a["v"] for a in snaps]),
@@ -335,7 +344,7 @@ def main(cfg):
                     best=dict(objective=candidate["objective"],tag=tag,physical=physical)
             rows.append(row);fc.dump("out/new-actual-complete-boundary-fields.json",rows)
             print("ACTUAL_MOVED_WAIST_ENTIRE_CAP",json.dumps(row),flush=True)
-    summary=dict(restoration=match,replayed_new_waist_state_difference=replay,checks=checks,
+    summary=dict(restoration=match,baseline=baseline_diag,replayed_new_waist_state_difference=replay,checks=checks,
         fields=rows,best=best,physical_evaluations=problem.calls,
         old_optimizations_repeated=0,old_mother_belt_replayed=0,
         one_retained_new_waist_stage_replay=1,seconds=time.perf_counter()-started,
