@@ -152,6 +152,8 @@ def main():
                   "q151-held-refinement-spectral-export-v1", "grip_refinement_detail_export"),)
     catalogs += (("archived_publication_transactions_206_to_225_4f20805d.json",
                   "q151-completed-publication-transaction-snapshots-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_publication_input_transactions_133_to_205_4f20805d.json",
+                  "q151-finished-publication-input-records-v1", "completed_publication_transaction"),)
     export_manifests = []
     search_names = ("corrector_resume_cache_use.json", "material_increment_predictor.json",
                     "material_increment_preserved_source.json")
@@ -163,8 +165,13 @@ def main():
         body = registry.read_bytes()
         if member == "closed_source_statistics" and hashlib.sha256(body).hexdigest() != "c8eb84efa6446b452f2822990bde211387a7deafea2f66a382b106d7fb81b144":
             raise ValueError("Different registered source timing and cache reports")
-        if member == "completed_publication_transaction" and hashlib.sha256(body).hexdigest() != "57c7b522eb949fb5fa64e136b99735cd46522548e958a252124dc4106fc92471":
-            raise ValueError("Changed publication transaction catalog")
+        if member == "completed_publication_transaction":
+            registered_digests = {
+                "archived_publication_transactions_206_to_225_4f20805d.json": "57c7b522eb949fb5fa64e136b99735cd46522548e958a252124dc4106fc92471",
+                "archived_publication_input_transactions_133_to_205_4f20805d.json": "77686e41bf3b10c713fc286300052b1623fe00c063ad16ee0f30883e44251c4b",
+            }
+            if hashlib.sha256(body).hexdigest() != registered_digests[filename]:
+                raise ValueError("Changed publication transaction catalog")
         data = json.loads(body)
         if data["schema"] != schema or data["owner_session"] != "Mech-q151-4f20805d-20261202":
             raise ValueError("Different recovery schema or owner")
@@ -261,8 +268,10 @@ def main():
         if member == "completed_publication_transaction":
             batches = {str(n) for n in range(206, 226)} | {"208a", "209a", "212a", "213a"}
             batch = item.get("batch")
-            matches = (name.parent == Path("results/source_receipts") and batch in batches
-                       and name.name == "public_batch_" + batch + "_sources_4f20805d.json"
+            original_sources = batch in batches and name.name == "public_batch_" + batch + "_sources_4f20805d.json"
+            prior_inputs = (isinstance(batch, str) and batch.isdecimal() and 133 <= int(batch) <= 205
+                            and name.name == "public_batch_" + batch + "_inputs_4f20805d.json")
+            matches = (name.parent == Path("results/source_receipts") and (original_sources or prior_inputs)
                        and item.get("git_mode") == "100644")
         if member == "early_family_probe_export":
             parts = name.parts

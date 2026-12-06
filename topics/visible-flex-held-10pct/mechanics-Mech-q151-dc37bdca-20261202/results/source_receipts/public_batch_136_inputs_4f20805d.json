@@ -1,56 +1,10 @@
 {
-  "request_sha256": "9b21e7b8dddfcb8a342b31475f3555ee8252c814b83c4e2badb5158f395e7c75",
-  "source_scope": "Only original public-repository engineering checkpoint files and actual source receipts",
-  "files": [
-    {
-      "commit": "173d32594c49550f5e2c2f7fd9fe814fe7f02e72",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/receive_D150_3843_outer_peak_4f20805d.json",
-      "bytes": 664,
-      "sha256": "25983207cf97e67745bd64ed57fd0fdfb93a90a4ced30b2f02ae53e371a60462"
-    },
-    {
-      "commit": "173d32594c49550f5e2c2f7fd9fe814fe7f02e72",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/receive_local_peak_relaxations_4f20805d.py",
-      "bytes": 5355,
-      "sha256": "f03cfa68b94eeae9c7260b431030d562a7b45f3c0116f05b4a631ed33d0fe66a"
-    },
-    {
-      "commit": "da8962f04aabf5d1d283cf5c71038e8dbba48901",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/D150_actual_3711_3843_outer_peak_4f20805d.json",
-      "bytes": 9869,
-      "sha256": "07016dba16e589a0def69759af09f3526b19cc317b4424fb659f0da331becfd0"
-    },
-    {
-      "commit": "5e95d7203ccbd8391ae3bef1cb3c18ee2568cbdf",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H080_soft_pressure_material_phase_4f20805d.py",
-      "bytes": 19652,
-      "sha256": "e0f20b43485f067b3ee89a3e375c0f9c2d9b6a0938d30adcfbd2638876e263a1"
-    },
-    {
-      "commit": "5266c74793253538be25df2725aa587a018ef5ee",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H080_soft_270_pressure36_and_twelve_phase_4f20805d.json",
-      "bytes": 6828,
-      "sha256": "b65dd125fb7627e75aa0b9133e0341da746dc86ccf82894df4ee4c9e48c81ecb"
-    },
-    {
-      "commit": "5266c74793253538be25df2725aa587a018ef5ee",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/contact_H080_soft270_true_4096_pressure_patch_equilibrium_4f20805d.json",
-      "bytes": 57828,
-      "sha256": "191155d54bf8ccd1017e91b28c310f15c36fe127a222b5ad318c627d435e8e06"
-    },
-    {
-      "commit": "5266c74793253538be25df2725aa587a018ef5ee",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H080_receive_4096_pressure_same_field_4f20805d.py",
-      "bytes": 5580,
-      "sha256": "45f0ad106d13a56168f1ddd2a56694361267bc87e5046e990cc9a53b316c565d"
-    },
-    {
-      "commit": "86fa07ec51d7e23325877cfcff162385ee356e85",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPORT.md",
-      "bytes": 97830,
-      "sha256": "fb667388d15a45e6d9daa0a86f31c6939433818eb2819a8aed9f2eab19671b05",
-      "source_parent_sha256": "3717059f9c801f97401401ece150e71c17526d63f609a53c44e5cb4a17fd79fa",
-      "source_parent_matches_current_public_report": true
-    }
-  ]
+  "schema": "q151-original-publication-transaction-location-v1",
+  "batch": "136",
+  "source_commit": "df2eb6b48f45f7fa5990c41ea46a9ece6d82f6b3",
+  "original_path": "results/source_receipts/public_batch_136_inputs_4f20805d.json",
+  "original_url": "https://github.com/Rogerhu12/math-research-public/blob/df2eb6b48f45f7fa5990c41ea46a9ece6d82f6b3/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/public_batch_136_inputs_4f20805d.json",
+  "bytes": 2949,
+  "git_blob": "832cda89a7a83fbbf3a05eca6fc11f5e6a69a2b5",
+  "sha256": "352489cc4e827abb0ad91d9ae0a422fc14f5236afba49769b26071ff6348ed4a"
 }

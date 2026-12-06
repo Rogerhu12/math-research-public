@@ -1,75 +1,10 @@
 {
-  "session": "Mech-q151-4f20805d-20261202",
-  "batch": 162,
-  "request_sha256": "3072cd97e260a04a3ffa23f8c64a007925fae0bf4bee9342f85ad9c1c4ea0a00",
-  "jobs": [
-    {
-      "name": "archive-old-owned-run-manifest-bodies",
-      "script": "archive_old_owned_run_manifests_4f20805d.py",
-      "args": [
-        "--out",
-        "{out}"
-      ]
-    }
-  ],
-  "measured_directory": {
-    "source_commit": "0a35bc43cb934080317ed776b5997fdb3da045bb",
-    "source_run_id": 47459571142,
-    "source_job_id": 145481581808,
-    "source_file": "results/runs/47459571142/extension-1-read-current-engineering-directory-tracked-Git-bytes/output/tracked_directory_bytes.json",
-    "source_git_blob": "ed467e51adea50b471d2df4f7b6045b0da70ee0a",
-    "tracked_blob_count": 15317,
-    "tracked_total_bytes": 206593701,
-    "directory_limit_bytes": 200000000,
-    "remaining_bytes": -6593701
-  },
-  "selection": {
-    "owner_session": "Mech-q151-4f20805d-20261202",
-    "run_id_less_than": 47300000000,
-    "minimum_manifest_body_bytes": 150000,
-    "only_path": "results/runs/<old run>/extension-<attempt>-<case>/run.json",
-    "producer_script_suffix": "_4f20805d.py or _4f20805d.mjs",
-    "target_tracked_bytes_before_small_registry": 170000000,
-    "not_selected": [
-      "point results",
-      "CSV",
-      "PNG",
-      "source scripts",
-      "parameter files",
-      "accepted report text",
-      "other sessions"
-    ]
-  },
-  "scripts": [
-    {
-      "path": "scripts/archive_old_owned_run_manifests_4f20805d.py",
-      "bytes": 10363,
-      "sha256": "74d734b1478a5a81f5f3352cd512fbfcce1a5ce40de716c62665002af3fe58c4"
-    },
-    {
-      "path": "scripts/restore_archived_run_manifests_4f20805d.py",
-      "bytes": 2803,
-      "sha256": "4ed2d140ca1791f968c876a59909b5e33eaa130633fa66aff9d9f1cb5d99c787"
-    }
-  ],
-  "workflow": {
-    "path": ".github/workflows/mechanics-q151-extension-4f20805d.yml",
-    "previous_git_blob": "7a7a66f9d1e4d5b0bc48c826bc998b0938a891f0",
-    "bytes": 17128,
-    "sha256": "46a039e8a5d95700e89a45ce877d0c9298c2d1390b64f54f87ffecbc77eb574e",
-    "changes": "Restore the registered original run bodies before numerical readers. Only the named storage case invokes its captured apply helper in the existing ordinary-Git publication loop; all other computation, snapshot and publication behavior is unchanged."
-  },
-  "preservation": {
-    "original_bodies": "Remain reachable in immutable Git history; registry stores source commit, bytes, SHA-256 and Git blob for every original.",
-    "recovery": "Restore exactly into the worktree without staging, no recomputation.",
-    "apply": "Before removal validate each still-present upstream file against its registered original; preserve unrelated source metadata values; retry the existing ordinary-Git latest-main publication loop.",
-    "report_bytes": 99062,
-    "report_sha256": "a94dee39aa1dd9fff50d0fdbdd6fcc3174047fceb8bb55c52297dd65399f98c8"
-  },
-  "new_physical_evaluations": 0,
-  "new_acceptance_gates": 0,
-  "execution_status": "Plan and implementation published; actual selection and applied byte totals will be measured by this run.",
-  "reproduce_bytes": 91078,
-  "reproduce_sha256": "5c2ac60197ed056e5061c10ce7363caf8059a1eeeead9ad27830a37b6965cd83",
-  "publication_mode": "Only the small implementation, workflow, text and request are sent through the authorized outage fallback. Large old bodies are inspected, removed from main and recovered using ordinary Git in Actions."
+  "schema": "q151-original-publication-transaction-location-v1",
+  "batch": "162",
+  "source_commit": "df2eb6b48f45f7fa5990c41ea46a9ece6d82f6b3",
+  "original_path": "results/source_receipts/public_batch_162_inputs_4f20805d.json",
+  "original_url": "https://github.com/Rogerhu12/math-research-public/blob/df2eb6b48f45f7fa5990c41ea46a9ece6d82f6b3/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/public_batch_162_inputs_4f20805d.json",
+  "bytes": 3459,
+  "git_blob": "1ac60f40999a69db08aa749b1ca3800aa5279eb6",
+  "sha256": "4731822a829b6a7f97970f6dd0137a5d80a88c4da020de4927b9b839e54a09f3"
 }

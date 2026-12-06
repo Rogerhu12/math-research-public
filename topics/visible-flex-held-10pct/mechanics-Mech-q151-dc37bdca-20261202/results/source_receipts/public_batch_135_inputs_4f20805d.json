@@ -1,60 +1,10 @@
 {
-  "request_sha256": "4534afc43222f3774f1c5aeca8d4228177a167cc1df3dc42f9e6a45f9d1471f2",
-  "source_scope": "Only original public-repository engineering checkpoint files and actual source receipts",
-  "files": [
-    {
-      "commit": "542c3c2dd45626e5f46ab355807f4411441538a5",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_D150_measured_exterior_shoulder_local_peak_relaxation_4f20805d.json",
-      "bytes": 5178,
-      "sha256": "46e69dcc067453f5561dbf67cf883e796654018750edbb40ab3701d1c6004f92"
-    },
-    {
-      "commit": "542c3c2dd45626e5f46ab355807f4411441538a5",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_D150_measured_exterior_shoulder_local_peak_relaxation_job_4f20805d.json",
-      "bytes": 586,
-      "sha256": "b12e8375ea3121b67f5e2dd93461cc7717ae1546e8fcb4648870178346bd1145"
-    },
-    {
-      "commit": "542c3c2dd45626e5f46ab355807f4411441538a5",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_H010_measured_inner_faces_local_peak_relaxation_4f20805d.json",
-      "bytes": 5499,
-      "sha256": "8cdb33fdf0c45671122ed3656423413fd90016c84a1fe271d28b18c98815ea48"
-    },
-    {
-      "commit": "542c3c2dd45626e5f46ab355807f4411441538a5",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_H010_measured_inner_faces_local_peak_relaxation_job_4f20805d.json",
-      "bytes": 587,
-      "sha256": "9d9a94cb71d67d9fa5e7376c697ddabbbe176182096547aa3349b8c99c6d6d72"
-    },
-    {
-      "commit": "542c3c2dd45626e5f46ab355807f4411441538a5",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_H020_H080_measured_equator_shoulders_local_peak_relaxation_4f20805d.json",
-      "bytes": 6081,
-      "sha256": "9a84afd1192840e2a7f891cc754d6789f092fd6eae6b3fc11541ee6d50b8b440"
-    },
-    {
-      "commit": "542c3c2dd45626e5f46ab355807f4411441538a5",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_H020_H080_measured_equator_shoulders_local_peak_relaxation_job_4f20805d.json",
-      "bytes": 605,
-      "sha256": "4db68dbea162d479c7eda418df5a716fef3b79dfccf4e2629a85c0d9d1ec4226"
-    },
-    {
-      "commit": "542c3c2dd45626e5f46ab355807f4411441538a5",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_measured_local_peak_basis_4f20805d.py",
-      "bytes": 12858,
-      "sha256": "4e64239bf2fc0ee8743ce113e0045fed9cbdd07f3f939f5e0bcefecd1062d73f"
-    },
-    {
-      "commit": "542c3c2dd45626e5f46ab355807f4411441538a5",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_measured_local_peak_relaxation_4f20805d.py",
-      "bytes": 17490,
-      "sha256": "0de3b09ed86f1866d60ecb0db58a8093a698cbc644d939a0706427b0acf6152e"
-    },
-    {
-      "commit": "542c3c2dd45626e5f46ab355807f4411441538a5",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_measured_local_peak_sources_4f20805d.py",
-      "bytes": 8857,
-      "sha256": "a3375aac500942c128bc41733197066f2cf6f4fc6ccadd5e2d56c58eb1d36653"
-    }
-  ]
+  "schema": "q151-original-publication-transaction-location-v1",
+  "batch": "135",
+  "source_commit": "df2eb6b48f45f7fa5990c41ea46a9ece6d82f6b3",
+  "original_path": "results/source_receipts/public_batch_135_inputs_4f20805d.json",
+  "original_url": "https://github.com/Rogerhu12/math-research-public/blob/df2eb6b48f45f7fa5990c41ea46a9ece6d82f6b3/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/public_batch_135_inputs_4f20805d.json",
+  "bytes": 3302,
+  "git_blob": "2165495b068ce860f3386b8f74c7773a783d5b14",
+  "sha256": "83090e9bdfc3e997fb803c3cec16fc5467fee198dafa1c3583f592b6c901c666"
 }

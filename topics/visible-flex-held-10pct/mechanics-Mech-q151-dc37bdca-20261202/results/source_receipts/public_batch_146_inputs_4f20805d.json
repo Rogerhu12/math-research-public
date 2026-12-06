@@ -1,66 +1,10 @@
 {
-  "request_sha256": "4bfdfcf0f4d3ea4d1b69700700ea56563493ed4e83a4d90759018626e6483f4e",
-  "source_scope": "Only original public-repository engineering checkpoint files and actual source receipts",
-  "files": [
-    {
-      "commit": "b2d061281574856ae0c26afefa1a7381ca029b71",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H020_return295_actual_839_G5_budget_4f20805d.json",
-      "bytes": 3005,
-      "sha256": "fdd68ce305898b144daff5431b6739340cc486d1249db134eee1f74af9e93a01"
-    },
-    {
-      "commit": "b2d061281574856ae0c26afefa1a7381ca029b71",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/contact_H020_return295_actual_839_budget_4f20805d.json",
-      "bytes": 4363,
-      "sha256": "84d58fc44f68086a0bac9a2b36b6bab1b88b84d48b8761860e02016096702fcd"
-    },
-    {
-      "commit": "b2d061281574856ae0c26afefa1a7381ca029b71",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_return295_actual_G5_checkpoint_4f20805d.py",
-      "bytes": 9115,
-      "sha256": "b4fe7ae3ad14421dff035849cf0cc90c8a1be82ec00d7db8f947c81596910bb4"
-    },
-    {
-      "commit": "5c9c563a8bffe6cc3e2ae10674a416b538515a50",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H040_M16_pressure_actual2435_budget_4f20805d.json",
-      "bytes": 3301,
-      "sha256": "d3678f8909d1dc2e717197332766b3dd7390fca1e7babbc660d1641667d7284d"
-    },
-    {
-      "commit": "5c9c563a8bffe6cc3e2ae10674a416b538515a50",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/contact_H040_M16_pressure_real2435_budget_4f20805d.json",
-      "bytes": 12420,
-      "sha256": "e05e6ba2352460f039df23e02efa43ee628ceb74b784aa1c228b21979fd3e368"
-    },
-    {
-      "commit": "5c9c563a8bffe6cc3e2ae10674a416b538515a50",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H040_M16_pressure_budget_newton_4f20805d.py",
-      "bytes": 10145,
-      "sha256": "66ac333716c8266c8bbead98ccb93449cd24a132fe695c9ed44cce656469fd4d"
-    },
-    {
-      "commit": "724225166ef174a0bea49195648ff9d9b2fb78fa",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_D150_local_outgoing40_42p5_45_4f20805d.json",
-      "bytes": 8701,
-      "sha256": "ef13e0dc3b0c3380307ed5bf3be8d290adf57a19ec01019effb3c7d9eb1106d1"
-    },
-    {
-      "commit": "724225166ef174a0bea49195648ff9d9b2fb78fa",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_D150_local_outgoing40_42p5_45_job_4f20805d.json",
-      "bytes": 483,
-      "sha256": "ca6e989d06ddb85994b21c20e3ee4d097d4bbb9e2a13918d366de3d8b2972714"
-    },
-    {
-      "commit": "724225166ef174a0bea49195648ff9d9b2fb78fa",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_D150_local_phase_transition_4f20805d.py",
-      "bytes": 13617,
-      "sha256": "66abfc79c1ba4f34d69595bed0502ab6043672152cc880c5b4c67b1510a7f4f0"
-    },
-    {
-      "commit": "724225166ef174a0bea49195648ff9d9b2fb78fa",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_D150_local_two_step_phase_history_4f20805d.py",
-      "bytes": 5685,
-      "sha256": "67d149c7023d3a19c8a99f6e2afdede67230f6c4cfccf6370c0ba4b9ea873a03"
-    }
-  ]
+  "schema": "q151-original-publication-transaction-location-v1",
+  "batch": "146",
+  "source_commit": "df2eb6b48f45f7fa5990c41ea46a9ece6d82f6b3",
+  "original_path": "results/source_receipts/public_batch_146_inputs_4f20805d.json",
+  "original_url": "https://github.com/Rogerhu12/math-research-public/blob/df2eb6b48f45f7fa5990c41ea46a9ece6d82f6b3/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/public_batch_146_inputs_4f20805d.json",
+  "bytes": 3494,
+  "git_blob": "d0cd60227d26eabd2faa7ec727bc4fbfdd96d7bf",
+  "sha256": "7dc0184f276f0e3c7153c53aedfedfc5973749b930670dc022384394c6eb8b00"
 }

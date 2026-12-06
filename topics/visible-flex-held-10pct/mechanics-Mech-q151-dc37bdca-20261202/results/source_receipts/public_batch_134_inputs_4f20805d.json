@@ -1,66 +1,10 @@
 {
-  "request_sha256": "7526f0e73511c0789945fe3fa5a95be3848bfb2d98745e2a469fb47410994f7d",
-  "source_scope": "Only original public-repository engineering checkpoint files and actual source receipts",
-  "files": [
-    {
-      "commit": "686780a83d0e9aaee276d5f37b6925236eec1e92",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/fold_a45_actual_positive_wall_force_minimum_4f20805d.json",
-      "bytes": 3133,
-      "sha256": "cf309d4bf78d6f925be7742e2c3a904ad9be2ec4686ce49cf7a4f9545fc00af9"
-    },
-    {
-      "commit": "686780a83d0e9aaee276d5f37b6925236eec1e92",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/fold_a45_actual_positive_wall_force_minimum_4f20805d_job.json",
-      "bytes": 483,
-      "sha256": "76f549da5d27a5b3d0717833230fc6ffe073007d6f5c4d6a5fe5e854dc4549d4"
-    },
-    {
-      "commit": "686780a83d0e9aaee276d5f37b6925236eec1e92",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/fold_a45_fixed_wall_material_inputs_4f20805d.py",
-      "bytes": 7792,
-      "sha256": "9795958eccc93ec10c4b3164a238bfbc35986a52c72139a86dafe05f92f1e365"
-    },
-    {
-      "commit": "686780a83d0e9aaee276d5f37b6925236eec1e92",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/fold_a45_fixed_wall_reaction_minimum_and_flanks_4f20805d.py",
-      "bytes": 13099,
-      "sha256": "18d95841a07b7152a84a2a8ff6fa89825eb368697812699ce60c78d733b085ae"
-    },
-    {
-      "commit": "e65a5ba332062ee89349d3584f8765035e581fd1",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H080_soft_sync45_actual_measured_phase_resume_4f20805d.json",
-      "bytes": 5526,
-      "sha256": "6bd4f33fdbb77c3a0048647597d7252a87222ea16ac4321c54bd82e10592e5e9"
-    },
-    {
-      "commit": "e65a5ba332062ee89349d3584f8765035e581fd1",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/contact_H080_soft_sync_seven_fields_and_measured_release_precursor_4f20805d.json",
-      "bytes": 20679,
-      "sha256": "c9fd773a01a61fd75eab1bd339b44544e9f9009ffe0dd4a33cce0aafb82b651e"
-    },
-    {
-      "commit": "e65a5ba332062ee89349d3584f8765035e581fd1",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H080_soft_sync45_measured_phase_continue_4f20805d.py",
-      "bytes": 17540,
-      "sha256": "dfcb07e8e1dc67bd8e5f6d04c42cca330d0f00ac5e1896d3cc3b8d1e06d6139a"
-    },
-    {
-      "commit": "9b25a38dfc78ac211671a0cb7b16cfec96efe078",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H040_soft_sync115_true_G5_budget_continuation_4f20805d.json",
-      "bytes": 5552,
-      "sha256": "ff4ff7f901b4a05d93d1af48762140c3987d7fcb3194ef74774e466c6719ca52"
-    },
-    {
-      "commit": "9b25a38dfc78ac211671a0cb7b16cfec96efe078",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/contact_H040_soft_sync115_signed_G5_budget_and_gradient_4f20805d.json",
-      "bytes": 7268,
-      "sha256": "79d44365fcc33bbc7e0746a3c516399af2ebfa1fc002b00c5b893f61affc0f80"
-    },
-    {
-      "commit": "9b25a38dfc78ac211671a0cb7b16cfec96efe078",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H040_soft_sync115_actual_G5_state_4f20805d.py",
-      "bytes": 29376,
-      "sha256": "011e79f644fa26c2371c4c26ba7ee33cef9aec48914b8d5eca0e9c323ccec459"
-    }
-  ]
+  "schema": "q151-original-publication-transaction-location-v1",
+  "batch": "134",
+  "source_commit": "df2eb6b48f45f7fa5990c41ea46a9ece6d82f6b3",
+  "original_path": "results/source_receipts/public_batch_134_inputs_4f20805d.json",
+  "original_url": "https://github.com/Rogerhu12/math-research-public/blob/df2eb6b48f45f7fa5990c41ea46a9ece6d82f6b3/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/public_batch_134_inputs_4f20805d.json",
+  "bytes": 3572,
+  "git_blob": "b55c8d7cc0f54ed22f519dbae1f124ed8446be5e",
+  "sha256": "6a20de9fcf72a51db882ef18c4530f75b3bf9c40c74251ad554a04e9f5c8220d"
 }
