@@ -1,0 +1,96 @@
+name: Larger true cap and proper return replays
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-cap-return.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_exact_cap_*.js'
+      - 'topics/visible-flex-larger-amplitude/computations/proper_reversible_resonance.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  exact-cap:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - label: strong-noncmc-disk
+            command: node computations/larger_exact_cap_exit.js cap
+          - label: noncmc-two-mode-exit
+            command: node computations/larger_exact_cap_exit.js exit noncmc
+          - label: cmc-two-mode-exit
+            command: node computations/larger_exact_cap_exit.js exit cmc
+          - label: noncmc-three-mode-exit
+            command: node computations/larger_exact_cap_three_mode.js
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          persist-credentials: false
+      - name: Actual cap and independent physical reconstruction
+        working-directory: topics/visible-flex-larger-amplitude
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p runtime
+          node --version | tee runtime/version.log
+          ${{ matrix.command }} | tee runtime/physical.log
+          sha256sum runtime/*.log > runtime/hashes.sha256
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-cap-${{ matrix.label }}
+          path: topics/visible-flex-larger-amplitude/runtime/
+          retention-days: 30
+          if-no-files-found: error
+  proper-return:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+      MALLOC_ARENA_MAX: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Runtime
+        run: python -m pip install numpy==2.3.5 scipy==1.17.0
+      - name: Authenticate actual public R1365 inputs
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p runtime
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16010605737/zip" > "$RUNNER_TEMP/closed36.zip"
+          printf '%s  %s\n' 'de52408f43da6981307569ee23709e90d43a6617caef8931b84d31c2ddc87850' "$RUNNER_TEMP/closed36.zip" | sha256sum -c -
+          unzip -p "$RUNNER_TEMP/closed36.zip" closed36/degree-14.npz > runtime/degree-14.npz
+          unzip -p "$RUNNER_TEMP/closed36.zip" radius.npz > runtime/radius.npz
+          echo '6db4614204db812a22bcd2659e288e80eae007a2fb014cf99c05dc97eba288ee  runtime/degree-14.npz' | sha256sum -c -
+          echo 'b711b6486b1dbbf50035d1b25d2dac725722f334e611cc14f926b407ea67ef2e  runtime/radius.npz' | sha256sum -c -
+      - name: Odd resonance, true branch and unchanged-metric refinement
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -u topics/visible-flex-larger-amplitude/computations/proper_reversible_resonance.py runtime/degree-14.npz runtime/radius.npz runtime/proper --orders 10 12 14 16 18 20 22 24 26 --nq 160 --nr 100 --ns 900 | tee runtime/proper.jsonl
+          sha256sum runtime/proper.jsonl runtime/proper/*.npz > runtime/hashes.sha256
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-proper-reversible-return
+          path: |
+            runtime/proper/
+            runtime/proper.jsonl
+            runtime/hashes.sha256
+          retention-days: 30
+          if-no-files-found: error

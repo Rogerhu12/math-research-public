@@ -50,3 +50,24 @@ python computations/larger_torus_s4_protected.py --ns 6 --nq 7 --height .30 --mi
 ```
 
 No successful public-run identity is recorded before the completed log is read. If a viable common-metric design is found, its metric and all independent parameters must then be frozen and genuinely refined. A global normal-tube proof must control all signed offsets, not just the displayed samples. Pure material phase of one fixed torus has zero image displacement; an actual isometric image-changing modification or a different family is still required.
+
+
+## Actual completed public design replay
+
+Commit ff757de65c67648099ecad393609d4bc3ef2e94c triggered run **47710245315**. All four complete job logs were read. The original .30/.30 coarse solve reproduces the native diagnostics exactly. Every higher-order run completed successfully as a program, but none produced an isometric surface or a certified reach bound.
+
+| (H,a,witness floor) | Job | Higher-order fine Gram | Sample C D | Mark / centered D | Artifact |
+|---|---:|---:|---:|---:|---:|
+| .30,.30,.60 | 146274007234 | 0.2431726638 | 9.974008907 | 0.2209127455 | 16013076570 |
+| .30,.32,.60 | 146274007081 | 0.2389939291 | 10.08380989 | 0.2178969786 | 16012913344 |
+| .29,.325,.56 | 146274007066 | 0.2101097012 | 10.19058477 | 0.2034163601 | 16012724776 |
+| .28,.333,.56 | 146274006828 | 0.2050452230 | 10.05065277 | 0.2033735922 | 16013525414 |
+
+All independent fine-grid metric errors remain about 20%–24%. Three sampled C D diagnostics exceed 10. Soft constraints remain violated and the optimizers hit their budgets, so even the fourth diagnostic below 10 is no reach certificate. The next constructive work uses different meridian inputs and a complete weighted-binormal boundary formulation; merely increasing the displayed spectral order does not establish a solution.
+
+| Artifact | ZIP bytes | ZIP SHA256 |
+|---:|---:|---|
+| 16013525414 | 6560 | ce145fb45b07887c2770726be40e594f92672c18edb3c081fdc652bb548b358d |
+| 16013076570 | 6530 | 1659f61614565d79fb0d0653a20a77e91737f4875b93569b65b3ef99d0c6f210 |
+| 16012913344 | 6600 | 07699559a81ad0bac7c284dab54072ad8b7ae36f576509cb539fc29da4bdc61d |
+| 16012724776 | 6606 | 948446f6e4db48b7b5fe9a4d91dcebd0add5ea3b8d6fb861b58185c2effe5342 |
