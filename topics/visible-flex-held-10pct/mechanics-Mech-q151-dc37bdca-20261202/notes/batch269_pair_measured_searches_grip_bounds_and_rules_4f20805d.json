@@ -1,0 +1,306 @@
+{
+  "owner": "pair_finish",
+  "updated_utc": "2026-12-06 11:10:54 UTC",
+  "prior_resume": {
+    "c": "b9693257b4564ab30e11271a4dc18ecb0d94bed9",
+    "tree": "b26f6d0050668979027987c49e2889aaaf090c38",
+    "inputs": [
+      [
+        "notes/batch266_pair_grip_sources_and_current_restore_4f20805d.json",
+        25121,
+        "f4d78020c5c70941e008b18f83f65f20082d5ae18e323b6b90e4ecb91c39407c"
+      ]
+    ]
+  },
+  "instructions": "Continue latest parent directions on reports, measured grip inventories, capacity and actual rules pulls. This checkpoint is not a numerical result.",
+  "events": {
+    "q267docsCP": {
+      "c": "44b8a636c91d6ec563aa1294953de66e1145c31c",
+      "tree": "203d04305eb824ed2ea55037d41d75b9ee707414",
+      "inputs": [
+        [
+          "REPORT.md",
+          96701,
+          "36e490c33fda6bda27bd39e895e2ab07af70f3389a60f60397ceda86c1278be1"
+        ],
+        [
+          "notes/global_4f20805d/GAPS.md",
+          68995,
+          "31bd7500cedba58afedaef2df6ef7c8f68f013959176c9421f2029d8f3307171"
+        ],
+        [
+          "notes/held_and_free_shell_measurement_tables_4f20805d.md",
+          40816,
+          "0e9a34ade2a428897522c472ab37d327f9ac9afe9cec46b84614893af537dc17"
+        ]
+      ]
+    },
+    "q268docsCP": {
+      "c": "4452de5514c41651b6200845982529e7160ab719",
+      "tree": "4485305c8dd6020475a927c2da03d378ca83b992",
+      "inputs": [
+        [
+          "REPORT.md",
+          97199,
+          "da3eb4acad8a163206d1765dbbe478f132c89115c0df41dec2b85d100a51b009"
+        ],
+        [
+          "notes/global_4f20805d/GAPS.md",
+          69559,
+          "f26b156a6830ff1228e17a6fa77defb0dd3886bb617cc6a220d3f293e8b04983"
+        ],
+        [
+          "notes/held_and_free_shell_measurement_tables_4f20805d.md",
+          41284,
+          "4c069ff35ed7edfaca976dbdf719b14eb89a41660011e9c52c108ad32c783919"
+        ]
+      ]
+    },
+    "q269diagCP": {
+      "c": "0afc543c0a6a8417e3fb6bc4a3f1ad19c648e9a8",
+      "tree": "5981ad35748c8416dfa7b5f0576fb85d59037e7f",
+      "inputs": [
+        [
+          "scripts/receive_H010_fixed45_and_60_eight_measured_saved_forces_and_accepted_search_steps_4f20805d.mjs",
+          6420,
+          "06d42eb24e93ea2b1460504f93c1415800c99307e73857a04ca78e7b5738436c"
+        ],
+        [
+          "parameters/H010_fixed45_and_60_eight_measured_saved_forces_and_accepted_search_steps_4f20805d.json",
+          9150,
+          "4af559ae2b7c3ad8beffa9982485658b019bdbb01f0716983cb538bb847f156b"
+        ],
+        [
+          "results/source_receipts/H010_fixed45_and_60_eight_measured_saved_forces_and_accepted_search_steps_4f20805d.json",
+          21441,
+          "9b079ff4059813e5d4c94d562c3377000ba694ead14efee2f3dfb8a4ea3441e2"
+        ]
+      ]
+    },
+    "q269h90CP": {
+      "c": "e68016be9e85b4a5dc1b5ba328561fa61bad9e7b",
+      "tree": "428333280cd10bd40f2ac8362312a9a4d992aaa0",
+      "inputs": [
+        [
+          "scripts/receive_H010_fixed90_actual_zero_endpoint_and_five_saved_material_fields_4f20805d.mjs",
+          6544,
+          "322a7f2027dbf225b1374b5786e4688c8296d65beafa2624c911bb8025bf0bc4"
+        ],
+        [
+          "parameters/H010_fixed90_actual_zero_endpoint_and_five_saved_material_fields_4f20805d.json",
+          4061,
+          "7e7f0fe28fc8a69efdce910ee9454e1be30fcf771c42237d948d6d3679e97c90"
+        ],
+        [
+          "results/source_receipts/H010_fixed90_actual_zero_endpoint_and_five_saved_material_fields_4f20805d.json",
+          27114,
+          "f8366eb7580c1be660d4303510c25dd284ddaf8db431dd525cdc73994eaa18a0"
+        ]
+      ]
+    },
+    "q269grip525CP": {
+      "c": "d3a4fee38c2fb2a835cae4cbdb48696ab151b7ad",
+      "tree": "dee2000d8ff7709e727113229ae4050bcd45cb95",
+      "inputs": [
+        [
+          "scripts/receive_sixteen_grip_load_bounds_with_actual_525_controls_4f20805d.mjs",
+          6249,
+          "2583e24dcd4271e97ab7f8d9b3b0f9178a510ae1f91970a9838ae2478edc5171"
+        ],
+        [
+          "parameters/sixteen_grip_load_bounds_with_actual_525_controls_4f20805d.json",
+          1172,
+          "af58143ccb56a0a5fd7698eed648b4bfab1e2727a703d6929d7e08a42466d533"
+        ],
+        [
+          "results/source_receipts/sixteen_grip_load_bounds_with_actual_525_controls_4f20805d.json",
+          36370,
+          "9bb635c37e6dfb5b5e2348b19f598e5cf9fb1fffdf4c1f32c8796bc52468c6f6"
+        ]
+      ]
+    },
+    "q269docsCP": {
+      "c": "cd4df13224f576767f810f723755d8dcb09fc818",
+      "tree": "7642eacdc8a65c8e9ae7fa9614d1d104931e4720",
+      "inputs": [
+        [
+          "REPORT.md",
+          97610,
+          "2c5feb0ba0452021f1a80fe204e4500f50290bc39783f02e227616a35deaeb28"
+        ],
+        [
+          "notes/global_4f20805d/GAPS.md",
+          70388,
+          "354855c9badff095357434a99c6ebc0a5df6cb522f169843c1f24d0c64862323"
+        ],
+        [
+          "notes/held_and_free_shell_measurement_tables_4f20805d.md",
+          42329,
+          "dfb88511ef445997e0b40a8117e1fd97aeab39388f9fb517b14feee3df3a3ac2"
+        ]
+      ]
+    },
+    "q268opPublished": {
+      "commit": "a5157997459b019b5860146eb6f316721ff2ddce",
+      "parent": "16c74d3a6350080cce42c1397bd8342c09452990",
+      "root": "e5888350366a0d931053e8dd2ad0a4c5758dd0af",
+      "B": "18af38a4a9e3ca9a2c2ef7c8a92e23b84bf8eaa7",
+      "priorB": "00c07639f86da9031df2c7d4b675937d2c7e4fec",
+      "before": 199801925,
+      "bytes": 199069710,
+      "net": 732215,
+      "files": 38
+    },
+    "q266R66Request": {
+      "mode": "single_job_rerun_on_independent_rules_anchor",
+      "requested_utc": "2026-12-06 11:03:59 UTC",
+      "previous_job_id": 146049215680,
+      "ok": true,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Action completed."
+          }
+        ],
+        "structuredContent": {
+          "success": true
+        },
+        "isError": false
+      }
+    }
+  },
+  "rule66": {
+    "cp": {
+      "c": "09bec9ea14fe8e482c79b738afe74f37542e0459",
+      "tree": "3aef072f15535feb2074a75d756f81ffd6ea5a32",
+      "inputs": [
+        [
+          "results/source_receipts/rules_refresh_round66_original_4f20805d.json",
+          1548,
+          "068c4eb84f9ee4b515b39412cc248546021050b8dd56c988023aacbc44fe2b37"
+        ],
+        [
+          "results/source_receipts/rules_refresh_round66_artifact_4f20805d.json",
+          2299,
+          "fa9a41827ac40fac1a27134316f851013a8f3d0763f94a185ec151d94e625f93"
+        ]
+      ]
+    },
+    "info": {
+      "round": 66,
+      "run_id": 47601112973,
+      "run_number": 239,
+      "workflow_attempt": 15,
+      "workflow_head": "8c3bb56f5640536142b9b7def636ff35e03fa6af",
+      "case": "rules-refresh",
+      "previous_round": {
+        "source_commit": "7484f2b0e619c4fc0703b4d417b7f6d6e457aa4a",
+        "artifact_path": "results/source_receipts/rules_refresh_round65_artifact_4f20805d.json",
+        "artifact_sha256": "442735c14d4845177302df1e54012bd55ff4a6c2cd2d6aef05c294c3c2de889f",
+        "original_result_path": "results/source_receipts/rules_refresh_round65_original_4f20805d.json",
+        "original_result_sha256": "48a2fc2ed4f49431c09dbaf8eb21cd92ee03d069af2f41e928859fd2d9bc7aba"
+      },
+      "completed_job_id": 146057593530,
+      "job": {
+        "name": "rules-refresh",
+        "started_utc": "2026-12-06T11:04:08Z",
+        "completed_utc": "2026-12-06T11:09:21Z",
+        "conclusion": "success"
+      },
+      "all_pulls_completed": true,
+      "completed_utc": {
+        "Rogerhu12/math-research-public": "2026-12-06T11:09:02.888857+00:00",
+        "Rogerhu12/math-research": "2026-12-06T11:09:06.677966+00:00"
+      },
+      "interval_since_previous_actual_pull_seconds": {
+        "Rogerhu12/math-research-public": 1848.035572,
+        "Rogerhu12/math-research": 1848.822501
+      },
+      "root_readmes_match_previous": true,
+      "public_topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+      "request": {
+        "mode": "single_job_rerun_on_independent_rules_anchor",
+        "requested_utc": "2026-12-06 11:03:59 UTC",
+        "previous_job_id": 146049215680
+      },
+      "artifact": {
+        "id": 15985020469,
+        "name": "q151-extension-47601112973-15-rules-refresh",
+        "bytes": 3195,
+        "sha256": "d749b24d94c1531d691e96def9fa246a564913bb3d22a1b067eebbe07b4be1a6",
+        "member": "rules.json"
+      },
+      "verbatim_result": {
+        "path": "results/source_receipts/rules_refresh_round66_original_4f20805d.json",
+        "bytes": 1548,
+        "sha256": "068c4eb84f9ee4b515b39412cc248546021050b8dd56c988023aacbc44fe2b37",
+        "git_blob": "be2f208ac3d2638b6645a0d74f7b17daf85d05f1"
+      },
+      "mirrored_manifest": {
+        "path": "results/runs/47601112973/extension-15-rules-refresh/run.json",
+        "bytes": 1562,
+        "sha256": "59c3e9d4963e72eb735bd2b97ba44f264c011a9b9123748c51da862bb93a3b1e",
+        "blob": "ccac677595f85eceb25e50ebe254762dc4345ba7",
+        "source_commit": "c902b747bcc49e59cfdf0be439661462670d6885"
+      }
+    },
+    "target": "results/source_receipts/rules_refresh_round66_artifact_4f20805d.json"
+  },
+  "next_rules": {
+    "round": 67,
+    "desired_trigger_utc": "2026-12-06 11:34:00 UTC",
+    "job_id": 146057593530,
+    "scheduled_cell": "g15:765",
+    "source_ownership": "Stop background once cancelled. Check q269R67Request before rerun."
+  },
+  "operational_restore": {
+    "source": "b22851f7593678a5af9deacfd32867e122ade19c",
+    "script": "scripts/restore_archived_run_manifests_4f20805d.py",
+    "group_catalogs": [
+      {
+        "name": "archived_completed_265_reference_copies_4f20805d.json",
+        "path": "results/source_receipts/archived_completed_265_reference_copies_4f20805d.json",
+        "sha256": "09db3cca3647a969ed7769559cb4787dbcf892e07c076b80570315d14fcbe9c2",
+        "bytes": 80187
+      },
+      {
+        "name": "archived_completed_265_transactions_4f20805d.json",
+        "path": "results/source_receipts/archived_completed_265_transactions_4f20805d.json",
+        "sha256": "9ddec72fb25f24b60b0e8ecf57d09f7e3c61a3efbed6fd6db78624b2d34906c2",
+        "bytes": 4838
+      }
+    ]
+  },
+  "live_root": {
+    "last_published": "4472084f429e94ec09963f132da18626b1efafa7",
+    "latest_capacity": {
+      "commit": "a5157997459b019b5860146eb6f316721ff2ddce",
+      "parent": "16c74d3a6350080cce42c1397bd8342c09452990",
+      "root": "e5888350366a0d931053e8dd2ad0a4c5758dd0af",
+      "B": "18af38a4a9e3ca9a2c2ef7c8a92e23b84bf8eaa7",
+      "priorB": "00c07639f86da9031df2c7d4b675937d2c7e4fec",
+      "before": 199801925,
+      "bytes": 199069710,
+      "net": 732215,
+      "files": 38
+    }
+  },
+  "numerical_sources": {
+    "contact_525_source": "07a6ab863b0139c600bd668e0410a5631b4e7964",
+    "eight_search_publication": "6a9000cb50608d10147593da4434af441f179d25",
+    "h90_publication": "7536ea1550de69a01ba41911d04004a0323db783"
+  },
+  "helpers": {
+    "H": "()=>{const sha=function sha256Utf8(input){\n const s=unescape(encodeURIComponent(input)),w=[],H=[],K=[];let prime=2;\n const frac=x=>(x-Math.floor(x))*4294967296|0;\n while(K.length<64){let ok=true;for(let d=2;d*d<=prime;d++)if(prime%d===0){ok=false;break;}if(ok){if(H.length<8)H.push(frac(Math.sqrt(prime)));K.push(frac(Math.cbrt(prime)));}prime++;}\n for(let i=0;i<s.length;i++)w[i>>2]=(w[i>>2]||0)|(s.charCodeAt(i)<<(24-8*(i%4)));\n w[s.length>>2]=(w[s.length>>2]||0)|(0x80<<(24-8*(s.length%4)));\n const n=((s.length+9+63)>>6)*16;while(w.length<n)w.push(0);w[n-2]=Math.floor(s.length/536870912);w[n-1]=(s.length*8)|0;\n const ro=(x,n)=>(x>>>n)|(x<<(32-n));\n for(let off=0;off<n;off+=16){const W=w.slice(off,off+16);for(let i=16;i<64;i++){const x=W[i-15],y=W[i-2];W[i]=((ro(y,17)^ro(y,19)^(y>>>10))+W[i-7]+(ro(x,7)^ro(x,18)^(x>>>3))+W[i-16])|0;}\n let[a,b,c,d,e,f,g,h]=H;for(let i=0;i<64;i++){const t1=(h+(ro(e,6)^ro(e,11)^ro(e,25))+((e&f)^(~e&g))+K[i]+W[i])|0,t2=((ro(a,2)^ro(a,13)^ro(a,22))+((a&b)^(a&c)^(b&c)))|0;h=g;g=f;f=e;e=(d+t1)|0;d=c;c=b;b=a;a=(t1+t2)|0;}\n const v=[a,b,c,d,e,f,g,h];for(let i=0;i<8;i++)H[i]=(H[i]+v[i])|0;\n }return H.map(x=>(x>>>0).toString(16).padStart(8,\"0\")).join(\"\");\n},sha1=function sha1Utf8(input){\n const s=unescape(encodeURIComponent(input)),w=[],H=[0x67452301,0xefcdab89,0x98badcfe,0x10325476,0xc3d2e1f0],rot=(x,n)=>(x<<n)|(x>>>(32-n));\n for(let i=0;i<s.length;i++)w[i>>2]=(w[i>>2]||0)|(s.charCodeAt(i)<<(24-8*(i%4)));\n w[s.length>>2]=(w[s.length>>2]||0)|(0x80<<(24-8*(s.length%4)));const n=((s.length+72)>>6)*16;while(w.length<n)w.push(0);w[n-2]=Math.floor(s.length/536870912);w[n-1]=(s.length*8)|0;\n for(let p=0;p<n;p+=16){const W=w.slice(p,p+16);for(let t=16;t<80;t++)W[t]=rot(W[t-3]^W[t-8]^W[t-14]^W[t-16],1);let[a,b,c,d,e]=H;for(let t=0;t<80;t++){const f=t<20?(b&c)|(~b&d):t<40?b^c^d:t<60?(b&c)|(b&d)|(c&d):b^c^d;const k=t<20?0x5a827999:t<40?0x6ed9eba1:t<60?0x8f1bbcdc:0xca62c1d6;const tmp=(rot(a,5)+f+e+k+W[t])|0;e=d;d=c;c=rot(b,30);b=a;a=tmp;}for(let i=0,v=[a,b,c,d,e];i<5;i++)H[i]=(H[i]+v[i])|0;}return H.map(x=>(x>>>0).toString(16).padStart(8,\"0\")).join(\"\");\n},bytes=s=>unescape(encodeURIComponent(s)).length,git=s=>sha1('blob '+bytes(s)+'\\0'+s);return {sha,sha1,git,bytes}}",
+    "getFn": "async(path)=>{const a=await tools.mcp__codex_apps__github_fetch({url:'https://api.github.com/repos/'+load('r')+path});if(a.isError)throw Error(a.content[0].text.slice(0,400));const d=a.structuredContent||JSON.parse(a.content[0].text);return typeof d.content==='string'?JSON.parse(d.content):d}",
+    "filefn": "async(p,ref)=>{const r=await tools.mcp__codex_apps__github_fetch_file({repository_full_name:load('r'),path:load('b')+p,ref});if(r.isError)throw Error(r.content[0].text.slice(0,300));return r.structuredContent||JSON.parse(r.content[0].text)}",
+    "treeFn": "async function(sha){let x=load('tree:'+sha);if(x)return x;const g=eval('('+load('getFn')+')');x=(await g('/git/trees/'+sha)).tree;store('tree:'+sha,x);return x}",
+    "subtreeFn": "async function(root,path){let sha=root;const tree=eval('('+load('treeFn')+')');for(const p of path.split('/').filter(Boolean)){const item=(await tree(sha)).find(v=>v.path===p);if(!item)return null;sha=item.sha;}return sha}",
+    "Bdelta3": "async function delta(start,end){const raw=eval('('+load('getFn')+')'); let active=0;const queue=[];const limit=async(fun)=>{if(active>=3)await new Promise(y=>queue.push(y));active++;try{return await fun()}finally{active--;queue.shift()?.()}};const g=(p)=>limit(()=>raw(p));const tree=async(s)=>{const old=load('tree:'+s);if(old)return old;const t=(await g('/git/trees/'+s)).tree;store('tree:'+s,t);return t};let rows=[];\n const enumerate=async(t,prefix,sign)=>{let z=load('rtd:'+t);if(!z){const j=await g('/git/trees/'+t+'?recursive=1');if(j.truncated)throw Error('truncated new change');z=j.tree.filter(v=>v.type==='blob');store('rtd:'+t,z);}return z.map(x=>({path:prefix+'/'+x.path,pre:sign<0?x:null,post:sign>0?x:null}));};\n const walk=async(a,b,prefix)=>{if(a===b)return [];if(!a)return enumerate(b,prefix,1);if(!b)return enumerate(a,prefix,-1);\n const [aa,bb]=await Promise.all([tree(a),tree(b)]),om=new Map(aa.map(v=>[v.path,v])),nm=new Map(bb.map(v=>[v.path,v]));const sub=[];\n for(const key of new Set([...om.keys(),...nm.keys()])){const x=om.get(key),y=nm.get(key),p=prefix?prefix+'/'+key:key;\n if(x?.sha===y?.sha&&x?.mode===y?.mode)continue;\n if(x?.type==='tree'&&y?.type==='tree'){sub.push(walk(x.sha,y.sha,p));continue;}\n if(x?.type==='tree')sub.push(enumerate(x.sha,p,-1));if(y?.type==='tree')sub.push(enumerate(y.sha,p,1));\n if((x&&x.type!=='tree')||(y&&y.type!=='tree'))sub.push([{path:p,pre:x?.type==='blob'?x:null,post:y?.type==='blob'?y:null}]);}return (await Promise.all(sub)).flat();};\n return await walk(start,end,'');\n}",
+    "q263warmRunTrees": "async function warmRunTrees(B, files) {\n  const gt=eval('('+load('getFn')+')'),tree=eval('('+load('treeFn')+')'),sb=eval('('+load('subtreeFn')+')');\n  const runs=await sb(B,'results/runs'),list=await tree(runs),jobs={};for (const p of files){const parts=p.split('/');if(parts[0]!=='results'||parts[1]!=='runs')continue;(jobs[parts[2]]??=[]).push(parts.slice(3));}\n  const unknown=Object.entries(jobs).map(([run,paths])=>[list.find(v=>v.path===run)?.sha,paths]).filter(([sha,paths])=>sha&&paths.some(parts=>{let id=sha;for(let i=0;i<parts.length;i++){let t=load('tree:'+id);if(!t)return true;\n  if(i!==parts.length-1){let row=t.find(x=>x.path===parts[i]);if(!row)return false;id=row.sha;}}return false;}));let n=0,count=0;\n  async function worker(){while(n<unknown.length){const [sha]=unknown[n++],all=await gt('/git/trees/'+sha+'?recursive=1');if(all.truncated)throw Error('truncated run Git tree');const dirs={'':sha},groups={'':[]};for(const row of all.tree){const i=row.path.lastIndexOf('/'),parent=row.path.slice(0,i===-1?0:i),name=row.path.slice(i+1);(groups[parent]??=[]).push({...row,path:name});if(row.type==='tree'){dirs[row.path]=row.sha;groups[row.path]??=[];}}for(const [dir,arr] of Object.entries(groups))store('tree:'+dirs[dir],arr);store('rtd:'+sha,all.tree.filter(v=>v.type==='blob'));count++;}}\n  const outcomes=await Promise.allSettled([worker(),worker(),worker()]);for(const q of outcomes)if(q.status==='rejected')throw q.reason;return count;\n}",
+    "q266opPublish": "async function publishEarlyCapacity(ready,baseline){\n const r=load('r'),b=load('b'),h=eval('('+load('H')+')')(),g=eval('('+load('getFn')+')'),sb=eval('('+load('subtreeFn')+')'),tr=eval('('+load('treeFn')+')'),diff=eval('('+load('Bdelta3')+')'),ok=z=>{if(z.isError)throw Error(z.content[0]?.text||'GitHub call failed');return z.structuredContent||JSON.parse(z.content[0].text)};\n const entries=[];\n for(const [path,body] of Object.entries(ready.files)){\n  const id=h.git(body);if(h.bytes(body)>=100000)throw Error('Large generated text '+path);\n  entries.push({path:b+path,mode:'100644',type:'blob',sha:id});\n }\n const receiptPaths=new Set(ready.catalogs.map(x=>x.path)),warm=eval('('+load('q263warmRunTrees')+')');\n for(let i=0;i<4;i++){\n  const head=(await g('/git/ref/heads/main')).object.sha,root=(await g('/git/commits/'+head)).tree.sha,B=await sb(root,b),delta=await diff(baseline.B,B),current=baseline.bytes+delta.reduce((n,x)=>n+(x.post?.size||0)-(x.pre?.size||0),0);\n  const canonical = new Map(ready.registry.files.filter(e=>e.retained_regular_path).map(e=>[e.retained_regular_path,e]));\n  await warm(B,[...Object.keys(ready.files),...canonical.keys()]);\n  for(const [path,e] of canonical){\n    const parts=path.split('/'), dir=await sb(B,parts.slice(0,-1).join('/')), m=(await tr(dir)).find(x=>x.path===parts.at(-1));\n    if(!m || m.mode!=='100644' || m.sha!==e.git_blob || m.size!==e.bytes || path in ready.files)throw Error('Retained same-byte source changed: '+path);\n  }\n  let net=0;const expected=new Map(ready.registry.files.map(x=>[x.path,x]));\n  for(const ent of entries){\n   const path=ent.path.slice(b.length),parts=path.split('/'),dir=await sb(B,parts.slice(0,-1).join('/')),meta=(await tr(dir)).find(x=>x.path===parts.at(-1)),newsize=h.bytes(ready.files[path]);\n   if(receiptPaths.has(path)&&meta)throw Error('Catalog already present, check publication');\n   if(path===ready.restore&&(!meta||meta.sha!==ready.expected_restore_git||meta.mode!=='100644'))throw Error('Changed shared restorer; rebase the exact delta onto current body');\n   const e=expected.get(path);if(e&&(!meta||meta.sha!==e.git_blob||meta.size!==e.bytes||meta.mode!=='100644'))throw Error('Source changed '+path);\n   net+=(meta?.size||0)-newsize;\n  }\n  if(net!==ready.net||current-net>=200000000)throw Error('Capacity calculation '+current+'/'+net);\n  const tree=ok(await tools.mcp__codex_apps__github_create_tree({repository_full_name:r,base_tree_sha:root,tree_elements:entries.map(e=>({path:e.path,mode:e.mode,type:e.type,content:ready.files[e.path.slice(b.length)]}))}));\n  const proposedB=await sb(tree.sha,b);await warm(proposedB,Object.keys(ready.files));const proposed=await diff(B,proposedB);\n  if(proposed.length!==entries.length||proposed.some(x=>!entries.some(e=>e.path===b+x.path&&e.sha===x.post?.sha&&e.mode===x.post?.mode))||proposed.reduce((n,x)=>n+(x.pre?.size||0)-(x.post?.size||0),0)!==net)throw Error('Unpublished tree includes a different file, mode or byte count');\n  const c=ok(await tools.mcp__codex_apps__github_create_commit({repository_full_name:r,parent_sha:head,tree_sha:tree.sha,message:'Restore identical reference copies and completed publication receipts from their signed Git sources'})),lease=await tools.mcp__codex_apps__github_update_ref({repository_full_name:r,branch_name:'main',sha:c.sha,expected_sha:head,force:false});\n  if(lease.isError){const latest=(await g('/git/ref/heads/main')).object.sha;if(latest===head)throw Error(lease.content[0].text.slice(0,350));if(latest!==c.sha)continue;}\n  const nB=await sb(tree.sha,b),changed=await diff(B,nB);\n  if(changed.length!==entries.length||changed.some(x=>!entries.some(e=>e.path===b+x.path&&e.sha===x.post?.sha))||changed.reduce((n,x)=>n+(x.pre?.size||0)-(x.post?.size||0),0)!==net)throw Error('Published tree scope or byte count');\n  const val={commit:c.sha,parent:head,root:tree.sha,B:nB,priorB:B,before:current,bytes:current-net,net,files:entries.length};\n  store('q266opPublished',val);return val;\n }\n throw Error('Concurrent publications; retain prepared blobs and retry on fresh head');\n}",
+    "receiveRulesStream": "async function receiveRulesStream(round,run,attempt,previousRef,parentPath,request,extra={}) {\nconst g=eval('('+load('getFn')+')'),read=eval('('+load('filefn')+')'),h=eval('('+load('H')+')')(),r=load('r'),path='results/runs/'+run+'/extension-'+attempt+'-rules-refresh/',base='results/source_receipts/rules_refresh_round'+round+'_',name='q151-extension-'+run+'-'+attempt+'-rules-refresh';\nconst tasks=[()=>read(parentPath,previousRef),()=>g('/actions/runs/'+run+'/attempts/'+attempt+'/jobs'),()=>g('/actions/runs/'+run+'/artifacts?name='+name),()=>g('/commits?path='+encodeURIComponent(load('b')+path+'output/rules.json')+'&per_page=1')];\nconst got=[];for(let i=0;i<tasks.length;i+=3)got.push(...await Promise.allSettled(tasks.slice(i,i+3).map(run=>run())));for(const x of got)if(x.status==='rejected')throw x.reason;\nconst [prior,js,arts,listing]=got.map(x=>x.value),old=JSON.parse(prior.content),rules=js.jobs.find(z=>z.name==='rules-refresh'),art=arts.artifacts?.find(z=>z.name===name),ref=listing[0]?.sha;if(!art||art.expired||!ref||!rules||rules.conclusion!=='success')return {pending:true,job:rules&&[rules.id,rules.status,rules.conclusion],archive:art?.id,source:ref};\nconst [mf,rf,rw]=await Promise.all([read(path+'run.json',ref),read(path+'output/rules.json',ref),g('/actions/runs/'+run)]);const m=JSON.parse(mf.content),v=JSON.parse(rf.content),repos=v.repositories,expect=[r,'Rogerhu12/math-research'];if(m.attempt!==String(attempt)||!v.all_pulls_completed||rw.head_sha!==rules.head_sha||m.source_sha!==rules.head_sha||v.source_sha!==m.source_sha||m.job?.script!=='rules_pull_private_sparse_index_4f20805d.py'||m.job?.name!=='rules-refresh'||JSON.stringify(m.job?.args)!==JSON.stringify(['--work','{grid}/rules-checkout','--out','{out}/rules.json'])||m.script_sha256!=='b815923d1b64a96b2d15e56ee15005c1ae2629fed1610de4f973d5d34cbd52f0'||String(m.run_id)!==String(run)||repos.length!==2||expect.some(n=>repos.filter(x=>x.repository===n&&x.status==='actual_pull_completed').length!==1)||m.outputs['rules.json'].bytes!==h.bytes(rf.content)||m.outputs['rules.json'].sha256!==h.sha(rf.content)||!Number.isInteger(art.size_in_bytes)||!/^sha256:[0-9a-f]{64}$/.test(art.digest))throw Error('Changed rules or original provenance');\nconst us=s=>BigInt(Date.parse(s))*1000n+BigInt((s.match(/\\.(\\d+)/)?.[1]||'').padEnd(6,'0').slice(3,6)||0),all=Object.fromEntries(repos.map(row=>[row.repository,row.completed_utc]));const n=Object.fromEntries(repos.map(row=>[row.repository,Number(us(row.completed_utc)-us(old.completed_utc[row.repository]))/1e6]));if(Object.values(n).some(s=>s<=0))throw Error('Non-increasing real pull time');\nconst info={round,run_id:run,run_number:rw.run_number,workflow_attempt:attempt,workflow_head:m.source_sha,case:'rules-refresh',previous_round:{source_commit:previousRef,artifact_path:parentPath,artifact_sha256:h.sha(prior.content),original_result_path:old.verbatim_result.path,original_result_sha256:old.verbatim_result.sha256},completed_job_id:rules.id,job:{name:rules.name,started_utc:rules.started_at,completed_utc:rules.completed_at,conclusion:rules.conclusion},all_pulls_completed:true,completed_utc:all,interval_since_previous_actual_pull_seconds:n,root_readmes_match_previous:repos.every(z=>z.root_matches_last_read),public_topic_readme:repos.find(z=>z.repository===r).topic_readme_blob,request,artifact:{id:art.id,name:art.name,bytes:art.size_in_bytes,sha256:art.digest.slice(7),member:'rules.json'},verbatim_result:{path:base+'original_4f20805d.json',bytes:h.bytes(rf.content),sha256:h.sha(rf.content),git_blob:rf.sha},mirrored_manifest:{path:path+'run.json',bytes:h.bytes(mf.content),sha256:h.sha(mf.content),blob:mf.sha,source_commit:ref},...extra};\nconst target=base+'artifact_4f20805d.json';const cp=await eval('('+load('checkpointFn')+')')(ref,{[info.verbatim_result.path]:rf.content,[target]:JSON.stringify(info,null,2)+'\\n'},'real-two-repository-pulls-round-'+round,'Record both actual repository pulls at refresh '+round);return{cp,info,target};\n}",
+    "checkpointFn": "async(ref,files,branch,message)=>{const r=load('r'),b=load('b'),get=eval('('+load('getFn')+')'),h=eval('('+load('H')+')')(),ok=a=>{if(a.isError)throw Error(a.content[0].text.slice(0,500));return a.structuredContent||JSON.parse(a.content[0].text)},parent=await get('/git/commits/'+ref),entries=[];for(const [path,content]of Object.entries(files)){if(h.bytes(content)>=100000)throw Error(path+' exceeds text limit');const obj=ok(await tools.mcp__codex_apps__github_create_blob({repository_full_name:r,encoding:'utf-8',content}));if(obj.sha!==h.git(content))throw Error('Git blob mismatch at '+path);entries.push({path:b+path,mode:'100644',type:'blob',sha:obj.sha})}const t=ok(await tools.mcp__codex_apps__github_create_tree({repository_full_name:r,base_tree_sha:parent.tree.sha,tree_elements:entries})),c=ok(await tools.mcp__codex_apps__github_create_commit({repository_full_name:r,parent_sha:ref,tree_sha:t.sha,message}));ok(await tools.mcp__codex_apps__github_create_branch({repository_full_name:r,branch_name:'checkpoint/mech-q151-4f20805d-'+branch,sha:c.sha}));return {c:c.sha,tree:t.sha,inputs:Object.entries(files).map(([k,v])=>[k,h.bytes(v),h.sha(v)])}}"
+  }
+}
