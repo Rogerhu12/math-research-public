@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "run_id": 47614250459,
+    "job_id": 145971426584,
+    "source_commit": "460ebe63966488ed027fbacdf6db767be6af47b7",
+    "archive_id": 15982293890,
+    "archive_name": "q151-extension-47614250459-1-H020-30-same-source-fixed-curve-after-two-accepted-valley-neighbors",
+    "archive_bytes": 217708375,
+    "archive_sha256": "1a919a36aac824f9a56a459595d42d876b36b85db747358f8918abf0d5cd9355"
+  },
+  "sources": {
+    "prior": {
+      "ref": "404f1f769df519102419edda9db60f7c885cc97e",
+      "path": "results/runs/47588027423/extension-1-H020-30-fixed-curve-actual-fields-own-3045-material-space/output/H020_30_actual_fixed_curve_material_comparison.json",
+      "bytes": 8293,
+      "sha256": "5f84390210adaac91565ba1b326a01216702f87e68a167fb2b4a8305a04f4461"
+    },
+    "original": {
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "path": "results/runs/47136847566/extension-1-H150-L2-actual-fixed-full-a30-45-60-90/output/points/H150_h020-a30-i00/point_result.json",
+      "bytes": 10632,
+      "sha256": "c8469778ebf7dfe2a3c01ced0b3dff118c94d6bafaf1f22a3ab5735d5e989f9d"
+    },
+    "manifest": {
+      "ref": "a30c8719a65dfa5ef0b194258480911f4054a77b",
+      "path": "results/runs/47614250459/extension-1-H020-30-same-source-fixed-curve-after-two-accepted-valley-neighbors/run.json",
+      "bytes": 72248,
+      "sha256": "b4474872ea9ffe3307c79cf3f7440ce33f7f87ca57357372995268bf74a01f06"
+    },
+    "summary": {
+      "ref": "a30c8719a65dfa5ef0b194258480911f4054a77b",
+      "path": "results/runs/47614250459/extension-1-H020-30-same-source-fixed-curve-after-two-accepted-valley-neighbors/output/H020_30_actual_fixed_curve_material_comparison.json",
+      "bytes": 10740,
+      "sha256": "df54aec09c5050933a9d02d7a8e4806c515628bc16e23950f0475a72293e7459"
+    },
+    "identity": {
+      "ref": "a30c8719a65dfa5ef0b194258480911f4054a77b",
+      "path": "results/runs/47614250459/extension-1-H020-30-same-source-fixed-curve-after-two-accepted-valley-neighbors/output/curve_identity.json",
+      "bytes": 10155,
+      "sha256": "174a714536ab6c395cc59a99266c704de939723e62f8e3c2c963f93da249d974"
+    },
+    "response": {
+      "ref": "a30c8719a65dfa5ef0b194258480911f4054a77b",
+      "path": "results/runs/47614250459/extension-1-H020-30-same-source-fixed-curve-after-two-accepted-valley-neighbors/output/fields/i00/material_midpoint_responses.json",
+      "bytes": 21499,
+      "sha256": "6b5407d8b71261ea31165dd8cb43ffcc9afdc09067b209e862b0a815173361bb"
+    },
+    "next": {
+      "ref": "a30c8719a65dfa5ef0b194258480911f4054a77b",
+      "path": "results/runs/47614250459/extension-1-H020-30-same-source-fixed-curve-after-two-accepted-valley-neighbors/output/fields/i01/correction/progress.json",
+      "bytes": 10127,
+      "sha256": "b165a25c127622c1e144d9924051ae11fdb194ecc6fce3e45257dd683902eab6"
+    },
+    "stop": {
+      "ref": "a30c8719a65dfa5ef0b194258480911f4054a77b",
+      "path": "results/runs/47614250459/extension-1-H020-30-same-source-fixed-curve-after-two-accepted-valley-neighbors/output/incomplete.json",
+      "bytes": 204,
+      "sha256": "8c771bb6703dccbaffa375df16f0b7cd74d72cbe5a33ded30a6aee06de4b328c"
+    }
+  }
+}
