@@ -1,0 +1,40 @@
+{
+  "reader": "c419e717768d93e058b484346840069802e7c0fdc4ff84f221764bec561cab65",
+  "held_reader": "e479e91f2e5114715c1bf8cfbadab2f895ab155d1a66580679cefef65ea59ef9",
+  "high_source_reader": "f0f967a3db418324ac89872cc7213355817376e24c70f340008c66ad679985ee",
+  "previous_same_control": [
+    "results/source_receipts/contact_H060_fixed_free_out80_chronological_and_local_source_responses_4f20805d.json",
+    "331ca2de7d224dfdde31bd11433841798e0eda8a24e9fcdebf4f028fe5029cb6"
+  ],
+  "previous_inventory": [
+    "results/source_receipts/sixteen_grip_load_bounds_with_actual_568_controls_4f20805d.json",
+    "b4f71d128f58f1621d687af0d3115455524a061b5479b4177dfef4c8e6763bc2"
+  ],
+  "physical": {
+    "archive": {
+      "run_id": 47632287468,
+      "job_id": 146027390582,
+      "source_commit": "c19402d15808d61214b04e4561312ed516f8e82a",
+      "archive_id": 15990738524,
+      "archive_bytes": 134660299,
+      "archive_sha256": "1119760174425d46fb5f2d9ebce1e002b989a4baa23b097b925db6fa60f94d36",
+      "archive_name": "q151-extension-47632287468-1-contact-H060-fixed-free-from-latest-238-high-order-field-to-first-return"
+    },
+    "worker": [
+      "scripts/contact_H060_4131_continue_from_signed_latest_measured_history_4f20805d.py",
+      "7adca8b451e02afd7bff17489e0ff3ca7c5cac0cbd19c21d25eb5cd09cf37aaf"
+    ],
+    "registration": [
+      "parameters/contact_H060_4131_from_last_actual_238_held_chronological_field_4f20805d.json",
+      "63284e4bb52515e737b3be718c76e68981b0b8ec90cfec705805ef01f305bac2"
+    ],
+    "job": [
+      "parameters/contact_H060_4131_from_last_actual_238_held_chronological_field_4f20805d_job.json",
+      "ad6e2b272b3af607b6c69b9f06e73656e9494c1f1d6fc14df3d393dbca99d1d6"
+    ],
+    "accepted14": [
+      "results/contact_H060_fixed_free_215_measured_first_return_through65_4f20805d.json",
+      "67ca571e25e76faee661211d4de9f15e9310f8d6895fcc4c15565d0befb9dde6"
+    ]
+  }
+}

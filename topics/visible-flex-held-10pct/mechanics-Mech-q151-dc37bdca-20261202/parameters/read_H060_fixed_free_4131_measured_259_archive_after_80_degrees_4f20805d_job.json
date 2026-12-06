@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-fixed-free-actual-4131-archive-from-80-degrees",
+  "script": "read_H060_fixed_free_4131_measured_259_archive_after_80_degrees_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_fixed_free_4131_measured_259_archive_after_80_degrees_4f20805d.json",
+    "--plan-sha256",
+    "ce81e613e9edac0e5d2f8f7f0cf5f1b52fea66315796447789fb0f4ab2047281",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}
