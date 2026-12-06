@@ -1,0 +1,113 @@
+{
+  "previous": {
+    "commit": "e9566c4e0bab53e5ca12f379ae27fbdd664bf56e",
+    "path": "notes/amplitude_measured_folds_and_3009_controls_runtime_checkpoint_4f20805d.json"
+  },
+  "utc": "2026-12-06 11:59:21 UTC",
+  "register": {
+    "H010_30_selected_4_5": [
+      "6499f78f872c0d298991cc67c6cbc7a40a60c1c9",
+      "checkpoint/mech-q151-4f20805d-h010-a30-two-peaks-physical-progress",
+      [
+        [
+          "scripts/amplitude_H010_fixed30_two_original_interior_peak_controls_4f20805d.py",
+          6781,
+          "55d4f578e16b3a662fa004a1a3f6b9a8056549f69a2f3b0defffcf60ce706cc8"
+        ],
+        [
+          "parameters/amplitude_H010_fixed30_two_original_interior_peak_controls_4f20805d.json",
+          4999,
+          "1389c3bac3972c6713ce25c4ef730898c0f86d5969f3ad839049fb346ea18378"
+        ],
+        [
+          "parameters/amplitude_H010_fixed30_two_original_interior_peak_controls_4f20805d_job.json",
+          517,
+          "1ce6cca0fe61585aeeaac89793ebceb616b40c07a81f00d768a11310949694fb"
+        ]
+      ]
+    ],
+    "H020_30_selected_i4": "e575028e8eff1b4d8b266a9f075ee08df67960e8",
+    "a60_two_measured_roots": [
+      "712199f5ac31ff130f70fef748f212839982f584",
+      "checkpoint/mech-q151-4f20805d-a60-m11-actual-two-affine-roots",
+      [
+        [
+          "scripts/receive_a60_M11_connected_affine_well_saddle_and_measured_barrier_4f20805d.mjs",
+          11817,
+          "5534fc35509c3ad07d4632abd17cbbffdb118066795c2ce4474b74bef4440b28"
+        ],
+        [
+          "parameters/a60_M11_connected_affine_well_saddle_and_measured_barrier_4f20805d.json",
+          3411,
+          "937b9c32abfa4129ccf6bc492e0444362743afc2c08c1540f5eb1ce300e3da2f"
+        ],
+        [
+          "results/source_receipts/a60_M11_connected_affine_well_saddle_and_measured_barrier_4f20805d.json",
+          26789,
+          "304987b1579e23a9c40461d2c09d70573c6cb151390c7fec3cb441e5cf6f32c5"
+        ]
+      ]
+    ],
+    "Q1_to_Q4_selected_controls": [
+      "fecb23b4c73ca05f7104024e940c9cb72b9e01cd",
+      "checkpoint/mech-q151-4f20805d-measured-closure-with-real-a60-barrier",
+      [
+        [
+          "notes/free_shell_measured_peak_controls_and_remaining_windows_4f20805d.md",
+          8969,
+          "9d662e8f455284899a55165462d1868292fcb93f2f98255c7d8430e1b4609e42"
+        ]
+      ]
+    ]
+  },
+  "runs": {
+    "note": "The project publisher is the only scheduler and job poller.",
+    "actual_60M11": [
+      "results/runs/47645186287/extension-1-read-a60-M11-saddle-and-same-branch-minimum-after-original-matrix-replay",
+      "ce941d63dd4a07f73fa64303565a7515b0e9e386"
+    ],
+    "actual_60M11_source": "The two-rule M11 saddle and earlier well were recovered at h=.0019089911941051888, original affine constraint. G5 signed barrier 5.626901393679129e-10 J, 0.2709054401 percent from M9.",
+    "read_original60M9_thin": [
+      "be4412391c0a7897fff79cf9b4cd2ef2c3942865",
+      "checkpoint/mech-q151-4f20805d-a60-m9-thinner-wall-246",
+      [
+        [
+          "scripts/read_a60_M9_original_affine_thin_wall_and_measured_signed_flanks_4f20805d.py",
+          7781,
+          "4fab7a8f2d7556493b8b4b401365318c43ed54ee927ce19cce6a41a8e1c09e03"
+        ],
+        [
+          "parameters/read_a60_M9_original_affine_thin_wall_and_measured_signed_flanks_4f20805d.json",
+          2169,
+          "f37a5ac60cf658250548aff66d9e4d12c8f196cd2c6656212b08256321e89781"
+        ],
+        [
+          "parameters/read_a60_M9_original_affine_thin_wall_and_measured_signed_flanks_4f20805d_job.json",
+          447,
+          "4a6904e61e6dbb962e988cb0e7900f05ae27225c4d315b70a6f2c6c047cd133b"
+        ]
+      ]
+    ],
+    "awaiting_a30_M11_saddle": [
+      47641268183,
+      146056657026,
+      "717ff687"
+    ],
+    "awaiting_M13_90_second_h": {
+      "run": 47645286909,
+      "source_request": "44de7bfb2ec78fb471c7a87f26c778947b5d0449",
+      "original_G5": 537,
+      "total_G5": 556
+    },
+    "M15_root_run_and_job": [
+      47624028778,
+      146001967711
+    ],
+    "M13_local_fold_30": "56be251088869fe77650cf056cb73548179ae4b2",
+    "D150_intermediate": "364b21250fa6b7f21f36aa19e88fafa5799882da"
+  },
+  "reader_draft": {
+    "path": "scripts/read_resumed_M11_30_and_M13_90_saddle_material_fields_4f20805d.py",
+    "status": "Two independent signed archive modes. No completed numerical registration. Bind actual job and artifact after their results arrive."
+  }
+}
