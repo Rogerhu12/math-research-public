@@ -1,5 +1,8 @@
 # results：最近结论与完整历史索引
 
+- [四处真实非解析袖口的两个指定幅度](results/R940-four-smooth-characteristic-perturbations-change-the-entire-saddle-disk-rim-data-on-four-arcs-at-both-prescribed-amplitudes.md)与[可直接求六迹的四张有限 C² 盘](results/R940-four-integrated-cartesian-saddle-disks-have-true-C2-outer-rims-and-a-certified-sub-ppm-metric-on-the-entire-hard-disk.md)。固定原度量的物理细盘已严格达到 .361400 ppm；旧下件至整物的尺寸及跨件转移以其独立有向证为前提。
+- [新径向曲率密度的完整 Goursat 环](results/R940-four-independent-characteristic-traces-give-a-complete-annulus-for-a-prescribed-new-radial-curvature-density-on-the-saddle-disk.md)。四条有号自由特征迹在同一个新负曲率度量上给出完整圆盘，跨抛物圆的必要不等式限制下一个桥段。
+
 - [真实鞍盘在角解析套内连未知径向度量也唯一](results/R940-a-saddle-disk-determines-even-its-unknown-radial-metric-across-every-uniformly-angular-analytic-collar.md)。原圈的法曲率零点定出径向高斯曲率，复条带边缘控制余下二形；无径解析假设。固定有限角带不能精确接到平口。
 
 - [两个宽平孔与整轴内球通道](results/R940-two-eccentrically-widened-horizontal-lids-admit-a-whole-axis-path-of-inner-balls-to-a-moving-saddle-disk-and-strict-hard-size-and-motion-budgets.md)。47618080538 的两套真实硬件有向达标；半径 .4997，全相位六序、初硬径与材料幅同时通过。完整自由桥仍待求。
