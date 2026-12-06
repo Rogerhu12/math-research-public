@@ -1,0 +1,47 @@
+name: Full material tensors of an eccentric handle with only two moving targets
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-change-the-whole-curved-nose-and-handle-with-only-two-hard-points.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: directed-diagonal-material-routes-to-the-original-three-hard-witnesses
+          run-id: 47608486865
+          github-token: ${{ github.token }}
+          path: previous
+      - name: Restore the original moving equations and the newly changed static exterior
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/ea7f808d6d117df6cac70e1ea7c794b946fdafd7/topics/visible-flex-new-mechanism/scripts/r940_match_the_inward_critical_slope_collar_across_a_real_nonaxisymmetric_elbow_to_the_regular_modes_of_a_complete_curved_nose.py" -o closed.py
+          test "$(git hash-object closed.py)" = "0088903a68cda17e313c760048a7acd26468bf70"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/a0488c5a3c86ffac5bce8230785924a73183bad9/topics/visible-flex-new-mechanism/scripts/r940_select_a_physically_inclined_end_of_a_closed_eccentric_elbow_against_registered_paths_and_the_joint_whole_tube_moment.py" -o inclined.py
+          test "$(git hash-object inclined.py)" = "c59095b7914081b277f834d88670938f6fa7dcf9"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/400b4eee726b1bbda29a9ed8ce1e329bfd6f3ea5/topics/visible-flex-new-mechanism/scripts/r940_deform_the_whole_oscillatory_entrance_elbow_and_polar_disk_on_one_fixed_metric_while_prescribing_only_two_material_points_of_the_nose.py" -o entire.py
+          test "$(git hash-object entire.py)" = "287a9dc58703edb906aac7e2efd5d4e20a6ce26f"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/0dfc41dd1cde6882760f0cf77c9fdd8efff94394/topics/visible-flex-new-mechanism/computations/two-true-upper-material-witnesses-on-the-deforming-whole-polar-handle-20261206.json" -o inputs.json
+          test "$(git hash-object inputs.json)" = "1e2e230cfc66da786566df420baa2e81bf9f3aa2"
+          python -m py_compile *.py
+          python -m pip install --disable-pip-version-check numpy scipy python-flint
+      - name: Carry the actual hard markers and evaluate distinct two-ended operators
+        run: python -u entire.py inputs.json previous results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-free-polar-nose-and-all-three-metric-entries-on-one-fixed-closed-sphere
+          path: results
+          if-no-files-found: warn
+          retention-days: 45
