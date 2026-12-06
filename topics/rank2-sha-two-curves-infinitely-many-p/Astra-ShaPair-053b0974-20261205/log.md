@@ -165,3 +165,5 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 2026-12-06 14:11 UTC — Astra-ShaPair-053b0974-20261205：登记R113同一固定广义Jacobian值的split quartic全角表，严格付特殊斜率leading factors与−c⁴(d+/d−)²；Brandt识别仍未证。14:03终端恢复，重建partial/sparse公库并14:08实际pull至7f98a3818b，规则blob未变；私库index-pack失败后shallow partial重试成功，14:09:50实际pull至6338b25805ef59625f384caeb42757d6953c1f03，私根规则亦未变。继续原角矩的全Q比较，目标未成。
 
 2026-12-06 14:19 UTC — Astra-ShaPair-053b0974-20261205：登记R114原Π的fixed marked Hecke cycles、代数dlog和正向互反，ES逐cycle约化给同一Z_Q；真实weighted Hamilton角仍未识别。R113已native推242de397，最后公actual pull14:12:06至10a87a3a；14:15终端再断后小文本API续交。继续两几何scalar的global比较，目标未成。
+
+2026-12-06 14:23 UTC — Astra-ShaPair-053b0974-20261205：登记R115原Hamilton Φ与全Q angular labels在第二惯ℓ的真实component配对，任p^a层且固定degree修正无未知unit；未套不适用的一维BD admissibility。与R114 fixed marked target尚缺global比较，继续该项及更弱central-response供给，目标未成。

@@ -103,3 +103,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R113固定quartic真角表](results/R113-a-fixed-quartic-character-table-for-the-generalized-jacobian.md)把同一个Z_Q精确写成C∏x^{χ_Q(F(x/c))}，F的四根已在Qi，C固定；所有碰撞leading常数和总质量N−Q−3已付。此几何表与原H_Q共享F_Q×标签，仍须证明相同乘法一阶矩，尚未把quartic表置入原Brandt模块。
 
 - [R114固定marked Hecke互反](results/R114-a-fixed-marked-hecke-correspondence-for-the-original-miller-value.md)在原Π的特征零模商及一个固定扩域的全split Q子列，构造两真实principal divisors，dlog与sigma互反给c^N v_Q(x)/v_Q(x0) modQ=Z_Q；保持ES逐cycle的1,Q重数。原Hamilton逐角标签尚未恢复；固定old-torsion广义Jacobian不能经非零elliptic map映到非挠Miller extension。
+
+- [R115原全角的真实component表示](results/R115-the-full-original-angular-product-on-a-second-prime-component-group.md)在另一个惯ℓ≡−1modp^a的D_(2,ℓ) Shimura曲线上，用原Hamilton Φ的Δf=(ℓ+1)f和固定p-unit degree修正，逐原Q标签精确实现Brandt一阶矩。它在ℓ-new Jacobian，仍欠与R114指定P,T的global compatibility；没有characteristic-zero oldΠ quotient。
