@@ -93,3 +93,12 @@ The pinned runtime is Python-flint 0.8.0 at 100-bit precision and NumPy 2.3.5. T
 The hard-diameter enclosure includes the entire stationary lower convex body, the full upper disk and its mandatory inward \(r\)-balls. The all-axis inner-ball path follows the already proved general aperture argument, since \(q\le1\), \(r\le1/2\), \(a\ge2r\) and the new axial interval is nonempty. These facts constrain a future completion; they do not fill the unknown bridge or imply that its balls fit automatically.
 
 The job retains all certified and unresolved boxes, periodic pending-cover checkpoints, both true-floor rim covers, exact cover accounting and the final JSON. A successful workflow exit will count as a positive mathematical certificate only if the final record also has zero unresolved boxes and `passed=true`.
+
+
+## First actual run stopped on a nonfinite endpoint box
+
+Original **47628358711/J146014905299** stopped at its first hard box \((7,3,15,4)\) with an explicit nonfinite-arithmetic exception. It certified **zero** boxes and saved no scientific artifact. It is not a failed geometric window or a positive interval certificate.
+
+The repair evaluates the monotone function \(\sqrt{\max(0,t)}\) separately on the exact directed lower and upper endpoints and then takes their enclosing union. Calling square root directly on an Arb ball formed by max/union can still include a tiny negative lower endpoint after outward radius rounding. The complete finite check remains mandatory. Four actual boundary boxes from the older 100-by-300 cover are diagnosed as a concrete check of that older kernel; its full search and cover are not rerun.
+
+Corrected source **85861fdbc46ce6249f6782ec2fce6fb4151e8146**, configuration **0c2eea408d8525e0b86c9649573e880591ef6610**, workflow **6f9ad8dfede29b93b1ecc551249578dd15ba9148**, unique repair trigger **25abfc3ca794b7a519d6a328a0e6ffb1da5b2d39**. The new input and initial pending cover are now written before scientific iteration. All geometry parameters and proof targets are unchanged. The zero original passed-box count means no paid box result is being recomputed.
