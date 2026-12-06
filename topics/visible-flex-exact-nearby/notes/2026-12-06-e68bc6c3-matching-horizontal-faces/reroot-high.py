@@ -1,4 +1,4 @@
-"""Change only the signed root pressures on a failed high fourth-row overlap."""
+"""Change only the signed root pressures on a failed fourth-row overlap."""
 import concurrent.futures
 import gzip
 import hashlib
@@ -15,13 +15,15 @@ sys.path.insert(0, str(full))
 from payment import signed_root_states
 
 face, encoded = map(int, sys.argv[1:3])
-segment = encoded - 700
-if face != 1 or not 0 <= segment < 32 or sys.argv[3] != "0,1":
+low_wide = 900 <= encoded < 932
+segment = encoded - (900 if low_wide else 700)
+if face != (0 if low_wide else 1) or not 0 <= segment < 32 or sys.argv[3] != "0,1":
     raise ValueError("archived high fourth-row macro required")
 prior = json.loads((here / f"reroot-{face}-{segment}.json").read_text())
-if [(q["face"],q["segment"],q["half"]) for q in prior] != [(1,segment,0),(1,segment,1)]:
+if [(q["face"],q["segment"],q["half"]) for q in prior] != [(face,segment,0),(face,segment,1)]:
     raise ValueError("both previously checked halves required")
-env = dict(os.environ,R422_FREQUENCY="1",R422_MOMENT="2",R422_HIGH_CLEARANCE="1")
+width,slope = (".0000825",".00043") if low_wide else (".0000855",".00042")
+env = dict(os.environ,R422_FREQUENCY=str(face),R422_MOMENT="2",R422_HIGH_CLEARANCE="0" if low_wide else "1",R422_LOW_WIDE_CLEARANCE="1" if low_wide else "0")
 work = pathlib.Path(env["RUNNER_TEMP"]) / f"revised-fourth-{face}-{segment}"
 rows = work / "rows"
 rows.mkdir(parents=True,exist_ok=True)
@@ -50,11 +52,11 @@ for tag,material in zip(("m","zero","p"),knots):
     inner=run(here/"ann-anchor.mjs",material,face,folder).strip().splitlines()[-1]
     root=run(here/"root-anchor.mjs",material,face,folder).strip().splitlines()[-1]
     selected.append([material,inner,root])
-rim=last(run(here/"prices.mjs",work,1))
+rim=last(run(here/"prices.mjs",work,2*face-1))
 if rim["knots"]!=knots or int(rim["signedRimPrice"])<=0:
     raise ValueError("unpaid changed high rim")
 rf=work/"rim.json";put(rf,rim)
-spectrum=last(run(full/"joined-moments.mjs",work,".0000855",rf))
+spectrum=last(run(full/"joined-moments.mjs",work,width,rf))
 for tag in ("zero","m","p"):
     run(high/"side-root-resample.mjs",work,rows,tag)
 Y=json.loads((rows/"material-y.json").read_text())
@@ -68,7 +70,7 @@ def one(p):
     half=p["half"];g=p["geometryKnots"];c=g[1];h=(g[2]-g[0])/2
     tmp=work/str(half);tmp.mkdir(exist_ok=True)
     res=dict(face=face,segment=segment,half=half,geometryKnots=g,trialKnots=knots,selection=selected,trial=trial_hash,
-             baseline=baseline,rim=rim,sigma=[".0000855",".00042"],annularSource=p["job"])
+             baseline=baseline,rim=rim,sigma=[width,slope],annularSource=p["job"])
     try:
         if not (g[0]==c-h and g[2]==c+h and p["trial"]==trial_hash and p["baseline"]==baseline and
                 p["inner"]==[x[1] for x in selected] and p["rimControls"]==rim["controls"]):
@@ -115,8 +117,8 @@ def one(p):
             after=[int(z["scalarGainLower"])-int(c)-area for z,c in zip(sums,corners["required"])]
             a=dict(rings=[old["y1"],old["y2"]],physicalArea=str(area),rawNet=list(map(str,after)))
             if min(after)<=0 and can_correct:
-                config={"mu":f"{mu/1000000:.6f}","e0":".0001","e1":".003","width":".00008550000001",
-                        "slope":".00042","face":face,"knots":knots,"first":corners["k1"],"end":end}
+                config={"mu":f"{mu/1000000:.6f}","e0":".0001","e1":".003","width":width+"000001",
+                        "slope":slope,"face":face,"knots":knots,"first":corners["k1"],"end":end}
                 cfg=tmp/"radial-config.json";put(cfg,config)
                 if correction_fields is None:
                     correction_fields=tmp/"radial-fields.json"
