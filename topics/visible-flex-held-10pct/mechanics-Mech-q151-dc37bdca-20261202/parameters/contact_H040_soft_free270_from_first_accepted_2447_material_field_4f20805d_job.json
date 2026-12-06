@@ -1,0 +1,26 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_soft_free270_three_measured_peaks_next_displacement_space_4f20805d.json",
+    "--plan-sha256",
+    "155753be1085f0772cb763a78116acb871442129940d3474481b88c2b8eab128",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "12000",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H040_soft_free270_from_first_accepted_2447_material_field_4f20805d.json",
+    "--resume-sha256",
+    "80b469ee21a734c051e7acc73a9f356e44b2d1d370f878d5e0586403c9034c88"
+  ],
+  "name": "contact-H040-soft-free270-resume-real-2447-field-and-twelve-windows",
+  "script": "contact_H040_soft_free270_three_measured_peaks_next_displacement_space_4f20805d.py"
+}
