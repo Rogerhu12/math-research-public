@@ -1,0 +1,13 @@
+{
+  "modes": [
+    2,
+    3
+  ],
+  "contrast": 128,
+  "ramp_parts": 64,
+  "depth": 9,
+  "natural_layers": 8,
+  "sources": {
+    "scripts/r940_bound_a_pair_of_clamped_infinitesimal_bendings_on_a_finite_width_thick_revolving_annulus_at_every_dyadic_scale.py": "a72d605b2a54d2cc4c769a36b06caa9ffac3bd45"
+  }
+}
