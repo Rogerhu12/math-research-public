@@ -1,0 +1,8 @@
+{
+  "source_commit": "927861900f77e5cb64cb57f85ec613a8077058fc",
+  "retained_current_manifest": "results/runs/47679276088/extension-1-read-H010-free-30-well-and-H080-resumed-60-and-90-degree-positive-fields/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2265,
+  "tracked_directory_before_bytes": 199662715,
+  "registry_sha256": "552be902a786292b1f6e3e41b8f66520c404bc53413e672679f7baf60ebdeac8"
+}
