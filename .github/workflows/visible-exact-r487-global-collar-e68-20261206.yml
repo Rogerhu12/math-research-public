@@ -1,4 +1,4 @@
-name: Visible exact R495 full material polar carrier residual
+name: Visible exact R500 energy and R495 polar trial on a verified state cache
 on:
   push:
     paths:
@@ -6,8 +6,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: read
 concurrency:
-  group: visible-exact-r495-material-cap-e68-20261206
+  group: visible-exact-r500-cached-physical-e68-20261206
   cancel-in-progress: false
 jobs:
   scalar:
@@ -34,19 +35,61 @@ jobs:
           git rev-parse HEAD
           node --version
           du -sb topics/visible-flex-exact-nearby
-      - name: Evaluate the full material residual of the polar carrier on both final caps
+      - name: Reproduce the physical scalar and check the stored identities
         shell: bash
         run: |
           set -euo pipefail
           task_output="$RUNNER_TEMP/r487-adaptive"
           mkdir -p "$task_output"
-          receipt="2026-12-06-e68bc6c3-R495-material-polar-carrier-observation.json"
-          sync_receipt="2026-12-06-e68bc6c3-R495-material-polar-carrier-ci-sync.json"
+          node --max-old-space-size=5600 topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-build-local-physical-cache.mjs "$task_output" &
+          task_pid=$!
+          trap 'kill "$task_pid" 2>/dev/null || true' EXIT
+          task_last_pull=$(date +%s)
+          while kill -0 "$task_pid" 2>/dev/null; do
+            if [ $(( $(date +%s) - task_last_pull )) -ge 2700 ]; then
+              git pull --rebase origin main
+              test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+              test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+              git rev-parse HEAD
+              task_last_pull=$(date +%s)
+            fi
+            sleep 20
+          done
+          wait "$task_pid"
+          cd "$task_output"
+          sha256sum physical-input.v8 > physical-input.sha256
+      - name: Share the verified temporary cache for additional observers
+        id: shared_cache
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: r487-final-27cddce-86e3bde-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/r487-adaptive/physical-input.v8
+            ${{ runner.temp }}/r487-adaptive/physical-input.sha256
+          retention-days: 1
+          compression-level: 1
+          if-no-files-found: error
+      - name: Price both whole-field observers and publish only their short receipts
+        env:
+          PHYSICAL_ARTIFACT_ID: ${{ steps.shared_cache.outputs.artifact-id }}
+          PHYSICAL_ARTIFACT_NAME: r487-final-27cddce-86e3bde-${{ github.run_id }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          task_output="$RUNNER_TEMP/r487-adaptive"
+          mkdir -p "$task_output"
+          receipts=(2026-12-06-e68bc6c3-R487-final-physical-cache-artifact.json 2026-12-06-e68bc6c3-R500-negative-arrow-receipt.json 2026-12-06-e68bc6c3-R495-cubic-material-polar-observation.json)
+          sync_receipt="2026-12-06-e68bc6c3-R500-cached-physical-ci-sync.json"
           notes="topics/visible-flex-exact-nearby/notes"
           root_rule=b9484a599d60e395cafa7258690df32bca330fc2
           topic_rule=7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
           task_last_pull=$(date +%s)
-          task_last_receipt=""
+          declare -A task_last_receipt=()
+          if [[ -n "$PHYSICAL_ARTIFACT_ID" ]]; then
+            PHYSICAL_ARTIFACT_EXPIRES=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$PHYSICAL_ARTIFACT_ID" --jq .expires_at || true)
+            export PHYSICAL_ARTIFACT_EXPIRES
+          fi
           task_header="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
           sync_rules() {
             git pull --rebase origin main
@@ -62,26 +105,28 @@ jobs:
             node -e 'const fs=require("fs"),cp=require("child_process"),p=process.argv[1],a=fs.existsSync(p)?JSON.parse(fs.readFileSync(p)):[];a.push({time:new Date().toISOString(),head:cp.execSync("git rev-parse HEAD",{encoding:"utf8"}).trim(),rootRule:process.argv[2],topicRule:process.argv[3],run:process.env.GITHUB_RUN_ID});fs.writeFileSync(p,JSON.stringify(a,null,2)+"\n")' "$task_output/$sync_receipt" "$root_rule" "$topic_rule"
           }
           publish_receipt() {
-            test -f "$task_output/$receipt" || return 0
-            new_hash=$(sha256sum "$task_output/$receipt" | cut -d' ' -f1)
-            test "$new_hash" != "$task_last_receipt" || return 0
-            node -e 'const f=require("fs"),x=JSON.parse(f.readFileSync(process.argv[1]));if(!x.status)process.exit(2)' "$task_output/$receipt"
-            sync_rules
-            cp "$task_output/$receipt" "$notes/$receipt"
-            cp "$task_output/$sync_receipt" "$notes/$sync_receipt"
-            test "$(wc -c < "$notes/$receipt")" -lt 100000
-            git add "$notes/$receipt" "$notes/$sync_receipt"
-            if ! git diff --cached --quiet; then
-              git commit -m "Record the R495 full material polar trial observation on the final scalar for run $GITHUB_RUN_ID"
-              until git -c "http.https://github.com/.extraheader=$task_header" push origin main; do
-                sync_rules
-                sleep 15
-              done
-            fi
-            task_last_receipt="$new_hash"
+            for receipt in "${receipts[@]}"; do
+              [[ -f "$task_output/$receipt" ]] || continue
+              new_hash=$(sha256sum "$task_output/$receipt" | cut -d' ' -f1)
+              [[ "$new_hash" != "${task_last_receipt[$receipt]:-}" ]] || continue
+              node -e 'const f=require("fs"),x=JSON.parse(f.readFileSync(process.argv[1]));if(!x.status)process.exit(2)' "$task_output/$receipt"
+              sync_rules
+              cp "$task_output/$receipt" "$notes/$receipt"
+              cp "$task_output/$sync_receipt" "$notes/$sync_receipt"
+              test "$(wc -c < "$notes/$receipt")" -lt 100000
+              git add "$notes/$receipt" "$notes/$sync_receipt"
+              if ! git diff --cached --quiet; then
+                git commit -m "Record $receipt for physical run $GITHUB_RUN_ID"
+                until git -c "http.https://github.com/.extraheader=$task_header" push origin main; do
+                  sync_rules
+                  sleep 15
+                done
+              fi
+              task_last_receipt[$receipt]="$new_hash"
+            done
           }
           sync_rules
-          node --max-old-space-size=5600 "$notes/2026-12-06-e68bc6c3-R495-material-polar-carrier-observer.mjs" "$task_output" &
+          node --max-old-space-size=5600 "$notes/2026-12-06-e68bc6c3-R500-cached-physical-observers.mjs" "$task_output" &
           task_pid=$!
           trap 'kill "$task_pid" 2>/dev/null || true' EXIT
           while kill -0 "$task_pid" 2>/dev/null; do
