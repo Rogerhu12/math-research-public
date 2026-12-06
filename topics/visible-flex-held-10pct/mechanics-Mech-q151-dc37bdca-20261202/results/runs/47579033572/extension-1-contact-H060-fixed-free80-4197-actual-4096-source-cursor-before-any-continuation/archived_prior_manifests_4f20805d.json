@@ -1,0 +1,8 @@
+{
+  "source_commit": "6e35a3bd14a07ddf8134ce076dd8f4416237fefa",
+  "retained_current_manifest": "results/runs/47579033572/extension-1-contact-H060-fixed-free80-4197-actual-4096-source-cursor-before-any-continuation/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3813,
+  "tracked_directory_before_bytes": 199676264,
+  "registry_sha256": "90859ff398445076f8ed764d53c81b100145a7c83426778493bf0f21c4e1bb23"
+}
