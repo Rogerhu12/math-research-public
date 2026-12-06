@@ -1,0 +1,33 @@
+{
+  "run": "47565662588",
+  "case": "contact-H080-fixed-free-out50-actual1653-to1857-K32-K36-fine-kp256",
+  "source_sha": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed",
+  "receipt_path": "results/runs/47565662588/extension-1-contact-H080-fixed-free-out50-actual1653-to1857-K32-K36-fine-kp256/run.json",
+  "receipt_bytes": 28338,
+  "receipt_sha256": "02a8a630ee6559b1f07b38daccf24c2bd0a83a38f46054b712fb4da6c4bdd549",
+  "producer_sha256": "f12ea3d323c38cbf0495ad093fe7c898edd79d1b40871f1a6b317ffb25b9891d",
+  "artifact_id": 15957079978,
+  "zip_bytes": 47574910,
+  "zip_sha256": "b4c7a97bed19b6d88106fdffdbc9e1be176233ac5619d033c2d4d9194e6d311e",
+  "index": 10,
+  "degree": 50,
+  "direction": "increasing",
+  "allowed": 1857,
+  "summary": "radial_space_summary.json",
+  "text_inputs": {
+    "radial_space_summary.json": {
+      "bytes": 24607,
+      "sha256": "04f2a314a1377a2bcc1a8da9c5d02bdb218311040e423c63713be3d7065791d1"
+    },
+    "field/terminal.json": {
+      "bytes": 27015,
+      "sha256": "80bdb25530d1c70f4ba6df46ee0bd2ec194e2c28a07fbb620ae52e60c2fc6cc2"
+    },
+    "field/spectrum.json": {
+      "bytes": 60770,
+      "sha256": "0c8b29cf1cd2ff5eeba232426f7e3050b4c733080cd5e1a84de9db3a7ea9d355"
+    }
+  },
+  "scope": "Fixed fingertips and one driven upper end, with the lower end free at 50 degrees on the outward path. K32 and K36 use the same M8 and 27 material directions, 96 by 3072 contact rule and penalty 256 N/mm3. Each equilibrium, its full active-side spectrum and the classification from the contact perturbations, independent shell rules and the common 48 by 512 surface measures are registered separately. The full chronological history has its own states.",
+  "publication_commit": "57970cfc5338b0d6a269397a17388053cb714c09"
+}
