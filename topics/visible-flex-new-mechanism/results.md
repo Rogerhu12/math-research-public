@@ -358,3 +358,5 @@
 - [Six true lower-shell collisions of the first complete saddle bridge](results/R940-the-actual-first-saddle-bridge-violates-six-ordered-lower-shell-tests-during-the-physical-quarter-turn.md).
 
 - [Whole-profile exclusion at the single saddle’s spherical waist and angularly analytic noncharacteristic uniqueness](results/R940-no-rotational-waist-shoulder-can-reach-its-first-horizontal-tangent-between-the-single-saddle-disk-and-the-oblique-spherical-bowl.md).
+
+- [A flat opening must pass a connected normal core and have radius at least twice the required rolling radius](results/R940-the-connected-normal-core-forces-a-horizontal-opening-of-at-least-two-rolling-radii-between-a-closed-lower-lid-and-a-genuine-upper-lobe.md).
