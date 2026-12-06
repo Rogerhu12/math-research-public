@@ -1,0 +1,20 @@
+{
+  "phase": 0.025,
+  "rho": 0.955,
+  "focal_weight": 0.25,
+  "support_weight": 1,
+  "convex_weight": 1,
+  "iterations": 6,
+  "chunk": 512,
+  "initial_damping": 0.001,
+  "maximum_radius_step": 0.08,
+  "maximum_gradient_step": 0.04,
+  "maximum_waist_curvature_fraction": 0.02,
+  "maximum_waist_torsion_fraction": 0.02,
+  "maximum_hard_gram": 0.000001,
+  "belt_steps": 360,
+  "previous_actual_convex_branch_artifact": 16016210682,
+  "previous_sha256": "2ba5211c8fa7c78dfe63a2c03592fa13a9844f49fc860fff9010b463d66ebf29",
+  "new_work": "First joint exact physical Jacobian with 301 interior radial functions and 16 genuine nonplanar six-chord-preserving waist modes, actual belt and both harmonic responses at every trial",
+  "prior_optimization_steps_repeated": 0
+}
