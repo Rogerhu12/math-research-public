@@ -1,5 +1,8 @@
 # results：最近结论与完整历史索引
 
+- [Full latitude-frame monodromy and the odd lift exclude the larger tilted pair for the nearly horizontal double-mode radial window.](results/R940-the-full-latitude-frame-of-a-positive-curvature-band-bounds-the-length-available-for-a-large-opening-tilt.md)
+- [Two real flat-end natural lines, a nonzero second-order relative tilt, and all finite-order compatibility on a single thick initial sphere.](results/R940-two-prescribed-angular-Dirichlet-modes-fit-on-a-short-physical-annulus-with-a-uniform-gap-to-every-other-mode.md)
+
 - [Four static outer points and the unchanged long-cap pole force a strictly positive unmarked endpoint distance for any compatible smooth bridge.](results/R940-a-long-axisymmetric-insert-can-be-certified-on-its-whole-meridian-before-filling-the-remaining-rotational-metric-annulus.md)
 
 - **R940：两张有限四次图的全相位有向核已经实际通过**：[完整公式、实现与唯一原返](results/R940-two-finite-quartic-charts-certify-every-phase-of-the-tilted-inner-cap-ball-pairs.md)。47594547272：510直接有理旋转等式、跨轴区间、切触零、五粗相漏检的精确负见证、四源号全过；仅.035666266s、0新物形/PDE/优化。
