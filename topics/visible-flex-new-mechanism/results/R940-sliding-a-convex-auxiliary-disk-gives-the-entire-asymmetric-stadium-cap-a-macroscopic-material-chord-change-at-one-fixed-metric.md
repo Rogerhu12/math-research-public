@@ -152,3 +152,21 @@ $$
     \ \ge\ r(\alpha-\sin\alpha).
 $$
 This tests the saved mesh against the actual geodesic and an actual radius, independently of all director choices and of the common spatial pose. The smooth fixed-metric limit permits discrete chord lengths different from the exact arc lengths at any finite resolution.
+
+### A direct one-ppm version for the current measured rim
+
+The preceding displacement tests also have finite-tolerance counterparts. Use $b=L/16$, $r=.94634$ and $\xi=\sqrt{(1-10^{-6})/(1+10^{-6})}$. The initial rim is a unit-speed geodesic in the literal reference surface. Its arcs of lengths $b$ and $2b$ are minimizing in the entire initial closed surface because $2b<\pi r_0$, where $r_0=.955$ is a lower bound on initial reach. Alexander and Bishop, *Gauss equation and injectivity radii for subspaces in spaces of curvature bounded above*, Corollary 4(1), give this injectivity bound in the metric sense. The required local arc–chord excess coefficient is at most $1/(24r_0^2)$ by expanding the reach inequality $d\le2r_0\arcsin(|\Delta|/(2r_0))$. Thus no differentiability of the Christoffel symbols at a join is needed. [Alexander–Bishop](https://arxiv.org/pdf/math/0511570) · [Boissonnat–Lieutier–Wintraecken, Theorem 1](https://doi.org/10.1007/s41468-019-00029-8).
+
+In a subsequent closed smooth embedding of reach at least $r$ whose metric and the initial metric are both within one ppm of a common tensor, the consecutive intrinsic distances $a,c$ lie in $[\xi b,b/\xi]$ and the two-step distance $d$ lies in $[2\xi b,2b/\xi]$. The subsequent rim itself need not be a geodesic. Use the two length-minimizing geodesics of the subsequent metric instead. Its Gauss curvature is at least $-1/r^2$. At their common vertex Toponogov comparison with the hyperbolic plane and its cosine law give a defect from the straight angle of at most
+$$
+ \eta=2\arcsin\sqrt{
+ \frac{\cosh(2b/(r\xi))-\cosh(2\xi b/r)}
+      {2\sinh^2(\xi b/r)}}<.0050 .
+$$
+Indeed the comparison value of $1+\cos\theta$ is $(\cosh((a+c)/r)-\cosh(d/r))/(\sinh(a/r)\sinh(c/r))$. For a $C^2$ embedding the lower-curvature triangle comparison also follows by $C^2$ approximation with smooth embeddings: the Gauss equation keeps $K\ge-1/r^2-o(1)$, the induced length metrics converge uniformly and the smooth minimizing arcs have uniformly bounded ambient acceleration. Their $C^1$ limits give the required pair of minimizing arcs and the same angle estimate. Each of these genuine ambient space curves has curvature at most $1/r$. If both adjacent observed polygon chords have length at least $c_*$, their directed turning angle is $\beta$ and all three observed vertices move at most $\delta<c_*/2$, the resulting two necessary inequalities are
+$$
+ \delta\ge \frac{c_*}{2}\sin\frac{(\beta-b/(r\xi)-\eta)_+}{2},\qquad
+ 2\delta+b/\xi-c_*\ge r(\alpha-\sin\alpha),\qquad
+ \alpha=\left(\frac{\beta-\eta}{2}-\arcsin(2\delta/c_*)\right)_+ .
+$$
+These use only the globally controlled material distances, the smooth normal radius and the marked positions. They allow arbitrary second derivatives of the metric discrepancy and arbitrary Euclidean placement. In contrast, the preceding short-geodesic *oriented normal flux* bound uses genuine local convexity of an exact common-metric cap.
