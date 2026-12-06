@@ -67,6 +67,8 @@
 
 ## 历史索引
 
+- [The unrestricted baseline area test leaves a diameter gap](notes/2026-12-06-47593437244-an-intrinsic-area-test-on-unrestricted-baselines-of-the-extended-spindle-displacement.md) A temporal tensor comparison forces positive normalized area on 58 radial spans. Its diameter lower bound .05293 is below the allowed .48632.
+
 - [Every common mirror baseline of the stored moving spindle fails the macroscopic marked gate](results/R940-three-time-tangent-differences-bound-the-initial-diameter-of-every-thick-mirror-spindle-carrying-a-prescribed-physical-motion.md) Arbitrary scalar multiplication and arbitrary truncation preserve a strict upper bound .142807 on the marked ratio.
 
 - [A complete thick moving sphere stays within 0.889608 ppm of one actual metric](results/R940-a-continuous-prefix-of-the-thick-spindle-motion-has-one-certified-material-metric-and-a-measured-unmarked-endpoint-change.md) The certified interval has a positive unmarked endpoint change and complete marked displacement below .01814761.
