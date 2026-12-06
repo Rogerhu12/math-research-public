@@ -56,3 +56,8 @@ Astra-ShaPair-053b0974-20261205：最近b05ffc89原weight2全层傅里叶和d48f
 ### 2026-12-06 04:28 UTC — R102 补充：两原 signed 的共同圆分除法多项式与整格
 
 亲读全稿并独核P_h的Q实下降、μ4计数、h≥2全部p²原像、两个加法公式。g_h(unit)以w=F(1+i)v先写原s(2u)，再用已付实Fricke得−(4F²u)^{-1}，逐项付共同norm−2。完整primitive resolvents证明normal lattice忠实，保lower parent与Hecke(−p)因子，Euler²读数付共尾逆向。global独审(1)–(6)。 终端03:34恢复，旧临时目录已丢失；重新部分克隆后public已在03:38:44 UTC实际pull至9766794b7fc0，root/topic规则未变，后续用终端git提交。此前已发布：9b42955554733c903b43b9b13924179698c76d59。主目标仍未证明，接续实际原非消失。
+
+
+### 2026-12-06 04:35:07 UTC — R102 补充：原 old 轨道迹的精确分歧首系数
+
+亲读并独核u_h/π^{p−1}残余1、全部lower breaks与δ_j首系数−1；Φ的p−1次差必遇被p整除的中间阶，结合δΦ=δ大双向付exact增益。原δ²首项2、反奇偶W及σ逆全常数保留，明确左边mod maximal ideal而非modpO。global独立核通过。 终端03:34恢复，旧临时目录已丢失；重新部分克隆后public已在03:38:44 UTC实际pull至9766794b7fc0，root/topic规则未变，后续用终端git提交。此前已发布：9412473f100f609a84253a83e020333504ef5901。主目标仍未证明，接续实际原非消失。

@@ -94,3 +94,8 @@
 ### R102 补充：两原 signed 的共同圆分除法多项式与整格之后
 
 原两行共享一个明确P_h和真实Lattès norm，两个固定旧评价在共同整normal lattice的共尾I³条件等价原signed精确零；仍需无穷p逃离。 完整结果见[R102 补充：两原 signed 的共同圆分除法多项式与整格](results/R102-a-common-cyclotomic-divisor-for-the-two-signed-principal-tests.md)。
+
+
+### R102 补充：原 old 轨道迹的精确分歧首系数之后
+
+原共同old轨道迹在真u_h的首系数精确±2a modp，首阶S_n+3；只检测单位首位，非任意有限估值的非零。 完整结果见[R102 补充：原 old 轨道迹的精确分歧首系数](results/R102-the-sharp-ramification-coefficient-of-the-actual-old-orbit-traces.md)。

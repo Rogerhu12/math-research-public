@@ -39,6 +39,7 @@
 - 原 weight2 固定 j_d 给全层二维 Fourier 自返、共同符号、非零 cell 的准确估值及两个 signed 的真实加权极限。固定 old 平方增广检查说明这些性质仍不足以保证原二阶非零。
 - 真 mixed 全三角表 j+h<p 有整 Newton 结构与 v≥D−j−h。每个 e<p 只检测 U/m^{e+1} 的一个 R_e 坐标，核 R_e-free 秩1；没有据此断言无界精度 Λ 共同核。
 - 两原 signed 已统一到同一圆分除法多项式 P_h、真实 Lattès 范数及共同 normal-basis 整格；两个固定旧评价的共尾 I³ membership 精确等价于相应原系数为零，尚未证明水平逃离。
+- 共同 old 轨道迹在真圆分统一参数的首系数精确为 ±2a mod p，首阶 S_n+3；仅检测原 a 的单位首位，不替代有任意有限估值的实际非零。
 
 ## 正在推进
 
@@ -46,9 +47,9 @@
 
 ## 实际同步与规则
 
-03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:25 UTC至982d162a5b94fefb7cf0290799f5d39f5b44a314；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变。终端可用，继续逐条native commit/pull/rebase/push。#85最后成功comment7451435882（2026-12-06 04:22:08 UTC）；新结论逐条附提交号。
+03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:30:29 UTC至bfbe789fa58a2a120f3c6ab192fa782b6a361f53；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变。终端可用，继续逐条native commit/pull/rebase/push。#85最后成功comment7451584427（2026-12-06 04:32:16 UTC）；新结论逐条附提交号。
 
-- public_read_commit: bfbe789fa58a2a120f3c6ab192fa782b6a361f53
+- public_read_commit: 87792431d6906b8b2833dae7e640e1fc55f191be
 - private_read_commit: 2687407746acb5c115409cf81613b84b70dda2a9
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

@@ -15,3 +15,10 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 已证明的中间结果；完整证明：[R102-a-common-cyclotomic-divisor-for-the-two-signed-principal-tests.md](results/R102-a-common-cyclotomic-divisor-for-the-two-signed-principal-tests.md)。
 
 两曲完全共用P_h=∏_{Nw∈2Δ_h}/μ₄(Z−x(T_w)²)∈K_h[Z]，deg=(p²−1)p^{h−1}/4。h≥2真norm等于P_{h−1}(f_p)清分母的monic式。两原固定旧evaluation E_d给B_h−B_{h−1}=Θ_{h−1}(σ^{-1})v_h；完整加法逆、Fricke、norm类−2=2Δ全部保留。共同normal-basis格Z_p[Γ_h](1+Σ_{l≥2}v_l)忠实保存原群环，parity乘积𝒫_h把单个E_d(𝒫_h)等同Θ作用；共尾I³ membership iff原相应a_d^±=0。此为真实原完整对象的统一，不从单频非零推主目标。
+
+
+### R102 补充：原 old 轨道迹的精确分歧首系数
+
+已证明的中间结果；完整证明：[R102-the-sharp-ramification-coefficient-of-the-actual-old-orbit-traces.md](results/R102-the-sharp-ramification-coefficient-of-the-actual-old-orbit-traces.md)。
+
+在真K_h=Q(ζ_{p^h})^Δ、h=n+1，用共同uniformizer u_h=v_h−(p−1)与D_{d,h}=(−1)^h E_d(P_hP_{h−1})，证明ord_hD≥S_n+3且D/u_h^{S_n+3} mod u_h=(−1)^{⌊n/2⌋+1}2(a_d^ε modp)，S_n为原反奇偶cyclotomic度数。Δ_j u_h首项−u_h^{b_j+1}，每Φ_{p^j}对r≡3modp精确提升p^j且保首系数；σ^{-1}不改常数。任一层取等号 iff 原a为单位。保持mod u_h与modpO_Kh区别，只给单位首位，非无限p供给。
