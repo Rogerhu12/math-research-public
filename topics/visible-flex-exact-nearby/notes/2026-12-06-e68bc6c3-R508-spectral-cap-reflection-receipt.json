@@ -1,0 +1,20 @@
+{
+  "status": "Exact rational verification of both all-angle cap reflection errors in the R508 spectral impedances",
+  "physicalState": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "angularOrder": 1120,
+  "scale": "1000000000000000000",
+  "rows": [
+    {
+      "side": "south",
+      "scaledTargetE": "445102081480140",
+      "scaledInputTolerance": "446000000000000",
+      "scaledWholeReflectionUpper": "892563287765276"
+    },
+    {
+      "side": "north",
+      "scaledTargetE": "383769252008808",
+      "scaledInputTolerance": "384000000000000",
+      "scaledWholeReflectionUpper": "768417527347660"
+    }
+  ]
+}
