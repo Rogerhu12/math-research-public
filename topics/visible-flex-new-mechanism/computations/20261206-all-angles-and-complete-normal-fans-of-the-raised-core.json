@@ -1,0 +1,19 @@
+{
+  "name": "Whole-angle and whole-normal-fan proof for the actual raised core",
+  "source_git_blob": "d6a57a6e652c00071fedf03590d657b82de9b85a",
+  "q": 0.865766,
+  "R": 0.4999,
+  "r": 0.4997,
+  "H": 2.15,
+  "hole": 1.04,
+  "roll": 0.5002,
+  "ramp": 0.0005,
+  "raise_start": 0.55,
+  "raise_width": 0.6,
+  "raise_amount": 0.16,
+  "fan_cap": 0.9995,
+  "gap_floor": 0.05,
+  "precision": 120,
+  "initial_depth": 8,
+  "max_depth": 23
+}
