@@ -1,0 +1,13 @@
+{
+  "phases": [
+    0.1,
+    0.95
+  ],
+  "source": "8c344b386987bd9e7ce6ef7c342fe816eac9750b",
+  "hard_controls": 512,
+  "protected_ball_gap": 0.085,
+  "center_rounding_width": 0.028,
+  "actual_upper_chart_nodes": 139699,
+  "receiving_points_prescribed": 0,
+  "roots": "Test both signs of smooth compact maximum and minimum; select by solid angle and full virtual curvature, then price both real terminal worlds."
+}
