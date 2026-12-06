@@ -1,0 +1,20 @@
+{
+  "source_git_blob": "7b4a4292f756ff3066f35a744a91fcaaa44fc02e",
+  "units": 10000000,
+  "radial_pieces": 8,
+  "angular_pieces": 48,
+  "grids": [
+    {
+      "zstep": 200000,
+      "vstep": 100000
+    },
+    {
+      "zstep": 100000,
+      "vstep": 50000
+    },
+    {
+      "zstep": 62500,
+      "vstep": 25000
+    }
+  ]
+}
