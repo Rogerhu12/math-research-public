@@ -1,0 +1,21 @@
+{
+  "disk_q": 0.865766,
+  "radial_width": 0.0004,
+  "height": 2.119942,
+  "rolling_radius": 0.4997,
+  "levels": [
+    16,
+    32,
+    64
+  ],
+  "amplitudes": [
+    0.006,
+    -0.006
+  ],
+  "angles": 16384,
+  "initial_world_run": 47618080538,
+  "initial_world_commit": "610a1a601d4900ea74df50b6dfe93d85aea437e3",
+  "source_git_blob": "32adae99541db4218810d1fc4ff638b5197f8aa3",
+  "prior_stencil_git_blob": "f62b14b65d90cedde2a7745ed21a88250ba0bec2",
+  "reference": "Four natural charts w=e^(-i heading) z, heading=-pi/4+j*pi/2, L0=N0=0 and M0=2*(-1)^j."
+}
