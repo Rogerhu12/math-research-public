@@ -168,11 +168,11 @@ def run(a):
     old=inspect.getsource(producer.execute)
     line="            report=dict(stage='same-field penalty replay'"
     check(old.count(line)==1,'Different original 256-penalty control')
-    pre=old[:old.index(line)]+"""            return local(a,p,ctrl,high,contract,guard,rule,cycle,stationary_field)
+    pre=old[:old.index(line)]+"""            return local(a,neighbour_request,ctrl,high,contract,guard,rule,cycle,stationary_field)
         finally:
             high.stream.close()
 """
-    env=dict(producer.execute.__globals__,local=local,p=p)
+    env=dict(producer.execute.__globals__,local=local,neighbour_request=p)
     exec(compile(pre,str(HERE)+'::accepted_270_assembly','exec'),env)
     dispatch=producer.run
     from types import FunctionType
