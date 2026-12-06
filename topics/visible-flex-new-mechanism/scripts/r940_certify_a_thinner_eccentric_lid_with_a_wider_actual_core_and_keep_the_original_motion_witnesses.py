@@ -32,7 +32,7 @@ class Cover:
         self.c=c;self.p={k:rat(c[k]) for k in ("q","marked_radius","r","R","H","hole","top_radius","roll","ramp","cylinder","eccentricity","smoothing","diameter_cap","clearance_floor","core_gap_floor")}
         p=self.p;r=p["r"];q=p["q"];a=p["hole"];ell=p["top_radius"];rs=p["roll"];tau=p["ramp"];e=p["cylinder"];cc=p["eccentricity"];sm=p["smoothing"]
         assert a>2*r and ell>a and rs>r and q<1 and r<p["R"] and p["R"]<rat(.5)
-        assert p["marked_radius"]<=q and cc>sm and e>0 and tau>0
+        assert Q(str(c["marked_radius"]))<=Q(str(c["q"])) and cc>sm and e>0 and tau>0
         self.staticD=root((2*(ell+tau+sm)+cc)**2+(e+2*tau)**2)+2*rs
         q0=p["marked_radius"];A=q0*q0;x=q0-q0**3/3;T=p["H"]+rs+e;L=ell+rs
         assert T>2*A and (T-2*A)*x*x+2*A*x*L>4*A**3
