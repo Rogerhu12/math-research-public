@@ -38,7 +38,7 @@ jobs:
             /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/
       - uses: actions/setup-node@v4
         with:
-          node-version: "18.20.8"
+          node-version: "24.22.3"
       - name: Select the bound R447 anchor
         working-directory: topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-center
         run: |
@@ -46,9 +46,6 @@ jobs:
           work="$RUNNER_TEMP/e68-ann"
           node select.mjs inner "$work/surface-p" 1 0
           test "$(gzip -cd "$work/surface-p/inner.json.gz" | sha256sum | cut -d' ' -f1)" = 27fab478d5ee661355e130e734e53f1699439604d0897e6026a2c68ce89410c2
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "24.22.3"
       - name: Construct the translated high material comparison
         working-directory: topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip
         run: |
