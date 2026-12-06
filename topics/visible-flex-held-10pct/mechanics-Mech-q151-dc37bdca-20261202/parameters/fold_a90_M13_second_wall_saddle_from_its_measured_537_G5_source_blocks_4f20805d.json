@@ -1,0 +1,25 @@
+{
+  "readback_request": [
+    "parameters/read_a30_K81_M11_fold_and_a90_M13_second_positive_wall_from_own_sources_4f20805d.json",
+    "57d7df3b0997fafc8e8efbd7b83959e6c4676ca0635507f558fb222c7443fe93"
+  ],
+  "measured_wall": [
+    "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a90/actual_M13_second_positive_wall_and_connected_sources.json",
+    "d5d1680ddf75af020f58f32c24fbb43dcc16519d2d670027f59c8302eb5ae0d7"
+  ],
+  "node_records": {
+    "same_middle_M13_thinner": [
+      "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a90/source_records/same_middle_M13_thinner.json",
+      "20f2cb76f8c571f46c87258b338418c0308016b8a200809626985f97adc039ce"
+    ],
+    "saddle-M13-thinner-01": [
+      "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a90/source_records/saddle-M13-thinner-01.json",
+      "7803079521696d9ed36132c6dad2ebeac5955611f6f9b1166d83bb3ce578b046"
+    ]
+  },
+  "middle": "7b1b2e704afba4892148af081af4a6e8749932b858837e9a3908563240d41c5b",
+  "well": "b538cdab5e9aa20dfa87957dc4c43523ccfb2b00d498bba5bcce312b716720e0",
+  "saddle_first_G3": "82e25bff4654e9d2c34053adcf4828893783de70fa2faa64c5f9b6e2354c103c",
+  "saddle_first_G5": "e79ad26496589091b23bf0131894e7bf0d5dafafca29bdc57d947057fdb6a80b",
+  "saddle_first_x": "b200b4d5c705acf6da5d75ce14a44a1f50fbb499a1de9b3d34174361f3aa1218"
+}
