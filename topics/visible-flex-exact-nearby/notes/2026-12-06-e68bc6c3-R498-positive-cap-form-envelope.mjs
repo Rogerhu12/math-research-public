@@ -46,9 +46,10 @@ export function priceWholePositiveForm(model,nu){
  const s=rat(BigInt(nu)**2n),pe=model.tiny,L=exact(model.L),correction=times(rat(2n),times(pe,times(L,L)))[1];
  let lower=-model.far,upper=null;
  for(let i=model.rows.length-1;i>=0;i--){const r=model.rows[i],alo=r.a[0]-correction,ahi=r.a[1],
-   cl=times(exact(r.k[0]),plus(times(s,exact(r.d[0])),minus(over(times(rat(2n),exact(ahi)),model.bmin))))[0],
+   factor=plus(times(s,exact(r.d[0])),minus(over(times(rat(2n),exact(ahi)),model.bmin))),
+   cl=times(exact(r.k[0]),factor)[0],
    ch=plus(times(exact(r.k[1]),times(s,exact(r.d[1]))),pe)[1];
-  if(cl<0n||alo<=0n)throw Error('this high-frequency evaluation requires nonnegative lower cell potential');
+  if(factor[0]<0n||alo<=0n)throw Error('this high-frequency evaluation requires nonnegative lower cell potential');
   lower=advance(lower,alo,cl,r.h)[0];upper=advance(upper,ahi,ch,r.h)[1];
  }
  lower-=times(rat(2n),times(pe,L))[1];return [lower.toString(),upper.toString()];
