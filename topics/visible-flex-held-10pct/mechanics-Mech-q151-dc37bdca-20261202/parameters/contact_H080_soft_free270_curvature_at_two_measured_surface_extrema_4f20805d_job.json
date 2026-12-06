@@ -1,0 +1,22 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_free270_curvature_at_two_measured_surface_extrema_4f20805d.json",
+    "--plan-sha256",
+    "0b0c24d1192ce6fd4c8d8ca619f4bb6145195285bd8ed67d06de587c04ddec5e",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "2",
+    "--kernel-cache-mib",
+    "14000"
+  ],
+  "name": "H080-soft-free270-six-actual-surface-curvature-directions",
+  "script": "contact_H080_soft_free270_curvature_at_two_measured_surface_extrema_4f20805d.py"
+}
