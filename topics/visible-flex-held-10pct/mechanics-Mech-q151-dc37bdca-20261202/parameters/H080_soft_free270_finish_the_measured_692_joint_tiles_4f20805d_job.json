@@ -1,0 +1,22 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/H080_soft_free270_finish_the_measured_692_joint_tiles_4f20805d.json",
+    "--plan-sha256",
+    "c8d858c111e8a19e0aa7635dc517b8ea526231ff5d8332c9dbc5e12177c6f33e",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "2",
+    "--kernel-cache-mib",
+    "14000"
+  ],
+  "name": "H080-soft-free270-continue-original-five-fields-at-tile-3744",
+  "script": "contact_soft_free270_from_retained_4096_trial_integrals_4f20805d.py"
+}

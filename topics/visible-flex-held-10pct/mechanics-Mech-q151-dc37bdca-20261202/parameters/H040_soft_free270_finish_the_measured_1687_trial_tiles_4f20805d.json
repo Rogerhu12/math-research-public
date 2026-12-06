@@ -1,0 +1,37 @@
+{
+  "thickness_mm": 0.4,
+  "published_recovery": [
+    "results/runs/47712100813/extension-1-read-completed-302-303-contact-and-a60-original-numerical-documents/output/H040_soft_free270/actual_soft_free_270_2447_measured_field_and_source_trials.json",
+    "1b7bb4f9ee9c1330eadb124aa6e37404b097e50a786f8337ebda0d7b244f5dd2"
+  ],
+  "reader": [
+    "scripts/read_H040_soft_free270_actual_2447_field_and_its_4096_trial_integrals_4f20805d.py",
+    "4248b2cbb3359a536b60192740cc092a4847a04f71f0d601f7b48fe004ba0d92"
+  ],
+  "reader_plan": [
+    "parameters/read_H040_soft_free270_actual_2447_field_and_its_4096_trial_integrals_4f20805d.json",
+    "52972b52d85e9cc3b8b43b9d963631f8b23fee283b668b5085bab2e3f0967cda"
+  ],
+  "archive": {
+    "archive_id": 16011109440,
+    "archive_name": "q151-extension-47679276088-1-H040-soft-free270-from-second-2447-field-with-4096-tile-cursor",
+    "archive_bytes": 573495,
+    "archive_sha256": "29ad4ea7e1e5618bb374fd5b02145343612433a57f9e041d8eca209b64ba1251",
+    "run_id": 47679276088,
+    "job_id": 146176328873,
+    "source_commit": "bd6a67aac107e47c44a49afb82fae3656e6fe849"
+  },
+  "producer": [
+    "scripts/contact_H040_soft_free270_from_actual_2447_second_field_and_checkpoints_4f20805d.py",
+    "4781815477cc1437376b4d723f0795fbbec075ccb384cd34e9a0a569ad090ade"
+  ],
+  "physical_plan": [
+    "parameters/contact_H040_soft_free270_three_measured_peaks_next_displacement_space_4f20805d.json",
+    "155753be1085f0772cb763a78116acb871442129940d3474481b88c2b8eab128"
+  ],
+  "expected_x": "f4970c89b8c92e6fb1f1683676061ee9d0ae46b2062ca077d07507e1cc5712fa",
+  "expected_endpoint": "b8e96fe29b6314308a414decb2d33d1e92d700b4d0405604d6bb82d2bd82e796",
+  "expected_material_gradient": "980200ced8262bc2d990e51c7c4ca981411396859be3316612b3ef675ffb0754",
+  "active_tiles": "peak_field/current_4096_trials/tiles_01cb70218efc6bec8fa78ff8a95cf31093250b39cf01d91ccde544388505ca40_9fea5a4fef872cbae2dd10a928f74f15622bf19b33451120dfd76a354d488187/current_source_partial.npz",
+  "active_direction": "peak_field/current_4096_trials/source_f4970c89b8c92e6fb1f1683676061ee9d0ae46b2062ca077d07507e1cc5712fa_0e7a521e00b110cd602c5857d29b0858c41ae46ccdd1ee687a4d625ed50e9f95/direction.npz"
+}
