@@ -1,3 +1,7 @@
+## R940：完整帽真实负载选择保四标的新腰
+
+[完整推导与实际回执](results/R940-the-actual-whole-cap-load-selects-planar-and-nonplanar-four-mark-preserving-waists-through-an-exact-discrete-belt-adjoint.md)：原2048×360母state复现0差，exact reverse RK4给完整平/非平腰梯度，八方向真曲线FD过门；16条新整硬带采样Gram≤5.33e−10、κ≤1.000057、四标误≤1.99e−14。最佳两条已交全帽实际响应；负边界功不是已成全帽共同g。47700851319两47MB工件全部保留。
+
 - [Entire fixed-metric asymmetric cap with marked displacement $>2.89960$](results/R940-sliding-a-convex-auxiliary-disk-gives-the-entire-asymmetric-stadium-cap-a-macroscopic-material-chord-change-at-one-fixed-metric.md) · [macroscopic initial reference](results/R940-a-one-sided-cut-breaks-the-intrinsic-stadium-cap-half-turn-without-sacrificing-the-whole-normal-tube.md) · [full nonplanar isometric belt and true three-phase fields](results/R940-a-nonplanar-stadium-waist-supplies-a-strictly-negative-whole-belt-bending-direction-and-still-requires-only-one-closing-disk.md) · [first- and second-order complete-cap compatibility](results/R940-exact-waist-controls-and-membrane-compatibility-through-second-order-on-the-complete-asymmetric-stadium-cap.md).
 
 
