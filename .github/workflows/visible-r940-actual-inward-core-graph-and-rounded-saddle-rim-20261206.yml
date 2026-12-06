@@ -1,0 +1,69 @@
+name: Actual inward core graph and complete rounded saddle rim
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261206-run-the-actual-inward-graph-and-rounded-saddle-rim-once.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: visible-r940-actual-core-graph-astra-4fe8b2c7
+  cancel-in-progress: false
+jobs:
+  actual-core-graph:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    env:
+      SCRIPT: topics/visible-flex-new-mechanism/scripts/r940_build_the_complete_inward_core_as_a_true_graph_and_round_its_actual_saddle_rim_before_fitting_the_whole_ball_conditions.py
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261206-a-true-inward-core-graph-and-its-complete-saddle-rim-with-all-balls.json
+      EXPECTED_CONFIG: 1e7d4abc3529901e671bc36135b5d458e15105f5
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_build_the_complete_inward_core_as_a_true_graph_and_round_its_actual_saddle_rim_before_fitting_the_whole_ball_conditions.py
+            /topics/visible-flex-new-mechanism/computations/20261206-a-true-inward-core-graph-and-its-complete-saddle-rim-with-all-balls.json
+      - name: Verify actual definitions and current rules
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          def blob(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          raw=Path(os.environ['CONFIG']).read_bytes()
+          assert blob(raw)==os.environ['EXPECTED_CONFIG']
+          cfg=json.loads(raw)
+          src=Path(os.environ['SCRIPT']).read_bytes()
+          assert blob(src)==cfg['source_git_blob']
+          compile(src,os.environ['SCRIPT'],'exec')
+          for path,wanted in [('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topics/visible-flex-new-mechanism/README.md','54ea7190110fd3437ef032ea4d51363d401ac264')]:
+              actual=blob(Path(path).read_bytes())
+              print('ACTUAL_README_PIN',path,actual,flush=True)
+              assert actual==wanted,'Read changed instructions before continuing'
+          print('ACTUAL_CORE_DEFINITION',blob(src),blob(raw),flush=True)
+          PY
+      - name: Prepare the pinned numerical runtime
+        run: |
+          python3 -m venv "$RUNNER_TEMP/actual-core-graph-runtime"
+          "$RUNNER_TEMP/actual-core-graph-runtime/bin/pip" install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Construct and fit the complete new core and its actual physical offset
+        run: |
+          "$RUNNER_TEMP/actual-core-graph-runtime/bin/python" "$SCRIPT" --config "$CONFIG" --out actual-inward-core-graph
+      - name: Save true six jets, complete accepted parameters and the independent field
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: actual-complete-inward-core-and-rounded-rim
+          path: actual-inward-core-graph/
+          if-no-files-found: error
+          retention-days: 30
