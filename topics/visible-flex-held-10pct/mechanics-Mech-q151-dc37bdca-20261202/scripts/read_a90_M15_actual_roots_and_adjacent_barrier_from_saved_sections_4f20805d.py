@@ -121,3 +121,13 @@ def run(a,p):
             sha256=hashlib.sha256(dst.read_bytes()).hexdigest())
     archive.save(a.out/'actual_M15_connected_endpoints_and_adjacent_barrier.json',result)
     return result
+
+
+if __name__=='__main__':
+    import argparse
+    cli=argparse.ArgumentParser(description=__doc__)
+    for key in ('out','grid-dir','registration'):
+        cli.add_argument('--'+key,type=Path,required=True)
+    cli.add_argument('--sha256',required=True)
+    args=cli.parse_args()
+    run(args,former.read_registered([str(args.registration),args.sha256]))

@@ -1,0 +1,22 @@
+{
+  "case": "a90-M15-same-wall-connected-minimum-and-saddle-from-measured-added-work",
+  "run_id": 47624028778,
+  "job_id": 146001967711,
+  "source_commit": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d",
+  "archive_id": 15995058884,
+  "archive_name": "q151-extension-47624028778-1-a90-M15-same-wall-connected-minimum-and-saddle-from-measured-added-work",
+  "archive_bytes": 3686529608,
+  "archive_sha256": "f492bc5ab983c0d4d8be76c1127ce9dda833555f5c8b6645f20ab78a83ee909f",
+  "producer_entry": [
+    "scripts/fold_a90_M15_actual_connected_pair_from_measured_material_work_4f20805d.py",
+    "9119165ff45a447ce0f581e80c435f31b3ac4c0eb410ee7e5829786755393d86"
+  ],
+  "producer_request": [
+    "parameters/fold_a90_M15_actual_connected_pair_from_measured_material_work_4f20805d.json",
+    "7816b55c0815e7ec326a54593048a51db32202a34ba814a68fb8dd69d9be05b1"
+  ],
+  "producer_job": [
+    "parameters/fold_a90_M15_actual_connected_pair_from_measured_material_work_4f20805d_job.json",
+    "a12dbee591c69a53d0d4aa1d103ed2e08d8c928d7937937cf546f0dc36bfcb99"
+  ]
+}
