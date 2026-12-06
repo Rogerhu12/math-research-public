@@ -4,7 +4,7 @@
  * A time window selects a connected negative component. Sampled signs
  * cannot certify the number of negative components of the full metric.
  */
-export function scalarOptics(K, trial, {angles=128, parts=6, harmonics=32, phaseOnly=false, keepScalarJets=false,timeWindow=null}={}) {
+export function scalarOptics(K, trial, {angles=128, parts=6, harmonics=32, phaseOnly=false, keepScalarJets=false,timeWindow=null,tableOnly=false}={}) {
   const ring=K.mesh(trial.data.gamma,trial.data.c).R, mode=3, L=2*Math.PI/mode, N=angles;
   const angle=Float64Array.from({length:N},(_,j)=>j*L/N);
   function source(row,t) {return row.at(t);}
@@ -47,7 +47,7 @@ export function scalarOptics(K, trial, {angles=128, parts=6, harmonics=32, phase
     }
     origin+=local;
   }
-  return fitScalarOpticalTable(table,N,harmonics,phaseOnly);
+  return tableOnly?{table,angle}:fitScalarOpticalTable(table,N,harmonics,phaseOnly);
 }
 
 /** Recompute the full return after a radial metric perturbation on the same sampled time grid. */
@@ -118,7 +118,7 @@ export function fitScalarOpticalTable(table,angles,harmonics,phaseOnly=false) {
 }
 
 /** Evaluate the average subphase on both sides of a single corrected scalar band. */
-export function phaseFromScalarOptics(optical, fractions=[.01,.003,.001]) {
+export function phaseFromScalarOptics(optical, fractions=[.01,.003,.001],options={}) {
  const {table,angle,h0,h1,summary}=optical,N=angle.length,L=2*Math.PI/3,edge=(.75*summary.T)**(2/3);
  if((N&(N-1))!==0)throw Error('FFT length must be a power of two');
  function fft(r,i,inv=false){
@@ -226,7 +226,7 @@ export function phaseFromScalarOptics(optical, fractions=[.01,.003,.001]) {
      vals.push(total);
    }
 
-   const steps=Math.max(80,Math.floor(N*1.25)), zbeg=Math.sqrt(edge*.002), zend=Math.sqrt(edge*.997);
+   const steps=options.radialSamples??Math.max(80,Math.floor(N*1.25)), zbeg=Math.sqrt(edge*(options.firstFraction??.002)), zend=Math.sqrt(edge*(options.lastFraction??.997));
    const zs=Array.from({length:steps+1},(_,i)=>zbeg+(zend-zbeg)*i/steps), xs=zs.map(z=>z*z);
    const fields=xs.map(()=>[new Float64Array(N),new Float64Array(N),new Float64Array(N)]);
    for(let j=0;j<N;j++){
@@ -236,6 +236,7 @@ export function phaseFromScalarOptics(optical, fractions=[.01,.003,.001]) {
        for(let h=0;h<3;h++)fields[i][h][j]=arr[k][h+1][j]+f*(arr[k+1][h+1][j]-arr[k][h+1][j]);
      }
    }
+   if(options.onAirySlices)options.onAirySlices({side,edge,x:xs,field:fields,trace:{l1,p0},angles:angle});
    const ledger=[];let peak=[0,0],last=null,sums=[0,0,0,0,0];
    for(let i=1;i<steps;i++){
      const d=fields[i],pp=dth(d[1]),a=xs[i]-xs[i-1],b=xs[i+1]-xs[i];const vr=new Float64Array(N),vi=new Float64Array(N);
@@ -254,6 +255,7 @@ export function phaseFromScalarOptics(optical, fractions=[.01,.003,.001]) {
    }
    return {sampledCosts:sums,sampledOffPeak:peak,vals,rootSlope:k0,rootLogDerivative:[Math.min(...le),Math.max(...le)],minLabelDerivative:cmin};
  }
+ if(options.side===0||options.side===1)return half(options.side);
  const a=half(0),b=half(1),sum=v=>v.reduce((x,y)=>x+y,0);
  return {optics:summary,left:a,right:b,phase:fractions.map((frac,i)=>({frac,b:-(.5*(sum(a.vals[i])+sum(b.vals[i]))-5/(18*summary.T))/(3*Math.PI)}))};
 }
