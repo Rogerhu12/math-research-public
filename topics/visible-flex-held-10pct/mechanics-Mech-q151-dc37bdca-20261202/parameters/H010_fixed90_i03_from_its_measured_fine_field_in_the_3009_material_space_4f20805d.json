@@ -1,0 +1,38 @@
+{
+  "field": "H010_90_i03",
+  "measured_table": {
+    "ref": "1c2b56ee781704c3d70120a6f3f0c77fab7e56e5",
+    "path": "results/runs/47694304106/extension-1-receive-measured-source-and-space-comparisons-for-sixteen-material-fields/output/measured_material_response_at_the_296_controls.json",
+    "bytes": 84916,
+    "sha256": "e2346fb6ec8bbf4536c42a8a3a4815f1bb4fe6e6c12791d21d0223fb1c53d933"
+  },
+  "physical_archive": {
+    "archive_id": 16001667444,
+    "archive_bytes": 215724012,
+    "archive_sha256": "a88f54f550afc7c3a2f1b3768db6c7fc7facdecfcea21341a0863ecf2fe2d57e",
+    "archive_name": "q151-extension-47679276088-1-H010-90-third-fixed-control-last-111-G5-blocks-at-the-measured-82nd-field",
+    "run_id": 47679276088,
+    "job_id": 146176328884,
+    "source_commit": "bd6a67aac107e47c44a49afb82fae3656e6fe849"
+  },
+  "original_model": [
+    "parameters/H010_preserved_curves_own_completed_material_reference_4f20805d.json",
+    "03f5c6f45c938ad49f124cd74483f488e2cd85fc9d73fb828d5665de614d9b7f"
+  ],
+  "fine_field": {
+    "member": "correction/4e4c58ea65bf6fc172bdc1ffe50f4b0631634939b2bd91fec231c6384afd2784.npz",
+    "x_sha256": "4e4c58ea65bf6fc172bdc1ffe50f4b0631634939b2bd91fec231c6384afd2784",
+    "g_sha256": "172f3976c339733467ddb6e6f1a209731043240050c71d4c2be1adc8077b852e",
+    "sha256": "6b5d18df2103e67087b588d83ad758fc667d8ac7fa842899aba96a6430edf528",
+    "iteration": 82
+  },
+  "fine_contract": "9a9a59dc713b680460ddee42c6d28a3cf125ababe16fe1fa44e106342bc5dd63",
+  "operators": {
+    "scripts/amplitude_H010_fixed30_two_actual_intermediate_material_fields_4f20805d.py": "5ebfa0539f586e26e304d596d4bda09506ec393bbcadda1705a66554293c2dc9",
+    "scripts/amplitude_H020_fixed60_full_intermediate_field_after_its_eightieth_measured_iterate_4f20805d.py": "8cb355cd81d2213ad29a499c6cebdb7c1f750061fa737fe37a7699c6913cef84",
+    "scripts/amplitude_H040_H080_selected_fixed_curve_peak_controls_4f20805d.py": "c7586417f53ba34d7acd5a9f853c16db610b9686f12bb44a00f7ae7c72a1a2fd",
+    "scripts/amplitude_H010_H020_registered_nonzero_curves_from_preserved_fields_4f20805d.py": "440c423fbd25ab60012630f81cf94c58613cd58285f1e036fe96ac6b0bf91938",
+    "scripts/amplitude_half_fields_shared_material_midpoint_sources_4f20805d.py": "7d104adca6617f23bc204f9b18d272bfc4a2ca439d48f3b5ce1c7ac0c3afd483",
+    "scripts/read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py": "0b1d8fc14e794f436eb3fbc438b4df62397ce77225ed82a322b149d472ce4437"
+  }
+}

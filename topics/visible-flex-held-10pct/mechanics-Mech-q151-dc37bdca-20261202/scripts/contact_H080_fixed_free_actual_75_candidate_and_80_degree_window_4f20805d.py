@@ -1,4 +1,5 @@
 """Continue the 0.8 mm fixed-gap/free-pole branch at 75 and 80 degrees from its saved trial."""
+from contextvars import ContextVar
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -51,16 +52,24 @@ def recover_prefix(a, archive, history, pointer_raw, reg, source):
 
 
 def archive_reader():
-    def restore(a, reg):
-        def at_pointer(archive, history, pointer_raw, current_reg, source):
-            return recover_prefix(a, archive, history, pointer_raw, current_reg, source)
+    # Build the adapter while the parent still exposes its signed restored function.
+    # The parent temporarily installs our returned restore during physical execution.
+    active_arguments = ContextVar('fixed_free_window_arguments')
 
-        original = bind(parent.archive_reader, HERE=HERE, BATCH244=PARENT,
-                        measured_parent=at_pointer)()
-        original(a, reg)
-        # The original selector first probes the full chronological model.
-        # Its physical owner calls restore before looping over prescribed angles.
+    def at_pointer(archive, history, pointer_raw, current_reg, source):
+        return recover_prefix(active_arguments.get(), archive, history, pointer_raw, current_reg, source)
+
+    original = bind(parent.archive_reader, HERE=HERE, BATCH244=PARENT,
+                    measured_parent=at_pointer)()
+
+    def restore(a, reg):
+        token = active_arguments.set(a)
+        try:
+            original(a, reg)
+        finally:
+            active_arguments.reset(token)
         a.through_index = reg['requested_window']['last_index']
+
     return restore
 
 

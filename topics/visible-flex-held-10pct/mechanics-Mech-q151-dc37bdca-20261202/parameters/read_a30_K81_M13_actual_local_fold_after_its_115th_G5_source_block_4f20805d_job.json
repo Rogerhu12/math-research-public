@@ -1,0 +1,14 @@
+{
+  "name": "read-a30-K81-M13-actual-fold-after-continuing-its-G5-material-source",
+  "script": "read_a30_K81_M13_actual_local_fold_after_its_115th_G5_source_block_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--registration",
+    "parameters/read_a30_K81_M13_actual_local_fold_after_its_115th_G5_source_block_4f20805d.json",
+    "--sha256",
+    "7a6cf29836b3a11ab40d79b25084caaeef46eb34c220a97b2770ec12c0778ade"
+  ]
+}

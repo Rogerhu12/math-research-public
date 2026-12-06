@@ -1,0 +1,20 @@
+{
+  "name": "H010-fixed90-continue-two-actual-80th-intermediate-fields",
+  "script": "amplitude_H010_fixed90_two_intermediate_fields_from_their_own_eightieth_iterates_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H010_fixed90_two_intermediate_fields_from_their_own_eightieth_iterates_4f20805d.json",
+    "--plan-sha",
+    "a47717d8edd0e1fe24327059e97489983472ba78bafe43de8e48d838c736c4c4",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "265"
+  ]
+}

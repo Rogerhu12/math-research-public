@@ -1,0 +1,1 @@
+{"name":"read-H060-fixed-sync-actual-125-and-prior-torque-window","script":"read_H060_fixed_sync_measured_125_after_120_degree_torque_4f20805d.py","args":["--plan","{task}/parameters/read_H060_fixed_sync_measured_125_after_120_degree_torque_4f20805d.json","--plan-sha256","4555ff8a931ebbcf1830a51c0b0d58f418446ed6a5d6a87b341ee027e6c3738a","--out","{out}","--grid-dir","{grid}"]}

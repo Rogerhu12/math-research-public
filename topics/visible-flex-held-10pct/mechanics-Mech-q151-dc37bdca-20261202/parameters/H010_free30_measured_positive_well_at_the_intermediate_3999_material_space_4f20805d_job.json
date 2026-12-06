@@ -1,0 +1,20 @@
+{
+  "name": "H010-free30-positive-well-at-3999-radial-and-retained-material-coordinates",
+  "script": "amplitude_H010_free30_measured_positive_well_at_the_intermediate_3999_material_space_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H010_free30_measured_positive_well_at_the_intermediate_3999_material_space_4f20805d.json",
+    "--plan-sha",
+    "ce4991347a8b5dec00b637ebc9f674ee37eb1573c03e8f6f33df117670e2aa74",
+    "--max-steps",
+    "120",
+    "--minutes",
+    "265"
+  ]
+}

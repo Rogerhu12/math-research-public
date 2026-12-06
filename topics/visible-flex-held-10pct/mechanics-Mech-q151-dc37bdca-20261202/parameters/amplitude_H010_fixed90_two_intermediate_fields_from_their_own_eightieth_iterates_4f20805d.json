@@ -1,0 +1,42 @@
+{
+  "physical_plan": [
+    "parameters/amplitude_H010_fixed90_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.json",
+    "a7ffbfbc61096ca14bd817cd588260afcd591759f94dd5d2cf467428026a58ee"
+  ],
+  "physical_worker": [
+    "scripts/amplitude_H010_fixed90_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.py",
+    "56f8320e987ca3f3561e6e36e9876c0652e933e5c498f2d582042166361cc58e"
+  ],
+  "saved_iterate_reader": [
+    "scripts/amplitude_H010_fixed45_two_intermediate_fields_from_their_own_eightieth_iterates_4f20805d.py",
+    "3083bb5976686050eb350c077482f259020d892bae0bae3e2e5fd1c2355ef5f8"
+  ],
+  "search_worker": [
+    "scripts/amplitude_H020_fixed60_full_intermediate_field_after_its_eightieth_measured_iterate_4f20805d.py",
+    "8cb355cd81d2213ad29a499c6cebdb7c1f750061fa737fe37a7699c6913cef84"
+  ],
+  "archive": {
+    "run_id": 47679276088,
+    "job_id": 146176328810,
+    "source_commit": "bd6a67aac107e47c44a49afb82fae3656e6fe849",
+    "archive_id": 16002044129,
+    "archive_bytes": 218951207,
+    "archive_sha256": "9ad7e33046ac6b413479b71452db96f45811a37e517fbd6a8ea749600570e39c",
+    "archive_name": "q151-extension-47679276088-1-H010-fixed90-full-and-fourth-controls-between-the-actual-2985-and-3045-fields"
+  },
+  "numerical_archive": {
+    "run_id": 47687488868,
+    "job_id": 146202253059,
+    "source_commit": "177e2b3396a6dcb0d84cc879b0427b2c32982cec",
+    "archive_id": 16003384262,
+    "archive_name": "q151-extension-47687488868-1-read-H010-fixed90-two-actual-intermediate-material-fields",
+    "archive_bytes": 12998,
+    "archive_sha256": "d4af4a8bb1a2efc325cb4235264fbfb473f83b5ca63ce9e6e155e685491016f8"
+  },
+  "measured_source_table": {
+    "ref": "1c2b56ee781704c3d70120a6f3f0c77fab7e56e5",
+    "path": "results/runs/47694304106/extension-1-receive-measured-source-and-space-comparisons-for-sixteen-material-fields/output/measured_material_response_at_the_296_controls.json",
+    "bytes": 84916,
+    "sha256": "e2346fb6ec8bbf4536c42a8a3a4815f1bb4fe6e6c12791d21d0223fb1c53d933"
+  }
+}

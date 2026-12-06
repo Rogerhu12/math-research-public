@@ -1,0 +1,24 @@
+{
+  "fine_observations": {
+    "ref": "1c2b56ee781704c3d70120a6f3f0c77fab7e56e5",
+    "path": "results/runs/47694304106/extension-1-receive-measured-source-and-space-comparisons-for-sixteen-material-fields/output/measured_material_response_at_the_296_controls.json",
+    "bytes": 84916,
+    "sha256": "e2346fb6ec8bbf4536c42a8a3a4815f1bb4fe6e6c12791d21d0223fb1c53d933"
+  },
+  "fine_x": "1b62e78d54c1543be7482810c8cdc044aa1458c4182d7e63a21939c957965a57",
+  "original_model": [
+    "parameters/H010_low30_nested_field_with_saved_physical_midpoint_border_4f20805d.json",
+    "75b5946daf89fd2c1adc55057ae5353131e3223405a4ba4b26f5d1aca4cb7256"
+  ],
+  "joint_work_registration": [
+    "parameters/read_H010_low30_4035_saved_material_state_and_radial_residual_4f20805d.json",
+    "84789902d812891812938c95a9d1c7fca9cc5508f92987fcfc49c2984a5ff31e"
+  ],
+  "operators": {
+    "scripts/amplitude_H010_actual_low30_combined_shoulder_and_phase_response_4f20805d.py": "a932ffc4e7d992298be12d399eabdd8a8f380fd8186bb2e543acb8d0297f1722",
+    "scripts/amplitude_H010_low30_registered_radial_and_material_extension_4f20805d.py": "bdcde1e4122f29ebdd296c6b71080456d4f521ad46507b0707b25c1fee63559f",
+    "scripts/amplitude_H010_fixed30_two_actual_intermediate_material_fields_4f20805d.py": "5ebfa0539f586e26e304d596d4bda09506ec393bbcadda1705a66554293c2dc9",
+    "scripts/amplitude_H010_low30_original_field_added_work_and_natural_blocks_4f20805d.py": "1e5990cfb674e11ed659e5a4ccdb4241589bfd2808f7f1a951eb4498a77b6cef",
+    "scripts/amplitude_H010_actual_positive_low30_3735_fixed_phase_tangent_4f20805d.py": "30e7379d5a8a3271318ad59a38269506a37da693403fac776cac676a273f3aac"
+  }
+}
