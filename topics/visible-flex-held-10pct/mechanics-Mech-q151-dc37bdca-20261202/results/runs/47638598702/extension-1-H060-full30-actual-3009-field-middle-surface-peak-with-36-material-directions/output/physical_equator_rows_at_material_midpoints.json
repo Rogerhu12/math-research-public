@@ -1,0 +1,68 @@
+{
+  "original_native_rows_sha256": "f7b5bf8acca8567a69cc201d7c6752d1190aaf9f4665a07348ff3aef4c4e89d8",
+  "earlier_full_rows_sha256": "684b34ffb7673c6ccc93b64035576520c420232e132d5b63eda04107c3c24389",
+  "current_rows_sha256": "684b34ffb7673c6ccc93b64035576520c420232e132d5b63eda04107c3c24389",
+  "direct_rows_sha256": "5ac5ddb6a03566b2fb92464fe46b6b0734648fef0e3ba72ae7f6905eb882b0ba",
+  "original_native_arrays_sha256": "f2dfe348f5d2eee2ff7db0e88f335c94f85e588e2eee0430319e9412ee04fc57",
+  "physical_shape": [
+    2,
+    3009
+  ],
+  "native_rings": [
+    0,
+    232
+  ],
+  "equator_q_mm": [
+    0.0027717919587358225,
+    0.0027717919587358225
+  ],
+  "independent_two_row_max_error": 1.3877787807814457e-16,
+  "independent_offset_max_error_mm": 2.723515857283587e-16,
+  "source_native_arrays_count": 53,
+  "maximum_registered_seed_error_by_run": [
+    7.105427357601002e-15,
+    7.105427357601002e-15
+  ],
+  "registered_seed_angles": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80,
+    85,
+    90,
+    95,
+    100,
+    105,
+    110,
+    115,
+    120,
+    125,
+    130,
+    135,
+    140,
+    145,
+    150,
+    155,
+    160,
+    165,
+    170,
+    175,
+    180
+  ],
+  "native_reference_sha256": "b452bf55a6ff612efc8713be585f94a39b747febf63b2547fcf37e01fe119474",
+  "gauge_sha256": "196b2266b7467c66e00852aaf948b59e57331f36f72dc4659f415524cda43b74",
+  "geometric_row_gate": 1e-08
+}

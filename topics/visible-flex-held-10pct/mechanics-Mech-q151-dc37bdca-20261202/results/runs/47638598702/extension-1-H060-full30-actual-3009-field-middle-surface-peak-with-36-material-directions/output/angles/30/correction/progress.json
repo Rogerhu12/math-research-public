@@ -1,0 +1,32 @@
+{
+  "contract": "75180c6f101a35983df721f023a9c7b00666771980b405a81a04c4a1fdc3ef80",
+  "history": [
+    {
+      "iteration": 0,
+      "rule": "G3",
+      "step": 1.0,
+      "energy_J": 0.047756364525560695,
+      "slope_Nmm": -4.9096422363244634e-08,
+      "search": "current_G3",
+      "real_actions": [
+        {
+          "source_blocks": 328,
+          "d_H_d_Nmm": 4.1291010299774634e-08,
+          "roundoff_scale": 9.328851734211125e-24,
+          "step": 1.0904284364029113,
+          "remaining_linear_residual_l2_ratio": 0.1878746830805866,
+          "energy_slope_Nmm": -4.9096422363244634e-08
+        }
+      ],
+      "search_status": "short physical model ready"
+    }
+  ],
+  "source": "G3",
+  "field": {
+    "member": "correction/04bb92597d9e8b5c1f352978894761f0dfb79c9e84d2f90a687546e00980b314.npz",
+    "x_sha256": "04bb92597d9e8b5c1f352978894761f0dfb79c9e84d2f90a687546e00980b314",
+    "g_sha256": "29952409c9742d24afdad90d4650d0f1610ee4e035f4e97bd36ecc43560fdc8f",
+    "sha256": "fcd881a3ddef0fdb8c391b0856d247bf32b36db1e048fbf4218232b2f301e126",
+    "iteration": 1
+  }
+}
