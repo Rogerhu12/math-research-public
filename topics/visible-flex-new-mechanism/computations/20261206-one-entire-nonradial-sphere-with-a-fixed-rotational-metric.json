@@ -1,0 +1,33 @@
+{
+  "parent": {
+    "id": 16001113985,
+    "sha256": "306d54df947598e037a2ae819be3d1a894490bd321927aa0cdd75af4f5091a2c",
+    "members": [
+      "negative-whole-circle-0.npz"
+    ]
+  },
+  "caps": [
+    {
+      "length": 5.4,
+      "height": 2,
+      "flat_radius": 2.2
+    },
+    {
+      "length": 6.4,
+      "height": 2.8,
+      "flat_radius": 2.2
+    }
+  ],
+  "radial_degree": 6,
+  "angular_degree": 13,
+  "work_radial": 33,
+  "work_angular": 128,
+  "check_radial": 129,
+  "check_angular": 512,
+  "max_evaluations": 160,
+  "normal_radius": 0.975,
+  "diameter_limit": 9.74,
+  "literal_belt_source_commit": "99eb26b836a1e8e1acc2026953bf70de6a66d34d",
+  "literal_belt_source_blob": "bd8c05633dfba6d46899bd656c6bb3448e8f753a",
+  "scope": "One nonradial embedding and one shared rotational target; true 2-jets at the entire closed periodic belt and both complete planar circular caps. Metric refinement to zero and full-time reach are not claimed."
+}
