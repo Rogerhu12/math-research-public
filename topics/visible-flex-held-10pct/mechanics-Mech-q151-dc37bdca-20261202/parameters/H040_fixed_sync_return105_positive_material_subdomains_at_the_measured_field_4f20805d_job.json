@@ -1,0 +1,20 @@
+{
+  "name": "H040-fixed-sync-return105-actual-material-4-8-correction",
+  "script": "contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H040_fixed_sync_return105_positive_material_subdomains_at_the_measured_field_4f20805d.json",
+    "--plan-sha256",
+    "53c38d45c3220c0c1606a21b10e2e65da9d6addb755a0414d886618e04164f33",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

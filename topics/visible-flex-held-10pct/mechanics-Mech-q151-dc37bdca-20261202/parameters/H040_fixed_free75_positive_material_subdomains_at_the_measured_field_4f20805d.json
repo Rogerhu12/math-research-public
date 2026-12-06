@@ -1,0 +1,80 @@
+{
+  "case": "fixed_free75",
+  "received": [
+    "results/runs/47712100813/extension-1-read-completed-302-303-contact-and-a60-original-numerical-documents/output/H040_fixed_free75/outgoing75_1824_independent_sources_at_same_field.json",
+    "45591aacab8f193384642334fcabf0b6f76d51af4ec7ac8c93e258602a40b363"
+  ],
+  "source_archive": {
+    "run_id": 47707167941,
+    "job_id": 146264319563,
+    "source_commit": "c4482fd825f6f7bbc1c88e431dedfb2260da4f49",
+    "archive_id": 16012973332,
+    "archive_name": "q151-extension-47707167941-1-contact-H040-fixed-free75-1824-independent-original-G3-and-angular-sources",
+    "archive_bytes": 104939,
+    "archive_sha256": "88c68e2f5d39856c47a4f1ba024f8d4593dd4d430d883a3a049248f17aca4630"
+  },
+  "producer": [
+    "scripts/contact_H040_fixed_free75_same_1824_field_on_both_original_independent_sources_4f20805d.py",
+    "9f30efef6f939527ab8bb07b4f20a31ba8bf3d175c9e38e4bc52e5b3d444c2c3"
+  ],
+  "physical_plan": [
+    "parameters/contact_H040_fixed_free75_same_1824_field_on_both_original_independent_sources_4f20805d.json",
+    "ebc83dd2e5786b6eaead98ad364da10fbc870132aa2c3ceebe3b38194b883a79"
+  ],
+  "endpoint": "e805b1a177f1a901e2175b0925ceb62745d5f809efddb852cea7843975b39e31",
+  "operator": "c43ef52883d8b80c4f3d87b1370632567408a0c13b20c673cec7a553c1b2c105",
+  "x": "158c447b61e47c6b6671f102f2939497db3cefb2ab95bd5571bd6d77afa8a93c",
+  "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+  "angular_background": 512,
+  "W_shape": [
+    1830,
+    1824
+  ],
+  "A_shape": [
+    6,
+    1830
+  ],
+  "sites": [
+    {
+      "label": "inner_tensile_principal_curvature",
+      "source_peak": {
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.03208635283417598,
+        "u": 3.3870295796514958
+      },
+      "sigma0": -0.03208635283417598,
+      "u0": 3.3870295796514958,
+      "radius_mm": 1.520230016326759,
+      "radius_to_equivalent_active_disk": 2.5,
+      "g_sigma_sigma": 3706.456871477015,
+      "g_sigma_u": 0.00003419815503831816,
+      "g_u_u": 3708.9642332438857,
+      "sigma_bound": 0.02497064886821846,
+      "principal_quadratic_coefficients": [
+        0.9991511146973978,
+        0.05824653453537867,
+        0.000848885302602239
+      ]
+    }
+  ],
+  "fixture": [
+    0.4,
+    "fixed",
+    "free",
+    15
+  ],
+  "face_grids": [
+    [
+      48,
+      512
+    ],
+    [
+      96,
+      512
+    ]
+  ],
+  "correct": false,
+  "panel_kernel_sha256": "ddbf3d11708d1198ed9873b40fd5e3705af23bb41cf28c72e5937fb3f20d632b",
+  "report_member": "outgoing75_1824_independent_sources_at_same_field.json"
+}
