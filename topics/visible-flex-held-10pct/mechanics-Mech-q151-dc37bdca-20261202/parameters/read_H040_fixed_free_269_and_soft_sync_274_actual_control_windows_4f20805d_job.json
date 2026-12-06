@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-fixed-free-269-and-soft-sync-274-actual-held-controls",
+  "script": "read_H040_fixed_free_269_and_soft_sync_274_actual_control_windows_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_fixed_free_269_and_soft_sync_274_actual_control_windows_4f20805d.json",
+    "--plan-sha256",
+    "7b97c127afd98bdf697b93473a39ae603a811cd92380ac5cbab07e3aae018370",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

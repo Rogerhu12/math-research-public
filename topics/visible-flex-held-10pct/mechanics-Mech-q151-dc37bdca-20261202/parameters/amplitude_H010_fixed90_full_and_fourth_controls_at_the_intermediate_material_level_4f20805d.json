@@ -1,0 +1,53 @@
+{
+  "controls": [
+    0,
+    4
+  ],
+  "measured": {
+    "ref": "f62f45dc958520f0ed2a847c09365d73a0c9e37c",
+    "path": "results/runs/47668491374/extension-1-read-H010-90-three-resumed-actual-fields-and-their-material-sources/output/H010_fixed90_resumed_controls_and_source_cursors.json",
+    "bytes": 6122,
+    "sha256": "35d66d8b1bfc8c61551294595f0a15133aca11534dfec5339bbbd4d64fe3d2a0"
+  },
+  "archive": {
+    "archive_bytes": 215714619,
+    "archive_id": 15992984543,
+    "archive_name": "q151-extension-47644373007-1-H010-90-degree-actual-peak-and-full-controls-with-longer-source-CG",
+    "archive_sha256": "1eebf7ac40efc8314f254ce171ca2dae3ab52df5fc78b4bfb84e026949087ad7",
+    "job_id": 146065861882,
+    "run_id": 47644373007,
+    "source_commit": "de93b23f7f6e682a9d90e107b46b5ca49d917120"
+  },
+  "fine": {
+    "0": {
+      "ref": "f62f45dc958520f0ed2a847c09365d73a0c9e37c",
+      "path": "results/runs/47668491374/extension-1-read-H010-90-three-resumed-actual-fields-and-their-material-sources/output/i00_material_midpoint_responses.json",
+      "bytes": 21535,
+      "sha256": "4e1c591ae7cb2b42e66e2dd2ca9dcee8230a825c69c9450051475cc5c7c485ca"
+    },
+    "4": {
+      "ref": "f62f45dc958520f0ed2a847c09365d73a0c9e37c",
+      "path": "results/runs/47668491374/extension-1-read-H010-90-three-resumed-actual-fields-and-their-material-sources/output/i04_material_midpoint_responses.json",
+      "bytes": 21595,
+      "sha256": "278d86316de5e1ff60879a4d979621112ebe52d7d1769fe598768dfdb9393cca"
+    }
+  },
+  "banks": {
+    "G3": {
+      "path": "results/runs/47668491374/extension-1-read-H010-90-three-resumed-actual-fields-and-their-material-sources/output/G3_original_six_control_source_bank.json",
+      "ref": "f62f45dc958520f0ed2a847c09365d73a0c9e37c",
+      "sha256": "f9b3825c58d972b7c9f82ff14a4992b741506651b8815e99877bc47cf24b7fe5",
+      "bytes": 4840
+    },
+    "G5": {
+      "path": "results/runs/47668491374/extension-1-read-H010-90-three-resumed-actual-fields-and-their-material-sources/output/G5_original_six_control_source_bank.json",
+      "ref": "f62f45dc958520f0ed2a847c09365d73a0c9e37c",
+      "sha256": "3b85f288d9bdfacac1d27a69150dbacb693290ba52ae8f7b1ef9f292758e8fcf",
+      "bytes": 4834
+    }
+  },
+  "operators": {
+    "scripts/amplitude_H010_fixed30_two_actual_intermediate_material_fields_4f20805d.py": "5ebfa0539f586e26e304d596d4bda09506ec393bbcadda1705a66554293c2dc9"
+  },
+  "scope": "Resolve only the full and fourth H010 fixed 90-degree controls in the 3009 material coordinates and compare both against their measured 3045 endpoints."
+}

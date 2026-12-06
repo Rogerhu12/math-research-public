@@ -1,0 +1,16 @@
+{
+  "control": {
+    "body": "H060",
+    "index": 0,
+    "source_receipt": {
+      "path": "results/runs/47664098992/extension-1-read-H060-three-full-amplitude-material-fields-and-source-cursors/output/H060/actual_full_amplitude_sources_and_saved_fields.json",
+      "ref": "18b01f17fa448aa4d69bd0d1a4b12290fbd85627",
+      "bytes": 38961,
+      "sha256": "344bd012a8dd26b471d16b1b1f0e5678915d264f50c093cc25d7d3187c5a8d80"
+    }
+  },
+  "operators": {
+    "scripts/amplitude_H060_three_measured_full_amplitude_fields_on_own_material_space_4f20805d.py": "8fc98e9c78940c88c97aece5716c1931a6d81538900efade908ed1ed57884bcc",
+    "scripts/amplitude_H040_H080_thirtieth_degree_two_measured_middle_surface_controls_at_3009_4f20805d.py": "95f5d01652c5cbb3214c6f2a69eb774cffa27689238069e07af855b8507a6633"
+  }
+}

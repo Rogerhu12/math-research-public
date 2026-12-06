@@ -1,0 +1,16 @@
+{
+  "name": "read-completed-small-K81_M13-archive-with-its-official-byte-hash",
+  "script": "read_archived_fold_and_contact_results_after_completed_short_readers_4f20805d.py",
+  "args": [
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}",
+    "--registration",
+    "parameters/read_archived_fold_and_contact_results_after_completed_short_readers_4f20805d.json",
+    "--sha256",
+    "dc0a1c433a01aee55aa7d0071ad32c2b6f5b3f4f810e202da5f831567bdcc685",
+    "--label",
+    "K81_M13"
+  ]
+}

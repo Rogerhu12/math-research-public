@@ -1,0 +1,146 @@
+{
+  "plan_path": "parameters/contact_H080_soft_free270_curvature_at_two_measured_surface_extrema_4f20805d.json",
+  "archive": {
+    "archive_id": 15995762103,
+    "archive_name": "q151-extension-47651965168-1-H080-soft-free270-original-3017-trial-directions-and-saved-material-tiles",
+    "archive_bytes": 769689,
+    "archive_sha256": "788e7accc4fa9ae13e513b92dd23d37c5c12bdc32949d78068530c1174d19dbd",
+    "run_id": 47651965168,
+    "job_id": 146089868796,
+    "source_commit": "603c9f3ff4bf1eac5f236bd6e88425f391f771ba"
+  },
+  "receipt": [
+    "results/contact_H080_soft_free_out270_3017_membrane_and_two_surface_peak_comparisons_4f20805d.json",
+    "24c4beb9c85c21136ed00014c6a212f46fed630fce8bf6f1202a2b755d1bf0da"
+  ],
+  "parent_plan": [
+    "parameters/contact_H080_soft_free270_two_measured_membrane_windows_4f20805d.json",
+    "2e4ea63739355f5d75cfa7a40a2de54fdda22cf619a7abb42f02098f1c1ca89d"
+  ],
+  "operators": {
+    "scripts/contact_H080_soft_free270_two_measured_membrane_windows_4f20805d.py": "df097e8a6264d5dba89fbdab14dbe063990cbb4860428dd19d5e0fe39d663bef",
+    "scripts/contact_H040_strain_peak_material_windows_4f20805d.py": "c1ded65f5cfba3b6f9b5711f0cc39a274ad3abb16de72e0d963072e49b9c422b",
+    "scripts/contact_footprint_shell_embedding_4f20805d.py": "eb3d743a3afa7c40126c38d7df7eef9365208bbb291151a9b8c07b9c32e16ae2",
+    "scripts/contact_H080_sync_return310_M24_pressure36_4f20805d.py": "20103470ed38ca9e830c835e7a7352ac561071744903beba8d424ad0e89e9159",
+    "scripts/contact_material_footprint_ritz_4f20805d.py": "5d30576c8f63d93b647ea86f4b7fbabb5c5021dc810534a1048d01b7ad0828d6",
+    "scripts/contact_readback_4f20805d.py": "89a0b6c094aa5b1f5274bd3e0e1cf82f343c55f05f69b52c187b59004c6b7fc3",
+    "scripts/contact_F15_held_face_peaks_4f20805d.py": "5aa0ed89f1d89fc341b12ded058c06cfc4ac077dcced4364560c5091dd9d2091",
+    "scripts/contact_H040_soft_free_actual_4096_source_8192_partial_4f20805d.py": "800cce448e0590644166c9ee758ce953cb2e4b9105f409ce02b7cac0e4516a8f",
+    "scripts/contact_parent_stream_rule_4f20805d.py": "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e"
+  },
+  "members": {
+    "measured_free270_six_membrane_directions.json": {
+      "bytes": 27676,
+      "sha256": "35ef3e7f8215c0a12f794027b8fdc706d02f5d4de4aaa71c95522043bc2250ea"
+    },
+    "new_material_work/identity.json": {
+      "bytes": 7481,
+      "sha256": "3c810715120c533fafed83ba59ebbc8d0e58b2c5e31a0dae16d447b6dc02393a"
+    },
+    "new_material_work/reference_arrays/g.npz": {
+      "bytes": 251,
+      "npy_raw_payload_sha256": {
+        "values.npy": "b0333fa5e589ca2c675cda12a007eda3a4a521c975ba1b6ca2000755ec4b1d49"
+      },
+      "sha256": "b6418a3fc6989a0f4b024d401b43090b524ce0c65a41aa0c8e84ce1002391196"
+    },
+    "new_material_work/reference_arrays/gram.npz": {
+      "bytes": 339,
+      "npy_raw_payload_sha256": {
+        "values.npy": "b1719f113f15d4ad9f72d13529a6619561742e73cd279f4bcee857793ce37ada"
+      },
+      "sha256": "705ef57324283bc479b958de3a6cd814597dc51d485ea3ea1257a3813094a7cf"
+    },
+    "new_material_work/reference_arrays/source_map.npz": {
+      "bytes": 360,
+      "npy_raw_payload_sha256": {
+        "values.npy": "5c3ce34fc502fa421432a291a98b6b4a252f2cd2d363667d0d358acd2e2e7851"
+      },
+      "sha256": "d1c814f55a867ad4aeaae3af1aa1f3b52af57782e3fd5323430207a6a7512ba8"
+    },
+    "new_natural_frame/identity.json": {
+      "bytes": 8076,
+      "sha256": "d00ba9f019a269b42cd61358f0164070f5a9997ca39da27c198ea669f2d832b4"
+    },
+    "new_natural_frame/reference_arrays/cross.npz": {
+      "bytes": 104616,
+      "npy_raw_payload_sha256": {
+        "values.npy": "2a62ccd94586bf5465f5e534a14485fc67672a4abf39bebfe3b1a97db100cbdc"
+      },
+      "sha256": "19e0a59de8777297a95e24e276f287a616a60df6653ad20950f07128a15a69de"
+    },
+    "new_natural_frame/reference_arrays/local.npz": {
+      "bytes": 484,
+      "npy_raw_payload_sha256": {
+        "values.npy": "17a42040ff3a67186e62f200f7678e3c0e41df7337d1706d81d67a84798f25b0"
+      },
+      "sha256": "bd4864b59e162fb64652e2ec41d8e461331f5df9e59c7a2b9546a3dfbd4618f6"
+    },
+    "new_natural_frame/reference_arrays/small.npz": {
+      "bytes": 290,
+      "npy_raw_payload_sha256": {
+        "values.npy": "59fb59cdb0f42eb32d4c4d2d42486d41d0dc37a970ab32ca01e8d10005b10544"
+      },
+      "sha256": "5c4a0305baa2f7ed6da798a99738a795587ea0e4ea11d8c0aecbc5b811d77a47"
+    },
+    "new_natural_frame/reference_arrays/top.npz": {
+      "bytes": 141596,
+      "npy_raw_payload_sha256": {
+        "values.npy": "acf40a1fb537bcee541a01bcd83f37780a11ae217071e3860b81a355866a890a"
+      },
+      "sha256": "5f297799d7f0e1f87a9824abfc8a0a68cc4a84627d8bb08fdb337ce221b77cc3"
+    },
+    "peak_field/progress.json": {
+      "bytes": 9068,
+      "sha256": "dbab75fe078f77d969687c151f92bb9d747f4adf184908a7931d5910746d745c"
+    },
+    "peak_field/reference_arrays/contact_gradient.npz": {
+      "bytes": 15822,
+      "npy_raw_payload_sha256": {
+        "values.npy": "a5b0c9891a191b97d741fd6acb49498ca1438ced39de570d34d8bb9d277fb84a"
+      },
+      "sha256": "cac65c5cbb4d164e840ffa6b45389a21b9ec742446d4d37b41fb6fdd12635eb9"
+    },
+    "peak_field/reference_arrays/contact_travel_gradient.npz": {
+      "bytes": 218,
+      "npy_raw_payload_sha256": {
+        "values.npy": "bf1c2028e211dadd92d25d507fcd36098cb01bf86576515629f99bf4a15d30b4"
+      },
+      "sha256": "5bbc01c0e8e34bb1a487e16839f49f8f829f56d980beb52dc38c9d9ec58ee0ca"
+    },
+    "peak_field/reference_arrays/projected_total.npz": {
+      "bytes": 22480,
+      "npy_raw_payload_sha256": {
+        "values.npy": "9fabe1778c6a8ca31485d56df65b92239af597ea41dc4e5e1ea6215362134cfd"
+      },
+      "sha256": "ea5af040c4f6de5ce7b572a1be19e4378ac2e421aec49cae24e1e8db6bee5d29"
+    },
+    "peak_field/reference_arrays/shell_gradient.npz": {
+      "bytes": 23731,
+      "npy_raw_payload_sha256": {
+        "values.npy": "8faa39510ab35c4e8caa0affe367213a669999c32d1b57b0d616b3a659f5950d"
+      },
+      "sha256": "a60ec5b91c191316bf11bb316f9ee2049143e5407600e5d67d8b3c1e30f9b812"
+    },
+    "peak_field/reference_arrays/spring_gradient.npz": {
+      "bytes": 218,
+      "npy_raw_payload_sha256": {
+        "values.npy": "f4bccb5ae986c1b16718d8abdf1c946decdd5688776869ab4202e5314156b52b"
+      },
+      "sha256": "2226577e5ac0a2f6cdd6d1140c1078ebadac6056b7ea0b50a51e7f9059a3f654"
+    },
+    "peak_field/states/beb714d97717589955feb37f216dbeb318d65a0189fc218e652370d3fe732ae5.npz": {
+      "bytes": 27938,
+      "npy_raw_payload_sha256": {
+        "d.npy": "f4bccb5ae986c1b16718d8abdf1c946decdd5688776869ab4202e5314156b52b",
+        "metadata.npy": "10695245978f2230847ea5f1900f8f56e1e29f6a6021a1b19f76d8073d7d2c6f",
+        "x.npy": "61f764407b216f01e039a3607dc28bfd8fa3747a035c477694754438b714eede"
+      },
+      "sha256": "beb714d97717589955feb37f216dbeb318d65a0189fc218e652370d3fe732ae5"
+    },
+    "peak_field/terminal.json": {
+      "bytes": 13786,
+      "sha256": "223d6928fde651d25d6061fbe2038187035afe685b065f92fc864b6ffe60f93b"
+    }
+  }
+}

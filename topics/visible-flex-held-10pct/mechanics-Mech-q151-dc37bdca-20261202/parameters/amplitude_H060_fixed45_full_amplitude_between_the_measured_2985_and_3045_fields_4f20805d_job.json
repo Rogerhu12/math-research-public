@@ -1,0 +1,20 @@
+{
+  "name": "H060-45-full-endpoint-middle-surface-between-the-2985-and-3045-fields",
+  "script": "amplitude_H060_fixed45_full_amplitude_between_the_measured_2985_and_3045_fields_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H060_fixed45_full_amplitude_between_the_measured_2985_and_3045_fields_4f20805d.json",
+    "--plan-sha",
+    "916f84dd16cc26b2aa0aa983afe0b6cc209a21e6cd426aa71538138d5177d5fa",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "268"
+  ]
+}

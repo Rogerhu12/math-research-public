@@ -1,0 +1,50 @@
+{
+  "source_commit": "1a687f576b2cd92b7d747ed0930294979ddc75f4",
+  "published_loads": [
+    "results/source_receipts/sixteen_grip_load_bounds_with_actual_570_controls_4f20805d.json",
+    "f75bdb61ef50d10d29ec508791cd7b8c6c7865919acb9d0584ab0d74792b679f"
+  ],
+  "operators": {
+    "scripts/read_compact_H080_and_H060_completed_path_receipts_from_256_4f20805d.py": "c090418b785dfe9e538a229ff9e56c7f9e39d5c2fc6410c3026cb0aa3b60d1e1",
+    "scripts/read_H080_actual_held_path_short_archive_and_H060_high_order_continuation_4f20805d.py": "c419e717768d93e058b484346840069802e7c0fdc4ff84f221764bec561cab65",
+    "scripts/read_H080_soft_sync_actual_246_outgoing_and_returning_held_states_4f20805d.py": "45461606c0dfa513cb0382113f353f5239daf6f2fe760997557d1ca8109f926b",
+    "scripts/read_ten_actual_grip_prefixes_from_registered_fields_4f20805d.py": "e479e91f2e5114715c1bf8cfbadab2f895ab155d1a66580679cefef65ea59ef9",
+    "scripts/read_H020_H060_H080_registered_grip_paths_from_244_actual_archives_4f20805d.py": "f7403a92089da6b4aa22d68763dbb8368ba086f5acffbe76171c48e8324071de",
+    "scripts/contact_H020_free_H080_fixed_sync_from_signed_sequential_material_fields_4f20805d.py": "9d17b7a4f91e60976af4fad44c01ddf5c67c9bdbfa42051f92650b23f733332e",
+    "scripts/contact_H040_soft_sync_from_own_223_held_source_4f20805d.py": "6f8af8bc55263097bc25e82c4e47e5476d9312857353e1e55f58b2ecd90ad55f",
+    "scripts/contact_four_actual_223_archives_to_first_return_4f20805d.py": "b76fb8f40b842a0592d6927ca11b3fb4868906899b6fe62c03866cdcfd12a1d9",
+    "scripts/read_H040_H060_H080_three_actual_249_grip_histories_4f20805d.py": "590310fdad8f1053265ae7b29ea04b01007d28cbd702d779d016df267f0cd3fc",
+    "scripts/read_H060_soft_free_two_measured_controls_after_110_degrees_4f20805d.py": "6f95e1ef4b20cb1ecb5445926938ff86af9e31437f7a9099db62d5e5bc708cfc"
+  },
+  "cases": [
+    {
+      "key": "H040_soft_sync",
+      "job": "contact-H040-soft-sync-from-95-to-competing-peak-115",
+      "producer": [
+        "scripts/contact_H040_soft_sync_and_H060_soft_free_to_their_measured_peak_windows_4f20805d.py",
+        "cc0c123eaef7cd131634bed0d3569c24991d08864e96a9943824793b0c279e85"
+      ],
+      "producer_request": [
+        "parameters/contact_H040_soft_sync_from_95_to_competing_peak_115_4f20805d.json",
+        "3fa29a3ecbc9b5a3ea90ccdbddb19ccbff40317b3b3bd5f1b627f87fbd653819"
+      ],
+      "registration": [
+        "parameters/contact_H040_soft_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
+        "8d64281a2c1da5a129ab0836a302bea916b4b6e9fea2979b4d52ce6cebf4730f"
+      ],
+      "producer_job": [
+        "parameters/contact_H040_soft_sync_from_95_to_competing_peak_115_4f20805d_job.json",
+        "46da0186e0a41f9d5281cf58fac7100d8ee2bfb9d2ec582c691a854e39872123"
+      ],
+      "archive": {
+        "run_id": 47647018622,
+        "job_id": 146074206496,
+        "archive_id": 15998271343,
+        "archive_name": "q151-extension-47647018622-1-contact-H040-soft-sync-from-95-to-competing-peak-115",
+        "archive_bytes": 839353,
+        "archive_sha256": "bef792bf25693313eae8f98eb17ca323f76df75a4c19dfefbb2031baa9855f60",
+        "source_commit": "1a687f576b2cd92b7d747ed0930294979ddc75f4"
+      }
+    }
+  ]
+}

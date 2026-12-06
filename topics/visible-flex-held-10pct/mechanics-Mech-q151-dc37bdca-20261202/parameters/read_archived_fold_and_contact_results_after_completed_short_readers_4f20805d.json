@@ -1,0 +1,55 @@
+{
+  "sources": [
+    {
+      "label": "K81_M13",
+      "archive": {
+        "run_id": 47674805680,
+        "job_id": 146162049343,
+        "source_commit": "5d5187bbee108e53d94ad1af11b1c2f73f5e0ced",
+        "archive_id": 15998707636,
+        "archive_name": "q151-extension-47674805680-1-read-30-degree-K81-M13-actual-fold-and-original-natural-frame",
+        "archive_bytes": 16670,
+        "archive_sha256": "d590cc3a54a33c8e0b826fc6dfd3b98f4add719b8fbdd5934566fd047c57c466"
+      },
+      "required": [
+        "actual_30_K81_M13_fold_and_measured_source_progress.json",
+        "actual_30_K81_M13_native_frame.json"
+      ],
+      "publish": [
+        "actual_30_K81_M13_native_frame.json"
+      ]
+    },
+    {
+      "label": "M15",
+      "archive": {
+        "run_id": 47674805680,
+        "job_id": 146162049319,
+        "source_commit": "5d5187bbee108e53d94ad1af11b1c2f73f5e0ced",
+        "archive_id": 15998581229,
+        "archive_name": "q151-extension-47674805680-1-read-a90-M15-same-wall-connected-roots-and-adjacent-measured-barrier",
+        "archive_bytes": 9974,
+        "archive_sha256": "7f567a91761eec949080b507047fb0c257adf0373514e48b9f1e01579a676850"
+      },
+      "required": [
+        "actual_M15_connected_endpoints_and_adjacent_barrier.json"
+      ]
+    },
+    {
+      "label": "contact",
+      "archive": {
+        "run_id": 47674598249,
+        "job_id": 146161384820,
+        "source_commit": "58d2506355eabdf61d6a492262601e5396ac098e",
+        "archive_id": 15998716538,
+        "archive_name": "q151-extension-47674598249-1-read-three-266-grip-paths-and-the-4197-field-source-cursor",
+        "archive_bytes": 28675,
+        "archive_sha256": "aca0e629ab1c443a521593f03ede410d0d1d6bddca2c5b8a9d20137aae535806"
+      },
+      "required": [
+        "H060_fixed80/original_stop_and_source_cursor.json",
+        "H060_fixed80/original_member_signatures.json",
+        "measured_grip_counts_and_stops.json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "source_index": {
+    "path": "results/runs/47668491374/extension-1-read-H010-90-three-resumed-actual-fields-and-their-material-sources/output/H010_fixed90_resumed_controls_and_source_cursors.json",
+    "ref": "f62f45dc958520f0ed2a847c09365d73a0c9e37c",
+    "bytes": 6122,
+    "sha256": "35d66d8b1bfc8c61551294595f0a15133aca11534dfec5339bbbd4d64fe3d2a0"
+  },
+  "third_state": {
+    "path": "results/runs/47668491374/extension-1-read-H010-90-three-resumed-actual-fields-and-their-material-sources/output/i03_measured_material_state.json",
+    "ref": "f62f45dc958520f0ed2a847c09365d73a0c9e37c",
+    "bytes": 6725,
+    "sha256": "4ae3d262a21d9fd5fa262c5f70b8cb1f46fff4035439bf184c8bb3cdb157cf7c"
+  },
+  "original_plan": {
+    "bytes": 2019,
+    "path": "parameters/H010_fixed90_peak_controls_from_measured_forces_with_more_krylov_actions_4f20805d.json",
+    "ref": "de93b23f7f6e682a9d90e107b46b5ca49d917120",
+    "sha256": "610c40ba12369aede95de8f0628106e12e000f3b07b30999f632cc3ac701d9fd"
+  },
+  "original_index": {
+    "bytes": 6540,
+    "path": "results/runs/47639919658/extension-1-read-H010-fixed90-six-selected-material-fields-and-source-progress/output/original_material_control_index.json",
+    "ref": "7536ea1550de69a01ba41911d04004a0323db783",
+    "sha256": "8e04f997d44b5f8a75a0b76ea30bd878d844425eea4f525e55d560dea35b3338"
+  },
+  "archive": {
+    "archive_bytes": 215714619,
+    "archive_id": 15992984543,
+    "archive_name": "q151-extension-47644373007-1-H010-90-degree-actual-peak-and-full-controls-with-longer-source-CG",
+    "archive_sha256": "1eebf7ac40efc8314f254ce171ca2dae3ab52df5fc78b4bfb84e026949087ad7",
+    "job_id": 146065861882,
+    "run_id": 47644373007,
+    "source_commit": "de93b23f7f6e682a9d90e107b46b5ca49d917120"
+  },
+  "material_solver": [
+    "scripts/amplitude_H010_fixed_peak_fields_from_measured_gradients_with_longer_krylov_search_4f20805d.py",
+    "33b4af0c5a3c8f06e6793892ed0ddea9296d7c0d6a5467a9e52f8357dcc30ffc"
+  ],
+  "measured_comparison_fields": {
+    "0": {
+      "path": "results/runs/47668491374/extension-1-read-H010-90-three-resumed-actual-fields-and-their-material-sources/output/i00_material_midpoint_responses.json",
+      "ref": "f62f45dc958520f0ed2a847c09365d73a0c9e37c",
+      "bytes": 21535,
+      "sha256": "4e1c591ae7cb2b42e66e2dd2ca9dcee8230a825c69c9450051475cc5c7c485ca"
+    },
+    "4": {
+      "path": "results/runs/47668491374/extension-1-read-H010-90-three-resumed-actual-fields-and-their-material-sources/output/i04_material_midpoint_responses.json",
+      "ref": "f62f45dc958520f0ed2a847c09365d73a0c9e37c",
+      "bytes": 21595,
+      "sha256": "278d86316de5e1ff60879a4d979621112ebe52d7d1769fe598768dfdb9393cca"
+    }
+  }
+}
