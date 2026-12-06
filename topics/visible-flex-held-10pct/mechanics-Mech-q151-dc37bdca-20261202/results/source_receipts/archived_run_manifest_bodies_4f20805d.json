@@ -7613,6 +7613,14 @@
       "producer_script": "read_seven_signed_grip_archives_from_their_original_requests_4f20805d.py"
     },
     {
+      "path": "results/runs/47620356600/extension-1-contact-H020-fixed-sync-from-actual-235-parent-to-first-return/run.json",
+      "bytes": 2185,
+      "sha256": "77834c59d5a51b33502ad3d1fac7e5e2889d0998c2f22500348eb5550c6ef12c",
+      "git_blob": "a0a787f3a93f4187b8b48269ff527007403b4259",
+      "source_commit": "274adac7cdfdf2adc9c9e7866103db2498e97155",
+      "producer_script": "contact_four_sequential_235_grips_from_their_two_actual_archives_4f20805d.py"
+    },
+    {
       "path": "results/runs/47620356600/extension-1-contact-H040-fixed-sync-from-actual-235-parent-to-first-return/run.json",
       "bytes": 2179,
       "sha256": "81581955cbc957f0d54c0400bc7a2bfc84331ae0b2721d796ebf965b1d359ee3",
