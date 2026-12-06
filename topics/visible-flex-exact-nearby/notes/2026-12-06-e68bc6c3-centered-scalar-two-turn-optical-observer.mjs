@@ -2,10 +2,9 @@
  * Full-angle characteristic observations from one actual scalar trial.
  * The evaluator supplies B, W and the residual F on each polar ring.
  */
-export function scalarOptics(K, trial, {angles=128, parts=6, harmonics=32, phaseOnly=false}={}) {
+export function scalarOptics(K, trial, {angles=128, parts=6, harmonics=32, phaseOnly=false, keepScalarJets=false}={}) {
   const ring=K.mesh(trial.data.gamma,trial.data.c).R, mode=3, L=2*Math.PI/mode, N=angles;
   const angle=Float64Array.from({length:N},(_,j)=>j*L/N);
-  const wrap=x=>x-L*Math.floor(x/L);
   function source(row,t) {return row.at(t);}
   let origin=0, table=[];
   for(let i=0;i<ring.length;i++) {
@@ -32,18 +31,27 @@ export function scalarOptics(K, trial, {angles=128, parts=6, harmonics=32, phase
       if(k>0)continue;
       if(table.length&&Math.abs(origin+local-table.at(-1).t)<1e-12)continue;
       const c=new Float64Array(N),iq=new Float64Array(N),H=new Float64Array(N),G=new Float64Array(N),hs=new Float64Array(N),ha=new Float64Array(N),qder=new Float64Array(N),pv=new Float64Array(N),pt=new Float64Array(N),bt=new Float64Array(N);
+      const extra=keepScalarJets?{hh:new Float64Array(N),vaa0:new Float64Array(N),bs0:new Float64Array(N),baseF:new Float64Array(N)}:{};
       let minW=Infinity,maxF=0,maxB=-Infinity;
       const saved=trial.circle?trial.circle(i,t,N).fields:null;
       for(let j=0;j<N;j++){
         const f=saved?saved[j]:trial.at(i,t,angle[j]); if(f.vt!==undefined){const w2=met.w**2,ww=f.vt**2+f.va**2;hs[j]=(f.vt-(f.vt*f.vtt+f.va*f.vta)/w2+met.u*ww/w2)/f.W;ha[j]=(f.va-(f.vt*f.vta+f.va*f.vaa)/w2)/f.W;pv[j]=f.vt;pt[j]=f.vtt;bt[j]=f.Btt;}
+        if(keepScalarJets){extra.hh[j]=f.v;extra.vaa0[j]=f.va;extra.bs0[j]=f.Bss;extra.baseF[j]=f.F;}
         c[j]=-f.Popt/f.Qopt;iq[j]=1/f.Qopt;H[j]=f.H;G[j]=f.G;
         minW=Math.min(minW,f.W);maxB=Math.max(maxB,f.Btt); maxF=Math.max(maxF,Math.abs(f.F));
         if(!(f.Qopt>0&&f.W>0&&Number.isFinite(f.G)))throw Error('undefined corrected scalar characteristics');
       }
-      table.push({i,t:origin+local,k,w:met.w,u:met.u,c,iq,H,G,hs,ha,qder,pv,pt,bt,minW,maxB,maxF});
+      table.push({i,t:origin+local,k,w:met.w,u:met.u,c,iq,H,G,hs,ha,qder,pv,pt,bt,minW,maxB,maxF,...extra});
     }
     origin+=local;
   }
+  return fitScalarOpticalTable(table,N,harmonics,phaseOnly);
+}
+
+/** Recompute the full return after a radial metric perturbation on the same sampled time grid. */
+export function fitScalarOpticalTable(table,angles,harmonics,phaseOnly=false) {
+  const mode=3,L=2*Math.PI/mode,N=angles;
+  const angle=Float64Array.from({length:N},(_,j)=>j*L/N),wrap=x=>x-L*Math.floor(x/L);
   const roots=table.map((v,i)=>v.k===0?i:-1).filter(j=>j>=0);
   if(roots.length!==2||roots[0]!==0||roots[1]!==table.length-1)throw Error('expected one negative band with two boundary roots '+roots);
   for(let i=0;i<table.length;i++){
