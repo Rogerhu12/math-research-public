@@ -1,0 +1,59 @@
+name: Build actual full three-dimensional bridges on the two tilted long handles
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/actual-general-metric-annuli-for-the-two-long-tilted-handle-cap-pairs-20261206.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  main:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 65
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_screen_true_long_axisymmetric_polar_handles_inside_fixed_rounded_shells_for_both_thickness_and_large_rigid_invariant_marked_motion.py
+            /topics/visible-flex-new-mechanism/scripts/r940_join_the_two_complete_tilted_handle_caps_to_the_fixed_lower_shell_by_actual_cartesian_annuli_in_their_corotating_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_co_design_three_actual_handle_bridges_and_read_their_shared_induced_metric_the_complete_tilted_collars_and_a_broad_terminal_silhouette.py
+            /topics/visible-flex-new-mechanism/computations/actual-general-metric-annuli-for-the-two-long-tilted-handle-cap-pairs-20261206.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13'
+      - name: Recover both complete hard pairs and co-design actual annuli for their shared original material labels
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd 'topics/visible-flex-new-mechanism'
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+          python - 'computations/actual-general-metric-annuli-for-the-two-long-tilted-handle-cap-pairs-20261206.json' <<'PY'
+          import hashlib,json,os,subprocess,sys,zipfile,io
+          from pathlib import Path
+          cfg=json.loads(Path(sys.argv[1]).read_bytes())
+          for p,d in cfg['sources'].items():
+              assert subprocess.check_output(['git','hash-object',p],text=True).strip()==d
+          i,d=cfg['artifact']
+          raw=subprocess.check_output(['gh','api',f'repos/{os.environ["GITHUB_REPOSITORY"]}/actions/artifacts/{i}/zip'])
+          assert hashlib.sha256(raw).hexdigest()==d
+          with zipfile.ZipFile(io.BytesIO(raw)) as z:
+              for case,member in cfg['cases'].items():
+                  name,=[n for n in z.namelist() if n.split('/')[-1]==member]
+                  b=z.read(name);Path(member).write_bytes(b)
+                  print('Restored selected hard pair',case,len(b),hashlib.sha256(b).hexdigest(),flush=True)
+          PY
+          python 'scripts/r940_co_design_three_actual_handle_bridges_and_read_their_shared_induced_metric_the_complete_tilted_collars_and_a_broad_terminal_silhouette.py' 'computations/actual-general-metric-annuli-for-the-two-long-tilted-handle-cap-pairs-20261206.json' output
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: general-cartesian-annuli-on-actual-long-handles-${{ github.run_id }}
+          path: topics/visible-flex-new-mechanism/output
+          retention-days: 7
