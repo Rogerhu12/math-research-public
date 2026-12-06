@@ -1,7 +1,7 @@
 import {pairedFieldPrimitives} from './2026-12-06-e68bc6c3-R487-low-schur-paired-balanced-fields.mjs';
-import {correctPhysicalScalarConstant,certifyOddEndpoint,certifyInputLabelClock} from './2026-12-06-e68bc6c3-amplitude-finite-odd-map-full-contour.mjs';
+import {correctPhysicalScalarConstant,certifyOddEndpoint,certifyInputLabelClock,lowerPhysicalQ128} from './2026-12-06-e68bc6c3-amplitude-finite-odd-map-full-contour.mjs';
 const {I,as,ONE,add,sub,mul,div,qr,absTop,neg,one,zero,two,cd,fd,max,min,sq,ex,scalar,upper}=pairedFieldPrimitives(),
- p=(a,b)=>cd(a*b,ONE),point=x=>[x,x],low=x=>-upper(-x);
+ p=(a,b)=>cd(a*b,ONE),point=x=>[x,x],low=lowerPhysicalQ128;
 function size(U,r,d=0,osc=false){let a=osc||d?0n:absTop(U[0]);for(let j=1;2*j<U.length;j++){const n=BigInt(j),z=2n*(absTop(U[2*j])+absTop(U[2*j+1]));a+=p(z*n**BigInt(d),ex(scalar(r,j))[1]);}return a;}
 function label(H,height){let a=0n,b=0n;for(let j=1;j<=H.length;j++){const n=BigInt(j),z=3n*n*absTop(as(H[j-1])),q=p(z,ex(point(n*height))[1]);a+=q;b+=q*n;}return {lower:ONE-a,upper:ONE+a,dev:a,second:b};}
 export function lockedPhysicalClock(flow,label0,{strip='.004',extent='.00000001',grid=8192}={}){

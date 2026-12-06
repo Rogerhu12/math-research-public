@@ -3,6 +3,10 @@
  * All input binary64 coefficients below are mathematical dyadic values. */
 import {pairedFieldPrimitives} from './2026-12-06-e68bc6c3-R487-low-schur-paired-balanced-fields.mjs';
 const {ONE,I,as,qr,add,sub,neg,mul,div,sq,absTop,zero,one,two,fd,cd,max,ex,upper,scalar}=pairedFieldPrimitives();
+export function lowerPhysicalQ128(x){
+ const a=Number(x)/Number(ONE);
+ return a-Math.abs(a)*2**-46-1e-32;
+}
 const coefficientBox=x=>Array.isArray(x)?[BigInt(x[0]),BigInt(x[1])]:as(x);
 const widen=(a,h)=>[a[0]-h,a[1]+h],point=x=>[x,x],hull=(a,b)=>[a[0]<b[0]?a[0]:b[0],max(a[1],b[1])];
 function root(x){if(x<0n)throw Error('negative exact root');if(!x)return 0n;let t=1n<<BigInt(Math.ceil(x.toString(2).length/2));for(;;){const u=(t+x/t)>>1n;if(u>=t)return t;t=u;}}
@@ -49,7 +53,7 @@ export function certifyOddEndpoint(U,H,beta,{strip='.004',outer='.04',n=2048,N=1
  e=absTop(re)+absTop(im);sampledLower=max(sampledLower,re[0],-re[1],im[0],-im[1]);if(e>sampled){sampled=e;where=i;}}
  const factor=qr(BigInt(m+n),BigInt(m-n)),all=add(mul(factor,point(sampled)),mul(add(one,factor),point(tail)))[1];
  return {angles:N,cutoff:n,averagingOrder:m,strip,outer,compositionAbsoluteBound:upper(M),
-  omittedFourierTail:upper(tail),sampledBoundaryL1Upper:upper(sampled),sampledBoundaryInfinityLower:-upper(-sampledLower),samplePeak:where,fullEvenDefect:upper(all)};
+  omittedFourierTail:upper(tail),sampledBoundaryL1Upper:upper(sampled),sampledBoundaryInfinityLower:lowerPhysicalQ128(sampledLower),samplePeak:where,fullEvenDefect:upper(all)};
 }
 
 export function certifyInputLabelClock(U,H,{strip='.004',N=1024}={}){
@@ -68,8 +72,8 @@ export function certifyInputLabelClock(U,H,{strip='.004',N=1024}={}){
  const lo=mul(point(minReal),point(ONE-derivH))[0],Y1=point(Y[1]),Y2=point(Y[2]),Y3=point(Y[3]),
  third=add(add(mul(point(Q[3]),mul(Y1,sq(Y1))),scalar(mul(point(Q[2]),mul(Y1,Y2)),3)),mul(point(Q[1]),Y3)),
  stripLoss=div(mul(sq(r),third),two)[1],lower=lo-stripLoss;
- return {strip,N,frozenOddLabelDerivativeNorm:upper(derivH),materialDerivativeLower:-upper(-minReal),realOddLabelDerivativeLower:-upper(-lo),
-  complexDerivativeLoss:upper(stripLoss),realPartInputClockDerivativeLower:-upper(-lower),clockImaginaryBoundaryLower:-upper(-mul(point(lower),r)[0])};
+ return {strip,N,frozenOddLabelDerivativeNorm:upper(derivH),materialDerivativeLower:lowerPhysicalQ128(minReal),realOddLabelDerivativeLower:lowerPhysicalQ128(lo),
+  complexDerivativeLoss:upper(stripLoss),realPartInputClockDerivativeLower:lowerPhysicalQ128(lower),clockImaginaryBoundaryLower:lowerPhysicalQ128(mul(point(lower),r)[0])};
 }
 
 export function contourPrimitives(){return {pi,trig,harmonics,hyperbolic};}
