@@ -1,0 +1,10 @@
+{
+  "source": {
+    "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_219_controls_4f20805d.json",
+    "ref": "a2894292ad54063b4a21956d2223bfce28eb38cb",
+    "bytes": 44072,
+    "sha256": "ab591d3baf9cf860ad53cb1a21756d123f71e5e08669c5d0fc1a55f842b1fa4a",
+    "git_blob": "c0df79d839db60c698ecdff7aeb70275ddb46a65"
+  },
+  "scope": "Observed maxima over each natural-A branch only through its last accepted control. This rendering reads the signed 219-control table."
+}
