@@ -43,3 +43,25 @@ For an exact slab implementation on each mixed cell, let \(o,k\) be the weighted
 This also applies to unbounded power duals. A certificate only at \(F_f=0\) cannot supply the slab bound by itself.
 
 Finally one must verify for every intended true contact \((p,N)\) with \(a=p-RN\in A_c\) that \(|a_j-(p+RN)|^2\ge 2w_j^2+2R^2\) for every weighted site, including the other continuous new centers. This identifies the whole analytical open patch with the zero level and fixes its true normal there; the local implicit graph theorem makes the patch an open subset of the zero surface. A protected compact subset then admits the [relative \(C^2\) smoothing](R940-a-complete-positive-reach-initial-skin-can-be-smoothed-relatively-to-its-actual-hard-open-patches-with-arbitrarily-small-geometric-loss.md). The slab bound, interpolation constants, diameter and full cross-center conditions still need actual enclosures for each design. None of them gives a common metric at different material times.
+
+## A directed test confined to new active hard sites
+
+There is a second option when the low normal factor in the old skin occurs far from the prescribed hard patches. Let \(F_c(x)=0\), \(c=c_c(x)\), \(v=2x-c\), and \(\rho=|x-c|\). The minimizing barycentric measure is supported on the sites minimizing power \(\pi_v(a,w)=|v-a|^2-2w^2\). This follows from a first-order variation of the barycentric weights. Averaging the common power over the measure gives
+\[
+ \min\pi_v=|v-c|^2+\operatorname{Var}(a)-2\mathbb E w^2=2\rho^2.
+\]
+If the distribution can use old sites alone, \(F_f(x)=0\) and \(c_f(x)=c\); its bound is inherited exactly.
+
+Suppose a new active site is \(a=p-RN(p)\) in the interior of a \(C^2\) hard surface, and \(I-R\,dN\) is invertible on its tangent plane. Along the hard material sheet the weight is the constant \(R\). First-order stationarity gives
+\[
+ v=a\pm sN,\qquad s=\sqrt{2(R^2+\rho^2)}.
+\]
+At a hypothetical point with \(\rho<R\) one has \(s>2\rho\) and \(s<2R\). The outward choice \(v=a+sN\) is impossible under the true hard exterior-center inequalities. In fact, for every active \((q,w)\), subtract \(|v-q|^2=2w^2+2\rho^2\) from \(|p+RN-q|^2\ge2w^2+2R^2\), use \(p+RN-v=(2R-s)N\), and divide by \(2R-s>0\). The result is \((v-q)\cdot N\ge s\). Averaging in \(q\) contradicts \(|v-c|=2\rho\).
+
+For the inward choice \(v=a-sN\), any available site \((q,w)\) with
+\[
+ |q-a|^2+2s\,N\cdot(q-a)-2(w^2-R^2)<0
+\]
+has strictly lower power than the supposedly active hard site. To exclude every \(\rho\le r<R\) at this \(p\), one fixed \(q\) can be checked at just \(s=\sqrt2R\) and \(s=\sqrt{2(R^2+r^2)}\). The expression is affine in \(s\). In an implementation the selected \(q\) may vary between parameter boxes. A negative interval upper bound guarantees that its single choice works throughout that box. Alternatively a negative second variation on the hard site sheet already rules out that stationarity.
+
+The argument does not supply a full normal line at the boundary of a material patch. One may first add each complete boundary curve to the old set using the slab comparison or include the boundary tangent cones explicitly. Then add the open patch interiors. All newly active interior sites above \(\rho\le r\) are covered by the outward contradiction and the inward comparison. For a topology transfer using this second option, one may first deform through nested hard subpatches with the same tests on every intermediate boundary, or compute the final compact body's topology separately. A positive radius estimate by itself does not count boundary components. Independently, true contact and \(\operatorname{Lip}\nabla F_c\le2\) give \(|x-c_c(x)|\ge R-\operatorname{dist}(x,\text{hard})\) at every zero, so a collar of the actual hard patches needs no slab estimate.
