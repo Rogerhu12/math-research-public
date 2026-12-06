@@ -379,3 +379,7 @@
 - [A flat opening must pass a connected normal core and have radius at least twice the required rolling radius](results/R940-the-connected-normal-core-forces-a-horizontal-opening-of-at-least-two-rolling-radii-between-a-closed-lower-lid-and-a-genuine-upper-lobe.md).
 
 - [A full third-anchor source repaired at its distant rolling ball and a terminal similarity tested on eight material layouts](results/R940-a-compact-similarity-removes-the-far-rolling-ball-penetration-of-the-full-third-spindle-source-and-lowers-the-terminal-focal-peak.md).
+
+- [Eight physical two-dimensional spindle deformations, their complete moving family and a short-chord rejection](results/R940-eight-two-dimensional-physical-spindle-graphs-reduce-both-focal-and-material-errors-and-a-short-chord-vetoes-a-lower-terminal-patch-maximum.md).
+
+- [Directed focal determinants at all eighteen selected initial locations after recovery of the true Cartesian bearing](results/R940-the-actual-angular-control-bearing-certifies-all-eighteen-ambiguous-initial-spindle-focal-test-locations.md).
