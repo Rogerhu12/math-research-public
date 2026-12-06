@@ -82,3 +82,31 @@ The right hand side is concave on \([-1,c_*]\). Its value at \(-1\) exceeds \(4A
 These estimates apply to all proper and improper alignments.
 
 For the upper bound on the hard material set use the single pure translation \(d_1-d\). The initial and final disk then have identical horizontal positions for every material parameter. The height difference has magnitude \(2|\operatorname{Re}z^2|\le2A\). Every stationary lid label has discrepancy \(\sqrt{2}|d|<2A\). This proves the claimed equality even with the whole upper disk available as marked data. It gives the lower bound \(2A\) for a closed completion and pays its prescribed thirty percent amplitude whenever \(D_0\le 2q^2/.3=4.6503936\). A larger diameter requires additional moving labels or a change to the given end shapes. The displacement of the pole at intermediate times does not enter this exact endpoint computation.
+
+
+## Exact marked displacement for six tilted initial disks
+
+Let \(U_t\) denote rotation about the fixed vertical opening axis and \(B=R_x(\alpha)\). Give the initial pole horizontal coordinate \((0,h)\) and height \(2.0048\). The upper map at time \(t\) is \(U_{-t}\) applied to the original initial translation and the tilted disk evaluated at material parameter \(e^{it}z\). The stationary lid retains its complete lower marks. Take any of \((\alpha,h)=(\pm.08,0),(\pm.17,0),(\pm.08,.04)\) in radians and physical units. Its hard marked endpoint displacement, over all orthogonal alignments and translations, is exactly \(2q^2=1.39511808\). This also holds when the true roll extent \(g\) of the lid varies in \([.465,.471]\), with unchanged opening radius, static planar support and vertical side length.
+
+Write \(B_1=U_{-\pi/2}BU_{\pi/2}\), \(w=B_1 e_z\) and \(v=Q^Tw\) for an arbitrary comparison \(Q\in O(3)\). The initial axial projection \(c=v\cdot Be_z\) determines the same lower bound \(2A(1+c)+p\sqrt{1-c^2}\) for twice the error, since in the final projection \(w\) the four upper extrema have their height differences reversed. Translations cancel in their range. This covers \(c\ge c_*\) exactly. On its complement use the 48 upper marks at radii \(.4q,.75q,q\) and sixteen actual bearings per radius. For each mark compute \(w\cdot Y-v\cdot X\). At each of three true stationary levels add the upper and lower support values of \(w-v\) on the centered disk contained in that level's planar convex hull. The radii and heights are respectively \((a,0),(\ell+g,-g),(\ell,-2g-e)\). These extremes give a lower bound on the range of the discrepancies for every \(v\) in a direction box. The physical half-space support bound remains valid if the extremal point lies on the boundary of the planar convex hull.
+
+Each of six signed cube faces is radially normalized. In the order of the six input signs \(+.08,-.08,+.17,-.17,+.08\) with offset, and \(-.08\) with offset, the numbers of final boxes paid by the analytic cone and the support comparison are \((43,95),(43,95),(76,143),(76,143),(44,103),(43,95)\). Exact rational parameter areas sum to six for every input. No boxes remain. The interval calculation covers the full roll-width interval at once.
+
+For the matching upper bound align the two poles and apply \(Q=B_1B^T\). The upper horizontal map in disk coordinates is unchanged and the remaining normal displacement is bounded by \(2A\). Each stationary lower point lies within \(3.4\) of the initial pole. Its error is at most \(4\sin(.17/2)\,3.4+\sqrt2\,.04<2A\) by the triangle inequality for the two small rotations and the horizontal pole displacement. Run 47654459138, job 146097581583, stores the full six signed direction covers in artifact 15989209300, 3,799 bytes, SHA256 9f945d256083bf474ab3f818858f76f74279a5860d2d052fcb74f1c354eb51d4. The earlier broad cube normalization stopped at a nonfinite interval before producing a cover. [Directed comparison spheres](../scripts/r940_close_the_exact_tilted_marked_amplitude_by_covering_only_the_directions_outside_the_algebraic_axial_cone.py)
+
+## True hard diameter and rolling pairs for changed initial poses
+
+For the original \(.47005\) roll, seventeen changed or baseline initial poses were tested using a separate directed disk cover. At each upper label \((X,N)\) and lower witness \((Y,M)\), put \(d=X-Y,\ v=N-M\). If a closed completion has reach at least \(r=D_0/10\), its two inner balls give \(8r\ge |d-rv|\). In particular,
+\[
+ r\ \ge\ {|d|^2\over \sqrt{(d\cdot v)^2+(64-|v|^2)|d|^2}+d\cdot v}.
+\]
+Each reported necessary radius is a directed lower bound from actual marks. The sufficient checks independently use \(r=.465\), the whole upper disk and all six signed cross-component distances to the true lid. The circumferential top envelope and the flat lower envelope include all stationary lid bearings. The diameter upper enclosure includes both components and their inward balls. The unknown bridge needs a separate diameter bound.
+
+| Actual initial change | Directed hard diameter upper bound | Six cross checks at .465 |
+|---|---:|---|
+| \(d_y=.025,.055,.08\) | 4.65038501, 4.65029690, 4.65023049 | Full disk covered in all three cases |
+| \(\alpha=+.08,-.08\) | 4.65003787, 4.65038716 | Full disk covered in each case |
+| \(\alpha=+.17,-.17\) | 4.64933238, 4.64997444 | Full disk covered in each case |
+| \(d_y=.04,\ \alpha=+.08,-.08\) | 4.65016713, 4.65018713 | Full disk covered in each case |
+
+A horizontal shift \(d_x=.05\) already gives \(r\ge.466818\), hence \(D_0\ge4.66818\). The exact hard amplitude \(2A\) alone cannot pay its thirty percent requirement. With \(d_x=.08,.14\), actual opposing balls penetrate by more than .0119315 and .0307735 at the corresponding necessary radii .468826 and .472915. The poses \(d_y=.20\) and \(d_y=.29,\ d_z=-.03\) also produce a strict hard collision at their necessary radii .464703 and .462984. At \(d_y=.10,.14\) the verified penetrations instead use the design radius .465. In the latter case the independently proved necessary radius is only .464026. These two design-radius failures carry the narrower conclusion. Run 47653146942 contains the exact parameter areas, the material witnesses, their signed tests and the retained partial boxes. [Directed initial-pose checker](../scripts/r940_certify_the_entire_shifted_initial_upper_disk_against_the_rounded_lid_and_enclose_its_required_radius.py)
