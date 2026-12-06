@@ -1,6 +1,6 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-06 12:39 UTC。** 持续到全部标准满足；每结论即推。尚无完整合格族。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-06 12:48 UTC。** 持续到全部标准满足；每结论即推。尚无完整合格族。
 
 ## 同步与规矩
 
@@ -23,7 +23,7 @@ H<10KB/open<30KB/MD<100KB，ownlog≤5行，数组工件。[本次前态](notes/
 
 小q=.8352/qcover.8353/H2.0048/a.9416/ell.9426/rs.47005/tau.0001/side.0004/c.05/R.47/r.4699，raise(.55,.50,.16)。全硬339叶47643025286；全floor340/两fan150叶47644239963；墙解析≤5/9；47644973372全smooth及两fan下solid；47645132034四edge87864盒/44060叶/精确4/0余。总证 **f2849ee4/827c14d8**：
 results/R940-all-smooth-core-balls-and-both-edge-fans-against-the-lower-solid-close-for-the-smaller-saddle.md
-同ε后reach≥.469897，D≤4.649648387697294，δmat≥1.39511408>.3D，δE>.0115248，完整管余>1%。源/工件见前态，无需再分箱。全O3下界用四上标**加静下整向support**，非四上标单独；根已全文核原69432f3d，释放上姿须重付。
+同ε后reach≥.469897，D≤4.6496483877，δmat≥1.39511408>.3D，δE>.0115248；源/工件见前态。全O3下界用四上标**加静下整向support**，非四上标单独；根已全文核原69432f3d，释放上姿须重付。
 
 小q有限C²五缝场47645421587/J146069134067，work23780/held74420，κ峰2.127968/2.127660/2.128108/2.127986/2.129036，原像改动6.683e−8；具体宽度仍欠连续数界。source **2c2f750e/1e3245b73bbf2b97dcc372c063e1a87967913c8e**，wf210626ca/734e0900，cfg624defa9。art **15986006914/24614136B/76ac376f85e0c2caeeb10b2e3f3571d725c2eaafa53c0e73fcab4a0f2b94ee96** 含smaller-geometry.json和smaller-clock-{1..5}-0-{work,held}.npz，actual/original N×6×3，x/u本片；全x=x+w.X[i−1]。SCALES=[1/8192,1/128,1/128,1/1024,1/8192]、tail=.02W，W≈[.85,.58,.76,1.28,.76018594]；small_model.configuration→model。
 
@@ -47,14 +47,13 @@ results/R940-no-proper-rigid-placement-of-the-middle-enneper-disk-can-match-the-
 **新唯一trigger 2f358225b6601a258776d4a82a3eb1e932f73bef**：
 scripts/r940_twist_the_complete_smaller_inward_core_before_rebuilding_its_true_parallel_surface_and_both_circular_normal_fans.py
 source **f9626ff8/893cb5142ea26cb5f2d60ce9dbb93d0aac23ee04**；cfg49ec9b20/cb2d907da58466212f471f3e7d8dccc18ee712bf；wfeaafb3a5/48da890d。
-真正新core Φ(x,y,z)=(Rot[a b8(z/1.20)](x,y),z)，b8=256t⁴(1−t)⁴截断，C³/det1，上core全不动。a=.2,.4,.6,.8,1.2,1.6,2.4。先算新core三阶，再其自身法二阶，R=.47平行片及两真minor normal fans；圆向κ精确−1/R。不是扭旧物理圆弧。新floor/wall网一次共用；只恢复未改quarter原像，不重12旧输入。先κ/正则/角缝再六球/D/独网；无全管/同g迁移。run待返。
-若纯yaw还不够，cap新物料分离圈ρ≥2的真内距下界表明可迫初弱径>末弦，圈可非平非圆；仅设计目标，需真实大外鼓/返向初内核和全管，不是现有构体。
+真正新core Φ(x,y,z)=(Rot[a b8(z/1.20)](x,y),z)，b8=256t⁴(1−t)⁴截断，C³/det1，上core全不动。a=.2,.4,.6,.8,1.2,1.6,2.4。先算新core三阶，再其自身法二阶，R=.47平行片及两真minor normal fans；圆向κ精确−1/R。不是扭旧物理圆弧。新floor/wall网一次共用，只复原未改quarter。47650386621/J146084835267已返：.2/.4双网21742/73616过κ≤2.12766、六球、有限D4.646363；其余坏在新wall/focal。正式aa0434ea/13fe1bf8真新路L<1.614+1.6|a|，两件仍排原末弦2.719，故不补全管/PDE。art15987574720/61868255B/49d09984。
+cap分离圈ρ≥2可迫初弱径>末弦，仅设计目标。root续单侧高底接核或偏心孔/上极轨道，需真球/标量/D；不简单径膨。
 
 ## D. global与cap：真正释放宽外上盘，仍同时改真实初桥
 
 global保自然特征方形|X|,|Y|≤.60、q=.8352，四原材末标及正开邻不动，四外片轴宽.2352；不是旧窄crescent重复。
-**47649619673/J146082429151** 三强度.006/.10/.30×三真细层：
-细改位/法 .000276800/.00219692，.00461867/.0366922，.0139892/.112007；.10六顺lower保守余+.000165563，.30保守−.007274并非实穿证。角导误1.01e−7/1.02e−6/6.91e−6。art **15987706546/365975109B/87f7bfcd65a465676d082ce4a399626172bcb0911b4cd40489a69a3c9af11471**。首.006真exact同g/整开盘双号reach .4699/保最终四标证 **b3021e39**；不是闭体。
+**47649619673/J146082429151** 三强度.006/.10/.30×三真细层，最大位/法改.0139892/.112007；全字段保。art **15987706546/365975109B/87f7bfcd65a465676d082ce4a399626172bcb0911b4cd40489a69a3c9af11471**。首.006真exact同g/整开盘双号reach .4699/保最终四标证 **b3021e39**；不是闭体。
 冻结子域先w=e^{iτ}z再旋π/4；中时固定49内点+4对角rim，原弱轴rim不冻结。cap仅对这新53标及已有姿叶形成真正新必要门，撤原20rim/极位球，改用.67q弱点真材路径极位<2.09；不重原73标全pose。global续更强真正Goursat及有向upper核，维护GAPS。旧widewingp1.4全O3新标>1.501证a52dc453/89847461，不含完整桥。
 
 ## E. exact：早原层与三代B5已合成同一个完整spindle
