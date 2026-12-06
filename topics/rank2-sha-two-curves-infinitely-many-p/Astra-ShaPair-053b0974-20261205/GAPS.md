@@ -420,3 +420,8 @@ R100 B× construction使用K_B∩G在Cf上的真实type，非假定它逐点固�
 ### diagonal h2判据解决了什么
 
 目标的至少一条原曲线非零现由同一anisotropic quadratic组合精确检测，不再要求cross product低于4。所需仍是证明某个S外packet的真实z有无界分母，非在别的标量上找非整；实际arch估计和tame纤维保持，没有得出整数阈值矛盾。
+
+
+### shared-study完整profile范围
+
+全primitive角色的signed square只在添加norm ideals后成为全群环式，本文没有错误宣称原X全imprimitive Euler等于raw L Euler。这些norm在需要的低阶截断中整消，所以多元真实低阶检测已完整；缺的是其无限study非零供给。

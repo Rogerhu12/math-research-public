@@ -36,13 +36,13 @@
 
 - R99对角新接口：同一actual X¹³⁷,¹³⁷+3X²¹⁹,²¹⁹=Y为固定integer alphabet。对q=1(mod4),−1(mod3)，绝对pure相位ε_d^J、a₁₃₇²,a₁₃₇a₂₁₉,a₂₁₉²∈Q_q与−3 nonsquare给原Y的T²系数非零 iff 至少一原M′非零。真composite wild-only cyclic quotient的两个centered差逆在identity给z∈Q，各q_i分母exact J_i−1−min_d v(Ca_d²)，双bad则为0；无其它分母素数。两行真实不同Euler用common companion return保mod q_i同单位。house仍含全部tame纤维与√|G|，未证明任有限例外外出现增长。
 
-- R100：同一signed W在fixed cofinal J|j成为disc3有限Brandt函数，保Gauss phases、全部tame与b_p；actual good谱为q−1+χ_D(q)(α²+barα²)。old period character=τ_D|K¹，每local中心−1均+1，fixed central-trivial lift的谱为AI_K(ψ₁τ_D)的rational quadratic twists。新remote unary传输与derived E_q逐term分离old genus，完整signed平均只留λ₀=τ_D⁻¹χ₁₃₇N，精确等b_pφ(p^j)乘单一fixed F₀环类period。含所有even tame与inflated character，parent不丢。两个Hecke因子恰原137/219；−311 donor未混入，原principal跨p非消失仍缺。
+- R100：同一signed W在fixed cofinal J|j成为disc3有限Brandt函数，保Gauss phases、全部tame与b_p；actual good谱为q−1+χ_D(q)(α²+barα²)。old period character=τ_D|K¹，每local中心−1均+1，fixed central-trivial lift的谱为AI_K(ψ₁τ_D)的rational quadratic twists。新remote unary传输与derived E_q逐term分离old genus，完整signed平均只留λ₀=τ_D⁻¹χ₁₃₇N，精确等b_pφ(p^j)乘单一fixed F₀环类period。含所有even tame与inflated character，parent不丢。两个Hecke因子恰原137/219；−311 donor未混入，原principal跨p非消失仍缺。共享同一study ℓ的任多split辅助给真多变量w² identity模各norm ideals，后者在modℓ^a,I^t(t<ℓ)消失；原usual Fitting和混合二/三矩深界保全部imprimitive Euler。
 
 ## 当前路线与未付处
 
 R64原single/double支持及R86–94给固定p的usual有限双向判据；需无穷moving p排除两原principal M′同时消失。共同AP上的1244U_q全角张量、完整负母principal及trace-zero X都是原接口，尚无独立水平非零下界。
 
-当前优先原R99的fixed old Weil vector/definite disc3完整相位、跨study tame norm及实际principal pairing；原Hankel/Padé预算仍保wild、nongenerator、marker-split与固定arch费用，已证nonprincipal下界不移作principal。
+当前优先真对角有理identity分母与同study多辅助混合低阶项的强制非零；fixed old谱/相位/单genus均已付。原Hankel/Padé仍保wild、nongenerator、marker-split及arch费用，raw零池或nonprincipal非零不移作principal。
 
 #85/#84/#86同步及提交号见[协调记录](notes/coordination-backlog-20261205-1902.md)。较早路线和已排除的桥均保存在结果/open/GAPS，不重做。
 
@@ -50,7 +50,7 @@ R64原single/double支持及R86–94给固定p的usual有限双向判据；需�
 
 00:22:51 UTC在scratch新sparse副本actual pull读2757e8ac，根/题面未变；23:50:46 private实际pull读12512531、私根未变。此前RAM重置与两类限流均已恢复；00:23十二项已推结果补评#85/84/86，IDs见协调记录。每条新结论继续actual pull/rebase后推。
 
-- public_read_commit: 2757e8ac50010a91cbb21ce8e481246d3e224d56
+- public_read_commit: 5beb07173866b63a074fa1067f8b6193679a035a
 - private_read_commit: 12512531c6040565f695220f9e4e03eb29c032b5
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

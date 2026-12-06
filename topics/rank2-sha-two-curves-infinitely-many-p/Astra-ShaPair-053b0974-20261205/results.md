@@ -442,3 +442,8 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 ### R99 补充：同时读取两条原首导数的一个有理坐标
 
 完整证明：[one rational coordinate](results/R99-supplement-one-rational-coordinate-for-both-individual-principal-derivatives.md)。同一actual composite除法点的Y=X¹³⁷,¹³⁷+3X²¹⁹,²¹⁹取固定有限Z alphabet；evenness、swap与绝对Fourier相位给实整性及Y♯=Y。直接标定原pure细胞的c_d=ε_d^J，三张真实pair表推出a₁₃₇²,a₁₃₇a₂₁₉,a₂₁₉²∈Q_q。在q≡1(4),−1(3)时−3 nonsquare，故原T²系数a₁₃₇²+3a₂₁₉²非零恰至少一原usual primary有限。对finite packet明确取wild-only cyclic商；保两行各自Euler，外推P′₀=(1−q⁻¹)id与common companion周期给其它删素在study处同余common unit。第二centered primitive全部coeff彼此差整数，identity z∈Q因此精确保全表分母：有成功的q_k处depth为J_k−1−min_d v_q(Ca_d²)，两导都零则0，此外无分母素数。此判据消除cross product阶≥4的歧义，仍未取得对任有限例外之外的实际分母增长。
+
+
+### R100 补充：同一study素数的多辅助原混合矩
+
+完整证明：[shared study mixed moments](results/R100-supplement-mixed-original-moments-at-a-shared-study-prime.md)。任大split ℓ、q_i≡1 modℓ^a且Gaussian split，把同一actual composite X_α推至P=∏C_(ℓ^a)。完全ramified角色上沿原R32 CRT及R100 single-genus求得精确oriented square；其它角色的误差严格在各N_i=Σ[g_i]的整ideal和中，因为Ann(∏T_i)=(N_i)。这些norms在modℓ^a,I^t、t<ℓ中全消，不除群阶、不冒称全imprimitive Euler等于L-factor。原R28/JLK arbitrary conductor augmented determinant保全部usual及finite factors，故双bad得w²∈I⁸于同截断环；多元Gauss norm给所有真实总degree2/3混合系数估值≥ceil(a/3)、ceil(a/6)。modℓ非零quadratic迫两条皆finite，非零cubic迫至少一条；所需无限study非零仍未证明。

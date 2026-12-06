@@ -547,3 +547,8 @@ canonical相位、每个retained Euler、cyclic odd quotient和identity反射已
 ### 新精确有理目标
 
 对任有限研究例外集S，取S外q≡1(4),−1(3)的finite packet，证明新Y第二primitive的同一个identity有理数分母沿允许层数无界。已证这恰表示packet内至少一条原曲线在某q的usual primary有限；它已消除cross product阶的歧义。完整wild纤维、两个Euler及其共同局部unit均已付，当前house允许双bad给出的整数，不可仅凭有理分母判据称目标完成。
+
+
+### 同study真正mixed的供给任务
+
+对任有限S，需找到S外split ℓ与若干q_i≡1 modℓ^a，使真实单table的mixed quadratic或cubic有足够浅非零。多Sylow互质拼接不能替代共享同一ℓ的这一步；imprimitive error现已在准确norm理想中付掉。有限个非零样本仍不完成无穷多个study素数。

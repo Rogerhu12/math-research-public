@@ -620,3 +620,8 @@ root全文核81b94b54、global独审通过；核Gaussian乘法operator代表索�
 root全文读native b0783df，global末核通过。特别将R87 finite c提升绝对ε^J：原Amice q^-J Fourier换元x=D_dk_Jb、完整DFT的2iD_d对侧规范使D_d消掉，两行共shift；prime相位来自真实higher fibre非零校准，再用G乘法。核q5(mod12)的−3 nonsquare、q_i≠1 modq_k可递归、两行独立P_J在指数0共同scalar的finite companion return、纯u_J=−Cλ^Ja²+πu_{J−1}与true I/I³阶。h2 identity全coeff差整数；h3 identity因anti-inversion恒零，已明确不误用。wild-only非整个odd quotient，house保∏(q_i−1)。前项反射native推701e2056d57e12ed9ea864b3d36646de09264b53，readbbbb1b55规则未变。
 
 00:22:51新scratch cone-sparse实际pull2757e8ac50010a91cbb21ce8e481246d3e224d56成功，规则两blob未变；RAM副本重置后改用持久scratch路径。00:23补评#85 7448320215/#84 7448325971/#86 7448326081成功，12项此前排队结论已同步。
+
+
+### 2026-12-06 00:25 UTC — 同一study的真实多辅助低阶项
+
+root全文读native383cf9c2，并全文复读已登记R28 actual equivariant zeta/minor/local-row/usual finite-factor证明，核P改任有限abelian quotient未使用cyclic性；旧JLK主猜想输入不重证。逐primitive profile的CRT系数、cofinal multi-q theta和single old genus、两个CM方向、CST moving local product与old固定Laurent常数复核；Ann tensor kernel中norm向量是primitive direct summand，故没有除ℓ，所有truncated binomial确为ℓ^a倍数。多元tU_i Gauss保每个mixed monomial。前项diagonal native推bdf1ab746845e67e95fb0a229689e03cdd226b91，#85补评7448339228成功。00:24重查全9题issue，无新增题；#85/84/86自23:35以来无他会新评论。
