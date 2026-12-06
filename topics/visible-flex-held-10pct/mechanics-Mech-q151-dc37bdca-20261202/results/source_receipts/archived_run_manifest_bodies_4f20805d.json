@@ -8605,6 +8605,14 @@
       "producer_script": "read_H010_fixed60_full_and_fourth_controls_in_the_measured_intermediate_material_space_4f20805d.py"
     },
     {
+      "path": "results/runs/47679276088/extension-1-read-H010-free-30-well-and-H080-resumed-60-and-90-degree-positive-fields/run.json",
+      "bytes": 2404,
+      "sha256": "2a9fd2a61cb7b99f1df0f50b90fa2c9f6054067c352cacacb99b7df536cc1066",
+      "git_blob": "68895672e7aa7320514fcd5b86e8413e93e4b6bb",
+      "source_commit": "a89af06b7a5f4120e3e6f26bd9d3ad4aa6981f20",
+      "producer_script": "read_H010_4035_well_and_H080_resumed_positive_fields_from_their_archives_4f20805d.py"
+    },
+    {
       "path": "results/runs/47679276088/extension-1-read-H020-two-free-yaw-271-actual-grip-paths-and-stops/run.json",
       "bytes": 2621,
       "sha256": "aaf75e38c9ceb954fa6e94ecbd728e68be273491b815d8e0245ab17ebf9f109e",

@@ -1,0 +1,8 @@
+{
+  "source_commit": "a89af06b7a5f4120e3e6f26bd9d3ad4aa6981f20",
+  "retained_current_manifest": "results/runs/47679276088/extension-1-H060-45-full-endpoint-middle-surface-between-the-2985-and-3045-fields/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2404,
+  "tracked_directory_before_bytes": 199334632,
+  "registry_sha256": "208626c2869f3b6464e009e2e13df18d641388ad8c5ec5e7c5394ee979852782"
+}
