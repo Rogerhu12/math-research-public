@@ -128,3 +128,5 @@ export function testFrozenLabel(coeff,label,{angles=2048,strips=[0,.0005,.002,.0
   mean+=real/angles;if(err>worst){worst=err;where=y;}}
   return {stripY:strip,materialSamples:angles,maxEvenDefect:worst,where,mean};});
 }
+
+export function transportBasis(){return {cardinal,turnPair};}
