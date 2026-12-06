@@ -237,3 +237,8 @@ R147 [completed-ray supplement](results/R147-supplement-the-completed-two-column
 
 
 R147 [dyadic and CM tensor supplement](results/R147-second-supplement-the-dyadic-translates-and-four-cm-factors.md) replaces the single-leg χ8 twists, after the stated progression projection, by exact local2 translates in the original two global representations. All F/S dyadic labels are retained. Opposite rational twists identify the three Artin tensors, and the positive-function Π character yields the two original E137/E1 squared-ray constituents and two fixed order17 constituents. This does not compute the linear completed period. New external-session R365/R367/R368 and7c95/R1 are credited with their full hypotheses in the source increment.
+
+
+## R148 — The actual mixed angular curve and its proper invariant cohomology
+
+[R148](results/R148-the-fixed-mixed-curve-of-the-original-angular-section.md) proves that the two degree34 rational maps in the original137 section have disjoint branch loci. Their smooth integral fibre product has genus1089. Its pullback to E₁² is integral with one ordinary fourfold point and four nodes, and normalization genus18487. The exact original jets and quadratic node field are retained. The proper μ4² invariant H¹ is the2178-dimensional tensor-augmentation cohomology, while the node differences have zero image in both ambient elliptic factors. Root/global independently executed the finite exact branch certificate. No original angular nonvanishing follows from these geometric facts alone.

@@ -127,3 +127,6 @@ R147补篇现已完成两单侧ray F/S与双侧Ψ的真正inclusion–exclusion�
 
 
 R147第二补篇保留P后真正2-old translates，将三completed项的表示tensor统一为原E137/E1相反平方射线加两个fixed order17槽；未评旧17特殊值或规范linear period。私R365的finite-primary前件不能由MW混合高度非零删除；R367已付total length但未供一般cp非零；R368仅增fixed37。公7c95真实Shapiro障碍表明R145还须控制actual moving norm的额外算术，已归先。
+
+
+R148已证明原mixed零曲线的μ4²商是smooth geom integral genus1089，lift归一genus18487，节点branch差投到两ambient E均零；完整proper invariant H¹是两rational-cover augmentation sheaf的tensor。原Q−1系数仍是带theta frame的实际arithmetic functional，须保其relative/marked数据；仅找一个低阶jet或宣称该系数为proper Frobenius特征值不成立。继续实际Frobenius计算及对应比较。

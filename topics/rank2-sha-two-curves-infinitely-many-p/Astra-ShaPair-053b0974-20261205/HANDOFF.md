@@ -32,13 +32,15 @@ Castella 2204.09608v3（2026-02）现用 Th.B/Rem.1.3.1：已知两MW点不自�
 
 **最新接读归先：** [来源增量](notes/source-increment-heights-total-length-fixed37-and-ray-symbols-20261206.md)记录私957/R365、R367、R368及公7c95/R1，root全部全文读、global独核R367。R365的$\Theta'_r=-2I c_p\mathcal E j/\log(1+p)$保usual primary有限前件；$(4dc_p)^2=2q_p$另需cyclodet非零。R37混合MW高度非零不取消此有限性前件。R367付整个长度$\ell\Sha[p^\infty]=2v_p(c_p)$（原大split饱和range），无独立跨p非零。R368付第二枚fixed37的usual Sel=2、whole Sha=0及$c_{37}=1/4\bmod37$；双窗仍有限。7c95在真实orbit fields内可任意改ε而保augmentation/其他local cups，但未保原moving norm，准确约束R145余下工作。
 
-当前继续：实际single-sided old-level trace的全AL/Gauss/Euler规范；同一mixed零曲线的完整几何与真正高阶Cartier读取。只有无穷不同p的通常Sha结论才算首目标，两个原目标均未完成。
+**R148：** [真实mixed曲线](results/R148-the-fixed-mixed-curve-of-the-original-angular-section.md)由原A/B、A/C的两degree34映射给smooth geom integral genus1089；lift到E₁² geom integral，唯一四重点及四节点后genus18487。1009全resultant/gcd证明支值分离，原jet $w=\epsilon(z-770iz^5+O(z^9))$与node域K√482精确核；proper μ4²不变H¹为两augmentation sheaf tensor的2178维空间。branch差在两个ambient E上的像为零。最高Q−1原Cartier functional仍保完整frame，未冒作proper Frobenius特征值。
+
+当前继续：实际single-sided old-level trace的全AL/Gauss/Euler规范；该mixed曲线的精确Frobenius/几何CM因子与真正高阶Cartier读取。只有无穷不同p的通常Sha结论才算首目标，两个原目标均未完成。
 
 ## 实际同步与规则
 
-22:53离线的R147补篇已CAS推df951497，回执7466545570；基稿4e51df10回执7466474685。23:00 native恢复，空间不足的pull失败不计成功；本会对象缓存逐文件hash核后移到可用盘，23:05实际公库pull/rebase与API逐源对账成功，23:06私库actual pull成功。三README blob未变。完整旧同步在归档；API不充作actual pull。
+22:53离线的R147补篇已CAS推df951497，回执7466545570；基稿4e51df10回执7466474685。23:00 native恢复，空间不足的pull失败不计成功；本会对象缓存逐文件hash核后移到可用盘，23:05实际公库pull/rebase与API逐源对账成功，23:06私库actual pull成功。三README blob未变。R147第二补篇9b2ec4b4已native推，public实际rebase读74e84e6f；23:15执行端再次离线，已核R148暂走规则门+CAS，恢复后实际pull对账。完整旧同步在归档；API不充作actual pull。
 
-- public_read_commit: 74e84e6f97f9750414cd35715b6393666a1a7c09
+- public_read_commit: 58959f555e762dfc1102fb8368e4b2808a0c9f75
 - private_read_commit: d7bd7744e5bad5e6238a48fa5e57a1339271f0c2
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
