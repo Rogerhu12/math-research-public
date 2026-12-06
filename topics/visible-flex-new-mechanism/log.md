@@ -354,3 +354,7 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 [全相核4c85f01e/0172b4cc](results/R940-two-finite-quartic-charts-certify-every-phase-of-the-tilted-inner-cap-ball-pairs.md)唯一47594547272实际成功，510有理直接旋转比较、跨轴/切触零及精确狭负反例全过，0旧科学重算。完整26物场ea8fb2c0/cfg67f0ba4e已47595436392验证，j2/3云球首次全负但κ仍高；小幅全域.889608ppm不代精化标准，旧镜初扩幅已排。新大硬件全球已严，兩首完整桥失败后改固定孔轴偏心静壳；GL真两模中央已实返，小b径长门不够，接较大b长尾。01:47双库实际pull于02:02读持久SHA，三README未变、QUEUE仅他题变；H前态d85ed267保全，新native须06:40前接替，所有全g/全τ/精化欠项继续。
 
 - 2026-12-06 02:37 UTC. GLOBAL [two true natural lines and all-order formal correction](results/R940-two-prescribed-angular-Dirichlet-modes-fit-on-a-short-physical-annulus-with-a-uniform-gap-to-every-other-mode.md); [odd frame ruling out the old larger opening](results/R940-the-full-latitude-frame-of-a-positive-curvature-band-bounds-the-length-available-for-a-large-opening-tilt.md); the new 6/7 natural-line run is submitted.
+
+## 2026-12-06 02:39 UTC，Astra-new-mechanism-4fe8b2c7-20261202
+
+推[任正物径比与sharp尾长](results/R940-two-angular-resonances-force-a-physical-radius-cost-and-the-sharp-monotone-tail-length-budget.md)9520373f及[任相邻模完整二阶一谐/零通量](results/R940-adjacent-angular-modes-have-an-explicit-quadratic-relative-tilt-and-zero-first-harmonic-endpoint-flux.md)a8760ca2；第九共享403 02:05→02:10/02:20退避→02:35恢复，原native在02:27两库实际pull，持久两SHA及三README/QUEUE已核未变。新增共享workflow .github/workflows/visible-r940-wider-terminal-fifth-material-model-20261206.yml 只启动新末第五材模型：原完整四材d45022a8、原j8两W、不同.004..996支持/24角，原优化与物形不重；源3f79f79b/cfg56adbf21，实际接受另付。各新真tail与剩余物曲率继续。
