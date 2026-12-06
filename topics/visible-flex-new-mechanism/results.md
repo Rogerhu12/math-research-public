@@ -8,6 +8,8 @@
 
 ### 新增：实际保留桥的径长与静球同解
 
+- [One free positive cap stays within a certified common pole placement](results/R940-the-entire-free-quartically-flat-nose-and-its-two-motion-witnesses-obey-one-intrinsic-pole-frame-budget.md) At necessary radius .9669 the two actual motion marks stay within .010332 and .041697 of one proper pose on the whole cap. Integer material paths give a separate all-twist necessary test.
+
 - [A moving two-mode entrance on the complete eccentric shell](results/R940-two-clamped-entrance-harmonics-and-a-variable-spatial-turn-carry-the-complete-polar-half-above-the-same-rigid-eccentric-shell.md) Sixteen physical and material parameters reduce the held strain of three actual terminal shapes. Their measured curvature and marked displacement remain outside the target.
 
 - [The curvature distribution detects the equal-area image change](results/R940-the-equal-area-rolling-spheres-have-a-detectable-intrinsic-curvature-change-and-two-broad-physical-shape-parameters-can-be-tested-against-it.md) Any re-registration of these fixed images retains a curvature-square deficit. A whole parallel displacement and axial stretch yield explicit joint equations on new images.
