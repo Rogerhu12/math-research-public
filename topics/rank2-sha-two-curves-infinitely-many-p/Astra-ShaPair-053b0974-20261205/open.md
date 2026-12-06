@@ -198,3 +198,6 @@ R108的[实际Brandt证书](results/R108-supplement-the-primitive-gaussian-brand
 
 
 [R112固定广义Jacobian的真实Kummer供给](results/R112-auxiliary-primes-detecting-the-fixed-generalized-jacobian-point.md)无条件证明：每个充分大研究p（两分裂型）都有正密Q≡1mod8p、χ137(Q)=+、Frob_E[p]=−1，使实际Z_Q非p次幂。若原Brandt的plus等式在这些Q成立，则同一E137的Sha[p∞]=0对所有充分大p；这最后一句仍为条件结论，有限例外也未处理。
+
+
+[R113固定quartic真角表](results/R113-a-fixed-quartic-character-table-for-the-generalized-jacobian.md)把同一个Z_Q精确写成C∏x^{χ_Q(F(x/c))}，F的四根已在Qi，C固定；所有碰撞leading常数和总质量N−Q−3已付。此几何表与原H_Q共享F_Q×标签，仍须证明相同乘法一阶矩，尚未把quartic表置入原Brandt模块。

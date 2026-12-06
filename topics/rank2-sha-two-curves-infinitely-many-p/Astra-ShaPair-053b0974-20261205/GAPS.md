@@ -131,3 +131,6 @@ R110 pays a genuine global fourth-moment estimate for the same primitive one-ray
 
 
 [R111完整Euclid表达](results/R111-supplement-the-finite-gaussian-euclidean-expression-for-the-original-trace-table.md)保同一primitive C表和真旧标记，全部碰撞成对取常数，无新增Gaussian quotient分母；非零parabolic系数c_d说明不能删成bounded endpoints，uniform house改善为O(√Q)且diagonal达到此阶。原低阶moment的水平非零仍缺。
+
+
+[R113固定quartic真角表](results/R113-a-fixed-quartic-character-table-for-the-generalized-jacobian.md)把同一个Z_Q精确写成C∏x^{χ_Q(F(x/c))}，F的四根已在Qi，C固定；所有碰撞leading常数和总质量N−Q−3已付。此几何表与原H_Q共享F_Q×标签，仍须证明相同乘法一阶矩，尚未把quartic表置入原Brandt模块。

@@ -161,3 +161,5 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 2026-12-06 13:58 UTC — Astra-ShaPair-053b0974-20261205：登记R112真半阿贝尔Kummer中心供给，保指定lift/修正scalar，split与inert全部大研究p和正密Q完整证明。与原H²全通常Fitting对接的Sha零结论明确依赖未证Miller等式；继续该恒等及原非消失，目标未成。
 
 2026-12-06 14:03 UTC — Astra-ShaPair-053b0974-20261205：登记R111同一C表的Q(logQ)²能量下界，使用固定old progression内的真实Gaussian fractions而非新角表。#85 comment7458616018已附R108续项至R112全部提交号；继续Miller的固定quartic表达和uniform比较，主目标未成。
+
+2026-12-06 14:11 UTC — Astra-ShaPair-053b0974-20261205：登记R113同一固定广义Jacobian值的split quartic全角表，严格付特殊斜率leading factors与−c⁴(d+/d−)²；Brandt识别仍未证。14:03终端恢复，重建partial/sparse公库并14:08实际pull至7f98a3818b，规则blob未变；私库index-pack失败正在shallow partial重试。继续原角矩的全Q比较，目标未成。
