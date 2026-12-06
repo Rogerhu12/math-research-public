@@ -1,0 +1,28 @@
+{
+  "source_script": "scripts/r940_join_both_complete_spatial_rims_of_the_disk_and_its_reflection_by_a_closed_isometric_rectifying_strip_with_two_independent_soft_space_curves.py",
+  "source_git_blob": "54ef6eadc125cd0710d7d229b29dfcb2d79888f9",
+  "dependency_blobs": {
+    "scripts/r940_evaluate_a_whole_flat_outer_annulus_and_four_planar_open_seats_on_a_finitely_bending_mixed_curvature_translation_disk.py": "c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e"
+  },
+  "restore": [],
+  "phases": [
+    1,
+    0.85,
+    0.55,
+    0.35,
+    0.2,
+    0.08,
+    0.02
+  ],
+  "designs": [
+    [
+      1.12,
+      7.04
+    ],
+    [
+      0.55,
+      6.52
+    ]
+  ],
+  "bounds": "The ratio u is signed relative to the native normal. Full signed curvature holds on every reachable root. Each design has a separate fixed flat metric and half-length."
+}
