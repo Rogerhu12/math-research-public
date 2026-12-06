@@ -41,3 +41,11 @@ export function priceSeparatedBands(record,m=46,n=2048){
  const full=norm('upperBefore')+norm('changeUniform'),finite=root(q(1+9*m*m)),di=[a,b,d,v].map(x=>as(x.changeIntegral)[1]);
  return {m,n,stripPhysical:'.017',instantaneousFinalEitherDirection:upper(mx(full,pref)),instantaneousChange:upper(mx(norm('changeUniform'),pref)),integratedChange:upper(mx(norm('changeIntegral'),pref)),integratedFiniteLowGeneratorChange:upper(mx(finite,di[0]+2n*di[1]+di[2])+di[3])};
 }
+
+export function pricePhysicalForcings(first,second,record,column,n=2048) {
+ if(record.angularDomain!=='Mobius strip .045'||record.commonParameterRange!=='actual N64 metric to actual final metric')throw Error('actual complex strip comparison required');
+ const t=as(record.chart.newWLower)[0],V=as(record.delta.W.upperBefore)[1]+as(record.delta.W.changeUniform)[1],dV=as(first.price.whole.v)[1]+as(second.price.whole.v)[1],realV=(q('.6319375')-1n)/2n-q('.0111290')-dV;
+ if(t<=0n||realV<=0n)throw Error('scalar denominator lost');const rd=root(t)-2n,inv=dv(ONE,rd),fac=pow(inv,3),g=q('1.235'),du=q('13.261'),w=q('1.722'),w2=mx(w,w),invBridge=dv(ONE,q('.9987')-1n),P=q('1.5101')+as(first.price.whole.pW)[1]+as(second.price.whole.pW)[1],A=q('.5111')+as(first.price.whole.aW)[1]+as(second.price.whole.aW)[1],dW=mx(2n*g,mx(P,P)+mx(A,A)),D={};for(const k of ['Bss','Btt','Bst'])D[k]=as(record.delta[k].upperBefore)[1]+as(record.delta[k].changeUniform)[1];const dk=BigInt(column.maxSlope),k=as(record.curvature.conformal.upperBefore)[1]+as(record.curvature.conformal.changeUniform)[1],ds=mx(2n*g,D.Bss+ONE)+mx(du,mx(P,invBridge)),dt=mx(2n*g,D.Btt+ONE)+mx(du,mx(P,invBridge)),db=mx(2n*g,D.Bst)+mx(du,mx(A,invBridge)),det=mx(D.Bss,D.Btt)+mx(D.Bst,D.Bst),ddet=mx(ds,D.Btt)+mx(dt,D.Bss)+2n*mx(db,D.Bst),WF=mx(w2,det)+mx(k,V),dWF=mx(mx(2n*g,w2),det)+mx(w2,ddet)+mx(dk,V)+mx(k,dW),KW=dv(mx(mx(w2,2n*ONE),root(V)),4n*(realV*realV/ONE)),evalEta=mx(fac,dWF+mx(mx(q('1.5'),dv(dW,t)),WF))+mx(mx(absTop(as(second.states[2].KW)),KW),2n*g+dv(dW,2n*t));
+ const r=ep(-I('.034')[0])[1],tail=n+1,weight=mx(ep(-I('.017')[0]*BigInt(tail))[1],root(dv(2n*ONE,mx(ONE-r,q(3*tail))-1n)));
+ return {n,physicalKWBorder:upper(KW),physicalEtaBorder:upper(evalEta),normalizedFarKW:upper(mx(KW,weight)),normalizedFarEta:upper(mx(evalEta,weight))};
+}
