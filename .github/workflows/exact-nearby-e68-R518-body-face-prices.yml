@@ -1,0 +1,79 @@
+name: R518 physical body traces
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-R518-body-face-prices.yml'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r518_body_actual_face_prices.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  complete-traces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      TOPIC: topics/visible-flex-exact-nearby
+      OPENBLAS_NUM_THREADS: 1
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            README.md
+            topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/*e68bc6c3-*.mjs
+            /topics/visible-flex-exact-nearby/notes/*e68bc6c3-*.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-amplitude-locked-midpoint-phase.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+      - name: Verify current rules and physical inputs
+        shell: bash
+        run: |
+          git pull --rebase origin main
+          git rev-parse HEAD > "$RUNNER_TEMP/r518-read-sha"
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:$TOPIC/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          mkdir -p "$RUNNER_TEMP/physical" "$RUNNER_TEMP/prices"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16005690625/zip" > "$RUNNER_TEMP/state.zip"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16009714893/zip" > "$RUNNER_TEMP/clock.zip"
+          unzip -qj "$RUNNER_TEMP/state.zip" 'physical-input.v8' -d "$RUNNER_TEMP/physical"
+          unzip -qj "$RUNNER_TEMP/clock.zip" '*roots.json' '*metric.ndjson' -d "$RUNNER_TEMP/physical"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16015817559/zip" > "$RUNNER_TEMP/trial.zip"
+          test "$(sha256sum "$RUNNER_TEMP/trial.zip" | cut -d' ' -f1)" = 6acc7bc91fea3b49ddcf7a64f30c8463b311e6e5440dfcee6efcf757e09f8136
+          unzip -qj "$RUNNER_TEMP/trial.zip" 'body-trial-*.npz' -d "$RUNNER_TEMP/physical"
+          test "$(sha256sum "$RUNNER_TEMP/physical/physical-input.v8" | cut -d' ' -f1)" = 089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb
+          node "$TOPIC/notes/r508_physical_material_integral/physical-time-input.mjs" "$RUNNER_TEMP/physical/physical-input.v8" "$RUNNER_TEMP/physical" --jets-only
+      - name: Bound both actual initial traces and the central material mismatch
+        run: |
+          python -m pip install numpy
+          python "$TOPIC/notes/r508_physical_material_integral/r518_body_actual_face_prices.py" "$RUNNER_TEMP/physical" --nodes 65536 > "$RUNNER_TEMP/prices/body.json"
+          cat "$RUNNER_TEMP/prices/body.json"
+      - name: Record this observation
+        shell: bash
+        run: |
+          out="$TOPIC/notes/2026-12-07-e68bc6c3-R518-physical-body-face-receipt.json"
+          python - "$RUNNER_TEMP/prices/body.json" "$RUNNER_TEMP/r518-read-sha" "$out" <<'PY'
+          import json,os,pathlib,sys
+          body,head,out=map(pathlib.Path,sys.argv[1:])
+          report={"readCommit":head.read_text().strip(),"rules":["b9484a599d60e395cafa7258690df32bca330fc2","7e2b93d66ee7dc61b0962cd6f2545dceb01daf12"],"run":os.environ["GITHUB_RUN_ID"],"physicalCache":"089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb","clockArtifact":16009714893,"bounds":json.loads(body.read_text())}
+          out.write_text(json.dumps(report,indent=2)+"\n")
+          PY
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add --sparse "$out"
+          git commit -m "Record complete physical bounds for all three material traces"
+          for wait in 0 1 2 4 8; do
+            sleep "$wait"
+            before=$(git rev-parse HEAD)
+            git pull --rebase origin main
+            readsha=$(git rev-parse origin/main)
+            test "$(git rev-parse "$readsha:README.md")" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git rev-parse "$readsha:$TOPIC/README.md")" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+            echo "Verified upstream $readsha before receipt push"
+            if git push origin HEAD:main; then exit 0; fi
+          done
+          exit 1
