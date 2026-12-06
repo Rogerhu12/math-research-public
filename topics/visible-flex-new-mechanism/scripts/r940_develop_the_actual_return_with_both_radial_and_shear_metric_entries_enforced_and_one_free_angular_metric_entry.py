@@ -63,6 +63,51 @@ def azimuth_field(source,v,psi):
     P=np.cosh(.18*v);dp=.18*np.sinh(.18*v)
     return X,P[:,None]*E,V,(-(P*dp)[:,None]*V+(P*P*k)[:,None]*N),dp[:,None]*E+(P*m)[:,None]*N,nn[:,None]*N
 
+def verify_world(X,reference,y,frames):
+    # Differentiate the one literal Fourier/quintic world map between nodes.
+    # Compare with the target sampled independently at the same shifted rays.
+    from math import comb
+    n=X.shape[1];omega=2j*np.pi*np.fft.fftfreq(n,d=cap.PERIOD/n)
+    def az(a,k):
+        f=omega**k*np.exp(omega*cap.PERIOD/(2*n))
+        # Even grids use the real cosine for their Nyquist coefficient.
+        f[n//2]=(((-np.pi*n/cap.PERIOD*1j)**k)*np.exp(-.5j*np.pi)).real
+        return np.fft.ifft(np.fft.fft(a,axis=1)*f[None,:,None],axis=1).real
+    h=np.diff(y)[:,None,None]
+    def control(j):
+        x,v,a=j[:,:,0],j[:,:,1],j[:,:,3]
+        return np.stack((x[:-1],x[:-1]+h*v[:-1]/5,x[:-1]+2*h*v[:-1]/5+h*h*a[:-1]/20,
+            x[1:]-2*h*v[1:]/5+h*h*a[1:]/20,x[1:]-h*v[1:]/5,x[1:]))
+    cc=control(X);cr=control(reference)
+    def jets(c,z):
+        rows=[]
+        for order in range(3):
+            d=5-order
+            B=np.array([comb(d,k)*z**k*(1-z)**(d-k) for k in range(d+1)])
+            rows.append(np.tensordot(B,c,axes=(0,0)))
+            if order<2:c=np.diff(c,axis=0)*d/h[None]
+        x,v,a=rows;return np.stack((az(x,0),az(v,0),az(x,1),az(a,0),az(v,1),az(x,2)),axis=2)
+    overall=np.zeros(3);peak=0.;gmax=0.;refmax=0.;nodal=0.
+    for z in (.25,.5,.75):
+        v=y[:-1]+z*np.diff(y)
+        j=jets(cc,z);jr=jets(cr,z);point=[]
+        for i,b in enumerate(v):
+            idx=min(4,np.searchsorted(frames.split[1:-1],b,side='right'))
+            point.append(frames.spl[idx](b))
+        point=np.asarray(point);T=np.stack((az(point[:,:,1],0),az(point[:,:,2],0)),axis=2)
+        target=T@T.swapaxes(2,3);A=np.linalg.inv(np.linalg.cholesky(target))
+        def err(g):return A@(g-target)@A.swapaxes(2,3)
+        g=j[:,:,1:3]@j[:,:,1:3].swapaxes(2,3)
+        gv=err(g);base=err(jr[:,:,1:3]@jr[:,:,1:3].swapaxes(2,3))
+        E=np.linalg.eigvalsh(gv);gmax=max(gmax,float(np.max(abs(E))))
+        refmax=max(refmax,float(np.max(abs(np.linalg.eigvalsh(base)))))
+        overall=np.maximum(overall,np.max(abs(gv[:,:,[0,0,1],[0,1,1]]),axis=(0,1)))
+        N=np.cross(j[:,:,1],j[:,:,2]);N/=np.linalg.norm(N,axis=2)[:,:,None]
+        hl=j[:,:,[3,4,4,5]]@N[:,:,:,None];hl=hl.reshape(*hl.shape[:2],2,2)
+        W=np.linalg.inv(np.linalg.cholesky(g));peak=max(peak,float(np.max(abs(np.linalg.eigvalsh(W@hl@W.swapaxes(2,3))))))
+    return dict(gram=gmax,relative_entries=overall.tolist(),peak=peak,reference_reconstruction_error=refmax,
+                independent_sites=int(3*(len(y)-1)*n))
+
 class Sweep:
     def __init__(self,t,n,fine,c):
         physical.Source=Recovered
@@ -150,6 +195,8 @@ class Sweep:
             curvature=float(np.max(abs(k))),support=float(np.min(dot(S[:,:,0],N))),positive_margins=np.min(g,axis=0).tolist(),
             terminal_height=[float(S[-1,:,0,1].min()),float(S[-1,:,0,1].max())],
             worst=[float(y[ids[0]]),float(s[ids[1]])])
+        if len(rows)>=2:
+            report['independent_world']=verify_world(S,self.W.ref[:len(rows)],y,self)
         print('TWO_PHYSICAL_METRIC_CONSTRAINTS',json.dumps(report),flush=True)
         return report
 def main():
