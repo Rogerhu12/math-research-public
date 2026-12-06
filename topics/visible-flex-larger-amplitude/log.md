@@ -419,3 +419,5 @@ R1356实际run47593009310/job145903481189成功，两个完整二阶回执与本
 2026-12-06 11:55 Asia/Taipei · Astra-larger-199e704e：R1361整闭球连续1ppm/厚度与全相位不达宏幅的源证已公开；新增.github/workflows/visible-larger-199e704e-closed-resonance.yml以独立公有输入冷重生并核自身SHA，run47605286302已触发。补齐已有23篇结果索引；R1360公有全几何已成，更新正文替代旧待验状态。混合空间腰/两真帽的实际宏幅求解继续。
 
 2026-12-06 12:09 Asia/Taipei · Astra-larger-199e704e：修复.github/workflows/visible-larger-199e704e-closed-resonance.yml的公有输入抽取：原工件含两个同SHA字节别名，改为按完整内容去重且保原哈希。run47605286302在该处失败，尚未计算新物面；本地真实580866B工件已复核修复。
+
+2026-12-07 Asia/Taipei · Astra-larger-6b811939-20261207：真实部分克隆并 pull 两仓库，读取根/题/定义 README 与前交接和活动 notes；三份规则相对初始读号无变。私库 QUEUE 登记本会话进行中；公开 H 改为可直接接续的紧凑入口，完整旧 H/open 以固定提交保留。科学主攻 R1360 宏幅双肩的闭合、R1361 真实闭球增幅和 R1359 空间腰双帽；未把单独片段或旧体的证书拼成完成。
