@@ -142,3 +142,13 @@ $$
  .005602279499\le V_*(.2)\le .005604264094 .
 $$
 The [integer source](../notes/2026-12-06-e68bc6c3-matching-threshold/target.mjs) and [complete short target table](../notes/2026-12-06-e68bc6c3-matching-threshold/target.json) use the archived small inputs and include all unresolved donor frequencies in the enclosure.
+
+
+## The returned row is the source on a common level graph
+
+In the coordinate $z=\int_0^y a^{-2}$ let $h=1/a$, $\kappa=h''/h=a^4K$ and $G'=\kappa$, $G(0)=0$. Invert the genuine strictly increasing primitive in radius at fixed $(x=q,\theta)$ and extend the inverse $U=z$ by zero below $x=Q(\theta)$. On the common subcylinder $x<M$ the true distributional equation is
+$$
+ U_{\theta\theta}+(G(U))_{xx}=-h(U)h'(U){\bf1}_{x>Q}+
+ a_* C_g(\theta)\delta_{x=Q(\theta)} .
+$$
+The two terms on the right are positive. Cropping gives the entire interface coefficient $(Q_{\epsilon,\theta}^2+\kappa(z_\epsilon))U_x=a_\epsilon C_\epsilon$ before passage to the true axes and the weak rim. The [full proof](../notes/2026-12-06-e68bc6c3-matching-level-source/proof.md) integrates this identity twice in the level and twice in angle, giving a state-and-control order-preserving expression for the complete seam. Its value at the single upper level $x=M$ and all angles already detects equality to the donor. A further positive angular integration gives the equivalent condition with target $a_*\int_\theta^{\pi/2}(\eta-\theta)^3 C_*(\eta)(M-Q(\eta))\,d\eta/6$. The [complete target table](../notes/2026-12-06-e68bc6c3-matching-level-source/force-cubic.json) has 1025 angular knots, each of radius below $3.552132\cdot10^{-6}$, with continuous lower interpolation cost below $7.2948\cdot10^{-8}$. An actual radial control still has to produce the required level field and its regular polar extension.
