@@ -1,0 +1,8 @@
+{
+  "source_commit": "3264e407e28141f375da8af8caa9957bb5cd5a7c",
+  "retained_current_manifest": "results/runs/47619922309/extension-1-read-seven-original-grip-archives-with-correct-signed-paths/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1887,
+  "tracked_directory_before_bytes": 197290196,
+  "registry_sha256": "e95c440347041a8dd5adc6eb5a28246cea2a02b44ca617a9f95540968f259540"
+}

@@ -7571,6 +7571,14 @@
       "git_blob": "d1e3b49ca954045fcb12aa8c9930d6c4a896b4c0",
       "source_commit": "a1531bca9c55bb7aaf801e84545710276771db43",
       "producer_script": "read_H080_soft_sync_two_hand_releases_and_H020_free_actual_stops_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47618942986/extension-1-read-three-original-223-234-grip-archives-and-real-stops/run.json",
+      "bytes": 1887,
+      "sha256": "c8455e9f91ae66c7c3a2fa0ae5fc8c5adf563a0beb1e8de9b8b08eb6e9591ac0",
+      "git_blob": "926368e18cfa42e6ed87d4e04c0929d6290c330a",
+      "source_commit": "3264e407e28141f375da8af8caa9957bb5cd5a7c",
+      "producer_script": "read_three_223_234_grip_archives_with_their_actual_stops_4f20805d.py"
     }
   ]
 }
