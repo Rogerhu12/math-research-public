@@ -1,0 +1,14 @@
+{
+  "name": "plot-H080-soft-sync-first-measured-complete-held-cycle",
+  "script": "plot_H080_soft_sync_actual_complete_first_held_cycle_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/plot_H080_soft_sync_actual_complete_first_held_cycle_4f20805d.json",
+    "--plan-sha256",
+    "13c9f66e675a1496dfcd1fc9b57cac1f72277d4ca35705500d1c37ab5b3ec8be",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

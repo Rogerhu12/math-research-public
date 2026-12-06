@@ -1,0 +1,13 @@
+{
+  "schema": "q151-original-complete-held-cycle-plot-v1",
+  "measured_record": [
+    "results/runs/47630955029/extension-1-publish-two-signed-grip-path-counts-loads-and-returns-from-256/output/H080_soft_sync_signed_path.json",
+    "ad13f625b7c40acbedaa08047d59a33425cfcb87b20e90022b841586f8249280"
+  ],
+  "archive_plan": [
+    "parameters/read_compact_H080_and_H060_completed_path_receipts_from_256_4f20805d.json",
+    "06a1c79c4276560204600caa52b72a998e23fd11657f39292e7cc82aa690cbcf"
+  ],
+  "compact_reader_sha256": "c090418b785dfe9e538a229ff9e56c7f9e39d5c2fc6410c3026cb0aa3b60d1e1",
+  "source_commit": "897f3d53a624d5945216f263a78a7c2f16094548"
+}
