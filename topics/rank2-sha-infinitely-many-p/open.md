@@ -172,3 +172,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1197 后的原门
 
 [固定conductor-14六扭族的严格秩与有理点](results/R1197-certified-ranks-and-points-for-the-fixed-conductor-fourteen-family.md) 已登记。固定候选族已具严格秩数据，仍要把原CM非零检测及全部旧包、相位和局部条件转回该有限Q曲线族。纯三次配对的秩为(2,0),(1,1),(0,2)，不能仅凭表便认扭向或保持Hecke独立非零。当前继续匹配Yang/Wigner实际toric输入与原分项卷积。
+
+
+## R1198 后的原门
+
+[两原测度的固定幺正树值与准确中心权](results/R1198-the-fixed-unitary-tree-values-of-the-two-original-measures.md) 已登记。真实原中心现在是固定有限值集在p²层的一个指定带权和。有限状态、非加权Hecke递推或逐斜率反对称非零仍不支付tame平均后的中心非零及小绝对值；继续核实际全局JL谱及同一中心权，不以范围有限偷换符号分布。
