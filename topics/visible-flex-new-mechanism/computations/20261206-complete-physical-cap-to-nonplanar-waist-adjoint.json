@@ -1,0 +1,19 @@
+{
+  "phase": 0.025,
+  "rho": 0.955,
+  "focal_weight": 0.25,
+  "support_weight": 1,
+  "belt_steps": 360,
+  "new_amplitudes": [
+    0.02,
+    0.08
+  ],
+  "source_blob": "f8ab85926ce1375cc08e4fe6632350745f0ec4a6",
+  "retained_full_newton_artifact": 16014046690,
+  "retained_full_newton_sha256": "720a2865a4fbf77ee87034fbf53723183c50e9faa8efeffa1f39581cbe651620",
+  "old_belt_optimization_repeated": 0,
+  "old_cap_optimizations_repeated": 0,
+  "one_replay_reason": "Reconstruct only the retained new nonplanar waist's actual RK4 stages for its new whole-cap objective, matching the saved final state before using its adjoint.",
+  "new_work": "exact full C2 boundary-lift and general nonplanar Frenet/chord adjoints, complete actual-world derivative checks, six new full hard-belt/cap pairs",
+  "validation": "linear lift transpose, full cap boundary finite differences at two epsilon values, three independent complete true-waist/negative-belt/harmonic-cap finite differences; preserve original boundary interpolation error and actual failure scope"
+}
