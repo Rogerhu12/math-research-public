@@ -1,0 +1,29 @@
+name: Certify the wide nonround material bay on the genuine closed-sphere hard geometry
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-certify-the-wide-enneper-material-bay-and-its-real-diameter-witness.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  hard-domain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the single new hard-geometry and pair certificate
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/0c0aae5ff04ddec952337bba58ae1bf86d5964f4/topics/visible-flex-new-mechanism/scripts/r940_certify_a_nonround_material_bay_of_the_enneper_disk_whose_actual_terminal_diameter_exceeds_the_complete_initial_size_budget.py" -o bay.py
+          test "$(git hash-object bay.py)" = "42ca3034764a6c7c0092f28ff73ac1625d97424a"
+          python -m pip install --disable-pip-version-check python-flint
+      - name: Certify the entire new bay and all old-new and new-new ordered conditions
+        run: python -u bay.py result
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: directed-nonround-enneper-bay-on-the-real-thin-lid
+          path: result
+          retention-days: 45
