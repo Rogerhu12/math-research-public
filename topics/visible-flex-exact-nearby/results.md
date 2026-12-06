@@ -310,3 +310,5 @@
 - [R493. 完整修正scalar回返的精确二次无理旋数](results/R493-an-exact-quadratic-rotation-of-the-complete-corrected-scalar-return.md)：223条有序真足的连续区间传播把同一固定848场在两物理λ端的旋数夹于−91/139与−55/84，故某λ*有ρ=−(769+√5)/1178；Yoccoz给真正两奇光学标签。次主b、有效共轭、全高低逆与非线性零未付。
 
 - [R495. 两个完整正极帽的全频Robin下界](results/R495-all-frequency-robin-bounds-for-the-two-positive-polar-caps.md)：同1923/N46实际C4场配真R484小帽，距转圈.24的完整极区DN南≥−6.7I、北≥−2.7I，含均值与全部角频；径向弱上解和真实界面flux跳全付，无须主残差假定。整个转点帽另在|F|≤1/600下成立，最终N96及负带完整作用另付。
+
+- [R496. 完整混合Jacobi的无穷维径向可逆部分](results/R496-an-invertible-infinite-dimensional-radial-part-of-the-full-mixed-jacobi-operator.md)：同N64真连续场，按每个物理傅里叶模取h_j≤1/(500+100|j|)；所有模间节点零迹函数组成的闭空间能量>.0158911、真逆<62.94，H¹节点投影<1.010023，故全径向补空间可精确消去。无限角节点Schur、小除数、真实边框与非线性零仍待。
