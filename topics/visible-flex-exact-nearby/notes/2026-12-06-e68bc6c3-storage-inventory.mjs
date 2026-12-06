@@ -3,7 +3,7 @@ import {execFileSync} from 'node:child_process';
 import {mkdirSync,writeFileSync} from 'node:fs';
 import {resolve} from 'node:path';
 const topic='topics/visible-flex-exact-nearby',
- lines=execFileSync('git',['ls-tree','-r','-l','HEAD','--',topic],{encoding:'utf8'}).trim().split('\n'),
+ lines=execFileSync('git',['ls-tree','-r','-l','HEAD','--',topic],{encoding:'utf8',maxBuffer:32*1024*1024}).trim().split('\n'),
  rows=lines.map(s=>{const m=s.match(/^\d+ blob ([a-f0-9]+)\s+(\d+)\t(.*)$/);return m?{sha:m[1],bytes:Number(m[2]),path:m[3]}:null;}).filter(Boolean),
  order=a=>a.slice().sort((a,b)=>b.bytes-a.bytes),out=resolve(process.argv[2]);
 mkdirSync(out,{recursive:true});
