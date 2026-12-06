@@ -1,5 +1,8 @@
 # results：最近结论与完整历史索引
 
+- [The genuinely new wider terminal material model passes the complete original gate; actual pullback is next.](results/R940-the-new-wider-terminal-material-model-passes-its-complete-original-numerical-gate.md)
+- [Any positive physical radius pays the two-mode spectral cost; the monotone tail length bound is sharp, including equality.](results/R940-two-angular-resonances-force-a-physical-radius-cost-and-the-sharp-monotone-tail-length-budget.md)
+- [Every adjacent angular pair has an explicit quadratic relative tilt and an automatically vanishing endpoint first-harmonic flux.](results/R940-adjacent-angular-modes-have-an-explicit-quadratic-relative-tilt-and-zero-first-harmonic-endpoint-flux.md)
 - [Full latitude-frame monodromy and the odd lift exclude the larger tilted pair for the nearly horizontal double-mode radial window.](results/R940-the-full-latitude-frame-of-a-positive-curvature-band-bounds-the-length-available-for-a-large-opening-tilt.md)
 - [Two real flat-end natural lines, a nonzero second-order relative tilt, and all finite-order compatibility on a single thick initial sphere.](results/R940-two-prescribed-angular-Dirichlet-modes-fit-on-a-short-physical-annulus-with-a-uniform-gap-to-every-other-mode.md)
 
