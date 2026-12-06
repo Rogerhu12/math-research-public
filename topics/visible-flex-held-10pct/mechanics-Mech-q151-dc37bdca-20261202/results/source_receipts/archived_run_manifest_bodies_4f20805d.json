@@ -8475,6 +8475,14 @@
       "git_blob": "307f666251902f4ab00b6504506cf0b29cc089ef",
       "source_commit": "e9f4245c5dc789a6788aba69a6a1b87b42ee2638",
       "producer_script": "read_H040_H080_actual_3009_intermediate_responses_on_30_degree_peak_fields_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47664098992/extension-1-read-H060-three-full-amplitude-material-fields-and-source-cursors/run.json",
+      "bytes": 2684,
+      "sha256": "cf46c4382fd00ae7c632686896a1de316b86db4be2e7fd954d3708f3b4c96c6c",
+      "git_blob": "e13b927762ed029c45be1163b4d2774c784e6ee6",
+      "source_commit": "e59d1c16bd7c372905efa156ce6b16eab9005f4a",
+      "producer_script": "read_H060_actual_full_amplitude_material_fields_at_45_60_and_90_degrees_4f20805d.py"
     }
   ]
 }

@@ -1,0 +1,8 @@
+{
+  "source_commit": "e59d1c16bd7c372905efa156ce6b16eab9005f4a",
+  "retained_current_manifest": "results/runs/47664098992/extension-1-read-H020-60-actual-full-endpoint-at-intermediate-3009/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2684,
+  "tracked_directory_before_bytes": 199970233,
+  "registry_sha256": "1913cb94d6284ecc1623a5f179f7bc892938e2261cd0cb0badbbb7a8d4dc8d26"
+}
