@@ -1,0 +1,8 @@
+{
+  "source_commit": "7fdc6d4af6cd61cd827fe4e42249bc62018023c2",
+  "retained_current_manifest": "results/runs/47645925731/extension-1-read-60-M9-thinner-affine-wall-and-measured-signed-flanks/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 5663,
+  "tracked_directory_before_bytes": 199667959,
+  "registry_sha256": "9cc0ba4894fb517022f4442572f41deae37d7997becff1f70fc04c46ac616296"
+}
