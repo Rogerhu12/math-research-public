@@ -7,7 +7,7 @@ import time
 
 import numpy as np
 from flint import arb,ctx
-import r940_propagate_the_sixteen_directed_spindle_points_through_the_original_angular_fields_rigid_cap_pose_and_conditional_flows as prior
+import r940_propagate_the_sixteen_directed_spindle_positions_through_the_original_angular_fields_rigid_cap_pose_and_conditional_flows as prior
 
 pre=prior.pre
 ex,vec,dot,add,sub,scale=prior.ex,prior.vec,prior.dot,prior.add,prior.sub,prior.scale
