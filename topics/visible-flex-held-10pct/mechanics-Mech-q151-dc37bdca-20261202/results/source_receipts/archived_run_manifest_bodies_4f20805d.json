@@ -8699,6 +8699,14 @@
       "git_blob": "05c3c2366c0fb0593b6fd0fdad319b07c3bbadb7",
       "source_commit": "6e1769eaa1a2df24e77cfcece9ed905355912627",
       "producer_script": "fold_resume_two_measured_original_material_sources_at_the_saved_cursor_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47686146545/extension-1-read-H080-fixed-sync-return310-actual-3599-source-and-three-faces/run.json",
+      "bytes": 1924,
+      "sha256": "be90e6784f83e4ad3ad544f9a8e07c452740882647128d50cb54ba9cee7a11bb",
+      "git_blob": "e6f031b4d234be8f27eeda42adb321390f07ae4d",
+      "source_commit": "21e4ea74ee4adcea4a7507a4ee1e51ee17582304",
+      "producer_script": "read_H080_fixed_sync_return310_actual_3599_field_and_adjacent_surfaces_4f20805d.py"
     }
   ]
 }

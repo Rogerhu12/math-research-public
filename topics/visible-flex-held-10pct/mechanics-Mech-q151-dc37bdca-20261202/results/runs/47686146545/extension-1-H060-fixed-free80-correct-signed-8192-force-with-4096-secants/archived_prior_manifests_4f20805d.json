@@ -1,0 +1,8 @@
+{
+  "source_commit": "21e4ea74ee4adcea4a7507a4ee1e51ee17582304",
+  "retained_current_manifest": "results/runs/47686146545/extension-1-H060-fixed-free80-correct-signed-8192-force-with-4096-secants/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1924,
+  "tracked_directory_before_bytes": 199984637,
+  "registry_sha256": "b0346689b372136109c8d8018f3b39ec56198c7d0ff494818aff90538b699fe2"
+}
