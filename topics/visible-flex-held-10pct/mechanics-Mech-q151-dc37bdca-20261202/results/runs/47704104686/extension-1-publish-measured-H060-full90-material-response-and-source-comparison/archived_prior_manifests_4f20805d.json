@@ -1,0 +1,8 @@
+{
+  "source_commit": "5b0316eaeaa63dbcad5ac7d993a38e107e670ea2",
+  "retained_current_manifest": "results/runs/47704104686/extension-1-publish-measured-H060-full90-material-response-and-source-comparison/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2089,
+  "tracked_directory_before_bytes": 199951053,
+  "registry_sha256": "10945018ba73f2924e82909ee8c5aee0ec17606034f7922412c1797c289e1d17"
+}
