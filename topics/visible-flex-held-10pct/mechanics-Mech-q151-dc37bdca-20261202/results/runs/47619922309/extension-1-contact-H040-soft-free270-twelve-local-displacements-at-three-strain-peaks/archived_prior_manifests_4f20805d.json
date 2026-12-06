@@ -1,0 +1,8 @@
+{
+  "source_commit": "94e059643a824d8ee889c39475c7350e82ae1cbf",
+  "retained_current_manifest": "results/runs/47619922309/extension-1-contact-H040-soft-free270-twelve-local-displacements-at-three-strain-peaks/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 198497538,
+  "registry_sha256": "b39ea5ed4686948a068f525cc7331b976a82706cc990850e0e7533d879a6eff2"
+}
