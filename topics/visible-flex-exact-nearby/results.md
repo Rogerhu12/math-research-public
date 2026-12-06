@@ -244,3 +244,5 @@
 - [R460. 新较小振幅真脐核与全谐波Dirichlet球](results/R460-a-genuine-smaller-amplitude-polar-donor-and-all-harmonic-dirichlet-ball.md)：E3.4/f.01892/b.10406新完整整数证给donor shape<2.230、Nz>.40975、Hess>.0856g及高度差(.59662,.59914)；同新metric的Σj²|b_j|≤.0115全平滑偶四重真实填盘存在，固定输入可接握；donor曲率不移给扰动b。
 
 - [R461. 正返回至两种反射腰的完整相位条件](results/R461-a-full-circle-phase-condition-for-positive-return-to-either-reflecting-waist.md)：完整J的无除Q精确导数可过Q零；正Q/k下给无u符号限制的两种wJ单调充分门，普通/合法扭腰J0，必须由真实完整场满足。
+
+- [R462. 两个独立极盘之间的一般正中带](results/R462-the-positive-central-band-between-two-independent-polar-caps.md)：上端逆材料向/任意相移的全曲率迹与空间接缝转换已证；完整J两端同号累积，新的加权Poincare给一般或对称正中带的必要积分预算。全中带本身及闭体几何仍待。
