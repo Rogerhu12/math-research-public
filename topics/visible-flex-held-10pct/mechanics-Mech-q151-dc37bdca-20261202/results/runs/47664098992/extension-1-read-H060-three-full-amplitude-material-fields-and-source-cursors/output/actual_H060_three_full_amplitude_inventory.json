@@ -1,0 +1,26 @@
+{
+  "cases": [
+    {
+      "archive": {
+        "archive_bytes": 218507511,
+        "archive_id": 15993451559,
+        "archive_name": "q151-extension-47613133039-1-H060-three-remaining-full-amplitude-peaks-own-material-space",
+        "archive_sha256": "70af2c453050061c811bcc195d4908e679303d96beafbb3f94efde34adf97925",
+        "run_id": 47613133039,
+        "source_commit": "271b0d7956b6907a0337daeff3a8bef8b59ea63f"
+      },
+      "body": "H060",
+      "file": "H060/actual_full_amplitude_sources_and_saved_fields.json",
+      "remaining": [
+        60,
+        90
+      ],
+      "sha256": "344bd012a8dd26b471d16b1b1f0e5678915d264f50c093cc25d7d3187c5a8d80",
+      "stationary": [
+        45
+      ]
+    }
+  ],
+  "new_equilibria": 0,
+  "new_integrations": 0
+}

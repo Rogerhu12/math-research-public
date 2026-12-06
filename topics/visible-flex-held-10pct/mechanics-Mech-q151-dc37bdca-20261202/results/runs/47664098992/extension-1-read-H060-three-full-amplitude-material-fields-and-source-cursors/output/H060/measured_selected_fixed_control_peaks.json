@@ -1,0 +1,201 @@
+{
+  "contract": "333e5e5d6f17d8bed22dd1971b28cc0e958fb320de5133dc78448fec740a70a3",
+  "body": "H060",
+  "h_mm": 0.6,
+  "controls": [
+    [
+      45,
+      0
+    ],
+    [
+      60,
+      0
+    ],
+    [
+      90,
+      0
+    ]
+  ],
+  "natural_source_reused": true,
+  "measured": {
+    "45": {
+      "C_mm": 8.977422205948898,
+      "x": "0bbb912da934090bf23b400d9450772832a2831c17e020684955a09b430d71b8",
+      "stationary": true,
+      "reused": false,
+      "iterations": 61,
+      "spaces": [
+        2985,
+        3045
+      ],
+      "G5": {
+        "total_J": 0.08808688621434292,
+        "membrane_J": 0.0028277904852955314,
+        "bending_J": 0.08525909572904738,
+        "C_mm": 8.977422205948898,
+        "S_mm": 3.552713678800501e-15,
+        "C_reaction_N": 10.798596950903205,
+        "S_constraint_reaction_N": 8.422667406237522,
+        "torque_Nm": 0.15122768281215773,
+        "quadrature_mid_abs": 0.0013124991421456862,
+        "quadrature_exterior_abs": 0.007171152371445982,
+        "quadrature_interior_abs": 0.006977953448652001,
+        "maximum_surface_abs": 0.007171152371445982
+      },
+      "spatial_G5": {
+        "total_J": [
+          8.565171441446418e-06,
+          9.723548884001506e-05,
+          true,
+          false
+        ],
+        "membrane_J": [
+          1.7089644289702832e-06,
+          0.0006043461981560773,
+          true,
+          false
+        ],
+        "bending_J": [
+          6.856207012476134e-06,
+          8.041613570785569e-05,
+          true,
+          false
+        ],
+        "C_mm": [
+          0.0,
+          0.0,
+          true,
+          false
+        ],
+        "S_mm": [
+          1.7763568394002505e-15,
+          0.5,
+          false,
+          false
+        ],
+        "C_reaction_N": [
+          0.005448489318622407,
+          0.0005045552994888553,
+          true,
+          false
+        ],
+        "S_constraint_reaction_N": [
+          0.1061263715717864,
+          0.01260009050021292,
+          true,
+          false
+        ],
+        "torque_Nm": [
+          0.0019054824895710643,
+          0.012600090500215452,
+          true,
+          false
+        ],
+        "quadrature_mid_abs": [
+          3.421905207227774e-05,
+          0.02607167576226839,
+          false,
+          false
+        ],
+        "quadrature_exterior_abs": [
+          1.1472194744463829e-05,
+          0.0015997700439532832,
+          true,
+          false
+        ],
+        "quadrature_interior_abs": [
+          8.654132548717962e-06,
+          0.0012402107025219213,
+          true,
+          false
+        ],
+        "maximum_surface_abs": [
+          1.1472194744463829e-05,
+          0.0015997700439532832,
+          true,
+          false
+        ]
+      },
+      "quadrature": {
+        "total_J": [
+          2.449718206065654e-11,
+          2.781024862321418e-10,
+          true,
+          false
+        ],
+        "membrane_J": [
+          1.4758463548480982e-12,
+          5.219079569446455e-10,
+          true,
+          false
+        ],
+        "bending_J": [
+          2.3021334838446705e-11,
+          2.700161741288964e-10,
+          true,
+          false
+        ],
+        "C_mm": [
+          0.0,
+          0.0,
+          true,
+          false
+        ],
+        "S_mm": [
+          0.0,
+          0.0,
+          true,
+          false
+        ],
+        "C_reaction_N": [
+          2.1844321906883124e-09,
+          2.0228851957527727e-10,
+          true,
+          false
+        ],
+        "S_constraint_reaction_N": [
+          3.889123689759799e-09,
+          4.617448965015115e-10,
+          true,
+          false
+        ],
+        "torque_Nm": [
+          6.98290314460337e-11,
+          4.617476783848459e-10,
+          true,
+          false
+        ],
+        "quadrature_mid_abs": [
+          7.095315016645079e-08,
+          5.405957831748057e-05,
+          true,
+          false
+        ],
+        "quadrature_exterior_abs": [
+          4.0386138718453285e-06,
+          0.0005631750188332685,
+          true,
+          false
+        ],
+        "quadrature_interior_abs": [
+          3.888857719770711e-06,
+          0.000557306343240504,
+          true,
+          false
+        ],
+        "maximum_surface_abs": [
+          4.0386138718453285e-06,
+          0.0005631750188332685,
+          true,
+          false
+        ]
+      },
+      "file": {
+        "path": "fields/a45_i00/material_midpoint_responses.json",
+        "sha256": "0197dc115cbfccd1c1df958bc781d43b29270d671fa275648c60cd89ce155c42"
+      }
+    }
+  },
+  "source_certificates": {},
+  "scope": "The original full-amplitude fields at 45, 60 and 90 degrees carry the sampled component peaks on each positive-amplitude curve. Compare their registered 2985 and 3045 physical displacement spaces, retaining each of the twelve responses separately. The 30 degree paths and the common zero-amplitude field have independent ongoing calculations."
+}
