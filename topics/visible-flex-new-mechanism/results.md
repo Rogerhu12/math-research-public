@@ -426,3 +426,5 @@ The [complete rational normal polars and exact spatial support tests](results/R9
 [逐层恢复原物形的十六个材料点](results/R940-the-three-unmoved-spindle-point-obstructions-first-appear-in-two-specific-older-physical-curvature-repairs.md)在末时第六层、第三锚第七层首次发现三个位置极集越界。两条独立坐标管线的最大差为 6.76×10⁻¹⁶、2.22×10⁻¹⁴。精确判据已针对保存坐标值求出，解析坐标的有向包围尚缺。
 
 - **数值证据，2026-12-06 12:00：** [恢复谐和钟／正Jacobi系统](notes/2026-12-06-a-restored-harmonic-clock-and-a-positive-jacobi-profile-pass-physical-derivatives-but-only-one-microscopic-step-fits-the-old-thin-seams.md)，47645171509零新原曲面点、FD9.44e−10/球1.49e−11；133340行两新LP仅2^-19极小幅接受，目标仍3.427，独κ2.00101。三大R原字段确认坏峰均在下fan；不续原微钟空间基。
+
+[直接修改造成障碍的原始物形系数](results/R940-changing-the-original-spindle-primitives-removes-a-terminal-position-obstruction-and-reveals-the-cost-on-two-middle-material-grids.md)使末时五点的实测逆半径从 2.980413 降至 2.714638，两个独立面积规则余差为 ±2.32968 ppm。完整裸图曲率仍达 4.894356；中间帧的四个试幅均被两个真材料布局拒绝。[内外切球联立的有理法向测试](results/R940-opposite-rolling-balls-couple-all-the-unknown-normals-in-a-finite-position-test-for-a-closed-spindle.md)使第三锚另一组五点的允许位置误差提高到 26703/4194304000。
