@@ -424,3 +424,5 @@ The [four exact position-only witnesses on the two bare spindle layouts](results
 The [complete rational normal polars and exact spatial support tests](results/R940-three-position-only-rolling-obstructions-are-outside-every-late-physical-graph-and-contact-support-of-the-two-spindle-frames.md) put three of these obstructions on the earlier spindle before all 28 physical graph groups and 12 terminal contact groups. Five terminal points tolerate coordinate errors of 0.0000089111328125. Only the earlier surface coordinates are needed to certify that terminal obstruction.
 
 [逐层恢复原物形的十六个材料点](results/R940-the-three-unmoved-spindle-point-obstructions-first-appear-in-two-specific-older-physical-curvature-repairs.md)在末时第六层、第三锚第七层首次发现三个位置极集越界。两条独立坐标管线的最大差为 6.76×10⁻¹⁶、2.22×10⁻¹⁴。精确判据已针对保存坐标值求出，解析坐标的有向包围尚缺。
+
+- **数值证据，2026-12-06 12:00：** [恢复谐和钟／正Jacobi系统](notes/2026-12-06-a-restored-harmonic-clock-and-a-positive-jacobi-profile-pass-physical-derivatives-but-only-one-microscopic-step-fits-the-old-thin-seams.md)，47645171509零新原曲面点、FD9.44e−10/球1.49e−11；133340行两新LP仅2^-19极小幅接受，目标仍3.427，独κ2.00101。三大R原字段确认坏峰均在下fan；不续原微钟空间基。
