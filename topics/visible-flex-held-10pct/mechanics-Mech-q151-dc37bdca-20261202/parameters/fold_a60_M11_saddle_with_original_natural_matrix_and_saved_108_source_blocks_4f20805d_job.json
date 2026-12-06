@@ -1,0 +1,18 @@
+{
+  "name": "a60-M11-measured-saddle-source-108-with-original-full-natural-reference",
+  "script": "fold_a60_M11_saddle_with_original_natural_matrix_and_saved_108_source_blocks_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a60_M11_saddle_with_original_natural_matrix_and_saved_108_source_blocks_4f20805d.json",
+    "--request-sha",
+    "a26ff6991996fecc3d5d29c732e7caa8d94e5c469451b00c006929cf67b2657d",
+    "--minutes",
+    "265"
+  ]
+}
