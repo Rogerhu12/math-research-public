@@ -1,0 +1,68 @@
+{
+  "originals": {
+    "run": {
+      "path": "results/runs/47579033572/extension-1-contact-H060-fixed-free80-4197-actual-4096-source-cursor-before-any-continuation/run.json",
+      "publication": "597653cc6094433fa5b48c50d9723e4ae5339b04",
+      "bytes": 11105,
+      "sha256": "c148e15427207c3aa6b8e790b52c087789fc7ab249c9077f4e20b55f9f40debe"
+    },
+    "terminal": {
+      "path": "results/runs/47579033572/extension-1-contact-H060-fixed-free80-4197-actual-4096-source-cursor-before-any-continuation/output/field/terminal.json",
+      "publication": "597653cc6094433fa5b48c50d9723e4ae5339b04",
+      "bytes": 20801,
+      "sha256": "28046828e8bc1457e358ddd1c0378c25ae3ccc8090cf6375439d662d30d14d3c"
+    },
+    "progress": {
+      "path": "results/runs/47579033572/extension-1-contact-H060-fixed-free80-4197-actual-4096-source-cursor-before-any-continuation/output/field/progress.json",
+      "publication": "597653cc6094433fa5b48c50d9723e4ae5339b04",
+      "bytes": 3236,
+      "sha256": "223855027e55a25d38581fac39eb60b160624301afed7866f1899b1ffe716c32"
+    },
+    "failure": {
+      "path": "results/runs/47579033572/extension-1-contact-H060-fixed-free80-4197-actual-4096-source-cursor-before-any-continuation/output/failure_small.json",
+      "publication": "597653cc6094433fa5b48c50d9723e4ae5339b04",
+      "bytes": 2361,
+      "sha256": "197c7a4080052167de2f04caa9bb5800e29a64cd6efcc37fd310cd2756e74831"
+    },
+    "comparison": {
+      "path": "results/runs/47579033572/extension-1-contact-H060-fixed-free80-4197-actual-4096-source-cursor-before-any-continuation/output/phase_comparison.json",
+      "publication": "597653cc6094433fa5b48c50d9723e4ae5339b04",
+      "bytes": 10179,
+      "sha256": "e090bb125149e93ee1f10dc74d6e3cc49b742c04d7169fa924d7d226c3ec9302"
+    },
+    "frame": {
+      "path": "results/runs/47579033572/extension-1-contact-H060-fixed-free80-4197-actual-4096-source-cursor-before-any-continuation/output/reference/frame.json",
+      "publication": "597653cc6094433fa5b48c50d9723e4ae5339b04",
+      "bytes": 7453,
+      "sha256": "2aa7299acd4fb2dfdfe5f6ca5a7c44f991f77da4270c867f56c982a64da14b37"
+    },
+    "initial": {
+      "path": "results/runs/47579033572/extension-1-contact-H060-fixed-free80-4197-actual-4096-source-cursor-before-any-continuation/output/initial.json",
+      "publication": "597653cc6094433fa5b48c50d9723e4ae5339b04",
+      "bytes": 11022,
+      "sha256": "278b8d173fcf53fba71634032c3f21ae5d5a4760fbcf6be9e0f20a68b0199827"
+    },
+    "time": {
+      "path": "results/runs/47579033572/extension-1-contact-H060-fixed-free80-4197-actual-4096-source-cursor-before-any-continuation/output/field/search_rule_timing.json",
+      "publication": "597653cc6094433fa5b48c50d9723e4ae5339b04",
+      "bytes": 273,
+      "sha256": "b071b3da45ac23886992dae4f96652699cc1fd0990efc2e77fc931d1edd2eb47"
+    },
+    "prior": {
+      "path": "results/contact_H060_80_two_radii_G5_4096_terminal_4f20805d.json",
+      "publication": "2263f74c1bd13ad645905155b733be204de394b2",
+      "bytes": 41030,
+      "sha256": "031ed0337c5c9ca3dde058a8b418e21a5bd3467386cbf944d48c8f66757002e8"
+    }
+  },
+  "archive": {
+    "id": 15968781337,
+    "bytes": 5606531,
+    "sha256": "4062f42e70d6458f5fd5aa326864cc8f902f098f52bc46110104188de864e030",
+    "name": "q151-extension-47579033572-1-contact-H060-fixed-free80-4197-actual-4096-source-cursor-before-any-continuation",
+    "run": 47579033572,
+    "job": 145859045008
+  },
+  "endpoint": "8a1037711f6a430ebde7165ecda4816a434939700a320c795fa59a493f2e82c8",
+  "physical_x": "430aab47690209a3962868719d75f93bd8eba1f50299933e3d3e71d03a5066f8"
+}
