@@ -1,0 +1,202 @@
+{
+  "run": 47590496659,
+  "commit": "a0b57d17949c060b56191981e32400ff64a736ad",
+  "sides": [
+    -1,
+    1
+  ],
+  "rows": [
+    {
+      "job": 145895493122,
+      "s": -1,
+      "macro": 0,
+      "steps": 3200,
+      "vertices": 97,
+      "energyFourthNormalizedUpper": "6234379010297135160136026481227412",
+      "interpolationPrice": "17920425651230329515600",
+      "lowClearance": "44470132162063700402177",
+      "highClearance": "44150688442386800657576",
+      "scale": "1000000000000000000000000000000"
+    },
+    {
+      "job": 145895493179,
+      "s": -1,
+      "macro": 1,
+      "steps": 3200,
+      "vertices": 97,
+      "energyFourthNormalizedUpper": "6234379010297135160136026481227412",
+      "interpolationPrice": "17920425651230329515600",
+      "lowClearance": "43431312818342908113373",
+      "highClearance": "43150421066974664838093",
+      "scale": "1000000000000000000000000000000"
+    },
+    {
+      "job": 145895493088,
+      "s": -1,
+      "macro": 2,
+      "steps": 3200,
+      "vertices": 97,
+      "energyFourthNormalizedUpper": "6234379010297135160136026481227412",
+      "interpolationPrice": "17920425651230329515600",
+      "lowClearance": "42415622454635102432439",
+      "highClearance": "42168874985156046553190",
+      "scale": "1000000000000000000000000000000"
+    },
+    {
+      "job": 145895493173,
+      "s": -1,
+      "macro": 3,
+      "steps": 3200,
+      "vertices": 97,
+      "energyFourthNormalizedUpper": "6234379010297135160136026481227412",
+      "interpolationPrice": "17920425651230329515600",
+      "lowClearance": "41422540506805548750250",
+      "highClearance": "41205628727943266145881",
+      "scale": "1000000000000000000000000000000"
+    },
+    {
+      "job": 145895492968,
+      "s": -1,
+      "macro": 4,
+      "steps": 3200,
+      "vertices": 97,
+      "energyFourthNormalizedUpper": "6234379010297135160136026481227412",
+      "interpolationPrice": "17920425651230329515600",
+      "lowClearance": "40450605327642206111365",
+      "highClearance": "40260632218536780667677",
+      "scale": "1000000000000000000000000000000"
+    },
+    {
+      "job": 145895493196,
+      "s": -1,
+      "macro": 5,
+      "steps": 3200,
+      "vertices": 97,
+      "energyFourthNormalizedUpper": "6234379010297135160136026481227412",
+      "interpolationPrice": "17920425651230329515600",
+      "lowClearance": "39498256456868136568450",
+      "highClearance": "39329681157262397035409",
+      "scale": "1000000000000000000000000000000"
+    },
+    {
+      "job": 145895493231,
+      "s": -1,
+      "macro": 6,
+      "steps": 3200,
+      "vertices": 97,
+      "energyFourthNormalizedUpper": "6234379010297135160136026481227412",
+      "interpolationPrice": "17920425651230329515600",
+      "lowClearance": "38564519871880124012294",
+      "highClearance": "38417755039214190358660",
+      "scale": "1000000000000000000000000000000"
+    },
+    {
+      "job": 145895493313,
+      "s": -1,
+      "macro": 7,
+      "steps": 3200,
+      "vertices": 97,
+      "energyFourthNormalizedUpper": "6234379010297135160136026481227412",
+      "interpolationPrice": "17920425651230329515600",
+      "lowClearance": "37649357440006074126947",
+      "highClearance": "37519434033428716682226",
+      "scale": "1000000000000000000000000000000"
+    },
+    {
+      "job": 145895493335,
+      "s": 1,
+      "macro": 0,
+      "steps": 3200,
+      "vertices": 97,
+      "energyFourthNormalizedUpper": "6234379010297135160136026481227412",
+      "interpolationPrice": "17920425651230329515600",
+      "lowClearance": "44781880190757195245105",
+      "highClearance": "44461736590488532540189",
+      "scale": "1000000000000000000000000000000"
+    },
+    {
+      "job": 145895493236,
+      "s": 1,
+      "macro": 1,
+      "steps": 3200,
+      "vertices": 97,
+      "energyFourthNormalizedUpper": "6234379010297135160136026481227412",
+      "interpolationPrice": "17920425651230329515600",
+      "lowClearance": "43734393971340121474331",
+      "highClearance": "43453389180832632518619",
+      "scale": "1000000000000000000000000000000"
+    },
+    {
+      "job": 145895493227,
+      "s": 1,
+      "macro": 2,
+      "steps": 3200,
+      "vertices": 97,
+      "energyFourthNormalizedUpper": "6234379010297135160136026481227412",
+      "interpolationPrice": "17920425651230329515600",
+      "lowClearance": "42711286206924001742364",
+      "highClearance": "42464267076513197213204",
+      "scale": "1000000000000000000000000000000"
+    },
+    {
+      "job": 145895493233,
+      "s": 1,
+      "macro": 3,
+      "steps": 3200,
+      "vertices": 97,
+      "energyFourthNormalizedUpper": "6234379010297135160136026481227412",
+      "interpolationPrice": "17920425651230329515600",
+      "lowClearance": "41711715190095972272018",
+      "highClearance": "41494773575999016394784",
+      "scale": "1000000000000000000000000000000"
+    },
+    {
+      "job": 145895493131,
+      "s": 1,
+      "macro": 4,
+      "steps": 3200,
+      "vertices": 97,
+      "energyFourthNormalizedUpper": "6234379010297135160136026481227412",
+      "interpolationPrice": "17920425651230329515600",
+      "lowClearance": "40733971304226742880553",
+      "highClearance": "40541283234672894232000",
+      "scale": "1000000000000000000000000000000"
+    },
+    {
+      "job": 145895493516,
+      "s": 1,
+      "macro": 5,
+      "steps": 3200,
+      "vertices": 97,
+      "energyFourthNormalizedUpper": "6234379010297135160136026481227412",
+      "interpolationPrice": "17920425651230329515600",
+      "lowClearance": "39776720021149497822524",
+      "highClearance": "39609379273246159920201",
+      "scale": "1000000000000000000000000000000"
+    },
+    {
+      "job": 145895493181,
+      "s": 1,
+      "macro": 6,
+      "steps": 3200,
+      "vertices": 97,
+      "energyFourthNormalizedUpper": "6234379010297135160136026481227412",
+      "interpolationPrice": "17920425651230329515600",
+      "lowClearance": "38837226892657306861607",
+      "highClearance": "38689352960039929866037",
+      "scale": "1000000000000000000000000000000"
+    },
+    {
+      "job": 145895493274,
+      "s": 1,
+      "macro": 7,
+      "steps": 3200,
+      "vertices": 97,
+      "energyFourthNormalizedUpper": "6234379010297135160136026481227412",
+      "interpolationPrice": "17920425651230329515600",
+      "lowClearance": "37914371936457713494024",
+      "highClearance": "37785027482251964035205",
+      "scale": "1000000000000000000000000000000"
+    }
+  ]
+}
