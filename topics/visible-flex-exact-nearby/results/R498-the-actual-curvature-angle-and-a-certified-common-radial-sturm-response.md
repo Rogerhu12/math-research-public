@@ -221,3 +221,25 @@ $$
  -2(1-x^2)R B_{22}'W-(1-x^2)R B_{22}W',
 $$
 of degree at most 487. If identically zero the variation vanishes. Otherwise there are at most 488 monotonic intervals. Both changes of angle are monotone, hence $\operatorname{Var}(p)\le976M$ on the symmetry interval. Using $\lambda_j\ge3j-M$ and the earlier $M/q_0$ bounds, the normalized offset at $j=1120$ is below $2.191807$ in the south and $1.770806$ in the north. Monotonicity of $D_\pm$ then gives the table by evaluating the same actual curvature model at the two integer frequency endpoints. These prices cover the genuine caps and the final shell. A coupled cap-to-cap spectral gap still needs the intervening propagation. [Directed calculation](../notes/2026-12-06-e68bc6c3-R498-actual-angular-orders.mjs) · [Exact receipt](../notes/2026-12-06-e68bc6c3-R498-actual-angular-orders-receipt.json)
+
+
+## Whole-cap intervals using the ten measured positive layers
+
+The complete material receipt encloses $B_{11}/B_{22}$, $-B_{22}$ and $|B_{12}/B_{22}|$ on each of the five closed root-relative layers with endpoints $0,.001,.0025,.005,.010,.015$ on each side, at all material angles of this same physical field. In the first layer the last ratio is below $.455507$ in the south and $.244285$ in the north. These bounds include the true turn by the directed root bracket. Thus the angular-frequency estimate preceding the variation refinement above gives
+$$
+ \big|\sqrt{\ell_j}/q_0-3j/q_0\big|
+ \le 2.105\sqrt{1+(B_{12}/B_{22})^2}/\sqrt{W_*}
+ <2.90\ \text{south},\quad <2.05\ \text{north}.
+$$
+For the component of either cap coefficient arising from $H'$, intersect the former enclosure of $H'$ with $u[B_{11}/B_{22}]+[-E,E]$ on every layer covered by a radial cell. Here the brackets enclose the union over the cell, including both adjacent layers when needed. In the bound for $D_{c_0}\log W$ strengthen $b_*$ locally with that layer's lower bound on $-B_{22}$. The comparison outside the first $.015$ is unchanged. The reserve for zero entrance trace is positive on both complete models. With $32768$ radial cells the Q128 comparison gives these outward intervals for the full positive polar form on a norm-one eigenfunction of $L_0$.
+
+| Angular order $j$ | South whole form | North whole form |
+|---:|---:|---:|
+| 978 | $[407.9855,408.8011]$ | $[277.2017,277.6691]$ |
+| 1120 | $[446.5221,447.3178]$ | $[300.7311,301.1931]$ |
+| 1575 | $[560.2960,561.0634]$ | $[365.8534,366.3033]$ |
+| 1717 | $[593.4427,594.2082]$ | $[383.7378,384.1847]$ |
+
+The coupled angular operator retains its full Loewner bounds in the $L_0$ spectral basis. Conjugation to the incoming optical coordinates and propagation through the middle region still enter the full seam equation.
+
+[Complete material layers](../notes/2026-12-06-e68bc6c3-R487-low-schur-complete-material-receipt.json) · [Reproduction entry](../notes/2026-12-06-e68bc6c3-R498-physical-turning-layer-form.mjs) · [Directed integer endpoints](../notes/2026-12-06-e68bc6c3-R498-physical-turning-layer-form-receipt.json)
