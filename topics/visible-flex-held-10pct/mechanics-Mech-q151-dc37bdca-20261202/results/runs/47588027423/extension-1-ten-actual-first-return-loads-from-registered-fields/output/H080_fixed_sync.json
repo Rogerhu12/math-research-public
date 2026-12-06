@@ -1,0 +1,125 @@
+{
+  "thickness_mm": 0.8,
+  "waist": "fixed",
+  "lower_pole": "synchronous",
+  "archive_id": 15949860450,
+  "archive_sha256": "9b0f2c0cf68b8eef65a668e5f0f10ee636162b3b1bc0dddc75356428e853fd82",
+  "run_id": 47532673636,
+  "job_id": 145713157101,
+  "physical_owner": "26ea6f2ba98fbaa0f257f21ad9f52d71263c7e38747287dd24c1861b9ed106de",
+  "pointer_sha256": "aa033ada94b61396150261c06b4057c7a132f752e4e5629dc427a8ffbdae1f02",
+  "physical_coordinates": 639,
+  "allowed_shell": 632,
+  "spring_coordinates": 0,
+  "previous_controls": 11,
+  "accepted_count": 16,
+  "previous_endpoint": "path_objects/f5e84ccfe2b83bed6c2a3589b7e0baaf52e4b8f9997105c5a3c02a3af5d0f185.npz",
+  "current_endpoint": "path_objects/e058e3ce4f1cfebf73c6b8742c0e5a0ae86856420c5f1acad472babd279c15b3.npz",
+  "accepted": [
+    {
+      "index": 11,
+      "theta_deg": 55.0,
+      "source_predecessor": "path_objects/f5e84ccfe2b83bed6c2a3589b7e0baaf52e4b8f9997105c5a3c02a3af5d0f185.npz",
+      "endpoint": "path_objects/06415d89fc606c46396d739d7c1425073495873498b8e0603fb840a50807788d.npz",
+      "x": "357d6183c136409ae7d2a2de9bf07ac098a98c9dddd21ad179de732c573e38a2",
+      "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "operator": "8ed322fd206c910035ab3fc2bdc609b71fa9b15663538ea62afeffe2ca649d08",
+      "selected": "source_predecessor",
+      "material_gradient": "1b8a395ca01b527eca5229018cfc386541c8e7147552301276706ac975c2f895",
+      "source_step_sha256": "f020aec6201cf83e06e3fc792a8784b75ae9a95bc1a2920491a65b9717500d2c",
+      "observed": {
+        "finger_N": [
+          18.495351820158053,
+          18.49535182015784
+        ],
+        "upper_drive_torque_Nm": 0.2618796962687754,
+        "lower_drive_torque_Nm": 0.23460420752644529,
+        "drive_torque_Nm": 0.49648390379522067
+      }
+    },
+    {
+      "index": 12,
+      "theta_deg": 59.99999999999999,
+      "source_predecessor": "path_objects/06415d89fc606c46396d739d7c1425073495873498b8e0603fb840a50807788d.npz",
+      "endpoint": "path_objects/c1f1c022e5580b6d1e784c606169c87626512675586e0f22e44f4b7dd8c85d04.npz",
+      "x": "aa184cc389c869487db4a84df87705191d44cffe58500807faaa1b827c942359",
+      "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "operator": "0c45e3ddc3a5701bd46e65372d21d3cd529effd0f51b3b6cf2f4af1b58115659",
+      "selected": "source_predecessor",
+      "material_gradient": "920419c99e97e30f643091e25501d5d3f4dbda4544cb754c1dfd86bbd2cb0465",
+      "source_step_sha256": "279847f475d086e3403ddf47be493252b853a9e56dfa9331fcc640998aeeafc5",
+      "observed": {
+        "finger_N": [
+          19.865266774896465,
+          19.865266774896487
+        ],
+        "upper_drive_torque_Nm": 0.27383145749603977,
+        "lower_drive_torque_Nm": 0.24430206202503957,
+        "drive_torque_Nm": 0.5181335195210793
+      }
+    },
+    {
+      "index": 13,
+      "theta_deg": 65.0,
+      "source_predecessor": "path_objects/c1f1c022e5580b6d1e784c606169c87626512675586e0f22e44f4b7dd8c85d04.npz",
+      "endpoint": "path_objects/391e6d550a481a6a62d7eca3b63a334969119710132953b0ec6776005bc5105a.npz",
+      "x": "5ee80ebde3513cb347757c4b2d413dbdf2eafcdad51a304d53666a6aebc53a79",
+      "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "operator": "b0f1cee5859537f5cc33eb46eea79331e8752001e31471c34589b708ccbb9879",
+      "selected": "source_predecessor",
+      "material_gradient": "62fdab0c951db710b953415dc0f96b300834b7a77dfd191e647dd7531ff0e7c4",
+      "source_step_sha256": "5405c5a4633870d0169d1352a95b20d4196272573ec5386e5863b97672ef11a8",
+      "observed": {
+        "finger_N": [
+          20.720471147605185,
+          20.720471147605707
+        ],
+        "upper_drive_torque_Nm": 0.2699127556837661,
+        "lower_drive_torque_Nm": 0.24002298226498026,
+        "drive_torque_Nm": 0.5099357379487464
+      }
+    },
+    {
+      "index": 14,
+      "theta_deg": 70.0,
+      "source_predecessor": "path_objects/391e6d550a481a6a62d7eca3b63a334969119710132953b0ec6776005bc5105a.npz",
+      "endpoint": "path_objects/5d5eba5dc220f75307918269f06fda6213ac60520e27f9217946257118e36e60.npz",
+      "x": "82386d2b30db6eff4e3f0f64ea8aa908f67bfb9a611e10bb99a9e01d2e35d6a1",
+      "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "operator": "24219c968343a2933866e2c57d821a9b4ea5bb5b2950ff4a686c60227ebaeaf1",
+      "selected": "source_predecessor",
+      "material_gradient": "79c0fab5ca1a768a40b0052e5edbe8dbd624881973fc6e749c374c96dc0b30cd",
+      "source_step_sha256": "da0ed6fe5d889c70050abf424c30b81825c9aa636e52dece1ed4a8ee53f3f0bd",
+      "observed": {
+        "finger_N": [
+          21.20765283315275,
+          21.207652833152572
+        ],
+        "upper_drive_torque_Nm": 0.24918168551327913,
+        "lower_drive_torque_Nm": 0.2230047665436526,
+        "drive_torque_Nm": 0.4721864520569317
+      }
+    },
+    {
+      "index": 15,
+      "theta_deg": 75.0,
+      "source_predecessor": "path_objects/5d5eba5dc220f75307918269f06fda6213ac60520e27f9217946257118e36e60.npz",
+      "endpoint": "path_objects/e058e3ce4f1cfebf73c6b8742c0e5a0ae86856420c5f1acad472babd279c15b3.npz",
+      "x": "d5f5d446aedf31e49141094f73f8d5e21468f0e8ed21ec8029e927e60ccd81db",
+      "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "operator": "e10bba083be7a1d04c5603e2c7f76efa95637410e108bbc586c737e68d04a8bb",
+      "selected": "source_predecessor",
+      "material_gradient": "ebea589b0fadec530c29b4a1cc92dcdcba67f237b6f62bdd7f6704ee5b1d9259",
+      "source_step_sha256": "a1fed0351c8ffe03ff774c1781b516962f6eabd3b149a401b050fce21479d352",
+      "observed": {
+        "finger_N": [
+          21.39242159875926,
+          21.392421598758954
+        ],
+        "upper_drive_torque_Nm": 0.21159682068519645,
+        "lower_drive_torque_Nm": 0.19332327557775467,
+        "drive_torque_Nm": 0.4049200962629511
+      }
+    }
+  ]
+}

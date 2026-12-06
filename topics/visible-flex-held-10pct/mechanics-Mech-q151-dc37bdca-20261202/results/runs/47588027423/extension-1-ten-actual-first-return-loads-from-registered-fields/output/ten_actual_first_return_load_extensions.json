@@ -1,0 +1,103 @@
+{
+  "previous_accepted_case_controls": 151,
+  "additional_accepted_case_controls": 49,
+  "accepted_case_controls": 200,
+  "case_receipts": [
+    {
+      "case": "H080_soft_free",
+      "member": "H080_soft_free.json",
+      "sha256": "d2bc4d4d08fe5bfb2f0098603f5dfc77fdac1c8e793e0d80b3f30b72e28de982",
+      "previous_controls": 5,
+      "accepted_count": 16,
+      "additional_controls": 11,
+      "terminal": "path_objects/786bf32c83c2af9abdb886b2c90d5332d88a353b12c0cbfacd0a73f937ded624.npz"
+    },
+    {
+      "case": "H080_fixed_sync",
+      "member": "H080_fixed_sync.json",
+      "sha256": "fbd34afdc52acf5fc2e09b1f1e9b1a72fd177a7016173c0b1487211a0c29d083",
+      "previous_controls": 11,
+      "accepted_count": 16,
+      "additional_controls": 5,
+      "terminal": "path_objects/e058e3ce4f1cfebf73c6b8742c0e5a0ae86856420c5f1acad472babd279c15b3.npz"
+    },
+    {
+      "case": "H020_soft_free",
+      "member": "H020_soft_free.json",
+      "sha256": "0e251bb27b428dc161b67c2f2ca30856e69a03c763e4fdd979cc2dec67c97877",
+      "previous_controls": 7,
+      "accepted_count": 10,
+      "additional_controls": 3,
+      "terminal": "path_objects/91dd92035fe346b2e88215fa7a519cd287defee4bf605695a705122fda7fb79d.npz"
+    },
+    {
+      "case": "H020_fixed_free",
+      "member": "H020_fixed_free.json",
+      "sha256": "cbd48f005f353fc0af07a5a8c4b7b1302055af781dcc1ec1cf4ce6d70856beb9",
+      "previous_controls": 7,
+      "accepted_count": 9,
+      "additional_controls": 2,
+      "terminal": "path_objects/c789dbdfa20479f050053547ff59511357c03b76e93b3400d937a5bddab78eee.npz"
+    },
+    {
+      "case": "H040_soft_free",
+      "member": "H040_soft_free.json",
+      "sha256": "2ecb179aa3b2f42b9d11537be65154b044c8d76d6cd5c9e00b5834bddefaa582",
+      "previous_controls": 6,
+      "accepted_count": 13,
+      "additional_controls": 7,
+      "terminal": "path_objects/58f7beed913579a24f5b4f4d77e9aaee8de8ae4435990304a97de20591a88820.npz"
+    },
+    {
+      "case": "H020_fixed_sync",
+      "member": "H020_fixed_sync.json",
+      "sha256": "d4b62c9555b6b49e68501a2239b7e855cddc510a2a68f30dd5372a85189765dd",
+      "previous_controls": 3,
+      "accepted_count": 8,
+      "additional_controls": 5,
+      "terminal": "path_objects/c5fe8ff757980ca5a1da020c2690020d1419a428522907326a362ec00e04c3b2.npz"
+    },
+    {
+      "case": "H040_fixed_sync",
+      "member": "H040_fixed_sync.json",
+      "sha256": "5d7618f1c8cb57233727c96dc8a163f9cca14be395f3c179de6f1f85a73cb298",
+      "previous_controls": 8,
+      "accepted_count": 11,
+      "additional_controls": 3,
+      "terminal": "path_objects/a9be0434ba2c40cc6fca887dab46986c139b8f3ece3fd9bfb48f127a12b52e1d.npz"
+    },
+    {
+      "case": "H040_soft_sync",
+      "member": "H040_soft_sync.json",
+      "sha256": "bc799eba3d74502420556a3199380f31d2044fec8538bf7dc7d65837423f1561",
+      "previous_controls": 7,
+      "accepted_count": 13,
+      "additional_controls": 6,
+      "terminal": "path_objects/99012d70d1c668d78624c03216c7447394f58a91cd06de0fced62dd0cbc9e98a.npz"
+    },
+    {
+      "case": "H060_fixed_sync",
+      "member": "H060_fixed_sync.json",
+      "sha256": "a66f80e90fd63140432173883f1c8797f4b0db219df325f6ba30065ab6c05259",
+      "previous_controls": 10,
+      "accepted_count": 14,
+      "additional_controls": 4,
+      "terminal": "path_objects/1023331d69f2df7f3c6e89c610538c6ae34f656e3abde445baba683cddcdc015.npz"
+    },
+    {
+      "case": "H060_soft_free",
+      "member": "H060_soft_free.json",
+      "sha256": "1d3cbec70dc09290b05d5c4edf9276eb1a09241fcf9ce98f30a2140e9d5cfc10",
+      "previous_controls": 13,
+      "accepted_count": 16,
+      "additional_controls": 3,
+      "terminal": "path_objects/78133af93d6e6201886794610f533509e52e0ac6f1523a858f7acf6e66c4a09e.npz"
+    }
+  ],
+  "new_equilibria": 0,
+  "new_source_integrations": 0,
+  "units": {
+    "finger_N": "signed opening force per finger in N",
+    "upper_lower_and_total": "signed drive moments in N m"
+  }
+}
