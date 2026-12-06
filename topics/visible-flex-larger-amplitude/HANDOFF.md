@@ -103,6 +103,9 @@
 - f5e228ce97c5490d47c17213e0e317b05b61755b
 - f9d1fcb229b5222765cd5007ed907d2384265ab5
 
+- fc0a57f4b39478523508d93a6bce310f50278d44
+- fe6e25cdd9196fef6739e169bb7eced40bcf1df7
+
 继续每次pull读根/题规则差异并记全号，至少每小时一次；API不算。隔离public-publish普通push，NFF立即pull --rebase循环。mother-publish真pull0e613927b7020b37caca317d80e6a1bd34203e98双README无变；3处旧交接冲突双方全保。
 
 [接手前完整交接](https://github.com/Rogerhu12/math-research-public/blob/44b2a225208b2d83076ce381a53a1e31195c3ff4/topics/visible-flex-larger-amplitude/HANDOFF.md)、[本页压缩前完整记录](https://github.com/Rogerhu12/math-research-public/blob/2efe295663526b0a37fb7ff8b6cebe7cab6c281b/topics/visible-flex-larger-amplitude/HANDOFF.md)、[open](open.md)保留全部旧任务、失败、未知、活父责任；没有注销。专职[全局GAPS](GAPS-Astra-larger-199e704e-20261206.md)仍在维护。
@@ -119,7 +122,7 @@ R1348/51同61e/435b肩全1ppm及±.2581法管，双桥仍欠；R1353 c31/dc64本
 
 R1350/55 public a3fb正则极盘和同边圈完整锥已真正C²拼成[0,R+1]嵌入盘，Gram≤5.72e−7。R1356补全部二阶，帽κ<.691632、修正锥领κ<.913012、全盘±.8法映射嵌入（非有边集reach）。实际public run47593009310/job145903481189/artifact15963965918成功，两stdout SHA同本机；证源328a0d5f，回执8942029f。真实闭肩继续。
 
-R1352非平面真平带宽.28、κ<3.215125；新R1357 Frenet带κ<2.899413、条件材料证>.68660664，源证已公开。新.54肩R1359四档真加密到网Gram3.24e−8、κ3.252、2R<2.786，开放8点宏证已算；连续核和帽匹配欠，不借旧曲率/全管。
+R1352非平面真平带宽.28、κ<3.215125；新R1357 Frenet带κ<2.899413、条件材料证>.68660664，源证已公开。新.54肩R1359源证公开，五档真加密到网Gram2.02e−9、κ3.252、2R<2.786，开放8点宏证>1.01748；连续核和帽匹配欠，不借旧曲率/全管。
 
 仍须在同一闭实体/同一g兑现整域1ppm、全时强C²族与reach、固定输入真正精化及多个完整共同材料mesh。旧bare-.004及全部未决见open固定历史链。继续真实端接、全局闭合、宏幅。
 
@@ -144,4 +147,6 @@ R1352非平面真平带宽.28、κ<3.215125；新R1357 Frenet带κ<2.899413、�
 
 八列零增量准备原argv重生逐字007f4463，31真输入含5个原gzip已全恢复；仅退旧26,983B报告，永久恢复说明2026-12-06-eight-zero-geometry-preparation-recovery保原失败/后继/活父。
 
-根48d/4a1f的269×42空间步fb1b未过两全网，已接862×298真正稠网求解；不借旧管证。根四个旧packet逐字核实无损gzip保留，gzip -dk可还原。
+根48d/4a1f的269×42空间步fb1b未过两全网，862×298稠网第3波137，已接同全网分块值求解；不借旧管证。根四个旧packet逐字核实无损gzip保留，gzip -dk可还原。
+
+q098启动provenance由9真源及独立实际ready逐字重生f0016755后退14,849B；恢复稿2026-12-06-q098-stage-provenance-recovery保全部接受态与源/数值。
