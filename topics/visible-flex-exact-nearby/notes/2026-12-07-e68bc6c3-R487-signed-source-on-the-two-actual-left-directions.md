@@ -1,0 +1,20 @@
+# Signed physical forcing on the two isolated singular directions
+
+Fix the physical state, clock, meridional split, Riesz normalization and two bordered operators of [R512](../results/R512-two-finite-angular-material-borders-have-genuine-inverses-on-every-radial-mode.md). The signed source is the body and both actual polar cap rows at auxiliary zero. The inequalities below measure the corrections to these same $m=3,7$ continuous meridional problems.
+
+| Largest retained $j$ | Reduced source norm | First and second actual left singular source bounds | Nodal correction norm | Entire radial correction norm |
+|---:|---:|---:|---:|---:|
+| 3 | $1.715461\,10^{-11}$ | $6.926849\,10^{-12}$, $1.011614\,10^{-11}$ | $1.981211\,10^{-8}$ | $2.585952\,10^{-8}$ |
+| 7 | $2.311200\,10^{-11}$ | $1.199836\,10^{-11}$, $2.311200\,10^{-11}$ | $2.486505\,10^{-8}$ | $3.398475\,10^{-8}$ |
+
+The new physical source observer reproduces the four endpoint-frame hashes of the earlier two-direction Ritz certificate for each truncation. Its directed part acts on the left nodal functions using the R506 signed mean, the projected centered primitive and the complete polar jumps at the R497 terminal radius. It adds the bound for the eliminated meridional correction. This gives $|\langle f,l_i\rangle|$ at most $(6.325145,5.769227)10^{-12}$ at $m=3$ and $(7.619293,5.947163)10^{-12}$ at $m=7$ for the selected approximate left vectors. The receipt also records floating diagnostics identified as nominal. Only its directed entries enter this calculation.
+
+Let $B$ be the reduced Riesz operator and $(r,l,s)$ the certified approximate right vector, left vector and singular value. Write $F$ for the directed upper bound on $\|f\|$, $\gamma$ for the Gram error and $\epsilon$ for the R512 two-sided residual bound. With respect to any exact singular vector pair of singular value $t$, let $u,v$ be the respective components of $r,l$. The residuals have components $A=t u-s v$ and $C=t v-s u$. Consequently $(t^2-s^2)v=sA+tC$. The sum of the squared norms of both residuals is at most $2(1+\gamma)\epsilon^2$, including the R501 operator transfer. Away from the selected singular interval let $a=\sup s/|t^2-s^2|$ and $b=\sup t/|t^2-s^2|$. Cauchy–Schwarz gives
+$$\|l_\perp\|\le d=\sqrt{2(1+\gamma)}\,\epsilon\sqrt{a^2+b^2}.$$
+For the first interval both maxima occur at the lower end of the second. For the second, take the larger of the value at the upper end of the first band and the value at the third threshold. This uses all the excluded spectrum and the disjoint interval counts of R512. The bounds on $d$ are $(.034831,.236647)$ and $(.180906,.623682)$, respectively. Each interval holds precisely one singular value with multiplicity one. Its unit left vector $L_i$ therefore satisfies
+$$ |\langle f,L_i\rangle|\le\min\left(F,\frac{|\langle f,l_i\rangle|+Fd_i}{\sqrt{1-\gamma-d_i^2}}\right). $$
+Let $x_i=|\langle f,L_i\rangle|^2$, $g$ be the third threshold, and $s_i^-$ the lower singular endpoints. Then
+$$\|B^{-1}f\|^2\le F^2/g^2+\sum_{i=1}^2[(s_i^-)^{-2}-g^{-2}]x_i.$$
+Here $x_1+x_2\le F^2$. Both coefficients are positive and the first is larger. Filling the first allowance and then the second gives the directed nodal bounds in the table. For the complete response apply the zero-nodal reconstruction of R512, including the parameter column, the true mass norm of the nodal complement and the bound $7.608\,10^{-9}/(1449\cdot3.14)$ on its forcing. These are weighted Sobolev response norms in the material cylinder with the two previously fixed gauge rows. Higher angular modes and a variable phase row retain their separate equations.
+
+[Selected-frame observer](./2026-12-07-e68bc6c3-R487-selected-frame-source.py) · [Run 47699238662 and signed frame source](./2026-12-07-e68bc6c3-R487-selected-frame-source-receipt.json) · [Directed isolated-spectrum calculation](./2026-12-07-e68bc6c3-R487-directional-source-lift.mjs) · [Final interval receipt](./2026-12-07-e68bc6c3-R487-directional-source-lift-receipt.json)

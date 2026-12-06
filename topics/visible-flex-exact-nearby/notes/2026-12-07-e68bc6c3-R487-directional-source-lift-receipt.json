@@ -1,0 +1,30 @@
+{
+  "rows": [
+    {
+      "m": 3,
+      "leftLeakageUpper": [
+        0.03483034233037232,
+        0.23664622872458224
+      ],
+      "trueLeftForcingUpper": [
+        6.9268481343478084e-12,
+        1.011613930898731e-11
+      ],
+      "nodalNewtonUpper": 1.981210534365507e-8,
+      "wholeNewtonUpper": 2.585951526693271e-8
+    },
+    {
+      "m": 7,
+      "leftLeakageUpper": [
+        0.18090573670062823,
+        0.6236810406847794
+      ],
+      "trueLeftForcingUpper": [
+        1.1998350464704446e-11,
+        2.3111985511715592e-11
+      ],
+      "nodalNewtonUpper": 2.486504651700954e-8,
+      "wholeNewtonUpper": 3.3984743319783926e-8
+    }
+  ]
+}

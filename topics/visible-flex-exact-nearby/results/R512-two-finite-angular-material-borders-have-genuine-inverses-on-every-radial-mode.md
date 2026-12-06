@@ -70,3 +70,7 @@ at auxiliary zero. The full-angular source estimate by itself gives no inverse f
 ## Sharper particular source at the measured terminal radius
 
 Using the already certified R497 terminal log-radius in the nonlinear northern cap, the complete body and both true caps now give full-angular weak dual norm $<2.251637\cdot10^{-11}$. For these same two R512 inverses, the actual $m=3,7$ whole radial $H^1$ particular Newton responses are respectively $<6.140770\cdot10^{-8}$ and $<5.205175\cdot10^{-8}$. Their nodal norms are $<4.706522\cdot10^{-8}$ and $<3.809083\cdot10^{-8}$. [Signed terminal-radius proof and receipts](../notes/2026-12-07-e68bc6c3-R487-final-radius-particular-response.md)
+
+## Using the forcing on the isolated left singular directions
+
+For these same two inverses the actual signed forcing gives whole radial $H^1$ bounds $2.585952\cdot10^{-8}$ and $3.398475\cdot10^{-8}$. The bounds include the entire meridional complement and both cap graphs. [Actual directional source, isolated singular vectors and continuous reconstruction](../notes/2026-12-07-e68bc6c3-R487-signed-source-on-the-two-actual-left-directions.md)
