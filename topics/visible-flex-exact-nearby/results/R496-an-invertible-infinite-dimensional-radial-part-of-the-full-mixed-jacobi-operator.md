@@ -37,3 +37,46 @@ There are $O(1+|j|)$ meridional nodes for the indicated example partition of eac
 ### The complete turning bridge on the final physically refitted field
 
 The same infinite-dimensional elimination holds on the whole intrinsic metric bridge of the 7232-node degree-96 final physically refitted trial, with zero nodal traces at its two ends. This includes both genuine curvature turning circles and the entire negative band between them. For this assertion the final [bridge strip certificate](../notes/2026-12-06-e68bc6c3-R487-low-schur-root-bridge-strip.md) pays $-B_{\theta\theta}>.35177188$, while $W>.63100457$ and $|W|<7.000933$. The two measured common-metric meridional Hessian differences add to less than $.000874194$, and the mixed differences to less than $.066390825$. Add the prescribed log-radius and slope changes at the old scalar. The true curvature difference obeys $|\delta k|<.02994$ by the [directed curvature-column enclosure](../notes/2026-12-06-e68bc6c3-R487-low-schur-physical-curvature-column-receipt.json). Substitution yields $D>.01899009$, $|b|<3.4296$, $|d|<34.2842$, $|V_c|<1794$. The same mode-dependent partitions now give $\mathcal E(u)>0.0134844\|u_\tau\|^2$ on the genuine all-mode radial subspace and inverse norm below $74.16$. The exterior polar regions are separate from this final-field bridge statement. [Directed price and input binding](../notes/2026-12-06-e68bc6c3-R487-low-schur-root-bridge-strip.mjs) · [Receipt](../notes/2026-12-06-e68bc6c3-R487-low-schur-final-bridge-radial-receipt.json)
+
+## Angular decay after exact elimination of the meridional subspace
+
+At the final physical state on the two-turn bridge choose a second, finer meridional grid $h_j\le(4000+12000|j|)^{-1}$. The previous real-axis estimates retain their stated grids. Let $N$ be the Hilbert space of the piecewise linear nodal extensions on these finer grids with the ordinary physical $H^1$ norm; take any consistent zero or free trace convention at the interval endpoints. Let $Z$ be their zero-nodal complement and write $S=L_{NN}-L_{NZ}L_{ZZ}^{-1}L_{ZN}$ for the genuine weak Schur form on $N$. Here $L$ is the corrected scalar Jacobi part on this bridge and $V_c$ retains its off-shell term. Write $P=P_{|j|\le46}$ and $Q_n=P_{|j|>n}$ in the material Fourier index, with physical frequency $3j$. Write $X_b$ for nodal fields with norm $\|\langle D\rangle^b u\|_{H^1}$, $\langle D\rangle_j=(1+9j^2)^{1/2}$. Two directed bounds on the same true Schur are
+
+| $n$ | Strip for $Z$ elimination | $\|Q_nSP\|_{X_0\to X_0^*}$ | $\|Q_nSP\|_{X_0\to X_{-1}^*}$ | Product |
+| ---: | ---: | ---: | ---: | ---: |
+| 2048 | .0057 | $<.003104$ | $<19.08$ | $<.05921$ |
+| 4096 | .0059 | $<1.921\,10^{-8}$ | $<.000237$ | $<4.54\,10^{-12}$ |
+
+For comparison, the *uneliminated* bare weak block at 2048 is below $5.80\,10^{-11}$ and its corresponding one-derivative price is below $3.57\,10^{-7}$. The products in the table bound the two coupling factors around a tail inverse from $X_{-1}^*$ to $X_0$, using self-adjointness on the real grid. The norm of that tail inverse, its resonant modes and the finite buffer have separate obligations. An inverse expressed in optical midcircle trace norms also requires compatible interior trace and extension bounds before using the displayed product.
+
+**Complex coercivity on the whole $Z$.** Write $z=3\theta$. The [final strip certificate](../notes/2026-12-06-e68bc6c3-R487-low-schur-root-bridge-strip.md) and the preceding continuous input prices give $\Re(-B_{\theta\theta})>.35177$ at the real axis and $>.07716$ at $|\Im z|=.0145$. Similarly $\Re W>.63100$ at the real axis and $>.56833$ at $|\Im z|=.017$. On the smaller full strip $|W|<7.001$, $|B_{\theta\theta}|<7.736$, $|B_{s\theta}|<1.21$, $|B_{ss}|<8.152$, $|K|<9.582$, $|k|<9.543$, $w^2<2.968$. In particular the angular-Hessian bound here uses $7.524$ for the degree-64 base and less than $.210587$ for its common-metric angular Hessian change, plus $.000186$ for the fixed-scalar metric change on this bridge at Möbius strip $.0375$. The bridge contains both turning circles. All estimates below use the physical, angularly translated coefficients of the same frozen metric and scalar.
+
+For $s=|\Im z|\le r=.0145$, set $T=.35177-.27461s/r$ and $W_l=.63100-.06267s/.017$. The harmonic maximum principle on the periodic half-strip interpolates both real-part lower bounds. For either right-half-plane field $J=-B_{\theta\theta},W$, the imaginary part of $\log J$ vanishes on the real axis and has magnitude at most $\pi/2$ on its two outer boundaries. The same maximum principle bounds $|\arg J|$ by $\pi s/(2r_J)$, for $r_J=.0145,.017$ respectively. Consequently $D=-B_{\theta\theta}/W^{3/2}$ lies in the sector $|\arg D|\le\alpha=(\pi s/2)(1/.0145+1.5/.017)$, with
+$$
+ \Re D\ge D_*=T\cos\alpha/7.001^{3/2}.
+$$
+In the weak energy write $E,G,V$ for positive upper bounds of the mixed, angular-principal and potential coefficients. The raw angular-principal part and the fully corrected part have bounds $8.152W_l^{-3/2}$ and $(1.21^2W_l^{-3/2}+9.582W_l^{-1/2})/T$; use their maximum since the correction cutoff is real radial in $[0,1]$. Also take $E=1.21W_l^{-3/2}$, $D^*=7.736W_l^{-3/2}$ and
+$$
+ V=3(2.968)(8.152\cdot7.736+1.21^2)W_l^{-5/2}+9.543W_l^{-3/2}.
+$$
+Let $h_0=1/12000$, $h_1=1/12000$, and $\|y\|_D^2=\int\Re D\,|y_\tau|^2$. The two modal Poincaré inequalities give $\|y\|\le h_0\|y_\tau\|$ and $\|y_\theta\|\le h_1\|y_\tau\|$. Thus the real part of the complex-translated form on $Z$ is at least $c\|y\|_D^2$, where
+$$
+ c=1-(2Eh_1+Gh_1^2+Vh_0^2)/D_*>0 .
+$$
+Translation is made first in the full complex threefold Fourier space, which includes both parities. Its underlying $Z$ remains unchanged because the meridional partitions depend only on $|j|$. This gives inverses at every angle translate in the entire chosen strip, by coercivity and norm equivalence, including the full infinite set of meridional unknowns.
+
+**Bounds for the eliminated form.** In either mixed block, terms against $y_\tau$ use the pointwise inequalities $|D|/\sqrt{\Re D}\le\sqrt{D^*/\cos\alpha}$ and $|B_{s\theta}W^{-3/2}|/\sqrt{\Re D}\le\sqrt{1.21^2W_l^{-3/2}/(T\cos\alpha)}$. Against $y_\theta,y$ use the above Poincaré bounds. Cauchy--Schwarz shows that the correction $L_{NZ}L_{ZZ}^{-1}L_{ZN}$ has norm at most $(C_t^2+C_a^2+C_v^2)/c$ from $X_0$ to $X_0^*$ on the strip, with
+$$
+ C_t=\sqrt{D^*/\cos\alpha}+h_1 E/\sqrt{D_*},\quad
+ C_a=\sqrt{1.21^2W_l^{-3/2}/(T\cos\alpha)}+h_1 G/\sqrt{D_*},\quad
+ C_v=h_0 V/\sqrt{D_*}.
+$$
+For a real angular translate $\gamma$, rotations conjugate the full form, its blocks and their Schur correction. Holomorphic dependence of the weak coefficients, bounded inversion on $Z$ and the identity theorem now give the same Fourier-entry relation throughout the strip. Equivalently each matrix entry acquires the factor $e^{s(k-j)}$ at the translate $-is$. This argument uses bounded forms on fixed Hilbert spaces and can be applied first to individual Fourier entries. It avoids assuming that an unbounded exponential Fourier weight acts on arbitrary $H^1$ fields.
+
+If such a translated operator has norm $M$ on both boundaries of a strip of width $s$, its block from $|j|\le m$ to $|k|>n$ has norm at most $M C_s$, and its one-derivative output price is at most $M(1+3(n+1))C_s$, where
+$$
+ C_s=e^{-s(n+1-m)}\sqrt{1+e^{-4sm}} .
+$$
+Indeed use the opposite translates on the positive and negative output tails, which are orthogonal. The sum of the squared norms of the two translated low inputs is at most $(e^{2sm}+e^{-2sm})\|u\|^2$. For one derivative $(1+3k)e^{-sk}$ is decreasing at $k\ge n+1$ in every case in the table. These arguments preserve the meridional $H^1$ norm and its dual because the angular Fourier components are orthogonal there. On the bare block use the wider strip $.0145$ and the bound $D^*+2E+G+V/[3(n+1)]$, where the last saving follows by the high-frequency Poincaré inequality on the test field. Add the two estimates and restrict to even fields.
+
+This statement concerns the two-turn bridge and the indicated meridional elimination. The remaining nodal system must incorporate both cap interfaces, the controlled metric column for the actual phase equation with moving roots, the physical amplitude column, the KW border, the center gauge and the amplitude anchor. The estimates above supply no inverse for this remaining system. [Directed Schur calculation](../notes/2026-12-06-e68bc6c3-R487-low-schur-eliminated-angular-decay.mjs) · [Two angular cuts](../notes/2026-12-06-e68bc6c3-R487-low-schur-eliminated-angular-decay-receipt.json)

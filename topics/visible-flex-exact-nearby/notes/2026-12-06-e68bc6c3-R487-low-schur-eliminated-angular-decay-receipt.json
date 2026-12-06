@@ -1,0 +1,40 @@
+{
+  "basis": "even restriction of full complex threefold Fourier basis exp(3ij theta)",
+  "realPhysics": "final scalar 27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "method": "Exact meridional zero-node complement and angular translation of coercive continuous forms. No finite angular restriction inside the eliminated operator.",
+  "bridgeCertificate": "0df927dba3c86ab64b522f1ef18ebaf7bce6dc3a",
+  "bounds": [
+    {
+      "m": 46,
+      "n": 2048,
+      "physicalMaterialStrip": ".0057",
+      "baseDensity": 4000,
+      "modeDensity": 12000,
+      "complexAbsArgDUpper": 1.4075036051960426,
+      "realToComplexCoercivityRatioLower": 0.7950143305277219,
+      "complexUniformDerivativeCoercivityLower": 0.0016972250857190702,
+      "skeletonCorrectionAnalyticUpper": 242.64546512902058,
+      "rawFar": 5.796340399748777e-11,
+      "rawFarOneLoss": 3.563528607765548e-7,
+      "eliminatedRadialFar": 0.0031032238676326,
+      "eliminatedRadialFarOneLoss": 19.078620338199073,
+      "symmetricTwoSidedProductWithOneLoss": 0.05920522999498179
+    },
+    {
+      "m": 46,
+      "n": 4096,
+      "physicalMaterialStrip": ".0059",
+      "baseDensity": 4000,
+      "modeDensity": 12000,
+      "complexAbsArgDUpper": 1.4568896966064302,
+      "realToComplexCoercivityRatioLower": 0.7010195002170153,
+      "complexUniformDerivativeCoercivityLower": 0.0010279831690755818,
+      "skeletonCorrectionAnalyticUpper": 398.2840313186769,
+      "rawFar": 1.0000000073449049e-15,
+      "rawFarOneLoss": 1.0000902835689393e-15,
+      "eliminatedRadialFar": 1.92018535354864e-8,
+      "eliminatedRadialFarOneLoss": 0.00023602917136719882,
+      "symmetricTwoSidedProductWithOneLoss": 4.5331973426467806e-12
+    }
+  ]
+}
