@@ -45,3 +45,7 @@ $$
  \le P_J+\big(\sqrt{UP_J}+.64J^{-4/3}\big)^2.
 $$
 This is the displayed table after rounding upwards. In particular the cap error is smaller in order than the arithmetic $1/j$ phase scale; the closed return still includes scattering by the variable central band, transitions out of this high subspace and its finite constraints. [Exact rational price checks](2026-12-06-e68bc6c3-R508-whole-cap-cayley-prices.mjs)
+
+### Singular values under changes of the boundary coordinate
+
+Write $E=\mathcal R_B-\mathcal R_D$ in the reflection-even scalar trace space, with one basis vector for each $j\ge0$. The difference $E-\Pi_J E\Pi_J=(I-\Pi_J)E+\Pi_J E(I-\Pi_J)$ has rank at most $2J$. Therefore the approximation numbers obey $s_{2J+1}(E)\le C J^{-4/3}$ for the complete, uncompressed reflection error. In particular $\sum_n s_n(E)<\infty$. For the direct sum of the two caps the rank is at most $4J$ and the constant is the larger of the corresponding two entries. Unitary changes of trace coordinates and composition with the full central scattering preserve the singular values. The error consequently contributes zero to any logarithmically normalized sum of diagonal elements in an orthonormal trace basis, since every partial diagonal sum is bounded by the trace norm. Individual resonant diagonal entries and their coupling to the complementary space still require separate estimates in the chosen scattering coordinates.
