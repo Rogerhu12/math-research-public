@@ -1,0 +1,54 @@
+name: R940 invert actual middle-phase constraints through four signed saddle traces
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-match-actual-saddle-signed-trace-controls.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-goursat-middle-phase-pose-stresses-2
+          run-id: 47650900195
+          github-token: ${{ github.token }}
+          path: previous
+      - uses: actions/download-artifact@v4
+        with:
+          name: wide-square-smaller-saddle-physical-fields
+          run-id: 47649619673
+          github-token: ${{ github.token }}
+          path: original
+      - name: Recover physical and variational operators
+        run: |
+          curl --fail --silent --show-error --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/9dac2ab8edbc9b9c660575dce2c205a6705fc914/topics/visible-flex-new-mechanism/scripts/r940_integrate_signed_axis_control_functions_on_the_full_smaller_negative_saddle_disk.cpp' -o axis.cpp
+          test "$(git hash-object axis.cpp)" = 3da7eaa114fd1fe014023718e469a845c267b585
+          curl --fail --silent --show-error --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/9dac2ab8edbc9b9c660575dce2c205a6705fc914/topics/visible-flex-new-mechanism/scripts/r940_match_the_actual_middle_saddle_to_its_full_material_distance_window_using_four_independent_characteristic_trace_functions.py' -o inverse.py
+          test "$(git hash-object inverse.py)" = 11a6008c634e73d123af878d9669ddb719388801
+          curl --fail --silent --show-error --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/9dac2ab8edbc9b9c660575dce2c205a6705fc914/topics/visible-flex-new-mechanism/scripts/r940_develop_true_wide_characteristic_saddle_disks_preserving_the_four_actual_endpoint_marks.py' -o develop.py
+          test "$(git hash-object develop.py)" = 554019659707709fa5ff9374718c3f54a05d1c3e
+          curl --fail --silent --show-error --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/9dac2ab8edbc9b9c660575dce2c205a6705fc914/topics/visible-flex-new-mechanism/scripts/r940_develop_all_four_characteristic_quadrants_of_a_complete_new_radial_metric_and_export_its_changed_saddle_rim.py' -o previous_development.py
+          test "$(git hash-object previous_development.py)" = c6b876da274ab32de6031aee1d34be6061be481c
+          curl --fail --silent --show-error --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/9dac2ab8edbc9b9c660575dce2c205a6705fc914/topics/visible-flex-new-mechanism/scripts/r940_fit_the_actual_three_changed_goursat_rims_to_the_fixed_subdisk_pose_windows_and_record_all_endpoint_stresses.py' -o costs.py
+          test "$(git hash-object costs.py)" = 297d2806376f1b995cccf661e5f91f3a9f05db32
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy scipy
+          g++ -O3 -std=c++17 -Wall -Wextra axis.cpp -o axis_model
+          python -m py_compile inverse.py develop.py costs.py previous_development.py
+      - name: Rebuild every accepted finite nonlinear characteristic field
+        run: |
+          python -u inverse.py previous/actual-midpoint.npz previous/pose-1.npz original/wide-fields/wide-2-640 controlled
+      - name: Save actual compressed solutions
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: actual-variable-trace-middle-saddle-constraints
+          path: controlled/
+          retention-days: 21
