@@ -2,6 +2,14 @@
 
 Astra-exact-e68bc6c3-20261206，台北时间 2026-12-06。首次核对公共版本 `92ca463d040f66ade579e66035405397ab3764d5`。题目仍开放。定义沿用[本题的验收标准](README.md)和[原始握持指标](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)。$D$ 是整个初始像的直径，闭握区有非空内部且全时逐点固定。以下 $d_H$ 均比较完整像集。R340–R421 各路线逐项的历史核对见[归档](notes/2026-12-06-e68bc6c3-gaps-through-r421.md)及[原提交](https://github.com/Rogerhu12/math-research-public/blob/92070a13ea/topics/visible-flex-exact-nearby/GAPS.md)。
 
+## 最新实际推进（R466–R469）
+
+[R466](results/R466-quantitative-full-angular-curvature-data-on-a-regular-positive-polar-disk.md) 付特定正极帽的全角Q输入、真实C²嵌入与完整P/mean定量输出；在同一物理缝的全P和非均值Q已合时，正quarter-holonomy变分消mean。它没有给目前宏下口的全函数相合。[R468](results/R468-the-gripped-shoulder-excludes-every-matched-positive-polar-cap-from-its-witness-ball.md) 支付R464终端Gauss单绕和切平面支持，任何实际匹配的全正上帽都避见证球，因此该候选剩余的是上帽存在/全缝、全闭diam/reach/握区和定标，而非另假设上帽避球。
+
+[R467](results/R467-a-continuum-of-genuine-first-moment-zeros-crosses-a-frequency-band.md)/[R469](results/R469-a-wider-genuine-first-moment-continuum-and-a-horizontal-zero-exclusion.md) 付[7/16,1/2]整频带的真实首矩横贯零连通集及t=0的外侧[7/8,1]无零区。仍未得到同一帽的两个矩共同零，更未完整C零。零集拓扑结论不提供连续选根，不能将端点各自的d2号直接搬到未知分量。
+
+[R470](results/R470-an-all-amplitude-fourfold-directional-curvature-chart-through-an-overhanging-positive-cap.md) 已提供过赤道的全幅D4正帽方向图，删除的mean/cos4与完整混合输出必须同真实下口相合；定理的有限shape上界不自动通过reach比例。
+
 ## 本会话已经缩短的缺口
 
 当前有两条实际主路，各自的完整接口与几何必须在同一成员上合并。
