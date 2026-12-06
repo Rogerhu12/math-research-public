@@ -196,7 +196,7 @@ $$
 ## 一手来源与未完成处
 
 - Várilly-Alvarado, *Density of rational points on isotrivial rational elliptic surfaces*, Lemma 4.1、Proposition 4.3，ANT 5 (2011), pp.668–670：[官方全文](https://msp.org/ant/2011/5-5/ant-v5-n5-s.pdf#page=104)。
-- Nekovář, *Some consequences of a formula of Mazur and Rubin for arithmetic local constants*，(6.4.2)、(6.5.1)、Theorem E：[作者全文](https://webusers.imj-prg.fr/~jan.nekovar/pu/tame.pdf)。
+- Nekovář, *Compatibility of arithmetic and algebraic local constants II. The tame abelian potentially Barsotti–Tate case*，(6.4.2)、(6.5.1)、Theorem E：[作者全文](https://webusers.imj-prg.fr/~jan.nekovar/pu/tame.pdf)。
 - Burungale–Tian, Theorem 3.1/1.1：[全文](https://arxiv.org/pdf/2506.03465)；Burungale–Flach, Corollary 2：[全文](https://arxiv.org/pdf/2206.09874)。
 - 第5节的原稿为[十二次七类](../notes/2026-12-06-the-explicit-degree-twelve-seven-class-of-the-original-weight-four-twist.md)，提交 c2fa015a92b534ef56d6e56c910942ec0729d9d0。根稿的互反、七处形式盘和各坏处由 root 推导，height、kummer 分别独核。没有进行原 $p$ 样本试探。
 
