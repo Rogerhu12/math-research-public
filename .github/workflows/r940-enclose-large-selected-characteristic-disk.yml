@@ -1,0 +1,61 @@
+name: R940 certify the nonlinear selected saddle on all characteristic quadrants
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-enclose-large-selected-characteristic-disk.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  enclose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-variable-trace-middle-saddle-constraints
+          run-id: 47651508205
+          github-token: ${{ github.token }}
+          path: selected
+      - name: Recover the directed systems for the already selected axis functions
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/fe28e02c2735bb9ec5c8e86300a3fad4a116f396/topics/visible-flex-new-mechanism/scripts/r940_enclose_the_selected_large_saddle_on_all_signed_characteristic_cells_and_certify_degree_one.cpp' -o range.cpp
+          test "$(git hash-object range.cpp)" = a8e686f5201c31e512385dc4cd2d019ed8583796
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/fe28e02c2735bb9ec5c8e86300a3fad4a116f396/topics/visible-flex-new-mechanism/scripts/r940_enclose_the_real_four_selected_saddle_axis_traces_and_their_integrals_on_each_characteristic_cell.py' -o traces.py
+          test "$(git hash-object traces.py)" = f1ec52790cee9eee6ecadb4fb30fd8bcfd5cade3
+          python -m pip install --disable-pip-version-check --only-binary=:all: python-flint numpy
+          g++ -O3 -std=c++17 -frounding-math -ffp-contract=off -fno-fast-math range.cpp -o range
+      - name: Enclose all true states and the physical boundary degree
+        run: |
+          mkdir -p ranges
+          cp selected/chosen-560-axis.txt ranges/actual-controls.txt
+          cat ranges/actual-controls.txt
+          python -u - <<'PY'
+          import subprocess,pathlib,json
+          out=pathlib.Path('ranges')
+          pending=[(i,j) for i in (-1,1) for j in (-1,1)]
+          closed={};history=[]
+          for n in (144,384,896,1920):
+              if not pending: break
+              stop=int(1.028*n); count=stop+2
+              subprocess.run(['python','traces.py',str(out/'actual-controls.txt'),str(n),'axis.bin',str(count),'1'],check=True)
+              retry=[]
+              for i,j in pending:
+                  r=subprocess.run(['./range','axis.bin',str(n),str(stop),str(i),str(j)],capture_output=True,text=True)
+                  if r.returncode not in (0,2,3):raise RuntimeError(r.stderr)
+                  line=r.stdout.strip();print(line,flush=True);history.append(line)
+                  if r.returncode==0:
+                      closed[f'{i},{j}']=line
+                      if float(line.split(' curvature ')[1].split()[0])>1/.4699:retry.append((i,j))
+                  else:retry.append((i,j))
+              pending=retry
+              (out/'certificates-and-unresolved.json').write_text(json.dumps(dict(closed=closed,history=history),indent=2))
+          print('EXACT_LABEL_QUADRANTS',len(closed),'curvature still above target',pending,flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: directed-nonlinear-selected-saddle-quadrants
+          path: ranges/
+          retention-days: 21
