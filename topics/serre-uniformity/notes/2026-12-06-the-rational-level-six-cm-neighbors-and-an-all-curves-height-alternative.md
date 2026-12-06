@@ -12,12 +12,12 @@ $$
 - 对全部 $J$，$\mathcal S$ 生成 $\widehat C$，即其中角色阶的最小公倍数为 $m$。如果 $m$ 是素幂，全部精确阶 $m$ 的角色均出现。有一般多个素因子时不要求同一个角色精确阶 $m$。
 - 对所有 $J$，**只要一个指定非平凡 $\chi$ 缺失**，同一有理数的对数高度满足
 $$
- h(J)\lep(p-1)\log p+O(p\log p).
+ h(J)\le p(p-1)\log p+O(p\log p).
  \tag{2}
 $$
 常数绝对，只来自固定 $A_0$ 在其唯一尖的复局部参数与一个固定复周期格。有限位部分有显式界
 $$
- \log\operatorname{den}J\lep(p-1)\log p .
+ \log\operatorname{den}J\le p(p-1)\log p .
  \tag{3}
 $$
 特别地，若超出 (2) 则**每个**非平凡原旋转在同一有理 CM 扭上给真非挠点。这里的 $h(J)$ 是既约分母的对数加 $\log^+|J|$；没有预设有界分母、判别式、二挠群、同余类或原 $\bar J$ 非堆栈。
@@ -60,7 +60,7 @@ $H$ 的分歧指数整除 $2(p+1)$，因原射影像在阶 $2(p+1)$ 的非裂正
 $$
  h_q=v_q(T_0)=v_q(\operatorname{den}J)/(6p)\ge1/6.
 $$
-这些参数含相同的六次根单位归一：原 Tate 标记在非乘法邻线的参数的 $p$ 次幂上相同，$p$ 在模六可逆；因此校正 $p$ 个根只改变 $\zeta_p$ 的仿射标号。更显式地，对非乘法核用 $\gamma=ST^r$ 写 $p\gamma\tau=S((\tau+r)/p)$。真实 $t_L,s_L$ 相对 $t((\tau+r)/p),s((\tau+r)/p)$ 的根单位分别为 $\zeta_3^{er}$、$(-1)^r$。合成六尖参数乘 $\zeta_3^{er}(-1)^r\exp(2\pi i r/(6p))=\zeta_p^{ar}$，其中 $a=((2e+3)p+1)/6$ 为整数且 $6a\equiv1\bmod p$。这个 $q$ 展开恒等在特征零 Tate 环上成立，同时支付有限与无穷两处。固定微分 $dt/(2s)$ 在这个尖以 $-dT$ 起始。写 $t=T^{-2}f(T^6),\ s=T^{-3}g(T^6)$，$f,g\in\mathbf Z[1/6][[z]]$，二者常数一。于是 $dt/(2s)=(-f+3T^6 f\prime)/g\,dT$ 仅含 $T^{6a}dT$。除一次外，积分项次数 $j\equiv1\bmod6$ 至少七；$jh_q-v_q(j)\ge7h_q$，因为 $j\ge q$ 时 $q^a-7\ge6a$ 对 $a\ge1$ 成立。在 $\mathcal O_q$ 上不在该轨的线不参加求和。
+这些参数含相同的六次根单位归一：原 Tate 标记在非乘法邻线的参数的 $p$ 次幂上相同，$p$ 在模六可逆；因此校正 $p$ 个根只改变 $\zeta_p$ 的仿射标号。更显式地，对非乘法核用 $\gamma=ST^r$ 写 $p\gamma\tau=S((\tau+r)/p)$。真实 $t_L,s_L$ 相对 $t((\tau+r)/p),s((\tau+r)/p)$ 的根单位分别为 $\zeta_3^{er}$、$(-1)^r$。合成六尖参数乘 $\zeta_3^{er}(-1)^r\exp(2\pi i r/(6p))=\zeta_p^{ar}$，其中 $a=((2e+3)p+1)/6$ 为整数且 $6a\equiv1\bmod p$。这个 $q$ 展开恒等在特征零 Tate 环上成立，同时支付有限与无穷两处。固定微分 $dt/(2s)$ 在这个尖以 $-dT$ 起始。写 $t=T^{-2}f(T^6),\ s=T^{-3}g(T^6)$，$f,g\in\mathbf Z[1/6][[z]]$，二者常数一。于是 $dt/(2s)=(-f+3T^6 f')/g\,dT$ 仅含 $T^{6a}dT$。除一次外，积分项次数 $j\equiv1\bmod6$ 至少七；$jh_q-v_q(j)\ge7h_q$，因为 $j\ge q$ 时 $q^a-7\ge6a$ 对 $a\ge1$ 成立。在 $\mathcal O_q$ 上不在该轨的线不参加求和。
 
 以 $\infty$ 代表 $\mu_p$，用 $a_\infty=0,\ a_r=\overline{\zeta_p^r}$。对一个缺失的 $\chi$，第二节的真零式取积分并约化给出 $\sum_{t\in\mathcal O_q}\overline{\chi(t)}a_{r(t)}=0$。这个在 $\mathcal O_q$ 上的单个函数是单射，因 $\{0\}\cup\mu_p$ 的元素在剩余域互异。$q\nmid |C|$，Fourier 反演给其非零频率生成 $\widehat C$，否则函数有一个非平凡平移周期。每个被检测的非平凡频率都给真实非挠点。此论可跨全部 $K,J,p$，完全无需模九同商假设。
 
