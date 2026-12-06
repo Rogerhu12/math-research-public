@@ -24,3 +24,8 @@
 ### R102 补充：两 signed 二阶系数在每个精度的单层整读数之后
 
 全深单层公式与有理 second primitive 已支付；同一非负 Z_{p,h} 准确读两行两 signed 的任意有限估值，arch 仍超出模数，未证水平非零。 完整结果见[R102 补充：两 signed 二阶系数在每个精度的单层整读数](results/R102-supplement-both-supersingular-leading-coefficients-at-every-precision.md)。
+
+
+### R102 补充：两原 additive symbols 到完整 CM 四位迹的绝对校准之后
+
+逐 additive cusp 的 PW highweight 比较、固定 tame 校准及 C_{p³}/p³ 模 p 公式已付，C_m/√d 有理；没有把 untwisted top-critical 值换作完整原词。 完整结果见[R102 补充：两原 additive symbols 到完整 CM 四位迹的绝对校准](results/R102-supplement-the-original-supersingular-coefficient-as-a-four-digit-cm-torsion-sum.md)。

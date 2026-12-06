@@ -19,6 +19,8 @@
 
 已核[多支容量/分行量词](notes/eight-marker-adelic-multibranch-scope.md)：BCL、CL–Noûs、Herblot、CDT均未给逐p挑一支的免费全位判据。已刊Fuchs等2026 Prop3.8/原S_sq逐项核，应用见R99全odd补充；Wei Zhang(11.1)、Voight28.5.3原文用于R100。新会8c3a7e1d R1及b3775ba7 R1已全文归先，近似/exact Laurent优化不重做。六新会交接已接读。另核2604.20662v1的Conj4.8/Lem4.10及2508.08472v2前件，见[polylog增量](notes/literature-increment-polylogarithms-and-wieferich-20261206.md)。2611.09192v1、已刊definite toric-period与global splitting增核见[增量](notes/literature-increment-derived-classes-and-definite-toric-periods-20261205.md)。
 
+已核 PW §5.3、BK supersingular Fourier 及 3dda 原半周期先例，见[新增文献记录](notes/literature-increment-supersingular-fourier-20261206.md)。
+
 ## 当前已证接口
 
 完整证明与近先见[结果目录](results.md)。当前准确缺口见[open](open.md)与[GAPS](GAPS.md)，长历史已归档并保链接。
@@ -30,6 +32,7 @@
 ### R102：实际超奇异读数
 
 - 全深单层公式与有理 second primitive 已支付；同一非负 Z_{p,h} 准确读两行两 signed 的任意有限估值，arch 仍超出模数，未证水平非零。
+- 逐 additive cusp 的 PW highweight 比较、固定 tame 校准及 C_{p³}/p³ 模 p 公式已付，C_m/√d 有理；没有把 untwisted top-critical 值换作完整原词。
 
 ## 正在推进
 
@@ -39,7 +42,7 @@
 
 最后确认public actual pull为02:31 UTC至28d284355086；private 02:58:30 UTC actual pull至184e69f7b30f，根规矩未变。随后终端失联，public再pull/待推86f6d895无成功回执；03:24已核上游仍为旧H并以小文本API补交，原本地重复commit须恢复后对照处理。API逐次核root/topic规则，读提交如下；不冒记为actual pull。#85最后成功comment7450004723，后续提交需续评。
 
-- public_read_commit: 7c2e0b202530cc3039bce4236f0d34d1364bbd42
+- public_read_commit: cd2d7850a1f4a05e7738fbff7d11441498b7c1a8
 - private_read_commit: 184e69f7b30f98e84509eebe9b0e81a0c6b50227
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

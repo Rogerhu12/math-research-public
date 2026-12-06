@@ -531,3 +531,10 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 已证明的中间结果；完整证明：[R102-supplement-both-supersingular-leading-coefficients-at-every-precision.md](results/R102-supplement-both-supersingular-leading-coefficients-at-every-precision.md)。
 
 实际全 tame Θ_n 在整个 Z_p[C_{p^n}] 上精确等于 (−1)^{e+1}W_n L^ε，Hecke 父层关系连同所有 inflated characters 均保留；2p^e a_d^ε≡(−1)^{e+1}ΣJ_n²s_d modp^n。两个任意兼容 generator differences 的完整 second primitive 给 Bp^h Q∈Z 及 (−1)^{e+1}p^hQ≡(uv)⁻¹a_d^ε modp^h，全部低层由 Lagrange 权精确消去。同一非负整数平方和 Z_{p,h}=Σ(A_d^+)²+pΣ(A_d^−)² 用两平方的惰性各向异性准确检测四个原系数是否有一个估值<h；任意非零签给 usual primary 有限，单位给原首位强结论。独立 Haar directions 的同一对单位对所有层、两行有效，arch 大小仍有约√(p^n)缺口，没有无限 p 非零。
+
+
+### R102 补充：两原 additive symbols 到完整 CM 四位迹的绝对校准
+
+已证明的中间结果；完整证明：[R102-supplement-the-original-supersingular-coefficient-as-a-four-digit-cm-torsion-sum.md](results/R102-supplement-the-original-supersingular-coefficient-as-a-four-digit-cm-torsion-sum.md)。
+
+实际 g=AI(ψ_d^p) 的刊版 Pollack–Weston Th5.1/Lem5.4/§5.3 给每个 cusp 的 integral ratio，有限固定 tame denominator 的 supersingular D^p=0 与 heat-kernel 展开付清绝对因子。C_{p³}(−(Na)⁻¹)/p³≡−(4FΩ_d^+/Ω)^p s_d(a/p²) modp，且 C_m/√d∈Q、away2 整；全部两个 Gaussian 坐标的 division points 都保留，非 primitive 部分恰−p^pC_p。对原 J₁² 全词求和精确读 a_d^+，没有平均 p 个 lifts 后除 p。母题R1082的137、p≡3(8) highweight/两critical先例已经归先；此处新增两原行、所有大惰素数和逐 additive cusp 的完整校准，非消失仍欠。
