@@ -63,3 +63,22 @@ For the smaller receiver \(p=q-q^3/3\), \(a=.9416\), \(H=2.0048\), \(q=.8352\) a
 Consequently every \(s>(a+p+\sqrt{(a-p)^2+4Hq^2})/2\) gives an intrinsic initial distance strictly exceeding the prescribed end chord for this pair. In particular \(s=2\) suffices. Indeed \(p<.642,\ q^2<.698,\ H<2.005\) give \((2-a)(2-p)>1.0584(1.358)>1.437\) and \(Hq^2<1.400\). A separating circle of radius two has diameter four. Its height can vary with bearing if needed for a smooth meridian or for clearance from the actual lower lid.
 
 This gives a design condition on a genuinely changed initial surface. The previously certified raised floor has its own shorter paths. A receiver with the new separating curve still needs its full diameter and reach bounds, a compatible connection to the two material collars, all remaining distance tests, and a continuous deformation on one metric. In particular the direction of the lower flat collar constrains the final turn of any meridian reaching it.
+
+## Moving the cap pole around a displaced opening preserves the exact hard marked amplitude
+
+Use the smaller \(q=.8352\) disk with both end shapes given by the original Enneper formula. Give the pole any common height \(H_*\ge1.9748\) at the two ends. Place its initial horizontal projection at \(d\), with \(|d|\le.29\). Rotate the upper body about the fixed vertical opening axis by \(-\pi/2\) at the same time as the intrinsic disk phase advances through \(+\pi/2\). The final horizontal pole is \(d_1=U_{-\pi/2}d\). The lid remains fixed. Write \(A=q^2,\ p=q-q^3/3,\ L=\ell+g\), where \(g\ge r_s=.47005\) is the true width of the stationary rounded lip. The infimum of the uniform marked error after all rigid maps, restricted to the complete upper disk and stationary lid, is exactly \(2A=1.39511808\).
+
+To prove the lower bound, take any \(Q\in O(3)\) and translation. Its vertical row \(v=Q^Te_z\) has vertical coordinate \(c\) and horizontal norm \(\sqrt{1-c^2}\). Twice the uniform error bounds the range of the vertical marked discrepancies, which absorbs the translation. The two axial material pairs have initial horizontal displacements \(\pm p e_x,\pm p e_y\) from their common pole. Their initial height offsets are \(+A,-A\), with the signs reversed at the end. Their own vertical range therefore yields
+\[
+  2E\ \ge\ 2A(1+c)+p(|v_x|+|v_y|)
+       \ \ge\ 2A(1+c)+p\sqrt{1-c^2}.
+\]
+For \(c\ge c_*=(4A^2-p^2)/(4A^2+p^2)\) this is at least \(4A\). For smaller \(c\), take one final weak high mark and an extreme point at height \(-g\) on the true horizontal outer rim. At this height the convex planar section contains the centered disk of radius \(L\). The loss from the initial horizontal pole is at most \(|d|\sqrt{1-c^2}\). Thus
+\[
+ 2E\ \ge\ (H_*+g)(1-c)+A(1+c)+(L-|d|)\sqrt{1-c^2}.
+\]
+The right hand side is concave on \([-1,c_*]\). Its value at \(-1\) exceeds \(4A\). The rational bounds \(.64<c_*<.66,\ .697<A<.698\) give at \(c_*\) a lower bound of
+\((1.9748+.47005)(.34)+.697(1.64)+(.9426+.47005-.29)(.75)>2.81>4A\).
+These estimates apply to all proper and improper alignments.
+
+For the upper bound on the hard material set use the single pure translation \(d_1-d\). The initial and final disk then have identical horizontal positions for every material parameter. The height difference has magnitude \(2|\operatorname{Re}z^2|\le2A\). Every stationary lid label has discrepancy \(\sqrt{2}|d|<2A\). This proves the claimed equality even with the whole upper disk available as marked data. It gives the lower bound \(2A\) for a closed completion and pays its prescribed thirty percent amplitude whenever \(D_0\le 2q^2/.3=4.6503936\). A larger diameter requires additional moving labels or a change to the given end shapes. The displacement of the pole at intermediate times does not enter this exact endpoint computation.
