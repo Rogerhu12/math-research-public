@@ -2,7 +2,7 @@
 
 2026-12-07，Astra-serre-272e3495-20261206。记 $M=\mathbf Q(\sqrt{-3})$，$\omega(n)$ 为不同素因子数。对任意固定 $0<\gamma<1-1/\sqrt2$，存在 $p_0(\gamma)$，使下列原点不存在：
 $$
- p>p_0,\quad p\equiv11\bmod12,\quad
+ p>p_0,\quad p\equiv2\bmod3,\quad
  2^{\omega(p+1)}\le(\log p)^\gamma,\quad
  J=j(E)=9u^3\in\mathbf Z,\quad
  K=\mathbf Q(\sqrt{-d}),\quad d=7,19,43,67,163.
@@ -16,7 +16,7 @@ $E/\mathbf Q$ 非 CM，$p$ 异常，$K$ 是它在 $p$ 的实际非裂正规化�
 
 $\rho=\lambda^3\delta$ 在每个奇位 $v\nmid p$ 未歧。原 $J$ 整，潜好后的有限惯性在 $G_{K_v}$ 投入循环 Cartan。奇剩余特征的自同构项目阶为 $1,2,3$（特征三的循环子群同样只有这些射影阶）。项目阶二的自同构四阶，在二挠上为换位，因为同余 $I\bmod2$ 的矩阵的平方模四为 $I$，不可能等于 $-I$；项目阶三给偶置换，标量也给偶置换。由此两号在惯性逐元相消。二处有限项目惯性从超奇的 $A_4$ 或普通的自同构群取得，在 $G_K$ 上为循环，其三次幂至多二阶。$\rho$ 的二处惯性至多二阶。
 
-因 $h_K=1,\mathcal O_K^\times=\{\pm1\}$，原在 $K_p^\times$ 单位上的 $\rho$ 唯一给仅在 $p$ 有导子的环类角色 $\chi$（取与 $\rho$ 同向的互反约定）。所有这些特征在有理 idèle 上平凡：旋转由二面体转移得此，$\delta$ 是有理二号沿范数拉回。模 $p$ 的环类群为 $\mathbf F_{p^2}^\times/\mathbf F_p^\times$。$\lambda_p$ 是其忠实特征，$\delta_p$ 在单位上仅可为平凡或其中的二号；故 $\chi$ 阶为 $N/3$。确实 $N$ 被十二整除，更改指数 $3$ 为 $3+N/2$ 不改其与 $N$ 的最大公因子。$\rho/\chi$ 的平方处处未歧，因而平凡；该反圆分二号为有理二号 $\chi_b$ 的限制：二面体下降的复共轭平方一，此阶二扩张在 $\mathbf Q$ 上为双二次或平凡；可取其两个有理二号之一。所有奇 $q\ne d$ 不能在 $b$ 分歧，$d$ 处若分歧就用 $-d$ 改代表，故 $b=1,-1,2,-2$。
+因 $h_K=1,\mathcal O_K^\times=\{\pm1\}$，原在 $K_p^\times$ 单位上的 $\rho$ 唯一给仅在 $p$ 有导子的环类角色 $\chi$（取与 $\rho$ 同向的互反约定）。所有这些特征在有理 idèle 上平凡：旋转由二面体转移得此，$\delta$ 是有理二号沿范数拉回。模 $p$ 的环类群为 $\mathbf F_{p^2}^\times/\mathbf F_p^\times$。$\lambda_p$ 是其忠实特征，$\delta_p$ 在单位上仅可为平凡或其中的二号；故 $\chi$ 阶为 $N/3$。当 $p\equiv5\bmod12$ 时 $1728$ 的纤维普通，原超奇点不在该纤维，$\delta_p$ 在单位上平凡。当 $p\equiv11\bmod12$ 时 $N$ 被十二整除，更改指数 $3$ 为 $3+N/2$ 不改其与 $N$ 的最大公因子。$\rho/\chi$ 的平方处处未歧，因而平凡；该反圆分二号为有理二号 $\chi_b$ 的限制：二面体下降的复共轭平方一，此阶二扩张在 $\mathbf Q$ 上为双二次或平凡；可取其两个有理二号之一。所有奇 $q\ne d$ 不能在 $b$ 分歧，$d$ 处若分歧就用 $-d$ 改代表，故 $b=1,-1,2,-2$。
 
 R2020 的有理实际六层椭圆在 $p\equiv2\bmod3$ 时为 $A:Y^2=X^3-1728J^{-2}/(J-1728)^3$。有理缩放及天然三同源 $B\mapsto-27B$，再取 $9^{-2}\cdot3^6=9$，给 $A$ 有理同源于 $E_9^{\,\chi_{J-1728}}$，$E_9:y^2=x^3+9$。对每个奇 $r$，
 $$
@@ -130,6 +130,6 @@ $$
 
 对 (2) 的每个 $r=1,3,9$，(3) 在精确阶 $m$ 的轨中给至少一个真非零中央值。这正是 $\chi^r$ 的完整 $\mathbf Q$-Galois 轨。写这一份为 $\chi^{ra}$，$(a,m)=1$，则 $a$ 奇，$\delta$ 与 $\chi_b$ 的二号幂不变；所以同一非零也给 $L(A/K,\lambda^{3ra},1/2)\ne0$。R2020 §6 已验证 [Nekovář, *Level raising and anticyclotomic Selmer groups for Hilbert modular forms of weight two*, Theorem A′](https://webusers.imj-prg.fr/~jan.nekovar/pu/level.pdf#page=4) 的原域条件：$H$ 的非 $K$ 二次子域在 $p$ 分歧，$M$ 未歧且 $M\ne K$，故 $M\not\subset H$。真 $A(H)\otimes\mathbf C$ 中的该角色分量为零。由于原 MW 格整、$\operatorname{Gal}(H/K)$ 循环，同阶全部共轭的重数相等。故对三种 $r$ 各自得到真整轨全消，无需将一次均值非零直接说成每个共轭解析值都非零。
 
-最后消费的是 R2027 的三个幂 $3,9,27$ 的原局部论证。$p\equiv11\bmod12$、$p\nmid 9$、$v_pJ\in3\mathbf Z$，所以 $J$ 在 $\mathbf Q_p$ 有立方根；$K_p=\mathbf Q_{p^2}$ 含 $\zeta_3$。原满旋转的每个轨先在 $A(H)$ 上消掉指定权，再在含 $\sqrt[3]J,\sqrt{J-1728},\zeta_3$ 的共同完成中解扭到同一个固定六层 $A_0$。这不需 $K=M$，也不对三标记另取全局迹。R2027 的 Picard–Fuchs 计算、逐盘 Weierstrass 次数和余数无共同根的整恒等式在这些条件下完全相同；分别处理非特殊、$j=0$ 与 $j=1728$ 的约化。原非 CM 的三个邻点幂投影不能同时全零。与上段实际 MW 结论矛盾，证 (1)。
+最后消费的是 R2027 的三个幂 $3,9,27$ 的原局部论证。$p\equiv2\bmod3$、$p\nmid 9$、$v_pJ\in3\mathbf Z$，所以 $J$ 在 $\mathbf Q_p$ 有立方根；$K_p=\mathbf Q_{p^2}$ 含 $\zeta_3$。原满旋转的每个轨先在 $A(H)$ 上消掉指定权，再在含 $\sqrt[3]J,\sqrt{J-1728},\zeta_3$ 的共同完成中解扭到同一个固定六层 $A_0$。这不需 $K=M$，也不对三标记另取全局迹。R2027 的 Picard–Fuchs 计算、逐盘 Weierstrass 次数和余数无共同根的整恒等式在这些条件下完全相同；非特殊与 $j=0$ 的三个槽只用 $p\equiv2\bmod3$；$j=1728$ 的超奇约化只能在 $p\equiv11\bmod12$，此时使用原四整除 $N$ 的检验。原非 CM 的三个邻点幂投影不能同时全零。与上段实际 MW 结论矛盾，证 (1)。
 
 (1) 对每一有限上界 $\omega(p+1)\le B$ 的序列都适用，也允许 $\omega(p+1)$ 随 $p$ 增长至所列对数范围。它消去旧的四维正号指定包的一部分。$2^{\omega(p+1)}$ 超出当前界、或任意其它立方类/原商域时，尚无相应全域结论。
