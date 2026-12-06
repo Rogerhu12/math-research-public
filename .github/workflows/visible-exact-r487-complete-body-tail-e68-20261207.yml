@@ -1,0 +1,118 @@
+name: Visible exact R487 new complete high-angular source from verified cache
+on:
+  push:
+    paths:
+      - '.github/workflows/visible-exact-r487-complete-body-tail-e68-20261207.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: visible-exact-r487-complete-body-tail-e68-20261207
+  cancel-in-progress: true
+jobs:
+  scalar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Partial clone and read the current rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c protocol.version=2 fetch --filter=blob:none --depth=1 origin main
+          git sparse-checkout init --cone
+          git sparse-checkout set topics/visible-flex-exact-nearby
+          git checkout -B main FETCH_HEAD
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          git rev-parse HEAD
+          node --version
+          du -sb topics/visible-flex-exact-nearby
+      - name: Download and check the existing temporary physical input
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/physical-cache"
+          gh run download 47685692130 -n r487-final-27cddce-86e3bde-47685692130 -D "$RUNNER_TEMP/physical-cache"
+          cd "$RUNNER_TEMP/physical-cache"
+          sha256sum -c physical-input.sha256
+          test "$(sha256sum physical-input.v8 | cut -d' ' -f1)" = 089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb
+      - name: Observe the new complete angular body tail and publish short receipts
+        shell: bash
+        run: |
+          set -euo pipefail
+          task_output="$RUNNER_TEMP/r487-complete-body-tail"
+          mkdir -p "$task_output"
+          receipt="2026-12-07-e68bc6c3-R487-actual-complete-body-tail-receipt.json"
+          sync_receipt="2026-12-07-e68bc6c3-R487-complete-body-tail-ci-sync.json"
+          notes="topics/visible-flex-exact-nearby/notes"
+          root_rule=b9484a599d60e395cafa7258690df32bca330fc2
+          topic_rule=7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          task_last_pull=$(date +%s)
+          task_last_receipt=""
+          task_last_publish=0
+          task_header="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          sync_rules() {
+            until git pull --rebase origin main; do
+              echo "Native pull temporarily failed; retaining prepared receipt and retrying."
+              sleep 15
+            done
+            current_root=$(git rev-parse HEAD:README.md)
+            current_topic=$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)
+            if [ "$current_root" != "$root_rule" ] || [ "$current_topic" != "$topic_rule" ]; then
+              git diff "$root_rule" "$current_root" || true
+              git diff "$topic_rule" "$current_topic" || true
+              echo "Rules changed; the active root agent must apply the displayed differences before further publication."
+              return 78
+            fi
+            task_last_pull=$(date +%s)
+            node -e 'const fs=require("fs"),cp=require("child_process"),p=process.argv[1],a=fs.existsSync(p)?JSON.parse(fs.readFileSync(p)):[];a.push({time:new Date().toISOString(),head:cp.execSync("git rev-parse HEAD",{encoding:"utf8"}).trim(),rootRule:process.argv[2],topicRule:process.argv[3],run:process.env.GITHUB_RUN_ID});fs.writeFileSync(p,JSON.stringify(a,null,2)+"\n")' "$task_output/$sync_receipt" "$root_rule" "$topic_rule"
+          }
+          publish_receipt() {
+            test -f "$task_output/$receipt" || return 0
+            new_hash=$(sha256sum "$task_output/$receipt" | cut -d' ' -f1)
+            test "$new_hash" != "$task_last_receipt" || return 0
+            if kill -0 "${task_pid:-0}" 2>/dev/null && [ $(( $(date +%s) - task_last_publish )) -lt 300 ]; then
+              return 0
+            fi
+            node -e 'const f=require("fs"),x=JSON.parse(f.readFileSync(process.argv[1]));if(!x.status)process.exit(2)' "$task_output/$receipt"
+            sync_rules
+            cp "$task_output/$receipt" "$notes/$receipt"
+            cp "$task_output/$sync_receipt" "$notes/$sync_receipt"
+            test "$(wc -c < "$notes/$receipt")" -lt 100000
+            git add "$notes/$receipt" "$notes/$sync_receipt"
+            if ! git diff --cached --quiet; then
+              git commit -m "Record new complete R487 high-angular source progress for run $GITHUB_RUN_ID"
+              until git -c "http.https://github.com/.extraheader=$task_header" push origin main; do
+                sync_rules
+                cp "$task_output/$sync_receipt" "$notes/$sync_receipt"
+                git add "$notes/$sync_receipt"
+                git diff --cached --quiet || git commit -m "Record native rebase rule hashes for run $GITHUB_RUN_ID"
+                sleep 5
+              done
+            fi
+            task_last_receipt="$new_hash"
+            task_last_publish=$(date +%s)
+          }
+          sync_rules
+          node --expose-gc "$notes/2026-12-07-e68bc6c3-R487-actual-complete-body-tail-run.mjs" "$RUNNER_TEMP/physical-cache" "$task_output" &
+          task_pid=$!
+          trap 'kill "$task_pid" 2>/dev/null || true' EXIT
+          while kill -0 "$task_pid" 2>/dev/null; do
+            publish_receipt
+            if [ $(( $(date +%s) - task_last_pull )) -ge 2400 ]; then
+              sync_rules
+            fi
+            sleep 30
+          done
+          task_exit=0
+          wait "$task_pid" || task_exit=$?
+          publish_receipt
+          exit "$task_exit"
