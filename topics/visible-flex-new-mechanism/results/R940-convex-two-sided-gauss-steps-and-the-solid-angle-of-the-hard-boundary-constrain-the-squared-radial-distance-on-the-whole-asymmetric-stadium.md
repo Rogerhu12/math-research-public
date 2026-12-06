@@ -194,3 +194,23 @@ For an actual spherical development with positive Jacobian, Stokes' form of Gaus
 Run 47712073099, job 146279843542, saved all three angular rules on each circle in artifact 16014200333, 3934 bytes, SHA-256 `79d18d271d3e3b6581983406e62cde0125d8a3ffa6ff5bfdbd8dbaa30e537da5`.
 
 [The nine material regions and their finite evaluations](../scripts/r940_read_nine_true_material_circle_prices_from_three_retained_terminal_radial_scalars_and_compare_the_signed_gauss_volume_to_the_boundary_identity.py)
+
+## Simultaneous corrections on the nested material circles
+
+We varied $\psi=\sqrt{r^2-.955^2}$ in one smooth field on the reference disk. Its 225 coefficient directions are functions of the regular stereographic material chart. The hard boundary mask vanishes to order three. Each step uses the analytic derivatives of the boundary integrals, each intervening spherical area and the area enclosed by the upper receiving circle. The area on the return is integrated in the original $(y,s)$ coordinates. This rule and the earlier triangulated whole-disk area give different finite area estimates.
+
+The 69 stations in the least-squares problem are every fourth one of the 273 available receiving circles. Every circle has 384 angular sites. The solve also penalizes negative finite increments of $G$ and values of $G>2\pi$. An independent two-sided perturbation checked the derivative of all 273 nested quantities to $1.58\,10^{-9}$ and the cap row to $1.89\,10^{-9}$. The whole sampled gradient of $\psi$ remained within its unit limit to the acceptance tolerance.
+
+| Actual radial test | Incoming narrow field | After thirteen accepted corrections |
+| --- | ---: | ---: |
+| Maximum nested curvature–area mismatch | 2.549360 | .051426 |
+| Upper-cap signed residual | .857808 | −.002469 |
+| Decreasing pairs among the 272 consecutive boundaries | 82 | 14 |
+| Sum of absolute signed contributions on the 68 fitted return intervals and the cap | 8.944536 | .470637 |
+| Sampled scalar support | .955235 | .955089 |
+
+The fourteenth correction was also retained and used for both three-dimensional reconstructions. With the position trace, the maximum relative Gram error was $2.451815$, maximum principal curvature $11.64848$ and minimum support $.755043$. With the full hard two-jet these values were $2.738059$, $85.282206$ and $-.075300$. The smallest sampled spherical-chart orientation factor was $-.00014226$ on that second map. The opposed upper material chords had lengths $8.261039$ and $4.227068$, with vertical width $.536605$. The largest curvature of that map was on an asymmetric cap transition. The reduced nested residuals coexist with both a folded region in the reconstructed spherical chart and order-one physical metric errors.
+
+Run 47713032819, job 146282899216, retained all scalar coefficients, all nested prices and both physical maps in artifact 16014700053, 113406193 bytes, SHA-256 `363b66b501c114f4b93ff7af1b95a8f94155b9689a1c7cffa566579a18a3e62d`.
+
+[Nested curvature and area solver using a single scalar and the fixed hard two-jet](../scripts/r940_fit_the_angular_geodesic_curvature_and_spherical_area_of_a_whole_family_of_nested_stadium_circles_inside_one_terminal_radial_scalar.py)
