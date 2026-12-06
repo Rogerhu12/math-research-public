@@ -1,0 +1,71 @@
+{
+  "sources": {
+    "manifest": {
+      "path": "results/runs/47615756103/extension-1-read-H060-common-zero-and-a30-K81-two-actual-neighbor-walls/run.json",
+      "ref": "689d45a3ae0d6e55ccc82bcc9f52b67c61ee6428",
+      "git_blob": "4615e36d82b45a069eae6ee0999bcf111377d905",
+      "bytes": 2544,
+      "sha256": "2a716fd5d4125996091e75696a77461e9641f0bf0e1734691007228017b3be98"
+    },
+    "positive": {
+      "path": "results/runs/47615756103/extension-1-read-H060-common-zero-and-a30-K81-two-actual-neighbor-walls/output/a30_thicker/actual_a30_K81_neighbor_wall_and_flank_fields.json",
+      "ref": "689d45a3ae0d6e55ccc82bcc9f52b67c61ee6428",
+      "git_blob": "b9ed80edc842d4e0faebac3f23c08439cab0b35e",
+      "bytes": 11432,
+      "sha256": "3afc9e0d4016a2449b4bba236387bf836c3ee15695f18d01e4636d33cf51ff81",
+      "member": "a30_thicker/actual_a30_K81_neighbor_wall_and_flank_fields.json"
+    },
+    "negative": {
+      "path": "results/runs/47615756103/extension-1-read-H060-common-zero-and-a30-K81-two-actual-neighbor-walls/output/a30_thinner/actual_a30_K81_neighbor_wall_and_flank_fields.json",
+      "ref": "689d45a3ae0d6e55ccc82bcc9f52b67c61ee6428",
+      "git_blob": "ce0a51f4a66b5f73e88d2bdf0978a913da66e1d1",
+      "bytes": 25379,
+      "sha256": "d89edfcaf1049ab68df1ebd3ee4d342cf0c7dc0dc96ecb97306e8d1e5b802d13",
+      "member": "a30_thinner/actual_a30_K81_neighbor_wall_and_flank_fields.json"
+    },
+    "fold": {
+      "path": "results/source_receipts/a30_K81_first_measured_fold_and_a45_M11_positive_neighbor_wall_4f20805d.json",
+      "ref": "689d45a3ae0d6e55ccc82bcc9f52b67c61ee6428",
+      "git_blob": "effb86ba54b15dcaebc3cafc243a7f04c4b1a77c",
+      "bytes": 11707,
+      "sha256": "a15fe310a12090f5b58f1597862e4786f636a12e22ed64e7a26145fac7858669"
+    },
+    "readerPlan": {
+      "path": "parameters/read_H060_common_zero_and_a30_K81_original_neighbor_walls_4f20805d.json",
+      "ref": "689d45a3ae0d6e55ccc82bcc9f52b67c61ee6428",
+      "git_blob": "c0998d830af30599b3970ec9c3356a7e2a82063c",
+      "bytes": 1168,
+      "sha256": "64bc9cfa3ad8379b8e038bc4cb06541fd42ff909d3db7f620e9b893dcec914fa"
+    },
+    "status": {
+      "path": "results/runs/47615756103/extension-1-read-H060-common-zero-and-a30-K81-two-actual-neighbor-walls/output/three_original_numerical_readbacks.json",
+      "ref": "689d45a3ae0d6e55ccc82bcc9f52b67c61ee6428",
+      "git_blob": "bbc27bad234a74671d792d104dcf9199e286420b",
+      "bytes": 1110,
+      "sha256": "7da160bfbdc6cba1c8fc01421a2ee2031528f92d686f3b0539cbc346c709e5ed",
+      "member": "three_original_numerical_readbacks.json"
+    },
+    "reg_thicker": {
+      "path": "parameters/read_a30_K81_actual_101_neighbor_wall_and_flanks_4f20805d.json",
+      "ref": "689d45a3ae0d6e55ccc82bcc9f52b67c61ee6428",
+      "git_blob": "71ad31a8cad17860f522df17fe6854a8f4ee77f4",
+      "bytes": 2396,
+      "sha256": "c5bc51e92268db315bf37d0e730c4f5690216ecde0e24e3d337fccddf89ea008"
+    },
+    "reg_thinner": {
+      "path": "parameters/read_a30_K81_actual_099_neighbor_wall_and_flanks_4f20805d.json",
+      "ref": "689d45a3ae0d6e55ccc82bcc9f52b67c61ee6428",
+      "git_blob": "df6f6ab446ab644b19b23d71e56f884734fe586b",
+      "bytes": 2397,
+      "sha256": "b09166d900dfdd190ee21d6d3773eb49d43340006289f630740a76bf36b31c42"
+    }
+  },
+  "reader_zip": {
+    "id": 15973839058,
+    "bytes": 18868,
+    "sha256": "2fee026d41829c4229b7d4300eb276084a0cd83f8b080e4bee16ede0ee6a5ecb",
+    "name": "q151-extension-47615756103-1-read-H060-common-zero-and-a30-K81-two-actual-neighbor-walls",
+    "run_id": "47615756103",
+    "source_commit": "9c726aa8199e5d8dc3e6a826f1a629035a1bae89"
+  }
+}
