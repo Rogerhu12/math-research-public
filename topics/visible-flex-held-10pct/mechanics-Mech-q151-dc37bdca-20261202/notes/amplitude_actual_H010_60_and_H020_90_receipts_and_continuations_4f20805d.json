@@ -1,0 +1,208 @@
+{
+  "previous": "2379c46f773760056c6aca4b1b8e3a43281eaf2f",
+  "through_utc": "2026-12-06 14:52",
+  "H010_60": {
+    "original_completed_controls": [
+      0,
+      4
+    ],
+    "original_G5_stage_at_3": [
+      468,
+      556
+    ],
+    "selected_middle": [
+      0,
+      4
+    ],
+    "uncompleted_original": [
+      2,
+      5,
+      24
+    ],
+    "receipt": [
+      "a1fccf50c48ef13317073838c268ce81090f16cd",
+      "checkpoint/mech-q151-4f20805d-h010-a60-two-accepted-and-third-partial",
+      [
+        [
+          "scripts/receive_H010_fixed60_two_measured_peak_fields_and_third_control_partial_source_4f20805d.mjs",
+          10005,
+          "68a6a6036809421d269c7a625e04f6a719bc24d59304a4f368f899a7bc2c545e"
+        ],
+        [
+          "parameters/H010_fixed60_two_measured_peak_fields_and_third_control_partial_source_4f20805d.json",
+          5472,
+          "7c7bc8056fd3ce5e13ffeb7d3a6efd613900b72937ac8dce11ae35ad844771b2"
+        ],
+        [
+          "results/source_receipts/H010_fixed60_two_measured_peak_fields_and_third_control_partial_source_4f20805d.json",
+          30855,
+          "5e1f2176870b91b1d5ec562f14282b00284adc9d487553d4fa3a7211ea9082ac"
+        ]
+      ]
+    ],
+    "resume_only_3": [
+      "543289da86b6e207d46513c26ec3bb109089d23c",
+      "checkpoint/mech-q151-4f20805d-h010-60-i3-continue-measured-g5-source-at-81",
+      [
+        [
+          "scripts/amplitude_H010_fixed60_third_control_from_its_468_measured_G5_blocks_4f20805d.py",
+          5611,
+          "f9d08b5ae531ccd436b8661611eed655e8f917f80b0bad3ee6fa207549b32be0"
+        ],
+        [
+          "parameters/amplitude_H010_fixed60_third_control_from_its_468_measured_G5_blocks_4f20805d.json",
+          1314,
+          "e48663a57b2962554da039a4155b13264fd3e0e377ee3a9780e9434f80d30a01"
+        ],
+        [
+          "parameters/amplitude_H010_fixed60_third_control_from_its_468_measured_G5_blocks_4f20805d_job.json",
+          551,
+          "68bdc39bdcda9e918e405e4d435991c93cfd54dc0d1cbd9cf373fa2aeb93d8c6"
+        ]
+      ]
+    ],
+    "two_intermediate_final": "f77957a6023abab545cb83e85b827efae196089e",
+    "old_23_to_zero_document": "results/runs/47294168700/extension-1-H150-h010-five-terminal-connections-from-actual-a60-step8/output/points/a60/connection.json",
+    "old_23_to_zero_ref": "a528e8cc9364d9942ed94789268d27678b69ca00"
+  },
+  "H020_90": {
+    "source_ref": "a299bc1f55f4637932b6a66f0badb204959e9d77",
+    "reader_archive": {
+      "id": 15992641134,
+      "node_id": "MDg6QXJ0aWZhY3QxNTk5MjY0MTEzNA==",
+      "name": "q151-extension-47660587248-1-read-H020-90-actual-full-and-zero-fields-and-original-source-banks",
+      "size_in_bytes": 12047,
+      "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15992641134",
+      "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15992641134/zip",
+      "expired": false,
+      "digest": "sha256:589644c58d42868fff4c95afb51a441345b116a3b1102f0854f434bd8e6184e0",
+      "created_at": "2026-12-06T14:32:34Z",
+      "updated_at": "2026-12-06T14:32:34Z",
+      "expires_at": "2026-12-11T14:32:33Z",
+      "workflow_run": {
+        "id": 47660587248,
+        "repository_id": 1457408986,
+        "head_repository_id": 1457408986,
+        "head_branch": "main",
+        "head_sha": "bf894037cf58adbc23fd1bc63273035df4fd2505"
+      }
+    },
+    "receipt": [
+      "44d752db14b39c25511dc8f1d6d85d7b344ef98d",
+      "checkpoint/mech-q151-4f20805d-h020-fixed90-measured-zero-and-full-iterate",
+      [
+        [
+          "scripts/receive_H020_fixed90_measured_zero_endpoint_and_full_amplitude_source_state_4f20805d.mjs",
+          6808,
+          "f83487a6206c9221f60780d74b8c23e825fa7fb9f9029df61977f2919ccf7de6"
+        ],
+        [
+          "parameters/H020_fixed90_measured_zero_endpoint_and_full_amplitude_source_state_4f20805d.json",
+          3839,
+          "413513ec19f8f1afd1f02e7d02e9c5da23eda401be7420df7fc633db1868a523"
+        ],
+        [
+          "results/source_receipts/H020_fixed90_measured_zero_endpoint_and_full_amplitude_source_state_4f20805d.json",
+          21894,
+          "798ec4790db706eb0fd4e2bd93569bd846834e9fa21d10dd0af915ce89419566"
+        ]
+      ]
+    ],
+    "recovered_full_from_iteration80": [
+      "05be6b5e0f16af7186c037b5c40f92114fdd1438",
+      "checkpoint/mech-q151-4f20805d-h020-90-full-actual-i80",
+      [
+        [
+          "scripts/amplitude_H020_fixed90_full_endpoint_from_its_measured_80th_field_4f20805d.py",
+          2071,
+          "8827773f711a872a417bb84466df1d6a7df70476602cd6c9c9555b958a4cf479"
+        ],
+        [
+          "parameters/amplitude_H020_fixed90_full_endpoint_from_its_measured_80th_field_4f20805d.json",
+          4218,
+          "ade64cab2b657cbeb85276d45944dfc3239e26085786b7241b46aaf111c6cfb2"
+        ],
+        [
+          "parameters/amplitude_H020_fixed90_full_endpoint_from_its_measured_80th_field_4f20805d_job.json",
+          542,
+          "d62befcb2a23e02380fb7c065901799bce883368fbcc0ff7d65f24091069608f"
+        ]
+      ]
+    ],
+    "zero_accepted_both_sources_and_six_primary": true,
+    "accepted_half_reused": true
+  },
+  "H080_quarter_radius_freeze_fix": [
+    "7f3d327741acc7966428868629335e2165da2220",
+    "checkpoint/mech-q151-4f20805d-h080-quarter-radius-source-after-freeze-restored",
+    [
+      [
+        "scripts/contact_H080_fixed_free50_quarter_radius_sources_after_freezing_the_actual_shell_4f20805d.py",
+        2616,
+        "6be741abc5a33c16e1105fee5a06473c5775f97031a12c71ff0abf01adc8a3f3"
+      ],
+      [
+        "parameters/contact_H080_fixed_free50_quarter_radius_sources_after_freezing_the_actual_shell_4f20805d.json",
+        4086,
+        "f0eca3d6e0fcd4416fc4ee90cc3b726c1acfe2df17232f5851898a3b910d9d7a"
+      ],
+      [
+        "parameters/contact_H080_fixed_free50_quarter_radius_sources_after_freezing_the_actual_shell_4f20805d_job.json",
+        544,
+        "bc773f5b11c6e7f780d3a5db812ac48f0ea026ebb20a1d2892e26ee86936dcb0"
+      ]
+    ]
+  ],
+  "pending_root_work": {
+    "a30_and_a90_second_h_pair": {
+      "a30": {
+        "case": "a30-K81-M13-local-fold-from-both-actual-M11-critical-fields",
+        "producer_entry": [
+          "scripts/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d.py",
+          "b26eaafe1c5064e18d0dbe2cbde523d414665a1581d588ff27f4f1b0201153cc"
+        ],
+        "producer_request": [
+          "parameters/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d.json",
+          "2135da29e5aaf5592df7668d78ebd1bdf85c566fa1c54cb7cd0aaa51af3f24bc"
+        ],
+        "producer_job": [
+          "parameters/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d_job.json",
+          "7958607234d8636f5c1a8791f10f0aafb09fe255f073327d17876709f8552585"
+        ],
+        "run_id": 47645286909,
+        "source_commit": "95e346191c18c78c14e63389117584c3a8040fa0",
+        "retained_fold_reader": "cc3ceb284869c64cc079851b51e67639f2abee54f4d200a3668514f5655d551a"
+      },
+      "a90": {
+        "case": "a90-M13-second-wall-saddle-from-537-original-G5-blocks-and-measured-well",
+        "producer_entry": [
+          "scripts/fold_a90_M13_second_wall_saddle_from_its_measured_537_G5_source_blocks_4f20805d.py",
+          "7e57e344444c87c7c0229aaab632842c7f9f4c8a5535fcd6211d360a2d67e93d"
+        ],
+        "producer_request": [
+          "parameters/fold_a90_M13_second_wall_saddle_from_its_measured_537_G5_source_blocks_4f20805d.json",
+          "3e1309c9d3469e3debfdd28738167f2039ec355767587471ea61bb6c448583ce"
+        ],
+        "producer_job": [
+          "parameters/fold_a90_M13_second_wall_saddle_from_its_measured_537_G5_source_blocks_4f20805d_job.json",
+          "6cb66d1f247e1f31c0e2de7e356b9bd6d5e1eb575777f48ea359ad1f59c40983"
+        ],
+        "run_id": 47645286909,
+        "source_commit": "95e346191c18c78c14e63389117584c3a8040fa0"
+      },
+      "readers": {
+        "a30": "98253e8bd8aa8f78d8e43604098c73f4fe8826311090e9edfa9501942942a559",
+        "a90": "678aab2492ccee30038171f2ca38fea65b2c9ae02dff3b1b93ac50dc434e812a"
+      }
+    },
+    "a30_existing_virtual_work": "549cace7",
+    "a30_M13_branch_template": "ff4aefb3c554cff5aa0d748be7e83f7008a53949",
+    "a90_M15_pair_template": "d4b36ca9",
+    "H010_low30_4035_current": "05adf559"
+  },
+  "notes": [
+    "Root owns status polling for already dispatched jobs.",
+    "H1/60 i2 and i5 are competing original membrane-energy samples. Assess i3 and i4 locally before adding any computation.",
+    "H1/60 i24 shares the old 2985 branch at reported finite precision with other azimuths, and never qualified separately in 3045. The original endpoint state has its own measured predecessor."
+  ]
+}
