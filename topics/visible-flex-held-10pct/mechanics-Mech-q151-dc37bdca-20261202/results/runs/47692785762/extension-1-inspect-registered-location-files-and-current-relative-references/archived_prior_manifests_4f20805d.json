@@ -1,0 +1,8 @@
+{
+  "source_commit": "151514e802daabeb65d6e718d49c822321fcaded",
+  "retained_current_manifest": "results/runs/47692785762/extension-1-inspect-registered-location-files-and-current-relative-references/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199990404,
+  "registry_sha256": "d89ff7d4f8e5029bdd6cfe840ba2c6ae930e3ea11a2ecca1dc9c76385a3f637a"
+}
