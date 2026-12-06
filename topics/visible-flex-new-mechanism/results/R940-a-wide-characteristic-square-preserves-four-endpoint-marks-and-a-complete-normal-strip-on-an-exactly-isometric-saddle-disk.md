@@ -43,4 +43,41 @@ For each such spatial disk $Y$ fix the complete material movie
 $$ F_\tau(z)=U_{-\tau}Y(e^{i\tau}z),\qquad0\le\tau\le\pi/2, $$
 where $U$ denotes rotation about the same vertical axis as the starting geometry. The induced metric equals $g$ on every point at every time. The four material marks $z=q,-q,iq,-iq$ and their rotated locations at the **two endpoints** all belong to the fixed square since $q/\sqrt2<.60$. Consequently the exact endpoint positions, normals and jets of all four are preserved. The [rigid-quotient displacement proof](R940-a-complete-thin-eccentric-hard-window-widens-the-actual-core-with-all-finite-directed-bounds.md) uses these endpoint witnesses together with the true lower support directions. A completion retaining those supports therefore keeps $\delta_{\rm mat}\ge2q^2=1.39511808$. At intermediate phases a label is guaranteed unchanged only when $e^{i\tau}z$ is in the square in the natural axes. The fixed metric of this upper disk gives no claim of an existing compatible lower connection. The weak-axis short paths on the earlier complete initial geometry and its full two-rim Dirichlet mismatch still constrain any attempt to use that initial metric.
 
-The numerical sources use three refinements at each of three distinct trace strengths. Their full scope and outputs will be recorded separately. The uniform proof above applies to all signed trace amplitudes through .006.
+The uniform proof applies to all signed trace amplitudes through .006.
+
+## The wide disk against the true smaller lid
+
+The following estimates apply to every choice of the above four smooth traces bounded by .006. They price the **larger radius .47** in all six ordered upper/lower tests. The true lower component is the [smaller eccentric horizontal lid](R940-a-smaller-saddle-disk-and-a-new-reflected-lid-keep-one-percent-curvature-room-in-the-hard-geometry-and-a-strict-complete-initial-diameter.md), with $a=.9416$, $\ell=.9426$, $r_s=.47005$, roll ramp .0001, vertical side .0004 and eccentricity .05.
+
+Here are details that sharpen the crude angle-independent deformation bound only where the two physical components nearly touch. Interchange the two natural axes and reflect their signs as necessary. Along a radial ray leaving the square let $x=p c_1>.60$, $y=p c_2$, where $c_1\ge c_2\ge0$ and $c_1^2+c_2^2=1$. On the axis-label strip write $\ell_1=|\alpha|-.60>0$ and $b=|\beta|\le.60$. For clarity, the preceding logarithmic bound actually gives $P,Q<1.063$. The trace and solution for $B$ vanish on the line $|\alpha|=.60$ when $b\le.60$. The global bound on $G$ and integration along $\alpha$ give $|B|\le1.063(2)(.029)(1.029)\ell_1$. Consequently the two cross-coordinate identities imply
+$$
+ \big||\alpha|-x\big|\le .068 b\ell_1,\qquad
+ \big||\beta|-y\big|\le .031\ell_1,\qquad
+ \ell_1\le1.044(x-.60).
+$$
+These inequalities remain applicable to the end of the ray. It starts with $|\alpha|=.60$, $b<.60$ and cannot cross that first line again while $x>.60$. At a first $b=.60$ its physical radius would be at least $\sqrt{.60^2+(.60-.031(.90-.60))^2}>.841>q$. The estimates use magnitudes and allow the small label to cross zero.
+
+Let $T(b)$ be the supremum of $|A|+|B|$ up to small label magnitude $b$ and throughout the large-label increment $\ell_1$. For these fixed limits the two equations give
+$$
+ (1-1.10\ell_1)T(b)\le .006S(\ell_1/.18)+1.10\int_0^b T(u)\,du.
+$$
+Indeed $|FQ|,|GP|\le1.10(|A|+|B|)$, the large-label trace of $A$ is bounded by the term written, and the other input trace on the start of this strip vanishes. Thus, setting $l=1.044(p c_1-.60)_+$ and $b_*=p c_2+.031l$, we may use
+$$ T_*=\frac{.006S(l/.18)}{1-1.10l}\,
+           \exp\!\left(\frac{1.10 b_*}{1-1.10l}\right) .$$
+In the radial frame inequality replace the numerator $4m$ by $4T_*$ and keep $1-m\ge.971$ in the denominator. Integrate from $.60/c_1$ to $p$ to bound the normal error $e_N$; integrate $(1+p^2)e_N$ on the same range to bound position error $e_X$. Each signed center is within $e_X+|i|R e_N$ of its original center. For an angle box with $v=\cos 2u$ use $c_1^2=(1+\sqrt{1-v^2})/2$. The [directed program](../scripts/r940_bound_the_complete_wide_saddle_by_characteristic_envelopes_and_price_all_six_true_lower_ball_orders.py) integrates the positive bounds by 16 upper rectangles on the enlarged radial interval for each parameter box. It takes upper bounds on both $c_1,c_2$ for the numerator, and the lower radial endpoint for $1+p^2$ in the denominator of the angular-velocity bound. All quantities in the step/exponential are bounded monotonically. It then adds the error to the old center norm or center-to-static-lid distance as appropriate, subtracts it from each ordered clearance, and allows the upper core to move both down and radially outward before testing the actual reflected floor.
+
+Run **47650345174**, job **146084702022**, checked **520** boxes, retaining **324** leaves with exact normalized area one and zero unresolved leaves. The initial hard convex hull including the compulsory inward radius-.47 balls has diameter at most **4.64983062084703**, below $2q^2/.3=4.6503936$. All six upper/lower ordered gaps over every phase are at least **.000672398604737981**. The entire moving upper inward core remains above the reflected, unraised floor by at least **.00020329407293020313**. The latter is a comparison with a specified floor, without assigning that floor's own metric or claiming it is the required connection. The inequalities concern all label positions of the exact developed disk, independent of the numerical integration in the next section. Artifact **15987618864**, 10395 bytes, SHA-256 **c723881543dd9f3e14ccf93270bc411100af4dc35a36206f50ebcf71643f5048**.
+
+## True physical developments at larger trace amplitudes
+
+Run **47649619673**, job **146082429151**, integrated the four actual signed quadrant tables and the full three-dimensional relative frames. At each one of the three fixed strengths the characteristic mesh had 160, 320 and 640 radial units; physical radial/angle resolutions were $64\times256$, $128\times512$, and $256\times1024$. The finite values in the table are from the last level. The angular error compares the Fourier derivative of the independently integrated positions to the recovered material angular tangent.
+
+| Trace multiplier | Largest position change | Largest normal change | Max rim absolute mean curvature | Min label Jacobian | Largest angular tangent error | Least lower comparison |
+|---:|---:|---:|---:|---:|---:|---:|
+| .006 | .0002768001 | .002196923 | .00479972 | .997580 | $1.02\,10^{-7}$ | .00396460 |
+| .10 | .0046186651 | .036692164 | .08291659 | .958292 | $1.03\,10^{-6}$ | .00016556 |
+| .30 | .0139892260 | .112006775 | .27347015 | .865340 | $6.91\,10^{-6}$ | $-.00727375$ |
+
+The least lower comparison in this table is the value of a conservative horizontal-radius/height envelope. Its negative value does not prove a physical intersection. The two larger inputs have numerical evidence at three fixed-input refinements. The proof and directed comparisons above use the .006 input bound. At every level the retained square and the four endpoint positions had exactly zero numerical displacement. At the smallest strength the last two refinements differed in position by $1.43\,10^{-8}$ and in each true second-jet component by at most $3.10\,10^{-6}$. At strength .30 these quantities were $8.78\,10^{-7}$ and $.000155$.
+
+The [four-quadrant integrator](../scripts/r940_evolve_the_wide_natural_square_of_the_smaller_saddle_with_four_independent_nonanalytic_axis_traces.cpp), [physical development](../scripts/r940_develop_true_wide_characteristic_saddle_disks_preserving_the_four_actual_endpoint_marks.py) and [parameters](../scripts/r940-wide-natural-square-three-independent-strengths-on-the-smaller-saddle.json) reproduce artifact **15987706546**, 365975109 bytes, SHA-256 **87f7bfcd65a465676d082ce4a399626172bcb0911b4cd40489a69a3c9af11471**. It includes the raw Goursat tables, true normals, labels, second forms and six material jets at all nine resolutions and strengths. No terminal placement of these new pieces on the original complete initial metric is established.
