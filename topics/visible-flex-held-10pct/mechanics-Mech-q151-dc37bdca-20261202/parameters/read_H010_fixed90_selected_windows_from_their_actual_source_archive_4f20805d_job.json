@@ -1,0 +1,14 @@
+{
+  "name": "read-H010-fixed90-six-selected-material-fields-and-source-progress",
+  "script": "read_H010_registered_fixed_windows_from_their_actual_step_budget_archive_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/read_H010_fixed90_selected_windows_from_their_actual_source_archive_4f20805d.json",
+    "--request-sha",
+    "4e102a4a611cf22a5d38d37d6afec673562986cf226af0ec70b8f6e273d2d6eb"
+  ]
+}

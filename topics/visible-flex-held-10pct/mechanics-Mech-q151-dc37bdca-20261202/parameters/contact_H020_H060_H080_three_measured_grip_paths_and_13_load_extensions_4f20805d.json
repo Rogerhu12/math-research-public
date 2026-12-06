@@ -1,0 +1,63 @@
+{
+  "case": "read-three-244-grip-paths-counts-loads-and-actual-stops",
+  "reader_source": "767b009a8606767e206e6f43d052a18762ad4a1c",
+  "archive": {
+    "run_id": 47636993792,
+    "job_id": 146044165260,
+    "archive_id": 15982099758,
+    "archive_name": "q151-extension-47636993792-1-read-three-244-grip-paths-counts-loads-and-actual-stops",
+    "archive_bytes": 20725,
+    "archive_sha256": "2834a2b0ff84335a67ede62f749583b502e837a2352a426b684cebe1e9e699d8",
+    "source_commit": "767b009a8606767e206e6f43d052a18762ad4a1c"
+  },
+  "inputs": {
+    "manifest": {
+      "publication": "1a1eaa9d24ad003edf798dbc415f043b1808524b",
+      "path": "results/runs/47636993792/extension-1-read-three-244-grip-paths-counts-loads-and-actual-stops/run.json",
+      "bytes": 3015,
+      "sha256": "ac9bcb1cec4fb4802340922233cc93e798689ce9eb360f29679defce6b507145"
+    },
+    "counts": {
+      "publication": "1a1eaa9d24ad003edf798dbc415f043b1808524b",
+      "path": "results/runs/47636993792/extension-1-read-three-244-grip-paths-counts-loads-and-actual-stops/output/measured_grip_counts_and_stops.json",
+      "bytes": 3130,
+      "sha256": "5e72ec97cc4058ea9bb79bedab8d9d8c0e0591bfc113eb34259f6717a5b6f7a8"
+    },
+    "prior": {
+      "publication": "c19402d15808d61214b04e4561312ed516f8e82a",
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_385_controls_4f20805d.json",
+      "bytes": 36973,
+      "sha256": "4683981e3c0e65f9072ce313008d2b4af172940ddde62c403bb489710864f5eb"
+    },
+    "registration": {
+      "publication": "0a9ac53bdfe42b55da7374eff4122857d7bb9690",
+      "path": "parameters/read_H020_H060_H080_registered_grip_paths_from_244_actual_archives_4f20805d.json",
+      "bytes": 5560,
+      "sha256": "7693e97c907ebd55edfe7413876453ae2ab9a64c216c88cbc35bf79b49e6b519"
+    },
+    "diagnostics": {
+      "publication": "1a1eaa9d24ad003edf798dbc415f043b1808524b",
+      "path": "results/runs/47636993792/extension-1-read-three-244-grip-paths-counts-loads-and-actual-stops/output/H020_soft_sync_original_search_diagnostics.json",
+      "bytes": 10292,
+      "sha256": "a88fa076d0903e1b23d973b00653d00d01ab716d2fab08ab0ba61d39aab44e28"
+    },
+    "H060_soft_sync": {
+      "publication": "1a1eaa9d24ad003edf798dbc415f043b1808524b",
+      "path": "results/runs/47636993792/extension-1-read-three-244-grip-paths-counts-loads-and-actual-stops/output/H060_soft_sync_signed_path.json",
+      "bytes": 16666,
+      "sha256": "283fa1a153ef8c75c9e05b4f6b4a6029f90cb3200cdbea3e6b3acc6b2b736fbd"
+    },
+    "H080_fixed_free": {
+      "publication": "1a1eaa9d24ad003edf798dbc415f043b1808524b",
+      "path": "results/runs/47636993792/extension-1-read-three-244-grip-paths-counts-loads-and-actual-stops/output/H080_fixed_free_signed_path.json",
+      "bytes": 10832,
+      "sha256": "742753fe490129786edc09ed465e9fe2b1f6e030b7f6ff650e4f90903a38e56a"
+    },
+    "H020_soft_sync": {
+      "publication": "1a1eaa9d24ad003edf798dbc415f043b1808524b",
+      "path": "results/runs/47636993792/extension-1-read-three-244-grip-paths-counts-loads-and-actual-stops/output/H020_soft_sync_signed_path.json",
+      "bytes": 14709,
+      "sha256": "080ca656c84f6496961e6752f6938f1efcb312751b8c14691caed52d1c2c09bd"
+    }
+  }
+}

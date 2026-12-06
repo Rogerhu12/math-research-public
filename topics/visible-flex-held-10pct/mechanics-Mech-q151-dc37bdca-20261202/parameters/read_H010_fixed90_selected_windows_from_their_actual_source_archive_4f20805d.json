@@ -1,0 +1,32 @@
+{
+  "archive": {
+    "run_id": 47606232291,
+    "job_id": 145949295407,
+    "source_commit": "5d122a26835776d5b2b946e8cf2bcd0ab100d497",
+    "archive_id": 15983036996,
+    "archive_name": "q151-extension-47606232291-1-H010-a90-original-peak-and-endpoint-material-comparisons",
+    "archive_bytes": 225400990,
+    "archive_sha256": "e8ce02bdc40d65726ceb3f74bf787722dc03f4439fd617e2409184b0f39d2365"
+  },
+  "original_job": [
+    "parameters/H010_fixed90_sampled_peak_and_endpoint_controls_4f20805d_job.json",
+    "cb9d48727f0df759e530504f9565328ac8dcbd9a3c116ad65ea1e5d29ab288a7"
+  ],
+  "original_window": [
+    "parameters/H010_fixed90_sampled_peak_and_endpoint_controls_4f20805d.json",
+    "19b4c9526f5e7c3872f33dddcd4a1bb40876923178e84bd55e7bcff2b9b81a6e"
+  ],
+  "entry": "scripts/amplitude_H010_H020_selected_original_controls_in_own_material_space_4f20805d.py",
+  "case": "H010-a90-original-peak-and-endpoint-material-comparisons",
+  "controls": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    24
+  ],
+  "degree": 90,
+  "reader_sha256": "0b1d8fc14e794f436eb3fbc438b4df62397ce77225ed82a322b149d472ce4437",
+  "output_sha256": "226d6843b91257fa1b37433b857f5154bda7694118122aca578b8c12e8ac16c5"
+}

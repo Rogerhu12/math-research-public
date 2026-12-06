@@ -1,0 +1,51 @@
+{
+  "schema": "q151-by-fixture-measured-first-cycle-load-bounds-v2",
+  "previous_total": 509,
+  "measured_total": 522,
+  "sources": {
+    "prior": {
+      "ref": "706ec2d8d022daa48318eee110c58008cb04d1f0",
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_509_controls_4f20805d.json",
+      "bytes": 36379,
+      "sha256": "0e017e74e3f2b4a1a1e421485c1788286c149d630d90df0dec81e3a157a73989"
+    },
+    "formal": {
+      "ref": "1bb8eaa1926f5a52cfe408a6ccb989dca7897dc0",
+      "path": "results/source_receipts/contact_H020_H060_H080_three_measured_grip_paths_and_13_load_extensions_4f20805d.json",
+      "bytes": 48889,
+      "sha256": "bc7d40422e0ffb32d716e0df1384c714d443dcf11f57322f4bdbab61c179a0e6"
+    },
+    "H060_soft_sync": {
+      "ref": "1a1eaa9d24ad003edf798dbc415f043b1808524b",
+      "path": "results/runs/47636993792/extension-1-read-three-244-grip-paths-counts-loads-and-actual-stops/output/H060_soft_sync_signed_path.json",
+      "bytes": 16666,
+      "sha256": "283fa1a153ef8c75c9e05b4f6b4a6029f90cb3200cdbea3e6b3acc6b2b736fbd"
+    },
+    "H080_fixed_free": {
+      "ref": "1a1eaa9d24ad003edf798dbc415f043b1808524b",
+      "path": "results/runs/47636993792/extension-1-read-three-244-grip-paths-counts-loads-and-actual-stops/output/H080_fixed_free_signed_path.json",
+      "bytes": 10832,
+      "sha256": "742753fe490129786edc09ed465e9fe2b1f6e030b7f6ff650e4f90903a38e56a"
+    },
+    "H020_soft_sync": {
+      "ref": "1a1eaa9d24ad003edf798dbc415f043b1808524b",
+      "path": "results/runs/47636993792/extension-1-read-three-244-grip-paths-counts-loads-and-actual-stops/output/H020_soft_sync_signed_path.json",
+      "bytes": 14709,
+      "sha256": "080ca656c84f6496961e6752f6938f1efcb312751b8c14691caed52d1c2c09bd"
+    }
+  },
+  "histories": [
+    {
+      "key": "H060_soft_sync",
+      "case": "0.6/compliant/synchronous"
+    },
+    {
+      "key": "H080_fixed_free",
+      "case": "0.8/fixed/free_yaw"
+    },
+    {
+      "key": "H020_soft_sync",
+      "case": "0.2/compliant/synchronous"
+    }
+  ]
+}

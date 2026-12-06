@@ -1,0 +1,28 @@
+{
+  "name": "contact-H020-soft-sync-from-80-at-actual-85-candidate",
+  "script": "contact_H020_soft_sync_resume_actual_native65_with_fixed_shell_finger_search_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H020_soft_sync_first_cycle_from_natural_A_4f20805d.json",
+    "--registration-sha256",
+    "c7e8754ab5107fe49f55c0be754f4530bf2ea198facaaa6337017b80c379cbdc",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H020_soft_sync_244_actual_first_return_4f20805d.json",
+    "--resume-sha256",
+    "72d9aadd21e89bf7f00429419c14b2edd515c3da6a81080d0a07b35b80920b39"
+  ]
+}
