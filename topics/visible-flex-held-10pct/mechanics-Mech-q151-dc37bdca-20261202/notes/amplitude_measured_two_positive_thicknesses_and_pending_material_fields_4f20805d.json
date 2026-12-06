@@ -1,0 +1,191 @@
+{
+  "at": "2026-12-06T15:51Z",
+  "previous": "26b6c046a99c012e1b8e14a2559918477f237ab9",
+  "main288": "2231ea80276f7bcf062dcde976c67eaa75fbe0c1",
+  "official_measured_second_thickness": {
+    "run": 47668491374,
+    "job": 146141890628,
+    "first_publication": "a5d6d982aa2e27dc20d22a04d6f29231dc85ba97",
+    "archive": {
+      "run_id": 47668491374,
+      "job_id": 146141890628,
+      "source_commit": "2231ea80276f7bcf062dcde976c67eaa75fbe0c1",
+      "archive_id": 15996390022,
+      "archive_name": "q151-extension-47668491374-1-read-a90-M13-actual-second-thickness-saddle-and-earlier-measured-well",
+      "archive_bytes": 14376,
+      "archive_sha256": "9a3770d0b1d3ba2887b25e767dbf26ddae2c8c47ea989aaff8a8af08ac7239fa"
+    },
+    "formal": [
+      "5bd4eb88bc04e82e8c849018d017054e0a75b026",
+      "checkpoint/mech-q151-4f20805d-a90-m13-two-positive-thicknesses-measured-barrier-change",
+      [
+        [
+          "scripts/receive_a90_M13_two_positive_thicknesses_actual_connected_barriers_and_normalized_change_4f20805d.mjs",
+          7659,
+          "b5c8db442492cf6c0c4eb7a37797146daef124b98cc981186a863dc3216293bf"
+        ],
+        [
+          "parameters/a90_M13_two_positive_thicknesses_actual_connected_barriers_and_normalized_change_4f20805d.json",
+          4548,
+          "458ab8b0e3031eb8ddc75108d1838ceaf74fb1344fd554780311b3acfbf50beb"
+        ],
+        [
+          "results/source_receipts/a90_M13_two_positive_thicknesses_actual_connected_barriers_and_normalized_change_4f20805d.json",
+          24184,
+          "dce8a49c85823d2b1fd7e02db785bfa72bc6ea5351fd17bed959ae4c90b8c263"
+        ]
+      ]
+    ]
+  },
+  "original_90_M15_at_00218": {
+    "status": "actual numerical archive available; short read pending",
+    "reader": [
+      "b62ebe662cfd07d205bd52775e1487f681a42530",
+      "checkpoint/mech-q151-4f20805d-a90-m15-same-thickness-measured-roots-and-material-barrier",
+      [
+        [
+          "scripts/read_a90_M15_actual_roots_and_adjacent_barrier_from_saved_sections_4f20805d.py",
+          8483,
+          "35162dfe106d62730465a047cfd129cc7c200498e297da1122cbc4fb4bd1b393"
+        ],
+        [
+          "parameters/read_a90_M15_actual_roots_and_adjacent_barrier_from_saved_sections_4f20805d.json",
+          1050,
+          "23834e383d0a6a3ef52a9f33397e278d0a2976c16ddabd209ba56ee366d644d5"
+        ],
+        [
+          "parameters/read_a90_M15_actual_roots_and_adjacent_barrier_from_saved_sections_4f20805d_job.json",
+          462,
+          "13a515c415598b306e15623ea3196658d589c0eb6fd60c89c67ead03f2027b5f"
+        ]
+      ]
+    ],
+    "archive": {
+      "run_id": 47624028778,
+      "job_id": 146001967711,
+      "source_commit": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d",
+      "archive_id": 15995058884,
+      "archive_name": "q151-extension-47624028778-1-a90-M15-same-wall-connected-minimum-and-saddle-from-measured-added-work",
+      "archive_bytes": 3686529608,
+      "archive_sha256": "f492bc5ab983c0d4d8be76c1127ce9dda833555f5c8b6645f20ab78a83ee909f"
+    }
+  },
+  "other_ready": {
+    "H010_60_zero": [
+      "1adf610321bef122639208ec106b080948fc252d",
+      "checkpoint/mech-q151-4f20805d-h010-fixed60-common-zero-from-the-real-terminal-connections",
+      [
+        [
+          "scripts/receive_H010_fixed60_zero_endpoint_from_measured_terminal_connections_and_the_90_degree_fine_field_4f20805d.mjs",
+          6294,
+          "9c5c99635991e1f270276d79a2fae2374b90e625772a9ecd8a5df80f02d9b42c"
+        ],
+        [
+          "parameters/H010_fixed60_zero_endpoint_from_measured_terminal_connections_and_the_90_degree_fine_field_4f20805d.json",
+          1524,
+          "2d3e4475aab47c3fcc0eca31a81d3f26af7e233686f50f65e1ea98305bf24118"
+        ],
+        [
+          "results/source_receipts/H010_fixed60_zero_endpoint_from_measured_terminal_connections_and_the_90_degree_fine_field_4f20805d.json",
+          15225,
+          "46e5b62a2ffd323204df1524b281246bf625af27a9618f5fcd2fba34da1c9d09"
+        ]
+      ]
+    ],
+    "H010_60_i03_and_H020_45_middle": [
+      "c999dd015567f758445ce49d5fdc5b8364f7b7d6",
+      "checkpoint/mech-q151-4f20805d-h010-60-third-source-h020-45-actual-middle-read",
+      [
+        [
+          "scripts/read_H010_fixed60_third_resumed_source_and_H020_fixed45_full_intermediate_field_4f20805d.py",
+          9363,
+          "842267fa521659da0d7cdd489a16a29356f0814c07154949a4391b4034cd5c89"
+        ],
+        [
+          "parameters/read_H010_fixed60_third_resumed_source_and_H020_fixed45_full_intermediate_field_4f20805d.json",
+          2136,
+          "8a18beaeef08e25ea6500da7f501c69aa73c8e510a9fed784ae4832abcf3853d"
+        ],
+        [
+          "parameters/read_H010_fixed60_third_resumed_source_and_H020_fixed45_full_intermediate_field_4f20805d_job.json",
+          498,
+          "4eb0e1ad1f5b9471d71cb1ba3bd1fbfc903571f74ccde980826033ee133d9fa5"
+        ]
+      ]
+    ],
+    "H020_60_middle_80": [
+      "9ea84efd251322e0e315f3c81446822d32b68cd2",
+      "checkpoint/mech-q151-4f20805d-h020-fixed60-actual-middle-field-80-continue",
+      [
+        [
+          "scripts/amplitude_H020_fixed60_full_intermediate_field_after_its_eightieth_measured_iterate_4f20805d.py",
+          5949,
+          "8cb355cd81d2213ad29a499c6cebdb7c1f750061fa737fe37a7699c6913cef84"
+        ],
+        [
+          "parameters/amplitude_H020_fixed60_full_intermediate_field_after_its_eightieth_measured_iterate_4f20805d.json",
+          1768,
+          "a4f41d46c52962ef8902e8720a84d5d46f13084b5a0fdecadd272148b6f69c1f"
+        ],
+        [
+          "parameters/amplitude_H020_fixed60_full_intermediate_field_after_its_eightieth_measured_iterate_4f20805d_job.json",
+          583,
+          "efafb78d289249af733ffb5457f55cec865a2a65a19416d46d15167af0bdf1a2"
+        ]
+      ]
+    ],
+    "H060_45_middle": [
+      "c6e26a48e4b9e6855c2d20e8b665b1fa3d47ecb2",
+      "checkpoint/mech-q151-4f20805d-h060-fixed45-true-intermediate-midsurface",
+      [
+        [
+          "scripts/amplitude_H060_fixed45_full_amplitude_between_the_measured_2985_and_3045_fields_4f20805d.py",
+          4680,
+          "22393d605f2d9f346517692547c7372418e8e072f334b859abe8c09d2f13a39d"
+        ],
+        [
+          "parameters/amplitude_H060_fixed45_full_amplitude_between_the_measured_2985_and_3045_fields_4f20805d.json",
+          802,
+          "916f84dd16cc26b2aa0aa983afe0b6cc209a21e6cd426aa71538138d5177d5fa"
+        ],
+        [
+          "parameters/amplitude_H060_fixed45_full_amplitude_between_the_measured_2985_and_3045_fields_4f20805d_job.json",
+          570,
+          "c7953c4c0126eee975cd0883454fecdbd9d59d2c74168d99db47465542815bce"
+        ]
+      ]
+    ]
+  },
+  "Q2_30_M13": {
+    "run": 47645286909,
+    "source_fps": {
+      "case": "a30-K81-M13-local-fold-from-both-actual-M11-critical-fields",
+      "producer_entry": [
+        "scripts/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d.py",
+        "b26eaafe1c5064e18d0dbe2cbde523d414665a1581d588ff27f4f1b0201153cc"
+      ],
+      "producer_request": [
+        "parameters/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d.json",
+        "2135da29e5aaf5592df7668d78ebd1bdf85c566fa1c54cb7cd0aaa51af3f24bc"
+      ],
+      "producer_job": [
+        "parameters/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d_job.json",
+        "7958607234d8636f5c1a8791f10f0aafb09fe255f073327d17876709f8552585"
+      ],
+      "run_id": 47645286909,
+      "source_commit": "95e346191c18c78c14e63389117584c3a8040fa0",
+      "retained_fold_reader": "cc3ceb284869c64cc079851b51e67639f2abee54f4d200a3668514f5655d551a"
+    },
+    "read_and_solver_checkpoints": [
+      "0a6e564c0b0c43b5eafdade305960b894975243b",
+      "ff4aefb3c554cff5aa0d748be7e83f7008a53949"
+    ],
+    "actual_added_work_formal_prefix": "549cac"
+  },
+  "other": {
+    "root_owns_remote_status": true,
+    "pair_handles": "H010_45 and H010_60 two actual intermediate source archives, H06045/60/90 older fields",
+    "contact_handles": "Q0",
+    "no_duplicate_physical": true
+  }
+}
