@@ -1,0 +1,8 @@
+{
+  "source_commit": "072ffa866523b6885da5f06c4dc232118924b493",
+  "retained_current_manifest": "results/runs/47642926247/extension-1-read-H020-two-free-yaw-248-actual-paths-and-numerical-stops/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 7372,
+  "tracked_directory_before_bytes": 199848085,
+  "registry_sha256": "d9cd073dcae8204c456b07d09a742131b2361d3ab9e3a3af073a444aab801663"
+}
