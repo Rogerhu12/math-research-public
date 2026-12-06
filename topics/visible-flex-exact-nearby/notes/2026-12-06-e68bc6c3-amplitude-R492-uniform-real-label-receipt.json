@@ -1,0 +1,17 @@
+{
+  "engine": "V8, full real control box. Each signed calculation completed at the final cut.",
+  "lowerSteps": 1678,
+  "upperSteps": 1678,
+  "completeReal": [
+    -0.023197132049370555,
+    0.02276989752471668
+  ],
+  "gridOnly": [
+    -0.003021141870676908,
+    0.0026171013564437575
+  ],
+  "omittedEndpointsRadians": [
+    8.193021755015255e-7,
+    3.1695779913649263e-9
+  ]
+}
