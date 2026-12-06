@@ -1,0 +1,26 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H020_K36_membrane_window_measured_source2048_4f20805d.json",
+    "--plan-sha256",
+    "8838cf8c1fa9b0cb4151c03653e07607ea3f1c5ecc7660040d627df84ebc8375",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4",
+    "--resume",
+    "{task}/parameters/contact_H020_soft_free_1931_actual2048_independent4096_partial_4f20805d.json",
+    "--resume-sha256",
+    "c264757df6e9e0bd1e88554d94e07a147d3102211bd2dbbe52b35ee1c32aa72d"
+  ],
+  "name": "contact-H020-soft-free-295-1931-finish-independent4096-from-terminal-arrays",
+  "script": "contact_H020_1931_independent4096_from_signed_terminal_arrays_4f20805d.py"
+}
