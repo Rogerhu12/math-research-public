@@ -1,0 +1,60 @@
+name: A single convex upper cap with a planar auxiliary disk
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/run-plane-auxiliary-stadium-disk-20261206.txt']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  dome:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_develop_a_flat_auxiliary_stadium_disk_with_a_quality_selected_convex_upper_mesh_and_scale_invariant_lengths.py
+      - name: Verify the original scientific setup and exact solver binary
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = 54ea7190110fd3437ef032ea4d51363d401ac264
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_develop_a_flat_auxiliary_stadium_disk_with_a_quality_selected_convex_upper_mesh_and_scale_invariant_lengths.py)" = c3739717f087d9c7f943fdedd71c7c79a55cfce2
+          mkdir -p original solver fields
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16009072539/zip" > "$RUNNER_TEMP/original.zip"
+          echo "8eb4496ce7c3e7a845f8a58279979e0f03d9033f0197944f718971d6f9d5e10f  $RUNNER_TEMP/original.zip" | sha256sum -c -
+          unzip -qo "$RUNNER_TEMP/original.zip" -d original
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16011480555/zip" > "$RUNNER_TEMP/solver.zip"
+          echo "63e550b522bada89604402d0a957156ef2ff33d3272e75dd8a3dfc12a3d0fdf4  $RUNNER_TEMP/solver.zip" | sha256sum -c -
+          unzip -qo "$RUNNER_TEMP/solver.zip" stadiumconvex -d solver
+          unzip -p "$RUNNER_TEMP/solver.zip" '*.status' > fields/original-fine-input-mollification-and-init.txt
+          cat fields/original-fine-input-mollification-and-init.txt
+          chmod +x solver/stadiumconvex
+          ldd solver/stadiumconvex
+          rc=0; solver/stadiumconvex || rc=$?
+          test "$rc" -eq 2
+      - name: Reconstruct the complete cap and price both labelled diameters
+        run: |
+          python3 -m venv "$RUNNER_TEMP/flat-aux-venv"
+          "$RUNNER_TEMP/flat-aux-venv/bin/pip" install --only-binary=:all: numpy==2.5.5 scipy==1.18.1
+          "$RUNNER_TEMP/flat-aux-venv/bin/python" topics/visible-flex-new-mechanism/scripts/r940_develop_a_flat_auxiliary_stadium_disk_with_a_quality_selected_convex_upper_mesh_and_scale_invariant_lengths.py --original original --exe "$PWD/solver/stadiumconvex" --out fields
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: planar-auxiliary-stadium-upper-disks
+          path: fields/
+          if-no-files-found: error
+          retention-days: 45
