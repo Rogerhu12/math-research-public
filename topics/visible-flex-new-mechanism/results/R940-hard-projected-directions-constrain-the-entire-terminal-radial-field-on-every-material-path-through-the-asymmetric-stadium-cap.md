@@ -80,3 +80,14 @@ $$
 The reported polar radii of the narrow, wide, nested and path-adjusted scalar fields are $5.2824333$, $5.4069535$, $5.2651554$ and $4.4522552$. Any exact field prescribing one of these values requires a change of at least $1.26243$, $1.38695$, $1.24515$ or $.43225$, respectively, just at the pole. The original upper-placement scalar at $3.0627556$ passes this particular bound. A general completion can change the whole positive cap and its polar radius.
 
 [The original capped body and all active smoothing branches](../scripts/r940_evaluate_the_complete_asymmetric_plane_cut_stadium_caps_with_physical_six_jets_and_two_regular_material_charts.py)
+
+
+## Control of the material path quadrature
+
+Reusing the same coordinate-line integration for **ordinary initial arclength** exposed an error that affects the interpretation of the preceding numerical angular paths. At the true initial polar point, the resulting estimated intrinsic length falls below the known initial Euclidean chord by $.59030$ on one comparison grid and $.62864$ on the finer grid. Over all graph sites the worst corresponding discrepancy is $.87398$ and $.99255$, respectively. The added transition samples on selected meridians do not supply upper error bounds across all thin cut regions. Consequently the finite angular deficits and the fitted model's reduction of them describe those discrete quadratures. They do not establish a true angular distance violation on any of the plotted paths. In particular, the first unknown-position relaxation's infeasible labels are withdrawn as geometric exclusions.
+
+A separate graph used the initial reach to replace each length by $2r_0\arcsin((|\Delta X_0|+2\delta)/(2r_0))$, conditional on the stated position allowance $\delta$ for each genuine material label. The first 6856-point graph admitted all 122 individual unknown-position relaxations. A missing import stopped that first run after these checks and before the remaining graph and integrated-area calculation. The rigorous polar bound $4.02$ above uses two explicit analytic chains and rational sine bounds. The numerical path integration is absent from its proof.
+
+Run 47716449832, job 146293734697, archived the initial control and the signed dual rows in artifact 16016080860, 39523 bytes, SHA-256 `bfe0d117b18ae1d885f3f8c3ac18a0fcd4a8ecbfd2e0b9b4dc3b17e2e8a56bab`.
+
+[Original points, hard terminal controls and the path audit](../scripts/r940_check_the_initial_and_prescribed_hard_controls_then_extract_weighted_obstructions_for_free_terminal_stadium_positions.py)
