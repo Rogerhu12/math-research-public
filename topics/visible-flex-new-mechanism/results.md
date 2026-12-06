@@ -257,6 +257,8 @@
 
 ## 新增结论
 
+- **R940（2026-12-06，已证明）** [一个完整径向标量的共同度量开发、硬二阶迹与全局法管](results/R940-one-squared-radial-distance-controls-the-whole-common-metric-development-and-the-global-normal-tube.md)：Darboux残差精确控制全部Gauss/Codazzi及真实旋架，F=RV避免位移积分；完整正支撑与曲率界同时支付嵌入/reach，另给非零残差的真实Gram/法向/二次型误差。尚无所需完整标量族的存在性结论。
+
 - **R940 / 2026-12-06** — [负K腰的内在等距轨道有限，任完整同g闭补在宏动开窗除有限时刻外必有真实δE>0](results/R940-a-complete-common-metric-extension-of-the-negative-curvature-stadium-belt-changes-unmarked-shape-at-all-but-finitely-many-macroscopic-phases.md)：紧等距群＋整负领唯一闭geodesic；不借未同g的帽终径，不用微标记；完整共同g和reach仍待构造。
 
 - [R940：全部真实硬边缘以既有节点作有向插值，skin差 <0.00001839](results/R940-the-entire-analytic-hard-rim-of-the-u-reference-fits-the-existing-sites-with-a-directed-skin-error-below-0.00001839.md)；104位整数/完整7168盘段与2048筒段，47679580761，接完整保硬C²初球。
