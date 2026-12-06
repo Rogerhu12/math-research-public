@@ -110,6 +110,7 @@
 - 678062114184e802cd25678b5c4e2349add4a3a4
 - 28d284355086d56ed301bc5c44561069fa3e90e0
 - f5191fbdf199e2182621b56ead2376d79a7cf614
+- 6cfb19f4b74d01d70a7c3d2668f6e8bbf3873d5f
 
 继续每次pull读根/题规则差异并记全号，至少每小时一次；API不算。隔离public-publish普通push，NFF立即pull --rebase循环。mother-publish真pull0e613927b7020b37caca317d80e6a1bd34203e98双README无变；3处旧交接冲突双方全保。
 
