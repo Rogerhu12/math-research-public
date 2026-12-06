@@ -4,6 +4,8 @@
 
 ## 当前实际接续
 
+[R1368](results/R1368-an-exact-embedded-strong-polar-cap-with-a-certified-material-witness.md)已经证明同一强极帽的精确g、全盘嵌入、全角曲率<2.812814与全E3材料位移>.62031306451990，实际公有run47717286273两个完整有向核通过。它仍是有边帽且相移同像；必须实际构造闭延拓及全闭体D/reach，不得与另一环带直接拼证。
+
 [R1367](results/R1367-a-thick-analytic-torus-with-a-validated-two-sided-infinitesimal-isometry.md)给同一精确参数根上的真实闭解析环面：reach≥.430、D<4.132658、全局非环境m2无穷小等距场；公有run47714103190完整区间检查成功。原旋转g的二阶障碍明确保留，后续自由g高阶设计不是旧g精化，有限宏幅、正像差和全域族仍开放。
 
 **本会话最新：** [R1365](results/R1365-a-larger-material-phase-on-a-certified-closed-resonant-sphere.md) 给新完整厚闭球 `.13209929<δmat/D<.155239`、整域1ppm，仍同像且不达20%；[R1366](results/R1366-an-exact-thick-image-changing-annulus-with-macroscopic-material-displacement.md) 在同一开放环带同时付精确g、全时间强C²、reach、>20%材料商及正像差。现在主攻该真实带两侧共用固定g的有限肩帽延拓，或能增幅的新非线性闭球设计；不得把不同对象的证书相加。具体定量条件及未付责任见本会话 GAPS。
