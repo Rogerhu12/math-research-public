@@ -1,0 +1,22 @@
+{
+  "name": "contact-H060-fixed-sync-from-actual-235-parent-to-first-return",
+  "script": "contact_four_sequential_235_grips_from_their_two_actual_archives_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_fixed_sync_235_two_actual_held_archives_to_first_return_4f20805d.json",
+    "--plan-sha256",
+    "ddded64d88b52eea3d941193c83a2b412b752fd94b2e7f48f59f677fe558ad0e",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "-1",
+    "--minutes",
+    "270"
+  ]
+}
