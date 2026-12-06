@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "247: read three completed original archives without new numerical solves; compare five actual fine-history free-amplitude torque peaks in their own next material spaces while retaining the accepted natural matrices, original two gradients and true chronological predecessors.",
+  "purpose": "248: read the four original hand-release or stopped-history archives; continue the two actual H020 free-yaw histories only after their signed original timeout check; publish the measured M13 well/saddle comparison and solve the same two branches at a second positive thickness.",
   "jobs": [
     {
-      "name": "read-H060-common-zero-and-a30-K81-two-actual-neighbor-walls",
-      "script": "read_H060_common_zero_and_a30_K81_original_neighbor_walls_4f20805d.py",
+      "name": "read-two-grips-at-45-and-90-and-two-original-thin-grip-stops",
+      "script": "read_H080_soft_sync_two_hand_releases_and_H020_free_actual_stops_4f20805d.py",
       "args": [
-        "--registration",
-        "parameters/read_H060_common_zero_and_a30_K81_original_neighbor_walls_4f20805d.json",
-        "--sha256",
-        "64bc9cfa3ad8379b8e038bc4cb06541fd42ff909d3db7f620e9b893dcec914fa",
+        "--plan",
+        "{task}/parameters/read_H080_soft_sync_two_hand_releases_and_H020_free_actual_stops_4f20805d.json",
+        "--plan-sha256",
+        "664e3218b1468be9e108e8794f1669b11f61420d7cda26a70fb7136988f135ae",
         "--grid-dir",
         "{grid}",
         "--out",
@@ -17,44 +17,64 @@
       ]
     },
     {
-      "name": "H010-true-fine-history-free-amplitude-torque-peak-own-next-material-space",
-      "script": "amplitude_actual_fine_phase_torque_peak_material_comparison_4f20805d.py",
+      "name": "contact-H020-fixed-free-from-signed-233-controls-to-first-return",
+      "script": "contact_H020_free_H080_fixed_sync_from_signed_sequential_material_fields_4f20805d.py",
       "args": [
+        "--registration",
+        "{task}/parameters/contact_H020_fixed_free_27phase_own_first_return_4f20805d.json",
+        "--registration-sha256",
+        "6ffcb8c01643dbd29eae7c0a5f1dd02bc2dd27c3715960172257483909cb8395",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/H010_actual_fine_phase_torque_peak_next_material_space_4f20805d.json",
-        "--plan-sha",
-        "8c9cce18fb0a654fc378423f93a609bc96d6ada4a10f1f84587c5b749d4379bf",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
         "--minutes",
-        "268"
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H020_fixed_free_233_actual_first_return_4f20805d.json",
+        "--resume-sha256",
+        "561a5abd0c5161cdb34080be8eb9c8a85fd2fa4db5503d0cd8d8a9a955d5e6fb"
       ]
     },
     {
-      "name": "H020-true-fine-history-free-amplitude-torque-peak-own-next-material-space",
-      "script": "amplitude_actual_fine_phase_torque_peak_material_comparison_4f20805d.py",
+      "name": "contact-H020-soft-free-from-signed-233-controls-to-first-return",
+      "script": "contact_H020_free_H080_fixed_sync_from_signed_sequential_material_fields_4f20805d.py",
       "args": [
+        "--registration",
+        "{task}/parameters/contact_H020_compliant_free_27phase_own_first_return_4f20805d.json",
+        "--registration-sha256",
+        "b94aa9dbfc41fe23748b7e8a32bfa814f627a81dbb6d101bff2e04d9cc648d51",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/H020_actual_fine_phase_torque_peak_next_material_space_4f20805d.json",
-        "--plan-sha",
-        "3d118f49512b222faff2d475826bff5ab9a11d9fe3b07d56cf45e16f687a2ee4",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
         "--minutes",
-        "268"
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H020_soft_free_233_signed_actual_first_return_4f20805d.json",
+        "--resume-sha256",
+        "a7f5322618fc4cf53bde98072c841c03d806e66f0221b91d0a622e427fc6b065"
       ]
     },
     {
-      "name": "H040-true-fine-history-free-amplitude-torque-peak-own-next-material-space",
-      "script": "amplitude_actual_fine_phase_torque_peak_material_comparison_4f20805d.py",
+      "name": "a90-M13-second-positive-wall-from-actual-minimum-and-saddle",
+      "script": "fold_a90_M13_second_thickness_from_two_measured_roots_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -62,48 +82,12 @@
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/H040_actual_fine_phase_torque_peak_next_material_space_4f20805d.json",
-        "--plan-sha",
-        "89705ed7b4f5aea715d017a53266dbc2dc6a74485840072f77af5631d22e73d8",
+        "--request",
+        "parameters/fold_a90_M13_second_thickness_from_two_measured_roots_4f20805d.json",
+        "--request-sha",
+        "6df52ade0d78d1f7c4d2b932e4769fc1600077afa11301832385dad0d213d45d",
         "--minutes",
-        "268"
-      ]
-    },
-    {
-      "name": "H080-true-fine-history-free-amplitude-torque-peak-own-next-material-space",
-      "script": "amplitude_actual_fine_phase_torque_peak_material_comparison_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/H080_actual_fine_phase_torque_peak_next_material_space_4f20805d.json",
-        "--plan-sha",
-        "c2d7e97f49d5669faf7bcd0f979391c49d788efaeeccd36d9aa01defc603afd1",
-        "--minutes",
-        "268"
-      ]
-    },
-    {
-      "name": "D150-true-fine-history-free-amplitude-torque-peak-own-next-material-space",
-      "script": "amplitude_actual_fine_phase_torque_peak_material_comparison_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/D150_actual_fine_phase_torque_peak_next_material_space_4f20805d.json",
-        "--plan-sha",
-        "c4459186aeb939f36c7844fd49c2f5c7171f20b9eb10d4e8d42fd0bae4dc4fbc",
-        "--minutes",
-        "268"
+        "265"
       ]
     }
   ]

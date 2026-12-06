@@ -1,0 +1,244 @@
+{
+  "schema": "q151.public.engineering.batch.sources.v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 248,
+  "prepared_utc": "2026-12-06 06:11:14 UTC",
+  "baseline": {
+    "commit": "9c726aa8199e5d8dc3e6a826f1a629035a1bae89",
+    "parent": "5dabbf042a09fb5252b2b21c8abda9b5a4012ba6",
+    "root_tree": "8df046f2b4c59ac04528757bd83588aa35ac955e",
+    "current_head": "9c726aa8199e5d8dc3e6a826f1a629035a1bae89",
+    "engineering_tree": "e3db8d7da4de25b151161faa2e5295261bc1650e",
+    "engineering_bytes": 199016611,
+    "files": 23,
+    "attempts": 1
+  },
+  "request_sha256": "bc2f98b589e7f7619ec1843d1b26737ea0d2f028b7945e22516d2ad385511cb0",
+  "jobs": [
+    {
+      "name": "read-two-grips-at-45-and-90-and-two-original-thin-grip-stops",
+      "script": "read_H080_soft_sync_two_hand_releases_and_H020_free_actual_stops_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_soft_sync_two_hand_releases_and_H020_free_actual_stops_4f20805d.json",
+        "--plan-sha256",
+        "664e3218b1468be9e108e8794f1669b11f61420d7cda26a70fb7136988f135ae",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "contact-H020-fixed-free-from-signed-233-controls-to-first-return",
+      "script": "contact_H020_free_H080_fixed_sync_from_signed_sequential_material_fields_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H020_fixed_free_27phase_own_first_return_4f20805d.json",
+        "--registration-sha256",
+        "6ffcb8c01643dbd29eae7c0a5f1dd02bc2dd27c3715960172257483909cb8395",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H020_fixed_free_233_actual_first_return_4f20805d.json",
+        "--resume-sha256",
+        "561a5abd0c5161cdb34080be8eb9c8a85fd2fa4db5503d0cd8d8a9a955d5e6fb"
+      ]
+    },
+    {
+      "name": "contact-H020-soft-free-from-signed-233-controls-to-first-return",
+      "script": "contact_H020_free_H080_fixed_sync_from_signed_sequential_material_fields_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H020_compliant_free_27phase_own_first_return_4f20805d.json",
+        "--registration-sha256",
+        "b94aa9dbfc41fe23748b7e8a32bfa814f627a81dbb6d101bff2e04d9cc648d51",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H020_soft_free_233_signed_actual_first_return_4f20805d.json",
+        "--resume-sha256",
+        "a7f5322618fc4cf53bde98072c841c03d806e66f0221b91d0a622e427fc6b065"
+      ]
+    },
+    {
+      "name": "a90-M13-second-positive-wall-from-actual-minimum-and-saddle",
+      "script": "fold_a90_M13_second_thickness_from_two_measured_roots_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a90_M13_second_thickness_from_two_measured_roots_4f20805d.json",
+        "--request-sha",
+        "6df52ade0d78d1f7c4d2b932e4769fc1600077afa11301832385dad0d213d45d",
+        "--minutes",
+        "265"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "scripts/read_H080_soft_sync_two_hand_releases_and_H020_free_actual_stops_4f20805d.py",
+      "source_commit": "228fe2fefe1fb23c1a1f847f7d6fb27d496f2733",
+      "bytes": 11872,
+      "sha256": "cb93bafff710cd19184e76e3f4036d19c3c667c6ff18169c832162e7e7a4d962",
+      "git_blob": "fb668f1ebf48ef2e4d6c739f5c3d8c78b3221aab"
+    },
+    {
+      "path": "parameters/read_H080_soft_sync_two_hand_releases_and_H020_free_actual_stops_4f20805d.json",
+      "source_commit": "228fe2fefe1fb23c1a1f847f7d6fb27d496f2733",
+      "bytes": 5531,
+      "sha256": "664e3218b1468be9e108e8794f1669b11f61420d7cda26a70fb7136988f135ae",
+      "git_blob": "e64819ad5cd882c2aa9a6f3b7f10525edb4f61f9"
+    },
+    {
+      "path": "parameters/read_H080_soft_sync_two_hand_releases_and_H020_free_actual_stops_4f20805d_job.json",
+      "source_commit": "228fe2fefe1fb23c1a1f847f7d6fb27d496f2733",
+      "bytes": 454,
+      "sha256": "d3af4c9ba962bd44968c3f6248c17d5fbed65d914f943268b804c7e958f4e404",
+      "git_blob": "3e49c5b9b900bab26652a3e5896f43f3f705afc7"
+    },
+    {
+      "path": "parameters/contact_H020_fixed_free_233_actual_first_return_4f20805d.json",
+      "source_commit": "65257f49b4e3e938b7ac014b98f760f7ef9b831b",
+      "bytes": 9342,
+      "sha256": "561a5abd0c5161cdb34080be8eb9c8a85fd2fa4db5503d0cd8d8a9a955d5e6fb",
+      "git_blob": "ac1006d9f3442e311169811a14c0d57393a3c7b4"
+    },
+    {
+      "path": "parameters/contact_H020_fixed_free_233_actual_first_return_4f20805d_job.json",
+      "source_commit": "65257f49b4e3e938b7ac014b98f760f7ef9b831b",
+      "bytes": 821,
+      "sha256": "bb6e921ab42ae1a3c5a7a0ae8cdd8771ecd3dd287d4e6a5ab05203275121a9dc",
+      "git_blob": "3efaf609d7b7474d194d1d856faa41b1c004c750"
+    },
+    {
+      "path": "parameters/contact_H020_soft_free_233_signed_actual_first_return_4f20805d.json",
+      "source_commit": "65257f49b4e3e938b7ac014b98f760f7ef9b831b",
+      "bytes": 7276,
+      "sha256": "a7f5322618fc4cf53bde98072c841c03d806e66f0221b91d0a622e427fc6b065",
+      "git_blob": "07d04a1047a7107f636a56768e67656cd694df78"
+    },
+    {
+      "path": "parameters/contact_H020_soft_free_233_signed_actual_first_return_4f20805d_job.json",
+      "source_commit": "65257f49b4e3e938b7ac014b98f760f7ef9b831b",
+      "bytes": 830,
+      "sha256": "097e79cb29b6b592817efc4f725124edbee975e4ac9a5c53ee3442b5a980a79e",
+      "git_blob": "5526129701bfc0fc751c4b8b454b6b8b00890c07"
+    },
+    {
+      "path": "scripts/contact_H020_free_H080_fixed_sync_from_signed_sequential_material_fields_4f20805d.py",
+      "source_commit": "af6e8f83312f90c311d76b36b8c7a9512436c230",
+      "bytes": 5466,
+      "sha256": "9d17b7a4f91e60976af4fad44c01ddf5c67c9bdbfa42051f92650b23f733332e",
+      "git_blob": "4e9a48f321fcef16fe14c5b791e853997589e9b2"
+    },
+    {
+      "path": "scripts/receive_a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.mjs",
+      "source_commit": "c9d75165fe969bb751b8cad0d659ad7f5b84319d",
+      "bytes": 8831,
+      "sha256": "34e4c63994f5ce7a618639cf6e6e3029c9ceb2959508ee7ecfe785770def8703",
+      "git_blob": "3464cc54e241b58f63d4b0495478fb4338036b14"
+    },
+    {
+      "path": "parameters/a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.json",
+      "source_commit": "c9d75165fe969bb751b8cad0d659ad7f5b84319d",
+      "bytes": 7009,
+      "sha256": "eaeecf0321944a46fae6f7e04afc806da67942160723e76ccc34f2d35fd8594e",
+      "git_blob": "6754bbba6b3eeba0dcf993267901c08c720d5c9d"
+    },
+    {
+      "path": "results/source_receipts/a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.json",
+      "source_commit": "c9d75165fe969bb751b8cad0d659ad7f5b84319d",
+      "bytes": 28577,
+      "sha256": "580658d467b9989a9206cb806af21994335c0f80bb89585abcd72e760b9a95ac",
+      "git_blob": "5dcc72764d61b6be1b9d0b756f2c4b6179eb31d9"
+    },
+    {
+      "path": "scripts/fold_a90_restore_both_measured_M13_root_sources_4f20805d.py",
+      "source_commit": "f88f7a17a05b7f0629f1e02328d84b8089f66987",
+      "bytes": 6798,
+      "sha256": "793d8d741118ad62dcb91e80900ac7cc43a913820837714fd9d3dc2cc220b1fc",
+      "git_blob": "74ec54ad319ce6caebb5f9857bc9eb63a6ef6194"
+    },
+    {
+      "path": "scripts/fold_a90_M13_second_thickness_from_two_measured_roots_4f20805d.py",
+      "source_commit": "f88f7a17a05b7f0629f1e02328d84b8089f66987",
+      "bytes": 9367,
+      "sha256": "413fdbf234ce422db562e63327d009f0b4d886ddb0e07e31bb84c85c0b758305",
+      "git_blob": "345f1f4be1a038511d57734bc841ede8bc772539"
+    },
+    {
+      "path": "parameters/fold_a90_M13_second_thickness_from_two_measured_roots_4f20805d.json",
+      "source_commit": "f88f7a17a05b7f0629f1e02328d84b8089f66987",
+      "bytes": 2301,
+      "sha256": "6df52ade0d78d1f7c4d2b932e4769fc1600077afa11301832385dad0d213d45d",
+      "git_blob": "4cbf001580d406eacb819d68b1b0b21cf76ef0d2"
+    },
+    {
+      "path": "parameters/fold_a90_M13_second_thickness_from_two_measured_roots_4f20805d_job.json",
+      "source_commit": "f88f7a17a05b7f0629f1e02328d84b8089f66987",
+      "bytes": 485,
+      "sha256": "fd3214db7a4ef9dea5f2d32dec2bcb12d851ebc2ecc8faa1bda5533bcc45877d",
+      "git_blob": "2fcf3177f08b697020a63ec5aa24737a9231bb49"
+    },
+    {
+      "path": "REPORT.md",
+      "source_commit": "c73166272452069f2ad8143855e8fe2991bbb7fd",
+      "bytes": 95515,
+      "sha256": "253ac45a2604afb9b5c771f6a0ba44d3cfda886ebc5b0cfdadfab0234476d567",
+      "git_blob": "3d48a76cbf6abad7a72243d2d51f337ecba16383"
+    },
+    {
+      "path": "notes/global_4f20805d/GAPS.md",
+      "source_commit": "c73166272452069f2ad8143855e8fe2991bbb7fd",
+      "bytes": 59704,
+      "sha256": "69b9b1cea5131fe3aa5d9f3f25c084090ed9aca41a8b4924509058fcb2e6490c",
+      "git_blob": "325792e5c05ef75faa27e40e795e9f007c16625c"
+    }
+  ],
+  "report_protection": {
+    "old_report": "341398d0dee42dd3db2468c82a75ad48f2c6cf66521f992848df0c0481b64500",
+    "new_report": "253ac45a2604afb9b5c771f6a0ba44d3cfda886ebc5b0cfdadfab0234476d567",
+    "sections_1_to_10_bytes": 60820,
+    "section_11_7_to_end_bytes": 4754,
+    "unchanged_images": 20
+  },
+  "reviews": {
+    "q0_original_reader": "contact and amplitude owners checked original held-source identities and actual release dimensions",
+    "thinner_M13": "contact owner inspected the two new scripts against original branch, trace and wall initialization; actual execution remains required"
+  },
+  "numerical_status": {
+    "M13_at_h00218": "Measured two roots, both source rules, not spatially converged net barrier (M11/M13 7.60325866%); the previously accepted h_c comparison is retained.",
+    "H020_free_resume": "No claimed new accepted control count until the signed original progress is read; the inherited original restore guard requires TimeoutError before continuation.",
+    "second_thickness": "Pending new measured equilibria; only original-field predictions available at dispatch."
+  }
+}
