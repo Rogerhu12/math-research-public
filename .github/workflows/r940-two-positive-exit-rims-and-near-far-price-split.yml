@@ -1,0 +1,32 @@
+name: R940 read the two selected finite core rims and isolate remaining nonlocal pairs
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-two-positive-exit-rims-and-near-far-price-split.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  real-rims:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: seven-real-positive-exit-radial-disks-and-four-circle-jets
+          run-id: 47655265447
+          github-token: ${{ github.token }}
+          path: previous
+      - name: Read the existing two actual disks and full normal derivatives
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/53d5f41f1e5580e3dff92d561aeed7996efa523f/topics/visible-flex-new-mechanism/scripts/r940_separate_near_and_far_pairs_and_read_the_two_actual_core_rims_of_the_selected_positive_exit_disk.py' -o rims.py
+          test "$(git hash-object rims.py)" = 981a791ee87080b4ee593162d8e65f80af4c5e4f
+          python -m pip install --only-binary=:all: numpy scipy
+          python -u rims.py previous result
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: d025-two-true-rims-and-nonlocal-pair-audit
+          path: result/
+          retention-days: 21
