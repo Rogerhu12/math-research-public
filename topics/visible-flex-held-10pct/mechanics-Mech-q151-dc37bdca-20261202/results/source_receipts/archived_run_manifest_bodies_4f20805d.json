@@ -8597,6 +8597,14 @@
       "producer_script": "read_H010_fixed45_full_and_fourth_controls_in_the_measured_intermediate_material_space_4f20805d.py"
     },
     {
+      "path": "results/runs/47679276088/extension-1-read-H020-two-free-yaw-271-actual-grip-paths-and-stops/run.json",
+      "bytes": 2621,
+      "sha256": "aaf75e38c9ceb954fa6e94ecbd728e68be273491b815d8e0245ab17ebf9f109e",
+      "git_blob": "5e3e26ec6db896a564e2ff0fdaac274df9db1e24",
+      "source_commit": "b78806e5ebb477d4253ddc362fa20fc4cec31bcb",
+      "producer_script": "read_H020_two_free_yaw_271_actual_held_fields_after_the_saved_90_degree_candidates_4f20805d.py"
+    },
+    {
       "path": "results/runs/47679276088/extension-1-read-H040-fixed-free-269-and-soft-sync-274-actual-held-controls/run.json",
       "bytes": 2949,
       "sha256": "6bfe8ed99e1c9ceaa5e649e43ad50ad21ad0ddfb0cbec8d35b24cc2d45533284",
