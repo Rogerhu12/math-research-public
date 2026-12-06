@@ -1,0 +1,13 @@
+# Extending the fourth circular sign over the two real frequency faces
+
+Use the genuine R422 disk and the frozen R407 primitive on $t=0$ or $1$. The row is $d_2=\langle(C_g[Q_*]-C_*)\cos(4\theta)\rangle$, with normalized material mean. The roots, equations, maximum-principle signs, interpolation and scalar joining are those of [the horizontal method](method.md). Selecting a root pressure changes its Taylor data and is included in the new signed-characteristic verification.
+
+For a fourth-row case $100+j$, $0\le j<32$, the common trial has three knots spanning $[-1+j/16,-1+(j+1)/16]$. Each actual closed proof covers one half of that interval, with Taylor radius $1/64$. On every true metric the single physical root pressure is enclosed between the common interpolant and its signed corrections with half-width $\sigma(y)=.0000746-.00070y$. On the root collar this stays positive. The inner and root Fourier candidates use the fine R431 selectors with exact R427 primitive $\widehat Q_{192}$. The angular dependence of each barrier is checked on the whole material circle. Existing R445 and R458 central strips are excluded from the new fourth-row batch.
+
+Write $m_i=P_{i,2}(0)/(2a_0)$ for the second cosine coefficients of the three trial pressures in the variable $x=2\theta$, divided by twice the physical waist radius. Their quadratic interpolant has Bernstein controls $m_0,\ 2m_1-(m_0+m_2)/2,\ m_2$. If $m$ lies between the smallest and largest controls, the normalized fourth moment of the true rim differs from that scalar enclosure by at most
+$$
+ \frac{2\sigma(0)}{\pi a_0}+.000006224634 .
+$$
+The first summand uses $\langle|\cos4\theta|\rangle=2/\pi$ and the second is [R471](../../results/R471-averaged-shape-transfer-for-the-genuine-double-pulse-family.md). Subtract the R407 frozen fourth-row interval $[.0030799358833203273,.0030810858835361703]$. The low face tests $d_2>0$, the high face tests $-d_2>0$. Every actual reported bound also requires positive opposite-sign root and polar inequalities, the full angular annulus bounds, a common physical pair of overlap circles and both strictly positive remaining crossing margins. The source labels this output `trueSignedFourthLower`. A positive rim budget alone is insufficient. The ordinary first-row cases use the R471 price $.000005897021$.
+
+The first-row retry on $t=0$, $3/4\le s\le7/8$ previously stopped at the scalar pressure budget before any root, annulus or polar comparison. The R471 improvement makes that test positive. The numerical circle and Fourier candidates in this batch are new where their signed barriers differ.

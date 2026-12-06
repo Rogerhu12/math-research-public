@@ -9,20 +9,24 @@ import sys
 
 here = pathlib.Path(__file__).resolve().parent
 high = here.parent / "2026-12-06-e68bc6c3-matching-high-strip"
-face, segment = map(int, sys.argv[1:3])
-side = -1 if segment < 8 else 1
+face, case = map(int, sys.argv[1:3])
+fourth = 100 <= case < 132
+segment = case - 100 if fourth else case
+width = 1/16 if fourth else 1/8
+left = -1 + segment * width
+side = (2*face - 1) if fourth else (-1 if segment < 8 else 1)
 full = here.parent / "2026-12-06-e68bc6c3-matching-full-sides"
 sys.path.insert(0,str(full))
 from payment import pay
 halves = list(map(int, sys.argv[3].split(",")))
-if face not in (0, 1) or not 0 <= segment < 16 or not halves or any(i not in (0, 1) for i in halves):
+if face not in (0, 1) or not 0 <= segment < (32 if fourth else 16) or not halves or any(i not in (0, 1) for i in halves):
     raise ValueError("material side, frequency segment, requested halves")
-work = pathlib.Path(os.environ["RUNNER_TEMP"]) / f"horizontal-{face}-{segment}"
+work = pathlib.Path(os.environ["RUNNER_TEMP"]) / f"horizontal-{face}-{case}"
 rows = work / "rows"
 rows.mkdir(parents=True, exist_ok=True)
-env = dict(os.environ, R422_FREQUENCY=str(face))
+env = dict(os.environ, R422_FREQUENCY=str(face), R422_MOMENT="2" if fourth else "1")
 tags = ("m", "zero", "p")
-knots = [-1 + (2 * segment + i) / 16 for i in range(3)]
+knots = [left + i * width/2 for i in range(3)]
 
 
 def tidy(s):
@@ -88,29 +92,32 @@ if not (.08 < Y[-1] < .083 and W[0] < Y[-1] < W[-1]):
 
 
 def one_half(half):
-    center = -1 + (4 * segment + 2 * half + 1) / 32
-    endpoints = [center - 1 / 32, center, center + 1 / 32]
-    old = next((r for r in prior if (r["face"],r["segment"],r["half"]) == (face,segment,half)),None)
+    center = left + width*(2*half+1)/4
+    radius = width/4
+    endpoints = [center-radius,center,center+radius]
+    old = None if fourth else next((r for r in prior if (r["face"],r["segment"],r["half"]) == (face,segment,half)),None)
     end = old["newLastRootRow"] if old else max_end
     if not (0 < end <= max_end and .06 < Y[end] < .083):
         raise ValueError("second physical root ring")
     tmp = work / f"half-{half}"
     tmp.mkdir(exist_ok=True)
-    result = {"face": face, "senseSide": side, "segment": segment, "half": half, "geometryKnots": endpoints,
+    result = {"face": face, "moment": 2 if fourth else 1, "senseSide": side, "segment": segment, "half": half, "geometryKnots": endpoints,
               "trialKnots": knots, "selection": selection, "trial": trial_sha, "rim": rim,
-              "baseline": baseline, "sigma": [".000575", ".00165"]}
+              "baseline": baseline, "sigma": [".0000746", ".00070"] if fourth else [".000575", ".00165"]}
     try:
         rg, ag = tmp / "root-geo.json", tmp / "ann-geo.json"
-        node(here / "geometry.mjs", center, ".03125", rg, extra={"R422_GEOMETRY": "root"})
-        node(here / "geometry.mjs", center, ".03125", ag, extra={"R422_GEOMETRY": "annulus"})
+        node(here / "geometry.mjs", center, str(radius), rg, extra={"R422_GEOMETRY": "root"})
+        node(here / "geometry.mjs", center, str(radius), ag, extra={"R422_GEOMETRY": "annulus"})
         result["rootGeometry"] = digest(rg)
         result["annularGeometry"] = digest(ag)
         failures = []
         radii = ("1.31", "1.29", "1.33", "1.27")
         if old:
-            for key in ("geometryKnots","selection","trial","rootGeometry","annularGeometry","baseline","rim"):
+            for key in ("geometryKnots","selection","trial","rootGeometry","annularGeometry","baseline"):
                 if result[key] != old[key]:
                     raise ValueError("archived polar input changed: "+key)
+            if any(old["rim"][k] != result["rim"][k] for k in ("s","knots","sha","controls","scale")):
+                raise ValueError("archived polar pressure inputs changed")
             if int(old["polar"]["upperGap"]) <= 0 or int(old["polar"]["lowerGap"]) >= 0:
                 raise ValueError("archived polar signs")
             result["polar"] = old["polar"]
@@ -130,6 +137,8 @@ def one_half(half):
             radii=Y, weights=W, requested_end=end, root_script=here / "root-check.mjs",
             scalar_script=here / "scalar.mjs", overlap_script=here / "overlap.mjs",
             annular_script=here / "ann-check.mjs")
+        if fourth:
+            result["trueSignedFourthLower"] = result.pop("trueSignedFirstLower")
     except Exception as exc:
         result["unpaid"] = str(exc)
     print("FINAL_HORIZONTALCELL " + json.dumps(result, separators=(",", ":")), flush=True)
