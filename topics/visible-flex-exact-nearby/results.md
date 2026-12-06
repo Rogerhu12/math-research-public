@@ -309,6 +309,12 @@
 
 - [R493. 完整修正scalar回返的精确二次无理旋数](results/R493-an-exact-quadratic-rotation-of-the-complete-corrected-scalar-return.md)：223条有序真足的连续区间传播把同一固定848场在两物理λ端的旋数夹于−91/139与−55/84，故某λ*有ρ=−(769+√5)/1178；Yoccoz给真正两奇光学标签。次主b、有效共轭、全高低逆与非线性零未付。
 
-- [R495. 两个完整正极帽的全频Robin下界](results/R495-all-frequency-robin-bounds-for-the-two-positive-polar-caps.md)：同1923/N46实际C4场配真R484小帽，距转圈.24的完整极区DN南≥−6.7I、北≥−2.7I，含均值与全部角频；径向弱上解和真实界面flux跳全付，无须主残差假定。整个转点帽另在|F|≤1/600下成立，最终N96及负带完整作用另付。
+- [R494. 最终物理三重标量的完整几何转移](results/R494-complete-geometry-transfer-to-the-final-phase-corrected-threefold-scalar.md)：同一最终27cdd场的7289闭径片/全部角谱给δr<.000007623、δrτ/w<.000049346、δrθ/w<.000011652、Hess差<.014748；尚可留scalar C¹修正2.5e−5、Hess .23及真帽独立迹球，进入R489整像D<4.212、位移>.21080102、reach≥1/7.5的条件窗。真闭解、双平握和非刚性族仍待。
 
-- [R496. 完整混合Jacobi的无穷维径向可逆部分](results/R496-an-invertible-infinite-dimensional-radial-part-of-the-full-mixed-jacobi-operator.md)：同N64真连续场，按每个物理傅里叶模取h_j≤1/(500+100|j|)；所有模间节点零迹函数组成的闭空间能量>.0158911、真逆<62.94，H¹节点投影<1.010023，故全径向补空间可精确消去。无限角节点Schur、小除数、真实边框与非线性零仍待。
+- [R495. 两个完整正极帽的全频Robin下界](results/R495-all-frequency-robin-bounds-for-the-two-positive-polar-caps.md)：原1923外帽价保留；现用同最终27cdd全残R497付清前提，整个转点至真正极帽Λ南≥−1.720I、Λ北≥−1.399I，含均值与所有角频。完整径原函数互补价及Cayley通量界控制全部未保留输出，不需k′/k″；完整正负回返仍待。
+
+- [R496. 完整混合Jacobi的无穷维径向可逆部分](results/R496-an-invertible-infinite-dimensional-radial-part-of-the-full-mixed-jacobi-operator.md)：原N64径向闭无限Z逆<62.94；同最终27cdd场从南cut至北cut全环的所有模间零节点子空间能量>.00792222、真逆<126.228。另在细径格严格付消去Z后的复角高低衰减，首46至>4096的两向乘积<4.54e−12。剩余无限节点Schur、缓冲模、物理相位/边框及非线性零仍待。
+
+- [R497. 最终物理标量的连续全角残差](results/R497-a-continuous-complete-angular-residual-for-the-final-physical-scalar.md)：同27cdd真C⁴场、真实两参数metric及精确材料钟，11906闭径片上所有194角模式给supΣ|F_n|<1.884828e−9、径积分<1.004317e−9；完整逐模包络、权0..6和复角条带均付。两真正帽口p/通量残差仍独立，未把小残差称精确零。
+
+- [R498. 真曲率角与完整径向Sturm响应](results/R498-the-actual-curvature-angle-and-a-certified-common-radial-sturm-response.md)：保留off-shell F的精确Codazzi给同一材料曲率角，两特征分离为±√−k/q；真实k的正侧共同Sturm全连续频率区间已定向核。全两维真正帽另有weighted L0谱函数Loewner夹，包含所有角耦合与远极；仍须与全负带传输闭合，不能把径模型或宽夹当全逆。
