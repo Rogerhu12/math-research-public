@@ -525,7 +525,7 @@ K144 的差分诊断保留失败曲线和原阈值；扩大预设步长区间须
 
 **受持瓣方位。** 九场按材料面积拟合参考族。.6 mm固定指距、下极自由去5°时最优方位−.0294°，位置RMS .0355 mm，规定方位−5°为.6336 mm。.2 mm固定／同步去270°则两种拟合均为.004843 mm。[九场位置与拟合角](notes/held_and_free_shell_measurement_tables_4f20805d.md#受持形与规定方位)
 
-**首圈载荷。** 16种握持工况已测224个去程点。.8 mm固定指距、两极同步去75°的每指开口力最大，为21.39242 N；同支去60°的下极矩和合矩最大，为.244302和.518134 N·m。上极矩最大值.496371 N·m出现在同厚固定指距、下极自由去55°。这些角窗的实测极值给出各自离散下整圈峰值的下界。[224点数表](results/source_receipts/sixteen_grip_load_bounds_with_actual_224_controls_4f20805d.json) · [219点时的截止角与载荷图](results/runs/47591750880/extension-1-plot-actual-219-grip-load-bounds-and-outgoing-coverage/output/grip_first_return_measured_219_load_bounds_and_coverage.png)
+**首圈载荷。** 16种握持工况已测225个去程点。.8 mm固定指距、两极同步去75°的每指开口力最大，为21.39242 N；同支去60°的下极矩和合矩最大，为.244302和.518134 N·m。上极矩最大值.496371 N·m出现在同厚固定指距、下极自由去55°。这些角窗的实测极值给出各自离散下整圈峰值的下界。[225点数表](results/source_receipts/sixteen_grip_load_bounds_with_actual_225_controls_4f20805d.json) · [219点时的截止角与载荷图](results/runs/47591750880/extension-1-plot-actual-219-grip-load-bounds-and-outgoing-coverage/output/grip_first_return_measured_219_load_bounds_and_coverage.png)
 
 **首圈返零。** .2 mm四种握法的i0与i144在手框架内材料RMS差1.641–1.696 mm，刚体配准后1.639–1.692 mm；下极片中心偏移.1213–.1668 mm，每指多11个活动节点。.4、.6、.8 mm共十二圈，手框架RMS最大1.327×10⁻⁶ mm，下极片中心位移最大7.93×10⁻⁷ mm，活动集相同。
 
@@ -535,7 +535,7 @@ K144 的差分诊断保留失败曲线和原阈值；扩大预设步长区间须
 
 **松手。** .2 mm固定／自由返零后，松腰或允许材料滑移和刚体位姿的松极均回到A。.6 mm软指去270°或返90°松腰也回A，松极先在每指5.963 N处失稳，沿负模态下降后脱指回A。.8 mm软指／同步去45°独立场松腰谱正，松极后有四个弱模态。自然A出发的同厚软指／同步支去70°合矩达.28218 N·m，去90°降至1.10×10⁻⁷ N·m，每指仍承9.98628 N，二维幅比.11041。软指／自由跨过90°时上矩由正转负，是否跳变仍待细角步核对。[各次卸载的母场与谱](notes/held_and_free_shell_measurement_tables_4f20805d.md#各握法的松手去向)
 
-各代表点按本场的壳积分独立核对，逐场表列出允许维数、每指开口力、合矩、势能、二维幅比及三面峰值。连续首圈的实测载荷统计另见上面的224点表。[各厚度与握法的双源读数](notes/held_and_free_shell_measurement_tables_4f20805d.md#双源受持代表点)
+各代表点按本场的壳积分独立核对，逐场表列出允许维数、每指开口力、合矩、势能、二维幅比及三面峰值。连续首圈的实测载荷统计另见上面的225点表。[各厚度与握法的双源读数](notes/held_and_free_shell_measurement_tables_4f20805d.md#双源受持代表点)
 
 **材料相位、指垫与热点。** .2 mm软指／同步去65°时，受持形的有符号幅比 $C/C_0=.05443$，两谐波幅比为1.13412。正交分量保留了明显的瓣形。
 
