@@ -1,0 +1,8 @@
+{
+  "source_commit": "765a51e4255319a78d1d5b23599c48ee882bc5fb",
+  "retained_current_manifest": "results/runs/47679276088/extension-1-read-H020-two-free-yaw-271-actual-grip-paths-and-stops/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2949,
+  "tracked_directory_before_bytes": 199968148,
+  "registry_sha256": "2327605e535031b6519c5657468a7a6e1945c09e55a4f849a838514e990df5e2"
+}
