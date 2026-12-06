@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1988：五个原负类数一积域的绝对素数有限性**：[R1988](results/R1988-five-original-negative-class-number-one-fields-finite-primes.md)：D11/19/43/67/163的真实f2三次轨由X₀(2)显式构造，R1986全p六次及真实f6/水平总重数给degree16/70整式。固定1009下五个gcd均1，故各原异常p除固定非零resultant；无p枚举、无高度/分母限制、全部p余类，充分大p只留j̄1728。BigInt直接还原β并核3×3乘法矩阵。固定五域有限界，不称C37或任意变化域完成。
+
 - **R1987：原负积域−8除1728外的完整排除**：[R1987](results/R1987-original-negative-minus8-three-low-CM-orbits.md)：真CM j8000/A224及f1/3/5签名轨，R1986直接十二次只留n3/4/6/12。完整圆分范数公因子迫p59/131；59两测试无同根，131候选j74/73迹−20/−8全普通。另用原K_p惰与零节点Hasse系数排j̄0。故J<1728、p裂LE=−8、p>37且j̄≠1728无原异常；p1mod4旧空不重计。独立BigInt源码保留参数及输出哈希，不扩任何旧探针。
 
 - **R1986：原CM逐位基线、低导子互反及两个负支排除**：[R1986](results/R1986-original-CM-local-baselines-low-conductor-reciprocity-and-two-negative-branches.md)：用真根Newton分层的当地有理因子和原s幂支付全部非碰撞估值，直接对实际G(s)用λ¹²互反，不限奇偶类数；p1mod4可用λ⁶，负奇d且CM导子二亦对全部p用λ⁶（二处等值v₂J4迫惯性C₃、K₂未歧惰）。无额外5属因子。真有理CM锚j54000、16581375分别完整排负L_E=−3及p裂−7、p1mod3的非堆栈原支；新增p7mod12，p1mod12旧空不重计。j̄1728及任意变化积域未排。
