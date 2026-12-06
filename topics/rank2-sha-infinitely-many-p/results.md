@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1211（已证明）**　[原E24/E−3对的一次七邻与完整36对有理标签](results/R1211-the-e24-e-minus3-pair-and-all-36-rational-labels-after-one-seven-neighbor.md)。用原α=1的二处16项/四项与三处wild向量，原C₇W全消；逐处真mixer、deep稳定子及splitting标量给全部一次七邻支持于Pic(O₈₄)=C6×C6，并显式列为36对有理六次扭。旧项六对中唯E96×E−12未被正秩质量消失排除。
+
 - **R1210（已证明）**　[原一元theta-null及所有p深Weil整格的精确归一](results/R1210-the-original-integral-unary-theta-null-and-every-p-power-weil-lattice.md)。原Hermitian参数17q₁q₂、原2/3/17向量与固定CM模数δ/3给整theta-null b_Q；p∥q_i+1时原A₁估值为2+2v(b_Q)。全部p^k深的真实整Weil块由Heisenberg共轭与Tate商证明为R[X]/((X^{p^k}−1)/(X−1))，每个非平凡阶净局部赋值一，归约落同一条socle。
 
 - **R1209（已证明）**　[原物理框中任意有限有理六次扭族的完整tensor障碍](results/R1209-the-full-original-frame-obstruction-to-any-finite-rational-sextic-family.md)。完整C₇W的真实binary像为v_-⊗v_-，而ternary母向量保持。逐slot在所有新增旧处及3投影后，任何存活有理六次扭的2处三次角色必平凡，仍在原ω特征1；故任意有限有理六次扭族都不能在该同一物理框表示C₇W。

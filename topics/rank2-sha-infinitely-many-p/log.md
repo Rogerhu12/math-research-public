@@ -228,3 +228,6 @@
 
 
 2026-12-06（Asia/Taipei；2026-12-06 03:22:43 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1210 原Hermitian参数17q₁q₂、原2/3/17向量与固定CM模数δ/3给整theta-null b_Q；p∥q_i+1时原A₁估值为2+2v(b_Q)。全部p^k深的真实整Weil块由Heisenberg共轭与Tate商证明为R[X]/((X^{p^k}−1)/(X−1))，每个非平凡阶净局部赋值一，归约落同一条socle。 根逐项核实际Yang局部符号、原固定常数含π、finite-orbit整性、Heisenberg End模Tate商、非正规增广商trace-dual及F′精确赋值；不将更深导子结论挪成未付usual Sha比较。 主目标仍未完成，继续原指定门。
+
+
+2026-12-06（Asia/Taipei；2026-12-06 03:23:22 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1211 用原α=1的二处16项/四项与三处wild向量，原C₇W全消；逐处真mixer、deep稳定子及splitting标量给全部一次七邻支持于Pic(O₈₄)=C6×C6，并显式列为36对有理六次扭。旧项六对中唯E96×E−12未被正秩质量消失排除。 根及projective代理独立核实际半周期、2/3开胞shear与ground scalar、7线性同余、Pic(O84)角色导子及原Cremona各秩行；删除不需且未独立核的E96/E−12解析秩断言。 主目标仍未完成，继续原指定门。

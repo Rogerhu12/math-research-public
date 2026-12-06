@@ -146,3 +146,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1210 后的原门
 
 [原一元theta-null及所有p深Weil整格的精确归一](results/R1210-the-original-integral-unary-theta-null-and-every-p-power-weil-lattice.md) 已登记。原M₁≠0严格等价于指定CM theta-null模p非零；仍须在无穷p上为实际双辅助素数找到该非零值。所有角色阶归约同线去掉了换斜率自由度。更高q+1深度的估值式不自带usual Selmer比较；正定极化diag(Q,1)与diag(q₁,q₂)不整等价，须继续找真实加权theta恒等式或其它输入。
+
+
+## R1211 后的原门
+
+[原E24/E−3对的一次七邻与完整36对有理标签](results/R1211-the-e24-e-minus3-pair-and-all-36-rational-labels-after-one-seven-neighbor.md) 已登记。36对是真实角色支持上界，保留各split处radial Laurent因子及权导数。原经典强迫若非零也可完全来自秩零E96/E−12；必须再找能消其导数、仍保某固定秩≥2原源切向的真实标记关系，不能以有限族闭合直接完成。
