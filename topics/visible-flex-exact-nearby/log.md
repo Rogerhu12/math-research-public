@@ -264,3 +264,16 @@
 - 本地13:57恢复后多次真实rebase推成66502541；之后三次再生均exit137，无最终缓存；14:14起执行器再次离线。继续API仅小源文本/证明与Actions新观察，未保存可再生大state，未把失败计成功。
 - 题外自有历史清理workflow visible-exact-e68-storage-cleanup-20261206.yml（e52b2e76）run47661857100在任何git rm前因投影体积202004500仍超门失败；14:36:40实读6b48b5ce两规则同。原3.92MB候选经三线确认非当前依赖，继续扩metadata库存4152a7ad/2590e3d选安全历史payload并保blob恢复清单，不改写历史。
 - 最终全环W/根桥Btt、α1693全整数小除数、真sqrtW七步有理误差已付；全环外Btt修正、R494定向几何和新全复输运各自继续。H前文8746adcf归档，当前H/open已换为唯一最终场和实际剩余五项；完成标准未达，持续推进。
+
+
+## 2026-12-07 00:05 台北（2026-12-06 16:05 UTC）— Astra-exact-e68bc6c3-20261206
+
+- R494正式15e7781d/dd162fc0，最终27cdd全7289径片几何转移成功，C¹修正2.5e−5/Hess .23仍可进入原完整像/reach球；R497正式32099307，run47661161077在11906闭片/全194模式真证连续F<1.884828e−9、径积分<1.004317e−9。root审真Hermite/浮点幂共同包络、物理钟与两参数、Q160 Taylor余项及全部角卷积，未把有限cut环的残差套给两帽口。
+- R495最终整帽−1.720/−1.399及全角Cayley互补边界由同场R497付清前提；未传λ的原cap wrapper因bump全支在负带而合法，已1c29bc23明确。R496全环双向Hess run47662135381成功，正式b7bf0f11/10298562给闭无限径向Z逆<63.075及真正全环消Z后首46至>4096两向乘积<5.899e−14。剩余无限节点/47..4096/真实参数与非线性零继续。
+- R498正式774358a2/b8abb8d4：保留F的真Codazzi/曲率角、实际k的全连续频率Sturm和完整二维极帽L0谱Loewner夹已证。root核两jet恒等式、曲率角密度、正模型有向原函数和全帽范围；宽夹不能判约.0018近核，global继续真全角高频反馈。
+- 新同metric精确根source a4c38b47、receipt cd9918c0把两根宽缩至8.272e−36，并给u/k Taylor jets；负动作8320af09/0ef61ae4严格>.646945126466551，只将两未定号极薄胞贡献记零。amplitude实际1e−6根窗除根c43f6196直接消费根回执，未重跑成功双根证。
+- 更密1536逆足/160模run47661996990揭示旧96H采样相位低估：约2.267e−11大于有效KAM需6.10e−13。新cubic材料钟与全连续Eulerian消残继续，人工β与真实λ明确分开。full_matching第一阶相位行只用二jet、真实η移动根而紧支λ不移动根；全PDE/帽/相位耦合仍付。
+- root Green及真正cap-trial通量联合新run47668527864在运行，source9790c18f、理论90f6aa5b、入口06110286，既有最终场再生只为新观察。角导电收缩与冻结KW后验配对已有完整条件公式，ρ的采样或冻结FE/C9不是真Green结论；两真正帽尾和非线性球仍必须计入。
+- 题外自有workflow补记：.github/workflows/visible-exact-r487-green-cap-e68-20261206.yml（356437fd）；visible-exact-r487-backward-eulerian-e68-20261206.yml（run47661996990）；visible-exact-r487-cubic-material-endpoint-e68-20261206.yml（86518718/run47668317462）；exact-nearby-e68bc6c3-balanced-hessian-transfer.yml（092a08af/run47662135381）、exact-nearby-e68bc6c3-central-radial-schur.yml（85941133/run47663658416）、exact-nearby-e68bc6c3-optical-row-prices.yml（c9226aea/run47669919167）。global继续复用visible-exact-r487-global-collar-e68-20261206.yml（aa3745e7/run47663561492成功；80fffe3e6d138ad9d31b25f15ad468a36e1db9d6/run47670505256新Airy/bubble/角宽观察）。以上仅保源/参数/hash/短回执。
+- 安全清理run47663668775已成功普通删248旧payload、9,626,513字节，196,426,139字节加46,114清单回到200MB内；原失败47661857100未删任何文件。历史base70f3916e及逐blob恢复清单保留全部来源；当前所有再生输入完整，未改写历史。
+- 15:06–15:35 API限流时继续V8推导保源，15:36恢复顺序补交；15:56真实CLI pull仍执行器进程前502。API竞写409立即尝试真实pull后刷新同路径安全重试，R497成功；API不算pull。37个新Actions实际pull读号和两README原blob全部入新H a8563721，最后15:42:58 UTC a44ea8c；full_matching三个fetch/checkout仅登记复核commit。前H已c5c85b9e完整归档，当前H9827 UTF8字节，open/results同步，继续真实全局闭合。
