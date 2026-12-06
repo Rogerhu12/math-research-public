@@ -1,0 +1,14 @@
+{
+  "name": "read-30-degree-K81-M13-actual-fold-and-original-natural-frame",
+  "script": "read_a30_K81_M13_measured_fold_and_native_frame_in_the_same_archive_4f20805d.py",
+  "args": [
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}",
+    "--registration",
+    "parameters/read_a30_K81_M13_measured_fold_and_native_frame_in_the_same_archive_4f20805d.json",
+    "--sha256",
+    "1e646ab8de5e6cf0dc8a099166388baa68ba56524ef8d36568eaefb14929fd7d"
+  ]
+}
