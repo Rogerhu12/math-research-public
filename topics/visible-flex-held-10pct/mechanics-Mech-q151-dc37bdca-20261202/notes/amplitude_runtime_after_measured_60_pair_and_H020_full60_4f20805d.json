@@ -1,0 +1,61 @@
+{
+  "utc": "2026-12-06 12:16:50 UTC",
+  "previous": [
+    "340674fe383744c08564bc1a8daa11bd27f17586",
+    "notes/amplitude_source_receipts_and_pending_saddle_readers_4f20805d.json"
+  ],
+  "source_readers": {
+    "actual30_saddle_268": {
+      "ref": "c61acf919618b258027866a4e25d065be40313c1",
+      "run": 47641268183,
+      "job": 146056657026,
+      "archive": 15986057997,
+      "sha256": "03d3f740d3d2d994f88d7cce0c4cc76a384e0588721d687c24a3198ce381a15d",
+      "source": "scripts/read_a30_K81_M11_resumed_saddle_from_its_measured_third_material_section_4f20805d.py",
+      "scope": "Read signed third section, true branch/accepted_root and numerical stop. Earlier trace writes its accepted_root before returning status to caller."
+    },
+    "actual60_M9_both": "4cb207c2685dfa60c8425f79df895837e695602e",
+    "actual60_M11_pair": "712199f5ac31ff130f70fef748f212839982f584",
+    "actual30_M13_future": "66bd78b63cddd27f9c88b4484434029937831b8c",
+    "actual90_second_h_future": "340674fe383744c08564bc1a8daa11bd27f17586",
+    "actual90_M15_future": "d4b36ca9"
+  },
+  "physical_tasks": {
+    "H1_30_two_peak_fields": "6499f78f872c0d298991cc67c6cbc7a40a60c1c9",
+    "H2_30_i4": "e575028e8eff1b4d8b266a9f075ee08df67960e8",
+    "H2_60_full": [
+      "932ed161875c2d37f58508f10c8575adca1934e5",
+      "checkpoint/mech-q151-4f20805d-h020-60-full-actual-iteration80-next",
+      [
+        [
+          "scripts/amplitude_H020_fixed60_full_endpoint_from_its_measured_80th_field_4f20805d.py",
+          3621,
+          "1738516e258fd4f1f1c6cbcff7a2403572bb984b9eaa2a560efb01c4b98223e4"
+        ],
+        [
+          "parameters/amplitude_H020_fixed60_full_endpoint_from_its_measured_80th_field_4f20805d.json",
+          4071,
+          "653a9f1d32ef75c9b38c19dc98dfddc3e6ebee66a7f59aacddb4841cafec2cad"
+        ],
+        [
+          "parameters/amplitude_H020_fixed60_full_endpoint_from_its_measured_80th_field_4f20805d_job.json",
+          542,
+          "ea5faaaa4e4c80e54b718f876d57c4eecfbf2ba6244ee8087c5710737cd0e6d3"
+        ]
+      ]
+    ],
+    "H2_60_index": {
+      "path": "results/runs/47647018622/extension-1-read-H020-60-actual-zero-endpoint-and-saved-full-amplitude-material-field/output/actual_selected_fixed_amplitude_sources_and_responses.json",
+      "ref": "dbb2dc1b967d90d99ec0614cb73538423d67582d"
+    }
+  },
+  "helper": {
+    "get": "async function get(path,ref,n){let s=load(ref+':'+path);if(!s){const x=await tools.mcp__codex_apps__github_fetch_file({repository_full_name:load('repo'),path:load('P')+path,ref});if(x.isError||!x.structuredContent?.content)throw Error(JSON.stringify(x.content).slice(-450));s=x.structuredContent.content;}if(n&&unescape(encodeURIComponent(s)).length!==n)throw Error(path+' size '+s.length);store(path,s);store(ref+':'+path,s);return s}",
+    "sha": "function sha(s){const b=unescape(encodeURIComponent(s)).split('').map(c=>c.charCodeAt(0));const size=b.length, primes=[];for(let n=2;primes.length<64;n++){if(primes.every(p=>n%p))primes.push(n)}let h=primes.slice(0,8).map(x=>(Math.sqrt(x)%1*4294967296)|0),k=primes.map(x=>(Math.cbrt(x)%1*4294967296)|0);b.push(128);while(b.length%64!==56)b.push(0);for(let i=7;i>=0;i--)b.push(Math.floor(8*size/(256**i))&255);const r=(x,n)=>(x>>>n)|(x<<(32-n));for(let j=0;j<b.length;j+=64){let w=[];for(let t=0;t<16;t++)w[t]=b.slice(j+4*t,j+4*t+4).reduce((a,v)=>(a<<8)|v,0);for(let t=16;t<64;t++){let u=w[t-15],v=w[t-2];w[t]=(w[t-16]+(r(u,7)^r(u,18)^(u>>>3))+w[t-7]+(r(v,17)^r(v,19)^(v>>>10)))|0}let [a,b0,c,d,e,f,g,h0]=h;for(let i=0;i<64;i++){let p=(h0+(r(e,6)^r(e,11)^r(e,25))+((e&f)^((~e)&g))+k[i]+w[i])|0;let q=((r(a,2)^r(a,13)^r(a,22))+((a&b0)^(b0&c)^(a&c)))|0;h0=g;g=f;f=e;e=(d+p)|0;d=c;c=b0;b0=a;a=(p+q)|0}h=h.map((v,i)=>(v+[a,b0,c,d,e,f,g,h0][i])|0)}return h.map(v=>(v>>>0).toString(16).padStart(8,'0')).join('')}",
+    "api": "async function api(path){const x=await tools.mcp__codex_apps__github_fetch({url:'https://api.github.com/repos/'+load('repo')+'/'+path});if(x.isError)throw Error(JSON.stringify(x.content).slice(-430));return JSON.parse(x.structuredContent.content)}",
+    "makeCP": "async function make(paths,slug,msg,parent){const repo=load('repo'),sha=eval('('+load('sha')+')'),api=eval('('+load('api')+')');const call=async(n,v)=>{const r=await tools['mcp__codex_apps__github_'+n]({repository_full_name:repo,...v});if(r.isError)throw Error(n+' '+JSON.stringify(r.content).slice(-430));return r.structuredContent};let os=[];for(let i=0;i<paths.length;i+=3){const found=await Promise.allSettled(paths.slice(i,i+3).map(path=>call('create_blob',{content:load(path),encoding:'utf-8'})));for(let j=0;j<found.length;j++){let y=found[j];if(y.status!=='fulfilled') throw y.reason;os.push({path:load('P')+paths[i+j],mode:'100644',type:'blob',sha:y.value.sha})}}const base=await api('git/commits/'+parent),t=await call('create_tree',{base_tree_sha:base.tree.sha,tree_elements:os}),c=await call('create_commit',{tree_sha:t.sha,parent_sha:parent,message:msg}),b='checkpoint/mech-q151-4f20805d-'+slug;await call('create_branch',{branch_name:b,sha:c.sha});return [c.sha,b,paths.map(p=>[p,unescape(encodeURIComponent(load(p))).length,sha(load(p))])]}",
+    "repo": "Rogerhu12/math-research-public",
+    "P": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/"
+  },
+  "note": "All helpers use the configured GitHub app. The publisher on the root thread monitors runs; off-main registrations do not start a numerical job until the publisher registers them."
+}
