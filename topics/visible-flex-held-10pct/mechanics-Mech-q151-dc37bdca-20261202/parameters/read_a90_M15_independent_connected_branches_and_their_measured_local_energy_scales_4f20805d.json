@@ -1,0 +1,50 @@
+{
+  "branches": {
+    "minimum": {
+      "archive": {
+        "run_id": 47687488868,
+        "job_id": 146202253105,
+        "source_commit": "177e2b3396a6dcb0d84cc879b0427b2c32982cec",
+        "archive_id": 16009050718,
+        "archive_name": "q151-extension-47687488868-1-a90-M15-minimum-from-the-measured-common-negative-section",
+        "archive_bytes": 3077237368,
+        "archive_sha256": "67845bb8170979c9c3b06a27245366f1c21a9ea825a7ad91971969151c6707d1"
+      },
+      "resumed_worker": [
+        "scripts/fold_resume_two_measured_original_material_sources_at_the_saved_cursor_4f20805d.py",
+        "ee71e99d410145b92a6a1c2512f3c668b698b3448c671e0d04bb86f305853e49"
+      ],
+      "resumed_job": [
+        "parameters/fold_a90_M15_minimum_from_its_measured_source_branch_4f20805d_job.json",
+        "3e32a257d7e10c641eddf7fdf14d49582657bf8abca7e8697349ba1afa4a6df8"
+      ],
+      "resumed_request": [
+        "parameters/fold_a90_M15_minimum_from_its_measured_source_branch_4f20805d.json",
+        "3ad2a433e81f5a1fd49b33a91404a8c029d3351e8e2499ab0e6fdd9041d4c61d"
+      ]
+    },
+    "saddle": {
+      "archive": {
+        "run_id": 47687488868,
+        "job_id": 146202253149,
+        "source_commit": "177e2b3396a6dcb0d84cc879b0427b2c32982cec",
+        "archive_id": 16012187137,
+        "archive_name": "q151-extension-47687488868-1-a90-M15-saddle-from-the-measured-common-negative-section",
+        "archive_bytes": 3661775159,
+        "archive_sha256": "e6293d70f7a05f6f10339b40094054496f3ee5314ba468cdceb2ced67269b135"
+      },
+      "resumed_worker": [
+        "scripts/fold_resume_two_measured_original_material_sources_at_the_saved_cursor_4f20805d.py",
+        "ee71e99d410145b92a6a1c2512f3c668b698b3448c671e0d04bb86f305853e49"
+      ],
+      "resumed_job": [
+        "parameters/fold_a90_M15_saddle_from_its_measured_source_branch_4f20805d_job.json",
+        "c80115e6fdd82bcbc1dc3334bb5bbbb261ace5b41eda3947f6ece579ec52b440"
+      ],
+      "resumed_request": [
+        "parameters/fold_a90_M15_saddle_from_its_measured_source_branch_4f20805d.json",
+        "4f0a32427a7109229c023ce445be362e485acb78c33ab17e4b9f4ccac50a8f32"
+      ]
+    }
+  }
+}
