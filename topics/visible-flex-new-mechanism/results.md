@@ -236,6 +236,9 @@
 
 ## 新增结论
 
+- [R940：全部真实硬边缘以既有节点作有向插值，skin差 <0.00001839](results/R940-the-entire-analytic-hard-rim-of-the-u-reference-fits-the-existing-sites-with-a-directed-skin-error-below-0.00001839.md)；104位整数/完整7168盘段与2048筒段，47679580761，接完整保硬C²初球。
+
+
 - **已证明：** [完整正reach初面可相对真实硬开片作C²平滑，厚度/直径损失任小](results/R940-a-complete-positive-reach-initial-skin-can-be-smoothed-relatively-to-its-actual-hard-open-patches-with-arbitrarily-small-geometric-loss.md)。以截断signed distance先造全局受控定义函数，free区卷积；不把有限硬点当连续片，也不补全族共同g。
 
 - [Thirty-three-time joint spatial and material spindle](./results/R940-a-joint-spatial-and-material-change-on-the-whole-spindle-lowers-the-two-thirty-three-time-common-metric-errors-to-0.41850-and-0.41479.md). The two finite common-metric peaks fell to .418498 and .414782 after all four true spatial changes and the complete material step. New intermediate times still exceed .4356. The recovered whole-time composition matched 144 saved two-jets within 1.439e-10. The independent initial-curvature test closed 53.86% of its previous undecided coordinate area, with 3646 cells still open.
