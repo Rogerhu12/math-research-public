@@ -36,7 +36,7 @@ The new material coordinate is the stereographic projection of the original radi
 
 Run 47706955063 evaluated 104832 return points, 31104 cap grid points, 3402 extra points in the two physical transition regions and 361 regular pole points. In the table, the Gram column is the largest absolute eigenvalue of the actual relative metric defect. The last column is the least signed gap in the sampled opposite rolling-ball test at radius $.946346$. The hard two-jet rows use a lift of both native derivatives at the original lower ring. Their residual seam mismatch on the retained grid is measured separately.
 
-| Hard boundary data | Basis size | Relative Gram | Maximum $|\kappa|$ | Minimum $Y\cdot N$ | Opposite ball gap |
+| Hard boundary data | Basis size | Relative Gram | Maximum absolute curvature | Minimum $Y\cdot N$ | Opposite ball gap |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Position | 106 | .130494 | 1.237801 | 1.343660 | −.0086705 |
 | Position | 225 | .092958 | 1.196120 | 1.345544 | −.0051053 |
