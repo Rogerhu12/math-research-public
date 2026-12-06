@@ -64,3 +64,8 @@
 ### R102 补充：三个高权纯临界值的完整 residual 估值界之后
 
 原高权纯值保持 residual Selmer 界；usual∞时原plus精确减至三混合项，真正 R₁/p carry 仍保留，未推出水平非零。 完整结果见[R102 补充：三个高权纯临界值的完整 residual 估值界](results/R102-supplement-higher-pure-critical-values-and-the-remaining-mixed-carry.md)。
+
+
+### R102 补充：两原完整源上的三维圆分作用之后
+
+全原源的三维moment表示精确只见圆分切向；rank2迫F₂及F_{p+1}恒0，Sel≥3时真plus各槽全零。原mixed carry的两个约束已付，所需实际圆分符号非零仍缺。 完整结果见[R102 补充：两原完整源上的三维圆分作用](results/R102-supplement-the-cyclotomic-action-on-the-three-original-moment-rows.md)。

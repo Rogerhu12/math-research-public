@@ -16,3 +16,8 @@
 ### 2026-12-06 03:42:54 UTC — R102 补充：三个高权纯临界值的完整 residual 估值界
 
 直接读取母39ec逐列有限行原证明，核Honda三角两式与p^s l_n modp的实际单位系数，并在相同ω^p branch逐个评价signed minors。引用common-germ的完整极点计算，避免重写已证M_a临界值公式；高权bound不依赖divisible parity。 终端03:34恢复，旧临时目录已丢失；重新部分克隆后public已在03:38:44 UTC实际pull至9766794b7fc0，root/topic规则未变，后续用终端git提交。此前已发布：e7fb424e1726e0e5a2ef0bd077421f9261aa8cf4。主目标仍未证明，接续实际原非消失。
+
+
+### 2026-12-06 03:44:33 UTC — R102 补充：两原完整源上的三维圆分作用
+
+逐条核原F与Robert两个完整理想和的绝对常数、旧Euler支撑、β同一Honda整自同构及smoothing可逆性。展开真实formal group得B=A^p，非仅最高差分；完整F/M/Z公式保linear/cross项，指出先前候选wedge第一列F₂恒零不能充作p-unit入口。全局缺口仍是任意有限素集外原真实signed系数的非零。 终端03:34恢复，旧临时目录已丢失；重新部分克隆后public已在03:38:44 UTC实际pull至9766794b7fc0，root/topic规则未变，后续用终端git提交。此前已发布：b35f91fcde2aed52ef3a4a6e5325cdcd5dc5ed5b。主目标仍未证明，接续实际原非消失。

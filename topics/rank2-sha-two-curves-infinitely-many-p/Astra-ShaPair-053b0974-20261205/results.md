@@ -587,3 +587,10 @@ n=2 的真父层 Θ₀=0 使 Σu²Θ₂ 在 char0 精确零，先整除 p 后得
 已证明的中间结果；完整证明：[R102-supplement-higher-pure-critical-values-and-the-remaining-mixed-carry.md](results/R102-supplement-higher-pure-critical-values-and-the-remaining-mixed-carry.md)。
 
 在原ω^p local unit module 上，p^s l_{p+s(p²−1)}（s=0,1,2）都真整且首位分别l_p、−l_p、l_p。原极小复形的signed minors和逐列通常有限行给 v_p V_{0,p+s(p²−1)−1}≥dim Sel_p−s，两曲线均保完整旧条件与Euler因子。原通常∞时五值公式的三个纯项连同所带分母全部消失，剩三混合项；R₁/p 的真实carry不能仅由首位消失删除。
+
+
+### R102 补充：两原完整源上的三维圆分作用
+
+已证明的中间结果；完整证明：[R102-supplement-the-cyclotomic-action-on-the-three-original-moment-rows.md](results/R102-supplement-the-cyclotomic-action-on-the-three-original-moment-rows.md)。
+
+原完整 unsmoothed J_d 与 old Robert 的ω扇经 −6[β]^*(v²−[v]^*) 精确相等，β=f_d√d/F_d 在同一惰点为整单位，保全部实际columns与signed minors。Honda作用的首项A及次项B=A^p给F=f₁、M=f₂+f_{p+1}、Z=X−2M的真正三维表示：M→M−Tr(A)F，Z→Z−2Tr(A)M+Tr(A)²F；反圆分切向在此三行上为零。由逐列通常finite row，rank2两原F₂及F_{p+1}无条件0；Sel_p≥3时所有plus所需旧槽分别0，并给两个原mixed carry同余。rank2情形的真实首/二signed-minor作用仅见原圆分一阶/二阶符号，不提供它的非零。

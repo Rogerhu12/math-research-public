@@ -40,6 +40,7 @@
 - 全 cusp 的统一未修正 PW 比例不能直接提升到 mod p²；第二 signed 首位已通过真父层关系消分母，后续精度需要保留修正。
 - 原 plus 检验已化为共同半周期芽的整投影及五个确切混合临界值；恢复1/p共振的 carry 全保留，尚无水平 p-adic 非消失。
 - 原高权纯值保持 residual Selmer 界；usual∞时原plus精确减至三混合项，真正 R₁/p carry 仍保留，未推出水平非零。
+- 全原源的三维moment表示精确只见圆分切向；rank2迫F₂及F_{p+1}恒0，Sel≥3时真plus各槽全零。原mixed carry的两个约束已付，所需实际圆分符号非零仍缺。
 
 ## 正在推进
 
@@ -49,7 +50,7 @@
 
 03:34终端恢复，旧临时目录已丢失；重新部分克隆并于03:38:44 UTC实际public pull至9766794b7fc0，root/topic规则未变。此前失联时已用小文本API补齐18341cb9及随后五项；新的检出直接包含这些提交，旧86f6本地重复稿不再重推。private最后成功actual pull是02:58:30 UTC至184e69f7b30f，新部分克隆已完成、补pull进行中。#85最后成功comment7450754049（03:30 UTC）列出六提交，后续逐条续评。
 
-- public_read_commit: e7fb424e1726e0e5a2ef0bd077421f9261aa8cf4
+- public_read_commit: b35f91fcde2aed52ef3a4a6e5325cdcd5dc5ed5b
 - private_read_commit: 184e69f7b30f98e84509eebe9b0e81a0c6b50227
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
