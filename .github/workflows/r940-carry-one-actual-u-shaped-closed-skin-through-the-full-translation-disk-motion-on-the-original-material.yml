@@ -1,0 +1,41 @@
+name: Transport one entire U-shaped reference on its original closed material through both exact large disk unfoldings
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-carry-one-actual-u-shaped-closed-skin-through-the-full-translation-disk-motion-on-the-original-material.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  whole:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    strategy:
+      fail-fast: false
+      matrix:
+        extension: [0, 1, 2]
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: full-eccentric-u-core-and-three-translation-times-0
+          run-id: 47673095463
+          github-token: ${{ github.token }}
+          path: input
+      - name: Carry the same whole surface at thirteen material times and read every true tangent
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/0089dade05675e03829894e911a1d78f074884e8/topics/visible-flex-new-mechanism/scripts/r940_transport_one_whole_u_shaped_initial_body_on_fixed_material_to_both_exact_unfolding_translation_caps_and_its_fixed_eccentric_cylinder.py" -o solve.py
+          test "$(git hash-object solve.py)" = "363aa0ff494ab1bba813443f47af3cb0ecc91cd8"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/0089dade05675e03829894e911a1d78f074884e8/topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_flat_outer_annulus_and_four_planar_open_seats_on_a_finitely_bending_mixed_curvature_translation_disk.py" -o body.py
+          test "$(git hash-object body.py)" = "c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy scipy
+          python -u solve.py input/actual-mixed-translation-disks-with-one-whole-u-shaped-center.npz ${{ matrix.extension }} output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: one-closed-u-shaped-reference-thirteen-material-frames-${{ matrix.extension }}
+          path: output
+          retention-days: 45
