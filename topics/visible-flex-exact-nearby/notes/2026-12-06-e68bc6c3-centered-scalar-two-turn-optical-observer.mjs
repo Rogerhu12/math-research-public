@@ -1,8 +1,10 @@
 /**
  * Full-angle characteristic observations from one actual scalar trial.
  * The evaluator supplies B, W and the residual F on each polar ring.
+ * A time window selects a connected negative component. Sampled signs
+ * cannot certify the number of negative components of the full metric.
  */
-export function scalarOptics(K, trial, {angles=128, parts=6, harmonics=32, phaseOnly=false, keepScalarJets=false}={}) {
+export function scalarOptics(K, trial, {angles=128, parts=6, harmonics=32, phaseOnly=false, keepScalarJets=false,timeWindow=null}={}) {
   const ring=K.mesh(trial.data.gamma,trial.data.c).R, mode=3, L=2*Math.PI/mode, N=angles;
   const angle=Float64Array.from({length:N},(_,j)=>j*L/N);
   function source(row,t) {return row.at(t);}
@@ -28,7 +30,7 @@ export function scalarOptics(K, trial, {angles=128, parts=6, harmonics=32, phase
     for(const t of adapted) {
       if(t>old)local+=(t-old)*(source(row,old).dt+4*source(row,(old+t)/2).dt+source(row,t).dt)/6;
       old=t;const met=source(row,t),k=Math.abs(met.k)<2e-11?0:met.k;
-      if(k>0)continue;
+      if(k>0||(timeWindow&&(origin+local<timeWindow[0]||origin+local>timeWindow[1])))continue;
       if(table.length&&Math.abs(origin+local-table.at(-1).t)<1e-12)continue;
       const c=new Float64Array(N),iq=new Float64Array(N),H=new Float64Array(N),G=new Float64Array(N),hs=new Float64Array(N),ha=new Float64Array(N),qder=new Float64Array(N),pv=new Float64Array(N),pt=new Float64Array(N),bt=new Float64Array(N);
       const extra=keepScalarJets?{hh:new Float64Array(N),vaa0:new Float64Array(N),bs0:new Float64Array(N),baseF:new Float64Array(N)}:{};

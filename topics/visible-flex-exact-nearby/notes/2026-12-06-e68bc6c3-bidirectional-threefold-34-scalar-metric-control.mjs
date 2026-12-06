@@ -69,7 +69,7 @@ export async function observeMetricControl(screen=false){
  const lengths=K.mesh(seed.gamma,seed.c).R.map(row=>row.at(.5).dt);
  const trial=makeFrozenScalarTrial(K,{c:seed.c,gamma:seed.gamma,mode:3,constant:0,angularDegree:128,lengths,nodes:nodes.map(row=>[0,1,2].map(k=>row.map(v=>v[k])))});
  const angles=screen?128:256,parts=screen?8:12;
- const o=scalarOptics(K,trial,{angles,parts,harmonics:angles/4,keepScalarJets:true});
+ const o=scalarOptics(K,trial,{angles,parts,harmonics:angles/4,keepScalarJets:true,timeWindow:[4.665,6.24]});
  if(screen)return inspectDirections(o);
  const a=5.482363676240343,d=.717374442700289;
  return [-.000103,-.0000875,-.00007,-.000045,-.000036,-.000012,-.000010,0,.0000085].map(lambda=>{

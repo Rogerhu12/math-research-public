@@ -17,7 +17,7 @@ export async function observeFrozen34(angles=128,parts=angles===128?8:12) {
   const data={c:seed.c,gamma:seed.gamma,mode:3,angularDegree:128,constant:0,lengths,
     nodes:nodes.map(row=>[0,1,2].map(k=>row.map(a=>a[k])))};
   const trial=makeFrozenScalarTrial(K,data);
-  const optical=scalarOptics(K,trial,{angles,parts,harmonics:angles/4});
+  const optical=scalarOptics(K,trial,{angles,parts,harmonics:angles/4,timeWindow:[4.665,6.24]});
   const fractions=angles===128?[.006,.002,.0008,.00025]:[.002,.0008,.00025];
   return {p:phaseFromScalarOptics(optical,fractions),physical:centralTransportCosts(optical)};
 }

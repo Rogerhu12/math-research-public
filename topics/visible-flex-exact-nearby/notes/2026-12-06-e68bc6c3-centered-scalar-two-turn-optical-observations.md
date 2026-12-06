@@ -1,5 +1,9 @@
 # The optical phase and central transport of the frozen threefold scalar trial
 
+## Extent of the observation
+
+The two stated roots delimit the principal negative component investigated here. Angular return on this component does not determine the number of other turning circles of the material metric. In a subsequent 34-mode metric a separate narrow negative component appeared in a southern transition outside the principal interval. The whole-sphere construction needs a separate continuous sign check outside the observed interval.
+
 ## Fixed observations
 
 The [input](2026-12-06-e68bc6c3-frozen-threefold-scalar-32-input.json) is the 32 angular harmonic scalar function with common radial jets through order two across 409 nodes. Its two roots occur at material radii 1.001986587575 and 1.592763358263. The [observer](2026-12-06-e68bc6c3-centered-scalar-two-turn-optical-observer.mjs) uses its actual scalar Hessian, $W$, and the full residual term $3F/W^{5/2}$ in the Jacobi potential. The [evaluator](2026-12-06-e68bc6c3-frozen-scalar-fourier-quintic-evaluator.mjs) and scalar input predate these measurements. Run the observer with Node and arguments 128 8 or 256 12. The first argument is the number of angular samples, the second is the base number of radial subdivisions before local refinement.
