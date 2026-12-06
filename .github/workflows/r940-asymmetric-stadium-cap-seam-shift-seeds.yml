@@ -1,0 +1,51 @@
+name: Complete asymmetric stadium disks from convex seam shifts
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/run-complete-asymmetric-caps-at-intrinsic-convex-seam-shifts-20261206.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  actual-convex-cap-shifts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      SOURCE_DIR: topics/visible-flex-new-mechanism/scripts
+      SCRIPT: topics/visible-flex-new-mechanism/scripts/r940_recover_the_complete_asymmetric_stadium_cap_at_nonzero_auxiliary_convex_seam_shifts.py
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_recover_the_complete_asymmetric_stadium_cap_at_nonzero_auxiliary_convex_seam_shifts.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_asymmetric_plane_cut_stadium_caps_with_physical_six_jets_and_two_regular_material_charts.py
+      - name: Verify literal two scientific sources and both rules
+        run: |
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = 54ea7190110fd3437ef032ea4d51363d401ac264
+          test "$(git hash-object "$SCRIPT")" = 4e3b85352f7b99f0eb431a58800d6c9941d70d8d
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_asymmetric_plane_cut_stadium_caps_with_physical_six_jets_and_two_regular_material_charts.py)" = eafd4eef1029cd01235aff2aa935f889293dd991
+      - name: Prepare numerical runtime
+        run: |
+          python3 -m venv "$RUNNER_TEMP/actual-shifted-caps"
+          "$RUNNER_TEMP/actual-shifted-caps/bin/pip" install --only-binary=:all: numpy==2.5.5 scipy==1.18.1
+      - name: Fit the complete shifted auxiliary sphere on two spatial grids
+        run: |
+          "$RUNNER_TEMP/actual-shifted-caps/bin/python" "$SCRIPT" --root "$SOURCE_DIR" --out complete-shifted-convex-caps
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: complete-asymmetric-stadium-seam-shift-seeds
+          path: complete-shifted-convex-caps/
+          if-no-files-found: warn
+          retention-days: 45
