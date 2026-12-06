@@ -1,0 +1,28 @@
+{
+  "name": "contact-H040-fixed-free-from-80-to-first-return",
+  "script": "contact_H040_fixed_free_H080_soft_sync_from_both_actual_232_sources_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H040_fixed_free_own_first_return_4f20805d.json",
+    "--registration-sha256",
+    "2f2e39e52e968c85ba9a0b894c9959c499f57bbf50ebabdfa41022c9c35be2c0",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H040_fixed_free_232_actual_first_return_4f20805d.json",
+    "--resume-sha256",
+    "ecae8534d9da8d9683b66995a6ae4dc51a9f50ddc0d746b43269f272ec4b1b48"
+  ]
+}
