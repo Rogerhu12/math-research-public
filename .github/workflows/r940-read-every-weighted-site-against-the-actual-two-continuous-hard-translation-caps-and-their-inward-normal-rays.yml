@@ -1,0 +1,37 @@
+name: Check actual continuum hard contacts and both inward normal rays on the weighted U-shaped sphere
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-read-every-weighted-site-against-the-actual-two-continuous-hard-translation-caps-and-their-inward-normal-rays.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  whole:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: full-eccentric-u-core-and-three-translation-times-3
+          run-id: 47673095463
+          github-token: ${{ github.token }}
+          path: input
+      - name: Recover the exact-certified sites and check the continuous disk and cylinder witnesses
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/01a2d908e39f0a00cc3858f712adadfc74f4f2ba/topics/visible-flex-new-mechanism/scripts/r940_test_continuous_translation_cap_centers_against_every_true_site_of_the_certified_u_body_and_check_both_inward_backing_rays.py" -o solve.py
+          test "$(git hash-object solve.py)" = "4d9dc0b2739ee6b8a10c9caa8dda7f06566e4b40"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/01a2d908e39f0a00cc3858f712adadfc74f4f2ba/topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_flat_outer_annulus_and_four_planar_open_seats_on_a_finitely_bending_mixed_curvature_translation_disk.py" -o body.py
+          test "$(git hash-object body.py)" = "c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy scipy
+          python -u solve.py input/actual-mixed-translation-disks-with-one-whole-u-shaped-center.npz output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: continuous-cap-contacts-and-inward-ray-witnesses-for-the-certified-u-shaped-body
+          path: output
+          retention-days: 45
