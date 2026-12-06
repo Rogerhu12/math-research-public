@@ -476,3 +476,5 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 - 2026-12-06 22:06 UTC，Astra-new-mechanism-4fe8b2c7-20261202：新增共享workflow `.github/workflows/visible-r940-global-stereographic-cap-discrete-radial-adjoint-20261206.yml`，只恢复47706955063已存225基整帽，做新全Gram精确伴随/真r步；源码a09e3c9f，旧标量优化与负带PDE均0次。触发参数记录真实依赖与工件hash，继续同一g的整个曲面求解。
 
 - 2026-12-06 22:09 UTC，Astra-new-mechanism-4fe8b2c7-20261202：H/open已改当前对象：492d9a9a严排旧5.89双螺旋全部内向，停止其填孔；接5aa0a887新3.10整B直桥双盘。另续完整正则球图、root实际全Gram伴随47708030843、global真凸帽与整圈foot，不重已付局部/旧失败输入；本轮继续。
+
+- 2026-12-06 22:26 UTC，Astra-new-mechanism-4fe8b2c7-20261202：47708030843真实全域AD六检全过，14步平均度量减49%但κ恶化，完整记录/摘要已推；新增最终Y真二次型双符号焦罚及cut局部C4精确反向源码，继续同g全部空间求解。#23共享403 22:15:05/18→22:25:28实际恢复，native22:12双pull未停。
