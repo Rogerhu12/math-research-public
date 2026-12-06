@@ -113,3 +113,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R116全模数余子式](results/R116-supplement-the-full-torus-value-as-an-oriented-frobenius-cofactor.md)对每个m|Q−1无除N地给det(F−1:V_m/μ_m→J[m])=Z_Q^((Q−1)/m)，m=Q−1恢复完整Z_Q。该fixed one-motive的标记余子式有真中心响应；任何特征p普通Frobenius特征多项式沿该中心皆不变，不能替代它。
 
 - [R118实际单份残余商](results/R118-a-normalized-single-residual-quotient-at-the-auxiliary-division-prime.md)从原图gradient、monodromy radical、唯一Frob lift及BLR取得真实ℓ-new Jacobian中的一份VΠ与极化商，原角奇异行的标量完全归一；η后为ρ⊕barρτ137。component零不等于完整local零，同一纯Π copy的Weil自配恒零，mixed中心仍欠。
+
+- [R119原角格的整群嵌入](results/R119-the-original-angular-lattice-in-the-fixed-generalized-jacobian.md)在同一J_T给全部augmentation词的真实扭点除子与torus值，connected约化正是原B_im⁴；CM primitive divisors在另一全split素数读完整整数权，给格注入和线性Q的height下界。该变动点尚未等于固定[N_Q]v，交换两素数也不保R116非幂接口。
