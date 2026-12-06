@@ -1,0 +1,112 @@
+{
+  "schema": "q151-measured-a60-M11-two-embedded-M9-root-work-v1",
+  "producer": {
+    "run_id": 47595795869,
+    "job_id": 145912396702,
+    "source_commit": "21ad5683033cfd43cb4c96b04638e0ec59269276",
+    "case": "a60-M11-endpoint-work-with-original-affine-rows-and-true-source-replay",
+    "archive_id": 15965808584,
+    "archive_name": "q151-extension-47595795869-1-a60-M11-endpoint-work-with-original-affine-rows-and-true-source-replay",
+    "archive_bytes": 228386868,
+    "archive_sha256": "0ccfe89736df6dd621d382532d6d68b7105ea8470aa727fcd3743742ad7b67de",
+    "publication": "9520373f929367300ce95cf2200e01c311846121"
+  },
+  "sources": {
+    "identity": {
+      "path": "results/runs/47595795869/extension-1-a60-M11-endpoint-work-with-original-affine-rows-and-true-source-replay/output/identity.json",
+      "ref": "9520373f929367300ce95cf2200e01c311846121",
+      "bytes": 173,
+      "sha256": "783a24482e9a2b805ba9c015cadd9b35f9307248a76bd16eb8fedf7b91d080d3"
+    },
+    "registered_chord_field": {
+      "path": "results/runs/47595795869/extension-1-a60-M11-endpoint-work-with-original-affine-rows-and-true-source-replay/output/registered_chord_field.json",
+      "ref": "9520373f929367300ce95cf2200e01c311846121",
+      "bytes": 3344,
+      "sha256": "f492b32a10b6151c0ee4804929d171329d26279b032c96222557e92a5033dd71"
+    },
+    "retained_60_basis_replay": {
+      "path": "results/runs/47595795869/extension-1-a60-M11-endpoint-work-with-original-affine-rows-and-true-source-replay/output/retained_60_basis_replay.json",
+      "ref": "9520373f929367300ce95cf2200e01c311846121",
+      "bytes": 340,
+      "sha256": "4fbc6053f6894e2e28388438b7273a0828043dc983b66ae0c0b6440c3bfd64ff"
+    },
+    "well_G3_affine_frame_replay": {
+      "path": "results/runs/47595795869/extension-1-a60-M11-endpoint-work-with-original-affine-rows-and-true-source-replay/output/well_G3_affine_frame_replay.json",
+      "ref": "9520373f929367300ce95cf2200e01c311846121",
+      "bytes": 1938,
+      "sha256": "89efdc18cba8fe0663dc72e6cbcac510778aa01bf096b3649f5316f49a4e3c60"
+    },
+    "well_G5_affine_frame_replay": {
+      "path": "results/runs/47595795869/extension-1-a60-M11-endpoint-work-with-original-affine-rows-and-true-source-replay/output/well_G5_affine_frame_replay.json",
+      "ref": "9520373f929367300ce95cf2200e01c311846121",
+      "bytes": 1939,
+      "sha256": "8f78a98e03b9206a938318352fa595f6a82773ff4f04ca35b5889999c0840514"
+    },
+    "saddle_G3_affine_frame_replay": {
+      "path": "results/runs/47595795869/extension-1-a60-M11-endpoint-work-with-original-affine-rows-and-true-source-replay/output/saddle_G3_affine_frame_replay.json",
+      "ref": "9520373f929367300ce95cf2200e01c311846121",
+      "bytes": 2183,
+      "sha256": "c62877c2410843bd688cd51dec08835ad27040b14f7e55981ea8dbf0fff18dd1"
+    },
+    "saddle_G5_affine_frame_replay": {
+      "path": "results/runs/47595795869/extension-1-a60-M11-endpoint-work-with-original-affine-rows-and-true-source-replay/output/saddle_G5_affine_frame_replay.json",
+      "ref": "9520373f929367300ce95cf2200e01c311846121",
+      "bytes": 2182,
+      "sha256": "70b39325073f2d624009a3af27b023f0f286208955e650258e53b70294641616"
+    },
+    "G3_action": {
+      "path": "results/runs/47595795869/extension-1-a60-M11-endpoint-work-with-original-affine-rows-and-true-source-replay/output/points/M9_actual_60_endpoints/G3/states/blocks/endpoint_selected_current_HVP/index.json",
+      "ref": "9520373f929367300ce95cf2200e01c311846121",
+      "bytes": 771,
+      "sha256": "94bb75db9f062f39ac9c9b1fbe040f268804848c7ea24d1ae7beca4d94ffe9dc"
+    },
+    "G3_work": {
+      "path": "results/runs/47595795869/extension-1-a60-M11-endpoint-work-with-original-affine-rows-and-true-source-replay/output/points/M9_actual_60_endpoints/G3/states/blocks/two_endpoints_M10_M11_virtual_work/index.json",
+      "ref": "9520373f929367300ce95cf2200e01c311846121",
+      "bytes": 1790,
+      "sha256": "9cdc6ed9f8d2d118712e148aab48b4cc21a576be5496336b69bda17c8bf97876"
+    },
+    "G5_action": {
+      "path": "results/runs/47595795869/extension-1-a60-M11-endpoint-work-with-original-affine-rows-and-true-source-replay/output/points/M9_actual_60_endpoints/G5/states/blocks/endpoint_selected_current_HVP/index.json",
+      "ref": "9520373f929367300ce95cf2200e01c311846121",
+      "bytes": 771,
+      "sha256": "1fa829b395f71cab31e1447e8df7858b6f97de5e5a7d4b54f9f42742789cbc12"
+    },
+    "G5_work": {
+      "path": "results/runs/47595795869/extension-1-a60-M11-endpoint-work-with-original-affine-rows-and-true-source-replay/output/points/M9_actual_60_endpoints/G5/states/blocks/two_endpoints_M10_M11_virtual_work/index.json",
+      "ref": "9520373f929367300ce95cf2200e01c311846121",
+      "bytes": 1790,
+      "sha256": "67b6a0029e7417274afa8ed863a4a418bd71e81ca1000cbd95ccd2978861ff08"
+    },
+    "coordinates": {
+      "path": "results/runs/47595795869/extension-1-a60-M11-endpoint-work-with-original-affine-rows-and-true-source-replay/output/reference_matrices/173eea3277029a5e9363c37dd9d876848f453dcd3ecb370cfa4002c0a5a899d0/M11_physical_coordinates.json",
+      "ref": "9520373f929367300ce95cf2200e01c311846121",
+      "bytes": 253,
+      "sha256": "b447a4c23a031a58c9409abcff01db71e46aa3e9c6b68304e9be1d06364f4f40"
+    },
+    "natural": {
+      "path": "results/runs/47595795869/extension-1-a60-M11-endpoint-work-with-original-affine-rows-and-true-source-replay/output/reference_matrices/8a2f2ae08fa4653c305f7511b866dfeba671d705de0a57bf81b1c9f9b51684b2/index.json",
+      "ref": "9520373f929367300ce95cf2200e01c311846121",
+      "bytes": 28089,
+      "sha256": "9b13ae03ef6e0f88b3940d2dbe6d29b81309c2321de1e2f2c96688a9f5400f43"
+    },
+    "report": {
+      "path": "results/runs/47595795869/extension-1-a60-M11-endpoint-work-with-original-affine-rows-and-true-source-replay/output/a60_M11_actual_affine_endpoints_material_response.json",
+      "ref": "9520373f929367300ce95cf2200e01c311846121",
+      "bytes": 25572,
+      "sha256": "5be7cc8348a0530ace03510aee1eb2d23c0caa113794ba7a63711f709f013372"
+    },
+    "manifest": {
+      "path": "results/runs/47595795869/extension-1-a60-M11-endpoint-work-with-original-affine-rows-and-true-source-replay/run.json",
+      "ref": "9520373f929367300ce95cf2200e01c311846121",
+      "bytes": 59017,
+      "sha256": "ecc2507c569948c9075c700b4764e700a668987a52b101ff2babd872c91ca0ed"
+    },
+    "old_pair": {
+      "path": "results/source_receipts/a90_M11_and_a60_affine_connected_wells_saddles_and_barriers_4f20805d.json",
+      "ref": "383729dd5309df3bd2e861086e327145c4b38ae5",
+      "bytes": 25041,
+      "sha256": "28bb8c92794c6b92c4d2256dbbf3aa2a96d9084ac63e0765eb8b325fbe632c4e"
+    }
+  }
+}
