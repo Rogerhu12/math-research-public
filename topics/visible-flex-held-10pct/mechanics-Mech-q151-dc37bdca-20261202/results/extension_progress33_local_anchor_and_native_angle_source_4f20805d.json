@@ -1,79 +1,9 @@
 {
-  "schema": "q151-extension-progress33-v1",
-  "session": "Mech-q151-4f20805d-20261202",
-  "prepared_UTC": "2026-12-03 09:56 UTC",
-  "previous_doc_commit": "f339fd103bdfb8f557fb0290658d558acbd895b1",
-  "new_cloud_requests": 1,
-  "new_equilibria_in_reception": 0,
-  "source_manifest_pending_merge": {
-    "extension_4f20805d": {
-      "H060_local_L1_three_actual_equilibria": {
-        "receipt": "results/free_shell_H060_three_L1_anchor_equilibria_received_4f20805d.json",
-        "receipt_sha256": "b8dc19998ac5d08c22fbeed4f06921096b1df8dcebe86109902468d20614ee4c",
-        "source_rule_pass_all_three": true,
-        "adjacent_space_pass_all_three": false,
-        "stability_spectrum_in_this_level": false
-      },
-      "a30_K21_actual_source_pair": {
-        "receipt": "results/fold_source_a30_K21_G3_G5_received_4f20805d.json",
-        "receipt_sha256": "6b1ffccb983ac05c540ee12ca0175165fd0817afaefa3fef8aebc04699a6a0f9",
-        "source_center_qualified": true,
-        "displacement_space_qualified": false,
-        "source_side_brackets_qualified": false
-      },
-      "actual_K33_thin_fold_location_request": {
-        "request": "parameters/extension_jobs_4f20805d_batch28.json",
-        "request_sha256": "9ae666687a2b774714c40f4f1ce4e0dbe4bb854d958215548edc010192a490c0",
-        "status": "prepared",
-        "new_equilibrium": false,
-        "complete_source_H_reassembled": false,
-        "old_H_and_true_w_recovered": true,
-        "original_a60_archive_companion_only": true
-      }
-    }
-  },
-  "prepared_sources": {
-    "scripts/fold_actual_K33_meridian_4f20805d.py": {
-      "sha256": "b018bc80eb884ad132819ac45cb80eb7efb6c8f07bfdbe4fe6797bc8dc815faf",
-      "bytes": 19972,
-      "prepared_in_this_commit": true
-    },
-    "scripts/fold_saved_section_recovery_4f20805d.py": {
-      "sha256": "16c379f382a0a2f223965de33b3a925eb83e2665f8342f172b64469caa377791",
-      "bytes": 6578,
-      "prepared_in_this_commit": true
-    },
-    "parameters/fold_actual_K33_meridian_4f20805d.json": {
-      "sha256": "3d96532e32e0fb749fb4cee5052d441baa570a0d2d13d1e9c7ac336441dadec1",
-      "bytes": 1192,
-      "prepared_in_this_commit": true
-    },
-    "parameters/fold_a60_K21_original_archive_only_4f20805d.json": {
-      "sha256": "673afba888e7e933d4b79b8f5cf2d5d2632097f1a2e6eab8d9e7466e66f32679",
-      "bytes": 1790,
-      "source_checkpoint": "4358f71b79449492513ddb4d0f5c9a381094c3d2"
-    },
-    "parameters/fold_a60_K21_original_archive_stage_4f20805d.json": {
-      "sha256": "205977645e665b3e54ce44098b6487702901e75fc4b15626f66904bc4589d839",
-      "bytes": 391,
-      "source_checkpoint": "4358f71b79449492513ddb4d0f5c9a381094c3d2"
-    },
-    "results/fold_source_a30_K21_G3_G5_received_4f20805d.json": {
-      "sha256": "6b1ffccb983ac05c540ee12ca0175165fd0817afaefa3fef8aebc04699a6a0f9",
-      "bytes": 4150,
-      "producer_source_commit": "2f6fb6bec5d938f3380b56bcc32af9e35b1cb0c9",
-      "first_publication_commit": "b194fbef6c2ca82b19937901f2866f39c8a5712d",
-      "derived_from": "results/runs/47077499725/extension-1-fold-source-a30-K21-actual-native-G3-G5/output/rule_pair.json"
-    },
-    "results/free_shell_H060_three_L1_anchor_equilibria_received_4f20805d.json": {
-      "sha256": "b8dc19998ac5d08c22fbeed4f06921096b1df8dcebe86109902468d20614ee4c",
-      "bytes": 11361,
-      "source_checkpoint": "53461bb7c234b68ac97a0a0d513b1fb1d511295b"
-    }
-  },
-  "retained_report_history": {
-    "path": "notes/SPATIAL_ANCHOR_HISTORY_0955_4f20805d.md",
-    "original_span_sha256": "290f68c5920e8b432789719775ddc51729e0c175d55525f6990a8da0af6ae440",
-    "source_commit": "f339fd103bdfb8f557fb0290658d558acbd895b1"
-  }
+  "schema": "q151-immutable-publication-record-location-v1",
+  "original_url": "https://github.com/Rogerhu12/math-research-public/blob/750e74b4e5dbf36703d163022539a9afca8475a7/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/extension_progress33_local_anchor_and_native_angle_source_4f20805d.json",
+  "source_commit": "750e74b4e5dbf36703d163022539a9afca8475a7",
+  "original_path": "results/extension_progress33_local_anchor_and_native_angle_source_4f20805d.json",
+  "bytes": 3645,
+  "git_blob": "81baf62cbe71351959af3435a951be88dfcd4767",
+  "sha256": "97438b13ae8348522846894da1b5d8e507e9f8368d6e3032f6d428cce28a9725"
 }

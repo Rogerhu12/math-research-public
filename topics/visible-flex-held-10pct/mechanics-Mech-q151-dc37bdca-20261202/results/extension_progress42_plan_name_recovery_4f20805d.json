@@ -1,51 +1,9 @@
 {
-  "schema": "q151-extension-progress42-v1",
-  "session": "Mech-q151-4f20805d-20261202",
-  "prepared_UTC": "2026-12-03 12:32 UTC",
-  "source_manifest_pending_merge": {
-    "extension_4f20805d": {
-      "batch36_plan_label_recovery": {
-        "receipt": "results/extension_batch36_case_names_repair_4f20805d.json",
-        "receipt_sha256": "dd0940798e4e7a6e8feda8fdbbf4cd5f307bb7fd26d287fd4c2c9b9470cfe6f8",
-        "request": "parameters/extension_jobs_4f20805d_batch36_names_repaired.json",
-        "request_sha256": "1f93e6824d5f48db623ec58b12e7f2e5d0878e2cb3f69f2a6bc8303b7cd8b000",
-        "failed_run": 47105879060,
-        "actual_new_equilibria": 0,
-        "only_two_case_labels_changed": true,
-        "physical_sources_and_arguments_unchanged": true
-      }
-    }
-  },
-  "prepared_sources": {
-    "parameters/extension_jobs_4f20805d_batch36_names_repaired.json": {
-      "sha256": "1f93e6824d5f48db623ec58b12e7f2e5d0878e2cb3f69f2a6bc8303b7cd8b000",
-      "bytes": 4449,
-      "prepared_in_this_commit": true
-    },
-    "parameters/extension_jobs_4f20805d.json": {
-      "sha256": "1f93e6824d5f48db623ec58b12e7f2e5d0878e2cb3f69f2a6bc8303b7cd8b000",
-      "bytes": 4449,
-      "prepared_in_this_commit": true
-    },
-    "results/extension_batch36_case_names_repair_4f20805d.json": {
-      "sha256": "dd0940798e4e7a6e8feda8fdbbf4cd5f307bb7fd26d287fd4c2c9b9470cfe6f8",
-      "bytes": 1929,
-      "prepared_in_this_commit": true
-    },
-    "REPORT.md": {
-      "sha256": "9df99fbd9d12b5842fc195d97ca2b372650a58700b919a73d9eb6e6ada15f16e",
-      "bytes": 98353,
-      "prepared_in_this_commit": true
-    },
-    "REPRODUCE.md": {
-      "sha256": "fd9c642f1ca7d8d99c537cbaa34604920467c9598435bf0b8dcc0cefe8de4a32",
-      "bytes": 95976,
-      "prepared_in_this_commit": true
-    },
-    "RUN_LOG.md": {
-      "sha256": "9fbf6c57b7337931fa2236c212380d0a0174a9baf2f805770edf5a6ed5240e41",
-      "bytes": 81909,
-      "prepared_in_this_commit": true
-    }
-  }
+  "schema": "q151-immutable-publication-record-location-v1",
+  "original_url": "https://github.com/Rogerhu12/math-research-public/blob/750e74b4e5dbf36703d163022539a9afca8475a7/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/extension_progress42_plan_name_recovery_4f20805d.json",
+  "source_commit": "750e74b4e5dbf36703d163022539a9afca8475a7",
+  "original_path": "results/extension_progress42_plan_name_recovery_4f20805d.json",
+  "bytes": 1963,
+  "git_blob": "b3b853186888a67452b0b74945eb7bf5f7494893",
+  "sha256": "066b4c577f3c515294045027c01cbfe32ef373adf6a3e99fd3ecfab13efb08e5"
 }

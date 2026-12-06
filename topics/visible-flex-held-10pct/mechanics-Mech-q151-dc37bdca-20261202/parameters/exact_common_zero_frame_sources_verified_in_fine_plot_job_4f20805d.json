@@ -1,85 +1,9 @@
 {
-  "schema": "q151-exact-common-zero-replay-json-original-targets-v1",
-  "owner_session": "Mech-q151-4f20805d-20261202",
-  "source_commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca",
-  "source_engineering_tree": "2277b9d5a42fc6dca456cd186cdda834b130ce82",
-  "prior_engineering_commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca",
-  "scope": "Three repeated material-frame records from the original H060 common-zero job share byte content with the listed ordinary producer files.",
-  "target_columns": [
-    "case_output_directory",
-    "member",
-    "bytes",
-    "sha256",
-    "git_blob"
-  ],
-  "copy_columns": [
-    "case_output_directory",
-    "member",
-    "target_index"
-  ],
-  "directories": [
-    "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/",
-    "results/runs/47329819390/extension-1-H010-archived-material-frame-cached-actual-step5-prefix-resume/output/",
-    "results/runs/47373033905/extension-1-D150-outgoing45-own-zero-face-and-one-sided-KKT/output/",
-    "results/runs/47574088671/extension-1-H060-common-zero-joined-material-field-five-rotated-actual-controls/output/"
-  ],
-  "targets": [
-    [
-      2,
-      "archived_frame_replay.json",
-      35393,
-      "1e2109659637efd6650650183fe8d9df4b292bfe48a7d30147dc314d5ad32098",
-      "87acbb154ff4667f03292c8af6ca829c34dd1194"
-    ],
-    [
-      1,
-      "explicit_native_coordinate_frame.json",
-      19891,
-      "b2ba4517210659f611b168e9032e623cacaa61e6f01c00637f6276ab066b22be",
-      "6c7fffdaa2341d81b5c9530b0e99eaf211c9f7ab"
-    ],
-    [
-      0,
-      "natural_references.json",
-      3556,
-      "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff",
-      "0a25228b410098fae481c84dee831ebbc1fa3212"
-    ]
-  ],
-  "copies": [
-    [
-      3,
-      "archived_frame_replay.json",
-      0
-    ],
-    [
-      3,
-      "explicit_native_coordinate_frame.json",
-      1
-    ],
-    [
-      3,
-      "natural_references.json",
-      2
-    ]
-  ],
-  "restore": "Git restore --source=<source_commit> -- <original path> restores the ordinary path and its complete original bytes. Each replacement is a POSIX relative link without a trailing newline to a retained ordinary file.",
-  "verification": {
-    "duplicate_regular_files": 3,
-    "retained_regular_files": 3,
-    "whole_target_text_bytes": 58840,
-    "original_duplicate_bytes": 58840,
-    "relative_link_bytes": 370,
-    "prior_engineering_tree": "2277b9d5a42fc6dca456cd186cdda834b130ce82",
-    "incoming_to_replaced_files": 0,
-    "source_scope": "The audit checked tracked ordinary content and all incoming symbolic links in the actual engineering checkout. Each retained target has matching Git OID, byte count and SHA-256. New links after the audit are checked before the fast-forward update."
-  },
-  "audit": {
-    "source_commit": "f59266210e3bb2520874b718e7baa3539d743761",
-    "path": "results/runs/47600992866/extension-1-read-five-complete-fine-phase-original-plot-members/output/tracked_replay_json_candidates.json",
-    "bytes": 1750,
-    "sha256": "45fa0952942a479257f4cce38851e9c892cf9bfae04d1d25ea894795c4e30ee6",
-    "checkout": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca",
-    "job_id": 145931187404
-  }
+  "schema": "q151-immutable-publication-record-location-v1",
+  "original_url": "https://github.com/Rogerhu12/math-research-public/blob/750e74b4e5dbf36703d163022539a9afca8475a7/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/exact_common_zero_frame_sources_verified_in_fine_plot_job_4f20805d.json",
+  "source_commit": "750e74b4e5dbf36703d163022539a9afca8475a7",
+  "original_path": "parameters/exact_common_zero_frame_sources_verified_in_fine_plot_job_4f20805d.json",
+  "bytes": 3208,
+  "git_blob": "a908696da543d225106cd5aec30c98962e5d2545",
+  "sha256": "51fe17e4b86bab49f9d1b1b653c27b036407928f5732252b822d1afdceb73fa7"
 }

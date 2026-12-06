@@ -1,86 +1,9 @@
 {
-  "schema": "q151-extension-progress32-v1",
-  "session": "Mech-q151-4f20805d-20261202",
-  "prepared_UTC": "2026-12-03 09:39:56 UTC",
-  "previous_doc_commit": "1d1cadf9345a55c0851d94c1cc3b94d2b3a97f2d",
-  "new_cloud_requests": 2,
-  "new_equilibria_in_reception": 0,
-  "source_manifest_pending_merge": {
-    "extension_4f20805d": {
-      "H020_fixed_free_original_complete": {
-        "receipt": "results/contact_h020_fixed_free_completed_4f20805d.json",
-        "receipt_sha256": "b1e25ae6ad88876a3ef7a4ea0ba309c0486ee40689a9cb67c3c1a59f791a8425",
-        "loaded": 145,
-        "releases": 10,
-        "independent_physical_read_reception": "prepared",
-        "source_and_spatial_convergence_not_inferred": true
-      },
-      "batch27_single_true_F5_and_real_h040_prefix": {
-        "request": "parameters/extension_jobs_4f20805d_batch27.json",
-        "request_sha256": "7819730e660eb1b9409be1b7e8f28fe7b2114f8cf91044cdd460689ca84492af",
-        "jobs": [
-          "H010-alpha5-one-true-F5-plus-returned-originals",
-          "resume-contact-h040-fixed-free-L2-from-130"
-        ],
-        "status": "prepared",
-        "F5_new_directions": 1,
-        "h040_retained_prefix_states": 130,
-        "original_equilibria_recomputed": false
-      },
-      "hourly_rules_0935_unchanged": {
-        "checked_UTC": "2026-12-03 09:35:22 UTC",
-        "public_head": "2f6fb6bec5d938f3380b56bcc32af9e35b1cb0c9",
-        "public_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
-        "private_head": "827300fdbcc2896b8bed1f0a616e6465150074fa",
-        "private_readme_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
-        "unchanged": true,
-        "actual_git_pull": false,
-        "executor_status": "No usable execution environment",
-        "executor_retry_window_UTC": [
-          "2026-12-03 09:35 UTC",
-          "2026-12-03 09:40 UTC"
-        ]
-      }
-    }
-  },
-  "source_checkpoints": {
-    "scripts/amplitude_one_true_F5_4f20805d.py": "1ee7a7c0ef147984ecabcc61aaa1ace25f176699",
-    "scripts/single_F5_material_direction_4f20805d.py": "1ee7a7c0ef147984ecabcc61aaa1ace25f176699",
-    "scripts/single_F5_natural_rank_4f20805d.py": "1ee7a7c0ef147984ecabcc61aaa1ace25f176699",
-    "scripts/phase_fixed_marker_bounds_4f20805d.py": "1ee7a7c0ef147984ecabcc61aaa1ace25f176699",
-    "parameters/amplitude_phase5_one_true_F5_4f20805d.json": "1ee7a7c0ef147984ecabcc61aaa1ace25f176699",
-    "parameters/amplitude_phase5_one_true_F5_job_4f20805d.json": "1ee7a7c0ef147984ecabcc61aaa1ace25f176699",
-    "scripts/receive_D150_K25_and_new_native_folds_4f20805d.py": "51cc95aa4fbe4ab6ac39e5740e538445579da09a",
-    "parameters/D150_K25_and_returned_native_folds_4f20805d.json": "51cc95aa4fbe4ab6ac39e5740e538445579da09a",
-    "parameters/D150_K25_and_returned_native_folds_stage_4f20805d.json": "51cc95aa4fbe4ab6ac39e5740e538445579da09a",
-    "scripts/amplitude_one_F5_with_returned_archives_4f20805d.py": "98ee202a941221adc9ed615dd73b247077fded45",
-    "parameters/amplitude_one_F5_plus_three_archives_and_H020FF_4f20805d.json": "98ee202a941221adc9ed615dd73b247077fded45",
-    "parameters/amplitude_one_F5_plus_three_archives_and_H020FF_job_4f20805d.json": "98ee202a941221adc9ed615dd73b247077fded45",
-    "parameters/contact_h020_fixed_free_returned_archive_4f20805d.json": "34d3f7b734fd7b61d728e9983eaf173460ec5bd3",
-    "results/contact_h020_fixed_free_completed_4f20805d.json": "34d3f7b734fd7b61d728e9983eaf173460ec5bd3",
-    "notes/global_4f20805d/GAPS.md": "b467a41dc6c881136dc54ea377791c4c72f09d3f",
-    "parameters/contact_h040_fixed_free_measured_prefix_4f20805d.json": "1c8a0f9ee45578f7a579052ba04562f3c494fe0c",
-    "scripts/contact_resume_measured_original_4f20805d.py": "1c8a0f9ee45578f7a579052ba04562f3c494fe0c",
-    "scripts/contact_build_original_resume_4f20805d.mjs": "1c8a0f9ee45578f7a579052ba04562f3c494fe0c"
-  },
-  "written_source_SHA256": {
-    "scripts/amplitude_one_true_F5_4f20805d.py": "18937ceba7ee6ba57d56ca46cd799f8f0a44022187f514a7ca4740c9b3c37e8d",
-    "scripts/single_F5_material_direction_4f20805d.py": "e2c4e15dd5093b2dc05ba639b81f02ab76ba9d91ff2cd06e9a7c07ebd6a00999",
-    "scripts/single_F5_natural_rank_4f20805d.py": "515c485830a6c3a0867c1efb44a40315526c2bd73ae8a1d0149d48962d559d89",
-    "scripts/phase_fixed_marker_bounds_4f20805d.py": "d0b0abec045d82297fb2c637ac279252356f3e17c5b91d75cc832c9b16baff6e",
-    "parameters/amplitude_phase5_one_true_F5_4f20805d.json": "17878cb9e51edc1c0324ebd5efbf9d81f4925916f8ef36c9a72385beaf2ca2e9",
-    "parameters/amplitude_phase5_one_true_F5_job_4f20805d.json": "dc30d667cb8ea67306085cb8b13380cd88f9c0443114d403930036baec36b29c",
-    "scripts/receive_D150_K25_and_new_native_folds_4f20805d.py": "76387760a5d79278b3ee6b9582f2874c25e43d72d6151032785c43cadc0ae8aa",
-    "parameters/D150_K25_and_returned_native_folds_4f20805d.json": "7ee2812c67fc8e4879c1ed5540e204cf8a709a0a1257e83db85ba52ee1725c23",
-    "parameters/D150_K25_and_returned_native_folds_stage_4f20805d.json": "0fa34986283e10829b30a1ac20598d1d0c89db8944f31d51e525805fbce3575e",
-    "scripts/amplitude_one_F5_with_returned_archives_4f20805d.py": "a30357ebd60c24c6823cf2264b41b0f42ae5cc2a7b5639a2ab651ed0f42a6d6f",
-    "parameters/amplitude_one_F5_plus_three_archives_and_H020FF_4f20805d.json": "c6939bb2c03726d31d271d9611340c1b5c686c9d425802c8b2d73cd682f5e6a6",
-    "parameters/amplitude_one_F5_plus_three_archives_and_H020FF_job_4f20805d.json": "2b9c19246703356ea6f60690ccc98b8f3e68bd15c4ddc320f6313411d3c9a3c9",
-    "parameters/contact_h020_fixed_free_returned_archive_4f20805d.json": "74ac64c0ea5e21abc325924bfd7271b8dbaacc883553c55b9aa4e4564e35e1b7",
-    "results/contact_h020_fixed_free_completed_4f20805d.json": "b1e25ae6ad88876a3ef7a4ea0ba309c0486ee40689a9cb67c3c1a59f791a8425",
-    "notes/global_4f20805d/GAPS.md": "058dce914c40a67c69d88dca411d58bc22482dcc0b9c021c1c3c5148099344cd",
-    "parameters/contact_h040_fixed_free_measured_prefix_4f20805d.json": "6078b2ca2af0161ba0d5fd6344bb959be564865dec8afa1cf2c76be9a3034bfc",
-    "scripts/contact_resume_measured_original_4f20805d.py": "170f0db8649c2a3b0ff518d50fb1beaee6104f02dae0808446361c179bbe8efd",
-    "scripts/contact_build_original_resume_4f20805d.mjs": "df35fc8dae9b3bb95512cbfb35ab06828fdf8651b6adc119d2f5471aec78805a"
-  }
+  "schema": "q151-immutable-publication-record-location-v1",
+  "original_url": "https://github.com/Rogerhu12/math-research-public/blob/750e74b4e5dbf36703d163022539a9afca8475a7/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/extension_progress32_single_direction_and_actual_prefix_4f20805d.json",
+  "source_commit": "750e74b4e5dbf36703d163022539a9afca8475a7",
+  "original_path": "results/extension_progress32_single_direction_and_actual_prefix_4f20805d.json",
+  "bytes": 6228,
+  "git_blob": "227fa460a320cf5e9d33c6ac9d771c04c3d2dd77",
+  "sha256": "08efdceae1af23815806ea7e7b49565b0936e85f190f181853ad2055bcf5ad57"
 }

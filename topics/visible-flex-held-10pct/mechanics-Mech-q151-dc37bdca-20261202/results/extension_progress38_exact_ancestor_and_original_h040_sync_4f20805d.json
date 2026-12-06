@@ -1,84 +1,9 @@
 {
-  "schema": "q151-extension-progress38-v1",
-  "session": "Mech-q151-4f20805d-20261202",
-  "prepared_UTC": "2026-12-03 11:38:03 UTC",
-  "previous_doc_commit": "97b1b5ab23cdd675891c687a864496694adefe8a",
-  "source_manifest_pending_merge": {
-    "extension_4f20805d": {
-      "hand_H040_compliant_sync_complete_original_archive": {
-        "receipt": "results/contact_h040_compliant_sync_full_cycle_received_4f20805d.json",
-        "receipt_sha256": "fbb21ca2a689f46ee8254617db7842ee55c095c20bd44276060dfb8d175d9596",
-        "loaded": 145,
-        "releases": 10,
-        "all_nine_peak_reading_axes_pass": true,
-        "source_displacement_cycle_qualified": false
-      },
-      "hand_H020_second_ancestor_identity_restored": {
-        "request": "parameters/extension_jobs_4f20805d_batch33.json",
-        "request_sha256": "a745aca9c2730c82fb716108e5481ade6eb4e362d387515470df6cef0b9ab842",
-        "failed_run": 47096280639,
-        "failed_job": 144218072844,
-        "new_physical_states_in_failed_stage": 0,
-        "original_ancestor_commit": "03b785b6bfc87c3f7256bcd1a9edcf1a0739adfa",
-        "original_manifest_sha256": "2376e63535703960bd64bdcdfb36c3385278fda9cea1c4fcdabbb7b562a4acf9",
-        "old_130_states_recomputed": false,
-        "physical_resume_logic_unchanged": true
-      },
-      "hourly_rules_1135_unchanged": {
-        "checked_UTC": "2026-12-03 11:35:19 UTC",
-        "public_main": "a17b626d9255d8c56b007765db12f717965edc01",
-        "public_README_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
-        "private_main": "e554cba4a8cd2d40393540abf1b59481d5a885f7",
-        "private_README_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
-        "changed": false,
-        "actual_git_pull": false
-      }
-    }
-  },
-  "prepared_sources": {
-    "parameters/contact_H020_three_parent_manifest_03b785b6_4f20805d.json": {
-      "sha256": "2376e63535703960bd64bdcdfb36c3385278fda9cea1c4fcdabbb7b562a4acf9",
-      "bytes": 21802,
-      "file_checkpoint": "a06af3137575d2d294e7df61fb24115aa361bc4f"
-    },
-    "parameters/contact_H020_fixed_sync_after130_frozen_original_4f20805d.json": {
-      "sha256": "0ca3487534a519294eac26c0a92a37b6a2afe6eabc2a9963625523ed61c42643",
-      "bytes": 10459,
-      "file_checkpoint": "a06af3137575d2d294e7df61fb24115aa361bc4f"
-    },
-    "scripts/contact_resume_second_measured_4f20805d.py": {
-      "sha256": "08c2d8384a1eab12041417716643c0aa2cd285f47f6c4caeb3ed22786b75b68c",
-      "bytes": 7495,
-      "file_checkpoint": "a06af3137575d2d294e7df61fb24115aa361bc4f"
-    },
-    "results/contact_h040_compliant_sync_full_cycle_received_4f20805d.json": {
-      "sha256": "fbb21ca2a689f46ee8254617db7842ee55c095c20bd44276060dfb8d175d9596",
-      "bytes": 36896,
-      "file_checkpoint": "14a4fedc7ff6792bb7d16b266fc6907b7e5b64d2"
-    },
-    "scripts/contact_held_complete_returned_4f20805d.mjs": {
-      "sha256": "26f8006fd5715026a9be8336ad60ed9a80355160ed407f4eac94a1358e486b17",
-      "bytes": 6992,
-      "file_checkpoint": "14a4fedc7ff6792bb7d16b266fc6907b7e5b64d2"
-    },
-    "scripts/fold_actual_K33_to_K49_source_4f20805d.py": {
-      "sha256": "87c2f29b6fd487639498262d96863e64ff8d6491878435371ce6ba46e53446df",
-      "bytes": 11988,
-      "prepared_in_this_commit": true,
-      "not_dispatched_in_this_batch": true
-    },
-    "parameters/fold_actual_K33_to_K49_source_4f20805d.json": {
-      "sha256": "856a926dfb977699b3d50c2425dc752750cca43ea7d49acb6f39ce03fcb94531",
-      "bytes": 1213,
-      "prepared_in_this_commit": true,
-      "not_dispatched_in_this_batch": true
-    },
-    "scripts/contact_h020_second_and_H040_received_4f20805d.py": {
-      "sha256": "a54fbbb7f22b7a8a9cf29ddb6a3ecaf97d5b7d9d952d0cb416507a4afb0d0183",
-      "bytes": 3587,
-      "file_checkpoint": "eb447ff2759cfa35f01cfee1ceae8bfdd605f235",
-      "change": "Only the registered continuation-script SHA follows its diagnostic-only revision. No combined archive job is requested."
-    }
-  },
-  "K49_code_prepared_only": true
+  "schema": "q151-immutable-publication-record-location-v1",
+  "original_url": "https://github.com/Rogerhu12/math-research-public/blob/750e74b4e5dbf36703d163022539a9afca8475a7/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/extension_progress38_exact_ancestor_and_original_h040_sync_4f20805d.json",
+  "source_commit": "750e74b4e5dbf36703d163022539a9afca8475a7",
+  "original_path": "results/extension_progress38_exact_ancestor_and_original_h040_sync_4f20805d.json",
+  "bytes": 3976,
+  "git_blob": "f92903cdfa91e451f744eb182082a415ed1ffd13",
+  "sha256": "568ca967256bf96eb801cb25e5d278daf8abd12c06178d23b8ce871ad3f8919d"
 }
