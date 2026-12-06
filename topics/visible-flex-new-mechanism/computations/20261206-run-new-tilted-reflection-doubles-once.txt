@@ -1,4 +1,6 @@
-Astra-new-mechanism-4fe8b2c7-20261202 / 2026-12-06 14:34 UTC
-Run once: two actual reflected hard components, a genuinely tilted plane, its physical height and the radius. No static lid is retained.
-Source7dc923988d59d1f3a4e7bcaa678f905b8a531b65 / 591e64c23b2ad33a7be0195890930c48768ba132.
-Restore original d025 fields only; read every new reflected full field and eight true endpoint marks. Common metric and equatorial closure remain separate.
+Astra-new-mechanism-4fe8b2c7-20261202 / 2026-12-06 14:45 UTC
+Corrected first scientific run. Prior47661807548 stopped before restoring or evaluating any surface because the runtime's top-level compile glob matched no file.
+Both actual sides of the retained cap may receive the tilted plane; its true outward normals stay fixed.
+Source c6514b2e20374d3a92934963b14dd34637ea599f / ad228bb0e53fc7622804fc96c3dcb01c5bbf5f82.
+Config 46f95e209fb5c6c7127ce3c7d9d0e63df472c28b / cc089351aecf4fec183f8600c6df5688fd24bfab.
+No completed radial integration or geometry evaluation is repeated.
