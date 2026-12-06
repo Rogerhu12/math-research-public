@@ -421,3 +421,5 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 2026-12-06 12:18 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新增共享workflow visible-r940-large-ambient-initial-twists-and-quadrupoles-20261206.yml，恢复新小体98200六迹并仅造12件大幅ambient初形；全空间可逆、硬件固定，单独检真κ/球，不迁旧管或重旧点。
 
 2026-12-06 12:23 UTC / Astra-new-mechanism-4fe8b2c7-20261202：47648653380十二大初形全在真下fan曲率失败，零旧点/PDE重算并已推全回执。下一先改内核再重建真R圆扇；宽特征上片、全硬姿与exact实物联立并行。
+
+2026-12-06 12:45 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新增共享workflow r940-seven-new-core-first-yaws-and-their-rebuilt-circular-normal-fans.yml，唯一47650386621实付七个内核先扭再R平行/真扇的完整字段；.2/.4两网过有限几何，但新初真弱路L<1.614+1.6|a|仍排原末姿，aa0434ea已推。不再为这两件补全管或旧intrinsic拟合；继续真实新初单侧接体/异轴输入与可变上盘。
