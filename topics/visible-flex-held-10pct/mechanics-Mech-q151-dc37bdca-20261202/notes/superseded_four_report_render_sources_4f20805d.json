@@ -1,0 +1,134 @@
+{
+  "purpose": "Four superseded, reproducible report renders. The original complete image bytes and their generation inputs remain available at the recorded immutable revisions.",
+  "original_files_revision": "b4ae1bb1411b4ffef31b3571f4e8c6581f1e3864",
+  "reference_check": {
+    "revision": "1c2b56ee781704c3d70120a6f3f0c77fab7e56e5",
+    "result": "results/runs/47694304106/extension-1-inspect-completed-publication-and-transport-registered-location-files/output/registered_location_reference_check.json",
+    "sha256": "715dd84652dd7f56a3a504d003a4aaa6aab5a769089b017220c66bcfa6102d2a",
+    "inspected_markdown": 402,
+    "inspected_symbolic_links": 5723,
+    "unread_paths": [],
+    "scope": [
+      "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/",
+      "README.md",
+      "topics/visible-flex-held-10pct/README.md"
+    ],
+    "figures_without_reference": {
+      "files": 4,
+      "bytes": 560782
+    }
+  },
+  "figures": [
+    {
+      "path": "figures/H150_h080_L2_120_positive_fixed_amplitudes.png",
+      "mode": "100644",
+      "bytes": 218030,
+      "git_blob": "cfa4a466378b98e10fa62e2dfac0e938572305dc",
+      "original_plot_revision": "19df9197f2969b4d5c49a10fda0987bb714a2db1",
+      "sha256": "d1ada5700ae540d856014e5fcd117d0e0bade464e55699e654259fbfc8ab4e52",
+      "source_record": "results/H150_h080_L2_120_positive_fixed_amplitudes_figure_source.json",
+      "source_record_sha256": "13d16f5f69cf3c94cea888a3c1c450bee769df8f6213b2daeb8a3e6ad9b9406f",
+      "renderer": "scripts/plot_actual_original48_positive_curve_summary_4f20805d.py",
+      "renderer_sha256": "ed50e78837b5bb29ec553cf36ee2dce7383b86e1fbc10cbfd4198f1db4ccf70f",
+      "args": [
+        "--table",
+        "results/H150_h080_L2_120_positive_fixed_amplitudes.csv",
+        "--summary",
+        "results/H150_h080_L2_120_positive_fixed_amplitudes.json",
+        "--summary-sha",
+        "fd326261d3e1f0552af772fb32c33f475a52cc41282ad8f5e05a0cacc135b381",
+        "--out",
+        "<output>"
+      ],
+      "later_coverage": {
+        "figure": "results/runs/47335548487/extension-1-H150-h080-draw-five-joined-125-control-energy-paths/output/H150_h080_L2_125_actual_zero_connections_4f20805d.png",
+        "table": "results/H150_h080_L2_125_actual_zero_connections_4f20805d.csv",
+        "former_120_table_sha256": "7bc11d3031147deb211951ac5c36d09659f2987046a23b49a9f3b993372d3a26",
+        "full_125_table_sha256": "f5f43d4e7bae7ad4d6b2c4e3e75746ae0260191c3f26e26a88fb5f03a7940e0a",
+        "identical_original_rows": 120,
+        "same_header": true,
+        "new_zero_endpoints": 5
+      }
+    },
+    {
+      "path": "figures/free_fold_resolution_4f20805d.png",
+      "mode": "100644",
+      "bytes": 93297,
+      "git_blob": "ba736cd3a426b144713ed5d3ba91d34bd1a6d2f1",
+      "original_plot_revision": "7c3416080507698bcfba1c126c77f612fb03b3f6",
+      "sha256": "906df8eef0d1a72476e517be5306e9fc8e228a05878853a35571e5df4b07fb0a",
+      "source_record": "figures/figure_sources_4f20805d.json",
+      "source_record_sha256": "f0dfadbf0d2ec305e5024688e96d0dca3d85c38f27da9576605cb2b4a6ef962f",
+      "renderer": "scripts/amplitude_plots_4f20805d.py",
+      "renderer_revision": "7c3416080507698bcfba1c126c77f612fb03b3f6",
+      "renderer_sha256": "eca27f3878b2979755630ec5c9c1804ecc31edbeee0466553265fdea19901bc3",
+      "args": [
+        "--fold",
+        "<files listed under figures.free_fold_resolution.source_receipts in their recorded order>",
+        "--out",
+        "<output>"
+      ],
+      "retained_csv": "figures/free_fold_resolution_4f20805d.csv",
+      "csv_sha256": "0e63ec60414cc5785e776599eaefd6ebface609fc86b1eae7b5cf9447403ede4",
+      "later_coverage": {
+        "figure": "results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/free_fold_original_and_source_ring_resolution_4f20805d.png",
+        "interpretation": "The original K8/K12/K17 diagnostic is marked PROVISIONAL. The retained report compares displacement and source-integration levels at 17 actual critical centers and reports the subsequent angle-specific folds."
+      }
+    },
+    {
+      "path": "figures/q151_phase_only_H150_h010_h020_h040_h060_K17_4f20805d.png",
+      "mode": "100644",
+      "bytes": 133608,
+      "git_blob": "0406b3ced2be092432e8f2c989bb920ea7501b73",
+      "original_plot_revision": "b70642f726fa2edd59691d1f5d88e01dc5288587",
+      "sha256": "f7dc0193c568a96875c0a0be18654ab80bc5b846c4c831fee638f39c2ee5d548",
+      "source_record": "results/free_paths_h040_returned_figures_4f20805d.json",
+      "source_record_sha256": "8b76e6cd243570acf4cc1ccc5179f2a023f70c28a2c39d4bcbd2fe77c61254ad",
+      "renderer": "scripts/free_paths_h040_returned_figures_4f20805d.py",
+      "renderer_sha256": "12da454d7dfba69cb04487026c631de49d529f9ab6b250446b84ca7a6aaaa989",
+      "plotter": "scripts/amplitude_returned_plots_4f20805d.py",
+      "plotter_sha256": "1f656f18ee9a5fc6255281eff09077d88841608388dff5fd9fb0e6d2e6d4807c",
+      "args": [
+        "--out",
+        "<output>",
+        "--archive",
+        "<registered original H040 ZIP>"
+      ],
+      "archive": {
+        "id": 15676207705,
+        "sha256": "3152cd582671c92ff7df24a460853900f415ad9db1b3cedd33ce07a932c8661e"
+      },
+      "tags": [
+        "010",
+        "020",
+        "040",
+        "060"
+      ],
+      "retained_phase_studies": "notes/free_phase_loading_step_and_return_comparisons_4f20805d.md"
+    },
+    {
+      "path": "figures/q151_phase_only_returned_K17_4f20805d.png",
+      "mode": "100644",
+      "bytes": 115847,
+      "git_blob": "9ae279bfd592792912ae457ad9e808d16d4111f9",
+      "original_plot_revision": "3676a1dbdd177bee76ecbb53cdb4bf42cb6ed2bf",
+      "sha256": "42a57670b0d728f9595304871450bd800f671b35c843c211bf57b28596f99d50",
+      "source_record": "results/amplitude_returned_plots_4f20805d.json",
+      "source_record_sha256": "e83215078512fe7e8872c270743d1de3c7e8b72cb415693204d77a3c15603841",
+      "renderer": "scripts/amplitude_returned_plots_4f20805d.py",
+      "renderer_sha256": "1f656f18ee9a5fc6255281eff09077d88841608388dff5fd9fb0e6d2e6d4807c",
+      "args": [
+        "--tags",
+        "010,020,060",
+        "--out",
+        "<output>"
+      ],
+      "tags": [
+        "010",
+        "020",
+        "060"
+      ],
+      "retained_phase_studies": "notes/free_phase_loading_step_and_return_comparisons_4f20805d.md"
+    }
+  ]
+}
