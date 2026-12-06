@@ -584,9 +584,9 @@ $h_c(\alpha)$ 为近满幅亚稳井与邻鞍合并的厚度。严格等距 $F_\a
 | 45° | .00304749→.00309202 | 1.4403% | 7.36955→7.22034 | 2.0665% |
 | 90° | .00226361→.00227999 | .7183% | 7.55584→7.38644 | 2.2935% |
 
-M9的45°、90°均已验本支折点两侧。M11的45°厚侧为正，薄侧为负且低幅翼为正，高幅翼待核；能量与三个面峰的空间差均超2%。90° M11在薄侧为正／负／正，厚侧为正。30° K81/M9中心为 $h=.00405378$ mm、$C=6.60939$ mm，增厚1%时反力极小值为正，减薄1%时极小值为负，两翼为正；低、高幅翼斜率分别为负、正。本空间两侧已验，M11折点仍待核。[四角折点厚度与幅值图](results/runs/47619922309/extension-1-plot-actual-fold-centers-and-measured-grip-prefix-loads/output/actual_fold_centers_at_four_nonzero_angles.png) · [两侧反力、空间比较与来源](notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
+M9的30°、45°、90°折点两侧均已实测。90° M11也已测得，减薄1%时反力呈正／负／正，增厚1%时反力谷底为正。45° M11厚侧为正；薄侧中心为负，低幅翼为正，高幅翼待核。本角能量与三个面峰仍超2%。[四角折点图](results/runs/47619922309/extension-1-plot-actual-fold-centers-and-measured-grip-prefix-loads/output/actual_fold_centers_at_four_nonzero_angles.png) · [反力与空间比较](notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
 
-**90°、.00218 mm的鞍减井能垒在M9→M11、M11→M13分别相差18.05%、7.603%，两级均超过2%。** M11同支井／鞍为7.908485／6.818098 mm；M9和M11各自的G3/G5能垒均通过。嵌入M13后两根新增方向的G5余力为2.776／1.594×10⁻⁵。30°的M9井／鞍嵌入M11后相应余力为4.27／1.96×10⁻⁵；M11已从共同负反力中场接得井幅7.715631 mm；G5定幅截面的5620向均正，径向刚度+.551903 µN/mm。[30°实井](results/runs/47615121425/extension-1-a30-K81-M11-minimum-from-actual-negative-middle-and-saved-source/output/a30_K81_connected_M11_pair.json) 90° M13从同一负反力中场接得井7.896424 mm、鞍6.789621 mm。井和鞍各自的幅值、三项能量及内外面峰通过M11→M13比较，中面峰分别差5.133%和2.723%，径向刚度分别差4.376%和4.012%。30° M11的井鞍能垒仍待读。[90°两源井鞍与空间比较](results/source_receipts/a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.json)
+**90°、.00218 mm的鞍减井能垒在M9→M11、M11→M13分别相差18.05%、7.603%。** M13的井、鞍及分能见下表。到M13，井／鞍的幅值、三项能量及内外面峰均过2%，中面峰仍差5.133%／2.723%，径向刚度差4.376%／4.012%。30° M11已从同支负反力中场接得井幅7.715631 mm，幅刚度+.551903 µN/mm；该支鞍及能垒待核。[30°实井](results/runs/47615121425/extension-1-a30-K81-M11-minimum-from-actual-negative-middle-and-saved-source/output/a30_K81_connected_M11_pair.json) · [90°两源井鞍与空间比较](results/source_receipts/a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.json)
 
 表中每组井鞍均从本角、本厚度的同一中间场向两个幅值方向连续接得。下表分别用同厚规定族峰值弯能（90°）和本角规定弯能作分母，列出垒比 $R$ 及对应的 $\mathrm dR/\mathrm d\ln h$。[规定族各角弯能](results/runs/46709564962/phase-fine/direct_q151_n512_g4.json)
 
@@ -599,11 +599,11 @@ M9的45°、90°均已验本支折点两侧。M11的45°厚侧为正，薄侧为
 | [90° M13，.00218](results/source_receipts/a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.json) | 6.78962／7.89642 | −.25182／+.32819 | 5.87552×10⁻¹¹ | .72594%，−.23228 | .72594%，−.23228 |
 | [60°固定弦，.00190899](results/source_receipts/a90_M11_and_a60_affine_connected_wells_saddles_and_barriers_4f20805d.json) | 6.03688／8.59432 | −.35022／+.88497 | 5.61166×10⁻¹⁰ | 10.3253%，−.60230 | 13.0579%，−.76170 |
 
-60°的井、鞍与折点取固定原弦系数.1682177821。3736维定幅截面为正；M9双源折点在厚.002537559 mm、幅7.496610 mm，局部厚度区间.002537093–.002538025 mm。增厚1%时反力谷底为+.01992至+.02088 µN；减薄侧和M11折点待核。M11在厚.001908991 mm接得同支实井，幅8.49188 mm、总能4.18656×10⁻⁹ J。M9→M11井的膜能、幅刚度、外面绝峰分别差18.76%、19.54%、2.499%，其余五项通过。鞍侧第二截面的G3已完成108/328块，M11能垒待同支鞍实测。[实井与鞍侧截面](results/source_receipts/a60_M11_measured_affine_minimum_and_current_saddle_section_4f20805d.json) 原弦位移与节点插值误差同量级，弦曲率小于二阶分辨尺度，放开后的稳定性仍未分辨。[对应截面、源分辨率与原件](notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
+60°井、鞍与折点固定原弦系数.1682177821。M9双源折点在厚.002537559 mm、幅7.496610 mm，增厚1%时反力谷底为+.01992至+.02088 µN。M11在厚.001908991 mm接得井幅8.49188 mm；对M9，膜能、幅刚度、外面峰分别差18.76%、19.54%、2.499%，其余五项过2%。M11鞍、折点与M9薄侧待核。放开原弦后的稳定性超出此弦曲率的数值分辨率。[实井与未完鞍](results/source_receipts/a60_M11_measured_affine_minimum_and_current_saddle_section_4f20805d.json) · [固定弦的适用范围](notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
 
 ![冻结17个临界中心的原生与源积分空间序列](results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/free_fold_original_and_source_ring_resolution_4f20805d.png)
 
-**H150其余四种厚度。** 五角原25点均接至各自双源零端。.1 mm、30°半幅谷两邻点的八项工程量，双积分源16/16过；2985至3045坐标的空间比较10/16过，膜能、中面峰和幅反力在两点均超2%。[两邻点实测](results/source_receipts/H010_fixed30_actual_neighbor_controls_and_partial_full_amplitude_4f20805d.json) .2 mm、0°的最后两控制在3045坐标下双源驻定，16个非零工程量的积分与位移空间比较均过2%；零端总能.00170298542 J。[两控制及分项](results/source_receipts/H020_fixed0_two_actual_terminal_material_comparisons_4f20805d.json) .2 mm、30°的半幅谷两侧在3045坐标下已驻定。第11控制的中面峰空间差5.596%，第13控制的非零工程量均过2%（最大1.226%）。
+**H150其余四种厚度。** 五角原25点均接至各自双源零端。.1 mm的0°与45°有13个新定幅驻点。三能与三面峰的双积分比较78/78项过2%，相邻位移空间35/78项过；0°第23、24控制及45°零端的六项均过。[逐角、逐量实测](results/source_receipts/H010_measured_fixed_zero_and_45_degree_controls_4f20805d.json) .1 mm、30°半幅谷两邻点的八项工程量，双积分源16/16过；2985至3045坐标的空间比较10/16过，膜能、中面峰和幅反力在两点均超2%。[两邻点实测](results/source_receipts/H010_fixed30_actual_neighbor_controls_and_partial_full_amplitude_4f20805d.json) .2 mm、0°的最后两控制在3045坐标下双源驻定，16个非零工程量的积分与位移空间比较均过2%；零端总能.00170298542 J。[两控制及分项](results/source_receipts/H020_fixed0_two_actual_terminal_material_comparisons_4f20805d.json) .2 mm、30°的半幅谷两侧在3045坐标下已驻定。第11控制的中面峰空间差5.596%，第13控制的非零工程量均过2%（最大1.226%）。
 
 ![H150、0.1 mm五个方位从满幅至零幅的总能、膜能和弯能](results/runs/47335548487/extension-1-H150-h010-draw-five-joined-125-control-energy-paths/output/H150_h010_L2_125_actual_zero_connections_4f20805d.png)
 
@@ -613,7 +613,7 @@ M9的45°、90°均已验本支折点两侧。M11的45°厚侧为正，薄侧为
 
 ![H150、0.8 mm五个方位从满幅至零幅的总能、膜能和弯能](results/runs/47335548487/extension-1-H150-h080-draw-five-joined-125-control-energy-paths/output/H150_h080_L2_125_actual_zero_connections_4f20805d.png)
 
-**H150、.6 mm。** 原125点中，0°减幅升能；30°半幅谷为.03414315 J；45°、60°、90°的正幅段减幅降能。共同零端.04388293 J。在45°约束 $C=S=0$ 的F5实场，总能.04388277 J；F15→F5的三能、中／外／内面及跨面峰七项均过2%，最大差为中面.4914%。撤去两约束后双源面内反力模均为8.75737 N，可沿降能方向离开；在45°保持方位并放开幅值，3002维切线最低曲率+.009648，放松后幅刚度+1.00845 N/mm。幅反力低于8.212×10⁻⁵ N分辨率，可辨局部极小邻域。[零端原场与两源反力](results/source_receipts/four_actual_zero_amplitude_faces_legacy_and_canonical_45deg_4f20805d.json) 另一联合空间校正162步后G3余力仍为2.213×10⁻⁵，保留为未驻迭代。30°的23个原场嵌入3009坐标，同场三能三峰的138项积分对照全过，最大差.05191%，这些场仍须重新平衡。谷邻两场校正80步后余力仍为6.278／3.987×10⁻⁴。
+**H150、.6 mm。** 0°减幅升能，30°有半幅谷.03414315 J，45°、60°、90°沿正幅段减幅降能。共同零端为.04388293 J。45°固定双零面F15→F5的三能和四峰均过2%，中面差最大，为.4914%；放开方位可沿8.75737 N的面内反力降能。保持方位并放开幅值的径向刚度+1.00845 N/mm，局部极小位置与零幅的微小偏移未分辨。30°另23个嵌入场的两源三能三峰138项均过，重新平衡仍在进行。[零端反力与30°谷邻修正](notes/held_and_free_shell_measurement_tables_4f20805d.md#定幅端点及半幅窗)
 
 ![原48环H150、0.6 mm的五条定幅总能、膜能与弯能曲线，含十个实测接合处](figures/H060_L2_five_fixed_paths_with_actual_connections_4f20805d.png)
 
