@@ -1,0 +1,101 @@
+{
+  "owner": {
+    "endpoint": "db7d78d1a1da0b7f45e7e9ce545ec0abd8a92103c94003c8e9a052ba5bba2c91",
+    "x": "781d8297c05d43057ff4acf50163861dd956cb43a058065b71d261ce514f8e35",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "operator": "6caa0705aca8cb8a051c9025c05580cc6227ebe077e33bd85e6154925e006bbc",
+    "source": "g5t512",
+    "material_windows": [
+      {
+        "label": "K36_membrane_0",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.0047696571707992776,
+          "u": 0.7790917979361407
+        },
+        "sigma0": -0.0047696571707992776,
+        "u0": 0.7790917979361407,
+        "radius_mm": 2.3566499354545245,
+        "radius_to_equivalent_active_disk": 2.5,
+        "g_sigma_sigma": 3706.456862990784,
+        "g_sigma_u": -6.578409566778996e-11,
+        "g_u_u": 3706.4650982496955,
+        "sigma_bound": 0.03870932521981171
+      },
+      {
+        "label": "K36_membrane_1",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.0047696571707992776,
+          "u": 3.920684451525934
+        },
+        "sigma0": -0.0047696571707992776,
+        "u0": 3.920684451525934,
+        "radius_mm": 2.3566499354545245,
+        "radius_to_equivalent_active_disk": 2.5,
+        "g_sigma_sigma": 3706.456862990784,
+        "g_sigma_u": -5.350997555165619e-11,
+        "g_u_u": 3706.4650982496964,
+        "sigma_bound": 0.03870932521981171
+      }
+    ],
+    "A": "383974787a1151f9c35263c3aa70e7f9485e70a813414e4f01c8312c06eec878",
+    "W": "ec90370e3d641ac4b413351a7941e9eda6af0a775b02eee8a2e01eab4fb01742",
+    "H0": "417831cd53a2364698c343302354ef64d7a3efa9009f1e4490ca1477af2e48ab",
+    "plan": "75624b408126bce2120b809deee4b94c8f92c69101cd4c9eab6e348f7be61a07"
+  },
+  "info": {
+    "active_source_nodes": 2406,
+    "active_tiles": 33,
+    "natural_eigenvalue_range": [
+      798.8583817972635,
+      2863.855770149112
+    ],
+    "source_action_Nmm": 1.0724424583479133,
+    "central_shell_action_Nmm": [
+      1.0724424576788807,
+      1.0724424581650802
+    ],
+    "centered_difference_between_steps_Nmm": 4.86199525084885e-10,
+    "directional_energy_changes_Nmm": [
+      [
+        -1.0654413554878409e-05,
+        1.0794435598699206e-05
+      ],
+      [
+        -5.344709535347585e-06,
+        5.379715046303218e-06
+      ]
+    ]
+  },
+  "arrays": {
+    "g": {
+      "path": "reference_arrays/g.npz",
+      "npz_sha256": "d09430b914b7b54ec6e4d3dc399c3ca1ddfdb170264f258a122cd9db0d1f8657",
+      "raw_sha256": "05e7e39c8f7ca83d22e9ba14b02b11f08a315f0fcde475a90b8ee7dfbdbf2c8b",
+      "shape": [
+        6
+      ]
+    },
+    "gram": {
+      "path": "reference_arrays/gram.npz",
+      "npz_sha256": "231a78db8de4a9e8440a80c4b6901984a9dc838ade87e013242b4a28d9a2f1c5",
+      "raw_sha256": "67600b4ec4826e35ecd30c8ace6f9aea37ac6eb3f277982533d265a19d55dbe0",
+      "shape": [
+        6,
+        6
+      ]
+    },
+    "source_map": {
+      "path": "reference_arrays/source_map.npz",
+      "npz_sha256": "81e45725ba03802e54e874e82dc7223aed8658766029a4022dfa5c16a7004e44",
+      "raw_sha256": "7a1556a31db9e6d1b2f957fb08e7adba0cdfe47f8ed0efa4c94fe2ea126e539c",
+      "shape": [
+        6,
+        6
+      ]
+    }
+  }
+}
