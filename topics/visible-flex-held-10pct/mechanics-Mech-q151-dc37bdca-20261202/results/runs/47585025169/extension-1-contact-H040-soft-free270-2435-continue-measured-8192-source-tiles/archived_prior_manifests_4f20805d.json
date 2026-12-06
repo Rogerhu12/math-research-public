@@ -1,0 +1,8 @@
+{
+  "source_commit": "37f20456cb3eae15ab583862c0a0414ca68e55de",
+  "retained_current_manifest": "results/runs/47585025169/extension-1-contact-H040-soft-free270-2435-continue-measured-8192-source-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1561,
+  "tracked_directory_before_bytes": 199961683,
+  "registry_sha256": "215ec94d25884639fd61251a942857f7c6f120c6108b7851138f70cc6c2106d3"
+}
