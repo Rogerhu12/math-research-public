@@ -12,8 +12,9 @@ high = here.parent / "2026-12-06-e68bc6c3-matching-high-strip"
 from payment import signed_root_states
 
 side, segment = map(int, sys.argv[1:3])
-if side != 1 or segment != 31:
-    raise ValueError("higher-pressure end proof is bound to (1,31)")
+early = (side,segment) == (-1,0)
+if not early and (side,segment) != (1,31):
+    raise ValueError("higher-pressure proof requires an archived two-ring end cell")
 halves = list(map(int, sys.argv[3].split(",")))
 if side not in (-1, 1) or not 0 <= segment < 32 or not halves or any(i not in (0, 1) for i in halves):
     raise ValueError("material side, frequency segment, requested halves")
@@ -87,14 +88,17 @@ if not (.08 < Y[-1] < .083 and W[0] < Y[-1] < W[-1]):
 
 
 def one_half(half):
-    previous = readjson(here / "late-end-annuli.json")[half]
+    previous = readjson(here / ("early-end-annuli.json" if early else "late-end-annuli.json"))[half]
+    end = previous["lastRow"] if early else len(Y)-1
+    if not 0 < end < len(Y) or Y[end] != previous["areaRings"][1]:
+        raise ValueError("archived second physical radius")
     center = (4 * segment + 2 * half + 1)/128
     endpoints = [center-1/128,center,center+1/128]
     tmp = work / f"half-{half}"
     tmp.mkdir(exist_ok=True)
     result = {"side":side,"segment":segment,"half":half,"geometryKnots":endpoints,
               "trialKnots":knots,"selection":selection,"trial":trial_sha,"rim":rim,
-              "baseline":baseline,"sigma":[".00073",".0020"]}
+              "baseline":baseline,"sigma":[".000835" if early else ".00073",".0020"]}
     try:
         rg,ag = tmp/"root-geo.json",tmp/"ann-geo.json"
         node(high/"side-root-geometry.mjs",center,".0078125",rg)
@@ -106,11 +110,21 @@ def one_half(half):
         if [z[1] for z in selection]!=previous["inner"] or rim["controls"]!=previous["rimControls"]:
             raise ValueError("changed annular selection or unshifted pressure")
         ann,polar = previous["annular"],previous["polar"]
-        area = (6*int(ann["overlapIntegralRhoP"])+4)//5
+        if early:
+            attempt=previous["attempt"]
+            if [attempt["y1"],attempt["y2"]] != previous["areaRings"] or attempt["target"]!=".040" or not (ann["from"]<=attempt["y1"]<attempt["y2"]<=ann["to"]):
+                raise ValueError("previous physical first-pair coverage")
+            area=int(attempt["physicalArea"])
+            if not all(int(price)-area==int(net) for price,net in zip(attempt["preliminary"],attempt["net"])):
+                raise ValueError("previous exact first-pair area")
+        else:
+            area=(6*int(ann["overlapIntegralRhoP"])+4)//5
         if str(area)!=previous["physicalArea"] or int(ann["minAdmissible"])<=0 or not (
                 int(polar["upperGap"])>0 and int(polar["lowerGap"])<0):
             raise ValueError("archived annulus positivity, area or sphere signs")
         result.update(annular=ann,polar=polar,physicalArea=str(area),annularSourceJob=previous["job"])
+        if early:
+            result["annularAreaSource"]=previous["attempt"]
         def root(sg):
             states,failed=signed_root_states(here/"end-root.mjs",tmp,env,rows,rg,sg,end,Y)
             if failed is not None or end not in states:

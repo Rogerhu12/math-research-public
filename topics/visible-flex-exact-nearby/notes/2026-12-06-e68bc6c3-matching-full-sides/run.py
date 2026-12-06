@@ -15,7 +15,7 @@ side, segment = map(int, sys.argv[1:3])
 halves = list(map(int, sys.argv[3].split(",")))
 if side not in (-1, 1) or not 0 <= segment < 32 or not halves or any(i not in (0, 1) for i in halves):
     raise ValueError("material side, frequency segment, requested halves")
-if side == 1 and segment == 31:
+if (side,segment) in ((1,31),(-1,0)):
     os.execv(sys.executable,[sys.executable,str(here/"end-root-only.py"),*sys.argv[1:]])
 work = pathlib.Path(os.environ["RUNNER_TEMP"]) / f"side-{side}-{segment}"
 rows = work / "rows"

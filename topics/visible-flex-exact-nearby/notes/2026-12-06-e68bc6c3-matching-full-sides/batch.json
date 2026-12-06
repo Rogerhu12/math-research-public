@@ -1,7 +1,47 @@
 [
-  {
-    "side": 1,
-    "segment": 31,
-    "halves": "0,1"
-  }
+ {
+  "side": -1,
+  "segment": 0,
+  "halves": "0,1"
+ },
+ {
+  "side": -1,
+  "segment": 8,
+  "halves": "0,1"
+ },
+ {
+  "side": 1,
+  "segment": 8,
+  "halves": "0,1"
+ },
+ {
+  "side": -1,
+  "segment": 9,
+  "halves": "0,1"
+ },
+ {
+  "side": 1,
+  "segment": 9,
+  "halves": "0,1"
+ },
+ {
+  "side": -1,
+  "segment": 20,
+  "halves": "0,1"
+ },
+ {
+  "side": 1,
+  "segment": 20,
+  "halves": "0,1"
+ },
+ {
+  "side": -1,
+  "segment": 21,
+  "halves": "0,1"
+ },
+ {
+  "side": 1,
+  "segment": 21,
+  "halves": "0,1"
+ }
 ]
