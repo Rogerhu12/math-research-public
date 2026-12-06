@@ -42,14 +42,16 @@ Castella 2204.09608v3（2026-02）现用 Th.B/Rem.1.3.1：已知两MW点不自�
 
 **R147第四补篇：** 原两weight1腿全去χ8，4384层只留137 simultaneous unipotent depletion；原17664 dyadic逐项与真Q89 order11 period双核。原Π trilinear向量已明确，有限ray非零不代varying p导数。
 
+**R150：** primitive split p^e原单侧全迹两个cell及old Hecke行已付，体积/Gauss全消后给精确linear period；ordinary α^-e/Ver分布保原physical首矩。两个depth局部DFT共160式native通过。Hsieh指定star向量/对偶Π与special类仍须独立比较。
+
 当前继续：primitive p幂完整trace/ordinary归一与其互反；真实single-angle marked残数及非分离moving units。只有无穷不同p的通常Sha结论才算首目标，两个原目标均未完成。
 
 ## 实际同步与规则
 
-22:53离线的R147补篇已CAS推df951497，回执7466545570；基稿4e51df10回执7466474685。23:00 native恢复，空间不足的pull失败不计成功；本会对象缓存逐文件hash核后移到可用盘，23:05实际公库pull/rebase与API逐源对账成功，23:06私库actual pull成功。三README blob未变。R147第二补篇9b2ec4b4已native推，public实际rebase读74e84e6f；23:15执行端再次离线，已核R148暂走规则门+CAS，恢复后实际pull对账。R148已CAS推400e68b2；23:22 issue API限流、23:35读取恢复，23:38补报R147–149回执7467189764；执行端仍离线。完整旧同步在归档；API不充作actual pull。
+23:46执行端恢复但临时盘对象缓存已清空；旧工作树原件保留，另建isolated partial checkouts。23:48两库均实际pull成功，公b38e5945、私50fb04a0；三README blob不变，本会162文件逐blob对账，仅6份已知末尾换行差，实质全部一致。此前API结论已全部在实际公库，issue补报7467189764。完整操作与旧同步见log/归档；API不充作actual pull。
 
-- public_read_commit: ab8aeec2520fb2ab0b1f1c1303dd82a86bef5994
-- private_read_commit: d7bd7744e5bad5e6238a48fa5e57a1339271f0c2
+- public_read_commit: 819f6905a519d91f1cb87da5853d0f8c0e0cac0f
+- private_read_commit: 50fb04a04fd54f7d9432bea4939e6f90c2a7ea90
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714

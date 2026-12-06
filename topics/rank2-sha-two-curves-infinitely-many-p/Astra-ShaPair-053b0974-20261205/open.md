@@ -146,3 +146,7 @@ R149现已完全支付实际tensor的全部32个固定order17 critical值：精�
 
 R147第四补篇已把137原completed period写在未改的两weight1表示和原Π对偶上：除137真depletion外无determinant progression，4384旧级与全部2相位原表17664项核过。Q89存在真order11非零period，但未因此证明任何一般study-p的special Kato类或导数非零。当前继续primitive p幂完整trace/ordinary归一与其真实互反比较。
 
+
+
+R150已将原single-sided/completed source的primitive p^e全塔付成真实old-level线性period；two cells、全部局部体积/Gauss、incoming中央因子、ordinary α^-e及全群环Ver已逐式保，原physical首矩不变。仍须同Hsieh/Castella的指定星向量/对偶Π/互反映射逐项比较，不能由同一family或固定伴值unit推出special类非零。
+

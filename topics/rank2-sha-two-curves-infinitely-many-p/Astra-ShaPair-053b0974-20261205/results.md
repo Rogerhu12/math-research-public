@@ -260,3 +260,9 @@ R148 [geometric CM-factor exclusion](results/R148-supplement-no-geometric-cm-ell
 
 R147 [full untwisted period](results/R147-fourth-supplement-the-full-untwisted-original-modular-period.md) removes the determinant progression and both single-leg χ8 modifications from the actual original theta identity. At old level4384 only the true137-depletion remains, a simultaneous unipotent operator. All64 dyadic residue quadruples ×138 old lines ×2 coordinates are checked. The fixed-level period uses exactly the original two weight-one representations and Π dual; the original Q89 angle proves a nonzero finite-ray period. This finite-ray statement does not determine the varying study-prime derivative.
 
+
+
+## R150 — Primitive prime-power trace and the original ordinary distribution
+
+[R150](results/R150-the-primitive-prime-power-trace-and-the-ordinary-angular-distribution.md) extends the actual one-sided trace through every primitive split prime-power ray. The two Bruhat cells, lattice volumes, primitive Gauss products and swapped angular ratio yield the complete linear identity, including every Fourier index divisible by the ray prime. The literal forward recurrence gives the integral ordinary measure; its squared-angle first moment equals the original physical first moment. Root/global checked the proof, and both depth1/depth2 finite Fourier cells passed exact native verification. Primitive conductor, ordinary and old17 residual restrictions are retained; generalized Kato reciprocity and nonvanishing remain separate.
+

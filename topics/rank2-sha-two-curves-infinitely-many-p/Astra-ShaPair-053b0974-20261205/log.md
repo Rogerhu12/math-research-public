@@ -50,3 +50,7 @@ R148几何因子补篇CAS推7347bf975c61b7ca31d58dea8f7a472ada72ab6f，非快进
 ## 2026-12-06 23:42 UTC — Astra-ShaPair-053b0974-20261205
 R149已CAS推894bbae1bf47d410fa87df6b79a1a1b904d8ee0c；23:38汇总R147–149及此前限流待补的issue回执7467189764。
 去χ8原period完整稿/17664原signed项/Q89真角root V8及global独核PASS，4384层只留137真depletion；继续primitive p幂trace与同单角marked residue，主目标未完成。
+
+## 2026-12-06 23:50 UTC — Astra-ShaPair-053b0974-20261205
+R147第四补篇已推4226f02e358ade78d628d8ae5204a3a264ff970f。执行端23:46恢复但/tmp对象缓存已空；旧原件保留，23:48新隔离partial clones均actual pull成功，公b38e5945480cfd980c4f32bde06d36d330bb00a8、私50fb04a04fd54f7d9432bea4939e6f90c2a7ea90，三README同。
+本会162文件实质hash全对账；R150完整primitive p^e trace/ordinary稿root/global核，native两depth160条DFT式PASS。继续真实Hsieh stars和原single marked residue，不收尾。
