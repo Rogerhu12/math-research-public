@@ -1,0 +1,8 @@
+{
+  "source_commit": "d1f56a0390b61f3bf550060e1fd1e01b2667e0b0",
+  "retained_current_manifest": "results/runs/47668491374/extension-1-read-a90-M13-actual-second-thickness-saddle-and-earlier-measured-well/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2436,
+  "tracked_directory_before_bytes": 199830700,
+  "registry_sha256": "74ecac46013f551f94d0f071100d0259a6b203d4abe812389d943d2f18fa78ba"
+}
