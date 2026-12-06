@@ -1,0 +1,91 @@
+{
+  "schema": "q151-two-fine-control-history-comparisons-v1",
+  "numerical_readback": {
+    "run_id": 47594197931,
+    "job_id": 145907312844,
+    "source_commit": "f92aa5cd85ea4058dee74a857f81dab0d9406493",
+    "publication": "e231354ee7862b2adafe45624c8a24f4a29df6d3",
+    "archive_id": 15964702518,
+    "archive_name": "q151-extension-47594197931-1-H010-H080-actual-fine-history-tables-from-completed-short-read",
+    "archive_bytes": 35987,
+    "archive_sha256": "d57361e9f7a2dae0560c443a1f44289024008074d4f8f51d2c14a768d62d00de"
+  },
+  "sources": {
+    "manifest": {
+      "path": "results/runs/47594197931/extension-1-H010-H080-actual-fine-history-tables-from-completed-short-read/run.json",
+      "ref": "e231354ee7862b2adafe45624c8a24f4a29df6d3",
+      "bytes": 2454,
+      "sha256": "38bb460474d5a12b3e6d4cc1d10c8fe37e58cce5b951b5ef9b2976157f8e87d6"
+    },
+    "combined": {
+      "path": "results/runs/47594197931/extension-1-H010-H080-actual-fine-history-tables-from-completed-short-read/output/actual_two_wall_fine_histories.json",
+      "ref": "e231354ee7862b2adafe45624c8a24f4a29df6d3",
+      "bytes": 1559,
+      "sha256": "997fe16b1bd97942d07e16a672c88774d43c47ea83a1002d34c9c5107714b149"
+    },
+    "member_receipt": {
+      "path": "results/runs/47594197931/extension-1-H010-H080-actual-fine-history-tables-from-completed-short-read/output/signed_short_read_member_receipt.json",
+      "ref": "e231354ee7862b2adafe45624c8a24f4a29df6d3",
+      "bytes": 2340,
+      "sha256": "513400474fc742cc4f4db0a2752f524eb22de10bd65d1a0a91a793347ad2c6ec"
+    },
+    "H010_status": {
+      "path": "results/runs/47594197931/extension-1-H010-H080-actual-fine-history-tables-from-completed-short-read/output/H010/actual_fine_history.json",
+      "ref": "e231354ee7862b2adafe45624c8a24f4a29df6d3",
+      "bytes": 7842,
+      "sha256": "4226dc87a5ff79c703bd6b630fb013c51eb477ec49cbc8f9929eecd3eb21a721"
+    },
+    "H010_fine": {
+      "path": "results/runs/47594197931/extension-1-H010-H080-actual-fine-history-tables-from-completed-short-read/output/H010/original_phase_history.csv",
+      "ref": "e231354ee7862b2adafe45624c8a24f4a29df6d3",
+      "bytes": 49306,
+      "sha256": "c0e2ac3aa35e0b23d218e3f3def5a0ec314ac8e7d008291ae192469176a1d5f4",
+      "format": "csv"
+    },
+    "H080_status": {
+      "path": "results/runs/47594197931/extension-1-H010-H080-actual-fine-history-tables-from-completed-short-read/output/H080/actual_fine_history.json",
+      "ref": "e231354ee7862b2adafe45624c8a24f4a29df6d3",
+      "bytes": 7626,
+      "sha256": "c2ebb26c84da75d379ef7ace4b3b5137a82212b9e73052161ab1375f81913e55"
+    },
+    "H080_fine": {
+      "path": "results/runs/47594197931/extension-1-H010-H080-actual-fine-history-tables-from-completed-short-read/output/H080/original_phase_history.csv",
+      "ref": "e231354ee7862b2adafe45624c8a24f4a29df6d3",
+      "bytes": 47901,
+      "sha256": "92cc100a572f8ffa4b4d2f69f676ccef7a9fcf1da6150dd5d089b3216739ae4b",
+      "format": "csv"
+    },
+    "fine_archive_registration": {
+      "path": "parameters/read_H010_H080_actual_fine_free_phase_prefixes_4f20805d.json",
+      "ref": "ac3e4b463056e566170bf967a5deaec2b17ed9b3",
+      "bytes": 3592,
+      "sha256": "17b20e99c1a5223748f53572bcc2d95a6bc01075df309035ba19d46125254ca1"
+    },
+    "H080_coarse": {
+      "path": "results/runs/47540123776/extension-1-H080-read-original-return135-through-last-measured-control/output/H080_original_measured_phase_history.csv",
+      "ref": "becf18112900407dc903a942f43ade7f3b0e295e",
+      "bytes": 24073,
+      "sha256": "20b5372fd308a17816283bf0eb7006c7fb2605dd75dad2b1c1aba78288e7f81d",
+      "format": "csv"
+    },
+    "H080_coarse_receipt": {
+      "path": "results/source_receipts/H080_actual_step5_complete_return_to_zero_4f20805d.json",
+      "ref": "875ff59f14d554f287a0d7002864049e430cc44f",
+      "bytes": 8968,
+      "sha256": "ad25ed767586ddd38467d9280b8b4aa4a062c4507acf398bd9c03b4905a1f400"
+    },
+    "H010_coarse": {
+      "path": "results/runs/47543295868/extension-1-H010-read-original-out165-through-last-measured-control/output/H010_original_measured_phase_history.csv",
+      "ref": "dd1b6994bb69e33f3ed9ea525da80129b26f97ce",
+      "bytes": 24766,
+      "sha256": "1c93068241aa367733c5e6a7a61e5eaaddc69d366ea669e2827ade145ab3cfe4",
+      "format": "csv"
+    },
+    "H010_coarse_receipt": {
+      "path": "results/source_receipts/H010_actual_step5_complete_return_to_zero_4f20805d.json",
+      "ref": "97e86636cd5e0fe0eddc45562a0275f69bf5c20b",
+      "bytes": 7890,
+      "sha256": "9b111c163d1b50a5c9a416ed18a9265439c7252bc70c81003e70c85c894237da"
+    }
+  }
+}
