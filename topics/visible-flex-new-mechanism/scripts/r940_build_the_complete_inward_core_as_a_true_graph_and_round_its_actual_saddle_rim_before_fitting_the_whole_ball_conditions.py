@@ -271,7 +271,7 @@ class Physical:
              diameter_excesses=[float(D.max()),float(DF.max())],height_excess=float(d["height_excess"].max()),floor_deficit=float(d["floor_deficit"].max()),
              min_core_area=float(d["core_area"].min()),max_fan=float(e["psi"].max()),points=len(X),
              original_core_inverse_error=self.model.inverse_error,planar_amplitude_scale=self.model.planar_scale)
-        if value<self.best-1e-12 or save:
+        if save:
             self.best=min(self.best,value);self.trace.append(stat);self.states.append(np.array(z).copy());self.last=(d,e)
         return residual,stat,d,e
     def residual(self,z):return self.evaluate(z)[0]
@@ -333,7 +333,11 @@ def main(c,out):
         if best is None or stat["cost"]<best[0]:best=(stat["cost"],power,obj,z)
     _,power,obj,z=best;initial=dump(out/"initial-complete-core-and-rim.npz",obj,z)
     derivative=actual_jet_check(obj.model,z);print("ACTUAL_CORE_JETS",json.dumps(derivative,allow_nan=False),flush=True)
-    fit=least_squares(obj.residual,z,method="trf",jac="2-point",max_nfev=c["max_nfev"],bounds=(-c["coefficient_bound"],c["coefficient_bound"]),ftol=2e-8,xtol=2e-9,gtol=2e-8,verbose=0)
+    def accepted_step(x):
+        obj.evaluate(x,True)
+        np.savez_compressed(out/"latest-accepted-parameters.npz",parameters=x)
+        (out/"live-accepted-trace.json").write_text(json.dumps(obj.trace,ensure_ascii=False,allow_nan=False)+"\n")
+    fit=least_squares(obj.residual,z,method="trf",jac="2-point",max_nfev=c["max_nfev"],bounds=(-c["coefficient_bound"],c["coefficient_bound"]),ftol=2e-8,xtol=2e-9,gtol=2e-8,verbose=0,callback=accepted_step)
     accepted=dump(out/"accepted-complete-core-and-rim.npz",obj,fit.x)
     pp,uu=mesh(c,c["held_radial"],c["held_angles"],.173)
     held=Physical(c,pp,uu,power,True);ind=dump(out/"independent-complete-core-and-rim.npz",held,fit.x)
