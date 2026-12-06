@@ -1,79 +1,72 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-06 18:30 UTC。** 每结论即推；继续到全部完成标准。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-06 19:36 UTC。** 每结论即推；继续到全部完成标准。
 
 ## 同步与规矩
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-06 19:32:41 UTC / e997769d5191e718388e5b5d477582ad2d16fd2c**。
 私库最近实际终端 pull 为 **2026-12-06 19:32:40 UTC / c7c448824fd3f06c3905f570d30a72a617a84c0f**；QUEUE本会话/2026-12-02进行中。
-
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每真实pull/NFF查两README，变只读diff即遵守/记SHA。无force。
-native **47663347681/J146125658835** 每20min真实双partial clone/pull、私QUEUE检查，NFF重基再推；wf60f104c2/5c5af936：
-.github/workflows/visible-r940-renew-native-pulls-while-the-positive-disk-double-is-completed-20261206.yml
-授权源8ae463c0/2470ecfe；至约20:12，**19:55 UTC前接替**。无电脑/attach，根§8小UTF8 API＋授权Actions；PAT未用/存。
-第19共享App403为18:09:23–18:25，期间继续完整推导并缓存源码，native真实git继续；恢复后已补交根新全球BVP。第18次17:10–17:27:47已恢复。
+native **47692002272/J146216380956** 每20min真实双partial clone/pull、QUEUE检查和NFF重基再推。新双pull/规矩已成功才退47663347681；wf **16cb8a66/90fe010b**：
+.github/workflows/visible-r940-renew-native-pulls-while-the-whole-common-metric-caps-are-constructed-20261206.yml
+源8ae463c0/2470ecfe不变。预计2026-12-07 00:52 UTC止，**00:35 UTC前接替，须新双pull成功才退旧**。
+无电脑/attach，根§8小UTF8 API＋授权Actions；PAT未用/存。共享403第20轮19:07:12起、19:20:12仍限；恢复记录 19:31:09 UTC。native不中断。18:39缓存重置已从原提交恢复必要源，未重算。
+H<10KB/open<30KB/MD<100KB，ownlog≤5行，数组只工件；global专顾全局/GAPS/邻题，cap/exact独立。前完整状态：
+[18:30 H](notes/2026-12-06-handoff-before-the-stronger-negative-belts-and-real-nonplanar-cap-exits.md)。
+2612.00578非流形/缺面/自交，global已登记。
 
-H<10KB/open<30KB/MD<100KB，ownlog≤5行，数组只工件。global专顾全局/GAPS及邻题；cap、exact独立推进。旧详细状态：
-[17:42 H](notes/2026-12-06-handoff-before-the-whole-rectifying-circle-and-the-negative-curvature-stadium-sphere.md)；
-[旧open](notes/2026-12-06-open-history-before-the-real-asymmetric-bridges-and-new-spherical-lower-pieces.md)。
+## 完成标准
 
-## 完成标准与缺口
+同一闭连通M，全τ C²嵌入/C²拓扑连续，D=diamF0，全O3/平移商δmat≥.3D且同τδE>0，全τreach≥.1D。ONE固定g整M×τ相对谱误≤1e−6，g/参数/τ不变精化到机器/solver；若干mesh各<5MB并说明严格存在差距。**尚无完整同g闭族**，后时D可变。几何/局部/障碍非完成。
 
-同一闭连通M，全τ C²嵌入/C²拓扑连续，D=diamF0，全O3/平移商δmat≥.3D且同τδE>0，全τreach≥.1D。ONE固定g全M×τ相对谱误≤1e−6，g/参数/τ不变精化到机器/solver；若干mesh各<5MB/列严格存在差距。**尚无合格全闭共同g族。** 真硬片、整环、几何闭球与障碍都非完成。后时D可变。
+## 根/global：两个真实较强负K输入已经区分
 
-## 新主闭球输入：完整常负曲率stadium腰
+整物任务 **47689169043**，唯一trigger73ef4da3708c2e8d07def4a751a3ff19020f55a1。
+源 **dd308d5f3fafb84cd2c58bbaf84a0de3927094b7/94c6e16e2033905fafb7b4ac316fff4a9652067e**：
+scripts/r940_build_two_stronger_entire_negative_curvature_belts_and_their_controlled_return_closed_spheres.py
+cfg317f4fde/6527ae2d，wf4c3f91f4/77fe112b；1024/2048角、384/768推进两独网，实际整场只工件。
+19:31读取J146207457819仍在整场推进；未完成工件不要重触。连续证明已独立完成如下，数值场仍需实际收回。
 
-[整负K带及高roof完整C²球](results/R940-a-complete-periodic-belt-of-constant-negative-curvature-carries-a-large-marked-and-unmarked-motion-between-two-opposed-stadium-axes.md)，d96935fe后更新e4eb8cdd/3ba3651e。
-真实闭平圈曲率半径 $1+22[(1-\tau)\cos^{64}\theta+\tau\sin^{64}\theta]$，共同弧长；初半轴A≈4.40687、B≈1.33846，A−B=3.0684091009。
-整周期Fermi g=$dv^2+\cosh^2(.04v)ds^2$、K=−.0016，|v|≤.30；所有τ实际位置/架/二迹闭。带reach≥.98、初D<9.234164；τ=.95标幅>2.91498864、带δE>.10429757。不是两端独立解。
-源99eb26b8/bd8c0563，run47682881004/J146187741547，art16001113985/13304084B/SHA256 306d54df947598e037a2ae819be3d1a894490bd321927aa0cdd75af4f5091a2c。
+原整个stadium曲率半径1+22[(1−τ)cos^64θ+τsin^64θ]，共同s；真新d=.18/.20，g=dv²+cosh²(dv)ds²、保|v|≤.30整负带（旧d=.04不重）。加权角导解析544b5484/0aabb941：U=(p+q)As,V=(p+q)Bs沿特征的二次梯度完全抵消，p,q≤23d cosh(dv)/sqrt(1−(23d)²sinh²(dv))，故整场延到J=.46。原四宏标A−B>3.06840909保持。
 
-global新高roof真实闭族：凸核心交域 $(\Omega_\tau\ominus .996B_{xz})\times\mathbb R\cap\{x^2+y^2\le3.61^2\}$，显式平滑max再+.996B。真带由j回返补入，全闭C²、reach≥.95、D0<9.252、D1>11.70，δE>1.22且宏足；初弱轴真任路>9.08，越过旧短帽障碍。源6318308e/99bd1706，run47685198633已启动。**两非平盖尚无共同g**，完整公式和余量见正文。
+新q=j² clock：q″/2在.04从1→−1，持.60，再.04从−1→1，回j=.30,j′−1；直降到.06，末.12 j=.06(1−z)^3(1+z)。jmax²=.20464、末y1.34，真C²。凸cap B3.72/R.996。
+根[完整初径](results/R940-the-stronger-stadium-reference-has-an-entire-initial-diameter-between-9.4634552-and-9.4634604.md) c78492b0/f44ff3a8：**9.4634552<D0<9.4634604**。smoothcore真角点√q(0,B,b−R)，q=1−35ε/256，双cap支持下界；全return范数<4.724087，故上下界均为全闭体。必要r>.94634552。
+**全连续证651bab0c/34f41c6c**（原强带正文后3节）：两个d整τ真实support>.997。**d=.18完整全角/phase/y整数证3096盒、3045叶、0余，|κ|≤1.046828544742768223，故整闭reach≥.95>.1D0。** src b948b4e7/2eece99a；原样Node/Python run47692108717/J146216710647、art16004558678/424B/34e21b8d845bec15b99fd3da66c2ee8802103a1088f097b79c231758bdee2d8d。根已独立审计真实特征式、积分角包络和所有覆盖。**d=.20原clock在τ0,y1.2344真S22<−1.05798，结合真D严排题厚度**；只退此literal clock，不退强负带或所有.20。
+**自由帽共同g仍缺。** cap新路径门要求改真实侧壁/顶盖或至少解除一个全材料镜，不能只增加d再保旧镜直母。
 
-### 根：单个非径闭球＋一个旋转度量的真实BVP
+## 负腰给真实无标记终态封口
 
-源 **57576ea743897a3dd5ef87ddbf0ee30742272fa5/a73f0444da165885dd4d0ab2caeca9a492a0d092**：
-scripts/r940_solve_one_entire_nonradial_closed_surface_with_a_common_rotational_metric_and_the_true_periodic_stadium_belt.py
-cfg **c17c79b4/41dba136**：
-computations/20261206-one-entire-nonradial-sphere-with-a-fixed-rotational-metric.json
-wf881ecdde/1824bbda：
-.github/workflows/visible-r940-one-whole-nonradial-radial-metric-sphere-20261206.yml
-唯一trigger **651c413e7eae5c5c51a1dd5a5bf7aff6c8390e3e**；run47685210186/J146195070220已两实际字段完成。
+根 **ddd3ec0a/9289b54c**：
+results/R940-a-complete-common-metric-extension-of-the-negative-curvature-stadium-belt-changes-unmarked-shape-at-all-but-finitely-many-macroscopic-phases.md
+任何完整精确固定g含该负领时，紧Isom群中近恒等者必保负领唯一闭腰geodesic，腰全轨道有限；腰最小空间κ=1/(1+22τ)在τ>.5严格变，故仅有限τ可能全像刚体全等。新D0<9.463461时选(.94,.95)，除有限τ外同τδmat>.3D0且δE>0。不借未同g帽终径或微标记，不套到同像phase/1ppm有限误差。
 
-恢复上述不可变NPZ的negative-whole-circle-0.npz；保全周期腰的真实两jet，接两个完整r2.2平盘。两整盖种子(L,H)=(5.4,2),(6.4,2.8)，147空间系数＋7个R系数，同一真实g=$L^2dt^2+R(t)^2du^2$。33×128全物校正、129×512独立场，r=.975、D目标9.74；含三Gram、真实曲率、全内/外球、必要内球包D。两独立191488点g误.9998766/.642666，κ16930/2.1377，D11.4889/10.4771、球穿，**两实际系数已拒**。记录c06048ef/9957163e；工件16002253181完整hash见note。
-若单个真非径g成功，角相位加环境反旋可生成整族；必须加入真正有限非轴静止盖并付δE，不能拿同像相位或微标记充数。随后固定R系数/g做真实精化。global核有限K变号＋flat内口是否存在延拓刚性；不得以加阶数掩盖结构残差。
+原d=.04整负带+几何高roof球 **28c7d072/fb9257f2**，源99eb26b8/bd8c0563与6318308e/99bd1706；run47685198633/art16001359982：整reach≥.95，D0<9.250976825,D1>11.710219721,δE>1.22962；**只有腰共g**。原源/工件hash见正文。
+根旋转g两整球47685210186实际g误.9998766/.642666、κ16930/2.1377，c06048ef；原两g平盘向外∂sK=−.408706845837／+.051711574978，aaff5be7/ac24b8ef以Gauss映射面积严排所有C²嵌入，非仅有限角频。不得再冻结旧g加密。
 
-## 原真实平移盘仍是独立路线，完整初球已完成
+## cap：原真实平侧成果与其完整闭合障碍
 
-Fλ=Aλ(x)+Bλ(y)，λ∈[.02,1]：
-A′=(√(1−λ²p²),0,λp)，B′=(0,√(1−q²/λ²),q/λ)，
-g=dx²+2pq dxdy+dy²，K=p′q′/(1−p²q²)²。
-p=tanh(.99f),q=(.004/.3)tanh(.3g)；x切3.2、y切.85，各.02层导数1→−.5→0且积分0；域(x/3.3)^128+y^128≤1，整外.98≤s≤1平g，四角真平面。整无限图reach≥1/.991。
-源f063b7d9/c1d3c65a，正式1ec6562f/df3ba7f8：
-results/R940-a-finitely-bending-thick-translation-disk-has-a-complete-flat-outer-annulus-and-four-moving-planar-open-seats.md
-镜h=−1.015，筒轴(0,4.4)、a1.15、半高.20。全λ原硬跨余>.1119328，原四标全刚体商>2.9821382；初D≤9.94046保宏。47670734389/art15995888388全环三Gram≤2.33e−14。真任材six-jets833dab17；不要谱重采后宣称原二jet无误。
+原整帽首速3层FE RMS .09358→.09061→.08866，独网材料校正后主要返带/正round，非零候选；47687088566/held47688938488。旧欧氏邻点伪大误已撤。
+原y1.10rim全时平面则反射凸闭球刚性使帽刚，短返带不足，18fe97c2/359f64da。
 
-[完整保硬C²初U](results/R940-one-complete-smooth-u-shaped-initial-sphere-contains-the-exact-curved-translation-disks-and-cylinder-and-has-a-normal-radius-greater-than-a-tenth-of-its-diameter.md)，9f95f829/e5da1a0b：**D<9.74002，reach≥.97600**，两整个原盘/筒及边界二迹在真开领保留。46448站finite全3e−5薄壳、全部连续rim/2Dhard/外球/内回衬/拓扑已付，不能再称“只有有限站”。art15999382773/15999298584/16000137616/16000018038。
-[整真rim证](results/R940-the-entire-analytic-hard-rim-of-the-u-reference-fits-the-existing-sites-with-a-directed-skin-error-below-0.00001839.md)，549131e4/6ffc5f20：104位整数有向，7168盘段/2048筒段，含节点/权误，ε<1.839e−5；源f3d7fd27/fb8c5cc4，run47679580761/art16000710839。
-[相对C²化](results/R940-a-complete-positive-reach-initial-skin-can-be-smoothed-relatively-to-its-actual-hard-open-patches-with-arbitrarily-small-geometric-loss.md)，832a1148：完整正reach C1,1皮若已有真C²硬开片，可精确保硬平滑，仅任小reach/diam损失，不保证全族g。
-[真两端球δE](results/R940-two-terminal-hard-ball-centers-certify-unmarked-diameter-growth-for-the-complete-unfolding-translation-disk-family.md)，13d07f10：若同硬件全族最终补成，在初D<9.74002下δE>.09186。
+**41e0130b/7c4c77bc**是完整变宽平材侧及统一正K开领的真共g结果：T=(cosψcosθ,sinψ,cosψsinθ),ψ=a sin2θ，rectifying Y=γ(l)+v(B+qT),s=l+vq；g=ds²+dv²。run47688251753/J146204623420，5相Gram≤6.67e−16，末κ1.01736449；全r.94侧球已付；原smoothmax正K圆领真GC/CK周期且C²。**仅局部领，不能因此续成旧整帽**。
+**原平侧正文已6fc12910/74d3dad1纠正闭合范围**：初顶实际两轴路径<3.815，tinyψ侧在τ≥.19已违反；任闭补至少一轴真κ_v>.0374。原.04及两强d对保持两材料镜的完整初g另有flat ruling/初帽整材短路，18eba65e/5cb33974有理源；最终正式双镜论证由cap正推，不推广任非镜C²。
+**实际新tilt .12** 已src4195f7d9/eeba8cd9、唯一trigger1d4c2e6a：将横圆柱轴绕y转.12，保d.18原硬及返，真实新cap初D<9.49559、原.95管保、末D>11.84。低return仍保镜，须先查此分支门；若仍排就真正改初return的非镜g，不能只转外帽称已解锁。
 
-### exact：整个闭rectifying曲侧及镜回程已共平g
+Herglotz净额40d4ec9a/6cbdd255：宏窗原盖必须负加权二形积分>.10689855，小非平侧最多.0178，余片仍须>.08909。原9592d118正圆角已有任务只取结果；不触旧已排的自然return。下一实际自由输入应真正破镜/改初正圆角与roof全材路径，使用新场先核物理门。
 
-[完整闭整流带](results/R940-one-closed-rectifying-material-strip-joins-both-complete-curved-translation-disk-rims-and-their-two-spatial-mirror-returns.md)，48633332/9bbfe148。
-Y(s,ℓ)=C(w)+s(B+uT)，ℓ=w+s u，u=τ/κ；g=ds²+dℓ²，非零主曲率κ(1+u²)/(1+s u′)。真空间small-circle回弧显式闭XYZ/frame，非平面假回圈。
-run47681556968/J146183548883，art16001660112；5相真场g≤1.34e−15、κ≤.985，完整λ控制已定向。**W=.15/H5.89**配旧筒初D∈[9.8797452,9.9047031]，run47682110809/art16000523762；末真弦>11.0513⇒合格闭补δE>.572。宽.55/1.12配旧筒D失败，只保.15。
-旧R1.15在λ≈.8432的单位球真碰撞，不能称unit全球过；README只需r>.990471，故现直接保旧R用r=.991验连续λ/整带，另列新R1.10/unit独立输入。唯一trigger f946c82c；原盘↔曲带5维真接触trigger56feee2f。47685221901/J146195106662实返：136/846/485有向格0余，旧R/.991及新R/unit都过末竖段/receiver；r=.991足.1D。五维原盘↔helix仍有25深限+25队列，唯一续余盒。原盘↔前直片已由整个无限图offset证明f3bea940，不重采格。
-原硬两盘∫K=8asin(Pq*)≈.02653、其余已建带K0，补面必须给整闭Gauss预算；984f8488/ba4738a6给剩余正K面积>12.53r²。全平宽延拓可能被两个非零ruling束在s≈.36碰撞阻挡，正在定量；真正mixed-K整盖仍缺。
+## exact：原硬盘＋完整rectifying带，正在真小球帽输入
 
-## 原quarter闭横环、非平roof输入的准确状态
+原Fλ=Aλ(x)+Bλ(y),λ∈[.02,1]，A′=(sqrt(1−λ²p²),0,λp)，B′=(0,sqrt(1−q²/λ²),q/λ)；g=dx²+2pq dxdy+dy²。p=tanh(.99f),q=(.004/.3)tanh(.3g)，整外.98..1平g、四角真平座。源f063b7d9/c1d3c65a，正式1ec6562f/df3ba7f8；镜h−1.015、原筒轴(0,4.4)/R1.15/半高.20。宏标>2.9821382，D≤9.94046。
 
-新源a55f684f/185ffc2f：四宏标在一整共平g闭柱环，reach≥1.003；原rounded初球D<9.93013、标幅>3.01089864。原末D>17.4635而初帽路<7.498735，原帽g已严排。
-温和soft回程b78806e5/1ea9e554、run47681219456/art16001290689：保初Γ/宏标，所查对标末弦<12.094624、>11.95。完整平行材料纬圈共同g无论如何选仍不能关到极点（708ba29f），仅排该类，非任非平帽。
-完整transverse圆roof初球d838003f/8d613ea6、run47681416974/art16000996677：D<9.95352、reach>.9975，弱点路径>12.9816，八个真实非平共同g舌；大部盖仍未同g。
-五真实柱roof姿全部失败8fe2df32；新capsule初core变成radius3.22＋z段±.2，run47683274732。cap发现**初整真平wall的母线传播**迫额外材料点末弦>11.85而初完整路径<11.55；正做有向核，此排除若成则停止这固定g的任趋零精化。不得继续旧roof盲fit，转新stadium负K腰/高roof或改真正初非平wall。
+**原完整保硬C²初U已成9f95f829/e5da1a0b**：D<9.74002、reach≥.97600，整个两盘/筒及真二迹开领保；46448站+全部连续hard/rim/拓扑均付。根整rim549131e4/6ffc5f20误<1.839e−5，run47679580761/art16000710839，相对C²832a1148已完整。不能把初形缺口列回；还缺全τ共g。13d07f10真两端球若闭补给δE>.09186。
 
-## 已退与纠错
+exact完整闭rectifying带48633332后79edcc9e/f75d8562：C含原整B边、下镜及两空间回弧；Y=C(w)+s(B+uT),ℓ=w+su，g=ds²+dℓ²，κ=κ(1+u²)/(1+su′)。W.15/H5.89配原筒D0≤9.9047031，末真弦>11.0513。**全λ整个硬组＋新带r=.991已accf7f78/54cc44a3严闭**；最后3,732,174分支0余，47685627787/J146196396339/art16002374069。
+纯平宽两ruling束在s<.360566893撞，c56f5fbf；Gauss预算984f8488需新正K面积>12.53r²；任同轴倒谱T真C²整缝必II0，36eee674。两完整自由盘/半球Hermite接环47686100960、47686712810实退27afdfa3，不重复。
 
-三新自由环47673114592曲率/球/直径及谱二迹都失败44506501；原U两无结构校正、旧spindle d638962d停止。exact旧.8平回圈碰真球4fc59a35；51°薄肩aa0a6484固定足残差不趋0。
-法序更正1ce70fc7：先frame[ids][...,2]再[:,js]；旧倾两run/side-Hermite混hard球和D撤，free曲率失败/拓扑门仍有效。原d025及固定材短弦/T闭镜/Bianchi网限制见旧H/open，仅用原量词。
+原R1.05半球的10经线五锚虽闭端，Arb/全λ追查出现侧镜负径及λ≈.07真峰，旧5锚不够；无whole同g结论。整个实际正x图已由完整Seeley领接非平C²盘（纯geometry）e483c734/bc5c57fe，47689310123/J146207895615，1411叶0余，art16003284508/47608B/a5b1e6f8c34e2831849d78b9560b5ff2db776d5c4b9fb8bcbcf3565275406238，D0<9.90511；薄领κ/g未付，不能作全管补面。
+实际改用S=2真浅球帽而非水平半球：α=.54的5锚在全λ中时失败已改α=.26，99相有共同两镜长7.8/6.44和相邻控制角差≤.078，须有向封全λ可行连续支及全角二维面。真正新浅帽/all-R任务唯一c99a09ed；不重两旧Hermite。
+
+## 已退其他输入
+
+原quarter平g整环宏>3.01089864，初长末17.46/原帽短路7.50排；soft回程降指定弦<12.094624。圆roof/capsule初g进一步由平wall ruling迫末两材弦>11.80而初路<11.55/11.45，b8af8722/5829e9bf，47685379028真160位Arb；精确及统一reach的趋0精化均排，停止旧roof拟合。
+旧三自由环/旧spindle/旧U两无结构校正均失败见档。NumPy法序1ce70fc7：先frame[ids][...,2]再[:,js]；旧混hard球/D撤，独立free曲率/拓扑有效。所有否证守原量词；未有通用不可能性。
