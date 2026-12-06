@@ -1,0 +1,8 @@
+{
+  "source_commit": "2e011120067e6dd773838d5106091dcd87af4cfd",
+  "retained_current_manifest": "results/runs/47584571911/extension-1-H060-half0-saved-884-source-blocks-and-current-natural-border/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 13974,
+  "tracked_directory_before_bytes": 199283413,
+  "registry_sha256": "75780fdc46bc8bcd3594ea5caf94011521432d49b52727a0baf000867ae6fa12"
+}

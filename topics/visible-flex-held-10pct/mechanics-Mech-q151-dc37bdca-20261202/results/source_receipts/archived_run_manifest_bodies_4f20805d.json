@@ -7061,6 +7061,14 @@
       "producer_script": "read_remaining_three_own_wall_coarse_histories_for_fine_controls_4f20805d.py"
     },
     {
+      "path": "results/runs/47565662588/extension-1-H010-five-measured-half-fields-original-source-and-material-midpoints/run.json",
+      "bytes": 13974,
+      "sha256": "b74f8ecfb103b5a36b05f17312efa44c5adbd23b0f818e17e47cefc204c21070",
+      "git_blob": "1f7a0a2cf3bd8709a29a9b73fe71138fbc34e8f9",
+      "source_commit": "2e011120067e6dd773838d5106091dcd87af4cfd",
+      "producer_script": "amplitude_H010_five_half_fields_shared_material_midpoints_4f20805d.py"
+    },
+    {
       "path": "results/runs/47565662588/extension-1-a60-release-last-chord-from-actual-middle-well-and-saddle-physical-operators/run.json",
       "bytes": 1659,
       "sha256": "b6b093401fe53c02637033cfa027a126613390a9f0f67ce079c7f909f7d3ae87",
