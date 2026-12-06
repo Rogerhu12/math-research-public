@@ -1,0 +1,8 @@
+{
+  "source_commit": "b6eb002e3e9e287aa7031f68bac0ae601a997f4e",
+  "retained_current_manifest": "results/runs/47561527976/extension-1-a90-M11-actual-neighbor-101-of-two-source-center/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2454,
+  "tracked_directory_before_bytes": 199699053,
+  "registry_sha256": "399cbb60fe562a394417cde8f1336df7dd95faa1b83742a3d91f423a3b868e66"
+}
