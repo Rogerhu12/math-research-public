@@ -1,0 +1,19 @@
+{
+  "q": ".865766",
+  "R": ".4999",
+  "r": ".4997",
+  "H": "2.15",
+  "hole": "1.04",
+  "roll": ".5002",
+  "ramp": ".0005",
+  "precision": 120,
+  "integral_cells": 2048,
+  "initial_depth": 3,
+  "depth_stop": 16,
+  "box_budget": 140000,
+  "seconds": 265,
+  "source_definition": "Both spatial edges share true P(u); upper H+q²cos2u−R Nz, lower f(|P|) with exact positive slope integral. Original top hard and prior angular curvature covers unchanged.",
+  "scope": "All four ordered edge pairs against upper-solid source fan, continuously in both material angles; resumable finite budget, do not infer completion with pending leaves.",
+  "parent_run": 47639639370,
+  "parent_member_sha256": "f5b0615ee85b07181bd544105dfffa8554b150e7f2b0bf035f45dcc384087df4"
+}
