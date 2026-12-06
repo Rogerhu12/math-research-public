@@ -30,3 +30,27 @@ The independent Gauss–Newton steps used 265 scalar shape functions for each of
 The two work and independent terminal errors are .445129 and .447524. The largest measured hard-position residual over all 12 frames is below \(1.1\,10^{-14}\) before the symbolic two-point correction. Positive sampled area and positive determinant of the terminal affine polar part do not certify global embedding. These fields fail the metric and rolling conditions. Moving the complete nose and preserving its actual large displacements removes the previously excluded boundary condition but does not solve the full isometric flex.
 
 Run 47609733297, job 145956418610, source `287a9dc58703edb906aac7e2efd5d4e20a6ce26f`, configuration `1e2e230cfc66da786566df420baa2e81bf9f3aa2`. Artifact 15971205002, 16468669 bytes, SHA-256 `e47ea692af8385d8cecf6472f79086a16e3b0f0804c968449ed84f5f9a9c22a0`. It stores the coefficients, every successful step, both complete arrays of six jets at each time, the two original witness coordinates, the common reference jets and the sampled stationary exterior.
+
+
+## Joint spatial corrections from the measured focal and ordered-contact failures
+
+On five stored frames keep the reference and both prescribed endpoint positions. Enrich the radial spline knots and use all three Cartesian components across the full handle. For a tangent-column matrix \(P\), a true principal direction \(v\) normalized by \(v^TP^TPv=1\), and \(A=\sum v_iv_jY_{ij}\), put \(t=(P^TP)^{-1}P^TA\). With \(II=N\cdot D^2Y\), the fixed-ray first variation of the signed principal curvature is
+\[
+ \delta\kappa=N\cdot(\delta A-\delta P\,t)-2\kappa(Pv)\cdot(\delta P\,v).
+\]
+For an ordered chord \(D=Y_j-Y_i\) and sign \(\sigma\), the squared ball residual is
+\[
+ B=\{2\sigma r\,N_i\cdot D-|D|^2\}/r^2 .
+\]
+Its derivative includes both endpoint changes and \(\delta N_i=-P_i(P_i^TP_i)^{-1}(\delta P_i)^TN_i\). Both signs, all three components of material strain and the true stationary exterior contribute inequalities in a single linear program. Fixed-ray and fixed-chord finite differences checked the full assembled derivatives on each of the five actual inputs; their maximum relative discrepancy, with denominator \(1+|\mathrm{derivative}|\), was below \(7.57\,10^{-9}\).
+
+Two newly shifted angular layouts, with independent radial points in the enlarged spline partition, reevaluated every tried amplitude. The work objective combined the three maximum violations rescaled by their starting magnitudes. At .001, .01 and .08 none of the finite trials lowered that aggregate on the two layouts. Times .32 and 1 accepted four steps apiece. On the independent layout the following values were obtained before and after changing the actual shape.
+
+| Time | Largest relative metric error | Peak absolute curvature | Largest positive squared ball residual |
+|---|---:|---:|---:|
+| .32 | .180723 → .169329 | 12.9751 → 12.1998 | .998332 → .999641 |
+| 1 | .453855 → .423003 | 20.2930 → 14.1513 | .999965 → .999861 |
+
+The curvature and Gram improvements leave definite large rolling failures, and the independent ball residual at .32 increased. Only eight spatial steps were accepted. The updated values at the two material witnesses differed from their saved positions by at most \(7.32\,10^{-12}\) before the exact affine correction stated above. The independent layouts here use different angular points from the first table.
+
+Run 47610258865, job 145958061987. Artifact 15970809169, 7467207 bytes, SHA-256 `86e62c9eaed74b742281237ef037daba9170cf94975f88b992b40b34d4410808`. The ten actual arrays of six Cartesian jets and the two coefficient layers are retained. Source `d558dde384fdc095522eb3e70ea060418c814c2e`.
