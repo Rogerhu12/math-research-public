@@ -1,0 +1,22 @@
+{
+  "name": "contact-H020-soft-free295-from-actual-4096-gradient-and-two-springs",
+  "script": "contact_H020_soft_free295_actual_4096_gradient_and_stationary_field_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H020_soft_free295_actual_4096_gradient_and_stationary_field_4f20805d.json",
+    "--plan-sha256",
+    "91041f3881676ddf5b0bb3f4b550ce40374237a009ddf8fba336ea8527e270bc",
+    "--cache",
+    "{cache}",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "14000",
+    "--minutes",
+    "270"
+  ]
+}

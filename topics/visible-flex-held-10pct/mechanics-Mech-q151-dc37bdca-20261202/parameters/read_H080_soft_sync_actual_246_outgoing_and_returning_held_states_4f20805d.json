@@ -1,0 +1,32 @@
+{
+  "case": "contact-H080-soft-sync-from-232-measured-fields-to-first-return",
+  "archive": {
+    "archive_id": 15976468939,
+    "archive_name": "q151-extension-47615121425-1-contact-H080-soft-sync-from-232-measured-fields-to-first-return",
+    "archive_bytes": 11202717,
+    "archive_sha256": "f0804ca2186991cb168a063ecad7db381b29fc918dbb6b738c1cb6775a79204a",
+    "run_id": 47615121425,
+    "source_commit": "36f9c3625126a901552da587bc98bfba64c6f2a0"
+  },
+  "worker": [
+    "scripts/contact_H040_fixed_free_H080_soft_sync_from_both_actual_232_sources_4f20805d.py",
+    "29d2c663aac84880089b598d26b88f4c1d2bd697cdda09578d37347fef13b18a"
+  ],
+  "registration": [
+    "parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
+    "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5"
+  ],
+  "incoming": [
+    "parameters/contact_H080_soft_sync_232_signed_actual_first_return_4f20805d.json",
+    "865f613e4d9d2ed380b7280ea49f516c108292e96c5a4036206ec2d4273cc691"
+  ],
+  "accepted_19": [
+    "results/contact_H080_soft_sync_206_accepted_first_return_prefix_4f20805d.json",
+    "6b0c6cb70b13bea6e10c240ae41d0bdc03ef67a2241c62eba9b9d43b730bb0f3"
+  ],
+  "held_reader_sha256": "e479e91f2e5114715c1bf8cfbadab2f895ab155d1a66580679cefef65ea59ef9",
+  "producer_job": [
+    "parameters/contact_H080_soft_sync_232_signed_actual_first_return_4f20805d_job.json",
+    "142f290dc9c3336f179394f70aaf30134fae49e9242c58075a100bd363c09b0e"
+  ]
+}

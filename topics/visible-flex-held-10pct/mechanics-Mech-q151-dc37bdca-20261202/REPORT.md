@@ -657,7 +657,7 @@ D150/.6 mm的5°步已从0°到180°并返回0°，73点均通过两源驻点检
 
 5°与2.5°同程比较，H150/.1、.2、.4、.8 mm及D150/.6 mm的三能四峰在72个非零参照下均过2%。H150/.6 mm近零例外见逐量表。细步净圈功绝对值7.46×10⁻¹⁰至1.21×10⁻⁷ J，D150在135°有可量的去返差。[逐量角步与去返](notes/held_and_free_shell_measurement_tables_4f20805d.md#自由方位循环与空间比较)
 
-在原2.5°路径的力矩峰，.1 mm去20°、.8 mm返20°分别为.000428153、.202390 N·m，幅值6.69605、6.68476 mm。两实场从3009增至3045坐标均无须校正；能量、幅、矩及应变峰共18项在位移空间和两源对照中各18/18通过。[同角工程量与相邻误差](results/source_receipts/H010_H080_actual_free_phase_peak_material_comparisons_4f20805d.json) 其他角度仍按本场比较。.1 mm去5°时K57→W1的膜能、中面与外面峰差25.67%、57.12%、4.44%，从原F5到3010坐标的加弦场，膜能仍差4.627%；独立W2场与该加弦场九项全过，膜能与中面绝峰分别差.4682%与.00832%，同场两积分也九项全过。[去5°的同场源与独立位移空间](results/source_receipts/H010_first5_chord_and_low30_checkpoint_H020_five_half_fields_4f20805d.json) 去30°固定方位的3728维切线谱正，撤去方位约束时相位反力+.03892787 N；原3009坐标到联合空间的膜能、内面峰仍差5.764%、4.110%。[逐场空间与固定方位谱](notes/held_and_free_shell_measurement_tables_4f20805d.md#自由方位循环与空间比较)
+在原2.5°路径的力矩峰，.1 mm去20°、.2 mm去160°、.8 mm返20°的驱动矩分别为+.000428153、−.00338150、+.202390 N·m，幅值6.69605、6.70191、6.68476 mm。三个实场从3009增至3045坐标均无须校正；能量、幅、矩及应变峰的两源、位移空间比较各27/27项通过。[.2 mm去160°峰](results/source_receipts/H020_actual_free_phase_torque_peak_material_comparison_4f20805d.json) · [.1与.8 mm峰的同角工程量与误差](results/source_receipts/H010_H080_actual_free_phase_peak_material_comparisons_4f20805d.json) 其他角度仍按本场比较。.1 mm去5°时K57→W1的膜能、中面与外面峰差25.67%、57.12%、4.44%，从原F5到3010坐标的加弦场，膜能仍差4.627%；独立W2场与该加弦场九项全过，膜能与中面绝峰分别差.4682%与.00832%，同场两积分也九项全过。[去5°的同场源与独立位移空间](results/source_receipts/H010_first5_chord_and_low30_checkpoint_H020_five_half_fields_4f20805d.json) 去30°固定方位的3728维切线谱正，撤去方位约束时相位反力+.03892787 N；原3009坐标到联合空间的膜能、内面峰仍差5.764%、4.110%。[逐场空间与固定方位谱](notes/held_and_free_shell_measurement_tables_4f20805d.md#自由方位循环与空间比较)
 
 ### 11.6 新增结果的验收与来源
 

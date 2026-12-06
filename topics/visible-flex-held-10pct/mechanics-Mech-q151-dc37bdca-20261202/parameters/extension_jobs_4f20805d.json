@@ -1,27 +1,75 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "254: accept the completed H080 free270 source/face checks and the already converged H010 phase5 field; measure only six localized displacement directions at the remaining H080 membrane peak.",
+  "purpose": "255: receive actual H080 held history and a60 M11 branches without new integration, correct only the measured H020 4096-source residual, and compare the actual H010 low30 field in nested meridional and material spaces.",
   "jobs": [
     {
-      "name": "contact-H080-soft-free270-two-membrane-windows-six-Cartesian-directions",
-      "script": "contact_H080_soft_free270_two_measured_membrane_windows_4f20805d.py",
+      "name": "read-H080-soft-sync-actual-246-entire-accepted-prefix-and-return",
+      "script": "read_H080_soft_sync_actual_246_outgoing_and_returning_held_states_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_soft_free270_two_measured_membrane_windows_4f20805d.json",
+        "{task}/parameters/read_H080_soft_sync_actual_246_outgoing_and_returning_held_states_4f20805d.json",
         "--plan-sha256",
-        "2e4ea63739355f5d75cfa7a40a2de54fdda22cf619a7abb42f02098f1c1ca89d",
+        "77244326279fd9dc0fc7beb30074db01269a6d4fe6df10cf337938722644776e",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
+      "name": "contact-H020-soft-free295-from-actual-4096-gradient-and-two-springs",
+      "script": "contact_H020_soft_free295_actual_4096_gradient_and_stationary_field_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H020_soft_free295_actual_4096_gradient_and_stationary_field_4f20805d.json",
+        "--plan-sha256",
+        "91041f3881676ddf5b0bb3f4b550ce40374237a009ddf8fba336ea8527e270bc",
+        "--cache",
+        "{cache}",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "14000",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "read-a60-M11-measured-affine-well-saddle-and-original-source-cursors",
+      "script": "read_a60_M11_affine_endpoints_from_measured_original_branches_4f20805d.py",
+      "args": [
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/read_a60_M11_affine_endpoints_from_measured_original_branches_4f20805d.json",
+        "--request-sha",
+        "c7b892b33f1b766703817074beeefabc829884d671c09c6e2ab6dc142c869c06"
+      ]
+    },
+    {
+      "name": "H010-low30-nested-4035-radial-and-material-free-amplitude-response",
+      "script": "amplitude_H010_actual_low30_combined_shoulder_and_phase_response_4f20805d.py",
+      "args": [
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--plan",
+        "parameters/H010_actual_low30_combined_shoulder_and_phase_response_4f20805d.json",
+        "--plan-sha",
+        "8197ccb89a1ee16acc0bee96faf76b6f587a11be3216f4e50b34eada0fc7746b",
         "--minutes",
-        "270",
-        "--tile-rings",
-        "2",
-        "--kernel-cache-mib",
-        "14000"
+        "265",
+        "--max-steps",
+        "120"
       ]
     }
   ]

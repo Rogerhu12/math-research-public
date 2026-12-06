@@ -1,0 +1,36 @@
+{
+  "plan_path": "parameters/contact_H020_soft_free295_actual_4096_gradient_and_stationary_field_4f20805d.json",
+  "study": "H.2 compliant/free outgoing 295 degrees, measured G5/4096 projected gradient, original 1931-dimensional correction",
+  "original_plan": [
+    "parameters/contact_H020_K36_membrane_window_measured_source2048_4f20805d.json",
+    "8838cf8c1fa9b0cb4151c03653e07607ea3f1c5ecc7660040d627df84ebc8375"
+  ],
+  "archive": {
+    "archive_id": 15976309106,
+    "archive_name": "q151-extension-47600992866-1-contact-H020-soft-free-295-1931-finish-independent4096-from-terminal-arrays",
+    "archive_bytes": 146358,
+    "archive_sha256": "e196d0263fa15e3db740f3f7dd0936d58a0affb04c98658fd5558ebccfcc3854",
+    "run_id": 47600992866,
+    "source_commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca"
+  },
+  "members": {
+    "failure_small.json": "c087b235c51c2f2c13265231b02d8c6c6ed4f6525f203dff5690bb79ef92c300",
+    "field/independent/g3t2048/reference_arrays/shell_gradient.npz": "cacb3c8805c99548d7e4ffcfabd06e9d204572e3cb47eeb16a403dcf49c4d1c8",
+    "field/independent/g5t4096/reference_arrays/shell_gradient.npz": "a47944ecb0d1521b6e2fdf0a04d53fb2975a3e3d5c6fc67d7881adefdc42cb95",
+    "field/progress.json": "7a7246ae53f3bd8e5b1b2659535f75713a05cd9a49ac02d5578376ff24032fec",
+    "field/reference_arrays/contact_gradient.npz": "efff31ad0ad477b1f6803ab1c17d86f17763f723afae27e666a7d9ece3c1122d",
+    "field/reference_arrays/contact_travel_gradient.npz": "9005e71262124eac119373ad08519efb192322caa0abc5725f77b87812fc5ec3",
+    "field/reference_arrays/projected_total.npz": "13c7ad89f13752cab5f2a7984cdba823191dbce0adf958f0ad1d361199ce4c61",
+    "field/reference_arrays/shell_gradient.npz": "247d4a179cde53f0de4c8c0a90add5b13a6edd9db410cec842a45f49ca6f6238",
+    "field/reference_arrays/spring_gradient.npz": "c4488d633c6704528756721a4f76898281c0e9968b367ab64d830ffe1a30b7cc",
+    "field/states/b9ae2507cf9e6aa3e2ba524f0e7dc238425d2294735f41eff312c3c7f333318d.npz": "b9ae2507cf9e6aa3e2ba524f0e7dc238425d2294735f41eff312c3c7f333318d",
+    "field/terminal.json": "11578960a418a6deee087c2c1713d367456d199a2e846d9ef85ede361cc85a04"
+  },
+  "operators": {
+    "scripts/contact_H020_soft_free295_actual_4096_gradient_and_stationary_field_4f20805d.py": "339b90aa91a221afc2dfc1fe49f6fe63a31e25c35c9fd3c77983e5ea5ad85dbf",
+    "scripts/contact_H020_K36_membrane_stationary_4f20805d.py": "b181b4d4e92967f94ed1f8e2eb04f997c3d1196877aa9659964dc4d100def05d",
+    "scripts/contact_H020_K36_membrane_window_measured_source2048_4f20805d.py": "5b10fd5047e2b0bc521b14a8a5b5b186b22506c05bcd9f03fe38a0701a7bfad5",
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+    "scripts/contact_H040_soft_free270_three_measured_peaks_next_displacement_space_4f20805d.py": "343c58985ea2511c843e3e77e2fe8f77e38931a83f8726e261b44f8573de647d"
+  }
+}
