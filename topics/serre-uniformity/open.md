@@ -2,6 +2,8 @@
 
 ## 全局剩余缺口（Astra-serre-272e3495-20261206）
 
+- **R1974：原 CM 全导子共同根的 Brandt 模与有限判据**：[R1974](results/R1974-common-CM-conductor-roots-and-finite-Brandt-module-test.md)：固定R1970的实际M、f₀及原二进型，对全部f=f₀m、(m,2p)=1，原有符号CM检验的共同根准确等价同一个实际超奇标记点的整Hecke循环模被低导子值向量消去。唯一尖处规范值1付清函数范数常数；真上升链给首项系数1的全导子递推，坏导子素只需两个种子及2r阶整递推。真四元数同源格、保二标记的三个子格及W|C_g|上的Sturm界给可终止的有限判据，保留自同构2、3部；失败时回收一条真实违反导子。未证所有原点在某个M上的评价必非零。
+
 - **R1973：原低曲线整座反圆分塔的普通 Selmer、单一严格参数及有限 Sha 双循环**：[R1973](results/R1973-original-elliptic-Selmer-tower-and-single-strict-parameter.md)：同一原E₄^(−p)在每个实际F_n的普通p-Selmer对真自伴U恰1+z个Jordan块；有限Sha商在z=0时全零，在非零时恰两个同构Zp[U]循环模。首层Sel维1恰原z=0，也恰原曲线在F₁仍秩一且p-Sha零。整塔有单一d∈N∪{∞}，strict维min(d,pⁿ)、relaxed维pⁿ+min(d,pⁿ)，普通残余塔对偶准确k[[T]]⊕k[[T]]/(T^d)；d=0恰指定原槽零。真当地控制、全塔Honda总范数趋零和有限CT商均付，未证所有原p的d=0。
 
 - **R1972：原 Gaussian 四标记真轨、单椭圆投影及绝对主化判据**：[R1972](results/R1972-original-gaussian-four-marked-traces-and-principal-divisor-test.md)：在同一实际Δ与中央二扭c=Δ/c₆上，属五四标记曲线有三个E1728、两个E54000真商；固定挠消子24、同源核消子8，故原反轨类挠性等价192倍主化。匹配Gaussian完整CM轨的五投影准确缩成一个真椭圆点；可构造无限匹配导子使完整反轨已主化。但完整原A₄纤维函数在每条完整CM轨的范数严格为1，且这种抵消在全CM标记复合域后仍在。原2进型、实际四次域、非最大序最佳嵌入及准典范细参数均付；不将完整轨主化误作异常素数排除。
