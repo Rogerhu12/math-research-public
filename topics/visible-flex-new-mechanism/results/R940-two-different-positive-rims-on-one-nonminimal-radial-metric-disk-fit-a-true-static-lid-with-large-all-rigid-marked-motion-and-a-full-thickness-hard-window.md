@@ -58,3 +58,51 @@ This is concave in \(c\). At the two bounding values its half exceeds \(A\) by a
 An initial high upper mark and an opposing fixed point on the lower bottom disk give \(8r\ge|d-rv|\) for \(r=D_0/10\), with \(d\) their chord and \(v\) their normal difference. Solving that quadratic yields the necessary radii in the table. At the terminal time the high mark is on the negative \(y\)-axis. The static bottom disk supplies the point at \(y=\ell+c_L,\ z=-2g_L-e_L\). The two inward-ball centers and their radii yield both terminal diameter estimates in the table. At the recorded lower support width these numerical intervals by themselves do not separate the diameters of two completed ends.
 
 The finite search compared 28 configurations from seven independent physical disk fields, two positive-curvature exits and both vertical reflections. Job 146101762206 in run 47655791574 returned the two positive configurations in artifact 15990500956, 9,507 bytes, SHA256 4e561eb462e1ce6cb5f7a86b8b7606a64b740c1f06ea1435e5deaca73fb4c825. The eight angular subjobs per case in run 47656313656 supplied the directed continuous hard covers. Run 47656599635, job 146104350243, supplied the two independent marked and terminal-diameter certificates in artifact 15990945684, 1,102 bytes, SHA256 c3cda150171219eec5494e240f80408c20dbd90340ec9ca558540b5b79f94da1. The same-disk two-sided internal tube and the construction of the remaining closed bridge are separate requirements. [Physical search](../scripts/r940_fit_a_true_static_rounded_lid_and_the_full_rotation_quotient_to_seven_new_radial_metric_disks_past_their_first_zero_of_gaussian_curvature.py) · [Full disk and lid verifier](../scripts/r940_certify_the_entire_two_physical_positive_rim_disks_against_their_static_lids_from_an_enclosed_radial_rotation_transport.py) · [Marked and endpoint verifier](../scripts/r940_certify_the_full_rigid_quotient_marked_motion_and_the_required_radius_of_two_new_positive_exit_disks_and_true_fixed_lids.py)
+
+
+## Changed static supports and two actual off-axis receiving annuli
+
+Increase only the positive-\(y\) support distance of the static lower footprint to \(c_L=.56\) in the first configuration and .42 in the second. The opening and both upper disks retain the parameters in the first table. These two physical changes now give an unmarked endpoint diameter separation for any completion whose initial diameter is at most ten. They also allow explicit conical receiving annuli whose position forces longer initial material paths from every upper point to every lower point.
+
+Let \(e=(0,\cos\theta,\sin\theta),\ f=(-1,0,0),\ g=(0,-\sin\theta,\cos\theta)\), \(C=he+yf+zg\) and \(U(u)=f\cos u+g\sin u\). On the strip \(|\sigma|\le.01\) use
+\[
+  Y=C+(b+\sigma\sin\gamma)U-\sigma\cos\gamma\,e,\quad
+  N_Y=\cos\gamma\,U+\sin\gamma\,e .
+\]
+
+| Upper cut | \(c_L\) | \(\theta\) | \(h,y,z\) | \(b,\gamma\) |
+|---|---:|---:|---|---|
+| Shorter | .56 | \(22^\circ\) | \(5.59,\ .086,\ .459\) | \(1.09,\ .06\) |
+| Full | .42 | \(32^\circ\) | \(5.486,\ .243,\ -.621\) | \(1.096,\ .0042\) |
+
+Both full annuli satisfy \((b-.01|\sin\gamma|)^2>1+\sin^2\gamma\). Their ordinary two-sided same-piece rolling follows from the exact cone chord and normal identity in the [off-axis receiving collar proof](R940-four-off-axis-conical-receiving-collars-satisfy-the-whole-hard-ball-and-diameter-budgets-and-lengthen-all-cross-material-chords.md). The following directed bounds include the whole hard upper disk, the entire stationary lid and the finite-width indicated collar. The first upper/lower entry applies throughout the disk phase. The two receiving-annulus comparisons and the diameter upper bound concern the starting configuration.
+
+| Directed bound | Shorter cut | Full cut |
+|---|---:|---:|
+| Six signed upper/lower tests, least margin at unit reach | >.067816 | >.048603 |
+| Upper to receiving annulus, least of six signed margins | >.144473 | >.155597 |
+| Static lid to receiving annulus, least of six signed margins | >.172414 | >.190606 |
+| Upper/lower ordinary distance throughout the phase | >2.531870 | >2.493407 |
+| Diameter of all three starting components and all their inward unit balls | <9.968873 | <9.972089 |
+| Endpoint marked lower bound retained | >3.0734404 | >3.1146578 |
+
+A lower signed point with offset \(j=0,\pm1\) is either on the flat bottom at height \(-2g_L-e_L-j\), or has horizontal radius at least \(a\) and height at most \(j\). The upper annulus gives the first radius directly. On each rounded rim \(w\ge r_s\sin\alpha\), hence \(h_{\rm support}+w+j\sin\alpha\ge\ell\). Also the loss of height is at least \(r_s(1-\cos\alpha)\) from the upper plane. These arguments include the short vertical and reflected lower portions. This gives an upper/lower comparison independent of the widened support. For the initial diameter, the exact maximum of the two distances of an upper center \(Z_h\) to \(0\) and \(c_Le_y\) retains the genuine azimuth in the enclosing lower capsule. The cap-to-collar tests use the minimum or maximum distance from the upper signed point to the actual signed circle, charging another .01 for its finite width. The outer cap-to-lid diameter is the controlling one in both cases. The smaller and larger computations tested 3,534,336 and 3,566,592 reflected material cells, with no unresolved signed tests. The lower cone calculation encloses the continuous circle in 1,024 directed angle intervals per case.
+
+At the final time take the same actual pair on the negative and positive \(y\)-axes as before. For a completion with initial diameter at most ten its necessary radius \(r=D_0/10\) lies between .99 and one. The previous initial two-ball witnesses still belong to the enlarged hard set. Their earlier terminal lower bounds \(D_{\rm old}=9.92735,9.94863\) continue to hold at the required radius by nesting. The horizontal distance between the earlier inward-ball centers is at least \(b_0=3.96,3.985\) in the two cases, using the true upper axial radius, the lower support \(\ell+.035\), and \(|r\sin\alpha|\le1\). Enlarging the positive-\(y\) support increases this component by \(\Delta=.525,.385\) with no change in the vertical difference. Thus the new terminal diameter is at least
+\[
+ 2r+\sqrt{(D_{\rm old}-2r)^2+2b_0\Delta+\Delta^2}.
+\]
+This expression is increasing in \(r\). Substitution of \(r=.99\) and squaring gives \(D_1>10.20155,10.14797\). Every completed pair with \(D_0\le10\) and the required reach consequently has \(\delta_E\ge(D_1-D_0)/2>.10077,.07398\) respectively. This uses a change in the actual endpoint diameters and is invariant under the entire rigid group.
+
+### Every upper/lower material pair throughout the phase
+
+Every point on the receiving strip lies beyond \(e\cdot x=h-.01\). If the middle circle separates the two hard pieces in a completion, every connecting material path crosses this plane. Let \(P_0\) be the initial upper point, \(P^*\) its reflection in that plane, and \(Q\) any actual lower material point. The initial intrinsic distance between those marks is at least \(|P^*-Q|\). The new verifier proves
+\[
+ \begin{array}{ll}
+ |P^*-Q|^2-|P_t-Q|^2>.0005277 &\text{for the shorter cut},\\
+ |P^*-Q|^2-|P_t-Q|^2>.00009124 &\text{for the full cut}
+ \end{array}
+\]
+uniformly in \(P,Q,t\). For a fixed upper radius and \(u\), the initial and terminal local vectors use \(u\) and \(v=u+t\), with \(v\) reduced modulo \(\pi\) by the real half-turn symmetry. Expressing both physical vectors in the basis at \(u\) retains this dephasing exactly. The difference of squared distances is affine in \(Q\), so the entire lower component enters via the directional support of its enclosing capsule. Directed estimates for that support are valid for every lower material point and every phase.
+
+Run 47657411198 stores eight reusable disk sectors. Each integer ball of scale \(10^{-7}\) encloses the actual unscaled position or normal on its entire radial cell at the central polar angle; \(P_{\max}\Delta u\) and \(B P_{\max}\Delta u\) give the additional world-coordinate charges. For positions expressed in a moving polar basis the verifier also pays the rotation of the horizontal position vector. Run 47657631230 uses all eight sectors on each of the changed lids and annuli. Run 47657807653 bounds the true phase comparison in \((P,u,v)\). Its shorter case visited 20,946 boxes and accepted 12,556 leaves; 4,061 leaves were wholly outside the admissible relation \(v=u+t\bmod\pi\). The full case visited 27,070 boxes and accepted 15,568 leaves, with 4,111 exterior leaves. Exact integer parameter volumes of 2,714,370,048 and 2,739,142,656 cells were accounted for, leaving zero open volume. These inequalities remove this specific short-path obstruction for a hypothetical sphere joined through the stated separator. They do not construct either joining annulus. [Certified coordinate source](../scripts/r940_save_the_validated_radial_disk_coordinates_and_local_normals_for_independent_one_sided_receiving_collar_and_full_phase_certificates.py) · [New complete signed checks](../scripts/r940_certify_two_widened_true_lids_and_two_complete_one_sided_receiving_annuli_against_each_entire_positive_exit_disk.py) · [Complete phase proof](../scripts/r940_enclose_every_continuous_material_phase_at_the_two_positive_exits_by_reflecting_beyond_the_off_axis_conical_throats_and_using_the_whole_lid_support.py)
