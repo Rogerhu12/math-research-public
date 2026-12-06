@@ -1,0 +1,41 @@
+{
+  "schema": "sixteen_grip_load_bounds_with_actual_528_controls_4f20805d",
+  "previous_total": 525,
+  "measured_total": 528,
+  "histories": [
+    {
+      "key": "H020_fixed_free",
+      "case": "0.2/fixed/free_yaw"
+    },
+    {
+      "key": "H020_soft_free",
+      "case": "0.2/compliant/free_yaw"
+    }
+  ],
+  "sources": {
+    "prior": {
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_525_controls_4f20805d.json",
+      "ref": "d3a4fee38c2fb2a835cae4cbdb48696ab151b7ad",
+      "bytes": 36370,
+      "sha256": "9bb635c37e6dfb5b5e2348b19f598e5cf9fb1fffdf4c1f32c8796bc52468c6f6"
+    },
+    "formal": {
+      "path": "results/source_receipts/contact_H020_two_free_yaw_248_measured_loads_through_85_4f20805d.json",
+      "ref": "3e9b6382a9af4bd58107bbb1a5560f8d8a4c1879",
+      "bytes": 24354,
+      "sha256": "4b14898eebd91156532d0f570789545031a23772ceb47442517b3ac60a55c570"
+    },
+    "H020_fixed_free": {
+      "path": "results/runs/47642926247/extension-1-read-H020-two-free-yaw-248-actual-paths-and-numerical-stops/output/H020_fixed_free_signed_path.json",
+      "ref": "053cc71426e3f45856137cf3940952c11e8f0fb7",
+      "bytes": 11067,
+      "sha256": "55d3727db22d5fba0baabf99c617e01d583b92b033e6b7d0c8d2e9a6aa02aa78"
+    },
+    "H020_soft_free": {
+      "path": "results/runs/47642926247/extension-1-read-H020-two-free-yaw-248-actual-paths-and-numerical-stops/output/H020_soft_free_signed_path.json",
+      "ref": "053cc71426e3f45856137cf3940952c11e8f0fb7",
+      "bytes": 10336,
+      "sha256": "2d4b20668864fcfcac87e361b658029bc85da2301a293875964d8fec267eb430"
+    }
+  }
+}
