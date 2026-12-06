@@ -1,0 +1,8 @@
+{
+  "source_commit": "e1890a75813518ca227fbd053e408dc18aa3f8fb",
+  "retained_current_manifest": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2571,
+  "tracked_directory_before_bytes": 199914921,
+  "registry_sha256": "cad5b0f8889ed6451e79b3338cd08064be4b80356e5f87bc98bc3a09fd5fef44"
+}
