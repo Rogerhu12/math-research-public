@@ -345,3 +345,4 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 - 47589789022原51826点全锥Arb128后，真早α1收 .10733→.10118；完整四阶段全部八正锚d45022a8，正式4120cf3c；支持诊断不重几何，硬边4.15ppm提示需不同控制。
 - 有限G/双κ环境2jet定理39269e11经exact独审；root反向核47590606195全时闭球法管，6190叶/体积1/余0，reach≥.4824、δE>.003379；幅及17.204ppm未过，继续。
 - 实际00:58两库pull及规则逐项核，QUEUE仅他题日期；H已归档3415c524再更新224c53ab，open接原物真修正、新球全域谱与不同phase输入。
+- 2026-12-06 01:38 UTC [长柄四硬件全τ双球与真材标](results/R940-a-long-axisymmetric-insert-can-be-certified-on-its-whole-meridian-before-filling-the-remaining-rotational-metric-annulus.md)经47593763003全过；[正径双频中央谱与非共振行程](results/R940-a-positive-radial-profile-has-exact-second-and-third-angular-central-kernels-a-diophantine-travel-angle-and-a-gap-at-every-other-frequency.md)正式。全环接帽仍待。
