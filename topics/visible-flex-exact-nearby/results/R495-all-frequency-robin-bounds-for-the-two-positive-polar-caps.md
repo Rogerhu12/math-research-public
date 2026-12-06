@@ -11,6 +11,17 @@ These inequalities cover the constant, low and arbitrarily high angular modes an
 
 There is a second, conditional conclusion for the same scalar. If $|F|\le1/600$ on both positive pieces of the explicit trial, these supersolutions can be chosen on the whole positive caps up to their turning circles with $f>.28$ and $f>.08$, respectively. After division by $f$ and subtraction of its boundary conormal, the true turning-boundary operator is sandwiched between the free- and fixed-far-boundary operators of the positive collar of length $.24$. This is a statement on quadratic forms before Fourier projection. The numerical angular interaction of this collar with the negative band remains a separate question.
 
+## The phase-corrected 7232-node scalar
+
+For the degree-96 scalar with state SHA-256 `27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203`, the same whole-cap construction holds unconditionally. The two metric controls are $\eta=4.061398403453756\,10^{-6}$ and $\lambda_m=6.581255954053919\,10^{-7}$. The [joint interval receipt](../notes/2026-12-06-e68bc6c3-R487-continuous-physical-residual-receipt.json) identifies its physical clock hash, the Riccati proof on both caps, and an independent interval proof on all 11,906 closed radial cells and all angles that $|F|<1.885\,10^{-9}<1/600$. The genuine R484 polar inputs at the two ends satisfy the complete angular norm bounds stated below. The following outward bounds apply up to the actual turning curves in the original material measure $d\theta$.
+
+| Region | Lower bound on $f$ | Upper bound on $z=-d(\log f)/dt$ toward the turn | Upper bound on $d_a=-B_{tt}W^{-3/2}$ on the positive trial piece | Whole-cap lower bound on $\Lambda$ |
+| --- | ---: | ---: | ---: | ---: |
+| South | $.40214326728$ | $1.27551544394$ | $1.347590$ | $-1.720 I$ |
+| North | $.23261053485$ | $3.04280989653$ | $.459476$ | $-1.399 I$ |
+
+Here $f=1$ at the small polar cut. The caps satisfy the correct conormal interface inequality because the shell coefficient there exceeds $.06$, while the regular R484 side obeys the polar bounds below. The Riccati checks used 2,212 and 5,201 subintervals, respectively. In each case $-d_a z$ gives the displayed boundary multiplication lower bound. The full complementary and Cayley estimates below therefore apply to this final scalar with these actual supersolutions. The complete endpoint conormal of a solution and the conormal of a prescribed scalar trial are separate quantities.
+
 ## The scalar comparison equation
 
 Write $g=w^2(d\tau^2+d\theta^2)$, $u=w_\tau/w$, $k=w^2K$, $B=\nabla_g^2 v-g$, $W=2v-|dv|_g^2$ and $F=\det_g B-KW$. Subscripts $ss,tt,st$ on $B$ denote the orthonormal meridian, parallel and mixed entries. Set $p=v_\tau$ and $V_3=2K+3F/W$. The fixed-type correction changes only the angular part of the divergence form. For any radial function $y$ its contribution vanishes exactly, and
@@ -88,6 +99,26 @@ $
  = f(t)G(t)+\int_t^L f'(s)G(s)\,ds .
 $
 The endpoint term at $L$ vanishes since $z(L)=0$. This proves (1). The formula for $G$ uses first radial derivatives of the trial and no radial derivatives of $a,c,q$.
+
+The same field controls the complete conormal. Write $B_f=-a(0)f'(0)$ for the boundary multiplier and $\widehat\lambda(h)=-p(0)+B_f h$. If $\delta(h)^2$ denotes the right side of (1), then for every test trace $g$,
+$
+ |\langle g,\Lambda h-\widehat\lambda(h)\rangle|
+ \le\delta(h)\,\langle g,(\Lambda-B_f)g\rangle^{1/2}. \tag{2}
+$
+Indeed let $Y_g$ be the exact transformed extension of $g$. Its weak equation allows the extension $z/f$ of $h$ in place of the true one when pairing with $Y_g$. Subtracting the dual identity leaves exactly $\int (a_fy_t-p)\overline{(Y_g)_t}$. The full-cap ground-state identity bounds the $a_f$-weighted norm of $(Y_g)_t$ by the right-hand energy of $g$. This argument puts no restriction on the angular spectrum of $g$. At the near boundary
+$\widehat\lambda(h)=-a(0)z_t(0)+G(0)+\int_0^L f'(s)G(s)\,ds$.
+
+Here is a bounded Hilbert-space port for (2). Take a strictly positive reference trace operator $T$ with form domain $H^{1/3}$, for example a positive multiple of $\langle D_\phi\rangle^{2/3}$. Transport its form and all conormals in the same boundary measure. Set $B=\Lambda-B_f\ge0$, $A=T^{-1/2}BT^{-1/2}$ and $\mathcal R=(A-iI)(A+iI)^{-1}$. This reflection is unitary on $L^2$ by self-adjointness. Write $\widehat B(h)=\widehat\lambda(h)-B_f h$, and form the complete trial input and output
+$
+ i_h=T^{-1/2}(\widehat B(h)+iTh),\qquad
+ o_h=T^{-1/2}(\widehat B(h)-iTh).
+$
+Then
+$
+ \|o_h-\mathcal R i_h\|_2\le\sqrt2\,\delta(h),\qquad
+ \|\mathcal R e-o_h\|_2\le\|e-i_h\|_2+\sqrt2\,\delta(h) . \tag{3}
+$
+To see this, (2) represents $T^{-1/2}(\widehat B(h)-Bh)$ as $A^{1/2}\xi$ in the form dual, with $\|\xi\|_2\le\delta(h)$. This is the Riesz representation on the closure of the range of $A^{1/2}$ and permits a kernel. The discrepancy in (3) is $(I-\mathcal R)A^{1/2}\xi$. The spectral bound is $\sup_{x\ge0}2\sqrt{x}/|x+i|=\sqrt2$. Thus an explicitly tested incoming mode can have an enclosure on its **entire** reflected angular output. Coupling this port to a physical negative-band flux must retain $B_f$ and the chosen $T$.
 
 For a coarser bound, assume $|f'/f|\le S$ and $0<m\le a\le M$ on the chosen active collar. The right side of (1) is at most
 $
