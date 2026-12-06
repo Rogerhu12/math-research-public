@@ -1,0 +1,14 @@
+# Eight physical corrections on the two middle spindle frames
+
+Run 47584746805, job 145877050280, used the 475680 actual initial metric and six retained coordinate layouts per frame. The two native layouts, the two first-stage material layouts and the two third-stage material layouts sampled the same moving physical surface at fresh and retained sets of points. The reference arrays stayed fixed. The computation used 1102.967074277 seconds after imports and 1103.806007826 seconds including imports.
+
+| Time index | Accepted radii, in order | Accepted amplitudes | Largest absolute principal curvature before | Largest after | Largest final ordered-ball violation among six layouts and two merged clouds |
+|---|---|---|---:|---:|---:|
+| 5 | .132, .132, .132, .079 | .65, .07, .025, .36 | 2.907842579197 | 2.865464092564 | +.000042002383 |
+| 6 | .079, .132, .132, .132 | 1, .16, 1, 1 | 2.929327469891 | 2.836867920424 | −.000002107352 |
+
+Each accepted step used disjoint spatial balls. On each of them the retained fields have a common axis and a constant, two first-degree and three second-degree potentials. The compact field, full Cartesian two-jet, oriented normals, both actual principal curvatures, marked metric and both ordered normal-ball signs were evaluated at the trial amplitude. Each accepted step retained every full material and mesh layout. With the finer third-stage material layout, the two integrated relative half-surface area readings and the whole closed mesh area ratio minus one were respectively (.000794885,.000610092,.000829544) at index 5 and (.001677848,.001673810,.001619230) at index 6. With the original six finite meshes the largest closed CR/P1 comparison was 1.009484 and 1.012591 respectively.
+
+The target radius is .356055. Both frames still had a sampled principal curvature greater than its reciprocal. At time 5 there was also a strictly positive floating-point ordered-ball violation on the combined fine cloud, which was present before the final step. The recorded improvements concern the retained sample sets; a common material metric with a uniform one-part-per-million error and a full time-dependent normal tube remain open.
+
+The return is artifact 15960268522, 995832304 bytes, SHA-256 9f6ed244a4581d56948d0010aad08ec86ae071fa32709aead9ff12abc6d7d5c7. The eight coefficients are `accepted-physical-focal-{5,6}-{0,1,2,3}.npz`. The last Cartesian and closed mesh arrays are `physical-focal-world-{5,6}-3-{0..5}.npz` and `physical-focal-mesh-{5,6}-3-{0..5}.npz`. The original source blob is c0d494def227970f6204d13c99a62ce9104f466b. The all-time replay source is d0363423ff48f191b08d9fff31a7c5fb7cec33eb with compact configuration 3e04bc8a7577bf18f3fbc5db6114dca4c1ed7c93. The independent fourth material layout subsequently reported a larger peak on its own parameter set of the earlier surface; that point enters the next physical model.
