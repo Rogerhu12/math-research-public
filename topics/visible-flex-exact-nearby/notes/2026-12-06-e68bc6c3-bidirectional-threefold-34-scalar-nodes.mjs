@@ -2,8 +2,8 @@
  * Decode the three physical cos(3j theta) scalar jets at every one of the 539
  * nodal material rings. The array node[i][j] is [v_j,(v_tau)_j,(v_tautau)_j].
  */
-export function decodeScalarNodes(parts){
- const count=539,modes=129,nodes=Array.from({length:count},()=>Array.from({length:modes},()=>[0,0,0]));
+export function decodeScalarNodes(parts,count=539){
+ const modes=129,nodes=Array.from({length:count},()=>Array.from({length:modes},()=>[0,0,0]));
  const seen=Array.from({length:3},()=>new Uint8Array(count));
  for(const p of parts){
    const column=['v','vt','vtt'].indexOf(p.quantity);
