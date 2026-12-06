@@ -1,0 +1,283 @@
+{
+  "archive": {
+    "run_id": 47634156030,
+    "job_id": 146034923256,
+    "source_commit": "61f96f63686914464fbe6ba0177334e9c2bed934",
+    "archive_id": 15984941219,
+    "archive_name": "q151-extension-47634156030-1-H010-fixed-zero-ten-actual-intermediate-material-responses",
+    "archive_bytes": 217091964,
+    "archive_sha256": "8e4f943df357f819915c6d830ae2cf86703e2d61da6cc8f8a4c472efa0822e3a"
+  },
+  "sources": {
+    "manifest": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/run.json",
+      "bytes": 67078,
+      "sha256": "427e14458aa58f044a6e198251748946af5cb814f0615f6d3908530cfa4b344f"
+    },
+    "identity": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/intermediate_identity.json",
+      "bytes": 5835,
+      "sha256": "405e72cf7b704eae2a28d2f44aa37aba9a0af95b6a28b902a5c37a5fc1338a98"
+    },
+    "summary": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/H010_fixed0_actual_intermediate_material_responses.json",
+      "bytes": 7912,
+      "sha256": "be7a6eb83a413e780b8cdd5c324d46e08a63673d292ed698ae634b3d0f203472"
+    },
+    "physical": {
+      "ref": "61f96f63686914464fbe6ba0177334e9c2bed934",
+      "path": "parameters/H010_fixed0_ten_actual_intermediate_material_comparisons_4f20805d.json",
+      "bytes": 2374,
+      "sha256": "72faea3c564e65a07f869fb7cd7f1dd789701b8c15f93d886f558584e223d634"
+    },
+    "index": {
+      "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+      "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/original_material_control_index.json",
+      "bytes": 12886,
+      "sha256": "0cd520ab1db8cb9318104aa725ab96019b8f02c5af7fffeebdaac362fab13698"
+    },
+    "comparison1": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i01/actual_intermediate_comparisons.json",
+      "bytes": 13059,
+      "sha256": "11efdea461ca459b5d7472d19bc000f63f15443d46255be2808d9650427f62a1"
+    },
+    "middle1": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i01/material_midpoint_responses.json",
+      "bytes": 16994,
+      "sha256": "8044ac018252f3897ac9e371b39d6c4800897762fbb288d04e4ecd8169acbf91"
+    },
+    "start1": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i01/original_embedded_state.json",
+      "bytes": 8625,
+      "sha256": "8e928f1014270b4b06268641799ba2e90f647ba1c68baae36d3cdadcea39dcee"
+    },
+    "fine1": {
+      "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+      "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/control_01.json",
+      "bytes": 6407,
+      "sha256": "95a7c7dffa73f8e68fb9e22b56a5cd02e0e44e91a216637f6303e237b2de0503"
+    },
+    "comparison2": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i02/actual_intermediate_comparisons.json",
+      "bytes": 13006,
+      "sha256": "17b353282b86fc18986c3c881fa2304df3aeafbcfcbae32ca17b3300e121a5e9"
+    },
+    "middle2": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i02/material_midpoint_responses.json",
+      "bytes": 16933,
+      "sha256": "e72bddcdd8c24df0c7e79f22f95b15dd7694f1a719a5c913cacb3bf4a4359f9c"
+    },
+    "start2": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i02/original_embedded_state.json",
+      "bytes": 8615,
+      "sha256": "727825a0ec5efdc1c3e78347f4e97aa63938d9c6709aeca844db5ab84fc90ff3"
+    },
+    "fine2": {
+      "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+      "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/control_02.json",
+      "bytes": 6372,
+      "sha256": "54993a66bd1a396e06db259afebc55381ced88fe170f01bb0237964706cbcb86"
+    },
+    "comparison3": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i03/actual_intermediate_comparisons.json",
+      "bytes": 13238,
+      "sha256": "cb6c5a7050967fee81e3a0212e9b608fb6c7a355bfdd85b089e7c09b6d6d726b"
+    },
+    "middle3": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i03/material_midpoint_responses.json",
+      "bytes": 17076,
+      "sha256": "67887e469296b5cf0ebd60a308b0106bbb9c997f9d66cbdb29e4f44259305f68"
+    },
+    "start3": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i03/original_embedded_state.json",
+      "bytes": 8616,
+      "sha256": "51682db2669d0f2da49c5128727b0b230a189c7440424ed046a6df20925515bf"
+    },
+    "fine3": {
+      "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+      "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/control_03.json",
+      "bytes": 6406,
+      "sha256": "3d77dc53a77191649739d3cfcd6ea7bc469ffa8eea2e341a9e3c4bc77e1e5db5"
+    },
+    "comparison4": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i04/actual_intermediate_comparisons.json",
+      "bytes": 13085,
+      "sha256": "200e47f905033113eaf03596d434d8a24c60f83342d160f5be76c57d83ce1cb8"
+    },
+    "middle4": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i04/material_midpoint_responses.json",
+      "bytes": 17013,
+      "sha256": "42e2d18bf93d02d61e4b7bc82224e1a1966e66ab8714491d7ff8584fea1c51b9"
+    },
+    "start4": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i04/original_embedded_state.json",
+      "bytes": 8604,
+      "sha256": "797c73c3af9d2e7a4e3c37ac42420c476c80e36100f1dad2f5b640dd8b38bcad"
+    },
+    "fine4": {
+      "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+      "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/control_04.json",
+      "bytes": 6407,
+      "sha256": "f2e49edf230945b3ce4406be88f968de3be0d9c9371a7eb690bcf3f935d0be1f"
+    },
+    "comparison5": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i05/actual_intermediate_comparisons.json",
+      "bytes": 13108,
+      "sha256": "ee3e9a745425c726e4b31ce1587c62497aea0fb7e3f88b90b2de7b20eaf1e58c"
+    },
+    "middle5": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i05/material_midpoint_responses.json",
+      "bytes": 17015,
+      "sha256": "39d2d4bc6d3bb9951a0b201fbaaf05a48b78578c97ce2ddb30b4e05742e85d02"
+    },
+    "start5": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i05/original_embedded_state.json",
+      "bytes": 8622,
+      "sha256": "33b9309193064c33ba8cc59867bf98f88669e73290803f6fad521a66423b95a3"
+    },
+    "fine5": {
+      "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+      "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/control_05.json",
+      "bytes": 6404,
+      "sha256": "f7d440ea3b72b500b9b169864c7673873eac2ed8a1a9bddb4500f3616b676dff"
+    },
+    "comparison6": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i06/actual_intermediate_comparisons.json",
+      "bytes": 13101,
+      "sha256": "3455cab8a96ad1fe940130f3603640706e860bd846df8d9376bcad0f7cdc809d"
+    },
+    "middle6": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i06/material_midpoint_responses.json",
+      "bytes": 17006,
+      "sha256": "1cb0e29fb7c497dccd05769c525a17dad3568ccf003e86ffd5e27fcd979af1ed"
+    },
+    "start6": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i06/original_embedded_state.json",
+      "bytes": 8614,
+      "sha256": "c37bec3064d6008df4eb663f1e97c65ca36d34d334630ce86e3e227fbc24233f"
+    },
+    "fine6": {
+      "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+      "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/control_06.json",
+      "bytes": 6403,
+      "sha256": "9f0b313dadcdf5da6d67e87c01693048d268f42da08b7a077bad36471d05e7b4"
+    },
+    "comparison7": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i07/actual_intermediate_comparisons.json",
+      "bytes": 13114,
+      "sha256": "759b47ae9ea1267f51aa1e73e2e37aa9c2a80f7f069d775916104213fd476331"
+    },
+    "middle7": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i07/material_midpoint_responses.json",
+      "bytes": 17012,
+      "sha256": "a23627e7740206a37194953a9d6c6a876bd8a67f223d649a38ec9fd1589e2d0a"
+    },
+    "start7": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i07/original_embedded_state.json",
+      "bytes": 8625,
+      "sha256": "b9f3335d2766142b7c8e33b167f009645f09a8828720e3191c01a7ac229df877"
+    },
+    "fine7": {
+      "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+      "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/control_07.json",
+      "bytes": 6388,
+      "sha256": "84b9909f1832ac6d26ba011a7120879ed132b0b38ec8825f933b294ae91798e1"
+    },
+    "comparison11": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i11/actual_intermediate_comparisons.json",
+      "bytes": 13147,
+      "sha256": "da05725c3b35bc6cd31045d893a09c6efe03cb639e19ae934aa71c8e49e29d61"
+    },
+    "middle11": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i11/material_midpoint_responses.json",
+      "bytes": 17053,
+      "sha256": "07b562f9b64533f4682f19909734cfb845441ebfde8ceffb17f7cd020b543651"
+    },
+    "start11": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i11/original_embedded_state.json",
+      "bytes": 8614,
+      "sha256": "1b1e56c2020a68550cd1cef5eb126617e325909e9449b059cc3083d62b5137af"
+    },
+    "fine11": {
+      "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+      "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/control_11.json",
+      "bytes": 6449,
+      "sha256": "c5e14b9945482baec5d53f54beba740b0b2e2a4a6a6143d1c92aaca5df2edaef"
+    },
+    "comparison13": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i13/actual_intermediate_comparisons.json",
+      "bytes": 13205,
+      "sha256": "27e328c5f387927fd13759ff819527c13c4ecc97b4b691741d86f9b482338b25"
+    },
+    "middle13": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i13/material_midpoint_responses.json",
+      "bytes": 17049,
+      "sha256": "7f28b4af5d6441647d7186afbd8c0fc9ea59223a1415d08234686c6cc8517c0f"
+    },
+    "start13": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i13/original_embedded_state.json",
+      "bytes": 8622,
+      "sha256": "0a4cc0a3d787be226d849f46931fb2d9056ce0632eae27b65e3328fb70165b3e"
+    },
+    "fine13": {
+      "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+      "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/control_13.json",
+      "bytes": 6453,
+      "sha256": "af31ed246dcf5baba37a6526fe1efe6fed4ba4f39e5ec3ef9f4dd31f14cbe858"
+    },
+    "comparison18": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i18/actual_intermediate_comparisons.json",
+      "bytes": 13240,
+      "sha256": "ed92fa7d3991bc16ab8a2e5264d4e62b180af56edd963250f0df170bf894e9c1"
+    },
+    "middle18": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i18/material_midpoint_responses.json",
+      "bytes": 17080,
+      "sha256": "64b9f71b6e5df09876e7c23421b4bdf0f5df829849b91372bc61070843dca33c"
+    },
+    "start18": {
+      "ref": "cac0631d866f80e93698cfa7cc458cdf455c28fe",
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/output/fields/i18/original_embedded_state.json",
+      "bytes": 8626,
+      "sha256": "212974017c4c5305d800d49110c56ea3eda9d2b5ca772e99cb5d7b9558b4e971"
+    },
+    "fine18": {
+      "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+      "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/0/control_18.json",
+      "bytes": 6426,
+      "sha256": "9e273a454d9417aba2f9d15ff54db142d25ad5ba03e00f52834296cd12854859"
+    }
+  }
+}
