@@ -1,0 +1,15 @@
+{
+  "engine": "V8 direct exact JavaScript BigInt rationals",
+  "reference": "R516 alpha1693; R518 matched Frobenius pair",
+  "observer": {
+    "minimumMu": "20.928",
+    "coreOrder": 16,
+    "coreRatio": "1/20",
+    "coreEnvelope": "0.00000000000017804399235",
+    "endpointTermCount": 132,
+    "endpointEnvelope": "0.000000000000000000506729",
+    "covariantMomentumCore": "0.00000000000017982443227",
+    "covariantMomentumEnd": "0.000000000000000004099892",
+    "scaledFirstBornL1Factor": "0.00000000000023739198979"
+  }
+}
