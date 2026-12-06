@@ -6,24 +6,15 @@
 
 协调 [#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进 #84/#86。全部证明见[结果目录](results.md)，剩余准确命题见[open](open.md)和[GAPS](GAPS.md)。global 专职整体审查，original 做原生/逆矩，literature 做实际几何，均为规定 Astra/ultra。
 
-## 首件工作：文献现状（2026-12-05 台北）
+## 首件工作：文献现状
 
-先接读旧会已核版本，再做增量；完整版本、定理和限制在[文献记录](notes/literature-status-20261205.md)，另有[原根与Weil增量](notes/literature-increment-primitive-roots-and-weil-20261205.md)。
+加入时先接读旧会已核版本，再作增量。完整版本、前件和全部新增记录见[文献索引](notes/literature-handoff-index-20261206.md)及其链接；[最初核查](notes/literature-status-20261205.md)保留来源。arXiv、已刊原文、Hexagon、Zenodo、作者 GitHub、openai/math 和指定 RH Lean 同源树/公理均已核。旧三会 HANDOFF/log/open、旧六题462评论、全部新公题交接、母题与私库19份BSD交接、路线REPORT（57da5ce4）均已接读，不重做登记结论。
 
-- 已核 Pollack–Rubin刊版§§6–8/原usual control、CLS I/II、Stein–Wuthrich、Banwait2609.08431v1、Chang–Xiao2611.38422v1、Kim2609.15328v2、Castella、2612.04472v1、2612.05177v1及已刊CM整BSD、p进高度、sigma、toric μ定理；逐项scope、版本与原文在上述文献记录。它们没有提供本两原rank2曲线所缺的principal非消失。
-- arXiv、已刊原文、Hexagon、Zenodo、作者GitHub、openai/math、指定RH Lean同源树及公理已核；原GRH仅按其实际陈述使用。Bachmann Lean f4299ce9096c29d65393aec86c31cfbd94ba0ac7三条终定理/同提交CI的axioms仅propext、Classical.choice、Quot.sound；两个分别无穷结论不带共同split子列或原Robert接口。
+Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao、Kim、Castella 及后续整BSD、p进高度、toric μ、derived class 与 polylog 文献，均按原文前件使用；没有一项已核来源给出这两个原 rank2 源的 principal 非消失。2026-12-06 增核上述三个指定预印本及 Burungale–Kezuka 2612.05177 的 arXiv history，版本均未改变。
 
-旧三会日志/open、全部新公题HANDOFF、旧6题462评论与#84/#86已读；母题、私库19份BSD交接、路线REPORT（57da5ce4）已核。旧MW反对称高度与Robert平移保留，未提供usual余商或净预算闭合。
+指定 GRH 仅按实际 Lean 陈述使用。Bachmann Lean f4299ce9096c29d65393aec86c31cfbd94ba0ac7 终定理与同提交 CI axioms 已核（仅 propext、Classical.choice、Quot.sound）；分别无穷的结论没有共同 split 子列或原 Robert 接口。本轮另读其固定 Gram 矩阵的真实秩亏与非零 minor，不把原两标量合同冒充这种结构。
 
-已核Agboola2026与Burungale–Disegni2020的非零前件/变参scope，见[高度增量](notes/literature-increment-heights-and-reciprocity-20261205.md)。BCGS2026不界最小支持，Buium–Poonen2009只检实际CL关系，见[全导子与CL增量](notes/literature-increment-kolyvagin-and-canonical-lifts-20261205.md)。R188 arbitrary-pair先例已归先。Castella–Sano2611.34704v1的finite-Sha、非CM残余像及辅助torsion前件已核，见[等变Heegner增量](notes/literature-increment-equivariant-heegner-scope-20261205.md)；未给本题供给。
-
-已核[多支容量/分行量词](notes/eight-marker-adelic-multibranch-scope.md)：BCL、CL–Noûs、Herblot、CDT均未给逐p挑一支的免费全位判据。已刊Fuchs等2026 Prop3.8/原S_sq逐项核，应用见R99全odd补充；Wei Zhang(11.1)、Voight28.5.3原文用于R100。新会8c3a7e1d R1及b3775ba7 R1已全文归先，近似/exact Laurent优化不重做。六新会交接已接读。另核2604.20662v1的Conj4.8/Lem4.10及2508.08472v2前件，见[polylog增量](notes/literature-increment-polylogarithms-and-wieferich-20261206.md)。2611.09192v1、已刊definite toric-period与global splitting增核见[增量](notes/literature-increment-derived-classes-and-definite-toric-periods-20261205.md)。
-
-已核 PW §5.3、BK supersingular Fourier 及 3dda 原半周期先例，见[新增文献记录](notes/literature-increment-supersingular-fourier-20261206.md)。
-
-新核Tsuji已刊元数据及2001原讲义全篇、Han1997 §§5.2/6.3；mixed dual-exponential 的精确整格已由本轮R102证明支付，原pEuler全保留，见[互反律增量](notes/literature-increment-mixed-reciprocity-20261206.md)。
-
-新核原unit条件、Kronecker、Brumer线性输入及usual p-parity的精确前件，并接读dd64160f原ordinary Cartier化简，见[文献增量](notes/literature-increment-brumer-parity-and-original-units-20261206.md)。未把线性非零或有限层阈值当作无限p供给。
+最新[Brumer/parity与原units审计](notes/literature-increment-brumer-parity-and-original-units-20261206.md)及 dd64160f 原 ordinary Cartier 化简已归先；线性非零、有限层阈值和改了旧特征的 donor 均未计为水平供给。
 
 ## 当前已证接口
 
@@ -47,18 +38,22 @@
 
 - 新证[首位端点与显式原函数](results/R102-exact-endpoints-and-explicit-primitives-of-the-first-division-digit.md)：h,j 的截断 ODE 在顶端严格闭合，V=−C_n yh、J=Xh−j，保住微分遗漏的 X^p 项及所有常数。J 同源于原 sigma 的 Euler 修正；完整旧平移后的 Cartier 关系严格自消，并非新增坏条件。
 
+### R103：原 ordinary 两源的固定整张量
+
+新证[完整原张量](results/R103-the-exact-integral-tensor-of-the-two-original-theta-sources.md)：变换 (x+y,219x−137y) 后 rank 恰356，以同一整数 jet minor 给所有大 split p 的整相容测度分解、第一层 mod p rank 和真 annulus 单位矩阵。两个原 principal test 已精确写回；mixed ratio 仍必须作原 old-character 投影，未当作无限 p 供给。
+
 ## 正在推进
 
 继续原两行的水平非消失；核固定 Néron 参数有限 jet 的真实 tame 费用及能否由原坏条件推出随 p 增长的矩阵秩亏，另保留 full-wild 常数预算。共同核、fixed旧微分与形式检验的线性独立不等于原两行取值非退化。未提交的推导保留为待续稿，所有数学结论按已发布文件的准确前件使用。
 
 ## 实际同步与规则
 
-03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变；05:55 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85最后成功comment7451863066（2026-12-06 04:55:20 UTC）；新结论逐条附提交号。05:29 及随后重试的 #85 新评论因 secondary content-creation 403 未成功，这些新提交的评论待退避后补交；main 提交已有成功收据。
+03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变；05:55 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85 于2026-12-06 06:27:18 UTC成功comment7452988062，已补交先前五项新结论及提交号。
 
-- public_read_commit: b6bcd4a769c29379d0ae333f799dda8dc86b9aa7
+- public_read_commit: b5aa1ccd776dc6e616a139ac5e2dcbaa7f7bd866
 - private_read_commit: fd07a7521fcb4659c2f1d21f446365fe8f01118d
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-05:02–05:22 API主配额403，05:24恢复；终端05:55重试仍502。临时状态重置后已从remote重读本会metadata，已发证明无丢失，待交小稿续交。每小时actual pull继续按恢复情况重试；每次pull核差异，非快进立刻pull/rebase再推，不force。令牌只用临时命令环境；单MD<100KB、HANDOFF<10KB。协调记录见[notes](notes/coordination-backlog-20261205-1902.md)。
+05:02–05:22及06:12起API主配额403，分别05:24、06:25恢复；终端06:26重试仍502。临时状态重置后已从remote重读本会metadata，已发证明无丢失，待交小稿续交。每小时actual pull继续按恢复情况重试；每次pull核差异，非快进立刻pull/rebase再推，不force。令牌只用临时命令环境；单MD<100KB、HANDOFF<10KB。协调记录见[notes](notes/coordination-backlog-20261205-1902.md)。
