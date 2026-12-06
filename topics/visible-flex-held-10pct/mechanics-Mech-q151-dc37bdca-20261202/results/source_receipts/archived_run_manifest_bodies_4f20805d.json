@@ -8931,6 +8931,14 @@
       "git_blob": "41053e8aa082a4171131a7bcb79ecdfbba5a3d98",
       "source_commit": "062a34ed090e2cc442dcff282c2ee02abf3f687d",
       "producer_script": "read_H040_soft_sync_actual_110_and_115_after_its_measured_105_field_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47710016076/extension-1-publish-H040-45-full-original-3009-material-summary-and-response/run.json",
+      "bytes": 2240,
+      "sha256": "c39c30ce2b2fc7defa24b70bfadf6c9b3371279308581094c5b25b31e0018c16",
+      "git_blob": "cbb5d629a39a714d88b1019ad8d196179f625223",
+      "source_commit": "59e4e65ad4f1ba5466211e11cee3d0e5a24b816d",
+      "producer_script": "publish_measured_projected_material_field_and_response_from_its_original_archive_4f20805d.py"
     }
   ]
 }
