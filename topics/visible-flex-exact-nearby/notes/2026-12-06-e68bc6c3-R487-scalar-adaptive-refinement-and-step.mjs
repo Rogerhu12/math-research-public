@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /* New adaptive continuation of the published sixth-order state, not a rerun
  * of a successful certificate. Every numerical output remains diagnostic. */
-import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {readFileSync,writeFileSync,mkdirSync,renameSync} from 'node:fs';
 import {resolve,dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
@@ -12,7 +12,7 @@ const dir=dirname(fileURLToPath(import.meta.url)),prefix='2026-12-06-e68bc6c3-',
  metricData=JSON.parse(read(prefix+'amplitude-frozen-conformal-metric-data.json')),
  trial=rt.makeTrial(),R=rt.K.mesh(old.gamma).R,e=old.degree+1;
 mkdirSync(out,{recursive:true});
-const write=(name,value)=>writeFileSync(resolve(out,prefix+name),JSON.stringify(value,null,2)+'\n');
+const write=(name,value)=>{const path=resolve(out,prefix+name);writeFileSync(path+'.tmp',JSON.stringify({...value,runId:process.env.GITHUB_RUN_ID??null,runAttempt:process.env.GITHUB_RUN_ATTEMPT??null},null,2)+'\n');renameSync(path+'.tmp',path);};
 const progress=value=>console.log(JSON.stringify({...value,elapsedSeconds:(Date.now()-started)/1000}));
 function projectedDefect(i,t){
  const row=R[i].at(t),cf=trial.coefficients(i,t),
