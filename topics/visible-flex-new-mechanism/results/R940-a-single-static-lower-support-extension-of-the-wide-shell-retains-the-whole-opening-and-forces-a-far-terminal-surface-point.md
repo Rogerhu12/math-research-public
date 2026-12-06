@@ -72,3 +72,31 @@ The construction in fact contains the larger ball
 \(\overline B(P,\delta\mu)\). The previously used lower bound with radius \(r_s\) is therefore conservative.
 
 Removing an open disk strictly inside the preserved top planar facet does not change the convex hull of the retained hard boundary. The removed disk lies in the convex hull of the retained surrounding rim, and every other boundary point remains. Thus every support value of the filled convex body is attained or bounded by retained outer-boundary points. This also justifies using its far support to bound terminal diameter after opening the top; it is not necessary to leave an artificial filled disk in the final material surface.
+
+## The same formula for two real convex meridian cores
+
+The construction also applies to two genuine convex cores with supports \(h_A,h_B\), rather than a point or ball as the second core. Put
+\[
+ a=(h_A-h_B)/\delta,\qquad
+ \widetilde h=r_s+h_B+\delta J(a).
+\]
+In a regular transition direction its exact radius matrix is
+\[
+ \nabla^2\widetilde h+\widetilde h I
+ =r_s I+W(a)Q_A+(1-W(a))Q_B
+   +\delta\left(\int_a^1tw(t)\,dt\right)I
+   +\frac{w(a)}{\delta}d(h_A-h_B)\otimes d(h_A-h_B).
+\]
+It is again at least \(r_sI\). The same strict-branch treatment is required at facet directions.
+
+For two centered rolls of the same meridian shape, the second with its flat-circle radius reduced by \(d>0\) and translated down by \(L>0\), their core support difference away from the axial normals is
+\[
+ h_A-h_B=d\sin\gamma+L\cos\gamma,\qquad n_z=\cos\gamma .
+\]
+If \(x_A(n)\) is the first actual outer support point, the smoothed actual support point is exactly
+\[
+ \widetilde x(n)
+ =x_A(n)+(1-W(a))(-d e_r-L e_z)
+       +\delta\left(\int_a^1tw(t)\,dt\right)n .
+\]
+Thus the proposed deeper, smaller lower part is an actual support surface with the stated normals and curvature-radius bound. It is not a straight segment attached to a curved meridian. For \(\delta<\min(d,L)\), the entire upper normal hemisphere and a neighborhood of its equator remain on the original branch; at the downward axial normal the second branch wins. Its different diameter and interactions with the moving pieces still have to be evaluated on this new surface.
