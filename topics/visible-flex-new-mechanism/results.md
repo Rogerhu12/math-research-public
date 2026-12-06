@@ -1,5 +1,6 @@
 # results：最近结论与完整历史索引
 
+- [五组真偏心开口与整纬弧长材标的完整闭体](notes/2026-12-06-47590650475-offsetting-the-true-tilted-openings-and-measuring-the-exact-arclength-of-every-latitude-leaves-a-real-transverse-bend.md)。90步后两独网最小谱 .41876/.41895，真主曲率峰4.83且半径.44双球实穿。
 - [三组倾内开领的完整闭球相位实算](notes/2026-12-06-47589307524-three-real-closed-tilted-insert-phase-families-preserve-their-two-flat-openings-but-miss-the-metric-and-tube-budgets.md)。独立网全谱误差 .76281/1.24617/1.26975，真实主曲率 6.173/6.497/6.290。
 - [倾内平开领的精确一谐积分与刚帽相对转动](results/R940-a-relative-tilt-between-two-flat-open-material-collars-is-an-exact-first-angular-quadratic-period-and-drives-a-rigid-inner-cap.md)。在一个真实径向度量环上固定后，整个相位族同g。
 - [三个实改整帽的有向初管](results/R940-three-closed-spheres-with-different-intermediate-cap-curvatures-have-whole-initial-tube-margins-above-eight-hundredths.md)及[六体五阶检验](notes/2026-12-06-47586282881-six-genuinely-changed-intermediate-cap-spheres-close-the-cubic-and-retain-different-fifth-periods.md)。最佳初管>.59579770、D<4.82378586，F5仍+.00298367。
