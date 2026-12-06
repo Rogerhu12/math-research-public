@@ -180,3 +180,10 @@
 
 - [The two new positive curvature exits on genuine common-metric upper disks](results/R940-two-different-positive-rims-on-one-nonminimal-radial-metric-disk-fit-a-true-static-lid-with-large-all-rigid-marked-motion-and-a-full-thickness-hard-window.md). Both stationary lids and the complete upper disks pass every signed hard comparison at radius one. The initial hard diameters are below 9.973, the marked endpoint bounds exceed 3.0734 and 3.1146, and the complete terminal diameter lower bounds exceed 10.2015 and 10.1479 when the required tube is present.
 - [The complete return of the two inward and outward rolling-ball circles](results/R940-a-separating-circle-with-two-lower-marks-forces-an-additional-diameter-cost-on-the-inward-and-outward-normal-parallels.md). The original two positive-exit separators force diameter above 11.0040 and 10.9972 while the actual hard roll imposes the upper limit 10.02. All four larger small-Enneper separators also exceed their hard upper limit 4.7005. These six full attachment geometries are closed out.
+
+- [两个正时真物面及材料图的谱误差](results/R940-a-penultimate-material-registration-and-a-terminal-spatial-change-reduce-the-measured-obstruction-for-any-common-spindle-metric.md)。
+- [九时点态共同度量与对偶应力（参考张量换算已更正）](results/R940-the-best-smooth-common-metric-error-is-determined-pointwise-and-all-nine-moving-spindle-tensors-identify-the-remaining-positive-time-loads.md)。
+- [新初体在原低高度曲率余域的有向传递](results/R940-the-entire-remaining-early-focal-height-band-is-identical-on-the-changed-initial-spindle-and-the-joint-live-inverse-closes-more-of-it.md)。
+- [十六真实材料点在第18祖先的帽门与坐标包](results/R940-the-actual-finite-polar-cap-product-determines-the-eighteenth-spindle-stage-on-all-sixteen-spatial-witnesses.md)。
+- [九时真实正Gram的单个坐标无关度量场](results/R940-a-coordinate-independent-log-determinant-center-selects-one-regular-metric-on-the-entire-material-surface.md)。
+- [全幅正时步在两张材料网上的实际共同度量误差](results/R940-the-complete-positive-time-spindle-step-reduces-the-nine-frame-error-for-one-regular-reference-on-both-material-meshes.md)。
