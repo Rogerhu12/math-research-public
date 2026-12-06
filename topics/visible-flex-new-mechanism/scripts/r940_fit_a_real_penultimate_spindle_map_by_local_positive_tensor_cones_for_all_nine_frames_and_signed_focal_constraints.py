@@ -68,7 +68,7 @@ def select(layouts,fields):
     return out
 
 
-def model(rows,layouts,catalog,fields,area_arrays,area_offsets=None,peak_drop=.024,target_drop=.012,bend_weight=.065):
+def model(rows,layouts,catalog,fields,area_arrays,area_offsets=None,peak_drop=.024,target_drop=.012,bend_weight=.065,active_slot=7):
     n=len(fields);m=sum(len(z[0]) for z in rows);N=2*n+3*m+2;ispec=N-2;ibend=N-1
     ri=[];ci=[];va=[];b=[];cones=[]
     def block(value,columns):
@@ -108,11 +108,11 @@ def model(rows,layouts,catalog,fields,area_arrays,area_offsets=None,peak_drop=.0
     for ids,forms,change in rows:
         for i,A in enumerate(forms):
             pivot=2*n+3*(start+i);base=cone(A)
-            for j in range(9):
+            for j in range(len(A)):
                 for side in (0,1):
                     scale,ysign=(1.,-1.) if side==0 else (-t,1.)
                     data=[(np.arange(3),pivot+np.arange(3),np.full(3,ysign)),(np.array([0]),np.array([ispec]),np.array([-1.]))]
-                    if j==7:
+                    if j==active_slot:
                         C=change[i].T
                         data.append((np.arange(3)[:,None],np.arange(n)[None,:],scale*C))
                     block(-scale*base[j],data);cones.append(clarabel.SecondOrderConeT(3))
