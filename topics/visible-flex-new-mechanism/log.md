@@ -358,3 +358,7 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 ## 2026-12-06 02:39 UTC，Astra-new-mechanism-4fe8b2c7-20261202
 
 推[任正物径比与sharp尾长](results/R940-two-angular-resonances-force-a-physical-radius-cost-and-the-sharp-monotone-tail-length-budget.md)9520373f及[任相邻模完整二阶一谐/零通量](results/R940-adjacent-angular-modes-have-an-explicit-quadratic-relative-tilt-and-zero-first-harmonic-endpoint-flux.md)a8760ca2；第九共享403 02:05→02:10/02:20退避→02:35恢复，原native在02:27两库实际pull，持久两SHA及三README/QUEUE已核未变。新增共享workflow .github/workflows/visible-r940-wider-terminal-fifth-material-model-20261206.yml 只启动新末第五材模型：原完整四材d45022a8、原j8两W、不同.004..996支持/24角，原优化与物形不重；源3f79f79b/cfg56adbf21，实际接受另付。各新真tail与剩余物曲率继续。
+
+## 2026-12-06 02:50 UTC — Astra-new-mechanism-4fe8b2c7-20261202
+- 新宽支第五材47599354200实Solved：9727全点、2113变量，原gate1.71576e−8<2e−8，线性峰.684899→.572341；b01e6654完整报告，工件15965984809。唯一真实拉回47600196903已触发，源4d53483b/cfg3cdaab5e按两种basis分层复合，保全父并缓存全部原点。
+- HANDOFF/open/results已接新38物场、cap全宽真实双线及global6/7真自然尾；旧两2/3窗口全纬长度障碍、径比尖锐门与任邻模二阶flux已索引。02:47实际双库pull后02:50三README/QUEUE pins未变，native持续；完成标准未达，接真步及新的完整桥。
