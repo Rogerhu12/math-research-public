@@ -1,0 +1,19 @@
+{
+  "archive": {
+    "run_id": 47654926914,
+    "job_id": 146099086514,
+    "source_commit": "1b1a7bca6227ef89d97e2a303b9737a6b18a4516",
+    "archive_name": "q151-extension-47654926914-1-H040-H080-two-measured-30-degree-middle-surface-controls-at-3009",
+    "archive_id": 15991983766,
+    "archive_bytes": 416942054,
+    "archive_sha256": "236d3d767f0ac3409d65476612905282abb6ab38606075d3661e3b4d3e9fa8df"
+  },
+  "worker": [
+    "scripts/amplitude_H040_H080_thirtieth_degree_two_measured_middle_surface_controls_at_3009_4f20805d.py",
+    "95f5d01652c5cbb3214c6f2a69eb774cffa27689238069e07af855b8507a6633"
+  ],
+  "physical_plan": [
+    "parameters/amplitude_H040_H080_thirtieth_degree_two_measured_middle_surface_controls_at_3009_4f20805d.json",
+    "4f51df47ae98718cf0641d615ede759cbaa7803e4b43d56f18982123a3df6b9a"
+  ]
+}

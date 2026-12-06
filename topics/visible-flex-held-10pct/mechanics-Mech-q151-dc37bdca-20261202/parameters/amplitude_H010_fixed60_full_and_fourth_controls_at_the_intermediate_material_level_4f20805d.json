@@ -1,0 +1,75 @@
+{
+  "controls": [
+    0,
+    4
+  ],
+  "original_source_index": {
+    "path": "results/runs/47635150214/extension-1-read-H010-fixed60-six-selected-material-fields-and-source-progress/output/original_material_control_index.json",
+    "ref": "7a132739065b39907d8049cef0a03a0db392fd6d",
+    "bytes": 6711,
+    "sha256": "c35357ae75c81d099915b495c86aeed36684e298198cb9f7dfb818371d0a1021"
+  },
+  "resumed_3045_plan": [
+    "parameters/H010_fixed60_peak_controls_from_measured_forces_with_more_krylov_actions_4f20805d.json",
+    "94af4bb2ede1ec04860ceee830ce6f8eb255eb9b85e0cdee9acfe4df27bcac40"
+  ],
+  "curve_plan": [
+    "parameters/H010_fixed60_preserved_fields_own_material_space_4f20805d.json",
+    "03060f182c4a7b176d4c0c7313afb17f075e105fca4e63d6a024ef217082f69b"
+  ],
+  "producer_manifest": {
+    "ref": "fb9b41947aa8739a5a02e926ce89ff46430b288d",
+    "path": "results/runs/47642926247/extension-1-H010-60-degree-actual-peak-and-full-controls-with-longer-source-CG/run.json",
+    "bytes": 23938,
+    "sha256": "28b44f4a8642ccad79655b303732918027c5935a1c0ad158a5c74107cb9d1641"
+  },
+  "case": "H010-60-degree-actual-peak-and-full-controls-with-longer-source-CG",
+  "archive": {
+    "run_id": 47642926247,
+    "job_id": 146061223357,
+    "source_commit": "446141b7d4e48e8c0490759f169bfd91c89cc766",
+    "archive_id": 15992581586,
+    "archive_name": "q151-extension-47642926247-1-H010-60-degree-actual-peak-and-full-controls-with-longer-source-CG",
+    "archive_bytes": 215623590,
+    "archive_sha256": "477a2590d405c898a402df61630a05dfd73d6f33083619b2c7eb380f586d0d37"
+  },
+  "producer_script_sha256": "1bb2c3f176ff808f7836c4124a696f8aa053c2b76530e67fe6526d5256875735",
+  "fine_responses": {
+    "0": "59d535b79bd3a53b117fd1330eca982a260e371eb3ade7a9eea085fe07706702",
+    "4": "e1f6c6d6632d34e50f1ef62736d8655766637fbae66096052a4c8f96f915444f"
+  },
+  "fields": {
+    "0": {
+      "original_x": "9ffad8721912271de8871c4cbb50df1b44be20d6be071f62b1ccb4186807262c",
+      "fine": {
+        "member": "correction/9c5bfd9f77061e7b203ecd749b17e1580d528c609c18097ea73580317126d96c.npz",
+        "x_sha256": "9c5bfd9f77061e7b203ecd749b17e1580d528c609c18097ea73580317126d96c",
+        "g_sha256": "d0005d35585b1e87c8ff595f9598b8df71e1b70528d17d0465266353b54d3316",
+        "sha256": "3b7c1cc032339d0d07f6d8fb73dbf91ccfccd609b7fd275d3b16b76404dc7c8d",
+        "iteration": 82
+      },
+      "embedded_gradients": {
+        "G3": "f51d7c9c73d292417ab48b56094604232296fae9c3e98f0b396c769fe1163572",
+        "G5": "b5a206eebc0792b19c9c12535cc37196e5b80d4b4c9df787b8c3098e4c1bdb44"
+      }
+    },
+    "4": {
+      "original_x": "acc12cbda4c3ba227ff4293d0c46fbc76efc537ae7fc0f31c0a10f8a4f61bd6b",
+      "fine": {
+        "member": "correction/afc475a95f1d63562538ff9f5efc4f214ef7c8049f035e310d9eeb92eb610701.npz",
+        "x_sha256": "afc475a95f1d63562538ff9f5efc4f214ef7c8049f035e310d9eeb92eb610701",
+        "g_sha256": "2c57563db5a16edd1f0a443c4c53c2f13311fe4eea5b7a65ad40d6ad6b696dff",
+        "sha256": "c2cc12946cf17c3bdc1481010ca5566a7a397d843880b7ccf33c5c3892d54208",
+        "iteration": 24
+      },
+      "embedded_gradients": {
+        "G3": "5195288b87802d465742695683a48e0ef3818e4478fafd682c3ef4f0d8afe672",
+        "G5": "14f8b3a4de87a10f622ceb4d5f174bd3992ea5f34f09484aa227abf7e7d8f0cc"
+      }
+    }
+  },
+  "intermediate_solver": "5ebfa0539f586e26e304d596d4bda09506ec393bbcadda1705a66554293c2dc9",
+  "operators": {
+    "scripts/amplitude_H010_fixed30_two_actual_intermediate_material_fields_4f20805d.py": "5ebfa0539f586e26e304d596d4bda09506ec393bbcadda1705a66554293c2dc9"
+  }
+}

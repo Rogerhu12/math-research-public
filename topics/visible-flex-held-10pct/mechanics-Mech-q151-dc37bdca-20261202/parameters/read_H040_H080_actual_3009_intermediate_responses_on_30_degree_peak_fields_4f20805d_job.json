@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-H080-two-actual-middle-space-fields-at-30-degrees",
+  "script": "read_H040_H080_actual_3009_intermediate_responses_on_30_degree_peak_fields_4f20805d.py",
+  "args": [
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}",
+    "--request",
+    "{task}/parameters/read_H040_H080_actual_3009_intermediate_responses_on_30_degree_peak_fields_4f20805d.json",
+    "--request-sha",
+    "380bded7f0616644b080267b96d172fa676e9aad5adb2b6f1bcb44c6fbc3c6c8"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "H010-fixed60-full-and-fourth-controls-between-the-actual-2985-and-3045-fields",
+  "script": "amplitude_H010_fixed60_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H010_fixed60_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.json",
+    "--plan-sha",
+    "85cab789875c652ff23c872cc14d53a661188636fe3c77a0a820830421c20383",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "265"
+  ]
+}

@@ -1,28 +1,22 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "285: receive the measured H080 fixed-free 50-degree local peak and H020/45 full endpoint; resolve only their remaining source/space comparisons and the original H020/30 i11 membrane-peak comparison.",
+  "purpose": "286: receive the two actual H010/60 stationary fields; read the completed H040/H080 intermediate archive, finish the saved H010/60 i3 G5 source, and compare only the actual i0/i4 fields at the intermediate material level.",
   "jobs": [
     {
-      "name": "contact-H080-fixed-free50-true-membrane-quarter-radius-and-two-source-rules",
-      "script": "contact_H080_fixed_free50_measured_membrane_quarter_radius_and_independent_sources_4f20805d.py",
+      "name": "read-H040-H080-two-actual-middle-space-fields-at-30-degrees",
+      "script": "read_H040_H080_actual_3009_intermediate_responses_on_30_degree_peak_fields_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_fixed_free50_measured_membrane_quarter_radius_and_independent_sources_4f20805d.json",
-        "--plan-sha256",
-        "167e637576e9acec42c481e9dab447dde086a41051190ec56069dff7d99937f3",
-        "--cache",
-        "{cache}",
         "--out",
         "{out}",
         "--grid-dir",
         "{grid}",
-        "--minutes",
-        "268"
+        "--request",
+        "{task}/parameters/read_H040_H080_actual_3009_intermediate_responses_on_30_degree_peak_fields_4f20805d.json",
+        "--request-sha",
+        "380bded7f0616644b080267b96d172fa676e9aad5adb2b6f1bcb44c6fbc3c6c8"
       ]
     },
     {
-      "name": "H020-45-full-amplitude-between-its-original-and-eighty-first-fields",
-      "script": "amplitude_H020_fixed45_full_endpoint_at_the_intermediate_3009_material_level_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -31,18 +25,20 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H020_fixed45_full_endpoint_at_the_intermediate_3009_material_level_4f20805d.json",
+        "parameters/amplitude_H010_fixed60_third_control_from_its_468_measured_G5_blocks_4f20805d.json",
         "--plan-sha",
-        "fb1fbdf27acd5bb5192e90edb84cc52a8a42c54d18a34f9329aac9b8171555cb",
+        "e48663a57b2962554da039a4155b13264fd3e0e377ee3a9780e9434f80d30a01",
         "--max-steps",
         "80",
         "--minutes",
-        "265"
-      ]
+        "268"
+      ],
+      "name": "H010-60-third-fixed-control-last-88-G5-blocks-at-the-measured-81st-field",
+      "script": "amplitude_H010_fixed60_third_control_from_its_468_measured_G5_blocks_4f20805d.py"
     },
     {
-      "name": "H020-30-eleventh-control-intermediate-material-response",
-      "script": "amplitude_H020_fixed30_eleventh_control_in_its_original_intermediate_material_space_4f20805d.py",
+      "name": "H010-fixed60-full-and-fourth-controls-between-the-actual-2985-and-3045-fields",
+      "script": "amplitude_H010_fixed60_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -51,9 +47,9 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H020_fixed30_eleventh_control_in_its_original_intermediate_material_space_4f20805d.json",
+        "parameters/amplitude_H010_fixed60_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.json",
         "--plan-sha",
-        "6f064637f9c01323d5e5163ee1935e161694da9abe2c4d83ff9f83297e144416",
+        "85cab789875c652ff23c872cc14d53a661188636fe3c77a0a820830421c20383",
         "--max-steps",
         "80",
         "--minutes",

@@ -443,3 +443,22 @@ node scripts/receive_H020_fixed45_full_amplitude_at_the_measured_eighty_first_ma
 | H020、30°i11原谷邻中面空间差 | [仅i11的3009场](parameters/amplitude_H020_fixed30_eleventh_control_in_its_original_intermediate_material_space_4f20805d_job.json) |
 
 两个3009任务都从同控制的原2985场加24个零开始，并使用同x的完整3045梯度前3009项；末级3045驻点只用于相邻比较，保持本厚度自然参考和本角C/S约束。H080的独立源分别改积分阶数与角向点数；保存每项全梯度、能量与峰值，不把原场源比较转移给发生位移变化的新场。新任务没有增加整圈、整曲线或全谱验收门。
+
+
+### 第286批：H010/60两个实际驻点及剩余完整源
+
+正式接收器从本工程目录读参数及逐签原件，向标准输出写JSON：
+
+```sh
+node scripts/receive_H010_fixed60_two_measured_peak_fields_and_third_control_partial_source_4f20805d.mjs .
+```
+
+原六控制只将i0/i4列为本次实际双源驻点；i3当前468/556块G5与原i2/i5/i24状态逐项保留，原i12直接沿用。复现脚本还对done数组的小端int64完整序列哈希核验，部分积分不是完整结果。
+
+| 本批必要动作 | 稳定单项参数 |
+|---|---|
+| 仅读已完成的H040/H080两中间场原档 | [两个原场的小表接收](parameters/read_H040_H080_actual_3009_intermediate_responses_on_30_degree_peak_fields_4f20805d_job.json) |
+| H010、60°i3只补原81步场剩余88块G5 | [原块游标接续](parameters/amplitude_H010_fixed60_third_control_from_its_468_measured_G5_blocks_4f20805d_job.json) |
+| H010、60°已驻i0/i4各自3009中间层 | [两实际端点的中间层](parameters/amplitude_H010_fixed60_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d_job.json) |
+
+完整argv、最终脚本SHA、原参数SHA及所有原件见 `results/source_receipts/public_batch_286_sources_4f20805d.json`。两个中间场只取原六行中的行0与行3，即控制i0和i4。固定角是60°，材料终场与梯度的物理维数仍是3045，新的位移空间为3009；两种数字含义分别校验。原档纯读不产生新积分、平衡或握持主路径节点。

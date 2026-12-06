@@ -1,0 +1,20 @@
+{
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H010_fixed60_third_control_from_its_468_measured_G5_blocks_4f20805d.json",
+    "--plan-sha",
+    "e48663a57b2962554da039a4155b13264fd3e0e377ee3a9780e9434f80d30a01",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "268"
+  ],
+  "name": "H010-60-third-fixed-control-last-88-G5-blocks-at-the-measured-81st-field",
+  "script": "amplitude_H010_fixed60_third_control_from_its_468_measured_G5_blocks_4f20805d.py"
+}
