@@ -1,0 +1,54 @@
+{
+  "case": "read-H080-soft-free-actual-244-first-return-and-hand-loads",
+  "reader_source": "61f96f63686914464fbe6ba0177334e9c2bed934",
+  "archive": {
+    "run_id": 47634156030,
+    "job_id": 146034923326,
+    "archive_id": 15981937480,
+    "archive_name": "q151-extension-47634156030-1-read-H080-soft-free-actual-244-first-return-and-hand-loads",
+    "archive_bytes": 15803,
+    "archive_sha256": "36c0e9bb01c86458e1869b30f48863ac9417b90928a37ecbfb9e18a6c427108d",
+    "source_commit": "61f96f63686914464fbe6ba0177334e9c2bed934"
+  },
+  "original_archive": {
+    "archive_id": 15980361006,
+    "archive_name": "q151-extension-47613133039-1-contact-H080-soft-free-from-signed-230-field-to-first-return",
+    "archive_bytes": 6139913,
+    "archive_sha256": "3efc47cd310d7463623a1ae77b04ffe66cb60207a7cb75ecb5b027769c7ad811",
+    "run_id": 47613133039,
+    "job_id": 145967160583,
+    "source_commit": "271b0d7956b6907a0337daeff3a8bef8b59ea63f"
+  },
+  "inputs": {
+    "manifest": {
+      "publication": "4ce5e38174db232d38ea7b17d305f9f9e1d0ccf8",
+      "path": "results/runs/47634156030/extension-1-read-H080-soft-free-actual-244-first-return-and-hand-loads/run.json",
+      "bytes": 2306,
+      "sha256": "d075edf4e5622c41580955a68189c9ff4e82a1db145a218eada1bb019036819c"
+    },
+    "counts": {
+      "publication": "4ce5e38174db232d38ea7b17d305f9f9e1d0ccf8",
+      "path": "results/runs/47634156030/extension-1-read-H080-soft-free-actual-244-first-return-and-hand-loads/output/accepted_controls_and_first_return.json",
+      "bytes": 805,
+      "sha256": "fe80f3a3fc92c785d0daf053386c6c57fa1fcae7071e257d097ce34c747f46b1"
+    },
+    "path": {
+      "publication": "4ce5e38174db232d38ea7b17d305f9f9e1d0ccf8",
+      "path": "results/runs/47634156030/extension-1-read-H080-soft-free-actual-244-first-return-and-hand-loads/output/H080_soft_free_signed_path.json",
+      "bytes": 55664,
+      "sha256": "ec207aee6dc0d7bb719e58c12fc795a06e298d81055fb2ce2a42dd055f30ca2d"
+    },
+    "baseline": {
+      "publication": "c19402d15808d61214b04e4561312ed516f8e82a",
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_385_controls_4f20805d.json",
+      "bytes": 36973,
+      "sha256": "4683981e3c0e65f9072ce313008d2b4af172940ddde62c403bb489710864f5eb"
+    },
+    "independent_out270": {
+      "publication": "bd339e5c9ae396d22fd99ff4c0104aba33a64a97",
+      "path": "results/contact_H080_soft_free_out270_completed_8192_source_and_membrane_space_comparison_4f20805d.json",
+      "bytes": 26629,
+      "sha256": "1fed3be156abba8f7051362b11c93857e78c98fcbaf74d7688f1f1acee7336e8"
+    }
+  }
+}

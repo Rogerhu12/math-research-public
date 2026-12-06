@@ -1,33 +1,67 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "263: recover the actually preserved three hand-control paths and the completed 45-degree thinner-wall upper continuation from their official archives; no new physics.",
+  "purpose": "264: accept the second measured complete H080 soft-finger cycle and two H060 fixed-30 controls; preserve the registered equator and complete only the unresolved source and material directions.",
   "jobs": [
     {
-      "name": "read-three-244-grip-paths-counts-loads-and-actual-stops",
-      "script": "read_H020_H060_H080_registered_grip_paths_from_244_actual_archives_4f20805d.py",
+      "name": "contact-H080-fixed-free50-two-windows-with-registered-K36-equator",
+      "script": "contact_H080_fixed_free50_six_windows_with_original_K36_equator_rows_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H020_H060_H080_registered_grip_paths_from_244_actual_archives_4f20805d.json",
+        "{task}/parameters/contact_H080_fixed_free50_from_measured_K36_membrane_peak_and_opposite_pad_4f20805d.json",
         "--plan-sha256",
-        "7693e97c907ebd55edfe7413876453ae2ab9a64c216c88cbc35bf79b49e6b519",
+        "75624b408126bce2120b809deee4b94c8f92c69101cd4c9eab6e348f7be61a07",
+        "--cache",
+        "{cache}",
+        "--out",
+        "{out}",
         "--grid-dir",
         "{grid}",
-        "--out",
-        "{out}"
+        "--minutes",
+        "268",
+        "--equator",
+        "{task}/parameters/contact_H080_fixed_free50_six_windows_with_original_K36_equator_rows_4f20805d.json",
+        "--equator-sha256",
+        "41294253cd0b02e7f0cdf82618f309e9cfa69f652af0326ffcebc816aa005dd2"
       ]
     },
     {
-      "name": "read-a45-M11-thin-wall-minimum-and-continued-upper-positive-flank",
-      "script": "read_a45_M11_thin_upper_flank_with_original_230_block_prefix_4f20805d.py",
       "args": [
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/read_a45_M11_thin_upper_flank_with_original_230_block_prefix_4f20805d.json",
-        "--request-sha",
-        "7b157e2a2bb15dbd0e31a97b0490ac831c071f49bfac29844def12aa874f3225"
+        "--plan",
+        "parameters/H060_fixed30_actual_i11_remaining_G5_source_4f20805d.json",
+        "--plan-sha",
+        "7fde1da872d27cf0955fbecb093198f4347014f2ef9ae4ff6b16e83bada0f6db",
+        "--minutes",
+        "268",
+        "--max-steps",
+        "160"
+      ],
+      "name": "H060-30-upper-valley-i11-last-20-G5-blocks-at-original-G3-stationary-field",
+      "script": "amplitude_H060_fixed30_actual_i11_remaining_G5_source_4f20805d.py"
+    },
+    {
+      "name": "H060-full30-actual-3009-field-middle-surface-peak-with-36-material-directions",
+      "script": "amplitude_H060_fixed30_full_amplitude_36_material_directions_at_measured_field_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H060_fixed30_full_amplitude_36_material_directions_at_measured_field_4f20805d.json",
+        "--plan-sha",
+        "1aa00cc76257fb05fdb630a62af735e597bb97907edd684797da4e2d762966cd",
+        "--minutes",
+        "265",
+        "--max-steps",
+        "80"
       ]
     }
   ]

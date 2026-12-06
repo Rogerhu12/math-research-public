@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "run_id": 47614250459,
+    "job_id": 145971426577,
+    "source_commit": "460ebe63966488ed027fbacdf6db767be6af47b7",
+    "archive_id": 15982820625,
+    "archive_name": "q151-extension-47614250459-1-H060-30-full-amplitude-and-two-energy-valley-flanks-from-real-sources",
+    "archive_bytes": 215900667,
+    "archive_sha256": "c8b3d5ee75367527a83ab40b166b9ab2296fe1a4f4de1ca2777ecf2592be23b4"
+  },
+  "sources": {
+    "prior": {
+      "ref": "54971b7aa12cca301be7deb2ecd57569617e7e22",
+      "path": "results/source_receipts/H060_fixed30_twenty_three_actual_embedded_sources_and_two_valley_iterates_4f20805d.json",
+      "bytes": 18599,
+      "sha256": "335aad75c5a8d27e77fac80de7dbfe29e257418564b5807574101be3758bb4e2"
+    },
+    "manifest": {
+      "ref": "84bca787fa85fc2d918730b35e4ee4f98fc911a1",
+      "path": "results/runs/47614250459/extension-1-H060-30-full-amplitude-and-two-energy-valley-flanks-from-real-sources/run.json",
+      "bytes": 24386,
+      "sha256": "ece697fd9e992437e1b254ff513f2f023885988beef21c884cf36f0c1954ee9d"
+    },
+    "summary": {
+      "ref": "84bca787fa85fc2d918730b35e4ee4f98fc911a1",
+      "path": "results/runs/47614250459/extension-1-H060-30-full-amplitude-and-two-energy-valley-flanks-from-real-sources/output/H060_30_full_fixed_curve_adjacent_material.json",
+      "bytes": 10198,
+      "sha256": "153b57b925a239bd04f287f5b7dc8fc09f37ccce986a3ed771579a3f46044189"
+    },
+    "identity": {
+      "ref": "84bca787fa85fc2d918730b35e4ee4f98fc911a1",
+      "path": "results/runs/47614250459/extension-1-H060-30-full-amplitude-and-two-energy-valley-flanks-from-real-sources/output/curve_identity.json",
+      "bytes": 8402,
+      "sha256": "afc25a9fc895a5d83646fa9ecb4ee97e119b0ee95f0ed0427f39662c9d572350"
+    },
+    "full": {
+      "ref": "84bca787fa85fc2d918730b35e4ee4f98fc911a1",
+      "path": "results/runs/47614250459/extension-1-H060-30-full-amplitude-and-two-energy-valley-flanks-from-real-sources/output/fields/i00/result.json",
+      "bytes": 12242,
+      "sha256": "d0d68243c0ee2390b1139da991c628637160073959eabe64fdb56f04ace61ab7"
+    },
+    "low": {
+      "ref": "84bca787fa85fc2d918730b35e4ee4f98fc911a1",
+      "path": "results/runs/47614250459/extension-1-H060-30-full-amplitude-and-two-energy-valley-flanks-from-real-sources/output/fields/i13/result.json",
+      "bytes": 12626,
+      "sha256": "ebfa4d6830febe505bee70d46b25f35bb9ae6b9c13c0c4f6fc34d8126ffa2826"
+    },
+    "pending": {
+      "ref": "84bca787fa85fc2d918730b35e4ee4f98fc911a1",
+      "path": "results/runs/47614250459/extension-1-H060-30-full-amplitude-and-two-energy-valley-flanks-from-real-sources/output/fields/i11/progress.json",
+      "bytes": 36359,
+      "sha256": "a76171b0e6fd0128b5745a88f25b110865c120f3a42a801963e253444c671609"
+    },
+    "base0": {
+      "ref": "84bca787fa85fc2d918730b35e4ee4f98fc911a1",
+      "path": "results/runs/47614250459/extension-1-H060-30-full-amplitude-and-two-energy-valley-flanks-from-real-sources/output/embedded_sources/i00.json",
+      "bytes": 7346,
+      "sha256": "9ac87a17a30ac0724eee34407451093a459925840be76c94a9f623b6aff0de63"
+    },
+    "base11": {
+      "ref": "84bca787fa85fc2d918730b35e4ee4f98fc911a1",
+      "path": "results/runs/47614250459/extension-1-H060-30-full-amplitude-and-two-energy-valley-flanks-from-real-sources/output/embedded_sources/i11.json",
+      "bytes": 7702,
+      "sha256": "b3d95943e7f9d13f16188cc47143feed4ff4e909f9b7097c46db7e3aee0ef132"
+    },
+    "base13": {
+      "ref": "84bca787fa85fc2d918730b35e4ee4f98fc911a1",
+      "path": "results/runs/47614250459/extension-1-H060-30-full-amplitude-and-two-energy-valley-flanks-from-real-sources/output/embedded_sources/i13.json",
+      "bytes": 7682,
+      "sha256": "1ede2307f6dd58942cbe7cbda768412ee318439c5febc359488304c3182cfa3a"
+    }
+  }
+}

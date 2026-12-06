@@ -1,0 +1,20 @@
+{
+  "name": "H060-full30-actual-3009-field-middle-surface-peak-with-36-material-directions",
+  "script": "amplitude_H060_fixed30_full_amplitude_36_material_directions_at_measured_field_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H060_fixed30_full_amplitude_36_material_directions_at_measured_field_4f20805d.json",
+    "--plan-sha",
+    "1aa00cc76257fb05fdb630a62af735e597bb97907edd684797da4e2d762966cd",
+    "--minutes",
+    "265",
+    "--max-steps",
+    "80"
+  ]
+}

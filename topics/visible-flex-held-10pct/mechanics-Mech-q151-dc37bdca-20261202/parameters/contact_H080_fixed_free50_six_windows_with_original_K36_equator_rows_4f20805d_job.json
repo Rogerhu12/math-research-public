@@ -1,0 +1,22 @@
+{
+  "name": "contact-H080-fixed-free50-two-windows-with-registered-K36-equator",
+  "script": "contact_H080_fixed_free50_six_windows_with_original_K36_equator_rows_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_fixed_free50_from_measured_K36_membrane_peak_and_opposite_pad_4f20805d.json",
+    "--plan-sha256",
+    "75624b408126bce2120b809deee4b94c8f92c69101cd4c9eab6e348f7be61a07",
+    "--cache",
+    "{cache}",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}",
+    "--minutes",
+    "268",
+    "--equator",
+    "{task}/parameters/contact_H080_fixed_free50_six_windows_with_original_K36_equator_rows_4f20805d.json",
+    "--equator-sha256",
+    "41294253cd0b02e7f0cdf82618f309e9cfa69f652af0326ffcebc816aa005dd2"
+  ]
+}
