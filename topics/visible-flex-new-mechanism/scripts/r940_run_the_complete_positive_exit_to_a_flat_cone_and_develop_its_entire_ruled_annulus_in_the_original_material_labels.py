@@ -99,19 +99,17 @@ def strip(u,data,want):
     inputs=periodic(u,np.column_stack([b,bp,A,k,G.reshape(len(u),12)]))
     result=[]
     for z in want:
-        target=r0+z;u0=u.copy()
-        for it in range(32):
-            B=inputs(u0);beta=B[:,0];betap=B[:,1]
+        target=r0+z
+        low=u-np.pi/(2*p);high=u+np.pi/(2*p)
+        for it in range(60):
+            u0=(low+high)/2
+            B=inputs(u0);beta=B[:,0]
             delta=target**2-r0**2
             ell=delta/(np.sqrt(r0**2+(1+beta*beta)*delta)+r0)
-            der=-ell**2*beta*betap/(r0+ell*(1+beta*beta))
-            den=(r0+ell)**2+(ell*beta)**2
-            dangle=((r0+ell)*ell*betap+r0*der*beta)/den
             raw=np.arctan2(ell*beta,r0+ell)
             err=u0-raw/p-u
-            if np.max(abs(err))<4e-14:break
-            update=err/(1-dangle/p)
-            u0-=np.clip(update,-.18,.18)
+            if np.max(abs(err))<1e-13:break
+            low=np.where(err<0,u0,low);high=np.where(err>=0,u0,high)
         else:raise ArithmeticError(('unclosed cone label',z,float(abs(err).max())))
         angle=-raw
         A0,k0=B[:,2],B[:,3];geom=B[:,4:].reshape(len(u),4,3)
