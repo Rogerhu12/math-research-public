@@ -1,0 +1,288 @@
+{
+  "schema": "q151-contact-continuation-runtime",
+  "recorded_utc": "2026-12-06 02:35:26 UTC",
+  "project": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
+  "parent_refs": {
+    "original_223": "7292920f73fff8b9999dbd0751e2939a747d70af",
+    "published_232": "c9370b385086e7d737774efbeed88ab73cb0da73",
+    "published_233": "92e6a5a6dbdebaf05e113211e99bacd4cbbcf8ff",
+    "published_234": "f92aa5cd85ea4058dee74a857f81dab0d9406493"
+  },
+  "pending_235_commits": {
+    "four_archives": "760b7b9a6270f58e8f6c52807a52c608c0813a46",
+    "selected_2": "578f365e903416ecece464aa1771769e98cf6653",
+    "one_mapped_transport": "10f21c5f1a1ca5319f9ed58a0b2b08d16758aae6",
+    "release_45": "35ba617ec6d12aff2efbb0ab226e33d9f2dc7041",
+    "original_short_read": "d7afb2a10cba4a9b2f23b760c6018abacb1ca913"
+  },
+  "release_45": {
+    "producer": "a429fb292060a5293eebeaf0a25141f3851e36a8",
+    "run": 47579033572,
+    "job": 145859045027,
+    "expected_short_read_jobs": 236
+  },
+  "pending_q0": {
+    "h8_fine_source": 15955534377,
+    "h6_polar": 15960870908,
+    "coarse_223_archives": [
+      {
+        "name": "q151-extension-47567689222-1-contact-H060-fixed-sync-from-14-received-actual-states-through-first-return",
+        "id": 15963981804,
+        "bytes": 523076,
+        "sha256": "sha256:579cb87972609d085e67792c2d30111971046fe30aecc633c547ae2ddc643549"
+      },
+      {
+        "name": "q151-extension-47567689222-1-contact-H020-fixed-sync-from-8-archived-actual-states-to-first-return",
+        "id": 15963551875,
+        "bytes": 393652,
+        "sha256": "sha256:fbea9b61ce6fdc1610eb70252ded4e5e1877bb1a16798e313a7a3f4f93ecbf83"
+      },
+      {
+        "name": "q151-extension-47567689222-1-contact-H040-soft-free-from-13-archived-actual-states-to-first-return",
+        "id": 15963164398,
+        "bytes": 610008,
+        "sha256": "sha256:5507dcd655cd7aa2e837b08a598b6804050428a4730c8e208434fc09d2729bc4"
+      },
+      {
+        "name": "q151-extension-47567689222-1-contact-H040-fixed-sync-from-11-received-actual-states-through-first-return",
+        "id": 15962939610,
+        "bytes": 480772,
+        "sha256": "sha256:dcb59df5685ab52c05d0f51ef29fe67cae6c4d734ed347adb3021c82fe5d522d"
+      }
+    ],
+    "remaining_223_job_ids": [
+      145823123123,
+      145823123142,
+      145823123159,
+      145823123165
+    ],
+    "independent_H8_soft_free_270_job": 145834018523,
+    "primary_h6_high_run": 47574088671,
+    "primary_h6_high_job": 145843383540
+  },
+  "source_cp_when_rebuilding": "6e1e491351ae955dd8fa5e65d4cae982c59b76cc",
+  "actual_235": {
+    "head": "6525aad02042abbc3ec2083feb5519edaab81050",
+    "run": 47595560239,
+    "H040_compliant_free": 145911634597,
+    "H020_fixed_sync": 145911634629,
+    "H060_fixed_sync": 145911634632,
+    "H040_fixed_sync": 145911634653
+  },
+  "actual_236": {
+    "head": "21ad5683033cfd43cb4c96b04638e0ec59269276",
+    "run": 47595795869,
+    "diagnostic": 145912396719
+  },
+  "candidate_search_measurement": "6e16d8dfc58c1b45bc3e5530940ce6dd090fc675",
+  "candidate_first_scale": {
+    "commit": "7cf448ecd317fa6eeb7ad09695e9492af369ab62",
+    "script": "scripts/contact_639_current_contact_on_chronological_chord_4f20805d.py",
+    "sha256": "487550966bb4545acab75bf66a6283978c48946ed78a4150eff86ac8509c4317"
+  },
+  "candidate_rejections": {
+    "commit": "f489d8a048796b566de4b716c988f74eecd929fd",
+    "parent": "2db6d99559b546e7b7c1467bff613ef4767f67b0",
+    "files": [
+      [
+        "scripts/contact_639_original_gap_armijo_contact_energy_bound_4f20805d.py",
+        9545,
+        "b9e65f32668fc230c28feee075b7b281feddc33a57c9e72e91829b4e9e2f8e5d"
+      ]
+    ]
+  },
+  "next_actuals": [
+    {
+      "id": 145843383540,
+      "run": 47574088671,
+      "initial_history": "H060 fixed/free through65; own 4131 physical chart",
+      "parent_job": "contact-H060-fixed-free-from-actual65-and-advanced70-to-first-return",
+      "own_registration": "parameters/contact_H060_actual70_after_three_accepted_source_controls_4f20805d.json",
+      "original_producer": "contact_H060_4131_chronological_return_from_own_full_archive_4f20805d.py"
+    },
+    {
+      "id": 145834018523,
+      "run": 47571135896,
+      "fixture": "H080 compliant/free at independent 270°, 3011 directions, G5×8192 source"
+    }
+  ],
+  "main_q0": [
+    [
+      ".2 fixed/free",
+      233,
+      145899548415
+    ],
+    [
+      ".2 fixed/sync",
+      235,
+      145911634629
+    ],
+    [
+      ".2 compliant/free",
+      233,
+      145899548454
+    ],
+    [
+      ".2 compliant/sync",
+      230,
+      145877968968
+    ],
+    [
+      ".4 fixed/free",
+      232,
+      145894590030
+    ],
+    [
+      ".4 fixed/sync",
+      235,
+      145911634653
+    ],
+    [
+      ".4 compliant/free",
+      235,
+      145911634597
+    ],
+    [
+      ".4 compliant/sync",
+      223,
+      145823123142
+    ],
+    [
+      ".6 fixed/free",
+      225,
+      145843383540
+    ],
+    [
+      ".6 fixed/sync",
+      235,
+      145911634632
+    ],
+    [
+      ".6 compliant/free",
+      223,
+      145823123165
+    ],
+    [
+      ".6 compliant/sync",
+      229,
+      145876525806
+    ],
+    [
+      ".8 fixed/free",
+      229,
+      145876525754
+    ],
+    [
+      ".8 fixed/sync",
+      234,
+      145907312781
+    ],
+    [
+      ".8 compliant/free",
+      230,
+      145877969000
+    ],
+    [
+      ".8 compliant/sync",
+      232,
+      145894590073
+    ]
+  ],
+  "measured_at_four_H020_fixed_free_indices": {
+    "totals": [
+      {
+        "index": 10,
+        "g": 1876.729740080999,
+        "h": 1019.4663650910006,
+        "integrations": 48,
+        "tangents": 6,
+        "complete_read_overhead": 13.364983587999177,
+        "G5_seconds": 2896.1961051719995
+      },
+      {
+        "index": 11,
+        "g": 1916.2853251299985,
+        "h": 1056.7036337920035,
+        "integrations": 49,
+        "tangents": 6,
+        "complete_read_overhead": 15.421156784998857,
+        "G5_seconds": 2972.988958922002
+      },
+      {
+        "index": 12,
+        "g": 1639.201924932997,
+        "h": 1041.7390039509974,
+        "integrations": 42,
+        "tangents": 6,
+        "complete_read_overhead": 12.473121806002382,
+        "G5_seconds": 2680.9409288839943
+      },
+      {
+        "index": 13,
+        "g": 1916.3486872130052,
+        "h": 1191.8662009100008,
+        "integrations": 49,
+        "tangents": 7,
+        "complete_read_overhead": 13.587105198994323,
+        "G5_seconds": 3108.214888123006
+      }
+    ],
+    "total_g": 7348.565677356999,
+    "total_h": 4309.775203744002,
+    "fraction_g": 0.6303268837566369,
+    "mean_s": 2914.5852202752503,
+    "remaining_131_same_cost_hours": 106.05851773779384
+  },
+  "next_science": {
+    "H080_fine_true_root": {
+      "commit": "f6e8a64e54274ca4872a8da00ff8d1650519b9f1",
+      "parent": "9f25423d2b1a6d30ca2481c685d614ca9b4dfb39",
+      "files": [
+        [
+          "scripts/contact_639_same_control_measured_material_secant_4f20805d.py",
+          8720,
+          "45c3621fd2bc61aca650193c3fc1ddf60fbea254b0ce4baf4fb0ee6f990ee8ed"
+        ],
+        [
+          "scripts/contact_H080_refined_history_from_recorded_70_to90_coarse_angles_4f20805d.py",
+          4413,
+          "2af3bab9b8e28ccaad8458e05481b4f85b690fe455404e32fbf8fc8412f329a2"
+        ],
+        [
+          "parameters/contact_H080_refined_history_from_recorded_70_to90_coarse_angles_4f20805d.json",
+          4060,
+          "8f93d1f7f5b75bf5787d11cc01a6595e3062ba8f3a0aa10a8eeb3ea8c667e452"
+        ],
+        [
+          "parameters/contact_H080_refined_history_from_recorded_70_to90_coarse_angles_4f20805d_job.json",
+          1022,
+          "91a0b9b48c0411f32e7d1dac71ddd846fc358ad72537cf33f6ac89e4d8086667"
+        ]
+      ]
+    },
+    "H080_independent_8192": {
+      "commit": "92575f1b66477f8c21c7703f0b84db2bd9eb0908",
+      "parent": "f1ac595494ceecc452832d1505614a4bde02a581",
+      "files": [
+        [
+          "parameters/contact_H080_soft_free_3011_8192_from_actual_first_scalar_checkpoint_4f20805d.json",
+          5530,
+          "ce1d13e53f2355f48fea5256a37b3a9ff6791aac74504c95ec680f552b0a5637"
+        ],
+        [
+          "parameters/contact_H080_soft_free_3011_8192_from_actual_first_scalar_checkpoint_4f20805d_job.json",
+          784,
+          "c3d67370adb6aeca89ec4a93da2bfccb450d69a8fe1bc322fef3278786218414"
+        ]
+      ]
+    },
+    "H060_release_spectrum_receipt": "018c5f11f59d9cb87c343cf3b360c4d50da0df40"
+  },
+  "actual_readback_236": {
+    "ref": "2bf28010e8c3592945735784252bd48d301e41d8",
+    "folder": "results/runs/47595795869/extension-1-read-H080-fine-angle-stop-and-H060-actual-polar-spectrum",
+    "H6_polar": "125c7c73d4dac65be191cae2017876d855ecf33b5f83f5d61febcff6a6b5c50d",
+    "H8_fine": "b911caeee7d90c32cfb8c36a14569f5aa6b40c14c6252dbc4b4013c00ade8805",
+    "archive": 15964454802
+  }
+}
