@@ -1,0 +1,8 @@
+{
+  "source_commit": "307f5c2eaf03a7d67b8b13d43d78aa3094d22c4c",
+  "retained_current_manifest": "results/runs/47626063811/extension-1-contact-H020-soft-free295-from-actual-4096-gradient-and-two-springs/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 7926,
+  "tracked_directory_before_bytes": 199099803,
+  "registry_sha256": "81ced741fa61f1d5aedd4fc60cd35863172d2a596612fdadfcc3f158500c0abb"
+}
