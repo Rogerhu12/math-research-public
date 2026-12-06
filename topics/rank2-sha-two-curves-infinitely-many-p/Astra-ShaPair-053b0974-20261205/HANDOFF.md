@@ -36,7 +36,7 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 [第二除法层群矩阵](results/R105-the-original-gaussian-group-matrix-at-the-second-division-level.md)保留全部 E[p²]非零点与下层。真 normal ideal S及其自对偶、同层τ所有wild resolvents、固定分母Euclid及完整Fourier非零已付；同一组Gaussian权给两曲线非零p²阶矩阵，实际modp corank≥rp−⌊r²/4⌋，r=min(D,p)。D2给2p−1，bad D≥4给4p−4；没有换最大整环或把单标量复制成核。det house log≤(9logp+O)p²，仍不能赢得无穷素数量词。
 
-[同一原表的正定中间次数Gram](results/R105-a-positive-middle-gram-matrix-for-both-original-curves.md)把维数真正降到p−2：bad时全条目p整除；实际quadratic term非零时单曲线modp rank≥p−4。原物理各角p²加权正项保严格正定；两曲线可用同一权和列，Gram之和仍正定。det log上界(13logp+3loglogp+O)(p−2)，bad下界(p−2)logp；常数差仍缺，未把quad非零等同usual有限。
+[同一原表的正定中间次数Gram](results/R105-a-positive-middle-gram-matrix-for-both-original-curves.md)把维数真正降到p−2：bad时全条目p整除；实际quadratic term非零时单曲线modp rank≥p−4。原物理各角p²加权正项保严格正定；两曲线可用同一权和列，Gram之和仍正定。det初始log上界系数13，现以[四线Radon饱和整列](results/R105-supplement-saturated-four-line-radon-inputs-and-the-height-twelve-bound.md)降到12；该输入格的最小平方范数确为Θ(p²)。bad下界(p−2)logp；常数差仍缺，未把quad非零等同usual有限。
 
 ## 正在推进
 
@@ -46,7 +46,7 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变；07:28 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85 已于06:27:18 UTC以comment7452988062补交先前五项；R103以comment7453019126、7453221850附号；R104以comment7453260109（06:51:02 UTC）附两项提交号；实际半周期于07:03:05 UTC以comment7453399011附ab75cc63。
 
-- public_read_commit: 0c565cbf3d6f616b2daee023d3f5bad6b44a8a5f
+- public_read_commit: 2f7680c7914371419c2199785c6f538c372c9d90
 - private_read_commit: 8da3b92e8fe4b1d8dee60391aa6c32ed4892a828
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

@@ -142,3 +142,5 @@
 ### R105：真实O(p)维正定Gram之后
 
 [中间次数Gram](results/R105-a-positive-middle-gram-matrix-for-both-original-curves.md)已把实际非零对象降到p−2维，坏条件给p^{p−2}整除。同一组代表和列适用于两曲线；正定和用于两者同时坏。当前高度系数13仍高于坏整除系数1。须在此真实整格或另一个完整原对象中弥合常数差；单个二次项的3坐标不能按每条线或每个det重复计数。
+
+[四线Radon饱和输入](results/R105-supplement-saturated-four-line-radon-inputs-and-the-height-twelve-bound.md)进一步把同一Gram高度系数13降至12，并证明primitive整输入的平方范数至少cp²，不能靠此输入格的隐含分母再降。接着处理原physical kernel的大小或更换保持完整原接口的对象。

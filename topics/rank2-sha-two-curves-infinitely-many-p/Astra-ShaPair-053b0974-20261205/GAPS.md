@@ -91,3 +91,5 @@ The [second-layer Gaussian matrix](results/R105-the-original-gaussian-group-matr
 ### R105: genuine linear dimension, remaining constant budget
 
 The [positive middle Gram](results/R105-a-positive-middle-gram-matrix-for-both-original-curves.md) gives one positive integer determinant of dimension p−2, with p^{p−2} as a divisor under simultaneous original badness. Its current logarithmic upper bound is (13+o(1))(p−2)log p. Thus the quadratic-versus-linear size mismatch is removed for this faithfully linked object, but the leading constants still leave a gap. Nonvanishing of the actual degree-two source term is not supplied, and no equivalence with finite usual Sha is claimed.
+
+The [saturated four-line inputs](results/R105-supplement-saturated-four-line-radon-inputs-and-the-height-twelve-bound.md) lower the same positive Gram upper constant to 12. Their p² squared-norm order is optimal for any primitive integral lift with this initial degree. The remaining gap therefore is not an unpaid common denominator in this input lattice.

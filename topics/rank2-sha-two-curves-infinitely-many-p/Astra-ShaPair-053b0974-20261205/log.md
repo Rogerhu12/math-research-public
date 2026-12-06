@@ -125,3 +125,5 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 2026-12-06 07:33:11 UTC — 登记R105原第二除法层实际Gaussian群矩阵：normal ideal、全wild resolvent、完整p² Euclid/下层边界、显示坐标I^r与共同整权均已付；corank rp−floor(r²/4)真实成立，但高度O(p²logp)不够。R104详细交接移入notes并保链接。继续原小Gram与净预算，未完成目标。
 
 2026-12-06 07:33:55 UTC — 登记R105正定(p−2)维原middle Gram及两曲线正定和。local actual I²/I⁴、全部physical角补正、真实列独立、rank≥p−4的准确前件及height leading13均给完整证明；尚缺strict budget，不把个别quadratic非零当已获usual有限。
+
+2026-12-06 07:45:30 UTC — R105四线Radon输入：真实整数line sums、private-direction整左逆、饱和基、Θ(p²)最优输入范数、共同GL₂平均完整登记；同一两曲Gram高度leading13→12。仍未达到bad divisor系数1，继续处理真实physical bulk和去除补正。
