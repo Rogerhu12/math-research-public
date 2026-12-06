@@ -1,0 +1,14 @@
+{
+  "name": "read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives",
+  "script": "read_a30_K81_M11_fold_and_a90_M13_second_positive_wall_from_own_sources_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--registration",
+    "parameters/read_a30_K81_M11_fold_and_a90_M13_second_positive_wall_from_own_sources_4f20805d.json",
+    "--sha256",
+    "57d7df3b0997fafc8e8efbd7b83959e6c4676ca0635507f558fb222c7443fe93"
+  ]
+}
