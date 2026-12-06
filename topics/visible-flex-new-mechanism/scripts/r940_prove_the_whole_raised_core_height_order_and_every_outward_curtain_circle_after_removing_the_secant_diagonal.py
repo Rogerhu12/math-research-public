@@ -31,7 +31,9 @@ class Cover:
         if not old.finite(gap):raise old.Wide("nonfinite whole-core gap")
         return bool(gap>c["whole_gap_floor"]),[old.lower(gap)]
     def planar(self,desc):
-        iu,du,ih,dh=desc;c=self.p;u=2*self.pi*box(iu,du);h=self.pi*box(ih,dh)
+        iu,du,ih,dh=desc;c=self.p;u=self.pi*box(iu,du)/2;h=self.pi*box(ih,dh)
+        # Central symmetry gives period pi in u. Reflection maps
+        # (u,h) to (pi-u,pi-h), so this quarter of u covers all pairs.
         co,si=u.cos(),u.sin();c3,s3=(3*u).cos(),(3*u).sin();ch,sh=h.cos(),h.sin()
         a,b,B=self.a,self.b,self.B;z=3-4*sh*sh
         dx=-a*si+3*B*s3;dy=b*co+3*B*c3;speed=old.root(dx*dx+dy*dy)
