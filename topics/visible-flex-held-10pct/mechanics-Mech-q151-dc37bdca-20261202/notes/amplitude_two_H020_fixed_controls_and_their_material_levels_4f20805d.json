@@ -1,0 +1,101 @@
+{
+  "previous": {
+    "ref": "3827438d90fa412574894308fc860d68e3ea1710",
+    "path": "notes/amplitude_signed_310_degree_peak_windows_and_H020_fourth_control_runtime_checkpoint_4f20805d.json",
+    "bytes": 5131,
+    "sha256": "ea1e09547ec68286112702da5a234838503a1315ac7cb1c1b5760e7a54822ce9"
+  },
+  "confirmed_batch284": "bf894037cf58adbc23fd1bc63273035df4fd2505",
+  "received": [
+    "9a2c45e00ace8530f565ac1c0c7dc864e4ca946f",
+    "checkpoint/mech-q151-4f20805d-h020-45-received-81st-fixed-full",
+    [
+      [
+        "scripts/receive_H020_fixed45_full_amplitude_at_the_measured_eighty_first_material_field_4f20805d.mjs",
+        6081,
+        "9279141c2554548c52fcc76814708129198f2f9cfec875e02bce17665882ac48"
+      ],
+      [
+        "parameters/H020_fixed45_full_amplitude_at_the_measured_eighty_first_material_field_4f20805d.json",
+        2829,
+        "7dbbb2b711c2e6908ad90b4063884e88be7bd003407771b7594dbc95cd8335f3"
+      ],
+      [
+        "results/source_receipts/H020_fixed45_full_amplitude_at_the_measured_eighty_first_material_field_4f20805d.json",
+        12935,
+        "64ac9cb8994742a5ddbe0587f9e265cc4d265f6647f3e5993c02671da5bd4ac9"
+      ]
+    ]
+  ],
+  "pending_intermediate_jobs": {
+    "H020_full_45": [
+      "04e29205c20f3b901b49d9acc5fbe188dbd70571",
+      "checkpoint/mech-q151-4f20805d-h020-45-intermediate-after-accepted-full",
+      [
+        [
+          "scripts/amplitude_H020_fixed45_full_endpoint_at_the_intermediate_3009_material_level_4f20805d.py",
+          1846,
+          "b9ffc65e7044a27c751014b8a44c98a889985d58f0d870f4b1a7d52b627a209f"
+        ],
+        [
+          "parameters/amplitude_H020_fixed45_full_endpoint_at_the_intermediate_3009_material_level_4f20805d.json",
+          2559,
+          "fb1fbdf27acd5bb5192e90edb84cc52a8a42c54d18a34f9329aac9b8171555cb"
+        ],
+        [
+          "parameters/amplitude_H020_fixed45_full_endpoint_at_the_intermediate_3009_material_level_4f20805d_job.json",
+          562,
+          "af086a7b78cb27718fda058f301c3f9918f44075bfd27e871194ac3e89746f2a"
+        ]
+      ]
+    ],
+    "H020_30_valley_neighbor11": [
+      "275075334482d1d3474db94f95c2c9d158cfb3b4",
+      "checkpoint/mech-q151-4f20805d-h020-30-measured-valley-neighbor-in-intermediate-space",
+      [
+        [
+          "scripts/amplitude_H020_fixed30_eleventh_control_in_its_original_intermediate_material_space_4f20805d.py",
+          2004,
+          "c4180c0d0339bae096485b3104cc3813bd315298e87e0cacff290e8ddf831850"
+        ],
+        [
+          "parameters/amplitude_H020_fixed30_eleventh_control_in_its_original_intermediate_material_space_4f20805d.json",
+          2223,
+          "6f064637f9c01323d5e5163ee1935e161694da9abe2c4d83ff9f83297e144416"
+        ],
+        [
+          "parameters/amplitude_H020_fixed30_eleventh_control_in_its_original_intermediate_material_space_4f20805d_job.json",
+          564,
+          "1a0001f5ac564bdc3fc7ab239f0847dc362d79ebded75d793a4ebe915eeb5eb7"
+        ]
+      ]
+    ]
+  },
+  "quantities": {
+    "H020_full_45": {
+      "accepted_degrees": 45,
+      "h_mm": 0.2,
+      "i": 0,
+      "source_full_force": [
+        "G3=328/328",
+        "G5=556/556"
+      ],
+      "number_of_accepted_iterations": 81,
+      "relative_2985_to_3045_G5_membrane_peak": 0.08183576491201561,
+      "S_mm_difference_2985_to_3045": 3.552713678800501e-15,
+      "primary_source_passes": 6,
+      "primary_space_passes": 5
+    },
+    "H020_valley_11": {
+      "degree": 30,
+      "h_mm": 0.2,
+      "i": 11,
+      "C_mm": 4.862770361555653,
+      "number_of_accepted_3045_iterations": 13,
+      "relative_2985_to_3045_G5_membrane_peak": 0.05596209983019045,
+      "first_x": "715919acbca36a3640ed9fc3bd2cbdba180cc542035bf9088d9b4d7b8cf05e3a",
+      "fine_x": "20b65d7d0f932a3d1a168af8a5ec9bed62a39f0d7d0095adeaf1b6093ad8b2a6"
+    }
+  },
+  "ongoing_fold_registration_note": "K81/M13 root material work and the second positive M13 thickness sources remain attached to batch272 until their actual records are available."
+}
