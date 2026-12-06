@@ -136,3 +136,7 @@ On the actual measured material section the full raw return derivative of a unit
 ## Center, KW and measured physical phase in one block
 
 Including the scalar constant as a third physical column gives an actual three-by-three restricted block with absolute determinant above $.04194594$ and inverse below $27.14828$ in its three scalar coordinates. The phase row here is the frozen functional $\langle\delta R/R'\rangle$ evaluated on the complete material return. [Inputs, physical norms and inverse](../notes/2026-12-06-e68bc6c3-R487-low-schur-center-kw-phase-block.md)
+
+## Joint positive metric and actual weak area test
+
+Adding R507's southern collar and the fixed weak test $W_b^{3/2}$ gives a four-dimensional physical restriction at the unmatched scalar. The crossed KW and metric minor has absolute value above $.22457842$, including the multiplier contribution to the area row. The full determinant is above $.00828238$ and the inverse in the four physical coefficient coordinates costs less than $2620.75$. [Complete joint weak and phase block](../notes/2026-12-06-e68bc6c3-R487-low-schur-positive-mean-four-border.md)
