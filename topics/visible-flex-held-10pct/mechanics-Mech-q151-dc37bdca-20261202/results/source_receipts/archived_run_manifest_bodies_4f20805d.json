@@ -8949,6 +8949,14 @@
       "producer_script": "publish_measured_projected_material_field_and_response_from_its_original_archive_4f20805d.py"
     },
     {
+      "path": "results/runs/47712100813/extension-1-H020-fixed-sync-local-unloading-265-from-measured-270/run.json",
+      "bytes": 20728,
+      "sha256": "439d5106a9a708ec0875e3f57b02065c30c6a5685b6676f1b44907124a620c93",
+      "git_blob": "a938fa0085b731cdd8ccf34fb805a222f481dc11",
+      "source_commit": "ee2213ffee6838206610a94573925870eb65cec0",
+      "producer_script": "contact_H020_fixed_sync_neighbour_from_the_measured_270_degree_field_4f20805d.py"
+    },
+    {
       "path": "results/runs/47712100813/extension-1-H020-fixed-sync-outgoing-275-from-measured-270/run.json",
       "bytes": 20707,
       "sha256": "3c5b52556b61e1b6d349c6df730e303635d9b105e4569a31b07896422144f67b",
