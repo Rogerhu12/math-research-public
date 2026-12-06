@@ -1,0 +1,48 @@
+{
+  "H010_90_i03": {
+    "archive": {
+      "archive_id": 16001667444,
+      "archive_bytes": 215724012,
+      "archive_sha256": "a88f54f550afc7c3a2f1b3768db6c7fc7facdecfcea21341a0863ecf2fe2d57e",
+      "archive_name": "q151-extension-47679276088-1-H010-90-third-fixed-control-last-111-G5-blocks-at-the-measured-82nd-field",
+      "run_id": 47679276088,
+      "job_id": 146176328884,
+      "source_commit": "bd6a67aac107e47c44a49afb82fae3656e6fe849"
+    },
+    "resumed_request": [
+      "parameters/amplitude_H010_fixed90_third_control_from_its_445_measured_G5_source_blocks_4f20805d.json",
+      "5b7459e0d60222a79f14ecd4250d22cfcb90c219fb662a7fe710ce3a2e9c0a4f"
+    ],
+    "resumed_job": [
+      "parameters/amplitude_H010_fixed90_third_control_from_its_445_measured_G5_source_blocks_4f20805d_job.json",
+      "65272101634ba75da7c99ed338fb0685739d7ad0cea4595845a17df765a36092"
+    ],
+    "resumed_worker": [
+      "scripts/amplitude_H010_fixed90_third_control_from_its_445_measured_G5_source_blocks_4f20805d.py",
+      "c97399cd2299cf23a4a378fddb55ae306280293aefd5fe1aa6833705b3d0b2db"
+    ]
+  },
+  "H020_45_i00": {
+    "archive": {
+      "archive_id": 16001902657,
+      "archive_bytes": 216958203,
+      "archive_sha256": "c44b2d7fd5266cc0d92cd8628890b7536b5e53867b73514a5bc8d43a07bef185",
+      "archive_name": "q151-extension-47681907783-1-H020-45-full-intermediate-field-from-its-measured-80th-source-with-24-HVPs",
+      "run_id": 47681907783,
+      "job_id": 146184716722,
+      "source_commit": "267dd9e86c1f8aaecd935b2d51797acc22fd5b1c"
+    },
+    "resumed_request": [
+      "parameters/amplitude_H020_fixed45_full_intermediate_field_after_its_eightieth_measured_iterate_4f20805d.json",
+      "a7573671ea00b723d2793c8aefdba67ef29ee9b40c6efb992bf9275861a91c8c"
+    ],
+    "resumed_job": [
+      "parameters/amplitude_H020_fixed45_full_intermediate_field_after_its_eightieth_measured_iterate_4f20805d_job.json",
+      "bc08da7bdb89caa2bd19bb35efe9e4e1da825c6503b6cf9daa5439641db9faa5"
+    ],
+    "resumed_worker": [
+      "scripts/amplitude_H020_fixed45_full_intermediate_field_after_its_eightieth_measured_iterate_4f20805d.py",
+      "fe2e541709a3024d77e22b2b8ac7a17b295d32b19e10845f3de8e0448ba3133f"
+    ]
+  }
+}
