@@ -1,0 +1,15 @@
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {readScalarProblem} from './2026-12-06-e68bc6c3-R487-low-schur-input.mjs';
+import {certifyMobiusTrial} from './2026-12-06-e68bc6c3-R487-low-schur-type.mjs';
+import {metricPortBounds} from './2026-12-06-e68bc6c3-R487-low-port-audit.mjs';
+import {supportMetricLadder} from './2026-12-06-e68bc6c3-amplitude-scalar-witness-global-metric-enclosures.mjs';
+const P=readScalarProblem(), data=JSON.parse(readFileSync(new URL('./2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json',import.meta.url)));
+const magnitude=metricPortBounds(data,true).columnBound;
+if(!(magnitude<1100))throw Error('material amplitude slope');
+const q=Buffer.alloc(848*47*8);let k=0;
+for(const row of P.trial.nodalJets)for(const a of row[2])q.writeDoubleLE(a,8*k++);
+const nodalAccelerationSHA256=createHash('sha256').update(q).digest('hex');
+const audit=certifyMobiusTrial(P.trial.nodalJets,P.times,supportMetricLadder(data,2048));
+if(!(audit.minW>.63196&&audit.maxBtt<-.38862&&audit.lowDet>1.61125))throw Error('continuous type bounds');
+console.log(JSON.stringify({nodalAccelerationSHA256,magnitude,audit},null,2));

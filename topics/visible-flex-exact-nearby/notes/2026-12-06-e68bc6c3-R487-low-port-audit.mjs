@@ -11,7 +11,7 @@ function ep(x){if(x<=-96n*ONE)return [0n,1n];if(x>96n*ONE)throw Error('exp range
 const ex=a=>[ep(a[0])[0],ep(a[1])[1]];
 function isqrt(n){if(n===0n)return 0n;let x=1n<<BigInt(Math.ceil(n.toString(2).length/2));for(;;){let y=(x+n/x)>>1n;if(y>=x)return x;x=y;}}
 const sqrt=a=>[isqrt(a[0]*ONE),isqrt(a[1]*ONE)+1n],pt=a=>{let x=(a[0]+a[1])>>1n;return [x,x];};
-export function metricPortBounds(data){
+export function metricPortBounds(data,withColumn=false){
  const specs=[data,data.amplitude.minus,data.amplitude.plus],nn=2048,end=hex(data.knots.at(-1)[0]),step=div(end,I(nn)),all=[];
  for(const spec of specs){
   const p=spec.knots.map(s=>s.map(hex)),cb=p.slice(0,-1).map(([a,v,dp,da],i)=>{const [b,z,dq,db]=p[i+1],hh=sub(b,a),d=mul(dp,hh),e=mul(dq,hh),m=sub(z,v);return {a,b,hh,l:sub(a,da),r:add(b,db),v,d,c:sub(sub(mul(I(3),m),mul(two,d)),e),f:add(add(d,e),mul(I(-2),m))};});
@@ -22,9 +22,9 @@ export function metricPortBounds(data){
    if(!U)throw Error('missing cubic');const bump=abs(hex(spec.bump[2]));box.push([U[0]-bump[1],U[1]+bump[1]]);
   }all.push(box);
  }
- let G=zero;for(let j=0;j<nn;j++){const a=all[0][j],d=abs(sub(all[1][j],all[2][j])),delta=mul(I('.024576'),d);G=add(G,mul(step,[a[0]-delta[1],a[1]+delta[1]]));}
+ let G=zero,peak=0n;for(let j=0;j<nn;j++){const a=all[0][j],d=abs(sub(all[1][j],all[2][j])),delta=mul(I('.024576'),d);peak=max(peak,d[1]);G=add(G,mul(step,[a[0]-delta[1],a[1]+delta[1]]));}
  const E=ex(I('10.4')),iv=div(one,E),co=div(add(E,iv),two),si=div(sub(E,iv),two),x=div(one,sqrt(add(I('.4175'),add(mul(I('.5825'),co),mul(I('.75'),si))))),rho=mul(x,sqrt(sub(I('.835'),mul(I('.3975'),sq(x))))),south=ex(I('-4'));
- const n=a=>[Number(a[0])/2**128-1e-15,Number(a[1])/2**128+1e-15];return {logNorthScale:n(G),northW:n(mul(ex(G),x)),northRho:n(rho),southW:n(south),southRho:n(mul(I('.998'),south))};
+ const n=a=>[Number(a[0])/2**128-1e-15,Number(a[1])/2**128+1e-15];return {...(withColumn?{columnBound:Number(peak)*16384/2**128+1e-9}:{}),logNorthScale:n(G),northW:n(mul(ex(G),x)),northRho:n(rho),southW:n(south),southRho:n(mul(I('.998'),south))};
 }
 export function physicalTraceBudget(c) {
  const S=1n<<256n,N=256,a=0.43,view=new DataView(new ArrayBuffer(8));

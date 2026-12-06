@@ -1,23 +1,11 @@
-import {readFileSync,writeFileSync} from 'node:fs';
+import {writeFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
-import {createFrozenMetric} from './2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric.mjs';
-import {makeScalarKWTimeJets} from './2026-12-06-e68bc6c3-scalar-frozen-kw-time-jets.mjs';
-import {makeScalarBVP} from './2026-12-06-e68bc6c3-R487-scalar-bvp-kernel.mjs';
-import {makeFixedTimeMetricMesh} from './2026-12-06-e68bc6c3-R487-scalar-fixed-time-and-polar-adapters.mjs';
 import {mobiusCosineMatrix} from './2026-12-06-e68bc6c3-mobius-scalar-boundary-wrapper.mjs';
 import {scalarPolarPort} from './2026-12-06-e68bc6c3-amplitude-full-threefold-scalar-polar-boundary.mjs';
-import {makeDirectScalarTrial} from './2026-12-06-e68bc6c3-direct-mobius-scalar-trial.mjs';
-import {fixedProblem,angularPhysics,physicalCuts} from './2026-12-06-e68bc6c3-R487-low-schur-field.mjs';
+import {angularPhysics,physicalCuts} from './2026-12-06-e68bc6c3-R487-low-schur-field.mjs';
 import {runLow,certifyDyadicSchur} from './2026-12-06-e68bc6c3-R487-low-schur-frames.mjs';
-const get=n=>JSON.parse(readFileSync(new URL('./2026-12-06-e68bc6c3-'+n,import.meta.url)));
-const state=get('R487-direct-scalar-first-receipt.json'), hd=get('R487-scalar-harmonic-coordinate-checkpoint.json'), dat=get('amplitude-frozen-conformal-metric-data.json'), z=Array.from({length:848},()=>new Float64Array(94));
-for(const n of ['000','032','064']){
- const b=get('R487-direct-scalar-first-state-'+n+'.json'), cols=b.lastColumnExclusive-b.firstColumn, binary=Buffer.from(b.payload,'base64');
- for(let i=0;i<848;i++)for(let j=0;j<cols;j++)z[i][b.firstColumn+j]=binary.readDoubleLE(8*(i*cols+j));
-}
-const harmonics=Buffer.from(hd.HBinary64LE,'base64');
-hd.H=Array.from({length:hd.HRows},(_,i)=>Array.from({length:hd.HCols},(_,j)=>harmonics.readDoubleLE(8*(i*hd.HCols+j))));
-const problem=fixedProblem({state,z,hd,dat,times:hd.time,makeScalarKWTimeJets,createFrozenMetric,makeScalarBVP,makeFixedTimeMetricMesh,makeDirectScalarTrial});
+import {readScalarProblem} from './2026-12-06-e68bc6c3-R487-low-schur-input.mjs';
+const problem=readScalarProblem(),z=problem.z,hd={time:problem.times};
 const M=Number(process.argv[2]||24),sub=Number(process.argv[3]||3),substep=Number(process.argv[4]||.4),angles=Number(process.argv[5]||145),capDegree=Number(process.argv[6]||M);
 if(!(M>=1&&M<=64&&sub>0&&substep>0&&angles>=2*M+1&&capDegree>=M&&capDegree<=64))throw Error('invalid finite observation request');
 const sample=angularPhysics(problem,angles,M), capAngles=Math.max(161,angles), capSample=angularPhysics(problem,capAngles,M), C=mobiusCosineMatrix(46,capDegree,.43),caps=[0,847].map((r,side)=>{
