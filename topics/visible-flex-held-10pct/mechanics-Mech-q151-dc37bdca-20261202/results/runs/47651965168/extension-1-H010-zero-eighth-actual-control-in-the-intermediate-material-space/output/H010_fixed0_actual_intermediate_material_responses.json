@@ -1,0 +1,19 @@
+{
+  "8": {
+    "control": 8,
+    "target_C_mm": 5.9849481372992654,
+    "contract": "6683fe48d38514c2a8f0320cc39e28b3da93991839594037a7fdfc9e2cb6874c",
+    "current": {
+      "member": "correction/cc6b7456d9d4216d451e6a073c40c239552f0e1f735c364cd410521d5f9cd150.npz",
+      "x_sha256": "cc6b7456d9d4216d451e6a073c40c239552f0e1f735c364cd410521d5f9cd150",
+      "g_sha256": "a0c101a7eafcc73a14d53b3292eea800da789678e41f002d8475aa14938c8961",
+      "sha256": "7f5a7e1327964891951b1699649192e4f88ca9d0a366a85c28c183ccf4df5ae2",
+      "iteration": 7
+    },
+    "current_source": "G3",
+    "stationary": true,
+    "stop": null,
+    "comparison_file": "fields/i08/actual_intermediate_comparisons.json",
+    "comparison_sha256": "72b100c99bd49d7811fa052dfdf239c06d6942b0d5693f3578965e620781321f"
+  }
+}

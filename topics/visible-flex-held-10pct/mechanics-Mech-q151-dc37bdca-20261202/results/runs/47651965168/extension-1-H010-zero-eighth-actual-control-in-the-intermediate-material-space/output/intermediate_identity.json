@@ -1,0 +1,27 @@
+{
+  "request": "18c25c322b710145e185e16eabb3af4ab1290bcf9bc82c82bfb9a30c6fe00b03",
+  "natural_H0": "a7ae625102157474ff03cedb89e2632bd57003ceedea593a6f0efd1e3ac73ad1",
+  "degree": 0,
+  "h_mm": 0.1,
+  "dimensions": [
+    2985,
+    3009,
+    3045
+  ],
+  "fixed_C_S": 3001,
+  "controls": {
+    "8": {
+      "target": {
+        "degree": 0,
+        "target_mm": 5.9849481372992654
+      },
+      "legacy_x": "5f26ef666752c19c6c5851f7be2a344e9dae36e9418d297a7ab0f76bede6ef51",
+      "embedded_x": "754b2837e03ec194f0f0c74493c13cca1ae5580c186d62a9ba4cbce7485a35f1",
+      "gradient": {
+        "G3": "655b83a21ec1008807fbd3825542a943e8cc47244f0455bb4a5c2abd0286f3d1",
+        "G5": "2875a3f2c6a258dd59cf4a6eb8c7e462cf494bc2c7201c724b0d69aa3b876ac3"
+      },
+      "fine_x": "e6d9cab803b3dccec21f4d8af9153bbc47b8ce633af3e2de68a334e6a0d9b414"
+    }
+  }
+}
