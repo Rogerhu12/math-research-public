@@ -686,3 +686,14 @@ root全文读远端3597f71d，独核global的char0 analytic orbit、ω⁴分支m
 ### 2026-12-06 01:48 UTC — 两条原曲线的实际supersingular正trace
 
 root全文读681940ca并亲读Pollack–Rubin刊版(arXiv math/0509604对应Annals159(2004)447–464) §7的ω_n^+定义与(10)、Theorem7.3、§8 Lemma8.3全证明及8.2中no-finite-submodule调用。ω_1^+=1给first-layer符号−；rank2用usual control迫T²，p-unit二阶系数使TX pseudo-null再由no-finite-submodule杀掉，从full MW injection得Sha=0。固定period模块给统一B；在本位除D²后原A_d(t)A_d(t⁻)整，trace模p是(p−1)Σa_d²。不同体积的real positivity未代替modp供给。原relative-fibre稿native已推ce01958601b3bb7be7445792680fb834a309cb15，两次非FF均即时actual pull/rebase，read be4aff9b4a1e844a5e898f6454fe99ff3e34f31a、规则未变。private自01:38重建并pull的两次ENOSPC均失败，未冒报actual pull成功，正在修复稀疏index再重试。
+
+
+### 2026-12-06 02:01 UTC — 原outer-base的统一O(k)系数与规则同步恢复
+
+root全文读47d4fda9，global全文独审通过。核最高binomial步仅需≥qλ、nodes h<k距离exact p^hλ、cardinal每cell误差≥φ(q)λ；Gaussian两嵌入CRT保degree且qBj改动不破old。逐basis row的指数均为Z_p，非中心diagonal constant unit、center为4λ，故outer Neumann严格收敛但内区不声称。R102母稿native已推c32c486f0025d383c40bd0aa2ba12f7370ce836b，连续三次非FF均立即pull/rebase，read d367bf2c3481c901692875254ce1be2e7f373153规则未变。新增Longo–Vigni已刊前件及openai/math head增核、完整接读e7c29b16注册稿，记专页。
+
+private普通clone/sparse转换先后因ENOSPC和SIGKILL失败；对自己只读clone验证全部root文件hash后按Git官方sparse-index格式构造临时索引，以git write-tree严格等于原HEAD tree、git status clean双重验证，再换入1133-byte index。01:59:47.147364 UTC实际git pull成功至71bb0072b189bb26197f300a6a4aea59816342af，私根blob未变；没有以API或clone代替actual pull。旧只读副本在逐root blob校验后清除。
+
+### 2026-12-06 02:19 UTC：外环稿的实际恢复
+
+02:16观察到public实际pull/rebase至fc0a57f4b39478523508d93a6bce310f50278d44成功，root/topic规则未变；其后push非快进，立即再次pull时ENOSPC。未把27bca454336e596eb4a4d9d7e8236d354a20c3a3算作已发布。先核working tree clean并保存完整补丁及SHA256，再仅移除本会旧clone的可再生.git，保留全部工作文件；新的tree:0、depth1 clone至c5898612087f32cd429368cdc4034b734f907062，以255个原blob逐项SHA核对重建稀疏索引，write-tree与HEAD完全相等且status clean。随后重施同一完整稿并实际pull/rebase/push；新clone本身不替代actual pull。并行核稿继续，新增unit-coordinate、constant-only与supersingular all-depth稿均保存在本会staging，逐稿审后提交。

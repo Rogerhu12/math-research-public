@@ -474,3 +474,6 @@ R101 relative-fibre补充排除了所有非0水平/vertical generic障碍，列�
 
 
 R102的positive trace已给p-unit⇒至少一原Sha[p∞]=0，固定B、完整signed主猜想与usual control均付。缺口仍是无限inert p的p∤B²Hp；正数可整除p，trace/different也不免费提高赋值。
+
+
+R101 outer-base上界现为同一finite Gaussian directions的统一p^{k+4/φ(p^k)}；深扭点a≥k全部同时覆盖。原点及小导子confluent glue仍未付，不能把闭点的integral saturation隐入解析外环域。

@@ -609,3 +609,8 @@ canonical相位、每个retained Euler、cyclic odd quotient和identity反射已
 ## O102：原supersingular正trace的水平非零
 
 需对任有限例外集外的p≡3(mod4)证明新Hp不被p整除，或给更弱但足以保证原signed二阶系数char0非零的准确输入。Hp是两原曲线实际first-layer值的同一正有理数，所有usual局部条件和fixed denominator已经接回；严格正性或有限计算不足。可检查有限Manin符号关系如何控制same-p Fermat-log二阶权，不把fixed-level其他曲线的计算当无穷供给。
+
+
+### O101 外base已经有同一解析解
+
+外环域0<v(Y)≤1/φ(p^k)的O(k)预算已真实付清，且Gaussian方向同时保degree与old条件；不是仅逐扭点存在一组解。还须处理Y=0、低导子和同一coefficients的兼容，才可用quadratic gap。一般(p^D,Y^s)子模在深扭点也有小代价而闭点D任意，不能仅用边界密度、char0 Smith或outer最大模估计断言global上界。

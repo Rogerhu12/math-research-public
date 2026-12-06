@@ -27,19 +27,13 @@
 - R57–98的负311 donor、fixed old各桥、physical非代数/非D-finite、全位wild/nongenerator/marker费用及原trace-zero双边账均保存在结果目录；全χ μ=0、principal λ界和有限markers均未给principal非消失。
 
 
-- R99：原complete W_j有固定Gaussian alphabet，完整Hecke树与ρ=−219/137反射；原product阶≥r iff全部tame和w_j∈I^r，双bad给third primitive全整。真rational slope周期零、residue/log标签states无界均已付。relative tensor反轴恒j+O_p(1)，正轴r>h为0、r≤h为j+O_p(1)；centered第三primitive一个Q(i) identity读数保完整阈值。新oriented square精确w²=C₀²√(k₁₃₇k₂₁₉)/(4qη₁)[ρH₁₃₇/H₂₁₉]A₁₃₇♯A₂₁₉，doublebad给二/三次矩l^⌈a/3⌉、l^⌈a/6⌉；第一矩l^⌈a/2⌉无条件。Fuchs族的整个odd商I⁴和同q determinant读数已付，尚缺其无限本位非零。
-
-- R99全塔：Fuchs族整个U_J有64W_J∈I⁴；任h≤3 compatible full generators的zero-augmentation primitive乘64全整，同一Haar方向全塔house≪B√|U_J|log^h(2|U_J|)Jlog²(J+2)。fixed rational rotation真span维数≥φ(q^(J−1−a))，不能借有限Brandt值构造有限维log反演。两原self表逐点为C/e_d V_d，故同一前件也各有64X_d∈I⁴；base、phase、完整parent核定。新同时零池在正密度J上有≫q^(J/2)/loglog(q^J)个两原对角strict zero sites；原Gaussian四平方返回已付。Sardari已证6+ε进一步给每c₀ modq^k中的实际共同零盒，只要q^k∏ℓ_i^H_i≤q^(J/(12+η))；同一raw二阶primitive为整数等差/加法分离片段，仍不等于wild纤维零或principal非零。
-
-- R99真composite：任有限good Gaussian单轴素幂α的同一完整X_α仍有固定alphabet；G_βG_α规范给绝对反射。first删除保两horizontal平移，higher保真实root fibre。cofinite双bad给非cyclic全群64I⁴；明确cyclic商后一个Q(i) identity/正有理读数精确跟踪各study分母，真实√modulus house尚未突破。
-
-- R99对角新接口：同一actual X¹³⁷,¹³⁷+3X²¹⁹,²¹⁹=Y为固定integer alphabet。对q=1(mod4),−1(mod3)，绝对pure相位ε_d^J、a₁₃₇²,a₁₃₇a₂₁₉,a₂₁₉²∈Q_q与−3 nonsquare给原Y的T²系数非零 iff 至少一原M′非零。真composite wild-only cyclic quotient的两个centered差逆在identity给z∈Q，各q_i分母exact J_i−1−min_d v(Ca_d²)，双bad则为0；无其它分母素数。两行真实不同Euler用common companion return保mod q_i同单位。house仍含全部tame纤维与√|G|，未证明任有限例外外出现增长。
+- R99已证完整原self/cross表的fixed Gaussian alphabet、全部Hecke父层、绝对old相位、cofinite双bad下全筛选塔64I⁴及真实composite版。Y=X137,self+3X219,self在q=1(4),−1(3)的T²非零恰读至少一原M′；wild-only第二primitive的同一Q identity精确给各study分母，但house保全部tame/√modulus成本。原共同零池、每指定圆柱长零盒、整数primitive等差片段已付；真实old差可保这些性质却无条件2I⁴，故不再借返回/Hecke/alphabet替代原principal。完整oriented square、mixed张量和各阈值直接查结果目录，不重做。
 
 - R100：原signed W的disc3 Brandt、exact good谱、B×延拓和唯一Gaussian CM lift已付；完整even angular角色（含tame/inflated）的old genus精确为λ₀=τ_D⁻¹χ₁₃₇N，Hecke两因子就是原137/219。共享study的多split辅助与两不同惯性首星均有真实oriented square模norm ideals；任一bad迫双惰星first×first mixed的ℓ^ceil(a/2)，真实unit供给仍缺。
 
 - R100全fixed-S translates：保原λ₀与完整ordinary父层后，全部任长非交换words的实际整measure恰生成原(M137♯M219) ideal；无T-pole。raised parent非零可全在新s-unit角色，inert首星norm/log再投影也可全杀；此路不能凭换向量降低原阶。
 
-- R101：固定H=U((1+100i)z)−U((1−100i)z)在每个大split p的principal首导exact ℓ(β/barβ)(1−barπ⁻¹)≠0；包含degree13原公共divisor且固定全纯Bezout已付。四权真实厚化在双bad下逼D≥4k−1−v(M′H)。全cone保ρ=p·barπ⁻²后，strict saving iff 所有tame θ的M_H属于ε=+原M_d的bounded angular ideal；满足即B=1、D_k≤C_p的完整base表示。全annuli精确分离和异深四权给ideal失败时D_k≥(2/s)k²−O_p(k)，故o(k²)上界已足够。无同号源大k无解；原principal共根仍未排除。两原V_k各自的全Spec支持已收至Y=0；char0最大Smith指数4k+O_p(1)，整闭点成本仍欠。
+- R101：固定H=U((1+100i)z)−U((1−100i)z)在每个大split p的principal首导exact ℓ(β/barβ)(1−barπ⁻¹)≠0；包含degree13原公共divisor且固定全纯Bezout已付。四权真实厚化在双bad下逼D≥4k−1−v(M′H)。全cone保ρ=p·barπ⁻²后，strict saving iff 所有tame θ的M_H属于ε=+原M_d的bounded angular ideal；满足即B=1、D_k≤C_p的完整base表示。全annuli精确分离和异深四权给ideal失败时D_k≥(2/s)k²−O_p(k)，故o(k²)上界已足够。无同号源大k无解；原principal共根仍未排除。两原V_k各自的全Spec支持已收至Y=0；char0最大Smith指数4k+O_p(1)，整闭点成本仍欠。现已在整个0<v(Y)≤1/φ(p^k)外环域给同一Gaussian方向解析解、范数≤p^{k+4/φ}，old/degree同余均保；内区glue未付。
 
 - R102：两原supersingular first-layer的Hp≥0、B²Hp∈Z（B固定）及Hp≡−(a137²+a219²) modp已证；p≡3(4)时p∤Hp即至少一原Sha[p∞]=0。尚缺无限p的非零余数。
 
@@ -47,16 +41,16 @@
 
 R64原single/double支持及R86–94给固定p的usual有限双向判据；需无穷moving p排除两原principal M′同时消失。共同AP上的1244U_q全角张量、完整负母principal及trace-zero X都是原接口，尚无独立水平非零下界。
 
-当前优先固定theta差donor的精确一阶非零如何经完整isogeny系数表示传入原两P_d，以及原Y有理分母/原mixed矩供给。前者已等价于全θ原同号Mellin ideal，尚缺该前件；当前主攻subquadratic系数预算。新真实old差test可保全部原零盒、Hecke law、finite alphabet却无条件2I⁴，不能忽略原old投影。原Hankel/Padé仍保wild、nongenerator、marker-split及arch费用，raw零池或nonprincipal非零不移作principal。
+当前优先固定theta差donor的精确一阶非零如何经完整isogeny系数表示传入原两P_d，以及原Y有理分母/原mixed矩供给。前者已等价于全θ原同号Mellin ideal，尚缺该前件；当前主攻原点/外环域glue的subquadratic预算、137旧Steinberg的平衡四阶restricted转移及supersingular原二阶矩。新真实old差test可保全部原零盒、Hecke law、finite alphabet却无条件2I⁴，不能忽略原old投影。原Hankel/Padé仍保wild、nongenerator、marker-split及arch费用，raw零池或nonprincipal非零不移作principal。
 
 #85/#84/#86同步及提交号见[协调记录](notes/coordination-backlog-20261205-1902.md)。较早路线和已排除的桥均保存在结果/open/GAPS，不重做。
 
 ## 实际同步与规则
 
-01:38:56 UTC public实际pull至8ecd2cc49f1，root/topic未变，f57bc26f完整入native；private最近成功actual pull仍00:45:09 UTC、16182ab35185；01:38起重试两次ENOSPC，正改稀疏index再pull。#85内容限流未解除，待评正文/提交号已保存。
+01:38:56 UTC public实际pull至8ecd2cc49f1，root/topic未变，f57bc26f完整入native；private稀疏索引修复后01:59:47 UTC actual pull至71bb0072b189，私根未变。#85内容限流未解除，待评正文/提交号已保存。
 
-- public_read_commit: d367bf2c3481c901692875254ce1be2e7f373153
-- private_read_commit: 16182ab3518598b9f0031b13f83dbcc8c6daf35f
+- public_read_commit: f5de0950aeec8d72288df6b637cfdb1f3484409f
+- private_read_commit: 71bb0072b189bb26197f300a6a4aea59816342af
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714

@@ -504,3 +504,8 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 ## R102：两条原曲线在supersingular研究素数的正有理trace
 
 完整证明：[positive supersingular trace](results/R102-a-positive-trace-of-the-original-supersingular-first-layer-values.md)。对充分大p≡3(mod4)，取实际Pollack L_d^+(T)=T²A_d(T)，a_d=A_d(0)。原plus modular symbols的一阶order-p值θ_d(ζ_p)=−L_d^+(ζ_p−1)，于是Hp=Tr((θ137(ζ)θ137(ζ⁻¹)+θ219(ζ)θ219(ζ⁻¹))/((1−ζ)(1−ζ⁻¹))²)≥0，B²Hp∈Z的B固定，且Hp≡−(a137²+a219²) modp。−1 nonsquare使p∤Hp等价至少一a_d为unit；Pollack–Rubin完整usual ground control与no-finite-submodule据此给该原Sha[p∞]=0。正性本身仍允许p|Hp；没有证明无穷p的非零余数。deeper trace的different floor在4/8阶相同，未冒称额外消失阶自动给更多p整除。
+
+
+### R101 补充：同一真实ordinary外环域上的线性成本表示
+
+完整证明：[outer-base solutions](results/R101-supplement-the-outer-base-of-the-actual-ordinary-dilation-module.md)。对每个q=p^k与任一原P_d，在0<v(Y)≤1/φ(q)的整个base annulus有同一有限组Gaussian unit dilations，使每个integral target都有一组相容analytic coefficients，supnorm≤p^{k+4/φ(q)}。方向可同时保dNα≡C modp^k及任prime-to-p old congruence。实际cardinal polynomials节点(1+Y)^{Bj}分母价kφ(q)v(Y)，在每个actual additive cell误差≥φ(q)v(Y)；真cone及unit第四矩选每shell一个unit mass bin，center为Y⁴unit，故整矩阵Neumann倒数统一收敛。涵盖全部a≥k的p^a-扭base，但不把点值拼成原点界；内区/Hermite glue和闭点p成本仍欠。
