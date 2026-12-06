@@ -114,100 +114,9 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 
 这一段全部原对象、精确费用和未闭门逐字保存于 [截至R1194的open](notes/2026-12-06-open-through-r1194.md)。原λ₁不能用辅助λ₅替代；原Heegner全深非零、真实双log二次项以及同一数的净高度仍待支付。已证复首矩、固定窗比值、完整群环本原与多条辅助斜率均不作横向指定系数非零。各旧分支仍开启。
 
-## R1186 后的原门
+## R1186–R1204 的完整接续
 
-[只会在当素中央权出现的大分母与全部深度](results/R1186-sieved-primitives-and-the-same-primes-central-denominators.md) 已登记。现在已无未控的大非中央分母；须对这个明确的真实序列证明超过误差的lcm增长，或直接给无穷大分母。原order/type、有限phase能量和非D-finite性质不构成该算术下界，继续精确theta准周期及原CM标记的输入。
-
-
-## R1187 后的原门
-
-[原秩零截面的简单flex与固定秩至少二的E44217](results/R1187-a-fixed-rank-at-least-two-curve-from-the-simple-flex.md) 已登记。新固定曲线和原E17可组成允许的有限族，但三处简单权零与可调的空间一次切向均不付ordinary weight导数。继续两rank2/两rank0真实四源的multiplicative关系，所有Taylor卷积及非单位条带必须保留。
-
-
-## R1188 后的原门
-
-[原双离散对数的固定层权一截面](results/R1188-the-original-double-logarithm-on-a-fixed-level-eisenstein-section.md) 已登记。固定层截面在原端点的非零比例趋1已付；仍须证明同一原两log加权和M(q1,q2)在无穷研究p非零，单项非零、PGL重标或无权Hecke谱均不付此门。
-
-
-## R1189 后的原门
-
-[原双log的固定整数Brandt源与多非零斜率](results/R1189-the-fixed-integral-brandt-source-and-many-original-nonzero-slopes.md) 已登记。已把原M精确置于固定整数源，并证明无穷p的完整群环本原及无界多个真非零斜率。仍必须把某原非零混合二项式系数压到指定(1,1)；全部斜率的复非零及非零cell均不排除统一元四阶以上消失。单q带log算子可能升level，不能无证明当作固定Brandt矩阵。
-
-
-## R1190 后的原门
-
-[原中央分子的固定层全纯形式与普通全深log-theta](results/R1190-genuine-fixed-level-modular-inputs-at-both-central-primes.md) 已登记。现在两种研究素数都落在真实固定层、同一标记上的明确模形式评价。需在无穷惰p证明C_p的该CM值非零，或在无穷split p证明原全精度log-theta的该点评价非零；形式非零、全局q展开非零和不存在有限unit函数表达均不能替代单点门。
-
-
-## R1191 后的原门
-
-[四个真实来源的权一Mehler转换与CM权方向](results/R1191-the-four-real-sources-mehler-transform-and-two-cm-weight-directions.md) 已登记。固定有限族E17/E44217的主门现在可读成正密度射线分裂p上一个指定CM点评价的非零。此差切向具有无穷多个Qbar线性独立Fourier系数，仍可能在该点消失；需要单标记非零而非全局向量非零或错误有限阶Kronecker类型。
-
-
-## R1192 后的原门
-
-[同一个Eisenstein整数上的原两环类对数](results/R1192-the-two-original-ring-class-logs-on-one-eisenstein-integer.md) 已登记。原标记已由同一个全局Eisenstein整数ab在两个惰素处读取，旧向量只在固定模数上变化。仍须证明这一个真实带权范数壳和在无穷研究p非零；固定整数W、普通Brandt邻接和复非零不直接给其模p混合二次项。
-
-
-## R1193 后的原门
-
-[原第一wild射线谱的统一高度下界](results/R1193-the-uniform-height-obstruction-for-the-true-first-wild-spectrum.md) 已登记。此实际下界排除用同一第一wild标量的RMS<1获得大p非零矛盾；它不排几何均值、较深层或真实rankzero源系数的迹。当前正在对原S/H3的同标记交叉谱证明有理中心迹的非零与小绝对值，尚未完成。
-
-
-## R1194 后的原门
-
-[固定旧向量与单一S3 theta的原双对数卷积](results/R1194-the-fixed-old-brandt-vector-and-one-s3-theta-convolution.md) 已登记。固定原W已完全归为至多八个有理旧常数及唯一S3 theta的两扭；仍须原二阶加法卷积在无穷研究p非零。Galois张量分解、完整卷积复非零及反演实性不能替代指定二阶系数。继续核同一旧左线的真rank1 companion E17⁴与跨辅助素位右线传递。
-
-
-## R1195 后的原门
-
-[原两源中心有理迹及其固定全分母](results/R1195-the-original-centered-rational-trace-and-its-fixed-denominator.md) 已登记。非p费用现为同一明确固定常数，第一wild真实中心整数在whole坏时被p整除。仍需证明其精确反对称谱非零并有某个非零中心迹绝对值<p/C；改生成元的检测不是这两个命题的证明。进一步核真实U(2)有限状态及其Fermat-quotient带权和，保持同一trace。
-
-
-## R1196 后的原门
-
-[固定有限CM检测与原四源的一次Hecke边界](results/R1196-finite-marked-cm-detection-and-the-actual-one-hecke-boundary.md) 已登记。有限标记的非零尚不是固定秩二Q曲线的usual判据。当前校准原old ξ的norm-one线、共同Dirichlet扭与真toric Ψ，以及conductor14纯三次组；不得以满层标记或非平凡角色平均自动保留经典Hecke右端。任何新族都须原相位、所有old包、局部标记和独立非零同时支付。
-
-
-## R1197 后的原门
-
-[固定conductor-14六扭族的严格秩与有理点](results/R1197-certified-ranks-and-points-for-the-fixed-conductor-fourteen-family.md) 已登记。固定候选族已具严格秩数据，仍要把原CM非零检测及全部旧包、相位和局部条件转回该有限Q曲线族。纯三次配对的秩为(2,0),(1,1),(0,2)，不能仅凭表便认扭向或保持Hecke独立非零。当前继续匹配Yang/Wigner实际toric输入与原分项卷积。
-
-
-## R1198 后的原门
-
-[两原测度的固定幺正树值与准确中心权](results/R1198-the-fixed-unitary-tree-values-of-the-two-original-measures.md) 已登记。真实原中心现在是固定有限值集在p²层的一个指定带权和。有限状态、非加权Hecke递推或逐斜率反对称非零仍不支付tame平均后的中心非零及小绝对值；继续核实际全局JL谱及同一中心权，不以范围有限偷换符号分布。
-
-
-## R1199 后的原门
-
-[两条固定秩一探针在原旧二维空间张满](results/R1199-two-fixed-rank-one-probes-in-the-original-old-plane.md) 已登记。真实单惰素probe已不需小q筛或预设复非零，但仍须将同一原双惰素卷积X或Y接到这两次检测。旧2处完整Hom零排除直接三乘积；换测试向量不消除此障碍。
-
-
-## R1200 后的原门
-
-[原两完整卷积不能相消与秩零邻的独立检测](results/R1200-the-two-original-convolutions-cannot-cancel.md) 已登记。原X与Y之间的抵消已排除，各完整卷积内部非零仍缺。M3/M5的独立控制仅支付三次旧右线；四条目Waldsp关系容许原M1=0且矩阵可逆，不能把非零旧矩阵或异端j奇乘积当原entry。
-
-
-## R1201 后的原门
-
-[原树的完整E289谱与真实反对称斜率](results/R1201-the-actual-e289-jacquet-langlands-tree-and-antisymmetric-slopes.md) 已登记。原η的两个Hecke因子仍是E17与E4913，E289有理rank1点不在该η分量。逐斜率正密度非零不推出先tame求和再中心wild加权的原Z非零；继续精确Fermat权或新同对象算术。
-
-
-## R1202 后的原门
-
-[原中心首位的两个真实谐和theta系数](results/R1202-the-original-center-as-two-harmonic-theta-coefficients.md) 已登记。两个同一原对象theta系数的和仍待无限p非零。谐和theta的全局非零、正密度单斜率、未除p的积分系数或改变旧selector均不能替代该指定差商系数。
-
-
-## R1203 后的原门
-
-[原中心首位降到固定层权p+1](results/R1203-the-original-center-in-weight-p-plus-one.md) 已登记。权已从3p−1降为p+1，原a_p加a_1仍需无限p非零。不能由固定层、模形式的某系数非零或q展开整体内容代替这两个带实际旧右移的指定系数。
-
-
-## R1204 后的原门
-
-[完整Y的同一乘法类在密度一第二导子有大量非零赋值](results/R1204-many-nonzero-valuations-in-the-full-original-y-class.md) 已登记。U随指定q₂变化；全局非p次幂及大量素支撑不能用固定Kummer域Chebotarev推出它在该q₂的非p幂剩余。现在缺的是同一完整U的指定q₂读数非零，而不是更多独立支撑项。
-
+逐条原公式、局部费用与未闭缺口逐字保存在 [截至R1209的open](notes/2026-12-06-open-through-r1209.md)。原中心、原全卷积与指定CM值的横向非零仍未付；全局Kummer支撑、不同斜率或不同旧角色的非零不能代替它们。各旧分支继续保留。
 
 ## R1205 后的原门
 
@@ -232,3 +141,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1209 后的原门
 
 [原物理框中任意有限有理六次扭族的完整tensor障碍](results/R1209-the-full-original-frame-obstruction-to-any-finite-rational-sextic-family.md) 已登记。此结论排除的是完整test function在同一Hermitian线和同一紧环面中的有限族线性表示。不同真实CM标记、非单射theta求和后的恒等式及更换原源仍开放；不把完整tensor障碍升级为所有算术比较不可能。
+
+
+## R1210 后的原门
+
+[原一元theta-null及所有p深Weil整格的精确归一](results/R1210-the-original-integral-unary-theta-null-and-every-p-power-weil-lattice.md) 已登记。原M₁≠0严格等价于指定CM theta-null模p非零；仍须在无穷p上为实际双辅助素数找到该非零值。所有角色阶归约同线去掉了换斜率自由度。更高q+1深度的估值式不自带usual Selmer比较；正定极化diag(Q,1)与diag(q₁,q₂)不整等价，须继续找真实加权theta恒等式或其它输入。

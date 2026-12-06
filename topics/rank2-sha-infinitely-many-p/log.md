@@ -225,3 +225,6 @@
 
 
 2026-12-06（Asia/Taipei；2026-12-06 03:04:15 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1209 完整C₇W的真实binary像为v_-⊗v_-，而ternary母向量保持。逐slot在所有新增旧处及3投影后，任何存活有理六次扭的2处三次角色必平凡，仍在原ω特征1；故任意有限有理六次扭族都不能在该同一物理框表示C₇W。 根核全部binary半相位、3的完整Wigner格、Hilbert90真splitting比、Q₃立方与2/17余类限制、conductor14局部Kummer及Yang二择；严格保留完整函数与指定CM值的区别。 主目标仍未完成，继续原指定门。
+
+
+2026-12-06（Asia/Taipei；2026-12-06 03:22:43 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1210 原Hermitian参数17q₁q₂、原2/3/17向量与固定CM模数δ/3给整theta-null b_Q；p∥q_i+1时原A₁估值为2+2v(b_Q)。全部p^k深的真实整Weil块由Heisenberg共轭与Tate商证明为R[X]/((X^{p^k}−1)/(X−1))，每个非平凡阶净局部赋值一，归约落同一条socle。 根逐项核实际Yang局部符号、原固定常数含π、finite-orbit整性、Heisenberg End模Tate商、非正规增广商trace-dual及F′精确赋值；不将更深导子结论挪成未付usual Sha比较。 主目标仍未完成，继续原指定门。

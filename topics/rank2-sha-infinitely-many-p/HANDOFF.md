@@ -36,19 +36,13 @@ R1195–R1200 的原中心迹、有限CM标记、f=14严格秩证书、真实固
 
 R1201–R1204 的原E289完整树、两原谐和范壳、权p+1积分扣除与完整Y密度一支撑，逐字保存在 [截至R1205的交接](notes/2026-12-06-handoff-through-r1205.md)。逐斜率及全局Kummer非零仍不代原中心或指定q₂剩余。
 
-- [R1205](results/R1205-the-full-original-mellin-derivative-on-the-fixed-e289-line.md)：全原导数D给α^−jU^jD_MQ→12α³D·E289_α；全系数误差p^−j−2，无Hida经典性假设；whole坏⇔真形式原函数系数有界。
+R1205–R1209 的全原导数固定E289极限、Gaussian V5严格非零与C34谱、双全p剔除、同一B3Q全24周期及同frame有限Q族障碍，逐字保存于 [截至R1209的交接](notes/2026-12-06-handoff-through-r1209.md)。额外角色、混合rank1探针与全局非零均不代原whole门；真实异框比较仍开。
 
-- [R1206](results/R1206-the-nonzero-original-gaussian-cm-value-at-five-and-its-exact-old-spectrum.md)：原V₅区间严格非零，C₅W=0；逆Wigner给C34完整谱，1/χ原有理两项零，其余32高阶标签承载全部非零，原Sha返回仍缺。
-
-- [R1207](results/R1207-the-original-scalar-through-two-fully-depleted-cm-theta-factors.md)：(U−R)C=UB把原D化为双全p剔除CM等权切向；α^b−1≠0。原η两点log同列全零，需两Frob真比较，DL猜想不作已证输入。
-
-- [R1208](results/R1208-one-ramified-cm-evaluation-for-the-original-and-rank-one-cross-periods.md)：同一AI(λ₃χ)与B3Q的CM点全24周期；q局部1−q^-1，M₃比消移动范数；交叉rank1可同q独立，ρ原格仍需额外theta关系。
-
-- [R1209](results/R1209-the-full-original-frame-obstruction-to-any-finite-rational-sextic-family.md)：原C₇W binary为v_-，3保持；独立母角色投影迫任何有理六次扭在2无三次部分，故任意有限族同frame完整tensor表达不可能。其它frame/求和值仍开。
+- [R1210](results/R1210-the-original-integral-unary-theta-null-and-every-p-power-weil-lattice.md)：原b_Q整且vϖA₁=2+2vb_Q；全p^k真Weil格是循环增广商，任意非平凡阶归约同socle、每处净一位。k₁=k₂=1接R1185；指定CM值非零仍欠。
 
 ## 当前接续
 
-两库已真实pull：公开da83fb71、私库184e69f7，README均未变、QUEUE本会话进行中；随后执行端再次离线。R1209排原E17同frame任意有限Q六次扭表达，继续换frame/原源。E24/E−3的36标签已跨代理核2/3稳定子，待根核全稿与秩数据；原unary socle与全p幂Swan格在审。Gaussian固定17次扩张秩零比较及原Hasse除后微分继续推进。
+R1210原unary theta-null与全p幂Swan整格已核；指定CM求值非零仍是原门。E24/E−3的36标签与真实2/3稳定子已跨代理核，秩零表正在独立复核；Gaussian固定17次扩张待根审。继续原全Λ/单孔残数及完整物理行消元。执行端断连、GitHub API限流时保留完整稿并退避重试；最近两库真实pull回执不变。
 
 ## 公共计算回执
 
@@ -78,4 +72,4 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 - 公开最后成功实际 pull：2026-12-06 02:58:17 UTC回收成功回执，读到da83fb71fcbed8f956cd0401ebc49126079b3329；根/题README diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
 - 私库最后确证实际pull：2026-12-06 03:02:54 UTC回收成功回执，读到184e69f7b30f98e84509eebe9b0e81a0c6b50227；根README diff空，blob仍 f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。
-- 本次API根/题规则核验：2026-12-06 03:04:15 UTC，读到9245fbe5cae75ae94a49d54a8f2331a93bf52a68，hash仍同上。
+- 本次API根/题规则核验：2026-12-06 03:22:43 UTC，读到74db666fa9075f1da72b16f2e70dc3c974bec894，hash仍同上。
