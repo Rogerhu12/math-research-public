@@ -1,0 +1,19 @@
+{
+  "original_stop": {
+    "ref": "87a2b67b92ff77765b8fa1bd88cfb98685cf471e",
+    "path": "results/runs/47634156030/extension-1-read-H010-fixed45-four-measured-iteration80-forces-and-accepted-line-searches/output/incomplete.json",
+    "bytes": 198,
+    "sha256": "941d583be6914efbe2972f751cfda41f7f94aff5d091667a9800bd4226e03b12"
+  },
+  "diagnostic_request": {
+    "ref": "61f96f63686914464fbe6ba0177334e9c2bed934",
+    "path": "parameters/read_H010_fixed45_four_actual_iteration80_residuals_4f20805d.json",
+    "bytes": 1098,
+    "sha256": "9eaaf51ed757fe482b15793fcf7ee38ba1598e7777b833f2671f93974387e51e"
+  },
+  "additionally_registered": {
+    "scripts/read_H010_fixed45_four_actual_iteration80_residuals_4f20805d.py": "473329c49d42a4da58d403fc99aea659f1fa0e19a2dd83c89c247c8e31efb4e0",
+    "scripts/amplitude_H010_low30_nested_field_with_saved_physical_midpoint_border_4f20805d.py": "d9a93a8668b60b649ae59137f2df9fbb6bed72ab91100b9824c2ae5734e7ec8d",
+    "scripts/amplitude_H010_own_saved_material_border_4f20805d.py": "bef9c3898c6a5b69f36a30498835f4d9a8f13e49c452d20398ace8ed33b20014"
+  }
+}

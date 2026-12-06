@@ -1,0 +1,20 @@
+{
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/read_H010_fixed45_iteration80_with_original_natural_blocks_and_physical_rows_4f20805d.json",
+    "--plan-sha",
+    "84ec41be327195e0b34ab567837f0d6c3de31e2c08a150021d32fb5cdd781a26",
+    "--minutes",
+    "268",
+    "--max-steps",
+    "80"
+  ],
+  "name": "H010-45-read-four-actual-iter80-forces-with-measured-material-rows",
+  "script": "read_H010_fixed45_iteration80_with_original_natural_blocks_and_physical_rows_4f20805d.py"
+}
