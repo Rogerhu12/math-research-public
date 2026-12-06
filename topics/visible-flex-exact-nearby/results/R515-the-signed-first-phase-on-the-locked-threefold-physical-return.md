@@ -90,3 +90,23 @@ On the same parameter interval, with derivatives taken in physical $\theta$, the
 | $\Phi_{\theta\theta\theta}$ | $(-188.10268,37.45678)$ | $(-2.02497,1.45241)$ |
 
 The exact endpoints and genuine physical coefficients are those of the two preceding certificates. Each physical differentiation of a trigonometric series in $y$ is the coefficient operation $3(A+B\cos y)\partial_y$. Applying it up to four times to $v$ and twice to $p$ supplies $C$, $W$ and both of their physical derivatives. At every one of the 32768 angular nodes the interval is enlarged by the cell's half-width times the absolute sum bound for the next $y$ derivative. This covers the entire real period. The mean at $c=0$ uses the narrow R498 enclosure. For the reported interval its relative change is below $4\,10^{-8}$, by $Q_c/Q=(1+2c/W)^{-1/2}$ and $W>.6315$. These derivatives belong to the material Sturm coordinate. Optical conjugacy and its change of angle require the actual foot and its labels. [Two-circle derivative calculator](../notes/r508_physical_material_integral/root_density_derivatives.py) · [All angular enclosures](../notes/2026-12-07-e68bc6c3-R515-physical-turning-density-derivatives-receipt.json)
+
+## The physically locked point and its sharp chord
+
+R516 gives $|c_*|<8.959390\,10^{-11}$ at the same physical point. The preceding parameter price integrates a uniform bound for $|\partial_cb|$. Multiplying that price by the ratio to its original radius $2.39490\,10^{-8}$ gives a shift below $.000006384954$. Thus
+$$
+ .69887212277<b(c_*)<.70084146260 .
+$$
+R517 freezes the auxiliary output column at the physical point. The augmented residual keeps its two physical projections while its scalar Jacobi row is precisely the self-adjoint anchor used above.
+
+Put $d=.09746558$, $h=j(j\alpha-t/2)$ for odd $t$, and
+$N=1693t^2+4456jt+2932j^2=-24\sqrt3\,h+6772h^2/j^2$. If $j\ge200$ and $|h+b|\le d$, then $25<N<37$. The conditions $N\equiv1\bmod4$ and $N\bmod9=(t+5j)^2\bmod9$ exclude every such integer. For $1\le j<200$ exact rational enclosures give $|h+b|>.10708$ for all odd $t$. The closest candidate has $j=7,t=-9$. It suffices to check $|t|\le2j+3$, since $|\alpha|<1$. Hence the signed model chord exceeds $2\sin(\pi d/j)$. The function $j\sin(\pi d/j)$ increases with $j$. Its values at $1$ and $200$ give
+$$
+ \left|1+\exp\{2\pi i(j\alpha+b(c_*)/j)\}\right|
+ >
+ \begin{cases}
+ .6028697/j,&j\ge1,\\
+ .6123940/j,&j\ge200 .
+ \end{cases}
+$$
+The arithmetic postprocessor uses integer square-root bracketing and the seventh-degree alternating sine lower polynomial. These are bounds for the complete signed diagonal model. [Exact postprocessor](../notes/2026-12-07-e68bc6c3-R515-locked-sharp-diagonal-chord.mjs) · [Two-turn reference and ordered repeated interactions](../notes/2026-12-07-e68bc6c3-R515-complete-optical-cosecant-reference.md) · [Changing the angular impedance](../notes/2026-12-07-e68bc6c3-R515-angular-conformal-impedance-change.md)

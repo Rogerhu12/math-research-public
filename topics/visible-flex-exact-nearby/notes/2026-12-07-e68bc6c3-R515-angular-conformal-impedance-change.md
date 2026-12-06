@@ -55,3 +55,43 @@ $$
  \|\Pi_N D^{(1-p)/2} K D^{(1-p)/2}\Pi_N\|\le C_K N^{-p}.
 $$
 This price is for the angular conformal comparison and its exact change of basis. The physical lower order end correction, positive-collar remainder, and return through intermediate frequencies have the separate bounds and domain requirements of R508 and R515. An effective $C_K$ for the actual two maps also uses their quantitative derivative estimates.
+
+## Locked physical estimates from the mixed derivative
+
+For the partition argument take $a=(1-p)/2$, $q=1+p$, $d=|x-y|\le\pi$, and $T$ as above. There is an exact identity involving only the first derivatives of the diffeomorphism,
+$$
+ \partial_x\partial_y\log T=
+ \frac{1-T^2}{4\sin^2(d/2)} .
+$$
+It follows by differentiating the two logarithms of the sines. In particular the derivative of the difference kernel costs only the three derivatives already bounded by R516. For $d\le\delta$, use $s_0=(1-\delta^2/24)^{-1}$, $d/(2\sin(d/2))\le s_0$, and write $L=L_0,H=L_1$. In the earlier value estimate the more precise sinc constant follows from $\sin u/u\ge1-u^2/6$ and $-\log(1-u^2/6)\le4u^2/23<u^2/3$ for $|u|\le1/2$. With $c=|c_p|s_0^q q e^{qL\delta^2}$ put
+$$
+ k_0=cL,\quad k_1=c(qL+H),\quad
+ k_2=c\{(qs_0^2+q^2+2s_0^2e^{2L\delta^2})L+2qH+qH^2\delta^2\}.
+$$
+Direct differentiation of $c_p k_p(d)(T^q-1)$ gives bounds $k_0d^{1-p}$, $k_1d^{-p}$, $k_2d^{-1-p}$ for the kernel, each first derivative, and its mixed derivative, respectively. For the last one use $|\partial_d^2k_p|\le k_p(qs_0^2+q^2)/d^2$.
+
+Let $\varphi=1$ on $[0,1]$, linear to zero on $[1,2]$ and zero afterwards. For $r=(\delta/2)2^{-i}$ use $K_r=\psi(d/r)K$ with $\psi(x)=\varphi(x)-\varphi(2x)$. These sum to $\varphi(2d/\delta)K$. In normalized circular measure, Schur estimates for $\|K_r\|$ and $\|D K_r D\|$ are $t_0 r^{2-p}$ and $t_2r^{-p}$, where
+$$
+ t_0=\frac{k_0}{\pi}\int_{1/2}^2\psi(y)y^{1-p}dy,\quad
+ t_2=\frac1\pi\int_{1/2}^2
+ [k_2\psi y^{-1-p}dy+2k_1|\psi'|y^{-p}dy+k_0y^{1-p}d|\psi''|].
+$$
+The three atoms in the total variation of $\psi''$ have masses $2,3,1$ at $1/2,1,2$. The derivative identity $D=\mathcal H\partial_x$ uses the norm-one circular Hilbert transform. Schur remains valid for these atoms: their operators are bounded angular multipliers composed with translations. Interpolation of $D^z K_r D^z$ at $0$ and $1$ bounds the two-sided $D^a$ norm by $t_0^{1-a}t_2^a r$. Keeping the two actual high projections instead gives $t_2 r^{-p}N^{-(1+p)}$. Summing the lesser of these estimates for all $r$ gives $O(N^{-1})$. The geometric tail of the smallest radii is included.
+
+On the remaining region $d\ge\delta/2$, bound the mixed derivative of the transformed kernel by
+$$
+ |c_p|(\pi M/(2m))^q d^{-q}
+ \left[q(\pi M/(2md))^2+q^2(B/(2m)+M/(md))^2\right].
+$$
+The identity kernel contributes $|c_p|(\pi/2)^q d^{-q-2}(q(\pi/2)^2+q^2)$. Derivatives of the complementary cutoff are supported on $[\delta/2,\delta]$ and retain the near bounds $k_0,k_1$. After integration the entire far price is multiplied by $N^{-(1+p)}$.
+
+For the inverse maps in the actual normalized locked coordinate $3\theta$, the southern inputs $(m,M,B,C)$ are $(.81348742,1.52339064,7.414657,1906.74791)$, and the northern ones $(.90493466,1.13516476,.474707,273.10714)$. The following bounds refer to $\|\Pi_N D^a K D^a\Pi_N\|$, including every frequency on each projected side.
+
+| Minimum label mode $N$ | South | North |
+|---:|---:|---:|
+| 8192 | $1.446$ | $.120$ |
+| 16384 | $.649$ | $.057$ |
+| 65536 | $.136$ | $.013$ |
+| 262144 | $.0298$ | $.00302$ |
+
+The integer postprocessor encloses each positive fractional power by fixed-point integer roots. Its bound $|c_{2/3}|<1.564$ uses the degree-41 exponential Taylor minorant on $3\int_0^2e^{-t^3}dt<\Gamma(1/3)$. Physical prefactors, full Cayley resolvents and the interaction with lower modes belong to the matching calculation in its own impedance normalization. [Exact pricing code](2026-12-07-e68bc6c3-R515-locked-impedance-price.py)
