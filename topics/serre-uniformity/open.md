@@ -6,6 +6,8 @@
 
 **当前首要未排：** 非立方原点中，K≠-3且任意大的 $|D_K|A$；K=-3、p5的大A；K=-3、p11的大AB；真立方且D8同商的余输入与一般非平方分母。R2042去掉非爱森斯坦分支的B，且已包含R2037/39五域正型的全部对数排除窗。R2045把去三倍分母素的界推到所有K的总深度积。R2043换成真八级Prym，仍缺同一原MW分量的反向非零；R2044进一步迫缺旋转素因子遍布每个进程，也仍需真正的消费者。
 
+- **R2046：原八级Prym的两个真Rankin中央零析取**：[R2046](results/R2046-two-true-rankin-factorizations-of-the-original-level-eight-prym.md)。原K=-2或本文指定的真实S3且二挠号域=K，原阶>6旋转非挠迫两个明确的权2×权1中央值至少一零。Loeffler–Zerbes两类在局部奇商成基，§9.3.2付无条件互反律；再以匹配CM嵌入的Fuchs–Pham对数消费实际MW。无共同导子互素或大像假设，不声称全Selmer零；两项同时非零仍是下一门。
+
 - **R2045：所有原商号的最高深度总积**：[R2045](results/R2045-all-original-cartan-depths-and-the-simultaneous-tate-prime-sieve.md)。原三射影S4（含全部非立方J），同一曲线所有原K的最高深度总积 $P^2\ll_\eta(AB)^{1+\eta}$，常数有效；多二次真实负号投影先给小合数正质量，再以统一BT/Rankin矩同时剔除各层的Tate素数。同一个合数回收全部真Hasse迹；删除R1837支撑中的全部三倍分母素，未把单K界相乘。
 
 - **R2044：每个素数进程的原缺旋转门**：[R2044](results/R2044-prime-divisors-in-every-progression-for-a-missing-original-rotation.md)。任意固定 $h,Q,b,B$，只需 $\sum_{r\mid p+1,r=b(Q)}1/r\le B$ 即有有效绝对阈值，以上每原K/J均见精确N/h；其余进程任意。任何无界缺失列的逐素稳定极限在每个单位进程内包含某子进程的全部大素数。新增分裂辅助特征的Hecke边界校正与CM Hankel论证，固定证书实跑附全；这是必要秩，非异常点排除。
