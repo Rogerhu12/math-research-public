@@ -4,6 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 from types import SimpleNamespace
+from inspect_registered_location_files_and_current_relative_references_4f20805d import audit
 
 import read_H010_45_and_60_resumed_intermediate_material_controls_4f20805d as intermediate
 import read_H060_resumed_full_amplitude_from_its_original_material_source_fields_4f20805d as endpoint
@@ -57,6 +58,7 @@ def run(args):
                             dict(cases=records,scientific_archive_errors=errors,new_material_integrations=0,new_equilibria=0))
     if errors:
         raise RuntimeError('Archive reader stopped for '+', '.join(errors))
+    audit(args.out)
 
 
 if __name__=='__main__':
