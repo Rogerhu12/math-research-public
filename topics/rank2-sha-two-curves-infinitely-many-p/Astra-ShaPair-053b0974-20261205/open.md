@@ -225,3 +225,6 @@ R108的[实际Brandt证书](results/R108-supplement-the-primitive-gaussian-brand
 
 
 [R120同一Π的dyadic读数与相对函数](results/R120-the-dyadic-reading-and-the-original-elliptic-quotient-function.md)在真实classical模曲线固定有限2-adic厚层读原Hamilton全权；toric-zero的有限2幂平均给由真实elliptic maps决定的主函数U，原加权相对除子在同一J_T的约化为B_im^(4h)。U保持Π与原T，仍未识别独立P及Γ决定的固定Miller点。
+
+
+[R121导子一母项消灭](results/R121-vanishing-of-the-conductor-one-class-in-the-original-residual-quotients.md)对所有充分大split研究p，若usual Sel_p(E137/Q)维数D≥3，则R118两个真实残余商中的原η母项皆零。split辅助s的两horizontal、2A/2B finite–sing符号、p处flat与unramified下降和同一Frob四坐标Cheb均保；仍未给R112有效Q的mixed中心响应。

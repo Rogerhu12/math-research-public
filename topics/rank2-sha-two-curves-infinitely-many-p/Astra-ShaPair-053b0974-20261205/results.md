@@ -117,3 +117,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R119原角格的整群嵌入](results/R119-the-original-angular-lattice-in-the-fixed-generalized-jacobian.md)在同一J_T给全部augmentation词的真实扭点除子与torus值，connected约化正是原B_im⁴；CM primitive divisors在另一全split素数读完整整数权，给格注入和线性Q的height下界。该变动点尚未等于固定[N_Q]v，交换两素数也不保R116非幂接口。
 
 - [R120同一Π的dyadic读数与相对函数](results/R120-the-dyadic-reading-and-the-original-elliptic-quotient-function.md)在真实classical模曲线固定有限2-adic厚层读原Hamilton全权；toric-zero的有限2幂平均给由真实elliptic maps决定的主函数U，原加权相对除子在同一J_T的约化为B_im^(4h)。U保持Π与原T，仍未识别独立P及Γ决定的固定Miller点。
+
+- [R121导子一母项消灭](results/R121-vanishing-of-the-conductor-one-class-in-the-original-residual-quotients.md)对所有充分大split研究p，若usual Sel_p(E137/Q)维数D≥3，则R118两个真实残余商中的原η母项皆零。split辅助s的两horizontal、2A/2B finite–sing符号、p处flat与unramified下降和同一Frob四坐标Cheb均保；仍未给R112有效Q的mixed中心响应。

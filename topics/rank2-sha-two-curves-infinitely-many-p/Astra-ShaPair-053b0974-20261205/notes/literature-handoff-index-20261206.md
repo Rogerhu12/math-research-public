@@ -44,3 +44,12 @@ For the already audited Lean commit f4299ce9096c29d65393aec86c31cfbd94ba0ac7, ro
 
 
 - Kwon, *Non-vanishing mod p of derived Hecke algebras of multiplicative groups over number fields, II*, [arXiv:2610.21278v1](https://arxiv.org/html/2610.21278v1), introduction and Theorem A, was checked directly. The result concerns constant-coefficient arithmetic $\mathbf G_m$ cohomology and the fixed unit group. The introduction explicitly treats imaginary quadratic higher cohomology as vanishing. It supplies no nonzero weight-two original toric moment here; no result from this unreviewed source is used as a proof premise.
+
+
+## 2026-12-06 15:23 UTC 增量
+
+- e10dfc8c / be14d45c、d8a61f37 / 6c07c6c9、a4e7c239 / e625dc3f三会H/R1全文接读，分别归先移动graph两Frobenius根、p² translate卷积及2p−1 translate module；未将其视为原principal NV。
+- 72d3b519 / e37858fef827becbd05cdc3fa4d7117592a78ce8的R112 density/跨pCRT已归先；positive upper density比较即可给原好p倒数和发散，仍需该比较。
+- [Castella arXiv:2204.09608v3](https://arxiv.org/pdf/2204.09608)，Th.B/Remark 1.3.1为当前编号。dim Sel=2前件下κ_p的规范线为log(R)P−log(P)R；已知P,R独立不支付反向识别。
+- [Darmon综述§§6、8](https://math.mcgill.ca/darmon/pub/Articles/Tributes/4.Tate/tate.pdf)公式65、79确给finite MT biextension height；[BD §4.4 Conj4.8](https://math.mcgill.ca/darmon/pub/Articles/Research/29.Millenium/paper.pdf)的determinant与原137×1平方根不能混同。[Tan AIF45(1995)](https://www.numdam.org/article/AIF_1995__45_2_317_0.pdf)数域结果假设中间域BSD，未补原leading系数。
+- [DHRV dihedral weight-one](https://web.mat.upc.edu/victor.rotger/docs/DHRV.pdf)Th1.2是finite Artin adjoint/Stark units并有discriminant条件；其derived-Hecke方法不直接成为当前weight-two marked comparison。原source若要套新表示仍须支付。
