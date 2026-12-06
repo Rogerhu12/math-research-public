@@ -1,0 +1,57 @@
+name: Measure the full common-material spectrum after matching every pointwise area and motion site
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-read-the-entire-moving-sphere-with-exact-area-density-and-five-genuine-material-sites.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: outward-free-position-budgets-for-both-actual-motion-witnesses
+          run-id: 47613313367
+          github-token: ${{ github.token }}
+          path: previous
+      - name: Restore the original moving equations and the newly changed static exterior
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/a42e2f742dc442dffd0e73d401757b138906da66/topics/visible-flex-new-mechanism/scripts/r940_certify_the_whole_hard_diameter_marked_chord_and_every_signed_cross_pair_of_two_long_tilted_polar_handles.py" -o r940_certify_the_whole_hard_diameter_marked_chord_and_every_signed_cross_pair_of_two_long_tilted_polar_handles.py
+          test "$(git hash-object r940_certify_the_whole_hard_diameter_marked_chord_and_every_signed_cross_pair_of_two_long_tilted_polar_handles.py)" = "fc73536e7ac767c05d87626118d7627f23050e01"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/825b44b3c125275d3b335743273ac5d5032b252b/topics/visible-flex-new-mechanism/scripts/r940_replace_the_five_fixed_motion_witnesses_with_one_rigid_invariant_quadratic_and_one_diameter_halfspace_on_the_actual_closed_spheres.py" -o release.py
+          test "$(git hash-object release.py)" = "0c6cd4b7375b47ed08dc356c20de6b41d77e05d3"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/ea7f808d6d117df6cac70e1ea7c794b946fdafd7/topics/visible-flex-new-mechanism/scripts/r940_match_the_inward_critical_slope_collar_across_a_real_nonaxisymmetric_elbow_to_the_regular_modes_of_a_complete_curved_nose.py" -o closed.py
+          test "$(git hash-object closed.py)" = "0088903a68cda17e313c760048a7acd26468bf70"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/a0488c5a3c86ffac5bce8230785924a73183bad9/topics/visible-flex-new-mechanism/scripts/r940_select_a_physically_inclined_end_of_a_closed_eccentric_elbow_against_registered_paths_and_the_joint_whole_tube_moment.py" -o inclined.py
+          test "$(git hash-object inclined.py)" = "c59095b7914081b277f834d88670938f6fa7dcf9"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/400b4eee726b1bbda29a9ed8ce1e329bfd6f3ea5/topics/visible-flex-new-mechanism/scripts/r940_deform_the_whole_oscillatory_entrance_elbow_and_polar_disk_on_one_fixed_metric_while_prescribing_only_two_material_points_of_the_nose.py" -o entire.py
+          test "$(git hash-object entire.py)" = "287a9dc58703edb906aac7e2efd5d4e20a6ce26f"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/5684fe6ad7f78a2f639f96d812bf6b745e1ebc75/topics/visible-flex-new-mechanism/scripts/r940_repair_both_principal_bends_ordered_rolling_balls_and_the_full_metric_of_the_whole_two_witness_spindle_without_releasing_its_actual_motion.py" -o joint.py
+          test "$(git hash-object joint.py)" = "d558dde384fdc095522eb3e70ea060418c814c2e"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/538ebf645ec1ffa88835018b904074114cc90029/topics/visible-flex-new-mechanism/scripts/r940_free_both_the_outer_shell_and_the_whole_tilted_nose_in_a_closed_embedded_motion_with_an_exact_initial_metric_and_transfer_a_global_tubular_radius.py" -o move.py
+          test "$(git hash-object move.py)" = "3e92f3b5610b247ed83039b5b68312843985fb8c"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/f7d699f9ec91a19882744d2db6714e3172a095b0/topics/visible-flex-new-mechanism/scripts/r940_register_the_complete_equal_area_rolling_surface_in_true_polar_area_coordinates_and_carry_the_five_material_witnesses_by_a_hamiltonian_flow.py" -o atlas.py
+          test "$(git hash-object atlas.py)" = "d7753a44b8bac0303cadafdbfcf83a0cf2ac0a7d"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/1b0a5199d97bd979bf3242d78d0a9e2dd463fc8d/topics/visible-flex-new-mechanism/computations/polar-area-registration-and-five-moving-canonical-sites-on-the-entire-closed-shell-20261206.json" -o inputs.json
+          test "$(git hash-object inputs.json)" = "74514d69acd685cf7649d2aad30a9f015166e506"
+          python -m py_compile *.py
+          python -m pip install --disable-pip-version-check numpy scipy python-flint
+      - name: Carry the actual hard markers and evaluate distinct two-ended operators
+        run: python -u atlas.py inputs.json previous results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-full-material-area-coordinates-and-hamiltonian-five-witnesses
+          path: results
+          if-no-files-found: warn
+          retention-days: 45
