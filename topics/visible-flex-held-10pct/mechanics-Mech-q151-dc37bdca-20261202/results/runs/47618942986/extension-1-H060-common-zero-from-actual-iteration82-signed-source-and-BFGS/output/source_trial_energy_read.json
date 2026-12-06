@@ -1,0 +1,12 @@
+{
+  "energy_only_sweeps": 669,
+  "ordinary_trial_gradients": 86,
+  "omitted_rejected_gradients": 583,
+  "exact_energy_comparisons": 86,
+  "energy_only_seconds": 2322.7622716860005,
+  "ordinary_trial_seconds": 338.32742426499703,
+  "queries": {
+    "('amplitude_joint_material_half_read_4f20805d', 'CheckedRule', 'eb220f331e503e133a9f5cb368dfa191d471dbb06a23a0a42181c8e9ca9a2954')": "same block scalar bytes"
+  },
+  "energy_trial_ast_sha256": "a5ceba0489c8e72db653c81de63267cb0538fe6349cac80a6a1f5372070d5116"
+}
