@@ -1,0 +1,1 @@
+2026-12-06 20:57:34 UTC: first run of the new whole-waist discrete adjoint; compare the replayed mother state pointwise, validate by independent corrected curves, and retain genuinely new marked-control hard fields. No old cap solve is repeated. Source 46f1593a0ba85471be175c42207148d8f302b8bb.
