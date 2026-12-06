@@ -1,6 +1,6 @@
 # Continuous Green coefficients, an integrated trial conjugate, and signed low forcing
 
-This supplements the [complete-cylinder Beltrami proof](2026-12-06-e68bc6c3-R487-true-green-beltrami-and-angular-tail.md). It specifies a continuous certificate on the single final field of SHA256 `27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203`. The current run must supply its numerical inequalities. The construction alone does not claim that its contraction test passes, that the KW pairing is nonzero, or that a nonlinear scalar zero exists.
+This supplements the [complete-cylinder Beltrami proof](2026-12-06-e68bc6c3-R487-true-green-beltrami-and-angular-tail.md). It specifies a continuous certificate on the single final field of SHA256 `27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203`. The complete observation is now recorded in [R506](../results/R506-the-completed-continuous-green-signed-source-and-complex-coefficient-certificate.md): run 47682212711 passed all 11906 closed cells and both input hashes. The complete Beltrami norm is below .296645195; the whole-neighborhood Green energy is below .230704292; the signed low body-plus-cap source is below 6.662e−11. The detailed scope and remaining nonlinear problem are stated in R506.
 
 ## Actual functions and a time-polynomial certificate
 
@@ -105,3 +105,7 @@ Manufactured exact tests check the rational Möbius first harmonic, reciprocal s
 
 
 A second exact manufactured check uses A=diag(2/√3,√3/2). Its uncorrected mean flux defect is 2/√3−1. The new finite mean choice selects H*τ=√3/2 up to certified arithmetic, and the full 2048/1023 posterior is <.000749, including all general analytic tails and aliases. This tests the actual flux update and derivative continuity convention, not merely an identity matrix.
+
+## Completed observation
+
+Run 47682212711 completed the new independent parts in 3618.219 seconds at source head df49ad11acba5306219588a70360e986f249ecb4. See the [full short receipt](2026-12-07-e68bc6c3-R487-continuous-green-and-signed-forcing-receipt.json), [directed whole-neighborhood energy receipt](2026-12-07-e68bc6c3-R487-actual-green-energy-receipt.json), and [R506](../results/R506-the-completed-continuous-green-signed-source-and-complex-coefficient-certificate.md). The pointwise gradient posterior .828261469 does not establish a positive true gradient lower bound. The energy route includes both true polar ends and the natural exterior C9 convolution. The new complete high-angular body-source observation is separate and does not repeat these passed gates.
