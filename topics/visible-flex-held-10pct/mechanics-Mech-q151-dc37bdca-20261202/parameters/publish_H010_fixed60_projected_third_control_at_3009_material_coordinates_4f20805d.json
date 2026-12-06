@@ -1,0 +1,34 @@
+{
+  "archive": {
+    "run_id": 47704104686,
+    "job_id": 146254628412,
+    "source_commit": "eda957b463aaff3155c62493f1f2705788ab1ff6",
+    "archive_id": 16011881798,
+    "archive_name": "q151-extension-47704104686-1-H010-fixed60-third-control-projected-3009-with-original-material-equator-rows",
+    "archive_bytes": 215018552,
+    "archive_sha256": "364409bd2f5c1d8429fc77d162d2baec6ce63a57c3137ae4275618884a13e8d8"
+  },
+  "selected_field": "H010_60_i03",
+  "control": {
+    "body": "H010",
+    "degree": 60,
+    "control_index": 3,
+    "displacement_coordinates": 3045
+  },
+  "physical_worker": [
+    "scripts/amplitude_H010_fixed60_and_90_projected_third_controls_with_the_original_equator_rows_4f20805d.py",
+    "9d802be368dccf41537c588c856f0749030cc5e7c070c0bc04133431a9d841b7"
+  ],
+  "physical_job": [
+    "parameters/H010_fixed60_i03_projected_3009_from_the_original_native_equator_rows_4f20805d_job.json",
+    "8ff3939ed0cbf6e8abe40bad142c1f9fc29f7dbd2dc27b817d1b2f26a04b0535"
+  ],
+  "physical_plan": [
+    "parameters/H010_fixed60_i03_projected_3009_from_the_original_native_equator_rows_4f20805d.json",
+    "391f777a9598ef8ea56c74f219e209bd083f23f780519e07c6720eceae2e682c"
+  ],
+  "original_projection_plan": [
+    "parameters/H010_fixed60_i03_from_its_measured_fine_field_in_the_3009_material_space_4f20805d.json",
+    "34a8f60853fb0c422e84b6c7b5e82628e183f8c1662ac9a1ef894c60c66becef"
+  ]
+}
