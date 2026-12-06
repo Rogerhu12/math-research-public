@@ -90,8 +90,18 @@
 - 89a3fccd05a98a102a45e26fcdd46c243e209a74
 
 - d7025eae6da130f62da9cece9709b9307739562f
+- a4747fb585d14ad9c18563e6f2534198cd7f49c7
+- 9b8e537159c307b3f4e2b80970d7cf317e42bb14
+- 7d2adb63fc3605f1689a780390d9a2e750d2754f
+- aabe128976d2a2fc03463cb725f6b3ed6e953e8c
+- 34b44978695119035bffad353bcde3c72d746073
+- cb92409b595b4700e48ee2e289e72d3835fe2c75
+- a32753f8f21ceff67738dedd62b0c75d66269f67
+- fede97a4fccef7a3b31add246e954ee296fdfc0c
+- 3efffc4968498218020e06d8fb18de9977b4aaa0
+- b6921b89bd5f57f5b1be80b536796ab7f2e7c9af
 
-继续每次真pull读根/题规则差异并记全号，至少每小时一次；API不算。隔离public-publish普通push，NFF立即pull --rebase循环。mother-publish真pull0e613927b7020b37caca317d80e6a1bd34203e98双README无变；3处旧交接冲突双方全保。
+继续每次pull读根/题规则差异并记全号，至少每小时一次；API不算。隔离public-publish普通push，NFF立即pull --rebase循环。mother-publish真pull0e613927b7020b37caca317d80e6a1bd34203e98双README无变；3处旧交接冲突双方全保。
 
 [接手前完整交接](https://github.com/Rogerhu12/math-research-public/blob/44b2a225208b2d83076ce381a53a1e31195c3ff4/topics/visible-flex-larger-amplitude/HANDOFF.md)、[本页压缩前完整记录](https://github.com/Rogerhu12/math-research-public/blob/2efe295663526b0a37fb7ff8b6cebe7cab6c281b/topics/visible-flex-larger-amplitude/HANDOFF.md)、[open](open.md)保留全部旧任务、失败、未知、活父责任；没有注销。专职[全局GAPS](GAPS-Astra-larger-199e704e-20261206.md)仍在维护。
 
@@ -107,7 +117,7 @@ R1348/51同61e/435b肩全1ppm及±.2581法管，双桥仍欠；R1353 c31/dc64本
 
 R1350/55 public a3fb正则极盘和同边圈完整锥已真正C²拼成[0,R+1]嵌入盘，Gram≤5.72e−7。R1356补全部二阶，帽κ<.691632、修正锥领κ<.913012、全盘±.8法映射嵌入（非有边集reach）。实际public run47593009310/job145903481189/artifact15963965918成功，两stdout SHA同本机；证源328a0d5f，回执8942029f。真实闭肩继续。
 
-R1352非平面真平带宽.28、κ<3.215125；新R1357 Frenet带κ<2.899413、条件材料证>.68660664，源证已读待容量发布。新.54肩R1359四档真加密到网Gram3.24e−8、κ3.252、2R<2.786，开放8点宏证已算；连续核和帽匹配欠，不借旧曲率/全管。
+R1352非平面真平带宽.28、κ<3.215125；新R1357 Frenet带κ<2.899413、条件材料证>.68660664，源证已公开。新.54肩R1359四档真加密到网Gram3.24e−8、κ3.252、2R<2.786，开放8点宏证已算；连续核和帽匹配欠，不借旧曲率/全管。
 
 仍须在同一闭实体/同一g兑现整域1ppm、全时强C²族与reach、固定输入真正精化及多个完整共同材料mesh。旧bare-.004及全部未决见open固定历史链。继续真实端接、全局闭合、宏幅。
 
@@ -119,22 +129,13 @@ R1352非平面真平带宽.28、κ<3.215125；新R1357 Frenet带κ<2.899413、�
 
 多次offline/502后均补真实pull；01:12 API限流退避后恢复。ramp已成功公开重生退休；pulse/M40也已真实run47591731085、jobs145899441042/145899440724逐字重生；退役0fba54fc及永久恢复稿保所有消费者。
 
-真实pull/rebase读号：a4747fb585d14ad9c18563e6f2534198cd7f49c7；根与本题README无差异。
 
-真实pull/rebase读号：9b8e537159c307b3f4e2b80970d7cf317e42bb14；根与本题README无差异。
 
-真实pull/rebase读号：7d2adb63fc3605f1689a780390d9a2e750d2754f；根与本题README无差异。
 
-真实pull/rebase读号：aabe128976d2a2fc03463cb725f6b3ed6e953e8c；根与本题README无差异。
 
-真实pull/rebase读号：34b44978695119035bffad353bcde3c72d746073；根与本题README无差异。
 
 原完成⑤要求同g/参数/时间范围的全体Gram真加密下降；固定cutoff或小泡固有底噪再小仍仅中间。沿bf5e的原Gram容差为1e−11（母R9036），不能拿BVP/Newton残差代替。
 
-真实pull/rebase读号：cb92409b595b4700e48ee2e289e72d3835fe2c75；根与本题README无差异。
 
-真实pull/rebase读号：a32753f8f21ceff67738dedd62b0c75d66269f67；根与本题README无差异。
 
-真实pull/rebase读号：fede97a4fccef7a3b31add246e954ee296fdfc0c；根与本题README无差异。
 
-真实pull/rebase读号：3efffc4968498218020e06d8fb18de9977b4aaa0；根与本题README无差异。
