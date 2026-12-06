@@ -1,0 +1,68 @@
+name: Visible exact physical midpoint phase comparison
+on:
+  workflow_run:
+    workflows: ['Visible exact locked physical midpoint and southern material clocks']
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  compare:
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.id == 47712306600 && github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      OPENBLAS_NUM_THREADS: 1
+    steps:
+      - name: Read both current rules and obtain the two verified sections
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git fetch --filter=blob:none --depth=1 origin main
+          git sparse-checkout init --cone
+          git sparse-checkout set topics/visible-flex-exact-nearby
+          git checkout -B main FETCH_HEAD
+          git pull --rebase --no-stat origin main
+          root_rule=b9484a599d60e395cafa7258690df32bca330fc2
+          topic_rule=7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          test "$(git rev-parse HEAD:README.md)" = "$root_rule"
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = "$topic_rule"
+          git show HEAD:README.md > "$RUNNER_TEMP/root-rules"
+          git show HEAD:topics/visible-flex-exact-nearby/README.md > "$RUNNER_TEMP/topic-rules"
+          git rev-parse HEAD
+          mkdir -p "$RUNNER_TEMP/sec" "$RUNNER_TEMP/raw" "$RUNNER_TEMP/jet"
+          gh run download 47712306600 --repo "$GITHUB_REPOSITORY" --name r487-actual-material-sections-47712306600 --dir "$RUNNER_TEMP/sec"
+          gh run download 47685692130 --repo "$GITHUB_REPOSITORY" --name r487-final-27cddce-86e3bde-47685692130 --dir "$RUNNER_TEMP/raw"
+          notes=topics/visible-flex-exact-nearby/notes
+          node "$notes/r508_physical_material_integral/physical-time-input.mjs" "$RUNNER_TEMP/raw/physical-input.v8" "$RUNNER_TEMP/jet" --jets-only
+          python -m pip install --quiet numpy
+          p=2026-12-07-e68bc6c3-amplitude-locked-midpoint-phase
+          python "$notes/$p.py" "$RUNNER_TEMP/jet" "$notes" "$RUNNER_TEMP/sec" --cells 65536 > "$RUNNER_TEMP/price.json"
+          ROOT_RULE="$root_rule" TOPIC_RULE="$topic_rule" python - <<'PY'
+          import json,os,subprocess
+          from pathlib import Path
+          root=Path(os.environ['RUNNER_TEMP']); v=json.loads((root/'price.json').read_text())
+          assert not v['diagnostic'] and v['meshCellsPerCircle']==65536
+          sec=json.loads(next((root/'sec').glob('*-receipt.json')).read_text())
+          v.update(run=os.environ['GITHUB_RUN_ID'],sectionRun=sec['run'],state=sec['state'],clock=sec['clock'],sectionHashes={k:p['finiteFileSha256'] for k,p in sec['prices'].items()},examinedCommit=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),rootRule=os.environ['ROOT_RULE'],topicRule=os.environ['TOPIC_RULE'])
+          (root/'short.json').write_text(json.dumps(v,indent=2)+'\n')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          header="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          git pull --rebase --no-stat origin main
+          test "$(git rev-parse HEAD:README.md)" = "$root_rule"
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = "$topic_rule"
+          cp "$RUNNER_TEMP/short.json" "$notes/$p-receipt.json"
+          git add "$notes/$p-receipt.json"
+          git diff --cached --quiet || git commit -m "Record the true midpoint and endpoint phase comparison"
+          until git -c "http.https://github.com/.extraheader=$header" push origin main; do
+            git pull --rebase --no-stat origin main
+            test "$(git rev-parse HEAD:README.md)" = "$root_rule"
+            test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = "$topic_rule"
+          done
+          cat "$RUNNER_TEMP/short.json"
