@@ -1,14 +1,14 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-06 02:45 UTC。** 全部标准前持续，每结论即推，子项完接open。尚无完整合格族。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-06 02:50 UTC。** 全部标准前持续，每结论即推，子项完接open。尚无完整合格族。
 
 ## 同步与规矩
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-06 02:47:50 UTC / 9e6b97f914b824a9b0bf69606585ef74fdcb220f**。
 私库最近实际终端 pull 为 **2026-12-06 02:47:44 UTC / 39b1d4d8c942a7f8585b07129afc23da18be0ed3**；QUEUE本会话/2026-12-02进行中。
 
-02:45逐项复核：根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私 **f91824ac60d4bc6180e9920d249caacfde83f714** 未变；QUEUE **d9b186a51c250300f6eb4ed840813cc817864eda**，本会话/2026-12-02进行中。每pull含NFF查两README，变则只读diff即遵守/记SHA；不force；QUEUE旧.03不覆盖本题.1。
-**native47593144738/J145904009663**，trigger924424251e5e7780f9721d902035dc637f5575f9，wf638bde16、源8ae463c0/2470ecfe，01:27起每20min实际双库partial clone/pull/NFF即rebase推，有限320min，**06:40 UTC前接替**。第九共享403 02:05:04–02:35:27恢复；原Actions/native持续。再限额中央退避。无电脑/attach；根§8小UTF8 API＋授权Actions；PAT未用/存。
+02:50逐项复核：根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私 **f91824ac60d4bc6180e9920d249caacfde83f714** 未变；QUEUE **d9b186a51c250300f6eb4ed840813cc817864eda**，本会话/2026-12-02进行中。每pull含NFF查两README，变则只读diff即遵守/记SHA；不force；QUEUE旧.03不覆盖本题.1。
+**native47593144738/J145904009663**，trigger924424251e5e7780f9721d902035dc637f5575f9，wf638bde16、源8ae463c0/2470ecfe，01:27起每20min实际双库partial clone/pull/NFF即rebase推，有限320min，**06:40 UTC前接替**。第九403 02:05:04–02:35:27恢复；原作业持续。再限额中央退避。无电脑/attach；根§8小UTF8 API＋授权Actions；PAT未用/存。
 H<10KB/open<30KB/MD<100KB、ownlog每轮≤5行、数组工件。[前态全文](notes/2026-12-06-handoff-before-the-new-wider-material-basis-and-the-complete-natural-tail-mode-equations.md)含26场原审计、旧2/3及更早链。三agent exact_jet_extension/cap_metric_completion/constructive_global_route持续；global维护GAPS。
 
 ## 真正完成标准
@@ -18,8 +18,8 @@ H<10KB/open<30KB/MD<100KB、ownlog每轮≤5行、数组工件。[前态全文](
 ## A. root：新宽支第五材料层与全父
 
 固定g47568014074。四层完整八正锚141194B/**d45022a854aad6b1fca5f0261a528a2684bb0080b36e302daca97a2ef0d9b22c**，art15961948556。早47589789022真51826点Arb128≤.09522保Almost，α1实峰.1073308643→.1011771894，50504新点/1322真Id；正式4120cf3c/54f2028d。真早clock.1797180823948236，勿用旧小1ulp。旧硬边4.15ppm只排旧支撑，活动区仍10.12%。
-**新47599354200/J145923747714已实际Solved**，源3f79f79b/cfg56adbf21/triggera8f86fea。在末j8真实帽4步后的两完整第四材布局3519+6208=9727原点，只建一个**新支撑.004..996/24角/2113变量**模型；保旧四层.012..988/16角及全部reference_G。峰.6848988155399255→线性.572341118413954，gate1.71575952e−8<原2e−8；37迭代，实solve5.834450696s。全部19454锥/primal/dual/slack保留。**未实际接受**。art15965984809/18937612B/**eb50edd420cfa67757e25af082ae062d4e53d67ee0892c9ecfc03883d33061aa**；拟层b52666ae。正式b01e6654/ee97fa78。
-root继续实际新点拉回：完整26场ea8fb2c0/cfg67f0ba4e的j8冻结，与38场末端相同。必须 **MaterialMovie(MaterialMovie(bare,四旧层),第五新层)**，**异基系数不能concat**；原8b05e878实际核的旧同基分支需改。缓存原点、每新六jet先存，两全图过原下降门才收，不重旧模型。
+**新47599354200/J145923747714已实际Solved**，源3f79f79b/cfg56adbf21/triggera8f86fea。在末j8真实帽4步后的两完整第四材布局3519+6208=9727原点，只建一个**新支撑.004..996/24角/2113变量**；保旧四层.012..988/16角及全部reference_G。峰.6848988155399255→线性.572341118413954，gate1.71575952e−8<原2e−8；37迭代，实solve5.834450696s。全部19454锥/primal/dual/slack保留。**未实际接受**。art15965984809/18937612B/**eb50edd420cfa67757e25af082ae062d4e53d67ee0892c9ecfc03883d33061aa**；拟层b52666ae。正式b01e6654/ee97fa78。
+**实际新点47600196903**，triggerc7d89e95，源4d53483b/cfg3cdaab5e。完整26场ea8fb2c0/cfg67f0ba4e的j8冻结，与38场末端相同。必须 **MaterialMovie(MaterialMovie(bare,四旧层),第五新层)**，**异基系数不能concat**；新源已去concat。缓存原点、每新六jet先存，两全图过原下降门才收，不重旧模型。
 
 ## B. 原宏幅体：真曲率/法管继续
 
