@@ -1,0 +1,24 @@
+name: R940 develop the true moving equator on its two positive Gaussian sides
+on:
+  push:
+    paths: ['.github/workflows/r940-develop-both-sides-of-the-moving-eccentric-equator-in-its-clockwise-material-coordinates.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  frames:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Restore the exact material and orientation convention
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/1e1b39f7a47978c92e5eaa6e960e1b8a25e7a5d4/topics/visible-flex-new-mechanism/scripts/r940_develop_a_moving_planar_geodesic_equator_and_both_positive_curvature_sides_for_the_reflected_disk.py' -o equator.py
+          test "$(git hash-object equator.py)" = 92c563e5ce6a89180f3d2ecf4694636aa124a7c6
+          python -m pip install --only-binary=:all: numpy scipy
+      - name: Develop and compare all six physical jets on the actual common metric across the mirror plane
+        run: OPENBLAS_NUM_THREADS=1 python -u equator.py result
+      - uses: actions/upload-artifact@v4
+        with:
+          name: five-physical-equators-both-sides-and-all-six-material-jets
+          path: result/
+          retention-days: 28
