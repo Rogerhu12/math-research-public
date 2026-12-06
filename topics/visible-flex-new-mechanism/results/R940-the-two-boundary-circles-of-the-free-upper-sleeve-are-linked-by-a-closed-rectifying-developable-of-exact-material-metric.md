@@ -147,3 +147,35 @@ The fit differentiated the median, both radial derivatives of the median and the
 The actual position and its two derivatives were saved on all three layouts before and after these steps. The fine metric peak still exceeds the pre-median terminal value .938466. The large principal curvature and ball penetration violate the requested tube on this terminal field. The construction establishes the prescribed angular metric, leaving the two meridian entries to be solved jointly with geometry.
 
 The true latitude and its derivative kernel is 3f0d3fc7b1cebfb47bfbe14df27c69bad168d29b. The physical solve is 5bc4b98273fbd9582f62d7ccaed593529f136f2c. Run 47629261655, job 146017757873, returned Actions artifact 15979201038 of 4203881 bytes, SHA256 184b8844d23d7125f3d97366cbfb6f63d5da0d479769288630c49148cdf847e2.
+
+
+## Releasing each spatial circle and its phase
+
+Let \(Y(x,u)\) denote actual registered spatial circles, let \(T=Y_u\), and let \(F=Y_x\cdot T\), \(G=T\cdot T\). Compose at each \(x\) with an independent rigid motion and a shift of the material bearing. In the original section variable the change in the mixed entry belongs to the span of the seven scalar functions given by the components of \(T,Y\times T,G\). More precisely, it is \(T\cdot v+(Y\times T)\cdot\omega+G\beta'\), where \(v,\omega\) are the body translation and angular velocities. Therefore any signed functional annihilating those seven functions also annihilates the change. If the prescribed mixed entry is zero, a nonzero value on \(F\) obstructs an exact match for those fixed section shapes. The observation remains valid through rank loss. A numerical nullspace with a nonzero residual of its own gives a diagnostic.
+
+For the present material form \(h(x,u)^2dx^2+p(x)^2du^2\), the geodesic curvature of a material circle has magnitude \(|p'|/(hp)\). On an isometric realization of reach at least \(r\), its spatial curvature must satisfy
+\[
+ k_c^2\le r^{-2}+[p'/(hp)]^2 .
+\]
+This follows by resolving the unit-speed acceleration into its geodesic and normal components. It is invariant under a rigid motion of each curve. The stored 9009-point median layout has \(k_c=2.794368\) on a true upright cylindrical section at \(x=2.87439652\), \(u=1.40534\), where \(p'=0\) and \(1/r=1.014817\) to six decimals. The largest normalized mixed-entry residual after releasing all seven velocities is .05128783 on an upright section at \(x=3.32385545\), with numerical annihilator residual \(8.38\,10^{-16}\). The largest sampled ordered-ball penetration .99231295 has both endpoints on the upright pipe. Source da739ddeee568ccfc61c3d70469bd262c06aff90, run 47629792544, job 146019456515, reads the two saved physical families without repeating their fits. Its Actions artifact 15979561192 has 13109 bytes and SHA256 8f73d91de3361c47d341b317b440b104c10e60317382d34453292c10fb49739c.
+
+On the thick portion of the flare, upright pipe and elbow, replace the section itself. From the two first position harmonics construct an orthonormal frame \(e,f,n\). Put \(v=A\cos 2u+B\sin 2u\), \(\theta=u+C\cos 2u+D\sin 2u\), and
+\[
+ T=\cos v\,(-e\sin\theta+f\cos\theta)+n\sin v .
+\]
+This is a closed unit tangent. Its horizontal component changes sign under a half turn and its vertical component changes sign under a quarter turn. The spatial section is its zero-mean periodic primitive times \(p\), plus a center. The exact material speed is \(p\). Set \(\chi=1+.82(a/r-1)>1\) with \(a\) the constant pipe radius. Smooth radial compression of the two coefficient pairs gives
+\[
+ 2\sqrt{A^2+B^2}\le\sqrt{.72(\chi^2-1)},\qquad
+ 1+2\sqrt{C^2+D^2}\le\sqrt{1+.28(\chi^2-1)} .
+\]
+Consequently \(|T_u|^2=v_u^2+\cos^2(v)\theta_u^2\le\chi^2\) for every angle. In the region where \(p\ge a\) this gives \(k_c\le\chi/p<1/r\). The two transition bands use the regular median of the blended tangents to restore angular speed. Their full curvatures must be measured separately. Two radial differentiations of the frame and primitive give the full six spatial derivatives. Independent radial rigid motions preserve the entire circle curvature bound. One pose profile is constant on the whole central rectifying sleeve, so it moves the sleeve as one genuine rigid piece while preserving its first form. All five profiles vanish on neighborhoods of the two nose marks and the static exterior.
+
+The finite solve used five independent six-parameter pose profiles. It accepted four increments at amplitudes \(1/4,1/2,1/2,1/4\). A full six-derivative variation check gave \(5.02\,10^{-10}\). At 9009 independent material points there were 80 core sections and 27 transition sections in addition to the unaltered portion. The full angular relative metric error was \(1.01\,10^{-13}\) or less.
+
+| Layout | Seed metric error | Final metric error | Seed maximum principal curvature magnitude | Final maximum | Final penetration \(1-d/r\) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Work, 1547 points | 1.820281 | 1.614136 | 30.399551 | 13.782340 | .889912 |
+| Acceptance, 4550 points | 2.000131 | 1.687037 | 41.330761 | 19.855897 | .951824 |
+| Independent, 9009 points | 2.124510 | 1.702204 | 43.411979 | 25.886008 | .983328 |
+
+Thus the core sectional curvature restriction has a full-angle proof, while the complete terminal surface still violates its focal, ordered-ball and relative metric requirements. No interpolated movie or exact solution follows from this terminal solve. The source defining the capped material curves is d557b0d67bfef3515eae8d866676ff497f303784. The whole-pose solver is 27bfc58ad1b91558994d5b9ada702d412ce5d36b. Run 47630591654, job 146022003322, saved each source and terminal two-jet layout with the accepted pose increments, sectional reports and ordered contacts in artifact 15979243912, 4218750 bytes, SHA256 c51ab358f7dcb8a32981773f81e3b18bf9390120c6fb4db881011b117598936d.
