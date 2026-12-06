@@ -8165,6 +8165,14 @@
       "producer_script": "amplitude_H010_fixed_peak_fields_from_measured_gradients_with_longer_krylov_search_4f20805d.py"
     },
     {
+      "path": "results/runs/47642926247/extension-1-H010-60-degree-actual-peak-and-full-controls-with-longer-source-CG/run.json",
+      "bytes": 23938,
+      "sha256": "28b44f4a8642ccad79655b303732918027c5935a1c0ad158a5c74107cb9d1641",
+      "git_blob": "d90ee5505ae56e317ec60e0c746b3b2478330901",
+      "source_commit": "7f68d411c82a39567d549bb45bfdcc79a06a63fa",
+      "producer_script": "amplitude_H010_fixed_peak_fields_from_measured_gradients_with_longer_krylov_search_4f20805d.py"
+    },
+    {
       "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/run.json",
       "bytes": 4827,
       "sha256": "efca048aee21e88f39dfa88337c0134fe724fc048554fb04b939862f07d614be",

@@ -1,0 +1,8 @@
+{
+  "source_commit": "7f68d411c82a39567d549bb45bfdcc79a06a63fa",
+  "retained_current_manifest": "results/runs/47660587248/extension-1-read-H020-90-actual-full-and-zero-fields-and-original-source-banks/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 23938,
+  "tracked_directory_before_bytes": 199992498,
+  "registry_sha256": "ff7075f25046fdf94c240d41007c9657e821826be1425f6b4af7bd7ca0689eb8"
+}
