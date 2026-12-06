@@ -1,0 +1,68 @@
+name: Exact nearby positive material side root overlap
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/exact-nearby-e68bc6c3-side-overlap-pilot.yml"
+      - "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/side-overlap.mjs"
+
+permissions:
+  contents: read
+
+jobs:
+  overlap:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 140
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/results/R395-positive-cap-budget.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-root-moment/
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-cap/validate.cjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-exact-384-mixed-cap-input.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-center/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-parametric/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-inner/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-first-faces/receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.22.3"
+      - name: Price actual scalar and circular losses for the side collar
+        working-directory: topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip
+        env:
+          R422_MATERIAL: "1"
+          R422_EIGHTH: "3"
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/side-ann"
+          node side-ann-anchor.mjs 1 .4375 "$work/surface-m"
+          node side-ann-anchor.mjs 1 .453125 "$work/surface-zero"
+          node side-ann-anchor.mjs 1 .46875 "$work/surface-p"
+          node side-ann-trial.mjs "$work" "$work/trial.gz"
+          node side-ann-geometry.mjs .4453125 .0078125 "$work/geo.json"
+          test "$(gzip -cd "$work/trial.gz" | sha256sum | cut -d' ' -f1)" = 1b5fdad8d81ad6308ef1c3421416eb5f4e1a59d9578d66fb455ba7817e56dd5f
+          test "$(sha256sum "$work/geo.json" | cut -d' ' -f1)" = 544524763fbe56c572803e27e60ef96bb9c4e841ae6ca3cd5372133449d0fb15
+          node baseline-weight.mjs "$work/trial.gz" 1b5fdad8d81ad6308ef1c3421416eb5f4e1a59d9578d66fb455ba7817e56dd5f
+          mkdir -p "$work/rows"
+          node side-root-anchor.mjs 1 .4375 "$work/surface-m"
+          node side-root-anchor.mjs 1 .453125 "$work/surface-zero"
+          node side-root-anchor.mjs 1 .46875 "$work/surface-p"
+          node side-root-prices.mjs "$work" 1
+          for tag in zero m p; do node side-root-resample.mjs "$work" "$work/rows" "$tag"; done
+          node side-root-geometry.mjs .4453125 .0078125 "$work/root-geo.json"
+          node side-overlap.mjs "$work/trial.gz" "$work/rows" "$work/geo.json"
+          for sign in -1 1; do
+            node side-scalar.mjs "$work/rows" "$work/root-geo.json" "$sign" 365 4096 40 32 > "$work/scalar-$sign.json" &
+          done
+          status=0
+          for pid in $(jobs -p); do wait "$pid" || status=1; done
+          test "$status" = 0
+          for sign in -1 1; do node side-scalar-sum.mjs "$work/scalar-$sign.json" "$sign"; done
