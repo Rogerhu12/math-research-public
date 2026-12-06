@@ -8597,6 +8597,14 @@
       "producer_script": "read_H010_fixed45_full_and_fourth_controls_in_the_measured_intermediate_material_space_4f20805d.py"
     },
     {
+      "path": "results/runs/47679276088/extension-1-H060-45-full-endpoint-middle-surface-between-the-2985-and-3045-fields/run.json",
+      "bytes": 2293,
+      "sha256": "860783d9d90768a32f6c1484867801eb1be1ead6e4c5812d6b820afb99c4f050",
+      "git_blob": "ec4d4eb786461a8be8337f510bc1dc2701127042",
+      "source_commit": "826a11571386a1577b11f7fb8d4bb337509ad25e",
+      "producer_script": "amplitude_H060_fixed45_full_amplitude_between_the_measured_2985_and_3045_fields_4f20805d.py"
+    },
+    {
       "path": "results/runs/47679276088/extension-1-read-H010-fixed60-full-and-fourth-actual-intermediate-material-controls/run.json",
       "bytes": 2265,
       "sha256": "b87f1ded827ae599ed4dda010b71eb6441186d283d7a85efcf7f3f6eb2d966eb",
