@@ -1,0 +1,18 @@
+{
+  "phases": [
+    0,
+    0.025,
+    0.1
+  ],
+  "angular": [
+    64,
+    128
+  ],
+  "reference_artifact": 16005963481,
+  "new_boundary_artifact": 16005642940,
+  "unknowns": "three full covariant second-form differences on the five smooth pieces",
+  "physical_checks": "integrate relative SO3 and all three spatial positions, then independently differentiate the true three Gram entries and actual second form; read interval ruling when smooth",
+  "new_negative_belt_runs": 0,
+  "source_blob": "c3ef80c410d198a2bbf01864d82700618562ee79",
+  "ruling_blob": "9f065ada1d151ab64467ccd8a8a2bbead6415987"
+}
