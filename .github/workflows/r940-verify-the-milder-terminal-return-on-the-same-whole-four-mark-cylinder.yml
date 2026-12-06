@@ -1,0 +1,25 @@
+name: R940 same entire initial annulus with a milder terminal return
+on:
+  push:
+    paths: ['.github/workflows/r940-verify-the-milder-terminal-return-on-the-same-whole-four-mark-cylinder.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  full:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Check all phases by directed boxes and reconstruct each true moving circumference
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/a55f684f9eca509559ab3c76f66a04dc7585b554/topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_closed_plane_section_and_both_complete_rounded_caps_of_a_macroscopically_bending_euclidean_cylinder.py' -o ring.py
+          test "$(git hash-object ring.py)" = 185ffc2f1bcd922f93a9568e0170eae667ac910f
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/b78806e5ebb477d4253ddc362fa20fc4cec31bcb/topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_same_initial_closed_four_mark_annulus_with_a_second_oppositely_turning_arc_that_limits_the_terminal_width.py' -o mild.py
+          test "$(git hash-object mild.py)" = 1ea9e554ec441e264cede975afbea3dc15789053
+          python -m pip install --only-binary=:all: numpy scipy python-flint
+          python mild.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: whole-milder-return-on-the-exact-same-reference-ring
+          path: result/
+          retention-days: 28
