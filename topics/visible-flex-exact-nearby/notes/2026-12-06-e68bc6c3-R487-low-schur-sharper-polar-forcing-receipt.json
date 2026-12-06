@@ -1,0 +1,27 @@
+{
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "previousPolarRun": 47668527864,
+  "previousPolarBlob": "bba98503516c2fab8e8337e71c45f4a1df6d7378",
+  "prices": {
+    "caps": [
+      {
+        "side": "south",
+        "oldAssignedAngularChargeLowerQ128": "4038684899666380989083620892329",
+        "certifiedMeanInteriorityLowerQ128": "3117933313419550064102122097147",
+        "newFullTraceChargeUpper": 1.1753180014000766e-9,
+        "improvedActualRaw": 3.2117423045714863e-9,
+        "improvedActualWeak": 7.270999168473296e-10
+      },
+      {
+        "side": "north",
+        "oldAssignedAngularChargeLowerQ128": "85642460110694150992457150416",
+        "certifiedMeanInteriorityLowerQ128": "77207881911921760925232621182",
+        "newFullTraceChargeUpper": 4.584448079065698e-12,
+        "improvedActualRaw": 2.0752505509568321e-10,
+        "improvedActualWeak": 2.977818520578977e-11
+      }
+    ],
+    "bothWeak": 7.277152618778956e-10,
+    "includingTrueReducedAnnular": 7.1367152618779206e-9
+  }
+}

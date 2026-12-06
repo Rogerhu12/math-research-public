@@ -39,3 +39,5 @@ export function completeCapInterface(state,metric,side){
   H0=north?div(rt(mul(alpha,cutNorthX2)),w):I('.998'),astar=div(H0,sq(d0)),extra=mul(I(8),add(mul(mul(I('1.024'),astar),m),n)),total=add(mul(I('.024'),astar),extra),t0=div(T.mean,sq(d0)),JmeanErr=add(mul(I('.0141'),traceT),mul(I('.0010'),top(t0))),Jmean=neg(div(mul(rel,add(t0,[-JmeanErr[1],JmeanErr[1]])),u)),parMean=top(sub(pcMean,Jmean)),parAng=div(mul(rel,add(E,add(mul(I('.0431'),traceT),mul(I('.00027'),top(t0))))),I(3)),par=mul(mul(two,top(metric.amplitudeLogDerivative??I('1.235'))),add(parMean,parAng)),ass=mul(mul(div(rho,w),add(one,caseA)),sq(invSup)),paramFlux=mul(mul(ass,add(one,m)),par);
  return {side:north?'north':'south',traceT:hi(traceT),positiveCenterMagnitude:d0.map(x=>x.toString()),rawNormalizedMismatch:hi(p0),rawNormalizedAngularMismatch:hi(p1),relativeAssAnalytic:hi(m),crossAnalytic:hi(n),trueToTrialCapDNExtra:hi(extra),trialToNominalCapDNTotal:hi(total),trueCapScale:astar.map(x=>x.toString()),etaEndpointFluxUpper:north?hi(paramFlux):0};
 }
+
+export function actualPolarTracePrimitives(){return {trace,sc,S,N,power};}
