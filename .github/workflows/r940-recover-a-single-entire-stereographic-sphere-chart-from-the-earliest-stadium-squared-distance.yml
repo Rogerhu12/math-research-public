@@ -36,8 +36,8 @@ jobs:
           gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/${{ matrix.hard }}/zip" > belt.zip
           echo '${{ matrix.sum }}  belt.zip' | sha256sum -c -
           unzip -p belt.zip '${{ matrix.file }}' > actual-hard.npz
-          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/9e73b908d65f89cc243a1a95be49fa398354cd3a" -o harmonic.py
-          test "$(git hash-object harmonic.py)" = '9e73b908d65f89cc243a1a95be49fa398354cd3a'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/6a76b5f4cb92e476e34a61dd226cdbf99791d5c3" -o harmonic.py
+          test "$(git hash-object harmonic.py)" = '6a76b5f4cb92e476e34a61dd226cdbf99791d5c3'
           gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16010672907/zip" > retained.zip
           echo '56e1bd8f09a8f8f7b99cc6f1f1a3592d19e38bab17d084cb4fed112d9973bca6  retained.zip' | sha256sum -c -
           unzip -oq retained.zip 'full-developed-sphere-*.npz' -d stored
