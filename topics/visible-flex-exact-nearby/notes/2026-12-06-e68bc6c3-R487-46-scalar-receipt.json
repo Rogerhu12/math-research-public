@@ -1,0 +1,167 @@
+{
+  "classification": "Floating observation on the R487 annulus with unrounded traces in the independent cap test",
+  "options": {
+    "na": 170,
+    "ns": 3,
+    "ma": 319,
+    "lo": 4.7,
+    "hi": 5.18,
+    "O": 2.1031944,
+    "zNorth": 4.20644613,
+    "angularOrder": 4,
+    "radialOrder": 6,
+    "eta": 0,
+    "lambda": 0
+  },
+  "panels": 847,
+  "materialNodes": 848,
+  "rings": 2542,
+  "cosineModes": 129,
+  "coefficientCount": 328176,
+  "radialDevelopment": {
+    "peak": 0.00017170533633281693,
+    "minW": 0.6514770860526473,
+    "maxRadius": 2.1032742516256264,
+    "maxShape": 4.912206387972851,
+    "peakRing": [
+      290,
+      18,
+      1.033585389376265,
+      4.927054284599335,
+      -0.00017170533633281693
+    ],
+    "maxShapeRing": [
+      317,
+      0,
+      1.0471760271122819,
+      4.992008884174185
+    ],
+    "minWRing": [
+      226.33333333333334,
+      170,
+      1.0019429670664606,
+      4.67079282045349
+    ],
+    "integratedMax": 0.00004492521486440606,
+    "period": [
+      8.659739592076221e-15,
+      1.199040866595169e-14
+    ],
+    "na": 170,
+    "ns": 3
+  },
+  "maximumNodalReconstructionDifference": [
+    3.1060287675188647e-10,
+    2.4981804402912644e-9,
+    1.21377994238836e-7,
+    3.654645297501702e-8,
+    9.765874790512719e-7,
+    0.000049506546766053816
+  ],
+  "orderedJetComponents": [
+    "v",
+    "v_tau",
+    "v_theta",
+    "v_tautau",
+    "v_tautheta",
+    "v_thetatheta"
+  ],
+  "polarCapComparisons": [
+    {
+      "ring": 0,
+      "n": 24,
+      "pErrorL1": 2.2865926500685766e-14,
+      "pErrorMax": 3.3910602556870275e-15,
+      "maxHarmonic": 24,
+      "meanSigned": -1.619472785041598e-15,
+      "normalizedDefect": 7.899284870930978e-16,
+      "d0": -2.1031777349914877,
+      "volterraChange": 1.5138387895327762e-19,
+      "maxA": 0.0011692932400179943
+    },
+    {
+      "ring": 0,
+      "n": 48,
+      "pErrorL1": 8.628832598578247e-14,
+      "pErrorMax": 7.479612965806069e-15,
+      "maxHarmonic": 45,
+      "meanSigned": -1.619472785041598e-15,
+      "normalizedDefect": 7.899284870930978e-16,
+      "d0": -2.1031777349914877,
+      "volterraChange": 1.5135485610266454e-19,
+      "maxA": 0.0011692932400179943
+    },
+    {
+      "ring": 0,
+      "n": 96,
+      "pErrorL1": 3.6869687420450135e-13,
+      "pErrorMax": 1.6331886547160935e-14,
+      "maxHarmonic": 77,
+      "meanSigned": -1.619472785041598e-15,
+      "normalizedDefect": 7.899284870930978e-16,
+      "d0": -2.1031777349914877,
+      "volterraChange": 1.5132680870695977e-19,
+      "maxA": 0.0011692932400179943
+    },
+    {
+      "ring": 0,
+      "n": 128,
+      "pErrorL1": 7.09344324879893e-13,
+      "pErrorMax": 2.5523734081574015e-14,
+      "maxHarmonic": 124,
+      "meanSigned": -1.619472785041598e-15,
+      "normalizedDefect": 7.899284870930978e-16,
+      "d0": -2.1031777349914877,
+      "volterraChange": 1.5137082446334402e-19,
+      "maxA": 0.001169293240017994
+    },
+    {
+      "ring": 847,
+      "n": 24,
+      "pErrorL1": 5.634353464055201e-14,
+      "pErrorMax": 7.850220039989919e-15,
+      "maxHarmonic": 0,
+      "meanSigned": 7.850220039989919e-15,
+      "normalizedDefect": 2.7410049085626107e-15,
+      "d0": -2.103271730225359,
+      "volterraChange": 5.694618255771993e-25,
+      "maxA": 0.00013810885894114495
+    },
+    {
+      "ring": 847,
+      "n": 48,
+      "pErrorL1": 1.7141695926813931e-13,
+      "pErrorMax": 1.7759648000899988e-14,
+      "maxHarmonic": 34,
+      "meanSigned": 7.850220039989919e-15,
+      "normalizedDefect": 2.741025237450261e-15,
+      "d0": -2.103271730225359,
+      "volterraChange": 3.8526024020643793e-25,
+      "maxA": 0.00013810885894114676
+    },
+    {
+      "ring": 847,
+      "n": 96,
+      "pErrorL1": 5.974608073754793e-13,
+      "pErrorMax": 2.2461205904495592e-14,
+      "maxHarmonic": 92,
+      "meanSigned": 7.850220039989919e-15,
+      "normalizedDefect": 2.7410049085626107e-15,
+      "d0": -2.103271730225359,
+      "volterraChange": 7.278220038186308e-25,
+      "maxA": 0.00013810885894113627
+    },
+    {
+      "ring": 847,
+      "n": 128,
+      "pErrorL1": 1.2249229427564748e-12,
+      "pErrorMax": 6.049850067125917e-14,
+      "maxHarmonic": 114,
+      "meanSigned": 7.850233592517075e-15,
+      "normalizedDefect": 2.741025237450261e-15,
+      "d0": -2.103271730225359,
+      "volterraChange": 6.492525176904594e-25,
+      "maxA": 0.00013810885894111524
+    }
+  ]
+}
