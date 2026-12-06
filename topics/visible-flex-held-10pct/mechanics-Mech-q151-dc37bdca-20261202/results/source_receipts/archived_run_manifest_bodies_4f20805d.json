@@ -7549,6 +7549,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47604181157/extension-1-H010-a30-preserved-25-controls-in-own-complete-material-space/run.json",
+      "bytes": 64077,
+      "sha256": "5919b11bef3d0e6074b374c86128e3978bc9bf59a567cadeb1fb6b11346f5a73",
+      "git_blob": "05a06c9959bc5794c28e8205f40856f6b0d5f08e",
+      "source_commit": "4efcb7f01e937a8cbfe4058b662a3ab808d44f58",
+      "producer_script": "amplitude_H010_H020_registered_nonzero_curves_from_preserved_fields_4f20805d.py"
+    },
+    {
       "path": "results/runs/47604181157/extension-1-read-a45-M11-actual-thinner-wall-minimum-and-connected-flanks/run.json",
       "bytes": 1926,
       "sha256": "d8accf30747fcf27784f17387cacc3ac28c135b28305e18ab869aed7ba8b5515",
