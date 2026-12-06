@@ -136,6 +136,17 @@ The same complete field models give the real global annular metric bound
 \]
 and \(w^{-2}<10555.550468205003\). The metric primitive has maximum local interval width \(1.3864463798260898\times10^{-20}\) and final logarithmic width \(3.1314503854761865\times10^{-18}\). These auxiliary bounds are also continuous-field bounds.
 
+## 5. The complete high-angular body source
+
+The subsequent **new** cache-based observation in run 47691531354 has completed all 11906 closed radial cells on the same exact physical input. It directly prices the body density \(w^2W^{-3/2}F\), retaining physical modes through 511 and paying every omitted mode by the true physical strip. Its whole \(L^2_\tau H^{-1}_\theta\), hence material \(H^1\)-dual, bounds are
+\[
+ \boxed{\ \|f_{j>7}\|<8.558236730916943\times10^{-13},\qquad
+          \|f_{j>46}\|<8.440183761193832\times10^{-13}.\ }
+\]
+The [complete receipt](../notes/2026-12-07-e68bc6c3-R487-actual-complete-body-tail-receipt.json) checks the same state/time hashes and the independent raw cache digest. The [proof and sources](../notes/2026-12-07-e68bc6c3-R487-actual-complete-body-tail.md) give the signed time-polynomial square integration, exact closed-cell coverage and full \(j\ge512\) analytic remainder. The latter contributes a uniform squared bound \(2.7924936960502745\times10^{-26}\) before time integration.
+
+These are complete high-angular **body** bounds. The polar sources in those angular sectors, any nonzero KW source, and the meridional Schur feedback are separate. They must be included in a common final norm before applying the matching inverse. Neither earlier Green nor signed low-source gates were repeated by this new observation.
+
 ## Remaining task
 
 R503 has already paid elimination of the artificial KW multiplier at genuine complete roots. R506 supplies strong source, energy and coefficient data on the same actual input. The unresolved existence argument still needs the complete low-direction block, real physical phase and the entire high-angular return inverse in a common norm, followed by the nonlinear correction and the genuine two-open-grip family. None of those conclusions is inferred from the completed observers above.
