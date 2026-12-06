@@ -169,3 +169,6 @@ R110 pays a genuine global fourth-moment estimate for the same primitive one-ray
 
 
 [R123在137的实际整约化](results/R123-the-actual-marked-quartic-at-both-places-above-137.md)给原quartic全部mod137²分歧点、三点cluster、主conic与m条elliptic tails，原A_m表示整分为两自由rank2；尾trace−22和主角矩−1/(ab)已精确复算。对p∤136，其全decomposition group上一阶trace及cofactor皆平凡；局部型相容不证明原Hamilton比较。
+
+
+[R123实际dyadic模型](results/R123-supplement-the-dyadic-monodromy-and-trace-of-the-actual-marked-cover.md)由原E上的tame m-cover给m条等长6e路径和m个E分量；端点差的component阶恰m，relative monodromy真实保一阶I符号。全D₂上的trace却精确为Tr E+1+χ_cyc−(χ_cyc−1)Norm/m，其首项为零；原M在固定good域良约化，不能以nonzero inertia matrix冒充中心trace。
