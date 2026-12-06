@@ -1,0 +1,76 @@
+{
+  "shape": {
+    "nose": 1.025,
+    "bend": 2.085,
+    "flare": 1.019,
+    "shell_radius": 3.46,
+    "shell_offset": 0.7,
+    "outer_roll": 1.035
+  },
+  "L": 1.225,
+  "Lh": 0.7,
+  "yaw": 2.38,
+  "phase": 0,
+  "shift": -0.96,
+  "starts": 16,
+  "directed_steps": 2496,
+  "stations": [
+    [
+      "mouth",
+      [
+        0,
+        1
+      ],
+      null
+    ],
+    [
+      "cap_side",
+      [
+        0,
+        1
+      ],
+      null
+    ],
+    [
+      "cap_mid",
+      [
+        1,
+        2
+      ],
+      null
+    ],
+    [
+      "hausdorff_mark",
+      [
+        34,
+        52
+      ],
+      [
+        72,
+        144
+      ]
+    ],
+    [
+      "procrustes_mark",
+      [
+        45,
+        52
+      ],
+      [
+        123,
+        144
+      ]
+    ],
+    [
+      "pole",
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  ]
+}
