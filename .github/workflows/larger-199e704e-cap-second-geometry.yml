@@ -1,0 +1,63 @@
+name: Second geometry of the complete regular cap and common cone
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-199e704e-cap-second-geometry.yml]
+permissions:
+  contents: read
+  actions: read
+env:
+  BF5E: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+  D: topics/visible-flex-larger-amplitude/computations
+jobs:
+  complete-second-geometry:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        persist-credentials: false
+        filter: blob:none
+        sparse-checkout: |
+          topics/visible-flex-held-10pct/scripts/resume_980f70e5
+          topics/visible-flex-larger-amplitude/computations
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47583648821'
+        artifact-ids: '15959756718'
+        merge-multiple: true
+        path: parent
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47588569638'
+        artifact-ids: '15960579724'
+        merge-multiple: true
+        path: terminal
+    - name: Bound every actual covariant second derivative
+      run: |
+        set -euo pipefail
+        mkdir second-geometry
+        echo "e60cab5f5e3a8995c33c3976748f6da9b5c5e630c85d6c80294c70c2b480b48a  $BF5E/joint_positive_annulus_guard.cjs" | sha256sum -c -
+        echo "9ce5681d70b3c0758a3eaaebdb6ca008077865b5e8237abbb27d4fdf7ec6e2f7  $BF5E/parameters/keep-shared-cap/raw-100.json" | sha256sum -c -
+        echo "acbedf776090ca76109668a375cbb2d76dbae1fe3966e05c2ed452e8eb97b9f5  $BF5E/parameters/null-original-returns/keep/annulus-final.json" | sha256sum -c -
+        echo 'a3fb3ac79a2e08324408ff5904f28e5aa5d34a0e69aa4e91ab097db5bc63d950  parent/regular/field.json' | sha256sum -c -
+        echo 'e2238ce19336165c4a2b4edb4f182d7aa550c344cd098a40ba6725efe0204898  parent/regular/terms.json' | sha256sum -c -
+        echo '5e2fdd7fdcd145336598e0e1adf430804d284c9d9feacf96186196e22a089d7c  parent/regular/whole-cap.json' | sha256sum -c -
+        echo '4da678cf1713534a99d09f579ce85982eddf327c7fa09677ac44365c2f08cd82  terminal/switch.json' | sha256sum -c -
+        echo 'ffeb5c9e667dd88d09572d309cb2746eb037a373d81505657582c813a3c82ba1  terminal/words.json' | sha256sum -c -
+        python "$D/199e704e_cap_second_geometry.py" parent/regular/field.json parent/regular/terms.json parent/regular/whole-cap.json parent/continuous/direct-gram.json parent/continuous/continuous-rows.json terminal/switch.json "$BF5E/parameters/keep-shared-cap/raw-100.json" "$BF5E/parameters/null-original-returns/keep/annulus-final.json" > second-geometry/cap.stdout
+        node "$D/199e704e_terminal_cone_second.cjs" "$BF5E/joint_positive_annulus_guard.cjs" terminal/words.json 1024 1 1 > second-geometry/cone.json
+        cat second-geometry/cap.stdout second-geometry/cone.json
+        sha256sum second-geometry/*
+    - uses: actions/upload-artifact@v4
+      with:
+        name: complete-cap-second-geometry-${{ github.run_id }}
+        path: second-geometry

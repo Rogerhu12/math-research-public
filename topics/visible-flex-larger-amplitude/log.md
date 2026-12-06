@@ -397,3 +397,8 @@ ramp源准备34680B已实际run47589857533/job145893429880逐字重生（31原�
 ## 2026-12-06 · Two completed source-only outputs retired
 
 Pulse8154B/M4012304B均在原绝对路径按原resource argv实际rc0，原报告与现格式逐字相同。17741真实Git文字对象及之后变动路径消费者全核；只退休两派生回执，保原源、独立输入、失败及后续R2。公开回放workflow已a235d4af发布，API限流尚未读到run，不称CI成功。详[永久恢复](notes/2026-12-06-pulse-m40-source-preparations-recovery.md)。
+
+
+## 2026-12-06 · R1356: the full cap and cone have one thick normal collar
+
+[R1356](results/R1356-a-thick-normal-collar-for-the-entire-polar-disk-and-cone.md)在R1355同一真实物盘上补齐全部二阶几何。727格有理Bernstein与Cartan角缺陷一阶输运付整帽κ≤.691631303803762478；240-bit完整四阶moving-frame Taylor包付真实锥口修正带κ≤.913011298487849588。Cartesian中心、实际C²缝、两图切换均计入。由全盘投影双Lipschitz下界>.902、速度平方<1.006和κ<1，法线弦估计给整个[0,R+1]盘±.8法映射嵌入。局部有边盘不称闭体reach，真实肩部闭合继续。两个新源、完整证明和仅依赖两个已成功public artifacts的push工作流同时公开；派生回执只artifact。
