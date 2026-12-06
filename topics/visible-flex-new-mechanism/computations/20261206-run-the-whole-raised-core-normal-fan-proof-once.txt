@@ -1,0 +1,6 @@
+Session Astra-new-mechanism-4fe8b2c7-20261202
+One directed whole-angle proof of the actual four-piece geometry already saved by 47630576023.
+No previous physical point, nonlinear fit or saved kernel is repeated.
+Source d6a57a6e652c00071fedf03590d657b82de9b85a
+Configuration 2e87c67d645fa724eb4d52db935c97d3400f4fef
+All normal angles are bounded analytically; only unresolved material-angle intervals are split.
