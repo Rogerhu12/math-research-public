@@ -21,12 +21,18 @@ jobs:
           run-id: 47620920781
           github-token: ${{ github.token }}
           path: prior
+      - uses: actions/download-artifact@v4
+        with:
+          name: whole-free-cap-pose-windows-and-original-integer-material-paths
+          run-id: 47628336959
+          github-token: ${{ github.token }}
+          path: prior/original-paths
       - name: Recover only the two existing meridian primitives and certify the new cap windows
         run: |
           curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/a42e2f742dc442dffd0e73d401757b138906da66/topics/visible-flex-new-mechanism/scripts/r940_certify_the_whole_hard_diameter_marked_chord_and_every_signed_cross_pair_of_two_long_tilted_polar_handles.py" -o r940_certify_the_whole_hard_diameter_marked_chord_and_every_signed_cross_pair_of_two_long_tilted_polar_handles.py
           test "$(git hash-object r940_certify_the_whole_hard_diameter_marked_chord_and_every_signed_cross_pair_of_two_long_tilted_polar_handles.py)" = "fc73536e7ac767c05d87626118d7627f23050e01"
-          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3cbd9ec43d3dddedf4042791654f5f24acc26d37/topics/visible-flex-new-mechanism/scripts/r940_test_every_rigid_twist_about_the_two_actual_nose_marks_against_intrinsic_paths_while_allowing_the_entire_positive_cap_to_bend.py" -o window.py
-          test "$(git hash-object window.py)" = "e064463a25c1d2ef5af10e71201f933e766c79f9"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/d60076064fc5a3a5087162b45806c5ddf8020a5c/topics/visible-flex-new-mechanism/scripts/r940_test_every_rigid_twist_about_the_two_actual_nose_marks_against_intrinsic_paths_while_allowing_the_entire_positive_cap_to_bend.py" -o window.py
+          test "$(git hash-object window.py)" = "af8a4981548b51a34b6237fda8a5ffde09d5108a"
           python -m pip install --disable-pip-version-check numpy scipy python-flint
           python -u window.py prior results
       - uses: actions/upload-artifact@v4
