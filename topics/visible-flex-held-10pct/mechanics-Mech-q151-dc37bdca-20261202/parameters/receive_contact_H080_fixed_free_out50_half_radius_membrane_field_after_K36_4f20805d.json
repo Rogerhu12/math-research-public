@@ -1,0 +1,61 @@
+{
+  "physical_archive": {
+    "run_id": 47654926914,
+    "job_id": 146099086536,
+    "source_commit": "1b1a7bca6227ef89d97e2a303b9737a6b18a4516",
+    "archive_id": 15991607910,
+    "archive_name": "q151-extension-47654926914-1-contact-H080-fixed-free50-three-half-radius-membrane-directions",
+    "archive_sha256": "dac3c7b3e3b6c448141c26d7bee6ec0dc3be93fe87734023dec29ed0bc6460da",
+    "archive_bytes": 187272
+  },
+  "members": [
+    "out50_narrow_membrane_comparison.json",
+    "peak_field/terminal.json",
+    "peak_field/progress.json",
+    "retained_1869_ring_observables.json"
+  ],
+  "inputs": {
+    "manifest": {
+      "path": "results/runs/47654926914/extension-1-contact-H080-fixed-free50-three-half-radius-membrane-directions/run.json",
+      "publication": "740d28f96c3e179129a29cf05a78145a71ee3c83",
+      "bytes": 7107,
+      "sha256": "5990a2317e3a8a567071164e5f58517f5e3ab5ce1b816ea6cbd7f24ca5bd8c69"
+    },
+    "plan": {
+      "path": "parameters/contact_H080_fixed_free50_half_radius_at_measured_membrane_peak_4f20805d.json",
+      "publication": "1b1a7bca6227ef89d97e2a303b9737a6b18a4516",
+      "bytes": 4979,
+      "sha256": "8f7659bca6594519c037310f30eabd8fb27a575d4a79b05fcaefffaff95b0129"
+    },
+    "previous": {
+      "path": "results/contact_H080_fixed_free_out50_two_actual_membrane_windows_after_K36_4f20805d.json",
+      "publication": "1b1a7bca6227ef89d97e2a303b9737a6b18a4516",
+      "bytes": 13372,
+      "sha256": "deacf8435b47981d731e2ed5615453590d3df9e9016168d2c4410c1a7980fb65"
+    },
+    "comparison": {
+      "path": "results/runs/47654926914/extension-1-contact-H080-fixed-free50-three-half-radius-membrane-directions/output/out50_narrow_membrane_comparison.json",
+      "publication": "740d28f96c3e179129a29cf05a78145a71ee3c83",
+      "bytes": 17151,
+      "sha256": "bd74d13fb833d2e0bec4750a2486af830e55d38574697dbfc1569cccffded194"
+    },
+    "terminal": {
+      "path": "results/runs/47654926914/extension-1-contact-H080-fixed-free50-three-half-radius-membrane-directions/output/peak_field/terminal.json",
+      "publication": "740d28f96c3e179129a29cf05a78145a71ee3c83",
+      "bytes": 15068,
+      "sha256": "5fcef6021fcadd06ae4f44ac0c13162d833998bf2c79b7cf5c230834f734ee23"
+    },
+    "progress": {
+      "path": "results/runs/47654926914/extension-1-contact-H080-fixed-free50-three-half-radius-membrane-directions/output/peak_field/progress.json",
+      "publication": "740d28f96c3e179129a29cf05a78145a71ee3c83",
+      "bytes": 5347,
+      "sha256": "8081f16c11fd8bf959a6c968a4d0495f3d8d0b4eb9e366b769c609ae68420368"
+    },
+    "ring": {
+      "path": "results/runs/47654926914/extension-1-contact-H080-fixed-free50-three-half-radius-membrane-directions/output/retained_1869_ring_observables.json",
+      "publication": "740d28f96c3e179129a29cf05a78145a71ee3c83",
+      "bytes": 705,
+      "sha256": "5409470e207585ad95f7362f684f9c324f5f65a864d906d892cefb7e5f77b27d"
+    }
+  }
+}
