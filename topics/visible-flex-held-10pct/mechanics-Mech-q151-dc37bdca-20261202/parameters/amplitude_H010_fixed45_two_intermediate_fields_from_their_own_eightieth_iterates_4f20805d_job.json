@@ -1,0 +1,20 @@
+{
+  "name": "H010-fixed45-full-and-fourth-intermediate-fields-after-two-actual-eightieth-iterates",
+  "script": "amplitude_H010_fixed45_two_intermediate_fields_from_their_own_eightieth_iterates_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H010_fixed45_two_intermediate_fields_from_their_own_eightieth_iterates_4f20805d.json",
+    "--plan-sha",
+    "4b1281dcff7b5806b05a315591cb255afba2abc52991fe0111edbf0463e53573",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "265"
+  ]
+}
