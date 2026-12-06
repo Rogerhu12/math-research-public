@@ -1,0 +1,20 @@
+# All eighteen selected initial focal determinants are strictly positive
+
+For the corrected initial physical spindle with sufficient test radius (r=0.356055), directed interval arithmetic now proves strict positivity of the signed focal determinant at all eighteen locations previously selected from the unresolved cover. The weakest new lower endpoint among the sixteen newly resolved locations is 0.0016285574600997275. A separate calculation covers rectangles of positive parameter area. Eighteen point bounds alone leave the extent of each certified neighbourhood undetermined.
+
+## Locating the interval overestimate
+
+An earlier direct inversion of the biquintic native shoulder at eighteen locations certified two determinants and left sixteen ambiguous. Run 47629250003, job 146017719343, evaluated the stopped native donor and the frozen periodic polynomial at the same exact angular argument. It evaluated 422 frozen polynomials, 48 stopped traces and ten axis traces, with 58 distinct native inversions and 236 cache hits. Sixteen determinants remained ambiguous. At height row 184, sector 5815, the directed interval was [−0.0025040261491900933, 0.002011956255326249]. The frozen-source calculation is archived in artifact 15978324377, 2616 bytes, SHA-256 `f1dfc509999f7dd72d4b6f7a4004429a9f2a430db00ced939024366eb6a1c31f`.
+
+The final compact Cartesian displacement of the initial spindle uses a cubic periodic angular spline. Its earlier interval evaluator retained a whole angular subcell even at a single certified physical location. For each candidate angular arc with starting unit direction `(c,s)` and given horizontal point `(x,y)`, the new evaluator encloses the angular offset from its sine, `u=(c y−s x)/hypot(x,y)`, on the positive-cosine branch. The first thirteen positive terms through degree 25 of the arcsine power series give the lower bound. Adding `u^27/(1−u²)` gives an upper bound. Both are multiplied by the actual angular scale. Directed de Casteljau evaluation of the cubic and its first two angular derivatives then encloses the displacement and its derivative controls on the resulting argument interval. The other coordinate is evaluated with the existing directed radial controls. The code propagates these enclosures through the same remaining physical maps and intersects the new determinant interval with the earlier enclosure of the same material point.
+
+| Height row / angular sector | Earlier determinant interval | Determinant at its actual bearing |
+|---|---|---|
+| 180 / 1729 | [−0.000175052, 0.004572263] | [0.00399242117386, 0.00399242154674] |
+| 183 / 5817 | [−0.002463106, 0.002119777] | [0.00170005109547, 0.00170005175515] |
+| 184 / 5815 | [−0.002504027, 0.002011957] | [0.00162855746009, 0.00162855814807] |
+| 522 / 3110 | [−0.002728021, 0.004064336] | [0.00350873221690, 0.00350878018511] |
+
+Run 47629834207, job 146019584630, used source `3cb2785109047992c5e439c8aa2626b773a06df2` and trigger `300853faeff2eb493f3f8a24872e539029d95206`. Its 16 evaluations proved 16 positive determinants in 122.815085483 seconds including imports. Artifact 15979337466 has 8088 bytes and SHA-256 `e03b4aeb07c5e280cbae66dd53d4f6ab0c70785c847e571cde2575fb46e2a9fd`. The artifact retains each old and new determinant interval and the directed widths through every subsequent map.
+
+The preceding cell certificate resolved 662214 subdivided rectangles. Its outstanding partition contains 391838 child rectangles and 229 parent rectangles. These cells have different sizes. The point computation above leaves that partition intact. The initial global rolling radius, time-dependent tube and simultaneous material metric condition still require separate proofs.
