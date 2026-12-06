@@ -1,0 +1,178 @@
+{
+  "actual": {
+    "h0.4/g3t256/shoulder": {
+      "calibrated": true,
+      "disabled": false,
+      "calls": 2568,
+      "assembly_seconds": 83.0401177479871,
+      "first_reference_assembly_seconds": 0.09069873699991149,
+      "first_x_sha256": "5098f9706819218a1d8a4ce1e5b1f8d68d431c1ed8670207a9c2bce310f3ea56",
+      "first_q_sha256": "81aaa5a2ceeab52098819dd9d622864fd06fef533c14235594020eba6d3dd630",
+      "first_u_sha256": "f6f52d5f9c06b80b16def7e87bcfab3f13813cba36b65ead2d0598394db68631",
+      "first_comparison": {
+        "bulk_by_extra": {
+          "shape": [
+            612,
+            27
+          ],
+          "dtype": "<f8",
+          "candidate_sha256": "f3738fc68deb46ce1fb9f222e98c237248d31cee81aa3562386e8a3c5a32893b",
+          "original_sha256": "f3738fc68deb46ce1fb9f222e98c237248d31cee81aa3562386e8a3c5a32893b",
+          "identical": true
+        },
+        "extra_by_bulk": {
+          "shape": [
+            27,
+            612
+          ],
+          "dtype": "<f8",
+          "candidate_sha256": "5ae9abf17c98812b1a620e63708537867eeca0a758cf53fc169dce880b4088d5",
+          "original_sha256": "5ae9abf17c98812b1a620e63708537867eeca0a758cf53fc169dce880b4088d5",
+          "identical": true
+        },
+        "extra_by_extra": {
+          "shape": [
+            27,
+            27
+          ],
+          "dtype": "<f8",
+          "candidate_sha256": "53cfbcff0831d72fee701ef611218c015a5549157cc1427dde96663c1352435b",
+          "original_sha256": "53cfbcff0831d72fee701ef611218c015a5549157cc1427dde96663c1352435b",
+          "identical": true
+        }
+      }
+    },
+    "h0.4/g3t256/cap": {
+      "calibrated": true,
+      "disabled": false,
+      "calls": 48,
+      "assembly_seconds": 3.030067774005147,
+      "first_reference_assembly_seconds": 0.11235433399997419,
+      "first_x_sha256": "5098f9706819218a1d8a4ce1e5b1f8d68d431c1ed8670207a9c2bce310f3ea56",
+      "first_q_sha256": "7b048e6afaf947186dab6c25a1123d7f2e70a5c9c3e86e04d1c271a619a0e92a",
+      "first_u_sha256": "f6f52d5f9c06b80b16def7e87bcfab3f13813cba36b65ead2d0598394db68631",
+      "first_comparison": {
+        "bulk_by_extra": {
+          "shape": [
+            612,
+            27
+          ],
+          "dtype": "<f8",
+          "candidate_sha256": "53f61afe98704d7ecb23cf75b97930a8dbf4f6125261d823a6122e415f49a7b7",
+          "original_sha256": "53f61afe98704d7ecb23cf75b97930a8dbf4f6125261d823a6122e415f49a7b7",
+          "identical": true
+        },
+        "extra_by_bulk": {
+          "shape": [
+            27,
+            612
+          ],
+          "dtype": "<f8",
+          "candidate_sha256": "c4a3042415119d8336e087d7149f9e84fe6625ef1b5602c96a24738051ca0981",
+          "original_sha256": "c4a3042415119d8336e087d7149f9e84fe6625ef1b5602c96a24738051ca0981",
+          "identical": true
+        },
+        "complete_cap_matrix": {
+          "shape": [
+            639,
+            639
+          ],
+          "dtype": "<f8",
+          "candidate_sha256": "1c602cbbf77ed24c8e636ce3cb8e53ea2e84f6464ca4037859a56433bf472260",
+          "original_sha256": "1c602cbbf77ed24c8e636ce3cb8e53ea2e84f6464ca4037859a56433bf472260",
+          "identical": true
+        }
+      }
+    },
+    "h0.4/g5t512/shoulder": {
+      "calibrated": true,
+      "disabled": false,
+      "calls": 37117,
+      "assembly_seconds": 1993.607291657774,
+      "first_reference_assembly_seconds": 0.16050933899987285,
+      "first_x_sha256": "93016fc7b8a666d2c74ed802edb03919f495b2dcb15d0c8f61afcf849d310ec2",
+      "first_q_sha256": "9de063ff1397fbcca77b31f7001be67d4898bba6bcc8b7b9678c88d263a03c14",
+      "first_u_sha256": "cbfb737d9172f0800d6ac7d44a0269e0932b3bfc6afc02b03e18bf3516470421",
+      "first_comparison": {
+        "bulk_by_extra": {
+          "shape": [
+            612,
+            27
+          ],
+          "dtype": "<f8",
+          "candidate_sha256": "588d29221c413b513a92c7d13b0928818029b6d0c0ed1cd9db4d4a3afe0a9880",
+          "original_sha256": "588d29221c413b513a92c7d13b0928818029b6d0c0ed1cd9db4d4a3afe0a9880",
+          "identical": true
+        },
+        "extra_by_bulk": {
+          "shape": [
+            27,
+            612
+          ],
+          "dtype": "<f8",
+          "candidate_sha256": "0d51639f4c44ee10f2acc659f0da2175f13553964bc4e6943eb21097e2c19a0a",
+          "original_sha256": "0d51639f4c44ee10f2acc659f0da2175f13553964bc4e6943eb21097e2c19a0a",
+          "identical": true
+        },
+        "extra_by_extra": {
+          "shape": [
+            27,
+            27
+          ],
+          "dtype": "<f8",
+          "candidate_sha256": "484cf8f4b6d5034532ca5dddfa458220403756d4331dc7adcb61465908fda3a0",
+          "original_sha256": "484cf8f4b6d5034532ca5dddfa458220403756d4331dc7adcb61465908fda3a0",
+          "identical": true
+        }
+      }
+    },
+    "h0.4/g5t512/cap": {
+      "calibrated": true,
+      "disabled": false,
+      "calls": 1360,
+      "assembly_seconds": 122.27775364197805,
+      "first_reference_assembly_seconds": 0.19406257700029528,
+      "first_x_sha256": "93016fc7b8a666d2c74ed802edb03919f495b2dcb15d0c8f61afcf849d310ec2",
+      "first_q_sha256": "858251f8114d41d5587c995f1960920f3393f33e98122e4d03cf661a9ced8cac",
+      "first_u_sha256": "cbfb737d9172f0800d6ac7d44a0269e0932b3bfc6afc02b03e18bf3516470421",
+      "first_comparison": {
+        "bulk_by_extra": {
+          "shape": [
+            612,
+            27
+          ],
+          "dtype": "<f8",
+          "candidate_sha256": "1d55f1e3537cf0bea3de22d9f71102edf9186117e89c469ad3f6155f5a6b384c",
+          "original_sha256": "1d55f1e3537cf0bea3de22d9f71102edf9186117e89c469ad3f6155f5a6b384c",
+          "identical": true
+        },
+        "extra_by_bulk": {
+          "shape": [
+            27,
+            612
+          ],
+          "dtype": "<f8",
+          "candidate_sha256": "89ecbeb19066f85bdedc6ce42ea136493060718f3b75bfe7d18540edd5e8c59a",
+          "original_sha256": "89ecbeb19066f85bdedc6ce42ea136493060718f3b75bfe7d18540edd5e8c59a",
+          "identical": true
+        },
+        "complete_cap_matrix": {
+          "shape": [
+            639,
+            639
+          ],
+          "dtype": "<f8",
+          "candidate_sha256": "1fe199a78eb006366679e102d45d1e213c6fb1ac858cb0b25314f8aac1d32ed7",
+          "original_sha256": "1fe199a78eb006366679e102d45d1e213c6fb1ac858cb0b25314f8aac1d32ed7",
+          "identical": true
+        }
+      }
+    }
+  },
+  "original_sources": {
+    "q151_ritz": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+    "koiter_block_tangent_kernel_4f20805d": "87f356c6adda9b91bfed0dc83296b46f41cb19ec9b61dd8c01baad9e5c477c1b",
+    "contact_phase_shoulder_moments_4f20805d": "50930d9da3b1f35b86a305aad4bd0ff66a04c77b51df7b0a3d2eb0aaa6b8e6c5"
+  },
+  "scope": "The first actual tile in each chart and source checks both mixed matrix orientations bitwise. Cap matrices are also checked whole. Times cover these specific matrix assembly calls."
+}
