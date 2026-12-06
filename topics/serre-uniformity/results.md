@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1986：原CM逐位基线、低导子互反及两个负支排除**：[R1986](results/R1986-original-CM-local-baselines-low-conductor-reciprocity-and-two-negative-branches.md)：用真根Newton分层的当地有理因子和原s幂支付全部非碰撞估值，直接对实际G(s)用λ¹²互反，不限奇偶类数；p1mod4可用λ⁶，负奇d且CM导子二亦对全部p用λ⁶（二处等值v₂J4迫惯性C₃、K₂未歧惰）。无额外5属因子。真有理CM锚j54000、16581375分别完整排负L_E=−3及p裂−7、p1mod3的非堆栈原支；新增p7mod12，p1mod12旧空不重计。j̄1728及任意变化积域未排。
+
 - **R1985：全部分裂CM整格包含及分歧原筛不增**：[R1985](results/R1985-integral-split-CM-lattice-and-ramified-tests-add-no-nodes.md)：保真实signed CM周期、±λ及水平线重数，BL/GKZ的p局部Fourier和实际H_sp自由基坐标给P₀=(1−w)Q_ram∈H_sp⊗Z[1/p]模挠；KM同一Igusa分量两尖整性支付全部ℓ≠p，含2、3和坏层。实际anti挠被3杀（q3形式[3]深度、纯d=−8反射差7/6；q≥5和−8无挠）。故全split原值通过µ_g时，每个ram真实角比自动通过µ_g₀，包括碰撞。只关闭重复输入路线，未给任一原节点非小像，不称节点2部子群相等。
 
 - **R1984：分歧CM角首项、原互反及同一Jacobian的真实半类**：[R1984](results/R1984-ramified-CM-angular-components-and-actual-Heegner-half-class.md)：原三类已付二进型中取p分歧的真实CM域，完整签名根范数在碰撞处保留深度1/2、Hasse导数和全部真实重数，得原角比z=Λ(S)/Λ(S^p)及ord(z)|g₀=gcd(6,(p+1)/2)。同一Fricke商上的实际Q_ram=2P与整本原节点准确读z；真半类另有(-e)^(m/2)首项符号，不能把平方条件直接套半类。固定d可取两真CM输入，使充分大p时任何指定非堆栈节点至少一项无碰撞；这不推出该项非平凡。
