@@ -8765,6 +8765,14 @@
       "producer_script": "inspect_registered_location_files_and_current_relative_references_4f20805d.py"
     },
     {
+      "path": "results/runs/47694304106/extension-1-read-H060-fixed-free-actual-95-120-and-H080-fixed-free-75-stop/run.json",
+      "bytes": 2382,
+      "sha256": "82898e2dc675281f25f63ed84f3f2c9b6a70a00f22bd9d3ff02d2a3431dd5076",
+      "git_blob": "ed66f6cf4732408d7147de662702048f285e6fe4",
+      "source_commit": "743ed060e87e57075262ab49ca1fc3de128289e9",
+      "producer_script": "read_H060_fixed_free_95_to_120_and_H080_fixed_free_75_original_paths_and_stops_4f20805d.py"
+    },
+    {
       "path": "results/runs/47694304106/extension-1-read-original-round81-two-repository-pull-record/run.json",
       "bytes": 1988,
       "sha256": "ea272146632cc579aea7ebb8f5febbc0064eabb605f65c62ff923d956efecff2",
