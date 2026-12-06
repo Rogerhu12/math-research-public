@@ -1,0 +1,136 @@
+{
+  "prior_checkpoint": "a7ba4c2df0f8accc939adfd20fc29df4cabb494e",
+  "timestamp_UTC": "2026-12-06T15:00:32Z",
+  "H010_fixed30": {
+    "physical": {
+      "id": 15992459059,
+      "node_id": "MDg6QXJ0aWZhY3QxNTk5MjQ1OTA1OQ==",
+      "name": "q151-extension-47647018622-1-H010-fixed30-measured-midsurface-i4-and-membrane-energy-i5",
+      "size_in_bytes": 215903309,
+      "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15992459059",
+      "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15992459059/zip",
+      "expired": false,
+      "digest": "sha256:6b2424da7c07cfb1e236fd213ab180826d312b68b52e4043568b3957906dc83c",
+      "created_at": "2026-12-06T14:48:12Z",
+      "updated_at": "2026-12-06T14:48:12Z",
+      "expires_at": "2026-12-11T14:48:03Z",
+      "workflow_run": {
+        "id": 47647018622,
+        "repository_id": 1457408986,
+        "head_repository_id": 1457408986,
+        "head_branch": "main",
+        "head_sha": "1a687f576b2cd92b7d747ed0930294979ddc75f4"
+      }
+    },
+    "first_published_at": "cd6d5e129b3398f05912822462012d843de92002",
+    "receipt": [
+      "bc3846b5820e0de5be0340f67842666db4ce0dbb",
+      "checkpoint/mech-q151-4f20805d-h010-fixed30-interior-peaks-four-and-five",
+      [
+        [
+          "scripts/receive_H010_fixed30_two_measured_interior_component_peaks_at_controls_four_and_five_4f20805d.mjs",
+          5993,
+          "b4ea2166d865307f2c4119d282e73a418f7a5331b84788c9236dbf503c153d05"
+        ],
+        [
+          "parameters/H010_fixed30_two_measured_interior_component_peaks_at_controls_four_and_five_4f20805d.json",
+          3805,
+          "57f9e8f45c1b9b6bf2683a48f5ab29b5c600579ebd6f62a4a3dfd29da5fd6a24"
+        ],
+        [
+          "results/source_receipts/H010_fixed30_two_measured_interior_component_peaks_at_controls_four_and_five_4f20805d.json",
+          32440,
+          "a56ac29d74a75e20131266ea9a11d7d984826870356bb8cfb2ff3d9e3aae2313"
+        ]
+      ]
+    ],
+    "two_adjacent_3009": [
+      "9e87ee2ab0e56bda2103ec640f32080c384d70c9",
+      "checkpoint/mech-q151-4f20805d-h010-fixed30-two-actual-intermediate-material-peaks",
+      [
+        [
+          "scripts/amplitude_H010_fixed30_fourth_and_fifth_controls_on_the_intermediate_material_space_4f20805d.py",
+          2604,
+          "64eb85c40de50a19f5d46a577d149cb426a4596545df9852d58142d36c17f897"
+        ],
+        [
+          "parameters/amplitude_H010_fixed30_fourth_and_fifth_controls_on_the_intermediate_material_space_4f20805d.json",
+          2957,
+          "b2902461e55419a5eaf0cc1f583a6654d5271e2696b37d24f236fa7b984f434f"
+        ],
+        [
+          "parameters/amplitude_H010_fixed30_fourth_and_fifth_controls_on_the_intermediate_material_space_4f20805d_job.json",
+          576,
+          "f4232d0fdfbe7bd438ba3435e3f1d524e9df22228f9eb0b935b35f876139457e"
+        ]
+      ]
+    ],
+    "indices": [
+      4,
+      5
+    ]
+  },
+  "two_thick_30": {
+    "physical": {
+      "run_id": 47654926914,
+      "job_id": 146099086514,
+      "source_commit": "1b1a7bca6227ef89d97e2a303b9737a6b18a4516",
+      "archive_name": "q151-extension-47654926914-1-H040-H080-two-measured-30-degree-middle-surface-controls-at-3009",
+      "archive_id": 15991983766,
+      "archive_bytes": 416942054,
+      "archive_sha256": "236d3d767f0ac3409d65476612905282abb6ab38606075d3661e3b4d3e9fa8df"
+    },
+    "readback": {
+      "id": 15993382570,
+      "node_id": "MDg6QXJ0aWZhY3QxNTk5MzM4MjU3MA==",
+      "name": "q151-extension-47662536221-1-read-H040-H080-two-actual-middle-space-fields-at-30-degrees",
+      "size_in_bytes": 16346,
+      "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15993382570",
+      "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15993382570/zip",
+      "expired": false,
+      "digest": "sha256:dd9928bdb4956e8f18c2d08556b1e954def69acb7d1c100af36fb7a6a5d64a52",
+      "created_at": "2026-12-06T14:49:45Z",
+      "updated_at": "2026-12-06T14:49:45Z",
+      "expires_at": "2026-12-11T14:49:44Z",
+      "workflow_run": {
+        "id": 47662536221,
+        "repository_id": 1457408986,
+        "head_repository_id": 1457408986,
+        "head_branch": "main",
+        "head_sha": "d9b46938ca9fbddefa3bf2ae44dcc8a466da453e"
+      }
+    },
+    "first_published_at": "0954fa31deaef468359e083b0ff5bf5c0e0b8d9e",
+    "receipt": [
+      "804a4f169ac05b156e346a071cb37edd26be21ab",
+      "checkpoint/mech-q151-4f20805d-h040-h080-measured-intermediate-30-degree-peaks",
+      [
+        [
+          "scripts/receive_H040_H080_two_measured_30_degree_intermediate_surface_peaks_4f20805d.mjs",
+          5250,
+          "59928373f7c92d80e3354f2915972a0b438561c82fda7685cf259bcf25cf200a"
+        ],
+        [
+          "parameters/H040_H080_two_measured_30_degree_intermediate_surface_peaks_4f20805d.json",
+          3956,
+          "d11a60485aecdfff7ee42944ae5ea515af7cbdce26e9d9c708f8a7fee1f0613f"
+        ],
+        [
+          "results/source_receipts/H040_H080_two_measured_30_degree_intermediate_surface_peaks_4f20805d.json",
+          45296,
+          "75a4747ddc719dbdcc19ed3359a425ae93ddb55a0f493d1e5194a4a6dd86e642"
+        ]
+      ]
+    ],
+    "main_axes_pass_for_both": {
+      "source_3009": 12,
+      "material_G5_3009_to_3045": 12
+    }
+  },
+  "open_original_folds": {
+    "a30_K81_M13_hc_waits_for_actual_272_request": "yes",
+    "a90_M13_thin_saddle_last_actual_source_archive": "same run different job",
+    "a90_M15_connected_pair_job": 146001967711
+  },
+  "authorized_future_followup": "Use the first corresponding complete signed run/job/archive once supplied by root. Partial material cursors and original rejected trials stay distinct from completed roots."
+}
