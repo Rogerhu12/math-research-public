@@ -1,0 +1,68 @@
+{
+  "schema": "q151-original-grip-history-payloads-with-ordinary-canonical-files-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "original_inventory": "0e42cc3b80393daa8899507c79460336b0d339a61953a5312066c27a9546a530",
+  "original_member_registrations": 132,
+  "original_audit": {
+    "job": 145958632845,
+    "run": 47608989236,
+    "publication": "ab75125023c9c146ff9cfdcea75be741c492a377",
+    "path": "results/runs/47608989236/extension-1-inspect-registered-relative-links-to-original-history-payloads/output/checked_one_hop_history_payload_candidates.json",
+    "bytes": 23563,
+    "git_blob": "da00944b9c325a06efd848f86beb056116a6f33d",
+    "sha256": "0d479850cc3ffde2e836adfeaa6b2669510c987d4cb2c0d04dd82f44d70ef142",
+    "manifest": {
+      "path": "results/runs/47608989236/extension-1-inspect-registered-relative-links-to-original-history-payloads/run.json",
+      "bytes": 1676,
+      "sha256": "1a25742a7948d1c3c5e4313d3db7fb7e61ba4f3102aec320ce5e5ff84c536ccb",
+      "git_blob": "45a34cf692719352a9f4979c3b8dc80f0611dd03"
+    },
+    "archive": {
+      "id": 15971209732,
+      "bytes": 9139,
+      "sha256": "a09582adc11cc092a2ad685be8e7d163c1fd0427e070c8cd3e10358686f24ee7"
+    },
+    "script_sha256": "07ed677b4b60b92e8910d8cd0ee2aad8d0e93f05a42901754a936708ceb641e0"
+  },
+  "audited_engineering_tree": "65730a51ab56fc0f73fc26360f11cb652651474e",
+  "applied_against": "271b0d7956b6907a0337daeff3a8bef8b59ea63f",
+  "applied_engineering_tree": "6d9d6e53d7cd2b16b0d293599abbbbe601aa578f",
+  "canonical_file_group_git_oids": [
+    "9a82b7e90eded0b49f14c87e2499cb07fcd8de31",
+    "91dda365d6a89895f721a17a4adf336db5473f2d",
+    "d550759facdbd6a904fd0dfa9b55af1e36897279",
+    "458736f858e1c76f8c18bcffe3e91af7693157ad",
+    "43617d8b038f83b38beff436bfa7ef22fcf8f7d4",
+    "be840c1c510c5af41123d9501546077b09e0df05",
+    "d223f5631d2d3be00b37587848bda74411d75b59",
+    "388943c00a1518beec88ed83693a324f19640d7b",
+    "5afb98d80a616997fb4ee6019f4b220437289701",
+    "3482c85498b350a4d5b83b962a7fa13a7ce82002",
+    "9845f687a487c2ee7fbb1660e5dd4eb33eace1b9",
+    "d5d78b456e2b795447b5cf813f48db06e3c0ee4a",
+    "ee96cceabdfb407156e9d520fb67b6ddd509f045",
+    "4cd82137974db0ed8ff4bc62acd9e5f27e858757",
+    "2508db4091e5834ce90fadb2864d077fb1519c60",
+    "8ea92458263220ee53a2db781f2db510d33cc3cc",
+    "1d4a1604e61109130ef73008e4357830bb7869a2",
+    "3564e2484672db7124ea088b1c9049f8db32c336",
+    "63740654d4506b8dc55b510575d27791bb2be3b3",
+    "b44ec40f94fec9319ca821def1fd15ae7b15bc98",
+    "3afa94422e9a89bc1940911b32eb6d3579e4daa9",
+    "a7aed1c1078dc5f8d5b0b9885dc4e6fe2ae15b22",
+    "3cd35ec492f694b29ca4cf736a6b5bca44a10a56",
+    "4673c183f860e04879d50c2dddb6af4fc30f5b36",
+    "613147443d2677c4ab3e2416e6e8898a377e711b"
+  ],
+  "auditor_omitted": 33,
+  "changes_after_audit": {
+    "changed_leaves": 310,
+    "new_relative_links": 4,
+    "verified_link_hops": 4,
+    "kept_candidates": []
+  },
+  "regulars_converted": 39,
+  "existing_aliases_redirected": 63,
+  "gross_bytes_before_receipt": 1208177,
+  "previous_versions": "The audit records each original mode, path, Git identity and byte count. The registered source directories point to immutable producer manifests. Every changed link resolves directly to its retained regular file."
+}
