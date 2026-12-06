@@ -1,0 +1,8 @@
+{
+  "source_commit": "07d3a9f07f02da2dbc7c446fcb3231f0cb32182e",
+  "retained_current_manifest": "results/runs/47644373007/extension-1-read-three-actual-249-held-paths-and-original-stops/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 4827,
+  "tracked_directory_before_bytes": 198416072,
+  "registry_sha256": "35654b38a81ea2a94932c289b0f8a7b9f020831f863f1d167cc4688ddc5351a8"
+}
