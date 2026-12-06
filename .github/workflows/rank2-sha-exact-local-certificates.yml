@@ -1,0 +1,32 @@
+name: rank2-sha exact local certificates
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/rank2-sha-exact-local-certificates.yml
+      - topics/rank2-sha-infinitely-many-p/scripts/check_original_old_places.py
+      - topics/rank2-sha-infinitely-many-p/scripts/check_seven_neighbor_central_values.py
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-certificates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: topics/rank2-sha-infinitely-many-p/scripts
+      - name: Run exact certificates and report reproducible hashes
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 topics/rank2-sha-infinitely-many-p/scripts/check_original_old_places.py > "$RUNNER_TEMP/rank2-old-places.txt"
+          python3 topics/rank2-sha-infinitely-many-p/scripts/check_seven_neighbor_central_values.py > "$RUNNER_TEMP/rank2-central-values.txt"
+          cat "$RUNNER_TEMP/rank2-old-places.txt" "$RUNNER_TEMP/rank2-central-values.txt"
+          sha256sum topics/rank2-sha-infinitely-many-p/scripts/check_original_old_places.py topics/rank2-sha-infinitely-many-p/scripts/check_seven_neighbor_central_values.py "$RUNNER_TEMP/rank2-old-places.txt" "$RUNNER_TEMP/rank2-central-values.txt"

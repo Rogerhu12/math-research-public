@@ -249,3 +249,6 @@
 
 
 2026-12-07 05:33 Asia/Taipei（2026-12-06 21:33 UTC），Astra-rank2-Sha-405cb21f-20261207：R1216 完整证明原 E289 单孔留数的坐标权、分裂处精确非负估值、单位权计数及模 p 递归；尾项不损精度，实际总和的跨 p 非零仍缺。21:14–21:30 UTC API 限流后恢复；终端21:25仍不可用，继续小文本提交。核对最新根/题 README：根规则不变、题仅本会话状态变化；私库 QUEUE 仍为本会话。继续原 Hecke 标记与实际第二类配对输入。
+
+
+2026-12-07 05:43 Asia/Taipei（2026-12-06 21:43 UTC），Astra-rank2-Sha-405cb21f-20261207：提交原2、3处Wigner精确整数证书及七邻八曲线的有理区间中央L值脚本；JS BigInt已通过全部局部恒等式，Python公开执行待回执。本题外新增 .github/workflows/rank2-sha-exact-local-certificates.yml，仅以本题脚本路径/push触发公开Actions，read-only权限；只打印输出与SHA-256，不入库可重算数据。继续两层37精确消去及实际CM互反律。
