@@ -49,3 +49,11 @@ export function pricePhysicalForcings(first,second,record,column,n=2048) {
  const r=ep(-I('.034')[0])[1],tail=n+1,weight=mx(ep(-I('.017')[0]*BigInt(tail))[1],root(dv(2n*ONE,mx(ONE-r,q(3*tail))-1n)));
  return {n,physicalKWBorder:upper(KW),physicalEtaBorder:upper(evalEta),normalizedFarKW:upper(mx(KW,weight)),normalizedFarEta:upper(mx(evalEta,weight))};
 }
+
+export function priceRadialBubbles(record,m=24,hDenominator=2400){
+ if(record.angularDomain!=='all real physical angles'||!Number.isInteger(m)||m<1||!Number.isInteger(hDenominator)||hDenominator<=0)throw Error('whole real operator and integer angular/radial bounds required');
+ const top=x=>as(x.upperBefore)[1]+as(x.changeUniform)[1],V=top(record.delta.W),b=top(record.admittance.b),d=top(record.admittance.d),pot=top(record.admittance.Vconformal),T=as(record.chart.newNegativeBttLower)[0],W32=mx(V,root(V)),D=T*ONE/W32;
+ const hpi=dv(ONE,(q(3)*BigInt(hDenominator))),nh=3n*BigInt(m)*hpi,delta=mx(b,nh),surv=ONE-delta;if(surv<=0n)throw Error('covariant kinetic control lost');
+ const energy=D*surv*surv/(ONE*ONE)-mx(d,mx(nh,nh))-mx(pot,mx(hpi,hpi)),down=x=>Number(x)/2**128*(1-4e-15)-1e-15;
+ return {physicalHarmonics:3*m,numberOfEvenModes:m+1,maximumCellLength:'1/'+hDenominator,meridionalKineticLower:down(D),bubbleEnergyLower:down(energy),maxCellsNeeded:12*hDenominator+1};
+}
