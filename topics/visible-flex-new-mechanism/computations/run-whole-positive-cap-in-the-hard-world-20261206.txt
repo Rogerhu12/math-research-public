@@ -1,0 +1,1 @@
+Initialize from the retained 58-vertex whole cap on the measured reference mesh. Use its single world pose, all sixteen hard receiver feet and sixteen independently moving orthonormal rim frames, then restore the full material edge system after each proposal.
