@@ -1,0 +1,27 @@
+name: R940 finish the full positive-exit opposite-center proof from stored integer minima
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-reprice-the-two-recorded-opposite-center-minima.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Load the directed comparison, spatial source identity and actual cell maxima
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/d7b2b7f180a53060c89e5ad09556ff0da80125f0/topics/visible-flex-new-mechanism/scripts/r940_compare_the_recorded_positive_rim_opposite_center_integer_minima_with_the_true_cell_cover_exactly.py' -o finalize.py
+          test "$(git hash-object finalize.py)" = d06657e50a0f2cdf096dce1770ccc65a21d104f8
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15991147242/zip > original.zip
+          python finalize.py original.zip out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exact-positive-exit-opposite-center-final-gaps
+          path: out/
+          retention-days: 21
