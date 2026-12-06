@@ -49,3 +49,8 @@
 ### R102 补充：同一高度二配对上的两张真实带符号系数行之后
 
 两个原 signed 检验已在同一配对与坐标中精确写出，完整 C² 和一阶矩下仍有形式单位 minor；固定两旧输入上的实际值仍待非消失。 完整结果见[R102 补充：同一高度二配对上的两张真实带符号系数行](results/R102-supplement-the-common-pairing-and-two-independent-signed-coordinate-rows.md)。
+
+
+### R102 补充：全 cusp 未修正的第二位比例比较不成立之后
+
+全 cusp 的统一未修正 PW 比例不能直接提升到 mod p²；第二 signed 首位已通过真父层关系消分母，后续精度需要保留修正。 完整结果见[R102 补充：全 cusp 未修正的第二位比例比较不成立](results/R102-supplement-the-obstruction-to-a-second-digit-uniform-cusp-comparison.md)。

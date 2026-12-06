@@ -566,3 +566,10 @@ n=2 的真父层 Θ₀=0 使 Σu²Θ₂ 在 char0 精确零，先整除 p 后得
 已证明的中间结果；完整证明：[R102-supplement-the-common-pairing-and-two-independent-signed-coordinate-rows.md](results/R102-supplement-the-common-pairing-and-two-independent-signed-coordinate-rows.md)。
 
 真 q₃ 与 q₂ 的 Frobenius 兼容在所需有限窗口内给完整 minus 的九个旧位置；C²、原两层一阶矩与共同 Artin–Hasse 坐标全部计入后，两个真实检验仍保形式单位 minor。共同严格坐标可同时消 B,D，明确不与 Honda 坐标混同；原两行化为精确的五项/五项表达。反向旧三微分的 Cartier 公式由 T₀ 平移和两端零值消除 holomorphic ambiguity。结论是原检验的精确公式及形式输入空间上的独立性，不是固定两原输入上的非零。
+
+
+### R102 补充：全 cusp 未修正的第二位比例比较不成立
+
+已证明的中间结果；完整证明：[R102-supplement-the-obstruction-to-a-second-digit-uniform-cusp-comparison.md](results/R102-supplement-the-obstruction-to-a-second-digit-uniform-cusp-comparison.md)。
+
+对两条原曲线和所有充分大惰 p，不存在一个单位使 weight p+1 的原规范 bottom-word 在全部 cusps 上与 weight2 原符号拉回模 p² 成比例。选 Gaussian ray 中 α≡i−p modp²、old-conductor 1 的 degree-one 素元，用原 Hecke 关系得到低权 eigenvalue −2p 与高权0的冲突；固定参考 cusp 为单位支付除法。这只排除未加修正的全 cusp 比例，不排除特选矩、带误差的比较或 p 进高阶理论。
