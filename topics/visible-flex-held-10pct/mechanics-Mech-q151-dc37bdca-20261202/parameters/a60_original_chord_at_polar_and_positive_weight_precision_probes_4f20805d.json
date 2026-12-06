@@ -45,7 +45,7 @@
   "quintic_sha256": "8b2a452ff74bb685bf0b264bce1f40d598e47d36f26a3bdc269ecac2b50aac5e",
   "polynomial_sha256": "4116ef78872abbfc728497c11d2e67888a44ef05bec6c7257ef5d7e635699ac6",
   "operators": {
-    "scripts/a60_original_chord_at_polar_and_positive_weight_precision_probes_4f20805d.py": "491970defbd9a3a21ed85dd897dbb0e811d0bada644f530d1b72149be8c10176",
+    "scripts/a60_original_chord_at_polar_and_positive_weight_precision_probes_4f20805d.py": "c2e89b97f786d0ff4a7d0fc20b414bac9772b2002393dff6689623c582ff7a94",
     "scripts/a60_precise_material_phase_cap_and_shoulder_jets_4f20805d.py": "54fc86d374f3e3514e5124851733bc80b6eaee8d4e1c414bb6fe5dcd7f51c96f",
     "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
     "scripts/q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",

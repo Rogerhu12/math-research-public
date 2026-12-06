@@ -99,21 +99,33 @@ def original_actions(common,raw,d,q,u,chart,side):
         yield jet[:,0,0,:],absolute[:,0,0,:]
 
 
-def precise_sample(geo,poly,q,u,chart,side,n,norm,scale,precision,node_cache):
+def precise_sample(geo,poly,q,u,chart,side,n,norm,scale,precision,node_cache,binary_inputs):
     with localcontext() as ctx:
         ctx.prec=precision
         pi=+D(hp.PI_DIGITS)
-        qd,ud,alpha=hp.exact(q),hp.exact(u),pi/3
-        key=(q,chart,side,precision)
+        qd,ud=hp.exact(q),hp.exact(u)
+        ideal_grid=[2*pi*j/n for j in range(n)]
+        if binary_inputs:
+            source_grid=[hp.exact(v) for v in np.arange(n)*2*np.pi/n]
+            source_alpha=np.deg2rad(60.)
+            alpha=hp.exact(source_alpha)
+            phase_arg=hp.exact(np.float64(u)-source_alpha)
+        else:
+            source_grid=ideal_grid
+            alpha=pi/3
+            phase_arg=ud-alpha
+        key=(q,chart,side,precision,binary_inputs)
         if key not in node_cache:
             fn=(hp.cap_functions(geo,qd,side,hp.exact(geometry.INNER),hp.exact(geometry.OUTER),poly)
                 if chart=='cap' else hp.shoulder_function(geo,qd,side))
-            nodes=[fn(2*pi*j/n) for j in range(n)]
+            nodes=[fn(v) for v in source_grid]
             node_cache[key]=(fn,nodes)
         fn,nodes=node_cache[key]
         polar=chart=='cap' and q<=geometry.INNER
-        target=fn(ud if polar else ud-alpha)
-        weights=[hp.interpolation_weights(ud-alpha-2*pi*j/n,n) for j in range(n)]
+        # The fixed flat mark uses the receiving angle; the ordinary phase map rotates by alpha.
+        # The DFT weights use index j regardless of the rounding of its physical input angle.
+        target=(fn(ud) if polar else tuple(hp.rotate(v,phase_arg+alpha-ud) for v in fn(phase_arg)))
+        weights=[hp.interpolation_weights(phase_arg-grid_angle,n) for grid_angle in ideal_grid]
         old,consistent,_=hp.phase_difference(nodes,weights,target)
         factor=hp.exact(scale)/hp.exact(norm)
         def result(first,second):
@@ -167,6 +179,10 @@ def main(a,p):
             j=int(np.argmin(abs(q-.45*geo.L))) if chart=='shoulder' else 0
             k=19
             require(w[j]>0 and wu[k]>0 and q[j]>geometry.INNER,'Different ordinary material node')
+            if chart=='cap':
+                cap_first=reference['rules']['G'+str(order)]['q_and_reference_area']['cap_north']['minimum_q_model']
+                require(j==0 and q[j]==cap_first and cap_first>=geometry.OUTER,
+                        'Different positive-weight cap node or Q151 cutoff interval')
             tests.append((chart,1,float(q[j]),float(u[k]),'G'+str(order)+'_'+chart,
                 dict(radial_index=j,angular_index=k,q_weight=float(w[j]),u_weight=float(wu[k]),axes=rule.meta)))
     output={'source':p,'physical_field':archive['original_field'],'coordinate_identity':identity,
@@ -174,21 +190,48 @@ def main(a,p):
             'cap_maximum_exact_angular_frequency':max(m+(axis<2) for (axis,m),values in poly.items() if any(values)),
             'physical_scope':'Analytic F60 versus the retained periodic interpolant, with the measured eight-row correction reported separately. Sampled differences do not certify rank against the full retained physical basis.',
             'material_force_or_H_evaluations':0,'new_equilibria':0,'probes':[]}
+    with localcontext() as ctx:
+        ctx.prec=90
+        original_nodes=np.arange(256)*2*np.pi/256
+        pi=+D(hp.PI_DIGITS)
+        max_node_difference=max(abs(hp.exact(u)-2*pi*j/256) for j,u in enumerate(original_nodes))
+        original_alpha=np.deg2rad(60.)
+        output['angular_source_inputs']=dict(
+            binary_grid_sha256=material.radial.digest(original_nodes),binary_alpha_hex=float(original_alpha).hex(),
+            maximum_binary_node_offset_from_uniform_radians=str(max_node_difference),
+            binary_alpha_minus_exact_pi_over_three_radians=str(hp.exact(original_alpha)-pi/3),
+            definition='Uniform mathematical DFT index weights in both cases. Geometry samples and evaluation offset use either ideal angles or exact saved binary64 source angles and rounded u-alpha. Further trigonometry, phase factors, cap/shoulder geometry and sums use Decimal. The original binary64 operator is recorded separately.')
     node_cache={}
     dest=a.out/'a60_precision_source_chord_cap_and_shoulder_probes.json'
     for chart,side,q,u,label,rule in tests:
-        numbers=[precise_sample(geo,poly,q,u,chart,side,256,norm,scale,n,node_cache) for n in (50,90)]
+        def diff_by_jet(a,b):
+            return {name:[float(max(abs(D(v)-D(w)) for v,w in zip(j,k,strict=True))) for j,k in
+                          zip(a[name],b[name],strict=True)] for name in a}
+        precision={}
+        high={}
+        for label_mode,binary in (('analytic_grid',False),('binary64_angles',True)):
+            lo,hi=(precise_sample(geo,poly,q,u,chart,side,256,norm,scale,n,node_cache,binary) for n in (50,90))
+            precision[label_mode]=diff_by_jet(lo,hi)
+            high[label_mode]=hi
+        delta=diff_by_jet(high['analytic_grid'],high['binary64_angles'])
         (computed,abs0),(feasible,abs1),(fix,absfix)=original_actions(old,raw,d,q,u,chart,side)
-        combined=np.asarray(numbers[-1]['separate_legacy_F60_minus_exact_F60'],float)+fix
-        difference={name:[float(max(abs(D(v)-D(w)) for v,w in zip(a,b,strict=True))) for a,b in
-                           zip(numbers[0][name],numbers[1][name],strict=True)] for name in numbers[0]}
-        sample=dict(label=label,chart=chart,side=side,q_model=q,u_radians=u,source_rule=rule,
-            decimal_precisions=[50,90],precision_change_by_jet=difference,analytic_90_digit=numbers[-1],
+        combined=np.asarray(high['binary64_angles']['separate_legacy_F60_minus_exact_F60'],float)+fix
+        detail=dict(label=label,chart=chart,side=side,q_model=q,u_radians=u,source_rule=rule,
+            rounded_evaluation_offset_hex=float(np.float64(u)-original_alpha).hex(),
+            decimal_precisions=[50,90],precision_change_by_jet=precision,
+            source_angle_effect_by_jet=delta,high_precision=high,
             archived_geometry_raw_jet=computed.tolist(),archived_geometry_feasible_jet=feasible.tolist(),
             eight_row_old_space_correction_jet=fix.tolist(),old_space_correction_sum_abs=absfix.tolist(),
             old_space_fix_evaluation='Reference basis at the actual node; binary64 source jets with extended summation.',
             high_precision_raw_plus_same_feasible_correction=combined.tolist(),original_feasible_sum_abs=abs1.tolist())
-        output['probes'].append(sample)
+        local=a.out/'a60_precision_source_probes'/(label+'.json')
+        archived.save(local,detail)
+        maxima={name:np.max(abs(np.asarray(values,float)),axis=1).tolist() for name,values in
+                high['binary64_angles'].items()}
+        output['probes'].append(dict(label=label,chart=chart,side=side,q_model=q,u_radians=u,
+            detail=str(local.relative_to(a.out)),detail_sha256=observed.sha(local),detail_bytes=local.stat().st_size,
+            per_jet_component_maximum_at_binary64_angles=maxima,source_angle_effect_by_jet=delta,
+            precision_change_by_jet=precision))
         archived.save(dest,output)
 
 
