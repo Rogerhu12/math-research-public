@@ -187,3 +187,5 @@
 - [十六真实材料点在第18祖先的帽门与坐标包](results/R940-the-actual-finite-polar-cap-product-determines-the-eighteenth-spindle-stage-on-all-sixteen-spatial-witnesses.md)。
 - [九时真实正Gram的单个坐标无关度量场](results/R940-a-coordinate-independent-log-determinant-center-selects-one-regular-metric-on-the-entire-material-surface.md)。
 - [全幅正时步在两张材料网上的实际共同度量误差](results/R940-the-complete-positive-time-spindle-step-reduces-the-nine-frame-error-for-one-regular-reference-on-both-material-meshes.md)。
+
+- [Eight reflected axial labels combine both phase changes in the full rigid quotient](results/R940-eight-reflected-axial-marks-add-the-horizontal-and-vertical-phase-changes-in-the-full-rigid-motion-quotient.md). The sharp eight-mark bound is √((A−B)²+(zA−zB)²), including all O3 and translations; it persists as a lower bound for different horizontal endpoint planes. A covariance formula also screens tilted doubles. Full closed geometry and common metric remain to be constructed.
