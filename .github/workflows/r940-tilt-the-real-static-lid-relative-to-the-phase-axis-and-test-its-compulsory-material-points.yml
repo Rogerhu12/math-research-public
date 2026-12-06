@@ -1,0 +1,53 @@
+name: Change the real stationary lid axis and test the entire sampled positive-disk motion
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-tilt-the-real-static-lid-relative-to-the-phase-axis-and-test-its-compulsory-material-points.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  lids:
+    strategy:
+      fail-fast: false
+      matrix:
+        cut: [0,1]
+        group: [0,1,2]
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: seven-real-positive-exit-radial-disks-and-four-circle-jets
+          run-id: 47655265447
+          github-token: ${{ github.token }}
+          path: saved
+      - name: Vary the relative upper and lid normals in the actual hard world and retest neck points at every selected time
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/4cb563cb13100834239db892ed37e500df888cc4/topics/visible-flex-new-mechanism/scripts/r940_place_a_one_sided_full_receiving_ring_beyond_the_short_weak_routes_of_the_two_new_disks_with_a_true_positive_curvature_exit.py" -o evaluate.py
+          test "$(git hash-object evaluate.py)" = "dff9f26363491007affc89617fa4035a4e7792ea"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/9d494b8a12ffdd06643c0a5d0215fc84f657e01e/topics/visible-flex-new-mechanism/scripts/r940_fit_a_true_static_rounded_lid_and_the_full_rotation_quotient_to_seven_new_radial_metric_disks_past_their_first_zero_of_gaussian_curvature.py" -o lid.py
+          test "$(git hash-object lid.py)" = "a33c85efd2271803aae28ee0e28ce30e46986e44"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/9d494b8a12ffdd06643c0a5d0215fc84f657e01e/topics/visible-flex-new-mechanism/scripts/r940_trace_genuine_interior_ball_center_corridors_and_whole_first_tube_bends_in_the_three_dimensional_obstacle_field_of_two_positive_exits.py" -o field.py
+          test "$(git hash-object field.py)" = "be574f7d91d665c20a9c1b796aa9b457f3990103"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/19269455f51b5879f1227e36673f8a2be1c2a389/topics/visible-flex-new-mechanism/scripts/r940_release_the_actual_stationary_lid_axis_relative_to_the_positive_exit_disk_and_test_both_the_hard_hardware_and_all_ordered_time_neck_chords.py" -o tilt.py
+          test "$(git hash-object tilt.py)" = "b8ead163bab4f381bf72ce84cffa7dd3c550f1ab"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy scipy
+          python -u - <<'PY'
+          from pathlib import Path
+          import tilt
+          src=next(Path('saved').rglob('d025-c040-disk-and-jets.npz'))
+          tilt.run(src,${{ matrix.cut }},${{ matrix.group }},Path('output'))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-tilted-static-lids-and-whole-disk-phase-prices-${{ matrix.cut }}-${{ matrix.group }}
+          path: output
+          retention-days: 45
