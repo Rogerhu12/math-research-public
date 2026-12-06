@@ -1,0 +1,61 @@
+{
+  "rows": [
+    {
+      "m": 3,
+      "meshWidthUpper": 0.0006901311249137337,
+      "zeroNodalCoercivityLower": 0.09738581287321245,
+      "zeroNodalToH1": 1.0000019805570628,
+      "closureFactor": 0.3043428594386104,
+      "leftParameterClosureFactor": 0.004129027934767986,
+      "directionalErrors": [
+        0.00006199518520877527,
+        0.00006489663718637519
+      ],
+      "bands": [
+        [
+          0.0003644859057912247,
+          0.0004884762762087753
+        ],
+        [
+          0.002619751410813624,
+          0.0027495446851863756
+        ]
+      ],
+      "thirdThreshold": 0.0029592071799999994,
+      "nodalInverseUpper": 2743.590312029223,
+      "wholeMaterialH1InverseUpper": 4678.071463240212,
+      "actualNodalNewtonUpper": 1.904242904793029e-7,
+      "actualWholeH1NewtonUpper": 2.4840118204195177e-7
+    },
+    {
+      "m": 7,
+      "meshWidthUpper": 0.0006901311249137337,
+      "zeroNodalCoercivityLower": 0.09294976257556199,
+      "zeroNodalToH1": 1.000010675639218,
+      "closureFactor": 0.36601141691879757,
+      "leftParameterClosureFactor": 0.004600323653422637,
+      "directionalErrors": [
+        0.00010399733124376527,
+        0.0001393721136760267
+      ],
+      "bands": [
+        [
+          0.0006067600007562346,
+          0.0008147546632437654
+        ],
+        [
+          0.0013103940073239731,
+          0.001589138234676027
+        ]
+      ],
+      "thirdThreshold": 0.0016738071799999997,
+      "nodalInverseUpper": 1648.0980927444973,
+      "wholeMaterialH1InverseUpper": 3086.1713385870094,
+      "actualNodalNewtonUpper": 1.233765902608912e-7,
+      "actualWholeH1NewtonUpper": 1.6855586961005708e-7
+    }
+  ],
+  "fullPhysicalWeakBodyAndBothCaps": 6.662251558614508e-11,
+  "highSevenBodyAndCaps": 8.591495570891828e-13,
+  "highFortySixBodyAndCaps": 8.442480580888023e-13
+}

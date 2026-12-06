@@ -1,0 +1,538 @@
+{
+  "ritz": {
+    "run": 47694145376,
+    "job": 146223149297,
+    "o": {
+      "RITZ_PHYSICAL_TWO_DIRECTION_RESIDUALS": [
+        {
+          "m": 3,
+          "sig": [
+            0.000426481091,
+            0.002684648048
+          ],
+          "physicalBulkUpper": [
+            0.000014797735352039217,
+            0.00002027202642854209,
+            0.000022760784551318167,
+            0.00003341162905329441
+          ],
+          "twoPrincipalEndpointResidualUpper": [
+            0.0000033819834829989614,
+            0.00000333459041673263,
+            0.0000034564324997259236,
+            0.000005302153598488629
+          ],
+          "additionalTruePolarUpper": [
+            0.000054682040003999675,
+            0.00002026473204065722,
+            0.000008461684448447247,
+            0.00002768498184444171
+          ],
+          "zeroNodalDerivativeDualUpper": [
+            0.000014216475947699855,
+            0.000019585466060932275,
+            0.0000213629495660547,
+            0.00003385920318593657
+          ],
+          "completeZeroNodalParameterSourceUpper": [
+            0.00032400597516737023,
+            0.00023814189199295967
+          ],
+          "nominalScalarRows": [
+            [
+              8.453825838923564e-14,
+              -4.8653762225667196e-14,
+              2.5056421177531516e-8,
+              -7.969588748809285e-8
+            ],
+            [
+              3.868215494554246e-14,
+              7.993649145388027e-14,
+              8.606733527425317e-10,
+              -8.324659675991767e-10
+            ]
+          ],
+          "scalarRowsError": [
+            [
+              5.347328288318464e-13,
+              5.550813637170522e-13,
+              7.578710991703653e-7,
+              8.399980973320722e-7
+            ],
+            [
+              5.347328288318464e-13,
+              5.550813637170522e-13,
+              0.000004566182377902566,
+              0.000006530191306333861
+            ]
+          ],
+          "fieldBubbleFactor": 2.198714893071345,
+          "leftParameterBubbleFactor": 0.029830024658197653,
+          "closedFieldUpper": [
+            0.00010411973623223609,
+            0.0000869342048018471,
+            0.00008164993687030783,
+            0.00014084549880867222
+          ],
+          "completeRightAndLeftUpper": [
+            0.00010411973624234023,
+            0.00008693420481193406,
+            0.00008181989261766191,
+            0.0001410506926735427
+          ],
+          "normalizedDilationResidualUpper": [
+            0.00009363603554155623,
+            0.00011715983499289836
+          ],
+          "gramDeviation": [
+            2.0837609415737288e-11,
+            4.2139481465886436e-11
+          ],
+          "maximumStrongValueError": 0.000186062689852798,
+          "maximumCumulativePrimitiveError": 0.00003201449171320736,
+          "trial": "exact dyadic P1 nodal frames, quintic meridional extension, both actual raw polar graphs"
+        },
+        {
+          "m": 7,
+          "sig": [
+            0.000710757332,
+            0.001449766121
+          ],
+          "physicalBulkUpper": [
+            0.0000632748414035205,
+            0.000024886378991205113,
+            0.00006891312140018366,
+            0.00009903838510894255
+          ],
+          "twoPrincipalEndpointResidualUpper": [
+            0.000006632016910234002,
+            0.000003883696137159441,
+            0.000007129155211924238,
+            0.000010460809397430782
+          ],
+          "additionalTruePolarUpper": [
+            0.00001417891064855164,
+            0.000055897807496862044,
+            0.0000029679361836088147,
+            0.000027772473594254695
+          ],
+          "zeroNodalDerivativeDualUpper": [
+            0.00005834854975143947,
+            0.000023960512778270167,
+            0.00006389380082655994,
+            0.00009853774814685075
+          ],
+          "completeZeroNodalParameterSourceUpper": [
+            0.00032403423587529153,
+            0.0002790030525660959
+          ],
+          "nominalScalarRows": [
+            [
+              2.6743693272517117e-14,
+              -8.450343658684133e-14,
+              8.174123673586461e-9,
+              -7.982481717923491e-8
+            ],
+            [
+              2.1346927195439074e-14,
+              -4.439196338540223e-15,
+              4.9857595884423796e-11,
+              -9.227329158375874e-10
+            ]
+          ],
+          "scalarRowsError": [
+            [
+              5.543262703122125e-13,
+              5.138915275112722e-13,
+              7.299285965964161e-7,
+              8.409118662997661e-7
+            ],
+            [
+              5.543262703122125e-13,
+              5.138915275112722e-13,
+              0.0000027892319166293748,
+              0.00000646418525301274
+            ]
+          ],
+          "fieldBubbleFactor": 2.523788894848982,
+          "leftParameterBubbleFactor": 0.03172099272591329,
+          "closedFieldUpper": [
+            0.00023134519085553243,
+            0.00014513915868991198,
+            0.00024026467777148142,
+            0.00038596014259707583
+          ],
+          "completeRightAndLeftUpper": [
+            0.0002313451908657638,
+            0.00014513915870005713,
+            0.00024031488459757918,
+            0.00038608091269677717
+          ],
+          "normalizedDilationResidualUpper": [
+            0.00023587267868477004,
+            0.00029165377294237244
+          ],
+          "gramDeviation": [
+            1.9823240271500686e-11,
+            3.588547755658929e-11
+          ],
+          "maximumStrongValueError": 0.0002116335042893048,
+          "maximumCumulativePrimitiveError": 0.00003201449171320736,
+          "trial": "exact dyadic P1 nodal frames, quintic meridional extension, both actual raw polar graphs"
+        }
+      ],
+      "RITZ_CERTIFIED_COEFFICIENTS": [
+        {
+          "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+          "time": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+          "raw": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb",
+          "mode": 14,
+          "half": 256,
+          "order": 2,
+          "leaves": 11906,
+          "completeCoefficientError": [
+            0.00000657103557372261,
+            9.125784711156183e-7,
+            0.00007038064610539751,
+            0.00011096377548053869,
+            0.000004355696830910169,
+            0.0001727149458012295,
+            0.000016135114753001972,
+            0.0001860626898465905
+          ],
+          "amplitudeLogEnd": [
+            -1.1896288443221088,
+            -1.189628844322011
+          ],
+          "seconds": 657.399,
+          "meridian": {
+            "pieces": 11906,
+            "rejected": 4003,
+            "tolerance": "1e-18",
+            "maxPrimitiveLocalWidth": 1.3864463798260898e-20,
+            "finalLogWidth": 3.1314503854761865e-18,
+            "finalLog": [
+              -4.632203555643406,
+              -4.632203555643404
+            ],
+            "southJoin": [
+              4.631767316312725,
+              4.631767316312727
+            ]
+          },
+          "analytic": [
+            18,
+            3,
+            20,
+            45,
+            1.33,
+            850,
+            210,
+            43
+          ],
+          "realF": 1.885e-9,
+          "stripF": 2.7927e-8
+        }
+      ],
+      "DIRECTED_SELECTED_CAPS": [
+        {
+          "m": 3,
+          "right": {
+            "directedGram": [
+              [
+                [
+                  1.0000000000139146,
+                  1.0000000000139175
+                ],
+                [
+                  -6.920075623639833e-12,
+                  -6.917966199893043e-12
+                ]
+              ],
+              [
+                [
+                  -6.920075623639833e-12,
+                  -6.917966199893043e-12
+                ],
+                [
+                  1.000000000002221,
+                  1.0000000000022244
+                ]
+              ]
+            ],
+            "gramOpDeviationFromIdentityUpper": 2.0837609415737288e-11,
+            "individual": [
+              {
+                "caps": [
+                  {
+                    "fullHhalf": 0.05695673370012507,
+                    "mean": 0.05695673370012364,
+                    "nonmeanHhalf": 1.2618136889302541e-8
+                  },
+                  {
+                    "fullHhalf": 0.05695676977064727,
+                    "mean": 0.05695676977064724,
+                    "nonmeanHhalf": 5.366113192285176e-10
+                  }
+                ],
+                "trueRawActionMinusPrincipalUpper": 0.000054682040003999675
+              },
+              {
+                "caps": [
+                  {
+                    "fullHhalf": 0.021000509787844505,
+                    "mean": 0.021000509787834905,
+                    "nonmeanHhalf": 2.00687280768982e-8
+                  },
+                  {
+                    "fullHhalf": 0.02100117224415999,
+                    "mean": 0.021001172244159975,
+                    "nonmeanHhalf": 3.1524540509976737e-10
+                  }
+                ],
+                "trueRawActionMinusPrincipalUpper": 0.00002026473204065722
+              }
+            ]
+          },
+          "left": {
+            "directedGram": [
+              [
+                [
+                  1.000000000001699,
+                  1.000000000001703
+                ],
+                [
+                  -9.678114538079487e-12,
+                  -9.67665671983836e-12
+                ]
+              ],
+              [
+                [
+                  -9.678114538079487e-12,
+                  -9.67665671983836e-12
+                ],
+                [
+                  1.0000000000324574,
+                  1.0000000000324614
+                ]
+              ]
+            ],
+            "gramOpDeviationFromIdentityUpper": 4.2139481465886436e-11,
+            "individual": [
+              {
+                "caps": [
+                  {
+                    "fullHhalf": 0.00831182855813249,
+                    "mean": 0.008311828557005947,
+                    "nonmeanHhalf": 1.3684722298210873e-7
+                  },
+                  {
+                    "fullHhalf": 0.036947972097462596,
+                    "mean": 0.03694797209746245,
+                    "nonmeanHhalf": 3.0233230605056487e-9
+                  }
+                ],
+                "trueRawActionMinusPrincipalUpper": 0.000008461684448447247
+              },
+              {
+                "caps": [
+                  {
+                    "fullHhalf": 0.027308069018192785,
+                    "mean": 0.027308069014319827,
+                    "nonmeanHhalf": 4.5991853559458164e-7
+                  },
+                  {
+                    "fullHhalf": 0.11751342958640343,
+                    "mean": 0.11751342958640305,
+                    "nonmeanHhalf": 8.569907130863184e-9
+                  }
+                ],
+                "trueRawActionMinusPrincipalUpper": 0.00002768498184444171
+              }
+            ]
+          }
+        },
+        {
+          "m": 7,
+          "right": {
+            "directedGram": [
+              [
+                [
+                  1.0000000000016074,
+                  1.0000000000016112
+                ],
+                [
+                  -3.672603887672211e-12,
+                  -3.6716046869500466e-12
+                ]
+              ],
+              [
+                [
+                  -3.672603887672211e-12,
+                  -3.6716046869500466e-12
+                ],
+                [
+                  1.000000000016148,
+                  1.0000000000161506
+                ]
+              ]
+            ],
+            "gramOpDeviationFromIdentityUpper": 1.9823240271500686e-11,
+            "individual": [
+              {
+                "caps": [
+                  {
+                    "fullHhalf": 0.014771783569184984,
+                    "mean": 0.014771783569183575,
+                    "nonmeanHhalf": 6.4324663355354226e-9
+                  },
+                  {
+                    "fullHhalf": 0.014771788759023253,
+                    "mean": 0.014771788759023245,
+                    "nonmeanHhalf": 4.910975074161049e-11
+                  }
+                ],
+                "trueRawActionMinusPrincipalUpper": 0.00001417891064855164
+              },
+              {
+                "caps": [
+                  {
+                    "fullHhalf": 0.0581688047694156,
+                    "mean": 0.058168804769415564,
+                    "nonmeanHhalf": 2.1373035927487322e-11
+                  },
+                  {
+                    "fullHhalf": 0.0581689838097034,
+                    "mean": 0.05816898380970337,
+                    "nonmeanHhalf": 6.924565354618057e-10
+                  }
+                ],
+                "trueRawActionMinusPrincipalUpper": 0.000055897807496862044
+              }
+            ]
+          },
+          "left": {
+            "directedGram": [
+              [
+                [
+                  1.0000000000011073,
+                  1.0000000000011113
+                ],
+                [
+                  -3.526473191652901e-12,
+                  -3.5256096817972393e-12
+                ]
+              ],
+              [
+                [
+                  -3.526473191652901e-12,
+                  -3.5256096817972393e-12
+                ],
+                [
+                  1.0000000000323552,
+                  1.000000000032359
+                ]
+              ]
+            ],
+            "gramOpDeviationFromIdentityUpper": 3.588547755658929e-11,
+            "individual": [
+              {
+                "caps": [
+                  {
+                    "fullHhalf": 0.0029458630813835704,
+                    "mean": 0.0029458630809710497,
+                    "nonmeanHhalf": 4.9299567475066484e-8
+                  },
+                  {
+                    "fullHhalf": 0.012028927509319559,
+                    "mean": 0.012028927509319512,
+                    "nonmeanHhalf": 9.71122585508949e-10
+                  }
+                ],
+                "trueRawActionMinusPrincipalUpper": 0.0000029679361836088147
+              },
+              {
+                "caps": [
+                  {
+                    "fullHhalf": 0.027403208289669814,
+                    "mean": 0.027403208285504452,
+                    "nonmeanHhalf": 4.777944396392529e-7
+                  },
+                  {
+                    "fullHhalf": 0.11761718576368997,
+                    "mean": 0.1176171857636895,
+                    "nonmeanHhalf": 9.77936086693884e-9
+                  }
+                ],
+                "trueRawActionMinusPrincipalUpper": 0.000027772473594254695
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "pulls": [
+      "2026-12-06T19:53:12.6099335Z native main pull 8e29b4e1105f3b2fdd29efe0975abb999e41380c; both README files checked",
+      "2026-12-06T20:04:58.8206734Z native main pull 6179dd73160af3473159ef22f406d24a62980956; both README files checked"
+    ]
+  },
+  "polar": {
+    "run": 47694235643,
+    "job": 146223442096,
+    "o": {
+      "ACTUAL_POLAR_HIGH_FORCING": [
+        {
+          "identity": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+          "clock": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+          "cache": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb",
+          "south": [
+            {
+              "through": 7,
+              "rawWeightedRemainder": 1.0055468860632171e-13,
+              "conormalProductAllowance": 2.138304893777938e-15,
+              "weightedFlux": 2.4825554248299093e-14,
+              "fullEndHMinusHalfUpper": 3.3076459141041234e-15
+            },
+            {
+              "through": 46,
+              "rawWeightedRemainder": 1.7703196612559923e-14,
+              "conormalProductAllowance": 2.138304893777938e-15,
+              "weightedFlux": 6.132517809037377e-15,
+              "fullEndHMinusHalfUpper": 2.2877271965012483e-16
+            }
+          ],
+          "north": [
+            {
+              "through": 7,
+              "rawWeightedRemainder": 1.7447818556496844e-14,
+              "conormalProductAllowance": 1.0615593059355085e-16,
+              "weightedFlux": 2.608699142764345e-15,
+              "fullEndHMinusHalfUpper": 3.4757141670996536e-16
+            },
+            {
+              "through": 46,
+              "rawWeightedRemainder": 3.0717974402098977e-15,
+              "conormalProductAllowance": 1.0615593059355085e-16,
+              "weightedFlux": 5.467442945926977e-16,
+              "fullEndHMinusHalfUpper": 2.0396219484733038e-17
+            }
+          ],
+          "joint": [
+            {
+              "through": 7,
+              "normalizedWholeAnnularH1DualUpper": 3.3258839974884167e-15
+            },
+            {
+              "through": 46,
+              "normalizedWholeAnnularH1DualUpper": 2.2968196941895346e-16
+            }
+          ]
+        }
+      ]
+    },
+    "pulls": [
+      "2026-12-06T19:54:05.8309093Z native main pull 51f14853832660a1e2caa69fff11ae9838eacbd3; both README files checked",
+      "2026-12-06T20:24:24.2353229Z native main pull f2d4a451e1ca6a89e5abfc75c249b0875d36da1f; both README files checked"
+    ]
+  }
+}
