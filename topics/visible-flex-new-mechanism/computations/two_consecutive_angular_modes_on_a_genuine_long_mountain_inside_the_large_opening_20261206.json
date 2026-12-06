@@ -1,0 +1,41 @@
+{
+  "source_git_blob": "06ced54192f548ce80ae075a9f245418f1a9c6e8",
+  "old_transfer_blob": "4ef59d95cd42456f09e9e6135c0b8a8be723a77c",
+  "restored_artifact_id": 15966480802,
+  "restored_zip_sha256": "65a4a045e58323c2b3369e26b12db007968a27e52a40edafc05c389b55267446",
+  "restored_member": "output/prior/two-true-tail-matches-6-7-15-1000000000.npz",
+  "modes": [
+    6,
+    7
+  ],
+  "dispersion": 53,
+  "positive_end": 0.003,
+  "slope_gap": 0.07,
+  "virtual_inner_radius": 2.32,
+  "physical_widths": [
+    1.09,
+    0.055,
+    0.161,
+    0.012
+  ],
+  "ramp_smoothing_fraction": 0.03,
+  "plateau_radial_speed": 0.01,
+  "small_normal_component": 0.004,
+  "tail_power": 320,
+  "tail_shape_width": 0.02,
+  "tail_first_cell": 5,
+  "hard_rims": [
+    2.175,
+    3.65
+  ],
+  "new_models": [
+    [
+      420,
+      60
+    ],
+    [
+      450,
+      90
+    ]
+  ]
+}
