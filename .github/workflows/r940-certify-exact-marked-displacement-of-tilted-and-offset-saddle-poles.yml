@@ -1,0 +1,34 @@
+name: Certify exact rigid-quotient amplitude for six actually tilted or offset initial poses
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-certify-exact-marked-displacement-of-tilted-and-offset-saddle-poles.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bounds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Evaluate the full initial cap, the true lower opening and the swept signed pairs
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/ad69d9e8ae1bfbdd43b4e6684157b637d21a6443/topics/visible-flex-new-mechanism/scripts/r940_enclose_every_actual_hard_label_the_unraised_nonaxial_material_prices_and_the_endpoint_tangent_losses_for_integer_pose_certification.py" -o directed.py
+          test "$(git hash-object directed.py)" = "c16c14140f60ff2c62cb7477da47fb92f60a674c"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/c141c148500938fbef268d55d4b2a6b8c1cf30ad/topics/visible-flex-new-mechanism/scripts/r940_certify_the_marked_amplitude_of_the_tilted_saddle_and_fixed_lid_using_the_true_final_cap_axis.py" -o tilted.py
+          test "$(git hash-object tilted.py)" = "b0b11446aa330f092620b5275d366fc029baec25"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/efd628238c07f8f4811458c1a1cd8059f6ea0841/topics/visible-flex-new-mechanism/scripts/r940_close_the_exact_tilted_marked_amplitude_by_covering_only_the_directions_outside_the_algebraic_axial_cone.py" -o certify.py
+          test "$(git hash-object certify.py)" = "d2062de5204b9068f4e0a53f60f5feb84cb00792"
+          python -m pip install --disable-pip-version-check --only-binary=:all: python-flint numpy scipy
+          python -u certify.py output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exact-tilted-initial-hard-displacement
+          path: output
+          retention-days: 45
