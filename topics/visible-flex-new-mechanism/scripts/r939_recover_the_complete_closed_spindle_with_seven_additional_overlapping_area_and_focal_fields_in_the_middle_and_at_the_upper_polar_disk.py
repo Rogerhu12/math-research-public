@@ -42,7 +42,7 @@ class Movie:
             guards=[]
             for C,r,e,v in groups:
                 distance=np.min(np.linalg.norm(cap-C,axis=1))-cover-r
-                guards.append(base.parent.smooth((distance-.01)/.016))
+                guards.append(base.base.parent.smooth((distance-.01)/.016))
             out.append(weight[j]*np.asarray(guards)[owners]*c)
         self._cache=t,out;return out
 
