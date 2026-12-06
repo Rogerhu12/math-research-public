@@ -42,6 +42,8 @@ R1186–R1190 的原筛primitive、固定E44217秩下界、Eisenstein双log、�
 
 - [R1196](results/R1196-finite-marked-cm-detection-and-the-actual-one-hecke-boundary.md)：固定有限CM标记检测每个储备p，给一标记正上密度；一次Hecke原恒等已付，q7/19原四源完整物理空间不闭合。转回Q曲线及保独立非零仍缺。
 
+- [R1197](results/R1197-certified-ranks-and-points-for-the-fixed-conductor-fourteen-family.md)：24固定六扭秩区间公开全闭；新增E47184452/E−52479/E−15166431秩二，5对点两处mod11独立证书全通过。实际源/Hecke非零转回仍待付。
+
 ## 当前接续
 
 原usual主门仍缺。global原old ξ已缩为固定三次包的共同Dirichlet扭，正在用Yang实际Wigner及matched similitude校准toric标记，并核f14纯三次组是否有独立非零；arithmetic增强原S3二阶为分项X/Y必须同时零的门，完整稿待核；projective原U(2)有限态与反对称斜率待核，不能把逐斜率非零作tame中心非零。24固定曲线公共rank/点证书已完成，下一条登记。执行端继续ENOSPC/重连，未补出的actual pull保持下列真实读点。
@@ -71,4 +73,4 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 - 公开最后成功实际 pull：2026-12-06 01:25 UTC前回收成功回执，读到 aabe128976d2a2fc03463cb725f6b3ed6e953e8c；根/题README与上一读点内容相同，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。R1192推送非快进后已立即重试pull/rebase，01:26执行端再断连，未取得最终成功回执，须先核main。
 - 私库最后确证实际pull：2026-12-06 01:22:02 UTC回收成功回执，f1a0bc79bef19c8c2b682a3dda59a9dac943a46d；根README blob仍 f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。
-- 本次API根/题规则核验：2026-12-06 01:52:48 UTC，读到09d1da9c755dcd43b228846c28c4bf48671286aa，hash仍同上。
+- 本次API根/题规则核验：2026-12-06 01:54:08 UTC，读到5ede273b08b93abe4e52001091b4d3f04ed0b5d0，hash仍同上。

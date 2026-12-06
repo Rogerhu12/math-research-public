@@ -167,3 +167,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1196 后的原门
 
 [固定有限CM检测与原四源的一次Hecke边界](results/R1196-finite-marked-cm-detection-and-the-actual-one-hecke-boundary.md) 已登记。有限标记的非零尚不是固定秩二Q曲线的usual判据。当前校准原old ξ的norm-one线、共同Dirichlet扭与真toric Ψ，以及conductor14纯三次组；不得以满层标记或非平凡角色平均自动保留经典Hecke右端。任何新族都须原相位、所有old包、局部标记和独立非零同时支付。
+
+
+## R1197 后的原门
+
+[固定conductor-14六扭族的严格秩与有理点](results/R1197-certified-ranks-and-points-for-the-fixed-conductor-fourteen-family.md) 已登记。固定候选族已具严格秩数据，仍要把原CM非零检测及全部旧包、相位和局部条件转回该有限Q曲线族。纯三次配对的秩为(2,0),(1,1),(0,2)，不能仅凭表便认扭向或保持Hecke独立非零。当前继续匹配Yang/Wigner实际toric输入与原分项卷积。

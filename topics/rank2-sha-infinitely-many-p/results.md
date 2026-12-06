@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1197（已证明）**　[固定conductor-14六扭族的严格秩与有理点](results/R1197-certified-ranks-and-points-for-the-fixed-conductor-fourteen-family.md)。公开四作业严格闭合24曲线ellrank区间；新增D47184452、−52479、−15166431三条精确秩二曲线。五对秩二有理点另有ℓ11的两处投影独立行与排11扭的第三处证书，独立Python逐点验算通过。
+
 - **R1196（已证明）**　[固定有限CM检测与原四源的一次Hecke边界](results/R1196-finite-marked-cm-detection-and-the-actual-one-hecke-boundary.md)。原权一差切向在固定有限CM标记中每个储备p至少一处非零，故固定一标记有正上密度成功p。真实一次Hecke差等于log(λ̄/λ)(1−Vp)Θ_D；允许全字符为sextic的下降仅q7/19，原四源物理张量空间在两处均不闭合，连非坐标组合也不例外。
 
 - **R1195（已证明）**　[原两源中心有理迹及其固定全分母](results/R1195-the-original-centered-rational-trace-and-its-fixed-denominator.md)。同一S/H3小球构造真正rankzero对偶迹，交叉谱D_k在所有复嵌入实；中心Z_g∈Q且2⁴3⁴·7·17 Z_g∈Z，whole无限迫p整除。p≡19 mod24时改变真实生成元检测全部反对称D分量，所有中心迹的模p首位只差生成元单位。
