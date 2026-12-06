@@ -1,0 +1,181 @@
+{
+  "status": "exact_registered_blobs_retrieved",
+  "registry": {
+    "path": "results/source_receipts/archived_run_manifest_bodies_4f20805d.json",
+    "source_commit": "c9370b385086e7d737774efbeed88ab73cb0da73",
+    "bytes": 396295,
+    "git_blob": "98b756ad8dcf83bcfbc82c1e01bd96a769a3a25f",
+    "sha256": "c636a30edf26bbd66b3dda6d0b686b925265d4914ce5926beb373feb55c1ff87"
+  },
+  "selected": 8,
+  "parent_objects": [
+    {
+      "git_blob": "8f7a049ed8bf7ce29ff1660cd933b0783508cddf",
+      "present": true
+    },
+    {
+      "git_blob": "5b48f71eb26f33be4daf70d294836851bd64519f",
+      "present": true
+    },
+    {
+      "git_blob": "296afa0a232c08fae7ea7427aa04fc8aae4de451",
+      "present": true
+    },
+    {
+      "git_blob": "101252a78e09e09d3f89632b107ca9722d022155",
+      "present": true
+    },
+    {
+      "git_blob": "46de306ef60d8c589f85402d1bf297d3322da376",
+      "present": true
+    },
+    {
+      "git_blob": "9934d2f45f8e28e82d8d483bf6e1dc12df151a6a",
+      "present": true
+    },
+    {
+      "git_blob": "4fe156c1c5a1676b9c774812e7a118d808fab5be",
+      "present": true
+    },
+    {
+      "git_blob": "6bb325f15e4325ec04cfb7f5ee44e705b50a12fe",
+      "present": true
+    }
+  ],
+  "parent_probe": {
+    "returncode": 0,
+    "seconds": 0.05872673199996825,
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "initial_isolated_probe": {
+    "returncode": 0,
+    "seconds": 0.0016308799999933399,
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "transport": {
+    "returncode": 0,
+    "seconds": 0.24414766299992152,
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "post_transport_probe": {
+    "returncode": 0,
+    "seconds": 0.0016709040000932873,
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "objects": [
+    {
+      "path": "results/runs/47435091859/extension-26-rules-refresh/run.json",
+      "source_commit": "037190e00ce6311d98eae1987cda8c47128b9a95",
+      "bytes": 1429,
+      "git_blob": "8f7a049ed8bf7ce29ff1660cd933b0783508cddf",
+      "sha256": "4028423b5eabb8d338b51f588ac00eb93bd9e91dd2f13a3930b1b65629afde41",
+      "present": true,
+      "verified": true,
+      "read_seconds": 0.0016313400001308764
+    },
+    {
+      "path": "results/runs/47435091859/extension-28-rules-refresh/run.json",
+      "source_commit": "07d894966b4aa4a2ce2119f7f324d88c0d02e6ce",
+      "bytes": 1429,
+      "git_blob": "5b48f71eb26f33be4daf70d294836851bd64519f",
+      "sha256": "03d4507ff3129eefe4b414605aabe1e4c9646e03c97dfcdf36c023888b77b8c1",
+      "present": true,
+      "verified": true,
+      "read_seconds": 0.0016342149999672984
+    },
+    {
+      "path": "results/runs/47546457202/extension-1-contact-H080-sync-return310-3584-actual-seven-row-source-2048-spectrum/run.json",
+      "source_commit": "0b7b68d7e980d9ccf53d78cd862fcc0fb79722bb",
+      "bytes": 6485,
+      "git_blob": "296afa0a232c08fae7ea7427aa04fc8aae4de451",
+      "sha256": "e290102c253607f739c43b3afb498aab7e9faf519f2f841edf712ad62126a503",
+      "present": true,
+      "verified": true,
+      "read_seconds": 0.0015850230001888121
+    },
+    {
+      "path": "results/runs/47435091859/extension-46-rules-refresh/run.json",
+      "source_commit": "0e241c86d375a02fcd84479e51a337a22ea6e037",
+      "bytes": 1429,
+      "git_blob": "101252a78e09e09d3f89632b107ca9722d022155",
+      "sha256": "386d0d1ad34a943d32109fb037052ce7ef67a13d98e99cf9cec840c68c163ca8",
+      "present": true,
+      "verified": true,
+      "read_seconds": 0.0017218800001046475
+    },
+    {
+      "path": "results/runs/47435091859/extension-27-rules-refresh/run.json",
+      "source_commit": "0e7513f151f827f42505e52481f6e8ee4abf5a87",
+      "bytes": 1429,
+      "git_blob": "46de306ef60d8c589f85402d1bf297d3322da376",
+      "sha256": "a04752c182ff4be95cb3fc8f096e7f3eb44d7607d620874b623cccde609c5cff",
+      "present": true,
+      "verified": true,
+      "read_seconds": 0.0016718460001357016
+    },
+    {
+      "path": "results/runs/47527596385/extension-1-contact-H020-soft-sync-real-i4-G5-material-carry-to-first-return/run.json",
+      "source_commit": "0fa1a3970582fd8f19b57febb3594f8d0ada5178",
+      "bytes": 19309,
+      "git_blob": "9934d2f45f8e28e82d8d483bf6e1dc12df151a6a",
+      "sha256": "f9a1cd104845d22364e047d3c09df731e9486d10ec1b49ee994b484e8c2eb795",
+      "present": true,
+      "verified": true,
+      "read_seconds": 0.0016290359999402426
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-H080-five-half-fields-short-G3-search-on-actual-material-axes/run.json",
+      "source_commit": "111091b28446b57d652c378588344aed24a82cae",
+      "bytes": 27863,
+      "git_blob": "4fe156c1c5a1676b9c774812e7a118d808fab5be",
+      "sha256": "becc1675d73a97f53b9e9512e57a2fe9086368a7126284724f84fdd24dbf8da8",
+      "present": true,
+      "verified": true,
+      "read_seconds": 0.0016468989999793848
+    },
+    {
+      "path": "results/runs/47550075227/extension-1-H060-half0-actual-exterior-peak-and-36-source-midpoints/run.json",
+      "source_commit": "1201a697f9c0683da61d00e20dd82a5b8b193e97",
+      "bytes": 6960,
+      "git_blob": "6bb325f15e4325ec04cfb7f5ee44e705b50a12fe",
+      "sha256": "18651330bfae5eb5f5e6df47810540f32aaf4f41d231ada9dabd03aea55d23ae",
+      "present": true,
+      "verified": true,
+      "read_seconds": 0.00160721499992178
+    }
+  ],
+  "all_selected_originals_verified": true,
+  "catalog_recovery": {
+    "expected_commit": "c9370b385086e7d737774efbeed88ab73cb0da73",
+    "expected_git_blob": "98b756ad8dcf83bcfbc82c1e01bd96a769a3a25f",
+    "current_bytes": 402137,
+    "current_git_blob": "a0c3ecb9d16c237fe9ec071be6b615eeac5d767f",
+    "local_immutable_object_probe": {
+      "returncode": 128,
+      "seconds": 0.09285582799998338,
+      "stderr_bytes": 71,
+      "stderr_sha256": "8a53fec9d932e9071d8b901ff4843ceb94f5ba3771b3847896a716fdf0c35842"
+    },
+    "immutable_registry_commit_fetch": {
+      "returncode": 0,
+      "seconds": 0.8255412850000994,
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "original_catalog_read": {
+      "returncode": 0,
+      "seconds": 0.5464007319999382,
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "selected": "exact_original_git_blob"
+  },
+  "new_equilibria": 0,
+  "new_integrations": 0,
+  "existing_recovery_behavior_changed": false,
+  "scope": "This small isolated transport test does not establish throughput for the complete archive."
+}
