@@ -1,0 +1,35 @@
+name: Certify both true positive-rim disks on complete radius and angle intervals against the new static lid
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-certify-the-two-real-positive-rim-disks-against-the-complete-rounded-lid.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  enclosure:
+    strategy:
+      fail-fast: false
+      matrix:
+        cut: [0,1]
+        slab: [0,1,2,3,4,5,6,7]
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Enclose radial rotations and every positive-ring disk and lid interaction
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3bd5c4a12091b83892ea017dc84a0cf98e3d4e30/topics/visible-flex-new-mechanism/scripts/r940_enclose_the_first_positive_curvature_exit_and_both_actual_principal_meridians_of_the_seven_variable_mean_disks.py" -o radial.py
+          test "$(git hash-object radial.py)" = "68ca2b2bb6ca1da083009bdbbb6b317f50a696f0"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/0a8eb85a2efbb4db0deb180768525f824479c7fe/topics/visible-flex-new-mechanism/scripts/r940_certify_the_entire_two_physical_positive_rim_disks_against_their_static_lids_from_an_enclosed_radial_rotation_transport.py" -o certify.py
+          test "$(git hash-object certify.py)" = "ac52db7fb5c285524107e919a120bff14a48ddc7"
+          python -m pip install --disable-pip-version-check --only-binary=:all: python-flint
+          python -u certify.py ${{ matrix.cut }} ${{ matrix.slab }} output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-positive-exit-hard-lid-${{ matrix.cut }}-${{ matrix.slab }}
+          path: output
+          retention-days: 45
