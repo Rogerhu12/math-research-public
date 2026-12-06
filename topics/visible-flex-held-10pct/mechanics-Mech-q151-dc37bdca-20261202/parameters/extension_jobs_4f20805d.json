@@ -1,43 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "269: accept 525 actual hand controls, the H010 zero endpoint and saved-force diagnosis; continue actual H040 and five H010 peak states, and read the completed original hand and fold archives.",
+  "purpose": "270: accept ten H010 zero-angle amplitude controls at three displacement levels; read the three actual 249 grip archives and continue the three original H010 90-degree peak states.",
   "jobs": [
     {
-      "name": "contact-H040-fixed-free-from-actual-95-and-unfinished-100",
-      "script": "contact_H040_fixed_free_unfinished_actual_100_from_measured_95_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H040_fixed_free_own_first_return_4f20805d.json",
-        "--registration-sha256",
-        "2f2e39e52e968c85ba9a0b894c9959c499f57bbf50ebabdfa41022c9c35be2c0",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H040_fixed_free_unfinished_actual_100_from_measured_95_4f20805d.json",
-        "--resume-sha256",
-        "f226df9f134329bd921d2e753f7cb83fb4b9f92bb09f1fe8a606ee3efba11fdc"
-      ]
-    },
-    {
-      "name": "read-H020-two-free-yaw-248-actual-paths-and-numerical-stops",
-      "script": "read_H020_fixed_and_soft_free_actual_248_held_fields_4f20805d.py",
+      "name": "read-three-actual-249-held-paths-and-original-stops",
+      "script": "read_H040_H060_H080_three_actual_249_grip_histories_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H020_fixed_and_soft_free_actual_248_held_fields_4f20805d.json",
+        "{task}/parameters/read_H040_H060_H080_three_actual_249_grip_histories_4f20805d.json",
         "--plan-sha256",
-        "dfc7f625954e51bfa91d8f41200d4036aced91308aded10fc99b11e5a5b15709",
+        "c3c432f85c40c9802f5574e34c7aaefc988ea03b53cb3e180550ef6ca18b3a98",
         "--grid-dir",
         "{grid}",
         "--out",
@@ -45,21 +17,7 @@
       ]
     },
     {
-      "name": "read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives",
-      "script": "read_a30_K81_M11_fold_and_a90_M13_second_positive_wall_from_own_sources_4f20805d.py",
-      "args": [
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--registration",
-        "parameters/read_a30_K81_M11_fold_and_a90_M13_second_positive_wall_from_own_sources_4f20805d.json",
-        "--sha256",
-        "57d7df3b0997fafc8e8efbd7b83959e6c4676ca0635507f558fb222c7443fe93"
-      ]
-    },
-    {
-      "name": "H010-45-degree-actual-peak-and-full-controls-with-longer-source-CG",
+      "name": "H010-90-degree-actual-peak-and-full-controls-with-longer-source-CG",
       "script": "amplitude_H010_fixed_peak_fields_from_measured_gradients_with_longer_krylov_search_4f20805d.py",
       "args": [
         "--cache",
@@ -69,29 +27,9 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/H010_fixed45_peak_controls_from_measured_forces_with_more_krylov_actions_4f20805d.json",
+        "parameters/H010_fixed90_peak_controls_from_measured_forces_with_more_krylov_actions_4f20805d.json",
         "--plan-sha",
-        "21dda01e655b6e54e4a81e05b0e87c96a30419f6780a0d0e3910ce645f287542",
-        "--max-steps",
-        "80",
-        "--minutes",
-        "268"
-      ]
-    },
-    {
-      "name": "H010-60-degree-actual-peak-and-full-controls-with-longer-source-CG",
-      "script": "amplitude_H010_fixed_peak_fields_from_measured_gradients_with_longer_krylov_search_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/H010_fixed60_peak_controls_from_measured_forces_with_more_krylov_actions_4f20805d.json",
-        "--plan-sha",
-        "94af4bb2ede1ec04860ceee830ce6f8eb255eb9b85e0cdee9acfe4df27bcac40",
+        "610c40ba12369aede95de8f0628106e12e000f3b07b30999f632cc3ac701d9fd",
         "--max-steps",
         "80",
         "--minutes",
