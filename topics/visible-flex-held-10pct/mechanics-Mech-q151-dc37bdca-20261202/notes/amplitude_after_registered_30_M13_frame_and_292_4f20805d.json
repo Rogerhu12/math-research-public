@@ -1,0 +1,226 @@
+{
+  "previous_checkpoint": "f93f0919b1d3521c38170eefb7bd96085162f38b",
+  "same_wall": [
+    "b3d0308eef74d92f5d161b0c1da26bdf0933c0bd",
+    "checkpoint/mech-q151-4f20805d-actual-k81-m13-connected-branches-on-complete-observed-native-frame",
+    [
+      [
+        "scripts/fold_a30_K81_M13_actual_roots_from_original_fixed_section_sources_4f20805d.py",
+        11972,
+        "1339f2b4c683411fe178b19c8a4a29db03341482f9f6c809108674e150c9dd05"
+      ],
+      [
+        "parameters/fold_a30_K81_M13_actual_roots_from_original_fixed_section_sources_4f20805d.json",
+        2565,
+        "6947fae82cf01771cc08bc0ec10a24ea46096527fbc29ba9551bbc7f78ad4593"
+      ],
+      [
+        "parameters/fold_a30_K81_M13_actual_roots_from_original_fixed_section_sources_4f20805d_job.json",
+        520,
+        "7b5ac367ed9ad75491652f89d28dafb630ff9d4f32e2f130afc1166e6523b772"
+      ]
+    ]
+  ],
+  "native": {
+    "path": "results/runs/47679276088/extension-1-read-completed-small-K81_M13-archive-with-its-official-byte-hash/output/K81_M13_actual_30_K81_M13_native_frame.json",
+    "ref": "453f3f06510da9ea8a259adeff8ded310a72ce93",
+    "bytes": 940,
+    "sha256": "7b1a830aa5915aaac232038ed5707f84e33310112448c2935b5e59b898683d98"
+  },
+  "H4H2": [
+    "8317e45fb358ea7c0d1092e38677374ca88562b9",
+    "checkpoint/mech-q151-4f20805d-read-saved-archived-material-iterates-at-their-original-source-member",
+    [
+      [
+        "scripts/read_H040_resumed_positive_controls_and_H020_resumed_60_intermediate_field_4f20805d.py",
+        7170,
+        "cca50b02c85c289bd29926802add5f4cbdf174e7d294d5be9d886dfaa9cc5660"
+      ],
+      [
+        "parameters/read_H040_resumed_positive_controls_and_H020_resumed_60_intermediate_field_4f20805d.json",
+        3669,
+        "148d8fe4a95b6496a91a6e1b45eb438ce1b2f0ef940700f5f38ba97ad07e234a"
+      ],
+      [
+        "parameters/read_H040_resumed_positive_controls_and_H020_resumed_60_intermediate_field_4f20805d_job.json",
+        482,
+        "26ab689aa8e96f8fae01ad91d36ff36138a617c9b7e5ddee6dcdaf877922a87d"
+      ]
+    ]
+  ],
+  "H1H8": [
+    "2c00d2a9961a9e33ba099a384c40655d0b0f7198",
+    "checkpoint/mech-q151-4f20805d-two-measured-4035-and-thick-fields-from-original-material-members",
+    [
+      [
+        "scripts/read_H010_4035_and_H080_positive_from_their_measured_material_source_records_4f20805d.py",
+        2828,
+        "3b93906f5e077afdb8c749c1b19b622f2803f758aa6ac9f5016eb8102dc59b38"
+      ],
+      [
+        "parameters/read_H010_4035_and_H080_positive_from_their_measured_material_source_records_4f20805d.json",
+        2559,
+        "0f0223b158624097fb621f997193e6cc5c20138c06197e067817dac38c7a3016"
+      ],
+      [
+        "parameters/read_H010_4035_and_H080_positive_from_their_measured_material_source_records_4f20805d_job.json",
+        484,
+        "3da94e47a6e6edc8525fd7f33514efbceea43b03246e2d54a3dc19f98dc79f0a"
+      ]
+    ]
+  ],
+  "H6_60": [
+    "33fe5fb41ae6b5f140b9cb7a1f91413a8ae5809f",
+    "checkpoint/mech-q151-4f20805d-h060-full-source-replay-with-both-control-and-producer-identities",
+    [
+      [
+        "scripts/read_H060_resumed_full_amplitude_from_its_original_material_source_fields_4f20805d.py",
+        6343,
+        "3ff0e5efc650cdec353860544080e38e820a5cbacae66c60db9da6a0f61913ba"
+      ],
+      [
+        "parameters/read_H060_resumed_full_amplitude_from_its_original_material_source_fields_4f20805d.json",
+        1669,
+        "3e5b74ebe72284516c319e44b3182066c1a1b6de0a308864bca490f4cf12eae0"
+      ],
+      [
+        "parameters/read_H060_resumed_full_amplitude_from_its_original_material_source_fields_4f20805d_job.json",
+        471,
+        "217125960b7b0b418206f243a8ec308074799310c550dc4b5cee4da6c4a95ba1"
+      ]
+    ]
+  ],
+  "K81_and_M15_scientific_sources": {
+    "request_commit": "d471a0378ac385e93518bde2637e6ba1d9cea35e",
+    "registered": {
+      "contact": {
+        "archive": {
+          "run_id": 47674598249,
+          "job_id": 146161384820,
+          "source_commit": "58d2506355eabdf61d6a492262601e5396ac098e",
+          "archive_id": 15998716538,
+          "archive_name": "q151-extension-47674598249-1-read-three-266-grip-paths-and-the-4197-field-source-cursor",
+          "archive_bytes": 28675,
+          "archive_sha256": "aca0e629ab1c443a521593f03ede410d0d1d6bddca2c5b8a9d20137aae535806"
+        },
+        "members": {
+          "H020_soft_sync_signed_path.json": [
+            14705,
+            "1ab8fc3f8567c6a3e440b9cad1f8e84dfe6bc064eddcda92cd5ff3fe6713954a"
+          ],
+          "H060_fixed80/original_member_signatures.json": [
+            5658,
+            "19c59dab68c0deef23c997cf09e9e7271853817ed99e76f1252b1730a09f3735"
+          ],
+          "H060_fixed80/original_stop_and_source_cursor.json": [
+            26345,
+            "98c679e43d45eb9338f7a54e0d44644a0d9d148501e898c0d3f1d7458e0b6612"
+          ],
+          "H060_soft_sync_signed_path.json": [
+            24393,
+            "d909801d93a421a1ec23b42963dff9956e35b136a26fabc1fafe25ab12f322ee"
+          ],
+          "H080_fixed_free_signed_path.json": [
+            10509,
+            "91094695014e4a3cd7ab8cb667cea62410750af21861e69027029b5884cbe069"
+          ],
+          "measured_grip_counts_and_stops.json": [
+            3709,
+            "b602d2497e9ee495f0c7af04409b737e2c0c48566feb5c4476a7edb769464b2d"
+          ]
+        }
+      },
+      "K81_M13": {
+        "archive": {
+          "run_id": 47674805680,
+          "job_id": 146162049343,
+          "source_commit": "5d5187bbee108e53d94ad1af11b1c2f73f5e0ced",
+          "archive_id": 15998707636,
+          "archive_name": "q151-extension-47674805680-1-read-30-degree-K81-M13-actual-fold-and-original-natural-frame",
+          "archive_bytes": 16670,
+          "archive_sha256": "d590cc3a54a33c8e0b826fc6dfd3b98f4add719b8fbdd5934566fd047c57c466"
+        },
+        "members": {
+          "actual_30_K81_M13_fold_and_measured_source_progress.json": [
+            2993,
+            "87bca2e613cee3e443878f6cb0adb74164f6cd8858d255f2b53296d0473184d6"
+          ],
+          "actual_30_K81_M13_native_frame.json": [
+            6480,
+            "25ab1ee6a4f9779a1cfb92c787d139639ce23a1fcf90e6f47ed4cbae4f32ec01"
+          ],
+          "initial_sections/G3.json": [
+            1516,
+            "9e310e1768a96ec3a3f09026dd36a4bc8e917b55411b472868cca4a17fd41498"
+          ],
+          "initial_sections/G5.json": [
+            1514,
+            "4b8526e95098caf23de51231c66c479b8465de3b1e85e8535f065c478279abf0"
+          ],
+          "measured_centers/G3.json": [
+            3736,
+            "0878a732616c18b95a76aefd9d61b1284e1f982e88e182b6904dc77253e9917f"
+          ],
+          "source_cursors/points_center-G3-01_G3.json": [
+            2383,
+            "82a5d4cd7c519fd15ce585e334f9c4257c5347352451799e402554498d602cb1"
+          ],
+          "source_cursors/points_center-G5-01_G5.json": [
+            1495,
+            "bbf061cba8763dcca4a3821e4603f4aff556238e080ebd75da00514672c38ce5"
+          ],
+          "source_cursors/points_embedded_M11_fold_in_M13_G3.json": [
+            2152,
+            "842b422a3ec6780599618652e0b5c806952ed286ced34f7abe82a018cdf5a24f"
+          ],
+          "source_cursors/points_embedded_M11_fold_in_M13_G5.json": [
+            2070,
+            "950e33952116b228cc002cce1430a2163de30e967adacea68ed6aef42bdadc35"
+          ],
+          "source_cursors/points_original_interior_G5.json": [
+            345,
+            "114fb6c2fe565e5dd8b15de2fe4f68aad4a30779519c17e40b6ccfad9ea9dd0b"
+          ],
+          "trials/01.json": [
+            2392,
+            "bd566b95fdd4b1ebeff6c58fc0ed8ae6d2c33e16ccc1351a9245cde03ce777e3"
+          ]
+        }
+      },
+      "M15": {
+        "archive": {
+          "run_id": 47674805680,
+          "job_id": 146162049319,
+          "source_commit": "5d5187bbee108e53d94ad1af11b1c2f73f5e0ced",
+          "archive_id": 15998581229,
+          "archive_name": "q151-extension-47674805680-1-read-a90-M15-same-wall-connected-roots-and-adjacent-measured-barrier",
+          "archive_bytes": 9974,
+          "archive_sha256": "7f567a91761eec949080b507047fb0c257adf0373514e48b9f1e01579a676850"
+        },
+        "members": {
+          "actual_M15_connected_endpoints_and_adjacent_barrier.json": [
+            10361,
+            "8155cf04f49156b552b530ca7c0b78f88fe8f347bfff184da671332a2af10ef1"
+          ],
+          "actual_M15_source_records/minimum-M15-01.json": [
+            2781,
+            "daa8c2b373391bd131e74ba9828cd933f43a019fdc883c679316dc0da23587d1"
+          ],
+          "actual_M15_source_records/minimum-M15-02.json": [
+            1436,
+            "35461891a50dd3cd69ce830350106ee0cc6eb842d0456f087f994e9d9fea94be"
+          ],
+          "actual_M15_source_records/same_middle_M15.json": [
+            2894,
+            "e97ad80c4763c3b761b201b7d3e8bc5396225788e4e397cc09cdc10bb34cd4af"
+          ]
+        }
+      }
+    }
+  },
+  "scientific_receipt": "function scientificReceipt(label,storage,signed,archive){\n const models={K81_M13:{stem:'a30_K81_M13_measured_critical_wall_and_original_matrix_4f20805d',logic:'formalBodyK81real',prior:'parameters/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d.json',ref:'95e346191c18c78c14e63389117584c3a8040fa0'},M15:{stem:'a90_M15_connected_source_sections_and_measured_root_comparison_4f20805d',logic:'formalBodyM15real',prior:'results/source_receipts/a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.json',ref:'c9d75165fe969bb751b8cad0d659ad7f5b84319d'}};\n const m=models[label],base=load(m.logic).replace('export function receive(p,files,prior)','function summarize(p,files,prior)').replace('JSON.parse(files[ref.member])','files(ref.member)').replace('JSON.parse(files[report])','files(report)').replace('JSON.parse(files[name])','files(name)');\n const body=`export function receive(p,read){\\n${base}\\n const files=name=>{const source=p.sources[name],expected=p.signed_members[name];if(!source||!expected||source.bytes!==expected[0]||source.sha256!==expected[1])throw Error('Changed original scientific record '+name);return read(source)};\\n return summarize(p,files,read(p.sources.previous));\\n}`;\n const specs={...storage,previous:[m.prior,m.ref]},h=eval('('+load('sha')+')'),prev=load(m.prior);const params={original_short_archive:archive,signed_members:signed,prior:{path:m.prior,ref:m.ref,sha256:h(prev)}};\n return eval('('+load('formalB')+')')(m.stem,body,params,specs)\n}",
+  "K81": "export function receive(p,files,prior){\n const check=(test,message)=>{if(!test)throw Error(message)};\n const read=ref=>{const s=p.signed_members[ref.member];check(s&&s[1]===ref.sha256&&(!Object.hasOwn(ref,'bytes')||s[0]===ref.bytes),'Different original measured member');return JSON.parse(files[ref.member])};\n const report='actual_30_K81_M13_fold_and_measured_source_progress.json';\n const r=JSON.parse(files[report]),frame=read(r.native_M13);\n check(r.degree===30&&r.K===81&&r.M===13&&r.reference_h_mm===.05&&r.physical===6600&&r.fixed_C_S===6592&&prior.degree===30&&r.old_fold_h_mm===prior.old_h_mm&&r.old_fold_C_mm===prior.old_C_mm,'Different M11/M13 fold');\n if(frame.complete)check(frame.matrix.dimension===6600&&[frame.D_sha256,frame.L_sha256,frame.matrix.sha256,frame.matrix.matrix_sha256,frame.coordinate_index_sha256,frame.coordinate_npz_sha256].every(q=>typeof q==='string'&&q.match(/^[a-f0-9]{64}$/)),'Missing measured natural reference');\n const groups={};for(const k of ['initial_sections','trials','measured_centers','source_cursors'])groups[k]=Object.fromEntries(Object.entries(r[k]).map(([n,ref])=>[n,read(ref)]));\n const cursors={};for(const [name,v] of Object.entries(groups.source_cursors)){const tag=name.split('/').at(-1),total=tag==='G3'?328:556;const fragments={};for(const [kind,entry]of Object.entries(v))if(kind!=='state'){if(kind==='full_section'||kind==='directional_derivatives')check(entry.completed>=0&&entry.completed<=entry.total&&entry.total===total,'Different original integration count');else check(kind==='physical_stop','Unexpected original section entry');fragments[kind]=entry}cursors[name]={state:v.state||null,blocks:fragments};}\n const centers={};for(const [tag,row] of Object.entries(groups.measured_centers)){const trial=Object.values(groups.trials).find(v=>v.npz_sha256===row.npz_sha256&&v.order===Number(tag[1]));check(trial&&trial.x_sha256===row.x_sha256&&trial.C_mm===row.C_mm&&trial.h_mm===row.h_mm&&row.physical_rank.fold_rank_resolved,'Unresolved source center');centers[tag]=row}\n const newest=centers.G5;let separation=null;\n if(Object.hasOwn(r,'local_fold_h_mm')){check(centers.G3&&newest&&r.local_fold_h_mm===newest.h_mm,'Incomplete local fold');separation={h_mm:{M11:prior.old_h_mm,M13:newest.h_mm,relative_to_M13:Math.abs(newest.h_mm-prior.old_h_mm)/Math.abs(newest.h_mm)},C_mm:{M11:prior.old_C_mm,M13:newest.C_mm,relative_to_M13:Math.abs(newest.C_mm-prior.old_C_mm)/Math.abs(newest.C_mm)},producer:r.adjacent_M11_M13};separation.h_mm.within_2pct=separation.h_mm.relative_to_M13<=.02;separation.C_mm.within_2pct=separation.C_mm.relative_to_M13<=.02;}\n return {degree:30,K:81,M:13,physical_coefficients:6600,fixed_C_S_dimensions:6592,natural_reference_h_mm:.05,status:r.status||null,measured_critical_thickness_mm:r.local_fold_h_mm??null,original_M11_centers:prior.old_centers,measured_M13_centers:centers,adjacent_fold:separation,source_h_relative:r.source_h_relative_difference??null,source_C_relative:r.source_C_relative_difference??null,local_source_linear_h_envelope_mm:r.local_source_linear_h_envelope_mm??null,initial_sections:groups.initial_sections,trials:groups.trials,observed_source_progress:cursors,original_stops:r.stops,native_M13:frame,physical_archive:r.producer,archive:p.original_short_archive,short_report_sha256:p.signed_members[report][1],prior:p.prior,new_physical_evaluations:0};\n}",
+  "M15": "export function receive(p,files,prior) {\n const check=(test,message)=>{if(!test)throw Error(message)};\n const record=name=>JSON.parse(files[name]);\n const folder='actual_M15_connected_endpoints_and_adjacent_barrier.json';\n const r=record(folder);\n check(r.degree===90&&r.h_mm===.00218&&r.physical===6084&&r.fixed_C_S===6076&&prior.h_mm===r.h_mm&&r.original_middle===prior.common_middle_G5,'Different wall or original source');\n const sections={};for(const [name,ref] of Object.entries(r.source_records)){\n  check(p.signed_members[ref.member][0]===ref.bytes&&p.signed_members[ref.member][1]===ref.sha256,'Different source collection');\n  const group=record(ref.member);const rows={};\n  for(const [path,state] of Object.entries(group.latest_states||{})){\n   const source=group.source_cursors?.[path.replace('progress.json','states/blocks/full_section/index.json')];\n   const total=state.order===3?328:556;\n   if(source)check(source.completed>=0&&source.completed<=source.total&&source.total===total,'Incorrect original source coverage');\n   rows['G'+state.order]={state:state.checkpoint_sha256,x_sha256:state.x_sha256,parent:state.parent,C_mm:state.C_mm,h_mm:state.h_mm,status:state.status,source:source||null};\n  }sections[name]=rows\n }\n const branches={};for(const [name,b] of Object.entries(r.branches)){\n  check(['minimum','saddle'].includes(name)&&r.interior.at(-1)?.force_sign===-1&&b.common_middle===r.interior.at(-1).G5_state,'Unconnected measured branch');\n  const known=new Set([b.common_middle]);\n  for(const step of b.steps)if(Object.hasOwn(step,'accepted')){check(known.has(step.parent),'Disconnected fixed-section step');if(step.accepted)known.add(step.state)}\n  if(b.root){check(known.has(b.root.G5_state),'Root absent from measured branch');for(const tag of ['G3','G5']){const ob=b.root.by_rule[tag];check(ob.fixed_section_positive&&(name==='minimum'?1:-1)*ob.k_N_per_mm>0&&ob.C_mm===b.root.C_mm,'Different fixed section or radial slope')}}\n  branches[name]={common_middle:b.common_middle,status:b.status,measured_steps:b.steps,root:b.root}\n }\n const out={degree:90,h_mm:r.h_mm,K:65,M:15,physical_coefficients:6084,fixed_C_S_dimensions:6076,status:r.status||null,original_M13_middle:r.original_middle,measured_interior:r.interior,branches,measured_sections:sections,accepted_pair:null,original_stops:r.incomplete||null,original_physical_archive:r.source,checked_short_archive:p.original_short_archive,short_report_sha256:p.signed_members[folder][1],previous_M13:p.prior,new_physical_evaluations:0};\n if(!r.accepted_pair)return out;\n const pair=r.accepted_pair,well=branches.minimum.root,saddle=branches.saddle.root;\n check(well&&saddle&&saddle.C_mm<well.C_mm&&branches.minimum.common_middle===branches.saddle.common_middle&&pair.common_M15_middle===branches.minimum.common_middle,'Different root order or common branch');\n for(const tag of ['G3','G5']){\n  const a=well.by_rule[tag],b=saddle.by_rule[tag],row=pair.by_rule[tag],old=prior.by_rule[tag].saddle_minus_well.energy_J;\n  for(const key of ['energy_J','membrane_J','bending_J'])check(row.M15_saddle_minus_well_J[key]===b.source_observables[key]-a.source_observables[key],'Different signed energy difference');\n  const u=row.M15_saddle_minus_well_J.energy_J,gap=Math.abs(u-old);\n  check(row.M13_barrier_J===old&&row.absolute_barrier_difference_J===gap&&row.relative_to_M15===(u?gap/Math.abs(u):null)&&row.adjacent_barrier_within_2pct===(u>0&&gap<=.02*Math.abs(u)),'Different engineering comparison');\n  for(const ref of ['same_angle','whole_family']){const den=prior.whole_family_reference[ref+'_J'];check(row[ref+'_reference_J']===den&&row[ref+'_ratio']===u/den&&row[ref+'_local_dR_dlnh']===-2*row.M15_saddle_minus_well_J.membrane_J/den,'Different normalization')}\n }\n out.accepted_pair=pair;return out;\n}",
+  "pending_numerical_template": "scripts/fold_resume_two_measured_original_material_sources_at_the_saved_cursor_4f20805d.py",
+  "scope": "The 292 scientific JSON publisher is the numerical source. The pending numerical template has no dispatch or assumed residual."
+}
