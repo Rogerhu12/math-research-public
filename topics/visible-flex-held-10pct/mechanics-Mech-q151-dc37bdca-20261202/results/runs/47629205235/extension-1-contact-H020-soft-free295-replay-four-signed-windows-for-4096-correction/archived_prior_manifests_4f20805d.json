@@ -1,0 +1,8 @@
+{
+  "source_commit": "df5e8158f096720c73933fb4dba27a65a7dcf24e",
+  "retained_current_manifest": "results/runs/47629205235/extension-1-contact-H020-soft-free295-replay-four-signed-windows-for-4096-correction/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 9476,
+  "tracked_directory_before_bytes": 198407708,
+  "registry_sha256": "22611b8ee48e07f31775b21ad914809ac860ed33f45a71a8cef8e1a726a90331"
+}
