@@ -1,0 +1,46 @@
+{
+  "added_work_request": [
+    "parameters/fold_a30_K81_M13_new_material_work_at_the_measured_M11_well_and_saddle_4f20805d.json",
+    "3e9efc43e2a0b492c610291fee9f17e6614f65ec5e2a2164ffd957c803c13c07"
+  ],
+  "native_archive": {
+    "run_id": 47645286909,
+    "job_id": 146068740975,
+    "source_commit": "95e346191c18c78c14e63389117584c3a8040fa0",
+    "archive_id": 15996054168,
+    "archive_name": "q151-extension-47645286909-1-a30-K81-M13-local-fold-from-both-actual-M11-critical-fields",
+    "archive_bytes": 3393860712,
+    "archive_sha256": "5a1d8a8b5581b9501cb9498440b65080cd6ac4ea9113cd13d10a9290711be6e0"
+  },
+  "native_M13": {
+    "matrix": {
+      "member": "reference_matrices/9b1c61a31929abdbbff37a9726275e574ea2423140b1da00e2c0d8a8d4836732/index.json",
+      "sha256": "8e51c92173b69b79722b59db033d6df19db379690849ee98d2dddb9452230b9d",
+      "dimension": 6600,
+      "matrix_sha256": "2c2b764ce8e68eb148cb9771c4a36e34025143549a53b74a1387a291c749e596"
+    },
+    "coordinate_index_sha256": "4765777fcc38a34967326bb415f854aeb7700da4463bee214365a6a42c89af31",
+    "coordinate_npz_sha256": "873bda5bcd1e1ff094076a3ca644c437b8c2e280e24e1d6a59391e248a2788aa",
+    "D_sha256": "9903e623be83325ae6f8c5dd36a34f43b41837153477580215882c88f7fe01e3",
+    "L_sha256": "c1423e4f5931ece5fafd6da2923122d61e5add8b39710fe0b0594c2357d9976e"
+  },
+  "actual_work_archive": {
+    "run_id": 47651965168,
+    "job_id": 146089868773,
+    "source_commit": "603c9f3ff4bf1eac5f236bd6e88425f391f771ba",
+    "archive_id": 15988649909,
+    "archive_name": "q151-extension-47651965168-1-a30-K81-M13-added-work-on-actual-M11-well-and-saddle",
+    "archive_bytes": 14363319,
+    "archive_sha256": "9ce342a57fdf89b9abb4437d16918954c3508d3f7a02f38b4c14f96f7b952c4a"
+  },
+  "work_report": [
+    "a30_K81_M13_added_work_at_the_actual_M11_well_and_saddle.json",
+    "6021816312b609936ddf4b74d3d54f5c20f18a5a35d9096ee2a2f3bc281bd1d9"
+  ],
+  "operators": {
+    "scripts/fold_a30_K81_M13_actual_roots_from_original_fixed_section_sources_4f20805d.py": "1339f2b4c683411fe178b19c8a4a29db03341482f9f6c809108674e150c9dd05",
+    "scripts/fold_a30_K81_M13_new_material_work_at_the_measured_M11_well_and_saddle_4f20805d.py": "18b58468eec439cff277baa51f86b8f2a215c1613430e200afd58359221ddcd7",
+    "scripts/fold_a90_M15_actual_connected_pair_from_measured_material_work_4f20805d.py": "9119165ff45a447ce0f581e80c435f31b3ac4c0eb410ee7e5829786755393d86",
+    "scripts/fold_a90_M13_original_endpoint_and_middle_sources_4f20805d.py": "69e4b22b2f7b9e6c618850f956332a44495ba1c0b1b947d2614b6fea7d62d1ff"
+  }
+}
