@@ -2,6 +2,8 @@
 
 ## 全局剩余缺口（Astra-serre-272e3495-20261206）
 
+- **R1966：固定原域 −11 下的高阶 Cartan 互反与绝对异常素数界。** [R1966](results/R1966-original-Cartan-reciprocity-and-the-positive-minus11-absolute-bound.md)：对实际原异常p>37，若L_E=Q√−11、j>1728、(−11/p)=1且v_p(j−1728)=0，则p≤393194²⁴；界独立于原分母、高度、Cartan二次域判别式及导子。原射影Cartan角色12次的互反和真实有符号CM降阶给两个原范数一值的144次幂皆为1；二、三处单位根消元与残度至少二的整数范数完成绝对界。p1mod4的旧空支不重计；j≡1728、其它原L_E及全域覆盖仍开放。
+
 - **R1965：原低权曲线在全部 p≡11 mod 12 的实际 Heegner 迹与解析秩一。** [R1965](results/R1965-original-low-weight-Fricke-orbit-and-all-prime-Heegner-rank-one.md)：全部p>37、p11mod12，原E₄^(−p)的实际Hilbert类迹减指定三挠后在分歧p处约化为非零二挠，故非挠且全局不可被二除。108级Fricke固定点是判别式−432的单一轨；严格Manin常数与L/Ω=1/3控制整轨的非零二挠像，惰二通过原C₃取向的奇纤维回接。由此全部目标p解析及有理秩一、整Sha有限且二初级零；充分大p的真p-Selmer一维、Sha[p]=0。原对偶槽维数只余0或2，变化p形式首项仍未付。
 
 - **R1964：全部原异常素数上的同一虚二次范数与整 Brauer 类。** [R1964](results/R1964-original-imaginary-quadratic-norm-family-and-integral-Brauer-classes.md)：全部原异常p>37、任意有理j，同取原虚二次域L_E。每个ℓ>3、ℓ3mod4、ℓ≠p及p|f（按实分支取v₂f=0/1）的整环类值均为正的L_E范数；无(ℓ/p)或随j的CRT限制。真实二挠、属域、原Frobenius含3/p及Hilbert二处均付。整族对应同一光滑模曲线模型的有限二初级Brauer群，且无穷多个p上共同零集保留排除有理CM点的非空adelic开集；无限辅助族本身未排原非CM有理点。
