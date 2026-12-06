@@ -1,0 +1,15 @@
+{
+  "contract": "4e9c9c6aac978ea7ac3c52ddd99e3ddf5d25a04b5fe73a5cefdb9e070335d926",
+  "completed_blocks": 328,
+  "total_blocks": 328,
+  "amplitude_indices": [
+    3000,
+    3003,
+    4500,
+    6000,
+    9000
+  ],
+  "retained_gradient_reused": 0,
+  "new_material_directions": 60,
+  "old_natural_matrix_reassembled": false
+}
