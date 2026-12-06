@@ -1,0 +1,18 @@
+{
+  "name": "a30-K81-M11-saddle-from-actual-negative-middle-and-saved-source",
+  "script": "fold_a30_K81_M11_from_measured_common_section_and_G5_partial_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a30_K81_M11_saddle_from_measured_negative_middle_4f20805d.json",
+    "--request-sha",
+    "86b9f8a0f1d78d6456c735750caf07055c4dd12d66376bfeea478e58a6ba539a",
+    "--minutes",
+    "265"
+  ]
+}
