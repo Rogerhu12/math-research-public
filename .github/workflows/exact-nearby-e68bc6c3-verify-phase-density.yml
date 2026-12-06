@@ -5,6 +5,11 @@ on:
       - '.github/workflows/exact-nearby-e68bc6c3-verify-phase-density.yml'
       - 'topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R487-signed-material-density.mjs'
       - 'topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R487-northern-material-density-trace.mjs'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R487-phase-density-metric-shapes.mjs'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R487-true-phase-metric-and-scalar-action.mjs'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R487-selected-phase-response-fields.mjs'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R487-selected-quintic-phase-columns.py'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R487-run-signed-locked-phase.mjs'
   workflow_dispatch:
 permissions:
   contents: read
@@ -12,7 +17,7 @@ permissions:
 jobs:
   directions:
     runs-on: ubuntu-latest
-    timeout-minutes: 280
+    timeout-minutes: 350
     env:
       OMP_NUM_THREADS: '1'
       OPENBLAS_NUM_THREADS: '1'
@@ -31,9 +36,13 @@ jobs:
             /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R487-*.mjs
             /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-anchored-physical-foot-receipt.json
             /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R487-material-phase-control-selection.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R487-selected-quintic-phase-columns.py
       - uses: actions/setup-node@v4
         with:
           node-version: '24.22.3'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
           name: r487-final-27cddce-86e3bde-47685692130
@@ -59,11 +68,15 @@ jobs:
             echo "native main pull $now; both README files checked"
           }
           pull_rules
+          python -m pip install --disable-pip-version-check --quiet numpy scipy
           taskout="$RUNNER_TEMP/physical-directions"
           mkdir -p "$taskout"
           notes=topics/visible-flex-exact-nearby/notes
           calc_directions() {
-            node --max-old-space-size=5000 "$notes/2026-12-07-e68bc6c3-R487-signed-material-density.mjs" "$RUNNER_TEMP/physical-cache/physical-input.v8" "$CACHE_FILE_SHA" "$taskout" "$notes/2026-12-06-e68bc6c3-amplitude-anchored-physical-foot-receipt.json"
+            node --max-old-space-size=5000 "$notes/2026-12-07-e68bc6c3-R487-material-phase-control-selection.mjs" "$RUNNER_TEMP/physical-cache/physical-input.v8" "$CACHE_FILE_SHA" "$taskout" || return 1
+            python "$notes/2026-12-07-e68bc6c3-R487-material-phase-control-selection.py" "$taskout" || return 1
+            python "$notes/2026-12-07-e68bc6c3-R487-selected-quintic-phase-columns.py" "$taskout" || return 1
+            node --max-old-space-size=5000 "$notes/2026-12-07-e68bc6c3-R487-run-signed-locked-phase.mjs" "$RUNNER_TEMP/physical-cache/physical-input.v8" "$CACHE_FILE_SHA" "$taskout" "$notes/2026-12-06-e68bc6c3-amplitude-anchored-physical-foot-receipt.json"
           }
           calc_directions &
           calc=$!

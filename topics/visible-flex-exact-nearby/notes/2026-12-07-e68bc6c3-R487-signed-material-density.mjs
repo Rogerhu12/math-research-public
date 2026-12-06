@@ -13,9 +13,9 @@ import {canonicalMaterialPolynomial,exactMaterialIntegral,opticalSpeedDesign} fr
 import {northDensityTrace} from './2026-12-07-e68bc6c3-R487-northern-material-density-trace.mjs';
 const {ONE,I,cd,upper,max}=pairedFieldPrimitives(),p=(a,b)=>cd(a*b,ONE),f=a=>Number(a)/Number(ONE);
 export function signedPhysicalDensity(runtime,metricData,H,dir,{onCell=null,onProgress=()=>{}}={}){
- const K=48,degree=3,T=realCircleLaurent({order:6,minimumProductWidth:108,compression:'1e-12'}),W=materialPhysicalWorkspace(runtime,metricData,T,{primitiveTolerance:'1e-14',onProgress}),
+ const K=48,degree=3,T=realCircleLaurent({order:6,minimumProductWidth:108,compression:'.000000000001'}),W=materialPhysicalWorkspace(runtime,metricData,T,{primitiveTolerance:'1e-14',onProgress}),
  J=W.J,rows=[],M=T.multiply,add=T.add,sub=T.subtract,zero=T.constant(0),one=T.constant(1),
- options={modes:64,grid:512,timeDegree:degree},trueC=I('8.959391e-11')[1],fmax=I('2.34e-9')[1],bins=Array(16).fill(0n);
+ options={modes:64,grid:512,timeDegree:degree},trueC=I('.00000000008959391')[1],fmax=I('.00000000234')[1],bins=Array(16).fill(0n);
  mkdirSync(dir,{recursive:true});W.visit(({lo,hi,parent,block})=>{const fn=join(dir,rows.length+'.bin');
   writeFileSync(fn,serialize(anchoredScalarPowers(block,parent.a,parent.b)));rows.push({lo,hi,parent,fn});});
  rows.sort((a,b)=>a.hi>b.hi?-1:a.hi<b.hi?1:0);
