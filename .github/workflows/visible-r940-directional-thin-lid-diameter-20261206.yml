@@ -1,0 +1,43 @@
+name: Certify the directional increase in the true stationary lower lid
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-directional-lid-increase-with-the-same-four-raised-core-patches-20261206.json'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  true-diameter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            topics/visible-flex-new-mechanism/scripts/r940_enclose_the_changed_initial_diameter_after_extending_the_stationary_lid_toward_its_actual_terminal_witness.py
+            topics/visible-flex-new-mechanism/scripts/r940_certify_a_thinner_eccentric_lid_with_a_wider_actual_core_and_keep_the_original_motion_witnesses.py
+            topics/visible-flex-new-mechanism/computations/r940-directional-lid-increase-with-the-same-four-raised-core-patches-20261206.json
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-new-thin-eccentric-lid-and-wider-core
+          path: original
+          github-token: ${{ github.token }}
+          run-id: 47629003330
+      - name: Reprice the changed convex-hull distances
+        run: |
+          test "$(git hash-object 'topics/visible-flex-new-mechanism/scripts/r940_certify_a_thinner_eccentric_lid_with_a_wider_actual_core_and_keep_the_original_motion_witnesses.py')" = eab134d8f93188b88bfc747ff91c229c1d7b4fe2
+          python -m pip install --only-binary=:all: python-flint==0.8.0 numpy==2.3.5
+          python 'topics/visible-flex-new-mechanism/scripts/r940_enclose_the_changed_initial_diameter_after_extending_the_stationary_lid_toward_its_actual_terminal_witness.py' 'topics/visible-flex-new-mechanism/computations/r940-directional-lid-increase-with-the-same-four-raised-core-patches-20261206.json' original/all-certified-and-unresolved-new-hard-boxes.npz changed-lid
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: same-raised-core-with-a-wider-directional-stationary-lid
+          path: changed-lid
+          retention-days: 30
