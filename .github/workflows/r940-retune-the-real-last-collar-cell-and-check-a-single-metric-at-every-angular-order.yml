@@ -1,0 +1,45 @@
+name: Exchange the exact height masses of the real last collar cell and reconstruct full polar and elbow fields
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-retune-the-real-last-collar-cell-and-check-a-single-metric-at-every-angular-order.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: fresh-directional-changed-shell-and-the-complete-clamped-mode-pencil
+          run-id: 47605497468
+          github-token: ${{ github.token }}
+          path: previous
+      - name: Restore the original moving equations and the newly changed static exterior
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/ea7f808d6d117df6cac70e1ea7c794b946fdafd7/topics/visible-flex-new-mechanism/scripts/r940_match_the_inward_critical_slope_collar_across_a_real_nonaxisymmetric_elbow_to_the_regular_modes_of_a_complete_curved_nose.py" -o closed.py
+          test "$(git hash-object closed.py)" = "0088903a68cda17e313c760048a7acd26468bf70"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/1ba915c95c3ea5dfc950ca75f8fb2e3512604484/topics/visible-flex-new-mechanism/scripts/r940_retune_the_clamped_bending_field_of_a_whole_rolling_sphere_by_exchanging_two_equal_height_masses_in_its_actual_last_collar_cell.py" -o retune.py
+          test "$(git hash-object retune.py)" = "f1acbbf6964bc10ce6c8247021e76b15b5dee146"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/c1f9cc16cf4d3774a6e41e1a199c856169a105f5/topics/visible-flex-new-mechanism/computations/equal-height-last-collar-mass-exchange-and-same-reference-two-ended-test-20261206.json" -o inputs.json
+          test "$(git hash-object inputs.json)" = "5bd4cbcc49c50ebb2b4b5c5dbfac8ae711fed3c6"
+          python -m py_compile *.py
+          python -m pip install --disable-pip-version-check numpy scipy python-flint
+      - name: Carry the actual hard markers and evaluate distinct two-ended operators
+        run: python -u retune.py inputs.json previous results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: equal-height-last-collar-fields-and-the-closed-two-ended-angular-continuation
+          path: results
+          if-no-files-found: warn
+          retention-days: 45
