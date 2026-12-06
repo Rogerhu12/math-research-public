@@ -1,0 +1,44 @@
+{
+  "case": "read-H040-fixed-sync-return105-measured-loads-strain-and-native-displacement",
+  "archive": {
+    "archive_id": 15988724146,
+    "archive_name": "q151-extension-47651965168-1-read-H040-fixed-sync-return105-measured-loads-strain-and-native-displacement",
+    "archive_bytes": 11184,
+    "archive_sha256": "5a48789d19d34f7880dd983bfc21f268e2353fb2398d6282c911b30e6fab99d0",
+    "run_id": 47651965168,
+    "job_id": 146089868845,
+    "source_commit": "603c9f3ff4bf1eac5f236bd6e88425f391f771ba"
+  },
+  "inputs": {
+    "manifest": {
+      "publication": "9f9ad0926867f621fb9e09e6918aa9f41bb2ff0a",
+      "path": "results/runs/47651965168/extension-1-read-H040-fixed-sync-return105-measured-loads-strain-and-native-displacement/run.json",
+      "bytes": 2118,
+      "sha256": "879f4493133db308aabba420bed99dbd5156b92c961c789e277f065966cc1dd6"
+    },
+    "measured": {
+      "publication": "9f9ad0926867f621fb9e09e6918aa9f41bb2ff0a",
+      "path": "results/runs/47651965168/extension-1-read-H040-fixed-sync-return105-measured-loads-strain-and-native-displacement/output/received_H040_fixed_sync_return105_actual_pressure_space.json",
+      "bytes": 30434,
+      "sha256": "f3b9dad541c6c6ff8ab3b1af2bee002110ecc1a10ab3489111e139545c3e33d0"
+    },
+    "request": {
+      "publication": "603c9f3ff4bf1eac5f236bd6e88425f391f771ba",
+      "path": "parameters/read_H040_fixed_sync_return105_actual_638_coordinate_forces_and_peaks_4f20805d.json",
+      "bytes": 1034,
+      "sha256": "fe642afa26e904c0562b8b6cd11b7ed63620d3cb09902e28c0e9f17fa4439ce6"
+    },
+    "source": {
+      "publication": "5d0a46424376f3ad32a89e14a79b618a554ccdb7",
+      "path": "parameters/contact_H040_fixed_sync_return105_two_actual_pressure_windows_4f20805d.json",
+      "bytes": 3865,
+      "sha256": "b7196cdc98e5e2b9213890ed786fef0c424269c5d3a34c92a4c6f7c38204aea8"
+    },
+    "prior": {
+      "publication": "5d0a46424376f3ad32a89e14a79b618a554ccdb7",
+      "path": "results/contact_H040_fixed_sync_return105_actual632_penalty256_received_4f20805d.json",
+      "bytes": 34588,
+      "sha256": "25085fc7516fd44c6b7f87c3dc83bc581950dfee2c77793e148736d30077a6ec"
+    }
+  }
+}
