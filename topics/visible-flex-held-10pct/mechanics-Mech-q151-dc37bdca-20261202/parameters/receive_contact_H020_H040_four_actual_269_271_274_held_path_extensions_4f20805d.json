@@ -1,0 +1,164 @@
+{
+  "cases": [
+    {
+      "key": "H040_fixed_free",
+      "reader": 1,
+      "folder": "fixed_free/",
+      "count": "countH4_0",
+      "registration": "sub0",
+      "fixture": [
+        0.4,
+        "fixed",
+        "free_yaw"
+      ]
+    },
+    {
+      "key": "H040_soft_sync",
+      "reader": 1,
+      "folder": "soft_sync/",
+      "count": "countH4_1",
+      "registration": "sub1",
+      "fixture": [
+        0.4,
+        "compliant",
+        "synchronous"
+      ]
+    },
+    {
+      "key": "H020_fixed_free",
+      "reader": 2,
+      "folder": "",
+      "count": "countH2",
+      "registration": "registration2",
+      "fixture": [
+        0.2,
+        "fixed",
+        "free_yaw"
+      ]
+    },
+    {
+      "key": "H020_soft_free",
+      "reader": 2,
+      "folder": "",
+      "count": "countH2",
+      "registration": "registration2",
+      "fixture": [
+        0.2,
+        "compliant",
+        "free_yaw"
+      ]
+    }
+  ],
+  "readers": [
+    {
+      "index": 1,
+      "name": "read-H040-fixed-free-269-and-soft-sync-274-actual-held-controls",
+      "run": 47679276088,
+      "archive_id": 16000756372,
+      "archive_bytes": 17709,
+      "archive_sha256": "3efd8125b22ec6e5b541a39e9f9af68988ff1c666d0dab96b05f1a358730b94c",
+      "source_commit": "bd6a67aac107e47c44a49afb82fae3656e6fe849"
+    },
+    {
+      "index": 2,
+      "name": "read-H020-two-free-yaw-271-actual-grip-paths-and-stops",
+      "run": 47679276088,
+      "archive_id": 16001170829,
+      "archive_bytes": 12106,
+      "archive_sha256": "b461e9510364a9b3d76a8bf7f7f9d6fbc58615c9a1e852fe87baa6ac804b9408",
+      "source_commit": "bd6a67aac107e47c44a49afb82fae3656e6fe849"
+    }
+  ],
+  "inputs": {
+    "prior": {
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_572_controls_4f20805d.json",
+      "publication": "05da45e75377794aea8a9266ebd4cbfdd070b278",
+      "bytes": 27170,
+      "sha256": "332e960443984438b20030d028dc5d4ef94b6b6c578b51b0334defe0d6793029"
+    },
+    "manifest1": {
+      "path": "results/runs/47679276088/extension-1-read-H040-fixed-free-269-and-soft-sync-274-actual-held-controls/run.json",
+      "publication": "6008c9dcb06b8ccfd92b49cfd185c68f2dd03e57",
+      "bytes": 2949,
+      "sha256": "6bfe8ed99e1c9ceaa5e649e43ad50ad21ad0ddfb0cbec8d35b24cc2d45533284"
+    },
+    "registration1": {
+      "path": "parameters/read_H040_fixed_free_269_and_soft_sync_274_actual_control_windows_4f20805d.json",
+      "publication": "bd6a67aac107e47c44a49afb82fae3656e6fe849",
+      "bytes": 763,
+      "sha256": "7b97c127afd98bdf697b93473a39ae603a811cd92380ac5cbab07e3aae018370"
+    },
+    "sub0": {
+      "path": "parameters/read_H040_fixed_free_actual_269_grip_after_original_100_degree_candidate_4f20805d.json",
+      "publication": "bd6a67aac107e47c44a49afb82fae3656e6fe849",
+      "bytes": 2891,
+      "sha256": "ffc84d41c18006c68a8eea2a0fb5b1ab3b830cc1076b5937c06a9eb9cbd649c4"
+    },
+    "sub1": {
+      "path": "parameters/read_H040_soft_sync_measured_274_window_4f20805d.json",
+      "publication": "bd6a67aac107e47c44a49afb82fae3656e6fe849",
+      "bytes": 3202,
+      "sha256": "1910dcb5cd2fe0ec0bf1e1a691e46480a69b99570e0f2cfb9a18b37cf239b1d6"
+    },
+    "countH4_0": {
+      "path": "results/runs/47679276088/extension-1-read-H040-fixed-free-269-and-soft-sync-274-actual-held-controls/output/fixed_free/measured_grip_counts_and_stops.json",
+      "publication": "6008c9dcb06b8ccfd92b49cfd185c68f2dd03e57",
+      "bytes": 1226,
+      "sha256": "a325d93b947c7f2520e54b4997655b4f73b2648d8f1ce425a00e598575a924d1"
+    },
+    "H040_fixed_free": {
+      "path": "results/runs/47679276088/extension-1-read-H040-fixed-free-269-and-soft-sync-274-actual-held-controls/output/fixed_free/H040_fixed_free_signed_path.json",
+      "publication": "6008c9dcb06b8ccfd92b49cfd185c68f2dd03e57",
+      "bytes": 13008,
+      "sha256": "9398ad80567fbf64a5a582cfb5c8007b2a5e22958529f569124f97ab331f2628"
+    },
+    "countH4_1": {
+      "path": "results/runs/47679276088/extension-1-read-H040-fixed-free-269-and-soft-sync-274-actual-held-controls/output/soft_sync/measured_grip_counts_and_stops.json",
+      "publication": "6008c9dcb06b8ccfd92b49cfd185c68f2dd03e57",
+      "bytes": 1446,
+      "sha256": "d00228f9f9328a001313fa7c5a6f3c36eca2aa2edee732c594c679f641344694"
+    },
+    "H040_soft_sync": {
+      "path": "results/runs/47679276088/extension-1-read-H040-fixed-free-269-and-soft-sync-274-actual-held-controls/output/soft_sync/H040_soft_sync_signed_path.json",
+      "publication": "6008c9dcb06b8ccfd92b49cfd185c68f2dd03e57",
+      "bytes": 17673,
+      "sha256": "f3c20f232212f005cb6480a43abc294ed3e9910962813b96af6123d126a997dc"
+    },
+    "observations": {
+      "path": "results/runs/47679276088/extension-1-read-H040-fixed-free-269-and-soft-sync-274-actual-held-controls/output/soft_sync/actual_95_to_115_response.json",
+      "publication": "6008c9dcb06b8ccfd92b49cfd185c68f2dd03e57",
+      "bytes": 7461,
+      "sha256": "09b2365a8a1be9eaef0758f11e2078caa6b004c99e010dbe4935944177c806f4"
+    },
+    "manifest2": {
+      "path": "results/runs/47679276088/extension-1-read-H020-two-free-yaw-271-actual-grip-paths-and-stops/run.json",
+      "publication": "9ee47d7bbc3c62dc84430812f8a7f251a020c313",
+      "bytes": 2621,
+      "sha256": "aaf75e38c9ceb954fa6e94ecbd728e68be273491b815d8e0245ab17ebf9f109e"
+    },
+    "registration2": {
+      "path": "parameters/read_H020_two_free_yaw_271_actual_held_fields_after_the_saved_90_degree_candidates_4f20805d.json",
+      "publication": "bd6a67aac107e47c44a49afb82fae3656e6fe849",
+      "bytes": 4550,
+      "sha256": "c51fa0b7e84e4eb52aedfd7bcbca0ffd2b62400c5a4ad39e185d7b4fffe6e519"
+    },
+    "countH2": {
+      "path": "results/runs/47679276088/extension-1-read-H020-two-free-yaw-271-actual-grip-paths-and-stops/output/measured_grip_counts_and_stops.json",
+      "publication": "9ee47d7bbc3c62dc84430812f8a7f251a020c313",
+      "bytes": 2404,
+      "sha256": "cdb50688be01b8c012441402edaa6d5d3b5bc4c91da4afdb21b4bd93c21015ba"
+    },
+    "H020_fixed_free": {
+      "path": "results/runs/47679276088/extension-1-read-H020-two-free-yaw-271-actual-grip-paths-and-stops/output/H020_fixed_free_signed_path.json",
+      "publication": "9ee47d7bbc3c62dc84430812f8a7f251a020c313",
+      "bytes": 11923,
+      "sha256": "88706be6aba1cb54cdcf20d99767bd680aaa175ebac92125d05a36dec243a78b"
+    },
+    "H020_soft_free": {
+      "path": "results/runs/47679276088/extension-1-read-H020-two-free-yaw-271-actual-grip-paths-and-stops/output/H020_soft_free_signed_path.json",
+      "publication": "9ee47d7bbc3c62dc84430812f8a7f251a020c313",
+      "bytes": 10940,
+      "sha256": "b4a8f12df3cb828ced2e5ee3ada045121cdffaa5a5aaab474bdbde3e845760a3"
+    }
+  }
+}
