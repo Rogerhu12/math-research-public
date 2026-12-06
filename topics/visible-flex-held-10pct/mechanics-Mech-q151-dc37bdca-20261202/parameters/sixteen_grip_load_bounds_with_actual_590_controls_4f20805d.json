@@ -1,0 +1,31 @@
+{
+  "schema": "sixteen_grip_load_bounds_with_actual_590_controls_4f20805d",
+  "previous_total": 588,
+  "measured_total": 590,
+  "histories": [
+    {
+      "key": "H060_fixed_sync",
+      "case": "0.6/fixed/synchronous"
+    }
+  ],
+  "sources": {
+    "prior": {
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_588_controls_4f20805d.json",
+      "ref": "381bf1672eae477357217c1dd898ddc4bab19122",
+      "bytes": 28328,
+      "sha256": "19e6106cf52e6a0fb20ae091070e017ba284ace71f30b39e5c4d0b7a97aa62b0"
+    },
+    "H060_fixed_sync": {
+      "ref": "6554a5fcfddcd5fe479f829e5db3ed0c4713f708",
+      "path": "results/runs/47682467608/extension-1-read-H060-fixed-sync-279-actual-torque-window-and-stop/output/H060_fixed_sync_signed_path.json",
+      "bytes": 13209,
+      "sha256": "cd8503d43129423f999b8a3c4909136096392604b6ff3111f506c33357819c27"
+    },
+    "formal": {
+      "ref": "a714611c476ffcca7e1d0f1f7e58195666b6e548",
+      "path": "results/source_receipts/contact_H060_fixed_sync_actual_negative_torques_at_115_and_120_4f20805d.json",
+      "bytes": 8123,
+      "sha256": "9febe4f4942be8c56916345a2271deb00a8837a0136b21c29b7ea433ab0b13c3"
+    }
+  }
+}
