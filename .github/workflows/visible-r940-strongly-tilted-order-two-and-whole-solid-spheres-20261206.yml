@@ -1,0 +1,69 @@
+name: Place a complete tilted order-two minimal annulus inside both closed-body ball budgets
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r940-strongly-tilted-order-two-and-whole-solid-spheres-20261206.yml'
+      - 'topics/visible-flex-new-mechanism/computations/search_order_two_true_minimal_bands_over_both_rolling_center_orientations_20261206.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  band:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 35
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      SP: scripts/r940_place_the_strongly_tilted_order_two_minimal_annulus_using_both_interior_center_hulls_and_all_opposed_spheres.py
+      CFG: computations/search_order_two_true_minimal_bands_over_both_rolling_center_orientations_20261206.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_place_the_strongly_tilted_order_two_minimal_annulus_using_both_interior_center_hulls_and_all_opposed_spheres.py
+            /topics/visible-flex-new-mechanism/computations/search_order_two_true_minimal_bands_over_both_rolling_center_orientations_20261206.json
+            /topics/visible-flex-new-mechanism/scripts/r940_position_three_and_four_wave_complete_minimal_bands_by_the_closed_interior_and_exterior_ball_constraints.py
+            /topics/visible-flex-new-mechanism/scripts/r940_test_both_material_orientations_against_the_actual_mandatory_convex_hull_and_opposite_rolling_centers_after_removing_the_remote_shell_support.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_complete_lower_shell_and_fit_the_actual_minimal_return_against_all_asymmetric_support_centers.py
+            /topics/visible-flex-new-mechanism/scripts/r940_place_a_real_complete_minimal_return_between_the_two_moving_hard_openings_and_measure_all_three_sets_of_signed_balls.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_whole_hard_diameter_marked_chord_and_every_signed_cross_pair_of_two_long_tilted_polar_handles.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13'
+      - name: Install the directed arithmetic and numerical libraries
+        run: |
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - name: Restore the certified original hard meridian arrays
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$PROJECT"
+          mkdir -p output/paid
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15964140837/zip" > "$RUNNER_TEMP/previous-lines.zip"
+          echo "54e476ab897de941c18c1a122a16ab97c1779fa5d38450904459dd6cdb6d5cf2  $RUNNER_TEMP/previous-lines.zip" | sha256sum -c -
+          unzip -j "$RUNNER_TEMP/previous-lines.zip" '*directed-hard-read-3.65-True.npz' -d output/paid
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15970668310/zip" > "$RUNNER_TEMP/paid-windows.zip"
+          echo "2753067dea2fde66a5b3e760910ae1b947cbfd019002b06a6d3a680e0f8ec8a5  $RUNNER_TEMP/paid-windows.zip" | sha256sum -c -
+          unzip -j "$RUNNER_TEMP/paid-windows.zip" '*hard.json' -d output/paid
+          test "$(git hash-object 'scripts/r940_certify_the_whole_hard_diameter_marked_chord_and_every_signed_cross_pair_of_two_long_tilted_polar_handles.py')" = 'fc73536e7ac767c05d87626118d7627f23050e01'
+      - name: Test the complete physical pose with interior hulls and opposite spheres
+        run: |
+          cd "$PROJECT"
+          mkdir -p output
+          test "$(git hash-object "$SP")" = "$(python -c 'import json,os; print(json.load(open(os.environ["CFG"]))["source_git_blob"])')"
+          python "$SP" "$CFG" output
+          sha256sum output/continuation.json > output/summary.sha256
+          cat output/summary.sha256
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: tilted-order-two-solid-ball-poses-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ env.PROJECT }}/output
+          retention-days: 7
