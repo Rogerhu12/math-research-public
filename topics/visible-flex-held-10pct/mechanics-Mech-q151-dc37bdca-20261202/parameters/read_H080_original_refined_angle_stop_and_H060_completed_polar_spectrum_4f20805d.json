@@ -1,0 +1,34 @@
+{
+  "H8_fine": {
+    "document": [
+      "parameters/contact_H080_soft_sync_actual70_to90_step2p5_4f20805d.json",
+      "e876fc0f3e0b2f92b66602dbe8807b142e4d804898a33ec2b7c67c5424552642"
+    ],
+    "archive": {
+      "run_id": 47574088671,
+      "job_id": 145843383572,
+      "case": "contact-H080-soft-sync-real-held-70-to90-by-2p5-compare-own-coarse-equilibria",
+      "source_commit": "c55b20ba8781fb9e2a035fe89b0d00f2c8eed030",
+      "archive_id": 15955534377,
+      "archive_name": "q151-extension-47574088671-1-contact-H080-soft-sync-real-held-70-to90-by-2p5-compare-own-coarse-equilibria",
+      "archive_bytes": 5815743,
+      "archive_sha256": "73fe5e91a705c7551aa9dc84a57c18df490b2ce52d13f70ef72f1340480d44d7"
+    }
+  },
+  "H6_polar": {
+    "document": [
+      "results/source_receipts/contact_H060_fixed_free_out45_completed_polar_release_4f20805d.json",
+      "28b1d9a09c40f97810cc7b36536ea34fd1740ea53d947b9ce25a5856f1cf7256"
+    ],
+    "archive": {
+      "run_id": 47579033572,
+      "job_id": 145859045027,
+      "case": "contact-H060-fixed-free-out45-polar-actual-stationary-halfstep480-of4131",
+      "source_commit": "2263f74c1bd13ad645905155b733be204de394b2",
+      "archive_id": 15960870908,
+      "archive_name": "q151-extension-47579033572-1-contact-H060-fixed-free-out45-polar-actual-stationary-halfstep480-of4131",
+      "archive_bytes": 1424318,
+      "archive_sha256": "2de1d84bea099ce6be5a992552a61dd7304aedb63ea3247890a06de5da4221c5"
+    }
+  }
+}
