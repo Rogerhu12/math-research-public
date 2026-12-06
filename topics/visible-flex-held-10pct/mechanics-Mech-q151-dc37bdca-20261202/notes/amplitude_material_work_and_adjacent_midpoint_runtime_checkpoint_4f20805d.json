@@ -1,0 +1,88 @@
+{
+  "parent": {
+    "ref": "002117488143b5b0ec9029c35b4508c83f526914",
+    "path": "notes/amplitude_measured_endpoint_work_and_4035_corrector_checkpoint_4f20805d.json",
+    "bytes": 4821,
+    "sha256": "1dc71190f564f8afb60e6472893e42aeba71ea227d66453a065cb8c93781dee7"
+  },
+  "asof": "2026-12-06T13:38:00Z",
+  "root_main_280": "1b1a7bca6227ef89d97e2a303b9737a6b18a4516",
+  "M13_root_sources": {
+    "actual_work_archive": {
+      "run_id": 47651965168,
+      "job_id": 146089868773,
+      "source_commit": "603c9f3ff4bf1eac5f236bd6e88425f391f771ba",
+      "archive_id": 15988649909,
+      "archive_name": "q151-extension-47651965168-1-a30-K81-M13-added-work-on-actual-M11-well-and-saddle",
+      "archive_bytes": 14363319,
+      "archive_sha256": "9ce342a57fdf89b9abb4437d16918954c3508d3f7a02f38b4c14f96f7b952c4a"
+    },
+    "added_work_request": [
+      "parameters/fold_a30_K81_M13_new_material_work_at_the_measured_M11_well_and_saddle_4f20805d.json",
+      "3e9efc43e2a0b492c610291fee9f17e6614f65ec5e2a2164ffd957c803c13c07"
+    ],
+    "work_report": [
+      "a30_K81_M13_added_work_at_the_actual_M11_well_and_saddle.json",
+      "6021816312b609936ddf4b74d3d54f5c20f18a5a35d9096ee2a2f3bc281bd1d9"
+    ],
+    "operators": {
+      "scripts/fold_a30_K81_M13_actual_roots_from_original_fixed_section_sources_4f20805d.py": "1339f2b4c683411fe178b19c8a4a29db03341482f9f6c809108674e150c9dd05",
+      "scripts/fold_a30_K81_M13_new_material_work_at_the_measured_M11_well_and_saddle_4f20805d.py": "18b58468eec439cff277baa51f86b8f2a215c1613430e200afd58359221ddcd7",
+      "scripts/fold_a30_K81_M13_native_frame_and_retained_M11_material_tangents_4f20805d.py": "d0f42171e260f61f5085d518fbd182d82e204e3d4545f6b2bf24e3952ad29ad3",
+      "scripts/fold_a90_M15_actual_connected_pair_from_measured_material_work_4f20805d.py": "9119165ff45a447ce0f581e80c435f31b3ac4c0eb410ee7e5829786755393d86",
+      "scripts/fold_a90_M15_deformed_section_and_connected_root_trace_4f20805d.py": "305234a002afc070ee99a35a3e475bcaf8ffc34171e32536e4468f280fbe4965",
+      "scripts/fold_a90_M13_original_endpoint_and_middle_sources_4f20805d.py": "69e4b22b2f7b9e6c618850f956332a44495ba1c0b1b947d2614b6fea7d62d1ff"
+    },
+    "native_registration": [
+      "parameters/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d.json",
+      "2135da29e5aaf5592df7668d78ebd1bdf85c566fa1c54cb7cd0aaa51af3f24bc"
+    ]
+  },
+  "added_work": {
+    "receipt": "549cace7ade1b258e70f0ea575a9206a94ff0f94",
+    "result": "results/source_receipts/a30_K81_M13_measured_added_work_at_the_two_connected_M11_endpoints_4f20805d.json",
+    "bytes": 9661,
+    "sha256": "b17491bbdac61bc6094d62725f19964d26a4122ed2e73c44b4f5c9f165b0a41b",
+    "raw_run": 47651965168,
+    "job": 146089868773,
+    "scope": "Four real added-force arrays at M11 equilibria. The connected M13 roots at h=.00365 require the real #272 native matrix and physical coordinate D and L. The branch solver is prepared at ff4aefb3c554cff5aa0d748be7e83f7008a53949."
+  },
+  "read_two_272_archive_draft": "\"\"\"Read the K81 M13 fold and the resumed M13 saddle at the second thickness from their own archives.\"\"\"\nimport argparse\nimport traceback\nfrom copy import copy\nfrom pathlib import Path\n\nimport read_a30_K81_M13_measured_fold_and_native_frame_in_the_same_archive_4f20805d as fold\nimport read_a90_M13_second_wall_saddle_after_its_measured_537_G5_sources_4f20805d as wall\n\n\ndef main():\n    parser=argparse.ArgumentParser()\n    parser.add_argument('--grid-dir',type=Path,required=True)\n    parser.add_argument('--out',type=Path,required=True)\n    parser.add_argument('--registration',required=True)\n    parser.add_argument('--sha256',required=True)\n    a=parser.parse_args()\n    p=fold.signed.read_registered([a.registration,a.sha256])\n    a.out.mkdir(parents=True,exist_ok=True)\n    summary={}\n    for key,reader in (('a30',fold),('a90',wall)):\n        args=copy(a)\n        args.out=a.out/key\n        args.grid_dir=a.grid_dir/key\n        source=p[key]\n        fold.archive.original(Path(reader.__file__),p['readers'][key])\n        try:\n            value=reader.run(args,source)\n            summary[key]=dict(success=True,archive_id=source['archive_id'],status=value.get('status'),\n                source_files=sorted(v.relative_to(args.out).as_posix() for v in args.out.rglob('*.json')))\n        except Exception as exc:\n            summary[key]=dict(success=False,archive_id=source['archive_id'],error=repr(exc),traceback=traceback.format_exc())\n        fold.archive.save(a.out/'measured_fold_and_two_thickness_sources.json',summary)\n    fold.require(all(row['success'] for row in summary.values()),'See the original retained source records')\n\n\nif __name__=='__main__':\n    main()\n",
+  "other_tasks": {
+    "H4_H8_middle": {
+      "ref": "b77b2af55577ba0de0beb2019d225a7b4e54d6b2",
+      "run": 47654926914,
+      "job": 146099086514,
+      "scope": "H4 30 i3 and H8 30 i0. Independent 3009 comparison to accepted 3045 fields."
+    },
+    "H2_60_middle": {
+      "ref": "5e14dc4a4a7a1c00e1b4e089e26db46a30f87dfe",
+      "selection": [
+        0
+      ],
+      "actual_fine_archive": 15990380801,
+      "actual_run": 47648650616,
+      "actual_job": 146079444801,
+      "fine_state": "39b4a62721eaf726aeee66476ed38529f6c4ea3306bcf9288e45f786d517d45b",
+      "middle_surface_change_from_2985_percent": 7.24254068
+    },
+    "H1_low30": {
+      "ref": "05adf55964ba08d741a093ff19a1824fc2fac77a",
+      "job": 146093115092,
+      "scope": "Continue true 4035 iteration120, upper Krylov work 24, original forces and free-C phase constraints."
+    },
+    "H1_zero_i8": {
+      "ref": "6d1b2de99b07194a6993c3cd6a633890cd6e48ce",
+      "run": 47651965168,
+      "job": 146089868811
+    },
+    "root_owned_thick_hulls": {
+      "ref": "ef78f6b51dc0c14ebcd76f9ff785bc4db7b92ff3",
+      "scope": "Retained H4 45/60/90 and H8 60/90 original selected current G3 fields."
+    },
+    "Q0_peer197": {
+      "ref": "197dfb1ee743cf83ff25f2c1847f4fdfac9d84f6",
+      "scope": "H2 295 degree original 4096 material trial recovery. Static review complete."
+    }
+  }
+}
