@@ -23,25 +23,35 @@ def audit(y,G0,rim,tables):
     return obs,(G,n,k,v,val,rays)
 
 class Site:
-    def __init__(self,pack,model,order,idx):
+    def __init__(self,pack,model,order,idx,reference):
         self.idx=idx
         self.x=pack['x'];self.u=pack['u']
         fields=pack['actual'];self.y0=fields[0];self.y=fields[idx]
         xx,uu=np.meshgrid(self.x,self.u,indexing='ij')
         self.B=basis(xx,uu,model);self.shape=self.B.shape[-1],3
         self.space=Space(model,self.x,self.u,order)
-        self.initial=self.space.solve(self.y0)
+        with np.load(reference) as certified:
+            if not np.array_equal(self.x,certified['x']) or not np.array_equal(self.u,certified['u']):
+                raise ArithmeticError('a different material grid was supplied')
+            if not np.array_equal(self.y0,certified['actual_six']):
+                # A preceding physical fit may move the actual reference. Re-read only in this case.
+                self.initial=self.space.solve(self.y0)
+            else:self.initial=dict(U=certified['upper'],L=certified['lower'])
+        self.cache_key=None;self.cached=None
         P=self.y0[:,1:3];self.G0=P@P.swapaxes(1,2)
         h,n=jj.hard(model.c,30,181);self.rim=(spin(h,PH[idx]),spin(n,PH[idx]))
         self.tabs=jj.meridians(model.c,119)
     def run(self,c,energy=True):
+        key=c.tobytes()
+        if energy and key==self.cache_key:return self.cached
         y=self.y+np.einsum('ins,sj->nij',self.B,c);row,geometry=audit(y,self.G0,self.rim,self.tabs)
         if not energy:return y,row,geometry,None
         current=self.space.solve(y);base=self.initial
         # Each eigenvector refers to the entire boundary trace, with both angular phases and both ends.
         fwd,v=branch(current['L'],base['U']);rev,w=branch(base['L'],current['U'])
         row.update(forward=fwd,reverse=rev,dual_slack=float(current['ordering']))
-        return y,row,geometry,(current,v,w)
+        self.cache_key=key;self.cached=(y,row,geometry,(current,v,w))
+        return self.cached
     def direction(self,c,trust):
         y,o,(g,N,k,vr,lam,rays),(data,v,w)=self.run(c);A=[];r=[]
         err=max(o['metric'],1e-8);e=max(o['forward']-1,o['reverse']-1,.002)
@@ -94,7 +104,8 @@ def main(cfg,src,out,idx):
     sites=[]
     for name,q,*_ in LAYOUTS:
         f=next(src.rglob(name+'-assembled-five.npz'))
-        with np.load(f) as pack:sites.append(Site(pack,model,q,idx))
+        reference=next(src.rglob(name+'-true-lobe-harmonic-material-fields.npz'))
+        with np.load(f) as pack:sites.append(Site(pack,model,q,idx,reference))
     c=np.zeros(sites[0].shape);fd=sites[0].finite_check();print('TRUE_SPATIAL_ENERGY_FD',idx,fd,flush=True)
     def read(c):return [s.run(c)[1] for s in sites]
     first=read(c);rows=first;hist=[]
