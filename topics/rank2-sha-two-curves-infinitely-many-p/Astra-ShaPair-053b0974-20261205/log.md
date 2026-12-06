@@ -647,3 +647,8 @@ root全文核19e0bc52，global独立全审通过。root亲读Sardari arXiv1510.0
 ### 2026-12-06 00:52 UTC — 同一signed genus的两颗不同惰性首星
 
 root全文核7abede37，global独审通过。核selftwist+延拓不改原G样本，全部even角色逆Fourier、joint old-level mixing与old qr平方根使conjugation跨norm coset有效。raw CRT不除F_v×；Φ₂=−1/v、integral=1/v、Adj/η/ζ各L-factor给β_v=v/(v+1)²。same R28 augmented usual-Fitting在任有限abelian conductor中的已登记证明已全读；一bad得I⁶足以读T_q²T_r²，故first×first原mixed估值至少ceil(a/2)。圆柱零盒已CAS推b00bd44e406dd79bcfcf53c6ad70fb3dd065af5b，竞争两次均重读main后成功，规则未变。
+
+
+### 2026-12-06 00:53 UTC — 原fixed-S整ideal及raised-parent反项
+
+root全文核15555b2b，global全文独核通过；root亲读CST已刊ANT8(2014)§3A printed2555–2556的Tunnell–Saito Hom≤1与绝对收敛toric pairing生成，JL printed52–56此前已核。非纯tensor逐factor rank1、B₀₀已定常数、finite support Laurent的dense primitive校准、全cofinal ordinary限及Gauss μ下降整性逐项核。原ideal结论含任长words但不声称multiplier map对非交换word乘法。split remote unit average的apartment/branch递推及inert log*augmentation恒等式都保原角色。前项two-inert native内容已CAS推a8e12a03936a956669b6da173d734a92094a882d（一次main竞争后重读成功），两项self/cylinder #85评7448715274。

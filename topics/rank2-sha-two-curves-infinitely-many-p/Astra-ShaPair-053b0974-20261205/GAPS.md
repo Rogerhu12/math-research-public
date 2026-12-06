@@ -445,3 +445,8 @@ X_d=C/e_d V_d是全层全site恒等式，原P_d符号平方和ordinary parent均
 ### 两惰性首星仍须原scalar非零
 
 两个不同惰性辅助可返回原norm component且给两个独立ℓ方向；单星恒零、重复同q不是两个CRT方向。norm理想只在正确截断消去，未把disc622未知Γ当disc3已知单位。
+
+
+### 全fixed-S ideal与raised evaluation不同
+
+局部rank-one相对functional只除固定正B₀₀，不除global period；uniform整性用每个实际series的μ而非声称全部word的代数Laurent系数同有界分母。任意raised向量非zero与原toric functional非zero仍是不同命题；精确missing-character及modℓ投影反项已写出。

@@ -37,6 +37,8 @@
 
 - R100：同一signed W在fixed cofinal J|j成为disc3有限Brandt函数，保Gauss phases、全部tame与b_p；actual good谱为q−1+χ_D(q)(α²+barα²)。old period character=τ_D|K¹，每local中心−1均+1，fixed central-trivial lift的谱为AI_K(ψ₁τ_D)的rational quadratic twists。新remote unary传输与derived E_q逐term分离old genus，完整signed平均只留λ₀=τ_D⁻¹χ₁₃₇N，精确等b_pφ(p^j)乘单一fixed F₀环类period。含所有even tame与inflated character，parent不丢。两个Hecke因子恰原137/219；−311 donor未混入，原principal跨p非消失仍缺。共享study ℓ的任多split辅助给多变量w² identity模norm ideals，保原usual Fitting与混合二/三深界。两个不同惰性首星也已接成同一λ₀ Gaussian表、两零marginals与原oriented square；任一bad迫first×first mixed矩有ℓ^ceil(a/2)，但真实mixed unit供给仍缺。
 
+- R100全fixed-S translates：保原λ₀与完整ordinary父层后，全部任长非交换words的实际整measure恰生成原(M137♯M219) ideal；无T-pole。raised parent非零可全在新s-unit角色，inert首星norm/log再投影也可全杀；此路不能凭换向量降低原阶。
+
 ## 当前路线与未付处
 
 R64原single/double支持及R86–94给固定p的usual有限双向判据；需无穷moving p排除两原principal M′同时消失。共同AP上的1244U_q全角张量、完整负母principal及trace-zero X都是原接口，尚无独立水平非零下界。
@@ -49,7 +51,7 @@ R64原single/double支持及R86–94给固定p的usual有限双向判据；需�
 
 最近已确认public actual pull读5beb0717，根/题面未变；00:45:09 private实际pull读16182ab3、私根未变。公库新pull先遇满盘，清除本会已核干净可再建私库副本后重试；随后执行端离线、原生receipt不可恢复。00:48确认远端尚无本结论，改用main compare-and-swap保同一已审内容；API读点不冒称actual pull，恢复后补实际同步。
 
-- public_read_commit: 5361868a36081938bae5b7e52664f199475bab17
+- public_read_commit: 68b8fb04a5591b43c9eb50635006e2eaae12f9d2
 - private_read_commit: 16182ab3518598b9f0031b13f83dbcc8c6daf35f
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

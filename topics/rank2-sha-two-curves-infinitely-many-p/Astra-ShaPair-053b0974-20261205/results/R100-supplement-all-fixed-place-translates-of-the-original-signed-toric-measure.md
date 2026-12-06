@@ -1,0 +1,72 @@
+# The integral ideal of all fixed-place right translates of the original signed toric measure
+
+Let $F_0$ be the algebraic Brandt vector of the R100 single-genus theorem in the discriminant-three transfer of $\Pi_0=\mathrm{AI}_{\mathbf Q(i)}(\psi_1\tau_{137\cdot219})$, with central character one. Keep its original character $\lambda_0=\tau_{137\cdot219}^{-1}(\chi_{137}\circ N)$, both CM labels, and the $X=\bar\pi$ convention. Fix a finite set $S$ of rational finite places containing the old data and a finite family of rational or finite-adelic right translates. We allow every finite word in these translations and their inverses. More generally the assertion below permits every $F=R(g)F_0$, $g\in\prod_{s\in S} B^\times(\mathbf Q_s)$. At unlisted finite places the shared spherical vector is unchanged. A rational translate has this description on $F_0$, and any word in finitely many rational translates has a common such $S$, since all of them are integral spherical transformations outside it. The archimedean definite weight-two representation is trivial here after the central normalization.
+
+For every sufficiently large Gaussian split study prime $p$ outside a finite set depending only on $S$ and the fixed old data, form the complete $\lambda_0$-projected toric principal measure $\mathcal M_{F,p}$ via the full $p$-star and ordinary parent stabilization described below. In one coefficient ring $\Lambda_p=\mathcal O[[\Gamma_p]]$, with the original constants and all fixed algebraic Brandt values accommodated, one has
+$$
+ (\mathcal M_{R(g)F_0,p}:g\in\prod_{s\in S}B^\times(\mathbf Q_s))
+ =
+ (\mathcal M_{F_0,p})
+ =
+ (M_{137}((1+T)^{-1}-1)\,M_{219}(T)).
+ \tag{1}
+$$
+The same equality holds with the finite-word orbit of any chosen generators, including the empty word. For an individual fixed $F$ there is a Laurent polynomial $L_F$ over a number field, independent of the study prime, in the unramified values at the split places of $S$, such that
+$$
+ \mathcal M_{F,p}=L_F([\gamma_{s,p}]:s\in S\text{ split})\,\mathcal M_{F_0,p}.
+ \tag{2}
+$$
+Here $\gamma_{s,p}$ is the projection to $1+p\mathbf Z_p$ of the ideal character coordinate of a fixed Gaussian prime above $s$, with the R100 torus character $\chi(u_2/u_1)$; choosing the other prime replaces that variable by its inverse throughout. The fixed old finite characters are already included in $L_F$. For any given $F$ the coefficients of $L_F$ have only finitely many denominator primes. The uniform assertion in (1) is about its actual specializations in (2) even for words of unbounded length. In particular the original double-bad fourth-order condition applies simultaneously to every member of this family.
+
+## Relative signed toric functionals
+
+The given vector, its translates and their sums lie in one irreducible automorphic representation. Enlarge $S$ to include every nonspherical vector factor and expand at $S$ into finite sums of pure tensors. At a fixed finite-order study character $\chi$, freeze the other places, including the actual $p$-test of depth $j$. The resulting global period, regarded as a linear form in the tensor at $S$, is equivariant for the corresponding local torus characters. The product of their local Hom spaces has dimension at most one by toric multiplicity one. This is the Tunnell–Saito statement as formulated in Cai–Shu–Tian, *Explicit Gross–Zagier and Waldspurger formulae*, ANT 8 (2014), §3, printed p. 2555, [published text](https://msp.org/ant/2014/8-10/ant-v8-n10-p05-p.pdf). At a split torus the rank-one functional in this tempered principal-series model is also the unitary Kirillov Mellin integral used in the oriented-square supplement. One can apply uniqueness one tensor factor at a time; no claim of purity of the old vector is required.
+
+Use the polarized normalized local pairing $B(F,F';X)$ of that supplement, without the external $C_0^2$, on the compact unitary torus of old variables $X_s$. At an inert or ramified old place the moving component of a principal study character is trivial: an inert uniformizer is rational, and at the ramified Gaussian prime its conjugate ratio is a Gaussian unit. At a split place the Whittaker Mellin integral divided by the corresponding local $L$-factor is Laurent in $X_s$. The unitary Kirillov product for the two vectors gives the two such factors with $X_s$ and $X_s^{-1}$. This follows from Jacquet–Langlands, *Automorphic Forms on GL(2)*, Ch. I §3, Prop. 3.5 and the ensuing Whittaker calculation, printed pp. 52–56, as spelled out in the oriented-square proof. The assertion holds for every translate, including those with Mellin integral zero. Adjoining good spherical places to $S$ does not change $B(F_0,F_0;X)$, since their normalized spherical factor is one. In particular
+$$
+             B(F_0,F_0;X)=4\sqrt{k_{137}k_{219}}>0
+$$
+everywhere on the compact old torus. A fixed scaling of $F_0$ scales this calibration by its squared absolute value. The actual relative functional is
+$$
+                 L_F(X)= B(F,F_0;X)/B(F_0,F_0;X).
+ \tag{3}
+$$
+Indeed the local pairing is proportional to $\mathcal L_S(F)\overline{\mathcal L_S(F_0)}$ by the rank-one statement and normalization; the denominator is nonzero. Thus the signed probability periods obey $\mathcal P_{j,\chi}(F)=L_F(X_\chi)\mathcal P_{j,\chi}(F_0)$, even if the whole global functional at this $(j,\chi)$ is zero. The global central value is never divided out. Zeros of the numerator can raise the order. Formula (3) excludes any extra pole at the trivial character.
+
+For algebraicity, fix one good study prime outside $S$. The sufficiently high primitive principal characters give nonzero original periods by the R43 full-toric-measure supplement and the oriented-square proof (the ordinary principal factors have $\mu=0$). On cofinal depths one may take primitive characters at the cofinal level itself. Their tuples $X_\chi$ are dense on the compact unitary torus: distinct Gaussian prime ratios have distinct valuation vectors, and the average of each nonconstant Laurent monomial over the primitive characters tends to zero by Ramanujan orthogonality. This remains true along cofinal multiples. Select finitely many tuples giving an invertible evaluation matrix for the finite monomial support of (3). The measured ratios at these points are ratios of finite probability sums of algebraic Brandt values and finite character values. The evaluation matrix is algebraic, hence the coefficients are algebraic, in a fixed finite extension for the given vector. No assertion that the relative functional has a unit value at $X=(1,\ldots,1)$ is needed.
+
+## From the complete ordinary cells to the integral ideal
+
+At each cofinal $J\mid j$, integrate $F$ with the full old $\lambda_0$-character over all the old unit components, including the newly nonspherical places. At $p$ keep the original complete class $c\bmod p^j$ with its marked off-apartment vertex and multiply by the same $b_p=C_0c_{137,p,j}c_{219,p,j}$. Sum the resulting table over the entire $\Delta=\mu_{p-1}$ in each principal cell $x=\log_{1+p}\langle c\rangle\bmod p^{j-1}$; use summation, without a factor $1/(p-1)$. Denote its group-ring table by $w^F_j$. Class number one and the R100 probability convention give $w^F_j(\chi)=b_p\varphi(p^j)\,\mathcal P_{j,\chi}(F)$ for every character of this principal group, including all imprimitive characters and the trivial character. The old unit average can be made on the product before quotienting by diagonal $\mu_4$. In particular for $F_0$ this is the actual R99–R100 signed principal table, with both tame square classes. Equation (3) and injectivity of characteristic-zero finite Fourier evaluation imply
+$$
+         w^F_j=L_F([\gamma_{s,p}]_j)\,w^{F_0}_j
+ \tag{4}
+$$
+as group rings at each cofinal level, using projection of the unit to that level. This argument introduces no Fourier division into either integral lattice. It applies as well to the physical angular quotient tested by all characters trivial on $\langle i\rangle$, keeping their tame values explicitly in the $X_s$; (1) uses its further principal pushforward. Characters nontrivial on the Gaussian fourth roots can change the ramified old uniformizer character and are not assumed to have this calibration.
+
+Write $\Pr$ for projection from a deeper group ring and $\mathrm{Inf}$ for the unaveraged inflation. At each $j\ge2$ the actual ordinary level-$j$ normalization is
+$$
+ \mathcal M_{F,p,j}=
+ \frac{\bar\pi-\epsilon\pi}{C_0\bar\pi^{\,j+1}}
+ \lim_{\substack{m\to\infty\\J\mid j+m}}\bar\pi^{-m}\Pr^m w^F_{j+m},
+ \qquad
+ \epsilon=\chi_{137\cdot219}(p).
+$$
+For $F_0$ this limit is the R100 two-root recurrence and equals exactly
+$(\bar\pi w_j-\epsilon\,\mathrm{Inf}\,w_{j-1})/(C_0\bar\pi^{j+1})$, the principal sum of the R99 unit-cell correlation. Its push to $j=1$ is the original total mass. For $F$ the limit exists by (4), since the relative group-ring multiplier projects compatibly at every depth and is constant on projection to $j$. Its lowest level is likewise obtained by projecting from $j=2$. This proves (2) for the bounded measures with their complete ordinary parents, rather than inferring an identity only from ramified primitive values.
+
+To see uniform integrality at all $g$ supported in the fixed $S$, scale $F_0$ once to be integral in the finite Brandt model. Every right translate takes values in that same finite set. The finite unit quotients in the old Haar average have order supported on primes dividing $\prod_{s\in S}s(s^2-1)$, up to a fixed old constant: the reduction group of units has residue-field size $s$ or $s^2$, and all successive unit quotients are $s$-groups. This remains true as the invariance level grows with $g$. The original phases and $b_p/C_0$ are study-units for every sufficiently large original split $p$ by R87/R99. Such $p$, away from these fixed divisor primes, gives integral tables, limits and full measures for every word. The target $\mathcal M_{F_0,p}$ has $\mu=0$, since R43's full original toric measure identifies $\mu(F_d)=2\mu(M_d)$ and the published ordinary comparison gives $\mu(F_d)=0$ for each row. This conclusion persists after any finite extension of coefficient DVRs. The specialization of $L_F$ in (2) is a bounded series with a possible fixed denominator for this $F$. Additivity of the Gauss valuation under products implies from (2) that its valuation is nonnegative, since the output is integral and the original input has valuation zero. Thus it is integral at this very $p$ for every $g$, even when the individual interpolation bound on the coefficients of $L_F$ did not give a uniform exclusion. If a larger scalar extension was used to prove (2), its multiplier descends to the coefficient fraction field of the two series by formal division after their initial powers of $T$, and integrality descends coefficientwise. Together with the identity translate this proves (1).
+
+Fixed rational conjugation of the embedded Gaussian torus, with the character and the translated test point transported, amounts to a right translate by rational left invariance. All $K$-embeddings into $B$ are rationally conjugate (Skolem–Noether). This covers any fixed finite family of such conjugations acting on the same marked toric cycle. The map $F\mapsto L_F$ is linear. Equation (1) requires no multiplicativity of this map on the noncommuting word algebra.
+
+## The extra component of a raised parent
+
+At a new fixed good split place $s$, the complete unramified toric average of a translated spherical vector has an explicit finite Laurent multiplier. Normalize its value at the standard vertex to one and write $z$ for its full local translation eigenvalue. On the split apartment the values are $z^k$. At the first off-apartment neighbor the multiplier is $(a_s-z-z^{-1})/(s-1)$; subsequently $s b_{h+1}=a_s b_h-b_{h-1}$ on each branch. These formulas follow from the full $s+1$ neighbor sum and transitivity of the compact split torus on the branches about a fixed apartment vertex. Thus the only possible new rational denominator primes here divide $s(s-1)$, regardless of the distance.
+
+For two varying inert first stars $q,r$ with $\ell\mid q+1,r+1$, let $H=D_qD_rF_\lambda\bmod\ell$ be the actual double weighted first-neighbor vector; $H(1)$ is the original mixed coefficient. A raised parent $H(x_s)$ with $x_s$ supported at a remote fixed good split $s$ has as its complete original torus contribution the average over $T_s(\mathbf Z_s)$ of $H(t_s x_s)$. The value itself is the sum of this term and the other Fourier components on the finite $s$-unit orbit. Their orders divide $(s-1)s^{h-1}$ at distance $h>0$. When $\ell\nmid s(s-1)$ the normalized projectors are integral. A nontrivial component is a genuinely ramified $s$-unit character, prime to $\ell$, and changes the residual toric character. For clarity, if $H(1)=0$, then its compact $s$-unit average vanishes at every $x_s$: a Gaussian generator of a prime above $s$ moves an apartment vertex to the next, acts at the old units by the fixed character, and reindexes each inert star by a unit. Modulo $\ell$ that reindexing changes the logarithms by constants whose terms vanish by the zero marginals. Thus all apartment values are zero; the displayed spherical recursion gives zero on all unit averages. If a nonzero parent is reached on this fixed-place tree, its nonzero value then necessarily involves at least one of those nontrivial $s$-components.
+
+There is also an exact obstruction on the inert first sphere itself. Map $\mathbf F_\ell[U_q]$ to the translated vector module by $[a]\mapsto R(t_q(a)g_q)v_q$ (or apply it on the actual global vector with the other legs fixed). Its norm element $N_q$ maps to zero by $a_q=0$. Put $D=\sum_a\mathrm{ind}(a)[a]$, with augmentation zero, and write $kD$ for any permutation of its coefficients induced by $\mathrm{GL}_2(\mathbf Z_q)$ on the first sphere. In the regular torus group ring,
+$$
+ D y=\operatorname{aug}(y)D-\left(\sum_b\mathrm{ind}(b)y_b\right)N_q.
+$$
+Consequently both the unweighted toric sum and a further first-logarithm toric sum annihilate the image of $kD$, for every $k$, even when the raised vector is nonzero. Dividing by $q+1$ is not an integral toric projection at the study prime. These two computations locate the finite-character and denominator terms incurred in using a nonzero raised parent to infer nonzero principal order. No unconditional low-order nonvanishing of the original measure follows from (1).

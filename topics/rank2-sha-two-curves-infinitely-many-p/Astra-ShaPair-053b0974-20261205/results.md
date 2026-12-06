@@ -467,3 +467,8 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 ### R100 补充：原signed genus上的两颗不同惰性首星
 
 完整证明：[two inert first stars](results/R100-supplement-two-inert-first-stars-on-the-signed-genus.md)。同一disc3 F₀先取χ_K norm-selftwist的+延拓，单惰星离开支撑、两惰星返回；q,r≡−1 mod深old M的原λ₀表Z(a,b)取固定Gaussian alphabet，每行每列严格和0。以全even split Fourier和cofinal mixing把原反射延至norm-one全类，再用norm qr与old sqrt(qr)传至两惰星，得到barZ=v₀Z(δ_q/a,δ_r/b)。raw R28完整(O/v)×计数保−4N，无除v−1；local β_v=v/(v+1)²逐项算定，原z²与A137♯A219的差精确在(N_q,N_r)。若ℓ^a|q+1,r+1，则任一原usual primary无限已迫真正first×first mixed矩整除ℓ^ceil(a/2)；mixed unit会同时证两条finite。不同disc622 Kummer localization的未知Γ没有移作该scalar unit，仍缺无限study非零。
+
+
+### R100 补充：全部固定地点平移恰生成原principal ideal
+
+完整证明：[all fixed-place translates](results/R100-supplement-all-fixed-place-translates-of-the-original-signed-toric-measure.md)。固定有限S后，对任意S-supported right translate（含任长非交换word），完整原λ₀普通toric measure均为原M137♯M219乘一个无T-pole的old Laurent multiplier；全部实际整specialization生成的ideal恰为原ideal。Tunnell–Saito局部Hom≤1与已校准正的B₀₀常数给相对functional，未除可能为0的global L；密度只用于代数系数校准，cofinal投影极限保全部imprimitive parents。固定S的Haar分母支持及原μ=0给所有word统一整性。raised parent在原remote split-unit平均中若identity为0则处处0，非零值必含额外prime-to-ℓ角色；inert首星的norm和再一次log投影也精确杀掉所有kD。任意非零raised function不直接给原混合矩单位。

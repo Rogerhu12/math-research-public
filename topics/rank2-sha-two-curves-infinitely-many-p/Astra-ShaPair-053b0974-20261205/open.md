@@ -572,3 +572,8 @@ canonical相位、每个retained Euler、cyclic odd quotient和identity反射已
 ### 真双惰星的一阶乘一阶供给
 
 原single genus、norm coset、old角色、反射相位和inert local normalization现已接好，目标可直接取同一Z表的first×first mixed矩。需对任有限S外study ℓ给真实单位/浅赋值；任意raised parent、Petersson平均或disc622的Chebotarev determinant不代替此数。
+
+
+### 固定有限地点所有words的范围已闭合
+
+不再搜索仅靠同一λ₀ test vector的fixed-S right translate或任长非交换word来降低原principal阶：其整ideal已证明恰为原ideal。若使用raised parent，必须明确证明原unit-character投影本身非零，不能把额外s角色或需除q+1的非整投影算入。继续实际移动study的原对角Y/原混合矩或不同有效全局输入。
