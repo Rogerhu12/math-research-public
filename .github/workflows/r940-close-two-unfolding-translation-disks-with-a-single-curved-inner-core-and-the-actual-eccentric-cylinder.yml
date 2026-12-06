@@ -1,0 +1,43 @@
+name: Close the two actual unfolding translation disks around one thick U-shaped core
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-close-two-unfolding-translation-disks-with-a-single-curved-inner-core-and-the-actual-eccentric-cylinder.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sweep:
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        include:
+          - { id: 0, lam: 1.0, bend: 2.16, power: 0 }
+          - { id: 1, lam: 1.0, bend: 2.43, power: 0 }
+          - { id: 2, lam: 1.0, bend: 2.72, power: 0 }
+          - { id: 3, lam: 1.0, bend: 2.43, power: 1 }
+          - { id: 4, lam: .51, bend: 2.43, power: 1 }
+          - { id: 5, lam: .02, bend: 2.43, power: 1 }
+    runs-on: ubuntu-latest
+    timeout-minutes: 38
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build and price each actual whole body at its fixed material time
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3868ec934243fe548f2e7376c4baa38bc3152cb4/topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_finitely_unfolding_translation_disks_to_their_eccentric_cylinder_by_two_curved_core_tubes_and_test_the_whole_skin.py" -o solve.py
+          test "$(git hash-object solve.py)" = "c3b07539e05edef3fb3e053e3e7337a4830e4f7c"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3868ec934243fe548f2e7376c4baa38bc3152cb4/topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_flat_outer_annulus_and_four_planar_open_seats_on_a_finitely_bending_mixed_curvature_translation_disk.py" -o body.py
+          test "$(git hash-object body.py)" = "c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy scipy scikit-image
+          python -u solve.py ${{ matrix.lam }} ${{ matrix.bend }} ${{ matrix.power }} output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-eccentric-u-core-and-three-translation-times-${{ matrix.id }}
+          path: output
+          retention-days: 45
