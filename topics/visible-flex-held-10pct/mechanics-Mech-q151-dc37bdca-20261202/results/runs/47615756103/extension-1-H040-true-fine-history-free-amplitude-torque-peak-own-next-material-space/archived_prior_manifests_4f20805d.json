@@ -1,0 +1,8 @@
+{
+  "source_commit": "ff70d56fae0a01d00d83515371d33fd8988038a7",
+  "retained_current_manifest": "results/runs/47615756103/extension-1-H040-true-fine-history-free-amplitude-torque-peak-own-next-material-space/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2790,
+  "tracked_directory_before_bytes": 199962837,
+  "registry_sha256": "d4e18174304c6aa92bd161e974958104e6b5e184d70bb70c9d88008f40f7827c"
+}
