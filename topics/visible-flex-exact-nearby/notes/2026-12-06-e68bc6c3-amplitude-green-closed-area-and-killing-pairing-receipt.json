@@ -1,0 +1,37 @@
+{
+  "runtime": "V8",
+  "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "mass": {
+    "scope": "true closed augmented root, abs(kappa)<=.0001, scalar and metric jet norm<=.00001",
+    "realCutRadiusFloor": 2.1021,
+    "distinctCentralMidpoints": 280,
+    "annularWSquaredIntegralUpper": 6.280220343026818,
+    "capGammaAreaUpperPerTwoPi": 0.00005122291617919151,
+    "totalAreaLowerPerTwoPi": 1.9996000252021655,
+    "excessLowerPerTwoPi": 1.4638460070257986,
+    "quantile": 0.465,
+    "unscaledBulkPerTwoPi": 0.7071380442261358,
+    "normalizedBulkPerTwoPi": 1.4139013052888318,
+    "lowerAtTenths": [
+      0.2945473493242221,
+      0.4343742876617572,
+      0.5545549747116767,
+      0.6443984031788952,
+      0.6956845238494768,
+      0.7063287414240649,
+      0.6833995724209676,
+      0.6220130304206939,
+      0.5158155050430298,
+      0.3501122025275645,
+      0.1166806769368039
+    ]
+  },
+  "killing": {
+    "annularRootAreaUpperPerTwoPi": 2.000400134841687,
+    "KUpper": 1.0002000274018772,
+    "normConversion": 1.5890165360211317,
+    "localizedEnergyPerTwoPiPerCoordinateSupSquared": 5.145722296351347,
+    "cutoffDivergenceL1PerTwoPiPerCoordinateSup": 4.537558328062091,
+    "profilePairingChangePerTwoPiPerCoordinateSup": 0.001243376151210627
+  }
+}
