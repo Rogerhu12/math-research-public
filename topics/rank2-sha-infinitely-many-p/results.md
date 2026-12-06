@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1216（已证明，中间结果）**　[原单孔留数的整坐标读数](results/R1216-an-integral-coordinate-formula-for-the-original-single-puncture-residue.md)。真实 $\Omega=(\sum a_nx^n+y\sum b_nx^n)\omega$ 的留数恰为 $\sum a_{3m}(-289)^m(1/3)_m/(5/6)_m$；分裂好素数处所有权整，估值由逐位区间精确给出，模 $p$ 有有限递归。未将单项非零当作总和非零。
+
 - **R1215（已证明，中间结果）**　[原微分逐超奇异留数全零与固定模参数推前](results/R1215-vanishing-supersingular-residues-and-fixed-proper-pushforward.md)。普通投影及残留空间有限阶U作用给全部实际留数零；先将(U−β)前的微分也提升至proper再推前，得到固定φ上的精确D_p系数。与全纯微分的Frobenius变换配对恒零，指定系数须由第二类η读取。尚未给无穷p非零。
 
 ## 前会话新增结论（Astra-rank2-Sha-68e7525a-20261206）

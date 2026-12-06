@@ -177,3 +177,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 [R1215](results/R1215-vanishing-supersingular-residues-and-fixed-proper-pushforward.md) 证明原 $\theta_p$ 在每个超奇异环均无留数，并由固定 $\phi$ 得
 $\phi_*\vartheta_p=12\alpha^3(\alpha^b-1)(1-\beta/\alpha)(\deg\phi/c)D_p[\omega]$。
 真正需要的是固定第二类配对 $\langle\phi^*\eta,\vartheta_p\rangle$ 的跨素数非零；与全纯 $\omega$ 的配对恒零，不能用只见 Hodge 商的公式替代它。$\vartheta_p$ 仍随 $p$ 变化。继续把真实 $\Omega_p$ 写为仿射 dagger 坐标并计算该泛函；同时查实际七邻旧/新标记能否提供非零的固定对数来源。
+
+
+## R1216 后的实际坐标问题
+
+[R1216](results/R1216-an-integral-coordinate-formula-for-the-original-single-puncture-residue.md) 已给原 $\Omega_p$ 的完整 residue 泛函、分裂处所有权的整性、精确估值与递归。待付的是同一真实系数 $a_{3m,p}$ 的计算/结构以及加权总和在无穷 $p$ 非零；有一个非零系数、非零权的正计数、或无尾界的截断均不足。此坐标式可与 R1215 的固定 proper 配对结合，但不把随 $p$ 变的输入改成固定代数微分。
