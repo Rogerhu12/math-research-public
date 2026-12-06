@@ -6,10 +6,10 @@ d_1(t,s)=\langle (C_{g_{t,s}}[Q_*]-C_*)\cos2\theta\rangle.
 $$
 The side comparisons hold throughout the larger closed rectangle
 $$
- d_1(t,-1)>.0002138075052200,\qquad
- d_1(t,1)<-.00000795318948455,\qquad 6/32\le t\le24/32 .
+ d_1(t,-1)>.0001859814331800,\qquad
+ d_1(t,1)<-.00000795318948455,\qquad 4/32\le t\le27/32 .
 $$
-For every fixed $\xi\in[-.00000795318948455,.0002138075052200]$, the set $d_1=\xi$ has a compact connected subset meeting both fixed-frequency ends of this rectangle. In particular one genuine zero continuum projects onto the entire frequency interval of length $9/16$. The earlier rectangle $[7/32,23/32]$ retains the stronger early-side price $.0002215970633244$. On the earlier rectangle $1/4\le t\le21/32$ the early-side bound remains $d_1(t,-1)>.0002291906043653$. Its members share the R422 meridian-length and positive-cap shape bounds $1.658139$ and $7.27$. On $11/32\le t\le19/32$ the lower bound $d_1(t,-1)>.0002437114820565$ holds. On $11/32\le t\le9/16$ the stronger lower bound $d_1(t,-1)>.0002446659964000$ holds. On $3/8\le t\le9/16$ the early-side bound is $d_1(t,-1)>.0002470514001148$. On $3/8\le t\le17/32$ the early-side bound sharpens to $d_1(t,-1)>.0002478488642528$. The previously established sharper lower bound $d_1(t,-1)>.00025102806572$ still holds on $7/16\le t\le1/2$.
+For every fixed $\xi\in[-.00000795318948455,.0001859814331800]$, the set $d_1=\xi$ has a compact connected subset meeting both fixed-frequency ends of this rectangle. In particular one genuine zero continuum projects onto the entire frequency interval of length $23/32$. The previous rectangle $[6/32,24/32]$ retains the stronger early-side price $.0002138075052200$. The earlier rectangle $[7/32,23/32]$ retains the stronger early-side price $.0002215970633244$. On the earlier rectangle $1/4\le t\le21/32$ the early-side bound remains $d_1(t,-1)>.0002291906043653$. Its members share the R422 meridian-length and positive-cap shape bounds $1.658139$ and $7.27$. On $11/32\le t\le19/32$ the lower bound $d_1(t,-1)>.0002437114820565$ holds. On $11/32\le t\le9/16$ the stronger lower bound $d_1(t,-1)>.0002446659964000$ holds. On $3/8\le t\le9/16$ the early-side bound is $d_1(t,-1)>.0002470514001148$. On $3/8\le t\le17/32$ the early-side bound sharpens to $d_1(t,-1)>.0002478488642528$. The previously established sharper lower bound $d_1(t,-1)>.00025102806572$ still holds on $7/16\le t\le1/2$.
 
 On the low-frequency face $d_1(0,s)<-.0000008829698266$ for the entire outer quarter $3/4\le s\le1$, with $d_1(0,s)<-.0000533077108582$ for $7/8\le s\le1$ and $d_1(0,s)>.0000277771063864$ for $-1\le s\le-3/4$. On the high-frequency face $d_1(1,s)>.0000074298973955$ for $-1\le s\le-3/4$, while $d_1(1,s)<-.0000269912764022$ for $3/4\le s\le1$. On the late material side $d_1(t,1)<-.0000416694577975$ for $31/32\le t\le1$. All signs use the same complete input.
 
@@ -82,5 +82,21 @@ On the previously uncovered frequency cell $j=6$, the [early](../notes/2026-12-0
 On the material high end $t=1$, the [new root join](../notes/2026-12-06-e68bc6c3-matching-horizontal-faces/revised-root-job-145968916770.json) gives $d_2<-.00000269787876588$ on $[-1/8,-1/16]$. The smaller of the four net crossing surpluses is above $.00088895218$ times $10^{-6}$. It uses the archived signed annulus and sphere with the genuine changed characteristic pressures $P\pm(.0000855-.00042y)$. Together with the preceding result and R458 this proves $d_2<-.00000269787876588$ on $[-3/16,0]$. A further [two halves](../notes/2026-12-06-e68bc6c3-matching-horizontal-faces/revised-root-job-145968916764.json) give $d_2<-.00000265260260999$ throughout $[1/16,1/8]$, with all four net surpluses above $.04988866$ times $10^{-6}$.
 
 The [next high-frequency characteristic join](../notes/2026-12-06-e68bc6c3-matching-horizontal-faces/revised-root-job-145968916763.json) pays the intervening $[0,1/16]$ with $d_2<-.00000266378862607$ and all four net crossings above $.05034836$ times $10^{-6}$. Hence $d_2(1,s)<-.00000265260260999$ throughout the single interval $[-3/16,1/8]$. At $t=0$ the [changed wide pressure](../notes/2026-12-06-e68bc6c3-matching-horizontal-faces/revised-root-job-145968916750.json) is $P\pm(.0000825-.00043y)$ on $[3/16,5/16]$. The two genuine characteristics on each closed half join its fixed paid annulus and regular pole, with all four net crossings above $.42981214$ times $10^{-6}$. Here $d_2>.00000087662719717$. Combined with the earlier signs, $d_2(0,s)>.00000087662719717$ throughout $[-1/8,5/16]$.
+
+## Extension through five additional frequency cells
+
+The following are strict lower bounds in units of $10^{-6}$. Each linked record contains both closed halves, their actual shooting enclosures, signed root crossings, genuine polar and annular costs, and net scalar surpluses. The frequency interval of cell $j$ is $[j/32,(j+1)/32]$. The final column is a common lower bound for all eight signed net surpluses of that row.
+
+| $j$ | $d_1(t,-1)$ | $-d_1(t,1)$ | Net surplus |
+|---:|---:|---:|---:|
+| 4 | [194.2485447404](../notes/2026-12-06-e68bc6c3-matching-full-sides/edge-job-145973457543.json) | [50.4341720923](../notes/2026-12-06-e68bc6c3-matching-full-sides/edge-job-145973457562.json) | 1.20365 |
+| 5 | [204.5566793771](../notes/2026-12-06-e68bc6c3-matching-full-sides/edge-job-145966367914.json) | [41.7364515876](../notes/2026-12-06-e68bc6c3-matching-full-sides/edge-job-145966368062.json) | 1.90131 |
+| 24 | [205.4357316548](../notes/2026-12-06-e68bc6c3-matching-full-sides/edge-job-145966367931.json) | [49.2100031303](../notes/2026-12-06-e68bc6c3-matching-full-sides/edge-job-145966367962.json) | 1.30541 |
+| 25 | [196.1152081431](../notes/2026-12-06-e68bc6c3-matching-full-sides/edge-job-145973457541.json) | [58.0075368214](../notes/2026-12-06-e68bc6c3-matching-full-sides/edge-job-145973457545.json) | .979959 |
+| 26 | [185.9814331800](../notes/2026-12-06-e68bc6c3-matching-full-sides/edge-job-145973457596.json) | [67.6163290292](../notes/2026-12-06-e68bc6c3-matching-full-sides/edge-job-145973457577.json) | .767166 |
+
+Applying the R467 planar crossing lemma once on the enlarged rectangle gives the first display. The [late side](../notes/2026-12-06-e68bc6c3-matching-full-sides/edge-job-145973457556.json) of $j=3$ also has $-d_1>60.1746679064\cdot10^{-6}$, but the early side of that cell has yet to join both circles. It is excluded from the claimed connected projection.
+
+At $t=0$ the [changed pressure roots](../notes/2026-12-06-e68bc6c3-matching-horizontal-faces/revised-root-job-145974544038.json) for cell 12 use $P\pm(.0000815-.000335y)$ and bind the prior strict polar and signed angular comparisons. All four actual overlap surpluses exceed $.65294393\cdot10^{-6}$. The result is $d_2>.2070464187639\cdot10^{-6}$ on $[-1/4,-1/8]$. Together with the existing comparisons, this holds at every point of $[-1/4,5/16]$ on the same low-frequency face.
 
 A simultaneous zero for the second and fourth material cosines still needs a fourth-moment sign crossing on one genuine zero continuum or an equivalent two-row boundary degree. Matching the complete circular function includes the higher rows.
