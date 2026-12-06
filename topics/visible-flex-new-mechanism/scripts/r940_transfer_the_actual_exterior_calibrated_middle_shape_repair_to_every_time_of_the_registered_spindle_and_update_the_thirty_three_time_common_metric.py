@@ -17,8 +17,8 @@ class Movie(physical.Movie):
     def __init__(self,cfg,src):
         self.parent=joined.registered(physical.original.endpoint.parent_definition(cfg),src)
         self.ts=self.parent.ts;self.initial=self.parent.initial;self.clearance=self.parent.clearance
-        self.a,self.middle,self.b=map(float,cfg['exposed_middle_window'])
-        if not self.a<self.middle<self.b or self.middle!=self.ts[3]:
+        self.middle=float(self.ts[3]);self.a=float((self.ts[2]+self.ts[3])/2);self.b=float((self.ts[3]+self.ts[4])/2)
+        if not self.a<self.middle<self.b or self.middle!=cfg['exposed_middle_time']:
             raise ArithmeticError('Incorrect true material time of the spatial repair')
         self.groups=[physical.original.base.previous.coefficients(src,[None,n],False)[8] for n in cfg['exposed_middle_groups']]
         if not self.groups or max(float(bound) for fs,co,bound in self.groups)>=.49:
