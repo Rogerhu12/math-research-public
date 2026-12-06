@@ -57,4 +57,17 @@ For the balanced transition the inverse slope changes at a controlled rate along
 \]
 In particular $|R_v|\le(15/4)128/(1/8)$. The transformed radial curvature velocity is $(m^2-1)zR_v/(\ell^2r^2 a)$ with the layer normalization used above. The direct profile instead has $R_v=-\ell^2Q_v/Q^2$ and its elementary uniform bound loses two additional powers of $\ell$. Neither construction prescribes a nonlinear solution on a whole closed sphere. For the raw linear update $X+tV_m$, the exact metric residual is $t^2 dV_m^T dV_m$. At the outer edge $|\partial_\phi V_m|\ge m$ at $\sin(m\phi)=1$, so this uncorrected linear map alone needs $|t|\le10^{-3}r_{\rm out}/m$ to fit a one-part-per-million budget relative to the original metric.
 
-The analytic result is a clamped infinitesimal bending on an actual annulus. It supplies a finite-width end condition for a separate global matching calculation. The earlier two-mode natural-tail construction and full-bridge matching use distinct profiles. No same-metric closed motion or macroscopic nonlinear displacement follows from the existence of these velocity fields.
+The analytic result is a clamped infinitesimal bending on an actual annulus. It supplies a finite-width end condition for a separate global matching calculation. The earlier two-mode natural-tail construction and full-bridge matching use distinct profiles. [The two-mode bridge and its second-order tilt](R940-two-prescribed-angular-Dirichlet-modes-fit-on-a-short-physical-annulus-with-a-uniform-gap-to-every-other-mode.md) treat the matching problem on the central annulus. No same-metric closed motion or macroscopic nonlinear displacement follows from the existence of these velocity fields.
+
+## All-scale return on the actual finite-width profiles
+
+Run 47599040515, job 145922758114, artifact 15966580321, 2781 bytes, SHA256 `b544127f1509ae6ec27b7d7e63f6850780593f2b3122550065849b5422b0a655`, used the [directed all-scale transfer](../scripts/r940_bound_a_pair_of_clamped_infinitesimal_bendings_on_a_finite_width_thick_revolving_annulus_at_every_dyadic_scale.py). One interval in $\ell$ covered the entire $(0,1/8]$ for each row. Nine successive finite dyadic contractions enclosed the true outer slope of the infinite clamped solution. Its outer height is one. The physical radial derivative column is with respect to $r$.
+
+| Profile | Mode | Layer height gain greater than | Outer $H_r$ | Interior $|H_{rr}|/a$ greater than |
+|---|---:|---:|---:|---:|
+| Direct | 2 | 154.9588 | $1.52\pm0.00349$ | 7713.59 |
+| Balanced | 2 | 173.2404 | $1.53\pm0.00407$ | 664.78 |
+| Direct | 3 | 718.9608 | $3.30\pm0.00762$ | 6634.50 |
+| Balanced | 3 | 735.1755 | $3.36\pm0.00668$ | 635.76 |
+
+The two balanced witnesses occur at $r\simeq2.39485566$. The direct witnesses occur near $2.52885422$ and $2.41187159$, respectively. The witnesses lower-bound the physical curvature derivative of each actual normalized field. Comparing different witnesses does not order the two unknown exact suprema. An outward whole-domain bound on those suprema, in the same row order, is $7.263\,10^9$, $326900$, $6.227\,10^{10}$, and $3135505$. These loose upper bounds include the untruncated infinite end. The Wronskian of any two physical solutions $(U,H)$ satisfies $W_s=W$; clamping both values to zero at $s=0$ forces $W=0$, so there is only one clamped line per specified mode. The normalized fields are not finite-amplitude isometries of a closed sphere.
