@@ -181,3 +181,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1185 后的原门
 
 [真正有理混合离散对数矩与完整BSD周期预算](results/R1185-the-actual-rational-mixed-logarithm-and-complete-period-budget.md) 已登记。原生混合矩M的非零仍需在无穷不同p支付。对已证至少一非零中心的q对，M≠0等价原Sha[p]=0且固定两个MW点读数矩阵满秩；后者单独不是原群的控制。继续真正固定水平加权总和，不能用PGL重标记或非零分项替代。
+
+
+## R1186 后的原门
+
+[只会在当素中央权出现的大分母与全部深度](results/R1186-sieved-primitives-and-the-same-primes-central-denominators.md) 已登记。现在已无未控的大非中央分母；须对这个明确的真实序列证明超过误差的lcm增长，或直接给无穷大分母。原order/type、有限phase能量和非D-finite性质不构成该算术下界，继续精确theta准周期及原CM标记的输入。

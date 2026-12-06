@@ -147,3 +147,6 @@
 
 
 2026-12-06（Asia/Taipei；2026-12-05 23:59:52 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1185 双真实惰性导子的α/ϖ²模ϖ精确为uv·M，M∈Fp有完整prime-to-p扭点E₁*公式。BF只用于真实rank0邻；实核p与Lie因子p、判别式、两Tamagawa及唯一λ均核清，M≠0直接迫固定E17的整个通常Sha[p∞]=0。 根全文核迹零Néron格、实核和Lie抵消、tame判别式及真实两Tamagawa、素于p挠点zeta整性、有限étale模p下降与复共轭、同一λ的平衡交替型。亲读BF主文Th1.2/Cor7–8；不使用原rank2精细BSD。 主目标仍未完成，继续原指定门。
+
+
+2026-12-06（Asia/Taipei；2026-12-06 00:04:50 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1186 固定Fourier筛的真实两支Euler primitive把每个大分母素强制送到该素自己的原中央权；完整lcm与实际首层见证Chebyshev和之差≤(2/K+o)N。各固定深度同样保完整导数门，惰性复合标签的阶乘基线逐素支付，误差((2a+2)/K+o)N。 根核7S统一Hurwitz整性、上下两枝唯一大素支持、lcm最大估值而非求和、all-depth惰阶乘与复合标签估值、真实原local导数阈值。修明固定余数Fourier中的六根相位，未把非D-finite或arch增长当分母增长。 主目标仍未完成，继续原指定门。

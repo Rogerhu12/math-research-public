@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1186（已证明）**　[只会在当素中央权出现的大分母与全部深度](results/R1186-sieved-primitives-and-the-same-primes-central-denominators.md)。固定Fourier筛的真实两支Euler primitive把每个大分母素强制送到该素自己的原中央权；完整lcm与实际首层见证Chebyshev和之差≤(2/K+o)N。各固定深度同样保完整导数门，惰性复合标签的阶乘基线逐素支付，误差((2a+2)/K+o)N。
+
 - **R1185（已证明）**　[真正有理混合离散对数矩与完整BSD周期预算](results/R1185-the-actual-rational-mixed-logarithm-and-complete-period-budget.md)。双真实惰性导子的α/ϖ²模ϖ精确为uv·M，M∈Fp有完整prime-to-p扭点E₁*公式。BF只用于真实rank0邻；实核p与Lie因子p、判别式、两Tamagawa及唯一λ均核清，M≠0直接迫固定E17的整个通常Sha[p∞]=0。
 
 - **R1184（已证明）**　[同一p的任意多惰性导子与真实秩零唯一素位邻](results/R1184-many-inert-conductors-at-one-prime-and-the-rank-zero-neighbour.md)。在无界研究p上取幂数个真实q，完整全支撑角色首矩对每个固定s及每组导子一致非零，包含所有CRT格尾和负Ramanujan项。双q给真实rank0邻，其唯一λ的通常Sha剩余秩精确为r或r+2，取决原两处局部化秩。

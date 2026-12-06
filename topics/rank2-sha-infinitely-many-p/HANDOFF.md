@@ -38,9 +38,11 @@ R1173–R1178 的一侧Katz平方、指定Heegner全深极限、唯一辅助BK�
 
 - [R1185](results/R1185-the-actual-rational-mixed-logarithm-and-complete-period-budget.md)：原α/ϖ²≡uvM，M∈Fp；vϖα=2+length Sha(A)λ。BF完整周期与Tamagawa已付，M≠0⇒原whole Sha[p∞]=0。候选p的原r偶，whole坏迫全部双q α至少ϖ⁴；真正M横向非零尚欠。
 
+- [R1186](results/R1186-sieved-primitives-and-the-same-primes-central-denominators.md)：固定筛真实Euler primitive：p>(N+1)/K的分母只能在m=p−χp，出现即原whole有限；log lcm−首层见证和≤(2/K+o)N。全深补篇保T_p≠0的所有a并支付惰baseline；真分母增长下界仍缺。
+
 ## 当前接续
 
-arithmetic：R1185已付双q的原生Fp混合矩和完整BF周期预算，横向M≠0仍缺。固定水平weight1 Eisenstein的全部端点与真log标记继续分析；PGL改标的全和不充原normalizer标记。global：E44217简单flex稿待审，追真正weight切向和新全局输入。projective：同素筛后各深Euler primitive分母已排大非中央项，研究精确theta准周期/极化结构的lcm增长。私库浅稀疏恢复后23:56确证实际pull成功，QUEUE仍本会话进行中；公开浅检出正在恢复，旧成功读点不冒改。
+projective：R1186已付所有大分母的当素中央识别和全深成本，当前攻真实lcm增长；转实际Gaussian heat-Borel与固定水平theta微分，须保原单系数及全部卷积。arithmetic：R1185原生Fp混合矩仍需无穷p非零；固定weight1截面与真实CM normalizer标记继续。global：E44217固定rank2简单flex完整稿待根审；其3切向不能代ordinary weight切向，继续新全局输入。两库均恢复实际pull：私库23:56、公开00:03；README无变，QUEUE仍本会话进行中。
 
 ## 公共计算回执
 
@@ -62,6 +64,6 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 根及题README完整已读；每小时至少实际pull，每次比较两README，有变只读差异并立即执行。每条结论即推，非快进立即pull/rebase再推，不force；不改根LOG；凭据仅命令行。显式Astra/ultra子代理，专职global。单md≤100KB，HANDOFF≤10KB，open尽量≤30KB。断连仍推导、保存稿和退避恢复；API不冒充实际pull。
 
-- 公开最后成功实际 pull：2026-12-05 22:43:28 UTC，读到 17a1fc8e6c225b11a77bde894bb15ef30a7104dc；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
+- 公开最后成功实际 pull：2026-12-06 00:03:12 UTC回执，读到 cd6c584d29cec20cc70e6a3edbc492d97eaf8690；根/题README相对已读17a1fc的diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。已核并备份后跳过本会话重复R1177；原public工作树恢复并实际pull exit0。
 - 私库最后确证实际pull：2026-12-05 23:56:43 UTC回执，bf31f9a53ada7dba4541ab9cf4d693cc4e0b8355；根README blob仍 f91824ac60d4bc6180e9920d249caacfde83f714（与已读77f451相同），QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。ENOSPC后以独立depth1/blob:none稀疏检出恢复，实际ff-only pull exit0；当前私库路径 math-research-private-active，旧私库及恢复引用均保留。
-- 本次API根/题规则核验：2026-12-05 23:59:52 UTC，读到bc417afab48936c9fd06a75b3aa0911b4f7874ec，hash仍同上。
+- 本次API根/题规则核验：2026-12-06 00:04:50 UTC，读到9571d3064d3ea885fca17588b3ff385597f84f95，hash仍同上。
