@@ -1,0 +1,5 @@
+Session Astra-new-mechanism-4fe8b2c7-20261202
+Actual trigger: 2026-12-06 12:19 UTC
+Source 3308241323b2dccb51e94e2db8eb5cc2b369f833
+Config fbe525c657ff135a78a8f3a7b90989f72534b45c
+Only restore the 98200 existing smaller-body two-jets and compose the twelve new global physical diffeomorphisms. No previous surface point, old PDE, old shape step or old certificate is repeated.
