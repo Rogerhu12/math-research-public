@@ -1,1 +1,1 @@
-One read-only audit of the already retained five whole-return fields. Compute off-grid Gauss/Codazzi and actual relative-rotation curvature, including the original zero reference. No old PDE or optimization is run.
+2026-12-06 20:36 UTC: continue the unexecuted saved-field audit after run 47695518642 stopped at artifact restoration (HTTP 401 before any numerical computation). Strip cross-host Authorization. Source 7c9bcc230833a3a0c76bb90c807e042a2109e262. Five old fields are read only; no PDE, optimization or belt development reruns.
