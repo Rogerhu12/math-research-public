@@ -338,3 +338,4 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 - 十五joined全时720项严证6139c8ae，合127组14439活步；四真第三cce7fa15与[四真第四层](notes/2026-12-06-47585232481-four-actual-fourth-material-layers-retain-the-entire-new-spatial-parent.md)41ba0452保完整父族，i5全步拒后.55接，i6新κ2.971685转下一物形。
 - [晚三新模型47585293805](notes/2026-12-06-47585293805-three-complete-late-material-models-use-all-eight-actual-angular-area-fields.md)用最新八面积场，7/8原Almost门不改；47586142316原两完整证及晚真3步已返，029919b7保全部拒绝/新曲率；新早51826点6dbd2bcd在途。第七shared403始00:10:21、00:30恢复，统一退避，原Actions/native不重。
 - 初上z≥1.035至全极帽闭；四厚初球/F5、六真闭体失败与三镜轨道商距离由agents归档。全τ549aa156保全空间义务；小幅ppm仍未完，新整帽厚余.114继续；未达到标准。
+- 2026-12-06 00:55 UTC [三组倾内开领完整闭体](notes/2026-12-06-47589307524-three-real-closed-tilted-insert-phase-families-preserve-their-two-flat-openings-but-miss-the-metric-and-tube-budgets.md)记录16/18/18个有限真空间步，两开领保持，独立谱与两向球仍欠。
