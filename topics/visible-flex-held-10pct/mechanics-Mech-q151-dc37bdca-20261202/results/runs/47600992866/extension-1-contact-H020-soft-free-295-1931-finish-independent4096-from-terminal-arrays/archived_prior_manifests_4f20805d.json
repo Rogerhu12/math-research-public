@@ -1,0 +1,8 @@
+{
+  "source_commit": "bd20e165dd937b6570900e9c32913a90363f98da",
+  "retained_current_manifest": "results/runs/47600992866/extension-1-contact-H020-soft-free-295-1931-finish-independent4096-from-terminal-arrays/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1561,
+  "tracked_directory_before_bytes": 199070853,
+  "registry_sha256": "3241d06375d08f980d1047d153d2d135592dd6227c42c65473c77a005ecfd588"
+}
