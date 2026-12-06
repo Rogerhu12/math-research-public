@@ -149,6 +149,18 @@ def main(phys,previous,original,folder):
     m.Y=data['lower'];m.M=data['lower_normals'];m.prices=data['prices'];m.lower_loss=costs.normal_loss(m.M[:,2])
     A=record['A'];b=record['pole']
     zero,der=response();D0=np.concatenate([d.reshape(-1,MC) for d in der])
+    direction=np.sin(np.arange(MC)+.31);direction/=np.linalg.norm(direction)
+    eps=.0006
+    plus=actual(None,eps*direction,250,112,'fd-plus',out)
+    minus=actual(None,-eps*direction,250,112,'fd-minus',out)
+    diffs=[]
+    for i in range(3):
+        direct=der[i]@direction
+        diff=(plus[i]-minus[i])/(2*eps)
+        diffs.append([float(np.max(abs(diff-direct))),float(np.max(abs(direct)))])
+    print('EXACT_ZERO_BENDING_RESPONSE_CHECK',json.dumps(diffs),flush=True)
+    if max(a/max(b,1e-10) for a,b in diffs)>.015:
+        raise ArithmeticError('independent Fréchet direction disagrees')
     develop.prior.Q=.60;develop.prior.WIDTH=Q-.60
     orig=develop.PhysicalChart(pathlib.Path(original),640)
     mask=FLAT>.60
