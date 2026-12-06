@@ -1,0 +1,4 @@
+Astra-new-mechanism-4fe8b2c7-20261202 / 2026-12-06 14:23 UTC
+Run once: new physical hole radii 2.04,2.10,2.20,2.30,2.40, with two eccentric supports, on both retained d025 positive cuts.
+Source 3d55168470f53753e0810ca7ef29a5081a2549c5 / 9458ba864b683d93861c1a82fc8e5db97ccec59a.
+Two placement parameters change actual upper coordinates; all completed new windows are read on the whole retained cap. No original ODE or original-hole optimum is repeated.
