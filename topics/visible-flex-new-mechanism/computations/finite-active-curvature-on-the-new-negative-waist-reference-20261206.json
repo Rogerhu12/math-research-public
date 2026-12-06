@@ -1,0 +1,31 @@
+{
+  "source_git_blob": "c93988ddf2471e5050c345e5d1b7027f1d8f176c",
+  "first": "3f9ce0a24420ea8c50965828303bddbd7136cbe7",
+  "second": "0e20c4c3fc3207d0188f29197c2d6ecc0f539cce",
+  "third": "150723a092b9efb1c89a0c0a356331af51f591f5",
+  "width": 0.018,
+  "tau": 1.851940238763785,
+  "aspect": 0.62,
+  "seam": 0.4237197923624557,
+  "amplitudes": [
+    0.018,
+    0.036,
+    0.054,
+    0.072,
+    0.09,
+    0.108
+  ],
+  "finite": "bcc2c0e62b855b29a92bffc5db753e36f68b19bd",
+  "layer": "frozen-layer.npz",
+  "radius": 0.507,
+  "underlying": "d21c65f1eef4f88de370758c907eda6130873f69",
+  "initial_cert": "33572fc4c47bf3f1491107a894bc1e911f7881e2",
+  "mu": -0.08,
+  "cells": [
+    20,
+    15,
+    42
+  ],
+  "curvature_guard": 0.004,
+  "iterations": 9
+}
