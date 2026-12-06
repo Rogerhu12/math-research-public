@@ -1,5 +1,7 @@
 # 交接：Astra-ShaPair-053b0974-20261205
 
+**后续更正：** 本归档保留当时表述；其中R118的good Hecke方向及后续CM轴以[R118完整纠正](../results/R118-supplement-positive-coset-and-dual-cm-axes.md)为准。literal Φ不改，positive cycle为V_barΠ、Weil商VΠ，η后barρ⊕ρτ137。
+
 ## 目标、状态与协调
 
 对固定 $E_{137},E_{219}$，证明无穷多个 $p$ 上至少一条通常 $\Sha[p^\infty]$ 有限。**主目标尚未证明，持续研究。** 达标后还须同一曲线几乎所有 $\Sha[p]=0$，并处理有限例外主部。通常 Kummer 局部条件保留。本题 README、私库 QUEUE 已存在，未修改；来源只读，文件均在本会目录。

@@ -112,7 +112,7 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 
 - [R116全模数余子式](results/R116-supplement-the-full-torus-value-as-an-oriented-frobenius-cofactor.md)对每个m|Q−1无除N地给det(F−1:V_m/μ_m→J[m])=Z_Q^((Q−1)/m)，m=Q−1恢复完整Z_Q。该fixed one-motive的标记余子式有真中心响应；任何特征p普通Frobenius特征多项式沿该中心皆不变，不能替代它。
 
-- [R118实际单份残余商](results/R118-a-normalized-single-residual-quotient-at-the-auxiliary-division-prime.md)从原图gradient、monodromy radical、唯一Frob lift及BLR取得真实ℓ-new Jacobian中的一份VΠ与极化商，原角奇异行的标量完全归一；η后为ρ⊕barρτ137。component零不等于完整local零，同一纯Π copy的Weil自配恒零，mixed中心仍欠。
+- [R118实际单份残余商](results/R118-a-normalized-single-residual-quotient-at-the-auxiliary-division-prime.md)从原图gradient、monodromy radical、唯一Frob lift及BLR取得真实ℓ-new Jacobian中的一份V_barΠ与极化商VΠ，原角奇异行的标量完全归一；η后为barρ⊕ρτ137。component零不等于完整local零，同一纯V_barΠ copy的Weil自配恒零，mixed中心仍欠。
 
 - [R119原角格的整群嵌入](results/R119-the-original-angular-lattice-in-the-fixed-generalized-jacobian.md)在同一J_T给全部augmentation词的真实扭点除子与torus值，connected约化正是原B_im⁴；CM primitive divisors在另一全split素数读完整整数权，给格注入和线性Q的height下界。该变动点尚未等于固定[N_Q]v，交换两素数也不保R116非幂接口。
 
@@ -151,3 +151,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R130实际第一division cover上的饱和CM点](results/R130-a-saturated-cm-point-on-the-first-division-cover.md)取原D_(2,q)的真C_p étale cover、完整old/Hecke/deck分量，在全Tate格中饱和相交并以Weil对偶取真实整商，不除未知congruence degree或different。Cartan–Leray去Eisenstein误项和原graph唯一性识别两残余sign；inactive Gross–Zagier投影真实为零，active点的λ-primitivity等价原z_q非零，亦等价R126某c_(q,s)非零。实际MW坐标由整Hom和残余H⁰=0保证。单次复导数非零只给非挠，未自动给λ-unit，跨pprimitive供给仍缺。
 
 - [R129惯性研究p的整层推广](results/R129-supplement-whole-primary-and-compatible-scalar-at-inert-study-primes.md)将whole-primary消失、精确指数界与唯一Z_p标量覆盖到全部充分大研究p。真实O=Z_(p²)两idempotents保J=cσ，三条rational primitive方向的strict核提供dual；同Frob的两place项是AZ Y^p+B(Z′)^pY，不能冒充四个独立坐标，固定Y=1用非零次数≤p多项式实现矛盾。研究p处ray完全分裂，仍用usual supersingular Kummer。深度−I真Z的unit值把O/p^a标量强制降回Z/p^a。现在原137×1角在Q变化时若出现无穷个大素数的非平凡主部，即完成原题；这样的原角阶供给仍未证明。
+
+- [R118正coset与实际dual轴更正](results/R118-supplement-positive-coset-and-dual-cm-axes.md)：归先私957/R340，独立复算全部3312 marked states，纠正literal outgoing Φ的cycle为V_barΠ、Weil商为VΠ、η后为barρ⊕ρτ137。R121–130相关norm、有限奇异行与整层CM格一并运输，原角、h=4和−8νc不改；无限p非零缺口未变。

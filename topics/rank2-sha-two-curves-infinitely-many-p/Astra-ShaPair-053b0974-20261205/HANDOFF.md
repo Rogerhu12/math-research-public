@@ -6,7 +6,7 @@
 
 协调 [#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进 #84/#86。全部证明见[结果目录](results.md)，剩余准确命题见[open](open.md)和[GAPS](GAPS.md)。global 专职整体审查，original 做原生/逆矩，literature 做实际几何，均为规定 Astra/ultra。
 
-**当前方向核对（2026-12-06 17:01 UTC）：** 私957的R340（研究781d0eb6，blob03c9b4cd）指出R118 literal outgoing函数与covariant cycle的good Hecke方向相差central diamond。正在将原cycle模型、Weildual商、η后两CM轴和R121–130所有实际norm/finite–singular式一起校正；相关具名几何结论须以本次修订后的版本为准。原表、通常局部条件和主目标不变。
+**Hecke方向已校正（2026-12-06）：** 归先私957/R340（研究781d0eb6，blob03c9b4cd）的纠错，见[R118更正及完整依赖图](results/R118-supplement-positive-coset-and-dual-cm-axes.md)。保持literal Φ与原角：positive cycle为V_barΠ，Weil商为VΠ，η后为barρ⊕ρτ137。R118–130的相关实际norm、两place奇异行、CM轴与全层商已一起修正；根独立精确复算全部3312态的T5给outgoing 4i、push −4i。没有由更正产生非消失结论。
 
 ## 首件工作：文献现状
 
@@ -28,7 +28,7 @@ R107–109给原Robert源的usual完整Fitting；R110–111给四矩、增长min
 
 R113–123保原quartic、marked Hecke word、实际单份商、原angular格、dyadic相对函数、有限反圆分height及2/137整模型。R116余子式保完整Z_Q，R122真rank4群环trace保中心与全p^a；普通GL2或component零不替代混合中心或完整local类。
 
-R118的原qν来自真实gradient、monodromy radical、唯一Frob lift、BLR与极化，η后为ρ⊕barρτ137。R121对大split p证明D≥3时两商conductor-one母项皆零。R124仅新增有效稀疏比较窗口的无GRH上界筛；实际计数下界仍缺。跨p独立归先6f31。
+R118的原qν来自真实gradient、monodromy radical、唯一Frob lift、BLR与极化，η后为barρ⊕ρτ137。R121对大split p证明D≥3时两商conductor-one母项皆零。R124仅新增有效稀疏比较窗口的无GRH上界筛；实际计数下界仍缺。跨p独立归先6f31。
 
 R125在真实Tw_c双线性对偶中求b(S_M)=Ann(I_O)，并在usual首Bockstein无核时对指定CM packet逐t除法。R127已对大split与inert研究p，在同一有效Q付Bockstein无核和Z非幂：inert使用实际p-Frobenius graph，研究处ray完全分裂，保通常supersingular Kummer。指定divided CM类非零仍缺。
 
@@ -48,12 +48,12 @@ R129将原商整升至Z/p^a，有限例外独立a。若通常Sha含阶p^a元，�
 
 ## 实际同步与规则
 
-最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28、16:59两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；已审稿续交。16:03:58 API重读私根同blob，private_read_commit为只读更新，非actual pull。
+最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28、16:59、17:19两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；17:10再403，完整修订稿留存，global单点退避probe，已审稿恢复后续交。16:03:58 API重读私根同blob，private_read_commit为只读更新，非actual pull。
 
-- public_read_commit: 10fef5833a8067df03001e9d11f4077dd1e727fd
+- public_read_commit: 0123b893e6493e99f79443ae1ecd29b4418e2524
 - private_read_commit: 6b7816f3c96e51d6bc7f595fa0cf99d7937004ec
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-每次pull核两README差异，非快进立即pull/rebase再推，不force。API每次写入亦核root/topic blob及本会H。#85最新comment7461031219附R124–128及精确未决系数；更早回执和失联史见归档。令牌只用于临时命令环境；单MD<100KB、HANDOFF<10KB。
+每次pull核两README差异，非快进立即pull/rebase再推，不force。API每次写入亦核root/topic blob及本会H。#85 comment7461263249确认R340方向错误及修订；此前7461031219附R124–128及精确未决系数；更早回执和失联史见归档。令牌只用于临时命令环境；单MD<100KB、HANDOFF<10KB。

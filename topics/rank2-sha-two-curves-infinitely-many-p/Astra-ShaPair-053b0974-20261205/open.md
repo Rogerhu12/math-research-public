@@ -218,7 +218,7 @@ R108的[实际Brandt证书](results/R108-supplement-the-primitive-gaussian-brand
 [R116全模数余子式](results/R116-supplement-the-full-torus-value-as-an-oriented-frobenius-cofactor.md)对每个m|Q−1无除N地给det(F−1:V_m/μ_m→J[m])=Z_Q^((Q−1)/m)，m=Q−1恢复完整Z_Q。该fixed one-motive的标记余子式有真中心响应；任何特征p普通Frobenius特征多项式沿该中心皆不变，不能替代它。
 
 
-[R118实际单份残余商](results/R118-a-normalized-single-residual-quotient-at-the-auxiliary-division-prime.md)从原图gradient、monodromy radical、唯一Frob lift及BLR取得真实ℓ-new Jacobian中的一份VΠ与极化商，原角奇异行的标量完全归一；η后为ρ⊕barρτ137。component零不等于完整local零，同一纯Π copy的Weil自配恒零，mixed中心仍欠。
+[R118实际单份残余商](results/R118-a-normalized-single-residual-quotient-at-the-auxiliary-division-prime.md)从原图gradient、monodromy radical、唯一Frob lift及BLR取得真实ℓ-new Jacobian中的一份V_barΠ与极化商VΠ，原角奇异行的标量完全归一；η后为barρ⊕ρτ137。component零不等于完整local零，同一纯V_barΠ copy的Weil自配恒零，mixed中心仍欠。
 
 
 [R119原角格的整群嵌入](results/R119-the-original-angular-lattice-in-the-fixed-generalized-jacobian.md)在同一J_T给全部augmentation词的真实扭点除子与torus值，connected约化正是原B_im⁴；CM primitive divisors在另一全split素数读完整整数权，给格注入和线性Q的height下界。该变动点尚未等于固定[N_Q]v，交换两素数也不保R116非幂接口。
@@ -278,5 +278,5 @@ R108的[实际Brandt证书](results/R108-supplement-the-primitive-gaussian-brand
 [R129惯性研究p的整层推广](results/R129-supplement-whole-primary-and-compatible-scalar-at-inert-study-primes.md)将whole-primary消失、精确指数界与唯一Z_p标量覆盖到全部充分大研究p。真实O=Z_(p²)两idempotents保J=cσ，三条rational primitive方向的strict核提供dual；同Frob的两place项是AZ Y^p+B(Z′)^pY，不能冒充四个独立坐标，固定Y=1用非零次数≤p多项式实现矛盾。研究p处ray完全分裂，仍用usual supersingular Kummer。深度−I真Z的unit值把O/p^a标量强制降回Z/p^a。现在原137×1角在Q变化时若出现无穷个大素数的非平凡主部，即完成原题；这样的原角阶供给仍未证明。
 
 
-**当前方向核对（2026-12-06 17:01 UTC）：** 私957的R340（研究781d0eb6，blob03c9b4cd）指出R118 literal outgoing函数与covariant cycle的good Hecke方向相差central diamond。正在将原cycle模型、Weildual商、η后两CM轴和R121–130所有实际norm/finite–singular式一起校正；相关具名几何结论须以本次修订后的版本为准。原表、通常局部条件和主目标不变。
+**Hecke方向已校正（2026-12-06）：** 归先私957/R340（研究781d0eb6，blob03c9b4cd）的纠错，见[R118更正及完整依赖图](results/R118-supplement-positive-coset-and-dual-cm-axes.md)。保持literal Φ与原角：positive cycle为V_barΠ，Weil商为VΠ，η后为barρ⊕ρτ137。R118–130的相关实际norm、两place奇异行、CM轴与全层商已一起修正；根独立精确复算全部3312态的T5给outgoing 4i、push −4i。没有由更正产生非消失结论。
 

@@ -1,9 +1,13 @@
 # Choosing the second inert neighbour by a single Frobenius
 
+**Hecke orientation correction (2026-12-06):** This text uses the corrected positive-coset cycle and polarized quotient. See [the correction and dependency diagram](R118-supplement-positive-coset-and-dual-cm-axes.md); the original angular table is unchanged.
+
+**Framed convention (corrected after private 957/R340).** Keep the literal outgoing R108 function and the positive point correspondence. Its gradient and distinguished Tate submodule have model $V_{\bar\Pi}$; the Weil-dual quotient has model $V_\Pi$. Twisting the actual point by the same $\eta$ gives the two axes displayed below. The fixed numerical finite row evaluates the unchanged $j_\nu$.
+
 Use the two genuine R126 angular logarithms $J_q,J_s$ and mixed coefficient $c_{q,s}$ for the $137\times1$ Hamilton vector, in one of its two Gaussian coefficient embeddings. Let $p$ be a sufficiently large **split** study prime and $q$ a fixed admissible inert division prime on the full-old progression in the conductor-one theorem, in particular $q\equiv-1\bmod 8p$. Use the R118 quotient of sign $\nu$ and the old trace on the R126 neat cover, of degree $h=4$. All one-dimensional residual CM spaces below are over $k=\mathbf F_p$; the construction and both split coefficient embeddings are defined over $k$. Write
 $$
-       U=\rho_p,\qquad D=\bar\rho_p\,\tau,\qquad
-       U^\dag=U^\vee(1)=\bar\rho_p,\qquad W=U\oplus D
+       U=\bar\rho_p,\qquad D=\rho_p\,\tau,\qquad
+       U^\dag=U^\vee(1)=\rho_p,\qquad W=U\oplus D
 $$
 over $K=\mathbf Q(i)$ after the same full $\eta$-weighted trace as in R118. Here $\tau=\chi_{137}\circ N$, and $D$ denotes a CM coefficient line. Let $z_q=q_{\nu,*}\kappa(P_0)$ be the **actual** conductor-one, degree-corrected old mother on the discriminant-$2q$ Jacobian.
 

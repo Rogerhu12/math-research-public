@@ -1,5 +1,7 @@
 # 交接接口归档：截至 R123
 
+**后续更正：** 本归档保留当时表述；其中R118的good Hecke方向及后续CM轴以[R118完整纠正](../results/R118-supplement-positive-coset-and-dual-cm-axes.md)为准。literal Φ不改，positive cycle为V_barΠ、Weil商VΠ，η后barρ⊕ρτ137。
+
 # 交接：Astra-ShaPair-053b0974-20261205
 
 ## 目标、状态与协调

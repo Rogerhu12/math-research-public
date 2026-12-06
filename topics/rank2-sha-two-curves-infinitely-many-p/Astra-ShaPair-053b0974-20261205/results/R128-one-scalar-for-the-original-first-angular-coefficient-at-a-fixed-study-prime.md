@@ -1,5 +1,7 @@
 # The first angular coefficient at a fixed study prime up to one scalar
 
+**Hecke orientation correction (2026-12-06):** This text uses the corrected positive-coset cycle and polarized quotient. See [the correction and dependency diagram](R118-supplement-positive-coset-and-dual-cm-axes.md); the original angular table is unchanged.
+
 Let $p$ be a sufficiently large **split** study prime and use the fixed original $137$ Brandt vector, its plus auxiliary progression, and its full old marking. There is a scalar $c_p\in\mathbf F_p$, allowed to vanish, with the following property. For every good plus auxiliary $Q\equiv1\bmod p$ outside the fixed markings and the chosen division prime, one has
 $$
              j_Q(\mathcal B_{\mathrm{Im},Q})
@@ -9,7 +11,9 @@ Here $v_Q$ is the chosen place over $Q$, $\eta$ is the original quadratic old ch
 
 ## A single division prime and the ordinary obstruction
 
-Fix a division prime $\ell$ satisfying the R118/R121/R125 conditions, with nonzero ordinary residual finite localization $\lambda_\ell$ on the original $E=E_{137}$ axis $V=W_-$. Such a prime can be chosen with the indicated old conditions by R125. Use one choice once for this $p$. Let $S=S(V)$ and $D=\dim S$; its conjugate dual is $S(V^c)$. Let $z_\ell$ be the conductor-one projected class, including the prescribed full old trace and degree correction. Its $E_1$ component vanishes. The class belongs to $S$ and has zero localization at $\ell$: the unramified coefficient lies on the mixed line $L_\nu$, whose projections to both axes are nonzero, and the rank-zero factor contributes zero. The singular coefficient of the conductor-one class vanishes by the untwisted central value as in R121. If $D\ge3$, R121 proves $z_\ell=0$.
+Use the covariant positive-norm correspondence on actual CM divisors. The gradient of the literal outgoing function is a covariant $\bar\Pi$-cycle and its Weil-dual quotient is $V_\Pi$, as one checks on the original $T_5^{\rm fun}=4i$ row. After the prescribed old $\eta$-twist write $V=\rho\tau_{137}$ for the $E_{137}$ axis and $U=\bar\rho$ for the rank-zero axis; $V^\vee(1)=\bar\rho\tau_{137}$. Subscripts on the two Gaussian idempotents below are labels, with $e_-$ on this specified $V$ and $\iota$ its actual scalar for $[i]$. The old outgoing array is retained throughout.
+
+Fix a division prime $\ell$ satisfying the R118/R121/R125 conditions, with nonzero ordinary residual finite localization $\lambda_\ell$ on this original $E=E_{137}$ axis $V$. Such a prime can be chosen with the indicated old conditions by R125. Use one choice once for this $p$. Let $S=S(V)$ and $D=\dim S$; its conjugate dual is $S(V^c)$. Let $z_\ell$ be the conductor-one projected class, including the prescribed full old trace and degree correction. Its $E_1$ component vanishes. The class belongs to $S$ and has zero localization at $\ell$: the unramified coefficient lies on the mixed line $L_\nu$, whose projections to both axes are nonzero, and the rank-zero factor contributes zero. The singular coefficient of the conductor-one class vanishes by the untwisted central value as in R121. If $D\ge3$, R121 proves $z_\ell=0$.
 
 For a plus auxiliary $Q$ with $Q\equiv1\bmod p$, and elliptic Frobenius $C_Q$ of determinant one without a fixed vector on $E[p],E_1[p]$, use the true cyclic anticyclotomic conductor-$Q$ ray packet and $t=\gamma-1$. The ray character $\vartheta=\vartheta_Q$ can be nontrivial at the fixed old places and at the two places above the study prime. Only its inertia at $Q$ is nontrivial. No splitting conditions on additional radicals are imposed.
 
