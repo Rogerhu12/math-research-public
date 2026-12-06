@@ -1,0 +1,29 @@
+{
+  "archive_registration": [
+    "parameters/read_a45_M11_original_negative_neighbor_and_connected_flank_fields_4f20805d.json",
+    "526ea2e1a57db836aea83c8f437555830600f25fb2b7b04e89d2fce528527628"
+  ],
+  "actual_readback": {
+    "ref": "1e9a1902f13e3ae58351cf09e9b5414b13eabad5",
+    "path": "results/runs/47604181157/extension-1-read-a45-M11-actual-thinner-wall-minimum-and-connected-flanks/output/a45_M11_thinner_minimum_and_measured_flanks.json",
+    "bytes": 22821,
+    "sha256": "3be3226c4e3971a222eef9a32436fa346ecd70156c56fe3ea9ff9c22a4f82000"
+  },
+  "measured_walls": {
+    "ref": "531156b551e8a60417e49e0f4e1ce28b5ad6532a",
+    "path": "results/source_receipts/a45_M11_actual_neighboring_reaction_minima_and_lower_positive_flank_4f20805d.json",
+    "bytes": 10140,
+    "sha256": "cdb6e5a012ace6eaf2744b686121c740befb391b50893eb9c871a0d015436993"
+  },
+  "operators": {
+    "scripts/read_a45_M11_original_negative_neighbor_and_connected_flank_fields_4f20805d.py": "74f12ad5feee514c5fa85b8ab14c2c4a6c3fdabc1834d20319b5632247800458",
+    "scripts/fold_a45_M11_two_positive_walls_from_own_measured_center_4f20805d.py": "9820af2bdd187b464be1a4db03010834a12f272adaaeef6bac0ebd5298769b35",
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+    "scripts/fold_a45_fixed_wall_reaction_minimum_and_flanks_4f20805d.py": "18d95841a07b7152a84a2a8ff6fa89825eb368697812699ce60c78d733b085ae",
+    "scripts/fold_a90_joint_h00218_adaptive_sections_4f20805d.py": "181eccce3a99d36a514d70cb03c75d366a936e80ec9fe777dd8c73b3ed88adca",
+    "scripts/receive_a90_actual_positive_neighbor_wall_archive_4f20805d.py": "a80394c1b2f99f77209658ec4c717991c34ccf1b68aa09a3455468bb3cce0fd9",
+    "scripts/read_a90_M11_actual_thinner_neighbor_wall_and_conditional_flanks_4f20805d.py": "27f8ab2c9d7c081e4caae14c3575c630172dc5feab16a360e7dd1788514986d8",
+    "scripts/fold_a45_M11_original_thin_upper_flank_from_source_block_230_4f20805d.py": "76c1cc0467576b8c33a44e8b3adf42384c08c447bd159f01199f5dbcb4f40d17",
+    "scripts/fold_a90_minus_one_percent_original_G5_93_upper_wing_4f20805d.py": "491d8596e0f245ce6b27b148935dcda614dcbc09a9d0f4b13aeaba55f7614757"
+  }
+}
