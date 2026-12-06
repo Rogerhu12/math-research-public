@@ -28,7 +28,7 @@ R107–130完整接口、全位前件与未决项已归档至[本轮R133交接](
 
 R129对**所有充分大split/inert p及全深度a**：通常Sha含阶p^a元⇒所有相应good Q原137×1两角均p^a次幂；whole无限⇒原角的整个p-primary为零。一次真实modp^a角非零界whole指数≤p^(a−1)。唯一相容c_p∈Z_p由原plus Q的j(B_im)=c_pη(v_Q)j(Z_Q)定，c_p≠0给whole指数≤p^v_p(c_p)，无需unit。actual quotient、usual局部、A/kerq norm cocycle、inert J=cσ与同Frob两place全部保留，见已归档完整证明。
 
-[R131研究素数树的反向判据](results/R131-the-study-prime-theta-derivative-and-the-original-compatible-scalar.md)对**充分大split p**证明c_p≠0当且仅当通常Sha[p∞]有限。原Φ与barΦ各取真实unit-root regularization，BV Gauss p^j及完整local Waldspurger给ΘΘsharp=C_p Katz137·Katz1；finiteSha经已登记4ec5-R9通常反圆分order恰2给Θ′≠0。若c_p0，R129高精度先消有限Sha，使同曲线真实母项零；研究p处先于未分歧基延拓finite-flat再基变到ramified层，除t后仍usual；真q奇异行与primitive dual的PT迫Θ′ modp^N全零。C_p比较常数与c_p区分。**这仍未供无穷p非零**，inert反向未在此声称。
+[R131](results/R131-the-study-prime-theta-derivative-and-the-original-compatible-scalar.md)对充分大split p证明c_p≠0 iff通常Sha[p∞]有限；真实study-p regularization、Gauss p^j、通常finite-flat与primitive dual均保，详[至R137归档](notes/handoff-interfaces-through-R137-20261206.md)。惯性反向未声称；没有跨p非零。
 
 [R132](results/R132-the-original-hamilton-table-as-a-signed-unary-theta-correlation.md)和[R133](results/R133-a-finite-field-resultant-and-the-absolute-original-hamilton-normalization.md)保原137×1逐角、opposite torsion、全旧type，严格定A137=−2；原H的有限域T_Q(x⁴)及字母gcd常数项精确恢复B⁴。[R134](results/R134-the-original-219-by-3-table-as-a-signed-jacobi-correlation.md)、[完整3旧因子](results/R134-supplement-the-degree-three-reference-and-the-complete-old-factors.md)和[R135](results/R135-the-absolute-219-by-3-comparison-and-its-finite-field-resultant.md)保219×3原八值与四邻，实际P3=U³t，严格定A219=−1。两个固定常数均由全有限位/arch高度界与有限精确同余证明，非以有限数证代水平非零；完整校准、scope和归先见[至R135归档](notes/handoff-interfaces-through-R135-20261206.md)。
 
@@ -38,13 +38,15 @@ R129对**所有充分大split/inert p及全深度a**：通常Sha含阶p^a元⇒�
 
 [R137原219整个主部](results/R137-the-entire-usual-primary-part-of-the-original-219-angular-product.md)现已补全：fixed fine3保真实g3，torus stabilizer b∈9Z3，old sheets12，fine原迹精确6H（非再用Φ*）。η后barρτ3/ρτ219，参考E3；R129全深single quotient、usual finite-flat、负χ73和inert同Frob论证逐项保持。通常Sha含阶p^a元⇒原两角modp^a全零；whole无限⇒全部p-primary角消失。所有例外固定，消去R107原ceil(a/2)损失。
 
+[R136旧Legendre补篇](results/R136-supplement-the-original-trace-on-fixed-old-legendre-orbits.md)精确P137/Uδ=κΘχ(C/B)，κ²=−1/δ、κΘχ(R²)(0)=4。经真实separable E[π]及whole-function δ-invariant CRT lift，把原逐角写成固定两17轨上的Traceπ；对应范数族h=0导数保原H，但规范∞端恰1。旧η投影把每个非零Weyl translate压回−P/136，未生新独立usual行。全Gaussian断言root/global重算；该∞端不能改作R136 shifted V。
+
 当前继续R132–137单一原theta trace及结果式到固定marked Miller值的实际互反，以及跨p原角阶供给。若仅有限成功p为S，R129/R137及两原表的even系数使Q≡9 mod16、Q≠1 mod每个S中odd素数的合适AP上两曲全部原B恒identity；必须在每个此类AP证明一次原B非identity。这里只是准确待证接口。只有完整证明列results，有限数证列notes。
 
 ## 实际同步与规则
 
-最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28、16:59、17:19、18:10:28、18:46:51两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；17:10再403，17:18 probe仍拒，17:26:22恢复后先原子续交方向修订。18:11:31再遇403；18:26:02单probe恢复。18:27 API重读私根同blob，private_read_commit为只读更新，非actual pull。
+最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28、16:59、17:19、18:10:28、18:46:51、19:21:50两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；17:10再403，17:18 probe仍拒，17:26:22恢复后先原子续交方向修订。18:11:31再遇403；18:26:02单probe恢复；19:08:38再403，完整待交稿保留，global唯一probe于19:23:48恢复。18:27 API重读私根同blob，private_read_commit为只读更新，非actual pull。
 
-- public_read_commit: 03ab62c074726c52f02c511d0172dbf6d9fd36ed
+- public_read_commit: ca4a811054d926a7cafacff9fac525f21c195299
 - private_read_commit: 22b7d72cb3836e61a50850a41983f1c2762853d9
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

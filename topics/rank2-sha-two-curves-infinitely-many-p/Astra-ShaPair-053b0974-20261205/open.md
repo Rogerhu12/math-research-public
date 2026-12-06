@@ -46,3 +46,8 @@ R135补篇已把两真实迹放入固定RR空间并给全部角的共同高度�
 
 
 [Q929精确反例](notes/cartier-higher-coordinate-does-not-vanish-with-the-original-angle.md)已证明：同一原H=0而第一高Cartier坐标142≠0。因此不能把所有高坐标直接计作原H的比例行；未排除另有保持原type的积分对应。
+
+
+## 原迹与固定旧轨的规范交换
+
+R136旧Legendre补篇已把原P137精确投到固定δ-kernel两17轨，并在分离辅助端保持原H。其范数族h=0导数是原值，规范∞端则精确1；这两个量不能互换。原η投影把非零Weyl移位全部压回−P/136，不能从反向syzygy增加原usual行。特征零的全位有理插值加强正在核，不将mod Q等式自动用于mod p^a。

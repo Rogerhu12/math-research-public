@@ -169,3 +169,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R135补篇：原两行的固定Cartier空间和共同系数高度](results/R135-supplement-fixed-cartier-space-and-common-coefficient-height.md)：真实norm-Q表示产生同源原迹，Cartier坐标界34/54，共同denominator 2^O(H)和house exp(O(H))；高坐标未识别为same usual约束。
 
 - [R137 原219×3角的整个通常主部](results/R137-the-entire-usual-primary-part-of-the-original-219-angular-product.md)：保fine g3与原Φ，12旧sheet、trace6H；usual阶p^a元迫两原角modp^a零，全大split/inert p且例外独立Q/a/ℓ。解除旧平方半深度损失；水平非零仍未证。
+
+- [R136补篇：原迹的固定old Legendre投影](results/R136-supplement-the-original-trace-on-fixed-old-legendre-orbits.md)：P137/Uδ=κΘχ(C/B)、κ²=−1/δ，真分离Q-kernel与全CRT函数回读原H；规范norm∞端1，oldη投影仍rank1，未提供水平非零。
