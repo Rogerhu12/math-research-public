@@ -1,0 +1,30 @@
+{
+  "precision_bits": 104,
+  "subcells_per_segment": 8,
+  "node_position_error": "0.0000000001",
+  "squared_weight_error": "0.000000000001",
+  "hard_field_commit": "f063b7d99562138a896d487f1fb34d3331c08a9a",
+  "hard_field_blob": "c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e",
+  "rim_sampling_commit": "f789d8c26fd176c9e5e5bcdc8451376658de8830",
+  "rim_sampling_blob": "5ff20669b781e8c498084491c8b89b3710e2362e",
+  "knots": [
+    [
+      "0",
+      "0.93",
+      256
+    ],
+    [
+      "0.93",
+      "0.99",
+      128
+    ],
+    [
+      "0.99",
+      "1",
+      64
+    ]
+  ],
+  "R": "1.005",
+  "auxiliary_R": "1.00500001",
+  "maximum_weight": "1.285"
+}
