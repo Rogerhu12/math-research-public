@@ -1,0 +1,10 @@
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {certifyDyadicSchur} from './2026-12-06-e68bc6c3-R487-low-schur-frames.mjs';
+const get=name=>JSON.parse(readFileSync(new URL('./2026-12-06-e68bc6c3-R487-low-schur-'+name,import.meta.url)));
+const raw=get('24-matrix.json'),ref=get('24-receipt.json'),bytes=Buffer.from(raw.payload,'base64'),n=raw.rows;
+if(bytes.length!==16*n*n||createHash('sha256').update(bytes).digest('hex')!==ref.matrixSHA256)throw Error('matrix identity');
+const matrix=k=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>bytes.readDoubleLE(8*(k*n*n+i*n+j))));
+const certificate=certifyDyadicSchur(matrix(0),matrix(1));
+if(JSON.stringify(certificate)!==JSON.stringify(ref.exactDyadicSchur))throw Error('certificate mismatch');
+console.log(certificate);

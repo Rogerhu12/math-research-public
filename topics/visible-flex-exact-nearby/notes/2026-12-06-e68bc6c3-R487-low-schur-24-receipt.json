@@ -1,0 +1,40 @@
+{
+  "input": "4bb2a665f35cbd85fa9c6f5b2cca2822c9fb29b1",
+  "M": 24,
+  "materialAngles": 145,
+  "capFieldAngles": 161,
+  "capDegree": 24,
+  "pad": 6,
+  "volterraSteps": 144,
+  "centralSeam": 467,
+  "cutPieces": 3104,
+  "method": "three-composition symmetric Cayley order 4, material panel cuts and frozen KW compact polynomial transitions",
+  "matrixSHA256": "fb992517b89ae424bde50028baf8870a156b374f3ac33f9b8aff82a02d5e4741",
+  "observation": {
+    "M": 24,
+    "meshSub": 3,
+    "maxHamiltonStep": 0.4,
+    "mid": 467,
+    "time": 5.44979216741113,
+    "rows": 54,
+    "steps": [
+      8223,
+      8898
+    ],
+    "inverseFrobenius": 84.79380923480107,
+    "inverseTwo": 67.68686375481478,
+    "inverseInf": 115.45641255829322,
+    "inverseOne": 163.7291004626641,
+    "identityInf": 4.5696496243709827e-14,
+    "smallestSingular": 0.014773915417655421,
+    "cutPieces": 3104
+  },
+  "exactDyadicSchur": {
+    "rows": 54,
+    "scaledIntegerBits": 160,
+    "identityFrobeniusUpper": "0.000000000000036",
+    "inverseMatrixNormUpper": "67.810269783793948",
+    "exactSchurInverseUpper": "67.810269783796323",
+    "additiveMatrixRadiusLower": "0.014747028778802"
+  }
+}
