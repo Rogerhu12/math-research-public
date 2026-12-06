@@ -41,7 +41,7 @@ H150五厚及D150/0.6 mm各有五条已接合的25点定幅曲线。原48环F15�
 
 在六份原F15定幅表的750条记录中，0°的六种壳各在零幅达到最高能，另24条曲线的最高采样能均位于满幅。各30°曲线在半幅内部出现谷值。[每条25点的最大增量](../section11_measured_comparisons_4f20805d.md#从满幅减至零幅的最大采样升能)
 
-H150的.1、.2、.4、.8 mm与D150的.6 mm共有625个定幅控制。5个自然A的系数由解析解给出，其余620个原存场均已取回同一系数下的2985分量G5余力向量，其中25场还存有同场G3。各曲线的相邻材料空间响应仍按原控制逐项比较。[原场、零端梯度与数值工件](../../results/source_receipts/five_shells_625_fields_and_620_matching_original_G5_vectors_4f20805d.json)
+H150的.1、.2、.4、.8 mm与D150的.6 mm共有625个定幅控制。5个自然A的系数由解析解给出，其余620个原存场均已取回同一系数下的2985分量G5余力向量，其中25场还存有同场G3。各曲线的相邻材料空间响应仍按原控制逐项比较。[原场、零端梯度与数值工件](../../results/source_receipts/five_shells_625_fields_and_620_matching_original_G5_vectors_4f20805d.json) 同高.6 mm的0°、45°、60°、90°另有100个原控制全部绑定同场G5，四个零幅控制共用一场，故数值工件存97组。仅0°自然A具有同场完整G3。[四角各25个原场](../../results/source_receipts/H060_four_fixed_curves_100_actual_fields_and_same_field_source_arrays_4f20805d.json)
 
 在固定30°、放松幅值的六个低幅驻点，F15与F5所得低幅到双零端的势增长全部相差<.159%；低幅场的九项响应有52/54项差<2%。两项超差均在H150/.1 mm，膜能4.889%、中面绝峰7.000%。六个差值限定任何连接对应端点的路径必须达到的能量，内部鞍的位置与能量另由相连平衡支确定。H150/.2、.4、.8及D150/.6的固定30°低幅场，G3/G5的3002维允许切线均无负值及判别带内值；均有非零相位反力。H150/.6的另一实场在M11/L3的7184维固定相位切线也为正。H150/.1和H150/.6的对应F5场完整切线尚未受理。.1 mm另一个3735坐标联合场在第160步达到双源驻点，正幅4.315264 mm、相位反力.0389279 N。相对新场，原3009坐标的膜能与内面峰差5.764%／4.110%，宽经向3711坐标的膜能与中面峰差4.319%／5.868%；该联合场固定方位、放松幅值的3728维全谱两源均无负值或近零值，最低.0003740717064；非零相位反力使撤去方位后可降能。[全切线及撤控反力](../../results/source_receipts/H010_actual_low30_joint_fixed_phase_full_inertia_4f20805d.json) [联合场与原两空间](../../results/source_receipts/H010_thirty_degree_positive_low_field_material_and_source_comparisons_4f20805d.json) [各场来源](../section11_sources_4f20805d.md#固定30度且允许幅值变化的实场) · [六场同控数据](../../results/source_receipts/six_actual_30deg_low_fields_to_zero_4f20805d.json)
 
