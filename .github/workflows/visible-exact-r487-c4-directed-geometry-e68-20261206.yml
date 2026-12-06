@@ -8,7 +8,7 @@ permissions:
   contents: write
 concurrency:
   group: visible-exact-r487-c4-directed-geometry-e68-20261206
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   scalar:
     runs-on: ubuntu-latest
@@ -34,7 +34,7 @@ jobs:
           git rev-parse HEAD
           node --version
           du -sb topics/visible-flex-exact-nearby
-      - name: Enclose the scalar and radius derivatives on all common cells
+      - name: Enclose both polar traces and the scalar geometry on all common cells
         shell: bash
         run: |
           set -euo pipefail
