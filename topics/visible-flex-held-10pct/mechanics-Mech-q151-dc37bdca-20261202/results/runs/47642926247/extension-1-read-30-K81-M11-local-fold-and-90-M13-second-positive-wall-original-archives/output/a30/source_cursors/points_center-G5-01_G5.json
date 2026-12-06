@@ -1,0 +1,43 @@
+{
+  "state": {
+    "member": "points/center-G5-01/G5/states/72bab4d768526cb6f1b227369c8b5eb7a6fb60d38fdf0294747f12b2f733f0e9.npz",
+    "progress_sha256": "62e020a135cb2ccc33cbfecd194fbf144b331b28d36ba7c9889a7344c8d29d9f",
+    "checkpoint_sha256": "72bab4d768526cb6f1b227369c8b5eb7a6fb60d38fdf0294747f12b2f733f0e9",
+    "x_sha256": "05aff5d1e5063d66c3fb12f8438d8945078554a2220f695131971f35de66a9b6",
+    "parent": {
+      "C_mm": 6.552759012829719,
+      "incoming_h_mm": 0.004209207349146068,
+      "predicted_C_mm": 6.552759012829719,
+      "state": "points/center-G3-02/G3/states/db8cbe1435f888853f46f4fe8e891b6ffc32431f398f7dd54f9f3571c7a20bea.npz",
+      "state_sha256": "db8cbe1435f888853f46f4fe8e891b6ffc32431f398f7dd54f9f3571c7a20bea",
+      "x_sha256": "40e2153790d9a7735ce75dd7feab69f63c5ae7a49003a5faeeedb6bbfa5938da"
+    },
+    "h_mm": 0.004209207349146068,
+    "C_mm": 6.552759012829719,
+    "status": "solved",
+    "fixed_section_D_sha256": "5612cc2922c5c639b14330b41358d17c47b5ff6be6ad1004beb74dcc063d2ac7",
+    "one_mm_radial_lift_sha256": "451d7b045fc27871226e52c6a68a530e0b0c7cfe9713f96da1dee924ab135a0f",
+    "source_block_coverage": {
+      "full_section": {
+        "completed_blocks": 556,
+        "contract_sha256": "780dc057572137cb8ed95560d990fed45e999ef15327b625cee69d7816d55c30",
+        "index_sha256": "6c8e7da11a6a9a0fb468ec370915002e10d1337a323da6b0cada68b2e3d517c1",
+        "resumed_blocks": 0
+      }
+    }
+  },
+  "directional_derivatives": {
+    "member": "points/center-G5-01/G5/states/blocks/directional_derivatives/index.json",
+    "sha256": "3ee047d15f0bcfa0c25b507fc8c6da66168dcb62130bf565fd20b9cc033b59da",
+    "completed": 556,
+    "total": 556,
+    "contract_sha256": "cc987c944ebb84d7064f144294d82e0c1e59e300630ec436207bf9d4180fd65c"
+  },
+  "full_section": {
+    "member": "points/center-G5-01/G5/states/blocks/full_section/index.json",
+    "sha256": "6c8e7da11a6a9a0fb468ec370915002e10d1337a323da6b0cada68b2e3d517c1",
+    "completed": 556,
+    "total": 556,
+    "contract_sha256": "780dc057572137cb8ed95560d990fed45e999ef15327b625cee69d7816d55c30"
+  }
+}

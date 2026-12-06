@@ -1,0 +1,35 @@
+{
+  "a30": {
+    "success": true,
+    "archive_id": 15984256536,
+    "status": "two_source_local_fold_candidates",
+    "source_files": [
+      "actual_M11_fold_and_retained_material_sections.json",
+      "initial_sections/G3.json",
+      "initial_sections/G5.json",
+      "measured_centers/G3.json",
+      "measured_centers/G5.json",
+      "source_cursors/points_center-G3-01_G3.json",
+      "source_cursors/points_center-G3-02_G3.json",
+      "source_cursors/points_center-G5-01_G5.json",
+      "source_cursors/points_embedded_M9_fold_in_M11_G3.json",
+      "source_cursors/points_embedded_M9_fold_in_M11_G5.json",
+      "source_cursors/points_original_interior_G5.json",
+      "trials/01.json",
+      "trials/02.json",
+      "trials/03.json"
+    ]
+  },
+  "a90": {
+    "success": true,
+    "archive_id": 15983239117,
+    "status": null,
+    "source_files": [
+      "actual_M13_second_positive_wall_and_connected_sources.json",
+      "source_records/minimum-M13-thinner-01.json",
+      "source_records/minimum-M13-thinner-02.json",
+      "source_records/saddle-M13-thinner-01.json",
+      "source_records/same_middle_M13_thinner.json"
+    ]
+  }
+}

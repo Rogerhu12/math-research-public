@@ -1,0 +1,31 @@
+{
+  "state": "d8def41a1c03429a2a7848eb0e302e5e210420533cfbfec125b9a5acf2530ebd",
+  "member": "points/embedded_M9_fold_in_M11/G5/states/d8def41a1c03429a2a7848eb0e302e5e210420533cfbfec125b9a5acf2530ebd.npz",
+  "original_trial": "fffeba4f4f63be9452ae73eaf33b7b99ffe8ff8868707effc24c6442eb4842aa",
+  "parent": "e805c976b018a3917708cf7991186f99fa8d0c7f81f3052a11b7180c166cfca5",
+  "x": "2204713c3e0a15c1fec062b57983a1e34708333efdc8bc21892923e8dc6dcd7d",
+  "initial_x": "c5d0a90e7804fde4bb0d210f46c617ddb66bf6c0302e16f7037f814add088919",
+  "original_measurement": "a0db6afdd66ec9a845b5bbaa9f0f7bec33d3c3058f7df6ece46c0199704df53f",
+  "source": {
+    "completed_blocks": 556,
+    "contract_sha256": "ccfa30c5bf1d5662a41838411380aa9f2f14fcb46039a5b8bd217392120e6ce6",
+    "index_sha256": "c0ee10f45f8273e6dc163f8428d30bc46ec145d85e49ca4782d45c599ce6f310",
+    "resumed_blocks": 0
+  },
+  "force_N": -7.004203949093383e-08,
+  "k_N_per_mm": -1.0470047463938064e-08,
+  "vectors": {
+    "replay": {
+      "k_N_per_mm": -1.0470047399757154e-08,
+      "force_N": -7.004203949093383e-08,
+      "relaxed_radial_force_N": -7.004213894802495e-08,
+      "dr_dh_N_per_mm": 0.0004300553090144737,
+      "projected_inf": 3.6476537449466497e-13,
+      "energy_J": 1.4528249126139612e-08
+    },
+    "H_sha256": "e91b61edf557bf22e0f46b56a1efefdfbf3eb6f367d362da60c148bfdbf432c7",
+    "radial_tangent_sha256": "edbe3f10a59411290cae7a5a667d5597c2ae673c0cd35933c5de4e6e7f7c4d12",
+    "wall_tangent_sha256": "cc56bdeb1ff1aec8e88d0a764437210cc1ed75d545cb703ffd93ac00eb3aa21d",
+    "original_full_tangent_reassembled": false
+  }
+}

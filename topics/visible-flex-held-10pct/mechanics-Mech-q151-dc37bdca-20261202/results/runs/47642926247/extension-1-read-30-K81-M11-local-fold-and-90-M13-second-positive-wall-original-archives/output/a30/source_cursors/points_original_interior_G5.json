@@ -1,0 +1,9 @@
+{
+  "directional_derivatives": {
+    "member": "points/original_interior/G5/states/blocks/directional_derivatives/index.json",
+    "sha256": "ea9669bc97cb21505b6f3d56b74bebc292a0f5ec29457c6798ed80fd62f74c53",
+    "completed": 556,
+    "total": 556,
+    "contract_sha256": "19322c229cdb570980012892e4de6570c20f9926a0d01d2d59e7f48829725552"
+  }
+}
