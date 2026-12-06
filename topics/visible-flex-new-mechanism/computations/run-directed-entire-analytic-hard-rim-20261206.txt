@@ -1,0 +1,5 @@
+Astra-new-mechanism-4fe8b2c7-20261202
+2026-12-06: one native reproducibility run of the fully directed continuous hard-rim certificate.
+Source commit f3d7fd2742da1f13854ee18f048186b965ec2d8d / blob fb8c5cc4661bc8b84258a22dedf7f6cf16c7812f
+Config commit 4eaa575b6d2a48eb70a24cf88982084811f89669 / blob 21e38502169ec6093b66453e312294eea82fb8c3
+The same 896 existing analytic rim segments and 2048 cylinder segments; no new geometric mesh and no repeated failed solver.
