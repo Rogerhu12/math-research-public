@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [整闭球全时双号管、正则性与双位移](results/R940-the-complete-raised-parallel-sphere-and-its-smooth-time-family-have-a-uniform-two-sided-tube-and-strict-marked-and-unmarked-motion.md)。498 个最后矩形已由 167 个真一维弧盒全部关闭，四域总面积恰为 4。新光滑族整时 reach ≥.499697，初径 <4.996302，材料位移 >1.4990975335，去标位移 >.034153；整物共同度量及固定参考精化仍待求解。
+
 - [端点静壳定向放宽至 .15](results/R940-a-larger-directional-lower-lid-keeps-the-initial-diameter-budget-and-increases-the-certified-unmarked-endpoint-distance.md)。保持真实上盘与两条接圈，完整初体直径 <4.9963、末体 >5.06461，故全刚体商下去标距离 >.034155，旧四材料标位移仍 ≥1.499101533512。
 - [真实两条边的四序法锥检查](results/R940-four-ordered-pairs-of-edge-curves-test-all-remaining-outward-fan-balls-of-the-raised-upper-core.md)。三域已严过，唯一剩余下缘自身域只续旧证未过盒；原 .05 静壳的完整未标距离也已 >.00717744。
 
