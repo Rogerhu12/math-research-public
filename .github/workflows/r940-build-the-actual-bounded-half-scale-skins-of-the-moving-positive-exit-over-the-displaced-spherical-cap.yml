@@ -1,0 +1,60 @@
+name: Build complete low-curvature skin candidates for the high disk and returning hemisphere
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-build-the-actual-bounded-half-scale-skins-of-the-moving-positive-exit-over-the-displaced-spherical-cap.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  lids:
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [0,1,2]
+    runs-on: ubuntu-latest
+    timeout-minutes: 38
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: seven-real-positive-exit-radial-disks-and-four-circle-jets
+          run-id: 47655265447
+          github-token: ${{ github.token }}
+          path: saved
+      - uses: actions/download-artifact@v4
+        with:
+          name: true-exterior-plate-and-available-inside-centers
+          run-id: 47668437409
+          github-token: ${{ github.token }}
+          path: plates
+      - name: Evaluate complete received disk fields with the real lower body and a free pole height
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/4cb563cb13100834239db892ed37e500df888cc4/topics/visible-flex-new-mechanism/scripts/r940_place_a_one_sided_full_receiving_ring_beyond_the_short_weak_routes_of_the_two_new_disks_with_a_true_positive_curvature_exit.py" -o evaluate.py
+          test "$(git hash-object evaluate.py)" = "dff9f26363491007affc89617fa4035a4e7792ea"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/0be78edfe55ac0adc079eb507f0cd13b2b4a4ce9/topics/visible-flex-new-mechanism/scripts/r940_join_a_stationary_spherical_cap_with_a_true_nonvertical_opening_normal_to_the_marked_positive_exit_disk_and_test_every_relative_circle_position.py" -o spherical.py
+          test "$(git hash-object spherical.py)" = "88302d8be13f22260d52e17b35018bcdb4442d4d"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/19ac0312e27defcbb8214463489e3a253b608b92/topics/visible-flex-new-mechanism/scripts/r940_continue_the_stationary_true_hemisphere_with_a_smooth_meridian_and_a_returning_curved_tube_and_examine_all_upper_phases_and_material_labels.py" -o tube.py
+          test "$(git hash-object tube.py)" = "b0e58fa37d351c378ac745b1f24caed3bfdca30a"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/207c7fa91316001ce5a84b2cd463ad1e0ba8450d/topics/visible-flex-new-mechanism/scripts/r940_place_a_true_horizontal_half_plane_of_exterior_ball_centers_in_the_four_radius_gap_and_find_an_admissible_interior_core_detour_above_the_small_hemisphere.py" -o plate.py
+          test "$(git hash-object plate.py)" = "2beef4a62de3c74cd06fe6f332b39ef087e72567"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/f6f1627cccbdb0f64f0641280c188ae1ee930be9/topics/visible-flex-new-mechanism/scripts/r940_construct_the_complete_zero_surface_from_actual_inside_ball_centers_of_the_high_disk_the_shifted_hemisphere_and_a_carved_sterner_return_passage.py" -o whole.py
+          test "$(git hash-object whole.py)" = "020114ca299584b3fc5a0f859f17a556eb71d245"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy scipy scikit-image
+          python -u - <<'PY'
+          from pathlib import Path
+          import whole
+          src=next(Path('saved').rglob('d025-c040-disk-and-jets.npz'))
+          whole.run(src,Path('plates/whole-spatial-plate-families.json'),${{ matrix.mode }},0,Path('output'))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-actual-hemisphere-skin-${{ matrix.mode }}
+          path: output
+          retention-days: 45
