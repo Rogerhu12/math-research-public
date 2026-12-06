@@ -6,20 +6,24 @@ function metricAt(replay,tau){
  const t=Math.max(0,Math.min(1,(tau-times[i])/R[i].dt));
  return [i,t,R[i].at(t)];
 }
-function meshPointSource(replay,trial,tau){
+function meshPointSource(replay,trial,tau,withStrong=false){
  const [i,t,r]=metricAt(replay,tau),z=trial.coefficients(i,t),a=replay.state.warp,A=(1+a*a)/(1-a*a),B=2*a/(1-a*a);
  return θ=>{
   const x=3*θ,C=Math.cos(x),S=Math.sin(x),den=1+a*a-2*a*C,cy=((1+a*a)*C-2*a)/den,sy=(1-a*a)*S/den,J=3*(A+B*cy),Jy=-3*B*sy,Jyy=-3*B*cy,JJ=J*Jy;
-  let cn=1,sn=0,v=z[0][0],p=z[0][1],q=z[0][2],vy=0,py=0,vyy=0,pyy=0,vyyy=0;
+  let cn=1,sn=0,v=z[0][0],p=z[0][1],q=z[0][2],vy=0,py=0,vyy=0,pyy=0,vyyy=0,qy=0;
   for(let j=1;j<z.length;j++){
    const n=cn*cy-sn*sy;sn=sn*cy+cn*sy;cn=n;
-   v+=cn*z[j][0];p+=cn*z[j][1];q+=cn*z[j][2];vy-=j*sn*z[j][0];py-=j*sn*z[j][1];vyy-=j*j*cn*z[j][0];pyy-=j*j*cn*z[j][1];vyyy+=j**3*sn*z[j][0];
+   v+=cn*z[j][0];p+=cn*z[j][1];q+=cn*z[j][2];vy-=j*sn*z[j][0];py-=j*sn*z[j][1];vyy-=j*j*cn*z[j][0];pyy-=j*j*cn*z[j][1];vyyy+=j**3*sn*z[j][0];if(withStrong)qy-=j*sn*z[j][2];
   }
   const w=r.w,u=r.u,k=r.k,w2=w*w,va=J*vy,pa=J*py,vaa=J*J*vyy+JJ*vy,
    v3=J**3*vyyy+3*J*JJ*vyy+J*(Jy**2+J*Jyy)*vy,p2=J*J*pyy+JJ*py,W=2*v-(p*p+va*va)/w2,
    C0=vaa+u*p-w2,M=pa-u*va,cc=-M/C0,Ca=v3+u*pa,Ma=p2-u*vaa,ccp=-(Ma*C0-M*Ca)/(C0*C0),D=-C0/(w2*W**1.5),
    F=((q-u*p)/w2-1)*(C0/w2)-(M/w2)**2-k*W/w2,V=2*k/(w2*W**1.5)+3*F/W**2.5;
-  return {speed:cc,der:ccp,D,W,w2,k,V,Q:-C0/(w*Math.sqrt(W))};
+  const base={speed:cc,der:ccp,D,W,w2,k,V,Q:-C0/(w*Math.sqrt(W))};
+  if(!withStrong)return base;
+  const X=(q-u*p)/w2-1,C=C0/w2,Y=M/w2,Wa=2*va-2*(p*pa+va*vaa)/w2,
+    Fa=((J*qy-u*pa)*C+X*Ca-2*Y*Ma-k*Wa)/w2,phi=F/(C*W**1.5),phiA=Fa/(C*W**1.5)-phi*(1.5*Wa/W+Ca/C0);
+  return {...base,X,Y,C,u,w,F,v,p,va,phiA};
  };
 }
 function genuineEllipticCollar(replay,trial,root,side,label,options={}){
@@ -41,6 +45,7 @@ function genuineEllipticCollar(replay,trial,root,side,label,options={}){
   }if(recordRange)radialCoefficientRanges.push([minA,maxA]);return scal;
  }
  const faceSymbols=options.faceSymbols?[bound(Array.from(X,(x,j)=>({x,jac:Jac[j],v:at0(x)})),false)]:null;
+ options.onMapFace?.(0,0,Y,X,Jac,at0,Ls,sg);
  let Rprev=at0;
  for(let k=0;k<cells;k++){
   const power=options.radialPower??1,left=length*(k/cells)**power,right=length*((k+1)/cells)**power,dx=right-left,x=(right+left)/2;faces.push(right);
@@ -51,6 +56,7 @@ function genuineEllipticCollar(replay,trial,root,side,label,options={}){
   }
   output.push(bound(md));
   if(faceSymbols)faceSymbols.push(bound(Array.from(X,(x,j)=>({x,jac:Jac[j],v:Rnext(x)})),false));
+  options.onMapFace?.(k+1,right,Y,X,Jac,Rnext,Ls,sg);
   Rprev=Rnext;
  }
  return {cells:output,step:dx,length,side,stateBounds,faces,faceSymbols,radialCoefficientRanges};
@@ -160,4 +166,4 @@ export function scanJoinedCollars(halves,caps,jsOld,limit=1800){
  }
  return {search:[32,limit],threshold:.003,radial:rows,selected:target,ports};
 }
-export {genuineEllipticCollar,collarImpedance,truePortAngle,solveMatrix,localWeylBlock};
+export {meshPointSource,genuineEllipticCollar,collarImpedance,truePortAngle,solveMatrix,localWeylBlock};
