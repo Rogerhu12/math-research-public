@@ -1,0 +1,107 @@
+{
+  "run": 47713979671,
+  "job": 146285867061,
+  "codeRevision": "708c09b562691892e2193bf3c88141554badac97",
+  "actualPulls": [
+    "53923be2851ba653e20a9bc0ace62c38d3d46ed9",
+    "400e68b24bd0774e34d427c5584d095d0631b546"
+  ],
+  "rules": [
+    "b9484a599d60e395cafa7258690df32bca330fc2",
+    "7e2b93d66ee7dc61b0962cd6f2545dceb01daf12"
+  ],
+  "stream": {
+    "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+    "time": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+    "raw": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb",
+    "mode": 14,
+    "half": 256,
+    "order": 2,
+    "leaves": 11906,
+    "completeCoefficientError": [
+      0.0000065819806392315725,
+      9.154511081119645e-7,
+      0.00007037518017156505,
+      0.0001109276469742102,
+      0.000004356557733510117,
+      0.0001724410124992135,
+      0.000016240009184526173,
+      0.0001860840193361681
+    ],
+    "amplitudeLogEnd": [
+      -1.1896288443221088,
+      -1.189628844322011
+    ],
+    "meridian": {
+      "pieces": 11906,
+      "rejected": 4003,
+      "tolerance": "1e-18",
+      "maxPrimitiveLocalWidth": 1.3864463798260898e-20,
+      "finalLogWidth": 3.1314503854761865e-18,
+      "finalLog": [
+        -4.632203555643406,
+        -4.632203555643404
+      ],
+      "southJoin": [
+        4.631767316312725,
+        4.631767316312727
+      ]
+    },
+    "analytic": [
+      40,
+      8,
+      48,
+      110,
+      3,
+      1700,
+      420,
+      86
+    ],
+    "realF": 1.885e-9,
+    "stripF": 2.7927e-8
+  },
+  "results": [
+    {
+      "m": 3,
+      "materialCells": 31503,
+      "sourceControl": "lambda_metric",
+      "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+      "realPriceIncludesPhysicalLock": true,
+      "eta": 7.820413323983097,
+      "auxiliary": -0.0006731024361526134,
+      "bulk": 0.0006266794065185243,
+      "polar": 9.381093546560041e-7,
+      "kwColumnChange": 2.2004391740265085e-11,
+      "gauges": 3.0238931248280064e-11,
+      "residual": 0.0006276175378785772,
+      "fullRadialResponseH1Error": 2.9438877603547007,
+      "fullTrialH1": 168.47777810428425,
+      "materialResidualBySector": [
+        0.00004126989876300986,
+        0.00005108092560031921,
+        0.0006232292623127003
+      ]
+    },
+    {
+      "m": 7,
+      "materialCells": 31503,
+      "sourceControl": "lambda_metric",
+      "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+      "realPriceIncludesPhysicalLock": true,
+      "eta": 6.222579016529902,
+      "auxiliary": 0.000004548155566487342,
+      "bulk": 0.000570508384129156,
+      "polar": 7.23872499181183e-7,
+      "kwColumnChange": 1.486837536240377e-13,
+      "gauges": 1.595712961857578e-11,
+      "residual": 0.0005712322567779354,
+      "fullRadialResponseH1Error": 1.766029642307673,
+      "fullTrialH1": 132.32643762960902,
+      "materialResidualBySector": [
+        0.000022251916431252578,
+        0.00003579624885561804,
+        0.0005689493347776819
+      ]
+    }
+  ]
+}
