@@ -1,0 +1,25 @@
+name: R940 two transverse spectral changes across true curved cylinder seams
+on:
+  push:
+    paths: ['.github/workflows/r940-verify-two-transverse-changes-of-the-physical-height-axis-at-real-curved-cylinder-seams.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fields:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Reconstruct both actual open overlaps and all signed material jets
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/f063b7d99562138a896d487f1fb34d3331c08a9a/topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_flat_outer_annulus_and_four_planar_open_seats_on_a_finitely_bending_mixed_curvature_translation_disk.py' -o fields.py
+          test "$(git hash-object fields.py)" = c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/2e9e2ee1e3b922de9aae113364e8aa9fa84fff89/topics/visible-flex-new-mechanism/scripts/r940_evaluate_two_transverse_curved_cylinder_changes_of_the_physical_height_axis_on_one_finitely_flexing_material_disk.py' -o switched.py
+          test "$(git hash-object switched.py)" = cc1f8e8789c04ed2eeb9674f8ad4045f02bb5532
+          python -m pip install --only-binary=:all: numpy
+          python switched.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: two-transverse-common-metric-physical-axis-changes
+          path: result/
+          retention-days: 28
