@@ -4,6 +4,12 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
+## 原始输入的最新状态
+
+六sigma的所有异常锥已付，真实finite Fourier保住两第一digit列，native Cartier原向量已落原六维block，但原最高系数仍须在无穷p非零。完整48个17扭点给全深Mellin读数；同点固定对数供体全深非零且已接Baker–Brumer，实际slopes与供体的比较未付，两种直接归一已被同p精算否定。新固定CM pair只处理三元组共同层和distinguished条件。新非CM曲线手证rank2、Ota充分门和可用q的无穷性已付，完整模符号二次余数仍待横向非零。具体源与公式见[当前open](open.md)。
+
+本轮确实减少局部和可用输入的限制，但横向非消失命题数没有减少；不得把这些转换写成主目标已完成。
+
 ## 本轮边界与最短剩余命题（R1215–R1221）
 
 R1215固定phi的proper推前与R1216整坐标已证明；R1219–R1221进一步给真实Omega的整模型、全精度尾界、六重对称及固定挠点读取。后者仍用a_p=[beta^m−1]phi，固定的是m和目标挠点，原微分和其值随p变。计算留数的几何/截断疑问已消除，未提供无穷多个非零值。
@@ -16,7 +22,7 @@ R1217把原一次七邻36对上界缩至四对，8曲线全秩零。R1218的居�
 
 ## 六个异常锥之后的同一横向缺口
 
-[六sigma原积分](notes/2026-12-07-six-sigma-factors-and-the-original-exceptional-cones.md)把原S分成两个度17截面，保留互补坐标的度34加法公式与真p-core付清全部六个近相消锥。在固定正密度分裂射线上，(1−1/barπ)G'_S(0)≡I_gen modp；mixed项在p²，完整锥修正收敛并在p。仍须对整个指定generic double-unit积分证明无穷p非零。p=13873、π=1+68sqrt(−3)的双递推校准给h_(p−1)≡12667p modp²、G'_S≡603、I_gen≡7238；这仅是单素证书，公开Actions已配置，待回执。
+[六sigma原积分](notes/2026-12-07-six-sigma-factors-and-the-original-exceptional-cones.md)把原S分成两个度17截面，保留互补坐标的度34加法公式与真p-core付清全部六个近相消锥。在固定正密度分裂射线上，(1−1/barπ)G'_S(0)≡I_gen modp；mixed项在p²，完整锥修正收敛并在p。仍须对整个指定generic double-unit积分证明无穷p非零。p=13873、π=1+68sqrt(−3)的双递推校准给h_(p−1)≡12667p modp²、G'_S≡603、I_gen≡7238；这仅是单素证书，公开run47713237104/job146283566618已成功，源和stdout哈希见六sigma笔记§6。
 
 这是原指定输入的真实局部消去：已付近相消锥及mixed项。没有减少横向非零命题数；单点kernel非零、固定底数Fermat商非零、有限多样本均不能代替I_gen整体的无穷素数非零。
 

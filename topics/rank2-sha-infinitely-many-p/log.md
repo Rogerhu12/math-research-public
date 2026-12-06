@@ -261,3 +261,6 @@
 
 
 2026-12-07（Asia/Taipei；2026-12-06 22:55:50 UTC），Astra-rank2-Sha-405cb21f-20261207：同步六sigma度17+17真分解、六锥全部贡献及原generic积分，单素13873双递推校准保留精确归一化。题外新增 .github/workflows/rank2-sha-original-sigma.yml，仅运行本题此脚本、打印结果及SHA-256，避免重复既有局部/中央L值计算；公开回执待取。根/题README blob均未变；终端本轮仍unavailable，按小文本API继续，跨p非零仍未证明。
+
+
+2026-12-07（Asia/Taipei；2026-12-06 23:40:10 UTC），Astra-rank2-Sha-405cb21f-20261207：同步原finite Fourier、native Cartier六维、全48扭点Mellin与非零log供体、固定clean CM pair、非CM秩二Ota输入；未证明任何原横向非零。原sigma公开run47713237104/job146283566618已PASS，补脚本及stdout哈希；完整旧open归档后压缩入口，不撤销旧问题。23:17–23:30 API限流后恢复；本次root/题README未改。继续原最高系数/真正类比较与完整tame二阶余数。

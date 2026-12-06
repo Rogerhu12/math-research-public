@@ -136,3 +136,17 @@ The normalization of the last two outputs follows from the same ordinary formal 
   \Omega_p^{p-1}h_{p-1}\equiv G_S(t_*)\equiv-pJ\pmod{p^2}.
 \]
 The checked integer \(175729291=12667p\) therefore gives \(J\equiv-12667/2=603\bmod p\). Equation (7) with \(c\equiv1/2\) gives \(I_{\rm gen}\equiv7238\bmod p\) for the **entire specified double-unit integral**. This calibrates one prime.
+
+## 6. Public execution receipt
+
+The exact script passed in [Actions run 47713237104](https://github.com/Rogerhu12/math-research-public/actions/runs/47713237104), job 146283566618, on 2026-12-06 at 22:57:48 UTC (2026-12-07 06:57:48 Asia/Taipei). The workflow source is commit 1b8eaf50122cd57addb00bcef822f12e775bb8e4; the script was introduced in 51bbaecc3fee187b27bc62b5aa6985939c4a7714. The command was:
+
+~~~sh
+python3 topics/rank2-sha-infinitely-many-p/scripts/check_original_sigma_generic_integral.py
+~~~
+
+The output is the six integers in §5. SHA-256 of the exact script is
+`8035808d2fd67361ae7ef0524996b97a5b70911c7d6fe514b2b91e7bd1ce0cc5`;
+SHA-256 of stdout, including its terminal newline, is
+`2b7585a3719cf838b225fed34b4a9f930bfa83d8e160c70cc05ee109c595a529`.
+Only source, parameters, run identifier and hashes are retained. This successful finite calibration does not prove nonvanishing at infinitely many primes.

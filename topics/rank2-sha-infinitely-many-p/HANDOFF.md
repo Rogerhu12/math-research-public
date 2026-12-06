@@ -24,29 +24,41 @@ $$
 
 R1215的proper推前使用固定phi；R1219–R1221的实际单孔Omega仍由a_p=[beta^m-1]phi构造。固定的是m及目标挠点，不能把a_p或输入微分当作p无关对象。
 
-## 实际剩余问题
+## 原始输入及尚未证明的命题
 
-令D_p=G_H(0)G'_{S,p}(0)。最短充分目标仍是无穷不同适用普通p有D_p非零。新几何读数中，p>=7时
+**E17原源。** R295只给 $G'_{S,p}(0)\ne0$ 充分；其逆尚未证明。R1219–R1221的真实E289迹、全精度尾界和固定挠点读取已付，仍可从无穷p的 $v_p(M_{0,p})<5$ 完成。R1215的proper映射phi固定；R1219的单孔实际映射 $[\beta^m-1]\phi$ 和输入随p变。
+
+[六sigma分解](notes/2026-12-07-six-sigma-factors-and-the-original-exceptional-cones.md)以度17+17保留互补坐标，付清六个近相消锥；在固定正密度射线上 $(1-1/\bar\pi)G'_S(0)\equiv I_{\rm gen}\pmod p$。[完整有限Fourier](notes/2026-12-07-fourier-multipliers-on-the-complement-of-the-six-original-cones.md)消掉两固定Fermat商，保留真实谐和矩及两输入的第一对数矩。常规二项重组恰回原门，不能从某个kernel值非零完成。
+
+[原E17的Cartier公式](notes/2026-12-07-the-degree-p-isogeny-and-cartier-polynomial-of-the-original-generic-integral.md)用单个degree-p同源和先除p的整导数，给
 $$
--\operatorname{res}_O(F_\eta\Omega_p)\equiv
-M_{0,p}:=(\Omega_p/\omega)(0,17)\pmod{p^5}.
+\eta_p=dB_p,\quad B_p\in\langle x^2,x^5,x^8,x^{11},x^{14},x^{17}\rangle,\qquad
+504I_{\rm gen}=-34(\sigma^{34}B_p)(O).
 $$
-证明无穷p有v_p(M_(0,p))<5就够；当前未证明。更高精度已有R1220/21的真实有限读取，不能把有读取算法等同于无限多个成功素数。
+所有有限极点已经消除。这是**随p变化**的原向量；不能据有限维性直接声称固定兼容系统或非零。
 
-[标准等权CM三元组笔记](notes/2026-12-07-a-standard-equal-weight-cm-triple-and-the-remaining-rank-two-class.md)付清特定17处局部整数积分，并定位V12、四个CM因子及adjoint (0,2)分支。原两个独立点的(log P)Q-(log Q)P非零；与实际广义Kato类作非零比例比较仍属Darmon–Rotger猜想3.12所需的新算术输入，不能挪用(2,0)定理或先假设Selmer维数二。标准对照与整个原选择器的精确比较和相应augmentation局部控制也须保持明确。
+[全部48个17扭点](notes/2026-12-07-a-nonzero-logarithm-trace-on-all-48-level-17-torsion-orbits.md)同时读这个最高系数与整个原Mellin函数：$84G'_S=\sum_T\beta_T L'_T(0)$，$\beta_T=X_T^{42}/D'_{17}(X_T)$。每个真实质量 $L_T(0)=-84(1-1/\bar\pi)g(X_T)$ 非零。原 $g(X_T)$ 的48个对数逐p对代数数线性独立，非零对数供体已付；**与实际对数斜率的比较未付**。同一个p=13873已否定两种直接归一相等。须给真实全深算术比较，或直接证明原最高系数在无穷p非零。
 
-[六sigma原积分](notes/2026-12-07-six-sigma-factors-and-the-original-exceptional-cones.md)把原S分成两个度17截面，保留互补坐标的度34加法公式与真p-core付清全部六个近相消锥。在固定正密度分裂射线上，(1−1/barπ)G'_S(0)≡I_gen modp；mixed项在p²，完整锥修正收敛并在p。仍须对整个指定generic double-unit积分证明无穷p非零。p=13873、π=1+68sqrt(−3)的双递推校准给h_(p−1)≡12667p modp²、G'_S≡603、I_gen≡7238；这仅是单素证书，公开Actions已配置，待回执。
+**固定新CM三元组。** [辅助角色替换](notes/2026-12-07-a-fixed-auxiliary-cm-pair-on-the-six-sigma-ray.md)在研究p之前固定xi；保留两个运动因子E17/E4913，另外两个中心值非零，共同tame层gcd=3，并在原分裂射线上使两个unary各自distinguished。其已接收文献的解析分解给新triple与原G同阶。真正目标仍是指定原导数或该实际类的无穷p非零，辅助中心值不供给它。
 
-其他原始路线全部保留在[open](open.md)、[GAPS](GAPS.md)及其旧档链；此次没有证明主量词，也没有把“局部实现疑问减少”写成主目标已近完成。
+**另一条固定非CM曲线。** [双2同源下降和Ota门](notes/2026-12-07-a-rank-two-non-cm-curve-and-one-tame-quadratic-coefficient.md)对 $E:y^2=x^3+5x^2-12x$ 手证秩恰二。Baker–Harman给无穷q有 $p=P^+(q-1)>q^{0.677}$；所有充分大者自动满足已发表Ota2018的局部条件，允许普通和超奇异p。剩余明确充分命题是：其中无穷q有
+$$
+B_E(q)=\sum_{a=1}^{q-1}[a/q]^+_E
+       \binom{\operatorname{ind}_g(a)\bmod p}{2}\ne0\quad\hbox{in }\mathbf F_p .
+$$
+这是完整Néron模符号之和，不替成某一前段、整数提升或几何高度。可用q的无穷性已付，原二次余数非零仍未付。
+
 
 ## 公开计算与提交
 
+原sigma双递推在[run47713237104](https://github.com/Rogerhu12/math-research-public/actions/runs/47713237104)/job146283566618成功；p=13873给h_(p−1)=12667p modp²、G′=603、I_gen=7238。源与stdout哈希见六sigma笔记§6；仅单素校准。
+
 纯整数局部脚本及八曲线纯有理中央L值脚本已在[run 47705671403](https://github.com/Rogerhu12/math-research-public/actions/runs/47705671403) / job146259541169、提交cd9ce993070e4f01374e4599d473ec8534d29871成功。参数、4个SHA-256见R1217及[回执](notes/2026-12-07-original-local-certificate-run.md)；只留脚本和哈希，不提交重算输出。
 
-已推关键提交：箭头更正c03bb08b4955720f6ffd274bb5e3f1460e1ca2e6；R1215 d6d95f993edb35bd06a6a6ab4fd29141fb84dc5d；R1216 3b5c1aa69f62155ce8425140046963fde34e5b16；R1217 b418d2ca6c715d56de605b24b767d41ce1287bc8；R1219 ba24414769791a068e5421605605af753aec3135；R1220 4c4e8102f6b5e4bb6757eb6d149dfbbcae74b2fe；R1221 96075469de867d17c800a481c71e01755ba1f389；三元组笔记586ad31252b36ac481fbd91f845647bc07dfa249。R1218及R1219–21索引同步提交655b7204518ea0e2054cf4a7e8fa9ed7c4a9ffe9；六因子笔记c6d296a688fb1eb019829e43197ac55471b4de3f，双递推脚本及归一化51bbaecc3fee187b27bc62b5aa6985939c4a7714。
+R1215–R1221、全部新笔记和两组公开脚本均已独立推送，具体证明/回执及提交号见链接；索引持续登记。
 
 ## 同步与执行环境
 
-公开读取点 3be860449ee9edfcd3f52d9cffb72f1ad3b55012；根/题README blob为b9484a599d60e395cafa7258690df32bca330fc2 / b886e004cde6a04de19351954aca986d939db3bb。本轮多次核对均未新增规则；题README只由本会话更新过状态，完成标准不变。私根blob f91824ac60d4bc6180e9920d249caacfde83f714也未变；QUEUE当前仍为“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”，领取提交47d8ec01042fda384927f147e40dc948e2c63b32。
+公开读取点 4470bf148d4586c3c9fa57c9d9d79f77ecc4c66b；根/题README blob为b9484a599d60e395cafa7258690df32bca330fc2 / b886e004cde6a04de19351954aca986d939db3bb。本轮多次核对均未新增规则；题README只由本会话更新过状态，完成标准不变。私根blob f91824ac60d4bc6180e9920d249caacfde83f714也未变；QUEUE当前仍为“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”，领取提交47d8ec01042fda384927f147e40dc948e2c63b32。
 
-**本轮未成功执行部分克隆或实际git pull。** 所选终端环境持续unavailable，最近重试为2026-12-06 22:55 UTC；一直使用根规则8/17允许的小文本API及可用的JS/公开Actions继续。API于21:14–21:30、22:15–22:30 UTC两度限流，已退避并补交。每次提交使用最新main tree及expected-sha非强推；竞态失败后重读、合并、重建直到成功。恢复终端后仍应部分克隆/pull，再只读根与题README差异。前会话历史实际pull回执仅见旧交接，不冒充本次git操作。
+**本轮未成功执行部分克隆或实际git pull。** 所选终端环境持续unavailable，最近重试为2026-12-06 22:55 UTC；一直使用根规则8/17允许的小文本API及可用的JS/公开Actions继续。API于21:14–21:30、22:15–22:30、23:17–23:30 UTC三度限流，统一退避后恢复并补交。每次提交使用最新main tree及expected-sha非强推；竞态失败后重读、合并、重建直到成功。恢复终端后仍应部分克隆/pull，再只读根与题README差异。前会话历史实际pull回执仅见旧交接，不冒充本次git操作。

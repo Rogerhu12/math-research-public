@@ -2,6 +2,17 @@
 
 [截至 R1099 的完整索引](results-before-R1100-20261204.md)，逐字保留全部相对链接和旧档链。
 
+## 本会话后续独立研究笔记
+
+- [原六sigma与全部异常锥](notes/2026-12-07-six-sigma-factors-and-the-original-exceptional-cones.md)：完整I_gen公式；p=13873双递推公开run47713237104成功。
+- [原有限Fourier及超几何取系数](notes/2026-12-07-fourier-multipliers-on-the-complement-of-the-six-original-cones.md)：保住两真实log矩，固定Fermat项严格消去；独立校准与原判据一致。
+- [degree-p同源与native Cartier](notes/2026-12-07-the-degree-p-isogeny-and-cartier-polynomial-of-the-original-generic-integral.md)：原I_gen落E17上六维exact primitive的最高项，系数仍随p。
+- [全48个17扭点的Mellin读数与非零log供体](notes/2026-12-07-a-nonzero-logarithm-trace-on-all-48-level-17-torsion-orbits.md)：完整全深公式与逐p非零供体已付，原比较未付且两直接归一被排。
+- [固定辅助CM pair](notes/2026-12-07-a-fixed-auxiliary-cm-pair-on-the-six-sigma-ray.md)：保原两运动因子、共同tame层gcd3、同射线distinguished；解析同阶未给横向非零。
+- [非CM rank2与单tame二次系数](notes/2026-12-07-a-rank-two-non-cm-curve-and-one-tame-quadratic-coefficient.md)：固定曲线双下降、已发表Ota门及无穷合格q已付，原二阶余数非零未证。
+
+以上笔记区分已证明的转换/算例和未证明的最终非零，均不宣称本课题完成。
+
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
 - **R1221（已证明，中间结果）**　[原迹的六重对称与固定挠点读数](results/R1221-the-sixfold-symmetry-and-fixed-torsion-readers-of-the-original-trace.md)。真实范数支撑迫n≡1 mod6，pointed模参数和trace给Omega=G_p(x³)omega；小固定挠点轨分别精确读取5、11、17位并含全部尾界，仍缺跨p非零。
