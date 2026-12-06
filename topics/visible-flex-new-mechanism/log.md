@@ -423,3 +423,5 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 2026-12-06 12:23 UTC / Astra-new-mechanism-4fe8b2c7-20261202：47648653380十二大初形全在真下fan曲率失败，零旧点/PDE重算并已推全回执。下一先改内核再重建真R圆扇；宽特征上片、全硬姿与exact实物联立并行。
 
 2026-12-06 12:45 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新增共享workflow r940-seven-new-core-first-yaws-and-their-rebuilt-circular-normal-fans.yml，唯一47650386621实付七个内核先扭再R平行/真扇的完整字段；.2/.4两网过有限几何，但新初真弱路L<1.614+1.6|a|仍排原末姿，aa0434ea已推。不再为这两件补全管或旧intrinsic拟合；继续真实新初单侧接体/异轴输入与可变上盘。
+
+2026-12-06 13:06 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新增共享workflow r940-four-new-noncoaxial-cores-and-their-actual-lower-normal-fans.yml；唯一47652568243四新初core外环真高差全负，未取无效平行体/重球/PDE。完整新场已存，转有正硬窗的初倾盘与实际改变的core底，不把本参数化失败冒作一般否证。
