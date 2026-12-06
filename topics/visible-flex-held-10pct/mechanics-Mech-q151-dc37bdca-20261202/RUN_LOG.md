@@ -69,3 +69,14 @@ H6其余四角100原控按9整原件逐字复放，97个不同x/G5；92内部点
 ### 241 — 独立80°手持热点、原750定幅点与必要窗口
 
 H6固定自由独立80°的4197允许方向场在G5/G3×4096已驻；4185→4197开口/矩差.0283%/.5610%，中面2.0489%另列，独立8192、读峰及谱仍待，不加224真实前缀。两接收器按15完整原件逐字复放。10任务先接该实际终场，再核半转与60°原几何，并核H1/H2共25个峰或端点；原完整曲线和已过物量直接用。[原范围与命令](notes/reproduction_batch241_4f20805d.md)。
+
+### 第242–256批的实际运行
+
+| 批次 | 已取得的结果与接续 |
+|---|---|
+| 242–247 | 60°固定弦M9测得局部折点，原井与鞍有同支能差。H150定幅端与自由方位峰取各自原场，两种手持释放保留母场。[242](notes/reproduction_batch242_4f20805d.md) · [243](notes/reproduction_batch243_4f20805d.md) · [244](notes/reproduction_batch244_4f20805d.md) · [245](notes/reproduction_batch245_4f20805d.md) · [246](notes/reproduction_batch246_4f20805d.md) · [247](notes/reproduction_batch247_4f20805d.md) |
+| 248–252 | 90° M13在.00218 mm取得井、鞍及净垒，M11→M13差7.603%。实测手持表合至234点，并接续原圈与目标角窗。[248](notes/batch248_measured_M13_barrier_thinner_wall_and_actual_hand_archives_4f20805d.md) · [249](notes/batch249_original_grip_stops_H060_zero82_and_thirty_degree_walls_4f20805d.md) · [250](notes/batch250_actual_fold_centers_M15_endpoint_work_and_retained_upper_source_4f20805d.md) · [251](notes/batch251_measured_grip_archives_local_strain_directions_and_figures_4f20805d.md) · [252](notes/batch252_four_actual_235_held_parents_and_unchanged_first_returns_4f20805d.md) |
+| 253–255 | 签名工件补齐五条手持路径的22点，5°主表至256点。.8 mm软同步实收45°及90°的四次释放，.8 mm软自由270°积分及面网已过，中面峰空间差3.868%。H150/.1、.2、.8 mm的三个自由方位矩峰已核相邻材料空间。[253](notes/batch253_selected_material_fields_and_original_grip_outputs_4f20805d.md) · [254](notes/batch254_six_local_membrane_directions_and_accepted_phase5_4f20805d.md) · [255](notes/batch255_actual_archives_and_two_remaining_field_corrections_4f20805d.md) |
+| 256 | .8 mm软同步70°至90°八个2.5°点与5°实场同角比较，.2 mm软自由295°的同场4096余力2.05890×10⁻⁵超门。H150/.4 mm去160°峰通过两轴九量，四个自由方位峰共36/36。60° M11实井幅8.49188 mm，鞍侧第二截面G3已存108/328。[256](notes/batch256_measured_hand_windows_and_original_branch_recovery_4f20805d.md) |
+
+第256批提交 `619a39a7a85f8d5353211b3bf17d5f34f06b9ed8`，Actions 运行 [47628505251](https://github.com/Rogerhu12/math-research-public/actions/runs/47628505251)。两份原档读取与一份鞍侧续算各有独立的稳定作业参数。R60两次真实拉取分别于08:11:53.377129和08:11:56.844030 UTC完成。[第256批来源表](results/source_receipts/public_batch_256_sources_4f20805d.json) · [双仓实际时刻](results/source_receipts/rules_refresh_round60_artifact_4f20805d.json)
