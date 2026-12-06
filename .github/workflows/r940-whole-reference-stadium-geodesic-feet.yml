@@ -1,0 +1,53 @@
+name: Initial stadium meridian foot map and actual terminal rays
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/run-whole-reference-foot-rays-20261206.txt']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  geodesic-foot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_shoot_all_initial_stadium_cap_normal_geodesics_and_price_the_actual_terminal_hard_tangents.py
+      - name: Restore both original scientific fields and check their identities
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = 54ea7190110fd3437ef032ea4d51363d401ac264
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_shoot_all_initial_stadium_cap_normal_geodesics_and_price_the_actual_terminal_hard_tangents.py)" = 824adae4972696dc5c98784c07fada6a4dd9d7d4
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16005963481/zip" > "$RUNNER_TEMP/reference.zip"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16009552109/zip" > "$RUNNER_TEMP/hard.zip"
+          echo "375ef4fad14dd9a66f86f5a0e4abb25ed7896f2ba434f9ccce0ef03645c093a4  $RUNNER_TEMP/reference.zip" | sha256sum -c -
+          echo "6e02645287100990c5ef17ba5c7efe2e986131f3c4e68d232283fc8348c994f0  $RUNNER_TEMP/hard.zip" | sha256sum -c -
+          unzip -j "$RUNNER_TEMP/reference.zip" '*d180-phase0-whole-upper.npz' -d "$RUNNER_TEMP"
+          unzip -j "$RUNNER_TEMP/hard.zip" '*actual-3.npz' -d "$RUNNER_TEMP"
+      - name: Integrate the original reference and only evaluate the saved hard frame
+        run: |
+          python3 -m venv "$RUNNER_TEMP/foot-venv"
+          "$RUNNER_TEMP/foot-venv/bin/pip" install --only-binary=:all: numpy==2.5.5 scipy==1.18.1
+          "$RUNNER_TEMP/foot-venv/bin/python" topics/visible-flex-new-mechanism/scripts/r940_shoot_all_initial_stadium_cap_normal_geodesics_and_price_the_actual_terminal_hard_tangents.py --reference "$RUNNER_TEMP/d180-phase0-whole-upper.npz" --current "$RUNNER_TEMP/actual-3.npz" --out fields
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: entire-reference-foot-map-and-terminal-stadium-rays
+          path: fields/
+          if-no-files-found: warn
+          retention-days: 45
