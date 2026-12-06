@@ -1,0 +1,87 @@
+name: Replay the cached pulse source preparation
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/larger-199e704e-cached-pulse-source-replay.yml']
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 60321451c058c6a51da58c37ae5ec6f2d1145f74
+          path: historical
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-larger-amplitude/computations/
+            /topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-cached-pulse-actual-source-prepared*.json
+      - uses: actions/checkout@v4
+        with:
+          ref: 5605d4d2686ad6e85574c5dc19cbff0c790eedda
+          path: census
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flex-larger-amplitude
+            .github/workflows
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reproduce and identify every recorded consumer
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m pip install 'numpy==2.1.3' 'scipy==1.14.1'
+          topic=topics/visible-flex-larger-amplitude
+          old=/workspace/scratch/c0de65fac774/math-research-recovered
+          sudo install -d -o "$(id -u)" -g "$(id -g)" "$old"
+          mkdir -p "$old/$topic/notes" "$GITHUB_WORKSPACE/receipt"
+          cp -a "historical/$topic/computations" "$old/$topic/"
+          export HIST="$GITHUB_WORKSPACE/historical/$topic" OUT="$GITHUB_WORKSPACE/receipt" CENSUS="$GITHUB_WORKSPACE/census"
+          cd "$old/$topic"
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json,os,subprocess
+          sha=lambda b:hashlib.sha256(b).hexdigest()
+          hist,out=Path(os.environ['HIST']),Path(os.environ['OUT'])
+          name='2026-11-12-strong-cached-pulse-actual-source-prepared'
+          report=Path('notes')/(name+'.json')
+          manifest=Path('notes')/(name+'-stable-files.json')
+          original=(hist/report).read_bytes()
+          metadata=(hist/manifest).read_bytes()
+          h='22d60ee742920f33918833eaad6d7902f985436bc85ea8dacbed82f25f212b22'
+          assert len(original)==20524 and sha(original)==h
+          assert len(metadata)==601 and sha(metadata)=='71ec34c196351457f97661d9ee3b1648a323585d61a311041aaba91e04955ee1'
+          program='computations/strong_cached_pulse_actual_bvp.py'
+          inventory=json.loads(metadata)['files']
+          assert [r['path'] for r in inventory]==[program,str(report)]
+          claimed=json.loads(original)
+          pins=claimed['provenance']['source_sha256']
+          assert len(pins)==20
+          for p,d in pins.items():
+              assert sha(Path(p).read_bytes())==d,p
+          cmd=['python','-u',program,'--prepare-composed-source-record',str(report)]
+          run=subprocess.run(cmd,stdout=subprocess.PIPE,check=True)
+          worker='455b08a4998f893cdf2feb18f19f68cb30bd689033e0208b72db59f69da968d7'
+          assert json.loads(run.stdout)==dict(prepared=True,production_executed=False,transformed_source_sha256=worker)
+          assert report.read_bytes()==original and claimed['source_bytes']==44193
+          digest='topics/visible-flex-larger-amplitude'
+          cmd=['git','-C',os.environ['CENSUS'],'grep','--threads=1','-Il','-F','-e',name,'-e',h,'-e',sha(metadata),'-e','b432b62277a1cb4dd6527da2fb733a0c68e84f4fd145d1f119ce04fa6ee1fb53','-e','bf4a1cfdf8dbe31c692eb61f60fd372571fe393b','-e','7c17c5d40a58deae3c7a5afacb5e4395da7342fd','HEAD','--',digest,'.github/workflows']
+          hits=subprocess.check_output(cmd,text=True).splitlines()
+          (out/'references.txt').write_text('\n'.join(hits)+'\n')
+          print('consumer references:',hits)
+          assert set(hits)=={'HEAD:'+digest+'/'+str(manifest),'HEAD:'+digest+'/notes/2026-11-12-root-r84-r87-stable-batch-v2.json'},hits
+          (out/'original.json').write_bytes(original)
+          (out/'stdout.txt').write_bytes(run.stdout)
+          print('20 sources; reproduced 44,193-byte worker and exact 20,524-byte record; only the retained inventories name this historical report')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cached-pulse-source-replay
+          path: receipt/
+          if-no-files-found: error

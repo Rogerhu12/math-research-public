@@ -78,6 +78,8 @@
 - af580caa45fad8f83069fd86585157cf83fd3963
 - 09ab50dae8fc16da2ecda6349b8e8c1d1e55dca6
 - f39ce785414b2d610f58674c871fff3282851603
+- c0ba1a670b49d29d6b04d47ec007c8ad956d8a55
+- c49190eab9745f30c63588e060200d62873110d9
 
 继续每次pull只读规则差异并记号，至少每小时一次；API不算pull。隔离public-publish实际pull --rebase、普通push，NFF立即循环。代理mother-publish另真pull读0e613927b7020b37caca317d80e6a1bd34203e98且双README无变；旧3处交接冲突双方记录全保。
 
