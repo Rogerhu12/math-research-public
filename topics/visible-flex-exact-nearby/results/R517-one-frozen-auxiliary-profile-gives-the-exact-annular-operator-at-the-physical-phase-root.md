@@ -77,3 +77,7 @@ $$
 On the regular closed metric the Kazdan–Warner identity and integration by parts give $\kappa\int Z_{\rm eff}\operatorname{div}_\gamma X_{\rm ax}\,d\mu=0$. The inequality forces $\kappa=0$. Since the output flow and its positive multipliers are invertible, the remaining annular equation is precisely $F=0$; both true cap and gauge equations are the original ones. Conversely a physical zero with $\kappa=0$ plainly gives zero in the new row. This proves equality of the physical complete solution sets in the stated neighborhood even though the two choices of augmented residual can differ at an unmatched field away from the anchor.
 
 [Q160 physical profile and low-border budgets](../notes/2026-12-07-e68bc6c3-R487-frozen-physical-profile-at-the-locked-point.mjs) · [Short directed receipt](../notes/2026-12-07-e68bc6c3-R487-frozen-physical-profile-at-the-locked-point-receipt.json)
+
+## The actual two-label shooting interval
+
+At the same R516 physical root, $|c_*|<8.959390\cdot10^{-11}$, $|\nu_*|<7.860204\cdot10^{-10}$ and $|\kappa_*|<5.019300\cdot10^{-14}$. In the frozen-profile equation of this result the two actual full radial inverse bounds become $4690.576$ and $3091.614$; after eliminating the $m=7$ border, the weak source at physical material $j\ge1120$ is $<2.018\cdot10^{-10}$. [Complete interval calculation, other high tails and source bounds](../notes/2026-12-07-e68bc6c3-R487-analytic-label-locked-border.md)

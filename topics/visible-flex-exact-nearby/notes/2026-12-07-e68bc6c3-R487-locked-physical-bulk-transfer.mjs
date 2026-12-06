@@ -8,8 +8,8 @@ function smoothWeight(X){
 }
 
 function negpos(n){return[-n,n];}
-export function lockedBulkTransfer(){
- const cm=I('.00000002394898673'),s=I('.0000002040833'),kap=I('.00000000002722'),length=I('11.970'),W0=I('.63157593'),M=I('1.141'),C=I('7.525'),X=I('8.152'),ST=I('15.677'),P=I('1.511'),A=I('.512'),R=I('4.425'),G2=add(sq(P),sq(A)),F=I('.000000001885'),wmax=I('2.966'),Kall=I('2.477'),len=I('2.45'),K=sq(I('.998')),us=sqrt(sub(U,K)),h=add(U,us);
+export function lockedBulkTransfer({scalar='.00000002394898673',collar='.0000002040833',auxiliary='.00000000002722'}={}){
+ const cm=I(scalar),s=I(collar),kap=I(auxiliary),length=I('11.970'),W0=I('.63157593'),M=I('1.141'),C=I('7.525'),X=I('8.152'),ST=I('15.677'),P=I('1.511'),A=I('.512'),R=I('4.425'),G2=add(sq(P),sq(A)),F=I('.000000001885'),wmax=I('2.966'),Kall=I('2.477'),len=I('2.45'),K=sq(I('.998')),us=sqrt(sub(U,K)),h=add(U,us);
  let sup=Z,kwsq=Z,supP=Z,supV=Z,deltaLoad=Z;
  function leaf(g,e,dd,w2,k,clo,dt){
   const E=exp(scale(g,2)),de=sub(E,U),dw=add(scale(cm,2),mul(de,G2)),wl=sub(W0,dw),J=div(U,mul(wl,sqrt(wl))),j5=div(J,wl),

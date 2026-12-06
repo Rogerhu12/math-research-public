@@ -8,7 +8,7 @@ function smoothWeight(X){
 }
 
 const sum=(...q)=>q.reduce(add),prod=(...q)=>q.reduce(mul),upper=q=>[abs(q),abs(q)],K=sq(I('.998')),W=I('.63157593'),r2=I('4.4311'),F0=I('.000000001884828'),axis=I('2.105'),slope=I('.000022976836'),P=I('1.511'),A=I('.512'),S=add(sq(P),sq(A)),Tsum=I('15.677'),M=I('1.141');
-export function priceTwoRows(cmax,nuMax,n=1024) {
+export function priceTwoRows(cmax,nuMax,n=1024,{terminalRadius=false}={}) {
  if(n!==1024)throw Error("the directed collar transfer fixes 1024 closed cells");
  const c=I(cmax),v=I(nuMax),len=I('2.45'),step=scale(len,1,n),u0=sqrt(sub(U,K)),north=add(U,u0);
  let second=Z,mixed=Z,weight=Z;
@@ -41,7 +41,8 @@ export function priceTwoRows(cmax,nuMax,n=1024) {
   cSlope=sum(I('.000174515'),prod(I(2),axis,capL),scale(mul(A_cc,c),1,2)),
   a0=sum(I('.0000000000000002105886'),mul(c,cSlope)),a1=add(slope,mul(c,mixed)),
   abound=sum(a0,mul(v,a1),scale(mul(second,sq(v)),1,2)),kap=div(abound,B),kp=div(sum(a1,mul(second,v),mul(kap,Bp)),B),
-  mean0=add(I('.0000000002772926'),mul(c,add(I(4),prod(I('.3'),axis,axis,axis,I('.0002'))))),
+  area0=terminalRadius?add(I('.000000000004896412'),prod(I('2.105'),sq(I('2.105')),add(I('.000000000000846263'),I('.00000000000004828840')))):I('.0000000002772926'),
+  mean0=add(area0,mul(c,add(I(4),prod(I('.3'),axis,axis,axis,I('.0002'))))),
   speed=I('.473974'),margin=sub(mul(v,speed),add(mean0,mul(kap,R))),
   mono=sub(speed,add(mul(kp,R),mul(kap,Rp))),
   nuStar=div(add(mean0,div(mul(a0,R),B)),mono);
