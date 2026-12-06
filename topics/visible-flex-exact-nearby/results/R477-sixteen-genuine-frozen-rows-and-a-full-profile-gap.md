@@ -70,3 +70,23 @@ $$
  -.0002045323992\le\xi\le.0001685892002
 $$
 the genuine function $d_4-\xi$ is strictly positive on the entire $t=0$ edge and strictly negative on the entire $t=1$ edge. Consequently a compact connected subset of $d_4^{-1}(\xi)$ meets both $s=5/8$ and $s=3/4$. This includes the zero level. It does not require a continuous selection of a frequency root as the material parameter varies.
+
+## Sixteen frozen rows at every parameter in the two first-root strips
+
+On the whole closed low strip $t=0,\ 0\le s\le1/16$, R445 pays the pointwise two-sided pressure width $.000066$. On the whole closed high strip $t=1,\ -1/16\le s\le0$, R458 pays $.0000746$. In the exact rational rim summation the low pressure is the R445 quadratic polynomial through physical $s=-1/8,0,1/8$, restricted to $x=8s\in[0,1/2]$. The high pressure uses $s=-1/16,-1/32,0$, with the full normalized material variable in $[-1,1]$. Jobs 145950563364 and 145950563514 of run 47607884605 selected the five previously unobserved finite pressures by the same 57 updates described above. The high endpoint $s=0$ uses the prior center selection. The rational checker compares the old certified pressure coefficients at each selected knot, encloses the polynomial on the indicated closed interval by Bernstein coefficients, then charges the simultaneous all-angle pressure, the true input transfer and the frozen negative donor errors. Its [sixteen-row enclosures, source inputs and five new pressure hashes](../notes/2026-12-06-e68bc6c3-matching-horizontal-faces/paid-sixteen-strips.json) bind the observations to the original barrier selections.
+
+The two strip-wide full-row bounds are
+$$
+\|D(0,s)\|_2>.00081963907,\qquad
+\|D(1,s)\|_2>.00119345020 .
+$$
+The coherent five-frequency estimate established above recovers more than $.000071149037$ from the componentwise input charge on each strip. It gives $\langle D(0,s)\psi\rangle>.000340302995$, $-\langle D(1,s)\psi\rangle>.003862159080$, and hence $\|D(1,s)\|_\infty>.00188992688$. On these same strips the eighth and fourteenth physical frequencies obey
+
+| Frozen row | Low strip | High strip |
+|---|---:|---:|
+| $d_4=\langle D\cos8\theta\rangle$ | $[.000507484519,.000605996087]$ | $[-.000407020039,-.000300281224]$ |
+| $d_7=\langle D\cos14\theta\rangle$ | $[.000091559514,.000193184074]$ | $[-.000538547533,-.000428853122]$ |
+
+Take $\phi=\cos8\theta-\frac32\cos14\theta$. The table gives $\langle D\phi\rangle\ge.000217708408$ everywhere on the low strip and $\langle D\phi\rangle\ge.000236259644$ everywhere on the high strip. This one functional separates from zero the closed convex hull in $L^2$ of all the returned defects on the two strips. Its normalized $L^2$ norm is $\sqrt{13/8}$, so every element of the hull has $L^2$ norm greater than $.00017078452$. The [integer checks](../notes/2026-12-06-e68bc6c3-matching-horizontal-faces/paid-sixteen-strips.mjs) verify these rounded inequalities.
+
+In particular take the genuine first-row roots supplied by R457 and R458. Their second rows have opposite signs. The convex combination of those two output defects cancelling the second row also has vanishing first row, yet its full-profile distance obeys the same strictly positive lower bound. Along any continuous path of actual R422 metrics connecting the roots, $d_4$ and $d_7$ each vanish somewhere by the table. These two crossings can occur at different parameters. The separator proved here controls the endpoint output hull. The outputs attained by the interior metrics on that path require their own comparison.
