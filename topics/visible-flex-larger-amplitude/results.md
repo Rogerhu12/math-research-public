@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- [R1368](results/R1368-an-exact-embedded-strong-polar-cap-with-a-certified-material-witness.md)：**已证明**：同一精确强极帽含真实极点及固定切口，全盘嵌入、全角曲率<2.812814，全部E3商后材料四分相移>.62031306451990；49,407径格和275×96整帽盒的有向整数源公有通过。闭体、reach与像差仍欠。
+
 - [R1367](results/R1367-a-thick-analytic-torus-with-a-validated-two-sided-infinitesimal-isometry.md)：**已证明**：同一精确双侧返回根上的厚闭解析环面，reach≥.430、D<4.132658及非环境m2无穷小等距场；公有完整区间核通过。原旋转g的二阶障碍明确，有限宏幅/正像差未付。
 
 - [R1366](results/R1366-an-exact-thick-image-changing-annulus-with-macroscopic-material-displacement.md): **已证明**：同一开放环带的精确共同平坦度量、全时间强C²嵌入、δmat/D₀>.20112、正像差与实际 reach≥.21 同时成立，包含边界最近点；完整有向源与小于5MB材料网格生成源公开。两边圈仍未封闭。
