@@ -75,4 +75,6 @@ Set the signed mean support $d_0$ on the negative branch, $2.08\le |d_0|\le2.12$
 
 The polar graph has $|a|+|b|\le .007$ throughout R478 and $0<c\le1$. The two row sums of $(w/\rho)\mathrm{II}$ are bounded by $(1+.007^2)/(1-.007)+.007$ and $1+.014$. Hence $|\kappa_i|<1.02\rho/w$ up to the poles, $<1.02$ in the south and $<1.02\sqrt{.835}/.27<3.46$ in the north. This verifies the polar shape requirement for the genuine chart solutions. Matching their two outgoing derivatives to an exact annular solution is an additional boundary equation.
 
+For the unperturbed **specific physical cut values of this final scalar**, the sharper [two-cap calculation](../notes/2026-12-06-e68bc6c3-R487-low-schur-final-cap-energy.md) bounds the complete normalized Dirichlet traces by $.001181174$ and $.000139510$. The recovered $|d_0|$ are in $[2.10317548,2.10317550]$ and $[2.10326932,2.10326933]$. On the full corresponding true caps $\|\mathrm{II}\|<1.000502$ and $<.634689$, respectively. The larger neighborhoods above allow an additional physical trace of weighted norm $4\cdot10^{-8}$ at either end.
+
 The selected scalar is a rigorously enclosed finite trial. A zero of the complete nonlinear equation, persistence of that zero after inserting both open grips, and realization of the final marked isometric family remain to be shown.
