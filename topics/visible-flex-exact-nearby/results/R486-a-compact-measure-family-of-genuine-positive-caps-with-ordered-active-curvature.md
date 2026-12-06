@@ -72,3 +72,10 @@ $$
 Apply (5) of the [one-level comparison](../notes/2026-12-06-e68bc6c3-matching-level-source/proof.md). At the first axis, keeping any one of these genuine fields fixed, the measured direct increment
 $\mathcal F(U_\mu,\kappa_{\mu_2})-\mathcal F(U_\mu,\kappa_{\mu_1})$
 at $x=M$ exceeds $3.2958\cdot10^{-8}$, from integrating the last bound against $\theta\,d\theta$. Its further positive angular integral exceeds $6.5136\cdot10^{-10}$ by integrating against $\theta^3d\theta/6$. These are bounds for the specified finite intrinsic control with the state held fixed. The physical output uses its own $U_{\mu_i}$ at each endpoint. No sign, inverse bound or full zero for this remaining state variation is supplied by (1a) or by compactness.
+
+
+## What becomes of the apparent one-level Volterra diagonal
+
+For the genuine response the [interior stress calculation](../notes/2026-12-06-e68bc6c3-matching-ordered-controls/state-kernel.md) shows that the kernel in the **location** $r$ of a radial control is smooth on compact strict interior bands, including after the intrinsic-control mollifier tends to a point at the fixed zero-measure base. In contrast the direct variation at fixed $U$, observed at any $\theta_0$ for which $r_0=U(M,\theta_0)\in(.002,.0073)$, starts as $(r_0-r)_+^4/(4h(r_0)|U_\theta(M,\theta_0)|^2)$. The genuine state term cancels this fourth-order corner. More quantitatively the true single-level first variation on $f(r)\cos(Nr)$ is $O_{j,f}(N^{-j})$ in the whole angular supremum norm for every $j$, at a fixed admissible base and smooth compact density $f$. No finite-order negative Sobolev norm of that density admits a uniform inverse bound from this measurement. This still allows the possibility of attaining one particular target in the compact image.
+
+The [two-resolution sampling](../notes/2026-12-06-e68bc6c3-matching-ordered-controls/design.md) separately recomputes the nonlinear Gauss return on actual selected R486 control profiles. Its finite changes are numerical diagnostics; they do not measure the unknown full-return error rigorously.
