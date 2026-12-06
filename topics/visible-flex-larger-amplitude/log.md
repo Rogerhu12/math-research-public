@@ -368,3 +368,8 @@ R1349源122dab6accb8e3c1c078ba606c75b301fed19138、证76ccbe17e73e63ff16e2e8bb0b
 ## 2026-12-06 · Three completed source reports recovered
 
 Actual push runs47587724620/47587724673 reproduced the cached-pulse20524B, pulse16637B and initial-laws-geometry17738B source reports exactly. Only these completed derived JSON outputs are retired under root15; all source programs, four actually generated adapters, independent inputs, historical consumers and active/unknown/final states remain. Permanent commands, identities and three successful artifacts: [recovery](notes/2026-12-06-three-source-preparations-recovery.md).
+
+
+## 2026-12-06 · R1355: one actual polar disk and its outward cone
+
+[R1355](results/R1355-regular-polar-cap-with-a-common-developable-cone.md) joins the public a3fb regular pole, all 727 annular cells and a common-circle developable cone through all six spatial jets. The complete material disk through R+1 is embedded and has continuous relative Gram≤5.71925449688e−7; after R+1/8192 it is exactly isometric. Full angular ruling J>.476059 for every outward radius and pure cone curvature<.366573. The true initial frame and finite turn errors are included. Source and a push workflow reproduce the local proof from public artifact15959756718. Actual compact shoulder closure, full-body curvature/reach and macro material motion are still required.

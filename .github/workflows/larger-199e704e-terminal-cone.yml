@@ -1,0 +1,50 @@
+name: Complete Cartesian cap and outward cone from a common circle
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-199e704e-terminal-cone.yml]
+permissions:
+  contents: read
+  actions: read
+env:
+  BF5E: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+  D: topics/visible-flex-larger-amplitude/computations
+jobs:
+  common-rim:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        persist-credentials: false
+        filter: blob:none
+        sparse-checkout: |
+          topics/visible-flex-held-10pct/scripts/resume_980f70e5
+          topics/visible-flex-larger-amplitude/computations
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47583648821'
+        artifact-ids: '15959756718'
+        merge-multiple: true
+        path: parent
+    - name: Integrate both physical frames and enclose the outward ruling
+      run: |
+        set -euo pipefail
+        mkdir joined
+        echo 'a3fb3ac79a2e08324408ff5904f28e5aa5d34a0e69aa4e91ab097db5bc63d950  parent/regular/field.json' | sha256sum -c -
+        c=parent/continuous
+        python "$D/199e704e_terminal_cone_field.py" joined/words.json parent/regular/field.json "$BF5E/parameters/keep-shared-cap/raw-100.json" "$c/continuous-rows.json" "$c/continuous-spins.json" "$c/direct-gram.json" parent/regular/whole-cap.json > joined/switch.json
+        node "$D/199e704e_terminal_cone_enclosure.cjs" "$BF5E/joint_positive_annulus_guard.cjs" joined/words.json 1024 1 1 > joined/cone.json
+        cat joined/switch.json joined/cone.json
+        sha256sum joined/*.json
+    - uses: actions/upload-artifact@v4
+      with:
+        name: terminal-cone-${{ github.run_id }}
+        path: joined
