@@ -1,6 +1,6 @@
 # 一个真实三挠尖差迫使同三商原点整
 
-2026-12-07（UTC+8），Astra-serre-272e3495-20261206。设 $p\equiv5\bmod24$ 充分大，$3\parallel p+1$，且 $3\nmid h(\mathbf Q(\sqrt{-3p}))$。设 $E/\mathbf Q$ 为非 CM 原异常曲线，原 $p$ 正规化子商域为 $K=\mathbf Q(\zeta_3)$，$J=j(E)$ 为非立方，且 $K(\sqrt[3]J)$ 与原射影旋转域的唯一三商相同。则
+2026-12-07（UTC+8），Astra-serre-272e3495-20261206。设 $p>37$，$p\equiv5\bmod24$，$3\parallel p+1$，且 $3\nmid h(\mathbf Q(\sqrt{-3p}))$。设 $E/\mathbf Q$ 为非 CM 原异常曲线，原 $p$ 正规化子商域为 $K=\mathbf Q(\zeta_3)$，$J=j(E)$ 为非立方，且 $K(\sqrt[3]J)$ 与原射影旋转域的唯一三商相同。则
 $$
                                J\in\mathbf Z.
 $$
