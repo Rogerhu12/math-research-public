@@ -1,0 +1,365 @@
+{
+  "producer": {
+    "run_id": 47579033572,
+    "job_id": 145859045027,
+    "case": "contact-H060-fixed-free-out45-polar-actual-stationary-halfstep480-of4131",
+    "source_commit": "2263f74c1bd13ad645905155b733be204de394b2",
+    "archive_id": 15960870908,
+    "archive_name": "q151-extension-47579033572-1-contact-H060-fixed-free-out45-polar-actual-stationary-halfstep480-of4131",
+    "archive_bytes": 1424318,
+    "archive_sha256": "2de1d84bea099ce6be5a992552a61dd7304aedb63ea3247890a06de5da4221c5"
+  },
+  "accepted_field": {
+    "C_over_C0": 1.0000184335848097,
+    "amplitude_ratio": 1.000018433584812,
+    "bending_J": 2.038465944159869e-11,
+    "constraint_residual": 1.8643145419323184e-16,
+    "contact_J": 4.072490420259727e-12,
+    "drive_torque_Nm": null,
+    "extra_sha256": "6f4d7a19aaea5ce8f07891df10a444e2a4cf525706369859eabc2f6cd0bf4f55",
+    "finger_J": 0.0,
+    "finger_N": [
+      0.0001297234086853736,
+      0.00012695442958911355
+    ],
+    "finger_travel_mm": [
+      0.0,
+      0.0
+    ],
+    "fingers": [
+      {
+        "active_area_mm2": 0.020490958222609094,
+        "active_nodes": 2,
+        "center_travel_mm": 0.0,
+        "current_skin_body_mm": [
+          0.24990268658881773,
+          52.09312827276763,
+          0.2533221068374877
+        ],
+        "outward_center_force_N": 0.0001297234086853736,
+        "peak_material": {
+          "chart": "shoulder",
+          "q": 0.0041643952659271444,
+          "side": 1,
+          "u": 1.5667057113605347
+        },
+        "peak_overlap_mm": 4.876216169691361e-05,
+        "pressure_normal_force_N": 0.00012972447533997437
+      },
+      {
+        "active_area_mm2": 0.02521960728062493,
+        "active_nodes": 2,
+        "center_travel_mm": 0.0,
+        "current_skin_body_mm": [
+          -0.24989872036540292,
+          -52.09308815020479,
+          0.11391117435991399
+        ],
+        "outward_center_force_N": 0.00012695442958911355,
+        "peak_material": {
+          "chart": "shoulder",
+          "q": 0.0018712991071635238,
+          "side": 1,
+          "u": 4.708298364950328
+        },
+        "peak_overlap_mm": 2.886763032350359e-05,
+        "pressure_normal_force_N": 0.00012695736171321274
+      }
+    ],
+    "lower_yaw_correlation": 0.999999998987739,
+    "membrane_J": 1.993103956789836e-12,
+    "min_area_ratio": 0.9999999769368184,
+    "operator_identity": "0425a098ce951e2c3f9d08439850e849e9b1ded32d83e684bb8fcb0de6cbc41d",
+    "pose_rotation_rad": [
+      -0.001062458589398174,
+      -0.0005090235092359346,
+      -0.7802992582125656
+    ],
+    "pose_translation_mm": [
+      0.030219568467056215,
+      -0.0002956385682722706,
+      -0.21118681055395952
+    ],
+    "projected_C_mm": 8.977446513001922,
+    "projected_S_mm": -6.137266641727424e-07,
+    "projected_inf": 4.311697904239262e-06,
+    "projected_l2": 9.079118809070039e-06,
+    "proper_pose": true,
+    "quadrature_strain_extrema": {
+      "exterior_max": 1.3890104822326364e-07,
+      "exterior_min": -1.1350046096284967e-07,
+      "interior_max": 1.538569680248562e-07,
+      "interior_min": -1.4195705364450783e-07,
+      "middle_max": 3.856062635471403e-08,
+      "middle_min": -2.448557225361952e-08
+    },
+    "shell_J": 2.2377763398388525e-11,
+    "source_rule": "g5t512",
+    "total_potential_J": 2.645025381864825e-11,
+    "upper_pose_min_correlation": 0.9999999965040967,
+    "x_sha256": "1b99ab5e930e0a1f3450c717158b5694b56dc9c5c507c1b653cc4f00db66e5d2"
+  },
+  "signed_progress": {
+    "member": "release_source/009-polar/progress.json",
+    "bytes": 152497,
+    "sha256": "5378b97590747df41f3d4bcf5a9a1ae9ad806a6bfedc6723a2f9d6e35455f4d5"
+  },
+  "chosen": "from_loaded",
+  "actual_source_axes": {
+    "angular_probe": {
+      "observables": {
+        "above_two_percent": [],
+        "items": {
+          "bending_J": {
+            "absolute_difference": 7.94868869875175e-25,
+            "coarse": 2.0384659441597895e-11,
+            "fine": 2.038465944159869e-11,
+            "relative_to_fine": 3.899348292535598e-14
+          },
+          "exterior_max_abs_strain": {
+            "absolute_difference": 0.0,
+            "coarse": 1.3890104822326364e-07,
+            "fine": 1.3890104822326364e-07,
+            "relative_to_fine": 0.0
+          },
+          "interior_max_abs_strain": {
+            "absolute_difference": 0.0,
+            "coarse": 1.538569680248562e-07,
+            "fine": 1.538569680248562e-07,
+            "relative_to_fine": 0.0
+          },
+          "membrane_J": {
+            "absolute_difference": 6.12226744388613e-24,
+            "coarse": 1.9931039567837138e-12,
+            "fine": 1.993103956789836e-12,
+            "relative_to_fine": 3.071725096440464e-12
+          },
+          "middle_max_abs_strain": {
+            "absolute_difference": 0.0,
+            "coarse": 3.856062635471403e-08,
+            "fine": 3.856062635471403e-08,
+            "relative_to_fine": 0.0
+          },
+          "shell_J": {
+            "absolute_difference": 6.917944107328251e-24,
+            "coarse": 2.2377763398381608e-11,
+            "fine": 2.2377763398388525e-11,
+            "relative_to_fine": 3.091436791143492e-13
+          },
+          "surface_most_compressive_strain": {
+            "absolute_difference": 0.0,
+            "coarse": -1.4195705364450783e-07,
+            "fine": -1.4195705364450783e-07,
+            "relative_to_fine": 0.0
+          },
+          "surface_most_tensile_strain": {
+            "absolute_difference": 0.0,
+            "coarse": 1.538569680248562e-07,
+            "fine": 1.538569680248562e-07,
+            "relative_to_fine": 0.0
+          },
+          "total_potential_J": {
+            "absolute_difference": 6.914712933060466e-24,
+            "coarse": 2.6450253818641337e-11,
+            "fine": 2.645025381864825e-11,
+            "relative_to_fine": 2.614233111133844e-13
+          }
+        },
+        "zero_fine_denominator": []
+      },
+      "projected_inf": 4.311697904172909e-06,
+      "rule": "g5t256",
+      "stationary": true
+    },
+    "radial_probe": {
+      "observables": {
+        "above_two_percent": [],
+        "items": {
+          "bending_J": {
+            "absolute_difference": 3.511682522611933e-20,
+            "coarse": 2.0384659406481865e-11,
+            "fine": 2.038465944159869e-11,
+            "relative_to_fine": 1.7227084576383414e-09
+          },
+          "exterior_max_abs_strain": {
+            "absolute_difference": 1.9349122422297662e-13,
+            "coarse": 1.3890085473203942e-07,
+            "fine": 1.3890104822326364e-07,
+            "relative_to_fine": 1.3930148598444487e-06
+          },
+          "interior_max_abs_strain": {
+            "absolute_difference": 5.107057102087629e-13,
+            "coarse": 1.53856457319146e-07,
+            "fine": 1.538569680248562e-07,
+            "relative_to_fine": 3.319353791803933e-06
+          },
+          "membrane_J": {
+            "absolute_difference": 1.4129723124633224e-22,
+            "coarse": 1.993103956648539e-12,
+            "fine": 1.993103956789836e-12,
+            "relative_to_fine": 7.089305641332958e-11
+          },
+          "middle_max_abs_strain": {
+            "absolute_difference": 5.463954360721362e-12,
+            "coarse": 3.855516240035331e-08,
+            "fine": 3.856062635471403e-08,
+            "relative_to_fine": 0.0001416977595347954
+          },
+          "shell_J": {
+            "absolute_difference": 3.5258121245675315e-20,
+            "coarse": 2.2377763363130404e-11,
+            "fine": 2.2377763398388525e-11,
+            "relative_to_fine": 1.5755873640264842e-09
+          },
+          "surface_most_compressive_strain": {
+            "absolute_difference": 0.0,
+            "coarse": -1.4195705364450783e-07,
+            "fine": -1.4195705364450783e-07,
+            "relative_to_fine": 0.0
+          },
+          "surface_most_tensile_strain": {
+            "absolute_difference": 5.107057102087629e-13,
+            "coarse": 1.53856457319146e-07,
+            "fine": 1.538569680248562e-07,
+            "relative_to_fine": 3.319353791803933e-06
+          },
+          "total_potential_J": {
+            "absolute_difference": 3.5258121245675315e-20,
+            "coarse": 2.645025378339013e-11,
+            "fine": 2.645025381864825e-11,
+            "relative_to_fine": 1.3329974633671472e-09
+          }
+        },
+        "zero_fine_denominator": []
+      },
+      "projected_inf": 4.31169825057469e-06,
+      "rule": "g3t512",
+      "stationary": true
+    }
+  },
+  "release_shape": {
+    "fitted_alpha_mod180_deg": 179.99999802202453,
+    "fitted_alpha_plus_theta_wrapped_deg": 44.99999802202453,
+    "fitted_family_rms_mm": 7.867941249078145e-05,
+    "material_harmonic_angle_deg": -1.958460436428856e-06,
+    "minus_theta_family_rms_mm": 5.118969403101713,
+    "projected_C_mm": 8.977446513001922,
+    "projected_S_mm": -6.137266641727424e-07,
+    "projected_amplitude_ratio": 1.000018433584812,
+    "radius_R2_mm": 8.97286112386376,
+    "radius_R2_ratio": 1.0000184154040372
+  },
+  "spectrum": {
+    "Cartesian_shell_HVP_error": 3.661123672847686e-14,
+    "classification": "neutral_or_unresolved",
+    "current_boundary": {
+      "active_material_nodes": 4,
+      "active_set_sha256": "35b3d41816a5e9944f5f2651af5830d2435e587013298a8729953d35440703fc",
+      "boundary_band_mm": 1e-08,
+      "min_abs_overlap_among_screened_candidates_mm": 9.709505420119058e-06,
+      "nodes_within_contact_boundary_band": 0
+    },
+    "dimension": 4131,
+    "finger_coordinates": 0,
+    "inactive_contact_exact_block": false,
+    "mode_checks": [
+      {
+        "active_nodes_changed": 0,
+        "eigen_residual": 9.617620552972682e-05,
+        "rayleigh": -3.914772223216937e-05,
+        "step": 2e-05
+      },
+      {
+        "active_nodes_changed": 0,
+        "eigen_residual": 9.618563627699144e-05,
+        "rayleigh": -3.914777799654338e-05,
+        "step": 1e-05
+      }
+    ],
+    "pose_coordinates": 6,
+    "pose_directional_curvatures": [
+      0.0011727662125210528,
+      0.00019934307530431087,
+      0.001134986666040857,
+      0.0002550216550064727,
+      11.65452200404967,
+      0.00023188519224306034
+    ],
+    "raw_skew_norm": 1.8681936698179835,
+    "released_pose_contact_matrix_audit": {
+      "fallback_reason": "The finite pose or spring columns cross an actual contact switch",
+      "method": "complete original contact-gradient columns at both step sizes"
+    },
+    "scope": "Finite-dimensional stationary release. Material HVP plus two full contact-gradient difference matrices.",
+    "shell_coordinates": 4125,
+    "smallest": -3.9156620524956684e-05,
+    "stationary_projected_inf": 4.311697904239262e-06,
+    "step_half_matrix_change_norm": 5.018287035742937,
+    "tolerance": 25.091435178714686,
+    "two_sphere_axis_orbit": {
+      "axis_world": [
+        -1.716599076067781e-16,
+        -1.0,
+        0.0
+      ],
+      "center_separation_mm": 124.18722230112652,
+      "coordinate_gradient_along_orbit_Nmm_rad": 5.651297944962285e-21,
+      "finite_orbit": [
+        {
+          "complete_shell_gradient_l2_difference": 7.2191928402923e-14,
+          "energy_difference_Nmm": -1.5933980139608972e-18,
+          "phase_rad": -0.03,
+          "sphere_center_max_displacement_mm": 6.31243009447294e-30
+        },
+        {
+          "complete_shell_gradient_l2_difference": 7.245687594970652e-14,
+          "energy_difference_Nmm": -1.8238348161865322e-18,
+          "phase_rad": 0.03,
+          "sphere_center_max_displacement_mm": 6.31243009447294e-30
+        },
+        {
+          "complete_shell_gradient_l2_difference": 2.1454663180773365e-13,
+          "energy_difference_Nmm": -1.5737359308005117e-18,
+          "phase_rad": 0.3,
+          "sphere_center_max_displacement_mm": 1.4210854715202004e-14
+        }
+      ],
+      "interpretation": "Finite computed matrix on the orthogonal complement of the known orbit in the registered scaled coordinates. Negative modes and additional neutral directions remain in the full spectrum.",
+      "local_rotvec_residual": 2.5703815316260857e-16,
+      "lower_bound_for_computed_matrix_perpendicular_to_this_orbit": -3.915661992388226e-05,
+      "modes_inside_numerical_zero_band": 4130,
+      "negative_modes_below_minus_tolerance": 0,
+      "numerical_hessian_action_on_unit_orbit_l2": 2.5451175900230484e-08,
+      "numerical_rayleigh_on_unit_orbit": -3.2248631745355714e-10,
+      "point_on_line_mm": [
+        5.326432419931566e-15,
+        62.09361115056326,
+        0.0
+      ],
+      "pose_tangent_norm": 30.775560741561208,
+      "positive_transverse_to_this_orbit_at_declared_numerical_resolution": false,
+      "scope": "Rotation of the released body about the line through its two current isotropic spherical pad centers preserves every pad distance at fixed travel. The material shell is unchanged; other shape and pose directions still require the full tangent.",
+      "second_ordered_eigenvalue": -2.1565742895015057e-05,
+      "squared_lowest_mode_overlap": 3.416966664451511e-08
+    }
+  },
+  "first_eight": [
+    -3.9156620524956684e-05,
+    -2.1565742895015057e-05,
+    -3.1893146532856944e-10,
+    0.0004687932129606551,
+    0.0012616056243142102,
+    0.19803610032901905,
+    0.9636294474469709,
+    0.9650258516845424
+  ],
+  "last": 58.98824647159224,
+  "all_eigenvalues_sha256": "8eca958148465388ccef879fed1acd2265cc1d58ed34862dc2ad01f7f275a711",
+  "measured_mode": {
+    "member": "release_source/009-polar/a23b51c92681315f898855be345dae0f135b68ac52e81f40316a33ee54d2e360.npz",
+    "bytes": 32053,
+    "sha256": "a23b51c92681315f898855be345dae0f135b68ac52e81f40316a33ee54d2e360"
+  },
+  "new_source_integrals": 0,
+  "new_equilibria": 0
+}

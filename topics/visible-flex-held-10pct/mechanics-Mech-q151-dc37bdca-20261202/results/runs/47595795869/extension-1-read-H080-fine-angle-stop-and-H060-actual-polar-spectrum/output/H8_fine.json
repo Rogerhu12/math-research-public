@@ -1,0 +1,37 @@
+{
+  "archive": {
+    "run_id": 47574088671,
+    "job_id": 145843383572,
+    "case": "contact-H080-soft-sync-real-held-70-to90-by-2p5-compare-own-coarse-equilibria",
+    "source_commit": "c55b20ba8781fb9e2a035fe89b0d00f2c8eed030",
+    "archive_id": 15955534377,
+    "archive_name": "q151-extension-47574088671-1-contact-H080-soft-sync-real-held-70-to90-by-2p5-compare-own-coarse-equilibria",
+    "archive_bytes": 5815743,
+    "archive_sha256": "73fe5e91a705c7551aa9dc84a57c18df490b2ce52d13f70ef72f1340480d44d7"
+  },
+  "segment_sha256": "e876fc0f3e0b2f92b66602dbe8807b142e4d804898a33ec2b7c67c5424552642",
+  "root70": {
+    "x": "3d499a73a6e0fdcb65a1794607453d67696f859f53c4d90d0fda6ca147b1f899",
+    "d": "c398cefaac807e74da680289f1796817f9d310d38b59ae553b3f8791371775df",
+    "endpoint": "path_objects/ca730aaf4509723d6f727d0f9495103fd2acf49a71f058beeb2f292907b68727.npz"
+  },
+  "failures": {
+    "failure_held_angle_refinement.json": {
+      "type": "ValueError",
+      "message": "Different original coarse ancestry or actual state",
+      "trace": "ech-q151-dc37bdca-20261202/scripts/contact_H080_soft_sync_actual70_to90_step2p5_4f20805d.py\", line 349, in <module>\n    try:raise SystemExit(run(a))\n                         ^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H080_soft_sync_actual70_to90_step2p5_4f20805d.py\", line 336, in run\n    return chronology.run(a)\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H040_fixed_free_H080_soft_sync_639_measured_search_first_return_4f20805d.py\", line 75, in run\n    return previous.run(args)\n           ^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H040_fixed_free_H080_soft_sync_archived_first_return_4f20805d.py\", line 126, in run\n    return continue_synchronous(a,receiving,physical,owner)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H040_fixed_free_H080_soft_sync_archived_first_return_4f20805d.py::continue_synchronous\", line 23, in continue_synchronous\n    SYNCHRONOUS_SHA = '87d5fe66693d8c4858f3e90fc8d7c0c4beb463be9efe7f522c80052578a98058'\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H080_actual_path_resume_original_band_values_4f20805d.py\", line 75, in run\n    return resume.execute(a,parent,owner,plan,profile)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H040_fixed_free_H080_soft_sync_archived_first_return_4f20805d.py::continue_synchronous\", line 19, in resume\n    FIXED = 'contact_H040_lower_free_histories_from_A_4f20805d'\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H040_fixed_free_H080_soft_sync_639_measured_search_first_return_4f20805d.py\", line 44, in execute\n    return method(args, receiving, owner, physical, profile, target)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H040_fixed_free_H080_soft_sync_archived_first_return_4f20805d.py::execute\", line 49, in execute\n    pointer['physical_model']['W']==reg['allowed_frame_sha256'] and pointer['physical_model']==reg['physical_model'],'Different real path length or allowed space')\n     ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H080_actual_path_resume_original_band_values_4f20805d.py::execute\", line 198, in execute\n    def read_physics(i):\n           ^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H080_soft_sync_actual70_to90_step2p5_4f20805d.py\", line 329, in <lambda>\n    return original(fn,[*edits,(anchor,call)],dict(scope,local_segment=lambda aa,*vals:segment(aa,p,*vals)))\n                                                                                       ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H080_soft_sync_actual70_to90_step2p5_4f20805d.py\", line 127, in segment\n    check(row['index']==i and row['theta_deg']==doc['theta_deg']==5.*i and row['endpoint']==doc['endpoint']\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H060_soft_sync_H080_fixed_free_chronological_resume_4f20805d.py\", line 28, in check\n    raise ValueError(reason)\nValueError: Different original coarse ancestry or actual state\n"
+    }
+  },
+  "inherited": [],
+  "fine_nodes": [],
+  "current_candidates": {},
+  "local_pointer": null,
+  "source_members": {
+    "failure_held_angle_refinement.json": {
+      "bytes": 4672,
+      "sha256": "66c4425b568638dfc1891b1948968091a904f7960e816c108b0ae8bd14526366"
+    }
+  },
+  "new_equilibria": 0,
+  "new_source_integrals": 0
+}

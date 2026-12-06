@@ -1,0 +1,37 @@
+{
+  "attempt": "1",
+  "case": "read-H080-fine-angle-stop-and-H060-actual-polar-spectrum",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/read_H080_original_refined_angle_stop_and_H060_completed_polar_spectrum_4f20805d.json",
+      "--plan-sha256",
+      "09ff83b817bbe057a566a70522a722aa43f91c0b86cd4be63e011f765e744367",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}"
+    ],
+    "name": "read-H080-fine-angle-stop-and-H060-actual-polar-spectrum",
+    "script": "read_H080_original_refined_angle_stop_and_H060_completed_polar_spectrum_4f20805d.py"
+  },
+  "outputs": {
+    "H6_polar.json": {"bytes": 13635, "sha256": "125c7c73d4dac65be191cae2017876d855ecf33b5f83f5d61febcff6a6b5c50d"},
+    "H8_fine.json": {"bytes": 5953, "sha256": "b911caeee7d90c32cfb8c36a14569f5aa6b40c14c6252dbc4b4013c00ade8805"},
+    "W1_native_material_capture/capture.json": {"bytes": 1762, "sha256": "23f378396fe90843d19b87d73a747eb0d85e6c6c98a60b6799b483966eeece49"},
+    "actual_two_archive_results.json": {"bytes": 220, "sha256": "39531955fa9523ad66457a65e41fb9c95ce0caa3fcebee4bc07c36b053d248e5"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "b765ae1c61b3932eac838adceaf98cbdea867e19f40fba7fb57184a73514c897",
+  "run_id": "47595795869",
+  "script_sha256": "190d48229f997ddad28785731483c6481a6f7c567c69b91da1f28f9383e6de45",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "21ad5683033cfd43cb4c96b04638e0ec59269276"
+}
