@@ -11,7 +11,9 @@ export function makeScalarKWWeight(K,trial,data,harmonic,opt={}){
  const jumps=Array.from({length:N+1},(_,i)=>Float64Array.from({length:e},(_,j)=>
  (i===N?(j?0:1):slopes[i][j])-(i===0?(j?0:1):slopes[i-1][j])));
  const bin=[1,8,28,56,70,56,28,8,1],normal=109395/65536;
+ const coefficientCache=new Map();
  function coefficients(t){
+  if(coefficientCache.has(t))return coefficientCache.get(t);
   let k=0;if(t<=0)k=-1;else if(t>=L)k=N;else{let a=0,b=N;while(b-a>1){const m=(a+b)>>1;if(t>=time[m])a=m;else b=m;}k=a;}
   const v=new Float64Array(e),d=new Float64Array(e);
   for(let j=0;j<e;j++){
@@ -27,7 +29,7 @@ export function makeScalarKWWeight(K,trial,data,harmonic,opt={}){
     cv=S-Math.max(x,0),cd=C-(x>=0?1:0);
    for(let j=0;j<e;j++){v[j]+=jumps[i][j]*cv;d[j]+=jumps[i][j]*cd;}
   }
-  return {v,d};
+  const output={v,d};coefficientCache.set(t,output);return output;
  }
  function evaluate(t,theta){
   const {v,d}=coefficients(t);let h=0,ht=0,ha=0;
