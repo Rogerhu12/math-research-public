@@ -82,7 +82,7 @@ def geometry_columns(movie,ts,idx,states,shared):
     C=middle.active.contacts(d,hard,1.,fit.RAD);tree=cKDTree(cap);waist=cKDTree(H[0])
     far=[];fields=[];focal=[]
     for z in d:
-        K,V,_,_=tm.field_rows(z['W'],z['N'],[])
+        K,V,_,_=tm.field_rows(z['W'],z['N'])
         focal.append((z,K,V))
     for k,z in enumerate(d):
         g=shared[k];L=np.linalg.inv(np.linalg.cholesky(g['metric']));ev,v=np.linalg.eigh(L@z['G']@L.transpose(0,2,1))
