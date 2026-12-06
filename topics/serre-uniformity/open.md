@@ -4,6 +4,12 @@
 
 本题完成标准仍是全部非CM $E/\mathbf Q$ 的绝对异常素数界，或完整真实无界反例族；尚未达到。全部量词与覆盖缺口见 [GAPS.md](GAPS.md)。本次压缩前的逐字全文保存在[至R2014开放问题档案](notes/2026-12-07-open-through-R2014.md)，提交785c145fc9f27520ab064f3d69b4598acb186f36；其中继续链接至R1989与更早的原文。归档不撤回旧结论或删除任何开放问题。旧固定域、固定层、给定小点的有限/稀疏结论不当作全体完成。
 
+- **R2024：固定81第二层与至多八个剩余值**：[R2024](results/R2024-fixed-wronskian-and-eight-supersingular-residues-for-level-81.md)：在R2021的九同商、二挠条件下，一个精确阶 $(p+1)/2$ 的原正包缺失，必使原 $\bar J$ 为同一个固定整多项式 $P\bmod p$ 的至少十二重根。固定属19曲线的三次典范Wronskian次数108，六尖零给 $\deg P\le102$，故每个 $p>37$ 至多八值；全部好特征非零及水平范数特殊化已证明。其余原J（包括整J）每个奇本原角色在固定81两嵌入给正偶中央零。$P$以准确函数域范数指定，未声称已展开系数或排尽余值。
+
+- **R2023：同点第二Frey与固定非CM三曲线**：[R2023](results/R2023-second-original-frey-curve-and-fixed-non-cm-comparison-packets.md)：hK1同商立方支在固定 $L=\mathbf Q(\sqrt3,\sqrt d)$ 上给第二真Frey；两个三位一普通一超奇，故降层实际有限表全非CM且有CM原种子，不可宣称表空。同一分母给两固定Tate单位；原分子平方根给有效 $p\le c_d\operatorname{rad}(6w)^{A_d}$，不依分母或其指数。分子素的两极限为真 $j=1728$ 与第三固定非CM曲线；同一固定乘积大像给必要Frobenius条件，且 $q\mid w,q1\bmod4$ 迫 $q\ge dp^2/4$。固定层下降、真实二同源乘子均已付；没有从密度或有限表推出统一排除。
+
+- **R2022：原二塔普通类群与八层素理想标记**：[R2022](results/R2022-ordinary-two-division-class-tower-and-marked-local-eight-depth.md)：$p11\bmod12$、真 $A=E_4^{(-p)}$ 的生成元二处深度 $t$，精确给 $\operatorname{Hom}_{G}(\operatorname{Cl}F_j,A[2^j])\simeq C_{2^{\min(j,t)}}$（$j\ge2$；添原 $D$ 后全 $j\ge1$）。负高零迫至多96次原八域有满 $(\mathbf Z/8)^2$ 等变商；原 $p$ 素类在 $j\ge v_2(p+1)$ 恰取非零二挠标签。高离散群模八恰 $(C_{2^{\min(t,3)}})^2$；共同六次域的二初部由旧 $\epsilon_p$ 精确判零/循环。所有类群均普通，真p有限线由原点与互反支付；不混成正Robert槽或三类条件的矛盾。
+
 - **R2021：第一超奇惯性层与固定81满阶正偶中央零**：[R2021](results/R2021-first-supersingular-layer-and-all-primitive-level-81-positive-central-zeros.md)：原 $v_pJ\in3\mathbf Z,v_p(J-1728)\in2\mathbf Z$ 的超奇点（含堆栈纤维）具有真好二扭，真实惯性阶恰 $p+1$，六层每个满阶原旋转都有非挠点。另在原模九与 $p$ 同商、$p1\bmod12$、$H_2=S_3,k\ne K$ 时，每个精确阶 $p+1$ 的角色都在固定非CM水平81两嵌入给真实Std点和中央正偶阶零。此条完全不需分母及模九余类限制。KM正则局部环给 $v(Y)=1/(p+1)$，第一形式群商与RM整幂等排挠；不使用完整形式log的线性项支配，不把满阶换成任意低阶。
 
 - **R2020：全部原曲线的六层CM扭与主系数一的高度二择**：[R2020](results/R2020-original-rational-level-six-cm-neighbors-and-uniform-height-alternative.md)：对任意原 $E,p>37$，有理扭 $Y^2=X^3-1728J^{2e}/(J-1728)^3$ 的真实原旋转支撑生成整个角色群；包括整 $J$。一个指定角色缺失即 $h(J)\le p(p-1)\log p+O(p\log p)$，有限位有 $\log\operatorname{den}J\le p(p-1)\log p$。全角色的实际MW分量均迫同一中央值零；$p1\bmod12$ 时分母扭为真 $E_{sB}$，整支只余固定 $E_{\pm1}$，但这些原角色全为负根号。固定六层下降、无挠、同一范数和稀疏微分均已付；没有假设存在一个缺失角色。
