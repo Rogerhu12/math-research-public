@@ -1,4 +1,6 @@
-import {writeFileSync} from 'node:fs';
+import {readFileSync,writeFileSync} from 'node:fs';
+import {physicalOpticalGrid,orthogonalOpticalHead,effectiveTrial,squareInverse} from './2026-12-06-e68bc6c3-R487-low-schur-optical-sector.mjs';
+import {certifyEffectiveHead} from './2026-12-06-e68bc6c3-R487-low-schur-effective-audit.mjs';
 import {createHash} from 'node:crypto';
 import {mobiusCosineMatrix} from './2026-12-06-e68bc6c3-mobius-scalar-boundary-wrapper.mjs';
 import {scalarPolarPort} from './2026-12-06-e68bc6c3-amplitude-full-threefold-scalar-polar-boundary.mjs';
@@ -17,6 +19,10 @@ const cuts=physicalCuts(problem),R=runLow({time:hd.time,material:sample,caps,mob
 const exact=certifyDyadicSchur(R.H,R.inv),bytes=Buffer.alloc(16*R.rows*R.rows);let offset=0;
 for(const A of [R.H,R.inv])for(const row of A)for(const val of row){bytes.writeDoubleLE(val,offset);offset+=8;}
 const matrixSHA256=createHash('sha256').update(bytes).digest('hex');
-if(process.argv[7])writeFileSync(process.argv[7],JSON.stringify({M,rows:R.rows,order:'both Float64LE row major, H then approximate inverse',payload:bytes.toString('base64')}));
+if(process.argv[7]==='optical'){
+ const fit=JSON.parse(readFileSync(new URL('./2026-12-06-e68bc6c3-R487-46-scalar-one-odd-label.json',import.meta.url)));
+ const grid=physicalOpticalGrid(problem,fit.base.phase.coefficients),inv=M===24?R.inv:squareInverse(R.H),headModes=(process.argv[8]||'3,6,7').split(',').map(Number);
+ for(const k of headModes){const U=orthogonalOpticalHead(M,k,grid),E=effectiveTrial(R.H,inv,U),price=certifyEffectiveHead(R.H,inv,U,E,squareInverse(E));console.log(JSON.stringify({M,k,price}));}
+}else if(process.argv[7])writeFileSync(process.argv[7],JSON.stringify({M,rows:R.rows,order:'both Float64LE row major, H then approximate inverse',payload:bytes.toString('base64')}));
 delete R.H;delete R.inv;
 console.log(JSON.stringify({schema:'R487-low-schur-physical-cayley-yoshida4-v1',input:'4bb2a665f35cbd85fa9c6f5b2cca2822c9fb29b1',M,sub,substep,angles,capAngles,capDegree,panelPieces:cuts.reduce((s,c)=>s+c.length-1,0),capCenters:caps.map(c=>c.d0),capDefects:caps.map(c=>c.capDefect),matrixSHA256,observation:R,dyadicMatrixCertificate:exact,status:'finite angular projection and numerical transfer; true polar continuum energy charged separately; frozen KW and fixed-turn Jacobi model'},null,2));
