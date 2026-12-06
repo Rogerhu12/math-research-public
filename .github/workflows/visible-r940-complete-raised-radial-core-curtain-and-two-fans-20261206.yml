@@ -1,0 +1,72 @@
+name: Complete raised radial core with two actual fans and one curtain
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261206-run-one-complete-raised-radial-core-and-its-actual-curtain-once.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: visible-r940-raised-core-curtain-astra-4fe8b2c7
+  cancel-in-progress: false
+jobs:
+  complete-raised-core:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      SCRIPT: topics/visible-flex-new-mechanism/scripts/r940_build_a_raised_radial_core_with_two_actual_normal_fans_and_a_complete_vertical_curtain.py
+      BASE: topics/visible-flex-new-mechanism/scripts/r940_build_the_complete_inward_core_as_a_true_graph_and_round_its_actual_saddle_rim_before_fitting_the_whole_ball_conditions.py
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261206-a-raised-radial-core-two-normal-fans-and-one-whole-vertical-curtain.json
+      EXPECTED_CONFIG: ae0da66be45ad95c9b4bed389268fc8812b9b258
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_build_a_raised_radial_core_with_two_actual_normal_fans_and_a_complete_vertical_curtain.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_the_complete_inward_core_as_a_true_graph_and_round_its_actual_saddle_rim_before_fitting_the_whole_ball_conditions.py
+            /topics/visible-flex-new-mechanism/computations/20261206-a-raised-radial-core-two-normal-fans-and-one-whole-vertical-curtain.json
+      - name: Verify exact complete input and current instructions
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          def blob(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          raw=Path(os.environ['CONFIG']).read_bytes()
+          assert blob(raw)==os.environ['EXPECTED_CONFIG']
+          c=json.loads(raw)
+          for key,pin in [('SCRIPT','source_git_blob'),('BASE','base_source_git_blob')]:
+              src=Path(os.environ[key]).read_bytes()
+              assert blob(src)==c[pin]
+              compile(src,os.environ[key],'exec')
+              print('ACTUAL_COMPLETE_SOURCE_PIN',key,blob(src),flush=True)
+          for path,wanted in [('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topics/visible-flex-new-mechanism/README.md','54ea7190110fd3437ef032ea4d51363d401ac264')]:
+              actual=blob(Path(path).read_bytes())
+              print('ACTUAL_README_PIN',path,actual,flush=True)
+              assert actual==wanted,'Read changed instructions before continuing'
+          PY
+      - name: Prepare pinned numerical runtime
+        run: |
+          python3 -m venv "$RUNNER_TEMP/raised-core-runtime"
+          "$RUNNER_TEMP/raised-core-runtime/bin/pip" install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Save and verify the same complete four-patch physical input
+        run: |
+          "$RUNNER_TEMP/raised-core-runtime/bin/python" "$SCRIPT" --config "$CONFIG" --out actual-complete-raised-radial-core
+      - name: Preserve full fields and actual finite constraints
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: actual-complete-raised-radial-core-with-curtain
+          path: actual-complete-raised-radial-core/
+          if-no-files-found: error
+          retention-days: 30
