@@ -51,7 +51,10 @@ export function sampleAngularTimeModel(model,basis,order=6){
  const N=basis.size,out=Array.from({length:order+1},()=>new Float64Array(N)),degree=model.degree,
   B=model.parity?basis.S:basis.C,be=model.parity?basis.se:basis.ce;
  let error=0;
- for(let j=0;j<=degree;j++)error=up(error+(model.error[j]||0));
+ for(let j=0;j<=degree;j++){
+  error=up(error+(model.error[j]||0));
+  for(let k=order+1;k<model.l.length;k++)error=up(error+Math.max(Math.abs(model.l[k][j]||0),Math.abs(model.h[k][j]||0)));
+ }
  for(let k=0;k<=order;k++){
   let rowAbs=0,rowError=0,used=0;
   for(let j=0;j<=degree;j++){
