@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-three-full-amplitude-material-fields-and-source-cursors",
+  "script": "read_H060_actual_full_amplitude_material_fields_at_45_60_and_90_degrees_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/read_H060_actual_full_amplitude_material_fields_at_45_60_and_90_degrees_4f20805d.json",
+    "--request-sha",
+    "814e670df61d882fc3822d5dc3b0293cb20be54aed7aa03576afab939db9e7f3"
+  ]
+}

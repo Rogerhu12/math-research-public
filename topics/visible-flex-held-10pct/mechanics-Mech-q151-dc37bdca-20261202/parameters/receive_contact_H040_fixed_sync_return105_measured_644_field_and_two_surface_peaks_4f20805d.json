@@ -1,0 +1,68 @@
+{
+  "physical_archive": {
+    "run_id": 47658027162,
+    "job_id": 146108934853,
+    "source_commit": "54eb91b43150048909e56580cd024906ce1f4a91",
+    "archive_id": 15992318704,
+    "archive_name": "q151-extension-47658027162-1-contact-H040-fixed-sync-return105-two-actual-surface-peak-windows",
+    "archive_sha256": "ac42ce73a6add67c7e5ca6be3735b557ff849977a315280802c66fdf2131e2c3",
+    "archive_bytes": 108017
+  },
+  "members": [
+    "actual_105_two_surface_extrema_comparison.json",
+    "peak_field/terminal.json",
+    "peak_field/progress.json",
+    "retained_pressure_window_definition.json",
+    "return105_two_ring_cartesian_observations.json"
+  ],
+  "inputs": {
+    "manifest": {
+      "path": "results/runs/47658027162/extension-1-contact-H040-fixed-sync-return105-two-actual-surface-peak-windows/run.json",
+      "publication": "5d19beb146109e92135f4cd2e3435b951f6a4078",
+      "bytes": 7300,
+      "sha256": "94c1ea41049aeff5f22728fce9aa3697974b372700e10b93f20e2d416b4d508c"
+    },
+    "plan": {
+      "path": "parameters/contact_H040_fixed_sync_return105_half_radius_at_both_measured_surface_extrema_4f20805d.json",
+      "publication": "54eb91b43150048909e56580cd024906ce1f4a91",
+      "bytes": 2001,
+      "sha256": "b212862eed8886d87b567accb14168201d0f3a442da1b3ed5541accfbd5e4bdb"
+    },
+    "previous": {
+      "path": "results/contact_H040_fixed_sync_return105_two_pad_windows_measured_638_forces_and_peaks_4f20805d.json",
+      "publication": "54eb91b43150048909e56580cd024906ce1f4a91",
+      "bytes": 28350,
+      "sha256": "01de39fdda7ee83b749129d81b0c56e39f7526cbc737ae01a4db43a6c56f0088"
+    },
+    "comparison": {
+      "path": "results/runs/47658027162/extension-1-contact-H040-fixed-sync-return105-two-actual-surface-peak-windows/output/actual_105_two_surface_extrema_comparison.json",
+      "publication": "5d19beb146109e92135f4cd2e3435b951f6a4078",
+      "bytes": 24739,
+      "sha256": "8c8bd4d8bda5e0b1856f07e357bd403598869164fd87050b872ee0b7ed7191a0"
+    },
+    "terminal": {
+      "path": "results/runs/47658027162/extension-1-contact-H040-fixed-sync-return105-two-actual-surface-peak-windows/output/peak_field/terminal.json",
+      "publication": "5d19beb146109e92135f4cd2e3435b951f6a4078",
+      "bytes": 15175,
+      "sha256": "50c4ab7376780dea11b38306c7a58486e14ba5cecb18917c26c4130381917130"
+    },
+    "progress": {
+      "path": "results/runs/47658027162/extension-1-contact-H040-fixed-sync-return105-two-actual-surface-peak-windows/output/peak_field/progress.json",
+      "publication": "5d19beb146109e92135f4cd2e3435b951f6a4078",
+      "bytes": 5956,
+      "sha256": "ce716e9a488a257ee295d2de5bc1b9b3978164e105eef2bc8c67331e15a52bd9"
+    },
+    "retained": {
+      "path": "results/runs/47658027162/extension-1-contact-H040-fixed-sync-return105-two-actual-surface-peak-windows/output/retained_pressure_window_definition.json",
+      "publication": "5d19beb146109e92135f4cd2e3435b951f6a4078",
+      "bytes": 1919,
+      "sha256": "c7ad98bcb332f7a82939f97d9f024495055ffb1edaa904211eb5273946cbd8af"
+    },
+    "ring": {
+      "path": "results/runs/47658027162/extension-1-contact-H040-fixed-sync-return105-two-actual-surface-peak-windows/output/return105_two_ring_cartesian_observations.json",
+      "publication": "5d19beb146109e92135f4cd2e3435b951f6a4078",
+      "bytes": 2463,
+      "sha256": "bb1c84299f4908c8ccb52eebbabfed0a25a1f2a57729180f9b9c0cd9ba07e4eb"
+    }
+  }
+}

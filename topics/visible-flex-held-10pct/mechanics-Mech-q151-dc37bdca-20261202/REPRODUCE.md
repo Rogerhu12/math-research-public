@@ -462,3 +462,24 @@ node scripts/receive_H010_fixed60_two_measured_peak_fields_and_third_control_par
 | H010、60°已驻i0/i4各自3009中间层 | [两实际端点的中间层](parameters/amplitude_H010_fixed60_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d_job.json) |
 
 完整argv、最终脚本SHA、原参数SHA及所有原件见 `results/source_receipts/public_batch_286_sources_4f20805d.json`。两个中间场只取原六行中的行0与行3，即控制i0和i4。固定角是60°，材料终场与梯度的物理维数仍是3045，新的位移空间为3009；两种数字含义分别校验。原档纯读不产生新积分、平衡或握持主路径节点。
+
+
+### 第287批：受持表面峰、90°零端及两个原档
+
+两个正式接收器均接显式参数文件，向标准输出写JSON。在工程目录执行：
+
+```sh
+node scripts/receive_contact_H040_fixed_sync_return105_measured_644_field_and_two_surface_peaks_4f20805d.mjs parameters/receive_contact_H040_fixed_sync_return105_measured_644_field_and_two_surface_peaks_4f20805d.json
+node scripts/receive_H020_fixed90_measured_zero_endpoint_and_full_amplitude_source_state_4f20805d.mjs parameters/H020_fixed90_measured_zero_endpoint_and_full_amplitude_source_state_4f20805d.json
+```
+
+四个单项入口如下，完整argv及脚本、参数、原件SHA见 `results/source_receipts/public_batch_287_sources_4f20805d.json`。
+
+| 必要动作 | 稳定作业参数 |
+|---|---|
+| 只读H060的45/60/90满幅原当前场与源 | [三原场接收](parameters/read_H060_actual_full_amplitude_material_fields_at_45_60_and_90_degrees_4f20805d_job.json) |
+| 只读H020/60已完成的3009满幅 | [同控原中间场](parameters/read_H020_fixed60_actual_full_endpoint_at_3009_material_coordinates_4f20805d_job.json) |
+| H080去50°原窄窗与独立源，改正模块载入顺序 | [冻结原物理后再建窗口](parameters/contact_H080_fixed_free50_quarter_radius_sources_after_freezing_the_actual_shell_4f20805d_job.json) |
+| H020/90只续原满幅第80步 | [原满幅当前场接续](parameters/amplitude_H020_fixed90_full_endpoint_from_its_measured_80th_field_4f20805d_job.json) |
+
+H020/60纯读核signature([intermediate_identity,0])、两个原源银行行0、3009当前x/g与完整源逐块计数，并把六个末级比较值绑定到已受3045第81步正式表。H060三个满幅按各自原45/60/90键读取完整或未完状态。纯读不补算材料源，不将部分游标改记为驻点。H080仍由原冻结模型的强实现检查决定身份是否一致，未放宽旧窗口或自然矩阵的恢复校验。

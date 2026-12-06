@@ -1,0 +1,14 @@
+{
+  "name": "read-H020-60-actual-full-endpoint-at-intermediate-3009",
+  "script": "read_H020_fixed60_actual_full_endpoint_at_3009_material_coordinates_4f20805d.py",
+  "args": [
+    "--request",
+    "{task}/parameters/read_H020_fixed60_actual_full_endpoint_at_3009_material_coordinates_4f20805d.json",
+    "--request-sha",
+    "94ae5c59e50ba04bff666a6a5bd4467cc1a7765a0cb62a590003419e606f3655",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

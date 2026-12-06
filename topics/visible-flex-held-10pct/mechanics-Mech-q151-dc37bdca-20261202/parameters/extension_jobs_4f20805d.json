@@ -1,22 +1,56 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "286: receive the two actual H010/60 stationary fields; read the completed H040/H080 intermediate archive, finish the saved H010/60 i3 G5 source, and compare only the actual i0/i4 fields at the intermediate material level.",
+  "purpose": "287: receive measured H040 return105 surface peaks and H020/90 zero endpoint; read two completed material archives, restore the original H080 material import order, and continue only H020/90 full amplitude from its saved eightieth field.",
   "jobs": [
     {
-      "name": "read-H040-H080-two-actual-middle-space-fields-at-30-degrees",
-      "script": "read_H040_H080_actual_3009_intermediate_responses_on_30_degree_peak_fields_4f20805d.py",
+      "name": "read-H060-three-full-amplitude-material-fields-and-source-cursors",
+      "script": "read_H060_actual_full_amplitude_material_fields_at_45_60_and_90_degrees_4f20805d.py",
       "args": [
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/read_H060_actual_full_amplitude_material_fields_at_45_60_and_90_degrees_4f20805d.json",
+        "--request-sha",
+        "814e670df61d882fc3822d5dc3b0293cb20be54aed7aa03576afab939db9e7f3"
+      ]
+    },
+    {
+      "name": "read-H020-60-actual-full-endpoint-at-intermediate-3009",
+      "script": "read_H020_fixed60_actual_full_endpoint_at_3009_material_coordinates_4f20805d.py",
+      "args": [
+        "--request",
+        "{task}/parameters/read_H020_fixed60_actual_full_endpoint_at_3009_material_coordinates_4f20805d.json",
+        "--request-sha",
+        "94ae5c59e50ba04bff666a6a5bd4467cc1a7765a0cb62a590003419e606f3655",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
+      "name": "contact-H080-fixed-free50-quarter-radius-after-source-freeze",
+      "script": "contact_H080_fixed_free50_quarter_radius_sources_after_freezing_the_actual_shell_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_fixed_free50_quarter_radius_sources_after_freezing_the_actual_shell_4f20805d.json",
+        "--plan-sha256",
+        "f0eca3d6e0fcd4416fc4ee90cc3b726c1acfe2df17232f5851898a3b910d9d7a",
+        "--cache",
+        "{cache}",
         "--out",
         "{out}",
         "--grid-dir",
         "{grid}",
-        "--request",
-        "{task}/parameters/read_H040_H080_actual_3009_intermediate_responses_on_30_degree_peak_fields_4f20805d.json",
-        "--request-sha",
-        "380bded7f0616644b080267b96d172fa676e9aad5adb2b6f1bcb44c6fbc3c6c8"
+        "--minutes",
+        "268"
       ]
     },
     {
+      "name": "H020-90-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs",
+      "script": "amplitude_H020_fixed90_full_endpoint_from_its_measured_80th_field_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -25,35 +59,13 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H010_fixed60_third_control_from_its_468_measured_G5_blocks_4f20805d.json",
+        "parameters/amplitude_H020_fixed90_full_endpoint_from_its_measured_80th_field_4f20805d.json",
         "--plan-sha",
-        "e48663a57b2962554da039a4155b13264fd3e0e377ee3a9780e9434f80d30a01",
+        "ade64cab2b657cbeb85276d45944dfc3239e26085786b7241b46aaf111c6cfb2",
         "--max-steps",
         "80",
         "--minutes",
         "268"
-      ],
-      "name": "H010-60-third-fixed-control-last-88-G5-blocks-at-the-measured-81st-field",
-      "script": "amplitude_H010_fixed60_third_control_from_its_468_measured_G5_blocks_4f20805d.py"
-    },
-    {
-      "name": "H010-fixed60-full-and-fourth-controls-between-the-actual-2985-and-3045-fields",
-      "script": "amplitude_H010_fixed60_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H010_fixed60_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.json",
-        "--plan-sha",
-        "85cab789875c652ff23c872cc14d53a661188636fe3c77a0a820830421c20383",
-        "--max-steps",
-        "80",
-        "--minutes",
-        "265"
       ]
     }
   ]

@@ -1,0 +1,59 @@
+{
+  "degree": 90,
+  "priority": [
+    0
+  ],
+  "physical_archive": {
+    "run_id": 47606232291,
+    "job_id": 145949295395,
+    "source_commit": "5d122a26835776d5b2b946e8cf2bcd0ab100d497",
+    "archive_id": 15990815918,
+    "archive_name": "q151-extension-47606232291-1-H020-a90-original-peak-and-endpoint-material-comparisons",
+    "archive_bytes": 217227502,
+    "archive_sha256": "b267c42d9356f3e89e545c45bf073cd223c1234408681f4f629d7155f4062768"
+  },
+  "control_index": {
+    "path": "results/runs/47660587248/extension-1-read-H020-90-actual-full-and-zero-fields-and-original-source-banks/output/actual_selected_fixed_amplitude_sources_and_responses.json",
+    "ref": "a299bc1f55f4637932b6a66f0badb204959e9d77",
+    "bytes": 14420,
+    "sha256": "64b42ff607fb6e23c2b137f0d496799b6d150b2e968068d0d12ec01f53d07311"
+  },
+  "original_actions": 3,
+  "maximum_actions": 24,
+  "curve_contract": "87af258f54b0f7d0ab5e58e6c8366a8f081ec116a468a777422b3a5cc7068d51",
+  "own_material_plan": [
+    "parameters/H020_remaining_fixed_half_fields_shared_midpoint_sources_4f20805d.json",
+    "8b0801e4902bbc8bf16fb70608d346f67c1d75a660f37194f9872f16d438943f"
+  ],
+  "natural_reference": "f5bb2c17ca2ebbfe74537ec76cadedf75c86baa5a29f4935104dd84ca4642440",
+  "midpoint_transform": "e8334e2d251ff6fde08fa919641a799883db139454abb410b63d7123dbdfda9a",
+  "original_x": "0160a0abddf5050771e947c81f9968a2e35c6e60ce0f44f3f6d109b1760adb47",
+  "current_x": "c828c59e8c1d878127401e08852ab336572250d8ca83a2240ace6850c4150cb7",
+  "current_g": "bd2d04f7b4df291ea0f483c3a655ba6052e3c7e845fee0ab3945c5624c3804a0",
+  "current_npz_sha256": "68436835139be905c8d8932067e20fbe2b67a9346c83f192442e483305b22b83",
+  "progress_sha256": "7dbdc1be3680efd561f91b00e4424e4b8ca715def5d200552de3ac392c8fa30a",
+  "initial_gradient": {
+    "G3": "185552dd392f330941876a54c2dc067e03f1ac8095dd24221f12d4de99728105",
+    "G5": "a057cb9714fba2c273ad3f97e7285bbe6f9d24bbb3e271518b30a1812765f503"
+  },
+  "operators": {
+    "scripts/amplitude_H010_H020_selected_original_controls_in_own_material_space_4f20805d.py": "e3ed332bca51eb7ab0c3f4eced3cdc2956f33160825fd0246865eb9f0a191868",
+    "scripts/amplitude_H020_fixed30_preserved_curve_fields_4f20805d.py": "c4f2982416efd0cad046e56505cd448a53a7f375c59c5e4155f052efdf70759f",
+    "scripts/amplitude_half_fields_shared_material_midpoint_sources_4f20805d.py": "7d104adca6617f23bc204f9b18d272bfc4a2ca439d48f3b5ce1c7ac0c3afd483",
+    "scripts/amplitude_H010_own_saved_material_border_4f20805d.py": "bef9c3898c6a5b69f36a30498835f4d9a8f13e49c452d20398ace8ed33b20014",
+    "scripts/amplitude_H010_H020_registered_wall_shared_material_sources_4f20805d.py": "96860b700812c99a40cd2c0199cb0025667cc30e34d322fa2a59a2e6cfc22f72",
+    "scripts/amplitude_H010_H020_registered_nonzero_curves_from_preserved_fields_4f20805d.py": "440c423fbd25ab60012630f81cf94c58613cd58285f1e036fe96ac6b0bf91938",
+    "scripts/amplitude_actual_source_short_krylov_search_4f20805d.py": "16750f91b382b8fdcd244b91505131a24d020ffe1f1fb4be4bf0042403313995",
+    "scripts/amplitude_H010_fixed30_full_endpoint_from_actual_iteration_19_4f20805d.py": "b450de87195ab9246466f71022724973aaa8aab448288ce40d908de6478a4176",
+    "scripts/read_H010_fixed45_iteration80_with_original_natural_blocks_and_physical_rows_4f20805d.py": "53781acd6a0d3aadd9209cbd0de624e1e422584449ff72c3055c73eb480c55c0",
+    "scripts/amplitude_H010_fixed_peak_fields_from_measured_gradients_with_longer_krylov_search_4f20805d.py": "33b4af0c5a3c8f06e6793892ed0ddea9296d7c0d6a5467a9e52f8357dcc30ffc",
+    "scripts/amplitude_H020_fixed60_full_endpoint_from_its_measured_80th_field_4f20805d.py": "1738516e258fd4f1f1c6cbcff7a2403572bb984b9eaa2a560efb01c4b98223e4",
+    "scripts/amplitude_H020_fixed90_full_endpoint_from_its_measured_80th_field_4f20805d.py": "8827773f711a872a417bb84466df1d6a7df70476602cd6c9c9555b958a4cf479"
+  },
+  "measured_searches": {
+    "path": "results/runs/47660587248/extension-1-read-H020-90-actual-full-and-zero-fields-and-original-source-banks/output/actual_selected_fixed_amplitude_sources_and_responses.json",
+    "ref": "a299bc1f55f4637932b6a66f0badb204959e9d77",
+    "bytes": 14420,
+    "sha256": "64b42ff607fb6e23c2b137f0d496799b6d150b2e968068d0d12ec01f53d07311"
+  }
+}

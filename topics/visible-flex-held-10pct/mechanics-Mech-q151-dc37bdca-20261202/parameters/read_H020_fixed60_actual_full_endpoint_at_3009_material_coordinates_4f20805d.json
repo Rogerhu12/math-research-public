@@ -1,0 +1,26 @@
+{
+  "archive": {
+    "run_id": 47658027162,
+    "job_id": 146108934844,
+    "source_commit": "54eb91b43150048909e56580cd024906ce1f4a91",
+    "archive_id": 15993102172,
+    "archive_name": "q151-extension-47658027162-1-H020-fixed60-full-amplitude-middle-surface-at-intermediate-3009",
+    "archive_bytes": 216900247,
+    "archive_sha256": "b61739db6adb4a5be5792496beacb08fbb64432a1c099a0be131cff2cf79a669"
+  },
+  "physical_plan": [
+    "parameters/amplitude_H020_fixed60_full_endpoint_at_the_intermediate_3009_material_level_4f20805d.json",
+    "4285bc6a566b33c64e9bd3643ef09182e8d14576f227c34e7448d354dcb377fe"
+  ],
+  "worker": [
+    "scripts/amplitude_H020_fixed60_full_endpoint_at_the_intermediate_3009_material_level_4f20805d.py",
+    "8ca53f49428fc71dbd81c309e984aec570a4413827bd1bb020b3c6bed99c22f7"
+  ],
+  "accepted_fine": {
+    "path": "results/source_receipts/H020_fixed60_full_amplitude_at_the_measured_eighty_first_material_field_4f20805d.json",
+    "ref": "27e2bc6ba07a670910669ea7c8f1dad1b5c689ad",
+    "bytes": 12914,
+    "sha256": "33256811d3f9453db53a45c86638d683285bc0f50b98941d558f6da32bd26c40"
+  },
+  "scope": "Read the original actual intermediate field and source comparisons. No new equilibrium or source integration."
+}
