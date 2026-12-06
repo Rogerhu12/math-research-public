@@ -155,3 +155,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R118正coset与实际dual轴更正](results/R118-supplement-positive-coset-and-dual-cm-axes.md)：归先私957/R340，独立复算全部3312 marked states，纠正literal outgoing Φ的cycle为V_barΠ、Weil商为VΠ、η后为barρ⊕ρτ137。R121–130相关norm、有限奇异行与整层CM格一并运输，原角、h=4和−8νc不改；无限p非零缺口未变。
 
 - [R131研究p的实际theta导数](results/R131-the-study-prime-theta-derivative-and-the-original-compatible-scalar.md)对每个充分大split p证明c_p≠0⇔通常Sha[p∞]有限。原Φ/barΦ的两unit-root级数与原Katz乘积精确比较，finiteSha给实际首导非零；若c_p0，R129高精度母项零，经研究p处真实finite-flat/ordinary局部与q奇异行PT迫所有mod p^N首导零。全程使用方向修订后实际商，非零C_p比较常数不作unit。该等价没有证明无穷p中任一个前件；主目标仍未成。
+
+- [R132原Hamilton全表的线性theta比较](results/R132-the-original-hamilton-table-as-a-signed-unary-theta-correlation.md)把原137×1 H_Q逐角精确写成同一P137和未标degree-one U的真实opposite torsion相关。完整dyadic环面、137的signed Iwahori、T3两norm成分、det-one E_l区分Φ/barΦ均实付；cofinal深层在特征零下降后移动c_P严格相消。对全部log j，原首角=(barπ−1)/(2A e s_Q barπ)·Σ_a j(a)P137^op(aS)，A∈Qi×固定非零；参考mass=barπ−1，原P mass0，2/4及shift均保。对useful plus Q的研究p该前因子为unit。该单一原theta trace的水平非零仍未证明，完整Miller恒等仍仅数证。

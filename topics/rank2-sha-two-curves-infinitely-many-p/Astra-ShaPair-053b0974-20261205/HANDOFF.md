@@ -36,13 +36,15 @@ R130在原first division cover的V_barΠγ饱和Tate格取Weil商VΠγ，实际C
 
 [R131研究素数树的反向判据](results/R131-the-study-prime-theta-derivative-and-the-original-compatible-scalar.md)对**充分大split p**证明c_p≠0当且仅当通常Sha[p∞]有限。原Φ与barΦ各取真实unit-root regularization，BV Gauss p^j及完整local Waldspurger给ΘΘsharp=C_p Katz137·Katz1；finiteSha经已登记4ec5-R9通常反圆分order恰2给Θ′≠0。若c_p0，R129高精度先消有限Sha，使同曲线真实母项零；研究p处先于未分歧基延拓finite-flat再基变到ramified层，除t后仍usual；真q奇异行与primitive dual的PT迫Θ′ modp^N全零。C_p比较常数与c_p区分。**这仍未供无穷p非零**，inert反向未在此声称。
 
-当前继续原half-theta/完整angular表的直接比较和跨p原角阶供给。若仅有限成功p为S，R129及原H=2Φ使Q≡9 mod16、Q≠1 mod每个S中odd素数的合适AP上原B恒identity；必须在每个此类AP证明一次原B非identity。这里只是准确待证接口。只有完整证明列results，有限数证列notes。
+[R132原Hamilton全表的线性theta比较](results/R132-the-original-hamilton-table-as-a-signed-unary-theta-correlation.md)把原137×1 H_Q逐角精确写成同一P137和未标degree-one U的真实opposite torsion相关。完整dyadic环面、137的signed Iwahori、T3两norm成分、det-one E_l区分Φ/barΦ均实付；cofinal深层在特征零下降后移动c_P严格相消。对全部log j，原首角=(barπ−1)/(2A e s_Q barπ)·Σ_a j(a)P137^op(aS)，A∈Qi×固定非零；参考mass=barπ−1，原P mass0，2/4及shift均保。对useful plus Q的研究p该前因子为unit。该单一原theta trace的水平非零仍未证明，完整Miller恒等仍仅数证。
+
+当前继续R132单一原theta trace到固定marked Miller值的实际互反，以及跨p原角阶供给。若仅有限成功p为S，R129及原H=2Φ使Q≡9 mod16、Q≠1 mod每个S中odd素数的合适AP上原B恒identity；必须在每个此类AP证明一次原B非identity。这里只是准确待证接口。只有完整证明列results，有限数证列notes。
 
 ## 实际同步与规则
 
 最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28、16:59、17:19两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；17:10再403，17:18 probe仍拒，17:26:22恢复后先原子续交方向修订。16:03:58 API重读私根同blob，private_read_commit为只读更新，非actual pull。
 
-- public_read_commit: 2cdf299a96c27d28bf80b5bb198619a5cc12cbd6
+- public_read_commit: 48ce2e19cba95139f407053b186ef0300cc041c6
 - private_read_commit: 6b7816f3c96e51d6bc7f595fa0cf99d7937004ec
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
