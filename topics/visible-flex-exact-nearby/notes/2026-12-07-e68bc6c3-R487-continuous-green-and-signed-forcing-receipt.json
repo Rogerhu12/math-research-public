@@ -1,8 +1,8 @@
 {
   "status": "running new continuous Green, signed forcing and correlated complex observations; no exact zero",
-  "run": "47680244956",
-  "sourceHead": "089940352ca6f9f6fb4b131a20a8668c324e490d",
+  "run": "47682212711",
+  "sourceHead": "df49ad11acba5306219588a70360e986f249ecb4",
   "nodeVersion": "v24.22.3",
   "parts": {},
-  "seconds": 0.004
+  "seconds": 0.003
 }
