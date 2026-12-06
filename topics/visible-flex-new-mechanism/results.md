@@ -1,5 +1,8 @@
 # results：最近结论与完整历史索引
 
+- [整raised core的内部高度次序与floor/curtain对全core的外球](results/R940-the-entire-raised-core-is-vertically-ordered-and-its-floor-and-curtain-have-global-exterior-ball-certificates.md)：628/1504个严叶分别全过，内部高差>.05016009；原凸corridor与径向外移把下体跨球也解析闭。剩余法向/共同g另付。
+- [整个Enneper硬盘的异足反号半径1/2球，399个精确整数系数全证](results/R940-all-opposite-half-radius-balls-on-the-complete-Enneper-hard-disk-are-separated-by-399-exact-simplex-coefficients.md)：域|z|²≤.751含现qcover，35+364个simplex系数全非负。缩球给真实R/r上core的全自身面外球，不由普通法条直接偷推。
+
 - [八个正负高斯曲率兼具的下侧带及九个实际物形](results/R940-eight-nonflat-bands-of-both-Gaussian-curvature-signs-continue-the-moving-eccentric-lower-boundary-on-one-complete-fixed-material-metric.md)。新同一度量对任意时刻精确；338670点六迹、初硬径≤4.99299467、六跨余≥.0090043614，整体下管.4997。需另接完整中带。
 
 - [新raised core的全角全fan严格曲率，以及直接接回保存四片的真实颈口](results/R940-the-raised-core-has-a-complete-directed-curvature-cover-and-its-true-rotational-neck-adds-no-new-finite-ball-defect.md)：1660区间全过/0余，全smooth |κ|≤1/R<1/r、rim高差≥.0538010863；新增458150颈点全部6序仅roundoff，颈全轴/负心凸锥继承连续证明。仍C¹缝、全nonlocal tube和共同g未闭。
