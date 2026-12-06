@@ -1,0 +1,23 @@
+name: R940 complete periodic negative-curvature belt
+on:
+  push:
+    paths: ['.github/workflows/r940-develop-the-entire-isometric-constant-negative-curvature-belt-with-two-opposed-stadium-axes.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Develop all periodic frames in both space resolutions and verify the directed margins
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/99eb26b836a1e8e1acc2026953bf70de6a66d34d/topics/visible-flex-new-mechanism/scripts/r940_transport_two_opposed_stadium_axes_through_an_entire_isometric_constant_negative_curvature_belt_in_all_phases.py' -o belt.py
+          test "$(git hash-object belt.py)" = bd8c05633dfba6d46899bd656c6bb3448e8f753a
+          python -m pip install --only-binary=:all: numpy scipy python-flint
+          OPENBLAS_NUM_THREADS=1 python belt.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: five-complete-nonplanar-negative-curvature-belts
+          path: fields/
+          retention-days: 28
