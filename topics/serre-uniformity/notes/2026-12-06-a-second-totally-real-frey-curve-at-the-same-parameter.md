@@ -128,3 +128,23 @@ $$p\le c_d\,\mathrm{rad}(6w)^{A_d}.\tag{7}$$
 特别地，对任何固定的分子素数集，若 $w$ 只被该集支撑，所有非整原点的 $p$ 有有效上界；$C$ 与 $W$ 可任意变化。上述五个域可统一常数。仅当 $w$ 的实际支撑受到控制时，这一估计才给固定界。
 
 - K. Győry, I. Pink, Á. Pintér, *Power values of polynomials and binomial Thue–Mahler equations*, Publ. Math. Debrecen 65 (2004), 341–362，定理 2，页 344，式 (7) 及 $\mu=0$ 条款。<https://doi.org/10.5486/PMD.2004.3312>
+
+## 八、分子素位的两个不同极限纤维
+
+取奇有理素数 $q\mid w$、$q\nmid 6d$。它不整除 $C$，且 $t\equiv12\bmod q$。(1) 使 $d$ 在 $\mathbf F_q$ 中为平方。因此 $q\ne p$：$p\equiv1\bmod4$ 且惰于 $K$。对每个 $\mathfrak q\mid q$，(2) 给 $z,\sigma_d z$ 的归约正好为 $1,r$，因 $1-r$ 在该处为单位。
+
+记固定椭圆曲线 $I:y^2=x^3-x$，并令 $B_r$ 为 (3) 取 $z=r$ 的固定曲线。取 $\bar z=1$ 的一侧，按第一节的局部模型，扭系数可取 $v(\delta)=v(z-1)/2>0$，故好模型特纤维为 $y^2=x^3+u x$，$u\ne0$。这是 $I$ 的一个四次扭。在 $\bar z=r$ 的一侧模型已好，$\delta$ 的估值偶，其特纤维为 $B_r$ 的一个二次扭。因此对每个该 $\mathfrak q$，在允许交换 $B,B^\sigma$ 后，
+$$
+ a_{\mathfrak q}(B)\bmod p\in\{\operatorname{tr}(\iota\,\operatorname{Fr}_{\mathfrak q}\mid I[p]):\iota\in \mu_4\},\qquad
+ a_{\mathfrak q}(B^\sigma)\equiv\pm a_{\mathfrak q}(B_r)\pmod p .
+ \tag{8}
+$$
+这里 $\iota$ 是几何特纤维上的真实四阶自同构；当剩余域不含 $i$ 时仍可用同一扭曲 Frobenius 公式。$B_r$ 在两个三进位皆好普通，迹皆 $2$。若其有 CM，普通 Frobenius 的判别式 $-8$ 迫几何 CM 域为 $\mathbf Q(\sqrt{-2})$。有理素数 $5$ 在该域惰，可是在 $5$ 上 (3) 是好模型，Hasse 系数
+$$[x^4](x^3+2x^2+A x)^2=4+2A$$
+为零需 $r\equiv4\bmod5$，这与 $\sqrt3\notin\mathbf F_5$ 和 $r=-7+4\sqrt3$ 矛盾。故 $B_r$ 非 CM。由三处类型，它与 $B,B^\sigma$ 均几何不同源。Lombardo 定理给固定三曲线的大像 $\mathrm{SL}_2(\mathbf F_p)^3$，限制到固定两条 CM 曲线 $I,A_d$ 的 $p$ 挠域依然如此。固定行列式和这三条参考曲线 $B_r,I,A_d$ 的实际 Frobenius，并在需要时再固定 $i$，余下 $(B,B^\sigma)$ 的非空纤维中，(8) 占比至多 $2\cdot4\cdot2/(p-1)^2$。这里计的是 $L$ 上的素理想，未把剩余次数大于一的有理素数重复计成独立事件。
+
+还有不依赖密度的大小限制。若 $q\equiv1\bmod4$，则 $q$ 也分裂于 $K$。同商的实际原二扭 $E^\circ$ 在 $q$ 良好（$A_d[p]$ 未歧且它潜好），归约 $j=1728$ 为普通，Frobenius 属于 $\mathbf Z[i]$。在 $E^\circ[p]$ 上它既可对角化（$p$ 在 $\mathbf Q(i)$ 分裂），又属于原非裂 Cartan（$q$ 分裂于 $K$），故是标量。以 $E^\circ[p]\simeq A_d[p]$ 传回，$A_d$ 的 $\mathcal O_K$-Frobenius 同样为标量。两处 CM 作用在 $p$ 挠上皆忠实模 $p$；写出这两个整范数便得
+$$
+q=x^2+p^2y^2,\qquad 4q=u^2+d p^2 v^2,\quad x,y,u,v\in\mathbf Z,\quad yv\ne0 .
+$$
+所以 $q\ge d p^2/4$。若 $q\equiv3\bmod4$，则 $q$ 同时惰于 $K$ 和 $\mathbf Q(i)$；两者的超奇异性完全相容。对 $4\sqrt{N\mathfrak q}<p$，(8) 则给两个实际特征零迹的相等（含相应扭型）；一般还没有这类共同素位的全排除。
