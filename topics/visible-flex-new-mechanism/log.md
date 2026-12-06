@@ -494,3 +494,5 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 2026-12-06 23:14 UTC：HANDOFF/open换入已严证的完整厚共同g annulus（两盖仍缺）、强cut上D全域局部凸号、301驻残及47714702695真整帽→非平腰新输入；最新原工件/未付量词保留，继续全部闭面缺口。
 
 2026-12-06 23:29 UTC：根原47714702695已过完整C² lift/全cap边界与normal方向，但binormal差分.00316685越.0008，partial art16015066953保全部已成场。新workflow `.github/workflows/visible-r940-nonplanar-entire-cap-adjoint-scale-diagnostic-20261206.yml` 只从已存cotangents分曲线/负带/整帽五尺度诊断未过的两个方向，不重原normal有限场与旧优化。
+
+2026-12-06 23:29 UTC：根恢复场真实上D的λmax(Nout·Yij)=+.61548155，违反新0a2471f6精确连续同g分支所需半负号。新workflow `.github/workflows/visible-r940-actual-cap-convex-branch-newton-20261206.yml` 从原全Jac终场续同g/同301基，用实际B正谱加入完整10残差Jac，正反导数对后最多6新步；0原优化/负带PDE重做。
