@@ -1,0 +1,60 @@
+{
+  "h_mm": 0.1,
+  "degree": 30,
+  "control": {
+    "degree": 30,
+    "target_mm": null
+  },
+  "stationary_plan": [
+    "parameters/H010_actual_positive_low30_3735_fixed_phase_tangent_4f20805d.json",
+    "9ad041ebed0eb02b007e729ea81491f4fe003658305ccd2511e2cb67ff23148b"
+  ],
+  "odd_member": [
+    "work/G5_odd/d144e9d6a014aa1eaf3b5057e1e6f1765f07acc220a871d16a4631c49219e0dd.npz",
+    "edb5158dd47b82be71a010550cf5142a691fadba40f3b85b05fc7dbe2005db83"
+  ],
+  "midpoint_plan": [
+    "parameters/H010_preserved_curves_own_completed_material_reference_4f20805d.json",
+    "03f5c6f45c938ad49f124cd74483f488e2cd85fc9d73fb828d5665de614d9b7f"
+  ],
+  "shoulder_plan": [
+    "parameters/amplitude_H150_h010_h040_measured_source_shoulder_insertions_4f20805d.json",
+    "3afd79fc003a0c0970f5140b37ea088c5340dd614b3bc58ed6eb748488a48b66"
+  ],
+  "shoulder_receipt": [
+    "results/source_receipts/H150_three_measured_shoulder_fields_3711_to_3975_4f20805d.json",
+    "00414595e571e951aa0ac0b570f8438d27bb9d26e35e8538d4fabc327cf9bb4b"
+  ],
+  "shoulder_archive": {
+    "run_id": 47341293163,
+    "source_commit": "c4fb4a19cfc98ee4a77fdade6e3f5ed69c724b00",
+    "archive_name": "q151-extension-47341293163-1-H010-H040-three-actual-wide-shoulder-fields-measured-interior-bands",
+    "archive_id": 15846394019,
+    "archive_bytes": 100803421,
+    "archive_sha256": "948e348e317e7ec0304017c69e2ccba1c3d304b3062af553a43fe5f7762ccd60"
+  },
+  "shoulder_index": [
+    "reference_matrices/49f62a7141aa04a74bbda1c556f4493e6f31fe60e5fb1fde31e0258fac066337/index.json",
+    "8f1ecb105c0a4987c0bcffecd332878ad2b65782bb724950d6487164967a524a"
+  ],
+  "operators": {
+    "scripts/amplitude_H010_low30_registered_radial_and_material_extension_4f20805d.py": "bdcde1e4122f29ebdd296c6b71080456d4f521ad46507b0707b25c1fee63559f",
+    "scripts/amplitude_H010_low30_original_field_added_work_and_natural_blocks_4f20805d.py": "1e5990cfb674e11ed659e5a4ccdb4241589bfd2808f7f1a951eb4498a77b6cef",
+    "scripts/amplitude_H010_actual_low30_combined_shoulder_and_phase_response_4f20805d.py": "a932ffc4e7d992298be12d399eabdd8a8f380fd8186bb2e543acb8d0297f1722",
+    "scripts/amplitude_H010_actual_positive_low30_3735_fixed_phase_tangent_4f20805d.py": "30e7379d5a8a3271318ad59a38269506a37da693403fac776cac676a273f3aac",
+    "scripts/amplitude_H010_low30_joint_material_relaxation_4f20805d.py": "38019f8b48a8c1cd73b62311964a06193198f44caccdd17f5e792f5505963e46",
+    "scripts/amplitude_H010_low30_wide_joint_geometry_4f20805d.py": "681e742ad2e7ccfb893a1260b979d2b996ebae3977d14ab93eca64287d52ebec",
+    "scripts/amplitude_H010_own_saved_material_border_4f20805d.py": "bef9c3898c6a5b69f36a30498835f4d9a8f13e49c452d20398ace8ed33b20014",
+    "scripts/amplitude_H010_five_half_fields_shared_material_midpoints_4f20805d.py": "d1596624c64b1bdaf09982c1f4bdfcc7161f2b0a0e8bfb14ea909e0af685cef1",
+    "scripts/amplitude_measured_shoulder_second_space_4f20805d.py": "c2b7dae1ad7466b42171cb36191c44143407083c74d6e2ca5f00effdc915350d",
+    "scripts/amplitude_actual_fine_phase_torque_peak_material_comparison_4f20805d.py": "b8e1408c90658ede2ae63a86f8eb73e48a9dc7d191f15d985402a9744734e47b",
+    "scripts/amplitude_H060_first5_F2p5_fixed_phase_correction_4f20805d.py": "f8946300c2e2f3fe0b0edaf35b21a61ee73c2026bfa7228deb39c9f6f19c8e52",
+    "scripts/amplitude_half_fields_shared_material_midpoint_sources_4f20805d.py": "7d104adca6617f23bc204f9b18d272bfc4a2ca439d48f3b5ce1c7ac0c3afd483",
+    "scripts/H020_fixed_half_zero_complete_phase_midpoint_section_4f20805d.py": "817141a5c46b9512f65c5b41e9f40bc0f82c771635202d723a1b342be20d92f9",
+    "scripts/amplitude_H010_measured_chord_column_4f20805d.py": "de4bacd433b5f96cf0ee1a5b9fc090bbf6c69a52ce9fbe2d39bb5fe26fd00f72",
+    "scripts/amplitude_measured_natural_frame_extension_4f20805d.py": "56b841d5fd1a50d9bae2b3015885a854901295746c1675896db8f5ea78447351",
+    "scripts/amplitude_actual_source_short_krylov_search_4f20805d.py": "16750f91b382b8fdcd244b91505131a24d020ffe1f1fb4be4bf0042403313995",
+    "scripts/amplitude_H010_common_field_chord_work_4f20805d.py": "667e67409fb6fad40900f2fd3533c88059a1b2875df9d144fc0832ca5b3fcd8b"
+  },
+  "scope": "One measured free-positive-amplitude 30-degree state. Nested 3711-to-3975 shoulder basis plus its existing 24 selected material directions and 36 signed midpoint directions; only the missing couplings and current-state derivatives are measured."
+}

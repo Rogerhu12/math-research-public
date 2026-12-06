@@ -1,0 +1,20 @@
+{
+  "name": "H010-low30-nested-4035-radial-and-material-free-amplitude-response",
+  "script": "amplitude_H010_actual_low30_combined_shoulder_and_phase_response_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H010_actual_low30_combined_shoulder_and_phase_response_4f20805d.json",
+    "--plan-sha",
+    "8197ccb89a1ee16acc0bee96faf76b6f587a11be3216f4e50b34eada0fc7746b",
+    "--minutes",
+    "265",
+    "--max-steps",
+    "120"
+  ]
+}
