@@ -2,6 +2,8 @@
 
 ## 全局剩余缺口（Astra-serre-272e3495-20261206）
 
+- **R1964：全部原异常素数上的同一虚二次范数与整 Brauer 类。** [R1964](results/R1964-original-imaginary-quadratic-norm-family-and-integral-Brauer-classes.md)：全部原异常p>37、任意有理j，同取原虚二次域L_E。每个ℓ>3、ℓ3mod4、ℓ≠p及p|f（按实分支取v₂f=0/1）的整环类值均为正的L_E范数；无(ℓ/p)或随j的CRT限制。真实二挠、属域、原Frobenius含3/p及Hilbert二处均付。整族对应同一光滑模曲线模型的有限二初级Brauer群，且无穷多个p上共同零集保留排除有理CM点的非空adelic开集；无限辅助族本身未排原非CM有理点。
+
 - **R1963：原四元数周期的整数长度与变化加性 p 处的具体逆命题。** [R1963](results/R1963-original-quaternionic-period-length-and-additive-prime-converse.md)：同一p≡11mod12、同一H₃p与λ，原带标Hilbert类轨的本原四元数周期P满足2vλ(P)=length_W eα^-1Sha(E₀/H)[p∞]。实际CM切向=f/B_A，全广义Hecke局部化一次性给真值格配对单位；六挠Gauss和付伴随值，CST全部坏因子与√p测度准确相消。故对偶Sha零恰T_p≠0，直接推出E'_p:y²=x³−4p³解析秩一及Sha[p]=0；等价代数条件为p-Selmer一维且原p局部化非零。未证所有p周期为单位。
 
 - **R1962：原 Weber 对偶 Sha 的整数长度与固定椭圆函数判据。** [R1962](results/R1962-original-dual-Sha-integral-length-and-elliptic-function-unit-criterion.md)：同一H₃p、同一λ与原χ^-k槽，真实CM因子的余切格用Tr(x/(Nβ))完整计入相对不同理想；Betti整基给v_p(L/Ω₀)=k/(p+1)−1+length_W eχ^-kSha。全部原复中央值非零、挠与成分p部及p′Shapiro均付。对k1mod3且与p+1互素，真Selmer/Sha槽零恰等于已登记六挠核在m=(p−1)k的整系数为单位；半指标k=(p+3)/2无需预设低扭解析秩。核及最低系数不重登记；未证明全部半指标单位。
