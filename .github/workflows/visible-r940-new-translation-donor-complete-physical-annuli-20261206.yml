@@ -1,0 +1,69 @@
+name: Complete physical bridges from a genuinely bending mixed-curvature translation disk
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/run-three-new-translation-donor-physical-annuli-20261206.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r940-real-translation-donor-closures-20261206
+  cancel-in-progress: false
+jobs:
+  new-translation-bridges:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      SCRIPT: topics/visible-flex-new-mechanism/scripts/r940_construct_complete_physical_annuli_from_the_mixed_curvature_translation_disk_and_its_entire_flat_outer_band.py
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261206-three-complete-physical-bridges-from-the-new-mixed-curvature-translation-disk.json
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_construct_complete_physical_annuli_from_the_mixed_curvature_translation_disk_and_its_entire_flat_outer_band.py
+            /topics/visible-flex-new-mechanism/computations/20261206-three-complete-physical-bridges-from-the-new-mixed-curvature-translation-disk.json
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_flat_outer_annulus_and_four_planar_open_seats_on_a_finitely_bending_mixed_curvature_translation_disk.py
+      - name: Verify current rules and the actual scientific input
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib,os
+          def blob(data):
+              return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          pairs=[('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),
+                 ('topics/visible-flex-new-mechanism/README.md','54ea7190110fd3437ef032ea4d51363d401ac264'),
+                 (os.environ['SCRIPT'],'d791fa46b946429326f8a65d995b6d2d41d4549c'),(os.environ['CONFIG'],'fce6073ed76aba2d5e82cd4986b81aa81dd8ef9d'),
+                 ('topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_flat_outer_annulus_and_four_planar_open_seats_on_a_finitely_bending_mixed_curvature_translation_disk.py','c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e')]
+          for name,want in pairs:
+              actual=blob(Path(name).read_bytes())
+              assert actual==want,(name,actual,want)
+              print('PINNED_ACTUAL_INPUT',name,actual,flush=True)
+          compile(Path(os.environ['SCRIPT']).read_bytes(),os.environ['SCRIPT'],'exec')
+          PY
+      - name: Prepare the physical geometry solver
+        run: |
+          python3 -m venv "$RUNNER_TEMP/translation-bridge-runtime"
+          "$RUNNER_TEMP/translation-bridge-runtime/bin/pip" install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Construct the complete new physical annuli and all reflected hard fields
+        run: |
+          "$RUNNER_TEMP/translation-bridge-runtime/bin/python" "$SCRIPT" --config "$CONFIG" --out new-complete-translation-donor-bridges
+      - name: Preserve all new complete two-jet fields and actual histories
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: new-complete-translation-donor-bridges
+          path: new-complete-translation-donor-bridges/
+          if-no-files-found: error
+          retention-days: 45
