@@ -231,3 +231,6 @@
 
 
 2026-12-06（Asia/Taipei；2026-12-06 03:23:22 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1211 用原α=1的二处16项/四项与三处wild向量，原C₇W全消；逐处真mixer、deep稳定子及splitting标量给全部一次七邻支持于Pic(O₈₄)=C6×C6，并显式列为36对有理六次扭。旧项六对中唯E96×E−12未被正秩质量消失排除。 根及projective代理独立核实际半周期、2/3开胞shear与ground scalar、7线性同余、Pic(O84)角色导子及原Cremona各秩行；删除不需且未独立核的E96/E−12解析秩断言。 主目标仍未完成，继续原指定门。
+
+
+2026-12-06（Asia/Taipei；2026-12-06 03:23:27 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1212 原Gaussian V₅非零与137-torsion theta系数在17未分歧，给全部32个order17/34质量非零；真实移动CM邻点的toric class sum经Waldspurger推出E1/E137在C17环类扩张每非平凡角色的中心L值非零。反射固定17次域L上的范数零Res因子为GL2型秩零模阿贝尔簇，MW和Sha有限，E137(L)仍秩二。 根和arithmetic代理独立核µ137有限étale theta lifts、ζ17全分歧Galois轨、norm137非轴球的真环类位置、dyadic 1+i、D34归纳分解及KL定理；L只保证实嵌入，不误称totally real。 主目标仍未完成，继续原指定门。

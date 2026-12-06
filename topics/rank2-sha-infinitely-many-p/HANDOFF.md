@@ -42,9 +42,11 @@ R1205–R1209 的全原导数固定E289极限、Gaussian V5严格非零与C34谱
 
 - [R1211](results/R1211-the-e24-e-minus3-pair-and-all-36-rational-labels-after-one-seven-neighbor.md)：原E24/E−3换源使一次7邻真支持落36对Q六次扭；2换槽、3同槽scalar已付。旧6对仅秩零E96/E−12可能贡献，仍需真标记消元。
 
+- [R1212](results/R1212-the-fixed-degree-seventeen-extension-and-its-finite-norm-zero-sha.md)：V₅+17未分歧theta系数→全部32质量；真toric平移+Waldspurger→固定C17非平凡L值全非零，norm-zero Res dim16的MW/Sha有限。原E137秩二与Sha加项仍在。
+
 ## 当前接续
 
-R1211原E24/E−3完整36标签已核，唯一旧rank-zero贡献须真实标记消元。原unary全p深与群环平方继续寻指定CM非零；Gaussian固定17次扩张审稿，完整原Λ测度/单孔留数在核。限流及终端断连期间保持稿件，退避恢复后逐条提交。
+R1212固定17扩张新增范数零部分已核有限，原秩二Sha仍保留。原fullΛ二CM因子与单孔残数稿继续根审；原unary群环平方、Siegel单位整性及真实marking关系持续寻横向非零。限流/断连退避中，完整稿均保留，按条补交。
 
 ## 公共计算回执
 
@@ -74,4 +76,4 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 - 公开最后成功实际 pull：2026-12-06 02:58:17 UTC回收成功回执，读到da83fb71fcbed8f956cd0401ebc49126079b3329；根/题README diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
 - 私库最后确证实际pull：2026-12-06 03:02:54 UTC回收成功回执，读到184e69f7b30f98e84509eebe9b0e81a0c6b50227；根README diff空，blob仍 f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。
-- 本次API根/题规则核验：2026-12-06 03:23:22 UTC，读到f5d9ec93264c17a54c66992452ed5add93a189a0，hash仍同上。
+- 本次API根/题规则核验：2026-12-06 03:23:27 UTC，读到25631e566654d8532e2f518885186dd354a5bb29，hash仍同上。

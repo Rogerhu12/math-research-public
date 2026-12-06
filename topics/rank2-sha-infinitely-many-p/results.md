@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1212（已证明）**　[固定17次环类扩张的全部非平凡L值与范数零Sha有限](results/R1212-the-fixed-degree-seventeen-extension-and-its-finite-norm-zero-sha.md)。原Gaussian V₅非零与137-torsion theta系数在17未分歧，给全部32个order17/34质量非零；真实移动CM邻点的toric class sum经Waldspurger推出E1/E137在C17环类扩张每非平凡角色的中心L值非零。反射固定17次域L上的范数零Res因子为GL2型秩零模阿贝尔簇，MW和Sha有限，E137(L)仍秩二。
+
 - **R1211（已证明）**　[原E24/E−3对的一次七邻与完整36对有理标签](results/R1211-the-e24-e-minus3-pair-and-all-36-rational-labels-after-one-seven-neighbor.md)。用原α=1的二处16项/四项与三处wild向量，原C₇W全消；逐处真mixer、deep稳定子及splitting标量给全部一次七邻支持于Pic(O₈₄)=C6×C6，并显式列为36对有理六次扭。旧项六对中唯E96×E−12未被正秩质量消失排除。
 
 - **R1210（已证明）**　[原一元theta-null及所有p深Weil整格的精确归一](results/R1210-the-original-integral-unary-theta-null-and-every-p-power-weil-lattice.md)。原Hermitian参数17q₁q₂、原2/3/17向量与固定CM模数δ/3给整theta-null b_Q；p∥q_i+1时原A₁估值为2+2v(b_Q)。全部p^k深的真实整Weil块由Heisenberg共轭与Tate商证明为R[X]/((X^{p^k}−1)/(X−1))，每个非平凡阶净局部赋值一，归约落同一条socle。

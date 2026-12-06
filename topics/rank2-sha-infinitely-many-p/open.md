@@ -151,3 +151,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1211 后的原门
 
 [原E24/E−3对的一次七邻与完整36对有理标签](results/R1211-the-e24-e-minus3-pair-and-all-36-rational-labels-after-one-seven-neighbor.md) 已登记。36对是真实角色支持上界，保留各split处radial Laurent因子及权导数。原经典强迫若非零也可完全来自秩零E96/E−12；必须再找能消其导数、仍保某固定秩≥2原源切向的真实标记关系，不能以有限族闭合直接完成。
+
+
+## R1212 后的原门
+
+[固定17次环类扩张的全部非平凡L值与范数零Sha有限](results/R1212-the-fixed-degree-seventeen-extension-and-its-finite-norm-zero-sha.md) 已登记。这是固定扩张中新增范数零部分的完整有限性。原E137/Q的秩二加项通过通常Sha的prime-to有限例外比较完整保留；不把新增部分有限或E1/L有限当作原whole-primary横向有限。仍需原测度导数或等价指定CM标量非零。
