@@ -50,6 +50,8 @@
 
 ## 历史索引
 
+- [The actual parallel waist limits two marked diameters at one ppm](results/R939-the-length-of-the-inward-parallel-waist-limits-the-two-marked-diameters-of-a-thick-reflection-symmetric-spindle-at-finite-metric-tolerance.md) Proved finite-tolerance bound <1.064 for the difference test and <1.354 for either individual chord on the frozen short cap sphere; the full material displacement may be larger.
+
 - [Six finite corrections on the frozen thick ellipsoid-capped sphere](notes/2026-12-06-47585420016-six-finite-corrections-of-the-frozen-ellipsoid-capped-sphere-reach-one-ppm-at-two-amplitudes-and-lose-the-outer-ball-at-both.md) Measured endpoint Gram errors at amplitudes .05 and .10 fall below one ppm; both exterior ball tests and intermediate metric tests fail.
 
 - [Eight spatial frame integrals after complete latitude registration](notes/2026-12-05-matching-two-circumference-densities-and-integrating-all-six-latitude-velocities-leaves-a-large-mixed-strain-and-a-near-singular-meridian.md) Two positive actual circumference densities control the angular spectrum. The late mixed strain and meridional collapse remain visible on the independent layouts.
