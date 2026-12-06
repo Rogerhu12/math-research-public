@@ -1,0 +1,8 @@
+{
+  "source_commit": "11863df1ee164464a1f991357ad98130f1195f88",
+  "retained_current_manifest": "results/runs/47645286909/extension-1-D150-30-and-60-full-amplitude-in-the-actual-intermediate-material-space/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1773,
+  "tracked_directory_before_bytes": 198520298,
+  "registry_sha256": "ca8d2ac6435a833af7624d2dc3cf5f27dd025e0205e760baef11c080e294ff22"
+}

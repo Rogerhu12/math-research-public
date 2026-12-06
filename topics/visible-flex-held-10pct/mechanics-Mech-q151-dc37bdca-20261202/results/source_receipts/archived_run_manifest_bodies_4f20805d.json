@@ -8205,6 +8205,14 @@
       "producer_script": "contact_H080_fixed_sync_return310_half_radius_at_common_surface_extremum_4f20805d.py"
     },
     {
+      "path": "results/runs/47650607735/extension-1-read-H010-low30-original-4035-well-iterate-and-measured-radial-work/run.json",
+      "bytes": 1773,
+      "sha256": "0c66c23f49b1e8206261e304095b9d7b1dbb6b9c2a3a8c5ee95c50579244f8cd",
+      "git_blob": "82cdd484be041f4ccd000bc2472edf09864ec1b7",
+      "source_commit": "11863df1ee164464a1f991357ad98130f1195f88",
+      "producer_script": "read_H010_low30_4035_saved_material_state_and_radial_residual_4f20805d.py"
+    },
+    {
       "path": "results/runs/47650607735/extension-1-read-four-actual-held-paths-from-their-signed-253a-source-fields/run.json",
       "bytes": 1761,
       "sha256": "c7394881d39a3a607a9f3714fb09f4ad86a08f979a91d3318e9d5a72a6b53dd0",
