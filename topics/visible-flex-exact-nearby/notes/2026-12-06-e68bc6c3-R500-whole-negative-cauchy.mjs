@@ -37,6 +37,16 @@ export function priceTwoTurningHalves(data,rootReceipt,inspect=null){
  }
  const m1=M.evaluate(at(t),I('.00001'),at(t)),kMid=neg(add(m1.k[0],[-abs(m1.kError),abs(m1.kError)]));return{state:rootReceipt.stateSha256,switchRelativeTimeQ160:String(t),kappaAtSwitch:kMid.map(String),pad:'.0001',flatSecondDerivativeAllowance:'1e-7',turn,rows:stats.map(s=>({leaves:s.leaves,oneSidedLogVariationQ160:String(s.tv),integralSqrtQ160:String(s.ks),integralReciprocalSqrtQ160:String(s.ki),display:[s.tv,s.ks,s.ki].map(x=>Number(x)/Number(ONE))})),depth:deepest};}
 
+export function checkExtendedRootSlopes(data,rootReceipt){
+ const M=directedR487Metric(data,{eta:rootReceipt.eta,lambda:rootReceipt.lambdaMetric,order:3});
+ return rootReceipt.roots.map((root,side)=>{
+  const rootBox=sub([BigInt(root.lowerQ160),BigInt(root.upperQ160)],M.southJoin),cut=I('.00010000001');
+  const lo=side?sub(rootBox,cut)[0]:rootBox[0],hi=side?rootBox[1]:add(rootBox,cut)[1];
+  const model=M.model([lo,lo],[hi,hi]),prime=div(model.range.k[1],model.h),guard=I('1e-7')[1];
+  return side?[prime[0]-guard,prime[1]+guard]:[-prime[1]-guard,-prime[0]+guard];
+ });
+}
+
 export function scalarCost(r){
  const S=r.rows[0],N=r.rows[1],q=x=>[BigInt(x),BigInt(x)],pt=n=>I(n),uS=I('.04466829380807395'),uN=I('.3895506599545689'),u=I('.39'),wc=I('.9987'),w=I('1.722'),b=I('.3882'),Wlo=I('.6315'),W=I('7.001'),F=I('.000000001885'),P0=I('2.105'),t=I('1.56'),mu=I('.65'),Q=I(1);
  const g1=div(scale(P0,2),mul(wc,b)), major=add(add(mul(u,t),mul(g1,sub(uN,uS))),mul(div(W,mul(sq(wc),sq(b))),div(sub(sq(uN),sq(uS)),I(2))));
