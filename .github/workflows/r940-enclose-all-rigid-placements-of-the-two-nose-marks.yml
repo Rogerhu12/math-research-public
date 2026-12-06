@@ -1,0 +1,53 @@
+name: Full rigid-pose stabilizer of two actual material points on the eccentric handle
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-enclose-all-rigid-placements-of-the-two-nose-marks.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: directed-diagonal-material-routes-to-the-original-three-hard-witnesses
+          run-id: 47608486865
+          github-token: ${{ github.token }}
+          path: previous
+      - name: Restore the original moving equations and the newly changed static exterior
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/ea7f808d6d117df6cac70e1ea7c794b946fdafd7/topics/visible-flex-new-mechanism/scripts/r940_match_the_inward_critical_slope_collar_across_a_real_nonaxisymmetric_elbow_to_the_regular_modes_of_a_complete_curved_nose.py" -o closed.py
+          test "$(git hash-object closed.py)" = "0088903a68cda17e313c760048a7acd26468bf70"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/a0488c5a3c86ffac5bce8230785924a73183bad9/topics/visible-flex-new-mechanism/scripts/r940_select_a_physically_inclined_end_of_a_closed_eccentric_elbow_against_registered_paths_and_the_joint_whole_tube_moment.py" -o inclined.py
+          test "$(git hash-object inclined.py)" = "c59095b7914081b277f834d88670938f6fa7dcf9"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/a42e2f742dc442dffd0e73d401757b138906da66/topics/visible-flex-new-mechanism/scripts/r940_certify_the_whole_hard_diameter_marked_chord_and_every_signed_cross_pair_of_two_long_tilted_polar_handles.py" -o r940_certify_the_whole_hard_diameter_marked_chord_and_every_signed_cross_pair_of_two_long_tilted_polar_handles.py
+          test "$(git hash-object r940_certify_the_whole_hard_diameter_marked_chord_and_every_signed_cross_pair_of_two_long_tilted_polar_handles.py)" = "fc73536e7ac767c05d87626118d7627f23050e01"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/a42e2f742dc442dffd0e73d401757b138906da66/topics/visible-flex-new-mechanism/scripts/r940_enclose_the_entire_initial_diameter_and_the_true_marked_and_unmarked_motion_of_a_long_handle_with_a_fixed_eccentric_base_plate.py" -o r940_enclose_the_entire_initial_diameter_and_the_true_marked_and_unmarked_motion_of_a_long_handle_with_a_fixed_eccentric_base_plate.py
+          test "$(git hash-object r940_enclose_the_entire_initial_diameter_and_the_true_marked_and_unmarked_motion_of_a_long_handle_with_a_fixed_eccentric_base_plate.py)" = "f77b92d8ff5bdb92293a50886a767d78788f76b1"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/6c02b76750c1adaabe1ec4d0eb0cc8e434143716/topics/visible-flex-new-mechanism/scripts/r940_integrate_diagonal_reference_paths_through_the_true_inward_flare_and_bend_to_the_rigid_mouth_and_two_individual_terminal_marks.py" -o paths.py
+          test "$(git hash-object paths.py)" = "0042e5bc928ce020920f6e8c0d1be8f3495a451f"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/1d26452e8658022561fae82e62c5319a7b24192a/topics/visible-flex-new-mechanism/scripts/r940_rotate_the_whole_terminal_cap_about_its_two_actual_motion_witnesses_and_enclose_every_surviving_pose_on_both_orientation_components.py" -o pivot.py
+          test "$(git hash-object pivot.py)" = "c7491b939d353596f815e09ade172387a8d490a9"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3193e94f72a767c885c43c6ef7b418f4fd35fd9a/topics/visible-flex-new-mechanism/computations/all-rigid-terminal-placements-retaining-two-individual-nose-witnesses-20261206.json" -o inputs.json
+          test "$(git hash-object inputs.json)" = "e2caf019dec9342f2f104bb518af45018071c75e"
+          python -m py_compile *.py
+          python -m pip install --disable-pip-version-check numpy scipy python-flint
+      - name: Carry the actual hard markers and evaluate distinct two-ended operators
+        run: python -u pivot.py inputs.json previous results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-rigid-pose-arcs-of-the-two-true-nose-witnesses
+          path: results
+          if-no-files-found: warn
+          retention-days: 45
