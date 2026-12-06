@@ -1,0 +1,74 @@
+name: True rotational neck added to the retained four-piece core
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261206-run-only-the-true-new-neck-pairs-once.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r940-real-neck-addition-astra-4fe8b2c7
+  cancel-in-progress: false
+jobs:
+  actual-new-neck-pairs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      SCRIPT: topics/visible-flex-new-mechanism/scripts/r940_add_the_true_lower_inner_quarter_and_its_reflected_neck_to_the_saved_four_piece_core.py
+      BASE: topics/visible-flex-new-mechanism/scripts/r940_build_the_complete_inward_core_as_a_true_graph_and_round_its_actual_saddle_rim_before_fitting_the_whole_ball_conditions.py
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261206-only-new-true-neck-pairs-against-the-retained-four-piece-core.json
+      EXPECTED_CONFIG: a1e76210b6c4d313571831c78ab2ef59e47c79cd
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_add_the_true_lower_inner_quarter_and_its_reflected_neck_to_the_saved_four_piece_core.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_the_complete_inward_core_as_a_true_graph_and_round_its_actual_saddle_rim_before_fitting_the_whole_ball_conditions.py
+            /topics/visible-flex-new-mechanism/computations/20261206-only-new-true-neck-pairs-against-the-retained-four-piece-core.json
+      - name: Verify actual complete sources and current rules
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          def blob(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          raw=Path(os.environ['CONFIG']).read_bytes()
+          assert blob(raw)==os.environ['EXPECTED_CONFIG']
+          cfg=json.loads(raw)
+          for key,pin in [('SCRIPT','source_git_blob'),('BASE','base_source_git_blob')]:
+              src=Path(os.environ[key]).read_bytes()
+              assert blob(src)==cfg[pin]
+              compile(src,os.environ[key],'exec')
+              print('ACTUAL_SOURCE_PIN',key,blob(src),flush=True)
+          for path,wanted in [('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topics/visible-flex-new-mechanism/README.md','54ea7190110fd3437ef032ea4d51363d401ac264')]:
+              actual=blob(Path(path).read_bytes())
+              print('ACTUAL_README_PIN',path,actual,flush=True)
+              assert actual==wanted,'Read changed instructions before continuing'
+          PY
+      - name: Prepare the pinned numerical runtime
+        run: |
+          python3 -m venv "$RUNNER_TEMP/actual-new-neck-runtime"
+          "$RUNNER_TEMP/actual-new-neck-runtime/bin/pip" install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Read the retained four-piece fields and test only the actual new neck pairs
+        run: |
+          "$RUNNER_TEMP/actual-new-neck-runtime/bin/python" "$SCRIPT" --config "$CONFIG" --out actual-new-neck-added-to-core
+      - name: Save the true new six-jets, all new pair values and parent references
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: actual-retained-core-with-its-complete-real-neck
+          path: actual-new-neck-added-to-core/
+          if-no-files-found: error
+          retention-days: 30
