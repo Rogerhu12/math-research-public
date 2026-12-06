@@ -1,0 +1,56 @@
+{
+  "prior": {
+    "ref": "0e589c4ca8dcfd53f32295bbb28be64f44156f36",
+    "path": "notes/amplitude_K81_and_thinner_saddle_source_readers_checkpoint_4f20805d.json"
+  },
+  "helper": {
+    "api": "async function api(path){const x=await tools.mcp__codex_apps__github_fetch({url:'https://api.github.com/repos/'+load('repo')+'/'+path});if(x.isError)throw Error(JSON.stringify(x.content).slice(-430));return JSON.parse(x.structuredContent.content)}",
+    "get": "async function get(path,ref,n){let s=load(ref+':'+path);if(!s){const x=await tools.mcp__codex_apps__github_fetch_file({repository_full_name:load('repo'),path:load('P')+path,ref});if(x.isError||!x.structuredContent?.content)throw Error(JSON.stringify(x.content).slice(-450));s=x.structuredContent.content;}if(n&&unescape(encodeURIComponent(s)).length!==n)throw Error(path+' size '+s.length);store(path,s);store(ref+':'+path,s);return s}",
+    "sha": "function sha(s){const b=unescape(encodeURIComponent(s)).split('').map(c=>c.charCodeAt(0));const size=b.length, primes=[];for(let n=2;primes.length<64;n++){if(primes.every(p=>n%p))primes.push(n)}let h=primes.slice(0,8).map(x=>(Math.sqrt(x)%1*4294967296)|0),k=primes.map(x=>(Math.cbrt(x)%1*4294967296)|0);b.push(128);while(b.length%64!==56)b.push(0);for(let i=7;i>=0;i--)b.push(Math.floor(8*size/(256**i))&255);const r=(x,n)=>(x>>>n)|(x<<(32-n));for(let j=0;j<b.length;j+=64){let w=[];for(let t=0;t<16;t++)w[t]=b.slice(j+4*t,j+4*t+4).reduce((a,v)=>(a<<8)|v,0);for(let t=16;t<64;t++){let u=w[t-15],v=w[t-2];w[t]=(w[t-16]+(r(u,7)^r(u,18)^(u>>>3))+w[t-7]+(r(v,17)^r(v,19)^(v>>>10)))|0}let [a,b0,c,d,e,f,g,h0]=h;for(let i=0;i<64;i++){let p=(h0+(r(e,6)^r(e,11)^r(e,25))+((e&f)^((~e)&g))+k[i]+w[i])|0;let q=((r(a,2)^r(a,13)^r(a,22))+((a&b0)^(b0&c)^(a&c)))|0;h0=g;g=f;f=e;e=(d+p)|0;d=c;c=b0;b0=a;a=(p+q)|0}h=h.map((v,i)=>(v+[a,b0,c,d,e,f,g,h0][i])|0)}return h.map(v=>(v>>>0).toString(16).padStart(8,'0')).join('')}",
+    "makeCP": "async function make(paths,slug,msg,parent){const repo=load('repo'),sha=eval('('+load('sha')+')'),api=eval('('+load('api')+')');const call=async(n,v)=>{const r=await tools['mcp__codex_apps__github_'+n]({repository_full_name:repo,...v});if(r.isError)throw Error(n+' '+JSON.stringify(r.content).slice(-430));return r.structuredContent};let os=[];for(let i=0;i<paths.length;i+=3){const found=await Promise.allSettled(paths.slice(i,i+3).map(path=>call('create_blob',{content:load(path),encoding:'utf-8'})));for(let j=0;j<found.length;j++){let y=found[j];if(y.status!=='fulfilled') throw y.reason;os.push({path:load('P')+paths[i+j],mode:'100644',type:'blob',sha:y.value.sha})}}const base=await api('git/commits/'+parent),t=await call('create_tree',{base_tree_sha:base.tree.sha,tree_elements:os}),c=await call('create_commit',{tree_sha:t.sha,parent_sha:parent,message:msg}),b='checkpoint/mech-q151-4f20805d-'+slug;await call('create_branch',{branch_name:b,sha:c.sha});return [c.sha,b,paths.map(p=>[p,unescape(encodeURIComponent(load(p))).length,sha(load(p))])]}",
+    "P": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/",
+    "repo": "Rogerhu12/math-research-public"
+  },
+  "as_of": "2026-12-06T13:10:00Z",
+  "run278": {
+    "source": "603c9f3ff4bf1eac5f236bd6e88425f391f771ba",
+    "run": 47651965168,
+    "work": 146089868773,
+    "H010_i8": 146089868811
+  },
+  "pending_archives": {
+    "K81_M13_local_fold": "0a6e564c0b0c43b5eafdade305960b894975243b",
+    "a90_M13_second_positive_thickness": "ad90e44e03c2b9abee8ba0ec043720ec3d44576e",
+    "K81_M13_same_x_added_work_if_unsigned_publication": "a91797c13619c29bf764849c7578bffdefbd244f",
+    "K81_M13_local_connected_roots": "ff4aefb3c554cff5aa0d748be7e83f7008a53949"
+  },
+  "H010_free_30_4035": {
+    "prior_physical_run": 47630955029,
+    "prior_physical_job": 146023172616,
+    "archive_id": 15987241398,
+    "archive_bytes": 219950491,
+    "archive_sha256": "5e25bf143207effe592013935b01123360aa3309dcaae99380da69fec92a63ff",
+    "readback": {
+      "run": 47651391913,
+      "job": 146088078261,
+      "json": "96c17268d3d7ae91b600f8851c3fa40a6841ec9914661d6c433d4641bcf26105",
+      "csv": "495bdabfd39be48f4e5d6e35abc22e75313d5ce389e57c058a04cffa75963508"
+    },
+    "iteration": 120,
+    "x": "05f044017b485aecf3b87b68349fe493abbb1d3bb7a553272dfafd60c5387649",
+    "g": "fdbe502cb7b42d59dedb51fb71feaadb16d9bf278c7a9d0d99839223d35ed11d",
+    "G3_projected_inf": 0.000332909573491298,
+    "G5_terminal": false,
+    "last_three_action_ratio": 0.8844560454505402,
+    "continuation": "05adf55964ba08d741a093ff19a1824fc2fac77a",
+    "PCG": {
+      "old": 3,
+      "new": 24,
+      "relative_residual": 0.25
+    }
+  },
+  "last_review": {
+    "H040_H080_selected_positive_archive_reader": "0d8d491aed1bf92ab46d9a653403f41cfa801aef",
+    "H020_45_full_endpoint_80_plus": "ab628dbbee6481c68ab1192d5d3892e2bb432e72"
+  }
+}
