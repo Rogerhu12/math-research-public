@@ -40,3 +40,17 @@ The weak meridional and mixed principal entries are $B_{\theta\theta}W^{-3/2}$ a
 The resulting separated-band estimates use the physical angular strip, the weighted variables $q_j=(1+9j^2)^{1/4}v_j$, $p_j=(1+9j^2)^{-1/4}\pi_j$ and the geometric sum of squared Fourier-block bounds as in the [original derivation](2026-12-06-e68bc6c3-R487-low-schur-far-tail.md). The bound applies in both directions before evolving. For a finite evolution it is necessary to control the transport conditioning of the actual Lagrangian half-planes and the outer cap graphs. The far off-diagonal prices leave the intermediate harmonics and possible resonances in the problem.
 
 [Joint-clock integer kernel](2026-12-06-e68bc6c3-R487-low-schur-paired-balanced-fields.mjs) · [Three-state hash gate](2026-12-06-e68bc6c3-R487-low-schur-paired-ci.mjs) · [Curvature column kernel](2026-12-06-e68bc6c3-R487-low-schur-physical-curvature-column.mjs) · [Operator prices](2026-12-06-e68bc6c3-R487-low-schur-paired-operator-price.mjs)
+
+### Eliminating the complete radial zero-trace complement
+
+For fixed angular sector $|j|\le m$ in $\varphi=3\theta$, consider the real corrected weak form on each material panel. Its exact principal part after completing the square is
+$$
+ (-\widetilde A_{ss})|u_\tau+\widetilde A_{s\theta}u_\theta/\widetilde A_{ss}|^2-d|u_\theta|^2 .
+$$
+Here $d$ is the angular Hamiltonian coefficient priced above. Let $D_0$ be a uniform positive lower bound on $-\widetilde A_{ss}$, $b_0,d_0,V_0$ the upper moduli of the three other coefficients. If the two nodal traces of $u$ vanish on an interval of length $h$ then $\|u\|\le(h/\pi)\|u_\tau\|$ and the angular Bernstein inequality gives $\|u_\theta\|\le3m\|u\|$. When $3m h b_0/\pi<1$ the complete radial bubble form therefore has the lower bound
+$$
+ \left[D_0(1-3m h b_0/\pi)^2-d_0(3m h/\pi)^2-V_0(h/\pi)^2\right]\|u_\tau\|^2 .
+$$
+The code uses $3<\pi$ and $D_0=(-\sup B_{\theta\theta})/\sup |W|^{3/2}$. For strictly positive bracket $c$, the genuine zero-nodal-trace operator on each panel is invertible from the dual of the displayed derivative norm with inverse at most $1/c$. Thus **all radial functions between the chosen nodes** may be eliminated at once. This assertion still uses a finite angular sector. For any trial extension $X$ of the nodal vector, evaluating the true form on $X$ gives the exact nodal Schur form plus $R^*D^{-1}R$, where $R$ is the residual tested only against the zero-trace space and $D$ its true bubble operator. The positive error is bounded by $\|R\|^2/c$ in the chosen nodal norm. This leaves a block-tridiagonal nodal operator with the actual two endpoint graphs, finite border sources and the gauge and anchor rows; its verified inverse still needs to be computed.
+
+An indefinite bordered pencil may be self-adjointized by doubling source and target variables. Bubbles of this doubled pencil split into the two signed copies of the symmetric radial principal form. With a mass reference $\|u_\tau\|^2+\|u_\theta\|^2+\|u\|^2$, shifting the undoubled positive copy by magnitude $a$ costs at most $a[1+(3mh/\pi)^2+(h/\pi)^2]$ in the bubble coercivity bound, and the negative copy has the reflected bound. Thus inertias at two nonzero thresholds can be studied after genuine radial elimination at both thresholds. This gives a way to retain control of near-conjugate directions without assuming a continuous-time ODE condition number from its sampled evolution.
