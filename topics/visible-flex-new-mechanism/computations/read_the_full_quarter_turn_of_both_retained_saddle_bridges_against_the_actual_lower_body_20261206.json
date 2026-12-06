@@ -1,0 +1,17 @@
+{
+  "source_git_blob": "e87a47dd4bf0ba3c899218685855d911b94aa4ea",
+  "source_run": 47613286374,
+  "source_artifact": 15972720638,
+  "radius": 0.45,
+  "meridians": 640,
+  "fields": {
+    "accepted": [
+      "enneper-to-vertical-waist-accepted-complete-field.npz",
+      "380e4fac7e32111d7c77e6b0ebd0e5dee58f3de18bfc3e9a284306b82dcac04b"
+    ],
+    "independent": [
+      "enneper-to-vertical-waist-independent-complete-field.npz",
+      "694a4fbc638d26a5f59a3d10987ac4576558ecb3fceaf0a6b96d14362624d06b"
+    ]
+  }
+}
