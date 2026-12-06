@@ -719,3 +719,8 @@ root全文读be7ff33c，global最后全文独审通过。逐查YV余模support�
 ### 2026-12-06 03:16 UTC — 再次中断与完整稿保留
 
 本会两个小型部分检出已原样移副本到/tmp并逐HEAD/status核验；private实际pull于02:58:30.730927 UTC成功至184e69f7b30f98e84509eebe9b0e81a0c6b50227，root blob未变。public pending86f6d895再次pull取到da83fb71fc后执行端失联，session63908没有push成功回执，未冒报发布。03:07仅ref公开读取成功而fetch_file仍primary403；所有待发完整证明已保留，原角非消失推导继续。恢复时先核上游ownH，防重复应用；API读与actual pull分开。
+
+
+### 2026-12-06 03:28:08 UTC — R102 补充：两 signed 二阶系数在每个精度的单层整读数
+
+逐式核全角色 group-ring 身份、奇偶 cyclotomic 权的 Lagrange 插值以及 E_i+pE_{i−2} 的 telescoping，非 primitive 层并未省略。所有 x,u,v 的分母估值一致是实际完整 measure 的结论；Haar 选择只给每个固定 p 的共同两方向，不偷换成跨 p 同一小整数。保存主目标未完成。 终端当前失联，依根README第17条仅用小文本API补交，未把API读当作actual pull。此前已发布：18341cb9f22f3e14602532150af58bb0baec30b0。主目标仍未证明，接续实际原非消失。

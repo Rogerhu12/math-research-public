@@ -524,3 +524,10 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 ### R101 补充：完整原证书的最小常数项费用等于真实有限插值成本
 
 完整证明：[exact constant cost](results/R101-supplement-the-exact-constant-cost-of-original-whole-base-certificates.md)。单一ε=+原P源、B=1时，给定有限constants c的全base bounded证书存在 iff H−Σc[α]P∈YV[1/p]；支持只在Y=0允许在完备DVR检，n阶自由项严格是Σ_{m<n}E_m。于是每个χ的shell秩填满之前逐weight只要求Σcχ(α)α^n=Hχ,n/Pχ,n，source zero必须target亦zero，trivial行须保完整balls。Gaussian α₀γ^j可同时保原norm/old CRT，各tame center的Galois-equivariant节点构成monic distinguished F_η，唯一余式G_η的系数最大负价精确等于最小cost，含充要两向和全base高系数的存在。只trivial χ表由原Hurwitz整数高度得O_p(klog k)，未推广全wild。另对两源、B(0)=1的一般真实证书，双bad时仅constants已强迫D≥(2/s)k²−O_p(k)，其它高系数可有任意有限损失；整个二次门槛不需其共同范数。
+
+
+### R102 补充：两 signed 二阶系数在每个精度的单层整读数
+
+已证明的中间结果；完整证明：[R102-supplement-both-supersingular-leading-coefficients-at-every-precision.md](results/R102-supplement-both-supersingular-leading-coefficients-at-every-precision.md)。
+
+实际全 tame Θ_n 在整个 Z_p[C_{p^n}] 上精确等于 (−1)^{e+1}W_n L^ε，Hecke 父层关系连同所有 inflated characters 均保留；2p^e a_d^ε≡(−1)^{e+1}ΣJ_n²s_d modp^n。两个任意兼容 generator differences 的完整 second primitive 给 Bp^h Q∈Z 及 (−1)^{e+1}p^hQ≡(uv)⁻¹a_d^ε modp^h，全部低层由 Lagrange 权精确消去。同一非负整数平方和 Z_{p,h}=Σ(A_d^+)²+pΣ(A_d^−)² 用两平方的惰性各向异性准确检测四个原系数是否有一个估值<h；任意非零签给 usual primary 有限，单位给原首位强结论。独立 Haar directions 的同一对单位对所有层、两行有效，arch 大小仍有约√(p^n)缺口，没有无限 p 非零。
