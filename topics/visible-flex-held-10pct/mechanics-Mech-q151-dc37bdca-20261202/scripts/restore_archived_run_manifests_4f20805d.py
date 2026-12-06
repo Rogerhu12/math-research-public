@@ -251,7 +251,7 @@ def main():
                 "archived_five_completed_registered_reference_copies_290_4f20805d.json": "9c2ec10cd3317eabfcb85d86a56091ad584f13b46ef77212aaa687e410e8c7c5",
                 "archived_identical_registered_source_copies_287_4f20805d.json": "a393dddcbff1425e502c7e1ca23f561d13052bae9471eb7a38cf76f607a7c616",
                 "archived_completed_transport_and_publication_reports_288_02_4f20805d.json": "5d19f2b062ae7135b00ba09a3438aa1f670b49c8e576bc275ce66c9c4c5d3763",
-                "archived_completed_transport_and_publication_reports_288_01_4f20805d.json": "56796d20c835e14a4ba15853ab6d8c299651cab595f8b104429943255a59a593",
+                "archived_completed_transport_and_publication_reports_288_01_4f20805d.json": "7fb470ce4ccf07c875bf52f50704c16b75983c0eee981f67a0edf62dd9624cc1",
                 "archived_identical_registered_source_copies_284_03_4f20805d.json": "52c7f78d47f9a2260c27ba414e20e036457c9086d2cc5b29d023cdfb12bc2be1",
                 "archived_completed_265_reference_copies_4f20805d.json": "1d77efaa64f25698aef960e3d7df4b40ee19d3fa8dede086cf66e415bf587aaf",
                 "archived_completed_265_transactions_4f20805d.json": "a60f552f64ba726ae40b3b921cb737938ada8e03ac75936c432e6897c583f216",
