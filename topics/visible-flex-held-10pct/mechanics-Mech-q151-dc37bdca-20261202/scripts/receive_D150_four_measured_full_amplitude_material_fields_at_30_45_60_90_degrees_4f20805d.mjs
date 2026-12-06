@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
+import {execFileSync} from 'node:child_process';
 
 function receive(plan,data) {
   const need=(v,msg)=>{if(!v) throw Error('Original source differs: '+msg);};
@@ -81,7 +82,9 @@ function receive(plan,data) {
 const base = process.argv[2] || '.';
 const plan = JSON.parse(fs.readFileSync(path.join(base,'parameters/D150_four_measured_full_amplitude_material_fields_at_30_45_60_90_degrees_4f20805d.json'),'utf8'));
 const data = Object.fromEntries(Object.entries(plan.sources).map(([key, source]) => {
-  const bytes = fs.readFileSync(path.join(base,source.path));
+  const local = path.join(base,source.path);
+  const bytes = fs.existsSync(local) ? fs.readFileSync(local) :
+    execFileSync('git',['show',source.ref+':./'+source.path],{cwd:base,maxBuffer:100000});
   if (bytes.length !== source.bytes || createHash('sha256').update(bytes).digest('hex') !== source.sha256)
     throw Error('Changed original source '+source.path);
   return [key,JSON.parse(bytes)];
