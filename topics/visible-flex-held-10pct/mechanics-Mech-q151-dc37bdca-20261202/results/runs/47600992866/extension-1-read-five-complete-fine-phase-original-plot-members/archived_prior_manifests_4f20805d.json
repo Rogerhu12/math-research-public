@@ -1,0 +1,8 @@
+{
+  "source_commit": "a96f82a25f56ecfa31243b253774bde3779773f0",
+  "retained_current_manifest": "results/runs/47600992866/extension-1-read-five-complete-fine-phase-original-plot-members/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1561,
+  "tracked_directory_before_bytes": 199812218,
+  "registry_sha256": "daf956a1b6bd421b82e38500d7fbc759d4f7fee45d04c3c54d8820406896bc13"
+}
