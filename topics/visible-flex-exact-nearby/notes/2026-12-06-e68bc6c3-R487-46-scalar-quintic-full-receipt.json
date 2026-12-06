@@ -1,0 +1,271 @@
+{
+  "schema": "R487-848-46-physical-quintic-full-residual-v1",
+  "status": "floating arithmetic and sampled radial positions; full angular polynomial retained; not an existence or interval certificate",
+  "input_commit": "7ec1490a90ab066971c31d3157945d885777a135",
+  "metric_blob": "b844742506799542ecd964a445608022326d098d",
+  "metric_evaluator_blob": "5b400a8c14595beb441226be588da411192dba9f",
+  "reader_blob": "c9f0353c3c384dbe9a3e7c7b15205a2b08822c7b",
+  "time_blob": "aee85543bc69f4809fd29ed054d58f7b414a4849",
+  "parts": [
+    {
+      "name": "2026-12-06-e68bc6c3-R487-46-scalar-v-000.json",
+      "blob": "5a9533235b89768cd3987610eb25e99df3a84252"
+    },
+    {
+      "name": "2026-12-06-e68bc6c3-R487-46-scalar-v-410.json",
+      "blob": "575cfc6cc6c90a42bdc584b6b08f9b78182ee7a8"
+    },
+    {
+      "name": "2026-12-06-e68bc6c3-R487-46-scalar-vt-000.json",
+      "blob": "319bd41027b4bf111859eaecf6439f5047af1e22"
+    },
+    {
+      "name": "2026-12-06-e68bc6c3-R487-46-scalar-vt-395.json",
+      "blob": "83b71c177cb48a4d825768b10d41053b8b3c33be"
+    },
+    {
+      "name": "2026-12-06-e68bc6c3-R487-46-scalar-vtt-000.json",
+      "blob": "884d55567b395e0d77b7bcbac29f3f97a7306cc9"
+    },
+    {
+      "name": "2026-12-06-e68bc6c3-R487-46-scalar-vtt-363.json",
+      "blob": "4767f97b89dee1cc32fa6285383ff89aca8c2337"
+    },
+    {
+      "name": "2026-12-06-e68bc6c3-R487-46-scalar-vtt-602.json",
+      "blob": "8d17b3fa83a36fbd27246916582854b819bbf22a"
+    }
+  ],
+  "nodes": 848,
+  "physical_mode": 3,
+  "angular_degree": 128,
+  "full_residual_degree": 256,
+  "eta": 0,
+  "lambda_metric": 0,
+  "count": 4832,
+  "maxF": 0.0005510378504850181,
+  "minW": 0.6514569804230392,
+  "maxBtt": -0.46360667662973926,
+  "maxShapeSampled": 4.909229559052145,
+  "maxRadiusSampled": 2.10327425162562,
+  "integralTrapezoid": 0.00006247303408065874,
+  "formulaCheckMax": 5.458215487616467e-15,
+  "chunks": [
+    {
+      "status": "floating full angular polynomial, radial samples",
+      "start": 0,
+      "end": 100,
+      "angles": 513,
+      "radial": 4,
+      "count": 500,
+      "maxF": 5.127155332537205e-7,
+      "minW": 3.873716778892348,
+      "maxBtt": -1.894627803591112,
+      "maxShape": 1.0346687873190237,
+      "maxRadius": 2.1032741492375013,
+      "integral": 1.2241030131835122e-7,
+      "peak": {
+        "i": 3,
+        "t": 0.25,
+        "tau": 0.10752316984297403,
+        "w": 0.020394360300288596,
+        "k": 0.0004142678760494839,
+        "sampledF": 5.127117793539966e-7,
+        "angularInterpolationFee": 3.753899723839288e-12
+      },
+      "formulaDifference": 9.816512384343811e-16
+    },
+    {
+      "status": "floating full angular polynomial, radial samples",
+      "start": 100,
+      "end": 200,
+      "angles": 513,
+      "radial": 4,
+      "count": 513,
+      "maxF": 0.00048633175574435203,
+      "minW": 0.6538342984453692,
+      "maxBtt": -0.575280572449785,
+      "maxShape": 2.1109246095157617,
+      "maxRadius": 2.0420252688928304,
+      "integral": 1.736376940603294e-7,
+      "peak": {
+        "i": 196,
+        "t": 0.3999999999033662,
+        "tau": 4.658137316312726,
+        "w": 1.0013706735181405,
+        "k": 0.009011083816104533,
+        "sampledF": 0.00048479186385911254,
+        "angularInterpolationFee": 0.0000015398918852394979
+      },
+      "formulaDifference": 1.447712802641527e-15
+    },
+    {
+      "status": "floating full angular polynomial, radial samples",
+      "start": 200,
+      "end": 300,
+      "angles": 513,
+      "radial": 4,
+      "count": 549,
+      "maxF": 0.0004839259209590772,
+      "minW": 0.6514569804230392,
+      "maxBtt": -0.5633580410177655,
+      "maxShape": 4.8347004128017375,
+      "maxRadius": 1.5720176373425365,
+      "integral": 0.00003168957926821944,
+      "peak": {
+        "i": 213,
+        "t": 0.5999999999616307,
+        "tau": 4.660037316312726,
+        "w": 1.0014572987237218,
+        "k": 0.008995409064288206,
+        "sampledF": 0.0004822236959449139,
+        "angularInterpolationFee": 0.0000017022250141633182
+      },
+      "formulaDifference": 2.3314683517128287e-15
+    },
+    {
+      "status": "floating full angular polynomial, radial samples",
+      "start": 300,
+      "end": 400,
+      "angles": 513,
+      "radial": 4,
+      "count": 523,
+      "maxF": 0.0001958901424512262,
+      "minW": 1.0791518785147853,
+      "maxBtt": -0.5336454403549317,
+      "maxShape": 4.909229559052145,
+      "maxRadius": 1.430714110720395,
+      "integral": 0.000020102165936925423,
+      "peak": {
+        "i": 300,
+        "t": 0,
+        "tau": 4.949887963515301,
+        "w": 1.0381513141914644,
+        "k": -0.38515915225662006,
+        "sampledF": 0.00016903526436681294,
+        "angularInterpolationFee": 0.000026854878084413273
+      },
+      "formulaDifference": 1.5635144004141899e-15
+    },
+    {
+      "status": "floating full angular polynomial, radial samples",
+      "start": 400,
+      "end": 500,
+      "angles": 513,
+      "radial": 4,
+      "count": 561,
+      "maxF": 0.000018536675585489007,
+      "minW": 1.2353241668857078,
+      "maxBtt": -0.471358442653108,
+      "maxShape": 3.9019498465498144,
+      "maxRadius": 1.3578552769415408,
+      "integral": 9.224764245107781e-7,
+      "peak": {
+        "i": 404,
+        "t": 0.5,
+        "tau": 5.2016210188821645,
+        "w": 1.1034561978789084,
+        "k": -0.25531198872727195,
+        "sampledF": 0.000018279812541580686,
+        "angularInterpolationFee": 2.5686304390832204e-7
+      },
+      "formulaDifference": 3.1086244689504383e-15
+    },
+    {
+      "status": "floating full angular polynomial, radial samples",
+      "start": 500,
+      "end": 600,
+      "angles": 513,
+      "radial": 4,
+      "count": 656,
+      "maxF": 0.00017778149280550803,
+      "minW": 1.1534477460261685,
+      "maxBtt": -0.46360667662973926,
+      "maxShape": 1.7759989245025392,
+      "maxRadius": 1.7633439485942188,
+      "integral": 0.000003451543539652268,
+      "peak": {
+        "i": 519,
+        "t": 0.5,
+        "tau": 5.640707040181509,
+        "w": 1.273579370763412,
+        "k": -0.09602603136483964,
+        "sampledF": 0.00017775959074508495,
+        "angularInterpolationFee": 2.1902060423067615e-8
+      },
+      "formulaDifference": 6.112371859470691e-16
+    },
+    {
+      "status": "floating full angular polynomial, radial samples",
+      "start": 600,
+      "end": 700,
+      "angles": 513,
+      "radial": 4,
+      "count": 673,
+      "maxF": 0.0005510378504850181,
+      "minW": 1.1534646481271982,
+      "maxBtt": -0.500386657617315,
+      "maxShape": 4.463251101864545,
+      "maxRadius": 2.063046584087938,
+      "integral": 0.000004217974713704899,
+      "peak": {
+        "i": 675,
+        "t": 0.5,
+        "tau": 6.46823623274677,
+        "w": 1.7184009014516404,
+        "k": 7.007607793830671,
+        "sampledF": 0.0005510155412056192,
+        "angularInterpolationFee": 2.2309279398904993e-8
+      },
+      "formulaDifference": 3.1086244689504383e-15
+    },
+    {
+      "status": "floating full angular polynomial, radial samples",
+      "start": 700,
+      "end": 800,
+      "angles": 513,
+      "radial": 4,
+      "count": 622,
+      "maxF": 0.000058204485271143134,
+      "minW": 4.061993709743471,
+      "maxBtt": -0.8310053387694674,
+      "maxShape": 3.085719221617765,
+      "maxRadius": 2.0993911398176355,
+      "integral": 0.0000015776035302109746,
+      "peak": {
+        "i": 700,
+        "t": 0.5,
+        "tau": 6.552417829286407,
+        "w": 1.6784838437549046,
+        "k": 4.232637042426084,
+        "sampledF": 0.00005818585464507506,
+        "angularInterpolationFee": 1.8630626068074754e-8
+      },
+      "formulaDifference": 5.458215487616467e-15
+    },
+    {
+      "status": "floating full angular polynomial, radial samples",
+      "start": 800,
+      "end": 847,
+      "angles": 513,
+      "radial": 4,
+      "count": 235,
+      "maxF": 3.9808278092278014e-7,
+      "minW": 4.40195530080745,
+      "maxBtt": -1.3194061933294527,
+      "maxShape": 0.6347728604284706,
+      "maxRadius": 2.10327425162562,
+      "integral": 2.1564267205628195e-7,
+      "peak": {
+        "i": 800,
+        "t": 0.25,
+        "tau": 8.853023863288517,
+        "w": 0.21863714513810803,
+        "k": 0.018822057072367056,
+        "sampledF": 3.8479088208296377e-7,
+        "angularInterpolationFee": 1.3291898839816382e-8
+      },
+      "formulaDifference": 1.7763568394002505e-15
+    }
+  ]
+}
