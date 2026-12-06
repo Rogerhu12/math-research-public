@@ -1,0 +1,20 @@
+{
+  "name": "H010-zero-eighth-actual-control-in-the-intermediate-material-space",
+  "script": "amplitude_H010_fixed_zero_eighth_control_between_measured_material_fields_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H010_fixed0_eighth_control_between_measured_material_fields_4f20805d.json",
+    "--plan-sha",
+    "18c25c322b710145e185e16eabb3af4ab1290bcf9bc82c82bfb9a30c6fe00b03",
+    "--minutes",
+    "268",
+    "--max-steps",
+    "80"
+  ]
+}
