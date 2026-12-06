@@ -7621,6 +7621,14 @@
       "producer_script": "read_a60_original_high_precision_chord_and_position_derivative_probes_4f20805d.py"
     },
     {
+      "path": "results/runs/47613133039/extension-1-H080-actual-full-amplitude-and-selected-strain-peak-material-comparisons/run.json",
+      "bytes": 2130,
+      "sha256": "573ef681adf8c8ef2f04596f9f8a5b11d0767a6dbe026e334309d2c95ce75e74",
+      "git_blob": "2503de70f858045d506371662ca356aa2a10cade",
+      "source_commit": "34d2888e36b81f9908503a1b3d4ef56c7309a463",
+      "producer_script": "amplitude_H040_H080_selected_fixed_curve_peak_controls_4f20805d.py"
+    },
+    {
       "path": "results/runs/47613133039/extension-1-read-H080-half-turn-a60-fold-and-a30-K81-M11-original-archives/run.json",
       "bytes": 5026,
       "sha256": "1eec5fcd41830aa27f1ca8b997a129309975363f3030419d7c1d460e904ab3e2",

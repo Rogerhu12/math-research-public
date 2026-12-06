@@ -1,0 +1,8 @@
+{
+  "source_commit": "34d2888e36b81f9908503a1b3d4ef56c7309a463",
+  "retained_current_manifest": "results/runs/47634156030/extension-1-read-H010-fixed45-four-measured-iteration80-forces-and-accepted-line-searches/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2130,
+  "tracked_directory_before_bytes": 199020599,
+  "registry_sha256": "723bcac4d2d3e4c86077650d5d05b7a0c31ad91cac2c5804fb92b27f2640013d"
+}
