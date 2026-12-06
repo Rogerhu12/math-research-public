@@ -1,0 +1,80 @@
+{
+  "sources": {
+    "manifest": {
+      "path": "results/runs/47579033572/extension-1-contact-H060-fixed-free-out45-polar-actual-stationary-halfstep480-of4131/run.json",
+      "publication": "a429fb292060a5293eebeaf0a25141f3851e36a8",
+      "bytes": 27779,
+      "sha256": "74201c8bf777a55c4514c428f560f97e3f45e4dc69ddd49de1b7c67f98940bc6"
+    },
+    "incoming": {
+      "path": "results/runs/47579033572/extension-1-contact-H060-fixed-free-out45-polar-actual-stationary-halfstep480-of4131/output/original_out45_release_checkpoint.json",
+      "publication": "a429fb292060a5293eebeaf0a25141f3851e36a8",
+      "bytes": 2445,
+      "sha256": "4ae74a93f3b8446cf673c6837a0a8b6251125a583fa3573d4aa3bd8ddaefaed0"
+    },
+    "selection": {
+      "path": "results/runs/47579033572/extension-1-contact-H060-fixed-free-out45-polar-actual-stationary-halfstep480-of4131/output/phase_release_candidates.json",
+      "publication": "a429fb292060a5293eebeaf0a25141f3851e36a8",
+      "bytes": 704,
+      "sha256": "7dd0e65a35f2ce819a253c8690e46e913519616cdd82108b5a968de7e040cdca"
+    },
+    "status": {
+      "path": "results/runs/47579033572/extension-1-contact-H060-fixed-free-out45-polar-actual-stationary-halfstep480-of4131/output/phase_release_status.json",
+      "publication": "a429fb292060a5293eebeaf0a25141f3851e36a8",
+      "bytes": 71,
+      "sha256": "47bea6158d3eaa978f579946a5cd7abd1714f1a6016358123f8d50b4eeaf9aad"
+    },
+    "parent": {
+      "path": "results/runs/47579033572/extension-1-contact-H060-fixed-free-out45-polar-actual-stationary-halfstep480-of4131/output/release_parent_replay.json",
+      "publication": "a429fb292060a5293eebeaf0a25141f3851e36a8",
+      "bytes": 1347,
+      "sha256": "59c23016349a94e6c212a2ff33f28a1b1901d38aa4cab571c96ca6361959f686"
+    },
+    "summary": {
+      "path": "results/runs/47579033572/extension-1-contact-H060-fixed-free-out45-polar-actual-stationary-halfstep480-of4131/output/source_releases_summary.json",
+      "publication": "a429fb292060a5293eebeaf0a25141f3851e36a8",
+      "bytes": 809,
+      "sha256": "2d71410d8db50c6cdda98f1c987a02a4f00d7c0baebb90b2f024642772d03be9"
+    },
+    "held": {
+      "path": "results/runs/47579033572/extension-1-contact-H060-fixed-free-out45-polar-actual-stationary-halfstep480-of4131/output/source_step_009.json",
+      "publication": "a429fb292060a5293eebeaf0a25141f3851e36a8",
+      "bytes": 4765,
+      "sha256": "85c0868fffa07f6fca881ee9aae03abce7fb9f9655b03e39ab96e7e03c207b2a"
+    },
+    "faces": {
+      "path": "results/runs/47579033572/extension-1-contact-H060-fixed-free-out45-polar-actual-stationary-halfstep480-of4131/output/source_faces_009_source_predecessor.json",
+      "publication": "a429fb292060a5293eebeaf0a25141f3851e36a8",
+      "bytes": 24588,
+      "sha256": "59eb23358acf8acbf2a7f563ff2323c8ae72c0ad2aa06be6e5759728d2f0317a"
+    },
+    "resume": {
+      "path": "parameters/contact_H060_out45_polar_actual_stationary_halfstep480_of4131_4f20805d.json",
+      "publication": "2263f74c1bd13ad645905155b733be204de394b2",
+      "bytes": 2688,
+      "sha256": "5fbcf37563c39f775afea96f8b019a1415c68d4e7abc5da2de4aa4e9c8ac5bf5"
+    },
+    "job": {
+      "path": "parameters/contact_H060_out45_polar_actual_stationary_halfstep480_of4131_4f20805d_job.json",
+      "publication": "2263f74c1bd13ad645905155b733be204de394b2",
+      "bytes": 1083,
+      "sha256": "1fe58a7a8f83dbbe386e5c2e1a1f6cfe40513abd7aee619ae96c9c5ec2169f25"
+    },
+    "prior": {
+      "path": "results/runs/47574088671/extension-1-contact-H060-read-both-real-out45-releases-and-original-stopping-fields/output/actual_out45_two_release_status.json",
+      "publication": "85b960222af159b15d11f174c80934457faa13a4",
+      "bytes": 11826,
+      "sha256": "b3313659de5d531c5836c6300e6e1b1cde61c0fdaf43bb67fc2587d5c3d13fbb"
+    }
+  },
+  "archive": {
+    "run_id": 47579033572,
+    "job_id": 145859045027,
+    "archive_id": 15960870908,
+    "archive_name": "q151-extension-47579033572-1-contact-H060-fixed-free-out45-polar-actual-stationary-halfstep480-of4131",
+    "archive_bytes": 1424318,
+    "archive_sha256": "2de1d84bea099ce6be5a992552a61dd7304aedb63ea3247890a06de5da4221c5",
+    "source_commit": "2263f74c1bd13ad645905155b733be204de394b2",
+    "publication": "a429fb292060a5293eebeaf0a25141f3851e36a8"
+  }
+}
