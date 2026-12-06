@@ -89,3 +89,8 @@
 ### R102 范围：有限精度 mixed 表恰检测一个局部坐标之后
 
 原mixed表在每个e<p仅检测U/m^{e+1}的一个R_e坐标，核为R_e-free秩1；这不是无界精度Λ共同核，亦不推出原值非零。 完整结果见[R102 范围：有限精度 mixed 表恰检测一个局部坐标](notes/the-single-local-coordinate-of-the-mixed-table.md)。
+
+
+### R102 补充：两原 signed 的共同圆分除法多项式与整格之后
+
+原两行共享一个明确P_h和真实Lattès norm，两个固定旧评价在共同整normal lattice的共尾I³条件等价原signed精确零；仍需无穷p逃离。 完整结果见[R102 补充：两原 signed 的共同圆分除法多项式与整格](results/R102-a-common-cyclotomic-divisor-for-the-two-signed-principal-tests.md)。

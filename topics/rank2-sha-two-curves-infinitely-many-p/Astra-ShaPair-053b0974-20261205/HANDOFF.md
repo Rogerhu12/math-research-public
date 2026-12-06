@@ -33,20 +33,12 @@
 
 ### R102：实际超奇异读数
 
-- 全深单层公式与有理 second primitive 已支付；同一非负 Z_{p,h} 准确读两行两 signed 的任意有限估值，arch 仍超出模数，未证水平非零。
-- 逐 additive cusp 的 PW highweight 比较、固定 tame 校准及 C_{p³}/p³ 模 p 公式已付，C_m/√d 有理；没有把 untwisted top-critical 值换作完整原词。
-- 完整 C⁴ Cartier trace 已付，N=2F² 使两行使用同一 quadratic mask；原旧形式固定、核和抽取位置随 p 变化。
-- 真 plus 读数仅用五个旧 Hasse 位置，固定 Honda 三角式及三张旧 differential 的 reduction 已付；共同 h 的剩余项继续研究，不能自由置零。
-- 原 minus 读数已由 exact parent-zero 先消除除 p 障碍，变为相同旧形式上的真 uv 双数字核；两符号实际值的水平非零仍缺。
-- 两个原 signed 检验已在同一配对与坐标中精确写出，完整 C² 和一阶矩下仍有形式单位 minor；固定两旧输入上的实际值仍待非消失。
-- 全 cusp 的统一未修正 PW 比例不能直接提升到 mod p²；第二 signed 首位已通过真父层关系消分母，后续精度需要保留修正。
-- 原 plus 检验已化为共同半周期芽的整投影及五个确切混合临界值；恢复1/p共振的 carry 全保留，尚无水平 p-adic 非消失。
-- 原高权纯值保持 residual Selmer 界；usual∞时原plus精确减至三混合项，真正 R₁/p carry 仍保留，未推出水平非零。
-- 全原源的三维moment表示精确只见圆分切向；rank2迫F₂及F_{p+1}恒0，Sel≥3时真plus各槽全零。原mixed carry的两个约束已付，所需实际圆分符号非零仍缺。
-- 原weight2固定j_d已给全部层精确双维DFT、自返共同符号和非零cell估值；两原signed标量是这些完整chirp的确切p进极限，仍需控制真实加权抵消。
-- 真mixed universal Coleman行已保通常逐列条件并支付V₁的额外一位；general j<p给v≥dim Sel−j。usual∞的三混合项都为0，水平原signed非零仍未证明。
-- 原mixed全三角表有精确整Newton结构与v≥D−j−h；D<p时leading总次数≤D，但可全零。继续实际m-adic阶/原weighted limit的水平供给。
-- 原mixed表在每个e<p仅检测U/m^{e+1}的一个R_e坐标，核为R_e-free秩1；这不是无界精度Λ共同核，亦不推出原值非零。
+- 两个原 signed 的所有精度读数、真实 Hecke 父层、非负平方和与通常群的充分比较均已付；任一真实 Q_p 标量非零已足够，首位单位是更强条件。
+- 原 weight-p+1 cusp 比较、完整 norm chirp 的 C⁴/C⁶、Honda 三角系数、两层 moments、三张旧 differential 与共同半周期芽均已付。未修正的全 cusp PW 比例不能统一升至 mod p²。
+- 原高权纯值和真实 mixed Coleman 行保留完整旧 Euler 因子及通常逐列条件；半周期 carry 已支付。rank2 迫 F₂=F_{p+1}=0；D=dim Sel_p≥3 时原 plus 所需旧槽及三项 mixed 首位均零。
+- 原 weight2 固定 j_d 给全层二维 Fourier 自返、共同符号、非零 cell 的准确估值及两个 signed 的真实加权极限。固定 old 平方增广检查说明这些性质仍不足以保证原二阶非零。
+- 真 mixed 全三角表 j+h<p 有整 Newton 结构与 v≥D−j−h。每个 e<p 只检测 U/m^{e+1} 的一个 R_e 坐标，核 R_e-free 秩1；没有据此断言无界精度 Λ 共同核。
+- 两原 signed 已统一到同一圆分除法多项式 P_h、真实 Lattès 范数及共同 normal-basis 整格；两个固定旧评价的共尾 I³ membership 精确等价于相应原系数为零，尚未证明水平逃离。
 
 ## 正在推进
 
@@ -54,9 +46,9 @@
 
 ## 实际同步与规则
 
-03:34恢复后已重建部分克隆并将五份完整证明终端push。最后确认public actual pull为2026-12-06 04:10:00 UTC至ad2ed179ca2114f6e26341becb13acf48252d9d6；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变。终端可用，继续逐条native commit/pull/rebase/push。#85最后成功comment7451435882（2026-12-06 04:22:08 UTC）；新结论逐条附提交号。
+03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:25 UTC至982d162a5b94fefb7cf0290799f5d39f5b44a314；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变。终端可用，继续逐条native commit/pull/rebase/push。#85最后成功comment7451435882（2026-12-06 04:22:08 UTC）；新结论逐条附提交号。
 
-- public_read_commit: 982d162a5b94fefb7cf0290799f5d39f5b44a314
+- public_read_commit: bfbe789fa58a2a120f3c6ab192fa782b6a361f53
 - private_read_commit: 2687407746acb5c115409cf81613b84b70dda2a9
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
