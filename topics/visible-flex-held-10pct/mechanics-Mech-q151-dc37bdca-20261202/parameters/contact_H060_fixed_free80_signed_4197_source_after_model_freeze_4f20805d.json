@@ -1,0 +1,93 @@
+{
+  "run": "47606232291",
+  "case": "contact-H060-fixed-free80-4197-accepted4096-remaining8192-and-face",
+  "source_sha": "5d122a26835776d5b2b946e8cf2bcd0ab100d497",
+  "receipt_path": "results/runs/47606232291/extension-1-contact-H060-fixed-free80-4197-accepted4096-remaining8192-and-face/run.json",
+  "receipt_sha256": "b78fd4fad1279384d9bb552560ca28926def33fba6cd0fb2fabfff8ecac10926",
+  "producer_solver_step": "failure",
+  "artifact_id": 15980541346,
+  "zip_bytes": 5639767,
+  "zip_sha256": "feea2e5cde17774efbdc4dd8a9babf9826c54ef08549221ff1644bef08825e85",
+  "producer_sha256": "4e11121207213ae35c01ba72b727619deef7b662b22673d4f99f9ceadbc4697c",
+  "original_plan_sha256": "c342725400783daa0c22925e511172ed41be627b42f533f8e92ad9abaf355d37",
+  "endpoint_sha256": "8a1037711f6a430ebde7165ecda4816a434939700a320c795fa59a493f2e82c8",
+  "x_sha256": "430aab47690209a3962868719d75f93bd8eba1f50299933e3d3e71d03a5066f8",
+  "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+  "operator": "03fe5397f628bd65f994df63da046f9e05b64fb658609b7608d9c9b4fd5a9de0",
+  "raw_material_gradient": "5f7f684a901a205d92765563b3c5d3c2f2face6a047738529fcb1155894c2fb1",
+  "implementations": {
+    "contact_H060_dual_pressure_material_phase_4f20805d.py": "7e646467ba93837f490e1612e0117276d625d75f9aa4cde916720d7fbe34c35e",
+    "contact_H060_double_pressure512_search_4096_state_4f20805d.py": "76c11390b713b12a9b48c9ec83dee9d00dbc8531248f48aee368f97c666d7893",
+    "contact_held_timed_four_array_cache_4f20805d.py": "38c060fe29e8baf8da8c9b122458c0a50f8aed6e1039b8eeedfd7dbc821371f9",
+    "contact_pressure_phase_stationary_4f20805d.py": "bba808515d8b54a0c2eb4c6045017ab58975125c514c66f498a0584981be4c69",
+    "contact_H060_dual_pressure_4197_from_actual_4096_4f20805d.py": "e8dea5cb21e41986d506ef458dd86aab7d99592ded44d9ec17948f55987d50a8",
+    "contact_H080_3011_true_trials_on_shared_material_tiles_4f20805d.py": "b4579b5744e82cf60c4d1790c5ff9199602f740c562b67a5335665fd951a8f8e",
+    "contact_H060_4197_true_trials_on_shared_material_tiles_4f20805d.py": "b8f712991e2362b73173834342b94dd03d0771d87a40242e88bd75c6b2e35e76",
+    "contact_H060_fixed80_4197_shared_trials_4f20805d.py": "ac2e9c9d518aed0ebd6cbdd6533290ef7af7768aa97340e446a55e973636a344",
+    "contact_H040_soft_free_actual_4096_source_8192_partial_4f20805d.py": "800cce448e0590644166c9ee758ce953cb2e4b9105f409ce02b7cac0e4516a8f",
+    "contact_H060_fixed_free_out80_4197_final_4096_field_remaining_8192_source_4f20805d.py": "4e11121207213ae35c01ba72b727619deef7b662b22673d4f99f9ceadbc4697c",
+    "contact_F15_held_face_peaks_4f20805d.py": "5aa0ed89f1d89fc341b12ded058c06cfc4ac077dcced4364560c5091dd9d2091"
+  },
+  "members": {
+    "failure_small.json": "a64b07a0ebee334ea8e5526f9a04fb3cf9933c51660775a171e7e0ff23d50910",
+    "field/independent/g3t4096/reference_arrays/shell_gradient.npz": "8a6c87f4681a63a11f81c615b9ff942bb0883f6178b275b9a0d2e950f6f0d84c",
+    "field/independent/g5t8192/current_source_partial.npz": "8fa365d1e57f95c8146f7ebb52f63e3ec45fa8375180429b88ce79db0aba919c",
+    "field/joint_trials_7a7edd6d75f81edbaab79208a6dc3be188b6c47db89e3ec6af028841c8fc5f18/actual_tiles.npz": "3a743ceb90719b59d665827b107432fff911d29647aea3888eeeb9539b49ce03",
+    "field/joint_trials_7a7edd6d75f81edbaab79208a6dc3be188b6c47db89e3ec6af028841c8fc5f18/candidates.npz": "98e82d8d0cb10ab6cde2a53f19c87dbba610e32df4eb3732c03cd4aebf77f4a7",
+    "field/joint_trials_bb966d2b3b70bb51aaa993ead2a30fdcd48925d0d60ce448490bc1c9efd5e48e/actual_tiles.npz": "2dd56ef37246cd3166a86d29844ee2fb97fa8c3c1f82ea37b70f2897ae33b9de",
+    "field/joint_trials_bb966d2b3b70bb51aaa993ead2a30fdcd48925d0d60ce448490bc1c9efd5e48e/candidates.npz": "759c4e3ff5ddb139e677ffad4e2064c6f50a8c718c4fa95c55fc8fea3507137b",
+    "field/joint_trials_cb34ce6ac25cba7fb471233d8b94423fa25cb029085f506b7cdc1456369aa7d3/actual_tiles.npz": "232255b964cd9bb6763dcdd0eb45c388254c03915cc2638b4930437d1c3ae5b0",
+    "field/joint_trials_cb34ce6ac25cba7fb471233d8b94423fa25cb029085f506b7cdc1456369aa7d3/candidates.npz": "4d204acc0396207143be86f7e384f4467c9dc957f3d17eae3d91180b8f9398e9",
+    "field/progress.json": "223855027e55a25d38581fac39eb60b160624301afed7866f1899b1ffe716c32",
+    "field/reference_arrays/contact_gradient.npz": "7f19cb6d06808328ff8c311006c3e8e2956ef3f4b86e7bc2cac5749988cf460f",
+    "field/reference_arrays/contact_travel_gradient.npz": "e753268d2e53aa7c91b41c87222e1d8bb6b7db124aeb703c9be6ad4e9465f217",
+    "field/reference_arrays/fixed_gap_travel.npz": "265fda8cbd5367c1a5c00c73cb307ec68cd7b67a92c51757ada4825b6108db3a",
+    "field/reference_arrays/projected_total.npz": "472c34939d43df3932c5bc7a32ecb1ca5d84a0f854c3de4f8b942163efbd2f79",
+    "field/reference_arrays/shell_gradient.npz": "cb0cedec3a72e326004e2c1ddffd6a57aeda7e1ce04d374838e19bf022d8ac27",
+    "field/saved_g5_430aab47690209a3962868719d75f93bd8eba1f50299933e3d3e71d03a5066f8.npz": "5434284fb78dbe3df3d2aadbadd9d4fa808dafa8495251b225703c5fa5ce3050",
+    "field/search_rule_timing.json": "b071b3da45ac23886992dae4f96652699cc1fd0990efc2e77fc931d1edd2eb47",
+    "field/states/8a1037711f6a430ebde7165ecda4816a434939700a320c795fa59a493f2e82c8.npz": "8a1037711f6a430ebde7165ecda4816a434939700a320c795fa59a493f2e82c8",
+    "field/terminal.json": "28046828e8bc1457e358ddd1c0378c25ae3ccc8090cf6375439d662d30d14d3c",
+    "initial.json": "278b8d173fcf53fba71634032c3f21ae5d5a4760fbcf6be9e0f20a68b0199827",
+    "phase_comparison.json": "e090bb125149e93ee1f10dc74d6e3cc49b742c04d7169fa924d7d226c3ec9302",
+    "reference/frame.json": "2aa7299acd4fb2dfdfe5f6ca5a7c44f991f77da4270c867f56c982a64da14b37",
+    "reference/reference_arrays/cross.npz": "5e8e9b7070ef54d46ef8dbfa91e5e22417072032c18e2c49d546a834dec2e6d7",
+    "reference/reference_arrays/local_self.npz": "c3cc49c4274134118db7d28a10d16a6ff6b4f9f4586bbb05a2be218317a88b77",
+    "reference/reference_arrays/materialized_pressure_cross.npz": "2cc6bf3e268e81b4c2cb6960b7505ee6f117babdc44020c8fae2ab6903a57e5f",
+    "reference/reference_arrays/phase_modes.npz": "9d7a9a303e507a808cd908b6d015bb10a45441faec9d35675574f2f8f54c3b13",
+    "reference/retained_pressure.json": "1575c5c22af97cf25516a025188cd97095b1abb130d53886fc0afd78481ff3f0",
+    "screen/g5t4096.npz": "29604bf6b911500753524a5bb56795bc0cb10244581ca32e01c3ad9325cbcd3e"
+  },
+  "original_publication": "15193530b7b94ad5efc6e6f5a08e84ddc2fc8f1a",
+  "original_partial_payloads": {
+    "gradient.npy": "7e6b3a1006a3930bafa2acf68c871235e91bb5017bfab70440f96d25820bbc09",
+    "metadata.npy": "3ac64a658ea1abc0725d9808eaa68fe1e01fde4fbcc486c8138d406246355e19",
+    "peaks.npy": "3c1983bedd14b3cc9d2a08e4593ad2efb4145e260d8c0a87d7011f23aa8ddc2d",
+    "sums.npy": "884cb496e541c9d00e8b44b72b4f22025697b0e1d217763ad8a80caceb3d0f8a"
+  },
+  "early_material_import": {
+    "manifest": {
+      "path": "results/runs/47634156030/extension-1-H060-fixed-free80-4197-face-and-signed-8192-source-tiles/run.json",
+      "publication": "6cb6f63a3deab0acec8e211930c612c80d594bac",
+      "bytes": 11449,
+      "sha256": "6f7db7fcc23e3345cdb30975d2d4163d6424ecfbf7fe6b809cc706970de2ef64"
+    },
+    "failure": {
+      "path": "results/runs/47634156030/extension-1-H060-fixed-free80-4197-face-and-signed-8192-source-tiles/output/failure_small.json",
+      "publication": "6cb6f63a3deab0acec8e211930c612c80d594bac",
+      "bytes": 1610,
+      "sha256": "f2bf260f8906c8bb7403be769bf910ba53732da3e74911a483ed86bfff5b8849"
+    },
+    "same_physical_members": {
+      "field/independent/g5t8192/current_source_partial.npz": "8fa365d1e57f95c8146f7ebb52f63e3ec45fa8375180429b88ce79db0aba919c",
+      "field/terminal.json": "28046828e8bc1457e358ddd1c0378c25ae3ccc8090cf6375439d662d30d14d3c",
+      "field/progress.json": "223855027e55a25d38581fac39eb60b160624301afed7866f1899b1ffe716c32",
+      "field/independent/g3t4096/reference_arrays/shell_gradient.npz": "8a6c87f4681a63a11f81c615b9ff942bb0883f6178b275b9a0d2e950f6f0d84c"
+    },
+    "solver_failure": {
+      "error": "ValueError",
+      "message": "Wrong shell model"
+    },
+    "original_frozen_operator": "03fe5397f628bd65f994df63da046f9e05b64fb658609b7608d9c9b4fd5a9de0"
+  }
+}
