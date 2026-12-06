@@ -22,7 +22,7 @@ def cost(name,a,weak_y,weak_z,strong_x,strong_z,nx,nz,ell,low,records):
     d=num((int(1000*bounds(R)[0])-1)/1000)
     assert 2*d<=a<3*d and d<R and strong_z>0
     lo=(d*d-(a-2*d)**2).sqrt();hi=a-d
-    l1=norm((weak_y-lo).abs_upper().max((weak_y-hi).abs_upper()),weak_z-d)
+    l1=norm(abs(weak_y-lo).max(abs(weak_y-hi)),weak_z-d)
     l2=norm(a-lo,d)
     assert l1<2*d and l2<2*d
     U=2*d*((l1/(2*d)).asin()+(l2/(2*d)).asin())
