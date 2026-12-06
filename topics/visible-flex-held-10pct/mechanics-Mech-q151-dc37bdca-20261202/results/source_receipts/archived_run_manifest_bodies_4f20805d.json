@@ -8227,6 +8227,14 @@
       "git_blob": "0025a2de71719519262392178a3377a7ea8d7741",
       "source_commit": "7f4276418a666e2156bcbebbb306ebaf8b0f1aed",
       "producer_script": "read_four_held_paths_from_their_253a_archived_equilibria_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47651391913/extension-1-read-four-actual-held-paths-from-their-signed-253a-source-fields/run.json",
+      "bytes": 3138,
+      "sha256": "ffa8311bf2e66db3c37919c1c95796d953670678f7f6d113b81c3e16d836153d",
+      "git_blob": "4e6fcd5ba0069d986acde056234533cb2d58eae5",
+      "source_commit": "8b3c4744676530a8d1153d943c97a6e96b581c45",
+      "producer_script": "read_four_held_paths_from_their_253a_archived_equilibria_4f20805d.py"
     }
   ]
 }

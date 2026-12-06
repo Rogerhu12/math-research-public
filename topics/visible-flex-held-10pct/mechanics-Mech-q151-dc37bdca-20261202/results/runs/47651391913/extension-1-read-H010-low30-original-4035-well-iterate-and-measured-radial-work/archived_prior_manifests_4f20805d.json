@@ -1,0 +1,8 @@
+{
+  "source_commit": "8b3c4744676530a8d1153d943c97a6e96b581c45",
+  "retained_current_manifest": "results/runs/47651391913/extension-1-read-H010-low30-original-4035-well-iterate-and-measured-radial-work/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3138,
+  "tracked_directory_before_bytes": 198575304,
+  "registry_sha256": "2498c0230ee3ab828680f7e94e1b47168737ad58f7c21f1cd8f8bb4b727f3f95"
+}
