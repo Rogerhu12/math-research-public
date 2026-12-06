@@ -4,6 +4,12 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1221（已证明，中间结果）**　[原迹的六重对称与固定挠点读数](results/R1221-the-sixfold-symmetry-and-fixed-torsion-readers-of-the-original-trace.md)。真实范数支撑迫n≡1 mod6，pointed模参数和trace给Omega=G_p(x³)omega；小固定挠点轨分别精确读取5、11、17位并含全部尾界，仍缺跨p非零。
+- **R1220（已证明，中间结果）**　[原迹的整古典对数提升与全尾控制](results/R1220-integral-classical-logarithm-lifts-and-controlled-tails-of-the-original-trace.md)。同一实际双单位壳先完成全部算子再作Hasse提升；r≤p−2时目标极阶≤r，任意r有显式N(r)，得到全部坐标的有效衰减。
+- **R1219（已证明，中间结果）**　[实际椭圆迹的常数坐标两位公式](results/R1219-the-constant-coordinate-of-the-actual-elliptic-trace-through-two-digits.md)。整q饱和、有限平坦trace与Cartier给原微分mod p²仅常数和px项，真实三扭点取值读全留数；固定扩大m可使采样纤维étale。
+- **R1218（已证明，中间结果）**　[37处两步顺序迹逐角消去一阶导数](results/R1218-the-ordered-two-step-trace-at-37-kills-each-toric-first-derivative.md)。中心权两层盒精确为J+J(rw)，完整族共有1−<r>^(±s)；每个保留角的原导数系数均零。反序球形、新宽U及有意标记算子区别明确。
+
+
 - **R1217（已证明，中间结果）**　[一次七邻实际仅保四对秩零曲线](results/R1217-only-four-rank-zero-pairs-survive-the-original-seven-neighbor-test.md)。真实2处秩一矩阵迫a=1及s=1,-7，3处循环内积零排b=2；四对全部8曲线中央L值经公开纯有理区间run47705671403严格为正，故此路线无秩二槽。
 
 - **R1216（已证明，中间结果）**　[原单孔留数的整坐标读数](results/R1216-an-integral-coordinate-formula-for-the-original-single-puncture-residue.md)。真实 $\Omega=(\sum a_nx^n+y\sum b_nx^n)\omega$ 的留数恰为 $\sum a_{3m}(-289)^m(1/3)_m/(5/6)_m$；分裂好素数处所有权整，估值由逐位区间精确给出，模 $p$ 有有限递归。未将单项非零当作总和非零。
