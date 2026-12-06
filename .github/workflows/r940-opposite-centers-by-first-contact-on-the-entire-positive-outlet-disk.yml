@@ -1,0 +1,32 @@
+name: R940 certify every opposite-center pair on the complete positive-curvature exit
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-opposite-centers-by-first-contact-on-the-entire-positive-outlet-disk.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  full-disk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Recover the two true components and the directed spatial and radial enclosures
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/6900db88097e1d238651bcd7cd373cc194949532/topics/visible-flex-new-mechanism/scripts/r940_prove_all_opposite_normal_balls_on_the_complete_positive_exit_by_first_contact_in_the_disk_and_the_boundary_circle.py' -o whole.py
+          test "$(git hash-object whole.py)" = 2a116485729a3e36dcc42616b73e407d7fe8d873
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/0a8eb85a2efbb4db0deb180768525f824479c7fe/topics/visible-flex-new-mechanism/scripts/r940_certify_the_entire_two_physical_positive_rim_disks_against_their_static_lids_from_an_enclosed_radial_rotation_transport.py' -o cap.py
+          test "$(git hash-object cap.py)" = ac52db7fb5c285524107e919a120bff14a48ddc7
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/3bd5c4a12091b83892ea017dc84a0cf98e3d4e30/topics/visible-flex-new-mechanism/scripts/r940_enclose_the_first_positive_curvature_exit_and_both_actual_principal_meridians_of_the_seven_variable_mean_disks.py' -o radial.py
+          test "$(git hash-object radial.py)" = 68ca2b2bb6ca1da083009bdbbb6b317f50a696f0
+          python -m pip install --only-binary=:all: python-flint numpy
+          python -m py_compile cap.py radial.py whole.py
+      - name: Check the first-contact separation and the actual boundary curve
+        run: |
+          python -u whole.py result
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: positive-exit-opposite-centers-and-directed-comparison-net
+          path: result/
+          retention-days: 21
