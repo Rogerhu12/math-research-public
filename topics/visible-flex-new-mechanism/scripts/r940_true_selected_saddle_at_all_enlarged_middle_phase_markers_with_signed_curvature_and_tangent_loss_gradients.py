@@ -18,15 +18,35 @@ KR,KU=np.meshgrid(np.r_[np.linspace(CUT,Q,41),[.12,.22,.33,.44,.53,.60,.69,.76]]
 AR=KR.ravel();AU=KU.ravel();K0=2/(1+AR**2)**2
 HLIM=(TARGET**2-K0**2)/(2*TARGET)
 
-def field(x,n,nr,out=None,save=False):
+class MissingSector(ValueError):
+    def __init__(self, sector, message):
+        super().__init__(sector, message)
+        self.sector = sector
+
+class CheckedChart(develop.PhysicalChart):
+    def values(self, alpha, beta):
+        try:
+            return super().values(alpha, beta)
+        except (ValueError, IndexError) as exc:
+            for sx, sy in self.quadrants:
+                select = ((alpha >= 0) == (sx > 0)) & ((beta >= 0) == (sy > 0))
+                if not np.any(select):
+                    continue
+                try:
+                    super().values(alpha[select], beta[select])
+                except (ValueError, IndexError) as local:
+                    raise MissingSector((sx, sy), str(local)) from exc
+            raise
+
+def field(x,n,nr,out=None,save=False,cover=None):
     with tempfile.TemporaryDirectory() as tmp:
         d=pathlib.Path(tmp);pre=d/'chart';src=d/'profiles'
         np.savetxt(src,np.c_[MODES,x.reshape(-1,4)],header=str(len(MODES)),comments='',fmt='%.17g')
         for i in (-1,1):
             for j in (-1,1):
-                subprocess.run(['./axis_model',str(pre)+f'-{i}-{j}',str(CUT),str(Q-CUT),'0',str(n),str(i),str(j),'0','1.09',str(src)],check=True,capture_output=True)
+                subprocess.run(['./axis_model',str(pre)+f'-{i}-{j}',str(CUT),str(Q-CUT),'0',str(n),str(i),str(j),'0',str(1.09 if cover is None else cover[i,j]),str(src)],check=True,capture_output=True)
         develop.prior.Q=CUT;develop.prior.WIDTH=Q-CUT
-        chart=develop.PhysicalChart(pre,n)
+        chart=CheckedChart(pre,n)
         u=np.arange(192)*2*np.pi/192+np.pi/4
         p=np.unique(np.r_[np.linspace(CUT,Q,nr+1),P[P>CUT]])
         frame=np.tile(np.eye(3),(192,1,1));dx=np.zeros((192,3))
