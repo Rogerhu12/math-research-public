@@ -35,32 +35,26 @@
 
 ### R102：实际超奇异读数
 
-- 两个原 signed 的所有精度读数、真实 Hecke 父层、非负平方和与通常群的充分比较均已付；任一真实 Q_p 标量非零已足够，首位单位是更强条件。
-- 原 weight-p+1 cusp 比较、完整 norm chirp 的 C⁴/C⁶、Honda 三角系数、两层 moments、三张旧 differential 与共同半周期芽均已付。未修正的全 cusp PW 比例不能统一升至 mod p²。
-- 原高权纯值和真实 mixed Coleman 行保留完整旧 Euler 因子及通常逐列条件；半周期 carry 已支付。rank2 迫 F₂=F_{p+1}=0；D=dim Sel_p≥3 时原 plus 所需旧槽及三项 mixed 首位均零。
-- 原 weight2 固定 j_d 给全层二维 Fourier 自返、共同符号、非零 cell 的准确估值及两个 signed 的真实加权极限。固定 old 平方增广检查说明这些性质仍不足以保证原二阶非零。
-- 真 mixed 全三角表 j+h<p 有整 Newton 结构与 v≥D−j−h。每个 e<p 只检测 U/m^{e+1} 的一个 R_e 坐标，核 R_e-free 秩1；没有据此断言无界精度 Λ 共同核。
-- 两原 signed 已统一到同一圆分除法多项式 P_h、真实 Lattès 范数及共同 normal-basis 整格；两个固定旧评价的共尾 I³ membership 精确等价于相应原系数为零，尚未证明水平逃离。
-- 共同 old 轨道迹在真圆分统一参数的首系数精确为 ±2a mod p，首阶 S_n+3；仅检测原 a 的单位首位，不替代有任意有限估值的实际非零。
-- 原局部 F,R 两行构成整坐标，实际第三层补齐全部 m² jet；四个原有限角对数由 Brumer 得特征零代数线性独立。usual p-parity 与 Cassels–Tate 给 D 偶，v(R)≤2 或原二次 jet 非零推出本 p-primary 为零；所需无穷 p 估值界仍缺。
-- 第二整坐标模 p³ 已由七个完整纯临界值给出一个特征零非零的有理 W_dp；v(W)≤2 仍缺水平供给。原 p/p² 两权有高一位强同余，母题与 mixed 的同源首位不能重复计数。
-
-完整normal lattice的I²→I³每行只给N的指数；复合素数不产生额外域次数副本。fixed torsion-height/norm关系、自然log联络及其真实Frobenius correction均不足以给原R低估值，详见[全局费用](notes/the-global-cost-of-the-original-supersingular-coordinates.md)。
-
-原first Frobenius correction已由同一ψ_p、DS=V^p及S=c⁻¹V^{p+1}−J^p完全固定（J极阶≤p+1）；原七窗所需余项保持全部旧移位，见[新证明](results/R102-the-exact-frobenius-correction-and-its-original-pth-power-remainder.md)。其实际p³低估值仍未付。
+- 原两 signed 的真实 Hecke 父层、全精度读数、非负平方和和通常群比较已付；任一真实标量非零即足够。完整 Fourier/全 cusp 的局限、旧 pole 芽与 Honda 表见结果目录，均不等于水平非零。
+- 真 mixed 三角表 j+h<p 有整 Newton 结构和 v≥D−j−h；有限层仅给一个整坐标。共同分割多项式 P_h、Lattès 范数、normal-basis 整格把两 fixed-old 评价的共尾 I³ membership 与原系数零精确等同。统一参数的 ±2a 首项只检测单位，不替代实际非零。
+- 原 F,R 构成两个整坐标，第三层给全部二次 jet；Brumer 只给四个有限角对数的特征零代数线性独立。usual p-parity 与 Cassels–Tate 给 D 偶；v(R)≤2 或原二次 jet 非零推出该 p-primary 为零。所需无穷 p 供给未付。
+- R mod p³ 已由七个保留完整 Euler 因子的纯临界值给出特征零非零有理 W_dp。原 p/p² 两权有高一位同余；母题与 mixed 的同源首位不能重复计数。
+- 完整 normal lattice 的 I²→I³ 每行只给 N 的指数；复合素数没有额外域次数副本。fixed torsion-height/norm、自然 log 联络不足以给 R 低估值，见[全局费用](notes/the-global-cost-of-the-original-supersingular-coordinates.md)。
+- 原 first Frobenius correction 已由同一 ψ_p、DS=V^p、S=c⁻¹V^{p+1}−J^p 固定，J 极阶≤p+1，全部旧移位保留，见[证明](results/R102-the-exact-frobenius-correction-and-its-original-pth-power-remainder.md)。
+- 新证[全分割多项式 p⁶ 数组](results/R102-the-complete-original-division-polynomial-array-through-six-digits.md)：固定半周期 A,B 经一次 degree≤(p²−1)/4 截断给全部 ψ_p mod p⁶；保原 projector 后给 R mod p³，并完整识别首位中微分看不见的 p 次幂。共同母多项式的分母和 house 为 exp(O(p²))；此处不包含变动 tame 评价的全局费用。
 
 ## 正在推进
 
-继续原两行的水平非消失；补原 full-wild 常数预算，或把真正的 supersingular angular 值证明非零。共同核、fixed旧微分与形式检验的线性独立不等于原两行取值非退化。未提交的推导保留为待续稿，所有数学结论按已发布文件的准确前件使用。
+继续原两行的水平非消失；核固定 Néron 参数有限 jet 的真实 tame 费用及能否由原坏条件推出随 p 增长的矩阵秩亏，另保留 full-wild 常数预算。共同核、fixed旧微分与形式检验的线性独立不等于原两行取值非退化。未提交的推导保留为待续稿，所有数学结论按已发布文件的准确前件使用。
 
 ## 实际同步与规则
 
 03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85最后成功comment7451863066（2026-12-06 04:55:20 UTC）；新结论逐条附提交号。
 
-- public_read_commit: e17c66944dd239b31d6369a9e0f9e37d62e71446
+- public_read_commit: 60ab134a3462ad83193842a8e1b47439af687e17
 - private_read_commit: 2687407746acb5c115409cf81613b84b70dda2a9
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-05:02–05:22 API主配额403，05:24恢复；终端05:24重试仍502。临时状态重置后已从remote重读本会metadata，已发证明无丢失，待交小稿续交。每小时actual pull继续按恢复情况重试；每次pull核差异，非快进立刻pull/rebase再推，不force。令牌只用临时命令环境；单MD<100KB、HANDOFF<10KB。协调记录见[notes](notes/coordination-backlog-20261205-1902.md)。
+05:02–05:22 API主配额403，05:24恢复；终端05:39重试仍502。临时状态重置后已从remote重读本会metadata，已发证明无丢失，待交小稿续交。每小时actual pull继续按恢复情况重试；每次pull核差异，非快进立刻pull/rebase再推，不force。令牌只用临时命令环境；单MD<100KB、HANDOFF<10KB。协调记录见[notes](notes/coordination-backlog-20261205-1902.md)。

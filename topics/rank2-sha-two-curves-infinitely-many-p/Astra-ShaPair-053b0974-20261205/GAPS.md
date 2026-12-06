@@ -67,3 +67,7 @@ $s=1,2$ 是实际允许的符号种数。
 
 
 原first Frobenius correction已精确转为同一ψ_p和其J极阶≤p+1的p次幂余项，见[全文](results/R102-the-exact-frobenius-correction-and-its-original-pth-power-remainder.md)。本步付清此前未固定的余项来源；不改变所需跨p低估值或真实signed非零量词。
+
+### Complete p^6 mother, still a horizontal obligation
+
+The new [complete division array](results/R102-the-complete-original-division-polynomial-array-through-six-digits.md) pays all native ψ_p coefficients modulo p^6 and the actual R modulo p^3. Keep the degree cutoff before old-point evaluation. The common polynomial's exp(O(p²)) denominator/house does not itself price a varying tame trace; direct complex evaluation can have near-pole growth. Even after paying a finite-jet evaluation, two scalar bad congruences per prime do not establish a growing matrix corank or a net product-formula contradiction.
