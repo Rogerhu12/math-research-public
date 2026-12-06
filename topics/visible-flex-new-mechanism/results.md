@@ -1,5 +1,9 @@
 # results：最近结论与完整历史索引
 
+- [新双盘的整高偏心赤道直筒](results/R940-an-entire-finite-height-moving-cylinder-fits-the-reflected-positive-disk-and-places-a-registered-flat-end-at-real-positive-height.md)。原正出口的真双盘与新半高 .30 的整筒通过全部硬件球与初内球直径 <4.099；[双镜赤道的全桥否证](results/R940-a-moving-eccentric-plane-equator-and-both-positive-curvature-sides-fit-the-two-reflected-disks-with-their-correct-material-orientation.md) 不要求中间采用 Fermi 坐标。[正出口的角解析宽度门](results/R940-the-complex-asymptotic-directions-of-every-positive-outlet-phase-limit-the-angular-regularity-of-a-new-common-metric-continuation.md) 给出固定共同度量时的高频必要项。
+
+- [整张展开的圆柱双盘与独立接筒](results/R940-two-genuinely-unrolling-flat-metric-disks-and-an-eccentric-reflection-cylinder-have-a-large-marked-amplitude-a-full-hard-unit-tube-and-diameter-room.md)。半径由 1.45 实变至 5，去掉材料转相后四标形变仍 >2.249。全硬件半径 1，初内球凸包径 <9.701，四标端幅 >3.0786。闭合共度量环待解。
+
 - [正出口双盘与可动平赤道](results/R940-the-true-positive-exit-disk-and-its-horizontal-reflection-retain-a-working-radius-and-eight-marked-displacements-on-a-fixed-nonradial-collar.md)。镜面高度 −.8214752 时，两盘及非旋转共度量小环的所有 .410 法球过，所需初内球凸包径 <4.08736，八真标位移 >1.33313。待接径带弧长须 >2.644。
 
 - [同一非旋转度量承载整个正出口相位族](results/R940-a-single-nonrotational-metric-continues-every-positive-rim-phase-and-its-curvature-trace-detects-unmarked-motion-in-any-closed-completion.md)。内在曲率的单侧导数逐标固定整圆。任闭补件只有有限种硬盘登记，任一严格标幅时间窗都含真正去标形变。
