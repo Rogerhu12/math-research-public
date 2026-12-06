@@ -1,0 +1,57 @@
+name: Drive four registered shoulders by the actual full metric and both complete boundary energy orders
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-drive-four-actual-registered-shoulders-by-the-period-complete-boundary-energy-and-gram-stresses.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  shoulder:
+    strategy:
+      fail-fast: false
+      matrix:
+        phase: [1,2,3,4]
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    env:
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: stable-atlas-pack
+          run-id: 47641520435
+          github-token: ${{ github.token }}
+          path: .
+      - uses: actions/download-artifact@v4
+        with:
+          name: five-registered-compensated-spheres-with-actual-poses
+          run-id: 47642705180
+          github-token: ${{ github.token }}
+          path: cache/actual
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-intrinsic-harmonic-latitudes-and-every-material-flux-on-the-sewn-thin-lid
+          run-id: 47643293404
+          github-token: ${{ github.token }}
+          path: cache/reference
+      - name: Restore the joint variational solver
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/9504eeb70655a0ff0d3d4b67221c2c8be1861d18/topics/visible-flex-new-mechanism/scripts/r940_recover_both_boundary_energy_operators_and_their_physical_stresses_from_the_saved_registered_enneper_core_jets.py" -o energies.py
+          test "$(git hash-object energies.py)" = "d39b619e20e7959c36250f05194b4182d4f2b907"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/f80dfd8352fa473eb74972f1e2f2f61f9e63a1b5/topics/visible-flex-new-mechanism/scripts/r940_put_both_boundary_energy_stresses_on_the_true_registered_enneper_spheres_and_fit_spatial_coefficients_under_the_full_gram_and_two_sphere_tests.py" -o stress.py
+          test "$(git hash-object stress.py)" = "543004d9ccd5fedae76e6a0bec4d08391408999f"
+          python -m pip install --disable-pip-version-check numpy scipy python-flint
+      - name: Check both physical energy derivatives and vary the actual sphere field
+        run: python -u stress.py core.json cache output ${{ matrix.phase }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-registered-two-order-energy-shoulder-${{ matrix.phase }}
+          path: output
+          retention-days: 45
