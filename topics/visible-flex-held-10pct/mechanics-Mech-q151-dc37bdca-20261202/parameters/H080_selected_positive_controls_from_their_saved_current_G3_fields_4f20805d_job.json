@@ -1,0 +1,20 @@
+{
+  "name": "H080-unfinished-positive-controls-from-actual-source-fields-with-24-HVPs",
+  "script": "amplitude_H040_H080_saved_positive_controls_with_their_original_source_rows_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H080_selected_positive_controls_from_their_saved_current_G3_fields_4f20805d.json",
+    "--plan-sha",
+    "15ce9b426bae24a7379b29968b9f84d8623ce137a3b499fe7639abb363047f02",
+    "--minutes",
+    "268",
+    "--max-steps",
+    "120"
+  ]
+}

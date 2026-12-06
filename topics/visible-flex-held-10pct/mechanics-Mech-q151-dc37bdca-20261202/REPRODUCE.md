@@ -366,3 +366,15 @@ cmp "$Q151_OUT/receive-280/$Q151_CASE.json" "results/source_receipts/$Q151_CASE.
 | H4/30°第3控、H8/30°满幅各自3009中间空间 | [两个中间场](parameters/amplitude_H040_H080_thirtieth_degree_two_measured_middle_surface_controls_at_3009_4f20805d_job.json) |
 
 沿用前文单项Python启动器。两个中间场从各自原2985场加24个零及同x的真实3045梯度前3009项开始，已受3045终场只供比较。局部接触任务保留自己的积分、应变网、约束和已受原框。完整argv及SHA见[280来源](results/source_receipts/public_batch_280_sources_4f20805d.json)。
+
+
+### 第281批：实际满幅场、原同场虚功与定点续算
+
+正式接收器都在本工程目录中执行；H020/60接收器输出JSON到标准输出，K81/M13同场虚功接收器使用明确的参数文件与输出文件。原件字节数与SHA-256在同名参数文件中：
+
+```sh
+node scripts/receive_H020_fixed60_full_amplitude_at_the_measured_eighty_first_material_field_4f20805d.mjs .
+node scripts/receive_a30_K81_M13_measured_added_work_at_the_two_connected_M11_endpoints_4f20805d.mjs parameters/a30_K81_M13_measured_added_work_at_the_two_connected_M11_endpoints_4f20805d.json /tmp/q151-a30-M13-same-fields.json
+```
+
+本批四个计算入口和逐项参数、计划SHA-256列于 `results/source_receipts/public_batch_281_sources_4f20805d.json` 的 `jobs`；工作流入口为 `parameters/extension_jobs_4f20805d.json`。H4/H8两个任务共用 `amplitude_H040_H080_saved_positive_controls_with_their_original_source_rows_4f20805d.py`，分别使用各自厚度参数文件。只能从原有完整材料源与已保存的x/g继续；恢复文件必须与原归档逐项相符。H2/60中间离散只计算i0，原3045第81步仅作比较。H2返295°调用原物理计划与独立试探注册；完成的积分块保留完整梯度和N·mm分项能量，在整源完成后才转换为J。不要将部分积分和、未完成控制或M13同场虚功当作新的收敛平衡场。

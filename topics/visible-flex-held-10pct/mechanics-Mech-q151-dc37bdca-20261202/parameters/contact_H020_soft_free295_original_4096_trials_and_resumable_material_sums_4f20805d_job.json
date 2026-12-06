@@ -1,0 +1,26 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H020_soft_free295_same_signed_membrane_windows_and_4096_correction_4f20805d.json",
+    "--plan-sha256",
+    "f05ed15e70c1c6bfe688a2d5ec0c4a4427e91f4b747e12410c2726f2fa514fde",
+    "--cache",
+    "{cache}",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0",
+    "--minutes",
+    "270",
+    "--trial-registration",
+    "{task}/parameters/contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.json",
+    "--trial-registration-sha256",
+    "866759d8a45de411348fa6aad2551576a1aad5f7e38a4c5b089b25eb33c45cfd"
+  ],
+  "name": "contact-H020-soft-free295-actual-4096-trials-with-saved-material-sums",
+  "script": "contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.py"
+}

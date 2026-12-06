@@ -1,0 +1,57 @@
+{
+  "body": "H040",
+  "original_actions": 3,
+  "maximum_actions": 24,
+  "original_plan": {
+    "ref": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d",
+    "path": "parameters/H040_selected_positive_amplitudes_with_their_own_source_gradients_4f20805d.json",
+    "bytes": 1678,
+    "sha256": "55329a1885f3ca312896d3630b183489cd19e86001fa90feeb93dcda083d8ed2"
+  },
+  "control_index": {
+    "ref": "a77d135d9d2eeffcb643cbe7f9c2cf3d22df5704",
+    "path": "results/runs/47653014133/extension-1-read-H040-H080-original-selected-positive-fields-and-current-source-cursors/output/H040/actual_selected_positive_sources_and_saved_fields.json",
+    "bytes": 67817,
+    "sha256": "a19b85a8070fa4e53fe608e65344ed257c836aac689a9b86531f9a97cea72f24"
+  },
+  "archive_members": {
+    "ref": "a77d135d9d2eeffcb643cbe7f9c2cf3d22df5704",
+    "path": "results/runs/47653014133/extension-1-read-H040-H080-original-selected-positive-fields-and-current-source-cursors/output/H040/original_signed_archive_members.json",
+    "bytes": 23682,
+    "sha256": "d93407a22f9cd99c1328369b3b0618e2bd898602be8da493d898da32079946f6"
+  },
+  "archive": {
+    "archive_bytes": 217029835,
+    "archive_id": 15987129445,
+    "archive_name": "q151-extension-47624028778-1-H040-actual-selected-positive-amplitudes-with-matching-source-gradients",
+    "archive_sha256": "55e8ed7484ff2d55d54a4fdad99ebe3d42fc96a426f375dc85c9f7a2756a92a5",
+    "job_id": 146001967780,
+    "run_id": 47624028778,
+    "source_commit": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d"
+  },
+  "remaining_controls": [
+    4500,
+    6000,
+    9000
+  ],
+  "accepted_controls": [
+    3000,
+    3003
+  ],
+  "saved_current": {
+    "4500": {
+      "x": "49c191756deb8c79108932d620f8b5ca4c63e48747f0b4f37f37ef3b138c7a8a",
+      "g": "560e20f1addf705a027797227478cbf31595b1fe82a7a69d5ec80226aaae3ac5",
+      "iteration": 20
+    }
+  },
+  "operators": {
+    "scripts/amplitude_selected_positive_peak_fields_from_verified_source_shards_4f20805d.py": "05d4b42b8c26a577f76806568767bba408181d22197154df6acdf4c7dc093d6e",
+    "scripts/amplitude_saved_positive_peak_fields_and_same_source_work_4f20805d.py": "14e938bd04daf38c356dfbc120a320550f27a742eaae77a754ca8a35e4b628ae",
+    "scripts/amplitude_H040_H080_selected_fixed_curve_peak_controls_4f20805d.py": "c7586417f53ba34d7acd5a9f853c16db610b9686f12bb44a00f7ae7c72a1a2fd",
+    "scripts/read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py": "0b1d8fc14e794f436eb3fbc438b4df62397ce77225ed82a322b149d472ce4437",
+    "scripts/amplitude_actual_source_short_krylov_search_4f20805d.py": "16750f91b382b8fdcd244b91505131a24d020ffe1f1fb4be4bf0042403313995",
+    "scripts/amplitude_half_fields_shared_material_midpoint_sources_4f20805d.py": "7d104adca6617f23bc204f9b18d272bfc4a2ca439d48f3b5ce1c7ac0c3afd483"
+  },
+  "scope": "Continue only original unfinished controls; all accepted fields and complete original source banks are restored unchanged. The same physical CG may use at most24 current-source actions, preserving its residual, curvature and line-search rules."
+}

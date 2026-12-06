@@ -1,68 +1,36 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "280: receive four actual positive-amplitude fields and the H040 return105 force comparison; refine only the observed local strain peaks and the two needed intermediate amplitude fields, and repair the new return310 window constructor.",
+  "purpose": "281: receive the actual H020/60 full-amplitude field and the four original M13 virtual-work arrays; continue only unfinished saved material fields, original H020 grip trials, and the one unresolved intermediate amplitude field.",
   "jobs": [
     {
-      "name": "contact-H080-fixed-free50-three-half-radius-membrane-directions",
-      "script": "contact_H080_fixed_free50_half_radius_at_measured_membrane_peak_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_fixed_free50_half_radius_at_measured_membrane_peak_4f20805d.json",
+        "{task}/parameters/contact_H020_soft_free295_same_signed_membrane_windows_and_4096_correction_4f20805d.json",
         "--plan-sha256",
-        "8f7659bca6594519c037310f30eabd8fb27a575d4a79b05fcaefffaff95b0129",
+        "f05ed15e70c1c6bfe688a2d5ec0c4a4427e91f4b747e12410c2726f2fa514fde",
         "--cache",
         "{cache}",
         "--out",
         "{out}",
         "--grid-dir",
         "{grid}",
-        "--minutes",
-        "268"
-      ]
-    },
-    {
-      "name": "contact-H040-fixed-sync-return105-two-actual-surface-peak-windows",
-      "script": "contact_H040_fixed_sync_return105_half_radius_at_both_measured_surface_extrema_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_fixed_sync_return105_half_radius_at_both_measured_surface_extrema_4f20805d.json",
-        "--plan-sha256",
-        "b212862eed8886d87b567accb14168201d0f3a442da1b3ed5541accfbd5e4bdb",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "268"
-      ]
-    },
-    {
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_return310_use_physical_constructor_at_the_new_half_radius_peak_4f20805d.json",
-        "--plan-sha256",
-        "e5c9d174ae629d7965545d63268cbfe3789d7af12374d395f38070aff18b6834",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
         "--tile-rings",
         "4",
         "--kernel-cache-mib",
-        "12000"
+        "0",
+        "--minutes",
+        "270",
+        "--trial-registration",
+        "{task}/parameters/contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.json",
+        "--trial-registration-sha256",
+        "866759d8a45de411348fa6aad2551576a1aad5f7e38a4c5b089b25eb33c45cfd"
       ],
-      "name": "contact-H080-fixed-sync-return310-narrow-peak-original-material-constructor",
-      "script": "contact_H080_return310_use_physical_constructor_at_the_new_half_radius_peak_4f20805d.py"
+      "name": "contact-H020-soft-free295-actual-4096-trials-with-saved-material-sums",
+      "script": "contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.py"
     },
     {
-      "name": "H040-H080-two-measured-30-degree-middle-surface-controls-at-3009",
-      "script": "amplitude_H040_H080_thirtieth_degree_two_measured_middle_surface_controls_at_3009_4f20805d.py",
+      "name": "H040-unfinished-positive-controls-from-actual-source-fields-with-24-HVPs",
+      "script": "amplitude_H040_H080_saved_positive_controls_with_their_original_source_rows_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -71,9 +39,49 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H040_H080_thirtieth_degree_two_measured_middle_surface_controls_at_3009_4f20805d.json",
+        "parameters/H040_selected_positive_controls_from_their_saved_current_G3_fields_4f20805d.json",
         "--plan-sha",
-        "4f51df47ae98718cf0641d615ede759cbaa7803e4b43d56f18982123a3df6b9a",
+        "dd2524ae9d7bc042a4ad645b87b4a7be6e9af78d8a835c11e478e5c53f80c128",
+        "--minutes",
+        "268",
+        "--max-steps",
+        "120"
+      ]
+    },
+    {
+      "name": "H080-unfinished-positive-controls-from-actual-source-fields-with-24-HVPs",
+      "script": "amplitude_H040_H080_saved_positive_controls_with_their_original_source_rows_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H080_selected_positive_controls_from_their_saved_current_G3_fields_4f20805d.json",
+        "--plan-sha",
+        "15ce9b426bae24a7379b29968b9f84d8623ce137a3b499fe7639abb363047f02",
+        "--minutes",
+        "268",
+        "--max-steps",
+        "120"
+      ]
+    },
+    {
+      "name": "H020-fixed60-full-amplitude-middle-surface-at-intermediate-3009",
+      "script": "amplitude_H020_fixed60_full_endpoint_at_the_intermediate_3009_material_level_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H020_fixed60_full_endpoint_at_the_intermediate_3009_material_level_4f20805d.json",
+        "--plan-sha",
+        "4285bc6a566b33c64e9bd3643ef09182e8d14576f227c34e7448d354dcb377fe",
         "--max-steps",
         "80",
         "--minutes",

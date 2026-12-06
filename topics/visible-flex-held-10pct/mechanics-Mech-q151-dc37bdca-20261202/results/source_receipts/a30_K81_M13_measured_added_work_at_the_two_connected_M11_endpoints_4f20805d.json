@@ -1,0 +1,212 @@
+{
+  "degree": 30,
+  "h_mm": 0.00365,
+  "K": 81,
+  "material_orders": [
+    11,
+    13
+  ],
+  "physical": [
+    5628,
+    6600
+  ],
+  "fixed_section": [
+    5620,
+    6592
+  ],
+  "M11_common_middle": "20d24e9cc52211846deb51ab62cef3f2c6b4a08f22997d714be1d5c0ee2ba028",
+  "M11_barrier_J": 3.077807655561809e-10,
+  "natural_frame_request": [
+    "parameters/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d.json",
+    "2135da29e5aaf5592df7668d78ebd1bdf85c566fa1c54cb7cd0aaa51af3f24bc"
+  ],
+  "retained_indices_sha256": "f2d79060c8cc1b915579c63eae0fbb27003a0ad1c859a1efca1a44d9629a94c0",
+  "added_indices_sha256": "7fbcf9bf14ad9a9070d264f78e62d000f6ae1b0458f26d41355edf94bbf8250b",
+  "by_rule": {
+    "G3": {
+      "coverage": {
+        "contract_sha256": "0f30badc534236b9f2ef3c45bb4020698b465ff843d5b1ea898d1bc228869638",
+        "resumed_blocks": 0,
+        "completed_blocks": 328,
+        "index_sha256": "eaef81071ff8d837d218d4d498f7b10724dfe459eca014d8466ce01df54d3923"
+      },
+      "source_index": {
+        "path": "results/runs/47651965168/extension-1-a30-K81-M13-added-work-on-actual-M11-well-and-saddle/output/points/M11_actual_endpoints/G3/states/blocks/two_M11_endpoints_actual_M12_M13_work/index.json",
+        "ref": "9e9be090b09ee8bb891e0ae6c906f38e5f804dc3",
+        "bytes": 1773,
+        "sha256": "eaef81071ff8d837d218d4d498f7b10724dfe459eca014d8466ce01df54d3923"
+      },
+      "endpoints": {
+        "minimum": {
+          "C_mm": 7.715631020891429,
+          "previous_x": "79263f941459752596f9a6817476ac4fede31e027ebc8e820a2ee0064e460065",
+          "embedded_x": "c8019e45481e9b8dceac3c981f756ff52dab396e81048a87405b7500019acee8",
+          "source_state": "6002ca019c86a89d633629efbb04ec760387c973bc6d5074e9fcaa16ba7a9e2f",
+          "source_parent": "269fecd172473911085d0532ee0a724da734721ea75928171573b905ef29a9c5",
+          "source_index": "4584c5058a053da5c43aac5cd34837458b4730b984c0b5bb390e49ee299218d5",
+          "original_gradient": "80e04ee0ff4093606e885e2f9d6eed678a7eada43543a0c9f8453901fa46823b",
+          "force": {
+            "member": "M13_minimum_G3_actual_force.npz",
+            "bytes": 91092,
+            "npy_raw_payload_sha256": {
+              "physical_g.npy": "b57ae30cab13b30f8b9276ecc3cb3096aa4591c6f619464ac02637b8793318b7",
+              "x.npy": "c8019e45481e9b8dceac3c981f756ff52dab396e81048a87405b7500019acee8"
+            },
+            "sha256": "b181f37a78bd3590933745a7a1c98dd24ac5a0c05790c2354369028a5ce6908f"
+          },
+          "added_work_inf": 0.0011500067358974817,
+          "added_work_l2": 0.0033823297423709675,
+          "original_energy_J": 1.0798612470703592e-8,
+          "measured_energy_J": 1.0798612470703592e-8,
+          "minimum_area_ratio": 0.999990609284523,
+          "retained_witness_indices": [
+            5589,
+            5603,
+            5604,
+            5627,
+            0,
+            2794,
+            5588
+          ],
+          "retained_witness_error": 2.1694423454734842e-20
+        },
+        "saddle": {
+          "C_mm": 5.643119968047737,
+          "previous_x": "bc15b22f2f53328184122af7422b06c819fd2e14bb3c61bd5022759530315091",
+          "embedded_x": "b6e0a42a5b8776a5454b3b89267cd83b559ac0e33799e9dff4729f5bd165126b",
+          "source_state": "6e444c293ea79734fafc6b9954531d25d6324097dc740db0ef7d19ae2c855447",
+          "source_parent": "47cc794c996901a79dfb6e87d88ddef5170a72ee60a0efab51bb8f63a989cbe1",
+          "source_index": "ed10068741365e2f37f1b2b7006d86352fee96c2515383a01098dffafc52c15c",
+          "original_gradient": "a718fce368386ab543d03ab554e1c697e5439ff608a53a99ff4791481c079ac9",
+          "force": {
+            "member": "M13_saddle_G3_actual_force.npz",
+            "bytes": 89388,
+            "npy_raw_payload_sha256": {
+              "physical_g.npy": "c33ffadca8fa50a0512073fffa4ec661f374d8bea1f1e4b37fd1e7d18e051cde",
+              "x.npy": "b6e0a42a5b8776a5454b3b89267cd83b559ac0e33799e9dff4729f5bd165126b"
+            },
+            "sha256": "9eaea31b20551f8cf705bb9e83e19e4381796252ed0ad7c30f96fff4376f3c73"
+          },
+          "added_work_inf": 0.00062040731621793,
+          "added_work_l2": 0.0017825079710740014,
+          "original_energy_J": 1.1106393304968187e-8,
+          "measured_energy_J": 1.1106393304968353e-8,
+          "minimum_area_ratio": 0.999985976782929,
+          "retained_witness_indices": [
+            5589,
+            5603,
+            5604,
+            5627,
+            0,
+            2794,
+            5588
+          ],
+          "retained_witness_error": 1.2363187464157925e-15
+        }
+      }
+    },
+    "G5": {
+      "coverage": {
+        "contract_sha256": "d019f57f1550033f86f7ae0eb31cbda1d25463b0547591c79749c8a9160b152b",
+        "resumed_blocks": 0,
+        "completed_blocks": 556,
+        "index_sha256": "d7e995f8b92211801ce10ed37fbd6b3cb41e9a890a6971ee6d1e4e2ee8bc9a21"
+      },
+      "source_index": {
+        "path": "results/runs/47651965168/extension-1-a30-K81-M13-added-work-on-actual-M11-well-and-saddle/output/points/M11_actual_endpoints/G5/states/blocks/two_M11_endpoints_actual_M12_M13_work/index.json",
+        "ref": "9e9be090b09ee8bb891e0ae6c906f38e5f804dc3",
+        "bytes": 1773,
+        "sha256": "d7e995f8b92211801ce10ed37fbd6b3cb41e9a890a6971ee6d1e4e2ee8bc9a21"
+      },
+      "endpoints": {
+        "minimum": {
+          "C_mm": 7.715631020891429,
+          "previous_x": "79263f941459752596f9a6817476ac4fede31e027ebc8e820a2ee0064e460065",
+          "embedded_x": "c8019e45481e9b8dceac3c981f756ff52dab396e81048a87405b7500019acee8",
+          "source_state": "a314ea899be52e314c0932f6e64e8e1b429b08421e2a1af50cb0bb60f46a91c5",
+          "source_parent": "6002ca019c86a89d633629efbb04ec760387c973bc6d5074e9fcaa16ba7a9e2f",
+          "source_index": "e94b4c27494fa1d23fe0f5c0f20fbe0197576a5ce8c1f3e92009463b7a866a8f",
+          "original_gradient": "745e4b6e38e395fbccfdf681be193a89c4749f567b84ec343d4b27552d78b188",
+          "force": {
+            "member": "M13_minimum_G5_actual_force.npz",
+            "bytes": 91451,
+            "npy_raw_payload_sha256": {
+              "physical_g.npy": "3186bb6d267a24a8dd26ccee32dbff5737fd22884f3284d7de377a0ee9b8b017",
+              "x.npy": "c8019e45481e9b8dceac3c981f756ff52dab396e81048a87405b7500019acee8"
+            },
+            "sha256": "fc38485a6ac6171341778503e963b6708323b77464bb47f0bc4af283d1ddd400"
+          },
+          "added_work_inf": 0.001150006711257976,
+          "added_work_l2": 0.0033823297478288495,
+          "original_energy_J": 1.079861244521773e-8,
+          "measured_energy_J": 1.079861244521773e-8,
+          "minimum_area_ratio": 0.999990609284523,
+          "retained_witness_indices": [
+            5589,
+            5603,
+            5604,
+            5627,
+            0,
+            2794,
+            5588
+          ],
+          "retained_witness_error": 2.3555943032428527e-20
+        },
+        "saddle": {
+          "C_mm": 5.643119968047737,
+          "previous_x": "bc15b22f2f53328184122af7422b06c819fd2e14bb3c61bd5022759530315091",
+          "embedded_x": "b6e0a42a5b8776a5454b3b89267cd83b559ac0e33799e9dff4729f5bd165126b",
+          "source_state": "93e0895d52bb802d06c8cfd1fc1307a12948b11964584097eb1c987233580325",
+          "source_parent": "6e444c293ea79734fafc6b9954531d25d6324097dc740db0ef7d19ae2c855447",
+          "source_index": "a6b19e937b049fc4a1ca56826756bc113a089b96c3fedcd3875e58d4bdd2451d",
+          "original_gradient": "47af02f32bed917c21a894476346481fc7b6590ed363c09dd70fff42159a863a",
+          "force": {
+            "member": "M13_saddle_G5_actual_force.npz",
+            "bytes": 91183,
+            "npy_raw_payload_sha256": {
+              "physical_g.npy": "4062515b93b76a3fb5ab373e094614b053ded400f1c6f6110f6a8195e122cff3",
+              "x.npy": "b6e0a42a5b8776a5454b3b89267cd83b559ac0e33799e9dff4729f5bd165126b"
+            },
+            "sha256": "2027ea8795c4dc386d4137209155dccf4a09ce2c575ef3d35be9cd275b4e8a26"
+          },
+          "added_work_inf": 0.0006204073020585849,
+          "added_work_l2": 0.0017825079718623044,
+          "original_energy_J": 1.1106393210773912e-8,
+          "measured_energy_J": 1.1106393210773912e-8,
+          "minimum_area_ratio": 0.9999859704580927,
+          "retained_witness_indices": [
+            5589,
+            5603,
+            5604,
+            5627,
+            0,
+            2794,
+            5588
+          ],
+          "retained_witness_error": 3.8780858059901575e-20
+        }
+      }
+    }
+  },
+  "measured_M13_roots": null,
+  "measured_M13_barrier_J": null,
+  "source_archive": {
+    "run_id": 47651965168,
+    "job_id": 146089868773,
+    "source_commit": "603c9f3ff4bf1eac5f236bd6e88425f391f771ba",
+    "archive_id": 15988649909,
+    "archive_name": "q151-extension-47651965168-1-a30-K81-M13-added-work-on-actual-M11-well-and-saddle",
+    "archive_bytes": 14363319,
+    "archive_sha256": "9ce342a57fdf89b9abb4437d16918954c3508d3f7a02f38b4c14f96f7b952c4a"
+  },
+  "report_member": [
+    "a30_K81_M13_added_work_at_the_actual_M11_well_and_saddle.json",
+    "6021816312b609936ddf4b74d3d54f5c20f18a5a35d9096ee2a2f3bc281bd1d9"
+  ],
+  "physical_contract": "377628a9b43fbc5d21eb1e2e91ab4986b1cbe430dba6f71514de0a0580687f86",
+  "producer_request": [
+    "parameters/fold_a30_K81_M13_new_material_work_at_the_measured_M11_well_and_saddle_4f20805d.json",
+    "3e9efc43e2a0b492c610291fee9f17e6614f65ec5e2a2164ffd957c803c13c07"
+  ],
+  "scope": "Two original M11 endpoints embedded at unchanged displacement in the K81/M13 material space. Four measured 6600-component gradients contain both the retained force and the work of the 972 added coordinates."
+}

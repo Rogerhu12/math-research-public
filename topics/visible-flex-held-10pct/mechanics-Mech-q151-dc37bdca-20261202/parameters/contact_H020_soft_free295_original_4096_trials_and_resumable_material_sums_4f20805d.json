@@ -1,0 +1,43 @@
+{
+  "owner": "623d8a7171fb24d369b98fa16d693ccbe43c8e8aba779db26a973e9f8e0b3dcf",
+  "original_plan_sha256": "f05ed15e70c1c6bfe688a2d5ec0c4a4427e91f4b747e12410c2726f2fa514fde",
+  "archive": {
+    "archive_id": 15989447311,
+    "archive_name": "q151-extension-47629205235-1-contact-H020-soft-free295-replay-four-signed-windows-for-4096-correction",
+    "archive_bytes": 47914,
+    "archive_sha256": "f76a0e59e81b31d07d1166067ff83bd8154180f91cb554cae5ff48a6e9b70c2c",
+    "run_id": 47629205235,
+    "source_commit": "750e74b4e5dbf36703d163022539a9afca8475a7"
+  },
+  "manifest": {
+    "path": "results/runs/47629205235/extension-1-contact-H020-soft-free295-replay-four-signed-windows-for-4096-correction/run.json",
+    "commit": "5162df4dc5f5e7f990201ad2ab4df37dfa6565ce",
+    "sha256": "29c9e9ab9a85621e89965046724bab749dca64cce228cd11cbf9448f8d359e14"
+  },
+  "members": {
+    "actual_4096_held_correction.json": {
+      "bytes": 11738,
+      "sha256": "1840e803135f881ad7e0208ce5c397655e8982db003c1bfea67094aa46e74297"
+    },
+    "failure_small.json": {
+      "bytes": 3192,
+      "sha256": "e4bc6d2492bcb291ceb2f86bc159c128fe2e57107a0a62ab9a15007422b0f9fd"
+    },
+    "peak_field/fine_trials.jsonl": {
+      "bytes": 532,
+      "sha256": "cacb9a60d37201e9226f36a76d104b449be91d8eac3331be6f189c2e824e6c9b"
+    },
+    "peak_field/progress.json": {
+      "bytes": 8766,
+      "sha256": "02a8c7285a409bf4106fb582f2035c204d8d66131a3e6b8b77050e1b64094a98"
+    },
+    "peak_field/saved_g5_e84b51e5f30e354681d183f62115d6cbf201ca6930e8d147659192644b6234cf.npz": {
+      "bytes": 16071,
+      "sha256": "d0c37beb04e9a8d10a82063877e627e208e8dd743203ce9db0f424b181f0c5e1"
+    },
+    "peak_field/states/7b03539922e2d253e4254216e62f246bd9e0c29998b9ab76e0014dc7b85e47a5.npz": {
+      "bytes": 19710,
+      "sha256": "7b03539922e2d253e4254216e62f246bd9e0c29998b9ab76e0014dc7b85e47a5"
+    }
+  }
+}
