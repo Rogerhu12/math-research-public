@@ -1,0 +1,44 @@
+name: Change the real stadium return and its receiving height at three actual phases
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-move-the-true-three-phase-stadium-return-and-the-height-of-the-whole-receiving-boundary.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  measured:
+    strategy:
+      fail-fast: false
+      matrix:
+        phase: [0.025, 0.10, 0.95]
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore the actual moving cap and reference return
+        run: |
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/eafd4eef1029cd01235aff2aa935f889293dd991" -o cap.py
+          test "$(git hash-object cap.py)" = 'eafd4eef1029cd01235aff2aa935f889293dd991'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/bd8c05633dfba6d46899bd656c6bb3448e8f753a" -o belt.py
+          test "$(git hash-object belt.py)" = 'bd8c05633dfba6d46899bd656c6bb3448e8f753a'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/94c6e16e2033905fafb7b4ac316fff4a9652067e" -o qreturn.py
+          test "$(git hash-object qreturn.py)" = '94c6e16e2033905fafb7b4ac316fff4a9652067e'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/f1db561798d256d695ebeb610170b0cd152c425a" -o physical.py
+          test "$(git hash-object physical.py)" = 'f1db561798d256d695ebeb610170b0cd152c425a'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16005963481/zip" > reference.zip
+          echo '375ef4fad14dd9a66f86f5a0e4abb25ed7896f2ba434f9ccce0ef03645c093a4  reference.zip' | sha256sum -c -
+          unzip -oq reference.zip 'd180-phase0-whole-upper.npz' -d reference
+          python -m pip -q install numpy scipy python-flint
+      - name: Move the physical world sheet, match its radial speed and choose its exit height
+        run: python physical.py ${{ matrix.phase }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: physical-height-and-moving-receiver-${{ matrix.phase }}
+          path: out/
+          if-no-files-found: warn
