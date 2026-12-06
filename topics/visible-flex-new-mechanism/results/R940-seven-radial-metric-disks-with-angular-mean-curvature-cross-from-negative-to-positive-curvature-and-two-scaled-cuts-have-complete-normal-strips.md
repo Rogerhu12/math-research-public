@@ -56,10 +56,40 @@ The physical placement is \(Y=\lambda\,\mathrm{diag}(1,1,-1)F+H e_z\), with norm
  \det(C_h,\partial_u C_h)>1.5879,\quad
  C_h\cdot(\cos u,\sin u)>.7017,\quad |\partial_u C_h|>1.5133 .
 \]
-The second inequality ensures a winding of precisely one and the determinant gives a strictly increasing polar angle, hence an embedded strictly star-shaped projected rim. The original surface has an overhang; the conclusion concerns the actual boundary curve. The six ordered cross-tests against the separate stationary lid, its hard diameter, and its marked amplitude have separate certifications by the cap branch. Normal balls of opposite signs centered at distinct points on the upper piece require one additional comparison.
+The second inequality ensures a winding of precisely one and the determinant gives a strictly increasing polar angle, hence an embedded strictly star-shaped projected rim. The original surface has an overhang; the conclusion concerns the actual boundary curve. The six ordered cross-tests against the separate stationary lid, its hard diameter, and its marked amplitude have separate certifications by the cap branch. The last section proves the opposite-sign comparisons on the same two upper pieces.
 
 ## Reproduction
 
 - [Development, complete six-jets and angular derivatives](../scripts/r940_develop_a_radial_metric_disk_and_its_nonconstant_mean_curvature_second_harmonic_through_a_regular_positive_gaussian_curvature_circle.py) at 69cf34705cd2f3399f7b660b707c171267a4a16e; [seven inputs](../computations/r940-seven-new-finite-radial-metric-disks-through-their-first-positive-ring.json) at 0005d0f98921a0a88f944182faa74e6332c6f5b8. Run 47655265447, job 146100147063, artifact 15989847976, SHA-256 e63e4bd0b00362f8cd0e231a720e884543a6f0773030a4fd1f7eac87195fd8d6.
 - [Directed radial and meridian solver](../scripts/r940_enclose_the_first_positive_curvature_exit_and_both_actual_principal_meridians_of_the_seven_variable_mean_disks.py) at 3bd5c4a12091b83892ea017dc84a0cf98e3d4e30. Run 47655433487, job 146100648260, artifact 15990450244, SHA-256 f090fccc9598412ae6279aa96528fa482682e30120eba62897bb32e21890ace1.
 - [Whole-disk ordinary balls, change of phase and projected rims](../scripts/r940_certify_all_ordinary_self_balls_material_phase_chords_and_both_true_star_shaped_core_rims_on_the_selected_positive_exit_disk.py) at 1cc45d521427789af871bd9c0554bf66c3643408. Run 47656738777, job 146104806475, artifact 15990602575, SHA-256 e4d5cd3e2efad3f8db2b530237a674f920e8647bc9db81d963948fb57fffabb6. The two exact integer comparisons accepted 379969239 and 406067751 directed cell pairs. Spatial radial frames reuse the [cap branch enclosure](../scripts/r940_certify_the_entire_two_physical_positive_rim_disks_against_their_static_lids_from_an_enclosed_radial_rotation_transport.py).
+
+
+## Every pair of opposite normal balls clears at the working radius
+
+Consider an embedded compact oriented smooth disk with a strict ordinary point-to-ball bound at radius \(\rho\). Suppose \(|S|\rho<1\). For \(p\ne q\) write \(d=F(q)-F(p)\). The two opposite-center distance comparisons have squared excess
+\[
+ |d|^2\pm2t\,d\cdot(N_p+N_q)-t^2|N_p-N_q|^2 .
+\]
+A first contact at \(0<t\le r<\rho\) must have both feet on the boundary or satisfy
+\[
+                         |d|\ge \frac{4\sqrt2}{3}\rho .                 \tag{1}
+\]
+To justify taking the first contact, in a local chart take a straight parameter segment joining the feet, and put \(P=F\circ\gamma,\ Q=N\circ\gamma\). The squared excess for the plus sign equals
+\[
+ 2\int_{0<v<w<1}
+    \langle(P-tQ)'(v),(P+tQ)'(w)\rangle\,dv\,dw .
+\]
+Integration by parts uses \(Q\cdot P'=Q\cdot Q'=0\); the other sign follows by reversing the normal. After division by the squared chart increment its diagonal limit is \(I-t^2III>0\), uniformly in direction, position and \(t\le r\). Convex local half-charts suffice at boundary points. Compactness therefore gives a deleted diagonal neighborhood with positive excess. All remaining pairs start strictly positive at \(t=0\).
+
+At first contact with \(p\) interior the distance is stationary there. The regularity of the signed parallel disk implies \(F(q)-tN_q=F(p)+tN_p\pm2tN_p\), after choosing the normal convention. The minus alternative would equate the inward signed offsets of two distinct feet, impossible by the strict ordinary-ball inequalities at radius \(\rho>t\). For the plus alternative \(d=t(3N_p+N_q)\). Put \(v=N_p\cdot N_q\). The ordinary sphere at \(p\) gives \(t\ge\rho(3+v)/(5+3v)\). Hence \(|d|\ge\sqrt2\rho(3+v)/\sqrt{5+3v}\), whose minimum on \([-1,1]\) occurs at \(-1/3\). This proves (1), including the symmetric case with \(q\) interior.
+
+Here take the larger d025-c040 disk, \(\rho=.3995,\ r=.399\). For all pairs with \(|d|\ge.750\) (a superset of (1)), the directed integer center comparison at \(r\) gives a distance exceeding .8594. Concavity of the squared excess in \(t\) covers \(0\le t\le r\). For two boundary feet at angular separation at most .25, write \(a=Cw,\ b=c/w\), so \(k=a+b\cos2u,\ m=c\sin2u\). The direction of each boundary tangent to \(F\pm tN\) differs from that of \(e_u\) by at most
+\[
+ \beta=\arctan\frac{r c}{\sqrt{(1-ra)^2-r^2b^2}}\ < .417419 .
+\]
+Indeed its tangent components before normalization are \(1\mp tk\) and \(\mp tm\); maximizing their ratio over the angle gives the displayed bound. The denominator is strictly positive over the enclosed rim. The direction speed of \(e_u\) is at most \(\sqrt{(P')^2+P^2(a+b)^2}<2.146477\). Every triangular-integral scalar product therefore pairs two vectors whose angle is at most \(2\beta+.25(2.146477)<1.371456<\pi/2\). The same sign and lower bound hold with the two signs exchanged. For boundary separations at least .25, all 123066 retained ordered cell comparisons have integer squared center distance at least 714670845414 in units of \(10^{-12}\). The actual directed per-cell comparison-center error including rounding is less than .020216. This gives center distance greater than .80494 throughout the remaining edge domain.
+
+The first-contact alternatives are exhausted. Thus **all opposite pairs of radius .399 are strictly separated for distinct feet on the entire larger disk**. The smaller cut is a subset. In each physical placement this radius exceeds 1.001. Smaller and unequal physical ball radii follow by nesting. Individual signs and all phase rotations are included. These strict inequalities extend to a sufficiently thin \(C^2\) compact collar family when its curvature has a strict compatible bound. That continuity statement asserts no fixed numerical width.
+
+The first full-domain comparison retained 3351132292 ordered volume pairs. Its conservative edge precheck used a .025 budget, though the stored, rounded-up actual enclosure was .020211410 before conversion. The exact completion uses the original pair minima and that stored enclosure. It reruns neither the physical transport nor any pair enumeration. [Physical net and pair source](../scripts/r940_prove_all_opposite_normal_balls_on_the_complete_positive_exit_by_first_contact_in_the_disk_and_the_boundary_circle.py) at 6900db88097e1d238651bcd7cd373cc194949532, run 47657664195, job 146107718797, artifact 15991147242, SHA-256 77804be6e2a0b228f9333fc220ad0e9d2435db544141d6e51026105acc197199. [Rational final comparison](../scripts/r940_compare_the_recorded_positive_rim_opposite_center_integer_minima_with_the_true_cell_cover_exactly.py) at d7b2b7f180a53060c89e5ad09556ff0da80125f0, run 47657921198, job 146108550136, artifact 15990928933, SHA-256 8e6edef395873ee94c581d434cf756052635af69adf527f9b537f72ffe3c5e86.
