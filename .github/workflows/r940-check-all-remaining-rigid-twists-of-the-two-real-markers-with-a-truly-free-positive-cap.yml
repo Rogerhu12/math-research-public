@@ -1,0 +1,37 @@
+name: Check all proper placements of the freely bending marked cap against the original material paths
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-check-all-remaining-rigid-twists-of-the-two-real-markers-with-a-truly-free-positive-cap.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  window:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: two-free-nose-marks-and-the-entire-rim-in-their-shared-pole-frame
+          run-id: 47620920781
+          github-token: ${{ github.token }}
+          path: prior
+      - name: Recover only the two existing meridian primitives and certify the new cap windows
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/a42e2f742dc442dffd0e73d401757b138906da66/topics/visible-flex-new-mechanism/scripts/r940_certify_the_whole_hard_diameter_marked_chord_and_every_signed_cross_pair_of_two_long_tilted_polar_handles.py" -o r940_certify_the_whole_hard_diameter_marked_chord_and_every_signed_cross_pair_of_two_long_tilted_polar_handles.py
+          test "$(git hash-object r940_certify_the_whole_hard_diameter_marked_chord_and_every_signed_cross_pair_of_two_long_tilted_polar_handles.py)" = "fc73536e7ac767c05d87626118d7627f23050e01"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/ba69b501db5290ac038d22752c484d7a49b15090/topics/visible-flex-new-mechanism/scripts/r940_test_every_rigid_twist_about_the_two_actual_nose_marks_against_intrinsic_paths_while_allowing_the_entire_positive_cap_to_bend.py" -o window.py
+          test "$(git hash-object window.py)" = "60ef54d0004d055eca1c078a5c626abc3aaf0a5a"
+          python -m pip install --disable-pip-version-check numpy scipy python-flint
+          python -u window.py prior results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: whole-free-cap-pose-windows-and-original-integer-material-paths
+          path: results
+          retention-days: 45
