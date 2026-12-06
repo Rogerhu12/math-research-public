@@ -131,3 +131,49 @@ Section 4 leaves only finitely many possible zero-$\delta_E$ parameters in the n
 3. The argument does not apply to a pure material phase shift of one fixed stadium image: in that motion the spatial curvature distribution of the waist is constant. Here the radius-of-curvature function changes with the actual shape parameter $\tau$.
 4. It provides strict positivity, not a numerical lower bound for $\delta_E$ of an unspecified future completion. The strong numerical lower bound from the already constructed non-common-metric geometric cap family must not be silently transferred.
 5. No new mesh calculation is needed for this lemma. Its geometric input is the complete belt source commit `99eb26b836a1e8e1acc2026953bf70de6a66d34d`, blob `bd8c05633dfba6d46899bd656c6bb3448e8f753a`, run **47682881004**, together with the displayed exact formulas. The cited full-belt proof was read at commit `4a9588a39c208b3990d85133f11126062691fba9`, blob `8b9f920e4d757a9cf6b94d04a339767720c56d30`.
+
+## A small material translation releases the hard Cauchy data while preserving the large displacement
+
+The complete hard annulus has the exact metric
+$g=dv^2+\cosh^2(dv)ds^2$, with $s$ taken modulo its fixed perimeter $L$.
+For any smooth schedule $\eta(\tau)$ with $\eta(0)=0$, the actual hard family
+
+$$
+\widetilde X_\tau(s,v)=X_\tau(s+\eta(\tau),v)
+$$
+
+has this same metric, the same spatial image, and the same full boundary two-jets translated in $s$. Its two material derivatives and normal are those of the original solution at the translated station. This introduces a genuine freedom in the Cauchy data for a completion whose free-region metric is held fixed in its original material coordinates. In particular the reflection of the hard material coordinate is conjugated by the translation; it is not automatically a reflection of that fixed free-region metric.
+
+This freedom does not remove the original macroscopic motion. Let $s_z$ and $s_z+L/2$ be the two original weak-axis waist labels. At phase zero their positions are $\pm b e_z$. Before the translation, their positions at phase $\tau$ are
+
+$$
+\pm \bigl(b+\tau(A-b)\bigr)e_z,\qquad A-b>3.06840909.
+$$
+
+The unit-speed waist curve is centrally symmetric, its tangent at $s_z$ has zero $z$ component, and its curvature is at most one at every phase. Thus
+$|\partial_s T_z|\le1$, and integrating twice gives
+
+$$
+e_z\cdot\Gamma_\tau(s_z+\eta)
+\ge b+\tau(A-b)-\eta^2/2.
+$$
+
+This inequality holds for either sign of $\eta$. Central symmetry gives the opposite point at the other translated label. Their actual distance at the later phase is consequently at least
+$2(b+\tau(A-b)-\eta^2/2)$. Every Euclidean isometry preserves their initial distance $2b$. The triangle inequality for these two same material labels therefore proves, for any complete surface extension,
+
+$$
+\delta_{\rm mat}(\tau)\ge\tau(A-b)-\eta(\tau)^2/2.
+$$
+
+Take the concrete schedule
+
+$$
+\eta(\tau)=\frac{.32}{.95}\tau,\qquad 0\le\tau\le.95.
+$$
+
+At the endpoint this lower bound exceeds $2.8637886354$. Throughout the open interval $(.949,.95)$ it exceeds $2.8607202264$. The actual oblique-cap initial reference has $D_0<9.49559$, so $.3D_0<2.848677$. The same material witnesses therefore still satisfy the topic's macroscopic threshold with a strict margin. If a complete common-metric family with this initial reference and this translated hard annulus is obtained, the theorem above applies unchanged to its waist: the spatial curve $\Gamma_\tau$ is unchanged by the translation, so its minimum curvature is still strictly monotone for $\tau>.5$. All but finitely many phases in $(.949,.95)$ then also have $\delta_{\rm E}>0$.
+
+The initial reference and whole-geometry bounds are in
+[the oblique transverse-cylinder construction](R940-an-oblique-transverse-cylinder-closes-the-stronger-stadium-to-a-thick-asymmetric-high-cap-with-small-enough-initial-diameter.md),
+commit 3886233ea0b12021eb70464126a1317210557d22.
+The present conclusion supplies valid translated hard boundary data and strict material-displacement bounds. The free return and both caps must still be solved on their one fixed metric; a relabeling of the hard annulus by itself is not that solution.
