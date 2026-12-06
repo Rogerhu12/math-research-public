@@ -1,0 +1,19 @@
+# A single continuous spindle carrying the new material map and six interior spatial fields
+
+The positive material registration and the six local physical maps now define a single movie on the full time interval. The spatial maps are evaluated at the material image and their complete second derivatives are retained. Their time factors vanish initially. The individual global spatial derivative bounds at the spatial peak range from 0.000474 or less to 0.030923 or less. The normalized material differential perturbation is bounded by 0.440000. The material support preserves both hard open collars. Each spatial map is guarded against the moving hard pieces.
+
+The implementation is `scripts/r940_join_the_genuine_seventeen_time_positive_material_motion_to_all_six_actual_interior_spindle_maps_and_locate_the_new_middle_focal_peak.py` (blob `a44eb76541520d3f96373c02c356117016c90c47`), with actual physical definition `computations/registered-complete-spindle-with-six-interior-contact-and-focal-maps-and-a-full-seventeen-time-positive-material-registration-20261206.json` (blob `7781a6969485c952ce41c6bed6e377ddd0123606`). Direct restoration and the independent six-derivative audit used the complete dependency closure `da8a0474e6448aa961e22037ab148d4b2fc3ca62`. Run 47668445803, job 146141703851, succeeded. On each of the two layouts the code reapplied all maps to 36 fixed material labels. Maximum discrepancies with the transferred true six derivatives were 1.55e-11 and 7.93e-14.
+
+| Actual quantity | First layout | Second layout |
+|---|---:|---:|
+| Common-metric error over 17 times with a freely selected material tensor | 0.433778731880 | 0.431574169147 |
+| Exact rational lower bound on optimization for these stored binary tensors | 0.433778361161 | 0.431573797452 |
+| Upper bound on that same finite optimization | 0.433778731891 | 0.431574169158 |
+| Integrated area discrepancy at time 0.46485904119741184 | -0.0003157794055 | 0.0008053543571 |
+| Integrated area discrepancy at time 0.4297180823948236 | 0.0003140314419 | -0.0001969065496 |
+
+At the first of those two times all 8,183 retained original and displaced material points and the hard cloud were combined. The absolute principal curvature peaked at 2.917044909. The directed inverse rolling radii were 2.889278538 and 2.808341834. The signed violations at test radius 0.356055 were 0.000137874151 and -0.000000016078. Among the additional seven times sampled at 57 and 62 original material labels, the old 17-time tensor reached error 0.471835782 at time 0.44728856179611776. All table bounds use the measured tensors. They leave continuous spacetime extrema open.
+
+The earlier time 0.4297180823948236 exposes a different real physical defect. The first layout gives signed principal curvatures −3.657270628 and −1.699240686 at material coordinates (0.019895923932585, 4.282051932689169), with physical position (0.17829504068236446, −0.45756396078077455, 0.06915923637806076). The second layout finds −3.533209487 at (0.012635722014345263, 4.326078100774204). The added 3,717 point sample and both material layouts give 5,950 points at this time. The inverse rolling radii are 3.007037009 and 3.392015455, with signed penetrations 0.000285103237 and 0.000430269002. The material reparameterization preserves principal curvatures at corresponding spatial points. It led the measurement to these previously uncovered points.
+
+The returned artifact 15995980993 (3,695,476 bytes, SHA-256 `ea80eddd09bd4fef1eeff15e38597794faed6bd0d4605a28286ea4200938ba36`) retains the two full common reference tables, the union measurements and the new middle physical and hard clouds. The finite reconstruction, field derivative bounds and new detections do not establish the required full reach or common metric. The original middle and terminal five-point exclusions concern an earlier family of physical images; the current measurements use the composed movie identified above.
