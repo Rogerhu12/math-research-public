@@ -1,0 +1,171 @@
+{
+  "purpose": "Recover the actual numerical inputs, pending jobs and immutable source for Q1–4 after runtime replacement.",
+  "utc": "2026-12-06 11:44:18 UTC",
+  "previous": {
+    "commit": "bf2a4dce337d46f5a4c9959f2e65c14272de3ff2",
+    "path": "notes/amplitude_H010_actual_zero_and_pending_barrier_recovery_4f20805d.json"
+  },
+  "published": {
+    "batch269": "446141b7d4e48e8c0490759f169bfd91c89cc766",
+    "batch270": "de93b23f7f6e682a9d90e107b46b5ca49d917120",
+    "batch271": "5d0a46424376f3ad32a89e14a79b618a554ccdb7"
+  },
+  "new_registrations": {
+    "cpA60archive259": [
+      "4ae8c99c2a2828be8a7c03ab2fe5d87c80458f05",
+      "checkpoint/mech-q151-4f20805d-a60-saddle-259-real-archive",
+      [
+        [
+          "scripts/read_a60_M11_saddle_after_restoring_the_original_affine_natural_matrix_4f20805d.py",
+          7440,
+          "1cb1596091318ccb963ebcf24248e433b7ec0905c4639aca0f86fbcb90e3fa77"
+        ],
+        [
+          "parameters/read_a60_M11_saddle_after_restoring_the_original_affine_natural_matrix_4f20805d.json",
+          1092,
+          "4acb8c3e524bfdd74b35280248e2fb22303182afc6de63c64ef2cc0f53f741b1"
+        ],
+        [
+          "parameters/read_a60_M11_saddle_after_restoring_the_original_affine_natural_matrix_4f20805d_job.json",
+          474,
+          "b994c8c583dc306627a4774a38fce61478027c67dd16de416f5658ccc74e02b1"
+        ]
+      ]
+    ],
+    "cp90Saddle537": [
+      "44de7bfb2ec78fb471c7a87f26c778947b5d0449",
+      "checkpoint/mech-q151-4f20805d-a90-m13-second-h-saddle-537",
+      [
+        [
+          "scripts/fold_a90_M13_second_wall_saddle_from_its_measured_537_G5_source_blocks_4f20805d.py",
+          9027,
+          "7e57e344444c87c7c0229aaab632842c7f9f4c8a5535fcd6211d360a2d67e93d"
+        ],
+        [
+          "parameters/fold_a90_M13_second_wall_saddle_from_its_measured_537_G5_source_blocks_4f20805d.json",
+          1521,
+          "3e1309c9d3469e3debfdd28738167f2039ec355767587471ea61bb6c448583ce"
+        ],
+        [
+          "parameters/fold_a90_M13_second_wall_saddle_from_its_measured_537_G5_source_blocks_4f20805d_job.json",
+          532,
+          "6cb66d1f247e1f31c0e2de7e356b9bd6d5e1eb575777f48ea359ad1f59c40983"
+        ]
+      ]
+    ],
+    "cp30M13hc271": [
+      "56be251088869fe77650cf056cb73548179ae4b2",
+      "checkpoint/mech-q151-4f20805d-a30-k81-m13-measured-m11-fold",
+      [
+        [
+          "scripts/fold_a30_K81_M13_native_frame_and_retained_M11_material_tangents_4f20805d.py",
+          4875,
+          "d0f42171e260f61f5085d518fbd182d82e204e3d4545f6b2bf24e3952ad29ad3"
+        ],
+        [
+          "scripts/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d.py",
+          6197,
+          "b26eaafe1c5064e18d0dbe2cbde523d414665a1581d588ff27f4f1b0201153cc"
+        ],
+        [
+          "parameters/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d.json",
+          7131,
+          "2135da29e5aaf5592df7668d78ebd1bdf85c566fa1c54cb7cd0aaa51af3f24bc"
+        ],
+        [
+          "parameters/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d_job.json",
+          513,
+          "7958607234d8636f5c1a8791f10f0aafb09fe255f073327d17876709f8552585"
+        ]
+      ]
+    ],
+    "cpD150three271": [
+      "364b21250fa6b7f21f36aa19e88fafa5799882da",
+      "checkpoint/mech-q151-4f20805d-d150-two-measured-native-controls-3009",
+      [
+        [
+          "scripts/amplitude_D150_two_measured_full_fields_at_the_intermediate_3009_material_level_4f20805d.py",
+          12291,
+          "67ea25f1708ac0f269ff18fb6c0750c48f1020dc96de2568de2b3ee557492566"
+        ],
+        [
+          "parameters/amplitude_D150_two_measured_full_fields_at_the_intermediate_3009_material_level_4f20805d.json",
+          3291,
+          "ead8a17245ca8b1cb645358943baf40908ca3b55ba86418703c78236088e16ce"
+        ],
+        [
+          "parameters/amplitude_D150_two_measured_full_fields_at_the_intermediate_3009_material_level_4f20805d_job.json",
+          572,
+          "7fb9a976a2bc22609172aa5fa8c3d98d89dc231947e531b87fdccd3bea04af02"
+        ]
+      ]
+    ],
+    "cp60M9thin246": [
+      "be4412391c0a7897fff79cf9b4cd2ef2c3942865",
+      "checkpoint/mech-q151-4f20805d-a60-m9-thinner-wall-246",
+      [
+        [
+          "scripts/read_a60_M9_original_affine_thin_wall_and_measured_signed_flanks_4f20805d.py",
+          7781,
+          "4fab7a8f2d7556493b8b4b401365318c43ed54ee927ce19cce6a41a8e1c09e03"
+        ],
+        [
+          "parameters/read_a60_M9_original_affine_thin_wall_and_measured_signed_flanks_4f20805d.json",
+          2169,
+          "f37a5ac60cf658250548aff66d9e4d12c8f196cd2c6656212b08256321e89781"
+        ],
+        [
+          "parameters/read_a60_M9_original_affine_thin_wall_and_measured_signed_flanks_4f20805d_job.json",
+          447,
+          "4a6904e61e6dbb962e988cb0e7900f05ae27225c4d315b70a6f2c6c047cd133b"
+        ]
+      ]
+    ]
+  },
+  "H010_0_pending_membrane_candidate": {
+    "index": 8,
+    "entry_commit": "251c8907a6e1ca2765814343633463505f88dce2",
+    "scope": "Reuse accepted field at iteration 7 and unfinished G5. Compare with the signed i6/i7 peak and i24. Choose i9 only from a measured gap."
+  },
+  "results": {
+    "actual269": [
+      "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives",
+      "5c71c56fd8e09c17c5c872aaa9ced85e62496648"
+    ],
+    "original_30_fold_90_second_h_receipt": {
+      "commit": "d76580d9c719c27ae6d832158957d07e9a739268",
+      "path": "results/source_receipts/a30_M11_measured_fold_and_a90_M13_second_thickness_minimum_and_saddle_source_4f20805d.json",
+      "bytes": 40182,
+      "sha256": "17f1a5cc4a6f984f909fa5b678515206dcaeb237cd24a09d5685130d9eee8b0c"
+    },
+    "angle30": {
+      "M9_h": 0.0040537828926264525,
+      "M11_h": 0.004209207349146068,
+      "relative_h_percent": 3.69248753,
+      "relative_C_percent": 0.864269,
+      "space": "K81, M9 4656/4648 to M11 5628/5620; at M13 keep all M11 and add 972 columns from the same reference .05."
+    },
+    "angle90_second_wall": {
+      "first": 0.00218,
+      "second": 0.0021146,
+      "minimum_C_mm": 8.028445594379654,
+      "first_saddle_section_C_mm": 6.608638797244896,
+      "G5_completed": 537,
+      "G5_total": 556,
+      "source": "resume #248 from the true G3 parent and selected G5 field"
+    },
+    "D150": {
+      "source_run": 47624028778,
+      "source_artifact": 15984677759,
+      "source_publication": "a6e23cecb85511250d109d73b14459fa2418e9c7",
+      "body_scale": 0.82680013972,
+      "selected_intermediate": "only 30 and 60 degree full-amplitude endpoints. G3 from real missing_old_g rows 0/2; G5 from original 2985 bank. Rebuild 3045 initial g and verify, then take 3009."
+    },
+    "M15_actual_pair_run": 47624028778,
+    "M15_job": 146001967711,
+    "M15_read_module_commit": "d4b36ca9",
+    "a30_M11_saddle_run": 47641268183,
+    "a30_M11_saddle_job": 146056657026
+  },
+  "ownership": "Root alone monitors jobs and publishes to main. No additional sampling from these registrations without the resulting data."
+}
