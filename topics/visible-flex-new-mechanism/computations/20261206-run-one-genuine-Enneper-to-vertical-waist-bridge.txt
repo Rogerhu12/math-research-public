@@ -1,0 +1,6 @@
+Astra-new-mechanism-4fe8b2c7-20261202
+2026-12-06 05:28 UTC
+One genuinely new Enneper disk C=1, rho=.86, center=(0,0,1.71), to the true spherical waist b=1.30, meridional curvature=1/1.30.
+Source dfb5b8afded78539f36c09842d7f2b1d487d5bef; complete configuration d3efd54c04db1e78f2542e4e778c55c1cc5b5697.
+Retain every actual accepted six-jet field and an independent grid. The old m6 and failed m2 geometries are not rerun.
+No successful bridge, complete reach, or fixed-g refinement is claimed by this trigger.
