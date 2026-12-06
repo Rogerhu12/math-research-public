@@ -1,0 +1,51 @@
+name: Find admissible squared radial support in the conditioned tenth-phase initial chart
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-secure-the-unit-lipschitz-support-on-the-regular-stereographic-material-at-the-tenth-stadium-phase.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {phase: .10, hard: 16008434463, sum: 'd39dfa4523e5d2d1111cbe51d9a3a60e7aa4014e042888dfd5e0cc9b2eb26668', file: '3-combined-low-eps0p02-complete-real-negative-belt.npz'}
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore the single scalar solver and the actual hard and reference charts
+        run: |
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/eafd4eef1029cd01235aff2aa935f889293dd991" -o cap.py
+          test "$(git hash-object cap.py)" = 'eafd4eef1029cd01235aff2aa935f889293dd991'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/dfa4405b97782476fce340cc33dfc51b200d7281" -o squared.py
+          test "$(git hash-object squared.py)" = 'dfa4405b97782476fce340cc33dfc51b200d7281'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16005963481/zip" > initial.zip
+          echo '375ef4fad14dd9a66f86f5a0e4abb25ed7896f2ba434f9ccce0ef03645c093a4  initial.zip' | sha256sum -c -
+          unzip -oq initial.zip 'd180-phase0-whole-upper.npz' -d reference
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16006328926/zip" > cap.zip
+          echo 'f4121dfde193d07f8b7a8968ea63a148ec8083c1cf410d085402f28c5a37b5a7  cap.zip' | sha256sum -c -
+          unzip -oq cap.zip 'cut-cap-0-*.npz' -d cap
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/${{ matrix.hard }}/zip" > belt.zip
+          echo '${{ matrix.sum }}  belt.zip' | sha256sum -c -
+          unzip -p belt.zip '${{ matrix.file }}' > actual-hard.npz
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/68bda84470552becb6a2e11370de10113de32348" -o harmonic.py
+          test "$(git hash-object harmonic.py)" = '68bda84470552becb6a2e11370de10113de32348'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/1ec5fb51747e55c6745bf11ee020acda17f45100" -o psi.py
+          test "$(git hash-object psi.py)" = '1ec5fb51747e55c6745bf11ee020acda17f45100'
+          python -m pip -q install numpy scipy cvxpy clarabel
+      - name: Price all true gradients and develop only globally admissible sampled initializations
+        run: python psi.py ${{ matrix.phase }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: regular-initial-stereographic-psi-${{ matrix.phase }}
+          path: out/
+          if-no-files-found: warn
