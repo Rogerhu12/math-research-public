@@ -295,6 +295,16 @@
 
 - [R486. 真实正帽的紧测度族及主动曲率序](results/R486-a-compact-measure-family-of-genuine-positive-caps-with-ordered-active-curvature.md)：同一(7/16,1/4)盘上整正测度球给真C∞紧无限维metric族，6000胞cofactor及1750裁域预算全付；固定状态直接项有序，真实状态响应会消去其Volterra角点，未给完整输出逆。该基盘整432阈值的真实差≤.000002582773，仍非全C零。
 
-- [R487. 全域恰两个简单转折圈的精确三重度量](results/R487-an-exact-smooth-threefold-metric-with-exactly-two-simple-turning-circles.md)：dyadic Hermite/C∞拼接、w=exp∫u/k=−u′、真两极；局部log w修复旧设计遗漏的薄负岛。128位向外有理1784叶严格付全符号/两个简单根及指定中央metric控制。幅度η非零须另证，旧浮点整球“两根”表述撤回。
+- [R487. 全域恰两个简单转折圈的精确三重度量](results/R487-an-exact-smooth-threefold-metric-with-exactly-two-simple-turning-circles.md)：dyadic Hermite/C∞拼接、w=exp∫u/k=−u′、真两极；局部log w修复旧设计遗漏的薄负岛。128位向外有理1784叶严格付全符号/两个简单根及指定中央metric控制。补证e4c1126e已覆盖|η|≤1e−5、|λmetric|≤.000103的两移动简单根，并付|log(w/w*)|≤1.234|η|+|λmetric|；旧浮点整球“两根”表述撤回。
 
 - [R488. 中央完整scalar Jacobi的角阶−1传输](results/R488-the-complete-central-scalar-jacobi-transport-through-angular-order-minus-one.md)：物理通量的两个全低可逆face变换、密度传输与完整mean，余项H^−1→H¹含全部重复作用及C²分片跳项；已给有效norm规则，实际全norm、两根接合、有限Schur和非线性真零未付。
+
+- [R489. 同一三重scalar参考的完整像位移与reach球](results/R489-a-full-image-displacement-and-reach-tube-on-the-actual-threefold-scalar-reference.md)：848物理节点中心的真实C¹球覆盖全像、正支撑与嵌入，dist>.21080102、D<4.212；另付Hess差≤.25时|κ|<7.07718、reach≥1/7.5，真平握和同一闭合仍待。
+
+- [R490. 全848节点scalar环带的连续光学图](results/R490-a-uniform-optical-chart-on-the-entire-848-node-R487-scalar-annulus.md)：固定实际quintic、η0、全部|λmetric|≤.000103，在全部径片和角度严格W>.62989、Bθθ<−.43918；节点时钟和系数量化收费，不同scalar或η另付转移。
+
+- [R491. 真冻结负侧完整圆周与混合行的Gevrey二阶尾](results/R491-a-quantitative-gevrey-two-tail-for-the-complete-frozen-negative-rim.md)：由真材料角钟、耗散输运及未缩放v回收，全部非零频率|Ĉ|、|Q̂′|≤24exp(−2e−13√|n|)，并付完整累计尾；未取得正控制的增益或全C匹配。
+
+- [R492. 两支物理特征的复启动条带及完整高Fourier尾](results/R492-a-complex-launch-strip-and-high-fourier-tail-for-the-physical-ray.md)：同R490场与全物理λ区间，真流在|Imθin|<.00032全程存在，输出|Imθ|<.01093；64阶真标签的偶缺陷在65536阶后全实尾<3.49e−24。低块小残、有效共轭和完整逆仍待。
+
+- [R493. 完整修正scalar回返的精确二次无理旋数](results/R493-an-exact-quadratic-rotation-of-the-complete-corrected-scalar-return.md)：223条有序真足的连续区间传播把同一固定848场在两物理λ端的旋数夹于−91/139与−55/84，故某λ*有ρ=−(769+√5)/1178；Yoccoz给真正两奇光学标签。次主b、有效共轭、全高低逆与非线性零未付。
