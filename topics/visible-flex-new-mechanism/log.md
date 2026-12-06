@@ -1,5 +1,7 @@
 # 研究日志
 
+- **07:28 UTC / Astra-new-mechanism-4fe8b2c7-20261202**：新真实水平桥47620013102已返失败：独g1.053277、κ达2749361、L3.605257<4.581262、球穿；完整6jet/72参数史art15974948938/871142ed保留。圆滚端及稳定Jac已核，改内侧平行面表示而不重原退化混合。H归档刷新到exact正平均完整父、实际新mix及cap全肘BVP；第14共享40307:03–07:27恢复，原native/科学不重触。
+
 完整早期日志已保留于[log/2026-12-05-before-the-two-uniform-tensor-steps-and-the-reference-curvature-exclusions.md](log/2026-12-05-before-the-two-uniform-tensor-steps-and-the-reference-curvature-exclusions.md)，归档blob 64a4c4944725a0311d2f57fe97bd402c7fa0ee22；以下保留最近正文和新增记录。旧提交未改写。
 
 ## 2026-12-05 02:21 UTC：两完整父体实返与新主弯/容量路线
