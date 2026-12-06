@@ -1,0 +1,49 @@
+name: Four actual cap marks in every possible spatial slab
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/run-four-registered-cap-vertices-all-orthogonal-placements-20261206.txt']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual-cap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_test_the_minimum_width_of_four_registered_cap_vertices_against_all_rigid_placements.py
+      - name: Check rules and restore exactly the three existing fields
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = 54ea7190110fd3437ef032ea4d51363d401ac264
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_test_the_minimum_width_of_four_registered_cap_vertices_against_all_rigid_placements.py)" = 037bf18c99b92b81b768247ce1caba48153d4e1a
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16011901221/zip" > "$RUNNER_TEMP/cap.zip"
+          echo "02ed505fd86719b85f1200668be9f63a9eb4821602d9dc4520682c9ab0e15922  $RUNNER_TEMP/cap.zip" | sha256sum -c -
+          unzip -qo "$RUNNER_TEMP/cap.zip" -d inputs
+      - name: Check all seven exact widths of each frozen tetrahedron
+        run: |
+          python3 -m venv "$RUNNER_TEMP/width"
+          "$RUNNER_TEMP/width/bin/pip" install --only-binary=:all: numpy==2.5.5
+          "$RUNNER_TEMP/width/bin/python" topics/visible-flex-new-mechanism/scripts/r940_test_the_minimum_width_of_four_registered_cap_vertices_against_all_rigid_placements.py inputs fields
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: four-true-upper-cap-marks-and-all-rigid-slab-widths
+          path: fields/
+          if-no-files-found: error
+          retention-days: 45
