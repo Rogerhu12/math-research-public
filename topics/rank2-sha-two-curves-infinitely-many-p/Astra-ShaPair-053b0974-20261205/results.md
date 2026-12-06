@@ -89,3 +89,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R108补充：原219 dyadic完整投影与全AP相位](results/R108-supplement-the-original-219-dyadic-projector-and-phase.md)：原old type中非normalizer的2-supported旋转投影零，完整ε_Q=bχ73(Q)及固定Hilbert90后单坐标；保原raw支持，不作fixed-unit识别。
 
 - [R108补充：原219完整38维Hamilton向量](results/R108-supplement-the-explicit-original-219-hamilton-vector.md)：真实2/3/73型、T3/T5唯一线、b=1和完整有限校准；固定ordered Gaussian pair的准确Kummer范围，附独立脚本，不误排充分大例外或几何height。
+
+- [R110：原单射线trace表的真实四次矩](results/R110-a-fourth-moment-bound-for-the-original-one-axis-trace-table.md)：固定simplepole源的heat双窗、Gaussian乘积格与divisor bound，给Σ|C_u|²≪Q^(1+ε)和两原矩共同整权upper M Q^(1/2+ε)，不宣原principal非零。

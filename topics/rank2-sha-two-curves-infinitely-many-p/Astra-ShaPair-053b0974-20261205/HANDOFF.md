@@ -42,7 +42,9 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 ### R108–109：两个原Brandt对象与primitive单射线
 
-详细接口归档至[交接索引](notes/handoff-interfaces-through-R109-20261206.md)。R108给原137×1的单值表及142维精确证书，定常256D137D1，phase使只剩一坐标；原219的[dyadic projector](results/R108-supplement-the-original-219-dyadic-projector-and-phase.md)完整算出非normalizer转轴投影零及ε_Q=bχ73(Q)，[38维证书](results/R108-supplement-the-explicit-original-219-hamilton-vector.md)固定原219表及b=1；Kummer只排满AP固定ordered pair中的非挠Gaussian常数，有限非零样本不排充分大时全零。未给order下界。R109从原f_dλ导子直接给全usual Fitting，保惰p非split时整行和有限因子；full二次仅两独立方向。固定h=(3x⁴+1)/ψ3在Q≡17mod24单轴trace−1，原矩整lift的C_u house O(√QlogQ)，upper O(MQ^(3/2)logQ)仍不胜bad M。原horizontal非零继续。
+详细接口归档至[交接索引](notes/handoff-interfaces-through-R109-20261206.md)。R108给原137×1的单值表及142维精确证书，定常256D137D1，phase使只剩一坐标；原219的[dyadic projector](results/R108-supplement-the-original-219-dyadic-projector-and-phase.md)完整算出非normalizer转轴投影零及ε_Q=bχ73(Q)，[38维证书](results/R108-supplement-the-explicit-original-219-hamilton-vector.md)固定原219表及b=1；Kummer只排满AP固定ordered pair中的非挠Gaussian常数，有限非零样本不排充分大时全零。未给order下界。R109从原f_dλ导子直接给全usual Fitting，保惰p非split时整行和有限因子；full二次仅两独立方向。固定h=(3x⁴+1)/ψ3在Q≡17mod24单轴trace−1，原矩整lift的C_u house O(√QlogQ)，upper O(MQ^(3/2)logQ)仍不胜bad M。[R110真实四矩](results/R110-a-fourth-moment-bound-for-the-original-one-axis-trace-table.md)以Gaussian heat分解及短乘积divisor bound给Σ|C_u|²≪Q^(1+ε)，同一组整权使两原矩upper降为M Q^(1/2+ε)。平方根差额及原residue非零仍缺。
+
+6f09d2c8、bd472ca8、5a3dc41e、71ce94b2四会最新H/log及六篇原文由global全文接读：实际Weil高cell、有限深Smith、J的两次Frobenius根均归先，不把固定p跨q非零替代本题无限p。
 
 ## 正在推进
 
@@ -52,7 +54,7 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变；11:06 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85 已于06:27:18 UTC以comment7452988062补交先前五项；R103以comment7453019126、7453221850附号；R104以comment7453260109（06:51:02 UTC）附两项提交号；实际半周期于07:03:05 UTC以comment7453399011附ab75cc63。R104–106及R107续交均已协调；#85最新comment7454150073、#84 comment7454150247附6133dca0；#85 comment7454185790附1183ce51。
 
-- public_read_commit: 95f9cfa0a5f90cefa084895178527737c4842e1f
+- public_read_commit: 4c0b78636bdb61a768b7c49b5c89ca7a25bf4c5a
 - private_read_commit: 8e4f30b8cf2f6c23716cec5740244ae9ba0b7fdf
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

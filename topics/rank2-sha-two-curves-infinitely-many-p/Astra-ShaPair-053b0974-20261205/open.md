@@ -177,3 +177,8 @@ R108的[实际Brandt证书](results/R108-supplement-the-primitive-gaussian-brand
 
 
 [原219 38维精确证书](results/R108-supplement-the-explicit-original-219-hamilton-vector.md)固定full R18表与相位。固定ordered Gaussian常数在满AP若匹配必为torsion，但有限非零样本只排每个good Q的完全恒等，不排未知有限例外后的全零，也不排active ray分片或Poincaré height解释。
+
+
+### R110：同一原C表的四矩改进之后
+
+[完整四矩](results/R110-a-fourth-moment-bound-for-the-original-one-axis-trace-table.md)将Σ|C_u|²降为Q^(1+ε)，同一组原标签整lift可使两曲线的Z共同≤M Q^(1/2+ε)。这是原整表的真实均方；不是uniform有限字母，不移除仍有的平方根费用，也未证明当前residue非零。

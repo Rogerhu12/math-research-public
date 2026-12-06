@@ -118,3 +118,6 @@ R109 removes the opposite-auxiliary Euler factor by using the primitive one-Gaus
 
 
 The fixed trace-one function of the R109 supplement now gives an actual Gaussian integer representing a unit multiple of each descended primitive quadratic/cubic residue. The correlation height is O(sqrt(Q) log Q), and centered labels give O(M Q^(3/2) log Q), against bad divisibility M. This is a concrete cost bound; nonzero residues and a strict global inequality are still missing. The full two-axis trace is 1-Q, so the one-axis trace-one result cannot be imported there by division.
+
+
+R110 pays a genuine global fourth-moment estimate for the same primitive one-ray correlations: sum_u |C(u)|^2 is O(Q^(1+epsilon)). Common bounded random integer lifts of the fixed residue labels give simultaneous moment representatives O(M Q^(1/2+epsilon)). Badness still gives divisibility only by M. The remaining square-root cost and the actual nonzero residue are separate missing propositions; neither a large nonzero submatrix nor a finite Miller match supplies them automatically.
