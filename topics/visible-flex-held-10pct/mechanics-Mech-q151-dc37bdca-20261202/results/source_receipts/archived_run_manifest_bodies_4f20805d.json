@@ -7269,6 +7269,14 @@
       "producer_script": "contact_H060_own_actual45_one_hand_release_checkpoint_4f20805d.py"
     },
     {
+      "path": "results/runs/47579033572/extension-1-contact-H060-fixed-free80-4197-actual-4096-source-cursor-before-any-continuation/run.json",
+      "bytes": 11105,
+      "sha256": "c148e15427207c3aa6b8e790b52c087789fc7ab249c9077f4e20b55f9f40debe",
+      "git_blob": "670bedb8d5ea26828853e341bfe2ecbbec288415",
+      "source_commit": "ed3493ae349f27322e13610417f04ca2b1b5f6aa",
+      "producer_script": "contact_H060_4197_original_4096_trial_cursor_then_physical_continuation_4f20805d.py"
+    },
+    {
       "path": "results/runs/47579033572/extension-1-plot-measured-45-and-90-degree-fold-spaces-and-151-accepted-grip-load-bounds/run.json",
       "bytes": 2053,
       "sha256": "942e4970875ba276f155b4384a21296dff1ade0b658e196d83107d5933c0a385",

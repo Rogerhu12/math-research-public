@@ -1,0 +1,8 @@
+{
+  "source_commit": "ed3493ae349f27322e13610417f04ca2b1b5f6aa",
+  "retained_current_manifest": "results/runs/47604181157/extension-1-read-a45-M11-actual-thinner-wall-minimum-and-connected-flanks/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 11105,
+  "tracked_directory_before_bytes": 199957884,
+  "registry_sha256": "146856712f51516fef2b9d73c9b6d62b029f44d48321cb90a57ec9eab6e5eff8"
+}
