@@ -1,0 +1,31 @@
+{
+  "h_mm": 0.1,
+  "degree": 30,
+  "control": {
+    "degree": 30,
+    "target_mm": null
+  },
+  "operators": {
+    "scripts/amplitude_H010_low30_4035_continue_from_its_measured_G3_field_4f20805d.py": "fac3feb31d169d2b1179444cc6b5ff01252b8009ecaeb4976a2cd6ea42da7198",
+    "scripts/amplitude_H010_low30_nested_field_with_saved_physical_midpoint_border_4f20805d.py": "d9a93a8668b60b649ae59137f2df9fbb6bed72ab91100b9824c2ae5734e7ec8d",
+    "scripts/read_H010_low30_4035_saved_material_state_and_radial_residual_4f20805d.py": "e65ba334c9a5282c5c75b13887edb4d0d5ec725623a42fe87a8b24644aca61f7",
+    "scripts/amplitude_actual_source_short_krylov_search_4f20805d.py": "16750f91b382b8fdcd244b91505131a24d020ffe1f1fb4be4bf0042403313995"
+  },
+  "source_registration": [
+    "parameters/read_H010_low30_4035_saved_material_state_and_radial_residual_4f20805d.json",
+    "84789902d812891812938c95a9d1c7fca9cc5508f92987fcfc49c2984a5ff31e"
+  ],
+  "actual_short_read": [
+    "results/runs/47651391913/extension-1-read-H010-low30-original-4035-well-iterate-and-measured-radial-work/output/H010_low30_4035_measured_current_source_and_search.json",
+    "96c17268d3d7ae91b600f8851c3fa40a6841ec9914661d6c433d4641bcf26105"
+  ],
+  "current": {
+    "member": "correction/05f044017b485aecf3b87b68349fe493abbb1d3bb7a553272dfafd60c5387649.npz",
+    "x_sha256": "05f044017b485aecf3b87b68349fe493abbb1d3bb7a553272dfafd60c5387649",
+    "g_sha256": "fdbe502cb7b42d59dedb51fb71feaadb16d9bf278c7a9d0d99839223d35ed11d",
+    "sha256": "5a3ff4d29b7fc86c6bf3629c778583f53c79f7468eff792d2ad73105ebff0909",
+    "iteration": 120
+  },
+  "projected_inf": 0.000332909573491298,
+  "maximum_actions": 24
+}

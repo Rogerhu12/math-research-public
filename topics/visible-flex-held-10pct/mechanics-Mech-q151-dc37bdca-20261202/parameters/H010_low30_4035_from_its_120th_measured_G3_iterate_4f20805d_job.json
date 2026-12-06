@@ -1,0 +1,20 @@
+{
+  "name": "H010-low30-4035-current-G3-after-120-original-steps-with-longer-Krylov",
+  "script": "amplitude_H010_low30_4035_continue_from_its_measured_G3_field_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H010_low30_4035_from_its_120th_measured_G3_iterate_4f20805d.json",
+    "--plan-sha",
+    "91073a7b385f587d1d6174380f4360b2929d7b9f5cf4e5e685dfdbe4e2b1554a",
+    "--minutes",
+    "265",
+    "--max-steps",
+    "120"
+  ]
+}
