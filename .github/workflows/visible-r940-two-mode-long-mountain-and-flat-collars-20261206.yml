@@ -1,0 +1,63 @@
+name: Match two angular modes on a long physical meridian with two flat collars
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r940-two-mode-long-mountain-and-flat-collars-20261206.yml'
+      - 'topics/visible-flex-new-mechanism/computations/two_consecutive_angular_modes_on_a_genuine_long_mountain_inside_the_large_opening_20261206.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  band:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 35
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      SP: scripts/r940_match_two_consecutive_angular_modes_on_the_whole_long_physical_meridian_between_two_real_flat_collars.py
+      CFG: computations/two_consecutive_angular_modes_on_a_genuine_long_mountain_inside_the_large_opening_20261206.json
+      DEP: scripts/r940_match_two_actual_flat_tail_natural_lines_of_a_physical_radial_annulus_by_moving_its_two_central_spectral_controls.py
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_match_two_consecutive_angular_modes_on_the_whole_long_physical_meridian_between_two_real_flat_collars.py
+            /topics/visible-flex-new-mechanism/computations/two_consecutive_angular_modes_on_a_genuine_long_mountain_inside_the_large_opening_20261206.json
+            /topics/visible-flex-new-mechanism/scripts/r940_match_two_actual_flat_tail_natural_lines_of_a_physical_radial_annulus_by_moving_its_two_central_spectral_controls.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13'
+      - name: Install the directed arithmetic and numerical libraries
+        run: |
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - name: Restore the four previously computed endpoint lines and verify their exact archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$PROJECT"
+          mkdir -p output/prior
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15966480802/zip" > "$RUNNER_TEMP/previous-lines.zip"
+          echo "65a4a045e58323c2b3369e26b12db007968a27e52a40edafc05c389b55267446  $RUNNER_TEMP/previous-lines.zip" | sha256sum -c -
+          unzip -j "$RUNNER_TEMP/previous-lines.zip" '*two-true-tail-matches-6-7-15-1000000000.npz' -d output/prior
+          test "$(git hash-object "$DEP")" = '4ef59d95cd42456f09e9e6135c0b8a8be723a77c'
+      - name: Integrate the complete new mountain and solve its two physical angular returns
+        run: |
+          cd "$PROJECT"
+          mkdir -p output
+          test "$(git hash-object "$SP")" = "$(python -c 'import json,os; print(json.load(open(os.environ["CFG"]))["source_git_blob"])')"
+          python "$SP" "$CFG" output
+          sha256sum output/continuation.json > output/summary.sha256
+          cat output/summary.sha256
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: two-mode-long-mountain-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ env.PROJECT }}/output
+          retention-days: 7
