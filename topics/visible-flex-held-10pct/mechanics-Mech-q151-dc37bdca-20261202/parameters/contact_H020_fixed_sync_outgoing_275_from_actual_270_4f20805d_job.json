@@ -1,0 +1,22 @@
+{
+  "name": "H020-fixed-sync-outgoing-275-from-measured-270",
+  "script": "contact_H020_fixed_sync_neighbour_from_the_measured_270_degree_field_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H020_fixed_sync_outgoing_275_from_actual_270_4f20805d.json",
+    "--plan-sha256",
+    "b806db0df7ae9a4ce129c8dffcd3cd54160d7dde68cb26bbfa86bdc9422360eb",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4"
+  ]
+}
