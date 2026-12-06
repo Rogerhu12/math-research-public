@@ -1,0 +1,33 @@
+{
+  "contract": "82424a81ff58b32d5f3e2138ea1b874d4d17e0cc99dd8edb22fcc984e0addcdd",
+  "completed": 328,
+  "total": 328,
+  "count": 23,
+  "reused_2985_forces": 0,
+  "measured_2985_forces": 23,
+  "concurrent_fields": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ]
+}

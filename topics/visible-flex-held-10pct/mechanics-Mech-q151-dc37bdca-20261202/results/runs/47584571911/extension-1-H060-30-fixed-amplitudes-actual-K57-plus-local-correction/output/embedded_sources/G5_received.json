@@ -1,0 +1,836 @@
+{
+  "contract": "c28a8bc8f382c1c6f5da34f2f8dce9adb9559ffdc89753ddabcd946c6e7a140f",
+  "source_npz_sha256": "bec8d358859db9b6819b2d73e86169d85677c16d9ce53a05f449715c5ff2f5ee",
+  "field_records": {
+    "0": {
+      "source_contract": "c28a8bc8f382c1c6f5da34f2f8dce9adb9559ffdc89753ddabcd946c6e7a140f",
+      "field_sha256": "7d215a61640a6d8e8bfc07c81f217fc0f744e9a79083512a62e07d1e6a56c3fc",
+      "old_gradient_sha256": "f269868dbab65fa2d2eb33b752ce697ca9c15a275f8b941c11cd933a35c8242f",
+      "original_bank": {
+        "run": 47106720222,
+        "archive": 15720939329,
+        "member": "G5_corrected/block556_part0.npz",
+        "sha256": "36ee46a7d84f41e23bb9509bcf2fd270d1983f7e491510ead0ab066786889c22",
+        "bank_sha256": "d6b1d5dc1eaa9c55a3d0a5e85ac8a717f2ac19d853022cf2b3bec6b17dc68b51",
+        "source_contract": "4a8f3c01f1494133a2db4d72ffd5e2e2c0b62514f9af326cf2c9465c23bf445a",
+        "x_sha256": "7d215a61640a6d8e8bfc07c81f217fc0f744e9a79083512a62e07d1e6a56c3fc",
+        "g_sha256": "f269868dbab65fa2d2eb33b752ce697ca9c15a275f8b941c11cd933a35c8242f",
+        "row": 3,
+        "blocks": 556,
+        "energies_J": [
+          0.0016072797519405492,
+          0.0461573781604139
+        ]
+      },
+      "canonical_gradient_at_original_field_sha256": "50f9a8ad042c46bc712ad5cfe31869cc403c95fb4efd38470030c60befe43199",
+      "joined_gradient_sha256": "c729e2057d511fcc5bf4e71e5a781a0b5b253cca48213da6b26355f4137e9055",
+      "actual_full_cartesian_new_directions": 24,
+      "canonical_dictionary_work_witnesses": 15,
+      "same_x_work": 0.9628400181159338,
+      "constraint_and_strain_observables": {
+        "total_J": 0.047764657912354354,
+        "membrane_J": 0.0016072797519405468,
+        "bending_J": 0.046157378160413806,
+        "quadrature_mid_abs": 0.0009436291569249951,
+        "quadrature_exterior_abs": 0.005081993822784971,
+        "quadrature_interior_abs": 0.005029888014266006,
+        "maximum_surface_abs": 0.005081993822784971,
+        "min_area_ratio": 0.9992559428811605
+      }
+    },
+    "1": {
+      "source_contract": "c28a8bc8f382c1c6f5da34f2f8dce9adb9559ffdc89753ddabcd946c6e7a140f",
+      "field_sha256": "8711c28af21f5097459e9d27723f615ed4a8264bc907d9a547c44a9babaff636",
+      "old_gradient_sha256": "ae056776c0e576c265799dbc1e007c4592319d9c8e674a97d2e0a647ea62fbf7",
+      "original_bank": {
+        "run": 47106720222,
+        "archive": 15720939329,
+        "member": "G5_corrected/block556_part0.npz",
+        "sha256": "36ee46a7d84f41e23bb9509bcf2fd270d1983f7e491510ead0ab066786889c22",
+        "bank_sha256": "d6b1d5dc1eaa9c55a3d0a5e85ac8a717f2ac19d853022cf2b3bec6b17dc68b51",
+        "source_contract": "4a8f3c01f1494133a2db4d72ffd5e2e2c0b62514f9af326cf2c9465c23bf445a",
+        "x_sha256": "8711c28af21f5097459e9d27723f615ed4a8264bc907d9a547c44a9babaff636",
+        "g_sha256": "ae056776c0e576c265799dbc1e007c4592319d9c8e674a97d2e0a647ea62fbf7",
+        "row": 5,
+        "blocks": 556,
+        "energies_J": [
+          0.001512037861983213,
+          0.04399546498851586
+        ]
+      },
+      "canonical_gradient_at_original_field_sha256": "1b5012ea55a29299a88aaf163f49e0115d9ecac597e5a2566929d7329b9d4dd1",
+      "joined_gradient_sha256": "3a15d815b756eadc19104b0540e70c087807cdfe8d6eb050c9660ddb4945ff6a",
+      "actual_full_cartesian_new_directions": 24,
+      "canonical_dictionary_work_witnesses": 15,
+      "same_x_work": 1.0411223626552373,
+      "constraint_and_strain_observables": {
+        "total_J": 0.045507502850499204,
+        "membrane_J": 0.0015120378619832133,
+        "bending_J": 0.04399546498851599,
+        "quadrature_mid_abs": 0.0009485417480968026,
+        "quadrature_exterior_abs": 0.005016449833580944,
+        "quadrature_interior_abs": 0.00490883662512221,
+        "maximum_surface_abs": 0.005016449833580944,
+        "min_area_ratio": 0.9992739100291563
+      }
+    },
+    "2": {
+      "source_contract": "c28a8bc8f382c1c6f5da34f2f8dce9adb9559ffdc89753ddabcd946c6e7a140f",
+      "field_sha256": "56736b011484bc7a44d9287e73d1ae179b8507dd8fe5c918683e54fc6729a064",
+      "old_gradient_sha256": "31acd82321df16d10ae89937449e73c9f38828ff7a5e91f492f6fb9a2ebed619",
+      "original_bank": {
+        "run": 47114020726,
+        "archive": 15734473401,
+        "member": "G5_corrected/block556_part0.npz",
+        "sha256": "a506b406e6e882c4f87e6c734e1b4a644ea3579bcb6474570ca38b0ad5179f55",
+        "bank_sha256": "926e054a0608b953342043dccd3c35cc897cc908fd2c0e00a9c9d029e4508696",
+        "source_contract": "4b1a5506f4ee34d08758b660e4db639210d2fdf19062d8332024741f932e4987",
+        "x_sha256": "56736b011484bc7a44d9287e73d1ae179b8507dd8fe5c918683e54fc6729a064",
+        "g_sha256": "31acd82321df16d10ae89937449e73c9f38828ff7a5e91f492f6fb9a2ebed619",
+        "row": 9,
+        "blocks": 556,
+        "energies_J": [
+          0.0014330101076516922,
+          0.04205202607256962
+        ]
+      },
+      "canonical_gradient_at_original_field_sha256": "3dd0dccc0e76ad1dd2d2f1b4dc3f27528ce74cdea5f26abc968dd4967b79664a",
+      "joined_gradient_sha256": "e521c64f966b294f3770de63df4c4cfe445700abffa36a5c74e570d094e3ffce",
+      "actual_full_cartesian_new_directions": 24,
+      "canonical_dictionary_work_witnesses": 15,
+      "same_x_work": 1.1128983314760292,
+      "constraint_and_strain_observables": {
+        "total_J": 0.043485036180221384,
+        "membrane_J": 0.001433010107651693,
+        "bending_J": 0.04205202607256969,
+        "quadrature_mid_abs": 0.0009639338097091614,
+        "quadrature_exterior_abs": 0.004955690615708865,
+        "quadrature_interior_abs": 0.004826779135871207,
+        "maximum_surface_abs": 0.004955690615708865,
+        "min_area_ratio": 0.9992911764723839
+      }
+    },
+    "3": {
+      "source_contract": "c28a8bc8f382c1c6f5da34f2f8dce9adb9559ffdc89753ddabcd946c6e7a140f",
+      "field_sha256": "d80fe15d4be2839faeda2ce70e560e6159df77da15b2456a04bb7f1d651eab33",
+      "old_gradient_sha256": "099cb892119e5db0700548cffcb3f0b3bdafb49cde17f725004560d64c19080e",
+      "original_bank": {
+        "run": 47114020726,
+        "archive": 15734473401,
+        "member": "G5_corrected/block556_part0.npz",
+        "sha256": "a506b406e6e882c4f87e6c734e1b4a644ea3579bcb6474570ca38b0ad5179f55",
+        "bank_sha256": "926e054a0608b953342043dccd3c35cc897cc908fd2c0e00a9c9d029e4508696",
+        "source_contract": "4b1a5506f4ee34d08758b660e4db639210d2fdf19062d8332024741f932e4987",
+        "x_sha256": "d80fe15d4be2839faeda2ce70e560e6159df77da15b2456a04bb7f1d651eab33",
+        "g_sha256": "099cb892119e5db0700548cffcb3f0b3bdafb49cde17f725004560d64c19080e",
+        "row": 23,
+        "blocks": 556,
+        "energies_J": [
+          0.001366526042197887,
+          0.04031849234711956
+        ]
+      },
+      "canonical_gradient_at_original_field_sha256": "b784d9607ff6cc49cde3a058a9c95b1706d10dce2dc085a39563bf3007d28518",
+      "joined_gradient_sha256": "22994b9d35f9177fb273c834b83dcff3903c07b40adce999403b11d9547dcd25",
+      "actual_full_cartesian_new_directions": 24,
+      "canonical_dictionary_work_witnesses": 15,
+      "same_x_work": 1.1793992880052655,
+      "constraint_and_strain_observables": {
+        "total_J": 0.041685018389317534,
+        "membrane_J": 0.001366526042197889,
+        "bending_J": 0.04031849234711964,
+        "quadrature_mid_abs": 0.0009657996504037091,
+        "quadrature_exterior_abs": 0.004900154879658035,
+        "quadrature_interior_abs": 0.004749221744119953,
+        "maximum_surface_abs": 0.004900154879658035,
+        "min_area_ratio": 0.999307245277513
+      }
+    },
+    "4": {
+      "source_contract": "c28a8bc8f382c1c6f5da34f2f8dce9adb9559ffdc89753ddabcd946c6e7a140f",
+      "field_sha256": "4744fba698732da800c7649660f1f9a4a452fbbefe02717d5d04e6e6046d0430",
+      "old_gradient_sha256": "3481f96fdaade5385c8a3ad2efa687167b7f789818094ab217e99d5aa9f8a760",
+      "original_bank": {
+        "run": 47114020726,
+        "archive": 15734473401,
+        "member": "G5_corrected/block556_part0.npz",
+        "sha256": "a506b406e6e882c4f87e6c734e1b4a644ea3579bcb6474570ca38b0ad5179f55",
+        "bank_sha256": "926e054a0608b953342043dccd3c35cc897cc908fd2c0e00a9c9d029e4508696",
+        "source_contract": "4b1a5506f4ee34d08758b660e4db639210d2fdf19062d8332024741f932e4987",
+        "x_sha256": "4744fba698732da800c7649660f1f9a4a452fbbefe02717d5d04e6e6046d0430",
+        "g_sha256": "3481f96fdaade5385c8a3ad2efa687167b7f789818094ab217e99d5aa9f8a760",
+        "row": 5,
+        "blocks": 556,
+        "energies_J": [
+          0.001310411223504906,
+          0.03878676570798616
+        ]
+      },
+      "canonical_gradient_at_original_field_sha256": "365c8bd31fce1093868ee31718b2d47b92bf316218b75310e73ab5c9c007d938",
+      "joined_gradient_sha256": "64958d3a833d75d4352d6a9d43aad5a990bbc0488a98d94c98edb9a94ea78859",
+      "actual_full_cartesian_new_directions": 24,
+      "canonical_dictionary_work_witnesses": 15,
+      "same_x_work": 1.2415592946928573,
+      "constraint_and_strain_observables": {
+        "total_J": 0.0400971769314911,
+        "membrane_J": 0.0013104112235049073,
+        "bending_J": 0.03878676570798619,
+        "quadrature_mid_abs": 0.0009567681403590474,
+        "quadrature_exterior_abs": 0.004850253182685483,
+        "quadrature_interior_abs": 0.004676525213759304,
+        "maximum_surface_abs": 0.004850253182685483,
+        "min_area_ratio": 0.9993216029159687
+      }
+    },
+    "5": {
+      "source_contract": "c28a8bc8f382c1c6f5da34f2f8dce9adb9559ffdc89753ddabcd946c6e7a140f",
+      "field_sha256": "b293ff289c807158490d3944dc9b36dbf000cfee570f904cb3ce1d32f2e2e752",
+      "old_gradient_sha256": "2ae45bda19fe3745a77f3abce69c587abcec77911909c6d58172b787da782b13",
+      "original_bank": {
+        "run": 47114020726,
+        "archive": 15734473401,
+        "member": "G5_corrected/block556_part0.npz",
+        "sha256": "a506b406e6e882c4f87e6c734e1b4a644ea3579bcb6474570ca38b0ad5179f55",
+        "bank_sha256": "926e054a0608b953342043dccd3c35cc897cc908fd2c0e00a9c9d029e4508696",
+        "source_contract": "4b1a5506f4ee34d08758b660e4db639210d2fdf19062d8332024741f932e4987",
+        "x_sha256": "b293ff289c807158490d3944dc9b36dbf000cfee570f904cb3ce1d32f2e2e752",
+        "g_sha256": "2ae45bda19fe3745a77f3abce69c587abcec77911909c6d58172b787da782b13",
+        "row": 17,
+        "blocks": 556,
+        "energies_J": [
+          0.0012633707350630863,
+          0.0374492822546426
+        ]
+      },
+      "canonical_gradient_at_original_field_sha256": "7adf1f23e3ccfd9178faa0659e4d0cfa2a0c001b0d62bb5320fc702970c68d0c",
+      "joined_gradient_sha256": "57fd115ecbfd4d2e39a061cbc47844aa17072fe1f190e8f8fd01f6ed05878a29",
+      "actual_full_cartesian_new_directions": 24,
+      "canonical_dictionary_work_witnesses": 15,
+      "same_x_work": 1.300099141814527,
+      "constraint_and_strain_observables": {
+        "total_J": 0.0387126529897057,
+        "membrane_J": 0.0012633707350630874,
+        "bending_J": 0.03744928225464261,
+        "quadrature_mid_abs": 0.0009392402389103402,
+        "quadrature_exterior_abs": 0.004806327320037408,
+        "quadrature_interior_abs": 0.004608971905579297,
+        "maximum_surface_abs": 0.004806327320037408,
+        "min_area_ratio": 0.9993340399050312
+      }
+    },
+    "6": {
+      "source_contract": "c28a8bc8f382c1c6f5da34f2f8dce9adb9559ffdc89753ddabcd946c6e7a140f",
+      "field_sha256": "1b26f0cbc607468b0acdd485a83298d991ef1eefddeb960bd1e8607f479154a5",
+      "old_gradient_sha256": "86c80b19a10babde1733b1b90b163af9d17150db8f13e38b3a2b896599f3faf5",
+      "original_bank": {
+        "run": 47114020726,
+        "archive": 15734473401,
+        "member": "G5_corrected/block556_part0.npz",
+        "sha256": "a506b406e6e882c4f87e6c734e1b4a644ea3579bcb6474570ca38b0ad5179f55",
+        "bank_sha256": "926e054a0608b953342043dccd3c35cc897cc908fd2c0e00a9c9d029e4508696",
+        "source_contract": "4b1a5506f4ee34d08758b660e4db639210d2fdf19062d8332024741f932e4987",
+        "x_sha256": "1b26f0cbc607468b0acdd485a83298d991ef1eefddeb960bd1e8607f479154a5",
+        "g_sha256": "86c80b19a10babde1733b1b90b163af9d17150db8f13e38b3a2b896599f3faf5",
+        "row": 1,
+        "blocks": 556,
+        "energies_J": [
+          0.0012245638665387573,
+          0.03629906677971885
+        ]
+      },
+      "canonical_gradient_at_original_field_sha256": "10a5eb10f6a169562f4eafe3ec8f384eccb82d8e7903fed419cd0fe24398df3b",
+      "joined_gradient_sha256": "6e1d31d5f4d590a0ba495b6a0bd059fe9f8498ee05921683da39a3f4f32152d9",
+      "actual_full_cartesian_new_directions": 24,
+      "canonical_dictionary_work_witnesses": 15,
+      "same_x_work": 1.355567357439871,
+      "constraint_and_strain_observables": {
+        "total_J": 0.03752363064625775,
+        "membrane_J": 0.0012245638665387567,
+        "bending_J": 0.036299066779718996,
+        "quadrature_mid_abs": 0.0009153488231728099,
+        "quadrature_exterior_abs": 0.004768643786995207,
+        "quadrature_interior_abs": 0.004546674703502276,
+        "maximum_surface_abs": 0.004768643786995207,
+        "min_area_ratio": 0.9993444484162467
+      }
+    },
+    "7": {
+      "source_contract": "c28a8bc8f382c1c6f5da34f2f8dce9adb9559ffdc89753ddabcd946c6e7a140f",
+      "field_sha256": "e79eada0968be4cdf8d2121d8e2724460f93c3fc1c3f16d9857557b0e06ebf04",
+      "old_gradient_sha256": "72c26dd0133d16e3b597bf9c3b631dcd805c9687f4a17f9c6622093f3223ef5d",
+      "original_bank": {
+        "run": 47114020726,
+        "archive": 15734473401,
+        "member": "G5_corrected/block556_part0.npz",
+        "sha256": "a506b406e6e882c4f87e6c734e1b4a644ea3579bcb6474570ca38b0ad5179f55",
+        "bank_sha256": "926e054a0608b953342043dccd3c35cc897cc908fd2c0e00a9c9d029e4508696",
+        "source_contract": "4b1a5506f4ee34d08758b660e4db639210d2fdf19062d8332024741f932e4987",
+        "x_sha256": "e79eada0968be4cdf8d2121d8e2724460f93c3fc1c3f16d9857557b0e06ebf04",
+        "g_sha256": "72c26dd0133d16e3b597bf9c3b631dcd805c9687f4a17f9c6622093f3223ef5d",
+        "row": 26,
+        "blocks": 556,
+        "energies_J": [
+          0.0011933723393143048,
+          0.035329723730633866
+        ]
+      },
+      "canonical_gradient_at_original_field_sha256": "7a1db3d261a793d72341d07220742dfe437fa8a5c193ae47999da790845b374d",
+      "joined_gradient_sha256": "3a945ccd5e9e185ea0b96873d273cc64c000b33bad45d25c30859a233395a9de",
+      "actual_full_cartesian_new_directions": 24,
+      "canonical_dictionary_work_witnesses": 15,
+      "same_x_work": 1.4083754417490928,
+      "constraint_and_strain_observables": {
+        "total_J": 0.03652309606994822,
+        "membrane_J": 0.0011933723393143024,
+        "bending_J": 0.035329723730633915,
+        "quadrature_mid_abs": 0.0008878660947664576,
+        "quadrature_exterior_abs": 0.0047373985213066995,
+        "quadrature_interior_abs": 0.0044896680246872215,
+        "maximum_surface_abs": 0.0047373985213066995,
+        "min_area_ratio": 0.999352827276605
+      }
+    },
+    "8": {
+      "source_contract": "c28a8bc8f382c1c6f5da34f2f8dce9adb9559ffdc89753ddabcd946c6e7a140f",
+      "field_sha256": "78e7f2961d9603dbcb63d9cd93054f630c6c12efaed5b7ae9b452a2d84e2868e",
+      "old_gradient_sha256": "e4fa67a9526fa981f39882444fe5167a3d8e971762fef6edd717e47db6273aca",
+      "original_bank": {
+        "run": 47114020726,
+        "archive": 15734473401,
+        "member": "G5_corrected/block556_part0.npz",
+        "sha256": "a506b406e6e882c4f87e6c734e1b4a644ea3579bcb6474570ca38b0ad5179f55",
+        "bank_sha256": "926e054a0608b953342043dccd3c35cc897cc908fd2c0e00a9c9d029e4508696",
+        "source_contract": "4b1a5506f4ee34d08758b660e4db639210d2fdf19062d8332024741f932e4987",
+        "x_sha256": "78e7f2961d9603dbcb63d9cd93054f630c6c12efaed5b7ae9b452a2d84e2868e",
+        "g_sha256": "e4fa67a9526fa981f39882444fe5167a3d8e971762fef6edd717e47db6273aca",
+        "row": 13,
+        "blocks": 556,
+        "energies_J": [
+          0.0011692739246979894,
+          0.03453541073770006
+        ]
+      },
+      "canonical_gradient_at_original_field_sha256": "76dc6bb37136825bcc4953e97ed317c48a9288fa1a7e6a4406b736549cab2ef3",
+      "joined_gradient_sha256": "66305f230814eb535a2955f08da31df78971ee3c01136bee7b00df8a3b3a2250",
+      "actual_full_cartesian_new_directions": 24,
+      "canonical_dictionary_work_witnesses": 15,
+      "same_x_work": 1.4588472564608648,
+      "constraint_and_strain_observables": {
+        "total_J": 0.03570468466239805,
+        "membrane_J": 0.0011692739246979857,
+        "bending_J": 0.03453541073770006,
+        "quadrature_mid_abs": 0.0008613065976027169,
+        "quadrature_exterior_abs": 0.004712699057400091,
+        "quadrature_interior_abs": 0.0044379489776252045,
+        "maximum_surface_abs": 0.004712699057400091,
+        "min_area_ratio": 0.9993592664330022
+      }
+    },
+    "9": {
+      "source_contract": "c28a8bc8f382c1c6f5da34f2f8dce9adb9559ffdc89753ddabcd946c6e7a140f",
+      "field_sha256": "5f342763f4c351f03e62b67e4c4fb6703f006302e7a52acff48bab58ed88942c",
+      "old_gradient_sha256": "3d591a9eaee7f7d451040e88e2e7699c7637f11e2398adcbf1e989fd0e7fde08",
+      "original_bank": {
+        "run": 47114020726,
+        "archive": 15734473401,
+        "member": "G5_corrected/block556_part0.npz",
+        "sha256": "a506b406e6e882c4f87e6c734e1b4a644ea3579bcb6474570ca38b0ad5179f55",
+        "bank_sha256": "926e054a0608b953342043dccd3c35cc897cc908fd2c0e00a9c9d029e4508696",
+        "source_contract": "4b1a5506f4ee34d08758b660e4db639210d2fdf19062d8332024741f932e4987",
+        "x_sha256": "5f342763f4c351f03e62b67e4c4fb6703f006302e7a52acff48bab58ed88942c",
+        "g_sha256": "3d591a9eaee7f7d451040e88e2e7699c7637f11e2398adcbf1e989fd0e7fde08",
+        "row": 11,
+        "blocks": 556,
+        "energies_J": [
+          0.00115178449170407,
+          0.03391080015835263
+        ]
+      },
+      "canonical_gradient_at_original_field_sha256": "991eb03be40eaac4659b5c6c041ffe64245337bfc578ce310fb3b4f28326bff6",
+      "joined_gradient_sha256": "6e71c685e401323178148e84f386595f531e7a48e5c639da0b27232d5c33ce04",
+      "actual_full_cartesian_new_directions": 24,
+      "canonical_dictionary_work_witnesses": 15,
+      "same_x_work": 1.5072404393166556,
+      "constraint_and_strain_observables": {
+        "total_J": 0.035062584650056614,
+        "membrane_J": 0.0011517844917040697,
+        "bending_J": 0.033910800158352544,
+        "quadrature_mid_abs": 0.0008334017030784369,
+        "quadrature_exterior_abs": 0.004694576628350168,
+        "quadrature_interior_abs": 0.004391475010120242,
+        "maximum_surface_abs": 0.004694576628350168,
+        "min_area_ratio": 0.9993639166293481
+      }
+    },
+    "10": {
+      "source_contract": "c28a8bc8f382c1c6f5da34f2f8dce9adb9559ffdc89753ddabcd946c6e7a140f",
+      "field_sha256": "7f006474594e3f09982afcbd58328b94ae95fe636a28049c665511150910f31d",
+      "old_gradient_sha256": "6e0c4eac4b41786c794c4feeeab98e545a05978d0f897fbd9145f034c27c911a",
+      "original_bank": {
+        "run": 47114020726,
+        "archive": 15734473401,
+        "member": "G5_corrected/block556_part0.npz",
+        "sha256": "a506b406e6e882c4f87e6c734e1b4a644ea3579bcb6474570ca38b0ad5179f55",
+        "bank_sha256": "926e054a0608b953342043dccd3c35cc897cc908fd2c0e00a9c9d029e4508696",
+        "source_contract": "4b1a5506f4ee34d08758b660e4db639210d2fdf19062d8332024741f932e4987",
+        "x_sha256": "7f006474594e3f09982afcbd58328b94ae95fe636a28049c665511150910f31d",
+        "g_sha256": "6e0c4eac4b41786c794c4feeeab98e545a05978d0f897fbd9145f034c27c911a",
+        "row": 14,
+        "blocks": 556,
+        "energies_J": [
+          0.0011404357086081947,
+          0.03345103924865141
+        ]
+      },
+      "canonical_gradient_at_original_field_sha256": "8f4ca8b27ded630e25f8d8deea204216c7788e568c9a800c97af75e15909f093",
+      "joined_gradient_sha256": "48f0b3c65f9d116b22b04ce4878f938bb39972debc054e96460b1626d0feb674",
+      "actual_full_cartesian_new_directions": 24,
+      "canonical_dictionary_work_witnesses": 15,
+      "same_x_work": 1.5537606113863234,
+      "constraint_and_strain_observables": {
+        "total_J": 0.03459147495725968,
+        "membrane_J": 0.0011404357086081949,
+        "bending_J": 0.03345103924865148,
+        "quadrature_mid_abs": 0.0008179976826624608,
+        "quadrature_exterior_abs": 0.004682984429713587,
+        "quadrature_interior_abs": 0.004350173240064303,
+        "maximum_surface_abs": 0.004682984429713587,
+        "min_area_ratio": 0.9993669780882545
+      }
+    },
+    "11": {
+      "source_contract": "c28a8bc8f382c1c6f5da34f2f8dce9adb9559ffdc89753ddabcd946c6e7a140f",
+      "field_sha256": "5e68c263d2a7637a212e34884174a9969af496f80694eb39c0307636e6decae5",
+      "old_gradient_sha256": "5925c5f68a3216366b976e724bda91d2c65910ec13ef314b1b76bfd0ef060932",
+      "original_bank": {
+        "run": 47114020726,
+        "archive": 15734473401,
+        "member": "G5_corrected/block556_part0.npz",
+        "sha256": "a506b406e6e882c4f87e6c734e1b4a644ea3579bcb6474570ca38b0ad5179f55",
+        "bank_sha256": "926e054a0608b953342043dccd3c35cc897cc908fd2c0e00a9c9d029e4508696",
+        "source_contract": "4b1a5506f4ee34d08758b660e4db639210d2fdf19062d8332024741f932e4987",
+        "x_sha256": "5e68c263d2a7637a212e34884174a9969af496f80694eb39c0307636e6decae5",
+        "g_sha256": "5925c5f68a3216366b976e724bda91d2c65910ec13ef314b1b76bfd0ef060932",
+        "row": 10,
+        "blocks": 556,
+        "energies_J": [
+          0.001134775494099361,
+          0.03315170724699923
+        ]
+      },
+      "canonical_gradient_at_original_field_sha256": "39c3b5a4b19eee635c5bf6c8b18ee36c99c941c93f81c76ba650f77de50a22b2",
+      "joined_gradient_sha256": "4fefda830a242fa29ba7c7ffc23db07e63b1d927d29ec7e7e1fda033c0bece9d",
+      "actual_full_cartesian_new_directions": 24,
+      "canonical_dictionary_work_witnesses": 15,
+      "same_x_work": 1.5985901084400633,
+      "constraint_and_strain_observables": {
+        "total_J": 0.03428648274109866,
+        "membrane_J": 0.001134775494099359,
+        "bending_J": 0.033151707246999305,
+        "quadrature_mid_abs": 0.0008244114528640999,
+        "quadrature_exterior_abs": 0.004677811814091654,
+        "quadrature_interior_abs": 0.004325036395792015,
+        "maximum_surface_abs": 0.004677811814091654,
+        "min_area_ratio": 0.999368673218677
+      }
+    },
+    "13": {
+      "source_contract": "c28a8bc8f382c1c6f5da34f2f8dce9adb9559ffdc89753ddabcd946c6e7a140f",
+      "field_sha256": "9e074f6b00e8c80c76b8cf6b5395c751c075ef9888c28577311d46f9aefa9d5c",
+      "old_gradient_sha256": "9b6d55dca322db8e16882baab67f2eeac07f69f2a71e5faa80c1e3eaf8d73c3a",
+      "original_bank": {
+        "run": 47106720222,
+        "archive": 15726146314,
+        "member": "G5_corrected/block556_part0.npz",
+        "sha256": "c624f611e8a48b6733d72e89a5f83c2457d0e01942514c393211a4556554f6e2",
+        "bank_sha256": "164722000fb38b879c67a1a7ad21a65418aaac215dd8aecc1a2f0453a4ef015f",
+        "source_contract": "a5b2e50404c59d4acc9181abfdae32d061611fa021edddb615f6b678453b7c75",
+        "x_sha256": "9e074f6b00e8c80c76b8cf6b5395c751c075ef9888c28577311d46f9aefa9d5c",
+        "g_sha256": "9b6d55dca322db8e16882baab67f2eeac07f69f2a71e5faa80c1e3eaf8d73c3a",
+        "row": 6,
+        "blocks": 556,
+        "energies_J": [
+          0.0011388178272745142,
+          0.033018597642852726
+        ]
+      },
+      "canonical_gradient_at_original_field_sha256": "aed1a32dfc302b74ce73f340f88acb5cec39fab31a439002ee9afc95e4df9b21",
+      "joined_gradient_sha256": "9c8b01611fc28f4d253585bfa22056520cc570d80c934bcab98378fb93fefbf5",
+      "actual_full_cartesian_new_directions": 24,
+      "canonical_dictionary_work_witnesses": 15,
+      "same_x_work": 1.6837739148930566,
+      "constraint_and_strain_observables": {
+        "total_J": 0.03415741547012731,
+        "membrane_J": 0.0011388178272745129,
+        "bending_J": 0.033018597642852796,
+        "quadrature_mid_abs": 0.0008343301490474177,
+        "quadrature_exterior_abs": 0.004686786487909202,
+        "quadrature_interior_abs": 0.004293926921991887,
+        "maximum_surface_abs": 0.004686786487909202,
+        "min_area_ratio": 0.9993684024788344
+      }
+    },
+    "14": {
+      "source_contract": "c28a8bc8f382c1c6f5da34f2f8dce9adb9559ffdc89753ddabcd946c6e7a140f",
+      "field_sha256": "648fc30d106c5ae0ccb421e40541cd6d2d9f6c603ab1ca6f95ebe00f73112448",
+      "old_gradient_sha256": "680cc18f5099a485ed306afea0e61de29707a54fe80f879ea0a1d2953160c874",
+      "original_bank": {
+        "run": 47125504537,
+        "archive": 15739233000,
+        "member": "G5_corrected/block556_part0.npz",
+        "sha256": "73ea4f73e3710f0bd914b7de8d0c222b93fff593924d35f4dc4014eb9029aeb3",
+        "bank_sha256": "e07cbcaf4b6af0b30ebc6ad00e9682e451e366ace8ecfe35ba2102236fad747d",
+        "source_contract": "e2e55049f60bc7490966dd3e0291ef487f378395d05a8d671d98ed13d566ff72",
+        "x_sha256": "648fc30d106c5ae0ccb421e40541cd6d2d9f6c603ab1ca6f95ebe00f73112448",
+        "g_sha256": "680cc18f5099a485ed306afea0e61de29707a54fe80f879ea0a1d2953160c874",
+        "row": 6,
+        "blocks": 556,
+        "energies_J": [
+          0.0011477517929385501,
+          0.03317782365622952
+        ]
+      },
+      "canonical_gradient_at_original_field_sha256": "a75a365d2e71162a8193a8bceab84ee3e2651734dbc1b664cebe0d8c41346113",
+      "joined_gradient_sha256": "c706dfb3a8079b71cebf7b4cd12e0a05d630df40d3cb326a1124fb6286777913",
+      "actual_full_cartesian_new_directions": 24,
+      "canonical_dictionary_work_witnesses": 15,
+      "same_x_work": 1.7243940991508673,
+      "constraint_and_strain_observables": {
+        "total_J": 0.034325575449167985,
+        "membrane_J": 0.001147751792938551,
+        "bending_J": 0.033177823656229434,
+        "quadrature_mid_abs": 0.0008412454383821717,
+        "quadrature_exterior_abs": 0.004714270592666092,
+        "quadrature_interior_abs": 0.00428442346553755,
+        "maximum_surface_abs": 0.004714270592666092,
+        "min_area_ratio": 0.9993653735985312
+      }
+    },
+    "15": {
+      "source_contract": "c28a8bc8f382c1c6f5da34f2f8dce9adb9559ffdc89753ddabcd946c6e7a140f",
+      "field_sha256": "264402b064e07dca4d55319fae032838836e01573694dd948cae5ac4eb333768",
+      "old_gradient_sha256": "9b425dde5cd7291f20bd0709c54c57b5933f380d0f138499925014ca26460c86",
+      "original_bank": {
+        "run": 47125504537,
+        "archive": 15739233000,
+        "member": "G5_corrected/block556_part0.npz",
+        "sha256": "73ea4f73e3710f0bd914b7de8d0c222b93fff593924d35f4dc4014eb9029aeb3",
+        "bank_sha256": "e07cbcaf4b6af0b30ebc6ad00e9682e451e366ace8ecfe35ba2102236fad747d",
+        "source_contract": "e2e55049f60bc7490966dd3e0291ef487f378395d05a8d671d98ed13d566ff72",
+        "x_sha256": "264402b064e07dca4d55319fae032838836e01573694dd948cae5ac4eb333768",
+        "g_sha256": "9b425dde5cd7291f20bd0709c54c57b5933f380d0f138499925014ca26460c86",
+        "row": 0,
+        "blocks": 556,
+        "energies_J": [
+          0.0011608428890818472,
+          0.03348343592769387
+        ]
+      },
+      "canonical_gradient_at_original_field_sha256": "9814a445bef084125be8f257fcd1f4a470cb488059cf627d1ca72e7d3e40aba9",
+      "joined_gradient_sha256": "32d6d30cf4413f7b468af9165df7b24501626493e3948f4db20bf7354f26b1c8",
+      "actual_full_cartesian_new_directions": 24,
+      "canonical_dictionary_work_witnesses": 15,
+      "same_x_work": 1.763859820933534,
+      "constraint_and_strain_observables": {
+        "total_J": 0.034644278816775786,
+        "membrane_J": 0.0011608428890818496,
+        "bending_J": 0.033483435927693934,
+        "quadrature_mid_abs": 0.0008497119833389382,
+        "quadrature_exterior_abs": 0.0047468928262143295,
+        "quadrature_interior_abs": 0.004278738652144453,
+        "maximum_surface_abs": 0.0047468928262143295,
+        "min_area_ratio": 0.9993615810805434
+      }
+    },
+    "16": {
+      "source_contract": "c28a8bc8f382c1c6f5da34f2f8dce9adb9559ffdc89753ddabcd946c6e7a140f",
+      "field_sha256": "d390d2347d457378366d5c1551eea1960a136d0fc1a2b559ec1ce8242e437789",
+      "old_gradient_sha256": "112d232f297950987b24a6271aaa515548b285af446bcc1a342f31e893cb262a",
+      "original_bank": {
+        "run": 47125504537,
+        "archive": 15739233000,
+        "member": "G5_corrected/block556_part0.npz",
+        "sha256": "73ea4f73e3710f0bd914b7de8d0c222b93fff593924d35f4dc4014eb9029aeb3",
+        "bank_sha256": "e07cbcaf4b6af0b30ebc6ad00e9682e451e366ace8ecfe35ba2102236fad747d",
+        "source_contract": "e2e55049f60bc7490966dd3e0291ef487f378395d05a8d671d98ed13d566ff72",
+        "x_sha256": "d390d2347d457378366d5c1551eea1960a136d0fc1a2b559ec1ce8242e437789",
+        "g_sha256": "112d232f297950987b24a6271aaa515548b285af446bcc1a342f31e893cb262a",
+        "row": 18,
+        "blocks": 556,
+        "energies_J": [
+          0.0011778077937589053,
+          0.033932691744223434
+        ]
+      },
+      "canonical_gradient_at_original_field_sha256": "f787631b2717d2461d5b09beaa5ffd1c63394d1f4d33dabaac94e9c61310db02",
+      "joined_gradient_sha256": "39d0026665b3145b4967dbede943d0a02bf0292b9b50ce61a5bffb578eb52496",
+      "actual_full_cartesian_new_directions": 24,
+      "canonical_dictionary_work_witnesses": 15,
+      "same_x_work": 1.8022820011714265,
+      "constraint_and_strain_observables": {
+        "total_J": 0.03511049953798233,
+        "membrane_J": 0.001177807793758904,
+        "bending_J": 0.03393269174422343,
+        "quadrature_mid_abs": 0.0008623956540075489,
+        "quadrature_exterior_abs": 0.0047843781007000175,
+        "quadrature_interior_abs": 0.0042911218266212334,
+        "maximum_surface_abs": 0.0047843781007000175,
+        "min_area_ratio": 0.9993572568140077
+      }
+    },
+    "17": {
+      "source_contract": "c28a8bc8f382c1c6f5da34f2f8dce9adb9559ffdc89753ddabcd946c6e7a140f",
+      "field_sha256": "86bffcba573a2e11a3415f03428c385122f85d273f95858588434e5c7efd5e43",
+      "old_gradient_sha256": "74867470fae46d8382f44ea772e67ee5ef501b86369a69b57354ebbadf297ff1",
+      "original_bank": {
+        "run": 47125504537,
+        "archive": 15739233000,
+        "member": "G5_corrected/block556_part0.npz",
+        "sha256": "73ea4f73e3710f0bd914b7de8d0c222b93fff593924d35f4dc4014eb9029aeb3",
+        "bank_sha256": "e07cbcaf4b6af0b30ebc6ad00e9682e451e366ace8ecfe35ba2102236fad747d",
+        "source_contract": "e2e55049f60bc7490966dd3e0291ef487f378395d05a8d671d98ed13d566ff72",
+        "x_sha256": "86bffcba573a2e11a3415f03428c385122f85d273f95858588434e5c7efd5e43",
+        "g_sha256": "74867470fae46d8382f44ea772e67ee5ef501b86369a69b57354ebbadf297ff1",
+        "row": 12,
+        "blocks": 556,
+        "energies_J": [
+          0.0011984035646743652,
+          0.03452311683916599
+        ]
+      },
+      "canonical_gradient_at_original_field_sha256": "9eb4af9600c7b0d1ead2f9d818c9acfb58f25800ef1cf172382ee816132c3067",
+      "joined_gradient_sha256": "82dea855711eeb96623d708ce62ea8f704ec0954207a4de002c994c84161f349",
+      "actual_full_cartesian_new_directions": 24,
+      "canonical_dictionary_work_witnesses": 15,
+      "same_x_work": 1.8397652106125122,
+      "constraint_and_strain_observables": {
+        "total_J": 0.03572152040384036,
+        "membrane_J": 0.0011984035646743693,
+        "bending_J": 0.034523116839165986,
+        "quadrature_mid_abs": 0.0008783036138318421,
+        "quadrature_exterior_abs": 0.004826442747430564,
+        "quadrature_interior_abs": 0.004309845260275579,
+        "maximum_surface_abs": 0.004826442747430564,
+        "min_area_ratio": 0.9993525922312844
+      }
+    },
+    "18": {
+      "source_contract": "c28a8bc8f382c1c6f5da34f2f8dce9adb9559ffdc89753ddabcd946c6e7a140f",
+      "field_sha256": "83a5877e8757c36fc182f42498f2191deda75f4b31ab21657a18d73b9bec96f2",
+      "old_gradient_sha256": "3e79f480540e2ae83d90b2338fd94951813410ae37ded9941f2916d1ad3c8567",
+      "original_bank": {
+        "run": 47125504537,
+        "archive": 15739233000,
+        "member": "G5_corrected/block556_part0.npz",
+        "sha256": "73ea4f73e3710f0bd914b7de8d0c222b93fff593924d35f4dc4014eb9029aeb3",
+        "bank_sha256": "e07cbcaf4b6af0b30ebc6ad00e9682e451e366ace8ecfe35ba2102236fad747d",
+        "source_contract": "e2e55049f60bc7490966dd3e0291ef487f378395d05a8d671d98ed13d566ff72",
+        "x_sha256": "83a5877e8757c36fc182f42498f2191deda75f4b31ab21657a18d73b9bec96f2",
+        "g_sha256": "3e79f480540e2ae83d90b2338fd94951813410ae37ded9941f2916d1ad3c8567",
+        "row": 9,
+        "blocks": 556,
+        "energies_J": [
+          0.001222431387900813,
+          0.035252485362596585
+        ]
+      },
+      "canonical_gradient_at_original_field_sha256": "ae148a815989db9c666b89a9d86b8f985f1d3c41523212ecda76507a774a2386",
+      "joined_gradient_sha256": "a7b2aa9808eace3cb4b500e8e501b9357942a7d52754d43040e08b54094dff09",
+      "actual_full_cartesian_new_directions": 24,
+      "canonical_dictionary_work_witnesses": 15,
+      "same_x_work": 1.8764058834578012,
+      "constraint_and_strain_observables": {
+        "total_J": 0.036474916750497445,
+        "membrane_J": 0.0012224313879008126,
+        "bending_J": 0.03525248536259663,
+        "quadrature_mid_abs": 0.0008938435337404473,
+        "quadrature_exterior_abs": 0.00487278867989469,
+        "quadrature_interior_abs": 0.00433190642755377,
+        "maximum_surface_abs": 0.00487278867989469,
+        "min_area_ratio": 0.9993477382455598
+      }
+    },
+    "19": {
+      "source_contract": "c28a8bc8f382c1c6f5da34f2f8dce9adb9559ffdc89753ddabcd946c6e7a140f",
+      "field_sha256": "846a42736eb0ffedc947de5c147fad20460835a0e78fb12f76a4ca4fcbe8091d",
+      "old_gradient_sha256": "a196fcafc38cb71cefebec3f25bd4f8529ed889b1fd06bd54c1ece814a031ac8",
+      "original_bank": {
+        "run": 47125504537,
+        "archive": 15739233000,
+        "member": "G5_corrected/block556_part0.npz",
+        "sha256": "73ea4f73e3710f0bd914b7de8d0c222b93fff593924d35f4dc4014eb9029aeb3",
+        "bank_sha256": "e07cbcaf4b6af0b30ebc6ad00e9682e451e366ace8ecfe35ba2102236fad747d",
+        "source_contract": "e2e55049f60bc7490966dd3e0291ef487f378395d05a8d671d98ed13d566ff72",
+        "x_sha256": "846a42736eb0ffedc947de5c147fad20460835a0e78fb12f76a4ca4fcbe8091d",
+        "g_sha256": "a196fcafc38cb71cefebec3f25bd4f8529ed889b1fd06bd54c1ece814a031ac8",
+        "row": 10,
+        "blocks": 556,
+        "energies_J": [
+          0.0012497325132062817,
+          0.03611880927622664
+        ]
+      },
+      "canonical_gradient_at_original_field_sha256": "aceee6f798d286047e7dc847c36a9e8850960c5544697034c6bc568ddc30c290",
+      "joined_gradient_sha256": "7d473546537ddb934c6118e2dd0e52684ad1a5e40dd9fc474c9edeae3feee019",
+      "actual_full_cartesian_new_directions": 24,
+      "canonical_dictionary_work_witnesses": 15,
+      "same_x_work": 1.9123067842467028,
+      "constraint_and_strain_observables": {
+        "total_J": 0.03736854178943293,
+        "membrane_J": 0.0012497325132062814,
+        "bending_J": 0.03611880927622665,
+        "quadrature_mid_abs": 0.0009107431300413044,
+        "quadrature_exterior_abs": 0.004923109262614242,
+        "quadrature_interior_abs": 0.004357238238987489,
+        "maximum_surface_abs": 0.004923109262614242,
+        "min_area_ratio": 0.9993428007792613
+      }
+    },
+    "20": {
+      "source_contract": "c28a8bc8f382c1c6f5da34f2f8dce9adb9559ffdc89753ddabcd946c6e7a140f",
+      "field_sha256": "9820119f3bbd8794ed0c66f5d2fecc80c0802190a84f098155f78962f993ed12",
+      "old_gradient_sha256": "368dacca5d6832c1358660dd335b597ed6a92c186fbbe53b02e52d063dbe8ed3",
+      "original_bank": {
+        "run": 47125504537,
+        "archive": 15739233000,
+        "member": "G5_corrected/block556_part0.npz",
+        "sha256": "73ea4f73e3710f0bd914b7de8d0c222b93fff593924d35f4dc4014eb9029aeb3",
+        "bank_sha256": "e07cbcaf4b6af0b30ebc6ad00e9682e451e366ace8ecfe35ba2102236fad747d",
+        "source_contract": "e2e55049f60bc7490966dd3e0291ef487f378395d05a8d671d98ed13d566ff72",
+        "x_sha256": "9820119f3bbd8794ed0c66f5d2fecc80c0802190a84f098155f78962f993ed12",
+        "g_sha256": "368dacca5d6832c1358660dd335b597ed6a92c186fbbe53b02e52d063dbe8ed3",
+        "row": 14,
+        "blocks": 556,
+        "energies_J": [
+          0.0012801869289538665,
+          0.03712032666919669
+        ]
+      },
+      "canonical_gradient_at_original_field_sha256": "986297c2d5426caccaee3995ac5020b39a27773343143898918a323094a15333",
+      "joined_gradient_sha256": "ec8d68ff2c55280722a484c27f88f073b318ecf9f2ec786b2da23cd7fd637a50",
+      "actual_full_cartesian_new_directions": 24,
+      "canonical_dictionary_work_witnesses": 15,
+      "same_x_work": 1.9475370990976804,
+      "constraint_and_strain_observables": {
+        "total_J": 0.03840051359815054,
+        "membrane_J": 0.0012801869289538665,
+        "bending_J": 0.03712032666919667,
+        "quadrature_mid_abs": 0.0009265426624326068,
+        "quadrature_exterior_abs": 0.0049770919335327705,
+        "quadrature_interior_abs": 0.004385818237798999,
+        "maximum_surface_abs": 0.0049770919335327705,
+        "min_area_ratio": 0.9993378405269137
+      }
+    },
+    "21": {
+      "source_contract": "c28a8bc8f382c1c6f5da34f2f8dce9adb9559ffdc89753ddabcd946c6e7a140f",
+      "field_sha256": "60bc807c17353586b0cf280c533f9c2bc867514a9b3bbabe06d1438d5ae23c61",
+      "old_gradient_sha256": "f43b4daf73633470ad431e5ac4c6d231d544ff3f76833d32774448fb53911445",
+      "original_bank": {
+        "run": 47125504537,
+        "archive": 15739233000,
+        "member": "G5_corrected/block556_part0.npz",
+        "sha256": "73ea4f73e3710f0bd914b7de8d0c222b93fff593924d35f4dc4014eb9029aeb3",
+        "bank_sha256": "e07cbcaf4b6af0b30ebc6ad00e9682e451e366ace8ecfe35ba2102236fad747d",
+        "source_contract": "e2e55049f60bc7490966dd3e0291ef487f378395d05a8d671d98ed13d566ff72",
+        "x_sha256": "60bc807c17353586b0cf280c533f9c2bc867514a9b3bbabe06d1438d5ae23c61",
+        "g_sha256": "f43b4daf73633470ad431e5ac4c6d231d544ff3f76833d32774448fb53911445",
+        "row": 5,
+        "blocks": 556,
+        "energies_J": [
+          0.0013137087089686004,
+          0.038255495185993645
+        ]
+      },
+      "canonical_gradient_at_original_field_sha256": "007312b8dc44e846dc786d4ac63fcc9e1870461cf1e964ead642596cfe6bcb81",
+      "joined_gradient_sha256": "f2aa4a4dfbf662c5fd54d2242cc18ea01f7f0f370411c50930c6254f595e2cab",
+      "actual_full_cartesian_new_directions": 24,
+      "canonical_dictionary_work_witnesses": 15,
+      "same_x_work": 1.9822049650936093,
+      "constraint_and_strain_observables": {
+        "total_J": 0.03956920389496216,
+        "membrane_J": 0.0013137087089686022,
+        "bending_J": 0.038255495185993554,
+        "quadrature_mid_abs": 0.0009412681604011505,
+        "quadrature_exterior_abs": 0.005034419931268146,
+        "quadrature_interior_abs": 0.004417663799431151,
+        "maximum_surface_abs": 0.005034419931268146,
+        "min_area_ratio": 0.9993328785453491
+      }
+    },
+    "22": {
+      "source_contract": "c28a8bc8f382c1c6f5da34f2f8dce9adb9559ffdc89753ddabcd946c6e7a140f",
+      "field_sha256": "cdfa0fa88a1348a772fe3433b3b6bb6731387d5831f90be7c76e3f6aaee0fd7f",
+      "old_gradient_sha256": "a4e6864c79e6236843ed6ea5e77d78d8386518af42cc153738bde99147dca48c",
+      "original_bank": {
+        "run": 47125504537,
+        "archive": 15739233000,
+        "member": "G5_corrected/block556_part0.npz",
+        "sha256": "73ea4f73e3710f0bd914b7de8d0c222b93fff593924d35f4dc4014eb9029aeb3",
+        "bank_sha256": "e07cbcaf4b6af0b30ebc6ad00e9682e451e366ace8ecfe35ba2102236fad747d",
+        "source_contract": "e2e55049f60bc7490966dd3e0291ef487f378395d05a8d671d98ed13d566ff72",
+        "x_sha256": "cdfa0fa88a1348a772fe3433b3b6bb6731387d5831f90be7c76e3f6aaee0fd7f",
+        "g_sha256": "a4e6864c79e6236843ed6ea5e77d78d8386518af42cc153738bde99147dca48c",
+        "row": 17,
+        "blocks": 556,
+        "energies_J": [
+          0.0013502417854397194,
+          0.03952298703814973
+        ]
+      },
+      "canonical_gradient_at_original_field_sha256": "f2e92a4155f58413a3b7fbc1cf42201f82e72b6aea036b28f2fc374d87cade81",
+      "joined_gradient_sha256": "ccd7c2c93d13781f4922e9689fe275d6c66ba66da75aabb6230e43419e1d3368",
+      "actual_full_cartesian_new_directions": 24,
+      "canonical_dictionary_work_witnesses": 15,
+      "same_x_work": 2.0163751870581157,
+      "constraint_and_strain_observables": {
+        "total_J": 0.04087322882358952,
+        "membrane_J": 0.0013502417854397181,
+        "bending_J": 0.039522987038149805,
+        "quadrature_mid_abs": 0.0009563201213754686,
+        "quadrature_exterior_abs": 0.005094779417201992,
+        "quadrature_interior_abs": 0.0044528240847492555,
+        "maximum_surface_abs": 0.005094779417201992,
+        "min_area_ratio": 0.9993278982387228
+      }
+    },
+    "23": {
+      "source_contract": "c28a8bc8f382c1c6f5da34f2f8dce9adb9559ffdc89753ddabcd946c6e7a140f",
+      "field_sha256": "86226d0c09955ee75a6b792869d51bc1587641f0dd4a2a80f0429d0822cce613",
+      "old_gradient_sha256": "79f0d8fbdc5b02b94ca7049573cdc9591124f5ac107885179ff70f70e3461224",
+      "original_bank": {
+        "run": 47125504537,
+        "archive": 15739233000,
+        "member": "G5_corrected/block556_part0.npz",
+        "sha256": "73ea4f73e3710f0bd914b7de8d0c222b93fff593924d35f4dc4014eb9029aeb3",
+        "bank_sha256": "e07cbcaf4b6af0b30ebc6ad00e9682e451e366ace8ecfe35ba2102236fad747d",
+        "source_contract": "e2e55049f60bc7490966dd3e0291ef487f378395d05a8d671d98ed13d566ff72",
+        "x_sha256": "86226d0c09955ee75a6b792869d51bc1587641f0dd4a2a80f0429d0822cce613",
+        "g_sha256": "79f0d8fbdc5b02b94ca7049573cdc9591124f5ac107885179ff70f70e3461224",
+        "row": 11,
+        "blocks": 556,
+        "energies_J": [
+          0.0013897559663084938,
+          0.04092168608777805
+        ]
+      },
+      "canonical_gradient_at_original_field_sha256": "719cb89083504b66c79a9e762c97a016bd19913802d2f84ae30445e993a78948",
+      "joined_gradient_sha256": "b8bb96f5d267c089cd03aa947b92f6769ac25d66df48be9c0d000c7c0eaaa2cd",
+      "actual_full_cartesian_new_directions": 24,
+      "canonical_dictionary_work_witnesses": 15,
+      "same_x_work": 2.0501387239598685,
+      "constraint_and_strain_observables": {
+        "total_J": 0.042311442054086525,
+        "membrane_J": 0.001389755966308492,
+        "bending_J": 0.040921686087778034,
+        "quadrature_mid_abs": 0.0009715050225065202,
+        "quadrature_exterior_abs": 0.005157864462673722,
+        "quadrature_interior_abs": 0.004491368222036465,
+        "maximum_surface_abs": 0.005157864462673722,
+        "min_area_ratio": 0.9993228501153012
+      }
+    }
+  },
+  "completed_blocks": 556,
+  "max_six_jet_reconstruction_relative": 2.512318096614674e-10
+}

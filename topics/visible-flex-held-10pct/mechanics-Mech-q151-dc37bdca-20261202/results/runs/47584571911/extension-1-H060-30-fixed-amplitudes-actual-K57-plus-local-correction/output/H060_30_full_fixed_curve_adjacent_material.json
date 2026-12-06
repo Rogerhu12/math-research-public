@@ -1,0 +1,259 @@
+{
+  "original_zero": {
+    "i": 24,
+    "source": "results/free_shell_H060_L2_five_actual_terminal_zero_connections_4f20805d.json",
+    "sha256": "30b2d32e21859509ad66bc34a910169c184ddd359dbae16e4448609fe0d8ada8",
+    "original_field": "35e1c784d64ab1ba6e7c35dc494be05d6a29feb8a45f1bdca3a9bad37059294c",
+    "canonical_comparison": {
+      "path": "results/source_receipts/four_actual_zero_amplitude_faces_legacy_and_canonical_45deg_4f20805d.json",
+      "bytes": 45742,
+      "git_blob": "e95bca7865fb90f2585a71c695ae1e0ddd6e1bf2",
+      "sha256": "d2daf7437591969b92a8c4e843a96d9e7b3c470d76eb9d471789b2e56c0bc624",
+      "response_count": 7
+    },
+    "joined_field_accepted_on_this_section": null,
+    "scope": "Existing F15/canonical F5 zero endpoint, all seven reported responses; the present 3009 joined-coordinate field at i24 was not corrected here"
+  },
+  "existing_joint_midpoint": {
+    "i": 12,
+    "source": "results/source_receipts/H060_five_fixed_half_fields_measured_joint_source_responses_4f20805d.json",
+    "row": {
+      "degree": 30,
+      "C_mm": 4.488711102974449,
+      "old_x": "7fd12fd9e7115f3f61d6d5914d373636f3e5a831260997c130503abd560b04ef",
+      "joint_x": "9dbd4dc98d731a9598c13cb6cea6998647124a836c3b96fbfa06f7514376cd1c",
+      "G3_iterations": 194,
+      "source_residuals": {
+        "G3": {
+          "blocks": 328,
+          "gradient": "d1b55c4759fcbfa704faf72be6b9a8bc4b85f507feb0f8a742582c5e97c32c29",
+          "canonical_gradient": "93ea5605387ed18cfb94d1c2a2c93557d68201f4c3a138cac645421ec853572d",
+          "full_inf": 1.7302944143950052e-06,
+          "legacy_inf": 1.7302870144506223e-06,
+          "canonical_inf": 2.904505522756882e-06
+        },
+        "G5": {
+          "blocks": 556,
+          "gradient": "e488293ba13e974c455830ef67629feb8abcf981c1caf2555bf55cad2400a45b",
+          "canonical_gradient": "9c4e5fcfce1c0103e981183391550f830ca2f3b130d026e544a45710693288be",
+          "full_inf": 1.730230050428127e-06,
+          "legacy_inf": 1.730222630011436e-06,
+          "canonical_inf": 2.9049076874391353e-06
+        }
+      },
+      "responses": {
+        "total_J": {
+          "coarse_G5": 0.03414315161022702,
+          "joint_G5": 0.034142377088687184,
+          "source_relative": 5.899913206169761e-10,
+          "space_relative": 2.2685050247739828e-05,
+          "source_pass": true,
+          "space_pass": true
+        },
+        "membrane_J": {
+          "coarse_G5": 0.0011343721176763264,
+          "joint_G5": 0.0011338248426736972,
+          "source_relative": 5.509871596782725e-10,
+          "space_relative": 0.0004826803771018828,
+          "source_pass": true,
+          "space_pass": true
+        },
+        "bending_J": {
+          "coarse_G5": 0.03300877949255069,
+          "joint_G5": 0.033008552246013484,
+          "source_relative": 5.913308941037912e-10,
+          "space_relative": 6.884474529877002e-06,
+          "source_pass": true,
+          "space_pass": true
+        },
+        "C_mm": {
+          "coarse_G5": 4.488711102974448,
+          "joint_G5": 4.488711102974449,
+          "source_relative": 0,
+          "space_relative": 1.9786936591031062e-16,
+          "source_pass": true,
+          "space_pass": true
+        },
+        "S_mm": {
+          "coarse_G5": 0,
+          "joint_G5": 2.6645352591003757e-15,
+          "source_relative": 0,
+          "space_relative": 1,
+          "source_pass": true,
+          "space_pass": false
+        },
+        "C_reaction_N": {
+          "coarse_G5": 0.17079425344326737,
+          "joint_G5": 0.17021853632895897,
+          "source_relative": 1.8913806669900945e-08,
+          "space_relative": 0.0033822233860346836,
+          "source_pass": true,
+          "space_pass": true
+        },
+        "S_constraint_reaction_N": {
+          "coarse_G5": 8.022091384756813,
+          "joint_G5": 8.02246740490151,
+          "source_relative": 8.583016917501882e-10,
+          "space_relative": 4.687088469413806e-05,
+          "source_pass": true,
+          "space_pass": true
+        },
+        "torque_Nm": {
+          "coarse_G5": 0.07201770133566705,
+          "joint_G5": 0.07202107702726405,
+          "source_relative": 8.583015559927206e-10,
+          "space_relative": 4.6870884695655205e-05,
+          "source_pass": true,
+          "space_pass": true
+        },
+        "quadrature_mid_abs": {
+          "coarse_G5": 0.0008299624721956537,
+          "joint_G5": 0.0008227577076738723,
+          "source_relative": 4.0013166885545095e-05,
+          "space_relative": 0.008756848406988437,
+          "source_pass": true,
+          "space_pass": true
+        },
+        "quadrature_exterior_abs": {
+          "coarse_G5": 0.00467889242484618,
+          "joint_G5": 0.004686497181336527,
+          "source_relative": 6.774466352130665e-06,
+          "space_relative": 0.0016226952020011135,
+          "source_pass": true,
+          "space_pass": true
+        },
+        "quadrature_interior_abs": {
+          "coarse_G5": 0.0043074063452600425,
+          "joint_G5": 0.004309255886216971,
+          "source_relative": 0.00017920065224001711,
+          "space_relative": 0.00042920193317927765,
+          "source_pass": true,
+          "space_pass": true
+        },
+        "maximum_surface_abs": {
+          "coarse_G5": 0.00467889242484618,
+          "joint_G5": 0.004686497181336527,
+          "source_relative": 6.774466352130665e-06,
+          "space_relative": 0.0016226952020011135,
+          "source_pass": true,
+          "space_pass": true
+        }
+      }
+    }
+  },
+  "input_count": 25,
+  "new_controls": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "degree": 30,
+  "h_mm": 0.6,
+  "contract": "40cc2a8bcaed21b7c3f251599f7b2ec782c456dfa95d5f997ec0c427e6752ca7",
+  "corrected_path_continuation_between_distinct_C_established": false,
+  "original_parent_chain_preserved": true,
+  "results": {},
+  "pending": [
+    13,
+    11,
+    1,
+    23,
+    6,
+    18,
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    14,
+    15,
+    16,
+    17,
+    19,
+    20,
+    21,
+    22
+  ],
+  "embedded_stationarity_by_i": {
+    "0": false,
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false,
+    "5": false,
+    "6": false,
+    "7": false,
+    "8": false,
+    "9": false,
+    "10": false,
+    "11": false,
+    "13": false,
+    "14": false,
+    "15": false,
+    "16": false,
+    "17": false,
+    "18": false,
+    "19": false,
+    "20": false,
+    "21": false,
+    "22": false,
+    "23": false
+  },
+  "correction_order": [
+    13,
+    11,
+    1,
+    23,
+    6,
+    18,
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    14,
+    15,
+    16,
+    17,
+    19,
+    20,
+    21,
+    22
+  ],
+  "stopped": {
+    "13": "Saved a nonstationary real iterate at the G3 step budget",
+    "11": "Saved a nonstationary real iterate at the G3 step budget",
+    "1": "Saved a nonstationary real iterate at the G3 step budget",
+    "23": "Saved a nonstationary real iterate at the G3 step budget",
+    "6": "Saved a nonstationary real iterate at the G3 step budget",
+    "18": "Saved the accepted iterate before an unfinished source energy trial"
+  }
+}
