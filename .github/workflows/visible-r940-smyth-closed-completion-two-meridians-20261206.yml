@@ -1,0 +1,43 @@
+name: Continue both reflection meridians through the first curvature zero
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-first-parabolic-circle-of-negative-pole-smyth-disks-and-two-sided-tangent-shortcuts-20261206.json'
+permissions:
+  contents: read
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: topics/visible-flex-new-mechanism
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            topics/visible-flex-new-mechanism/scripts/r940_continue_two_true_smyth_meridians_to_the_initial_sign_change_and_test_the_intrinsic_shortcut_of_every_closed_completion.py
+            topics/visible-flex-new-mechanism/computations/r940-first-parabolic-circle-of-negative-pole-smyth-disks-and-two-sided-tangent-shortcuts-20261206.json
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install pinned numerical dependencies
+        run: |
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Continue two physical meridians at each independently frozen pole value
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          python -m py_compile scripts/r940_continue_two_true_smyth_meridians_to_the_initial_sign_change_and_test_the_intrinsic_shortcut_of_every_closed_completion.py
+          python scripts/r940_continue_two_true_smyth_meridians_to_the_initial_sign_change_and_test_the_intrinsic_shortcut_of_every_closed_completion.py computations/r940-first-parabolic-circle-of-negative-pole-smyth-disks-and-two-sided-tangent-shortcuts-20261206.json output/smyth-two-principal-meridians
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: smyth-two-principal-meridians-and-closed-surface-shortcuts
+          path: topics/visible-flex-new-mechanism/output/smyth-two-principal-meridians
+          retention-days: 30
+          compression-level: 1
