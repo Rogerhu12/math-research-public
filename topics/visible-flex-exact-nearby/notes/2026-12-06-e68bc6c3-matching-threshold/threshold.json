@@ -1,0 +1,8 @@
+{
+  "nodes": 1025,
+  "minimumNode": 373,
+  "mixedRatioLower": "141745239196",
+  "truePrimitiveSlopeRatioLower": "168047047860",
+  "volumeErrorGainUpper": "2182561073053",
+  "scale": "1000000000000"
+}
