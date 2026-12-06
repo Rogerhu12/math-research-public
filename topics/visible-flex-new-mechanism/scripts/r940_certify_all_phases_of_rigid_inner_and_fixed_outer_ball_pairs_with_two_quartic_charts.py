@@ -106,7 +106,7 @@ def conjugate_gap_coefficients(moving,fixed,frame,center,radius):
     aa=lambda z:y[0]*z[0]+y[1]*z[1]
     bb=lambda z:y[0]*z[1]-y[1]*z[0]
     cc=lambda z:y[2]*z[2]
-    return (dot(a,a)+v[0]**2+v[1]**2+dot(y,y)-r*r-2*cc(a)-aa(b)-bb(e),
+    return (dot(a,a)+v[0]*v[0]+v[1]*v[1]+dot(y,y)-r*r-2*cc(a)-aa(b)-bb(e),
             2*(dot(a,b)-aa(a)-cc(b)),
             2*(dot(a,e)-bb(a)-cc(e)),
             -aa(b)+bb(e),-bb(b)-aa(e))
@@ -161,7 +161,8 @@ def bound_chart(p,chart,max_depth=24,max_boxes=100000):
             paid+=F(1,2**depth)
             continue
         t=F(-1)+F(2*index+1,2**depth)
-        val=evaluate(p,t)/(1+A(t)**2)**2
+        at=A(t);den=1+at*at
+        val=evaluate(p,t)/(den*den)
         if val.upper()<0:
             return dict(status="violated",chart=chart,checked=count,
                         witness=dict(half_angle=str(t),
@@ -199,22 +200,37 @@ def sqrt_known_nonnegative(x):
     if x.lower()>=0: return x.sqrt()
     if x.upper()==0: return arb(0)
     u=upper(x)
-    if not isfinite(u) or u<=0: raise ArithmeticError("unbounded squared norm")
+    if not isfinite(u) or u<=0: raise ArithmeticError(("unbounded squared norm",str(x)))
     exponent=ceil(log2(u))
     cap=F(2)**exponent
-    while A(cap)<x.upper(): cap*=2
+    while A(cap)<x.upper(): cap*=2;exponent+=1
     # A power-of-two upper endpoint makes [0,cap] an exact Arb ball.
-    return arb(0).union(A(cap)).sqrt()
+    return arb((1,exponent-1),(1,exponent-1)).sqrt()
+
+
+def squared_norm_with_real_endpoints(values):
+    # Bound the real square before returning to ball arithmetic, including a
+    # component interval which contains zero. Do not evaluate a generic real
+    # power of an interval that crosses the logarithmic branch point.
+    total=arb(0)
+    for v in values:
+        lo,hi=v.lower(),v.upper()
+        if not v.is_finite(): raise ArithmeticError(("nonfinite vector component",str(v)))
+        low=arb(0) if lo<=0 and hi>=0 else min(abs(lo),abs(hi))
+        high=max(abs(lo),abs(hi))
+        total=total+(low*low).union(high*high)
+    return total
 
 
 def one_axis_minimum_gap(moving,fixed,unit_axis,center,radius):
     """Closed minimum for every rotation about a mathematically unit axis."""
     x,y,n,d=map(vec,(moving,fixed,unit_axis,center));r=A(radius)
     cx,cy=cross(sub(x,d),n),cross(sub(y,d),n)
-    rx=sqrt_known_nonnegative(sum((a**2 for a in cx),arb(0)))
-    ry=sqrt_known_nonnegative(sum((a**2 for a in cy),arb(0)))
+    rx=sqrt_known_nonnegative(squared_norm_with_real_endpoints(cx))
+    ry=sqrt_known_nonnegative(squared_norm_with_real_endpoints(cy))
     axial=dot(sub(x,y),n)
-    return (rx-ry)**2+axial**2-r*r
+    diff=rx-ry
+    return diff*diff+axial*axial-r*r
 
 
 def four_ordered_ball_pairs(moving,moving_normal,fixed,fixed_normal,radius):
