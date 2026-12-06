@@ -1,0 +1,13 @@
+{
+  "reference": "Scale-one Enneper disk",
+  "radii": [
+    "13/25",
+    "13/25"
+  ],
+  "mean_squared_radial_range": [
+    "37/100",
+    "751/1000"
+  ],
+  "source_blob": "ef9a8b9be7a121fb75c313287dc5d0eae0bade2a",
+  "scope": "One foot anywhere on the current hard rim, the other anywhere on the disk. All phases and both orders."
+}
