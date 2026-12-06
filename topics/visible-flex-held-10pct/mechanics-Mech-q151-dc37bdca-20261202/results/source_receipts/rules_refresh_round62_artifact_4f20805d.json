@@ -1,0 +1,58 @@
+{
+  "round": 62,
+  "run_id": 47601112973,
+  "run_number": 239,
+  "workflow_attempt": 11,
+  "workflow_head": "8c3bb56f5640536142b9b7def636ff35e03fa6af",
+  "case": "rules-refresh",
+  "previous_round": {
+    "source_commit": "d168636b5d3f640a4f14b7156b5643121ff9c7d6",
+    "artifact_path": "results/source_receipts/rules_refresh_round61_artifact_4f20805d.json",
+    "artifact_sha256": "dc2e4e5ed925d0178988bdda7c8e05f5071dac8d2eb7933e387218775302d375",
+    "original_result_path": "results/source_receipts/rules_refresh_round61_original_4f20805d.json",
+    "original_result_sha256": "0ba4a9e7600f0cc3dc8ca51276da9e96b534201521f722a0621f18a453dca013"
+  },
+  "completed_job_id": 146023677350,
+  "job": {
+    "name": "rules-refresh",
+    "started_utc": "2026-12-06T09:04:09Z",
+    "completed_utc": "2026-12-06T09:07:51Z",
+    "conclusion": "success"
+  },
+  "all_pulls_completed": true,
+  "completed_utc": {
+    "Rogerhu12/math-research-public": "2026-12-06T09:07:32.321864+00:00",
+    "Rogerhu12/math-research": "2026-12-06T09:07:34.976203+00:00"
+  },
+  "interval_since_previous_actual_pull_seconds": {
+    "Rogerhu12/math-research-public": 1506.01902,
+    "Rogerhu12/math-research": 1505.934705
+  },
+  "root_readmes_match_previous": true,
+  "public_topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+  "request": {
+    "mode": "single_job_rerun_on_independent_rules_anchor",
+    "requested_utc": "2026-12-06 09:04:00 UTC",
+    "previous_job_id": 146015537913
+  },
+  "artifact": {
+    "id": 15980405327,
+    "name": "q151-extension-47601112973-11-rules-refresh",
+    "bytes": 3192,
+    "sha256": "3e1d394317fe0b50dd74f7f0c08030da21468d609dd5a00e1dd605c225de4bca",
+    "member": "rules.json"
+  },
+  "verbatim_result": {
+    "path": "results/source_receipts/rules_refresh_round62_original_4f20805d.json",
+    "bytes": 1548,
+    "sha256": "936213d691800e476d22ad59178426d6e912059bdd95d24889e7aa9923b8561c",
+    "git_blob": "ba6053a40c41755c6e70954c90d6842c2bf0edaf"
+  },
+  "mirrored_manifest": {
+    "path": "results/runs/47601112973/extension-11-rules-refresh/run.json",
+    "bytes": 1562,
+    "sha256": "d45e2f301d5c8f1703f81c0b0fda9cc3243836b539272d3f8ea79911a4f1e1d1",
+    "blob": "8895530e6213b85cfcce5c0c9528443814bed85c",
+    "source_commit": "dde6860fc96e30decd53942ab947da3e33250602"
+  }
+}

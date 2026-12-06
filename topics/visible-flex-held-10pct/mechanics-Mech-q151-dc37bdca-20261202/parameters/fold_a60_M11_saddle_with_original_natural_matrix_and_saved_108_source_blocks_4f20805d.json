@@ -1,0 +1,24 @@
+{
+  "source_request": [
+    "parameters/fold_a60_M11_saddle_from_the_second_108_block_source_and_original_minimum_4f20805d.json",
+    "ea7374cfc897e294ae96d543086d444d065cb2c64c9c1ad9bec181f615583e4a"
+  ],
+  "source_stop": [
+    "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/saddle60/original_affine_saddle_stop.json",
+    "39e2a63f5b71013f9b6bce23a0c4106d1d56f004901928f591a241f6984d8920"
+  ],
+  "archive": {
+    "run_id": 47628505251,
+    "job_id": 146016282756,
+    "source_commit": "619a39a7a85f8d5353211b3bf17d5f34f06b9ed8",
+    "archive_id": 15978629387,
+    "archive_name": "q151-extension-47628505251-1-a60-M11-affine-saddle-from-second-section-108-and-its-measured-minimum",
+    "archive_bytes": 1033084705,
+    "archive_sha256": "1e3cb8b79e230e58073cf46fe05dfe3f16712f94ccf65252f6833b23da612401",
+    "original_request": [
+      "parameters/fold_a60_M11_saddle_from_the_second_108_block_source_and_original_minimum_4f20805d.json",
+      "ea7374cfc897e294ae96d543086d444d065cb2c64c9c1ad9bec181f615583e4a"
+    ]
+  },
+  "producer_sha256": "867b5578d8ec1b38880edd4b54f56591539d7d7a9f420b73aff35c6077266a6b"
+}

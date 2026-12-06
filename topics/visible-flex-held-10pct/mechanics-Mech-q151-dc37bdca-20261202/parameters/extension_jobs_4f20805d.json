@@ -1,24 +1,40 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "258: receive actual held paths and original fixed-amplitude archives; resume the signed H010 low30 physical border and compute only the missing intermediate material fields at controls 11 and 13.",
+  "purpose": "259: receive the actual complete H080 compliant/synchronous hand cycle, continue the retained H060 fixed/free field, the H010 30-degree full-amplitude iterate and the 60-degree M11 saddle in its original natural coordinates.",
   "jobs": [
     {
-      "name": "publish-two-signed-grip-path-counts-loads-and-returns-from-256",
-      "script": "read_compact_H080_and_H060_completed_path_receipts_from_256_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_compact_H080_and_H060_completed_path_receipts_from_256_4f20805d.json",
+        "{task}/parameters/contact_H060_first_phase_and_chronology_4f20805d.json",
         "--plan-sha256",
-        "06a1c79c4276560204600caa52b72a998e23fd11657f39292e7cc82aa690cbcf",
+        "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
         "--out",
         "{out}",
-        "--grid-dir",
-        "{grid}"
-      ]
+        "--through-index",
+        "144",
+        "--release-action",
+        "register",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H060_4131_from_last_actual_238_held_chronological_field_4f20805d.json",
+        "--resume-sha256",
+        "63284e4bb52515e737b3be718c76e68981b0b8ec90cfec705805ef01f305bac2"
+      ],
+      "name": "contact-H060-fixed-free-from-latest-238-high-order-field-to-first-return",
+      "script": "contact_H060_4131_continue_from_signed_latest_measured_history_4f20805d.py"
     },
     {
-      "name": "H010-low30-4035-actual-source-with-signed-physical-midpoint-border",
-      "script": "amplitude_H010_low30_nested_field_with_saved_physical_midpoint_border_4f20805d.py",
+      "name": "H010-30-full-amplitude-endpoint-from-its-actual-19th-accepted-iterate",
+      "script": "amplitude_H010_fixed30_full_endpoint_from_actual_iteration_19_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -27,47 +43,31 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/H010_low30_nested_field_with_saved_physical_midpoint_border_4f20805d.json",
+        "parameters/H010_fixed30_full_endpoint_from_actual_iteration_19_4f20805d.json",
         "--plan-sha",
-        "75b5946daf89fd2c1adc55057ae5353131e3223405a4ba4b26f5d1aca4cb7256",
-        "--minutes",
-        "265",
+        "5a705d1dfbc66add154de397948e0a2d676fb47ea56602d166e64e18f0af970b",
         "--max-steps",
-        "120"
+        "80",
+        "--minutes",
+        "268"
       ]
     },
     {
-      "name": "read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop",
-      "script": "read_H010_material_windows_and_a60_affine_saddle_archive_stop_4f20805d.py",
+      "name": "a60-M11-measured-saddle-source-108-with-original-full-natural-reference",
+      "script": "fold_a60_M11_saddle_with_original_natural_matrix_and_saved_108_source_blocks_4f20805d.py",
       "args": [
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
         "--request",
-        "parameters/read_H010_material_windows_and_a60_affine_saddle_archive_stop_4f20805d.json",
+        "parameters/fold_a60_M11_saddle_with_original_natural_matrix_and_saved_108_source_blocks_4f20805d.json",
         "--request-sha",
-        "d5e011242ac780b7ffb83dc62df465309d292e8bea637366789a74bcdd0dc359"
-      ]
-    },
-    {
-      "name": "H010-30-fixed-controls-11-and-13-between-their-2985-and-3045-fields",
-      "script": "amplitude_H010_fixed30_two_actual_intermediate_material_fields_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/H010_fixed30_i11_i13_intermediate_joint_material_fields_4f20805d.json",
-        "--plan-sha",
-        "8973f1e96dfe698d42db5e6749a26643e9fa455a79083343ff9a250c5be56a6b",
+        "a26ff6991996fecc3d5d29c732e7caa8d94e5c469451b00c006929cf67b2657d",
         "--minutes",
-        "268",
-        "--max-steps",
-        "80"
+        "265"
       ]
     }
   ]

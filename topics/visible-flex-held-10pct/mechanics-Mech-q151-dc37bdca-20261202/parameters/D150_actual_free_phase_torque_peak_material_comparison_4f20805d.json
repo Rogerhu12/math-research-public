@@ -1,0 +1,42 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "run_id": 47615756103,
+  "source_commit": "9c726aa8199e5d8dc3e6a826f1a629035a1bae89",
+  "script": "scripts/amplitude_actual_fine_phase_torque_peak_material_comparison_4f20805d.py",
+  "script_sha256": "b8e1408c90658ede2ae63a86f8eb73e48a9dc7d191f15d985402a9744734e47b",
+  "request_sha256": "2e62ea7fe49e1af5b666eb232d2443a958264324887025bf0cc626e42e235d6d",
+  "cases": [
+    {
+      "body": "D150",
+      "h_mm": 0.6,
+      "degree": 20,
+      "index": 136,
+      "leg": "return",
+      "size": "D150",
+      "scale": 0.8268001397202,
+      "case": "D150-true-fine-history-free-amplitude-torque-peak-own-next-material-space",
+      "manifest": {
+        "ref": "3b362983eff840b583a4734158dbab87f95eb322",
+        "path": "results/runs/47615756103/extension-1-D150-true-fine-history-free-amplitude-torque-peak-own-next-material-space/run.json",
+        "bytes": 15700,
+        "sha256": "1514eb26bfa2d3c8a5ef46435a1d3ebb8d410bf5d08d9f6c7d383906b906d6d8"
+      },
+      "response": {
+        "ref": "3b362983eff840b583a4734158dbab87f95eb322",
+        "path": "results/runs/47615756103/extension-1-D150-true-fine-history-free-amplitude-torque-peak-own-next-material-space/output/selected_fine_phase_peak_material_response.json",
+        "bytes": 43851,
+        "sha256": "8987b7114b756043e1a833efd8f42ba1830910994cb01ef7357aefec1e94f0d0"
+      },
+      "parameter": {
+        "path": "parameters/D150_actual_fine_phase_torque_peak_next_material_space_4f20805d.json",
+        "sha256": "c4459186aeb939f36c7844fd49c2f5c7171f20b9eb10d4e8d42fd0bae4dc4fbc"
+      },
+      "archive": {
+        "id": 15978454358,
+        "name": "q151-extension-47615756103-1-D150-true-fine-history-free-amplitude-torque-peak-own-next-material-space",
+        "bytes": 498355904,
+        "sha256": "ee0d63c4ac4f20caca14263f5cae15913d39e899e113cb12861fe6ba3911fa7b"
+      }
+    }
+  ]
+}

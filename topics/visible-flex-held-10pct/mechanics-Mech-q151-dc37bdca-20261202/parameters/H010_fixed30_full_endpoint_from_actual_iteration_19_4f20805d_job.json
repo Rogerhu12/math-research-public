@@ -1,0 +1,20 @@
+{
+  "name": "H010-30-full-amplitude-endpoint-from-its-actual-19th-accepted-iterate",
+  "script": "amplitude_H010_fixed30_full_endpoint_from_actual_iteration_19_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H010_fixed30_full_endpoint_from_actual_iteration_19_4f20805d.json",
+    "--plan-sha",
+    "5a705d1dfbc66add154de397948e0a2d676fb47ea56602d166e64e18f0af970b",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "268"
+  ]
+}

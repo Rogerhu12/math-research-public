@@ -1,0 +1,87 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "sources": {
+    "actual": {
+      "ref": "dd142c3439e626ef1e39eee72e50d9f4c46e863e",
+      "path": "results/runs/47615121425/extension-1-a60-M9-original-affine-101-wall-from-measured-two-source-fold/output/measured_wall_side.json",
+      "bytes": 17737,
+      "sha256": "8b89d6e2fa0e252b8784c260748f3d8b20893cb50e01d1526facc92ca0fe343a"
+    },
+    "parameter": {
+      "ref": "36f9c3625126a901552da587bc98bfba64c6f2a0",
+      "path": "parameters/fold_a60_M9_actual_affine_101_neighbor_wall_4f20805d.json",
+      "bytes": 2118,
+      "sha256": "a0158bc47bc039fc6acc2d05ea06b18c44dd73994508993a6c9776241f7baba0"
+    },
+    "center": {
+      "ref": "36f9c3625126a901552da587bc98bfba64c6f2a0",
+      "path": "results/source_receipts/a60_M9_first_two_source_fold_and_a30_M11_measured_connected_sections_4f20805d.json",
+      "bytes": 21378,
+      "sha256": "4b8c36a4a82b3d3788b69889d427adf20cac2eba6ae7518a0a402c36a380b0e8"
+    },
+    "replay": {
+      "ref": "dd142c3439e626ef1e39eee72e50d9f4c46e863e",
+      "path": "results/runs/47615121425/extension-1-a60-M9-original-affine-101-wall-from-measured-two-source-fold/output/actual_60_affine_center_coordinate_replay.json",
+      "bytes": 2230,
+      "sha256": "5b25c337ead774e08da15afa388ae9514f178f992ad35846ea93c086b10a6255"
+    },
+    "chord": {
+      "ref": "dd142c3439e626ef1e39eee72e50d9f4c46e863e",
+      "path": "results/runs/47615121425/extension-1-a60-M9-original-affine-101-wall-from-measured-two-source-fold/output/registered_chord_field.json",
+      "bytes": 3344,
+      "sha256": "f492b32a10b6151c0ee4804929d171329d26279b032c96222557e92a5033dd71"
+    },
+    "G3": {
+      "ref": "dd142c3439e626ef1e39eee72e50d9f4c46e863e",
+      "path": "results/runs/47615121425/extension-1-a60-M9-original-affine-101-wall-from-measured-two-source-fold/output/points/force-minimum-1/G3/progress.json",
+      "bytes": 17460,
+      "sha256": "5fd279b8eddb1770feea31bc97c7e97fe1ba8d36f4e6f04b5445e173bd580824"
+    },
+    "G5": {
+      "ref": "dd142c3439e626ef1e39eee72e50d9f4c46e863e",
+      "path": "results/runs/47615121425/extension-1-a60-M9-original-affine-101-wall-from-measured-two-source-fold/output/points/force-minimum-1/G5/progress.json",
+      "bytes": 16156,
+      "sha256": "46eb1e696db49e7f40cc28e3c8e074e089ee59bd2ac45d350aba1b11597e9549"
+    },
+    "G3blocks": {
+      "ref": "dd142c3439e626ef1e39eee72e50d9f4c46e863e",
+      "path": "results/runs/47615121425/extension-1-a60-M9-original-affine-101-wall-from-measured-two-source-fold/output/points/force-minimum-1/G3/source_block_receipts.json",
+      "bytes": 365,
+      "sha256": "f6d587c0c0d16cb28ae8de3e0501d2b83b0cb9e17dc12117fe4278c14478e74b"
+    },
+    "G5blocks": {
+      "ref": "dd142c3439e626ef1e39eee72e50d9f4c46e863e",
+      "path": "results/runs/47615121425/extension-1-a60-M9-original-affine-101-wall-from-measured-two-source-fold/output/points/force-minimum-1/G5/source_block_receipts.json",
+      "bytes": 365,
+      "sha256": "7cc252d340d0733aa8f469cba9c340db2b7367d2bea5977077b72eca6543a5e4"
+    }
+  },
+  "producer": {
+    "run_id": 47615121425,
+    "job_id": 145973411066,
+    "source_commit": "36f9c3625126a901552da587bc98bfba64c6f2a0",
+    "publication": "dd142c3439e626ef1e39eee72e50d9f4c46e863e",
+    "script": "scripts/fold_a60_original_affine_neighbor_walls_from_measured_local_center_4f20805d.py",
+    "script_sha256": "58115a1fadf7da1dec419d88d37695ba4742b1de8dd116336b59242a40f2e183",
+    "parameter": {
+      "ref": "36f9c3625126a901552da587bc98bfba64c6f2a0",
+      "path": "parameters/fold_a60_M9_actual_affine_101_neighbor_wall_4f20805d.json",
+      "bytes": 2118,
+      "sha256": "a0158bc47bc039fc6acc2d05ea06b18c44dd73994508993a6c9776241f7baba0"
+    },
+    "archive": {
+      "id": 15978973200,
+      "name": "q151-extension-47615121425-1-a60-M9-original-affine-101-wall-from-measured-two-source-fold",
+      "bytes": 432844780,
+      "sha256": "779ea6e3ed91d1837a25d4a7e36299033046a52c674061b695e668831da5b2af"
+    },
+    "original_manifest": {
+      "ref": "dd142c3439e626ef1e39eee72e50d9f4c46e863e",
+      "path": "results/runs/47615121425/extension-1-a60-M9-original-affine-101-wall-from-measured-two-source-fold/run.json",
+      "bytes": 152845,
+      "git_blob": "22919cbb0bc9f329655f4c1fac9e67acaa78a5fe",
+      "read_for_this_receipt": false
+    },
+    "scope": "Each small original document is read whole and checked against its own SHA-256. The oversized run manifest is identified by its Git blob and size; its body is not used by this receiver."
+  }
+}
