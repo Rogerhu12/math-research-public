@@ -105,6 +105,8 @@ def main():
         ("archived_completed_grip_replays_and_phase_plot_records_4f20805d.json", "q151-exact-git-completed-grip-replay-render-and-storage-metadata-v1", "completed_output_record"),
         ("archived_prior_phase_summaries_4f20805d.json", "q151-exact-git-prior-measured-phase-summaries-v1", "path_summary.json"),
     )
+    catalogs += (("archived_completed_source_timing_and_cache_reports_4f20805d.json",
+                  "q151-exact-git-finished-source-timing-and-cache-reports-v1", "closed_source_statistics"),)
     catalogs += (("archived_coarse_free_and_held_readbacks_4f20805d.json",
                   "q151-original-git-coarse-readbacks-v1", "coarse_compressed_readback"),)
     search_names = ("corrector_resume_cache_use.json", "material_increment_predictor.json",
@@ -114,7 +116,10 @@ def main():
         registry = receipts / filename
         if not registry.exists():
             continue
-        data = json.loads(registry.read_bytes())
+        body = registry.read_bytes()
+        if member == "closed_source_statistics" and hashlib.sha256(body).hexdigest() != "d1771ab1e3cfa9eace78ea690b303f80865b75905ba882d3cacc13bbb974b03d":
+            raise ValueError("Different registered source timing and cache reports")
+        data = json.loads(body)
         if data["schema"] != schema or data["owner_session"] != "Mech-q151-4f20805d-20261202":
             raise ValueError("Different recovery schema or owner")
         for item in data["files"]:
@@ -151,6 +156,14 @@ def main():
     def verify(item, member):
         name = Path(item["path"])
         matches = name.name == member
+        if member == "closed_source_statistics":
+            parts = name.parts
+            measured_case = (len(parts) >= 6 and parts[:2] == ("results", "runs") and parts[2].isdigit()
+                             and parts[3].startswith("extension-1-") and parts[4] == "output")
+            cache = len(parts) == 6 and name.name in ("fixed_geometry_cache.json", "independent_geometry_cache.json",
+                                                     "phase_sample_cache_stats.json")
+            timing = name.name == "source_phase_times.json" and name.parent.name in ("G3", "G5", "G5_even")
+            matches = measured_case and (cache or timing) and item.get("git_mode") == "100644"
         if member == "coarse_compressed_readback":
             from archive_retired_coarse_readbacks_4f20805d import permitted
             parts = name.parts
@@ -427,7 +440,7 @@ def main():
         restored_indexes += sum(member == "index.json" for _, member in items)
         restored_summaries += sum(member == "ritz_summary.json" for _, member in items)
         restored_history_records += sum(member in ("restoration.json", "receipt.json") for _, member in items)
-        restored_prior_diagnostics += sum(member in ("prior_case_diagnostic", "accepted_phase_search", "retired_working_check") for _, member in items)
+        restored_prior_diagnostics += sum(member in ("prior_case_diagnostic", "accepted_phase_search", "retired_working_check", "closed_source_statistics") for _, member in items)
         restored_phase_summaries += sum(member in ("path_summary.json", "finished_L2_path_summary") for _, member in items)
         restored_held_spectra += sum(member in ("retired_held_spectrum", "earlier_positive_spectrum") for _, member in items)
         restored_contact_details += sum(member == "completed_contact_detail" for _, member in items)
