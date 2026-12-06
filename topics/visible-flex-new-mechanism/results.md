@@ -292,3 +292,6 @@
 - [Exact Hessian extrema for a compact quadratic displacement](results/R940-two-attained-hessian-extrema-control-the-signed-normal-height-of-every-chord-after-a-compact-quadratic-displacement.md).
 - [Directed focal and normal-flow estimates across the shoulder and the released bridge](results/R940-directed-focal-and-normal-flow-tests-on-the-corrected-spindle-extend-across-the-live-shoulder-and-the-released-bridge.md).
 - [Twelve accepted curvature corrections and their four-layer metric and closed-area readings](results/R940-twelve-spatial-corrections-reduce-the-signed-curvature-peaks-on-two-contact-passing-middle-spindles.md).
+
+- [6/7 的全长自然线](results/R940-two-adjacent-angular-modes-on-one-long-physical-meridian-between-two-genuine-flat-end-collars.md)。47600309842 恢复四条旧边线后实测长 8.302508、母线高 7.601057、两返回绝对值均小于 8e−15；旋转回坡实主曲率约 31。
+- [整周三波负曲率件及单位双球](results/R940-an-embedded-three-wave-minimal-annulus-replaces-the-steep-negative-curvature-return-with-a-whole-unit-normal-ball-budget.md)。完整正枝的末圈离任平面 >.70，至 b=3.65 的任何单调厚径钟剩长 <.063，故不能整片保到该末口。转用负枝和新壳。
