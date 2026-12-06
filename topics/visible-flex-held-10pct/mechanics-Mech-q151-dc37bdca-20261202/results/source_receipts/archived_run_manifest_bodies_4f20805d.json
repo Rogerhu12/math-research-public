@@ -8197,6 +8197,14 @@
       "producer_script": "read_a30_K81_M11_resumed_saddle_from_its_measured_third_material_section_4f20805d.py"
     },
     {
+      "path": "results/runs/47650607735/extension-1-contact-H080-fixed-sync-return310-refine-common-face-peak-at-half-radius/run.json",
+      "bytes": 1951,
+      "sha256": "1e4023c9ff95fe99f1da5e936d29eff066acd17cecb4d6a3c3e2c60663cc8a5f",
+      "git_blob": "f34328944b1e6911a45499a3f9b3ccc51af160e0",
+      "source_commit": "f0977e76f062030ee62a48b3fda41f9bb8db000f",
+      "producer_script": "contact_H080_fixed_sync_return310_half_radius_at_common_surface_extremum_4f20805d.py"
+    },
+    {
       "path": "results/runs/47650607735/extension-1-read-four-actual-held-paths-from-their-signed-253a-source-fields/run.json",
       "bytes": 1761,
       "sha256": "c7394881d39a3a607a9f3714fb09f4ad86a08f979a91d3318e9d5a72a6b53dd0",
