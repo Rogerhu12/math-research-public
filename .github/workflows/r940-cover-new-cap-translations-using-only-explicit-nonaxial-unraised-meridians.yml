@@ -1,0 +1,53 @@
+name: Cover hard-cap translations from explicit nonaxial material paths
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-cover-new-cap-translations-using-only-explicit-nonaxial-unraised-meridians.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  geometry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: stable-atlas-pack
+          run-id: 47641520435
+          github-token: ${{ github.token }}
+          path: .
+      - uses: actions/download-artifact@v4
+        with:
+          name: six-parameter-actual-ennerper-and-lid-poses
+          run-id: 47647184295
+          github-token: ${{ github.token }}
+          path: poses
+      - name: Recover the new physical input and the finite chart
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/7b16700b83988aa1fcc7c2faedec1f3e25921280/topics/visible-flex-new-mechanism/scripts/r940_sew_two_actual_transverse_surface_graphs_by_a_single_closed_form_radial_clock_and_their_original_six_cartesian_jets.py" -o clock.py
+          test "$(git hash-object clock.py)" = "5f322a23193ef47243f8a780b49644603edead5f"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/2c2f750ef4a13ee8eda3b82239339ae978412d6f/topics/visible-flex-new-mechanism/scripts/r940_sew_the_five_actual_spatial_junctions_of_the_smaller_enneper_lobe_under_its_strict_diameter_and_reach_budget.py" -o small_model.py
+          test "$(git hash-object small_model.py)" = "1e3245b73bbf2b97dcc372c063e1a87967913c8e"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/451c8afb49e9630e5198718235b8dc4bcd2a27e9/topics/visible-flex-new-mechanism/computations/r940-new-raised-floor-and-local-fans-on-the-smaller-saddle-20261206.json" -o smaller.json
+          test "$(git hash-object smaller.json)" = "624defa945db174f8b90ca8eb35a78d97e70b683"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/77fd31b689102f1338b34199f65d72003ed30df1/topics/visible-flex-new-mechanism/scripts/r940_screen_the_actual_intrinsic_paths_of_the_smaller_closed_reference_between_the_moving_enneper_disk_and_the_fixed_true_lid.py" -o paths.py
+          test "$(git hash-object paths.py)" = "07ba0977a44453d295d72974ec714ebf4d51305e"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3d13505abfc872fffd25385b92ed088fed427b41/topics/visible-flex-new-mechanism/scripts/r940_eliminate_every_upper_cap_height_and_cover_horizontal_translations_at_the_actual_smaller_enneper_hard_poses.py" -o poseheight.py
+          test "$(git hash-object poseheight.py)" = "f36c489f41a4003d3cbabf89718f6ce2cf77c583"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/b7e3e59b0a7c2801caa91f10705a147c7a43a173/topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_nonaxial_unraised_meridians_of_the_smaller_enneper_reference_and_price_its_hard_material_paths.py" -o explicit.py
+          test "$(git hash-object explicit.py)" = "b8b4bcf35f285869b97c0712b50276d867da1812"
+          python -m pip install --disable-pip-version-check numpy scipy python-flint
+      - run: python -u explicit.py poses/all-actual-poses.json results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: explicit-nonaxial-enneper-and-lid-window
+          path: results
+          retention-days: 45
