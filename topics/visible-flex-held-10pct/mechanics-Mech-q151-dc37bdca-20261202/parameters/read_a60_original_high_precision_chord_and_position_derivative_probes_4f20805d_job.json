@@ -1,0 +1,14 @@
+{
+  "name": "a60-read-signed-high-precision-material-and-polar-probes",
+  "script": "read_a60_original_high_precision_chord_and_position_derivative_probes_4f20805d.py",
+  "args": [
+    "--registration",
+    "parameters/read_a60_original_high_precision_chord_and_position_derivative_probes_4f20805d.json",
+    "--sha256",
+    "fcd477f3ed3590ee8a68ff3cfd5e56ac7e87ec2754e2937573b4dd4528267b4c",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
