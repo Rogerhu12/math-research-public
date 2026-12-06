@@ -202,3 +202,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1203 后的原门
 
 [原中心首位降到固定层权p+1](results/R1203-the-original-center-in-weight-p-plus-one.md) 已登记。权已从3p−1降为p+1，原a_p加a_1仍需无限p非零。不能由固定层、模形式的某系数非零或q展开整体内容代替这两个带实际旧右移的指定系数。
+
+
+## R1204 后的原门
+
+[完整Y的同一乘法类在密度一第二导子有大量非零赋值](results/R1204-many-nonzero-valuations-in-the-full-original-y-class.md) 已登记。U随指定q₂变化；全局非p次幂及大量素支撑不能用固定Kummer域Chebotarev推出它在该q₂的非p幂剩余。现在缺的是同一完整U的指定q₂读数非零，而不是更多独立支撑项。

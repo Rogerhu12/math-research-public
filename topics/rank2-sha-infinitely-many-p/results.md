@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1204（已证明）**　[完整Y的同一乘法类在密度一第二导子有大量非零赋值](results/R1204-many-nonzero-valuations-in-the-full-original-y-class.md)。先代入第一真实对数而保留整个原Y，得dY=−3ℓ₂(U)/4；对固定大p与任一合格q₁，密度一q₂的同一U有≫Q/log²Q不同分裂素支撑及非零模p赋值，并兼容R1200四类邻选择。
+
 - **R1203（已证明）**　[原中心首位降到固定层权p+1](results/R1203-the-original-center-in-weight-p-plus-one.md)。用实际左右π区别及两混合非单位边界的完整theta扣除，将原−12δZ模π写成同一权p+1整p进形式的a_p与a_1，tame层固定。
 
 - **R1202（已证明）**　[原中心首位的两个真实谐和theta系数](results/R1202-the-original-center-as-two-harmonic-theta-coefficients.md)。同一g=1+p原Z精确化为范p²与范p两壳的谐和多项式系数；原12单位、右π第二列、π²边界及旧有限selector全部保留，固定tame层、权3p−1。
