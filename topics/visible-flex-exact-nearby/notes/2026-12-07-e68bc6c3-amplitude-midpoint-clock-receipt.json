@@ -1,0 +1,72 @@
+{
+  "run": "47712306600",
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "clock": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+  "fileSha256": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb",
+  "artifactSource": "16005690625",
+  "seconds": 2194.067,
+  "options": {
+    "strip": ".018",
+    "angularModes": 144,
+    "timeDegree": 7,
+    "rootModes": 112,
+    "goal": "0.000000009",
+    "iterations": 2,
+    "refine": 1,
+    "nominalCFL": 1.15,
+    "primitiveTolerance": "1e-14",
+    "anchoredScalar": true,
+    "withTangent": false,
+    "parameterRadius": "0.00000000008959390"
+  },
+  "prices": {
+    "middle": {
+      "coordinate": "normalized physical north x as a lift in material Mobius y",
+      "section": "exact material cubic s=1/2",
+      "finiteFileSha256": "7a1c3744c0e2a7a76de0413e0e0b5c923fcabdc193679207b7ccc7e9b7fbe0d6",
+      "binary64RoundFee": 1.999221398114333e-17,
+      "initialTail": 1.0000293873587705e-34,
+      "accumulatedResidual": 7.34327038434026e-10,
+      "physicalClockGapsFee": 3.8612754125209206e-27,
+      "trueMinusFinite": 7.3432705842624e-10,
+      "finiteRealDerivativeLower": 0.39368932596456996,
+      "finiteDerivativeUpper": 2.55782617386918,
+      "trueMinusFiniteMaterialHalfStripLower": 0.0027677098616883046,
+      "realTrueMinusFiniteDerivatives": [
+        2.653193777971689e-7,
+        0.00019172484910345348,
+        0.20781605589232371
+      ],
+      "previousAccepted": 2378
+    },
+    "south": {
+      "coordinate": "normalized physical north x as a lift in material Mobius y",
+      "section": "south physical turn",
+      "finiteFileSha256": "ebcd3191fde3af7eaa2760b510edb20e63d4deb8eed595e4f47a8eba17b73af9",
+      "binary64RoundFee": 5.2026632601771346e-17,
+      "initialTail": 1.0000293873587705e-34,
+      "accumulatedResidual": 2.4090557897995762e-9,
+      "physicalClockGapsFee": 3.8612754125209206e-27,
+      "trueMinusFinite": 2.409055841826209e-9,
+      "finiteRealDerivativeLower": 0.39368932596456996,
+      "finiteDerivativeUpper": 2.55782617386918,
+      "trueMinusFiniteMaterialHalfStripLower": 0.002767709207596142,
+      "realTrueMinusFiniteDerivatives": [
+        8.704150837863958e-7,
+        0.0006289787101892624,
+        0.6817682021611782
+      ],
+      "previousAccepted": 4239
+    }
+  },
+  "complete": true,
+  "status": "both pointwise angular clock sections enclosed",
+  "finite": {
+    "middle": "2026-12-07-e68bc6c3-amplitude-midpoint-clock-middle-finite.json",
+    "south": "2026-12-07-e68bc6c3-amplitude-midpoint-clock-south-finite.json"
+  },
+  "parents": 3673,
+  "cells": 4239,
+  "depth": 6,
+  "gap": 1.8237331228314836e-32
+}
