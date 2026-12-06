@@ -89,3 +89,44 @@ $$       (\ell/p)^{r_\ell}=[-\eta n]_{4,p}\,[-\eta n]_{4,\ell}.       \tag{7} $$
 All these quartic symbols are defined: the equality for $V^2$ proves this at $\ell$, and the two nonsquare discriminants in (3) prove it at $p$. This gives (1) when $\ell\equiv p\bmod24$ and $(\ell/p)=1$, and also determines the actual local direction at every such nonsquare prime. For example, if $n=1$ and $J>1728$, every inert $\ell\ge5$ dividing the cubefree part of $m$ is $5\bmod12$, since $V^2\equiv-24^2\bmod\ell$. Any such $\ell$ with $\ell\not\equiv p\bmod8$ must be a quadratic nonresidue modulo $p$ and must have $r_\ell=1$. At a nonresidue with $\ell\equiv p\bmod8$, one has $r_\ell=0$.
 
 There is a useful local boundary on examples of this positive integral branch. On a good supersingular model over the tame extension at $2$ used above, $v_2(a_1)>0$ and all Weierstrass coefficients are integral. In the normalization $v_2(2)=1$, if $v_2(a_1)=1/3$ or $2/3$, then $c_4=(a_1^2+4a_2)^2-24(2a_4+a_1a_3)$ has valuation $4v_2(a_1)$. If $v_2(a_1)\ge1$, it has valuation at least four. Since the good discriminant is a unit, positive $v_2(J)$ must belong to $\{4,8\}\cup[12,\infty)$. In particular $J=1728(1+w^4)$ with $w$ odd, which has $v_2(J)=7$, is already locally excluded. It contributes no further application of (7).
+
+
+## 5. A dyadic exclusion with no conductor bound in the positive integral branch
+
+Suppose $J>1728$ is an integer. Every original example with $K=M$ and $p\equiv5\bmod12$ has $J=1728+48v^2$ with $v$ a positive odd integer. For $p\equiv17\bmod24$ it necessarily satisfies
+$$                              (2/v)=1 .                              \tag{8} $$
+In particular $v\equiv3,5\bmod8$ is excluded for every such $p$, with no bound on the prime factors of $J$ or $J-1728$.
+
+For the shape, $X=3V^2$ by §1. When $V$ is odd, $J$ is a $2$-adic unit. The curve then has potentially good ordinary reduction, admits a good quadratic twist over $\mathbf Q_2$, and on this twist Frobenius has ordinary trace $1$ or $-1$. Indeed the geometric ordinary special fibre in characteristic two has automorphism group $\{\pm1\}$, so finite inertia acts by scalars and its quadratic character extends over the decomposition group (equivalently, use an ordinary model for the given unit $j$ and then its quadratic twists). This conflicts with the trace zero in the outer coset since $2$ is inert in $M$. For even $V$ its valuations $1,2,3,\ge4$ give $v_2(J)=2,4,7,6$, respectively. At $v_2(V)=3$, after extracting the common $2^6$ the remaining sum has valuation one. The end of §4 leaves only $V=4v$ with $v$ odd.
+
+Let $k=(36+v^2)/v^2$. Using (6), an odd $2$-adic representative of the rational twisting class $u$ is $U=3^{b+1}(36+v^2)v$. The short equation with this representative has $(v_2c_4,v_2c_6,v_2\Delta)=(4,6,8)$, and is minimal since $v_2\Delta<12$. Its semistability defect is exactly three. Section 4 shows it divides three, and $12\nmid8$ rules out good reduction. Its nontrivial order-three inertia fixes exactly one line in the actual three-torsion: the reduction on $3$-torsion is nontrivial, since the kernel of $\operatorname{GL}_2(\mathbf Z_3)\to\operatorname{GL}_2(\mathbf F_3)$ is torsion-free, and a nontrivial unipotent fixes one line. Inertia acts trivially on the line. Frobenius acts by a sign. Consequently exactly one of this curve and its unramified quadratic twist by $5$ has a $\mathbf Q_2$-rational point of order three.
+
+Apply Freitas–Kraus Theorem 2(B)(3) separately to $U$ and $5U$. The four accepted pairs $(\widetilde c_4\bmod32,\widetilde c_6\bmod16)$ are $(29,15),(5,3),(13,7),(21,11)$. They are computed by $\widetilde c_4=9kU^2$ and $\widetilde c_6=27kU^3$. Testing the odd classes modulo $32$ gives the following full table; the entries are constant on the displayed classes modulo $8$:
+
+| $v\bmod8$ | $b$ | which curve has the $3$-point |
+|---:|---:|---|
+| $1$ | $1$ | unramified twist |
+| $3$ | $0$ | unramified twist |
+| $5$ | $1$ | original twisted curve $E_*^{(u)}$ |
+| $7$ | $0$ | original twisted curve $E_*^{(u)}$ |
+
+For the other choice of $b$ neither pair is on the accepted list. Thus $(-1)^b=-(-1/v)$. The index $t$ of Freitas–Kraus Theorem 1 at $2$ satisfies $(-1)^t=-(-2/v)$, since $A_d$ has its rational $3$-point. For $p\equiv17\bmod24$ one has $(2/p)=1$ and $(3/p)=-1$; the local multiplier is $(-1)^t$, while (4) gives $s_T=(-1)^b$ since $[-1]_{4,p}=1$. This proves (8). For $p\equiv5\bmod24$, the same comparison gives $(-1)^{r_2}=-(2/v)$. Here $r_2=0$ means $v_2(d^2)\equiv2\bmod3$, and $r_2=1$ means $v_2(d^2)\equiv0\bmod3$. Indeed the two possible target valuations come from defect three. If $v_2(d^2)\equiv1\bmod3$, the curve would be locally isomorphic to $y^2=x^3+16$, which has good reduction at two via $x=4x',y=8y'+4$. The remaining two valuations are distinguished by the equality modulo three of $8$ and $4+4v_2(d)$.
+
+Here is the exact finite arithmetic for the table. Each residue computation uses positive integer representatives. The assertions check all $16$ input classes, both rational quadratic twists at two, and the unramified twist.
+~~~javascript
+const accepted = new Set(["29,15", "5,3", "13,7", "21,11"]);
+for (let v = 1; v < 32; v += 2) {
+  let inv = 1;
+  while ((inv * v * v) % 32 !== 1) inv += 2;
+  const k = (36 + v*v) * inv % 32;
+  for (const b of [0, 1]) {
+    const found = [1, 5].map(h => {
+      const U = h * 3**(b+1) * (36+v*v) * v % 32;
+      return accepted.has([9*k*U**2 % 32, 27*k*U**3 % 16].join(","));
+    });
+    const expected = b !== Number(v%4 === 1) ? [false, false]
+      : [v%8 >= 5, v%8 <= 3];
+    if (String(expected) !== String(found)) throw Error([v,b,found].join(";"));
+  }
+}
+~~~
