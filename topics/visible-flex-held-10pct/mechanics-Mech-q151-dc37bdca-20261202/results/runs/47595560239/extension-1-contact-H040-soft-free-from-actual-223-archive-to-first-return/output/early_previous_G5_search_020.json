@@ -1,0 +1,37 @@
+{
+  "parent_index": 19,
+  "parent_operator": "8164fcb4e85218b2d86de5a0b97c2bb3bf152e6cf810080f5c500b8ac6703f20",
+  "parent_terminal_x": "d2e59e4887292948d51bf1b1cbd2d3cccc446a6a78435f80791f0565061ab492",
+  "parent_terminal_d": "a13d5587a58ee5a5c1d8bc43cd5555e117f116fe6efa83703ffae132feeff0e3",
+  "parent_material_x": "f63ebe4d36931300a503aca808822cc0358478539438596ebc93260d3e8b77b6",
+  "material_sha256": "0d79beefb0491cfa6f34053bb1edc9bfb92282c1caacbb9ca079bee08ed04c4c",
+  "current_operator": "32429ff94abb895f2eaba78fe4c85c2eb1b065224383e6aa903e7725d6f2a39c",
+  "source_rule": "g5t512",
+  "current_x": "d2e59e4887292948d51bf1b1cbd2d3cccc446a6a78435f80791f0565061ab492",
+  "current_d": "334d12dc3c8995349f5cb2312d88b6084acfd2942ca52dc981428ddaca42a859",
+  "current_J": 0.04149048147338897,
+  "current_projected_inf": 1.1139885592061922,
+  "active_set_sha256": "ecf36cac98ed208180f7005570e9b56d606510f9b5e91ae59004e66f06a2ef5a",
+  "original_gradient_first_trial_slots": 6,
+  "material_traversals_before": 142,
+  "trials": [
+    {
+      "alpha": 1.0,
+      "armijo": true,
+      "selected": true,
+      "potential_J": 0.041398977078369786,
+      "projected_inf": 0.3210007934201872,
+      "gain_ratio": 1.0003194740204229,
+      "material_traversals": 1
+    }
+  ],
+  "stage": "measured trial sequence complete",
+  "wall_seconds": 45.81549597200137,
+  "material_traversals_now": 143,
+  "trust_radius": 2.0,
+  "regularization": 0.019344504048640587,
+  "entered_original_gradient_first": false,
+  "ordinary_gradient_slots_visited": 0,
+  "ordinary_gradient_slots_not_dispatched": 5,
+  "material_traversals_after": 143
+}
