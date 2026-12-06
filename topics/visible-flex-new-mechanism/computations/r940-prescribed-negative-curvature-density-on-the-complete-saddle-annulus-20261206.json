@@ -1,0 +1,22 @@
+{
+  "q": 0.865766,
+  "radial_width": 0.0004,
+  "height": 2.119942,
+  "density_log_amplitude": 0.0002,
+  "signed_ray_traces": [
+    0.0016,
+    -0.0006,
+    -0.0012,
+    0.0008
+  ],
+  "levels": [
+    6000,
+    12000,
+    24000
+  ],
+  "angular": 1536,
+  "radial": 64,
+  "prior_hard_window": 47618080538,
+  "engine_git_blob": "305d25ec6cdbd45122c032914239004925955ef2",
+  "cartesian_git_blob": "c6b876da274ab32de6031aee1d34be6061be481c"
+}
