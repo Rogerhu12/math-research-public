@@ -1,0 +1,20 @@
+{
+  "name": "H080-fixed90-i00-from-its-measured-3045-field-to-the-3009-section",
+  "script": "amplitude_five_measured_fixed_sections_projected_onto_their_own_intermediate_material_spaces_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H080_fixed90_i00_from_its_measured_fine_field_in_the_3009_material_space_4f20805d.json",
+    "--plan-sha",
+    "364ea0937ea36b1e0b879739638f5626699ad2fb3a82b48a169db999e743fb42",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "265"
+  ]
+}
