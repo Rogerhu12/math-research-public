@@ -316,3 +316,11 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 
 
 2026-12-06 21:56:25 UTC — R144最终cad788d8经root/global全文核，根修正文中P_ar记号及display分隔。两人native独跑468c6db5，Q15641与p51093433的106关系、实际P/T、prime/CM/twist均通过。新增原𝒟逐项写出U_ar、χ、b_v、j与全部shift；先共轭Π、两frame、i=37标和Gaussian分母，再用R364虚矩零，得到精确M=4c_p jMiller。c_p仍未证非零。两库native同步记录已推d38bedc5，public最新actual rebase读b105fc4b、private3d1fb6e2，三个规则blob未变。
+
+
+## 2026-12-06 22:06 UTC — new primary scope and negative-row distribution
+
+- Root reopened Longo–Vigni's published full text, including Conj3.18 and Assumption5.38; no original horizontal regulator theorem is available from those statements. Read Hexagon's original author/index record for the p-adic logarithm-product claim; no unverified Lean certificate or elliptic-height inference adopted.
+- Root fetched and read canonical b2a9f1ddfd09a3dc96fc14dece163ac5093ff407, public9d2/R1 (research e224b2910ac317b7397f04f993b3a74de97c8283), and checked the singular-fibre averages. Full all-depth negative angular distribution is credited to that session, with original c_p unchanged.
+- Archived the detailed H through R144 to preserve its complete prior interfaces while keeping the live HANDOFF below10KB. R144 native commit 964fdc0d41e66afbe4164af3a13ae6d28f3fb004 remains published. Its #85 notice is pending the stated 22:13 retry after a secondary content-creation limit.
+- Continued the original weighted source. A K2/Hilbert encoding retaining full Γ–Shapiro does not yet bypass the same arithmetic scalar; the next calculation tests genuine common constraints on both original angular values under finite successful-prime support.

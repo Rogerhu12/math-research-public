@@ -90,3 +90,6 @@ For the already audited Lean commit f4299ce9096c29d65393aec86c31cfbd94ba0ac7, ro
 
 
 2026-12-06 21:18 UTC — 根核 Coates–Li, PLMS 121 (2020), §5 (5.7) 的[已刊原文](https://api.repository.cam.ac.uk/server/api/core/bitstreams/f04f256e-595e-4e01-8a4d-6565bc568f65/content)：height-one formal group在completed maximal unramified整数环上与G_m的unit-tangent同构，亦为本会R43所用Igusa事实。R142第三补篇仅用此局部群论；没有移用该论文针对另一family的p=2解析非零结论。
+
+
+2026-12-06 22:06 UTC — [integral regulator and logarithm-product scope](literature-increment-integral-regulators-and-log-products-20261206.md): Longo–Vigni's published Conjecture 3.18 is still an assumed almost-all-primes comparison, in a different weight/CM setting; the Hexagon logarithm-product abstract is not an elliptic height theorem and its advertised Lean certificate was not adopted. Neither supplies the original $c_p\ne0$.

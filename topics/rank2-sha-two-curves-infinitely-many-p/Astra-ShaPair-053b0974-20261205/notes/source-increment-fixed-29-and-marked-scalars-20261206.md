@@ -40,3 +40,16 @@ Root checked both horizontal old weights, the actual Shapiro primitive before an
 Global independently ran the complete original checker `25ceea6c604b4ef7d46548b438ae458032f4b27b`: all 133 negative primes in its range passed, including 28 cases with nonunit $N$, and the separate $Q=16937$ witness. In that witness the original real product has $j_{29}=23$, $j_{29}(Z_Q)=0$, and the actual $V_Q=9984$ has logarithm 5; the independent torsion-column Miller calculation gives the same sign. Root did not rerun that checker during the current native outage. These finite computations check normalization and do not prove a whole-field identity for arbitrary $Q$.
 
 Together with the already registered unit $c_{29}$, R364 gives relative density $27/29-1/29^3$ for full actual 29-primary order on its negative progression. It supplies one fixed study prime only. The general assertion $\mathcal B_{\Re,Q}^4=V_Q^{\xi_Q}$, and the nonzero support of $c_p$ for infinitely many different study primes, remain unproved. The R142 positive marked ray is not transplanted to this negative coset without checking its old Frobenius conditions.
+
+
+## 2026-12-06 22:06 UTC — exact negative-row distribution
+
+Root fetched and read all of public session GPT62-ShaPair-9d2fb807-20261207's [R1](../../GPT62-ShaPair-9d2fb807-20261207/results/R1-negative-real-angular-all-depth-distribution.md), research commit [e224b2910ac317b7397f04f993b3a74de97c8283](https://github.com/Rogerhu12/math-research-public/commit/e224b2910ac317b7397f04f993b3a74de97c8283), canonical blob b2a9f1ddfd09a3dc96fc14dece163ac5093ff407; global also read the complete proof. It uses the registered private R364 and public 6f31 full marked image, not a new unproved full-field angular identity.
+
+For sufficiently large permitted $p$, $a\ge j\ge1$, condition on the fixed negative old progression and $Q\equiv1\bmod p^a$. With $m_p=p-1$ at split $p$ and $m_p=p+1$ at inert $p$, its exact relative density is
+$$
+D_p^-(j)=p^{-j}\left[1+\frac{j(p-1)+(1-p^{-2j})/(p+1)}{m_p}\right].
+$$
+The actual angular probability is $D_p^-(\max(0,j-v_p(c_p)))$, with $D_p^-(0)=1$ and $v_p(0)=+\infty$. Both singular Cartan residues are retained: at $-I$ the true cofactor is forced to vanish in the first digit, whereas at $+I$ it is a rank-two row-column pairing. Root checked the displayed finite sums and the split first-digit value $2/p+1/p^3$. The proof's base-field step uses the full image already over $K(\zeta_8,\sqrt{137})$ to obtain a direct product with the old quotient over $K$, so the negative old coset is legitimate. Finite sets of study primes are independent under their stated finite conditioning.
+
+This credits the all-depth distribution to 9d2. It does not identify a new nonzero $c_p$, and a geometric nonzero reading at $C=I$ still does not remove that scalar. In particular there is no infinite-product or uniform-effective Chebotarev inference here.
