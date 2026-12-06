@@ -36,14 +36,18 @@ R129对**所有充分大split/inert p及全深度a**：通常Sha含阶p^a元⇒�
 
 [R134原219×3全表的线性theta比较](results/R134-the-original-219-by-3-table-as-a-signed-jacobi-correlation.md)及[完整2、3旧因子](results/R134-supplement-the-degree-three-reference-and-the-complete-old-factors.md)用实际P3=σ(2z)/(2σ(z))=U³t、P3(0)=1，恢复R18原八值及全部四邻。3处odd⊗odd选St的唯一C4二次线，2处h+、j−选原toric线；全split two-step只先定projective packet，逐finite norm twist后仅在B¹上合并，再保73两线用remote det-one E_l定Φ*。真c219/c3在cofinal→depth1下降中相消；首角前因子(ε3 barπ−1)/(2A e s_Q barπ)。A219∈Qi×固定非零、尚未绝对校准；本式未提供两行中任一的水平非零。
 
-当前继续R132–134单一原theta trace及结果式到固定marked Miller值的实际互反，以及跨p原角阶供给。若仅有限成功p为S，R129及原H=2Φ使Q≡9 mod16、Q≠1 mod每个S中odd素数的合适AP上原B恒identity；必须在每个此类AP证明一次原B非identity。这里只是准确待证接口。只有完整证明列results，有限数证列notes。
+[R135原219×3的绝对校准及有限域结果式](results/R135-the-absolute-219-by-3-comparison-and-its-finite-field-resultant.md)严格确定A219=−1。Q881、929两个真实H=−4节点给2^112 A∈Z[i]，实际288项源和881一层迹给|A|<256；25个prime ideals、7554个真八值全格同余的norm积256bits超过2^242，root/global不同生成法逐项复算。原T_Q的系数为2e s_Q，并由各字母gcd常数项恢复B_L⁴；未宣称角阶的水平非零。
+
+219现有R107对infinite usual primary仅给mod p^ceil(a/2)消失（a=v_p(Q−1)），不冒称137的R129整支；全深有号推广另核。
+
+当前继续R132–135单一原theta trace及结果式到固定marked Miller值的实际互反，以及跨p原角阶供给。若仅有限成功p为S，R129及原H=2Φ使Q≡9 mod16、Q≠1 mod每个S中odd素数的合适AP上原B恒identity；必须在每个此类AP证明一次原B非identity。这里只是准确待证接口。只有完整证明列results，有限数证列notes。
 
 ## 实际同步与规则
 
-最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28、16:59、17:19两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；17:10再403，17:18 probe仍拒，17:26:22恢复后先原子续交方向修订。16:03:58 API重读私根同blob，private_read_commit为只读更新，非actual pull。
+最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28、16:59、17:19、18:10:28两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；17:10再403，17:18 probe仍拒，17:26:22恢复后先原子续交方向修订。18:11:31再遇403；18:26:02单probe恢复。18:27 API重读私根同blob，private_read_commit为只读更新，非actual pull。
 
-- public_read_commit: 093ae9b4b1c1c04be9abeeb082534594015d6ffc
-- private_read_commit: 6b7816f3c96e51d6bc7f595fa0cf99d7937004ec
+- public_read_commit: 07739b5e5a8624fe8b19664c002762378f21e780
+- private_read_commit: 22b7d72cb3836e61a50850a41983f1c2762853d9
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714

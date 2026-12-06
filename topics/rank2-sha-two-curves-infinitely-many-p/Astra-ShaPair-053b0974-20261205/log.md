@@ -237,3 +237,5 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 2026-12-06 18:05 UTC — R133固定绝对常数与原全表结果式经root/global全文交叉审查。独立V8重跑18组norm-Q quaternion与Taylor同余均PASS，正文乘积抄写尾数已按真实53位、175bits修正；同时核R85全位交数、R99 chirp等距与submean、R100共终单位state覆盖及每个有限Q的R43/45/87全部前件。严格A=−2并恢复原B⁴的gcd常数项；Miller比较和无穷p非零仍未证明，继续研究。
 
 2026-12-06 18:10 UTC — R134原219×3全表及真实P3参考经root/global全文审核登记。核四norm3矩阵与两个旧符号、σ重复公式及ε3中心质量；two-step只定projective packet、derived restriction后保两73轴，再由det-one remote E_l分开，完整四邻投影与原2/4重数保留。固定A219仅知非零，未借用R133的−2；不把两行比较本身计为水平供给。H至R133归档，继续有限域实际比较与主目标。
+
+2026-12-06 18:28 UTC — R135绝对A219=−1与完整结果式经root/global逐源审核登记。根直接重跑原38-state全部7554角，global另用s''及U((1+i)z)生成系数并逐项核，无差；norm积256bits配2^242先验界。18:10:28两库literal pull仍启动前502；18:11:31 GitHub primary403、18:26:02单probe恢复，未把API读当pull。18:27全prefix issues增量无他会新结论，私根22b7d72c同hash。open/GAPS归档并更新137 whole与219 half-depth的准确区别；继续主目标。
