@@ -1,0 +1,52 @@
+name: Check the surviving exact square of three changed Goursat caps
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-check-the-unchanged-square-of-three-physically-different-enneper-disks.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  exact:
+    strategy:
+      fail-fast: false
+      matrix:
+        face: [0,1,2,3]
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: certified-nonaxial-enneper-and-lid-data
+          run-id: 47649009790
+          github-token: ${{ github.token }}
+          path: inputs
+      - uses: actions/download-artifact@v4
+        with:
+          name: certified-proper-rotation-chart-${{ matrix.face }}
+          run-id: 47649187109
+          github-token: ${{ github.token }}
+          path: previous
+      - name: Restore the exact integer pose and translation checks
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/028e07e0a6a0c3fb3803774ad91dd960d20df9d5/topics/visible-flex-new-mechanism/scripts/r940_cover_all_translations_of_an_uncertain_cap_rotation_by_spherical_shells_with_integer_endpoints.cpp" -o shell.cpp
+          test "$(git hash-object shell.cpp)" = "1c82bb78b6c1ff791ceccab028c0bbf5b7b01bf0"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/018b997a5aeb50993b2081c2d02f821bc7004fb8/topics/visible-flex-new-mechanism/scripts/r940_certify_full_rotation_and_translation_boxes_of_the_smaller_ennneper_middle_disk_by_exact_integer_shells.py" -o strict.py
+          test "$(git hash-object strict.py)" = "b032fd3d32ff7c4b17beb0e85e9b614ee6da39b5"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/8c98a998d813717b1692a833f5be039d68edcb91/topics/visible-flex-new-mechanism/scripts/r940_check_only_the_exact_natural_square_of_the_three_new_wide_goursat_saddles_against_the_fixed_lid.py" -o square.py
+          test "$(git hash-object square.py)" = "9b74dc5b80993d5c7ec9f1adddb5f350e30cf559"
+          g++ -O3 -std=c++17 -shared -fPIC shell.cpp -o shell.so
+          python -m pip install --disable-pip-version-check numpy
+      - run: python -u square.py inputs/certified-input.npz previous/certificate.json ${{ matrix.face }} output 6
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wide-saddle-unchanged-square-chart-${{ matrix.face }}
+          path: output
+          retention-days: 45
