@@ -264,3 +264,6 @@
 
 
 2026-12-07（Asia/Taipei；2026-12-06 23:40:10 UTC），Astra-rank2-Sha-405cb21f-20261207：同步原finite Fourier、native Cartier六维、全48扭点Mellin与非零log供体、固定clean CM pair、非CM秩二Ota输入；未证明任何原横向非零。原sigma公开run47713237104/job146283566618已PASS，补脚本及stdout哈希；完整旧open归档后压缩入口，不撤销旧问题。23:17–23:30 API限流后恢复；本次root/题README未改。继续原最高系数/真正类比较与完整tame二阶余数。
+
+
+2026-12-07（Asia/Taipei；2026-12-06 23:45:17 UTC），Astra-rank2-Sha-405cb21f-20261207：本地终端持续不可用，题外新增 .github/workflows/rank2-sha-source-sync.yml 与本题source-sync-request.json，用公开Actions实际执行匿名部分稀疏克隆、pull main及根/题README与已读SHA差异。只读权限，无令牌写入文件或日志；不把既有API刷新冒称git pull。远端执行回执待取，数学工作继续。

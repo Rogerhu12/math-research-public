@@ -59,6 +59,8 @@ R1215–R1221、全部新笔记和两组公开脚本均已独立推送，具体�
 
 ## 同步与执行环境
 
-公开读取点 4470bf148d4586c3c9fa57c9d9d79f77ecc4c66b；根/题README blob为b9484a599d60e395cafa7258690df32bca330fc2 / b886e004cde6a04de19351954aca986d939db3bb。本轮多次核对均未新增规则；题README只由本会话更新过状态，完成标准不变。私根blob f91824ac60d4bc6180e9920d249caacfde83f714也未变；QUEUE当前仍为“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”，领取提交47d8ec01042fda384927f147e40dc948e2c63b32。
+公开读取点 22314085f0367be93e36f21e0803386353a1bd10；根/题README blob为b9484a599d60e395cafa7258690df32bca330fc2 / b886e004cde6a04de19351954aca986d939db3bb。本轮多次核对均未新增规则；题README只由本会话更新过状态，完成标准不变。私根blob f91824ac60d4bc6180e9920d249caacfde83f714也未变；QUEUE当前仍为“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”，领取提交47d8ec01042fda384927f147e40dc948e2c63b32。
 
 **本轮未成功执行部分克隆或实际git pull。** 所选终端环境持续unavailable，最近重试为2026-12-06 22:55 UTC；一直使用根规则8/17允许的小文本API及可用的JS/公开Actions继续。API于21:14–21:30、22:15–22:30、23:17–23:30 UTC三度限流，统一退避后恢复并补交。每次提交使用最新main tree及expected-sha非强推；竞态失败后重读、合并、重建直到成功。恢复终端后仍应部分克隆/pull，再只读根与题README差异。前会话历史实际pull回执仅见旧交接，不冒充本次git操作。
+
+远端git同步已配置专用公开Actions，实际部分克隆/pull及两README差异回执待取；本地终端状态不变。
