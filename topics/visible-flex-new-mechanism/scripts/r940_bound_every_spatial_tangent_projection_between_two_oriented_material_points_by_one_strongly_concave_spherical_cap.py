@@ -64,7 +64,10 @@ def choose(d,n,m,U,w0,target):
 def A(x):
     num,den=float(x).as_integer_ratio()
     return arb(num)/den
-def arnorm(v):return sum(k*k for k in v).sqrt()
+def arnorm(v):
+    q=sum(k**2 for k in v);l=q.lower();h=q.upper()
+    if h<=0:return arb(0)
+    return (l.sqrt() if l>0 else arb(0)).union(h.sqrt())
 def arunit(v):
     l=arnorm(v);return [k/l for k in v]
 def ard(a,b):return sum(k*j for k,j in zip(a,b))
@@ -84,12 +87,12 @@ def verified_pair(d,n,m,U,target,vec,kind,check=True):
         if kind==i:
             value+=rr*(arb.pi()/2-1);remove+=rr;continue
         a=ard(w,N);v=ardot_scale(N,a,w);s=arnorm(v)
-        if s<=0 or not s.is_finite():
+        if not s>0 or not s.is_finite():
             if not check:return None
             return False,'overlapping normal',None
         # Positive s is the spherical sine. abs(a)/s avoids a non-directed asin rounding near its pole.
         value+=rr*((abs(a)/s).atan()-abs(a))
-        factor=rr*(1 if a>0 else (-1 if a<0 else 0))*(1/s-1)
+        factor=rr*a*abs(a)/(s*(1+s))
         grad=[x+factor*z for x,z in zip(grad,v)]
     if not check:return value
     if dw<target-(arb.pi()-2)*rr:
@@ -135,6 +138,7 @@ def main(src,out,name):
     lowmicro=int(math.floor(float(low.lower())*S))-2
     assert arb(lowmicro)/S<low
     target_micro=int(math.ceil(float(peak[ii])*S))+110
+    assert target_micro>initial
     cutoff=priced+target_micro-extra-5
     active=np.where((cutoff[i,j]<=0)|(length2[i,j]>=cutoff[i,j]**2))[0]
     bad=[];counts=[0,0,0];records=[]
