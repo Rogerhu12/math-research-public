@@ -1,0 +1,46 @@
+name: Certify complete eccentric shells and true rotating elbows
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/whole-eccentric-elbow-handle-true-diameter-and-rolling-family-20261206.json'
+permissions:
+  contents: read
+jobs:
+  main:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_whole_hard_diameter_marked_chord_and_every_signed_cross_pair_of_two_long_tilted_polar_handles.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_entire_initial_diameter_and_the_true_marked_and_unmarked_motion_of_a_long_handle_with_a_fixed_eccentric_base_plate.py
+            /topics/visible-flex-new-mechanism/computations/whole-eccentric-elbow-handle-true-diameter-and-rolling-family-20261206.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13'
+      - name: Bound the full closed initial set and test true corresponding hard points
+        run: |
+          cd 'topics/visible-flex-new-mechanism'
+          python -m pip install --only-binary=:all: numpy==2.3.5 python-flint==0.8.0
+          python - 'computations/whole-eccentric-elbow-handle-true-diameter-and-rolling-family-20261206.json' <<'PY'
+          import json,subprocess,sys
+          from pathlib import Path
+          for p,d in json.loads(Path(sys.argv[1]).read_bytes())['sources'].items():
+              assert subprocess.check_output(['git','hash-object',p],text=True).strip()==d
+          PY
+          python 'scripts/r940_enclose_the_entire_initial_diameter_and_the_true_marked_and_unmarked_motion_of_a_long_handle_with_a_fixed_eccentric_base_plate.py' 'computations/whole-eccentric-elbow-handle-true-diameter-and-rolling-family-20261206.json' output
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: complete-eccentric-elbow-family-${{ github.run_id }}
+          path: topics/visible-flex-new-mechanism/output
+          retention-days: 7
