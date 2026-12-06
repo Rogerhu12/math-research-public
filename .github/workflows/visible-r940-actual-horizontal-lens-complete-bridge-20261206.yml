@@ -1,0 +1,73 @@
+name: Complete true horizontal-lid bridge with every physical constraint
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261206-run-the-complete-horizontal-lens-bridge-once.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: visible-r940-actual-horizontal-lens-bridge-astra-4fe8b2c7
+  cancel-in-progress: false
+jobs:
+  one-complete-horizontal-bridge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      SCRIPT: topics/visible-flex-new-mechanism/scripts/r940_fit_the_complete_saddle_bridge_to_the_true_horizontal_lid_with_all_ordered_balls_and_inner_hull_diameter.py
+      BASE: topics/visible-flex-new-mechanism/scripts/r940_solve_a_complete_nonanalytic_Enneper_cap_to_a_true_vertical_circular_waist.py
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261206-complete-Enneper-to-true-horizontal-lens-bridge-with-all-balls-and-hull.json
+      EXPECTED_CONFIG: 5269468544f03fb5654b9724caeb26e322d2b667
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_the_complete_saddle_bridge_to_the_true_horizontal_lid_with_all_ordered_balls_and_inner_hull_diameter.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_a_complete_nonanalytic_Enneper_cap_to_a_true_vertical_circular_waist.py
+            /topics/visible-flex-new-mechanism/computations/20261206-complete-Enneper-to-true-horizontal-lens-bridge-with-all-balls-and-hull.json
+      - name: Verify the complete physical definition and current rules
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          def sha(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          raw=Path(os.environ['CONFIG']).read_bytes()
+          assert sha(raw)==os.environ['EXPECTED_CONFIG']
+          cfg=json.loads(raw)
+          for key,pin in [('SCRIPT','source_git_blob'),('BASE','base_source_git_blob')]:
+              src=Path(os.environ[key]).read_bytes()
+              assert sha(src)==cfg[pin]
+              compile(src,os.environ[key],'exec')
+              print('ACTUAL_SOURCE_PIN',key,sha(src),flush=True)
+          for path,wanted in [('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topics/visible-flex-new-mechanism/README.md','54ea7190110fd3437ef032ea4d51363d401ac264')]:
+              actual=sha(Path(path).read_bytes())
+              print('ACTUAL_README_PIN',path,actual,flush=True)
+              assert actual==wanted,'Read changed instructions before continuing'
+          print('NEW_TRUE_HORIZONTAL_INPUT',cfg['rho'],cfg['center'],cfg['target_reach'],cfg['lower'],flush=True)
+          PY
+      - name: Prepare the pinned numerical runtime
+        run: |
+          python3 -m venv "$RUNNER_TEMP/actual-horizontal-bridge-runtime"
+          "$RUNNER_TEMP/actual-horizontal-bridge-runtime/bin/pip" install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Evaluate and fit the complete actual bridge once
+        run: |
+          "$RUNNER_TEMP/actual-horizontal-bridge-runtime/bin/python" "$SCRIPT" --config "$CONFIG" --out actual-horizontal-lens-complete-bridge
+      - name: Save initial and accepted complete fields, every full parameter state and the independent field
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: one-actual-complete-horizontal-lens-bridge
+          path: actual-horizontal-lens-complete-bridge/
+          if-no-files-found: error
+          retention-days: 30
