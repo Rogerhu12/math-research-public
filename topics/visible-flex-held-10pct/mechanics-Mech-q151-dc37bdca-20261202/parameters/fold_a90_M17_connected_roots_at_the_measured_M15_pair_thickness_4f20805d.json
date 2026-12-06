@@ -1,0 +1,28 @@
+{
+  "M15_pair": [
+    "results/runs/47714984157/extension-1-read-completed-M15-pair-and-a60-saddle-original-numerical-documents/output/a90_M15/actual_M15_roles_and_net_barrier.json",
+    "0570b5824dacb90bd8131f52411026112d6cd18a367042b2c574e5b9df8f6a46"
+  ],
+  "M15_roles": {
+    "minimum": [
+      "results/runs/47714984157/extension-1-read-completed-M15-pair-and-a60-saddle-original-numerical-documents/output/a90_M15/minimum/actual_independent_branch.json",
+      "b17c5b2ac60fa169fb253a402f7168ee34b2e32b755293914c8218007bc200af"
+    ],
+    "saddle": [
+      "results/runs/47714984157/extension-1-read-completed-M15-pair-and-a60-saddle-original-numerical-documents/output/a90_M15/saddle/actual_independent_branch.json",
+      "fe5d99495cda52401bbca6be4389dca32b5154090ed97fefc9c52ca9e07c2c1b"
+    ]
+  },
+  "M15_request": [
+    "parameters/fold_a90_M15_actual_connected_pair_from_measured_material_work_4f20805d.json",
+    "7816b55c0815e7ec326a54593048a51db32202a34ba814a68fb8dd69d9be05b1"
+  ],
+  "M15_worker": [
+    "scripts/fold_a90_M15_actual_connected_pair_from_measured_material_work_4f20805d.py",
+    "9119165ff45a447ce0f581e80c435f31b3ac4c0eb410ee7e5829786755393d86"
+  ],
+  "frame_worker": [
+    "scripts/fold_a90_M17_material_frame_and_deformed_angular_border_4f20805d.py",
+    "4735000c0c3dff0152f9ba6bee2d2d3a6b974a43371cf133e2f1346255c45937"
+  ]
+}

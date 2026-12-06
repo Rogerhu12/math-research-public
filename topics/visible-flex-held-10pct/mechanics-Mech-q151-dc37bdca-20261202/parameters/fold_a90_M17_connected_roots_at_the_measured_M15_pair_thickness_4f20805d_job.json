@@ -1,0 +1,18 @@
+{
+  "name": "a90-K65-M17-connected-endpoints-from-the-measured-M15-pair-at-h00218",
+  "script": "fold_a90_M17_connected_roots_at_the_measured_M15_pair_thickness_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a90_M17_connected_roots_at_the_measured_M15_pair_thickness_4f20805d.json",
+    "--request-sha",
+    "aac0fd2db21a53cf6a3527b0022596fd73b8e1f9edac9ccc18b935f677fc9941",
+    "--minutes",
+    "265"
+  ]
+}
