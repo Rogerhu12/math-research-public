@@ -250,3 +250,13 @@
 - [R463. 每个凸R460填盘的内禀最大值门](results/R463-an-intrinsic-maximum-gate-for-every-convex-R460-filling.md)：新metric的92640闭子格与极框给0<K<.9744、4K−ΔK/K<11.666，任何真实凸填盘内部曲率迹最大值<3.416；任意非零h仍须自己的边界形界。
 
 - [R464. 位移超过.3434的更长真实握负肩](results/R464-a-longer-gripped-negative-shoulder-with-oblique-displacement-above-03434.md)：R460未扰动核的新整负肩至w≈1.88给全盘shape<4.78、中心支持>.37/球半径<3.35和真实整像差>.3434；新低处Uz≥.77或z≥1.586门可保Y的.335避球。第二负段及闭桥仍另付。
+
+- [R466](results/R466-quantitative-full-angular-curvature-data-on-a-regular-positive-polar-disk.md)：U=.626/kR=.04正规正极帽的完整Q非均值加权输入A≤.017，真嵌入与全P/mean定量输出；两有理整角输入和物理缝mean消去已付，全P匹配仍待。
+
+- [R467](results/R467-a-continuum-of-genuine-first-moment-zeros-crosses-a-frequency-band.md)：整个[15/32,1/2]真实首矩零集存在跨频率两端的紧连通分支，不假定连续选根，第二矩及全C仍待。
+
+- [R468](results/R468-the-gripped-shoulder-excludes-every-matched-positive-polar-cap-from-its-witness-ball.md)：R464真长肩的Gauss单绕与窄轴支持平面使任何全缝匹配的正规正上帽避Y的.346球；整上下像保>.343，完整闭合/diam/reach仍待。
+
+- [R469](results/R469-a-wider-genuine-first-moment-continuum-and-a-horizontal-zero-exclusion.md)：同真符号矩形扩大到[7/16,1/2]并取得横贯首矩零集；t=0,s∈[7/8,1]真实d1<−.0000533077108582，排除首个水平外段。
+
+- [R470](results/R470-an-all-amplitude-fourfold-directional-curvature-chart-through-an-overhanging-positive-cap.md)：整个过赤道正极帽的全幅D4方向曲率图，绕6的比较、≥12交替、mean/cos4两个输出及(a′+2)/a曲率门全付；真完整混合及两低行匹配仍待。
