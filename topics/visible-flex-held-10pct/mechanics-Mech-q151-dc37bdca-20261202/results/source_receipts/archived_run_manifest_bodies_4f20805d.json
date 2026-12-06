@@ -8213,6 +8213,14 @@
       "producer_script": "read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py"
     },
     {
+      "path": "results/runs/47648650616/extension-1-H020-60-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs/run.json",
+      "bytes": 13469,
+      "sha256": "2c5285b82e3dea360ea5833614923a0d3825156e0ae887c42f93b717b3e2443f",
+      "git_blob": "5101ec19064a208476682ea55d3aa3bb7cce0672",
+      "source_commit": "a6f39a053e718ad81c0882a18e3990f40e7e175c",
+      "producer_script": "amplitude_H020_fixed60_full_endpoint_from_its_measured_80th_field_4f20805d.py"
+    },
+    {
       "path": "results/runs/47648650616/extension-1-read-K81-M11-saddle-completed-source-progress-and-original-stop/run.json",
       "bytes": 2803,
       "sha256": "2da6307ab20f2c3b71d8fbc305b2847a1a9c0ba59c714c4bfb89430f603394f1",
