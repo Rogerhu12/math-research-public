@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1214（已证明）**　[原whole导数在固定E289上的单孔Coleman留数](results/R1214-a-single-coleman-residue-on-e289-for-the-original-whole-derivative.md)。由固定tame模参数φ及真实CM Frobenius β构造a=[β^{24φ(L)}−1]∘φ，把全部supersingular像归O；真过收敛微分经restriction/trace成为E289去O上的Ω。精确−res(FηΩ)=12α³(α^b−1)(1−β/α)(α^m−1)degφ/c·D，所有因子非零；原whole坏等价于该Ω有全局dagger原函数。
+
 - **R1213（已证明）**　[原完整测度的互补权CM乘积与精确群环普通投影](results/R1213-the-full-original-measure-on-the-complementary-weight-cm-theta-product.md)。保留[u/v]的完整Λ系数，真实两列范壳与父子树在每Λ_k上给j≥k后精确恒等式α^-jU^j D_MP=12α³(α^b−1)𝓜 D_Mf289,α。原有限坐标经ray字符分解成两全p剔除普通CM族；Pilloni Prop6.2给固定p的小权盘共同过收敛域，原导数成为真实权二微分。
 
 - **R1212（已证明）**　[固定17次环类扩张的全部非平凡L值与范数零Sha有限](results/R1212-the-fixed-degree-seventeen-extension-and-its-finite-norm-zero-sha.md)。原Gaussian V₅非零与137-torsion theta系数在17未分歧，给全部32个order17/34质量非零；真实移动CM邻点的toric class sum经Waldspurger推出E1/E137在C17环类扩张每非平凡角色的中心L值非零。反射固定17次域L上的范数零Res因子为GL2型秩零模阿贝尔簇，MW和Sha有限，E137(L)仍秩二。

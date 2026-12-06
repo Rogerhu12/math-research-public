@@ -237,3 +237,6 @@
 
 
 2026-12-06（Asia/Taipei；2026-12-06 03:25:20 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1213 保留[u/v]的完整Λ系数，真实两列范壳与父子树在每Λ_k上给j≥k后精确恒等式α^-jU^j D_MP=12α³(α^b−1)𝓜 D_Mf289,α。原有限坐标经ray字符分解成两全p剔除普通CM族；Pilloni Prop6.2给固定p的小权盘共同过收敛域，原导数成为真实权二微分。 根核两列方向[u/v]、p父子计数、完整旧R resolvent、O_K⊕JO_K整坐标、ray角色及模一Eis特化；直接读Pilloni Prop6.2、Castella§3.1、BDV§4.2，一律保留fixed-p小权盘范围。 主目标仍未完成，继续原指定门。
+
+
+2026-12-06（Asia/Taipei；2026-12-06 03:25:25 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1214 由固定tame模参数φ及真实CM Frobenius β构造a=[β^{24φ(L)}−1]∘φ，把全部supersingular像归O；真过收敛微分经restriction/trace成为E289去O上的Ω。精确−res(FηΩ)=12α³(α^b−1)(1−β/α)(α^m−1)degφ/c·D，所有因子非零；原whole坏等价于该Ω有全局dagger原函数。 根核标记SS的m=24φ(L)、δ单位但Normδ可被p除、有限平坦trace在ramification正则、cohom Φ与U关系、普通投影极限；用单孔多项式逼近独立核res(Hη)=0，不假定原每个SS留数零。 主目标仍未完成，继续原指定门。

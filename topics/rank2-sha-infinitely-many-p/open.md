@@ -161,3 +161,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1213 后的原门
 
 [原完整测度的互补权CM乘积与精确群环普通投影](results/R1213-the-full-original-measure-on-the-complementary-weight-cm-theta-product.md) 已登记。完整Λ等式、互补权1±s及实际有限旧R位移均已支付，且未假定坏tame处triple-product插值。各有限商的精确非零不决定平凡角色原一阶；仍须指定普通标量D横向非零。小权盘的共同半径不被扩大为所有p/所有有限角色的统一半径。
+
+
+## R1214 后的原门
+
+[原whole导数在固定E289上的单孔Coleman留数](results/R1214-a-single-coleman-residue-on-e289-for-the-original-whole-derivative.md) 已登记。原D已经是指定单孔留数，且trace的ramification、Frobenius functoriality与exact项留数全付。这个重写仍没有证明留数横向非零；须对真正Ω的主部/CM单位或独立算术点比较取值，不能用非零Fη或非零全局源替代。

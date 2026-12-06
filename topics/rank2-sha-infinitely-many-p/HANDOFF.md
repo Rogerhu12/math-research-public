@@ -46,9 +46,11 @@ R1205–R1209 的全原导数固定E289极限、Gaussian V5严格非零与C34谱
 
 - [R1213](results/R1213-the-full-original-measure-on-the-complementary-weight-cm-theta-product.md)：全Λ_k在j≥k精确投影到原𝓜，两个真实CM普通族权1±s；Pilloni付固定p局部权盘过收敛，原D是权二真微分，原一阶非零仍欠。
 
+- [R1214](results/R1214-a-single-coleman-residue-on-e289-for-the-original-whole-derivative.md)：a=[β^m−1]φ把SS集中O，Ω真有限trace；−res(FηΩ)=显式非零因子·D，原whole坏⇔Ω有dagger primitive。指定留数非零仍待付。
+
 ## 当前接续
 
-R1210–R1212已逐条推送，API已恢复、终端仍502。R1213完整Λ与互补权真CM族已核；单孔Coleman留数在审，后接实际留数非零。原群环平方及一次完整Hecke星形边界稿已收到，继续独立审查与真正单邻输入。
+R1214原D已严格识别为E289上的单孔留数；继续寻找真实Ω主部和独立CM单位/点比较。R1213完整Λ已接真实过收敛CM族；原群环平方与一次完整Hecke星形边界仍在审。API恢复后逐条推送；终端恢复重试，真实pull时限继续跟踪。
 
 ## 公共计算回执
 
@@ -68,4 +70,4 @@ R1149/R1151/R1162/R1182 及原2/17 theta-ratio异常处的全部公共脚本、�
 
 - 公开最后成功实际 pull：2026-12-06 02:58:17 UTC回收成功回执，读到da83fb71fcbed8f956cd0401ebc49126079b3329；根/题README diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
 - 私库最后确证实际pull：2026-12-06 03:02:54 UTC回收成功回执，读到184e69f7b30f98e84509eebe9b0e81a0c6b50227；根README diff空，blob仍 f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。
-- 本次API根/题规则核验：2026-12-06 03:25:20 UTC，读到b18b3981f7d01c4330e1f88ab6e2438134475a06，hash仍同上。
+- 本次API根/题规则核验：2026-12-06 03:25:25 UTC，读到6a3f9d8085769894acf8a2569b7863800bc3874b，hash仍同上。
