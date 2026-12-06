@@ -1,0 +1,18 @@
+{
+  "name": "a30-K81-M13-added-work-on-actual-M11-well-and-saddle",
+  "script": "fold_a30_K81_M13_new_material_work_at_the_measured_M11_well_and_saddle_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a30_K81_M13_new_material_work_at_the_measured_M11_well_and_saddle_4f20805d.json",
+    "--request-sha",
+    "3e9efc43e2a0b492c610291fee9f17e6614f65ec5e2a2164ffd957c803c13c07",
+    "--minutes",
+    "265"
+  ]
+}
