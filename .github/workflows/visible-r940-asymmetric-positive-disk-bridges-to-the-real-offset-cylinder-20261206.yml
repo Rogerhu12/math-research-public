@@ -1,0 +1,69 @@
+name: Actual asymmetric positive-disk bridges to the true long offset cylinder
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261206-run-asymmetric-positive-disk-bridges-to-the-real-offset-cylinder-once.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r940-actual-asymmetric-positive-double-20261206
+  cancel-in-progress: false
+jobs:
+  actual-asymmetric-bridges:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      SCRIPT: topics/visible-flex-new-mechanism/scripts/r940_construct_actual_asymmetric_two_jet_annuli_from_the_positive_exit_disk_to_the_offset_reflection_equator.py
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261206-actual-asymmetric-bridges-to-the-longer-offset-cylindrical-equator.json
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_construct_actual_asymmetric_two_jet_annuli_from_the_positive_exit_disk_to_the_offset_reflection_equator.py
+            /topics/visible-flex-new-mechanism/computations/20261206-actual-asymmetric-bridges-to-the-longer-offset-cylindrical-equator.json
+      - name: Verify current rules and the actual scientific input
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib,os
+          def blob(data):
+              return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          pairs=[('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),
+                 ('topics/visible-flex-new-mechanism/README.md','54ea7190110fd3437ef032ea4d51363d401ac264'),
+                 (os.environ['SCRIPT'],'1e5b109273e2dda36fc89814e47062c53fee25d5'),(os.environ['CONFIG'],'dcbf5c7902f7ec5b8f734e9ff0d39708f4d5f00d')]
+          for name,want in pairs:
+              actual=blob(Path(name).read_bytes())
+              assert actual==want,(name,actual,want)
+              print('PINNED_ACTUAL_INPUT',name,actual,flush=True)
+          compile(Path(os.environ['SCRIPT']).read_bytes(),os.environ['SCRIPT'],'exec')
+          PY
+      - name: Prepare the physical geometry solver
+        run: |
+          python3 -m venv "$RUNNER_TEMP/asymmetric-bridge-runtime"
+          "$RUNNER_TEMP/asymmetric-bridge-runtime/bin/pip" install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Construct and retain the new complete asymmetric annuli
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          "$RUNNER_TEMP/asymmetric-bridge-runtime/bin/python" "$SCRIPT" --config "$CONFIG" --out actual-asymmetric-positive-double-bridges
+      - name: Preserve all new complete two-jet fields and actual histories
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: actual-asymmetric-positive-double-bridges
+          path: actual-asymmetric-positive-double-bridges/
+          if-no-files-found: error
+          retention-days: 45
