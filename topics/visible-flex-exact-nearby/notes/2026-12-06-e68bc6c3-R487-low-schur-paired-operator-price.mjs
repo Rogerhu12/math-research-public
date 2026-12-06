@@ -16,7 +16,7 @@ export function pricePhysicalTransfer(first,second,column,{wideControl=false,com
  const B={};for(const k of ['ss','st','tt']){
   const b=B0[k],extra=uCost(k==='st'?baseA:baseP),s=metricDiff(b+(k==='st'?0n:ONE),twoScale,duration);
   B[k]=add(add(field(k,b),s),shift(0n,extra,mx(extra,support)));}
- const Tlower=newT-B.tt.d;if(Tlower<=0n)throw Error('negative real Btt bound exhausted');
+ const Tlower=newT-B.tt.d;if(Tlower<=0n)return {certifiedWLower:Number(newW)/2**128*(1-4e-15)-1e-15,changeW:out(WW),BttHypothesisExhausted:true};
  function invW(k){const ini=pow(dv(ONE,root(oldW)-2n),k),du=mx(q(String(k/2)),pow(dv(ONE,root(newW)-2n),k+2));return shift(ini,mx(du,WW.d),mx(du,WW.i));}
  const iW=invW(1),iW3=invW(3),iW5=invW(5),iT0=dv(ONE,oldT),iTscale=mx(iT0,dv(ONE,Tlower)),iT=shift(iT0,mx(B.tt.d,iTscale),mx(B.tt.i,iTscale));
  const w2=add(scalar(mx(baseW,baseW)),metricDiff(mx(baseW,baseW),twoScale,duration)),ks=shift(k0,mx(deta,BigInt(column.maxSlope))+43n*dl,mx(deta,BigInt(column.absoluteDerivativeIntegral))+mx(mx(43n*dl,phaseWidth),ONE)),

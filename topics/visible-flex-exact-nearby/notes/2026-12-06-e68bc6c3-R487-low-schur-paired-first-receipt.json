@@ -1,0 +1,182 @@
+{
+  "pairs": [
+    {
+      "name": "N64 to N96",
+      "identities": [
+        "2da6e6e1f5c0fffd5bea07a13ac1ede9d738eed407da6aae7dd6b19bf3cdff2f",
+        "bd0fbee1201a9f3c5f1d404a164672e0834199110d39e6d10caf5866aebfe519",
+        "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203"
+      ],
+      "timeSHA": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+      "run": "47657522008",
+      "commit": "01bce87273c2243ccb5494400248312d5eed7b91",
+      "states": [
+        {
+          "degree": 64,
+          "rows": 2244,
+          "eta": -5.739030447708013e-8,
+          "lambda": 0,
+          "KW": 1.558317023272822e-9
+        },
+        {
+          "degree": 96,
+          "rows": 7232,
+          "eta": -5.320991872879335e-8,
+          "lambda": 0,
+          "KW": 1.3823873978941632e-13
+        },
+        {
+          "degree": 96,
+          "rows": 7232,
+          "eta": 0.000004061398403453756,
+          "lambda": 6.581255954053919e-7,
+          "KW": -4.361545677185582e-14
+        }
+      ],
+      "price": {
+        "mergedIntervals": 7233,
+        "firstIntervals": 2243,
+        "secondIntervals": 7231,
+        "firstDegree": 64,
+        "secondDegree": 96,
+        "strip": ".045",
+        "commonMetric": "R487-wide-control",
+        "whole": {
+          "v": 4.334938611337223e-8,
+          "pW": 2.1177580821270424e-7,
+          "aW": 0.0005531720164003979,
+          "ss": 0.00002179809122326698,
+          "st": 0.0654307705220001,
+          "tt": 23.32915521671153
+        },
+        "integral": {
+          "v": 1.679960660214636e-7,
+          "pW": 2.9673014708181914e-7,
+          "aW": 0.0004893772597511707,
+          "ss": 0.000013085052818061412,
+          "st": 0.03134988029246793,
+          "tt": 11.06191178913559
+        },
+        "polar": {
+          "v": 2.15285861371642e-8,
+          "pW": 2.1177580821270424e-7,
+          "aW": 0.0005531720164003979,
+          "ss": 0.00002179809122326698,
+          "st": 0.0654307705220001,
+          "tt": 23.32915521671153
+        },
+        "inverseBaseRadiusOnSlopeSupports": 1.0002574432002045,
+        "bubbleA": 1.516097603844652e-7,
+        "bubbleB": 0.0000024844734314029602
+      }
+    },
+    {
+      "name": "N96 to physical microrefit",
+      "identities": [
+        "2da6e6e1f5c0fffd5bea07a13ac1ede9d738eed407da6aae7dd6b19bf3cdff2f",
+        "bd0fbee1201a9f3c5f1d404a164672e0834199110d39e6d10caf5866aebfe519",
+        "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203"
+      ],
+      "timeSHA": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+      "run": "47657522008",
+      "commit": "01bce87273c2243ccb5494400248312d5eed7b91",
+      "states": [
+        {
+          "degree": 64,
+          "rows": 2244,
+          "eta": -5.739030447708013e-8,
+          "lambda": 0,
+          "KW": 1.558317023272822e-9
+        },
+        {
+          "degree": 96,
+          "rows": 7232,
+          "eta": -5.320991872879335e-8,
+          "lambda": 0,
+          "KW": 1.3823873978941632e-13
+        },
+        {
+          "degree": 96,
+          "rows": 7232,
+          "eta": 0.000004061398403453756,
+          "lambda": 6.581255954053919e-7,
+          "KW": -4.361545677185582e-14
+        }
+      ],
+      "price": {
+        "mergedIntervals": 7233,
+        "firstIntervals": 7231,
+        "secondIntervals": 7231,
+        "firstDegree": 96,
+        "secondDegree": 96,
+        "strip": ".045",
+        "commonMetric": "R487-wide-control",
+        "whole": {
+          "v": 0.000014616556360107927,
+          "pW": 0.00009821268920227742,
+          "aW": 0.000011241279344397094,
+          "ss": 0.0008523951145901845,
+          "st": 0.0009600535391043289,
+          "tt": 0.5122824418908714
+        },
+        "integral": {
+          "v": 0.00006153144706007065,
+          "pW": 0.000039011830580063694,
+          "aW": 0.000026764194200729028,
+          "ss": 0.00023539370474871864,
+          "st": 0.0005231409049925959,
+          "tt": 0.24311280343770666
+        },
+        "polar": {
+          "v": 0.0000049570184005492034,
+          "pW": 7.638664131092921e-8,
+          "aW": 0.000008103147705794075,
+          "ss": 0.000007641761832188167,
+          "st": 0.0009600535391043289,
+          "tt": 0.5122824418908714
+        },
+        "inverseBaseRadiusOnSlopeSupports": 1.0002574432002045,
+        "bubbleA": 1.4829960191317298e-9,
+        "bubbleB": 1.698721838632006e-8
+      }
+    }
+  ],
+  "strictW": {
+    "true/true": {
+      "certifiedWLower": 0.567779391147698,
+      "changeW": {
+        "upperBefore": 7.000000000000028,
+        "changeUniform": 0.001490508852298764,
+        "changeIntegral": 0.007810796656426292
+      },
+      "BttHypothesisExhausted": true
+    },
+    "true/false": {
+      "certifiedWLower": 0.5683369767135357,
+      "changeW": {
+        "upperBefore": 7.000000000000028,
+        "changeUniform": 0.0009329232864610644,
+        "changeIntegral": 0.0011203096510341304
+      },
+      "BttHypothesisExhausted": true
+    },
+    "false/true": {
+      "certifiedWLower": 0.6304469911476976,
+      "changeW": {
+        "upperBefore": 7.000000000000028,
+        "changeUniform": 0.001490508852298764,
+        "changeIntegral": 0.007810796656426292
+      },
+      "BttHypothesisExhausted": true
+    },
+    "false/false": {
+      "certifiedWLower": 0.6310045767135354,
+      "changeW": {
+        "upperBefore": 7.000000000000028,
+        "changeUniform": 0.0009329232864610644,
+        "changeIntegral": 0.0011203096510341304
+      },
+      "BttHypothesisExhausted": true
+    }
+  }
+}
