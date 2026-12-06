@@ -1,0 +1,53 @@
+{
+  "case": "H020_soft_sync",
+  "sources": {
+    "registration": {
+      "path": "parameters/contact_H020_soft_sync_230_actual_first_return_4f20805d.json",
+      "publication": "a92dd7c062d2ae4588b637bfe00fa761ff28dbf7",
+      "bytes": 11288,
+      "sha256": "93f7b33eb37197a0cace4c930dd583608fd21dd4f0d1491352f1eef17a9dc2dd"
+    },
+    "manifest": {
+      "path": "results/runs/47585025169/extension-1-contact-H020-soft-sync-measured-55-and-next-field-to-first-return/run.json",
+      "publication": "c1ad9afc788534423047fd5726d176d759640359",
+      "bytes": 30107,
+      "sha256": "93f18272827a43526f19c88401b492ded83cd91275f8d4e26ec38be173163b51"
+    },
+    "pointer": {
+      "path": "results/runs/47585025169/extension-1-contact-H020-soft-sync-measured-55-and-next-field-to-first-return/output/source_path_progress.json",
+      "publication": "c1ad9afc788534423047fd5726d176d759640359",
+      "bytes": 17786,
+      "sha256": "f8b1214b97a2f04828219f024c66fe3a11e371bc4340dbffebefef32ad2402d9"
+    },
+    "before": {
+      "path": "results/runs/47585025169/extension-1-contact-H020-soft-sync-measured-55-and-next-field-to-first-return/output/source_step_011.json",
+      "publication": "c1ad9afc788534423047fd5726d176d759640359",
+      "bytes": 4622,
+      "sha256": "b741226ff9982c4a0864697938700035693799213be52a0eda1e613c53afcfa8"
+    },
+    "held": {
+      "path": "results/runs/47585025169/extension-1-contact-H020-soft-sync-measured-55-and-next-field-to-first-return/output/source_step_012.json",
+      "publication": "c1ad9afc788534423047fd5726d176d759640359",
+      "bytes": 4851,
+      "sha256": "f9747ffdbcca2cf7b9b7cf3c415b88b9d96f5df5b9f229ca9fd2c74f27bb5655"
+    },
+    "physical": {
+      "path": "results/runs/47585025169/extension-1-contact-H020-soft-sync-measured-55-and-next-field-to-first-return/output/physical_012.json",
+      "publication": "c1ad9afc788534423047fd5726d176d759640359",
+      "bytes": 18213,
+      "sha256": "3e634c97c7734ae5b58ec7938322fc1d8664c781115809fac9e8c49cf1d39ddd"
+    },
+    "failure": {
+      "path": "results/runs/47585025169/extension-1-contact-H020-soft-sync-measured-55-and-next-field-to-first-return/output/failure_select.json",
+      "publication": "c1ad9afc788534423047fd5726d176d759640359",
+      "bytes": 6202,
+      "sha256": "68ab7dee610077241ca20b76886be1de70109bbc74014379f5947db31a740820"
+    },
+    "times": {
+      "path": "results/runs/47585025169/extension-1-contact-H020-soft-sync-measured-55-and-next-field-to-first-return/output/actual_material_search_call_times.json",
+      "publication": "c1ad9afc788534423047fd5726d176d759640359",
+      "bytes": 7643,
+      "sha256": "0a489eeedd1bf382865ef329f9eaa0cbd9407fb8a8d2b68df367968fda85b785"
+    }
+  }
+}
