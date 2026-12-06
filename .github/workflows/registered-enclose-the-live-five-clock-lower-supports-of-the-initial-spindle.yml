@@ -69,13 +69,13 @@ jobs:
                       (root/'registered'/rec.get('destination',rec['name'])).write_bytes(data)
               out.unlink()
           PY
-      - name: Read all five stopped shoulder supports at their real heights and true normal angles
+      - name: Read all five stopped shoulder supports and the native sections below the first mirror knot
         run: |
           python - <<'PY'
           import hashlib,json,os,runpy,sys,time,traceback
           from pathlib import Path
           project=Path(os.environ['PROJECT']);cfg=project/os.environ['CFG'];raw=cfg.read_bytes();c=json.loads(raw)
-          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()=='deffca914fc7d366fdbd1c105fccfa4a59e3bf71'
+          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()=='76dab8ff4b5d2c481f59de21bffe4a8b0c4c6d28'
           for path,sha in {c['source_script']:c['source_git_blob'],**c['dependency_blobs']}.items():
               data=(project/path).read_bytes()
               assert hashlib.sha1(b'blob '+str(len(data)).encode()+bytes([0])+data).hexdigest()==sha,path

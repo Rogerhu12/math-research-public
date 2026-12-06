@@ -356,7 +356,9 @@ def main(cfg,src,out):
     stop=p.q(meta['normalized_d']);fade=p.q(meta['normalized_fade'])
     rel=meta['released_options'];release=p.q(rel['release']);end=p.q(rel['end'])
     clocks=[(stop,fade)]+[(p.q(d),p.q(f)) for d,f in rel['clocks']]
-    lower=lo+Q(1,5000);upper=lo+max(2*d+f for d,f in clocks);table=LiveNative(src)
+    lower=lo;upper=lo+max(2*d+f for d,f in clocks);table=LiveNative(src)
+    first=mer[0].knots[0];last=mer[0].knots[-1];blend=p.q(.0002)
+    if mer[1].knots[0]!=first or first+blend>table.z[-1] or upper>=last:raise ValueError('The two true mirror cut spans or their certified donor coverage changed')
     if table.z[0]!=lo or table.z[-1]<lo+max(Q(3,2)*d for d,f in clocks):raise ValueError("Native atlas does not cover all five true stations")
     if not lower<upper<hi-2*stop-fade:raise ValueError(('Invalid actual certified-height window',str(lower)))
     with np.load(src/op['metadata'].replace('.json','.npz')) as a:
@@ -378,7 +380,7 @@ def main(cfg,src,out):
                 if co:patches.append((C,E,V,R,co))
     if len(patches)!=186:raise ValueError('Unexpected first four compact layers')
     cuts=sorted({lower,upper}|{v for m in mer+[w[0]] for v in m.knots if lower<v<upper}
-                             |{v for v in tensor.breaks+[release,end]+[v for d,f in clocks for v in (lo+d,lo+2*d,lo+2*d+f)] if lower<v<upper})
+                             |{v for v in tensor.breaks+[release,end,first,first+blend]+[v for d,f in clocks for v in (lo+d,lo+2*d,lo+2*d+f)] if lower<v<upper})
     rows=[]
     for l,u in zip(cuts,cuts[1:]):
         q=max(1,int(np.ceil(float((u-l)*op['z_parts_per_unit']))))
@@ -387,7 +389,19 @@ def main(cfg,src,out):
     rrays=sharp.ray_grid(op['support_normals']);rex=p.angular_corrections(rrays);cosine=p.arf((arb.pi()/op['support_normals']).cos())
     result=[];strips=[];remaining=0;patches_hit=0;rhov=np.inf
     for step,(l,u) in enumerate(rows):
-        z=p.bound(l,u);M=[v.span(l,u) for v in mer];W=[v.span(l,u) for v in w]
+        z=p.bound(l,u)
+        if u<=first:
+            M=[table.axis(z,k)[:3] for k in (0,1)]
+        else:
+            if l<first:raise ValueError('The native-to-polynomial mirror interface straddles a chamber')
+            M=[v.span(l,u) for v in mer]
+            if l<first+blend:
+                if u>first+blend:raise ValueError('The literal open-collar restoration straddles a chamber')
+                eta,etaz,etazz=switch(z,first,first+blend)
+                for k,poly in enumerate(M):
+                    H=table.axis(z,k);a,b,d=[poly[m]-H[m] for m in (0,1,2)]
+                    M[k]=[H[0]+eta*a,H[1]+eta*b+etaz*a,H[2]+eta*d+2*etaz*b+etazz*a]
+        W=[v.span(l,u) for v in w]
         H=lower_field_terms(z,M,fr,terms,W,tr,ex,arms,release,end,clocks,table,l,u,lo);rhov=min(rhov,H[5].l.min())
         if min(H[0].l.min(),H[5].l.min())<=0:
             bad=np.arange(n);mins=None;hits=0
