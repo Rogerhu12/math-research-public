@@ -62,3 +62,6 @@ For the already audited Lean commit f4299ce9096c29d65393aec86c31cfbd94ba0ac7, ro
 - 已全文读 public GPT62-ShaPair-6f31c8b2-20261206 HANDOFF 与 R1，commit ea01c4b64d316660dde1b7e675c91a507e40e3b9：固定原M的全p^a像、全跨p独立性、singular Cartan幂分布与metabelian误差。R124之depth-one联合分布归其§§1–3；R124只新增有效cutoff与稀疏筛。原Brandt比较未付。
 - 已全文读 private Astra-Sha2-95751727-20261202 HANDOFF 与 R337-E137-ramified137-whole-primary-finite.md，research daa9e1ee888434cfc60717e218e68a7adb36e9b2、canonical dfd510c70b0e42523191e23679c114ac59d66907。其通常137∞ Sel corank2由good E1的ramified χ137 branch、Kato characteristic-zero augmentation bound、同步κχλ_T变量与精确modular symbols给出，故E137整个137-primary有限；没有声称阶1。依用户授权引用已登记证明，不重复其证书。坏2和rank2归Evink–Top–Top。该固定坏素数不代替无穷good p。
 - R127 parity来源重新核 [Dokchitser–Dokchitser Annals 172 (2010), Th.1.4](https://annals.math.princeton.edu/wp-content/uploads/annals-v172-n1-p11-p.pdf)，陈述是所有E/Q、所有p的p∞-Selmer parity，无Sha finiteness前件。
+
+
+2026-12-06 16:52:39 UTC — R129整延拓根核：[Conrad, Finite Group Schemes over Bases with Low Ramification](https://math.stanford.edu/~conrad/papers/gpscheme.pdf)，Lemma 4.1，作者稿p36。其generic-fibre fully faithful exact结论对完整p-power finite-flat范畴、e<p−1成立，足以此处e=1的每一层；未把单层p结论无证外推。

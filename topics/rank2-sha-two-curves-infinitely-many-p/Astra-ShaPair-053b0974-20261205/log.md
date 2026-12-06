@@ -211,3 +211,5 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 2026-12-06 16:49:20 UTC — 登记R126固定q的原互反与第二惯星条件密度，root/global全文核Sah restriction、四真实characters、唯一同Frob平方和h=4常数。保母项非零前件，不把relaxed rank-zero类当作原源供给。继续跨division真母的统一结构，主目标未成。
 
 2026-12-06 16:50:38 UTC — 登记R128跨q真实母家族：root/global全文核两star行、local j≠c transport、可分单位和同Frob realization，得到统一交替A_p。未用原angular对称性直接冒充MW交替；原系数非零仍缺，主目标未成。
+
+2026-12-06 16:52:39 UTC — 登记R129实际Z/p^a quotient与定量whole-primary蕴涵，root/global核integral BLR代数、finiteSha lift独立性、Sah+Nakayama、A/ker q中的invariant division lift及任意Q双奇异消失。根近读Conrad Lem4.1原文，确认full p-power finite-flat而非仅p torsion。非零原角的跨p供给仍缺，主目标未成。

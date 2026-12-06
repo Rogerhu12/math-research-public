@@ -38,13 +38,15 @@ R125用真正Tw_c双线性对偶求出原mixed奇异像b(S_M)=Ann(I_O)，并在o
 
 [R128跨division素数的同一交替母映射](results/R128-supplement-a-fixed-alternating-map-for-all-division-mothers.md)用两个原finite/singular行和rank-zero Green互反，将同一Hamilton对称系数的全部真实母类统一为d_q z_q=A_p λ_q，其中A_p:S∨→S交替、d_q为逐q显式单位。对任意有限q列表，同一新惯Frob可实现指定projective λ_s并使全部Green行非零；未把两place任意独立。D=2时A_p=a_p P∧P′，D≥3时A_p=0；a_p非零的跨p供给仍缺。
 
+[R129整p^a真商与原角的whole-primary消失](results/R129-the-entire-split-primary-part-of-the-original-angular-product.md)将R118的原period/Frob规范整升为Z/p^a单份商；矩阵代数证明、有限flat延拓、两place同Frob与任意Q的实际norm cocycle均逐层给出。对大split p，若通常Sha含阶p^a元，则所有good Q≡1 mod8且p^a|Q−1的两个原137×1角乘积皆为p^a次幂；若whole主部无限，则所有Q的原角p-primary皆平凡。反向一次mod p^a原角非零即界定whole Sha指数≤p^(a−1)，有限例外独立a。尚未证明无穷研究p有这样的非零角。
+
 只有完整证明列results，有限数证列notes。当前继续整p^a真实商、compatible标量和原母项/指定CM类的非消失，主目标未成。
 
 ## 实际同步与规则
 
 最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；已审稿续交。16:03:58 API重读私根同blob，private_read_commit为只读更新，非actual pull。
 
-- public_read_commit: adc1d5880d6b16ee2a90ef87a7de01505c5d4637
+- public_read_commit: 272857eb0884b3b400158ab6775c7037054b499d
 - private_read_commit: 52cc90ca2cc8a96305ba54f2ca41bcd28294d625
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
