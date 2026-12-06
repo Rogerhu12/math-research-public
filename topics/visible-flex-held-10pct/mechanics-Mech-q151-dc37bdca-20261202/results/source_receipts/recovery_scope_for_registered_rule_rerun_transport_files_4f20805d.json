@@ -1,0 +1,201 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "kind": "offline_scope_evaluation_on_original_signed_recovery_registries",
+  "base": {
+    "commit": "16af5ea4c3f9c78c086da55f15ec5052901f2c2d",
+    "script": "scripts/restore_archived_run_manifests_4f20805d.py",
+    "blob": "4fa50ee7b415dac0add1129ed7d795c0b75ee210",
+    "sha256": "faaf9f4c9e57b58ecf21356317a738c60463863f4c2df5426935438cbb2bd9ad"
+  },
+  "fixed": {
+    "commit": "99ca76da45316d0a63613dbf90afcc234cb6f57d",
+    "script": "scripts/restore_archived_run_manifests_4f20805d.py",
+    "bytes": 69498,
+    "sha256": "c6ab26c53a1bffad47807a1b43a662262ae669c86555115f5e15127db250ced0"
+  },
+  "source_catalogs": [
+    {
+      "name": "archived_saved_field_index_members_and_completed_runtime_reports_276_01_4f20805d.json",
+      "path": "results/source_receipts/archived_saved_field_index_members_and_completed_runtime_reports_276_01_4f20805d.json",
+      "bytes": 81859,
+      "sha256": "5c71172416c34f41a6995975312fda0f4f7c37c364624816b3a99ddcf0e0f39e"
+    },
+    {
+      "name": "archived_saved_field_index_members_and_completed_runtime_reports_276_02_4f20805d.json",
+      "path": "results/source_receipts/archived_saved_field_index_members_and_completed_runtime_reports_276_02_4f20805d.json",
+      "bytes": 41812,
+      "sha256": "9f67e29c6bd608f09ca6936cb149fb569d6f796edc759587585ef31d22bdc1fb"
+    },
+    {
+      "name": "archived_completed_numerical_block_member_indexes_276_4f20805d.json",
+      "path": "results/source_receipts/archived_completed_numerical_block_member_indexes_276_4f20805d.json",
+      "bytes": 65545,
+      "sha256": "5a027bcd142395a07c1383d70556efa21f0e5999869d305d3e25436b32036c8b"
+    }
+  ],
+  "prior_scope": {
+    "old_field_indexes_and_transport": {
+      "assessed": 181,
+      "passed": 164,
+      "rejected": 17
+    },
+    "completed_fold_block_indexes": {
+      "assessed": 71,
+      "passed": 71,
+      "rejected": 0
+    }
+  },
+  "new_scope": {
+    "old_field_indexes_and_transport": {
+      "assessed": 181,
+      "passed": 181,
+      "rejected": 0
+    },
+    "completed_fold_block_indexes": {
+      "assessed": 71,
+      "passed": 71,
+      "rejected": 0
+    },
+    "test_method": "Read the complete source catalogs and apply their path length, record type, run, case, output-relative suffix, index schema, mode, and block limits to each literal path. This receipt covers those predicates only. The original Python restore with its Git/SHA checks is exercised by the scheduled workflow."
+  },
+  "changed_matches": [
+    {
+      "path": "results/runs/47601112973/extension-10-rules-refresh/output/registered_blob_prefetch.json",
+      "kind": "completed_blob_transport",
+      "git_blob": "feab3c8e7023b66d6e9b09d391b492a1b7a30dba",
+      "sha256": "d892782533ff8f55dc7f64e30a7ce0304ce87e9261ea448d87f08cdfbb241b0e"
+    },
+    {
+      "path": "results/runs/47601112973/extension-11-rules-refresh/output/registered_blob_prefetch.json",
+      "kind": "completed_blob_transport",
+      "git_blob": "52d98550abfc216e5075bd87976c43f24631712a",
+      "sha256": "f2bf7fd051faf39732bf9d295ee7772321a3e3b82714e34c3b8cfffb3e54e37e"
+    },
+    {
+      "path": "results/runs/47601112973/extension-11-rules-refresh/output/W1_native_material_capture/capture.json",
+      "kind": "runtime_capture_without_new_fields",
+      "git_blob": "66a65c8af14bdb48dddc75676902d74fad552e6b",
+      "sha256": "1d2eaaec5a0757f5412cf5295dd8f59dcffdf158128224e463146b240ba077fe"
+    },
+    {
+      "path": "results/runs/47601112973/extension-12-rules-refresh/output/registered_blob_prefetch.json",
+      "kind": "completed_blob_transport",
+      "git_blob": "ab719724a401708ff6cb77c75121e0f4c37094d0",
+      "sha256": "228bacac61f153d490de6ec3506de06d4d525ae0955a9492b0c4e4f9af47523d"
+    },
+    {
+      "path": "results/runs/47601112973/extension-12-rules-refresh/output/W1_native_material_capture/capture.json",
+      "kind": "runtime_capture_without_new_fields",
+      "git_blob": "01fcb3b56ac44db73312aac765d6f762a38cced5",
+      "sha256": "d2c02292d0550f349341330f21991db1fb7cd5ab809f46534fe1942a20302862"
+    },
+    {
+      "path": "results/runs/47601112973/extension-13-rules-refresh/output/registered_blob_prefetch.json",
+      "kind": "completed_blob_transport",
+      "git_blob": "b45ddf60e7fd5e7016876316367e797807b610a1",
+      "sha256": "a50638d5dfd524b573ebae8ca97d1507b83d07ceff102aef509b4e730ba7ae57"
+    },
+    {
+      "path": "results/runs/47601112973/extension-14-rules-refresh/output/registered_blob_prefetch.json",
+      "kind": "completed_blob_transport",
+      "git_blob": "b3044d0525ee8c29adf29bf5d974fa79550effb7",
+      "sha256": "13a403bd85b6418a403a82a83291c3504e794af71fce6ab86d676cf6c4feabc5"
+    },
+    {
+      "path": "results/runs/47601112973/extension-14-rules-refresh/output/W1_native_material_capture/capture.json",
+      "kind": "runtime_capture_without_new_fields",
+      "git_blob": "a4c5fe6da5f0fbdd28b4a32a524804280d5669c4",
+      "sha256": "014913d33508888fc4d4ba4c44b675a956c46907e93618e135c0b383f3cc14e0"
+    },
+    {
+      "path": "results/runs/47601112973/extension-15-rules-refresh/output/registered_blob_prefetch.json",
+      "kind": "completed_blob_transport",
+      "git_blob": "965b2fc8e80f8e4b6ed1a4ef6ee7f79f7df52978",
+      "sha256": "574c875a8cf9aa04975eb0df90a2fe1a3d7b28de620ed162b7336556b5079082"
+    },
+    {
+      "path": "results/runs/47601112973/extension-15-rules-refresh/output/W1_native_material_capture/capture.json",
+      "kind": "runtime_capture_without_new_fields",
+      "git_blob": "552a931e695a4871778e0b0e1e36daae14fdf770",
+      "sha256": "9e90ec0fc5903c408b894efe0dc711b05dbbd809d5bf4940eceb99b838a451bc"
+    },
+    {
+      "path": "results/runs/47601112973/extension-16-rules-refresh/output/registered_blob_prefetch.json",
+      "kind": "completed_blob_transport",
+      "git_blob": "58742bf4736a11ff1be227221cbf1f83804280c2",
+      "sha256": "e3d531323a1dc33afc85a1fdca3a150d563348eea52b83fad24c8a566cb4c10c"
+    },
+    {
+      "path": "results/runs/47601112973/extension-16-rules-refresh/output/W1_native_material_capture/capture.json",
+      "kind": "runtime_capture_without_new_fields",
+      "git_blob": "a5be768b1cbbcee5b333d4fb437e19ab475f8cab",
+      "sha256": "d32d33acceff51321d47757e9aa97fbb091a62b2f3b90775c0665f4fa37b1b9f"
+    },
+    {
+      "path": "results/runs/47601112973/extension-17-rules-refresh/output/registered_blob_prefetch.json",
+      "kind": "completed_blob_transport",
+      "git_blob": "c41bfa438271a924f8ea7231072d65124a837d4f",
+      "sha256": "7a145cbc69418811d082e347d755e48bab6163299fc57300da8c59649455a81d"
+    },
+    {
+      "path": "results/runs/47601112973/extension-2-rules-refresh/output/W1_native_material_capture/capture.json",
+      "kind": "runtime_capture_without_new_fields",
+      "git_blob": "6c7e04c6eb0928789cf6ce8e93569ea627380806",
+      "sha256": "de52f13f3996ede9ba0c0aeea79bfb6888b2e0ab2f2d5b133f4e6b546f646336"
+    },
+    {
+      "path": "results/runs/47601112973/extension-4-rules-refresh/output/W1_native_material_capture/capture.json",
+      "kind": "runtime_capture_without_new_fields",
+      "git_blob": "a920581c0648132e2257293019c0176526a15d0f",
+      "sha256": "f809175c76c16b89dbc7b5fcdd33c453e168106513330fd555814e0ce2f4808a"
+    },
+    {
+      "path": "results/runs/47601112973/extension-5-rules-refresh/output/W1_native_material_capture/capture.json",
+      "kind": "runtime_capture_without_new_fields",
+      "git_blob": "e948060efa31b6c291f4ee50e04a4f2d95fbda9d",
+      "sha256": "8fcaad759d22f53cbcdcffc2644bad1c55de04917e9cfd00ac8d100796665aa3"
+    },
+    {
+      "path": "results/runs/47601112973/extension-7-rules-refresh/output/W1_native_material_capture/capture.json",
+      "kind": "runtime_capture_without_new_fields",
+      "git_blob": "1aba52a2162119d7b763b810789ceeb87fc6a489",
+      "sha256": "5a459a4349f50367f3a1b72bd1d15eb640b14404b782d7305dcefd860d300d15"
+    }
+  ],
+  "negative_cases": [
+    {
+      "change": "rules run id 47601112973 to 47601112974",
+      "scope_accepted": false
+    },
+    {
+      "change": "prefetch attempt 10 to unregistered attempt 9",
+      "scope_accepted": false
+    },
+    {
+      "change": "prefetch record type to numeric capture, same filename",
+      "scope_accepted": false
+    },
+    {
+      "change": "insert .. segment",
+      "scope_accepted": false
+    },
+    {
+      "change": "rules-refresh case to some-other-job",
+      "scope_accepted": false
+    },
+    {
+      "change": "regular file mode 100644 to symlink 120000",
+      "scope_accepted": false
+    },
+    {
+      "change": "completed block index path points to fields",
+      "scope_accepted": false
+    },
+    {
+      "change": "completed integration block count to 1",
+      "scope_accepted": false
+    }
+  ],
+  "numerical_jobs_run_by_this_receipt": 0,
+  "integrations": 0
+}
