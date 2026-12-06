@@ -80,3 +80,22 @@ $$
   \delta\ \ge\ \frac{c}{2}\sin\!\left(\frac{(\beta-b/r)_+}{2}\right).
 $$
 This last price only uses the intrinsic arclength and the normal radius. It applies together with the length-deficit inequality proved in the [whole upper mesh](R940-sliding-a-convex-auxiliary-disk-gives-the-entire-asymmetric-stadium-cap-a-macroscopic-material-chord-change-at-one-fixed-metric.md).
+
+## Total turning couples the true rim tangent and the true cap normal
+
+Write the true unit-speed boundary as $Y(s)$, with $T=Y_s$ and outward $N$. It remains a geodesic in the exact cap metric. By local convexity,
+$$
+ T'=-kN,\quad k=-B(T,T)\ge0,\qquad |N'|^2\le k/r,\qquad |N'|\le 1/r .
+$$
+On any arc of length $0<b\le\pi r$ the dot products of $N(s)$ with the two endpoint normals are bounded below by $\cos(s/r)$ and $\cos((b-s)/r)$. The sum of these lower bounds is at least $1+\cos(b/r)$. Consequently for the initial and final endpoint labels $i,j$ one has
+$$
+ (T_i-T_j)\cdot(N_i+N_j)\ge (1+\cos(b/r))\int_i^j k\,ds
+ \ge (1+\cos(b/r))\max\left\{
+ d_{S^2}(T_i,T_j),\ \frac r b d_{S^2}(N_i,N_j)^2\right\}.
+$$
+Indeed $\int k$ is the spherical length of the tangent image; Cauchy–Schwarz and the displayed derivative inequality give the second lower bound. Partition the whole closed rim into equal arcs $b$. Fenchel's total-curvature theorem then gives
+$$
+ \sum_i (T_i-T_{i+1})\cdot(N_i+N_{i+1})
+ \ \ge\ 2\pi(1+\cos(b/r)).
+$$
+This is a check on *jointly specified* positions, unit tangents and outward unit normals. It does not follow from assigning at each vertex any direction that clears the other sample points. It holds for the fixed smooth cap metric; the finite one-ppm positional hinge estimate in the linked whole-cap result is a separate argument.
