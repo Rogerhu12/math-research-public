@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [较小球全时平滑管与大于 1% 的余量](results/R940-all-smooth-core-balls-and-both-edge-fans-against-the-lower-solid-close-for-the-smaller-saddle.md)：87,864 个区域检测，四域归一面积 4、剩余 0。第二个光滑闭球族全时 reach≥.469897、初径≤4.64964839、材标位移≥1.39511408、未标位移>.0115248。共同度量与固定度量精化仍是主缺口。
+
 - [正的较小鞍盘与薄盖曲率窗](results/R940-a-smaller-saddle-disk-and-a-new-reflected-lid-keep-one-percent-curvature-room-in-the-hard-geometry-and-a-strict-complete-initial-diameter.md)：固定 Enneper 尺度，真实新 q=.8352、R=.47 的六跨球余>.001681，整初径≤4.64964639，已知硬片曲率余>1.071%，末初未标距离>.0115268。新全域管与共同 g 待证。[两真实圈点的连续设计上界](results/R940-two-points-of-one-saddle-rim-limit-the-curvature-room-of-a-continuum-of-smaller-reflected-lid-completions.md)覆盖 q=.80–.84，原四标及反射 quarter 下可用余<2%。
 
 - [已恢复初体的首个内在距离与径向曲率实算](notes/2026-12-06-the-first-intrinsic-distance-and-radial-curvature-system-on-the-restored-smooth-lobe-passes-its-physical-jacobian-but-accepts-no-shape-step.md)：305列真二jet导误6.174e−9；原native钟eikonal约715，1LP/8真幅0取，独曲率和自球拒绝；完整16746初点、线性系统与全部试体保留。
