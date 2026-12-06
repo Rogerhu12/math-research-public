@@ -1,0 +1,36 @@
+{
+  "attempt": "1",
+  "case": "read-H080-fixed-sync-return310-actual-3599-source-and-three-faces",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/read_H080_fixed_sync_return310_actual_3599_field_and_adjacent_surfaces_4f20805d.json",
+      "--plan-sha256",
+      "71b7458bd600e222fe2641c7edc0b1db006810e40d102dcea6999d89e24ca449",
+      "--out",
+      "{out}",
+      "--grid-dir",
+      "{grid}"
+    ],
+    "name": "read-H080-fixed-sync-return310-actual-3599-source-and-three-faces",
+    "script": "read_H080_fixed_sync_return310_actual_3599_field_and_adjacent_surfaces_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1771, "sha256": "54a8aeb3acbd1f18c3952b8566c0c0adad13d792d4a1703ed73353e358366074"},
+    "archive_restore_failure.json": {"bytes": 218, "sha256": "411311a2ebd3180d2ec511066a837515841111e5ad94671e693f930fbbec1f3d"},
+    "registered_blob_prefetch.json": {"bytes": 21278, "sha256": "731e0586b45dde857dc67cc606f41ab7c6396417049616aef59b13767e9b2f8a"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "f58570384f3f6ba8a508dd4ec122a0d31f0c32ee1b2d52a220e65b1539eb8d1e",
+  "run_id": "47686146545",
+  "script_sha256": "18db49d57fa28912298e15cf821aac40a5d8d37b2dc2d65fa8e27ac90c3f1241",
+  "solver_step": "skipped",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "54e14b2f59bda2d55f7ca4fb20b57f589d3e2345"
+}
