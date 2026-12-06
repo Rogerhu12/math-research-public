@@ -1,0 +1,8 @@
+{
+  "source_commit": "16af5ea4c3f9c78c086da55f15ec5052901f2c2d",
+  "retained_current_manifest": "results/runs/47650607735/extension-1-read-four-actual-held-paths-from-their-signed-253a-source-fields/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 198109581,
+  "registry_sha256": "0a8cfdab832a6e4a6d864debee0f40255c4ebcb557e68b659ec8c81b25967ce4"
+}
