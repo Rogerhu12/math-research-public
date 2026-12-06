@@ -107,3 +107,20 @@ The upper disk was then varied directly, retaining its material metric. Every ov
 | Spatial auxiliary case 35 | 6.67110 | 4.47537 | .46974 | $3.83\,10^{-12}$ | 4.34623 |
 
 These are piecewise-affine, nonconvex material immersions at the scale of individual faces. Face metric regularity and nonzero triangle area do not certify a local embedding along their edges or stars. The large support violations show that the three tested paths left the convex branch. At 32 stations the nine accepted steps gave $(6.61835,3.63424,.73742)$ and relative Gram error $5.61\,10^{-8}$. The full hard-receiver placement, positive normal tube and a smooth realization are still required. [Corrected positions, material subtriangles, kernel steps and measured strains](https://github.com/Rogerhu12/math-research-public/actions/runs/47711709736/artifacts/16013771497) · [Whole-mesh continuation source](../scripts/r940_continue_four_complete_registered_cap_meshes_in_their_edge_length_kernel_and_restore_every_material_subface.py).
+
+### Local curvature signs and a necessary movement for a normal tube
+
+For the same complete fields take $r=.94634$ and allow the unit normal at a given marked vertex to vary freely. A genuine closed extension with that reach has $2r|n\cdot d|\le |d|^2$ for every other marked chord $d$. If every vertex moves by at most $\delta$, the old chord must obey
+$$
+ |n\cdot d|\le (|d|+2\delta)^2/(2r)+2\delta .
+$$
+The following strict necessary movements were certified by rational boxes covering all possible unit directions at one actual vertex. The three charts each have normalized area four, with zero remainder. A separate signed-dihedral check used the actual oriented triangles. An interior star is counted as mixed when incident edges bend in both signs by more than $10^{-6}$ radians. This count diagnoses the discrete folds; the ordinary-ball exclusion uses only the measured coordinates and the displayed inequality.
+
+| Upper field | Interior stars with positive angular defect | Mixed positive stars after continuation | Necessary marked movement | Direction leaves |
+| --- | ---: | ---: | ---: | ---: |
+| Spatial auxiliary case 35, 16 stations | 35 | 27 | $>.0243936$ | 267 |
+| Spatial auxiliary case 62, 16 stations | 35 | 19 | $>.0363035$ | 195 |
+| Alternative planar polygon, 16 stations | 35 | 11 | $>.0372492$ | 228 |
+| Alternative planar polygon, 32 stations | 85 | 41 | $>.0571050$ | 102 |
+
+All four matched starting meshes had zero mixed positive stars under this definition. The archive also records ordinary and opposite-ball excesses for oriented area normals and for the local minimizers of the ordinary-ball tests. These estimated normals are candidate directors. The directional exclusion remains valid under an arbitrary choice of normal on a proposed thick completion. [World positions, signed dihedrals and complete interval cover](https://github.com/Rogerhu12/math-research-public/actions/runs/47712606176/artifacts/16013697097) · [Sphere direction kernel](../scripts/r940_bound_the_true_spatial_displacement_needed_to_round_three_large_terminal_positive_stadium_caps_to_the_required_normal_radius.py).
