@@ -1,0 +1,8 @@
+{
+  "source_commit": "a8acecbe04d10a230e54469218914c7fd0652a97",
+  "retained_current_manifest": "results/runs/47674598249/extension-1-read-H010-fixed45-full-and-fourth-actual-intermediate-material-controls/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2270,
+  "tracked_directory_before_bytes": 199994520,
+  "registry_sha256": "f64421e54c87842b1fc854acb4224b01fb6b5b1bc7cca261a32e47d624c564fd"
+}

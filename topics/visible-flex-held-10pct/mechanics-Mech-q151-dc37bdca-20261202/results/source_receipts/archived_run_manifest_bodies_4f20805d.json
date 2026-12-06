@@ -8563,6 +8563,14 @@
       "git_blob": "1916f431a468cfb53e75ffea8c11af15aa2577af",
       "source_commit": "2fdcf1c74e79abf3585df44f899a19a297417dc7",
       "producer_script": "read_a90_M13_second_wall_saddle_after_its_measured_537_G5_sources_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47674598249/extension-1-read-H010-60-control3-and-H020-45-full-intermediate-from-two-measured-archives/run.json",
+      "bytes": 2270,
+      "sha256": "ace089b4da6017f7a9a3f6bd1a33723792f06ccb6e345a5532ffb7d7fe8835d8",
+      "git_blob": "5a68a24a4a12d370ad4e748a26783882e8685a45",
+      "source_commit": "a8acecbe04d10a230e54469218914c7fd0652a97",
+      "producer_script": "read_H010_fixed60_third_resumed_source_and_H020_fixed45_full_intermediate_field_4f20805d.py"
     }
   ]
 }
