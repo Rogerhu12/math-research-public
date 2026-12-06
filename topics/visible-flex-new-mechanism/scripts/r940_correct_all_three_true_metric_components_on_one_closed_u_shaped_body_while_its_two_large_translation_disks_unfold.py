@@ -93,10 +93,13 @@ def rows(basis,P):
         parts[2].append(np.sqrt(2.)*(a.multiply(P[:,d,1,None])+b.multiply(P[:,d,0,None])))
     return vstack([hstack(v,format='csr') for v in parts],format='csr')
 def price(P,P0):
-    G0=gram(P0);G=gram(P);d0=np.linalg.det(G0)
-    trace=(G[:,0,0]*G0[:,1,1]+G[:,1,1]*G0[:,0,0]-2*G[:,0,1]*G0[:,0,1])/np.maximum(1.e-16,d0)
-    det=np.linalg.det(G)/np.maximum(1.e-16,d0);s=np.sqrt(np.maximum(0.,trace*trace/4-det))
-    return np.maximum(abs(trace/2+s-1),abs(trace/2-s-1))
+    G0=gram(P0);difference=gram(P)-G0
+    # Whiten the difference directly, including exact zero and repeated generalized eigenvalues.
+    L=np.linalg.cholesky(G0)
+    left=np.linalg.solve(L,difference)
+    white=np.linalg.solve(L,left.transpose(0,2,1)).transpose(0,2,1)
+    values=np.linalg.eigvalsh((white+white.transpose(0,2,1))/2)
+    return np.max(abs(values),axis=1)
 class Family:
     def __init__(self,X,F,spacing,times):
         self.X=X;self.F=F;self.times=times
