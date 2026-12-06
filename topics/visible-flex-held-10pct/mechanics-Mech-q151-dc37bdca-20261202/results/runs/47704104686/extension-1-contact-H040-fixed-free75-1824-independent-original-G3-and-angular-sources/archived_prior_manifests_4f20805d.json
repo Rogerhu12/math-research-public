@@ -1,0 +1,8 @@
+{
+  "source_commit": "087cc6e2aabc8eb313a378020c4dc17593df61c9",
+  "retained_current_manifest": "results/runs/47704104686/extension-1-contact-H040-fixed-free75-1824-independent-original-G3-and-angular-sources/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2087,
+  "tracked_directory_before_bytes": 199956902,
+  "registry_sha256": "13611e6676c45e1e71a82ef184e7663fa889b7833d45072fbf27a621c27e4135"
+}

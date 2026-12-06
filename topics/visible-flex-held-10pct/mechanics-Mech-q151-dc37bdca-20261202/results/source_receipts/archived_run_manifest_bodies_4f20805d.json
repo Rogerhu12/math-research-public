@@ -8861,6 +8861,14 @@
       "producer_script": "read_a30_K81_M13_actual_local_fold_after_its_115th_G5_source_block_4f20805d.py"
     },
     {
+      "path": "results/runs/47704104686/extension-1-publish-measured-H060-full90-material-response-and-source-comparison/run.json",
+      "bytes": 2087,
+      "sha256": "be7c26318fd0e842e7ff11d9e292b819c420b58cd05aa1011989d0ab67603dd1",
+      "git_blob": "ffb8d73d1d85a1b94e047e58c736c26dece48deb",
+      "source_commit": "087cc6e2aabc8eb313a378020c4dc17593df61c9",
+      "producer_script": "publish_the_measured_H060_90_full_amplitude_source_and_material_response_4f20805d.py"
+    },
+    {
       "path": "results/runs/47704104686/extension-1-read-H040-return105-650-actual-1024-material-and-face-comparisons/run.json",
       "bytes": 2089,
       "sha256": "890e75e1804ee0269191ce1fd14df6213b110ab6e31a66f2940f4292e01e9345",
