@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- **2026-12-06：完整Enneper硬盘的最优扩域。** [rho≤sqrt(2)仍到焦半径的全两点整数证](results/R940-the-entire-Enneper-disk-keeps-the-sharp-focal-normal-strip-through-the-optimal-parameter-radius-square-root-two.md)：675个精确Bernstein系数，普通法条|s|<C/2全单射正规，rho>sqrt(2)的真实双法线相交给锐性；不代边法锥或完整闭桥。另[保留完整桥的真实约束结果](notes/2026-12-06-the-retained-whole-Enneper-bridge-receives-true-radial-length-and-six-physical-lower-ball-constraints.md)实际47614703590：径长过但独g.427158、κ35.20864、下球余−.450340失败，全部完整系数/字段归档。
+
 ### 新增：实际保留桥的径长与静球同解
 
 - [The curvature distribution detects the equal-area image change](results/R940-the-equal-area-rolling-spheres-have-a-detectable-intrinsic-curvature-change-and-two-broad-physical-shape-parameters-can-be-tested-against-it.md) Any re-registration of these fixed images retains a curvature-square deficit. A whole parallel displacement and axial stretch yield explicit joint equations on new images.
