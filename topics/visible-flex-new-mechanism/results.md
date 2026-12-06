@@ -95,6 +95,8 @@
 
 ## 历史索引
 
+- [Complete free curved nose with just two prescribed material points](results/R940-the-complete-curved-nose-can-release-its-rigid-pose-and-retain-the-two-certified-motion-witnesses-while-fitting-one-closed-reference-metric.md) The endpoint motion witnesses survive on a single fixed initial geometry; the independent terminal strain and curvature exceed their limits.
+
 - [Diagonal material routes exclude the original rigid nose placement](results/R940-diagonal-material-paths-exclude-three-rigid-stations-of-the-contracted-handle-while-its-two-motion-witnesses-remain-available.md) The original two motion witnesses remain undecided by their separate paths.
 
 - [A compact slope exchange moves the bending operator while retaining the proven geometry](results/R940-a-compact-exchange-of-two-slope-masses-changes-the-boundary-operator-without-moving-an-opening-or-changing-the-proved-diameter-and-tube-budgets.md) The two supports have exactly cancelling weighted height and keep both open rims, all-time unit normal tube and the original directed diameter and displacement witnesses.
