@@ -186,6 +186,8 @@ def main():
                   "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
     catalogs += (("archived_copied_chronological_node_receipts_4f20805d.json",
                   "q151-copied-signed-chronological-node-receipts-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_copied_chronological_node_receipts_second_set_4f20805d.json",
+                  "q151-copied-signed-chronological-node-receipts-v1", "completed_publication_transaction"),)
     for filename, schema, member in catalogs:
         registry = receipts / filename
         if not registry.exists():
@@ -196,6 +198,7 @@ def main():
         if member == "completed_publication_transaction":
             registered_digests = {
                 "archived_copied_chronological_node_receipts_4f20805d.json": "1f89b2d37787cbffcdc0a808ea2a42b934608c7510e20cfd813b884ddd9149f4",
+                "archived_copied_chronological_node_receipts_second_set_4f20805d.json": "93098747dcdc50c18212228e293311d074c0c74d9e1c06d82b3c664bebb25d1a",
                 "archived_completed_265_reference_copies_4f20805d.json": "09db3cca3647a969ed7769559cb4787dbcf892e07c076b80570315d14fcbe9c2",
                 "archived_completed_265_transactions_4f20805d.json": "9ddec72fb25f24b60b0e8ecf57d09f7e3c61a3efbed6fd6db78624b2d34906c2",
                 "archived_completed_native_capture_environments_01_4f20805d.json": "b3bd64039a1def5f54edb6b248c256bf1c4125bd4f67f9e0881549c641fd629a",
