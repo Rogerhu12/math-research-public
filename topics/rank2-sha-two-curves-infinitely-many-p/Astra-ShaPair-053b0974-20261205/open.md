@@ -29,3 +29,8 @@
 ### R102 补充：两原 additive symbols 到完整 CM 四位迹的绝对校准之后
 
 逐 additive cusp 的 PW highweight 比较、固定 tame 校准及 C_{p³}/p³ 模 p 公式已付，C_m/√d 有理；没有把 untwisted top-critical 值换作完整原词。 完整结果见[R102 补充：两原 additive symbols 到完整 CM 四位迹的绝对校准](results/R102-supplement-the-original-supersingular-coefficient-as-a-four-digit-cm-torsion-sum.md)。
+
+
+### R102 补充：完整 norm-chirp 的有限平坦 Cartier 公式之后
+
+完整 C⁴ Cartier trace 已付，N=2F² 使两行使用同一 quadratic mask；原旧形式固定、核和抽取位置随 p 变化。 完整结果见[R102 补充：完整 norm-chirp 的有限平坦 Cartier 公式](results/R102-supplement-the-height-two-cartier-trace-of-the-complete-norm-chirp.md)。

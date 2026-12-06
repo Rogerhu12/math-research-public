@@ -538,3 +538,10 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 已证明的中间结果；完整证明：[R102-supplement-the-original-supersingular-coefficient-as-a-four-digit-cm-torsion-sum.md](results/R102-supplement-the-original-supersingular-coefficient-as-a-four-digit-cm-torsion-sum.md)。
 
 实际 g=AI(ψ_d^p) 的刊版 Pollack–Weston Th5.1/Lem5.4/§5.3 给每个 cusp 的 integral ratio，有限固定 tame denominator 的 supersingular D^p=0 与 heat-kernel 展开付清绝对因子。C_{p³}(−(Na)⁻¹)/p³≡−(4FΩ_d^+/Ω)^p s_d(a/p²) modp，且 C_m/√d∈Q、away2 整；全部两个 Gaussian 坐标的 division points 都保留，非 primitive 部分恰−p^pC_p。对原 J₁² 全词求和精确读 a_d^+，没有平均 p 个 lifts 后除 p。母题R1082的137、p≡3(8) highweight/两critical先例已经归先；此处新增两原行、所有大惰素数和逐 additive cusp 的完整校准，非消失仍欠。
+
+
+### R102 补充：完整 norm-chirp 的有限平坦 Cartier 公式
+
+已证明的中间结果；完整证明：[R102-supplement-the-height-two-cartier-trace-of-the-complete-norm-chirp.md](results/R102-supplement-the-height-two-cartier-trace-of-the-complete-norm-chirp.md)。
+
+在原 [p³] 的 integral dualizing trace 中直接除 p³，special fibre [p³]=−Fr⁶ 的符号、old CRT、旧核和 D^{p−1}q 的四个负号精确相消。Weil 双对偶给 Dlogq_j 的 primitive 首阶 p^{2j−1}，系数满足 c^p=−c，故 D^{p−1}q_j^b=−q_j^b t^{(p−1)p^{2j−1}}。theta commutator 的 Frobenius pullback 把真全迹降为 [t^{p⁴−1}]q₂^(p),±·Ξ_d/dt；Ξ_d 是 fixed old logarithmic differential 的 Cartier 像。N_d=2F_d² 使两原行的 B′=−(2a)⁻¹ 完全相同；真 J₁² mask 首项−W^{(p−1)(p−2)}，tame 线性坐标只需 0≤j≤2p+1 的旧 Hasse 系数。这个 finite-flat 改写尚未给 weighted sum 非零。

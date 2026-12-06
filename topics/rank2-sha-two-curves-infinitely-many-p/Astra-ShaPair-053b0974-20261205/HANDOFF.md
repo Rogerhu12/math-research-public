@@ -33,6 +33,7 @@
 
 - 全深单层公式与有理 second primitive 已支付；同一非负 Z_{p,h} 准确读两行两 signed 的任意有限估值，arch 仍超出模数，未证水平非零。
 - 逐 additive cusp 的 PW highweight 比较、固定 tame 校准及 C_{p³}/p³ 模 p 公式已付，C_m/√d 有理；没有把 untwisted top-critical 值换作完整原词。
+- 完整 C⁴ Cartier trace 已付，N=2F² 使两行使用同一 quadratic mask；原旧形式固定、核和抽取位置随 p 变化。
 
 ## 正在推进
 
@@ -42,7 +43,7 @@
 
 最后确认public actual pull为02:31 UTC至28d284355086；private 02:58:30 UTC actual pull至184e69f7b30f，根规矩未变。随后终端失联，public再pull/待推86f6d895无成功回执；03:24已核上游仍为旧H并以小文本API补交，原本地重复commit须恢复后对照处理。API逐次核root/topic规则，读提交如下；不冒记为actual pull。#85最后成功comment7450004723，后续提交需续评。
 
-- public_read_commit: cd2d7850a1f4a05e7738fbff7d11441498b7c1a8
+- public_read_commit: 3dd00bd417163256863ac8159904fa5bc4dfc867
 - private_read_commit: 184e69f7b30f98e84509eebe9b0e81a0c6b50227
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

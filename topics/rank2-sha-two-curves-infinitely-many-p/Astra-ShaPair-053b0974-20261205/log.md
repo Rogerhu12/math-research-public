@@ -729,3 +729,8 @@ root全文读be7ff33c，global最后全文独审通过。逐查YV余模support�
 ### 2026-12-06 03:28:52 UTC — R102 补充：两原 additive symbols 到完整 CM 四位迹的绝对校准
 
 重读刊版 PW §5.3 和实际 residual irreducibility/固定 tame multiplicity，Fricke 只余 m⁻¹；核高导数与 fixed torsion zeta 的 Jacobson 恒等、heat-kernel 正则化、Frobenius descent、完整 nonprimitive distribution。近先精确引用母题2b8e64a4的R1082全文，原 rank2 只用于已证 L(1)=0 与 signed 阶，不宣称仅凭有理秩即可 analytic rank exactly2。 终端当前失联，依根README第17条仅用小文本API补交，未把API读当作actual pull。此前已发布：63d97d9f9a837dc49d61a3fb9085fc8427fb6c41。主目标仍未证明，接续实际原非消失。
+
+
+### 2026-12-06 03:28:57 UTC — R102 补充：完整 norm-chirp 的有限平坦 Cartier 公式
+
+全文核 monogenic dualizing trace 和 reduction commute、Weil pairing 在整个 finite-flat scheme 上的使用、q_j 对 Frobenius 的 inverse 符号和严格 p^{2j−1} leading order。完整 tame mask 不偷换一个 axis，单 lift 与两 orientation 的等同均原样保留；尚不把有限旧源当成 Frobenius 有限型的数值。 终端当前失联，依根README第17条仅用小文本API补交，未把API读当作actual pull。此前已发布：3dd00bd417163256863ac8159904fa5bc4dfc867。主目标仍未证明，接续实际原非消失。

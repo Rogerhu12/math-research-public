@@ -31,3 +31,8 @@ R86–94 的完整原 Mellin 与 usual 比较保留所有 Sha 余商。R101 已�
 ### R102 补充：两原 additive symbols 到完整 CM 四位迹的绝对校准对缺口的影响
 
 逐 additive cusp 的 PW highweight 比较、固定 tame 校准及 C_{p³}/p³ 模 p 公式已付，C_m/√d 有理；没有把 untwisted top-critical 值换作完整原词。 这一步闭合了所述精确接口，没有闭合上述无限量词。
+
+
+### R102 补充：完整 norm-chirp 的有限平坦 Cartier 公式对缺口的影响
+
+完整 C⁴ Cartier trace 已付，N=2F² 使两行使用同一 quadratic mask；原旧形式固定、核和抽取位置随 p 变化。 这一步闭合了所述精确接口，没有闭合上述无限量词。
