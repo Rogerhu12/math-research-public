@@ -1,0 +1,8 @@
+{
+  "source_commit": "b165aaf7a6e8e3f4a09cbe981129045e80307389",
+  "retained_current_manifest": "results/runs/47614250459/extension-1-H060-30-full-amplitude-and-two-energy-valley-flanks-from-real-sources/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2306,
+  "tracked_directory_before_bytes": 199891085,
+  "registry_sha256": "acc2a41191a53dcf5cc1d18e28eb3e1d5a337e52d0f24ee0cb8199d040acccb0"
+}
