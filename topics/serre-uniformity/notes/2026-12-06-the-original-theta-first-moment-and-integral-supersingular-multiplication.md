@@ -54,7 +54,7 @@
        \sum_{{\rm N}\mathfrak a=m}\xi(\mathfrak a)c(\mathfrak a)
        \pmod{\zeta_n-1}.                                       \tag{2}
 \]
-取整数代表不影响结果。允许乘固定的素于 \(p\) 的平移并将低高两项用同一平移。由第3节，精确等式
+取整数代表不影响结果。这个原首矩在共同层本身必为非零模 \(\ell\) 形式。事实上比较 \(\rho_{1,0}\) 的两条 adjoint 平面角色，或在 \(G_K\) 上比较 \(W_1=\varepsilon\oplus\delta({\bf1}\oplus\varepsilon)\)，得 \(\xi/\xi^c=\delta|_{G_K}\)。平衡二色支乘有理二次角色亦不改此比。\(Kk/K\) 的次数二与 \(H_\chi/K\) 的次数 \(n\) 互素，故 Chebotarev 给一个好素 \(u\) 裂于 \(K\)、惰于 \(k\)，且在 \(u=\mathfrak u\bar{\mathfrak u}\) 有 \(c(\mathfrak u)\not\equiv0\bmod\ell\)。其层外第 \(u\) 系数模剩余极大理想正是 \(2\xi(\mathfrak u)c(\mathfrak u)\ne0\)。因此与归一化 \(h_2(p^2z)\) 相乘也在共同层非零。取迹和执行 (1) 的节点乘法仍是额外两步。允许乘固定的素于 \(p\) 的平移并将低高两项用同一平移。由第3节，精确等式
 \[
  h^{(1)}=\operatorname{Tr}\big(\Delta_\chi(z)\,h_2(p^2z)\big)
  =\frac{\operatorname{Tr}(h_{1,\chi}(z)\,h_2(p^2z))}{\zeta_n-1}
@@ -63,7 +63,7 @@
 
 若公共层 \(N\) 与所有额外平移的指标均素于 \(\ell\)，取素于 \(\ell\) 的细层，扩系数含相应根单位。在固定 Weil pairing 的连通分量用 Katz 定理1.6.1、推论1.6.2将 (2) 的整除提升到整截面；若用全部行列式分量，每分量的标准尖须同时检验，来自同一 \(\Gamma_1\) 形式的分量由 diamond、根单位自同构给出，用同一自同构搬运分子分母，与原理想 \((\zeta_n-1)\) 只差单位。亦可先在几何连通的 \(X_1(N)\) 做整除，再拉回细层。所有上述模映射和素于 \(\ell\) 平移保持整截面，未归一化迹亦然。原始若 \(\ell\mid N\)，本节不凭一个尖的级数断言所有坏层整性；可直接对最终层 \(p\) 的特征零迹 \(h^{(1)}\) 验证整性及其约化，也可以在每个实际竖分量/相关尖另证整性。层 \(p\) 自身始终与 \(\ell\) 互素。
 
-把这个 \(h^{(1)}\) 代入 (1)。一旦由其真实 theta 离散对数矩和 Brandt 节点得出任何一项违反整除，即可排除相应原数据；先前低乘积中央因子即使被负根号强制为零，亦不改变第3节的精确消失和此高层判据。这里没有证明特定首矩、全迹或其与每一原节点的乘积普遍非零。多个有限处测试可再作公分母清理和整饱和，须保同一高三重积的谱支撑。
+把这个 \(h^{(1)}\) 代入 (1)。一旦由其真实 theta 离散对数矩和 Brandt 节点得出任何一项违反整除，即可排除相应原数据；先前低乘积中央因子即使被负根号强制为零，亦不改变第3节的精确消失和此高层判据。这里尚未证明全迹及其与每一原节点的乘积普遍非零。多个有限处测试可再作公分母清理和整饱和，须保同一高三重积的谱支撑。
 
 - Emerton, *Supersingular elliptic curves, theta series and weight two modular forms*, (0.2), Thm 0.5, pp.5–6：[作者全文](https://math.uchicago.edu/~emerton/pdffiles/two.pdf#page=6)。
 - Dimitrov–Nyssen, *Test vectors for trilinear forms when at least one representation is not supercuspidal*, Thm 5(a)：[全文](https://arxiv.org/pdf/1005.0724#page=10)。
