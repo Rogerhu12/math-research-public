@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1959：原对偶Selmer线与低权二次扭曲**：[R1959](results/R1959-original-dual-Selmer-line-and-low-weight-quadratic-twist.md)：原p≡11mod12的对偶槽S_barα在同一素位等价于E'_p:y²=x³−4p³的实际剩余表示，但p处真Kummer线不同；两分歧跳跃相差p−1。若t为该曲线p-Selmer维、z为原p处严格核维，则dim_Fp² S_barα=2z+1−t，且槽零恰(t,z)=(1,0)。完整二下降与p∞奇偶给Sel₂维数准确为一；X≤p²的真非挠点给局部非p倍证书。未推出解析秩一、Sha有限或该点必存在。
+
 - **R1958：原CM碰撞理想与不依赖素数的分子支撑判据**：[R1958](results/R1958-original-CM-collision-ideals-and-prime-uniform-numerator-tests.md)：对任意原有理j=a/b及p>37异常，p分裂的CM序碰撞整数A=b^hH(a/b)满足p∤A；A上每个分裂素的真实次数一Frobenius主化其理想，迫所有支撑在A的范数一比的w_M次幂为1。两Eisenstein范数的分裂素支撑在a即迫p|n，合rad(n)|a或两个互素参数排全部p≡1mod3；另给Gaussian、−7及齐次版本。任意分母与高度，无全局CM表示假设；未证所有原分子满足支撑条件。
 
 - **R1957：原Sha整下降与Weber半指标的两素数判据**：[R1957](results/R1957-original-integral-Sha-descent-and-Weber-half-index-Euler-criterion.md)：原p≡11mod12的指定Sha与点格整下降到固定E₀及真实H₃p；实际Weber点当地非p倍恰由固定递推B_(p+1)/2(0,1) mod p检测。完整两辅助素数Euler下降证明全局Kummer非零即正向Selmer一维、共轭槽零，故半指标非零直接给原v*(J)=1；一个有限非零见证时为双向判据。模7证明全部半指标特征零非零，未证变化p的本原。原最大raw格另迫次数p+1实际域上Sha[p]含Fp²。
