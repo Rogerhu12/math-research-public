@@ -1,0 +1,12 @@
+{
+  "status": "short-lived reproducible numerical input, verified before its observers",
+  "run": "47685692130",
+  "artifact": "r487-final-27cddce-86e3bde-47685692130",
+  "artifactId": "16005690625",
+  "expiresAt": "2026-12-07T19:23:49Z",
+  "retentionDays": 1,
+  "fileSha256": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb",
+  "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+  "bytes": 17151387
+}
