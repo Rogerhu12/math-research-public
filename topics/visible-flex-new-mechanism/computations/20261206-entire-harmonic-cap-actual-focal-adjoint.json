@@ -1,0 +1,19 @@
+{
+  "phase": 0.025,
+  "spacing": 0.115,
+  "iterations": 20,
+  "rho": 0.955,
+  "focal_weight": 0.25,
+  "support_weight": 1,
+  "area_weight_fraction": 0.75,
+  "equal_region_fraction": 0.25,
+  "old_radial_artifact": 16012331518,
+  "old_radial_sha256": "14a6f0e1e72f5d597fdb029673cc663568bb349fbf740b934b593177cfb4509f",
+  "old_radial_source_blob": "ad4462e49d4c99439ef54f29bb4e64c9bb53a957",
+  "harmonic_source_blob": "6a76b5f4cb92e476e34a61dd226cdbf99791d5c3",
+  "new_work": "new local C4 basis on the same material xi disk and the actual six-jet G +/- rho II and Y.N losses; exact jet algebra reverse and two global SPD adjoints",
+  "old_scalar_or_pure_metric_iterations_repeated": 0,
+  "validation": "2 independent full-state directions at two epsilon values for the new objective; old six directional checks are not repeated",
+  "checkpoint": "atomic compressed actual whole-world field after every accepted step",
+  "source_blob": "462b783903571599891ef0397c00717434417248"
+}
