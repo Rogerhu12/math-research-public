@@ -1,0 +1,88 @@
+{
+  "sources": {
+    "manifest": {
+      "ref": "214e98c16df4ef2462d0bc913dd4a8841faf5713",
+      "path": "results/runs/47630955029/extension-1-H010-30-fixed-controls-11-and-13-between-their-2985-and-3045-fields/run.json",
+      "bytes": 47033,
+      "sha256": "9c5ef8b56ae99e336717385c50e38ca5b742c2a038ec97ab8ea39fbd05d60a35"
+    },
+    "identity": {
+      "ref": "214e98c16df4ef2462d0bc913dd4a8841faf5713",
+      "path": "results/runs/47630955029/extension-1-H010-30-fixed-controls-11-and-13-between-their-2985-and-3045-fields/output/intermediate_identity.json",
+      "bytes": 1404,
+      "sha256": "e9d1dad97cb8db114483555d8325be384c4c6c88064d69408dae68320739d0b0"
+    },
+    "summary": {
+      "ref": "214e98c16df4ef2462d0bc913dd4a8841faf5713",
+      "path": "results/runs/47630955029/extension-1-H010-30-fixed-controls-11-and-13-between-their-2985-and-3045-fields/output/H010_fixed30_two_intermediate_material_responses.json",
+      "bytes": 37394,
+      "sha256": "050ec37dd9e3e876f6d6e1c5ec8597d0b83bd49e6a0c39ee623af291e007b3f3"
+    },
+    "physical_plan": {
+      "ref": "d935c370b850c47eda7994f116cd0b26075f3b56",
+      "path": "parameters/H010_fixed30_i11_i13_intermediate_joint_material_fields_4f20805d.json",
+      "bytes": 2702,
+      "sha256": "8973f1e96dfe698d42db5e6749a26643e9fa455a79083343ff9a250c5be56a6b"
+    },
+    "fine_manifest": {
+      "ref": "01eaddd392dcf1eb1fcdc434b89184fa8056e880",
+      "path": "results/runs/47604181157/extension-1-H010-a30-preserved-25-controls-in-own-complete-material-space/run.json",
+      "bytes": 64077,
+      "sha256": "5919b11bef3d0e6074b374c86128e3978bc9bf59a567cadeb1fb6b11346f5a73"
+    },
+    "mid11": {
+      "ref": "214e98c16df4ef2462d0bc913dd4a8841faf5713",
+      "path": "results/runs/47630955029/extension-1-H010-30-fixed-controls-11-and-13-between-their-2985-and-3045-fields/output/fields/i11/material_midpoint_responses.json",
+      "bytes": 17038,
+      "sha256": "e64a2444f9ccf1da238f4ff52f13bb30c9937fd0761aaa24b3c4b45359efe978"
+    },
+    "start11": {
+      "ref": "214e98c16df4ef2462d0bc913dd4a8841faf5713",
+      "path": "results/runs/47630955029/extension-1-H010-30-fixed-controls-11-and-13-between-their-2985-and-3045-fields/output/fields/i11/original_embedded_state.json",
+      "bytes": 8599,
+      "sha256": "fb1738434cfd2bcb9f696fc1ca31c74f8c4a731ad74bd7e1fcef059347f84259"
+    },
+    "fine11": {
+      "ref": "01eaddd392dcf1eb1fcdc434b89184fa8056e880",
+      "path": "results/runs/47604181157/extension-1-H010-a30-preserved-25-controls-in-own-complete-material-space/output/fields/i11/material_midpoint_responses.json",
+      "bytes": 21617,
+      "sha256": "4c1ec93af3f9fd2bc35697e30b55d2bf4951892577d4b0f0691356c1640ed91e"
+    },
+    "mid13": {
+      "ref": "214e98c16df4ef2462d0bc913dd4a8841faf5713",
+      "path": "results/runs/47630955029/extension-1-H010-30-fixed-controls-11-and-13-between-their-2985-and-3045-fields/output/fields/i13/material_midpoint_responses.json",
+      "bytes": 17012,
+      "sha256": "c2c507498015897149ea54379a7ae9e9839e0e96736014c37dcfe1c4fdfe85a9"
+    },
+    "start13": {
+      "ref": "214e98c16df4ef2462d0bc913dd4a8841faf5713",
+      "path": "results/runs/47630955029/extension-1-H010-30-fixed-controls-11-and-13-between-their-2985-and-3045-fields/output/fields/i13/original_embedded_state.json",
+      "bytes": 8620,
+      "sha256": "42a686b42c5e8edb828107d451d4178f734716ec97d6afe715c0d9bcb47dfaf7"
+    },
+    "fine13": {
+      "ref": "01eaddd392dcf1eb1fcdc434b89184fa8056e880",
+      "path": "results/runs/47604181157/extension-1-H010-a30-preserved-25-controls-in-own-complete-material-space/output/fields/i13/material_midpoint_responses.json",
+      "bytes": 21659,
+      "sha256": "bcb9cc492dcfd997fd206fc836d3b36e9b2a3cf9fab772f53d85c032b09bc10b"
+    }
+  },
+  "intermediate_archive": {
+    "run_id": 47630955029,
+    "job_id": 146023172637,
+    "source_commit": "d935c370b850c47eda7994f116cd0b26075f3b56",
+    "archive_id": 15981026212,
+    "archive_name": "q151-extension-47630955029-1-H010-30-fixed-controls-11-and-13-between-their-2985-and-3045-fields",
+    "archive_bytes": 216296511,
+    "archive_sha256": "428286921e3e46b797933558c146502a5a3b95b45eac212395a3d55d36b7d813"
+  },
+  "fine_archive": {
+    "run_id": 47604181157,
+    "job_id": 145942388935,
+    "source_commit": "1ca31705f3e2c7e68b193dcf40070c00d2dce3c2",
+    "archive_id": 15978936145,
+    "archive_name": "q151-extension-47604181157-1-H010-a30-preserved-25-controls-in-own-complete-material-space",
+    "archive_bytes": 217421973,
+    "archive_sha256": "3e16ab704b66a3c77df6e1d3926194c100d1124631a9733ecd7af79c163f30b3"
+  }
+}
