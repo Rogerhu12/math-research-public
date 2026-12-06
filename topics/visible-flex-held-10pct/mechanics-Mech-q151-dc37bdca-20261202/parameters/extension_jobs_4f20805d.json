@@ -1,61 +1,133 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "245: continue H150/.6 mm 30-degree peak and two valley flanks from their measured states and numerical sources; resume H150/.2 mm 30-degree curve at the same original G5 cursor after preserving both accepted neighbors; read the two completed 90-degree M13 original archives without resolving them again.",
+  "purpose": "246: continue two actual hand-held histories from their completed 232 archives; preserve the measured H080 half-turn comparison; resume the true 30-degree M11 minimum and saddle from their common measured interior and continue the original 60-degree affine fold at adjacent thicknesses.",
   "jobs": [
     {
-      "name": "a90-read-actual-M13-continued-minimum-and-saddle-at-h00218",
-      "script": "read_a90_M13_two_actual_role_archives_and_same_middle_barrier_4f20805d.py",
+      "name": "contact-H040-fixed-free-from-80-to-first-return",
+      "script": "contact_H040_fixed_free_H080_soft_sync_from_both_actual_232_sources_4f20805d.py",
       "args": [
         "--registration",
-        "parameters/read_a90_M13_two_actual_role_archives_and_same_middle_barrier_4f20805d.json",
-        "--sha256",
-        "62e56f7d1137f1866c89c4b05df26d7c443da3a3d1f5b457450a79278009286c",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "H060-30-full-amplitude-and-two-energy-valley-flanks-from-real-sources",
-      "script": "amplitude_H060_fixed30_peak_and_two_valley_controls_from_23_measured_gradients_4f20805d.py",
-      "args": [
+        "{task}/parameters/contact_H040_fixed_free_own_first_return_4f20805d.json",
+        "--registration-sha256",
+        "2f2e39e52e968c85ba9a0b894c9959c499f57bbf50ebabdfa41022c9c35be2c0",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/H060_fixed30_peak_and_two_valley_controls_from_23_measured_gradients_4f20805d.json",
-        "--plan-sha",
-        "42fc076f106d76066f4d441f616f61a0f5f79de8b6e35b782dafd34680aef152",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
         "--minutes",
-        "268",
-        "--max-steps",
-        "160"
-      ]
-    },
-    {
-      "name": "H020-30-same-source-fixed-curve-after-two-accepted-valley-neighbors",
-      "script": "amplitude_H020_fixed30_from_preserved_fields_in_own_material_space_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/H020_fixed30_preserved_fields_own_material_space_4f20805d.json",
-        "--plan-sha",
-        "ed931c2fac8f2feb1037231764dd700bd42ba898f549c8a1ec639548d374d49b",
-        "--minutes",
-        "268",
-        "--max-steps",
-        "80",
+        "270",
         "--resume",
-        "47588027423/1/H020-30-fixed-curve-actual-fields-own-3045-material-space/15971198104/bd10c744d433ad35da2ebb4a955159e6ab0739d0b130c1bdd2d02b56a2cc48af"
+        "{task}/parameters/contact_H040_fixed_free_232_actual_first_return_4f20805d.json",
+        "--resume-sha256",
+        "ecae8534d9da8d9683b66995a6ae4dc51a9f50ddc0d746b43269f272ec4b1b48"
+      ]
+    },
+    {
+      "name": "contact-H080-soft-sync-from-232-measured-fields-to-first-return",
+      "script": "contact_H040_fixed_free_H080_soft_sync_from_both_actual_232_sources_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
+        "--registration-sha256",
+        "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H080_soft_sync_232_signed_actual_first_return_4f20805d.json",
+        "--resume-sha256",
+        "865f613e4d9d2ed380b7280ea49f516c108292e96c5a4036206ec2d4273cc691"
+      ]
+    },
+    {
+      "name": "a30-K81-M11-minimum-from-actual-negative-middle-and-saved-source",
+      "script": "fold_a30_K81_M11_from_measured_common_section_and_G5_partial_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a30_K81_M11_minimum_from_measured_negative_middle_4f20805d.json",
+        "--request-sha",
+        "53a13a12e8c79f2fbf53ac5c70a446ecf9cc514552048217581cf5f5ceaf37f1",
+        "--minutes",
+        "265"
+      ]
+    },
+    {
+      "name": "a30-K81-M11-saddle-from-actual-negative-middle-and-saved-source",
+      "script": "fold_a30_K81_M11_from_measured_common_section_and_G5_partial_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a30_K81_M11_saddle_from_measured_negative_middle_4f20805d.json",
+        "--request-sha",
+        "86b9f8a0f1d78d6456c735750caf07055c4dd12d66376bfeea478e58a6ba539a",
+        "--minutes",
+        "265"
+      ]
+    },
+    {
+      "name": "a60-M9-original-affine-099-wall-from-measured-two-source-fold",
+      "script": "fold_a60_original_affine_neighbor_walls_from_measured_local_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a60_M9_actual_affine_099_neighbor_wall_4f20805d.json",
+        "--request-sha",
+        "972f84e686dc7a29f4c800955b41e5e4b27079ab27b5bd73afb58f9eedfcb137",
+        "--minutes",
+        "265"
+      ]
+    },
+    {
+      "name": "a60-M9-original-affine-101-wall-from-measured-two-source-fold",
+      "script": "fold_a60_original_affine_neighbor_walls_from_measured_local_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a60_M9_actual_affine_101_neighbor_wall_4f20805d.json",
+        "--request-sha",
+        "a0158bc47bc039fc6acc2d05ea06b18c44dd73994508993a6c9776241f7baba0",
+        "--minutes",
+        "265"
       ]
     }
   ]

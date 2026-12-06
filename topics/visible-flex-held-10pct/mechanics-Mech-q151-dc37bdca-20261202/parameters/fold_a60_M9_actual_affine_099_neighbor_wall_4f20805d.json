@@ -1,0 +1,32 @@
+{
+  "side": "thinner",
+  "relative_wall": 0.99,
+  "target_h_mm": 0.002512183221880073,
+  "center_request": [
+    "parameters/fold_a60_actual_controlled_branch_coupled_center_4f20805d.json",
+    "9681793c00d29b10b9b1778735dfb2a0be7a9a6bc9f36c03ebd64a88efdcbc88"
+  ],
+  "measured_fold": [
+    "results/source_receipts/a60_M9_first_two_source_fold_and_a30_M11_measured_connected_sections_4f20805d.json",
+    "4b8c36a4a82b3d3788b69889d427adf20cac2eba6ae7518a0a402c36a380b0e8"
+  ],
+  "source_read": [
+    "results/runs/47613133039/extension-1-read-H080-half-turn-a60-fold-and-a30-K81-M11-original-archives/output/a60/a60_actual_affine_fold_after_six_measured_G3_sections.json",
+    "16eb1906ee8364da95e8a671e64ea28a9ab785cf47bc27fc9f86a77e053864e3"
+  ],
+  "producer_registration": [
+    "parameters/read_a60_coupled_fold_after_the_six_measured_G3_sections_4f20805d.json",
+    "a5d63c543381f83a615310b1142734d846662c20dad6c6a2b5e438d89132eef0"
+  ],
+  "affine_chord": 0.16821778205495375,
+  "parent_state_sha256": "d48f2b1476e2042cea82a36f526da10182d2e96e632ce9a1066a17be70c7b3c8",
+  "operators": {
+    "scripts/fold_a60_actual_six_G3_centers_and_seventh_192_source_continuation_4f20805d.py": "293c4fed4980f2effbd71354033f7f61321c1f0d883bdbb3d06f6d099f613d21",
+    "scripts/fold_a90_measured_neighbor_wall_sides_4f20805d.py": "c7d3eec8b3b8f4fcff7ee67793afe24a5ada39df48acac294e4d1b35e99c82a8",
+    "scripts/fold_a60_actual_controlled_branch_coupled_center_4f20805d.py": "ce6eaeb79926e63beeaf1dc120a75e1d926ca86c844243ee5de898ec54a6e1e7",
+    "scripts/fold_a60_same_wall_connected_amplitude_roots_4f20805d.py": "2f5253d61b1f635c47cc7020b11fa5712eabec5a8d9a3557cadf3c3c38677399",
+    "scripts/fold_a60_actual_chord_wall_response_4f20805d.py": "ef2a5d818f5ef3b3a7c957408db626f9d91f96e0905d719c2486c9125ae2273c",
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+    "scripts/fold_a60_original_affine_neighbor_walls_from_measured_local_center_4f20805d.py": "58115a1fadf7da1dec419d88d37695ba4742b1de8dd116336b59242a40f2e183"
+  }
+}

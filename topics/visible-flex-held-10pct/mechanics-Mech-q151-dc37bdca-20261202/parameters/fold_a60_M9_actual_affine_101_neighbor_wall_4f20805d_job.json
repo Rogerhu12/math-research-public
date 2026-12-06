@@ -1,0 +1,18 @@
+{
+  "name": "a60-M9-original-affine-101-wall-from-measured-two-source-fold",
+  "script": "fold_a60_original_affine_neighbor_walls_from_measured_local_center_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a60_M9_actual_affine_101_neighbor_wall_4f20805d.json",
+    "--request-sha",
+    "a0158bc47bc039fc6acc2d05ea06b18c44dd73994508993a6c9776241f7baba0",
+    "--minutes",
+    "265"
+  ]
+}
