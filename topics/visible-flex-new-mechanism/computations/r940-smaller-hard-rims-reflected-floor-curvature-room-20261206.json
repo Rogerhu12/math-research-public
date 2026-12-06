@@ -1,0 +1,14 @@
+{
+  "q": [
+    ".80",
+    ".84"
+  ],
+  "smaller_curvature_radius": [
+    ".43",
+    ".47"
+  ],
+  "maximum_initial_roll_ramp": ".004",
+  "material_witness": "2 q^2 from four original labels",
+  "cases": "Both endpoints of the enlarged physical aperture interval by concavity",
+  "source_commit": "3e965527b8cc8e2777e00a9a349c8fc47f94af29"
+}
