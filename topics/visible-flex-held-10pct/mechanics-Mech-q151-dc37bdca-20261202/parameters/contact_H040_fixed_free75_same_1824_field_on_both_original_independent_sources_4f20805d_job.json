@@ -1,0 +1,22 @@
+{
+  "name": "contact-H040-fixed-free75-1824-independent-original-G3-and-angular-sources",
+  "script": "contact_H040_fixed_free75_same_1824_field_on_both_original_independent_sources_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_fixed_free75_same_1824_field_on_both_original_independent_sources_4f20805d.json",
+    "--plan-sha256",
+    "ebc83dd2e5786b6eaead98ad364da10fbc870132aa2c3ceebe3b38194b883a79",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "268",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

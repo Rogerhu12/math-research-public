@@ -1,0 +1,43 @@
+{
+  "case": "read-H060-fixed-sync-279-actual-torque-window-and-stop",
+  "run": 47682467608,
+  "source_commit": "1de2440febab84926602c35d08e22725c56a817d",
+  "inputs": {
+    "prior": {
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_588_controls_4f20805d.json",
+      "bytes": 28328,
+      "sha256": "19e6106cf52e6a0fb20ae091070e017ba284ace71f30b39e5c4d0b7a97aa62b0",
+      "publication": "381bf1672eae477357217c1dd898ddc4bab19122"
+    },
+    "registration": {
+      "path": "parameters/read_H060_fixed_sync_actual_torque_window_from_110_through_125_4f20805d.json",
+      "bytes": 3101,
+      "sha256": "b94e2f23734100ba41393da83df1238b5f3c144ef7ce90e2d59b9ed3789817c3",
+      "publication": "1de2440febab84926602c35d08e22725c56a817d"
+    },
+    "manifest": {
+      "path": "results/runs/47682467608/extension-1-read-H060-fixed-sync-279-actual-torque-window-and-stop/run.json",
+      "bytes": 2447,
+      "sha256": "4d6cfae397d968df102984282bfd9e5ccab6ca012a3e17de4892ea88533c1599",
+      "publication": "6554a5fcfddcd5fe479f829e5db3ed0c4713f708"
+    },
+    "counts": {
+      "path": "results/runs/47682467608/extension-1-read-H060-fixed-sync-279-actual-torque-window-and-stop/output/measured_grip_counts_and_stops.json",
+      "bytes": 1360,
+      "sha256": "288ed77e378bdad1771033f41be0cd1d07ac8ffeb5037e7371590c920e16c547",
+      "publication": "6554a5fcfddcd5fe479f829e5db3ed0c4713f708"
+    },
+    "history": {
+      "path": "results/runs/47682467608/extension-1-read-H060-fixed-sync-279-actual-torque-window-and-stop/output/H060_fixed_sync_signed_path.json",
+      "bytes": 13209,
+      "sha256": "cd8503d43129423f999b8a3c4909136096392604b6ff3111f506c33357819c27",
+      "publication": "6554a5fcfddcd5fe479f829e5db3ed0c4713f708"
+    },
+    "observations": {
+      "path": "results/runs/47682467608/extension-1-read-H060-fixed-sync-279-actual-torque-window-and-stop/output/actual_110_115_120_125_response.json",
+      "bytes": 7339,
+      "sha256": "52994464e43f087752035aaef1d2abaddd89c29a0c358e30d9d7ad42976b6229",
+      "publication": "6554a5fcfddcd5fe479f829e5db3ed0c4713f708"
+    }
+  }
+}

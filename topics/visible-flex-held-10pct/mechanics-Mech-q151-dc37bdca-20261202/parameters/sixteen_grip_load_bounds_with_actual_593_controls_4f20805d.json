@@ -1,0 +1,29 @@
+{
+  "stem": "sixteen_grip_load_bounds_with_actual_593_controls_4f20805d",
+  "previous": {
+    "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_590_controls_4f20805d.json",
+    "source_commit": "6716f8b3f385278c8bd61a238feb645f57052976",
+    "bytes": 27173,
+    "sha256": "10807c5d0768371ebe0a1d56918717bd644b633b23e6b1470b0239df05d45db2"
+  },
+  "extensions": [
+    {
+      "case": "0.6/fixed/free_yaw",
+      "previous": 19,
+      "count": 2,
+      "path": "results/source_receipts/contact_H060_fixed_free_actual_95_and_100_from_4131_held_path_4f20805d.json",
+      "source_commit": "680112a3f69b9a6060fa5a55cddf2855b5b440d9",
+      "bytes": 10466,
+      "sha256": "033e75ceede431e189e3f788a489e463591fbd5c5f5efe11626132cf4493ddad"
+    },
+    {
+      "case": "0.6/fixed/synchronous",
+      "previous": 25,
+      "count": 1,
+      "path": "results/source_receipts/contact_H060_fixed_sync_actual_125_and_negative_torque_peak_at_120_4f20805d.json",
+      "source_commit": "d090d93b26eaf11b975212abd3ead2f31d01f346",
+      "bytes": 12302,
+      "sha256": "5e69416bee08bbd991dcdddb5ea4261d72e781c5ec5164c63706f20a14980794"
+    }
+  ]
+}

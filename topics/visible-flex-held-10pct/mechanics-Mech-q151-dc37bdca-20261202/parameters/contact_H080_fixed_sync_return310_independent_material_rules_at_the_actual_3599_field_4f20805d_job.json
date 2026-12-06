@@ -1,0 +1,22 @@
+{
+  "name": "contact-H080-sync-return310-two-sources-at-actual-3599-field",
+  "script": "contact_H080_fixed_sync_return310_independent_material_rules_at_the_actual_3599_field_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_fixed_sync_return310_independent_material_rules_at_the_actual_3599_field_4f20805d.json",
+    "--plan-sha256",
+    "38132d5c21c22d4757d064a5302fa8a081922ae955d2330f2ed39513e78b4517",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

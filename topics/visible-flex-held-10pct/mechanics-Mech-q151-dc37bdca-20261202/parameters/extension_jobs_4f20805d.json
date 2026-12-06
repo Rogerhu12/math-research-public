@@ -1,1 +1,110 @@
-{"session":"Mech-q151-4f20805d-20261202","purpose":"300: continue the actual H080 fixed/free75 and H060 fixed/free105 candidates; receive completed physical archives; compare five fixed sections and one free well in their existing intermediate material spaces.","jobs":[{"name":"contact-H080-fixed-free-real-75-candidate-and-80-degree-window","script":"contact_H080_fixed_free_actual_75_candidate_and_80_degree_window_4f20805d.py","args":["--registration","{task}/parameters/contact_H080_fixed_free_natural_A_phase633_4f20805d.json","--registration-sha256","8414f8dc490ee3c7989962b4d8ec180ab3e7d2dbe2efc78cc4ac45bf9529085f","--cache","{cache}","--grid-dir","{grid}","--out","{out}","--through-index","144","--kernel-cache-mib","-1","--tile-rings","4","--minutes","270","--resume","{task}/parameters/contact_H080_fixed_free_actual_75_candidate_and_80_degree_window_4f20805d.json","--resume-sha256","c51e065d6850da2620b1fe25a37b0eb759d3f831aa8389b3ec8b1313d71b2906"]},{"args":["--plan","{task}/parameters/contact_H060_first_phase_and_chronology_4f20805d.json","--plan-sha256","35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9","--cache","{cache}","--grid-dir","{grid}","--out","{out}","--through-index","24","--release-action","register","--kernel-cache-mib","-1","--tile-rings","4","--minutes","270","--resume","{task}/parameters/contact_H060_fixed_free_4131_from_actual_100_and_pending_105_through_120_4f20805d.json","--resume-sha256","f810161c3840c23585cd3365ace78bd0c0d986b3daef6359ea809ff6c5bae30b"],"name":"contact-H060-fixed-free-saved-105-candidate-through-120","script":"contact_H060_fixed_free_4131_from_measured_95_candidate_through_120_4f20805d.py"},{"name":"read-H060-fixed-sync-actual-125-and-prior-torque-window","script":"read_H060_fixed_sync_measured_125_after_120_degree_torque_4f20805d.py","args":["--plan","{task}/parameters/read_H060_fixed_sync_measured_125_after_120_degree_torque_4f20805d.json","--plan-sha256","4555ff8a931ebbcf1830a51c0b0d58f418446ed6a5d6a87b341ee027e6c3738a","--out","{out}","--grid-dir","{grid}"]},{"name":"publish-original-numerical-documents-of-three-completed-298-readers","script":"publish_original_small_numerical_documents_from_completed_298_readers_4f20805d.py","args":["--plan","{task}/parameters/publish_original_small_numerical_documents_from_completed_298_readers_4f20805d.json","--plan-sha256","620b41bde67f16824bebaa2cc70d3399b0731ff561dc9d1e138f026a13d877f0","--out","{out}","--grid-dir","{grid}"]},{"name":"read-a30-K81-M13-actual-fold-after-continuing-its-G5-material-source","script":"read_a30_K81_M13_actual_local_fold_after_its_115th_G5_source_block_4f20805d.py","args":["--grid-dir","{grid}","--out","{out}","--registration","parameters/read_a30_K81_M13_actual_local_fold_after_its_115th_G5_source_block_4f20805d.json","--sha256","7a6cf29836b3a11ab40d79b25084caaeef46eb34c220a97b2770ec12c0778ade"]},{"name":"H010-fixed90-continue-two-actual-80th-intermediate-fields","script":"amplitude_H010_fixed90_two_intermediate_fields_from_their_own_eightieth_iterates_4f20805d.py","args":["--cache","{cache}","--grid-dir","{grid}","--out","{out}","--plan","parameters/amplitude_H010_fixed90_two_intermediate_fields_from_their_own_eightieth_iterates_4f20805d.json","--plan-sha","a47717d8edd0e1fe24327059e97489983472ba78bafe43de8e48d838c736c4c4","--max-steps","80","--minutes","265"]},{"name":"H010-fixed60-i03-from-its-measured-3045-field-to-the-3009-section","script":"amplitude_five_measured_fixed_sections_projected_onto_their_own_intermediate_material_spaces_4f20805d.py","args":["--cache","{cache}","--grid-dir","{grid}","--out","{out}","--plan","parameters/H010_fixed60_i03_from_its_measured_fine_field_in_the_3009_material_space_4f20805d.json","--plan-sha","34a8f60853fb0c422e84b6c7b5e82628e183f8c1662ac9a1ef894c60c66becef","--max-steps","80","--minutes","265"]},{"name":"H010-fixed90-i03-from-its-measured-3045-field-to-the-3009-section","script":"amplitude_five_measured_fixed_sections_projected_onto_their_own_intermediate_material_spaces_4f20805d.py","args":["--cache","{cache}","--grid-dir","{grid}","--out","{out}","--plan","parameters/H010_fixed90_i03_from_its_measured_fine_field_in_the_3009_material_space_4f20805d.json","--plan-sha","208d1c82e2703db1dd63b1a770564f7cb3c09ad3dd0e68b59816e2d1f37231a4","--max-steps","80","--minutes","265"]},{"name":"H020-fixed90-i00-from-its-measured-3045-field-to-the-3009-section","script":"amplitude_five_measured_fixed_sections_projected_onto_their_own_intermediate_material_spaces_4f20805d.py","args":["--cache","{cache}","--grid-dir","{grid}","--out","{out}","--plan","parameters/H020_fixed90_i00_from_its_measured_fine_field_in_the_3009_material_space_4f20805d.json","--plan-sha","a9bbf05d81d9506126a33b986fb41669e2d1c2f38a142b3bc966480f4d22e853","--max-steps","80","--minutes","265"]},{"name":"H040-fixed45-i00-from-its-measured-3045-field-to-the-3009-section","script":"amplitude_five_measured_fixed_sections_projected_onto_their_own_intermediate_material_spaces_4f20805d.py","args":["--cache","{cache}","--grid-dir","{grid}","--out","{out}","--plan","parameters/H040_fixed45_i00_from_its_measured_fine_field_in_the_3009_material_space_4f20805d.json","--plan-sha","9ee7d48b0032120123678d0b6cf3a946fa7811f905c53f2509dc56f664180f08","--max-steps","80","--minutes","265"]},{"name":"H080-fixed90-i00-from-its-measured-3045-field-to-the-3009-section","script":"amplitude_five_measured_fixed_sections_projected_onto_their_own_intermediate_material_spaces_4f20805d.py","args":["--cache","{cache}","--grid-dir","{grid}","--out","{out}","--plan","parameters/H080_fixed90_i00_from_its_measured_fine_field_in_the_3009_material_space_4f20805d.json","--plan-sha","364ea0937ea36b1e0b879739638f5626699ad2fb3a82b48a169db999e743fb42","--max-steps","80","--minutes","265"]},{"name":"H010-free30-positive-well-at-3999-radial-and-retained-material-coordinates","script":"amplitude_H010_free30_measured_positive_well_at_the_intermediate_3999_material_space_4f20805d.py","args":["--cache","{cache}","--grid-dir","{grid}","--out","{out}","--plan","parameters/H010_free30_measured_positive_well_at_the_intermediate_3999_material_space_4f20805d.json","--plan-sha","ce4991347a8b5dec00b637ebc9f674ee37eb1573c03e8f6f33df117670e2aa74","--max-steps","120","--minutes","265"]}]}
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "301: publish 593 measured held controls, fourteen accepted amplitude comparisons and the accepted K81/M13 a30 fold; measure original independent source rules on two unchanged contact fields; receive existing material results; plot four local fold thicknesses; continue the failed H010/60 projected intermediate field with its original physical rows.",
+  "jobs": [
+    {
+      "name": "contact-H080-sync-return310-two-sources-at-actual-3599-field",
+      "script": "contact_H080_fixed_sync_return310_independent_material_rules_at_the_actual_3599_field_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_fixed_sync_return310_independent_material_rules_at_the_actual_3599_field_4f20805d.json",
+        "--plan-sha256",
+        "38132d5c21c22d4757d064a5302fa8a081922ae955d2330f2ed39513e78b4517",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "0"
+      ]
+    },
+    {
+      "name": "contact-H040-fixed-free75-1824-independent-original-G3-and-angular-sources",
+      "script": "contact_H040_fixed_free75_same_1824_field_on_both_original_independent_sources_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_fixed_free75_same_1824_field_on_both_original_independent_sources_4f20805d.json",
+        "--plan-sha256",
+        "ebc83dd2e5786b6eaead98ad364da10fbc870132aa2c3ceebe3b38194b883a79",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "268",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "0"
+      ]
+    },
+    {
+      "name": "read-H040-return105-650-actual-1024-material-and-face-comparisons",
+      "script": "read_H040_fixed_sync_return105_650_actual_1024_source_and_two_face_grids_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H040_fixed_sync_return105_650_actual_1024_source_and_two_face_grids_4f20805d.json",
+        "--plan-sha256",
+        "b6c3c69ee25b3900e4d298f2652c617c43b9c5fcc8d6964fc7e365381e816ed7",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
+      "name": "publish-measured-H060-full90-material-response-and-source-comparison",
+      "script": "publish_the_measured_H060_90_full_amplitude_source_and_material_response_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/publish_the_measured_H060_90_full_amplitude_source_and_material_response_4f20805d.json",
+        "--plan-sha256",
+        "29beee369692a9df883152ecee8811966a60c67bf0e87e0f004b6297794cb636",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
+      "name": "plot-four-measured-critical-thicknesses-after-the-K81-M13-fold",
+      "script": "plot_measured_local_fold_thickness_at_four_nonzero_angles_after_K81_M13_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/plot_measured_local_fold_thickness_at_four_nonzero_angles_after_K81_M13_4f20805d.json",
+        "--plan-sha256",
+        "479dc8001bb394586833b6cd7e61fe91e785b19a015a45cee488e8812de0fc7a",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "H010-fixed60-third-control-projected-3009-with-original-material-equator-rows",
+      "script": "amplitude_H010_fixed60_and_90_projected_third_controls_with_the_original_equator_rows_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H010_fixed60_i03_projected_3009_from_the_original_native_equator_rows_4f20805d.json",
+        "--plan-sha",
+        "391f777a9598ef8ea56c74f219e209bd083f23f780519e07c6720eceae2e682c",
+        "--max-steps",
+        "80",
+        "--minutes",
+        "265"
+      ]
+    }
+  ]
+}

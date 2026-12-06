@@ -1,0 +1,67 @@
+{
+  "case": "read-three-266-grip-paths-and-the-4197-field-source-cursor",
+  "reader_source": "58d2506355eabdf61d6a492262601e5396ac098e",
+  "archive": {
+    "run_id": 47674598249,
+    "job_id": 146161384820,
+    "source_commit": "58d2506355eabdf61d6a492262601e5396ac098e",
+    "archive_id": 15998716538,
+    "archive_name": "q151-extension-47674598249-1-read-three-266-grip-paths-and-the-4197-field-source-cursor",
+    "archive_bytes": 28675,
+    "archive_sha256": "aca0e629ab1c443a521593f03ede410d0d1d6bddca2c5b8a9d20137aae535806"
+  },
+  "inputs": {
+    "registration": {
+      "path": "parameters/read_three_266_held_paths_and_H060_4197_independent_source_state_4f20805d.json",
+      "bytes": 7546,
+      "sha256": "ba9e38952fa086ef075f6692a209b3ab6de5e26227a0841bc2e52f6b53e468d7",
+      "publication": "58d2506355eabdf61d6a492262601e5396ac098e"
+    },
+    "job": {
+      "path": "parameters/read_three_266_held_paths_and_H060_4197_independent_source_state_4f20805d_job.json",
+      "bytes": 452,
+      "sha256": "43a20c1b0a18f595142b6ae49cd801c963a5ee9588ce79e4645a063054fbebc2",
+      "publication": "58d2506355eabdf61d6a492262601e5396ac098e"
+    },
+    "published_members": {
+      "path": "results/runs/47679276088/extension-1-read-completed-small-contact-archive-with-its-official-byte-hash/output/contact_signed_members.json",
+      "bytes": 1777,
+      "sha256": "f759c6447cea1cbc8d3a1dd737d13a8e0e6528c019b40b3c995d435bad393a71",
+      "publication": "988992ce7e6aa4179745c8545dd38907c3762be6"
+    },
+    "counts": {
+      "path": "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/contact/measured_grip_counts_and_stops.json",
+      "bytes": 3709,
+      "sha256": "b602d2497e9ee495f0c7af04409b737e2c0c48566feb5c4476a7edb769464b2d",
+      "publication": "e7f7bc86999972e57aba3feb7131d51b55460969",
+      "member": "measured_grip_counts_and_stops.json"
+    },
+    "H020_soft_sync": {
+      "path": "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/contact/H020_soft_sync_signed_path.json",
+      "bytes": 14705,
+      "sha256": "1ab8fc3f8567c6a3e440b9cad1f8e84dfe6bc064eddcda92cd5ff3fe6713954a",
+      "publication": "e7f7bc86999972e57aba3feb7131d51b55460969",
+      "member": "H020_soft_sync_signed_path.json"
+    },
+    "H060_soft_sync": {
+      "path": "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/contact/H060_soft_sync_signed_path.json",
+      "bytes": 24393,
+      "sha256": "d909801d93a421a1ec23b42963dff9956e35b136a26fabc1fafe25ab12f322ee",
+      "publication": "e7f7bc86999972e57aba3feb7131d51b55460969",
+      "member": "H060_soft_sync_signed_path.json"
+    },
+    "H080_fixed_free": {
+      "path": "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/contact/H080_fixed_free_signed_path.json",
+      "bytes": 10509,
+      "sha256": "91094695014e4a3cd7ab8cb667cea62410750af21861e69027029b5884cbe069",
+      "publication": "e7f7bc86999972e57aba3feb7131d51b55460969",
+      "member": "H080_fixed_free_signed_path.json"
+    },
+    "prior": {
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_578_controls_4f20805d.json",
+      "bytes": 28890,
+      "sha256": "93c91d1754fc67ab3034ddc6badcf48cbc0189e5fd45c639ab92a8ba8a69fd10",
+      "publication": "1de2440febab84926602c35d08e22725c56a817d"
+    }
+  }
+}

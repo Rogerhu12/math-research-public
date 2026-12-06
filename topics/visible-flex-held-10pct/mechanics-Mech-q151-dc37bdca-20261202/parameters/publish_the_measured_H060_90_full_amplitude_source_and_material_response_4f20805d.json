@@ -1,0 +1,15 @@
+{
+  "archive": {
+    "run_id": 47694304106,
+    "source_commit": "b4ae1bb1411b4ffef31b3571f4e8c6581f1e3864",
+    "archive_id": 16007166239,
+    "archive_name": "q151-extension-47694304106-1-read-H060-full90-and-four-H010-intermediate-fields-after-their-saved-sources",
+    "archive_bytes": 65085,
+    "archive_sha256": "b64b50cfa8d0042f0725830bb5bb9c1ab172810d3fcbd04ff94e574ded434499"
+  },
+  "manifest_sha256": "d9c28d63684cb70db77e48ac6d908c39bb7f776bea5fe37bedae125fff1758f4",
+  "response_member": {
+    "bytes": 20370,
+    "sha256": "3a6ba10a66af8e76ce38f90683073497a534381f10894a4d0e300160c38dec19"
+  }
+}
