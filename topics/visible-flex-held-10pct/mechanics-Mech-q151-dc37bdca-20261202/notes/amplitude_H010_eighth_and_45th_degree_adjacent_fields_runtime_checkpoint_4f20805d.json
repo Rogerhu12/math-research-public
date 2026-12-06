@@ -1,0 +1,107 @@
+{
+  "parent": {
+    "ref": "8610a9643f77c6a8224332649c03e26c24f3879c",
+    "path": "notes/amplitude_material_work_and_adjacent_midpoint_runtime_checkpoint_4f20805d.json",
+    "sha256": "79e409a0cc2a29f14cba58138cb51723981fff9d15d3a82ab97a954a3164b9c6"
+  },
+  "received": {
+    "H010_zero_i8": {
+      "ref": "0a074abec24218639044dc622b714a9a193b95cc",
+      "name": "results/source_receipts/H010_fixed0_eighth_control_at_the_three_measured_material_levels_4f20805d.json",
+      "bytes": 23535,
+      "sha256": "1984ccc4942c9197a0a96204871a476c49d481fce720ab9c17b5a648fdc4be43",
+      "values": {
+        "i8_2985": 0.0000016462945267809143,
+        "i8_3009": 0.0000011747406251029967,
+        "i8_3045": 0.0000011747406226956954,
+        "i24_3045": 0.0000014565718677098486,
+        "i8_minus_i24_3045": -2.818312450141532e-7
+      },
+      "counts": {
+        "G3_to_G5": {
+          "primary": 6,
+          "all": 12
+        },
+        "G5_2985_to_3009": {
+          "primary": 2,
+          "all": 3
+        },
+        "G5_3009_to_3045": {
+          "primary": 6,
+          "all": 11
+        },
+        "primary_total": 6,
+        "all_total": 12
+      }
+    }
+  },
+  "incoming_for_batch282": {
+    "H010_fixed45_middle": {
+      "ref": "718a447aa8dabae6ebc025cc72b7e6d026334d5c",
+      "stem": "amplitude_H010_fixed45_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d",
+      "source_run": 47642926247,
+      "source_job": 146061223304,
+      "scope": "Only i4 and i0; original rows 2 and 0 of [0,3,4,5,24]."
+    },
+    "H020_fixed90_receipt": {
+      "ref": "d1eb4ef4049ca913bf521b7f1c36d2fe38268928",
+      "stem": "read_H020_fixed90_two_actual_selected_controls_and_saved_material_fields_4f20805d",
+      "source_run": 47606232291,
+      "source_job": 145949295395,
+      "source_archive": 15990815918
+    },
+    "H020_fixed60_middle": {
+      "ref": "3c2851aad4ce75d5897115a2048b0f45fa0e24c1",
+      "stem": "amplitude_H020_fixed60_full_endpoint_at_the_intermediate_3009_material_level_4f20805d",
+      "source_archive": 15990380801,
+      "script_sha256": "8ca53f49428fc71dbd81c309e984aec570a4413827bd1bb020b3c6bed99c22f7",
+      "incident": "The 281 producer stopped in its manifest-input check when the translated function tried to read the local force-record name owner before assignment. The revised producer symbol is a global bound to the registered H2/60 source program. No numerical step was run before this error."
+    }
+  },
+  "pending_physical_archive_registrations": {
+    "a30": {
+      "case": "a30-K81-M13-local-fold-from-both-actual-M11-critical-fields",
+      "producer_entry": [
+        "scripts/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d.py",
+        "b26eaafe1c5064e18d0dbe2cbde523d414665a1581d588ff27f4f1b0201153cc"
+      ],
+      "producer_request": [
+        "parameters/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d.json",
+        "2135da29e5aaf5592df7668d78ebd1bdf85c566fa1c54cb7cd0aaa51af3f24bc"
+      ],
+      "producer_job": [
+        "parameters/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d_job.json",
+        "7958607234d8636f5c1a8791f10f0aafb09fe255f073327d17876709f8552585"
+      ],
+      "run_id": 47645286909,
+      "source_commit": "95e346191c18c78c14e63389117584c3a8040fa0",
+      "retained_fold_reader": "cc3ceb284869c64cc079851b51e67639f2abee54f4d200a3668514f5655d551a"
+    },
+    "a90": {
+      "case": "a90-M13-second-wall-saddle-from-537-original-G5-blocks-and-measured-well",
+      "producer_entry": [
+        "scripts/fold_a90_M13_second_wall_saddle_from_its_measured_537_G5_source_blocks_4f20805d.py",
+        "7e57e344444c87c7c0229aaab632842c7f9f4c8a5535fcd6211d360a2d67e93d"
+      ],
+      "producer_request": [
+        "parameters/fold_a90_M13_second_wall_saddle_from_its_measured_537_G5_source_blocks_4f20805d.json",
+        "3e1309c9d3469e3debfdd28738167f2039ec355767587471ea61bb6c448583ce"
+      ],
+      "producer_job": [
+        "parameters/fold_a90_M13_second_wall_saddle_from_its_measured_537_G5_source_blocks_4f20805d_job.json",
+        "6cb66d1f247e1f31c0e2de7e356b9bd6d5e1eb575777f48ea359ad1f59c40983"
+      ],
+      "run_id": 47645286909,
+      "source_commit": "95e346191c18c78c14e63389117584c3a8040fa0"
+    },
+    "readers": {
+      "a30": "98253e8bd8aa8f78d8e43604098c73f4fe8826311090e9edfa9501942942a559",
+      "a90": "678aab2492ccee30038171f2ca38fea65b2c9ae02dff3b1b93ac50dc434e812a"
+    }
+  },
+  "sequential_reader": {
+    "ref": "e1d175093cab69d589aa8c109de220cbaa9c645e",
+    "name": "scripts/read_K81_M13_fold_and_second_positive_wall_saddle_from_actual_272_sources_4f20805d.py",
+    "sha256": "1d395a7392aa6d8b968c6a0968db976431dcc9faa636600255655786a99d8057"
+  }
+}
