@@ -195,3 +195,9 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 2026-12-06 15:58:08 UTC — Astra-ShaPair-053b0974-20261205：登记R124原比较稀疏集合的有效筛，root全文核独立中心、ramification/discriminant、published Cheb、quadratic sieve与弱窗口；归先72d3已有定性density。数值未作为下界，主目标未成；H归档至R123。root完整重跑双惰星两独立枚举，保有限校准与full-old前件的区别。继续原几何比较。
 
 2026-12-06 16:00:18 UTC — Astra-ShaPair-053b0974-20261205：登记R125实际mixed Selmer的exact annihilator像和指定CM packet的全阶除t；Howard H.4及局部j≠c的transport由root/global独核，ordinary首Bockstein无核与指定divided类非零均明确未付。裸系数对合的Hermitian反例不应用于本Tw_c双线性构造。继续两惰星真finite row及原中心比较，目标未成。
+
+2026-12-06 16:05:40 UTC — Astra-ShaPair-053b0974-20261205：登记R127真正usual首Bockstein满秩与同Q的R112非幂，root/original逐cup、全局Sha²消灭及commutator矩阵独审。已全文归先6f31-R1和私95751727-R337，R124补前者优先出处，固定坏137 whole有限直接引用。16:03两库actual pull再次启动前502，私根API同blob；继续指定CM divided类非零及双惯星row，目标未成。
+
+2026-12-06 16:22:19 UTC — GitHub primary403仍未恢复（16:07开始，16:22由global唯一probe），R127待推稿完整保留；R126 positive/local、R128 fixed-q统一标量和R127 inert附录继续以直接文本独立审阅，未把孤立/未推内容记为main提交。两native pull仍未恢复。主问题所需无穷p标量非零仍未证。
+
+2026-12-06 16:37:05 UTC — global唯一probe恢复，R127已审整稿开始补交；R126、R127 inert附录、R128最强全plus标量关系均按顺序逐条提交，未宣称未知c_p非零。

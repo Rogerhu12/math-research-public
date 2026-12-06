@@ -20,9 +20,9 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 ## 已登记接口、归先与当前问题
 
-R1–R123完整接口和同步史见[最新归档](notes/handoff-interfaces-through-R123-20261206.md)，证明与更早归档见[结果目录](results.md)。R107–109保两条原曲线、全部大split/inert研究p和usual Fitting；R110–111保同一原C表的四矩、sharp O(√Q)、共同增长minor及能量下界。wide坏核尚未给小minor额外整除，order平均下界仍欠。新会e10dfc8c/be14d45c、d8a61f37/6c07c6c9、a4e7c239/e625dc3f的H/R1已全文归先：移动图两Frob根、p²扭点卷积和2p−1 translate module未解原水平非消失。72d3b519/e37858fe的R112 density/跨pCRT已归先，R124仅新增有效稀疏window。
+R1–R123完整接口和同步史见[最新归档](notes/handoff-interfaces-through-R123-20261206.md)，证明与更早归档见[结果目录](results.md)。R107–109保两条原曲线、全部大split/inert研究p和usual Fitting；R110–111保同一原C表的四矩、sharp O(√Q)、共同增长minor及能量下界。wide坏核尚未给小minor额外整除，order平均下界仍欠。新会e10dfc8c/be14d45c、d8a61f37/6c07c6c9、a4e7c239/e625dc3f的H/R1已全文归先：移动图两Frob根、p²扭点卷积和2p−1 translate module未解原水平非消失。72d3/e37858fe density及6f31/ea01c4b6全深Galois独立性均已全文归先；R124仅新增有效稀疏window。
 
-固定原137的 $B_{\mathrm{im},Q}^4=Z_Q^{\xi_Q}$（plus ray）仍只是286个Q的精确数证；[数证/脚本](notes/the-original-137-angular-product-and-a-fixed-generalized-jacobian.md)保固定P、P′、Γ及所有规范。R112无条件给每个充分大研究p的正密plus辅助Q，Frob在E[p]为−I，真Z_Q非p次幂。若该原角比较成立，同一137几乎所有Sha[p∞]=0；**比较仍未证明，有限例外也未处理**。
+固定原137的 $B_{\mathrm{im},Q}^4=Z_Q^{\xi_Q}$（plus ray）仍只是286个Q的精确数证；[数证/脚本](notes/the-original-137-angular-product-and-a-fixed-generalized-jacobian.md)保固定P、P′、Γ及所有规范。R112无条件给每个充分大研究p的正密plus辅助Q，Frob在E[p]为−I，真Z_Q非p次幂。若该原角比较成立，同一137几乎所有Sha[p∞]=0；**比较仍未证明**。固定坏2-primary归Evink–Top–Top；私95751727的R337（daa9e1e，已全文读）已付坏137整个主部有限，不报阶；其余有限例外仍须处理。
 
 - R113–117保实际两端：同一个Z_Q的fixed split quartic、原Π模商的marked Hecke互反、原Hamilton角的一阶component行、固定两地同word。有效Q的普通H¹(Q_Q,E[p])=0，所以必须保混合中心。R116全模数标记余子式无除N地读完整Z_Q；普通residual特征多项式沿中心不变。允许abelian误差的非零central response为更弱充分输入，仍缺。
 - [R118实际单份商](results/R118-a-normalized-single-residual-quotient-at-the-auxiliary-division-prime.md)由原gradient、monodromy radical、唯一Frob lift、BLR和极化得到真正ℓ-new Jacobian的一份VΠ，完整原角奇异row归一；η后为ρ⊕barρτ137。component零不等于完整local零，纯Π自配零。
@@ -35,16 +35,18 @@ R1–R123完整接口和同步史见[最新归档](notes/handoff-interfaces-thro
 
 [R125原mixed Selmer的完整奇异像](results/R125-the-actual-mixed-selmer-image-and-the-divided-cm-class.md)在同一R=F_p[Γ]用Tw_c真正双线性对偶证明b(S_M)=Ann(I_O)，保原qν及usual局部。若额外在同一Q的usual首Bockstein无核且所选ℓ的残余finite行非零，则逐t阶Cartesian除法给b(x)∈t^(j+1)等价x mod t^j=0；原母项零时二阶原角非零等价指定x_Q/t残余类非零。这两个新增前件未自动成立，ambient类不代替CM类。
 
-双惯辅助q,s的XY原角系数已有两种独立全枚举非零校准（p13,q103,s311）；该有限例子未自动满足full-old反射前件，actual有限row与usual下降仍逐标核对。两者均未计为无穷p非消失。
+双惯辅助q,s的XY原角系数已有两种独立全枚举非零校准（p13,q103,s311）；该有限例子未自动满足full-old反射前件，actual有限row与usual下降仍逐标核对。该有限数证未计为无穷p非消失。
+
+[R127同一辅助Q的usual首Bockstein无核](results/R127-a-genuine-auxiliary-prime-with-injective-usual-first-bockstein.md)对每个充分大split研究p，使用全部通常residual Selmer类的真实cup/cochains、Poitou–Tate与commutator governing field，选择正密Q使ordinary一阶提升核为零，同时保R112原Z_Q非p次幂。全旧位与p处的反圆分角色被实际指定为零；skew矩阵可调，D even由无条件p-parity付，逐变量degree≤3保同时选择。R125此前该额外前件已可在所选Q付；指定CM divided类非零仍缺。
 
 只有完整证明列results，数证留notes；原C表和完整wild预算保留为备线。已证明的局部、平均、格注入或有限样本不改变主问题尚未完成的状态。
 
 ## 实际同步与规则
 
-最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31两库实际pull重试启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；未丢失已审草稿。15:30 API重读私根同blob，private_read_commit为只读更新，非actual pull。
+最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；已审稿续交。16:03:58 API重读私根同blob，private_read_commit为只读更新，非actual pull。
 
-- public_read_commit: 678591b7deea1b4d2ac21a91e0ab4f4accd5160d
-- private_read_commit: 42a8e7d5c73c24dfc06f575a5c5a574946f8b84d
+- public_read_commit: dd5afc709f18a92c06de75afa02dddef9097a33d
+- private_read_commit: 52cc90ca2cc8a96305ba54f2ca41bcd28294d625
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714

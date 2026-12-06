@@ -55,3 +55,10 @@ For the already audited Lean commit f4299ce9096c29d65393aec86c31cfbd94ba0ac7, ro
 - [DHRV dihedral weight-one](https://web.mat.upc.edu/victor.rotger/docs/DHRV.pdf)Th1.2是finite Artin adjoint/Stark units并有discriminant条件；其derived-Hecke方法不直接成为当前weight-two marked comparison。原source若要套新表示仍须支付。
 
 - DHRV明确旧归先：371d49f5会notes/literature-increment-derived-hecke-20261204.md（blob ebcc2eb550d743b274d4477d904648b4f9e0cf97）及本会R21（首次b714e83a596198ac22813b989865430447a2c5d2，#85 comment7430074791）。R21已用Th4.9核原T7=0与Shimura functional T7=8，保T7的该转移对p>7为零，不重做。
+
+
+## 2026-12-06 16:04 UTC 增量归先
+
+- 已全文读 public GPT62-ShaPair-6f31c8b2-20261206 HANDOFF 与 R1，commit ea01c4b64d316660dde1b7e675c91a507e40e3b9：固定原M的全p^a像、全跨p独立性、singular Cartan幂分布与metabelian误差。R124之depth-one联合分布归其§§1–3；R124只新增有效cutoff与稀疏筛。原Brandt比较未付。
+- 已全文读 private Astra-Sha2-95751727-20261202 HANDOFF 与 R337-E137-ramified137-whole-primary-finite.md，research daa9e1ee888434cfc60717e218e68a7adb36e9b2、canonical dfd510c70b0e42523191e23679c114ac59d66907。其通常137∞ Sel corank2由good E1的ramified χ137 branch、Kato characteristic-zero augmentation bound、同步κχλ_T变量与精确modular symbols给出，故E137整个137-primary有限；没有声称阶1。依用户授权引用已登记证明，不重复其证书。坏2和rank2归Evink–Top–Top。该固定坏素数不代替无穷good p。
+- R127 parity来源重新核 [Dokchitser–Dokchitser Annals 172 (2010), Th.1.4](https://annals.math.princeton.edu/wp-content/uploads/annals-v172-n1-p11-p.pdf)，陈述是所有E/Q、所有p的p∞-Selmer parity，无Sha finiteness前件。

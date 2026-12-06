@@ -246,3 +246,6 @@ R108的[实际Brandt证书](results/R108-supplement-the-primitive-gaussian-brand
 
 
 [R125原mixed Selmer的完整奇异像](results/R125-the-actual-mixed-selmer-image-and-the-divided-cm-class.md)在同一R=F_p[Γ]用Tw_c真正双线性对偶证明b(S_M)=Ann(I_O)，保原qν及usual局部。若额外在同一Q的usual首Bockstein无核且所选ℓ的残余finite行非零，则逐t阶Cartesian除法给b(x)∈t^(j+1)等价x mod t^j=0；原母项零时二阶原角非零等价指定x_Q/t残余类非零。这两个新增前件未自动成立，ambient类不代替CM类。
+
+
+[R127同一辅助Q的usual首Bockstein无核](results/R127-a-genuine-auxiliary-prime-with-injective-usual-first-bockstein.md)对每个充分大split研究p，使用全部通常residual Selmer类的真实cup/cochains、Poitou–Tate与commutator governing field，选择正密Q使ordinary一阶提升核为零，同时保R112原Z_Q非p次幂。全旧位与p处的反圆分角色被实际指定为零；skew矩阵可调，D even由无条件p-parity付，逐变量degree≤3保同时选择。R125此前该额外前件已可在所选Q付；指定CM divided类非零仍缺。

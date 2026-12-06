@@ -54,3 +54,5 @@ $$
     [t^2]b(x_Q)\ne0\quad\Longleftrightarrow\quad z_Q\ne0.           \tag{3}
 $$
 It is the divided class of this specific unnormalized old packet in the residual strict elliptic subgroup that must be detected. Formula (1) proves that a singular value of order one occurs in the ambient mixed group under the stated hypothesis; it does not make that class a CM divisor. Neither (2) nor (3) proves the global first Bockstein hypothesis or the nonzero specialization of this particular divided CM class.
+
+**Subsequent supply of the first lifting hypothesis.** [R127](R127-a-genuine-auxiliary-prime-with-injective-usual-first-bockstein.md) proves that for every sufficiently large split study prime one can choose a positive-density set of the same geometrically effective $Q$ for which the ordinary first Bockstein has zero kernel, simultaneously with the original marked Miller nonpower. Thus the stronger statements above apply on that set. R127 does not prove that the divided class of the specified CM packet is nonzero.
