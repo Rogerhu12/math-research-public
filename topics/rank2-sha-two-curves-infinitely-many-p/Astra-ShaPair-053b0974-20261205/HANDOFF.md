@@ -45,18 +45,20 @@
 
 - 新付[固定物理矩阵与原行收缩](results/R102-the-fixed-physical-matrix-and-original-coordinate-contraction.md)：先在原 τ 截断，再以真实完整 projector 取 Gaussian 代表；得到全部 p²≤H 的有理 R 代表共同费用 exp(O(H))，并指定非零固定 minor。原坏条件仅是 ℓ_pᵗ C b_p 的双线性合同，不是 C 全列的左核。
 
+- 新证[首位端点与显式原函数](results/R102-exact-endpoints-and-explicit-primitives-of-the-first-division-digit.md)：h,j 的截断 ODE 在顶端严格闭合，V=−C_n yh、J=Xh−j，保住微分遗漏的 X^p 项及所有常数。J 同源于原 sigma 的 Euler 修正；完整旧平移后的 Cartier 关系严格自消，并非新增坏条件。
+
 ## 正在推进
 
 继续原两行的水平非消失；核固定 Néron 参数有限 jet 的真实 tame 费用及能否由原坏条件推出随 p 增长的矩阵秩亏，另保留 full-wild 常数预算。共同核、fixed旧微分与形式检验的线性独立不等于原两行取值非退化。未提交的推导保留为待续稿，所有数学结论按已发布文件的准确前件使用。
 
 ## 实际同步与规则
 
-03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85最后成功comment7451863066（2026-12-06 04:55:20 UTC）；新结论逐条附提交号。05:29 及随后重试的 #85 新评论因 secondary content-creation 403 未成功，三个新提交的评论待退避后补交；main 提交已有成功收据。
+03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变；05:55 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85最后成功comment7451863066（2026-12-06 04:55:20 UTC）；新结论逐条附提交号。05:29 及随后重试的 #85 新评论因 secondary content-creation 403 未成功，这些新提交的评论待退避后补交；main 提交已有成功收据。
 
-- public_read_commit: 1447d1ddcb2701d72162e0a48025e238fce7f20a
-- private_read_commit: 2687407746acb5c115409cf81613b84b70dda2a9
+- public_read_commit: b6bcd4a769c29379d0ae333f799dda8dc86b9aa7
+- private_read_commit: fd07a7521fcb4659c2f1d21f446365fe8f01118d
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-05:02–05:22 API主配额403，05:24恢复；终端05:39重试仍502。临时状态重置后已从remote重读本会metadata，已发证明无丢失，待交小稿续交。每小时actual pull继续按恢复情况重试；每次pull核差异，非快进立刻pull/rebase再推，不force。令牌只用临时命令环境；单MD<100KB、HANDOFF<10KB。协调记录见[notes](notes/coordination-backlog-20261205-1902.md)。
+05:02–05:22 API主配额403，05:24恢复；终端05:55重试仍502。临时状态重置后已从remote重读本会metadata，已发证明无丢失，待交小稿续交。每小时actual pull继续按恢复情况重试；每次pull核差异，非快进立刻pull/rebase再推，不force。令牌只用临时命令环境；单MD<100KB、HANDOFF<10KB。协调记录见[notes](notes/coordination-backlog-20261205-1902.md)。
