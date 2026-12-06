@@ -45,13 +45,15 @@ R1–R120完整交接见[归档](notes/handoff-interfaces-through-R120-20261206.
 
 - [R116有限反圆分height](results/R116-supplement-the-finite-anticyclotomic-height-of-the-marked-miller-value.md)逐处付原Γ的113/16433相交修正和2、137处，按固定Artin/J取向给〈c₀NP,2T〉=Z_Q^(2c₀)；−I族上jZ=4h_Q(P,iP′)。原角比较精确为带ξ的CM Pfaffian有限互反；已核文献的解析leading式仍不替代它，未知p-divisible系数不可当unit。
 
+- [R123在137的实际整约化](results/R123-the-actual-marked-quartic-at-both-places-above-137.md)给原quartic全部mod137²分歧点、三点cluster、主conic与m条elliptic tails，原A_m表示整分为两自由rank2；尾trace−22和主角矩−1/(ab)已精确复算。对p∤136，其全decomposition group上一阶trace及cofactor皆平凡；局部型相容不证明原Hamilton比较。
+
 原C表与完整wild预算作为备线保留。普通Hecke唯一线、固定或变模数非零minor、prime-to-p扩域的新角色均不自动给原bad条件。只将完整证明列results，数证留notes；主目标未完成。
 
 ## 实际同步与规则
 
 最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31两库实际pull重试启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；未丢失已审草稿。15:30 API重读私根同blob，private_read_commit为只读更新，非actual pull。
 
-- public_read_commit: 8c8c47db57b7b5dfab21f99f8afd19565fdd9219
+- public_read_commit: 78ec23b95a6f7b48c08de00fe88444b002e24233
 - private_read_commit: 42a8e7d5c73c24dfc06f575a5c5a574946f8b84d
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

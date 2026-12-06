@@ -166,3 +166,6 @@ R110 pays a genuine global fourth-moment estimate for the same primitive one-ray
 
 
 [R116有限反圆分height](results/R116-supplement-the-finite-anticyclotomic-height-of-the-marked-miller-value.md)逐处付原Γ的113/16433相交修正和2、137处，按固定Artin/J取向给〈c₀NP,2T〉=Z_Q^(2c₀)；−I族上jZ=4h_Q(P,iP′)。原角比较精确为带ξ的CM Pfaffian有限互反；已核文献的解析leading式仍不替代它，未知p-divisible系数不可当unit。
+
+
+[R123在137的实际整约化](results/R123-the-actual-marked-quartic-at-both-places-above-137.md)给原quartic全部mod137²分歧点、三点cluster、主conic与m条elliptic tails，原A_m表示整分为两自由rank2；尾trace−22和主角矩−1/(ab)已精确复算。对p∤136，其全decomposition group上一阶trace及cofactor皆平凡；局部型相容不证明原Hamilton比较。

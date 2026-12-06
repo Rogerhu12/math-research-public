@@ -123,3 +123,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R122真四维群环trace](results/R122-a-four-dimensional-group-ring-trace-with-the-exact-original-central-response.md)用固定quartic的Kummer覆盖，构造自由秩4的Z_p[μ_(p^a)]表示；原cofactor=[κ_C]+Tr V0−Tr V_(p^a) mod I²，保完整p^a。其残余relative homology含指定P±2T的真Kummer列，沿R112中心响应4z。原142态角Fourier与该trace的比较仍未证，普通GL2或全split残余升阶不能替代。
 
 - [R116有限反圆分height](results/R116-supplement-the-finite-anticyclotomic-height-of-the-marked-miller-value.md)逐处付原Γ的113/16433相交修正和2、137处，按固定Artin/J取向给〈c₀NP,2T〉=Z_Q^(2c₀)；−I族上jZ=4h_Q(P,iP′)。原角比较精确为带ξ的CM Pfaffian有限互反；已核文献的解析leading式仍不替代它，未知p-divisible系数不可当unit。
+
+- [R123在137的实际整约化](results/R123-the-actual-marked-quartic-at-both-places-above-137.md)给原quartic全部mod137²分歧点、三点cluster、主conic与m条elliptic tails，原A_m表示整分为两自由rank2；尾trace−22和主角矩−1/(ab)已精确复算。对p∤136，其全decomposition group上一阶trace及cofactor皆平凡；局部型相容不证明原Hamilton比较。
