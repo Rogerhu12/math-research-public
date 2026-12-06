@@ -8229,6 +8229,14 @@
       "producer_script": "read_four_held_paths_from_their_253a_archived_equilibria_4f20805d.py"
     },
     {
+      "path": "results/runs/47651391913/extension-1-read-H010-low30-original-4035-well-iterate-and-measured-radial-work/run.json",
+      "bytes": 2224,
+      "sha256": "d5471ecf0d2d31fb35c0a8fdb3483fa2b91ca70c8357b1bb1d63407ee87f5276",
+      "git_blob": "dc418e2fbb1de0e42a8ba80dd7860ef078c47e2c",
+      "source_commit": "172b3ab139dd8dc8ac674aa65c9ebe52f09f5269",
+      "producer_script": "read_H010_low30_4035_saved_material_state_and_radial_residual_4f20805d.py"
+    },
+    {
       "path": "results/runs/47651391913/extension-1-read-four-actual-held-paths-from-their-signed-253a-source-fields/run.json",
       "bytes": 3138,
       "sha256": "ffa8311bf2e66db3c37919c1c95796d953670678f7f6d113b81c3e16d836153d",

@@ -1,0 +1,8 @@
+{
+  "source_commit": "172b3ab139dd8dc8ac674aa65c9ebe52f09f5269",
+  "retained_current_manifest": "results/runs/47651965168/extension-1-read-H020-45-original-source-rows-and-saved-full-amplitude-step80/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2224,
+  "tracked_directory_before_bytes": 198816930,
+  "registry_sha256": "3243d7bf15df08dd1f791e24325eef5b9edfaada6516de3feeaafe20fbcc65b5"
+}
