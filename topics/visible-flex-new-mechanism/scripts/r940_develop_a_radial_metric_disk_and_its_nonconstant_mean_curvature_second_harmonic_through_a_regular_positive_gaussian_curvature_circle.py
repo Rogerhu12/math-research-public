@@ -148,12 +148,12 @@ def main(cfg,destination):
         mids=geometry['six'][-1,0,[0,len(ug)//4]]
         ball=self_ball_and_phase(geometry,specs['curvature_fraction'])
         principal_ratio=abs(mids[0,2]-mids[1,2])/ball['radius']
-        field=dict(code=code,C=C,d=d,end=end,turn=turn,Krim=K[-1],Bmax=max(B),principal_points=mids.tolist(),
+        record=dict(code=code,C=C,d=d,end=end,turn=turn,Krim=K[-1],Bmax=max(B),principal_points=mids.tolist(),
                    scaled_height_swap=principal_ratio,angular_Fu_error=float(fu_error),
                    angular_N3_error=float(N3_error),radial_xyz_refinement=diff,radial_N_refinement=dn,
                    pole_normal_z=geometry['frame'][-1,...,2][:,2].min(),self=ball,
                    remarks='Unscaled immersion. Selected circles are just inside K=0, K=0, beyond K=0 and the outer rim.')
-        print('NEW_REAL_VARIABLE_MEAN_DISK',json.dumps(field,allow_nan=False),flush=True)
-        (folder/(code+'-record.json')).write_text(json.dumps(field,indent=2,allow_nan=False)+'\n')
+        print('NEW_REAL_VARIABLE_MEAN_DISK',json.dumps(record,allow_nan=False),flush=True)
+        (folder/(code+'-record.json')).write_text(json.dumps(record,indent=2,allow_nan=False)+'\n')
 if __name__=='__main__':
     main(*sys.argv[1:])
