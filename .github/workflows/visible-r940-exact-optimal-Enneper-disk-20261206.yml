@@ -1,0 +1,69 @@
+name: Exact integer certificate for the complete optimal Enneper disk
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261206-run-the-exact-optimal-Enneper-disk-certificate.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: visible-r940-optimal-whole-Enneper-disk-astra-4fe8b2c7
+  cancel-in-progress: false
+jobs:
+  exact-whole-disk-certificate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      SCRIPT: topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_Enneper_disk_to_the_optimal_square_root_two_radius.cjs
+      EXPECTED_SCRIPT: d0df9382a7356275e028351bb2029330d86089e1
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_Enneper_disk_to_the_optimal_square_root_two_radius.cjs
+      - name: Check actual instruction and proof source pins
+        run: |
+          python3 - <<'PY'
+          import hashlib,os
+          from pathlib import Path
+          def sha(p):
+              x=Path(p).read_bytes()
+              return hashlib.sha1(b'blob '+str(len(x)).encode()+b'\0'+x).hexdigest()
+          for path,expected in [('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topics/visible-flex-new-mechanism/README.md','54ea7190110fd3437ef032ea4d51363d401ac264'),(os.environ['SCRIPT'],os.environ['EXPECTED_SCRIPT'])]:
+              actual=sha(path)
+              print('ACTUAL_PIN',path,actual,flush=True)
+              assert actual==expected,'Changed instructions or proof source: inspect the diff'
+          PY
+      - name: Run the exact complete-domain integer certificate
+        run: |
+          mkdir -p optimal-Enneper-whole-disk-certificate
+          node --check "$SCRIPT"
+          node "$SCRIPT" > optimal-Enneper-whole-disk-certificate/all-675-exact-Bernstein-coefficients.json
+          python3 - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          p=Path('optimal-Enneper-whole-disk-certificate/all-675-exact-Bernstein-coefficients.json')
+          data=p.read_bytes();x=json.loads(data)
+          assert x['exact_integer_arithmetic'] and x['total_bernstein_coefficients']==675
+          summary={'total_coefficients':675,'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest(),'cases':[]}
+          for a in x['certificates']:
+              assert len(a['coefficients'])==225 and all(int(z['numerator'])>=0 for z in a['coefficients'])
+              summary['cases'].append({k:a[k] for k in ['sign_of_a','t_interval','denominator','negative_count','zero_count']})
+          Path('optimal-Enneper-whole-disk-certificate/actual-summary.json').write_text(json.dumps(summary,indent=2)+'\n')
+          print('ACTUAL_EXACT_CERTIFICATE',json.dumps(summary),flush=True)
+          PY
+      - name: Save every exact coefficient and the execution record
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: complete-optimal-Enneper-disk-exact-certificate
+          path: optimal-Enneper-whole-disk-certificate/
+          if-no-files-found: error
+          retention-days: 30
