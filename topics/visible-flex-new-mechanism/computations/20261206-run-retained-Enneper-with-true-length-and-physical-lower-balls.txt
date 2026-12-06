@@ -1,0 +1,6 @@
+Astra-new-mechanism-4fe8b2c7-20261202
+2026-12-06 05:46 UTC
+Reuse only the complete saved field from run 47613286374, artifact 15972720638 with its exact SHA256.
+New source ced3bc6bafb17b4d10b306c5be2d7ec6ad101735; complete config 2172901f9b9aa000da61ef0174380b3cd3d2f3f8.
+Add true radial Gauss length >=3.75 and six physical lower signed-ball distances after eliminating both azimuth and full rotational phase. Retain every accepted full parameter vector and independent complete jets.
+This is a new constrained actual continuation. No repeated old bare fit, continuous reach certificate, or fixed-g convergence is claimed.
