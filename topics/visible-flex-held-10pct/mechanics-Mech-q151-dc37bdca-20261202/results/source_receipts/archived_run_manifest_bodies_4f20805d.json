@@ -8957,6 +8957,14 @@
       "producer_script": "publish_measured_projected_material_field_and_response_from_its_original_archive_4f20805d.py"
     },
     {
+      "path": "results/runs/47712100813/extension-1-read-H080-soft-sync-90-measured-springs-peaks-and-source-rules/run.json",
+      "bytes": 2144,
+      "sha256": "12ef8c1c6e8fe62a574d5eb93b45ae63dd25cf605506b9b005b8ffc29f5f8e41",
+      "git_blob": "9d7bd831aa1069c2585a00bb178bc5c84b042db1",
+      "source_commit": "c18c41a1a2026c92e52f8bce64821ed0a769debe",
+      "producer_script": "read_H080_soft_sync_actual_90_local_space_including_its_two_springs_and_material_peaks_4f20805d.py"
+    },
+    {
       "path": "results/runs/47712100813/extension-1-read-a30-K81-M13-actual-connected-sections-at-the-measured-M11-pair-thickness/run.json",
       "bytes": 2597,
       "sha256": "300dcfe0f3f073eb5b72de7944fe5cfa6552d21c9de33f20dc0bbb144898af41",

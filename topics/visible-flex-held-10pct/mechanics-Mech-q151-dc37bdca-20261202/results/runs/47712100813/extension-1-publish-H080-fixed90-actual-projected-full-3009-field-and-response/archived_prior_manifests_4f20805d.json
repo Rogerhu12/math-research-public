@@ -1,0 +1,8 @@
+{
+  "source_commit": "c18c41a1a2026c92e52f8bce64821ed0a769debe",
+  "retained_current_manifest": "results/runs/47712100813/extension-1-publish-H080-fixed90-actual-projected-full-3009-field-and-response/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2144,
+  "tracked_directory_before_bytes": 199936492,
+  "registry_sha256": "07e649a965249ae6aef919c4f61350066700927d50300df2e528c16ea256f1aa"
+}
