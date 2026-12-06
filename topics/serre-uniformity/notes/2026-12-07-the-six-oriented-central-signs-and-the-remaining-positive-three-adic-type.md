@@ -56,3 +56,38 @@ $$             J=1728(1+(w/24)^2),\qquad v_3J=3 $$
 （$-1$ 非三处平方）。若 $l\ge2$，$a$ 在三是立方，已由 (3) 排。若 $l=1$，则 $\delta$ 在 $\mathbf Q_3$ 分歧，$E[2]$ 的三分支没有三循环惯性，故其二挠分裂域在 $\mathbf Q_3$ 的投射群含换位而不含三惯性；惯性的换位所在子群正规，故全群正規这一换位，必含一个 $\mathbf Q_3$ 有理非零二挠点。等价地用 R1956 §1 的局部**阶四判别证明**（与该文的 $p\equiv1\bmod3$ 全表假设不同，这里只用其对有理 $j$ 的二挠三次式有根计算），在 $v_3J=v_3(J-1728)=3$ 时有理根迫 $J/27\equiv2\bmod9$。也可在模型 $y^2=x^3-3c x-2c,\ c=J/(J-1728)$ 直接验证：此 $c$ 为三进单位且 $c\equiv2\bmod3$，有根 $x\in\mathbf Z_3^\times$ 则 $x\equiv1\bmod3$，$x^3\equiv1\bmod9$，于是 $5c\equiv1\bmod9$、$c\equiv2\bmod9$。由 $J/27=64c/(c-1)$ 即给上述必要同余。故正侧的小 $R$ 余支必有
 $$ v_3J=v_3(J-1728)=3,\quad J/27\equiv2\bmod9,\qquad \kappa_{m,3}=1 . $$
 此时 $a$ 的三进单位立方类为 $\pm2$，三组 $w_3(-d^3 b_{i,3}^4)$ 全负，三组 $w_2(d^3 b_{i,2}^4)$ 亦全负（$d=-1$ 代两表）。所以 $O_i=E_i=-S_i$。必须再有 $S_0=S_+=S_-=+1$；若各远处惰素的三次分配有一组奇数就已排掉。若所有 $q\mid R$ 都在 $K$ 分裂，三个 $S_i$ 的确恒正，六根则全部负。这个局部签型有同一有理数据的例证 $J=3456=2\cdot12^3,\ J-1728=3\cdot24^2,\ R=1$，其三处上述赋值、单位都符合；不声称该曲线具有异常 $p$。这个例证说明六个符号本身可以全负，作为全体小 $R$ 原例的统一排除还需要另外的输入。
+
+## 5. 专用固定系数的可运行复算
+
+将下段接在[已经刊出的完整基础程序](2026-12-07-the-fixed-even-jet-resultant-source-and-output.md)末尾；它也与[单方向奇窗附录](2026-12-07-one-cm-embedding-and-the-three-original-cubic-root-numbers.md)使用同一递推。第二槽在输入 $g=7$ 时回出 $7$，一般公式 $P_2=g$ 由一次微分直接成立。
+
+```js
+const [fourA, fourB] = polynomialInV(4);
+function eliminateFourth(k) {
+  const coefficients = polynomialInV(k);
+  let result = [];
+  for (let j = 0; j < coefficients.length; j++) {
+    const multiplier = multiply(power(fourA, j), power(fourB, coefficients.length - j - 1));
+    result = add(result, multiply(coefficients[j], multiplier), j % 2 ? -1 : 1);
+  }
+  return result;
+}
+const L10 = eliminateFourth(10), L16 = eliminateFourth(16), fourthEuclid = [];
+let previousFourth = L16, currentFourth = L10;
+while (currentFourth.length) {
+  const next = remainder(previousFourth, currentFourth);
+  if (next.length) fourthEuclid.push([next.length - 1, next.at(-1)]);
+  previousFourth = currentFourth;
+  currentFourth = next;
+}
+console.log(JSON.stringify({
+  gIsP2: moment(2, 7, 1, 1), P8atGZero: moment(8, 0, 1, 1),
+  fourA, fourB, L10, L16, fourthEuclid, P4atGZero: moment(4, 0, 1, 1)
+}));
+```
+
+本版程序的实际附加输出为
+
+```json
+{"gIsP2":7,"P8atGZero":60,"fourA":[1,25],"fourB":[21],"L10":[67,53,40,35,44],"L16":[60,5,75,50,38,1,98,5],"fourthEuclid":[[3,46],[2,94],[1,15],[0,47]],"P4atGZero":21}
+```
