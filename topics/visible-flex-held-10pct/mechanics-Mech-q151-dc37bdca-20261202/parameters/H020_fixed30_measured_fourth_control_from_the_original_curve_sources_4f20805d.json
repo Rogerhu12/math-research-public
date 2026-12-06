@@ -1,0 +1,69 @@
+{
+  "control": [
+    30,
+    4
+  ],
+  "original_plan": [
+    "parameters/H020_fixed30_preserved_fields_own_material_space_4f20805d.json",
+    "ed931c2fac8f2feb1037231764dd700bd42ba898f549c8a1ec639548d374d49b"
+  ],
+  "original_x_sha256": "0cf1136567a0cfcd220e1db4fc924bcf7f4ecaa763708655f8668f4ffec4ef40",
+  "archive": {
+    "run_id": 47614250459,
+    "job_id": 145971426584,
+    "source_commit": "460ebe63966488ed027fbacdf6db767be6af47b7",
+    "archive_id": 15982293890,
+    "archive_name": "q151-extension-47614250459-1-H020-30-same-source-fixed-curve-after-two-accepted-valley-neighbors",
+    "archive_bytes": 217708375,
+    "archive_sha256": "1a919a36aac824f9a56a459595d42d876b36b85db747358f8918abf0d5cd9355"
+  },
+  "source_manifest": {
+    "path": "results/runs/47614250459/extension-1-H020-30-same-source-fixed-curve-after-two-accepted-valley-neighbors/run.json",
+    "publication": "a30c8719a65dfa5ef0b194258480911f4054a77b",
+    "bytes": 72248,
+    "sha256": "b4474872ea9ffe3307c79cf3f7440ce33f7f87ca57357372995268bf74a01f06"
+  },
+  "members": {
+    "curve_identity.json": {
+      "bytes": 10155,
+      "sha256": "174a714536ab6c395cc59a99266c704de939723e62f8e3c2c963f93da249d974"
+    },
+    "original_fixed_curve_fields.json": {
+      "bytes": 57725,
+      "sha256": "07467785b955dbec76c1903c51c902abbe60c5133b67cbda916b62cc73f0a0ca"
+    },
+    "H020_30_actual_fixed_curve_material_comparison.json": {
+      "bytes": 10740,
+      "sha256": "df54aec09c5050933a9d02d7a8e4806c515628bc16e23950f0475a72293e7459"
+    },
+    "curve_sources/G3.json": {
+      "bytes": 455,
+      "sha256": "f16afcd4e4ca009317c70c5e19dd35557289e1c1bf4435b70f6e2181d7b94d13"
+    },
+    "curve_sources/G3.npz": {
+      "bytes": 535936,
+      "sha256": "43ad3f06a34e1a4a547839b4e819cde0c522a3954b0ce6ec697298b6d3aef34a"
+    },
+    "curve_sources/G3_complete.json": {
+      "bytes": 60076,
+      "sha256": "b57b9b7b1923432fd0b1da50a687356416896b2a6169706dc22dfa827a941613"
+    },
+    "curve_sources/G5.json": {
+      "bytes": 456,
+      "sha256": "41ad721cf9a4a7224ed502e616147258e37d02c3903beef97803f9a239839c23"
+    },
+    "curve_sources/G5.npz": {
+      "bytes": 17104,
+      "sha256": "5bd36a845771aa96d3e4942da140f362b6c9f9456df99eae64555eb205e8055f"
+    },
+    "curve_sources/G5_complete.json": {
+      "bytes": 75292,
+      "sha256": "4d604837ea48c772785aff7bdbf251ca038042dbd4226d2ac14b642179aa29c8"
+    }
+  },
+  "operators": {
+    "scripts/amplitude_H020_fixed30_from_preserved_fields_in_own_material_space_4f20805d.py": "a97d82e1c8a75a3dba0b1115f66c5f8710859c664bb67052a2a5174d8580c60f",
+    "scripts/read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py": "0b1d8fc14e794f436eb3fbc438b4df62397ce77225ed82a322b149d472ce4437",
+    "scripts/amplitude_H020_fixed30_measured_fourth_control_from_the_original_curve_sources_4f20805d.py": "e6a50e155d7a8c471fedffa26c83f182929cd297d030b20232f2262e0a79a478"
+  }
+}
