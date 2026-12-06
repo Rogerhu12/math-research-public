@@ -1,0 +1,8 @@
+{
+  "source_commit": "f48b718811d2a55342835da4779989ac6354870f",
+  "retained_current_manifest": "results/runs/47577725236/extension-1-a30-K81-coupled-fold-from-three-accepted-G3-and-current-fourth-block50/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 27779,
+  "tracked_directory_before_bytes": 199429596,
+  "registry_sha256": "23ed21e43b90c61a25fcc2b731da68ce0c26f1ef749cdff1a528b6b1a6ce89d5"
+}

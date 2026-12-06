@@ -7157,6 +7157,14 @@
       "producer_script": "a60_released_chord_existing_cartesian_rows_and_eight_control_rank_4f20805d.py"
     },
     {
+      "path": "results/runs/47579033572/extension-1-contact-H060-fixed-free-out45-polar-actual-stationary-halfstep480-of4131/run.json",
+      "bytes": 27779,
+      "sha256": "74201c8bf777a55c4514c428f560f97e3f45e4dc69ddd49de1b7c67f98940bc6",
+      "git_blob": "cad8865a0bf5357ca1b7f7697b8f5edbfd6eee2b",
+      "source_commit": "f48b718811d2a55342835da4779989ac6354870f",
+      "producer_script": "contact_H060_own_actual45_one_hand_release_checkpoint_4f20805d.py"
+    },
+    {
       "path": "results/runs/47579033572/extension-1-plot-measured-45-and-90-degree-fold-spaces-and-151-accepted-grip-load-bounds/run.json",
       "bytes": 2053,
       "sha256": "942e4970875ba276f155b4384a21296dff1ade0b658e196d83107d5933c0a385",
