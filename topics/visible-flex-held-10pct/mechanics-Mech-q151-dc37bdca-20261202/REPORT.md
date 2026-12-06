@@ -595,7 +595,7 @@ $h_c(\alpha)$ 为近满幅亚稳井与邻鞍合并的厚度。严格等距 $F_\a
 | 60°（固定原弦） | .00253756→.00256290 | .9886% | 7.49661→7.33468 | 2.2077% |
 | 90° | .00226361→.00227999 | .7183% | 7.55584→7.38644 | 2.2935% |
 
-M9的30°、45°、90°折点两侧均已实测。90° M11也已测得，减薄1%时反力呈正／负／正，增厚1%时反力谷底为正。45° M11增厚1%的实测反力谷底为正，减薄1%的低幅翼、谷底、高幅翼也实测为正／负／正。30°与45°在折点的总能、膜能、弯能和三面峰相邻差均超2%。[30°双源中心与逐量差](results/source_receipts/a30_M11_measured_fold_and_a90_M13_second_thickness_minimum_and_saddle_source_4f20805d.json) [四角已测折点图（60°列M9）](results/runs/47619922309/extension-1-plot-actual-fold-centers-and-measured-grip-prefix-loads/output/actual_fold_centers_at_four_nonzero_angles.png) · [反力与空间比较](notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
+M9的四个非零角均已实测折点两侧，60°沿固定原弦。90° M11也已测得，减薄1%时反力呈正／负／正，增厚1%时反力谷底为正。45° M11增厚1%的实测反力谷底为正，减薄1%的低幅翼、谷底、高幅翼也实测为正／负／正。30°与45°在折点的总能、膜能、弯能和三面峰相邻差均超2%。[30°双源中心与逐量差](results/source_receipts/a30_M11_measured_fold_and_a90_M13_second_thickness_minimum_and_saddle_source_4f20805d.json) [四角已测折点图（60°列M9）](results/runs/47619922309/extension-1-plot-actual-fold-centers-and-measured-grip-prefix-loads/output/actual_fold_centers_at_four_nonzero_angles.png) · [反力与空间比较](notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
 
 **90°、.00218 mm的鞍减井能垒在M9→M11、M11→M13分别相差18.05%、7.603%。** M13的井、鞍及分能见下表。到M13，井／鞍的幅值、三项能量及内外面峰均过2%，中面峰仍差5.133%／2.723%，径向刚度差4.376%／4.012%。30° M11已从同支负反力中场接得井幅7.715631 mm，幅刚度+.551903 µN/mm；鞍侧两个相连截面的反力已变号；第三截面尚缺4个G5源块，净垒待核。[30°实井](results/runs/47615121425/extension-1-a30-K81-M11-minimum-from-actual-negative-middle-and-saved-source/output/a30_K81_connected_M11_pair.json) · [90°两源井鞍与空间比较](results/source_receipts/a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.json)
 
@@ -611,7 +611,7 @@ M9的30°、45°、90°折点两侧均已实测。90° M11也已测得，减薄1
 | [60°固定弦M9，.00190899](results/source_receipts/a90_M11_and_a60_affine_connected_wells_saddles_and_barriers_4f20805d.json) | 6.03688／8.59432 | −.35022／+.88497 | 5.61166×10⁻¹⁰ | 10.3253%，−.60230 | 13.0579%，−.76170 |
 | [60°固定弦M11，.00190899](results/source_receipts/a60_M11_connected_affine_well_saddle_and_measured_barrier_4f20805d.json) | 5.96273／8.49188 | −.37569／+.74033 | 5.62690×10⁻¹⁰ | 10.3533%，−.59440 | 13.0934%，−.75171 |
 
-60°结果固定原弦系数.1682177821。在厚.001908991 mm的M11实井处，膜能、幅刚度与外面峰相邻差为18.76%、19.54%、2.499%，其余五项过2%。折点的膜能、中面与外面峰仍差6.933%、6.917%、4.193%。M11已接得同支鞍C=5.962733 mm，井、鞍幅值的相邻差分别为1.2063%、1.2435%；净垒差0.270905%，通过2%，两源净垒相对差2.62×10⁻⁸。鞍的八项响应中过七项，径向刚度差6.780%未过；原井的三项未过量仍保留。M9薄侧原档正在读取。[同支井鞍、分能与相邻比较](results/source_receipts/a60_M11_connected_affine_well_saddle_and_measured_barrier_4f20805d.json)。[固定弦的分辨率与原场](notes/held_and_free_shell_measurement_tables_4f20805d.md#全圈与关键窗口的逐级比较)
+60°结果固定原弦系数.1682177821。在厚.001908991 mm的M11实井处，膜能、幅刚度与外面峰相邻差为18.76%、19.54%、2.499%，其余五项过2%。折点的膜能、中面与外面峰仍差6.933%、6.917%、4.193%。M11已接得同支鞍C=5.962733 mm，井、鞍幅值的相邻差分别为1.2063%、1.2435%；净垒差0.270905%，通过2%，两源净垒相对差2.62×10⁻⁸。鞍的八项响应中过七项，径向刚度差6.780%未过；原井的三项未过量仍保留。M9减薄1%时，沿同一支量得低幅翼、谷底、高幅翼的反力为正／负／正；增厚1%时谷底反力为正。[60°两侧实测](results/source_receipts/a60_M9_measured_neighbor_walls_and_connected_thinner_flanks_4f20805d.json) [同支井鞍、分能与相邻比较](results/source_receipts/a60_M11_connected_affine_well_saddle_and_measured_barrier_4f20805d.json)。[固定弦的分辨率与原场](notes/held_and_free_shell_measurement_tables_4f20805d.md#全圈与关键窗口的逐级比较)
 
 ![冻结17个临界中心的原生与源积分空间序列](results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/free_fold_original_and_source_ring_resolution_4f20805d.png)
 
