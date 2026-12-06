@@ -4,6 +4,12 @@
 
 本题完成标准仍是全部非CM $E/\mathbf Q$ 的绝对异常素数界，或完整真实无界反例族；尚未达到。全部量词与覆盖缺口见 [GAPS.md](GAPS.md)。本次压缩前的逐字全文保存在[至R2014开放问题档案](notes/2026-12-07-open-through-R2014.md)，提交785c145fc9f27520ab064f3d69b4598acb186f36；其中继续链接至R1989与更早的原文。归档不撤回旧结论或删除任何开放问题。旧固定域、固定层、给定小点的有限/稀疏结论不当作全体完成。
 
+- **R2027：原爱森斯坦整立方分支的绝对异常素数界**：[R2027](results/R2027-three-original-neighbor-coefficients-and-uniform-eisenstein-integral-cube-exclusion.md)：对所有非CM原 $E/\mathbf Q$，若原正规化子商是 $\mathbf Q(\sqrt{-3})$ 且 $j(E)\in\mathbf Z^3$，其异常素数有绝对上界。真实 $3,9,27$ 三槽分别由固定 CM 母形式的本原轨均值消失；canonical Frobenius 的 KS 导数给同一参数的拉梅方程，第三槽定 $X=12g^2$，第九/二十七槽的固定整数多项式互素，排全部剩余盘（含1728）。实际BigInt/101证书及高尾、积分截断都已保存；与R2003合并覆盖此原分支的全部p进程。其余原K、非立方及一般分母尚不由本条覆盖。
+
+- **R2026：固定81的十二次域下降与同一Sha四次下界**：[R2026](results/R2026-low-degree-selmer-descent-and-tate-shafarevich-growth-for-level-81.md)：在原九/p同商、$p1\bmod12$、$H_2=S_3,k\ne K$ 的范围，每个已见纯 $\ell$ 幂非挠角色迫 $\ell\mid a_p$ 或原 $F=KH_2$ 上标准部 $\ell$-Selmer 维数至少四。低域标准部秩零时，同一个有限 $\Sha(A/F)[n]$ 被全部对应 $\ell^4$ 的乘积整除。固定 $a_p\equiv2\bmod3$ 与 $|a_p|\le2\sqrt p$ 给 radical 下界及低Selmer全零子族的 $O(X^{3/4})$ 素数投影；不把混合阶角色冒充纯素幂，不假设全Sha有限或低包正号非零。全局下降、三处不歧及固定7/13与Sturm证书已付。
+
+- **R2025：原爱森斯坦旋转立方与整个第三邻点盘**：[R2025](results/R2025-original-eisenstein-cube-and-the-entire-third-neighbor-discs.md)：原 $K=\mathbf Q(\sqrt{-3})$、整 $J=t^3$、充分大 $p11\bmod12$ 时，真实 $\delta\lambda^3$ 的有限角只余固定 $d=\pm1$，每个精确阶 $(p+1)/3$ 分量由两个分别非零的本原 CM 系数轨消去。整个第三邻点 Tate 函数模均匀元为首系数单位的二次式；三个原六标记真正排 $p\mid J$。非堆栈每盘至多二值，1728盘至多一值且 $v_p(J-1728)\ge2$；充分大 $p$ 与原角度不变。剩余盘的跨素数排除随后由 R2027 完成。
+
 - **R2024：固定81第二层与至多八个剩余值**：[R2024](results/R2024-fixed-wronskian-and-eight-supersingular-residues-for-level-81.md)：在R2021的九同商、二挠条件下，一个精确阶 $(p+1)/2$ 的原正包缺失，必使原 $\bar J$ 为同一个固定整多项式 $P\bmod p$ 的至少十二重根。固定属19曲线的三次典范Wronskian次数108，六尖零给 $\deg P\le102$，故每个 $p>37$ 至多八值；全部好特征非零及水平范数特殊化已证明。其余原J（包括整J）每个奇本原角色在固定81两嵌入给正偶中央零。$P$以准确函数域范数指定，未声称已展开系数或排尽余值。
 
 - **R2023：同点第二Frey与固定非CM三曲线**：[R2023](results/R2023-second-original-frey-curve-and-fixed-non-cm-comparison-packets.md)：hK1同商立方支在固定 $L=\mathbf Q(\sqrt3,\sqrt d)$ 上给第二真Frey；两个三位一普通一超奇，故降层实际有限表全非CM且有CM原种子，不可宣称表空。同一分母给两固定Tate单位；原分子平方根给有效 $p\le c_d\operatorname{rad}(6w)^{A_d}$，不依分母或其指数。分子素的两极限为真 $j=1728$ 与第三固定非CM曲线；同一固定乘积大像给必要Frobenius条件，且 $q\mid w,q1\bmod4$ 迫 $q\ge dp^2/4$。固定层下降、真实二同源乘子均已付；没有从密度或有限表推出统一排除。
