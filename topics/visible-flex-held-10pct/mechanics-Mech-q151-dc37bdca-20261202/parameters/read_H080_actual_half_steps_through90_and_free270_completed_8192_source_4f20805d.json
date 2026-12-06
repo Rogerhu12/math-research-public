@@ -1,0 +1,56 @@
+{
+  "source_request": [
+    "parameters/extension_jobs_4f20805d.json",
+    "674da8b2903fd6cb1910c8ba6b95390f48ed1e4182ee3c1d6722ce2000698b3b",
+    "72f1637e131b1a9976cc406c09e66ca7634fcf02"
+  ],
+  "fine": {
+    "archive": {
+      "run_id": 47599189664,
+      "source_commit": "72f1637e131b1a9976cc406c09e66ca7634fcf02",
+      "archive_id": 15974059557,
+      "archive_name": "q151-extension-47599189664-1-contact-H080-soft-sync-from-true70-to90-eight-fine-controls",
+      "archive_bytes": 6431818,
+      "archive_sha256": "ccf767875e4485ac913d57a97540d6b56b5060327383a9e61807470d541df508"
+    },
+    "case": "contact-H080-soft-sync-from-true70-to90-eight-fine-controls",
+    "entry_sha256": "2af3bab9b8e28ccaad8458e05481b4f85b690fe455404e32fbf8fc8412f329a2",
+    "segment": [
+      "parameters/contact_H080_refined_history_from_recorded_70_to90_coarse_angles_4f20805d.json",
+      "8f93d1f7f5b75bf5787d11cc01a6595e3062ba8f3a0aa10a8eeb3ea8c667e452",
+      "72f1637e131b1a9976cc406c09e66ca7634fcf02"
+    ]
+  },
+  "terminal": {
+    "archive": {
+      "run_id": 47599189664,
+      "source_commit": "72f1637e131b1a9976cc406c09e66ca7634fcf02",
+      "archive_id": 15975553626,
+      "archive_name": "q151-extension-47599189664-1-contact-H080-soft-free270-from-actual-8192-source-tile-checkpoint",
+      "archive_bytes": 1419542,
+      "archive_sha256": "144cbb43b2bb20e01f5a2eb1c335e40a366f9dfe90c282b2a021d92222e0ce83"
+    },
+    "case": "contact-H080-soft-free270-from-actual-8192-source-tile-checkpoint",
+    "entry_sha256": "b7458f82b2dcce6753cb5500037584d71c882f352feada5592f5e3085d78fecf",
+    "origin": {
+      "index": 54,
+      "x": "8e5bdafefec3c693edb9fc85b671c8a07c4baa23a1a67f744a0c132a3f40321a",
+      "d": "88ec512a6e25c2af304c896f0964dcdedc4f11f41eb084669906c31632dac341",
+      "donor": "51b09f2e08bf6bd7ac165fb5fed38bf6c807cf73655f61e4e71207d495be238d"
+    },
+    "operator": "123e35ec051e95ca97d273e17339747172f25f36a9e907fc39cd4c162ee377da",
+    "members": {
+      "failure_small.json": "ad0c4573f07f70a92add41cfe4517ca360b2dcfff850a675e7f506e6054942e4",
+      "field/independent/g3t4096/reference_arrays/shell_gradient.npz": "11e92779c0f41de59b8f06a56cb42958437ea55eaa2debdc88ba5b23c9959037",
+      "field/independent/g5t8192/reference_arrays/shell_gradient.npz": "addb5e558318caf8090092767335dfeb9fa5918cc5e116893791d6fc555f4094",
+      "field/progress.json": "f923ad4cb9c4a34d5e43f564c522f17352881604b81129b5608c967aa962897b",
+      "field/reference_arrays/contact_gradient.npz": "936ab574f6521356a901f6bc5b42923555502c76d58ff51f6959b47b83959ed0",
+      "field/reference_arrays/contact_travel_gradient.npz": "e105e6dc94d410181895aadc0284ac8c81c243102614c315691485bdaca3a712",
+      "field/reference_arrays/projected_total.npz": "4d6df05e3eae493086e06863e6610d2596a28c558439b8b565b76281b3b375dd",
+      "field/reference_arrays/shell_gradient.npz": "e8c09f9d70ad2c682f108d1eb038acdb20e1d8a96012ba6f2bd77a1871225890",
+      "field/reference_arrays/spring_gradient.npz": "0f99bef13af644cc604244d4d1b72dbaff7e48cee9638908db8284c129ff9367",
+      "field/states/ec0b1178dff71c0117649dcdd1ad5483fb7400f8990645738fc943ba99e2f402.npz": "ec0b1178dff71c0117649dcdd1ad5483fb7400f8990645738fc943ba99e2f402",
+      "field/terminal.json": "b8b5fe2827b58ed572f783adb373544bb0b74652cc7bb7fc3537a6d31094a150"
+    }
+  }
+}
