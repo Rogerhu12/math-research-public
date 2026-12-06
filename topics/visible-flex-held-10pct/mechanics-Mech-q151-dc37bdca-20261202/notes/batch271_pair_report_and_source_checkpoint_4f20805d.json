@@ -1,0 +1,217 @@
+{
+  "v": 1,
+  "main270": "de93b23f7f6e682a9d90e107b46b5ca49d917120",
+  "tree270": "60294d5782ed1753efbe8b6c67d7f885e97f927b",
+  "tree_bytes": 198368254,
+  "source_receipts": {
+    "q271grip528CP": {
+      "c": "42b6caeb2e493e68d88ee0a3e6ca8026e3ba5409",
+      "tree": "c475d544b40b2f73c6047e369935e5296fea46a5",
+      "inputs": [
+        [
+          "scripts/receive_sixteen_grip_load_bounds_with_actual_528_controls_4f20805d.mjs",
+          6249,
+          "fa1e5a3690bffc45da1f4de6338d2f8db422f99aa9b6d7603dbc210496086573"
+        ],
+        [
+          "parameters/sixteen_grip_load_bounds_with_actual_528_controls_4f20805d.json",
+          1609,
+          "7214c84cd5d245acf37f0a215fea546df9c0b8fb72f2f4d18a20ef47f643bba1"
+        ],
+        [
+          "results/source_receipts/sixteen_grip_load_bounds_with_actual_528_controls_4f20805d.json",
+          37027,
+          "4c56c76a814564dec5bd6ce55402b5ac80b6505eebb27a4b2f1beb41d0d64c7d"
+        ]
+      ]
+    },
+    "q271pairCP": {
+      "c": "d76580d9c719c27ae6d832158957d07e9a739268",
+      "tree": "87dc5dba4df1c885d435ace37ab1ebad2b14dda3",
+      "inputs": [
+        [
+          "scripts/receive_a30_M11_measured_fold_and_a90_M13_second_thickness_minimum_and_saddle_source_4f20805d.mjs",
+          7709,
+          "ac0b6afba3d44c21875f5d8e9d1beeaaf1cd3043c45104d3b3e651b8c530b570"
+        ],
+        [
+          "parameters/a30_M11_measured_fold_and_a90_M13_second_thickness_minimum_and_saddle_source_4f20805d.json",
+          10690,
+          "cf888ed6eacbcac62c38224fab184e4679018ef1fc9012d285ab0c107a1c1518"
+        ],
+        [
+          "results/source_receipts/a30_M11_measured_fold_and_a90_M13_second_thickness_minimum_and_saddle_source_4f20805d.json",
+          40182,
+          "17f1a5cc4a6f984f909fa5b678515206dcaeb237cd24a09d5685130d9eee8b0c"
+        ]
+      ]
+    },
+    "q271docsCP": {
+      "c": "3a3b13326a0a40b4d2b00c3ea7c684026f3eecaa",
+      "tree": "c5cf82ccd746c9eefb2d62018aabb2b7f3378545",
+      "inputs": [
+        [
+          "REPORT.md",
+          98905,
+          "6f5d87590ad607c067c09839528cdd536ec8895c30d9077c48e4e05e7e82af8e"
+        ],
+        [
+          "notes/global_4f20805d/GAPS.md",
+          71932,
+          "b3ca80814fdf9037e24a14e111bf21f469edb8346cdf2a662139e789b23032d9"
+        ],
+        [
+          "notes/held_and_free_shell_measurement_tables_4f20805d.md",
+          44392,
+          "e72d3de4e9d27ba38ec4ad0bb986ddc09947d409c9952f76456e7f4162c22afa"
+        ]
+      ]
+    },
+    "q270opPublished": {
+      "commit": "d04e73d02bc93028dfb16012ad97a57235046f8b",
+      "parent": "451c8afb49e9630e5198718235b8dc4bcd2a27e9",
+      "root": "2ef73de0b2e6f69df876b5f478b06a72a6d74f33",
+      "B": "861ad60c4de54f08fc6622fd69d8a02bba468aa3",
+      "priorB": "51e97101032eb03cb406f5ac0c7bad8731e91312",
+      "before": 199913228,
+      "bytes": 198248029,
+      "net": 1665199,
+      "files": 196
+    },
+    "rule67received": {
+      "cp": {
+        "c": "967277c699c8b26b7080ea138e20945e13ee65be",
+        "tree": "4c0e218fa3316e70d2e8fefc8b752f653beda654",
+        "inputs": [
+          [
+            "results/source_receipts/rules_refresh_round67_original_4f20805d.json",
+            1548,
+            "1e74ca4b8ae14a5c9569eb9bf4bcd70d865732a9a8dbc85afc6f4e89d3de2fd4"
+          ],
+          [
+            "results/source_receipts/rules_refresh_round67_artifact_4f20805d.json",
+            2299,
+            "643d07cf4bede4e60fde32de55ecb7430cb861af986a77a01c709bb1c4155695"
+          ]
+        ]
+      },
+      "info": {
+        "round": 67,
+        "run_id": 47601112973,
+        "run_number": 239,
+        "workflow_attempt": 16,
+        "workflow_head": "8c3bb56f5640536142b9b7def636ff35e03fa6af",
+        "case": "rules-refresh",
+        "previous_round": {
+          "source_commit": "09bec9ea14fe8e482c79b738afe74f37542e0459",
+          "artifact_path": "results/source_receipts/rules_refresh_round66_artifact_4f20805d.json",
+          "artifact_sha256": "fa9a41827ac40fac1a27134316f851013a8f3d0763f94a185ec151d94e625f93",
+          "original_result_path": "results/source_receipts/rules_refresh_round66_original_4f20805d.json",
+          "original_result_sha256": "068c4eb84f9ee4b515b39412cc248546021050b8dd56c988023aacbc44fe2b37"
+        },
+        "completed_job_id": 146066213509,
+        "job": {
+          "name": "rules-refresh",
+          "started_utc": "2026-12-06T11:34:11Z",
+          "completed_utc": "2026-12-06T11:39:33Z",
+          "conclusion": "success"
+        },
+        "all_pulls_completed": true,
+        "completed_utc": {
+          "Rogerhu12/math-research-public": "2026-12-06T11:39:08.693566+00:00",
+          "Rogerhu12/math-research": "2026-12-06T11:39:12.852463+00:00"
+        },
+        "interval_since_previous_actual_pull_seconds": {
+          "Rogerhu12/math-research-public": 1805.804709,
+          "Rogerhu12/math-research": 1806.174497
+        },
+        "root_readmes_match_previous": true,
+        "public_topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+        "request": {
+          "mode": "single_job_rerun_on_independent_rules_anchor",
+          "requested_utc": "2026-12-06 11:34:00 UTC",
+          "previous_job_id": 146057593530
+        },
+        "artifact": {
+          "id": 15985990479,
+          "name": "q151-extension-47601112973-16-rules-refresh",
+          "bytes": 3223,
+          "sha256": "51d816f1c96d784b07ccb64b9e236d8931ec75b6283b3073a02c997d97f5d080",
+          "member": "rules.json"
+        },
+        "verbatim_result": {
+          "path": "results/source_receipts/rules_refresh_round67_original_4f20805d.json",
+          "bytes": 1548,
+          "sha256": "1e74ca4b8ae14a5c9569eb9bf4bcd70d865732a9a8dbc85afc6f4e89d3de2fd4",
+          "git_blob": "9768be9644fd55926d6d62c5770f137850e5a8e3"
+        },
+        "mirrored_manifest": {
+          "path": "results/runs/47601112973/extension-16-rules-refresh/run.json",
+          "bytes": 1562,
+          "sha256": "b318f3979dfb5e4e96b786f41e540c30c4f0f83bac876e3d9e2c1263d9541043",
+          "blob": "9e289132eea33a2317d4cb844afdbf14cd1ff965",
+          "source_commit": "346d1bc48c8583538f3f67618b1ac13aea9e7aba"
+        }
+      },
+      "target": "results/source_receipts/rules_refresh_round67_artifact_4f20805d.json"
+    },
+    "q271pairArts": [
+      {
+        "id": 15985415787,
+        "name": "q151-extension-47642926247-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives",
+        "bytes": 30347,
+        "sha256": "805f448266d822aec41c7233fa6109b9f69a0a0714d63060fbd6733d53f067ee",
+        "run_id": 47642926247,
+        "head": "446141b7d4e48e8c0490759f169bfd91c89cc766"
+      },
+      {
+        "id": 15984256536,
+        "name": "q151-extension-47619107750-1-a30-M11-coupled-fold-from-its-two-measured-M9-fields",
+        "bytes": 2712499924,
+        "sha256": "f43b61e2e39583bf7eb9b1fa4e506a433ce1206d5c60de0ffe7c67fee8ab5b5d",
+        "run_id": 47619107750,
+        "head": "e6c5022cff4f51d9b2103a9f0f436c67f5d9fb71"
+      },
+      {
+        "id": 15983239117,
+        "name": "q151-extension-47617995786-1-a90-M13-second-positive-wall-from-actual-minimum-and-saddle",
+        "bytes": 3951810609,
+        "sha256": "b4c5bc7aeb1178b281180d4e2a4813488c5c0cda8afdc4c0c6ae76d14fbe43d6",
+        "run_id": 47617995786,
+        "head": "cc72dee2057b2845df6b0698b5e47f563696c5a2"
+      }
+    ],
+    "q270docsCP": {
+      "c": "fb05ab445c17912b9a3110103d13221e0c6cf84a",
+      "tree": "6ae65772be48e8ae3a140e8597c9157d44e045a7",
+      "inputs": [
+        [
+          "REPORT.md",
+          97872,
+          "430181768ef0464ae0f1d4552eca05e614451def6a6fcfff3db872ccc1f10626"
+        ],
+        [
+          "notes/global_4f20805d/GAPS.md",
+          70701,
+          "ab148a54db373f117f38924faf2205141eae9f4b750edea5a6755efc99c80ff3"
+        ],
+        [
+          "notes/held_and_free_shell_measurement_tables_4f20805d.md",
+          42848,
+          "001c1a65ab06e59517d0c99c2fa103cfe6efec610ec12f3adb6cbe8c0d54fa4c"
+        ]
+      ]
+    }
+  },
+  "D_4_fields": "18fa1bed1b289a33c47bd9cd223feec65c0d87a3",
+  "D_two_controls_operator": "364b21250fa6b7f21f36aa19e88fafa5799882da",
+  "previous_recovery": "2571048cfe001966d802c36f571a2f52162cec34",
+  "rules_schedule": {
+    "anchor": 47601112973,
+    "prior_job": 146066213509,
+    "next_single_rerun": "2026-12-06 12:04:00 UTC",
+    "already_requested": false,
+    "owner": "pair",
+    "attempts_completed": 16
+  }
+}
