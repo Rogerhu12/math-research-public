@@ -1,0 +1,13 @@
+{
+  "name": "Only the new true rotational neck pairs against the retained four-piece core",
+  "source_git_blob": "6c502e9ef2eb179525c8c80f10488f67ddaebb35",
+  "base_source_git_blob": "43676d135239855d535a1c0d4c39c62ad83486bf",
+  "parent_physical_source": "aa609acad4012273d0f9cdd6fbc66858bd0b6a35",
+  "parent_artifact": 15979606790,
+  "parent_archive_sha256": "8ef93af68162c8eaa12692533a930b59420a04e6e39ce98c74b944dddb970830",
+  "parent_members": {
+    "complete-four-patch-physical-field.npz": "bf90398eb076c227c5b853c9238c9d4698ce637e40d8fe732e0fb96decfeb807",
+    "independent-complete-four-patch-physical-field.npz": "229d740e9bd5ec5c0f7d07bb701db3bee2451f6e61f3fc69c900faa94d87dd04"
+  },
+  "inner_core_cover": 0.14
+}
