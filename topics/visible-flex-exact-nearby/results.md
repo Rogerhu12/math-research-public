@@ -237,4 +237,10 @@
 
 - [R457. 正第四矩条带内的真实首矩零](results/R457-a-genuine-first-moment-zero-on-a-strip-of-strictly-positive-fourth-moment-defect.md)：同完整Q*下d1(0,0)>8.6426e−6、d1(0,1/16)<−1.6439e−6，得到同一实际首矩零且d2>3.9461e−6；所有低条首矩零均保后者。高条、共同两矩零与全C仍待。
 
+- [R458. 负第四矩条带内的真实首矩零](results/R458-a-genuine-first-moment-zero-on-a-strip-of-strictly-negative-fourth-moment-defect.md)：同真Q*高条t=1、−1/16≤s≤0完整根/环/极比较给整条d2<−3.1445036e−6，d1左端>.00001231578687、右端<−.00000558008，故同一实际首矩零带负d2；仍缺共两矩零和全C。
+
 - [R459. 普通镜像腰的完整角曲率预算](results/R459-a-full-circle-curvature-budget-for-an-ordinary-reflecting-waist.md)：真全角$I=\langle Q\rangle^2+u^2$在$k,u\ge0,Q>0$带单调，普通闭嵌腰末值1；给精确积分预算。R448真实扭腰末值严格在(1.075554,1.075557)，可按不同目标筛全桥，浮点入口另列不冒称排除。
+
+- [R460. 新较小振幅真脐核与全谐波Dirichlet球](results/R460-a-genuine-smaller-amplitude-polar-donor-and-all-harmonic-dirichlet-ball.md)：E3.4/f.01892/b.10406新完整整数证给donor shape<2.230、Nz>.40975、Hess>.0856g及高度差(.59662,.59914)；同新metric的Σj²|b_j|≤.0115全平滑偶四重真实填盘存在，固定输入可接握；donor曲率不移给扰动b。
+
+- [R461. 正返回至两种反射腰的完整相位条件](results/R461-a-full-circle-phase-condition-for-positive-return-to-either-reflecting-waist.md)：完整J的无除Q精确导数可过Q零；正Q/k下给无u符号限制的两种wJ单调充分门，普通/合法扭腰J0，必须由真实完整场满足。

@@ -64,6 +64,21 @@ $
 
 [R459](results/R459-a-full-circle-curvature-budget-for-an-ordinary-reflecting-waist.md) 增加一个完整角场约束：$I=\langle Q\rangle^2+u^2$ 满足 $I'=2u(A+kB)$，$A=\langle Q\rangle\langle P^2/Q\rangle\ge0$、$B=\langle Q\rangle\langle1/Q\rangle-1\ge0$。若保持 $k,u\ge0,Q>0$ 至普通闭嵌镜像腰，必须每圈 $I\le1$，且剩余积分恰为 $1-I$。R448实际 $\mu=.1$ 扭腰的末值严格在 $(1.075554,1.075557)$。入口新数值仍未区间化，但求解必须保整个period，不能只优化Gauss或低矩。当前完整 $W,v$ 残差的[精确多项式与全模求积规则](notes/2026-12-06-e68bc6c3-polynomial-radial-potential-residual.md)已保存；非零残差、全桥遮掉旧开盘支撑差及完整几何仍是实际义务。
 
+
+### 新.86核、全角相位门与一般双端
+
+[R460](results/R460-a-genuine-smaller-amplitude-polar-donor-and-all-harmonic-dirichlet-ball.md) 给新的 $E=3.4,f=.01892,b=.10406$ 真正规脐盘。未扰动 donor 的 $K\in(.4658,1.1)$、$N_z>.40975$、最大绝对主曲率 $<2.230$、$\operatorname{Hess}_g z>.0856g$、高度差在 $(.59662,.59914)$。同一新正metric的任意光滑偶四重边界扰动满足 $\sum j^2|b_j|\le.0115$ 均有真实凸嵌入填盘和固定该输入后的R435握接。donor 的2.230或graft2.24/.18法球不能移给其他b；新选定h仍须自己完整DN/shape。最终224位BigInt整核及完整精确端状态已保存，原R433证明没有重跑。
+
+[R461](results/R461-a-full-circle-phase-condition-for-positive-return-to-either-reflecting-waist.md) 增加全圈相位约束。令 $q=\langle Q\rangle,\psi=\partial_\theta^{-1}P,\chi=\partial_\theta^{-1}(Q-q)$，$J=\langle P\chi\rangle+u\langle\psi^2\rangle/2$。精确式
+$
+ (wJ)'=w\{q\langle S\rangle-k-(u^2+k)\langle\psi^2\rangle/2\}
+$
+不含 $1/Q$，过 $Q=0$ 仍成立；正Q时 $q\langle S\rangle-k=A+kB$。正k段满足 $(u^2+k)Q_{\max}\le32q$ 或 $u^2+k\le128/\pi^2$ 时 $wJ$ 单调，不要求u正。普通或合法错相腰的J为零。该门和R459都须用完整真实场，不能由只消Gauss均值的近似解借用。
+
+当前固定R460核的12h和实际负肩控制继续全W,v BVP；自己的完整近闭像可过5%/曲率数值筛，但全Gauss残差仍非零。已明确丢弃振幅降低后全像比例仅.04836的候选。全桥遮挡使旧开盘见证不可直接沿用。特定两height谐波扭腰迫 $k=-64$ 的[精确障碍](notes/2026-12-06-e68bc6c3-two-height-harmonic-waist-gate.md)已付，第三及完整v未被排除。
+
+另取两个不同的真实填盘作上下端，放开各自完整h、常材料相移和真正负肩；不要求腰反射。上端逆材料向使 $(u,P)\mapsto(-u,-P)$、Q保持，J反号；全曲率迹匹配后才能由发展得到共同刚体姿态。尚缺完整正中带和同一闭面几何，该标量预算释放不构成存在。
+
 ### 该路线最后必须完成的项
 
 1. 求得上述同一实际边界的完整外桥或真实补帽；给无遗漏的非线性存在证明。只配有限矩或有限节点不算。
@@ -83,7 +98,7 @@ R411 已严格排除**原 R395 正 metric 与冻结 p0**这一个组合，不能
 
 [R452](results/R452-a-positive-holonomy-weight-controls-the-complete-frozen-mean.md) 在整个实际族上建立正holonomy权W：〈W(Cg−C*)〉=0、.382<W<1.720、||W′||<1.041、TV W″<12.53。因此所有非恒定C矩同时归零即可自动消mean；这是全局恒等式，无须假定两C已近。有限两个矩仍不等于全部非恒定矩。
 
-[R455](results/R455-two-negative-true-cosine-moments-on-the-same-high-double-pulse-disk.md) 以原R447完整字节输入的新弱能量观测，真证高端同一盘d1<−5.57e−6且d2<−7.90609e−6。原先首矩信号被点态压力宽度淹没的问题已通过内部势能法解决；run47583359374成功。[R457](results/R457-a-genuine-first-moment-zero-on-a-strip-of-strictly-positive-fourth-moment-defect.md) 已在t=0的闭低条真证d1(0,0)>8.6426e−6、d1(0,1/16)<−1.6439e−6。因此同一实际盘有d1=0且d2>3.9461e−6，而且该条任何首矩零都保d2正。高t的负s短条已有真实射幅，下一步付其首矩零集合上的d2负号及贯穿t的整侧面。不得用未证明连续的选根拼成路径；两个矩共同零之后仍须全C零。
+[R455](results/R455-two-negative-true-cosine-moments-on-the-same-high-double-pulse-disk.md) 以原R447完整字节输入的新弱能量观测，真证高端同一盘d1<−5.57e−6且d2<−7.90609e−6。原先首矩信号被点态压力宽度淹没的问题已通过内部势能法解决；run47583359374成功。[R457](results/R457-a-genuine-first-moment-zero-on-a-strip-of-strictly-positive-fourth-moment-defect.md) 已在t=0的闭低条真证d1(0,0)>8.6426e−6、d1(0,1/16)<−1.6439e−6。因此同一实际盘有d1=0且d2>3.9461e−6，而且该条任何首矩零都保d2正。[R458](results/R458-a-genuine-first-moment-zero-on-a-strip-of-strictly-negative-fourth-moment-defect.md) 已完成高条 $t=1,-1/16\le s\le0$：左端 $d_1>.00001231578687$，右端 $d_1<-.00000558008$，整条 $d_2<-3.1445036\cdot10^{-6}$。故该同一真实高条有第一矩零且第四矩负，所有首矩零都保后者。下一步仍须贯穿 $t$ 的整侧面或真实零集连接。两条完整 $s$ 侧的实际射幅与 $t=0,1$ 两横边整段射幅现已付；$s=+1$ 的新短条根及两极交叉通过，根环比较继续。不得用未证明连续的选根拼成路径；两个矩共同零之后仍须全C零。
 
 R415–418 的有限真实开像及保已配头降整个加权尾、R420/421 的真实正 Airy 与跨轴算子都已存在。尚无包含当前完整残差的非线性球、同一几何紧类下的逐 $N$ 零列，或排除坏边界的真实极小化论证。R417 的局部可行方向不能替代这些全局费用。守端三前沿路线使用自身输入；完整负传播、全函数硬端约束和有限边框仍须在一个自洽成员上支付。
 
