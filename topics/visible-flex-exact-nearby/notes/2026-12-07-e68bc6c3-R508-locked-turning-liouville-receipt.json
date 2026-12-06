@@ -1,0 +1,62 @@
+{
+  "physicalConstantAbsolute": "8.959390e-11",
+  "positiveControlAbsolute": "7.860204e-10",
+  "status": "Uniform locked-parameter directed bounds for the complete curvature-angle Liouville potential and its first angular derivative on the two actual turning circles",
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "halfAngularCells": 2048,
+  "rootSpans": [
+    [
+      4.67141821484562,
+      4.6714182148456285
+    ],
+    [
+      6.230920331077974,
+      6.230920331077983
+    ]
+  ],
+  "count": [
+    1,
+    1
+  ],
+  "bounds": [
+    {
+      "side": "south",
+      "physicalMean": [
+        1.0070039984646841,
+        1.0070044865708732
+      ],
+      "integer": {
+        "potential": "857339225686527316967548626384981553219",
+        "derivative": "2981842611308883979943341510796911133966",
+        "logSlope": "477500154488525447488738679252427702706",
+        "wmin": "221681445216851654377181595630573781113",
+        "bmin": "193416146497173198402914835447749823446"
+      },
+      "upper": {
+        "potential": 2.519493541332178,
+        "derivative": 8.762847861586964,
+        "logSlope": 1.4032468352950835
+      }
+    },
+    {
+      "side": "north",
+      "physicalMean": [
+        0.9195240767172519,
+        0.9195308914698667
+      ],
+      "integer": {
+        "potential": "440918241443017030020880288345198715631",
+        "derivative": "1579487960609472034644825985668948223817",
+        "logSlope": "215806249168942512417409898004749786579",
+        "wmin": "392496848072764799069115801304724972214",
+        "bmin": "170182603517975241163556962721522358717"
+      },
+      "upper": {
+        "potential": 1.2957422549769149,
+        "derivative": 4.641697937220644,
+        "logSlope": 0.6341975669255998
+      }
+    }
+  ],
+  "clock": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8"
+}

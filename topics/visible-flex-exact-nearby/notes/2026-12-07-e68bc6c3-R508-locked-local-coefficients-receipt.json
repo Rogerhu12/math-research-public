@@ -1,0 +1,169 @@
+{
+  "status": "Completed new physical-parameter root and near-collar enclosures without recomputing the frozen trial",
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "clock": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+  "physicalConstantAbsolute": "8.959390e-11",
+  "positiveControlAbsolute": "7.860204e-10",
+  "positiveControlZeroOnBothLocalCollars": true,
+  "originalWideQ0EnclosuresContainLockedMeans": true,
+  "requestedOldRoundedBoundsAllPass": false,
+  "tests": [
+    {
+      "name": "south.potential",
+      "valueQ128": "857339225686527316967548626384981553219",
+      "strictBound": "2.519494",
+      "pass": true
+    },
+    {
+      "name": "south.derivative",
+      "valueQ128": "2981842611308883979943341510796911133966",
+      "strictBound": "8.762848",
+      "pass": true
+    },
+    {
+      "name": "south.logSlope",
+      "valueQ128": "477500154488525447488738679252427702706",
+      "strictBound": "1.403247",
+      "pass": true
+    },
+    {
+      "name": "south.a.derivative2",
+      "valueQ128": "272581383789948459062633445644205129237",
+      "strictBound": ".802",
+      "pass": true
+    },
+    {
+      "name": "south.a.derivative3",
+      "valueQ128": "6026383917932562540093239519375955862551",
+      "strictBound": "17.711",
+      "pass": true
+    },
+    {
+      "name": "south.a.derivative4",
+      "valueQ128": "176711554404288460077969294364224841795960",
+      "strictBound": "519.309",
+      "pass": true
+    },
+    {
+      "name": "south.d.derivative2",
+      "valueQ128": "272730222992615962824530834349900077040",
+      "strictBound": ".802",
+      "pass": true
+    },
+    {
+      "name": "south.d.derivative3",
+      "valueQ128": "6024795284513728293766456263953503880893",
+      "strictBound": "17.711",
+      "pass": true
+    },
+    {
+      "name": "south.d.derivative4",
+      "valueQ128": "176683357962546195742772021009613214638716",
+      "strictBound": "519.309",
+      "pass": true
+    },
+    {
+      "name": "south.A1minusD1",
+      "valueQ128": "6427323992935033571603072296155435524",
+      "strictBound": ".0188",
+      "pass": false
+    },
+    {
+      "name": "south.full006.a",
+      "valueQ128": "34777564095043405925922496012688049013122",
+      "strictBound": "102.203",
+      "pass": true
+    },
+    {
+      "name": "south.full006.d",
+      "valueQ128": "33474241419424913512245207285529935035499",
+      "strictBound": "98.372",
+      "pass": true
+    },
+    {
+      "name": "north.potential",
+      "valueQ128": "440918241443017030020880288345198715631",
+      "strictBound": "1.295743",
+      "pass": true
+    },
+    {
+      "name": "north.derivative",
+      "valueQ128": "1579487960609472034644825985668948223817",
+      "strictBound": "4.641698",
+      "pass": true
+    },
+    {
+      "name": "north.logSlope",
+      "valueQ128": "215806249168942512417409898004749786579",
+      "strictBound": ".634198",
+      "pass": true
+    },
+    {
+      "name": "north.a.derivative2",
+      "valueQ128": "208457319592054907870702710957564935582",
+      "strictBound": ".613",
+      "pass": true
+    },
+    {
+      "name": "north.a.derivative3",
+      "valueQ128": "1889988774512053795812768495514778474272",
+      "strictBound": "5.555",
+      "pass": true
+    },
+    {
+      "name": "north.a.derivative4",
+      "valueQ128": "15814403772190087759522230167925505570693",
+      "strictBound": "46.475",
+      "pass": true
+    },
+    {
+      "name": "north.d.derivative2",
+      "valueQ128": "208469674487460513205884209858244913346",
+      "strictBound": ".613",
+      "pass": true
+    },
+    {
+      "name": "north.d.derivative3",
+      "valueQ128": "1889798531019996011836993134671781309423",
+      "strictBound": "5.555",
+      "pass": true
+    },
+    {
+      "name": "north.d.derivative4",
+      "valueQ128": "15811993021404609630619071109805169613535",
+      "strictBound": "46.475",
+      "pass": true
+    },
+    {
+      "name": "north.A1minusD1",
+      "valueQ128": "15512973520814225109094968214644448704",
+      "strictBound": ".0482",
+      "pass": true
+    },
+    {
+      "name": "north.full006.a",
+      "valueQ128": "17875573847646084821688685312846513705233",
+      "strictBound": "52.532",
+      "pass": true
+    },
+    {
+      "name": "north.full006.d",
+      "valueQ128": "26021993402736514321599126111710885877489",
+      "strictBound": "76.472",
+      "pass": true
+    },
+    {
+      "name": "north.inner001.a",
+      "valueQ128": "4680086702641127070632170106826959477760",
+      "strictBound": "13.754",
+      "pass": true
+    },
+    {
+      "name": "north.inner001.d",
+      "valueQ128": "6832442610687464395358309169695794431267",
+      "strictBound": "20.079",
+      "pass": true
+    }
+  ],
+  "scope": "These are local coefficients and Liouville bounds; the complete cap tail and raw/natural seam are separate."
+}
