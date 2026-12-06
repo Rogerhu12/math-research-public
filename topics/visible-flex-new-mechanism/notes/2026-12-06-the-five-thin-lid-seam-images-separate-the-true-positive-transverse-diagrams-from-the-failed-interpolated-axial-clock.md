@@ -34,3 +34,34 @@ All derivatives come from the original two-jets and the chosen smooth transverse
 | Floor to reflected neck | 1.99930324 |
 
 The fourth peak dropped by more than four orders of magnitude relative to the first material approximation; it still exceeds \(1/.4997\). The actual source is `c6efb1d39031cf4c628aaf5891d5eab800f67254`, artifact 15983651249, 6161594 bytes, SHA256 `118be709e5036fa4df623bdce4e07d2c9a32496e448993b9c4efb2dffcf644c9`. These results do not transfer an original global reach bound to the new surface. Subsequent narrower-width tests must distinguish physical errors from division of nearly identical Cartesian positions by the transition width.
+
+## Integrating the physical acceleration
+
+Write \(D=R-L\) in the registered Cartesian chart, and let \(\chi\) be the cutoff used in the two radial primitives. With the exact common first jet at \(s=0\), the affine correction to \(R(s)\) before attenuation at the tail is \(A(s)+sB(s)\), where
+\[
+ A(s)=\int_0^{\min(s,d)} z(1-\chi)D_{ss}(z)\,dz,\qquad
+ B(s)=-\int_0^{\min(s,d)}(1-\chi)D_{ss}(z)\,dz .
+\]
+The angular derivatives follow by integration by parts against \(D_{su},D_{uu}\). This removes the unstable numerical subtraction of positions divided by \(d^2\). With tail length \(0.020\) times each material patch width, the five fractions of the original thin widths, in order, were \(1/8192,1/128,1/128,1/128,1/128\). The larger of the sampled bend magnitudes on the verification layouts was 2.000714. The five independent 241-bearing checks returned 2.00047155, 2.00040009, 2.00071390, 2.00045111 and 1.99920256 as outward-rounded decimal presentations of the numerical peaks. These point evaluations test the continuum integral with a fixed order-eight quadrature. Literal derivatives of an arbitrary quadrature reconstruction require a separate proof.
+
+Run 47639701218, job 146051023507, source `41dbc95d07879d63294fc6eda70e17196b41c2ac`, artifact 15984111963, 11234849 bytes, SHA256 `f0158f176478aa8cd31ffbd4ad82791377a72cba00697dbe74ccbe8f2296336c`. The artifact retains original and modified Cartesian six-jets and the row for every attempted physical width. The two independent spatial layouts provide finite curvature observations. Continuous reach and the common full metric remain open for the sewn maps.
+
+## A finite Cartesian formula for the whole junction
+
+Let (R(s,u),sge0) be the registered incoming side and (L) a (C^2) extension of the outgoing side. Set (D=R-L) and assume the exact values and both first traces agree at (s=0). Consequently (D_{su}(0)=D_{uu}(0)=0). Fix (d>0), let (q=s/d), and define
+[
+ g(s)=
+ egin{cases}
+ d q^{5/2}sqrt{1-q+2q^2/7}, &0le sle d,\
+ sqrt{(s-d/2)^2+d^2/28}, &sge d .
+ end{cases}
+]
+Its square has half-second derivative (chi(q)=q^3(10-15q+6q^2)) on ([0,1]) and (1) afterwards. Therefore (g'^2+gg''=chi) on the first interval. At (s=0) its value and first two derivatives vanish. Choose a fixed (W>2d) contained in the coordinate chart. Write (a=s+f(s)(g-s)), where (f) is one through (W/2), zero from (W), and decreases between those two points by the quintic smoothstep. The finite surface on the new side is
+[
+                       Y(s,u)=L(s,u)+D(a(s),u).
+]
+For (sge W) this is (R), and at zero the new surface shares all six Cartesian traces of the original side. In particular the radial derivatives are (L_s+a'D_s) and (L_{ss}+a'^2D_{ss}+a''D_s), while the mixed trace is (L_{su}+a'D_{su}). These are the derivatives of the same actual map everywhere. (a'ge0) since (gle s) and (f'le0), and (a'>0) when (s>0).
+
+For a uniform local estimate let (omega(ell)) be the modulus of continuity of (D_{ss}) on the chart. Then (D_s(a)=aD_{ss}(0)+O(aomega(a))). On (0<sle d) both (g'^2) and (g g'') are bounded independently of (d), by the displayed piecewise polynomial. Thus the radial acceleration changes from the left value toward the right with coefficient (chi), with error (O(omega(d))) in the difference term. In the unattenuated part (s>d) the coefficient equals one; comparing to (D_{ss}(s)) uses (|s-g|le d/2) and the term (gg''omega(g)). Here (gg''=d^2/(28g^2)). Split at (s=sqrt{dW}) to make that error uniformly small as (d/W	o0) at fixed (W). In the tail, (a-s=O(d)), (a'-1=O(d/W)) and (a''=O(d/W^2)). The Gram and the mixed and angular second traces then approach those of the two regular original pieces; the sole order-one change inside the shrinking layer is the convex combination of the two signed second forms in the common tangent space. With a strict uniform principal-curvature margin on the compact original pieces, sufficiently small positive (d) preserves a strict local principal-curvature margin. This argument can be applied to all five disjoint collars. A nonlocal normal-ball or equivalent full-tube argument is still needed on the actual common closed surface.
+
+The finite solver uses a single evaluation each of (R(a),L(a),L(s)) and their true two-jets on the active collar; it uses the original (R(s)) beyond the tail. Source `5f322a23193ef47243f8a780b49644603edead5f`. The compensated-integral numerical results above belong to the earlier maps.
