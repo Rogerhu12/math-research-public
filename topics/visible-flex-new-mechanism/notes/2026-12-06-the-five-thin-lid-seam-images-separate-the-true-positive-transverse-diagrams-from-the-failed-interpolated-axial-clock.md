@@ -63,3 +63,34 @@ For \(s\ge W\) this is \(R\). At zero the new surface shares all six Cartesian t
 For a uniform local estimate let \(\omega(\ell)\) be the modulus of continuity of \(D_{ss}\) on the chart. Then \(D_s(a)=aD_{ss}(0)+O(a\omega(a))\). On \(0<s\le d\) both \(g'^2\) and \(g g''\) are bounded independently of \(d\), by the displayed piecewise formula. Thus the radial acceleration changes from the left value toward the right with coefficient \(\chi\), with error \(O(\omega(d))\) in the difference term. In the unattenuated part \(s>d\) the coefficient equals one. Comparing to \(D_{ss}(s)\) uses \(|s-g|\le d/2\) and the term \(gg''\omega(g)\). Here \(gg''=d^2/(28g^2)\). Split at \(s=\sqrt{dW}\) to make that error uniformly small as \(d/W\to0\) at fixed \(W\). In the tail \(a-s=O(d)\), \(a'-1=O(d/W)\), and \(a''=O(d/W^2)\). The Gram and the mixed and angular second traces approach those of the original regular pieces. The sole order-one change inside the shrinking layer is the convex combination of the two signed second forms in the common tangent space. With a strict uniform principal-curvature margin on the compact pieces, sufficiently small positive \(d\) preserves a strict local principal-curvature margin. This applies to all five disjoint collars. A nonlocal normal-ball or equivalent full-tube argument is still needed on the actual closed surface.
 
 The finite solver uses one evaluation each of \(R(a),L(a),L(s)\) and their original two-jets on the active collar. It uses the original \(R(s)\) beyond the tail. Source `5f322a23193ef47243f8a780b49644603edead5f`. The compensated-integral evaluations above belong to the earlier maps.
+
+## Full two-sided reach for sufficiently small positive clock widths
+
+The completed underlying thin-lid \(C^{1,1}\) movie has reach \(R_0=.4997\) for every phase. The proof of its last four edge interactions used run 47641556163. Commit 806cf479 also gives a signed-distance smoothing of that original movie. Here the explicitly sewn maps have their own reach conclusion using their physical derivatives.
+
+Let \(F\) be an underlying compact embedding of reach at least \(R_0\), \(Y\) the corresponding \(C^2\) immersion on the same material surface, and \(N,\widehat N\) the corresponding oriented normals. Assume bounds
+\[
+ \sup |Y-F|\le\delta,\qquad \sup|\widehat N-N|\le\zeta,\qquad
+ |dY(V)|\le\Lambda |dF(V)|,\qquad |\kappa_i(Y)|\le B .
+\]
+Choose \(0<r'<R_0,\ B r'<1\), and \(2\delta<c<2R_0\) such that
+\[
+   2\Lambda R_0\arcsin\!\frac{c}{2R_0}<\frac{\pi}{B},\qquad
+   4\delta+2r'\zeta+\frac{4r'\delta}{c}
+        \le (1-r'/R_0)c.                                      \tag{1}
+\]
+Then \(Y\) is embedded and its full two-sided reach is at least \(r'\).
+
+For a pair whose old chord \(D=F(q)-F(p)\) has length at least \(c\), write \(D'=Y(q)-Y(p)\). The old sphere bound and (1) give
+\[
+  2r'|\widehat N(p)\cdot D'|
+   \le (r'/R_0)|D|^2+2r'\zeta |D|+4r'\delta
+   \le |D|^2-4\delta |D|\le |D'|^2 .
+\]
+Such a pair also has distinct images. For a shorter old chord the chord-to-intrinsic-distance estimate on the reach-\(R_0\) embedding gives a material path of \(Y\)-length at most \(2\Lambda R_0\arcsin(|D|/(2R_0))\). A shortest intrinsic path for its \(C^1\) induced Riemannian metric has length \(\ell<\pi/B\); its image \(\gamma\) is a unit-speed geodesic with \(|\gamma''|\le B\), regardless of prior global injectivity. For either unit-normal center \(C=Y(p)\pm r'\widehat N(p)\), set \(f=(|\gamma-C|^2-r'^2)/2\). Then \(f(0)=f'(0)=0\) and Young's inequality gives
+\[
+ f''+B^2 f\ge (1-B^2 r'^2)/2 .
+\]
+The positive sine integral on \(0<\ell<\pi/B\) gives \(f(\ell)>0\) for distinct material points. This proves both signed sphere inequalities and excludes coincidences of near material labels. The compact injective immersion is an embedding. A nonunique nearest point at distance below \(r'\) would violate one of the two sphere inequalities, proving the claim.
+
+For the five radial-clock collars the new maps converge uniformly with their first derivatives to the original common-\(C^1\) charts as the widths decrease, and the preceding uniform second-form estimate gives \(\limsup B\le2.000400081\). All estimates are uniform over the angular coordinate and time; on the rotating upper lobe this follows from a single fixed lobe and the smooth material phase, and the lower piece is stationary. The IFT near each entire common circle supplies a true registered collar with strictly positive chart determinant by compactness; if necessary the cutoff into the native right chart can be made inside such a collar. On the unchanged parts the original metric and normal estimates apply. For \(r'=.49969\), one may fix \(B>2.000400081\) with \(B r'<1\), take \(c=R_0\), and then choose sufficiently small positive widths to satisfy (1). This is a common set of finite widths for the entire movie. Since the four material witnesses and both rigid test pieces remain literally fixed in their prescribed maps, the previous material witness \(>1.49910153\) survives. For the original .05 eccentricity the entire initial diameter tends to its upper bound \(4.993657\) in the sense \(\limsup D_{\rm sewn}\le4.993657\), and the hard endpoint chord exceeds \(5.00801188\). For all sufficiently small widths these bounds retain both the \(.3D_{\rm sewn}\) material threshold and a strictly positive rigid-motion-invariant Hausdorff difference. The .15 variant has \(\limsup D_{\rm sewn}<4.99631\) and hard terminal chord \(>5.06461\), leaving positive margins as well. The proof supplies existence of widths under the uniform chart assumptions; the numerical widths in each layout require their own uniform estimates to give explicit certified choices. Simultaneous equality or tolerance of the full material Gram tensors remains open.
