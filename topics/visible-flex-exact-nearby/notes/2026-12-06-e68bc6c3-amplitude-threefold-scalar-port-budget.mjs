@@ -23,4 +23,8 @@ const di=div(add(div(mul(r,add(mul(add(1,db),h),mul(beta,ha))),3),div(mul(r,r,ad
 const diff=add(mul(add(1,aa),di),mul(d,add(1,dc)),div(add(db,mul(add(1,db),d),mul(beta,di)),3));
 out.push(bound("L norm",Lb,".004033"),bound("h norm",h,".040044"),bound("D image",im,".000001029"),bound("D contraction",Dd,".000050410"),bound("D response",di,".000343201"),bound("complete scalar chart defect derivative",diff,".010847"));
 const invrad=mul(x,sub(1,".010847"));out.push(bound("scalar data radius", ".00296745",invrad));
+const direct=div(mul(r,beta,r),mul(3,cu,sub(1,Dd))),dhA=div(add(".00296745",mul(Ld,direct)),sub(1,".010847")),dhD=add(mul(di,dhA),direct);
+const dhMean=mul(dc,dhA),dhB=mul(add(1,db),dhA);
+const hPair=add(div(mul(r,add(1,mul(x,dc),mul(x,d),dhMean,mul(dhA,d),mul(x,dhD))),cu),div(mul(r,add(mul(add(beta,dhB),add(1,d)),mul(beta,dhD))),3));
+out.push(bound("fixed-curvature explicit center derivative",direct,".0000004128"),bound("total curvature derivative",dhA,".003000411"),bound("total normal component derivative",dhD,".000001443"),bound("total mean correction derivative",dhMean,".000039006"),bound("total mixed trace derivative",dhB,".003094925"),bound("h plus center derivative",hPair,".02004883"),bound("normalized scalar mean derivative error",add(mul(d,d),mul(d,dhD),mul(".040044",hPair)),".00080284"));
 console.log(JSON.stringify(out,(_,v)=>typeof v==="bigint"?String(v):v));
