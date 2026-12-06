@@ -98,7 +98,7 @@ def one_half(half):
     tmp.mkdir(exist_ok=True)
     result = {"side":side,"segment":segment,"half":half,"geometryKnots":endpoints,
               "trialKnots":knots,"selection":selection,"trial":trial_sha,"rim":rim,
-              "baseline":baseline,"sigma":[".000835" if early else ".00073",".0020"]}
+              "baseline":baseline,"sigma":[".000835" if early else ".00073",".0034" if early else ".0020"]}
     try:
         rg,ag = tmp/"root-geo.json",tmp/"ann-geo.json"
         node(high/"side-root-geometry.mjs",center,".0078125",rg)
@@ -128,7 +128,7 @@ def one_half(half):
         def root(sg):
             states,failed=signed_root_states(here/"end-root.mjs",tmp,env,rows,rg,sg,end,Y)
             if failed is not None or end not in states:
-                raise ValueError("new pressure does not reach the archived second circle")
+                raise ValueError("new pressure does not reach the archived second circle; last verified "+str(max(states,default=-1))+"; "+str(failed))
             return states[end]
         result["rootEnds"]=parallel(root,(-1,1))
         cf=tmp/"circles.json"
@@ -146,6 +146,20 @@ def one_half(half):
         summed=parallel(scalar,(-1,1))
         net=[int(z["scalarGainLower"])-int(c)-area for z,c in zip(summed,corners["required"])]
         result.update(overlap=corners,scalar=summed,net=list(map(str,net)))
+        if early and min(net)<=0:
+            observed=[z[2] for z in result["rootEnds"]]
+            mu_units=int(min(z["F"] for z in observed)*1000000)-1
+            if mu_units>10 and max(z["e0"] for z in observed)<.0001 and max(z["e1"] for z in observed)<.003:
+                mu_text=f"{mu_units/1000000:.6f}"
+                config={"mu":mu_text,"e0":".0001","e1":".003","width":".00083500000001","slope":".0034","axis":"frequency","material":side,"knots":knots,"first":corners["k1"],"end":end}
+                config_file,field_file=tmp/"boost-parameters.json",tmp/"boost-field.json"
+                dump(config_file,config)
+                housing=here.parent/"2026-12-06-e68bc6c3-matching-horizontal-faces"
+                node(housing/"boost-fields.mjs",rows,field_file,config_file)
+                bonus=last_obj(node(housing/"boost-prices.mjs",field_file,config_file))
+                if int(bonus["minimumNormalizedResidual"])<=0 or int(bonus["minA"])<=0 or bonus["end"]!=Y[end]:raise ValueError("unpaid end radial correction")
+                net=[value+int(bonus["gainLower"]) for value in net]
+                result.update(radial=bonus,net=list(map(str,net)))
         if min(net)<=0 or int(rim["signedRimPrice"])<=0:
             raise ValueError("higher-pressure root margin or true-input sign")
         result["trueSignedFirstLower"]=rim["signedRimPrice"]

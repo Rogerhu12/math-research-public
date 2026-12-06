@@ -52,6 +52,8 @@ jobs:
             /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-first-faces/receipt.json
             /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/
             /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-full-sides/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-horizontal-faces/boost-fields.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-horizontal-faces/boost-prices.mjs
       - uses: actions/setup-node@v4
         with:
           node-version: "24.22.3"
