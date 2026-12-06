@@ -21,3 +21,17 @@ Both actual hard disks have \(s=1\), \(w=1\). The image of either disk is its pr
  +d(U_\lambda+V_\lambda-U_1-V_1)\otimes dv .
 \]
 This identifies the actual free gradient that couples to the moving height. On an arbitrary initial embedded surface the transported tangent metric must instead be read from \((D\Phi_\lambda T)^\top (D\Phi_\lambda T)\) in its actual material tangent frame. The ambient diffeomorphism gives embeddedness and a fixed material movie. Quantitative reach, marked and unmarked budgets, the common metric away from the hard pieces and resolution convergence remain separate tests.
+
+## A whole connected initial body at thirteen material times
+
+Run 47674192259 used the \(A=2.16\) true U-shaped initial body from run 47673095463. It froze the original coordinates, connectivity and spatial tangent planes before moving any point. Three choices of extension were evaluated at thirteen material times each. The independently evaluated donor points and their two true material derivatives reproduced both analytical moving hard disks to \(2.85\,10^{-15}\) in position and \(1.17\,10^{-14}\) in metric. Across the entire sampled cylinder all three extensions gave zero position and derivative change. The following entries are finite complete-surface observations.
+
+| Extension | Terminal generalized Gram spectrum range | Terminal area / initial area | Largest material displacement under identity alignment |
+|---|---:|---:|---:|
+| Unit exterior speed, height ramp .20 | [.47127, 18.70650] | 1.317294 | 3.17008 |
+| Unit exterior speed, height ramp .30 | [.47177, 18.70650] | 1.317095 | 3.17020 |
+| Linear signed height | [.10852, 11.56910] | 1.281418 | 3.21264 |
+
+The first two worst points start near \((-1.44754,-.84001,3.04534)\). The third starts near \((1.37655,1.47025,2.83509)\). The minimum sampled three-space Jacobians were .98606, .98606 and 1.00000 respectively. The global orientation assertion follows from the triangular proof above. The free surface area changed by at least 28 percent on these layouts, so changing material labels alone cannot repair the observed metric error.
+
+The original closed mesh and each set of thirteen registered positions, unit normals, ambient determinants and both generalized Gram eigenvalues are retained. The latest numerical source is commit 0089dade05675e03829894e911a1d78f074884e8, blob 363aa0ff494ab1bba813443f47af3cb0ecc91cd8. Its single trigger a6d18b957dfe500f1982d01d20f34d3954733f76 yielded artifacts 15998466142 (19,422,132 bytes, SHA256 756a5b4819e6a86a4d796036866c82689b9ab41d678f9a7b0f816bb088c6a2ea), 15997972283 (19,572,225 bytes, SHA256 aad745a540b3148280f79b83f167d5b2704eaeda3002d058ad790d4a24730456) and 15998525072 (19,605,043 bytes, SHA256 6245beb72e0b737576ead9e7c434a4a31e579f8587d2e11021723327fc1efa15). These provide fixed-material inputs for simultaneous physical shape correction.
