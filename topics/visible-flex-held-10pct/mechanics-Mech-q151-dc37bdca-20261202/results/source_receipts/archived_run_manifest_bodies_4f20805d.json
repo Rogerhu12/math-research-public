@@ -8141,6 +8141,14 @@
       "producer_script": "read_H040_fixed_free_actual_246_grip_fields_and_current_candidate_4f20805d.py"
     },
     {
+      "path": "results/runs/47642926247/extension-1-H010-45-degree-actual-peak-and-full-controls-with-longer-source-CG/run.json",
+      "bytes": 17120,
+      "sha256": "e846ebf570cf43f2946ecd376ba710b78e162d58bd3ca8d8852f74cf00ae0ad5",
+      "git_blob": "97e7b50e87c46bfe527b1e53311a0de58e5ff554",
+      "source_commit": "5fbb859faf85c46491529ddbe87d21d00f8e4ab8",
+      "producer_script": "amplitude_H010_fixed_peak_fields_from_measured_gradients_with_longer_krylov_search_4f20805d.py"
+    },
+    {
       "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/run.json",
       "bytes": 4827,
       "sha256": "efca048aee21e88f39dfa88337c0134fe724fc048554fb04b939862f07d614be",

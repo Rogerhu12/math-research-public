@@ -1,0 +1,8 @@
+{
+  "source_commit": "5fbb859faf85c46491529ddbe87d21d00f8e4ab8",
+  "retained_current_manifest": "results/runs/47651965168/extension-1-H010-zero-eighth-actual-control-in-the-intermediate-material-space/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 17120,
+  "tracked_directory_before_bytes": 199603505,
+  "registry_sha256": "682c68ea8c01cfbbf672182a924c180ed4a9cc336ecd0b863176013490d2737f"
+}
