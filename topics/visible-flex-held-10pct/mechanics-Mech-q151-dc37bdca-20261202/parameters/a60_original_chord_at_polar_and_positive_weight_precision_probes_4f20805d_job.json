@@ -1,0 +1,16 @@
+{
+  "name": "a60-true-chord-high-precision-original-polar-and-material-probes",
+  "script": "a60_original_chord_at_polar_and_positive_weight_precision_probes_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/a60_original_chord_at_polar_and_positive_weight_precision_probes_4f20805d.json",
+    "--plan-sha",
+    "7819e1b9fdfed940e4cdf38865166396482e0100e531b0fcd3dd8249c6ed41b8"
+  ]
+}
