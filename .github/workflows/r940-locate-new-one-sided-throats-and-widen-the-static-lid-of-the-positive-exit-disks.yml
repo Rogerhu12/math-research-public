@@ -1,0 +1,50 @@
+name: Locate off-axis throat rings and increase the anisotropic static lid on two true positive exits
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-locate-new-one-sided-throats-and-widen-the-static-lid-of-the-positive-exit-disks.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  lids:
+    strategy:
+      fail-fast: false
+      matrix:
+        cut: [0,1]
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: seven-real-positive-exit-radial-disks-and-four-circle-jets
+          run-id: 47655265447
+          github-token: ${{ github.token }}
+          path: saved
+      - name: Evaluate complete received disk fields with the real lower body and a free pole height
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/4cb563cb13100834239db892ed37e500df888cc4/topics/visible-flex-new-mechanism/scripts/r940_place_a_one_sided_full_receiving_ring_beyond_the_short_weak_routes_of_the_two_new_disks_with_a_true_positive_curvature_exit.py" -o evaluate.py
+          test "$(git hash-object evaluate.py)" = "dff9f26363491007affc89617fa4035a4e7792ea"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy scipy
+          python -u - <<'PY'
+          from pathlib import Path
+          import evaluate
+          from concurrent.futures import ProcessPoolExecutor
+          cut=${{ matrix.cut }}
+          src=next(Path('saved').rglob('d025-c040-disk-and-jets.npz'))
+          with ProcessPoolExecutor(max_workers=2) as pool:
+              jobs=[pool.submit(evaluate.run,src,cut,j,Path('output')/str(j)) for j in range(4)]
+              for job in jobs:job.result()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: one-sided-throats-and-wide-static-support-cut-${{ matrix.cut }}
+          path: output
+          retention-days: 45
