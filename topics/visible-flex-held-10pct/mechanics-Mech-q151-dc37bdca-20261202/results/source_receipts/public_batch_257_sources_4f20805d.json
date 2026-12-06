@@ -1,0 +1,161 @@
+{
+  "schema": "q151.engineering.publication.sources.v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 257,
+  "files": [
+    {
+      "path": "scripts/contact_H020_soft_free295_same_signed_membrane_windows_and_4096_correction_4f20805d.py",
+      "source_commit": "42d940fc6bcb944150e26946adda0aa6eaf8d78a",
+      "bytes": 4940,
+      "sha256": "623d8a7171fb24d369b98fa16d693ccbe43c8e8aba779db26a973e9f8e0b3dcf",
+      "git_blob": "76c154156877522806c2552ed388c34ec76165f5"
+    },
+    {
+      "path": "parameters/contact_H020_soft_free295_same_signed_membrane_windows_and_4096_correction_4f20805d.json",
+      "source_commit": "42d940fc6bcb944150e26946adda0aa6eaf8d78a",
+      "bytes": 4334,
+      "sha256": "f05ed15e70c1c6bfe688a2d5ec0c4a4427e91f4b747e12410c2726f2fa514fde",
+      "git_blob": "e055f2dd1a26cd9217575c758260172b55d9f7de"
+    },
+    {
+      "path": "parameters/contact_H020_soft_free295_same_signed_membrane_windows_and_4096_correction_4f20805d_job.json",
+      "source_commit": "42d940fc6bcb944150e26946adda0aa6eaf8d78a",
+      "bytes": 612,
+      "sha256": "8683fd297afcfb07facd958adf7cac45f80da46b74eab5f88b13bc0399f21131",
+      "git_blob": "7b0d5e32c26e8159e6779e90250a72558b614d3c"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "source_commit": "3a0acf371e0bad7cf64d7a942de1be4597b3702f",
+      "bytes": 16561,
+      "sha256": "32e74a9a33ac83123bb017d58c3b872aac0e26e5ad55d5da5976cb278d3e43d3",
+      "git_blob": "9e6cf9ea1a0d4fcfc1fb58bc9f423bcfebf29470"
+    },
+    {
+      "path": "RUN_LOG.md",
+      "source_commit": "3049e736c9eb26f652c3e37b4b2ee8d8022e685c",
+      "bytes": 11466,
+      "sha256": "73618fe218dd742483b270557f79204781893a6f7ae678d506e23b5154d6c7ed",
+      "git_blob": "b2730fb84d1e20c6239d675569680d43c9779cd1"
+    },
+    {
+      "path": "REPORT.md",
+      "source_commit": "282547e3d4de5c21da4772d66580a932182a30fc",
+      "bytes": 97457,
+      "sha256": "778ddeee75fdee1e664c78b8b3008aaecddb47bcaff49720e156a490736cb6e1",
+      "git_blob": "b372ba41766a41fe9bd63e9f3c1c941e65de1145"
+    }
+  ],
+  "jobs": [
+    {
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H020_soft_free295_same_signed_membrane_windows_and_4096_correction_4f20805d.json",
+        "--plan-sha256",
+        "f05ed15e70c1c6bfe688a2d5ec0c4a4427e91f4b747e12410c2726f2fa514fde",
+        "--cache",
+        "{cache}",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "14000",
+        "--minutes",
+        "270"
+      ],
+      "name": "contact-H020-soft-free295-replay-four-signed-windows-for-4096-correction",
+      "script": "contact_H020_soft_free295_same_signed_membrane_windows_and_4096_correction_4f20805d.py"
+    }
+  ],
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 926,
+    "sha256": "0e6beed15c327c0c59d6bf2cb46c19774ab3364e79d943f1a8930b968055ae2e"
+  },
+  "reproduction_single_root_edit": {
+    "original_commit": "3049e736c9eb26f652c3e37b4b2ee8d8022e685c",
+    "original_sha256": "040de647ae93b281a324bf3fa9c0b0e82a94078b7bcf98f56dca427896716373",
+    "new_commit": "3a0acf371e0bad7cf64d7a942de1be4597b3702f",
+    "added": "Explicit original-manifest restore before the four receiver commands."
+  },
+  "source_correction": {
+    "original_parameter": {
+      "plan_path": "parameters/contact_H020_soft_free295_same_signed_membrane_windows_and_4096_correction_4f20805d.json",
+      "study": "H.2 compliant/free outgoing 295 degrees, measured G5/4096 projected gradient, original 1931-dimensional correction",
+      "original_plan": [
+        "parameters/contact_H020_K36_membrane_window_measured_source2048_4f20805d.json",
+        "8838cf8c1fa9b0cb4151c03653e07607ea3f1c5ecc7660040d627df84ebc8375"
+      ],
+      "archive": {
+        "archive_id": 15976309106,
+        "archive_name": "q151-extension-47600992866-1-contact-H020-soft-free-295-1931-finish-independent4096-from-terminal-arrays",
+        "archive_bytes": 146358,
+        "archive_sha256": "e196d0263fa15e3db740f3f7dd0936d58a0affb04c98658fd5558ebccfcc3854",
+        "run_id": 47600992866,
+        "source_commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca"
+      },
+      "members": {
+        "failure_small.json": "c087b235c51c2f2c13265231b02d8c6c6ed4f6525f203dff5690bb79ef92c300",
+        "field/independent/g3t2048/reference_arrays/shell_gradient.npz": "cacb3c8805c99548d7e4ffcfabd06e9d204572e3cb47eeb16a403dcf49c4d1c8",
+        "field/independent/g5t4096/reference_arrays/shell_gradient.npz": "a47944ecb0d1521b6e2fdf0a04d53fb2975a3e3d5c6fc67d7881adefdc42cb95",
+        "field/progress.json": "7a7246ae53f3bd8e5b1b2659535f75713a05cd9a49ac02d5578376ff24032fec",
+        "field/reference_arrays/contact_gradient.npz": "efff31ad0ad477b1f6803ab1c17d86f17763f723afae27e666a7d9ece3c1122d",
+        "field/reference_arrays/contact_travel_gradient.npz": "9005e71262124eac119373ad08519efb192322caa0abc5725f77b87812fc5ec3",
+        "field/reference_arrays/projected_total.npz": "13c7ad89f13752cab5f2a7984cdba823191dbce0adf958f0ad1d361199ce4c61",
+        "field/reference_arrays/shell_gradient.npz": "247d4a179cde53f0de4c8c0a90add5b13a6edd9db410cec842a45f49ca6f6238",
+        "field/reference_arrays/spring_gradient.npz": "c4488d633c6704528756721a4f76898281c0e9968b367ab64d830ffe1a30b7cc",
+        "field/states/b9ae2507cf9e6aa3e2ba524f0e7dc238425d2294735f41eff312c3c7f333318d.npz": "b9ae2507cf9e6aa3e2ba524f0e7dc238425d2294735f41eff312c3c7f333318d",
+        "field/terminal.json": "11578960a418a6deee087c2c1713d367456d199a2e846d9ef85ede361cc85a04"
+      },
+      "operators": {
+        "scripts/contact_H020_soft_free295_actual_4096_gradient_and_stationary_field_4f20805d.py": "339b90aa91a221afc2dfc1fe49f6fe63a31e25c35c9fd3c77983e5ea5ad85dbf",
+        "scripts/contact_H020_K36_membrane_stationary_4f20805d.py": "b181b4d4e92967f94ed1f8e2eb04f997c3d1196877aa9659964dc4d100def05d",
+        "scripts/contact_H020_K36_membrane_window_measured_source2048_4f20805d.py": "5b10fd5047e2b0bc521b14a8a5b5b186b22506c05bcd9f03fe38a0701a7bfad5",
+        "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+        "scripts/contact_H040_soft_free270_three_measured_peaks_next_displacement_space_4f20805d.py": "343c58985ea2511c843e3e77e2fe8f77e38931a83f8726e261b44f8573de647d"
+      },
+      "signed_windows": {
+        "screen_identity": "f52c59523ce83f79ba511d36e3f2b68d6c1d5f8285b65ceac29fd776f48cb04c",
+        "reference_identity": "18802762767f802fe8d4a4bd7137f0506e8f6b2f342b01a146c913cb66766f1d",
+        "assembly_plan_sha256": "7b1519b3dd33aac7cc5b0a55a5ac0b7832bfe5dec64bea4ab4050c3c632c300b",
+        "assembly": "dec3be968fb652f4466e4a0fbe8f11f09c488b8619545acad011d6cccb708b13",
+        "corrector": "339b90aa91a221afc2dfc1fe49f6fe63a31e25c35c9fd3c77983e5ea5ad85dbf",
+        "original_source_archive": {
+          "run": "47509241740",
+          "case": "contact-H020-soft-free-out295-K36-actual-membrane-hotspots-1931",
+          "source_sha": "a67ad02019847a91f1c1b1a1f20c3a6f91aff99d",
+          "receipt_path": "results/runs/47509241740/extension-1-contact-H020-soft-free-out295-K36-actual-membrane-hotspots-1931/run.json",
+          "receipt_sha256": "c7c4e4e745f05e1f5aa5c2597c07ae1b1527566e41beea1e63d5484504516fef",
+          "producer_solver_step": "success",
+          "job_id": 145640499000,
+          "artifact_id": 15931550500,
+          "zip_bytes": 948300,
+          "zip_sha256": "f37729f91e043a794bc441f04d689f41a60016918d51ac5e8bb73d83a0b90db3"
+        },
+        "previous_attempt": {
+          "publication": "1509f6a3d9cc28d0986ad0840e91e4950e02ea18",
+          "manifest": "946076fdf2f52ce1828c33dccf68ea37cca9186f09cc18f1e688631da449497e",
+          "failure": "bd2f6a790c484a6aa8740547c77847df31f415a1efec3a63cf948d4a934ba9ec"
+        }
+      }
+    },
+    "stationarity_gate": 0.00002,
+    "adjacent_relative_tolerance": 0.02,
+    "new_equilibria_claimed": 0
+  },
+  "report_protection": {
+    "protected_prefix_bytes": 60820,
+    "protected_tail_bytes": 4754,
+    "protected_image_references": 20,
+    "report_bytes": 97457,
+    "same_original_material": true
+  },
+  "rules": {
+    "last_real_pull_round": 60,
+    "original_sha256": "2cd7c5fc8f2117e00f49434a79be3324e171e202011049ee9b95a8adc045b6d6",
+    "next_read_only_pull": "Round61 uniquely requested by pair_finish at 08:34:00 UTC; no result assumed."
+  }
+}

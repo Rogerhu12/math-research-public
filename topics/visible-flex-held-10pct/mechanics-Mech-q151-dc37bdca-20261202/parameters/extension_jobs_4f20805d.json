@@ -1,52 +1,28 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "256: receive measured hand-contact half steps, original held histories and real 60-degree M11 branch states; preserve actual free-phase H040 peak and resume only the unfinished same-source saddle section.",
+  "purpose": "257: preserve the signed original four K36 material windows and continue only the measured H020 compliant/free 295-degree 4096-source correction.",
   "jobs": [
     {
-      "name": "read-H080-measured-short-history-and-H060-actual-4131-source-archive",
-      "script": "read_H080_actual_held_path_short_archive_and_H060_high_order_continuation_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_actual_held_path_short_archive_and_H060_high_order_continuation_4f20805d.json",
+        "{task}/parameters/contact_H020_soft_free295_same_signed_membrane_windows_and_4096_correction_4f20805d.json",
         "--plan-sha256",
-        "5b7258b08836ed20d61ba34e62bdd74b5f3ec2ae4f9ee2b7061aa1545f57b915",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
-      ]
-    },
-    {
-      "name": "read-a30-K81-thin-upper-flank-after-completing-the-second-source",
-      "script": "read_a30_K81_upper_flank_from_the_completed_thin_wall_continuation_4f20805d.py",
-      "args": [
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/read_a30_K81_upper_flank_from_the_completed_thin_wall_continuation_4f20805d.json",
-        "--request-sha",
-        "38ac470e8cfd47f5f1301ae5b220098860603817577cbb4556c7ccade2a85999"
-      ]
-    },
-    {
-      "name": "a60-M11-affine-saddle-from-second-section-108-and-its-measured-minimum",
-      "script": "fold_a60_M11_saddle_from_the_second_108_block_source_and_original_minimum_4f20805d.py",
-      "args": [
+        "f05ed15e70c1c6bfe688a2d5ec0c4a4427e91f4b747e12410c2726f2fa514fde",
         "--cache",
         "{cache}",
-        "--grid-dir",
-        "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a60_M11_saddle_from_the_second_108_block_source_and_original_minimum_4f20805d.json",
-        "--request-sha",
-        "ea7374cfc897e294ae96d543086d444d065cb2c64c9c1ad9bec181f615583e4a",
+        "--grid-dir",
+        "{grid}",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "14000",
         "--minutes",
-        "265"
-      ]
+        "270"
+      ],
+      "name": "contact-H020-soft-free295-replay-four-signed-windows-for-4096-correction",
+      "script": "contact_H020_soft_free295_same_signed_membrane_windows_and_4096_correction_4f20805d.py"
     }
   ]
 }
