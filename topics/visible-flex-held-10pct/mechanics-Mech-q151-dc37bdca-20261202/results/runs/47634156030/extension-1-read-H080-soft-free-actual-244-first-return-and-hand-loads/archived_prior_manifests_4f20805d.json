@@ -1,0 +1,8 @@
+{
+  "source_commit": "d636334f0812b36ec41d944edc6ef8fe5feec77e",
+  "retained_current_manifest": "results/runs/47634156030/extension-1-read-H080-soft-free-actual-244-first-return-and-hand-loads/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2122,
+  "tracked_directory_before_bytes": 199311760,
+  "registry_sha256": "6d738f7bc9e748fc478bf61845ad52f71d1831f01f91f9fc0bd9e04cbdbbc1df"
+}
