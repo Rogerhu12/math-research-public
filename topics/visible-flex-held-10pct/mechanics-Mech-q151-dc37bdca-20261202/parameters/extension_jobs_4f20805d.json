@@ -1,13 +1,17 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "242: read-only whole-checkout audit of incoming links to registered duplicate history payloads; verify original manifest bindings and prepare one-hop aliases. No physics solve and no tracked-file mutation.",
+  "purpose": "243: read the actual completed 60-degree high-precision geometry archive into one small numerical summary. Preserve original member hashes; no new geometry evaluations, shell integrations or equilibria.",
   "jobs": [
     {
-      "name": "inspect-registered-relative-links-to-original-history-payloads",
-      "script": "inspect_existing_path_object_aliases_4f20805d.py",
+      "name": "a60-read-signed-high-precision-material-and-polar-probes",
+      "script": "read_a60_original_high_precision_chord_and_position_derivative_probes_4f20805d.py",
       "args": [
-        "--base",
-        "{task}",
+        "--registration",
+        "parameters/read_a60_original_high_precision_chord_and_position_derivative_probes_4f20805d.json",
+        "--sha256",
+        "fcd477f3ed3590ee8a68ff3cfd5e56ac7e87ec2754e2937573b4dd4528267b4c",
+        "--grid-dir",
+        "{grid}",
         "--out",
         "{out}"
       ]

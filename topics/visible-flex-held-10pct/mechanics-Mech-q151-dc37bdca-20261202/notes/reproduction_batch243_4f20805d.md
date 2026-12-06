@@ -1,0 +1,7 @@
+# 第243批：读取已算完的60°几何探针
+
+原run 47606232291、job 145949295388的数值步骤已成功完成，后续小件提交步骤失败。官方原ZIP为15970212023，13971971字节，SHA-256为 `e7a013fa9bb1e7cbf48ca7423278c2ba77572c170b5eb9013dc9ae533e989912`。
+
+本批只读取该ZIP中的原数字。逐项核对八个探针的来源、50／90位精度、原二进制角节点和理想均匀角节点的身份，分别列出位置场的导数、各jet分别插值的差，以及原八行可行修正。极区标记探针与正权材料积分点分开标识。输出保留原成员字节数和SHA-256，不将大原件读入对话或提交主树。
+
+入口为 `scripts/read_a60_original_high_precision_chord_and_position_derivative_probes_4f20805d.py`；完整参数和稳定argv见同名参数及job JSON。本批不重新计算几何、材料力或Hessian，也不求新的平衡点。八个探针的结果不外推为全域秩或稳定性结论。原计算和本次读数的确切绑定见 `results/source_receipts/public_batch_243_sources_4f20805d.json`。

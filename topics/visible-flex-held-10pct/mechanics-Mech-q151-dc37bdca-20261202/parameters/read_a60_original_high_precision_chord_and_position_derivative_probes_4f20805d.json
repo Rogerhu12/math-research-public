@@ -1,0 +1,27 @@
+{
+  "run_id": 47606232291,
+  "job_id": 145949295388,
+  "source_commit": "5d122a26835776d5b2b946e8cf2bcd0ab100d497",
+  "case": "a60-true-chord-high-precision-original-polar-and-material-probes",
+  "archive_id": 15970212023,
+  "archive_name": "q151-extension-47606232291-1-a60-true-chord-high-precision-original-polar-and-material-probes",
+  "archive_bytes": 13971971,
+  "archive_sha256": "e7a013fa9bb1e7cbf48ca7423278c2ba77572c170b5eb9013dc9ae533e989912",
+  "plan": {
+    "ref": "eb7ef26639584bfea057ef626af377568d62301d",
+    "path": "parameters/a60_original_chord_at_polar_and_positive_weight_precision_probes_4f20805d.json",
+    "bytes": 4085,
+    "sha256": "947ee4b5db1f743a00aae90058de75cc2fee9c9b16ca514a9c385bc55c72d4bb"
+  },
+  "job": {
+    "ref": "eb7ef26639584bfea057ef626af377568d62301d",
+    "path": "parameters/a60_original_chord_at_polar_and_positive_weight_precision_probes_4f20805d_job.json",
+    "bytes": 478,
+    "sha256": "f7ad54153b0a9efe3cceb28d36a0a39ec4a76e6a00d07c39473ff39dadb27771"
+  },
+  "operators": {
+    "scripts/read_a60_original_high_precision_chord_and_position_derivative_probes_4f20805d.py": "1cd4c41adbff2767314c942e83c53144a4e53bc7459c07eaf5f34fc5f2bce041",
+    "scripts/a60_original_chord_at_polar_and_positive_weight_precision_probes_4f20805d.py": "1cbff6b53278af09eaf5f0b979fc88d98bb39bb6ee3b7a0600070bb53175e6b8",
+    "scripts/a60_precise_material_phase_cap_and_shoulder_jets_4f20805d.py": "54fc86d374f3e3514e5124851733bc80b6eaee8d4e1c414bb6fe5dcd7f51c96f"
+  }
+}
