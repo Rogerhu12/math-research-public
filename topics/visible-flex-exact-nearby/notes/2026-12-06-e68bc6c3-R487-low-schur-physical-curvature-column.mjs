@@ -32,7 +32,14 @@ function chartJets(data){
  let out=null;const merge=q=>{out=out?q.map((p,j)=>hull(p,out[j])):q;};
  if(z[0]<P[0][0][0])merge(low([z[0],min(z[1],P[0][0][1])]));if(z[1]>last[1])merge(high([max(z[0],last[0]),z[1]]));
  let l=0,r=pieces.length;while(l<r){const m=(l+r)>>1;if(pieces[m].h[1]<z[0])l=m+1;else r=m;}for(let i=l;i<pieces.length&&pieces[i].l[0]<=z[1];i++){const p=pieces[i],subz=[max(z[0],p.l[0]),min(z[1],p.h[1])];if(subz[0]<=subz[1])merge(p.F(subz,s));}
- if(!out)throw Error('no trace');if(z[1]>bb[0][0]&&z[0]<bb[1][1]){if(s)throw Error('cap adjustment in root');const mag=abs(bb[2])[1],v=div(mul(abs(bb[2]),I(16)),sub(bb[1],bb[0]))[1];const vv=div(sub(z,bb[0]),sub(bb[1],bb[0])),zzArg=[max(0n,vv[0]),min(ONE,vv[1])],y=mul(zzArg,sub(one,zzArg));let e;if(y[1]<=0n)e=zero;else if(y[0]<=0n)e=[0n,ex(sub(four,div(one,[y[1],y[1]])))[1]];else e=ex(sub(four,div(one,y)));out[0]=sub(out[0],mul(bb[2],e));out[1]=add(out[1],[-v,v]);}return out;}
+ if(!out)throw Error('no trace');if(z[1]>bb[0][0]&&z[0]<bb[1][1]){if(s)throw Error('cap adjustment in root');const mag=abs(bb[2])[1],v=div(mul(abs(bb[2]),I(16)),sub(bb[1],bb[0]))[1];const vv=div(sub(z,bb[0]),sub(bb[1],bb[0])),zzArg=[max(0n,vv[0]),min(ONE,vv[1])],y=mul(zzArg,sub(one,zzArg));let e;if(y[1]<=0n)e=zero;else if(y[0]<=0n)e=[0n,ex(sub(four,div(one,[y[1],y[1]])))[1]];else e=ex(sub(four,div(one,y)));out[0]=sub(out[0],mul(bb[2],e));let deriv=zero;
+ if(y[1]>0n){
+  const ymax=[min(ONE/4n,y[1]),min(ONE/4n,y[1])],gyHi=div(ex(sub(four,div(one,ymax))),sq(ymax))[1];
+  let gyLo=0n;if(y[0]>0n){const ymin=[y[0],y[0]];gyLo=div(ex(sub(four,div(one,ymin))),sq(ymin))[0];}
+  const scale=div(mul(bb[2],sub(one,mul(two,zzArg))),sub(bb[1],bb[0]));deriv=neg(mul(scale,[gyLo,gyHi]));
+  if(z[0]<=bb[0][1]||z[1]>=bb[1][0])deriv=hull(deriv,zero);
+ }
+ out[1]=add(out[1],deriv);}return out;}
  return {jet,pieces,seam:P[ss][0],end:last};}
 function cliGate(z,l,r,rev,need2){const w=sub(r,l);if(z[1]<=l[0])return rev?[one,zero,zero]:[zero,zero,zero];if(z[0]>=r[1])return rev?[zero,zero,zero]:[one,zero,zero];let x=div(sub(z,l),w),[v,d]=stepBox(x,w),dd=zero;
  if(need2){const y=sub(one,x),h=add(div(one,sq(x)),div(one,sq(y))),hp=mul(two,sub(div(one,mul(y,sq(y))),div(one,mul(x,sq(x)))));dd=add(div(mul(mul(d,sub(one,mul(two,v))),h),w),div(mul(mul(v,sub(one,v)),hp),sq(w)));}
@@ -43,13 +50,10 @@ export function measureSlopeDerivative(data){
  for(const a of [L,H])for(const p of a.pieces)for(const x of [p.l,p.h])for(const e of x)if(e>starts[0][0]&&e<starts[3][0])nodes.push(e);
  const clock=Array.from(new Set(nodes)).sort((a,b)=>a<b?-1:1);let maxSlope=0n,integral=0n,leaves=0,depthUsed=0,worst=null;
  function cell(lo,hi,depth){if(lo>=hi)return;const z=[lo,hi],mid=pt(z),l=L.jet(z),h=H.jet(z),d=sub(h[1],l[1]),v=add(sub(H.jet(mid)[0],L.jet(mid)[0]),mul(sub(z,mid),d)),a=cliGate(z,starts[0],starts[1],false,false),b=cliGate(z,starts[2],starts[3],true,false),gate=mul(a[0],b[0]),dg=add(mul(a[1],b[0]),mul(a[0],b[1])),der=mul(m,add(mul(dg,v),mul(gate,d))),bound=abs(der)[1];
- if(depth<17&&hi-lo>ONE/16000000n&&der[1]-der[0]>max(6n*ONE,bound/5n)){cell(lo,mid[0],depth+1);cell(mid[0],hi,depth+1);return;}
+ if(depth<12&&hi-lo>ONE/1600000n&&der[1]-der[0]>max(6n*ONE,bound/5n)){cell(lo,mid[0],depth+1);cell(mid[0],hi,depth+1);return;}
  if(bound>maxSlope){maxSlope=bound;worst=z.map(String);}integral+=cd((hi-lo)*bound,ONE);depthUsed=Math.max(depth,depthUsed);leaves++;}
  for(let j=1;j<clock.length;j++)cell(clock[j-1],clock[j],0);
  return {q:128,monotoneControls:clock.length-1,leaves,depthUsed,maxSlope:String(maxSlope),absoluteDerivativeIntegral:String(integral),worst};
 }
 
-if(typeof process!=='undefined'&&process.argv[1]){
- const {pathToFileURL}=await import('node:url');if(pathToFileURL(process.argv[1]).href===import.meta.url){
- const {readFileSync}=await import('node:fs');console.log(JSON.stringify(measureSlopeDerivative(JSON.parse(readFileSync(new URL('./2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json',import.meta.url),'utf8')))));}
-}
+if(typeof process!=='undefined'&&process.argv[1]){const {pathToFileURL}=await import('node:url');if(pathToFileURL(process.argv[1]).href===import.meta.url){const {readFileSync}=await import('node:fs');console.log(JSON.stringify(measureSlopeDerivative(JSON.parse(readFileSync(new URL('./2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json',import.meta.url),'utf8')))));}}
