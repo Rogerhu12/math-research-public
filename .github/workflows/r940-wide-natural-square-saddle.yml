@@ -1,0 +1,40 @@
+name: R940 wide characteristic square on the smaller saddle
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940-wide-natural-square-saddle.request'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  develop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Recover fixed physical sources
+        run: |
+          curl --fail --silent --show-error --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/0c96214b67e9aca44e8f9384582a339be505a9f5/topics/visible-flex-new-mechanism/scripts/r940_evolve_the_wide_natural_square_of_the_smaller_saddle_with_four_independent_nonanalytic_axis_traces.cpp' -o wide.cpp
+          test "$(git hash-object wide.cpp)" = d6267811770c027e19bb59f0d20d719c6bf293f8
+          curl --fail --silent --show-error --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/0c96214b67e9aca44e8f9384582a339be505a9f5/topics/visible-flex-new-mechanism/scripts/r940_develop_true_wide_characteristic_saddle_disks_preserving_the_four_actual_endpoint_marks.py' -o develop.py
+          test "$(git hash-object develop.py)" = 554019659707709fa5ff9374718c3f54a05d1c3e
+          curl --fail --silent --show-error --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/0c96214b67e9aca44e8f9384582a339be505a9f5/topics/visible-flex-new-mechanism/scripts/r940_develop_all_four_characteristic_quadrants_of_a_complete_new_radial_metric_and_export_its_changed_saddle_rim.py' -o previous_development.py
+          test "$(git hash-object previous_development.py)" = c6b876da274ab32de6031aee1d34be6061be481c
+          curl --fail --silent --show-error --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/c63c2015e481b2aeb0e6576d62209d04d6016275/topics/visible-flex-new-mechanism/scripts/r940-wide-natural-square-three-independent-strengths-on-the-smaller-saddle.json' -o input.json
+          test "$(git hash-object input.json)" = 933118c0d113cadf7e8c381554aed72f785a7757
+      - name: Install numerical runtime
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy scipy
+          g++ -O3 -std=c++17 -Wall -Wextra wide.cpp -o wide_goursat
+          python -m py_compile develop.py previous_development.py
+      - name: Four signed characteristic quadrants and true physical jets
+        run: |
+          OPENBLAS_NUM_THREADS=1 python -u develop.py input.json wide-fields
+      - name: Preserve responses and complete fixed-input fields
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: wide-square-smaller-saddle-physical-fields
+          path: |
+            wide-fields/
+            input.json
+          retention-days: 7
