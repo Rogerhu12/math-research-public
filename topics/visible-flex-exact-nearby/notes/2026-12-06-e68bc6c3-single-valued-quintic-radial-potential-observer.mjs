@@ -109,9 +109,9 @@ export function makeScalarPotentialObserver(K,seed,options={}) {
    const row=f.rows[j],Xtau=[row[0][1],row[1][1],row[2][1]+sh],VV=[row[6][0],row[7][0],row[8][0]],E=Xtau.reduce((s,x)=>s+x*x,0)/(w*w)-1,G=Xtau.reduce((s,x,l)=>s+x*VV[l],0)/w;
    maxMetric=Math.max(maxMetric,Math.abs(E),Math.abs(G));out.push({theta:j*L/ng,W,Bss:bs,Bst:bm,Btt:bc,F,N:Nres,E,G});
   }
-  return {i,t,w,u,k,mean,dmean,ddmean,height,center,maxF,maxN,minW,minC,maxMetric,periodJets:f.period.map((x,j)=>j?x:x-Math.cos(L)),fields:out,positions};
+  return {i,t,w,u,k,mean,dmean,ddmean,height,center,maxF,maxN,minW,minC,maxMetric,periodJets:f.period.map((x,j)=>j?x:x-Math.cos(L)),fields:out,positions,constant:base,spectralJets:{v:Array.from(da.cf),vt:Array.from(dm.cf),vtt:Array.from(dct(vtt))}};
  }
- return {panels:N,mode,angles:ng,advanceAxis,setCenter,observeCell,
+ return {panels:N,mode,angles:ng,advanceAxis,setCenter,observeCell,radialGrid:()=>({lengths:Array.from(lengths),nodes:nodeR.map(({w,u,k,dt})=>({w,u,k,dt}))}),
   metadata:()=>({axisEnd:axis.at(-1),axisCount:axis.length,center,minMeanDerivative,maxMeanDerivative,maxPeriod,quintic:true,polarCapsCertified:false})};
 }
 
@@ -123,7 +123,7 @@ if(process.argv[1]&&new URL(import.meta.url).pathname===process.argv[1]){
  const obs=makeScalarPotentialObserver(K,seed,{angles:+(process.argv[3]||48)});
  while(obs.advanceAxis()){}
  obs.setCenter();
- const cells=[];for(let i=0;i<obs.panels;i++){const r=obs.observeCell(i);const {fields,positions,...short}=r;cells.push(short);}
+ const cells=[];for(let i=0;i<obs.panels;i++){const r=obs.observeCell(i);const {fields,positions,spectralJets,...short}=r;cells.push(short);}
  const out={seed:file.toString(),metadata:obs.metadata(),cells};
  const target=process.argv[4];if(target)writeFileSync(target,JSON.stringify(out)+'\n');
  process.stdout.write(JSON.stringify({metadata:out.metadata,cells:cells.length,maxF:Math.max(...cells.map(x=>x.maxF)),maxN:Math.max(...cells.map(x=>x.maxN)),minW:Math.min(...cells.map(x=>x.minW)),maxMetric:Math.max(...cells.map(x=>x.maxMetric))})+'\n');
