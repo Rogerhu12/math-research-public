@@ -734,3 +734,8 @@ root全文读be7ff33c，global最后全文独审通过。逐查YV余模support�
 ### 2026-12-06 03:28:57 UTC — R102 补充：完整 norm-chirp 的有限平坦 Cartier 公式
 
 全文核 monogenic dualizing trace 和 reduction commute、Weil pairing 在整个 finite-flat scheme 上的使用、q_j 对 Frobenius 的 inverse 符号和严格 p^{2j−1} leading order。完整 tame mask 不偷换一个 axis，单 lift 与两 orientation 的等同均原样保留；尚不把有限旧源当成 Frobenius 有限型的数值。 终端当前失联，依根README第17条仅用小文本API补交，未把API读当作actual pull。此前已发布：3dd00bd417163256863ac8159904fa5bc4dfc867。主目标仍未证明，接续实际原非消失。
+
+
+### 2026-12-06 03:29:17 UTC — R102 补充：五个真实旧系数位置与三张固定旧微分
+
+根代理读全稿与新增单极 primitive 部分，核 B_p 的 p-integral antiderivative、两 half-period 零阶、单一 p-pole 和 full cyclic orbit 去常数。逐个 i-character 排除额外极点，a=2 的 holomorphic 项在确切 j=3 分支才出现并被 Cartier 杀掉。固定 source 与随 p 坐标的界限明确；近先母R1082链接保留。 终端当前失联，依根README第17条仅用小文本API补交，未把API读当作actual pull。此前已发布：a96f82a25f56ecfa31243b253774bde3779773f0。主目标仍未证明，接续实际原非消失。

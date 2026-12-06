@@ -36,3 +36,8 @@ R86–94 的完整原 Mellin 与 usual 比较保留所有 Sha 余商。R101 已�
 ### R102 补充：完整 norm-chirp 的有限平坦 Cartier 公式对缺口的影响
 
 完整 C⁴ Cartier trace 已付，N=2F² 使两行使用同一 quadratic mask；原旧形式固定、核和抽取位置随 p 变化。 这一步闭合了所述精确接口，没有闭合上述无限量词。
+
+
+### R102 补充：五个真实旧系数位置与三张固定旧微分对缺口的影响
+
+真 plus 读数仅用五个旧 Hasse 位置，固定 Honda 三角式及三张旧 differential 的 reduction 已付；共同 h 的剩余项继续研究，不能自由置零。 这一步闭合了所述精确接口，没有闭合上述无限量词。

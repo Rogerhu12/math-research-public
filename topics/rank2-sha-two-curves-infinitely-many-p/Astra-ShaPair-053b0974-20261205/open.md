@@ -34,3 +34,8 @@
 ### R102 补充：完整 norm-chirp 的有限平坦 Cartier 公式之后
 
 完整 C⁴ Cartier trace 已付，N=2F² 使两行使用同一 quadratic mask；原旧形式固定、核和抽取位置随 p 变化。 完整结果见[R102 补充：完整 norm-chirp 的有限平坦 Cartier 公式](results/R102-supplement-the-height-two-cartier-trace-of-the-complete-norm-chirp.md)。
+
+
+### R102 补充：五个真实旧系数位置与三张固定旧微分之后
+
+真 plus 读数仅用五个旧 Hasse 位置，固定 Honda 三角式及三张旧 differential 的 reduction 已付；共同 h 的剩余项继续研究，不能自由置零。 完整结果见[R102 补充：五个真实旧系数位置与三张固定旧微分](results/R102-supplement-six-old-hasse-coefficients-and-three-fixed-old-differentials.md)。

@@ -545,3 +545,10 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 已证明的中间结果；完整证明：[R102-supplement-the-height-two-cartier-trace-of-the-complete-norm-chirp.md](results/R102-supplement-the-height-two-cartier-trace-of-the-complete-norm-chirp.md)。
 
 在原 [p³] 的 integral dualizing trace 中直接除 p³，special fibre [p³]=−Fr⁶ 的符号、old CRT、旧核和 D^{p−1}q 的四个负号精确相消。Weil 双对偶给 Dlogq_j 的 primitive 首阶 p^{2j−1}，系数满足 c^p=−c，故 D^{p−1}q_j^b=−q_j^b t^{(p−1)p^{2j−1}}。theta commutator 的 Frobenius pullback 把真全迹降为 [t^{p⁴−1}]q₂^(p),±·Ξ_d/dt；Ξ_d 是 fixed old logarithmic differential 的 Cartier 像。N_d=2F_d² 使两原行的 B′=−(2a)⁻¹ 完全相同；真 J₁² mask 首项−W^{(p−1)(p−2)}，tame 线性坐标只需 0≤j≤2p+1 的旧 Hasse 系数。这个 finite-flat 改写尚未给 weighted sum 非零。
+
+
+### R102 补充：五个真实旧系数位置与三张固定旧微分
+
+已证明的中间结果；完整证明：[R102-supplement-six-old-hasse-coefficients-and-three-fixed-old-differentials.md](results/R102-supplement-six-old-hasse-coefficients-and-three-fixed-old-differentials.md)。
+
+共用 tame 坐标和 dy=ω 下的真 pairing 方程把 mask 所需位置精确缩成 j=1,2,3,p+1,p+2,2p+1；C_abs²J_d=J_d 与 L(E_d,1)=0 使 F_{d,1}=0。全部共同权给完整公式而非任意 test。Honda −p 坐标的固定 char0 Taylor 展开给整有限三角式，整性属于全和。A_p=B_p(x)/(2Y^p) 满足 dA_p=ω、仅在(0,0)有p阶极；完整加法与旧 division functions 把内层 Cartier 降为三张固定 J_{d,a}, a≤2，唯一候选 holomorphic correction 被下一次 Cartier 杀掉。仍保共同 y−A_p=h^p 以及最后一层 Cartier；没有声称跨 p 固定秩 recurrence、原行 determinant 非零或 principal unit。
