@@ -34,10 +34,11 @@ def known_breaks(world, i):
 
 
 def field(world, i, x, angles):
-    out = []
+    out, jets = [], []
     for first in range(0, len(x), 14):
         xx, uu = np.meshgrid(x[first:first+14], angles, indexing='ij')
         jet = world.local(i, xx.ravel(), uu.ravel())
+        jets.append(jet.reshape(len(xx),len(angles),6,3))
         p, v = jet[:,1], jet[:,2]
         area = np.linalg.norm(np.cross(p, v), axis=1)
         if not np.all(np.isfinite(area)) or np.min(area) <= 0:
@@ -46,7 +47,7 @@ def field(world, i, x, angles):
                              -(p*v).sum(axis=1)/area,
                              (p*p).sum(axis=1)/area), axis=-1)
                    .reshape(len(xx),len(angles),3))
-    return np.concatenate(out, axis=0)
+    return np.concatenate(out, axis=0),np.concatenate(jets,axis=0)
 
 
 def mesh(world, i, subdivisions):
@@ -83,7 +84,7 @@ def local_form(x, weights, left, right, angular_basis, angular_derivative, cond,
     return blocks, cross, (w*guu).sum()
 
 
-def collect(world, n, subdivisions, nang, order, phase):
+def collect(world, n, subdivisions, nang, order, phase, out, tag):
     angles = 2*np.pi*(np.arange(nang)+phase)/nang
     basis, angular_derivative = modes(angles,n)
     nodes, weights = leggauss(order)
@@ -105,7 +106,12 @@ def collect(world, n, subdivisions, nang, order, phase):
             half = np.diff(chunks)/2
             requests.append(((mid[:,None]+half[:,None]*nodes).ravel(),
                              (half[:,None]*weights).ravel()))
-        cond = field(world,i,np.concatenate([q[0] for q in requests]),angles)
+        xq=np.concatenate([q[0] for q in requests]); wq=np.concatenate([q[1] for q in requests])
+        cond,jets=field(world,i,xq,angles)
+        np.savez_compressed(out/(tag+'-actual-piece-'+str(i)+'.npz'),x=xq,angle=angles,
+                            weights=wq,cell_grid=grid,nodes_per_cell=[len(q[0]) for q in requests],
+                            conductivity=cond,jets=jets)
+        del jets
         offset = 0
         for a,b,(x,w) in zip(grid[:-1],grid[1:],requests):
             v = cond[offset:offset+len(x)]
@@ -169,7 +175,7 @@ def rotation(n, t):
 
 
 def run(world,out,tag,n,radial,angles,order,shift):
-    Q, cross, cc, locations, audit = collect(world,n,radial,angles,order,shift)
+    Q, cross, cc, locations, audit = collect(world,n,radial,angles,order,shift,out,tag)
     high,low,pr,du,ep,ed = dirichlet_pair(Q,cross,cc,n)
     tested = []
     for t in np.linspace(0,np.pi/2,17):
