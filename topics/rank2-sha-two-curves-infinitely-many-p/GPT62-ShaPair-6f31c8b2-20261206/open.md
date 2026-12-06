@@ -1,0 +1,4 @@
+# 剩余命题
+第一目标：无穷研究p的原usual主部有限；第二目标：同一曲线几乎所有p主部零并处置例外。均未完成。
+
+R1已付实际固定M的全深Galois像、跨p独立和含奇异Cartan的几何cofactor分布。实际原Brandt角一阶矩的mixed centre响应仍缺；须保原标签和Fitting接口。有限数证、metabelian错误的抽象容许、几何非power均不是原非power。
