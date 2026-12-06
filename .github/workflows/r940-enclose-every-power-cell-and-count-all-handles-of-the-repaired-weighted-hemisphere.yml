@@ -1,0 +1,47 @@
+name: Certify the full repaired spherical skin from one unchanged array of actual weighted sites
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-enclose-every-power-cell-and-count-all-handles-of-the-repaired-weighted-hemisphere.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: active-spherical-skin-weighted-true-initial-radii-1
+          run-id: 47670368951
+          github-token: ${{ github.token }}
+          path: data
+      - name: Evaluate all dimensions of the exact weighted regular triangulation
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libcgal-dev libgmp-dev libmpfr-dev
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/b8aa31ec95202130ea4befa1ea61b15785ff7cd0/topics/visible-flex-new-mechanism/scripts/r940_certify_the_whole_weighted_skin_level_and_its_topology_on_every_exact_regular_cell_of_a_true_initial_center_set.cpp" -o exact.cpp
+          test "$(git hash-object exact.cpp)" = "d88780b134983e722b34ea99e9ea037c36469635"
+          clang++ -std=c++17 -O1 -DCGAL_USE_GMPXX=1 exact.cpp -lgmpxx -lgmp -lmpfr -o exact
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy
+          mkdir -p output
+          python - <<'PY'
+          import numpy as np
+          p=np.load('data/whole-weighted-closed-skin-2.npz')
+          a=np.column_stack((p['true_centers'],p['weights'])).astype('<f8')
+          assert np.isfinite(a).all() and np.all(a[:,3]>0)
+          a.tofile('sites.bin')
+          PY
+          ./exact sites.bin output/all-mixed-spatial-cells.json
+          cat output/all-mixed-spatial-cells.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: whole-exact-weighted-spherical-skin-radius-and-topology
+          path: output
+          retention-days: 45
