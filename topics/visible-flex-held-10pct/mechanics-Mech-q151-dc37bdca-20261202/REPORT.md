@@ -608,7 +608,7 @@ M9的30°、45°、90°折点两侧均已实测。90° M11也已测得，减薄1
 
 ![冻结17个临界中心的原生与源积分空间序列](results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/free_fold_original_and_source_ring_resolution_4f20805d.png)
 
-**H150其余四种厚度。** 原五角各25点均接至双源零端。.1 mm、0°与45°的13个新定幅场中，三能三峰的两源比较78/78过，相邻位移空间35/78过；0°末两控与45°零端六项均过。30°半幅谷两个邻点在3009→3045坐标的六主量12/12过。.2 mm零角最后两控的16个非零工程量均过；30°第11控制只余中面峰差5.596%，第13控制非零项全过。[各控制的原值与误差](notes/held_and_free_shell_measurement_tables_4f20805d.md#定幅端点及半幅窗)
+**H150其余四种厚度。** 原五角各25点均接至双源零端。.1 mm、0°与45°的13个新定幅场中，三能三峰的两源比较78/78过，相邻位移空间35/78过；0°末两控与45°零端六项均过。30°半幅谷两个邻点在3009→3045坐标的六主量12/12过。.2 mm零角最后两控的16个非零工程量均过。30°满幅场的三能、三面峰均过，共轭相位反力和扭矩的空间差各2.899%。第11控制只余中面峰差5.596%，第13控制非零项全过。[各控制的原值与误差](notes/held_and_free_shell_measurement_tables_4f20805d.md#定幅端点及半幅窗)
 
 ![H150、0.1 mm五个方位从满幅至零幅的总能、膜能和弯能](results/runs/47335548487/extension-1-H150-h010-draw-five-joined-125-control-energy-paths/output/H150_h010_L2_125_actual_zero_connections_4f20805d.png)
 
