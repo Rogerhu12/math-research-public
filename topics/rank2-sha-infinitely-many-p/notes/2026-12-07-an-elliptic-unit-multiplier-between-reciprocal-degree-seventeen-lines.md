@@ -81,3 +81,28 @@ They sum to the original elliptic-unit multiplier \(J\) and satisfy \(M_5P_v=v\g
 In particular on the line with original eigenvalue \(\rho\), \(P_1\) has nonzero image on the line with target eigenvalue \(\gamma^2/\rho\). Dividing both eigenvalues by \(\gamma\) identifies the two angles as reciprocals. The two other \(P_v\)'s have nonzero images on their own two lines for each of the three choices of \(\rho\). This detects both the desired and the extraneous character components of the actual multiplier (1). For example on the unscaled \(B=1\) vector \(U=(-8,1,0)^t\) of \(H_0\), one obtains \(P_1 U=(-20/9,2/9,-101/36)^t\) in \(H_5\).
 
 Equation (2) concerns the unit-restricted negative Mellin transform of \(K\) itself. Equation (3) and the projections concern its action by multiplication of theta functions. Under the Amice transform this multiplication convolves additively. Evaluating the Mellin transform of \(P_1F\) requires the actual weights of those pull–traces and their mixed additive kernel. Neither the reciprocal unramified angles at 13, which resolve this finite block, nor invertibility of the projected multiplier supplies an identity of the original ordinary branches at weights \(s\) and \(-1-s\). Such an identity, with the change of ordinary place and its Euler and period factors traced, is still missing for the original derivative.
+
+## 4. The true reverse multiplier and the center of the two-step comparison
+
+The reverse of (1) has a particularly simple regularization:
+\[
+              K^{-1}=\frac{xy}{6B}=-\frac{D^4\zeta}{144B},
+ \qquad a^5 K^{-1}(az)-K^{-1}(z)=-\frac{D^4D_a}{144B}.
+\]
+Here \(D^3x=24xy\). Consequently the entire Mellin transform of the smoothed reverse kernel with test \(x^{-5}(1+Z)^{\ell(x)}\) is \(-N_a(Z)/(144B\Omega^4)\). This computes the negative-weight transform of the reverse factor itself. In a product with \(H_5\), the leading pole of order five is canceled by the zeros of its argument vector.
+
+For the reverse multiplier \(J^{-1}\), corresponding to multiplication by \(xy\), set
+\[
+ Q_v=\tfrac13\{J^{-1}+v^{-1}\gamma^{-2}M_0J^{-1}M_5
+                          +v^{-2}\gamma^{-4}M_0^2J^{-1}M_5^2\}.
+\]
+The matched degree-17 loop \(L_v=Q_vP_v\) commutes with \(M_0\). Also \(\sum_v L_v=I\): expand \(J^{-1}J=(\sum_vQ_v)(\sum_wP_w)\) and average under conjugation by \(M_0\); \(Q_vP_w\) has conjugation eigenvalue \(v/w\). Using (3) and the cited matrix \(M_0\) gives
+\[
+ Q_1=\frac1{1296}
+ \begin{pmatrix}-16&8512&-14848\\16600&-2416&-5504\\11&88&272\end{pmatrix},
+ \quad \det Q_1=-757/27,\qquad
+ L_1(-8,1,0)^t=(908,-458,-16)^t/27.
+\]
+Thus the original \(B=1\) unit mass of \(U\) is zero and that of \(L_1 U\) is \(16(1-1/\bar\pi)/27\) on the core ray. At \(B=17\) in the original normalization both vectors have the additional common scale \(1/17\). The correctly paired *finite* two-step multiplier changes this measured central value. In particular it cannot identify the two original Mellin branches by a scalar unit regular at the center.
+
+There is a uniqueness statement about a weight-independent normalization. If a linear \(H\) commuting with \(M_0\) satisfies \((HL_1 F)(O)=F(O)\) for every \(F\in H_0\), then \(H=L_1^{-1}\). Indeed the eigenvalues are distinct and each eigenline has nonzero evaluation at \(O\), as verified on the three projections of \(V\) in the degree-17 core note. Hence \(HL_1\) acts as one on each line. This puts any further information needed for the derivative in a one-step mixed transform or in the actual variation of the ordinary comparison with weight.
