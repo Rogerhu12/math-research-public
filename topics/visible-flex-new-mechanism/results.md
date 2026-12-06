@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [A complete saddle disk and a macroscopic oblique lower sphere protect a large material motion](results/R940-a-single-complete-Enneper-disk-and-a-broad-obliquely-truncated-lower-sphere-have-a-common-thick-waist-window-and-a-large-marked-phase-motion.md). Their entire sets of prescribed interior balls fit below diameter 4.38, each hard component admits the target .45 tube, all cross orders pass at every phase, and one radial-metric bridge remains. [Two moving saddles and their principal-direction test](results/R940-two-regular-Enneper-polar-disks-convert-a-relative-phase-change-into-unmarked-motion-and-a-four-point-rigid-invariant-displacement.md).
+
 - [A smaller tilted one-wave minimal annulus has a complete radius-1.1 normal strip](results/R940-near-pair-normal-ball-certificates-on-one-sided-radial-minimal-annuli-only-use-curvature-up-to-the-actual-outer-cut.md). The actual m2/k1, R0=2, q=.01..20 piece has full near/far normal-ball bounds and substantial curvature room; closed placement and bridges remain to be paid.
 
 - [The centered shell excludes a whole neighborhood of the former minimal pose](results/R940-removing-the-remote-support-still-leaves-a-whole-neighborhood-of-the-original-five-wave-placement-incompatible-with-a-closed-unit-scale-tube.md). Both possible global normal orientations conflict with true opposite-side balls. Forty changed-hardware tests and 26 further held placements document which actual designs still fail.
