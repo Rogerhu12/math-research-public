@@ -1,0 +1,27 @@
+name: Verify both exact Hessian extrema of a compact spindle deformation
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/registered-exact-extrema-of-the-compact-quadratic-gradient-on-a-spatial-ball.yml', 'topics/visible-flex-new-mechanism/scripts/r940_certify_the_two_attained_hessian_extrema_of_the_compact_quadratic_normal_displacement_on_every_euclidean_ball.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_two_attained_hessian_extrema_of_the_compact_quadratic_normal_displacement_on_every_euclidean_ball.py
+      - name: Verify the retained rational polynomial controls
+        env:
+          SCIENTIFIC_SOURCE: topics/visible-flex-new-mechanism/scripts/r940_certify_the_two_attained_hessian_extrema_of_the_compact_quadratic_normal_displacement_on_every_euclidean_ball.py
+        run: |
+          test "$(git hash-object "$SCIENTIFIC_SOURCE")" = "1b8e5ec7da8c8e313feebf653363e25d86d6cbc9"
+          python3 "$SCIENTIFIC_SOURCE"
