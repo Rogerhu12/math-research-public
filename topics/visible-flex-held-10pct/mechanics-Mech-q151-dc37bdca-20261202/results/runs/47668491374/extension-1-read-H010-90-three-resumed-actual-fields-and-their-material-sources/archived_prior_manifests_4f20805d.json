@@ -1,0 +1,8 @@
+{
+  "source_commit": "2fdcf1c74e79abf3585df44f899a19a297417dc7",
+  "retained_current_manifest": "results/runs/47668491374/extension-1-read-H010-90-three-resumed-actual-fields-and-their-material-sources/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2673,
+  "tracked_directory_before_bytes": 199600707,
+  "registry_sha256": "c2cbeb858688dc057589fd6be77c290e993a140e0273d67e32d0e3849c9ed871"
+}
