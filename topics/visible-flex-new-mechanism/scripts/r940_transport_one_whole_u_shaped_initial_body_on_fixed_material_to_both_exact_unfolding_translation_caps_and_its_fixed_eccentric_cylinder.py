@@ -85,7 +85,9 @@ def run(path,mode,out):
             cylinder_position=float(norm(Yq-Q).max()),cylinder_derivative=float(abs(Mq-np.eye(3)).max()),
             area_ratio=float(areas(Y,T).sum()/ar0.sum()),real_marked_identity_upper=float(norm(Y-X).max()),
             worst_initial=X[np.argmax(err)].tolist(),worst_terminal=Y[np.argmax(err)].tolist())
-        np.savez_compressed(out/f'complete-registered-{j:02}.npz',X=Y,G=G,normal=np.linalg.solve(M.transpose(0,2,1),N[...,None])[...,0],
+        pushed_normal=np.linalg.solve(M.transpose(0,2,1),N[...,None])[...,0]
+        pushed_normal/=norm(pushed_normal)[:,None]
+        np.savez_compressed(out/f'complete-registered-{j:02}.npz',X=Y,G=G,normal=pushed_normal,
                             eigen=eig,ambient_jac=det,hard_upper=body.cartesian(x,y,lam)[0][:,0])
         receipts.append(receipt)
     np.savez_compressed(out/'original-material-connectivity.npz',X=X,N=N,F=F,faces=T,hard_x=x,hard_y=y)
