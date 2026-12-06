@@ -1,0 +1,32 @@
+name: R940 explicit closed spheres retaining the complete negative-curvature belt
+on:
+  push:
+    paths: ['.github/workflows/r940-close-the-five-stored-negative-curvature-belts-with-explicit-smooth-transverse-roofs.yml']
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: five-complete-nonplanar-negative-curvature-belts
+          path: original
+          github-token: ${{ github.token }}
+          run-id: 47682881004
+      - name: Read the saved six jets, develop the new return, and evaluate the entire smooth high cap
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/99eb26b836a1e8e1acc2026953bf70de6a66d34d/topics/visible-flex-new-mechanism/scripts/r940_transport_two_opposed_stadium_axes_through_an_entire_isometric_constant_negative_curvature_belt_in_all_phases.py' -o belt.py
+          test "$(git hash-object belt.py)" = bd8c05633dfba6d46899bd656c6bb3448e8f753a
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/6318308e473fc9724d81084624c9028d2806600d/topics/visible-flex-new-mechanism/scripts/r940_close_the_existing_constant_negative_curvature_belts_with_a_smooth_transverse_cylindrical_cap_and_a_controlled_radial_return.py' -o finish.py
+          test "$(git hash-object finish.py)" = 99bd17067e22087e4f8b7acc05d6142d259e991e
+          python -m pip install --only-binary=:all: numpy scipy python-flint
+          OPENBLAS_NUM_THREADS=1 python finish.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: five-complete-smooth-transverse-roof-spheres
+          path: new/
+          retention-days: 28
