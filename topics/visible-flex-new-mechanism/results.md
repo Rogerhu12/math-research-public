@@ -1,5 +1,9 @@
 # results：最近结论与完整历史索引
 
+- [One complete flexing flat annulus already carries all four macroscopic marks](results/R940-four-macroscopic-marks-lie-on-one-exactly-isometric-closed-bending-annulus-with-a-whole-thick-rounded-sphere-as-geometric-reference.md). Run 47681219456 preserves the full initial ring and bounds the milder return by 12.094624 at every phase. The [transverse cap](results/R940-a-complete-transverse-cylindrical-cap-lengthens-the-shortest-route-between-opposite-material-marks-and-carries-eight-true-common-metric-patches.md) gives a true initial crossing above 12.9816. Parallel material latitudes cannot cap the flex, and the common metrics on two nonplanar disks remain open.
+
+- [A conjugate leaf whose transverse Peterson parameter vanishes has planar development at its spectral endpoint](results/R940-a-closed-regular-conjugate-material-line-in-a-Peterson-family-must-have-a-closed-intrinsic-planar-development.md). The periodic position and frame impose an intrinsic turning test on the complete leaf.
+
 - [An exact full-profile curved return and the obstruction to all-coordinate translation tilings](results/R940-a-curved-generating-edge-locks-the-axis-of-a-finite-translation-grid-and-a-profile-affine-strip-transports-the-whole-changing-edge.md). Controlled all-phase angular transport, a genuine moving reflection plane and all hard unit-ball comparisons, run 47673684783.
 
 - [A thick finitely bending disk with a complete flat rim and four planar open interfaces](results/R940-a-finitely-bending-thick-translation-disk-has-a-complete-flat-outer-annulus-and-four-moving-planar-open-seats.md). Directed run 47670734389 supplies every hard comparison and eight full six-jet fields; [positive central donor and classical source](results/R940-one-complete-positive-curvature-metric-disk-unfolds-by-a-large-finite-amount-without-material-relabeling-and-fits-a-true-reflected-hard-window.md).
