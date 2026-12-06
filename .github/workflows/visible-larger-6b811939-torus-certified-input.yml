@@ -1,0 +1,53 @@
+name: Larger certified full-meridian torus input
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-torus-certified-input.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/torus_reach_interval.cpp'
+      - 'topics/visible-flex-larger-amplitude/computations/torus_jacobi_interval.cpp'
+      - 'topics/visible-flex-larger-amplitude/computations/selected_torus_meridian.py'
+permissions:
+  contents: read
+jobs:
+  certify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Runtime
+        run: python -m pip install numpy==2.3.5 scipy==1.17.0
+      - name: Exact selected input and both continuous interval checks
+        working-directory: topics/visible-flex-larger-amplitude
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p runtime
+          test "$(git hash-object computations/selected_torus_meridian.py)" = 44f354b2cd146b3acb377ffd5e6aa4ebf9d5370e
+          python -c 'import sys; sys.path.insert(0,"computations"); from selected_torus_meridian import parameters; v=parameters(); print(len(v)-1); print(*[format(x,".17g") for x in v])' > runtime/input.txt
+          g++ --version | tee runtime/compiler.log
+          g++ -std=c++17 -O3 -fno-fast-math -ffp-contract=off computations/torus_reach_interval.cpp -o runtime/reach
+          g++ -std=c++17 -O3 -fno-fast-math -ffp-contract=off computations/torus_jacobi_interval.cpp -o runtime/jacobi
+          runtime/reach 32768 2048 .430 < runtime/input.txt | tee runtime/reach.log
+          runtime/jacobi 3072 < runtime/input.txt | tee runtime/jacobi.log
+          sha256sum runtime/input.txt runtime/*.log > runtime/hashes.sha256
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-certified-torus-input
+          path: |
+            topics/visible-flex-larger-amplitude/runtime/input.txt
+            topics/visible-flex-larger-amplitude/runtime/*.log
+            topics/visible-flex-larger-amplitude/runtime/hashes.sha256
+          retention-days: 30
+          if-no-files-found: error
