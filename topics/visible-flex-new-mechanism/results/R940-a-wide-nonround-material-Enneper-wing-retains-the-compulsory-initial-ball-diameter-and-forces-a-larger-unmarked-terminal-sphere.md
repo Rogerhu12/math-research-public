@@ -94,3 +94,24 @@ follows since \(p^2q'^2(1-c^2)\le MS\), where \(b_{\min}^2=S(C-S/6)\). Therefore
 The lower-to-upper test uses the vertical projection estimate from the round-domain proof and the new height bound. It gives \(U\ge1.37985017654-r/2>2r\). Two unchanged lower labels compare in their unchanged hard geometry by the earlier argument.
 
 Run 47638793952 (job 146048143378, source `1c6718f4da6773989c571566e449473270754ac5`) saved 22495 passing old-to-new leaves and ten remaining boxes, along with the entire new-to-new cover (1197 tested, 599 passing leaves, zero remaining, exact volume one). Artifact 15983650035 is 115576 bytes, SHA256 `0af2eeca1e4250b5d5b25169bd3bf9ffe1d5893e09f75b1af57a66c0b88414cd`. The continuation 47639129240 (job 146049201825, source `530494b7e6263dcadd84852f6c06eb5178e5137c`) treated only the ten remaining old-to-new boxes. Its 81542 tested boxes and 40776 additional passing leaves cover the exact remaining fraction \(105363/262144\), with zero undecided. The previous \(156781/262144\) fraction remains untouched. Artifact 15982993055 is 182450 bytes, SHA256 `63813aadc257758414c5a66eb8d7444e05d103c31ccb093b7c888a23ef30d13f`. These results concern all endpoint tangent-extension tests of the stated form.
+
+## Larger invariant marked motion from the existing plateau
+
+The same shifted wing increases the marked displacement at the quarter turn to **strictly more than \(1.501\)** under the full group \(O(3)\) and arbitrary translations. This uses the actual wing and the fixed lower section. No additional point, angular sector, or physical continuation is required.
+
+Put \(A=q^2,\ x=q-q^3/3,\ T=H+r_s+e,\ L=\ell+r_s\), with the parameters in the first paragraph. The existing plateau point \(p=7/5,\ u=-.984\) has initial height \(H-B\), terminal height \(H+B\) and the same horizontal vector at both times, of length \(W\), where
+\[
+ B=-p^2\cos(2u)>.75820,\qquad
+ W^2=p^2+p^6/9-(2p^4/3)\cos(4u)<2.143^2.
+\]
+For directed elementary bounds, the cosine polynomial through degree 20 with remainder \(|v|^{21}/21!\), evaluated at the finite decimals 1.968 and 3.936, gives respectively \(\cos(1.968)<-.386840\) and \(\cos(3.936)>-.700709\). These two rational comparisons imply the displayed bounds.
+
+Fix any rigid comparison, let \(E\) be its maximum material error, \(d=Q_{zz}\), and \(s=\sqrt{1-d^2}\). The four original upper axial labels and the true stationary section give the first two inequalities below, by the [two vertical-range estimates](R940-the-connected-normal-core-forces-a-horizontal-opening-of-at-least-two-rolling-radii-between-a-closed-lower-lid-and-a-genuine-upper-lobe.md). For \(T\) we used the smaller guaranteed lower-section separation \(H+r_s+e\). Compare the new wing to the original opposite upper pair whose initial height is \(H+A\). At least one member of that pair makes the horizontal projection term in the vertical-error difference nonnegative; the wing's adverse term is at most \(Ws\). The translation cancels. Consequently
+\[
+ \begin{split}
+ 2E&\ge2A(1+d)+xs,\\
+ 2E&\ge T(1-d)+A(1+d)+Ls,\\
+ 2E&\ge (A+B)(1+d)-Ws .
+ \end{split}
+\]
+Use the second line on \([-1,.7]\), the first on \([.7,.999981]\), and the third on \([.999981,1]\). The first two right sides are concave in \(d\) and the last is increasing on its stated interval. At the two nontrivial joins one has \(\sqrt{1-.7^2}>.7141\), \(.006164<\sqrt{1-.999981^2}<.006165\), \(A>.7495507,\ x>.64945,\ T=2.6522,\ L=1.5412\). Checking the endpoints gives \(2E>3.002\) in every range. Thus the material marks alone allow \(D_0\le 1.501/.3\). The upper pole's focal radius is \(1/2\), so the whole-curve tube and the construction of a common-metric bridge continue to determine how much of this budget is realizable.
