@@ -7,6 +7,7 @@ export function angularPhysics(P,angles=161,M=32){
  const cy=Float64Array.from({length:count},(_,j)=>Math.cos(j*y)),sy=Float64Array.from({length:count},(_,j)=>Math.sin(j*y)),cx=Float64Array.from({length:2*M+1},(_,j)=>Math.cos(j*x)/angles),sx=Float64Array.from({length:2*M+1},(_,j)=>Math.sin(j*x)/angles);const ch=Float64Array.from({length:hd},(_,j)=>Math.cos(j*x));return {cx,sx,cy,sy,J,JJ,theta:x/3,ch};});
  function sample(i,f){
  const tau=P.times[i]*(1-f)+P.times[i+1]*f,r=P.metric.at(tau),cf=P.trial.coefficients(i,f),chi=P.kw.cutoff(tau).chi,ff=Array.from({length:P.weakPhase?9:P.materialWeakColumns?7:6},()=>new Float64Array(2*M+1)),w2=r.w*r.w,[g,dU,dk]=r.dEta;
+ const physicalLoad=P.collectMaterialLoad?new Float64Array(M+1):null;
  const phase=P.weakPhase?.(tau-P.metric.southJoin),hh=P.kw.coefficients(tau).v,facKW=-2*P.kw.A/P.kw.reference*chi;for(const {cx,sx,cy,sy,J,JJ,theta,ch} of angles0){let H=0;for(let j=0;j<hd;j++)H+=hh[j]*ch[j];const zeta=facKW*Math.tanh(H-P.kw.center);
   let v=0,p=0,q=0,vy=0,vyy=0,py=0;for(let j=0;j<count;j++){const [b,c,d]=cf[j];v+=b*cy[j];p+=c*cy[j];q+=d*cy[j];vy-=j*b*sy[j];vyy-=j*j*b*cy[j];py-=j*c*sy[j];}
   const va=J*vy,vaa=J*J*vyy+JJ*vy,pa=J*py,W=2*v-(p*p+va*va)/w2,bss=(q-r.u*p)/w2-1,btt=(vaa+r.u*p)/w2-1,bst=(pa-r.u*va)/w2,k=r.k,K=k/w2,F=bss*btt-bst*bst-K*W,fac=W**(-1.5),V=2*k*fac+3*w2*F*fac/W;
@@ -22,9 +23,12 @@ export function angularPhysics(P,angles=161,M=32){
     +P.state.lambda*fst*(2*hg+.5*dWh/W);ar[7]=-hd/Math.sqrt(W);ar[8]=-fH;}
 
   }
+  if(physicalLoad)for(let j=0;j<=M;j++)physicalLoad[j]+=w2*fac*F*cx[j];
   for(let k=0;k<ff.length;k++){const h=ff[k],c=k===1?sx:cx,v=ar[k];for(let n=0;n<=2*M;n++)h[n]+=v*c[n];}
  }
- return ff.map(row=>Array.from(row));
+ const rows=ff.map(row=>Array.from(row));
+ if(physicalLoad)rows.materialLoad=physicalLoad;
+ return rows;
  }
  return sample;
 }

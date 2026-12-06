@@ -7,9 +7,9 @@ import {angularPhysics} from './2026-12-06-e68bc6c3-R487-low-schur-field.mjs';
 import {scalarPolarPort} from './2026-12-06-e68bc6c3-amplitude-full-threefold-scalar-polar-boundary.mjs';
 import {mobiusCosineMatrix} from './2026-12-06-e68bc6c3-mobius-scalar-boundary-wrapper.mjs';
 
-export function selectPhysicalDirections(packet,directory,{angles=160,capModes=14,m=7}={}){
+export function selectPhysicalDirections(packet,directory,{angles=160,capModes=14,m=7,collectMaterialLoad=false}={}){
  const runtime=packet.makeRuntime(),trial=runtime.makeTrial(),{state,times,kw}=runtime, e=m+1, width=2*m+1,
-  metric=runtime.K.mesh(state.gamma,state.cfg).metric,problem={state,times,kw,metric,trial,materialWeakColumns:true,weakPhase:logBumpJet},
+  metric=runtime.K.mesh(state.gamma,state.cfg).metric,problem={state,times,kw,metric,trial,materialWeakColumns:true,collectMaterialLoad,weakPhase:logBumpJet},
   sample=angularPhysics(problem,angles,m),anchor=times[state.anchor],T=times.at(-1),
   cuts=[...new Set([0,4.65,5.05,anchor,6,6.60,T])].sort((a,b)=>a-b),grid=[];
  for(let i=1;i<cuts.length;i++){
@@ -19,6 +19,7 @@ export function selectPhysicalDirections(packet,directory,{angles=160,capModes=1
  grid.push(T);
  if(grid.length!==19602)throw Error('different complete-material grid');
  const raw=new Float64Array((grid.length-1)*3*9*width);
+ const load=collectMaterialLoad?new Float64Array(grid.length*e):null;
  const nodes=[.5-.5/Math.sqrt(3),.5+.5/Math.sqrt(3)];
  const clock=[...new Set([...times,...grid])].sort((a,b)=>a-b);let i=0,k=0;
  for(let q=1;q<clock.length;q++){
@@ -26,6 +27,7 @@ export function selectPhysicalDirections(packet,directory,{angles=160,capModes=1
   const h=grid[k+1]-grid[k],ht=times[i+1]-times[i];
   for(const xi of nodes){
    const t=l+(r-l)*xi,f=sample(i,(t-times[i])/ht),x=(t-grid[k])/h,w=(r-l)/(2*h);
+   if(load){for(let j=0;j<e;j++){const z=(r-l)*f.materialLoad[j]/2;load[k*e+j]+=z*(1-x);load[(k+1)*e+j]+=z*x;}}
    for(let row=0;row<9;row++)for(let a=0;a<width;a++){
     const z=w*f[row][a],off=(k*3*9+row)*width+a;raw[off]+=z;raw[off+9*width]+=z*x;raw[off+18*width]+=z*x*x;
    }
@@ -39,6 +41,7 @@ export function selectPhysicalDirections(packet,directory,{angles=160,capModes=1
  });
  const bytes=Buffer.from(raw.buffer),hash=createHash('sha256').update(bytes).digest('hex');
  const header={state:packet.stateSha256,clock:packet.timesSha256,cache:packet.fileSha256,coefficientHash:hash,m,angles,capModes,grid,anchor:grid.indexOf(anchor),ports};
+ if(load){const b=Buffer.from(load.buffer);header.bodyLoadHash=createHash('sha256').update(b).digest('hex');writeFileSync(join(directory,'sampled-body-load.bin'),b);}
  writeFileSync(join(directory,'directional-head.bin'),bytes);writeFileSync(join(directory,'directional-head.json'),JSON.stringify(header));
  console.log('DIRECTIONAL_MATERIAL_INPUT '+JSON.stringify({state:header.state,clock:header.clock,cache:header.cache,coefficientHash:hash,panels:grid.length-1,angles,capModes,anchor,source:'selected direction design only'}));
 }
