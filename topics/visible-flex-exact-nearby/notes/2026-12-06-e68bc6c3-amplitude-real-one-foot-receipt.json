@@ -4,7 +4,7 @@
   "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
   "fileSha256": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb",
   "sourceArtifactId": "16005690625",
-  "seconds": 3345.889,
+  "seconds": 3655.079,
   "arithmeticTest": {
     "productError": 0.004844177801014337,
     "derivativeError": 0.0053549280221516365,
@@ -15,15 +15,15 @@
   "complete": false,
   "progress": {
     "stage": "real inward transport",
-    "parents": 1700,
+    "parents": 1850,
     "total": 3673,
-    "seconds": 3345.858,
-    "coverage": 0.43336392068832574,
-    "sum": 1.0538253574916199e-8,
+    "seconds": 3655.047,
+    "coverage": 0.45736690629955695,
+    "sum": 1.1641745006526906e-8,
     "peak": 1.0308179429332897e-7,
-    "above": 5290,
-    "cells": 6466,
-    "splits": 4766,
+    "above": 5890,
+    "cells": 7066,
+    "splits": 5216,
     "deepest": 3
   }
 }
