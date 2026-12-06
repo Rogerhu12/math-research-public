@@ -1,0 +1,56 @@
+{
+  "archive": {
+    "run_id": 47651965168,
+    "job_id": 146089868773,
+    "source_commit": "603c9f3ff4bf1eac5f236bd6e88425f391f771ba",
+    "archive_id": 15988649909,
+    "archive_name": "q151-extension-47651965168-1-a30-K81-M13-added-work-on-actual-M11-well-and-saddle",
+    "archive_bytes": 14363319,
+    "archive_sha256": "9ce342a57fdf89b9abb4437d16918954c3508d3f7a02f38b4c14f96f7b952c4a"
+  },
+  "producer_sha256": "18b58468eec439cff277baa51f86b8f2a215c1613430e200afd58359221ddcd7",
+  "sources": {
+    "manifest": {
+      "path": "results/runs/47651965168/extension-1-a30-K81-M13-added-work-on-actual-M11-well-and-saddle/run.json",
+      "ref": "9e9be090b09ee8bb891e0ae6c906f38e5f804dc3",
+      "bytes": 9476,
+      "sha256": "809f9898bbf62681714100f66e54feb3c04b3c7eea240444169e8ec20881172e"
+    },
+    "report": {
+      "path": "results/runs/47651965168/extension-1-a30-K81-M13-added-work-on-actual-M11-well-and-saddle/output/a30_K81_M13_added_work_at_the_actual_M11_well_and_saddle.json",
+      "ref": "9e9be090b09ee8bb891e0ae6c906f38e5f804dc3",
+      "bytes": 18699,
+      "sha256": "6021816312b609936ddf4b74d3d54f5c20f18a5a35d9096ee2a2f3bc281bd1d9"
+    },
+    "identity": {
+      "path": "results/runs/47651965168/extension-1-a30-K81-M13-added-work-on-actual-M11-well-and-saddle/output/identity.json",
+      "ref": "9e9be090b09ee8bb891e0ae6c906f38e5f804dc3",
+      "bytes": 173,
+      "sha256": "ee9fa1a88edbaaec68a56f5f6fa65d0bc256f959fe8e68f718be32b163585b64"
+    },
+    "request": {
+      "path": "parameters/fold_a30_K81_M13_new_material_work_at_the_measured_M11_well_and_saddle_4f20805d.json",
+      "ref": "603c9f3ff4bf1eac5f236bd6e88425f391f771ba",
+      "bytes": 2479,
+      "sha256": "3e9efc43e2a0b492c610291fee9f17e6614f65ec5e2a2164ffd957c803c13c07"
+    },
+    "original": {
+      "path": "results/source_receipts/a30_K81_M11_connected_well_saddle_and_signed_barrier_4f20805d.json",
+      "ref": "5490212f64bd70a8ee5b5b610d959c898dc26f7b",
+      "bytes": 29459,
+      "sha256": "b9a78b6d319a5687d6d89c232fa8150b855033ba639479b4eb5bc962c8d5dbeb"
+    },
+    "G3": {
+      "path": "results/runs/47651965168/extension-1-a30-K81-M13-added-work-on-actual-M11-well-and-saddle/output/points/M11_actual_endpoints/G3/states/blocks/two_M11_endpoints_actual_M12_M13_work/index.json",
+      "ref": "9e9be090b09ee8bb891e0ae6c906f38e5f804dc3",
+      "bytes": 1773,
+      "sha256": "eaef81071ff8d837d218d4d498f7b10724dfe459eca014d8466ce01df54d3923"
+    },
+    "G5": {
+      "path": "results/runs/47651965168/extension-1-a30-K81-M13-added-work-on-actual-M11-well-and-saddle/output/points/M11_actual_endpoints/G5/states/blocks/two_M11_endpoints_actual_M12_M13_work/index.json",
+      "ref": "9e9be090b09ee8bb891e0ae6c906f38e5f804dc3",
+      "bytes": 1773,
+      "sha256": "d7e995f8b92211801ce10ed37fbd6b3cb41e9a890a6971ee6d1e4e2ee8bc9a21"
+    }
+  }
+}
