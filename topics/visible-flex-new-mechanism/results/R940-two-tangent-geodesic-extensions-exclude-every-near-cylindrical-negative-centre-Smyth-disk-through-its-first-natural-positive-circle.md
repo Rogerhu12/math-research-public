@@ -42,3 +42,26 @@ At the strong antipodes extend outward using their true meridional tangents, eac
 For example \(.6900<\sin(2.38)<.6902\) and \(-.7240<\cos(2.38)<-.7236\) follow from the alternating sine and cosine series through orders 13 and 14. Hence the intrinsic distance between the original strong antipodes is bounded above by \(2l+\pi r<2.523\). After the material quarter turn these very marks form the weak antipodes and their chord exceeds \(2a-2e_X>4.731\). Even multiplication by \(\sqrt{(1+10^{-6})/(1-10^{-6})}\) leaves the intrinsic upper bound below \(2.524\).
 
 This excludes the full stated interval of pole values for a complete marked quarter turn through the natural sign change, with arbitrary \(h\), static lower body, genus and free attachment. In particular it excludes \(R=1,W=-.006,A=2.44,H=3.20,r=.63\), even though the disk by itself passes its ordinary two-sided balls and its two original antipodes pass the bare short-chord test. The argument uses a definite pair of original material marks. It leaves other pole values, non-quarter phases, and replacement of the disk before the stated material radius open.
+
+## The 43 additional negative centres
+
+A separate diagnostic integrated the **actual** meridians to their first zero for 43 further fixed pole values from \(-.015\) to \(-20\). At \(R=1\) let \(t_\pm\) denote the two signed meridian turning angles. The physical equations are
+\[
+ (t_+)'=\cosh(w/2),\quad (t_-)'=\sinh(w/2),\qquad
+ (x_\pm,z_\pm)'=e^{w/2}(\cos t_\pm,-\sin t_\pm).
+\]
+Integration starts at the regular pole. The two rigid orientations of the interior balls were both considered before claiming a lower bound on \(r_*\). At each radius the two antipodal centres have separation \(2|x_\pm+\sigma r_*\sin t_\pm|\), with one common \(\sigma=\pm1\). This gives four linear radius lower bounds at each radius for each \(\sigma\). The smallest of the two orientation maxima gives a necessary rolling radius. The pole gives \(r_*\le2/(1+e^{-W})\). We then continued the actual tangent directions in the shorter-chord frame, retaining the local Cauchy values and the complete radial fields.
+
+| \(W\) | Necessary radius lower reading | Pole upper reading | Other marked chord | Closed path upper reading, with 1 ppm allowance |
+|---:|---:|---:|---:|---:|
+| \(-.015\) | .596787 | .992500 | 4.787460 | 1.803833 |
+| \(-1\) | .317580 | .537883 | 2.955711 | .599929 |
+| \(-2\) | .121262 | .238406 | 1.170570 | .001123 |
+| \(-3\) | .048773 | .094852 | .273582 | .001330 |
+| \(-3.5\) | .058239 | .058624 | .498921 | .132837 |
+| \(-4\) | .063120 | .035972 | .234458 | .113612 |
+| \(-10\) | .027440 | .000091 | .003376 | .003373 |
+
+Every one of these 43 inputs hit a positive margin in the radius or the path test. The maximum change in the cut location was \(5.21\,10^{-12}\) between the two ODE solves. Different radial and tangent-step selection grids changed the strongest reported margin by at most .003394. These are finite numerical diagnostics. Only the near-cylinder interval proved above is excluded analytically here.
+
+Run **47631657010**, job **146025373618**. Source commit `e7f2712bdecc2b1d83e07c993da1370057653160`, blob `6140daf4f42df0ebc673f7a0a9dbfb69b6d1b104`. Parameter commit `deed87d5dbc71896818d0f2cabc03696aaaa1cb3`. All 86 independently integrated fields, their physical turns, positions, radial metrics, per-field SHA-256 and the two orientation tests are in artifact **15979149669**, 2,931,825 bytes, SHA-256 `fa18e1feb595e75903117cb9ce94bba8d8aa1d3ab0053fb6067d027dbafec70c`. The solve took 1.363 seconds. [Source](../scripts/r940_continue_two_true_smyth_meridians_to_the_initial_sign_change_and_test_the_intrinsic_shortcut_of_every_closed_completion.py) · [Parameters](../computations/r940-first-parabolic-circle-of-negative-pole-smyth-disks-and-two-sided-tangent-shortcuts-20261206.json)
