@@ -7379,6 +7379,14 @@
       "git_blob": "603f8d8c353d6189e6546681a7eeecc1d2f6cf48",
       "source_commit": "176135e7dd7810b1daf2a86ca33eae9dbfb10903",
       "producer_script": "read_H080_original_refined_angle_stop_and_H060_completed_polar_spectrum_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47600992866/extension-1-rules-refresh/run.json",
+      "bytes": 1561,
+      "sha256": "e759a38f5efa26fce2de0ef736678a7126f9a11930b1f8b1b70f4ba8faa554e5",
+      "git_blob": "35a65af3f2067fc097defab58a25f49de4618f31",
+      "source_commit": "0f69e8c5b8302621055b66bbf731d5ddb237b5d8",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     }
   ]
 }
