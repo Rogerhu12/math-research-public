@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [新薄下体与三类实际鞍盘的严格相位转移](results/R940-the-certified-thin-eccentric-lid-preserves-the-four-C2-saddle-disks-and-the-new-fixed-metric-goursat-disk-at-the-actual-shifted-height.md)。全Goursat盘在真实新高度仍保硬径 <4.99291043、六序余 >.04010332 及外内心高差 >.05019742。旧下体两行的整域证撤回。
+
 - [四处真实非解析袖口的两个指定幅度](results/R940-four-smooth-characteristic-perturbations-change-the-entire-saddle-disk-rim-data-on-four-arcs-at-both-prescribed-amplitudes.md)与[可直接求六迹的四张有限 C² 盘](results/R940-four-integrated-cartesian-saddle-disks-have-true-C2-outer-rims-and-a-certified-sub-ppm-metric-on-the-entire-hard-disk.md)。固定原度量的物理细盘已严格达到 .361400 ppm；旧下件至整物的尺寸及跨件转移以其独立有向证为前提。
 - [新径向曲率密度的完整 Goursat 环](results/R940-four-independent-characteristic-traces-give-a-complete-annulus-for-a-prescribed-new-radial-curvature-density-on-the-saddle-disk.md)。四条有号自由特征迹在同一个新负曲率度量上给出完整圆盘，跨抛物圆的必要不等式限制下一个桥段。
 
