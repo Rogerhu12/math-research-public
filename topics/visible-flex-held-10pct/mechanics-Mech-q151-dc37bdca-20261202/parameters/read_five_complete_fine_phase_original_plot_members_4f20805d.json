@@ -1,0 +1,101 @@
+{
+  "schema": "q151-five-original-fine-phase-plot-members-v1",
+  "plotter_sha256": "2f85b0105b087baeee3f7749a7307c7849a02d8557243effc60511a5b4a9162c",
+  "shells": [
+    {
+      "key": "H010",
+      "body": "H150",
+      "h_mm": 0.1,
+      "producer": {
+        "run_id": 47546457202,
+        "job_id": 145756078246,
+        "archive_id": 15950838890,
+        "archive_name": "q151-extension-47546457202-1-H010-own-2p5deg-history-from-natural-A-and-complete-step5-candidates",
+        "archive_bytes": 372259796,
+        "archive_sha256": "dbcfb692b8eae59630e76a3098fc494abaf0fb498de8955b9b44dba4f2acd4b7",
+        "source_commit": "53e5c95ba355985caaa9d2fdabb09c7e46a70b81",
+        "history_contract": "4d7dfcc722d7f854ab371ef44243bc85a6288fb4467af4a8883ff1d37e0e2f21"
+      },
+      "status_path": "results/runs/47594197931/extension-1-H010-H080-actual-fine-history-tables-from-completed-short-read/output/H010/actual_fine_history.json",
+      "status_sha256": "4226dc87a5ff79c703bd6b630fb013c51eb477ec49cbc8f9929eecd3eb21a721",
+      "csv_path": "results/runs/47594197931/extension-1-H010-H080-actual-fine-history-tables-from-completed-short-read/output/H010/original_phase_history.csv",
+      "csv_sha256": "c0e2ac3aa35e0b23d218e3f3def5a0ec314ac8e7d008291ae192469176a1d5f4"
+    },
+    {
+      "key": "H020",
+      "body": "H150",
+      "h_mm": 0.2,
+      "producer": {
+        "run_id": 47571135896,
+        "job_id": 145834018390,
+        "archive_id": 15963540848,
+        "archive_name": "q151-extension-47571135896-1-H020-own-real-phase-history-145-controls-from-original-complete-73",
+        "archive_bytes": 372531290,
+        "archive_sha256": "560906588e3c3273d752d00198e406eff3d3e9ac1fd981c6fff68e198bf38f59",
+        "source_commit": "bf3ae46435997eaf1b64cb89988b46279e819738",
+        "history_contract": "c5707f22a1e2eb2f07927de25d28639a681200e1221118aac8631bd576fadd16"
+      },
+      "status_path": "results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/H020/actual_fine_history.json",
+      "status_sha256": "ce896cd2606a06db1b4d3d54127cc43a4bfff26102afc645c97096f9bf982685",
+      "csv_path": "results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/H020/original_phase_history.csv",
+      "csv_sha256": "c4da974b91f4cf31f58232997485202623674514f4d18484076642129c1d2847"
+    },
+    {
+      "key": "H040",
+      "body": "H150",
+      "h_mm": 0.4,
+      "producer": {
+        "run_id": 47571135896,
+        "job_id": 145834018428,
+        "archive_id": 15960373966,
+        "archive_name": "q151-extension-47571135896-1-H040-own-real-phase-history-145-controls-from-original-complete-73",
+        "archive_bytes": 372253145,
+        "archive_sha256": "f8ef213d78c4c835129eda6cdc3921bc1a6ba0b58c5707b830921569bb678c61",
+        "source_commit": "bf3ae46435997eaf1b64cb89988b46279e819738",
+        "history_contract": "055b0ed3f815dddfb4c2a0dd4eb864a8bdf79bb9702f64f3fefa8cd7c4119267"
+      },
+      "status_path": "results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/H040/actual_fine_history.json",
+      "status_sha256": "5493894bdf89543bcb5490b17f5fbab9f8f8cd0482cf90eaf01eed124ef1e6e4",
+      "csv_path": "results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/H040/original_phase_history.csv",
+      "csv_sha256": "f0480ac76756ea5bcf6f9ce1ebab2a4d1ba4c7f4ce4d90cb710eb22e88f5af87"
+    },
+    {
+      "key": "H080",
+      "body": "H150",
+      "h_mm": 0.8,
+      "producer": {
+        "run_id": 47544353611,
+        "job_id": 145749536690,
+        "archive_id": 15951937194,
+        "archive_name": "q151-extension-47544353611-1-H080-own-2p5deg-history-from-natural-A-and-complete-step5-candidates",
+        "archive_bytes": 372054917,
+        "archive_sha256": "f9ce47ba96fb115fbebbc097860df49d0411b3ea9c68dd228c81a6d7a796ba88",
+        "source_commit": "63343a0f242c6dd29360be8352c9ce5834635694",
+        "history_contract": "aa6fcf2bfa5516e9246fd05ae1e0d6a7b1060be0ca0fbc3e4c1694697c6d0496"
+      },
+      "status_path": "results/runs/47594197931/extension-1-H010-H080-actual-fine-history-tables-from-completed-short-read/output/H080/actual_fine_history.json",
+      "status_sha256": "c2ebb26c84da75d379ef7ace4b3b5137a82212b9e73052161ab1375f81913e55",
+      "csv_path": "results/runs/47594197931/extension-1-H010-H080-actual-fine-history-tables-from-completed-short-read/output/H080/original_phase_history.csv",
+      "csv_sha256": "92cc100a572f8ffa4b4d2f69f676ccef7a9fcf1da6150dd5d089b3216739ae4b"
+    },
+    {
+      "key": "D150",
+      "body": "D150",
+      "h_mm": 0.6,
+      "producer": {
+        "run_id": 47571135896,
+        "job_id": 145834018403,
+        "archive_id": 15963621804,
+        "archive_name": "q151-extension-47571135896-1-D150-own-h060-fine-step2p5-actual-parents-and-scaled-native-references",
+        "archive_bytes": 429734835,
+        "archive_sha256": "e5fc44b7055fc234efac33342ff8fc0159244273cca8a537237630e30b36af95",
+        "source_commit": "bf3ae46435997eaf1b64cb89988b46279e819738",
+        "history_contract": "adf9a975d64a5fc128dd8cead4e65491b1195a55290757c1ced3511ca344cc23"
+      },
+      "status_path": "results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/D150/actual_fine_history.json",
+      "status_sha256": "c6b62d1a3f5d1518c927ef5e6129a2db198f42e03150477202e01b2c1b643e3b",
+      "csv_path": "results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/D150/original_phase_history.csv",
+      "csv_sha256": "6e2b43e7915818d3321a6caa23b91d1a2ebc28c4d592efed937a472cf4f51005"
+    }
+  ]
+}
