@@ -4,6 +4,14 @@
 
 ## 新增结论
 
+- **R2045：所有原商号的最高深度总积**：[R2045](results/R2045-all-original-cartan-depths-and-the-simultaneous-tate-prime-sieve.md)。原三射影S4（含全部非立方J），同一曲线所有原K的最高深度总积 $P^2\ll_\eta(AB)^{1+\eta}$，常数有效；多二次真实负号投影先给小合数正质量，再以统一BT/Rankin矩同时剔除各层的Tate素数。同一个合数回收全部真Hasse迹；删除R1837支撑中的全部三倍分母素，未把单K界相乘。
+
+- **R2044：每个素数进程的原缺旋转门**：[R2044](results/R2044-prime-divisors-in-every-progression-for-a-missing-original-rotation.md)。任意固定 $h,Q,b,B$，只需 $\sum_{r\mid p+1,r=b(Q)}1/r\le B$ 即有有效绝对阈值，以上每原K/J均见精确N/h；其余进程任意。任何无界缺失列的逐素稳定极限在每个单位进程内包含某子进程的全部大素数。新增分裂辅助特征的Hecke边界校正与CM Hankel论证，固定证书实跑附全；这是必要秩，非异常点排除。
+
+- **R2043：真八级Prym与二处三重积障碍**：[R2043](results/R2043-the-original-level-eight-prym-and-its-dyadic-triple-product-obstruction.md)。乘子p的原八级曲线之Prym几何为 $E_{-2}^2$，全部原邻点两两差非挠，真实旋转支撑忠实；下降为 $\operatorname{AI}_{-2}(\psi\eta)\otimes h$，$h$ 为真奇有限八面体表示。neb乘积精确为 $\chi_{-8}\epsilon_K$；$K=-2$ 时三导子全有2，故所列BSV直接假设失败。未把新对象或忠实谱当成原点排除。
+
+- **R2042：非爱森斯坦原商的去B三次预解式界**：[R2042](results/R2042-cubic-resolvent-and-all-depths-for-every-non-eisenstein-original-quotient.md)。全部有理非立方 $J$、任意原 $K\ne\mathbf Q(\sqrt{-3})$，同商最高深度积 $\Pi_K^2\ll_\epsilon(|D_K|A)^{3/4+\epsilon}$，有效绝对；真 $S_4\to S_3$、固定爱森斯坦底域的R251/Burgess输入及同一Tate污染剔除均付。任意分母与惯性，无类数/根号/素因子限制；五域对数根基窗口的原点排除已被包含，仍欠任意大的 $|D_K|A$。
+
 - **R2041：任意原商域及立方倍分母素的消去**：[R2041](results/R2041-all-original-cartan-quotients-and-removal-of-cubic-denominator-primes.md)。真三射影S4（全部非立方J），任意实际K的同商最高深度积 $\Pi_K^2\ll AB\log^5(3AB)$，有效绝对。真实四维比较把一次Frob送到非零三挠迹，潜乘污染由 $q=-1\bmod\Pi_K$ 与 $d_4$ 级数剔除。旧R1837支撑是 $ABT_c$，本条去全部三倍赋值分母素 $T_c$；不同K总积尚不由本条支付。$AB$ 任大与D8同商仍开。
 
 - **R2040：全爱森斯坦商的有效三挠根基界**：[R2040](results/R2040-effective-cubic-support-bounds-for-every-original-eisenstein-quotient.md)。同一原 $K=-3$ 的最高深度积 $\Pi$ 有 $\Pi^2\ll AB\log^5(3AB)$；若有 $p5\bmod12$，只付 $A=\prod_{q\ge5,3\nmid v_qJ}q$，$B=\prod_{q\ge5,v_q(J-1728)>0\text{奇}}q$。任意有理分母、S4及D8全含；真实一次Frob、同剩余域好化与有效Stark/虚类数残数已付。故p5全部 $R_a\le p^{1-\epsilon}$（含六负号）排空，$p\nmid a$ 时至 $p^{2-\epsilon}$。
