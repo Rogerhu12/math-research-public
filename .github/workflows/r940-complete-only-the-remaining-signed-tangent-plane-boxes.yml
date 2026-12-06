@@ -1,0 +1,40 @@
+name: Continue only the unresolved portions of the two-tangent wing test
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-complete-only-the-remaining-signed-tangent-plane-boxes.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  hard-domain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the single new hard-geometry and pair certificate
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/0c0aae5ff04ddec952337bba58ae1bf86d5964f4/topics/visible-flex-new-mechanism/scripts/r940_certify_a_nonround_material_bay_of_the_enneper_disk_whose_actual_terminal_diameter_exceeds_the_complete_initial_size_budget.py" -o bay.py
+          test "$(git hash-object bay.py)" = "42ca3034764a6c7c0092f28ff73ac1625d97424a"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/4963bc182d23abe729234e29cce336742bf92cb3/topics/visible-flex-new-mechanism/scripts/r940_test_all_terminal_tangent_extensions_of_the_shifted_wing_by_a_convex_distance_dual_and_one_actual_intrinsic_comparison_path.py" -o dual.py
+          test "$(git hash-object dual.py)" = "1c6718f4da6773989c571566e449473270754ac5"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/752df471f5e3315e103f8a11c00ffa0c28b49277/topics/visible-flex-new-mechanism/scripts/r940_complete_only_the_unresolved_tangent_dual_boxes_of_the_shifted_Enneper_wing.py" -o continue_boxes.py
+          test "$(git hash-object continue_boxes.py)" = "530494b7e6263dcadd84852f6c06eb5178e5137c"
+          python -m pip install --disable-pip-version-check python-flint
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47638793952
+          name: full-two-tangent-dual-for-the-shifted-enlarged-enneper-wing
+          path: prior
+      - name: Certify the ten previously undecided boxes
+        run: python -u continue_boxes.py prior result
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: remaining-two-tangent-dual-for-the-actual-enneper-wing
+          path: result
+          retention-days: 45
