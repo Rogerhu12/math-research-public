@@ -1,0 +1,141 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "prepared_utc": "2026-12-06T00:22:00Z",
+  "scope": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/",
+  "work": "User engineering Q0-Q5; Q5 complete, Q0-Q4 not complete. Continue until true quantitative convergence and publication. Do not touch topic README/QUEUE/research sessions.",
+  "latest_publication": {
+    "commit": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+    "parent": "37a48390d91c9fd0d4331d72ad5062a22c9dc3f5",
+    "root_tree": "403a3d62945105ee736e89652447b4c825ba507f",
+    "engineering_tree": "c00eb079072773a9917a414d52e65a34a1d583b3",
+    "engineering_bytes": 196778087,
+    "files": 28
+  },
+  "receipt": {
+    "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/public_batch_230_sources_4f20805d.json",
+    "bytes": 20417,
+    "sha256": "4c8dd61d9ae83666dba0e89169924c39eaf266b09fc9508cfef9621152a92439",
+    "git_blob": "1f42b04e2ef0e55af4b03f8a0acbb0256907a337",
+    "body_git_blob": "1f42b04e2ef0e55af4b03f8a0acbb0256907a337",
+    "git_mode": "100644"
+  },
+  "run_230": 47585025169,
+  "active_229": 47584571911,
+  "root_helper_checkpoints": [
+    {
+      "ref": "8419db28b50499e025b9356ca85bc02a209e2dfb",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch228_runtime_checkpoint_4f20805d.json",
+      "bytes": 87304,
+      "sha256": "d06166c06d5f2a1cd23c94b780ec2d1651d8ed7d85b16f347039f206aefe1972",
+      "helper_property": "helper_sources"
+    },
+    {
+      "ref": "34a4556588a8f2710fc3ed014827daa5aaa9beec",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch227_runtime_checkpoint_4f20805d.json",
+      "bytes": 68191,
+      "sha256": "a4c793a8b181828c982605617717e47c425602cb449a8a8ce6304d2e00fafe61",
+      "helper_property": "helpers"
+    }
+  ],
+  "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+  "topic_readme_blob": "97184886944bc839ebc52d95162523125f9608c8",
+  "private_readme_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+  "formal_grip_loads": 159,
+  "pending_grip_49_reader": {
+    "run": 47584571911,
+    "job": 145876525783,
+    "status": "failed; actual log investigation owned by contact_refinement; no repaired output yet",
+    "manifest_ref": "0c07d6f7d9f1f7549741bd6962617832d204cbb9"
+  },
+  "grip_220_extension": {
+    "publication": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+    "points": 8,
+    "status": "received in 230; union remains159 until 49-source reader succeeds, then208+8=216"
+  },
+  "pending_H020_30_curve": {
+    "files": [
+      {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_H020_fixed30_preserved_curve_fields_4f20805d.py",
+        "bytes": 9390,
+        "sha256": "c4f2982416efd0cad046e56505cd448a53a7f375c59c5e4155f052efdf70759f",
+        "git_blob": "3841f64e364b014642c7220e09cd78464fa37b17"
+      },
+      {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_H020_fixed30_shared_material_sources_4f20805d.py",
+        "bytes": 6350,
+        "sha256": "aaecfcbfa641c08335fff1b19589ac25cc01f97ac3ba004578bef6ad271c7dc3",
+        "git_blob": "4498f9d1263fab0c7d2318805cde210b91006afb"
+      },
+      {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_H020_fixed30_from_preserved_fields_in_own_material_space_4f20805d.py",
+        "bytes": 14243,
+        "sha256": "a97d82e1c8a75a3dba0b1115f66c5f8710859c664bb67052a2a5174d8580c60f",
+        "git_blob": "4fa20732b6e67bdb624639ad70d9c98d4849f160"
+      },
+      {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/H020_fixed30_preserved_fields_own_material_space_4f20805d.json",
+        "bytes": 2857,
+        "sha256": "ed931c2fac8f2feb1037231764dd700bd42ba898f549c8a1ec639548d374d49b",
+        "git_blob": "b98673ac502f8ab68ccaf2a69da68235ef2e8d3d"
+      },
+      {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/H020_fixed30_preserved_fields_own_material_space_4f20805d_job.json",
+        "bytes": 514,
+        "sha256": "8ba35747d3a8e79750699fe98191ec95912dde381d833b82aac605d4835d1744",
+        "git_blob": "9edda97361e1038924b0a491352f44f98f20b5ac"
+      }
+    ],
+    "controls": 25,
+    "new_controls": 24,
+    "accepted_midpoint_recomputed": false,
+    "source_fields": 625,
+    "physical_dimensions": [
+      2985,
+      3009,
+      3045
+    ],
+    "fixed_directions": 3037,
+    "same_x_energy_update": "New necessary material direction sweep supplies the actual initial objective. Original observations remain the two-level comparison baseline.",
+    "review": "Await amplitude_radial inspection of original G3 writer same-final-x peak ownership; do not claim runtime execution in unavailable local environment."
+  },
+  "R45": {
+    "checkpoint": "83bce8012e19d2a516fe443c0f03b799c70b4602",
+    "public_pull": "2026-12-05T23:54:45.310343Z",
+    "private_pull": "2026-12-05T23:54:50.870317Z",
+    "run": 47435091859,
+    "attempt": 45,
+    "job": 145877433527,
+    "archive_id": 15960145805,
+    "archive_bytes": 1744,
+    "archive_sha256": "f32e495e1781615d91905328c8d0abecb243de844bd7b715ff261689a3e47a5a",
+    "official_metadata_root_verification_pending": true
+  },
+  "agents": [
+    {
+      "name": "amplitude_radial",
+      "checkpoint": "16aabbd1b0efbd9ab866bf5812fe780bbbb7ede7",
+      "role": "Q1-Q4; actual M13 90-degree root pair and 30/D recoveries"
+    },
+    {
+      "name": "contact_refinement",
+      "role": "Q0; sole actual49-load-reader failure investigation and repair"
+    },
+    {
+      "name": "pair_finish",
+      "checkpoint": "7f37f74b8a5a4d70f79ca32bdd1c7f9177ce3335",
+      "global_gaps_ref": "e4e21b38d6e4ee1ff47bfaf64cf9dbb1ac358831",
+      "role": "rules refresh unique R46 after root API release; actual accepted loads union and global report"
+    }
+  ],
+  "quota": {
+    "primary_403_observed": "2026-12-06T00:11:00Z",
+    "write_403": "2026-12-06T00:14:00Z",
+    "next_single_root_probe_not_before": "2026-12-06T00:24:15Z"
+  },
+  "environment": {
+    "last_terminal_retry": "2026-12-06T00:01:00Z",
+    "status": "Selected environment unavailable; root rule8 connected API fallback",
+    "v8_reset": "2026-12-06T00:00:00Z"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "body": "H020",
+  "degree": 30,
+  "h_mm": 0.2,
+  "C0_mm": 8.977422205948898,
+  "priority": [
+    13,
+    11,
+    0,
+    1,
+    23,
+    24,
+    6,
+    18,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    14,
+    15,
+    16,
+    17,
+    19,
+    20,
+    21,
+    22
+  ],
+  "own_material_plan": [
+    "parameters/H020_remaining_fixed_half_fields_shared_midpoint_sources_4f20805d.json",
+    "8b0801e4902bbc8bf16fb70608d346f67c1d75a660f37194f9872f16d438943f"
+  ],
+  "preservation_summary": {
+    "path": "results/runs/47577725236/extension-1-five-shells-625-original-amplitude-fields-and-same-state-source-gradients/output/preservation_summary.json",
+    "ref": "fa9e31ec7f4c7fad50831b67059586370ef7b664",
+    "bytes": 54429,
+    "sha256": "58fe6fd94af355a519f8da16d02329c4c13bd15cc52c856406fe67af698a92aa"
+  },
+  "preserved_archive": {
+    "run_id": 47577725236,
+    "source_commit": "8b59e5ab6b625f4a11c24f0ffa8aa427e4202ca8",
+    "archive_id": 15957288169,
+    "archive_name": "q151-extension-47577725236-1-five-shells-625-original-amplitude-fields-and-same-state-source-gradients",
+    "archive_bytes": 29019861,
+    "archive_sha256": "5fb601366b978bf7f53482aa72b2058924594223c5f7718f16cdfd4c93a85c56"
+  },
+  "original_document_ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+  "accepted_midpoint": {
+    "path": "results/runs/47553641714/extension-1-H020-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/output/angles/30/material_midpoint_responses.json",
+    "ref": "8679860872056368851f4bd2070151145cece0ae",
+    "bytes": 21829,
+    "sha256": "f06b823e86bb704cb5d8e1444beab2c2d2d72971dc803c54a6d02d6bef6d985b"
+  },
+  "midpoint_2985_parent_x": "782d7d9ecf536ffa2a6e354560dac40748fd1ad83a8ab02c1d6b148b259bc485",
+  "midpoint_3009_x": "4f6f9ac8b072b9742c46eb444b5e1bdac484a6deef2aab6705d12bd422733b2e",
+  "midpoint_3045_x": "4c875dab1e6be0e9241ada01883956267f83e12addca917135a267fa5638d4a7",
+  "operators": {
+    "scripts/amplitude_H020_fixed30_preserved_curve_fields_4f20805d.py": "c4f2982416efd0cad046e56505cd448a53a7f375c59c5e4155f052efdf70759f",
+    "scripts/amplitude_H020_fixed30_shared_material_sources_4f20805d.py": "aaecfcbfa641c08335fff1b19589ac25cc01f97ac3ba004578bef6ad271c7dc3",
+    "scripts/amplitude_H020_fixed30_from_preserved_fields_in_own_material_space_4f20805d.py": "a97d82e1c8a75a3dba0b1115f66c5f8710859c664bb67052a2a5174d8580c60f",
+    "scripts/amplitude_half_fields_shared_material_midpoint_sources_4f20805d.py": "7d104adca6617f23bc204f9b18d272bfc4a2ca439d48f3b5ce1c7ac0c3afd483"
+  },
+  "scope": "Actual original H150/.2 mm curve at30 degrees; own 24 material directions and36 actual midpoint directions. Reuse the accepted i12, both own natural matrices and every available same-x source vector. Per-quantity two-level comparisons; no whole-curve or global-minimum claim before actual results."
+}
