@@ -1,8 +1,10 @@
 # 结论索引
 
+- **R2006：原模九迹、明确属二扭与九次幂类幂界**：[R2006](results/R2006-original-level-nine-traces-genus-two-twists-and-discriminant-power-bounds.md)：p1mod4的原同商支若不进Nns9，真实外矩阵的det₃正、trace₉非零给依原9分母缺口的有效小素界。进Nns9时固定K落明确d w²=7y⁶+12y⁵−36y⁴−10y³+84y²−72y+19的属二扭；固定t立方类另落属七曲线，故给变化d正幂下界。任意分母只要求新素指数被9整除的固定K族亦有限。原一般分母缺口仍在；精确两多项式恒等式源码已实跑。
+
 - **R2005：有理立方与负三二挠域的全部异常排除**：[R2005](results/R2005-cubic-j-and-minus-three-two-division-field-full-exclusion.md)：任意原K下，J∈Q³且真实二挠符号域k=Q√−3的非CM曲线在每个p>37皆满。原Mordell式及已登记rank0只留j=−13824；同j二扭共用射影像，固定好模型的商域仅−1/−2/−3/−6，真a₅=−2、a₇=3排尽。于是原K−3/J立方余支的二挠群无例外为S₃且k≠K；仍保R1999其他条件。
 
-- **R2004：任意有理立方的原商域判别式下界**：[R2004](results/R2004-original-Cartan-discriminant-bound-for-all-rational-cubes.md)：p1mod4、J=t³、原K=Q√−d与真实K₃=Q√−3(t²+12t+144)不同时，p²<44d。原分母律把两号支持限在3d；全虚四次域在3歧用普通Minkowski，不歧用范数2mod3的显式主元，得到q<11d并在同一Fp模型上比较两真迹。重合商只付|A−12C^p|=3w²。参数属于原p商域且可随曲线变化，未获绝对上界。
+- **R2004：任意有理立方的原商域判别式下界**：[R2004](results/R2004-original-Cartan-discriminant-bound-for-all-rational-cubes.md)：p1mod4、J=t³、原K=Q√−d与真实K₃=Q√−3(t²+12t+144)不同时，p²<44d。原分母律把两号支持限在3d；全虚四次域在3歧用普通Minkowski，不歧用范数2mod3的显式主元，得到q<11d并在同一Fq模型上比较两真迹。重合商只付|A−12C^p|=3w²。参数属于原p商域且可随曲线变化，未获绝对上界。
 
 - **R2003：固定五处排除原 Eisenstein 立方的全部五模十二支**：[R2003](results/R2003-fixed-five-adic-trace-excludes-the-entire-original-Eisenstein-cubic-five-mod-twelve-branch.md)：真实K=Q√−3、J∈Q³、p>37时无条件p11mod12，覆盖j̄0及任意原分母。Lemos排真子群后原三线射影像恰D8，R1927把B=t²+12t+144的平方类迫为3，故真实模三Cartan商域为Q(i)。固定五处同一个好二扭的真整数迹被p整除而模三非零，与Hasse矛盾。合R2001，非零余类仍只许p23mod24；十一模十二的其余点、非立方J及变化K尚未排。
 
