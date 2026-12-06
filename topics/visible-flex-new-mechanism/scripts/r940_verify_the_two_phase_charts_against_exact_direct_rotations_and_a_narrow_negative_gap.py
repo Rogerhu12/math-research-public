@@ -46,6 +46,7 @@ def rational_frames():
 
 def run(out):
     ctx.prec=190;start=time.perf_counter_ns();count=0
+    out.mkdir(parents=True,exist_ok=True)
     for qi,Q in enumerate(rational_frames()):
         frame=h.rational_orthogonal_matrix(Q)
         for vj in range(5):
@@ -70,6 +71,7 @@ def run(out):
         (dict(lower="-1/1000000",upper="1/1000000"),0,0),(0,2,0),axis,zero,F(1,2))
     if not axis_box.lower()>h.A(F(37,10)):
         raise AssertionError("the interval containing the rotation axis was not enclosed")
+    (out/"completed-rational-and-axis-checks.json").write_text(json.dumps(dict(comparisons=count,axis_box_lower=h.lower(axis_box)))+"\n")
     # A tangent zero is allowed: (1-cos(theta))^2 is nonnegative everywhere.
     tangent=h.half_angle_quartic(tuple(map(h.A,(F(3,2),-2,0,F(1,2),0))))
     tangent_rows=[h.bound_chart(p,i,max_depth=12,max_boxes=1000)
