@@ -1,0 +1,8 @@
+{
+  "source_commit": "e6e066b99344d5ac71587f47a8179d68f9f5de7e",
+  "retained_current_manifest": "results/runs/47645186287/extension-1-read-a60-M11-saddle-and-same-branch-minimum-after-original-matrix-replay/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 74266,
+  "tracked_directory_before_bytes": 199347304,
+  "registry_sha256": "064b74f0756eeb09a7d93d7d566f3f509c5458907c82d9367f16f30210d4dc77"
+}
