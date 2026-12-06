@@ -24,10 +24,20 @@ export function trueAngularWeakRows(maxMode,halfNodes=512,strip='.045'){
    H+=x*lo.h;L+=x*lo.l;U+=y*hi.h;V+=y*hi.l;}
   return [(BigInt(H)*limbBig+BigInt(L))<<68n,(BigInt(U)*limbBig+BigInt(V))<<68n];
  }
- function rows({l,r,endTime,coeff,metric,complexBounds,type,border,pointsOnly=false}){
-  const w=metric.w,u=metric.u,k=metric.k,w2=sq(w),K=div(k,w2),v=coeff.v.map(b=>b.reduce(hull)),p=coeff.p.map(b=>b.reduce(hull)),q=coeff.q.map(b=>b.reduce(hull)),
+ function normalizedFields(coeff,metric){
+  const {w,u}=metric,w2=sq(w),v=coeff.v.map(b=>b.reduce(hull)),p=coeff.p.map(b=>b.reduce(hull)),q=coeff.q.map(b=>b.reduce(hull)),
    ss=oneshift(q.map((z,j)=>div(sub(z,mul(u,p[j])),w2))),tt=oneshift(plus(daa(v),p.map(z=>mul(u,z))).map(z=>div(z,w2))),
-   st=da(p.map((z,j)=>sub(z,mul(u,v[j])))).map(z=>div(z,w2)),arrays=[v,p.map(z=>div(z,w)),da(v).map(z=>div(z,w)),ss,st,tt].map(prep),
+   st=da(p.map((z,j)=>sub(z,mul(u,v[j])))).map(z=>div(z,w2));
+  return [v,p.map(z=>div(z,w)),da(v).map(z=>div(z,w)),ss,st,tt];
+ }
+ function observeFields(coeff,metric,inspect,closedAngularCells=false){
+  const fields=normalizedFields(coeff,metric),prepared=fields.map(prep),
+   distance=div(I('3.141592653589794'),I(2*halfNodes)),
+   widths=closedAngularCells?fields.map(row=>mul(distance,[0n,row.reduce((s,v,j)=>s+BigInt(j)*intervalMax(v),0n)])[1]):null;
+  for(let i=0;i<=halfNodes;i++)inspect(i,prepared.map((v,k)=>dots(v,i,k===2||k===4)),widths);
+ }
+ function rows({l,r,endTime,coeff,metric,complexBounds,type,border,pointsOnly=false}){
+  const w=metric.w,u=metric.u,k=metric.k,w2=sq(w),K=div(k,w2),arrays=normalizedFields(coeff,metric).map(prep),
    t=[as(l)[0],as(r)[1]],tS=mul(I(4),sub(t,I('.25'))),tN=mul(I(4),sub(sub(as(endTime),I('.25')),t)),chi=mul(cutoff(tS),cutoff(tN)),points=Array.from({length:border?6:4},()=>[]),hc=border?.harmonic(l,r);
   for(let j=0;j<=halfNodes;j++){
    const [h,P,Q,X,Y,Z0]=arrays.map((a,k)=>dots(a,j,k===2||k===4)),W0=sub(mul(two,h),add(sq(P),sq(Q))),W=type?[max(W0[0],as(type.Wlower)[0]),W0[1]]:W0,Z=type?[Z0[0],min(Z0[1],-as(type.minusBttLower)[0])]:Z0;
@@ -48,5 +58,5 @@ export function trueAngularWeakRows(maxMode,halfNodes=512,strip='.045'){
   if(pointsOnly)return points;
   return points.map((xs,k)=>project.project(xs,as(complexBounds[k])[1],k===1).slice(0,maxMode+1));
  }
- return {rows,halfNodes,maxMode,project};
+ return {rows,observeFields,halfNodes,maxMode,project};
 }

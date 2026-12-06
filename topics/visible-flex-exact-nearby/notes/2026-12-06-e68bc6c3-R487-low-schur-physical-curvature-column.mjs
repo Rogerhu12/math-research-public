@@ -66,11 +66,15 @@ function physicalBumpFields(z,center,width,amplitude){
  return [mul(amplitude,e),mul(amplitude,d1),mul(amplitude,d2)];
 }
 const exactFloat=(x)=>{const r=new DataView(new ArrayBuffer(8));r.setFloat64(0,x);return hex(r.getBigUint64(0).toString(16).padStart(16,'0'));};
+export function physicalPhaseControl(materialTime,scale=one){
+ const center=hull(exactFloat(5.482363676240343),I('5.482363676240343')),width=hull(exactFloat(.717374442700289),I('.717374442700289'));
+ return physicalBumpFields(materialTime,center,width,scale);
+}
 export function physicalSlopeCurvature(data,eta,lambdaMetric){
  if(!Number.isFinite(eta)||!Number.isFinite(lambdaMetric)||Math.abs(eta)>1e-5||Math.abs(lambdaMetric)>.000103)throw Error('R487 parameter rectangle');
- const base=chartJets(data),low=chartJets(data.amplitude.minus),high=chartJets(data.amplitude.plus),ga=exactFloat(eta),lm=exactFloat(lambdaMetric),cut=[I('.015625'),I('.0625'),I(2),I('2.125')],south=[I('4.63176731631272')[0],I('4.63176731631274')[1]],m=I(16384),bumpCenter=hull(exactFloat(5.482363676240343),I("5.482363676240343")),bumpRadius=hull(exactFloat(.717374442700289),I(".717374442700289"));
+ const base=chartJets(data),low=chartJets(data.amplitude.minus),high=chartJets(data.amplitude.plus),ga=exactFloat(eta),lm=exactFloat(lambdaMetric),cut=[I('.015625'),I('.0625'),I(2),I('2.125')],south=[I('4.63176731631272')[0],I('4.63176731631274')[1]],m=I(16384);
  function at(z){
-  const b=base.jet(z),repair=physicalBumpFields(z,I('.02732'),I('.001'),I('.00000000011')),phase=physicalBumpFields(add(z,south),bumpCenter,bumpRadius,lm);
+  const b=base.jet(z),repair=physicalBumpFields(z,I('.02732'),I('.001'),I('.00000000011')),phase=physicalPhaseControl(add(z,south),lm);
   let c=zero,dc=zero;
   if(z[1]>cut[0][0]&&z[0]<cut[3][1]){const y=pt(z),l=low.jet(z),h=high.jet(z),d=sub(h[1],l[1]),v=add(sub(high.jet(y)[0],low.jet(y)[0]),mul(sub(z,y),d)),a=cliGate(z,cut[0],cut[1],false,false),q=cliGate(z,cut[2],cut[3],true,false),g=mul(a[0],q[0]),dg=add(mul(a[1],q[0]),mul(a[0],q[1]));c=mul(m,mul(g,v));dc=mul(m,add(mul(dg,v),mul(g,d)));}
   return {u:add(add(b[0],repair[1]),add(mul(ga,c),phase[1])),k:neg(add(add(b[1],repair[2]),add(mul(ga,dc),phase[2]))),c,dc};
