@@ -1,0 +1,33 @@
+{
+  "case": 24,
+  "times": [
+    0.001,
+    0.08,
+    0.32,
+    1
+  ],
+  "quadrature": 1024,
+  "lower_fraction": 0.87,
+  "nose_fraction": 0.59,
+  "lower_cells": [
+    5,
+    6,
+    5,
+    12
+  ],
+  "upper_cells": 12,
+  "modes": 4,
+  "work_angles": 27,
+  "held_angles": 39,
+  "last_angles": 57,
+  "iterations": 8,
+  "active": 38,
+  "trust": 0.095,
+  "weights": [
+    1.25,
+    1.15,
+    0.8,
+    0.9,
+    0.8
+  ]
+}
