@@ -5,7 +5,7 @@ import {pairedFieldPrimitives} from './2026-12-06-e68bc6c3-R487-low-schur-paired
 import {packBalancedJets,visitBalancedElements} from './2026-12-06-e68bc6c3-R487-low-schur-bidirectional-elements.mjs';
 import {trueAngularWeakRows} from './2026-12-06-e68bc6c3-R487-low-schur-true-angular-weak-rows.mjs';
 import {physicalRadiusOracle} from './2026-12-06-e68bc6c3-R487-low-schur-physical-radius-oracle.mjs';
-import {priceTwoTurningHalves} from './2026-12-06-e68bc6c3-R500-whole-negative-cauchy.mjs';
+import {priceTwoTurningHalves,checkExtendedRootSlopes} from './2026-12-06-e68bc6c3-R500-whole-negative-cauchy.mjs';
 const {ONE,I,as,qr,fd,cd,add,sub,mul,neg,div,sq,abs,hull,ep,zero,one,two,min,max,upper}=pairedFieldPrimitives();
 const point=n=>[n,n],real=n=>Number(n)/2**128;
 function integerRoot(n){if(!n)return n;let x=1n<<BigInt(Math.ceil(n.toString(2).length/2));for(;;){const y=(x+n/x)>>1n;if(y>=x)return x;x=y;}}
@@ -57,14 +57,13 @@ export function priceWholeAngularEnergy(runtime,data,rootReceipt,update=()=>{}){
  // term vanishes by the signed root jet already used in the R500 certificate.
  const endWidth=I('.00010000001')[1],slope=[I('18'),I('1.8')],topSlope=[I('23'),I('2.7')];
  // Strict slopes above are checked on the whole extra rounding sliver just below.
- const wholeEnd=[I('.020'),I('.670')],endInv=[];
+ const wholeEnd=[0n,0n],endInv=[],endSlopes=checkExtendedRootSlopes(data,rootReceipt);
  for(let i=0;i<2;i++){
   if(rr.turn[i].derivativeLowerQ160&&BigInt(rr.turn[i].derivativeLowerQ160)<slope[i][1]*dyScale)throw Error('lower slope guard');
   if(BigInt(rr.turn[i].derivativeUpperQ160)>topSlope[i][0]*dyScale)throw Error('upper slope guard');
-  // The part of the omitted sliver beyond the certified .0001 endpoint lies
-  // inside the first/last interior cover; include the same signed guard there.
-  for(const p of rows){if(i?p.r<as(bCut)[0]*dyScale-T[1]:p.l>as(aCut)[1]*dyScale-T[0])continue;
-    const d=i?p.kPrime:neg(p.kPrime);if(d[0]<slope[i][1]*dyScale||d[1]>topSlope[i][0]*dyScale)throw Error('extension slope');}
+  const slopeRange=endSlopes[i];
+  if(slopeRange[0]<slope[i][1]*dyScale||slopeRange[1]>topSlope[i][0]*dyScale)
+    throw Error('the direct endpoint slope enclosure exceeded its energy guard');
   const inv=mul(two,rt(div(point(endWidth),slope[i])))[1];endInv.push(inv);
   const u=I('.39'),w=I('1.722'),b=I('.3882'),lo=I('.9987'),W=I('7.001'),wl=I('.6315'),
     kmax=mul(point(endWidth),topSlope[i]),g0=div(I('4.21'),mul(lo,b)),f0=mul(small,add(add(div(mul(g0,sq(w)),wl),div(u,sq(b))),div(mul(I('2.105'),w),mul(b,wl)))),
@@ -83,7 +82,7 @@ export function priceWholeAngularEnergy(runtime,data,rootReceipt,update=()=>{}){
  }
  fy=mul(point(amplitude(wholeEnd[1])),add(point(fy),mul(point(endWidth),I('6.72'))))[1];
  return{status:'complete directed angular arrow-matrix propagation on both actual turning halves',state:rootReceipt.stateSha256,cells,halfAngularCells:256,
-  endLogUpper:wholeEnd.map(x=>upper(x)),logSqEnergySouth:upper(gainS),logSqEnergyNorth:upper(gainN),globalNorm:upper(G),rootToRootZeroDataForcedNorthMomentum:upper(mul(point(fy),small)[1]),integer:{globalNormQ128:String(G),forcedUnitPhysicalFQ128:String(fy)}};
+  endpointSlopeQ160:endSlopes.map(q=>q.map(String)),endLogUpper:wholeEnd.map(x=>upper(x)),logSqEnergySouth:upper(gainS),logSqEnergyNorth:upper(gainN),globalNorm:upper(G),rootToRootZeroDataForcedNorthMomentum:upper(mul(point(fy),small)[1]),integer:{globalNormQ128:String(G),forcedUnitPhysicalFQ128:String(fy)}};
 }
 if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url)){
  const out=resolve(process.argv[2]),P=await import('./2026-12-06-e68bc6c3-R487-scalar-physical-microphase-refits.mjs'),R=P.makePhysicalRuntime(),
