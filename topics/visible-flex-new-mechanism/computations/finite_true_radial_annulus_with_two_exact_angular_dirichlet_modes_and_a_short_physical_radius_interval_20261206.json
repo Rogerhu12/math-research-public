@@ -1,0 +1,15 @@
+{
+  "source_git_blob": "e1d975c249dabb0e6c99bdd7993efdd7077b440a",
+  "radial_intervals": 8192,
+  "inner_radius": 2.19,
+  "guaranteed_inner_rim_upper": 2.175,
+  "right_slope_gap": 0.07,
+  "max_slope": 0.12,
+  "meridian_derivative_budget": 0.75,
+  "right_regularizations": [
+    0.025,
+    0.01,
+    0.003,
+    0.001
+  ]
+}
