@@ -1,0 +1,35 @@
+{
+  "sources": {
+    "actual": {
+      "ref": "d8355e6956ee9beaeb028ef961c3dafabfa1bc92",
+      "path": "results/runs/47628505251/extension-1-read-a30-K81-thin-upper-flank-after-completing-the-second-source/output/actual_a30_K81_continued_thin_upper_flank.json",
+      "sha256": "f3149fe70e6526182bec8aca6c84a04d74a18711aa0c56afdbce1a23d616d68e",
+      "bytes": 36091
+    },
+    "previous": {
+      "ref": "750e74b4e5dbf36703d163022539a9afca8475a7",
+      "path": "results/source_receipts/a30_K81_measured_neighboring_wall_reactions_and_thin_lower_flank_4f20805d.json",
+      "sha256": "e435aed2cd1dacbd99ab21fec1d479d6225ac8e0b5943e7530c206667ee06bcf",
+      "bytes": 15504
+    },
+    "run": {
+      "ref": "d8355e6956ee9beaeb028ef961c3dafabfa1bc92",
+      "path": "results/runs/47628505251/extension-1-read-a30-K81-thin-upper-flank-after-completing-the-second-source/run.json",
+      "sha256": "fb493903c86bb79401a50059c366a516f9f27da9dc3a60fb5d7a8b65ad53a0c5",
+      "bytes": 2069
+    },
+    "readerPlan": {
+      "path": "parameters/read_a30_K81_upper_flank_from_the_completed_thin_wall_continuation_4f20805d.json",
+      "ref": "619a39a7a85f8d5353211b3bf17d5f34f06b9ed8",
+      "bytes": 3422,
+      "sha256": "38ac470e8cfd47f5f1301ae5b220098860603817577cbb4556c7ccade2a85999"
+    }
+  },
+  "reader_archive": {
+    "id": 15978822835,
+    "run_id": 47628505251,
+    "source_commit": "619a39a7a85f8d5353211b3bf17d5f34f06b9ed8",
+    "bytes": 10228,
+    "sha256": "20c19fef5ca6e06b82249d11d01a3c93f39a84350bfa4dfc7ca37bf0b3465ac2"
+  }
+}
