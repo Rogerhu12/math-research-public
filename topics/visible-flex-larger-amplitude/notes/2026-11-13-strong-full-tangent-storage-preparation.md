@@ -57,7 +57,7 @@ full J、RMS/BC 与请求的完整 audit 都继续决定接受。
    正式退出 0；没有启动 Node、Newton 或新的实际尾求解。
 
 独立运行树保留原 626 件 computation 文件，再加入 fresh 源，共 636 件；
-完整身份见 `2026-11-13-strong-full-tangent-runtime-source-manifest.json.gz`。
+完整身份见 [2026-11-13-strong-full-tangent-runtime-source-manifest.json.gz](https://github.com/Rogerhu12/math-research-public/blob/8ef38046e8b04adc6da1093c0730e1fc8747c2c9/topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-full-tangent-runtime-source-manifest.json.gz)。
 当前正在运行的 q098 使用原运行树，不受此准备影响。
 
 ## 继续执行
