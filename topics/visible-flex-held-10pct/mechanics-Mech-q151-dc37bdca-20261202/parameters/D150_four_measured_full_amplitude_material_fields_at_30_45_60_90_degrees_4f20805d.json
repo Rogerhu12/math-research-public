@@ -1,0 +1,132 @@
+{
+  "run_id": 47624028778,
+  "job_id": 146001967749,
+  "producer": {
+    "name": "D150-actual-selected-positive-amplitudes-with-matching-source-gradients",
+    "script": "amplitude_selected_positive_peak_fields_from_verified_source_shards_4f20805d.py",
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--plan",
+      "parameters/D150_selected_full_amplitude_material_fields_from_own_measured_border_4f20805d.json",
+      "--plan-sha",
+      "f5b4fe1457b19b886027d2a62b172ce41e9c22f18f781acda66c3755f67ca998",
+      "--max-steps",
+      "80",
+      "--minutes",
+      "265"
+    ]
+  },
+  "producer_commit": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d",
+  "original_manifest_metadata": {
+    "path": "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/run.json",
+    "ref": "a6e23cecb85511250d109d73b14459fa2418e9c7",
+    "mode": "100644",
+    "git_blob": "46a2088aafc57f3bc11b87e4c1e3f262d3151e9b",
+    "bytes": 131366
+  },
+  "official_archives": [
+    {
+      "id": 15984677759,
+      "name": "q151-extension-47624028778-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients",
+      "bytes": 219185001,
+      "sha256": "2b48a2b54725fa9ef4f19cee7872f0f498900f4993c917d4b788c95c6273e47b",
+      "run_id": 47624028778,
+      "source_commit": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d"
+    },
+    {
+      "id": 15958451018,
+      "name": "q151-extension-47579033572-1-D150-own-zero-and-ninety-fixed-half-material-midpoints",
+      "bytes": 214907752,
+      "sha256": "622d7f4fd1307105c33e0c0d6c37bb8d8c5423dc8d4761ff7921484a31348fa3",
+      "run_id": 47579033572,
+      "source_commit": "2263f74c1bd13ad645905155b733be204de394b2"
+    },
+    {
+      "id": 15973193868,
+      "name": "q151-extension-47585025169-1-D150-actual-0-and-90-half-fields-with-registered-source-and-natural-matrix-rows",
+      "bytes": 216773268,
+      "sha256": "46f83660f3d50672e23e84dc0fb72dfd945bdf3d3cbc74e73447706ee8c3c2ba",
+      "run_id": 47585025169,
+      "source_commit": "f3f13a141a5ef6e964c795845823e866e05bbe86"
+    }
+  ],
+  "sources": {
+    "summary": {
+      "path": "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/measured_selected_fixed_control_peaks.json",
+      "ref": "a6e23cecb85511250d109d73b14459fa2418e9c7",
+      "bytes": 17597,
+      "sha256": "882c31ee8f068c174750af6694573ba615a50cbf6fcfccfc7101910d6361bed6"
+    },
+    "geometry": {
+      "path": "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/curve_identity.json",
+      "ref": "a6e23cecb85511250d109d73b14459fa2418e9c7",
+      "bytes": 9322,
+      "sha256": "02105055b1dffcd2f5dcf65adc26b07e60f5cea1f86e84981759f2a4d078a696"
+    },
+    "natural_recovery": {
+      "path": "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/D150_original_reference_recovery.json",
+      "ref": "a6e23cecb85511250d109d73b14459fa2418e9c7",
+      "bytes": 3078,
+      "sha256": "9d35d36646806a429626fceda2df8eca905325092359f7c6c68120bf7a510254"
+    },
+    "physical_plan": {
+      "path": "parameters/D150_selected_full_amplitude_material_fields_from_own_measured_border_4f20805d.json",
+      "ref": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d",
+      "bytes": 10002,
+      "sha256": "f5b4fe1457b19b886027d2a62b172ce41e9c22f18f781acda66c3755f67ca998"
+    },
+    "field_30": {
+      "path": "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/fields/a30_i00/material_midpoint_responses.json",
+      "ref": "a6e23cecb85511250d109d73b14459fa2418e9c7",
+      "bytes": 21918,
+      "sha256": "5fc5e61f745ecb9eed3498969aa4f87316657d13ff252f01ec51da02f15e6a05"
+    },
+    "parent_30": {
+      "path": "results/runs/47136847566/extension-1-D150-L2-actual-fixed-full-a30-45-60-90/output/points/D150_h060-a30-i00/point_result.json",
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "bytes": 10561,
+      "sha256": "b5f46afff70c79bf99f477083fed4610c31135ba84cf3821c9ddffa5de08e56c"
+    },
+    "field_45": {
+      "path": "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/fields/a45_i00/material_midpoint_responses.json",
+      "ref": "a6e23cecb85511250d109d73b14459fa2418e9c7",
+      "bytes": 21775,
+      "sha256": "ac69f438569b00c55d0589e490d33e9fb8e5c86903d8f39cd911010b851ddee6"
+    },
+    "parent_45": {
+      "path": "results/runs/47136847566/extension-1-D150-L2-actual-fixed-full-a30-45-60-90/output/points/D150_h060-a45-i00/point_result.json",
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "bytes": 10557,
+      "sha256": "e0d18deebba90d951d8bd61acb8febcb2dc5a3396374a58f8b97c8c83bd55c63"
+    },
+    "field_60": {
+      "path": "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/fields/a60_i00/material_midpoint_responses.json",
+      "ref": "a6e23cecb85511250d109d73b14459fa2418e9c7",
+      "bytes": 21904,
+      "sha256": "8e3981d7edee5df1b5f02fc9e9cb1e1020c2582800c4321192a67cfe0c282587"
+    },
+    "parent_60": {
+      "path": "results/runs/47136847566/extension-1-D150-L2-actual-fixed-full-a30-45-60-90/output/points/D150_h060-a60-i00/point_result.json",
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "bytes": 10558,
+      "sha256": "3f2906e681acc6ce2a3cc8f801c800aadd62519caec0cd6f3d83c9350d740c9e"
+    },
+    "field_90": {
+      "path": "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/fields/a90_i00/material_midpoint_responses.json",
+      "ref": "a6e23cecb85511250d109d73b14459fa2418e9c7",
+      "bytes": 21985,
+      "sha256": "da12a962f7fe973f8592403ff1a44e1b84b84a2abf76e561cd8c0cf2d956e5d4"
+    },
+    "parent_90": {
+      "path": "results/runs/47136847566/extension-1-D150-L2-actual-fixed-full-a30-45-60-90/output/points/D150_h060-a90-i00/point_result.json",
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "bytes": 10625,
+      "sha256": "bbd8fbd2f626cf93ffc95aedb23e6de754288f80c03e79745c4da57201bb6f3e"
+    }
+  }
+}
