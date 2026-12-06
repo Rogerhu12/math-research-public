@@ -8341,6 +8341,14 @@
       "producer_script": "contact_H040_fixed_sync_return105_half_radius_at_both_measured_surface_extrema_4f20805d.py"
     },
     {
+      "path": "results/runs/47654926914/extension-1-contact-H080-fixed-sync-return310-narrow-peak-original-material-constructor/run.json",
+      "bytes": 2248,
+      "sha256": "af7d8eae081da8dedeb9d2b2a651d4387e396e3004e23a91420dbf5a382e02c9",
+      "git_blob": "c7da024fb904ec303d97babc9ddad25dc1676f06",
+      "source_commit": "2cc3e359c00f1dcfd434404e46cd06d250029632",
+      "producer_script": "contact_H080_return310_use_physical_constructor_at_the_new_half_radius_peak_4f20805d.py"
+    },
+    {
       "path": "results/runs/47656453667/extension-1-H020-fixed60-full-amplitude-middle-surface-at-intermediate-3009/run.json",
       "bytes": 2147,
       "sha256": "9a524c3f6dc9c0d7437490675c71847d43f4cf9090313e9965c328cdbbb9448b",

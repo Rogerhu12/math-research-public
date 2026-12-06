@@ -1,0 +1,8 @@
+{
+  "source_commit": "2cc3e359c00f1dcfd434404e46cd06d250029632",
+  "retained_current_manifest": "results/runs/47658027162/extension-1-read-H060-soft-sync-actual-85-to-90-half-steps-and-dual-source-response/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2248,
+  "tracked_directory_before_bytes": 199152517,
+  "registry_sha256": "04a725f7623f76f6119c64c775da239cc436212079b98aa400b0c41bce0043ef"
+}
