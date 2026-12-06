@@ -43,7 +43,7 @@ These include every angular mode; the denominator is not replaced by a finite su
 
 ## A trial pair continuous across both polar cuts
 
-The frozen FE harmonic values, degree 24 in physical angle, determine a new C¹ piecewise cubic Hermite trial H*. Each interior slope is the weighted mean of the two frozen secants, then interpreted as an exact dyadic. The endpoint slopes are one in the mean and zero in every nonmean mode. The trial is exactly constant on each endpoint circle and continues as s+constant on each true cap. This changes neither the scalar field nor the frozen C⁹ border profile.
+The frozen FE harmonic values, degree 24 in physical angle, determine a new C¹ piecewise cubic Hermite trial H*. Each interior slope is the weighted mean of the two frozen secants, then interpreted as an exact dyadic. The endpoint slopes are one in the mean and zero in every nonmean mode. This base trial is exactly constant on each endpoint circle. On every actual common cell, choose a frozen finite polynomial δ by formal division of the midpoint time coefficients of (1−〈Ps〉)/〈A11〉. This is only a choice of a trial polynomial; no accuracy of the division is presumed. Add ∫₀ᵗδ to the mean of H*. The actual fluxes are then recomputed as Ps+A11δ and Pt+A12δ with complete certification. The new H* is continuous and W¹,∞ even when its derivative jumps at a cell boundary; it has constant endpoint traces and continues as s+constant on each true cap. Its total mean offset is the exact integral of all chosen δ polynomials. No distributional first-derivative term occurs. This changes neither the scalar field nor the frozen C⁹ border profile. The true cap trial residual remains −μ.
 
 Write the physical fluxes
 ```
@@ -99,6 +99,9 @@ For the Gauss-area projection, the exact physical average of cos(jy) is (−a)^j
 
 ## Execution and scope
 
-The new joint run is **47680244956**, triggered by **089940352ca6f9f6fb4b131a20a8668c324e490d**. It checks the exact state/time hashes and does not rerun the successful R497 maximum-residual gate. Its same traversal also applies the independently written correlated complex observer of −Btt/W^(3/2) on the full physical strips .017 and .012. Only source, parameters, hashes, and short receipts are retained.
+The initial joint run **47680244956**, triggered by **089940352ca6f9f6fb4b131a20a8668c324e490d**, is replaced during its unfinished scalar regeneration by the mean-flux version. No successful certificate is rerun. The next short receipt records the replacement run's source head and ID. It checks the exact state/time hashes and does not rerun the successful R497 maximum-residual gate. Its same traversal also applies the independently written correlated complex observer of −Btt/W^(3/2) on the full physical strips .017 and .012. Only source, parameters, hashes, and short receipts are retained.
 
 Manufactured exact tests check the rational Möbius first harmonic, reciprocal square-root enclosures, and the bidirectional primitive on a truly constant cylinder. These are arithmetic/interface checks with known exact answers; they do not substitute for the final field's inequalities. In particular the constant-cylinder 2048/1023 trial has a complete posterior gradient bound <.000653 solely because this intentionally conservative test pays the general analytic tail. Actual final-field and KW conclusions must use the completed run's own output.
+
+
+A second exact manufactured check uses A=diag(2/√3,√3/2). Its uncorrected mean flux defect is 2/√3−1. The new finite mean choice selects H*τ=√3/2 up to certified arithmetic, and the full 2048/1023 posterior is <.000749, including all general analytic tails and aliases. This tests the actual flux update and derivative continuity convention, not merely an identity matrix.
