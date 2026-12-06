@@ -1,0 +1,28 @@
+{
+  "name": "contact-H080-fixed-sync-from-signed-234-fields-to-first-return",
+  "script": "contact_H020_free_H080_fixed_sync_from_signed_sequential_material_fields_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H080_fixed_sync_27phase_own_first_return_4f20805d.json",
+    "--registration-sha256",
+    "667f3182d7040f37fd9d30531ec90f7f6ea4687f4d143278c320c1382c2e8f23",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H080_fixed_sync_from_its_two_original_234_material_archives_4f20805d.json",
+    "--resume-sha256",
+    "fcdac4089dfb9cc91c22caddcfb4235450dfd36fb7fb8004ad423a1dbc061d56"
+  ]
+}
