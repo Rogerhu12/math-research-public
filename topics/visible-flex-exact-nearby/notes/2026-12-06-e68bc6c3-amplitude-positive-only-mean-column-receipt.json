@@ -1,0 +1,27 @@
+{
+  "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "nodes": 848,
+  "cosineModes": 129,
+  "shells": 1024,
+  "activeParents": 85,
+  "localTime": [
+    -2.5,
+    -0.05
+  ],
+  "scalarMeanDerivative": [
+    -0.8421736087068554,
+    -0.1988882821871626
+  ],
+  "nuMax": 3.5e-7,
+  "logRadiusAndSlopeAndCurvatureFee": [
+    1.0936796651352049e-7,
+    3.8744472286324946e-7,
+    0.000003657210571146643
+  ],
+  "positiveKLower": 0.991305471950194,
+  "fullShellWidth": [
+    2.4499999999999997,
+    2.4500000000000006
+  ],
+  "signedMeanHalfExcursionLower": 6.96108987655069e-8
+}
