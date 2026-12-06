@@ -644,7 +644,7 @@ K65/M9增广空间内，90°、.005 mm的局部幅反力极小仍为+7.53033 µN
 | 45° | .00304749→.00309202 | 1.4403% | 7.36955→7.22034 | 2.0665% |
 | 90° | .00226361→.00227999 | .7183% | 7.55584→7.38644 | 2.2935% |
 
-两角的M9均测到减薄1%后同支反力正／负／正、增厚1%后局部最小反力为正。45° M11增厚1%后，同支反力最低区间为+.02389至+.02490 µN；薄侧待核，能量和三面峰的空间差仍超2%。90° M11减薄1%的正／负／正三截面18项跨源响应通过；增厚1%的反力局部最小区间为+.01788至+.01922 µN，六项响应均通过。[同支两侧实测](results/source_receipts/a90_M11_measured_two_neighbor_walls_and_local_fold_4f20805d.json)。30° K81/M9的局部折点在 $h=.00405378$ mm、$C=6.60939$ mm，邻厚和相邻空间仍待实测。[30°折点与45°厚侧](results/source_receipts/a30_K81_first_measured_fold_and_a45_M11_positive_neighbor_wall_4f20805d.json) 工程厚度.1–.8 mm为90° M11折点厚度的43.9–350.9倍，等比缩放至D150约.00188510 mm。[两侧反力、分辨区间与原据](notes/held_release_stability_and_material_space_checks_4f20805d.md#有限空间折点与同厚能垒)
+两角M9减薄1%时同支反力正／负／正，增厚1%时极小值为正。45° M11增厚1%反力极小值+.02389至+.02490 µN；减薄1%为−.02412至−.02313 µN，低幅翼为正，高幅翼待核，能量与三面峰空间差仍超2%。[薄侧实测](results/source_receipts/a45_M11_actual_neighboring_reaction_minima_and_lower_positive_flank_4f20805d.json) 90° M11减薄1%的正／负／正三截面18项跨源通过，增厚1%反力极小值+.01788至+.01922 µN，六项跨源通过。[两侧实测](results/source_receipts/a90_M11_measured_two_neighbor_walls_and_local_fold_4f20805d.json)。30° K81/M9折点在 $h=.00405378$ mm、$C=6.60939$ mm，邻厚和相邻空间仍待实测。[30°折点与45°厚侧](results/source_receipts/a30_K81_first_measured_fold_and_a45_M11_positive_neighbor_wall_4f20805d.json) 工程厚.1–.8 mm为90° M11折点厚的43.9–350.9倍，等比缩至D150约.00188510 mm。[两侧反力、分辨区间与原据](notes/held_release_stability_and_material_space_checks_4f20805d.md#有限空间折点与同厚能垒)
 
 **90°、.00218 mm同厚M9→M11的鞍减井能垒相差18.05%，未达到2%的空间收敛要求。** M11同支井／鞍为7.908485／6.818098 mm；M9和M11各自的G3/G5能垒均通过。嵌入M13后两根新增方向的G5余力为2.776／1.594×10⁻⁵。30°的M9井／鞍嵌入M11后相应余力为4.27／1.96×10⁻⁵，90° M13已有负反力中场和井侧两个截面；两角的更高空间能垒仍待求。
 
