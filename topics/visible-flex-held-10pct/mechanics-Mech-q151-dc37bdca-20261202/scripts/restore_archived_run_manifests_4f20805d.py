@@ -150,6 +150,8 @@ def main():
                   "q151-original-grip-refinement-detail-registry-v1", "grip_refinement_detail_export"),)
     catalogs += (("archived_measured_H060_grip_refinement_spectra_4f20805d.json",
                   "q151-held-refinement-spectral-export-v1", "grip_refinement_detail_export"),)
+    catalogs += (("archived_publication_transactions_206_to_225_4f20805d.json",
+                  "q151-completed-publication-transaction-snapshots-v1", "completed_publication_transaction"),)
     export_manifests = []
     search_names = ("corrector_resume_cache_use.json", "material_increment_predictor.json",
                     "material_increment_preserved_source.json")
@@ -161,6 +163,8 @@ def main():
         body = registry.read_bytes()
         if member == "closed_source_statistics" and hashlib.sha256(body).hexdigest() != "c8eb84efa6446b452f2822990bde211387a7deafea2f66a382b106d7fb81b144":
             raise ValueError("Different registered source timing and cache reports")
+        if member == "completed_publication_transaction" and hashlib.sha256(body).hexdigest() != "57c7b522eb949fb5fa64e136b99735cd46522548e958a252124dc4106fc92471":
+            raise ValueError("Changed publication transaction catalog")
         data = json.loads(body)
         if data["schema"] != schema or data["owner_session"] != "Mech-q151-4f20805d-20261202":
             raise ValueError("Different recovery schema or owner")
@@ -254,6 +258,12 @@ def main():
                            and (parts[2], parts[3], name.name) in spectra and parts[4] == "output"
                            and item.get("git_mode") == "100644" and name.name == item["original_member"]
                            and item["manifest_path"] == "/".join(parts[:4]) + "/run.json")
+        if member == "completed_publication_transaction":
+            batches = {str(n) for n in range(206, 226)} | {"208a", "209a", "212a", "213a"}
+            batch = item.get("batch")
+            matches = (name.parent == Path("results/source_receipts") and batch in batches
+                       and name.name == "public_batch_" + batch + "_sources_4f20805d.json"
+                       and item.get("git_mode") == "100644")
         if member == "early_family_probe_export":
             parts = name.parts
             matches = (len(parts) == 6 and parts[:2] == ("results", "runs")
@@ -477,7 +487,8 @@ def main():
                 raise ValueError("Changed original regular file mode: " + item["path"])
             raw = path.read_bytes()
         blob = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
-        if member in ("completed_k17_free_export", "early_family_probe_export", "grip_refinement_detail_export"):
+        if member in ("completed_k17_free_export", "early_family_probe_export", "grip_refinement_detail_export",
+                      "completed_publication_transaction"):
             pointer = item["pointer"]
             if len(raw) == pointer["bytes"] and blob == pointer["git_blob"] and hashlib.sha256(raw).hexdigest() == pointer["sha256"]:
                 return False
@@ -552,7 +563,8 @@ def main():
         restored_held_spectra += sum(member in ("retired_held_spectrum", "earlier_positive_spectrum") for _, member in items)
         restored_contact_details += sum(member == "completed_contact_detail" for _, member in items)
         restored_readbacks += sum(member == "coarse_compressed_readback" for _, member in items)
-        restored_old_output_records += sum(member in ("completed_output_record", "completed_k17_free_export", "early_family_probe_export", "grip_refinement_detail_export")
+        restored_old_output_records += sum(member in ("completed_output_record", "completed_k17_free_export", "early_family_probe_export",
+                                                     "grip_refinement_detail_export", "completed_publication_transaction")
                                            for _, member in items)
     check_export_manifest_outputs(task, root, relative, records, export_manifests)
     record_prefetch_complete(blob_prefetch, len(records), len(sources), len(missing))
