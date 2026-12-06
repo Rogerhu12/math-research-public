@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [正的较小鞍盘与薄盖曲率窗](results/R940-a-smaller-saddle-disk-and-a-new-reflected-lid-keep-one-percent-curvature-room-in-the-hard-geometry-and-a-strict-complete-initial-diameter.md)：固定 Enneper 尺度，真实新 q=.8352、R=.47 的六跨球余>.001681，整初径≤4.64964639，已知硬片曲率余>1.071%，末初未标距离>.0115268。新全域管与共同 g 待证。[两真实圈点的连续设计上界](results/R940-two-points-of-one-saddle-rim-limit-the-curvature-room-of-a-continuum-of-smaller-reflected-lid-completions.md)覆盖 q=.80–.84，原四标及反射 quarter 下可用余<2%。
+
 - [已恢复初体的首个内在距离与径向曲率实算](notes/2026-12-06-the-first-intrinsic-distance-and-radial-curvature-system-on-the-restored-smooth-lobe-passes-its-physical-jacobian-but-accepts-no-shape-step.md)：305列真二jet导误6.174e−9；原native钟eikonal约715，1LP/8真幅0取，独曲率和自球拒绝；完整16746初点、线性系统与全部试体保留。
 
 - [整闭球全时双号管、正则性与双位移](results/R940-the-complete-raised-parallel-sphere-and-its-smooth-time-family-have-a-uniform-two-sided-tube-and-strict-marked-and-unmarked-motion.md)。498 个最后矩形已由 167 个真一维弧盒全部关闭，四域总面积恰为 4。新光滑族整时 reach ≥.499697，初径 <4.996302，材料位移 >1.4990975335，去标位移 >.034153；整物共同度量及固定参考精化仍待求解。
