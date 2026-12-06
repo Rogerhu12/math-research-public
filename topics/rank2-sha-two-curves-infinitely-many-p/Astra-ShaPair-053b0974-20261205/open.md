@@ -69,3 +69,8 @@
 ### R102 补充：两原完整源上的三维圆分作用之后
 
 全原源的三维moment表示精确只见圆分切向；rank2迫F₂及F_{p+1}恒0，Sel≥3时真plus各槽全零。原mixed carry的两个约束已付，所需实际圆分符号非零仍缺。 完整结果见[R102 补充：两原完整源上的三维圆分作用](results/R102-supplement-the-cyclotomic-action-on-the-three-original-moment-rows.md)。
+
+
+### R102 补充：原权二全层 chirp 与精确二维傅里叶自返之后
+
+原weight2固定j_d已给全部层精确双维DFT、自返共同符号和非零cell估值；两原signed标量是这些完整chirp的确切p进极限，仍需控制真实加权抵消。 完整结果见[R102 补充：原权二全层 chirp 与精确二维傅里叶自返](results/R102-supplement-the-original-weight-two-chirps-and-exact-tower-fourier-relation.md)。

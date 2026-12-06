@@ -594,3 +594,10 @@ n=2 的真父层 Θ₀=0 使 Σu²Θ₂ 在 char0 精确零，先整除 p 后得
 已证明的中间结果；完整证明：[R102-supplement-the-cyclotomic-action-on-the-three-original-moment-rows.md](results/R102-supplement-the-cyclotomic-action-on-the-three-original-moment-rows.md)。
 
 原完整 unsmoothed J_d 与 old Robert 的ω扇经 −6[β]^*(v²−[v]^*) 精确相等，β=f_d√d/F_d 在同一惰点为整单位，保全部实际columns与signed minors。Honda作用的首项A及次项B=A^p给F=f₁、M=f₂+f_{p+1}、Z=X−2M的真正三维表示：M→M−Tr(A)F，Z→Z−2Tr(A)M+Tr(A)²F；反圆分切向在此三行上为零。由逐列通常finite row，rank2两原F₂及F_{p+1}无条件0；Sel_p≥3时所有plus所需旧槽分别0，并给两个原mixed carry同余。rank2情形的真实首/二signed-minor作用仅见原圆分一阶/二阶符号，不提供它的非零。
+
+
+### R102 补充：原权二全层 chirp 与精确二维傅里叶自返
+
+已证明的中间结果；完整证明：[R102-supplement-the-original-weight-two-chirps-and-exact-tower-fourier-relation.md](results/R102-supplement-the-original-weight-two-chirps-and-exact-tower-fourier-relation.md)。
+
+从原weight2 Eichler积分和完整Gaussian CRT/Eisenstein继续，得到每个奇M的真实符号与固定old j_d在E1[M]上norm-chirp迹的char0等式。Kronecker双参数、最小old conductor、T₀ descent和原Fricke关系完全确定归一DFT：F_M j_d(S)=(-1/M)j_d([F(1+i)]⁻¹S)，两曲线同号。每个非零additive cylinder的原inverse-DFT cell均非零且价精确为−h+4/(p^{2l−2}(p²−1))；完整分布仍不有界。原两signed二阶系数因此有同一fixed weight2 integrand的任层精确和及p^{ceil(n/2)}误差，不经高权PW，也不改usual条件。单频非零仍不能排除真J_n²加权极限的抵消。

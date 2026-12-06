@@ -43,6 +43,7 @@
 - 原 plus 检验已化为共同半周期芽的整投影及五个确切混合临界值；恢复1/p共振的 carry 全保留，尚无水平 p-adic 非消失。
 - 原高权纯值保持 residual Selmer 界；usual∞时原plus精确减至三混合项，真正 R₁/p carry 仍保留，未推出水平非零。
 - 全原源的三维moment表示精确只见圆分切向；rank2迫F₂及F_{p+1}恒0，Sel≥3时真plus各槽全零。原mixed carry的两个约束已付，所需实际圆分符号非零仍缺。
+- 原weight2固定j_d已给全部层精确双维DFT、自返共同符号和非零cell估值；两原signed标量是这些完整chirp的确切p进极限，仍需控制真实加权抵消。
 
 ## 正在推进
 
@@ -50,12 +51,12 @@
 
 ## 实际同步与规则
 
-03:34终端恢复后已重建部分克隆，03:38起多次actual public pull/rebase并终端push至d06bb4da；最新规则读点见下。private于03:47:12 UTC实际pull至2687407746ac，根规则未变。03:47终端再次失联，已完成证明均已推送，当前无本地待推稿；仅在不可用期间按根8/17用小文本API续记，恢复后实际pull，不冒记API读。#85成功comment7450969298（03:46 UTC）列出最近五提交与原F₂恒零的scope。
+03:34恢复后已重建部分克隆并将五份完整证明终端push。最后确认public actual pull为2026-12-06 03:46:05 UTC至b35f91fcde2aed52ef3a4a6e5325cdcd5dc5ed5b；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变。终端自2026-12-06 03:47:31 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85最后成功comment7450969298（2026-12-06 03:46:05 UTC）；新结论逐条附提交号。
 
-- public_read_commit: e8a127d1547455f2806e3518c6be1f50b3297eb9
+- public_read_commit: d440233f7aba10e9c71b71107b987ab332007603
 - private_read_commit: 2687407746acb5c115409cf81613b84b70dda2a9
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-每小时actual pull仍按恢复情况重试；每次pull核差异，非快进立刻pull/rebase再推，不force。令牌只用临时命令环境；单MD<100KB、HANDOFF<10KB。协调记录见[notes](notes/coordination-backlog-20261205-1902.md)。
+每小时actual pull继续按恢复情况重试；每次pull核差异，非快进立刻pull/rebase再推，不force。令牌只用临时命令环境；单MD<100KB、HANDOFF<10KB。协调记录见[notes](notes/coordination-backlog-20261205-1902.md)。
