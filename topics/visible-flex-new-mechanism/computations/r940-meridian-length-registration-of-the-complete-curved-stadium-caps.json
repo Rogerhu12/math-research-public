@@ -1,0 +1,24 @@
+{
+  "source": "cef4473bacfd0ccdf72e5d109fa4bd23d81c1792",
+  "physical_cut": "0.4 x + y + 0.2 z, on the unrotated transverse cylinder",
+  "phases": [
+    0.025,
+    0.1,
+    0.95
+  ],
+  "waist_material_shift": "0.32*t/0.95",
+  "initial_metric": "d=.18 controlled return and complete obliquely cut high cap at zero phase",
+  "meridian_length_clock": {
+    "end_core_radius": 0.045,
+    "slope": 0.5,
+    "cross_start": 0.1,
+    "cross_end": 0.9
+  },
+  "initial_d2_cover": "retained",
+  "new_outputs": [
+    "all three relative Gram entries through the complete positive cap",
+    "complete return via the two true vertical frame components",
+    "angular Jacobian, meridian Jacobian and pole registration"
+  ],
+  "repeat_of_old_cap_solves": 0
+}
