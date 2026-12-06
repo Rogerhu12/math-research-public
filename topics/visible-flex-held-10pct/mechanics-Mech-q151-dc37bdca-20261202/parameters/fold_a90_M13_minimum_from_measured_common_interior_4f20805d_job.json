@@ -1,0 +1,18 @@
+{
+  "name": "a90-M13-minimum-from-actual-negative-interior-and-saved-source",
+  "script": "fold_a90_M13_measured_interior_and_connected_root_continuation_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a90_M13_minimum_from_measured_common_interior_4f20805d.json",
+    "--request-sha",
+    "96b2e4226334e4d1cd479e5076b80bd92526e5a8ec60ad101295eff881278f37",
+    "--minutes",
+    "265"
+  ]
+}

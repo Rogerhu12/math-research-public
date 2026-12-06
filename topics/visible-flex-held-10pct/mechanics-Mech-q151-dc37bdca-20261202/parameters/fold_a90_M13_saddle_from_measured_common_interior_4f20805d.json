@@ -1,0 +1,19 @@
+{
+  "role": "saddle",
+  "parent_archive": [
+    "parameters/read_a90_original_M13_connected_pair_and_source_cursors_4f20805d.json",
+    "0aa16979e0dd992b9389d8088a17a90beba1ae368cb31811622ec1eeeff7d845"
+  ],
+  "actual_readback": [
+    "results/runs/47589855947/extension-1-a90-original-M13-pair-and-M11-thinner-wall-readback/output/actual_M13_connected_pair_and_source_cursors.json",
+    "f64fd856a621a3793491d58ddb4defcd1efac2a7c3a8209381d7b56c03a2e1e3"
+  ],
+  "reader_sha256": "906ef128d9495501d4bfa20ffe83ff9ecb7f222a2e8a543b7704970f7ffe5857",
+  "middle": "61e6eee1e5400f6d01f096f96e935ab7fdff07cebe1fdd7530535618a0733ee6",
+  "nodes": {
+    "same_middle_M13": [
+      "results/runs/47589855947/extension-1-a90-original-M13-pair-and-M11-thinner-wall-readback/output/M13_original_sections/same_middle_M13.json",
+      "d706b56c261f8631b62523bf6dc6a8093ed159b0c3f7186ebd114957bf10d845"
+    ]
+  }
+}
