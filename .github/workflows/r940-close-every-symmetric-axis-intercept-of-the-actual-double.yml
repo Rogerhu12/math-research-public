@@ -1,0 +1,29 @@
+name: R940 test all centered symmetric equators from one old directed meridian
+on:
+  push:
+    paths: ['.github/workflows/r940-close-every-symmetric-axis-intercept-of-the-actual-double.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  comparison:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Restore and use the single existing directed cell
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/bd5b0e4ca5cc78864729b8fd6a63d53099e1a24d/topics/visible-flex-new-mechanism/scripts/r940_use_one_existing_meridian_box_to_test_all_centered_symmetric_geodesic_equators_in_the_horizontal_double.py' -o check.py
+          test "$(git hash-object check.py)" = 5998ac27cc592d53e30a325bd8f7fc069aa05b02
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15991400047/zip > first.zip
+          echo 'c903ae38efea1059b11e3daa8c12e77c36474a77e9da41711264140e4dc011e8  first.zip' | sha256sum -c -
+          unzip -j first.zip '*source.npz'
+          python -m pip install --only-binary=:all: numpy python-flint
+          python -u check.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: two-physical-axis-witnesses-excluding-every-centered-symmetric-equator
+          path: result/
+          retention-days: 28
