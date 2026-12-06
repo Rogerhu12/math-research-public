@@ -8755,6 +8755,14 @@
       "git_blob": "779633d6a41bdca2bd580490edd21bd9bf3bdd6e",
       "source_commit": "2f53b96d392ca883a3ce60a10e25f60052cab141",
       "producer_script": "inspect_registered_location_files_and_current_relative_references_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47694304106/extension-1-inspect-completed-publication-and-transport-registered-location-files/run.json",
+      "bytes": 2022,
+      "sha256": "ed681f39c106d3f9aa897eebbb28efdcd326b6eaba992d1b450b6c561b508ee8",
+      "git_blob": "2fa2547b1885812e2345cb7f9c2df5c4150a3ab1",
+      "source_commit": "182c15bdd463dc8880a0c7dc4e7db50be2a1fe33",
+      "producer_script": "inspect_registered_location_files_and_current_relative_references_4f20805d.py"
     }
   ]
 }
