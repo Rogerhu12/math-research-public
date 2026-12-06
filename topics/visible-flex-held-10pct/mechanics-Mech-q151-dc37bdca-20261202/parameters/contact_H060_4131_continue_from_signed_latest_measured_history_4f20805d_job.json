@@ -1,0 +1,30 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_first_phase_and_chronology_4f20805d.json",
+    "--plan-sha256",
+    "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--release-action",
+    "register",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H060_4131_continue_from_signed_latest_measured_history_4f20805d.json",
+    "--resume-sha256",
+    "1fd8ee50b1d1ed90928ae0bd13e603efc6172e403feee971465c95fb2d76f75a"
+  ],
+  "name": "contact-H060-fixed-free-from-last-actual-4131-state-through-first-return",
+  "script": "contact_H060_4131_continue_from_signed_latest_measured_history_4f20805d.py"
+}
