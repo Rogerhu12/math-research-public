@@ -1,0 +1,18 @@
+name: Smaller saddle rims and reflected-lid curvature room
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-smaller-hard-rims-reflected-floor-curvature-room-20261206.json'
+jobs:
+  rational-obstruction:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check every rational endpoint bound
+        run: python 'topics/visible-flex-new-mechanism/scripts/r940_certify_the_two_point_size_obstruction_for_a_continuum_of_smaller_saddle_disks_and_reflected_thin_lids.py'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: smaller-saddle-rim-rational-diameter-certificate
+          path: new-smaller-rim-rational-certificate.json
