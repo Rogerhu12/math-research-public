@@ -98,4 +98,4 @@ jobs:
           wait "$task_pid" || task_exit=$?
           publish_receipt
           exit "$task_exit"
-# Retry failed ENOBUFS metadata read with an explicit 32 MiB buffer.
+# Retry after source fix 315c65caa63fd832c1c5db804c6c15f23d4ecc27.
