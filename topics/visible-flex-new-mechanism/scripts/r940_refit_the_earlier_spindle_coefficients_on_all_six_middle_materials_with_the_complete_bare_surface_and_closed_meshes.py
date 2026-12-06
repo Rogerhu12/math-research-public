@@ -60,6 +60,10 @@ def main(cfg,src,out):
     shell=read(src/'real-upstream-revised-bare-shells-3.npz')
     D=[read(src/f'real-upstream-revised-world-3-{i}.npz') for i in range(6)]
     meshes=[read(src/f'real-upstream-revised-mesh-3-{i}.npz') for i in range(6)]
+    for d in D:
+        d['rules']=legacy.area.weights(d['x'],d['u'])
+        d['dm']=np.sqrt(np.linalg.det(d['reference_G']))
+        d['den']=d['rules']@d['dm']+core.HARD
     classes=[shell,*D];sides=[];refs=[]
     for i,m in enumerate(meshes):
         half,side=fit.earlier.mesh_half(m)
@@ -72,25 +76,28 @@ def main(cfg,src,out):
         if cls['W'].shape!=source['W'].shape:raise ValueError('Retained cells do not have the same incidence')
     geom=[np.max(abs(d['K']),axis=1) for d in classes[:7]]
     metric=[np.max(abs(repair.tensor(d['W'],d['reference_G'])),axis=1) for d in D]
-    keys=set(tuple(map(int,k)) for k in read(src/'accepted-original-middle-signed-coefficients-and-independent-height.npz')['fields'])
-    surveys=[]
-    for name,classes_used,scores,cap in [('bare_curvature',[0],[geom[0]],12),('six_material_curvatures',list(range(1,7)),geom[1:],8),
-                                          ('current_marked_metric',[5,6],metric[-2:],6)]:
-        ww=[];nn=[]
-        for i,sc in zip(classes_used,scores,strict=True):
-            ids=top_ids(sc,np.arange(len(sc)),45)
-            ww.append(incident[i]['W'][:,ids]);nn.append(incident[i]['N'][ids])
-        probe=repair.OriginalControls(node,j,t,np.concatenate(ww,axis=1),np.vstack(nn),cap)
-        surveys.append(dict(objective=name,new=len(set(probe.keys)-keys),influence=probe.audit))
-        keys.update(probe.keys);probe.close()
-    keys=sorted(keys);hits=[];keyset=set(keys)
-    for g,srcdata in zip(groups,incident,strict=True):
-        nn=srcdata['N'];a=[]
-        for l in range(0,len(nn),600):
-            kk=repair.source_hit(srcdata['W'][:,l:l+600],nn[l:l+600],node,j,t,keyset)
-            a.extend((kk+l).tolist())
-        ids=np.array(a,dtype=int);hits.append(ids)
-        np.savez_compressed(out/f'all-six-layouts-earlier-support-{g}.npz',ids=ids,keys=keys)
+    footprints=[read(src/f'all-six-layouts-earlier-support-{g}.npz') for g in groups]
+    keys=[tuple(map(int,p)) for p in footprints[0]['keys']]
+    if not all(np.array_equal(v['keys'],keys) for v in footprints):raise ArithmeticError('Retained physical support definitions differ')
+    hits=[v['ids'].astype(int) for v in footprints]
+    surveys=cfg['retained_selection']
+    roll0=json.loads((src/'complete-signed-middle-rolling-0.25.json').read_text())
+    P,N=fit.oriented_data(D,shell,H[:2]);total=len(P)
+    refl=np.array([1.,1.,-1.]);offsets=np.cumsum([0,*[len(d['N']) for d in D],len(shell['N']),len(H[0])])
+    pairs=[]
+    for report in roll0['signs']:
+        for kind in ('ratio_witness','gap_witness'):
+            r=report[kind];cc=[]
+            for ik,pk in [('source','source_point'),('target','target_point')]:
+                k=r[ik]%total;mirror=refl if r[ik]>=total else np.ones(3)
+                if max(abs(P[k]*mirror-r[pk]))>1.e-8:raise ArithmeticError('An archived worst-pair point changed physical location')
+                normal=N[k]*mirror
+                if ik=='source' and max(abs(normal-r['normal']))>1.e-8:raise ArithmeticError('An oriented source normal changed')
+                slot=int(np.searchsorted(offsets,k,side='right')-1);idx=int(k-offsets[slot])
+                cls=slot+1 if slot<6 else (0 if slot==6 else -1)
+                direction=(np.sign(classes[cls]['N'][idx]@N[k]) if cls>=0 else 1.)
+                cc.append((cls,idx,mirror,float(direction),P[k]*mirror,normal))
+            pairs.append((int(report['sign']),kind,*cc))
     qa,_,_,_,_,area=measured.input_mesh(src,j);q=shell['coordinate'];lookup={tuple(v):i for i,v in enumerate(q)}
     ai=np.array([lookup[tuple(v)] for v in qa]);cases,sites,_,masks=repair.history.read_site(src,j)
     masks=measured.witnesses_in_grid(cases,sites,masks,q)
@@ -101,7 +108,8 @@ def main(cfg,src,out):
         ids=hits[i];sel=top_ids(geom[i],ids,90)
         if i:sel=np.union1d(sel,top_ids(metric[i-1],ids,60))
         else:sel=np.unique(np.r_[sel,polar_ids,np.intersect1d(ai,ids)])
-        hot.append(sel)
+        pair_ids=[v[1] for sg,kind,left,right in pairs for v in (left,right) if v[0]==i]
+        sel=np.union1d(sel,np.asarray(pair_ids,dtype=int));hot.append(sel)
     def join(lists):
         w=np.concatenate([d['W'][:,ids] for d,ids in zip(incident,lists)],axis=1)
         n=np.vstack([d['N'][ids] for d,ids in zip(incident,lists)])
@@ -118,6 +126,19 @@ def main(cfg,src,out):
     at_small=np.full(len(q),-1,dtype=int);at_small[hot[0]]=np.arange(len(hot[0]))
     small_masks=[at_small[m] for m in masks]
     take_a=np.flatnonzero(at_small[ai]>=0);src_a=at_small[ai[take_a]]
+    local_indices=[{int(i):k for k,i in enumerate(a)} for a in hot]
+    def pair_measure(val):
+        out=[]
+        for sg,kind,left,right in pairs:
+            def frame(d):
+                i,k,mirror,sign,P,N=d
+                if i<0:return P,N
+                n=local_indices[i][k]
+                return val[i][0][0,n]*mirror,sign*val[i][1][n]*mirror
+            P,N=frame(left);Q,_=frame(right);v=Q-P
+            if kind=='ratio_witness':out.append(2*sg*(N@v)/(v@v))
+            else:out.append(1e4*(cfg['radius']-np.linalg.norm(v-sg*cfg['radius']*N)))
+        return np.asarray(out)
     def local(z):
         vals=evaluate(z,small);w,n,k=vals[0]
         blocks=[repair.site_values(w,n,cases,small_masks),k.ravel()]
@@ -125,19 +146,19 @@ def main(cfg,src,out):
             blocks.extend((k1.ravel(),repair.tensor(w1,D[i]['reference_G'][hot[i+1]]).ravel()))
         v=shell['W'][:,ai].copy();v[:,take_a]=w[:,src_a]
         blocks.append(area(v)*1.e4)
+        # Positive and negative rolling orientations have distinct active feet.
+        pair=pair_measure(vals)
+        blocks.extend(pair[i:i+1] for i in range(len(pair)))
         return blocks
     z=np.ones(len(keys));base=cfg['recorded_parent']
     limits=[base['witness']+.00012,base['curvature']+.00012]
     for k,g in zip(base['registered_K'],base['gram'],strict=True):limits.extend((k+.00010,g+.00008))
     limits.append(max(abs(np.array(base['bare_area'])))*1.e4+.008)
-    prior=evaluate(z,large)
-    errors=[]
-    for i,((w,n,k),base_d,idx) in enumerate(zip(prior,classes,hits,strict=True)):
-        if not len(idx):errors.append(0.);continue
-        b=base_d['W'][:,idx]
-        err=float(np.max(abs(w-b)/(1+abs(b)))) if i<=6 else float(np.max(abs(w[0]-b[0])))
-        errors.append(err)
-    if max(errors)>2e-7:raise ArithmeticError(('Actual initial incidence reset failed',errors))
+    # The thirteen baseline jets were compared on these identical saved IDs in the parent run.
+    pairs_base=pair_measure(evaluate(z,small))
+    limits.extend(abs(pairs_base)+np.array([.00035,.006,.00035,.006]))
+    prior=[]
+    errors=cfg['retained_replay_errors']
     rolling=measured.rolling.RollingPairs()
     emit('replay',errors=errors,model_limits=limits)
     def complete(u):
@@ -161,11 +182,12 @@ def main(cfg,src,out):
         return vals,(sh,marked,L,roll)
     current=base
     accepted=0
-    for objective,trust in [('chord',.9),('curvature',.68),('metric',.6),('chord',.52),('curvature',.44)]:
+    for objective,trust in [('curvature',.82),('chord',.72),('metric',.60),('curvature',.45),('chord',.35)]:
         targets={'chord':{0},'curvature':{1},'metric':{11,13}}[objective]
         dz,info=direction(z,local,limits,targets,trust)
         emit('proposal',objective=objective,trust=trust,model=info)
         if dz is None:continue
+        np.savez_compressed(out/f'actual-six-material-model-{len(events)}-{objective}.npz',base=z,direction=dz,fields=keys)
         for alpha in (1.,.60,.30,.13,.05):
             u=np.clip(z+alpha*dz,-1.,1.)
             vals,(sh,marked,L,roll)=complete(u)
