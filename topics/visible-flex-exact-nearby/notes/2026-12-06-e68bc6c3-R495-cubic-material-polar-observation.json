@@ -200,6 +200,72 @@
       ],
       "bestAngularPrice": 0.00013996733576908838,
       "radialCoefficientDegree": 3
+    },
+    {
+      "side": 1,
+      "harmonic": 1120,
+      "width": 24,
+      "cells": 768,
+      "length": 0.04,
+      "mapModes": 70,
+      "sampleAngles": 128,
+      "peak": 4.163188891407945,
+      "peakAt": 0.0028906250000000004,
+      "innerPeak": 4.163188891407945,
+      "outerPeak": 0.0005222926888499487,
+      "minJ": 0.9193359458442366,
+      "peakDriftMismatch": 8.658294094250928e-12,
+      "farWindowPeak": 0.0002348376545236014,
+      "angularDerivatives": "trigonometric interpolation of the complete sampled factored residual",
+      "angularFlux": [
+        {
+          "delta": 0.001,
+          "root": 1.5943452555626003,
+          "primitive": 0.001135815759772166,
+          "remainder": 2.5610851162793785e-7,
+          "total": 0.0021695026332863953,
+          "coreFactor": 0.00015182,
+          "primitiveFactor": 1.69697
+        },
+        {
+          "delta": 0.002,
+          "root": 1.5943452555626003,
+          "primitive": 0.001135815759772166,
+          "remainder": 2.5610851162793785e-7,
+          "total": 0.0023367584600888698,
+          "coreFactor": 0.000327339,
+          "primitiveFactor": 1.59785
+        },
+        {
+          "delta": 0.004,
+          "root": 4.163188891407945,
+          "primitive": 1.5390027367719806e-7,
+          "remainder": 3.262654889021111e-8,
+          "total": 0.0030211880128844203,
+          "coreFactor": 0.000725634,
+          "primitiveFactor": 1.53419
+        },
+        {
+          "delta": 0.008,
+          "root": 4.163188891407945,
+          "primitive": 1.5390027367719806e-7,
+          "remainder": 1.6942443046401104e-9,
+          "total": 0.0069589095443590085,
+          "coreFactor": 0.00167148,
+          "primitiveFactor": 1.44607
+        },
+        {
+          "delta": 0.0125,
+          "root": 4.163188891407945,
+          "primitive": 1.5390027367719806e-7,
+          "remainder": 5.69500555755749e-10,
+          "total": 0.012243607525283999,
+          "coreFactor": 0.00294087,
+          "primitiveFactor": 1.36583
+        }
+      ],
+      "bestAngularPrice": 0.0021695026332863953,
+      "radialCoefficientDegree": 3
     }
   ]
 }
