@@ -21,7 +21,7 @@ def bump(v):
 
 
 def support(v):
-    return bump((v-.56)/.25)-math.exp(-ELL*.5)*bump((v-.06)/.25)
+    return bump((v-0.5625)/.25)-math.exp(-ELL*.5)*bump((v-0.0625)/.25)
 
 
 def enter_last(m,depth):
@@ -50,7 +50,7 @@ def last_cell(m,z0,p):
         Q=base+LOW*d*support(v)
         if Q.min()<=0:raise ArithmeticError('lost positive physical slope')
         return np.stack([k*ELL*Z-m*m*Q*H,k*ELL**2/Q*Z-m*m*ELL*H]).ravel()
-    for a,b in zip((0.,.06,.31,.375,.5,.56,.81,.875),(.06,.31,.375,.5,.56,.81,.875,1.)):
+    for a,b in zip((0.,0.0625,0.3125,.375,.5,0.5625,0.8125,.875),(0.0625,0.3125,.375,.5,0.5625,0.8125,.875,1.)):
         sol=solve_ivp(dr,(a,b),y.ravel(),method='DOP853',rtol=2e-10,atol=5e-13)
         if not sol.success:raise ArithmeticError(sol.message)
         y=sol.y[:,-1].reshape(shape)
