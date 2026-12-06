@@ -1,0 +1,19 @@
+name: Stronger rolling balls at the saddle rim
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-point-52-rolling-balls-at-the-outer-saddle-rim-20261206.json'
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replay the exact three-variable shell comparison
+        run: node 'topics/visible-flex-new-mechanism/scripts/r940_certify_opposite_radius_point_52_balls_for_all_pairs_with_one_foot_on_the_Enneper_mouth.cjs' | tee complete-rim-shell-certificate.json
+        shell: bash
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exact-enlarged-rim-ball-certificate
+          path: complete-rim-shell-certificate.json
