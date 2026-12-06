@@ -95,7 +95,7 @@ R141 第二补篇已把原219全角写成原P137乘degree82参考腿后的真实
 R142 第一补篇已给同一marked norm在study与auxiliary两纤维的精确同步，以及所有precision固定G_p与真实L(τ)的study主单位。下一缺口仍是原J加权相对Weil读取与该数的auxiliary Kummer符号；仅固定四标、控制study单位或非零marked cofactor均未解决它。私957 R361 已完成固定29的实际比较，不能由该单p标定推出一般p。
 
 
-R142 第二补篇把first effective singular cofactor校准到fixed mixed theta root，并精确恢复原Hamilton在同p²窗口的remaining M_(Q,j1)。其乘法old δ投影却恒为零，不能直接套原Legendre加法投影。提高到p³时重新出现的Bδ、原signed source及λ(e)^p²和中心Nz须同时保留；实际角响应仍未证明。
+R142 第二补篇把first effective singular cofactor校准到fixed mixed theta root，并精确恢复原Hamilton在同p²窗口的remaining M_(Q,j1)。其乘法old δ投影却恒为零，不能直接套原Legendre加法投影。第三补篇已在p³保住Bδ、原signed source、λ(e)^p²和中心Nz；旧G与L(e)的j1独立供给已证。结合R363得到真实M_(j2)=−32i_p c_p/u·(137p j1L(e)+j3D/p)及ΔM_(j2)=4i_p u c_p p Δz。该响应中的c_p尚未证明非零，不能由两个几何字符独立而删掉它。
 
 
 ## 已接读的完整singular比较与当前缺口

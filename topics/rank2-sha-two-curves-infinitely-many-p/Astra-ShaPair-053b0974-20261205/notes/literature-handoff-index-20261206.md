@@ -87,3 +87,6 @@ For the already audited Lean commit f4299ce9096c29d65393aec86c31cfbd94ba0ac7, ro
 
 
 2026-12-06 20:46 UTC：[fixed29、actual old scalar 与原p-adic height范围再核](source-increment-fixed-29-and-marked-scalars-20261206.md)。私957 R359/R361、公1c92 R1已全文归先；AH/Rubin appendix与Wuthrich原文未给固定rank2曲线的水平非零。
+
+
+2026-12-06 21:18 UTC — 根核 Coates–Li, PLMS 121 (2020), §5 (5.7) 的[已刊原文](https://api.repository.cam.ac.uk/server/api/core/bitstreams/f04f256e-595e-4e01-8a4d-6565bc568f65/content)：height-one formal group在completed maximal unramified整数环上与G_m的unit-tangent同构，亦为本会R43所用Igusa事实。R142第三补篇仅用此局部群论；没有移用该论文针对另一family的p=2解析非零结论。

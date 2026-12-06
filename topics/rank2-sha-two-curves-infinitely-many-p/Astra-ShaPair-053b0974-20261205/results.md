@@ -207,3 +207,6 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 
 
 - [R143 两原全角的共同三次双变量截面](results/R143-a-common-degree-three-bivariate-theta-section.md)：精确137 Gauss重建、73横截群及3核下降从同一G_d重建两原双变量源，C_(9±i)=∓73用全整数区间证。原独立辅助标号和四倍因子保持；是两个不同的真实检验，未供共同水平非零。
+
+
+- [R142 第三补篇：下一奇异位的旧项与中心项](results/R142-third-supplement-independent-old-and-central-terms.md)：固定G的首tame系数、四维Minkowski的density-zero例外界、真实Kummer独立性及整层中心交换子给j1(G)、j1(L(e))所有成对值。接私R363精确恢复原M_(j2)及ΔM_(j2)=4i_p u c_p p Δz；该供给未证明c_p非零。

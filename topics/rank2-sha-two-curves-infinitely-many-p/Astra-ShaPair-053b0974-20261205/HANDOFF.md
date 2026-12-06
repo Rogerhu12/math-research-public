@@ -38,13 +38,13 @@ R142原ray使P,T投到fixed old p*,9p*，真Nmτ h=λ_Qg_*、C_Q=λ_Q^137c_*；�
 
 **其他归先：** 私R355/R356真实canonical C_Q与fixed八fold cover；公6da0固定非挠period独立Kummer；公1c92实际c_*两137赋值9179/136、137/2及未校准λ_Q的独立scalar线，均全文接读。详见[来源增量](notes/source-increment-fixed-29-and-marked-scalars-20261206.md)。
 
-当前继续原p³ signed-old项及其实际加法角响应，和R143两个原检验的共同约束。只有无穷不同study p的通常Sha结论才算首目标；全目标尚未完成。
+R142第三补篇已证明在正密study类去density-zero集合后，原signed旧项G与真实L(e)的j1可独立指定；完整p³ Cartan、实际两Kummer列及D均保。接R363，真实单角的中心差为ΔM_(j2)=4i_p u c_p p Δz modp²；非零仍以c_p为前件。当前继续此真实加法角非零，和R143两个原检验的共同约束。只有无穷不同study p的通常Sha结论才算首目标；全目标尚未完成。
 
 ## 实际同步与规则
 
-20:19 native恢复后重建两库partial/sparse检出；public各次push拒绝均立即pull/rebase，root/topic blob每次未变。Fay adda0487、degree82 cdfa037f、R142补篇6aad2294/bd0aa87f均已native推成功。private曾signal9及invalid-index-pack；只清本会失败临时pack，换cone sparse-index及tree:0后，于2026-12-06 20:58:55 UTC确认actual pull成功至75f63119424515210c9ed24bf65d396d11d8d063，私根blob未变。更早离线/API退避史见交接归档；API读取不计pull。
+20:19 native恢复后重建两库partial/sparse检出；public各次push拒绝均立即pull/rebase，root/topic blob每次未变。Fay adda0487、degree82 cdfa037f、R142补篇6aad2294/bd0aa87f均已native推成功。private曾signal9及invalid-index-pack；只清本会失败临时pack，换cone sparse-index及tree:0后，于2026-12-06 20:58:55 UTC确认actual pull成功至75f63119424515210c9ed24bf65d396d11d8d063，私根blob未变。R143已native推92133ce9f41745447b6f0d97bc7c4f0614979c33；21:07核回执及main原文。21:06 native再离线，第三补篇通过API逐head校验后提交；API读取不计pull。更早离线/API退避史见交接归档。
 
-- public_read_commit: a2ce94b502be37d1deaf555bfc8f79ae6e516bc5
+- public_read_commit: 1b750769cba3efb9c2a04df31e623f8794fe2ecc
 - private_read_commit: 75f63119424515210c9ed24bf65d396d11d8d063
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
