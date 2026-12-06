@@ -1,0 +1,18 @@
+{
+  "name": "a60-M11-coupled-fold-from-its-two-measured-M9-fields",
+  "script": "fold_K81_and_affine60_coupled_M11_centers_from_actual_M9_fields_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a60_M11_local_coupled_fold_from_its_two_measured_M9_centers_4f20805d.json",
+    "--request-sha",
+    "d2e081b8654bf25d2f7289b1e01120ccb9ef3c4e4874a6871b299155691d1128",
+    "--minutes",
+    "265"
+  ]
+}
