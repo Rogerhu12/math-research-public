@@ -1,0 +1,327 @@
+{
+  "identity": {
+    "contract": "13895d89ba3762a79ed9184c1a68e7ba7a91c8e50603d2637cb4a042b769aeeb",
+    "request_sha256": "7816b55c0815e7ec326a54593048a51db32202a34ba814a68fb8dd69d9be05b1"
+  },
+  "source": {
+    "archive_id": 15995058884,
+    "archive_bytes": 3686529608,
+    "archive_sha256": "f492bc5ab983c0d4d8be76c1127ce9dda833555f5c8b6645f20ab78a83ee909f",
+    "job_id": 146001967711,
+    "run_id": 47624028778
+  },
+  "h_mm": 0.00218,
+  "degree": 90,
+  "physical": 6084,
+  "fixed_C_S": 6076,
+  "original_middle": "61e6eee1e5400f6d01f096f96e935ab7fdff07cebe1fdd7530535618a0733ee6",
+  "interior": [
+    {
+      "parent": "61e6eee1e5400f6d01f096f96e935ab7fdff07cebe1fdd7530535618a0733ee6",
+      "C_mm": 7.571154714225928,
+      "G5_state": "e7f00c0e3cc6fb70b453e737f5dac2838fb84608e71db70640d559b6f02f19af",
+      "by_rule": {
+        "G3": {
+          "state": "points/same_middle_M15/G3/states/3c56df31f2371350e673104b8886927a391fff519cbda90fa717b629beb5b132.npz",
+          "state_sha256": "3c56df31f2371350e673104b8886927a391fff519cbda90fa717b629beb5b132",
+          "x_sha256": "c5ef391f187755ea33f24e76ffb918b1fe21273a320a899f8177b5347cde931b",
+          "index": "53ebd66ad794c39a9fe40802531064901db9438df3a6dbc6f45167d6734f0c6c",
+          "C_mm": 7.571154714225928,
+          "force_N": -7.067267414906426e-08,
+          "relaxed_force_N": -7.067267585965838e-08,
+          "k_N_per_mm": 1.1167664226066683e-07,
+          "fixed_section_positive": true,
+          "section_g_inf": 1.415471606681309e-14,
+          "fixed_lambda_min": 2.118405656244777e-05,
+          "source_observables": {
+            "energy_J": 7.7214048649416e-09,
+            "membrane_J": 8.439684882492046e-10,
+            "bending_J": 6.877436376692396e-09,
+            "mid_abs": 1.321380371905766e-05,
+            "exterior_abs": 3.50255565329602e-05,
+            "interior_abs": 4.3001983023267364e-05
+          }
+        },
+        "G5": {
+          "state": "points/same_middle_M15/G5/states/e7f00c0e3cc6fb70b453e737f5dac2838fb84608e71db70640d559b6f02f19af.npz",
+          "state_sha256": "e7f00c0e3cc6fb70b453e737f5dac2838fb84608e71db70640d559b6f02f19af",
+          "x_sha256": "c5ef391f187755ea33f24e76ffb918b1fe21273a320a899f8177b5347cde931b",
+          "index": "8d26c44ddc696a760285d168557888c279ad9b97b5c2afd96e7b2992c9e34a6e",
+          "C_mm": 7.571154714225928,
+          "force_N": -7.067288863082309e-08,
+          "relaxed_force_N": -7.067267480297312e-08,
+          "k_N_per_mm": 1.116766343542347e-07,
+          "fixed_section_positive": true,
+          "section_g_inf": 2.1190292031950414e-11,
+          "fixed_lambda_min": 2.118405656547809e-05,
+          "source_observables": {
+            "energy_J": 7.721404825152397e-09,
+            "membrane_J": 8.439684456337031e-10,
+            "bending_J": 6.877436379518694e-09,
+            "mid_abs": 1.3218178575540708e-05,
+            "exterior_abs": 3.502646207136953e-05,
+            "interior_abs": 4.3001983023267364e-05
+          }
+        }
+      },
+      "force_interval_N": [
+        -7.117967986731696e-08,
+        -7.016588356647926e-08
+      ],
+      "slope_interval_N_per_mm": [
+        1.1167659072888085e-07,
+        1.1167668588602068e-07
+      ],
+      "force_sign": -1
+    }
+  ],
+  "branches": {
+    "minimum": {
+      "common_middle": "e7f00c0e3cc6fb70b453e737f5dac2838fb84608e71db70640d559b6f02f19af",
+      "status": null,
+      "steps": [
+        {
+          "parent": "e7f00c0e3cc6fb70b453e737f5dac2838fb84608e71db70640d559b6f02f19af",
+          "state": "54447230c9fad18fe84fa89d3b3058be4a7d7758c001fb32b5bd77843652d277",
+          "C_mm": 7.896424299459699,
+          "accepted": true,
+          "force_interval_N": [
+            -5.235444548675705e-11,
+            9.807286235468428e-10
+          ],
+          "slope_interval_N_per_mm": [
+            3.3352381630420845e-07,
+            3.335238748215605e-07
+          ]
+        }
+      ],
+      "root": null
+    }
+  },
+  "accepted_pair": null,
+  "incomplete": {
+    "status": "time_budget",
+    "reason": "Time budget ended; continue from the last stored field"
+  },
+  "status": null,
+  "report_sha256": "687a08d30e5f740577b3950762f0575c09a36f9748f657378a3e48ac01f871cb",
+  "actual_frame": {
+    "levels": {
+      "old_M": 13,
+      "new_M": 15,
+      "K": 65,
+      "old_size": 5280,
+      "new_size": 6060,
+      "new_cartesian_coordinates": 780,
+      "unchanged_extra_fields": 15,
+      "material_rings": [
+        0.002078843969051865,
+        0.002078843969051865
+      ],
+      "levels": [
+        {
+          "old_size": 5280,
+          "new_size": 6060,
+          "meridian_columns": 65,
+          "retained_coordinate_sha256": "59056f7d79823a190af665290db49dfa22911dc85ad383f7f0974e0fafa3c5c4"
+        }
+      ],
+      "new_natural_metric_rank_checked": false
+    },
+    "physical_new_columns": {
+      "old_M": 13,
+      "new_M": 15,
+      "first_global_mode_row": 27,
+      "worst_column_index_format": "added-mode row starting at first_global_mode_row, then meridian column (zero-based)",
+      "scalar_columns": 260,
+      "cartesian_coordinates": 780,
+      "spherical_columns": 260,
+      "local_columns": 0,
+      "source_native_and_independent_material_points": 79304,
+      "maximum_relative_bound_by_jet": [
+        6.38378239159465e-14,
+        5.735734930174503e-14,
+        7.272760711770012e-14,
+        5.164181480463048e-14,
+        6.274765215990314e-14,
+        7.101248261825724e-14
+      ],
+      "maximum_absolute_bound_by_jet": [
+        6.38378239159465e-14,
+        1.595168441781425e-12,
+        9.652719423929071e-13,
+        6.002665031701326e-11,
+        2.445756952772844e-11,
+        1.3195113059087476e-11
+      ],
+      "worst_column_by_jet": [
+        [
+          0,
+          61
+        ],
+        [
+          0,
+          51
+        ],
+        [
+          0,
+          61
+        ],
+        [
+          0,
+          51
+        ],
+        [
+          0,
+          51
+        ],
+        [
+          1,
+          61
+        ]
+      ],
+      "method": "Normalized associated Legendre functions and polar ODE, independent truncated powers, explicit azimuthal sine/cosine derivatives on every Cartesian column.",
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    "retained_control_error": 2.756337005217157e-17,
+    "natural_reference": {
+      "reference_h_mm": 0.024,
+      "retained": 5304,
+      "added": 780,
+      "old_sha256": "94f70a7d4d42eec9e8304c8524446b314929388b8edc6623c045c33fbb68c491",
+      "new_sha256": "d80ed146b389ddb8dc5f013a93305761e1e998690678ef8c3f9a849aeb2a24eb",
+      "maximum_three_action_relative": 2.394757722446023e-15,
+      "relative_rectangular_skew": 7.544905042205457e-17
+    },
+    "new_size": 6084,
+    "old_fixed_rank": 5296,
+    "new_fixed_rank": 6076,
+    "added_rank": 780,
+    "retained_indices_sha256": "4c1eb863eed485422b0164fa923b1d91638d0a74ead45479eec03ae6cf9ac5ee",
+    "whitening_infinity": 7.694878758224037e-07,
+    "control_and_pose_max": 5.924327695083775e-11,
+    "fixed_basis_sha256": "0d1d0de2b4c1ac9542a06dec4ed87108bd92f466b47adfc795539ef6dd34739c",
+    "lift_sha256": "6e46b681000f1d2323bbb6fac0923eab41bd401adfda664d8887027f2b72d906",
+    "source_geometry_grid": {
+      "q": {
+        "shape": [
+          616
+        ],
+        "dtype": "<f8",
+        "sha256": "6aac04b95702db4fb5a9a85be5e02c6529c7ca5297af3f0fceec43c4bf4f8a32"
+      },
+      "w": {
+        "shape": [
+          616
+        ],
+        "dtype": "<f8",
+        "sha256": "b3552932ab5826c48a34f586d93c79a3e9d9ece442a90d946ac3b9993971bb1c"
+      },
+      "u": {
+        "shape": [
+          128
+        ],
+        "dtype": "<f8",
+        "sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+      },
+      "d": {
+        "shape": [
+          616
+        ],
+        "dtype": "<f8",
+        "sha256": "05be9a8a77226e735a77d1b53ce33e0a9c020f34c408c908c15e3b3ba408f29c"
+      },
+      "dq": {
+        "shape": [
+          616
+        ],
+        "dtype": "<f8",
+        "sha256": "0edef71b6a28a8bf32643499bfb4291f052005c1c5e23a010084e33be083cfc8"
+      },
+      "dqq": {
+        "shape": [
+          616
+        ],
+        "dtype": "<f8",
+        "sha256": "a50d3c4d5daaf81dc0b0ec3a602cd3f80001df29193822d59d54a9e63f9e2193"
+      },
+      "side": {
+        "shape": [
+          616
+        ],
+        "dtype": "<f8",
+        "sha256": "aa2cfaebfee7b5bbab20846b92e8a63dd7e3f34961fea3535212b5e77ea6b3b7"
+      },
+      "polar": {
+        "shape": [
+          616
+        ],
+        "dtype": "<f8",
+        "sha256": "2fe74b435deaece9ee64a4b9cfcc23cc49420443bcdfecd9ff33136ae64f7f45"
+      },
+      "polq": {
+        "shape": [
+          616
+        ],
+        "dtype": "<f8",
+        "sha256": "8402d391d4d953ab18b3de7c624c025937867305897d8424466e89834d90b8c6"
+      },
+      "polqq": {
+        "shape": [
+          616
+        ],
+        "dtype": "<f8",
+        "sha256": "2a636639c3ba8b1a04e7933d18522ccd826c453671ee36bc78b63d550ebc737c"
+      },
+      "y0": {
+        "shape": [
+          6,
+          616,
+          128,
+          3
+        ],
+        "dtype": "<f8",
+        "sha256": "f685d5d0562414abd95b365bc7f9dbef7a83a9fc38189566f79043d5ff508732"
+      },
+      "yr": {
+        "shape": [
+          6,
+          616,
+          128,
+          3
+        ],
+        "dtype": "<f8",
+        "sha256": "7b257be0c28ac472534cf12f62c419c7edd382b6ff7da95fa9e035c9212959b4"
+      },
+      "samples": {
+        "shape": [
+          6,
+          616,
+          256,
+          3
+        ],
+        "dtype": "<f8",
+        "sha256": "629e8b8c0ed6e8ca6a3733aa417ea204ca5bf50b175cc556b576823f1da89567"
+      }
+    },
+    "old_35_target_scope": "Same 24 resolved columns and 11 legacy labels as the source."
+  },
+  "source_records": {
+    "minimum-M15-01": {
+      "member": "actual_M15_source_records/minimum-M15-01.json",
+      "bytes": 2781,
+      "sha256": "daa8c2b373391bd131e74ba9828cd933f43a019fdc883c679316dc0da23587d1"
+    },
+    "minimum-M15-02": {
+      "member": "actual_M15_source_records/minimum-M15-02.json",
+      "bytes": 1436,
+      "sha256": "35461891a50dd3cd69ce830350106ee0cc6eb842d0456f087f994e9d9fea94be"
+    },
+    "same_middle_M15": {
+      "member": "actual_M15_source_records/same_middle_M15.json",
+      "bytes": 2894,
+      "sha256": "e97ad80c4763c3b761b201b7d3e8bc5396225788e4e397cc09cdc10bb34cd4af"
+    }
+  }
+}

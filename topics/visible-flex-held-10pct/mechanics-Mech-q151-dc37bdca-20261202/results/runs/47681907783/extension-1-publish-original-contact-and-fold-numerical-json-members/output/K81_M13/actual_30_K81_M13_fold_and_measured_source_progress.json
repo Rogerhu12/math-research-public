@@ -1,0 +1,89 @@
+{
+  "degree": 30,
+  "K": 81,
+  "M": 13,
+  "reference_h_mm": 0.05,
+  "physical": 6600,
+  "fixed_C_S": 6592,
+  "old_fold_h_mm": 0.004209207349146068,
+  "old_fold_C_mm": 6.552759012829719,
+  "affine_chord": null,
+  "contract": "acf496f0067b5e4750d658becabed53d7973173c5019d39d6e0e7a57b49365ec",
+  "identity": {
+    "contract": "acf496f0067b5e4750d658becabed53d7973173c5019d39d6e0e7a57b49365ec",
+    "request_sha256": "2135da29e5aaf5592df7668d78ebd1bdf85c566fa1c54cb7cd0aaa51af3f24bc"
+  },
+  "producer": {
+    "run_id": 47645286909,
+    "job_id": 146068740975,
+    "archive_id": 15996054168,
+    "archive_bytes": 3393860712,
+    "archive_sha256": "5a1d8a8b5581b9501cb9498440b65080cd6ac4ea9113cd13d10a9290711be6e0"
+  },
+  "stops": {
+    "incomplete.json": {
+      "status": "time_budget",
+      "reason": "Time budget ended; continue from the last stored field"
+    }
+  },
+  "report_sha256": "4723163a510d627d814977d6a31d3c7744d18e644249725afd78356c3f19ba63",
+  "status": null,
+  "native_M13": {
+    "member": "actual_30_K81_M13_native_frame.json",
+    "sha256": "25ab1ee6a4f9779a1cfb92c787d139639ce23a1fcf90e6f47ed4cbae4f32ec01",
+    "complete": true
+  },
+  "source_cursors": {
+    "points/center-G3-01/G3": {
+      "member": "source_cursors/points_center-G3-01_G3.json",
+      "bytes": 2383,
+      "sha256": "82a5d4cd7c519fd15ce585e334f9c4257c5347352451799e402554498d602cb1"
+    },
+    "points/center-G5-01/G5": {
+      "member": "source_cursors/points_center-G5-01_G5.json",
+      "bytes": 1495,
+      "sha256": "bbf061cba8763dcca4a3821e4603f4aff556238e080ebd75da00514672c38ce5"
+    },
+    "points/embedded_M11_fold_in_M13/G3": {
+      "member": "source_cursors/points_embedded_M11_fold_in_M13_G3.json",
+      "bytes": 2152,
+      "sha256": "842b422a3ec6780599618652e0b5c806952ed286ced34f7abe82a018cdf5a24f"
+    },
+    "points/embedded_M11_fold_in_M13/G5": {
+      "member": "source_cursors/points_embedded_M11_fold_in_M13_G5.json",
+      "bytes": 2070,
+      "sha256": "950e33952116b228cc002cce1430a2163de30e967adacea68ed6aef42bdadc35"
+    },
+    "points/original_interior/G5": {
+      "member": "source_cursors/points_original_interior_G5.json",
+      "bytes": 345,
+      "sha256": "114fb6c2fe565e5dd8b15de2fe4f68aad4a30779519c17e40b6ccfad9ea9dd0b"
+    }
+  },
+  "initial_sections": {
+    "G3": {
+      "member": "initial_sections/G3.json",
+      "bytes": 1516,
+      "sha256": "9e310e1768a96ec3a3f09026dd36a4bc8e917b55411b472868cca4a17fd41498"
+    },
+    "G5": {
+      "member": "initial_sections/G5.json",
+      "bytes": 1514,
+      "sha256": "4b8526e95098caf23de51231c66c479b8465de3b1e85e8535f065c478279abf0"
+    }
+  },
+  "trials": {
+    "01": {
+      "member": "trials/01.json",
+      "bytes": 2392,
+      "sha256": "bd566b95fdd4b1ebeff6c58fc0ed8ae6d2c33e16ccc1351a9245cde03ce777e3"
+    }
+  },
+  "measured_centers": {
+    "G3": {
+      "member": "measured_centers/G3.json",
+      "bytes": 3736,
+      "sha256": "0878a732616c18b95a76aefd9d61b1284e1f982e88e182b6904dc77253e9917f"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "source_cursors": {
+    "points/minimum-M15-02/G3/states/blocks/full_section/index.json": {
+      "member": "points/minimum-M15-02/G3/states/blocks/full_section/index.json",
+      "sha256": "fd6b4842c21aa7c794127f29f9912415e3b99f898a4387f56aad8caa1e5d7b33",
+      "completed": 194,
+      "total": 328,
+      "contract": "1fd8a61e0bda6716938b0d68b8c13253f5b44f8ac8115d9eb053064e48be9051"
+    }
+  },
+  "latest_states": {
+    "points/minimum-M15-02/G3/progress.json": {
+      "member": "points/minimum-M15-02/G3/states/331d328e9032401d4ed24a120e8d893edb3ce131fb3df196b7f1026e97266495.npz",
+      "progress_sha256": "34a6f2cb6502fa2675f76638c35a880acf31be2709ccdc927b1a6516b2f1e7c0",
+      "checkpoint_sha256": "331d328e9032401d4ed24a120e8d893edb3ce131fb3df196b7f1026e97266495",
+      "x_sha256": "08c2ecd84ca0070ff394975b808e860db2235b1abebd281b0408836774ed4b9a",
+      "C_mm": 8.120859933087063,
+      "h_mm": 0.00218,
+      "order": 3,
+      "status": "assembling_source_section",
+      "parent": {
+        "C_mm": 7.896424299459699,
+        "incoming_h_mm": 0.00218,
+        "predicted_C_mm": 8.120859933087063,
+        "state": "points/minimum-M15-01/G5/states/54447230c9fad18fe84fa89d3b3058be4a7d7758c001fb32b5bd77843652d277.npz",
+        "state_sha256": "54447230c9fad18fe84fa89d3b3058be4a7d7758c001fb32b5bd77843652d277",
+        "x_sha256": "a69d13b80c021b817fe31483a686fdde81534559d82fcbdd550c34876156a129"
+      }
+    }
+  }
+}

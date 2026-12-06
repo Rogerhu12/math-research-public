@@ -1,0 +1,217 @@
+{
+  "matrix": {
+    "member": "reference_matrices/9b1c61a31929abdbbff37a9726275e574ea2423140b1da00e2c0d8a8d4836732/index.json",
+    "sha256": "8e51c92173b69b79722b59db033d6df19db379690849ee98d2dddb9452230b9d",
+    "dimension": 6600,
+    "matrix_sha256": "2c2b764ce8e68eb148cb9771c4a36e34025143549a53b74a1387a291c749e596"
+  },
+  "coordinates": "reference_matrices/acf496f0067b5e4750d658becabed53d7973173c5019d39d6e0e7a57b49365ec/K81_M13_physical_coordinates.json",
+  "complete": true,
+  "D_sha256": "9903e623be83325ae6f8c5dd36a34f43b41837153477580215882c88f7fe01e3",
+  "L_sha256": "c1423e4f5931ece5fafd6da2923122d61e5add8b39710fe0b0594c2357d9976e",
+  "one_mm_radial_lift_sha256": "3cf74e5d203ab058ec71bc35bc2f5262c123e43ad17ade75c177bb470d2e2b92",
+  "coordinate_index_sha256": "4765777fcc38a34967326bb415f854aeb7700da4463bee214365a6a42c89af31",
+  "coordinate_npz_sha256": "873bda5bcd1e1ff094076a3ca644c437b8c2e280e24e1d6a59391e248a2788aa",
+  "original_frame_witness": {
+    "levels": {
+      "old_M": 11,
+      "new_M": 13,
+      "K": 81,
+      "old_size": 5604,
+      "new_size": 6576,
+      "new_cartesian_coordinates": 972,
+      "unchanged_extra_fields": 15,
+      "material_rings": [
+        0.0027717919587358225,
+        0.0027717919587358225
+      ],
+      "levels": [
+        {
+          "old_size": 5604,
+          "new_size": 6576,
+          "meridian_columns": 81,
+          "retained_coordinate_sha256": "17ed97726f5691ee570929dd359c0b3e48b1ed33fdd744ef33e8e454dcc6f9ee"
+        }
+      ],
+      "new_natural_metric_rank_checked": false
+    },
+    "physical_new_columns": {
+      "old_M": 11,
+      "new_M": 13,
+      "first_global_mode_row": 23,
+      "worst_column_index_format": "added-mode row starting at first_global_mode_row, then meridian column (zero-based)",
+      "scalar_columns": 324,
+      "cartesian_coordinates": 972,
+      "spherical_columns": 324,
+      "local_columns": 0,
+      "source_native_and_independent_material_points": 59848,
+      "maximum_relative_bound_by_jet": [
+        9.093504490094572e-14,
+        8.617909120440021e-14,
+        9.632389665893397e-14,
+        7.325775127855331e-14,
+        9.156939406255834e-14,
+        9.461389042633083e-14
+      ],
+      "maximum_absolute_bound_by_jet": [
+        9.792167077193881e-14,
+        3.5456082514429e-12,
+        1.3484191906756053e-12,
+        1.552962203277275e-10,
+        4.5474601242399274e-11,
+        1.721825496835979e-11
+      ],
+      "worst_column_by_jet": [
+        [
+          2,
+          80
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          2,
+          80
+        ],
+        [
+          2,
+          80
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          3,
+          80
+        ]
+      ],
+      "method": "Normalized associated Legendre functions and polar ODE, independent truncated powers, explicit azimuthal sine/cosine derivatives on every Cartesian column.",
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    "retained_control_error": 3.6669316941565895e-17,
+    "natural_reference": {
+      "reference_h_mm": 0.05,
+      "retained": 5628,
+      "added": 972,
+      "old_sha256": "a4ef924195259ee656949300ce2318115037743c08a5a1b3f353b3c299cfb38c",
+      "new_sha256": "2c2b764ce8e68eb148cb9771c4a36e34025143549a53b74a1387a291c749e596",
+      "maximum_three_action_relative": 1.7239587750488225e-15,
+      "relative_rectangular_skew": 7.572085810866949e-17
+    },
+    "new_size": 6600,
+    "old_fixed_rank": 5620,
+    "new_fixed_rank": 6592,
+    "added_rank": 972,
+    "retained_indices_sha256": "f2d79060c8cc1b915579c63eae0fbb27003a0ad1c859a1efca1a44d9629a94c0",
+    "whitening_infinity": 4.980292480102365e-07,
+    "control_and_pose_max": 5.792344381916337e-11,
+    "fixed_basis_sha256": "9903e623be83325ae6f8c5dd36a34f43b41837153477580215882c88f7fe01e3",
+    "lift_sha256": "c1423e4f5931ece5fafd6da2923122d61e5add8b39710fe0b0594c2357d9976e",
+    "source_geometry_grid": {
+      "q": {
+        "shape": [
+          464
+        ],
+        "dtype": "<f8",
+        "sha256": "e127bb9b8e60a4cd5b39f0a863e324cdde91d121071761859a3efa2b9c2b208b"
+      },
+      "w": {
+        "shape": [
+          464
+        ],
+        "dtype": "<f8",
+        "sha256": "fc2cc36fbe0216ba43d6761df238990e1d84251f84be72b09c43ac1d4da6e6c4"
+      },
+      "u": {
+        "shape": [
+          128
+        ],
+        "dtype": "<f8",
+        "sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+      },
+      "d": {
+        "shape": [
+          464
+        ],
+        "dtype": "<f8",
+        "sha256": "fab90de4486500c52dbe0b79fffd7059faef94ef9694dcfed3a950464775a44c"
+      },
+      "dq": {
+        "shape": [
+          464
+        ],
+        "dtype": "<f8",
+        "sha256": "b7a93903f95d991f33cfcce997a0f7c92c11555db6a285e80c9aea2e6f840489"
+      },
+      "dqq": {
+        "shape": [
+          464
+        ],
+        "dtype": "<f8",
+        "sha256": "065d9a4b3da8f9ba1a090d564ac2840afb1d1afaa8c290fee60fa341be817a5d"
+      },
+      "side": {
+        "shape": [
+          464
+        ],
+        "dtype": "<f8",
+        "sha256": "4e7277b61fb7f956060d4d14439fc32f3181d4f1ad6ccc4d64f213d9ee947be1"
+      },
+      "polar": {
+        "shape": [
+          464
+        ],
+        "dtype": "<f8",
+        "sha256": "6f66fe01bac009c8ad4716527ed411e8dd75adcb2c699e89ec81012329dde101"
+      },
+      "polq": {
+        "shape": [
+          464
+        ],
+        "dtype": "<f8",
+        "sha256": "88af9d837d41baf5bf3c5808278bcea5ee2bb308badd7b795a9c0c38985fbe6d"
+      },
+      "polqq": {
+        "shape": [
+          464
+        ],
+        "dtype": "<f8",
+        "sha256": "fbc6f1ed53b77d2a7165caf83e402319b05c8b89a95d95265de1a7216bd853f5"
+      },
+      "y0": {
+        "shape": [
+          6,
+          464,
+          128,
+          3
+        ],
+        "dtype": "<f8",
+        "sha256": "9764ec85bd352553b573d2b773112e871e3ba70d95632e2856fb2dd2e46f7bbb"
+      },
+      "yr": {
+        "shape": [
+          6,
+          464,
+          128,
+          3
+        ],
+        "dtype": "<f8",
+        "sha256": "dd91e9e00339e19015dc65c8fbe2120020e07c14b13a203822a8c3239f42b1b0"
+      },
+      "samples": {
+        "shape": [
+          6,
+          464,
+          256,
+          3
+        ],
+        "dtype": "<f8",
+        "sha256": "a0f010196302413649052cb76ca2c216d9aff484bffe7588e308a9941e811f9d"
+      }
+    },
+    "old_35_target_scope": "Same 24 resolved columns and 11 legacy labels as the source."
+  }
+}

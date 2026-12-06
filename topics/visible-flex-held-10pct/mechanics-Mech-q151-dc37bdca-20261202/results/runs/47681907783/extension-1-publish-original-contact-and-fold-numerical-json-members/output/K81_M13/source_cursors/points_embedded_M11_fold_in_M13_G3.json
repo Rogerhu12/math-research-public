@@ -1,0 +1,42 @@
+{
+  "state": {
+    "member": "points/embedded_M11_fold_in_M13/G3/states/33169d42d70eaac59365e3665dae6525bd0322b0efe227b0d661249ed6adff55.npz",
+    "progress_sha256": "6cea82a40d749ddd9ff11e3d5cc646c5a998abd0ae1b6ace8f9224e8526c0c82",
+    "checkpoint_sha256": "33169d42d70eaac59365e3665dae6525bd0322b0efe227b0d661249ed6adff55",
+    "x_sha256": "586fbbdb786856236b04f54d1c21774a6ada69e9ef4cb9cb867787b735279f6d",
+    "parent": {
+      "C_mm": 6.552759012829719,
+      "incoming_h_mm": 0.004209207349146068,
+      "predicted_C_mm": 6.552759012829719,
+      "state": "47619107750/q151-extension-47619107750-1-a30-M11-coupled-fold-from-its-two-measured-M9-fields/points/center-G3-02/G3/states/db8cbe1435f888853f46f4fe8e891b6ffc32431f398f7dd54f9f3571c7a20bea.npz",
+      "state_sha256": "db8cbe1435f888853f46f4fe8e891b6ffc32431f398f7dd54f9f3571c7a20bea",
+      "x_sha256": "40e2153790d9a7735ce75dd7feab69f63c5ae7a49003a5faeeedb6bbfa5938da"
+    },
+    "h_mm": 0.004209207349146068,
+    "C_mm": 6.552759012829719,
+    "status": "solved",
+    "fixed_section_D_sha256": "9903e623be83325ae6f8c5dd36a34f43b41837153477580215882c88f7fe01e3",
+    "one_mm_radial_lift_sha256": "3cf74e5d203ab058ec71bc35bc2f5262c123e43ad17ade75c177bb470d2e2b92",
+    "source_block_coverage": {
+      "full_section": {
+        "completed_blocks": 328,
+        "contract_sha256": "3a09016a8a827d02a894f47f53a3172adb13432645ca26c27fd3a5c94e3b828e",
+        "index_sha256": "15058647f2eca3faabfe29d3ce0d9126f6d755b71c40342d3f6b2943d9571319",
+        "resumed_blocks": 0
+      },
+      "line": {
+        "completed_blocks": 328,
+        "contract_sha256": "d4d0f6a215ea6c2fe51c119d34a424941829823bc81b4d45bb769b3a14798419",
+        "index_sha256": "ee87412f36d6299ee6ba06c6ab3e76226e2064a876fc607490f0d5224622a4c9",
+        "resumed_blocks": 0
+      }
+    }
+  },
+  "full_section": {
+    "member": "points/embedded_M11_fold_in_M13/G3/states/blocks/full_section/index.json",
+    "sha256": "15058647f2eca3faabfe29d3ce0d9126f6d755b71c40342d3f6b2943d9571319",
+    "completed": 328,
+    "total": 328,
+    "contract_sha256": "3a09016a8a827d02a894f47f53a3172adb13432645ca26c27fd3a5c94e3b828e"
+  }
+}

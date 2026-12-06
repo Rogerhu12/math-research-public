@@ -1,0 +1,29 @@
+{
+  "state": {
+    "member": "points/center-G5-01/G5/states/11a9d1610f2f943f2df85b08b37080834747ca2b0aabe7f9e9a31ef416cd9134.npz",
+    "progress_sha256": "33b149f23f33b06adcbfcc1e46f48603b6649b0d7c7e6e5567926894d42b2155",
+    "checkpoint_sha256": "11a9d1610f2f943f2df85b08b37080834747ca2b0aabe7f9e9a31ef416cd9134",
+    "x_sha256": "891f1ac6882bb51028d9e4000cdd494adf249f982ee0d3de5aa4850ccded0b1d",
+    "parent": {
+      "C_mm": 6.551601060025551,
+      "incoming_h_mm": 0.004234334516886404,
+      "predicted_C_mm": 6.551601060025551,
+      "state": "points/center-G3-01/G3/states/2918c661c2cc4cd6e39982156c0cdfaafcb46e45dda7733119d34f7c6958d2ae.npz",
+      "state_sha256": "2918c661c2cc4cd6e39982156c0cdfaafcb46e45dda7733119d34f7c6958d2ae",
+      "x_sha256": "29decbf76c25ed3df953cbadec4f36862fd6a872d281d5437067330841b07fb2"
+    },
+    "h_mm": 0.004234334516886404,
+    "C_mm": 6.551601060025551,
+    "status": "assembling_source_section",
+    "fixed_section_D_sha256": "9903e623be83325ae6f8c5dd36a34f43b41837153477580215882c88f7fe01e3",
+    "one_mm_radial_lift_sha256": "3cf74e5d203ab058ec71bc35bc2f5262c123e43ad17ade75c177bb470d2e2b92",
+    "source_block_coverage": {}
+  },
+  "full_section": {
+    "member": "points/center-G5-01/G5/states/blocks/full_section/index.json",
+    "sha256": "6e3fb768fcbbb18d2cdf23f2d899c2f62cac9fc0b59afe33d0664a1c2eec72e7",
+    "completed": 115,
+    "total": 556,
+    "contract_sha256": "9b096334ee41538e44659340c1ea84d61442335283b9a40284f823e727ac3d51"
+  }
+}
