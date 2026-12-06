@@ -1,0 +1,18 @@
+{
+  "name": "a90-M15-saddle-from-the-measured-common-negative-section",
+  "script": "fold_resume_two_measured_original_material_sources_at_the_saved_cursor_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a90_M15_saddle_from_its_measured_source_branch_4f20805d.json",
+    "--request-sha",
+    "4f0a32427a7109229c023ce445be362e485acb78c33ab17e4b9f4ccac50a8f32",
+    "--minutes",
+    "265"
+  ]
+}

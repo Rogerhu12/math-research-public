@@ -1,0 +1,66 @@
+{
+  "case": "K81_M13",
+  "physical_registration": [
+    "parameters/read_a30_K81_M13_measured_fold_and_native_frame_in_the_same_archive_4f20805d.json",
+    "1e646ab8de5e6cf0dc8a099166388baa68ba56524ef8d36568eaefb14929fd7d"
+  ],
+  "measured_report": [
+    "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/K81_M13/actual_30_K81_M13_fold_and_measured_source_progress.json",
+    "87bca2e613cee3e443878f6cb0adb74164f6cd8858d255f2b53296d0473184d6"
+  ],
+  "contract": "acf496f0067b5e4750d658becabed53d7973173c5019d39d6e0e7a57b49365ec",
+  "records_key": "source_cursors",
+  "sections": {
+    "points/center-G3-01/G3": [
+      "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/K81_M13/source_cursors/points_center-G3-01_G3.json",
+      "82a5d4cd7c519fd15ce585e334f9c4257c5347352451799e402554498d602cb1"
+    ],
+    "points/center-G5-01/G5": [
+      "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/K81_M13/source_cursors/points_center-G5-01_G5.json",
+      "bbf061cba8763dcca4a3821e4603f4aff556238e080ebd75da00514672c38ce5"
+    ],
+    "points/embedded_M11_fold_in_M13/G3": [
+      "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/K81_M13/source_cursors/points_embedded_M11_fold_in_M13_G3.json",
+      "842b422a3ec6780599618652e0b5c806952ed286ced34f7abe82a018cdf5a24f"
+    ],
+    "points/embedded_M11_fold_in_M13/G5": [
+      "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/K81_M13/source_cursors/points_embedded_M11_fold_in_M13_G5.json",
+      "950e33952116b228cc002cce1430a2163de30e967adacea68ed6aef42bdadc35"
+    ],
+    "points/original_interior/G5": [
+      "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/K81_M13/source_cursors/points_original_interior_G5.json",
+      "114fb6c2fe565e5dd8b15de2fe4f68aad4a30779519c17e40b6ccfad9ea9dd0b"
+    ]
+  },
+  "progress": {
+    "index": "points/center-G5-01/G5/states/blocks/full_section/index.json",
+    "index_sha256": "6e3fb768fcbbb18d2cdf23f2d899c2f62cac9fc0b59afe33d0664a1c2eec72e7",
+    "progress": "points/center-G5-01/G5/progress.json",
+    "progress_sha256": "33b149f23f33b06adcbfcc1e46f48603b6649b0d7c7e6e5567926894d42b2155",
+    "state": "11a9d1610f2f943f2df85b08b37080834747ca2b0aabe7f9e9a31ef416cd9134",
+    "x": "891f1ac6882bb51028d9e4000cdd494adf249f982ee0d3de5aa4850ccded0b1d",
+    "parent": {
+      "C_mm": 6.551601060025551,
+      "incoming_h_mm": 0.004234334516886404,
+      "predicted_C_mm": 6.551601060025551,
+      "state": "points/center-G3-01/G3/states/2918c661c2cc4cd6e39982156c0cdfaafcb46e45dda7733119d34f7c6958d2ae.npz",
+      "state_sha256": "2918c661c2cc4cd6e39982156c0cdfaafcb46e45dda7733119d34f7c6958d2ae",
+      "x_sha256": "29decbf76c25ed3df953cbadec4f36862fd6a872d281d5437067330841b07fb2"
+    },
+    "phase": "full_section",
+    "source_contract": "9b096334ee41538e44659340c1ea84d61442335283b9a40284f823e727ac3d51",
+    "completed": 115,
+    "total": 556
+  },
+  "numerical_report": "connected_fold.json",
+  "operators": {
+    "scripts/fold_resume_two_measured_original_material_sources_at_the_saved_cursor_4f20805d.py": "ee71e99d410145b92a6a1c2512f3c668b698b3448c671e0d04bb86f305853e49",
+    "scripts/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d.py": "b26eaafe1c5064e18d0dbe2cbde523d414665a1581d588ff27f4f1b0201153cc",
+    "scripts/fold_a90_M13_original_endpoint_and_middle_sources_4f20805d.py": "69e4b22b2f7b9e6c618850f956332a44495ba1c0b1b947d2614b6fea7d62d1ff",
+    "scripts/read_K81_and_affine60_actual_M11_fold_source_sections_4f20805d.py": "cc3ceb284869c64cc079851b51e67639f2abee54f4d200a3668514f5655d551a"
+  },
+  "native": [
+    "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/output/K81_M13/actual_30_K81_M13_native_frame.json",
+    "25ab1ee6a4f9779a1cfb92c787d139639ce23a1fcf90e6f47ed4cbae4f32ec01"
+  ]
+}
