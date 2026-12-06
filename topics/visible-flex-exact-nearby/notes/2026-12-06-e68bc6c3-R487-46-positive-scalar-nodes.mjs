@@ -1,0 +1,5 @@
+import {decodeScalarNodes,readScalarNodes as originalNodes} from './2026-12-06-e68bc6c3-R487-46-scalar-nodes.mjs';
+import {readFile} from 'node:fs/promises';
+export const deltaParts=["2026-12-06-e68bc6c3-R487-46-positive-scalar-delta-v-000.json","2026-12-06-e68bc6c3-R487-46-positive-scalar-delta-v-604.json","2026-12-06-e68bc6c3-R487-46-positive-scalar-delta-vt-000.json","2026-12-06-e68bc6c3-R487-46-positive-scalar-delta-vt-588.json","2026-12-06-e68bc6c3-R487-46-positive-scalar-delta-vtt-000.json","2026-12-06-e68bc6c3-R487-46-positive-scalar-delta-vtt-533.json"];
+export function addPositiveDelta(base,delta){const scales=[1e14,1e13,1e12];return base.map((row,i)=>row.map((c,j)=>c.map((v,q)=>(Math.round(v*scales[q])+Math.round(delta[i][j][q]*scales[q]))/scales[q])));}
+export async function readPositiveScalarNodes(){const [base,parts]=await Promise.all([originalNodes(),Promise.all(deltaParts.map(async n=>JSON.parse(await readFile(new URL('./'+n,import.meta.url),'utf8'))))]);return addPositiveDelta(base,decodeScalarNodes(parts,848));}
