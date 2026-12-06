@@ -198,3 +198,6 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 
 
 - [R141 第二补篇：degree82 参考腿的真实旧投影](results/R141-second-supplement-the-degree-82-reference-leg.md)：两 γ=9±i 严格给 S73∨(P137·Uγ)=2barδ73 C0，经原Θ恢复 P219 与完整原角；保两73轴上的 rational evaluation 和 Euler 分子。root/global 全 exact trace、原Q73两角均核；同输入参考腿尚不由原137首矩控制。
+
+
+- [R142 第一补篇：study 与 auxiliary 两纤维同步](results/R142-supplement-simultaneous-study-and-auxiliary-specialization.md)：在原marked正密study类中以prime-to-p ray同步Q；同一Nmτ h两纤维四标一致，原首角有真norm的modp互反。全precision保固定P†/T†、degree≤4 correction及L(τ)主单位；真实scalar全sigma估计核过，未混同两种residue readings。

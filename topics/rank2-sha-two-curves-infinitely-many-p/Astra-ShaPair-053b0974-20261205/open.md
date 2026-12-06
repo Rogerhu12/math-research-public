@@ -90,3 +90,6 @@ R141 第一补篇已给相关 b,cb 的 entrywise products 确切 rank2/4；它�
 
 
 R141 第二补篇已把原219全角写成原P137乘degree82参考腿后的真实ordered旧投影；额外参考取γZ，与137原measure的两独立ray labels不同。需要证明该固定stabilized reading受原137单首矩约束，或直接为两行提供非零；现有逐有限素数互相随零的说法已有两个实际反例，未排除充分大p的新定理。
+
+
+R142 第一补篇已给同一marked norm在study与auxiliary两纤维的精确同步，以及所有precision固定G_p与真实L(τ)的study主单位。下一缺口仍是原J加权相对Weil读取与该数的auxiliary Kummer符号；仅固定四标、控制study单位或非零marked cofactor均未解决它。私957 R361 已完成固定29的实际比较，不能由该单p标定推出一般p。

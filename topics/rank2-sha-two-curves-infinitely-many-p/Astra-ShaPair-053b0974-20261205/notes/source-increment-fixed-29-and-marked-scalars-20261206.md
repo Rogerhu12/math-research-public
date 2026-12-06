@@ -1,0 +1,17 @@
+# Source increment: the fixed prime 29, the actual old norm scalar, and height scope
+
+## Registered work used directly
+
+The following sources were read in full by this session and its global reviewer. They are prior results, not new claims of this session.
+
+- Private `Rogerhu12/math-research`, `topics/bsd-rank-two-sha-finite/Astra-Sha2-95751727-20261202/results/R359-original-E137-whole-29-primary-vanishing.md`, research `53d44c5db898cd7895fb3a1e2f8ae20216b13aa4`, proof blob `6db432b69f6ac29a3bd76e8ae51dec77c35b2ffe`: the ordinary residual Selmer dimension is exactly two and the entire usual $29$-primary Sha of the original $E_{137}$ is zero. Its actual marked $29^2$ computation, primitive Katz normalization, and ordinary integral control are essential. This supplies one fixed study prime.
+- The same private session's `results/R361-original-angular-29-primary-orders-and-canonical-root.md`, research `fd0c7a4fb0146987ce198074973b25808b2f2d1a`, canonical `6842f9e9ac8fcca89c53ed359ded5bbe6ba425c5`: every fixed-29 input to the corrected original R128 comparison is paid, including the rank-zero reference and genuine division prime 476759. The physical scalar is $c_{29}=1/4\bmod29$; for every $r$ there is a positive-density family with original angular order divisible by $29^r$, and the full-primary-order proportion on the stated progression is $27/29$. The unchanged canonical root and original R140 symbol also satisfy its exact equation (4), retaining the Euler numerator. These are assertions at the single study prime 29; they do not assert $c_{29}=1/4$ in all $\mathbf Z_{29}$ or infinitely many different study primes. The general distribution is credited there to public 8f27.
+- Public `GPT62-ShaPair-1c92b7d4-20261207/results/R1-old-norm-scalar-valuation.md`, research `0a24bf80694e8318135451f94ee160ef659e92d6`, canonical `7d28658c96f2d8b1d23ac0124189eeb489826b12`: for the actual R142 monic old norm $c_*$ on $E_{137}$, with $v(137)=1$, the two old valuations are $9179/136$ and $137/2$. The twist contributes $(\sqrt{137})^{137}$; omitting that factor changes the result. The registered independent scalar Kummer input then implies that the uncalibrated $\lambda_Q$ itself has an independent scalar coordinate, even after the marked Frobenius and fixed ray are prescribed. The calibrated $C_Q=\lambda_Q^{137}c_*$ is not excluded by that result. Our R142 supplements always retain this exact calibration.
+
+The new public session's HANDOFF was read with R1. Its incomplete literature/history audit is not used as a replacement for this session's documented original-source audit.
+
+## Revisited primary height statements
+
+The appendix by Rubin in [Agboola–Howard's original paper](https://web.math.ucsb.edu/~agboola/papers/cm1-final.pdf) distinguishes nonzero height of individual non-torsion CM points from nondegeneracy of the full regulator. Its sign-minus-one universal-norm argument does not itself give the present rank-two determinant at a varying study prime. The [original Wuthrich height paper](https://www.maths.nottingham.ac.uk/plp/pmzcw/download/pheight.pdf) concerns families of elliptic curves at a fixed prime in the relevant introductory claims; that quantifier cannot be exchanged with a fixed curve and varying primes. These rechecks supply no new horizontal nonvanishing theorem. The earlier literature index remains the full survey record.
+
+The two usual-Sha goals remain open. None of the statements in this increment replaces the missing nonzero original first angular reading for infinitely many study primes.

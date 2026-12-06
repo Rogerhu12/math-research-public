@@ -84,3 +84,6 @@ For the already audited Lean commit f4299ce9096c29d65393aec86c31cfbd94ba0ac7, ro
 ## 2026-12-06 19:24 UTC：全角阶分布、真旧迹与解析平均
 
 [最新归先及原文范围](literature-increment-actual-order-and-old-traces-20261206.md)：root全文接读8f27 R1、私957 R343/R344/R350及到R354的research HANDOFF；actual-order无限尾、双central supply、指定MW norm线均归先，未提供原c_p的跨p非零。Constantinescu–Nordentoft Th1.2/1.6原文平均对象和Ônishi2010的quartic、rank0、BSD前件均明确，未移用为原完整角乘积非零。
+
+
+2026-12-06 20:46 UTC：[fixed29、actual old scalar 与原p-adic height范围再核](source-increment-fixed-29-and-marked-scalars-20261206.md)。私957 R359/R361、公1c92 R1已全文归先；AH/Rubin appendix与Wuthrich原文未给固定rank2曲线的水平非零。

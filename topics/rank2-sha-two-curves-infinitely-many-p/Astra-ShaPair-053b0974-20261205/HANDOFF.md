@@ -34,21 +34,21 @@ R112对每个大研究p已供正密plus Q使真Z_Q非p次幂，但原c_p非零�
 
 **最新归先：** 私957/R355（c5ea8e32，48e4b35a）原v的真half与canonical C_Q⁸=Z_Q；R356（b49bb4fe，f27a0b70）将同C_Q写成fixed h∘[2]的C2³全split纤维乘积，c与branch修正完整。公6da0/R1（32850ab7，687339c3）固定旧非挠V的独立Kummer证明它不能成为原B的固定非挠乘法修正于正密度；不排moving C_Q或a=0比较。这些根/global均全文核，不重做。
 
-[R141共同primitive网](results/R141-both-original-angular-rows-on-one-primitive-division-group.md)现在已证：以补旧非零fiber真trace把两原全群环保权搬到exact ann(73·137·barπ)点网。四reference旧常数分别(−δ137,+δ137)、(−δ73,−δ73)，交叉ρ在对方均65且Leg+；全primary商Euler算子augmentation为−δ73−1及δ137−1，norm80/116，固定排5/29后可逆。同σ_ar gauge分别读λ=1+i及λ²的ratio，原varying Euler分子保持。根/global exact cross-trace和全文审核；共同网尚未供非零。
+[R141 共同 primitive 网](results/R141-both-original-angular-rows-on-one-primitive-division-group.md)将两原全群环保权搬到 exact ann(73·137·barπ) 点网，四 reference 旧常数及全primary可逆补旧算子均 exact 付清。第一补篇给相关 b,cb 的 entrywise products 秩恰2/4；第二补篇给两 γ=9±i 的 S73∨(P137·Uγ)=2barδ73 C0，恢复原219全群环。额外reference锁同输入，不能从原137两独立ray首矩随零；两有限反例已存，未排充分大p新关系。
 
-[R142 marked旧核](results/R142-the-original-old-kernel-in-a-marked-frobenius-norm.md)在可避任有限S的真ray上取γ=(Fr−1)/δ、τ=γ/2，2E(F_Q)=I⊕E[τ]；原P,T推到固定old p*,9p*。同R356 h的Nmτ h=λ_Q g_*，C_Q=λ_Q^137 c_*，全部leading scalar保留；原R的residue用g_* translates准确恢复。例Q24534089付Frob非空；fixed field仅2/137分歧。完整原P_ar表可插值恢复Bτ及λ_Q，但原单first moment尚未。此ray α杀I，与R138后半α|I=1不同，未套该附加trace。
+[R142 原 marked 旧核](results/R142-the-original-old-kernel-in-a-marked-frobenius-norm.md)在可避有限S的真ray取τ=(Fr−1)/(2δ)，原P,T推到fixed p*,9p*，Nmτ h=λ_Qg_*、C_Q=λ_Q^137c_*。全原P_ar表可插值λ_Q，单first moment尚未。本ray α杀I，未套 R138 后半 α|I=1 的另一ray。
 
-[R141 第一补篇](results/R141-supplement-exact-ranks-at-two-related-auxiliary-labels.md)严格证明同 primitive 网在 c=−i(22−9i) 两辅助标号的 entrywise products，U_ar 矩阵秩恰2、P3_ar 恰4。保算术 addition 的 Bézout 相位，非原矩阵本身的秩；此二次关系尚不推出原线性 first moment 非零。
+[R142 第一补篇](results/R142-supplement-simultaneous-study-and-auxiliary-specialization.md)以 study p 自身的 marked Frob 同步辅助Q，真实 Nmτ h 在两纤维有同四标，原单矩 modulo p 可用该norm。全部p^a有固定 P†/T†及degree≤4 correction G_p，global leading L(τ) 的 study 主单位亦稳定；保 Néron sigma 全阶估计及未删标量。其 auxiliary power-residue symbol 尚未与原矩比较。
 
-[R141 第二补篇](results/R141-second-supplement-the-degree-82-reference-leg.md)给两 γ=9±i 的 exact S73∨(P137·Uγ)=2barδ73·P3(barδ73 z)，真 ordered 旧投影恢复 P219 及完整原群环。both73-axis 处只作固定 rational ratio，不独立造 arithmetic phase；root exact regular trace 两支均6+16i，Q73两标定均+2。额外 reference 锁同输入，未把原137 quotient首矩当此reading；[两有限反例](notes/original-first-moments-do-not-imply-each-other-at-every-prime.md)仅限相应断言范围。
+[最新归先及原文范围](notes/source-increment-fixed-29-and-marked-scalars-20261206.md)：私957 R359/R361 给原通常 Sha[29∞]=0、c29=1/4 mod29、每29^r实际原角阶与canonical-root/relative-symbol标定；公1c92 R1 算实际c_*两137赋值并证明未校准λ_Q的独立scalar线。这些不替代 calibrated C_Q 或无穷不同p。root/global均全文核，直接使用、不重做。
 
 当前继续两个真实原约束的共同primitive73·137·Q网及原Bα到fixed marked范数的完整互反；主目标和后续整体目标均未完成。
 
 ## 实际同步与规则
 
-20:19:14 UTC native 恢复，但旧临时检出已清空；已重建本会 partial/sparse clones。public 2026-12-06 20:29:08 UTC actual pull 成功至8fe6c5df91f25e144e1a6cfb253850dfd99f0a95，公根/题面 blob 均未变。private 重建 clone 后首 pull 的 merge 被 signal9 中止，正改为 cone sparse-index 重试；最后先前成功为14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。旧 literal pull 502 与 API 退避历史均见归档；20:08:37 API403、20:23:42 唯一 probe 恢复。API读取不计 actual pull。
+20:19:14 UTC native 恢复，但旧临时检出已清空；已重建本会 partial/sparse clones。public 20:29 actual pull 恢复，Fay 连续 pull/rebase 后已推 adda0487；20:44 再 pull/rebase 至daf4a64a后推 degree82 cdfa037f。每次公根/题面 blob 均未变，最新所读 head 记下。private 首 pull 的 merge 被 signal9 中止，已改 cone sparse-index；随后 fetch-pack 因磁盘空间不足失败。20:45 清理本会两次失败 fetch 的352MiB临时pack后重试仍在进行；最后先前成功为14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。旧 literal pull 502 与 API 退避历史均见归档；20:08:37 API403、20:23:42 唯一 probe 恢复。API读取不计 actual pull。
 
-- public_read_commit: daf4a64a90991f05c24c8b9dd1a1ca9cc696ee50
+- public_read_commit: 13fc823c7f5d94bdb059117e011fbd157ec3b940
 - private_read_commit: e09585c244d9bddb2a2ffe569155323d176bc19d
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
