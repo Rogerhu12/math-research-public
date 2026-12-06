@@ -24,6 +24,12 @@ $$
 $$
 using $QS-P^2=k$ and angular integration by parts. Substituting $S-s_0=\psi_\tau+u\psi$, $u_\tau=-k$, and $w_\tau=uw$ proves (1). This proof also applies to continuous shape data of a $C^2$ isometric immersion with smooth metric. Angular mollification preserves the two linear Codazzi equations, and each product in the integrated identity converges uniformly on compact bands.
 
+**Continuation across zeros of $Q$.** For continuous complete shape data obeying Gauss and Codazzi and $\langle P\rangle=0$, the same $J$ is defined for signed $Q$. Keep $S$ as an independent shape entry in the calculation above. Before any division by $Q$, the first two terms in $C_\tau$ are $q\langle S\rangle-k$. Thus on the whole band
+$
+ (wJ)_\tau=w\left(q\langle S\rangle-k-\frac{u^2+k}{2}\langle\psi^2\rangle\right).
+$
+This formula applies through the zero set of $Q$ by the same integrated Codazzi argument. In particular a continuous negative-curvature continuation can be monitored using its three actual shape entries even while $Q$ changes sign. For $Q>0$ the identity $q\langle S\rangle-k=A+kB$ recovers (1).
+
 **Positive return.** Let $k\ge0$ and suppose that at each slice at least one of the following two inequalities holds,
 $$
  (u^2+k)\max_\theta Q\le 32q,\qquad u^2+k\le128/\pi^2. \tag{2}
