@@ -1,0 +1,8 @@
+{
+  "source_commit": "9ecd5d739b63ac3918fc21585d779587b9a871bb",
+  "retained_current_manifest": "results/runs/47668491374/extension-1-contact-H040-fixed-sync-return105-surface-principal-curvature/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2265,
+  "tracked_directory_before_bytes": 199803830,
+  "registry_sha256": "35a41a90035cf91d9c046f283e8324541a7660e9bc42116fd6e04598794d0a43"
+}

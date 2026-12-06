@@ -8571,6 +8571,14 @@
       "git_blob": "5a68a24a4a12d370ad4e748a26783882e8685a45",
       "source_commit": "a8acecbe04d10a230e54469218914c7fd0652a97",
       "producer_script": "read_H010_fixed60_third_resumed_source_and_H020_fixed45_full_intermediate_field_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47674598249/extension-1-read-H010-fixed45-full-and-fourth-actual-intermediate-material-controls/run.json",
+      "bytes": 2265,
+      "sha256": "43b8f64760c22bc9324203b6e9f4481d5785e90c74df577210a6663ac9767435",
+      "git_blob": "c6fa401b2a79a33ccc87490f2becc55e28226a3b",
+      "source_commit": "9ecd5d739b63ac3918fc21585d779587b9a871bb",
+      "producer_script": "read_H010_fixed45_full_and_fourth_controls_in_the_measured_intermediate_material_space_4f20805d.py"
     }
   ]
 }
