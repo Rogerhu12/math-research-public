@@ -1,3 +1,5 @@
+// R519 proof and source inputs: ../results/R519-the-raw-polar-interface-as-a-relative-perturbation-of-the-complete-positive-cap.md.
+// Output: 2026-12-07-e68bc6c3-R487-raw-to-natural-polar-response-receipt.json.
 import {I,U,Z,add,sub,mul,div,sq,sqrt,exp,log,toFloat} from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
 
 const sum=(...x)=>x.reduce(add,Z), product=(...x)=>x.reduce(mul,U);
@@ -42,7 +44,7 @@ const cap=(side,wLo,wHi,rhoRatioLo,rhoRatioHi,traceA,base0,base1,dc0,dc1,astar,l
  return {side,p0:upper(Delta0),p1:upper(Delta1),angularMultiplier:upper(m),derivativeMultiplier:upper(n),capD:upper(capD),fullRaw:upper(raw),constantRaw:upper(rawMean),Qbridge:lower(Qcut),
   logJacobianLoss:upper(action),zeroTurnL2Squared:upper(trace0),nonmeanTraceSquared:upper(perp),relativeRaw:upper(delta),rawVersusNaturalPoissonExcess:upper(transfer)};
 };
-const result={state:'27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203',
+const result={proof:'../results/R519-the-raw-polar-interface-as-a-relative-perturbation-of-the-complete-positive-cap.md',calculator:'2026-12-07-e68bc6c3-R487-raw-to-natural-polar-response.mjs',state:'27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203',
  constantAbs:upper(lockedConstant),nuAbs:upper(nu),shiftedF:upper(F),northTurningRadiusLower:lower(wTurn),caps:[
  cap('south','.01831563','.01831565','.998','.998','.00120','.000068764247','.000106352377','.00015940','4.298e-8','.2257','.232','.402',error,'4.672'),
  cap('north','.0097332741','.0097333034','.6343','.634689','.000142','.000007193740','.000007973326','.00002863','7.719e-9','.1436','.148','.232',northLog,'5.75')]};

@@ -1,4 +1,6 @@
 {
+  "proof": "../results/R519-the-raw-polar-interface-as-a-relative-perturbation-of-the-complete-positive-cap.md",
+  "calculator": "2026-12-07-e68bc6c3-R487-raw-to-natural-polar-response.mjs",
   "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
   "constantAbs": 8.959391000000002e-11,
   "nuAbs": 8.000000000000001e-10,
