@@ -1,0 +1,47 @@
+{
+  "schema": "q151-by-fixture-measured-first-cycle-load-bounds-v2",
+  "measured_total": 385,
+  "reader_archive": {
+    "run_id": 47630955029,
+    "source_commit": "d935c370b850c47eda7994f116cd0b26075f3b56"
+  },
+  "script_sha256": "c090418b785dfe9e538a229ff9e56c7f9e39d5c2fc6410c3026cb0aa3b60d1e1",
+  "sources": {
+    "H080_soft_sync": {
+      "ref": "897f3d53a624d5945216f263a78a7c2f16094548",
+      "path": "results/runs/47630955029/extension-1-publish-two-signed-grip-path-counts-loads-and-returns-from-256/output/H080_soft_sync_signed_path.json",
+      "bytes": 57613,
+      "sha256": "ad13f625b7c40acbedaa08047d59a33425cfcb87b20e90022b841586f8249280"
+    },
+    "H060_fixed_free": {
+      "ref": "897f3d53a624d5945216f263a78a7c2f16094548",
+      "path": "results/runs/47630955029/extension-1-publish-two-signed-grip-path-counts-loads-and-returns-from-256/output/H060_fixed_free_signed_path.json",
+      "bytes": 9701,
+      "sha256": "0ea48b40067cdbd2b38f7081bbd2a26ece23bf63a78fd120153d561465f95b77"
+    },
+    "manifest": {
+      "ref": "897f3d53a624d5945216f263a78a7c2f16094548",
+      "path": "results/runs/47630955029/extension-1-publish-two-signed-grip-path-counts-loads-and-returns-from-256/run.json",
+      "bytes": 2315,
+      "sha256": "be818776bc4f8c01ba2c29b98852af7189f67ed91c65088289badd1e643408d5"
+    },
+    "prior": {
+      "ref": "750e74b4e5dbf36703d163022539a9afca8475a7",
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_256_controls_4f20805d.json",
+      "bytes": 38940,
+      "sha256": "de8d9baef49ecb6347113dbf62e2daeefc7f7a83a85fc2aa80d630f655d4a432"
+    }
+  },
+  "histories": [
+    {
+      "key": "H080_soft_sync",
+      "case": "0.8/compliant/synchronous",
+      "member": "H080_soft_sync_signed_path.json"
+    },
+    {
+      "key": "H060_fixed_free",
+      "case": "0.6/fixed/free_yaw",
+      "member": "H060_fixed_free_signed_path.json"
+    }
+  ]
+}
