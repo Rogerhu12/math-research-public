@@ -47,6 +47,8 @@
 
 完整normal lattice的I²→I³每行只给N的指数；复合素数不产生额外域次数副本。fixed torsion-height/norm关系、自然log联络及其真实Frobenius correction均不足以给原R低估值，详见[全局费用](notes/the-global-cost-of-the-original-supersingular-coordinates.md)。
 
+原first Frobenius correction已由同一ψ_p、DS=V^p及S=c⁻¹V^{p+1}−J^p完全固定（J极阶≤p+1）；原七窗所需余项保持全部旧移位，见[新证明](results/R102-the-exact-frobenius-correction-and-its-original-pth-power-remainder.md)。其实际p³低估值仍未付。
+
 ## 正在推进
 
 继续原两行的水平非消失；补原 full-wild 常数预算，或把真正的 supersingular angular 值证明非零。共同核、fixed旧微分与形式检验的线性独立不等于原两行取值非退化。未提交的推导保留为待续稿，所有数学结论按已发布文件的准确前件使用。
@@ -55,7 +57,7 @@
 
 03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85最后成功comment7451863066（2026-12-06 04:55:20 UTC）；新结论逐条附提交号。
 
-- public_read_commit: c49cf2c2c0049fd2802e91d8104bf3712d750f83
+- public_read_commit: e17c66944dd239b31d6369a9e0f9e37d62e71446
 - private_read_commit: 2687407746acb5c115409cf81613b84b70dda2a9
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

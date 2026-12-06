@@ -36,3 +36,8 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 已证明的中间结果；完整证明：[R102-seven-complete-pure-critical-values-for-the-second-integral-coordinate.md](results/R102-seven-complete-pure-critical-values-for-the-second-integral-coordinate.md)。
 
 在已付strict Néron/Lubin–Tate frame，原A/B的真实第一层Fourier和可截断至四层modp⁴，binomial重组给恰七个complete pure critical h_k的W_dp∈Q，且W_dp≡R(z_d,1)/bar f_d modp³。原full Euler/old trace全留，最高权唯一dominance证明W_dp在所有大p特征零非零；其p估值≤2足以Sha[p∞]=0。两原W平方和正且惰p估值为两值最小估值的二倍。另得bar h_{p²}−h_p∈p^{D+1}、两者∈p^D，明确母题weight-p²首位与现mixed首位同源，不能重复计数。仍无无穷p估值上界。
+
+
+### R102 补充：原Frobenius修正与其完整p次幂余项
+
+已证明的中间结果；[完整证明](results/R102-the-exact-frobenius-correction-and-its-original-pth-power-remainder.md)。真原Robert unit有精确char0 identity H=f^σq([-p]P)/f(P)^q=∏old ψ_p(P−Q)^{e_Q}。strict LT归一给ψ_p≡−1，S=(ψ_p+1)/p的完整主部为t^{1−p²}；DS=V^p、DV=c≠0、S=c^{-1}V^{p+1}−J^p，其中J极阶≤p+1。保全部old shifts的式(5)给first Frobenius digit的实际p次幂余项。前七值窗口在原ω,ω^p分量中恰落这类微分不可见部分，第一位全函数非零不推出原p³读数低估值。

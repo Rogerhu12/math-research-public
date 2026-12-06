@@ -64,3 +64,6 @@ $s=1,2$ 是实际允许的符号种数。
 ### R102 补充：第二整坐标的七个完整纯临界值对缺口的影响
 
 第二整坐标模p³精确由七个原complete纯临界值的有理W_dp给出，W_dp特征零非零；v(W)≤2仍待无限供给。原p/p²两权有高一位强同余，其首位不是独立新机会。 这一步闭合了所述精确接口，没有闭合上述无限量词。
+
+
+原first Frobenius correction已精确转为同一ψ_p和其J极阶≤p+1的p次幂余项，见[全文](results/R102-the-exact-frobenius-correction-and-its-original-pth-power-remainder.md)。本步付清此前未固定的余项来源；不改变所需跨p低估值或真实signed非零量词。
