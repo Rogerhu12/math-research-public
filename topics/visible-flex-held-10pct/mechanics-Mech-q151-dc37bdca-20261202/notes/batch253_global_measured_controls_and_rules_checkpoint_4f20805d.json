@@ -1,0 +1,233 @@
+{
+  "scope": "Global report, published measured grip, accepted original data, source transport, figure provenance, and two rule pulls per hour",
+  "saved_utc": "2026-12-06 07:03:18 UTC",
+  "project": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/",
+  "repository": "Rogerhu12/math-research-public",
+  "previous_checkpoint": {
+    "ref": "dae727bd030f57b486eb5e656cf1f03edac0a68f",
+    "path": "notes/batch250_global_measurements_and_rules_checkpoint_4f20805d.json"
+  },
+  "helpers": {
+    "ref": "7666ab5bf595202c965f65bcbb2e78340f71ae9d",
+    "path": "notes/batch245_global_measurements_and_rules_checkpoint_4f20805d.json"
+  },
+  "root_publication_252": "df2eb6b48f45f7fa5990c41ea46a9ece6d82f6b3",
+  "latest_main_own": {
+    "commit": "cf08e07e61aa7acf75fc51d11edc39211e71cc79",
+    "parent": "4baabeb6b7658cd92bfc419eb196edf19d60e0d0",
+    "root": "f58abb608f540ee96a78fe4805c5e41a901bdac4",
+    "B": "9f616305f05d937382fa22e3add50c5bc1cd132c",
+    "priorB": "89bc361e9fc7b968ea19a8126035d213b23619ce",
+    "before": 198969407,
+    "bytes": 197130625,
+    "net": 1838782,
+    "files": 70
+  },
+  "history_retirements": [
+    {
+      "head": "f4add03585124861890838bf2877e02a50d01657",
+      "parent": "0a0826dbb08549a1234aeefc3ef3cf45b1f0d2da",
+      "root": "096913bdbe0a7447494fb2e6e7efb58611bd1266",
+      "B": "1dda395f96bcba44a3b9c54d3a001e107ae4c7ec",
+      "previousB": "b0929cc05eb15908e1975d37b6653e185dd1ccef",
+      "before": 199968051,
+      "bytes": 199881627,
+      "net": 86424,
+      "files": 21,
+      "receipt": {
+        "path": "results/source_receipts/contact_H040_soft_free_235_original_step_and_path_object_links_4f20805d.json",
+        "bytes": 4059,
+        "sha256": "31aa87118a8e5a04faf2b815f59243e34f056f4a63a8d8a6f1e6cd82aef7090d"
+      }
+    },
+    {
+      "commit": "0af8bd9645e68377aa7f38c7397f1ccd15aaa603",
+      "parent": "43b5979d8b9a119ee70e5ba177f4e88fe8d6852d",
+      "root": "fed1679595d7474754fd374c0805e4be5f5a0ebc",
+      "B": "131dafd0648cfa1256687ea04b4d046e8f72d124",
+      "priorB": "df901a1f0679d84ce5019be39624901a4aba3031",
+      "before": 199939129,
+      "bytes": 198851273,
+      "net": 1087856,
+      "files": 26
+    },
+    {
+      "commit": "cf08e07e61aa7acf75fc51d11edc39211e71cc79",
+      "parent": "4baabeb6b7658cd92bfc419eb196edf19d60e0d0",
+      "root": "f58abb608f540ee96a78fe4805c5e41a901bdac4",
+      "B": "9f616305f05d937382fa22e3add50c5bc1cd132c",
+      "priorB": "89bc361e9fc7b968ea19a8126035d213b23619ce",
+      "before": 198969407,
+      "bytes": 197130625,
+      "net": 1838782,
+      "files": 70
+    }
+  ],
+  "actual_234_grip": {
+    "c": "40ee973033bf2eb489834e3a857b23a6d7517935",
+    "tree": "f538ed1ddbe0eb2b49297dbdb8598d4d5c219ec3",
+    "inputs": [
+      [
+        "parameters/sixteen_grip_load_bounds_with_actual_234_controls_4f20805d.json",
+        1032,
+        "fcd9d03e5a68f4338f09e0105879bd57618f728f9f906609ecf3d1e96eca3c82"
+      ],
+      [
+        "results/source_receipts/sixteen_grip_load_bounds_with_actual_234_controls_4f20805d.json",
+        36224,
+        "5b4ff0b1d11e2c1061ed39318cb52fa8009d4078c168c042ef861a9b644fad3a"
+      ]
+    ]
+  },
+  "report_252": {
+    "c": "d6dc5e23f400dc0ae1d8f1a2120bc831bdb8b956",
+    "tree": "dc9d5ccf5d5b861cd0732f0e964d7e91e99e9504",
+    "inputs": [
+      [
+        "REPORT.md",
+        92592,
+        "4908815a21c925c9345f326483ab7259c16e420d4730608524f5f343fc67be5e"
+      ],
+      [
+        "notes/global_4f20805d/GAPS.md",
+        60255,
+        "0688aec8875cd9a8a9cd0c69a7f6638e00a0cceff2e6eaed10f4ff392762cdec"
+      ],
+      [
+        "notes/held_and_free_shell_measurement_tables_4f20805d.md",
+        20533,
+        "837438063ff989e9f185f8d2537d9f0870c46c1c277850c9bf8552ac84b13493"
+      ]
+    ]
+  },
+  "pending_253_report": {
+    "c": "4714384abf3e292dc029e54075d3e25418ce3720",
+    "tree": "c2403111aa67984b0695bd9ba973cd8767e46146",
+    "inputs": [
+      [
+        "REPORT.md",
+        93116,
+        "96c5107d4719a4e2bcd58cbaca3c86c36cd5c3f665dac6c5448dd272a649a9ea"
+      ],
+      [
+        "notes/global_4f20805d/GAPS.md",
+        60872,
+        "d6d0b74bd882682aec4aa611a6cef9f623c973f84808d0181bd280de9841a214"
+      ],
+      [
+        "notes/held_and_free_shell_measurement_tables_4f20805d.md",
+        21268,
+        "2946515677e6cb883bba85fd161825b89ff282f67033e99758bdb2833a452119"
+      ]
+    ]
+  },
+  "reproduction_current_workflow_snippet": {
+    "c": "4977e65e7481344936db86fd71da2e40ca7502ec",
+    "tree": "e7bdc02ce67a38f034ec2c55c5b494d38bea0d4d",
+    "inputs": [
+      [
+        "REPRODUCE.md",
+        11462,
+        "bf698a3d6d55cc41f3c24ba5654c9d48c05d3306f261044f2503c692dfcc5070"
+      ]
+    ]
+  },
+  "root_owns_scientific_run_queries": true,
+  "contact_owns_original_251_seven_archive_reader": true,
+  "rules": {
+    "R57": {
+      "cp": {
+        "c": "cd86a9f90da4fd2659b8a7f6e68b08a6c4137359",
+        "tree": "493e6ceb51d44f73eec000eba7f494d7e0fca109",
+        "inputs": [
+          [
+            "results/source_receipts/rules_refresh_round57_original_4f20805d.json",
+            1548,
+            "f0ab4ddfa490147a6c1ae763f3f14cd3f411c3a7334bc27c85b13b7c3b0a0666"
+          ],
+          [
+            "results/source_receipts/rules_refresh_round57_artifact_4f20805d.json",
+            2413,
+            "2976e0c1a1cbff7380eacde9a0d52a9d7216452332816eef7d29a2155ccc5021"
+          ]
+        ]
+      },
+      "info": {
+        "round": 57,
+        "run_id": 47601112973,
+        "run_number": 239,
+        "workflow_attempt": 6,
+        "workflow_head": "8c3bb56f5640536142b9b7def636ff35e03fa6af",
+        "case": "rules-refresh",
+        "previous_round": {
+          "source_commit": "88a88a8249b0652947badca76a308675d5837584",
+          "artifact_path": "results/source_receipts/rules_refresh_round56_artifact_4f20805d.json",
+          "artifact_sha256": "a812901b574680ef467f76eaf903a89bce89e04029ef6cf9b40a7cd3129fa59a",
+          "original_result_path": "results/source_receipts/rules_refresh_round56_original_4f20805d.json",
+          "original_result_sha256": "a9b1065bb706cb8c18999d9aa5d839a5a17ac2cb12f37ddeb9f6344ce5548926"
+        },
+        "completed_job_id": 145983920068,
+        "job": {
+          "name": "rules-refresh",
+          "started_utc": "2026-12-06T06:35:46Z",
+          "completed_utc": "2026-12-06T06:41:34Z",
+          "conclusion": "success"
+        },
+        "all_pulls_completed": true,
+        "completed_utc": {
+          "Rogerhu12/math-research-public": "2026-12-06T06:40:05.249063+00:00",
+          "Rogerhu12/math-research": "2026-12-06T06:41:21.052946+00:00"
+        },
+        "interval_since_previous_actual_pull_seconds": {
+          "Rogerhu12/math-research-public": 1749.936347,
+          "Rogerhu12/math-research": 1822.575323
+        },
+        "root_readmes_match_previous": true,
+        "public_topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+        "request": {
+          "mode": "single_job_rerun_on_independent_rules_anchor",
+          "requested_utc": "2026-12-06 06:33:00 UTC",
+          "operation": "POST /repos/Rogerhu12/math-research-public/actions/jobs/145973598850/rerun",
+          "previous_job_id": 145973598850,
+          "accepted": true
+        },
+        "artifact": {
+          "id": 15975235430,
+          "name": "q151-extension-47601112973-6-rules-refresh",
+          "bytes": 3128,
+          "sha256": "d7380c6b0496fbaf2ab76686851df3eabe9b6d31b96ee4a1a9db29e03e37e76f",
+          "member": "rules.json"
+        },
+        "verbatim_result": {
+          "path": "results/source_receipts/rules_refresh_round57_original_4f20805d.json",
+          "bytes": 1548,
+          "sha256": "f0ab4ddfa490147a6c1ae763f3f14cd3f411c3a7334bc27c85b13b7c3b0a0666",
+          "git_blob": "ee72b7452ca7636f7bb3b2792c112336dbb1235e"
+        },
+        "mirrored_manifest": {
+          "path": "results/runs/47601112973/extension-6-rules-refresh/run.json",
+          "bytes": 1561,
+          "sha256": "c9cd3b27a5323f6380f2a647d5c885da0203e6a7e04d8bbe1f06a05c48c38df0",
+          "blob": "d5f0ed46e1cde570a533adec4785adf1f0de6750",
+          "source_commit": "1e84772120be3e8cfc8dc42b4e0347173c5bd7c8"
+        }
+      },
+      "target": "results/source_receipts/rules_refresh_round57_artifact_4f20805d.json"
+    },
+    "R58request": {
+      "mode": "single_job_rerun_on_independent_rules_anchor",
+      "requested_utc": "2026-12-06 07:03:00 UTC",
+      "operation": "POST /repos/Rogerhu12/math-research-public/actions/jobs/145983920068/rerun",
+      "previous_job_id": 145983920068,
+      "accepted": true
+    },
+    "anchor_run": 47601112973,
+    "expected_attempt": 7,
+    "deadline_utc": "2026-12-06T07:40:05Z"
+  },
+  "scope_notes": [
+    "251 figure job has four-angle fold + 227-control five-channel loading figure, use actual source publication before adding image links",
+    "Stop optional capacity publications at 197130625 bytes until actual new output needs space",
+    "No unique physics re-evaluated, archived bodies immutable with short location records and verified runner restoration"
+  ]
+}
