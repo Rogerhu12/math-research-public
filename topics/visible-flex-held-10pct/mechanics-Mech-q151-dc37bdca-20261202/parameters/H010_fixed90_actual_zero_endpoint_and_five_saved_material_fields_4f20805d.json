@@ -1,0 +1,84 @@
+{
+  "schema": "H010_fixed90_actual_zero_endpoint_and_five_saved_material_fields_4f20805d",
+  "run_id": 47639919658,
+  "job_id": 146052648274,
+  "case": "read-H010-fixed90-six-selected-material-fields-and-source-progress",
+  "reader_commit": "16509b364ca97ad3262cab9875e2bd76852d5133",
+  "reader_sha256": "e844af5d40bdbc0146a2644640c43f8fc87ab2b55e4bf7f2da0a898d1e95f4eb",
+  "selected": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    24
+  ],
+  "readback_artifact": {
+    "id": 15984307139,
+    "name": "q151-extension-47639919658-1-read-H010-fixed90-six-selected-material-fields-and-source-progress",
+    "size_in_bytes": 18690,
+    "digest": "sha256:0d6656583161568bf38ee148e8d95a20e7f9b127fa9392a198c28f257a1220c5"
+  },
+  "sources": {
+    "manifest": {
+      "path": "results/runs/47639919658/extension-1-read-H010-fixed90-six-selected-material-fields-and-source-progress/run.json",
+      "ref": "7536ea1550de69a01ba41911d04004a0323db783",
+      "bytes": 3076,
+      "sha256": "1d28404b8188f4aaba6d7949c9b618ef2bdb6d76f784c7decb73a7613a4bacf5"
+    },
+    "index": {
+      "path": "results/runs/47639919658/extension-1-read-H010-fixed90-six-selected-material-fields-and-source-progress/output/original_material_control_index.json",
+      "ref": "7536ea1550de69a01ba41911d04004a0323db783",
+      "bytes": 6540,
+      "sha256": "8e04f997d44b5f8a75a0b76ea30bd878d844425eea4f525e55d560dea35b3338"
+    },
+    "summary": {
+      "path": "results/runs/47639919658/extension-1-read-H010-fixed90-six-selected-material-fields-and-source-progress/output/H010_90_actual_fixed_curve_material_comparison.json",
+      "ref": "7536ea1550de69a01ba41911d04004a0323db783",
+      "bytes": 6856,
+      "sha256": "78dcde4189b4c0980d1894c675c82d9441de0266ace16dc699901d93481f2786"
+    },
+    "csv": {
+      "path": "results/runs/47639919658/extension-1-read-H010-fixed90-six-selected-material-fields-and-source-progress/output/H010_90_fixed_amplitude_material_curve.csv",
+      "ref": "7536ea1550de69a01ba41911d04004a0323db783",
+      "bytes": 1826,
+      "sha256": "a13532e52430dec4063afe1bf265698bed6d23e8cfa3c114521f9cde5d45216f"
+    },
+    "i0": {
+      "path": "results/runs/47639919658/extension-1-read-H010-fixed90-six-selected-material-fields-and-source-progress/output/control_00.json",
+      "ref": "7536ea1550de69a01ba41911d04004a0323db783",
+      "bytes": 3062,
+      "sha256": "c00476e2a91fd1b08b6a708a5644eed8401d7503c5c24fe987f496f45e2eda5b"
+    },
+    "i2": {
+      "path": "results/runs/47639919658/extension-1-read-H010-fixed90-six-selected-material-fields-and-source-progress/output/control_02.json",
+      "ref": "7536ea1550de69a01ba41911d04004a0323db783",
+      "bytes": 3131,
+      "sha256": "0b9a71ed91bd562fb978e2b9f4cd12eb90c3f78878402dd516e9e3751cb3ccbb"
+    },
+    "i3": {
+      "path": "results/runs/47639919658/extension-1-read-H010-fixed90-six-selected-material-fields-and-source-progress/output/control_03.json",
+      "ref": "7536ea1550de69a01ba41911d04004a0323db783",
+      "bytes": 3123,
+      "sha256": "b14f726954a9b8ccee2ceb56b93e176ec31f3103ed4de87df44329816a0c141f"
+    },
+    "i4": {
+      "path": "results/runs/47639919658/extension-1-read-H010-fixed90-six-selected-material-fields-and-source-progress/output/control_04.json",
+      "ref": "7536ea1550de69a01ba41911d04004a0323db783",
+      "bytes": 3120,
+      "sha256": "3c4f59c8931180281dd32129191ba06c2eed79ecf7f01cc20f8903e3783da6cf"
+    },
+    "i5": {
+      "path": "results/runs/47639919658/extension-1-read-H010-fixed90-six-selected-material-fields-and-source-progress/output/control_05.json",
+      "ref": "7536ea1550de69a01ba41911d04004a0323db783",
+      "bytes": 3130,
+      "sha256": "f709029745c4aefd084014124facd8c2df92285efc1463c5f0a48fa960f438fb"
+    },
+    "i24": {
+      "path": "results/runs/47639919658/extension-1-read-H010-fixed90-six-selected-material-fields-and-source-progress/output/control_24.json",
+      "ref": "7536ea1550de69a01ba41911d04004a0323db783",
+      "bytes": 6429,
+      "sha256": "90ebd894b9996f3ba39ecccbe27b6b08a7a4f37507893502b5163a7572522524"
+    }
+  }
+}
