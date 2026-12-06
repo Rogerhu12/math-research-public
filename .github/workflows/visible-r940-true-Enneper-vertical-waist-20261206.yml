@@ -1,0 +1,70 @@
+name: A genuine Enneper disk to one true vertical spherical waist
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261206-run-one-genuine-Enneper-to-vertical-waist-bridge.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: visible-r940-true-enneper-vertical-waist-astra-4fe8b2c7
+  cancel-in-progress: false
+jobs:
+  actual-Enneper-waist-bridge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261206-enneper-point86-to-one-real-asymmetric-half-sphere-through-a-vertical-waist.json
+      EXPECTED_CONFIG: d3efd54c04db1e78f2542e4e778c55c1cc5b5697
+      SCRIPT: topics/visible-flex-new-mechanism/scripts/r940_solve_a_complete_nonanalytic_Enneper_cap_to_a_true_vertical_circular_waist.py
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_a_complete_nonanalytic_Enneper_cap_to_a_true_vertical_circular_waist.py
+            /topics/visible-flex-new-mechanism/computations/20261206-enneper-point86-to-one-real-asymmetric-half-sphere-through-a-vertical-waist.json
+      - name: Verify the exact source, complete physical definition and current instructions
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          def sha(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          cfgraw=Path(os.environ['CONFIG']).read_bytes()
+          assert sha(cfgraw)==os.environ['EXPECTED_CONFIG']
+          cfg=json.loads(cfgraw)
+          data=Path(os.environ['SCRIPT']).read_bytes()
+          assert sha(data)==cfg['source_git_blob']
+          compile(data,os.environ['SCRIPT'],'exec')
+          for path,expected in [('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),
+                                ('topics/visible-flex-new-mechanism/README.md','54ea7190110fd3437ef032ea4d51363d401ac264')]:
+              observed=sha(Path(path).read_bytes())
+              print('ACTUAL_RULE_PIN',path,observed,flush=True)
+              assert observed==expected,'Rules changed: read their diff before continuing'
+          print('SOURCE_AND_TRUE_ENNEPER_WAIST_VERIFIED',cfg['source_git_blob'],cfg['C'],cfg['rho'],cfg['center'],cfg['b'],cfg['target_reach'],flush=True)
+          PY
+      - name: Install the actual geometry solver runtime
+        run: |
+          python3 -m venv "$RUNNER_TEMP/true-radial-bridge-runtime"
+          "$RUNNER_TEMP/true-radial-bridge-runtime/bin/pip" install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Solve the whole actual spatial cap bridge and retain independent complete fields
+        run: |
+          "$RUNNER_TEMP/true-radial-bridge-runtime/bin/python" "$SCRIPT" --config "$CONFIG" --out true-Enneper-vertical-waist-bridge
+      - name: Keep every actual accepted field and its full trace
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: one-genuine-Enneper-vertical-waist-bridge
+          path: true-Enneper-vertical-waist-bridge/
+          if-no-files-found: error
+          retention-days: 30
