@@ -1,0 +1,23 @@
+{
+  "engine": "V8 with exact published scalar and bitwise-aligned clock. The separate R493 metric stage used the permitted real parameter interval.",
+  "opticalTube": {
+    "N": 512,
+    "input": 0.00032,
+    "degree": 7,
+    "cells": 369,
+    "clock": 1.5625667053063654,
+    "exp": 3.5306701050882516,
+    "peak": 7.312676596721912,
+    "C": 0.5179483827181307,
+    "D": 0.6357858211015631,
+    "speed": 1.788857664807697,
+    "output": 0.010926989417835115
+  },
+  "oddLabel": {
+    "labelNorm": 0.04142776523882381,
+    "derivativeDeparture": 0.1370991167420803,
+    "defectSup": 3.52363719279945,
+    "realTailAfter65536": 3.487483969938611e-24,
+    "halfStripTailAfter131072": 6.973293545717778e-24
+  }
+}
