@@ -1,0 +1,8 @@
+{
+  "source_commit": "d72942a9bc941caaf2d32ed94b34796bd39ff6e1",
+  "retained_current_manifest": "results/runs/47694304106/extension-1-receive-measured-source-and-space-comparisons-for-sixteen-material-fields/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1988,
+  "tracked_directory_before_bytes": 199974625,
+  "registry_sha256": "7a75bad89823dbed68a7208cd557a3b0fe9ab1074eeebe5af982ac79a65ff44b"
+}
