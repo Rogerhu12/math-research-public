@@ -1,0 +1,17 @@
+{
+  "physical_plan": [
+    "parameters/contact_H080_fixed_free50_from_measured_K36_membrane_peak_and_opposite_pad_4f20805d.json",
+    "75624b408126bce2120b809deee4b94c8f92c69101cd4c9eab6e348f7be61a07"
+  ],
+  "stop": [
+    "results/runs/47634156030/extension-1-contact-H080-fixed-free50-K36-two-measured-membrane-windows/output/failure_membrane_50.json",
+    "f7895e1df8fd899680feb63ee2297dcd36bfb5bd677235af9855442dac4c6bf8"
+  ],
+  "implementations": {
+    "scripts/contact_H080_fixed_free50_from_measured_K36_membrane_peak_and_opposite_pad_4f20805d.py": "f4a0a2def12affe4dfb6267284024dc0a0bdf227b9cc6cd3e59c4146d3d53749",
+    "scripts/contact_footprint_shell_embedding_4f20805d.py": "eb3d743a3afa7c40126c38d7df7eef9365208bbb291151a9b8c07b9c32e16ae2",
+    "scripts/contact_H080_fixed_free50_phase_K36_chart_4f20805d.py": "92fd1507171b7e326d433e6ee2676045d69bc8b8835fe84fb24461791376bb6e",
+    "scripts/contact_H020_phase_K36_radial_chart_4f20805d.py": "9fa347fd7df6b727362acf23d25300a30c8b238a0389f26439c3bb2bf13c83a1",
+    "scripts/free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd"
+  }
+}
