@@ -1,0 +1,55 @@
+{
+  "original_field": {
+    "row_projector_difference": 4.470304239824101e-16,
+    "physical_witness": {
+      "x_sha256": "84844e6db32fb918a042b128d53c57db376604ef46119674addb8fa1c1b7e63f",
+      "reference_actions_relative": 0.0,
+      "six_jet_relative": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "original_grid_raw_equal": true,
+      "changed_native_keys": [],
+      "control_error_mm": 1.7763568394002505e-15,
+      "pose_inf": 5.046131443368075e-14
+    }
+  },
+  "source_tangent": {
+    "replay": {
+      "k_N_per_mm": 1.4092096509271911e-12,
+      "force_N": 4.436614481902406e-12,
+      "relaxed_radial_force_N": 4.4458597687534746e-12,
+      "dr_dh_N_per_mm": 0.0007919489751228477,
+      "projected_inf": 1.570543037988089e-11,
+      "energy_J": 9.628987405431757e-09
+    },
+    "H_sha256": "1bf20b2faaa6d9cd5f642e78bdb5077e0a68bab0eff04762f0441278275f61dc",
+    "radial_tangent_sha256": "d48793dd1d192353b45c5b7fdda006d8e84f2ef3f8f7ed4520626881bf559d08",
+    "wall_tangent_sha256": "e8e2b6a86d6f16ab846f64c0687a84ea772f593fe205fbbba9bc4f9fe39914bc",
+    "original_full_tangent_reassembled": false
+  },
+  "original_tangent": {
+    "replay": {
+      "k_N_per_mm": 1.4092096509271911e-12,
+      "force_N": 4.436614481902406e-12,
+      "relaxed_radial_force_N": 4.4458597687534746e-12,
+      "dr_dh_N_per_mm": 0.0007919489751228477,
+      "projected_inf": 1.570543037988089e-11,
+      "energy_J": 9.628987405431757e-09
+    },
+    "H_sha256": "1bf20b2faaa6d9cd5f642e78bdb5077e0a68bab0eff04762f0441278275f61dc",
+    "radial_tangent_sha256": "d48793dd1d192353b45c5b7fdda006d8e84f2ef3f8f7ed4520626881bf559d08",
+    "wall_tangent_sha256": "e8e2b6a86d6f16ab846f64c0687a84ea772f593fe205fbbba9bc4f9fe39914bc",
+    "original_full_tangent_reassembled": false
+  },
+  "original_D": "b2ba6e6eab760c7dee4b2dbe083c6c2f77ce74d2ab84f5f118563b3b7d4b067c",
+  "current_D": "b2ba6e6eab760c7dee4b2dbe083c6c2f77ce74d2ab84f5f118563b3b7d4b067c",
+  "original_L": "ad2e10b6a4d354d00cdef7411eddf7383fee132f13b5f3f2954a45c7e3a3f375",
+  "current_L": "ad2e10b6a4d354d00cdef7411eddf7383fee132f13b5f3f2954a45c7e3a3f375",
+  "raw_chord_offset": 0.16821778205495375,
+  "new_source_integrals_at_center": 0
+}

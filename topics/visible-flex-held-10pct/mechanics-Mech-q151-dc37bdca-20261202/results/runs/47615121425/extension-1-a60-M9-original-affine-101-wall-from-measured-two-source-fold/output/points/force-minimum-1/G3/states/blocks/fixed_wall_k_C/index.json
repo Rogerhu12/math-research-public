@@ -1,0 +1,27 @@
+{
+  "completed": 328,
+  "contract_sha256": "c6377f7e68a92b57ede6ad150328b3782ccd925eafbfd9b42d2ce7850c45e85c",
+  "members": {
+    "curvature": [
+      {
+        "file": "87aae4571c94f5649bc6167e932402c2447e9e3e38cc7f7e564b49e9c4ceb10a.npz",
+        "sha256": "87aae4571c94f5649bc6167e932402c2447e9e3e38cc7f7e564b49e9c4ceb10a",
+        "start": 0,
+        "stop": 2
+      }
+    ]
+  },
+  "phase": "fixed_wall_k_C",
+  "previous_members": {
+    "curvature": [
+      {
+        "file": "269aed4987de882798b52d4ed09093d79d9c059a200a1d65d9dea24beaceede2.npz",
+        "sha256": "269aed4987de882798b52d4ed09093d79d9c059a200a1d65d9dea24beaceede2",
+        "start": 0,
+        "stop": 2
+      }
+    ]
+  },
+  "schema": "q151-source-fold-blocks-v1",
+  "total": 328
+}
