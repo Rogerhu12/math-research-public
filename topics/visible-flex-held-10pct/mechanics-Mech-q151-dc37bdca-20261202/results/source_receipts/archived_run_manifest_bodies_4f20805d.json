@@ -7885,6 +7885,14 @@
       "producer_script": "plot_H080_soft_sync_actual_complete_first_held_cycle_4f20805d.py"
     },
     {
+      "path": "results/runs/47634156030/extension-1-read-H010-fixed45-four-measured-iteration80-forces-and-accepted-line-searches/run.json",
+      "bytes": 3266,
+      "sha256": "5a4ae96e0091276d73a46853205f3520d7f21f99eee530ef3d81888c2f73c60b",
+      "git_blob": "74328b7fa623448066a029a45128ec75ef6db269",
+      "source_commit": "3ba162ba4c31a53adac66bb074783c8bb728a053",
+      "producer_script": "read_H010_fixed45_four_actual_iteration80_residuals_4f20805d.py"
+    },
+    {
       "path": "results/runs/47634156030/extension-1-read-H080-soft-free-actual-244-first-return-and-hand-loads/run.json",
       "bytes": 2306,
       "sha256": "d075edf4e5622c41580955a68189c9ff4e82a1db145a218eada1bb019036819c",
