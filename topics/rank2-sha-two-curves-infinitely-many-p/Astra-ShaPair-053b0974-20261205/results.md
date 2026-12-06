@@ -91,3 +91,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R108补充：原219完整38维Hamilton向量](results/R108-supplement-the-explicit-original-219-hamilton-vector.md)：真实2/3/73型、T3/T5唯一线、b=1和完整有限校准；固定ordered Gaussian pair的准确Kummer范围，附独立脚本，不误排充分大例外或几何height。
 
 - [R110：原单射线trace表的真实四次矩](results/R110-a-fourth-moment-bound-for-the-original-one-axis-trace-table.md)：固定simplepole源的heat双窗、Gaussian乘积格与divisor bound，给Σ|C_u|²≪Q^(1+ε)和两原矩共同整权upper M Q^(1/2+ε)，不宣原principal非零。
+
+- [R111共同大子式](results/R111-a-common-growing-minor-of-the-original-one-axis-correlations.md)在原C表给两个固定Haar系数的非零证书、exact Gaussian trace及共同≫Q^(1/4)/logQ的真实非零principal minors。原bad I⁴仅强迫fullwide logarithm vectors，截取小子式丢掉外部列，故尚无对应的额外局部整除。

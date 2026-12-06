@@ -121,3 +121,6 @@ The fixed trace-one function of the R109 supplement now gives an actual Gaussian
 
 
 R110 pays a genuine global fourth-moment estimate for the same primitive one-ray correlations: sum_u |C(u)|^2 is O(Q^(1+epsilon)). Common bounded random integer lifts of the fixed residue labels give simultaneous moment representatives O(M Q^(1/2+epsilon)). Badness still gives divisibility only by M. The remaining square-root cost and the actual nonzero residue are separate missing propositions; neither a large nonzero submatrix nor a finite Miller match supplies them automatically.
+
+
+[R111共同大子式](results/R111-a-common-growing-minor-of-the-original-one-axis-correlations.md)在原C表给两个固定Haar系数的非零证书、exact Gaussian trace及共同≫Q^(1/4)/logQ的真实非零principal minors。原bad I⁴仅强迫fullwide logarithm vectors，截取小子式丢掉外部列，故尚无对应的额外局部整除。

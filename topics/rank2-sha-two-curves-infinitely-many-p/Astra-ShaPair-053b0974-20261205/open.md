@@ -182,3 +182,8 @@ R108的[实际Brandt证书](results/R108-supplement-the-primitive-gaussian-brand
 ### R110：同一原C表的四矩改进之后
 
 [完整四矩](results/R110-a-fourth-moment-bound-for-the-original-one-axis-trace-table.md)将Σ|C_u|²降为Q^(1+ε)，同一组原标签整lift可使两曲线的Z共同≤M Q^(1/2+ε)。这是原整表的真实均方；不是uniform有限字母，不移除仍有的平方根费用，也未证明当前residue非零。
+
+
+### R111：真实增长的共同非零子式之后
+
+[R111共同大子式](results/R111-a-common-growing-minor-of-the-original-one-axis-correlations.md)在原C表给两个固定Haar系数的非零证书、exact Gaussian trace及共同≫Q^(1/4)/logQ的真实非零principal minors。原bad I⁴仅强迫fullwide logarithm vectors，截取小子式丢掉外部列，故尚无对应的额外局部整除。
