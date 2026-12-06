@@ -1,0 +1,1 @@
+One read-only audit of the already retained five whole-return fields. Compute off-grid Gauss/Codazzi and actual relative-rotation curvature, including the original zero reference. No old PDE or optimization is run.
