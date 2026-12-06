@@ -1,0 +1,22 @@
+{
+  "name": "contact-H080-soft-free270-two-membrane-windows-six-Cartesian-directions",
+  "script": "contact_H080_soft_free270_two_measured_membrane_windows_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_free270_two_measured_membrane_windows_4f20805d.json",
+    "--plan-sha256",
+    "2e4ea63739355f5d75cfa7a40a2de54fdda22cf619a7abb42f02098f1c1ca89d",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "2",
+    "--kernel-cache-mib",
+    "14000"
+  ]
+}
