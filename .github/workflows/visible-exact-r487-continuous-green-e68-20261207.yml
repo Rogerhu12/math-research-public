@@ -1,4 +1,5 @@
 name: Visible exact R487 continuous Green and signed forcing e68
+# Mean-flux revision: replace only this session's unfinished prior observation.
 on:
   push:
     paths:
@@ -8,7 +9,7 @@ permissions:
   contents: write
 concurrency:
   group: visible-exact-r487-continuous-green-e68-20261207
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   scalar:
     runs-on: ubuntu-latest
