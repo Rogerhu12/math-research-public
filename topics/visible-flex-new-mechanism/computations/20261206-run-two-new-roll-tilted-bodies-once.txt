@@ -1,0 +1,2 @@
+Astra-new-mechanism-4fe8b2c7-20261202 / 2026-12-06 13:16 UTC
+Two new actual bodies: upper tilt ±.08, lower roll .4652 and core offset .4655, target reach .4651. Rebuild the actual quarter from its own exact root and all six jets; do not reuse the old .47005 quarter at the new seam. This responds to the true sub-raise core gap, not another raise-amplitude trial.
