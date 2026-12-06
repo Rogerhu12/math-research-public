@@ -537,3 +537,8 @@ R100 signed完整和现确为λ₀=τ_D⁻¹χ₁₃₇N的fixed F₀周期，�
 ### 原始合成导子的供给任务
 
 新X_α使用同一完整CM除法点与两原截面，统一alphabet、α全局整除和每个真实Euler删除已付。不能借删素时遗漏的两个平移项得到假nonvanishing；下一步在明确的cyclic quotient或同study的多角低阶项上保全部这些算子，寻找对任有限例外之外强制的非零。
+
+
+### 真实composite scalar已有完整分母账
+
+canonical相位、每个retained Euler、cyclic odd quotient和identity反射已一并付清；同一个正有理读数的各study分母确可同时读取原低阶。但r≥4仍不能区分crossed product的一条高阶和双bad，且house有真实modulus增长。对角组合与同study mixed读数另核，不将该标量存在当作其必非整。

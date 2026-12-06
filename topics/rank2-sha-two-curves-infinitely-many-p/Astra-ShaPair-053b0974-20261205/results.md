@@ -432,3 +432,8 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 ### R99 补充：原配对截面的真实合成除法导子
 
 完整证明：[original composite trace](results/R99-supplement-the-original-paired-trace-at-composite-division-ideals.md)。将同一两原Jacobi截面直接放在E′[α]上，α为任有限Gaussian单轴good素幂积；四β Bézout、完整原Weyl相位与fixed divisor intersection逐点给arithmetic规范。全CRT correlation经Hermitian整lattice有限型和connected trace锁值证明α整除，故X_α无条件落一个与素数数目无关的固定Gaussian alphabet。原unary fibre精确ε_d,l λ，first-prime删除为t−ε₁[s]−ε₂[s⁻¹]，higher递推根纤维为l−1；全部作用于同一retained source，非独立纯p输出相加。递归Fuchs分离odd Sylow的族在cofinite双bad前件给64X_α∈I⁴，完整2-part可非cyclic且不取平均。全群没有单generator primitive；后续须明确cyclic quotient。未证明所需异常低阶非零。
+
+
+### R99 补充：真实composite的反射与一个identity坐标
+
+完整证明：[composite bilateral scalar](results/R99-supplement-bilateral-identity-coordinate-at-a-genuine-composite-conductor.md)。在整个原theta空间直接合成规范G_βG_α=G_αβ；完整CRT Weyl代表与even polarization给绝对unary eigenvalue ε_d,α α/√N，DFT反射精确barX_α(c)=ε_αX_α(ρ/c)。可递归选Fuchs packet并保各原first-step两平移，所有其它素的deletion在各study Sylow是群环单位；cofinal深度后整I/I⁴的additive order就是各纯source的primary阶之积。真composite odd quotient的centered第三原函数在identity取z∈Q(i)，同一个positive rational R=1+(Re z)²+3(Im z)²，在任原r_i≤3处有v_q R=−2(J_i−O_q(1))，r_i≥4处全整。−3 nonsquare保同q两Gaussian方向不抵消；这是真单除法source，非独立z_p相加。其house保√|G|及全部偶纤维，未推出足够小的正整数矛盾。

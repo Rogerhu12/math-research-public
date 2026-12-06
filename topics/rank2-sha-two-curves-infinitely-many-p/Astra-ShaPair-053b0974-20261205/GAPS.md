@@ -410,3 +410,8 @@ R100 B× construction使用K_B∩G在Cf上的真实type，非假定它逐点固�
 ### R99真实合成导子
 
 固定alphabet已对任多素true CRT source成立，非独立pure输出人为相加。全group的64I⁴在cofinite双bad下仍仅是条件后果；非cyclic部分不得套单generator逆。主问题仍未证明。
+
+
+### composite identity的剩余限制
+
+两个Gaussian分母已转成同一positive rational的exact q-adic负赋值，原integer threshold仍未由arch界突破。反射和互质Sylow合成不提供额外全局非零性；crossed r≥4也不能无条件识别双bad。

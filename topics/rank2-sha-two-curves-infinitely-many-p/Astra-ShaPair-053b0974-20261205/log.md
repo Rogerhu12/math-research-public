@@ -608,3 +608,8 @@ root全文读1ddc5bc1，global独审通过；root亲读JL ChI Prop3.5 printed pp
 ### 2026-12-06 00:15 UTC — 一份原始合成导子的完整signed迹
 
 root全文读f9cf7852，global独审通过。核gcd(A,B)=1与全部inverse、arithmetic lifts嵌套、λ-inertia在η除法域unram base change、有限norm ratio的逐子层valuation锁定，再逐项计算first/higher真Euler删除；明确D_d Im(bar z w)为偶数。多cyclic2-part统一64来自每个元素order≤16，而非假定全群cyclic。前项定向平方native已推09ab50dae8fc16da2ecda6349b8e8c1d1e55dca6。native /rate_limit读取core余0，reset=2026-12-06T00:21:41Z，故在此之前不反复调用API，原生git推送继续。
+
+
+### 2026-12-06 00:19 UTC — 真实composite Fourier相位及单identity双边分母
+
+root全文核81b94b54、global独审通过；核Gaussian乘法operator代表索引hβ+βhα、旧d-common index和DFT 2iD的对侧读数。Fuchs每步nonsquare新moduli和反向support排除保全部gcd假设；cofinal companion finite orbit只用于mod每个study unit，不无故抹除Euler项。单scalar证明保ρ的log valuation与两个split places，正有理式以−3各q nonsquare给exact denominator。composite core已native推f39ce785414b2d610f58674c871fff3282851603（非快进一次后立即actual pull/rebase重推成功，read0bac1e99，规则原值）。
