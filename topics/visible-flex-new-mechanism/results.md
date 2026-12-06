@@ -1,5 +1,9 @@
 # results：最近结论与完整历史索引
 
+- **R940：完整八正锚第四材料层及支持诊断（01:08 UTC）**：[早锚唯一实际返回](notes/2026-12-06-47589789022-the-last-early-material-map-completes-the-fourth-stage-on-all-eight-positive-anchors.md)，全51826原锥证明后真α1收，.10733→.10118，完整四阶段d45022a8；1322硬不动点保留4.15ppm浮点残差，需不同输入，未称全域通过。
+- **R940：有限环境二射流同时指定G和双主曲率**：[精确构造及全空间可逆常数](results/R940-compact-ambient-two-jets-prescribe-a-material-metric-and-both-principal-curvatures-at-separated-centers.md)，DV≤||S−I||+3r||H||/16、交叠图最大权团、任有限目标有限可逆分步；中心精确不替全域边缘g/reach。
+
+
 - [五组真偏心开口与整纬弧长材标的完整闭体](notes/2026-12-06-47590650475-offsetting-the-true-tilted-openings-and-measuring-the-exact-arclength-of-every-latitude-leaves-a-real-transverse-bend.md)。90步后两独网最小谱 .41876/.41895，真主曲率峰4.83且半径.44双球实穿。
 - [三组倾内开领的完整闭球相位实算](notes/2026-12-06-47589307524-three-real-closed-tilted-insert-phase-families-preserve-their-two-flat-openings-but-miss-the-metric-and-tube-budgets.md)。独立网全谱误差 .76281/1.24617/1.26975，真实主曲率 6.173/6.497/6.290。
 - [倾内平开领的精确一谐积分与刚帽相对转动](results/R940-a-relative-tilt-between-two-flat-open-material-collars-is-an-exact-first-angular-quadratic-period-and-drives-a-rigid-inner-cap.md)。在一个真实径向度量环上固定后，整个相位族同g。
