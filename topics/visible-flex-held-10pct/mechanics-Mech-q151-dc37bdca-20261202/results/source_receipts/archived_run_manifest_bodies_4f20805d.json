@@ -8701,6 +8701,14 @@
       "producer_script": "fold_resume_two_measured_original_material_sources_at_the_saved_cursor_4f20805d.py"
     },
     {
+      "path": "results/runs/47686146545/extension-1-H060-fixed-free80-correct-signed-8192-force-with-4096-secants/run.json",
+      "bytes": 2281,
+      "sha256": "ada71380cc9a7938b218e2b190596092936a174e09b13242e958d82c27aa2ba3",
+      "git_blob": "bcf2cf242ffe2a1666a89ea0fe316601d102df66",
+      "source_commit": "590e3f34098d4e02cb226cfe37a2e7c4b8202012",
+      "producer_script": "contact_H060_fixed_free80_4197_from_its_complete_8192_gradient_and_4096_secants_4f20805d.py"
+    },
+    {
       "path": "results/runs/47686146545/extension-1-read-H080-fixed-sync-return310-actual-3599-source-and-three-faces/run.json",
       "bytes": 1924,
       "sha256": "be90e6784f83e4ad3ad544f9a8e07c452740882647128d50cb54ba9cee7a11bb",

@@ -1,0 +1,8 @@
+{
+  "source_commit": "590e3f34098d4e02cb226cfe37a2e7c4b8202012",
+  "retained_current_manifest": "results/runs/47664098992/extension-2-contact-H080-fixed-free50-quarter-radius-after-source-freeze/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2281,
+  "tracked_directory_before_bytes": 199978397,
+  "registry_sha256": "d3daea5287e2728b6441603ae277784125d932b091fde3d6545bdfe6fcfc6947"
+}
