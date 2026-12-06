@@ -1,0 +1,11 @@
+{
+  "iteration": 80,
+  "source": "G3",
+  "actual_actions": 240,
+  "actions_last_step": 3,
+  "last_linear_residual_ratio": 0.9753943546081674,
+  "original_cap": 3,
+  "cap_reached_before_target": true,
+  "source_x": "4fb0024092af33432de77be18cd47d595f92ace36202724a79c70484360578ba",
+  "source_g": "a6f80c8a37630a151b1a09132c20bade22f269da2ff416d8324b755abd47e67f"
+}

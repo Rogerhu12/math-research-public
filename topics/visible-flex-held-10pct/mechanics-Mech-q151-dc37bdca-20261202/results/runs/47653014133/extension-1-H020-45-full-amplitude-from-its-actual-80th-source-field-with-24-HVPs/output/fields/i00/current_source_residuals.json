@@ -1,0 +1,29 @@
+{
+  "contract": "0308c323c532c2aac0b32b002293c0c62731c8e527cf5a9adf2186cc80bd7249",
+  "records": [
+    {
+      "iteration": 80,
+      "source": "G3",
+      "x_sha256": "4fb0024092af33432de77be18cd47d595f92ace36202724a79c70484360578ba",
+      "g_sha256": "a6f80c8a37630a151b1a09132c20bade22f269da2ff416d8324b755abd47e67f",
+      "projected_inf": 5.490102896519173e-05,
+      "projected_l2": 0.0003708424120756265,
+      "energy_J": 0.0034222434264446315,
+      "target_C_mm": 8.977422205948898,
+      "C_mm": 8.977422205948898,
+      "S_mm": -1.7763568394002505e-15
+    },
+    {
+      "iteration": 81,
+      "source": "G3",
+      "x_sha256": "10fec544ec0b2624440669f2d6c357642aa7fd8f96527a63d1ca1540208b4fc3",
+      "g_sha256": "96ad44891b8a30636f3af8a44d07b202aef9fdc01c74dac205d3d373f39a4434",
+      "projected_inf": 1.1264468062871474e-05,
+      "projected_l2": 5.7897136514740076e-05,
+      "energy_J": 0.0034222431626794642,
+      "target_C_mm": 8.977422205948898,
+      "C_mm": 8.977422205948898,
+      "S_mm": 0.0
+    }
+  ]
+}
