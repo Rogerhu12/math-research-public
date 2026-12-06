@@ -74,3 +74,23 @@ At the new initial time the bends are nonzero. For each added point and its inwa
 The added points themselves are within this much of the original filled convex body. Thus the whole prescribed initial hard diameter, including its necessary interior balls, is bounded by \(4.99291043+2\eta_0<4.9930\). The original hard marked witnesses are untouched and exceed 1.49910153351. For every new physical material point, take as comparison the old plane aperture point at the planar material bearing *after* the fixed wing-coordinate map. The position cost is below .030041. The normal cost is bounded by \(.002+15h/(8d)\). These losses leave more than .0090 in each of the six upper/lower hard orders at every phase.
 
 The source develops nine finite physical frames on the exact fixed lower metric, with arbitrary-time evaluation available. Coordinates in the archived native frame are \((\sigma,u)\). The explicit material coframe has rows \(((1-kQ)x_i,y_i)\), \(i=\sigma,u\); it can be inverted directly before computing the two Gram eigenvalues, avoiding the squared condition number of the elongated material wings. [Position, two jets and directed bounds](../scripts/r940_continue_the_eight_moving_lower_tongues_into_true_positive_and_negative_curvature_bands_on_one_common_metric.py) · [Frozen input](../computations/r940-eight-signed-curvature-normal-offset-strips-of-the-thin-receiving-lid-20261206.json)
+
+## Stored finite physical fields and complete directed bounds
+
+Actions run **47634689172**, job **146034993642**, used source `4fa4eb6833c10b7df29fdf6d8a258d13e40f8103` from commit `7d3de5b43aa364da64f606c7bd9f83684d75643e`. Its archive **15981935118** has **26,797,268 bytes** and SHA256 `d844c8b61b8fc17c51c5449dcbb109ce5d221b9dee6b826dec5470eee81ea69f`. The single first attempted run 47634196044 stopped at its first station. Building the two eigenvalues by first squaring the sheared material coframe lost accuracy there (apparent relative residual $4.40\,10^{-9}$). The successful read normalised the two actual spatial tangents by the unsquared known material coframe, and stored that coframe in every output.
+
+Each of the nine rows contains **37,630** material points on the eight physical wings and their interfaces, for **338,670** actual evaluations. The ordered frames are `eight-signed-curvature-free-edges-and-interiors-00.npz` through `-08.npz`. Each stores the same native coordinates, all six true Cartesian jets, the normals, the reference metric, the material coframe, both principal curvatures, the Gaussian curvature and time. The initial reference comes from this new nonflat lower input. The finite sampled Gaussian-curvature range of every row was $[-.037641124,.041887179]$; the two directed points in the proof above include a negative value below $-.041$ and do not have to be grid points.
+
+| time | largest sampled relative Gram error | sampled maximum absolute principal curvature | uncompressed-member SHA256 |
+|---:|---:|---:|---|
+| 0 | 7.92588e-13 | 0.468750000 | `97506f688e4f2c22431b795e656262e87335779a1fb9937efb1ffee76d78524c` |
+| 0.125 | 7.89813e-13 | 0.560198588 | `d7dfc7e521e7bfc3a41d70813307f3bb609e12864ed292a807e47e18df0a2c5a` |
+| 0.25 | 8.34888e-13 | 0.648132859 | `b33dd8a81947c7532e2f24999867448052d61ce46560aaa8529631670c209fd4` |
+| 0.375 | 7.52398e-13 | 0.729173547 | `23d31baa53279a5359a1ebb0565185dd819483d5539d44e5d53fb01cf322f3a1` |
+| 0.5 | 8.56870e-13 | 0.800206304 | `d63769223a385738b5ddb826ca6efddb85b05453f5c1ddeb4d4cc9f1a9fe7c05` |
+| 0.625 | 8.09797e-13 | 0.858501381 | `762b9d066f22564f329a3ae7d7ae93d45415f116ac818019d86d2447f5e2fba3` |
+| 0.75 | 8.16791e-13 | 0.901818531 | `ab4d50e725561d3d6a3a4a9a9a444f022b9534d1fe34906fc6958992a4553cce` |
+| 0.875 | 1.13798e-12 | 0.928493100 | `7485539d48674a6232ea338328133f453097fa1582cebf536bc38a5b69ec3f7f` |
+| 1 | 7.42739e-13 | 0.937500000 | `49fa0e60def5c22c95135db2969d5fdd5338e0d594bec5fb3fa0d61914b37459` |
+
+The exact rational checks give $|K|\ge2109375/51200006$ at the two opposite-sign interior witnesses, initial hard diameter at most $818052246715877/163840000000000$, and six hard cross-order margins at least $57627913/6400000000$. The strict filled-graph Hessian bound is below 1.575901881. These directed estimates apply throughout the continuous time interval; the numerical table provides the actual fields and their precision. For reproducible continuation call `ReceivingBands(config).field(t,sigma,u,include_material_frame=True)` using the saved script and its tab dependency. The material domain and this fixed lower metric cover the complete lower receiving piece. A full middle connection to the moving upper saddle disk remains open.
