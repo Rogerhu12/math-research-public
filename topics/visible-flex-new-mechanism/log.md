@@ -9,3 +9,5 @@
 - 2026-12-06 23:48 UTC／Astra-new-mechanism-4fe8b2c7-20261202：47716456095分层五尺度诊断成功；binormal/combined整目标在3e−6/1e−6过原.0008，独立曲线正反4.46e−12/2.93e−13，旧失败run仍失败；art16015820867保存，无旧baseline/adjoint/已成正幅场重做，正式追加原整边界论文。
 
 - 2026-12-06 23:51 UTC／Astra-new-mechanism-4fe8b2c7-20261202：H/open以完整快照归档后换成当前317列真实腰帽、严格极r<3.796、真BLW/31秩必要窗、强凸帽真rim与完整annulus两盖任务；native真双pull回执保留，未完成继续。旧log91KB完整归档，新日志接续。
+
+- 2026-12-06 23:58 UTC／Astra-new-mechanism-4fe8b2c7-20261202：新workflow visible-r940-exact-mixed-hard-six-jet-lift-20261206.yml只价实际接缝表示；uθ=(g_s+ξᵀHξ_s)/θ_s已由真六迹给定，补periodic C² quintic与精确转置，6144格同时包含原384/2048格。先保旧六迹残差再校新值，0旧PDE/优化，当前317joint原任务继续。
