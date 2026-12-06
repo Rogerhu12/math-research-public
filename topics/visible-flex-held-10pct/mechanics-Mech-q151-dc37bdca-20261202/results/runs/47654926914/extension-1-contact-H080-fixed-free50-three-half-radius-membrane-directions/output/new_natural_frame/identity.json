@@ -1,0 +1,87 @@
+{
+  "owner": {
+    "endpoint": "e7e743b0423445251dabca64530f5c12e3c57b61bbb6a3d90db04b69cdff43cc",
+    "x": "141f274b8a5c37e58bf6f882ddb7d4dc9b78dd41aad8595cb60f89f92b5b34ad",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "operator": "4e8346bd209d7ff1609aa52651cefb4b6ca63dac94f666b4649b9940618b5039",
+    "source": "g5t512",
+    "material_windows": [
+      {
+        "label": "membrane_half_radius",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.0047696571707992776,
+          "u": 0.7936362083694267
+        },
+        "sigma0": -0.0047696571707992776,
+        "u0": 0.7936362083694267,
+        "radius_mm": 1.1783249677272623,
+        "radius_to_equivalent_active_disk": 1.25,
+        "g_sigma_sigma": 3706.4568629907603,
+        "g_sigma_u": -7.270290268632116e-11,
+        "g_u_u": 3706.4650982496937,
+        "sigma_bound": 0.01935466260990592
+      }
+    ],
+    "A": "36145421942c4ab33e0a04c578fe42eb7d2864f161e79a1172bd393e73719349",
+    "W": "e678ccb22db3f58302c3cca4ff4fb7bff0c6fc0ff082fa21a0d31035b0072838",
+    "H0": "64fb44ad75bc9e4e8752480e9e0e72a8a2d078765d46c9e340501e32c828028a",
+    "plan": "8f7659bca6594519c037310f30eabd8fb27a575d4a79b05fcaefffaff95b0129"
+  },
+  "info": {
+    "common_native_metric": true,
+    "native_schur_eigenvalues": [
+      2703.475423839951,
+      3323.423651802416,
+      7956.3077017724445
+    ],
+    "native_resolution": 2.760235989555644e-09,
+    "original_A": "36145421942c4ab33e0a04c578fe42eb7d2864f161e79a1172bd393e73719349",
+    "original_W": "e678ccb22db3f58302c3cca4ff4fb7bff0c6fc0ff082fa21a0d31035b0072838",
+    "original_H0": "64fb44ad75bc9e4e8752480e9e0e72a8a2d078765d46c9e340501e32c828028a",
+    "full_natural_HVP_relative": [
+      6.992004133121509e-16,
+      6.454231232947311e-16
+    ],
+    "scope": "Literal old columns and all 36 physical fields are retained. When the original native reference cannot separate them, the G5 local reference is used and common-native metric resolution remains open."
+  },
+  "arrays": {
+    "cross": {
+      "path": "reference_arrays/cross.npz",
+      "npz_sha256": "374690e5f0579002ed5de511ef581892a5946144bcf71ed3556c8c68d8b4cb6b",
+      "raw_sha256": "7c39b7b9c0fefd8f4ca87760e53d331ffd7a5cf87466d95f6705a8edf7081aad",
+      "shape": [
+        1869,
+        3
+      ]
+    },
+    "small": {
+      "path": "reference_arrays/small.npz",
+      "npz_sha256": "b7f79092c4788c73dac1baf0bc92593583ddc2054874eecb851d8316c972e7bc",
+      "raw_sha256": "d5622b5ba6c30bfafc4e481252f5afbddb3a039bbe8fa6e47c63ceec1cd5caa3",
+      "shape": [
+        3,
+        3
+      ]
+    },
+    "local": {
+      "path": "reference_arrays/local.npz",
+      "npz_sha256": "7294721fa6506361ad15d605627451595d4158d0ff5b887f097605dcfd1fdc15",
+      "raw_sha256": "e2631963fc0e9ee0437313288cf6b96967c582f5ba6ebfc954e2cb459f9d6043",
+      "shape": [
+        3,
+        3
+      ]
+    },
+    "top": {
+      "path": "reference_arrays/top.npz",
+      "npz_sha256": "ecd47aca075fe3c858e44535d92317ffea73f8d867bf8f5ab3461d73dcbef955",
+      "raw_sha256": "1e4cbe1871254822c08211dde14c690a1dc1a153b9cb4dd046e15c068a733fda",
+      "shape": [
+        1869,
+        3
+      ]
+    }
+  }
+}
