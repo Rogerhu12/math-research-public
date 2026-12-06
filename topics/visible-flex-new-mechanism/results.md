@@ -1,5 +1,8 @@
 # results：最近结论与完整历史索引
 
+- [Two real three-piece placements pass all eight sampled signed comparisons](results/R940-deepening-and-narrowing-the-lower-roll-gives-the-first-three-piece-placements-with-positive-sampled-gaps-in-all-eight-orders.md). The deep shell changes the complete outer surface. Two connecting bands with one metric are still needed.
+- [A whole material circle with asymptotic directions determines the radial jets of an unknown metric](results/R940-one-asymptotic-direction-on-a-full-material-circle-fixes-every-radial-jet-of-an-unknown-metric-continuation.md). Analytic continuation from either fixed five-wave rim reproduces the minimal germ.
+
 - [An accepted actual independent fifth material layer lowers the terminal error and exposes a genuinely new curvature hotspot.](results/R940-an-actual-independent-fifth-material-layer-lowers-the-terminal-error-and-exposes-a-new-curvature-hotspot.md)
 - [Tangent material chords bound every finite pose of the actual nearly flat annular collar.](results/R940-tangent-material-chords-bound-every-finite-tilt-of-a-nearly-flat-annular-collar.md)
 - [Every simple essential minimal-annulus boundary has unavoidable asymptotic directions; a three-harmonic taper and an old-donor continuation do not evade them.](results/R940-every-simple-essential-boundary-of-a-nonaxisymmetric-radial-minimal-annulus-meets-asymptotic-directions.md)
