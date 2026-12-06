@@ -1,0 +1,8 @@
+{
+  "source_commit": "02d7b728460b06e1f7ce9876948987947dac8d1a",
+  "retained_current_manifest": "results/runs/47695599067/extension-1-contact-H040-fixed-free75-three-directions-at-real-inner-tensile-peak/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2077,
+  "tracked_directory_before_bytes": 199788335,
+  "registry_sha256": "b95a066823397bc938d4c16a292574d42caa3d0b921e7cfe540edeb89c427a1c"
+}
