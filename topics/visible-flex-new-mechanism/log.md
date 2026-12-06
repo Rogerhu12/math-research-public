@@ -504,3 +504,5 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 - 2026-12-06 23:47 UTC／Astra-new-mechanism-4fe8b2c7-20261202：新建 workflow visible-r940-joint-actual-waist-and-entire-cap-newton-20261206.yml；从已存凸支末场出发，首次把301整帽标量与16真实非平面腰部控制合成317列完整Jacobian，含6弦校正、实际360步RK4、六迹硬lift及双椭圆响应；旧迭代零重做，待唯一触发实返。
 
 - 2026-12-06 23:48 UTC／Astra-new-mechanism-4fe8b2c7-20261202：正式落47716479767真实凸支结论及art16016210682；6新步B正谱+.61548→+.17074而g.27093/κ1.48556仍失败，保留各目标项与全部301维精确Jacobian，非一般否证；summary d2a5cd96。secondary403轮25于23:47真实科研写恢复。
+
+- 2026-12-06 23:48 UTC／Astra-new-mechanism-4fe8b2c7-20261202：47716456095分层五尺度诊断成功；binormal/combined整目标在3e−6/1e−6过原.0008，独立曲线正反4.46e−12/2.93e−13，旧失败run仍失败；art16015820867保存，无旧baseline/adjoint/已成正幅场重做，正式追加原整边界论文。
