@@ -1,0 +1,230 @@
+{
+  "schema": "q151.engineering.publication.sources.v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 262,
+  "files": [
+    {
+      "path": "REPORT.md",
+      "source_commit": "71fa7d85c0449c935fb3109d0832a1dee21ba292",
+      "bytes": 99153,
+      "sha256": "7520252ccf00ecb5a61db1f227acb5ddae622bd6b825395cafa70fe90e00bbbd",
+      "git_blob": "bd5e3016f7d387998e8485f850566bced417e634"
+    },
+    {
+      "path": "notes/held_and_free_shell_measurement_tables_4f20805d.md",
+      "source_commit": "71fa7d85c0449c935fb3109d0832a1dee21ba292",
+      "bytes": 31422,
+      "sha256": "df2cb68e6af5cd08b282ef73bceac23d41bf761bc7f555d9ec9053de1fc21bb5",
+      "git_blob": "38324c3556c616dc512ab5f6098dacd6e1397c93"
+    }
+  ],
+  "jobs": [],
+  "new_physical_jobs": 0,
+  "actual_figure": {
+    "run": 47634156030,
+    "job": 146034923243,
+    "source_commit": "61f96f63686914464fbe6ba0177334e9c2bed934",
+    "publication": "a45c31024485ae32d2aaeb3e3b8ecbf7f2fe4989",
+    "script": "scripts/plot_H080_soft_sync_actual_complete_first_held_cycle_4f20805d.py",
+    "script_sha256": "be4aef7f6b0f73e5a7cc6ead6ea307e4ec9ca358e15b9ee210fd4917a43c5bf7",
+    "plan": "parameters/plot_H080_soft_sync_actual_complete_first_held_cycle_4f20805d.json",
+    "plan_sha256": "13c9f66e675a1496dfcd1fc9b57cac1f72277d4ca35705500d1c37ab5b3ec8be",
+    "original_documents": [
+      {
+        "path": "results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/run.json",
+        "bytes": 2299,
+        "sha256": "019f3dbb9e91e0cfd2cb6cd5c8523e14d66da0699a5d5e800715a83c4e4ec70e",
+        "git_blob": "fc257a8ead12844448f470de4a27456891232880"
+      },
+      {
+        "path": "results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/output/actual_held_cycle_figure.json",
+        "bytes": 1512,
+        "sha256": "be7c0f22a10ec835c9af74e4e40e904c98a680318c472317d551f6f7865bdc42",
+        "git_blob": "0bf99b51191477889cf5bdd418bdf03bdfae0b33"
+      },
+      {
+        "path": "results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/output/H080_soft_sync_145_actual_held_controls.csv",
+        "bytes": 46100,
+        "sha256": "0e2a21c19aa5a153b5c4ebac30f7b1ffbc6d5c4c219aa8f4f142a6464a8b432e",
+        "git_blob": "21d79c1315c7b0cc0410b7c7dc1052f23b1f7198"
+      }
+    ],
+    "png": {
+      "path": "results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/output/H080_soft_sync_145_actual_held_cycle.png",
+      "bytes": 260120,
+      "sha256": "456e12e2487cbf67bf84f3d8efb0f55e189520a4d9824277bdd39f323f0221c4",
+      "git_blob": "0be5add1da42a2b0858cdfbb29f7e2f59dcc1b43",
+      "receipt": "Worker original manifest and index plus current Git tree metadata. Binary contents are not transported through tools."
+    }
+  },
+  "csv_readback": {
+    "points": 145,
+    "max_angle_roundtrip_deg": 2.842170943040401e-14,
+    "opening_0": {
+      "index": 18,
+      "theta_deg": 90,
+      "opening_0_N": 9.986279440504232,
+      "opening_1_N": 9.986279440502146,
+      "upper_Nm": 5.442003180981712e-8,
+      "lower_Nm": 5.5900336460927205e-8,
+      "total_Nm": 1.1032036827074432e-7,
+      "amplitude_ratio": 0.1104080596188532
+    },
+    "opening_1": {
+      "index": 54,
+      "theta_deg": 270,
+      "opening_0_N": 9.986279440502134,
+      "opening_1_N": 9.986279440504234,
+      "upper_Nm": 5.44200319197385e-8,
+      "lower_Nm": 5.5900336461195456e-8,
+      "total_Nm": 1.1032036838093395e-7,
+      "amplitude_ratio": 0.1104080596188532
+    },
+    "upper": {
+      "index": 122,
+      "theta_deg": 110,
+      "opening_0_N": 8.448376072684706,
+      "opening_1_N": 8.448376072680158,
+      "upper_Nm": -0.14068166635273469,
+      "lower_Nm": -0.1414969583778399,
+      "total_Nm": -0.2821786247305746,
+      "amplitude_ratio": 0.9251449033879826
+    },
+    "lower": {
+      "index": 22,
+      "theta_deg": 110,
+      "opening_0_N": 8.448376072684706,
+      "opening_1_N": 8.448376072680158,
+      "upper_Nm": -0.14068166635273452,
+      "lower_Nm": -0.14149695837784007,
+      "total_Nm": -0.2821786247305746,
+      "amplitude_ratio": 0.9251449033879826
+    },
+    "total": {
+      "index": 22,
+      "theta_deg": 110,
+      "opening_0_N": 8.448376072684706,
+      "opening_1_N": 8.448376072680158,
+      "upper_Nm": -0.14068166635273452,
+      "lower_Nm": -0.14149695837784007,
+      "total_Nm": -0.2821786247305746,
+      "amplitude_ratio": 0.9251449033879826
+    },
+    "smallest_amplitude": {
+      "index": 18,
+      "theta_deg": 90,
+      "opening_0_N": 9.986279440504232,
+      "opening_1_N": 9.986279440502146,
+      "upper_Nm": 5.442003180981712e-8,
+      "lower_Nm": 5.5900336460927205e-8,
+      "total_Nm": 1.1032036827074432e-7,
+      "amplitude_ratio": 0.1104080596188532
+    },
+    "theta90": {
+      "index": 18,
+      "theta_deg": 90,
+      "endpoint_sha256": "483ba0357a0445b5b51a15df7fae411260e766c99a722a7d5b2f0d9d6b643bb5",
+      "opening_0_N": 9.986279440504232,
+      "opening_1_N": 9.986279440502146,
+      "upper_Nm": 5.442003180981712e-8,
+      "lower_Nm": 5.5900336460927205e-8,
+      "total_Nm": 1.1032036827074432e-7,
+      "amplitude_ratio": 0.1104080596188532,
+      "membrane_J": 0.0010453500613022836,
+      "bending_J": 0.08971266740482607,
+      "total_potential_J": 0.19081986140981166,
+      "middle_abs": 0.0005102982031666848,
+      "exterior_abs": 0.006515949065468789,
+      "interior_abs": 0.006454809380890936
+    },
+    "start": {
+      "index": 0,
+      "theta_deg": 0,
+      "endpoint_sha256": "506ca4da7ff6cc5e18c633236bb648d92e5b8b98e967c77291381721da3bbf29",
+      "opening_0_N": 0,
+      "opening_1_N": 0,
+      "upper_Nm": 0,
+      "lower_Nm": 0,
+      "total_Nm": 0,
+      "amplitude_ratio": 1,
+      "membrane_J": 0,
+      "bending_J": 0,
+      "total_potential_J": 0,
+      "middle_abs": 0,
+      "exterior_abs": 0,
+      "interior_abs": 0
+    },
+    "last": {
+      "index": 144,
+      "theta_deg": 0,
+      "endpoint_sha256": "506ca4da7ff6cc5e18c633236bb648d92e5b8b98e967c77291381721da3bbf29",
+      "opening_0_N": 0,
+      "opening_1_N": 0,
+      "upper_Nm": 0,
+      "lower_Nm": 0,
+      "total_Nm": 0,
+      "amplitude_ratio": 1,
+      "membrane_J": 0,
+      "bending_J": 0,
+      "total_potential_J": 0,
+      "middle_abs": 0,
+      "exterior_abs": 0,
+      "interior_abs": 0
+    },
+    "comparisons": {
+      "load_max_abs": {
+        "opening_0_N": 9.986279440504232,
+        "opening_1_N": 9.986279440504234,
+        "upper_Nm": 0.14068166635273469,
+        "lower_Nm": 0.14149695837784007,
+        "total_Nm": 0.2821786247305746,
+        "amplitude_ratio": 1.1152784428776783,
+        "membrane_J": 0.0015049771484533158,
+        "bending_J": 0.08971266740482607,
+        "total_potential_J": 0.19081986140981166,
+        "middle_abs": 0.0006267070459203423,
+        "exterior_abs": 0.006515949065468789,
+        "interior_abs": 0.006454809380890936
+      },
+      "max_same_angle_returns": {
+        "opening_0_N": 1.8536283619141614e-12,
+        "opening_1_N": 1.6870949082203879e-12,
+        "upper_Nm": 5.956346527113965e-14,
+        "lower_Nm": 1.734723475976807e-16,
+        "total_Nm": 5.948019854429276e-14,
+        "amplitude_ratio": 0,
+        "membrane_J": 0,
+        "bending_J": 0,
+        "total_potential_J": 7.632783294297951e-17,
+        "middle_abs": 0,
+        "exterior_abs": 0,
+        "interior_abs": 0
+      },
+      "half_turn_swapped_load_differences": {
+        "opening_0_N": 3.637978807091713e-12,
+        "opening_1_N": 5.334399588718952e-12,
+        "upper_Nm": 1.3039569424222464e-13,
+        "lower_Nm": 2.636779683484747e-16,
+        "total_Nm": 1.301736496372996e-13,
+        "amplitude_ratio": 0,
+        "membrane_J": 0,
+        "bending_J": 0,
+        "total_potential_J": 2.220446049250313e-16,
+        "middle_abs": 0,
+        "exterior_abs": 0,
+        "interior_abs": 0
+      }
+    },
+    "scope": "145 actual 5-degree controls on the 0.8 mm compliant/synchronous branch; no new equilibria or source integrations, no inference for the other 15 fixtures."
+  },
+  "report_protection": {
+    "protected_prefix_bytes": 60820,
+    "protected_tail_bytes": 4754,
+    "protected_image_references": 20,
+    "report_bytes": 99153,
+    "same_original_material": true
+  },
+  "new_inline_images": 1,
+  "total_inline_images": 21,
+  "source_and_model_unchanged": true
+}
