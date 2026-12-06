@@ -1,0 +1,51 @@
+{
+  "case": "read-H060-soft-free-actual-115-and-120-degree-responses",
+  "reader_source": "2231ea80276f7bcf062dcde976c67eaa75fbe0c1",
+  "archive": {
+    "archive_id": 15995616851,
+    "bytes": 10491,
+    "sha256": "1958f5af6f4249bdcce2949c9c20d948d50a994aa45f3b2ca81b6d47a920ae5c",
+    "run_id": 47668491374,
+    "job_id": 146141890665,
+    "source_commit": "2231ea80276f7bcf062dcde976c67eaa75fbe0c1",
+    "name": "q151-extension-47668491374-1-read-H060-soft-free-actual-115-and-120-degree-responses"
+  },
+  "inputs": {
+    "manifest": {
+      "path": "results/runs/47668491374/extension-1-read-H060-soft-free-actual-115-and-120-degree-responses/run.json",
+      "publication": "ca4fc880b213b52d54ab651ba950d6b6132f5f95",
+      "bytes": 2436,
+      "sha256": "84ac4f2e0be5e300586b0a6eb0fa8f3d3ddbbfdb8a8cce2e5feeb9e58c48602d"
+    },
+    "counts": {
+      "path": "results/runs/47668491374/extension-1-read-H060-soft-free-actual-115-and-120-degree-responses/output/measured_grip_counts_and_stops.json",
+      "publication": "ca4fc880b213b52d54ab651ba950d6b6132f5f95",
+      "bytes": 1217,
+      "sha256": "d7818773a671cff00fd8742c8d75352421b8e00ce43aaeb14d9bc5a1fc4fa5a7"
+    },
+    "window": {
+      "path": "results/runs/47668491374/extension-1-read-H060-soft-free-actual-115-and-120-degree-responses/output/actual_110_115_120_response.json",
+      "publication": "ca4fc880b213b52d54ab651ba950d6b6132f5f95",
+      "bytes": 7348,
+      "sha256": "bc5971a524c351133a2f63dae2e135ff1a173650a76f4835a603ce8341a76ed1"
+    },
+    "H060_soft_free": {
+      "path": "results/runs/47668491374/extension-1-read-H060-soft-free-actual-115-and-120-degree-responses/output/H060_soft_free_signed_path.json",
+      "publication": "ca4fc880b213b52d54ab651ba950d6b6132f5f95",
+      "bytes": 9965,
+      "sha256": "6c26ac28ead3063d0c1cb32715e1b79141bdb1b1da0212a7b2a6c869a9cc0263"
+    },
+    "prior": {
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_570_controls_4f20805d.json",
+      "publication": "b841d3bed17a984367807bb38e59dc2757f2e402",
+      "bytes": 36471,
+      "sha256": "f75bdb61ef50d10d29ec508791cd7b8c6c7865919acb9d0584ab0d74792b679f"
+    },
+    "registration": {
+      "path": "parameters/read_H060_soft_free_two_measured_controls_after_110_degrees_4f20805d.json",
+      "publication": "2231ea80276f7bcf062dcde976c67eaa75fbe0c1",
+      "bytes": 3044,
+      "sha256": "0a4010a684ff940cff791d6efe6a423d7fdea54c8a7437acbc987f303423d4b9"
+    }
+  }
+}
