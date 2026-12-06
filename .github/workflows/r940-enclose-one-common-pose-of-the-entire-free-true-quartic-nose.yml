@@ -1,0 +1,28 @@
+name: Enclose both actual free nose marks and the full rim in one proper pole frame
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-enclose-one-common-pose-of-the-entire-free-true-quartic-nose.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Enclose all meridians of every admissible positive nose
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/c97a7cae9329f4620c2a25aea6a534979bc56f8b/topics/visible-flex-new-mechanism/scripts/r940_enclose_the_two_true_material_marks_and_the_entire_quartically_flat_nose_without_requiring_the_cap_to_move_rigidly.py" -o cap.py
+          test "$(git hash-object cap.py)" = "ec7e2ad08cfdf0265d86fceaefeb8e356cba8b56"
+          python -m pip install --disable-pip-version-check python-flint
+          python -u cap.py results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: two-free-nose-marks-and-the-entire-rim-in-their-shared-pole-frame
+          path: results
+          retention-days: 45
