@@ -1,0 +1,1 @@
+Run the archived convex disk inputs on the exact intrinsic edge metric, comparing both physical material diameters and every solved edge.
