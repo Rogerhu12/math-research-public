@@ -1,0 +1,52 @@
+{
+  "attempt": "1",
+  "case": "read-seven-original-grip-archives-with-correct-signed-paths",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/read_seven_signed_grip_archives_from_their_original_requests_4f20805d.json",
+      "--plan-sha256",
+      "e19d43f0fd0c3c6e546f9d0b10ccdf01fc57356fd463f73eea5bbe8fe4a5839b",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}"
+    ],
+    "name": "read-seven-original-grip-archives-with-correct-signed-paths",
+    "script": "read_seven_signed_grip_archives_from_their_original_requests_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1438, "sha256": "4aefbb4088cb2f5a1f5d4f901173fd142c0ad1f05b330a264f20a416c8dd285d"},
+    "registered_blob_prefetch.json": {"bytes": 13648, "sha256": "cb4cb2984b22e0036fe882f7be411e759e26ea1bf9c4e0d3c0e9fcf2083db70e"},
+    "registered_blob_prefetch_summary.json": {"bytes": 801, "sha256": "9a3a30edf6b33fca142f8afe66db22de1fb1d6b7a6d370deba1b3921dec1d013"},
+    "three_grip_histories/H040_soft_sync/original_failures.json": {"bytes": 6391, "sha256": "5716fd405e7a8fcb5b84b84afa205302ad740150e02bfb96cf46a7068a2a5dda"},
+    "three_grip_histories/H040_soft_sync/result.json": {"bytes": 5632, "sha256": "487c6f74b2a9926893162808d29ad4a76bee6e1a4e4b51434ab5c3f70c3f6944"},
+    "three_grip_histories/H060_soft_free/original_failures.json": {"bytes": 4365, "sha256": "d59d0267612ee3a51ec70417b609fabf0667e90017eb75370f80fb17e7f7866c"},
+    "three_grip_histories/H060_soft_free/result.json": {"bytes": 4541, "sha256": "a2e97bdd7afe722f8ed547a5c01b970e6c9fef60e58d20a3cc036cb8112d666e"},
+    "three_grip_histories/H080_fixed_sync/original_failures.json": {"bytes": 6396, "sha256": "ddf7d5dd23cd3b9e487553381c6c321bc6b90e95ba6cc9a5a484f034a7425ce0"},
+    "three_grip_histories/H080_fixed_sync/result.json": {"bytes": 7675, "sha256": "b3d7e3bef3d87de16f48994504e9aa7b4d7e8d07757be0753572f8cca4f28129"},
+    "two_releases_two_histories/H020_fixed_free/original_failures.json": {"bytes": 6395, "sha256": "5e2d3e6db76fa4f233fedbc2d27c16b05b5a420afe5719c1c07cec051d0b0811"},
+    "two_releases_two_histories/H020_fixed_free/result.json": {"bytes": 3859, "sha256": "9d708076dc71b3460639c25fb5eec82b8a074d10298cd35eeb5ad373bc5eb418"},
+    "two_releases_two_histories/H020_soft_free/original_failures.json": {"bytes": 6397, "sha256": "c4ee1a864482617064d5b08119fa0d26e1a0102c4915215e7ce3180dbaf3d04b"},
+    "two_releases_two_histories/H020_soft_free/result.json": {"bytes": 7580, "sha256": "eebbb9e1be6acf6d7edbfdce058c8a392a85d2c8914606b8aaa271535bc88623"},
+    "two_releases_two_histories/H080_out45/polar.json": {"bytes": 25422, "sha256": "67ab5ae26f102ac603ffb731e9fc2fdcd1ac56c5c37c6c7c8c767664ed9e5cad"},
+    "two_releases_two_histories/H080_out45/result.json": {"bytes": 3824, "sha256": "4dbb7fbef4be673b30db2f98c53c08d896bd017ba038767f1b257d001aa373c4"},
+    "two_releases_two_histories/H080_out45/waist.json": {"bytes": 18145, "sha256": "6b6e12907d310187b2b12efd567cf3b9b3e96eb2990a2a5b4e6ddffa983e1a9c"},
+    "two_releases_two_histories/H080_out90/polar.json": {"bytes": 23535, "sha256": "fda57edfb3856eb1aa1375f400ba0866b9bdcec77522f70fd15f7276f82ffd0b"},
+    "two_releases_two_histories/H080_out90/result.json": {"bytes": 3874, "sha256": "7db398e7b7ff325c392920293a388197d40cd4648e924b00db7d4dd05340bee3"},
+    "two_releases_two_histories/H080_out90/waist.json": {"bytes": 18188, "sha256": "ea29b05d24b0bf8fa3c850a9d8c0b55a9d3c4f85d3444a1e6cb5e8ff9e7ff5bd"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "5fc02b69d698604241e065e038427d8f12d8e3f847bad3324f48fbaffa497255",
+  "run_id": "47619922309",
+  "script_sha256": "9be93ca9d13a0469d7b8df8f635dfc01e49bdc252afcc85873d9ee08322c0b3f",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "94f21d1e7a32a889bafa116d08eef21a8116018b"
+}

@@ -1,0 +1,160 @@
+{
+  "case": "contact-H020-soft-free-from-signed-222-archive-to-first-return",
+  "archive_id": 15972998801,
+  "archive_sha256": "952bae2bc4833b38aae58d3dfe0cffa8c82c6e52a3fa52a9b99ecee2e41c67ca",
+  "thickness_mm": 0.2,
+  "waist": "compliant",
+  "lower_pole": "free_yaw",
+  "physical_owner": "a4050931b9bb8b90af74aff7ad105a7f01822f11f72e4835a49a37c51f7b215d",
+  "previous_count": 10,
+  "previous_endpoint": "path_objects/91dd92035fe346b2e88215fa7a519cd287defee4bf605695a705122fda7fb79d.npz",
+  "accepted_count": 16,
+  "pointer_sha256": "be9025b35647ef644e0454b7c2f6296c010b66524fe6db92855c412c5bbcd574",
+  "accepted": [
+    {
+      "index": 10,
+      "theta_deg": 50.0,
+      "source_predecessor": "path_objects/91dd92035fe346b2e88215fa7a519cd287defee4bf605695a705122fda7fb79d.npz",
+      "endpoint": "path_objects/7e9f729e18d9f40346246a4227863dece570fa455bf2b8ce00116c3016620014.npz",
+      "x": "6f8ec1ea73e87c5c584af3c8672ccf0e61b957e8d861657f275826c0046f15e5",
+      "d": "e563133c8b6cc4d3deca97728f80a429e5c7c6b65e932999940ea15c2d6a16f2",
+      "operator": "017554a5888db3f09ca2c90f6771c696e084d018eeb40b6bd17d20063b5029f8",
+      "selected": "source_predecessor",
+      "material_gradient": "a32f2863deac53c11dc6b4fae2e15d80abfcac24e055852a7654e90a7625eeff",
+      "source_step_sha256": "c675fa2fadf109e2b26aaab501bf4872a27b0580eccaf06cfcbdc878367cf717",
+      "observed": {
+        "finger_N": [
+          0.3468624024936282,
+          0.346862402493156
+        ],
+        "upper_drive_torque_Nm": 0.006741788721313105,
+        "lower_drive_torque_Nm": 0.0,
+        "drive_torque_Nm": 0.006741788721313105
+      }
+    },
+    {
+      "index": 11,
+      "theta_deg": 55.0,
+      "source_predecessor": "path_objects/7e9f729e18d9f40346246a4227863dece570fa455bf2b8ce00116c3016620014.npz",
+      "endpoint": "path_objects/f569102d165975945c668d163578adaae733acf2822773879ee1e20a71775d15.npz",
+      "x": "c389a98268987c8c9e66a6585cdf2f82bb920e48e74395a361e82f8098df3fbc",
+      "d": "b6d4b2b775adeb77ce6cd482939124e3f37612fc484ee5e26cb3ae9b3859afa5",
+      "operator": "d4828a89686fdf2da51c7a4e92413ec43f1d2ae937cdc0a1336a74a32b9f49f5",
+      "selected": "source_predecessor",
+      "material_gradient": "95c30728bbafd80f7fb8eabeb469a89a1813f959a28a8554ff797eeed504fee4",
+      "source_step_sha256": "812d0abc900c9360b040d7d50cac1ed52e851fc29aeec54100e0356d0e095dbb",
+      "observed": {
+        "finger_N": [
+          0.3715674751569547,
+          0.3715674751570851
+        ],
+        "upper_drive_torque_Nm": 0.007202228288327763,
+        "lower_drive_torque_Nm": 0.0,
+        "drive_torque_Nm": 0.007202228288327763
+      }
+    },
+    {
+      "index": 12,
+      "theta_deg": 59.99999999999999,
+      "source_predecessor": "path_objects/f569102d165975945c668d163578adaae733acf2822773879ee1e20a71775d15.npz",
+      "endpoint": "path_objects/d108e0732e1bfef1e91ed8cc645d2fbc412afdffcc8bca2738f98aa8d0d1bb06.npz",
+      "x": "a73659b106e12a9d894bae025f5ba4f9d76e03686f8b9d4ed0ba4951660d3e56",
+      "d": "2a29fda527aafa80c83e8006674a1756f4c915b8c451d0525d635045a5d1207a",
+      "operator": "9091b1c312dad94d832f512bd3f7b3e467e360b63bea34aceda66f65c101a969",
+      "selected": "source_predecessor",
+      "material_gradient": "dd076fc37fdeee953f3cb2b7baf32c637b3be3d53015e03fc9744363da82190a",
+      "source_step_sha256": "6864bd12e4a7031f7a2fd2b9b107eaebedd70d206e58e207dd1266aa66ff5f92",
+      "observed": {
+        "finger_N": [
+          0.3793069742153868,
+          0.3793069742148357
+        ],
+        "upper_drive_torque_Nm": 0.007139989195996209,
+        "lower_drive_torque_Nm": 0.0,
+        "drive_torque_Nm": 0.007139989195996209
+      }
+    },
+    {
+      "index": 13,
+      "theta_deg": 65.0,
+      "source_predecessor": "path_objects/d108e0732e1bfef1e91ed8cc645d2fbc412afdffcc8bca2738f98aa8d0d1bb06.npz",
+      "endpoint": "path_objects/9d415e569cd9617630fc3f6da273473b3b8c583b6ff398543fe8628488e3e9bc.npz",
+      "x": "1c4ebe30965c3ed514f700aaaeed4c1a686282f8850e76255f96ec327c95c89c",
+      "d": "2c3e4c19cf41c97e85e24a950b6123f2be8f349c7cf6f5ab2078cbd2c1ccd6fd",
+      "operator": "8f011349e949ba5081fdee24f9d5b3bc4b5d4cce4be0d6529d836a74bec64bc8",
+      "selected": "source_predecessor",
+      "material_gradient": "ff99c4aceb86ec472517871a41a0ed3086eb656bd4154d2788ce0e16913eee70",
+      "source_step_sha256": "bca7230ba2d1cbcb0189161b07f68a35cb432893ae7988c5c10f8539e217f2f6",
+      "observed": {
+        "finger_N": [
+          0.3803764259637728,
+          0.380376425963846
+        ],
+        "upper_drive_torque_Nm": 0.00681064427384959,
+        "lower_drive_torque_Nm": 0.0,
+        "drive_torque_Nm": 0.00681064427384959
+      }
+    },
+    {
+      "index": 14,
+      "theta_deg": 70.0,
+      "source_predecessor": "path_objects/9d415e569cd9617630fc3f6da273473b3b8c583b6ff398543fe8628488e3e9bc.npz",
+      "endpoint": "path_objects/b5f8e1bcae5c18655d2d5eb0cb1b1effad75d5a58b7e8b3b2ef596d078271b67.npz",
+      "x": "b39acee357747ad2f6a208cfcfff9b1b354c0e196a89a30ef5fdd59e35a1df38",
+      "d": "87c9e940bacfbaf3a33f7a7e131d7e57bde8778cfda5ab96719e1c877e472d77",
+      "operator": "829a64098a49dcfdce80b7c1f737ae1de93ee785fd7184a0d4135b7d5b7e6eac",
+      "selected": "source_predecessor",
+      "material_gradient": "6682454468ceb19badce97d82218a518a5fd532b1042da1da7d1b3cbd558662f",
+      "source_step_sha256": "58a5739a5e9add187e32b1d7a695d32baa1fea355f539ae730cadd307c032332",
+      "observed": {
+        "finger_N": [
+          0.3771261303061626,
+          0.3771261303060951
+        ],
+        "upper_drive_torque_Nm": 0.0063015256582838915,
+        "lower_drive_torque_Nm": 0.0,
+        "drive_torque_Nm": 0.0063015256582838915
+      }
+    },
+    {
+      "index": 15,
+      "theta_deg": 75.0,
+      "source_predecessor": "path_objects/b5f8e1bcae5c18655d2d5eb0cb1b1effad75d5a58b7e8b3b2ef596d078271b67.npz",
+      "endpoint": "path_objects/7dfb081aab37df41428c92c90a32bf1a601e380b2558ffc4ab736beb1f3f416e.npz",
+      "x": "b1f630ec2567642d023c74e95391729ef7814c75964c1712029a83f79fb007aa",
+      "d": "87c1fe4612566f1b440844c3c9275ed64a21fc880177a18d9ac29fa8bb384cb0",
+      "operator": "cf8126a9f87fec873765c1273b01ba240ddd5409871a80d4d38a4c5542209bc1",
+      "selected": "source_predecessor",
+      "material_gradient": "6a6e4d310e96bc5844265004acd3395875aae199a4f86dc7d18cab9484913a5b",
+      "source_step_sha256": "2208aab7f414a1eaf722bc68d31d25adeeafce163c3e48fc8da241e442c25a26",
+      "observed": {
+        "finger_N": [
+          0.3666769795894699,
+          0.3666769795897383
+        ],
+        "upper_drive_torque_Nm": 0.005468219340568125,
+        "lower_drive_torque_Nm": 0.0,
+        "drive_torque_Nm": 0.005468219340568125
+      }
+    }
+  ],
+  "next_control_candidates": {
+    "16/source_predecessor": {
+      "completed": false,
+      "d_sha256": "aaba9a6bfe504556ed291c0b28481727baecc29f507de39bd2dff8e89547dca7",
+      "index": 16,
+      "name": "source_predecessor",
+      "operator_identity": "61d2dce78cf65056e1365c13ddde5bec1115c64cab5df4e74cbb7584c992f7cf",
+      "rule": "g5t512",
+      "seed_d": "87c1fe4612566f1b440844c3c9275ed64a21fc880177a18d9ac29fa8bb384cb0",
+      "seed_x": "b1f630ec2567642d023c74e95391729ef7814c75964c1712029a83f79fb007aa",
+      "state": "65fc8b992a043a0ad82afddcf98751173ceb6ee8174d8cf4ee7d884c48808e07.npz",
+      "x_sha256": "161b8507c0e6797e482b626833f72f0aad8911d50975bb4d73fa2fb37da00ff5"
+    }
+  },
+  "original_stop_members": {
+    "failure_measured_archive.json": "01e10cec5b215017f9488c8c42a34673a70285d6554440d384eab26e5d5f6d7f"
+  },
+  "new_equilibria": 0,
+  "new_source_integrations": 0
+}
