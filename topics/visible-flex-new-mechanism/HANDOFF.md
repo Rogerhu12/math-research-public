@@ -67,12 +67,12 @@ C1,q.865766,H2.119942,r.4997,a1.0114,ell1.0184,rs.5022,ramp.0035,side.028,c.11,�
 
 **旧新水平XYZ桥47620013102已失败并全补记** d5254534/38993a8c：99.322s/100eval/72全参数，独20619点g1.053277、κ达2749361、L3.605257<4.581262、自球−.998434、轴−.857409、内球径超.730246。圆滚端和稳定Jac核过；art **15974948938/10928772B/871142ed**。不重近退化混合。
 
-**root当前唯一新几何47625332153/J146005409810**，trigger **6b5646b03f3c0257bbf8cde0d197c00316ccafbe**：
+**root新几何47625332153/J146005409810已返回失败**，trigger **6b5646b03f3c0257bbf8cde0d197c00316ccafbe**：
 scripts/r940_build_the_complete_inward_core_as_a_true_graph_and_round_its_actual_saddle_rim_before_fitting_the_whole_ball_conditions.py
 blob **43676d135239855d535a1c0d4c39c62ad83486bf**；
 computations/20261206-a-true-inward-core-graph-and-its-complete-saddle-rim-with-all-balls.json
 blob **1e7d4abc3529901e671bc36135b5d458e15105f5**；wf d14ceedd。
-[新完整定义与单射证明](notes/2026-12-06-a-genuinely-single-valued-inward-graph-and-its-complete-rounded-saddle-rim-replace-the-failed-XYZ-blend.md) **9c1e7dbe/3e6c98cc**：R=.4999内侧图C在严格单射平面环域上，42真高度自由度，F=C+RN和真实法扇圆肩。κ_C≤1/(R+r)才给|κ_F|≤1/r；全部6jet/18球/轴/初D/上下图同解。完整源真实二元三阶Taylor→偏移六jet，并独立73×193/65×193检查。**仍C¹缝，尚未共g/全管/C²**。更简竖壁底肩κ2.364及线性/五次椭圆插值均已记失败，不重。
+[新完整定义与单射证明](notes/2026-12-06-a-genuinely-single-valued-inward-graph-and-its-complete-rounded-saddle-rim-replace-the-failed-XYZ-blend.md) **9c1e7dbe/3e6c98cc**：R=.4999内侧图C在严格单射平面环域上，42真高度自由度，F=C+RN和真实法扇圆肩。κ_C≤1/(R+r)才给|κ_F|≤1/r；全部6jet/18球/轴/初D/上下图同解。完整源真实二元三阶Taylor→偏移六jet，并独立73×193/65×193：粗κ_C1.015/正规因子.4048，但独κ_C13.190/因子−8.080失败；art15978130152/582d76d4，先读保留jet定位窄层。**仍C¹缝、未共g**。
 
 **global真非解析四月牙** 保整个旧q盘，外宽.0004、幅±.006。原47620068405/15975372049的名义PDE迹后，真实位置重构 **47620678498/J145990834734** 已返：四个独立C²全盘均过，选+ .006/64整盘相对原真径g **≤.361400ppm**，新领κ≤.657179，硬D≤4.99537612、六球余>.00115763。art **15975865656/31902647B/db430db6**，实际c2-saddle-64-0.006.npz及exact-formula-rim同存。核f747ec51，须用Face.jets的真实位置导数，不把PDE名义迹替代。具体非零幅GC及盘外改变径负K的全Goursat继续；K→0必须切未归一rank1二形，不能把有界A,B外推过型。完整桥/固定g同参数精化继续。
 
