@@ -10,13 +10,15 @@
 
 ## 同步与当前在途
 
-root本地最近成功原生pull为04:19 UTC的0716a0185193e129b191664d482646c986425c73。根blob b9484a599d60e395cafa7258690df32bca330fc2，题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，私根f91824ac60d4bc6180e9920d249caacfde83f714。04:38超时后，从/的执行器502；05:30/05:50/06:18/07:00/07:42/08:18实际pull --rebase均未能启动。旧竞写/恢复逐次记录在前档。08:07/08:22 API核两README无变，不能冒充原生pull。至少每小时仍尝试本地pull；成功后比较两规则blob，有变只读差、立即实行并记SHA。
+root本地最近成功原生pull为04:19 UTC的0716a0185193e129b191664d482646c986425c73。根blob b9484a599d60e395cafa7258690df32bca330fc2，题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，私根f91824ac60d4bc6180e9920d249caacfde83f714。04:38超时后，从/的执行器502；05:30/05:50/06:18/07:00/07:42/08:18/09:36实际pull --rebase均未能启动，09:36明确environment_offline/409。旧竞写/恢复逐次记录在前档。08:07/08:22/10:15 API核两README无变，不能冒充原生pull。至少每小时仍尝试本地pull；成功后比较两规则blob，有变只读差、立即实行并记SHA。
 
-08:14 API403，08:22恢复；08:19 V8运行实例替换，2244节点在途Newton中止，**没有产出，不能当成功步**。此前1923全状态、C⁴源和完整F短回执已推。08:26新增自有workflow 6dc10de72af07e140ffd6c727f8abbb19eb15240，run **47627920384/#1**，08:28仍queued，需继续核启动。路径.github/workflows/visible-exact-r487-adaptive-e68-20261206.yml。它部分克隆，原生pull且每次核规则；数值进行中每45分钟至多再pull；推送非快进即rebase循环。只回推短receipt和sync SHA，root及时读入本H。
+08:14 API403，08:22恢复；08:19 V8运行实例替换，2244节点在途Newton中止，**没有产出，不能当成功步**。此前1923全状态、C⁴源和完整F短回执已推。08:26新增自有workflow 6dc10de72af07e140ffd6c727f8abbb19eb15240，run **47627920384/#1**，已成功完成，job146013529834；新本题原生pull在08:31–08:35多次成功，两规则无变，完整逐次SHA见[CI同步](notes/2026-12-06-e68bc6c3-R487-adaptive-ci-sync.json)，含307f5c2eaf03a7d67b8b13d43d78aa3094d22c4c和ae9cec681e553101d90e596f5ec89bab3a28523d；多次非快进即时rebase后推成。路径.github/workflows/visible-exact-r487-adaptive-e68-20261206.yml。它部分克隆，原生pull且每次核规则；数值进行中每45分钟至多再pull；推送非快进即rebase循环。只回推短receipt和sync SHA，root及时读入本H。
 
 数值入口b4857966a449a7421132480f2f5090a7f5fe2796：
 notes/2026-12-06-e68bc6c3-R487-scalar-adaptive-refinement-and-step.mjs。
-从1923/46公开输入重建2244，依次N46/N64，每阶至多3次新Newton，完整两极mean/轴gauge/幅度保留，每阶观察全角F。输出仅R487-scalar-seventh-receipt.json及R487-adaptive-ci-sync.json，内部state不入库。尚无本run数值结果。
+从1923/46公开输入重建2244，依次N46/N64，每阶至多3次新Newton，完整两极mean/轴gauge/幅度保留，每阶观察全角F。输出仅R487-scalar-seventh-receipt.json及R487-adaptive-ci-sync.json，内部state不入库。此run已完成N64：2244节点，η=−5.739030447708013e−8、λKW=1.558317023272822e−9，有限误4.27217e−12；完整11527径样F=2.99301447e−7、积分1.44286755e−7，仍浮点。state SHA256 2da6e6e1f5c0fffd5bea07a13ac1ede9d738eed407da6aae7dd6b19bf3cdff2f。生成器5e6b4c20已导出current/currentTimes/makeCurrentRuntime，balanced源6c7aa44f给精确vaaa/paa/qa。
+
+新高精度源a8b368c6/工作流f1838fb6，run **47635271169/#1**：从该N64以保留q误阈3e−11、目标5e−13重分实际时钟，再96/112阶继续；10:15尚未收齐回执。global独占同N64的b/稀疏全高，amplitude独占α1693的真实β/标签，full_matching用16398ecf＋f472dac5首次在同N64付连续型别和低head。root负责完整残差。新增均只源码、hash、短receipt。
 
 ## 同一对象和已证条目
 
@@ -40,7 +42,7 @@ R476自伴/type/真零闭重建，R478/484真极完整图，R482北mean兼容，
 
 首848/N46全状态4bb2a665：η=−1.4060577135211963e−6、λKW=4.6320880472582664e−7，幅度anchor414/τ5.244888502563817/target .11684735196900431。有限误1.923e−11却全F .00119986、径积分.000106868；不是真零。
 
-首六阶1923/N46全状态8855d553，真实clock bdf1007e，anchor496同物理τ。η=2.490905887275272e−6、λKW=−3.347188525411773e−7，有限误4.1368e−9。以q,qτ,qττ共节点五次插值、全域积分两次，中央[5.05,6.0]两矩q-bubble使末v,p精确匹配stored state，形成C⁴场。源e6ee85eb与replay **a2a728c0**；全角多项式9939径样F=.00034572587、径积分.000012491506、W>.65147，短回执1659f7af。峰在τ5.640707，中点径插值3.4575e−4、角尾<2e−8。按实际误差仅155片分裂为2244节点；08:19未完成步已由新Actions接续。
+首六阶1923/N46全状态8855d553，真实clock bdf1007e，anchor496同物理τ。η=2.490905887275272e−6、λKW=−3.347188525411773e−7，有限误4.1368e−9。以q,qτ,qττ共节点五次插值、全域积分两次，中央[5.05,6.0]两矩q-bubble使末v,p精确匹配stored state，形成C⁴场。源e6ee85eb与replay **a2a728c0**；全角多项式9939径样F=.00034572587、径积分.000012491506、W>.65147，短回执1659f7af。峰在τ5.640707，中点径插值3.4575e−4、角尾<2e−8。按实际误差仅155片分裂为2244节点；08:19未完成步已由Actions真实接续到上述N64，旧1923观察只为历史起点。
 
 完整replay为notes/2026-12-06-e68bc6c3-R487-sixth-order-replay.mjs，所有依赖相对同目录。H档27bb0c6e包含lossless848×25 FE解和normalization，非真Green证。N46物理128往返主算子缺陷4.57e−5；现用exact Mobius |Dθ|后投影，仅非线性余用物理128/低8Jac。旧539全F .02163与错ordinal转η .10845均已5b496780登记；不同γ族时间不得搬节点序号。
 
