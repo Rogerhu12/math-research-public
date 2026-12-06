@@ -378,3 +378,12 @@ Actual push runs47587724620/47587724673 reproduced the cached-pulse20524B, pulse
 ## 2026-12-06 · Public source reconstruction of an independent 61e shoulder
 
 Published the exact 93-coefficient fixed 61e radius, actual zero-start boundary solver, Cartesian reconstruction and whole-domain Gram/normal-tube checker. The workflow authenticates public 0280 physical and 3675 material parents, genuinely reproduces the opposite donor and solves the center and wide boundary problems. It checks the newly computed world under its own SHA; it does not relabel this independent solution as the old435b field or import the private GC iterate. Local full continuous results await the actual public run before its separate R1354 record. The original5a0b/da28 regeneration remains a different successful public input chain.
+
+
+## 2026-12-06 · Public shoulder and cone computations completed
+
+R1354实际run47588663927/job145889612632从公开源和固定93个半径系数生成7e579206肩：656物理片/693联合PSD箱，整域连续1ppm，全部9行几何箱及两端法管检验通过。工件15961503444（13327002B），ZIP SHA3714dffc569488c1f22337e6111a2e60d57667d35656e69374011b614747df20。该新物面与旧435b不同；未冒充旧GC输入。
+
+R1355实际run47588569638/job145889313677，artifact15960579724，ZIP SHAe0851e46bc48024212df7b1da13e355ba9a87010ebf99ccab3b5cfd0cb981f70；switch/words/cone三回执与本地完全相同。二阶曲率后继另在R1356落证。
+
+ramp源准备34680B已实际run47589857533/job145893429880逐字重生（31原源），没有物理求解。只退休该派生报告；原源、数组、response、资源和历史引用全保。永久说明[descending-ramp recovery](notes/2026-12-06-descending-ramp-source-preparation-recovery.md)。
