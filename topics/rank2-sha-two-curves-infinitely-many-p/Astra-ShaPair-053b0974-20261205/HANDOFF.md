@@ -42,10 +42,10 @@ R142第三补篇已证明在正密study类去density-zero集合后，原signed�
 
 ## 实际同步与规则
 
-20:19 native恢复后重建两库partial/sparse检出；public各次push拒绝均立即pull/rebase，root/topic blob每次未变。Fay adda0487、degree82 cdfa037f、R142补篇6aad2294/bd0aa87f均已native推成功。private曾signal9及invalid-index-pack；只清本会失败临时pack，换cone sparse-index及tree:0后，于2026-12-06 20:58:55 UTC确认actual pull成功至75f63119424515210c9ed24bf65d396d11d8d063，私根blob未变。R143已native推92133ce9f41745447b6f0d97bc7c4f0614979c33；21:07核回执及main原文。21:06 native再离线，21:30 exec-server探测仍502；21:18 API配额403，单一协调者退避至21:33恢复。第三补篇已API顺推1f79488a，#85回执7465371926；API读取不计pull。更早离线/API退避史见交接归档。
+20:19 native恢复后重建两库partial/sparse检出；public各次push拒绝均立即pull/rebase，root/topic blob每次未变。Fay adda0487、degree82 cdfa037f、R142补篇6aad2294/bd0aa87f均已native推成功。private曾signal9及invalid-index-pack；只清本会失败临时pack，换cone sparse-index及tree:0后，于2026-12-06 20:58:55 UTC确认actual pull成功至75f63119424515210c9ed24bf65d396d11d8d063，私根blob未变。R143已native推92133ce9f41745447b6f0d97bc7c4f0614979c33；21:07核回执及main原文。21:06 native再离线，21:30 exec-server探测仍502；21:18 API配额403，单一协调者退避至21:33恢复。第三补篇已API顺推1f79488a，#85回执7465371926；API读取不计pull。21:48 native恢复且旧检出完好；21:49:58确认两库actual pull成功，public至672ea54057dd90486ebc40ce8414d6c2d0c15d09、private至3d1fb6e23044ae60040dc819b46eff6ec451ad83，三个README blob均未变。更早离线/API退避史见交接归档。
 
-- public_read_commit: 7bf99335c024968e5bcb700b8e9429ca96b8710a
-- private_read_commit: 75f63119424515210c9ed24bf65d396d11d8d063
+- public_read_commit: b105fc4b47787549776804e58fb994c45267dc72
+- private_read_commit: 3d1fb6e23044ae60040dc819b46eff6ec451ad83
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
