@@ -1,0 +1,45 @@
+name: Exact nearby sixteen frozen rows on the two paid strips
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-horizontal-faces/rim-sixteen-cases.json"
+permissions:
+  contents: read
+jobs:
+  rim:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        face: [0,1]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-horizontal-faces/rim-modes-only.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-horizontal-faces/rim-modes-sum.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-horizontal-faces/rim-sixteen-cases.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-horizontal-faces/rim-sixteen-batch.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-horizontal-faces/center-high-sixteen.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-boundary-proxy.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-design.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-exact-384-mixed-cap-input.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-root-moment/gauss-design.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-center/select.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-center/common.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/select-narrow.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/narrow-root-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-inner/scalar-overlap-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-rim-circular-moments.md
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.22.3'
+      - name: Observe unused pressure coefficients
+        run: python 'topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-horizontal-faces/rim-sixteen-batch.py' ${{ matrix.face }}

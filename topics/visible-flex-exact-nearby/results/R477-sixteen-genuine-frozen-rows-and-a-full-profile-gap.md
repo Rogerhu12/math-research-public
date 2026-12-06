@@ -1,0 +1,39 @@
+# R477. Sixteen genuine frozen circular rows and a quantitative full-profile gap
+
+Use the R422 positive metric, complete R407 rim primitive $Q_*$ and its frozen negative circular row $C_*$. Write $D=C_{g_{t,s}}[Q_*]-C_*$, $d_j=\langle D\cos(2j\theta)\rangle$ and $\langle u\rangle=\pi^{-1}\int_0^\pi u\,d\theta$. On the actual [R455 high disk](R455-two-negative-true-cosine-moments-on-the-same-high-double-pulse-disk.md), $(t,s)=(1,0)$, the complete profile satisfies
+$$
+ \|D\|_\infty>.00187568056,\qquad \langle |D|^2\rangle^{1/2}>.00120876603 .
+$$
+The same supremum lower bound survives subtraction of any function supported on Fourier modes other than the five physical frequencies $8,14,20,26,32$. In particular it survives arbitrary changes solely to the mean and first three nonconstant cosine coefficients of the *returned row*. This last statement concerns approximation of that row in function space. A change to the positive metric can also change its higher coefficients.
+
+## The pressure observed at the genuine boundary
+
+[R458](R458-a-genuine-first-moment-zero-on-a-strip-of-strictly-negative-fourth-moment-defect.md) pays the two true Hamilton--Jacobi roots, each joined to an all-angle annular barrier and the regular pole. Its pointwise comparison for the corrected R427 primitive traps $a_*C$ between the selected pressure $P$ and its offsets of $\pm.0000746$ on the rim. Consequently the cost for any normalized nonconstant cosine moment is at most $2(.0000746)/(\pi a_*)$. This comparison holds simultaneously for the entire angular row. The oscillation of the difference to $Q_*$ is at most $\Delta=.00000010920409$.
+
+For every even physical frequency $n\ge2$ the genuine input transfer is bounded by
+$$
+ [42.744+.257(n^2-4)]\Delta .
+$$
+Indeed the [interior latitude calculation](../notes/2026-12-06-e68bc6c3-matching-full-sides/interior-latitude-prices.md) gives the unrounded multiplier below $42.744$ for $n=2$. In the R414/R471 transport proof the only term changing with $n$ is the angular second derivative. Its coefficient is $I/(\pi a_*)$, with $I<.918255$ and $a_*>1.14$, hence below $.257$. The fixed negative moments are the sixteen [R407 donor intervals](../notes/2026-12-05-a95a6ced-negative-rim-circular-moments.md).
+
+The [rim selector](../notes/2026-12-06-e68bc6c3-matching-horizontal-faces/rim-modes-only.mjs) uses the R431 Gaussian selection and the R458 extra root subdivision at the high face, on the pinned Node 24.22.3. In the Gauss code the last argument only allocates and writes the arrays Urows and Vrows and decides whether to serialize them at exit. It never enters the factor recurrence, stage nonlinearity, updates, polar scalar, or output uv0. On the final iteration and radial index zero, Vrows[0][j] and uv0[1][j] both receive the same binary64 variable $v$. The R431 physical-jet code multiplies $v$ by the same stored $a$ to obtain its nonconstant pressure coefficient. Hermite resampling at the first radius has interpolation parameter exactly zero. The selector takes this identical coefficient directly. It calls the original 288-mode numerical selection with all 57 updates. These finite binary coefficients define the pressure already used in the two certified barriers. No convergence assumption on the numerical Gauss iteration is used to replace a true-disk estimate.
+
+At each high anchor the [rational checker](../notes/2026-12-06-e68bc6c3-matching-horizontal-faces/rim-modes-sum.py) also checks the first two pressure coefficients against their previously certified intervals of scale $10^{-30}$. It divides the exact binary64 pressure by the interval for $2a_*$, charges both errors above, and subtracts the donor interval. All sixteen resulting enclosures are simultaneous at the asserted parameter. At $(1,0)$ the [short selection and numerical bound](../notes/2026-12-06-e68bc6c3-matching-horizontal-faces/center-high-sixteen.json) use the complete rim-pressure vector with SHA-256 1bb2d1232d3f3bd5865016b035e0c945b3cfd8688a793658e4d7449bae3d5a34.
+
+| Physical frequency $n$ | Lower bound for $10^6\langle D\cos(n\theta)\rangle$ | Upper bound |
+|---:|---:|---:|
+| 8 | $-407.020039$ | $-310.556940$ |
+| 14 | $-538.547533$ | $-434.671712$ |
+| 20 | $-528.610522$ | $-413.279300$ |
+| 26 | $-465.589095$ | $-334.759792$ |
+| 32 | $-389.137669$ | $-238.767606$ |
+
+## Detecting the complete mismatch with five rows
+
+Set $c=11/10$ and use the real material test
+$$
+ \psi(\theta)=\cos(20\theta)|1+c e^{6i\theta}+e^{12i\theta}|^2 .
+$$
+The five nonzero coefficients of $\psi$, in ascending positive physical frequency, are $1,2c,2+c^2,2c,1$. Since the square is nonnegative and contains only frequencies $0,6,12$, while $|\cos20\theta|$ has only multiples of $40$, one has the exact identity $\langle|\psi|\rangle=2(2+c^2)/\pi$. The sum of the five tabulated upper bounds weighted by these coefficients is $-.0035687004078$. In those sixteen component enclosures the common pressure allowance $B=2(.0000746)/(3.14159265\inf a_*)$ was charged for each row. Before adding the common pressure error back, its contribution to this five-row upper bound was $(2+c)^2B$. Applied once to $\psi$, the same pointwise error costs at most $(2+c^2)B$. Subtracting $6.4B$ therefore proves $\langle D\psi\rangle<-.003833046023$. Duality against $\psi$ proves the supremum lower bound, using $\pi>3.14159265$. Every function omitting those five frequencies pairs to zero with $\psi$. Bessel's inequality gives $\langle |D|^2\rangle\ge2\sum_{j=1}^{16}d_j^2$. The lower bounds on the individual squared distances of the sixteen certified intervals from zero sum to a normalized square of at least $1268531749883558664\cdot10^{-24}$ after the factor two. The coherent bound uses the projections of $U=P/a_*-C_*+(C[Q_*]-C[Q_{192}])$. Removing the individually charged $B$ from each interval gives lower and upper bounds $l_j+B,u_j-B$ on the corresponding projection of $U$. The one remaining angular function $D-U$ has normalized $L^2$ norm at most $.0000746/\inf a_*$. Thus $\|D\|_2\ge[2\sum_j\operatorname{dist}(0,[l_j+B,u_j-B])^2]^{1/2}-.0000746/\inf a_*$. The checker rounds the rational squared sum and its integer square root outwards.
+
+For another admissible primitive on the same high disk the R471 transfer bound applied to the five weighted rows has coefficient $1503.52356$. Thus cancelling these five differences relative to $C_*$ by changing only the primitive on this disk would require an oscillation change greater than $.00000254937$ from $Q_*$. All bounds here refer to the stated genuine positive metric. A simultaneous first- and fourth-cosine zero elsewhere in the family, and a positive metric matching all rows, remain open.
