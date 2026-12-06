@@ -23,7 +23,8 @@ export function makeContinuousGreenObserver(harmonic,options={}){
   bModes=Array.from({length:3},()=>new Float64Array(J+1)),rsModes=new Float64Array(J+1),rtModes=new Float64Array(J+1),
   south={end:0,v:new Float64Array(J+1),e:new Float64Array(J+1)},north={end:T,v:new Float64Array(J+1),e:new Float64Array(J+1)};
  let leaves=0,minScale=Infinity,maxScale=0,maxHtStrip=0,maxHaStrip=0,maxPsStrip=0,maxPtStrip=0,
-  minGridD=Infinity,maxGridTrace=0,maxH=0,maxHPhi=0,minHs=Infinity,maxHs=0,maxHa=0;
+  minGridD=Infinity,maxGridTrace=0,maxH=0,maxHPhi=0,minHs=Infinity,maxHs=0,maxHa=0,maxMeanDerivativeCorrection=0;
+ let meanIntegral=I(0);
  function at(sample,k){return B.make(sample.powers.map(row=>row[k]),typeof sample.error==='number'?sample.error:sample.error[k]);}
  function scalar(a){return B.fromIntervals(a.l.map((r,k)=>[r[0],a.h[k][0]]),a.error[0]);}
  function field(){return {powers:Array.from({length:O+1},()=>new Float64Array(N)),error:new Float64Array(N)};}
@@ -68,28 +69,43 @@ export function makeContinuousGreenObserver(harmonic,options={}){
   if((dir>0?l:r)!==branch.end)throw Error('unexpected bidirectional Green traversal');
   const hc=trial.atCell(l,r),htModel=intervalRowsToAngular(hc.radials,0,O),haModel=intervalRowsToAngular(hc.angulars,1,O),
    V=sampleAngularTimeModel(F.v,basis,O),P=sampleAngularTimeModel(F.p,basis,O),VA=sampleAngularTimeModel(F.va,basis,O),
-   HT=sampleAngularTimeModel(htModel,hb,O),HA=sampleAngularTimeModel(haModel,hb,O),wi=scalar(F.wi2),
+   HTBase=sampleAngularTimeModel(htModel,hb,O),HA=sampleAngularTimeModel(haModel,hb,O),wi=scalar(F.wi2),
    AA=[field(),field(),field()],PS=field(),PT=field();
   for(let i=0;i<N;i++){
    const v=B.scale(at(V,i),2),p=at(P,i),va=at(VA,i),pp=B.multiply(p,p),vv=B.multiply(va,va),
     W=B.subtract(v,B.multiply(wi,B.add(pp,vv))),den=B.sqrtInverse(B.multiply(v,W)),
     A11=B.multiply(B.subtract(v,B.multiply(wi,vv)),den),
     A22=B.multiply(B.subtract(v,B.multiply(wi,pp)),den),
-    A12=B.multiply(B.multiply(wi,B.multiply(p,va)),den),ht=at(HT,i),ha=at(HA,i),
+    A12=B.multiply(B.multiply(wi,B.multiply(p,va)),den),ht=at(HTBase,i),ha=at(HA,i),
     ps=B.add(B.multiply(A11,ht),B.multiply(A12,ha)),pt=B.add(B.multiply(A12,ht),B.multiply(A22,ha));
    set(AA[0],i,A11);set(AA[1],i,A12);set(AA[2],i,A22);set(PS,i,ps);set(PT,i,pt);
+  }
+  // A free trial choice: normalize its mean radial flux before certifying it.
+  // No precision or optimality assertion is made about these selected centers.
+  const am=new Float64Array(O+1),pm=new Float64Array(O+1),dc=new Float64Array(O+1);
+  for(let k=0;k<=O;k++){for(let i=0;i<N;i++){am[k]+=AA[0].powers[k][i];pm[k]+=PS.powers[k][i];}am[k]/=N;pm[k]/=N;}
+  for(let k=0;k<=O;k++){let q=(k===0?1:0)-pm[k];for(let j=1;j<=k;j++)q-=am[j]*dc[k-j];dc[k]=q/am[0];}
+  if(Array.from(dc).some(x=>!Number.isFinite(x)))throw Error('nonfinite mean-flux trial choice');
+  const delta=B.make(dc,0),deltaNorm=B.centerNorm(delta),HT=field();
+  maxMeanDerivativeCorrection=Math.max(maxMeanDerivativeCorrection,deltaNorm);
+  const dh=sub(I(r),I(l));let di=I(0);for(let k=0;k<=O;k+=2)di=add(di,div(I(dc[k]),I(k+1)));
+  meanIntegral=add(meanIntegral,mul(dh,di));
+  for(let i=0;i<N;i++){
+   set(HT,i,B.add(at(HTBase,i),delta));
+   set(PS,i,B.add(at(PS,i),B.multiply(at(AA[0],i),delta)));
+   set(PT,i,B.add(at(PT,i),B.multiply(at(AA[1],i),delta)));
   }
   let m11=0,m22=0;for(let i=0;i<N;i++){m11+=AA[0].powers[0][i];m22+=AA[2].powers[0][i];}
   const a=Math.max(.84,Math.min(2.15,Math.sqrt(m11/m22)));
   if(!Number.isFinite(a))throw Error('invalid frozen radial scale');
   minScale=Math.min(minScale,a);maxScale=Math.max(maxScale,a);
   const invScale=toFloat(div(U,I(a))),sf=(invScale[0]+invScale[1])/2,se=up(Math.max(sf-invScale[0],invScale[1]-sf)),
-   hn=physicalNorm(hc.radials),an=physicalNorm(hc.angulars),hpn=up(physicalNorm(hc.mixed)/3),apn=up(physicalNorm(hc.angular2)/3),
+   hn=plus(physicalNorm(hc.radials),deltaNorm),an=physicalNorm(hc.angulars),hpn=up(physicalNorm(hc.mixed)/3),apn=up(physicalNorm(hc.angular2)/3),
    hs0=-up(-hc.radials[0][0][0]+sum(hc.radials[0].slice(1).map(x=>Math.max(Math.abs(x[0]),Math.abs(x[1]))))),
    nonmean=physicalNorm(hc.radials.slice(1));
-  minHs=Math.min(minHs,-up(-a*(-up(-hs0+nonmean))));maxHs=Math.max(maxHs,times(a,hn));maxHa=Math.max(maxHa,an);
+  minHs=Math.min(minHs,-up(-a*(-up(-hs0+nonmean+deltaNorm))));maxHs=Math.max(maxHs,times(a,hn));maxHa=Math.max(maxHa,an);
   maxH=Math.max(maxH,plus(times(a,hn),an));maxHPhi=Math.max(maxHPhi,plus(times(a,hpn),apn));
-  const htStrip=physicalNorm(hc.radials,true),haStrip=physicalNorm(hc.angulars,true),
+  const htStrip=plus(physicalNorm(hc.radials,true),deltaNorm),haStrip=physicalNorm(hc.angulars,true),
    psStrip=plus(times(16.7,htStrip),times(1.311,haStrip)),ptStrip=plus(times(1.311,htStrip),times(20.1,haStrip));
   maxHtStrip=Math.max(maxHtStrip,htStrip);maxHaStrip=Math.max(maxHaStrip,haStrip);maxPsStrip=Math.max(maxPsStrip,psStrip);maxPtStrip=Math.max(maxPtStrip,ptStrip);
   const af=AA.map((f,j)=>fourier(f,j===1?1:0,[16.7,1.311,20.1][j])),ps=fourier(PS,0,psStrip),pt=fourier(PT,1,ptStrip),
@@ -139,12 +155,12 @@ export function makeContinuousGreenObserver(harmonic,options={}){
    dFee=times(PIUP/N,plus(times(2*coarseL,times(maxH,maxHPhi)),times(aDer,times(maxH,maxH)))),
    dLower=minGridD-dFee-EPS*(Math.abs(minGridD)+dFee);
   return{status:mu<1/3?'certified full-cylinder Beltrami contraction; trial residual separately priced':'complete coefficient enclosure; this trial did not certify Beltrami contraction',
-   leaves,definition:trial.definition,fftNodes:N,keptPhysicalModes:J,physicalAnalyticWeight:toFloat(sigma),timeOrder:O,
+   leaves,definition:trial.definition+'; then add the exact primitive of each frozen mean-flux correction polynomial, leaving all nonmean values unchanged',fftNodes:N,keptPhysicalModes:J,physicalAnalyticWeight:toFloat(sigma),timeOrder:O,
    radialScaleRange:[minScale,maxScale],annularB:bm,annularMuUpper:annMu,capMuUpper:capMu,wholeCylinderMuUpper:mu,
    meanPrimitiveCorrectionNorm:cNorm,meanPrimitiveAngularCorrectionNorm:cDerivative,
    fullRsWienerUpper:rs,fullRtWienerUpper:rt,wholeBeltramiTrialDefect:defect,pointwiseGradientPosterior:gradientError,
    trueTrialGradientSquaredLower:dLower,conductivityOperatorUpper:lop,
-   trialBounds:{maxHtStrip,maxHaStrip,minHs,maxHs,maxHa,maxH,maxHPhi,minGridD,maxGridTrace,dFee,traceFee},
+   trialBounds:{maxHtStrip,maxHaStrip,minHs,maxHs,maxHa,maxH,maxHPhi,minGridD,maxGridTrace,dFee,traceFee,maxMeanDerivativeCorrection,terminalMeanCorrection:toFloat(meanIntegral)},
    scope:'true final annular C4 scalar plus separately certified actual polar charts; no KW pairing or nonlinear-ball result is inferred'};
  }
  return{observe,finish,extraTimes:trial.times,basis,trial};
