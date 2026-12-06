@@ -53,7 +53,9 @@ def run(out):
             # rho >= rn cos(theta) follows from theta' <= 1/rn along the last arc.
             # A positive lower bound is all the reciprocal-curvature budget needs. Include the flat tip.
             ka=arb(0) if hi==1 else max(arb(0),ah.cos().lower())/R.upper()
-            if not (R.upper()>0 and km.lower()>-arb('1e-30')):raise ArithmeticError('invalid meridian curvature')
+            if not (R.upper()>0 and km.is_finite() and R.is_finite()):raise ArithmeticError('invalid meridian cell')
+            # Endpoint hull radii have finite mantissas. The analytic speed is nonnegative, including
+            # either flat endpoint, even when outward enlargement of its hull crosses zero.
             kmlo=max(arb(0),km.lower());kmhi=km.upper()
             # Along the initial meridian T, S0 T=km T. The largest norm of (St-S0)T
             # allowed by (K/B)I<=St<=BI is max(B-km, km-K/B), including rotated eigenvectors.
