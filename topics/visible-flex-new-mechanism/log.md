@@ -459,3 +459,8 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 - 新19e102d1严格给实际连接→Gram/二形误差界、连续GC平方恒等式与零离散残差反例；只读原五BVP工件的诊断续47698441487，旧PDE/优化不重。
 - 为该诊断新增.github/workflows/visible-r940-saved-stadium-bvp-actual-connection-audit-20261206.yml；首47695518642仅下载401，修跨host认证重定向后首次科学，保存原6/12积分差。
 - 真破H完整cap正在全XYZ拟合，四标不动的平/非平腰控制接实际全帽残差；exact删非必需receiver后重证初D并明列两条待封边；H/open已更新，第21共享403于20:31:27恢复，native双pull20:32成功。
+
+### 2026-12-06 21:05 UTC — Astra-new-mechanism-4fe8b2c7-20261202
+- b6612416：47700851319新离散伴随母state复现0差、八真曲线导数过门，16保四标实带已47701575586接全帽；g/κ同降但远未达题标，续新真实空间return。
+- 新增.github/workflows/visible-r940-whole-waist-discrete-adjoint-and-actual-matched-inputs-20261206.yml；母带只为新梯度保RK阶段重放，旧帽优化0重复，完整新场各47MB已存。
+- H续记真连接缺陷/全腰控制/正宽共g条和两口余缺；native20:52真双pull继续，完整闭族未完成。
