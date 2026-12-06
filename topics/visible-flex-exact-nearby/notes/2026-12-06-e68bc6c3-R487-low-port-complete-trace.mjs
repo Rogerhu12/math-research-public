@@ -17,8 +17,8 @@ export function completePhysicalTraceBudget(c) {
  // tail sum n²(1.01/R)^j bounded by first term / (1−.74) at j>=561.
  const tail=(M*pow(101n,140n,N+1)*BigInt(9*(N+1)**2)*100n+26n*S-1n)/(26n*S);
  let U=tail;for(let j=1;j<=N;j++){const n=3*j;U+=((abs(L[j])+obs)*BigInt(n*(10000*n-9997))*pow(101n,100n,j)+10000n*S-1n)/(10000n*S);}
- const small=x=>Number(x>>674n)/2**400,up=x=>small(x)*(1+4e-15)+1e-110;
- return {degree:Mdegree,physicalMeanEnclosure:[small(L[0]-obs)-2e-15,small(L[0]+obs)+2e-15],weightedUpper:up(U),rawCos3:small(L[1]),weightedTail:up(tail),commonFixedPointError:up(obs)};
+ const small=x=>Number(x>>674n)/2**400,up=x=>small(x)+Math.abs(small(x))*4e-15+1e-110,down=x=>small(x)-Math.abs(small(x))*4e-15-1e-110;
+ return {degree:Mdegree,physicalMeanEnclosure:[down(L[0]-obs),up(L[0]+obs)],weightedUpper:up(U),rawCos3:small(L[1]),weightedTail:up(tail),commonFixedPointError:up(obs)};
 }
 
 export function priceFinalPolarTraces(state){if(state.warp!==.43)throw Error('wrong Mobius warp');const e=state.degree+1;return {degree:state.degree,eta:state.gamma,lambdaMetric:state.lambda_metric??0,ends:[state.Z[0],state.Z.at(-1)].map(row=>completePhysicalTraceBudget(row.slice(0,e)))};}

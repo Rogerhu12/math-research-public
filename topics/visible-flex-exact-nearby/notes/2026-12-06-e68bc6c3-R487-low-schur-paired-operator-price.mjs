@@ -35,8 +35,8 @@ export function pricePhysicalTransfer(first,second,column,{wideControl=false,com
 
 export function priceSeparatedBands(record,m=46,n=2048){
  if(record.angularDomain!=='Mobius strip .045'||m>=n||m<0)throw Error('separated complex angular bands required');
- const {a,b,d,Vconformal:v}=record.admittance,r=ep(-q('.034'))[1],den=ONE-r,tail=n+1,
- poly=dv(q(1+3*tail),den)+dv(3n*r,mx(den,den)-1n),pref=mx(ep(-q('.017')*BigInt(tail-m))[1],root(mx(q(2*(2*m+1)*(1+3*m)),poly)));
+ const {a,b,d,Vconformal:v}=record.admittance,r=ep(-I('.034')[0])[1],den=ONE-r,tail=n+1,
+ poly=dv(q(1+3*tail),den)+dv(3n*r,mx(den,den)-1n),pref=mx(ep(-I('.017')[0]*BigInt(tail-m))[1],root(mx(q(2*(2*m+1)*(1+3*m)),poly)));
  function norm(key){const x=[a,b,d,v].map(k=>as(k[key])[1]);return x[0]+2n*x[1]+x[2]+dv(x[3],q(3*tail)-1n);}
  const full=norm('upperBefore')+norm('changeUniform'),finite=root(q(1+9*m*m)),di=[a,b,d,v].map(x=>as(x.changeIntegral)[1]);
  return {m,n,stripPhysical:'.017',instantaneousFinalEitherDirection:upper(mx(full,pref)),instantaneousChange:upper(mx(norm('changeUniform'),pref)),integratedChange:upper(mx(norm('changeIntegral'),pref)),integratedFiniteLowGeneratorChange:upper(mx(finite,di[0]+2n*di[1]+di[2])+di[3])};
