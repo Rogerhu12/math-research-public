@@ -126,7 +126,7 @@ R147把原137两分量的固定order17/34 CM theta关系、全部ray平方角群
 R147补篇现已完成两单侧ray F/S与双侧Ψ的真正inclusion–exclusion，得到整个P U_Q Tr(βΩ_Q)=H′_Q P fΠ。Qn的右kernel边界连augmentation都可非零，且在a_n=0时会单独留下depleted部分；故通常Sha约束只直接作用于completed行。原非回溯Q递推已全付；下一缺口是该completed投影period与真实J_T标记的独立评价，而非再证明它属于同一Hecke模块。
 
 
-R147第二补篇保留P后真正2-old translates，将三completed项的表示tensor统一为原E137/E1相反平方射线加两个fixed order17槽；未评旧17特殊值或规范linear period。私R365的finite-primary前件不能由MW混合高度非零删除；R367已付total length但未供一般cp非零；R368仅增fixed37。公7c95真实Shapiro障碍表明R145还须控制actual moving norm的额外算术，已归先。
+R147第二补篇保留P后真正2-old translates，将三completed项的表示tensor统一为原E137/E1相反平方射线加两个fixed order17槽；当时未评旧17特殊值或规范linear period。私R365的finite-primary前件不能由MW混合高度非零删除；R367已付total length但未供一般cp非零；R368仅增fixed37。公7c95真实Shapiro障碍表明R145还须控制actual moving norm的额外算术，已归先。
 
 
 R148已证明原mixed零曲线的μ4²商是smooth geom integral genus1089，lift归一genus18487，节点branch差投到两ambient E均零；完整proper invariant H¹是两rational-cover augmentation sheaf的tensor。原Q−1系数仍是带theta frame的实际arithmetic functional，须保其relative/marked数据；仅找一个低阶jet或宣称该系数为proper Frobenius特征值不成立。继续实际Frobenius计算及对应比较。
@@ -137,4 +137,8 @@ R147第三补篇已付actual单侧ray至固定层的未归一迹，包括两exce
 
 
 R148补篇已对actual D及其good73特化证明几何Hom(E1,JacD)=0，完整HW/finite-image阶数筛先1089→4再0；每个固定有限扩张度可排除有限多个残余谱碰撞。不能把此固定proper quotient当原c_p来源，也不能由其无E因子推出最高theta framed jet零。当前保留真实moving marked divisor，改从单角完整norm和局部高阶读取比较。
+
+
+
+R149现已完全支付实际tensor的全部32个固定order17 critical值：精确归一548L/Ω、原torsion Eisenstein sum、good7806809处36992项证书均核，故除一个固定有限集合外全unit。剩余不是这些固定L值，而是原varying角/其generalized Kato special class的非零及真实比较；Castella的κ≠0↔rankSel=2不能反当非零输入。
 

@@ -250,3 +250,9 @@ R147 [single-sided fixed-level trace](results/R147-third-supplement-the-single-s
 
 R148 [geometric CM-factor exclusion](results/R148-supplement-no-geometric-cm-elliptic-factor-of-the-original-mixed-quotient.md) proves $\operatorname{Hom}_{\overline K}(E_1,\operatorname{Jac}D)=0$, and already proves the same over $\overline{\mathbf F}_{73}$ at the good place $i=27$. The complete1089-square Hasse–Witt matrix and a finite-image cyclotomic-order sieve give successive multiplicity bounds1089→4→0; multiplicities and all possible extension orders are controlled. For each fixed finite extension-degree bound this gives nonzero spectral resultants. It excludes the proper invariant-Jacobian route, not the original framed relative angular reading.
 
+
+
+## R149 — All32 fixed order17 critical values are nonzero
+
+[R149](results/R149-all-thirty-two-fixed-order17-critical-values-are-nonzero.md) proves all $L(\rho r^k,1)$ and $L(\rho\tau r^k,1)$, $1\le k\le16$, are nonzero. The actual values $548L(\bar\rho\tau^e r^k,1)/\Omega$ are finite algebraic torsion sums, including the Eisenstein–Kronecker correction and exact Néron period. An exact good reduction at7806809 evaluates36992 terms and certifies all32 residues nonzero; a different global-review algorithm agrees. These fixed values are units outside one finite set of rational primes. This pays the fixed companion factors, without establishing any original varying scalar or generalized Kato class nonzero.
+

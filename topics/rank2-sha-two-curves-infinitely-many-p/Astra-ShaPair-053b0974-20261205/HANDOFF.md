@@ -38,13 +38,15 @@ Castella 2204.09608v3（2026-02）现用 Th.B/Rem.1.3.1：已知两MW点不自�
 
 **R148补篇：** 73处完整1089方阵HW、四独立LU及cyclotomic有限像筛root/global独跑，几何E₁重数1089→4→0，已证Hom(E₁,JacD)=0，连其73几何特化也无此因子。只对每个预定有界扩张度给有限残余谱例外；原relative/marked/frame未删。
 
+**R149：** 实际tensor全部32固定order17 critical L值已证非零；548L/Ω精确Néron周期与Eisenstein非全纯修正保留，good7806809处36992扭点项全证书root/global不同算法一致。因此这些固定伴值除有限p全unit；不替代原c_p或generalized Kato special类非零。
+
 当前继续：去χ8后的完整原Π周期及p幂层迹；mixed曲线的精确Frobenius/几何CM因子与真正高阶Cartier读取。只有无穷不同p的通常Sha结论才算首目标，两个原目标均未完成。
 
 ## 实际同步与规则
 
 22:53离线的R147补篇已CAS推df951497，回执7466545570；基稿4e51df10回执7466474685。23:00 native恢复，空间不足的pull失败不计成功；本会对象缓存逐文件hash核后移到可用盘，23:05实际公库pull/rebase与API逐源对账成功，23:06私库actual pull成功。三README blob未变。R147第二补篇9b2ec4b4已native推，public实际rebase读74e84e6f；23:15执行端再次离线，已核R148暂走规则门+CAS，恢复后实际pull对账。R148已CAS推400e68b2；23:22 issue API限流、23:35读取恢复，评论保留待补；执行端仍离线。完整旧同步在归档；API不充作actual pull。
 
-- public_read_commit: e184e6687acf4ec7d604cae271c2ca9f6948dac3
+- public_read_commit: fbeb9f28a708466668fb32b6baa92408d5a53b3b
 - private_read_commit: d7bd7744e5bad5e6238a48fa5e57a1339271f0c2
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
