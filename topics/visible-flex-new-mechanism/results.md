@@ -209,3 +209,5 @@
 
 - 2026-12-06：[固定材料接圈的全时距离门](results/R940-the-full-time-distance-to-a-fixed-material-receiver-imposes-a-short-chord-gate-without-fermi-coordinates.md)：任一般共同g下，未来到已知受体集合的距离给初态裸弦下界；不需Fermi或未知最近点的材料标。r=.410的真实弱x标对水平筒层ell≤.3746须≥.820。
 - 2026-12-06：[两份初步硬法向数组的材料序更正](notes/2026-12-06-correct-the-material-order-of-normals-in-two-preliminary-geometric-searches.md)：撤回倾镜旧run及旧side-annulus的混序硬球/D价；free curvature与独立有向/拓扑证明不变。
+
+- 2026-12-06：[正确配对后的两个真倾镜双盘](notes/2026-12-06-two-correctly-paired-tilted-disk-doubles-have-positive-finite-hard-windows.md)：47664324653全保留盘得到有限正窗、标比.3372/.3408；新跨/硬D尚待连续付账，未接中带。此前错序负值不作结论。
