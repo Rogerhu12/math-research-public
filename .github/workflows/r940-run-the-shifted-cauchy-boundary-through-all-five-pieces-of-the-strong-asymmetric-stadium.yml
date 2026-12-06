@@ -1,0 +1,69 @@
+name: Nonmirror Cauchy data on all five pieces of the fixed stadium return
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-run-the-shifted-cauchy-boundary-through-all-five-pieces-of-the-strong-asymmetric-stadium.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {angles: 1536, level: 1, n: 192, modes: 18, steps: 240}
+          - {angles: 3072, level: 2, n: 384, modes: 36, steps: 480}
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore the verified computational sources
+        run: |
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/bd8c05633dfba6d46899bd656c6bb3448e8f753a" -o belt.py
+          test "$(git hash-object belt.py)" = 'bd8c05633dfba6d46899bd656c6bb3448e8f753a'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/94c6e16e2033905fafb7b4ac316fff4a9652067e" -o strong.py
+          test "$(git hash-object strong.py)" = '94c6e16e2033905fafb7b4ac316fff4a9652067e'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/a0c2c579f55b3f15465291e490f2cb28477e7d9f" -o refine.py
+          test "$(git hash-object refine.py)" = 'a0c2c579f55b3f15465291e490f2cb28477e7d9f'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/514bd40bdb6d3cd941ee34f10bf7f36706aecc0d" -o curved.py
+          test "$(git hash-object curved.py)" = '514bd40bdb6d3cd941ee34f10bf7f36706aecc0d'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/5cfcf63fb955efc4833826eb13ec51af52ff3a30" -o rounding.py
+          test "$(git hash-object rounding.py)" = '5cfcf63fb955efc4833826eb13ec51af52ff3a30'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/e5b353c5ba379e33a8f23ccdfe0d58d4b00902c5" -o side.py
+          test "$(git hash-object side.py)" = 'e5b353c5ba379e33a8f23ccdfe0d58d4b00902c5'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/5cb3397492dab18697360fc1ac014908c0939933" -o signed.py
+          test "$(git hash-object signed.py)" = '5cb3397492dab18697360fc1ac014908c0939933'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/eeba8cd9bf124bf3d5a227da24ee626f0733c5be" -o tilted.py
+          test "$(git hash-object tilted.py)" = 'eeba8cd9bf124bf3d5a227da24ee626f0733c5be'
+          python -m pip -q install numpy scipy python-flint
+      - name: Independently refine the initial fixed metric for the return
+        run: python refine.py ${{ matrix.angles }} ${{ matrix.level }}
+      - name: Preserve the new fixed metric before solving any moving boundary
+        uses: actions/upload-artifact@v4
+        with:
+          name: shifted-return-native-metric-${{ matrix.angles }}
+          path: retained/
+          if-no-files-found: error
+      - name: Restore only the two new rigidly registered boundary fields
+        run: |
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16005642940/zip" > near.zip
+          echo '8ff5b3fec466785c7281bb0862b3f514fb3e52407877a54fd86c7698875e21f2  near.zip' | sha256sum -c -
+          unzip -oq near.zip 'd180-phase5-negative-belt.npz' 'd180-phase6-negative-belt.npz' -d retained
+      - name: Read the zero solution and two authentic shifted free developments
+        run: |
+          for row in '0 0' '0.025 5' '0.10 6'; do
+            read -r phase index <<< "$row"
+            python curved.py "$phase" ${{ matrix.n }} ${{ matrix.modes }} ${{ matrix.steps }} "$index"
+            mv out "return-phase-$index"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: two-genuine-moving-free-returns-and-zero-calibration-${{ matrix.angles }}
+          path: return-phase-*/
+          if-no-files-found: warn
