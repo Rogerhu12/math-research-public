@@ -8107,6 +8107,14 @@
       "git_blob": "3209cbc3ae20996164604531ffac684d8df0d5fc",
       "source_commit": "6b0d64b1f55a56540ff3238c7a634ec04368ed9c",
       "producer_script": "read_a60_M9_original_affine_thin_wall_and_measured_signed_flanks_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47647018622/extension-1-read-H020-60-actual-zero-endpoint-and-saved-full-amplitude-material-field/run.json",
+      "bytes": 2418,
+      "sha256": "bd35ccde753cccbe7c3b0cfb3851a2b47f0d77ddcf8b08f24ea3d4e304df31d5",
+      "git_blob": "8cc5d92ffce2d8cfc6245f84719967e0201b0f2c",
+      "source_commit": "9d5967e31f83f2fb60da61b574240adf45986b37",
+      "producer_script": "read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py"
     }
   ]
 }
