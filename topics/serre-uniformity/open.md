@@ -4,6 +4,10 @@
 
 当前六个全局门及历史档案见[GAPS](GAPS.md)。
 
+- **R1989：原三分歧旗的真实两属周期、盲域与固定域指数**：[R1989](results/R1989-original-three-flag-genus-periods-blind-fields-and-fixed-field-index.md)：M=−3R的真二定向/27旗给两个实际有理等源扭点，三处两个投影非零；ST半导数与自扭将两读数写成同一Fp数的固定倍数。p47,R5的非挠同伴使两读数同零；每固定p有无穷平方自由盲域，另有FH给的无穷非挠输入。固定R且同伴中央值非零时，完整类质量、p环面积分及3/8扭界给全局指数O_R(p^(15/16+ε))<p，指定读数零恰低权d>0。未证局部非零，也未将不同原Robert槽改成d。
+
+
+
 - **原浅三次与低权严格参数的桥接审计**：[完整审计](notes/2026-12-06-scope-of-the-original-shallow-cubic-disjunction-and-its-two-distinct-sha-labels.md)保留R1912活跃非CM块及原格条件，其必要析取仍为 Robert 端点 $v_*(J_{p,1})\ge2$ 或权四扭 $L(f_-\chi_{-p},2)=0$。$J_{p,1}$ 不是 $j(E)$。R1963低权 $d$ 对应 $e_{\alpha^{-1}}\Sha(E_0)$，R1967正槽对应 $e_{\chi^{-a-1}}\Sha(E_4)$、另有 $e_\alpha\Sha(E_0)$；无已证桥将原正槽改成 $d>0$。低权非零门与原覆盖必须分别支付。
 
 - **已归档失败输入**：[固定108差分恒盲](notes/2026-12-06-ordinary-cm-half-derivatives-and-the-blind-holomorphic-difference.md)中54两包由相反27号与自扭杀对角，其余CM包被真实 $T_p$ 杀；不代表未差分迹为零。[跨CM模8路线](notes/2026-12-06-cross-cm-parity-and-the-lost-supersingular-branch.md)在边界恰丢原SS分支，有限Frobenius层筛不能修复；均不再重作潜在非零输入。
