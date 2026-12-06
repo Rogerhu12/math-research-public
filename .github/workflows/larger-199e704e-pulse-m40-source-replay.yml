@@ -1,0 +1,141 @@
+name: Replay pulse response and M40 source preparations
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/larger-199e704e-pulse-m40-source-replay.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    strategy:
+      fail-fast: false
+      matrix:
+        record: [pulse,m40]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 60321451c058c6a51da58c37ae5ec6f2d1145f74
+          path: historical
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-larger-amplitude/computations/
+            /topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-pulse-disk-control-response-source-r1*.json
+            /topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-m40-initial-laws-sameg-source-prepare-r1*.json
+      - uses: actions/checkout@v4
+        with:
+          ref: 86772071d5a84aae70b57cd5b04b8e6c1ed30106
+          path: census
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            topics/visible-flex-larger-amplitude
+            .github/workflows
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Regenerate the actual archived report and inventory its consumers
+        env:
+          RECORD: ${{ matrix.record }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo install -d -o "$(id -u)" -g "$(id -g)" /workspace/scratch
+          python - <<'PY'
+          from pathlib import Path
+          import ast,hashlib,json,os,subprocess,sys
+          S=lambda b:hashlib.sha256(b).hexdigest()
+          ws=Path(os.environ['GITHUB_WORKSPACE'])
+          t='topics/visible-flex-larger-amplitude'
+          hist=ws/'historical'/t
+          census=ws/'census'
+          out=ws/'out'
+          out.mkdir()
+          pulse=os.environ['RECORD']=='pulse'
+          if pulse:
+              name='2026-11-12-strong-pulse-disk-control-response-source-r1.json'
+              size,oldsize=8154,9034
+              cur='52a64791156b03ba1a3e736c50df325a69db95c8cfa56549492e878966c8374c'
+              old='e3d61a34c44fb50e7d3085e5427117d42d8aaea1445b161ec611b2ad3cfa703b'
+              body='b887beebabcfb5a6c2c4bddce71fcb6f64153f4503319d22c6cc46975d135ce4'
+              special=Path('/workspace/scratch/c0de65fac774/math-research-recovered')/t
+          else:
+              name='2026-11-13-strong-m40-initial-laws-sameg-source-prepare-r1.json'
+              size=oldsize=12304
+              cur=old='df2876cc5ef2229b2f19f7c84426b46413510c23654f13107042ef75fd91a847'
+              body='7d0c453b21d2fbcd2c41d1e2c0d95062f4363be949d73015b0616033f9fa106f'
+              special=ws/'M40-source'
+          original=(hist/'notes'/name).read_bytes()
+          archived=(census/t/'notes'/name).read_bytes()
+          assert (len(original),S(original),len(archived),S(archived))==(oldsize,old,size,cur)
+          r=json.loads(original)
+          p=r['provenance'] if pulse else r['transform']
+          assert p['transformed_source_sha256']==body
+          pins={Path(k).name:v for k,v in p['source_sha256'].items()}
+          assert len(pins)==(6 if pulse else 5)
+          if not pulse:
+              base=p['original_M32_transform']
+              pins[base['original_file']]=base['original_sha256']
+              inner=(hist/'computations'/'strong_sameg_m32_fullflow_refinement_v2.py').read_bytes()
+              assert S(inner)==pins['strong_sameg_m32_fullflow_refinement_v2.py']
+              tree=ast.parse(inner)
+              table=[n.value for n in tree.body if isinstance(n,ast.Assign) and len(n.targets)==1
+                     and isinstance(n.targets[0],ast.Name) and n.targets[0].id=='EXTRA']
+              assert len(table)==1
+              more=ast.literal_eval(table[0]); assert len(more)==5
+              pins.update(more)
+          comp=special/'computations'
+          comp.mkdir(parents=True)
+          (special/'notes').mkdir()
+          for k,v in pins.items():
+              b=(hist/'computations'/k).read_bytes()
+              assert S(b)==v
+              (comp/k).write_bytes(b)
+          resource=json.loads((hist/'notes'/name.replace('.json','-resource.json')).read_bytes())
+          cmd=resource['command']
+          assert resource['exitcode']==0 and cmd[-1]=='notes/'+name
+          assert cmd[-2]==('--prepare-source-record' if pulse else '--spectral-source-record')
+          cp=subprocess.run([sys.executable,*cmd[1:]],cwd=special,stdout=subprocess.PIPE,check=True)
+          returned=(special/'notes'/name).read_bytes()
+          assert returned==original
+          if pulse:
+              assert r['actual_response_executed'] is False and r['source_bytes']==25619
+              keep=[]; in_string=False; escape=False
+              for c in returned:
+                  if in_string:
+                      keep.append(c)
+                      if escape: escape=False
+                      elif c==92: escape=True
+                      elif c==34: in_string=False
+                  elif c==34:
+                      keep.append(c); in_string=True
+                  elif c not in b' \t\r\n': keep.append(c)
+              normalized=bytes(keep)+b'\n'
+          else:
+              assert r['source_preparation_only'] and not r['actual_field_or_future_fine_input_created']
+              assert not r['Node_ODE_Newton_or_Jacobian_started']
+              normalized=returned
+          assert normalized==archived
+          args=['git','-C',str(census),'grep','--threads=1','-Il','-F']
+          for k in sorted({name,old,cur}): args+=['-e',k]
+          found=subprocess.run(args+['--',t,'.github/workflows'],stdout=subprocess.PIPE)
+          assert found.returncode in (0,1)
+          refs=found.stdout.decode().splitlines()
+          exts={'.py','.js','.mjs','.cjs','.c','.cpp','.sh','.yml','.yaml'}
+          program=[x for x in refs if Path(x).suffix in exts]
+          receipt={'record':name,'old_bytes':oldsize,'old_sha256':old,'current_bytes':size,'current_sha256':cur,
+                   'pins':pins,'transformed_source_sha256':body,'exit':cp.returncode,
+                   'physical_solver_executed':False,'references':refs,'program_references':program}
+          (out/'original.json').write_bytes(returned)
+          (out/'published.json').write_bytes(normalized)
+          (out/'producer.stdout').write_bytes(cp.stdout)
+          (out/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          print(json.dumps(receipt,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: historical-source-${{ matrix.record }}
+          path: out/
