@@ -1,0 +1,89 @@
+{
+  "owner": {
+    "operator": "4f732cb4ddf87ce1ee2274338712163ba1228ecebdb1d622cd94ca591618cb8f",
+    "endpoint": "91eb40e3b54ce1aa8ccb692d7eeae6b78f39e98a3fa6826d865718b555a39b71",
+    "x": "855bd7c767c3bd48b8183d94b820e912d3c14527c87554dd19c0f56812e6744b",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "rule": "g5t512",
+    "site": {
+      "label": "inner_tensile_principal_curvature",
+      "source_peak": {
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.03208635283417598,
+        "u": 3.3870295796514958
+      },
+      "sigma0": -0.03208635283417598,
+      "u0": 3.3870295796514958,
+      "radius_mm": 1.520230016326759,
+      "radius_to_equivalent_active_disk": 2.5,
+      "g_sigma_sigma": 3706.456871477015,
+      "g_sigma_u": 3.419815503831816e-05,
+      "g_u_u": 3708.9642332438857,
+      "sigma_bound": 0.02497064886821846,
+      "principal_quadratic_coefficients": [
+        0.9991511146973978,
+        0.05824653453537867,
+        0.000848885302602239
+      ]
+    },
+    "old_matrices": [
+      "3f72f2cfb8a2bc472fcf7a980f1d1c7ad1bc261cce6a66f7e83c0900f23f8904",
+      "9325a4ea134074bbf8053ae29cf3ff3557602ab0a2cfcc684f2ba5f0bead8e78",
+      "858c44e95152664564554c4b4e8d14548aadb3d63b80ae59ee1e578f9c259f16"
+    ],
+    "plan": "59a971cd9c008ae3fd77451f69127cf1f302e3f2b452800e2d844da60d99fd8d"
+  },
+  "info": {
+    "active_source_nodes": 487,
+    "active_tiles": 19,
+    "natural_eigenvalue_range": [
+      9.961348644589002,
+      26.833115893473142
+    ],
+    "source_action_Nmm": 0.0032135008372297076,
+    "central_shell_action_Nmm": [
+      0.003213500839079476,
+      0.0032135008371523065
+    ],
+    "centered_difference_between_steps_Nmm": 1.927169361592984e-12,
+    "directional_energy_changes_Nmm": [
+      [
+        -3.14026474956949e-08,
+        3.2867369285894624e-08
+      ],
+      [
+        -1.5884413959025342e-08,
+        1.6250594412497727e-08
+      ]
+    ]
+  },
+  "arrays": {
+    "g": {
+      "path": "reference_arrays/g.npz",
+      "npz_sha256": "bdf15fd04fdbb957929717f09cd1bdbc06093d0ff032c7c027f16824eeceb3b3",
+      "raw_sha256": "63469ad73cf513896176e3c70aea2de99730d0b6a3b1e92e631f1421d64d518c",
+      "shape": [
+        3
+      ]
+    },
+    "gram": {
+      "path": "reference_arrays/gram.npz",
+      "npz_sha256": "8c6670fa177b47228540461ccebf8d4d45099656638d0f317b18eb8f67419299",
+      "raw_sha256": "41649aed7aaa60f429faf374c9c6208f1ff61f81f8f18e61a90bfeef4734aad6",
+      "shape": [
+        3,
+        3
+      ]
+    },
+    "source_map": {
+      "path": "reference_arrays/source_map.npz",
+      "npz_sha256": "0309a1f18391ba631cfc0cf5ac76038a30d76c4ef4079459976d4248a0440de6",
+      "raw_sha256": "041411b3f9815b5095032222c65b58cce31e70a6f7e9ebd43733863aa22bfeed",
+      "shape": [
+        3,
+        3
+      ]
+    }
+  }
+}

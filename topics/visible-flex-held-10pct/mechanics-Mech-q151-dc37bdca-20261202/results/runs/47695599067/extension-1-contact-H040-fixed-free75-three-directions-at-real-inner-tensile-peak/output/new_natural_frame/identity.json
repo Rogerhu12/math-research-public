@@ -1,0 +1,92 @@
+{
+  "owner": {
+    "operator": "4f732cb4ddf87ce1ee2274338712163ba1228ecebdb1d622cd94ca591618cb8f",
+    "endpoint": "91eb40e3b54ce1aa8ccb692d7eeae6b78f39e98a3fa6826d865718b555a39b71",
+    "x": "855bd7c767c3bd48b8183d94b820e912d3c14527c87554dd19c0f56812e6744b",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "rule": "g5t512",
+    "site": {
+      "label": "inner_tensile_principal_curvature",
+      "source_peak": {
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.03208635283417598,
+        "u": 3.3870295796514958
+      },
+      "sigma0": -0.03208635283417598,
+      "u0": 3.3870295796514958,
+      "radius_mm": 1.520230016326759,
+      "radius_to_equivalent_active_disk": 2.5,
+      "g_sigma_sigma": 3706.456871477015,
+      "g_sigma_u": 3.419815503831816e-05,
+      "g_u_u": 3708.9642332438857,
+      "sigma_bound": 0.02497064886821846,
+      "principal_quadratic_coefficients": [
+        0.9991511146973978,
+        0.05824653453537867,
+        0.000848885302602239
+      ]
+    },
+    "old_matrices": [
+      "3f72f2cfb8a2bc472fcf7a980f1d1c7ad1bc261cce6a66f7e83c0900f23f8904",
+      "9325a4ea134074bbf8053ae29cf3ff3557602ab0a2cfcc684f2ba5f0bead8e78",
+      "858c44e95152664564554c4b4e8d14548aadb3d63b80ae59ee1e578f9c259f16"
+    ],
+    "plan": "59a971cd9c008ae3fd77451f69127cf1f302e3f2b452800e2d844da60d99fd8d"
+  },
+  "info": {
+    "common_native_metric": true,
+    "native_schur_eigenvalues": [
+      18.50435285235898,
+      34.73468029590153,
+      110.83053469309453
+    ],
+    "native_resolution": 3.0125190913209993e-11,
+    "original_A": "3f72f2cfb8a2bc472fcf7a980f1d1c7ad1bc261cce6a66f7e83c0900f23f8904",
+    "original_W": "9325a4ea134074bbf8053ae29cf3ff3557602ab0a2cfcc684f2ba5f0bead8e78",
+    "original_H0": "858c44e95152664564554c4b4e8d14548aadb3d63b80ae59ee1e578f9c259f16",
+    "full_natural_HVP_relative": [
+      9.328595884325586e-16,
+      7.868544300087744e-16
+    ],
+    "scope": "Literal old columns and all 36 physical fields are retained. When the original native reference cannot separate them, the G5 local reference is used and common-native metric resolution remains open."
+  },
+  "arrays": {
+    "cross": {
+      "path": "reference_arrays/cross.npz",
+      "npz_sha256": "8b33e9b37af41901281838b7ca6abfcb795b1864796bed204700bedefcc43764",
+      "raw_sha256": "f575097ba77d109022c637c5630d3315d5bbc3441c12348ad7cd68e0c4dc1287",
+      "shape": [
+        1827,
+        3
+      ]
+    },
+    "small": {
+      "path": "reference_arrays/small.npz",
+      "npz_sha256": "4096b6090d153698a2a7b2119ee0726a9a03ffa38635bc105e5feece2ae58730",
+      "raw_sha256": "e5062abb3a72a90d834944335390ad813270832d24146de85c14370aedbec2b7",
+      "shape": [
+        3,
+        3
+      ]
+    },
+    "local": {
+      "path": "reference_arrays/local.npz",
+      "npz_sha256": "154459437ce89cd419c54bfc144cf3c333603e736e4a9025c313c2484fa4d386",
+      "raw_sha256": "7b84aa8a08a42525dc8b517e3771a8dea9d03bacb650b3d822168edcc8b1410b",
+      "shape": [
+        3,
+        3
+      ]
+    },
+    "top": {
+      "path": "reference_arrays/top.npz",
+      "npz_sha256": "20d01a0a9ef1381b37510957d0db8cfd0859cdcc3977a4f4d700daa7058aa67d",
+      "raw_sha256": "71b8c8704af0f85ac651b4050c01a73086cf7648ff06df0a9eeb13235578f042",
+      "shape": [
+        1827,
+        3
+      ]
+    }
+  }
+}
