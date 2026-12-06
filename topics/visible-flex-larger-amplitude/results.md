@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- [R1365](results/R1365-a-larger-material-phase-on-a-certified-closed-resonant-sphere.md): **已证明**：新完整闭球在其自身 SHA 上通过整面 1 ppm 和 reach≥.2735，材料幅度 .13209929D<δmat<.155239D；严格超过 R1361 的全相位上界，仍未达 .2D，纯相移同像。附冷重生源与完整范围核回执。
+
 - [R1364](results/R1364-exact-six-mark-displacement-of-a-mixed-spatial-waist.md): **已证明**：四个交替高度的腰标记和两个固定极点给出包含反射的全部欧氏群下精确六标记材料商；显式给出轴差与高度的联合幅度条件，未把条件腰线称作完整闭体。
 
 - [R1363](results/R1363-intrinsic-radius-and-spine-energy-exclude-every-reregistration-of-the-equal-area-tube.md): **已证明**：由完整圆管曲面的内禀 Gauss 曲率恢复管径与中心线弯曲能；R1262 两端在任意材料重参数下均不等距，并证明保子午同伦类的正则圆管等距必为空间刚体运动。
