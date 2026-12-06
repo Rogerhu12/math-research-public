@@ -1,0 +1,53 @@
+name: Certify both endpoint orders of the real elliptic-aperture neck constraint
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-enclose-the-compulsory-initial-or-final-material-comparison-on-the-actual-elliptical-apertures.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  material:
+    strategy:
+      fail-fast: false
+      matrix:
+        cut: [0,1]
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: two-positive-ring-all-rigid-motion-and-diameter
+          run-id: 47656599635
+          github-token: ${{ github.token }}
+          path: original
+      - uses: actions/download-artifact@v4
+        with:
+          name: frozen-actual-positive-exit-normal-data-0
+          run-id: 47657411198
+          github-token: ${{ github.token }}
+          path: axis
+      - uses: actions/download-artifact@v4
+        with:
+          name: weak-axis-ellipses-true-signed-fields-and-multiple-forced-heights-${{ matrix.cut }}
+          run-id: 47662046789
+          github-token: ${{ github.token }}
+          path: new
+      - name: Use the original directed axis fields and the actual changed scales and heights
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/a4f8ea12c06bc5669dc948f9ffdf3d475e963228/topics/visible-flex-new-mechanism/scripts/r940_certify_a_forced_initial_surface_point_between_the_interior_throat_ball_and_every_exterior_true_lid_rim_ball_then_bound_both_intrinsic_chords.py" -o certificate.py
+          test "$(git hash-object certificate.py)" = "5532fc1be5ee093b04d06cfe474374e3970624c0"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/5e0d950e8b87be2cdadf29064fcf9911982f1840/topics/visible-flex-new-mechanism/scripts/r940_certify_both_endpoint_orders_through_an_unknown_material_point_above_the_actual_elliptical_opening_by_sharpening_its_eroded_support.py" -o elliptic.py
+          test "$(git hash-object elliptic.py)" = "471d0fd6a080e7bfa105c2e7530ecc97832b5a47"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy python-flint
+          python -u elliptic.py new ${{ matrix.cut }} original axis output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: elliptic-receiving-hole-directed-material-exclusions-cut-${{ matrix.cut }}
+          path: output
+          retention-days: 45
