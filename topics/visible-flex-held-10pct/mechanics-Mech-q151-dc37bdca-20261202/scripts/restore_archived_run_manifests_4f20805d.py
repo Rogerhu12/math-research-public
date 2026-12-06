@@ -156,6 +156,8 @@ def main():
                   "q151-finished-publication-input-records-v1", "completed_publication_transaction"),)
     catalogs += (("archived_publication_transactions_226_to_245_4f20805d.json",
                   "q151-completed-publication-transaction-snapshots-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_extension_publication_progress_58_to_99_4f20805d.json",
+                  "q151-completed-extension-publication-progress-v1", "completed_publication_transaction"),)
     export_manifests = []
     search_names = ("corrector_resume_cache_use.json", "material_increment_predictor.json",
                     "material_increment_preserved_source.json")
@@ -169,6 +171,7 @@ def main():
             raise ValueError("Different registered source timing and cache reports")
         if member == "completed_publication_transaction":
             registered_digests = {
+                "archived_extension_publication_progress_58_to_99_4f20805d.json": "06a32b70da64644cca4f8e95c639a6dc40059d53bc35d73cfc40a4098d7ea687",
                 "archived_publication_transactions_226_to_245_4f20805d.json": "b15931d11fbce346317d79b2e275d1e5ed1b0aa6f425b9ed152221a4ac4c26ea",
                 "archived_publication_transactions_206_to_225_4f20805d.json": "57c7b522eb949fb5fa64e136b99735cd46522548e958a252124dc4106fc92471",
                 "archived_publication_input_transactions_133_to_205_4f20805d.json": "77686e41bf3b10c713fc286300052b1623fe00c063ad16ee0f30883e44251c4b",
@@ -275,8 +278,12 @@ def main():
             original_sources = batch in batches and name.name == "public_batch_" + batch + "_sources_4f20805d.json"
             prior_inputs = (isinstance(batch, str) and batch.isdecimal() and 133 <= int(batch) <= 205
                             and name.name == "public_batch_" + batch + "_inputs_4f20805d.json")
-            matches = (name.parent == Path("results/source_receipts") and (original_sources or prior_inputs)
-                       and item.get("git_mode") == "100644")
+            progress = item.get("progress")
+            old_progress = (name.parent == Path("results") and type(progress) is int
+                            and 58 <= progress <= 99 and name.name.startswith(f"extension_progress{progress}_")
+                            and name.name.endswith("_4f20805d.json"))
+            current_receipt = name.parent == Path("results/source_receipts") and (original_sources or prior_inputs)
+            matches = (current_receipt or old_progress) and item.get("git_mode") == "100644"
         if member == "early_family_probe_export":
             parts = name.parts
             matches = (len(parts) == 6 and parts[:2] == ("results", "runs")
@@ -461,7 +468,7 @@ def main():
             matches = old_record or source_timing or closed_point or independent_cache
         allowed_root = (item["path"].startswith("results/runs/") or
                         (member == "completed_publication_transaction" and matches
-                         and name.parent == Path("results/source_receipts")))
+                         and name.parent in (Path("results/source_receipts"), Path("results"))))
         if name.is_absolute() or ".." in name.parts or not allowed_root or not matches:
             raise ValueError("Out-of-scope recovery path")
         if member == "index.json":
