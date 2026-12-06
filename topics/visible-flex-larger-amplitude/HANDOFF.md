@@ -138,28 +138,24 @@
 
 - 2c63fd08ee531392ed9f08329087484ac2a4d2b2
 
+- c1f9cc16cf4d3774a6e41e1a199c856169a105f5
+
 继续每次pull读根/题规则差异并记全号，至少每小时一次；API不算。隔离public-publish普通push，NFF立即pull --rebase循环。mother-publish真pull0e613927b7020b37caca317d80e6a1bd34203e98双README无变；3处旧交接冲突双方全保。
 
 [本轮压缩前完整H](https://github.com/Rogerhu12/math-research-public/blob/88ff6a8b74cdfd5e7f5f4b153fcf6f83e852b280/topics/visible-flex-larger-amplitude/HANDOFF.md)、[open](open.md)及其历史链保留全部旧任务、源参、失败、未知和活父责任；没有注销。[全局GAPS](GAPS-Astra-larger-199e704e-20261206.md)继续维护。
 
 ## 当前实体与继续责任
 
-原闭族R1330/8bb/3675/da28已付D<2.56925、reach≥.256926、δmat>.51840466、δE>0，肩Gram约.0038。根固定48d/4a1f的实际aa15c11d7f7514d1c931998b4b5a06683c94b1c79237b5173b83e8444accbcf5曾在797×252/1588×503网得.0036418433/.0036445952、面积ppm−5.766、κD≤9.999822。只采样，不借旧法管；新宿主无此派生NPZ，17727B求解源码已从原stdout恢复，按原输入再生时须记实际SHA，不能冒aa15。旧失败及输入链见完整H。
+原R1330闭族已付宏幅/像差/reach，肩Gram约.0038。固定48d/4a1f的aa15实步双网Gram约.0036446、面积ppm−5.766、κD<9.999822；只采样。旧派生NPZ随宿主丢失，17727B原求解源码已恢复，原输入再生须如实记新SHA；详完整H。
 
-[R1361](results/R1361-a-complete-resonant-sphere-with-certified-metric-and-tube.md)源证已推e54bfc4，完整闭球eefdf7d3的1484肩/1523交片及280极盘全部通过连续1ppm与几何；D<2.725、κ<3.64、reach≥.2735。又证所有相位δmat<.12251D，纯相移同像，故必须改实际闭体。公有冷重生run47605286302已触发，须验它自己的实际世界SHA，不借旧eef收据；原tol同g J20网3.45e−9仍只是数值。
+[R1361](results/R1361-a-complete-resonant-sphere-with-certified-metric-and-tube.md)已完整公开：eef闭球全域1ppm、D<2.725、reach≥.2735；同时所有相位δmat<.12251D、纯相移同像。公有run47605286302在输入重复同内容别名处停止、未算物面；已按实际工件修去重，重跑仍验自身SHA。新宿主已逐字重得325bf；同g/同degree12场换真q周期原函数后0fb6775网Gram4.31e−9，J16/20继续，尚非原tol全证。
 
-另一小幅闭合分支固定peak .15188231412795675，K6→12同一连续径向Cartan模型两网RK/FFT评估降至3.82e−12/3.51e−12。完整数值记录与源将发notes/open；原预留R1362不冒已证连续容差。共用真球盘源码已公开。
+小幅闭合分支同g K6→12双网3.82e−12/3.51e−12完整数值记录即入notes/open；原预留R1362不作已证结果。宏幅主攻混合空间腰/不同南北g/两真帽，p12固定g K14→16继续，H=.19完整新体材料比仅.1141，连续全域/全管另欠。有限Fourier肩和真q周期原函数都已有实际改善，继续增幅；不得借不同实体的证书。
 
-大幅主攻同一空间腰接不同南北径向g（平腰相同）和两真帽。真实Hκ=.12/K14整闭体网Gram6.25e−6，材料8标/采样2R约.0907；同g高阶继续。H=.19的新有限Fourier/C²立方肩接同两帽，两半网Gram.001155/.000288、κ2.930、材料比约.1141；周期角原函数给另一个同输入真实世界，误差明显改善。均未证整域/整管/宏幅，继续增幅与有限C²世界化。
-
-R1360全开带原tol及几何公有run47596211332已成；R1359五档数值run47596297645已成，闭帽/连续核欠。R1354/7e、R1356/a3fb公有证已成。未发表c31/dc64依赖尚未恢复的旧父，R1354不能替代，R1353索引留空。其余责任沿完整H/open保留；已有R1337–R1360的23篇正文已补索引a873462，不重做结论。
-
-全局像差仍需R1211/R795的真实圆弧或螺旋子片覆盖所需相移；有限Fourier近似不能借恒等。原完成⑤必须同g/参数/时间范围全体Gram真加密到1e−11；小泡/固定cutoff底噪或BVP残差不能替代。
+已有R1337–1360的23篇正文已补索引，R1360公有全证完成。未发表c31/dc64的旧父待恢复，R1354只恢复自身7e，R1353留空。其余未知/活父责任保留完整H/open/GAPS。像差需真正圆弧或螺旋片覆盖相移；完成⑤要求同输入全体Gram真精化到1e−11。
 
 ## 发布与恢复
 
-题<200000000B，H<10000B，open<30000B，MD<100000B；新派生数值仅Actions artifacts。源参、独立输入、唯一/活父/未知/末态保留。/tmp可失；offline/137/满盘恢复后补真pull。manual dispatch实403、runs=[]，无变不重试；CLI/push继续。
+题<200000000B，H<10000B，open<30000B，MD<100000B；新派生数值仅Actions artifacts。独立输入、唯一/活父/未知/末态保留。退存原件、复算命令、哈希和消费者见notes/2026-12-06-*-recovery.md及完整旧H：636纯目录及fresh95封套已退，原两ready/capacity已先恢复，canonical数据未动。
 
-退存恢复见notes/2026-12-06-*-recovery.md及旧H。636源目录已从独立669目录和636原源逐字重生；小恢复程序已推b2bcdb4，原35444B清单普通删除85aa9e9，旧引用改不变历史链接。fresh95在新宿主从独立三原件再次逐字重生；先恢复原ready6849B/capacity2525B，保N14意向恢复，再退53801B纯身份封套。数值/末态/活父全保。
-
-四旧packet/两结束log无损gzip保留。02:56已真pull 794bf双README无差异；03:31 CLI仍502，API复通后按根8/17推完整小UTF8。API409后即真试pull --rebase仍502，普通重试已成。03:34新宿主旧目录丢失，public-recovery-0334为新blob:none浅稀疏clone；真pull两号e8e10a7/8c60b0b已记全号。03:48又502，本地未发1246e776已用完整小UTF8分文件补公开，恢复后真pull/rebase并合并重复改动。
+03:34旧工作目录丢失，新public-recovery-0334是blob:none浅稀疏clone；输入从公开源/工件恢复。03:48离线的1246e776已用小UTF8补发，再真pull/rebase合并；全部NFF均实际rebase普通重推，b68eb53成功。root四旧packet/两log曾无损gzip；旧宿主不可用时不冒恢复。manual dispatch的原403不无变重试。

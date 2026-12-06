@@ -41,7 +41,7 @@ jobs:
           import os, zipfile
           ref='58e84798d9deebccd08a8730ee0c3e7e1c1ef11b10f4c0dfc09f98e5519ec686'
           with zipfile.ZipFile(Path(os.environ['RUNNER_TEMP'])/'reference.zip') as z:
-              data,=[d for n in z.namelist() if n.endswith('.json') and sha256(d:=z.read(n)).hexdigest()==ref]
+              data,={d for n in z.namelist() if n.endswith('.json') and sha256(d:=z.read(n)).hexdigest()==ref}
           Path('continuation-inputs/frozen-reference.json').write_bytes(data)
           PY
           python "$TOPIC/199e704e_normal_replay_producer.py" radius "$TOPIC/199e704e_normal_61e_radius.json" results/metric.npz
