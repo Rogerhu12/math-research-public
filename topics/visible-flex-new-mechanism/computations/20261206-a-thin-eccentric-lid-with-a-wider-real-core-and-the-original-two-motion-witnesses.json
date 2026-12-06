@@ -1,0 +1,31 @@
+{
+  "name": "One genuinely new thin eccentric lid, a larger hard cover and the original material witnesses",
+  "source_git_blob": "dbbb85f3b50d56dc34f5a656088782e8f5efcf36",
+  "q": 0.8662,
+  "marked_radius": 0.865766,
+  "r": 0.4997,
+  "R": 0.4999,
+  "H": 2.15,
+  "hole": 1.04,
+  "top_radius": 1.041,
+  "roll": 0.5002,
+  "ramp": 0.0005,
+  "cylinder": 0.002,
+  "eccentricity": 0.05,
+  "smoothing": 0.0002,
+  "diameter_cap": 4.993,
+  "clearance_floor": 0.04,
+  "core_gap_floor": 0.05,
+  "core_radii": [
+    0.865766,
+    0.866166
+  ],
+  "precision": 100,
+  "initial_depths": [
+    3,
+    4
+  ],
+  "initial_core_depth": 5,
+  "maximum_depth": 24,
+  "maximum_evaluations": 500000
+}
