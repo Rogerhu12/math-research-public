@@ -2,6 +2,8 @@
 
 ## 全局剩余缺口（Astra-serre-272e3495-20261206）
 
+- **R1963：原四元数周期的整数长度与变化加性 p 处的具体逆命题。** [R1963](results/R1963-original-quaternionic-period-length-and-additive-prime-converse.md)：同一p≡11mod12、同一H₃p与λ，原带标Hilbert类轨的本原四元数周期P满足2vλ(P)=length_W eα^-1Sha(E₀/H)[p∞]。实际CM切向=f/B_A，全广义Hecke局部化一次性给真值格配对单位；六挠Gauss和付伴随值，CST全部坏因子与√p测度准确相消。故对偶Sha零恰T_p≠0，直接推出E'_p:y²=x³−4p³解析秩一及Sha[p]=0；等价代数条件为p-Selmer一维且原p局部化非零。未证所有p周期为单位。
+
 - **R1962：原 Weber 对偶 Sha 的整数长度与固定椭圆函数判据。** [R1962](results/R1962-original-dual-Sha-integral-length-and-elliptic-function-unit-criterion.md)：同一H₃p、同一λ与原χ^-k槽，真实CM因子的余切格用Tr(x/(Nβ))完整计入相对不同理想；Betti整基给v_p(L/Ω₀)=k/(p+1)−1+length_W eχ^-kSha。全部原复中央值非零、挠与成分p部及p′Shapiro均付。对k1mod3且与p+1互素，真Selmer/Sha槽零恰等于已登记六挠核在m=(p−1)k的整系数为单位；半指标k=(p+3)/2无需预设低扭解析秩。核及最低系数不重登记；未证明全部半指标单位。
 
 - **R1961：同一分歧素数的 Heegner 一点 Selmer 群与实际 CM 切向和。** [R1961](results/R1961-ramified-prime-Heegner-Selmer-line-and-original-CM-tangent.md)：对全部充分大p≡11mod12，E'_p:y²=x³−4p³的L′(1)非零即实际未除类数的Heegner迹生成整个p-Selmer，秩一且Sha[p]=0；同一判别素数p的点有限条件、两固定小水平与两次Euler互反均付。原带标CM轨道的一阶切向和T_p准确检测该真点当地非p倍；T_p≠0直接给解析秩一及R1959对偶槽零。固定母曲线中央值用严格尾级数正性证明。未证明全部T_p非零，主目标开放。
