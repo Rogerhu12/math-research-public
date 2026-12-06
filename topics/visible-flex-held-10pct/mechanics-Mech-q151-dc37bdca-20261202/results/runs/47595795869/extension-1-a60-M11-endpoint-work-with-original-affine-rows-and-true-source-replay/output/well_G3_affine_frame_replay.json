@@ -1,0 +1,50 @@
+{
+  "role": "well",
+  "order": 3,
+  "original_D": "b2ba6e6eab760c7dee4b2dbe083c6c2f77ce74d2ab84f5f118563b3b7d4b067c",
+  "current_D": "b2ba6e6eab760c7dee4b2dbe083c6c2f77ce74d2ab84f5f118563b3b7d4b067c",
+  "original_L": "ad2e10b6a4d354d00cdef7411eddf7383fee132f13b5f3f2954a45c7e3a3f375",
+  "current_L": "ad2e10b6a4d354d00cdef7411eddf7383fee132f13b5f3f2954a45c7e3a3f375",
+  "failed_physical_fields": {},
+  "original_rank": 9,
+  "current_rank": 9,
+  "projector_error": 4.470304239824102e-16,
+  "saved_rows_times_D": 3.7983838296895556e-11,
+  "saved_rows_times_L": 3.241851231905457e-14,
+  "gauge_relative": 0.0,
+  "angular_rows_relative": 0.0,
+  "fixed_chord": 0.16821778205495375,
+  "radial_chord_change": 0.0,
+  "response": {
+    "replay": {
+      "k_N_per_mm": 8.849669539395074e-07,
+      "force_N": 6.22499899065507e-10,
+      "relaxed_radial_force_N": 6.224982397161446e-10,
+      "dr_dh_N_per_mm": 0.0005106750044716669,
+      "projected_inf": 1.2193708504261535e-15,
+      "energy_J": 4.211835155000059e-09
+    },
+    "H_sha256": "2b004b79efeac3c7783c514206fce2b32fee24c5ced685ddc2b66fa739363cee",
+    "radial_tangent_sha256": "cfa5dca859cd662d69dadc2057c5b370a31797dd0f35634394827e4447a9aba4",
+    "wall_tangent_sha256": "f0ba0364fc7254183b998c3dfaeac2e07bb4721c6d16fa4729c55e3302a0fcb7",
+    "original_full_tangent_reassembled": false
+  },
+  "original_state": "9c5097467986f26195f7e5ac2e51d185526327168f1a0c567f9f95571773b138",
+  "source_index": "0ffda177cc26e4146fda6c1cc438bc5260737ccd2e14fff5e0d9e6509356eae7",
+  "six_jet_and_reference_witness": {
+    "x_sha256": "43953d5206851b75ac7e3cf9e00d1157fabf9bef55c9a85d0d9838756ca76686",
+    "reference_actions_relative": 0.0,
+    "six_jet_relative": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "original_grid_raw_equal": true,
+    "changed_native_keys": [],
+    "control_error_mm": 1.7763568394002505e-15,
+    "pose_inf": 1.6488489880150958e-14
+  }
+}

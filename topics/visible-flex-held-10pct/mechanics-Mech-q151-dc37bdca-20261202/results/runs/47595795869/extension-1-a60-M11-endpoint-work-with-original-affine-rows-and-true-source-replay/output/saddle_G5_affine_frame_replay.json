@@ -1,0 +1,56 @@
+{
+  "role": "saddle",
+  "order": 5,
+  "original_D": "871318088d2afb985c370d6938f9d5d5fd4cca87f69e9a521c5c44820c6529ab",
+  "current_D": "b2ba6e6eab760c7dee4b2dbe083c6c2f77ce74d2ab84f5f118563b3b7d4b067c",
+  "original_L": "c6da88a565140db7c4b79c9a85772ad4ff8bb291449b618ed47ca4517c2a6eb4",
+  "current_L": "ad2e10b6a4d354d00cdef7411eddf7383fee132f13b5f3f2954a45c7e3a3f375",
+  "failed_physical_fields": {},
+  "original_rank": 9,
+  "current_rank": 9,
+  "projector_error": 1.0517425393240947e-14,
+  "saved_rows_times_D": 3.874234266731946e-11,
+  "saved_rows_times_L": 3.6193270602780103e-14,
+  "gauge_relative": 1.0556510314405686e-15,
+  "angular_rows_relative": 7.702172233337023e-15,
+  "fixed_chord": 0.16821778205495375,
+  "radial_chord_change": 0.0,
+  "response": {
+    "replay": {
+      "k_N_per_mm": -3.502187784024859e-07,
+      "force_N": 6.110515788158131e-11,
+      "relaxed_radial_force_N": 6.126048116408665e-11,
+      "dr_dh_N_per_mm": 0.000378045355841738,
+      "projected_inf": 1.3121285718738805e-11,
+      "energy_J": 4.773000902595655e-09
+    },
+    "H_sha256": "52065f04c9ba3b7b71e749fba8bbf655bc2b868b7fb92a20940f02d4716ad61d",
+    "radial_tangent_sha256": "af2e0a69b21ce172768f6d41f9badfdcb5cf2aa58676ab770303e30e526e93cb",
+    "wall_tangent_sha256": "e29cfd54de8838656aef05dfa9daa3e09509b17560fe3a19c5c08cc8b1b21841",
+    "original_full_tangent_reassembled": false
+  },
+  "original_state": "6a5f44a2175b84671f6b037b70a91aa0f1618e895f1e757faada0d06c95edfd6",
+  "source_index": "2c162fba6f370917523d063157fcc6748c44ed8b4e57f4d95a84a1b4e1b8df1f",
+  "six_jet_and_reference_witness": {
+    "x_sha256": "4af70b63d1f512bf98679256d165cc2b2402c82a9da27b72924b1867cb0793be",
+    "reference_actions_relative": 5.153254325935338e-16,
+    "six_jet_relative": [
+      1.8858148293679022e-16,
+      2.3344201544891376e-16,
+      3.0874584171058906e-16,
+      2.464460804400432e-16,
+      2.353163308598553e-16,
+      2.868348700583448e-16
+    ],
+    "original_grid_raw_equal": false,
+    "changed_native_keys": [
+      "dqq",
+      "polqq",
+      "y0",
+      "yr",
+      "samples"
+    ],
+    "control_error_mm": 1.7763568394002505e-15,
+    "pose_inf": 1.0885904552896398e-13
+  }
+}
