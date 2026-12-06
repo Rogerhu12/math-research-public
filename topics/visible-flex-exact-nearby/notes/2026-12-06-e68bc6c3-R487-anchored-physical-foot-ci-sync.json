@@ -1,0 +1,16 @@
+[
+  {
+    "time": "2026-12-06T20:55:50.227Z",
+    "head": "969cbae04e70336dd0a040b1b14ca361317763d8",
+    "rootRule": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topicRule": "7e2b93d66ee7dc61b0962cd6f2545dceb01daf12",
+    "run": "47700644878"
+  },
+  {
+    "time": "2026-12-06T20:56:23.747Z",
+    "head": "720e7e01a6a6e1266f037d4c4adca05b3893618a",
+    "rootRule": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topicRule": "7e2b93d66ee7dc61b0962cd6f2545dceb01daf12",
+    "run": "47700644878"
+  }
+]
