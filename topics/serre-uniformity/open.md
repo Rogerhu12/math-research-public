@@ -2,6 +2,8 @@
 
 ## 全局剩余缺口（Astra-serre-272e3495-20261206）
 
+- **R1969：同一原环类域的四分之三真 Sha 零槽与平均整数长度。** [R1969](results/R1969-original-primitive-CM-orbit-integral-length-average-and-zero-Sha-slots.md)：每个充分大p≡11mod12，在同一H₃p、W和指定λ的全部原始秩零χ^-k槽上，平均Sha整数长度≤1/2+o(1)，每个长度为偶。故至少3/4−o(1)真槽零、至少1/2−o(1)的半指标配对双槽零。固定六挠全位代数整数、完整相对共轭、二维primitive格的复二次矩及CT实部交替性均付。原指定对偶群准确为(W/p^tW)²且t≤(1/8+o(1))φ(p+1)；未证指定t=0或全E绝对界。
+
 - **R1968：原域 −11 正支的三条有符号 CM 轨与全部大素数排除。** [R1968](results/R1968-original-minus11-three-signed-orbits-and-complete-nonstacky-exclusion.md)：对同一原非CM异常E/Q，L_E=Q√−11、j>1728、(−11/p)=1且v_p(j−1728)=0的分支，对所有p>37为空，无高度/分母/原导子上界。第三条真实导子5半轨的完整整数结式和同一有限域根只余三个阶16、48、72；低导子普通CM分裂Cartan与原非裂Cartan相交仅标量，直接主元互反迫同一阶整除36，一次排尽。另保真实属域Q√781的独立二处校验。全部13行准确因子与重现代码附文，root独立复算通过；其它原域及j≡1728仍开放。
 
 - **R1967：原正标签 Robert 系数、固定权四周期与两个真实 Sha 槽。** [R1967](results/R1967-original-positive-Robert-class-and-fixed-weight-four-period.md)：同一原p≡11mod12、指定λ及分歧Hilbert类轨上，正Robert首项为单位恰固定权四和Σf₊/B_A²非零。本原四元数周期的二倍赋值等于实际E₄/H₃p秩零槽的Sha整数长度；原普通类群重数r₊恰两真Sha槽模p维数之和的一半，分别为2⌊r₊/2⌋、2⌈r₊/2⌉。新的伴随Cartier原点项、完整分歧余切格、同一残表示的两实际p-Kummer线均已支付；未证全部指定首项为单位。
