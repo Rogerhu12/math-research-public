@@ -33,8 +33,8 @@ jobs:
           import hashlib
           from pathlib import Path
           pairs=[
-              ('topics/visible-flex-new-mechanism/scripts/r940_certify_all_phases_of_rigid_inner_and_fixed_outer_ball_pairs_with_two_quartic_charts.py','1154f9622301ef29c74cd3f883d8cc7deb4d3633'),
-              ('topics/visible-flex-new-mechanism/scripts/r940_verify_the_two_phase_charts_against_exact_direct_rotations_and_a_narrow_negative_gap.py','fae9d7196904285cb9cedfd3394580fd8a44f211')]
+              ('topics/visible-flex-new-mechanism/scripts/r940_certify_all_phases_of_rigid_inner_and_fixed_outer_ball_pairs_with_two_quartic_charts.py','78a74b912812cfce67093fbefe8697d3671f2421'),
+              ('topics/visible-flex-new-mechanism/scripts/r940_verify_the_two_phase_charts_against_exact_direct_rotations_and_a_narrow_negative_gap.py','b74c1152e4ff73be4adc914c7a5c3a6dd0ee2e1b')]
           for name,want in pairs:
               data=Path(name).read_bytes()
               got=hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
@@ -56,3 +56,5 @@ jobs:
           path: phase-kernel-checks/
           if-no-files-found: error
           retention-days: 30
+
+# Include the exact real squared-norm range at an input box crossing the rotation axis.
