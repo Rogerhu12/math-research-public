@@ -1,0 +1,14 @@
+{
+  "name": "read-H010-fixed90-resumed-full-and-fourth-actual-3009-fields",
+  "script": "read_H010_fixed90_resumed_full_and_fourth_controls_at_3009_material_coordinates_4f20805d.py",
+  "args": [
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}",
+    "--request",
+    "parameters/read_H010_fixed90_resumed_full_and_fourth_controls_at_3009_material_coordinates_4f20805d.json",
+    "--request-sha",
+    "b46ab5127d0ca7414420d2edae95acd74c0a7737b745d0db8679afd5d2bb0e84"
+  ]
+}
