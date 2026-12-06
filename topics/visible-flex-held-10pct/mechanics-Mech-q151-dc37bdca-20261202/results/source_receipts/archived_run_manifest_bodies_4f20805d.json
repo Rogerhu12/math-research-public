@@ -7341,6 +7341,14 @@
       "producer_script": "contact_H040_soft_free_actual_4096_source_8192_partial_4f20805d.py"
     },
     {
+      "path": "results/runs/47588027423/extension-1-H020-30-fixed-curve-actual-fields-own-3045-material-space/run.json",
+      "bytes": 65109,
+      "sha256": "78a0ec746083ae283e5cbbe8a9b6424ef7ab8615c5282021b572561b0a042c93",
+      "git_blob": "54860f978080b81a820a88030908865984ee236c",
+      "source_commit": "af3e8c18ef42947800c517cd4e21f3849946e75a",
+      "producer_script": "amplitude_H020_fixed30_from_preserved_fields_in_own_material_space_4f20805d.py"
+    },
+    {
       "path": "results/runs/47588027423/extension-1-ten-actual-first-return-loads-from-registered-fields/run.json",
       "bytes": 2972,
       "sha256": "ae1d913a1c292e1e986898c9bd81de284f3430093169a943d49be0b89f572841",
