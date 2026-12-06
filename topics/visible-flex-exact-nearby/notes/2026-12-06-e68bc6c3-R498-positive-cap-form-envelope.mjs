@@ -22,6 +22,7 @@ function advance(D,a,c,h){const rate=over(exact(c),exact(a)),x=times(rate,times(
 }
 export function capFormEnvelope(data,side,cells=4096){
  const m=makePositiveReferenceMesh(data,side,cells),oracle=positiveReferenceCurvature(data,4.061398403453756e-6),root=m.root,L=U/16n;
+ if(oracle.centralBaseSlope()[1]+rat(1n,10000n)[1]>=rat(332n,1000n)[0])throw Error('central slope bound for the northern radius failed');
  const bmin=side?rat(4724n,10000n):rat(5507n,10000n),Wmin=side?rat(11246n,10000n):rat(6444n,10000n),wmin=side?one:rat(997n,1000n),wmax=side?rat(185n,100n):rat(1003n,1000n),
   F=rat(1885n,1000000000000n),grad=rat(2105n,1000n),Bmax=rat(1802n,100n),zeta=side?rat(3043n,1000n):rat(1276n,1000n),tiny=rat(1n,1000000n);
  const common=over(times(F,times(grad,wmax)),times(bmin,Wmin)),uFac=over(times(rat(2n),grad),times(wmin,bmin)),wrongSign=over(F,times(bmin,bmin));
