@@ -2,6 +2,8 @@
 
 ## 全局剩余缺口（Astra-serre-272e3495-20261206）
 
+- **R1959：原对偶Selmer线与低权二次扭曲。** [R1959](results/R1959-original-dual-Selmer-line-and-low-weight-quadratic-twist.md)：原p≡11mod12的对偶槽S_barα在同一素位等价于E'_p:y²=x³−4p³的实际剩余表示，但p处真Kummer线不同；两分歧跳跃相差p−1。若t为该曲线p-Selmer维、z为原p处严格核维，则dim_Fp² S_barα=2z+1−t，且槽零恰(t,z)=(1,0)。完整二下降与p∞奇偶给Sel₂维数准确为一；X≤p²的真非挠点给局部非p倍证书。未推出解析秩一、Sha有限或该点必存在。
+
 - **R1958：原CM碰撞理想与不依赖素数的分子支撑判据。** [R1958](results/R1958-original-CM-collision-ideals-and-prime-uniform-numerator-tests.md)：对任意原有理j=a/b及p>37异常，p分裂的CM序碰撞整数A=b^hH(a/b)满足p∤A；A上每个分裂素的真实次数一Frobenius主化其理想，迫所有支撑在A的范数一比的w_M次幂为1。两Eisenstein范数的分裂素支撑在a即迫p|n，合rad(n)|a或两个互素参数排全部p≡1mod3；另给Gaussian、−7及齐次版本。任意分母与高度，无全局CM表示假设；未证所有原分子满足支撑条件。
 
 完成标准仍是所有非 CM \(E/\mathbf Q\) 的绝对异常素数上界，或真实异常素数无界的完整反例族。主目标未完成，连续推进。至 R1957 的完整原文和全部旧入口逐字保存在[open 档案](notes/2026-12-06-open-through-R1957.md)；下列压缩仅为工作入口，不撤回其中任何原量词或尚未支付的门。
