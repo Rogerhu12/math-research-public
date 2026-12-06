@@ -1,0 +1,8 @@
+{
+  "source_commit": "a575741e19b7cc7889e14e8cebf4fa1c0979ea2f",
+  "retained_current_manifest": "results/runs/47565662588/extension-1-H010-five-measured-half-fields-original-source-and-material-midpoints/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 28312,
+  "tracked_directory_before_bytes": 198949720,
+  "registry_sha256": "c636a30edf26bbd66b3dda6d0b686b925265d4914ce5926beb373feb55c1ff87"
+}

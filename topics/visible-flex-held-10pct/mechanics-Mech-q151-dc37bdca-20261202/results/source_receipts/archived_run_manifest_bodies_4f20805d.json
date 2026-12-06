@@ -7045,6 +7045,14 @@
       "producer_script": "receive_a60_actual_affine_coupled_fold_trials_and_source_cursors_4f20805d.py"
     },
     {
+      "path": "results/runs/47561527976/extension-1-contact-H040-fixed-free-actual-55-and-next-field-to-first-return/run.json",
+      "bytes": 28312,
+      "sha256": "8bfcb134ce45431ae8737d7fbad688054824b9daee53ffbdf918b2f237227469",
+      "git_blob": "ffdbcd9b9ee9d01fccd85505564a61b4f068b556",
+      "source_commit": "a575741e19b7cc7889e14e8cebf4fa1c0979ea2f",
+      "producer_script": "contact_H040_fixed_free_H080_soft_sync_639_measured_search_first_return_4f20805d.py"
+    },
+    {
       "path": "results/runs/47561527976/extension-1-read-H020-H040-D150-own-73-point-originals-for-fine-controls/run.json",
       "bytes": 5957,
       "sha256": "63787f680a3c474a66b8f4d48d8068b6d49fbe9b5e8f3c28d9a4289a2d0f1159",
