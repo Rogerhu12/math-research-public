@@ -1,0 +1,42 @@
+name: Enclose every upper and lower material chord throughout the full positive-rim phase interval
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-cover-every-true-upper-material-phase-and-the-full-lid-for-both-one-sided-positive-rim-throats.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  wider:
+    strategy:
+      fail-fast: false
+      matrix:
+        cut: [0,1]
+        slab: [0,1,2,3]
+    runs-on: ubuntu-latest
+    timeout-minutes: 24
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: frozen-actual-positive-exit-normal-data-*
+          run-id: 47657411198
+          github-token: ${{ github.token }}
+          path: saved
+      - name: Test both genuine changed lower bodies and both receiving annuli without redeveloping the disk
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/4852ca5f49f4f97d4ced73ef236566e72056a954/topics/visible-flex-new-mechanism/scripts/r940_certify_two_widened_true_lids_and_two_complete_one_sided_receiving_annuli_against_each_entire_positive_exit_disk.py" -o checked.py
+          test "$(git hash-object checked.py)" = "8835515a5270ea0c8b4482bedfb47d972a657507"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/1af921cc280c3fadfffdcc4f23fce100095c94dc/topics/visible-flex-new-mechanism/scripts/r940_enclose_every_continuous_material_phase_at_the_two_positive_exits_by_reflecting_beyond_the_off_axis_conical_throats_and_using_the_whole_lid_support.py" -o verify.py
+          test "$(git hash-object verify.py)" = "8b1fad733585394f7ef9fc129393a056ca2f5453"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy python-flint
+          python -u verify.py saved ${{ matrix.cut }} ${{ matrix.slab }} output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: positive-exit-all-material-phases-${{ matrix.cut }}-${{ matrix.slab }}
+          path: output
+          retention-days: 45
