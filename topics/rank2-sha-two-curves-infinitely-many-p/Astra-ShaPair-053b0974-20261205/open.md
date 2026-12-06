@@ -39,3 +39,8 @@
 ### R102 补充：五个真实旧系数位置与三张固定旧微分之后
 
 真 plus 读数仅用五个旧 Hasse 位置，固定 Honda 三角式及三张旧 differential 的 reduction 已付；共同 h 的剩余项继续研究，不能自由置零。 完整结果见[R102 补充：五个真实旧系数位置与三张固定旧微分](results/R102-supplement-six-old-hasse-coefficients-and-three-fixed-old-differentials.md)。
+
+
+### R102 补充：原 minus 首位的双数字核之后
+
+原 minus 读数已由 exact parent-zero 先消除除 p 障碍，变为相同旧形式上的真 uv 双数字核；两符号实际值的水平非零仍缺。 完整结果见[R102 补充：原 minus 首位的双数字核](results/R102-supplement-the-second-signed-digit-and-the-mixed-two-layer-kernel.md)。

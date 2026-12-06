@@ -739,3 +739,8 @@ root全文读be7ff33c，global最后全文独审通过。逐查YV余模support�
 ### 2026-12-06 03:29:17 UTC — R102 补充：五个真实旧系数位置与三张固定旧微分
 
 根代理读全稿与新增单极 primitive 部分，核 B_p 的 p-integral antiderivative、两 half-period 零阶、单一 p-pole 和 full cyclic orbit 去常数。逐个 i-character 排除额外极点，a=2 的 holomorphic 项在确切 j=3 分支才出现并被 Cartier 杀掉。固定 source 与随 p 坐标的界限明确；近先母R1082链接保留。 终端当前失联，依根README第17条仅用小文本API补交，未把API读当作actual pull。此前已发布：a96f82a25f56ecfa31243b253774bde3779773f0。主目标仍未证明，接续实际原非消失。
+
+
+### 2026-12-06 03:29:22 UTC — R102 补充：原 minus 首位的双数字核
+
+原先 2p a^- 同余须在 modp²，而 actual parent trace 先在特征零消 Σu²，故转为 uv 后可以严格使用单 digit PW。核 p⁴ 的两个 trace/CRT 正号与旧核/derivative 两负号、全部 p³ 标签、Lucas 首项及原 tame invariance。形式多行的信息量与两条实际 old rows 取值分开。 终端当前失联，依根README第17条仅用小文本API补交，未把API读当作actual pull。此前已发布：524bb242156f2dbe44c88b6954e955a25cc7295f。主目标仍未证明，接续实际原非消失。

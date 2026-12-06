@@ -552,3 +552,10 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 已证明的中间结果；完整证明：[R102-supplement-six-old-hasse-coefficients-and-three-fixed-old-differentials.md](results/R102-supplement-six-old-hasse-coefficients-and-three-fixed-old-differentials.md)。
 
 共用 tame 坐标和 dy=ω 下的真 pairing 方程把 mask 所需位置精确缩成 j=1,2,3,p+1,p+2,2p+1；C_abs²J_d=J_d 与 L(E_d,1)=0 使 F_{d,1}=0。全部共同权给完整公式而非任意 test。Honda −p 坐标的固定 char0 Taylor 展开给整有限三角式，整性属于全和。A_p=B_p(x)/(2Y^p) 满足 dA_p=ω、仅在(0,0)有p阶极；完整加法与旧 division functions 把内层 Cartier 降为三张固定 J_{d,a}, a≤2，唯一候选 holomorphic correction 被下一次 Cartier 杀掉。仍保共同 y−A_p=h^p 以及最后一层 Cartier；没有声称跨 p 固定秩 recurrence、原行 determinant 非零或 principal unit。
+
+
+### R102 补充：原 minus 首位的双数字核
+
+已证明的中间结果；完整证明：[R102-supplement-the-second-signed-digit-and-the-mixed-two-layer-kernel.md](results/R102-supplement-the-second-signed-digit-and-the-mixed-two-layer-kernel.md)。
+
+n=2 的真父层 Θ₀=0 使 Σu²Θ₂ 在 char0 精确零，先整除 p 后得 a_d^-≡Σuv·s_d(a/p³) modp；因此原 PW 仅模 p 的输入已足够，无须假定额外比较精度。相同 highweight form 与 tame denominator 给 C_{p⁴}/p⁴ 的第五位，原 [p⁴] dualizing trace 再降到 [t^{p⁶−1}]S_-(q₃^(p)−1)Ξ_d/dt。两行共用 B′=−(2a)⁻¹，完整 Lucas 求和给首项−½ W^{(p−1)(p²−2)}，tame 后只需 j≤3p²+1。这个第二真实检验保同一两原旧形式，不提供实际取值非零。
