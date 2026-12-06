@@ -8659,6 +8659,14 @@
       "git_blob": "0179ef00ba8a10d64a0733ebd629e9d354b99f88",
       "source_commit": "f719ee1d49c9f66b4cbdfd01a086f92e6c7a015b",
       "producer_script": "read_archived_fold_and_contact_results_after_completed_short_readers_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47681907783/extension-1-publish-original-contact-and-fold-numerical-json-members/run.json",
+      "bytes": 5060,
+      "sha256": "bcd41ecd3363b64cf9a2b11fa4c983fd554c3c2e9f63dfd5013b6033e8131202",
+      "git_blob": "2e241e70e0c840b9208a1b5255feebfb86841064",
+      "source_commit": "e5beb346044eec3f8d652c715e50c63552a94d2b",
+      "producer_script": "read_ordinary_contact_and_fold_results_from_three_completed_archives_4f20805d.py"
     }
   ]
 }

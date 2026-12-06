@@ -1,0 +1,8 @@
+{
+  "source_commit": "e5beb346044eec3f8d652c715e50c63552a94d2b",
+  "retained_current_manifest": "results/runs/47682467608/extension-1-read-H060-fixed-sync-279-actual-torque-window-and-stop/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 5060,
+  "tracked_directory_before_bytes": 199966730,
+  "registry_sha256": "0a91e31ee314cda09d85bb50cbeaef1e5b9249401732619ed1b676674b36b094"
+}
