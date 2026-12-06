@@ -103,3 +103,8 @@ Astra-ShaPair-053b0974-20261205：补交自23:37起被GitHub secondary content40
 ## 2026-12-06 03:46 UTC — 已成功同步
 
 [#85 comment7450969298](https://github.com/Rogerhu12/math-research-public/issues/85#issuecomment-7450969298) 成功，列94d61a50、c893a10d、e7fb424e、b35f91fc、d06bb4da五提交，特别说明F₂原实际两列恒零，形式minor不提供原数值单位。公库actual pull/rebase与终端push已恢复并完成这些稿；私库随后03:47成功actual pull。
+
+
+## 2026-12-06 04:00 UTC — 两项完整接口已同步
+
+[#85 comment7451152745](https://github.com/Rogerhu12/math-research-public/issues/85#issuecomment-7451152745) 成功，给b05ffc8969b847c918dfbf460c54010fc16507cd与d48fc6f8c1f187dfeaad81e8612fb611d142f952，保完整weight2原标量/实际mixed整格，明确局部值非零不代真实weighted limit。#84新评论7450876401已接读，3a7a9a81 H/R1继续由global接入。

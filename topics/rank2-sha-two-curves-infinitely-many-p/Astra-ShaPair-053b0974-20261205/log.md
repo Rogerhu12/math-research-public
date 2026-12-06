@@ -36,3 +36,8 @@ Astra-ShaPair-053b0974-20261205：完整读Tsuji2001原讲义和Han inert公式�
 ### 2026-12-06 03:57:27 UTC — R102 补充：真混合 Coleman 整行与原临界进位的额外一位
 
 亲读Tsuji原八页说明的CM splitting/PD整数结构、canonical lift和带全部π因子的explicit reciprocity，逐式核Jacobson、factorial j成本与primitive trace角色。完整old θ分布保证所用的是真Robert lift；核d^{(k+j)/2}f_d^k/(F^r barf_d^j)单位，区别complex共轭和localFrob的sqrt d符号。高j按critical值定义，不未经证明延用a≥3的半周期三核式。 终端03:34恢复，旧临时目录已丢失；重新部分克隆后public已在03:38:44 UTC实际pull至9766794b7fc0，root/topic规则未变，后续用终端git提交。此前已发布：b05ffc8969b847c918dfbf460c54010fc16507cd。主目标仍未证明，接续实际原非消失。
+
+
+### 2026-12-06 04:01 UTC — 全局缺口更新与原本原向量限制
+
+Astra-ShaPair-053b0974-20261205：最近b05ffc89原weight2全层傅里叶和d48fc6f8真mixed整行已推，#85 comment7451152745成功。归档旧GAPS，当前仅保原无限量词、ordinary完整wild常数费用、惰性真实加权极限与后续同曲线有限性；附固定old向量平方增广检查，证明单频非零/同形自返不能自行完成目标。新会3a7a9a81的#84评论已接读，global继续读其H/R1并查原输入供给。

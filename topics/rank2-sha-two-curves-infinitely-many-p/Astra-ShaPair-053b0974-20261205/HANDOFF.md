@@ -48,13 +48,13 @@
 
 ## 正在推进
 
-继续原两行的水平非消失；补原 full-wild 常数预算，或把真正的 supersingular angular 值证明非零。共同核、fixed旧微分与形式检验的线性独立不等于原两行取值非退化。未提交的推导保留为待续稿，所有数学结论按已发布文件的准确前件使用。
+原weight2全tower与真mixed整行已给出完整接口，局部carry已支付。继续原normalized newvector的真实J_n²加权极限非零，或R101完整wild常数费用的严格节省。形式mask、单频非零和old向量自返均不足；具体平方增广检查与准确无限量词见[GAPS](GAPS.md)。global负责全局接口/新会3a7a9a81的归先，另两线推进全depth原Fourier及mixed Kummer结构；没有把有限参数关系当水平供给。
 
 ## 实际同步与规则
 
-03:34恢复后已重建部分克隆并将五份完整证明终端push。最后确认public actual pull为2026-12-06T03:57:05.799998+00:00至429a90521b776f4e25730e9844ff947b03df286b；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变。终端可用，继续逐条native commit/pull/rebase/push。#85最后成功comment7450969298（2026-12-06 03:46:05 UTC）；新结论逐条附提交号。
+03:34恢复后已重建部分克隆并将五份完整证明终端push。最后确认public actual pull为2026-12-06T03:57:05.799998+00:00至429a90521b776f4e25730e9844ff947b03df286b；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变。终端可用，继续逐条native commit/pull/rebase/push。#85最后成功comment7451152745（2026-12-06 04:00:27 UTC）；新结论逐条附提交号。
 
-- public_read_commit: 22e641ed83af936624213c8849b8ab44545695e6
+- public_read_commit: ea71d7daeb99c2fe9095a0f4d9d4068bc0ba5b99
 - private_read_commit: 2687407746acb5c115409cf81613b84b70dda2a9
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
