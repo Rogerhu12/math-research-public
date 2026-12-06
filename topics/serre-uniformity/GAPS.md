@@ -59,6 +59,14 @@ $
 
 [R1989 的真实3分歧 CM 两属周期](results/R1989-original-three-flag-genus-periods-blind-fields-and-fixed-field-index.md)在原低权曲线上给准确局部读数，但自扭使两读数依赖同一个 $\mathbf F_p$ 数；$p=47,R=5$ 两者确实同零，且每个固定 $p$ 有无穷平方自由盲域。另有无穷非挠输入；固定 $R\equiv5\pmod {24}$、同伴中央值非零时，充分大目标素数的全局指数为 $O_{R,\epsilon}(p^{15/16+\epsilon})<p$；这都未证明指定局部读数非零，也未补上述角色桥。
 
+**R1992 对原负标签的新约束。** 对全部 \(p>37,\ p\equiv11\pmod{12}\)，设 \(r_p^3=2\bmod p\)、\(\epsilon_p=(\frac{r_p-1}{p})\)，原负权四形式的真模二 Selmer 维数为 \(1+\epsilon_p\)。\(\epsilon_p=-1\) 是每条模24进程内相对密度一半的明确非零充分条件。真实交替有限配对和高低模八比较还给
+\[
+ L(f_-\chi_{-p},2)=0\Longrightarrow
+ \dim_{\mathbf Q_2}H_f^1(\mathbf Q,V_2(f_-\chi_{-p})(2))=2,\qquad
+ P\in8E_4^{(-p)}(\mathbf Q_2),
+\]
+其中 \(P\) 是真低曲线有理自由部分生成元。因而在同一个 R1912 浅分支，必要析取可加强为 \(v_*(J_{p,1})\ge2\) 或这个二处八可除条件。目前既未排全部八可除素数，也未排正 Robert 分支；这里辅助系数二的局部深度与上文变化 \(p\) 的 \(d\) 不同。详见 [完整 R1992](results/R1992-original-negative-weight-four-two-selmer-half-density-and-local-eight-divisibility.md)。
+
 ## 5. 原节点的整群与有限 Selmer 非零门
 
 R1974 对每个固定的实际 $p,d,M,S$，把全允许导子的共同根化为同一个整 Brandt/Hecke 模的有限判据，并保留二、三部和真 CM 轨。有限逐例判定尚不证明所有节点都被检出。
