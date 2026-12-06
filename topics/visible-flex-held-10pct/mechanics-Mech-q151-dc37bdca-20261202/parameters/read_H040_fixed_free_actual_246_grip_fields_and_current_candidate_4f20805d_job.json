@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-fixed-free-246-actual-held-path-and-stop",
+  "script": "read_H040_fixed_free_actual_246_grip_fields_and_current_candidate_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_fixed_free_actual_246_grip_fields_and_current_candidate_4f20805d.json",
+    "--plan-sha256",
+    "03241961132db2d6b124374e5c19ad70d25cd08415bd36a3291f02ce748ed992",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
