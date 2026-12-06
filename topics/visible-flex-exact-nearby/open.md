@@ -83,6 +83,12 @@ $
 
 [R464](results/R464-a-longer-gripped-negative-shoulder-with-oblique-displacement-above-03434.md) 已把未扰动R460真核接入更长温和负肩至 $w\approx1.88$，同一实际握盘的整像旋转位移 $>.3434$、全盘shape $<4.78$。相对于 $O=(0,0,2.55)$，中心支持 $>.37$、球半径 $<3.35$。其全部32768入口角格和1024特征条的区间证已付。实际旋转宽轴末点Y也给后续片的局部避球门：在低处由入圈沿 $U_z\ge.77$ 的经线到达，或点的 $z\ge1.586$，即可避半径.335球。新第二负段和真正闭中桥必须自己满足此门、完整接缝及全局几何；未因大开盘而宣布完成。
 
+[R466](results/R466-quantitative-full-angular-curvature-data-on-a-regular-positive-polar-disk.md) 给U=.626、kR=.04的一族真实正规正极帽：x_c≤.5时，整个非均值Q的加权Wiener大小A≤.017有收缩球R=.05，并给全部P输出及二次mean误差；两组有理整角输入均已证明为嵌入帽。它们仍是独立边界定义，未证明与真正下口相同。若上帽发展到下物理口后全部P、非均值Q相合，则|mean差|<d/π时quarter-holonomy严格单调自动消mean。新的完整正上帽数值可将总体高压到约5.59，但下口P仍有明确非零残差。
+
+[R468](results/R468-the-gripped-shoulder-excludes-every-matched-positive-polar-cap-from-its-witness-ball.md) 用R464同一已签名入口证明终端Gauss曲线简单单绕及窄轴切平面支持整圈。充分薄真实正转层后，任何全Cauchy匹配的正曲率正规上帽由总Gauss面积<4π必在该平面的内侧，因而避开见证Y的.346球，整上下像保>.343。此结果消去该候选上帽遮球的额外条件；仍没有匹配上帽、闭面直径和reach。
+
+[R470](results/R470-an-all-amplitude-fourfold-directional-curvature-chart-through-an-overhanging-positive-cap.md) 把R371过赤道正帽图严格放到D4空间：额外角旋转2θ，极正则q的边乘子绕6，比较函数至少12次交替；删mean/cos4后的≥8全方向曲率均可全幅实现，完整混合行及两低系数为输出。外边界最大值的有效系数(a′+2)/a>0，付全部延拓。给定真实正转口后，可用单调u和正k(u)选整个正上帽metric、极点尺度由积分自动决定；真实全形接缝和数值几何仍须求得。
+
 ### 该路线最后必须完成的项
 
 1. 求得上述同一实际边界的完整外桥或真实补帽；给无遗漏的非线性存在证明。只配有限矩或有限节点不算。
@@ -103,6 +109,8 @@ R411 已严格排除**原 R395 正 metric 与冻结 p0**这一个组合，不能
 [R452](results/R452-a-positive-holonomy-weight-controls-the-complete-frozen-mean.md) 在整个实际族上建立正holonomy权W：〈W(Cg−C*)〉=0、.382<W<1.720、||W′||<1.041、TV W″<12.53。因此所有非恒定C矩同时归零即可自动消mean；这是全局恒等式，无须假定两C已近。有限两个矩仍不等于全部非恒定矩。
 
 [R455](results/R455-two-negative-true-cosine-moments-on-the-same-high-double-pulse-disk.md) 以原R447完整字节输入的新弱能量观测，真证高端同一盘d1<−5.57e−6且d2<−7.90609e−6。原先首矩信号被点态压力宽度淹没的问题已通过内部势能法解决；run47583359374成功。[R457](results/R457-a-genuine-first-moment-zero-on-a-strip-of-strictly-positive-fourth-moment-defect.md) 已在t=0的闭低条真证d1(0,0)>8.6426e−6、d1(0,1/16)<−1.6439e−6。因此同一实际盘有d1=0且d2>3.9461e−6，而且该条任何首矩零都保d2正。[R458](results/R458-a-genuine-first-moment-zero-on-a-strip-of-strictly-negative-fourth-moment-defect.md) 已完成高条 $t=1,-1/16\le s\le0$：左端 $d_1>.00001231578687$，右端 $d_1<-.00000558008$，整条 $d_2<-3.1445036\cdot10^{-6}$。故该同一真实高条有第一矩零且第四矩负，所有首矩零都保后者。下一步仍须贯穿 $t$ 的整侧面或真实零集连接。两条完整 $s$ 侧的实际射幅与 $t=0,1$ 两横边整段射幅现已付；$s=+1$ 的新短条根及两极交叉通过，根环比较继续。不得用未证明连续的选根拼成路径；两个矩共同零之后仍须全C零。
+
+[R467](results/R467-a-continuum-of-genuine-first-moment-zeros-crosses-a-frequency-band.md) 已对[15/32,1/2]给真正首矩零的横贯连通集；[R469](results/R469-a-wider-genuine-first-moment-continuum-and-a-horizontal-zero-exclusion.md) 将整个真符号矩形扩到[7/16,1/2]，侧号分别为d1>.00025102806572和d1<−.00000795318948455。直接对扩大后的整矩形取多边形零弧的Hausdorff极限，得到跨两频率端的真实紧连通零集，无须连续选根。另t=0,s∈[7/8,1]的全部真帽d1<−.0000533077108582。尚须将真实零连通集接到两端d2异号区或给等价二行边界度；完成两矩后仍须所有高矩。
 
 R415–418 的有限真实开像及保已配头降整个加权尾、R420/421 的真实正 Airy 与跨轴算子都已存在。尚无包含当前完整残差的非线性球、同一几何紧类下的逐 $N$ 零列，或排除坏边界的真实极小化论证。R417 的局部可行方向不能替代这些全局费用。守端三前沿路线使用自身输入；完整负传播、全函数硬端约束和有限边框仍须在一个自洽成员上支付。
 
