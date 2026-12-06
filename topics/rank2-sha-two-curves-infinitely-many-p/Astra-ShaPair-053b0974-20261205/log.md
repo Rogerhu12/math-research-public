@@ -681,3 +681,8 @@ root全文读83bacd8c，global独立全文审查通过。root将fixed algebraic 
 ### 2026-12-06 01:42 UTC — 两条原相对模的真实全纤维和全部原点Smith因子
 
 root全文读远端3597f71d，独核global的char0 analytic orbit、ω⁴分支modp unit及finite Gauss normalization、literature的charp Hasse argument。每个shell含非零restriction，zero cell不丢；有限Noether模support⊂V(Y)才得整Y^b inclusion。原点按α≡a modp^k的Vandermonde只在char0局部取，b-adic闭性给真实monomial E_n；trivial ball累积坐标、非平凡χ的unit rotation和所有missing weights都保留。root微改lowerendpoint措辞避免排除其它分量偶然同指数。没有把pinverted exponent移作p成本。前项quadratic whole-base经API已推f57bc26ffb0d6cca56bfa51da6e162955e97fd3f；执行端恢复后01:38:56 actual public pull到8ecd2cc49f1632b3d02e7f1f2b2892931d67060a，公根/题面未变，API稿完整进入native目录。
+
+
+### 2026-12-06 01:48 UTC — 两条原曲线的实际supersingular正trace
+
+root全文读681940ca并亲读Pollack–Rubin刊版(arXiv math/0509604对应Annals159(2004)447–464) §7的ω_n^+定义与(10)、Theorem7.3、§8 Lemma8.3全证明及8.2中no-finite-submodule调用。ω_1^+=1给first-layer符号−；rank2用usual control迫T²，p-unit二阶系数使TX pseudo-null再由no-finite-submodule杀掉，从full MW injection得Sha=0。固定period模块给统一B；在本位除D²后原A_d(t)A_d(t⁻)整，trace模p是(p−1)Σa_d²。不同体积的real positivity未代替modp供给。原relative-fibre稿native已推ce01958601b3bb7be7445792680fb834a309cb15，两次非FF均即时actual pull/rebase，read be4aff9b4a1e844a5e898f6454fe99ff3e34f31a、规则未变。private自01:38重建并pull的两次ENOSPC均失败，未冒报actual pull成功，正在修复稀疏index再重试。

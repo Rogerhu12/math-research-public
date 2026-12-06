@@ -604,3 +604,8 @@ canonical相位、每个retained Euler、cyclic odd quotient和identity反射已
 ### O101 原相对模的支持已经收至非约化原点
 
 每条原P_d的所有非0特征0纤维和charp generic纤维都full rank；不再将远处纤维未知列为缺项。Y^{b_k}A⊂V_k整包含存在，且pinverted最大Smith指数4k+O_p(1)精确已知；这并不控制闭点(p,Y)的整饱和指数。当前真正要界的是原target的p分母与其原点jets，或通过137处真实Steinberg/axis转移得到完整global近对角表示；辅助s格子尚需付清。
+
+
+## O102：原supersingular正trace的水平非零
+
+需对任有限例外集外的p≡3(mod4)证明新Hp不被p整除，或给更弱但足以保证原signed二阶系数char0非零的准确输入。Hp是两原曲线实际first-layer值的同一正有理数，所有usual局部条件和fixed denominator已经接回；严格正性或有限计算不足。可检查有限Manin符号关系如何控制same-p Fermat-log二阶权，不把fixed-level其他曲线的计算当无穷供给。

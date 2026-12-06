@@ -499,3 +499,8 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 ### R101 补充：原相对Amice模的所有纤维与精确原点Smith因子
 
 完整证明：[relative fibers and elementary divisors](results/R101-supplement-the-geometric-fibers-and-relative-elementary-divisors.md)。逐条原P_d单独令V_k=Σ_{α单位}A_k P_d([α]w)。非torsion base fibre用真正analytic unit轨道和完整annuli证明full rank；非零torsion fibre利用ω⁴ tame整单位分支及真实Gauss sum逐χ full rank。charp的vertical generic fibre用unit dilation趋零和multiplicative Hasse derivatives亦full rank。故整个Spec上A/V_k支持于Y=0，某Y^{b_k}A⊂V_k无需除p。特征0原点的全部Smith因子按χ列出：trivial为Y⁴,Y⁸,…,Y^{4(k+1)}；其余为相容且真实unit moment非零的前k−c+1个weights，WP仅漏固定有限个算术节点。因此最大s_k=4k+O_p(1)，且s_k−4k最终为常数。整b_k和特征0 s_k不能混同，闭点(p,Y)的分母成本仍未获subquadratic界。
+
+
+## R102：两条原曲线在supersingular研究素数的正有理trace
+
+完整证明：[positive supersingular trace](results/R102-a-positive-trace-of-the-original-supersingular-first-layer-values.md)。对充分大p≡3(mod4)，取实际Pollack L_d^+(T)=T²A_d(T)，a_d=A_d(0)。原plus modular symbols的一阶order-p值θ_d(ζ_p)=−L_d^+(ζ_p−1)，于是Hp=Tr((θ137(ζ)θ137(ζ⁻¹)+θ219(ζ)θ219(ζ⁻¹))/((1−ζ)(1−ζ⁻¹))²)≥0，B²Hp∈Z的B固定，且Hp≡−(a137²+a219²) modp。−1 nonsquare使p∤Hp等价至少一a_d为unit；Pollack–Rubin完整usual ground control与no-finite-submodule据此给该原Sha[p∞]=0。正性本身仍允许p|Hp；没有证明无穷p的非零余数。deeper trace的different floor在4/8阶相同，未冒称额外消失阶自动给更多p整除。

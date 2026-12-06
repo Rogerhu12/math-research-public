@@ -471,3 +471,6 @@ R101完整比较已双向闭合：strict saving等价全θ的真实ε=+ Mellin i
 
 
 R101 relative-fibre补充排除了所有非0水平/vertical generic障碍，列出原点char0全部Smith因子。Y^{b_k} integral inclusion不等于b_k=s_k，也不等于H原像的p分母线性；剩余集中闭点整饱和度与特定old截面。
+
+
+R102的positive trace已给p-unit⇒至少一原Sha[p∞]=0，固定B、完整signed主猜想与usual control均付。缺口仍是无限inert p的p∤B²Hp；正数可整除p，trace/different也不免费提高赋值。
