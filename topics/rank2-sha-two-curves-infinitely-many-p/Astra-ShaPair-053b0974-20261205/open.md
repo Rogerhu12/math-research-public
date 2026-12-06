@@ -134,3 +134,7 @@ R148已证明原mixed零曲线的μ4²商是smooth geom integral genus1089，lif
 
 R147第三补篇已付actual单侧ray至固定层的未归一迹，包括两exceptional字符和17可除角群阶时的整格：其原first moment恰$j(H'_Q)\mathcal P f_\Pi$。这个等式识别同一个未知scalar，独立marked比较与跨study-p非零仍待证。
 
+
+
+R148补篇已对actual D及其good73特化证明几何Hom(E1,JacD)=0，完整HW/finite-image阶数筛先1089→4再0；每个固定有限扩张度可排除有限多个残余谱碰撞。不能把此固定proper quotient当原c_p来源，也不能由其无E因子推出最高theta framed jet零。当前保留真实moving marked divisor，改从单角完整norm和局部高阶读取比较。
+

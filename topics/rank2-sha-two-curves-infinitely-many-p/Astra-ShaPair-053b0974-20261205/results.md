@@ -246,3 +246,7 @@ R147 [dyadic and CM tensor supplement](results/R147-second-supplement-the-dyadic
 
 R147 [single-sided fixed-level trace](results/R147-third-supplement-the-single-sided-trace-to-the-fixed-old-level.md) gives the exact unnormalized trace of the actual one-sided ray product. Its first coefficient is the complete original group ring $H'_Q$. The two exceptional ray characters contribute an explicit integral old correction, whose every odd first angular moment vanishes. The Gauss, Euler, dyadic and determinant factors are fully retained; the integral trace also permits $17\mid m$. This identifies the original linear scalar in the fixed-level period, without proving it nonzero.
 
+
+
+R148 [geometric CM-factor exclusion](results/R148-supplement-no-geometric-cm-elliptic-factor-of-the-original-mixed-quotient.md) proves $\operatorname{Hom}_{\overline K}(E_1,\operatorname{Jac}D)=0$, and already proves the same over $\overline{\mathbf F}_{73}$ at the good place $i=27$. The complete1089-square Hasse–Witt matrix and a finite-image cyclotomic-order sieve give successive multiplicity bounds1089→4→0; multiplicities and all possible extension orders are controlled. For each fixed finite extension-degree bound this gives nonzero spectral resultants. It excludes the proper invariant-Jacobian route, not the original framed relative angular reading.
+
