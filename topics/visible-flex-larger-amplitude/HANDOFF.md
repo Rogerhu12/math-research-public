@@ -113,6 +113,10 @@
 - dd75036d42af439f7f4274ae9a4668b00d9e2609
 - 794bf85df9a50f5a8521464c6b0e5f34f6be5713
 
+- e8e10a7073b986af8a296977ae9db8b691a21a5c
+
+- 8c60b0bde60bb3d8690c557f547f685804db5a21
+
 继续每次pull读根/题规则差异并记全号，至少每小时一次；API不算。隔离public-publish普通push，NFF立即pull --rebase循环。mother-publish真pull0e613927b7020b37caca317d80e6a1bd34203e98双README无变；3处旧交接冲突双方全保。
 
 [本轮压缩前完整H](https://github.com/Rogerhu12/math-research-public/blob/88ff6a8b74cdfd5e7f5f4b153fcf6f83e852b280/topics/visible-flex-larger-amplitude/HANDOFF.md)、[open](open.md)及其历史链保留全部旧任务、源参、失败、未知和活父责任；没有注销。[全局GAPS](GAPS-Astra-larger-199e704e-20261206.md)继续维护。
@@ -135,6 +139,6 @@ R1360同R1358/44a输入1ea的全开带连续Gram<8.1e−12及几何已获public 
 
 题<200000000B，H<10000B，open<30000B，MD<100000B；新派生数值仅Actions artifacts。源参、独立输入、唯一/活父/未知/末态保留。/tmp可失；offline/137/满盘恢复后补真pull。manual dispatch实403、runs=[]，无变不重试；CLI/push继续。
 
-退存恢复见notes/2026-12-06-*-recovery.md及旧H。636源目录已从独立669目录和636原源逐字重生；小恢复程序已推b2bcdb4，原35444B清单普通删除85aa9e9，旧引用改不变历史链接。fresh95仅完成审读，须CLI先恢复两原ready/capacity再删除其身份封套；没有动数值/末态/活父。
+退存恢复见notes/2026-12-06-*-recovery.md及旧H。636源目录已从独立669目录和636原源逐字重生；小恢复程序已推b2bcdb4，原35444B清单普通删除85aa9e9，旧引用改不变历史链接。fresh95在新宿主从独立三原件再次逐字重生；先恢复原ready6849B/capacity2525B，保N14意向恢复，再退53801B纯身份封套。数值/末态/活父全保。
 
-四旧packet/两结束log无损gzip保留。02:56已真pull 794bf双README无差异；03:31 CLI仍502，API复通后按根8/17推完整小UTF8。API409后立即真试pull --rebase仍502，未改旧提交，普通重试已成；恢复后补真pull。
+四旧packet/两结束log无损gzip保留。02:56已真pull 794bf双README无差异；03:31 CLI仍502，API复通后按根8/17推完整小UTF8。API409后即真试pull --rebase仍502，普通重试已成。03:34新宿主原工作目录丢失；现public-recovery-0334为新blob:none浅稀疏clone，已真pull，源/输入从公开历史恢复。旧aa15派生态待按原输入实重生，不冒同SHA。
