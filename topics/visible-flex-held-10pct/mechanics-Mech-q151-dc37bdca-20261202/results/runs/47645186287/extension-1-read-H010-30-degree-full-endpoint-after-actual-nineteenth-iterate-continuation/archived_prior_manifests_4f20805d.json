@@ -1,0 +1,8 @@
+{
+  "source_commit": "7955298fdc7b24550382bb99cd0dca86f96ba72c",
+  "retained_current_manifest": "results/runs/47645186287/extension-1-read-H010-30-degree-full-endpoint-after-actual-nineteenth-iterate-continuation/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2663,
+  "tracked_directory_before_bytes": 199629163,
+  "registry_sha256": "83fa22212de3091d0943daa5b23c90a7e85e5f63038715e97a6f641f6d6f93c8"
+}
