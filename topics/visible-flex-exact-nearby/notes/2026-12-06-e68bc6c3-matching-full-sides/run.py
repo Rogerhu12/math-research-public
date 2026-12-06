@@ -7,6 +7,8 @@ import pathlib
 import subprocess
 import sys
 
+from payment import pay
+
 here = pathlib.Path(__file__).resolve().parent
 high = here.parent / "2026-12-06-e68bc6c3-matching-high-strip"
 side, segment = map(int, sys.argv[1:3])
@@ -121,60 +123,11 @@ def one_half(half):
         if "polar" not in result:
             raise ValueError("polar circles: " + " | ".join(failures))
 
-        def root(sg):
-            out = node(high / "side-wide-check.mjs", rows, rg, sg, end, 4096, 40, 32)
-            last = [json.loads(l[4:]) for l in out.splitlines() if l.startswith("row ")][-1]
-            if last[0] != end or last[1] != Y[end] or last[2]["F"] <= 0:
-                raise ValueError("incomplete root collar")
-            return last
-
-        result["rootEnds"] = parallel(root, (-1, 1))
-        cf = tmp / "circles.json"
-        result["overlap"] = last_obj(node(here / "overlap.mjs", trial, rows, ag, extra={"R422_LAST_ROOT_ROW": str(end)}))
-        dump(cf, result["overlap"])
-
-        def scalar(sg):
-            name = tmp / f"scalar-{sg}.json"
-            node(high / "side-wide-scalar.mjs", rows, rg, sg, end, 4096, 40, 32, dest=name)
-            total = last_obj(node(here / "scalar-sum.mjs", name, sg, cf))
-            name.unlink()
-            return total
-
-        result["scalar"] = parallel(scalar, (-1, 1))
-        before_annulus = [int(a["scalarGainLower"]) - int(b) for a, b in zip(result["scalar"], result["overlap"]["required"])]
-        result["preliminaryAreaPrices"] = list(map(str, before_annulus))
-        print("ROOT_AND_POLAR", json.dumps({"side": side, "segment": segment, "half": half, "preliminaryAreaPrices": result["preliminaryAreaPrices"]}), flush=True)
-        if min(before_annulus) <= 0:
-            raise ValueError("root crossing unavailable before annular addition")
-        parts_dir = tmp / "parts"
-        parts_dir.mkdir(exist_ok=True)
-        total = len(W) - 1
-        count = 4
-
-        def part(j):
-            first, stop = total * j // count, total * (j + 1) // count
-            ids = ",".join(map(str, range(first, stop)))
-            leaves = tmp / f"leaves-{j}"
-            node(high / "side-ann-check.mjs", trial, ag, ids, dest=leaves)
-            p = last_obj(node(here / "transfer.mjs", leaves, first, stop, cf))
-            p.update(trial=trial_sha, geometry=result["annularGeometry"], total=total,
-                     leftBoundary=W[0], rightBoundary=W[-1], knots=endpoints)
-            dump(parts_dir / f"part-{j}.json", p)
-            leaves.unlink()
-            return j
-
-        parallel(part, range(count))
-        ann = last_obj(node(here / "join.mjs", parts_dir))
-        if ann["trial"] != trial_sha or ann["geometry"] != result["annularGeometry"]:
-            raise ValueError("annular signature")
-        result["annular"] = ann
-        area = (6 * int(ann["overlapIntegralRhoP"]) + 4) // 5
-        result["physicalArea"] = str(area)
-        net = [q - area for q in before_annulus]
-        result["net"] = list(map(str, net))
-        if min(net) <= 0 or int(rim["signedRimPrice"]) <= 0:
-            raise ValueError("insufficient physical crossing or moment margin")
-        result["trueSignedFirstLower"] = rim["signedRimPrice"]
+        pay(result, node=node, parallel=parallel, last_obj=last_obj, dump=dump, working=tmp,
+            shared=here, environment=env, trial=trial, ann_geo=ag, root_geo=rg, rows=rows,
+            radii=Y, weights=W, requested_end=end, root_script=high / "side-wide-check.mjs",
+            scalar_script=high / "side-wide-scalar.mjs", overlap_script=here / "overlap.mjs",
+            annular_script=high / "side-ann-check.mjs")
     except Exception as exc:
         result["unpaid"] = str(exc)
     print("FINAL_SIDECELL " + json.dumps(result, separators=(",", ":")), flush=True)

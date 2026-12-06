@@ -1,17 +1,72 @@
 [
   {
     "side": -1,
-    "segment": 0,
+    "segment": 16,
     "halves": "0,1"
   },
   {
     "side": 1,
-    "segment": 13,
+    "segment": 16,
     "halves": "0,1"
   },
   {
     "side": -1,
-    "segment": 14,
+    "segment": 12,
+    "halves": "0,1"
+  },
+  {
+    "side": 1,
+    "segment": 12,
+    "halves": "0,1"
+  },
+  {
+    "side": -1,
+    "segment": 17,
+    "halves": "0,1"
+  },
+  {
+    "side": 1,
+    "segment": 17,
+    "halves": "0,1"
+  },
+  {
+    "side": -1,
+    "segment": 11,
+    "halves": "0,1"
+  },
+  {
+    "side": 1,
+    "segment": 11,
+    "halves": "0,1"
+  },
+  {
+    "side": -1,
+    "segment": 18,
+    "halves": "0,1"
+  },
+  {
+    "side": 1,
+    "segment": 18,
+    "halves": "0,1"
+  },
+  {
+    "side": -1,
+    "segment": 10,
+    "halves": "0,1"
+  },
+  {
+    "side": 1,
+    "segment": 10,
+    "halves": "0,1"
+  },
+  {
+    "side": -1,
+    "segment": 19,
+    "halves": "0,1"
+  },
+  {
+    "side": 1,
+    "segment": 19,
     "halves": "0,1"
   }
 ]

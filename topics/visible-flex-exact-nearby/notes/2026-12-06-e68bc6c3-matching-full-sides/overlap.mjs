@@ -3,7 +3,7 @@ import {amended} from "./donor.mjs";
 await amended("side-overlap.mjs","2cce2094bba097e2c3ec70f37b1dad985d87722585d6d8bb7c45a0ef09b1554a",[
  [
   "tags=[\"m\",\"zero\",\"p\"],rr=",
-  "tags=[\"m\",\"zero\",\"p\"],k1=Y.findIndex(y=>y>=Math.max(.04,D.Y[0])),k2=Number(process.env.R422_LAST_ROOT_ROW||Y.length-1),base=k1-k1%10,rr="
+  "tags=[\"m\",\"zero\",\"p\"],k1=Y.findIndex(y=>y>=Math.max(Number(process.env.R422_FIRST_ROOT_RADIUS||.04),D.Y[0])),k2=Number(process.env.R422_LAST_ROOT_ROW||Y.length-1),base=k1-k1%10,rr="
  ],
  [
   "for(let j=240;j<=365;j+=10)",
