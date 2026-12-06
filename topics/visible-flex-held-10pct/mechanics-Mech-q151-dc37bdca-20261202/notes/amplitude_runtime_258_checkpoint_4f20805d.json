@@ -1,0 +1,112 @@
+{
+  "prior": {
+    "ref": "8e2d35e3fb1814416acdf602a126a27b49da126f",
+    "path": "notes/amplitude_runtime_256_checkpoint_4f20805d.json",
+    "sha256": "fa67685a494b15d666e71f965f816ad834e5c1bedeca0273dbda271ade917692"
+  },
+  "utc": "2026-12-06T08:55:28Z",
+  "root_main": "750e74b4e5dbf36703d163022539a9afca8475a7",
+  "capacity_ref": "4f6bfcbad303b1c635d33ea5a33eed0bf5fb6476",
+  "accepted": [
+    {
+      "what": "M9 30 degree thin-side upper flank; finished signed comparison",
+      "source": "d8355e6956ee9beaeb028ef961c3dafabfa1bc92",
+      "path": "results/runs/47628505251/extension-1-read-a30-K81-thin-upper-flank-after-completing-the-second-source/output/actual_a30_K81_continued_thin_upper_flank.json",
+      "bytes": 36091,
+      "sha256": "f3149fe70e6526182bec8aca6c84a04d74a18711aa0c56afdbce1a23d616d68e",
+      "receipt_by_pair": "934be78f734535434535247484f7f8757e9f6ccf"
+    }
+  ],
+  "staged": [
+    [
+      "966190d20bf0165358054fa03de7a3f1a958b1a6",
+      "checkpoint/mech-q151-4f20805d-read-h1-fixed45-source-windows-241",
+      [
+        [
+          "scripts/read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py",
+          14713,
+          "0b1d8fc14e794f436eb3fbc438b4df62397ce77225ed82a322b149d472ce4437"
+        ],
+        [
+          "parameters/read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.json",
+          936,
+          "817b866b20448c979b893d10c3ef06bbeb6dbeb0a6e177bb0d372b108a358d5c"
+        ],
+        [
+          "parameters/read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d_job.json",
+          475,
+          "d72311de94518c8ff13315f62d268b49c09a0bade1d444ad6cab2f08238f51f7"
+        ]
+      ]
+    ],
+    [
+      "679109848e12ac09320e4d4cdff3830ca8ce2023",
+      "checkpoint/mech-q151-4f20805d-h1low30-physical-signed-midpoint4035",
+      [
+        [
+          "scripts/amplitude_H010_low30_nested_field_with_saved_physical_midpoint_border_4f20805d.py",
+          5961,
+          "d9a93a8668b60b649ae59137f2df9fbb6bed72ab91100b9824c2ae5734e7ec8d"
+        ],
+        [
+          "parameters/H010_low30_nested_field_with_saved_physical_midpoint_border_4f20805d.json",
+          5464,
+          "75b5946daf89fd2c1adc55057ae5353131e3223405a4ba4b26f5d1aca4cb7256"
+        ],
+        [
+          "parameters/H010_low30_nested_field_with_saved_physical_midpoint_border_4f20805d_job.json",
+          538,
+          "d5b87ed45900b1a0c148dde6d1ab639f21d96fdddc7fd9fe7e1d674be5b19593"
+        ]
+      ]
+    ],
+    [
+      "b57a660b1b93e3256ac3e1dd4879110ee8aa0400",
+      "checkpoint/mech-q151-4f20805d-read-h1-windows-and-a60-affine-saddle-return",
+      [
+        [
+          "scripts/read_H010_material_windows_and_a60_affine_saddle_archive_stop_4f20805d.py",
+          11315,
+          "226d6843b91257fa1b37433b857f5154bda7694118122aca578b8c12e8ac16c5"
+        ],
+        [
+          "parameters/read_H010_material_windows_and_a60_affine_saddle_archive_stop_4f20805d.json",
+          1926,
+          "d5e011242ac780b7ffb83dc62df465309d292e8bea637366789a74bcdd0dc359"
+        ],
+        [
+          "parameters/read_H010_material_windows_and_a60_affine_saddle_archive_stop_4f20805d_job.json",
+          458,
+          "f47c08e8afd3a7a83a309723fe45023cb0c6c065576f0591087fcec1685039d0"
+        ]
+      ]
+    ],
+    [
+      "dd2268c1e4617986e842b4e51f1fb6cc35e9e544",
+      "checkpoint/mech-q151-4f20805d-h1-fixed30-two-actual-intermediate-material-levels",
+      [
+        [
+          "scripts/amplitude_H010_fixed30_two_actual_intermediate_material_fields_4f20805d.py",
+          13589,
+          "5ebfa0539f586e26e304d596d4bda09506ec393bbcadda1705a66554293c2dc9"
+        ],
+        [
+          "parameters/H010_fixed30_i11_i13_intermediate_joint_material_fields_4f20805d.json",
+          2702,
+          "8973f1e96dfe698d42db5e6749a26643e9fa455a79083343ff9a250c5be56a6b"
+        ],
+        [
+          "parameters/H010_fixed30_i11_i13_intermediate_joint_material_fields_4f20805d_job.json",
+          527,
+          "cf8ca5ae9016df24971750270b6330bee5914200a5fbd8657e9b57e8b7405c9e"
+        ]
+      ]
+    ]
+  ],
+  "operations": {
+    "archive_one_job": "Use final H1and60readCP job; also deploy H1a45readCP script and plan, no separate job. First read the 60-degree M11 saddle unexpected early stop in 1,033,084,705-byte archive, then fixed H1/45 and H1/0 archived material sweeps and corrected fields.",
+    "h1_low4035": "Keep 3975 natural tangent and 3735 actual field. Native raw B/Q vs. six component/three physical chart identities compared. This replaces first merged-field error seen in 255.",
+    "h1_intermediate": "Two independent same-parent fields at i11,i13. Parts 1..3009 of the embedded original x2985 raw G3/G5, never of a relaxed 3045 solution. Compare converged 3009 to the separately measured fine endpoint.",
+    "folds": "Pending original M11 30/60 critical walls, M15 roots and M13 at second wall, H6 three selected windows. Root centrally polls and sends completion. No extra past case initiation."
+  }
+}
