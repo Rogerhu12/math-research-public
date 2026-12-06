@@ -1,5 +1,5 @@
 {
-  "source_git_blob": "1593923b5336661b4b33b6f1314f05ceec09a5ee",
+  "source_git_blob": "8f9ef3cfe65bf0255bab578c3439a62d6cdf3b63",
   "parent": {
     "id": 15989847976,
     "sha256": "e63e4bd0b00362f8cd0e231a720e884543a6f0773030a4fd1f7eac87195fd8d6",
@@ -7,13 +7,9 @@
       "d025-c040-disk-and-jets.npz"
     ]
   },
-  "scope": "Both hard pieces change. Search true nonhorizontal reflection planes and the normal radius, using the full rigid-motion RMS lower bound of eight actual paired labels. The horizontal-plane study is separate; no old static lid or old hole is retained. The first workflow stopped before scientific work because an obsolete top-level compile glob matched no file. The fixed input allows both sides of the cap. The second run completed and saved cut 2 but stopped serializing a NumPy Boolean. Its exact geometry is restored with zero repeated optimization; only lost scalar aggregates are recovered. Cut 3 has not yet run.",
-  "completed_first_cut": {
-    "id": 15993336746,
-    "sha256": "5635f4df882ab10002919cd32fd82d70479e6e4755a0a85201c218a2551928f6",
-    "members": [
-      "actual-tilted-double-cut2.npz",
-      "new-plane-history-cut2.json"
-    ]
-  }
+  "scope": "The earlier tilt scores are withdrawn: mixed NumPy advanced indexing transposed the angular and radial axes of the normals before flattening. Extract the normal column first, retain its exact material pairing, check the known horizontal full-disk baseline at r=.410, then evaluate genuinely nonhorizontal mirrored components with the corrected actual normals. No original radial ODE is repeated.",
+  "withdrawn_runs": [
+    47662711556,
+    47663475065
+  ]
 }
