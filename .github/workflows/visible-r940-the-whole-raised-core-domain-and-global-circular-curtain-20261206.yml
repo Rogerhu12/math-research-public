@@ -1,0 +1,72 @@
+name: Whole raised-core domain and every global outward curtain circle
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261206-run-the-new-whole-core-domain-proof-once.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: visible-r940-whole-raised-core-domain-astra-4fe8b2c7
+  cancel-in-progress: false
+jobs:
+  new-whole-core-domain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      SCRIPT: topics/visible-flex-new-mechanism/scripts/r940_prove_the_whole_raised_core_height_order_and_every_outward_curtain_circle_after_removing_the_secant_diagonal.py
+      DEPENDENCY: topics/visible-flex-new-mechanism/scripts/r940_enclose_every_angle_and_both_complete_normal_fans_of_the_actual_raised_radial_core.py
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261206-the-whole-raised-core-domain-and-every-outward-circular-cylinder.json
+      EXPECTED_CONFIG: e922616a0007ebec7c0333fc315cb830cec8d9de
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_prove_the_whole_raised_core_height_order_and_every_outward_curtain_circle_after_removing_the_secant_diagonal.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_every_angle_and_both_complete_normal_fans_of_the_actual_raised_radial_core.py
+            /topics/visible-flex-new-mechanism/computations/20261206-the-whole-raised-core-domain-and-every-outward-circular-cylinder.json
+      - name: Verify the exact retained input and unchanged rules
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          def blob(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          raw=Path(os.environ['CONFIG']).read_bytes()
+          assert blob(raw)==os.environ['EXPECTED_CONFIG']
+          cfg=json.loads(raw)
+          for key,pin in [('SCRIPT','source_git_blob'),('DEPENDENCY','interval_source_git_blob')]:
+              data=Path(os.environ[key]).read_bytes()
+              assert blob(data)==cfg[pin]
+              compile(data,os.environ[key],'exec')
+              print('ACTUAL_SOURCE_PIN',key,blob(data),flush=True)
+          for path,wanted in [('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topics/visible-flex-new-mechanism/README.md','54ea7190110fd3437ef032ea4d51363d401ac264')]:
+              actual=blob(Path(path).read_bytes())
+              print('ACTUAL_README_PIN',path,actual,flush=True)
+              assert actual==wanted,'Read changed instructions before continuing'
+          PY
+      - name: Prepare directed arithmetic
+        run: |
+          python3 -m venv "$RUNNER_TEMP/whole-raised-core-domain-runtime"
+          "$RUNNER_TEMP/whole-raised-core-domain-runtime/bin/pip" install --only-binary=:all: numpy==2.3.5 python-flint==0.8.0
+      - name: Prove the new two-dimensional domains without repeating old fields or fan intervals
+        run: |
+          "$RUNNER_TEMP/whole-raised-core-domain-runtime/bin/python" "$SCRIPT" --config "$CONFIG" --out actual-whole-raised-core-domain
+      - name: Save all certified and unresolved boxes with exact cover accounting
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: actual-whole-raised-core-domain-and-exterior-circles
+          path: actual-whole-raised-core-domain/
+          if-no-files-found: error
+          retention-days: 30
