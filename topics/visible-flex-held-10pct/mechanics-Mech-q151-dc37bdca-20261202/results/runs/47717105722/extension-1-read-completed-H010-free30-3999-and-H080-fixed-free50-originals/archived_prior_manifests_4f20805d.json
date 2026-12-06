@@ -1,0 +1,8 @@
+{
+  "source_commit": "7caacdd311968064141174596879a94f6befd2c9",
+  "retained_current_manifest": "results/runs/47717105722/extension-1-read-completed-H010-free30-3999-and-H080-fixed-free50-originals/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199724299,
+  "registry_sha256": "477439996c5274f65faf4df2c53d8dc3099da213ed5712064d18a3214d27e917"
+}
