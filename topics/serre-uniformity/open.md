@@ -2,6 +2,8 @@
 
 ## 当前全局门与最新结论
 
+- **R1995：原1728节点的三标记、有理单处WC及同域真秩**：[R1995](results/R1995-original-1728-cubic-marking-rational-WC-and-dihedral-ranks.md)：j=Jy³的真三标记在原1728处仍有两不同锚；先按δ=χKχ−3扭再Cor降Q，Mackey使类在原H=cut12λ本身分裂，非p地方全零。三次反部真3-local四阶型及形式群给高ℓ无挠、2挠≤2、3挠≤27；源i给k≍√p独立Hecke列，高ℓ满Selmer余核/每层重数及二三固定损后rank≫√p log²p/loglog p。三种原约化的必要条件已覆盖，仍无绝对排除。
+
 - **R1994：原零超奇节点及完整平方根规模 Hecke 族**：[R1994](results/R1994-original-zero-supersingular-node-and-square-root-Hecke-family.md)：原j̄=0时p惯性index i|3、厚3圈仍本原，全MW满足e_S^(24i)=1；范数1三阶自同构迫所有n≤c√p短端落同一虚域，k≍√p。真Hecke新列各有共同因子3，除去后整单位三角；高ℓ有限Selmer余核及每层重数放大k倍，3初部再损两层，总原H真rank≫√p log²p/loglog p。与R1991合并覆盖全部j̄≠1728原点的必要条件；没有反向rank界，不称排空。
 
 - **R1993：原 Hecke 节点重数、逐层真秩及同角色中央消失**：[R1993](results/R1993-original-Hecke-node-multiplicity-cyclic-ranks-and-same-character-central-zeros.md)：短端域外格点与真核唯一性给k≫√p/log²p枚整单位独立读数；全高ℓ有限Selmer余核满(Z/ℓ^a)^k，同一原H上的总真秩增量≫√p/loglog p。对每个指定高ℓ本原η，单向量Hecke循环格迫至少k个不同复新系统的同η槽有秩；Nekovář给对应中央值全零。准确根号由原二进数据决定，p1mod4实际全负号，不能把其强制中央零当新矛盾。二、三初部保固定损失；仍缺同域反向秩/非零输入。
