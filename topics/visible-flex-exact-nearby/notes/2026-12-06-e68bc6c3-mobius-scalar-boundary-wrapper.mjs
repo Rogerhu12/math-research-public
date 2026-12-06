@@ -28,7 +28,7 @@ export function makeMobiusScalarBoundary(scalarPolarPort,opts={}){
  function boundary(row,Y,sign,jac=false){
   const input=Array.from({length:p},(_,n)=>{let v=0;for(let j=0;j<e;j++)v+=P[n][j]*Y[j];return v;});
   const o={w:row.w,north:sign<0,pad,volterraSteps:opts.volterraSteps??120};
-  if(jac)o.jacobianHarmonics=opts.jacobianHarmonics??10;
+  if(jac){o.jacobianLowBlock=opts.jacobianLowBlock??8;o.lowPad=opts.lowPad??5;}
   const z=scalarPolarPort(input,o),values=new Float64Array(e),J=jac?Array.from({length:e},()=>new Float64Array(e)):null;
   for(let i=0;i<e;i++)for(let n=0;n<z.pFull.length;n++)values[i]+=U[i][n]*z.pFull[n];
   if(jac){
