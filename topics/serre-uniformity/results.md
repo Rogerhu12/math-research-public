@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1956：原有理j的完整三进表与三整除九层单位**：[R1956](results/R1956-original-three-adic-normalizer-table-and-nine-level-units.md)：全部有理j在3处的非裂正规化子包含给必要充分表：p≡1mod3时排j≡270mod2187，另完整识别p≡7mod12的C₄行；p≡2mod3的正估值均当地可行。原p≡1mod12、整立方3|t时，九核全V上的三指定普通单位生成H₉，三处投射群恒D₂₄，四条幂零三商局部相同；正整支还迫t≡12mod243。无模四、二次域重合或分母全局假设替换，未付A_g[3]一致Selmer界。
+
 - **R1955：原九层Eisenstein域与指定单位Selmer场**：[R1955](results/R1955-original-nine-division-Eisenstein-fields-and-unit-Kummer-extensions.md)：原p≡1mod12、整立方j<1728且k=K₃的全部重合支，无模四限制：从同一H₉给全虚四次域F′与两个K₀=Q(ζ₃)三次域，准确判别式27D、−81D，D=|disc k|。实际三条独立普通单位给H₉，合ζ₃生成H₃的全单位模立方；原九线所需L恰为β单位与两T单位的乘积，三处同一LT三扩张、p处全裂。Minkowski见证界改善为0.790√D，但其素数在H₃全裂；没有一致Selmer上界或绝对p界。
 
 - **R1954：全部惰性素数的原CM均值与指定Sha分量**：[R1954](results/R1954-all-inert-primitive-CM-moments-and-original-sha-component.md)：对全部充分大p≡5mod6，原最高阶角色包的负向中央均值趋π/√3、正向导数均值除log p亦趋π/√3，直接CRT补齐R726漏下的9|(p+1)。保持同一原六层点差、局部向量与有理商，给全包几何非挠及秩一。在p≡11mod12的指定λ位，实际Sha维数为d₊=2⌊r₊/2⌋、d₋=2⌈r₋/2⌉；原v*(J)=1等价于正向Sha槽零且饱和有理点格的原位定位模p非零。后两项仍须证明，复非零不替本原。
