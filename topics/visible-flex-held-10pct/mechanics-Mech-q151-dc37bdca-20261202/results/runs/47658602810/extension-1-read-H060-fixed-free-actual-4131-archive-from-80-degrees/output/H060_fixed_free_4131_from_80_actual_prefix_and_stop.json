@@ -1,0 +1,197 @@
+{
+  "archive": {
+    "run_id": 47632287468,
+    "job_id": 146027390582,
+    "source_commit": "c19402d15808d61214b04e4561312ed516f8e82a",
+    "archive_id": 15990738524,
+    "archive_bytes": 134660299,
+    "archive_sha256": "1119760174425d46fb5f2d9ebce1e002b989a4baa23b097b925db6fa60f94d36",
+    "archive_name": "q151-extension-47632287468-1-contact-H060-fixed-free-from-latest-238-high-order-field-to-first-return"
+  },
+  "original_pointer": {
+    "member": "source_path_progress.json",
+    "bytes": 30041,
+    "sha256": "2d328f67837e1f7db8aca1e7a68e9179d27d8e01ccef44e991790fd8bdb12d3d"
+  },
+  "received_archive": {
+    "member": "original_4131_archive_prefix_and_search.json",
+    "bytes": 24957,
+    "sha256": "2d00c6a47f8c6359b075294138f73384ce4f9d02d0797ff99173a0c2e370258a"
+  },
+  "received_count": {
+    "member": "received_4131_archive_count.json",
+    "bytes": 711,
+    "sha256": "e003b5f291a2b9e12c13f4d4582295690f5e92dcc33a65fb59448d71f9c01338"
+  },
+  "physical_model": "e06f47a5ead3c9c23dd7ffb2bee8abc5a63885ae44e4521177cfdc40d8154d1c",
+  "coordinates": {
+    "shell": 4131,
+    "allowed_shell": 4125,
+    "equatorial_finger_travel": 0,
+    "polar_gauge_rows": 6,
+    "A": "b32a4acd6b219d3a647d20a9765ae493c425ffc8cf010a9284ed00422216d57a",
+    "W": "9ab7786f8475cf408968dbadf3432e6e7adf24bb92350b8be99ab75aeaa45741",
+    "material_rule": "g5t512"
+  },
+  "previously_published_controls": 17,
+  "previous_endpoint": "path_objects/e789c517fdc83d5c17cf3268b8e0439498391525c708e770fba76ac085821996.npz",
+  "accepted_count": 19,
+  "added_count": 2,
+  "newly_received_parts": [
+    {
+      "member": "new_controls_017_to_018.json",
+      "first": 17,
+      "stop": 19,
+      "bytes": 3812,
+      "sha256": "4ce4cd8e1d9250b5598adde485e98b6b88a646adcf732f67c3ca178cd6b0407a"
+    }
+  ],
+  "last_accepted": {
+    "index": 18,
+    "theta_deg": 90.0,
+    "endpoint": "path_objects/9b91d2b032c8ddf6f29b6ab71ffa35b6ebaa67c1e7389d6355195128cd1d4aeb.npz",
+    "source_predecessor": "path_objects/ba6ee216bdd3a94d5f3cd343cc5ae16c4e941f4351be358a74cd88ba1e85af24.npz",
+    "x": "621089ed5e76e8bae596c2b5e761e755f079c672d13bb9f872f64cd035c72e75",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "operator": "0185ed129b368c11de72d82fbaa9c2bf41d29b2d339aca90113c8cd1540e3bc3",
+    "selected": "source_predecessor",
+    "source_step_sha256": "46ec709de77b0fcb5f5824143deab4068520856adca51dfe5f6a7775b629d8bb",
+    "material_gradient": "0614b7af24122800cfe1c204d12351e058429a0a6931e2b66463d7f1fd775f36",
+    "material_member": "path_objects/56b981ce2a575204e7fa8bb26ce0d9b6484e10b43fe15dcd4bdd28f1e83b9eda.npz",
+    "spectrum_classification": "not_assessed_on_this_ordinary_stationary_field",
+    "amplitude_ratio": 0.9664426566736527,
+    "projected_inf": 1.537970852661687e-07,
+    "membrane_J": 0.0058931571194570775,
+    "bending_J": 0.15211344564650547,
+    "contact_J": 0.00016543048145811775,
+    "total_potential_J": 0.15817203324742068,
+    "C_mm": -8.676027327885638,
+    "S_mm": -2.4929959027805877e-08,
+    "min_area_ratio": 0.9984658498913238,
+    "source_quadrature_peaks": {
+      "exterior_max": 0.0095649614995914,
+      "exterior_min": -0.01074151909126127,
+      "interior_max": 0.012837391693253476,
+      "interior_min": -0.008396234576528994,
+      "middle_max": 0.002265474934566266,
+      "middle_min": -0.001710188734888859
+    },
+    "observed": {
+      "finger_N": [
+        8.38328873454735,
+        8.383288734512341
+      ],
+      "finger_area_mm2": [
+        2.2461349921783653,
+        2.246134992178365
+      ],
+      "upper_drive_torque_Nm": 4.956863906002696e-10,
+      "lower_drive_torque_Nm": 0.0,
+      "drive_torque_Nm": 4.956863906002696e-10
+    }
+  },
+  "interval_extrema": {
+    "finger1_N": {
+      "index": 17,
+      "theta_deg": 85.0,
+      "signed": 8.385308942230665,
+      "endpoint": "path_objects/ba6ee216bdd3a94d5f3cd343cc5ae16c4e941f4351be358a74cd88ba1e85af24.npz"
+    },
+    "finger2_N": {
+      "index": 17,
+      "theta_deg": 85.0,
+      "signed": 8.385308947783919,
+      "endpoint": "path_objects/ba6ee216bdd3a94d5f3cd343cc5ae16c4e941f4351be358a74cd88ba1e85af24.npz"
+    },
+    "upper_Nm": {
+      "index": 12,
+      "theta_deg": 59.99999999999999,
+      "signed": 0.21095515441021864,
+      "endpoint": "path_objects/4c5639b4c7ecef73aab64302b5c36b9f37d0dfe704dc6004a61a33791a292bf0.npz"
+    },
+    "lower_Nm": {
+      "index": 0,
+      "theta_deg": 0.0,
+      "signed": 0.0,
+      "endpoint": "path_objects/1e687acf29606b0537e39482cf100d7e614fe2cb28144c5d51f24a2dfc129f41.npz"
+    },
+    "total_Nm": {
+      "index": 12,
+      "theta_deg": 59.99999999999999,
+      "signed": 0.21095515441021864,
+      "endpoint": "path_objects/4c5639b4c7ecef73aab64302b5c36b9f37d0dfe704dc6004a61a33791a292bf0.npz"
+    },
+    "middle_abs": {
+      "index": 15,
+      "theta_deg": 75.0,
+      "signed": 0.002426783140929941,
+      "endpoint": "path_objects/3912732afa36407dfccfa8197737274f076075ceb3c4c09f664c980699479ac5.npz"
+    },
+    "exterior_abs": {
+      "index": 17,
+      "theta_deg": 85.0,
+      "signed": 0.010909172586970061,
+      "endpoint": "path_objects/ba6ee216bdd3a94d5f3cd343cc5ae16c4e941f4351be358a74cd88ba1e85af24.npz"
+    },
+    "interior_abs": {
+      "index": 18,
+      "theta_deg": 90.0,
+      "signed": 0.012837391693253476,
+      "endpoint": "path_objects/9b91d2b032c8ddf6f29b6ab71ffa35b6ebaa67c1e7389d6355195128cd1d4aeb.npz"
+    },
+    "minimum_amplitude_ratio": {
+      "index": 18,
+      "theta_deg": 90.0,
+      "value": 0.9664426566736527,
+      "endpoint": "path_objects/9b91d2b032c8ddf6f29b6ab71ffa35b6ebaa67c1e7389d6355195128cd1d4aeb.npz"
+    }
+  },
+  "next_candidates": {
+    "19/source_predecessor": {
+      "completed": false,
+      "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "index": 19,
+      "name": "source_predecessor",
+      "operator_identity": "84f9321ad461407c046718fec7bc7f21abf531eb1d8dae5374390ac7befd6499",
+      "rule": "g5t512",
+      "seed_d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "seed_x": "621089ed5e76e8bae596c2b5e761e755f079c672d13bb9f872f64cd035c72e75",
+      "state": "76b8a4ef8142c52ee7978b696fbfd91f0d2513db84000f82d0250bed7f0dc687.npz",
+      "x_sha256": "a101c4333dd929181ac01bdfc1560c922ac0967f62add10f9e80f81c507e422b",
+      "actual_material": {
+        "member": "path_objects/d4e7c5915e936a65c762df875124e607f8b4ca54c1df3e71ce0632beb0c3b2f5.npz",
+        "gradient_sha256": "7925886afeecd4c92d378ee6d644fb44400f0bcd784def412c5b5493a2906726"
+      }
+    }
+  },
+  "existing_search": {
+    "previous_material_H/last_shell_H.json": {
+      "member": "previous_material_H/last_shell_H.json",
+      "bytes": 11974,
+      "sha256": "7ab3615a0676a7ea95b24c7b454b917d162d4ad5c52460c3e9ed77455e236e0c"
+    },
+    "previous_material_H/selected_endpoint.json": {
+      "member": "previous_material_H/selected_endpoint.json",
+      "bytes": 527,
+      "sha256": "6e2d85a85a80979bccf9b6eedb079ffda0604004a648d527e38331e6cb9ad42b"
+    }
+  },
+  "original_stops": {
+    "failure_small.json": {
+      "member": {
+        "member": "failure_small.json",
+        "bytes": 2666,
+        "sha256": "a23b0a98b030fb7920f622ed80d0230dbf75d84041fc642eb9f5de890d006e99",
+        "type": "TimeoutError",
+        "error": null
+      },
+      "diagnostic": {
+        "type": "TimeoutError",
+        "message": "Latest actual source node and accepted iterates are retained"
+      }
+    }
+  },
+  "first_return_reached": false,
+  "new_equilibria": 0,
+  "new_source_integrations": 0
+}
