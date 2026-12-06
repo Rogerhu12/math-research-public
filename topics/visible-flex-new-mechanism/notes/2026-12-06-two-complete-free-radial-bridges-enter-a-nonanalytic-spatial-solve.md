@@ -28,3 +28,7 @@ Source and exact configuration hashes, original-run provenance and the unique tr
 ## Closed-body update, 2026-12-06 04:35 UTC
 
 [The interior-ball convex-hull theorem](../results/R940-interior-rolling-balls-exclude-the-distant-lower-support-point-from-every-thick-closed-completion.md) now excludes the old distant P-extension from any complete body with the required reach/diameter ratio. The numerical bridge input never uses that extension: it specifies only the two true hard circles, minimal rims, and their pose. Run 47608037655 therefore continues for the changed static shell with that distant extension removed. It does not certify the already excluded closed candidate. Global interior/exterior balls and the complete initial diameter remain actual constraints on the new input.
+
+## 05:28实际状态更正
+
+原47608037655已于04:33执行并在差分门失败，0优化步；后来的退休触发不是取消成功。保留六jet的47610116398分块证明：原差分跨了曲率hinge，缩至活动集不变的2e−8后Gram/κ均与Jac一致。全部实际值、源/配置/工件见[完整诊断](2026-12-06-the-retained-bridge-jacobian-passes-after-resolving-the-curvature-hinge-crossing.md)。去P后的原m6两种法向也已被闭内外球门排除，不继续这个物理输入。下一桥改为已通过新硬门的整Enneper上盘到真实竖直球腰。
