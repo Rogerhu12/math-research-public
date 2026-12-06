@@ -1,0 +1,189 @@
+{
+  "earlier_bounds": [
+    "results/source_receipts/sixteen_grip_load_bounds_after_four_replayed_chronological_prefixes_4f20805d.json",
+    "6e5736c8dbf7b5b15ddf161f4d1f3090f67533265dfb6c0a6192db92071cc6ae"
+  ],
+  "latest_primary_loop": [
+    "results/contact_H060_fixed_free_215_measured_first_return_through65_4f20805d.json",
+    "67ca571e25e76faee661211d4de9f15e9310f8d6895fcc4c15565d0befb9dde6"
+  ],
+  "download_source_sha256": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+  "cases": [
+    {
+      "label": "H080_soft_free",
+      "case": [
+        0.8,
+        "compliant",
+        "free_yaw"
+      ],
+      "registration": [
+        "parameters/contact_H080_soft_free_205_actual_first_return_4f20805d.json",
+        "e384fdd3e24d2ba1b7d722d05e642e122f74a6e16893218c003e5e83382ae403"
+      ],
+      "accepted_count": 16
+    },
+    {
+      "label": "H080_fixed_sync",
+      "case": [
+        0.8,
+        "fixed",
+        "synchronous"
+      ],
+      "registration": [
+        "parameters/contact_H080_fixed_sync_208_actual_first_return_4f20805d.json",
+        "143c3b54ea645e60bec2a46926d943128ee4954ea5c58044c885ac57e3a1f171"
+      ],
+      "accepted_count": 16
+    },
+    {
+      "label": "H020_soft_free",
+      "case": [
+        0.2,
+        "compliant",
+        "free_yaw"
+      ],
+      "registration": [
+        "parameters/contact_H020_soft_free_208_actual_first_return_4f20805d.json",
+        "4f95405059d6805ddee326b1afbb5c500ccf7bd8a5992188cb2bd0db8209527f"
+      ],
+      "accepted_count": 10
+    },
+    {
+      "label": "H020_fixed_free",
+      "case": [
+        0.2,
+        "fixed",
+        "free_yaw"
+      ],
+      "registration": [
+        "parameters/contact_H020_fixed_free_208_actual_first_return_4f20805d.json",
+        "c13af7624d829e09bac45c2389b59fa0f3298fafae7c1142bf66b9f597ffe195"
+      ],
+      "accepted_count": 9
+    },
+    {
+      "label": "H040_soft_free",
+      "case": [
+        0.4,
+        "compliant",
+        "free_yaw"
+      ],
+      "registration": [
+        "parameters/contact_H040_soft_free_209_actual_first_return_4f20805d.json",
+        "0b3428cb6c8ee234f0b46d1b93b7142cbbc93e897b5decc766ad483a568a00eb"
+      ],
+      "accepted_count": 13
+    },
+    {
+      "label": "H020_fixed_sync",
+      "case": [
+        0.2,
+        "fixed",
+        "synchronous"
+      ],
+      "registration": [
+        "parameters/contact_H020_fixed_sync_209_actual_first_return_4f20805d.json",
+        "970a851db6d8de3a9ec311f1e6796b1d724d6410d5612f3b7f67ad6493736143"
+      ],
+      "accepted_count": 8
+    },
+    {
+      "label": "H040_fixed_sync",
+      "case": [
+        0.4,
+        "fixed",
+        "synchronous"
+      ],
+      "registration": [
+        "parameters/contact_H040_fixed_sync_210_actual_first_return_4f20805d.json",
+        "a15cee50722a971def878fc5b1d5e7a99fda996006b86514303f6909837a280f"
+      ],
+      "accepted_count": 11
+    },
+    {
+      "label": "H040_soft_sync",
+      "case": [
+        0.4,
+        "compliant",
+        "synchronous"
+      ],
+      "registration": [
+        "parameters/contact_H040_soft_sync_211_actual_first_return_4f20805d.json",
+        "8de40370f3ecec6f2144895257b9dd2e9d99dfb3d6ea235cfba81297514aa9a1"
+      ],
+      "accepted_count": 13
+    },
+    {
+      "label": "H060_fixed_sync",
+      "case": [
+        0.6,
+        "fixed",
+        "synchronous"
+      ],
+      "registration": [
+        "parameters/contact_H060_fixed_sync_211_actual_first_return_4f20805d.json",
+        "fb9a7973cde85c6fc8d90c66e6fd666acbb4af68dc79bd98cc79169ec9c8fa08"
+      ],
+      "accepted_count": 14
+    },
+    {
+      "label": "H060_soft_free",
+      "case": [
+        0.6,
+        "compliant",
+        "free_yaw"
+      ],
+      "registration": [
+        "parameters/contact_H060_soft_free_211_actual_first_return_4f20805d.json",
+        "fdff703ba512d6c8810f6a334c5da84bb6f55e207b7915d21898a4a7b0851ef2"
+      ],
+      "accepted_count": 16
+    }
+  ],
+  "previous_read_attempt": {
+    "source_commit": "ac3e4b463056e566170bf967a5deaec2b17ed9b3",
+    "run_id": 47584571911,
+    "job_id": 145876525783,
+    "job_name": "ten-actual-first-return-load-extensions-151-to-200",
+    "script": "read_ten_actual_grip_prefixes_from_151_to_200_4f20805d.py",
+    "script_sha256": "0bf2e7f792cd33dc747ca898bcd848ddb82c54927af67f5bea0304a546149884",
+    "plan": "parameters/read_ten_actual_grip_prefixes_from_151_to_200_4f20805d.json",
+    "plan_sha256": "10e9bc7f65390889c85bcc34293c888964bbf590f544444966023bc00c854923",
+    "publication": "0c07d6f7d9f1f7549741bd6962617832d204cbb9",
+    "manifest": "results/runs/47584571911/extension-1-ten-actual-first-return-load-extensions-151-to-200/run.json",
+    "manifest_bytes": 1581,
+    "manifest_sha256": "4dfb0955a253279ffff8de29df8560d1c10c15226d75ddbaeec95124ddf6c9ca",
+    "archive_id": 15961010666,
+    "archive_bytes": 1065,
+    "archive_sha256": "83cad5ba49ab98124c598f91cfa2eaa177bd59d7e2f03678d64b24d536887c28",
+    "solver_step": "failure",
+    "output_members": {
+      "W1_native_material_capture/capture.json": {
+        "bytes": 1756,
+        "sha256": "7577bfbea2a504e2103218792fbe31b5dc791b78c5a4331fb12396c1a0f0d66c"
+      }
+    },
+    "failure_stage": "accepted() gradient ownership check, line 76 of the original reader",
+    "actual_failure": "ValueError: Different high-rule material gradient",
+    "failure_trace": {
+      "log_bytes": 68940,
+      "log_sha256": "36caae24360b7100ee16d74ee99a1ce2bcad268f6b009fd864e8c15dce54fccd",
+      "trace_bytes": 1999,
+      "trace_sha256": "c4929f05e9868f4880fd91942bc2a6aa840158b02adce615ac2847746473d9d1",
+      "trace": "2026-12-06T00:06:26.1099214Z Traceback (most recent call last):\n2026-12-06T00:06:26.1106284Z   File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/read_ten_actual_grip_prefixes_from_151_to_200_4f20805d.py\", line 157, in <module>\n2026-12-06T00:06:26.1107558Z     main(ap.parse_args())\n2026-12-06T00:06:26.1108746Z   File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/read_ten_actual_grip_prefixes_from_151_to_200_4f20805d.py\", line 141, in main\n2026-12-06T00:06:26.1110504Z     outputs.append(inspect(a,item,base[key]))\n2026-12-06T00:06:26.1110890Z                    ^^^^^^^^^^^^^^^^^^^^^^^^^\n2026-12-06T00:06:26.1112084Z   File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/read_ten_actual_grip_prefixes_from_151_to_200_4f20805d.py\", line 108, in inspect\n2026-12-06T00:06:26.1113347Z     rows.append(accepted(z,h,i,rows[-1] if i else None,owner))\n2026-12-06T00:06:26.1113779Z                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n2026-12-06T00:06:26.1114952Z   File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/read_ten_actual_grip_prefixes_from_151_to_200_4f20805d.py\", line 76, in accepted\n2026-12-06T00:06:26.1116094Z     require(g.shape == (639,) and np.isfinite(g).all() and m['owner'] == owner and m['x'] == trial['x_sha256']\n2026-12-06T00:06:26.1116968Z   File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/read_ten_actual_grip_prefixes_from_151_to_200_4f20805d.py\", line 20, in require\n2026-12-06T00:06:26.1117679Z     raise ValueError(reason)\n2026-12-06T00:06:26.1117923Z ValueError: Different high-rule material gradient",
+      "first_original_archive_id": 15947108355,
+      "first_original_archive_sha256": "b024739722d0f278ca20af89329ea7eefc2c47f74ab1154b7ff46eedef569730",
+      "first_original_pointer_sha256": "f2e56796265282f136054c47ca133d127eaba2c590d31b5bfd83366a95c99948",
+      "published_parent": {
+        "publication": "77d3774ca75913646f558b2432b3ed652bde93cd",
+        "member": "results/runs/47556082584/extension-1-contact-H080-soft-free-original-205-prefix-to-first-return/output/actual_original_chronological_prefix_from_archive.json",
+        "bytes": 34456,
+        "sha256": "0b74409f560cd21ad8239fbc7c0912365aae33b31d53d5724d42151cc798a189"
+      },
+      "registered_model_number_spellings": "[96, 3072, 128, 1]",
+      "registered_model_hash": "647f2cfb66f0f6fc94c5893359758cef2f6f9fc3b4e54338816504371f6512c8",
+      "producer_model_number_spellings": "[96, 3072, 128.0, 1.0]",
+      "original_gradient_owner": "7a3b54b8c633a4363e5d3b7e92df96dfe6a61abd56d93065eda792971df012f2"
+    }
+  }
+}
