@@ -1,0 +1,50 @@
+{
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "clock": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+  "parameter": "x=3theta",
+  "maxAbsC": 2.3949e-8,
+  "radial": 2950,
+  "angular": 256,
+  "timeRange": [
+    4.6712257480924935,
+    6.230928312101508
+  ],
+  "integralAbsDxOverQ": 0.9175891979881484,
+  "integralAbsDxxOverQ2": 24.97460774688207,
+  "supAbsLogQxOverQ": 12.669033130883339,
+  "derivativeTransfer": {
+    "angle": "x=3theta, phi density has full period 2pi",
+    "parameterAbsUpper": 2.3949e-8,
+    "northToNorthCurvatureParameter": {
+      "x1": [
+        0.824920093905859,
+        1.2398731578168503
+      ],
+      "x2Abs": 0.33374467064676344,
+      "x3Abs": 0.6373677957773688
+    },
+    "southCurvatureParameterToNorthX": {
+      "x1": [
+        0.6146947427482664,
+        1.379252049629285
+      ],
+      "x2Abs": 2.3155748562664966,
+      "x3Abs": 121.91819153454745,
+      "absLogX1Phi": 1.678862726278983,
+      "absLogX1PhiPhi": 85.57584471248535,
+      "prefixAbsLogX1Phi": 20.424989053203976
+    },
+    "southXToSouthCurvatureParameter": {
+      "phi1": [
+        0.7004035931127602,
+        2.2034932843725312
+      ],
+      "phi2Abs": 2.249090277701162,
+      "phi3Abs": 20.90029811869778
+    },
+    "originalMaterialFootDerivative": [
+      0.4305344535177917,
+      3.0391722968315023
+    ]
+  }
+}
