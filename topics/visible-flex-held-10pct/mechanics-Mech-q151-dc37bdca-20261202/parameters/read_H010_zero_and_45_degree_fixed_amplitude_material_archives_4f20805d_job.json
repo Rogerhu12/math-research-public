@@ -1,0 +1,14 @@
+{
+  "name": "read-H010-fixed-zero-and-45-degree-material-archive-responses",
+  "script": "read_H010_zero_and_45_degree_fixed_amplitude_material_archives_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/read_H010_zero_and_45_degree_fixed_amplitude_material_archives_4f20805d.json",
+    "--request-sha",
+    "a03dec95a313d6190b9bfa2359fe5c53b030dbe548aa84f2a7119d0c995238c3"
+  ]
+}
