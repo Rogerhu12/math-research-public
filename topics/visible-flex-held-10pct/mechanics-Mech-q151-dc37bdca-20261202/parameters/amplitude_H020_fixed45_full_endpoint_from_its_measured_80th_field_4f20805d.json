@@ -1,0 +1,59 @@
+{
+  "degree": 45,
+  "priority": [
+    0
+  ],
+  "physical_archive": {
+    "run_id": 47606232291,
+    "job_id": 145949295414,
+    "source_commit": "5d122a26835776d5b2b946e8cf2bcd0ab100d497",
+    "archive_id": 15987891755,
+    "archive_name": "q151-extension-47606232291-1-H020-a45-original-peak-and-endpoint-material-comparisons",
+    "archive_bytes": 217205040,
+    "archive_sha256": "44597a2b3a6d9a8d444e79e8981e6ec691c5fc329df3454864c937e291aadc5b"
+  },
+  "control_index": {
+    "path": "results/runs/47651965168/extension-1-read-H020-45-original-source-rows-and-saved-full-amplitude-step80/output/actual_selected_fixed_amplitude_sources_and_responses.json",
+    "ref": "772dc84eebadaa2c51bf90edc491730e7e3d91b7",
+    "bytes": 14316,
+    "sha256": "c3f8daec8870f5bab2b14144aac69a6bb60f6a8698b67f86a75ee38528349b38"
+  },
+  "original_actions": 3,
+  "maximum_actions": 24,
+  "curve_contract": "71870de745ad5e38f2bdd8d11149b8de00e340dd92e93c26b38bcda4fae2700d",
+  "own_material_plan": [
+    "parameters/H020_remaining_fixed_half_fields_shared_midpoint_sources_4f20805d.json",
+    "8b0801e4902bbc8bf16fb70608d346f67c1d75a660f37194f9872f16d438943f"
+  ],
+  "natural_reference": "f5bb2c17ca2ebbfe74537ec76cadedf75c86baa5a29f4935104dd84ca4642440",
+  "midpoint_transform": "e8334e2d251ff6fde08fa919641a799883db139454abb410b63d7123dbdfda9a",
+  "original_x": "6bd553d1c2ae427a11faa906a0288f083ca060cba78107164947186263b39a09",
+  "current_x": "4fb0024092af33432de77be18cd47d595f92ace36202724a79c70484360578ba",
+  "current_g": "a6f80c8a37630a151b1a09132c20bade22f269da2ff416d8324b755abd47e67f",
+  "current_npz_sha256": "90fa9cb10677a900d149e5dc469b7f0f494924dd0917ebdcd93b14bdfc498116",
+  "progress_sha256": "13995bc6509cd56871164291c2b54e0a83d23cc2323447f06d2f7238b2b93556",
+  "initial_gradient": {
+    "G3": "a04be9b24b467703396dec1d213bff2a9b126815017684a56981c30d585ffed7",
+    "G5": "29d4a1dfc59f2c9e2418b0244afc55bafdb813f66a83c1c5243d298a6844d2a8"
+  },
+  "operators": {
+    "scripts/amplitude_H010_H020_selected_original_controls_in_own_material_space_4f20805d.py": "e3ed332bca51eb7ab0c3f4eced3cdc2956f33160825fd0246865eb9f0a191868",
+    "scripts/amplitude_H020_fixed30_preserved_curve_fields_4f20805d.py": "c4f2982416efd0cad046e56505cd448a53a7f375c59c5e4155f052efdf70759f",
+    "scripts/amplitude_half_fields_shared_material_midpoint_sources_4f20805d.py": "7d104adca6617f23bc204f9b18d272bfc4a2ca439d48f3b5ce1c7ac0c3afd483",
+    "scripts/amplitude_H010_own_saved_material_border_4f20805d.py": "bef9c3898c6a5b69f36a30498835f4d9a8f13e49c452d20398ace8ed33b20014",
+    "scripts/amplitude_H010_H020_registered_wall_shared_material_sources_4f20805d.py": "96860b700812c99a40cd2c0199cb0025667cc30e34d322fa2a59a2e6cfc22f72",
+    "scripts/amplitude_H010_H020_registered_nonzero_curves_from_preserved_fields_4f20805d.py": "440c423fbd25ab60012630f81cf94c58613cd58285f1e036fe96ac6b0bf91938",
+    "scripts/amplitude_actual_source_short_krylov_search_4f20805d.py": "16750f91b382b8fdcd244b91505131a24d020ffe1f1fb4be4bf0042403313995",
+    "scripts/amplitude_H010_fixed30_full_endpoint_from_actual_iteration_19_4f20805d.py": "b450de87195ab9246466f71022724973aaa8aab448288ce40d908de6478a4176",
+    "scripts/read_H010_fixed45_iteration80_with_original_natural_blocks_and_physical_rows_4f20805d.py": "53781acd6a0d3aadd9209cbd0de624e1e422584449ff72c3055c73eb480c55c0",
+    "scripts/amplitude_H010_fixed_peak_fields_from_measured_gradients_with_longer_krylov_search_4f20805d.py": "33b4af0c5a3c8f06e6793892ed0ddea9296d7c0d6a5467a9e52f8357dcc30ffc",
+    "scripts/amplitude_H020_fixed60_full_endpoint_from_its_measured_80th_field_4f20805d.py": "1738516e258fd4f1f1c6cbcff7a2403572bb984b9eaa2a560efb01c4b98223e4",
+    "scripts/amplitude_H020_fixed45_full_endpoint_from_its_measured_80th_field_4f20805d.py": "87e568956906e378bcfc81da2dbbc29b128f5d616327b91c5784478bc888ec4a"
+  },
+  "measured_searches": {
+    "path": "results/runs/47647018622/extension-1-read-H020-60-actual-zero-endpoint-and-saved-full-amplitude-material-field/output/actual_selected_fixed_amplitude_sources_and_responses.json",
+    "ref": "dbb2dc1b967d90d99ec0614cb73538423d67582d",
+    "bytes": 14278,
+    "sha256": "ef84943231f658729717674a56b35d9e975cd172c6ad90f833723e7a98fa507e"
+  }
+}
