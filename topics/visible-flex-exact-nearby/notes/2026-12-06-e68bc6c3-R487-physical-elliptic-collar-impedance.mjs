@@ -74,7 +74,7 @@ function collarImpedance(collar,j,width,far='dirichlet',stride=1){
  return saved;
 }
 
-function blockTransfer(data,j0,width,substeps=1,impedance=null){
+function blockTransfer(data,j0,width,substeps=1,impedance=null,principalStep=null){
  const count=2*width+1,ns=Array.from({length:count},(_,i)=>3*(j0-width+i));
  const eye=()=>Float64Array.from({length:count*count},(_,s)=>+(s%count===Math.floor(s/count)));
  const prod=(a,b)=>{const c=new Float64Array(count*count);for(let i=0;i<count;i++)for(let k=0;k<count;k++){const z=a[i*count+k];for(let j=0;j<count;j++)c[i*count+j]+=z*b[k*count+j];}return c;};
@@ -87,7 +87,9 @@ function blockTransfer(data,j0,width,substeps=1,impedance=null){
    // Midpoint L uses canonical momentum. The small symmetric potential uses two kicks around the exact diagonal oscillator.
    const cur=cmp(cmp(P,prod(l,U)),prod(b,U),-dt/2),Z=new Float64Array(count*count),V=new Float64Array(count*count);
    for(let i=0;i<count;i++){const om=ns[i]*Math.sqrt(xx),cs=Math.cos(dt*om),sn=Math.sin(dt*om),i0=i*count;
-    for(let j=0;j<count;j++){const k=i0+j;Z[k]=cs*U[k]+sn*cur[k]/om;V[k]=cs*cur[k]-om*sn*U[k];}}
+    if(principalStep){const xL=x[ii-1]+g*dt,xR=x[ii-1]+(g+1)*dt,M=principalStep(ns[i],xL,xR);
+     for(let j=0;j<count;j++){const k=i0+j;Z[k]=M[0]*U[k]+M[1]*cur[k];V[k]=M[2]*U[k]+M[3]*cur[k];}
+    }else for(let j=0;j<count;j++){const k=i0+j;Z[k]=cs*U[k]+sn*cur[k]/om;V[k]=cs*cur[k]-om*sn*U[k];}}
    P=cmp(cmp(V,prod(b,Z),-dt/2),prod(l,Z),-1);U=Z;
   }
  }
@@ -99,8 +101,8 @@ function blockTransfer(data,j0,width,substeps=1,impedance=null){
  }
  return {A:E,B:D};
 }
-function localWeylBlock(left,right,j,width,substeps,impL=null,impR=null){
- const d=2*width+1,l=blockTransfer(left,j,width,substeps,impL),r=blockTransfer(right,j,width,substeps,impR),S=Array.from({length:d},()=>new Float64Array(d)),rest=Array.from({length:d},(_,i)=>i).filter(i=>i!==width);
+function localWeylBlock(left,right,j,width,substeps,impL=null,impR=null,principalStep=null){
+ const d=2*width+1,l=blockTransfer(left,j,width,substeps,impL,principalStep),r=blockTransfer(right,j,width,substeps,impR,principalStep),S=Array.from({length:d},()=>new Float64Array(d)),rest=Array.from({length:d},(_,i)=>i).filter(i=>i!==width);
  for(let i=0;i<d;i++)for(let k=0;k<d;k++)for(let a=0;a<d;a++)S[i][k]+=l.A[a*d+i]*r.B[a*d+k]+l.B[a*d+i]*r.A[a*d+k];
  let response=S[width][width],minPivot=null;
  if(rest.length){
