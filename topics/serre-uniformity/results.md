@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1992：原负权四标签的精确二 Selmer 半类与二处八可除**：[R1992](results/R1992-original-negative-weight-four-two-selmer-half-density-and-local-eight-divisibility.md)：令r_p³=2 mod p、ε_p=((r_p−1)/p)，同一原负形式的真实模二Selmer维数恰1+ε_p。ε_p=−1在p11、23mod24内各占一半并迫中央值非零；不与R1922密度相加。真实Flach有限商交替和高低模8整同构进一步给：中央零⇒有理有限群维2且原E₄^(−p)生成元在Q₂可被8整除。仅在原R1912准确浅支可加强其必要析取；辅助二处不是原p严格深度，正Robert槽及全曲线覆盖未付。
+
 - **R1991：全部原非堆栈超奇点的整MW、有限Selmer节点与原二面体秩**：[R1991](results/R1991-original-full-Mordell-Weil-Selmer-node-and-dihedral-rank.md)：直接取d_*的原方类χ_Kχ_k，覆盖任意二进型、符号、分母及高度；完整p-line闭点域的Frob/Norm比较和整RR移动迫全A(Q)恒等节点e_S^24=1。真仅p局部WC给每ℓ≥5的有限Selmer定位余核满Z/ℓ^a；单主元同时给2、3部，实际阶≥(p+1)/24。同一原H=cut(12λ)上A⁻的真挠界及整圆分多项式迫全部高ℓ层、2/3固定损失后rank增长≫log²p/loglog p。未得相反Selmer类或秩上界；j̄0/1728仍另需处理。
 
 - **R1990：准确环面扭商的一阶矩及原有理点零坏高度格**：[R1990](results/R1990-exact-toric-twist-first-moment-and-rational-qc-kernel.md)：对p1mod4的真实J₀(p)^(χp)，精确E₁导数式和Petersson给2log p主项及O(p^−1/2)误差；Lam大筛去谐权后秩一商维数a_tor≫εp^(1−ε)，秩等于维数。在同一因子中施加迹零和全部s_p=h(−4p)/2个真实可达标号的相等条件，给秩≥a_tor−s_p的原QC整数格。R59扭同源及R55模型本身不重计；未排共同根，不能把该因子搬到2处sign型的Y⁻节点门。
