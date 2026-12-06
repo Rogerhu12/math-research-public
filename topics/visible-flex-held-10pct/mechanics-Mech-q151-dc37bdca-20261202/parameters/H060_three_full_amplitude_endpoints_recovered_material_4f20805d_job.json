@@ -1,0 +1,20 @@
+{
+  "name": "H060-three-remaining-full-amplitude-peaks-own-material-space",
+  "script": "amplitude_H060_three_measured_full_amplitude_fields_on_own_material_space_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H060_three_full_amplitude_endpoints_recovered_material_4f20805d.json",
+    "--plan-sha",
+    "276aab87c502dbc5f386db9b403c81a83b7bb07b27d264174e15bb9f15c5bc7d",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "265"
+  ]
+}

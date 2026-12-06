@@ -1,0 +1,127 @@
+{
+  "body": "H060",
+  "size": "H150",
+  "scale": 1,
+  "h_mm": 0.6,
+  "C0_mm": 8.977422205948898,
+  "controls": [
+    {
+      "degree": 45,
+      "i": 0,
+      "x": "59d0677a37918ef889f5e8f0cc04b3cb8447da01111e3f6b16dcfb3c318adf88",
+      "parent": "7105f79c69a0bad156d60507bac08953cabfe0c789348f00ecab7b7e4c72ce0d",
+      "curve": {
+        "path": "results/runs/47584571911/extension-1-H060-read-four-remaining-fixed-curves-100-original-fields-and-source-banks/output/original_curve_45.json",
+        "ref": "1e5bffb77a99a8f595845d96c3392d04070cb076",
+        "bytes": 76221,
+        "sha256": "e2deabe8f5e188353bf25000c5a5201676467dff1a952fcd414b784a7e3f0318"
+      },
+      "doc": {
+        "path": "results/runs/47106720222/extension-1-H060-L2-high-amplitude-source-bank-restored/output/points/fixed_a45_down_i0/source_result.json",
+        "ref": "21262687d05e237d2e5dd9c4168bc4b9cd239289",
+        "bytes": 6883,
+        "sha256": "c28eca9ed1db2a1aa6f7ddafa85bcf73d1d87676d697806d5e6f3658222c0b54"
+      }
+    },
+    {
+      "degree": 60,
+      "i": 0,
+      "x": "22a442af5d43fce951bd76ff9af28497cc49202726666e39dc0eb69640a03751",
+      "parent": "4bbc4c0b308b7046aba351ace989681ddd585fe21e9452d229438418ebb25785",
+      "curve": {
+        "path": "results/runs/47584571911/extension-1-H060-read-four-remaining-fixed-curves-100-original-fields-and-source-banks/output/original_curve_60.json",
+        "ref": "1e5bffb77a99a8f595845d96c3392d04070cb076",
+        "bytes": 76214,
+        "sha256": "0bc3b7b50d242023986c9d5effd4ab538f73b98c9632f845d09e713eb50f2e0d"
+      },
+      "doc": {
+        "path": "results/runs/47106720222/extension-1-H060-L2-high-amplitude-source-bank-restored/output/points/fixed_a60_down_i0/source_result.json",
+        "ref": "21262687d05e237d2e5dd9c4168bc4b9cd239289",
+        "bytes": 6912,
+        "sha256": "2c3c4dd82421a0c644adb735e121b046e5f597998c91f0defe39d3e693cd60f9"
+      }
+    },
+    {
+      "degree": 90,
+      "i": 0,
+      "x": "8c0c9cafadbe296826e04aa6a4cd4c44c4c8f9dd7df1e525da2b351dd413d3c4",
+      "parent": "464e31d33264f02efa959bca44510458e7e908be09528d8a5d471fee1ae21412",
+      "curve": {
+        "path": "results/runs/47584571911/extension-1-H060-read-four-remaining-fixed-curves-100-original-fields-and-source-banks/output/original_curve_90.json",
+        "ref": "1e5bffb77a99a8f595845d96c3392d04070cb076",
+        "bytes": 75630,
+        "sha256": "fb5e67a482a104827463aa7d07aa4c0dfb6234aad11c59a2374f5586ebeac32e"
+      },
+      "doc": {
+        "path": "results/runs/47084885064/extension-1-source-H060-three-real-L1-parents-to-local-meridian-L2/output/full90_local_result.json",
+        "ref": "ac3e4b463056e566170bf967a5deaec2b17ed9b3",
+        "bytes": 14827,
+        "sha256": "4935539e5e725d394f93026e9d9f4c55a1310c5543a3e1db07a93ee840e1adc5"
+      }
+    }
+  ],
+  "field_archive": {
+    "run_id": 47584571911,
+    "source_commit": "ac3e4b463056e566170bf967a5deaec2b17ed9b3",
+    "archive_id": 15963648560,
+    "archive_name": "q151-extension-47584571911-1-H060-read-four-remaining-fixed-curves-100-original-fields-and-source-banks",
+    "archive_bytes": 4425301,
+    "archive_sha256": "03ebdf4775ce4a24fb121056ba92d965bf33643ed1f60ceedf7fd5af6f680282"
+  },
+  "parent_manifest": {
+    "path": "results/runs/47584571911/extension-1-H060-read-four-remaining-fixed-curves-100-original-fields-and-source-banks/run.json",
+    "ref": "1e5bffb77a99a8f595845d96c3392d04070cb076",
+    "bytes": 3251,
+    "sha256": "9d4df81143b84a7f474d90181686dcb370c375f8c0efaa80892608966813d73a"
+  },
+  "inventory": {
+    "path": "results/runs/47584571911/extension-1-H060-read-four-remaining-fixed-curves-100-original-fields-and-source-banks/output/original_four_curve_inventory.json",
+    "ref": "1e5bffb77a99a8f595845d96c3392d04070cb076",
+    "bytes": 3460,
+    "sha256": "566260636306b1ac1cc83cb50282dfd1da407dcc8c0c68403f97b76f9ca17f28"
+  },
+  "physical": {
+    "path": "parameters/H060_half0_actual_equator_rows_and_material_phase_midpoints_4f20805d.json",
+    "ref": "ac3e4b463056e566170bf967a5deaec2b17ed9b3",
+    "bytes": 7717,
+    "sha256": "897f1770fb95865ac1d63da31902cd6c0a605a058da4a07d1615da01f8708a71"
+  },
+  "joint_matrix": "a04fa5f313eb800648b57787c5543d32dc7731fdd5d00a98bc614d4f1518808f",
+  "natural_archive": {
+    "run_id": 47584571911,
+    "source_commit": "ac3e4b463056e566170bf967a5deaec2b17ed9b3",
+    "archive_name": "q151-extension-47584571911-1-H060-half0-saved-884-source-blocks-and-current-natural-border",
+    "archive_id": 15962137474,
+    "archive_bytes": 215820711,
+    "archive_sha256": "8095a7be412f88eceb5c38f91cc1beb33e2516150bffbfa80e7fd348c1591369"
+  },
+  "natural_manifest": {
+    "path": "results/runs/47584571911/extension-1-H060-half0-saved-884-source-blocks-and-current-natural-border/run.json",
+    "ref": "cea1fb8c82d8a35aff9302d24620c7348f74b3bb",
+    "bytes": 10805,
+    "sha256": "aeed2095a62479dab1a6f161ef8a47ac2ed18515d84c35a76d472224c7bb090e"
+  },
+  "natural_certificate": {
+    "path": "results/runs/47584571911/extension-1-H060-half0-saved-884-source-blocks-and-current-natural-border/output/natural_border/groups.json",
+    "ref": "cea1fb8c82d8a35aff9302d24620c7348f74b3bb",
+    "bytes": 6479,
+    "sha256": "ec538c1fc039c8f8bf378a26bb25cd0356a4d7fe80c476b230c1c1fdae9c3ac2"
+  },
+  "natural_members": {
+    "sources/G3_increment.npz": "8021934046b7e70a041f68ed7e2e40b1e2de1ed9adb92fb36dfe12bb82cab799",
+    "natural_border/partial.npz": "e8dba9dc62a5a82377ec9c2ff3b9e619a74dfdd0077e7b4d9c7b8126a1eebe72"
+  },
+  "operators": {
+    "scripts/amplitude_H040_H080_selected_fixed_curve_peak_controls_4f20805d.py": "c7586417f53ba34d7acd5a9f853c16db610b9686f12bb44a00f7ae7c72a1a2fd",
+    "scripts/amplitude_saved_positive_peak_fields_and_same_source_work_4f20805d.py": "14e938bd04daf38c356dfbc120a320550f27a742eaae77a754ca8a35e4b628ae",
+    "scripts/amplitude_H060_half0_actual_equator_rows_and_material_phase_midpoints_4f20805d.py": "67acafa10d019f2aea8328daafed9e1701268579f07aec51b69ee35bcf1d77e6",
+    "scripts/amplitude_H060_fixed_half0_measured_exterior_peak_and_phase_midpoints_4f20805d.py": "9cb0885bc776f7469c56ebd13a1204f977548aba0efcb21599a78019e0ad523b",
+    "scripts/amplitude_H060_joint_half_from_measured_natural_cross_4f20805d.py": "6864edcf4b273b3e10bcc71fe25d0383d08edb5bca98204f1efd99dc2a94e078",
+    "scripts/amplitude_half_material_reconstructed_cross_4f20805d.py": "2c85036b735f73dcb93627388ed8e15409d06c804f8e34777941298c7ab3f9bd",
+    "scripts/amplitude_H010_H020_registered_wall_shared_material_sources_4f20805d.py": "96860b700812c99a40cd2c0199cb0025667cc30e34d322fa2a59a2e6cfc22f72",
+    "scripts/amplitude_H010_H020_registered_nonzero_curves_from_preserved_fields_4f20805d.py": "440c423fbd25ab60012630f81cf94c58613cd58285f1e036fe96ac6b0bf91938",
+    "scripts/amplitude_H020_fixed30_preserved_curve_fields_4f20805d.py": "c4f2982416efd0cad046e56505cd448a53a7f375c59c5e4155f052efdf70759f",
+    "scripts/amplitude_half_fields_shared_material_midpoint_sources_4f20805d.py": "7d104adca6617f23bc204f9b18d272bfc4a2ca439d48f3b5ce1c7ac0c3afd483"
+  },
+  "scope": "The original full-amplitude fields at 45, 60 and 90 degrees carry the sampled component peaks on each positive-amplitude curve. Compare their registered 2985 and 3045 physical displacement spaces, retaining each of the twelve responses separately. The 30 degree paths and the common zero-amplitude field have independent ongoing calculations."
+}
