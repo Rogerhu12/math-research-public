@@ -1,0 +1,8 @@
+{
+  "source_commit": "988657cba220d58058a7b30e6b0b3ec42ae0a84b",
+  "retained_current_manifest": "results/runs/47717105722/extension-1-H040-fixed-free75-actual-material-4-8-comparisons/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2714,
+  "tracked_directory_before_bytes": 199384210,
+  "registry_sha256": "08ea42a914616a4e11d427946bab12bcaf83cf82e658a6e44e4ad25f4837c730"
+}

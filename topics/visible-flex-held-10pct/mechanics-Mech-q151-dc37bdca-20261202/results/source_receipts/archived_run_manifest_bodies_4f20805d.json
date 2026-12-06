@@ -9027,6 +9027,14 @@
       "git_blob": "f78450c3087b782fb0830d80a75e715670bbc2f1",
       "source_commit": "3dc1f12235c0ad425eefe6f3b6f9c92d0f75112d",
       "producer_script": "publish_completed_M15_and_a60_saddle_original_numerical_documents_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47717105722/extension-1-read-completed-H010-free30-3999-and-H080-fixed-free50-originals/run.json",
+      "bytes": 2714,
+      "sha256": "9f792648d5c7beb02a698933914f5f07122829968969c098339f61ffb388b9f6",
+      "git_blob": "3514f2fb6fd97bcdee34a0b6350c2c89df4cc6bf",
+      "source_commit": "988657cba220d58058a7b30e6b0b3ec42ae0a84b",
+      "producer_script": "publish_completed_3999_and_out50_original_material_documents_4f20805d.py"
     }
   ]
 }
