@@ -4,6 +4,7 @@ import inspect
 import json
 from pathlib import Path
 from zipfile import ZipFile
+from unittest.mock import patch
 
 import contact_H040_soft_sync_and_H060_soft_free_to_their_measured_peak_windows_4f20805d as parent
 import read_ten_actual_grip_prefixes_from_registered_fields_4f20805d as held
@@ -60,7 +61,31 @@ def run(a):
     check(four.count('a.through_index=23')==1,'Physical schedule anchor changed')
     env=dict(parent.four_mm.__globals__)
     exec(compile(four.replace('a.through_index=23','a.through_index=24'),str(HERE)+'::one_control','exec'),env)
-    return env['four_mm'](a,entry,(.4,'compliant-sync'),len(earlier))
+    # This input finished its registered 95-to-115 degree interval at index 23.
+    # The original archive reader expects interrupted 144-step runs.
+    def completed_window(z,reg,h,deaths):
+        check(not deaths and reg['archive_id']==req['archive_id']==16010467497 and
+              reg['archive_sha256']==req['archive_sha256'] and registered['requested_window']['last_index']==23
+              and h==current and sorted(map(int,h['nodes']))==list(range(24)),
+              'Different archived completion of the registered 115-degree window')
+        step=z.read('source_step_023.json')
+        check(held.checksum(step)==end['source_step_sha256'] and json.loads(step)['endpoint']==end['endpoint'],
+              'Different last load record in the completed window')
+        if 'prefix_complete.json' in z.namelist():
+            done=json.loads(z.read('prefix_complete.json'))
+            check(done['through']==23 and done['accepted_indices']==list(range(24)) and
+                  done['actual_end']==json.loads(step),'Different bounded completion marker')
+        return True
+    transport=parent.soft.measured.previous.archives
+    translate=transport.changed
+    def accept_completed(fn,edits,**bindings):
+        if fn is transport.previous.restore_archive:
+            gate="any(v.get('type')=='TimeoutError' for n,v in deaths)"
+            edits=[*edits,(gate,'completed_window(z,reg,h,deaths)')]
+            bindings['completed_window']=completed_window
+        return translate(fn,edits,**bindings)
+    with patch.object(transport,'changed',accept_completed):
+        return env['four_mm'](a,entry,(.4,'compliant-sync'),len(earlier))
 
 
 if __name__=='__main__':
