@@ -1,0 +1,17 @@
+{
+  "hard_phases": [
+    0.025,
+    0.1
+  ],
+  "source_blob": "260850a63b5a736ef5bca9ba632e79ee8d964370",
+  "strongcut_reference_artifact": 16006328926,
+  "lower_rim_data": "frozen strong nonmirror .18 two-jet",
+  "source_shape": "shifted-return lower patch and an upper cap whose actual plane cut breaks the half-turn; all cap charts use one world field",
+  "old_solves_repeated": 0,
+  "observables": [
+    "three physical Gram entries",
+    "both curvatures",
+    "full physical support",
+    "all original transition and pole chart sites"
+  ]
+}
