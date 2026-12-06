@@ -1,0 +1,21 @@
+{
+  "status": "directed lower bound for the true negative-band action; omitted cells contribute zero using the existing R487 negative-sign theorem",
+  "eta": 0.000004061398403453756,
+  "lambdaMetric": 6.581255954053919e-7,
+  "rootReceipt": "R487-final-physical-turning-circles-receipt.json",
+  "scaleBits": 160,
+  "interiorBoundsQ160": [
+    "6827285369654282501598337877197869681236840932234",
+    "9106500265948876830923871758691998752393616417467"
+  ],
+  "initialCells": 2048,
+  "accepted": 2302,
+  "split": 256,
+  "skipped": 2,
+  "omittedWidthUpper": 3.63099881501951e-10,
+  "maxDepth": 22,
+  "actionLowerQ160": "945511361594113435052325873331549736487671420641",
+  "actionLowerDecimalNumerator": "646945126466551",
+  "decimalDenominator": "1000000000000000",
+  "scope": "integral from the first true turn to the second of sqrt(-k) d tau; no angular principal coefficient, scalar, return-map approximation or conjugacy is substituted"
+}
