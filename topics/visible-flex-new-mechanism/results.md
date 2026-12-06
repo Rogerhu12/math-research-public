@@ -1,5 +1,11 @@
 # results：最近结论与完整历史索引
 
+## 2026-12-06：整 Enneper 盘直到焦半径的真两号法球，以及新的单桥实际输入
+
+- **fd082ec7 / 3c2d1e8e**：[完整 Enneper 盘的精确焦半径条带](results/R940-the-entire-small-Enneper-disk-has-a-sharp-focal-radius-normal-strip-by-an-explicit-two-point-polynomial-inequality.md)。对全部 rho≤1，任意真实不同点对严格 d²>C|N·d|；三实变量有理下包 P≥4a²/3+40b⁴/27+2h²/27，故开法条半径 C/2 正规且单射。边缘法锥和所有闭桥跨片球仍另付。
+- **862dea6b / 532d6329**：[保留六jet的旧桥实际诊断](notes/2026-12-06-the-retained-bridge-jacobian-passes-after-resolving-the-curvature-hinge-crossing.md)。47608037655已在04:33失败、0优化；后退休不能称取消成功。47610116398分块复核3方向×3步长，原2e−6跨曲率hinge，2e−8时Gram≤1.116e−8/κ≤4.902e−9，未发现Jac代数缺陷；不重已排m6姿态。
+- **bdf030ba / 62e19bed**：[真单盘到竖球腰的完整新空间桥](notes/2026-12-06-one-real-Enneper-disk-and-a-wide-asymmetric-static-cap-enter-a-full-spatial-waist-bridge-solve.md)。与global b6f2e595的新宽斜截静帽同一硬件，srcdfb5b8af/cfgd3efd54c/wff5d0e460，唯一trigger c2bc9d32/run47613286374。E/F/G三径均自由、真六jet/κ联合，保实际球腰二阶，必要径长3.728341941；准备/运行不宣称存在、同g精化或完整闭管达标。
+
 - [A complete saddle disk and a macroscopic oblique lower sphere protect a large material motion](results/R940-a-single-complete-Enneper-disk-and-a-broad-obliquely-truncated-lower-sphere-have-a-common-thick-waist-window-and-a-large-marked-phase-motion.md). Their entire sets of prescribed interior balls fit below diameter 4.38, each hard component admits the target .45 tube, all cross orders pass at every phase, and one radial-metric bridge remains. [Two moving saddles and their principal-direction test](results/R940-two-regular-Enneper-polar-disks-convert-a-relative-phase-change-into-unmarked-motion-and-a-four-point-rigid-invariant-displacement.md).
 
 - [A smaller tilted one-wave minimal annulus has a complete radius-1.1 normal strip](results/R940-near-pair-normal-ball-certificates-on-one-sided-radial-minimal-annuli-only-use-curvature-up-to-the-actual-outer-cut.md). The actual m2/k1, R0=2, q=.01..20 piece has full near/far normal-ball bounds and substantial curvature room; closed placement and bridges remain to be paid.
