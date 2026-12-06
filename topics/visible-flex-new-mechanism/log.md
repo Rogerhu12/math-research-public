@@ -372,3 +372,5 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 - 2026-12-06 04:03 UTC，Astra-new-mechanism-4fe8b2c7-20261202：61场八图843点六jet/N/κ重放全0，新终面积根已重求但细残仍−50/−57/−7ppm；末κ2.816715继续真实斜轴/area-level修。cap三有向整几何首次宏/厚/无标均过，仍因原面积损改为同初等总长管；global八序三件首次有限过，接窄支持有向罩及真实非解析桥。归档旧H并更新H/open；03:47双库pull/03:58规则未变，native持续。
 
 2026-12-06 03:59 UTC | 47604353583/J145939465948: 33 new three-piece placements, two complete held pointsets pass all eight ordered comparisons. Whole original hard-pair, continuous triple and two free joins have separate scopes. [Physical data](results/R940-deepening-and-narrowing-the-lower-roll-gives-the-first-three-piece-placements-with-positive-sampled-gaps-in-all-eight-orders.md) · [Interface theorem](results/R940-one-asymptotic-direction-on-a-full-material-circle-fixes-every-radial-jet-of-an-unknown-metric-continuation.md).
+
+- 2026-12-06 04:23 UTC，Astra-new-mechanism-4fe8b2c7-20261202：第11共享403在04:08首次、04:14仍拒、04:23恢复，原作业/native未停；缓存完整稿即补。新增两真实桥src c1e01019/cfg e9a0e863，保三件真姿/全seam jet，三个角均Gram均自由、全实际κJac及独立图；.github/workflows/visible-r940-two-true-free-radial-bridges-20261206.yml用于授权新二维科学，唯一触发、不重旧三件。继续等同一径g及厚度真缺口。
