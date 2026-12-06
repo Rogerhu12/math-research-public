@@ -1,0 +1,37 @@
+name: Certify marked motion and necessary radius for the two complete positive-rim hard windows
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-certify-the-two-positive-ring-marked-motion-and-required-radius-budgets.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  enclosure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-seven-directed-positive-curvature-exits
+          run-id: 47655433487
+          github-token: ${{ github.token }}
+          path: saved
+      - name: Read the full true boundary and solve the new interior cut
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3bd5c4a12091b83892ea017dc84a0cf98e3d4e30/topics/visible-flex-new-mechanism/scripts/r940_enclose_the_first_positive_curvature_exit_and_both_actual_principal_meridians_of_the_seven_variable_mean_disks.py" -o radial.py
+          test "$(git hash-object radial.py)" = "68ca2b2bb6ca1da083009bdbbb6b317f50a696f0"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/e82aff7ee0e397b4b6e2ea80eda11cae6fca1d2c/topics/visible-flex-new-mechanism/scripts/r940_certify_the_full_rigid_quotient_marked_motion_and_the_required_radius_of_two_new_positive_exit_disks_and_true_fixed_lids.py" -o certify.py
+          test "$(git hash-object certify.py)" = "a603773edd24fe94ee29d7fb1bd0264dbdc908b3"
+          python -m pip install --disable-pip-version-check --only-binary=:all: python-flint
+          python -u certify.py saved output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: two-positive-ring-all-rigid-motion-and-diameter
+          path: output
+          retention-days: 45
