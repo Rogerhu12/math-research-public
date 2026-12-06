@@ -447,3 +447,8 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 ### R100 补充：同一study素数的多辅助原混合矩
 
 完整证明：[shared study mixed moments](results/R100-supplement-mixed-original-moments-at-a-shared-study-prime.md)。任大split ℓ、q_i≡1 modℓ^a且Gaussian split，把同一actual composite X_α推至P=∏C_(ℓ^a)。完全ramified角色上沿原R32 CRT及R100 single-genus求得精确oriented square；其它角色的误差严格在各N_i=Σ[g_i]的整ideal和中，因为Ann(∏T_i)=(N_i)。这些norms在modℓ^a,I^t、t<ℓ中全消，不除群阶、不冒称全imprimitive Euler等于L-factor。原R28/JLK arbitrary conductor augmented determinant保全部usual及finite factors，故双bad得w²∈I⁸于同截断环；多元Gauss norm给所有真实总degree2/3混合系数估值≥ceil(a/3)、ceil(a/6)。modℓ非零quadratic迫两条皆finite，非零cubic迫至少一条；所需无限study非零仍未证明。
+
+
+### R99 补充：两条完整对角表的平方根规模共同零池
+
+完整证明：[square-root zero pool](results/R99-supplement-square-root-many-simultaneous-diagonal-zeros.md)。对固定大split q及任预定层数整除条件，在正下密度J上，同一完整U_J有≫q^(J/2)/loglog(q^J)个两原self trace同时严格为零的实际site。用原Gaussian arithmetic lift校准degree4d(Nt₁+Nt₂)的Weyl返回，以Jacobi四平方及Gaussian ideal Möbius计primitive pairs；必要时Hadamard变换保两entry为λ-unit和共同返回。determinant小于|λ^J|使模α的ratio无额外碰撞。仅此返回机制有N^(1/2+o(1))上界；没有声称所有零的上界。每个零给同一raw逆Laplacian的精确均值恒等式，未推出相邻窗或wild纤维和为零。

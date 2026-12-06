@@ -1,0 +1,29 @@
+# Square-root many simultaneous zeros of the two complete diagonal traces
+
+Write $\lambda$ for the chosen Gaussian prime above a fixed sufficiently large split rational prime $q$, $N=q^J$, $\alpha=\lambda^J=A+iB$. Use the canonical, complete diagonal traces $X^{d,d}_\alpha$ of the R99 composite-division and diagonal supplements. The labels here are in the **full** $G_\alpha=(O/\alpha)^\times$, before any tame summation. Set $d_*=\operatorname{lcm}(137,219)$. For every prescribed fixed integer $L>0$, on a subset of positive lower density of $J$ divisible by $L$, there are at least
+$$
+                       \gg_{q,L}\frac{\sqrt{N}}{\log\log(3N)}             \tag{1}
+$$
+distinct labels $c$ at which $X^{137,137}_\alpha(c)=X^{219,219}_\alpha(c)=0$. This conclusion is unconditional.
+
+For $t_1,t_2\in O$ both units modulo $\lambda$, put $s_0=Nt_1+Nt_2$, $c=t_2/t_1\bmod\alpha$, where $Nt_i$ denotes the Gaussian norm. For either of the two diagonal rows replace the common $\alpha$-division generator by a unit multiple; then the two points of each complete summand are $t_1 z,t_2 z$ for the same grid element $z$. The arithmetic lifts for this grid lie in $r_\alpha\Lambda,\ r_\alpha=\bar\alpha/\alpha$. Both $t_i z$ are still lifts in this same lattice, so the Gaussian factors in their arithmetic normalizations give exactly $e^{-\pi(4d s_0)|z|^2/2}$. The section $F_d(t_1 z)F_d(t_2 z)$ has degree $4d s_0$ and the original doubled-lattice Weyl multiplier of this degree, since $t_i$ are Gaussian endomorphisms. It vanishes at the origin. This verifies the arithmetic phase for Gaussian slopes without interpreting a non-real $t_i$ as an integer before multiplication. The original complete sum is the one-dimensional Weyl transform on that degree at zero, times the same scalar as in R99's fixed-slope return calculation. When $4d_*s_0\mid B$, the ratio $\bar\alpha/\alpha\equiv1\bmod 2(4d s_0)O$ for both $d$. We use $q\nmid s_0$, which holds in the construction below. The finite Heisenberg intertwiner is then scalar, and both complete sums vanish.
+
+Choose $J_0$ divisible by $L$ for which $(\bar\lambda/\lambda)^{J_0}\equiv1\bmod16d_*O$. Thus $8d_*\mid B_0=\operatorname{Im}\lambda^{J_0}$; write $v=v_2(B_0)\ge3$. The corresponding real part is odd. For $J=J_0 k$ with $k$ odd, binomial expansion shows $v_2(B)=v$: the imaginary part divided by $B_0$ is $kA_0^{k-1}$ modulo 2. The divisibility $d_*\mid B$ also persists. Since $\lambda/\bar\lambda$ is not a root of unity (its Gaussian prime factorization is nontrivial), an irrational circle rotation along this progression gives $|B|\ge\sqrt N/2$ on a positive-density subset. One can use ordinary equidistribution, or bounded gaps from compactness and density of this irrational rotation. Take
+$$
+                    h=|B|/(2^v d_*).
+$$
+It is odd, prime to $q$, and both $4d_*h$ and $8d_*h$ divide $B$. Also $2h<|\alpha|$.
+
+For odd $h$, the number of ordered pairs $(x,y)\in O^2$ with $Nx+Ny=h$ and $(x,y)=O$ is
+$$
+           8 h\prod_{l\mid h}\left(1-\frac{\chi_{-4}(l)}{l}\right).
+$$
+Indeed Jacobi's four-square identity gives $r_4(h)=8\sigma(h)$. Möbius inversion over Gaussian ideals counts pairs without a common Gaussian factor; dividing by any fixed generator of a common ideal of norm $d$ gives all pairs at $h/d$. For a split $l$ the local factor is $\sigma(l^e)-2\sigma(l^{e-1})+\sigma(l^{e-2})$, and for an inert $l$ it is $\sigma(l^e)-\sigma(l^{e-2})$, taking negative exponents as zero. These give the formula. One proof of Jacobi's identity is [M. D. Hirschhorn, J. Austral. Math. Soc. Series A 32 (1982), 61–67, Eq. (1.1)](https://doi.org/10.1017/S144678870002440X). The count is $\gg h/\log\log(3h)$. For a short bound, restrict the Euler product for $h/\varphi(h)$ to primes below $\log(3h)$, where it is $O(\log\log(3h))$ by the elementary Euler-product estimate in the R99 full-tower supplement. There are at most $\log h/\log\log(3h)$ larger factors and each is $1+O(1/\log(3h))$.
+
+If both $x,y$ are $\lambda$-units keep $(t_1,t_2)=(x,y)$. Otherwise exactly one is a nonunit, since the pair is primitive, and $(t_1,t_2)=(x+y,x-y)$ has two $\lambda$-unit entries and norm sum $2h$. This pair is still Gaussian primitive: a common ideal divides $2(x,y)$, whereas $h$ odd implies that $x,y$ have distinct residues modulo $1+i$, so neither new entry is divisible by $1+i$. The linear change is injective; the two output families have different norm sums. Up to simultaneous multiplication by a Gaussian unit they give distinct ratios even **after** reduction modulo $\alpha$: for two output pairs the complex absolute value of their determinant is at most $2h<|\alpha|$ by Cauchy–Schwarz. A determinant divisible by $\alpha$ therefore vanishes, and two proportional primitive Gaussian pairs differ by a Gaussian unit. Each resulting ratio meets the simultaneous return condition. This proves (1).
+
+For the return mechanism just used there is also an elementary upper bound $N^{1/2+o(1)}$ on the number of sites, regardless of $J$, by summing $r_4(s)$ over the divisors $s\mid |B|$, using $|B|\le\sqrt N$ and the usual elementary divisor bound. This is not an upper bound on other zeros. At the full cyclic group choose a full generator $g$ and the zero-augmentation real primitive with
+$$
+           ([g]-1)([g^{-1}]-1)Q=Y_\alpha .
+$$
+At every counted site, $2Q(c)=Q(gc)+Q(c/g)$ exactly. This formula uses no half-exponents on the even full group. When the rational labels form consecutive inverse-symmetric intervals around the identity and the raw diagonal returns vanish there, the even primitive is constant throughout the interior and its endpoints by this difference equation. The square-root count does not show that these new sites form such an interval, and their fibre-sums on the wild quotient can be nonzero. Thus (1) gives a simultaneous constraint on the complete uncollapsed table, without proving that either original derivative is nonzero.

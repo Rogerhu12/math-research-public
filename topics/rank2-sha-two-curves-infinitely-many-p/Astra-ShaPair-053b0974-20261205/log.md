@@ -625,3 +625,10 @@ root全文读native b0783df，global末核通过。特别将R87 finite c提升�
 ### 2026-12-06 00:25 UTC — 同一study的真实多辅助低阶项
 
 root全文读native383cf9c2，并全文复读已登记R28 actual equivariant zeta/minor/local-row/usual finite-factor证明，核P改任有限abelian quotient未使用cyclic性；旧JLK主猜想输入不重证。逐primitive profile的CRT系数、cofinal multi-q theta和single old genus、两个CM方向、CST moving local product与old固定Laurent常数复核；Ann tensor kernel中norm向量是primitive direct summand，故没有除ℓ，所有truncated binomial确为ℓ^a倍数。多元tU_i Gauss保每个mixed monomial。前项diagonal native推bdf1ab746845e67e95fb0a229689e03cdd226b91，#85补评7448339228成功。00:24重查全9题issue，无新增题；#85/84/86自23:35以来无他会新评论。
+
+
+### 2026-12-06 00:47 UTC — 同一原对角表的平方根规模严格零池
+
+root全文核efdf438a与Jacobi原文Eq(1.1)，global独立全审通过。Hirschhorn1982卷32页61–67及DOI从Cambridge原刊核准；共同Gaussian ideal Möbius的split/inert两个局部factor、Hadamardλ-unit处理、原θ截面的Gaussian arithmetic phase与determinant模α唯一性逐核。正密度层可附任预定L，不偷换成全部层；仅返回机制的上界和raw/wild区别已明确。前项shared-study native已推c0ba1a670b49d29d6b04d47ec007c8ad956d8a55（read5beb0717规则未变），#85 comment7448492796已同步。
+
+00:45:09 private actual pull成功读16182ab3518598b9f0031b13f83dbcc8c6daf35f、root blob f91824ac不变。公共native pull第一次ENOSPC；仅清除失败fetch临时包，并在验证private副本clean/head与receipt一致后清除该可再建副本，释放303MB。重试public pull已fetch新main50e81fa0，尚未确认完成即执行端offline；00:48远端main1c08bc27的own HANDOFF仍为前版、零池文件不存在，故以同一已审bundle作CAS提交，未把failed native当已推或actual pull成功。

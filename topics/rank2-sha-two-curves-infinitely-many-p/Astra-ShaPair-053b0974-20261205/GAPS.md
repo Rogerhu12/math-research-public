@@ -425,3 +425,8 @@ R100 B× construction使用K_B∩G在Cf上的真实type，非假定它逐点固�
 ### shared-study完整profile范围
 
 全primitive角色的signed square只在添加norm ideals后成为全群环式，本文没有错误宣称原X全imprimitive Euler等于raw L Euler。这些norm在需要的低阶截断中整消，所以多元真实低阶检测已完整；缺的是其无限study非零供给。
+
+
+### 同时零池不自动给principal消失或非消失
+
+原Gaussian斜率的phase、λ-unit与模α无碰撞均已付；所计site是在保留tame的原表。N^(1/2+o(1))上界仅针对给定返回构造，wild平均可非零，不能省略纤维量词。

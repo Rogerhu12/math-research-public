@@ -24,13 +24,12 @@
 完整证明、归先和适用范围见[结果目录](results.md)及[前段目录](notes/results-through-r70-20261205.md)；旧结论不重做。以下保留当前计算所用接口。
 
 - R32/旧4ec5 R9保完整usual Selmer的anti-Katz/Jordan接口，不删未知Sha余商。R43原signed平方和完整measure/annuli已付；R86–94对全部大split p有usual primary有限 iff 原M′非零，并保精确Γ/Sha长度、old相位与首项整性。p233仅首模p零而v_pM′=1，成功标准不能缩成modp。
-- R57–84的负311 donor、rank1整桥、all-pⁿ class/jets、fixed old BP/KS/ST/GH和CL/Artin比较都已登记；共同AP的1244U_q角张量与负母principal尚缺独立非零。原physical解析解非代数且非D-finite，全位预算保inert、wild、nongenerator及marker-split费用。
-- R85–98原signed cells全嵌入house、反轴整性和两轴互反全部已付；真实trace-zero原函数的Gaussian分母/house仍与bad相容。全χ μ=0、principal λ∈[4,48]和八fixed markers不等于principal非消失。其完整式、证明和审查在结果目录，旧结论不重做。
+- R57–98的负311 donor、fixed old各桥、physical非代数/非D-finite、全位wild/nongenerator/marker费用及原trace-zero双边账均保存在结果目录；全χ μ=0、principal λ界和有限markers均未给principal非消失。
 
 
 - R99：原complete W_j有固定Gaussian alphabet，完整Hecke树与ρ=−219/137反射；原product阶≥r iff全部tame和w_j∈I^r，双bad给third primitive全整。真rational slope周期零、residue/log标签states无界均已付。relative tensor反轴恒j+O_p(1)，正轴r>h为0、r≤h为j+O_p(1)；centered第三primitive一个Q(i) identity读数保完整阈值。新oriented square精确w²=C₀²√(k₁₃₇k₂₁₉)/(4qη₁)[ρH₁₃₇/H₂₁₉]A₁₃₇♯A₂₁₉，doublebad给二/三次矩l^⌈a/3⌉、l^⌈a/6⌉；第一矩l^⌈a/2⌉无条件。Fuchs族的整个odd商I⁴和同q determinant读数已付，尚缺其无限本位非零。
 
-- R99全塔补充：同一Fuchs族在整个U_J（含2与完整tame）有64W_J∈I⁴；任三个compatible full generators的h≤3唯一zero-augmentation primitive乘64全整。一次Haar选方向后全塔house≪B√|U_J| log^h(2|U_J|)Jlog²(J+2)，消去旧(p−1)损失。原有理斜率零保留为真实site，repeated方向给quadratic windows；fixed rational rotation的真cyclic span维数≥φ(q^(J−1−a))，不能借固定有限linear representation反演全部log标签。
+- R99全塔：Fuchs族整个U_J有64W_J∈I⁴；任h≤3 compatible full generators的zero-augmentation primitive乘64全整，同一Haar方向全塔house≪B√|U_J|log^h(2|U_J|)Jlog²(J+2)。fixed rational rotation真span维数≥φ(q^(J−1−a))，不能借有限Brandt值构造有限维log反演。新同时零池在正密度J上有≫q^(J/2)/loglog(q^J)个两原对角strict zero sites；原Gaussian四平方返回已付，仍不等于wild纤维零或principal非零。
 
 - R99真composite：对α由任有限good Gaussian单轴素幂组成，完整X_α=Cα⁻¹Σ_a P₁₃₇(a/α)P₂₁₉(ca/α)仍落同一fixed Gaussian alphabet。原unary trace精确ε_d,l λ，first删除保t−ε₁[s]−ε₂[s⁻¹]、higher树与l−1根纤维。分离odd Sylow的Fuchs族cofinite双bad迫完整非cyclic群64X_α∈I⁴；不能在全群虚构一个generator逆。canonical Gaussian旋转全theta空间满足G_βG_α=G_αβ，故barX_α(c)=ε_αX_α(ρ/c)绝对相位已定。合成odd cyclic quotient保真Euler单位筛；单identity z∈Q(i)和1+(Re z)²+3(Im z)²同时读取各study的原r≤3分母，house仍随真实全modulus增长。
 
@@ -48,10 +47,10 @@ R64原single/double支持及R86–94给固定p的usual有限双向判据；需�
 
 ## 实际同步与规则
 
-00:22:51 UTC在scratch新sparse副本actual pull读2757e8ac，根/题面未变；23:50:46 private实际pull读12512531、私根未变。此前RAM重置与两类限流均已恢复；00:23十二项已推结果补评#85/84/86，IDs见协调记录。每条新结论继续actual pull/rebase后推。
+最近已确认public actual pull读5beb0717，根/题面未变；00:45:09 private实际pull读16182ab3、私根未变。公库新pull先遇满盘，清除本会已核干净可再建私库副本后重试；随后执行端离线、原生receipt不可恢复。00:48确认远端尚无本结论，改用main compare-and-swap保同一已审内容；API读点不冒称actual pull，恢复后补实际同步。
 
-- public_read_commit: 5beb07173866b63a074fa1067f8b6193679a035a
-- private_read_commit: 12512531c6040565f695220f9e4e03eb29c032b5
+- public_read_commit: ed9cf27d7a403a37c6d64aeed1706ca84a92a64f
+- private_read_commit: 16182ab3518598b9f0031b13f83dbcc8c6daf35f
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
