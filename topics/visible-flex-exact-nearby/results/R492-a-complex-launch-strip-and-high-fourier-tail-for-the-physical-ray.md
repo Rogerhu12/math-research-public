@@ -57,3 +57,23 @@ For every $\lambda$, the odd function $H_{\rm in}(x)=[H(F_+(x))-H(F_+(-x))]/2$ i
 ## First uniform real bound on the retained part
 
 On the same parameter box the actual $E_{\alpha_{589}}$ satisfies $-.02320<E_{\alpha_{589}}(x)<.02278$ for every real $x$. The [two-sided checker](../notes/2026-12-06-e68bc6c3-amplitude-R492-uniform-real-label-defect.mjs) propagated the 128 equally spaced dyadic inputs in both directions of the enclosure order, with the whole control interval at every step. Each signed verification took 1678 accepted time steps. If $x_i\le x\le x_{i+1}$, the sum of the two increasing maps $H(F_+(x))+H(F_+(-x))$ is bounded below by the two certified lower endpoints at $x_i,-x_{i+1}$ and above by the upper endpoints at $x_{i+1},-x_i$, with the proper lift shift. The gridpoint bound is tighter and applies only at those inputs. The three-lines theorem now gives $\|E_{\alpha_{589}}\|_{|\operatorname{Im}z|\le.00016}<.286$. This preliminary all-parameter estimate is larger than the error observed in a fitted label at a selected control. The [short run record](../notes/2026-12-06-e68bc6c3-amplitude-R492-uniform-real-label-receipt.json) distinguishes both bounds.
+
+## An infinite-dimensional neighborhood at a fixed metric
+
+Fix any one of the metrics covered above, with its actual roots and its same $k$. On each certified complex tube suppose another real analytic angular field gives $\widetilde C,\widetilde M,\widetilde D$ satisfying
+$$
+ \max\{|\widetilde C-C|,\ |\widetilde M-M|,\ \max(1,\sqrt{-k})|\widetilde D-D|\}\le d,\qquad 0\le d\le10^{-5}.
+$$
+No angular truncation of these perturbations is required. Then both perturbed feet extend to the launch strip
+$$
+ |\operatorname{Im}\theta|<0.000159\,e^{-65000d}
+$$
+and their exiting imaginary parts have magnitude less than $.005464$. Thus $d=10^{-6}$ allows a width larger than $.0001489$ and $d=10^{-5}$ a width larger than $.0000829$.
+
+Indeed, the two principal square roots of $\widetilde D,D$ have sum with real part at least $2\sqrt{.6357-d}$. Subtraction of the two speed quotients therefore gives
+$$
+ |\widetilde c-c|
+ \le \frac{(1+1.789+1/(2\sqrt{.6357-d}))d}{.5179-d}
+ <6.61d .
+$$
+The last strict inequality applies for $d>0$; the speeds coincide at $d=0$. In a certified slab, let $R_i$ be its proposed tube width and $s_i$ the admitted reference width. On the half tube the Cauchy derivative estimate yields $|(\widetilde c-c)'|\le 13.22d/R_i$. The speed difference is real on the real axis, so this bounds its imaginary part divided by the current imaginary height. Every $R_i$ exceeds $.00032$ and the sum of the slab lengths is less than $1.56257$. The accumulated additional exponent is therefore less than $65000d$ for $d>0$. Starting with the displayed width, the first-exit argument on successive tubes keeps the imaginary height below half the accepted reference bound $s_i$ at every endpoint and below $R_i/2$ during the slab. This also proves the claimed terminal width. For a different metric or moving turning times, the corresponding speed and time-domain changes require their own bounds.
