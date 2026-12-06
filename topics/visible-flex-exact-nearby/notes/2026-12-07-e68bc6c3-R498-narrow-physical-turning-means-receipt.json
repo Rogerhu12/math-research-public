@@ -1,0 +1,18 @@
+{
+  "status": "running new physical turning means with narrow true metric radii",
+  "run": "47693083627",
+  "sourceHead": "3606848340b4e073556e3f86de60afd514e1703d",
+  "seconds": 27.644,
+  "identity": {
+    "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+    "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+    "fileSha256": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb"
+  },
+  "progress": {
+    "stage": "new exact root radii",
+    "metricLeaves": 3500,
+    "last": 5.676300400493604,
+    "rejected": 784,
+    "logWidth": 1.6218025873484337e-19
+  }
+}
