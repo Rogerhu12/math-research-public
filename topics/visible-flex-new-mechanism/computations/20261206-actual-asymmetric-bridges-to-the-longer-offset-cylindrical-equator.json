@@ -1,0 +1,30 @@
+{
+  "source_git_blob": "1e5b109273e2dda36fc89814e47062c53fee25d5",
+  "parent": {
+    "id": 15989847976,
+    "sha256": "e63e4bd0b00362f8cd0e231a720e884543a6f0773030a4fd1f7eac87195fd8d6",
+    "members": [
+      "d025-c040-disk-and-jets.npz"
+    ]
+  },
+  "receiver": {
+    "a": 0.55,
+    "offset_y": 1.7,
+    "reflection_height": -0.8214752,
+    "actual_cylinder_length": 0.3,
+    "normal_radius": 0.41,
+    "whole_receiver_certificate_run": 47666932863
+  },
+  "new_bridges": [
+    {
+      "material_length": 3.2,
+      "fold_sign": 1
+    },
+    {
+      "material_length": 4.2,
+      "fold_sign": -1
+    }
+  ],
+  "max_evaluations": 120,
+  "scope": "Actual two-jet physical annuli; exact retained paired hard normals; entire reflected cylinder included; actual inside-ball convex-hull diameter, not a centered containing-ball restriction. No common-metric solution is claimed."
+}
