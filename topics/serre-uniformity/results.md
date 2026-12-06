@@ -6,6 +6,8 @@
 
 **去重更正（R2034）：** K=-3且v₃(J)=0的原输入早由R1318的奇分歧包含排空；R2034不新增原点覆盖，不再将其根基窗口作为独立进展。正文已前置更正并保留历史计算，v₃(J)>0的其他原支不因此撤回。
 
+- **R2052：同一原CM标记、四次分母和无界三次支撑**：[R2052](results/R2052-one-original-cm-marking-quartic-denominators-and-unbounded-cubic-support.md)，正文9c28c7f9571b97cd3d3d189065a15a6fc219f2c5。K=-3的同一个T在p与所有惯性处比较：p11mod24给已校准分母二号，p5mod12给精确四次分母/三次方向且二与p的附加位皆消；正整J另迫J=1728+48v²、p17mod24时v≡±1mod8。ordinary分裂方向除π/π̄的十二阶碰撞外全部同向，与p23惰非剩余共同一次消掉任意多枚任意大的导子素；真实余根基R_rev≤p^(1−ε)给界，R_rev=1为绝对界。无L值的同一γ在三处还排a=7c、其余c素皆±1mod9且[J−1728]₃=[3]的全部p11原M支，含任意分母。指定局部条件下A+iB=(81+106i)(x+iy)³、J=1728(1+(A/B)²)的全部非CM成员对所有p>37满射，分母无界；HB–Moroz给无任何正split Gaussian接触的无限子族。另单四次测试族亦全p>37。R1986二惯性、R2030满阶及旧单惰素消去不重计；R2034空原范围不复用。**其余K和任意三次支撑仍开。**
+
 - **R2051：偶次接触及一族全p>37满射**：[R2051](results/R2051-the-original-gaussian-coordinate-and-a-family-surjective-at-every-prime-above-thirty-seven.md)。n奇、N=n²+16，D为奇数枚3mod4素数之积且每一枚在所有q|N非剩余，v₂(w)=0且v_q(Nw)>0时，J=1728±D(Nw)²的每个非CM成员对全部p>37满射；D、其支撑与分母均可变。任意原J还付全部正偶次1728接触的指定高斯坐标与全部深度；三挠选同一3整除坐标，排一族通过指定普通C8和旧无序测试的K。R1927原ram/p1奇偶不重计；族外输入仍开。
 
 - **R2050：同一个原四次域的指定 Frobenius**：[R2050](results/R2050-prescribed-frobenius-in-the-original-quartic-field-and-unbounded-discriminant-exclusions.md)。真立方、K=K3，三分歧必全裂，大分歧q的Frob按q模4准确为1或z；p1mod4或三重合支支付普通/三环类，真实二野支另付H2/H6和e=f=2。合并任意二类秩、过三处检查、全7mod12分歧及偶判别式的无界K排除族；末素数密度1/8、1/32或1/16。指定原C4的普通C8提升亦已付。全部二次差及真实局部域均核，不代替全部变化K的绝对界。
