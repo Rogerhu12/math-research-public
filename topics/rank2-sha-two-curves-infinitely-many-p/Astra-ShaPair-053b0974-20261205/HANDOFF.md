@@ -42,10 +42,10 @@ R130在原first division cover的V_barΠγ饱和Tate格取Weil商VΠγ，实际C
 
 最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28、16:59、17:19两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；17:10再403，17:18 probe仍拒，17:26:22恢复后先原子续交方向修订。16:03:58 API重读私根同blob，private_read_commit为只读更新，非actual pull。
 
-- public_read_commit: 0eebf705a947f82c3a88133f1956c1444c92f374
+- public_read_commit: 7d1a2881eb479266d03a93501bdc22655bc06b26
 - private_read_commit: 6b7816f3c96e51d6bc7f595fa0cf99d7937004ec
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-每次pull核两README差异，非快进立即pull/rebase再推，不force。API每次写入亦核root/topic blob及本会H。#85最新comment7461617885附e69abd5d完整方向纠正、R129全primary及R130；更早回执和失联史见归档。令牌只用于临时命令环境；单MD<100KB、HANDOFF<10KB。
+每次pull核两README差异，非快进立即pull/rebase再推，不force。API每次写入亦核root/topic blob及本会H。#85 comment7461617885附完整方向纠正；最新7461653321登记R131及未决水平非零；更早回执和失联史见归档。令牌只用于临时命令环境；单MD<100KB、HANDOFF<10KB。

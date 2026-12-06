@@ -3,9 +3,12 @@
 Write $K=\mathbf Q(i)$, $E=E_{137}$, and use the two rational R112 points $P,R$. Put $T=[i]R$, $D=[T]-[-T]$, and use the orientation taking $\operatorname{div}(f)$ to $f(T)/f(-T)$. Let $u$ be the lift of $P$ corrected by $\bar\Gamma/\Gamma$, with $\Gamma=(8+7i)(128-7i)$ as in the original calculation. For a good split $Q=\lambda\bar\lambda$ avoiding the exceptions of that calculation, put $N=\#E(\mathbf F_Q)$. Orient the anticyclotomic ray quotient $G_Q=\mathbf F_Q^\times/\mu_4$ so that a unit idèle at $\lambda$ maps to its residue and a unit at $\bar\lambda$ maps to its inverse. Uniformizers away from the conductor are then determined by global reciprocity. At unramified places use the positive intersection valuation. This defines our Artin convention and the sign of the height independently of the previously fixed analytic sign. Identify $D$ with the dual point $2T$ under the convention $X\mapsto\mathcal O([X]-[O])$.
 
 Choose a fixed positive integer $c_0$ killing the component groups of $E$ over $K$ at its bad primes. Then $nP$, $n=c_0N$, is in the connected Néron model everywhere and reduces to the origin at both primes over $Q$. For the finite ray height of Mazur and Tate in the above splitting convention,
-$
+
+$$
+
   \langle nP,2T\rangle_{Q,\mathrm{ac}}=Z_Q^{\,2c_0}\quad\text{in }G_Q.
-$
+
+$$
 
 Indeed, the rigidified $\mathbf G_m$-extension in the second argument $2T$ is the one associated with $\mathcal O(D)$. Weil reciprocity identifies its tautological lift of $[P]-[O]$ with the indicated generalized-Jacobian orientation. Compute the idelic pairing from the single lift $[n]u$ of $nP$. At every good prime outside $Q$, the local unramified trivialization is the valuation furnished by the integral Poincaré bundle. For the tautological section its valuation is the intersection number of $[P]-[O]$ with $D$. Intersections of $O$ with $T,-T$ have equal multiplicity. The possible remaining intersections have $x_P+x_R=-113\cdot16433/7225$. As fixed in R112 each has multiplicity one, and the two Gaussian factors of $\Gamma$ select precisely the places at which $P=T$; their conjugates select $P=-T$. Multiplying by $\bar\Gamma/\Gamma$ removes these valuations. At the two primes over 137 the reductions of $P,T,-T$ are nonsingular with nonzero $x$, and $x_P+x_R$ is a unit. At primes over 5 and 17 precisely one of the two indicated affine coordinates has a pole, so there is no collision between P and either marking there. Thus the sections at 137 belong to the connected Néron component, the same rigidified line gives an integral trivialization, and no component correction enters. At the unique dyadic place the local ray character is unramified and its Frobenius has trivial image in $G_Q$, since the ratio of $1+i$ and its conjugate is $i$. Any unramified local contribution there therefore disappears. The complex place contributes trivially to the finite ray group.
 

@@ -5,17 +5,25 @@
 Put $K=\mathbf Q(i)$, $d=137,219$ and $F_d=\delta\,\partial\log R_d/\sqrt d$ on $E_1$, where $\delta=-1+i$. Use the fixed old Jacobi marking and the fixed integer $D_d$ clearing the vertical denominators in R15. This normalization belongs to $K(E_1)$. A primary Galois multiplier preserves the dyadic marking and multiplies the old Jacobi sum by $\chi_d(N\alpha)$, precisely its action on $\sqrt d$. This is the descent in R15 and R18 §5 and applies to the original $137$ divisor by the same primary Jacobi formula. In particular the action on the *values* below is purely the action on the argument. The old poles have orders prime to the auxiliary.
 
 Let $Q=\lambda\bar\lambda$ be a sufficiently large split rational prime, take the primary generator for each prime, and write $U=\mathbf F_Q^\times$. Choose generators $T_+,T_-$ of the two kernels on $E_1$. Put $U_a=C_{p^a}$ with the natural quotient map from $U$, for a sufficiently large study prime $p\ne Q$ and $p^a\mid Q-1$. Consider the three integral group elements
-$
+
+$$
+
 \begin{aligned}
  B_{+-}&=\sum_{u,v\in U}D_d F_d(uT_++vT_-)[u,v]^{-1},\\
  B_{+}&=\sum_{u\in U}D_d F_d(uT_+)[u]^{-1},\qquad
  B_{-}=\sum_{v\in U}D_d F_d(vT_-)[v]^{-1}.
 \end{aligned}
-$
+
+$$
+
 The first lives over $P=U_a^2$ and the others over $P=U_a$, with unramified angular coefficients at $p$. One can push these statements through any quotient of the respective $P$. With $I=I_P$, if the original rational usual Selmer dual is $\mathbf Z_p^s\oplus\bigoplus_i\mathbf Z/p^{t_i}$, all three elements lie in
-$
+
+$$
+
                     I^s\prod_i(I,p^{t_i}).                             \tag{1}
-$
+
+$$
+
 The raw one-axis statements (1) are at conductor $(\lambda)$ or $(\bar\lambda)$. They retain their strength when an Euler factor from the other auxiliary prime would be a nonunit.
 
 **The integral complex and its finite specialization.** Use $\mathfrak m=\mathfrak f_dQ,\mathfrak f_d\lambda,\mathfrak f_d\bar\lambda$ respectively. For each $\mathfrak m$ the needed ray $p$-field $A$ exists: the primary Gaussian action, by CRT including the fixed old mark, surjects onto the two indicated $U$'s, or onto the one $U$ for a single prime. The global-unit identification is prime to $p$. These fields are unramified at the study prime and disjoint from the cyclotomic $\mathbf Z_p$-extension. Keep precisely the primes dividing $p\mathfrak m$ and the archimedean places in $S$.
@@ -33,7 +41,11 @@ One can check the one-prime distinction directly. Projecting $B_{+-}$ to its fir
 **Actual residues of the full table.** Fix $g$ generating $U$, and let $x,y$ denote the discrete logarithms of $u,v$. On each study component read them modulo $p^a$. Put $S_{jk}=\sum x^jy^kD_d F_d(uT_++vT_-)$ there. If the terms of total degree below $e\le3$ vanish, every $S_{jk}$ with $j+k=e$ descends to $O_K/(p^a)$, with both places retained at split $p$. In fact Galois acts through translations on $x,y$; all other terms in a translated polynomial have strictly smaller degree. In the semilocal integral closure at $p$, the étale Galois-torsor equalizer gives $(\mathcal O_{K(E[Q])}/p^a)^G=O_K/p^a$. This argument needs no division by the order of $G$. The same proof applies to each single-prime table. Degrees zero and one vanish by (1) and rank two. For $p>3$ the coefficients of $(1+X)^{p^a}-1$ through degree three vanish modulo $p^a$; thus (1) and usual infinitude make *all* these quadratic and cubic residues zero. CRT collects statements for the same table and a fixed $Q$. Ordinary and inert study primes use the same original function.
 
 The quadratic readings of the two-prime table satisfy a further relation even with no badness assumption. Take the genuine full additive transform at the geometric split prime $Q$ in [R32, (1)](R32-the-full-symmetric-fourier-table-and-original-anticyclotomic-reading.md). Its function $g_d=(\partial\log R_d+(\partial\log R_d)\circ[i])/(2s_d^\mathrm{old})$ differs on the projected multiplicative sums from $F_d$ by a fixed nonzero scalar. Multiplication by $i$ in either coordinate is killed on all the odd primary quotients. With $X(u,v)=g_d(uT_++vT_-)$ and a primitive $Q$-th root, the unnormalized additive two-variable transform of $X$ is $Q X(c_+b,c_-a)$ at $(a,b)$, for fixed nonzero $c_\pm\bmod Q$. Multiply this equality by $[a,b]^{-1}$ and sum over $a,b\in U$. On the right one obtains $Q$ times the transpose of the multiplicative table, times a translation. On the left each nonzero $u,v$ yields the two fixed one-dimensional Gauss group elements times the multiplicative table with both labels inverted. Their augmentations are each $-1$. Terms with a zero coordinate acquire the norm element of that direction, which is zero modulo $(p^a,I^4)$ since its first four coefficients are multiples of $\binom{p^a}{j}$, $1\le j\le4$. The field containing the roots of unity is unramified at $p$. As $Q\equiv1\bmod p^a$, for the first homogeneous piece $H_e$, $e\le3$, one obtains
-$
+
+$$
+
                          H_e(X,Y)=(-1)^eH_e(Y,X).
-$
+
+$$
+
 This holds after the lower terms vanish modulo $p^a$, and for the original unaveraged multiplicative table by the $[i]$-projection observation. In particular $S_{20}=S_{02}$. The quadratic moments along the norm and ratio axes are $2(S_{20}+S_{11})$ and $2(S_{20}-S_{11})$; these two determine the whole degree-two reading. When that reading vanishes, $S_{30}=-S_{03}$, $S_{21}=-S_{12}$, so the ratio cubic is $2S_{30}-6S_{21}$, the norm cubic is zero, and one additional pure cubic suffices. These symmetries concern the two-prime table. The primitive single-prime classes have the separate Euler comparison above. No lower bound for any of their horizontal residues follows.

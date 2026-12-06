@@ -7,9 +7,13 @@ Use the full $Q\equiv1\bmod8$ range of R107, omitting $73$, and $G_Q=\mathbf F_Q
 ## The two old types
 
 Write $B=\mathbf Q+\mathbf Qi+\mathbf Qj+\mathbf Qk$, $k=ij$, $\lambda=3+8i$ above $73$. Untwist $\Pi$ by $\chi_{-3}\circ\det$ to obtain $\Pi'=\operatorname{AI}(\rho\eta^c)$. Its component at $3$ is spherical. At $2$ the level-32 representation is modified by an unramified norm character, trivial on maximal-order units. Keep the *same vector* under the twist. With $i$ the CM axis, its vector in the level-32 six-dimensional model of Tian–Yuan–Zhang, Theorems 2.4 and 2.6, is $v=(f_0-f_1)/2$. In order, use twice the six indices
-$
+
+$$
+
  d_0=j+k,\ d_1=j-k,\ d_2=i+k,\ d_3=i-k,\ d_4=i+j,\ d_5=i-j .
-$
+
+$$
+
 For $g/n\in\mathcal H_2^\times$ with $n$ odd and rational Hurwitz numerator $g$, choose $h\in\mathcal H^\times$ such that $g/n=h(1+2u)$. The six-dimensional action sends $f_d$ to $(-1)^{\operatorname{Tr}(du/2)} f_{h d h^{-1}}$, with indices taken up to total sign. Here and below $f_d$ in this shorthand uses TYZ index $d/2$. In particular if $Y=2(h^{-1}g-n)$ then the sign exponent for the purely imaginary $d$ is $-(d\cdot Y)/(4n)$ in $\mathbf Z_2$. One finds $h$ by checking that the coordinates of $Y$ are all $0\bmod4$ or all $2\bmod4$.
 
 At $73$ represent $i$ by $\operatorname{diag}(-27,27)$ and $j$ by $\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$. This puts the ramified branch of $\eta$ second. On maximal-order units the span of the newvector is the finite principal series induced from the Borel character $\chi_{73}(d)$. Indeed the newvector has this stabilizer and character, induction gives a nonzero quotient, and the finite principal series for the distinct characters $1,\chi_{73}$ is irreducible. Its basis consists of $74$ lines, represented by $v_x=(x,1)$ and $v_\infty=(1,0)$. Choose a determinant-one matrix taking $(1,0)$ to each representative. If $g v_x=t v_{x'}$, its action is $e_x\mapsto(\det(g)/t\mid73)e_{x'}$, from the lower-right entry after the two determinant-one changes of basis. The original newvector is $e_\infty$.
@@ -19,13 +23,17 @@ The Hurwitz order has right and left class number one by norm-Euclidean division
 ## Exact eigenspace certificate
 
 Number states by $74d+x$ with $0\le d<6$ and $x=\infty$ numbered $73$. The least representative in each orbit is, successively, $0,1,\ldots,36,73$. There is no sign obstruction on the stabilizers. In this order the integral values of the covector are
-$
+
+$$
+
 \begin{split}
  &(2,-2,-2i,1+2i,-1,-1,2i,1-2i,1+2i,1+2i,0,-1,2i,0,0,3,\\
  &\quad 2i,-1+2i,-1,-2i,1,-1+2i,0,-2i,1+2i,-1,0,-2,0,1,\\
  &\quad 1-2i,-3,2i,3,-3,-1,-2i,2).
 \end{split}
-$
+
+$$
+
 All $74$ pairs in each of the three coordinate planes have the same value modulo two on the two signs of the index. Thus $v$ and all its compact translates, including the independent compact translates at $73$, have Gaussian integral values. Denote this fixed covector by $\Lambda$.
 
 For $\ell=3,5$, enumerate one left-unit representative $\beta$ of each integral norm-$\ell$ quaternion. The Hecke matrix on a covector $A$, evaluated at a representative $s$, is $\sum_\beta A((\beta/\ell)_2(\beta/\ell)_{73}s)$. In fact $\bar\beta$ has as lattice the neighbor with residual line $\ker\beta$; left multiplication by $\bar\beta^{-1}=\beta/\ell$ removes it. The proof uses sphericality of the *untwisted* test at $3$. At $3$ its arithmetic eigenvalue is zero. At $5$ the primary generator is $-1+2i$, its sign under $\eta^c$ is $+1$ and the conjugate prime has sign $-1$. Thus its arithmetic eigenvalue is $4i$. Exact integer arithmetic gives $T_3\Lambda=0$ and $T_5\Lambda=4i\Lambda$. Reducing the stacked matrix $(T_3,T_5-4i)$ modulo $1009$, with $i=469$, gives rank $37$. Hence the common kernel over $\mathbf Q(i)$ has dimension one. The original form is in it by its Hecke eigenvalues and the fixed local choices, so $\Lambda$ computes the required normalization. This finite test only selects the line after specifying its vector types.
@@ -33,14 +41,22 @@ For $\ell=3,5$, enumerate one left-unit representative $\beta$ of each integral 
 ## The original full sums
 
 For $\beta=x+yi+(z+wi)j$ run over the norm-$Q$ integral representatives with $x\equiv1\bmod4$ and the other entries even. Remove $z=w=0$. In the split chart chosen by a square root $i_Q$ of $-1$, its slope is $u=-(z+i_Q w)/(x+i_Q y)$. To handle the $3$-neighbor in [R18's four-square supplement](R18-supplement-the-same-first-residue-as-a-four-square-product.md), fix the line $(1,0)$ there and take
-$
+
+$$
+
  i=\begin{pmatrix}0&1\\-1&0\end{pmatrix},\qquad
  j=\begin{pmatrix}1&1\\1&-1\end{pmatrix}\quad\bmod3 .
-$
+
+$$
+
 There is a unique norm-three left-unit representative $\beta_3$ such that $\beta_3\beta$ kills that line, since $\beta$ is invertible at $3$. Let $g=\beta_3\beta/(3Q)$. The generator of the resulting index-$3Q$ lattice can be removed at both places at once, giving exactly the old compact components $g_2,g_{73}$. Twisting back by $\chi_{-3}(\det)$ on the *original* adele contributes $(Q\bmod 3\mid 3)$: pick the $3$-neighbor with determinant $3$, where $\chi_{-3,3}(3)=1$, and $g_Q$ with determinant $Q$, where the character is unramified. The unit torus representatives at $Q$ have trivial twist. R18's four-square supplement already summed the four old torus translates with the global-unit quotient, so its multiplicity two is retained. In particular the contribution of $\beta$ to $[u]$ is
-$
+
+$$
+
  (Q\mid3)\,\Lambda\big((g_2,g_{73})((f_0-f_1)\otimes e_\infty)\big).
-$
+
+$$
+
 Taking the least positive $i_Q$, the least positive primitive root as angle generator, and the first residue in $\mathbf Z[i]/((Q-1)/4)$ gives
 
 | $Q$ | generator | first residue | order of the pair |

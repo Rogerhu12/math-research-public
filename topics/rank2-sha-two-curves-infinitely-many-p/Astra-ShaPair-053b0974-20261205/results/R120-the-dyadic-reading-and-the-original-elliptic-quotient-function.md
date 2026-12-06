@@ -3,16 +3,24 @@
 Work in the completely old-split plus branch for the primitive $137\times 1$ Hamilton table. Let $x_0$ be the marked Gaussian CM point on a classical fine modular curve, represented by $E_*:y^2=x^3-x$. Use full $32$ and $137$ level, and allow one further fixed auxiliary refinement below. The parent and the finite data may be defined over one fixed finite Galois extension $L/\mathbf Q$, containing $\mathbf Q(i)$. Write $x_b$, $b\in\mathbf F_Q^\times$, for its nonhorizontal $Q$-neighbours. The reference label is the original $j$-fixed slope $r_0=i_Q$, with $b=r_0/r$ for the slope second-coordinate divided by first-coordinate. The Hamilton weights are $w_b=2\operatorname{Im}\Phi(v_b)$. They sum to zero, are constant on $\mu_4$-orbits, and $\prod_b b^{w_b}=B_{\mathrm{Im},Q}^4$. Use $E=E_{137}$, the original nontorsion $T=[i]R$, and $J_T=\operatorname{Pic}^0(E,[T]+[-T])$, with $\operatorname{div}f$ oriented by $f(T)/f(-T)$.
 
 Two assertions hold on this classical curve after the single fixed refinement. First, the complete original signs $w_b$ are determined by a fixed finite dyadic thickening of the actual marked moduli points $x_b$. Second, there are finitely many nonconstant maps $\varphi_j:X\to E$ over $L$, obtained from the original automorphic quotient by Hecke translations and algebraic translations on $E$, and a function $U\in L(X)^\times$ with
-$
+
+$$
+
    \operatorname{div}U=\sum_{j=1}^h \varphi_j^*([T]-[-T]),\qquad
    \varphi_j(x_0)=T,\qquad \operatorname{ord}_{x_0}U=h,                  \tag{1}
-$
+
+$$
+
 where $h$ is a fixed power of 2. For all sufficiently large $Q$ completely split in $L$, the same original Hamilton table and the same marked points give
-$
+
+$$
+
   \left[\sum_{b,j}w_b[\varphi_j(x_b)]\right]
        =\iota\left(\prod_b U(x_b)^{w_b}\right)\ \text{in }J_T,\qquad
   \overline{\prod_b U(x_b)^{w_b}}_{\lambda}=B_{\mathrm{Im},Q}^{\,4h}.  \tag{2}
-$
+
+$$
+
 The identity before reduction takes place over the field of the neighbours. The power of two $h$ is prime to every odd study prime. Neither the individual product nor its field of definition is fixed as $Q$ varies.
 
 **The dyadic reading.** Fix a dyadic local field $F$ giving good reduction for $E_*$, containing the chosen old torsion, and enlarge it unramified until residue Frobenius of $\overline E_*$ is a scalar. This is possible for a fixed supersingular elliptic curve. One may also see it by first defining all geometric endomorphisms over the residue field, since its Frobenius then belongs to the centre of the quaternion algebra. Good reduction and specialization of prime-to-2 torsion now imply that every odd cyclic prime-order subgroup of $E_*$ is defined over $F$. Its individual generators need not be $F$-rational. Each quotient isogeny $\varphi_C:E_*\to E_*/C$ therefore extends over $\mathcal O_F$ and carries the whole fixed old level with it. The chosen completion of $L$ may be taken to contain $F$. The argument applies to the underlying old marked point after forgetting a later auxiliary level.
@@ -26,9 +34,13 @@ Here is a uniform thickness recovering the finite group-scheme map from the clas
 We can require all the individual maps to be unramified at the marked parent without changing the original Hamilton data on that parent. Before freezing the common curve, choose one auxiliary good prime away from $2,137$ and its away-dyadic translations passing along a sequence of Gaussian CM descendants of unbounded conductor. On the previous common curve they give infinitely many distinct points, whereas the union of ramification loci of the finitely many nonconstant maps is finite. Freeze one translation landing outside that union. The translation commutes with each dyadic representative. Precompose all the maps with it on a fixed further fine cover, keeping the old parent for the map back to the Hamilton data. This finite-level correspondence map is étale at the characteristic-zero CM point when level is fine. The new parent marks, fields and levels are all fixed. Translate the maps separately by constants on $E$ to send the parent to $T$. Their sum stays constant.
 
 For the algebraically trivial divisor class $[T]-[-T]$, pullback by a sum of maps is the sum of the pullbacks in the Picard group, by the theorem of the square. The constant sum of the maps thus implies that the divisor on the right of (1) is principal. After a fixed field extension a function $U$ with this divisor exists. Its order at the parent is precisely $h$, as $T\ne -T$ and every map is unramified there. A direct check also fixes the orientation of its use in (2). Choose one fixed reference $z$ whose images avoid the two marks. Away from their preimages the relative Picard morphism
-$
+
+$$
+
      x\longmapsto \left[\sum_j[\varphi_j(x)]-\sum_j[\varphi_j(z)]\right]
-$
+
+$$
+
 has constant zero image in $E$; it is a morphism to $\mathbf G_m$. Its divisor as a rational function is the right side of (1). Locally each simple crossing of $T$ contributes the local parameter with positive order, and a crossing of $-T$ contributes with negative order, by the oriented quotient of the two rigidifications. The same description with local intersection multiplicities holds at ramification or simultaneous crossings. Thus its value is $U(x)/U(z)$. Taking the original zero-sum weighted divisor proves the first assertion of (2). For large $Q$ the neighbours avoid the finitely many zeros and poles, since their CM conductor varies with $Q$.
 
 At the completely split prime $\lambda$ the parent is the canonical ordinary lift, and the horizontal étale quotient returns to the same marked parent by splitting in the fixed Gaussian ray fields. For any integral smooth coordinate $s$ vanishing there, $s(x_b)/s(x_1)$ reduces to $b$. This follows from the nonhorizontal Serre–Tate quotients of the split height-two group, whose parameters are $\zeta_Q^{ub}$ for a common $u\ne0$. For large $Q$ we may write $U=s^h V$ with $V$ an integral unit on that formal neighbourhood. The values $V(x_b)$ have common nonzero residue. The augmentation-zero identity now gives the second assertion of (2). Exclude only primes bad for the fixed parameter, function, maps, level and field. Enlarging the fixed splitting field is compatible with the Kummer prime selection of the original Miller comparison.

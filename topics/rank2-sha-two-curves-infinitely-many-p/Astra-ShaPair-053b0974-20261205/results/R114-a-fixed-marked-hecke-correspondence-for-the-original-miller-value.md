@@ -1,22 +1,34 @@
 # A fixed marked Hecke correspondence for the original 137 Miller value
 
 Let $K=\mathbf Q(i)$, $E=E_{137}$, and use the original $137\times1$ representation $\Pi=\operatorname{AI}_K^{\mathbf Q}(\rho\eta^c)$, where $\eta((\alpha))=(\alpha\bmod\lambda_{137}/137)$. Put $n=32\cdot137$ and $X=X_1(n)$. The two marked points and the torus correction are
-$
+
+$$
+
  P=(-3136/25,77112/125),\qquad T=[i](-38025/289,2151240/4913),
  \qquad c=(1073-840i)/(1073+840i).
-$
+
+$$
+
 For a good split prime $Q$ write $a_Q=Q+1-\#E(\mathbf F_Q)$, $N_Q=Q+1-a_Q$, and $Z_Q=c^{N_Q}f_{N_Q,P}(T)/f_{N_Q,P}(-T)$, with the Gaussian embedding fixed in the Miller comparison. Here $\operatorname{div} f_{N_Q,P}=N_Q([P]-[O])$ in characteristic $Q$.
 
 There are a fixed finite Galois extension $L/\mathbf Q$, a map $\varphi:X_L\to E_L$ through the cotangent and Jacobian quotient for $\Pi$, and two fixed $L$-points $x,x_0$ with $\varphi(x)=P,\ \varphi(x_0)=O$. For every sufficiently large prime $Q$ splitting completely in $L$, set $B_Q=T_Q-a_Q$, with the unnormalized degree-$Q+1$ correspondence. There are rational functions $m_Q$ on $E_L$ and $v_Q$ on $X_L$, unique up to constants, such that
-$
+
+$$
+
  \operatorname{div}m_Q=\varphi_*B_Q([x]-[x_0]),\qquad
  \operatorname{div}v_Q=B_Q^t\varphi^*([T]-[-T]),                                  \tag{1}
-$
-$
+
+$$
+
+
+$$
+
  d\log v_Q=B_Q^t\varphi^*\left(\frac{y_T\,dx}{y(x-x_T)}\right),\qquad
  \frac{v_Q(x)}{v_Q(x_0)}=\frac{m_Q(T)}{m_Q(-T)},\qquad
  c^{N_Q}\frac{v_Q(x)}{v_Q(x_0)}\equiv Z_Q\pmod{\mathfrak Q}.                      \tag{2}
-$
+
+$$
+
 The $x,y$ inside the differential are Weierstrass coordinates. The two ratios have valuation zero. The prime $\mathfrak Q\mid Q$ is taken above the prescribed embedding of $K$. The fully split condition puts this assertion on the plus branch with $\xi=1$.
 
 **The fixed quotient and marks.** Let $A_\Pi$ be the newform quotient of $J_1(n)$. Its coefficient field is contained in $K$. The series at a split prime has the two algebraic CM terms, a primary generator and its conjugate times the finite signs. At 5 those signs are opposite since $(5/137)=-1$, and either primary factor has imaginary part of absolute value 2. This gives $a_5(\Pi)=\pm4i$ and coefficient field $K$. Over $K$ the two-dimensional representation attached to one embedding of the newform separates into the CM character of $E_1$ times $\eta^c$ and its conjugate. For the other coefficient embedding the same two CM types occur up to finite characters. On a fixed finite extension containing $K$ that kills these characters and the quadratic twist from $E_1$ to $E$, the four-dimensional rational Tate module of $A_\Pi$ consists of two copies of that of $E$. One can check this at a single rational Tate prime split in $K$. The isogeny theorem then gives $A_\Pi\sim E^2$ over this fixed extension. A nonzero homomorphism $A_\Pi\to E$ after clearing its fixed isogeny denominator gives a nonconstant map from $X$ using the Abel–Jacobi map. Translate its value at a fixed algebraic point $x_0$ to $O$; its surjectivity supplies a fixed algebraic $x$ above $P$. Enlarge $L$ once to contain the maps and marks, all the old finite character fields, and $\mathbf Q(\mu_n)$, and take the normal closure. At a completely split $Q$, each old character is trivial and $a_Q(\Pi)=a_Q(E_1)=a_Q(E)$ as a rational integer. The operator $T_Q$ on the entire quotient is therefore $[a_Q]$. The diamond at $Q$ acts trivially, so the transpose equals $T_Q$.
@@ -28,9 +40,13 @@ Both divisors in (1) have degree zero and zero Jacobian class. For the second us
 **Interchanging the two marked divisors.** Let $\omega_T$ be the differential with residues $+1,-1$ at $T,-T$, respectively, and purely imaginary periods. It differs from $y_T\,dx/[y(x-x_T)]$ by a holomorphic differential. Every pullback by $\varphi$ of a holomorphic differential on $E$ is killed as a differential by $B_Q^t$. The trace of a differential under the finite correspondence preserves the real normalization of periods and takes the residue divisor to its transpose image. Thus $B_Q^t\varphi^*\omega_T-d\log v_Q$ is holomorphic with purely imaginary periods on a compact curve; it is zero. This gives the first equation in (2), including its algebraic normalization.
 
 Take a path from $x_0$ to $x$ avoiding the finitely many relevant divisors in its interior, using the lifted branches with their multiplicities. The image chain in $E$ under $\varphi_* B_Q$ has holomorphic integral zero as a complex number: the pulled-back differential is killed before integration. Choose lifts $z_j$ of the endpoints from these paths with signed multiplicities $b_j$. Then $\sum b_j=0=\sum b_jz_j$. For the sigma function of $E(\mathbf C)$, a constant multiple of $m_Q(z)$ is $\prod_j\sigma(z-z_j)^{b_j}$, since both quasiperiod multipliers vanish. Writing $t$ for a lift of $T$ gives
-$
+
+$$
+
  \omega_T=d\log\big(\sigma(z-t)/\sigma(z+t)\big)+c_T\,dz.
-$
+
+$$
+
 The holomorphic correction integrates to zero. Exponentiating the integral on the lifted chain and using the oddness of sigma therefore gives $m_Q(t)/m_Q(-t)$. On the original path the same exponential is $v_Q(x)/v_Q(x_0)$ by the differential identity. This also proves independence of every path and scalar used above.
 
 **The angular comparison that remains.** Let $B_{\mathrm{Im},Q}$ be the original product of angular residues from the fixed signed 137 Brandt vector. On this subfamily its proposed identity becomes the concrete comparison of $B_{\mathrm{Im},Q}^4$ with the reduction of $c^{N_Q}v_Q(x)/v_Q(x_0)$. The two characteristic-zero divisors keep the unweighted Hecke correspondence. The Brandt product retains its individual $Q$-directions, their original torus signs and their multiplicative residue labels. A comparison must recover those directions. In particular $K_Q=\mathbf Q_Q\times\mathbf Q_Q$ at these $Q$; it does not embed into the division quaternion algebra over $\mathbf Q_Q$. R108 places the prescribed dyadic toric functional on the Hamilton representation. Merely choosing a preimage $x$ above $P$ supplies no assertion about this functional.
