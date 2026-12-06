@@ -1,0 +1,31 @@
+{
+  "all_145_actual_loading_points_available": false,
+  "identical_configuration_release_references": {},
+  "release_selection": {
+    "9": [
+      "original outward angle 45.0"
+    ]
+  },
+  "states": [
+    {
+      "C_over_C0": 1.0000184335848097,
+      "amplitude_ratio": 1.000018433584812,
+      "complete": true,
+      "hand": "polar",
+      "index": 9,
+      "potential_J": 2.645025381864825e-11,
+      "projected_inf": 4.311697904239262e-06,
+      "signed_finger_N": [
+        0.0001297234086853736,
+        0.00012695442958911355
+      ],
+      "spectrum": "neutral_or_unresolved",
+      "stage": "complete",
+      "state": "887338b855180e9ee2b087bcc09feabf37fca69dee7531186cc2004a20223c79.npz",
+      "stationary_axes": {
+        "angular_probe": true,
+        "radial_probe": true
+      }
+    }
+  ]
+}

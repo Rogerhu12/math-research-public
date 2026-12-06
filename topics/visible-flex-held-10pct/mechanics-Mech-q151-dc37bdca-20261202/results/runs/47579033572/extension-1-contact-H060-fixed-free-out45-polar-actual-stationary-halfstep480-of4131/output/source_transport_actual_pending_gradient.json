@@ -1,0 +1,24 @@
+{
+  "index": 5,
+  "mapped_tiles": 650,
+  "max_abs_gradient_difference": 0.0,
+  "passed": true,
+  "peak_differences": {
+    "exterior_max": 0.0,
+    "exterior_min": 0.0,
+    "interior_max": 0.0,
+    "interior_min": 0.0,
+    "middle_max": 0.0,
+    "middle_min": 0.0
+  },
+  "raw_registered": "a551394616cba5046a81bcf876500b79392f7316534d6cc852bdd831172b51ee",
+  "raw_replayed": "a551394616cba5046a81bcf876500b79392f7316534d6cc852bdd831172b51ee",
+  "scalar_differences": {
+    "bending_J": 0.0,
+    "membrane_J": 0.0,
+    "min_area_ratio": 0.0,
+    "shell_J": 0.0
+  },
+  "total_energy_difference_Nmm": 0.0,
+  "x_sha256": "e45309eb6ebe7e45e7e79973d69cfb87f4b76ac4cc28a25955fc9d0bef772f68"
+}

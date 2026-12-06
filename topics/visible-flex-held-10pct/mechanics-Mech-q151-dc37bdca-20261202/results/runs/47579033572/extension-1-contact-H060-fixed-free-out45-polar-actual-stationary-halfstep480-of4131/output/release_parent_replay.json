@@ -1,0 +1,25 @@
+{
+  "full_held_cycle_available": false,
+  "hand": "polar",
+  "held_operator": "1b46a29857d7becbac0f97b20bdb7e47440d5ceb64b071e521309876cfb32759",
+  "held_stationarity": 7.041103132159011e-06,
+  "loaded_index": 9,
+  "loaded_theta_deg": 45.0,
+  "model": "e06f47a5ead3c9c23dd7ffb2bee8abc5a63885ae44e4521177cfdc40d8154d1c",
+  "new_parent_shell_traversals": 0,
+  "source": {
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "endpoint": "path_objects/cbfde7f4739a7ccb01c343d1008c4d3867a3acf0a20f993864f9fb491132ee9b.npz",
+    "held_stability": "not_assessed_on_this_ordinary_stationary_field",
+    "index": 9,
+    "material": "25866de0a87f4c2bbdd7ebabdf9994cdbc0a8d74aac29872b57ccf77db522f5c.npz",
+    "operator": "1b46a29857d7becbac0f97b20bdb7e47440d5ceb64b071e521309876cfb32759",
+    "raw_material_g": "88f7b1863b7c65f07236da3d44c97898f6235f7f452f5465906fabcc0d563496",
+    "source_members": {
+      "phase_release_candidates.json": "745091a5d82677138c51ad8644747eb21df36b709b2c2ca2a84ffaee8517e39b",
+      "source_faces_009_source_predecessor.json": "59eb23358acf8acbf2a7f563ff2323c8ae72c0ad2aa06be6e5759728d2f0317a",
+      "source_step_009.json": "85c0868fffa07f6fca881ee9aae03abce7fb9f9655b03e39ab96e7e03c207b2a"
+    },
+    "x_sha256": "f653b1ea65c5d2164f93c828756a2807099c004cd8f6acbca9ded3a63e7b1749"
+  }
+}
