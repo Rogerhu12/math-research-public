@@ -1,0 +1,54 @@
+{
+  "body": "H020",
+  "h_mm": 0.2,
+  "degree": 0,
+  "run_id": 47606232291,
+  "source_commit": "5d122a26835776d5b2b946e8cf2bcd0ab100d497",
+  "script_sha256": "e3ed332bca51eb7ab0c3f4eced3cdc2956f33160825fd0246865eb9f0a191868",
+  "parameter_sha256": "93acb14c4d58e6709cbf58c2ca0ef38102ec118f56bad0230f27fae188c99ea5",
+  "controls": [
+    23,
+    24
+  ],
+  "official_archive": {
+    "id": 15974139585,
+    "bytes": 215422035,
+    "sha256": "d29f8e0648b8eac87ed5f85b27af6076f3bdc12734690a89542eea6da0d8e1d6"
+  },
+  "sources": {
+    "manifest": {
+      "ref": "0606e4a8df1e4a1f7031e743ed8a7b1f2041f819",
+      "path": "results/runs/47606232291/extension-1-H020-a0-original-peak-and-endpoint-material-comparisons/run.json",
+      "bytes": 21921,
+      "sha256": "22761fdfe33836d8b1eda42fba139278c935b41ad1fa525fd6858629ce06c871"
+    },
+    "summary": {
+      "ref": "df2eb6b48f45f7fa5990c41ea46a9ece6d82f6b3",
+      "path": "results/runs/47606232291/extension-1-H020-a0-original-peak-and-endpoint-material-comparisons/output/H020_0_actual_fixed_curve_material_comparison.json",
+      "bytes": 10756,
+      "sha256": "388a2539d91d5e339df88cc9377e904820581052131bb7a79f7e9ac3f6d78f8e",
+      "member": "H020_0_actual_fixed_curve_material_comparison.json"
+    },
+    "identity": {
+      "ref": "df2eb6b48f45f7fa5990c41ea46a9ece6d82f6b3",
+      "path": "results/runs/47606232291/extension-1-H020-a0-original-peak-and-endpoint-material-comparisons/output/curve_identity.json",
+      "bytes": 10145,
+      "sha256": "3c7844521b54521ec826f4172643ed8b6be01b75b12821b46062d92c8e2b46e1",
+      "member": "curve_identity.json"
+    },
+    "i23": {
+      "ref": "df2eb6b48f45f7fa5990c41ea46a9ece6d82f6b3",
+      "path": "results/runs/47606232291/extension-1-H020-a0-original-peak-and-endpoint-material-comparisons/output/fields/i23/material_midpoint_responses.json",
+      "bytes": 21682,
+      "sha256": "7676390285934c167ca3d456b7c89c468d502cf2d2e019e698c85b7dbebe82c0",
+      "member": "fields/i23/material_midpoint_responses.json"
+    },
+    "i24": {
+      "ref": "df2eb6b48f45f7fa5990c41ea46a9ece6d82f6b3",
+      "path": "results/runs/47606232291/extension-1-H020-a0-original-peak-and-endpoint-material-comparisons/output/fields/i24/material_midpoint_responses.json",
+      "bytes": 22117,
+      "sha256": "735d0ba7e713813bb64f2cb56efd861a2b9750bac194ff0bb2078e42f703010d",
+      "member": "fields/i24/material_midpoint_responses.json"
+    }
+  }
+}

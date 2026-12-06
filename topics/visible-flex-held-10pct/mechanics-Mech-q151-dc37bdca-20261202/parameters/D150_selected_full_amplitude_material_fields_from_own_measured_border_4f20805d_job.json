@@ -1,0 +1,20 @@
+{
+  "name": "D150-actual-selected-positive-amplitudes-with-matching-source-gradients",
+  "script": "amplitude_selected_positive_peak_fields_from_verified_source_shards_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/D150_selected_full_amplitude_material_fields_from_own_measured_border_4f20805d.json",
+    "--plan-sha",
+    "f5b4fe1457b19b886027d2a62b172ce41e9c22f18f781acda66c3755f67ca998",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "265"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "run_id": 47615756103,
+  "source_commit": "9c726aa8199e5d8dc3e6a826f1a629035a1bae89",
+  "script": "scripts/amplitude_actual_fine_phase_torque_peak_material_comparison_4f20805d.py",
+  "script_sha256": "b8e1408c90658ede2ae63a86f8eb73e48a9dc7d191f15d985402a9744734e47b",
+  "request_sha256": "2e62ea7fe49e1af5b666eb232d2443a958264324887025bf0cc626e42e235d6d",
+  "cases": [
+    {
+      "body": "H010",
+      "h_mm": 0.1,
+      "degree": 20,
+      "index": 8,
+      "leg": "out",
+      "case": "H010-true-fine-history-free-amplitude-torque-peak-own-next-material-space",
+      "manifest": {
+        "ref": "ff231db38bab1523caff96b4ab90edda8412facc",
+        "path": "results/runs/47615756103/extension-1-H010-true-fine-history-free-amplitude-torque-peak-own-next-material-space/run.json",
+        "bytes": 14572,
+        "sha256": "efc6dc81b43895e149dff8e2ebed04f1810e17e316db3bb06e21d858cf44b40b"
+      },
+      "response": {
+        "ref": "8e37735601d32c97523a43f86602adc17ee828ba",
+        "path": "results/runs/47615756103/extension-1-H010-true-fine-history-free-amplitude-torque-peak-own-next-material-space/output/selected_fine_phase_peak_material_response.json",
+        "bytes": 22373,
+        "sha256": "bd290de765250f42ea7cdb3b7dc6204792cb0be078f2b362478abe736c60afce"
+      },
+      "parameter": {
+        "path": "parameters/H010_actual_fine_phase_torque_peak_next_material_space_4f20805d.json",
+        "sha256": "8c9cce18fb0a654fc378423f93a609bc96d6ada4a10f1f84587c5b749d4379bf"
+      },
+      "archive": {
+        "id": 15976122319,
+        "name": "q151-extension-47615756103-1-H010-true-fine-history-free-amplitude-torque-peak-own-next-material-space",
+        "bytes": 497903128,
+        "sha256": "0819181c089076a932061e0039a3a53339c626e68e201d445a069504b87c10ca"
+      }
+    },
+    {
+      "body": "H080",
+      "h_mm": 0.8,
+      "degree": 20,
+      "index": 136,
+      "leg": "return",
+      "case": "H080-true-fine-history-free-amplitude-torque-peak-own-next-material-space",
+      "manifest": {
+        "ref": "05c02f2fdcfc7420a832ee9da8f4c67f60548a8f",
+        "path": "results/runs/47615756103/extension-1-H080-true-fine-history-free-amplitude-torque-peak-own-next-material-space/run.json",
+        "bytes": 14572,
+        "sha256": "dc97f351006c5e57698e586a091f4c07c7283066ad8770a3c13ae5a7ba4cb677"
+      },
+      "response": {
+        "ref": "8e37735601d32c97523a43f86602adc17ee828ba",
+        "path": "results/runs/47615756103/extension-1-H080-true-fine-history-free-amplitude-torque-peak-own-next-material-space/output/selected_fine_phase_peak_material_response.json",
+        "bytes": 22237,
+        "sha256": "87da96b48b05ff34b8d0e1ed05f02331a67e277fe3d0104e2166836bde748c41"
+      },
+      "parameter": {
+        "path": "parameters/H080_actual_fine_phase_torque_peak_next_material_space_4f20805d.json",
+        "sha256": "c2d7e97f49d5669faf7bcd0f979391c49d788efaeeccd36d9aa01defc603afd1"
+      },
+      "archive": {
+        "id": 15976111315,
+        "name": "q151-extension-47615756103-1-H080-true-fine-history-free-amplitude-torque-peak-own-next-material-space",
+        "bytes": 498193651,
+        "sha256": "76e08249cc0bc2114793a92a05cf734c79e8b72be5c817939c3ed643b5c8b020"
+      }
+    }
+  ]
+}

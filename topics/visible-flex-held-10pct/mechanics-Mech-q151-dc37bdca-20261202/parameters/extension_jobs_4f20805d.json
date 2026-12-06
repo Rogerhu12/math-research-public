@@ -1,111 +1,131 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "253a: restore the registered source-receipt publication snapshots through their already validated directory, then retry the four 252 grip continuations whose solver steps were skipped before any shell calculation.",
+  "purpose": "253: accept original H020 terminal and D150 half-field comparisons, two original fine-phase torque peaks, 256 chronological held controls and four original releases; run only the selected H080 local refinement, positive fixed-amplitude fields, connected M15 roots and a data-only plot.",
   "jobs": [
     {
-      "name": "contact-H040-soft-free-from-actual-235-parent-to-first-return",
-      "script": "contact_four_sequential_235_grips_from_their_two_actual_archives_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H040_soft_free_A_original_penalty_repr_4f20805d.json",
-        "--registration-sha256",
-        "9225340cc2504990c825b47c2039ea78238e9cd7686edff73f079abb8851a19b",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H040_soft_free_235_two_actual_held_archives_to_first_return_4f20805d.json",
-        "--resume-sha256",
-        "4f92a98019de2b8de50d75e7e2d41ee3776d1d3329c085b720f6161ea4af70c2"
-      ]
-    },
-    {
-      "name": "contact-H020-fixed-sync-from-actual-235-parent-to-first-return",
-      "script": "contact_four_sequential_235_grips_from_their_two_actual_archives_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H020_fixed_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
-        "--registration-sha256",
-        "aaee482ef195f088456030b246ff502fb77de4164729d3bbb916ed9d8569d69e",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H020_fixed_sync_235_two_actual_held_archives_to_first_return_4f20805d.json",
-        "--resume-sha256",
-        "6b2e000b1433cad7e86816983448a33db920a7ac1a02aae99c39240a4efbd12f"
-      ]
-    },
-    {
-      "name": "contact-H040-fixed-sync-from-actual-235-parent-to-first-return",
-      "script": "contact_four_sequential_235_grips_from_their_two_actual_archives_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H040_fixed_sync_first_cycle_from_natural_A_4f20805d.json",
-        "--registration-sha256",
-        "4568b1b5e70fedf39c7a9480ec95dc98a4a5c176f4bfe7808188cec95dbf6692",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H040_fixed_sync_235_two_actual_held_archives_to_first_return_4f20805d.json",
-        "--resume-sha256",
-        "49890cff2c33d8af19b3f2121e14d967d8a66843132dac890b7fb529e1db9068"
-      ]
-    },
-    {
-      "name": "contact-H060-fixed-sync-from-actual-235-parent-to-first-return",
-      "script": "contact_four_sequential_235_grips_from_their_two_actual_archives_4f20805d.py",
+      "name": "read-H080-actual-70-to90-fine-steps-and-independent-8192-free270",
+      "script": "read_H080_actual_half_steps_through90_and_free270_completed_8192_source_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H060_fixed_sync_235_two_actual_held_archives_to_first_return_4f20805d.json",
+        "{task}/parameters/read_H080_actual_half_steps_through90_and_free270_completed_8192_source_4f20805d.json",
         "--plan-sha256",
-        "ddded64d88b52eea3d941193c83a2b412b752fd94b2e7f48f59f677fe558ad0e",
+        "02df7d567ac3d855607592503cdae7529e61f5fb67e7e4de454077136e68f0a8",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "contact-H080-fixed-sync-return310-three-peak-windows-12-Cartesian-directions",
+      "script": "contact_H080_fixed_sync_return310_three_measured_strain_peaks_12_displacements_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_fixed_sync_return310_three_measured_strain_peaks_12_displacements_4f20805d.json",
+        "--plan-sha256",
+        "8d2d9a5982a38d6d189a701fbe537f14876efda8362ba1a677d9ee3edd047728",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--minutes",
+        "270",
         "--tile-rings",
         "4",
         "--kernel-cache-mib",
-        "-1",
+        "12000"
+      ]
+    },
+    {
+      "name": "H040-actual-selected-positive-amplitudes-with-matching-source-gradients",
+      "script": "amplitude_selected_positive_peak_fields_from_verified_source_shards_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H040_selected_positive_amplitudes_with_their_own_source_gradients_4f20805d.json",
+        "--plan-sha",
+        "55329a1885f3ca312896d3630b183489cd19e86001fa90feeb93dcda083d8ed2",
+        "--max-steps",
+        "80",
         "--minutes",
-        "270"
+        "265"
+      ]
+    },
+    {
+      "name": "H080-actual-selected-positive-amplitudes-with-matching-source-gradients",
+      "script": "amplitude_selected_positive_peak_fields_from_verified_source_shards_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H080_selected_positive_amplitudes_with_their_own_source_gradients_4f20805d.json",
+        "--plan-sha",
+        "eb0192dcca5e853b17a51f40da5f8321fe2df66e81b0b2db278e3fe12f991260",
+        "--max-steps",
+        "80",
+        "--minutes",
+        "265"
+      ]
+    },
+    {
+      "name": "D150-actual-selected-positive-amplitudes-with-matching-source-gradients",
+      "script": "amplitude_selected_positive_peak_fields_from_verified_source_shards_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/D150_selected_full_amplitude_material_fields_from_own_measured_border_4f20805d.json",
+        "--plan-sha",
+        "f5b4fe1457b19b886027d2a62b172ce41e9c22f18f781acda66c3755f67ca998",
+        "--max-steps",
+        "80",
+        "--minutes",
+        "265"
+      ]
+    },
+    {
+      "name": "a90-M15-same-wall-connected-minimum-and-saddle-from-measured-added-work",
+      "script": "fold_a90_M15_actual_connected_pair_from_measured_material_work_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a90_M15_actual_connected_pair_from_measured_material_work_4f20805d.json",
+        "--request-sha",
+        "7816b55c0815e7ec326a54593048a51db32202a34ba814a68fb8dd69d9be05b1",
+        "--minutes",
+        "265"
+      ]
+    },
+    {
+      "name": "plot-256-actual-grip-loads-with-existing-fold-figure",
+      "script": "plot_actual_grip_prefix_256_and_register_existing_fold_figure_4f20805d.py",
+      "args": [
+        "--plan",
+        "parameters/plot_actual_grip_prefix_256_and_register_existing_fold_figure_4f20805d.json",
+        "--sha256",
+        "a295454d5566e50be784753dc0584581b27da59307aee561ff32ed085aa0d055",
+        "--out",
+        "{out}"
       ]
     }
   ]

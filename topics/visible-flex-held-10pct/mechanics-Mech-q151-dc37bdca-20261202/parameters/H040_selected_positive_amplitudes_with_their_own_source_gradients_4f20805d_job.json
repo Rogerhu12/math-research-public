@@ -1,0 +1,20 @@
+{
+  "name": "H040-actual-selected-positive-amplitudes-with-matching-source-gradients",
+  "script": "amplitude_selected_positive_peak_fields_from_verified_source_shards_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H040_selected_positive_amplitudes_with_their_own_source_gradients_4f20805d.json",
+    "--plan-sha",
+    "55329a1885f3ca312896d3630b183489cd19e86001fa90feeb93dcda083d8ed2",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "265"
+  ]
+}

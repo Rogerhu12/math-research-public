@@ -1,0 +1,16 @@
+{
+  "jobs": [
+    {
+      "name": "plot-256-actual-grip-loads-with-existing-fold-figure",
+      "script": "plot_actual_grip_prefix_256_and_register_existing_fold_figure_4f20805d.py",
+      "args": [
+        "--plan",
+        "parameters/plot_actual_grip_prefix_256_and_register_existing_fold_figure_4f20805d.json",
+        "--sha256",
+        "a295454d5566e50be784753dc0584581b27da59307aee561ff32ed085aa0d055",
+        "--out",
+        "{out}"
+      ]
+    }
+  ]
+}

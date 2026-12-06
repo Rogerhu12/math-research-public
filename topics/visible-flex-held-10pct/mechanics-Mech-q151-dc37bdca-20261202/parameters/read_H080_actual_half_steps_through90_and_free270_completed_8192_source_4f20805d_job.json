@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-actual-70-to90-fine-steps-and-independent-8192-free270",
+  "script": "read_H080_actual_half_steps_through90_and_free270_completed_8192_source_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_actual_half_steps_through90_and_free270_completed_8192_source_4f20805d.json",
+    "--plan-sha256",
+    "02df7d567ac3d855607592503cdae7529e61f5fb67e7e4de454077136e68f0a8",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

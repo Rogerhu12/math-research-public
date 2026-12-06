@@ -1,0 +1,70 @@
+{
+  "schema": "same-fixed-synchronous-return310-next-local-displacement-space",
+  "archive": {
+    "run_id": 47550075227,
+    "job_id": 145767533787,
+    "source_commit": "f7927a16266e27a72a383c3d15c2a167c4c09de7",
+    "case": "contact-H080-actual-seven-rows-size-property-and-2048-terminal-spectrum",
+    "archive_id": 15953569350,
+    "archive_bytes": 361914,
+    "archive_sha256": "7a0158becfb39c56d82b5b53c31f5aae574acfa6ba9c84923fa4b116ca47a26f",
+    "archive_name": "q151-extension-47550075227-1-contact-H080-actual-seven-rows-size-property-and-2048-terminal-spectrum"
+  },
+  "accepted": [
+    "results/contact_H080_fixed_sync_return310_measured_seven_row_3584_spectrum_4f20805d.json",
+    "045a2ddd52a1d44239127a1ce5e652635105a2a90ba97a6deeb5fa78e473e453"
+  ],
+  "original_requests": {
+    "plan": [
+      "parameters/contact_H080_sync3584_pressure_angular2048_4f20805d.json",
+      "8f8835afe7964df5012a6491a67feac1c480a3667368ba4497457175836b3d94"
+    ],
+    "resume": [
+      "parameters/contact_H080_fixed_sync_return310_3584_actual2048_terminal_spectrum_4f20805d.json",
+      "0ba02f50ed57f8f55b0a3e1bd6a23bbf5f1dcfb58b419f3cbb97fda6b4891d84"
+    ],
+    "patch_registration": [
+      "parameters/contact_H080_sync_return310_terminal_spectrum_with_original_typed_patch_contract_4f20805d.json",
+      "440477f0b3c40292e1c1cafe94ef1b099070c2a0691a61a2e5bcdd89b32a028b"
+    ],
+    "row_registration": [
+      "parameters/contact_H080_return310_seven_row_archive_size_and_terminal_spectrum_4f20805d.json",
+      "91b3ba8feb9e2f3c919b2227ea6a083b90123a1c95d5a657bcdae593d26965b0"
+    ]
+  },
+  "members": {
+    "field/terminal.json": "494493c9ad20783804e04722b1cda25ca3f22b1ca9354257e7dc92ab1eb561b7",
+    "field/progress.json": "1241f3a73ec4d6198190998a257b956d160180782a29d49fc2499ecb91b8d8b4",
+    "field/control_rows/actual_seven_rows.npz": "91ed3d491f6ff49b8d91d92d23b89bb924a46be8f495159240fb66e98393a183",
+    "field/control_rows/control_replay.json": "0dd1189da3ccdb4c29eab12c66af05c2dd5de3ca9df4e0c0ea7d600a4183d039",
+    "field/states/90314dc3194272ad07ce953d8f59e4ed2f2d616dae207f79b5a53e3402924fdb.npz": "90314dc3194272ad07ce953d8f59e4ed2f2d616dae207f79b5a53e3402924fdb",
+    "field/reference_arrays/shell_gradient.npz": "00576cf69bd1eb7dedc975fe4f267c64f5859428f3c7eb282fea26e8115483ea",
+    "field/reference_arrays/contact_gradient.npz": "09dbc5333af812a21924ab7525db3b76e34681e4946d6ff7049e7c8e2bad4892",
+    "field/reference_arrays/contact_travel_gradient.npz": "2405e595b9ee0660426ff8d00bec767e1df269ea9456c9d24d6ad412adec2fa3",
+    "field/reference_arrays/fixed_gap_travel.npz": "265fda8cbd5367c1a5c00c73cb307ec68cd7b67a92c51757ada4825b6108db3a",
+    "field/reference_arrays/projected_total.npz": "9430082559e0f6039dac726ff2de1e55052d9326115a153d7ef587fa82d024b3"
+  },
+  "operators": {
+    "scripts/contact_H080_sync3584_pressure_angular1024_4f20805d.py": "2b445ad8b849519a5a5387be50b872aa8510293481629a77fd1e546d4f9fecff",
+    "scripts/contact_H080_sync3584_pressure_angular_correct_4f20805d.py": "1957e9d9ffed8d4d0e2b7237fd7f068af66f17a4b4f67a173588f4bdda3a3fde",
+    "scripts/contact_H080_sync3584_pressure_measured_4f20805d.py": "8cd3071da69a6a46865889e3a9be04171b2d724fae4e44acd7303126848fcb27",
+    "scripts/contact_H080_sync_return310_M24_pressure36_4f20805d.py": "20103470ed38ca9e830c835e7a7352ac561071744903beba8d424ad0e89e9159",
+    "scripts/contact_H080_sync_pressure36_stationary_4f20805d.py": "20822ec71df27726c03bd0a3e8c477b42a859787c6bd6d91327b24149811ccff",
+    "scripts/contact_source_fixed_tile_cache_4f20805d.py": "e999347445af026206499d663fe9b42f78f64e1ad6b5d12eed2f52ecd5a2aa8b",
+    "scripts/contact_H080_sync3584_source1024_measured_4f20805d.py": "df70764b35529e89d3a62b979dcc7f39adad4b230529872fc686134449540630",
+    "scripts/contact_H080_sync3584_pressure_angular2048_4f20805d.py": "05e9bdcbafead6a8b082694476a90686d74b10dc95311e2c64e0a35af5dc0c1d",
+    "scripts/contact_H080_sync3584_pressure_angular2048_correct_4f20805d.py": "610a4e8dcdd613f8bff4d30745c3f3289424dca5e9d604317ed607b69da795f0",
+    "scripts/contact_H080_sync_return310_original_patch_coefficients_for_terminal_spectrum_4f20805d.py": "989214e635e2a29ec668af57465d1461ae4f074777abca67e92114ac8eaad5ef",
+    "scripts/contact_H080_return310_actual2048_retained_terminal_material_tangent_4f20805d.py": "34d6a4859d425c395d87a0ee3578c0ff98e50dcc5cae6b328d3a5b57bf8c6e89",
+    "scripts/contact_H080_sync_M24_pressure_parent_4f20805d.py": "a083453d74dc704f56793a6be574daa8327b836169685db59444785f53478abb",
+    "scripts/contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+    "scripts/contact_H080_return310_seven_row_archive_size_and_terminal_spectrum_4f20805d.py": "56a0af85113e99b29e85ce1c732ba518ddb4974ffc6cdba6d6dcd2cd816b58a2",
+    "scripts/contact_material_phase_on_pressure_footprints_4f20805d.py": "f2de63bcf5509350f95e25f211dcaee7c44e7f6c441da32da348a106f6268622",
+    "scripts/contact_footprint_shell_embedding_4f20805d.py": "eb3d743a3afa7c40126c38d7df7eef9365208bbb291151a9b8c07b9c32e16ae2",
+    "scripts/contact_footprint_source_work_4f20805d.py": "f0dc9343abc18cae11d3fabafc71473f196d2015bfd7fb58f3ea0516cbeba918",
+    "scripts/contact_H040_strain_peak_material_windows_4f20805d.py": "c1ded65f5cfba3b6f9b5711f0cc39a274ad3abb16de72e0d963072e49b9c422b",
+    "scripts/contact_H040_soft_free270_three_measured_peaks_next_displacement_space_4f20805d.py": "343c58985ea2511c843e3e77e2fe8f77e38931a83f8726e261b44f8573de647d",
+    "scripts/contact_H080_fixed_sync_return310_three_measured_strain_peaks_12_displacements_4f20805d.py": "dc19a81487ca450769cd680a4ec0c2d32faa523bee242bdb0b65a7c672943fb6"
+  },
+  "plan_path": "parameters/contact_H080_fixed_sync_return310_three_measured_strain_peaks_12_displacements_4f20805d.json"
+}

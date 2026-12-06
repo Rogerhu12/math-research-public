@@ -1,0 +1,49 @@
+{
+  "archive": {
+    "run_id": 47585025169,
+    "job_id": 145877968995,
+    "source_commit": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+    "archive_id": 15973193868,
+    "archive_name": "q151-extension-47585025169-1-D150-actual-0-and-90-half-fields-with-registered-source-and-natural-matrix-rows",
+    "archive_bytes": 216773268,
+    "archive_sha256": "46f83660f3d50672e23e84dc0fb72dfd945bdf3d3cbc74e73447706ee8c3c2ba"
+  },
+  "sources": {
+    "manifest": {
+      "path": "results/runs/47585025169/extension-1-D150-actual-0-and-90-half-fields-with-registered-source-and-natural-matrix-rows/run.json",
+      "ref": "80867d177b7e22073945a6d8378dd93ed7bd3246",
+      "bytes": 12630,
+      "sha256": "90c76dd655309a194e13057a45c1aa1f4b1fb53b6d9985b4ce68a876f63fcf4e"
+    },
+    "identity": {
+      "path": "results/runs/47585025169/extension-1-D150-actual-0-and-90-half-fields-with-registered-source-and-natural-matrix-rows/output/identity.json",
+      "ref": "80867d177b7e22073945a6d8378dd93ed7bd3246",
+      "bytes": 6524,
+      "sha256": "123f0f63f8bc81af032b6abe87b83c0fd24070df66982907df9986098ca58106"
+    },
+    "projections": {
+      "path": "results/runs/47585025169/extension-1-D150-actual-0-and-90-half-fields-with-registered-source-and-natural-matrix-rows/output/all_actual_unchanged_field_projections.json",
+      "ref": "80867d177b7e22073945a6d8378dd93ed7bd3246",
+      "bytes": 14309,
+      "sha256": "ef4087fde2d7583abb7a1c966914a44664dad4260049baeb866cd7d148745933"
+    },
+    "material": {
+      "path": "results/runs/47585025169/extension-1-D150-actual-0-and-90-half-fields-with-registered-source-and-natural-matrix-rows/output/D150_actual_material_reference_component_comparison.json",
+      "ref": "80867d177b7e22073945a6d8378dd93ed7bd3246",
+      "bytes": 25277,
+      "sha256": "e4e8aea9a91a37851737b31d1ecf51c7a496739b4f0fa839616ac6bf6adb99f2"
+    },
+    "summary": {
+      "path": "results/runs/47585025169/extension-1-D150-actual-0-and-90-half-fields-with-registered-source-and-natural-matrix-rows/output/selected_half_material_responses.json",
+      "ref": "80867d177b7e22073945a6d8378dd93ed7bd3246",
+      "bytes": 54901,
+      "sha256": "67c0f377d298e38d15aa83191138a5883107a4b3a55fa8dc6ce85362ca2b5326"
+    },
+    "previous": {
+      "path": "results/source_receipts/D150_five_half_fields_H080_midpoint_fields_and_a45_thin_M9_wall_4f20805d.json",
+      "ref": "8ef7480ba8440de51e3d04bc8b6ad6dd5acfda55",
+      "bytes": 60919,
+      "sha256": "68ffece836f72140a5457d0ab9a3e799c25bb9b0229549c962fa898644dd1be3"
+    }
+  }
+}

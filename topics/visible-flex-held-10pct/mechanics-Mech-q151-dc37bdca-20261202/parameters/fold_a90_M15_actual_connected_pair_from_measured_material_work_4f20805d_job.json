@@ -1,0 +1,18 @@
+{
+  "name": "a90-M15-same-wall-connected-minimum-and-saddle-from-measured-added-work",
+  "script": "fold_a90_M15_actual_connected_pair_from_measured_material_work_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a90_M15_actual_connected_pair_from_measured_material_work_4f20805d.json",
+    "--request-sha",
+    "7816b55c0815e7ec326a54593048a51db32202a34ba814a68fb8dd69d9be05b1",
+    "--minutes",
+    "265"
+  ]
+}
