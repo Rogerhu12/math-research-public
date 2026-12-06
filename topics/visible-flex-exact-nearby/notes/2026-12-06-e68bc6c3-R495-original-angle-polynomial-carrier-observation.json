@@ -38,6 +38,42 @@
       "minPhaseSlope": 0.41877760087997584,
       "minW": 1.1534484876757882,
       "maxC": -0.5001246443279092
+    },
+    {
+      "side": 0,
+      "harmonic": 1120,
+      "cells": 768,
+      "length": 0.04,
+      "width": 24,
+      "phaseModes": 96,
+      "envelopeModes": 96,
+      "residualAngles": 2048,
+      "numeratorDegreeUpper": 778,
+      "peakRms": 0.2092893837989342,
+      "peakRmsAt": 0.011380208333333334,
+      "peakFullNumerator": 1.1950499335794995,
+      "peakFullNumeratorAt": 0.011380208333333334,
+      "minPhaseSlope": 0.759012662490344,
+      "minW": 0.6514641239393355,
+      "maxC": -0.5684028238206593
+    },
+    {
+      "side": 1,
+      "harmonic": 1120,
+      "cells": 768,
+      "length": 0.04,
+      "width": 24,
+      "phaseModes": 96,
+      "envelopeModes": 96,
+      "residualAngles": 2048,
+      "numeratorDegreeUpper": 778,
+      "peakRms": 4.1631884978379174,
+      "peakRmsAt": 0.0028906250000000004,
+      "peakFullNumerator": 6.250030629119324,
+      "peakFullNumeratorAt": 0.0028906250000000004,
+      "minPhaseSlope": 0.41877617858470906,
+      "minW": 1.1534484873232358,
+      "maxC": -0.5001238037734161
     }
   ]
 }
