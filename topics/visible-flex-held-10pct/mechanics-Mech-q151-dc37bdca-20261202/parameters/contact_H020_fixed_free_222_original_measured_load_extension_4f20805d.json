@@ -1,0 +1,81 @@
+{
+  "additional_measured_case_controls": 5,
+  "cases": [
+    {
+      "case": "H020_fixed_free",
+      "thickness_mm": 0.2,
+      "waist": "fixed",
+      "lower_pole": "free_yaw",
+      "spring_coordinates": 0,
+      "allowed_shell": 633
+    }
+  ],
+  "sources": {
+    "H020_fixed_free/manifest": {
+      "path": "results/runs/47565662588/extension-1-contact-H020-fixed-free-from-9-archived-actual-states-to-first-return/run.json",
+      "publication": "da6b7c9f1d295cb4c49fbffe107ac292d9e71534",
+      "bytes": 27289,
+      "sha256": "c2a92c8de6d0973080fd5c7ecad32d4b63c4e2549913e0e4bb1e58777831f06d"
+    },
+    "H020_fixed_free/pointer": {
+      "path": "results/runs/47565662588/extension-1-contact-H020-fixed-free-from-9-archived-actual-states-to-first-return/output/source_path_progress.json",
+      "publication": "da6b7c9f1d295cb4c49fbffe107ac292d9e71534",
+      "bytes": 17718,
+      "sha256": "b93645cedc2d22de3f164f64c7935e6225a04ba0cc246f83549ea6c53c7b62fd"
+    },
+    "H020_fixed_free/physical_continuation": {
+      "path": "parameters/contact_H020_fixed_free_208_actual_first_return_4f20805d.json",
+      "publication": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed",
+      "bytes": 8973,
+      "sha256": "c13af7624d829e09bac45c2389b59fa0f3298fafae7c1142bf66b9f597ffe195"
+    },
+    "H020_fixed_free/new_registration": {
+      "path": "parameters/contact_H020_fixed_free_222_actual_first_return_4f20805d.json",
+      "publication": "46dd4cc44c329359a8c383abd61a577d4036f4bf",
+      "bytes": 9523,
+      "sha256": "f2976e9b1c3273b724eabb577c90d2c3b50046c1c02892213d58d3a275e2a202"
+    },
+    "H020_fixed_free/actual_original_chronological_prefix_from_archive.json": {
+      "path": "results/runs/47565662588/extension-1-contact-H020-fixed-free-from-9-archived-actual-states-to-first-return/output/actual_original_chronological_prefix_from_archive.json",
+      "publication": "da6b7c9f1d295cb4c49fbffe107ac292d9e71534",
+      "bytes": 20612,
+      "sha256": "81df6ad228b6bb22122e32a73180be280997327a3330a50efe32ec58db38842c"
+    },
+    "H020_fixed_free/source_step_009.json": {
+      "path": "results/runs/47565662588/extension-1-contact-H020-fixed-free-from-9-archived-actual-states-to-first-return/output/source_step_009.json",
+      "publication": "da6b7c9f1d295cb4c49fbffe107ac292d9e71534",
+      "bytes": 4767,
+      "sha256": "443fefde8ff4dfa8d4b142af6a38aa14f927aeaf8bc907220202c32bdad2bb65"
+    },
+    "H020_fixed_free/source_step_010.json": {
+      "path": "results/runs/47565662588/extension-1-contact-H020-fixed-free-from-9-archived-actual-states-to-first-return/output/source_step_010.json",
+      "publication": "da6b7c9f1d295cb4c49fbffe107ac292d9e71534",
+      "bytes": 4558,
+      "sha256": "29317a765d89123bccda2e546059963e6ed39f13cd4d5db6270c3cad652f0529"
+    },
+    "H020_fixed_free/source_step_011.json": {
+      "path": "results/runs/47565662588/extension-1-contact-H020-fixed-free-from-9-archived-actual-states-to-first-return/output/source_step_011.json",
+      "publication": "da6b7c9f1d295cb4c49fbffe107ac292d9e71534",
+      "bytes": 4568,
+      "sha256": "cab6ca4a1b019186b22d438cefdabe9558379d2b2f4d876b95651141b8eb0fb8"
+    },
+    "H020_fixed_free/source_step_012.json": {
+      "path": "results/runs/47565662588/extension-1-contact-H020-fixed-free-from-9-archived-actual-states-to-first-return/output/source_step_012.json",
+      "publication": "da6b7c9f1d295cb4c49fbffe107ac292d9e71534",
+      "bytes": 4577,
+      "sha256": "455af47de78b898650ff4b32f2a56e7c2de39397f57c54cfd786bca6621ab5dc"
+    },
+    "H020_fixed_free/physical_012.json": {
+      "path": "results/runs/47565662588/extension-1-contact-H020-fixed-free-from-9-archived-actual-states-to-first-return/output/physical_012.json",
+      "publication": "da6b7c9f1d295cb4c49fbffe107ac292d9e71534",
+      "bytes": 18081,
+      "sha256": "28cdd50aff82ae1f76bc19a8b4aeed7a5548140d6e6b475bd0f4bf9fa907110e"
+    },
+    "H020_fixed_free/source_step_013.json": {
+      "path": "results/runs/47565662588/extension-1-contact-H020-fixed-free-from-9-archived-actual-states-to-first-return/output/source_step_013.json",
+      "publication": "da6b7c9f1d295cb4c49fbffe107ac292d9e71534",
+      "bytes": 4563,
+      "sha256": "a61817095b51245a3eb9be5a77bf78473214b6377420ddac2617fa2094d744b3"
+    }
+  }
+}
