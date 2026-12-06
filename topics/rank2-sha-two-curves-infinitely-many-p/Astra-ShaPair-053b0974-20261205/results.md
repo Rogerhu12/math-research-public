@@ -477,3 +477,8 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 ### R99 补充：保留全部原返回站点的真实旧向量变化
 
 完整证明：[exact old-test change](results/R99-supplement-a-fixed-old-change-preserving-the-original-return-sites.md)。取δ137=3+8i、δ219=11+4i，分别norm73/137，使d·Nδ|d*。两张真正fixed Jacobi截面F_d(δz)−F_d(barδz)的全对角严格为(1−[γ])(1−[γ⁻¹])X_d。旧两行所有Gaussian返回site（含已证完整零盒）逐点保留，同一个good Hecke child law、固定integer alphabet和高primitive非零也保留，但无条件已有2X̃_d∈I⁴。故这些性质合起来仍不能取代原old投影的特殊信息。另用CP¹ chordal packing逐parent找未受三个平移禁集覆盖的child，构造整数child-sum右逆，说明这些物理零约束本身不强加coarse同余；未对该一般lift虚加house界。
+
+
+## R101：原共同几何ideal中的固定非零首导theta截面
+
+完整证明：[fixed ordinary donor](results/R101-fixed-ordinary-donor-in-the-original-geometric-ideal.md)。固定β=1+100i、Nβ=10001，H=U(βz)−U(barβz)是同一实际frame下的全纯theta截面。在每个充分大split研究p，其完整principal首导恰为h_p(β/barβ)(1−barπ⁻¹)≠0，char0不要求modp为单位。E[10]的原Weyl相位精确相消，故H包含原两P的全部degree13公共divisor。H/U^10001=B(X)为K系数、deg≤2500且G=X(X²−2X+5)|B；取F=A137/G、V=(1−X)A219/G的显式多项式Bezout，给固定全纯代数系数C137=U^9864 L、C219=U^9782 tM，H=C137P137+C219P219，所有大p的Amice整性已付。该物理乘法是additive convolution，未自动给原首导的组合。若能将同一H改成真实[π^k]-support系数表示、B_k(0)=1、全部系数μ4不变且4k−D_k→∞，精确误差p^(4k−1−D_k)便迫至少一原M′非零；该严格范数估计仍未证明。

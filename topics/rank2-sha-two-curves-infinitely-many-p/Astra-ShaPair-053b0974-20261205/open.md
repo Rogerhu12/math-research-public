@@ -582,3 +582,8 @@ canonical相位、每个retained Euler、cyclic odd quotient和identity反射已
 ### 原old test的信息必须保留
 
 新实际Jacobi反检保全部原Gaussian返回site、完整good Hecke law、非零有限alphabet却无条件2I⁴。所以连续零盒/同Hecke谱/整数primitive不能单独推出原Y非整。当前转向固定theta差donor的一阶精确非零与原两截面的真实系数表示；表示存在及其Amice分母的严格预算须分别证明，尚未完成。
+
+
+## O101：完整isogeny系数表示的严格范数任务
+
+固定H已有所有大ordinary p的exact char0首导非零、全部原common divisor与固定全纯Bezout。现在必须证明真正H·B_k([π^k])=Σ A_a,k([π^k])P_d(a)(α_a,k z)，α为formal unit，B_k(0)=1，A/B均bounded且μ4不变，并使其共同Amice清分母D_k满足4k−D_k→∞。普通Bézout既不给这种support也不给D_k；仅unit finite-fibre的Fourier逆不含完整非约化origin和其它fibres。当前正在逐个保留零至三阶矩核四族插值费用，未把临界4k估计当严格节省。

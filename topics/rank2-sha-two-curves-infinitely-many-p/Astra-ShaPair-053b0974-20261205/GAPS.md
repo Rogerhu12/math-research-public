@@ -455,3 +455,8 @@ X_d=C/e_d V_d是全层全site恒等式，原P_d符号平方和ordinary parent均
 ### 几何返回数据不能唯一识别原principal阶
 
 反检使用真实固定Jacobi截面且保同一返回集合，并非随意构造数组。所有深层非零与某些浅层偶然零须区分；附录只证parent整提升，不声称这些自由提升保固定house。新donor工作不能仅由普通函数的Bézout或共同divisor，推断完整ordinary measure的有界逆。
+
+
+## R101：fixed donor与通常Sha之间仍需的比较
+
+H的principal首导对每个大split p在char0非零，未声称modp单位；H在物理section ideal中不等于M_H在原angular measure ideal中。对[π^k]-support系数，只有共同D_k的严格4k预算能使误差趋0。未知usual Sha未被普通几何共同零或formal quotient删去。

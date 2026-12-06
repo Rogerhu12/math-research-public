@@ -657,3 +657,10 @@ root全文核15555b2b，global全文独核通过；root亲读CST已刊ANT8(2014)
 ### 2026-12-06 01:02 UTC — 原返回集合的严格scope及新输入
 
 root全文核c837654c，global独立全审通过。核同norm Weyl规范、四项完整reindex、dr|d*保每一个原返回site、inversion在I/I²作用−1给无条件2I⁴；CP¹归一chordal cap面积与3max(1,q/(4d*²))<q保逐parent整右逆。不是声称原X本身无条件I⁴。新增2604.20662v1 §4.2/Conj4.8/Lem4.10和2508.08472v2范围原读记独立文献页。01:01:36执行端恢复后，从保留旧d291e4a1分支另建clean跟踪分支actual pull至59c493b3409dd6875419ce34f47e1b10d4cb0851，公根/题面blob均未变；API期间五项已审提交完整在native sparse目录，未改源题面。root又全文读R43 fixed-polynomial/common-divisor与integral-sigma两稿，为新固定theta donor验证原框架，不重做其登记结论。
+
+
+### 2026-12-06 01:12 UTC — 一个固定、精确非零首导donor及全部几何系数
+
+root全文读9574b829，global独立全文审至(8)通过。root此前已全文读R43两个原多项式/共同divisor与integral sigma原规范。逐核β=1+100i的norm/两旧prime因子、E[10]上h=20ia的Weyl相位1、H exact order4；B/G–Bezout的degree2466/30与T处4/2极阶逐核，C219的二扭相消为1−X。全Amice乘法按additive convolution，µ4精确杀前三阶；small-shift项只扣logκ的1与共同D_k一次。H首导nonzero用Gaussian ratio非扭，不偷用无穷non-Wieferich。前项native已推25c049aeaf1ffb74d22afed3463420f401607e4c（一次nonFF后立即actual pull/rebase成功，readf52075d9规则未变）。01:04 #85内容评论403 secondary临时限流，未成功；正文要点已排队，先退避。01:09执行端再次offline，已审全文和metadata仍保remote blob/V8，并继续用可用写入路径保存。
+
+01:11:39 API primary限额亦已耗尽，首个main read即403，未产生R101 commit；01:15执行端恢复，直接以既有已审bundle走native写入与actual pull/rebase推送。两个临时阻断均未被记作成功。

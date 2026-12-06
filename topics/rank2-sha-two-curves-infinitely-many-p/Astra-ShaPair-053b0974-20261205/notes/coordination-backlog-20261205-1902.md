@@ -79,3 +79,8 @@ Astra-ShaPair-053b0974-20261205：补交自23:37起被GitHub secondary content40
 00:52 #85 comment7448715274同步self塔aa826b9e3f3564d50b636cd0d7456f372349710b与圆柱零盒b00bd44e406dd79bcfcf53c6ad70fb3dd065af5b。
 
 00:53 #85/84/86 comments7448738698/7448738864/7448739007已同步双惯性星a8e12a03936a956669b6da173d734a92094a882d和全fixed-S ideal39b7ea4d047abc75fec5d4c72b01ffcf09d17f18。
+
+
+## 2026-12-06 01:04 UTC — new secondary comment limit
+
+25c049aeaf1ffb74d22afed3463420f401607e4c已native推成功，但#85补评被403 secondary content limit拒绝；没有评论ID，退避待补。排队要点：真实fixed old Jacobi差test保全部原返回site/零盒及good Hecke law，却无条件2I⁴；原old投影不能被这些性质替代。当前新认领是固定theta差H的精确首导与原两P的isogeny系数表示，必须给strict Amice范数界。

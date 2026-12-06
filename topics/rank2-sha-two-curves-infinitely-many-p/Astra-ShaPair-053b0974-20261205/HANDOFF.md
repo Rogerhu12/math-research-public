@@ -35,9 +35,11 @@
 
 - R99对角新接口：同一actual X¹³⁷,¹³⁷+3X²¹⁹,²¹⁹=Y为固定integer alphabet。对q=1(mod4),−1(mod3)，绝对pure相位ε_d^J、a₁₃₇²,a₁₃₇a₂₁₉,a₂₁₉²∈Q_q与−3 nonsquare给原Y的T²系数非零 iff 至少一原M′非零。真composite wild-only cyclic quotient的两个centered差逆在identity给z∈Q，各q_i分母exact J_i−1−min_d v(Ca_d²)，双bad则为0；无其它分母素数。两行真实不同Euler用common companion return保mod q_i同单位。house仍含全部tame纤维与√|G|，未证明任有限例外外出现增长。
 
-- R100：同一signed W在fixed cofinal J|j成为disc3有限Brandt函数，保Gauss phases、全部tame与b_p；actual good谱为q−1+χ_D(q)(α²+barα²)。old period character=τ_D|K¹，每local中心−1均+1，fixed central-trivial lift的谱为AI_K(ψ₁τ_D)的rational quadratic twists。新remote unary传输与derived E_q逐term分离old genus，完整signed平均只留λ₀=τ_D⁻¹χ₁₃₇N，精确等b_pφ(p^j)乘单一fixed F₀环类period。含所有even tame与inflated character，parent不丢。两个Hecke因子恰原137/219；−311 donor未混入，原principal跨p非消失仍缺。共享study ℓ的任多split辅助给多变量w² identity模norm ideals，保原usual Fitting与混合二/三深界。两个不同惰性首星也已接成同一λ₀ Gaussian表、两零marginals与原oriented square；任一bad迫first×first mixed矩有ℓ^ceil(a/2)，但真实mixed unit供给仍缺。
+- R100：原signed W的disc3 Brandt、exact good谱、B×延拓和唯一Gaussian CM lift已付；完整even angular角色（含tame/inflated）的old genus精确为λ₀=τ_D⁻¹χ₁₃₇N，Hecke两因子就是原137/219。共享study的多split辅助与两不同惯性首星均有真实oriented square模norm ideals；任一bad迫双惰星first×first mixed的ℓ^ceil(a/2)，真实unit供给仍缺。
 
 - R100全fixed-S translates：保原λ₀与完整ordinary父层后，全部任长非交换words的实际整measure恰生成原(M137♯M219) ideal；无T-pole。raised parent非零可全在新s-unit角色，inert首星norm/log再投影也可全杀；此路不能凭换向量降低原阶。
+
+- R101：固定H=U((1+100i)z)−U((1−100i)z)的原principal首导在每个大split p恰h_p(β/barβ)(1−barπ⁻¹)≠0。原degree13公共divisor、全部Weyl相位与固定全纯多项式Bezout已证；物理乘法仍是additive convolution。真正[π^k]-support表示若有4k−D_k→∞则完成该p至少一条finite，但strict范数界未付。
 
 ## 当前路线与未付处
 
@@ -51,7 +53,7 @@ R64原single/double支持及R86–94给固定p的usual有限双向判据；需�
 
 01:01:36 UTC执行端恢复，新clean分支actual pull读59c493b3、公根/题面未变；00:45:09 private实际pull读16182ab3、私根未变。离线期间五项经main CAS保存，均已进入native sparse目录；API读点未冒称actual pull。#85/84/86最新同步IDs 7448738698/7448738864/7448739007。
 
-- public_read_commit: f52075d9c09500c9356de3bdd77a1251d137d53f
+- public_read_commit: 7d2adb63fc3605f1689a780390d9a2e750d2754f
 - private_read_commit: 16182ab3518598b9f0031b13f83dbcc8c6daf35f
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
