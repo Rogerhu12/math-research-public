@@ -29,16 +29,30 @@ def cap(old,n,tol):
     mp=np.full(len(pts),-1,int);mp[used]=np.arange(len(used));sel=np.asarray(selected)[used]
     return source[sel],mp[f],ref[sel],tags[sel],gap
 
-def mesh_input(old,n,tol,turn,height,dst):
+def capsule_polygon(n,ds):
+    from math import comb
+    mean=n*ds/(2*np.pi);co=comb(256,128)/2**256
+    amp=(mean-1.34)/co
+    th=np.linspace(0.,np.pi,65537)
+    rho=1.34+amp*np.cos(th)**256
+    arc=np.r_[0.,np.cumsum((rho[:-1]+rho[1:])*np.pi/(2*(len(th)-1)))]
+    ang=np.interp((np.arange(n//2)+.5)*ds,arc,th)
+    half=ds*np.column_stack((np.cos(ang),np.sin(ang)))
+    increments=np.vstack((half,-half))
+    points=np.vstack((np.zeros(2),np.cumsum(increments[:-1],axis=0)))-np.sum(half,axis=0)/2
+    return np.c_[points[:,0],np.zeros(n),points[:,1]]
+
+def mesh_input(old,n,tol,turn,height,dst,profile):
     p,f,ref,tags,gap=cap(old,n,tol);m=len(p)
     # Positive orientation of the auxiliary top faces is reversed on gluing.
     # In XYZ coordinates positive Y means the XZ signed triangle area is negative.
-    poly=p[:n][:,[0,2]]
+    base=p[:n].copy() if profile=='original' else capsule_polygon(n,np.linalg.norm(p[1]-p[0]))
+    poly=base[:,[0,2]]
     if height==0:
         nei=Delaunay(poly).simplices.copy()
-        q=p[:n].copy()
+        q=base.copy()
     else:
-        q=np.vstack((p[:n],np.array([[0.,height,0.]])))
+        q=np.vstack((base,np.array([[0.,height,0.]])))
         nei=np.stack((np.arange(n),(np.arange(n)+1)%n,np.full(n,n)),axis=1)
     cr=np.cross(q[nei[:,1]]-q[nei[:,0]],q[nei[:,2]]-q[nei[:,0]])
     if not np.all(cr[:,1]<0) and not np.all(cr[:,1]>0):raise ValueError('mixed planar orientation')
@@ -71,7 +85,7 @@ def mesh_input(old,n,tol,turn,height,dst):
     np.savez_compressed(str(dst)+'-source.npz',upper_xyz=p,reference_xyz=ref,upper_tags=tags,
         faces=faces,lower_xyz=q,lower_mapping=aux,physical_edges=np.array(tuple(edges)),physical_lengths=np.array(tuple(edges.values())),
         units=scale,cone_defect=np.asarray(defect,float),rim=n,shift=turn)
-    return dict(n=n,turn=turn,height=height,units=scale,min_physical_edge=1/scale,upper_vertices=m,
+    return dict(n=n,turn=turn,height=height,auxiliary_profile=profile,units=scale,min_physical_edge=1/scale,upper_vertices=m,
         min_cone_defect=float(min(defect)),max_cone_defect=float(max(defect)),
         area_quality=minqual,triangle_slack=minslack,remaining_hull_plane_violation=gap,
         original_upper_vertex_model_error=float(np.linalg.norm(p-ref,axis=1).max()))
@@ -95,12 +109,12 @@ def audit(dst,n,scale):
                 max_support=float(sup.max()),support99=float(np.quantile(sup,.99)))
 
 def run(task,orig,out,exe):
-    n,tol,shift,height=task
+    n,tol,shift,height,profile=task
     source=orig/f'convex-dynamic-n{n}-s{n//4}-h20-material.npz'
-    dst=out/f'hull-n{n}-p{round(tol*10000)}-s{shift}-h{round(height*100)}'
+    dst=out/f'{profile}-hull-n{n}-p{round(tol*10000)}-s{shift}-h{round(height*100)}'
     row=dict(n=n,tolerance=tol,shift=shift,height=height)
     try:
-        with np.load(source) as old:row.update(mesh_input(old,n,tol,shift,height,dst))
+        with np.load(source) as old:row.update(mesh_input(old,n,tol,shift,height,dst,profile))
         ret=subprocess.run([exe,str(dst)+'.input',str(dst)],capture_output=True,text=True,timeout=220)
         row.update(returncode=ret.returncode,output=(ret.stdout+ret.stderr)[-750:])
         st=Path(str(dst)+'.status')
@@ -111,7 +125,8 @@ def run(task,orig,out,exe):
 
 def main(args):
     args.out.mkdir(parents=True,exist_ok=True)
-    tasks=[(n,t,sh,h) for n,t in [(16,.075),(32,.04),(64,.018)] for sh,h in [(0,0.),(n//4,0.),(n//4,.23),(n//4,.55)]]
+    tasks=[(n,t,sh,h,'original') for n,t in [(16,.075),(32,.04),(64,.018)] for sh,h in [(0,0.),(n//4,0.),(n//4,.23)]]
+    tasks.extend((n,t,n//4,0.,'radius134') for n,t in [(16,.075),(32,.04),(64,.018)])
     rows=[]
     with ThreadPoolExecutor(max_workers=2) as pool:
         fs=[pool.submit(run,t,args.original,args.out,args.exe) for t in tasks]
