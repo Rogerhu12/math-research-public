@@ -26,7 +26,7 @@ $$
                  12\alpha^3D\,\mathcal D_M f_{289,\alpha}\right\|_p
                  \le p^{-j-2}.                                     \tag{2}
 $$
-The right side in (2) belongs to the stabilized line of one fixed classical weight-two tame newform. Thus the actual whole-bad condition $G'_S(0)=0$ is equivalent to bounded coefficients of the zero-constant formal primitive $(q\,d/dq)^{-1}\mathcal D_M Q_p$. When it holds those primitive coefficients are all in $p^2\mathbf Z_p$. The theorem identifies the scalar on the fixed line; it does not assert that it is nonzero for infinitely many $p$.
+The right side in (2) belongs to the stabilized line of one fixed classical weight-two tame newform. Thus the original derivative-zero condition $G'_S(0)=0$ is equivalent to bounded coefficients of the zero-constant formal primitive $(q\,d/dq)^{-1}\mathcal D_M Q_p$. When it holds those primitive coefficients are all in $p^2\mathbf Z_p$. The theorem identifies the scalar on the fixed line; it does not assert that it is nonzero for infinitely many $p$.
 
 ## 1. The fixed tame selector and the logarithmic form
 
@@ -79,4 +79,4 @@ $$
 $$
 Each individual replacement of a logarithm by the true centered exponent costs at most this precision, and the class weights are integral. For $j\ge3$, the left side is $a_{np^{j-2}}(L)$. Apply (6) at $j$ and $j-1$, multiplying the latter by $\beta$ of valuation one. Its left side also equals $a_{np^{j-3}}(L)$ at $j=3$. Combining with (5) proves (1) on taking $t=j-3$.
 
-Finally, the normalized $p$-stabilization has $a_{np^t}(f_{289,\alpha})=\alpha^t a_n(f_{289})$ for $(n,p)=1$. Equation (1) at $j+t$ gives (2) coefficient by coefficient with the displayed uniform bound. If $D=0$, division of the coefficient at $np^t$ by $np^t$ still leaves two powers of $p$ at every retained index. If $D\ne0$, the terms at $p^t$ in (1) eventually have the fixed valuation of $12D$, so division by $p^t$ is unbounded. Since the mass $G_H(0)$ is a unit at these primes by R308, this proves the equivalence with the original whole condition.
+Finally, the normalized $p$-stabilization has $a_{np^t}(f_{289,\alpha})=\alpha^t a_n(f_{289})$ for $(n,p)=1$. Equation (1) at $j+t$ gives (2) coefficient by coefficient with the displayed uniform bound. If $D=0$, division of the coefficient at $np^t$ by $np^t$ still leaves two powers of $p$ at every retained index. If $D\ne0$, the terms at $p^t$ in (1) eventually have the fixed valuation of $12D$, so division by $p^t$ is unbounded. Since the mass $G_H(0)$ is a unit at these primes by R308, this proves the equivalence with the original derivative-zero condition. By R295(5)–(6), infinite usual primary Sha implies this condition; the reverse implication has not been proved.

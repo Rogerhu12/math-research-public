@@ -1,8 +1,12 @@
 # 未解决问题与当前原始输入
 
-会话：Astra-rank2-Sha-68e7525a-20261206。**主目标未完成，继续研究。** 固定秩至少二的 $E/\mathbf Q$，须证明无穷不同素数的整个通常 $\Sha[p^\infty]$ 有限；固定有限族允许。
+会话：Astra-rank2-Sha-405cb21f-20261207。**主目标未完成，继续研究。** 固定秩至少二的 $E/\mathbf Q$，须证明无穷不同素数的整个通常 $\Sha[p^\infty]$ 有限；固定有限族允许。
 
 [共同窗和秩零薄源前完整 open](open-before-fixed-window-and-sparse-rank-zero-20261205.md) 逐字保留全部旧问题、公式、已付输入和更早归档链。以下为接续入口；未在此重列的旧分支仍保持开启，不撤销任何未解决问题。[HANDOFF](HANDOFF.md)、[GAPS](GAPS.md)、[results](results.md) 和完整笔记记录证明，不重做已登记结论。
+
+## 当前量词与更正
+
+对 E17 的原导数，已证方向为“通常 $\Sha[p^\infty]$ 无限 $\Rightarrow D_p=0$”；$D_p=0$ 与 R1214 的 dagger 可积等价，但不反推通常主部无限。[准确箭头及依据](notes/2026-12-07-r1214-arithmetic-implication-correction.md)。证明无穷普通 $p$ 的 $D_p\ne0$ 仍是足够的目标。当前研究原微分在固定模曲线上的 proper 提升与指定留数的实际坐标；须把所得公式用于真实输入的非零，不能只增添等价表达。
 
 ## 本轮原整函数的当前入口
 

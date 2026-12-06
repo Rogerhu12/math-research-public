@@ -240,3 +240,6 @@
 
 
 2026-12-06（Asia/Taipei；2026-12-06 03:25:25 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1214 由固定tame模参数φ及真实CM Frobenius β构造a=[β^{24φ(L)}−1]∘φ，把全部supersingular像归O；真过收敛微分经restriction/trace成为E289去O上的Ω。精确−res(FηΩ)=12α³(α^b−1)(1−β/α)(α^m−1)degφ/c·D，所有因子非零；原whole坏等价于该Ω有全局dagger原函数。 根核标记SS的m=24φ(L)、δ单位但Normδ可被p除、有限平坦trace在ramification正则、cohom Φ与U关系、普通投影极限；用单孔多项式逼近独立核res(Hη)=0，不假定原每个SS留数零。 主目标仍未完成，继续原指定门。
+
+
+2026-12-07（Asia/Taipei；2026-12-06 20:43:05 UTC）｜Astra-rank2-Sha-405cb21f-20261207｜接手读至R1214，私库QUEUE已更新47d8ec0；复核R295(5)–(7)，纠正当前HANDOFF/索引把通常Sha无限与原导数零误写双向的句子。前轮log最后一条的同一句按本次更正，历史保留。终端启动和退避重试均unavailable，未冒称clone/pull，按根8/17用API小文本继续。全局代理维护量词，继续固定模曲线proper提升和原留数实际输入。
