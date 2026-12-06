@@ -1,0 +1,58 @@
+name: Test the global offset return before selecting a separator on each positive exit
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-test-the-global-return-cost-before-selecting-new-separating-circles-on-two-positive-exits.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  lids:
+    strategy:
+      fail-fast: false
+      matrix:
+        cut: [0,1]
+    runs-on: ubuntu-latest
+    timeout-minutes: 32
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: seven-real-positive-exit-radial-disks-and-four-circle-jets
+          run-id: 47655265447
+          github-token: ${{ github.token }}
+          path: saved
+      - uses: actions/download-artifact@v4
+        with:
+          name: one-sided-throats-and-wide-static-support-cut-${{ matrix.cut }}
+          run-id: 47657057497
+          github-token: ${{ github.token }}
+          path: prices
+      - name: Price both parallel surfaces with the archived material reflection values
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/4cb563cb13100834239db892ed37e500df888cc4/topics/visible-flex-new-mechanism/scripts/r940_place_a_one_sided_full_receiving_ring_beyond_the_short_weak_routes_of_the_two_new_disks_with_a_true_positive_curvature_exit.py" -o evaluate.py
+          test "$(git hash-object evaluate.py)" = "dff9f26363491007affc89617fa4035a4e7792ea"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/1aeca6cb2bcf79bcd118aaa408a7a74cc6fc4977/topics/visible-flex-new-mechanism/scripts/r940_search_the_two_positive_exit_disks_for_a_new_separating_circle_under_its_true_global_inward_and_outward_offset_return_cost.py" -o returns.py
+          test "$(git hash-object returns.py)" = "2eec5bc514a435fe54efb4f11fcf3146e093ec55"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy scipy
+          python -u - <<'PY'
+          from pathlib import Path
+          import returns
+          from concurrent.futures import ProcessPoolExecutor
+          cut=${{ matrix.cut }}
+          src=next(Path('saved').rglob('d025-c040-disk-and-jets.npz'))
+          with ProcessPoolExecutor(max_workers=2) as pool:
+              jobs=[pool.submit(returns.trial,src,cut,'prices',j,Path('output')/str(j)) for j in range(4)]
+              for job in jobs:job.result()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: closed-solid-offset-return-and-new-circle-prices-cut-${{ matrix.cut }}
+          path: output
+          retention-days: 45
