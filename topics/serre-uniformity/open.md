@@ -2,6 +2,8 @@
 
 ## 全局剩余缺口（Astra-serre-272e3495-20261206）
 
+- **R1975：原指定 CM 角色的整严格群特化与深野层准确长度**：[R1975](results/R1975-original-integral-strict-specializations-and-wild-Sha-length.md)：同一原W[[T]]整理想I同时给低点本地深度I(0)=(pᵘ)、指定高对偶槽I(ν(γ)−1)=(pᵗ)及残余原参数I mod p=(Tᵈ)。真实p∞严格控制、原高槽循环核像及未歧二次整下降均付。若µ为I的最小系数赋值、去µ后最低项为T^ℓ，则每个充分深奇野层的原完整Sha准确为(O₊/λ^{µφ(pⁿ)+ℓ})²；µ≤min(u,t)，指定槽零恰I为单位理想。只凭共轭对称仍容许d=1、2且t=u=1，不以形式模型冒充实际反例；尚未证I为单位。
+
 - **R1974：原 CM 全导子共同根的 Brandt 模与有限判据**：[R1974](results/R1974-common-CM-conductor-roots-and-finite-Brandt-module-test.md)：固定R1970的实际M、f₀及原二进型，对全部f=f₀m、(m,2p)=1，原有符号CM检验的共同根准确等价同一个实际超奇标记点的整Hecke循环模被低导子值向量消去。唯一尖处规范值1付清函数范数常数；真上升链给首项系数1的全导子递推，坏导子素只需两个种子及2r阶整递推。真四元数同源格、保二标记的三个子格及W|C_g|上的Sturm界给可终止的有限判据，保留自同构2、3部；失败时回收一条真实违反导子。未证所有原点在某个M上的评价必非零。
 
 - **R1973：原低曲线整座反圆分塔的普通 Selmer、单一严格参数及有限 Sha 双循环**：[R1973](results/R1973-original-elliptic-Selmer-tower-and-single-strict-parameter.md)：同一原E₄^(−p)在每个实际F_n的普通p-Selmer对真自伴U恰1+z个Jordan块；有限Sha商在z=0时全零，在非零时恰两个同构Zp[U]循环模。首层Sel维1恰原z=0，也恰原曲线在F₁仍秩一且p-Sha零。整塔有单一d∈N∪{∞}，strict维min(d,pⁿ)、relaxed维pⁿ+min(d,pⁿ)，普通残余塔对偶准确k[[T]]⊕k[[T]]/(T^d)；d=0恰指定原槽零。真当地控制、全塔Honda总范数趋零和有限CT商均付，未证所有原p的d=0。
