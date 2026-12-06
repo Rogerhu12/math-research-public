@@ -835,8 +835,8 @@ def main():
                 raise ValueError("Changed original regular file mode: " + item["path"])
             raw = path.read_bytes()
         blob = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
-        if member in ("completed_k17_free_export", "early_family_probe_export", "grip_refinement_detail_export",
-                      "completed_publication_transaction"):
+        if (member in ("completed_k17_free_export", "early_family_probe_export", "grip_refinement_detail_export")
+                or (member == "completed_publication_transaction" and "pointer" in item)):
             pointer = item["pointer"]
             if len(raw) == pointer["bytes"] and blob == pointer["git_blob"] and hashlib.sha256(raw).hexdigest() == pointer["sha256"]:
                 return False
