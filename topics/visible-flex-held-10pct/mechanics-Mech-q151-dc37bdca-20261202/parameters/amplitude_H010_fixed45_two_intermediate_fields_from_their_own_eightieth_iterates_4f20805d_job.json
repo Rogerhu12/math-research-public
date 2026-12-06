@@ -1,5 +1,5 @@
 {
-  "name": "H010-fixed45-full-and-fourth-intermediate-fields-after-two-actual-eightieth-iterates",
+  "name": "H010-fixed45-two-intermediate-fields-after-their-actual-80th-iterates",
   "script": "amplitude_H010_fixed45_two_intermediate_fields_from_their_own_eightieth_iterates_4f20805d.py",
   "args": [
     "--cache",
