@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1970：原变化属域的低次数共同余值筛与全小判别式并集**：[R1970](results/R1970-original-varying-genus-fields-and-common-supersingular-residue-sieve.md)：对原L_E的奇判别式正负支及v₂(d_L)=3负支，固定p、d_L和实符号，真实反选属域给同一原Cartan主元互反和一条共同非零Fp多项式，非特殊原j余值至多g h/2−1。全有理算法只需类多项式整因式分解；ordinary canonical lift互异与2处偶估值均付。h≪√(|d|v)log(3|d|v)loglog(9v)，v≪p^{1/(4√e)+ε}，(d/p)=+时v≤65；全小d并集及几乎所有p统一小v亦给幂节省。少根未排全部原点；偶正支、v₂d=2负支、j≡1728及全域上界仍开放。
+
 - **R1969：同一原环类域的四分之三真 Sha 零槽与平均整数长度**：[R1969](results/R1969-original-primitive-CM-orbit-integral-length-average-and-zero-Sha-slots.md)：每个充分大p≡11mod12，在同一H₃p、W和指定λ的全部原始秩零χ^-k槽上，平均Sha整数长度≤1/2+o(1)，每个长度为偶。故至少3/4−o(1)真槽零、至少1/2−o(1)的半指标配对双槽零。固定六挠全位代数整数、完整相对共轭、二维primitive格的复二次矩及CT实部交替性均付。原指定对偶群准确为(W/p^tW)²且t≤(1/8+o(1))φ(p+1)；未证指定t=0或全E绝对界。
 
 - **R1968：原域 −11 正支的三条有符号 CM 轨与全部大素数排除**：[R1968](results/R1968-original-minus11-three-signed-orbits-and-complete-nonstacky-exclusion.md)：对同一原非CM异常E/Q，L_E=Q√−11、j>1728、(−11/p)=1且v_p(j−1728)=0的分支，对所有p>37为空，无高度/分母/原导子上界。第三条真实导子5半轨的完整整数结式和同一有限域根只余三个阶16、48、72；低导子普通CM分裂Cartan与原非裂Cartan相交仅标量，直接主元互反迫同一阶整除36，一次排尽。另保真实属域Q√781的独立二处校验。全部13行准确因子与重现代码附文，root独立复算通过；其它原域及j≡1728仍开放。
