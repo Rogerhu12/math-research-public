@@ -1,0 +1,63 @@
+{
+  "comment": "Each negative pole value defines its own fixed m=0 CMC metric. R=(2h)^-1=1. Integrate both actual reflection meridians to the first natural curvature sign change, preserve two independent true fields. Only the corresponding entire quarter-turn and proposed closed reach >=D0/10 are tested. Numerical values are diagnostic.",
+  "poles": [
+    -0.015,
+    -0.025,
+    -0.04,
+    -0.0625,
+    -0.1,
+    -0.15,
+    -0.2,
+    -0.25,
+    -0.3,
+    -0.35,
+    -0.4,
+    -0.45,
+    -0.5,
+    -0.55,
+    -0.6,
+    -0.65,
+    -0.7,
+    -0.75,
+    -0.8,
+    -0.85,
+    -0.9,
+    -0.95,
+    -1,
+    -1.1,
+    -1.2,
+    -1.3,
+    -1.4,
+    -1.5,
+    -1.6,
+    -1.8,
+    -2,
+    -2.2,
+    -2.5,
+    -3,
+    -3.5,
+    -4,
+    -5,
+    -6,
+    -8,
+    -10,
+    -12,
+    -16,
+    -20
+  ],
+  "levels": [
+    {
+      "name": "first",
+      "rtol": 2e-10,
+      "stations": 301,
+      "step_radii": 151
+    },
+    {
+      "name": "fine",
+      "rtol": 2e-12,
+      "stations": 601,
+      "step_radii": 301
+    }
+  ],
+  "spectral_tolerance": 0.000001
+}
