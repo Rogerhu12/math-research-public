@@ -1,0 +1,28 @@
+{
+  "name": "contact-H040-soft-sync-from-95-to-competing-peak-115",
+  "script": "contact_H040_soft_sync_and_H060_soft_free_to_their_measured_peak_windows_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H040_soft_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
+    "--registration-sha256",
+    "8d64281a2c1da5a129ab0836a302bea916b4b6e9fea2979b4d52ce6cebf4730f",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H040_soft_sync_from_95_to_competing_peak_115_4f20805d.json",
+    "--resume-sha256",
+    "3fa29a3ecbc9b5a3ea90ccdbddb19ccbff40317b3b3bd5f1b627f87fbd653819"
+  ]
+}

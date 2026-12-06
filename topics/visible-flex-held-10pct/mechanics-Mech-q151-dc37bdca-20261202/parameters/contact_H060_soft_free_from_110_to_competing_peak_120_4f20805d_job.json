@@ -1,0 +1,22 @@
+{
+  "name": "contact-H060-soft-free-from-110-to-competing-peak-120",
+  "script": "contact_H040_soft_sync_and_H060_soft_free_to_their_measured_peak_windows_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_soft_free_from_110_to_competing_peak_120_4f20805d.json",
+    "--plan-sha256",
+    "fd2ae4f881a575ea580e18424af1c333be51564840f3d0602eb45e29e6ec0a66",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "-1",
+    "--minutes",
+    "270"
+  ]
+}
