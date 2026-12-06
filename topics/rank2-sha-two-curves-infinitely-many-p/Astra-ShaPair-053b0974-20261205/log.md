@@ -676,3 +676,8 @@ root全文读9d5dd4f7及原R101 frame，global全文独审通过。核μ4使原�
 root全文读83bacd8c，global独立全文审查通过。root将fixed algebraic t改为Frac(W)的completed algebraic closure中t，补清无限剩余域，不变证明。核第一annulus χ(v)v^j旋转与sign加减、四相邻κ^jζ节点、Q/p^{4(k−2)}每固定闭盘一致有界及有限jets估值；WP gcd/resultant只在pinverted bounded ring使用。反向逐θ Fourier得真正bounded multiplicative measure，cone保每annulus和totalmass0；A_k Noether、A有限free使V_k闭，Riemann sums收敛后μ4平均保integral，B=1无新分母。没有把geometric Bezout当angular ideal。四权前项native已推1c778d7c1e8758de15cced796594726d6731c52b，非FF后立刻actual pull/rebase到328a0d5ff08c06000792b53b05bf588dd3fe90f5，规则未变。01:25 #85补评仍403 secondary，未成功，继续退避保待评正文。
 
 01:31增补全annuli并由root/global/original三重核：任r finite binomial、第h=4a项的exact basis ερ^{-h}、χ conductor≤p^(k−L)及common C_d均核准。各r独立最小L_r的roots不相交，integral WP一次除product，精确derivative加Σ(n_r+1)和factorial valuation给2k²/s；固定共根jet用统一Gauss norm给同leading。原五donor+Yu完整稿已root/global审、root亲读Yu1999 p337–338 Theorem1与(1.8)，现因更强quadratic界吸收其线性预算前件，仅保笔记。执行端01:27起offline；API曾两次创建orphan候选但update_ref服务报错，01:29读main838b349f确认own HANDOFF仍prev，没有冒报发布；合并新强化后继续重试。
+
+
+### 2026-12-06 01:42 UTC — 两条原相对模的真实全纤维和全部原点Smith因子
+
+root全文读远端3597f71d，独核global的char0 analytic orbit、ω⁴分支modp unit及finite Gauss normalization、literature的charp Hasse argument。每个shell含非零restriction，zero cell不丢；有限Noether模support⊂V(Y)才得整Y^b inclusion。原点按α≡a modp^k的Vandermonde只在char0局部取，b-adic闭性给真实monomial E_n；trivial ball累积坐标、非平凡χ的unit rotation和所有missing weights都保留。root微改lowerendpoint措辞避免排除其它分量偶然同指数。没有把pinverted exponent移作p成本。前项quadratic whole-base经API已推f57bc26ffb0d6cca56bfa51da6e162955e97fd3f；执行端恢复后01:38:56 actual public pull到8ecd2cc49f1632b3d02e7f1f2b2892931d67060a，公根/题面未变，API稿完整进入native目录。

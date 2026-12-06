@@ -494,3 +494,8 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 完整证明：[whole-base ideal](results/R101-supplement-the-exact-whole-base-relative-amice-ideal.md)。保原cone μ|pZp=(ε/barπ)[ρ]_*μ、ρ=π/barπ=p·barπ^{-2}，第一annulus的unit旋转不可丢。单位层及p·units的同四矩剔除所有ε=−源；四权polynomial在每个固定开盘的每个有限jet给4k−D_k−O估值。因此strict saving iff 对每个tame θ，M_H,θ属于所有ε=+的原M_d,θ在W[[T]][1/p]中的ideal，含全部共同根及重数。反向把该ideal表示做tame Fourier及真实multiplicative convolution，利用完整cone还原所有annuli与原点；A有限自由于A_k，Noether子模V_k闭，把有界积分提升为有限真实全base表示，B_k=1且D_k≤C_p。无同号源时大k根本无解；ideal失败时D_k≥4k−O。此桥未证明主分支ideal前件。
 
 全annuli强化：l=0…L<k的精确χ(x/p^l)(x/p^l)^r测试，在去掉共同χ(v)^l v^{lr}/barπ^l后，第h阶只有(ερ^{-h})^l。Vandermonde精确分离h=0,+无需逆矩阵分母。逐r取最小L_r=s(floor(r/4)+1)−1，全部异深κ^rζ节点属于同一C_d；乘积导数估值Σ(n_r+1)−1+v((b−1)!)。因此ideal失败时D_k≥(2/s)k²−O_p(k)，s=1全+、s=2混号；o(k²)表示已足够，完整base比较与旧线性预算相比已实质加强。
+
+
+### R101 补充：原相对Amice模的所有纤维与精确原点Smith因子
+
+完整证明：[relative fibers and elementary divisors](results/R101-supplement-the-geometric-fibers-and-relative-elementary-divisors.md)。逐条原P_d单独令V_k=Σ_{α单位}A_k P_d([α]w)。非torsion base fibre用真正analytic unit轨道和完整annuli证明full rank；非零torsion fibre利用ω⁴ tame整单位分支及真实Gauss sum逐χ full rank。charp的vertical generic fibre用unit dilation趋零和multiplicative Hasse derivatives亦full rank。故整个Spec上A/V_k支持于Y=0，某Y^{b_k}A⊂V_k无需除p。特征0原点的全部Smith因子按χ列出：trivial为Y⁴,Y⁸,…,Y^{4(k+1)}；其余为相容且真实unit moment非零的前k−c+1个weights，WP仅漏固定有限个算术节点。因此最大s_k=4k+O_p(1)，且s_k−4k最终为常数。整b_k和特征0 s_k不能混同，闭点(p,Y)的分母成本仍未获subquadratic界。

@@ -599,3 +599,8 @@ canonical相位、每个retained Euler、cyclic odd quotient和identity反射已
 严格节省与全tame的M_H,θ∈(M_d,θ:ε_d=+)现已双向证明；满足时完整base、所有jets、全部annuli并不再额外收费，且可取B=1、D_k一致有界。不能继续把full-base lifting本身列为未知。待证的是这两个实际同号原截面的共同零/重数是否允许目标，尤其principal T=0处；这依然包含原首导非消失。几何degree13共同divisor不能代替角向ideal。临界4k预算的真实代数coefficients高度另行研究。
 
 全annuli已进一步证明：原ideal失败迫D_k≥(2/s)k²−O_p(k)。所以现在正向目标可以放宽为真实全base表示D_k=o(k²)，或临界比值strictly低于2/s。每r使用自己最小annulus长度后的节点仍属同一个残差，不能再以仅四权4k当最佳已知阈值。五donor+Yu的临界线性预算高度论证虽已全审，但大层被此更强界吸收，保作研究笔记，不重列成新的缺口。
+
+
+### O101 原相对模的支持已经收至非约化原点
+
+每条原P_d的所有非0特征0纤维和charp generic纤维都full rank；不再将远处纤维未知列为缺项。Y^{b_k}A⊂V_k整包含存在，且pinverted最大Smith指数4k+O_p(1)精确已知；这并不控制闭点(p,Y)的整饱和指数。当前真正要界的是原target的p分母与其原点jets，或通过137处真实Steinberg/axis转移得到完整global近对角表示；辅助s格子尚需付清。

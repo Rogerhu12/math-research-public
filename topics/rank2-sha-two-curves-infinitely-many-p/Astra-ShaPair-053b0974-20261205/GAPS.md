@@ -468,3 +468,6 @@ R101四权补充已精确证明真实mod X_k⁴所需分母下界4k−1−v(M′
 R101完整比较已双向闭合：strict saving等价全θ的真实ε=+ Mellin ideal包含，后者给B=1和D_k统一常数；反向失败给4k−O下界。保持cone的unit旋转barπ^{-2}，无同号源时无解。未付前件为原principal common zero及其它真实共同根，而非whole-base闭性。
 
 同一R101稿的全annuli Vandermonde与异深节点乘积把失败下界提升为(2/s)k²−O_p(k)，s按出现符号为1或2；待付真正subquadratic上界。该分离只用精确等式，不为Vandermonde inverse增加分母。
+
+
+R101 relative-fibre补充排除了所有非0水平/vertical generic障碍，列出原点char0全部Smith因子。Y^{b_k} integral inclusion不等于b_k=s_k，也不等于H原像的p分母线性；剩余集中闭点整饱和度与特定old截面。
