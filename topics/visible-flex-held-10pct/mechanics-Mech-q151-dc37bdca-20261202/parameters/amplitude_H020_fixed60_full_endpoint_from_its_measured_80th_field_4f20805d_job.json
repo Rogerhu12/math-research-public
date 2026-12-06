@@ -1,0 +1,20 @@
+{
+  "name": "H020-60-full-amplitude-from-its-actual-80th-source-field-with-24-HVPs",
+  "script": "amplitude_H020_fixed60_full_endpoint_from_its_measured_80th_field_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H020_fixed60_full_endpoint_from_its_measured_80th_field_4f20805d.json",
+    "--plan-sha",
+    "653a9f1d32ef75c9b38c19dc98dfddc3e6ebee66a7f59aacddb4841cafec2cad",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "268"
+  ]
+}
