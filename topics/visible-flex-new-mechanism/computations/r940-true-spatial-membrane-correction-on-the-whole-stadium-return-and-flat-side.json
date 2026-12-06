@@ -1,0 +1,22 @@
+{
+  "phase": [
+    0.025,
+    0.1
+  ],
+  "hard_and_reference_reevaluations": 0,
+  "new_return_pde_solves": 0,
+  "shape_domain": "Every point of the nonradial return and its variable-width flat material side to the actual start of the .12 tilted rounding",
+  "source_blob": "1a2c7c58d5d097ebfb4d3aca234649c3556b6437",
+  "independent_meshes": [
+    [
+      128,
+      256
+    ],
+    [
+      256,
+      512
+    ]
+  ],
+  "fixed_hard_jet_order": 2,
+  "physical_area_curvature_and_chord_checks": true
+}
