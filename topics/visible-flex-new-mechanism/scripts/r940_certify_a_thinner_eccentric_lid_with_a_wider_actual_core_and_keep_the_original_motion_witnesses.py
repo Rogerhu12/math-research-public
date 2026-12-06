@@ -12,7 +12,17 @@ def rat(x):
 def box(i,d):
     n=1<<d;return (arb(i)/n).union(arb(i+1)/n)
 def pp(a):return a.max(arb(0))
-def root(a):return pp(a).sqrt()
+def root(a):
+    # Evaluate the monotone nonnegative-part square root on exact directed
+    # endpoints. arb.max/union may reintroduce a tiny negative radius endpoint.
+    lo=a.lower();hi=a.upper()
+    if not finite(a):raise ArithmeticError("Nonfinite input to directed root")
+    if hi<=0:return arb(0)
+    low=lo.sqrt() if lo>0 else arb(0)
+    high=hi.sqrt()
+    result=low.union(high)
+    if not finite(result):raise ArithmeticError("Nonfinite endpoint root")
+    return result
 def finite(a):
     return math.isfinite(float(a.lower())) and math.isfinite(float(a.upper()))
 def upper(a):return np.nextafter(float(a.upper()),np.inf)
@@ -22,7 +32,7 @@ class Cover:
         self.c=c;self.p={k:rat(c[k]) for k in ("q","marked_radius","r","R","H","hole","top_radius","roll","ramp","cylinder","eccentricity","smoothing","diameter_cap","clearance_floor","core_gap_floor")}
         p=self.p;r=p["r"];q=p["q"];a=p["hole"];ell=p["top_radius"];rs=p["roll"];tau=p["ramp"];e=p["cylinder"];cc=p["eccentricity"];sm=p["smoothing"]
         assert a>2*r and ell>a and rs>r and q<1 and r<p["R"] and p["R"]<rat(.5)
-        assert p["marked_radius"]<q and cc>sm and e>0 and tau>0
+        assert p["marked_radius"]<=q and cc>sm and e>0 and tau>0
         self.staticD=root((2*(ell+tau+sm)+cc)**2+(e+2*tau)**2)+2*rs
         q0=p["marked_radius"];A=q0*q0;x=q0-q0**3/3;T=p["H"]+rs+e;L=ell+rs
         assert T>2*A and (T-2*A)*x*x+2*A*x*L>4*A**3
@@ -32,8 +42,10 @@ class Cover:
         assert p["H"]-q*q-r>0
         self.orders=((0,1,1),(0,-1,1),(1,0,1),(-1,0,1),(-1,1,2),(1,-1,2))
     def cell(self,desc):
-        ip,dp,iv,dv=desc;c=self.p;r=c["r"];H=c["H"];ell=c["top_radius"];rs=c["roll"];tau=c["ramp"];e=c["cylinder"];cc=c["eccentricity"];sm=c["smoothing"];a=c["hole"]
-        p=c["q"]*box(ip,dp);v=2*box(iv,dv)-1
+        ip,dp,iv,dv=desc
+        return self.intervals(self.p["q"]*box(ip,dp),2*box(iv,dv)-1,str(desc))
+    def intervals(self,p,v,desc):
+        c=self.p;r=c["r"];H=c["H"];ell=c["top_radius"];rs=c["roll"];tau=c["ramp"];e=c["cylinder"];cc=c["eccentricity"];sm=c["smoothing"];a=c["hole"]
         p2=p*p;den=1+p2;C=p*p2/3;x=p-C;A=p+C;z0=p2*v;sin=root((1-v)/2)
         values={};Ds=[self.staticD];gaps=[]
         for i in (-1,0,1):
@@ -62,10 +74,34 @@ class Cover:
         gap=z-floor
         if not finite(gap):raise ArithmeticError("Nonfinite actual core-gap box "+str(desc))
         return bool(gap>c["core_gap_floor"]),lower(gap)
+def original_endpoint_diagnostic(c,out):
+    # Four actual boundary boxes of the old 100x300 cover. This does not
+    # rerun its search or whole cover; it checks a concrete newly found bug.
+    old=dict(c,q=.865766,marked_radius=.865766,H=2.119942,hole=1.0114,
+             top_radius=1.0184,roll=.5022,ramp=.0035,cylinder=.028,
+             eccentricity=.11,smoothing=.002,diameter_cap=4.99699,clearance_floor=0.)
+    cov=Cover(old);directed_root=globals()["root"];rows=[]
+    for i,j in ((0,0),(0,299),(99,0),(99,299)):
+        p=rat(old["q"])*rat(Q(i,100)).union(rat(Q(i+1,100)))
+        v=rat(Q(2*j,300)-1).union(rat(Q(2*j+2,300)-1))
+        globals()["root"]=lambda t:pp(t).sqrt()
+        try:
+            result=cov.intervals(p,v,str((i,100,j,300)))
+            rows.append(dict(box=[i,100,j,300],legacy_all_finite=True,result=result))
+        except ArithmeticError as e:
+            rows.append(dict(box=[i,100,j,300],legacy_all_finite=False,error=str(e)))
+        finally:globals()["root"]=directed_root
+        rows[-1]["corrected"]=cov.intervals(p,v,str((i,100,j,300)))
+    (out/"original-four-endpoint-box-diagnostic.json").write_text(json.dumps(rows,indent=2,allow_nan=False)+"\n")
+    print("ACTUAL_ORIGINAL_ENDPOINT_DIAGNOSTIC",json.dumps(rows,allow_nan=False),flush=True)
+
 def main(c,out):
     start=time.monotonic();ctx.prec=c["precision"];out=Path(out);out.mkdir(parents=True,exist_ok=True);cov=Cover(c)
+    (out/"exact-new-input.json").write_text(json.dumps(c,indent=2,allow_nan=False)+"\n")
+    original_endpoint_diagnostic(c,out)
     dp,dv=c["initial_depths"];todo=[(i,dp,j,dv) for i in range(1<<dp) for j in range(1<<dv)]
     done=[];left=[];checked=0;maxd=0;mind=math.inf
+    np.savez_compressed(out/"live-new-hard-cover.npz",passed=np.empty((0,6)),unresolved=np.empty((0,6)),pending=np.asarray(todo))
     while todo:
         desc=todo.pop();checked+=1
         if checked%4096==0:
