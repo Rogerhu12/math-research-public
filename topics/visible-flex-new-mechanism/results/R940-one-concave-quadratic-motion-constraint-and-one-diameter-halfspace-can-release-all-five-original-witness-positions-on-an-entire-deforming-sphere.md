@@ -52,3 +52,17 @@ A finite composition has an affine upper bound \(A K+B\). Scaling stored coeffic
 Let each time station use a complete new ambient composition, whose stored coefficient arrays give \(A+B<1007/1000\). To connect two neighboring stations, apply the earlier composition at amplitude \(1-s\), then the later at amplitude \(s\), to the original moving surface at the current time. At the first station take the identity. Because \(A\ge1\), \(B\ge0\), the reciprocal reach along this entire path is at most \((1007/1000)^2\), which is strictly less than \(1/.9854\). The original body has \(D_0\le9.853836482\), so this covers its required tubular radius throughout. The path is continuous in the spatial \(C^2\) topology at shared time stations as well. This construction permits every material point to move, preserves the original \(D_0\) and \(g_0\), and covers the body through its poles.
 
 At the terminal frame evaluate the same sequence of compact changes on outward intervals for the five witness positions. Evaluate the three signed chord terms and the diameter halfspace using those intervals. Positive margins certify both motions for this exact terminal surface. An additional ambient perturbation can change the exact area; its three material coefficients must be measured again. The metric still needs the three actual Gram coefficients throughout the same family. The preceding tube argument gives no metric error bound.
+
+## Three complete equal-area rolling families
+
+Run 47613313367, job 145967717364, evaluated the true spatial positions of the same five labels after the whole-surface dilation. For each sphere the true initial area was enclosed using 156 meridian intervals with order-36 directed trigonometric integrals at the retained nodes. The exact area identity defines the entire family. The interval width below bounds the evaluation of its scale.
+
+| Initial case | True terminal scale | Squared material margin | Terminal diameter minus initial diameter upper bound |
+|---|---:|---:|---:|
+| 24 | [1.0141340420, 1.0142035503] | >0.17039039 | >1.11330637 |
+| 44 | [1.0138337873, 1.0139003675] | >0.16585064 | >1.11905619 |
+| 40 | [1.0138337873, 1.0139003675] | >0.17536330 | >1.15154956 |
+
+The displayed scale intervals are decimal summaries; the outward endpoints are recorded in the artifact. In each case \(\operatorname{area}(F_t)=\operatorname{area}(F_0)\) exactly for every \(t\), \(\operatorname{reach}(F_t)\ge\lambda(t)\ge1\) and the original initial diameter is below 10. At the very same terminal time the material distance exceeds \(.3D_0\) and the unmarked distance is at least half the last column. The reference metric remains the true induced initial metric. Total area alone does not verify the pointwise Gram inequalities or fixed-instance refinement.
+
+Artifact 15972815364, 1,843 bytes, SHA-256 `6d6303619d3a881356e7277cac125708003d0d5ea17040e2fb5959e320a80af6`, stores the two-by-two rational dual, the exact five label IDs and the five directed terminal coordinate boxes in `three-rigid-invariant-spatial-motion-budgets.json`. The corresponding implementation is `scripts/r940_replace_the_five_fixed_motion_witnesses_with_one_rigid_invariant_quadratic_and_one_diameter_halfspace_on_the_actual_closed_spheres.py`.
