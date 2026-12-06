@@ -50,3 +50,23 @@ export function certifyOddEndpoint(U,H,beta,{strip='.004',outer='.04',n=2048,N=1
  return {angles:N,cutoff:n,averagingOrder:m,strip,outer,compositionAbsoluteBound:upper(M),
   omittedFourierTail:upper(tail),sampledBoundaryL1Upper:upper(sampled),samplePeak:where,fullEvenDefect:upper(all)};
 }
+
+export function certifyInputLabelClock(U,H,{strip='.004',N=1024}={}){
+ const T=Array.from({length:U.length/2},(_,j)=>[as(U[2*j]),as(U[2*j+1])]),h=H.map(x=>scalar(as(x),3)),r=I(strip);
+ if(N<16||T.length>800||h.length>240)throw Error('unintended contour size');
+ const Y=[0n,ONE,0n,0n],Q=[0n,ONE,0n,0n];let derivH=0n;
+ for(let j=1;j<T.length;j++){let A=2n*(absTop(T[j][0])+absTop(T[j][1])),theta=ex(scalar(r,j));for(let k=1;k<=3;k++){Y[k]+=mul(point(A*BigInt(j)**BigInt(k)),theta)[1];}}
+ const inputImag=mul(r,point(Y[1]))[1];
+ for(let j=1;j<=h.length;j++){const A=absTop(h[j-1]),theta=ex(point(inputImag*BigInt(j)));derivH+=A*BigInt(j);
+  for(let k=1;k<=3;k++)Q[k]+=mul(point(A*BigInt(j)**BigInt(k)),theta)[1];}
+ let minReal=1n<<512n;for(let i=0;i<N;i++){const x=mul(pi,qr(BigInt(2*i),BigInt(N))),[c,s]=harmonics(T.length-1,...trig(x));
+ let V=one;for(let j=1;j<T.length;j++)V=sub(V,scalar(add(mul(T[j][0],s[j]),mul(T[j][1],c[j])),2*j));
+ if(V[0]<minReal)minReal=V[0];}
+ const samplingLoss=div(mul(point(Y[3]),sq(div(pi,I(N)))),two)[1];minReal-=samplingLoss;
+ if(minReal<=0n||derivH>=ONE)throw Error('real odd label lost orientation');
+ const lo=mul(point(minReal),point(ONE-derivH))[0],Y1=point(Y[1]),Y2=point(Y[2]),Y3=point(Y[3]),
+ third=add(add(mul(point(Q[3]),mul(Y1,sq(Y1))),scalar(mul(point(Q[2]),mul(Y1,Y2)),3)),mul(point(Q[1]),Y3)),
+ stripLoss=div(mul(sq(r),third),two)[1],lower=lo-stripLoss;
+ return {strip,N,materialDerivativeLower:-upper(-minReal),realOddLabelDerivativeLower:-upper(-lo),
+  complexDerivativeLoss:upper(stripLoss),realPartInputClockDerivativeLower:-upper(-lower),clockImaginaryBoundaryLower:-upper(-mul(point(lower),r)[0])};
+}
