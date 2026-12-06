@@ -1,0 +1,62 @@
+name: R940 finish all new edge comparisons at the reflected disk working radius
+on:
+  push:
+    paths: ['.github/workflows/r940-finish-the-whole-disk-self-balls-at-the-new-horizontal-double-radius.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  double:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Restore the pinned full-coordinate and normal boxes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/31a5d36efcf19e3c9d4d81d1930a3e1679489f5b/topics/visible-flex-new-mechanism/scripts/r940_raise_the_true_positive_exit_self_ball_radius_to_the_value_used_by_the_horizontal_reflected_double.py' -o double.py
+          test "$(git hash-object double.py)" = e7da8ee33f5acc6b784632b0ff8fa7c17a6a7177
+          mkdir -p input/0
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15991400047/zip > part.zip
+          echo 'c903ae38efea1059b11e3daa8c12e77c36474a77e9da41711264140e4dc011e8  part.zip' | sha256sum -c -
+          unzip -j part.zip '*source.npz' -d input/0
+          mkdir -p input/1
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15990981773/zip > part.zip
+          echo '67c7cf32c4806b7ac39023e8f912ab7a9b76672f7d427ceb00dc22504510be33  part.zip' | sha256sum -c -
+          unzip -j part.zip '*source.npz' -d input/1
+          mkdir -p input/2
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15990838105/zip > part.zip
+          echo '2209f3457cfc726c1e9552afc8cb215e0663bba202355948947bc45bcddf02d2  part.zip' | sha256sum -c -
+          unzip -j part.zip '*source.npz' -d input/2
+          mkdir -p input/3
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15990747597/zip > part.zip
+          echo '7506e9e51a8c95f5921d988e6d8e1e1780d92a8bbe9093907bed9aa005b3d049  part.zip' | sha256sum -c -
+          unzip -j part.zip '*source.npz' -d input/3
+          mkdir -p input/4
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15990707818/zip > part.zip
+          echo 'c19990e42f46e5e6fd98cd8e907e57471ac855e8b57cac8ea569143b0f963a8b  part.zip' | sha256sum -c -
+          unzip -j part.zip '*source.npz' -d input/4
+          mkdir -p input/5
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15990672499/zip > part.zip
+          echo '7cbd05724cfed254462b2afbb282ef782f015e74e24b19acd0585cc318184923  part.zip' | sha256sum -c -
+          unzip -j part.zip '*source.npz' -d input/5
+          mkdir -p input/6
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15990399545/zip > part.zip
+          echo 'd6bbbb8d5b5051906d9feb6fce360efe247f957bb76dc837b90426140ece81a4  part.zip' | sha256sum -c -
+          unzip -j part.zip '*source.npz' -d input/6
+          mkdir -p input/7
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15990394496/zip > part.zip
+          echo 'ed8618c1f52aee7aa74a5e1ebb85e3a2b4d4a320955f83f72a70745ad33ffe35  part.zip' | sha256sum -c -
+          unzip -j part.zip '*source.npz' -d input/7
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15993310590/zip > double-heights.zip
+          echo 'da10103996d36a915acc997b3d4810a75d96e37e11472984016d830d21b842b5  double-heights.zip' | sha256sum -c -
+          unzip -j double-heights.zip '*complete-horizontals.json' -d horizontal
+          python -m pip install --only-binary=:all: numpy python-flint
+      - name: Price the whole diameter and all signed ball pairs by exact integer enclosures
+        run: python -u double.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: full-positive-exit-self-opposite-balls-at-the-horizontal-double-radius
+          path: result/
+          retention-days: 28
