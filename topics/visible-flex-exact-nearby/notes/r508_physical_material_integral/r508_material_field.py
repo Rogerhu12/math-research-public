@@ -4,15 +4,19 @@ from r508_material_scalar import Ball, EPS, TINY
 from r508_material_taylor import Taylor, poly, addcost
 
 # A primitive of x^3(1-x)^3 and of (2x-1)x^3(1-x)^3.
-def bubble_primitives(t,regime):
+def centered(l,r,a):
+    length=Ball(r)-Ball(l)
+    return Taylor.affine(((Ball(l)-a)+(Ball(r)-a))/2,length/2)
+
+def bubble_primitives(l,r,regime):
     width=Ball(6.)-Ball(5.05)
     if regime=="before":
         z=Taylor.const(0.);return [(z,z),(z,z)]
     if regime=="after":
         z=Taylor.const(0.)
-        return [(Taylor.const(width/140),Taylor.const(width*width/280)+(t-6.)*width/140),
+        return [(Taylor.const(width/140),Taylor.const(width*width/280)+centered(l,r,Ball(6.))*width/140),
                 (z,Taylor.const(-width*width/2520))]
-    x=(t-5.05)/width
+    x=centered(l,r,Ball(5.05))/width
     out=[]
     for b in ((0,0,0,1,-3,3,-1),(0,0,0,-1,5,-9,7,-2)):
         first=poly([Ball(0.)]+[Ball(z)/(i+1) for i,z in enumerate(b)],x)*width
@@ -20,10 +24,10 @@ def bubble_primitives(t,regime):
         out.append((first,second))
     return out
 
-def scalar_fields(AF,i,t,regime):
+def scalar_fields(AF,i,l,r,regime):
     Z=AF.Z;h=Ball(Z.times[i+1])-Ball(Z.times[i])
-    x=(t-Z.times[i])/h;X=t-Z.times[i]
-    moments=bubble_primitives(t,regime)
+    X=centered(l,r,Ball(Z.times[i]));x=X/h
+    moments=bubble_primitives(l,r,regime)
     v=[];p=[]
     for f,z in enumerate(AF.base(i)):
         c=[z.at(j+2) for j in range(6)]
@@ -37,10 +41,13 @@ def scalar_fields(AF,i,t,regime):
         v.append(V);p.append(P)
     return v,p
 
-def radial_fields(metric,row,t):
+def radial_fields(row,l,r):
     # A row carries power series on its own centered unit interval and
     # independent outward uniform remainder, including the flat cutoff tail.
-    z=(t-(Ball(row["l"])+Ball(row["r"]))/2)/((Ball(row["r"])-Ball(row["l"]))/2)
+    length=Ball(row["r"])-Ball(row["l"])
+    mid=((Ball(l)-Ball(row["l"]))+(Ball(r)-Ball(row["r"])))/length
+    rad=(Ball(r)-Ball(l))/length
+    z=Taylor.affine(mid,rad)
     vals=[]
     for j,key in enumerate(("u","k","kp","lw")):
         p=poly([Ball.endpoints(float(a),float(b)) for a,b in row[key]],z)
@@ -69,10 +76,10 @@ def check_complex_modals(AF,i,regime):
         raise ArithmeticError("reprice complex angular interpolation: "+str(bs))
 
 def price(AF,i,row,l,r,root,epsilon,regime,d0,d1):
-    L=Ball(r)-Ball(l);tau=Taylor.affine((Ball(r)+Ball(l))/2,L/2)
-    t=(tau-root)*epsilon;u,k,kp,w=radial_fields(None,row,tau)
+    L=Ball(r)-Ball(l);t=centered(l,r,root)*epsilon
+    u,k,kp,w=radial_fields(row,l,r)
     kap=-k/t;zk=kap.sqrt();R=(t*kp/k)*.5
-    (v,a,aa),(p,pa,_)=scalar_fields(AF,i,tau,regime)
+    (v,a,aa),(p,pa,_)=scalar_fields(AF,i,l,r,regime)
     ww=w*w;W=v*2-(p*p+a*a)/ww;rt=W.sqrt()
     C=(aa+u*p)/ww-1;M=(pa-u*a)/ww
     Q=(-C/rt)*w

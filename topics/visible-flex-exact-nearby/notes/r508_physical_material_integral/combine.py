@@ -12,8 +12,8 @@ l,c,r=rows[0]["range"];parts=[]
 for i in range(2):
     ref=Ball.endpoints(*ends[i]["root"]);B=(Ball(c)-ref)*(1-2*i)
     a=(Ball((l,r)[i])-ref)*(1-2*i)
-    if a.c-a.r<=0 or a.c+a.r>=2e-6:raise ValueError('inner box does not cover exterior start')
-    dd=Ball.endpoints(*next(x["all_t_2e-6_D2"] for x in inner if x["side"]==i))
+    if a.c-a.r<=0 or a.c+a.r>=2e-5:raise ValueError('inner box does not cover exterior start')
+    dd=Ball.endpoints(*next(x["all_t_2e-5_D2"] for x in inner if x["side"]==i))
     inner_integral=dd*a.sqrt()
     constant=-(Ball.endpoints(*ends[i]["d0"])*2)/(B*B.sqrt()*3)-(Ball.endpoints(*ends[i]["d1"])*2)/B.sqrt()
     val=constant+inner_integral

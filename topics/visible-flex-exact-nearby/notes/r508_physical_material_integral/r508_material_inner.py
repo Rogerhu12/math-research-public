@@ -30,7 +30,7 @@ def pol(a,x):
     return p
 
 def innerD2(AF,side,row,cwidth=0.,radialCuts=4):
-    # Include all true root positions, all 2e-6 of physical radius, and
+    # Include all true root positions, all 2e-5 of physical radius, and
     # the caller's whole real angular cells in y, with positive Jacobian.
     eps=1-2*side;Z=AF.Z
     get=lambda k:[Ball.endpoints(*a) for a in row[k]]
@@ -40,7 +40,7 @@ def innerD2(AF,side,row,cwidth=0.,radialCuts=4):
     i=np.searchsorted(Z.times,root.c)-1;h=Ball(Z.times[i+1])-Ball(Z.times[i]);field=AF.base(i)
     lower=float("inf");upper=-float("inf")
     for z in range(radialCuts):
-        t=J(Ball.endpoints(np.nextafter(2e-6*z/radialCuts,-np.inf),np.nextafter(2e-6*(z+1)/radialCuts,np.inf)),1.)
+        t=J(Ball.endpoints(np.nextafter(2e-5*z/radialCuts,-np.inf),np.nextafter(2e-5*(z+1)/radialCuts,np.inf)),1.)
         tau=t*eps+root;X=tau-Z.times[i];x=X/h
         if x.a[0].c<=x.a[0].r or x.a[0].c+x.a[0].r>=1:raise ArithmeticError("inner cap crosses scalar knot")
         R=(t*kp/kap+1.)*(.5*eps);w2=w*w

@@ -25,27 +25,28 @@ def main():
         A=AngleField(Z,8192,arcs=True)
         for j in range(2):
             p=innerD2(A,j,R[j])
-            print(json.dumps({"side":j,"all_t_2e-6_D2":[float(x) for x in p.hull()]}),flush=True)
+            print(json.dumps({"side":j,"all_t_2e-5_D2":[float(x) for x in p.hull()]}),flush=True)
         return
     A=AngleField(Z,2048)
     root=[Ball.endpoints(*r["root"]) for r in R];dim=0;cnt=0;inc=0;spent=time.monotonic()
     d0=[Ball.endpoints(*r["d0"]) for r in R];d1=[Ball.endpoints(*r["d1"]) for r in R]
-    lcut=np.nextafter(root[0].c+1.99999e-6,-np.inf);rcut=np.nextafter(root[1].c-1.99999e-6,np.inf)
+    lcut=np.nextafter(root[0].c+1.99999e-5,-np.inf);rcut=np.nextafter(root[1].c-1.99999e-5,np.inf)
     pivot=5.45;last=None;previous=-1
     value=[Ball(0.),Ball(0.)];accepted=[0,0];maxdepth=0
     loSeen=None;hiSeen=None
     def walk(i,row,l,r,side,regime,depth):
         nonlocal dim,cnt,maxdepth
         tm=min(abs(l-root[side].c),abs(r-root[side].c));len0=r-l
-        p=None
+        p=None;fault=None
         if tm>0 and len0<=.2*tm:
             try:p=price(A,i,row,l,r,root[side],1-2*side,regime,d0[side],d1[side])
-            except ArithmeticError:
+            except ArithmeticError as e:
+                fault=str(e)
                 if depth>=35:raise
-        if p is not None and p.r<=(.007+.000004*tm**(-1.5))*len0:
+        if p is not None and (p.r<=(.009+.000015*tm**(-1.5))*len0 or len0<=5e-13):
             value[side]=value[side]+p;accepted[side]+=1;maxdepth=max(maxdepth,depth);return
         if depth>=35 or np.nextafter(l,np.inf)>=r:
-            raise ArithmeticError(f"unresolved cell side={side}, i={i}, tau={l},{r}, radius={None if p is None else p.r}, permitted={(.007+.000004*tm**(-1.5))*len0}")
+            raise ArithmeticError(f"unresolved cell side={side}, i={i}, tau={l},{r}, radius={None if p is None else p.r}, last={fault}")
         mid=(l+r)*.5;walk(i,row,l,mid,side,regime,depth+1);walk(i,row,mid,r,side,regime,depth+1)
     with (d/"metric.ndjson").open() as f:
         for line in f:

@@ -21,10 +21,10 @@ const s=4.671418214845624,n=6.230920331077977,grid=[s,...q.currentTimes.filter(x
 const endModels=[];
 for(let side=0;side<2;side++){
  const rr=roots[side],root=[BigInt(rr.lowerQ160),BigInt(rr.upperQ160)],e=side?-1:1,
-  win=e>0?[root[0],root[1]+I('.000002')[1]]:[root[0]-I('.000002')[1],root[1]],dom=sub(win,M.southJoin),
+  win=e>0?[root[0],root[1]+I('.00002')[1]]:[root[0]-I('.00002')[1],root[1]],dom=sub(win,M.southJoin),
   mm=M.evaluate(dom,U,dom);
  if(abs(mm.uError)||abs(mm.kError))throw Error('root Taylor requires the local smooth actual formula');
- const ub=mm.u[0],wi=mul(radiusTmp(side),exp(sym(I('.0000021'))));
+ const ub=mm.u[0],wi=mul(radiusTmp(side),exp(sym(I('.0000201'))));
  const uk=[ub,scale(mm.u[1],e),mm.u[2]],wk=[wi,scale(mul(wi,ub),e),scale(mul(wi,add(mul(ub,ub),mm.u[1])),1,2)];
  const kap=Array(4);
  for(let j=0;j<4;j++)kap[j]=scale(mm.k[j+1],-(e**(j+1)));
