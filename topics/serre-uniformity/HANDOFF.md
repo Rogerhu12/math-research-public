@@ -1,51 +1,49 @@
 # Serre 一致性交接
 
-## 会话、标准、档案
+## 会话、唯一完成标准与档案
 
-Astra-serre-272e3495-20261206，2026-12-06（UTC+8）。私库QUEUE仍为本会话“进行中”；承接至R1927，根18条及本题规则已读。**完成标准：全部非CM E/Q的绝对异常素数界，或实际无界反例族；未完成，持续工作。** root/global/height/kummer均Astra ultra；global始终负责全局，不转作局部代理。
+Astra-serre-272e3495-20261206，2026-12-06（UTC+8）；私库QUEUE仍“进行中（本会话 / 本日期）”。承接前会话至R1927，根18条和本题全部规则已读。**须排全部非CM E/Q的充分大异常p，或给真正无界反例族；尚未完成，持续工作。** root/global/height/kummer均Astra ultra；global始终保持全局角色。
 
-完整至R1987的交接逐字保存于[档案](notes/2026-12-06-handoff-through-R1987.md)，提交6a75efd4512ec7e4f9439a4a121e10fc3466a736；内链至R1983、R1979及更早完整历史，保留全部SHA、原条件与撤回事项。[GAPS](GAPS.md)是六个准确全局门；旧全文在[至R1979缺口档案](notes/2026-12-06-global-gaps-through-R1979.md)，没有因压缩撤回量词。
+完整交接至R1989逐字保存于[档案](notes/2026-12-06-handoff-through-R1989.md)，提交2cd239ee0ec2807bf456784c7fb4b7662b1c823b；内链至R1987、R1983、R1979及更早完整历史。完整open至R1989在[独立档案](notes/2026-12-06-open-through-R1989.md)，01be58dcc29862d7c47a5693f63eae9ea5c4c85b。旧GAPS全文见[至R1979档案](notes/2026-12-06-global-gaps-through-R1979.md)。压缩未撤回任一原条件；当前准确门见[GAPS](GAPS.md)及[open](open.md)。
 
-## 实际pull、规则与中断
+## 实际pull、规则与离线状态
 
-最近成功实际pull仍为public 12:37:36，87792431d6906b8b2833dae7e640e1fc55f191be；private 12:00:40，0b5eab98ff3926851753c1a4b721387b69fc88c4（均UTC+8）。以后执行器持续502，小时pull已逾期，继续退避重试，**API读取不算git pull**。15:22两库实际pull、15:24–26 public及15:39双库重试仍502。恢复立即两库pull --rebase并逐次查规则差异，不force。
+最近成功实际pull：public 12:37:36，87792431d6906b8b2833dae7e640e1fc55f191be；private 12:00:40，0b5eab98ff3926851753c1a4b721387b69fc88c4（均UTC+8）。执行器此后持续502；15:39、15:52双库再次实际尝试仍失败。小时pull已逾期，继续退避重试，**API读取不算git pull**；恢复立即两库pull --rebase并逐次查根/题README差异，不force。
 
-公根blob b9484a599d60e395cafa7258690df32bca330fc2；题ff744c6830a98acbdfad473790b5efdc39abf810；私根f91824ac60d4bc6180e9920d249caacfde83f714。14:58私根和QUEUE a335682226ea297e2384f9d712f60d01e6a0d739再核无变。15:39 API核公根/题仍同，读规则基头fc79e24c132bdd56b9a6b64237ec3e0762af77d2；15:26读过768bde3533bab5e9a2e1a45a353f4dbaab5872bd，更早SHA在档案。
+公根blob b9484a599d60e395cafa7258690df32bca330fc2；题ff744c6830a98acbdfad473790b5efdc39abf810。15:54再核无变，读规则基头9ff8bfc4b807327d928299356b2f0d80f13100e1；15:39读过fc79e24c132bdd56b9a6b64237ec3e0762af77d2，15:26读过768bde3533bab5e9a2e1a45a353f4dbaab5872bd；更早全在档案。私根最后已读blob f91824ac60d4bc6180e9920d249caacfde83f714；15:54私QUEUE a335682226ea297e2384f9d712f60d01e6a0d739仍本会话。
 
-API13:02–10、14:15、15:06–13限流，15:22恢复。小文本按根规8发表。15:24–25两次Git tree/ref更新报GraphQL错误且main并发前移，检查证明未进main；立即重试实际pull（仍502）、取新基头并核自身文件无变，随后单文件contents API成功，未强推。未引用的tree/commit不当已发表。13:47函数内存曾重置，已发表GitHub文件无损；当前完整待发稿在root和代理消息/JS store，须继续逐条落库。
+API曾13:02–10、14:15、15:06–13限流，15:22恢复，现contents可用。按根规8逐条发表小文本。15:24–25两次Git tree/ref报GraphQL错误、未进main，随即实际pull重试仍502、取新基头核自身文件后contents成功；未强推、未将游离commit当已发表。13:47函数内存曾重置，已发表文件无损；代理已成稿现在均尽快存独占notes。
 
-有效检出：/workspace/scratch/b147cc10ef34/serre-sync-20261206/math-research-public 及同级math-research。helper /workspace/scratch/b147cc10ef34/research_git.py 仅从RESEARCH_GH_TOKEN命令环境取凭据，不入文件/提交/输出。public本地离线前R1972未推稿已由API发表；恢复须保全再rebase核合，不重复覆盖。代理独稿目录 /workspace/scratch/b147cc10ef34/math-research-public 为非git。
+有效检出：/workspace/scratch/b147cc10ef34/serre-sync-20261206/math-research-public 及同级math-research。helper /workspace/scratch/b147cc10ef34/research_git.py 仅从RESEARCH_GH_TOKEN命令环境取凭据，不入文件/提交/输出。离线前public本地R1972未推稿已由API发表，恢复须保全再rebase核合。代理独稿目录 /workspace/scratch/b147cc10ef34/math-research-public 非git。
 
-## 最新已发表与提交
+## 最新发表记录
 
-- R1981奇野范数差及一次矩、R1982全CM同一Jac、R1983正−3两锚：准确SHA在至R1987档案。
-- R1984分歧CM角首项与真实半类：正文178c673a39be19e363721df4b62622836cbf53a0，全登记8590a86d19a214dd608573dd2c2c1fbc8da3ffd4。
-- R1985全分裂整格及分歧筛冗余：正文aef53d5e6371e3a0a5e319f5846c381ecd6c9120，全登记0a0826dbb08549a1234aeefc3ef3cf45b1f0d2da。
-- R1986原逐位基线、低导子直接互反、负−3/−7：正文23cfa34a5adeea432e1b59945f2075f216b60c41，全登记3cfb2236de597db6406284062cc7a9651cdb8377。
-- R1987负−8除1728节点完整排除：正文40451ff5f298f555e33bd15d15a629290fc53f81，脚本9d87a058603c87ee71e6e8642f42db28bf67a066，全登记1b77e722711499c0b01ce9bfdd6e2e52150cab99。
-- R1988五负类数一积域有限素数：正文1730d1f06d69495e7df6a7130d1c97cd0028d343，脚本ec3d18e3424db568ae6567d8352ab83b36050403，全登记340d55117b679af79c8e71382392eef1024680ec。
+R1981–R1988各正文、脚本、全登记及独立核验记录均在上述交接档案；R1988全登记340d55117b679af79c8e71382392eef1024680ec。
 
-- R1989原三旗CM真实两属周期、盲域及固定域指数：正文0832a839b017cdf36c54e60abb8f544a7090db04，本轮登记；完整底稿401007caa44562e73f2918fb09bb3bb47c2355fb。
+- 角色/覆盖审计正文aac93c47095774ddb772c1cba4f9ab29553bcf97，全登记dcfcf760df0f873549c77ecc91bd9e27565b93f0。
+- R1989原三分歧旗CM两属周期、真实盲域及固定域指数：正文0832a839b017cdf36c54e60abb8f544a7090db04，全登记bd20e165dd937b6570900e9c32913a90363f98da。
+- R1990准确toric扭第一矩和原可达点QC格：正文be77d1376ac58a41e201f7fd9d95aec5e661fdd0，本轮登记。原笔记f03a8c8b90ff4f6857aabfabbea5efc22163dcc0。
 
 ## 当前数学位置
 
-1. **原严格槽。** R1965对p11mod12的实际A=E₄之−p扭给Heegner秩一/奇指数，充分大p低p-Sha零。R1973/75一参数d控制原严格核和整塔；R1977付µ=0故d有限，R1981付iₙδ−iₙ¹=1、λ₁=0、λδ=2d+1。d=0恰原Pic(O_{p²})未重新本原化δ加权一次矩非零。首层全零只迫d≥(p−1)/2。R1957半指标非零只推出Robert端点v*(J_{p,1})=1，该J不是j(E)。审计aac93c47095774ddb772c1cba4f9ab29553bcf97已付：R1912准确浅三次支只迫此端点高值或权4中央零；R1963低d用e_{α⁻¹}Sha(E₀)，R1967正Robert用e_{χ^(−a−1)}Sha(E₄)及e_αSha(E₀)，无已证桥将原正槽改成d>0。低d=0也不等于排原析取，更不等于全部异常不存在。O0–O6全覆盖及跨曲线首层未付。
-2. **低CM原点。** R1986对任意实际signed G(s)以Newton低根有理乘积和原s幂支付非碰撞，直接λ¹²，不限类数奇偶；p1mod4可λ⁶。负奇d、M奇判别式、v₂f1时全部p可λ⁶：等值v₂J4迫I₂=C₃，故K₂未歧惰且λ⁶全平凡。删额外5，但保真二号/属域条件。真j54000/A396和16581375/A10773分别排负LE−3及p裂−7、p1mod3非堆栈全支；新增p7mod12，p1mod12旧空不重计。
-3. **R1987/R1988实际新增范围。** 负LE−8且p裂，真f1/3/5十二次的四个完整gcd只剩59/131；59无同根，131真j74/73普通；原惰性再排j0，故全p>37仅1728未排。五负LE=−D,D11/19/43/67/163、p裂：真f2三次G和全部3邻H（水平完整符号重数）给degree16/70整式；同一1009下五行gcd1，故每原p除固定非零整数。任意J高度/分母、全部p余类；零节点另付，1728未排。**这是固定五域有限界，未称全部p>37排空。**
-4. **同一原节点。** R1982同步全部允许CM域至同一Y_b的Jac，整本原e_S(Q)=R，有限真生成轨已付；非小节点像未付。R1984付ram p碰撞1/2首项、Λ全重数、Qram=2P半类；R1985真signed BL/GKZ与p Fourier、KM两尖及θ给P₀∈Hsp⊗Z[1/p]模挠，实际anti挠≤3（q≥5及d−8无挠）。全split条件已推出最强ram条件含碰撞；不能靠再加ram重复输入消原节点。
-5. **旧正支及三次支。** R1979完整排正D7/19/43/67/163非堆栈全p37以上，正D11旧R1968；R1983排正−3,p7mod12。R1978在准确负原S₃、p7mod12裂k惰K的f8n全轨Z=1，含其1728支，仍无全点排除。R1972完整原四标记纤维范数恒1，不恢复更多全纤维作为新非零。
-6. **全体E仍缺。** R1944–45任意原J无高度/D界有≥logp/(60·30¹⁵)−3真Kani CM匹配边；其CM在p惰，不能代入R1982的p裂水平输入。需同一原图一致o(logp)覆盖或真实整体配对矛盾。R1946/49辅助水平随J变；R1950–52仅准确变化导子窗；R1953/55/56原九层Selmer界未付。两个完整异常素数投影均未证有限。
+1. **原浅析取与低权参数不同。** R1912仅在同一活跃非CM一次块、原浅三次格和当地条件下，迫Robert端点v*(J_{p,1})≥2或固定权4扭L(f_-χ_{−p},2)=0。J_{p,1}不是j(E)。R1963低d用e_{α⁻¹}Sha(E₀/H₃p)；R1967正Robert用e_{χ^(−a−1)}Sha(E₄/H₃p)，另有e_α而非e_{α⁻¹}。无已证桥将原正槽改成d>0；未声称两槽已证独立。即使d=0仍不能替原析取及全部原点覆盖。
+2. **同一低严格槽。** R1965原E₄^(−p)在p11mod12秩一，充分大p的低p-Sha零。R1973/75整塔只余d，R1977证明d有限，R1981给iδ−i₁=1、λ₁=0、λδ=2d+1及同一未重新本原化Pic(O_{p²})δ一次矩。R1989真M=−3R二定向/27旗给两个实际等源扭点，ST与自扭使两读数只含一个Fp数。p47,R5及每固定p无穷平方自由R真盲；FH另给非挠输入。固定R5mod24且同伴L非零时ĥ≪p^(15/8+ε)、指数<p，局部零恰d>0，但单位未证。
+3. **固定域已付范围。** R1986真G(s) Newton基线直接λ12，p1mod4可λ6；负奇d、CM导子二对全部p可λ6。两个锚排负−3/−7,p1mod3非堆栈。R1987负−8且p裂，f1/3/5同根只余59/131且全排，原惰性另排j0，故p>37仅1728未付。R1988负D11/19/43/67/163的f2/f6真轨、固定1009五gcd1给全部p余类的固定非零resultant界，零节点另付，1728未付；不称C37。R1979五正h1域、R1983正−3,p7mod12已排准确非堆栈全支；其余变化域仍在。
+4. **原节点整商。** R1982全允许p裂CM同一Y_b，e_S本原；R1984ram角首项/半类、R1985全ℓ≠p整包含及anti挠≤3，证明全ram测试不增加全split强度。R1972完整四标记纤维范数恒1，不再复用。height现将任意完整p-line闭点域代CM，用当地剩余次数、共同全歧好化和整RR moving推整个A(Q)恒等节点像24次；真Brauer四倍给sole-p WC及全有限Selmer商，完整稿已入notes，root在核并拟R1991。不能把rank1或有限指数直接当非小节点值。
+5. **全体原图与准确toric商。** R1944–45对任意原E、任意有理J无高度/D界有≥logp/(60·30¹⁵)−3真Kani CM匹配边，其p在CM域惰；需同一图统一o(logp)覆盖或整体配对矛盾。global完整相交/Hecke主化稿已发表，ordinary深度可保、SS仅首层可保，错接触总质量未付。R1990给p1mod4同一J₀(p)^(χp)秩一商维≫p^(1−ε)及a_tor−s_p真QC格；未排共同根。该商2处项目未歧，Y⁻为三阶sign型，不能直接输送节点信息。
+6. **原变化导子。** R1946/49辅助非CM水平随J；R1950–52只覆盖准确三挠导子窗；R1953/55/56原九层Selmer界未付。O0–O6未证全覆盖，两个异常素数投影均未证有限。固定域有限性、密度、计数幂节省或当前秩增长均不支付完成量词。
 
-## 代理当前稿件与接续
+## 已归档路线与代理当前成稿
 
-global完整稿拟存 notes/2026-12-06-original-marked-cm-collisions-and-signed-half-necklaces.md：p惰全垂直轨为P1拉回恒盲；p1mod4真颜色给Φ到J₀(p)^(p)、ΦΦᵗ=(p²−1)/2；普通错配只有标量/对合，错权≤2√p、对合常κ；局部CRT近CM不保全局necklace故不能作原反例。新非负Hecke主化保已核ordinary深度及SS首层，仍缺总错交质量；不把全部R1945边叫ordinary。准确twist因子的导数Petersson第一矩正向稿正在核来源/去重，未提前登记。
+- global全局配对稿：notes/2026-12-06-original-marked-cm-collisions-and-signed-half-necklaces.md，a25c2664de5a1c1f891a25aed7a7891c1c4673cf。全p惰垂直轨P1拉回恒盲、真颜色及原错交质量、非负Hecke主化只保SS首层，量词完整。
+- 固定108差分恒盲：notes/2026-12-06-ordinary-cm-half-derivatives-and-the-blind-holomorphic-difference.md，3a9ee025c43c74088309bcb1bb7cf1e4d6a2c0c4。54两包W27相反及自扭消对角，CM包被Tp杀；不把未差分迹也称零，撤回的任意J_r全GL₂平均不恢复。
+- 跨CM模8失败：notes/2026-12-06-cross-cm-parity-and-the-lost-supersingular-branch.md，af4a3cb7ba4ef111fe2d984260c5cd929fb5c335。边界模4恰丢原SS标记，有限Frobenius-filter亦不能救。
+- height全MW/真WC/Selmer及原H=cut(12λ)秩：notes/2026-12-06-original-rational-mordell-weil-group-at-the-supersingular-node.md，最新07a7e577cd186e3a909244605544b441f729cd4c；root已读完整，global独核。单主元12λ给p定位24ι(eS)、阶≥(p+1)/24；真H上A⁻挠在ℓ≥5零、3被3杀、2被16杀，圆分整格迫所有高ℓ层及2/3固定损失后的真rank。拟R1991，不称排E。
+- kummer原负权4两BK线/明确半密度稿：notes/2026-12-06-original-negative-weight-four-twist-two-local-lines-and-explicit-half-density.md，bd18fabadf2ff53668885c3e66b65473c82d53e7；模8及原低点2位八可除稿e58529930c0979be02fb878309aacde321ffd851。拟合R1992，root须完整核Morgan–Smith等原文，不提前称原析取全排。
+- height Hecke独立节点扩展初稿5fa552539ba23cc833c503cc03d0d781c154fc88已发；进一步全部n≤(p/4)^(1/4),(n,6)=1短端同态核法正在独稿，global已核局部唯一性，拟另号。原Hecke同Jac、同H，保源±符号及全部素初损失。global同时核各层实际根号与正号中央消失消费者。
 
-kummer完整新稿：M=−3R,R5mod12、p裂，真实3分歧27旗及两属角色给同一A^δ和其−3等源扭的实际点；局部ST/Gauss给原半导数完整类迹，3核三重纤维准确降至最大序。自扭使两读数依赖同一Fp数，不能称两独立槽。p47,R5同伴A^(−235)点(2021,90569)给真实盲例；CRT给无穷平方自由R盲域，另有FH非零同伴/正高度输入，但均不自动给原p位单位。真CM全文已发表401007caa44562e73f2918fb09bb3bb47c2355fb；root已亲读Tunnell、CH、YZZ及Blomer–Harcos Th2，逐节核完并登记R1989；固定R且同伴非零时ĥ≪p^(15/8+ε)、指数<p，仍未给原p位单位。旧固定108差分恒盲全文3a9ee025c43c74088309bcb1bb7cf1e4d6a2c0c4；已撤回任意J_r全GL₂平均不恢复。
+## 必须保留
 
-height跨全部CM的X₀(4rad d)二盖得到模8必要点数式、倒Frob压至边界；原SS分支的标记次数被4整除，恰在模4中消失。j保持中间商只能整忘q，Fricke商的原二盖不能下降；该失败路线及全有限Frobenius-filter障碍全文已存notes/2026-12-06-cross-cm-parity-and-the-lost-supersingular-branch.md，af4a3cb7ba4ef111fe2d984260c5cd929fb5c335，不分新R号。新候选用任意真p-line闭点域和坏纤维moving，把CM必要式推广整个Jac(Y)(Q)节点像的24次；root/global正核，尚未登记为定理。
+所有O1同一δ、原whole、GH、临界/双上尾/正p补/返回/非主格，以及O2各d自己的p和全good-mask、O4原末非包含均见open完整原条。O5原404输入不重造；O6必须实际好扭q<p²/4、ε−、真迹非零且界独立原变化导子。R1277旧固定虚k空、R1293/95/1325旧固定域Frob界不重计；R1980负k−11撤号未发。
 
-## 保留边界与操作
-
-R1970偶正、v₂d2负等覆盖缺口仍在；R1277固定虚k类数1/3旧空不重复，R1980负k−11撤号未发；R1293/95/1325固定域Frob下界不当新成果。所有O1共同δ、原whole、GH、临界/双上尾/正p补/返回/非主格，以及O2各d自己的p和全good-mask、O4原末非包含均依open和档案保留。O5原404输入不重造，O6必须实际好扭q<p²/4、ε−且真迹非零、界独立变化原导子。
-
-旧数值探针全部DONE，尤其p983/run47187329247，不重跑/扩样。单Markdown<100KB、HANDOFF<10KB、open优先<30KB；根LOG不改；可复算数据只保源码/参数/运行记录/哈希。每条完整结论立即推，非快进立即实际pull --rebase再试，失败保稿退避同时推导，时长及中断不作停止理由。
+旧数值探针全部DONE，尤其p983/run47187329247，不重跑或扩样。单Markdown<100KB，HANDOFF<10KB，open优先<30KB，根LOG不改。可复算数据只保源码/参数/运行记录/哈希。每条完整结论立即推送；非快进立即pull --rebase再推至成功，失败保稿退避并继续数学，时长和环境不作停止理由。
