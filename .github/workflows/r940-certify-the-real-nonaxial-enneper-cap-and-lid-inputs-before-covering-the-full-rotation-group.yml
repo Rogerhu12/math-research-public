@@ -1,0 +1,25 @@
+name: Certify the smaller nonaxial disk and lid positions, normals and all initial paths
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-certify-the-real-nonaxial-enneper-cap-and-lid-inputs-before-covering-the-full-rotation-group.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Recover the exact scalar proof
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/ad69d9e8ae1bfbdd43b4e6684157b637d21a6443/topics/visible-flex-new-mechanism/scripts/r940_enclose_every_actual_hard_label_the_unraised_nonaxial_material_prices_and_the_endpoint_tangent_losses_for_integer_pose_certification.py" -o proof.py
+          test "$(git hash-object proof.py)" = "c16c14140f60ff2c62cb7477da47fb92f60a674c"
+          python3 -m pip install --disable-pip-version-check numpy python-flint
+          python3 proof.py results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: certified-nonaxial-enneper-and-lid-data
+          path: results
+          retention-days: 45
