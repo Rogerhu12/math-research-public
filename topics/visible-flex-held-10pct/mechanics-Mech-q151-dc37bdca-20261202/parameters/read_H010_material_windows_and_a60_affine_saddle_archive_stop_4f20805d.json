@@ -1,0 +1,44 @@
+{
+  "0": {
+    "case": "H010-zero-angle-23-preserved-controls-with-original-natural-A-and-half",
+    "original_window": [
+      "parameters/H010_fixed0_preserved_fields_and_natural_A_own_material_space_4f20805d.json",
+      "c7a577b8f77ec53325eafbc314d9589e8df6044715749c2a1fb6ade40931f468"
+    ],
+    "original_execution": {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "ref": "1ca31705f3e2c7e68b193dcf40070c00d2dce3c2",
+      "bytes": 2066,
+      "sha256": "cae2f4d389c435d5d2144b1fec798e76687807bd5ad716a6b20f7e3c19d0e809"
+    },
+    "archive": {
+      "run_id": 47604181157,
+      "job_id": 145942389013,
+      "source_commit": "1ca31705f3e2c7e68b193dcf40070c00d2dce3c2",
+      "archive_id": 15978588128,
+      "archive_name": "q151-extension-47604181157-1-H010-zero-angle-23-preserved-controls-with-original-natural-A-and-half",
+      "archive_bytes": 218211666,
+      "archive_sha256": "d641917208afda84c237f3b42b4d00fdc5c958eedcea20fa82e12238314757da"
+    }
+  },
+  "45": {
+    "reader_plan": [
+      "parameters/read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.json",
+      "817b866b20448c979b893d10c3ef06bbeb6dbeb0a6e177bb0d372b108a358d5c"
+    ]
+  },
+  "reader_sha256": "0b1d8fc14e794f436eb3fbc438b4df62397ce77225ed82a322b149d472ce4437",
+  "saddle_60": {
+    "run_id": 47628505251,
+    "job_id": 146016282756,
+    "source_commit": "619a39a7a85f8d5353211b3bf17d5f34f06b9ed8",
+    "archive_id": 15978629387,
+    "archive_name": "q151-extension-47628505251-1-a60-M11-affine-saddle-from-second-section-108-and-its-measured-minimum",
+    "archive_bytes": 1033084705,
+    "archive_sha256": "1e3cb8b79e230e58073cf46fe05dfe3f16712f94ccf65252f6833b23da612401",
+    "original_request": [
+      "parameters/fold_a60_M11_saddle_from_the_second_108_block_source_and_original_minimum_4f20805d.json",
+      "ea7374cfc897e294ae96d543086d444d065cb2c64c9c1ad9bec181f615583e4a"
+    ]
+  }
+}
