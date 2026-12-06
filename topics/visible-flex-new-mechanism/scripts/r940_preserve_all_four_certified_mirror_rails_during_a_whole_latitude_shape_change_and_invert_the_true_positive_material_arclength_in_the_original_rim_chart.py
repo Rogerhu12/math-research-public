@@ -34,10 +34,10 @@ class World(base.World):
     def in_original(self,u,t):
         uu=J.param(np.full(len(t),u),1);T=J.param(t,2)
         if u>=1:return super().jet(uu.v[0],t)
-        v=np.tanh(u/.02);S=uu.fn(np.full(len(t),app.W+.02*v),np.full(len(t),1-v*v),np.full(len(t),-2*v*(1-v*v)/.02))
+        S=J.param(np.full(len(t),app.W),0)
         _,B,_=rail.charts(self.rim.jet(S.v[0],t))
         B[0]=t+(B[0]-t+np.pi)%(2*np.pi)-np.pi
-        # The quintic is flat at both ends, so the material charts match the original boundary two jets.
+        # Both angle maps are strictly increasing; their convex mixture covers each actual latitude once. The later full arclength map restores the exact boundary material marking.
         b=rail.compose(B,S,T);step=uu.poly(rail.step);b=b+step*(T-b)
         W=super().jet(uu.v[0],b.v[0])
         return np.stack([rail.compose(W[:,:,j],uu,b).v for j in range(3)],axis=2)
