@@ -212,6 +212,8 @@ def main():
                   "q151-completed-fold-block-member-locations-v1", "completed_publication_transaction"),)
     catalogs += (("archived_completed_numerical_block_member_indexes_279_4f20805d.json",
                   "q151-completed-fold-block-member-locations-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_completed_numerical_block_member_indexes_286_4f20805d.json",
+                  "q151-completed-fold-block-member-locations-v1", "completed_publication_transaction"),)
     catalogs += (("archived_completed_numerical_block_member_indexes_281_4f20805d.json",
                   "q151-completed-fold-block-member-locations-v1", "completed_publication_transaction"),)
     for filename, schema, member in catalogs:
@@ -223,6 +225,7 @@ def main():
             raise ValueError("Different registered source timing and cache reports")
         if member == "completed_publication_transaction":
             registered_digests = {
+                "archived_completed_numerical_block_member_indexes_286_4f20805d.json": "4db39d58b333b4f1724f149d37e6ea9e9b9c14e2deaa8d3726cdb642e786753e",
                 "archived_completed_numerical_block_member_indexes_281_4f20805d.json": "9f08cf44031e93d95867a6b5fbb7aac75fe5770a154c36e30cfaa9c6f7a71044",
                 "archived_completed_numerical_block_member_indexes_279_4f20805d.json": "bff8068574e33cac321ee8b6ee4e2c27e03e38d2290d3243dbedc3805a73ba54",
                 "archived_completed_numerical_block_member_indexes_276_4f20805d.json": "5a027bcd142395a07c1383d70556efa21f0e5999869d305d3e25436b32036c8b",
