@@ -69,3 +69,23 @@ $$
  \end{aligned}
 $$
 These means must enter an application to a closed sphere with one ambient center. The coefficient contraction proves uniqueness within the indicated curvature chart and center gauge.
+
+## Inverting the scalar mean
+
+Fix the material function $v^\circ$ and vary the real center parameter on a sign interval with $w/|d_0|\le.02$ and $\|T(d_0)\|\le.00296745$. The scalar mean also gives a coordinate on this interval. More precisely,
+$$
+ .99919<\frac1{d_0}\frac{d\langle v\rangle}{dd_0}<1.00081 .
+$$
+Each mean between the endpoint output means selects one unique center parameter. Thus the resulting graph takes the **whole scalar Dirichlet trace** as input and returns the **whole outward derivative**. The interval of admissible means is computed by the displayed mean formula at its two endpoints.
+
+For the proof set $\xi=\log|d_0|$. At fixed $A$ the term $w/d_0$ in $h$ makes an explicit contribution. Put $c_D=.000050410$. Solving the differentiated small contraction gives
+$$
+ \|\partial_\xi D|_A\|\le
+ \frac{.02\beta}{3(1-c_D)}\frac{.02}{.9997}<4.128\,10^{-7}.
+$$
+The corresponding explicit derivative of $A\mapsto T$ is bounded by $L_d$ times this quantity. When the material $v^\circ$ is fixed, $\dot\phi=-\phi$ and $\dot T=-T$, where dots denote total $\xi$ derivatives. The inverse chart estimate now gives $\|\dot A\|<.003000411$, $\|\dot D\|<.000001443$, $|\dot a_0|<.000039006$, and $\|\dot B\|<.003094925$. In $h+\dot h$ the terms $w/d_0$ and $u\rho\phi$ cancel. The product inequalities used above give $\|h+\dot h\|<.02004883$. Differentiating the true mean cancels the entire $(\phi')^2$ term and gives
+$$
+ d_0^{-2}\partial_\xi\langle v\rangle
+ =\big\langle (1+D)^2+(1+D)\dot D+h(h+\dot h)\big\rangle .
+$$
+Both $D$ and $\dot D$ are mean-free. The difference from one is at most $\|D\|^2+\|D\|\|\dot D\|+\|h\|\|h+\dot h\|<.00080284$. This proves strict monotonicity on the fixed-sign interval. A global closure still has to produce consistent traces at the cuts.
