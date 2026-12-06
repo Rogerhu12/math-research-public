@@ -1,5 +1,12 @@
 # results：最近结论与完整历史索引
 
+- [十五更早joined映射的完整全时正线速](results/R939-the-fifteen-earlier-joined-spindle-maps-have-uniform-positive-line-speeds-with-the-true-signed-cap-gate.md)：720活项Arb全过，真有符号门/实际非单位方向保留；合127组14439活步。
+- [四个真实第三材料层](notes/2026-12-05-47583763413-four-actual-third-material-layers-compose-with-the-new-spatial-area-movie.md)：新实际面积物上α1全接，完整三层87d6eeb7。
+- [四个真实第四材料层与完整父族](notes/2026-12-06-47585232481-four-actual-fourth-material-layers-retain-the-entire-new-spatial-parent.md)：α1/1/.55/1，两图峰.192297/.299561/.424650/.509715，i5拒绝步保留，i6新κ2.971685。
+- [八晚角面积场后的三个完整新材料模型](notes/2026-12-06-47585293805-three-complete-late-material-models-use-all-eight-actual-angular-area-fields.md)：7/8保原AlmostSolved不合格门，续原co全锥证；晚真第四唯一152b77cd。
+- [两份全锥严格证和三个晚第四阶段真实复合](notes/2026-12-06-47586142316-three-actual-late-fourth-stage-material-maps-follow-two-directed-complete-cone-certificates.md)：47586142316的7/8原Almost状态保留，3真步α1/1/.55，末拒绝步及新±3.05曲率峰同留；完整四阶段b7d4c060。
+- [相邻完整闭帧的整时间Gram、度一嵌入及双球多项式](results/R939-adjacent-closed-frames-have-exact-whole-time-metric-budgets-degree-one-embedding-and-polynomial-two-sided-ball-tests.md)：549aa156给精确误差预算/显式邻帧嵌入界；全τBernstein仍须完整空间覆盖。
+
 - [四个初闭体的完整有向管和真二谐闭合](results/R939-four-short-ellipsoidal-cap-spheres-have-directed-initial-tubes-and-a-true-closed-standing-mode-on-each-seam-bracket.md)。最佳体全根窗 D≤5.103547962、reach≥.5365038085；[同一中心实物的五阶检验](notes/2026-12-05-47584574633-the-first-and-cubic-closures-on-one-thick-twocap-reference-leave-a-nonzero-computed-fifth-projection.md)给 .003174548，幅 .05 时抽样全谱误差 8.70e−7。
 - [四个真短椭球帽的三阶相容与初体厚度余量](notes/2026-12-05-47583898103-four-shorter-ellipsoid-cap-spheres-close-the-computed-cubic-and-recover-the-initial-thickness-margin.md)。固定各自初度量独读三阶；最佳初体的有限余量 .02614907。此前[两条长帽根](results/R939-two-regular-polar-shooting-fields-cancel-the-cubic-metric-obstruction-on-ellipsoid-capped-spheres-before-the-thickness-test.md)由极间弦和腰曲率排除。
 - [新面积物形后的四个第三材料完整模型](notes/2026-12-05-47583352390-four-new-third-material-models-follow-the-real-middle-area-maps-on-the-retained-two-layer-jets.md)：八保存六迹做38908真空间变换点，三原门过，i6接严格primal；0旧物求值。
