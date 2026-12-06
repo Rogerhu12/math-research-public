@@ -1,0 +1,8 @@
+{
+  "source_commit": "74d0e76278f023247e45b8e0611fc15e63c7e03d",
+  "retained_current_manifest": "results/runs/47617995786/extension-1-read-two-grips-at-45-and-90-and-two-original-thin-grip-stops/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2544,
+  "tracked_directory_before_bytes": 199461840,
+  "registry_sha256": "bcdc15bc0500a6b8eadfaf3bbaa22093a7cbc179eafc4afe9187c233468629c8"
+}
