@@ -452,3 +452,8 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 ### R99 补充：两条完整对角表的平方根规模共同零池
 
 完整证明：[square-root zero pool](results/R99-supplement-square-root-many-simultaneous-diagonal-zeros.md)。对固定大split q及任预定层数整除条件，在正下密度J上，同一完整U_J有≫q^(J/2)/loglog(q^J)个两原self trace同时严格为零的实际site。用原Gaussian arithmetic lift校准degree4d(Nt₁+Nt₂)的Weyl返回，以Jacobi四平方及Gaussian ideal Möbius计primitive pairs；必要时Hadamard变换保两entry为λ-unit和共同返回。determinant小于|λ^J|使模α的ratio无额外碰撞。仅此返回机制有N^(1/2+o(1))上界；没有声称所有零的上界。每个零给同一raw逆Laplacian的精确均值恒等式，未推出相邻窗或wild纤维和为零。
+
+
+### R99 补充：两个原始self rows在整个筛选塔的整性
+
+完整证明：[full self tower](results/R99-supplement-the-self-rows-on-the-full-sifted-tower.md)。逐site、逐depth、全部tame标记有X_d=C/e_d·V_d(x_j(c))，e137=1、e219=−1；由已登记R43(5)与绝对self unit-cell同一parent递推和同一depth-zero得出，不另猜Hamilton格类。cofinite双bad前件下Fuchs族的每条原self表全U_j都满足64X_d∈I⁴。ℓ|M平方自由Sylow由actual跨study平方、modℓ首项和12ℓI⊂I⁴；higher完整fibres用true recurrence；wild由M_d♯M_d与λ-unit parent归纳；2-part统一64。于是Y也有同一64整性，未提供principal首导非零。

@@ -430,3 +430,8 @@ R100 B× construction使用K_B∩G在Cf上的真实type，非假定它逐点固�
 ### 同时零池不自动给principal消失或非消失
 
 原Gaussian斜率的phase、λ-unit与模α无碰撞均已付；所计site是在保留tame的原表。N^(1/2+o(1))上界仅针对给定返回构造，wild平均可非零，不能省略纤维量词。
+
+
+### self与Hamilton标记核定
+
+X_d=C/e_d V_d是全层全site恒等式，原P_d符号平方和ordinary parent均已保留。I⁴来自cofinite双bad反设，不能反过来无条件断言通常Sha无限，也不自动给反设矛盾。

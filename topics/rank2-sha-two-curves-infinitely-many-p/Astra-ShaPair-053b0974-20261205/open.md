@@ -557,3 +557,8 @@ canonical相位、每个retained Euler、cyclic odd quotient和identity反射已
 ### 原始共同零池的下一道量词
 
 已在每个固定q得到平方根量级的真实同时零site；这仍是full U_J中的散点。需要把这些点与同一个原二阶primitive、兼容方向和完整Hecke父子递推结合形成强制非零；不能把散点数直接当连续零段，或把一个tame标签的零移成whole-fibre零。
+
+
+### 原self表的完整整性已经付清
+
+连续零区间的整数primitive现在可直接用两个原self rows的64I⁴，而非借crossed表替代。尚缺把同一原old test的这些整数约束转换为S外研究素数成功的强制输入。

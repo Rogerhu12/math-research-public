@@ -632,3 +632,8 @@ root全文读native383cf9c2，并全文复读已登记R28 actual equivariant zet
 root全文核efdf438a与Jacobi原文Eq(1.1)，global独立全审通过。Hirschhorn1982卷32页61–67及DOI从Cambridge原刊核准；共同Gaussian ideal Möbius的split/inert两个局部factor、Hadamardλ-unit处理、原θ截面的Gaussian arithmetic phase与determinant模α唯一性逐核。正密度层可附任预定L，不偷换成全部层；仅返回机制的上界和raw/wild区别已明确。前项shared-study native已推c0ba1a670b49d29d6b04d47ec007c8ad956d8a55（read5beb0717规则未变），#85 comment7448492796已同步。
 
 00:45:09 private actual pull成功读16182ab3518598b9f0031b13f83dbcc8c6daf35f、root blob f91824ac不变。公共native pull第一次ENOSPC；仅清除失败fetch临时包，并在验证private副本clean/head与receipt一致后清除该可再建副本，释放303MB。重试public pull已fetch新main50e81fa0，尚未确认完成即执行端offline；00:48远端main1c08bc27的own HANDOFF仍为前版、零池文件不存在，故以同一已审bundle作CAS提交，未把failed native当已推或actual pull成功。
+
+
+### 2026-12-06 00:49 UTC — 原self塔逐点身份与64整性
+
+root全文读3fc67fcd及已登记R43全autocorrelation稿（尤其(5)）；global独立全审通过。核两个base均0、common index确可重编号、ε²=1、parent同标签；逐Sylow的modℓ开平方仅用ℓ>8，不把char0平方理想任意开根。true higher fibre和wild Inf保I⁴均核准。零池已CAS推dd53e9991cce8c7ee7fd5dbec0722eb01c2dfe14，base ed9cf27d公根/题面blob未变；执行端offline期间持续API发布已审内容并保留实际pull待恢复。
