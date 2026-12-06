@@ -1,0 +1,8 @@
+{
+  "source_commit": "89f41ed77db0c2d1751bfee1267f6a3d4325e181",
+  "retained_current_manifest": "results/runs/47613133039/extension-1-read-H080-half-turn-a60-fold-and-a30-K81-M11-original-archives/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1561,
+  "tracked_directory_before_bytes": 197284851,
+  "registry_sha256": "39a0122aa096ea29a13fd8a0851d7704a9566e17264eb3459352afe9e685e350"
+}
