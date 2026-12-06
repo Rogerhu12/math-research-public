@@ -65,3 +65,6 @@ For the already audited Lean commit f4299ce9096c29d65393aec86c31cfbd94ba0ac7, ro
 
 
 2026-12-06 16:52:39 UTC — R129整延拓根核：[Conrad, Finite Group Schemes over Bases with Low Ramification](https://math.stanford.edu/~conrad/papers/gpscheme.pdf)，Lemma 4.1，作者稿p36。其generic-fibre fully faithful exact结论对完整p-power finite-flat范畴、e<p−1成立，足以此处e=1的每一层；未把单层p结论无证外推。
+
+
+2026-12-06 16:54:35 UTC — R130根核[Cai–Shu–Tian发表原文](https://msp.org/ant/2014/8-10/ant-v8-n10-p05-p.pdf) pp.2550–2551及式(2-4)：保central character和每处toric Hom/epsilon前件，inactive projection与polarization-adjoint conjugate配对才由零导数推出零height；若local Hom零则equivariance已杀该投影。只调用char0结论。Pan第一Drinfeld cover的char0 JL不含本稿所需整lattice，该部分在R130内单独证明。

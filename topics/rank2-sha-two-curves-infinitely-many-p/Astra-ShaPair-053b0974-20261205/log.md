@@ -215,3 +215,5 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 2026-12-06 16:52:39 UTC — 登记R129实际Z/p^a quotient与定量whole-primary蕴涵，root/global核integral BLR代数、finiteSha lift独立性、Sah+Nakayama、A/ker q中的invariant division lift及任意Q双奇异消失。根近读Conrad Lem4.1原文，确认full p-power finite-flat而非仅p torsion。非零原角的跨p供给仍缺，主目标未成。
 
 2026-12-06 16:53:31 UTC — 登记R129相容Z_p标量，root/global完整核a+e同曲线降阶消finiteSha、原first-order/PT、所有unram局部以及同一深度−I Q的unit cofactor校准。无限Sha分支定义零且有R129验证，未循环假设有限。c_p非零（非必unit）给whole指数上界，跨p非零未证。H归档压缩至R129，继续原CM/原角供给。
+
+2026-12-06 16:54:35 UTC — R130饱和actual CM donor根/global全文核旧graph唯一性、deck Cartan–Leray、真Tate格及整Hom、双orientation残余消去；root近读CST发表式(2-4)及前件。char0来源不代整primitivity，原非零供给仍缺，继续全层与角阶方向。

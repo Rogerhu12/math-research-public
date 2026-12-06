@@ -202,3 +202,6 @@ R110 pays a genuine global fourth-moment estimate for the same primitive one-ray
 
 
 [R129相容Z_p原角系数](results/R129-supplement-a-compatible-p-adic-scalar-for-the-original-values.md)对每个大split p构造唯一c_p∈Z_p；所有层a和原plus Q≡1 mod p^a且p∤N_Q均有j_(Q,a)(B_im)=c_p η(v_Q)j_(Q,a)(Z_Q)。无限Sha分支由R129置零；有限Sha分支选同曲线更高a+e商，先消有限Sha误差，再用原marked Kummer/PT。同一深度−I几何Q的unit Miller值校准不同division素数与层。若c_p≠0，则whole Sha指数≤p^v_p(c_p)；不再需要c_p是unit。无穷p非零仍未证明。
+
+
+[R130实际第一division cover上的饱和CM点](results/R130-a-saturated-cm-point-on-the-first-division-cover.md)取原D_(2,q)的真C_p étale cover、完整old/Hecke/deck分量，在全Tate格中饱和相交并以Weil对偶取真实整商，不除未知congruence degree或different。Cartan–Leray去Eisenstein误项和原graph唯一性识别两残余sign；inactive Gross–Zagier投影真实为零，active点的λ-primitivity等价原z_q非零，亦等价R126某c_(q,s)非零。实际MW坐标由整Hom和残余H⁰=0保证。单次复导数非零只给非挠，未自动给λ-unit，跨pprimitive供给仍缺。
