@@ -1,0 +1,14 @@
+{
+  "name": "read-H010-free-30-degree-4035-well-after-the-longer-material-search",
+  "script": "read_H010_low30_4035_measured_field_after_the_120th_iterate_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/read_H010_low30_4035_measured_field_after_the_120th_iterate_4f20805d.json",
+    "--request-sha",
+    "508bc0ba630331ccbec5b8b71bad71493eb368101ef1d4815439f1607d44a77c"
+  ]
+}
