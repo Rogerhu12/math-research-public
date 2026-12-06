@@ -1,0 +1,35 @@
+name: Two independent material stencils on three stored stadium speeds
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-balanced-derivative-readback-of-three-preserved-stadium-cap-velocities.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  read:
+    strategy:
+      fail-fast: false
+      matrix:
+        az: [96, 128, 192]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -q numpy scipy
+      - name: Reopen only the retained solution and receiver positions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/db54fa923e19bda2442ee4faf7945f21caf18ba7" -o read.py
+          test "$(git hash-object read.py)" = 'db54fa923e19bda2442ee4faf7945f21caf18ba7'
+          gh run download 47687088566 -R "$GITHUB_REPOSITORY" -n entire-nonradial-cap-speed-and-stress-${{ matrix.az }} -D prior
+      - run: OPENBLAS_NUM_THREADS=1 python read.py prior/full-material-velocity-and-stress.npz ${{ matrix.az }} out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: corrected-cap-material-receiver-${{ matrix.az }}
+          path: out/
