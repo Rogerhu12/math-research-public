@@ -1,0 +1,18 @@
+{
+  "jobs": [
+    {
+      "name": "read-five-complete-fine-phase-original-plot-members",
+      "script": "read_five_complete_fine_phase_original_plot_members_4f20805d.py",
+      "args": [
+        "--registration",
+        "parameters/read_five_complete_fine_phase_original_plot_members_4f20805d.json",
+        "--sha256",
+        "9d2e7bae0dfbe9d4e18f3696324d21be41ef956d542c459d74101d6e3bddbafa",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    }
+  ]
+}
