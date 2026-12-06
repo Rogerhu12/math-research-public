@@ -1,0 +1,27 @@
+{
+  "archive": {
+    "run_id": 47679276088,
+    "job_id": 146176328810,
+    "source_commit": "bd6a67aac107e47c44a49afb82fae3656e6fe849",
+    "archive_id": 16002044129,
+    "archive_bytes": 218951207,
+    "archive_sha256": "9ad7e33046ac6b413479b71452db96f45811a37e517fbd6a8ea749600570e39c",
+    "archive_name": "q151-extension-47679276088-1-H010-fixed90-full-and-fourth-controls-between-the-actual-2985-and-3045-fields"
+  },
+  "physical_plan": [
+    "parameters/amplitude_H010_fixed90_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.json",
+    "a7ffbfbc61096ca14bd817cd588260afcd591759f94dd5d2cf467428026a58ee"
+  ],
+  "physical_job": [
+    "parameters/amplitude_H010_fixed90_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d_job.json",
+    "2ae241c632e184bfc3a7eef733bf6b8fb6f71f42a73cdc541022f48df2d0d77c"
+  ],
+  "worker": [
+    "scripts/amplitude_H010_fixed90_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.py",
+    "56f8320e987ca3f3561e6e36e9876c0652e933e5c498f2d582042166361cc58e"
+  ],
+  "original_reader": [
+    "scripts/read_H010_fixed60_full_and_fourth_controls_in_the_measured_intermediate_material_space_4f20805d.py",
+    "2a830dd32a6088339055cd3d4dc68a7bbe08a94a0b54beae1b7ad561093b2c3e"
+  ]
+}
