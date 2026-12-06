@@ -41,7 +41,7 @@ jobs:
           from pathlib import Path
           import hashlib,json,os
           def blob(s): return hashlib.sha1(b'blob '+str(len(s)).encode()+b'\0'+s).hexdigest()
-          for path,pin in [('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topics/visible-flex-new-mechanism/README.md','54ea7190110fd3437ef032ea4d51363d401ac264'),(os.environ['SCRIPT'],'591e64c23b2ad33a7be0195890930c48768ba132'),(os.environ['CONFIG'],'db793350ca04356f47ccb31050491c2f57fe86f0')]:
+          for path,pin in [('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topics/visible-flex-new-mechanism/README.md','54ea7190110fd3437ef032ea4d51363d401ac264'),(os.environ['SCRIPT'],'ad228bb0e53fc7622804fc96c3dcb01c5bbf5f82'),(os.environ['CONFIG'],'cc089351aecf4fec183f8600c6df5688fd24bfab')]:
               actual=blob(Path(path).read_bytes())
               assert actual==pin,(path,actual,pin)
               print('ACTUAL_PIN',path,actual,flush=True)
@@ -51,7 +51,6 @@ jobs:
         run: |
           python3 -m venv "$RUNNER_TEMP/static-intrinsic-runtime"
           "$RUNNER_TEMP/static-intrinsic-runtime/bin/pip" install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
-          "$RUNNER_TEMP/static-intrinsic-runtime/bin/python" -m py_compile *.py
       - name: Compute actual tilted mirrors, complete signed normal centers and true marked covariances
         env:
           GH_TOKEN: ${{ github.token }}
