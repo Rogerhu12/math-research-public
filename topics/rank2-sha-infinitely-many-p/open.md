@@ -196,3 +196,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1188 后的原门
 
 [原双离散对数的固定层权一截面](results/R1188-the-original-double-logarithm-on-a-fixed-level-eisenstein-section.md) 已登记。固定层截面在原端点的非零比例趋1已付；仍须证明同一原两log加权和M(q1,q2)在无穷研究p非零，单项非零、PGL重标或无权Hecke谱均不付此门。
+
+
+## R1189 后的原门
+
+[原双log的固定整数Brandt源与多非零斜率](results/R1189-the-fixed-integral-brandt-source-and-many-original-nonzero-slopes.md) 已登记。已把原M精确置于固定整数源，并证明无穷p的完整群环本原及无界多个真非零斜率。仍必须把某原非零混合二项式系数压到指定(1,1)；全部斜率的复非零及非零cell均不排除统一元四阶以上消失。单q带log算子可能升level，不能无证明当作固定Brandt矩阵。

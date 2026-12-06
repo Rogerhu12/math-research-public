@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1189（已证明）**　[原双log的固定整数Brandt源与多非零斜率](results/R1189-the-fixed-integral-brandt-source-and-many-original-nonzero-slopes.md)。固定整数Brandt向量给PP#=c_EQAA#及M_f²=c_EQM²；Fouvry同p双q的真cell均o(p)，故完整原群环模p本原。真实二阶矩给同一pair至少≫p³Q⁻¹⁻ε个非零完整Galois方向。
+
 - **R1188（已证明）**　[原双离散对数的固定层权一截面](results/R1188-the-original-double-logarithm-on-a-fixed-level-eisenstein-section.md)。原M精确为Q⁻¹倍原同源端点Eisenstein截面的双log矩；未加权各行列和严格零。普通端点至多3D个零值，惰性逐行零值O(q/p+√q)，不替代总矩非消失。
 
 - **R1187（已证明）**　[原秩零截面的简单flex与固定秩至少二的E44217](results/R1187-a-fixed-rank-at-least-two-curve-from-the-simple-flex.md)。以两点的初等三次下降证明固定E44217秩至少二；真实9挠算子将H3送入该曲线原theta源。其每个六倍权有精确三进简单权单位式并给全高权中心非零，普通原principal与空间角分量逐项区分。

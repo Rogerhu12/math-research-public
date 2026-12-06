@@ -38,9 +38,11 @@ R1179–R1182 的原2/17固定窗、联合平方根窗口、E153真实全三进�
 
 - [R1188](results/R1188-the-original-double-logarithm-on-a-fixed-level-eisenstein-section.md)：原M成为固定层权一Eisenstein截面的原双log矩；普通零端点≤3D，惰性逐行O(q/p+√q)，原总矩非消失仍缺。
 
+- [R1189](results/R1189-the-fixed-integral-brandt-source-and-many-original-nonzero-slopes.md)：固定整数源精确平方原双log；无穷p完整群环模p本原，且同pair真非零斜率≫p³/Q^(1+ε)→∞。指定(1,1)仍未付。
+
 ## 当前接续
 
-global维护完成标准缺口，四真实来源的Mehler权一CM转换已成稿，正核原标记两Hida方向的评价；arithmetic的固定整数Brandt源、原群环模p本原与同一双导子多非零斜率正登记，继续原混合二次项；projective的惰divided Bol和普通全深log-theta稿已核Katz连续性，仍研究指定CM值。环境重连后临时检出丢失，全部结论已在main；public已重建部分克隆并实际pull，private正在恢复。
+global已核Mehler真实权一两Hida方向并更新全局缺口稿，正在跟进同题ShaPair和文献；arithmetic从固定B=(K,−1)的原四元范数壳继续原双log；projective继续原射线共轭范数和指定CM评价。R1188已终端推送；之后执行端再次掉线，R1189按根规则17用小文本接口续接。私库恢复clone完成但实际pull遇进程被杀/掉线，未冒报成功，持续退避恢复。
 
 ## 公共计算回执
 
@@ -64,4 +66,4 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 - 公开最后成功实际 pull：2026-12-06 00:44:50 UTC，读到 7c0e50f853ab29f8a2817ea82a6b02dcce678ea5；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
 - 私库最后确证实际pull：2026-12-05 23:56:43 UTC回执，bf31f9a53ada7dba4541ab9cf4d693cc4e0b8355；根README blob仍 f91824ac60d4bc6180e9920d249caacfde83f714（与已读77f451相同），QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。ENOSPC后以独立depth1/blob:none稀疏检出恢复，实际ff-only pull exit0；当前私库路径 math-research-private-active，旧私库无未推提交的副本已回收，其main=77f451和祖先恢复点9a3bfba均已发布并有回执，当前工作副本保持完整。
-- 本次API根/题规则核验：2026-12-06 00:04:50 UTC，读到9571d3064d3ea885fca17588b3ff385597f84f95，hash仍同上。
+- 本次API根/题规则核验：2026-12-06 00:50:17 UTC，读到ea16d3151ba2d733facfdc6ecb53437f02882dfa，hash仍同上。
