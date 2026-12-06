@@ -70,3 +70,39 @@ The complete parallel body contains both balls. The exact decimal-rational compa
 The original [four-label support argument](R940-a-complete-thin-eccentric-hard-window-widens-the-actual-core-with-all-finite-directed-bounds.md) applies because \(H+r_s+e>2q_m^2\) and its strict endpoint concavity inequality was checked with these exact inputs. The complete new exterior normal balls, the two fan tangential principal curvatures, a marked smooth closed spacetime surface, and a common metric require additional work on this input.
 
 GitHub Actions run **47643025286**, job **146061504491**; artifact **15984404411**, 11548 bytes, SHA-256 `ab1053af276da8c402e19f47f062c2d631db705b1aa11aa84ea89d73cf3ff6ab`. [All new parameters](../computations/r940-positive-curvature-headroom-smaller-rim-and-reflected-floor-20261206.json)
+
+## A changed floor gives the curvature room on every actual piece
+
+For a second explicit input keep all the preceding hard data, and change the floor by
+\[
+ y(\rho)=y_0(\rho)+.16 S_7((\rho-.55)/.50),\qquad
+ f'=y/\sqrt{1-y^2}.
+\]
+Here \(y_0=f_0'/\sqrt{1+(f_0')^2}\); the integration constant is chosen so \(f=f_0\) for \(\rho\le.55\). The clipped step on \([0,1]\) is \(S_7(t)=35t^4-84t^5+70t^6-20t^7\). The new width is .50. This changes the actual initial surface, including its lower edge and its lower fan.
+
+Every smooth physical piece in the complete construction now has both absolute principal curvatures at most \(1/R\) at all phases, including the interior of each joining fan and both limiting one-sided face curvatures at its seams. The complete initial diameter is still at most 4.649646387697294; the resulting local curvature room relative to \(10/D_0\) exceeds **1.071%**. The offset pieces meet tangentially. The full exterior-ball test across distinct pieces, a global \(C^2\) replacement and a common metric for these new data remain separate.
+
+Where the change is active, \(y\le(a-.55)/(R+r_s)+.16\), so \(d[y/\sqrt{1-y^2}]/dy<1.85\). Integrating the clipped step yields
+\[
+ 0\le f-f_0\le 1.85(.16)(.50)\int_0^{(\rho-.55)/.50}S_7(t)\,dt
+\]
+with the integral taken as zero for a nonpositive endpoint. Its bound on \(\rho<1.493\) gives \(f<1.617\). The largest distance from a floor ball to an upper hard ball is still bounded by \(\sqrt{2.986^2+2.149^2}+.94<4.62\). The floor self-distance is below \(\sqrt{2.986^2+1.147^2}+.94\) and its distance to the lower hard balls is below \(\sqrt{2.487^2+2.089^2}+.94\); both are below 4.62. Thus the full initial diameter and the terminal two-ball estimates above apply with the new floor.
+
+The actual top and bottom edge curves have horizontal part \(P(u)\) from the rim formula and respective heights \(H+q_m^2\cos2u-RN_z\) and \(f(|P|)\). For an edge with tangent \(V=C'\), every allowed fan normal \(n\) has one curvature \(-1/R\); the other is \(k/(1-Rk)\) with \(k=n\cdot C''/|V|^2\). For an arc from \(n_0\) to the horizontal wall normal \(W\), choose the unit tangent-plane complement \(T\) in the normal plane pointing toward \(W\), and use \(n=n_0\cos\theta+T\sin\theta\). For the scalar product with \(C''\), its maximum is at an endpoint when its derivative at the start is nonpositive or its derivative at the end nonnegative. Otherwise the Euclidean norm of its two normal-plane components gives the upper bound. The full arc is shorter than \(\pi\). Every lower fan normal has nonpositive vertical component. Thus replacing the old \(y_0'\) in \(C''_z\) by the directed lower bound \(-1/(R+r_s)\) in the curved region and 0 in the flat region raises the tested directional product for every lower normal. The added term is the exact derivative of the new clipped step.
+
+The [actual all-angle calculation](../scripts/r940_enclose_the_entire_changed_floor_and_both_real_normal_fans_of_the_smaller_saddle_body.py) restored all 339 previously certified hard rectangles. It made zero new hard-pair evaluations. The complete changed-floor test took 340 terminal rectangles and gives \(h-f>.001603193075316\). The two edge calculations together used 150 one-dimensional angle intervals, normalized length one, and prove
+\[
+ k_{\rm upper}\le .602179046255,\qquad k_{\rm lower}\le1.059338716791
+ <1/(2R)=50/47 .
+\]
+Both arc families are regular under the finite parallel and their two true curvatures have absolute value at most \(1/R\).
+
+The wall also requires its own curvature bound, since its planar-speed denominator differs from both spatial edge speeds. With \(q_m\) written \(q\) just in this calculation, \(t=\cos 2u\), \(h=2Rq/(1+q^2)\), let \(D=|P'|^2\). Direct expansion of \(P\) and its two derivatives gives
+\[
+ \frac{P_y'P_x''-P_x'P_y''}{D^{3/2}}
+ =\frac{D-J}{D^{3/2}},\qquad
+ J=2(q-q^3)(q+q^3-h t)>.48.
+\]
+The left side is the curvature in the true outward wall normal. For \(D>0\), the right side is at most \(\max_{d>0}(d-.48)/d^{3/2}=5/9<1/(2R)\). The other wall curvature is zero. For the radial floor itself, \(y'<0\) can have magnitude at most \(1/(R+r_s)\), since the added step is increasing; therefore its positive core curvature \(-y'\) gives a positive physical curvature at most \(1/r_s\). Its angular core curvature is \(-y/\rho\le0\), and all negative core curvatures have physical magnitude below \(1/R\) under the outward parallel. The unchanged lower and hard pieces have the bounds above. Rigid rotation of the complete upper piece and the fixed lower region preserve all these estimates through the whole phase interval.
+
+Run **47644239963**, job **146065371784**, zero unresolved boxes. Artifact **15985730974**, 7793 bytes, SHA-256 `ff45ef0a3d729e84c0d66afcf9775428aa9e8d6bdf087075b5c5b80f5ba960f5`. [New moving-body parameters](../computations/r940-new-raised-floor-and-local-fans-on-the-smaller-saddle-20261206.json)
