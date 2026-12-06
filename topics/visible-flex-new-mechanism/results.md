@@ -306,3 +306,5 @@ A complete embedded positive radial disk joins the entire original rim to a roun
 [原两完整螺旋返回的闭体直径反证](results/R940-the-original-complete-double-helical-return-has-no-closed-completion-with-reach-at-least-a-tenth-of-its-initial-diameter.md)已排尽原输入四种内向选择。[原侧带全相位正负球](results/R940-the-complete-original-side-ribbons-clear-both-native-disks-throughout-the-motion-before-the-closed-diameter-exclusion.md)保留其局部证书。[新斜镜两盘及完整曲边的固定长直桥](results/R940-two-obliquely-reflected-bending-disks-share-one-complete-curved-boundary-bridge-and-all-their-inward-unit-balls-fit-in-diameter-8-795594.md)有同一第一基本形式，初态部件直径 ≤8.719744、必要内切单位球凸包直径 ≤8.795594，末态一弦 >16.03570、四个固定标记在全刚配准后位移 >4.57557。新部件只余一条自由边界圈，闭合仍待。
 
 - [双斜镜盘唯一余盖在每个中央正则截面上均须反向转过 1.01399 弧度](results/R940-every-central-return-of-the-obliquely-reflected-disk-pair-forces-over-one-radian-of-negative-turn-on-the-missing-cap.md)。初径向截线两端弦约 3.548，末态同材弦约 16.235，迫使余弧既满足整条长度又出现负法曲率，另一真缝已带正法曲率。
+
+- [完整实际cap Jacobian与301维驻残差](results/R940-the-complete-physical-cap-jacobian-resolves-a-finite-space-stationary-residual.md)：47712277640两隐式调和/全2jet正反导数吻合，8新步真g.25102/κ1.24390；后段线性可消比例仅.000286，限定当前有限空间，不是一般否证；保全场改新自由度。
