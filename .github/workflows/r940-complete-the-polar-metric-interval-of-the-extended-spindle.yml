@@ -50,7 +50,7 @@ jobs:
               b=z.read(name);Path(cfg['layer']).write_bytes(b)
               print('Restored frozen time polynomial',len(b),hashlib.sha256(b).hexdigest(),flush=True)
           j=cfg['paid']['job']
-          Path('previous-job.log').write_bytes(subprocess.check_output(['gh','api',f'repos/{os.environ["GITHUB_REPOSITORY"]}/actions/jobs/{j}/logs']))
+          Path('previous-job.log').write_bytes(subprocess.check_output(['gh','api','--allow-escape-sequences',f'repos/{os.environ["GITHUB_REPOSITORY"]}/actions/jobs/{j}/logs']))
           i,d,member=cfg['geometry_artifact']
           raw=subprocess.check_output(['gh','api',f'repos/{os.environ["GITHUB_REPOSITORY"]}/actions/artifacts/{i}/zip'])
           assert hashlib.sha256(raw).hexdigest()==d
