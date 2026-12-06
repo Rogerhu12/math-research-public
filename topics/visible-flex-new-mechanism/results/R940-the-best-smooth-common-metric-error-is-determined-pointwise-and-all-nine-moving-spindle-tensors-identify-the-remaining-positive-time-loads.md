@@ -8,7 +8,7 @@ For positive matrices (A_i) at one fixed point, introduce (t=(1+\epsilon)/(1-\ep
  A_i\preceq Y\preceq t A_i\quad\text{for each }i
 \]
 
-makes it a four-variable convex problem for two-dimensional surfaces. The resulting reference is (g=2Y/(1+t)). Every (2\times2) positive-semidefinite inequality is one three-dimensional Lorentz constraint. A dual witness consists of positive-semidefinite (P_i,Q_i) with equal sums. The objective satisfies
+makes it a four-variable convex problem for two-dimensional surfaces. The resulting reference is \(g=(1+t)Y/(2t)\), since \(Y/t\preceq A_i\preceq Y\) gives \(2g/(1+t)\preceq A_i\preceq 2tg/(1+t)\). Every (2\times2) positive-semidefinite inequality is one three-dimensional Lorentz constraint. A dual witness consists of positive-semidefinite (P_i,Q_i) with equal sums. The objective satisfies
 
 \[
  t\ \ge\ \frac{\sum_i P_i:A_i}{\sum_i Q_i:A_i}.
@@ -25,6 +25,6 @@ Run 47657965862, job 146108699589, solved all 2,233 of the eighteen-cone problem
 | First | 817 | .485232692640 | .485232692663 | 2 and 7 | (.8604830887, 6.1994462955) |
 | Second | 1,416 | .483084514733 | .483084514853 | 2 and 7 | (.8700620958, 6.2565047420) |
 
-The integers in the table are indices of the original nine time anchors. The second layout also has a pairwise lower estimate .48089499 from times 4 and 7. At another point the selected solution used three appreciable time loads, at indices 2, 7 and 1. The stored pointwise upper forms have only been fitted at the supplied points and times. The measurements do not give an upper bound on the complete motion or an interval-certified lower bound for its analytic tensors. All material correspondences belong to this one motion.
+The integers in the table are indices of the original nine time anchors. The second layout also has a pairwise lower estimate .48089499 from times 4 and 7. At another point the selected solution used three appreciable time loads, at indices 2, 7 and 1. The original artifact stores its pointwise matrices under `feasible_center` with a scalar normalization error. At each point multiply that stored matrix by \(1/(1-\epsilon^2)\) using the stored `upper_epsilon` to obtain the reference in the displayed relative-to-g convention. The primal and dual ratio, error values, time loads and material coordinates do not use this scaling. The pointwise comparison only covers the supplied points and times. The measurements do not give an upper bound on the complete motion or an interval-certified lower bound for its analytic tensors. All material correspondences belong to this one motion.
 
 The [pointwise solver](../scripts/r940_enclose_the_best_common_positive_tensor_and_recover_the_time_resolved_metric_loads_at_every_paired_nine_frame_spindle_point.py) is blob `f66eb8c7decf000087f325f38c1b19f37297d962`. Artifact 15991471122 has 1,234,428 bytes, SHA-256 `b74c5e6b2ef615def39305a7cd45812e57f65b04063173d6357cc53b6a07202c`, and stores the original nine matrices, primal references, dual loads and both objective estimates at each measured point.
