@@ -1,117 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "282: receive the H010 zero and 45-degree measured fields; read the completed H060 grip half-steps and H020/90 archive without recalculation; repair three exact source-restoration entries and compute only the two unresolved H010/45 intermediate controls.",
+  "purpose": "283: read only the saved original H060 fixed-gap/free-pole continuation after80degrees; recover actual accepted successors and the stopped candidate without recomputing the shell.",
   "jobs": [
     {
-      "name": "read-H060-soft-sync-actual-85-to-90-half-steps-and-dual-source-response",
-      "script": "read_H060_compliant_sync_85_to_90_measured_half_step_response_4f20805d.py",
+      "name": "read-H060-fixed-free-actual-4131-archive-from-80-degrees",
+      "script": "read_H060_fixed_free_4131_measured_259_archive_after_80_degrees_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H060_compliant_sync_85_to_90_measured_half_step_response_4f20805d.json",
+        "{task}/parameters/read_H060_fixed_free_4131_measured_259_archive_after_80_degrees_4f20805d.json",
         "--plan-sha256",
-        "cd40963a2a339c31e4d9c328dce4ff8683359adcc31caa58181a6714ce762923",
-        "--cache",
-        "{cache}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H020_soft_free295_same_signed_membrane_windows_and_4096_correction_4f20805d.json",
-        "--plan-sha256",
-        "f05ed15e70c1c6bfe688a2d5ec0c4a4427e91f4b747e12410c2726f2fa514fde",
-        "--cache",
-        "{cache}",
+        "ce81e613e9edac0e5d2f8f7f0cf5f1b52fea66315796447789fb0f4ab2047281",
         "--out",
         "{out}",
         "--grid-dir",
-        "{grid}",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "0",
-        "--minutes",
-        "270",
-        "--trial-registration",
-        "{task}/parameters/contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.json",
-        "--trial-registration-sha256",
-        "e2beef4dc8a6142802fcb207fc0445297d867f71629705d4375f986047247f1c"
-      ],
-      "name": "contact-H020-soft-free295-resume-signed-4096-trials-and-small-material-sums",
-      "script": "contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.py"
-    },
-    {
-      "name": "contact-H040-fixed-sync-return105-two-actual-surface-peak-windows",
-      "script": "contact_H040_fixed_sync_return105_half_radius_at_both_measured_surface_extrema_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_fixed_sync_return105_half_radius_at_both_measured_surface_extrema_4f20805d.json",
-        "--plan-sha256",
-        "b212862eed8886d87b567accb14168201d0f3a442da1b3ed5541accfbd5e4bdb",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "268"
-      ]
-    },
-    {
-      "name": "H020-fixed60-full-amplitude-middle-surface-at-intermediate-3009",
-      "script": "amplitude_H020_fixed60_full_endpoint_at_the_intermediate_3009_material_level_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H020_fixed60_full_endpoint_at_the_intermediate_3009_material_level_4f20805d.json",
-        "--plan-sha",
-        "4285bc6a566b33c64e9bd3643ef09182e8d14576f227c34e7448d354dcb377fe",
-        "--max-steps",
-        "80",
-        "--minutes",
-        "265"
-      ]
-    },
-    {
-      "name": "H010-fixed45-full-and-fourth-controls-between-the-actual-2985-and-3045-fields",
-      "script": "amplitude_H010_fixed45_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H010_fixed45_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.json",
-        "--plan-sha",
-        "9a5322cab2b60a4863737fa99749362db59ace217c27a965d3ccdeea42228df5",
-        "--max-steps",
-        "80",
-        "--minutes",
-        "265"
-      ]
-    },
-    {
-      "name": "read-H020-90-actual-full-and-zero-fields-and-original-source-banks",
-      "script": "read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py",
-      "args": [
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "{task}/parameters/read_H020_fixed90_two_actual_selected_controls_and_saved_material_fields_4f20805d.json",
-        "--request-sha",
-        "d0e58f14ec86a637d8a6ef3553642a2493c0c8920218d2a8d5b058147270d748"
+        "{grid}"
       ]
     }
   ]

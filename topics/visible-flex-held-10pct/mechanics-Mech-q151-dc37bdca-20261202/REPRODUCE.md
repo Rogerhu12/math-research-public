@@ -397,3 +397,8 @@ node scripts/receive_H010_fixed45_full_amplitude_and_fourth_control_at_the_measu
 ```
 
 六个作业的入口、参数与计划SHA-256见 `results/source_receipts/public_batch_282_sources_4f20805d.json`。两个纯读入口不调用新平衡求解或材料积分；H4返105°入口直接恢复原有压力窗定义并继续原两表面峰细化；H2返295°缺失的诊断日志不用于跳过候选计算。此前#281对诊断日志保存状态的描述以本批实际归档检查为准。
+
+
+### 第283批：0.6 mm固定指距自由端的原档接收
+
+入口 `scripts/read_H060_fixed_free_4131_measured_259_archive_after_80_degrees_4f20805d.py` 使用同名参数文件，完整命令见 `results/source_receipts/public_batch_283_sources_4f20805d.json` 的 `jobs`。它只下载、逐签核对并读取#259已保存数值档；同原17个已发布控制重合的历史不重新输出为新增计算，且仅在实际有145节点并返0°时才标记完成首圈。

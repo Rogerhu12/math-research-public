@@ -1,0 +1,101 @@
+{
+  "schema": "q151-public-batch-sources-v1",
+  "batch": 283,
+  "session": "Mech-q151-4f20805d-20261202",
+  "base": "54eb91b43150048909e56580cd024906ce1f4a91",
+  "previous_publication": {
+    "commit": "54eb91b43150048909e56580cd024906ce1f4a91",
+    "parent": "043d09da466f82b6f42bb811692dd4cf1036be13",
+    "root_tree": "0f0940ce28a7e971b952caa7fd8c8f32a06fbd82",
+    "current_head": "54eb91b43150048909e56580cd024906ce1f4a91",
+    "engineering_tree": "62cbc361b01a936518c48d5764f435af5c3d8677",
+    "engineering_bytes": 199114276,
+    "files": 27,
+    "attempts": 1
+  },
+  "previous_run_id": 47658027162,
+  "jobs": [
+    {
+      "name": "read-H060-fixed-free-actual-4131-archive-from-80-degrees",
+      "script": "read_H060_fixed_free_4131_measured_259_archive_after_80_degrees_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H060_fixed_free_4131_measured_259_archive_after_80_degrees_4f20805d.json",
+        "--plan-sha256",
+        "ce81e613e9edac0e5d2f8f7f0cf5f1b52fea66315796447789fb0f4ab2047281",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "scripts/read_H060_fixed_free_4131_measured_259_archive_after_80_degrees_4f20805d.py",
+      "bytes": 5243,
+      "sha256": "8a127b613f17411ff2c98237116c1d8b7cf29ac3187ea6285880d05478781850",
+      "git_blob": "d41d535dd2c828f145380dc9d34e6d681d6eea40",
+      "source_commit": "097cc967389042ed02c2a7963da6198547af2a7c"
+    },
+    {
+      "path": "parameters/read_H060_fixed_free_4131_measured_259_archive_after_80_degrees_4f20805d.json",
+      "bytes": 1907,
+      "sha256": "ce81e613e9edac0e5d2f8f7f0cf5f1b52fea66315796447789fb0f4ab2047281",
+      "git_blob": "9cfaca54f485cb93cae47006a7fb9626536980c2",
+      "source_commit": "097cc967389042ed02c2a7963da6198547af2a7c"
+    },
+    {
+      "path": "parameters/read_H060_fixed_free_4131_measured_259_archive_after_80_degrees_4f20805d_job.json",
+      "bytes": 448,
+      "sha256": "9278385373591fadfedfc2d52dbe96af0f15636e386aee9cba02b7acfc34b2c5",
+      "git_blob": "351fee851945a3f69279d70e76c82a45639e7aaf",
+      "source_commit": "097cc967389042ed02c2a7963da6198547af2a7c"
+    },
+    {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "bytes": 764,
+      "sha256": "9a5b6d5eeb054db2eb8ab1e063879088c033241563547760919b5c002600791e",
+      "git_blob": "19e7fab5e4584496fddeacdd0a7ae36ce94dab57",
+      "source_commit": null
+    },
+    {
+      "path": "notes/batch283_read_the_original_H060_fixed_free_4131_field_after80_4f20805d.md",
+      "bytes": 499,
+      "sha256": "2a6f7ce13de51a23338432e791a9dd87a86cc556543ca17b2c3fce138acf2cc7",
+      "git_blob": "af17b8ed9237501607bb140db320056595159bc2",
+      "source_commit": null
+    },
+    {
+      "path": "RUN_LOG.md",
+      "bytes": 32702,
+      "sha256": "f193813725553496cb08d6849b346268e4c6fe3356ca005771067fe551e75c5f",
+      "git_blob": "659687553b406b2d05dc0f75a307d15dbea96164",
+      "source_commit": null
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 36507,
+      "sha256": "2bcddf6b58eaca627572c3f04223a25e86392bbff05e129a4ef721df1352eb17",
+      "git_blob": "4cae81a0cb049de4fcf845e6d30d66642be3a729",
+      "source_commit": null
+    }
+  ],
+  "source_archive": {
+    "id": 15990738524,
+    "run_id": 47632287468,
+    "job_id": 146027390582,
+    "bytes": 134660299,
+    "sha256": "1119760174425d46fb5f2d9ebce1e002b989a4baa23b097b925db6fa60f94d36",
+    "original_source_commit": "c19402d15808d61214b04e4561312ed516f8e82a"
+  },
+  "rules_refresh": 71,
+  "scope": {
+    "new_equilibria": 0,
+    "new_source_integrations": 0,
+    "previously_published_control_count": 17,
+    "actual_new_control_count": null,
+    "relative_adjacent_gate": 0.02,
+    "report_changed": false
+  }
+}
