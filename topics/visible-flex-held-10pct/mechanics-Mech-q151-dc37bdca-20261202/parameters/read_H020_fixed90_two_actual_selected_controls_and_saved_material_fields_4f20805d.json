@@ -1,0 +1,27 @@
+{
+  "entry": "scripts/amplitude_H010_H020_selected_original_controls_in_own_material_space_4f20805d.py",
+  "case": "H020-a90-original-peak-and-endpoint-material-comparisons",
+  "original_window": [
+    "parameters/H020_fixed90_sampled_peak_and_endpoint_controls_4f20805d.json",
+    "5c5264dabd0fdb26926696bfe094bbe7e31172e7ba5d621fe10cadc212b46421"
+  ],
+  "original_job": [
+    "parameters/H020_fixed90_sampled_peak_and_endpoint_controls_4f20805d_job.json",
+    "57976943ea39595208c78d7915df052e7445e794d2d0dfef494c7e59dcff2d40"
+  ],
+  "archive": {
+    "run_id": 47606232291,
+    "job_id": 145949295395,
+    "source_commit": "5d122a26835776d5b2b946e8cf2bcd0ab100d497",
+    "archive_id": 15990815918,
+    "archive_name": "q151-extension-47606232291-1-H020-a90-original-peak-and-endpoint-material-comparisons",
+    "archive_bytes": 217227502,
+    "archive_sha256": "b267c42d9356f3e89e545c45bf073cd223c1234408681f4f629d7155f4062768"
+  },
+  "reader_source": {
+    "path": "scripts/read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py",
+    "source_commit": "de93b23f7f6e682a9d90e107b46b5ca49d917120",
+    "sha256": "0b1d8fc14e794f436eb3fbc438b4df62397ce77225ed82a322b149d472ce4437"
+  },
+  "scope": "Read the original H020 90 degree two-row material source and the saved status of controls 0 and 24. Keep the measured half-amplitude reference."
+}
