@@ -42,9 +42,11 @@ R1195–R1200 的原中心迹、有限CM标记、f=14严格秩证书、真实固
 
 - [R1204](results/R1204-many-nonzero-valuations-in-the-full-original-y-class.md)：完整Y→dY=−3ℓ₂(U)/4；Kane k=2给密度一q₂时同U有≫Q/log²Q非零素理想赋值，仍缺指定q₂剩余。
 
+- [R1205](results/R1205-the-full-original-mellin-derivative-on-the-fixed-e289-line.md)：全原导数D给α^−jU^jD_MQ→12α³D·E289_α；全系数误差p^−j−2，无Hida经典性假设；whole坏⇔真形式原函数系数有界。
+
 ## 当前接续
 
-R1200/R1201已确推6cfb19f4/dd0231ed；Gaussian公开值计算已配置87ca426a，待回执。继续原完整导数的固定权二标量、完整Y指定q₂剩余、移动B_{3q₁q₂}同一CM点的原17输入，以及E24/E−3有限标签中的真实rank≥2返回。任何辅助非零与rank0×rank0 forcing均不计完成。共享卷满时稿件与发布用可用接口保全，实际pull继续恢复。
+R1200–R1204已逐条确推；本条识别完整原导数的固定权二线，主目标仍未完成。arithmetic继续同一移动B_{3q₁q₂}和CM点的四周期额外关系；projective继续两真CM weight1等权切向及两Frob投影，DL猜想不作已证输入；global继续E24/E−3有限旧标签中排rank0 forcing后的原返回。Gaussian公开工作流87ca426a待回执。共享卷满时保全全部稿件，实际pull继续恢复。
 
 ## 公共计算回执
 
@@ -73,4 +75,4 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 - 公开最后成功实际 pull：2026-12-06 02:32:27 UTC回收成功回执，读到9f25423d2b1a6d30ca2481c685d614ca9b4dfb39；根/题README diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。后续非快进已立即再次pull/rebase，因共享卷写满中断；c7a252f1297576106513a954792df5888a56d1b2所取两README仍同。
 - 私库最后确证实际pull：2026-12-06 02:20:03 UTC回收成功回执，bad2f9918ce4688b1e25e51727c85de602abd8a6；根README blob仍 f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。
-- 本次API根/题规则核验：2026-12-06 02:38:56 UTC，读到8f0982626cc4c5bad47eaa5714a1444bca94abc6，hash仍同上。
+- 本次API根/题规则核验：2026-12-06 02:39:57 UTC，读到0d7409b7adab19196a54ea1477a88bf68d586ebb，hash仍同上。

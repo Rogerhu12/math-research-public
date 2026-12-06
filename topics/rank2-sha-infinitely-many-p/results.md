@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1205（已证明）**　[全原Mellin导数在固定E289权二线上的精确收敛](results/R1205-the-full-original-mellin-derivative-on-the-fixed-e289-line.md)。对所有(n,Mp)=1及t≥0，原log theta组合Q的a_(np^t)等于12α^(t+3)a_n(E289)G_H(0)G′_S(0)模p^(t+2)；归一U迭代在全部系数sup范数按p^(−j−2)收敛到该原标量乘固定E289普通线。
+
 - **R1204（已证明）**　[完整Y的同一乘法类在密度一第二导子有大量非零赋值](results/R1204-many-nonzero-valuations-in-the-full-original-y-class.md)。先代入第一真实对数而保留整个原Y，得dY=−3ℓ₂(U)/4；对固定大p与任一合格q₁，密度一q₂的同一U有≫Q/log²Q不同分裂素支撑及非零模p赋值，并兼容R1200四类邻选择。
 
 - **R1203（已证明）**　[原中心首位降到固定层权p+1](results/R1203-the-original-center-in-weight-p-plus-one.md)。用实际左右π区别及两混合非单位边界的完整theta扣除，将原−12δZ模π写成同一权p+1整p进形式的a_p与a_1，tame层固定。

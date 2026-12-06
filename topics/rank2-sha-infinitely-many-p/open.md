@@ -207,3 +207,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1204 后的原门
 
 [完整Y的同一乘法类在密度一第二导子有大量非零赋值](results/R1204-many-nonzero-valuations-in-the-full-original-y-class.md) 已登记。U随指定q₂变化；全局非p次幂及大量素支撑不能用固定Kummer域Chebotarev推出它在该q₂的非p幂剩余。现在缺的是同一完整U的指定q₂读数非零，而不是更多独立支撑项。
+
+
+## R1205 后的原门
+
+[全原Mellin导数在固定E289权二线上的精确收敛](results/R1205-the-full-original-mellin-derivative-on-the-fixed-e289-line.md) 已登记。原whole坏等价删固定坏位后Q的零常数形式原函数系数有界，且此时全在p²Z_p。新定理精确识别同一个原导数，未证明其无限p非零；仍须同原CM角色的算术非消失，不能拿固定形式非零代标量。
