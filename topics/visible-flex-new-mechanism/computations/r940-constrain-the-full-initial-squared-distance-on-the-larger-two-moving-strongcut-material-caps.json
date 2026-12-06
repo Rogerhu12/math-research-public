@@ -1,0 +1,16 @@
+{
+  "source": "eea6ef3cc9950f745ca17594532262079988744d",
+  "original_spherical_run": 47705046126,
+  "excluded_completed_phase": 0.025,
+  "phases": [
+    0.1,
+    0.95
+  ],
+  "complete_original_g": 16005963481,
+  "cap": 16006328926,
+  "support": 0.955,
+  "scalar": "psi=sqrt(2*f-.955^2); fixed hard 2-jet, whole receiving ring free",
+  "selector": "Up to 360 new sampled second-order cones per exchange, distributed across four true components, polar bearings and physical heights. No diagnosis of a geometric impossibility from finite infeasibility.",
+  "retained_complete_rim_extension": "carry the true scalar difference to the receiving cap before fading in actual vertical height",
+  "interval_ball_radius": 0.946346
+}
