@@ -1,0 +1,63 @@
+name: Exact nearby high narrow-pressure rim and characteristic bounds
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/exact-nearby-e68bc6c3-high-narrow.yml"
+      - "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/root-narrow.mjs"
+
+permissions:
+  contents: read
+
+jobs:
+  root-collars:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 140
+    strategy:
+      fail-fast: false
+      matrix:
+        sign: [-1, 1]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/results/R395-positive-cap-budget.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-root-moment/
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-cap/validate.cjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-exact-384-mixed-cap-input.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-center/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-parametric/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "18.20.8"
+      - name: Build material anchors and true root geometry
+        working-directory: topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip
+        shell: bash
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/e68-high-strip"
+          mkdir -p "$work/material"
+          node select-narrow.mjs 0 "$work/surface-p"
+          node select-narrow.mjs -.03125 "$work/surface-zero"
+          node select-narrow.mjs -.0625 "$work/surface-m"
+          for tag in m zero p; do node resample.mjs "$work" "$work/material" "$tag"; done
+          node geometry.mjs "$work"
+          sha256sum "$work/parameter-geometry.json" "$work/material/material-y.json"
+      - name: Enclose all angles and all material parameters
+        working-directory: topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip
+        env:
+          PRESSURE_SIGN: ${{ matrix.sign }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/e68-high-strip"
+          node narrow-rim.mjs "$work/material"
+          node root-narrow.mjs "$work/material" "$work/parameter-geometry.json" "$PRESSURE_SIGN" 596 4096 40 32 0 | tee "$work/root-receipt.log"
+          node --input-type=module -e 'import fs from "node:fs"; const line=fs.readFileSync(process.argv[1],"utf8").split("\n").find(r=>r.startsWith("root-integrals ")); if(!line)throw Error("missing coverage"); const z=JSON.parse(line.slice(15)); if(!(z.first===0&&z.end===596&&z.t0+1.01e-10<.000006&&z.t1+1.01e-10<.00048&&z.F>1e-12))throw Error("first-exit or positivity "+JSON.stringify(z));' "$work/root-receipt.log"
