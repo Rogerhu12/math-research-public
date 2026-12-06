@@ -1,0 +1,26 @@
+{
+  "source_script": "scripts/r940_evolve_one_periodic_negative_curvature_metric_from_the_complete_strictly_positive_plane_cross_section_of_the_translation_disk.py",
+  "source_git_blob": "f6b1a9492650dabf2d9a6f018190acf6eadb28b1",
+  "dependency_blobs": {
+    "scripts/r940_evaluate_a_whole_flat_outer_annulus_and_four_planar_open_seats_on_a_finitely_bending_mixed_curvature_translation_disk.py": "c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e"
+  },
+  "restore": [],
+  "phases": [
+    1,
+    0.2,
+    0.02,
+    0.55
+  ],
+  "turn_rates": [
+    0.84,
+    0.28
+  ],
+  "half_sizes": [
+    384,
+    768
+  ],
+  "length": 1.12,
+  "material_half_arc": 0.8,
+  "return_length": 3.65,
+  "positive_curvature_ramps": 0.3
+}
