@@ -1,0 +1,29 @@
+name: Certify the full lower normal fan against the entire lower core
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-negative-radial-normal-sectors-of-the-complete-lower-fan-20261206.json'
+permissions:
+  contents: read
+jobs:
+  prove:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            topics/visible-flex-new-mechanism/scripts/r940_certify_the_negative_radial_normal_sectors_and_all_exterior_lower_fan_balls_of_the_raised_core.py
+            topics/visible-flex-new-mechanism/computations/r940-negative-radial-normal-sectors-of-the-complete-lower-fan-20261206.json
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+      - name: Verify the exact rational sign subdivision and meridian inequalities
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r940_certify_the_negative_radial_normal_sectors_and_all_exterior_lower_fan_balls_of_the_raised_core.py topics/visible-flex-new-mechanism/computations/r940-negative-radial-normal-sectors-of-the-complete-lower-fan-20261206.json negative-normal-sectors.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: negative-normal-sectors-of-the-true-lower-fan
+          path: negative-normal-sectors.json
+          retention-days: 30
