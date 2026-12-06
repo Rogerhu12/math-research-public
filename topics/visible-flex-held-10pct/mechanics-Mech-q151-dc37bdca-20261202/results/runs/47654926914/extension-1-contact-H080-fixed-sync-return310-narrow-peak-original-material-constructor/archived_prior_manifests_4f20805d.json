@@ -1,0 +1,8 @@
+{
+  "source_commit": "7ac248bd9bc09009e58569179337ea9a2835a357",
+  "retained_current_manifest": "results/runs/47654926914/extension-1-contact-H080-fixed-sync-return310-narrow-peak-original-material-constructor/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2465,
+  "tracked_directory_before_bytes": 198986807,
+  "registry_sha256": "27883afda620624339d1d3a0f50d7210d59f538906e5216a84a2c9c62b9936c3"
+}

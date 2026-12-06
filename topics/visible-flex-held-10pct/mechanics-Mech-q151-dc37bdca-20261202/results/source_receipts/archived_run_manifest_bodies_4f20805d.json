@@ -8347,6 +8347,14 @@
       "git_blob": "8098e179247ae7d8bf1ad4a73ebcb91ff27c0309",
       "source_commit": "d1c6f05b6296856aac93bfe0ced95aef3c6cd288",
       "producer_script": "amplitude_H020_fixed60_full_endpoint_at_the_intermediate_3009_material_level_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47656453667/extension-1-contact-H020-soft-free295-actual-4096-trials-with-saved-material-sums/run.json",
+      "bytes": 2465,
+      "sha256": "40c19b072fadfd3c9bf99baed098bc1fd341ae14131a6006f4cbac488753ce3a",
+      "git_blob": "b419f44a0afa97fe198d8a2970aeb02f307121e7",
+      "source_commit": "7ac248bd9bc09009e58569179337ea9a2835a357",
+      "producer_script": "contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.py"
     }
   ]
 }
