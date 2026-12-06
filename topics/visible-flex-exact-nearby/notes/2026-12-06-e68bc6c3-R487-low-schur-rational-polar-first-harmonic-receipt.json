@@ -1,0 +1,187 @@
+{
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "originalCompletedPolarTraceRun": 47659093298,
+  "originalCapFluxRun": 47668527864,
+  "caps": [
+    {
+      "separated": [
+        {
+          "m": 46,
+          "n": 497,
+          "weak": 6.780050320893592e-13,
+          "oneLoss": 1.013617522973592e-9
+        },
+        {
+          "m": 46,
+          "n": 781,
+          "weak": 1.4781252533898954e-20,
+          "oneLoss": 3.4691599697060604e-17
+        },
+        {
+          "m": 46,
+          "n": 978,
+          "weak": 6.812445947626888e-26,
+          "oneLoss": 2.0014966164757798e-22
+        },
+        {
+          "m": 46,
+          "n": 1119,
+          "weak": 1.0175478140603138e-29,
+          "oneLoss": 3.419944603056715e-26
+        },
+        {
+          "m": 46,
+          "n": 1574,
+          "weak": 1.0001763241526233e-34,
+          "oneLoss": 1.8333079452979227e-34
+        },
+        {
+          "m": 46,
+          "n": 2048,
+          "weak": 1.0002057115113938e-34,
+          "oneLoss": 2.264714372049704e-34
+        },
+        {
+          "m": 46,
+          "n": 4096,
+          "weak": 1.0002938735877055e-34,
+          "oneLoss": 4.612294140076904e-34
+        }
+      ],
+      "coreWithPaidFirst": {
+        "side": "south",
+        "completeNormalRelative": 0.0000886430923172056,
+        "tangentHistoryRelative": 0.00962703024111259,
+        "actualNonlinearHarmonicInputUpper": 0.001194127703196578,
+        "assumedHighCurvatureTail": 0.000012953369612921938,
+        "nonlinearResidual": 0.0000402255639097746,
+        "matrixAfterLinearRemainder": 0.00022424537364837478,
+        "poissonDiagonalBlock": 0.000396472778010902,
+        "zeroBlock": 0.002769947500511919,
+        "mixedBlock": 0.0028029272322653166,
+        "trueDNRelativeToPrincipal": 0.00009123007752921191,
+        "fullNormalizedDerivativeGap": 0.000014226440075555252,
+        "rawConversionRelative": 0.000004571113922520043,
+        "rawConversionMixed": 0.0000015304906576272788,
+        "rawConversion": 0.000020497975823174798,
+        "trueRawFromFixedCoreReference": 0.00011173108320538249
+      },
+      "originalMeasuredTail": 6.664163486031083e-10,
+      "continuedTail": 0.0009716427254381406,
+      "weight": "1.065",
+      "exteriorCircle": "1.25",
+      "cutIndex": 262,
+      "poleOrder": 98,
+      "normContinuation": 1385420.69445431,
+      "trueScalarChartInput": 0.0022171391363292343,
+      "baseTrialAngularDefect": 7.136290431772162e-11,
+      "transportedTrialAngularDefect": 0.00009886764445813397,
+      "side": "south",
+      "completeNormalRelative": 0.00009017531781129026,
+      "tangentHistoryRelative": 0.009710983732643001,
+      "actualNonlinearHarmonicInputUpper": 0.002241452167995482,
+      "assumedHighCurvatureTail": 0.002241452167995482,
+      "nonlinearResidual": 0.00031679758308157224,
+      "matrixAfterLinearRemainder": 0.0005477895602415044,
+      "poissonDiagonalBlock": 0.002948516495184949,
+      "zeroBlock": 0.007360007577625381,
+      "mixedBlock": 0.007392987460989839,
+      "trueDNRelativeToPrincipal": 0.0006776702765291494,
+      "fullNormalizedDerivativeGap": 0.2948254909387418,
+      "rawConversionRelative": 0.04695094333144397,
+      "rawConversionMixed": 0.03171655399636839,
+      "rawConversion": 0.33873192056060025,
+      "trueRawFromFixedCoreReference": 0.3394095938669824
+    },
+    {
+      "separated": [
+        {
+          "m": 46,
+          "n": 497,
+          "weak": 2.3075117454740155e-17,
+          "oneLoss": 3.449730059483653e-14
+        },
+        {
+          "m": 46,
+          "n": 781,
+          "weak": 5.169277362621516e-29,
+          "oneLoss": 1.21322705100727e-25
+        },
+        {
+          "m": 46,
+          "n": 978,
+          "weak": 1.0099917019819894e-34,
+          "oneLoss": 3.0355620423085104e-33
+        },
+        {
+          "m": 46,
+          "n": 1119,
+          "weak": 1.0107263859512533e-34,
+          "oneLoss": 3.705138318216273e-33
+        },
+        {
+          "m": 46,
+          "n": 1574,
+          "weak": 1.0127835010651923e-34,
+          "oneLoss": 6.141482603409941e-33
+        },
+        {
+          "m": 46,
+          "n": 2048,
+          "weak": 1.0146349046677374e-34,
+          "oneLoss": 9.097539389725038e-33
+        },
+        {
+          "m": 46,
+          "n": 4096,
+          "weak": 1.0208062500095544e-34,
+          "oneLoss": 2.567504251174448e-32
+        }
+      ],
+      "coreWithPaidFirst": {
+        "side": "north",
+        "completeNormalRelative": 0.00000484096529046225,
+        "tangentHistoryRelative": 0.0015510895023381156,
+        "actualNonlinearHarmonicInputUpper": 0.00014104087032036557,
+        "assumedHighCurvatureTail": 0.0000015298705251052532,
+        "nonlinearResidual": 6.203453920176077e-7,
+        "matrixAfterLinearRemainder": 0.00008241688524018547,
+        "poissonDiagonalBlock": 0.00011253533079785033,
+        "zeroBlock": 0.00039617083748395344,
+        "mixedBlock": 0.00040209046862325345,
+        "trueDNRelativeToPrincipal": 0.000016164157949498085,
+        "fullNormalizedDerivativeGap": 1.9703691608718177e-7,
+        "rawConversionRelative": 0.0000016445834774636156,
+        "rawConversionMixed": 2.121124586908881e-8,
+        "rawConversion": 0.0000020569654795879584,
+        "trueRawFromFixedCoreReference": 0.00001843787808860928
+      },
+      "originalMeasuredTail": 2.047402418662951e-13,
+      "continuedTail": 0.0014263876033353347,
+      "weight": "1.10",
+      "exteriorCircle": "1.233",
+      "cutIndex": 259,
+      "poleOrder": 98,
+      "normContinuation": 6429255897.909973,
+      "trueScalarChartInput": 0.001578330276602662,
+      "baseTrialAngularDefect": 3.288302903126561e-13,
+      "transportedTrialAngularDefect": 0.002114134083404084,
+      "side": "north",
+      "completeNormalRelative": 0.000005503191245933845,
+      "tangentHistoryRelative": 0.001593096866159821,
+      "actualNonlinearHarmonicInputUpper": 0.001595638163765021,
+      "assumedHighCurvatureTail": 0.001595638163765021,
+      "nonlinearResidual": 0.00031778626308157223,
+      "matrixAfterLinearRemainder": 0.0004507232956574801,
+      "poissonDiagonalBlock": 0.0020749500912517,
+      "zeroBlock": 0.00719622992601882,
+      "mixedBlock": 0.0072021495689185925,
+      "trueDNRelativeToPrincipal": 0.0003051041903660807,
+      "fullNormalizedDerivativeGap": 22.31597776991477,
+      "rawConversionRelative": 5.595820789155726,
+      "rawConversionMixed": 2.4044332612841877,
+      "rawConversion": 25.66999990336806,
+      "trueRawFromFixedCoreReference": 25.670305224313083
+    }
+  ]
+}
