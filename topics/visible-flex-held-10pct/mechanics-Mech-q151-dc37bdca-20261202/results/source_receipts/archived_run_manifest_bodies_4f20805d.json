@@ -8275,6 +8275,14 @@
       "git_blob": "833b7c5fa58efd3794cf31f5f1848a794027a2ae",
       "source_commit": "c286b60b74e822e0ebb722db2c68c27f4e200b97",
       "producer_script": "read_H040_fixed_sync_return105_actual_638_coordinate_forces_and_peaks_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47653014133/extension-1-read-H040-H080-original-selected-positive-fields-and-current-source-cursors/run.json",
+      "bytes": 3610,
+      "sha256": "03de527f45b9c7cd482a0bbf09a412e718bdb6a390096d0c146e193c91d409fd",
+      "git_blob": "c03b1ca8d43ef72d5a40da5f8c635fb728a5e5a6",
+      "source_commit": "9d66bdd0b2c863dac65b53db923ba59417768279",
+      "producer_script": "read_H040_H080_actual_selected_positive_fields_and_source_cursors_4f20805d.py"
     }
   ]
 }

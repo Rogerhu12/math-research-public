@@ -1,0 +1,8 @@
+{
+  "source_commit": "9d66bdd0b2c863dac65b53db923ba59417768279",
+  "retained_current_manifest": "results/runs/47651965168/extension-1-a30-K81-M13-added-work-on-actual-M11-well-and-saddle/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3610,
+  "tracked_directory_before_bytes": 198353152,
+  "registry_sha256": "870436616b4bbb8b70ac74c279aadaa5ef032aeb80677f4045e1cc0854dd7dba"
+}
