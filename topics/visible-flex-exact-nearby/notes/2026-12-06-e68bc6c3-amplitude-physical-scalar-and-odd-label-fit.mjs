@@ -25,12 +25,18 @@ export function physicalScalarRays(nodes,times,metric,{angles=256,substeps=6,fre
  return {roots,frequency,footRadians:feet,materialDerivative:jac,extraMetricDerivativeAtFixedScalar:dot};
 }
 function weightedLeastSquares(A,b,w){const n=A.length,m=A[0].length,C=Array.from({length:m},(_,j)=>Float64Array.from(A,(r,i)=>Math.sqrt(w[i])*r[j])),rhs=Float64Array.from(b,(x,i)=>Math.sqrt(w[i])*x),R=Array.from({length:m},()=>new Float64Array(m)),B=[];
- for(let i=0;i<m;i++){let v=C[i],d=Math.hypot(...v);if(d<1e-12)throw Error('singular truncated odd-label matrix');R[i][i]=d;for(let k=0;k<n;k++)v[k]/=d;let z=0;for(let k=0;k<n;k++)z+=v[k]*rhs[k];B.push(z);for(let j=i+1;j<m;j++){let t=0;for(let k=0;k<n;k++)t+=v[k]*C[j][k];R[i][j]=t;for(let k=0;k<n;k++)C[j][k]-=t*v[k];}}
+ for(let i=0;i<m;i++){let v=C[i];for(let j=0;j<i;j++){let dot=0;for(let k=0;k<n;k++)dot+=v[k]*C[j][k];R[j][i]+=dot;for(let k=0;k<n;k++)v[k]-=dot*C[j][k];}const d=Math.hypot(...v);if(d<1e-12)throw Error('singular truncated odd-label matrix');R[i][i]=d;for(let k=0;k<n;k++)v[k]/=d;let z=0;for(let k=0;k<n;k++)z+=v[k]*rhs[k];B.push(z);for(let j=i+1;j<m;j++){let t=0;for(let k=0;k<n;k++)t+=v[k]*C[j][k];R[i][j]=t;for(let k=0;k<n;k++)C[j][k]-=t*v[k];}}
  const sol=new Float64Array(m);for(let i=m-1;i>=0;i--){let z=B[i];for(let j=i+1;j<m;j++)z-=R[i][j]*sol[j];sol[i]=z/R[i][i];}return Array.from(sol);}
-export function translatedOddLabel(rays,alpha,{harmonics=64,iterations=5}={}){const x=rays.footRadians,N=x.length,m=rays.frequency,L=2*Math.PI/m,n=harmonics;if(n+1>N/2+1)throw Error('too many label modes');
- let beta=0,h=Array(n).fill(0);const history=[];for(let it=0;it<iterations;it++){let A=[],b=[],w=[];for(let i=0;i<=N/2;i++){const X=x[i]+beta,Y=(i?x[(N-i)%N]-L:x[0])+beta,row=[];let tr=1;
- for(let j=1;j<=n;j++){row.push((Math.sin(m*j*X)+Math.sin(m*j*Y))/2);tr+=m*j*h[j-1]*(Math.cos(m*j*X)+Math.cos(m*j*Y))/2;}
- A.push(row.concat(tr));b.push(alpha*L/2-(X+Y)/2);w.push(i===0||i===N/2?.5:1);}
- const s=weightedLeastSquares(A,b,w),d=s.pop();h=s;beta+=d;
- const err=x.slice(0,N/2+1).map((v,i)=>{const X=v+beta,Y=(i?x[(N-i)%N]-L:x[0])+beta;return (X+Y)/2-alpha*L/2+h.reduce((s,h,j)=>s+h*(Math.sin(m*(j+1)*X)+Math.sin(m*(j+1)*Y))/2,0);});history.push({beta,delta:d,sampledDefect:Math.max(...err.map(Math.abs))});if(Math.abs(d)<2e-15&&it>0)break;}
- return {alpha,beta,coefficients:h,sampledDefect:history.at(-1).sampledDefect,oneMinusAbsoluteDerivativeSum:1-h.reduce((z,h,j)=>z+m*(j+1)*Math.abs(h),0),history};}
+export function translatedOddLabel(rays,alpha,{harmonics=64,iterations=5,useDerivatives=true}={}){const x=rays.footRadians,N=x.length,m=rays.frequency,L=2*Math.PI/m,n=harmonics,J=rays.materialDerivative,withJets=useDerivatives&&J?.length===N,slopeWeight=L/N;
+ if(n+1>N/2+1)throw Error('too many label modes for the value grid');
+ let beta=0,h=Array(n).fill(0);const history=[];
+ for(let it=0;it<iterations;it++){let A=[],b=[],w=[];
+  for(let i=0;i<=N/2;i++){const k=(N-i)%N,X=x[i]+beta,Y=(i?x[k]-L:x[0])+beta,row=[],derRow=[];let tr=1,trd=0;
+   for(let j=1;j<=n;j++){const v=m*j,sx=Math.sin(v*X),sy=Math.sin(v*Y),cx=Math.cos(v*X),cy=Math.cos(v*Y);row.push((sx+sy)/2);tr+=v*h[j-1]*(cx+cy)/2;
+    if(withJets){derRow.push(slopeWeight*v*(J[i]*cx-J[k]*cy)/2);trd-=slopeWeight*v*v*h[j-1]*(J[i]*sx-J[k]*sy)/2;}}
+   A.push(row.concat(tr));b.push(alpha*L/2-(X+Y)/2);w.push(i===0||i===N/2?.5:1);
+   if(withJets&&i!==0&&i!==N/2){A.push(derRow.concat(trd));b.push(-slopeWeight*(J[i]-J[k])/2);w.push(1);}}
+  const s=weightedLeastSquares(A,b,w),d=s.pop();h=s;beta+=d;const prices=sampleLabelDefect(rays,alpha,h,beta);
+  history.push({beta,delta:d,...prices});if(Math.abs(d)<2e-15&&it>0)break;}
+ return {alpha,beta,coefficients:h,sampledDefect:history.at(-1).sampledDefect,sampledAngularDerivative:history.at(-1).sampledAngularDerivative,oneMinusAbsoluteDerivativeSum:1-h.reduce((z,h,j)=>z+m*(j+1)*Math.abs(h),0),history};}
+export function sampleLabelDefect(rays,alpha,h,beta=0){const x=rays.footRadians,N=x.length,m=rays.frequency,L=2*Math.PI/m,J=rays.materialDerivative;let vmax=0,dmax=0;for(let i=0;i<=N/2;i++){const k=(N-i)%N,X=x[i]+beta,Y=(i?x[k]-L:x[0])+beta;let e=(X+Y)/2-alpha*L/2,d=J?(J[i]-J[k])/2:0;for(let j=0;j<h.length;j++){const n=m*(j+1);e+=h[j]*(Math.sin(n*X)+Math.sin(n*Y))/2;if(J)d+=n*h[j]*(J[i]*Math.cos(n*X)-J[k]*Math.cos(n*Y))/2;}vmax=Math.max(vmax,Math.abs(e));dmax=Math.max(dmax,Math.abs(d));}return {sampledDefect:vmax,sampledAngularDerivative:J?dmax:null};}
