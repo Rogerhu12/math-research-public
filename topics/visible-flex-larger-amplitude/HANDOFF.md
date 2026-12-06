@@ -100,6 +100,7 @@
 - fede97a4fccef7a3b31add246e954ee296fdfc0c
 - 3efffc4968498218020e06d8fb18de9977b4aaa0
 - b6921b89bd5f57f5b1be80b536796ab7f2e7c9af
+- f5e228ce97c5490d47c17213e0e317b05b61755b
 
 继续每次pull读根/题规则差异并记全号，至少每小时一次；API不算。隔离public-publish普通push，NFF立即pull --rebase循环。mother-publish真pull0e613927b7020b37caca317d80e6a1bd34203e98双README无变；3处旧交接冲突双方全保。
 
@@ -139,3 +140,5 @@ R1352非平面真平带宽.28、κ<3.215125；新R1357 Frenet带κ<2.899413、�
 
 
 
+
+八列零增量准备原argv重生逐字007f4463，31真输入含5个原gzip已全恢复；仅退旧26,983B报告，永久恢复说明2026-12-06-eight-zero-geometry-preparation-recovery保原失败/后继/活父。
