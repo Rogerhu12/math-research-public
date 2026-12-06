@@ -60,7 +60,7 @@ The directed evaluation of the previously proved transfer gives
  E_{\rm Green,trial}<.14106974530764393,\qquad
  E_{\rm trial,C9}<.08963454643724465.
 \]
-The full two-cap Green flux fee \(0.000289\), and the distinct actual C9 exterior convolution fee \(0.000001063\), are then added. Consequently
+The first bound already includes the full two-cap Green flux fee \(0.000289\); the second already includes the distinct actual C9 exterior convolution fee \(0.000001063\). Adding the two bounds gives
 \[
  \boxed{\quad
  E_G=\|d(H-H_0)\|_{L^2(\gamma,dA_\gamma/(2\pi))}
@@ -70,9 +70,9 @@ The [short directed energy receipt](../notes/2026-12-07-e68bc6c3-R487-actual-gre
 
 Equation (3) is below the **corrected** R502 gate \(0.82711\). Using the corrected bulk integral \(J>.72899530\), \(a_0>1.99947\), the whole-root axial bound \(X_\gamma<1.0004\), and the combined cut/effective-density fee \(0.045020\), the directed estimate is
 \[
- a_0J-X_\gamma E_G-.045020>1.0185748050526133.                  \tag{4}
+ a_0\big(J-X_\gamma E_G\sqrt J\big)-.045020>1.0185748050526133.                  \tag{4}
 \]
-This is a **signed**, south-to-north unit-flux lower bound for the normalized effective KW pairing at every genuine complete augmented root in the stated neighborhood. The existing R503 material-variance proof already gives the stronger absolute lower bound \(2.2611\) there. The two proofs are compatible and independent in their main estimates. Neither turns the unmatched reference into a root.
+At this energy price the preceding expression is increasing for all \(J\ge.72899530\), so the certified lower value of \(J\) can be used in the coupled expression. This is a **signed**, south-to-north unit-flux lower bound for the normalized effective KW pairing at every genuine complete augmented root in the stated neighborhood. The existing R503 material-variance proof already gives the stronger absolute lower bound \(2.2611\) there. The two proofs are compatible and independent in their main estimates. Neither turns the unmatched reference into a root.
 
 The old erroneous north bulk formula \(wY=\text{constant}\) is not used: the corrected formula is \(w\sqrt{Y(2s)}=\text{constant}\). The withdrawn \(0.81381\) energy threshold and its old bulk numbers have no role here.
 
