@@ -1,0 +1,35 @@
+{
+  "run": "47674249261",
+  "node": "v24.22.3",
+  "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+  "eta": 0.000004061398403453756,
+  "lambdaMetric": 6.581255954053919e-7,
+  "options": {
+    "strip": ".004",
+    "angularModes": 224,
+    "timeDegree": 8,
+    "rootModes": 144,
+    "tangentModes": 48,
+    "tangentDegree": 5,
+    "goal": "0.00000000000006",
+    "iterations": 3,
+    "refine": 3,
+    "nominalCFL": 1
+  },
+  "seconds": 8177.106,
+  "status": "in-progress directed comparison on the indicated top subannulus",
+  "covered": {
+    "parents": 601,
+    "total": 4789,
+    "layers": 4808,
+    "unmet": 4808,
+    "guard": 3,
+    "highest": 3,
+    "lower": 0.39724644893181105,
+    "sum": 2.908428930057893e-11,
+    "s": 0.7920077839545568,
+    "peak": 7.151392818709626e-10
+  },
+  "complete": false
+}
