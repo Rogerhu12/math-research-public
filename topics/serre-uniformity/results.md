@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R2007：原负权四的二十七次层及六次普通类数排除**：[R2007](results/R2007-original-negative-weight-four-twenty-seven-layer-and-sextic-class-number-exclusion.md)：$p\equiv11\bmod24$、$3\nmid h(D)$ 时原中央零迫第二真圆分层有指定 $t=-2$ 的满二十七商；$e_3\ne0$ 时两层完整普通 $S$-三群恰为 $(C_9,-2),(C_{27},-2)$，并进一步迫 $\mathrm{Cl}(\mathbf Q(\sqrt[3]2,\sqrt{-p}))_3=C_3$。故在这些前提下，六次普通类数被九整除即原负中央非零。$p\equiv23\bmod24,e_2=0$ 给另一实际分量的二十七商。保留原整三处零、二处五位消失、普通类与倒置类的差别；没有把自动镜像三类当最高位条件，原正 Robert 项仍待。
+
 - **R2006：原模九迹、明确属二扭与九次幂类幂界**：[R2006](results/R2006-original-level-nine-traces-genus-two-twists-and-discriminant-power-bounds.md)：p1mod4的原同商支若不进Nns9，真实外矩阵的det₃正、trace₉非零给依原9分母缺口的有效小素界。进Nns9时固定K落明确d w²=7y⁶+12y⁵−36y⁴−10y³+84y²−72y+19的属二扭；固定t立方类另落属七曲线，故给变化d正幂下界。任意分母只要求新素指数被9整除的固定K族亦有限。原一般分母缺口仍在；精确两多项式恒等式源码已实跑。
 
 - **R2005：有理立方与负三二挠域的全部异常排除**：[R2005](results/R2005-cubic-j-and-minus-three-two-division-field-full-exclusion.md)：任意原K下，J∈Q³且真实二挠符号域k=Q√−3的非CM曲线在每个p>37皆满。原Mordell式及已登记rank0只留j=−13824；同j二扭共用射影像，固定好模型的商域仅−1/−2/−3/−6，真a₅=−2、a₇=3排尽。于是原K−3/J立方余支的二挠群无例外为S₃且k≠K；仍保R1999其他条件。
