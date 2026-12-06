@@ -67,5 +67,201 @@
         }
       }
     ]
-  }
+  },
+  "tables": [
+    {
+      "b": [
+        0.69885,
+        0.7005
+      ],
+      "indexFrom": 1024,
+      "rows": [
+        {
+          "sector": 0,
+          "sign": "+",
+          "head": [
+            26,
+            -68
+          ],
+          "headGap": 0.03511,
+          "highGap": 0.02527,
+          "fullGap": 0.02527
+        },
+        {
+          "sector": 0,
+          "sign": "-",
+          "head": [
+            58,
+            -152
+          ],
+          "headGap": 0.10036,
+          "highGap": 0.0693,
+          "fullGap": 0.0693
+        },
+        {
+          "sector": 1,
+          "sign": "+",
+          "head": [
+            18,
+            -47
+          ],
+          "headGap": 0.00012,
+          "highGap": 0.00306,
+          "fullGap": 0.00012
+        },
+        {
+          "sector": 1,
+          "sign": "-",
+          "head": [
+            334,
+            -875
+          ],
+          "headGap": 0.05473,
+          "highGap": 0.05525,
+          "fullGap": 0.05473
+        },
+        {
+          "sector": 2,
+          "sign": "+",
+          "head": [
+            355,
+            -930
+          ],
+          "headGap": 0.09791,
+          "highGap": 0.09744,
+          "fullGap": 0.09744
+        },
+        {
+          "sector": 2,
+          "sign": "-",
+          "head": [
+            100,
+            -262
+          ],
+          "headGap": 0.0423,
+          "highGap": 0.04924,
+          "fullGap": 0.0423
+        },
+        {
+          "sector": 3,
+          "sign": "+",
+          "head": [
+            63,
+            -165
+          ],
+          "headGap": 0.01443,
+          "highGap": 0.00306,
+          "fullGap": 0.00306
+        },
+        {
+          "sector": 3,
+          "sign": "-",
+          "head": [
+            37,
+            -97
+          ],
+          "headGap": 0.05396,
+          "highGap": 0.05525,
+          "fullGap": 0.05396
+        }
+      ]
+    },
+    {
+      "b": [
+        0.706,
+        0.711
+      ],
+      "indexFrom": 1024,
+      "rows": [
+        {
+          "sector": 0,
+          "sign": "+",
+          "head": [
+            26,
+            -68
+          ],
+          "headGap": 0.02461,
+          "highGap": 0.03242,
+          "fullGap": 0.02461
+        },
+        {
+          "sector": 0,
+          "sign": "-",
+          "head": [
+            58,
+            -152
+          ],
+          "headGap": 0.08986,
+          "highGap": 0.0588,
+          "fullGap": 0.0588
+        },
+        {
+          "sector": 1,
+          "sign": "+",
+          "head": [
+            902,
+            -2363
+          ],
+          "headGap": 0.00245,
+          "highGap": 0.00235,
+          "fullGap": 0.00235
+        },
+        {
+          "sector": 1,
+          "sign": "-",
+          "head": [
+            24,
+            -63
+          ],
+          "headGap": 0.04681,
+          "highGap": 0.0624,
+          "fullGap": 0.04681
+        },
+        {
+          "sector": 2,
+          "sign": "+",
+          "head": [
+            355,
+            -930
+          ],
+          "headGap": 0.10506,
+          "highGap": 0.10459,
+          "fullGap": 0.10459
+        },
+        {
+          "sector": 2,
+          "sign": "-",
+          "head": [
+            100,
+            -262
+          ],
+          "headGap": 0.04945,
+          "highGap": 0.05638,
+          "fullGap": 0.04945
+        },
+        {
+          "sector": 3,
+          "sign": "+",
+          "head": [
+            63,
+            -165
+          ],
+          "headGap": 0.02158,
+          "highGap": 0.00235,
+          "fullGap": 0.00235
+        },
+        {
+          "sector": 3,
+          "sign": "-",
+          "head": [
+            37,
+            -97
+          ],
+          "headGap": 0.06111,
+          "highGap": 0.0624,
+          "fullGap": 0.06111
+        }
+      ]
+    }
+  ]
 }

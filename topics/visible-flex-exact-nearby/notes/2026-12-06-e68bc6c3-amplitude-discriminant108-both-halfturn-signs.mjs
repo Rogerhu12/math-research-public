@@ -55,4 +55,25 @@ export function fourQuarterGaps(){
  return {b:[.69885,.70050],bothSignsAndAllMaslovResidues:true,full:.00012,indexAtLeast200:.003,head:bins};
 }
 
-if(typeof process!=='undefined'&&process.argv[1]&&import.meta.url===new URL('file:'+process.argv[1]).href)console.log(JSON.stringify({half:halfTurnDoubleSign(),quarter:fourQuarterGaps()},null,2));
+/** A common finite head and an independent local norm filter for each Maslov class. */
+export function sectorTable(lowerNum,upperNum,denom=100000n,cutoff=1024){
+ const lo=FD(lowerNum*ONE,denom),hi=CD(upperNum*ONE,denom),r=isqrt(108n*ONE*ONE),mod=144,
+  classes=Array.from({length:4},()=>new Set()),fin=Array.from({length:4},()=>[[2n*ONE,0,0],[2n*ONE,0,0]]);
+ for(let t=0;t<mod;t++)for(let j=0;j<mod;j++)classes[t%4].add((1693*t*t+8912*j*t+11728*j*j)%mod);
+ for(let jj=1;jj<cutoff;jj++){
+  const j=BigInt(jj),center=FD(4n*j*hlo,ONE);for(let t=center-5n;t<=center+5n;t++){
+   const x=j*(j*hlo-t*(ONE/4n)),X=j*(j*hhi-t*(ONE/4n)),s=Number((t%4n+4n)%4n);
+   for(let sign=0;sign<2;sign++){const l=sign?x-hi:x+lo,h=sign?X-lo:X+hi,z=l>0n?l:h<0n?-h:0n;
+    if(z<fin[s][sign][0])fin[s][sign]=[z,jj,Number(t)];}}}
+ function far(s,sign,m){const d=CD(m*ONE,100000n),l=sign?lo-d:-hi-d,h=sign?hi+d:-lo+d,
+  a=-16n*r*h,b=-16n*(r+1n)*h,c=-16n*r*l,e=-16n*(r+1n)*l,low=(a<b?a:b),top=(c>e?c:e),
+  z=(-l)>h?-l:h,fee=CD(16n*A*z*z,BigInt(cutoff)**2n),first=CD(low,ONE**2n),last=FD(top+fee,ONE**2n);
+  for(let n=first;n<=last;n++)if(classes[s].has(Number((n%144n+144n)%144n)))return false;return true;}
+ const rows=[];for(let s=0;s<4;s++)for(let sign=0;sign<2;sign++){let u=0n,v=12001n;while(v-u>1n){const m=(u+v)>>1n;if(far(s,sign,m))u=m;else v=m;}
+  let low=FD(fin[s][sign][0]*100000n,ONE);if(low*ONE>=fin[s][sign][0]*100000n)low--;
+  rows.push({sector:s,sign:sign?'-':'+',head:[fin[s][sign][1],fin[s][sign][2]],headGap:Number(low)/1e5,highGap:Number(u)/1e5,
+   fullGap:Number(low<u?low:u)/1e5});}
+ return {b:[Number(lowerNum)/Number(denom),Number(upperNum)/Number(denom)],indexFrom:cutoff,rows};
+}
+
+if(typeof process!=='undefined'&&process.argv[1]&&import.meta.url===new URL('file:'+process.argv[1]).href)console.log(JSON.stringify({half:halfTurnDoubleSign(),quarter:fourQuarterGaps(),tables:[sectorTable(69885n,70050n),sectorTable(70600n,71100n)]},null,2));
