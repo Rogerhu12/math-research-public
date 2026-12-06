@@ -1,6 +1,6 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-06 16:53 UTC。** 每结论即推，继续到本题全部完成标准。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-06 17:42 UTC。** 每结论即推，继续到本题全部完成标准。
 
 ## 同步与规矩
 
@@ -12,7 +12,7 @@
 **native47663347681/J146125658835** 每20min真实双partial clone/pull，NFF重基再推；14:52新成功后才退旧。wf60f104c2/5c5af936：
 .github/workflows/visible-r940-renew-native-pulls-while-the-positive-disk-double-is-completed-20261206.yml
 授权源8ae463c0/2470ecfe；至约20:12，**19:55 UTC前接替**。无电脑/attach，根§8小UTF8 API＋授权Actions，PAT未用/存。
-第17共享App403为16:07:34–16:26:29，根集中退避16:14仍拒；缓存完整代码/推导、native真实git继续，已恢复。第16次15:05–15:25已恢复，无旧科学重触。
+第18共享App403为约17:10–17:27:47，根集中17:20仍拒；期间纯整数算完rim、缓存全部待推，native真实git继续，恢复已补交。第17次16:07–16:26已恢复；不重旧科学。
 
 H<10KB/open<30KB/MD<100KB，ownlog≤5行，数组只工件。global专顾全局/GAPS，cap和exact独立推进。全历史：
 [上一H](notes/2026-12-06-handoff-before-the-real-long-cylinders-and-the-normal-order-correction.md)；
@@ -38,45 +38,43 @@ rim_chart(s,u,λ)返F,Fs,Fu,Fss,Fsu,Fuu及out；原24点积分实现位置、导
 水平镜h=−1.015，r1；接筒中心(0,4.4),a1.15,L.20，cylinder(s,u),上口s=−.20、Es−ez、u顺时针。
 **1ec6562f/df3ba7f8**：
 results/R940-a-finitely-bending-thick-translation-disk-has-a-complete-flat-outer-annulus-and-four-moving-planar-open-seats.md
-47670734389/J146148988811，art15995888388/11118031B/974e52bcb02d3c5fdd6750beba7b03a25d43bda8445ecac8ebaabb025dde2066。
+47670734389/J146148988811，art15995888388；完整hash/参数见主文。
 所有λ两镜/筒七跨>.11193282324、初内球包D<9.770065868、盘–筒<8.816063568，自长弦>2.00506001315。8相×3×4096原外带相对g差≤2.33e−14。原四x/镜材标全O3准确δ>**2.9821382**；完整初D≤**9.94046**即保宏（建议留余9.90）。
 K的孤立原点极大使紧闭像内同g盘中心只有有限个；原点曲率无序对{.99λ,.004/λ}有限纤维 ⇒任合格闭补宏开窗有δE>0。不能误说最大主曲率全λ单调。
 
 ### 三路实质闭补，均尚未全闭同g
 
-- **根真六迹自由环47673114592**：source c222561a/d791fa46、cfg e5ca617c/fce6073e、wf89a88feb/053bee00、trigger7e55696d。脚本 r940_construct_complete_physical_annuli_from_the_mixed_curvature_translation_disk_and_its_entire_flat_outer_band.py。三向上回绕seed L4.5/5.5/6.5、165 XYZ系数、全法球/内心凸包D≤9.90、8192谱接口与独立全场。仅初物形，无共g承诺。
-- **cap新U完整finite skin已过初几何**：47675093167/J146162927545，37232站、全部四维数[36616,295834,516318,257099]的mixed格，minρ²>.96452850493940778 ⇒reach>.98210；693129528权球对精确证D≤9.72600001、所需r≤.972600001，Betti(1,0,0)。76个弱格art15998279026/3998B/e3e91b9aead11ffc814b71a56c7e897df087076359ab35d05cf39eef60eb0782。**真实连续硬片尚待升级**。13时全物校正虽训练降3.68，独立8.80/Jac−36/球穿已拒；转初free物+硬速度真零应变核再小幅continuation。
+- **根三真六迹自由环47673114592已拒**：三独立513024点场κ2473/5.19e6/88933、球穿、必要D12.1–12.34；8192谱口Fuu误1.284，连真C²端口也未闭。sourcec222561a/cfge5ca617c，art15998104060；仅退这3实种子，[完整记录](notes/2026-12-06-three-complete-physical-annuli-from-the-new-translation-donor-fail-their-independent-geometry.md)，不排任桥。
+- **完整真U初球已严证并C²化**，9f95f829/e5da1a0b（原c7c9510f）：初D<9.74002、reach≥.97600，完整原两盘/真筒及所有边界二迹字面保留在开领内。46448站新finite＋全真实rim＋连续2Dhard/外球/内衬/拓扑都付；工件15999382773/15999298584/16000137616/16000018038。原四标>2.9821382；若末全g/厚度成，真两球另给δE>.09186。13时全物与14步真初形/硬速联合均未过（后者g速峰8.70675/初球穿.06475），这两无结构模板停止；新初g仍须可积全程。
 - **global＋exact精确闭补**：全平带的曲柱射线不能任意停/接刚片；有限生成边Bianchi网也不能闭。新T传输 Y=γλ+f(y)ξλ+bλ(y)e_y，ξ′=vγ′，ρ²=λ⁻²+C，C′=2vG，γ′=(G/ρ)e+√(1−G²/ρ²)e⊥，θ′=(v/ρ)√(1−G²/ρ²)。共同I=((1+vf)²,(1+vf)Gq,1+Cq²)精确，整真弯B边能移/转。T整段若要同一水平镜，末ξz=0迫恒π/2转角，λ→0解析门排；不能把局部T当闭。
   真旧柱侧可按材cut x=x0−p*f(y)截到正交反射plane；该plane随λ动，四面反射群不自动闭。global一侧真1.08长T肩 **47673684783/J146158438950** 已全部13405有向胞0余、六迹/g误8.9e−16、球/短弦最门>.0401971、D<9.822；初60.52955°、末.101742°。source07cf0608/5fb0ee91，修证547863f6/04e6cf11。不能双侧90°绕回触短弦门。
-  exact平座柱折带可全λ把固定材末线送同一镜，6轴SE3局部控制已推导；全曲侧缝仍缺。提议q外端回0可统一平折与T轴向，尚未决定新硬数，不能称解整条口。
+  exact平座柱折带可全λ把固定材末线送同一镜，6轴SE3局部控制已推导；全曲侧缝仍缺。两次真剪切换轴47677273845已8相g≤6.67e−16/κ≤.90983，仍两开片。exact全口51°条aa0a6484有全域g误<4.4e−8/κ<.842，47679313759真场通过有限球；固定二足ansatz残差不能趋零，不算完成。原.8平回圈4fc59a35已严坏原左球，非初GC早停；转真空间回弧与全闭period，不重坏圈。
 
-## 原d025主线已退的具体环
+### 新全闭横环备用供体
 
-原d025外cut1.25/out−N，r.410,h−.8214752；完整双盘球/D和八标>1.33313、非径共g薄领、d_y1.70/a.55/L.30真筒均已严证，见前态f35a01c6/ccb6890e/ef824d4a/248d6f35。原source69cf3470、art15989847976不重ODE。
-两个完整长环 **47667340371/J146138245515** 独立195840点κ4477/2326、球穿约−.818、D4.915/4.844，只有这两实际系数失败，不排任桥。note **2a842b9e/2d222b0a**：
-notes/2026-12-06-two-complete-asymmetric-bridges-to-the-real-long-cylinder-fail-on-their-independent-full-fields.md
-源c901fdbb/cfg55759f42/trigger46e6454d，art15994847857，完整hash和字段正文。不重这两seed。
+global9c852651/05a42bb9：新正弦quarter源及两个同长软回程，单个严格平g的闭环柱面含四个真宏标；全环reach≥1.003。完整rounded几何球reach≥1.001、D0<9.93012802、标幅>3.01089864，run47679845980/art16001005159。但末D>17.4635，literal初帽跨径路<7.498735，强制g误>4.42358；**该初帽g已排**。global改温和末软弧，cap接非平纬完整共同g盖，exact真空间rectifying环：非零κ=k(1+u²)/(1+s u′)，须正宽/所有球。未把闭环柱面或几何球当全闭同g。
+
+## 旧路线保留的范围
+
+原d025硬双盘、非径共g薄领和真长筒均已严证；source69cf3470/art15989847976不重ODE。两长环47667340371实际失败详2a842b9e，不能推任桥排。
 
 ## 重要更正、障碍的准确范围
 
 **1ce70fc7/356d537a**：frame[ids][:,js,...,2]移角轴；要先frame[ids][...,2]再[:,js]。旧倾47662711556/47663475065混球/D全撤；旧side-Hermite47657984304混hard球/D撤，真freeκ1191–29205与独立拓扑排仍成立。旧source hard_disk已ba41deea/73a65895；load_upper原正确。
-正确倾47664324653两盘有限hard窗见42da78ec；新跨/D未连续证，自身.399旧证可迁。
 
-0d8cb3cd/c923dba7固定材Γ门：V(p)=supτ dist(Fτp,Aτ)，Aτ⊃FτΓ，base裸dist≥2r sin min(π/2,ξV/(2r))；不需Fermi。BLW2019 Theorem1/Lemma3原文已核。旧筒ell≤.3746两弱x材须≥.820。
-旧静lid任初桥82183e17/814d4af5排：原d025 ε>.42294/.44199；20真新圆孔全>.25900；256椭圆全排555215fe；六旧侧圈88e35045/a056d688全闭排。Fermi宽矩门/解析宽条带门都不是一般C²不可能。旧yaw/倾core/roll/Goursat前态全登记，不重。
+固定材全时短弦门0d8cb3cd不需Fermi；静lid82183e17、256椭圆555215fe、六旧侧圈88e35045均只排指定输入。解析宽条带门不是一般C²不可能；旧yaw/倾core/roll/Goursat全登记，不重。
 
 ## 连续硬片/C²化与备用spindle
 
-cap连续硬升级 **db22c9fa/54c1c612**：有限skin与添加全硬center的连续skin，目标零层以真实barycentre误差ε控制prox变化≤√(2ε)，须在有限全mixed-cell的薄壳0≤F≤ε付正梯门。所有free点对全连续hard外球也要另付。任新零点距true hard≤δ时，精确接触及Lip∇≤1/R直接给R|∇|≥R−δ。
+**完整初球正式文**：
+results/R940-one-complete-smooth-u-shaped-initial-sphere-contains-the-exact-curved-translation-disks-and-cylinder-and-has-a-normal-radius-greater-than-a-tenth-of-its-diameter.md
+新版finite全3e−5薄壳minρ²>.96450350493941372；连续rim后>.9760267，所有真实2D内点dual/backing以同一余量传到>.97602，再相对C²到.97600。初D<9.74002。backing残<- .499且任|q−a|<8，把旧.97402门增.002仅耗<.04527，0重算；真实硬开领严格余已核。
+
+**根整真rim证书**：源f3d7fd27/fb8c5cc4、cfg4eaa575b/21e38502、run47679580761/J146177248150，896基本段覆盖两盘7168段、筒2048段；104位整数有向，含aux1e−8/节点1e−10/权²1e−12，ε<1.839e−5／筒<1.7e−6，真实Arb节点<1.950e−11。art16000710839，完整hash/整数界见正文。正文：
+results/R940-the-entire-analytic-hard-rim-of-the-u-reference-fits-the-existing-sites-with-a-directed-skin-error-below-0.00001839.md
 
 **根相对C²化已完整证明832a1148/49ccd52d**：
 results/R940-a-complete-positive-reach-initial-skin-can-be-smoothed-relatively-to-its-actual-hard-open-patches-with-arbitrarily-small-geometric-loss.md
 任完整C1,1面reach≥r，若已含实际C²硬开片，可先用截断signed distance造全局Lip∇≤1/(r−a)，只free区卷积，全部零层为normal graph，保硬所有二迹且reach/diam仅任小损失。**不将有限点当连续硬片，不保全族共同g。**
 
-旧S1.22修权9955站全精确证明见20223aa6/47673461465：finite reach>1.0054、D<9.856；连续帽/共g未付且原时路不够。全部旧半球/坏姿/return圈见归档，不重。
-
-exact完整旧spindle现可复原 **source982c2535447552b4840d52e35fc993b343e02880 / cfge50b5263ccc753ec218455f118922e6b9fd5c5aa**；47674918750/J146162379037四时×两图144真六迹误≤1.4381e−10。
-真正联合物/材47673125828已把两33时共同g误降到 **.418497868/.414781511**，补时固定新g仍.4356013/.4377687，离1ppm远；全文 **d638962d/67838346**：
-results/R940-a-joint-spatial-and-material-change-on-the-whole-spindle-lowers-the-two-thirty-three-time-common-metric-errors-to-0.41850-and-0.41479.md
-art15998252310完整hash见正文；原初D≤3.56055、硬材幅1.16366824/δE>.048869。这次已同一真电影合成，不能拼独立最优数。旧t6混法号6b1db0b5已撤；t7逐图校准值仍2.88928/2.80834。旧支无在途科学，不盲叠模型；exact主攻新供体非T整曲口换轴。
-barrier正确g=(1+t)Y/(2t)，旧2Y/(1+t)撤；四rank1对偶06b6b0a5只有限SPD。初余域47668408081新5824子格闭4368、剩3646，输入53.8628%闭，不再重细分。旧16真点7df35398只排旧父。
+旧spindle同一真电影source982c2535/cfge50b5263；联合47673125828的两33时g误.418497868/.414781511，补时仍.4356013/.4377687，全文d638962d/art15998252310。144真六迹已核，无在途，不盲叠。旧t6混法已撤、t7校准保留；初余域剩3646不重细分。g中心必须(1+t)Y/(2t)，四rank1对偶06b6b0a5只有限SPD，历史全在前档。
