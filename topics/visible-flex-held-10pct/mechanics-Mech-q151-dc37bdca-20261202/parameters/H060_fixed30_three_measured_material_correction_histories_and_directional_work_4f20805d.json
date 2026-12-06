@@ -1,0 +1,55 @@
+{
+  "measured": [
+    {
+      "ref": "c87df5ab3e7b4e891774e5e9b01fd200ae4ffe68",
+      "path": "results/source_receipts/H060_fixed30_full_amplitude_and_two_measured_valley_flanks_4f20805d.json",
+      "bytes": 37720,
+      "sha256": "a140aedc759d3a76dbc42b15ba0f7334ca5da0be048784610d35ba5bb0ba0a00"
+    },
+    {
+      "path": "results/source_receipts/H060_fixed30_completed_upper_valley_neighbor_and_three_measured_energy_samples_4f20805d.json",
+      "bytes": 19556,
+      "sha256": "e0649c50063fe4f3f6fd82da388e17d7306a60c8f3e05bba17ce2d7b01287a89",
+      "ref": "f16378aab85d6320c569fc7f4442fba6f3921b93"
+    },
+    {
+      "path": "results/source_receipts/H060_fixed30_full_amplitude_three_measured_material_spaces_4f20805d.json",
+      "bytes": 25652,
+      "sha256": "edab4cf27e9acf9f911b40748b896b3f4d6651a40d773fe74f565ccf3fae1a16",
+      "ref": "f16378aab85d6320c569fc7f4442fba6f3921b93"
+    }
+  ],
+  "progress": [
+    {
+      "ref": "f16378aab85d6320c569fc7f4442fba6f3921b93",
+      "path": "results/runs/47614250459/extension-1-H060-30-full-amplitude-and-two-energy-valley-flanks-from-real-sources/output/fields/i00/progress.json",
+      "bytes": 19197,
+      "git_blob": "f7a3bb83a4a08b17f738e12da1eb6066eb2be35d",
+      "sha256": "64a925f90e5a0c38687965162e1611446628acf98828373a6b9b9ad81c175179",
+      "i": 0
+    },
+    {
+      "ref": "f16378aab85d6320c569fc7f4442fba6f3921b93",
+      "path": "results/runs/47614250459/extension-1-H060-30-full-amplitude-and-two-energy-valley-flanks-from-real-sources/output/fields/i11/progress.json",
+      "bytes": 36359,
+      "git_blob": "9ff09f6eba55179c513ed5b137bd770dfe56a910",
+      "sha256": "a76171b0e6fd0128b5745a88f25b110865c120f3a42a801963e253444c671609",
+      "i": 11
+    },
+    {
+      "ref": "f16378aab85d6320c569fc7f4442fba6f3921b93",
+      "path": "results/runs/47614250459/extension-1-H060-30-full-amplitude-and-two-energy-valley-flanks-from-real-sources/output/fields/i13/progress.json",
+      "bytes": 36919,
+      "git_blob": "6aa1e8fde0d3715f263c43ac5d46a4c7690f2278",
+      "sha256": "a08416d9be1fb8cd6486ec6e043a0215426c055fcf52b1086a0989d148fa7fc7",
+      "i": 13
+    }
+  ],
+  "duplicate_progress": {
+    "ref": "416a85e3c1b0704520794a42f84d9cb2f06b23cb",
+    "path": "results/runs/47638598702/extension-1-H060-30-upper-valley-i11-last-20-G5-blocks-at-original-G3-stationary-field/output/fields/i11/progress.json",
+    "bytes": 36359,
+    "sha256": "a76171b0e6fd0128b5745a88f25b110865c120f3a42a801963e253444c671609",
+    "git_blob": "9ff09f6eba55179c513ed5b137bd770dfe56a910"
+  }
+}
