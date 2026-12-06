@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1991：全部原非堆栈超奇点的整MW、有限Selmer节点与原二面体秩**：[R1991](results/R1991-original-full-Mordell-Weil-Selmer-node-and-dihedral-rank.md)：直接取d_*的原方类χ_Kχ_k，覆盖任意二进型、符号、分母及高度；完整p-line闭点域的Frob/Norm比较和整RR移动迫全A(Q)恒等节点e_S^24=1。真仅p局部WC给每ℓ≥5的有限Selmer定位余核满Z/ℓ^a；单主元同时给2、3部，实际阶≥(p+1)/24。同一原H=cut(12λ)上A⁻的真挠界及整圆分多项式迫全部高ℓ层、2/3固定损失后rank增长≫log²p/loglog p。未得相反Selmer类或秩上界；j̄0/1728仍另需处理。
+
 - **R1990：准确环面扭商的一阶矩及原有理点零坏高度格**：[R1990](results/R1990-exact-toric-twist-first-moment-and-rational-qc-kernel.md)：对p1mod4的真实J₀(p)^(χp)，精确E₁导数式和Petersson给2log p主项及O(p^−1/2)误差；Lam大筛去谐权后秩一商维数a_tor≫εp^(1−ε)，秩等于维数。在同一因子中施加迹零和全部s_p=h(−4p)/2个真实可达标号的相等条件，给秩≥a_tor−s_p的原QC整数格。R59扭同源及R55模型本身不重计；未排共同根，不能把该因子搬到2处sign型的Y⁻节点门。
 
 - **R1989：原三分歧旗的真实两属周期、盲域与固定域指数**：[R1989](results/R1989-original-three-flag-genus-periods-blind-fields-and-fixed-field-index.md)：M=−3R的真二定向/27旗给两个实际有理等源扭点，三处两个投影非零；ST半导数与自扭将两读数写成同一Fp数的固定倍数。p47,R5的非挠同伴使两读数同零；每固定p有无穷平方自由盲域，另有FH给的无穷非挠输入。固定R且同伴中央值非零时，完整类质量、p环面积分及3/8扭界给全局指数O_R(p^(15/16+ε))<p，指定读数零恰低权d>0。未证局部非零，也未将不同原Robert槽改成d。
