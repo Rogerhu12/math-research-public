@@ -1,0 +1,18 @@
+{
+  "archive": {
+    "archive_bytes": 215209937,
+    "archive_id": 16003017675,
+    "archive_name": "q151-extension-47674598249-1-H060-90-full-amplitude-from-its-original-complete-material-sources",
+    "archive_sha256": "129b09bab9321ecf79c05815eedb1b5699e548f64e4390612c2820ea12620a32",
+    "job_id": 146161384783,
+    "run_id": 47674598249,
+    "source_commit": "58d2506355eabdf61d6a492262601e5396ac098e"
+  },
+  "body": "H060",
+  "file": "H060/actual_full_amplitude_sources_and_saved_fields.json",
+  "remaining": [],
+  "sha256": "45b9a1e9bb9a8e58236f460dacd368b7baafe44953c7b4449e269d45b62a963a",
+  "stationary": [
+    90
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "cases": {
+    "H010_45": {
+      "ordinary_json": {
+        "H010_fixed45_i00_resumed_3009_and_measured_3045.json": {
+          "bytes": 45530,
+          "sha256": "06846477609bccad5fd5df02bbdfc64166ae3f303596f9e3351ab54f25be36a7"
+        },
+        "H010_fixed45_i04_resumed_3009_and_measured_3045.json": {
+          "bytes": 45858,
+          "sha256": "2ec57bb07fc1c7fec373dc392032576ec8b5191566eded5366f8ee4af0f982c7"
+        },
+        "H010_fixed45_two_resumed_material_controls.json": {
+          "bytes": 1461,
+          "sha256": "90b0f28a30d5c02d28eb42d17c10315529fdd309d635d01b8bfc976e9d39d59a"
+        }
+      },
+      "reader_completed": true,
+      "registration": [
+        "parameters/read_H010_fixed45_two_intermediate_fields_after_their_original_eightieth_iterates_4f20805d.json",
+        "8a5e152b98e22d427b528108a992027c09701bd96cf11d3f2f222e39a4d3ef3f"
+      ]
+    },
+    "H010_60": {
+      "ordinary_json": {
+        "H010_fixed60_i00_resumed_3009_and_measured_3045.json": {
+          "bytes": 53595,
+          "sha256": "f902372f34010fa8952963d761709ce4e38a23789540eb3d9b59d79a262741e1"
+        },
+        "H010_fixed60_i04_resumed_3009_and_measured_3045.json": {
+          "bytes": 48309,
+          "sha256": "8b1f2ea658d3f0e8dabb2b09ec61ae3db782ab3ef850ca7d8b52bda93165aa52"
+        },
+        "H010_fixed60_two_resumed_material_controls.json": {
+          "bytes": 1461,
+          "sha256": "0766daf7fecf61df32828045bf6e82b948c57dc4b87b68dd9d8833ed6b6b42fd"
+        }
+      },
+      "reader_completed": true,
+      "registration": [
+        "parameters/read_H010_fixed60_two_intermediate_fields_after_their_original_eightieth_iterates_4f20805d.json",
+        "bdbaefad003c0466da0c26aa2f936927022d8955d9c1e9be968cf09c0f8bce66"
+      ]
+    },
+    "H060_90": {
+      "ordinary_json": {
+        "H060/a90_i00_material_midpoint_responses.json": {
+          "bytes": 20370,
+          "sha256": "3a6ba10a66af8e76ce38f90683073497a534381f10894a4d0e300160c38dec19"
+        },
+        "H060/actual_full_amplitude_sources_and_saved_fields.json": {
+          "bytes": 45147,
+          "sha256": "45b9a1e9bb9a8e58236f460dacd368b7baafe44953c7b4449e269d45b62a963a"
+        },
+        "H060/measured_selected_fixed_control_peaks.json": {
+          "bytes": 9485,
+          "sha256": "134b1703b498fe661f71b8c49ab4318046ffd22b3124e998f859fa580b9b5afc"
+        },
+        "H060/original_signed_archive_members.json": {
+          "bytes": 8092,
+          "sha256": "a027966026bd2d8797ded9fdd85d8f5b1a5b646500b00228e6dfb105ef0b72c9"
+        },
+        "actual_H060_resumed_full_endpoint.json": {
+          "bytes": 631,
+          "sha256": "04c92a39b7f91a986082ce45ed06709ffe1f5f7163ab996d9dc77f66f3abd97a"
+        }
+      },
+      "reader_completed": true,
+      "registration": [
+        "parameters/read_H060_fixed90_original_full_amplitude_source_after_its_measured_start_4f20805d.json",
+        "025b5a2fdab62814dc0fbbb0eefbd48288f745ce5455091c64cd7b9d65ef940c"
+      ]
+    }
+  },
+  "new_equilibria": 0,
+  "new_material_integrations": 0,
+  "scientific_archive_errors": []
+}
