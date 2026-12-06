@@ -32,3 +32,25 @@ A separate 128-angle, four-Gauss-point evaluation gave $.6998685161$ with the sa
 These are floating-point integral observations. The angular, temporal, and cutoff extrapolation errors are not directed bounds. Application of this signed scalar to a spectral gap also requires identification of both complete turning representations and the physical frequency factor in the same closed return. The separate arithmetic window $[.69885,.70050]$ is compatible with the observation. [Material evaluator](2026-12-06-e68bc6c3-R508-physical-central-finite-part.mjs) · [Narrow true root means](2026-12-07-e68bc6c3-R498-narrow-physical-turning-means.md) · [Complete arithmetic sectors](2026-12-06-e68bc6c3-amplitude-discriminant108-both-halfturn-signs.md)
 
 Reproduce the 256-angle calculation with `node 2026-12-06-e68bc6c3-R508-physical-central-finite-part.mjs /path/to/physical-input.v8 256 3`. Its JSON stdout SHA-256 was `2e074f7ea983f03278132af49392843f374bc58834ae5e49561bcc1586683234`.
+
+### Directed singular counterterms
+
+For this same physical state both singular terms now have directed bounds:
+
+| Circle | $D(0)$ | $D'(0)$ |
+|---|---|---|
+| South | $[.00694398308238498,.00694398308238595]$ | $[-.059824371392,-.059824370729]$ |
+| North | $[.0190575092669853,.0190575092669882]$ | $[-.572281644326,-.572281638855]$ |
+
+For clarity $C=B_{\theta\theta}$ is the unit-frame component, $p=v_\tau$, and off shell $g=-u+2p\det B/(WC)$. At either exact root $\det B=F$. Thus the extra moment in the first derivative can be computed without differentiating a wave direction:
+$$
+ q_\tau+4\langle Qg\rangle=-uw\langle B_{ss}/\sqrt W\rangle-4u q-9w\langle pF/W^{3/2}\rangle .
+$$
+The last term has magnitude below $4.800\,10^{-8}$ south and $1.320\,10^{-7}$ north by the all-angle physical residual and the Fourier norm of $p$. The remaining mean uses 1024 uniform points in the rational angular variable $y$. The normalized physical angle satisfies $d(3\theta)/dy=1/(A+B\cos y)$ with $A=(1+a^2)/(1-a^2)$, $B=2a/(1-a^2)$, $a=.43$ the stored binary64 value. On $|\Im y|\le.035$ the previously proved $\Re W>.56890833$ and $A-B\cosh(.035)>0$ bound the integrand by absolute coefficient sums. The sum of all nonzero aliased Fourier coefficients is at most $2M e^{-1024\cdot .035}/(1-e^{-1024\cdot .035})$, below $4.81\,10^{-15}$ at both poles' turning circles.
+
+Both roots lie outside the central acceleration correction. Starting at the nearest physical cut, signed exact integration of the common-node Hermite quintic gives $v,p,v_{\tau\tau}$ on the Q160 root bracket. For example, a forward step of length $h$ with acceleration endpoint data $(A,D,F)=(q,hq',h^2q'')$ and $(B,E,G)$ has
+$$
+ \Delta p/h=(A+B)/2+(D-E)/10+(F+G)/120,\qquad
+ (\Delta v-hp)/h^2=(5A+2B)/14+(13D-8E)/210+(4F+3G)/840 .
+$$
+The reverse step uses negative $h$ and interchanged endpoints; at the last fractional step the quintic is integrated on that exact interval. The computation reuses the independently enclosed $q_0,w,u,k',k''$ of the actual two circles. The regular remainder integral over the negative band is separate. [Directed counterterm kernel](2026-12-07-e68bc6c3-R508-material-transport-root-counterterms.mjs) · [Integer receipt](2026-12-07-e68bc6c3-R508-material-transport-root-counterterms-receipt.json) · [Actual Airy boundary trace](2026-12-07-e68bc6c3-R508-the-airy-trace-at-the-complete-polar-boundaries.md)
