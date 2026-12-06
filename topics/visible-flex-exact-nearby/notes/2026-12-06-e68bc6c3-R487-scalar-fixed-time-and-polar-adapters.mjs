@@ -9,7 +9,7 @@ export function makeFixedTimeMetricMesh(createFrozenMetric,metricData,times,opti
  function mesh(eta){
   if(cache.has(eta))return cache.get(eta);
   const metric=createFrozenMetric(metricData,{eta,lambda:options.lambdaMetric??0,logBump:options.logBump??(()=>[0,0,0])});
-  const R=times.slice(0,-1).map((t,i)=>{const dt=times[i+1]-t,at=f=>({...metric.at(t+f*dt),dt,tau:t+f*dt});return {...at(.5),at};});
+  const R=times.slice(0,-1).map((t,i)=>{const dt=times[i+1]-t,at=f=>({...metric.at(t+f*dt),dt,tau:t+f*dt,eta});return {...at(.5),at};});
   const z={R,metric};cache.set(eta,z);if(cache.size>12)cache.delete(cache.keys().next().value);return z;
  }
  return {mesh,times};
