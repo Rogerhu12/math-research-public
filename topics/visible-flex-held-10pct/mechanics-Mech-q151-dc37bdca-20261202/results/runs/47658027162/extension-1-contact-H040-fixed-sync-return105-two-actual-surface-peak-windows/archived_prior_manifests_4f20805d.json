@@ -1,0 +1,8 @@
+{
+  "source_commit": "bfa3e6036cb676dad544e815803e1ebe432c6b82",
+  "retained_current_manifest": "results/runs/47658027162/extension-1-contact-H040-fixed-sync-return105-two-actual-surface-peak-windows/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199867374,
+  "registry_sha256": "628f98203786925e31ce19e097e52e376151ec7a00952c352dd82e669683d182"
+}
