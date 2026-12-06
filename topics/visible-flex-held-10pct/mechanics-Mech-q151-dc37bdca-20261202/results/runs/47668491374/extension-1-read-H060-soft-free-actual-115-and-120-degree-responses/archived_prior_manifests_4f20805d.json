@@ -1,0 +1,8 @@
+{
+  "source_commit": "4f30a1f37785e4254e2916ade1f86fea38941d9e",
+  "retained_current_manifest": "results/runs/47668491374/extension-1-read-H060-soft-free-actual-115-and-120-degree-responses/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199789852,
+  "registry_sha256": "47526ec74674605df8eea85c189b433e5000bb042335e9b364e629c81f86add1"
+}
