@@ -1,0 +1,14 @@
+{
+  "name": "read-H020-45-original-source-rows-and-saved-full-amplitude-step80",
+  "script": "read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "{task}/parameters/read_H020_fixed45_two_actual_selected_controls_and_saved_full_amplitude_field_4f20805d.json",
+    "--request-sha",
+    "45e7f0edc0330e4297cf3d5b1a9c85f3849ef301a275d51ceef41dbd946079c3"
+  ]
+}

@@ -1,13 +1,43 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "277: repair only the exact signed rules-rerun restoration paths and reissue the three batch276 jobs whose numerical step was skipped; preserve all original inputs and numerical parameters.",
+  "purpose": "278: receive actual H020 zero45, D150 30/60 third material levels and H010 zero i8; read two saved source archives, resume the original H080 soft-free270 tile group, measure a30 M13 work at the two accepted M11 roots, and compute only the missing H010 i8 intermediate level.",
   "jobs": [
     {
+      "name": "read-H040-fixed-sync-return105-measured-loads-strain-and-native-displacement",
+      "script": "read_H040_fixed_sync_return105_actual_638_coordinate_forces_and_peaks_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_fixed_sync_return310_half_radius_at_common_surface_extremum_4f20805d.json",
+        "{task}/parameters/read_H040_fixed_sync_return105_actual_638_coordinate_forces_and_peaks_4f20805d.json",
         "--plan-sha256",
-        "b7b44b3e47d1d81e9c2e6f36f86dc8f00c66df566e258bafdc24cd539d29e375",
+        "fe642afa26e904c0562b8b6cd11b7ed63620d3cb09902e28c0e9f17fa4439ce6",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-H020-45-original-source-rows-and-saved-full-amplitude-step80",
+      "script": "read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py",
+      "args": [
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "{task}/parameters/read_H020_fixed45_two_actual_selected_controls_and_saved_full_amplitude_field_4f20805d.json",
+        "--request-sha",
+        "45e7f0edc0330e4297cf3d5b1a9c85f3849ef301a275d51ceef41dbd946079c3"
+      ]
+    },
+    {
+      "name": "H080-soft-free270-original-3017-trial-directions-and-saved-material-tiles",
+      "script": "contact_H080_soft_free270_two_measured_membrane_windows_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_soft_free270_two_measured_membrane_windows_4f20805d.json",
+        "--plan-sha256",
+        "2e4ea63739355f5d75cfa7a40a2de54fdda22cf619a7abb42f02098f1c1ca89d",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -17,39 +47,51 @@
         "--minutes",
         "270",
         "--tile-rings",
-        "4",
+        "2",
         "--kernel-cache-mib",
-        "12000"
-      ],
-      "name": "contact-H080-fixed-sync-return310-refine-common-face-peak-at-half-radius",
-      "script": "contact_H080_fixed_sync_return310_half_radius_at_common_surface_extremum_4f20805d.py"
-    },
-    {
-      "name": "read-four-actual-held-paths-from-their-signed-253a-source-fields",
-      "script": "read_four_held_paths_from_their_253a_archived_equilibria_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_four_held_paths_from_their_253a_archived_equilibria_4f20805d.json",
-        "--plan-sha256",
-        "e0f486f34a75542e6ef4953bcfcf533712de739db5370ede2cae16613f05f64b",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
+        "14000",
+        "--resume",
+        "{task}/parameters/contact_H080_soft_free270_continue_original_3017_material_trial_group_4f20805d.json",
+        "--resume-sha256",
+        "afc864bebaf2fb31c85f4578d34314450746685a86303a423c0ba7653de04121"
       ]
     },
     {
-      "name": "read-H010-low30-original-4035-well-iterate-and-measured-radial-work",
-      "script": "read_H010_low30_4035_saved_material_state_and_radial_residual_4f20805d.py",
+      "name": "a30-K81-M13-added-work-on-actual-M11-well-and-saddle",
+      "script": "fold_a30_K81_M13_new_material_work_at_the_measured_M11_well_and_saddle_4f20805d.py",
       "args": [
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
         "--request",
-        "parameters/read_H010_low30_4035_saved_material_state_and_radial_residual_4f20805d.json",
+        "parameters/fold_a30_K81_M13_new_material_work_at_the_measured_M11_well_and_saddle_4f20805d.json",
         "--request-sha",
-        "84789902d812891812938c95a9d1c7fca9cc5508f92987fcfc49c2984a5ff31e"
+        "3e9efc43e2a0b492c610291fee9f17e6614f65ec5e2a2164ffd957c803c13c07",
+        "--minutes",
+        "265"
+      ]
+    },
+    {
+      "name": "H010-zero-eighth-actual-control-in-the-intermediate-material-space",
+      "script": "amplitude_H010_fixed_zero_eighth_control_between_measured_material_fields_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H010_fixed0_eighth_control_between_measured_material_fields_4f20805d.json",
+        "--plan-sha",
+        "18c25c322b710145e185e16eabb3af4ab1290bcf9bc82c82bfb9a30c6fe00b03",
+        "--minutes",
+        "268",
+        "--max-steps",
+        "80"
       ]
     }
   ]

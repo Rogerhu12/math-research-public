@@ -1,0 +1,72 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "body": "H020",
+  "h_mm": 0.2,
+  "degree": 45,
+  "run_id": 47606232291,
+  "job_id": 145949295414,
+  "source_commit": "5d122a26835776d5b2b946e8cf2bcd0ab100d497",
+  "publication": "824bdba88085373b508725371f26fa9902c59f35",
+  "script": "amplitude_H010_H020_selected_original_controls_in_own_material_space_4f20805d.py",
+  "script_sha256": "e3ed332bca51eb7ab0c3f4eced3cdc2956f33160825fd0246865eb9f0a191868",
+  "archive": {
+    "id": 15987891755,
+    "name": "q151-extension-47606232291-1-H020-a45-original-peak-and-endpoint-material-comparisons",
+    "sha256": "44597a2b3a6d9a8d444e79e8981e6ec691c5fc329df3454864c937e291aadc5b",
+    "bytes": 217205040
+  },
+  "sources": {
+    "manifest": {
+      "ref": "824bdba88085373b508725371f26fa9902c59f35",
+      "path": "results/runs/47606232291/extension-1-H020-a45-original-peak-and-endpoint-material-comparisons/run.json",
+      "bytes": 74266,
+      "sha256": "201ed595ed1ace985c77d3b2baa043c550e6acf323d2b701601be661d8107cbf"
+    },
+    "summary": {
+      "ref": "824bdba88085373b508725371f26fa9902c59f35",
+      "path": "results/runs/47606232291/extension-1-H020-a45-original-peak-and-endpoint-material-comparisons/output/H020_45_actual_fixed_curve_material_comparison.json",
+      "bytes": 6329,
+      "sha256": "e54881a949d4074465290f735c58770ec82c2296b6529c2bee1fd363055969b7",
+      "member": "H020_45_actual_fixed_curve_material_comparison.json"
+    },
+    "response": {
+      "ref": "824bdba88085373b508725371f26fa9902c59f35",
+      "path": "results/runs/47606232291/extension-1-H020-a45-original-peak-and-endpoint-material-comparisons/output/fields/i24/material_midpoint_responses.json",
+      "bytes": 21878,
+      "sha256": "5e49870c8648eaae658878f4397a628424f7f1aa949af9e9432c3e47a2ed4d5c",
+      "member": "fields/i24/material_midpoint_responses.json"
+    },
+    "progress": {
+      "ref": "824bdba88085373b508725371f26fa9902c59f35",
+      "path": "results/runs/47606232291/extension-1-H020-a45-original-peak-and-endpoint-material-comparisons/output/fields/i00/correction/progress.json",
+      "bytes": 96988,
+      "sha256": "13995bc6509cd56871164291c2b54e0a83d23cc2323447f06d2f7238b2b93556",
+      "member": "fields/i00/correction/progress.json"
+    },
+    "identity": {
+      "ref": "824bdba88085373b508725371f26fa9902c59f35",
+      "path": "results/runs/47606232291/extension-1-H020-a45-original-peak-and-endpoint-material-comparisons/output/curve_identity.json",
+      "bytes": 10147,
+      "sha256": "83f8eaa0a7ff3d9b35ced13aaec2228a6d9a1c46973adb13f840a8b71353d20f",
+      "member": "curve_identity.json"
+    },
+    "selected": {
+      "ref": "5d122a26835776d5b2b946e8cf2bcd0ab100d497",
+      "path": "parameters/H020_fixed45_sampled_peak_and_endpoint_controls_4f20805d.json",
+      "bytes": 1721,
+      "sha256": "8fe50069c019a64a1689204aa96176c6f33d8af232437ea470bd635c636f1dc6"
+    },
+    "curve": {
+      "ref": "4901d683659febf08a2efdac4aacf9f23933c60d",
+      "path": "parameters/H020_fixed45_preserved_fields_own_material_space_4f20805d.json",
+      "bytes": 3035,
+      "sha256": "fb066ead596462847d74229ba9a638fac2ae925fde1ec2479f151ab09749507c"
+    },
+    "connection": {
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "path": "results/runs/47341293163/extension-1-H150-h020-five-terminal-connections-from-actual-a60-step30/output/points/a45/connection.json",
+      "bytes": 13332,
+      "sha256": "851647f00d6df726d30d8076e55515136ce603630efc1e400c785f6f2cc3858b"
+    }
+  }
+}

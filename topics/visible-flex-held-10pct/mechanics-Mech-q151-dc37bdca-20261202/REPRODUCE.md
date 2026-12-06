@@ -283,3 +283,34 @@ done
 | 第275批0.2 mm、60°满幅，从原G3第80步继续 | [真实第80步接续](parameters/amplitude_H020_fixed60_full_endpoint_from_its_measured_80th_field_4f20805d_job.json) |
 
 沿用前面的单项Python启动器，设置相应job_path。最后一项直接复用本厚度已受理的i12和i24；局部窗口任务直接复用自己的原参考矩阵与已存材料场。当前根入口可能已改为后一批，不能据其内容反推早期运行。原始大数组只在签名工件中，生产脚本与参数继续保留；任务成功结束、或纯读成功，并不自动代表每一个物理量通过2%。
+
+
+### 第277–278批：已签名原件及局部中间层
+
+第277批只修复原规则检查运行的17条精确重跑路径，仍逐项校验原SHA、Git内容、文件模式与目录边界；第278批5项作业的完整argv、脚本SHA和参数SHA见[278来源](results/source_receipts/public_batch_278_sources_4f20805d.json)。可沿用单项Python启动器，将job_path分别设为：
+
+| 对应原量 | 稳定作业文件 |
+|---|---|
+| .4 mm固定同步返105°原638允许方向结果 | [原力和面峰纯读](parameters/read_H040_fixed_sync_return105_actual_638_coordinate_forces_and_peaks_4f20805d_job.json) |
+| .2 mm、45°原源两行与满幅第80步 | [原两控纯读](parameters/read_H020_fixed45_two_actual_selected_controls_and_saved_full_amplitude_field_4f20805d_job.json) |
+| .8 mm软指自由270°原3017候选和已成积分块 | [原游标继续](parameters/contact_H080_soft_free270_continue_original_3017_material_trial_group_4f20805d_job.json) |
+| 30°M13在原M11真实井和鞍的新增材料功 | [原井鞍同场新增功](parameters/fold_a30_K81_M13_new_material_work_at_the_measured_M11_well_and_saddle_4f20805d_job.json) |
+| .1 mm零角第8瓣幅点的3009中间空间 | [单点中间层](parameters/H010_fixed0_eighth_control_between_measured_material_fields_4f20805d_job.json) |
+
+本批三个正式接收器从工程目录执行：
+
+```sh
+mkdir -p "$Q151_OUT/receive-278"
+for Q151_CASE in \
+  H020_fixed45_measured_zero_endpoint_and_full_amplitude_source_state_4f20805d \
+  D150_full_amplitude_at_30_and_60_degrees_in_three_measured_material_spaces_4f20805d
+do
+  node "scripts/receive_$Q151_CASE.mjs" "parameters/$Q151_CASE.json" > "$Q151_OUT/receive-278/$Q151_CASE.json"
+  cmp "$Q151_OUT/receive-278/$Q151_CASE.json" "results/source_receipts/$Q151_CASE.json"
+done
+Q151_CASE=H010_fixed0_eighth_actual_membrane_control_and_remaining_spatial_errors_4f20805d
+node "scripts/receive_$Q151_CASE.mjs" "parameters/$Q151_CASE.json" "$Q151_OUT/receive-278/$Q151_CASE.json"
+cmp "$Q151_OUT/receive-278/$Q151_CASE.json" "results/source_receipts/$Q151_CASE.json"
+```
+
+这三个接收器仅读原小文件并核已有数值、完整源与数组身份，不作新的物理积分。D150原四个3045满幅场保持不变；.1 mm零角只新增第8控3009空间，尚不能用已通过的源积分代替未通过的空间比较。原17条恢复路径复核记录明确区分离线路径核对与第277批实际第6步。

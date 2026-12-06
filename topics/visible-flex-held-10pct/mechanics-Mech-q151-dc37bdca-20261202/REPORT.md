@@ -616,7 +616,7 @@ M9的四个非零角均已实测折点两侧，60°沿固定原弦。90° M11也
 
 ![冻结17个临界中心的原生与源积分空间序列](results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/free_fold_original_and_source_ring_resolution_4f20805d.png)
 
-**H150其余四种厚度。** 五角各25点均接至本厚度的双源零端。.1 mm零角十个实场的三能、三面峰在3009→3045坐标均过2%，30°半幅谷两侧的六量亦全过；30°满幅续至真实第53步后，六主量的双源及2985→3045空间各6/6过，矩与相位反力仍各差4.592%。.2 mm、60°零幅六主量也均过两项比较。[两处新接收端点](notes/held_and_free_shell_measurement_tables_4f20805d.md#两处新接收的定幅端点).2 mm零角末两控的16项非零量均过；30°满幅的三能、三面峰均过，相位反力和矩各差2.899%。第11控制仅中面峰仍差5.596%。[各控制逐层比较](notes/held_and_free_shell_measurement_tables_4f20805d.md#全圈与关键窗口的逐级比较)
+**H150其余四种厚度。** 五角各25点均接至本厚度的双源零端。.1 mm零角十个实场在3009→3045的三能三峰均过2%。另测第8控制，膜能1.175 µJ，低于零幅端的1.457 µJ。其两源六项均过，2985→3045仅两项过。[第8控制](results/source_receipts/H010_fixed0_eighth_actual_membrane_control_and_remaining_spatial_errors_4f20805d.json) 30°半幅谷两侧的六量亦全过；30°满幅续至真实第53步后，六主量的双源及2985→3045空间各6/6过，矩与相位反力仍各差4.592%。.2 mm、45°与60°的零幅六主量均过两项比较，45°的近零幅反力空间绝差1.54×10⁻⁶ N。[45°零端](results/source_receipts/H020_fixed45_measured_zero_endpoint_and_full_amplitude_source_state_4f20805d.json) · [另两处端点](notes/held_and_free_shell_measurement_tables_4f20805d.md#两处新接收的定幅端点) .2 mm零角末两控的16项非零量均过；30°满幅的三能、三面峰均过，相位反力和矩各差2.899%。第11控制仅中面峰仍差5.596%。[各控制逐层比较](notes/held_and_free_shell_measurement_tables_4f20805d.md#全圈与关键窗口的逐级比较)
 
 ![H150、0.1 mm五个方位从满幅至零幅的总能、膜能和弯能](results/runs/47335548487/extension-1-H150-h010-draw-five-joined-125-control-energy-paths/output/H150_h010_L2_125_actual_zero_connections_4f20805d.png)
 
@@ -634,7 +634,7 @@ H150/.6五个F15半幅场从L2到L3，三项能量、幅反力、中面及内面
 
 H150五厚共25个半幅场均已两源驻定。.1 mm由2985增到3009坐标仅37/60项过2%，再增36方向五角60项全过。新增方向后，.2 mm五角、.4和.6 mm零角、.8 mm零角与90°的三面峰均通过相邻比较，近零约束量另列绝对差。[逐厚度、角度和位移空间的实值](notes/held_and_free_shell_measurement_tables_4f20805d.md#定幅端点及半幅窗)
 
-**D150、.6 mm。** 原$C_0=7.422534$ mm，五条25点曲线接至零端.04330798 J；0°减幅升能，30°在半幅有谷（.03368850 J），45°、60°、90°减幅降能。原0°、90°半幅的超差应变峰在3009→3045级通过。四个非零方位满幅的三能三峰跨源24/24、相邻空间22/24过，30°、60°中面峰仍差5.285%、2.683%。[D150半幅、满幅与原误差](notes/held_and_free_shell_measurement_tables_4f20805d.md#全圈与关键窗口的逐级比较)
+**D150、.6 mm。** 原$C_0=7.422534$ mm，五条25点曲线接至零端.04330798 J；0°减幅升能，30°在半幅有谷（.03368850 J），45°、60°、90°减幅降能。原0°、90°半幅的超差应变峰在3009→3045级通过。四个非零方位满幅的三能三峰跨源24/24通过，2985→3045通过22/24。30°、60°原超差的中面峰再用实测3009场比较，3009→3045仅差.00663%、.00303%，两角的六主量均通过。[三层满幅实场](results/source_receipts/D150_full_amplitude_at_30_and_60_degrees_in_three_measured_material_spaces_4f20805d.json) [D150半幅、满幅与原误差](notes/held_and_free_shell_measurement_tables_4f20805d.md#全圈与关键窗口的逐级比较)
 
 ![D150、厚0.6毫米，五个方位从满幅至各自实测零幅的总能、膜能与弯能](results/runs/47325759696/extension-1-D150-draw-five-measured-125-amplitude-control-energies/output/D150_h060_L2_125_own_zero_endpoints_4f20805d.png)
 

@@ -1,0 +1,59 @@
+{
+  "archive": {
+    "run_id": 47645286909,
+    "job_id": 146068740967,
+    "source_commit": "95e346191c18c78c14e63389117584c3a8040fa0",
+    "archive_id": 15987667354,
+    "archive_name": "q151-extension-47645286909-1-H010-zero-angle-membrane-energy-at-eighth-actual-amplitude",
+    "archive_bytes": 215591919,
+    "archive_sha256": "9e59b55758019c30a3ab9fb3bed77224382289b577ed5c1716428ca83c4df269"
+  },
+  "producer": {
+    "script": "amplitude_H010_fixed_zero_membrane_candidate_i8_at_its_saved_G5_cursor_4f20805d.py",
+    "script_sha256": "f05f842994fce07565903b67566e1f618da10fc98b1adb8988e894a9763e09ae"
+  },
+  "sources": {
+    "response": {
+      "ref": "45de6d2cc5fde5becb4a1c70efb8ede033e14dd3",
+      "path": "results/runs/47645286909/extension-1-H010-zero-angle-membrane-energy-at-eighth-actual-amplitude/output/fields/i08/material_midpoint_responses.json",
+      "bytes": 21640,
+      "sha256": "ddb53a921e1ff1c921e5a67b05e3d72f06337a2e3d25ad8a24ceea6d898f78f6"
+    },
+    "manifest": {
+      "ref": "d815da5e86295b7388c73868f3aa631362b8f68e",
+      "path": "results/runs/47645286909/extension-1-H010-zero-angle-membrane-energy-at-eighth-actual-amplitude/run.json",
+      "bytes": 13000,
+      "sha256": "b879646bf33fd88d3b75d8de4205462455930c27dae07392a575c0c62448f6e3"
+    },
+    "coarse": {
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "path": "results/runs/47191054342/extension-1-H150-h010-actual-L2-positive-i3-to12/output/points/H150_h010-a0-i08/point_result.json",
+      "bytes": 7854,
+      "sha256": "09a92422ab896f3a5033df6b1093e458b6ea7d29b5146d001f1d18095fd0d03d"
+    },
+    "progress": {
+      "ref": "d815da5e86295b7388c73868f3aa631362b8f68e",
+      "path": "results/runs/47645286909/extension-1-H010-zero-angle-membrane-energy-at-eighth-actual-amplitude/output/fields/i08/correction/progress.json",
+      "bytes": 8317,
+      "sha256": "69bdd4230f30957f11e2ce63f3ef5b12d39de0fce8a9d34a7f6fe5eb109d4f3a"
+    },
+    "window": {
+      "ref": "45de6d2cc5fde5becb4a1c70efb8ede033e14dd3",
+      "path": "results/runs/47645286909/extension-1-H010-zero-angle-membrane-energy-at-eighth-actual-amplitude/output/measured_zero_phase_membrane_energy_window.json",
+      "bytes": 3239,
+      "sha256": "08e243408e468ea827ae7c3876b935ea8c931d6c3a364b67fa13bd4136284a7c"
+    },
+    "summary": {
+      "ref": "45de6d2cc5fde5becb4a1c70efb8ede033e14dd3",
+      "path": "results/runs/47645286909/extension-1-H010-zero-angle-membrane-energy-at-eighth-actual-amplitude/output/H010_0_actual_fixed_curve_material_comparison.json",
+      "bytes": 7388,
+      "sha256": "5d7b8ee18bbd3984fc55d264895f6680cc40e7e02e3b7833462cf4c2b7bb9803"
+    },
+    "producer_plan": {
+      "ref": "95e346191c18c78c14e63389117584c3a8040fa0",
+      "path": "parameters/H010_zero_angle_membrane_energy_i8_from_seventh_actual_iterate_4f20805d.json",
+      "bytes": 2642,
+      "sha256": "2892433459809e257e9b3cd9da7ff687b0fa205de0b30ee36fc3d0d7b9267c05"
+    }
+  }
+}

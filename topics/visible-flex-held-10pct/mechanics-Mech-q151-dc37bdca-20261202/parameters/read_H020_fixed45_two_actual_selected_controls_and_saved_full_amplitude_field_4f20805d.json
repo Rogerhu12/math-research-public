@@ -1,0 +1,27 @@
+{
+  "entry": "scripts/amplitude_H010_H020_selected_original_controls_in_own_material_space_4f20805d.py",
+  "case": "H020-a45-original-peak-and-endpoint-material-comparisons",
+  "original_window": [
+    "parameters/H020_fixed45_sampled_peak_and_endpoint_controls_4f20805d.json",
+    "8fe50069c019a64a1689204aa96176c6f33d8af232437ea470bd635c636f1dc6"
+  ],
+  "original_job": [
+    "parameters/H020_fixed45_sampled_peak_and_endpoint_controls_4f20805d_job.json",
+    "11578d89e9e423adf649ba8082c9a58dea66fd0dcf60190a7a26aad09f6318e2"
+  ],
+  "archive": {
+    "run_id": 47606232291,
+    "job_id": 145949295414,
+    "source_commit": "5d122a26835776d5b2b946e8cf2bcd0ab100d497",
+    "archive_id": 15987891755,
+    "archive_name": "q151-extension-47606232291-1-H020-a45-original-peak-and-endpoint-material-comparisons",
+    "archive_bytes": 217205040,
+    "archive_sha256": "44597a2b3a6d9a8d444e79e8981e6ec691c5fc329df3454864c937e291aadc5b"
+  },
+  "reader_source": {
+    "path": "scripts/read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py",
+    "source_commit": "de93b23f7f6e682a9d90e107b46b5ca49d917120",
+    "sha256": "0b1d8fc14e794f436eb3fbc438b4df62397ce77225ed82a322b149d472ce4437"
+  },
+  "scope": "Read the checked H020 45 degree [0,24] G3 and G5 bank rows and the full-amplitude G3 checkpoint at step 80. Keep the existing zero and half-amplitude responses."
+}
