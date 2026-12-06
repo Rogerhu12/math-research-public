@@ -1,0 +1,53 @@
+{
+  "curve_nodes": 23,
+  "angular_nodes": 20,
+  "rough_cross_margin": 0.021,
+  "rough_diameter": 10.04,
+  "keep": 17,
+  "outer_opening": [
+    2.8,
+    3,
+    3.2,
+    3.4,
+    3.65
+  ],
+  "height": [
+    1.7,
+    1.92,
+    2.2,
+    2.47,
+    2.75,
+    3.04
+  ],
+  "axial_tip": [
+    3.55,
+    3.95,
+    4.35,
+    4.75,
+    5.15
+  ],
+  "center": [
+    -0.36,
+    0,
+    0.32
+  ],
+  "shoulder_radius": [
+    0,
+    1.025
+  ],
+  "nose_radius": [
+    1.025,
+    1.12
+  ],
+  "outer_radius": [
+    1.035
+  ],
+  "tilt": [
+    1.12,
+    1.32,
+    1.5,
+    1.5707963267948966,
+    1.7
+  ],
+  "source_git_blob": "bc3601d2d6b97b136008a97bd981e01119b66f2a"
+}
