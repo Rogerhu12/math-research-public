@@ -2,7 +2,23 @@
 
 ## 当前全局门与最新结论
 
-本题完成标准仍是全部非CM $E/\mathbf Q$ 的绝对异常素数界，或完整真实无界反例族；尚未达到。全部量词与覆盖缺口见 [GAPS.md](GAPS.md)。本次压缩前的逐字全文保存在[至R2014开放问题档案](notes/2026-12-07-open-through-R2014.md)，提交785c145fc9f27520ab064f3d69b4598acb186f36；其中继续链接至R1989与更早的原文。归档不撤回旧结论或删除任何开放问题。旧固定域、固定层、给定小点的有限/稀疏结论不当作全体完成。
+完成仅指全部非 CM $E/\mathbf Q$ 的绝对异常素数界，或真正完整无界反例族；尚未达到。全部覆盖见 [GAPS.md](GAPS.md)。本次压缩前逐字原文在 [至R2034开放问题档案](open-archive-2026-12-07-through-R2034.md)（dd08203d11f09fe7124830693cc630c3d9353982），内链更早原文；旧门只在未被新定理明确覆盖的范围继续保留。
+
+**当前首要未排：** 任意变化原商域下的大 $AB$ 非立方输入；原三射影D8且与原商相同的立方输入；正四维包中仍未支付的全部p与超对数母导子。R2040已清K=-3、p5的小根基全负号支，不能再将该范围列作未排。R2038的近满秩仍需要同一原对象的实际非零中央消费者或统一秩上界。
+
+- **R2041：任意原商域及立方倍分母素的消去**：[R2041](results/R2041-all-original-cartan-quotients-and-removal-of-cubic-denominator-primes.md)。真三射影S4（全部非立方J），任意实际K的同商最高深度积 $\Pi_K^2\ll AB\log^5(3AB)$，有效绝对。真实四维比较把一次Frob送到非零三挠迹，潜乘污染由 $q=-1\bmod\Pi_K$ 与 $d_4$ 级数剔除。旧R1837支撑是 $ABT_c$，本条去全部三倍赋值分母素 $T_c$；不同K总积尚不由本条支付。$AB$ 任大与D8同商仍开。
+
+- **R2040：全爱森斯坦商的有效三挠根基界**：[R2040](results/R2040-effective-cubic-support-bounds-for-every-original-eisenstein-quotient.md)。同一原 $K=-3$ 的最高深度积 $\Pi$ 有 $\Pi^2\ll AB\log^5(3AB)$；若有 $p5\bmod12$，只付 $A=\prod_{q\ge5,3\nmid v_qJ}q$，$B=\prod_{q\ge5,v_q(J-1728)>0\text{奇}}q$。任意有理分母、S4及D8全含；真实一次Frob、同剩余域好化与有效Stark/虚类数残数已付。故p5全部 $R_a\le p^{1-\epsilon}$（含六负号）排空，$p\nmid a$ 时至 $p^{2-\epsilon}$。
+
+- **R2039：实际非负环类筛与变化立方类的同步零密度**：[R2039](results/R2039-positive-ring-class-sieving-and-uniform-density-zero-for-small-cubic-support.md)。R2037五域及正三导子型，$R(a)\le(\log p)^{\gamma_0},\gamma_0<1-1/\sqrt2$、任意平方分母的全部变化a原点，其异常素数投影零密度。每原奇指数中央值非负，按共同大素幂筛后保有固定低指数的正质量，与R2038矛盾；另在 $\sum r^{-\alpha}\le B,\omega(p+1)\le(\log p)^{\gamma_1}$、$\gamma_0+\gamma_1<1-1/\sqrt2$ 给逐素有限性。
+
+- **R2038：每固定指数的有效倒数和门与密度一近满秩**：[R2038](results/R2038-every-fixed-index-under-bounded-prime-reciprocals-and-density-one-rank.md)。任意原 $K,J$，固定 $h,B$，$\sum_{r\mid p+1}1/r\le B$ 时充分大原点必实现精确阶 $(p+1)/h$。辅助特征的整jet周期、同一非CM代数点负一进程普通素、CM的Mori比较及有限理想终止全部给出。每h缺失投影零密度，同轨不足秩的素平均为 $o(p+1)$；不是全部异常点的排除。
+
+- **R2037：五原商域的真实四维正平均**：[R2037](results/R2037-positive-four-dimensional-ring-class-averages-and-varying-original-cubic-classes.md)。$K=\mathbf Q(\sqrt{-d}),d=7,19,43,67,163$，$p2\bmod3$、平方分母、$J=a u^3$，正三导子型 $3\mid a$ 或 $a\not\equiv\pm1\bmod9$，若 $R(a)2^{\omega(p+1)}\le(\log p)^\gamma,\gamma<1-1/\sqrt2$，全部大原点排除。真实两轴主项正，Henriot原文及勘误、变量母式统一下界、同一3/9/27消费齐备；分母高度不设界。
+
+- **R2036：六个原CM方向及Cardano三进余型**：[R2036](results/R2036-six-original-cm-directions-and-the-triadic-cardano-remainder.md)。在原平方分母小根基窗内，三奇方向和三偶方向均接回同一原点；新2/8与4/10/16消去、真正三进二挠Cardano参数完整。六根全负的余型确实存在于有理局部数据，符号本身不能排；该窗口的爱森斯坦五模十二余支随后由R2040直接排除。
+
+- **R2035：所有固定指数与同轨近满秩**：[R2035](results/R2035-all-fixed-index-neighbors-and-nearly-full-rank-of-the-original-orbit.md)。任意原 $K,J$，固定 $h,B$，$\omega(p+1)\le B$ 时全部充分大原点实现精确阶 $(p+1)/h$；同一原轨秩为 $(1-o_B(1))(p+1)$。Pila 模函数独立、真实堆栈除因子和固定4/8/12证书支付全部情形；给有效阈值但未运行阈值搜索。
 
 - **R2034：单CM嵌入与去根号的原变化立方窗口**：[R2034](results/R2034-one-cm-embedding-and-a-root-number-free-original-cubic-window.md)。原 $K=-3$、平方分母、$a$ 奇、$a\equiv\pm1\bmod9,v_3J=0$，若 $\operatorname{rad}_{\ge5,\ne p}(a)\le p^{1-\varepsilon}$，则全部大 $p$ 原点排除；不要求 $D=\operatorname{sf}(J-1728)$ 小或某个母根号正。真实 $K[C]$ 单嵌入幂等下降给一个实际CM因子足以消同向对数；由二处补单位得到全 $p$ 的本原提升及同一三次角 $m$，$a,a/m,am$ 三号积正，分别用旧3/9/27、首槽或新5/11/17排除。两小处及 $p\mid a$ 均付。
 
@@ -23,47 +39,6 @@
 - **R2026：固定81的十二次域下降与同一Sha四次下界**：[R2026](results/R2026-low-degree-selmer-descent-and-tate-shafarevich-growth-for-level-81.md)：在原九/p同商、$p1\bmod12$、$H_2=S_3,k\ne K$ 的范围，每个已见纯 $\ell$ 幂非挠角色迫 $\ell\mid a_p$ 或原 $F=KH_2$ 上标准部 $\ell$-Selmer 维数至少四。低域标准部秩零时，同一个有限 $\Sha(A/F)[n]$ 被全部对应 $\ell^4$ 的乘积整除。固定 $a_p\equiv2\bmod3$ 与 $|a_p|\le2\sqrt p$ 给 radical 下界及低Selmer全零子族的 $O(X^{3/4})$ 素数投影；不把混合阶角色冒充纯素幂，不假设全Sha有限或低包正号非零。全局下降、三处不歧及固定7/13与Sturm证书已付。
 
 - **R2025：原爱森斯坦旋转立方与整个第三邻点盘**：[R2025](results/R2025-original-eisenstein-cube-and-the-entire-third-neighbor-discs.md)：原 $K=\mathbf Q(\sqrt{-3})$、整 $J=t^3$、充分大 $p11\bmod12$ 时，真实 $\delta\lambda^3$ 的有限角只余固定 $d=\pm1$，每个精确阶 $(p+1)/3$ 分量由两个分别非零的本原 CM 系数轨消去。整个第三邻点 Tate 函数模均匀元为首系数单位的二次式；三个原六标记真正排 $p\mid J$。非堆栈每盘至多二值，1728盘至多一值且 $v_p(J-1728)\ge2$；充分大 $p$ 与原角度不变。剩余盘的跨素数排除随后由 R2027 完成。
-
-- **R2024：固定81第二层与至多八个剩余值**：[R2024](results/R2024-fixed-wronskian-and-eight-supersingular-residues-for-level-81.md)：在R2021的九同商、二挠条件下，一个精确阶 $(p+1)/2$ 的原正包缺失，必使原 $\bar J$ 为同一个固定整多项式 $P\bmod p$ 的至少十二重根。固定属19曲线的三次典范Wronskian次数108，六尖零给 $\deg P\le102$，故每个 $p>37$ 至多八值；全部好特征非零及水平范数特殊化已证明。其余原J（包括整J）每个奇本原角色在固定81两嵌入给正偶中央零。$P$以准确函数域范数指定，未声称已展开系数或排尽余值。
-
-- **R2023：同点第二Frey与固定非CM三曲线**：[R2023](results/R2023-second-original-frey-curve-and-fixed-non-cm-comparison-packets.md)：hK1同商立方支在固定 $L=\mathbf Q(\sqrt3,\sqrt d)$ 上给第二真Frey；两个三位一普通一超奇，故降层实际有限表全非CM且有CM原种子，不可宣称表空。同一分母给两固定Tate单位；原分子平方根给有效 $p\le c_d\operatorname{rad}(6w)^{A_d}$，不依分母或其指数。分子素的两极限为真 $j=1728$ 与第三固定非CM曲线；同一固定乘积大像给必要Frobenius条件，且 $q\mid w,q1\bmod4$ 迫 $q\ge dp^2/4$。固定层下降、真实二同源乘子均已付；没有从密度或有限表推出统一排除。
-
-- **R2022：原二塔普通类群与八层素理想标记**：[R2022](results/R2022-ordinary-two-division-class-tower-and-marked-local-eight-depth.md)：$p11\bmod12$、真 $A=E_4^{(-p)}$ 的生成元二处深度 $t$，精确给 $\operatorname{Hom}_{G}(\operatorname{Cl}F_j,A[2^j])\simeq C_{2^{\min(j,t)}}$（$j\ge2$；添原 $D$ 后全 $j\ge1$）。负高零迫至多96次原八域有满 $(\mathbf Z/8)^2$ 等变商；原 $p$ 素类在 $j\ge v_2(p+1)$ 恰取非零二挠标签。高离散群模八恰 $(C_{2^{\min(t,3)}})^2$；共同六次域的二初部由旧 $\epsilon_p$ 精确判零/循环。所有类群均普通，真p有限线由原点与互反支付；不混成正Robert槽或三类条件的矛盾。
-
-- **R2021：第一超奇惯性层与固定81满阶正偶中央零**：[R2021](results/R2021-first-supersingular-layer-and-all-primitive-level-81-positive-central-zeros.md)：原 $v_pJ\in3\mathbf Z,v_p(J-1728)\in2\mathbf Z$ 的超奇点（含堆栈纤维）具有真好二扭，真实惯性阶恰 $p+1$，六层每个满阶原旋转都有非挠点。另在原模九与 $p$ 同商、$p1\bmod12$、$H_2=S_3,k\ne K$ 时，每个精确阶 $p+1$ 的角色都在固定非CM水平81两嵌入给真实Std点和中央正偶阶零。此条完全不需分母及模九余类限制。KM正则局部环给 $v(Y)=1/(p+1)$，第一形式群商与RM整幂等排挠；不使用完整形式log的线性项支配，不把满阶换成任意低阶。
-
-- **R2020：全部原曲线的六层CM扭与主系数一的高度二择**：[R2020](results/R2020-original-rational-level-six-cm-neighbors-and-uniform-height-alternative.md)：对任意原 $E,p>37$，有理扭 $Y^2=X^3-1728J^{2e}/(J-1728)^3$ 的真实原旋转支撑生成整个角色群；包括整 $J$。一个指定角色缺失即 $h(J)\le p(p-1)\log p+O(p\log p)$，有限位有 $\log\operatorname{den}J\le p(p-1)\log p$。全角色的实际MW分量均迫同一中央值零；$p1\bmod12$ 时分母扭为真 $E_{sB}$，整支只余固定 $E_{\pm1}$，但这些原角色全为负根号。固定六层下降、无挠、同一范数和稀疏微分均已付；没有假设存在一个缺失角色。
-
-- **R2019：类数一原同商的一次三p标记与两种Weil乘子**：[R2019](results/R2019-one-original-three-p-marking-and-both-weil-multiplier-classes.md)：$p\equiv1\bmod4,J\in\mathbf Q^3$、原 $K=K_3$ 且类数一时，充分大 $p$ 的同一个有理二扭 $F$ 满足 $F[3p]\simeq A_d[3p]$，$d=7,19,43,67,163$。三处好超奇模型给乘子在原二挠号域于三惰时为正、裂时为负；再扭 $K$ 可令 $p$ 乘子为平方而保持三处号。六次角色、有限坏处、全三标记与整Dieudonné配对都保持原同点；不假设分母是立方，不声称九标记相合或解决Frey–Mazur。
-
-- **R2018：固定八十一的原正号中央零与反向判别式界**：[R2018](results/R2018-fixed-level-81-positive-central-zeros-and-original-discriminant-height-alternative.md)：原非整 $J$、$p>37,p\equiv1\bmod12$、模九与模 $p$ 同商 $K$、$H_2=S_3,k\ne K$ 时，若 $p\not\equiv\pm1\bmod9$，每个阶除 $(p+1)/2$ 的非平凡原旋转均在固定非CM水平81的两个嵌入给实际点及正偶中央零；任意模九余类的真实支撑生成整个奇旋转群。一个指定角色缺失即 $\log\operatorname{den}J\le18p(p-1)\log p$，并给 $\log|\operatorname{disc}K|\le(12+\eta)p(p-1)\log p+C_\eta$。二尖首/次矩、BSV全部共轭消费者与固定有限域证书齐备，未假设存在非零中央值。
-
-- **R2017：一个次线性次数的普通类群层判原负零**：[R2017](results/R2017-one-sublinear-degree-ordinary-class-group-decides-the-original-central-value.md)：固定 $0<\varepsilon<1/16$，充分大原 $p$ 的高中央零恰在 $n=\lceil(15/16+\varepsilon)\log_7p\rceil$ 层有指定满阶普通类角色，该域次数严格小于 $12p^{15/16+\varepsilon}$。非零时完整高群长度恰 $v_7(A_p)+b$，$b$ 固定；Castella正根号主猜想与完整控制、两个原始Euler单位、固定周期比、交替配对和原亚凸界全部保留。这是有限零性判别，不断言全族判别结果或计算运行时间。
-
-- **R2016：全七层普通类群恢复原高Selmer**：[R2016](results/R2016-all-depth-ordinary-class-groups-and-the-entire-original-seven-adic-selmer-group.md)：在与原 $p$ 无关的固定七进方向取 $J_n=J_pR_{n-1}$，其次数 $12\cdot7^{n-1}$。指定原高角色的普通类群同态群 $C_n$ 精确等于完整离散Selmer的七处严格核 $[7^n]$；令 $k_n=\dim_{\mathbf F_7}7^{n-1}C_n$，则完整群相应维数恰为 $2\lceil k_n/2\rceil$，恢复原高秩和全部有限基本因子。原负中央零当且仅当每层都有指定满阶角色；非零时第一失败层恰 $1+\log_7\exp H$。尚未证明全族存在统一失败层。
-
-- **R2015：两真伴随的精确二下降及同时有限Sha**：[R2015](results/R2015-exact-two-descent-for-the-five-and-seven-companions-and-simultaneous-finite-sha.md)：原两低曲线的二Selmer维数分别为 $1+\eta_{5,p},1+\eta_{14,p}$，两符号来自固定正单位 $1-4\sqrt[3]5+2\sqrt[3]{25}$、$1+2\sqrt[3]{14}-\sqrt[3]{196}$。各自负号给实际解析秩零及全Sha有限。在每个11/23模24进程内，旧 $\epsilon_p=+$ 且两新号都负的相对密度准确1/8；若原负高中央零，两条不同曲线的有限Sha分别含 $(\mathbf Z/5)^2,(\mathbf Z/7)^2$。精确二处Kummer和三个S4域的交已付；没有声称两个Sha独立或必有一者消失。
-
-- **R2014：原负权四的精确七进伴随与十二次普通类群**：[R2014](results/R2014-exact-ell-seven-companion-and-degree-twelve-ordinary-class-group.md)：全 $p>37,p11\bmod12$ 的原高模七有限Selmer恰为 $B_p:y^2=x^3+4\cdot7^5p^3$ 的七Selmer。六次互反的符号是 $-7$；真普通形式盘深5选出 $\omega^2$ 有限线，区别于E49的另一线。原负零迫低维至少二与49整除。令 $J_p=\mathbf Q(s,Z,Y)$，$s^2=-3,Z^3=7(1+3s),Y^2=-p(3+2s)$；其普通类上 $\gamma:(Z,Y)\mapsto(\omega^2Z,-Y)$、$\gamma=3$ 字符维数 $b$ 精确给低维 $2\lceil b/2\rceil$，$b=0$ 等价低七单位并排负零。固定底域次数六；实际指定块仍未全族消去。
-
-- **R2013：原负权四的精确五进椭圆伴随与普通类块**：[R2013](results/R2013-exact-ell-five-companion-and-the-original-ordinary-class-group-block.md)：对每个 $p>37,p11\bmod12$，原高格的约化有限Selmer恰为 $E_{625}^{(-p)}$ 的完整五Selmer；五处深9的真有限线区别于另一同余实现 $E_{20}$ 的深21线。原负零迫低Selmer维至少二及实周期低中央数被25整除。真实点域 $D_p/\mathbf Q$ 次数24，在固定 $U=\mathbf Q(\sqrt[3]2,\sqrt5)$ 上循环四次；普通类群上指定 $a=2,H=1$ 块的维数 $b_p$ 精确给低Selmer维 $2\lceil b_p/2\rceil$，$b_p=0$ 等价低中央五单位并排原负零。坏素理想在真惯性块自动杀掉；尚未证明全族此块为零。
-
-- **R2012：同一低点的四次分子证书及条件幂稀疏**：[R2012](results/R2012-original-quartic-numerator-certificate-and-power-sparse-strict-failures.md)：在原秩一低曲线的真三同源像内，非平凡 $p$ 分量点若约分后 $x$ 正分子 $X\le p^4/4$，即原 $d_{\rm str}=0$。原负零且 $p11\bmod24,3\nmid h_D$ 另迫同一生成元 $72\mid b$ 与 $pc^2+16y^3=27x^6$。对实际有点 $X\le Cp^{4+\eta}$ 的严格失败，$P<p\le2P$ 数目为 $O_{\eta,C,\epsilon}(P^{\eta/2+\epsilon})$；固定CM曲线高度比较和全代数域最小高度已付。不假定这种小点存在，不把条件稀疏或低严格槽改当正Robert项。
-
-- **R2011：完整旋转阶的真迹矩及逐环类约束**：[R2011](results/R2011-original-integral-theta-moments-and-full-cartan-order-divisibility.md)：原好超奇异二扭、$H_2=S_3,k\ne K$ 的真二邻差上，全部原 $N\mid p+1,(N,6)=1$ 角色一起给首矩与平方矩被完整 $\ell^{v_\ell(N)}$ 整除。实际系数域交的共同子群模 $\ell$ 有 $h$ 个元素时，前 $h$ 次矩同样满幂整除；$N=\ell$ 且交域全为 $\mathbf Q$ 时逐类 $T_cw=0\bmod\ell$，在有原点的每个 $g$ 上更有 $T_c(g)=0$。Emerton、共同低迹特征零消失、Katz全部分量与有理点格搬运均付；要求真迹已整，尚未找到普遍违反整除的原系数。
-
-- **R2010：原完整非零中央谱的精确有限层检验**：[R2010](results/R2010-finite-level-exact-tests-for-the-entire-original-nonvanishing-Hecke-packet.md)：在原两条奇权一 spin 与真实 $p$ 型 $(0,1,2)$ 上，给至多 $2^{|D|}$ 项的共同测试表。每个坏处只用两个明确平移，$p$ 处保 $h_2(p^2z)$，完整迹到层 $p$ 的 Hecke 张成恰为全部 $L(g\otimes V,1)\ne0$ 谱。最终素水平整饱和由 Emerton 得整个 $I_{\ne0}$，含辅助层有 $\ell$ 因子的情形；不得只从坏层单尖推整性。层数仍依真实导子，尚未证明此理想在每个原节点有单位。
-
-- **R2009：全部原曲线的无分母支撑判别式幂界**：[R2009](results/R2009-effective-discriminant-power-bound-for-all-original-curves-with-nontrivial-cartan-class-group.md)：任意原 $p>37,E/\mathbf Q$，只须原 Cartan 商域 $h_K>1$，即有绝对有效 $p\ll|\operatorname{disc}K|^{(1393/2)\varphi(\gcd(12,p+1))}\le C|\operatorname{disc}K|^{2786}$。取一个小非主 split 素，在五序同纤另取不同素，两个同类素只用指数一主关系；潜乘在 $q<p/4$ 自动排除，真两个虚 Frobenius 域都不同于 $K$，合成仍不含 $K$。根单位提升后取非零实迹范数降幂。覆盖任意原分子、分母和类数大小；类数一未付，变化判别式仍无上界。
-
-- **R2008：全部原曲线的二十七级迹与支撑幂界**：[R2008](results/R2008-original-level-twenty-seven-traces-and-support-discriminant-power-bound.md)：任意原 $p>37,J$，令 $U$ 为正 $j$ 赋值不被三除的素数积，$V$ 为负赋值不被二十七除的素数积，则 $p^2\le C(6D_2UV)^A$；$p\equiv1\bmod4$ 可改用原 $d$。真实三像为 $S_4/D_8$，异商用四循环，同商用迹正交补；未给真非零迹的固定 $X_{\rm ns}^+(27)$ 余支由 Faltings 支付，采用作者八个全 CM 点的完整计算则余支全空且常数有效。$p\equiv1\bmod3$ 时 $U=1$，二十七幂分母给变化 $d$ 幂下界。全部支撑仍属原曲线且可变化，不当绝对界。
-
-- **R2007：原负权四的二十七次层及六次普通类数排除**：[R2007](results/R2007-original-negative-weight-four-twenty-seven-layer-and-sextic-class-number-exclusion.md)：$p\equiv11\bmod24$、$3\nmid h(D)$ 时原中央零迫第二真圆分层有指定 $t=-2$ 的满二十七商；$e_3\ne0$ 时两层完整普通 $S$-三群恰为 $(C_9,-2),(C_{27},-2)$，并进一步迫 $\mathrm{Cl}(\mathbf Q(\sqrt[3]2,\sqrt{-p}))_3=C_3$。故在这些前提下，六次普通类数被九整除即原负中央非零。$p\equiv23\bmod24,e_2=0$ 给另一实际分量的二十七商。保留原整三处零、二处五位消失、普通类与倒置类的差别；没有把自动镜像三类当最高位条件，原正 Robert 项仍待。
-
-- **原浅三次与低权严格参数的桥接审计**：[完整审计](notes/2026-12-06-scope-of-the-original-shallow-cubic-disjunction-and-its-two-distinct-sha-labels.md)保留R1912活跃非CM块及原格条件，其必要析取仍为 Robert 端点 $v_*(J_{p,1})\ge2$ 或权四扭 $L(f_-\chi_{-p},2)=0$。$J_{p,1}$ 不是 $j(E)$。R1963低权 $d$ 对应 $e_{\alpha^{-1}}\Sha(E_0)$，R1967正槽对应 $e_{\chi^{-a-1}}\Sha(E_4)$、另有 $e_\alpha\Sha(E_0)$；无已证桥将原正槽改成 $d>0$。低权非零门与原覆盖必须分别支付。
-
-- **已归档失败输入**：[固定108差分恒盲](notes/2026-12-06-ordinary-cm-half-derivatives-and-the-blind-holomorphic-difference.md)中54两包由相反27号与自扭杀对角，其余CM包被真实 $T_p$ 杀；不代表未差分迹为零。[跨CM模8路线](notes/2026-12-06-cross-cm-parity-and-the-lost-supersingular-branch.md)在边界恰丢原SS分支，有限Frobenius层筛不能修复；均不再重作潜在非零输入。
-
 
 
 ### 当前直接入口
