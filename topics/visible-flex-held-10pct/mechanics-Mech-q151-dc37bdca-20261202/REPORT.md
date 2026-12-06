@@ -657,7 +657,7 @@ K65/M9增广空间内，90°、.005 mm的局部幅反力极小仍为+7.53033 µN
 | [90° M11，.00218](results/source_receipts/a90_M11_and_a60_affine_connected_wells_saddles_and_barriers_4f20805d.json) | 6.81810／7.90849 | −.24172／+.31382 | 5.42879×10⁻¹¹ | .67074%，−.22832 | .67074%，−.22832 |
 | [60°固定弦，.00190899](results/source_receipts/a90_M11_and_a60_affine_connected_wells_saddles_and_barriers_4f20805d.json) | 6.03688／8.59432 | −.35022／+.88497 | 5.61166×10⁻¹⁰ | 10.3253%，−.60230 | 13.0579%，−.76170 |
 
-30°、45°、90°两根的定幅切面均正，局部减薄均使 $R$ 上升。60°表值属于固定原弦系数.1682177821的仿射支，其3736维定幅切面为正。放开原弦的虚功约−4.7×10⁻¹⁸ N·mm，其位移与相位插值误差同量级。在实中场与鞍点消去原自由方向后，弦曲率均低于分辨尺度，G3和G5的符号相反，完整允许空间的稳定性仍未定。[同场八约束消元](results/source_receipts/a60_filtered_chord_response_at_actual_middle_well_and_saddle_4f20805d.json) [弦的分辨范围与实截面](notes/section11_sources_4f20805d.md#三面应变与局部稳定性的原读数)
+30°、45°、90°两根的定幅切面均正，局部减薄均使 $R$ 上升。60°表值属于固定原弦系数.1682177821的仿射支，其3736维定幅切面为正。加入780个M11方向后，原井、鞍的G5新方向最大余力分别为2.530×10⁻⁵和2.037×10⁻⁵，均超2×10⁻⁵；M11能垒仍待两端重新驻定。[原井鞍的新增方向虚功](results/source_receipts/a60_M11_measured_virtual_work_at_the_two_affine_M9_roots_4f20805d.json)。放开原弦的虚功约−4.7×10⁻¹⁸ N·mm，其位移与相位插值误差同量级。在实中场与鞍点消去原自由方向后，弦曲率均低于分辨尺度，G3和G5的符号相反，完整允许空间的稳定性仍未定。[同场八约束消元](results/source_receipts/a60_filtered_chord_response_at_actual_middle_well_and_saddle_4f20805d.json) [弦的分辨范围与实截面](notes/section11_sources_4f20805d.md#三面应变与局部稳定性的原读数)
 
 ![冻结17个临界中心的原生与源积分空间序列](results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/free_fold_original_and_source_ring_resolution_4f20805d.png)
 
