@@ -53,9 +53,9 @@ To preserve the actual material comparison, first smooth \(F_\tau\) in its fixed
 
 The image Hausdorff error is at most \(\epsilon\), and the maximum movement of any particular material point from its old trajectory is at most \(\eta+(\eta+\epsilon)<2\epsilon\). Thus initial diameter can increase by at most \(2\epsilon\), the unmarked endpoint gap can decrease by at most \(2\epsilon\), and the material quotient gap can decrease by at most \(4\epsilon\). These estimates retain the original material comparison without replacing it by arbitrary endpoint correspondences.
 
-For the [directionally extended eccentric geometry](R940-a-larger-directional-lower-lid-keeps-the-initial-diameter-budget-and-increases-the-certified-unmarked-endpoint-distance.md), once the entire initial family has the required two-sided reach \(\rho=.4997\), taking the fixed scale \(\epsilon=10^{-6}\) gives
+For the [directionally extended eccentric geometry](R940-a-larger-directional-lower-lid-keeps-the-initial-diameter-budget-and-increases-the-certified-unmarked-endpoint-distance.md), the [completed four-domain and whole-body proof](results/R940-the-complete-raised-parallel-sphere-and-its-smooth-time-family-have-a-uniform-two-sided-tube-and-strict-marked-and-unmarked-motion.md) establishes the required two-sided reach \(\rho=.4997\). Thus taking the fixed scale \(\epsilon=10^{-6}\) gives
 \[
  \operatorname{reach}\ge.499697,\quad D_0<4.996302,\quad
  \delta_{\rm mat}>1.4990975335,\quad \delta_E>.034153.
 \]
-In particular \(\rho_{\rm new}>.1D_0\) and \(\delta_{\rm mat}>.3D_0\) for this new smooth family. This implication depends on the whole-time reach premise; smooth-face curvature alone does not establish it. It makes no claim that smoothing induces the same metric at different phases.
+In particular \(\rho_{\rm new}>.1D_0\) and \(\delta_{\rm mat}>.3D_0\) for this new smooth family. The radius here uses the completed nonlocal whole-time tests on the raised core in addition to its smooth-face curvature. It makes no claim that smoothing induces the same metric at different phases.
