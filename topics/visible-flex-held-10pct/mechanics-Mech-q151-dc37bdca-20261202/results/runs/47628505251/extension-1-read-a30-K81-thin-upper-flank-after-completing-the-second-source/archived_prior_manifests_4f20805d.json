@@ -1,0 +1,8 @@
+{
+  "source_commit": "b206c3e111154d6918a2cf3b39a923db92126b28",
+  "retained_current_manifest": "results/runs/47628505251/extension-1-read-a30-K81-thin-upper-flank-after-completing-the-second-source/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199919295,
+  "registry_sha256": "44fac5738d52ad044fd8e8a6a9cf50dd8e75474d64a78fd7d806640fd5a89f11"
+}
