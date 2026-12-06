@@ -1,0 +1,8 @@
+{
+  "source_commit": "4091cec6fac70bb299d3f67ef175f33a06ef42f2",
+  "retained_current_manifest": "results/runs/47698475120/extension-1-read-a30-K81-M13-actual-fold-after-continuing-its-G5-material-source/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 4054,
+  "tracked_directory_before_bytes": 199876878,
+  "registry_sha256": "38f6f416a612c86e2c3457beab6f919d15c918ba03f4ebe61f98d815b46359e2"
+}

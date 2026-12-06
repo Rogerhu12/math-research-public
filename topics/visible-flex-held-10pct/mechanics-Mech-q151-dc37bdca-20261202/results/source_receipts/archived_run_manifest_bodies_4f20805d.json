@@ -8805,6 +8805,14 @@
       "producer_script": "read_amplitude_critical_fields_and_source_comparisons_from_three_completed_296_archives_4f20805d.py"
     },
     {
+      "path": "results/runs/47698475120/extension-1-publish-original-numerical-documents-of-three-completed-298-readers/run.json",
+      "bytes": 4054,
+      "sha256": "65803a890fda161b8935e68bb4c1c10267741f60c42ecd8dbb09a11ceca9cf49",
+      "git_blob": "c9d8c0a28fa53d05f3675aa3e29dbf2a301cb8dc",
+      "source_commit": "4091cec6fac70bb299d3f67ef175f33a06ef42f2",
+      "producer_script": "publish_original_small_numerical_documents_from_completed_298_readers_4f20805d.py"
+    },
+    {
       "path": "results/runs/47698475120/extension-1-read-H060-fixed-sync-actual-125-and-prior-torque-window/run.json",
       "bytes": 2050,
       "sha256": "5ea020dfb33acf14dc30c47da465e5a43665ae95e4946b2b3ae07eaeebc16588",
