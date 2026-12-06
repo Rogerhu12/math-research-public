@@ -1,0 +1,45 @@
+{
+  "helper": {
+    "api": "async function api(path){const x=await tools.mcp__codex_apps__github_fetch({url:'https://api.github.com/repos/'+load('repo')+'/'+path});if(x.isError)throw Error(JSON.stringify(x.content).slice(-430));return JSON.parse(x.structuredContent.content)}",
+    "get": "async function get(path,ref,n){let s=load(ref+':'+path);if(!s){const x=await tools.mcp__codex_apps__github_fetch_file({repository_full_name:load('repo'),path:load('P')+path,ref});if(x.isError||!x.structuredContent?.content)throw Error(JSON.stringify(x.content).slice(-450));s=x.structuredContent.content;}if(n&&unescape(encodeURIComponent(s)).length!==n)throw Error(path+' size '+s.length);store(path,s);store(ref+':'+path,s);return s}",
+    "sha": "function sha(s){const b=unescape(encodeURIComponent(s)).split('').map(c=>c.charCodeAt(0));const size=b.length, primes=[];for(let n=2;primes.length<64;n++){if(primes.every(p=>n%p))primes.push(n)}let h=primes.slice(0,8).map(x=>(Math.sqrt(x)%1*4294967296)|0),k=primes.map(x=>(Math.cbrt(x)%1*4294967296)|0);b.push(128);while(b.length%64!==56)b.push(0);for(let i=7;i>=0;i--)b.push(Math.floor(8*size/(256**i))&255);const r=(x,n)=>(x>>>n)|(x<<(32-n));for(let j=0;j<b.length;j+=64){let w=[];for(let t=0;t<16;t++)w[t]=b.slice(j+4*t,j+4*t+4).reduce((a,v)=>(a<<8)|v,0);for(let t=16;t<64;t++){let u=w[t-15],v=w[t-2];w[t]=(w[t-16]+(r(u,7)^r(u,18)^(u>>>3))+w[t-7]+(r(v,17)^r(v,19)^(v>>>10)))|0}let [a,b0,c,d,e,f,g,h0]=h;for(let i=0;i<64;i++){let p=(h0+(r(e,6)^r(e,11)^r(e,25))+((e&f)^((~e)&g))+k[i]+w[i])|0;let q=((r(a,2)^r(a,13)^r(a,22))+((a&b0)^(b0&c)^(a&c)))|0;h0=g;g=f;f=e;e=(d+p)|0;d=c;c=b0;b0=a;a=(p+q)|0}h=h.map((v,i)=>(v+[a,b0,c,d,e,f,g,h0][i])|0)}return h.map(v=>(v>>>0).toString(16).padStart(8,'0')).join('')}",
+    "makeCP": "async function make(paths,slug,msg,parent){const repo=load('repo'),sha=eval('('+load('sha')+')'),api=eval('('+load('api')+')');const call=async(n,v)=>{const r=await tools['mcp__codex_apps__github_'+n]({repository_full_name:repo,...v});if(r.isError)throw Error(n+' '+JSON.stringify(r.content).slice(-430));return r.structuredContent};let os=[];for(let i=0;i<paths.length;i+=3){const found=await Promise.allSettled(paths.slice(i,i+3).map(path=>call('create_blob',{content:load(path),encoding:'utf-8'})));for(let j=0;j<found.length;j++){let y=found[j];if(y.status!=='fulfilled') throw y.reason;os.push({path:load('P')+paths[i+j],mode:'100644',type:'blob',sha:y.value.sha})}}const base=await api('git/commits/'+parent),t=await call('create_tree',{base_tree_sha:base.tree.sha,tree_elements:os}),c=await call('create_commit',{tree_sha:t.sha,parent_sha:parent,message:msg}),b='checkpoint/mech-q151-4f20805d-'+slug;await call('create_branch',{branch_name:b,sha:c.sha});return [c.sha,b,paths.map(p=>[p,unescape(encodeURIComponent(load(p))).length,sha(load(p))])]}",
+    "P": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/",
+    "repo": "Rogerhu12/math-research-public"
+  },
+  "latest_main": "16af5ea4c3f9c78c086da55f15ec5052901f2c2d",
+  "queued": {
+    "a30_K81_M13_true_endpoint_added_work": {
+      "entry": "e267d831e7070cbdf616479115253b54db2b7c6f",
+      "registration": "4c53e9b8c0e37adb3c24941e0e6fbfa476a0d336",
+      "angles": [
+        30
+      ],
+      "h_mm": 0.00365
+    },
+    "H010_fixed0_i8_intermediate": {
+      "entry_and_registration": "6d1b2de99b07194a6993c3cd6a633890cd6e48ce",
+      "take_fields": [
+        8
+      ],
+      "outer_3045_archive": 15987667354
+    }
+  },
+  "waiting": {
+    "a30_K81_M13_true_roots": "d40c96ed04509627a6cdcbcc3fa1afcadddfb7af",
+    "H010_free30_4035_read_entry": "7ca5304544fc202f5551233525c06a2721148a00",
+    "H010_free30_4035_resume_entry": "4ac9cc672af8c27311cf24664cfbbfb090641b3b"
+  },
+  "complete": {
+    "a30_M11_true_barrier": "5490212f64bd70a8ee5b5b610d959c898dc26f7b",
+    "well_and_saddle_first_published": [
+      "results/runs/47648650616/extension-1-read-K81-M11-saddle-completed-source-progress-and-original-stop",
+      "c4d5558cdadd9dbb8c1c2873cb946b008ecf2ec7"
+    ],
+    "H010_low4035_first_published": [
+      "results/runs/47630955029/extension-1-H010-low30-4035-actual-source-with-signed-physical-midpoint-border",
+      "8a47a6f5305af1abd3bc901d37dc6a6dba25f9b4"
+    ]
+  },
+  "scope": "M13 true root registration waits for independently verified K81/M13 natural frame and measured endpoint work. 4035 continuation waits for actual compact source receipt. Root handles new run status and all main updates."
+}
