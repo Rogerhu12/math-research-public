@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-fixed-free-269-actual-path-after-100-trial",
+  "script": "read_H040_fixed_free_actual_269_grip_after_original_100_degree_candidate_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_fixed_free_actual_269_grip_after_original_100_degree_candidate_4f20805d.json",
+    "--plan-sha256",
+    "ffc84d41c18006c68a8eea2a0fb5b1ab3b830cc1076b5937c06a9eb9cbd649c4",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

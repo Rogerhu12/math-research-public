@@ -1,0 +1,48 @@
+{
+  "source_commit": "446141b7d4e48e8c0490759f169bfd91c89cc766",
+  "published_loads": [
+    "results/source_receipts/sixteen_grip_load_bounds_with_actual_570_controls_4f20805d.json",
+    "f75bdb61ef50d10d29ec508791cd7b8c6c7865919acb9d0584ab0d74792b679f"
+  ],
+  "operators": {
+    "scripts/read_compact_H080_and_H060_completed_path_receipts_from_256_4f20805d.py": "c090418b785dfe9e538a229ff9e56c7f9e39d5c2fc6410c3026cb0aa3b60d1e1",
+    "scripts/read_H080_actual_held_path_short_archive_and_H060_high_order_continuation_4f20805d.py": "c419e717768d93e058b484346840069802e7c0fdc4ff84f221764bec561cab65",
+    "scripts/read_H080_soft_sync_actual_246_outgoing_and_returning_held_states_4f20805d.py": "45461606c0dfa513cb0382113f353f5239daf6f2fe760997557d1ca8109f926b",
+    "scripts/read_ten_actual_grip_prefixes_from_registered_fields_4f20805d.py": "e479e91f2e5114715c1bf8cfbadab2f895ab155d1a66580679cefef65ea59ef9",
+    "scripts/read_H020_H060_H080_registered_grip_paths_from_244_actual_archives_4f20805d.py": "f7403a92089da6b4aa22d68763dbb8368ba086f5acffbe76171c48e8324071de",
+    "scripts/contact_H040_fixed_free_H080_soft_sync_from_both_actual_232_sources_4f20805d.py": "29d2c663aac84880089b598d26b88f4c1d2bd697cdda09578d37347fef13b18a",
+    "scripts/contact_H040_fixed_free_unfinished_actual_100_from_measured_95_4f20805d.py": "17f1a71057b1dd430feaff3984818b9b8d348281b6fbc9d645e2b2bc2c7db179"
+  },
+  "cases": [
+    {
+      "key": "H040_fixed_free",
+      "job": "contact-H040-fixed-free-from-actual-95-and-unfinished-100",
+      "producer": [
+        "scripts/contact_H040_fixed_free_unfinished_actual_100_from_measured_95_4f20805d.py",
+        "17f1a71057b1dd430feaff3984818b9b8d348281b6fbc9d645e2b2bc2c7db179"
+      ],
+      "producer_request": [
+        "parameters/contact_H040_fixed_free_unfinished_actual_100_from_measured_95_4f20805d.json",
+        "f226df9f134329bd921d2e753f7cb83fb4b9f92bb09f1fe8a606ee3efba11fdc"
+      ],
+      "registration": [
+        "parameters/contact_H040_fixed_free_own_first_return_4f20805d.json",
+        "2f2e39e52e968c85ba9a0b894c9959c499f57bbf50ebabdfa41022c9c35be2c0"
+      ],
+      "producer_job": [
+        "parameters/contact_H040_fixed_free_unfinished_actual_100_from_measured_95_4f20805d_job.json",
+        "4d2185bced2de78cdef1b83df683d02dce4b809d0a1893c46b46e727b7b8e54c"
+      ],
+      "archive": {
+        "archive_id": 15996081511,
+        "archive_name": "q151-extension-47642926247-1-contact-H040-fixed-free-from-actual-95-and-unfinished-100",
+        "archive_bytes": 3834919,
+        "archive_sha256": "c3bb6a3588f8490562910f16f4e666d7d94a027d4a19fd34bf8c6ef91a1efed9",
+        "run_id": 47642926247,
+        "job_id": 146061223313,
+        "source_commit": "446141b7d4e48e8c0490759f169bfd91c89cc766"
+      },
+      "last_published_endpoint": "path_objects/5733510af1fead9c1d047a68af111f584ec6f4ddcaecdf34a7f46b9be1100dc7.npz"
+    }
+  ]
+}
