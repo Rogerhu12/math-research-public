@@ -40,7 +40,7 @@ function chartJets(data){
 function cliGate(z,l,r,rev,need2){const w=sub(r,l);if(z[1]<=l[0])return rev?[one,zero,zero]:[zero,zero,zero];if(z[0]>=r[1])return rev?[zero,zero,zero]:[one,zero,zero];let x=div(sub(z,l),w),[v,d]=stepBox(x,w),dd=zero;
  if(need2){const y=sub(one,x),h=add(div(one,sq(x)),div(one,sq(y))),hp=mul(two,sub(div(one,mul(y,sq(y))),div(one,mul(x,sq(x)))));dd=add(div(mul(mul(d,sub(one,mul(two,v))),h),w),div(mul(mul(v,sub(one,v)),hp),sq(w)));}
  return rev?[sub(one,v),neg(d),neg(dd)]:[v,d,dd];}
-export function radialPositiveCapBounds(controls,times,radii,data,etaValue){
+export function radialPositiveCapBounds(controls,times,radii,data,etaValue,signedMetric=null){
  const pairResults=[[],[]],base=chartJets(data),L=chartJets(data.amplitude.minus),H=chartJets(data.amplitude.plus),zg=['.015625','.0625','2','2.125'].map(I),mag=I(16384),etaValueAs=hex(floatHex(etaValue));
  function column(z,order){if(z[1]<=zg[0][0]||z[0]>=zg[3][1])return zero;const l=L.jet(z,order===2),h=H.jet(z,order===2),d=h.map((v,i)=>sub(v,l[i])),u=cliGate(z,zg[0],zg[1],false,order===2),v=cliGate(z,zg[2],zg[3],true,order===2),g=mul(u[0],v[0]),gp=add(mul(u[1],v[0]),mul(u[0],v[1]));
  if(order===1)return mul(mag,add(mul(g,d[1]),mul(gp,d[0])));const gpp=add(add(mul(u[2],v[0]),mul(two,mul(u[1],v[1]))),mul(u[0],v[2]));return mul(mag,add(add(mul(g,d[2]),mul(two,mul(gp,d[1]))),mul(gpp,d[0])));}
@@ -72,7 +72,9 @@ export function radialPositiveCapBounds(controls,times,radii,data,etaValue){
   const t0=as(times[i]),t1=as(times[i+1]),h=sub(t1,t0),t=[t0[0],t1[1]],z=sub(t,south);
   if(z[0]>lowerTail&&z[1]<upperTail)return;
   const side=z[0]<=lowerTail?0:1,sg=side?-1n:1n,lo=times[i]-4.63176731631274-1e-12,hi=times[i+1]-4.63176731631272+1e-12,
-   ww=radii(lo,hi),uu=radii.u(lo,hi),w=mul([as(ww[0])[0],as(ww[1])[1]],wInfl),w2=sq(w),dU=hi<.015625||lo>2.125?0n:eU,u=[as(uu[0])[0]-dU,as(uu[1])[1]+dU],K=actualK(z,w2),
+   metric=signedMetric?.atMaterial(t0,t1),ww=metric?null:radii(lo,hi),uu=metric?null:radii.u(lo,hi),
+   w=metric?metric.w:mul([as(ww[0])[0],as(ww[1])[1]],wInfl),w2=sq(w),dU=hi<.015625||lo>2.125?0n:eU,
+   u=metric?metric.u:[as(uu[0])[0]-dU,as(uu[1])[1]+dU],K=metric?div(metric.k,w2):actualK(z,w2),
    aw=angles(vals),pp=angles(vel.map(q=>div(q,w))),pa=angles(da(vals).map(q=>div(q,w)),true),
    ctt=plus(dda(vals),vel.map(q=>mul(u,q))).map(q=>div(q,w2)),css=acc.map((q,j)=>div(sub(q,mul(u,vel[j])),w2)),cst=da(vel.map((p,j)=>sub(p,mul(u,vals[j])))).map(q=>div(q,w2));ctt[0]=sub(ctt[0],one);css[0]=sub(css[0],one);
   const tt=angles(ctt),ss=angles(css),st=angles(cst,true),samples=[];
@@ -111,6 +113,7 @@ export function radialPositiveCapBounds(controls,times,radii,data,etaValue){
   return {panels:rows.length,subdivisions,firstPanel:first.i,lastPanel:last.i,initialZUpper:show([zInitial,zInitial])[1],maxZUpper:show([highZ,highZ])[1],minPositiveF:show(ex([-integral,-integral]))[0],integralUpper:show([integral,integral])[1],minRiccatiMargin:show([minSlack,minSlack])[0],observedIntervals:Object.fromEntries(Object.entries(bounds[side]).map(([k,v])=>[k,show(v)])),sample};
  }
  const conclusions=pairResults.map((rows,side)=>{
+  rows.sort((a,b)=>a.i-b.i);
   if(polarDet[side]===null||polarDet[side]<=0n)throw Error('unfixed type at a polar cutoff');
   const upTa=south[1]+lowerTail,lowTb=south[0]+upperTail,trim=I('.24')[0],
    outer=rows.filter(r=>side?as(times[r.i+1])[1]>lowTb+trim:as(times[r.i])[0]<upTa-trim);
