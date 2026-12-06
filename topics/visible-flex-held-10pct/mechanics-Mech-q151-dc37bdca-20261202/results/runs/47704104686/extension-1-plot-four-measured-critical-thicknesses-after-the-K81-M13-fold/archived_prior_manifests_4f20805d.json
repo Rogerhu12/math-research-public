@@ -1,0 +1,8 @@
+{
+  "source_commit": "9d54b388a0ffdb7f79ab4d495e0b249c1756a453",
+  "retained_current_manifest": "results/runs/47704104686/extension-1-plot-four-measured-critical-thicknesses-after-the-K81-M13-fold/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2245,
+  "tracked_directory_before_bytes": 199979684,
+  "registry_sha256": "2acb49ffd6e41ae578ba00101f7598bbb40af497a7ccb264aa14e651f310c83b"
+}

@@ -8861,6 +8861,14 @@
       "producer_script": "read_a30_K81_M13_actual_local_fold_after_its_115th_G5_source_block_4f20805d.py"
     },
     {
+      "path": "results/runs/47704104686/extension-1-contact-H040-fixed-free75-1824-independent-original-G3-and-angular-sources/run.json",
+      "bytes": 2245,
+      "sha256": "0d76a613968d69056fe1fe51e49ebb397f51e475a860448e917acada23f3e6f5",
+      "git_blob": "fe7bf2813313b969a6bc6c5bf91e37438b6091b2",
+      "source_commit": "9d54b388a0ffdb7f79ab4d495e0b249c1756a453",
+      "producer_script": "contact_H040_fixed_free75_same_1824_field_on_both_original_independent_sources_4f20805d.py"
+    },
+    {
       "path": "results/runs/47704104686/extension-1-publish-measured-H060-full90-material-response-and-source-comparison/run.json",
       "bytes": 2087,
       "sha256": "be7c26318fd0e842e7ff11d9e292b819c420b58cd05aa1011989d0ab67603dd1",
