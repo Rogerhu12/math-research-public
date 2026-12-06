@@ -1,0 +1,25 @@
+{
+  "plan_path": "parameters/contact_H040_fixed_free75_same_1824_field_on_both_original_independent_sources_4f20805d.json",
+  "original_plan": [
+    "parameters/contact_H040_fixed_free75_curvature_at_measured_inner_tensile_maximum_4f20805d.json",
+    "59a971cd9c008ae3fd77451f69127cf1f302e3f2b452800e2d844da60d99fd8d"
+  ],
+  "manifest": [
+    "results/runs/47695599067/extension-1-contact-H040-fixed-free75-three-directions-at-real-inner-tensile-peak/run.json",
+    "5817f4f2eebfc731a01f54bd48117b5d56c88486b497cff11b297bbe9dc9bbde"
+  ],
+  "parent_source_axes": [
+    "results/runs/47453163981/extension-1-contact-H040-fixed-free-out75-M12-1821-current-tangent-from-actual-G5/output/field/terminal.json",
+    "6146c58b5df29e49a25e45463881fbe00255de47b2ee791f6bcaba9ec1a12478"
+  ],
+  "archive": {
+    "archive_id": 16008647852,
+    "archive_bytes": 188890,
+    "archive_sha256": "b2399d2f7c85fae7b4526d92fb98b3a6d49e056594066afa52ea907aa577e78c",
+    "archive_name": "q151-extension-47695599067-1-contact-H040-fixed-free75-three-directions-at-real-inner-tensile-peak",
+    "source_commit": "46d11aa96df7ae473eb0017d47298b978f3469cb",
+    "run_id": 47695599067,
+    "job_id": 146227767834
+  },
+  "endpoint_sha256": "e805b1a177f1a901e2175b0925ceb62745d5f809efddb852cea7843975b39e31"
+}
