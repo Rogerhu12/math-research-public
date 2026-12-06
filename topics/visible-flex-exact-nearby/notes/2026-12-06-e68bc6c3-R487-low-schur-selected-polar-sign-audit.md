@@ -7,3 +7,16 @@ The pole response function returns the raw normal derivative and its Jacobian in
 The repaired selector explicitly constructs the two full raw flux blocks with their outward signs. Before sparse factorization it checks that each nonconstant diagonal entry, divided by $3j/2$ for the physical cosine mass, is within $.002$ of the outward physical principal price $.225620999$ or $.143429934$. The signed amplitudes and mixed terms use the same orientation. The previously directed finite-angular meridional comparison directly installed **positive** cap principal forms at both ends with their respective full operator error bounds. It did not use this Python selector. Its third-singular bounds are therefore unaffected by the numerical design error recorded here. The closed inverse and the first two directions still require a directed check. Both native pulls in the initial design confirmed unchanged rule blobs at commits 963ce3384d73ab8490eae32aa0389ce1412839e6 and 2fc137ac75362b689f2fb8c71e48351b68311100.
 
 [Physical polar-port implementation](2026-12-06-e68bc6c3-amplitude-full-threefold-scalar-polar-boundary.mjs) · [Actual directed two-cap comparison](2026-12-06-e68bc6c3-R487-low-schur-material-arrow-inertia.mjs) · [Selected-direction source with both principal checks](2026-12-06-e68bc6c3-R487-low-schur-select-directions.py)
+
+## Sign-checked selection at both true material mouths
+
+The corrected run passed all southern and northern nonconstant principal checks at $m=3$ and $m=7$. The actual counts of nonconstant diagonal entries checked were $2m$ at each truncation. On the nominal, physically sampled meridional Galerkin matrix the first four candidate singular values are
+     
+| Last physical index | First | Second | Third | Fourth |
+|---:|---:|---:|---:|---:|
+| $3$ | $.000426481091$ | $.002684648048$ | $.013946757417$ | $.017001448481$ |
+| $7$ | $.000710757332$ | $.001449766121$ | $.011725096376$ | $.013209550167$ |
+
+The preceding false northern modes disappear. Both sampled third values now exceed the actual proven lower bounds. The first two sampled values are still selection data. At $m=7$, the smallest right trial has weighted squared mass over $.8555$ in physical indices $5,6,7$ and over $.9702$ between material times $4.65$ and $6.60$. The second has normalized amplitude coordinate $-.7309$ and squared field mass $.4176$ at angular index zero. Its left partner has $.6470$ at index one. These are not two copies of a uniform polar or axial direction. The field energies are those of the mass-Cholesky weights and the last two coordinates have Euclidean weight, with amplitude column $1/16$. Absolute-vector signs have no invariant meaning. The candidate singular vector equations on the sampled matrix have dual defects below $3.3\,10^{-12}$. The actual directed residual of each trial and the full frequency feedback are separate.
+
+[Corrected run input, candidates, source hashes and native pulls](2026-12-06-e68bc6c3-R487-low-schur-selected-physical-directions-receipt.json)
