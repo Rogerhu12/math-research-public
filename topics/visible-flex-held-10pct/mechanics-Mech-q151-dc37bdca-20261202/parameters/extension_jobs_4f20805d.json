@@ -1,6 +1,6 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "238: continue the actual H060 held history and H020 independent source, solve the same connected a60 M11 pair, resume the saved H060 common-zero iterate with reusable material samples, retrieve original fine-phase PNGs without recomputation, and refresh both repository rules. Reuse accepted states and all verified source arrays.",
+  "purpose": "239: refresh both repository rules in an independent workflow run whose completed rules job can be re-run on its own.",
   "jobs": [
     {
       "name": "rules-refresh",
@@ -10,116 +10,6 @@
         "{grid}/rules-checkout",
         "--out",
         "{out}/rules.json"
-      ]
-    },
-    {
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H060_first_phase_and_chronology_4f20805d.json",
-        "--plan-sha256",
-        "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--release-action",
-        "register",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H060_4131_continue_from_signed_latest_measured_history_4f20805d.json",
-        "--resume-sha256",
-        "1fd8ee50b1d1ed90928ae0bd13e603efc6172e403feee971465c95fb2d76f75a"
-      ],
-      "name": "contact-H060-fixed-free-from-last-actual-4131-state-through-first-return",
-      "script": "contact_H060_4131_continue_from_signed_latest_measured_history_4f20805d.py"
-    },
-    {
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H020_K36_membrane_window_measured_source2048_4f20805d.json",
-        "--plan-sha256",
-        "8838cf8c1fa9b0cb4151c03653e07607ea3f1c5ecc7660040d627df84ebc8375",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4",
-        "--resume",
-        "{task}/parameters/contact_H020_soft_free_1931_actual2048_independent4096_partial_4f20805d.json",
-        "--resume-sha256",
-        "c264757df6e9e0bd1e88554d94e07a147d3102211bd2dbbe52b35ee1c32aa72d"
-      ],
-      "name": "contact-H020-soft-free-295-1931-finish-independent4096-from-terminal-arrays",
-      "script": "contact_H020_1931_independent4096_from_signed_terminal_arrays_4f20805d.py"
-    },
-    {
-      "name": "a60-M11-connected-affine-well-and-saddle-from-original-middle-and-endpoint-work",
-      "script": "fold_a60_M11_actual_connected_pair_at_the_measured_wall_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_a60_M11_actual_connected_pair_at_the_measured_wall_4f20805d.json",
-        "--request-sha",
-        "65722e5572e8d71f98213e4c2d9bf10a35bc4bdf1fc148157a963ab7f4147d33",
-        "--minutes",
-        "265"
-      ]
-    },
-    {
-      "name": "read-five-complete-fine-phase-original-plot-members",
-      "script": "read_five_complete_fine_phase_original_plot_members_4f20805d.py",
-      "args": [
-        "--registration",
-        "parameters/read_five_complete_fine_phase_original_plot_members_4f20805d.json",
-        "--sha256",
-        "9d2e7bae0dfbe9d4e18f3696324d21be41ef956d542c459d74101d6e3bddbafa",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "H060-common-zero-joined-field-from-iteration-two-and-saved-real-inverse",
-      "script": "amplitude_H060_zero_from_its_saved_joint_iterate_with_mapped_samples_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/H060_common_zero_field_fixed_CS_joint_24_material_directions_4f20805d.json",
-        "--plan-sha",
-        "0771b673d4d82871a5b752da52efc5a13fd0074619dd6f20d1467226711c2a1b",
-        "--minutes",
-        "268",
-        "--max-steps",
-        "80",
-        "--resume",
-        "47574088671/1/H060-common-zero-joined-material-field-five-rotated-actual-controls/15966501415/364a1b058fc071e36aa35843631dc01a70255306d8fa63e81ef3413cee11a8a2"
       ]
     }
   ]
