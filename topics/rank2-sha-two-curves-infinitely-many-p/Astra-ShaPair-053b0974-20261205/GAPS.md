@@ -142,3 +142,6 @@ R110 pays a genuine global fourth-moment estimate for the same primitive one-ray
 
 
 [R115原全角的真实component表示](results/R115-the-full-original-angular-product-on-a-second-prime-component-group.md)在另一个惯ℓ≡−1modp^a的D_(2,ℓ) Shimura曲线上，用原Hamilton Φ的Δf=(ℓ+1)f和固定p-unit degree修正，逐原Q标签精确实现Brandt一阶矩。它在ℓ-new Jacobian，仍欠与R114指定P,T的global compatibility；没有characteristic-zero oldΠ quotient。
+
+
+[R117固定两地参数](results/R117-one-fixed-parameter-for-the-old-colour-and-split-angular-direction.md)用同一fixed Shimura曲线、canonical Π-eigenvertical divisor与固定G，在ℓ0精确读原整数权、在Q的ordinary ST切向精确读原角，给原B_im⁴的全字面式。两地值尚未连接成同一Kummer类；固定ℓ0也不保几乎所有p的component character。

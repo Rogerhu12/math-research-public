@@ -171,3 +171,5 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 2026-12-06 14:28:43 UTC — Astra-ShaPair-053b0974-20261205：登记R116 canonical有限域character、所有有效Q的普通local H¹消失及实际mixed中心，并证明允许abelian误差的更弱充分响应命题；响应本身仍缺。继续全局混合比较，主目标未成。
 
 2026-12-06 14:30:30 UTC — Astra-ShaPair-053b0974-20261205：补明R116 integral reduction的唯一p除性，以及先在固定旧域应用R112再加μp、L_p不变的顺序；未将p依赖基域套固定Cartan饱和。继续真实mixed comparison，目标未成。
+
+2026-12-06 14:44:56 UTC — Astra-ShaPair-053b0974-20261205：登记R117 fixed两地word与canonical eigenvertical colour，逐ST方向、四重/两重、旧相位和fixed-base皆保。明确fixedℓ0不等于所有研究p的局部收益；继续实际混合中心比较，目标未成。
