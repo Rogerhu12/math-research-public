@@ -1,0 +1,45 @@
+{
+  "archive": {
+    "archive_id": 15995762103,
+    "archive_name": "q151-extension-47651965168-1-H080-soft-free270-original-3017-trial-directions-and-saved-material-tiles",
+    "archive_bytes": 769689,
+    "archive_sha256": "788e7accc4fa9ae13e513b92dd23d37c5c12bdc32949d78068530c1174d19dbd",
+    "run_id": 47651965168,
+    "job_id": 146089868796,
+    "source_commit": "603c9f3ff4bf1eac5f236bd6e88425f391f771ba"
+  },
+  "producer": "contact_H080_soft_free270_two_measured_membrane_windows_4f20805d.py",
+  "producer_sha256": "df097e8a6264d5dba89fbdab14dbe063990cbb4860428dd19d5e0fe39d663bef",
+  "inputs": {
+    "manifest": {
+      "path": "results/runs/47651965168/extension-1-H080-soft-free270-original-3017-trial-directions-and-saved-material-tiles/run.json",
+      "publication": "5ee500843dd44e41d791e8eea31510af538dad41",
+      "bytes": 9844,
+      "sha256": "b5cfe2d000a84899c5be011cdb1a5f046edfc5710b8c464ff12e492233a6ee46"
+    },
+    "measurement": {
+      "path": "results/runs/47651965168/extension-1-H080-soft-free270-original-3017-trial-directions-and-saved-material-tiles/output/measured_free270_six_membrane_directions.json",
+      "publication": "5ee500843dd44e41d791e8eea31510af538dad41",
+      "bytes": 27676,
+      "sha256": "35ef3e7f8215c0a12f794027b8fdc706d02f5d4de4aaa71c95522043bc2250ea"
+    },
+    "terminal": {
+      "path": "results/runs/47651965168/extension-1-H080-soft-free270-original-3017-trial-directions-and-saved-material-tiles/output/peak_field/terminal.json",
+      "publication": "5ee500843dd44e41d791e8eea31510af538dad41",
+      "bytes": 13786,
+      "sha256": "223d6928fde651d25d6061fbe2038187035afe685b065f92fc864b6ffe60f93b"
+    },
+    "progress": {
+      "path": "results/runs/47651965168/extension-1-H080-soft-free270-original-3017-trial-directions-and-saved-material-tiles/output/peak_field/progress.json",
+      "publication": "5ee500843dd44e41d791e8eea31510af538dad41",
+      "bytes": 9068,
+      "sha256": "dbab75fe078f77d969687c151f92bb9d747f4adf184908a7931d5910746d745c"
+    },
+    "prior": {
+      "path": "results/contact_H080_soft_free_out270_completed_8192_source_and_membrane_space_comparison_4f20805d.json",
+      "publication": "bd339e5c9ae396d22fd99ff4c0104aba33a64a97",
+      "bytes": 26629,
+      "sha256": "1fed3be156abba8f7051362b11c93857e78c98fcbaf74d7688f1f1acee7336e8"
+    }
+  }
+}
