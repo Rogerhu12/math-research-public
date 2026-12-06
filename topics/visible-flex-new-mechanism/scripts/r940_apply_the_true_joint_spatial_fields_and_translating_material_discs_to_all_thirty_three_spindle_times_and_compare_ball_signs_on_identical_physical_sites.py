@@ -94,6 +94,41 @@ def valid_geometry(worlds,refs,hard,fs,co):
                          original_areas=a.tolist(),new_areas=z.tolist())
 
 
+def positional_check(movie,proof,times,out,layout,r=.354):
+    from math import isqrt
+    # Directed evaluation of the chord inequality on the binary coordinate table only.
+    # A separate enclosure of the true spatial positions is necessary to transfer a positive result.
+    def root(v,upper):
+        n=1<<88;k=isqrt((v.numerator*n*n)//v.denominator)
+        return Q(k+(int(k*k*v.denominator<v.numerator*n*n) if upper else 0),n)
+    def ratio(p,n,eta):
+        lo=max(Q(),root(p,False)-2*eta);hi=root(n,True)+2*eta;r0=Q(177,500)
+        if not 0<hi<2*r0:return Q(-1)
+        a=lo*lo*(1-hi*hi/(4*r0*r0))/(hi*hi);return (a-1)/(a+1)
+    data=[];trials=[]
+    for w in proof['witnesses'][:3]:
+        if len(w['numerator'])!=1 or len(w['denominator'])!=1:continue
+        up,down=w['numerator'][0],w['denominator'][0]
+        if up['direction']!=down['direction']:continue
+        axis=np.array(up['direction'],float);axis/=np.hypot(axis[0],axis[1]/(2*np.pi));steps=np.array([.001,.004,.012,.028,.048])
+        scales=np.column_stack((-steps/2,steps/2)).ravel();x=w['x']+scales*axis[0];u=w['u']+scales*axis[1]
+        if x.min()<=0 or x.max()>=1:continue
+        world=[]
+        for term in (up,down):
+            t=float(times[int(term['time_index'])]);X=joined.changed.evaluated(movie,t,x,u)[0];world.append(X)
+        for i,h in enumerate(steps):
+            p,n=[sum((Q(float(b))-Q(float(a)))**2 for a,b in zip(X[2*i],X[2*i+1],strict=True)) for X in world]
+            eps=ratio(p,n,Q());robust=ratio(p,n,Q(1,100000))
+            data.append([x[2*i:2*i+2],u[2*i:2*i+2],*world[0][2*i:2*i+2],*world[1][2*i:2*i+2]])
+            trials.append(dict(positive_time=int(up['time_index']),negative_time=int(down['time_index']),h=float(h),x=float(w['x']),u=float(w['u']),
+                               chord_squared=[str(p),str(n)],conditional_binary_bound=str(eps),conditional_if_all_four_true_positions_within_1e_5=str(robust),
+                               displayed_lower=float(eps),displayed_lower_with_allowance=float(robust)))
+    if data:np.savez_compressed(out/f'finite-chords-at-the-measured-thirty-three-time-stresses-{layout}.npz',
+                                material_pairs=np.array([[a[0],a[1]] for a in data]),worlds=np.array([a[2:] for a in data]))
+    (out/f'conditional-finite-position-bounds-at-the-thirty-three-time-stresses-{layout}.json').write_text(json.dumps(trials))
+    return max((a['displayed_lower'] for a in trials),default=None),max((a['displayed_lower_with_allowance'] for a in trials),default=None),len(trials)
+
+
 def main(cfg,src,out):
     tic=time.perf_counter();events=[]
     def emit(ev,**kw):
@@ -161,7 +196,9 @@ def main(cfg,src,out):
                 t=float((times[j]+times[j+1])/2);d=joined.blocks(movie,t,g['x'][ids],g['u'][ids])
                 ev=np.linalg.eigvalsh(L@d['G']@L.transpose(0,2,1));err=float(abs(ev-1).max());worst=max(worst,err)
                 np.savez_compressed(out/f'genuinely-new-subinterval-of-the-joint-spindle-{j}-{l}.npz',time=t,**d)
-            emit('finite_certificate_and_new_times',layout=l,finite=[proof['best_finite_lower_display'],proof['upper_display']],new_between_time_error=worst)
+            lb,robust,count=positional_check(movie,proof,times,out,l)
+            emit('finite_certificate_and_new_times',layout=l,finite=[proof['best_finite_lower_display'],proof['upper_display']],new_between_time_error=worst,
+                 conditional_chord_lower=lb,conditional_chord_lower_with_1e_5_positions=robust,chord_configurations=count)
         break
 
 
