@@ -2,6 +2,8 @@
 
 ## 全局剩余缺口（Astra-serre-272e3495-20261206）
 
+- **R1961：同一分歧素数的 Heegner 一点 Selmer 群与实际 CM 切向和。** [R1961](results/R1961-ramified-prime-Heegner-Selmer-line-and-original-CM-tangent.md)：对全部充分大p≡11mod12，E'_p:y²=x³−4p³的L′(1)非零即实际未除类数的Heegner迹生成整个p-Selmer，秩一且Sha[p]=0；同一判别素数p的点有限条件、两固定小水平与两次Euler互反均付。原带标CM轨道的一阶切向和T_p准确检测该真点当地非p倍；T_p≠0直接给解析秩一及R1959对偶槽零。固定母曲线中央值用严格尾级数正性证明。未证明全部T_p非零，主目标开放。
+
 - **R1960：原分歧CM比较与同一实二次域的全部环类值。** [R1960](results/R1960-original-ramified-CM-collisions-and-one-real-splitting-field.md)：全部原异常p>37、任意有理j与全部导子f，取M=Q√−p及真实F=KM：A_f=b^hH_{d_M f²}(a/b)的奇估值奇素除子q≠p均在F裂。p3mod4或p1mod4且平方分母时全部奇素除子均裂；一般分母仅留q≡1mod4、(q/p)=(r/q)=−1的偶估值行。普通碰撞真Fq Frobenius在p分歧CM序多一位标量，迫4q≥|d_M|p²(f/q^v_qf)²。原二挠保留，三处补齐；纯CM偶估值与新增原限制分开。未强制同一F惰碰撞，主目标开放。
 
 - **R1959：原对偶Selmer线与低权二次扭曲。** [R1959](results/R1959-original-dual-Selmer-line-and-low-weight-quadratic-twist.md)：原p≡11mod12的对偶槽S_barα在同一素位等价于E'_p:y²=x³−4p³的实际剩余表示，但p处真Kummer线不同；两分歧跳跃相差p−1。若t为该曲线p-Selmer维、z为原p处严格核维，则dim_Fp² S_barα=2z+1−t，且槽零恰(t,z)=(1,0)。完整二下降与p∞奇偶给Sel₂维数准确为一；X≤p²的真非挠点给局部非p倍证书。未推出解析秩一、Sha有限或该点必存在。
@@ -16,7 +18,7 @@
 
 - **R1957 原固定曲线与半指标。** [完整证明](results/R1957-original-integral-Sha-descent-and-Weber-half-index-Euler-criterion.md)把 p≡11 mod12 的指定 Sha、点格及全部局部 Kummer 整下降到固定 \(E_0:y^2=x^3+1\) 和真实 \(H_{3p}\)。实际 Weber 点当地非 p 倍恰由整数 \(B_{(p+1)/2}(0,1)\bmod p\) 检出。真正两素数 Euler 下降给全局 Kummer 非零 ⇒ 正向 Selmer 一维、对偶槽零；所以半指标非零 ⇒ 原 \(v^*(J)=1\)。若另有一个有限的非零全局见证，则为双向判据。模七只证明这些系数在特征零不为零，不能替变化 p 的原位本原。最大 raw 格另迫次数 p+1 的真实域上 Sha[p] 含 Fp²。
 
-- **原低权比较待完成登记。** 实际对偶槽可与 \(E'_p:y^2=x^3-4p^3\) 的剩余表示比较，必须保 p 处两个不同的真 Kummer 线、共同严格核以及 p∞ 余秩奇偶。条件 Heegner 的 L′≠0 或有限切向和非零不可默认；现代 2-converse 的各坏约化假设已核，不作为未证捷径。
+- **R1959、R1961 原低权比较与切向。** 两条不同真 Kummer 线、共同严格核及 p∞ 奇偶已登记。R1961 已付同一分歧 p 的条件 Heegner 下降和原切向有限和；仍须证明该和在所有变化 p 非零，不能预设 L′≠0。固定 CM 因子、整数本原周期及实际 Sha 消费者继续审查。
 
 - **R1944–45 全原包的真实分解素。** 任意原有理 j、任意 p>37 异常、无 D/R/高度/分母界，至少有 \(\log p/(60\cdot30^{15})-3\) 个互异奇数迹 Kani 分解素数，与互异完整 CM 整序匹配。每边是同一原满二/定向 Cartan 点的真实特化，p 在这些 CM 域惰。缺独立的 \(o(\log p)\) 顶点覆盖上界；没有用单位方程计数本身支付这个上界。
 
