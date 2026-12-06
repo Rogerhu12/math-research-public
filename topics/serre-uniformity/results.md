@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R2014：原负权四的精确七进伴随与十二次普通类群**：[R2014](results/R2014-exact-ell-seven-companion-and-degree-twelve-ordinary-class-group.md)：全 $p>37,p11\bmod12$ 的原高模七有限Selmer恰为 $B_p:y^2=x^3+4\cdot7^5p^3$ 的七Selmer。六次互反的符号是 $-7$；真普通形式盘深5选出 $\omega^2$ 有限线，区别于E49的另一线。原负零迫低维至少二与49整除。令 $J_p=\mathbf Q(s,Z,Y)$，$s^2=-3,Z^3=7(1+3s),Y^2=-p(3+2s)$；其普通类上 $\gamma:(Z,Y)\mapsto(\omega^2Z,-Y)$、$\gamma=3$ 字符维数 $b$ 精确给低维 $2\lceil b/2\rceil$，$b=0$ 等价低七单位并排负零。固定底域次数六；实际指定块仍未全族消去。
+
 - **R2013：原负权四的精确五进椭圆伴随与普通类块**：[R2013](results/R2013-exact-ell-five-companion-and-the-original-ordinary-class-group-block.md)：对每个 $p>37,p11\bmod12$，原高格的约化有限Selmer恰为 $E_{625}^{(-p)}$ 的完整五Selmer；五处深9的真有限线区别于另一同余实现 $E_{20}$ 的深21线。原负零迫低Selmer维至少二及实周期低中央数被25整除。真实点域 $D_p/\mathbf Q$ 次数24，在固定 $U=\mathbf Q(\sqrt[3]2,\sqrt5)$ 上循环四次；普通类群上指定 $a=2,H=1$ 块的维数 $b_p$ 精确给低Selmer维 $2\lceil b_p/2\rceil$，$b_p=0$ 等价低中央五单位并排原负零。坏素理想在真惯性块自动杀掉；尚未证明全族此块为零。
 
 - **R2012：同一低点的四次分子证书及条件幂稀疏**：[R2012](results/R2012-original-quartic-numerator-certificate-and-power-sparse-strict-failures.md)：在原秩一低曲线的真三同源像内，非平凡 $p$ 分量点若约分后 $x$ 正分子 $X\le p^4/4$，即原 $d_{\rm str}=0$。原负零且 $p11\bmod24,3\nmid h_D$ 另迫同一生成元 $72\mid b$ 与 $pc^2+16y^3=27x^6$。对实际有点 $X\le Cp^{4+\eta}$ 的严格失败，$P<p\le2P$ 数目为 $O_{\eta,C,\epsilon}(P^{\eta/2+\epsilon})$；固定CM曲线高度比较和全代数域最小高度已付。不假定这种小点存在，不把条件稀疏或低严格槽改当正Robert项。
