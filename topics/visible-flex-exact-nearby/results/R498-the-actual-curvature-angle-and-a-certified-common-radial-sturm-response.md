@@ -243,3 +243,29 @@ For the component of either cap coefficient arising from $H'$, intersect the for
 The coupled angular operator retains its full Loewner bounds in the $L_0$ spectral basis. Conjugation to the incoming optical coordinates and propagation through the middle region still enter the full seam equation.
 
 [Complete material layers](../notes/2026-12-06-e68bc6c3-R487-low-schur-complete-material-receipt.json) · [Reproduction entry](../notes/2026-12-06-e68bc6c3-R498-physical-turning-layer-form.mjs) · [Directed integer endpoints](../notes/2026-12-06-e68bc6c3-R498-physical-turning-layer-form-receipt.json)
+
+## The actual Liouville potential and its individual spectral projections
+
+Set $b=-B_{22}$. Multiplication by $\sqrt{a_0}$ identifies $L_0$ unitarily with $-\partial_\phi^2+V_0$ in the unweighted even threefold space. On $[0,\pi/3]$ reflection gives Neumann conditions at both ends, since $a_0$ is even there. At the actual turning circle,
+$$
+ V_0=\frac{(\sqrt{a_0})_{\phi\phi}}{\sqrt{a_0}}
+ =\frac{q_0^2}{2w^2b^2}\left[-W_{\theta\theta}+
+       \frac{W_\theta^2}{W}+\frac{b_\theta W_\theta}{b}\right],
+ \qquad \partial_\phi=\frac{q_0\sqrt W}{wb}\partial_\theta .
+$$
+For both true root brackets the directed calculation covers the whole circle. The three columns give bounds on the indicated supremum norms.
+
+| Turn | $M=\|V_0\|_\infty$ | $\|V'_0\|_\infty$ | $\|(\log a_0)'\|_\infty$ |
+|---|---:|---:|---:|
+| South | $<2.519494$ | $<8.762848$ | $<1.403247$ |
+| North | $<1.295743$ | $<4.641698$ | $<.634198$ |
+
+The finite field is differentiated in the true physical angle through order four. On each of 2048 half-circle cells the nodal interval extension includes the componentwise linear interpolation remainder from the full Fourier second-derivative bound. The true $q_0$ bounds, the physical radial intervals and both actual root endpoints enter before any division. [Verifier](../notes/2026-12-06-e68bc6c3-R498-turning-liouville-potential.mjs) · [Directed receipt](../notes/2026-12-06-e68bc6c3-R498-turning-liouville-potential-receipt.json)
+
+Let $e_j$ be the normalized free cosine of frequency $3j$, and $E_j$ the actual spectral projection in these unweighted coordinates. By min-max $|\ell_j-9j^2|\le M$. If $g=9(2j-1)>2M$, the actual eigenvalue is simple. On the orthogonal complement of $e_j$ the free resolvent at $\ell_j$ has norm at most $1/(g-M)$. A Neumann series after addition of the compressed potential gives the bound $1/(g-2M)$. Resolving the eigenfunction equation there and taking its remaining scalar row gives
+$$
+ \|E_j-e_j e_j^*\|\le\frac{M}{g-2M},\qquad
+ \left|\ell_j-9j^2-\langle V_0(1+\cos(6j\phi))\rangle_\phi\right|
+ \le\frac{M^2}{g-2M}.
+$$
+The unweighted mean of $V_0$ equals $\langle((\log a_0)')^2\rangle/4$. The oscillatory mean has modulus at most $\|V'_0\|_\infty/(6j)$ by integration by parts. At $j=1120$ the full projector errors are below $.000126$ and $.000065$ respectively. These estimates compare to explicit cosines in the true curvature angle. The independently enclosed means $q_0$ still enter conversion to physical frequency $\sqrt{\ell_j}/q_0$.

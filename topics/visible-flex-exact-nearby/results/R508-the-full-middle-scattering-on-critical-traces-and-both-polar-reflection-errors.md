@@ -1,6 +1,6 @@
 # The full middle scattering and the two true polar reflection errors
 
-Consider the homogeneous fixed-type Jacobi equation of the phase-corrected degree-96 scalar of SHA-256 `27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203`, on the closed interval between its two genuine roots of $k$. Use the raw oriented conormal at each turn and its true threefold trace density. The Cauchy transfer is a bounded isomorphism
+Consider the homogeneous fixed-type Jacobi equation of the final physical degree-96 reference scalar of SHA-256 `27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203`, on the closed interval between its two genuine roots of $k$. Use the raw oriented conormal at each turn and its true threefold trace density. The Cauchy transfer is a bounded isomorphism
 $$
  H^{1/3}\oplus H^{-1/3}\longrightarrow H^{1/3}\oplus H^{-1/3}.
 $$
