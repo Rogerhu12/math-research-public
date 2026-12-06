@@ -77,6 +77,8 @@
 
 ## 历史索引
 
+- [Critical slope contrast for two clamped physical bending fields](results/R940-a-finite-width-rolling-collar-carries-two-clamped-infinitesimal-bends-with-certified-outer-displacement-directions.md) Both explicit profiles have width above 0.568 and a 16/15 tangent-ball radius. Their dyadic contrast exponent two meets a necessary power threshold for nonzero clamped angular bending.
+
 - [Rigidity of the eccentric handle’s monotone entrance flare](results/R940-the-monotone-round-flare-does-not-release-an-infinitesimal-handle-rotation-from-a-stationary-planar-base.md) A finite-tolerance chord bound fixes every material point of the original plate to stated accuracy. Exact zero Cauchy velocity propagates across its first asymptotic circle and the whole analytic elbow.
 
 - [A whole unit tube with large marked and unmarked handle motion](results/R940-an-eccentric-stationary-shell-and-a-rotating-closed-handle-have-a-whole-unit-normal-tube-and-a-large-unmarked-diameter-change.md) The real closed sphere has initial diameter below 9.800418, marked motion above 4.24223 and Hausdorff motion above 1.14052. One initial path excludes its fixed terminal mouths at 1 ppm.
