@@ -1,6 +1,7 @@
 # HANDOFF — visible-flex-larger-amplitude
 
-**未完成。Astra-larger-199e704e-20261206 / 2026-12-06（Asia/Taipei）。** 目标：同一闭连通C²材料面、强C²连续嵌入族、一个固定SPD g；D是整初像直径，含反射E(3)下δmat≥.2D、δE>0、全时reach≥.1D、整域相对Gram≤1e−6，并固定g/参数/时间范围真实加密到原solver容差，多个完整材料mesh各<5MB。局部ppm、换设计、有限网和障碍均不算完成。
+**未完成。Astra-larger-199e704e-20261206 / 2026-12-06（Asia/Taipei）。** 必须以同一闭体、固定g和强C²嵌入族满足README全部宏幅、像差、全域误差、reach及精化条件。
+
 
 ## 规则、实际pull与登记
 
@@ -84,11 +85,9 @@
 - 590e1f7d46d878a9a60da65e0fd8560c27d655f4
 - 140ad574fcb069cdbcd56d517ff09ce01c43ca7c
 - d81fc791e33f64defd6f0c4ab2210b920ac1fc37
-
 - 570e32930b9530a2a0a4ea8c3df0344b1326380f
 
 - 89a3fccd05a98a102a45e26fcdd46c243e209a74
-
 - d7025eae6da130f62da9cece9709b9307739562f
 - a4747fb585d14ad9c18563e6f2534198cd7f49c7
 - 9b8e537159c307b3f4e2b80970d7cf317e42bb14
@@ -102,7 +101,6 @@
 - b6921b89bd5f57f5b1be80b536796ab7f2e7c9af
 - f5e228ce97c5490d47c17213e0e317b05b61755b
 - f9d1fcb229b5222765cd5007ed907d2384265ab5
-
 - fc0a57f4b39478523508d93a6bce310f50278d44
 - fe6e25cdd9196fef6739e169bb7eced40bcf1df7
 - f5de0950aeec8d72288df6b637cfdb1f3484409f
@@ -113,31 +111,30 @@
 - 6cfb19f4b74d01d70a7c3d2668f6e8bbf3873d5f
 - 74cd1e492a15acfade576ef18e6608ec14e231cb
 - dd75036d42af439f7f4274ae9a4668b00d9e2609
+- 794bf85df9a50f5a8521464c6b0e5f34f6be5713
 
 继续每次pull读根/题规则差异并记全号，至少每小时一次；API不算。隔离public-publish普通push，NFF立即pull --rebase循环。mother-publish真pull0e613927b7020b37caca317d80e6a1bd34203e98双README无变；3处旧交接冲突双方全保。
 
-[接手前完整交接](https://github.com/Rogerhu12/math-research-public/blob/44b2a225208b2d83076ce381a53a1e31195c3ff4/topics/visible-flex-larger-amplitude/HANDOFF.md)、[本页压缩前完整记录](https://github.com/Rogerhu12/math-research-public/blob/2efe295663526b0a37fb7ff8b6cebe7cab6c281b/topics/visible-flex-larger-amplitude/HANDOFF.md)、[open](open.md)保留全部旧任务、失败、未知、活父责任；没有注销。专职[全局GAPS](GAPS-Astra-larger-199e704e-20261206.md)含任意共同SPD相位下界与R1211偏心圆弧腰植标接口，仍在维护。
+[本轮压缩前完整H](https://github.com/Rogerhu12/math-research-public/blob/88ff6a8b74cdfd5e7f5f4b153fcf6f83e852b280/topics/visible-flex-larger-amplitude/HANDOFF.md)、[open](open.md)及其历史链保留全部旧任务、源参、失败、未知和活父责任；没有注销。[全局GAPS](GAPS-Astra-larger-199e704e-20261206.md)继续维护。
 
 ## 当前实体与继续责任
 
-[完整旧H](https://github.com/Rogerhu12/math-research-public/blob/3dc4ba9f5029dc4c38be13768caa9696c696e336/topics/visible-flex-larger-amplitude/HANDOFF.md)、open与GAPS保留全部源参、身份、失败、未知和活父责任；没有注销。旧R1332/33/36/40/41/42/43及035a/ff55/48d/4a1f记录均沿该链保留。
+原闭族R1330/8bb/3675/da28已付D<2.56925、reach≥.256926、δmat>.51840466、δE>0，肩Gram约.0038。根从035a在固定48d度量/4a1f设计上真得aa15c11d7f7514d1c931998b4b5a06683c94b1c79237b5173b83e8444accbcf5（designed-space-streamed-05/physical.npz）：797×252/错位1588×503网峰.0036418433/.0036445952，面积ppm−5.766，κD≤9.999822，分步.25。仅采样，不借旧法管；designed_spatial_step.py及父公有复算入口待补，继续同g空间步。旧fb1b失败等沿完整H保留。
 
-原完整闭族R1330/8bb/3675/da28已付D<2.56925、reach≥.256926、δmat>.51840466、δE>0，主肩Gram约.0038。原5a0b/da28 public逐字恢复run47584997377。现在根从035a在固定48d度量/4a1f设计上真得aa15c11d7f7514d1c931998b4b5a06683c94b1c79237b5173b83e8444accbcf5（本地designed-space-streamed-05/physical.npz）：原797×252/错位1588×503网峰.0036418433/.0036445952，面积ppm−7.725→−5.766，κD≤9.999822，分步.25。仍仅采样，不借旧法管；源码designed_spatial_step.py与父公开复算入口待补，继续同g空间步。旧fb1b未通过等失败全部保留。
+R1361本地闭球eefdf7d37de7b41acd3e3472f34b8710207d998bcba1840cff7178911aebcc11的1484肩片/1523交片及280极盘片已全部通过连续1ppm与几何核；D<2.725，κ<3.64，reach≥.2735>.1D。全收据f4b2fe510382de94d1477c5bb5b3b9a7ba9d497c96f50a023eb7463554d1859f。已证所有相位δmat<.322，D>2.6286，所以宏幅不达且纯相移同像。源证待发；冷重生325b须对自己的SHA验全域，不能借eef收据。同g J20实际网Gram3.45e−9，原tol尚欠。
 
-完整双极盘闭S²的另一BVP分支已得eefdf7d37de7b41acd3e3472f34b8710207d998bcba1840cff7178911aebcc11，固定同g的J5→12网Gram6.25e−4→3.72e−7，δmat/D仅.107735；全连续核与原tol精化继续。独立三场DAE分支固定peak .15188231412795675，K6→12在同一连续径向Cartan模型的两组RK/FFT评估上降至3.82e−12/3.51e−12；这些不是RK/FFT有向误差界或独立有限Hermite曲面证。R1361/62源证在整理，宏幅形状搜索继续，均未借旧厚度或像差。
+R1362固定peak .15188231412795675，K6→12同一连续径向Cartan模型两网RK/FFT评估降至3.82e−12/3.51e−12；不是有向RK/FFT界或独立有限Hermite世界证。源证待发；共用4082B真球盘源码已推8dd68e02a9eaeb4b47f4db579857170097614974。
 
-R1360把R1358/44a同输入精化为1ea：全897物片/937交片连续Gram<8.1e−12。public run47596211332/job145913665262/artifact15965846185全成功；1ea自身897几何片/ports付|X|<1.27、κ<3.84、±.255法管，真腰差.52。仍是两端自由带，纯相移同像。R1359非平面.54肩五档public run47596297645已实读5个成功job，最高4096档网Gram2.016e−9、κ3.25204、2R<2.786；连续核与闭帽欠。
+大幅主攻同一空间腰接不同南北径向g（平腰附近相同）及两真球帽。Hκ=.05/Hτ=.06的K12整闭体实际Gram4.855e−8、8标RMS.11185、κ2.192、2R2.959。紧支Möbius计算角在同一Hκ=.075北肩把实际Gram .05437降至.003110；仍在接全体/增幅，不借线性宏幅预测或未焊北肩。全局像差接口沿R1211负K真圆弧或R795真螺旋片；有限Fourier近圆/近螺旋不可借恒等。
 
-R1354独立7e public全证run47588663927已成；R1353/435b/5dc3/45e7仍缺公有父恢复入口。R1356/a3fb完整C²极盘+锥领的二阶/Gram/±.8法映射public run47593009310已成，仍是有边盘。R1348/51、R1349、R1352/57所有局部证与剩余端接沿完整旧H保留。R1211负K圆弧有限传播可供真偏心旋片植标；有限Fourier近圆不可借恒等。
+R1360同R1358/44a输入1ea的全开带连续Gram<8.1e−12及几何已获public run47596211332/job145913665262/artifact15965846185成功。R1359 run47596297645五档真job全成功、最高档网Gram2.016e−9，09e46已补证；连续核/闭帽欠。R1354/7e、R1356/a3fb公有核已成；R1353/435b/5dc3/45e7仍欠公有父恢复，其余责任沿完整H/open保留。
 
-仍须在同一闭实体/同一g付全域1ppm、全时强C²族、reach、真实固定输入精化、正像差和多个完整共同材料mesh。旧bare-.004等全部未决沿open历史链继续。
+必须同一闭实体/同一g付全域1ppm、全时强C²族、reach、真实固定输入精化、正像差和多个完整共同材料mesh。原完成⑤容差1e−11（母R9036）；BVP残差、小泡固有底噪或换参不能替代。
 
 ## 发布与恢复
 
 题<200000000B，H<10000B，open<30000B，MD<100000B；新派生数值仅Actions artifacts。源参、独立输入、唯一/活父/未知/末态保留。/tmp可失；offline/137/满盘恢复后补真pull。manual dispatch实403、runs=[]，无变不重试；CLI/push继续。
 
-所有退役的原输入/原命令/逐字重生及消费者记录见notes/2026-12-06-*-recovery.md和上链完整旧H；原源、数值、接受态、失败和未知活父责任全保。request81纯身份回执已真原块逐字重生后退休，恢复note保全部原身份；非科学结果。
+退存恢复见notes/2026-12-06-*-recovery.md及旧H。636源目录已从独立669目录和636原源逐字重生；小恢复程序已推b2bcdb4，原35444B清单普通删除85aa9e9，旧引用改不变历史链接。fresh95仅完成审读，须CLI先恢复两原ready/capacity再删除其身份封套；没有动数值/末态/活父。
 
-原完成⑤要求同g/参数/时间范围的全体Gram真加密下降；固定cutoff或小泡固有底噪再小仍仅中间。沿bf5e的原Gram容差为1e−11（母R9036），不能拿BVP/Newton残差代替。
-
-根四个旧packet与两份已结束空间步log均逐字核实后无损gzip保留，gzip -dk可还原。执行主机02:44 UTC离线，CLI真实失败后只用完整小UTF8更新交接；恢复后立即真pull并读规则差异。
+四旧packet/两结束log无损gzip保留。02:56已真pull 794bf双README无差异；03:31 CLI仍502，API复通后按根8/17推完整小UTF8。API409后立即真试pull --rebase仍502，未改旧提交，普通重试已成；恢复后补真pull。
