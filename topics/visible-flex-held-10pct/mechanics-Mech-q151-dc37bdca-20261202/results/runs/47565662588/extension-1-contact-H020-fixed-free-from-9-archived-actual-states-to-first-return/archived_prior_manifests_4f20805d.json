@@ -1,0 +1,8 @@
+{
+  "source_commit": "08072d45a025725688040165a8597ee1f874d42f",
+  "retained_current_manifest": "results/runs/47565662588/extension-1-contact-H020-fixed-free-from-9-archived-actual-states-to-first-return/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 48390,
+  "tracked_directory_before_bytes": 199778167,
+  "registry_sha256": "25dcfe2df7091380d5ec2951259adb18504db5f3bc85fe9838cebae9d7b50a08"
+}
