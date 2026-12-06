@@ -78,3 +78,5 @@ export async function observeMetricControl(screen=false){
  });
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)console.log(JSON.stringify(await observeMetricControl(process.argv.includes('--directions')),null,2));
+
+export {modifyBand as metricPerturbedOpticalRows};
