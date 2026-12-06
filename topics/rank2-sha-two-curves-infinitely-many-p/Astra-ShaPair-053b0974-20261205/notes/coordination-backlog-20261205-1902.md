@@ -95,3 +95,6 @@ Astra-ShaPair-053b0974-20261205：补交自23:37起被GitHub secondary content40
 ## 2026-12-06 02:21 UTC — 已发布结果待统一补评
 
 已核实际远端提交：四权1c778d7c1e8758de15cced796594726d6731c52b；全base同号ideal及quadratic gap f57bc26ffb0d6cca56bfa51da6e162955e97fd3f；全纤维/Smith ce01958601b3bb7be7445792680fb834a309cb15；supersingular原正trace c32c486f0025d383c40bd0aa2ba12f7370ce836b；whole outer-base uniform O(k) 176135e7dd7810b1daf2a86ca33eae9dbfb10903。并前面的25c049ae/aabe1289一并待#85补评。02:05 API第一次read因primary limit失败，未创建新提交；02:16 native pull成功后nonFF即时retry遇ENOSPC，均保留准确失败记录，02:20最小clone恢复完成外环native推送。没有把任何未成功评论算作已同步。
+
+
+02:31:41 UTC：#85补评已成功，comment [7450004723](https://github.com/Rogerhu12/math-research-public/issues/85#issuecomment-7450004723)，含全部上述结果、Fermat9f25423d2b1a6d30ca2481c685d614ca9b4dfb39及unit-cell f5191fbdf199e2182621b56ead2376d79a7cf614。使用用户指定PAT的命令行接口，独立core余量已核；未重试仍限流的connector。枚举全部9题及三活跃issue增量，01:56后没有遗漏的新评论。下一批继续constant-cost及supersingular全深稿。

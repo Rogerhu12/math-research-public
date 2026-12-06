@@ -519,3 +519,8 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 ### R101 补充：原relative module的整个unit-cell投影有固定整Y界
 
 完整证明：[integral unit-cell coordinates](results/R101-supplement-integral-unit-cell-coordinates-of-the-original-dilation-module.md)。对每条原P_d、q=p^k，在整个R=W[[Y]]上有Y^{p−1}R^{φ(q)}⊂pr_units(V_k)，不用除p，指数独立k。由真实unit第四矩选μ(a+pZp)为unit；p点cardinal L_a((1+Y)^{Bx})模(p,Y)恰切出a父cell，Y^{p−1}G_u是p个真实Gaussian unit dilations的整R组合。unit坐标矩阵mod(p,Y)分成p−1个finite p-group convolution块，每块augmentation非零故可逆；R上Nakayama给整个基底连同全部jets的整包含。方向同时保dNα≡C modq及old congruence。非unit cells任意，且Y因子在原点消失；没有得到B(0)=1的whole-base donor证书。
+
+
+### R101 补充：完整原证书的最小常数项费用等于真实有限插值成本
+
+完整证明：[exact constant cost](results/R101-supplement-the-exact-constant-cost-of-original-whole-base-certificates.md)。单一ε=+原P源、B=1时，给定有限constants c的全base bounded证书存在 iff H−Σc[α]P∈YV[1/p]；支持只在Y=0允许在完备DVR检，n阶自由项严格是Σ_{m<n}E_m。于是每个χ的shell秩填满之前逐weight只要求Σcχ(α)α^n=Hχ,n/Pχ,n，source zero必须target亦zero，trivial行须保完整balls。Gaussian α₀γ^j可同时保原norm/old CRT，各tame center的Galois-equivariant节点构成monic distinguished F_η，唯一余式G_η的系数最大负价精确等于最小cost，含充要两向和全base高系数的存在。只trivial χ表由原Hurwitz整数高度得O_p(klog k)，未推广全wild。另对两源、B(0)=1的一般真实证书，双bad时仅constants已强迫D≥(2/s)k²−O_p(k)，其它高系数可有任意有限损失；整个二次门槛不需其共同范数。

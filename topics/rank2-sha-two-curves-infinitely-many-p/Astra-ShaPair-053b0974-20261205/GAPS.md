@@ -483,3 +483,6 @@ R102的first-layer Fermat公式现只余真实L₂/b²−2q_p L₁/b，全fibre�
 
 
 原unit-cell补充只给Y^{p−1}R^{φ(q)}⊂pr_units(V_k)，未倒Y后冒称B(0)=1，未控制所遗漏pZp的坐标。该整投影在非约化原点也成立；它不取消all-annuli下界。
+
+
+R101 constant-cost补充的exact minimum只为单一同正号源、右边H即B=1；末段quadratic lower才允许两源与B(0)=1。高coefficients仅需每k为真正bounded测度，不要求constant同费用。全wild有限插值表的独立subquadratic上界仍缺，ordinary源值为0的兼容条件没有被略去。

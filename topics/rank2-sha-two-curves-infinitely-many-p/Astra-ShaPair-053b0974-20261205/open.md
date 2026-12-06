@@ -624,3 +624,8 @@ canonical相位、每个retained Euler、cyclic odd quotient和identity反射已
 ### O101 整unit-cell投影已经有固定Y幂控制
 
 Y^{p−1}pr_units(H)的整个Y-series可用原Gaussian方向整表示，成本不含p且Y指数不随k变；这部分不再只限外环域。剩余为同一个表示的非unit坐标、以及消去Y^{p−1}时保持B(0)=1的真实原点条件。不能把投影等式自动扩成原完整测度等式；精确常数项插值的后续稿正处理此区别。
+
+
+### O101 费用已精确缩至原有限插值表的常数项
+
+单+源B=1的whole-base存在及最小constant denominator已由完整G_η余式充要刻画，不能再把局部到全base补高系数本身当缺口。多源B(0)=1的all-annuli lower也仅取constants，不要求以同一D清掉高coefficients。新正向任务是在这张完整、随k增深的实际角色表上给o(k²)的常项费用，或直接排原principal共同零；只trivial χ或固定有限conductor子表的小费用不够。source exact arithmetic node为0而donor非0时没有证书，不能通过除零定义比值。

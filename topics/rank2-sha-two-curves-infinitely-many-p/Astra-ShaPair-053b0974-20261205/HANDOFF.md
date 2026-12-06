@@ -33,7 +33,7 @@
 
 - R100全fixed-S translates：保原λ₀与完整ordinary父层后，全部任长非交换words的实际整measure恰生成原(M137♯M219) ideal；无T-pole。raised parent非零可全在新s-unit角色，inert首星norm/log再投影也可全杀；此路不能凭换向量降低原阶。
 
-- R101：固定H=U((1+100i)z)−U((1−100i)z)在每个大split p的principal首导exact ℓ(β/barβ)(1−barπ⁻¹)≠0；包含degree13原公共divisor且固定全纯Bezout已付。四权真实厚化在双bad下逼D≥4k−1−v(M′H)。全cone保ρ=p·barπ⁻²后，strict saving iff 所有tame θ的M_H属于ε=+原M_d的bounded angular ideal；满足即B=1、D_k≤C_p的完整base表示。全annuli精确分离和异深四权给ideal失败时D_k≥(2/s)k²−O_p(k)，故o(k²)上界已足够。无同号源大k无解；原principal共根仍未排除。两原V_k各自的全Spec支持已收至Y=0；char0最大Smith指数4k+O_p(1)，整闭点成本仍欠。现已在整个0<v(Y)≤1/φ(p^k)外环域给同一Gaussian方向解析解、范数≤p^{k+4/φ}，old/degree同余均保；另已给整个unit-cell投影Y^{p−1}R^{φ(p^k)}⊂pr_units(V_k)的无p分母整包含，非unit坐标及B(0)=1仍须处理。
+- R101：固定H=U((1+100i)z)−U((1−100i)z)在每个大split p的principal首导exact ℓ(β/barβ)(1−barπ⁻¹)≠0；包含degree13原公共divisor且固定全纯Bezout已付。四权真实厚化在双bad下逼D≥4k−1−v(M′H)。全cone保ρ=p·barπ⁻²后，strict saving iff 所有tame θ的M_H属于ε=+原M_d的bounded angular ideal；满足即B=1、D_k≤C_p的完整base表示。全annuli精确分离和异深四权给ideal失败时D_k≥(2/s)k²−O_p(k)，故o(k²)上界已足够。无同号源大k无解；原principal共根仍未排除。两原V_k各自的全Spec支持已收至Y=0；char0最大Smith指数4k+O_p(1)，整闭点成本仍欠。现已在整个0<v(Y)≤1/φ(p^k)外环域给同一Gaussian方向解析解、范数≤p^{k+4/φ}，old/degree同余均保；另已给整个unit-cell投影Y^{p−1}R^{φ(p^k)}⊂pr_units(V_k)的无p分母整包含，单+源B=1的whole-base最小constant cost已精确等于全角色节点的monic余式Gauss费用；两源/B(0)=1的quadratic下界只用constants，高coefficients可任意有限损失。全wild表的subquadratic费用仍缺。
 
 - R102：两原supersingular first-layer的Hp≥0、B²Hp∈Z（B固定）及Hp≡−(a137²+a219²) modp已证；p≡3(4)时p∤Hp即至少一原Sha[p∞]=0。首层a_d已精确化为线性q_p权与L₂，并保两行共同Fricke C=−1/32及level32母符号；仍缺无限p的非零余数。
 
@@ -41,16 +41,16 @@
 
 R64原single/double支持及R86–94给固定p的usual有限双向判据；需无穷moving p排除两原principal M′同时消失。共同AP上的1244U_q全角张量、完整负母principal及trace-zero X都是原接口，尚无独立水平非零下界。
 
-当前优先固定theta差donor的精确一阶非零如何经完整isogeny系数表示传入原两P_d，以及原Y有理分母/原mixed矩供给。前者已等价于全θ原同号Mellin ideal，尚缺该前件；当前主攻原点/外环域glue的subquadratic预算、137旧Steinberg的平衡四阶restricted转移及supersingular原二阶矩。新真实old差test可保全部原零盒、Hecke law、finite alphabet却无条件2I⁴，不能忽略原old投影。原Hankel/Padé仍保wild、nongenerator、marker-split及arch费用，raw零池或nonprincipal非零不移作principal。
+当前优先固定theta差donor的精确一阶非零如何经完整isogeny系数表示传入原两P_d，以及原Y有理分母/原mixed矩供给。前者已等价于全θ原同号Mellin ideal，尚缺该前件；当前主攻原完整插值表的subquadratic常数项预算、137旧Steinberg的平衡四阶restricted转移及supersingular原二阶矩。新真实old差test可保全部原零盒、Hecke law、finite alphabet却无条件2I⁴，不能忽略原old投影。原Hankel/Padé仍保wild、nongenerator、marker-split及arch费用，raw零池或nonprincipal非零不移作principal。
 
 #85/#84/#86同步及提交号见[协调记录](notes/coordination-backlog-20261205-1902.md)。较早路线和已排除的桥均保存在结果/open/GAPS，不重做。
 
 ## 实际同步与规则
 
-02:29:37 UTC观察public实际pull至9737bf11fcd2、随后Fermat稿9f25423d推成功，root/topic未变；private 01:59:47 UTC actual pull至71bb0072b189，私根未变。#85内容限流及后续primary限制均已记录，待评正文/提交号已保存。
+02:31:00 UTC观察public实际pull至28d284355086、随后unit-cell稿f5191fbd推成功，root/topic未变；private 02:58:30 UTC actual pull至184e69f7b30f，私根未变。#85已在02:31:41 UTC补评成功，comment7450004723。随后本会小型检出转到/tmp并保留pending commit86f6d895；public再pull时执行端失联，未获push回执。03:07 file API仍403，正文暂存待补交；持续推导。
 
-- public_read_commit: 28d284355086d56ed301bc5c44561069fa3e90e0
-- private_read_commit: 71bb0072b189bb26197f300a6a4aea59816342af
+- public_read_commit: 974f971ccf408a44f8c63f6eb2563560ef1478c5
+- private_read_commit: 184e69f7b30f98e84509eebe9b0e81a0c6b50227
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714

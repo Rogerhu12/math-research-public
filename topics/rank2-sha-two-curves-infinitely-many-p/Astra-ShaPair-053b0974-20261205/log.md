@@ -707,3 +707,15 @@ root全文重读已审稿ddd7be18，独核Hecke各p² child fibre、Teich lift b
 ### 2026-12-06 02:30 UTC — whole-base unit-cell的固定整Y指数
 
 root全文读e167c4ba，global已逐式独审。核L_a的Y^{p−1}分母仅含B(a−j)单位，代入后各系数连续整，实际G_u坐标可逐项积分；mod(p,Y)块恰finite p-group group-algebra convolution而非抽象surrogate。Gaussian opposite-axis norm与old CRT保留。结论完整含所有Y-jets但只投unit cells，乘Y^{p−1}不能作为原target的B(0)=1。Fermat稿在执行端重连、再一次ENOSPC后已native推9f25423d2b1a6d30ca2481c685d614ca9b4dfb39；actual read 9737bf11fcd217ec35da2f112d38def9ebec9c34，公根与题面未变。02:21 API core仍403，未冒报评论成功。
+
+
+### 2026-12-06 02:33 UTC — exact constant-term cost与已恢复的issue协调
+
+root全文读be7ff33c，global最后全文独审通过。逐查YV余模support只在Y=0、faithfully flat completion、各n独立pure jets及strictly previous orders、有限角色表Galois稳定。所有允许Gaussian方向的tame/binomial response给必要Gauss范数，单一primitive γ与分tame整CRT给充分最小值；源moment为零明列+∞分支。trivial χ只用fixed-circle Cauchy和原Hurwitz整数控制，无新增p-adic零点超越假设。all-annuli消去h>0仅是域内精确Vandermonde，故quadratic lower确不含其它coefficients分母。unit-cell稿已native推f5191fbdf199e2182621b56ead2376d79a7cf614，actual read 28d284355086d56ed301bc5c44561069fa3e90e0，规则未变。
+
+02:31重新枚举全部9个prefix issues，#84/#85/#86自01:56无新增评论。按用户指定PAT的命令行接口确认尚有core额度后，#85补评已在02:31:41 UTC成功，comment7450004723，完整列出25c049ae至f5191fbd的实际提交及严格范围；connector此前403与本次成功分开记录。主目标仍未证明，接续原supersingular CM highweight读数的真实normalization及modp⁴迹。
+
+
+### 2026-12-06 03:16 UTC — 再次中断与完整稿保留
+
+本会两个小型部分检出已原样移副本到/tmp并逐HEAD/status核验；private实际pull于02:58:30.730927 UTC成功至184e69f7b30f98e84509eebe9b0e81a0c6b50227，root blob未变。public pending86f6d895再次pull取到da83fb71fc后执行端失联，session63908没有push成功回执，未冒报发布。03:07仅ref公开读取成功而fetch_file仍primary403；所有待发完整证明已保留，原角非消失推导继续。恢复时先核上游ownH，防重复应用；API读与actual pull分开。
