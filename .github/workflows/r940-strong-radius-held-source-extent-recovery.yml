@@ -1,0 +1,55 @@
+name: R940 finish two genuinely held strong-radius reads on the last saved step
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-strong-radius-held-source-extent-recovery.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  inverse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-midphase-nonlinear-saddle-at-the-strong-closed-surface-prices
+          run-id: 47652863928
+          github-token: ${{ github.token }}
+          path: previous
+      - uses: actions/download-artifact@v4
+        with:
+          name: stronger-radius-held-changed-saddle-prices
+          run-id: 47652042171
+          github-token: ${{ github.token }}
+          path: strong-prices
+      - name: Recover the controlled physical disk and new stronger objective
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/cf2a25b2102e8eae62919cb966234f7f3ace1d1c/topics/visible-flex-new-mechanism/scripts/r940_fit_the_large_characteristic_saddle_at_its_necessary_thickness_on_all_strong_middle_phase_material_comparisons.py' -o fit.py
+          test "$(git hash-object fit.py)" = 0f5fec231d8c0060239ea0a817a710a2ad4e42e9
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/5b8f7f6d196e914d05628d2baa5571a417225714/topics/visible-flex-new-mechanism/scripts/r940_true_selected_saddle_at_all_enlarged_middle_phase_markers_with_signed_curvature_and_tangent_loss_gradients.py' -o strong.py
+          test "$(git hash-object strong.py)" = 17c8c49e2eb488b4bd0354516a8805e00721cbfe
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/cf2a25b2102e8eae62919cb966234f7f3ace1d1c/topics/visible-flex-new-mechanism/scripts/r940_integrate_signed_axis_control_functions_on_the_full_smaller_negative_saddle_disk.cpp' -o axis.cpp
+          test "$(git hash-object axis.cpp)" = 3da7eaa114fd1fe014023718e469a845c267b585
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/cf2a25b2102e8eae62919cb966234f7f3ace1d1c/topics/visible-flex-new-mechanism/scripts/r940_develop_true_wide_characteristic_saddle_disks_preserving_the_four_actual_endpoint_marks.py' -o develop.py
+          test "$(git hash-object develop.py)" = 554019659707709fa5ff9374718c3f54a05d1c3e
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/cf2a25b2102e8eae62919cb966234f7f3ace1d1c/topics/visible-flex-new-mechanism/scripts/r940_develop_all_four_characteristic_quadrants_of_a_complete_new_radial_metric_and_export_its_changed_saddle_rim.py' -o previous_development.py
+          test "$(git hash-object previous_development.py)" = c6b876da274ab32de6031aee1d34be6061be481c
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy scipy
+          g++ -O3 -std=c++17 -Wall -Wextra axis.cpp -o axis_model
+          python -m py_compile fit.py strong.py develop.py previous_development.py
+      - name: Fit and independently refine the new finite-strength material price comparisons
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/073190eec0489755da765da9c5106d79fd19f686/topics/visible-flex-new-mechanism/scripts/r940_complete_the_independent_necessary_radius_readouts_of_the_eight_saved_nonzero_saddle_steps.py' -o finish.py
+          test "$(git hash-object finish.py)" = 859cea0f7468c8ac0ab9b6278a5e0d4ed7f9ce98
+          python -u finish.py previous strong-prices result
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: two-finely-developed-necessary-radius-physical-saddles
+          path: result/
+          retention-days: 21
