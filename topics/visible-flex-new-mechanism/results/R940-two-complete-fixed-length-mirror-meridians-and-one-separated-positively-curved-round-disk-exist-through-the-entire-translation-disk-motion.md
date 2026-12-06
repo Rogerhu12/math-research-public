@@ -31,6 +31,14 @@ For each of the three moving return pieces, 98 entire parameter boxes cover the 
 
 At \(\lambda=1\) its maximum distances to the original disk, hard sleeve, and receiver are below \(9.59203,8.34290,9.79363\). The maxima for the three return pieces are below \(7.12285,8.17467,5.68981\). The old diameter upper bound \(9.9047031\) therefore still holds after adjoining the whole spherical sector. These last diameter and three-dimensional ball statements concern the old assembly together with the new sector. Cross-comparisons involving the intervening meridians and the remaining two-dimensional bridge have their own geometric requirements.
 
+## Both ordered rolling balls between every mirror meridian and the entire round core
+
+At a fixed phase extend a positive meridian by the circular section of the round core to its positive axial pole. In the oriented meridian plane let \(x\) increase towards that pole and put \(u=\sin\gamma\). On the open graph \(du/dx=\kappa\), so \(|du/dx|\leq1/r\) for \(r=.991\). This bound includes the circle of radius 2 and the joining point.
+
+At a marked graph point \(P\), the lower boundary of the open upper tangent ball has normalized slope \(u_c(x)=u(P)+(x-x(P))/r\). To the right, \(u\le u_c\); to the left, \(u\ge u_c\). Graph height has derivative \(u/\sqrt{1-u^2}\), an increasing function. Integrating on either side of \(P\) places the graph below the circle wherever the lower circular arc exists. Outside its axial span the open ball has no points. Reversing the vertical signs proves exclusion from the lower tangent ball. Continuity gives the pole and each endpoint. This proves both signed tests in both orders on the extended planar graph.
+
+The transverse ordinates of both signed centers along the positive rail are nonnegative by the certified bound \(R-r\cos\gamma>0\). Along the positive circular section they are \((2\pm r)\sin a\ge0\). Thus reflecting a target in the axis can only increase its distance from a given signed center on the positive side. For a rail center and any round-core point, minimizing over the target azimuth puts it on the same positive meridian. For a round-core center and any of the four rails, minimizing over the center azimuth does the same. The planar result supplies the required bound for these minimizers. This covers all ordered signed pairs between the four whole rails and the full three-dimensional spherical sector, including their seam. It also covers pairs of rails in a common meridian plane. Perpendicular rail pairs and rail pairs with the other retained components require separate estimates.
+
 ## Reproduction
 
 - First partition, source 5fb25ff723d54f23b21a0dcf4a948ef986d50d10, configuration 669c64cf93cc14eae7add12a1a8fb5d0986ce617, run 47692609212, job 146218295087, artifact 16005437442, 135,004 bytes, SHA-256 4c8001ee21914e9e16369c5f7e7c5af209766920ae31e0348152258662d4d22f.
