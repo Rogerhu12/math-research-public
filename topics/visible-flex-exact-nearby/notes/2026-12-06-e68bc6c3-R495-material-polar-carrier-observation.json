@@ -1,0 +1,71 @@
+{
+  "status": "Numerical observation of an explicit complete material trial with a factored carrier; its continuous strong residual remains to be enclosed.",
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "harmonic": 1120,
+  "rows": [
+    {
+      "side": 0,
+      "harmonic": 1120,
+      "width": 12,
+      "cells": 192,
+      "length": 0.04,
+      "mapModes": 70,
+      "sampleAngles": 128,
+      "peak": 6.166447041396249,
+      "peakAt": 0.000020833333333333336,
+      "innerPeak": 6.166447041396249,
+      "outerPeak": 0.45604829321609847,
+      "minJ": 0.4041239672995689,
+      "peakDriftMismatch": 4.525113215622686e-8,
+      "farWindowPeak": 7.268578271345506e-17
+    },
+    {
+      "side": 1,
+      "harmonic": 1120,
+      "width": 12,
+      "cells": 192,
+      "length": 0.04,
+      "mapModes": 70,
+      "sampleAngles": 128,
+      "peak": 1773.7986924443,
+      "peakAt": 0.000020833333333333336,
+      "innerPeak": 1773.7986924443,
+      "outerPeak": 0.25240848912468267,
+      "minJ": 0.9193439366413168,
+      "peakDriftMismatch": 4.6096226565729294e-9,
+      "farWindowPeak": 0.00023487263294869938
+    },
+    {
+      "side": 0,
+      "harmonic": 1120,
+      "width": 18,
+      "cells": 384,
+      "length": 0.04,
+      "mapModes": 70,
+      "sampleAngles": 128,
+      "peak": 1.4554183752318992,
+      "peakAt": 0.000010416666666666668,
+      "innerPeak": 1.4554183752318992,
+      "outerPeak": 0.2542202607064797,
+      "minJ": 0.4041076818857939,
+      "peakDriftMismatch": 1.715032194577648e-8,
+      "farWindowPeak": 6.908810717358415e-17
+    },
+    {
+      "side": 1,
+      "harmonic": 1120,
+      "width": 18,
+      "cells": 384,
+      "length": 0.04,
+      "mapModes": 70,
+      "sampleAngles": 128,
+      "peak": 259.59206838931925,
+      "peakAt": 0.0028645833333333336,
+      "innerPeak": 259.59206838931925,
+      "outerPeak": 0.06347745871428613,
+      "minJ": 0.9193386094489695,
+      "peakDriftMismatch": 1.1436583478786158e-10,
+      "farWindowPeak": 0.000234849975873892
+    }
+  ]
+}
