@@ -1,0 +1,42 @@
+name: Tilt the full high cap and certify its old and new endpoint budgets
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-oblique-cylinder-cap-on-the-entire-retained-d018-stadium-reference-20261206.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  price:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -q numpy scipy
+      - name: Recover the actual cap evaluators, then price the original full reference
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/bd8c05633dfba6d46899bd656c6bb3448e8f753a" -o belt.py
+          test "$(git hash-object belt.py)" = 'bd8c05633dfba6d46899bd656c6bb3448e8f753a'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/e5b353c5ba379e33a8f23ccdfe0d58d4b00902c5" -o side.py
+          test "$(git hash-object side.py)" = 'e5b353c5ba379e33a8f23ccdfe0d58d4b00902c5'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/5cfcf63fb955efc4833826eb13ec51af52ff3a30" -o rounding.py
+          test "$(git hash-object rounding.py)" = '5cfcf63fb955efc4833826eb13ec51af52ff3a30'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/5cb3397492dab18697360fc1ac014908c0939933" -o signed.py
+          test "$(git hash-object signed.py)" = '5cb3397492dab18697360fc1ac014908c0939933'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/eeba8cd9bf124bf3d5a227da24ee626f0733c5be" -o tilt.py
+          test "$(git hash-object tilt.py)" = 'eeba8cd9bf124bf3d5a227da24ee626f0733c5be'
+          python signed.py
+      - name: Evaluate all six actual derivatives on the new cap
+        run: OPENBLAS_NUM_THREADS=1 python tilt.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: five-actual-rotated-cylinder-caps-and-three-mirrored-shortcuts
+          path: |
+            proof/
+            out/
+          retention-days: 45
