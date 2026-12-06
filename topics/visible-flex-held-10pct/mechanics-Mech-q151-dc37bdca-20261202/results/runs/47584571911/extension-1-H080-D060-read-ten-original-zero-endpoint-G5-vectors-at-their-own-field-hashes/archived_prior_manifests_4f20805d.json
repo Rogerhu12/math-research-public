@@ -1,0 +1,8 @@
+{
+  "source_commit": "45d09c1b7ca568018b22593e03a41148a1b63042",
+  "retained_current_manifest": "results/runs/47584571911/extension-1-H080-D060-read-ten-original-zero-endpoint-G5-vectors-at-their-own-field-hashes/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1821,
+  "tracked_directory_before_bytes": 199116182,
+  "registry_sha256": "44d109e1a0758949736890282f07ce9381062dcedb7cff04755d57c437196a81"
+}
