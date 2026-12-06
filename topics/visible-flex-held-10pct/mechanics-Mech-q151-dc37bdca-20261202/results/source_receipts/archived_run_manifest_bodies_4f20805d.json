@@ -7245,6 +7245,14 @@
       "producer_script": "amplitude_H060_half0_measured_material_work_and_current_natural_border_4f20805d.py"
     },
     {
+      "path": "results/runs/47584571911/extension-1-H080-D060-read-ten-original-zero-endpoint-G5-vectors-at-their-own-field-hashes/run.json",
+      "bytes": 2250,
+      "sha256": "c56196e01758346d7c555cbffbf663a7cb6e207dd6ffce15f8fb0d7fbf728d55",
+      "git_blob": "f0850d23ecb820942335f9c1ae918479371e6f91",
+      "source_commit": "569dc6f5a16d3b014d28a105a1187f7cc01bdac0",
+      "producer_script": "read_H080_D060_ten_existing_terminal_source_gradients_4f20805d.py"
+    },
+    {
       "path": "results/runs/47584571911/extension-1-ten-actual-first-return-load-extensions-151-to-200/run.json",
       "bytes": 1581,
       "sha256": "4dfb0955a253279ffff8de29df8560d1c10c15226d75ddbaeec95124ddf6c9ca",
