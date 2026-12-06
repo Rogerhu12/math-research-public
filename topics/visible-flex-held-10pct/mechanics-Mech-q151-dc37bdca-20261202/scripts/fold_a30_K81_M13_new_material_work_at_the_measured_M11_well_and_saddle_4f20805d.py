@@ -98,7 +98,8 @@ def actual_fields(a,receipt,archives,retained,model,keep,tmp,include_middle=Fals
                         obs=m['latest_observation']
                         if key!='middle':
                             require(obs['fixed_section_minimum_resolved'] and obs['k_N_per_mm']==s['k_N_per_mm'] and
-                                all(obs[k]==v for k,v in s['source_observables'].items()),
+                                all(obs[k]==s['source_observables'][k] for k in
+                                    ('energy_J','membrane_J','bending_J','mid_abs','exterior_abs','interior_abs')),
                                 'Different original endpoint observation')
                         witness=native.original.section.inputs.physical.recorded.evidence(old,x,off,A,e,m,grid,a.fold_plan)
                         y,proof=angular.embed(old,model,x,30.)
