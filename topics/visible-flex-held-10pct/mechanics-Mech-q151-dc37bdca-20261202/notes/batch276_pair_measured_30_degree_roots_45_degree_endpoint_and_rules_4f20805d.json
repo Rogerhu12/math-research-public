@@ -1,0 +1,190 @@
+{
+  "owner": "pair_finish",
+  "saved_utc": "2026-12-06 12:35:40 UTC",
+  "previous_checkpoint": {
+    "commit": "a3b23a69a55ffb472a56a04904c9852c5eb16dd7",
+    "path": "notes/batch275_pair_measured_walls_endpoint_and_rules_4f20805d.json"
+  },
+  "full_helper_checkpoint": {
+    "c": "b9693257b4564ab30e11271a4dc18ecb0d94bed9",
+    "tree": "b26f6d0050668979027987c49e2889aaaf090c38",
+    "inputs": [
+      [
+        "notes/batch266_pair_grip_sources_and_current_restore_4f20805d.json",
+        25121,
+        "f4d78020c5c70941e008b18f83f65f20082d5ae18e323b6b90e4ecb91c39407c"
+      ]
+    ]
+  },
+  "latest_scientific_publication": {
+    "commit": "ee5fb8ce035df8828e28c8995085a4cb79cca7d6",
+    "parent": "2ddb5f4511f409396553e934b5915b258a299869",
+    "root": "b465310fe7817d404debdaeb50f97ecc34822c4a",
+    "B": "1fa10ced462f61ed0028100ea5b51daefdad3ea6",
+    "bytes": 199834389
+  },
+  "capacity_after": {
+    "commit": "5adbb8d29825004df1a11b4f27cd45c1a8abbbb3",
+    "parent": "9e9a1a501dd2475b353f8c076f4f13e2daaf14d0",
+    "root": "abf562cb64647294e4fe8b1a0ac8aa5023a747bc",
+    "B": "0367a02b186b370d747cb68af830486953a48bc1",
+    "priorB": "76acfbfb26e1c22e38629cc51309067d97ebd4a2",
+    "before": 199984865,
+    "bytes": 198752871,
+    "net": 1231994,
+    "files": 184
+  },
+  "submitted": {
+    "documentation_276": {
+      "c": "03a0e3ddde756dee723a502523b085ed2a34292f",
+      "tree": "f935ba85447dd39c6316841f3dbd4ad685cfdf65",
+      "inputs": [
+        [
+          "notes/held_and_free_shell_measurement_tables_4f20805d.md",
+          56432,
+          "ef0f1b3d5ac99b3439eaeb327170994fd32b8520e33635ace4599707b710caf2"
+        ],
+        [
+          "REPORT.md",
+          98441,
+          "59a0efd19b21268fe5b0c487e201296df25fbdcdf9a856804e6b59d2a3e2e5e8"
+        ],
+        [
+          "notes/global_4f20805d/GAPS.md",
+          74600,
+          "ef5f77e512c65fb7b4154560925575fad0fbb4683cd0ef098232352cc503bfc5"
+        ]
+      ]
+    },
+    "h020_45_measured_zero": {
+      "c": "4c68bab96210bed0ac3c2d701e4224dbe92c56ca",
+      "tree": "2105cac837900ba9a59279e9dc082a8428710f1c",
+      "inputs": [
+        [
+          "scripts/receive_H020_fixed45_measured_zero_endpoint_and_full_amplitude_source_state_4f20805d.mjs",
+          7396,
+          "01679299f758b2304569e2b752bb2941f3d87df57e696afb610ff0ea50c79f66"
+        ],
+        [
+          "parameters/H020_fixed45_measured_zero_endpoint_and_full_amplitude_source_state_4f20805d.json",
+          3513,
+          "89764ac93b8cf3c5a25e39f25a38015843b4ea05fdb95ec1a7522e38d1360e03"
+        ],
+        [
+          "results/source_receipts/H020_fixed45_measured_zero_endpoint_and_full_amplitude_source_state_4f20805d.json",
+          16708,
+          "97baca5a563ce0a929a98469464a881707c6adf45f844126b11fde6839b47b4f"
+        ]
+      ]
+    },
+    "h020_45_bank_read": {
+      "c": "7ceadc14b25a188e8e755e6c29727bda5c0fbaa3",
+      "tree": "68778f55d4edc7e9472500c759ed106310d2f751",
+      "inputs": [
+        [
+          "parameters/read_H020_fixed45_two_actual_selected_controls_and_saved_full_amplitude_field_4f20805d.json",
+          1387,
+          "45e7f0edc0330e4297cf3d5b1a9c85f3849ef301a275d51ceef41dbd946079c3"
+        ],
+        [
+          "parameters/read_H020_fixed45_two_actual_selected_controls_and_saved_full_amplitude_field_4f20805d_job.json",
+          479,
+          "a9e84f65c2bf29938cd91deda6dfdde0ab12c50df3eb7d7ca72b824db332df52"
+        ]
+      ]
+    },
+    "h060_full30": "d2a5aaedebaa2ef7c7292fc06b420ad3a8216288",
+    "h080_fixed_sync_310": "4c1d5f48e86f415072491e4b5736d259fdf2e472",
+    "a30_M11_real_roots": "5490212f64bd70a8ee5b5b610d959c898dc26f7b"
+  },
+  "rules": {
+    "round68": {
+      "cp": {
+        "c": "c9309a26c0368a7dc070ccdb2fa3ad28708171c4"
+      },
+      "info": {
+        "round": 68,
+        "run_id": 47601112973,
+        "run_number": 239,
+        "workflow_attempt": 17,
+        "workflow_head": "8c3bb56f5640536142b9b7def636ff35e03fa6af",
+        "case": "rules-refresh",
+        "previous_round": {
+          "source_commit": "967277c699c8b26b7080ea138e20945e13ee65be",
+          "artifact_path": "results/source_receipts/rules_refresh_round67_artifact_4f20805d.json",
+          "artifact_sha256": "643d07cf4bede4e60fde32de55ecb7430cb861af986a77a01c709bb1c4155695",
+          "original_result_path": "results/source_receipts/rules_refresh_round67_original_4f20805d.json",
+          "original_result_sha256": "1e74ca4b8ae14a5c9569eb9bf4bcd70d865732a9a8dbc85afc6f4e89d3de2fd4"
+        },
+        "completed_job_id": 146074641865,
+        "job": {
+          "name": "rules-refresh",
+          "started_utc": "2026-12-06T12:06:20Z",
+          "completed_utc": "2026-12-06T12:12:01Z",
+          "conclusion": "success"
+        },
+        "all_pulls_completed": true,
+        "completed_utc": {
+          "Rogerhu12/math-research-public": "2026-12-06T12:11:41.796616+00:00",
+          "Rogerhu12/math-research": "2026-12-06T12:11:46.082798+00:00"
+        },
+        "interval_since_previous_actual_pull_seconds": {
+          "Rogerhu12/math-research-public": 1953.10305,
+          "Rogerhu12/math-research": 1953.230335
+        },
+        "root_readmes_match_previous": true,
+        "public_topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+        "request": {
+          "mode": "single_job_rerun_on_independent_rules_anchor",
+          "requested_utc": "2026-12-06 12:04:00 UTC",
+          "previous_job_id": 146066213509
+        },
+        "artifact": {
+          "id": 15987186418,
+          "name": "q151-extension-47601112973-17-rules-refresh",
+          "bytes": 3124,
+          "sha256": "e67f04ee8359775fe9813be1849f0169879d09a7257b615196bcb0f9be6c4180",
+          "member": "rules.json"
+        },
+        "verbatim_result": {
+          "path": "results/source_receipts/rules_refresh_round68_original_4f20805d.json",
+          "bytes": 1548,
+          "sha256": "a54884251094d17b68bc7b3fabeecff23ecca798ea8d5d38e7c4a61a297e168a",
+          "git_blob": "9941b57dbe546fddfd0318df4dc6c8f4b4c5baca"
+        },
+        "mirrored_manifest": {
+          "path": "results/runs/47601112973/extension-17-rules-refresh/run.json",
+          "bytes": 1562,
+          "sha256": "f574f8f490cdfbeb2babd0f20a7f86fe506fed6d4dda80d88496b1f5f4987b6e",
+          "blob": "9b8603b48760008a83486ac49971999c7877598b",
+          "source_commit": "7d0b973c795c6d7ae4d8b0fdad318d52715bb671"
+        }
+      },
+      "target": "results/source_receipts/rules_refresh_round68_artifact_4f20805d.json"
+    },
+    "round69_request": {
+      "mode": "single_job_rerun_on_independent_rules_anchor",
+      "requested_utc": "2026-12-06 12:34:00 UTC",
+      "previous_job_id": 146074641865,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Action completed."
+          }
+        ],
+        "structuredContent": {
+          "success": true
+        },
+        "isError": false
+      },
+      "ok": true
+    },
+    "round69_run": 47601112973,
+    "round69_attempt": 18,
+    "next_unique_after_round69": "13:04 UTC expected date 2026-12-06"
+  },
+  "current_grip_count": 539,
+  "complete_held_paths": 2,
+  "figure_references": 22
+}
