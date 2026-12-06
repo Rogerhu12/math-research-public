@@ -48,13 +48,14 @@ function shape(z){return B.fromIntervals(z.l.map((row,j)=>[row[0],z.h[j][0]]),z.
 function addError(p,e){p.e=plus(p.e,e);return p;}
 function sample(s,i){return B.make(s.powers.map(row=>row[i]),s.error);}
 function writeArray(fd,array){const bytes=Buffer.from(array.buffer,array.byteOffset,array.byteLength);for(let i=0;i<bytes.length;){const w=writeSync(fd,bytes,i,bytes.length-i);if(!(w>0))throw Error('partial stream write');i+=w;}}
-export function materialRitzCoefficients(packet,directory){
+export function materialRitzCoefficients(packet,directory,{observeLoad=null}={}){
  const runtime=packet.makeRuntime(),pr=projection(),fc9=frozenC9LinearModels(packet.harmonic),nm=packet.checkpoint.normalization,
   cfg=runtime.state,MT0=directedR487Metric(packet.metricData,{eta:0,lambda:cfg.lambda_metric,order:9}),MT1=directedR487Metric(packet.metricData,{eta:1,lambda:cfg.lambda_metric,order:9}),TT=runtime.times.at(-1),
   fd=openSync(join(directory,'ritz-coefficients.bin'),'w'),meta=[],stats=Array(8).fill(0),
   fAbs=1.885e-9,FUP=2.7927e-8,analytic=[18,3,20,45,1.33,850,210,43],wpref=Bfrom(div(scale(I(nm.A),-2),I(nm.reference)));
  const start=Date.now();
- const visitor=visitFinalPhysicalTimeModels(runtime,packet.metricData,{timeOrder:4,withResidual:false,onProgress:o=>{if(o.cells&&o.cells%1000===0)console.log('RITZ_CERTIFIED_COEFFICIENT_PROGRESS '+JSON.stringify(o));},visit(l,r,fs){
+ const visitor=visitFinalPhysicalTimeModels(runtime,packet.metricData,{timeOrder:observeLoad?8:4,withResidual:!!observeLoad,onProgress:o=>{if(o.cells&&o.cells%1000===0)console.log('RITZ_CERTIFIED_COEFFICIENT_PROGRESS '+JSON.stringify(o));},visit(l,r,fs){
+  if(observeLoad)observeLoad(l,r,fs,pr);
   const flags=fs.metricPiece,mt=gTime(flags.model,MT0,MT1),H=fc9(l,r).map(a=>B.fromIntervals([a.value,a.slope],a.error)),
    fields=[fs.v,fs.p,fs.va,fs.Bss,fs.Bst,fs.Btt,fs.W].map(a=>sampleAngularTimeModel(a,pr.basis,O)),K=shape(fs.K),k=shape(fs.k),wi=shape(fs.wi2),w2=B.inverse(wi),
    interval=[I(l)[0],I(r)[1]],chi=Bfrom(mul(step(scale(sub(interval,I('.25')),4)),step(scale(sub(sub(I(TT),I('.25')),interval),4)))),
