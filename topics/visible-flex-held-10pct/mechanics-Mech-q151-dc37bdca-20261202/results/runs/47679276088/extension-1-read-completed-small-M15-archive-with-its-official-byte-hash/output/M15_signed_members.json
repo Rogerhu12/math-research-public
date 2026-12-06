@@ -1,0 +1,43 @@
+{
+  "archive": {
+    "run_id": 47674805680,
+    "job_id": 146162049319,
+    "source_commit": "5d5187bbee108e53d94ad1af11b1c2f73f5e0ced",
+    "archive_id": 15998581229,
+    "archive_name": "q151-extension-47674805680-1-read-a90-M15-same-wall-connected-roots-and-adjacent-measured-barrier",
+    "archive_bytes": 9974,
+    "archive_sha256": "7f567a91761eec949080b507047fb0c257adf0373514e48b9f1e01579a676850"
+  },
+  "members": {
+    "W1_native_material_capture/capture.json": [
+      1447,
+      "90a2156ce5fcd49b3615f737063a4e14c5b885b6af8a103923dd488696c7ab0a"
+    ],
+    "actual_M15_connected_endpoints_and_adjacent_barrier.json": [
+      10361,
+      "8155cf04f49156b552b530ca7c0b78f88fe8f347bfff184da671332a2af10ef1"
+    ],
+    "actual_M15_source_records/minimum-M15-01.json": [
+      2781,
+      "daa8c2b373391bd131e74ba9828cd933f43a019fdc883c679316dc0da23587d1"
+    ],
+    "actual_M15_source_records/minimum-M15-02.json": [
+      1436,
+      "35461891a50dd3cd69ce830350106ee0cc6eb842d0456f087f994e9d9fea94be"
+    ],
+    "actual_M15_source_records/same_middle_M15.json": [
+      2894,
+      "e97ad80c4763c3b761b201b7d3e8bc5396225788e4e397cc09cdc10bb34cd4af"
+    ],
+    "registered_blob_prefetch.json": [
+      20324,
+      "db70cc67ae8b18faff47e6b3fc7fb5118340c087d60dd75bd2d2ab7e2bbc2a7b"
+    ],
+    "registered_blob_prefetch_summary.json": [
+      800,
+      "fabc92bad72b3b068d3ca7bcbdf83202f3941b450bf147c992515a8b05853655"
+    ]
+  },
+  "original_bytes": 9974,
+  "sha256": "7f567a91761eec949080b507047fb0c257adf0373514e48b9f1e01579a676850"
+}
