@@ -194,6 +194,10 @@ def main():
                   "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
     catalogs += (("archived_identical_registered_source_copies_270_03_4f20805d.json",
                   "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_retained_sources_and_completed_operations_274_01_4f20805d.json",
+                  "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_retained_sources_and_completed_operations_274_02_4f20805d.json",
+                  "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
     for filename, schema, member in catalogs:
         registry = receipts / filename
         if not registry.exists():
@@ -203,6 +207,8 @@ def main():
             raise ValueError("Different registered source timing and cache reports")
         if member == "completed_publication_transaction":
             registered_digests = {
+                "archived_retained_sources_and_completed_operations_274_01_4f20805d.json": "3cb2657afc10358f6d06ea2e31543a26210dfcb5e2e1dab90592b4ef44b7f4cd",
+                "archived_retained_sources_and_completed_operations_274_02_4f20805d.json": "18d8316f666f7e9ec5e43d8a3427dc0beafd5f623fc2f24ca52a4558d92826b5",
                 "archived_copied_chronological_node_receipts_4f20805d.json": "1f89b2d37787cbffcdc0a808ea2a42b934608c7510e20cfd813b884ddd9149f4",
                 "archived_copied_chronological_node_receipts_second_set_4f20805d.json": "93098747dcdc50c18212228e293311d074c0c74d9e1c06d82b3c664bebb25d1a",
                 "archived_identical_registered_source_copies_270_01_4f20805d.json": "fdfe8bccf636a8789cc72988cc5e4e557bbad9f04375bc6c35ed3b132d7e6661",
@@ -337,7 +343,7 @@ def main():
                                          and name.parent == Path("parameters")
                                          and re.fullmatch(r"exact_[A-Za-z0-9_]+_4f20805d\.json", name.name) is not None)
             if item.get("record_type") == "completed_publication_source":
-                original_sources = (isinstance(batch, str) and batch.isdecimal() and 246 <= int(batch) <= 264
+                original_sources = (isinstance(batch, str) and batch.isdecimal() and 246 <= int(batch) <= 270
                                     and name.name == "public_batch_" + batch + "_sources_4f20805d.json")
             workflow_census = (item.get("record_type") == "workflow_census" and name.parent == Path("results")
                                and name.name in ("extension_workflow_census_0133_4f20805d.json",
@@ -395,6 +401,39 @@ def main():
                 parts = name.parts
                 retained = Path(item["retained_regular_path"])
                 approved_members = {
+                    "D150_actual_material_reference_component_comparison.json",
+                    "D150_original_reference_recovery.json",
+                    "actual_30deg_connected_minimum.json",
+                    "actual_30deg_connected_saddle.json",
+                    "angular_summary.json",
+                    "common_wall_M9_embedding.json",
+                    "curve_identity.json",
+                    "field/progress.json",
+                    "field/terminal.json",
+                    "fields/i11/correction/progress.json",
+                    "fields/i11/material_midpoint_responses.json",
+                    "fields/i13/correction/progress.json",
+                    "fields/i13/material_midpoint_responses.json",
+                    "history_identity.json",
+                    "independent_275_replay.json",
+                    "initial.json",
+                    "minimum/minimum-M13-01.json",
+                    "minimum/minimum-M13-02.json",
+                    "minimum/same_middle_M13.json",
+                    "phase_comparison.json",
+                    "phase_history_start.json",
+                    "points/cycle_001/point_result.json",
+                    "points/cycle_002/point_result.json",
+                    "points/cycle_003/point_result.json",
+                    "points/cycle_004/point_result.json",
+                    "points/cycle_005/point_result.json",
+                    "points/cycle_005/progress.json",
+                    "points/cycle_071/material_increment_predictor.json",
+                    "registered_chord_field.json",
+                    "return_face_135/original_point_result.json",
+                    "saddle/same_middle_M13.json",
+                    "signed_source_coordinate_replay.json",
+                    "source_path_progress.json",
                     "D150_homothety.json",
                     "archived_frame_replay.json",
                     "archived_harmonic_control_replay.json",
