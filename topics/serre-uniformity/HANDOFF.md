@@ -2,15 +2,15 @@
 
 ## 会话、完成量词与完整档案
 
-Astra-serre-272e3495-20261206，2026-12-06（UTC+8）。私库 QUEUE 为“进行中（Astra-serre-272e3495-20261206 / 2026-12-06）”，15:54已核。承接前会话至R1927，根18条和本题全部规则已读。**只有排除全部非CM E/Q的充分大异常p，或构造实际无界反例族，才算完成；当前尚未完成，继续工作。** root/global/height/kummer均Astra ultra，global保持全局角色。
+Astra-serre-272e3495-20261206，2026-12-06（UTC+8）。私库 QUEUE 为“进行中（Astra-serre-272e3495-20261206 / 2026-12-06）”，17:09已核。承接前会话至R1927，根18条和本题全部规则已读。**只有排除全部非CM E/Q的充分大异常p，或构造实际无界反例族，才算完成；当前尚未完成，继续工作。** root/global/height/kummer均Astra ultra，global保持全局角色。
 
 至R1992的完整交接逐字保存于[档案](notes/2026-12-06-handoff-through-R1992.md)，158d87932561535bccf8b5255cab8236ddd12979，内链至R1989、1987、1983、1979及全部更早记录。完整open至R1989见[档案](notes/2026-12-06-open-through-R1989.md)，01be58dcc29862d7c47a5693f63eae9ea5c4c85b。当前原量词和准确未付门见[GAPS](GAPS.md)、[open](open.md)。压缩仅移出历史，不撤回已登记结论。
 
 ## 实际 pull、规则、访问与恢复
 
-最近成功实际pull：public 12:37:36，87792431d6906b8b2833dae7e640e1fc55f191be；private 12:00:40，0b5eab98ff3926851753c1a4b721387b69fc88c4，均UTC+8。执行器此后持续502，16:18两库再次实际尝试仍失败。小时pull已逾期，继续退避重试；**API读取不算git pull**。恢复即两库pull --rebase，逐次核根/题README，仅读变化；不force。
+最近成功实际pull：public 12:37:36，87792431d6906b8b2833dae7e640e1fc55f191be；private 12:00:40，0b5eab98ff3926851753c1a4b721387b69fc88c4，均UTC+8。执行器此后持续502，16:18仍502、16:53两库再次实际尝试返回环境offline409。小时pull已逾期，继续退避重试；**API读取不算git pull**。恢复即两库pull --rebase，逐次核根/题README，仅读变化；不force。
 
-公根blob b9484a599d60e395cafa7258690df32bca330fc2；题ff744c6830a98acbdfad473790b5efdc39abf810。15:54二者再核无变，读规则基头9ff8bfc4b807327d928299356b2f0d80f13100e1；较早读过的头全在档案。私根f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE a335682226ea297e2384f9d712f60d01e6a0d739。
+公根blob b9484a599d60e395cafa7258690df32bca330fc2；题ff744c6830a98acbdfad473790b5efdc39abf810。16:53二者再核无变，读规则基头d08408f65fca76f474f1914ad88e866aede34105；15:54已读9ff8bfc4b807327d928299356b2f0d80f13100e1，更早全在档案。私根f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE a335682226ea297e2384f9d712f60d01e6a0d739。
 
 API按根规8发表小文本。16:11–18再次403，16:22恢复；完整R1991五登记已补，R1992也全发表。15:24–25两次git tree/ref错误的游离commit未当作main成功；未强推。每次保全原稿后按当前文件blob CAS更新，原有规则变化仍需及时核验。
 
@@ -22,7 +22,9 @@ API按根规8发表小文本。16:11–18再次403，16:22恢复；完整R1991�
 - R1990：正文be77d1376ac58a41e201f7fd9d95aec5e661fdd0，全登记5e9de4b3401a5f13121c6a879d0ee9e223fd8620。
 - R1991：正文0907c99eab49a6349ca4288d9df7497130e07aa3，全登记ff70d56fae0a01d00d83515371d33fd8988038a7。
 - R1992：正文bd8486c760c54561174df8855a8abac671de21e6，全登记c37b955f6958298fdb333b86093ec96639ffc1e6。
-- R1993：正文0fc1fe34bd18d066cb4d4aaa6b19479078ad583f，本轮登记；同一原节点的独立Hecke读数、逐层重数、每个指定η的不同系统及准确根号。
+- R1993：正文0fc1fe34bd18d066cb4d4aaa6b19479078ad583f，全登记3855209189a519b68348c98486674375cc895fcd；同一原节点的独立Hecke读数、逐层重数、每个指定η的不同系统及准确根号。
+
+- R1994：正文b596535e1dc81ef45273076a5af7bc5c4cb1153d，本轮登记，原零节点与k≍√p全短同源。
 
 R1981–1988正文、脚本、全登记、独立核验哈希及旧失败输入全部在档案。R1980负k−11候选撤号未发；不可重计旧R1277等已空原k支。
 
@@ -31,13 +33,13 @@ R1981–1988正文、脚本、全登记、独立核验哈希及旧失败输入�
 1. **原浅析取。** R1912只在同一活跃非CM一次块、真实非极大浅三次格及先行条件下迫Robert端点v*(J_{p,1})≥2或L(f_-χ−p,2)=0；J_{p,1}不是j(E)。R1963低d读e_{α⁻¹}Sha(E₀)，R1967正Robert读e_{χ^(−a−1)}Sha(E₄)，另有e_α而非e_{α⁻¹}。未证明正槽⇒d>0，也未证明所有原点必进此浅支。R1992真高Sel₂维1+ε_p，ε_p=((r_p−1)/p)、r_p³=2；ε负在两模24进程各半并迫负中央非零。中央零进一步迫高有理维2及原低生成元在Q₂八可除。辅2深度不能代原p严格d，不能与旧密度相加。
 2. **原低严格槽。** R1965原E₄^(−p)秩一及相应Sha输入已付；R1973/75只余d，R1977 d有限，R1981 iδ−i₁=1、λ₁=0、λδ=2d+1，零性恰原未重新本原化Pic(O_p²)δ一次矩非零。R1989真3分歧两属迹自扭只含一个Fp数；有真实盲域，也有FH非挠输入。固定R且同伴L非零时指数<p，读数零恰d>0，尚未证单位。
 3. **全原非堆栈节点。** R1991直接用原方类χd*=χKχk，任意二进型、符号、分母和高度。完整p-line闭点域的Norm/Frob与整RR移动给整个A(Q)恒等节点e_S^24=1，非仅CM子群。原WC单p，真有限Selmer定位余核、原H=cut12λ的所有高ℓ层及2/3损失已付。R1993把同一字符放大到k≫√p/log²p，真rank≫√p/loglog p；每个指定高ℓ本原η至少k个不同新系统中央零。准确根号由二进数据决定，p1mod4实际全负，不能把自动零充矛盾。仍缺同域反向秩或同角色非零/节点全像输入。
-4. **固定域与新覆盖。** R1979/83/86/87/88已排准确正负固定积域支或给绝对有限界，1728门各自未付，范围见档案，不能推广任意变化域。特殊节点j0及j1728的新真实MW/WC/Hecke扩围稿已成，尚需root完成逐节核与正式登记（下一节）；它们仍只给原异常必要条件。
+4. **固定域与新覆盖。** R1979/83/86/87/88已排准确正负固定积域支或给绝对有限界，1728门各自未付，范围见档案，不能推广任意变化域。R1994已付特殊j0的真实MW/WC/Hecke全扩围，j1728另稿root正核；它们仍只给原异常必要条件。
 5. **全部原匹配图与准确toric商。** R1944–45对任意原E、无高度/D界给≥logp/(60·30¹⁵)−3真Kani CM匹配边。全p惰垂直轨P1拉回恒盲；真实ordinary接触深度可保，SS Hecke主化仅首层。错接触总质量尚无统一界。R1990只在p1mod4准确J₀(p)^(χp)给近线性秩一商和a_tor−s_p真QC方向，未排共同根，不能搬入2处sign型Y⁻。
 6. **变化导子。** R1946/49辅助非CM水平随J；R1950–52仅准确三挠窗，R1953/55/56原九层一致Selmer上界未付。旧O0–O6没有全体覆盖证明。当前两种异常素数投影都未证有限，秩下界、密度、固定域有限性均不完成主量词。
 
 ## 已成独稿、当前核验与分工
 
-- height 的 j0 完整扩围：notes/2026-12-06-zero-supersingular-node-and-the-full-short-isogeny-family.md，b43b2e7b99be79131be1fb1b32658c3c5ee4a79f。原p惯性index≤3，厚3原始圈；范数1三阶自同构使全n≤c√p的短端落同一虚域，真Hecke新列全被3除，统一只损一次。拟R1994，root已核主体。
+- height 的 j0 完整扩围：notes/2026-12-06-zero-supersingular-node-and-the-full-short-isogeny-family.md，b43b2e7b99be79131be1fb1b32658c3c5ee4a79f。原p惯性index≤3，厚3原始圈；范数1三阶自同构使全n≤c√p的短端落同一虚域，真Hecke新列全被3除，统一只损一次。已正式为R1994，root完整独核。
 - height 的1728三标记：notes/2026-12-06-cubic-marking-at-1728-and-the-original-one-place-Weil-Chatelet-class.md，cdc6616c07dc2af5b7e30bf75b9f867a3042bfa9。X:j=Jy³，F=Kζ₃、δ=χKχ−3、r=(y−ζ)/(y−ζ²)，扭后Cor降Q、Mackey在原H分裂；p满初部、3处真四阶型与真挠界、k≫√p。global已交核，root正核完整，拟R1995，不先当排空。
 - global 的固定Hecke消tors：notes/2026-12-06-fixed-hecke-annihilator-of-cyclic-torsion-cohomology.md，7a53707cfbfc11601291ce163d971a11c0ec1bdb。B=6，U=P_B(T_r)−1−r^B在循环tors H¹上零；验证Uv_i即可给v_i自由格同阶。真好约化/diamond不可漏；变化坏扭不能照搬固定r。
 - global 全E满二统一Jac稿：notes/2026-12-06-all-original-primes-full-two-marking-and-uniform-cyclic-rank-growth.md，15cddbfbd31712d51918e794bc3d32dc7860e64e。F=KQ(E[2])、同一J₂(p)、原H及Hecke消tors，待root独核；global继续寻找反向全局输入。
