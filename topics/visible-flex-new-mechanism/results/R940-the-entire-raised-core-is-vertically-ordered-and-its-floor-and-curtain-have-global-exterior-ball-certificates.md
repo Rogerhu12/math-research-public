@@ -102,11 +102,11 @@ T_0=r_s+R=1.0001>S,\qquad
 y_0=f_0'/\sqrt{1+(f_0')^2},\qquad
 y=y_0+.16S_7((\rho-.55)/.6).
 \]
-The symbol \(S_7\) denotes the clipped degree-seven step, to distinguish it from the ball radius. Throughout the actual radial domain,
+The symbol \(S_7\) denotes the clipped degree-seven step, to distinguish it from the ball radius. For \(\rho>p_0\),
 \[
 0\le y<1,\qquad y'\ge-1/T_0>-1/S.
 \]
-Indeed \(y_0'=-\kappa_{\rm roll}/(1+R\kappa_{\rm roll})\ge-1/T_0\), and the added step has nonnegative derivative.
+Indeed \(y_0'=-\kappa_{\rm roll}/(1+R\kappa_{\rm roll})\ge-1/T_0\), and the added step has nonnegative derivative. At the true vertical neck endpoint, \(y(p_0)=1\) and the graph slope is infinite. Every ball conclusion below extends there by the continuous closed-ball limit as \(t\downarrow p_0\); no finite graph slope is assumed at that endpoint.
 
 ### The ball lies below the entire new floor
 
