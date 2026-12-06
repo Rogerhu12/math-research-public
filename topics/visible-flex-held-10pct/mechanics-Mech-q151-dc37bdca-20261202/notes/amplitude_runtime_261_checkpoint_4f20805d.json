@@ -4,7 +4,7 @@
     "path": "notes/amplitude_runtime_260_checkpoint_4f20805d.json",
     "sha256": "66c0e125e2f7214a21a4220b167386cfb0dc60bd8206a194c908c8c6673e1e9d"
   },
-  "utc": "2026-12-06 09:50:00 UTC",
+  "utc": "2026-12-06 09:59:30 UTC",
   "main_261": "4b58f87bf22f9ea5f3430961c851a5a9ab99a277",
   "measured_H1_a30_intermediate": [
     "20190891a2f99b3788ca62e5493df1b1118140d6",
@@ -58,5 +58,29 @@
     "sha256": "fdac216789d5eb1ba1617239eb8dc9db65fda5f1f90adc3d91a4270152bda216",
     "interpretation": "Additional affine coordinate is an actual coefficient constraint. The positional component is numerically close to represented, its local marker radial second derivative survives, and the four middle/saddle work signs exceed first order summation error. Schur stiffness is unresolved. State the fixed-chord and finite-source scope on reported h_c."
   },
-  "current": "Root alone polls job statuses. Wait for actual H1a60 and the already running 30/60 M11 fold, 45 upper flank, 60 M11 saddle, 90 M15 pair, 90 M13 new wall or H6/30 three windows before formal or continuation. No physics duplicated."
+  "current": "Root alone polls job statuses. Wait for actual H1a60 and the already running 30/60 M11 fold, 45 upper flank, 60 M11 saddle, 90 M15 pair, 90 M13 new wall or H6/30 three windows before formal or continuation. No physics duplicated.",
+  "Q4_original_archive_readers": {
+    "M13_next_positive_thickness": [
+      "0cddddf388f0fc45587283c4810d569b4c140c2f",
+      "checkpoint/mech-q151-4f20805d-am-m13-thinner-wall-original-read",
+      [
+        [
+          "scripts/read_a90_M13_second_positive_wall_and_original_endpoint_sections_4f20805d.py",
+          8005,
+          "11860f4d4d27b6ff6faebf0d0b3c336e89e44f3b13f3b44be9a8168843a603b4"
+        ]
+      ]
+    ],
+    "M15_at_h_00218": [
+      "d4b36ca9aa72f3fc3630d65d69beb23b931b227b",
+      "checkpoint/mech-q151-4f20805d-am-M15-actual-source-pair-read",
+      [
+        [
+          "scripts/read_a90_M15_actual_roots_and_adjacent_barrier_from_saved_sections_4f20805d.py",
+          8126,
+          "b7c0dd9f43f1174f4ca5149e388ecd18d6112c830bad389de477c1c31fffcdb0"
+        ]
+      ]
+    ]
+  }
 }
