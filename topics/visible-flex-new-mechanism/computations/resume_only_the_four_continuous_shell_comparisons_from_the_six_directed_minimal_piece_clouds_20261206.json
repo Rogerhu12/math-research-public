@@ -1,0 +1,37 @@
+{
+  "source_git_blob": "3cde291cc014adff26ff7a904325105e3753edfd",
+  "original_artifact": 15964140837,
+  "original": "output/paid/directed-hard-read-3.65-True.npz",
+  "original_sha": "54e476ab897de941c18c1a122a16ab97c1779fa5d38450904459dd6cdb6d5cf2",
+  "pose_from": 15968569237,
+  "Q": [
+    [
+      0.9992358853341536,
+      0.039079888418814004,
+      -0.0006385778290451539
+    ],
+    [
+      -0.03907878287658123,
+      0.9992347527323104,
+      0.0016606206320664767
+    ],
+    [
+      0.0007029860281134081,
+      -0.001634396883156053,
+      0.9999984172774838
+    ]
+  ],
+  "d": [
+    0.00028053444733793935,
+    -0.001943324828603985,
+    -0.0003326332740990499
+  ],
+  "radial": 80,
+  "az": 16384,
+  "meridian_refinements": 6,
+  "support_refinements": 12,
+  "open_leaf_limit": 12,
+  "resume": "output/paid/continuation.json",
+  "previous_directed": 15969591802,
+  "previous_sha": "6d871428ee89db70a6cb8402468972b431590661f8beaf05ab79759a879f35bc"
+}
