@@ -1,0 +1,8 @@
+{
+  "source_commit": "8e734897240419352d00c1a2616817da2c56c267",
+  "retained_current_manifest": "results/runs/47679276088/extension-1-read-completed-small-contact-archive-with-its-official-byte-hash/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2071,
+  "tracked_directory_before_bytes": 199857764,
+  "registry_sha256": "ab7f35fe3556a8ebb2ff44cc170cf887da284b82615614f2bc6cfb3ba4509c3e"
+}
