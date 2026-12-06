@@ -363,3 +363,8 @@ R1349源122dab6accb8e3c1c078ba606c75b301fed19138、证76ccbe17e73e63ff16e2e8bb0b
 ## 2026-12-06 Astra-larger-199e704e：R1352非平面腰的真实连续控制
 
 在R1213整平rectifying公式中选具体有理Fourier中心线，8192闭区间、84-bit有向整数核实付宽.28整个带的J>.63697、主曲率<3.215125、支持>.69995及两项正圆柱投影Jacobian，得含边界嵌入和精确平度量。四个实际等弧标签的交替向量与假定同闭体的两固定极给含O(3)材料下界2Ha/√(H²+a²)，a=1.3时>.6578；固定极、两肩、整闭族、全管与像差尚未构造，不把条件下界当完成。GAPS保持旧正文并补同物肩双证、实际桥缺口、两独立完整母帽与这条新腰的身份分离。
+
+
+## 2026-12-06 · Three completed source reports recovered
+
+Actual push runs47587724620/47587724673 reproduced the cached-pulse20524B, pulse16637B and initial-laws-geometry17738B source reports exactly. Only these completed derived JSON outputs are retired under root15; all source programs, four actually generated adapters, independent inputs, historical consumers and active/unknown/final states remain. Permanent commands, identities and three successful artifacts: [recovery](notes/2026-12-06-three-source-preparations-recovery.md).
