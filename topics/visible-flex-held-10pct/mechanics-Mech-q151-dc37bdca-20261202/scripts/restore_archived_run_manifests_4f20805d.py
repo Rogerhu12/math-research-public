@@ -202,6 +202,8 @@ def main():
                   "q151-retained-preservation-members-and-closed-run-operations-v1", "completed_publication_transaction"),)
     catalogs += (("archived_saved_field_index_members_and_completed_runtime_reports_276_02_4f20805d.json",
                   "q151-retained-preservation-members-and-closed-run-operations-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_completed_numerical_block_member_indexes_276_4f20805d.json",
+                  "q151-completed-fold-block-member-locations-v1", "completed_publication_transaction"),)
     for filename, schema, member in catalogs:
         registry = receipts / filename
         if not registry.exists():
@@ -211,6 +213,7 @@ def main():
             raise ValueError("Different registered source timing and cache reports")
         if member == "completed_publication_transaction":
             registered_digests = {
+                "archived_completed_numerical_block_member_indexes_276_4f20805d.json": "5a027bcd142395a07c1383d70556efa21f0e5999869d305d3e25436b32036c8b",
                 "archived_saved_field_index_members_and_completed_runtime_reports_276_01_4f20805d.json": "5c71172416c34f41a6995975312fda0f4f7c37c364624816b3a99ddcf0e0f39e",
                 "archived_saved_field_index_members_and_completed_runtime_reports_276_02_4f20805d.json": "9f67e29c6bd608f09ca6936cb149fb569d6f796edc759587585ef31d22bdc1fb",
                 "archived_retained_sources_and_completed_operations_274_01_4f20805d.json": "3cb2657afc10358f6d06ea2e31543a26210dfcb5e2e1dab90592b4ef44b7f4cd",
@@ -403,6 +406,16 @@ def main():
                 output_document = (len(parts) >= 6 and parts[4] == "output"
                                    and item["record_type"] != "publication_merge_receipt")
                 source_statistics = in_case and name.name in allowed_names and (case_document or output_document)
+            if item.get("record_type") == "completed_fold_chunk_manifest":
+                parts = name.parts
+                source_statistics = (
+                    len(parts) == 12 and parts[:2] == ("results", "runs") and parts[2].isdigit()
+                    and parts[3].startswith("extension-1-a") and parts[4:6] == ("output", "points")
+                    and parts[7] in ("G3", "G5") and parts[8:10] == ("states", "blocks")
+                    and re.fullmatch(r"(?:fast_inner_eg_[0-9a-f]{64}|full_section|embedded_incremental_material_work|directional_derivatives)", parts[10]) is not None
+                    and parts[11] == "index.json" and item["index_schema"] == "q151-source-fold-blocks-v1"
+                    and item["blocks"] == (328 if parts[7] == "G3" else 556)
+                    and re.fullmatch(r"[0-9a-f]{64}", item["source_contract"]) is not None)
             if item.get("record_type") == "archived_field_shard_index":
                 parts = name.parts
                 source_statistics = (
