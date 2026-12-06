@@ -1,0 +1,43 @@
+{
+  "case": "K81_M13_connected_pair",
+  "role": "saddle",
+  "physical_registration": [
+    "parameters/read_a30_K81_M13_actual_connected_sections_at_the_measured_M11_pair_thickness_4f20805d.json",
+    "d5cefbf1001e5205c701eb1a0ed574e8c1af2851c908844d32262f4eadeb7935"
+  ],
+  "measured_report": [
+    "results/runs/47712100813/extension-1-read-a30-K81-M13-actual-connected-sections-at-the-measured-M11-pair-thickness/output/a30_K81_M13_actual_connected_sections_and_signed_barrier_at_00365.json",
+    "d7de69a0d4559523430729a31bcbded038f3dfd5646de7758cdfcd1ad5fb1040"
+  ],
+  "restore_operator_sha256": "ee71e99d410145b92a6a1c2512f3c668b698b3448c671e0d04bb86f305853e49",
+  "contract": "5ffe9e370f455cd57d8533494b9fb6bca4a2c7137658ce0d168e6cb4fc20e086",
+  "numerical_report": "a30_K81_M13_actual_well_and_saddle.json",
+  "common_negative": "bdc5b88562a40210eb3455b28cbb2704b79544f774f043a2d3eed2c19c7d9652",
+  "records_key": "source_records",
+  "sections": {
+    "same_middle_M13": [
+      "results/runs/47712100813/extension-1-read-a30-K81-M13-actual-connected-sections-at-the-measured-M11-pair-thickness/output/actual_K81_M13_source_records/same_middle_M13.json",
+      "f196f83b97402e471167cf00e7ee33bf540fa4ad0c0ab01039c56fd285f1085c"
+    ]
+  },
+  "progress": {
+    "progress": "points/same_middle_M13/G5/progress.json",
+    "progress_sha256": "ce9b89f8ea14f05a9966641b24b8979666ddb87b9beb0a43718c3d10d472bae8",
+    "state": "bdc5b88562a40210eb3455b28cbb2704b79544f774f043a2d3eed2c19c7d9652",
+    "x": "7370ff50978c9f770e3703322ed089c54dfd66109777ba2e743e66dc597a4993",
+    "parent": {
+      "C_mm": 6.76198212952455,
+      "incoming_h_mm": 0.00365,
+      "predicted_C_mm": 6.76198212952455,
+      "state": "points/same_middle_M13/G3/states/531b3aa3fb9563b849ef5498a5102dedfea5285aceda87e3fea0ed55428ff975.npz",
+      "state_sha256": "531b3aa3fb9563b849ef5498a5102dedfea5285aceda87e3fea0ed55428ff975",
+      "x_sha256": "7370ff50978c9f770e3703322ed089c54dfd66109777ba2e743e66dc597a4993"
+    },
+    "index": "points/same_middle_M13/G5/states/blocks/full_section/index.json",
+    "index_sha256": "2fa59089899dee56e2b550d5bb3583c177b622014a7290735e8edcff308bbc8b",
+    "source_contract": "1e36d2a52607506844f6c9a012abacfc94fc5d53573fa6c4af73d1cbb774ae64",
+    "completed": 556,
+    "total": 556,
+    "phase": "full_section"
+  }
+}
