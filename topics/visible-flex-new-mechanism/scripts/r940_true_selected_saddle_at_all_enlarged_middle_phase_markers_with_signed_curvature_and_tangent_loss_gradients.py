@@ -24,7 +24,7 @@ def field(x,n,nr,out=None,save=False):
         np.savetxt(src,np.c_[MODES,x.reshape(-1,4)],header=str(len(MODES)),comments='',fmt='%.17g')
         for i in (-1,1):
             for j in (-1,1):
-                subprocess.run(['./axis_model',str(pre)+f'-{i}-{j}',str(CUT),str(Q-CUT),'0',str(n),str(i),str(j),'0','1.23',str(src)],check=True,capture_output=True)
+                subprocess.run(['./axis_model',str(pre)+f'-{i}-{j}',str(CUT),str(Q-CUT),'0',str(n),str(i),str(j),'0','1.09',str(src)],check=True,capture_output=True)
         develop.prior.Q=CUT;develop.prior.WIDTH=Q-CUT
         chart=develop.PhysicalChart(pre,n)
         u=np.arange(192)*2*np.pi/192+np.pi/4
