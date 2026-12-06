@@ -62,7 +62,11 @@ def fields(data,ci,full):
     ids=np.arange(last+1) if full else np.unique(np.r_[np.linspace(0,last,19).astype(int),last])
     js=np.arange(len(data["u"])) if full else np.arange(0,len(data["u"]),4)
     X=data["six"][ids,0][:,js].reshape(-1,3)*np.array([1,1,-1])
-    N=data["frame"][ids][:,js,...,2].reshape(-1,3)*np.array([-1,-1,1])
+    normal=data["frame"][ids][...,2][:,js]
+    tangent=data["six"][ids,1][:,js]
+    if normal.shape!=tangent.shape:raise ArithmeticError(("material shape",normal.shape,tangent.shape))
+    if np.max(np.abs(np.sum(normal*tangent,axis=-1)))>2e-10:raise ArithmeticError("normal must match its own radial tangent")
+    N=normal.reshape(-1,3)*np.array([-1,-1,1])
     four=data["six"][last,0,np.arange(4)*len(data["u"])//4]*np.array([1,1,-1])
     return X,N,four,float(data["curvature_bound"][:last+1].max()),float(data["s"][last])
 def read(z,field,hvalue=None,save=False):
@@ -101,29 +105,23 @@ def main(config,out):
     start=time.perf_counter();cfg=json.loads(config.read_text());out.mkdir(parents=True,exist_ok=True)
     write(out/"restore-receipt.json",restore(cfg["parent"],out/"retained"))
     with np.load(out/"retained"/"d025-c040-disk-and-jets.npz") as f:data=dict(f)
-    resume=out/"resumed-first-cut"
-    write(out/"resume-receipt.json",restore(cfg["completed_first_cut"],resume))
+    # The previous run used mixed advanced indices that permuted the normal
+    # array relative to material positions. Its scores are withdrawn. Restore
+    # the original validated fields, now extract the normal column BEFORE the
+    # angular advanced index, and check the already proved horizontal baseline.
+    baseline,_=read([np.pi,0,.4,.410],fields(data,3,True),hvalue=-.8214752,save=True)
+    write(out/"horizontal-material-pairing-regression.json",baseline)
+    assert baseline["inside_ball_diameter"]<4.10,baseline
+    assert min(baseline["cross_gaps"])>.018,baseline
+    assert min(baseline["upper_ordinary_gaps"]+[baseline["upper_opposite_gap"]])>-1e-7,baseline
+    print("TRUE_NORMAL_HORIZONTAL_BASELINE",json.dumps(baseline),flush=True)
     rows=[]
     for ci in (2,3):
-        if ci==2:
-            with np.load(resume/"actual-tilted-double-cut2.npz") as old:saved=dict(old)
-            # The actual optimized mirror and both whole hard fields survived the
-            # JSON scalar failure. Restore them; do not repeat that optimization.
-            full=fields(data,ci,True)
-            rec,_=read(saved["parameters"],full,hvalue=float(saved["plane_height"]),save=True)
-            hist=json.loads((resume/"new-plane-history-cut2.json").read_text())
-            rec.update(cut_index=ci,working=hist[-1],physical_evaluations=0,
-                       restored_completed_geometry=True,recomputed_lost_scalar_aggregates=True)
-            np.savez_compressed(out/"actual-tilted-double-cut2.npz",**saved)
-            write(out/"new-plane-history-cut2.json",hist)
-            rows.append(rec);write(out/"summary-so-far.json",rows)
-            print("RESTORED_TILTED_DOUBLE",json.dumps(rec,allow_nan=False),flush=True)
-            continue
         field=fields(data,ci,False);B=field[3];hist=[]
-        # A positive minimum tilt keeps this run separate from the horizontal
-        # plane search already owned by the global construction. Both sides of
-        # the retained disk are allowed; its outward normal is not changed.
-        bounds=[(.025,np.pi-.025),(0,np.pi/2),(.005,.80),(.30,.9995/B)]
+        # Search actual nonhorizontal planes near the previously proved side.
+        # The material-paired normal is retained, and the horizontal baseline
+        # only checks this corrected indexing; it is not a new disk integration.
+        bounds=[(np.pi-.35,np.pi-.0001),(0,np.pi/2),(.005,.80),(.385,min(.413,.9995/B))]
         best=[1e30,None,None]
         def fun(z):
             rec=read(z,field)
@@ -132,7 +130,11 @@ def main(config,out):
                 best[:]=[val,np.array(z),rec]
                 hist.append(dict(parameters=list(map(float,z)),**rec))
             return val
-        opt=differential_evolution(fun,bounds,popsize=10,maxiter=90,tol=.0001,seed=906731+ci,workers=1,polish=False)
+        seed=np.array([np.pi-.002,np.pi/4,0.,.410])
+        ee=np.array([np.sin(seed[0])*np.cos(seed[1]),np.sin(seed[0])*np.sin(seed[1]),np.cos(seed[0])])
+        seed[2]=float((field[0]@ee).min()+.8214752)
+        fun(seed)
+        opt=differential_evolution(fun,bounds,popsize=12,maxiter=110,tol=.0001,seed=906751+ci,workers=1,polish=False,x0=seed)
         fine=minimize(fun,opt.x,method="Nelder-Mead",bounds=bounds,
                       options={"maxfev":1600,"xatol":1e-8,"fatol":1e-9,"adaptive":True})
         z=best[1];coarse=best[2];full=fields(data,ci,True)
