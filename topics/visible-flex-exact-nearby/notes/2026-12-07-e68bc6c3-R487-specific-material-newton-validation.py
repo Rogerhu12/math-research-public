@@ -19,7 +19,7 @@ def bounds_record(q):
     c=(lo+hi)/2
     return c,np.nextafter(max(c-lo,hi-c)+FEE*(abs(lo)+abs(hi))+TINY,np.inf)
 def norms(a,axis=None):return np.sqrt(np.sum(a*a,axis=axis))*(1+FEE)+TINY
-def main(m,head,clock,coeff,force,fmeta,dest,cap,base):
+def main(m,head,clock,coeff,force,fmeta,dest,cap,base,rz):
     grid=np.array(head['grid']);anchor=head['anchor'];e=m+1;j=np.arange(e);weights=np.where(j,.5,1.);omega2=1+9*j*j;T=grid[-1]
     raw=np.load(dest/('newton-m%d.npy'%m));y=raw[:-2].reshape(len(grid),e,1);eta,kappa=raw[-2]/16,raw[-1]
     left=np.load(dest/('selected-m%d.npz'%m))['left'];leftField=left[:-2].reshape(len(grid),e,2)
@@ -97,7 +97,6 @@ def main(m,head,clock,coeff,force,fmeta,dest,cap,base):
     gauge=norms(np.array([abs(y[0,0,0]-y[-1,0,0])+4.419e-16,abs(ga@y[anchor,:,0])+8.747e-17]))
     angles=np.sqrt(weights*np.sqrt(omega2))
     deltaU=norms(np.array([bulk+edge+extra,gauge]))*(1+2*FEE)+1.e-22
-    rz=([.000021363,.0000338593] if m==3 else [.000063894,.000098538])
     for k in range(2):
         q=leftField[0,:,k]*bs0[:,0]+leftField[-1,:,k]*bn0[:,0]
         direct[k]+=math.fsum(q)
@@ -115,5 +114,19 @@ if __name__=='__main__':
     cap=json.loads((dest/'refined-polar-source.json').read_text());base=json.loads((here/'2026-12-07-e68bc6c3-R487-continuous-green-and-signed-forcing-receipt.json').read_text())
     raw_log=(dest/"newton-frame-selection.log").read_text().splitlines()
     accepted=[json.loads(x.split(' ',1)[1]) for x in raw_log if x.startswith("DIRECT_PHYSICAL_SOURCE_ON_SELECTED_FRAME ")]
-    if {a["m"] for a in accepted if a["oldFrameByteIdentity"]}!={3,7}:raise ValueError("selected frames differ from the certified old Ritz directions")
-    for m in [3,7]:print("ACTUAL_PARTICULAR_NEWTON_VALIDATION "+json.dumps(main(m,head,clock,model,force,fm,dest,cap,base),separators=(',',':')),flush=True)
+    selected={a["m"]:a for a in accepted}
+    if set(selected)!={3,7}:raise ValueError("missing the physical source frames")
+    for m in (3,7):
+        if selected[m]["oldFrameByteIdentity"]:
+            rz=[.000021363,.0000338593] if m==3 else [.000063894,.000098538]
+        else:
+            # A different BLAS can change frozen singular vectors. Enclose these
+            # exact dyadics anew before using them in a directional assertion.
+            sig=[.000426481091,.002684648048] if m==3 else [.000710757332,.001449766121]
+            evidence=core.material_verify(dest,m,sig,model,clock,head)
+            evidence.update({"leftHash":selected[m]["newLeftHash"],"rightHash":selected[m]["newRightHash"]})
+            print("NEW_PHYSICAL_RITZ_FRAME_VALIDATION "+json.dumps(evidence,separators=(',',':')),flush=True)
+            rz=evidence["zeroNodalDerivativeDualUpper"][2:]
+        result=main(m,head,clock,model,force,fm,dest,cap,base,rz)
+        result.update({"leftHash":selected[m]["newLeftHash"],"rightHash":selected[m]["newRightHash"],"oldFrameByteIdentity":selected[m]["oldFrameByteIdentity"]})
+        print("ACTUAL_PARTICULAR_NEWTON_VALIDATION "+json.dumps(result,separators=(',',':')),flush=True)
