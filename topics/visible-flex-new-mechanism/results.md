@@ -277,3 +277,9 @@
 
 - [Four terminal curvature corrections and the complete initial belt above height 0.60](computations/20261206-four-actual-terminal-spindle-curvature-corrections-and-the-entire-initial-free-belt-from-six-tenths-to-the-upper-donor.md). The terminal peak across six layouts fell from 3.054966 to 2.764115, with finite ordered-ball residuals negative on both signs. The corrected initial surface has directed focal and flow bounds on every physical cell from height 0.60 through the upper closure.
 - [A directed diameter bound for the corrected initial spindle](computations/20261206-a-directed-diameter-lower-bound-for-the-actual-shared-initial-spindle-and-the-continuous-four-field-terminal-return.md). Two enclosed spatial points give $3.55801837<D_0\le3.56055$. The same note records the 44-point audit of the continuous terminal family.
+
+- [Six physical changes and two limiting signed ball contacts](computations/20261206-six-actual-middle-spindle-contact-corrections-and-their-two-terminal-rolling-radius-witnesses.md).
+- [Positive sampled rolling radii after changing both endpoints of the contact chord](computations/20261206-a-source-anchored-quadratic-covers-both-true-endpoints-and-removes-all-retained-signed-contacts-on-two-spindle-frames.md).
+- [Exact Hessian extrema for a compact quadratic displacement](results/R940-two-attained-hessian-extrema-control-the-signed-normal-height-of-every-chord-after-a-compact-quadratic-displacement.md).
+- [Directed focal and normal-flow estimates across the shoulder and the released bridge](results/R940-directed-focal-and-normal-flow-tests-on-the-corrected-spindle-extend-across-the-live-shoulder-and-the-released-bridge.md).
+- [Twelve accepted curvature corrections and their four-layer metric and closed-area readings](results/R940-twelve-spatial-corrections-reduce-the-signed-curvature-peaks-on-two-contact-passing-middle-spindles.md).
