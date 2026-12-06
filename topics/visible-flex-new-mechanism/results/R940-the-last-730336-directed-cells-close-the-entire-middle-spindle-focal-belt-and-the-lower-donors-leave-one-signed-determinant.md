@@ -1,0 +1,15 @@
+# The full middle belt of the physical initial surface has both signed focal margins
+
+The actual initial sphere in this computation is the shared-jet sphere with the four compact curvature corrections and the final radial map. The radius tested is $356055/1000000$. Every material angle in the entire height interval from $6722973508176269/18014398509481984$ to $3/5$ now has strictly positive curvature pencils. Together with the previously certified adjoining interval up to height $1.035$, there is a single complete middle and upper belt. The lower donor transition, the two remaining closures, and the global normal tube have separate certificates or outstanding checks.
+
+In the physical orthonormal frame let $E,F,G$ denote the three entries of the transformed metric plus the regular part of the signed second form. Write $a=\sqrt{1+p^2}$, $D=a\rho$, $d=-b/a$, $\phi=\pm r\alpha$, $t=\phi/D$ and $z=-\phi h_{ZZ}/a^3$. The two remaining curvature contributions add the matrix with entries $t,td,td^2+z$. When $E>0$ and $E+t>0$, the full determinant is
+
+$$
+(E+t)(G+z-F^2/E)+tE(d-F/E)^2.
+$$
+
+Clearing the two positive denominators gives a second expression for the same determinant. The implementation intersects its outward bounds with the first form and the direct three-entry determinant. For positive $t$ the squared term is nonnegative on the whole cell. A negative $t$ uses its genuine sign.
+
+Run 47599628271, job 145924602562, inherited all previously decided cells. It split exactly the last 91,292 undecided cells into four height pieces and two angular pieces per parent and certified all 730,336 children. The smallest directed lower enclosures on the two leading minors, two determinants and remaining geometric margin, in recorded order, were 0.18141973597628566, 0.007511333010229228, 1.5578103384517525, 2.232748684280219 and 0.8815900707090308. No compact-support hit occurred in this interval. The calculation took 452.5590210600001 seconds. Artifact 15966988505 has 80,133 bytes and SHA-256 ba8241804a8d2b6b42c4e5c30c317cceee3cc335370f52268a5f899d5fa17d83.
+
+On the lower transition the signed comparison integrates the native-minus-frozen support discrepancy, carries both endpoint errors and its curvature forcing, and intersects the normalized Hessian expression with the earlier enclosure. Run 47601251664, job 145929739524, covered all five actual donors, including the four released angular shapes. Of 1,001,201 previously undecided cells, 973,868 met a fading donor and 27,333 lay outside those intervals. The pass resolved 57,655 more cells. The remaining 943,546 require the positive-sign determinant. Their upper enclosures established no strictly negative determinant. The minimum certified native radius of curvature on the tested cells was 0.3621194305454766. The calculation took 382.980217944 seconds, including 1,281,764 compact-field applications. Artifact 15967129052 has 193,326 bytes and SHA-256 a98e7dce0dc3b85476c01bd480387bd831cf96be4bbdaef44f4aa8add4537b40. The next inverse enclosure restricts the material Bernstein boxes to the specific physical height and normal-angle interval before propagating their derivatives.
