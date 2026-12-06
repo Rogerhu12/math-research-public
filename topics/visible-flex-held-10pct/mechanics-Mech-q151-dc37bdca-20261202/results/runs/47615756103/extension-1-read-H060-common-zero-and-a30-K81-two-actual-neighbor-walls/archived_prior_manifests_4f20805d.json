@@ -1,0 +1,8 @@
+{
+  "source_commit": "63045d31c93f34120f99b40b90e850f51e79a0ee",
+  "retained_current_manifest": "results/runs/47615756103/extension-1-read-H060-common-zero-and-a30-K81-two-actual-neighbor-walls/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 12630,
+  "tracked_directory_before_bytes": 199349647,
+  "registry_sha256": "7fb6ac53cb621e9c80bc53243884fa25e2aa06c8b47678d349ae3fb5457ec2fe"
+}
