@@ -1,0 +1,54 @@
+name: Restore the actual native hard six-jet and its exact C2 lift transpose
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261206-exact-mixed-hard-six-jet-lift.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {phase: .025, hard: 16009271909, sum: 'e570c15667845c039a670a7f5dfc395cc3001436568c8f3d17cda91a006c0c7c', file: '3-combined-low-eps0p02-complete-real-negative-belt.npz'}
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      CONFIG_PATH: 'topics/visible-flex-new-mechanism/computations/20261206-exact-mixed-hard-six-jet-lift.json'
+    steps:
+      - name: Recover the unchanged actual whole-cap field and the new discrete radial adjoint
+        run: |
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/eafd4eef1029cd01235aff2aa935f889293dd991" -o cap.py
+          test "$(git hash-object cap.py)" = 'eafd4eef1029cd01235aff2aa935f889293dd991'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/dfa4405b97782476fce340cc33dfc51b200d7281" -o squared.py
+          test "$(git hash-object squared.py)" = 'dfa4405b97782476fce340cc33dfc51b200d7281'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16005963481/zip" > initial.zip
+          echo '375ef4fad14dd9a66f86f5a0e4abb25ed7896f2ba434f9ccce0ef03645c093a4  initial.zip' | sha256sum -c -
+          unzip -oq initial.zip 'd180-phase0-whole-upper.npz' -d reference
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/${{ matrix.hard }}/zip" > belt.zip
+          echo '${{ matrix.sum }}  belt.zip' | sha256sum -c -
+          unzip -p belt.zip '${{ matrix.file }}' > actual-hard.npz
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/6a76b5f4cb92e476e34a61dd226cdbf99791d5c3" -o harmonic.py
+          test "$(git hash-object harmonic.py)" = '6a76b5f4cb92e476e34a61dd226cdbf99791d5c3'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/c6fa5fa2e9a6b93ec858cc58f3e29555a19ad2c2" -o exact_lift.py
+          test "$(git hash-object exact_lift.py)" = 'c6fa5fa2e9a6b93ec858cc58f3e29555a19ad2c2'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/contents/${CONFIG_PATH}?ref=${GITHUB_SHA}" -o params.json
+          git hash-object params.json
+          python -m pip -q install numpy==2.5.5 scipy==1.18.1
+      - name: Match all native traces and check the exact mixed-jet transpose
+        run: |
+          python -m py_compile exact_lift.py harmonic.py squared.py cap.py
+          python exact_lift.py --config params.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: actual-exact-mixed-hard-six-lift-${{ matrix.phase }}
+          path: out/
+          if-no-files-found: warn
+          retention-days: 45
