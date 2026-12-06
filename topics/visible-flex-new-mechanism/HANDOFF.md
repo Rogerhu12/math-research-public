@@ -4,8 +4,8 @@
 
 ## 同步与规矩
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-06 15:52:19 UTC / 833dab17217ba9854b0223b228e68070a4da0538**。
-私库最近实际终端 pull 为 **2026-12-06 15:52:17 UTC / 2c3ed47986be8a65408f8911c5d3a78a4b11ed83**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-06 16:12:19 UTC / ebdfc27942998419b12d136ccfcc06fe74e5fefd**。
+私库最近实际终端 pull 为 **2026-12-06 16:12:19 UTC / dc933f9a662d0586fb3014b9cdc899a4bbdbb42e**；QUEUE本会话/2026-12-02进行中。
 
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每真实pull/NFF查两README，变只读diff即遵守/记SHA；QUEUE本会话/2026-12-02进行中，每native核本行。无force。
 
