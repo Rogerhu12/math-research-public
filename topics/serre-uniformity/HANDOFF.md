@@ -26,7 +26,8 @@ Astra-serre-272e3495-20261206，2026-12-06（UTC+8）。私库QUEUE为“进行�
 - R2000：01fcaf23e884be72cabe9603416312496a3a36c5；全登记e9b010f9e8d245c16a695317c213f9071a6349a5。七CM域非零原余类限制与1728原素数O_ε(X^ε)。
 - R2001：7b0ee700123c3394c9c31ff8a0592b333f080e5f；全登记2edb7511a24adf8e87ae8e9ee1f6c838c3507f8e。全部原K−3/J立方/p单位无例外迫p23mod24，完整固定证书已独立精确实算。
 - R2002：bfa3e6036cb676dad544e815803e1ebe432c6b82；全登记1c9aaf2007967d5a4bfe2b90d755ec5497313cf3；两歧Frobenius与全部p11mod12指定九类商，正文/原文/新全p补充均核。
-- R2003：6073eb3975adc67ab96204dd2840c232fdbe4f1e；原K−3、有理立方全部p5mod12支为空，覆盖j̄0与任意分母，固定5真实好二扭证明。
+- R2003：6073eb3975adc67ab96204dd2840c232fdbe4f1e；原K−3、有理立方全部p5mod12支为空，覆盖j̄0与任意分母，固定5真实好二扭证明；全登记70f3916ea62032311a10dd749e648ea707041bc7。
+- R2004：4149f9132e59ba21c2a061383daeb464e2140e4b；p1mod4、J有理立方、K≠K₃时p²<44d，任意分母；K=K₃准确平方参数。
 - R1991–1996完整提交与独核均见档案；R1980撤号未发，不得重计旧已空原k支。
 
 ## 必须继续消费的原数学对象
@@ -45,8 +46,8 @@ root独占results/open/GAPS/log/HANDOFF，global/height/kummer各写独立notes�
 - global的theta双湮灭稿903ea8cb…及j̄0六邻稿41b593dd…已root逐字初读，关键原文与整比较继续核。Emerton+真实首导稿0977582f…、非零补5c1634d8…待root全文核；Emerton0.5/(0.2)原文已亲读。共同高层首矩非零尚不支付素水平迹或其与真实节点整乘积；继续这一实际消费者。
 - kummer两歧Frobenius66c98e…、指定九提升e52b73a…及全p剥基域类补1bd34ab…已正式R2002。root全核、height两稿及补充独核、global独核第一稿；Nekovář§6.3–6.5/BT3.1原文已读。继续使指定九门实际失败；自动三属类及DR重复首层不计推进。
 - height一般非零原余类密度稿7f98a381…，短degree-one/OIT修订51dea5ed…待root核CM S-unit和最优嵌入theta归一。两个独审通过；root未完成前不列正式结论。继续23mod24与变化K实际门。
-- height全p5mod12支正式R2003，root/kummer全核，Lemos原文已读。变量原K判别式稿41be7e43…：p1mod4、J立方、K≠K₃时拟付p²<44d；root已全文读，继续核同剩余域与相同商分支。后一支九分母/Faltings稿尚在查重。
-- global小旋转层cf338090…已推，拟补ℓ2/3每个n≥5的真中央零族；有限层全非零packet a0bf57ab…及二阶矩da25776a…待root全文核。kummer第二圆分层abc64778…已推，拟给真实27商及两层指定整群型；未正式登记。root提出K=k=−3且J立方的有限j检查，global/height在查旧R1331及精确p>37边界，不重计旧固定域有限性。
+- height全p5mod12支正式R2003，root/kummer全核，Lemos原文已读。变量原K判别式41be7e43…已正式R2004，root/kummer全文核，两种3处分歧及同剩余域真迹均付。后一支九分母/Faltings稿尚在查重。
+- global小旋转层cf338090…已推，拟补ℓ2/3每个n≥5的真中央零族；有限层全非零packet a0bf57ab…及二阶矩da25776a…待root全文核。kummer第二圆分层abc64778…已推，拟给真实27商及两层指定整群型；未正式登记。原k=−3且J立方的全p>37排除稿ac1ca8e3…已推，范围任意原K；root正在亲读R1325已付rank0及固定E0的K支持，5/7真实迹已独算−2/3。
 - R2001的Gaussian/Vélu、十个ζ12参数、120范数、九素数/16个j迹已root独立核。标准Python证书全文读过；离线终端未运行，实际验证用独立BigInt。R1998及R2000旧证书此前恢复终端均exit0。
 
 ## 保留规矩与原门
