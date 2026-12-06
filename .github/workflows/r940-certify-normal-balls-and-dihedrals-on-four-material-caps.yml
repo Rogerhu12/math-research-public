@@ -1,0 +1,51 @@
+name: Check every normal direction and every positive material star
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/run-the-four-material-cap-point-cloud-directions-and-signed-stars-20261206.txt']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual-cap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_check_all_ordered_normal_balls_and_positive_stars_on_four_actual_material_flexed_caps.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_true_spatial_displacement_needed_to_round_three_large_terminal_positive_stadium_caps_to_the_required_normal_radius.py
+      - name: Restore exact source metrics, true world overlays and four complete mesh branches
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = 54ea7190110fd3437ef032ea4d51363d401ac264
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_check_all_ordered_normal_balls_and_positive_stars_on_four_actual_material_flexed_caps.py)" = c3b03783d0e8d47a6e427f3040f13284197c219a
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_bound_the_true_spatial_displacement_needed_to_round_three_large_terminal_positive_stadium_caps_to_the_required_normal_radius.py)" = 21ea6fa84be5ca30d21daaf998922c9ee84becfc
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16013771497/zip" > "$RUNNER_TEMP/flexed.zip"
+          echo "a13d308afedbe207abfff2dbcde5788f70ad0ada46b96fbb66d863d40858930a  $RUNNER_TEMP/flexed.zip" | sha256sum -c -
+          unzip -q "$RUNNER_TEMP/flexed.zip" -d inputs
+      - name: Certify a displacement for every possible smooth unit normal on each true cap
+        run: |
+          python3 -m venv "$RUNNER_TEMP/flex"
+          "$RUNNER_TEMP/flex/bin/pip" install --only-binary=:all: numpy==2.5.5 scipy==1.18.1
+          "$RUNNER_TEMP/flex/bin/python" topics/visible-flex-new-mechanism/scripts/r940_check_all_ordered_normal_balls_and_positive_stars_on_four_actual_material_flexed_caps.py --inputs inputs --out fields
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: all-ordered-normal-balls-dihedrals-and-directed-displacement-covers
+          path: fields/
+          if-no-files-found: error
+          retention-days: 45
