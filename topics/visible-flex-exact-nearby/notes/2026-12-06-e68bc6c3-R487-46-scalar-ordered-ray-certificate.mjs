@@ -228,6 +228,7 @@ function boundedStep(x,h,{whole,first,mid,last},dir){
  return enclosedRays;
 }
 export function orderedRayComponents(){return kernel(null,true);}
+export function physicalRayEncloser(){return kernel(undefined);}
 export async function runOrderedRayProof(side,options={}){
  if(side!=='high'&&side!=='low')throw Error('Select high or low.');
  const load=async n=>JSON.parse(await readFile(new URL('./'+n,import.meta.url),'utf8'));
