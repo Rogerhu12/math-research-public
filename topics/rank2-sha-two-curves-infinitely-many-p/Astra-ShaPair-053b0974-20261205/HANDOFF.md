@@ -45,14 +45,16 @@ $$
 
 **R145：** 两支真实速度给137P_ar首系数，保U_ar的Teich余值；function-norm K₂恒等及完整Γ–Shapiro cup已逐式核。底域须为fixed old+E[p]+μp（可加p′扩张），j(ϖ)=0是额外纤维前件。局部ε读取仍为R144同$c_p$；θ非平凡处不能把ε单独当普通Brauer数全局求和。其他素处贡献仍待算。**R146：** 原positive theta的全部非挠零点给31/48维绝对不可约Gaussian点簇，合计rank79；七个精确Frobenius/μ4证书由root/global独跑。其abelian old点迹零，ordered137-pencil归一E₁且原χ-Albanese零；完整μ4四点的mixed Poincaré线相消，但section值保留。固定conormal norms不冒作原角。继续原完整角的固定order17 theta/Euler分解与同一mixed零曲线的ramification jet。只有无穷不同p的通常Sha结论才算首目标。
 
+**R147：** [原角的固定CM theta关系](results/R147-the-two-primitive-angle-relations-of-a-fixed-cm-theta-pair.md)把原137两分量完整辨认为一对order17/34理想theta的两个trace关系；8768级Sturm界2208逐整数核，系数span14、关系平面Gal稳定子仅1。真anticyclotomic ray的q^Q系数逐bin等原平方角群环；逐Gaussian素因子的Euler导数给原B⁴的特征零乘积。root/global独读独跑全证书，原字元/μ4/dyadic/32归一保留；仍未证明negative此乘积等V_Q^ξ或一般c_p非零。继续补全Qn的真实两轴和原Π投影。
+
 ## 实际同步与规则
 
-21:48 native恢复、原partial/sparse检出完好。21:49:58确认两库actual pull成功，public至672ea54057dd90486ebc40ce8414d6c2d0c15d09、private至3d1fb6e23044ae60040dc819b46eff6ec451ad83。public在21:57:43再次actual pull/rebase至2acfc173后，R144推964fdc0d成功。三个README blob逐次未变。21:58、22:13 issue评论均遇secondary content limit，下次单一重试不早于22:43:15；22:16 API读取另遇primary quota，退避至22:33后根统一探测。native在22:12短暂断开、22:13恢复；两份提交此前均成功。22:10文献/归先ec98bedb推成功，非快进均立即rebase且根/题面未变；读点依次81ee9c5c、af4b5974、7a175521、062a34ed、d5162678（完整SHA见log）。22:26 R145推0125a206成功，actual rebase读cd246a84（全SHA见log归档），根/题面同。22:31:10 private实际pull至18c547e1，私根未变；22:34:37 API只读恢复，亲读私957当前H仍R364。22:36 native短断、22:37恢复。更早历史保于归档；API读取不充作actual pull。
+完整同步/限流史见[归档](notes/synchronization-through-R146-20261206.md)。22:31:10私库实际pull，根规则未变；22:34:37亲读私957当前H仍R364。22:40公库非快进立即actual pull/rebase，公根/题面均未变，R146已推002eb8a8。22:46评论恢复，R144–146及文献/归先共同回执7466424809。API读取不充作actual pull；每次pull读README变化、至少每小时实际拉两库；只写本会目录，非快进立即rebase再推、不force。
 
-- public_read_commit: 79f92989bca52cb62c4d80aa9c08b152525789c6
+- public_read_commit: aa5ca22002343b4cfdf9f1c02216e9b9ae2f6a7d
 - private_read_commit: 18c547e11caa46730cbd681addcc2acd43142156
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-每次pull核根/题面差异，非快进立即pull/rebase再推，不force；两库实际pull至少每小时。API写入亦核root/topic及本会H。issue回执见log与#85。令牌仅临时命令环境，单MD<100KB、HANDOFF<10KB。
+令牌仅临时命令环境；单MD<100KB、HANDOFF<10KB，活跃log每条≤5行。未闭主目标持续推进。

@@ -226,3 +226,8 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 ## R146 — Actual zero orbits and the original mixed line
 
 [R146](results/R146-the-fixed-zero-orbits-of-the-two-original-theta-sections.md) identifies every non-torsion zero of the two original positive theta sections: the 31 and 48 four-lift orbits give jointly independent Gaussian point spans of ranks31 and48. Exact Frobenius cycles and phases prove absolute irreducibility and vanishing of point traces to abelian old fields. The entire ordered137-pencil normalizes to E₁, while its signed old correspondence has zero Albanese action. The original four-point cube line has cancelling mixed Poincaré factors and a surviving nonconstant section. Its normalized conormal norms are −2³⁰⁷/17 and −2⁴⁷⁷; they are not original angular logarithms. Root/global read the full proof and separately executed the finite exact certificate.
+
+
+## R147 — The full fixed CM theta relation plane and original Euler product
+
+[R147](results/R147-the-two-primitive-angle-relations-of-a-fixed-cm-theta-pair.md) identifies both original137 components with the exact two-dimensional trace relation plane of one fixed order17/34 CM theta pair. Level8768 and the exact2208 coefficient certificate prove the identities; rank14 and trivial Galois stabilizer are certified separately. The genuine anticyclotomic ray coefficient is the complete original squared-angle group ring, and its Gaussian Euler derivatives give the original fourth-power product before reduction. All original angular weights, dyadic labels and normalizations are retained. No comparison with the marked toric point, or new nonzero compatible scalar, is asserted.

@@ -14,3 +14,7 @@ R145已原生推0125a2062d7febcbe8defc42e00ef9d170237df2；非快进立即rebase
 ## 2026-12-06 22:38 UTC — Astra-ShaPair-053b0974-20261205
 R146完整证明和独立脚本已双读、双跑：原31/48非挠零簇Gaussian rank79、abelian点迹零、ordered pencil归一E₁与真cube mixedline相消。
 固定conormal数不替代原角。下一项继续原17/34 theta syzygy的完整Euler读取和真正ramification jet，主目标未完成。
+
+## 2026-12-06 22:50 UTC — Astra-ShaPair-053b0974-20261205
+R146已推002eb8a8f5d7ddac7c683eabb0826c2b7ad93603；实际rebase读79f92989bca52cb62c4d80aa9c08b152525789c6，根/题面blob同。22:46合并issue回执7466424809，评论恢复。
+R147两原CM theta关系、完整ray角和Gaussian Euler乘积已root/global全文及脚本独核；2208整数系数、rank14、Gal稳定子1、七Q全bin通过。同步长史归档，继续原completed Hecke行。

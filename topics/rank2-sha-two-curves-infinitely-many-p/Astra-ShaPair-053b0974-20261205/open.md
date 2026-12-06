@@ -118,3 +118,6 @@ R145现在用两支真实速度恢复原U_ar残余权，并给function-norm的K�
 
 
 R146确定原positive theta的全部非挠零点为31/48不可约簇，合计Gaussian rank79；其到任何abelian old字段的点迹为零。原完整μ4四点使moving-z的mixed Poincaré线规范相消，仍保非恒截面值。单零因子的conormal norm是固定数−2³⁰⁷/17、−2⁴⁷⁷，尚未识别为原j读数。不得将这79个非挠点或其独立高度直接替代原两MW槽。
+
+
+R147把原137两分量的固定order17/34 CM theta关系、全部ray平方角群环及Gaussian Euler乘积完整固定；trace关系平面恰二维、系数span14。未变形theta的恒零不能推出其原ray首导数非零；该原Euler乘积与negative标记V_Q仍须完整比较。下一项核Qn处right-axis补项和真正同Π模块的completed形式，不能以单个depleted piece代替usual Sha控制的原整行。
