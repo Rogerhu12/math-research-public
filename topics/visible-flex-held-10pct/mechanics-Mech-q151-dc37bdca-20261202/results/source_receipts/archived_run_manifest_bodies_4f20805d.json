@@ -7165,6 +7165,14 @@
       "producer_script": "read_a30_K81_M9_and_a45_M11_measured_fold_sources_4f20805d.py"
     },
     {
+      "path": "results/runs/47574088671/extension-1-H060-common-zero-joined-material-field-five-rotated-actual-controls/run.json",
+      "bytes": 11511,
+      "sha256": "55bc6705a3246a72b7ed32106668e6bf4117dbeeb107a7e6e80f2d8f7cf6d742",
+      "git_blob": "60ce08ed06f8b20b4f020db368d883b07d34d33c",
+      "source_commit": "2ca9b8df98ef10159a6d2a1091f120cdfa4c0e75",
+      "producer_script": "amplitude_H060_common_zero_field_fixed_CS_joint_24_material_directions_4f20805d.py"
+    },
+    {
       "path": "results/runs/47574088671/extension-1-a60-existing-Cartesian-chord-responses-with-actual-source-failure-context/run.json",
       "bytes": 1765,
       "sha256": "8cffba974d50481704630d483ad2f0d140c8639f5de35ef26e6aa27c2efde0b1",
