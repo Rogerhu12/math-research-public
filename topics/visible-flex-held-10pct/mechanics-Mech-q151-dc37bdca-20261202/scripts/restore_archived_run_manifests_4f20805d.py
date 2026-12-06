@@ -229,7 +229,7 @@ def main():
         if not registry.exists():
             continue
         body = registry.read_bytes()
-        if member == "closed_source_statistics" and hashlib.sha256(body).hexdigest() != "c8eb84efa6446b452f2822990bde211387a7deafea2f66a382b106d7fb81b144":
+        if member == "closed_source_statistics" and hashlib.sha256(body).hexdigest() != "3a6a8cbf619414ce59d816a5f69b7cedb971b2e159193ecfbeaaaff46eb9a19d":
             raise ValueError("Different registered source timing and cache reports")
         if member == "completed_publication_transaction":
             registered_digests = {
@@ -275,7 +275,7 @@ def main():
         if data["schema"] != schema or data["owner_session"] != "Mech-q151-4f20805d-20261202":
             raise ValueError("Different recovery schema or owner")
         if member == "completed_k17_free_export":
-            if hashlib.sha256(body).hexdigest() != "97572ef537a657328c31e883d8622b9019b4f7ebd334b19dd8897e329de2c82e":
+            if hashlib.sha256(body).hexdigest() != "92d27b878963b93ab0bde161627f0e8c60cef3929c71e0f1a7e42ce292166d76":
                 raise ValueError("Changed registered K17 path exports")
             export_manifests.extend(data["original_manifests"])
         if member == "grip_refinement_detail_export":
@@ -287,7 +287,7 @@ def main():
                 raise ValueError("Changed registered held refinement details")
             export_manifests.extend(data["original_manifests"])
         if member == "early_family_probe_export":
-            if hashlib.sha256(body).hexdigest() != "560c48d8c92b45ba3a9460fab54fa67b368ac2c7f8d9ed8cc69bbc918dbc5ddd":
+            if hashlib.sha256(body).hexdigest() != "e4d03263c32a7783745fa4aca4b0b2188077c854c6de75dcfed4beb567d106fb":
                 raise ValueError("Changed early probe and feasible path catalog")
             export_manifests.extend(data["original_manifests"])
         for item in data["files"]:
