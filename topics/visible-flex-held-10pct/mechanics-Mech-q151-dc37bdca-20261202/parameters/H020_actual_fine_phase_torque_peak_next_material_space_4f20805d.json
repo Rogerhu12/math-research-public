@@ -1,0 +1,85 @@
+{
+  "schema": "q151-actual-fine-phase-peak-material-comparison-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "body": "H020",
+  "size": "H150",
+  "h_mm": 0.2,
+  "scale": 1,
+  "archive": {
+    "label": "H020",
+    "case": "H020-own-real-phase-history-145-controls-from-original-complete-73",
+    "run_id": 47571135896,
+    "job_id": 145834018390,
+    "original_job_id": 145834018390,
+    "source_commit": "bf3ae46435997eaf1b64cb89988b46279e819738",
+    "archive_name": "q151-extension-47571135896-1-H020-own-real-phase-history-145-controls-from-original-complete-73",
+    "archive_id": 15963540848,
+    "archive_bytes": 372531290,
+    "archive_sha256": "560906588e3c3273d752d00198e406eff3d3e9ac1fd981c6fff68e198bf38f59",
+    "size": "H150",
+    "h_mm": 0.2,
+    "scale": 1,
+    "request": [
+      "parameters/H020_fine_step2p5_from_own_complete_coarse_fields_4f20805d.json",
+      "b1d7d0489214ccde818ee4e348060a021d494dd68c10081d1cfea2e06c08feb1"
+    ],
+    "job": [
+      "parameters/H020_fine_step2p5_from_own_complete_coarse_fields_4f20805d_job.json",
+      "572915bbeff8e68a0bcdb95f94d7b9114c5fb19bddb8eab218e42d2ebca250c8"
+    ],
+    "execution": [
+      "scripts/amplitude_H020_H040_fine_history_from_own_complete_inventories_4f20805d.py",
+      "8ac56d5a1c96559cc25d52e3758878c68db323082551f9952ae91c1710474dfa"
+    ],
+    "coarse_csv": {
+      "path": "results/runs/47561527976/extension-1-read-H020-H040-D150-own-73-point-originals-for-fine-controls/output/H020/originals/phase_history.csv",
+      "ref": "10a275a1acb2f4e23d5bb6179789baebc9bc2c4a",
+      "bytes": 24248,
+      "sha256": "467547ca42d2a4a5bd7a0c16cf08148fcbe7b9eba4c81116a523ad6618fdf1e6"
+    }
+  },
+  "csv": {
+    "ref": "64b03542ac9baa674d6dff4a6c4adb30e81ecd6d",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/H020/original_phase_history.csv",
+    "bytes": 48430,
+    "sha256": "c4da974b91f4cf31f58232997485202623674514f4d18484076642129c1d2847"
+  },
+  "selected": {
+    "index": 64,
+    "degree": 160,
+    "leg": "out",
+    "document_sha256": "3c8f3ccaf03e23215e1cbc64e76953a410fee7d3e9e851959e971023cb55eae8",
+    "parent_document_sha256": "e29457071f610a3a2abc7dd1605a82c7c78f7d91d73f54180ae46077e4b7441a"
+  },
+  "controls": "fixed_S_free_positive_C",
+  "stationarity_gate": 0.00002,
+  "adjacent_relative_tolerance": 0.02,
+  "pointwise_displacement_constraints": false,
+  "midpoint_frame": {
+    "source": "47468647546/1/H060-actual-first5-canonical-F5-to-F2p5-material-virtual-work/15914369710/33bbdcee90ef3540a6fbffe2655e19782c18ae94f82e6c9b92ceadf100904148",
+    "manifest_sha256": "cd0ff63669e5955692f5ccf5a18226fda72c5000edb7879ff25cab70db54f622",
+    "members": {
+      "material_midpoint_arrays/native_chart.npz": "da56271a9d57887c8a842c79bcbf6b4666c742834bb1f2494227a404f198efa9",
+      "refinement_identity.json": "68f4bd025a3d401d4795435736aa2ab9ba7f5b0453c2438758928c1a8371b163"
+    }
+  },
+  "operators": {
+    "scripts/amplitude_actual_fine_phase_peak_inputs_4f20805d.py": "f04761e3a68c564c02b02767a377af1624440d4b67d4c27b661195266839fec0",
+    "scripts/amplitude_actual_fine_phase_torque_peak_material_comparison_4f20805d.py": "b8e1408c90658ede2ae63a86f8eb73e48a9dc7d191f15d985402a9744734e47b",
+    "scripts/amplitude_H060_first5_F2p5_fixed_phase_correction_4f20805d.py": "f8946300c2e2f3fe0b0edaf35b21a61ee73c2026bfa7228deb39c9f6f19c8e52",
+    "scripts/amplitude_H060_first5_F2p5_measured_coordinates_4f20805d.py": "09f67d8d8b3bf51a2854f5fb5ac0421bc8dbb80cbae03b57e50dab3ef38f9dbd",
+    "scripts/amplitude_H060_first5_material_angle_refinement_4f20805d.py": "4869484e37eb62ba6cc663b4ea7961890e8700f1f244298f4c887574dde90990",
+    "scripts/amplitude_canonical_F5_recovered_history_4f20805d.py": "529356b3ed08a2215cd08c9008a66357548611e350cc3b8cd39b3ccbdbe304e4",
+    "scripts/amplitude_archived_canonical_material_frame_4f20805d.py": "2f5e033d8a168600a5bcf99df1917d416b34fbd9468cfc68b3896f5c33871820",
+    "scripts/amplitude_H150_fine_history_from_own_coarse_fields_4f20805d.py": "f669bdd51ee6092525765b76f173c2ade9f89ebdd83c55dcb351f6a08599643f",
+    "scripts/read_H010_H080_actual_fine_free_phase_prefixes_4f20805d.py": "190db2e93b30c464e20430ef3c41be2913aa65e7fe5337cdfe0a4e7bb3f58a54",
+    "scripts/amplitude_canonical_D150_F5_history_4f20805d.py": "cf2d0c947808de80828356860bdb45f44a27398722ac82edd1fac4c066f2df22",
+    "scripts/amplitude_D150_complete_material_control_replay_4f20805d.py": "e0c7518fe630c9959a7e72417cff4573c400706001bbccb1fa0494c686b0699e",
+    "scripts/amplitude_canonical_first5_intermediate_material_angles_4f20805d.py": "469ee1e6219ed1601d5799e8070ca58a7fad7f08e738473b2f9caa78efa9fa22",
+    "scripts/amplitude_H010_measured_chord_column_4f20805d.py": "de4bacd433b5f96cf0ee1a5b9fc090bbf6c69a52ce9fbe2d39bb5fe26fd00f72",
+    "scripts/amplitude_H060_half0_actual_equator_rows_and_material_phase_midpoints_4f20805d.py": "67acafa10d019f2aea8328daafed9e1701268579f07aec51b69ee35bcf1d77e6",
+    "scripts/amplitude_archived_native_harmonic_replay_4f20805d.py": "3c3a1c8727965879e0e2b201a1c1a224c0d8c6e05afb0bf66a7e30192615b73a"
+  },
+  "scope": "Preserve this actual fine-history control and predecessor. Reuse its own accepted canonical3009 natural matrix, original3009 field and two gradients. Measure the next36 material directions and only correct a field which fails the original source stationarity gate. Compare energy, amplitude, torque and three strain peaks separately; no new complete-history or global-minimum claim.",
+  "max_correction_steps": 80
+}

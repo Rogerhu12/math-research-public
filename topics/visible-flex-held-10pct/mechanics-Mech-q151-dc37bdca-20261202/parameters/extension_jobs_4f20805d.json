@@ -1,66 +1,24 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "246: continue two actual hand-held histories from their completed 232 archives; preserve the measured H080 half-turn comparison; resume the true 30-degree M11 minimum and saddle from their common measured interior and continue the original 60-degree affine fold at adjacent thicknesses.",
+  "purpose": "247: read three completed original archives without new numerical solves; compare five actual fine-history free-amplitude torque peaks in their own next material spaces while retaining the accepted natural matrices, original two gradients and true chronological predecessors.",
   "jobs": [
     {
-      "name": "contact-H040-fixed-free-from-80-to-first-return",
-      "script": "contact_H040_fixed_free_H080_soft_sync_from_both_actual_232_sources_4f20805d.py",
+      "name": "read-H060-common-zero-and-a30-K81-two-actual-neighbor-walls",
+      "script": "read_H060_common_zero_and_a30_K81_original_neighbor_walls_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H040_fixed_free_own_first_return_4f20805d.json",
-        "--registration-sha256",
-        "2f2e39e52e968c85ba9a0b894c9959c499f57bbf50ebabdfa41022c9c35be2c0",
-        "--cache",
-        "{cache}",
+        "parameters/read_H060_common_zero_and_a30_K81_original_neighbor_walls_4f20805d.json",
+        "--sha256",
+        "64bc9cfa3ad8379b8e038bc4cb06541fd42ff909d3db7f620e9b893dcec914fa",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H040_fixed_free_232_actual_first_return_4f20805d.json",
-        "--resume-sha256",
-        "ecae8534d9da8d9683b66995a6ae4dc51a9f50ddc0d746b43269f272ec4b1b48"
+        "{out}"
       ]
     },
     {
-      "name": "contact-H080-soft-sync-from-232-measured-fields-to-first-return",
-      "script": "contact_H040_fixed_free_H080_soft_sync_from_both_actual_232_sources_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
-        "--registration-sha256",
-        "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H080_soft_sync_232_signed_actual_first_return_4f20805d.json",
-        "--resume-sha256",
-        "865f613e4d9d2ed380b7280ea49f516c108292e96c5a4036206ec2d4273cc691"
-      ]
-    },
-    {
-      "name": "a30-K81-M11-minimum-from-actual-negative-middle-and-saved-source",
-      "script": "fold_a30_K81_M11_from_measured_common_section_and_G5_partial_4f20805d.py",
+      "name": "H010-true-fine-history-free-amplitude-torque-peak-own-next-material-space",
+      "script": "amplitude_actual_fine_phase_torque_peak_material_comparison_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -68,17 +26,17 @@
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a30_K81_M11_minimum_from_measured_negative_middle_4f20805d.json",
-        "--request-sha",
-        "53a13a12e8c79f2fbf53ac5c70a446ecf9cc514552048217581cf5f5ceaf37f1",
+        "--plan",
+        "parameters/H010_actual_fine_phase_torque_peak_next_material_space_4f20805d.json",
+        "--plan-sha",
+        "8c9cce18fb0a654fc378423f93a609bc96d6ada4a10f1f84587c5b749d4379bf",
         "--minutes",
-        "265"
+        "268"
       ]
     },
     {
-      "name": "a30-K81-M11-saddle-from-actual-negative-middle-and-saved-source",
-      "script": "fold_a30_K81_M11_from_measured_common_section_and_G5_partial_4f20805d.py",
+      "name": "H020-true-fine-history-free-amplitude-torque-peak-own-next-material-space",
+      "script": "amplitude_actual_fine_phase_torque_peak_material_comparison_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -86,17 +44,17 @@
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a30_K81_M11_saddle_from_measured_negative_middle_4f20805d.json",
-        "--request-sha",
-        "86b9f8a0f1d78d6456c735750caf07055c4dd12d66376bfeea478e58a6ba539a",
+        "--plan",
+        "parameters/H020_actual_fine_phase_torque_peak_next_material_space_4f20805d.json",
+        "--plan-sha",
+        "3d118f49512b222faff2d475826bff5ab9a11d9fe3b07d56cf45e16f687a2ee4",
         "--minutes",
-        "265"
+        "268"
       ]
     },
     {
-      "name": "a60-M9-original-affine-099-wall-from-measured-two-source-fold",
-      "script": "fold_a60_original_affine_neighbor_walls_from_measured_local_center_4f20805d.py",
+      "name": "H040-true-fine-history-free-amplitude-torque-peak-own-next-material-space",
+      "script": "amplitude_actual_fine_phase_torque_peak_material_comparison_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -104,17 +62,17 @@
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a60_M9_actual_affine_099_neighbor_wall_4f20805d.json",
-        "--request-sha",
-        "972f84e686dc7a29f4c800955b41e5e4b27079ab27b5bd73afb58f9eedfcb137",
+        "--plan",
+        "parameters/H040_actual_fine_phase_torque_peak_next_material_space_4f20805d.json",
+        "--plan-sha",
+        "89705ed7b4f5aea715d017a53266dbc2dc6a74485840072f77af5631d22e73d8",
         "--minutes",
-        "265"
+        "268"
       ]
     },
     {
-      "name": "a60-M9-original-affine-101-wall-from-measured-two-source-fold",
-      "script": "fold_a60_original_affine_neighbor_walls_from_measured_local_center_4f20805d.py",
+      "name": "H080-true-fine-history-free-amplitude-torque-peak-own-next-material-space",
+      "script": "amplitude_actual_fine_phase_torque_peak_material_comparison_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -122,12 +80,30 @@
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a60_M9_actual_affine_101_neighbor_wall_4f20805d.json",
-        "--request-sha",
-        "a0158bc47bc039fc6acc2d05ea06b18c44dd73994508993a6c9776241f7baba0",
+        "--plan",
+        "parameters/H080_actual_fine_phase_torque_peak_next_material_space_4f20805d.json",
+        "--plan-sha",
+        "c2d7e97f49d5669faf7bcd0f979391c49d788efaeeccd36d9aa01defc603afd1",
         "--minutes",
-        "265"
+        "268"
+      ]
+    },
+    {
+      "name": "D150-true-fine-history-free-amplitude-torque-peak-own-next-material-space",
+      "script": "amplitude_actual_fine_phase_torque_peak_material_comparison_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/D150_actual_fine_phase_torque_peak_next_material_space_4f20805d.json",
+        "--plan-sha",
+        "c4459186aeb939f36c7844fd49c2f5c7171f20b9eb10d4e8d42fd0bae4dc4fbc",
+        "--minutes",
+        "268"
       ]
     }
   ]

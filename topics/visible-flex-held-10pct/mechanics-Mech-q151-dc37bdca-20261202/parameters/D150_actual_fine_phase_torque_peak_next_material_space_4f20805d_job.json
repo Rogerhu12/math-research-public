@@ -1,0 +1,18 @@
+{
+  "name": "D150-true-fine-history-free-amplitude-torque-peak-own-next-material-space",
+  "script": "amplitude_actual_fine_phase_torque_peak_material_comparison_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/D150_actual_fine_phase_torque_peak_next_material_space_4f20805d.json",
+    "--plan-sha",
+    "c4459186aeb939f36c7844fd49c2f5c7171f20b9eb10d4e8d42fd0bae4dc4fbc",
+    "--minutes",
+    "268"
+  ]
+}

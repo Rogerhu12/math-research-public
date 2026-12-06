@@ -1,0 +1,18 @@
+{
+  "name": "H010-true-fine-history-free-amplitude-torque-peak-own-next-material-space",
+  "script": "amplitude_actual_fine_phase_torque_peak_material_comparison_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H010_actual_fine_phase_torque_peak_next_material_space_4f20805d.json",
+    "--plan-sha",
+    "8c9cce18fb0a654fc378423f93a609bc96d6ada4a10f1f84587c5b749d4379bf",
+    "--minutes",
+    "268"
+  ]
+}
