@@ -1,0 +1,8 @@
+{
+  "source_commit": "2a34ace1de1129cd51f363e5c37da9a6e28451c1",
+  "retained_current_manifest": "results/runs/47674598249/extension-1-read-H010-60-control3-and-H020-45-full-intermediate-from-two-measured-archives/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199962988,
+  "registry_sha256": "3d21e0f5b04cb513b4bd1a90aa08aa6fb8b01ddad9d407745fb7a209a2f652af"
+}
