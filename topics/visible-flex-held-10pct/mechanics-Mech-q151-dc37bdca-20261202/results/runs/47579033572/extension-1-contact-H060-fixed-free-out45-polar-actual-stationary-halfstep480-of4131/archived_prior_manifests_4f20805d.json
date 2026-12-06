@@ -1,0 +1,8 @@
+{
+  "source_commit": "2381fc2b2923d80edf58242370fbf6def7c88745",
+  "retained_current_manifest": "results/runs/47579033572/extension-1-contact-H060-fixed-free-out45-polar-actual-stationary-halfstep480-of4131/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1581,
+  "tracked_directory_before_bytes": 198280243,
+  "registry_sha256": "2ced68588c6f8c78e17a0ff3e49f2acac8e46d27f433f992be3ab73bb3068c10"
+}
