@@ -1,3 +1,5 @@
+- [Complete upper convex caps, their true material rim and all-pose four-point test](results/R940-sliding-a-convex-auxiliary-disk-gives-the-entire-asymmetric-stadium-cap-a-macroscopic-material-chord-change-at-one-fixed-metric.md). On each of three terminal meshes the measured metric error over all upper subfaces is below $.004$ ppm and the two required opposite chords have the right lengths. Four true axes can fit a slab of width $.486$ in any completed solution. All three explicit caps need at least $.78$ marked displacement to pass this simultaneous test.
+
 - [Finite one-ppm control on incoming and outgoing cap directions](results/R940-a-hard-geodesic-controls-the-forward-receiver-direction-at-one-ppm-and-tightens-both-upper-stadium-cap-chords.md). On the stronger stadium at phase $.95$ the same upper cap's two marked chords must satisfy $D_z>6.65567$ and $D_x<4.563$. This prices any closing annulus with the retained initial meridians; the global cap and belt still need one common metric.
 
 ## R940：完整帽真实负载选择保四标的新腰
