@@ -1,0 +1,391 @@
+{
+  "schema": "q151-five-shells-625-preserved-fields-with-ten-terminal-G5-vectors-v1",
+  "source_commit": "a1fe5f15cebde93df6ee2fb4bbc1f5fca9c2cf1a",
+  "prior": "results/source_receipts/five_fixed_amplitude_curves_per_body_actual_preserved_coefficients_and_source_gradients_4f20805d.json",
+  "original_terminal_readback": "results/runs/47584571911/extension-1-H080-D060-read-ten-original-zero-endpoint-G5-vectors-at-their-own-field-hashes/output/measured_ten_terminal_G5_source_gradients.json",
+  "original_terminal_registration": "parameters/read_H080_D060_ten_existing_terminal_source_gradients_4f20805d.json",
+  "original_coefficient_and_gradient_archive": {
+    "run_id": 47577725236,
+    "job_id": 145854844888,
+    "artifact_id": 15957288169,
+    "name": "q151-extension-47577725236-1-five-shells-625-original-amplitude-fields-and-same-state-source-gradients",
+    "bytes": 29019861,
+    "sha256": "5fb601366b978bf7f53482aa72b2058924594223c5f7718f16cdfd4c93a85c56"
+  },
+  "supplemental_terminal_archive": {
+    "run_id": 47584571911,
+    "job_id": 145876525780,
+    "case": "H080-D060-read-ten-original-zero-endpoint-G5-vectors-at-their-own-field-hashes",
+    "artifact_id": 15963428309,
+    "name": "q151-extension-47584571911-1-H080-D060-read-ten-original-zero-endpoint-G5-vectors-at-their-own-field-hashes",
+    "bytes": 233194,
+    "sha256": "704cc688d4f0f5700b4eaab76fe6a21a743d736a52bd9149b84124cd9f5bda2a"
+  },
+  "supplemental_member": {
+    "name": "ten_original_terminal_G5_gradients.npz",
+    "bytes": 227851,
+    "sha256": "7274f2545cf8b94f1620cbc2131b8b4d8243c31a463ab6555fa324aea07584b2"
+  },
+  "original_archives_read": 23,
+  "controls_per_curve": 25,
+  "original_source_gradient_dimension": 2985,
+  "numerical_arrays": {
+    "coefficients": 625,
+    "analytic_natural_A": 5,
+    "original_ZIP_fields": 620,
+    "same_x_G3": 25,
+    "same_x_G5": 620
+  },
+  "by_body_and_degree": {
+    "H010": {
+      "0": {
+        "coefficients": 25,
+        "analytic_natural_A": 1,
+        "original_ZIP_fields": 24,
+        "same_x_G3": 1,
+        "same_x_G5": 24
+      },
+      "30": {
+        "coefficients": 25,
+        "analytic_natural_A": 0,
+        "original_ZIP_fields": 25,
+        "same_x_G3": 1,
+        "same_x_G5": 25
+      },
+      "45": {
+        "coefficients": 25,
+        "analytic_natural_A": 0,
+        "original_ZIP_fields": 25,
+        "same_x_G3": 1,
+        "same_x_G5": 25
+      },
+      "60": {
+        "coefficients": 25,
+        "analytic_natural_A": 0,
+        "original_ZIP_fields": 25,
+        "same_x_G3": 1,
+        "same_x_G5": 25
+      },
+      "90": {
+        "coefficients": 25,
+        "analytic_natural_A": 0,
+        "original_ZIP_fields": 25,
+        "same_x_G3": 1,
+        "same_x_G5": 25
+      }
+    },
+    "H020": {
+      "0": {
+        "coefficients": 25,
+        "analytic_natural_A": 1,
+        "original_ZIP_fields": 24,
+        "same_x_G3": 1,
+        "same_x_G5": 24
+      },
+      "30": {
+        "coefficients": 25,
+        "analytic_natural_A": 0,
+        "original_ZIP_fields": 25,
+        "same_x_G3": 1,
+        "same_x_G5": 25
+      },
+      "45": {
+        "coefficients": 25,
+        "analytic_natural_A": 0,
+        "original_ZIP_fields": 25,
+        "same_x_G3": 1,
+        "same_x_G5": 25
+      },
+      "60": {
+        "coefficients": 25,
+        "analytic_natural_A": 0,
+        "original_ZIP_fields": 25,
+        "same_x_G3": 1,
+        "same_x_G5": 25
+      },
+      "90": {
+        "coefficients": 25,
+        "analytic_natural_A": 0,
+        "original_ZIP_fields": 25,
+        "same_x_G3": 1,
+        "same_x_G5": 25
+      }
+    },
+    "H040": {
+      "0": {
+        "coefficients": 25,
+        "analytic_natural_A": 1,
+        "original_ZIP_fields": 24,
+        "same_x_G3": 1,
+        "same_x_G5": 24
+      },
+      "30": {
+        "coefficients": 25,
+        "analytic_natural_A": 0,
+        "original_ZIP_fields": 25,
+        "same_x_G3": 1,
+        "same_x_G5": 25
+      },
+      "45": {
+        "coefficients": 25,
+        "analytic_natural_A": 0,
+        "original_ZIP_fields": 25,
+        "same_x_G3": 1,
+        "same_x_G5": 25
+      },
+      "60": {
+        "coefficients": 25,
+        "analytic_natural_A": 0,
+        "original_ZIP_fields": 25,
+        "same_x_G3": 1,
+        "same_x_G5": 25
+      },
+      "90": {
+        "coefficients": 25,
+        "analytic_natural_A": 0,
+        "original_ZIP_fields": 25,
+        "same_x_G3": 1,
+        "same_x_G5": 25
+      }
+    },
+    "H080": {
+      "0": {
+        "coefficients": 25,
+        "analytic_natural_A": 1,
+        "original_ZIP_fields": 24,
+        "same_x_G3": 1,
+        "same_x_G5": 24
+      },
+      "30": {
+        "coefficients": 25,
+        "analytic_natural_A": 0,
+        "original_ZIP_fields": 25,
+        "same_x_G3": 1,
+        "same_x_G5": 25
+      },
+      "45": {
+        "coefficients": 25,
+        "analytic_natural_A": 0,
+        "original_ZIP_fields": 25,
+        "same_x_G3": 1,
+        "same_x_G5": 25
+      },
+      "60": {
+        "coefficients": 25,
+        "analytic_natural_A": 0,
+        "original_ZIP_fields": 25,
+        "same_x_G3": 1,
+        "same_x_G5": 25
+      },
+      "90": {
+        "coefficients": 25,
+        "analytic_natural_A": 0,
+        "original_ZIP_fields": 25,
+        "same_x_G3": 1,
+        "same_x_G5": 25
+      }
+    },
+    "D060": {
+      "0": {
+        "coefficients": 25,
+        "analytic_natural_A": 1,
+        "original_ZIP_fields": 24,
+        "same_x_G3": 1,
+        "same_x_G5": 24
+      },
+      "30": {
+        "coefficients": 25,
+        "analytic_natural_A": 0,
+        "original_ZIP_fields": 25,
+        "same_x_G3": 1,
+        "same_x_G5": 25
+      },
+      "45": {
+        "coefficients": 25,
+        "analytic_natural_A": 0,
+        "original_ZIP_fields": 25,
+        "same_x_G3": 1,
+        "same_x_G5": 25
+      },
+      "60": {
+        "coefficients": 25,
+        "analytic_natural_A": 0,
+        "original_ZIP_fields": 25,
+        "same_x_G3": 1,
+        "same_x_G5": 25
+      },
+      "90": {
+        "coefficients": 25,
+        "analytic_natural_A": 0,
+        "original_ZIP_fields": 25,
+        "same_x_G3": 1,
+        "same_x_G5": 25
+      }
+    }
+  },
+  "terminal_fields": [
+    {
+      "body": "H080",
+      "degree": 0,
+      "i": 24,
+      "supplemental_row": 0,
+      "original_archive_id": 15829171667,
+      "x_sha256": "cc6fa88372efd822bce284a451373ba6b4b24342606683b6764fce23a22a8b34",
+      "i23_parent_sha256": "91b1e5ffb1ef78fe8c4b87cb417c4078cb37aaaca2bc5f6e9af716ae488fa813",
+      "retained_shard": "numerical/original_15829171667.npz",
+      "retained_shard_row": 0,
+      "G5_source_member": "G5/3ac6ab2dd1a457e7fcfab747a7cfdc99672a555164b6af53f284a24e2cf57f44/source_block_556.npz",
+      "G5_vector_sha256": "033b4e33b9b257608ba97bc3227c2a0d4bbc75f1b395038a8f588a7a4591cc28",
+      "projected_inf": 0.0000015586082645353722,
+      "membrane_J": 0.0039079368920196525,
+      "bending_J": 0.09800029044981663
+    },
+    {
+      "body": "H080",
+      "degree": 30,
+      "i": 24,
+      "supplemental_row": 1,
+      "original_archive_id": 15829171667,
+      "x_sha256": "08b6cdea0b633a6370f5117d93216760aea117fdae81f8109f822926d7d9cd93",
+      "i23_parent_sha256": "0256a22e6871754cebef8a5e4fbd20437720af19a85b08a164b70b09b6e850fb",
+      "retained_shard": "numerical/original_15829171667.npz",
+      "retained_shard_row": 1,
+      "G5_source_member": "G5/b2062ee63d0d56975d0e11bad6354cac6d909d4abdb3a28835358f87bff6d3f2/source_block_556.npz",
+      "G5_vector_sha256": "3eb428b57584222359583f49753a43af300638cdf0849b642c042b3b67984892",
+      "projected_inf": 9.742825884066115e-7,
+      "membrane_J": 0.003907936834078124,
+      "bending_J": 0.09800029050774957
+    },
+    {
+      "body": "H080",
+      "degree": 45,
+      "i": 24,
+      "supplemental_row": 2,
+      "original_archive_id": 15829171667,
+      "x_sha256": "1f1a182b7a1018feae198175e98add7040bfe4ad4773a086738ae9c6cd0aa4d5",
+      "i23_parent_sha256": "9e3fbec7c196a561f146169ca0f1774b27c7fde1115db95b2032f6e13ddae9de",
+      "retained_shard": "numerical/original_15829171667.npz",
+      "retained_shard_row": 2,
+      "G5_source_member": "G5/239a266c662ccb6c1c66265e2b33bf53baefad5e36b722fea12965a37f86ac29/source_block_556.npz",
+      "G5_vector_sha256": "6c4544c9cb21a3dc943f4f63eb71db108c2f7c38ab965b241db2f0ba432b56c3",
+      "projected_inf": 0.000001241144498491301,
+      "membrane_J": 0.003907936842581656,
+      "bending_J": 0.09800029049925425
+    },
+    {
+      "body": "H080",
+      "degree": 60,
+      "i": 24,
+      "supplemental_row": 3,
+      "original_archive_id": 15829171667,
+      "x_sha256": "4da2f416294e105f7ec95107e2a6bd24d0ddce676f3177ce89aee2f3faaba4cd",
+      "i23_parent_sha256": "b2d90f201e8d1d41b11cfbc7cfa5487378226d8c4dc3cc511307173d4a48959f",
+      "retained_shard": "numerical/original_15829171667.npz",
+      "retained_shard_row": 3,
+      "G5_source_member": "G5/8f81d20f880a605c0889c2107b7126e0008485ab04fe93370e41f4b32c5b1c48/source_block_556.npz",
+      "G5_vector_sha256": "e19d6250a550751eaf461c0ed9e62f1a35038a0db1447baafc5518ed2a93536c",
+      "projected_inf": 0.0000017444217110900975,
+      "membrane_J": 0.003907937444858223,
+      "bending_J": 0.09800028989698725
+    },
+    {
+      "body": "H080",
+      "degree": 90,
+      "i": 24,
+      "supplemental_row": 4,
+      "original_archive_id": 15829171667,
+      "x_sha256": "5c243e27bad38042a44973908579b4e8d310c8f2f1ef73831ba64f857a6dcef8",
+      "i23_parent_sha256": "9438fdd0651d0fd7d7cec27a03e334f58fd9f97896f24754b61f9fcdb1f16d0c",
+      "retained_shard": "numerical/original_15829171667.npz",
+      "retained_shard_row": 4,
+      "G5_source_member": "G5/e631fe03a283f473f899ee3e4d21d4563667b5b8d551dc87b085a74987f58c3e/source_block_556.npz",
+      "G5_vector_sha256": "8632fcd97289c21632b4a9716f262d14e76420a160a11e1b1c8da87524c35b46",
+      "projected_inf": 8.462336423858115e-7,
+      "membrane_J": 0.003907936003576333,
+      "bending_J": 0.09800029133825178
+    },
+    {
+      "body": "D060",
+      "degree": 0,
+      "i": 24,
+      "supplemental_row": 5,
+      "original_archive_id": 15831570694,
+      "x_sha256": "4e36dcdd127251282609c63e0407a5211c6323749c5e3cb40c58a61e94b27773",
+      "i23_parent_sha256": "b6ece91c87d4ba9064c493812c7a422a517e992ee43a4e25541e6ba94d9ab7cf",
+      "retained_shard": "numerical/original_15831570694.npz",
+      "retained_shard_row": 0,
+      "G5_source_member": "G5/30e8067d5a5d7a255ecc984443e6bb9ff59feefcf14058d1dce2837a25d54bc4/source_block_556.npz",
+      "G5_vector_sha256": "0b24977d177a08fb26b8338ed6ccac695a2dd60a7312d19bd057547e275a1320",
+      "projected_inf": 0.0000012475116626876136,
+      "membrane_J": 0.0015851580539879401,
+      "bending_J": 0.04172282539017504
+    },
+    {
+      "body": "D060",
+      "degree": 30,
+      "i": 24,
+      "supplemental_row": 6,
+      "original_archive_id": 15831570694,
+      "x_sha256": "5f9a21c65567170e7ae070297989e3cf75527f1ec2fdb31c2aa49fc659f57d24",
+      "i23_parent_sha256": "572f58b2941a6cd3cfac86015504fce4c12b4a00b191e3ac49f9909444d2a269",
+      "retained_shard": "numerical/original_15831570694.npz",
+      "retained_shard_row": 1,
+      "G5_source_member": "G5/141caa980c62ffcc35d6334cb8ac799503b7cd48c4f82409ede18a990cc7b577/source_block_556.npz",
+      "G5_vector_sha256": "48babecdaf26ecf872d5baede6d1c38cebcfe93f538c1e0e2ac548f92df45c9e",
+      "projected_inf": 0.0000013375713487918385,
+      "membrane_J": 0.0015851580102510256,
+      "bending_J": 0.04172282543391748
+    },
+    {
+      "body": "D060",
+      "degree": 45,
+      "i": 24,
+      "supplemental_row": 7,
+      "original_archive_id": 15831570694,
+      "x_sha256": "7f194d8e1fd810178b92c618504d8bdd62989aee455782299fd3e77f533fdfcb",
+      "i23_parent_sha256": "6cb092ae37b7a26f7168a9d0d40fea72560838f3bdc6ed7609eabc904774be76",
+      "retained_shard": "numerical/original_15831570694.npz",
+      "retained_shard_row": 2,
+      "G5_source_member": "G5/bc4f60c513a16e957dc5ce1d589657a84abae5a85c1ecd2bd966f8b81c16cac2/source_block_556.npz",
+      "G5_vector_sha256": "12af6c6571aca66b77dc81c5e379968afe71aabcc6ab2b013a1b2639c3ae4db6",
+      "projected_inf": 0.0000014809995013864891,
+      "membrane_J": 0.0015851579577374007,
+      "bending_J": 0.04172282548643088
+    },
+    {
+      "body": "D060",
+      "degree": 60,
+      "i": 24,
+      "supplemental_row": 8,
+      "original_archive_id": 15831570694,
+      "x_sha256": "ea5d3e600d29529959237f16a26504c335a71fc6578e0abd1b83a6d0ae7e78de",
+      "i23_parent_sha256": "3279e7af6a8a4f339de59ee8774969139fadfba249b1b49cd8662f317eb3e7c9",
+      "retained_shard": "numerical/original_15831570694.npz",
+      "retained_shard_row": 3,
+      "G5_source_member": "G5/00785f137e5ba9bfa3c19fcd24a50d7b7934097e9d4c58379397fd7dbc9bf0b3/source_block_556.npz",
+      "G5_vector_sha256": "f298d1c230386fb0d3947407fe59e6f5e5825458a9777dc536beb1e02875535a",
+      "projected_inf": 0.0000016748050974063295,
+      "membrane_J": 0.0015851580880184566,
+      "bending_J": 0.0417228253561518
+    },
+    {
+      "body": "D060",
+      "degree": 90,
+      "i": 24,
+      "supplemental_row": 9,
+      "original_archive_id": 15831570694,
+      "x_sha256": "743ef531e62de80aeb3dce84ca6f4bfe027ed817a4bb4628cf44d5da0c8a1844",
+      "i23_parent_sha256": "316df8520d8cd2e89690d2d050443c4c042187049d9a0ba9fdc3fc906ad9b908",
+      "retained_shard": "numerical/original_15831570694.npz",
+      "retained_shard_row": 4,
+      "G5_source_member": "G5/90b8ac6ebc0fd6ca0cb4a8bd7b0c5c404a51e607ce995c4803b4d202e7bccaf2/source_block_556.npz",
+      "G5_vector_sha256": "30dc2969785cf248b7cfdea7b2dff9d5a5730306b78a6f266776366a2a912f81",
+      "projected_inf": 0.0000019001209815507573,
+      "membrane_J": 0.0015851581653955774,
+      "bending_J": 0.04172282527878572
+    }
+  ],
+  "additional_equilibria": 0,
+  "additional_source_integrations": 0,
+  "scope": "Source custody for five original fixed-amplitude curves on each of five shells. The original 620 numerical coefficient fields now have matching 2985-component G5 vectors. Each of the five remaining controls has the analytic natural-A coefficients. The 25 preserved G3 vectors and measured convergence classifications keep their original scopes."
+}

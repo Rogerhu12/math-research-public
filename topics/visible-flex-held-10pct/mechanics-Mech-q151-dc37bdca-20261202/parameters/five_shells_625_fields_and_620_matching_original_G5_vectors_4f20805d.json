@@ -1,0 +1,42 @@
+{
+  "schema": "q151-five-shells-625-preserved-fields-with-ten-terminal-G5-vectors-v1",
+  "source_commit": "a1fe5f15cebde93df6ee2fb4bbc1f5fca9c2cf1a",
+  "prior": "results/source_receipts/five_fixed_amplitude_curves_per_body_actual_preserved_coefficients_and_source_gradients_4f20805d.json",
+  "registration": "parameters/read_H080_D060_ten_existing_terminal_source_gradients_4f20805d.json",
+  "readback": "results/runs/47584571911/extension-1-H080-D060-read-ten-original-zero-endpoint-G5-vectors-at-their-own-field-hashes/output/measured_ten_terminal_G5_source_gradients.json",
+  "manifest": "results/runs/47584571911/extension-1-H080-D060-read-ten-original-zero-endpoint-G5-vectors-at-their-own-field-hashes/run.json",
+  "terminal_archive": {
+    "run_id": 47584571911,
+    "job_id": 145876525780,
+    "case": "H080-D060-read-ten-original-zero-endpoint-G5-vectors-at-their-own-field-hashes",
+    "artifact_id": 15963428309,
+    "name": "q151-extension-47584571911-1-H080-D060-read-ten-original-zero-endpoint-G5-vectors-at-their-own-field-hashes",
+    "bytes": 233194,
+    "sha256": "704cc688d4f0f5700b4eaab76fe6a21a743d736a52bd9149b84124cd9f5bda2a"
+  },
+  "inputs": {
+    "results/source_receipts/five_fixed_amplitude_curves_per_body_actual_preserved_coefficients_and_source_gradients_4f20805d.json": {
+      "bytes": 13058,
+      "sha256": "1fb6f09569930e31a0dcb38bd74fdea2e2b39a4e497e87449c4ced3bd33f9e66"
+    },
+    "parameters/read_H080_D060_ten_existing_terminal_source_gradients_4f20805d.json": {
+      "bytes": 12842,
+      "sha256": "f20f43b8ebf57bce6cde7da6b90ecb7f668d0f277580aaad108c58f1b0e46471"
+    },
+    "results/runs/47584571911/extension-1-H080-D060-read-ten-original-zero-endpoint-G5-vectors-at-their-own-field-hashes/output/measured_ten_terminal_G5_source_gradients.json": {
+      "bytes": 16414,
+      "sha256": "864b0581c21181cf8c1821126f9ce75265d410fde853ef22d1a9a19af4e54d08"
+    },
+    "results/runs/47584571911/extension-1-H080-D060-read-ten-original-zero-endpoint-G5-vectors-at-their-own-field-hashes/run.json": {
+      "bytes": 2250,
+      "sha256": "c56196e01758346d7c555cbffbf663a7cb6e207dd6ffce15f8fb0d7fbf728d55"
+    }
+  },
+  "source_refs": {
+    "results/source_receipts/five_fixed_amplitude_curves_per_body_actual_preserved_coefficients_and_source_gradients_4f20805d.json": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+    "parameters/read_H080_D060_ten_existing_terminal_source_gradients_4f20805d.json": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+    "results/runs/47584571911/extension-1-H080-D060-read-ten-original-zero-endpoint-G5-vectors-at-their-own-field-hashes/output/measured_ten_terminal_G5_source_gradients.json": "a1fe5f15cebde93df6ee2fb4bbc1f5fca9c2cf1a",
+    "results/runs/47584571911/extension-1-H080-D060-read-ten-original-zero-endpoint-G5-vectors-at-their-own-field-hashes/run.json": "a1fe5f15cebde93df6ee2fb4bbc1f5fca9c2cf1a"
+  },
+  "scope": "Source custody for five original fixed-amplitude curves on each of five shells. The original 620 numerical coefficient fields now have matching 2985-component G5 vectors. Each of the five remaining controls has the analytic natural-A coefficients. The 25 preserved G3 vectors and measured convergence classifications keep their original scopes."
+}
