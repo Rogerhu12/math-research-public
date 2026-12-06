@@ -1,11 +1,11 @@
 # The mixed angular coefficient of two inert neighbours on the original Hamilton vector
 
 Let $K=\mathbf Q(i)$, $\chi=\chi_{137}$, $\tau=\chi\circ N$, and take the actual integral R108 vector $\Phi$ of $\Pi=\mathrm {AI}_{K/\mathbf Q}(\rho\eta^c)$, including the full dyadic toric line, the signed split newvector at 137, and the primitive 142-coordinate normalization. Here $\eta((a))=(a\bmod\lambda_{137}/137)$, $\eta\eta^c=\tau$. Fix a sufficiently large odd study prime $p$, split or inert, and distinct good primes $q,s\equiv-1\bmod 8p$, different from $p$. For $v=q,s$ let $U_v=\mathbf F_{v^2}^{\times}/\mathbf F_v^{\times}$, identified with the norm-one subgroup by $t\mapsto t/\bar t$. Choose an index-one neighbour $g_v$ and an additive logarithm $J_v:U_v\twoheadrightarrow\mathbf F_p$. Put $M=qs$. With both original old markings define
-$
+$$
  H=\sum_{b\in C_M}\eta(b)\Phi(bg_qg_s)[e_q(b),e_s(b)],\qquad
  c_{q,s}=\sum_{b\in C_M}J_q(e_q(b))J_s(e_s(b))\eta(b)\Phi(bg_qg_s).
  \tag{1}
-$
+$$
 The indexing uses the quotient of $U_q\times U_s$ by the *diagonal* image of the global units, of order two. The first expression is taken in its full $p$-primary quotient $P$. Locally supported representatives give the same signed summand after the global unit is moved to the old marks. The raw sum over both full neighbour spheres is thus $2H$. Old level refinements are evaluated in the original table.
 
 If $c_{q,s}\ne0$ in $\mathbf Z[i]/p$, then $\mathrm {Sel}_p(E_{137}/\mathbf Q)$ has dimension two and the full usual $\Sha(E_{137}/\mathbf Q)[p^\infty]$ vanishes. This is a fixed-study-prime implication. The nonzero example in the linked calibration concerns the actual table; a sequence of examples with unbounded study primes has not been proved.
@@ -17,9 +17,9 @@ Let $I$ denote the augmentation ideal. For the rational usual Selmer dimension $
 Both marginals of $H$ vanish exactly: every Cartan traverses its whole degree-$v+1$ sphere, on which $T_v\Phi=a_v(\Pi)\Phi=0$. Its degree-two term is $c_{q,s}XY$, with generators labeled $J=1$. For the reference $W_1$, a character active at exactly one inert $v$ has root number $-1$. Indeed on $\mathbf F_{v^2}^\times$ its anticyclotomic angular character is trivial on $\mathbf F_v^\times$ and at $i$. The trace-zero nonzero elements give $v-1$, and the sum on each nonzero trace fibre is $-1$, so its usual finite Gauss sum equals $v$. The unramified factor is $\rho((v))=-1$ in unitary normalization, because $-v$ is primary. The factor away from $v$ is unchanged: the old dyadic conductor and different are powers of $1+i$, whose angle is killed. The conjugate-dual relation gives central vanishing. Consequently each characteristic-zero marginal of $W_1$ is constant on its cyclic quotient, and is an integral multiple of its norm element. Modulo $p$ the latter has degree $|P_v|-1$, so $W_1\bmod p\in I^2$.
 
 **Comparison with the same $\Phi$.** At a character active at both auxiliary primes the local test is still the neighbour of the original spherical vector. With probability Haar on the nonsplit compact torus the stabilizer of a neighbour has mass $1/(v+1)$. Outside it the spherical coefficient at distance two is $-1/v$, by $a_v=0$. Integration against the nontrivial character gives $1/v$. The normalizing ratio $L_v(1,\chi_K)L_v(1,\mathrm {Ad}\Pi)/\zeta_v(2)$ equals $v^2/(v+1)^2$, and the ramified-character Rankin factor is 1. Thus the normalized local integral is $v/(v+1)^2$. The full class number $(q+1)(s+1)/2$ squared cancels both $(v+1)^2$, leaving the same archimedean and old scalar as R108, times $M$. With R108's orientation, characterwise Waldspurger now gives
-$
+$$
  M^{-1}W_{137}W_1^\#=256D_{137}D_1\,H(\bar H)^\# .                 \tag{2}
-$
+$$
 At a one-active character the left vanishes by the reference sign and the right by the exact marginal. At the trivial one the rank-two central value is zero. The conjugation/normalizer proof in R108 gives $(\bar H)^\#=\epsilon[b_0]H$ on $P$. At each of $q,s$ the rational normalizer replaces a neighbour by a single torus translate since the action on the sphere is transitive. The two translates enter $b_0$ along with the same fixed old toric translate; the scalar has the same two fixed associate choices as before. In particular the right side is a unit times a translate of **the square**. This matters also when $p$ splits in $\mathbf Z[i]$.
 
 If $D\ge3$, (2) belongs to $I^5\bmod p$. In $k[X,Y]/(X^{|P_q|},Y^{|P_s|})$ its $X^2Y^2$ coefficient is a unit times $c_{q,s}^2$. The Gaussian residue algebra is reduced and the exponents exceed two, so $c_{q,s}=0$. The rational rank is two. The usual Kummer sequence now gives the stated conclusion.

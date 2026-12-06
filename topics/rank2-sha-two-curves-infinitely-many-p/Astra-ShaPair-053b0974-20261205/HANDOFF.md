@@ -22,7 +22,7 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 R1–R127完整接口与同步史见[最新归档](notes/handoff-interfaces-through-R127-20261206.md)，证明见[结果目录](results.md)。所有原两曲线、usual局部条件和full-old标均保。72d3的定性density、6f31/ea01c4b6的全深独立性和私95751727/daa9e1e的R337（E137坏137整个主部有限）均全文读后归先；2-primary归Evink–Top–Top。其余有限例外仍未全部处理。
 
-R107–109给原Robert源的usual完整Fitting包含；R110–111给原表四矩、增长minor和能量，但尚无跨p的原非幂下界。R112对每个充分大研究p给正密plus Q，Frob E[p]=−I且固定J_T点的真Z_Q非p次幂。固定P、P′、Γ和原B_im⁴=Z_Q^ξ的286例精确校准保留在notes；全乘法比较仍未证明。
+R107–109给原Robert源的usual完整Fitting包含；R110–111给原表四矩、增长minor和能量，但尚无跨p的原非幂下界。R112对每个充分大研究p给正密plus Q，Frob E[p]=−I且固定J_T点的真Z_Q非p次幂。固定P、P′、Γ和原B_im⁴=Z_Q^ξ的286例精确校准保留在notes；全乘法比较仍未证明；下述R128现已给所有plus Q的首角比较，差一个可能为零的统一系数。
 
 R113–123保同一quartic、marked Hecke word、真实单份残余商、原angular格、dyadic主函数、有限反圆分height及2/137整模型。R116余子式无除N地读Z_Q；R122实际rank4群环trace保中心响应及全部p^a。普通GL2 trace、纯Π自配或component零不能替代混合中心和完整local类。
 
@@ -34,13 +34,15 @@ R125用真正Tw_c双线性对偶求出原mixed奇异像b(S_M)=Ann(I_O)，并在o
 
 [R126双惯星的原混合角](results/R126-the-original-mixed-angular-coefficient-at-two-inert-primes.md)由同一positive source与全usual Fitting证明：大研究p（split/inert皆可）若原c_{q,s}≠0，则Sel_p(E137/Q)维2，因而整个Sha[p∞]=0。[真实finite row](results/R126-supplement-the-actual-finite-frobenius-row-and-inert-descent.md)使用D_(2,q)同一原商、完整old trace h=4与q节点角，给有限Frob坐标−8νc（normalized old为−2νc）；p13,q103,s311的两独立全枚举仅是notes中的有限校准。大split p的惯s下降另证D≥3时原finite坐标为零，未用component零冒充完整local零。无穷p的c非零仍未证明。
 
-只有完整证明列results，有限数证列notes。当前继续原母类、指定divided类和固定几何中心的真实比较及非消失，主目标未成。
+[R128同一研究p的统一原角系数](results/R128-one-scalar-for-the-original-first-angular-coefficient-at-a-fixed-study-prime.md)对每个充分大split p证明所有good plus Q≡1 modp的真实关系 j_Q(B_im)=c_p·η(v_Q)·j_Q(Z_Q)，其中c_p∈F_p可为零。选一真实division商，原母项的strict局部核和usual交替Bockstein给Q-independent系数；原J_T的完整Kummer提升逐处消去unram误项，±2、±4i与N真实抵消。Cartan=I由原split descent使两边皆零，不除非unit N。该式不依赖额外radical splitting。尚未证明c_p对无穷p非零，亦未校准原全乘法恒等式B_im⁴=Z^ξ。
+
+只有完整证明列results，有限数证列notes。当前继续整p^a真实商、compatible标量和原母项/指定CM类的非消失，主目标未成。
 
 ## 实际同步与规则
 
 最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；已审稿续交。16:03:58 API重读私根同blob，private_read_commit为只读更新，非actual pull。
 
-- public_read_commit: 2d34522bfbb0d4d125a2b88ba80d1dc7978a7255
+- public_read_commit: 291052bf5fcccc036e14ae26f116a7368f002a50
 - private_read_commit: 52cc90ca2cc8a96305ba54f2ca41bcd28294d625
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
