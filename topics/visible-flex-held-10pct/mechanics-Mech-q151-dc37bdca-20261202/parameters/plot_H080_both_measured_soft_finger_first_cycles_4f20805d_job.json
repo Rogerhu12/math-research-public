@@ -1,0 +1,14 @@
+{
+  "name": "plot-H080-both-measured-soft-finger-cycles",
+  "script": "plot_H080_both_measured_soft_finger_first_cycles_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/plot_H080_both_measured_soft_finger_first_cycles_4f20805d.json",
+    "--plan-sha256",
+    "3005b4646b1b98a334ed77acc903626a4d386f0c8d2872c6a680ab6644e06fd7",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

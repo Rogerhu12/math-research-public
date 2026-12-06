@@ -1,0 +1,18 @@
+{
+  "synchronous_csv": [
+    "results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/output/H080_soft_sync_145_actual_held_controls.csv",
+    "0e2a21c19aa5a153b5c4ebac30f7b1ffbc6d5c4c219aa8f4f142a6464a8b432e"
+  ],
+  "free_measurements": [
+    "results/runs/47634156030/extension-1-read-H080-soft-free-actual-244-first-return-and-hand-loads/output/H080_soft_free_signed_path.json",
+    "ec207aee6dc0d7bb719e58c12fc795a06e298d81055fb2ce2a42dd055f30ca2d"
+  ],
+  "free_reader": [
+    "scripts/read_H080_soft_free_measured_244_full_chronological_grip_path_4f20805d.py",
+    "36bc236ee4ab714eb5959702cf17f0ae086ba7e949b75a820ae02b4edeb1aade"
+  ],
+  "free_plan": [
+    "parameters/read_H080_soft_free_measured_244_full_chronological_grip_path_4f20805d.json",
+    "ed4a9dd171fec14ea2c11469803f3801178156980a58bb06783ee3ae44690403"
+  ]
+}
