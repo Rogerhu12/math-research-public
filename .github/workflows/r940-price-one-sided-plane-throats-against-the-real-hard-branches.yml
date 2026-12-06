@@ -1,0 +1,45 @@
+name: Price one-sided true circular throats against both hard components and every material chord
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-price-one-sided-plane-throats-against-the-real-hard-branches.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  initial:
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [0,1,2,3,4,5]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: certified-nonaxial-enneper-and-lid-data
+          run-id: 47649009790
+          github-token: ${{ github.token }}
+          path: inputs
+      - name: Compare one-sided plane and exact circular crossing paths on independent actual hard points
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/1e17cebf0bf844538c5c96e0b4d08c45be1cc394/topics/visible-flex-new-mechanism/scripts/r940_place_a_separating_material_circle_outside_the_true_upper_to_lid_path_ellipsoids_within_the_hard_diameter_budget.py" -o search.py
+          test "$(git hash-object search.py)" = "0f33e0861fea155b4af4980c536b09e235592ea3"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/10d79b326181f86c02a976d9c31bd07fef91ad70/topics/visible-flex-new-mechanism/scripts/r940_release_the_initial_saddle_pose_and_the_normal_of_an_outer_separating_latitude_under_all_six_rolling_distance_tests.py" -o poses.py
+          test "$(git hash-object poses.py)" = "8b59f2af8c5afa61f214d34f72fb1f68e58df02f"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/cbd6c617ee7e6cb3c23e02af092b8a82c03a2e3c/topics/visible-flex-new-mechanism/scripts/r940_price_a_single_side_separating_circle_by_plane_reflection_and_test_its_two_complete_normal_center_circles_against_the_true_hard_caps.py" -o throat.py
+          test "$(git hash-object throat.py)" = "07ba3b2ca9d518a64661c6e947cadbff94fcce84"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy scipy
+          python -u throat.py inputs/certified-input.npz output ${{ matrix.group }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: one-sided-throat-with-real-prices-${{ matrix.group }}
+          path: output
+          retention-days: 45
