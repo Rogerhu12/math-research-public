@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [两个宽平孔与整轴内球通道](results/R940-two-eccentrically-widened-horizontal-lids-admit-a-whole-axis-path-of-inner-balls-to-a-moving-saddle-disk-and-strict-hard-size-and-motion-budgets.md)。47618080538 的两套真实硬件有向达标；半径 .4997，全相位六序、初硬径与材料幅同时通过。完整自由桥仍待求。
+
 - **2026-12-06：完整Enneper硬盘的最优扩域。** [rho≤sqrt(2)仍到焦半径的全两点整数证](results/R940-the-entire-Enneper-disk-keeps-the-sharp-focal-normal-strip-through-the-optimal-parameter-radius-square-root-two.md)：675个精确Bernstein系数，普通法条|s|<C/2全单射正规，rho>sqrt(2)的真实双法线相交给锐性；不代边法锥或完整闭桥。另[保留完整桥的真实约束结果](notes/2026-12-06-the-retained-whole-Enneper-bridge-receives-true-radial-length-and-six-physical-lower-ball-constraints.md)实际47614703590：径长过但独g.427158、κ35.20864、下球余−.450340失败，全部完整系数/字段归档。
 
 ### 新增：实际保留桥的径长与静球同解
