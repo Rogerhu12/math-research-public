@@ -12,13 +12,30 @@ MODES=[(0,0,0,0,0),(.08,0,0,0,0),(-.08,0,0,0,0),(0,.08,0,0,0),(0,-.08,0,0,0),
        (0,0,0,.06,-.04),(0,0,0,-.06,-.04),(0,0,.08,0,-.07),(0,0,-.08,0,-.07),
        (.12,0,0,-.12,-.05),(-.12,0,0,.12,-.05),(0,.12,-.12,0,-.05),(0,-.12,.12,0,-.05),
        (0,0,0,0,-.11),(0,0,0,0,.08),(.24,0,0,-.18,-.10),(-.24,0,0,.18,-.10),
-       (0,.24,-.18,0,-.10),(0,-.24,.18,0,-.10)]
+       (0,.24,-.18,0,-.10),(0,-.24,.18,0,-.10),(.0,0,.14,0,0),(0,0,-.14,0,0),(0,0,0,.14,0),(0,0,0,-.14,0),(0,0,.29,0,-.03),(0,0,-.29,0,-.03),(0,0,0,.29,-.03),(0,0,0,-.29,-.03)]
 CONSTRAINTS=[(-1,0,1),(1,0,1),(0,-1,1),(0,1,1),(-1,1,2),(1,-1,2)]
 def physical(mode,p,u):
     a,b,dx,dy,dz=mode
     A=Rotation.from_rotvec([a,b,0]).as_matrix()
     X,N=search.cap(p,u,0,0.)
     return X@A.T+np.array([dx,dy,search.H+dz]),N@A.T
+def film(mode,p,u,t):
+    # In the stationary lid frame the upper pole follows Rot(-t)d. The cap itself has its true
+    # intrinsic phase u+t, followed by the fixed initial tilt and the extrinsic rotation about the lid.
+    Rz=Rotation.from_rotvec([0,0,-t]).as_matrix()
+    X,N=physical(mode,p,u+t)
+    return X@Rz.T,N@Rz.T
+def prices(mode,p,u,Y,M):
+    chord=np.zeros((len(p),len(Y)));tangent=chord.copy()
+    for t in np.linspace(0,np.pi/2,97):
+        X,N=film(mode,p,u,t);d=X[:,None,:]-Y[None,:,:];L=search.norms(d);n=d/L[:,:,None]
+        chord=np.maximum(chord,L)
+        along=L+search.loss(np.sum(n*N[:,None,:],axis=2))+search.loss(np.sum(n*M[None,:,:],axis=2))
+        vert=abs(d[:,:,2])+search.loss(N[:,2])[:,None]+search.loss(M[:,2])[None,:]
+        tangent=np.maximum(tangent,np.maximum(vert,along))
+    # For all listed poses |dot X|<=5, |ddot X|<=12, |X-Y|<=6, so |(|X-Y|²)''|<=194.
+    safe=np.sqrt(chord**2+200*(np.pi/192)**2/8)+1e-5
+    return safe,np.maximum(tangent,safe)
 def pack(X,N):
     return [(np.linalg.norm((X+s*R*N)[:,:2],axis=1),(X+s*R*N)[:,2]) for s in (-1,0,1)]
 def true_lid_limit(X,N):
@@ -70,10 +87,10 @@ def material_vertical(X0,Y0):
 def run_one(index,data,out):
     mode=MODES[index]
     p,u=search.upper_labels();X0,N0=physical(mode,p,u)
-    Xt,Nt=search.cap(p,u,np.pi/2,search.H)
+    Xt,Nt=film(mode,p,u,np.pi/2)
     # All-phase chord envelope for the original terminal upper orientation (including its middle phase).
     Y=data['lower']*1e-6;M=data['lower_normal']*1e-6;M/=np.linalg.norm(M,axis=1)[:,None]
-    req,mu=data['req'],data['more']
+    req,mu=prices(mode,p,u,Y,M)
     cg,ag=np.meshgrid(np.linspace(0,search.Q,12),np.arange(64)*np.pi/32,indexing='ij')
     X,N=physical(mode,cg.ravel(),ag.ravel());dd=hard_diameter(X,N)
     baseclear=true_lid_limit(X,N)
@@ -125,7 +142,5 @@ def run_one(index,data,out):
 def main(src,out,group):
     out.mkdir(exist_ok=True,parents=True)
     with np.load(src) as f:dat={k:f[k] for k in ('lower','lower_normal')}
-    p,u=search.upper_labels()
-    _,_,dat['req'],dat['more'],_=search.target(dat,p,u)
     for index in range(group,len(MODES),4):run_one(index,dat,out)
 if __name__=='__main__':main(Path(sys.argv[1]),Path(sys.argv[2]),int(sys.argv[3]))
