@@ -1,0 +1,19 @@
+{
+  "source_git_blob": "11125b1534908b0c5ec11cf3eaf58ce21cab6301",
+  "paid": "output/paid/upper-complete-six-jets-0.npz",
+  "A": [
+    0.35,
+    0.75,
+    1.5,
+    2.5,
+    4.3
+  ],
+  "base": [
+    0.463,
+    0.5,
+    0.6
+  ],
+  "kept": 8,
+  "artifact": 15971997874,
+  "sha256": "880f494a458a07efee1a06493193143c25d330647bb7ac087b466a3cb9158a36"
+}
