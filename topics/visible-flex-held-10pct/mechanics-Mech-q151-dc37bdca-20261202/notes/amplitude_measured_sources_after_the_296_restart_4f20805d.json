@@ -1,0 +1,130 @@
+{
+  "previous_checkpoint": "1d9dd063002e5943b4852b14ba3e269eb51d7c24",
+  "latest_main": "177e2b3396a6dcb0d84cc879b0427b2c32982cec",
+  "previous_skipped": {
+    "294": {
+      "run_id": 47685393050,
+      "main": "2d69fbbcd9e588ff7b60588a6d49762ef1786bb3"
+    },
+    "295": {
+      "run_id": 47686146545,
+      "main": "54e14b2f59bda2d55f7ca4fb20b57f589d3e2345"
+    },
+    "cause": "Common precomputation archive verification attempted to read pointer on a record which stores original object identity. No source integral or equilibrium was evaluated by the skipped jobs.",
+    "restorer_fix": "36ead5b1e23004afe9fe3df835b20c5d31f0b97f"
+  },
+  "ongoing": {
+    "physical_continuations": [
+      "cf4801158cd29a97c9c22100cc93727da0a9bae7",
+      "checkpoint/mech-q151-4f20805d-resume-measured-115-K81-and-194-M15-with-independent-connected-saddle",
+      [
+        [
+          "scripts/fold_resume_two_measured_original_material_sources_at_the_saved_cursor_4f20805d.py",
+          8559,
+          "ee71e99d410145b92a6a1c2512f3c668b698b3448c671e0d04bb86f305853e49"
+        ],
+        [
+          "parameters/fold_a30_K81_M13_center_from_its_measured_G5_coverage_4f20805d.json",
+          4078,
+          "9cd0712432db5d8906e755a8682cd4dbf53194ef635579017f9576ee55a8800a"
+        ],
+        [
+          "parameters/fold_a30_K81_M13_center_from_its_measured_G5_coverage_4f20805d_job.json",
+          504,
+          "bb1c3127c20697cabfa1c13e0e380fe5572789dc79e89f3e83c5984f6871ea46"
+        ],
+        [
+          "parameters/fold_a90_M15_minimum_from_its_measured_source_branch_4f20805d.json",
+          3300,
+          "3ad2a433e81f5a1fd49b33a91404a8c029d3351e8e2499ab0e6fdd9041d4c61d"
+        ],
+        [
+          "parameters/fold_a90_M15_minimum_from_its_measured_source_branch_4f20805d_job.json",
+          499,
+          "3e32a257d7e10c641eddf7fdf14d49582657bf8abca7e8697349ba1afa4a6df8"
+        ],
+        [
+          "parameters/fold_a90_M15_saddle_from_its_measured_source_branch_4f20805d.json",
+          3302,
+          "4f0a32427a7109229c023ce445be362e485acb78c33ab17e4b9f4ccac50a8f32"
+        ],
+        [
+          "parameters/fold_a90_M15_saddle_from_its_measured_source_branch_4f20805d_job.json",
+          497,
+          "c80115e6fdd82bcbc1dc3334bb5bbbb261ace5b41eda3947f6ece579ec52b440"
+        ]
+      ]
+    ],
+    "a30_M13_hc": {
+      "source": "G5",
+      "completed": 115,
+      "total": 556,
+      "original_G3_h_mm": 0.004234334516886404
+    },
+    "a90_M15_same_h": {
+      "h_mm": 0.00218,
+      "known": "Common negative G5 section completed. First minimum section fixed equilibrium was measured. Minimum is not bracket-qualified. Second minimum source is partial. No saddle or M15 net energy from archived dataset.",
+      "next_minimum_source": {
+        "source": "G3",
+        "completed": 194,
+        "total": 328
+      },
+      "next_saddle_source": "Start at the completed G5 common negative section, separately from the minimum."
+    },
+    "a30_same_h_roots": {
+      "main": "267dd9e86c1f8aaecd935b2d51797acc22fd5b1c",
+      "run_id": 47681907783,
+      "cp": "b3d0308eef74d92f5d161b0c1da26bdf0933c0bd",
+      "h_mm": 0.00365
+    }
+  },
+  "formal_partial_cases": "af1e998ffba682649e44535fdbdc1d2a63063bc6",
+  "readers": {
+    "five_published_archives": [
+      "ad41360c0f60e9b8382a0760346b431180cb10e5",
+      "checkpoint/mech-q151-4f20805d-read-five-actually-finished-material-summaries-from-their-own-archives",
+      [
+        [
+          "scripts/read_five_completed_amplitude_field_archives_and_their_measured_comparisons_4f20805d.py",
+          8288,
+          "19ce3857d38a045819b580108d874033f997230054e4a764b491e015d3f6a558"
+        ],
+        [
+          "parameters/read_five_completed_amplitude_field_archives_and_their_measured_comparisons_4f20805d.json",
+          4726,
+          "64fa7da6b1846a8ed995220e5d822da3084d40548347de9c8c2c0ae86d0fa261"
+        ],
+        [
+          "parameters/read_five_completed_amplitude_field_archives_and_their_measured_comparisons_4f20805d_job.json",
+          478,
+          "950dc52ed3bd68dab458970530eef8924920f4452aadafd8724ee86e5a3e5fd9"
+        ]
+      ]
+    ],
+    "H010_90_i3_plus_H020_45_resumed_middle": "da55919e9caef577dd7901edb0c9030fa92f65e1",
+    "H010_90_i0_i4_middle": "d674524b8b616de6d957ed8608948c62a3cd66b9",
+    "future_90_M15_multirole": [
+      "a849636dd2195f03540191d01fdbee9417a6fe24",
+      "checkpoint/mech-q151-4f20805d-independent-M15-source-reader-for-measured-role-sections",
+      [
+        [
+          "scripts/read_a90_M15_independent_connected_branches_and_their_measured_local_energy_scales_4f20805d.py",
+          9979,
+          "2d83d8d9f227d71f03a07a9c3e17b75e9eeec32c3c1b429d6408c35c82f641c9"
+        ]
+      ]
+    ],
+    "future_30_K81_fold": [
+      "66c8e972443c2441269a45fc0b4dbd589d40eeec",
+      "checkpoint/mech-q151-4f20805d-read-connected-K81-M13-fold-at-the-resumed-G5-source",
+      [
+        [
+          "scripts/read_a30_K81_M13_fold_after_its_first_measured_G5_source_cursor_4f20805d.py",
+          4879,
+          "e1aac0f6d560235e6faaf010289405eb65d60d1fd0a9db2e41c7668f56192b6f"
+        ]
+      ]
+    ]
+  },
+  "scope": "The branch readers have no numerical job when the corresponding new physical archive has not been produced. Publish ordinary scientific JSON from the original numerical archive. The workflow runner status does not qualify a measured stationary state."
+}
