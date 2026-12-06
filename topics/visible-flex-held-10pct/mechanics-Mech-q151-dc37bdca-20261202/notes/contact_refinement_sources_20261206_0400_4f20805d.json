@@ -1,0 +1,150 @@
+{
+  "at": "2026-12-06 03:59:48 UTC",
+  "Q0": {
+    "registered_chronological_loads": 224,
+    "native_terminal_coarse": "results/contact_16_native_endpoint_closure_received_4f20805d.json",
+    "canonical_load_receipt": "results/source_receipts/sixteen_grip_load_bounds_with_actual_224_controls_4f20805d.json",
+    "coarse_decision_by_fixture": {
+      "ref": "bd8d7c9002b905ca68354243e44c67e030845a58",
+      "path": "notes/contact_16_observed_cycle_peaks_and_targeted_adjacent_levels_4f20805d.md",
+      "sha256": "75c2c1e4431eb87564a61ee2ed0247e5f1d6e2b28411fc5e45bab753a5b5c825"
+    },
+    "halfturn_source": {
+      "ref": "a4759c1f33a6fd326ae9192f095facdaef78cb7f",
+      "script": "scripts/check_held_halfturn_on_actual_source_fields_4f20805d.py",
+      "note": "notes/contact_halfturn_source_equivariance_and_history_scope_4f20805d.md",
+      "test_source": "#206 H8softsync original19; no high-order joined halfturn certified"
+    },
+    "independent_80": {
+      "source_publication": "597653cc6094433fa5b48c50d9723e4ae5339b04",
+      "dir": "results/runs/47579033572/extension-1-contact-H060-fixed-free80-4197-actual-4096-source-cursor-before-any-continuation",
+      "archive": {
+        "id": 15968781337,
+        "size": 5606531,
+        "digest": "sha256:4062f42e70d6458f5fd5aa326864cc8f902f098f52bc46110104188de864e030"
+      },
+      "formal": "977f1104a01840269338f11ef8a3f061430946ec",
+      "job_cp": "2e8cbcd4dbb8ee3e155b20013fa6d2bb4e9ba213",
+      "job": "contact-H060-fixed-free80-4197-accepted4096-remaining8192-and-face"
+    },
+    "live_anchors": {
+      "H020-fixed-free": [
+        233,
+        47591750880,
+        145899548415
+      ],
+      "H020-fixed-sync": [
+        235,
+        47595560239,
+        145911634629
+      ],
+      "H020-compliant-free": [
+        233,
+        47591750880,
+        145899548454
+      ],
+      "H020-compliant-sync": [
+        230,
+        47585025169,
+        145877968968
+      ],
+      "H040-fixed-free": [
+        232,
+        47589855947,
+        145894590030
+      ],
+      "H040-fixed-sync": [
+        235,
+        47595560239,
+        145911634653
+      ],
+      "H040-compliant-free": [
+        235,
+        47595560239,
+        145911634597
+      ],
+      "H040-compliant-sync": [
+        223,
+        47567689222,
+        145823123142
+      ],
+      "H060-fixed-free": [
+        238,
+        47600992866,
+        145931187413
+      ],
+      "H060-fixed-sync": [
+        235,
+        47595560239,
+        145911634632
+      ],
+      "H060-compliant-free": [
+        223,
+        47567689222,
+        145823123165
+      ],
+      "H060-compliant-sync": [
+        229,
+        47584571911,
+        145876525806
+      ],
+      "H080-fixed-free": [
+        229,
+        47584571911,
+        145876525754
+      ],
+      "H080-fixed-sync": [
+        234,
+        47594197931,
+        145907312781
+      ],
+      "H080-compliant-free": [
+        230,
+        47585025169,
+        145877969000
+      ],
+      "H080-compliant-sync": [
+        232,
+        47589855947,
+        145894590073
+      ]
+    },
+    "other_jobs": {
+      "H8_true_two_point_five": [
+        237,
+        47599189664,
+        145923554471
+      ],
+      "H8_soft270_8192": [
+        237,
+        47599189664,
+        145923554525
+      ],
+      "H4_soft270_8192": [
+        230,
+        47585025169,
+        145877968984
+      ],
+      "H2_soft295_4096": [
+        238,
+        47600992866,
+        145931187411
+      ],
+      "H8_softsync_two_releases_from45": [
+        223,
+        47567689222,
+        145823123123
+      ],
+      "H8_softsync_two_releases_from90": [
+        223,
+        47567689222,
+        145823123159
+      ]
+    },
+    "next_due": "two actual 229 H6softsync/H8fixedfree stage7 starts 00:07/00:06, official artifact about 04:37 UTC; then 230 H2softsync/H8softfree at 04:40/04:50; actual signed archive/count before assignment. 229 short jobs and standalone job.json both identical at ac3e4b463056e566170bf967a5deaec2b17ed9b3."
+  },
+  "recent_peer_full_reviews": [
+    "eb7ef26639584bfea057ef626af377568d62301d",
+    "d8098cc7b65edb824623861df455da94a5551ff9"
+  ]
+}
