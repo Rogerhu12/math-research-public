@@ -1,0 +1,12 @@
+{
+  "negative_curvature_root": 0.18,
+  "phases": [
+    0.025,
+    0.1
+  ],
+  "arclength_shift_at_terminal": 0.32,
+  "terminal_phase": 0.95,
+  "cutoff": 0.3,
+  "older_phases_recomputed": 0,
+  "source_blob": "dbdab18512d1aadd1b59049dc4dfb39f88cfb904"
+}
