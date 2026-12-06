@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1994：原零超奇节点及完整平方根规模 Hecke 族**：[R1994](results/R1994-original-zero-supersingular-node-and-square-root-Hecke-family.md)：原j̄=0时p惯性index i|3、厚3圈仍本原，全MW满足e_S^(24i)=1；范数1三阶自同构迫所有n≤c√p短端落同一虚域，k≍√p。真Hecke新列各有共同因子3，除去后整单位三角；高ℓ有限Selmer余核及每层重数放大k倍，3初部再损两层，总原H真rank≫√p log²p/loglog p。与R1991合并覆盖全部j̄≠1728原点的必要条件；没有反向rank界，不称排空。
+
 - **R1993：原 Hecke 节点重数、逐层真秩及同角色中央消失**：[R1993](results/R1993-original-Hecke-node-multiplicity-cyclic-ranks-and-same-character-central-zeros.md)：短端域外格点与真核唯一性给k≫√p/log²p枚整单位独立读数；全高ℓ有限Selmer余核满(Z/ℓ^a)^k，同一原H上的总真秩增量≫√p/loglog p。对每个指定高ℓ本原η，单向量Hecke循环格迫至少k个不同复新系统的同η槽有秩；Nekovář给对应中央值全零。准确根号由原二进数据决定，p1mod4实际全负号，不能把其强制中央零当新矛盾。二、三初部保固定损失；仍缺同域反向秩/非零输入。
 
 - **R1992：原负权四标签的精确二 Selmer 半类与二处八可除**：[R1992](results/R1992-original-negative-weight-four-two-selmer-half-density-and-local-eight-divisibility.md)：令r_p³=2 mod p、ε_p=((r_p−1)/p)，同一原负形式的真实模二Selmer维数恰1+ε_p。ε_p=−1在p11、23mod24内各占一半并迫中央值非零；不与R1922密度相加。真实Flach有限商交替和高低模8整同构进一步给：中央零⇒有理有限群维2且原E₄^(−p)生成元在Q₂可被8整除。仅在原R1912准确浅支可加强其必要析取；辅助二处不是原p严格深度，正Robert槽及全曲线覆盖未付。
