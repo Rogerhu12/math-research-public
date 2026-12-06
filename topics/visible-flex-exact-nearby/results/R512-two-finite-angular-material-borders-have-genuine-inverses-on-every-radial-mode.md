@@ -78,3 +78,7 @@ For these same two inverses the actual signed forcing gives whole radial $H^1$ b
 ## Physical jets of the same corrections
 
 The three actual metric jets of the $m=3,7$ particular corrections now have maxima $<3.095\cdot10^{-6}$ and $<3.884\cdot10^{-6}$. On the entire material bridge the raw tangential second derivatives divided by $w^2$ are $<1.13501\cdot10^{-6}$ and $<6.98572\cdot10^{-6}$. [Directed metric column, complete angular trace estimates, and the other scalar jets still required](../notes/2026-12-07-e68bc6c3-R487-particular-metric-and-tangential-jets.md)
+
+## Nonlinear polar fillings along the actual direction
+
+Both complete R484 fillings exist on the physical projected Newton paths up to step $.45$ for $m=3$ and $.069$ for $m=7$. The $m=3$ southern filling persists up to step one. [Full Dirichlet-chart continuation and actual endpoint prices](../notes/2026-12-07-e68bc6c3-R487-actual-two-cap-step-allowances.md)
