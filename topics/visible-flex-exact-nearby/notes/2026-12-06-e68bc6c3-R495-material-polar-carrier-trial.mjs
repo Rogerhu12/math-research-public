@@ -13,11 +13,11 @@ function derivativeWeights(m,x){
  }
  return [w1,w2];
 }
-const stencil=Array.from({length:7},(_,i)=>derivativeWeights(7,i));
+const stencil=Array.from({length:9},(_,i)=>derivativeWeights(9,i));
 function differentiate(rows,h){
  return rows.map((row,i)=>{
-  const start=Math.min(Math.max(i-3,0),rows.length-7),q=stencil[i-start];
-  return q.map((w,d)=>Float64Array.from(row,(_,j)=>{let s=0;for(let z=0;z<7;z++)s+=w[z]*(rows[start+z][j]-row[j]);return s/h**(d+1);}));
+  const start=Math.min(Math.max(i-4,0),rows.length-9),q=stencil[i-start];
+  return q.map((w,d)=>Float64Array.from(row,(_,j)=>{let s=0;for(let z=0;z<9;z++)s+=w[z]*(rows[start+z][j]-row[j]);return s/h**(d+1);}));
  });
 }
 function quintic(a,A,B,c,C,D,h,t){
@@ -50,7 +50,7 @@ export function materialPolarStrongTrial(runtime,trial,root,side,label,options={
  if(mapModes<width)throw Error('envelope angular table too short');
  const sample=options.fractions??[.1,.5,.9];
  for(let i=0;i<cells;i++)for(const tau of sample){
-  const t=h*(i+tau),wm=carrierWindow(t,L),map=tracesAt(X,Xt,Xtt,i,h,t),col=tracesAt(U,Ut,Utt,i,h,t);
+  const t=h*(i+tau),wm=carrierWindow(t,L),map=tracesAt(X,Xt,Xtt,i,h,tau),col=tracesAt(U,Ut,Utt,i,h,tau);
   for(const u of col){const [a,b,c]=u;u[0]=wm[0]*a;u[1]=wm[0]*b+wm[1]*a;u[2]=wm[0]*c+2*wm[1]*b+wm[2]*a;}
   const actual=meshPointSource(runtime,trial,root+sg*t,true);let ssq=0;
   for(const pt of points){
