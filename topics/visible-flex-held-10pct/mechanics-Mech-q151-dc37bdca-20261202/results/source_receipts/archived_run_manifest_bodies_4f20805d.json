@@ -8339,6 +8339,14 @@
       "git_blob": "ae7bf413f2db25555d4b3eb543d5f5e40b495555",
       "source_commit": "a3244862b2cfbc62b8c1834737987d1635b0150c",
       "producer_script": "contact_H040_fixed_sync_return105_half_radius_at_both_measured_surface_extrema_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47656453667/extension-1-H020-fixed60-full-amplitude-middle-surface-at-intermediate-3009/run.json",
+      "bytes": 2147,
+      "sha256": "9a524c3f6dc9c0d7437490675c71847d43f4cf9090313e9965c328cdbbb9448b",
+      "git_blob": "8098e179247ae7d8bf1ad4a73ebcb91ff27c0309",
+      "source_commit": "d1c6f05b6296856aac93bfe0ced95aef3c6cd288",
+      "producer_script": "amplitude_H020_fixed60_full_endpoint_at_the_intermediate_3009_material_level_4f20805d.py"
     }
   ]
 }

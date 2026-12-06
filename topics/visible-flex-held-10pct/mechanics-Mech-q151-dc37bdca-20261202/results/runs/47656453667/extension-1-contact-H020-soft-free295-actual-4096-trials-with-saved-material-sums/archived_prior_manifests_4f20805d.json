@@ -1,0 +1,8 @@
+{
+  "source_commit": "d1c6f05b6296856aac93bfe0ced95aef3c6cd288",
+  "retained_current_manifest": "results/runs/47656453667/extension-1-contact-H020-soft-free295-actual-4096-trials-with-saved-material-sums/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2147,
+  "tracked_directory_before_bytes": 199724891,
+  "registry_sha256": "18daa1c14369c21612d970bf4d8d8f4b16ae3da0e7759fe83fbe82ab5a8a0b60"
+}
