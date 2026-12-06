@@ -1,0 +1,34 @@
+{
+  "runs": [
+    {
+      "group": "two_releases_two_histories",
+      "plan": [
+        "parameters/read_H080_soft_sync_two_hand_releases_and_H020_free_actual_stops_4f20805d.json",
+        "664e3218b1468be9e108e8794f1669b11f61420d7cda26a70fb7136988f135ae"
+      ],
+      "script": [
+        "read_H080_soft_sync_two_hand_releases_and_H020_free_actual_stops_4f20805d.py",
+        "cb93bafff710cd19184e76e3f4036d19c3c667c6ff18169c832162e7e7a4d962"
+      ]
+    },
+    {
+      "group": "three_grip_histories",
+      "plan": [
+        "parameters/read_three_223_234_grip_archives_with_their_actual_stops_4f20805d.json",
+        "07bf7dd96dd0ce43d3452575c36dce3753ff922fda5e66c85e1fe8ceca07cd71"
+      ],
+      "script": [
+        "read_three_223_234_grip_archives_with_their_actual_stops_4f20805d.py",
+        "f6846e28cf08ded4bdf15ff42c8d3693a2cdf523bcd51e804125c24b8d389682"
+      ]
+    }
+  ],
+  "original_failure": {
+    "run": 47617995786,
+    "job": 145982466303,
+    "complete_job_log_bytes": 73299,
+    "complete_job_log_sha256": "8529168dce7b1f8f7815d04521db6655104579b58f681815f392c270bbc2f806",
+    "exception": "TypeError: can only concatenate str (not \"PosixPath\") to str",
+    "source": "original main passed a pathlib.Path to the signed document reader before opening any artifact"
+  }
+}

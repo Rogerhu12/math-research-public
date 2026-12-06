@@ -1,0 +1,14 @@
+{
+  "name": "read-seven-original-grip-archives-with-correct-signed-paths",
+  "script": "read_seven_signed_grip_archives_from_their_original_requests_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_seven_signed_grip_archives_from_their_original_requests_4f20805d.json",
+    "--plan-sha256",
+    "e19d43f0fd0c3c6e546f9d0b10ccdf01fc57356fd463f73eea5bbe8fe4a5839b",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
