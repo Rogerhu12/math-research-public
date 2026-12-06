@@ -1,0 +1,20 @@
+{
+  "name": "H010-90-third-fixed-control-last-111-G5-blocks-at-the-measured-82nd-field",
+  "script": "amplitude_H010_fixed90_third_control_from_its_445_measured_G5_source_blocks_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H010_fixed90_third_control_from_its_445_measured_G5_source_blocks_4f20805d.json",
+    "--plan-sha",
+    "5b7459e0d60222a79f14ecd4250d22cfcb90c219fb662a7fe710ce3a2e9c0a4f",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "268"
+  ]
+}
