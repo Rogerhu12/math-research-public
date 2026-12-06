@@ -1,0 +1,1 @@
+2026-12-06 19:05 UTC: new d=.18 and .20 whole periodic data, independent 1024/2048 angular and 384/768 evolution, exact q=j^2 controlled return, both actual B=3.72/R=.996 convex caps. No old .04 field or optimizer is repeated. Full closed common metric remains unproved.
