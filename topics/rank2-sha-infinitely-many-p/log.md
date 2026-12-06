@@ -174,3 +174,6 @@
 
 
 2026-12-06（Asia/Taipei；2026-12-06 01:34:22 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜准备并立即公开运行固定conductor-14六扭×四母曲线的严格秩区间与两处模约化独立点证书。根已审GP逻辑和独立Python群律；PARI原文ellrank无条件上下界见 https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellrank 。workflow仅指定三文件变动或手工触发，稀疏checkout本题，日志只存Actions。未在本地执行数学，未知结果不预写为结论；主门仍未完成。
+
+
+2026-12-06（Asia/Taipei；2026-12-06 01:34:53 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1194 旧正规化子在2、3、17的符号为−、−、+；原整数群环反演不变。旧左泛函唯一支持于17处两三次线的j正组合，原P(χ²)=6ΣVδ(n)aρχ(n)aρχ⁻¹(Q−n)，Mf=3ΣVδ(a12a0−a1a2)。固定g为K(∛17)的S3 Artin theta，全部角度不变。 根逐式核有限Cartan迹、D8中心号、左右C动作、W1=0消平凡线、单位12重数与混合系数3；主来源Bushnell–Henniart2011及Stubley§2.3已读。无本地数学计算。 主目标仍未完成，继续原指定门。

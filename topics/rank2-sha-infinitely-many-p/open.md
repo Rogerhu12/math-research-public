@@ -221,3 +221,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1193 后的原门
 
 [原第一wild射线谱的统一高度下界](results/R1193-the-uniform-height-obstruction-for-the-true-first-wild-spectrum.md) 已登记。此实际下界排除用同一第一wild标量的RMS<1获得大p非零矛盾；它不排几何均值、较深层或真实rankzero源系数的迹。当前正在对原S/H3的同标记交叉谱证明有理中心迹的非零与小绝对值，尚未完成。
+
+
+## R1194 后的原门
+
+[固定旧向量与单一S3 theta的原双对数卷积](results/R1194-the-fixed-old-brandt-vector-and-one-s3-theta-convolution.md) 已登记。固定原W已完全归为至多八个有理旧常数及唯一S3 theta的两扭；仍须原二阶加法卷积在无穷研究p非零。Galois张量分解、完整卷积复非零及反演实性不能替代指定二阶系数。继续核同一旧左线的真rank1 companion E17⁴与跨辅助素位右线传递。
