@@ -70,11 +70,56 @@
       "borderDet": 3694803.6091871215,
       "etaStep": -3.2620994593616163e-12,
       "lambdaStep": 1.3105503513252876e-12
+    },
+    {
+      "stage": "complete angular polynomial observation",
+      "degree": 96,
+      "stateSha256": "bd0fbee1201a9f3c5f1d404a164672e0834199110d39e6d10caf5866aebfe519",
+      "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+      "eta": -5.320991872879335e-8,
+      "lambdaKW": 1.3823873978941632e-13,
+      "finite": {
+        "error": 1.0390390990061704e-14,
+        "minW": 0.6514759705408243,
+        "maxD": -0.4636221591110092,
+        "lambda": 1.3823873978941632e-13,
+        "northMeanResidual": 6.776263578034403e-21,
+        "gauge": 0,
+        "amplitude": 0.11684735196900431
+      },
+      "observation": {
+        "status": "floating complete angular-polynomial formula at sampled radial positions",
+        "count": 36467,
+        "angles": 401,
+        "radial": 4,
+        "maxF": 7.653703594668435e-10,
+        "minW": 0.6514667548382967,
+        "maxBtt": -0.463615368738634,
+        "maxShape": 4.910933537039608,
+        "integral": 7.797061915302044e-10,
+        "peak": {
+          "i": 1289,
+          "t": 0,
+          "w": 1.068508755716463,
+          "k": -0.35656165262907324,
+          "sampledF": 6.913024042098925e-10,
+          "angularInterpolationFee": 7.406795525695094e-11
+        }
+      },
+      "balance": {
+        "interval": [
+          5.05,
+          6
+        ],
+        "accelerationCosineNormBound": 1.1648152272798157e-11,
+        "endpointValueError": 4.1359030627651384e-25,
+        "endpointDerivativeError": 6.776263578034403e-21
+      },
+      "rawDrift": {
+        "v": 1.326768017909957e-13,
+        "p": 2.3115964267173116e-14
+      }
     }
   ],
-  "stateSha256": "bd0fbee1201a9f3c5f1d404a164672e0834199110d39e6d10caf5866aebfe519",
-  "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
-  "eta": -5.320991872879335e-8,
-  "lambdaKW": 1.3823873978941632e-13,
-  "seconds": 535.106
+  "seconds": 703.996
 }
