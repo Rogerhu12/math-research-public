@@ -1,0 +1,14 @@
+{
+  "name": "read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop",
+  "script": "read_H010_material_windows_and_a60_affine_saddle_archive_stop_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/read_H010_material_windows_and_a60_affine_saddle_archive_stop_4f20805d.json",
+    "--request-sha",
+    "d5e011242ac780b7ffb83dc62df465309d292e8bea637366789a74bcdd0dc359"
+  ]
+}

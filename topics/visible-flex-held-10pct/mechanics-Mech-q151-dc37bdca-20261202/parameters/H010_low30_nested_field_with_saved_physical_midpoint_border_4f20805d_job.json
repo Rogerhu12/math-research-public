@@ -1,0 +1,20 @@
+{
+  "name": "H010-low30-4035-actual-source-with-signed-physical-midpoint-border",
+  "script": "amplitude_H010_low30_nested_field_with_saved_physical_midpoint_border_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H010_low30_nested_field_with_saved_physical_midpoint_border_4f20805d.json",
+    "--plan-sha",
+    "75b5946daf89fd2c1adc55057ae5353131e3223405a4ba4b26f5d1aca4cb7256",
+    "--minutes",
+    "265",
+    "--max-steps",
+    "120"
+  ]
+}

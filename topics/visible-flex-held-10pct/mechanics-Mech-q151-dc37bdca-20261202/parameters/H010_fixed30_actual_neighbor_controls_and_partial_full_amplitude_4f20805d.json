@@ -1,0 +1,121 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "body": "H010",
+  "h_mm": 0.1,
+  "degree": 30,
+  "run_id": 47604181157,
+  "job_id": 145942388935,
+  "source_commit": "1ca31705f3e2c7e68b193dcf40070c00d2dce3c2",
+  "script_sha256": "440c423fbd25ab60012630f81cf94c58613cd58285f1e036fe96ac6b0bf91938",
+  "parameter_sha256": "a185687a32157d7428c8b967e811807c1f4ba72158d171c91944300c295c9386",
+  "official_archive": {
+    "id": 15978936145,
+    "name": "q151-extension-47604181157-1-H010-a30-preserved-25-controls-in-own-complete-material-space",
+    "bytes": 217421973,
+    "sha256": "3e16ab704b66a3c77df6e1d3926194c100d1124631a9733ecd7af79c163f30b3"
+  },
+  "controls": [
+    11,
+    13
+  ],
+  "original_new_controls": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "pending_controls": [
+    0,
+    1,
+    23,
+    24,
+    6,
+    18,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    14,
+    15,
+    16,
+    17,
+    19,
+    20,
+    21,
+    22
+  ],
+  "sources": {
+    "manifest": {
+      "ref": "01eaddd392dcf1eb1fcdc434b89184fa8056e880",
+      "path": "results/runs/47604181157/extension-1-H010-a30-preserved-25-controls-in-own-complete-material-space/run.json",
+      "bytes": 64077,
+      "sha256": "5919b11bef3d0e6074b374c86128e3978bc9bf59a567cadeb1fb6b11346f5a73"
+    },
+    "summary": {
+      "ref": "01eaddd392dcf1eb1fcdc434b89184fa8056e880",
+      "path": "results/runs/47604181157/extension-1-H010-a30-preserved-25-controls-in-own-complete-material-space/output/H010_30_actual_fixed_curve_material_comparison.json",
+      "bytes": 8279,
+      "sha256": "d344e14b548f18ea07fee3ff50879ba2bdfb52bbf909cca7c73159527b8a5024",
+      "member": "H010_30_actual_fixed_curve_material_comparison.json"
+    },
+    "identity": {
+      "ref": "01eaddd392dcf1eb1fcdc434b89184fa8056e880",
+      "path": "results/runs/47604181157/extension-1-H010-a30-preserved-25-controls-in-own-complete-material-space/output/curve_identity.json",
+      "bytes": 15999,
+      "sha256": "fe8506293b969be1e1747b76cbe160395d90a33e62d63554743af4ab1362d45c",
+      "member": "curve_identity.json"
+    },
+    "i11": {
+      "ref": "01eaddd392dcf1eb1fcdc434b89184fa8056e880",
+      "path": "results/runs/47604181157/extension-1-H010-a30-preserved-25-controls-in-own-complete-material-space/output/fields/i11/material_midpoint_responses.json",
+      "bytes": 21617,
+      "sha256": "4c1ec93af3f9fd2bc35697e30b55d2bf4951892577d4b0f0691356c1640ed91e",
+      "member": "fields/i11/material_midpoint_responses.json"
+    },
+    "i13": {
+      "ref": "01eaddd392dcf1eb1fcdc434b89184fa8056e880",
+      "path": "results/runs/47604181157/extension-1-H010-a30-preserved-25-controls-in-own-complete-material-space/output/fields/i13/material_midpoint_responses.json",
+      "bytes": 21659,
+      "sha256": "bcb9cc492dcfd997fd206fc836d3b36e9b2a3cf9fab772f53d85c032b09bc10b",
+      "member": "fields/i13/material_midpoint_responses.json"
+    },
+    "pending_i0": {
+      "ref": "01eaddd392dcf1eb1fcdc434b89184fa8056e880",
+      "path": "results/runs/47604181157/extension-1-H010-a30-preserved-25-controls-in-own-complete-material-space/output/fields/i00/correction/progress.json",
+      "bytes": 23433,
+      "sha256": "3b70c65197ab2912650faaf02dd57199e8b404e3f20c8e3c7a02136ea2245927",
+      "member": "fields/i00/correction/progress.json"
+    },
+    "stop": {
+      "ref": "01eaddd392dcf1eb1fcdc434b89184fa8056e880",
+      "path": "results/runs/47604181157/extension-1-H010-a30-preserved-25-controls-in-own-complete-material-space/output/incomplete.json",
+      "bytes": 204,
+      "sha256": "2b86e3bb270983b1984d3a37bc0fcebd343544bdf7f32476b8b88121dfcfe169",
+      "member": "incomplete.json"
+    }
+  }
+}

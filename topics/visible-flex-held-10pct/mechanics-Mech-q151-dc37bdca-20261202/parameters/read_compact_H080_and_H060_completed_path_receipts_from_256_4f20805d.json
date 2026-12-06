@@ -1,0 +1,22 @@
+{
+  "archive": {
+    "run_id": 47628505251,
+    "source_commit": "619a39a7a85f8d5353211b3bf17d5f34f06b9ed8",
+    "archive_id": 15978663391,
+    "archive_name": "q151-extension-47628505251-1-read-H080-measured-short-history-and-H060-actual-4131-source-archive",
+    "archive_bytes": 116600,
+    "archive_sha256": "2becb70946479718e446c9968e13974b89033d7a024567ded0d33ad60006794e"
+  },
+  "producer": [
+    "scripts/read_H080_actual_held_path_short_archive_and_H060_high_order_continuation_4f20805d.py",
+    "c419e717768d93e058b484346840069802e7c0fdc4ff84f221764bec561cab65"
+  ],
+  "request": [
+    "parameters/read_H080_actual_held_path_short_archive_and_H060_high_order_continuation_4f20805d.json",
+    "5b7258b08836ed20d61ba34e62bdd74b5f3ec2ae4f9ee2b7061aa1545f57b915"
+  ],
+  "job": [
+    "parameters/read_H080_actual_held_path_short_archive_and_H060_high_order_continuation_4f20805d_job.json",
+    "e10e18d99677c50a024aed0184aabcba2a6332e3b85bd24241d41581b04b823e"
+  ]
+}

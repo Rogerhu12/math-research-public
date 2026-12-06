@@ -1,0 +1,14 @@
+{
+  "name": "publish-two-signed-grip-path-counts-loads-and-returns-from-256",
+  "script": "read_compact_H080_and_H060_completed_path_receipts_from_256_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_compact_H080_and_H060_completed_path_receipts_from_256_4f20805d.json",
+    "--plan-sha256",
+    "06a1c79c4276560204600caa52b72a998e23fd11657f39292e7cc82aa690cbcf",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

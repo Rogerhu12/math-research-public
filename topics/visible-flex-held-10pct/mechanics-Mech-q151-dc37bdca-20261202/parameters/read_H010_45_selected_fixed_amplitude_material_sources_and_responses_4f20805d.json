@@ -1,0 +1,21 @@
+{
+  "archive": {
+    "run_id": 47606232291,
+    "job_id": 145949295416,
+    "source_commit": "5d122a26835776d5b2b946e8cf2bcd0ab100d497",
+    "archive_id": 15977778297,
+    "archive_name": "q151-extension-47606232291-1-H010-a45-original-peak-and-endpoint-material-comparisons",
+    "archive_bytes": 223303893,
+    "archive_sha256": "c4fc2c8132abdb50310a793086849474fb37841e0ec21aab24594cc39baa05f5"
+  },
+  "original_job": [
+    "parameters/H010_fixed45_sampled_peak_and_endpoint_controls_4f20805d_job.json",
+    "3e7317b60e8c0e3f1367668517401664e7c236e58adf401be4639a8f9607265c"
+  ],
+  "original_window": [
+    "parameters/H010_fixed45_sampled_peak_and_endpoint_controls_4f20805d.json",
+    "e9d800a0c3377bcdc97939a629544c9d4c48d384f1586d30047f3e7334c8957a"
+  ],
+  "entry": "scripts/amplitude_H010_H020_selected_original_controls_in_own_material_space_4f20805d.py",
+  "case": "H010-a45-original-peak-and-endpoint-material-comparisons"
+}

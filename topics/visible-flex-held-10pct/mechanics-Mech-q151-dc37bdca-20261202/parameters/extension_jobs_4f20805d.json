@@ -1,28 +1,74 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "257: preserve the signed original four K36 material windows and continue only the measured H020 compliant/free 295-degree 4096-source correction.",
+  "purpose": "258: receive actual held paths and original fixed-amplitude archives; resume the signed H010 low30 physical border and compute only the missing intermediate material fields at controls 11 and 13.",
   "jobs": [
     {
+      "name": "publish-two-signed-grip-path-counts-loads-and-returns-from-256",
+      "script": "read_compact_H080_and_H060_completed_path_receipts_from_256_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H020_soft_free295_same_signed_membrane_windows_and_4096_correction_4f20805d.json",
+        "{task}/parameters/read_compact_H080_and_H060_completed_path_receipts_from_256_4f20805d.json",
         "--plan-sha256",
-        "f05ed15e70c1c6bfe688a2d5ec0c4a4427e91f4b747e12410c2726f2fa514fde",
-        "--cache",
-        "{cache}",
+        "06a1c79c4276560204600caa52b72a998e23fd11657f39292e7cc82aa690cbcf",
         "--out",
         "{out}",
         "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
+      "name": "H010-low30-4035-actual-source-with-signed-physical-midpoint-border",
+      "script": "amplitude_H010_low30_nested_field_with_saved_physical_midpoint_border_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
         "{grid}",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "14000",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H010_low30_nested_field_with_saved_physical_midpoint_border_4f20805d.json",
+        "--plan-sha",
+        "75b5946daf89fd2c1adc55057ae5353131e3223405a4ba4b26f5d1aca4cb7256",
         "--minutes",
-        "270"
-      ],
-      "name": "contact-H020-soft-free295-replay-four-signed-windows-for-4096-correction",
-      "script": "contact_H020_soft_free295_same_signed_membrane_windows_and_4096_correction_4f20805d.py"
+        "265",
+        "--max-steps",
+        "120"
+      ]
+    },
+    {
+      "name": "read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop",
+      "script": "read_H010_material_windows_and_a60_affine_saddle_archive_stop_4f20805d.py",
+      "args": [
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/read_H010_material_windows_and_a60_affine_saddle_archive_stop_4f20805d.json",
+        "--request-sha",
+        "d5e011242ac780b7ffb83dc62df465309d292e8bea637366789a74bcdd0dc359"
+      ]
+    },
+    {
+      "name": "H010-30-fixed-controls-11-and-13-between-their-2985-and-3045-fields",
+      "script": "amplitude_H010_fixed30_two_actual_intermediate_material_fields_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H010_fixed30_i11_i13_intermediate_joint_material_fields_4f20805d.json",
+        "--plan-sha",
+        "8973f1e96dfe698d42db5e6749a26643e9fa455a79083343ff9a250c5be56a6b",
+        "--minutes",
+        "268",
+        "--max-steps",
+        "80"
+      ]
     }
   ]
 }

@@ -1,0 +1,42 @@
+{
+  "controls": [
+    11,
+    13
+  ],
+  "case": "H010-a30-preserved-25-controls-in-own-complete-material-space",
+  "curve_plan": [
+    "parameters/H010_fixed30_preserved_fields_own_material_space_4f20805d.json",
+    "a185687a32157d7428c8b967e811807c1f4ba72158d171c91944300c295c9386"
+  ],
+  "producer_manifest": {
+    "path": "results/runs/47604181157/extension-1-H010-a30-preserved-25-controls-in-own-complete-material-space/run.json",
+    "ref": "01eaddd392dcf1eb1fcdc434b89184fa8056e880",
+    "bytes": 64077,
+    "sha256": "5919b11bef3d0e6074b374c86128e3978bc9bf59a567cadeb1fb6b11346f5a73"
+  },
+  "archive": {
+    "run_id": 47604181157,
+    "job_id": 145942388935,
+    "source_commit": "1ca31705f3e2c7e68b193dcf40070c00d2dce3c2",
+    "archive_id": 15978936145,
+    "archive_name": "q151-extension-47604181157-1-H010-a30-preserved-25-controls-in-own-complete-material-space",
+    "archive_bytes": 217421973,
+    "archive_sha256": "3e16ab704b66a3c77df6e1d3926194c100d1124631a9733ecd7af79c163f30b3"
+  },
+  "fine_responses": {
+    "11": "4c1ec93af3f9fd2bc35697e30b55d2bf4951892577d4b0f0691356c1640ed91e",
+    "13": "bcb9cc492dcfd997fd206fc836d3b36e9b2a3cf9fab772f53d85c032b09bc10b"
+  },
+  "operators": {
+    "scripts/amplitude_H010_fixed30_two_actual_intermediate_material_fields_4f20805d.py": "5ebfa0539f586e26e304d596d4bda09506ec393bbcadda1705a66554293c2dc9",
+    "scripts/read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py": "0b1d8fc14e794f436eb3fbc438b4df62397ce77225ed82a322b149d472ce4437",
+    "scripts/amplitude_H010_H020_registered_nonzero_curves_from_preserved_fields_4f20805d.py": "440c423fbd25ab60012630f81cf94c58613cd58285f1e036fe96ac6b0bf91938",
+    "scripts/amplitude_actual_fine_phase_torque_peak_material_comparison_4f20805d.py": "b8e1408c90658ede2ae63a86f8eb73e48a9dc7d191f15d985402a9744734e47b",
+    "scripts/amplitude_H010_own_saved_material_border_4f20805d.py": "bef9c3898c6a5b69f36a30498835f4d9a8f13e49c452d20398ace8ed33b20014",
+    "scripts/amplitude_H010_five_half_fields_shared_material_midpoints_4f20805d.py": "d1596624c64b1bdaf09982c1f4bdfcc7161f2b0a0e8bfb14ea909e0af685cef1",
+    "scripts/amplitude_half_fields_shared_material_midpoint_sources_4f20805d.py": "7d104adca6617f23bc204f9b18d272bfc4a2ca439d48f3b5ce1c7ac0c3afd483",
+    "scripts/amplitude_H010_measured_chord_column_4f20805d.py": "de4bacd433b5f96cf0ee1a5b9fc090bbf6c69a52ce9fbe2d39bb5fe26fd00f72",
+    "scripts/amplitude_H060_first5_F2p5_fixed_phase_correction_4f20805d.py": "f8946300c2e2f3fe0b0edaf35b21a61ee73c2026bfa7228deb39c9f6f19c8e52",
+    "scripts/amplitude_actual_source_short_krylov_search_4f20805d.py": "16750f91b382b8fdcd244b91505131a24d020ffe1f1fb4be4bf0042403313995"
+  }
+}
