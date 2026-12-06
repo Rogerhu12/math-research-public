@@ -1,0 +1,30 @@
+{
+  "source": "dfa4405b97782476fce340cc33dfc51b200d7281",
+  "initial_full_return": 16005963481,
+  "initial_complete_cut_cap": 16006328926,
+  "phase_hard_group": [
+    [
+      0.025,
+      16009271909
+    ],
+    [
+      0.1,
+      16008434463
+    ],
+    [
+      0.95,
+      16010181373
+    ]
+  ],
+  "r_for_finite_ball_audit": 0.946346,
+  "reference_focal_goal": 1.0471204188481675,
+  "core_unknown": "one scalar squared physical radial distance divided by two",
+  "objective": "true fixed-metric determinant with physical connection weight sqrt(2f)/w and two principal focal signs",
+  "shape": "lower hard two-jet, free complete return, initial unrotated strong asymmetric cut cap plus native pole. No earlier velocity, curvature or shape fitting is rerun.",
+  "independent_development": [
+    "192 circular rays, true transition root stations",
+    "384 circular rays, transition intervals split",
+    "separate regular Cartesian pole and full overlap comparison",
+    "finite two-sided ball center tests on the reflected whole physical cloud"
+  ]
+}
