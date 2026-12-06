@@ -3,7 +3,7 @@
   "run": "47661161077",
   "nodeVersion": "v24.22.3",
   "parts": {},
-  "seconds": 2835.448,
+  "seconds": 2868.709,
   "identity": {
     "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
     "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
@@ -12,10 +12,10 @@
     "lambdaKW": -4.361545677185582e-14
   },
   "progress": {
-    "scalarCells": 7200,
-    "leaves": 7200,
+    "scalarCells": 7800,
+    "leaves": 7800,
     "split": 0,
-    "maxF": 5.902179947533367e-10,
-    "integral": 9.894070424550965e-10
+    "maxF": 1.8848278601488234e-9,
+    "integral": 9.89737131607236e-10
   }
 }
