@@ -30,15 +30,18 @@ export function makeDirectScalarTrial(metric,bvp,state){
   const radial=options.radial??4,angles=options.angles??137,degreeF=2*(e-1)+2,
    cos=Array.from({length:degreeF+1},(_,j)=>Float64Array.from({length:angles},(_,l)=>Math.cos(j*(l+.5)*Math.PI/angles)*(j?2:1)/angles));
   let maxF=0,minW=Infinity,maxBtt=-Infinity,maxShape=0,integral=0,peak=null,previous=null,count=0;
-  for(let i=0;i<N;i++)for(let k=0;k<=radial;k++){
-   const t=k/radial,cf=coefficients(i,t),r=R[i].at(t),f=Array.from({length:angles},(_,l)=>evaluate(r,cf,(l+.5)*Math.PI/angles)),
+  const times=[0];for(const r of R)times.push(times.at(-1)+r.dt);
+  const points=Array.from({length:N},()=>Array.from({length:radial+1},(_,k)=>k/radial));
+  for(const tau of options.extraTimes||[]){if(tau<0||tau>times[N])continue;let a=0,b=N;while(b-a>1){const m=(a+b)>>1;if(tau>=times[m])a=m;else b=m;}points[a].push((tau-times[a])/R[a].dt);}
+  for(let i=0;i<N;i++){points[i]=Array.from(new Set(points[i])).sort((a,b)=>a-b);for(let k=0;k<points[i].length;k++){
+   const t=points[i][k],cf=coefficients(i,t),r=R[i].at(t),f=Array.from({length:angles},(_,l)=>evaluate(r,cf,(l+.5)*Math.PI/angles)),
     fields=['F','W','Btt'],second=[0,0,0],values=[Math.max(...f.map(x=>Math.abs(x.F))),Math.min(...f.map(x=>x.W)),Math.max(...f.map(x=>x.Btt))];
    for(let q=0;q<3;q++)for(let j=1;j<=degreeF;j++){let c=0;for(let l=0;l<angles;l++)c+=cos[j][l]*f[l][fields[q]];second[q]+=j*j*Math.abs(c);}
    const fee=Math.PI*Math.PI/(8*angles*angles),upperF=values[0]+fee*second[0],lowerW=values[1]-fee*second[1],upperB=values[2]+fee*second[2];
    if(upperF>maxF){maxF=upperF;peak={i,t,w:r.w,k:r.k,sampledF:values[0],angularInterpolationFee:fee*second[0]};}
    minW=Math.min(minW,lowerW);maxBtt=Math.max(maxBtt,upperB);maxShape=Math.max(maxShape,...f.map(x=>x.shape));
-   if(k)integral+=(upperF+previous)*R[i].dt/(2*radial);previous=upperF;count++;
-  }
+   if(k)integral+=(upperF+previous)*R[i].dt*(t-points[i][k-1])/2;previous=upperF;count++;
+  }}
   return {status:'floating complete angular-polynomial formula at sampled radial positions',count,angles,radial,maxF,minW,maxBtt,maxShape,integral,peak};
  }
  return {coefficients,atY:(i,t,y)=>evaluate(R[i].at(t),coefficients(i,t),y),observe,nodalJets:jets,panels:N};
