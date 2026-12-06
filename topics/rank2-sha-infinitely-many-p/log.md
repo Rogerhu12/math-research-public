@@ -159,3 +159,6 @@
 
 
 2026-12-06（Asia/Taipei；2026-12-06 00:50:17 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1189 固定整数Brandt向量给PP#=c_EQAA#及M_f²=c_EQM²；Fouvry同p双q的真cell均o(p)，故完整原群环模p本原。真实二阶矩给同一pair至少≫p³Q⁻¹⁻ε个非零完整Galois方向。 根代理核Cai–Shu–Tian原式(2.1)、q邻局部因子q/(q+1)²、旧测试有理性、全字符反演及det(a,b)=hQ的完整二阶矩。 主目标仍未完成，继续原指定门。
+
+
+2026-12-06（Asia/Taipei；2026-12-06 00:51:19 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1190 惰p原h_(p+1)/p精确为固定CM点评价的全纯C_p，含Fermat商与全部低阶修正；split p原G′_p(0)精确等于同标记的log-theta评价，Katz一致q展开与整点评价连续性已付。 根代理已核热变换136因子、hol_Q全部修正、固定代数period单位、Katz1977 §1.2 p244及Guerzhoy–Mertens–Rolen Cor2.4/Prop3.2，未在本地运行数学计算。 主目标仍未完成，继续原指定门。

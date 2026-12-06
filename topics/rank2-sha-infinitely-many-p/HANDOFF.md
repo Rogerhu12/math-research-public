@@ -40,9 +40,11 @@ R1179–R1182 的原2/17固定窗、联合平方根窗口、E153真实全三进�
 
 - [R1189](results/R1189-the-fixed-integral-brandt-source-and-many-original-nonzero-slopes.md)：固定整数源精确平方原双log；无穷p完整群环模p本原，且同pair真非零斜率≫p³/Q^(1+ε)→∞。指定(1,1)仍未付。
 
+- [R1190](results/R1190-genuine-fixed-level-modular-inputs-at-both-central-primes.md)：惰性h_(p+1)/p有固定层holomorphic C_p真CM评价；普通G′_p有全精度log-theta评价，Katz连续性已核。指定CM值横向非零仍缺。
+
 ## 当前接续
 
-global已核Mehler真实权一两Hida方向并更新全局缺口稿，正在跟进同题ShaPair和文献；arithmetic从固定B=(K,−1)的原四元范数壳继续原双log；projective继续原射线共轭范数和指定CM评价。R1188已终端推送；之后执行端再次掉线，R1189按根规则17用小文本接口续接。私库恢复clone完成但实际pull遇进程被杀/掉线，未冒报成功，持续退避恢复。
+global维护完成标准缺口与同题/外部输入，四源Mehler稿已核原两Hida分支和Vp标量，待下一条登记。arithmetic继续原固定四元范数壳上的两log；projective原射线Gauss谱取得更精确范数约束，正在核实际几何平均。R1189与R1190在执行端掉线时按根规则17以小文本继续；公共与私库实际pull回执保持如实，恢复后继续终端同步。
 
 ## 公共计算回执
 
@@ -66,4 +68,4 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 - 公开最后成功实际 pull：2026-12-06 00:44:50 UTC，读到 7c0e50f853ab29f8a2817ea82a6b02dcce678ea5；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
 - 私库最后确证实际pull：2026-12-05 23:56:43 UTC回执，bf31f9a53ada7dba4541ab9cf4d693cc4e0b8355；根README blob仍 f91824ac60d4bc6180e9920d249caacfde83f714（与已读77f451相同），QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。ENOSPC后以独立depth1/blob:none稀疏检出恢复，实际ff-only pull exit0；当前私库路径 math-research-private-active，旧私库无未推提交的副本已回收，其main=77f451和祖先恢复点9a3bfba均已发布并有回执，当前工作副本保持完整。
-- 本次API根/题规则核验：2026-12-06 00:50:17 UTC，读到ea16d3151ba2d733facfdc6ecb53437f02882dfa，hash仍同上。
+- 本次API根/题规则核验：2026-12-06 00:51:19 UTC，读到3b031d2dd1e23ab71c700293d3fde1194649341b，hash仍同上。

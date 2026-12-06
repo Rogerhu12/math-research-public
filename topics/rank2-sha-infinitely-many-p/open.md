@@ -201,3 +201,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1189 后的原门
 
 [原双log的固定整数Brandt源与多非零斜率](results/R1189-the-fixed-integral-brandt-source-and-many-original-nonzero-slopes.md) 已登记。已把原M精确置于固定整数源，并证明无穷p的完整群环本原及无界多个真非零斜率。仍必须把某原非零混合二项式系数压到指定(1,1)；全部斜率的复非零及非零cell均不排除统一元四阶以上消失。单q带log算子可能升level，不能无证明当作固定Brandt矩阵。
+
+
+## R1190 后的原门
+
+[原中央分子的固定层全纯形式与普通全深log-theta](results/R1190-genuine-fixed-level-modular-inputs-at-both-central-primes.md) 已登记。现在两种研究素数都落在真实固定层、同一标记上的明确模形式评价。需在无穷惰p证明C_p的该CM值非零，或在无穷split p证明原全精度log-theta的该点评价非零；形式非零、全局q展开非零和不存在有限unit函数表达均不能替代单点门。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1190（已证明）**　[原中央分子的固定层全纯形式与普通全深log-theta](results/R1190-genuine-fixed-level-modular-inputs-at-both-central-primes.md)。惰p原h_(p+1)/p精确为固定CM点评价的全纯C_p，含Fermat商与全部低阶修正；split p原G′_p(0)精确等于同标记的log-theta评价，Katz一致q展开与整点评价连续性已付。
+
 - **R1189（已证明）**　[原双log的固定整数Brandt源与多非零斜率](results/R1189-the-fixed-integral-brandt-source-and-many-original-nonzero-slopes.md)。固定整数Brandt向量给PP#=c_EQAA#及M_f²=c_EQM²；Fouvry同p双q的真cell均o(p)，故完整原群环模p本原。真实二阶矩给同一pair至少≫p³Q⁻¹⁻ε个非零完整Galois方向。
 
 - **R1188（已证明）**　[原双离散对数的固定层权一截面](results/R1188-the-original-double-logarithm-on-a-fixed-level-eisenstein-section.md)。原M精确为Q⁻¹倍原同源端点Eisenstein截面的双log矩；未加权各行列和严格零。普通端点至多3D个零值，惰性逐行零值O(q/p+√q)，不替代总矩非消失。
