@@ -1,0 +1,33 @@
+{
+  "schema": "q151-h060-polar-release-complete-tangent-sources-v1",
+  "sources": {
+    "manifest": {
+      "path": "results/runs/47595795869/extension-1-read-H080-fine-angle-stop-and-H060-actual-polar-spectrum/run.json",
+      "ref": "2bf28010e8c3592945735784252bd48d301e41d8",
+      "bytes": 2010,
+      "sha256": "b619eefff6defaf2245f3bc1098b14bc221e6d65c94c9b0df06506b25010ddfa",
+      "git_blob": "603f8d8c353d6189e6546681a7eeecc1d2f6cf48"
+    },
+    "measured": {
+      "path": "results/runs/47595795869/extension-1-read-H080-fine-angle-stop-and-H060-actual-polar-spectrum/output/H6_polar.json",
+      "ref": "2bf28010e8c3592945735784252bd48d301e41d8",
+      "bytes": 13635,
+      "sha256": "125c7c73d4dac65be191cae2017876d855ecf33b5f83f5d61febcff6a6b5c50d",
+      "git_blob": "ac9ffc8bb658369aa6f5a954e37c83b8953a2b69"
+    },
+    "summary": {
+      "path": "results/runs/47595795869/extension-1-read-H080-fine-angle-stop-and-H060-actual-polar-spectrum/output/actual_two_archive_results.json",
+      "ref": "2bf28010e8c3592945735784252bd48d301e41d8",
+      "bytes": 220,
+      "sha256": "39531955fa9523ad66457a65e41fb9c95ce0caa3fcebee4bc07c36b053d248e5",
+      "git_blob": "e996bacb6adf627c5a25038abbc2b29f5c57360f"
+    },
+    "previous": {
+      "path": "results/source_receipts/contact_H060_fixed_free_out45_completed_polar_release_4f20805d.json",
+      "ref": "35ba617ec6d12aff2efbb0ab226e33d9f2dc7041",
+      "bytes": 3605,
+      "sha256": "28b1d9a09c40f97810cc7b36536ea34fd1740ea53d947b9ce25a5856f1cf7256",
+      "git_blob": "2ae154dd6346a4086b631b66c08cf452f457d008"
+    }
+  }
+}
