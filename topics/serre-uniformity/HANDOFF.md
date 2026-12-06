@@ -8,11 +8,11 @@ Astra-serre-272e3495-20261206；2026-12-07（UTC+8）。**尚未完成。须对�
 
 ## 实际pull及规则
 
-**最新根公库本地实际pull 06:18:05（UTC+8），HEAD e6d62cceee67cd541c53cf54baa54dc2af855dae；私库最新实际成功为CI06:09:14，HEAD f8ccd8a15f67bf289c16fc59fb135c7b417f60d4。下次分别不晚于07:18/07:09。**
+**最新根操作公库实际pull 06:35:03（UTC+8），global-period-sync HEAD b601af8593bd3a9b93bddb5e26a8b94d5b30c546并推成功；私库最新实际成功为CI06:09:14，HEAD f8ccd8a15f67bf289c16fc59fb135c7b417f60d4。下次分别不晚于07:35/07:09。**
 - 只读CI47708283911/job146267767731由af4b5974baa9d3b6ecf0ceb59a4b650a1e97381e触发；公06:09:08头7a175521d79b4eb61772157da42ef4dd0cbd7e1d、私如上，根已读成功日志。此前私本地fetch报invalid index-pack及signal9，不冒记成功。
 - 根/题/私根README blob仍b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次实际pull都核对，同基线无变，不重读全文。
 - 前轮CI47704976172/job146257321604：公05:36:53头1a38597ff88db48e14105ad8ed37a3a02233f2ea，私05:41:13头74cb483ccc65d1eba9a7b85403f905160ddb1b06；用于归档CAS409后立即补pull。归档503fafa5e6265fc3c470d02cb0b58cf12d29817c现已补推，链接有效。
-- 更前CI47704104321/job146254579682：公05:28:32 a3442ec53b240c1123f584dd00d3fdf6cacc5c9a、私05:28:38 4d1f28cc198b7aa725053a1713be6dd0ca49ca4d；CI47702091691/job146248205287：公05:09:25 c366fd8018d6a9d37683aa5c1acf93806d4baf04、私05:13:51 795d955efca197b528a902d9ce8b88881d66e29f，全部根读且三规则相同。
+- R2052元数据拒推后真实pull/rebase：06:24:08 dc54bf1b735258e6e54c0b0d65b25682dc4230e7；06:27:06 a8d17e43abb268277e0abc022f0de97acf6d2f96；06:27:17 f5a22a2160042abf69a84e665d5736727d962702；06:28:10 9d71b2d5e34fb11620c821366005e94effea662f，末次推成功，规则全同。前05:28/05:09的CI详log及旧交接。
 - 根本地05:55:10实pull到23ed73c64c18bd26baa57b6bc3ecf077e54a34c3、06:05:05到fe2ae0650c054c9124e5df7cb6e3373e3d579fd9。global独占checkout05:48:53到017d2a1192ff0aad0190f94c78a5ddbc2f73c648、06:10:54到ed2c9a14154022cd7571fb67b30cae1d6a2855fb，规则全同。更早实际pull见逐字档案。
 QUEUE06:04本地再核为本会话进行中。执行器05:04–05:48离线、06:13短暂断连后恢复；API05:25恢复后06:15再次403。继续纸证及CLI补交，未以API写冒称pull。工作根/workspace/scratch/b147cc10ef34/serre-recovery-20261207，双库同名；git_session.py凭据只CLI/env读，禁入文件/提交/输出。exec显式workdir=/、shell=/bin/bash、login=false。每次拒推立即真实pull --rebase并核规则，禁止force。只读CI触发文件最新blob07997d781e031580f0b02ca7c0473ec86faed9c2，变更前先读。
 
@@ -43,9 +43,11 @@ R2051及R2034更正的results/open/GAPS/log已同步，末提交5b0316eaeaa63dbc
 
 **R2052已推9c28c7f9571b97cd3d3d189065a15a6fc219f2c5**：同一T的p11二号、p5四次分母/真三次方向，a=c=0，正整p17的v≡±1mod8。一次同向消任意多枚大惰/分裂素，真实余导子R_rev=1给绝对阈值；7c三进类原M族无L值排除；A+iB=(81+106i)(x+iy)³指定局地族对全部p>37满射、分母无界，HBM给无正split Gaussian接触的无限子族；另单四次分母族全p满。根全审七稿及R294、R1986，亲读FK/FY/HBM，独核32二进式/π13固定证书。原R2034空支、R1986二惯性、R2030满阶和旧单惰素不再计数。正式92.4KB，勿再无界追加到此单文件。
 
-root独写results/open/GAPS/log/HANDOFF；global保全题责任，height/kummer独占notes。继续原余支：
-- global已有ee75d513真CM锚/秩1稿、7bf99335原diagonal cubic真rank0稿；根尚未全文审。新原尖三挠整性稿在global-period-sync/的notes/2026-12-07-the-original-diagonal-cubic-integrality-from-a-ramified-cusp-class.md；kummer审通过但旧rank0依赖仍待root。新Whittaker分母稿独占checkout仅本地提交12b9896dae5cb49616ef955e62f80f741b507c0b，push缺认证，尚未远端；须root协助补推后审。
-- height由同一γ转到真3同源Selmer，在3∥p+1原支尝试付所有分子/分母的局部Kummer，未计为原点排除；任意有限ordinary素及只用0/1728/∞主元的局限只保边界，不另编号。
-- kummer任意K有符号分子乘积候选已保pending/2026-12-07-a-signed-numerator-product-for-every-original-cartan-field.md，约8.6KB；API403未推，须协助推notes，先查R1579/R2009等去重。13族更宽条件暂不纳入已推R2052。
+**R2053已推4b1c6f27858f8a7fa379632443862cc9a4c231c7**：任意原K的有符号分子乘积，3∤mn与指定二进赋值下n≡χ_K(n)=χ₋₃(m)(−1)^|B_p|；正整显式全p>37集合密度>3/10。无D_K界，仍未排所有剩余J。根全文、密度、去重已核。
+
+root独写results/open/GAPS/log/HANDOFF；global保全题责任，height/kummer独占notes。当前根审查中的下一条：
+- 同三商真rank0稿4bb33e4d（Montgomery–Rohrlich/Miller–Yang给全部p5mod24，不是仅大p）；真尖Whittaker稿60097d35与三挠整性稿81eabad1均已推。两歧扩展52fd797b取消3∥限制；六邻居同一方向消全部变化三次导子稿52cd1341拟排K=-3、同三商、所有平方分母的充分大p，含p11。根已全文读这些稿，正在核实际母/常数/原槽；未正式登记成新定理。
+- 无倍数CM锚b74b5695、任意K图扭根号cf220dcd、height真普通3同源Selmer三稿b9da120c/96673595/db9ec400已推，根审查中；固定K半数Selmer零消费者3a8ce5fb不得偷换成p选取子列的密度。K=-3反而通常Selmer大，不伪称稀少。
+- 原全局6:35补推前自动审核将global独立checkout误认另库；只读验证远端精确为Rogerhu12/math-research-public并加URL断言后已成功，无待批准动作。磁盘曾ENOSPC，目前远端proof保全；未读完整的pending截断本不可作来源。
 
 全部原p数值探针已DONE，尤其p983/run47187329247；禁止重跑、扩样、新探针。仅固定证明证书。单Markdown<100KB、HANDOFF<10KB、open尽量<30KB、根LOG不动。未达完成标准，继续。
