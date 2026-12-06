@@ -1,0 +1,17 @@
+{
+  "phase": 0.025,
+  "rho": 0.955,
+  "focal_weight": 0.25,
+  "support_weight": 1,
+  "convex_weight": 1,
+  "iterations": 6,
+  "chunk": 512,
+  "initial_damping": 0.001,
+  "maximum_radius_step": 0.1,
+  "maximum_gradient_step": 0.05,
+  "previous_full_newton_artifact": 16014046690,
+  "previous_full_newton_sha256": "720a2865a4fbf77ee87034fbf53723183c50e9faa8efeffa1f39581cbe651620",
+  "new_work": "actual B-positive penalty on all of the initial K>=0 upper disk, required by the exact time-continuous branch theorem 0a2471f6; full 10-component residual Jacobian, same hard field and same fixed g",
+  "old_iterations_repeated": 0,
+  "source_blob": "cf0650b91c5915d3b656e6309aedc98aaf615b8f"
+}
