@@ -64,3 +64,5 @@ export function priceTurningLiouville(runtime,data,roots,qReceipt,half=2048){
  return {status:'Directed bounds for the complete curvature-angle Liouville potential and its first angular derivative on the two actual turning circles',state:roots.stateSha256,halfAngularCells:half,rootSpans:spans,count,
     bounds:output.map((r,k)=>({side:k?'north':'south',physicalMean:qReceipt.q0[k],integer:Object.fromEntries(Object.entries(r).map(([n,a])=>[n,String(a)])),upper:{potential:upper(r.potential),derivative:upper(r.derivative),logSlope:upper(r.logSlope)}}))};
 }
+
+export {thetaDerivative as materialAngularDerivative,table as cosineTable};

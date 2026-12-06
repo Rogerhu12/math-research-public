@@ -1,0 +1,124 @@
+name: Visible exact first polar correction on both true turning circles
+on:
+  push:
+    paths:
+      - '.github/workflows/visible-exact-r508-cached-principal-cap-e68-20261206.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: visible-exact-r508-principal-cap-e68-20261206
+  cancel-in-progress: false
+jobs:
+  scalar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 250
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Partial clone and read the current rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c protocol.version=2 fetch --filter=blob:none --depth=1 origin main
+          git sparse-checkout init --cone
+          git sparse-checkout set topics/visible-flex-exact-nearby
+          git checkout -B main FETCH_HEAD
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          git rev-parse HEAD
+          node --version
+          du -sb topics/visible-flex-exact-nearby
+      - name: Retrieve the one-day field and verify its source receipt
+        shell: bash
+        run: |
+          set -euo pipefail
+          notes="topics/visible-flex-exact-nearby/notes"
+          receipt="2026-12-06-e68bc6c3-R487-final-physical-cache-artifact.json"
+          task_run=47685692130
+          task_name="r487-final-27cddce-86e3bde-$task_run"
+          task_path="repos/$GITHUB_REPOSITORY/contents/$notes/$receipt"
+          for attempt in $(seq 1 48); do
+            if gh api "$task_path" --jq .sha >"$RUNNER_TEMP/physical-receipt-blob" 2>/dev/null; then break; fi
+            sleep 55
+          done
+          test -s "$RUNNER_TEMP/physical-receipt-blob"
+          git pull --rebase origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          git rev-parse HEAD
+          node -e 'const r=JSON.parse(require("node:fs").readFileSync(process.argv[1]));if(r.run!==process.argv[2]||r.artifact!==process.argv[3]||!r.fileSha256)process.exit(1)' "$notes/$receipt" "$task_run" "$task_name"
+          mkdir -p "$RUNNER_TEMP/physical-cache"
+          gh run download "$task_run" -n "$task_name" -D "$RUNNER_TEMP/physical-cache"
+          cd "$RUNNER_TEMP/physical-cache"
+          sha256sum -c physical-input.sha256
+      - name: Certify root angular derivatives and radial Taylor bounds for the first coupled cap correction
+        shell: bash
+        run: |
+          set -euo pipefail
+          task_output="$RUNNER_TEMP/r498-ports"
+          mkdir -p "$task_output"
+          receipts=(2026-12-06-e68bc6c3-R508-full-angle-principal-cap-receipt.json)
+          sync_receipt="2026-12-06-e68bc6c3-R508-cached-principal-cap-sync.json"
+          notes="topics/visible-flex-exact-nearby/notes"
+          root_rule=b9484a599d60e395cafa7258690df32bca330fc2
+          topic_rule=7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          task_last_pull=$(date +%s)
+          declare -A task_last_receipt=()
+          task_header="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          sync_rules() {
+            git pull --rebase origin main
+            current_root=$(git rev-parse HEAD:README.md)
+            current_topic=$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)
+            if [ "$current_root" != "$root_rule" ] || [ "$current_topic" != "$topic_rule" ]; then
+              git diff "$root_rule" "$current_root" || true
+              git diff "$topic_rule" "$current_topic" || true
+              echo "Rules changed; the active root agent must apply the displayed differences before further publication."
+              return 78
+            fi
+            task_last_pull=$(date +%s)
+            node -e 'const fs=require("fs"),cp=require("child_process"),p=process.argv[1],a=fs.existsSync(p)?JSON.parse(fs.readFileSync(p)):[];a.push({time:new Date().toISOString(),head:cp.execSync("git rev-parse HEAD",{encoding:"utf8"}).trim(),rootRule:process.argv[2],topicRule:process.argv[3],run:process.env.GITHUB_RUN_ID});fs.writeFileSync(p,JSON.stringify(a,null,2)+"\n")' "$task_output/$sync_receipt" "$root_rule" "$topic_rule"
+          }
+          publish_receipt() {
+            for receipt in "${receipts[@]}"; do
+              [[ -f "$task_output/$receipt" ]] || continue
+              new_hash=$(sha256sum "$task_output/$receipt" | cut -d' ' -f1)
+              [[ "$new_hash" != "${task_last_receipt[$receipt]:-}" ]] || continue
+              node -e 'const f=require("fs"),x=JSON.parse(f.readFileSync(process.argv[1]));if(!x.status)process.exit(2)' "$task_output/$receipt"
+              sync_rules
+              cp "$task_output/$receipt" "$notes/$receipt"
+              cp "$task_output/$sync_receipt" "$notes/$sync_receipt"
+              test "$(wc -c < "$notes/$receipt")" -lt 100000
+              git add "$notes/$receipt" "$notes/$sync_receipt"
+              if ! git diff --cached --quiet; then
+                git commit -m "Record $receipt for physical run $GITHUB_RUN_ID"
+                until git -c "http.https://github.com/.extraheader=$task_header" push origin main; do
+                  sync_rules
+                  sleep 15
+                done
+              fi
+              task_last_receipt[$receipt]="$new_hash"
+            done
+          }
+          sync_rules
+          for mode in principal; do
+            node --max-old-space-size=5600 "$notes/2026-12-06-e68bc6c3-R508-full-angle-principal-cap.mjs" "$RUNNER_TEMP/physical-cache" "$task_output" "$mode" &
+            task_pid=$!
+            trap 'kill "$task_pid" 2>/dev/null || true' EXIT
+            while kill -0 "$task_pid" 2>/dev/null; do
+              publish_receipt
+              if [ $(( $(date +%s) - task_last_pull )) -ge 2700 ]; then sync_rules; fi
+              sleep 30
+            done
+            task_exit=0
+            wait "$task_pid" || task_exit=$?
+            publish_receipt
+            if [ "$task_exit" != 0 ]; then failed=1; fi
+          done
+          exit "${failed:-0}"
