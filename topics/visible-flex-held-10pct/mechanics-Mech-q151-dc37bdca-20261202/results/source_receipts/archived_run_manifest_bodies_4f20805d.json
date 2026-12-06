@@ -8253,6 +8253,14 @@
       "producer_script": "amplitude_H010_fixed_zero_membrane_candidate_i8_at_its_saved_G5_cursor_4f20805d.py"
     },
     {
+      "path": "results/runs/47645925731/extension-1-contact-H040-soft-free270-resume-real-2447-field-and-twelve-windows/run.json",
+      "bytes": 6442,
+      "sha256": "87e026c6db44a6cf41268c99ba024f5a013911fbe59efefaf64b7613c7ae2927",
+      "git_blob": "2ae8b5c12db5b8f3b14ac43b7126f73047d3e0d1",
+      "source_commit": "c9f360935ecee82eedb9c29db60ecfb4af26fa56",
+      "producer_script": "contact_H040_soft_free270_three_measured_peaks_next_displacement_space_4f20805d.py"
+    },
+    {
       "path": "results/runs/47645925731/extension-1-read-60-M9-thinner-affine-wall-and-measured-signed-flanks/run.json",
       "bytes": 2065,
       "sha256": "642c511dc661c86509d0268459e331551767ccea7c3f5740a5e219eaebd10a29",
