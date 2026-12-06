@@ -1,0 +1,8 @@
+{
+  "source_commit": "6a6faa15bb523cd7433956aa6f456dc3d0cd2e5d",
+  "retained_current_manifest": "results/runs/47584571911/extension-1-H060-read-four-remaining-fixed-curves-100-original-fields-and-source-banks/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1582,
+  "tracked_directory_before_bytes": 199179148,
+  "registry_sha256": "c1d9a2518d9c56f31c58b38e3a0d69e7c26067bb2ba5d8bd7321e77ca5f3050f"
+}

@@ -7283,6 +7283,14 @@
       "git_blob": "71a39b4ca9fac5bb6697c05ea6c0274f1a4eddfa",
       "source_commit": "45d09c1b7ca568018b22593e03a41148a1b63042",
       "producer_script": "plot_actual_grip_load_bounds_219_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47591750880/extension-1-probe-exact-registered-public-Git-blobs-without-donor-trees/run.json",
+      "bytes": 1582,
+      "sha256": "dddb27703c037669a7a8e405840bce1734217f9d88c4e92a51f4ae808b984401",
+      "git_blob": "24413ed68af1001096bd62a28f15e57d52d30cc5",
+      "source_commit": "6a6faa15bb523cd7433956aa6f456dc3d0cd2e5d",
+      "producer_script": "probe_registered_git_blob_transport_4f20805d.py"
     }
   ]
 }
