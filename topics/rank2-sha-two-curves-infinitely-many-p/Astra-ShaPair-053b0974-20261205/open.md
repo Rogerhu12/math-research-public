@@ -187,3 +187,6 @@ R108的[实际Brandt证书](results/R108-supplement-the-primitive-gaussian-brand
 ### R111：真实增长的共同非零子式之后
 
 [R111共同大子式](results/R111-a-common-growing-minor-of-the-original-one-axis-correlations.md)在原C表给两个固定Haar系数的非零证书、exact Gaussian trace及共同≫Q^(1/4)/logQ的真实非零principal minors。原bad I⁴仅强迫fullwide logarithm vectors，截取小子式丢掉外部列，故尚无对应的额外局部整除。
+
+
+[R111完整Euclid表达](results/R111-supplement-the-finite-gaussian-euclidean-expression-for-the-original-trace-table.md)保同一primitive C表和真旧标记，全部碰撞成对取常数，无新增Gaussian quotient分母；非零parabolic系数c_d说明不能删成bounded endpoints，uniform house改善为O(√Q)且diagonal达到此阶。原低阶moment的水平非零仍缺。

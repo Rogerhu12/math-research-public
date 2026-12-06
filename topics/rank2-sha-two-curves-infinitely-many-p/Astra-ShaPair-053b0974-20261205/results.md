@@ -93,3 +93,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R110：原单射线trace表的真实四次矩](results/R110-a-fourth-moment-bound-for-the-original-one-axis-trace-table.md)：固定simplepole源的heat双窗、Gaussian乘积格与divisor bound，给Σ|C_u|²≪Q^(1+ε)和两原矩共同整权upper M Q^(1/2+ε)，不宣原principal非零。
 
 - [R111共同大子式](results/R111-a-common-growing-minor-of-the-original-one-axis-correlations.md)在原C表给两个固定Haar系数的非零证书、exact Gaussian trace及共同≫Q^(1/4)/logQ的真实非零principal minors。原bad I⁴仅强迫fullwide logarithm vectors，截取小子式丢掉外部列，故尚无对应的额外局部整除。
+
+- [R111完整Euclid表达](results/R111-supplement-the-finite-gaussian-euclidean-expression-for-the-original-trace-table.md)保同一primitive C表和真旧标记，全部碰撞成对取常数，无新增Gaussian quotient分母；非零parabolic系数c_d说明不能删成bounded endpoints，uniform house改善为O(√Q)且diagonal达到此阶。原低阶moment的水平非零仍缺。

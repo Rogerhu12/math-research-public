@@ -26,7 +26,7 @@ R1–R110的详细接口归档至[最近交接](notes/handoff-interfaces-through
 - R108把同一接口付给原137×1，142维证书固定13字母、常数256D137D1和随χ137切换的单坐标；原219的38维真2/3/73表固定phase b=1。均未付真实阶下界；固定Gaussian pair的排除范围不含未知有限例外后的全零，也不含几何height。
 - R109从原primitive单Gaussian射线直接给full通常Fitting，无需倒除opposite Euler；坏p迫原二/三矩全深消失，原二次仅两独立方向。固定h=(3x⁴+1)/ψ3在Q≡17mod24单轴trace−1，给原Gaussian整C表及真矩lift；full两轴trace1−Q不是单位。
 - R110以真实heat双窗/乘积格界给Σ|C_u|²≪Q^(1+ε)，同一组整权给两原矩upper M Q^(1/2+ε)，仍高于bad M，且未证residue非零。
-- [R111实际共同大子式](results/R111-a-common-growing-minor-of-the-original-one-axis-correlations.md)给两固定Haar系数非零的完整有限域证书及Gaussian trace准确误差，得同一组≫Q^(1/4)/logQ指标的两个真非零principal minors。坏I⁴只给full表wide核，不能直接限制到这些小子式。
+- [R111实际共同大子式](results/R111-a-common-growing-minor-of-the-original-one-axis-correlations.md)给两固定Haar系数非零的完整有限域证书及Gaussian trace准确误差，得同一组≫Q^(1/4)/logQ指标的两个真非零principal minors。坏I⁴只给full表wide核，不能直接限制到这些小子式。[Euclid附文](results/R111-supplement-the-finite-gaussian-euclidean-expression-for-the-original-trace-table.md)保真旧标记和碰撞，给sharp O(√Q)且非零parabolic项，不能删为bounded endpoint。
 
 8bc72ea1全norm/pullback支撑、6f09d2c8/bd472ca8/5a3dc41e/71ce94b2四会最新H/log及六篇原文已全文接读归先；实际Weil高cell、有限深Smith和J的两次Frobenius根未当作无限p供给。
 
@@ -38,7 +38,7 @@ R1–R110的详细接口归档至[最近交接](notes/handoff-interfaces-through
 
 03:34恢复后已重建部分克隆，随后完整结果逐条native push。最后确认public actual pull为2026-12-06 04:38:01 UTC至87792431d6906b8b2833dae7e640e1fc55f191be；private为2026-12-06 03:47:12 UTC至2687407746acb5c115409cf81613b84b70dda2a9。根与题面规则未变；13:53 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端自2026-12-06 04:41:28 UTC再次失联，随后仅按根8/17用API小文本续交；API读不记为actual pull，恢复后重试实际pull/rebase。#85 已于06:27:18 UTC以comment7452988062补交先前五项；R103以comment7453019126、7453221850附号；R104以comment7453260109（06:51:02 UTC）附两项提交号；实际半周期于07:03:05 UTC以comment7453399011附ab75cc63。R104–106及R107续交均已协调；#85最新comment7454150073、#84 comment7454150247附6133dca0；#85 comment7454185790附1183ce51。
 
-- public_read_commit: 248cfa4d8546f817aea2a57f359d9d345392395b
+- public_read_commit: 8d0b7d3e4445e8daf691bde42b02801fb212dfa8
 - private_read_commit: d6799456ba4158219881271d2cb48fecbc2e2596
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
