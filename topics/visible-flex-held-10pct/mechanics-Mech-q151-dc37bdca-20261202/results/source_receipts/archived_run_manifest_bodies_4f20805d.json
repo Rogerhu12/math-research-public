@@ -7627,6 +7627,14 @@
       "git_blob": "1b4d3f6f29c93d38605d60b1c8b55650346af1f3",
       "source_commit": "5b1fd7c244da1fb24e3823742e9edf7b609ccddb",
       "producer_script": "contact_four_sequential_235_grips_from_their_two_actual_archives_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47620356600/extension-1-contact-H040-soft-free-from-actual-235-parent-to-first-return/run.json",
+      "bytes": 2172,
+      "sha256": "f2648edd3c8f2c89441ece8682bb39c3d6188ed3795d53161b025ddc91d5db19",
+      "git_blob": "6f19292635806696f16490f7601615fd06e202c5",
+      "source_commit": "130dae7ad68d7dd6eaa29b69dfc3318130f67a6d",
+      "producer_script": "contact_four_sequential_235_grips_from_their_two_actual_archives_4f20805d.py"
     }
   ]
 }

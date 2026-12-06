@@ -1,0 +1,8 @@
+{
+  "source_commit": "130dae7ad68d7dd6eaa29b69dfc3318130f67a6d",
+  "retained_current_manifest": "results/runs/47615121425/extension-1-a30-K81-M11-minimum-from-actual-negative-middle-and-saved-source/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2172,
+  "tracked_directory_before_bytes": 199615776,
+  "registry_sha256": "6fdad05b384790357fadc2a967115b955f67d73bb355edd3c5d7104d3807a3d4"
+}
