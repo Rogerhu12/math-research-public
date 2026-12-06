@@ -242,3 +242,7 @@ R147 [dyadic and CM tensor supplement](results/R147-second-supplement-the-dyadic
 ## R148 — The actual mixed angular curve and its proper invariant cohomology
 
 [R148](results/R148-the-fixed-mixed-curve-of-the-original-angular-section.md) proves that the two degree34 rational maps in the original137 section have disjoint branch loci. Their smooth integral fibre product has genus1089. Its pullback to E₁² is integral with one ordinary fourfold point and four nodes, and normalization genus18487. The exact original jets and quadratic node field are retained. The proper μ4² invariant H¹ is the2178-dimensional tensor-augmentation cohomology, while the node differences have zero image in both ambient elliptic factors. Root/global independently executed the finite exact branch certificate. No original angular nonvanishing follows from these geometric facts alone.
+
+
+R147 [single-sided fixed-level trace](results/R147-third-supplement-the-single-sided-trace-to-the-fixed-old-level.md) gives the exact unnormalized trace of the actual one-sided ray product. Its first coefficient is the complete original group ring $H'_Q$. The two exceptional ray characters contribute an explicit integral old correction, whose every odd first angular moment vanishes. The Gauss, Euler, dyadic and determinant factors are fully retained; the integral trace also permits $17\mid m$. This identifies the original linear scalar in the fixed-level period, without proving it nonzero.
+

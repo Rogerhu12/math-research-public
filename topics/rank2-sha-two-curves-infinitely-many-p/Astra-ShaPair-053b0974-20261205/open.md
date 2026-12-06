@@ -130,3 +130,7 @@ R147第二补篇保留P后真正2-old translates，将三completed项的表示te
 
 
 R148已证明原mixed零曲线的μ4²商是smooth geom integral genus1089，lift归一genus18487，节点branch差投到两ambient E均零；完整proper invariant H¹是两rational-cover augmentation sheaf的tensor。原Q−1系数仍是带theta frame的实际arithmetic functional，须保其relative/marked数据；仅找一个低阶jet或宣称该系数为proper Frobenius特征值不成立。继续实际Frobenius计算及对应比较。
+
+
+R147第三补篇已付actual单侧ray至固定层的未归一迹，包括两exceptional字符和17可除角群阶时的整格：其原first moment恰$j(H'_Q)\mathcal P f_\Pi$。这个等式识别同一个未知scalar，独立marked比较与跨study-p非零仍待证。
+
