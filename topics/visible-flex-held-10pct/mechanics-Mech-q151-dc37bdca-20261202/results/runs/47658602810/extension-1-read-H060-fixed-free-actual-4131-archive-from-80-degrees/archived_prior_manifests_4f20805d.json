@@ -1,0 +1,8 @@
+{
+  "source_commit": "a4afe655df869fc32a0e0c8727ca79cebcdac039",
+  "retained_current_manifest": "results/runs/47658602810/extension-1-read-H060-fixed-free-actual-4131-archive-from-80-degrees/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 24873,
+  "tracked_directory_before_bytes": 199375886,
+  "registry_sha256": "c05d63214a3544e7601b903154e693e03687f75d38da8c79c75769cd82e092c9"
+}
