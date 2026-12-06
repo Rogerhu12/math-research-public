@@ -1,0 +1,1 @@
+两个主目标均未完成：每个有限S外存在原d和p的通常主部有限；随后同一d余有限p零并付例外。R1表明只靠真实Shapiro模块、augmentation cup零和普通Brauer互反无法求实际epsilon。下一步必须给原u_t weighted local symbols额外算术约束或另攻实际跨p非零，不换u_t。
