@@ -1,0 +1,30 @@
+{
+  "run": "47694706878",
+  "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+  "physicalParents": 3673,
+  "completeMaterialCells": 7185,
+  "irrationalPolynomial": [
+    1693,
+    2228,
+    733
+  ],
+  "selectedRoot": "(-1114+3 sqrt(3))/1693",
+  "fittedPhysicalC": -9.984513675221175e-12,
+  "outputSlope": [
+    0.8629044657139169,
+    1.1370955342860831
+  ],
+  "completeMaterialErrorAtFit": 2.8284265539347103e-8,
+  "finiteRealCircleError": 1.1037818760457377e-13,
+  "fullEvenErrorAtFit": 3.216202241354095e-8,
+  "signedDerivativeMagnitudeLower": 0.5746885927055484,
+  "halfWidth": 5.5964261030703467e-8,
+  "absoluteRootUpper": 5.597424554437869e-8,
+  "strictOuterFaces": [
+    -5.5974245553675226e-8,
+    5.595427652632479e-8
+  ],
+  "analyticNarrowStripPassed": false,
+  "wholeTransportReceiptBlob": "07b92ab831c1de58b331421d6ef62026980dda0e"
+}

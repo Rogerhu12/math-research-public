@@ -1,0 +1,45 @@
+# R513. The physical irrational rotation and two complete weak projections at one parameter
+
+On the final 7232-node degree-96 physical scalar of R494 and R497, there is a unique additive physical constant $c_*$ in the R511 interval for which the actual two-foot return has the irrational rotation number
+$$
+ \alpha_{1693}=(-1114+3\sqrt3)/1693,\qquad
+ 1693\alpha_{1693}^2+2228\alpha_{1693}+733=0 .
+$$
+The real lock satisfies $|c_*|<5.597424555\cdot10^{-8}$. On this **same** field and physical return, R511 gives a positive southern metric parameter and an auxiliary multiplier for which both complete nonlinear weak projections, including both true polar conormal terms, vanish. They satisfy
+$$
+ |\nu_*|<4.788893\cdot10^{-7},\qquad
+ |\kappa_*|<1.057845\cdot10^{-10}.
+$$
+There is also an input with two genuine embedded isometric polar caps, each having an open flat grip, at this identical $c_*$. Their centered scalar Dirichlet values agree with the annular trial at the original cuts. Both weak projections again vanish exactly after readjusting the same two real parameters within these strict bounds. The rest of the annular weak equation and the full conormal matching are open. This result does not construct a global embedded sphere or a complete isometric family.
+
+## The continuous physical comparison
+
+Use state SHA-256 `27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203` and clock SHA-256 `86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8`. The normalized material angle has period $2\pi$ and measures three times the physical angle. The R487 metric and the two true turning circles are fixed throughout the one-foot integration. The time map, the balanced $C^4$ scalar of radial degree seven (nine on the central bubble), and the optical sign are those of the final physical field. The two-foot sign convention is the original negative-target convention of R505.
+
+Run 47694706878 used the verified physical input and covered all 3673 chronological parents by 7185 accepted closed material cells. Subdivision gaps between the normalized dyadic cells are also paid in the complete transport certificate. The full Laurent-product residual includes omitted angular modes and the square-root comparison on every cell. The local desired error controls subdivision; every accepted residual enters the final sum, including a cell whose individual target was exceeded. Inward transport of the physical-constant tangent gives the first- and second-order terms in the same field. The fitted constant $a$ is the binary64 number `-9.984513675221175e-12`. It is well within the original $10^{-8}$ domain of that Taylor estimate. All complete material and angular high-frequency prices are evaluated there. [Complete transport receipt](../notes/2026-12-06-e68bc6c3-amplitude-weighted-physical-foot-receipt.json) · [Transport source](../notes/2026-12-06-e68bc6c3-amplitude-physical-parameter-material-sweep.mjs)
+
+Let $H(x)=x+3\sum_j h_j\sin(jx)$ be the actual finite odd label from the receipt. The exact Fourier sum $3\sum j|h_j|$ yields
+$$
+ .862904465713916 < H'(x) < 1.137095534286084 \qquad(x\in\mathbb R).
+$$
+Writing $B_i$ for the three complete material error coefficients, the upper bound for $B_0+|a|B_1+a^2B_2$ is $2.8284265540\cdot10^{-8}$. The finite material endpoint and $H$ give a full real-circle even-error bound $1.103782\cdot10^{-13}$. The contour calculation uses the complete trigonometric composition, a de la Vallée Poussin grid inequality, and a geometric majorant for its unsampled tail. Thus, for the true physical one-foot lift $f_a$, including the odd incoming material clock, the even defect
+$$
+ E_a(y)=\tfrac12[H(f_a(y))+H(f_a(-y))]-\pi\alpha_{1693}
+$$
+satisfies $\|E_a\|_\infty<3.216202242\cdot10^{-8}$. No fitted angular translation is added to the physical map. Finite least squares merely chose the dyadic $a$ and the coefficients of $H$ that enter this subsequent directed inequality. [Finite contour](../notes/2026-12-06-e68bc6c3-amplitude-finite-odd-map-full-contour.mjs) · [Whole-clock formula](../notes/2026-12-06-e68bc6c3-amplitude-complete-locked-physical-clock.mjs)
+
+## The physical constant and the two weak equations
+
+The pointwise one-foot derivative in R505, in normalized angle and with either consistent orientation, has one sign and magnitude $>.6659933$. Throughout $|c|\le10^{-7}$ one may recenter the R505 scalar-jet neighborhood at $v_b+c$ and evaluate its true constant-column derivative at increment zero, exactly as in R507. Therefore $E_c(y)$ has the same derivative sign at every $y$ and derivative magnitude $>.574688592705548$. At
+$$
+ c=a\pm5.596426104\cdot10^{-8}
+$$
+the entire functions $E_c$ have opposite strict signs. To see the rotation consequence, write $g_+=H\circ f_c$, $g_-(y)=-g_+(-y)$ for the two lifts after the odd incoming clock change. The pointwise displacement of $g_+\circ g_-^{-1}$ at $g_-(y)$ is $2\pi\alpha_{1693}+2E_c(y)$. One endpoint has rotation number strictly below $\alpha_{1693}$, the other strictly above. This return is conjugate to the original material two-foot return. Continuity gives a physical root, and the strict irrational comparison of R505 gives its uniqueness on the admissible interval. The tighter division of the actual defect by the actual lower derivative gives $|c_*-a|<5.596426104\cdot10^{-8}$ and the absolute bound stated above. [Pointwise physical twist](R505-a-uniform-one-foot-twist-and-robust-physical-phase-shooting.md) · [Q160 scalar check](../notes/2026-12-06-e68bc6c3-amplitude-locked-physical-phase-and-weak-rows.mjs) · [Short receipt](../notes/2026-12-06-e68bc6c3-amplitude-locked-physical-phase-and-weak-rows-receipt.json)
+
+At $c_*$ choose $\nu,\kappa$ from the R511 two-projection equations. Their 1024-cell calculation on the smaller faces $|\nu|=4.85\cdot10^{-7}$ gives opposite signed margins $>3.79633150\cdot10^{-9}$, reduced derivative magnitude $>.469313947$, and $|B|>1.137328961$ in the axial row. Its same-field parameter bounds give the two numbers in the statement. The compact metric change $e^{2\nu d}g_b$ lies strictly in a southern positive collar. The auxiliary weak output multiplier does not appear in the physical characteristic equations. Thus the full optical return at this pair is exactly the return just locked. In the single clock $T=\tau-T_S$ the southern $\nu$ column occupies $[-2.5,-.05]$, while the preexisting R487 amplitude slope occupies $[1/64,17/8]$. The gap is $.065625$. The two derivatives and their first derivatives have disjoint supports; the amplitude log-radius is also zero on the southern support by its normalization at $T=0$. [Actual 1024-cell parameter receipt](../notes/2026-12-07-e68bc6c3-R487-actual-locked-phase-two-rows-receipt.json) · [Two complete weak rows](R511-two-projections-of-the-complete-nonlinear-weak-equation-vanish-at-the-same-physical-collar-parameter.md) · [Positive metric and complete endpoint comparisons](R507-a-signed-phase-column-on-the-exact-annular-gauss-mean-level.md)
+
+## Two actual gripped ends at this same constant
+
+Extend each true regular R484 polar filling through a short positive collar, perform R473 on the slightly larger donor, then keep the two genuine developments up to their original cuts. The centered scalar traces and all their fixed-order derivatives converge to the donor traces on those interior cuts. A fixed cutoff of their difference adjusts the annular trial in two short positive collars. It gives exact scalar Dirichlet continuity with the two genuine gripped caps. These collars and the two changed polar neighborhoods are disjoint from the entire negative band and from the southern metric and multiplier supports. The two weak rows therefore acquire two scalar errors $a_\rho,m_\rho\to0$ independent of $\nu,\kappa$. Eliminating the multiplier changes the strictly monotone scalar equation by $m_\rho-(R/B)a_\rho$. The strict boundary signs and the derivative persist; its two-parameter root converges to the previous pair and stays within the same stated strict bounds. The full additional annular forcing and the boundary flux perturbation tend to zero in the material $H^1$ dual. Two exact tests have been imposed. The new gripped caps still require a full common Cauchy match to any exact closed continuation. [Complete two-grip construction and weak estimates](../notes/2026-12-06-e68bc6c3-amplitude-two-genuine-grips-at-a-locked-physical-constant.md) · [Positive overlapping cuts and grip geometry](../notes/2026-12-06-e68bc6c3-R473-two-open-grips-and-positive-overlapping-cuts.md)
+
+The same completed narrow complex-transport run yields a clock preimage strip greater than $.00136427955$. Its centered complex and real errors are bounded by $7.784\cdot10^{-8}$ and $7.740\cdot10^{-8}$. The R509 sufficient analytic conjugacy test did not pass on those prices. The real rotation assertion above uses only the proved full real inequalities. No analytic Fourier-integral inverse or exact vanishing of the auxiliary multiplier follows from these three scalar balances.
