@@ -56,7 +56,7 @@ def profile(w,lam,kind):
     v = np.clip(z,-1,1)
     H = disk.EPS*R*R*(SECOND(v)+(z-v)*FIRST(v))
     Hw = disk.EPS*R*FIRST(v)
-    Hww = np.where(abs(z)<1,disk.EPS*WINDOW(v),0.)
+    Hww = disk.EPS*np.maximum(1-z*z,0.)**6*(1+.35*v)
     return H,Hw,Hww
 
 
@@ -76,20 +76,21 @@ def flat_at(s,w,lam,amplitude):
     def integral(v):
         t = np.clip(v/.2,0,1)
         return .2*(2.5*t**4-3*t**5+t**6)+np.maximum(v-.2,0)
-    xg,wg = np.polynomial.legendre.leggauss(12)
-    cx = cy = 0.
+    xg,wg = ANGLE_GAUSS
+    values=np.asarray(w)
+    cx=np.zeros_like(values);cy=np.zeros_like(values)
     for lo,hi in [(0,min(.2,s)),(.2,max(.2,s))]:
         half=(hi-lo)/2
         if not half:continue
         v=lo+half*(xg+1)
-        ang=-amplitude*Hw*integral(v)
-        weight=(1+amplitude*ease(v)*a)*wg*half
-        cx+=sum(weight*np.cos(ang));cy+=sum(weight*np.sin(ang))
+        ang=-amplitude*Hw[...,None]*integral(v)
+        weight=(1+amplitude*ease(v)*a[...,None])*wg*half
+        cx+=np.sum(weight*np.cos(ang),axis=-1);cy+=np.sum(weight*np.sin(ang),axis=-1)
     eta=-amplitude*Hw*integral(s)
     c,t=np.cos(eta),np.sin(eta)
-    xi,zeta=cx-w*t,cy+w*c
+    xi,zeta=cx-values*t,cy+values*c
     Y,T,N,L,k,*_=geometry(zeta,lam)
-    return Y+xi*L,c*T-t*L,N,c*L+t*T,k*c*c,-k*t*c
+    return Y+xi[...,None]*L,c[...,None]*T-t[...,None]*L,N,c[...,None]*L+t[...,None]*T,k*c*c,-k*t*c
 
 
 def ref_at(s,w,lam,amplitude):
@@ -187,9 +188,14 @@ def solve(n,lam,amplitude,kind,L,out):
     t=0.;steps=0;seen=[];fields=[];frames=[];stats=[]
     for end in np.linspace(0,L,81):
         while t<end-2e-14:
+            if np.min(U[0])<=0 or not np.all(np.isfinite(U)):
+                raise ArithmeticError(('Source characteristic chart lost its sign',float(t),steps,float(np.nanmin(U[0]/k0))))
             r,speed=step(U,t)
             dt=min(end-t,.32*dw/max(speed,.45),.003)
             tmp=U+dt*r
+            while (not np.all(np.isfinite(tmp)) or np.min(tmp[0])<=0) and dt>1e-8:
+                dt*=.45;tmp=U+dt*r
+            if dt<=1e-8:raise ArithmeticError(('Positive curvature step underflow',t,dt,steps,float(np.min(U[0]/k0))))
             r2,s2=step(tmp,t+dt)
             if dt*s2>dw*.85:
                 dt*=.36;tmp=U+dt*r;r2,s2=step(tmp,t+dt)
@@ -220,9 +226,17 @@ def solve(n,lam,amplitude,kind,L,out):
         truth=ref_at(L,w,lam,amplitude)
         finite['complete_analytic_terminal_position_error']=float(abs(X[-1]-truth[0]).max())
         finite['complete_analytic_terminal_k_error']=float(abs(U[0]-truth[4]).max())
-    return finite,dict(s=s,w=w,material_y=INVERSE(w),X=X,frames=frames,curvature_torsion=np.array(seen),diagnostics=stats,gram_relative=ratio)
+    outer_w=np.r_[np.linspace(-EDGE,w[0],41),np.linspace(w[-1],EDGE,41)]
+    outer=[boundary(a,outer_w,lam,amplitude) for a in s]
+    external_X=np.array([a[0] for a in outer])
+    external_frames=np.array([np.stack([a[1],a[2],np.broadcast_to(a[3],a[1].shape)],axis=-1) for a in outer])
+    finite['complete_generator_material_interval']=INVERSE(outer_w[[0,-1]]).tolist()
+    finite['whole_position_range']=[np.minimum(X.min(axis=(0,1)),external_X.min(axis=(0,1))).tolist(),np.maximum(X.max(axis=(0,1)),external_X.max(axis=(0,1))).tolist()]
+    return finite,dict(s=s,w=w,material_y=INVERSE(w),X=X,frames=frames,curvature_torsion=np.array(seen),diagnostics=stats,gram_relative=ratio,
+                       outer_w=outer_w,outer_X=external_X,outer_frames=external_frames)
 
 
+ANGLE_GAUSS=np.polynomial.legendre.leggauss(12)
 GAUSS=np.polynomial.legendre.leggauss(5)
 
 
