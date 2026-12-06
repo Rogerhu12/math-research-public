@@ -1,0 +1,20 @@
+# Combining the early and late repairs on the same moving spindle
+
+The six earlier terminal coefficient contractions, their measured height change, and the later quintic graph repairs at frames 3 and 8 now define one physical movie. Both graph families passed their tests at full amplitude. At the terminal frame, the maximum observed absolute principal curvature on the 71,580-point union fell from 4.894355707 to 3.361698446. The negative and positive extrema after the change are −3.361698446 and +3.354533479. Both still exceed the required focal threshold.
+
+| Terminal measurement | Earlier correction alone | Earlier correction and full graph changes |
+|---|---:|---:|
+| First / second signed inverse radius of the whole sampled cloud | 3.353427780 / 3.559726522 | 3.353427780 / 3.216484760 |
+| First / second maximum ball penetration | 8.65224e-5 / 2.78638e-5 | 8.65224e-5 / 2.78638e-5 |
+| Maximum inverse radius on the original five-point witness | 2.714638221 | 2.714638221 |
+| Two bare area residuals in ppm | +2.329681 / −2.329681 | +2.329561 / −2.329262 |
+| Metric peaks on the two most recent complete registrations | .615529284 / .616998816 | .615529284 / .616998816 |
+| Range of the eight closed mesh spectral ratios | 1.016775404–1.023151419 | 1.016775404–1.023151425 |
+
+The comparison uses the same 71,580 bare points, eight complete registered layouts, eight closed meshes, original fixed reference metric, two true hard parts and reflected lower half. The point cloud measures both ordered ball signs for chords of length at least $10^{-4}$ at radius .356055. Each column uses its own true positions and normals. The areas are independent numerical quadratures. The mesh spectral ratios and the finite curvature and ball measurements do not certify the continuous surface.
+
+The program changes the coefficients in the three original physical graph stages. For every coefficient array it takes the prescribed convex combination of the original array, zero, and the two zero-extended three-point averages along the spline directions. These combinations are computed with rational arithmetic before binary coefficient storage. The maximum absolute stored coefficient stays within its original bound, preserving the established positive line-speed certificate. The complete temporal, support and hard-cap cutoffs of each graph stay in place. The initial surface is the original fixed metric reference.
+
+The 27,852 earlier area stations were already available. The calculation reused those input jets, updated the 475 that could meet an altered original primitive, and evaluated the remaining 43,728 pre-graph samples on the changed surface. All eight sets of registered incident six-jets and the eight closed meshes were recovered in their own charts. Before applying the later graphs, the largest scaled replay errors were $1.333\,10^{-13}$ on the earlier area grid and $2.254\,10^{-14}$ on the two retained registered grids. The middle-frame graph combination reproduced 41 retained points to $3.214\,10^{-11}$ in its six position and derivative arrays. The arbitrary-time definition was evaluated at the middle and terminal anchors and at two intervening times.
+
+Run 47648909424, job 146080191929, used 358.976222872 seconds for the scientific driver, 359.756614495 seconds including import. Source 32e7d1d60a5ab3f054c54cdf91cc2d53f2fdba48 and physical configuration 97a8742d2ca5460abb10b589fb2f6a3e5fd78134 restore the combined movie. The scientific input manifest is blob 6d8f19054ea79f6c8d05e7f7217793de82abb681. Artifact 15987626910 has 193,870,990 bytes and SHA-256 07be0ec47c3fcfeb9662a6b1b574f98457d43e11e537e4b897fade60a1efa9fa. It retains the pre-graph shell and area jets, all eight registered and closed-mesh incident datasets, the eight resulting material fields and spectral datasets, both signed ball witnesses, and the accepted amplitudes. For the corresponding independent middle and terminal graph measurements see [the original graph fits](R940-changing-the-original-compact-quintic-spindle-graphs-lowers-the-focal-peaks-on-two-complete-unions-of-material-and-physical-samples.md).
