@@ -1,0 +1,10 @@
+import {readFileSync} from 'node:fs';
+import {readScalarProblem} from './2026-12-06-e68bc6c3-R487-low-schur-input.mjs';
+import {supportMetricLadder} from './2026-12-06-e68bc6c3-amplitude-scalar-witness-global-metric-enclosures.mjs';
+import {priceStrip,borderBounds,tailBudget} from './2026-12-06-e68bc6c3-R487-low-schur-far-strip.mjs';
+import {metricUpper} from './2026-12-06-e68bc6c3-R487-low-schur-metric-upper.mjs';
+const get=n=>JSON.parse(readFileSync(new URL('./2026-12-06-e68bc6c3-'+n,import.meta.url))),data=get('amplitude-frozen-conformal-metric-data.json'),hd=get('R487-scalar-harmonic-coordinate-checkpoint.json'),hb=Buffer.from(hd.HBinary64LE,'base64');
+const H=Array.from({length:hd.HRows},(_,i)=>Array.from({length:hd.HCols},(_,j)=>hb.readDoubleLE(8*(i*hd.HCols+j))));
+const P=readScalarProblem(),radii=supportMetricLadder(data,2048),baseRadius=radii(-1e-12,2.137924),metric=metricUpper(data),strip=priceStrip(P.trial.nodalJets,P.times,radii),imaginaryH=borderBounds(H),budgets=[1024,1536,2048].map(n=>tailBudget(46,n));
+if(!(strip.deltaW<.094557&&strip.deltaBtt<.309519&&strip.bounds.deltaV<.016419&&metric.bridgeKconformalUpper<9.512&&baseRadius[0]>.9989&&imaginaryH<.001507))throw Error('failed strip budget');
+console.log(JSON.stringify({metric,baseRadius,imaginaryH,strip,budgets},null,2));

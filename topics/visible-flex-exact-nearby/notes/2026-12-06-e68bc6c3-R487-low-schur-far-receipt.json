@@ -1,0 +1,52 @@
+{
+  "state": "4bb2a665f35cbd85fa9c6f5b2cca2822c9fb29b1",
+  "nodalAccelerationSHA256": "d771fd203c9ada8fcef6a3a986c8919a506dbf62ad0c9c5288f517323f9f3c59",
+  "metric": {
+    "bridgeKconformalUpper": 9.511249700721935,
+    "count": 100,
+    "maxDepth": 14
+  },
+  "baseRadius": [
+    0.9989012086704494,
+    1.7206082562339784
+  ],
+  "imaginaryHUpper": 0.001507,
+  "strip": {
+    "tag": ".065",
+    "deltaW": 0.09455606334352792,
+    "deltaBtt": 0.30951879373855723,
+    "bounds": {
+      "deltaV": 0.016418181027741986,
+      "absV": 2.2118859953886383,
+      "absVtW": 1.5136200164296443,
+      "absVaW": 0.5292681169852299,
+      "absBtt": 8.106127851677549,
+      "absBss": 8.160138124504341,
+      "absBst": 1.1901606700290897,
+      "radius": 1.7206114565683144
+    }
+  },
+  "budgets": [
+    {
+      "m": 46,
+      "N": 1024,
+      "homogeneous": 0.00027842137579684427,
+      "metricBorder": 0.0001030145678225434,
+      "frozenKWBorder": 3.863046293345378e-11
+    },
+    {
+      "m": 46,
+      "N": 1536,
+      "homogeneous": 9.372754497062002e-10,
+      "metricBorder": 2.3224922607141687e-10,
+      "frozenKWBorder": 8.709345977678132e-17
+    },
+    {
+      "m": 46,
+      "N": 2048,
+      "homogeneous": 2.9813125391782407e-15,
+      "metricBorder": 5.553296497837997e-16,
+      "frozenKWBorder": 2.082486186689249e-22
+    }
+  ]
+}
