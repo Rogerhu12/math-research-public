@@ -1,0 +1,14 @@
+{
+  "name": "read-a60-coupled-fold-and-a30-K81-M11-actual-pair-and-source-cursors",
+  "script": "read_actual_a60_K65_fold_and_a30_K81_M11_connected_pair_archives_4f20805d.py",
+  "args": [
+    "--registration",
+    "parameters/read_actual_a60_K65_fold_and_a30_K81_M11_connected_pair_archives_4f20805d.json",
+    "--sha256",
+    "b9512b30aa818c4ba711cc8f2953931d6f45e2d13b765c65f5b300a60800b8fd",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
