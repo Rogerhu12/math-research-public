@@ -437,3 +437,8 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 ### R99 补充：真实composite的反射与一个identity坐标
 
 完整证明：[composite bilateral scalar](results/R99-supplement-bilateral-identity-coordinate-at-a-genuine-composite-conductor.md)。在整个原theta空间直接合成规范G_βG_α=G_αβ；完整CRT Weyl代表与even polarization给绝对unary eigenvalue ε_d,α α/√N，DFT反射精确barX_α(c)=ε_αX_α(ρ/c)。可递归选Fuchs packet并保各原first-step两平移，所有其它素的deletion在各study Sylow是群环单位；cofinal深度后整I/I⁴的additive order就是各纯source的primary阶之积。真composite odd quotient的centered第三原函数在identity取z∈Q(i)，同一个positive rational R=1+(Re z)²+3(Im z)²，在任原r_i≤3处有v_q R=−2(J_i−O_q(1))，r_i≥4处全整。−3 nonsquare保同q两Gaussian方向不抵消；这是真单除法source，非独立z_p相加。其house保√|G|及全部偶纤维，未推出足够小的正整数矛盾。
+
+
+### R99 补充：同时读取两条原首导数的一个有理坐标
+
+完整证明：[one rational coordinate](results/R99-supplement-one-rational-coordinate-for-both-individual-principal-derivatives.md)。同一actual composite除法点的Y=X¹³⁷,¹³⁷+3X²¹⁹,²¹⁹取固定有限Z alphabet；evenness、swap与绝对Fourier相位给实整性及Y♯=Y。直接标定原pure细胞的c_d=ε_d^J，三张真实pair表推出a₁₃₇²,a₁₃₇a₂₁₉,a₂₁₉²∈Q_q。在q≡1(4),−1(3)时−3 nonsquare，故原T²系数a₁₃₇²+3a₂₁₉²非零恰至少一原usual primary有限。对finite packet明确取wild-only cyclic商；保两行各自Euler，外推P′₀=(1−q⁻¹)id与common companion周期给其它删素在study处同余common unit。第二centered primitive全部coeff彼此差整数，identity z∈Q因此精确保全表分母：有成功的q_k处depth为J_k−1−min_d v_q(Ca_d²)，两导都零则0，此外无分母素数。此判据消除cross product阶≥4的歧义，仍未取得对任有限例外之外的实际分母增长。

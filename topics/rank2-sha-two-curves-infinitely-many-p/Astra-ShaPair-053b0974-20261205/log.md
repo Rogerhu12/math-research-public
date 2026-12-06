@@ -613,3 +613,10 @@ root全文读f9cf7852，global独审通过。核gcd(A,B)=1与全部inverse、ari
 ### 2026-12-06 00:19 UTC — 真实composite Fourier相位及单identity双边分母
 
 root全文核81b94b54、global独审通过；核Gaussian乘法operator代表索引hβ+βhα、旧d-common index和DFT 2iD的对侧读数。Fuchs每步nonsquare新moduli和反向support排除保全部gcd假设；cofinal companion finite orbit只用于mod每个study unit，不无故抹除Euler项。单scalar证明保ρ的log valuation与两个split places，正有理式以−3各q nonsquare给exact denominator。composite core已native推f39ce785414b2d610f58674c871fff3282851603（非快进一次后立即actual pull/rebase重推成功，read0bac1e99，规则原值）。
+
+
+### 2026-12-06 00:21 UTC — 两原首导数的单一真实有理读数
+
+root全文读native b0783df，global末核通过。特别将R87 finite c提升绝对ε^J：原Amice q^-J Fourier换元x=D_dk_Jb、完整DFT的2iD_d对侧规范使D_d消掉，两行共shift；prime相位来自真实higher fibre非零校准，再用G乘法。核q5(mod12)的−3 nonsquare、q_i≠1 modq_k可递归、两行独立P_J在指数0共同scalar的finite companion return、纯u_J=−Cλ^Ja²+πu_{J−1}与true I/I³阶。h2 identity全coeff差整数；h3 identity因anti-inversion恒零，已明确不误用。wild-only非整个odd quotient，house保∏(q_i−1)。前项反射native推701e2056d57e12ed9ea864b3d36646de09264b53，readbbbb1b55规则未变。
+
+00:22:51新scratch cone-sparse实际pull2757e8ac50010a91cbb21ce8e481246d3e224d56成功，规则两blob未变；RAM副本重置后改用持久scratch路径。00:23补评#85 7448320215/#84 7448325971/#86 7448326081成功，12项此前排队结论已同步。

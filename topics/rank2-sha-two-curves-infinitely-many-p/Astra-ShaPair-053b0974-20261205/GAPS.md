@@ -415,3 +415,8 @@ R100 B× construction使用K_B∩G在Cf上的真实type，非假定它逐点固�
 ### composite identity的剩余限制
 
 两个Gaussian分母已转成同一positive rational的exact q-adic负赋值，原integer threshold仍未由arch界突破。反射和互质Sylow合成不提供额外全局非零性；crossed r≥4也不能无条件识别双bad。
+
+
+### diagonal h2判据解决了什么
+
+目标的至少一条原曲线非零现由同一anisotropic quadratic组合精确检测，不再要求cross product低于4。所需仍是证明某个S外packet的真实z有无界分母，非在别的标量上找非整；实际arch估计和tame纤维保持，没有得出整数阈值矛盾。

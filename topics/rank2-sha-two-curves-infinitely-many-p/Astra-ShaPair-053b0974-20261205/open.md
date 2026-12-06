@@ -542,3 +542,8 @@ R100 signed完整和现确为λ₀=τ_D⁻¹χ₁₃₇N的fixed F₀周期，�
 ### 真实composite scalar已有完整分母账
 
 canonical相位、每个retained Euler、cyclic odd quotient和identity反射已一并付清；同一个正有理读数的各study分母确可同时读取原低阶。但r≥4仍不能区分crossed product的一条高阶和双bad，且house有真实modulus增长。对角组合与同study mixed读数另核，不将该标量存在当作其必非整。
+
+
+### 新精确有理目标
+
+对任有限研究例外集S，取S外q≡1(4),−1(3)的finite packet，证明新Y第二primitive的同一个identity有理数分母沿允许层数无界。已证这恰表示packet内至少一条原曲线在某q的usual primary有限；它已消除cross product阶的歧义。完整wild纤维、两个Euler及其共同局部unit均已付，当前house允许双bad给出的整数，不可仅凭有理分母判据称目标完成。
