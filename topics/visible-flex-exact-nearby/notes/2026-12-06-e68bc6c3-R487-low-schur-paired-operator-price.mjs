@@ -1,0 +1,34 @@
+import {pairedFieldPrimitives} from './2026-12-06-e68bc6c3-R487-low-schur-paired-balanced-fields.mjs';
+const {ONE,I,as,absTop,cd,max,min,ep,upper}=pairedFieldPrimitives();
+const q=x=>I(x)[1],mx=(a,b)=>cd(a*b,ONE),dv=(a,b)=>cd(a*ONE,b),root=x=>{let y=1n<<BigInt(Math.ceil((x*ONE).toString(2).length/2));for(;;){let z=(y+(x*ONE)/y)>>1n;if(z>=y)return y+1n;y=z;}},pow=(x,n)=>{let y=ONE;for(let j=0;j<n;j++)y=mx(y,x);return y;};
+const scalar=(size)=>({n:size,d:0n,i:0n}),shift=(size,d,i)=>({n:size,d,i}),add=(x,y)=>({n:x.n+y.n,d:x.d+y.d,i:x.i+y.i}),mult=(x,y)=>({n:mx(x.n,y.n),d:mx(x.n,y.d)+mx(y.n,x.d)+mx(x.d,y.d),i:mx(x.n,y.i)+mx(y.n,x.i)+min(mx(x.d,y.i),mx(y.d,x.i))});
+const scaled=(f,c)=>mult(f,scalar(c)),larger=(a,b)=>({n:max(a.n,b.n),d:max(a.d,b.d),i:a.i+b.i}),out=x=>({upperBefore:upper(x.n),changeUniform:upper(x.d),changeIntegral:upper(x.i)});
+export function pricePhysicalTransfer(first,second,column,{wideControl=false,complex=true}={}){
+ if(first.price.firstDegree!==64||first.price.secondDegree!==96||second.price.firstDegree!==96||second.price.secondDegree!==96||first.price.strip!=='.045'||second.price.strip!=='.045'||first.timeSHA!==second.timeSHA)throw Error('wrong transfer inputs');
+ const D=first.states[0],N=second.states[2],duration=q(12),support=q('2.11'),phaseWidth=q('1.435'),deta=wideControl?q('.00001')+absTop(as(D.eta)):absTop([as(N.eta)[0]-as(D.eta)[1],as(N.eta)[1]-as(D.eta)[0]]),dl=wideControl?q('.000103'):absTop(as(N.lambda)),E=mx(q('1.235'),deta)+dl,EU=mx(q('13.261'),deta)+5n*dl,oneScale=ep(E)[1]-ONE,twoScale=ep(2n*E)[1]-ONE,bridgeInv=dv(ONE,q('.9988')-1n),baseW=q('1.721'),baseP=q('1.510'),baseA=q('.511'),
+ B0={ss:q('8.150'),tt:q('7.524'),st:q('1.140')},k0=q('9.512'),K0=q('9.55'),res={};
+ function field(key,base=0n,polar=false){const group=polar?'polar':'whole';return shift(base,as(first.price[group][key])[1]+as(second.price[group][key])[1],as(first.price.integral[key])[1]+as(second.price.integral[key])[1]);}
+ const uCost=(base)=>mx(mx(ep(2n*E)[1],EU),mx(base,bridgeInv)),metricDiff=(base,price,len)=>shift(0n,mx(base,price),mx(mx(base,price),len));
+ const p=add(field('pW',baseP),metricDiff(baseP,oneScale,duration)),a=add(field('aW',baseA),metricDiff(baseA,oneScale,duration)),v=field('v'),
+ WW=add(scaled(v,2n*ONE),add(mult(p,p),mult(a,a)));WW.n=q('7');
+ const oldW=(complex?q('.5692699'):q('.6319375'))-1n,oldT=(complex?q('.2436396'):q('.3886175'))-1n,newW=oldW-WW.d,newT=oldT;
+ if(newW<=0n)throw Error('positive real W bound exhausted');
+ const B={};for(const k of ['ss','st','tt']){
+  const b=B0[k],extra=uCost(k==='st'?baseA:baseP),s=metricDiff(b+(k==='st'?0n:ONE),twoScale,duration);
+  B[k]=add(add(field(k,b),s),shift(0n,extra,mx(extra,support)));}
+ const Tlower=newT-B.tt.d;if(Tlower<=0n)throw Error('negative real Btt bound exhausted');
+ function invW(k){const ini=pow(dv(ONE,root(oldW)-2n),k),du=mx(q(String(k/2)),pow(dv(ONE,root(newW)-2n),k+2));return shift(ini,mx(du,WW.d),mx(du,WW.i));}
+ const iW=invW(1),iW3=invW(3),iW5=invW(5),iT0=dv(ONE,oldT),iTscale=mx(iT0,dv(ONE,Tlower)),iT=shift(iT0,mx(B.tt.d,iTscale),mx(B.tt.i,iTscale));
+ const w2=add(scalar(mx(baseW,baseW)),metricDiff(mx(baseW,baseW),twoScale,duration)),ks=shift(k0,mx(deta,BigInt(column.maxSlope))+43n*dl,mx(deta,BigInt(column.absoluteDerivativeIntegral))+mx(mx(43n*dl,phaseWidth),ONE)),
+ kratio=mx(ep(2n*E)[1],mx(bridgeInv,bridgeInv)),K=add(shift(K0,mx(ks.d,kratio),mx(ks.i,kratio)),metricDiff(K0,twoScale,duration)),
+ TT=mult(B.st,B.st),det=add(mult(B.ss,B.tt),TT),Vc=add(scaled(mult(mult(w2,det),iW5),3n*ONE),mult(ks,iW3)),sqrtP=root(q(7)+WW.d),slopeW=mx(q('1.5'),sqrtP),W32=shift(mx(q(7),root(q(7))),mx(slopeW,WW.d),mx(slopeW,WW.i));
+ const ca=mult(W32,iT),cb=mult(B.st,iT),un=mult(add(B.ss,mult(TT,iT)),iW3),fix=mult(mult(K,iT),iW),cdiff=larger(un,fix);
+ const ass=mult(B.tt,iW3),ast=mult(B.st,iW3),att0=mult(B.ss,iW3),att1=add(mult(mult(TT,iT),iW3),fix),att=larger(att0,att1);
+ res.admittance={a:out(ca),b:out(cb),d:out(cdiff),Vconformal:out(Vc)};res.divergenceForm={ss:out(ass),st:out(ast),tt:out(att)};
+ res.curvature={conformal:out(ks),physical:out(K)};res.delta={W:out(WW),Bss:out(B.ss),Bst:out(B.st),Btt:out(B.tt)};
+ const down=x=>Number(x)/2**128*(1-4e-15)-1e-15;
+ const polarDelta={};for(const k of ['ss','tt','st']){const b=B0[k],fig=field(k,b,true);polarDelta[k]=fig.d+mx(b+(k==='st'?0n:ONE),twoScale);}
+ const Ps=(q('1.2496738')-1n)-polarDelta.ss,Pt=(q('1.2796750')-1n)-polarDelta.tt,PtCross=q('.006074')+polarDelta.st;if(Ps<=0n||Pt<=0n)throw Error('polar diagonal lost');
+ res.chart={polarDomain:"real physical angles",newWLower:down(newW),newNegativeBttLower:down(Tlower),polarNegativeBssLower:down(Ps),polarNegativeBttLower:down(Pt),polarMixedUpper:upper(PtCross),polarDetLower:down(Ps*Pt/ONE-mx(PtCross,PtCross))};
+ res.commonParameterRange=wideControl?'entire R487 double rectangle':'actual N64 metric to actual final metric';res.angularDomain=complex?'Mobius strip .045':'all real physical angles';return res;
+}
