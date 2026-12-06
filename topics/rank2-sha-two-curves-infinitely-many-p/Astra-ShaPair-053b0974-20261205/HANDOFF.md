@@ -24,21 +24,13 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 完整旧接口、同步史和全部 R1–R130 细节见[已纠正归档](notes/handoff-interfaces-through-R130-corrected-20261206.md)。72d3定性density、6f31/ea01c4b6全深独立性、私95751727/daa9e1e的R337（E137坏137整个主部有限）均全文归先；2-primary归Evink–Top–Top。有限例外尚未全部处理。
 
-截至R140及R138首补篇的完整接口见[本轮交接归档](notes/handoff-interfaces-through-R140-20261206.md)；更早证明和归先沿其链接保留，归档不表示未闭问题已解决。
+截至 R142 的完整接口及旧同步记录见[交接归档](notes/handoff-interfaces-through-R142-20261206.md)，更早结论沿其链接保存；以下仅保当前实际入口。
 
 **whole-primary入口：** R129与R137对两原曲、所有充分大split/inert p及每层a保通常Kummer：通常Sha含阶p^a元⇒每个相应Q两个原角modp^a零；whole无限⇒原角整个p-primary消失。137有唯一相容c_p∈Z_p，同层原角=c_p·η(v_Q)·固定Miller角，c_p≠0即给whole指数界；split反向R131亦证。R137真实fine3保g3、b∈9Z3、12旧sheet及trace6H，已解除旧half-depth。例外固定，与Q/a/ℓ无关。
 
 R112对每个大研究p已供正密plus Q使真Z_Q非p次幂，但原c_p非零未供。若仅有限成功素集S，Q≡9 mod16且Q≠1 modS中各奇素数的合适AP上两曲四个原角都identity；对每个S证明一次原角非identity即够。仅孤立角阶无界不够。
 
-**原source与现有共同函数：** R132–135保两完整旧type、真实137×1/219×3 unary相关，绝对常数−2/−1及有限域结果式。R136在plus给B_im⁴=G_+(0)^(8s)。R135高Cartier坐标不自动是usual额外行，Q929原H0而高坐标142的反例已存。
-
-R136旧Legendre投影及R139分别严格P137/Uδ=κΘR、κ²=−1/δ，P219/P3δ=κΘR、κ²=−4/δ；后者完整degree3 multiplicity与四邻保留。单一旧单位L的实际residue微分Sω=κΣr_A dlog L(Z−A)恢复原source。两原规范norm∞端都1，固定非挠旧period不可替换该终值。
-
-[R138](results/R138-the-original-angular-trace-and-the-frobenius-minus-one-division-function.md)以Bπ及Bk/Bα真U_ar特征零插值，α=barπ−1；原mixed trace及原marked导数比同用Wα。偶α核留E1，p|N不逐项断言1/α整。[首补篇](results/R138-supplement-the-shared-unary-polynomial-on-the-two-isogeny-coset.md)在全部plus Q给Bα(X)=∏((1−X)²−vX)，v^n=−1、χ(v+4)=−1、N/8因子，原Z_Q是其fixed Möbius全积。集合为固定degree2-isogeny的非平凡coset，原marks在平凡coset。
-
-[R138第二补篇](results/R138-second-supplement-the-canonical-root-on-the-shared-unary-polynomial.md)对私R355同一个canonical C_Q直接给C_Q=∏_{v∈V_Q}u²g(x₁,v)g(x₂,v)/g(x₃,v)，g=(x²−1)²−vx²。四个DW的deck character相消，x(A)=0处g=1严格保；不任取第八根。与原正纤维Π_Q^+的全族比较仍未证。
-
-[R140](results/R140-a-relative-weil-symbol-for-the-full-original-angular-row.md)在特征零用原reference theta为dual-number速度，显式slopes和balanced O项，经真旧L Weil互反恢复全原H群环与modm首角；residue是线性权，2/4、两Euler分子及usual研究处整性都保。没有由modQ加法冒推出mod(Q−1)乘法。
+**原 source 的已证比较：** R132–135 保两完整旧 type、真实137×1/219×3 unary 相关及绝对常数−2/−1；R136/R139 给两旧 Legendre 投影及真实 residue；R138 两补篇把原 U_ar 分母、Z_Q 与私 R355 canonical C_Q 放到同一 Fr−1 除法多项式和二同源 coset；R140 保原 reference 为速度的相对 Weil 读数及全部 Euler 分子。这些完整式子和验证见[截至 R142 归档](notes/handoff-interfaces-through-R142-20261206.md)。原角全积与 fixed marked 全积的族比较仍缺，mod Q 加法不替代 mod(Q−1) 乘法。
 
 **最新归先：** 私957/R355（c5ea8e32，48e4b35a）原v的真half与canonical C_Q⁸=Z_Q；R356（b49bb4fe，f27a0b70）将同C_Q写成fixed h∘[2]的C2³全split纤维乘积，c与branch修正完整。公6da0/R1（32850ab7，687339c3）固定旧非挠V的独立Kummer证明它不能成为原B的固定非挠乘法修正于正密度；不排moving C_Q或a=0比较。这些根/global均全文核，不重做。
 
@@ -46,16 +38,18 @@ R136旧Legendre投影及R139分别严格P137/Uδ=κΘR、κ²=−1/δ，P219/P3�
 
 [R142 marked旧核](results/R142-the-original-old-kernel-in-a-marked-frobenius-norm.md)在可避任有限S的真ray上取γ=(Fr−1)/δ、τ=γ/2，2E(F_Q)=I⊕E[τ]；原P,T推到固定old p*,9p*。同R356 h的Nmτ h=λ_Q g_*，C_Q=λ_Q^137 c_*，全部leading scalar保留；原R的residue用g_* translates准确恢复。例Q24534089付Frob非空；fixed field仅2/137分歧。完整原P_ar表可插值恢复Bτ及λ_Q，但原单first moment尚未。此ray α杀I，与R138后半α|I=1不同，未套该附加trace。
 
+[R141 第一补篇](results/R141-supplement-exact-ranks-at-two-related-auxiliary-labels.md)严格证明同 primitive 网在 c=−i(22−9i) 两辅助标号的 entrywise products，U_ar 矩阵秩恰2、P3_ar 恰4。保算术 addition 的 Bézout 相位，非原矩阵本身的秩；此二次关系尚不推出原线性 first moment 非零。
+
 当前继续两个真实原约束的共同primitive73·137·Q网及原Bα到fixed marked范数的完整互反；主目标和后续整体目标均未完成。
 
 ## 实际同步与规则
 
-最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28、16:59、17:19、18:10:28、18:46:51、19:21:50两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；17:10再403，17:18 probe仍拒，17:26:22恢复后先原子续交方向修订。18:11:31再遇403；18:26:02单probe恢复；19:08:38再403，完整待交稿保留，global唯一probe于19:23:48恢复。19:44 API重读私根同blob；19:54:17两库literal pull仍启动前502。private_read_commit为只读更新，非actual pull。
+20:19:14 UTC native 恢复，但旧临时检出已清空；已重建本会 partial/sparse clones。public 2026-12-06 20:29:08 UTC actual pull 成功至8fe6c5df91f25e144e1a6cfb253850dfd99f0a95，公根/题面 blob 均未变。private 重建 clone 后首 pull 的 merge 被 signal9 中止，正改为 cone sparse-index 重试；最后先前成功为14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。旧 literal pull 502 与 API 退避历史均见归档；20:08:37 API403、20:23:42 唯一 probe 恢复。API读取不计 actual pull。
 
-- public_read_commit: f771d0d244136cedbc913a241755b81b75c9284a
+- public_read_commit: 4e007485d85471a377700157497f98b557100362
 - private_read_commit: e09585c244d9bddb2a2ffe569155323d176bc19d
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-每次pull核两README差异，非快进立即pull/rebase再推，不force。API每次写入亦核root/topic blob及本会H。#85 comment7461617885附完整方向纠正；7461947508登记R132及未决水平非零；更早回执和失联史见归档。令牌只用于临时命令环境；单MD<100KB、HANDOFF<10KB。
+每次 pull 核两 README 差异，非快进立即 pull/rebase 再推，不 force；实际 pull 至少每小时重试。API 写入亦核 root/topic blob 及本会 H。全部 issue 回执见 log 与 #85。令牌只用于临时命令环境；单 MD<100KB、HANDOFF<10KB。

@@ -192,3 +192,6 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 
 
 - [R142 原旧核上的真实marked Frobenius范数](results/R142-the-original-old-kernel-in-a-marked-frobenius-norm.md)：可避任有限S的正密ray使原P,T投至fixed137-kernel非零p*,9p*；真Nmτ h=λ_Qg_*与C_Q=λ_Q^137c_*保标量，原old residue由g_*平移恢复。全P_ar表可恢复同Bτ，未从其单一角首矩推出C_Q。原α-ray差别完整保留。
+
+
+- [R141 第一补篇：相关两辅助标号的确切秩](results/R141-supplement-exact-ranks-at-two-related-auxiliary-labels.md)：真算术 addition 在共同 primitive 网给 U_ar/P3_ar 的 entrywise products 秩恰2/4；保原相位并逐旧变量证独立。二次矩阵关系不替代原线性角首矩非零。

@@ -84,3 +84,6 @@ R141现已证明两完整原群环可以保权搬到exact annihilator (barπδ13
 ## 原旧核与真实marked范数的标量
 
 R142已在可避任何有限S的正密ray把原P,T投到同一fixed137-kernel非零点p*,9p*，原old residue真由Nmτ h的对数微分平移恢复。确切Nmτ h=λ_Qg_*、C_Q=λ_Q^137c_*；微分杀λ_Q而Miller保它，不能遗漏。完整原P_ar表可非线性插值出该scalar，但原第一加权矩仍未给这读取。当前要把这种全表读取降到已受usual Sha控制的单一角首矩，或直接证明其非零。
+
+
+R141 第一补篇已给相关 b,cb 的 entrywise products 确切 rank2/4；它是二次 relation，不证明任一原线性 J-reading 非零。当前保实际 arithmetic gauge，继续原两旧字符的读取。
