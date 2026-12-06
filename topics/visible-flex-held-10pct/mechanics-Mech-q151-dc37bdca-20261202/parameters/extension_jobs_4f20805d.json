@@ -1,117 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "260: read the completed original compliant/free grip archive, plot the actual full compliant/synchronous cycle, finish only the retained source blocks and unresolved local material comparisons.",
+  "purpose": "261: read the actual original 60-degree selected-control archive; receive measured 30-degree material convergence and same-control hand loads without repeating accepted physics.",
   "jobs": [
     {
-      "name": "read-H080-soft-free-actual-244-first-return-and-hand-loads",
-      "script": "read_H080_soft_free_measured_244_full_chronological_grip_path_4f20805d.py",
+      "name": "read-H010-fixed60-six-selected-material-fields-and-source-progress",
+      "script": "read_H010_registered_fixed_windows_from_their_actual_step_budget_archive_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/read_H080_soft_free_measured_244_full_chronological_grip_path_4f20805d.json",
-        "--plan-sha256",
-        "ed4a9dd171fec14ea2c11469803f3801178156980a58bb06783ee3ae44690403",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
-      ]
-    },
-    {
-      "name": "plot-H080-soft-sync-first-measured-complete-held-cycle",
-      "script": "plot_H080_soft_sync_actual_complete_first_held_cycle_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/plot_H080_soft_sync_actual_complete_first_held_cycle_4f20805d.json",
-        "--plan-sha256",
-        "13c9f66e675a1496dfcd1fc9b57cac1f72277d4ca35705500d1c37ab5b3ec8be",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
-      ]
-    },
-    {
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H060_fixed80_two_radii_actual_12_phase_4f20805d.json",
-        "--plan-sha256",
-        "c342725400783daa0c22925e511172ed41be627b42f533f8e92ad9abaf355d37",
-        "--cache",
-        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--tile-rings",
-        "2",
-        "--kernel-cache-mib",
-        "14000",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H060_fixed_free80_4197_measured_face_and_existing_8192_tiles_4f20805d.json",
-        "--resume-sha256",
-        "136be940e5a700d77c6c0eda4e597e72c2b7903ee192134c03c3e67ea3a7a4fd"
-      ],
-      "name": "H060-fixed-free80-4197-face-and-signed-8192-source-tiles",
-      "script": "contact_H060_fixed_free80_4197_measured_face_and_existing_8192_tiles_4f20805d.py"
-    },
-    {
-      "name": "contact-H080-fixed-free50-K36-two-measured-membrane-windows",
-      "script": "contact_H080_fixed_free50_from_measured_K36_membrane_peak_and_opposite_pad_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_fixed_free50_from_measured_K36_membrane_peak_and_opposite_pad_4f20805d.json",
-        "--plan-sha256",
-        "75624b408126bce2120b809deee4b94c8f92c69101cd4c9eab6e348f7be61a07",
-        "--cache",
-        "{cache}",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}",
-        "--minutes",
-        "268"
-      ]
-    },
-    {
-      "name": "read-H010-fixed45-four-measured-iteration80-forces-and-accepted-line-searches",
-      "script": "read_H010_fixed45_four_actual_iteration80_residuals_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/read_H010_fixed45_four_actual_iteration80_residuals_4f20805d.json",
-        "--plan-sha",
-        "9eaaf51ed757fe482b15793fcf7ee38ba1598e7777b833f2671f93974387e51e",
-        "--minutes",
-        "268",
-        "--max-steps",
-        "80"
-      ]
-    },
-    {
-      "name": "H010-fixed-zero-ten-actual-intermediate-material-responses",
-      "script": "amplitude_H010_zero_ten_measured_material_fields_at_the_intermediate_level_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/H010_fixed0_ten_actual_intermediate_material_comparisons_4f20805d.json",
-        "--plan-sha",
-        "72faea3c564e65a07f869fb7cd7f1dd789701b8c15f93d886f558584e223d634",
-        "--minutes",
-        "268",
-        "--max-steps",
-        "80"
+        "--request",
+        "parameters/read_H010_fixed60_selected_windows_from_their_actual_source_archive_4f20805d.json",
+        "--request-sha",
+        "b3042d51d8e8696832e91c45097eb20819b0faca265e600a6e0b584d2ab12654"
       ]
     }
   ]

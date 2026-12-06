@@ -1,0 +1,250 @@
+{
+  "h_mm": 0.6,
+  "waist": "fixed",
+  "lower_pole": "free_yaw",
+  "outgoing_degree": 80,
+  "chronological": {
+    "index": 16,
+    "x": "153bb3a78ddb409600548281680b12a44f7f63546fc7bb36c57c90af50054606",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "endpoint": "path_objects/e789c517fdc83d5c17cf3268b8e0439498391525c708e770fba76ac085821996.npz",
+    "source_predecessor": "path_objects/3912732afa36407dfccfa8197737274f076075ceb3c4c09f664c980699479ac5.npz",
+    "operator": "e6f112cc592dddef11346dd64bfb7035b5a755c78f129398411ee352849c3541",
+    "material_gradient": "34e2c0bc3a1c2079729c0e7d5ed3a722d42791995a8427711d6cfe3e0f8ba207",
+    "source_step_sha256": "bb6e0a1967c27582dd2d33265cd805f935675c30a9750bcf4316af57daba52a2",
+    "coordinates": {
+      "shell": 4131,
+      "allowed_shell": 4125,
+      "equatorial_finger_travel": 0,
+      "polar_gauge_rows": 6,
+      "A": "b32a4acd6b219d3a647d20a9765ae493c425ffc8cf010a9284ed00422216d57a",
+      "W": "9ab7786f8475cf408968dbadf3432e6e7adf24bb92350b8be99ab75aeaa45741",
+      "material_rule": "g5t512"
+    },
+    "projected_inf": 0.0000055532304123609676,
+    "source": {
+      "publication": "897f3d53a624d5945216f263a78a7c2f16094548",
+      "path": "results/runs/47630955029/extension-1-publish-two-signed-grip-path-counts-loads-and-returns-from-256/output/H060_fixed_free_signed_path.json",
+      "bytes": 9701,
+      "sha256": "0ea48b40067cdbd2b38f7081bbd2a26ece23bf63a78fd120153d561465f95b77"
+    }
+  },
+  "local": {
+    "x": "430aab47690209a3962868719d75f93bd8eba1f50299933e3d3e71d03a5066f8",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "endpoint_sha256": "8a1037711f6a430ebde7165ecda4816a434939700a320c795fa59a493f2e82c8",
+    "operator": "03fe5397f628bd65f994df63da046f9e05b64fb658609b7608d9c9b4fd5a9de0",
+    "coordinates": 4203,
+    "allowed": 4197,
+    "source_rule": "g5t4096",
+    "projected_inf": 0.000018683937450602758,
+    "independent_source_rule": "g3t4096",
+    "source": {
+      "publication": "977f1104a01840269338f11ef8a3f061430946ec",
+      "path": "results/contact_H060_fixed_free_out80_4197_stationary_on_actual_4096_sources_4f20805d.json",
+      "bytes": 18311,
+      "sha256": "fb551faa6aa98425ae04f16f264f2333a25982dc871448e5c21ad89a68cbd249"
+    }
+  },
+  "same_control_responses": {
+    "loads": {
+      "opening_0_N": {
+        "unit": "N",
+        "chronological": 8.36690750922076,
+        "local": 8.333782523988699,
+        "absolute_difference": 0.03312498523206031,
+        "relative_to_local": 0.003974783975548968,
+        "numerical_difference_within_two_percent": true
+      },
+      "opening_1_N": {
+        "unit": "N",
+        "chronological": 8.366903048752963,
+        "local": 8.333782523988235,
+        "absolute_difference": 0.03312052476472793,
+        "relative_to_local": 0.003974248748319592,
+        "numerical_difference_within_two_percent": true
+      },
+      "upper_Nm": {
+        "unit": "N m",
+        "chronological": 0.1287910860436808,
+        "local": 0.12900328182223894,
+        "absolute_difference": 0.00021219577855813299,
+        "relative_to_local": 0.0016448866692440412,
+        "numerical_difference_within_two_percent": true
+      },
+      "lower_Nm": {
+        "unit": "N m",
+        "chronological": 0,
+        "local": 0,
+        "absolute_difference": 0,
+        "relative_to_local": null,
+        "numerical_difference_within_two_percent": null
+      },
+      "total_Nm": {
+        "unit": "N m",
+        "chronological": 0.1287910860436808,
+        "local": 0.12900328182223894,
+        "absolute_difference": 0.00021219577855813299,
+        "relative_to_local": 0.0016448866692440412,
+        "numerical_difference_within_two_percent": true
+      }
+    },
+    "source_quadrature_strains": {
+      "middle": {
+        "unit": "strain fraction",
+        "chronological": 0.002423437363949031,
+        "local": 0.0031887910359013425,
+        "absolute_difference": 0.0007653536719523114,
+        "relative_to_local": 0.24001374293125383,
+        "numerical_difference_within_two_percent": false
+      },
+      "exterior": {
+        "unit": "strain fraction",
+        "chronological": 0.010368681634954066,
+        "local": 0.018339722350707705,
+        "absolute_difference": 0.007971040715753639,
+        "relative_to_local": 0.4346325731286792,
+        "numerical_difference_within_two_percent": false
+      },
+      "interior": {
+        "unit": "strain fraction",
+        "chronological": 0.012224398878774528,
+        "local": 0.021297765892931506,
+        "absolute_difference": 0.009073367014156978,
+        "relative_to_local": 0.4260243567222386,
+        "numerical_difference_within_two_percent": false
+      }
+    }
+  },
+  "common_G5_4096_adjacent_4185_to_4197": {
+    "source": {
+      "publication": "977f1104a01840269338f11ef8a3f061430946ec",
+      "path": "results/contact_H060_fixed_free_out80_4197_stationary_on_actual_4096_sources_4f20805d.json",
+      "bytes": 18311,
+      "sha256": "fb551faa6aa98425ae04f16f264f2333a25982dc871448e5c21ad89a68cbd249"
+    },
+    "items": {
+      "membrane_J": {
+        "retained": 0.005990549287339933,
+        "expanded": 0.005989796194141368,
+        "absolute": 7.530931985643557e-7,
+        "relative_to_expanded": 0.000125729352745083,
+        "within_two_percent": true
+      },
+      "bending_J": {
+        "retained": 0.1395147733390054,
+        "expanded": 0.13948424393247483,
+        "absolute": 0.00003052940653056058,
+        "relative_to_expanded": 0.00021887351337933228,
+        "within_two_percent": true
+      },
+      "shell_J": {
+        "retained": 0.14550532262634533,
+        "expanded": 0.14547404012661622,
+        "absolute": 0.00003128249972911279,
+        "relative_to_expanded": 0.00021503836493360221,
+        "within_two_percent": true
+      },
+      "total_potential_J": {
+        "retained": 0.14563642285659226,
+        "expanded": 0.14560444272888806,
+        "absolute": 0.00003198012770419534,
+        "relative_to_expanded": 0.00021963703239290274,
+        "within_two_percent": true
+      },
+      "plus_open_N": {
+        "retained": 8.336143162239217,
+        "expanded": 8.333782523988699,
+        "absolute": 0.0023606382505185763,
+        "relative_to_expanded": 0.0002832613214615939,
+        "within_two_percent": true
+      },
+      "minus_open_N": {
+        "retained": 8.336143162237885,
+        "expanded": 8.333782523988235,
+        "absolute": 0.002360638249649938,
+        "relative_to_expanded": 0.0002832613213573787,
+        "within_two_percent": true
+      },
+      "upper_Nm": {
+        "retained": 0.12972704836259955,
+        "expanded": 0.12900328182223894,
+        "absolute": 0.0007237665403606042,
+        "relative_to_expanded": 0.005610450603558473,
+        "within_two_percent": true
+      },
+      "lower_Nm": {
+        "retained": 0,
+        "expanded": 0,
+        "absolute": 0,
+        "relative_to_expanded": null,
+        "within_two_percent": null
+      },
+      "total_Nm": {
+        "retained": 0.12972704836259955,
+        "expanded": 0.12900328182223894,
+        "absolute": 0.0007237665403606042,
+        "relative_to_expanded": 0.005610450603558473,
+        "within_two_percent": true
+      },
+      "amplitude_ratio": {
+        "retained": 1.090086635678496,
+        "expanded": 1.089456109133188,
+        "absolute": 0.0006305265453079301,
+        "relative_to_expanded": 0.000578753508307554,
+        "within_two_percent": true
+      },
+      "middle_max_abs_strain": {
+        "retained": 0.0031234546695618997,
+        "expanded": 0.0031887910359013425,
+        "absolute": 0.00006533636633944276,
+        "relative_to_expanded": 0.020489384724130977,
+        "within_two_percent": false
+      },
+      "exterior_max_abs_strain": {
+        "retained": 0.018020917702088822,
+        "expanded": 0.018339722350707705,
+        "absolute": 0.0003188046486188832,
+        "relative_to_expanded": 0.017383286536318855,
+        "within_two_percent": true
+      },
+      "interior_max_abs_strain": {
+        "retained": 0.021049338489275003,
+        "expanded": 0.021297765892931506,
+        "absolute": 0.00024842740365650304,
+        "relative_to_expanded": 0.011664481847786361,
+        "within_two_percent": true
+      }
+    }
+  },
+  "source_inputs": {
+    "physical_history": {
+      "publication": "58f1807871413f0bac35ee20f4f02636cfea8d33",
+      "path": "results/contact_H060_fixed_free_215_measured_first_return_through65_4f20805d.json",
+      "bytes": 29757,
+      "sha256": "67ca571e25e76faee661211d4de9f15e9310f8d6895fcc4c15565d0befb9dde6"
+    },
+    "path_receipt": {
+      "publication": "3a0627c788269a3139d9ca8088af26a7b8ea5a5b",
+      "path": "results/source_receipts/contact_H080_soft_sync_and_H060_fixed_free_measured_held_path_extensions_4f20805d.json",
+      "bytes": 79267,
+      "sha256": "360dcd5a1381c273c5e33e3780ae40759d9a2d597620fdacf0379ca188bf7afd"
+    },
+    "path": {
+      "publication": "897f3d53a624d5945216f263a78a7c2f16094548",
+      "path": "results/runs/47630955029/extension-1-publish-two-signed-grip-path-counts-loads-and-returns-from-256/output/H060_fixed_free_signed_path.json",
+      "bytes": 9701,
+      "sha256": "0ea48b40067cdbd2b38f7081bbd2a26ece23bf63a78fd120153d561465f95b77"
+    },
+    "refined": {
+      "publication": "977f1104a01840269338f11ef8a3f061430946ec",
+      "path": "results/contact_H060_fixed_free_out80_4197_stationary_on_actual_4096_sources_4f20805d.json",
+      "bytes": 18311,
+      "sha256": "fb551faa6aa98425ae04f16f264f2333a25982dc871448e5c21ad89a68cbd249"
+    }
+  },
+  "new_equilibria": 0,
+  "new_source_integrations": 0,
+  "new_control_points": 0,
+  "scope": "The chronological field uses G5 with 512 angles. The independently corrected local field uses G5 with 4096 angles and a larger displacement space. Each strain is the envelope at that field’s own force quadrature. The separately recorded 4185-to-4197 comparison uses the common 4096-angle rule."
+}

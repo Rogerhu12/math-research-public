@@ -545,7 +545,7 @@ K144 的差分诊断保留失败曲线和原阈值；扩大预设步长区间须
 
 .4 mm固定／同步返105°，每指开口及合矩由5.05659 N、−.128115 N·m，随材料相位和指垫加密变为约2.85 N、−.048 N·m。.8 mm固定／自由去50°独立驻点的开口差从K24→28的3.55%降至K32→36的.364%，上极矩差.247%。同网11量中10项过2%，中面绝峰仍差2.518%；K36本点最低曲率+.00680645。[独立去50°场及相邻量](results/contact_H080_fixed_free_out50_true_K36_fine_kp256_4f20805d.json)
 
-.6 mm去80°热点紧邻指压峰。增12方向后，开口与上矩差.0283%、.5610%；同4096源的中／外／内峰差2.049%／1.738%／1.166%，独立峰网待核。.8 mm固定／同步返310°增36个压区方向后，三面峰改变23.58%–41.10%。2048角点场的独立积分、读峰网和3584维正谱均已核，最低值+.00622868。[同场终谱](results/contact_H080_fixed_sync_return310_measured_seven_row_3584_spectrum_4f20805d.json)[各工况的网格、接触与罚参数](notes/section11_sources_4f20805d.md#手持力矩与局部应变的离散误差)
+.6 mm去80°热点紧邻指压峰。首圈与局部加密场的指力相差.3975%、上矩相差.1645%；两场的位移空间和求积网也不同。[同角两场](results/source_receipts/contact_H060_fixed_free_out80_chronological_and_local_source_responses_4f20805d.json) 单在4096角点网增12方向后，开口与上矩差.0283%、.5610%；同4096源的中／外／内峰差2.049%／1.738%／1.166%，独立峰网待核。.8 mm固定／同步返310°增36个压区方向后，三面峰改变23.58%–41.10%。2048角点场的独立积分、读峰网和3584维正谱均已核，最低值+.00622868。[同场终谱](results/contact_H080_fixed_sync_return310_measured_seven_row_3584_spectrum_4f20805d.json)[各工况的网格、接触与罚参数](notes/section11_sources_4f20805d.md#手持力矩与局部应变的离散误差)
 
 .8 mm软指／自由去270°的独立3011维场，每指9.64993 N，合矩在零附近。G3×4096与G5×8192的驻点余力均小于5.17×10⁻⁶；两轴读峰网加密各11/11通过。中／外／内面峰为.18548%、1.44246%、1.31908%，2999→3011维同网差分别为3.868%、1.936%、.543%。本场的中面峰仍超2%，完整谱待测。[同场独立角源与面峰](results/contact_H080_soft_free_out270_completed_8192_source_and_membrane_space_comparison_4f20805d.json)
 
@@ -603,7 +603,7 @@ M9的30°、45°、90°折点两侧均已实测。90° M11也已测得，减薄1
 
 ![冻结17个临界中心的原生与源积分空间序列](results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/free_fold_original_and_source_ring_resolution_4f20805d.png)
 
-**H150其余四种厚度。** 五角原25点均接至各自双源零端。.1 mm的0°与45°有13个新定幅驻点。三能与三面峰的双积分比较78/78项过2%，相邻位移空间35/78项过；0°第23、24控制及45°零端的六项均过。[逐角、逐量实测](results/source_receipts/H010_measured_fixed_zero_and_45_degree_controls_4f20805d.json) .1 mm、30°半幅谷两邻点的八项工程量，双积分源16/16过；2985至3045坐标的空间比较10/16过，膜能、中面峰和幅反力在两点均超2%。[两邻点实测](results/source_receipts/H010_fixed30_actual_neighbor_controls_and_partial_full_amplitude_4f20805d.json) .2 mm、0°的最后两控制在3045坐标下双源驻定，16个非零工程量的积分与位移空间比较均过2%；零端总能.00170298542 J。[两控制及分项](results/source_receipts/H020_fixed0_two_actual_terminal_material_comparisons_4f20805d.json) .2 mm、30°的半幅谷两侧在3045坐标下已驻定。第11控制的中面峰空间差5.596%，第13控制的非零工程量均过2%（最大1.226%）。
+**H150其余四种厚度。** 五角原25点均接至各自双源零端。.1 mm的0°与45°有13个新定幅驻点。三能与三面峰的双积分比较78/78项过2%，相邻位移空间35/78项过；0°第23、24控制及45°零端的六项均过。[逐角、逐量实测](results/source_receipts/H010_measured_fixed_zero_and_45_degree_controls_4f20805d.json) .1 mm、30°半幅谷两侧在3009及3045坐标均已求得驻点。两点的三项能量、三面峰12/12过2%；外面峰差最大，分别为.00147%、.000488%。较粗2985与3045直接比较时，两点的膜能、中面峰与幅反力均曾超2%。[两邻点的三级比较](results/source_receipts/H010_fixed30_actual_intermediate_i11_i13_material_comparisons_4f20805d.json) .2 mm、0°的最后两控制在3045坐标下双源驻定，16个非零工程量的积分与位移空间比较均过2%；零端总能.00170298542 J。[两控制及分项](results/source_receipts/H020_fixed0_two_actual_terminal_material_comparisons_4f20805d.json) .2 mm、30°的半幅谷两侧在3045坐标下已驻定。第11控制的中面峰空间差5.596%，第13控制的非零工程量均过2%（最大1.226%）。
 
 ![H150、0.1 mm五个方位从满幅至零幅的总能、膜能和弯能](results/runs/47335548487/extension-1-H150-h010-draw-five-joined-125-control-energy-paths/output/H150_h010_L2_125_actual_zero_connections_4f20805d.png)
 

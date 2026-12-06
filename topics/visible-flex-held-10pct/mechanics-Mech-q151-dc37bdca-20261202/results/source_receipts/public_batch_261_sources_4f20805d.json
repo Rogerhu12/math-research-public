@@ -1,0 +1,207 @@
+{
+  "schema": "q151.engineering.publication.sources.v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 261,
+  "files": [
+    {
+      "path": "scripts/read_H010_registered_fixed_windows_from_their_actual_step_budget_archive_4f20805d.py",
+      "source_commit": "5a636254107fe62169609e591c6a5949591042ac",
+      "bytes": 1645,
+      "sha256": "e844af5d40bdbc0146a2644640c43f8fc87ab2b55e4bf7f2da0a898d1e95f4eb",
+      "git_blob": "2fccabfcb2a2f170bf3961f476952bd3674cd35c"
+    },
+    {
+      "path": "parameters/read_H010_fixed60_selected_windows_from_their_actual_source_archive_4f20805d.json",
+      "source_commit": "5a636254107fe62169609e591c6a5949591042ac",
+      "bytes": 1189,
+      "sha256": "b3042d51d8e8696832e91c45097eb20819b0faca265e600a6e0b584d2ab12654",
+      "git_blob": "632cdff157378e9cf245a3487d3b256f1507a346"
+    },
+    {
+      "path": "parameters/read_H010_fixed60_selected_windows_from_their_actual_source_archive_4f20805d_job.json",
+      "source_commit": "5a636254107fe62169609e591c6a5949591042ac",
+      "bytes": 467,
+      "sha256": "279a90224dc87d3e48a95a367a8718ca752cce32ddb1a108f642a179ee6d0125",
+      "git_blob": "af1ac3720060bad121e72b7ac9b1b572fd3df066"
+    },
+    {
+      "path": "scripts/receive_H010_fixed30_actual_intermediate_i11_i13_material_comparisons_4f20805d.mjs",
+      "source_commit": "20190891a2f99b3788ca62e5493df1b1118140d6",
+      "bytes": 8101,
+      "sha256": "632b3e0f10c623f8f8bdabf5a4506d6bdeb34aed5e59c353aa3fc547ef034cca",
+      "git_blob": "874c92c156f399e926bb828fab5a7cffec00a04a"
+    },
+    {
+      "path": "parameters/H010_fixed30_actual_intermediate_i11_i13_material_comparisons_4f20805d.json",
+      "source_commit": "20190891a2f99b3788ca62e5493df1b1118140d6",
+      "bytes": 4619,
+      "sha256": "fd55e0f9d177f1678153a888614503be3cb581795a6b2bc463d6d9a854b50c47",
+      "git_blob": "6dedd0c6a07dd30c3aba890b9e66760d74b0953a"
+    },
+    {
+      "path": "results/source_receipts/H010_fixed30_actual_intermediate_i11_i13_material_comparisons_4f20805d.json",
+      "source_commit": "20190891a2f99b3788ca62e5493df1b1118140d6",
+      "bytes": 48721,
+      "sha256": "2eac7f429d81f11bac01873d98c981fe560c1f129884713e203b5d44abcbd13b",
+      "git_blob": "c0cdce1a89d007613ca13b303696597916ed5369"
+    },
+    {
+      "path": "scripts/receive_contact_H060_fixed_free_out80_chronological_and_local_source_responses_4f20805d.mjs",
+      "source_commit": "c0564e333bcaea0c79ce9bf553e50591ae69ad56",
+      "bytes": 5651,
+      "sha256": "9375b324f9f83bb1e8640b44f0bd23002292f9b40fba811543494f3af35e92e1",
+      "git_blob": "b2cf827d4687cb95c66ad5ebaafc81c3e7c92670"
+    },
+    {
+      "path": "parameters/contact_H060_fixed_free_out80_chronological_and_local_source_responses_4f20805d.json",
+      "source_commit": "c0564e333bcaea0c79ce9bf553e50591ae69ad56",
+      "bytes": 1299,
+      "sha256": "1cb14ffcf8f3e248ba9cfd3dc0f0e59671da3c24aa283945d1c1395cc8bbbf3b",
+      "git_blob": "74a047b73cc3c7b7b3495a0f58618683ab655e53"
+    },
+    {
+      "path": "results/source_receipts/contact_H060_fixed_free_out80_chronological_and_local_source_responses_4f20805d.json",
+      "source_commit": "c0564e333bcaea0c79ce9bf553e50591ae69ad56",
+      "bytes": 9968,
+      "sha256": "331ca2de7d224dfdde31bd11433841798e0eda8a24e9fcdebf4f028fe5029cb6",
+      "git_blob": "054f9230c65e3f15f5a26a2ac35a478853a1a92c"
+    },
+    {
+      "path": "REPORT.md",
+      "source_commit": "94961a2e7ff1516c5d10fd012f9c3853961f5c0e",
+      "bytes": 98409,
+      "sha256": "12c2b8f93d06d9e008927e027b4871bf84037f57db79f04e47ce9aeda77f8d16",
+      "git_blob": "d0832357dfc40dae66fd473934cf7c6a44544795"
+    },
+    {
+      "path": "notes/global_4f20805d/GAPS.md",
+      "source_commit": "94961a2e7ff1516c5d10fd012f9c3853961f5c0e",
+      "bytes": 67563,
+      "sha256": "9a0e6851256649dee9a3f7f3a4579eafe3506621effb6a1ffafcce2be3b38597",
+      "git_blob": "021c06c0bad2f72f03b028c769418902e7677c21"
+    },
+    {
+      "path": "notes/held_and_free_shell_measurement_tables_4f20805d.md",
+      "source_commit": "94961a2e7ff1516c5d10fd012f9c3853961f5c0e",
+      "bytes": 30730,
+      "sha256": "f04d29993dc18fc30efb1be28616cc7ee30ab9d323d86eb89fe371585c2aaaf7",
+      "git_blob": "99be2de78b24475d3128ffc8d11b00265b6fb578"
+    },
+    {
+      "path": "results/source_receipts/rules_refresh_round63_original_4f20805d.json",
+      "source_commit": "9eb13b2897bbcdde6a7011f8c17488fd9a5a3bf4",
+      "bytes": 1548,
+      "sha256": "1184297dc6aede8d1753199d4cac56d9a445c3aa81bbaf7eb293510c788d491b",
+      "git_blob": "7f80f68f66ede9a9eac2354f62988c702f46a3bc"
+    },
+    {
+      "path": "results/source_receipts/rules_refresh_round63_artifact_4f20805d.json",
+      "source_commit": "9eb13b2897bbcdde6a7011f8c17488fd9a5a3bf4",
+      "bytes": 2299,
+      "sha256": "9dad05ac3d7907798c9283b7f76e4e763abafe70e2180996b298d09bf3ae1843",
+      "git_blob": "e4e31c258f461d7c6638ff2846c1ab9a677291cc"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "source_commit": "ba08f7914e982610da06e9d51136712555a16cc1",
+      "bytes": 21399,
+      "sha256": "f1154b0d85bc4676301d656cfc43970ae71c6f40e37e7c0a524ac6df3b2a00ea",
+      "git_blob": "ee021b7c07326ed9d0c96b23ca010e8d399330f5"
+    },
+    {
+      "path": "RUN_LOG.md",
+      "source_commit": "ba08f7914e982610da06e9d51136712555a16cc1",
+      "bytes": 13471,
+      "sha256": "6bcc8deed0e688d2d28e9d54067ca47cb449216bbe300f5a1014958322edd54e",
+      "git_blob": "5b51aea98b56df54619622407ec8afce3d7777ad"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "read-H010-fixed60-six-selected-material-fields-and-source-progress",
+      "script": "read_H010_registered_fixed_windows_from_their_actual_step_budget_archive_4f20805d.py",
+      "args": [
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/read_H010_fixed60_selected_windows_from_their_actual_source_archive_4f20805d.json",
+        "--request-sha",
+        "b3042d51d8e8696832e91c45097eb20819b0faca265e600a6e0b584d2ab12654"
+      ]
+    }
+  ],
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 781,
+    "sha256": "d6960be2bf895195fb9060eebb31cc1a2b5ef9df44527935b61fed6397dddaa2"
+  },
+  "H010_30_actual": {
+    "intermediate_source": {
+      "primary_pass": 12,
+      "primary_total": 12,
+      "all_pass": 24,
+      "all_total": 24
+    },
+    "coarse_to_intermediate_G5": {
+      "primary_pass": 8,
+      "primary_total": 12,
+      "all_pass": 17,
+      "all_total": 24
+    },
+    "intermediate_to_fine_G5": {
+      "primary_pass": 12,
+      "primary_total": 12,
+      "all_pass": 23,
+      "all_total": 24
+    }
+  },
+  "H010_30_replay": {
+    "whole_files": 11,
+    "whole_bytes": 247155,
+    "exact_output_bytes": 48721,
+    "nearzero_S_mm_absolute_difference": 4.440892098500626e-15
+  },
+  "H060_80_same_control": {
+    "whole_files": 4,
+    "whole_bytes": 137036,
+    "exact_output_bytes": 9968,
+    "new_control_points": 0,
+    "new_equilibria": 0,
+    "new_source_integrations": 0,
+    "scope": "Actual 4131-coordinate G5x512 path field and actual 4203-coordinate G5x4096 local field; not a new single-axis convergence gate."
+  },
+  "rules": {
+    "round": 63,
+    "completed_utc": {
+      "Rogerhu12/math-research-public": "2026-12-06T09:46:27.258871+00:00",
+      "Rogerhu12/math-research": "2026-12-06T09:46:30.196855+00:00"
+    },
+    "root_readmes_match_previous": true,
+    "official_artifact": {
+      "id": 15981377958,
+      "name": "q151-extension-47601112973-12-rules-refresh",
+      "bytes": 3207,
+      "sha256": "1ceef45e95155beaaa66fb6cb16ace4f2ce469af2d43282a50d00c7e755aa1af",
+      "member": "rules.json"
+    }
+  },
+  "report_protection": {
+    "protected_prefix_bytes": 60820,
+    "protected_tail_bytes": 4754,
+    "protected_image_references": 20,
+    "report_bytes": 98409,
+    "same_original_material": true
+  },
+  "peer_review": {
+    "H010_60_archive_reader": "contact_refinement read the original physical plan, job, archive.main and output.short_files and verified the actual 0/2/3/4/5/24 selection; root fetched complete three source files by hash",
+    "material_receipt": "root independently replayed 11 whole original documents",
+    "grip_receipt": "root independently replayed four whole original documents"
+  },
+  "acceptance": {
+    "stationarity_gate": 0.00002,
+    "adjacent_relative_tolerance": 0.02,
+    "new_acceptance_gates": 0
+  }
+}

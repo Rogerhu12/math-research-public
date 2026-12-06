@@ -180,3 +180,48 @@ node "scripts/receive_$stem.mjs" "parameters/$stem.json" --csv > "$Q151_OUT/rece
 cmp "$Q151_OUT/receive-256/$stem.json" "results/source_receipts/$stem.json"
 cmp "$Q151_OUT/receive-256/$stem.csv" "results/$stem.csv"
 ```
+
+### 第257–261批：原场续算、完整握持首返和定点材料核对
+
+第257、258、259、260批提交依次为 `750e74b4e5dbf36703d163022539a9afca8475a7`、`d935c370b850c47eda7994f116cd0b26075f3b56`、`c19402d15808d61214b04e4561312ed516f8e82a`、`61f96f63686914464fbe6ba0177334e9c2bed934`。实际Actions运行依次为 [47629205235](https://github.com/Rogerhu12/math-research-public/actions/runs/47629205235)、[47630955029](https://github.com/Rogerhu12/math-research-public/actions/runs/47630955029)、[47632287468](https://github.com/Rogerhu12/math-research-public/actions/runs/47632287468)、[47634156030](https://github.com/Rogerhu12/math-research-public/actions/runs/47634156030)。运行存在只说明工作已提交；完成点、源块数、驻点与各项2%比较以各原件为准。
+
+第260批六项稳定参数如下。使用上面的单项Python启动命令，将 `job_path` 改成相应路径；`{task}`、`{cache}`、`{grid}`、`{out}`仍按同一规则展开。第三项从原8192积分的保存块继续，第四项只加两组三方向局部窗口；前两项只读取、汇总和绘制已有场，第五项只诊断原步，第六项才求实际中间位移空间。
+
+| 序号 | 作业 | 稳定参数 |
+|---|---|---|
+| 1 | read-H080-soft-free-actual-244-first-return-and-hand-loads | [parameters/read_H080_soft_free_measured_244_full_chronological_grip_path_4f20805d_job.json](parameters/read_H080_soft_free_measured_244_full_chronological_grip_path_4f20805d_job.json) |
+| 2 | plot-H080-soft-sync-first-measured-complete-held-cycle | [parameters/plot_H080_soft_sync_actual_complete_first_held_cycle_4f20805d_job.json](parameters/plot_H080_soft_sync_actual_complete_first_held_cycle_4f20805d_job.json) |
+| 3 | H060-fixed-free80-4197-face-and-signed-8192-source-tiles | [parameters/contact_H060_fixed_free80_4197_measured_face_and_existing_8192_tiles_4f20805d_job.json](parameters/contact_H060_fixed_free80_4197_measured_face_and_existing_8192_tiles_4f20805d_job.json) |
+| 4 | contact-H080-fixed-free50-K36-two-measured-membrane-windows | [parameters/contact_H080_fixed_free50_from_measured_K36_membrane_peak_and_opposite_pad_4f20805d_job.json](parameters/contact_H080_fixed_free50_from_measured_K36_membrane_peak_and_opposite_pad_4f20805d_job.json) |
+| 5 | read-H010-fixed45-four-measured-iteration80-forces-and-accepted-line-searches | [parameters/read_H010_fixed45_four_actual_iteration80_residuals_4f20805d_job.json](parameters/read_H010_fixed45_four_actual_iteration80_residuals_4f20805d_job.json) |
+| 6 | H010-fixed-zero-ten-actual-intermediate-material-responses | [parameters/H010_fixed0_ten_actual_intermediate_material_comparisons_4f20805d_job.json](parameters/H010_fixed0_ten_actual_intermediate_material_comparisons_4f20805d_job.json) |
+
+[第258批来源](results/source_receipts/public_batch_258_sources_4f20805d.json) · [第259批来源](results/source_receipts/public_batch_259_sources_4f20805d.json) · [第260批来源](results/source_receipts/public_batch_260_sources_4f20805d.json) · [第261批来源](results/source_receipts/public_batch_261_sources_4f20805d.json)
+
+0.1 mm的0°与45°正式读数按方位分别生成，避免一个JSON过大。以下命令只回放登记的已存原件，输出写到所设目录；运行前仍按“检出和恢复”恢复原小文件及Git对象。
+
+```sh
+mkdir -p "$Q151_OUT/receive-260"
+stem=H010_measured_fixed_zero_and_45_degree_controls_4f20805d
+node "scripts/receive_$stem.mjs" "parameters/$stem.json" > "$Q151_OUT/receive-260/$stem.json"
+cmp "$Q151_OUT/receive-260/$stem.json" "results/source_receipts/$stem.json"
+for degree in 0 45
+do
+  name=H010_fixed${degree}_actual_material_controls_4f20805d
+  node "scripts/receive_$stem.mjs" "parameters/$stem.json" --degree "$degree" > "$Q151_OUT/receive-260/$name.json"
+  cmp "$Q151_OUT/receive-260/$name.json" "results/source_receipts/$name.json"
+done
+node "scripts/receive_$stem.mjs" "parameters/$stem.json" --csv > "$Q151_OUT/receive-260/$stem.csv"
+cmp "$Q151_OUT/receive-260/$stem.csv" "results/$stem.csv"
+```
+
+30°两个谷邻控制的3009中间层与原3045层比较，原运行与文件签名另见其计划。这个接收器用第二个参数指定文件，不将输出送到标准输出：
+
+```sh
+mkdir -p "$Q151_OUT/receive-261"
+stem=H010_fixed30_actual_intermediate_i11_i13_material_comparisons_4f20805d
+node "scripts/receive_$stem.mjs" "parameters/$stem.json" "$Q151_OUT/receive-261/$stem.json"
+cmp "$Q151_OUT/receive-261/$stem.json" "results/source_receipts/$stem.json"
+```
+
+完整145点手持曲线与独立局部场分别引用自己的网格和控制。后者的面峰不能替换前者某个未计算控制的应变。接收器保留源积分、位移空间、角步及近零辅助量的原分项；不重算已通过量，也不把一项通过外推成整条曲线全部通过。
