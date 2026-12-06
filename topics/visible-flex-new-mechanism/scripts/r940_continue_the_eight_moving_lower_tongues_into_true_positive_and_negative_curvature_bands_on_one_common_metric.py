@@ -157,16 +157,29 @@ def directed(c):
     cutoff=Q(15,8)/Q(".0033")
     fgrad=f1x+f1y+dh*cutoff
     fhess=mxx+2*mxy+myy+2*cutoff*(f1x+f1y)+dh*6/Q(".0033")**2
-    # Use bounds for the old extended graph proved on the eight original bays.
-    totalheight=Q(".00004")+dh
-    totalgradient=Q(".0043")+fgrad
-    totalhessian=Q("1.4")+fhess
-    assert totalgradient<Q(".0046") and totalhessian<Q("1.78")<1/r
-    cut=ell-Q("1.019")-r*totalgradient
+    # The new wing reaches Y=.074. Its cylindrical baseline must be uncut
+    # throughout |Y|<=.075. The wider invisible fill ends by |Y|=.097.
+    g0=Q(".00004")
+    dx0=amax/ct
+    cx=Q(15,8)/Q(".15")
+    cy=Q(15,8)/Q(".022")
+    base_xx=k0/ct**3+2*cx*dx0+g0*6/Q(".15")**2
+    base_xy=(dx0+cx*g0)*cy
+    base_yy=g0*6/Q(".022")**2
+    bnorm=max(base_xx,base_yy)+base_xy
+    assert bnorm<Q("1.22")
+    totalheight=g0+dh
+    totalgradient=dx0+g0*(cx+cy)+fgrad
+    totalhessian=bnorm+fhess
+    assert totalgradient<Q(".0063") and totalhessian<Q("1.61")<1/r
+    support=Q("1.0197")
+    assert Q("1.015")**2+Q(".097")**2<support**2<Q("1.020")**2
+    assert Q("1.0175")**2+Q(".057")**2<support**2
+    cut=ell-support-r*totalgradient
     core=totalheight+r*totalgradient**2/2
-    assert cut>Q(".019") and cut**2>2*rs*core+core**2
+    assert cut>Q(".018") and cut**2>2*rs*core+core**2
     assert cut**2>2*r*totalheight+r**2*totalgradient**2
-    assert (ell-Q("1.019"))**2>totalheight**2+2*r*totalheight
+    assert (ell-support)**2>totalheight**2+2*r*totalheight
     # All actual lower normals are much closer to the upward normal than the
     # auxiliary cutoff graph. Their in-plane shift is absorbed by the old flat lid.
     eta=Q(".000041")+r*(theta+sl)**2/2
