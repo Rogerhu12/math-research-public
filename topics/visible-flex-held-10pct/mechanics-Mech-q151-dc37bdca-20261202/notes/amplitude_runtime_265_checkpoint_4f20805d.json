@@ -1,0 +1,78 @@
+{
+  "prior": {
+    "ref": "c6c153085502c61cb4d4c6eb38879cbd034d2ff4",
+    "path": "notes/amplitude_runtime_261_checkpoint_4f20805d.json"
+  },
+  "time": "2026-12-06 10:35:55 UTC",
+  "main_264": "706ec2d8d022daa48318eee110c58008cb04d1f0",
+  "H060_fixed30_at_3009": {
+    "formal": "c87df5ab3e7b4e891774e5e9b01fd200ae4ffe68",
+    "complete": [
+      0,
+      13
+    ],
+    "i11_G5_remaining20": "8587118fc943023598d87c1b459496f03cf6c575",
+    "full_i0_3045_middle_peak": "d71e62b1565e60d67ec858db33a742feea6d71ae"
+  },
+  "H020_fixed30_3045_full_i0": "ad69815f2ace1e4fa89f53621cec5e86ee1aa042",
+  "H010_fixed60_6_saved_no_new_qualified": "fae9afbd4071f1b490e801617f7f947cd289281a",
+  "H010_corrector_stops": {
+    "original_45_missing_physical_row_comparison_fixed": "57cd53918315d82b79f53687597f9f5443a942a6",
+    "both_45_and_60_eight_saved_G3_fields": "f82f5f2f3cb96497e5b48480b45237a50b223508"
+  },
+  "M11_actual_two_archives": [
+    "e7c0f84efd4c1b4ca2b85b774b155af5ab92b614",
+    "checkpoint/mech-q151-4f20805d-actual-60-fold-30-saddle-recovery-265",
+    [
+      [
+        "scripts/read_K81_and_affine60_actual_M11_fold_source_sections_4f20805d.py",
+        11208,
+        "cc3ceb284869c64cc079851b51e67639f2abee54f4d200a3668514f5655d551a"
+      ],
+      [
+        "scripts/read_measured_a60_M11_fold_and_a30_K81_M11_saddle_with_its_well_4f20805d.py",
+        8806,
+        "978bbeed3fcd2d971e68e26126354497629539f2f625dbfe291f8d40b8d59902"
+      ],
+      [
+        "parameters/read_measured_a60_M11_fold_and_a30_K81_M11_saddle_with_its_well_4f20805d.json",
+        2573,
+        "382a2740079ade2dffd4343d183944354f85fa8eba4f4e9603ccc91a0013b2f0"
+      ],
+      [
+        "parameters/read_measured_a60_M11_fold_and_a30_K81_M11_saddle_with_its_well_4f20805d_job.json",
+        457,
+        "b9d7a9b1632210e2a7ce89e0a3317c64534565c1dd7c5c4533614a56e775ea14"
+      ]
+    ]
+  ],
+  "official": [
+    [
+      {
+        "id": 15982503476,
+        "name": "q151-extension-47619107750-1-a60-M11-coupled-fold-from-its-two-measured-M9-fields",
+        "bytes": 1762318219,
+        "sha256": "40df88eaec280239b5958f1eed8496c67c1236b1e317f50c9834a20bcb3c9939",
+        "commit": "e6c5022cff4f51d9b2103a9f0f436c67f5d9fb71"
+      }
+    ],
+    [
+      {
+        "id": 15982452829,
+        "name": "q151-extension-47615121425-1-a30-K81-M11-saddle-from-actual-negative-middle-and-saved-source",
+        "bytes": 3645725583,
+        "sha256": "b595e6a63585d19aeaad425f8edf06e121be9a86009dee4451a327eda5e233e1",
+        "commit": "36f9c3625126a901552da587bc98bfba64c6f2a0"
+      }
+    ]
+  ],
+  "pending": {
+    "a30_coupled_hc": "#250 job145987106789 pending actual archive",
+    "affine60_saddle": "#259 job146027390557",
+    "M13_second_h": "#248 wait both rerelaxed branches before Q4",
+    "M15": "#253 from actual additional source work only true roots for barrier",
+    "H1_low30_4035": "#258 corrected source rows, needs measured results",
+    "a45_M11_thin_upper": "#263 three-section receipt owned by pair_finish",
+    "next_action": "root alone polls. Read finished jobs only, or dispatch confirmed remaining original source blocks. Existing exact subsets and physical limits stay in each published receipt."
+  }
+}
