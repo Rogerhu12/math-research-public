@@ -55,10 +55,42 @@ Thus a lower bound for each squared opposite-center distance minus \(4r^2\), div
 \]
 The program retains the shared phase of the two terms when this triangle estimate is inconclusive. Its radial/angle domain includes the entire original and shifted bays, since it only assumes \(q\le p\le1.4\) for the added point and, for two added points, \(c\ge.97\). Both old-to-new and new-to-new parameter regions have exact certified volume fraction one. Scaled opposite-center surpluses exceed \(.0000444842\) and \(.59588467\), respectively. At coincident material labels the two opposite centers have exactly distance \(2r\).
 
-For the bare short-chord test the verifier proves either \(b\ge2r\) or \(b^4\ge4r^2 S^2\). In the latter case \(2r\arcsin(b/(2r))\ge b+b^3/(24r^2)\ge\sqrt{b^2+S^2/3}\) whenever the short-chord rule applies. This compares *any* two phases at the same pair of hard labels. Tangent-extended tests, a full compatible free bridge, and a verified closed-sphere movie are additional questions.
+For the bare short-chord test the verifier proves either \(b\ge2r\) or \(b^4\ge4r^2 S^2\). In the latter case \(2r\arcsin(b/(2r))\ge b+b^3/(24r^2)\ge\sqrt{b^2+S^2/3}\) whenever the short-chord rule applies. This compares *any* two phases at the same pair of hard labels. The tangent-extended tests are established below. A full compatible free bridge and a verified closed-sphere movie remain open.
 
 ## Receipts
 
 * The first bay and all upper pairs used source `42ca3034764a6c7c0092f28ff73ac1625d97424a`, run 47637323334, job 146043417972, artifact 15982407116, 15798 bytes, SHA256 `a7f1ffb82b46c0257871bd95a222d5c87646d730515fc42bc6db4dca23eb546c`. The two covers tested 2953 and 3 boxes, with 1477 and 2 passing leaves, zero unresolved.
 * The initial \(r_0=.42\) obstruction was saved in job 146046495952 of run 47638289917 before a nonfinite Euclidean-box upper stopped the new-sector calculation. The preserved artifact is 15983005457, SHA256 `a0de9a17c5424f851baf515bc0ba35aa1a5b3b6fc7284d5f6c880c417e619793`.
 * A one-sided absolute-coordinate bound supplies the shifted-wing certificate in run 47638505421, job 146047202001, source `402865b158c6f534eb48d416676bbee5ca810ce4`, artifact 15982718926, 497 bytes, SHA256 `daadf2f4236b1d94436a2ee364d17799b2228447439baaeac883f8d80978d184`. These are the actual shifted-sector data with the original hard disk and the same thin lid.
+
+## Endpoint tangent extensions at all phases
+
+Use the test from [the round-domain proof](R940-two-ended-tangent-extensions-and-short-chords-cannot-exclude-the-thin-eccentric-lid-and-its-complete-moving-Enneper-disk.md). In the strong phase put \(D=F_t(w)-F_t(z)\), choose any steps \(v_i\) in the two true tangent planes, let \(\ell_i=|v_i|\), and form \(U=|D+v_1-v_0|+(\ell_0^2+\ell_1^2)/(2r)\). When \(U<2r\), the proposed distance upper bound is \(L=\ell_0+\ell_1+2r\arcsin(U/(2r))\). For any unit vector \(b\) and \(0<\eta\le1\),
+\[
+ \eta L\ \ge\ b\cdot D-\frac r2\sum_i (|\Pi_i b|-\eta)_+^2
+       -2r\{\sqrt{1-\eta^2}-\eta\arccos\eta\}.
+\]
+Indeed the supporting line of \(\eta\,2r\arcsin(U/(2r))\) of slope one has the displayed constant term. Project the chord onto \(b\) and minimize \(|v|^2/(2r)+\eta|v|-|\Pi b|\,|v|\) on each plane. At \(\eta=0\), strict positivity on the right rules out \(U<2r\) directly.
+
+The straight parameter segment in the extended analytic surface has length \(L_{\rm mat}=\sqrt S(1+M+S/12)\). Its true minimizing intrinsic geodesic is no longer. It exists on the complete conformal plane. In radial arclength coordinates \(d\sigma^2+f(\sigma)^2du^2\), \(f=p(1+p^2)\) is strictly increasing. Hence a minimizing geodesic between these two points has no interior radial maximum above their radii. If it passes through the pole the same conclusion holds separately on both sides. The full analytic realization of this route has \(|\kappa_i|\le2<1/r\) in every phase and has the correct tangent planes at its endpoints. It consequently realizes every endpoint-projection and turning-cost comparison using curvature along a geodesic. This is an auxiliary comparison in the larger analytic disk. It does not prescribe where a prospective closed completion sends intermediate material points of the extended path. When every proposed \(L\) is at least \(L_{\rm mat}\), no such endpoint lower bound at another phase can exceed \(L\). A common-metric relative tolerance further enlarges the transferable upper bound.
+
+For the interval proof take \(b=D/|D|\). Write \(\theta=2t+2\arg(w-z)\) and \(y=|\cos\theta|\). The true two endpoint normal projections divided by \(S\) are the real parts of
+\[
+ e^{i\theta}\{1+2\bar z(w-z)/(3A)\},\qquad
+ e^{i\theta}\{-1+2\bar w(w-z)/(3B)\}.
+\]
+If a coefficient is \(U_i+iV_i\), the absolute value of its real part after rotation is at least \((|U_i|y-|V_i|\sqrt{1-y^2})_+\). The denominator \(|D|^2/S=C+S/6-Sy^2/3\) uses the same \(y\). Twelve intervals covering \([0,1]\) bound the two actual tangent projections. For each box the verifier selects a rational \(\eta\in\{0,1/32,\ldots,1\}\) giving the required strict inequality. Simpler certificates can discard a box first.
+
+In particular \(|D|>3r\) precludes \(U<2r\). For \(d=|D|\le3r\) put \(\ell=\ell_0+\ell_1\). Then \(U\ge(d-\ell)_++\ell^2/(4r)\). If \(\ell\le d\), the cubic term of \(\arcsin\) and \((d-\ell)^3\ge d^3-3d^2\ell\) imply
+\[
+ L\ge d+\frac{d^3}{24r^2}\left(1-\frac{3d}{8r}\right).
+\]
+The same bound follows for \(\ell\ge d\) from \(L\ge d+d^2/(4r)\). This scalar function is increasing for \(0\le d\le3r\). The identity
+\[
+ L_{\rm mat}^2-b_{\min}^2=S^2/3+S\,p^2q'^2(1-c^2)/3\ \le\ S^2(1+M)/3
+\]
+follows since \(p^2q'^2(1-c^2)\le MS\), where \(b_{\min}^2=S(C-S/6)\). Therefore \((b_{\min}^2/S)^2(1-3b_{\min}/(8r))>4r^2(1+M)\) suffices when \(b_{\min}<3r\). Near coincidence, \(\sqrt S\le1/8\) and \(p\ge.865766\) give \(\sqrt M>.80\), \(b_{\min}^2/S>2.27\), \(b_{\min}\le(1+1.4^2)/8=.37\), and \(M\le1.96\). These constants give the scalar inequality strictly, uniformly as \(S\downarrow0\). At exactly \(S=0\) the two labels coincide.
+
+The lower-to-upper test uses the vertical projection estimate from the round-domain proof and the new height bound. It gives \(U\ge1.37985017654-r/2>2r\). Two unchanged lower labels compare in their unchanged hard geometry by the earlier argument.
+
+Run 47638793952 (job 146048143378, source `1c6718f4da6773989c571566e449473270754ac5`) saved 22495 passing old-to-new leaves and ten remaining boxes, along with the entire new-to-new cover (1197 tested, 599 passing leaves, zero remaining, exact volume one). Artifact 15983650035 is 115576 bytes, SHA256 `0af2eeca1e4250b5d5b25169bd3bf9ffe1d5893e09f75b1af57a66c0b88414cd`. The continuation 47639129240 (job 146049201825, source `530494b7e6263dcadd84852f6c06eb5178e5137c`) treated only the ten remaining old-to-new boxes. Its 81542 tested boxes and 40776 additional passing leaves cover the exact remaining fraction \(105363/262144\), with zero undecided. The previous \(156781/262144\) fraction remains untouched. Artifact 15982993055 is 182450 bytes, SHA256 `63813aadc257758414c5a66eb8d7444e05d103c31ccb093b7c888a23ef30d13f`. These results concern all endpoint tangent-extension tests of the stated form.
