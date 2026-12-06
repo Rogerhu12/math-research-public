@@ -1,0 +1,18 @@
+{
+  "name": "a90-M15-added-work-at-both-actual-M13-endpoints-h00218",
+  "script": "fold_a90_M15_added_work_on_measured_M13_endpoints_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a90_M15_added_work_on_measured_M13_endpoints_4f20805d.json",
+    "--request-sha",
+    "5ad7c935d9a8affbe65c7204cc47275d1db83232734e2818e40ce3faa0a7f488",
+    "--minutes",
+    "265"
+  ]
+}
