@@ -9,18 +9,18 @@ import r940_recover_the_incident_surface_jet_of_a_verified_parameter_independent
 
 def source_report(j,M,src,out):
     t=M.ts[j];node=M.parent;nodes=[]
-    while len(nodes)<16:
+    while len(nodes)<20:
         nodes.append(node);node=node.parent
     with np.load(src/f'earliest-measured-physical-ancestors-of-global-area-curvature-peaks-{j}.npz') as f:
-        W={i:f[f'prefix_{i}_W'] for i in range(16) if f'prefix_{i}_W' in f}
+        W={i:f[f'prefix_{i}_W'] for i in range(20) if f'prefix_{i}_W' in f}
         N={i:f[f'prefix_{i}_N'] for i in W}
         uv=f['UV'];target=f['world'];target_K=f['final_K']
     end=-1
-    for i in range(16):
+    for i in range(20):
         if i not in W:break
         end=i
     if end<3:raise ArithmeticError('No consecutive registered Cartesian two-jets through the active graph levels')
-    # The source definitions of stages 0,...,14 are physical deformations.
+    # The source definitions of stages 0,...,18 are physical deformations.
     # The evaluation also checks that all three material input planes give
     # identical spatial first jets, and checks both physical Hessian diagonals.
     stream=rays.CurvatureHistory(W[end],N[end])
