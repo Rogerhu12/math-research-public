@@ -62,6 +62,8 @@ $
 
 [R456](results/R456-a-gripped-macroscopic-negative-shoulder-with-positive-angular-curvature.md) 现把所选七模真实强口接到有限负肩w≈1.67：完整真特征、全frame和物理两轴积分给整盘Hausdorff位移>.3026；整负肩Q>.164、shape<4.01、U_z>.781、Nz>.395，原正盘H<5.553，实际平内握与同一旋转metric共存。强M无需Mθ即可进入半线性传播。此新盘已有自己的完整像见证，不能与旧R441点球不加检验地混用。接下来的完整桥可自由选早截、放开全部偶四重h以及终端扭腰的全合法函数，不锁原七个参数或w=2.4。整体筛查显示单个正转段的首模相位不近；正/平/负复合在同一真实候选上继续，所有新增片仍须避开完整像见证并支付全闭几何。
 
+[R459](results/R459-a-full-circle-curvature-budget-for-an-ordinary-reflecting-waist.md) 增加一个完整角场约束：$I=\langle Q\rangle^2+u^2$ 满足 $I'=2u(A+kB)$，$A=\langle Q\rangle\langle P^2/Q\rangle\ge0$、$B=\langle Q\rangle\langle1/Q\rangle-1\ge0$。若保持 $k,u\ge0,Q>0$ 至普通闭嵌镜像腰，必须每圈 $I\le1$，且剩余积分恰为 $1-I$。R448实际 $\mu=.1$ 扭腰的末值严格在 $(1.075554,1.075557)$。入口新数值仍未区间化，但求解必须保整个period，不能只优化Gauss或低矩。当前完整 $W,v$ 残差的[精确多项式与全模求积规则](notes/2026-12-06-e68bc6c3-polynomial-radial-potential-residual.md)已保存；非零残差、全桥遮掉旧开盘支撑差及完整几何仍是实际义务。
+
 ### 该路线最后必须完成的项
 
 1. 求得上述同一实际边界的完整外桥或真实补帽；给无遗漏的非线性存在证明。只配有限矩或有限节点不算。

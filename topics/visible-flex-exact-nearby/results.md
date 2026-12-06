@@ -236,3 +236,5 @@
 - [R456. 保持正圆曲率的宏观真握负肩](results/R456-a-gripped-macroscopic-negative-shoulder-with-positive-angular-curvature.md)：R454全38项真口经完整半线性特征核至w≈1.67，Q>.164、shape<4.01、U_z>.781/Nz>.395；真物理轴积分和完整斜支持给整握盘位移>.3026，仍须实际闭桥和全闭几何。
 
 - [R457. 正第四矩条带内的真实首矩零](results/R457-a-genuine-first-moment-zero-on-a-strip-of-strictly-positive-fourth-moment-defect.md)：同完整Q*下d1(0,0)>8.6426e−6、d1(0,1/16)<−1.6439e−6，得到同一实际首矩零且d2>3.9461e−6；所有低条首矩零均保后者。高条、共同两矩零与全C仍待。
+
+- [R459. 普通镜像腰的完整角曲率预算](results/R459-a-full-circle-curvature-budget-for-an-ordinary-reflecting-waist.md)：真全角$I=\langle Q\rangle^2+u^2$在$k,u\ge0,Q>0$带单调，普通闭嵌腰末值1；给精确积分预算。R448真实扭腰末值严格在(1.075554,1.075557)，可按不同目标筛全桥，浮点入口另列不冒称排除。
