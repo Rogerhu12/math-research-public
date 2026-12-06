@@ -1,0 +1,99 @@
+{
+  "checkpoint_utc": "2026-12-06T04:59:00Z",
+  "predecessor_commit": "7d1281274baab6fadcb53aa102fbb11da3f8545e",
+  "predecessor": "notes/contact_refinement_sources_20261206_0400_4f20805d.json",
+  "main_controlled_by_parent": true,
+  "model": "Q151 source-backed held waist and driven poles, 16 combinations",
+  "last_published_measured_controls": 224,
+  "publication_pending_measured": [
+    {
+      "owner": "H020 soft/sync",
+      "index": 12,
+      "angle_deg": 60,
+      "case_count": 13,
+      "measured": "c95567693ef2100b4cea62547e96a32c72409844",
+      "result_sha256": "864303a9fa3e111972205ff92e8f5eca624462424ae5d93845097cbf797adcfc",
+      "continuation": "a92dd7c062d2ae4588b637bfe00fa761ff28dbf7",
+      "original_partial_comparison": "65: source predecessor actual / divergent second native candidate incomplete; no chosen node",
+      "publication": "c1ad9afc788534423047fd5726d176d759640359"
+    }
+  ],
+  "outstanding_candidates": {
+    "H060_soft_sync_229": {
+      "parameters": "8773fcb19008f643193d587b30d5eeef89128c09",
+      "final_entry": "1a7b1092d44319a6b010a0c4d045b3cef51f9a44",
+      "archive_id": 15970672580,
+      "sha256": "58247df85e89c4290fab495bc90da221b8e9aba5c4fa2962ffce202bcde18c99",
+      "previous_nodes": 16
+    },
+    "H080_fixed_free_229": {
+      "parameters": "8773fcb19008f643193d587b30d5eeef89128c09",
+      "final_entry": "1a7b1092d44319a6b010a0c4d045b3cef51f9a44",
+      "archive_id": 15970797193,
+      "sha256": "3a9a9cb6517cca1f829f890b34ca9645135dfed80384909fba7e327d3fe9db2c",
+      "previous_nodes": 12
+    },
+    "H080_soft_free_230": {
+      "entry_parameters": "b7183e9e58cb184e6967c08d632fe043d49d92a0",
+      "archive_id": 15970363980,
+      "sha256": "d71a2112b16ee9ad44351f55513f8e4c275319f9a07e8787dd6d531bcfb5312c",
+      "previous_nodes": 21
+    },
+    "H020_soft_sync_230": {
+      "parameters": "a92dd7c062d2ae4588b637bfe00fa761ff28dbf7",
+      "archive_id": 15970722981,
+      "sha256": "3d598c35ed2e8b2872c6249b04c6b10ed9a63062280721ce212b60d3f034d974",
+      "accepted": 13
+    }
+  },
+  "independent_H040_270": {
+    "commit": "6b48b9e560b971c67563aef4ff0c1201ccf41872",
+    "publication": "57c18cf1c21e1eb3350099334229d75accaef845",
+    "endpoint": "7e44e42fad81cb8fcafe3a670ea27930600c07a3df3896dfc4137e0738896ae9",
+    "result": "results/contact_H040_soft_free_out270_2435_measured_source8192_and_face_peaks_4f20805d.json",
+    "archive_id": 15971165173,
+    "proven": [
+      "G5/4096",
+      "G3/4096",
+      "G5/8192",
+      "faces 48x512 and individual grid refinements"
+    ],
+    "unfinished": "material tangent for deformation spectrum; no saved matrix in archive"
+  },
+  "half_turn_tests": {
+    "run": 47606232291,
+    "job": 145949295427,
+    "artifact_id": 15970258813,
+    "archive_sha256": "ebf53e729603b0b2435050abebb497318e5728dd70a6513c021958b4c7c8a69d",
+    "reader": "d6604e2f68b64923c3307ccda5c70bbfd7950b72",
+    "status": "solver and archive succeeded; Git publication failure; awaiting archive-only reader"
+  },
+  "other_pure_readers": {
+    "M11_30": "7a3a26c488e572f4902b6af6fe05498e137386a1",
+    "M9_60": "29af91e4c211a8f18c595fe232ec79f8f8c6b6fa"
+  },
+  "independent_H060_80": {
+    "run": 47606232291,
+    "job": 145949295376,
+    "started_step7": "2026-12-06T04:44:51Z"
+  },
+  "next_expected_check_utc": {
+    "H040_fixed_free_H080_soft_sync_232": "2026-12-06T05:44:00Z",
+    "H020_free_233": "2026-12-06T05:56:00Z",
+    "two_223_histories_and_two_releases": "2026-12-06T06:12:00Z"
+  },
+  "recent_235_236_237_238": {
+    "run235": 47595560239,
+    "H040_soft_free": 145911634597,
+    "H020_fixed_sync": 145911634629,
+    "H060_fixed_sync": 145911634632,
+    "H040_fixed_sync": 145911634653,
+    "run237": 47599189664,
+    "H080_soft_sync_refined": 145923554471,
+    "H080_soft_free_8192": 145923554525,
+    "run238": 47600992866,
+    "H020_soft_free_295_original_4096": 145931187411,
+    "H060_fixed_free_4131": 145931187413
+  },
+  "physics_scope": "Decide each engineering observable separately at adjacent levels. Original full coarse cycles, isolated higher-space fields, matched first-visit histories, and field-level symmetry comparisons retain their distinct statistical meaning. A half-turn map alone does not prove branch continuity."
+}
