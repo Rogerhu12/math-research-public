@@ -1,0 +1,48 @@
+# Every exact bending of the retained asymmetric upper cap preserves its local convexity everywhere
+
+Let $D$ be the initial upper material disk above $y=1.34$ in the [one-sided strong cut](R940-a-one-sided-cut-breaks-the-intrinsic-stadium-cap-half-turn-without-sacrificing-the-whole-normal-tube.md). Suppose $Y_t:D\to\mathbb R^3$ is a family of $C^2$ isometric immersions of this fixed metric, continuous in the $C^2$ topology, beginning at the actual upper cap. Choose its normal continuously from the initial outward normal and use $B_t=N_t\cdot d^2Y_t$ on tangent vectors. Then
+$$
+                     B_t\preceq0\quad\text{on all of }D,\quad\text{for every }t.
+$$
+This includes its open cylindrical regions and its flat face. The assertion is pointwise local convexity. A global supporting plane relative to every distant point, injectivity, the required normal radius and a matching return still need separate arguments.
+
+## A wrong-sign ruling on a compact disk
+
+The following sufficient criterion applies to an oriented compact Riemannian disk with nonnegative Gaussian curvature. Assume an initial locally convex immersion and continuous exact $C^2$ isometric bending. If no positive-length interior intrinsic geodesic in the open flat locus can run from the material boundary back to the material boundary, the chosen sign of the second fundamental form is preserved throughout the disk.
+
+At every fixed material point where $K>0$, the determinant of the shape operator stays positive. Continuity in time preserves the initially negative signs of both eigenvalues. At any fixed time, the set $O$ of interior points with a strictly positive eigenvalue is therefore open and contained in the interior of $\{K=0\}$. There the shape has rank one. We give the continuation argument at $C^2$ regularity.
+
+Take parallel material coordinates $(u,v)$ in a flat neighborhood. Such coordinates are also available for the metric of a $C^2$ reference immersion: the continuous Levi–Civita connection one-form of a $C^1$ orthonormal frame has distributional derivative equal, up to orientation, to $K$ times area. On a flat chart it has a $C^1$ primitive. Rotating the frame by this primitive, with the sign cancelling the connection, gives a parallel $C^1$ frame. Its closed dual one-forms integrate to $C^2$ flat coordinates. The distributional curvature identity here follows by commuting derivatives of the $C^1$ tangent frame, or from the Gauss equation for the frame and normal of the fixed reference.
+
+Use $L=B_{vv}\ne0$, $M=B_{uv}$ and $P=B_{uu}=M^2/L$ on a smaller rank-one neighborhood. Since the metric is constant, $Y_{ij}=B_{ij}N$. The Codazzi equations $L_u=M_v$ and $M_u=P_v$ hold in distributions: the third derivatives of $Y$ commute and the derivatives of its $C^1$ normal are tangent. Thus there are $C^1$ functions $\pi,\mu$ with
+$$
+ d\pi=M\,du+L\,dv,\qquad d\mu=P\,du+M\,dv=(M/L)d\pi .
+$$
+In the $C^1$ chart $(u,\pi)$ we have $\mu=f(\pi)$. Hence $q=-M/L=-f'(\pi)$ depends only on $\pi$. The inverse satisfies $v_u=q(\pi)$ at fixed $\pi$, giving
+$$
+ v(u,\pi)=v(u_0,\pi)+(u-u_0)q(\pi).
+$$
+The difference of two distinct $C^1$ slices in $u$ shows that $q$ is $C^1$ in $\pi$, without differentiating $B$ classically. Differentiation now gives
+$$
+             1/L=v_{\pi}(u_0,\pi)+(u-u_0)q'(\pi).
+$$
+Each fixed-$\pi$ line is straight in material coordinates and is tangent to the null line of $B$. Its spatial image is a unit-speed straight line after material arclength parametrization.
+
+Continue the ruling in both directions in $O$. In parallel coordinates chosen with $u$ along the ruling and $v$ transverse, the reciprocal $1/B(\partial_v,\partial_v)$ remains affine in material arclength on overlapping charts with the same parallel frame. It cannot diverge at finite arclength. Its vanishing would instead make the continuous second form unbounded. A ruling approaching an interior point in finite length therefore still has strictly positive transverse curvature at the limit and extends there. It cannot have infinite length in either direction, since its unit-speed spatial image is straight in the compact image of the disk. Both ends consequently reach the material boundary. This gives precisely the boundary-to-boundary flat geodesic excluded by the criterion. Continuity supplies the assertion on the boundary itself. This proof uses neither a third derivative of $Y_t$ nor an assumption about the geometry of a planar umbilic set.
+
+## The open flat component at the actual rim
+
+At material station $s$ let $(x(s),z(s))$ be the true footprint on the inner planar core, and let $\Gamma(s)$ be its outer stadium offset. The complete component of the open flat locus touching the rim has the exact product coordinates
+$$
+ (\Gamma(s),y),\qquad
+ 1.34<y< Y_*(s),\qquad
+ Y_*(s)=\min\left\{\sqrt{B^2(1-\epsilon)-x(s)^2},\
+             3.77(1-.002)-.4x(s)-.2z(s)\right\}.
+$$
+Here the notation $(\Gamma(s),y)$ puts the two planar components in the world $xz$ plane. The metric on this sheet is $ds^2+dy^2$. Its height bound is continuous, uniformly greater than $1.34$, and finite. The size estimates $|x|<3.411$, $|z|<.343$, $B=3.72$ from the original cap suffice. On this whole sheet both smooth maximum tests select the squared planar gauge alone. The outer parallel leaves its height unchanged.
+
+Every point of its upper boundary is a limit of points with $K>0$. Write $a$ for the squared planar gauge, $b=(x^2+y^2)/B^2$ and $\ell=(.4x+y+.2z)/3.77$. The horizontal Hessian of $a$ on its unit level is positive definite; the inner planar core has strictly positive curvature and the squared gauge is positively homogeneous of degree two. At the first $a,b$ transition both positive Hessian weights occur and the Hessian of $b$ is positive on the vertical kernel of the Hessian of $a$. Their sum is positive definite. At a first transition from $a$ to $\ell$, the positive quadratic term in $d(a-\ell)$ from smoothing is nonzero on the same vertical kernel. If the two thresholds coincide, moving slightly beyond puts the first smoothing into its positive-definite zone and the second retains a positive weight on that term. In each case these statements are evaluated on the actual core level: its horizontal normal derivative is nonzero at first contact, and the level point can be continued with a horizontal correction $o(y-Y_*(s))$ as $y$ increases. The thresholds are crossed to first order since $2y/B^2>0$ and $\ell_y=1/3.77>0$. The initial radius-$.996$ outer parallel preserves the strict curvature sign. Consequently no path in the interior of the flat locus can cross this upper frontier. An entire open product collar connects every material boundary point to this one component.
+
+Any proposed interior flat geodesic with both ends on the rim must stay in that component. Lift its $s$ coordinate to the real line. The $y$ coordinate along a product-metric geodesic is affine in arclength. Both end values would equal $1.34$ while interior values are strictly greater, which is impossible. The criterion now proves the claimed sign on all the upper cap, including its other flat components separated from the rim.
+
+The sign is a necessary condition on a continuous exact fixed-metric bending from the specified initial geometry. Single-tolerance data with no control of convergence of the shape operator do not inherit a pointwise second-fundamental-form sign solely from a small Gram error. For a smooth physical trial the largest eigenvalue of $B_t$ in its orthonormal material frame gives a direct test against the exact target. It tests a different quantity from global convex-hull support error and from a directional ball inequality on isolated sampled vertices.
