@@ -1,0 +1,101 @@
+{
+  "schema": "H040_H080_four_measured_fixed_amplitude_fields_and_their_spatial_comparisons_4f20805d",
+  "reader_archive": {
+    "run_id": 47653014133,
+    "job_id": 146093115108,
+    "source_commit": "537e4f98df5ed37526d00bce1a2a1ba19112581b",
+    "archive_id": 15988919786,
+    "archive_bytes": 75733,
+    "archive_sha256": "6d232ffbe7aecb3a8e56bfc0810a8b0206059ba97326863e4213eae7bb4d5123"
+  },
+  "accepted": {
+    "H040": [
+      3000,
+      3003
+    ],
+    "H080": [
+      3000,
+      4500
+    ]
+  },
+  "sources": {
+    "run": {
+      "path": "results/runs/47653014133/extension-1-read-H040-H080-original-selected-positive-fields-and-current-source-cursors/run.json",
+      "ref": "a77d135d9d2eeffcb643cbe7f9c2cf3d22df5704",
+      "bytes": 3610,
+      "sha256": "03de527f45b9c7cd482a0bbf09a412e718bdb6a390096d0c146e193c91d409fd"
+    },
+    "H040": {
+      "path": "results/runs/47653014133/extension-1-read-H040-H080-original-selected-positive-fields-and-current-source-cursors/output/H040/actual_selected_positive_sources_and_saved_fields.json",
+      "ref": "a77d135d9d2eeffcb643cbe7f9c2cf3d22df5704",
+      "bytes": 67817,
+      "sha256": "a19b85a8070fa4e53fe608e65344ed257c836aac689a9b86531f9a97cea72f24"
+    },
+    "H080": {
+      "path": "results/runs/47653014133/extension-1-read-H040-H080-original-selected-positive-fields-and-current-source-cursors/output/H080/actual_selected_positive_sources_and_saved_fields.json",
+      "ref": "a77d135d9d2eeffcb643cbe7f9c2cf3d22df5704",
+      "bytes": 64791,
+      "sha256": "1efd341c550cc4f776ea32c1f9c3b541a63b0815cd904e8b8111b4dac976d125"
+    },
+    "H040_3000": {
+      "path": "results/runs/47653014133/extension-1-read-H040-H080-original-selected-positive-fields-and-current-source-cursors/output/H040/a30_i00_material_midpoint_responses.json",
+      "ref": "a77d135d9d2eeffcb643cbe7f9c2cf3d22df5704",
+      "bytes": 21990,
+      "sha256": "e06d12cec039440cc763875fe43298f80a56aa19ca1a861ef73ac437d97cfbcf"
+    },
+    "H040_3000_source": {
+      "bytes": 10526,
+      "path": "results/runs/47136847566/extension-1-H150-L2-actual-fixed-full-a30-45-60-90/output/points/H150_h040-a30-i00/point_result.json",
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "sha256": "3854648cc5e022897f8ec8de37b8e9aa406793a533bf0dd0a3307e6a3f87e21c"
+    },
+    "H040_3003": {
+      "path": "results/runs/47653014133/extension-1-read-H040-H080-original-selected-positive-fields-and-current-source-cursors/output/H040/a30_i03_material_midpoint_responses.json",
+      "ref": "a77d135d9d2eeffcb643cbe7f9c2cf3d22df5704",
+      "bytes": 21494,
+      "sha256": "849e8e9e35b6ff35e84048cf4f19c2a4f3435102fa63eb418085aa83205ca3ed"
+    },
+    "H040_3003_source": {
+      "bytes": 7831,
+      "path": "results/runs/47191054342/extension-1-H150-h040_h080-actual-L2-positive-i3-to8/output/points/H150_h040-a30-i03/point_result.json",
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "sha256": "c7574b5403225ac385ca5a6695dd18877f25bb1cec2b4dd2286c069be425ddd3"
+    },
+    "H040_members": {
+      "path": "results/runs/47653014133/extension-1-read-H040-H080-original-selected-positive-fields-and-current-source-cursors/output/H040/original_signed_archive_members.json",
+      "ref": "a77d135d9d2eeffcb643cbe7f9c2cf3d22df5704",
+      "bytes": 23682,
+      "sha256": "d93407a22f9cd99c1328369b3b0618e2bd898602be8da493d898da32079946f6"
+    },
+    "H080_3000": {
+      "path": "results/runs/47653014133/extension-1-read-H040-H080-original-selected-positive-fields-and-current-source-cursors/output/H080/a30_i00_material_midpoint_responses.json",
+      "ref": "a77d135d9d2eeffcb643cbe7f9c2cf3d22df5704",
+      "bytes": 21916,
+      "sha256": "b67c52685aa20496005eacb44ba0f8f2b333ac94a0c50d26f83e643b280b122c"
+    },
+    "H080_3000_source": {
+      "bytes": 10527,
+      "path": "results/runs/47136847566/extension-1-H150-L2-actual-fixed-full-a30-45-60-90/output/points/H150_h080-a30-i00/point_result.json",
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "sha256": "4630375ebee044d7fc86fd82268c88e07395aede50ce68855ab140c4b0333481"
+    },
+    "H080_4500": {
+      "path": "results/runs/47653014133/extension-1-read-H040-H080-original-selected-positive-fields-and-current-source-cursors/output/H080/a45_i00_material_midpoint_responses.json",
+      "ref": "a77d135d9d2eeffcb643cbe7f9c2cf3d22df5704",
+      "bytes": 21765,
+      "sha256": "8ed91a757b4f8d0c95d2915ccca0edcf90a30e9c25e25e29e3a076e7ec313eb5"
+    },
+    "H080_4500_source": {
+      "bytes": 10549,
+      "path": "results/runs/47136847566/extension-1-H150-L2-actual-fixed-full-a30-45-60-90/output/points/H150_h080-a45-i00/point_result.json",
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "sha256": "f68e41edd2ecb7c7629b81c61d43cb628e05767984748437b4786ca175b7a081"
+    },
+    "H080_members": {
+      "path": "results/runs/47653014133/extension-1-read-H040-H080-original-selected-positive-fields-and-current-source-cursors/output/H080/original_signed_archive_members.json",
+      "ref": "a77d135d9d2eeffcb643cbe7f9c2cf3d22df5704",
+      "bytes": 21920,
+      "sha256": "978de81be70d4c72b34d97226d3f72359582c874d4b6806341c7a33ff8dfb466"
+    }
+  }
+}
