@@ -1,0 +1,8 @@
+{
+  "source_commit": "cf375cb47e65d2d8accccaaef332a6a3551ff020",
+  "retained_current_manifest": "results/runs/47642926247/extension-1-H010-60-degree-actual-peak-and-full-controls-with-longer-source-CG/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 13469,
+  "tracked_directory_before_bytes": 199976704,
+  "registry_sha256": "cda2e20dd8405a71c336bef7edb884c6e0aff9659bec209647f9d00ef55ae87c"
+}
