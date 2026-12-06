@@ -96,4 +96,43 @@ The \(k\)-th term has valuation at least \(2k-1-v_p(k)\); all unscaled moments h
 \[
                          (1-c)G'_S(0)\equiv I_{\rm gen}\pmod p. \tag{7}
 \]
-Equations (3)–(7) pay the marked near-cancellation terms using the actual two-input measure. For primes with \(1-c\) a unit, a nonzero reduction of the displayed generic double-unit integral detects the original derivative. Neither the calculation nor a nonzero value of the logarithm at a chosen ratio establishes nonvanishing of this integral for infinitely many primes. No additional finite computation or CI receipt is used in this note.
+Equations (3)–(7) pay the marked near-cancellation terms using the actual two-input measure. For primes with \(1-c\) a unit, a nonzero reduction of the displayed generic double-unit integral detects the original derivative. Neither the calculation nor a nonzero value of the logarithm at a chosen ratio establishes nonvanishing of this integral for infinitely many primes. Equations (1)–(7) use no finite numerical calculation.
+
+## 5. A calibration at \(p=13873\)
+
+Take \(\pi=1+68\delta\). Its norm \(13873\) is prime by trial division up to its square root. All three factors of the finite character in R300 (3) equal one, so this is the actual Hecke generator at \((\pi)\). The sufficient Heisenberg condition used in §3, \(\pi,\bar\pi\equiv1\bmod68\), holds directly. We use that condition here without imposing the larger auxiliary ray modulus used there to exhibit positive density. Moreover \(\pi+\bar\pi=2\).
+
+Write \(w=z^6,\ u=z^2x=1+\sum_{n\ge1}c_nw^n,\ A=\sigma/z\). Since \(x''=6x^2\) and \(x=z^{-2}-(17/7)z^4+\cdots\), we have
+\[
+ c_1=-17/7,\qquad c_n=\frac{6\sum_{i=1}^{n-1}c_i c_{n-i}}{(6n+1)(6n-6)}\quad(n\ge2),
+ \qquad d_n:=n[w^n]\log A=-\frac{c_n}{6(6n-1)}.
+\]
+The last identity follows from \((\log\sigma)''=-x\). Only \(n\le (p-7)/6=2311\) are needed. Every denominator appearing here and in the series exponentiation is a unit modulo \(p^2\).
+
+For the first computation form \(S/z^6=\sum e_nw^n\) from (1). For \(e_0=1\) we get
+\[
+ ne_n=\sum_{i=1}^n d_i B_i e_{n-i},\qquad
+ B_i=1+(-27)^i+64^i+(-1728)^i+L_i.
+\]
+Here \(L_i=\lambda^{6i}+\bar\lambda^{6i}\), so \(L_0=2,L_1=-286\) and \(L_i=-286L_{i-1}-117649L_{i-2}\). For the second computation use R295's original polynomial directly:
+\[
+ \frac{S}{z^6}=A^{34}u^2(u^3+Bw)(u^3-8Bw)
+                    (u^6-4Bwu^3/7+16B^2w^2/7).
+\]
+Thus the five terms use \(f=A^{34}u^k\) with \(k=14,11,8,5,2\). Their checked recurrence follows by differentiating the product:
+\[
+ u\,w f'=\{34u\,w A'/A+k\,w u'\}f .
+\]
+The two constructions share \(x,\sigma\) for the same elliptic curve. Their assembly of the degree-34 section is independent.
+
+The [standard-library Python check](../scripts/check_original_sigma_generic_integral.py) outputs, in order, \(p,\ [z^{p-1}]S\bmod p^2,\ h_{p-1}\bmod p^2,\ a_p\bmod p,\ J\bmod p,\ I_{\rm gen}\bmod p\):
+
+```
+13873 16730838 175729291 2 603 7238
+```
+
+The normalization of the last two outputs follows from the same ordinary formal isomorphism used in (2). On the special fiber \([\pi]\) is \(p\)-Frobenius, so \([p]=[\bar\pi][\pi]\) starts with \(\bar\pi t^p\) in \(t=-x/y\). If the isomorphism from the formal multiplicative group has linear coefficient \(\Omega_p\), comparing the \(T^p\) terms gives \(\Omega_p^{p-1}\equiv1/\bar\pi\equiv1/2\bmod p\). The independent Hasse coefficient \(\binom{(p-1)/2}{(p-1)/6}17^{(p-1)/6}\) also reduces to \(2\). Since \(t_*=(1+p)^{p-1}-1\equiv-p\bmod p^2\), R295 (21), (27) and \(G_S(0)=0\) give
+\[
+  \Omega_p^{p-1}h_{p-1}\equiv G_S(t_*)\equiv-pJ\pmod{p^2}.
+\]
+The checked integer \(175729291=12667p\) therefore gives \(J\equiv-12667/2=603\bmod p\). Equation (7) with \(c\equiv1/2\) gives \(I_{\rm gen}\equiv7238\bmod p\) for the **entire specified double-unit integral**. This calibrates one prime.
