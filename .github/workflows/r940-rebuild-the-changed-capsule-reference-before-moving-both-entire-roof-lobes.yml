@@ -1,0 +1,48 @@
+name: Rebuild one complete capsule reference and its true material distance table
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-rebuild-the-changed-capsule-reference-before-moving-both-entire-roof-lobes.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  paths:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: true-roof-initial-paths-and-all-material-receivers
+          run-id: 47681972221
+          github-token: ${{ github.token }}
+          path: raw
+      - name: Use only material IDs from the cylinder and rebuild the changed capsule geometry
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/185ffc2f1bcd922f93a9568e0170eae667ac910f" -o ring.py
+          test "$(git hash-object ring.py)" = '185ffc2f1bcd922f93a9568e0170eae667ac910f'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/1ea9e554ec441e264cede975afbea3dc15789053" -o mild.py
+          test "$(git hash-object mild.py)" = '1ea9e554ec441e264cede975afbea3dc15789053'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/9cf2a88ed53c08c623054569683fac40e90f3a5c" -o roof.py
+          test "$(git hash-object roof.py)" = '9cf2a88ed53c08c623054569683fac40e90f3a5c'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/0542f52b0cf6db71660e9b570d8b7d3b3d8cba5c" -o graph.py
+          test "$(git hash-object graph.py)" = '0542f52b0cf6db71660e9b570d8b7d3b3d8cba5c'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/58aaa4c7c503bebb1beca342f658deaa18f875b3" -o capsule.py
+          test "$(git hash-object capsule.py)" = '58aaa4c7c503bebb1beca342f658deaa18f875b3'
+          cp ring.py cycle.py
+          python -m pip install --quiet scipy numpy
+          python -u capsule.py raw/complete-receiver-materials-and-initial-path-costs.npz result
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: entire-capsule-reference-and-initial-material-distances
+          path: result
+          retention-days: 45
