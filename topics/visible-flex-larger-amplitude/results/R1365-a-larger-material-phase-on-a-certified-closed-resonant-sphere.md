@@ -25,7 +25,7 @@ The unchanged directed kernels of R1361 checked this archive under its own SHA. 
 | Shoulder | 1520 | 1559 | $5.981437802933184\times10^{-7}$ | 1520 |
 | Disk | 280 | 280 | $8.354596745321907\times10^{-12}$ | 289 |
 
-Every list of unresolved cells was empty. The independent [four-kernel receipt](../computations/closed_resonance_036_receipt.json) records the archive SHA, the exact checked ranges, the normal-inequality margins and the four full-log hashes. Its SHA-256 is `ca0fe4ee888a9a8c81756b2d70c6e1b4e6552d7ea05ed30f8e2fa2e4f0396f16`.
+Every list of unresolved cells was empty. The four local full-log SHA-256 values, in the order shoulder Gram, disk Gram, shoulder geometry and disk geometry, are `0e277580b2bb94d724c7697e2079653a83106c4f498748a9bf71740a80079d8b`, `e48deb8a866385c15504e913cd5166092c292c74bf556294e10b148a36dcab5a`, `23bc450f2ba414028f3a42ac63d4eecfb85a8b063762747c4afb695ac249f40f`, and `3e44f0c3719169234a667cc6cd2db798becec0bedf8015a8e18ef62a6c060fb5`. These are the actual local complete-range executions on 2026-12-07 (Asia/Taipei). The [public replay workflow](../../../.github/workflows/visible-larger-6b811939-closed36.yml) regenerates the inputs and checks the archive it creates under its own SHA; its run result is recorded separately when available.
 
 For the globally oriented normal $\nu$ the geometric kernel verifies positive area, $|\kappa_i|<3.64$, $|X|<1.3625$, and the strict support inequality
 $$
@@ -46,7 +46,7 @@ $$
  A=4\sum_{k=1}^{127}|x_k|+2|x_{128}|,\qquad
  B=2\sum_{k=2}^{127}|y_k+z_k|+2\sum_{k=1}^{127}|z_k-y_k|.
 $$
-These follow by cancellation of the co-rotating frequency one and the triangle inequality at all other frequencies, as in R1361. The squared displacement on each position control is bounded by $A^2+B^2$. Convexity carries the resulting uniform bound to its entire radial interval. Computing the maximum over both charts using exact fractions, including the exact common two-jet on the terminal shoulder cell, gives a squared bound below $(0.406530475)^2$. Its exact value is in the receipt. Division by the exact pole chord gives the stated $.155239$ normalized upper bound at every phase. The point sets of all $F_t$ equal the point set of $X$.
+These follow by cancellation of the co-rotating frequency one and the triangle inequality at all other frequencies, as in R1361. The squared displacement on each position control is bounded by $A^2+B^2$. Convexity carries the resulting uniform bound to its entire radial interval. Computing the maximum over both charts using exact fractions, including the exact common two-jet on the terminal shoulder cell, gives a squared bound below $(0.406530475)^2$. The `upper` command prints its exact rational value; the original full-output hash is `b08617ca4be85cd054f7aa920205fc1454f17f4bed13aa31b1004efa1a9070bf`. Division by the exact pole chord gives the stated $.155239$ normalized upper bound at every phase. The point sets of all $F_t$ equal the point set of $X$.
 
 ## Reproduction
 
@@ -70,3 +70,5 @@ python "$TOPIC/closed_resonance_036.py" upper "$sphere"
 ```
 
 A fresh local invocation of the published producer reproduced the full physical archive bit for bit, including its SHA. Any new physical archive must pass these checks under its own identity. The theorem is about the finite archived sphere. At the same fixed metric a higher angular order with unchanged coarse radial solver controls can increase the physical Gram error. Convergence to an exact closed embedding at the original solver tolerance still requires a full fixed-input refinement.
+
+The initially published derived JSON receipt (SHA-256 `ca0fe4ee888a9a8c81756b2d70c6e1b4e6552d7ea05ed30f8e2fa2e4f0396f16`, at commit `02d7b728460b06e1f7ce9876948987947dac8d1a`) was removed from the current tree under root rule 15. All independent inputs, the full producer and kernels, complete commands, actual numerical bounds and output hashes remain. No data file is needed to reconstruct the receipt or the physical archive.
