@@ -1,0 +1,24 @@
+{
+  "resumed_worker": [
+    "scripts/fold_resume_two_measured_original_material_sources_at_the_saved_cursor_4f20805d.py",
+    "ee71e99d410145b92a6a1c2512f3c668b698b3448c671e0d04bb86f305853e49"
+  ],
+  "resumed_request": [
+    "parameters/fold_a30_K81_M13_center_from_its_measured_G5_coverage_4f20805d.json",
+    "9cd0712432db5d8906e755a8682cd4dbf53194ef635579017f9576ee55a8800a"
+  ],
+  "resumed_job": [
+    "parameters/fold_a30_K81_M13_center_from_its_measured_G5_coverage_4f20805d_job.json",
+    "bb1c3127c20697cabfa1c13e0e380fe5572789dc79e89f3e83c5984f6871ea46"
+  ],
+  "original_reader": "98253e8bd8aa8f78d8e43604098c73f4fe8826311090e9edfa9501942942a559",
+  "archive": {
+    "run_id": 47687488868,
+    "job_id": 146202253109,
+    "source_commit": "177e2b3396a6dcb0d84cc879b0427b2c32982cec",
+    "archive_id": 16007135310,
+    "archive_name": "q151-extension-47687488868-1-a30-K81-M13-coupled-fold-from-the-observed-G5-material-source",
+    "archive_bytes": 2345648882,
+    "archive_sha256": "67f6530ad37f03a28c6c9a260cc50ae59ca991835e8726f768a33cb14e4509ba"
+  }
+}
