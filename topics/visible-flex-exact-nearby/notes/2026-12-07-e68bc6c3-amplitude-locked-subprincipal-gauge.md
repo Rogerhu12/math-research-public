@@ -1,8 +1,8 @@
 # The locked angular return and its spatially varying first phase
 
-Use the actual $c_*$ and the two exact analytic angular labels of [R516](../results/R516-two-analytic-angular-labels-and-the-differential-at-the-actual-physical-lock.md). Write $u$ for the **normalized true southern label**, of period $2\pi$, $\omega=2\pi\alpha$, $\alpha=(-1114+3\sqrt3)/1693$, and $R f(u)=f(u+\omega)$. With the complete directional integrals of the [material finite-part formula](2026-12-07-e68bc6c3-R515-directional-optical-phase-primitive.md), the first phase is $a/j$, $a=-(U_++U_-\circ R)/6$, in the signed rotation convention. Here and below $g\circ R$ means $g(u+\omega)$. Its mean is $\bar a=2\pi b$. In the two end terms the northern angle is the same. What remains is
+Use the actual $c_*$ and the two exact analytic angular labels of [R516](../results/R516-two-analytic-angular-labels-and-the-differential-at-the-actual-physical-lock.md). Write $u$ for the **normalized true southern label**, of period $2\pi$, $\omega=2\pi\alpha$, $\alpha=(-1114+3\sqrt3)/1693$, and $R f(u)=f(u+\omega)$. With the complete directional integrals of the [material finite-part formula](2026-12-07-e68bc6c3-R515-directional-optical-phase-primitive.md), the first phase is $a/j$, $a=-(U_-+U_+\circ R)/6$, in the signed rotation convention. Here and below $g\circ R$ means $g(u+\omega)$. Its mean is $\bar a=2\pi b$. The slow foot starts at $u$, the fast foot at $u+\omega$, and their northern angle is the same. This order is the signed return of R518. What remains is
 $$
- a=a_{\rm mat}-(e\circ R-e),\qquad e=C_S/6.
+ a=a_{\rm mat}-(e\circ R-e),\qquad e=-C_S/6.
 $$
 For the Fourier convention $\widehat f_j=\int f(u)e^{-iju}\,du/(2\pi)$, solve $g\circ R-g=\bar a-a$. The explicit solution has mean zero,
 $$
@@ -14,8 +14,8 @@ If the full slow-leg coefficients $z_j$ already contain the end values, the sign
 
 Let $x=3\theta$ be the normalized physical angle. Write $H_S=h\circ\Phi$ for the true southern label, $\Phi'=Q_S/q_{0,S}$ and $u=H_S(x)$. In the material primitive $C_S$ a physical angle derivative equals three normalized derivatives. Radial factors are constant on this circle. Hence
 $$
- e(u)=-\tfrac14\partial_u\log(W_S\circ H_S^{-1})
-       -\tfrac5{72}\partial_u\log(h'\circ h^{-1}).
+ e(u)=+\tfrac14\partial_u\log(W_S\circ H_S^{-1})
+       +\tfrac5{72}\partial_u\log(h'\circ h^{-1}).
 $$
 It is the derivative of a periodic function, giving its claimed zero mean. The new [angular enclosure](2026-12-07-e68bc6c3-amplitude-locked-subprincipal-root.py) prices the only additional physical derivative, on the whole southern turning circle of the field with state SHA beginning $27{\rm cddce}$. From the exact root and the full balanced-field angular coefficients, put $p=v_\tau$, $W=2(v+c)-(p^2+v_\theta^2)/w^2$, and differentiate this expression twice in $\theta$. The checker divides by $W$ and subtracts $(W_\theta/W)^2$. It uses the parity of this even result and 32,768 closed cells per period in the material Möbius coordinate. Each angular polynomial's centre value is enlarged by half a cell times its complete Fourier derivative sum. At all $|c|\le8.959390\,10^{-11}$ it gives
 $$
