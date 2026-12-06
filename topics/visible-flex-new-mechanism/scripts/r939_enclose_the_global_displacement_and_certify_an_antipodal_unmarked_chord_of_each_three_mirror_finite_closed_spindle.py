@@ -100,7 +100,7 @@ def global_upper(K,C):
             modal=unpack([hull(vals) for vals in zip(*bez)],t,w)
             for m,tr in enumerate(trig):
                 u,v,z=combine(modal,tr)
-                q=hi((u**2+v**2+z**2).nonnegative_part().sqrt())
+                q=hi(abs(u**2+v**2+z**2).sqrt())
                 if q>upper:
                     upper=q;arg=[float(a),float(b),m,bins]
     return upper,arg
@@ -123,13 +123,16 @@ def witness(t0,az,K,C,cfg):
     top=center+lam*S;z=t*top
     if z < x-param('width'):
         R=tau*(1+z*z).sqrt()
+        if cfg.get('mu',0.):
+            mu=param('mu');length=x-param('width')
+            R+=tau*mu*z*z*(1-(z/length)**2)**4
     elif z > x+param('width'):
-        R=(S*S-((z-center)/lam)**2).nonnegative_part().sqrt()
+        R=abs(S*S-((z-center)/lam)**2).sqrt()
     else:return None
     X=[R*a.cos(),R*a.sin(),z]
     Y=[(R+u)*a.cos()-v*a.sin(),(R+u)*a.sin()+v*a.cos(),z+h]
-    marked=sum((abs(xx)-abs(yy))**2 for xx,yy in zip(X,Y)).nonnegative_part().sqrt()
-    radius=sum(yy**2 for yy in Y).nonnegative_part().sqrt()
+    marked=abs(sum((abs(xx)-abs(yy))**2 for xx,yy in zip(X,Y))).sqrt()
+    radius=abs(sum(yy**2 for yy in Y)).sqrt()
     return lo(marked),lo(radius),[str(t0),str(az)]
 
 
