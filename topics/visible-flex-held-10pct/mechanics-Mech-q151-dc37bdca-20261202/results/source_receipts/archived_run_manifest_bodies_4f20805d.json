@@ -8595,6 +8595,14 @@
       "git_blob": "45d3468dd86c58f0eb6923b41337fef0007350b0",
       "source_commit": "8e734897240419352d00c1a2616817da2c56c267",
       "producer_script": "read_archived_fold_and_contact_results_after_completed_short_readers_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47679276088/extension-1-read-completed-small-contact-archive-with-its-official-byte-hash/run.json",
+      "bytes": 2087,
+      "sha256": "6b62ff3d90ed808438ec2b41075ba8d5d5ef415806a0fbdd7c57b6b2346f0a91",
+      "git_blob": "0179ef00ba8a10d64a0733ebd629e9d354b99f88",
+      "source_commit": "f719ee1d49c9f66b4cbdfd01a086f92e6c7a015b",
+      "producer_script": "read_archived_fold_and_contact_results_after_completed_short_readers_4f20805d.py"
     }
   ]
 }
