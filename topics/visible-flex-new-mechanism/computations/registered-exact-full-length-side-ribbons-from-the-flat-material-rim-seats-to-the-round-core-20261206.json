@@ -1,0 +1,13 @@
+{
+  "source_script": "scripts/r940_develop_two_exact_positive_width_common_metric_side_ribbons_from_the_complete_helical_rim_onto_open_sets_of_the_same_round_polar_disk.py",
+  "source_git_blob": "9c9c4ed33b877b42e6bbd89e6b5b48285136e911",
+  "dependency_blobs": {
+    "scripts/r940_evaluate_a_whole_flat_outer_annulus_and_four_planar_open_seats_on_a_finitely_bending_mixed_curvature_translation_disk.py": "c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e",
+    "scripts/r940_join_both_complete_spatial_rims_of_the_disk_and_its_reflection_by_a_closed_isometric_rectifying_strip_with_two_independent_soft_space_curves.py": "54ef6eadc125cd0710d7d229b29dfcb2d79888f9",
+    "scripts/r940_develop_the_explicit_helical_return_of_both_true_translation_rims_and_certify_the_fixed_material_domain_over_the_whole_bending_parameter.py": "3008d85609b1b058d046df57b350d326f3424849",
+    "scripts/r940_enclose_the_periodic_rectifying_strip_against_its_other_half_rims_both_mirrors_and_both_ordered_receiver_balls_throughout_the_motion.py": "ba61fff8f3e63cc42543b5ac875f3a661d1ded9d"
+  },
+  "restore": [],
+  "physical_rail_extent": 6.44,
+  "half_width": 0.075
+}
