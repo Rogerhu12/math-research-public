@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "run_id": 47664098992,
+    "job_id": 146168722343,
+    "source_commit": "3cdea549dddc8c406576bbc490f79d13f5bcf98c",
+    "archive_id": 16003424285,
+    "archive_name": "q151-extension-47664098992-2-contact-H080-fixed-free50-quarter-radius-after-source-freeze",
+    "archive_bytes": 170536,
+    "archive_sha256": "b2cded15c420c6ec344ca1101ffcf19a956b5ee3242b14a6d042c420df3fc82b"
+  },
+  "names": {
+    "report": "out50_quarter_radius_membrane_comparison.json",
+    "terminal": "peak_field/terminal.json",
+    "parent_g3t512": "peak_field/independent_11712443c65a030050e2f02c737c054fe086c36857787854bc8c3a12804adf39_g3t512.json",
+    "parent_g5t256": "peak_field/independent_11712443c65a030050e2f02c737c054fe086c36857787854bc8c3a12804adf39_g5t256.json",
+    "current_g3t512": "peak_field/independent_7813127c757db4205b12ca35cc3cf2c10fbaaad5b743f3a16a53c5c77655dbb3_g3t512.json",
+    "current_g5t256": "peak_field/independent_7813127c757db4205b12ca35cc3cf2c10fbaaad5b743f3a16a53c5c77655dbb3_g5t256.json"
+  },
+  "inputs": {
+    "previous": {
+      "path": "results/contact_H080_fixed_free_out50_half_radius_membrane_field_after_K36_4f20805d.json",
+      "publication": "54e14b2f59bda2d55f7ca4fb20b57f589d3e2345",
+      "bytes": 13776,
+      "sha256": "d922c40a81eb85673149ff9c88079d92645ed9c08f439a2a8b77dc5ae7caf955"
+    },
+    "manifest": {
+      "path": "results/runs/47664098992/extension-2-contact-H080-fixed-free50-quarter-radius-after-source-freeze/run.json",
+      "publication": "40c80329647906ef7ce0739656cff126f73a709f",
+      "bytes": 9203,
+      "sha256": "36380dbfa3c356d9ccc7f634156a7a4c5597508f4f09b947d408cf6324f0a291"
+    },
+    "report": {
+      "path": "results/runs/47664098992/extension-2-contact-H080-fixed-free50-quarter-radius-after-source-freeze/output/out50_quarter_radius_membrane_comparison.json",
+      "publication": "40c80329647906ef7ce0739656cff126f73a709f",
+      "bytes": 17401,
+      "sha256": "3797cd7483c12431503624ff6f2e0d8ec583705829f2b3b6266e2eb678b0a121"
+    },
+    "terminal": {
+      "path": "results/runs/47664098992/extension-2-contact-H080-fixed-free50-quarter-radius-after-source-freeze/output/peak_field/terminal.json",
+      "publication": "40c80329647906ef7ce0739656cff126f73a709f",
+      "bytes": 28625,
+      "sha256": "ffc973858a43e7d5b48e5aec3fce22bcf0f47f8e40b0e46615d34468d50e4f30"
+    },
+    "parent_g3t512": {
+      "path": "results/runs/47664098992/extension-2-contact-H080-fixed-free50-quarter-radius-after-source-freeze/output/peak_field/independent_11712443c65a030050e2f02c737c054fe086c36857787854bc8c3a12804adf39_g3t512.json",
+      "publication": "40c80329647906ef7ce0739656cff126f73a709f",
+      "bytes": 6516,
+      "sha256": "0e38cb5d7865a50eb3ae7eb686128a2ee381a3f7331e06bb43893b6b6ff8cdac"
+    },
+    "parent_g5t256": {
+      "path": "results/runs/47664098992/extension-2-contact-H080-fixed-free50-quarter-radius-after-source-freeze/output/peak_field/independent_11712443c65a030050e2f02c737c054fe086c36857787854bc8c3a12804adf39_g5t256.json",
+      "publication": "40c80329647906ef7ce0739656cff126f73a709f",
+      "bytes": 6427,
+      "sha256": "f37f1eb7c13b613f91cf6444c66d0f21ac8160188c96bf121f67918e2524433c"
+    },
+    "current_g3t512": {
+      "path": "results/runs/47664098992/extension-2-contact-H080-fixed-free50-quarter-radius-after-source-freeze/output/peak_field/independent_7813127c757db4205b12ca35cc3cf2c10fbaaad5b743f3a16a53c5c77655dbb3_g3t512.json",
+      "publication": "40c80329647906ef7ce0739656cff126f73a709f",
+      "bytes": 6481,
+      "sha256": "f8abd88f2caaed9f4ae122c5fba3628ba703228dbe7dafcbea37e62aeb70a44c"
+    },
+    "current_g5t256": {
+      "path": "results/runs/47664098992/extension-2-contact-H080-fixed-free50-quarter-radius-after-source-freeze/output/peak_field/independent_7813127c757db4205b12ca35cc3cf2c10fbaaad5b743f3a16a53c5c77655dbb3_g5t256.json",
+      "publication": "40c80329647906ef7ce0739656cff126f73a709f",
+      "bytes": 6468,
+      "sha256": "32ea4b01209e6ec82d54a04c82cb6b57037f2bf38cf592a8c5620dafca4c84bf"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "original_registration": [
+    "parameters/contact_H020_soft_free295_from_actual_4096_trial_tile_cursor_4f20805d.json",
+    "d96bde061613ff09977ec8a60c5613d865624fc4bf4b999d273c28da7ebc39ba"
+  ],
+  "measured_cursor": [
+    "results/runs/47687488868/extension-1-contact-H020-295-read-actual-4096-tile-cursor-and-continue-missing-blocks/output/received_295_actual_4096_material_cursor.json",
+    "48b3ef12c7cb24dc5585276affc30ef22ece0c4d047988dcc0eaa59ed5d4048f"
+  ]
+}
