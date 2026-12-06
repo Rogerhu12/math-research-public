@@ -259,7 +259,7 @@
 
 - [R468](results/R468-the-gripped-shoulder-excludes-every-matched-positive-polar-cap-from-its-witness-ball.md)：R464真长肩的Gauss单绕与窄轴支持平面使任何全缝匹配的正规正上帽避Y的.346球；整上下像保>.343，完整闭合/diam/reach仍待。
 
-- [R469](results/R469-a-wider-genuine-first-moment-continuum-and-a-horizontal-zero-exclusion.md) 原位扩至整个 $[7/32,23/32]\times[-1,1]$：两条s侧真实首矩严格异号，R467直接给横贯该完整频带的同一紧连通零集。两个t端首矩零限制于 $(-5/8,5/8)$；新低 $s\in[1/16,1/8]$ 的真实首矩零均有 $d_2>3.72283808\cdot10^{-6}$。仍须整二维度或实际零集连接，继而完整C。
+- [R469](results/R469-a-wider-genuine-first-moment-continuum-and-a-horizontal-zero-exclusion.md) 原位扩至整个 $[4/32,27/32]\times[-1,1]$：两条s侧真实首矩严格异号，R467直接给横贯该完整频带的同一紧连通零集。两个t端首矩零限制于 $(-5/8,5/8)$；新低 $s\in[1/16,1/8]$ 的真实首矩零均有 $d_2>3.72283808\cdot10^{-6}$。仍须整二维度或实际零集连接，继而完整C。
 
 - [R470](results/R470-an-all-amplitude-fourfold-directional-curvature-chart-through-an-overhanging-positive-cap.md)：整个过赤道正极帽的全幅D4方向曲率图，绕6的比较、≥12交替、mean/cos4两个输出及(a′+2)/a曲率门全付；真完整混合及两低行匹配仍待。
 
@@ -275,7 +275,7 @@
 
 - [R476. 全局自伴中心势Jacobi与固定转点](results/R476-a-globally-self-adjoint-centered-potential-jacobi-operator-with-fixed-turning-circles.md)：W^−3/2(det(Hess v−g)−KW)的精确近解自伴式、残差type修正、全局通量与真零重建星形闭嵌入；全高/低逆及非线性真零仍待。
 
-- [R477](results/R477-sixteen-genuine-frozen-rows-and-a-full-profile-gap.md) 对同一R455高盘付sup>.00191049696、L2>.00120876603的完整差；只改mean/前三非恒行保此下界，改metric会动高行，未排全族。R469真首零连通域已[7/32,23/32]，两t端首零限制于(−5/8,5/8)；新第八余弦横贯零集未与首矩零合一。
+- [R477](results/R477-sixteen-genuine-frozen-rows-and-a-full-profile-gap.md) 对同一R455高盘付sup>.00191049696、L2>.00120876603的完整差；只改mean/前三非恒行保此下界，改metric会动高行，未排全族。R469真首零连通域已[4/32,27/32]，两t端首零限制于(−5/8,5/8)；新第八余弦横贯零集未与首矩零合一。
 
 - [R478](results/R478-two-genuine-threefold-polar-caps-with-full-quantitative-boundary-graphs.md) 已对实际weakGerm九模输入给两个真实完整三重正极帽：全模收缩、正规C²嵌入及完整边界图均已付；南/北相对b=A误差<2.843e−9/3.410e−9，真实北时钟差单独收费。中带仍为近解，全闭匹配未付。
 
@@ -287,6 +287,14 @@
 
 - [R482. 北端标量均值由真实三重球面holonomy消去](results/R482-the-northern-scalar-mean-row-follows-from-threefold-spherical-holonomy.md)：对同一完整scalar方程及两个真实正帽，全非mean接合后剩余pmean由主holonomy角严格单调消去；轴center gauge横截。有限投影或近似Robin不继承此冗余。
 
-- [R483. 由轴向Kazdan–Warner恒等式消失的标量增广项](results/R483-a-scalar-border-that-vanishes-by-the-axial-kazdan-warner-identity.md)：gbar=(g−dr²)/r²满足Kbar−1=−F/s²，取两极Green差H的η=−2tanh(H−H0)，真整球F=−λs²η必λ=0；真轴核配对8π/3。实际完整逆与非线性零另付。
+- [R483. 由轴向Kazdan–Warner恒等式消失的标量增广项](results/R483-a-scalar-border-that-vanishes-by-the-axial-kazdan-warner-identity.md)：gbar=(g−dr²)/r²满足Kbar−1=−F/s²，两极Green差H以面积平衡选H0，中央紧支e=−2χtanh(H−H0)，A=∫e divX，η=Ae；真全球F=−λs²η由λA²=0及round时A>0迫λ=0，真帽无forcing。完整逆与非线性零仍待。
 
 - [R484. 两个实际三重正极帽的完整标量Dirichlet图](results/R484-a-full-scalar-dirichlet-chart-on-both-threefold-positive-polar-caps.md)：归一全Dirichlet球.00296745、相对导数偏I<.010847，输出整个vτ与均值；固定物理v°时(1/d0)dmeanv/dd0∈(.99919,1.00081)，包含显式d0依赖，mean可真实反演。
+
+- [R485. 标量转折圈正侧完整Schur余项](results/R485-the-full-elliptic-side-schur-remainder-at-a-scalar-turning-circle.md)：Hardy能量、精确Airy矩和全低中间态给完整正侧余项H^−1→H¹及显式价；半密度面乘子须与另一侧相消，实际输入价格和全闭逆仍待。
+
+- [R486. 真实正帽的紧测度族及主动曲率序](results/R486-a-compact-measure-family-of-genuine-positive-caps-with-ordered-active-curvature.md)：同一(7/16,1/4)盘上整正测度球给真C∞紧无限维metric族，6000胞cofactor及1750裁域预算全付；固定状态直接项有序，真实状态响应会消去其Volterra角点，未给完整输出逆。该基盘整432阈值的真实差≤.000002582773，仍非全C零。
+
+- [R487. 全域恰两个简单转折圈的精确三重度量](results/R487-an-exact-smooth-threefold-metric-with-exactly-two-simple-turning-circles.md)：dyadic Hermite/C∞拼接、w=exp∫u/k=−u′、真两极；局部log w修复旧设计遗漏的薄负岛。128位向外有理1784叶严格付全符号/两个简单根及指定中央metric控制。幅度η非零须另证，旧浮点整球“两根”表述撤回。
+
+- [R488. 中央完整scalar Jacobi的角阶−1传输](results/R488-the-complete-central-scalar-jacobi-transport-through-angular-order-minus-one.md)：物理通量的两个全低可逆face变换、密度传输与完整mean，余项H^−1→H¹含全部重复作用及C²分片跳项；已给有效norm规则，实际全norm、两根接合、有限Schur和非线性真零未付。
