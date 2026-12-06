@@ -4,6 +4,10 @@
 
 当前六个独立全局门及历史档案见[GAPS](GAPS.md)。
 
+- **R1984：分歧CM角首项、原互反及同一Jacobian的真实半类**：[R1984](results/R1984-ramified-CM-angular-components-and-actual-Heegner-half-class.md)：原三类已付二进型中取p分歧的真实CM域，完整签名根范数在碰撞处保留深度1/2、Hasse导数和全部真实重数，得原角比z=Λ(S)/Λ(S^p)及ord(z)|g₀=gcd(6,(p+1)/2)。同一Fricke商上的实际Q_ram=2P与整本原节点准确读z；真半类另有(-e)^(m/2)首项符号，不能把平方条件直接套半类。固定d可取两真CM输入，使充分大p时任何指定非堆栈节点至少一项无碰撞；这不推出该项非平凡。
+
+后续：核分歧CM与全部分裂CM类的整像关系，保留实际周期系数、共同定义域及挠性。固定108的普通CM导数差分迹出现恒盲机制，完整推导正在归档，继续未差分原输入。
+
 - **R1983：原Eisenstein正支的两CM锚点与剩余七模十二支排除**：[R1983](results/R1983-original-minus3-positive-branch-two-CM-anchors.md)：对任意原有理J>1728、L_E=Q√−3、p>37且p1mod3的非堆栈超奇支，用真实CM j=0、−12288000及a=72、6072，原K主元Y_a=(s−a)²/(−3)在二处自动偶值，原λ⁶互反给R_a¹²=1。因3∤p+1且R_a≠±1，只可S²=−a²，两锚迫p|2¹⁵3²5³，矛盾。新增全支为p7mod12；p1mod12已由旧原分母律排空，不重计。任意分母/高度均覆盖，j̄1728仍留；与原虚二号k不同。
 
 - **R1982：全部允许CM域的同一Fricke商、原本原节点与反像无挠**：[R1982](results/R1982-all-CM-fields-on-one-Fricke-Jacobian-and-primitive-node.md)：固定原p,d_*，全部已付的p裂CM轨真水平两边经U_b=W_p w^{(1−b)/2}自由配对，给同一Jac(Y_b)(Q)的真实Q_{M,f}；两组件以B(s)=bs^p黏合，商节点s↔s^p的整字符本原，准确e_S(sp Q)=R_{M,f}(S)，无平方或2/3指数。全允许域条件等价同一有限生成CM子群的节点像含于µ_g，因而固定p,d只需有限个真实轨。若d_*在q≥5、q≠p分歧，则实际(1−w)A(Q)无挠；五已排正支的真节点见证给无限阶Heegner点。仍须证明每个尚存原节点的整像阶不整除g。
