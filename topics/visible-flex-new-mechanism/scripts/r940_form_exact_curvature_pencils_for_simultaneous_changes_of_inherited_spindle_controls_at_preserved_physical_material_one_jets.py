@@ -85,7 +85,7 @@ class LockedGraphs:
         W=fit.replay(inverse.forward(self.before,self.stages,self.apply_height,update),self.outer)
         return W,changes
 
-    def proposal(self,radius,trust=.15):
+    def proposal(self,radius,trust=.15,extra_constraints=None):
         if not self.count:return None
         L=np.linalg.cholesky(self.G)
         inv=np.linalg.inv(L);Q=inv@self.II@inv.transpose(0,2,1)
@@ -99,12 +99,18 @@ class LockedGraphs:
             maxc=float(abs(c).max());capacity.extend((block,-block))
             limits.extend((np.minimum(trust*maxc,maxc-c),np.minimum(trust*maxc,maxc+c)))
         cap=np.vstack(capacity)
+        bounds_cap=np.concatenate(limits)
+        if extra_constraints is not None:
+            A,b=extra_constraints
+            A=np.asarray(A,float);b=np.asarray(b,float)
+            if A.shape!=(len(b),self.count):raise ValueError("Supplemental material and area columns have the wrong shape")
+            cap=np.vstack((cap,A));bounds_cap=np.r_[bounds_cap,b]
         for _ in range(12):
             vals=np.einsum('nri,nij,nrj->nr',R,Q,R)
             scores=np.einsum('nri,nkij,nrj->nrk',R,d,R)
             scores=scores.reshape(-1,self.count);vals=vals.ravel()
             matrix=np.vstack([np.c_[cap,np.zeros(len(cap))],np.c_[scores,-np.ones(len(vals))],np.c_[-scores,-np.ones(len(vals))]])
-            bounds=np.r_[np.concatenate(limits),-vals,vals]
+            bounds=np.r_[bounds_cap,-vals,vals]
             objective=np.r_[np.zeros(self.count),1.]
             ans=linprog(objective,A_ub=matrix,b_ub=bounds,bounds=[(None,None)]*self.count+[(0.,None)],method='highs')
             if not ans.success:return None
