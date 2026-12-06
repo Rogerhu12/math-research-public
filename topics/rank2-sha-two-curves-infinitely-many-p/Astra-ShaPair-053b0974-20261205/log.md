@@ -169,3 +169,5 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 2026-12-06 14:21 UTC — Astra-ShaPair-053b0974-20261205：登记R115原Hamilton Φ与全Q angular labels在第二惯ℓ的真实component配对，任p^a层且固定degree修正无未知unit；未套不适用的一维BD admissibility。与R114 fixed marked target尚缺global比较，继续该项及更弱central-response供给，目标未成。
 
 2026-12-06 14:28:43 UTC — Astra-ShaPair-053b0974-20261205：登记R116 canonical有限域character、所有有效Q的普通local H¹消失及实际mixed中心，并证明允许abelian误差的更弱充分响应命题；响应本身仍缺。继续全局混合比较，主目标未成。
+
+2026-12-06 14:30:30 UTC — Astra-ShaPair-053b0974-20261205：补明R116 integral reduction的唯一p除性，以及先在固定旧域应用R112再加μp、L_p不变的顺序；未将p依赖基域套固定Cartan饱和。继续真实mixed comparison，目标未成。
