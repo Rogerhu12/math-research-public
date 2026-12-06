@@ -1,0 +1,11 @@
+{
+  "source": "f6c185539e09bb8b31b799cb00baba6dfa7b61e6",
+  "initial_reach_graph_source": "e8a7aeb279b7291b23ccaa04b5d2205a58206644",
+  "parent": 16014852409,
+  "phase": 0.95,
+  "initial_reach": 0.955,
+  "coordinate_allowance": 0.0001,
+  "reference_route": "Two spatial graphs of real initial labels with an arcsine intrinsic upper bound on every edge",
+  "control_work": "original zero state and actual hard points; separate individual convex requirements; rounded weighted dual",
+  "additional_check": "all material point radius upper bounds and the resulting necessary angular area under uniform positive support"
+}
