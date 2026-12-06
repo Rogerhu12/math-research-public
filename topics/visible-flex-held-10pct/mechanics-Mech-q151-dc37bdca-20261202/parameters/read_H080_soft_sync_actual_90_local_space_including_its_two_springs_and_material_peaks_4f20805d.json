@@ -1,0 +1,23 @@
+{
+  "physical_plan": [
+    "parameters/contact_H080_soft_sync_actual_90_hand_and_surface_peaks_in_a_larger_material_space_4f20805d.json",
+    "ddace2984433af27e2edbef3243011836792b8cd7305a38edd434d8b687b7b84"
+  ],
+  "job": [
+    "parameters/contact_H080_soft_sync_actual_90_hand_and_surface_peaks_in_a_larger_material_space_4f20805d_job.json",
+    "463d43b4b82e05d526c56e701daafcececb604f756d5f0098a84e7b7d2bcdd8c"
+  ],
+  "worker": [
+    "scripts/contact_H080_soft_sync_actual_90_hand_and_surface_peaks_in_a_larger_material_space_4f20805d.py",
+    "128bf5bfc34313674d98a274d569430e822dcf00883eedc4d81b5d46b0a49014"
+  ],
+  "archive": {
+    "run_id": 47695599067,
+    "job_id": 146227767764,
+    "source_commit": "46d11aa96df7ae473eb0017d47298b978f3469cb",
+    "archive_id": 16011149436,
+    "archive_name": "q151-extension-47695599067-1-contact-H080-soft-sync-90-two-springs-and-surface-peak-space",
+    "archive_bytes": 163539,
+    "archive_sha256": "44f1cbcf4869c7fd8a28bbf3029a3d116f96583b94e1369d2210191f6697290c"
+  }
+}

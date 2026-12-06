@@ -10,7 +10,14 @@ import publish_original_small_numerical_documents_from_completed_298_readers_4f2
 def run(a):
     registered = ordinary.original.previous.signed
     p = registered([str(a.plan),a.plan_sha256])
-    physical = registered(p['physical_plan'])
+    execution = registered(p['physical_plan'])
+    if 'original_projection_plan' in p:
+        ordinary.require(execution['original_request'] == p['original_projection_plan']
+                         and execution['degree'] == p['control']['degree'],
+                         'Different physical equator replay or projected control')
+        physical = registered(execution['original_request'])
+    else:
+        physical = execution
     job = registered(p['physical_job'])
     arc = p['archive']
     require = ordinary.require

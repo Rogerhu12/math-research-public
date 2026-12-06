@@ -1,0 +1,14 @@
+{
+  "name": "publish-H080-fixed90-actual-projected-full-3009-field-and-response",
+  "script": "publish_measured_projected_material_field_and_response_from_its_original_archive_4f20805d.py",
+  "args": [
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}",
+    "--plan",
+    "parameters/publish_H080_fixed90_projected_full_control_at_3009_material_coordinates_4f20805d.json",
+    "--plan-sha256",
+    "87645acdfcc33043300f47bb5840f7b70cdf4af1c9477cb59684d6cc3efa6d82"
+  ]
+}

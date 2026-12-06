@@ -1,0 +1,14 @@
+{
+  "name": "read-a90-M15-actual-independent-well-and-saddle-and-signed-net-barrier",
+  "script": "read_a90_M15_independent_connected_branches_and_their_measured_local_energy_scales_4f20805d.py",
+  "args": [
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}",
+    "--request",
+    "parameters/read_a90_M15_independent_connected_branches_and_their_measured_local_energy_scales_4f20805d.json",
+    "--request-sha",
+    "c95a9267343c6d5a458a1aa6c6a17cf286e5beac52bf6fbaf026953b9cca3013"
+  ]
+}

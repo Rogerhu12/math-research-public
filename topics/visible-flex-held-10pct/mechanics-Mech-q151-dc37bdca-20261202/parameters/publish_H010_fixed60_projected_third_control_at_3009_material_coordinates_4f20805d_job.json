@@ -1,0 +1,14 @@
+{
+  "name": "publish-H010-fixed60-actual-projected-third-3009-field-and-response",
+  "script": "publish_measured_projected_material_field_and_response_from_its_original_archive_4f20805d.py",
+  "args": [
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}",
+    "--plan",
+    "parameters/publish_H010_fixed60_projected_third_control_at_3009_material_coordinates_4f20805d.json",
+    "--plan-sha256",
+    "986f2a6ce5d167c6b3940e80cf76154a7fc9d0d22841abd21f1919a4d5111a2c"
+  ]
+}

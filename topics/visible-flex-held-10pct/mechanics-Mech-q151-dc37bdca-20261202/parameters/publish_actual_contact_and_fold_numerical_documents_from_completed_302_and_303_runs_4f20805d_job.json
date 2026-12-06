@@ -1,0 +1,14 @@
+{
+  "name": "publish-original-contact-and-a60-ordinary-measurements-from-completed-302-and-303-jobs",
+  "script": "publish_actual_contact_and_fold_numerical_documents_from_completed_302_and_303_runs_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/publish_actual_contact_and_fold_numerical_documents_from_completed_302_and_303_runs_4f20805d.json",
+    "--plan-sha256",
+    "30974da1c06059d83c2787bda5aa88b14e4599cb4e3f32df67782603e235f52a",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

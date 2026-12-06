@@ -1,0 +1,23 @@
+{
+  "archive": {
+    "run_id": 47681907783,
+    "job_id": 146184716663,
+    "source_commit": "267dd9e86c1f8aaecd935b2d51797acc22fd5b1c",
+    "archive_id": 16013036620,
+    "archive_name": "q151-extension-47681907783-1-a30-K81-M13-connected-minimum-and-saddle-on-the-measured-natural-frame",
+    "archive_bytes": 2972088200,
+    "archive_sha256": "e9ae14e4f96117a44ef93bdd14498d450c4cc861eb3be858ef3208c53520fc5f"
+  },
+  "producer_job": [
+    "parameters/fold_a30_K81_M13_actual_roots_from_original_fixed_section_sources_4f20805d_job.json",
+    "7b5ac367ed9ad75491652f89d28dafb630ff9d4f32e2f130afc1166e6523b772"
+  ],
+  "producer_entry": [
+    "scripts/fold_a30_K81_M13_actual_roots_from_original_fixed_section_sources_4f20805d.py",
+    "1339f2b4c683411fe178b19c8a4a29db03341482f9f6c809108674e150c9dd05"
+  ],
+  "producer_request": [
+    "parameters/fold_a30_K81_M13_actual_roots_from_original_fixed_section_sources_4f20805d.json",
+    "6947fae82cf01771cc08bc0ec10a24ea46096527fbc29ba9551bbc7f78ad4593"
+  ]
+}

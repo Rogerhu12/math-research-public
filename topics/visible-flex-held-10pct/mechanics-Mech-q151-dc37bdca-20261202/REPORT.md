@@ -617,6 +617,8 @@ M9四个非零角均已实测折点两侧，60°固定原弦。45°、90°的M11
 
 ![冻结17个临界中心的原生与源积分空间序列](results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/free_fold_original_and_source_ring_resolution_4f20805d.png)
 
+0.4 mm／45°满幅原3045场保持不变；其天然投影到3009坐标后，两套完整积分均驻定，最大余力8.723×10⁻⁶。三能三面峰的源差最大.147972%、空间差最大.006219%，原中面5.83593%现仅作为旧级差保留。[两实场逐量比较](results/runs/47710016076/extension-1-publish-H040-45-full-original-3009-material-summary-and-response/output/actual_projected_middle_material_response.json)
+
 **六种试件的完整减幅路径。** H150五厚度与D150／.6 mm均有五条25点曲线，分别接至自己的实测双源零端；下面保留各自三项能量图。图中原空间的完整曲线与后来控制点细化分列。满幅端、半幅、30°谷邻和原超差热点的膜能及三面峰，逐项原值、双源余力、相邻误差和迭代状态见[定幅端点及半幅窗](notes/held_and_free_shell_measurement_tables_4f20805d.md#定幅端点及半幅窗)、[各角及厚度的比较](notes/held_and_free_shell_measurement_tables_4f20805d.md#全圈与关键窗口的逐级比较)。未过的点不因相邻角或另一厚度已过而自动受理。
 
 ![H150、0.1 mm五个方位从满幅至零幅的总能、膜能和弯能](results/runs/47335548487/extension-1-H150-h010-draw-five-joined-125-control-energy-paths/output/H150_h010_L2_125_actual_zero_connections_4f20805d.png)
@@ -627,7 +629,7 @@ M9四个非零角均已实测折点两侧，60°固定原弦。45°、90°的M11
 
 ![H150、0.8 mm五个方位从满幅至零幅的总能、膜能和弯能](results/runs/47335548487/extension-1-H150-h080-draw-five-joined-125-control-energy-paths/output/H150_h080_L2_125_actual_zero_connections_4f20805d.png)
 
-**H150、.6 mm。** 0°减幅升能，30°半幅谷.03414315 J，45°、60°、90°减幅降能，共同零端.04388293 J。45°固定双零面的三能四峰F15→F5均过，最大差.4914%（中面）。放开方位后有8.75737 N下降反力；固定方位的幅刚度+1.00845 N/mm，极小位置与零幅的偏移未分辨。30°满幅中面峰在2985→3009差2.813%，3009→3045差.00871%。30°满幅和谷两侧的三能三峰均通过。45°满幅原2985→3045的中面差为2.60717%；新增3009中间场在第5步驻定，与3045的六主量及双源均过，最大空间差.0087388%。60°满幅新驻场的六主量双源及2985→3045空间均过，最大空间差.322623%。此前13个、连同随后五处共18个新增定幅控制通过相邻空间核对，见[逐量依据及原件](notes/held_and_free_shell_measurement_tables_4f20805d.md#固定瓣幅新增实际空间比较)。[零端、满幅与谷邻实场](notes/held_and_free_shell_measurement_tables_4f20805d.md#定幅端点及半幅窗)
+**H150、.6 mm。** 0°减幅升能，30°半幅谷.03414315 J，45°、60°、90°减幅降能，共同零端.04388293 J。45°固定双零面的三能四峰F15→F5均过，最大差.4914%（中面）。放开方位后有8.75737 N下降反力；固定方位的幅刚度+1.00845 N/mm，极小位置与零幅的偏移未分辨。30°满幅中面峰在2985→3009差2.813%，3009→3045差.00871%。30°满幅和谷两侧的三能三峰均通过。45°满幅原2985→3045的中面差为2.60717%；新增3009中间场在第5步驻定，与3045的六主量及双源均过，最大空间差.0087388%。60°满幅新驻场的六主量双源及2985→3045空间均过，最大空间差.322623%。计入.4 mm／45°满幅后，共19个新增定幅控制通过相邻空间核对，见[逐量依据及原件](notes/held_and_free_shell_measurement_tables_4f20805d.md#固定瓣幅新增实际空间比较)。[零端、满幅与谷邻实场](notes/held_and_free_shell_measurement_tables_4f20805d.md#定幅端点及半幅窗)
 
 ![原48环H150、0.6 mm的五条定幅总能、膜能与弯能曲线，含十个实测接合处](figures/H060_L2_five_fixed_paths_with_actual_connections_4f20805d.png)
 

@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-sync-90-measured-springs-peaks-and-source-rules",
+  "script": "read_H080_soft_sync_actual_90_local_space_including_its_two_springs_and_material_peaks_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_sync_actual_90_local_space_including_its_two_springs_and_material_peaks_4f20805d.json",
+    "--plan-sha256",
+    "3b61d50ae9327d654cd9ffbef93fd8a87a4b8cd2b027c9ded7c1fabaed8b8de5",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
