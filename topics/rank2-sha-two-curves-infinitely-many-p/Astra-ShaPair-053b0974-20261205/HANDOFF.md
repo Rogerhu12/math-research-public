@@ -45,13 +45,15 @@ R1–R110的详细接口归档至[最近交接](notes/handoff-interfaces-through
 
 - [R119原角格的整群嵌入](results/R119-the-original-angular-lattice-in-the-fixed-generalized-jacobian.md)在同一J_T给全部augmentation词的真实扭点除子与torus值，connected约化正是原B_im⁴；CM primitive divisors在另一全split素数读完整整数权，给格注入和线性Q的height下界。该变动点尚未等于固定[N_Q]v，交换两素数也不保R116非幂接口。
 
+- [R120同一Π的dyadic读数与相对函数](results/R120-the-dyadic-reading-and-the-original-elliptic-quotient-function.md)在真实classical模曲线固定有限2-adic厚层读原Hamilton全权；toric-zero的有限2幂平均给由真实elliptic maps决定的主函数U，原加权相对除子在同一J_T的约化为B_im^(4h)。U保持Π与原T，仍未识别独立P及Γ决定的固定Miller点。
+
 原C表与完整wild预算作为备线保留。普通Hecke唯一线、固定或变模数非零minor、prime-to-p扩域的新角色均不自动给原bad条件。只将完整证明列results，数证留notes；主目标未完成。
 
 ## 实际同步与规则
 
 03:34恢复后已重建部分克隆，随后完整结果逐条native push。14:03终端恢复但旧scratch丢失，重建partial/sparse公库后最后确认public actual pull为2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private为2026-12-06 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。根与题面规则未变；13:53 API 核私根仍同 blob，private_read_commit 的更新仅为读取，非 actual pull。终端04:41至14:03失联时仅按根8/17用API小文本续交，API读不记为actual pull；公库已衔接远端提交，R113用native commit/pull/rebase/push完成；14:15终端再断，API小文本续交。私库首次重建index-pack失败，depth1 partial重试已成功并actual pull，私根规则仍同blob。#85 已于06:27:18 UTC以comment7452988062补交先前五项；R103以comment7453019126、7453221850附号；R104以comment7453260109（06:51:02 UTC）附两项提交号；实际半周期于07:03:05 UTC以comment7453399011附ab75cc63。R104–106及R107续交均已协调；#85 comment7456279262补交R108/R109；最新comment7458616018附R108续项至R112提交号及待证Miller等式，旧回执见归档。
 
-- public_read_commit: 3cdea549dddc8c406576bbc490f79d13f5bcf98c
+- public_read_commit: 0ce2d87c8337985c9edfd578d3eb1579dc463520
 - private_read_commit: 6338b25805ef59625f384caeb42757d6953c1f03
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

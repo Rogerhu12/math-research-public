@@ -115,3 +115,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R118实际单份残余商](results/R118-a-normalized-single-residual-quotient-at-the-auxiliary-division-prime.md)从原图gradient、monodromy radical、唯一Frob lift及BLR取得真实ℓ-new Jacobian中的一份VΠ与极化商，原角奇异行的标量完全归一；η后为ρ⊕barρτ137。component零不等于完整local零，同一纯Π copy的Weil自配恒零，mixed中心仍欠。
 
 - [R119原角格的整群嵌入](results/R119-the-original-angular-lattice-in-the-fixed-generalized-jacobian.md)在同一J_T给全部augmentation词的真实扭点除子与torus值，connected约化正是原B_im⁴；CM primitive divisors在另一全split素数读完整整数权，给格注入和线性Q的height下界。该变动点尚未等于固定[N_Q]v，交换两素数也不保R116非幂接口。
+
+- [R120同一Π的dyadic读数与相对函数](results/R120-the-dyadic-reading-and-the-original-elliptic-quotient-function.md)在真实classical模曲线固定有限2-adic厚层读原Hamilton全权；toric-zero的有限2幂平均给由真实elliptic maps决定的主函数U，原加权相对除子在同一J_T的约化为B_im^(4h)。U保持Π与原T，仍未识别独立P及Γ决定的固定Miller点。
