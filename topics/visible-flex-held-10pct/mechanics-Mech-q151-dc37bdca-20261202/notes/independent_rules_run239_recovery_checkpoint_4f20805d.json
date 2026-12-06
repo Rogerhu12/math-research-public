@@ -1,0 +1,139 @@
+{
+  "receiveRulesStream": "async function receiveRulesStream(round,run,attempt,previousRef,parentPath,request,extra={}) {\nconst g=eval('('+load('getFn')+')'),read=eval('('+load('filefn')+')'),h=eval('('+load('H')+')')(),r=load('r'),path='results/runs/'+run+'/extension-'+attempt+'-rules-refresh/',base='results/source_receipts/rules_refresh_round'+round+'_',name='q151-extension-'+run+'-'+attempt+'-rules-refresh';\nconst tasks=[read(parentPath,previousRef),g('/actions/runs/'+run+'/attempts/'+attempt+'/jobs'),g('/actions/runs/'+run+'/artifacts?name='+name),g('/commits?path='+encodeURIComponent(load('b')+path+'output/rules.json')+'&per_page=1')];\nconst got=await Promise.allSettled(tasks);for(const x of got)if(x.status==='rejected')throw x.reason;\nconst [prior,js,arts,listing]=got.map(x=>x.value),old=JSON.parse(prior.content),rules=js.jobs.find(z=>z.name==='rules-refresh'),art=arts.artifacts?.find(z=>z.name===name),ref=listing[0]?.sha;if(!art||art.expired||!ref||!rules||rules.conclusion!=='success')return {pending:true,job:rules&&[rules.id,rules.status,rules.conclusion],archive:art?.id,source:ref};\nconst [mf,rf,rw]=await Promise.all([read(path+'run.json',ref),read(path+'output/rules.json',ref),g('/actions/runs/'+run)]);const m=JSON.parse(mf.content),v=JSON.parse(rf.content),repos=v.repositories,expect=[r,'Rogerhu12/math-research'];if(m.attempt!==String(attempt)||!v.all_pulls_completed||rw.head_sha!==rules.head_sha||m.source_sha!==rules.head_sha||v.source_sha!==m.source_sha||m.job?.script!=='rules_pull_private_sparse_index_4f20805d.py'||m.job?.name!=='rules-refresh'||JSON.stringify(m.job?.args)!==JSON.stringify(['--work','{grid}/rules-checkout','--out','{out}/rules.json'])||m.script_sha256!=='b815923d1b64a96b2d15e56ee15005c1ae2629fed1610de4f973d5d34cbd52f0'||String(m.run_id)!==String(run)||repos.length!==2||expect.some(n=>repos.filter(x=>x.repository===n&&x.status==='actual_pull_completed').length!==1)||m.outputs['rules.json'].bytes!==h.bytes(rf.content)||m.outputs['rules.json'].sha256!==h.sha(rf.content)||!Number.isInteger(art.size_in_bytes)||!/^sha256:[0-9a-f]{64}$/.test(art.digest))throw Error('Changed rules or original provenance');\nconst us=s=>BigInt(Date.parse(s))*1000n+BigInt((s.match(/\\.(\\d+)/)?.[1]||'').padEnd(6,'0').slice(3,6)||0),all=Object.fromEntries(repos.map(row=>[row.repository,row.completed_utc]));const n=Object.fromEntries(repos.map(row=>[row.repository,Number(us(row.completed_utc)-us(old.completed_utc[row.repository]))/1e6]));if(Object.values(n).some(s=>s<=0))throw Error('Non-increasing real pull time');\nconst info={round,run_id:run,run_number:rw.run_number,workflow_attempt:attempt,workflow_head:m.source_sha,case:'rules-refresh',previous_round:{source_commit:previousRef,path:parentPath,result_sha256:old.verbatim_result.sha256},completed_job_id:rules.id,job:{name:rules.name,started_utc:rules.started_at,completed_utc:rules.completed_at,conclusion:rules.conclusion},all_pulls_completed:true,completed_utc:all,interval_since_previous_actual_pull_seconds:n,root_readmes_match_previous:repos.every(z=>z.root_matches_last_read),public_topic_readme:repos.find(z=>z.repository===r).topic_readme_blob,request,artifact:{id:art.id,name:art.name,bytes:art.size_in_bytes,sha256:art.digest.slice(7),member:'rules.json'},verbatim_result:{path:base+'original_4f20805d.json',bytes:h.bytes(rf.content),sha256:h.sha(rf.content),git_blob:rf.sha},mirrored_manifest:{path:path+'run.json',bytes:h.bytes(mf.content),sha256:h.sha(mf.content),blob:mf.sha,source_commit:ref},...extra};\nconst target=base+'artifact_4f20805d.json';const cp=await eval('('+load('checkpointFn')+')')(ref,{[info.verbatim_result.path]:rf.content,[target]:JSON.stringify(info,null,2)+'\\n'},'real-two-repository-pulls-round-'+round,'Record both actual repository pulls at refresh '+round);return{cp,info,target};\n}",
+  "q238rulesTransfer": {
+    "unsuccessful_prior_job_rerun": {
+      "requested_utc": "2026-12-06 02:54:00 UTC",
+      "repo": "Rogerhu12/math-research-public",
+      "run_id": 47435091859,
+      "job_id": 145919508535,
+      "tool_response": "Action completed.",
+      "observed_run_attempt": 50,
+      "observed_run_conclusion": "startup_failure",
+      "observed_updated_utc": "2026-12-06T02:54:05Z",
+      "observed_utc": "2026-12-06T02:55:23Z",
+      "requested_attempt_jobs_status": 404,
+      "actual_repository_pulls": 0
+    },
+    "previous_stream": {
+      "run_id": 47435091859,
+      "final_successful_attempt": 50,
+      "prior_id": 145919508535
+    },
+    "platform_limit_reference": "https://docs.github.com/en/actions/reference/limits#workflow-execution"
+  },
+  "q239Published": {
+    "commit": "8c3bb56f5640536142b9b7def636ff35e03fa6af",
+    "parent": "757426dc532a0f3d728fd1e6721bf1ee4338dc2b",
+    "root": "deaf063af64008783f37e728ed9dde72fe9c2a6c",
+    "B": "ba44506bc389092e5cce0803cf1d7ff1d39ce060",
+    "pre": 199756812,
+    "total": 199753515,
+    "delta": -3297,
+    "upstream": 0,
+    "attempts": 1,
+    "request": {
+      "p": "parameters/extension_jobs_4f20805d.json",
+      "bytes": 423,
+      "sha256": "0696198b8a47ca83f65e0b927a616eb8066ccf74e856ce83bc7d326526313964",
+      "blob": "a3fc2192d4b1a3129dc34021a149d0421e3104a6"
+    },
+    "note": {
+      "p": "notes/batch239_independent_repository_rules_pull_4f20805d.md",
+      "bytes": 651,
+      "sha256": "66e4937d7fb00150ca36ba5be5a29528f9dd3b2aada45be270cce5e3db693bca",
+      "blob": "bd3de91e53b8b43d0ca60b3e29aecd7845bd436c"
+    }
+  },
+  "rule50received": {
+    "cp": "ae15d485c877bf1d13327d9526b0f6870c50c32f",
+    "info": {
+      "run_id": 47435091859,
+      "workflow_attempt": 50,
+      "case": "rules-refresh",
+      "workflow_head": "bca1a15690548168808b782f33c720a84a9444b1",
+      "original_job_id_rerun": 145911207257,
+      "artifact": {
+        "id": 15965946687,
+        "name": "q151-extension-47435091859-50-rules-refresh",
+        "bytes": 1722,
+        "sha256": "6a3e8711a5173d4422fdd9b4de24301166150e00d96c9c000170972eebe896be",
+        "member": "rules.json"
+      },
+      "verbatim_result": {
+        "path": "results/source_receipts/rules_run150_attempt50_original_4f20805d.json",
+        "bytes": 1548,
+        "sha256": "6ca5a56c2dbc05262b7f76b26be5e40bbf1a58479336242cc619ffe6a113675d"
+      },
+      "all_pulls_completed": true,
+      "completed_utc": {
+        "Rogerhu12/math-research-public": "2026-12-06T02:24:45.172699+00:00",
+        "Rogerhu12/math-research": "2026-12-06T02:24:47.959146+00:00"
+      },
+      "interval_since_previous_actual_pull_seconds": {
+        "Rogerhu12/math-research-public": 1806.114801,
+        "Rogerhu12/math-research": 1805.989795
+      },
+      "root_readmes_match_previous": true,
+      "public_topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+      "completed_job_id": 145919508535,
+      "mirrored_manifest": {
+        "path": "results/runs/47435091859/extension-50-rules-refresh/run.json",
+        "blob": "a6cd6c599b077c9c33f354d7e2a5c7fbe90e31b0",
+        "source_commit": "5198519a940701d2b2ad3cb685d1833fe1275d82"
+      },
+      "rerun_requested_utc": "2026-12-06 02:24:00 UTC",
+      "rerun_request": {
+        "operation": "POST /repos/Rogerhu12/math-research-public/actions/jobs/145911207257/rerun",
+        "started_utc": "2026-12-06 02:24:00 UTC",
+        "tool_response": "Action completed."
+      },
+      "attempt_rows": [
+        {
+          "name": "rules-refresh",
+          "job_id": 145919508535,
+          "run_attempt": 50,
+          "started_utc": "2026-12-06T02:24:11Z",
+          "completed_utc": "2026-12-06T02:25:00Z",
+          "conclusion": "success",
+          "original_attempt_job_id": 145398187324,
+          "matches_original_execution_times": false
+        },
+        {
+          "name": "contact-H060-soft-free270-original-pad-weights-current-Newton",
+          "job_id": 145919509485,
+          "run_attempt": 50,
+          "started_utc": "2026-12-04T22:07:11Z",
+          "completed_utc": "2026-12-04T22:07:46Z",
+          "conclusion": "failure",
+          "original_attempt_job_id": 145398187245,
+          "matches_original_execution_times": true
+        },
+        {
+          "name": "plan",
+          "job_id": 145919509724,
+          "run_attempt": 50,
+          "started_utc": "2026-12-04T22:07:02Z",
+          "completed_utc": "2026-12-04T22:07:09Z",
+          "conclusion": "success",
+          "original_attempt_job_id": 145398096699,
+          "matches_original_execution_times": true
+        }
+      ],
+      "scope": "The request selected the previous rules-refresh job. Only rules-refresh has a new execution interval; other listed jobs retain their original execution times and conclusions."
+    }
+  },
+  "q237dPublished": {
+    "c": "a0f5af5f43fd5f9c4cc90f0a8ee6f517feb1a663",
+    "parent": "25f160e843b72e5b821df3c540c1fb33d53d3e46",
+    "root": "895162eb832df78969a299a477accd0cfde7ab24",
+    "B": "409685f57d5cc32b8b5f2e755bdff6edb537e92f",
+    "baseB": "13a25098a78535bc59c78607c4d2611589529dff",
+    "upstream_changes": 32,
+    "pre_cap": 199721989,
+    "total": 199611077,
+    "attempt": 2
+  },
+  "q238plotAuditCP": {
+    "c": "3c66e92140b3ed4bce28172ada0b6831619e9064"
+  }
+}
