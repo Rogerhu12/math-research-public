@@ -1,0 +1,28 @@
+{
+  "inputs": {
+    "physical_history": {
+      "publication": "58f1807871413f0bac35ee20f4f02636cfea8d33",
+      "path": "results/contact_H060_fixed_free_215_measured_first_return_through65_4f20805d.json",
+      "bytes": 29757,
+      "sha256": "67ca571e25e76faee661211d4de9f15e9310f8d6895fcc4c15565d0befb9dde6"
+    },
+    "path_receipt": {
+      "publication": "3a0627c788269a3139d9ca8088af26a7b8ea5a5b",
+      "path": "results/source_receipts/contact_H080_soft_sync_and_H060_fixed_free_measured_held_path_extensions_4f20805d.json",
+      "bytes": 79267,
+      "sha256": "360dcd5a1381c273c5e33e3780ae40759d9a2d597620fdacf0379ca188bf7afd"
+    },
+    "path": {
+      "publication": "897f3d53a624d5945216f263a78a7c2f16094548",
+      "path": "results/runs/47630955029/extension-1-publish-two-signed-grip-path-counts-loads-and-returns-from-256/output/H060_fixed_free_signed_path.json",
+      "bytes": 9701,
+      "sha256": "0ea48b40067cdbd2b38f7081bbd2a26ece23bf63a78fd120153d561465f95b77"
+    },
+    "refined": {
+      "publication": "977f1104a01840269338f11ef8a3f061430946ec",
+      "path": "results/contact_H060_fixed_free_out80_4197_stationary_on_actual_4096_sources_4f20805d.json",
+      "bytes": 18311,
+      "sha256": "fb551faa6aa98425ae04f16f264f2333a25982dc871448e5c21ad89a68cbd249"
+    }
+  }
+}
