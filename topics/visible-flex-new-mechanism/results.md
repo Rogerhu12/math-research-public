@@ -50,6 +50,8 @@
 
 ## 历史索引
 
+- [Complete marked and unmarked displacement bounds for six finite spindle surfaces](results/R940-six-entire-finite-spindle-surfaces-have-certified-global-material-displacement-intervals-and-positive-unmarked-diameter-gaps.md) Proved for all six stored surfaces; the last has a genuine unmarked gap >.123366 and a complete marked distance <.899204 against a required >1.530.
+
 - [Three fixed orthogonal mirrors give an exact global material-displacement formula](results/R939-three-fixed-orthogonal-material-reflections-make-the-supremum-spatial-displacement-the-exact-rigid-invariant-material-distance.md) Proved for continuous equivariant embedding families. An eight-point signed orbit gives a lower bound for any two equivariant maps, including unverified numerical candidates.
 
 - [The actual parallel waist limits two marked diameters at one ppm](results/R939-the-length-of-the-inward-parallel-waist-limits-the-two-marked-diameters-of-a-thick-reflection-symmetric-spindle-at-finite-metric-tolerance.md) Proved finite-tolerance bound <1.064 for the difference test and <1.354 for either individual chord on the frozen short cap sphere; the full material displacement may be larger.
