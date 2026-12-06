@@ -80,7 +80,7 @@ def cloud_measure(D,S,H,r,how_accurate=True):
     mirror=np.array([1.,1.,-1.])
     C=allpairs.Cloud(np.vstack((p,p*mirror)),np.vstack((n,n*mirror)),1.e-4)
     trial=C.trial(r)
-    maximum=C.maximum(r,steps=7 if how_accurate else 2)
+    maximum=C.maximum(r,steps=7 if how_accurate else 2,initial_trial=trial)
     return dict(radius=r,signs=trial,maximum=maximum)
 
 
@@ -188,17 +188,20 @@ def run(j,cfg,src,out,M,emit):
         pl=np.array([area.pl(X,ft)/ref['pl']-1 for (X,_,ft),ref in zip(L,refs)])
         contacts=earlier.measured.all_pairs.ordered_chords(V,dict(X=HH[0],N=HH[1]),r)
         near,far=original.experiment.ball(contacts)
-        cp=cloud_measure(V,sd,HH,r)
         values=dict(max_K=max(float(abs(sd['K']).max()),float(K.max())),K=K.tolist(),G=G[-2:].tolist(),
-                    area=A[-2:].tolist(),PL=pl.tolist(),near=float(near),far=far.tolist(),
-                    full_rolling=[u['gap_witness']['penetration'] for u in cp['signs']],
-                    inverse=cp['maximum']['lower'],upper_numerical=cp['maximum']['upper'])
+                    area=A[-2:].tolist(),PL=pl.tolist(),near=float(near),far=far.tolist())
         specs=None
         if spectral:
             specs=core.old.middle.systems(L,refs,cfg['loads'])
             values['spectra']=[float(max(a['ratios'])) for a in specs]
-        return V,sd,cp,values,L,specs
-    V,sd,cp,base,L,sp=evaluate(current,True)
+        return V,sd,HH,values,L,specs
+    def complete_cloud(V,sd,HH,values):
+        cp=cloud_measure(V,sd,HH,r)
+        values.update(full_rolling=[u['gap_witness']['penetration'] for u in cp['signs']],
+                      inverse=cp['maximum']['lower'],upper_numerical=cp['maximum']['upper'])
+        return cp
+    V,sd,HH,base,L,sp=evaluate(current,True)
+    cp=complete_cloud(V,sd,HH,base)
     oldP,oldN=oriented_data(D,S,H0)
     trueP,trueN=oriented_data(V,sd,H)
     edges=true_chord_rows(cp,(trueP,trueN),(oldP,oldN))
@@ -214,13 +217,17 @@ def run(j,cfg,src,out,M,emit):
         accepted=False
         for alpha in (1.,.55,.23,.09):
             trial=current+alpha*direction
-            T,ts,tc,a,mesh,news=evaluate(trial)
-            if a['max_K']>base['max_K']+.00008 or a['inverse']>base['inverse']+.00015:continue
-            if np.any(np.array(a['full_rolling'])>np.maximum(base['full_rolling'],0.)+3e-8):continue
+            T,ts,th,a,mesh,news=evaluate(trial)
+            if a['max_K']>base['max_K']+.00008:continue
             if a['near']>max(base['near'],1/r)+.00006 or np.any(np.array(a['far'])>np.maximum(base['far'],0.)+3e-9):continue
             if np.any(np.array(a['G'])>np.array(base['G'])+.00006):continue
             if np.any(abs(np.array(a['area']))>abs(np.array(base['area']))+3e-6):continue
             if np.any(abs(np.array(a['PL']))>abs(np.array(base['PL']))+3e-6):continue
+            if mode=='curvature' and base['max_K']-a['max_K']<3e-6:continue
+            if mode=='metric' and min(np.array(base['G'])-np.array(a['G']))<3e-6:continue
+            tc=complete_cloud(T,ts,th,a)
+            if a['inverse']>base['inverse']+.00015:continue
+            if np.any(np.array(a['full_rolling'])>np.maximum(base['full_rolling'],0.)+3e-8):continue
             benefit=(base['max_K']-a['max_K'] if mode=='curvature' else
                      min(np.array(base['G'])-np.array(a['G'])) if mode=='metric' else
                      max(base['inverse']-a['inverse'],180*(max(base['full_rolling'])-max(a['full_rolling']))))
