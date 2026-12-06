@@ -1,0 +1,50 @@
+name: Certify all mixed cells and the exact full diameter of the actual U-shaped reference
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-count-all-mixed-cells-and-bound-the-true-diameter-of-the-new-unfolding-u-shaped-reference.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 44
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: full-eccentric-u-core-and-three-translation-times-3
+          run-id: 47673095463
+          github-token: ${{ github.token }}
+          path: data
+      - name: Evaluate all dimensions of the exact weighted regular triangulation
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libcgal-dev libgmp-dev libmpfr-dev
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/4755a960425e2cb09538b12a82f7b17b34433d54/topics/visible-flex-new-mechanism/scripts/r940_certify_the_whole_weighted_skin_level_and_its_topology_on_every_exact_regular_cell_of_a_true_initial_center_set.cpp" -o exact.cpp
+          test "$(git hash-object exact.cpp)" = "1d09d631fdb1328fa2bc5d5e397acaa0451dd892"
+          clang++ -std=c++17 -O1 -DCGAL_USE_GMPXX=1 exact.cpp -lgmpxx -lgmp -lmpfr -o exact
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy
+          mkdir -p output
+          python - <<'PY'
+          import numpy as np
+          p=np.load('data/actual-mixed-translation-disks-with-one-whole-u-shaped-center.npz')
+          a=np.column_stack((p['true_centers'],p['weights'])).astype('<f8')
+          assert np.isfinite(a).all() and np.all(a[:,3]>0)
+          a.tofile('sites.bin')
+          PY
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/50b737148b82bfb658fa20972e2617c58c6f8764/topics/visible-flex-new-mechanism/scripts/r940_bound_the_entire_weighted_site_diameter_and_the_radius_variance_on_every_pair_of_the_new_u_shaped_core.py" -o pair.py
+          test "$(git hash-object pair.py)" = "158c1f3b790751def76c4d7bdab93931eab3c4f2"
+          python -u pair.py data/actual-mixed-translation-disks-with-one-whole-u-shaped-center.npz output/exact-all-ball-pair-diameter.json
+          ./exact sites.bin output/all-mixed-spatial-cells.json output/small-radius-actual-power-cells.tsv
+          cat output/all-mixed-spatial-cells.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: all-exact-weighted-u-shaped-core-cells-and-whole-diameter
+          path: output
+          retention-days: 45
