@@ -1,0 +1,8 @@
+{
+  "source_commit": "d410f433adba961d298b6bb7dbaeaac5d5591f4c",
+  "retained_current_manifest": "results/runs/47624028778/extension-1-H040-actual-selected-positive-amplitudes-with-matching-source-gradients/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 7122,
+  "tracked_directory_before_bytes": 199127057,
+  "registry_sha256": "5cb8c94b2bf3e8ff3a8d0610f3749e996b6979f98689359805b543cebf343320"
+}

@@ -7877,6 +7877,14 @@
       "producer_script": "amplitude_selected_positive_peak_fields_from_verified_source_shards_4f20805d.py"
     },
     {
+      "path": "results/runs/47624028778/extension-1-contact-H080-fixed-sync-return310-three-peak-windows-12-Cartesian-directions/run.json",
+      "bytes": 7122,
+      "sha256": "630b142dd7c06d20170f77138639530afe096611cc8c3dbd114b6d21b7619067",
+      "git_blob": "dfdec451506b93e0c91491d6854302778247f236",
+      "source_commit": "d410f433adba961d298b6bb7dbaeaac5d5591f4c",
+      "producer_script": "contact_H080_fixed_sync_return310_three_measured_strain_peaks_12_displacements_4f20805d.py"
+    },
+    {
       "path": "results/runs/47624028778/extension-1-read-H080-actual-70-to90-fine-steps-and-independent-8192-free270/run.json",
       "bytes": 3279,
       "sha256": "b3f403a75b53b6eb76d09bb981fc1d0097d310304e8b7770e4a78f94e9adb657",
