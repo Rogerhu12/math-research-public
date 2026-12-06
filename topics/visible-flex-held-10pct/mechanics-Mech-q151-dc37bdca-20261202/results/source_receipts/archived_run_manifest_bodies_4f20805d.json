@@ -8747,6 +8747,14 @@
       "git_blob": "4dbb6ed2c00b7388ad502cb7a79c8011ad5d1085",
       "source_commit": "2d2825bcf68fb0b7395d16fb65bf30f070374f45",
       "producer_script": "read_original_rules_pull_record_from_completed_archive_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47692785762/extension-1-inspect-registered-location-files-and-current-relative-references/run.json",
+      "bytes": 1810,
+      "sha256": "882e9fc8417fc6237366d6ace57f4308b4789b097934643b4e2bb5a1b2558a63",
+      "git_blob": "779633d6a41bdca2bd580490edd21bd9bf3bdd6e",
+      "source_commit": "2f53b96d392ca883a3ce60a10e25f60052cab141",
+      "producer_script": "inspect_registered_location_files_and_current_relative_references_4f20805d.py"
     }
   ]
 }

@@ -1,0 +1,8 @@
+{
+  "source_commit": "2f53b96d392ca883a3ce60a10e25f60052cab141",
+  "retained_current_manifest": "results/runs/47694304106/extension-1-inspect-completed-publication-and-transport-registered-location-files/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1810,
+  "tracked_directory_before_bytes": 199879872,
+  "registry_sha256": "60533028fd35c71f9baf73302ad45e5cb12b49e4d087acf851b03b4c0bcc5e7c"
+}
