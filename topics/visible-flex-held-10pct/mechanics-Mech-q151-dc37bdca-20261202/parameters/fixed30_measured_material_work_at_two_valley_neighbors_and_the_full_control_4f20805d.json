@@ -1,0 +1,67 @@
+{
+  "body": "H010",
+  "fine_histories": [
+    {
+      "ref": "1a687f576b2cd92b7d747ed0930294979ddc75f4",
+      "path": "results/runs/47645186287/extension-1-read-H010-30-degree-full-endpoint-after-actual-nineteenth-iterate-continuation/output/full_endpoint_original_progress.json",
+      "bytes": 64482,
+      "sha256": "a6eba9e3a557d5581d8d666cd31a31e9102df2a5b69d041a8460a41bed90e18e",
+      "git_blob": "7b57d72987e8c1cc282fbafc1c0065d00d56a5de",
+      "control": 0
+    },
+    {
+      "path": "results/runs/47604181157/extension-1-H010-a30-preserved-25-controls-in-own-complete-material-space/output/fields/i11/correction/progress.json",
+      "ref": "0dfad64c99aba9aa6d6bf53b58e72db93b05a6d2",
+      "git_blob": "16ffb8960f1fd9d8b8c06c638f3ea18829b12af5",
+      "bytes": 31870,
+      "sha256": "df87c9a14a3d8c3efe40f31c373066fa6fb565933c8ef1e51aa77df1597330dd",
+      "degree": 30,
+      "control": 11
+    },
+    {
+      "path": "results/runs/47604181157/extension-1-H010-a30-preserved-25-controls-in-own-complete-material-space/output/fields/i13/correction/progress.json",
+      "ref": "0dfad64c99aba9aa6d6bf53b58e72db93b05a6d2",
+      "git_blob": "9f452f1656ec77c13f6de1374baa3ee6c5f758a9",
+      "bytes": 29456,
+      "sha256": "e1f8bd5c6b71374f7e6cecc36dac13ded9218fe15574e96b29e3d8ce6211914a",
+      "degree": 30,
+      "control": 13
+    }
+  ],
+  "nineteenth_control": {
+    "path": "results/runs/47604181157/extension-1-H010-a30-preserved-25-controls-in-own-complete-material-space/output/fields/i00/correction/progress.json",
+    "ref": "0dfad64c99aba9aa6d6bf53b58e72db93b05a6d2",
+    "git_blob": "bdc40a59a896646df715958af4cd529147c245ab",
+    "bytes": 23433,
+    "sha256": "3b70c65197ab2912650faaf02dd57199e8b404e3f20c8e3c7a02136ea2245927",
+    "degree": 30,
+    "control": 0
+  },
+  "full_amplitude": {
+    "path": "results/source_receipts/H010_fixed30_full_amplitude_at_its_measured_fifty_third_iterate_4f20805d.json",
+    "ref": "0dfad64c99aba9aa6d6bf53b58e72db93b05a6d2",
+    "sha256": "bd14efe972b1f11e1d89119669157336ed9e0e1828372880766e5858f06575ef",
+    "bytes": 20419
+  },
+  "neighbors": {
+    "path": "results/source_receipts/H010_fixed30_actual_intermediate_i11_i13_material_comparisons_4f20805d.json",
+    "bytes": 48721,
+    "sha256": "2eac7f429d81f11bac01873d98c981fe560c1f129884713e203b5d44abcbd13b",
+    "ref": "e2dbb5ed24a105611a0363f491c6a3202b8c6c4a"
+  },
+  "H020_earlier_full": {
+    "path": "results/runs/47588027423/extension-1-H020-30-fixed-curve-actual-fields-own-3045-material-space/output/fields/i00/correction/progress.json",
+    "ref": "0dfad64c99aba9aa6d6bf53b58e72db93b05a6d2",
+    "git_blob": "b0bbf2545904e8b31b6f0299582eda40d6fd9dde",
+    "bytes": 53548,
+    "sha256": "270d6658ec89481915e36c184f07ce9bf206d676b12e4de285e21d792c862134",
+    "degree": 30,
+    "control": 0
+  },
+  "H020_full_measured_table": {
+    "path": "results/source_receipts/H020_fixed_full_three_measured_G3_material_search_histories_4f20805d.json",
+    "ref": "0dfad64c99aba9aa6d6bf53b58e72db93b05a6d2",
+    "sha256": "54c22f7d1dc615fb4a8d0e1c372017fbefee1498f08dc0bd400b0029f84d2ea5",
+    "bytes": 82812
+  }
+}
