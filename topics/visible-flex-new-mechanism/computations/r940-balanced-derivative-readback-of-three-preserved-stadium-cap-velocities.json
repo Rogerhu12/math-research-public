@@ -1,0 +1,16 @@
+{
+  "source": "db54fa923e19bda2442ee4faf7945f21caf18ba7",
+  "prior": 47687088566,
+  "stored_payloads": [
+    16003826193,
+    16003686149,
+    16003137287
+  ],
+  "repeat_geometric_solves": 0,
+  "repeat_linear_solves": 0,
+  "angular": [
+    96,
+    128,
+    192
+  ]
+}
