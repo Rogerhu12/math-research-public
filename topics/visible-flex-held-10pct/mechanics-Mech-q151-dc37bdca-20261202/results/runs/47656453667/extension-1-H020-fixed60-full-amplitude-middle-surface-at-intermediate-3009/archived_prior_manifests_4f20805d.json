@@ -1,0 +1,8 @@
+{
+  "source_commit": "a3244862b2cfbc62b8c1834737987d1635b0150c",
+  "retained_current_manifest": "results/runs/47656453667/extension-1-H020-fixed60-full-amplitude-middle-surface-at-intermediate-3009/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2155,
+  "tracked_directory_before_bytes": 199718626,
+  "registry_sha256": "a5eb51dbb9600eb14c17eb2d1170fadb1910fe1a38147cdf07bc04dddb9d811a"
+}

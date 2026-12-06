@@ -8331,6 +8331,14 @@
       "git_blob": "c03b1ca8d43ef72d5a40da5f8c635fb728a5e5a6",
       "source_commit": "9d66bdd0b2c863dac65b53db923ba59417768279",
       "producer_script": "read_H040_H080_actual_selected_positive_fields_and_source_cursors_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47654926914/extension-1-contact-H040-fixed-sync-return105-two-actual-surface-peak-windows/run.json",
+      "bytes": 2155,
+      "sha256": "0eb30e9dff064fd2421f79d4b4c2014338f1ed70b314498984290d0fccf22f25",
+      "git_blob": "ae7bf413f2db25555d4b3eb543d5f5e40b495555",
+      "source_commit": "a3244862b2cfbc62b8c1834737987d1635b0150c",
+      "producer_script": "contact_H040_fixed_sync_return105_half_radius_at_both_measured_surface_extrema_4f20805d.py"
     }
   ]
 }
