@@ -1,6 +1,6 @@
 {
   "run": "47700644878",
-  "seconds": 2084.149,
+  "seconds": 2248.866,
   "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
   "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
   "fileSha256": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb",
@@ -28,15 +28,15 @@
   "status": "incomplete weighted physical return",
   "complete": false,
   "progress": {
-    "parents": 1651,
+    "parents": 1801,
     "total": 3673,
-    "layers": 2119,
+    "layers": 2297,
     "unmet": 5,
     "guard": 3,
     "highest": 3,
     "lower": 0.3946403663561982,
-    "sum": 6.117378865752006e-12,
-    "s": 0.5789003807810151,
+    "sum": 6.9440863607082214e-12,
+    "s": 0.5590933620006977,
     "peak": 6.252685998592474e-10
   }
 }
