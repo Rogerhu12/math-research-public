@@ -1,0 +1,24 @@
+{
+  "request": "916f84dd16cc26b2aa0aa983afe0b6cc209a21e6cd426aa71538138d5177d5fa",
+  "cases": [
+    {
+      "body": "H060",
+      "index": 0,
+      "source_receipt": {
+        "path": "results/runs/47664098992/extension-1-read-H060-three-full-amplitude-material-fields-and-source-cursors/output/H060/actual_full_amplitude_sources_and_saved_fields.json",
+        "ref": "18b01f17fa448aa4d69bd0d1a4b12290fbd85627",
+        "bytes": 38961,
+        "sha256": "344bd012a8dd26b471d16b1b1f0e5678915d264f50c093cc25d7d3187c5a8d80"
+      }
+    }
+  ],
+  "degrees": [
+    45
+  ],
+  "dimensions": [
+    2985,
+    3009,
+    3045
+  ],
+  "fixed_C_S": 3001
+}
