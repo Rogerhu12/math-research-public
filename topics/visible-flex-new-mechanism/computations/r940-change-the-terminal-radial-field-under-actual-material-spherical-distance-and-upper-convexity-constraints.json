@@ -1,0 +1,18 @@
+{
+  "source": "0d7043510c484815ec8c57bb2cd45aca95fae164",
+  "new_real_upper_condition": "Hess_g(f) <= g on the entire material upper cap",
+  "incoming": 16014700053,
+  "path_archive": 16014601340,
+  "actual_path_count": 224,
+  "angular_fit_tolerance": 0.000001,
+  "phase": 0.95,
+  "minimum_support": 0.955,
+  "hard_to_hard_routes": "original and rotated real angular price witnesses plus near-pole intrinsic routes",
+  "whole_cap_modes": [
+    "hard-mask C4",
+    "translated original cap",
+    "uniform upper squared radius",
+    "original upper coordinates"
+  ],
+  "source_reconstruction": "full world Gram and both rolling signs"
+}
