@@ -1,0 +1,42 @@
+{
+  "attempt": "1",
+  "case": "H060-read-four-remaining-fixed-curves-100-original-fields-and-source-banks",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/H060_four_remaining_fixed_curves_original_fields_and_source_banks_4f20805d.json",
+      "--plan-sha",
+      "491d451ceb2106061c45c19d56b2799398fd261849c82d43c1e159a949ca8e81",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}"
+    ],
+    "name": "H060-read-four-remaining-fixed-curves-100-original-fields-and-source-banks",
+    "script": "read_H060_four_remaining_fixed_curves_original_fields_and_source_banks_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1453, "sha256": "b44131b79479c7f0e86c497df2410fe8aa506fee3f3f04da36675fcdd4204afe"},
+    "original_G3.npz": {"bytes": 512, "npy_raw_payload_sha256": {"values.npy": "f43ac1624430255be02cceac77d3d8c762ac1129016da88a68a7a7a9f44065a3", "x_sha256.npy": "6bc9bfd8b809313ec2cc15973e9b30d1c255aced00a126177a6eb3c8fd1951d1"}, "sha256": "624ffd4c6f62327bd11f7cffdf01056aed5ad9a9469e30b7fa1962cf6b4a171e"},
+    "original_G5.npz": {"bytes": 2159092, "npy_raw_payload_sha256": {"values.npy": "ec2c5d5d5f2528e4c10c2c3536543160fd65a6ee8ee48c2335729b340681e0fb", "x_sha256.npy": "74bfbc7288e82fa92bc3c832b0ff032fef7badef37183e00655961030248588c"}, "sha256": "16cdd531744502e541538b2749a95d7a497380fe38827d038d0ec6ac52948dbd"},
+    "original_curve_0.json": {"bytes": 74426, "sha256": "3698d6d933a4da8588d1f4e96ba74398d9fd367b5bdb5cd7030b48922788d6ad"},
+    "original_curve_45.json": {"bytes": 76221, "sha256": "e2deabe8f5e188353bf25000c5a5201676467dff1a952fcd414b784a7e3f0318"},
+    "original_curve_60.json": {"bytes": 76214, "sha256": "0bc3b7b50d242023986c9d5effd4ab538f73b98c9632f845d09e713eb50f2e0d"},
+    "original_curve_90.json": {"bytes": 75630, "sha256": "fb5e67a482a104827463aa7d07aa4c0dfb6234aad11c59a2374f5586ebeac32e"},
+    "original_four_curve_inventory.json": {"bytes": 3460, "sha256": "566260636306b1ac1cc83cb50282dfd1da407dcc8c0c68403f97b76f9ca17f28"},
+    "original_x.npz": {"bytes": 2223536, "npy_raw_payload_sha256": {"values.npy": "e3b681502a72327174cc89302b49dc7938ef2e6bba43bcfed5a1d01b83b6a00a", "x_sha256.npy": "74bfbc7288e82fa92bc3c832b0ff032fef7badef37183e00655961030248588c"}, "sha256": "1589281b0526edc1bb4fd940663668094bd96571e03783f58971b305fdf70e97"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "dbce0f80d0b34ca35020ca98a046d70601179edfaa69aa23b5c0f941c361667d",
+  "run_id": "47584571911",
+  "script_sha256": "35eb17b3a407f021b0a0bc5d2925d1fd898097072213c6be915a18d658edfd0f",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "ac3e4b463056e566170bf967a5deaec2b17ed9b3"
+}

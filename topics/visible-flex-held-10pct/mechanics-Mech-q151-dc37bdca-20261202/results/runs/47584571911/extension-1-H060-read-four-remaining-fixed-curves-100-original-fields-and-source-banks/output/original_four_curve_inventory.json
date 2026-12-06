@@ -1,0 +1,129 @@
+{
+  "registered_controls": 100,
+  "received_controls": 100,
+  "complete_field_coverage": true,
+  "work_type": "original field and force recovery",
+  "new_equilibria": 0,
+  "new_source_integrations": 0,
+  "segment_records": [
+    {
+      "tag": "S1",
+      "archive": 15720939329,
+      "signed_points": 8,
+      "G5_rows": 8,
+      "received_G5_hits": 6,
+      "known_G3_seed_ids": 8,
+      "registered_G3_distinct": 8,
+      "unverified_old_predictor_labels": [],
+      "unread_source_banks": {},
+      "exact_G3_seed_matches": []
+    },
+    {
+      "tag": "S2",
+      "archive": 15726146314,
+      "signed_points": 11,
+      "G5_rows": 11,
+      "received_G5_hits": 4,
+      "known_G3_seed_ids": 11,
+      "registered_G3_distinct": 11,
+      "unverified_old_predictor_labels": [],
+      "unread_source_banks": {},
+      "exact_G3_seed_matches": []
+    },
+    {
+      "tag": "S3",
+      "archive": 15734473401,
+      "signed_points": 30,
+      "G5_rows": 30,
+      "received_G5_hits": 20,
+      "known_G3_seed_ids": 30,
+      "registered_G3_distinct": 30,
+      "unverified_old_predictor_labels": [],
+      "unread_source_banks": {},
+      "exact_G3_seed_matches": []
+    },
+    {
+      "tag": "S4",
+      "archive": 15739156202,
+      "signed_points": 31,
+      "G5_rows": 31,
+      "received_G5_hits": 31,
+      "known_G3_seed_ids": 31,
+      "registered_G3_distinct": 31,
+      "unverified_old_predictor_labels": [],
+      "unread_source_banks": {},
+      "exact_G3_seed_matches": []
+    },
+    {
+      "tag": "S5",
+      "archive": 15739233000,
+      "signed_points": 21,
+      "G5_rows": 21,
+      "received_G5_hits": 11,
+      "known_G3_seed_ids": 21,
+      "registered_G3_distinct": 21,
+      "unverified_old_predictor_labels": [],
+      "unread_source_banks": {},
+      "exact_G3_seed_matches": []
+    },
+    {
+      "tag": "S6",
+      "archive": 15744342853,
+      "signed_points": 22,
+      "G5_rows": 22,
+      "received_G5_hits": 22,
+      "known_G3_seed_ids": 22,
+      "registered_G3_distinct": 22,
+      "unverified_old_predictor_labels": [],
+      "unread_source_banks": {},
+      "exact_G3_seed_matches": []
+    }
+  ],
+  "curves": {
+    "0": {
+      "member": "original_curve_0.json",
+      "sha256": "3698d6d933a4da8588d1f4e96ba74398d9fd367b5bdb5cd7030b48922788d6ad",
+      "received_fields": 25,
+      "G3": 1,
+      "G5": 25
+    },
+    "45": {
+      "member": "original_curve_45.json",
+      "sha256": "e2deabe8f5e188353bf25000c5a5201676467dff1a952fcd414b784a7e3f0318",
+      "received_fields": 25,
+      "G3": 0,
+      "G5": 25
+    },
+    "60": {
+      "member": "original_curve_60.json",
+      "sha256": "0bc3b7b50d242023986c9d5effd4ab538f73b98c9632f845d09e713eb50f2e0d",
+      "received_fields": 25,
+      "G3": 0,
+      "G5": 25
+    },
+    "90": {
+      "member": "original_curve_90.json",
+      "sha256": "fb5e67a482a104827463aa7d07aa4c0dfb6234aad11c59a2374f5586ebeac32e",
+      "received_fields": 25,
+      "G3": 0,
+      "G5": 25
+    }
+  },
+  "unique_arrays": {
+    "x": {
+      "member": "original_x.npz",
+      "sha256": "1589281b0526edc1bb4fd940663668094bd96571e03783f58971b305fdf70e97",
+      "count": 97
+    },
+    "G3": {
+      "member": "original_G3.npz",
+      "sha256": "624ffd4c6f62327bd11f7cffdf01056aed5ad9a9469e30b7fa1962cf6b4a171e",
+      "count": 1
+    },
+    "G5": {
+      "member": "original_G5.npz",
+      "sha256": "16cdd531744502e541538b2749a95d7a497380fe38827d038d0ec6ac52948dbd",
+      "count": 97
+    }
+  }
+}
