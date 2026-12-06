@@ -1,0 +1,8 @@
+{
+  "source_commit": "c003abc6670469fa6df4669a5942f94b24a38bac",
+  "retained_current_manifest": "results/runs/47584571911/extension-1-ten-actual-first-return-load-extensions-151-to-200/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 255582,
+  "tracked_directory_before_bytes": 197231919,
+  "registry_sha256": "7f06b4d87c92bc027a021d830583273581d1de6c4e3eaefdc136e24a31386a10"
+}

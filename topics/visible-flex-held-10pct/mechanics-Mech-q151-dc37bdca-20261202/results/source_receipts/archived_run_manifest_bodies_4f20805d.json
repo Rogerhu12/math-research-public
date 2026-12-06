@@ -7101,6 +7101,14 @@
       "producer_script": "fold_a30_K81_M11_connected_pair_from_actual_added_work_4f20805d.py"
     },
     {
+      "path": "results/runs/47577725236/extension-1-a45-M11-local-fold-101-wall-from-original-connected-center/run.json",
+      "bytes": 255582,
+      "sha256": "dda338d7aa003f72399816872c965ef76ba18cc6e4aa7e63b28133f3dc8bef23",
+      "git_blob": "ac554505adaf9bd66b080848d1a58d5e23e5a3e8",
+      "source_commit": "c003abc6670469fa6df4669a5942f94b24a38bac",
+      "producer_script": "fold_a45_M11_two_positive_walls_from_own_measured_center_4f20805d.py"
+    },
+    {
       "path": "results/runs/47577725236/extension-1-contact-H020-soft-free-out295-1931-actual2048-finish4096-peaks-spectrum/run.json",
       "bytes": 2254,
       "sha256": "23a91c83d1be80f1e34d89266237e1755ad92543bbd37e2a2747236df89533cc",
