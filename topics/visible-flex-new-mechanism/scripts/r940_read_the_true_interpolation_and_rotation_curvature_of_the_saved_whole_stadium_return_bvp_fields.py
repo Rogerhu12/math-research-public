@@ -41,6 +41,8 @@ def reference_time(A,t):
 def inspect(cfg,reference,folder,out):
     z=np.load(folder/"independent-twelve-substep-physical-shape.npz")
     data=json.loads((folder/"full-boundary-value-result.json").read_text())
+    coarse=np.load(folder/"entire-actual-material-surface-and-target-fields.npz")
+    step_difference=np.max(np.linalg.norm(coarse["actual_six"]-z["actual_six"],axis=-1),axis=(0,1))
     y=z["y"];small=z["delta"];n=len(z["s"]);large=4*n
     A=curved.Return(str(reference),large,max(8,large//4))
     # scipy.signal.resample preserves the real even-N Nyquist cosine correctly.
@@ -48,7 +50,7 @@ def inspect(cfg,reference,folder,out):
     field=CubicSpline(y,dense,axis=0)
     checks=np.unique(np.r_[y,np.concatenate([a+(b-a)*np.array([.25,.5,.75])
                                             for a,b in zip(y[:-1],y[1:])])])
-    reports=[];compact=[];maxima={};node_gauss=[]
+    reports=[];compact=[];maxima={};node_gauss=[];native_gauss=[];interior_gauss=[]
     b0=None;compatibility=[]
     for v in checks:
         base,der=reference_time(A,float(v))
@@ -69,17 +71,21 @@ def inspect(cfg,reference,folder,out):
         omega_sv=np.cross(usv,N)+np.cross(us,Nv)
         omega_ys=fft_derivative(omega_y,belt.PERIOD)
         curl=omega_ys-omega_sv+np.cross(omega_s,omega_y)
+        from_gc=area[:,None]*ga[:,None]*N-np.cross(cod[:,0,None]*p+cod[:,1,None]*q,N)
+        identity_defect=curl-from_gc
         tangential=fft_derivative(Q,belt.PERIOD)-Pv
         source_defects=np.stack((fft_derivative(X,belt.PERIOD)-P,
                                  Xv-Q,fft_derivative(P,belt.PERIOD)-PP,
                                  fft_derivative(Q,belt.PERIOD)-PQ,Pv-PQ,Qv-QQ),axis=1)
         row=dict(y=float(v),is_original_node=bool(np.min(abs(y-v))<1e-12))
-        for name,arr in (("gauss",ga),("codazzi",cod),("rotation_curvature",curl),
+        for name,arr in (("gauss",ga),("codazzi",cod),("rotation_curvature",curl),("continuous_gc_connection_identity_defect",identity_defect),
                          ("reference_coordinate_curl",tangential)):
             st=statistics(arr,A.s,v);row[name]=st
             if name not in maxima or st["maximum"]>maxima[name]["maximum"]:maxima[name]=st
         row["reference_six_jet_consistency"]=np.max(np.linalg.norm(source_defects,axis=-1),axis=0).tolist()
-        if row["is_original_node"]:node_gauss.append(row["gauss"]["maximum"])
+        if row["is_original_node"]:
+            node_gauss.append(row["gauss"]["maximum"]);native_gauss.append(float(np.max(abs(ga[::4]))))
+        else:interior_gauss.append(row["gauss"]["maximum"])
         if v==checks[0]:
             R=resample(z["states"][0,:,2:11].reshape(n,3,3),large,axis=0)
             dR=fft_derivative(R,belt.PERIOD)
@@ -87,7 +93,8 @@ def inspect(cfg,reference,folder,out):
             right=np.swapaxes(np.cross(omega_s[:,None,:],np.eye(3)[None,:,:]),1,2)
             defect=dR-R@right
             b0=dict(maximum_frobenius=float(np.linalg.norm(defect,axis=(1,2)).max()),
-                    interpolated_rotation_orthogonality=float(np.max(abs(R@R.transpose(0,2,1)-np.eye(3)))))
+                    interpolated_rotation_orthogonality=float(np.max(abs(R@R.transpose(0,2,1)-np.eye(3)))),
+                    scope="Fourier interpolant of the saved native frame samples; not a fresh evaluation of the analytic hard frame.")
         compact.append([v,row["gauss"]["maximum"],row["codazzi"]["maximum"],
                         row["rotation_curvature"]["maximum"],row["reference_coordinate_curl"]["maximum"],
                         float(np.linalg.norm(Q,axis=1).max()),float(np.linalg.norm(p,axis=1).max())])
@@ -100,8 +107,13 @@ def inspect(cfg,reference,folder,out):
                radial_nodes=len(y),independent_radial_positions=len(checks),
                native_virtual_last=data["shape_iterations"][-1],
                native_actual_gram=data["max_gram"],native_actual_peak=data["actual_peak"],
-               maxima=maxima,initial_frame_compatibility=b0,
+               maxima=maxima,interpolated_initial_frame_compatibility=b0,
+               stored_six_vs_twelve_substep_six_jet_difference=step_difference.tolist(),
+               stored_six_substep_gram_max=max(r["gram"] for r in data["coarse_actual"]),
+               stored_twelve_substep_gram_max=max(r["gram"] for r in data["fine_actual"]),
                maximum_gauss_at_original_radial_nodes=max(node_gauss),
+               maximum_gauss_at_original_radial_and_angular_nodes=max(native_gauss),
+               maximum_gauss_at_new_interior_radial_stations=max(interior_gauss),
                nyquist_amplitudes=nyq.tolist(),
                maximum_adjacent_radial_derivative=np.max(abs(delta_y),axis=(0,1)).tolist(),
                maximum_radial_second_difference=np.max(abs(checker),axis=(0,1)).tolist(),
